@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "640.100"
 title: "Legge tributaria"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/99549/it"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/99584/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19443"
 format: "pdf"
 ---
@@ -76,7 +76,9 @@ Art. introdotto dalla L 27.1.2014; in vigore dal 20.6.2014 - BU 2014, 314.
 Art. introdotto dalla L 27.1.2014; in vigore dal 20.6.2014 - BU 2014, 314.
 
 Appartenenza economica
-1 Imprese, stabilimenti d’impresa e fondi
+1 Imprese, stabilimenti d’impresa,
+4
+fondi e operazioni immobiliari
 1Le persone fisiche senza domicilio o dimora fiscali nel Cantone sono assoggettate
 Art. 3
 all’imposta in virtu della loro appartenenza economica se:
@@ -84,8 +86,8 @@ a) sono titolari, associate o usufruttuarie di imprese nel Cantone;
 b) tengono stabilimenti d’impresa nel Cantone;
 c) sono proprietarie di fondi nel Cantone o hanno su di essi diritti di godimento reali o diritti di
 godimento personali a questi economicamente assimilabili;
-4
-d) ...
+5
+d) fanno commercio di immobili siti nel Cantone.
 2Per stabilimento d’impresa si intende una sede fissa di affari o di lavoro dove si svolge, in tutto o
 in parte, l’attività di un’impresa o di una libera professione. Sono considerati tali, in particolare, le
 succursali, le officine, i laboratori, gli uffici di vendita, le rappresentanze permanenti, le miniere e
@@ -98,7 +100,7 @@ all’imposta in virtù della loro appartenenza economica se:
 a) esercitano un’attività lucrativa nel Cantone;
 b) in quanto membri dell’amministrazione o della direzione di persone giuridiche con sede o
 stabilimento d’impresa nel Cantone, ricevono tantièmes, gettoni di presenza, indennità fisse,
-5
+6
 partecipazioni di collaboratore o analoghe rimunerazioni;
 c) sono titolari o usufruttuarie di crediti garantiti da pegno immobiliare o manuale su fondi siti nel
 Cantone;
@@ -110,7 +112,7 @@ forme riconosciute di previdenza individuale vincolata;
 f) ricevono un salario o altre rimunerazioni da un datore di lavoro con sede o stabilimento
 d’impresa nel Cantone a motivo della loro attività nel traffico internazionale a bordo di navi o
 battelli, di un aeromobile o di un veicolo da trasporto stradale.
-6
+7
 g) fungono da intermediari in operazioni riguardanti immobili siti nel Cantone.
 2Se le prestazioni non vengono corrisposte alle persone summenzionate, ma a terzi, questi sono
 imponibili.
@@ -129,35 +131,37 @@ dell’ammontare degli utili compensati nello Stato dello stabilimento d’impre
 perdita subita dallo stabilimento d’impresa all’estero è presa in considerazione a posteriori in
 Svizzera solo per determinare l’aliquota d’imposta. In tutti gli altri casi, le perdite subite all’estero
 sono prese in considerazione esclusivamente per determinare l’aliquota d’imposta. Sono riservate
-7
+8
 le disposizioni previste nelle convenzioni intese ad evitare la doppia imposizione.
 4Nelle relazioni internazionali devono tuttavia essere imposti almeno il reddito conseguito nel
 Cantone e la sostanza ivi posta.
-5...8
-Calcolo dell’imposta in caso di
-assoggettamento parziale
+5...9
 
 3
 
 Cpv. abrogato dalla L 26.6.1995; in vigore dal 1.1.1995 - BU 1995, 411.
-Lett. abrogata dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
+Nota marginale modificata dalla L 8.11.2016; in vigore dal 1.1.2017 - BU 2016, 529.
 5
-Lett. modificata dalla L 18.12.2012; in vigore dal 1.1.2013 - BU 2013, 80.
+Lett. reintrodotta dalla L 8.11.2016; in vigore dal 1.1.2017 - BU 2016, 529; precedente modifica: BU
+2001, 8.
 6
-Lett. introdotta dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
+Lett. modificata dalla L 18.12.2012; in vigore dal 1.1.2013 - BU 2013, 80.
 7
-Cpv. modificato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
+Lett. introdotta dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
 8
+Cpv. modificato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
+9
 Cpv. abrogato dalla L 26.6.1995; in vigore dal 1.1.1995 - BU 1995, 411.
 4
 
+Calcolo dell’imposta in caso di
+assoggettamento parziale
 1Le persone fisiche parzialmente assoggettate all’imposta sul reddito e sulla sostanza
 Art. 6
 nel Cantone devono l’imposta sugli elementi imponibili nel Cantone all’aliquota corrispondente alla
 totalità dei loro redditi e della sostanza.
 2Nelle relazioni internazionali è tuttavia applicata almeno l’aliquota corrispondente al reddito
 conseguito nel Cantone e alla sostanza ivi posta.
-
 CAPITOLO II
 Inizio e fine dell’assoggettamento
 Principio
@@ -166,11 +170,11 @@ Art. 7
 Cantone o vi sono acquisiti elementi imponibili.
 2L’assoggettamento cessa con la morte o la partenza del contribuente dal Cantone o con
 l’estinzione degli elementi imponibili nel Cantone.
-3Nelle relazioni intercantonali resta riservato l’articolo 54. 9
+3Nelle relazioni intercantonali resta riservato l’articolo 54. 10
 CAPITOLO III
 Norme speciali concernenti l’imposta sul reddito e sulla sostanza
 Coniugi; partner registrati;
-10
+11
 figli sotto l’autorità parentale
 1Il reddito e la sostanza di coniugi non separati legalmente o di fatto sono cumulati,
 Art. 8
@@ -179,16 +183,16 @@ qualunque sia il regime dei beni.
 presente legge, i partner registrati hanno il medesimo statuto dei coniugi. Questo vale anche per i
 contributi di mantenimento durante l’unione domestica registrata e per i contributi di mantenimento
 e la liquidazione dei rapporti patrimoniali in caso di sospensione della vita comune o di
-11
+12
 scioglimento dell’unione domestica registrata.
 2Il reddito e la sostanza dei figli soggetti all’autorità parentale, ad eccezione dei proventi da attività
 lucrativa, sono cumulati con quelli di chi detiene l’autorità parentale.
 3Sul reddito d’attività lucrativa dipendente, il figlio è tassato tuttavia unicamente a partire dall’anno
 in cui compie il 18.mo anno di età.
 Comunioni ereditarie, società e investimenti
-12
-collettivi di capitale
 13
+collettivi di capitale
+14
 1
 Art. 9
 Le società in nome collettivo, le società in accomandita e le società semplici, come
@@ -197,7 +201,7 @@ sostanza sono aggiunti agli elementi imponibili dei singoli soci o eredi.
 2Il reddito e la sostanza degli investimenti collettivi di capitale ai sensi della legge del 23 giugno
 2006 sugli investimenti collettivi (LICol) è attribuito agli investitori in funzione delle loro quote; ne
 sono eccettuati gli investimenti collettivi di capitale con possesso fondiario diretto.
-3…14
+3…15
 Società commerciali estere e altre comunità di
 persone estere senza personalità giuridica
 Art. 10
@@ -212,27 +216,28 @@ ereditarie, compresi gli anticipi ereditari.
 2Il coniuge superstite risponde fino a concorrenza della quota ereditaria e della parte di aumento o
 di beni comuni che, in virtu del regime dei beni, riceve in più della sua quotaparte legale secondo il
 diritto svizzero.
-2bisIl partner registrato superstite risponde fino a concorrenza della quota ereditaria e dell’importo
-che riceve in virtù di una convenzione patrimoniale ai sensi dell’art. 25 cpv. 1 della legge del 18
-15
-giugno 2004 sull’unione domestica registrata.
-9
+
+10
 
 Cpv. introdotto dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
 Nota marginale modificata dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 582.
-11
-Cpv. introdotto dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 582.
 12
-Nota marginale modificata dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84.
+Cpv. introdotto dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 582.
 13
+Nota marginale modificata dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84.
+14
 Art. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84; precedente modifica: BU
 2001, 8.
-14
+15
 Cpv. abrogato dalla L 18.12.2012; in vigore dal 1.1.2013 - BU 2013, 80.
-10
+11
 
+2bisIl partner registrato superstite risponde fino a concorrenza della quota ereditaria e dell’importo
+
+che riceve in virtù di una convenzione patrimoniale ai sensi dell’art. 25 cpv. 1 della legge del 18
+16
+giugno 2004 sull’unione domestica registrata.
 3Su richiesta dell’autorità fiscale, gli eredi sono tenuti a designare un rappresentante comune
-
 residente in Svizzera. In caso contrario l’autorità fiscale procede alla designazione d’ufficio.
 Responsabilità dei coniugi e
 responsabilità solidale
@@ -249,10 +254,13 @@ a) i figli soggetti all’autorità parentale, fino a concorrenza della loro quo
 complessiva;
 b) i soci, domiciliati in Svizzera, di società semplici, in nome collettivo o in accomandita fino a
 concorrenza della loro quota sociale, per le imposte dovute da soci domiciliati all’estero;
-c) i compratori o i venditori di immobili siti nel Cantone fino a concorrenza del 3 per cento del
-prezzo di acquisto, per le imposte dovute da un mediatore senza domicilio fiscale in Svizzera
-16
-(art. 4 cpv. 1 lett. g) per l’attività mediatrice prestata al compratore o venditore;
+c) i compratori e i venditori di immobili siti nel Cantone fino a concorrenza del 3 per cento del
+prezzo di acquisto, per le imposte dovute da:
+- un commerciante di immobili senza domicilio fiscale in Svizzera per l’attività di commercio
+di immobili siti nel Cantone (art. 3 cpv. 1 lett. d);
+- un mediatore senza domicilio fiscale in Svizzera che funge da intermediario in operazioni
+17
+immobiliari riguardanti immobili siti nel Cantone (art. 4 cpv. 1 lett. g);
 d) le persone incaricate della liquidazione d’imprese o stabilimenti d’impresa siti nel Cantone,
 dell’alienazione o della realizzazione di fondi siti nel Cantone, nonché di crediti garantiti con
 tali fondi, fino a concorrenza del ricavo netto ove il contribuente non abbia domicilio fiscale in
@@ -265,7 +273,7 @@ responsabilità quando il responsabile prova di aver usato la diligenza imposta 
 determinate secondo le norme procedurali relative alla tassazione ed al riparto intercomunale.
 Sono pure dati i rimedi giuridici degli articoli da 206 a 208 e da 227 a 231.
 Imposizione globale secondo il dispendio
-17
+18
 1Le persone fisiche hanno il diritto di pagare, invece dell’imposta sul reddito,
 Art. 13
 un’imposta calcolata sul dispendio se:
@@ -288,7 +296,18 @@ vitto e l’alloggio al luogo di dimora ai sensi dell’articolo 2.
 5Oltre all’imposta sul reddito, è percepita un’imposta che sostituisce l’imposta sulla sostanza. La
 sostanza imponibile ammonta a 5 volte l’importo stabilito al capoverso 3 e, in ogni caso, deve
 corrispondere ad almeno la sostanza determinata in base al capoverso 6.
+
+16
+
+Cpv. introdotto dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 582.
+Lett. modificata dalla L 8.11.2016; in vigore dal 1.1.2017 - BU 2016, 529; precedente modifica: BU
+2001, 8.
+18
+Art. modificato dalla L 2.11.2015; in vigore dal 1.1.2016 - BU 2015, 571.
+17
+
 6L’imposta secondo il dispendio deve essere almeno equivalente alla somma delle imposte sul
+
 reddito e sulla sostanza calcolate secondo le tariffe ordinarie sull’insieme degli elementi lordi
 seguenti:
 a) sostanza immobiliare situata in Ticino e relativi proventi;
@@ -297,17 +316,7 @@ c) capitale mobiliare di fonte svizzera, inclusi i crediti garantiti da pegno im
 proventi;
 d) diritti d’autore, brevetti e diritti analoghi esercitati in Svizzera e relativi proventi;
 e) assegni di quiescenza, rendite e pensioni di fonte svizzera;
-15
-
-Cpv. introdotto dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 582.
-Lett. modificata dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
-17
-Art. modificato dalla L 2.11.2015; in vigore dal 1.1.2016 - BU 2015, 571.
-16
-
-f)
-
-proventi per i quali il contribuente pretende uno sgravio totale o parziale da imposte estere in
+f) proventi per i quali il contribuente pretende uno sgravio totale o parziale da imposte estere in
 virtù di una convenzione conclusa dalla Svizzera per evitare la doppia imposizione.
 7In caso di proventi sgravati dalle imposte nello Stato dal quale essi provengono e imponibili in
 Svizzera, singolarmente o congiuntamente ad altri proventi, all’aliquota applicabile al reddito
@@ -322,7 +331,7 @@ Esenzioni
 1Le persone beneficiarie di esenzioni fiscali di cui all’articolo 2 capoverso 2 della legge
 Art. 14
 del 22 giugno 2007 sullo Stato ospite sono esentate dall’imposta nella misura prevista dal diritto
-18
+19
 federale.
 2In caso di assoggettamento parziale si applica l’articolo 6.
 TITOLO II
@@ -336,27 +345,41 @@ Art. 15
 l’alloggio, come anche i prodotti e le merci prelevati dal contribuente nella propria azienda e
 destinati al consumo personale; essi sono valutati al valore di mercato.
 3Gli utili in capitale conseguiti nella realizzazione di sostanza privata sono esenti da imposta. Sono
-19
-riservate le disposizioni concernenti l’imposizione degli utili immobiliari (art. 123-140).
-Reddito da attività dipendente
 20
+riservate le disposizioni concernenti l’imposizione degli utili immobiliari (art. 123-139).
+Reddito da attività dipendente
+21
 1. Principio
 1Sono imponibili tutti i proventi di un’attività dipendente, retta dal diritto privato o
 Art. 16
 pubblico, compresi i proventi accessori, quali indennità per prestazioni straordinarie, provvigioni,
 assegni, premi di anzianità, gratificazioni, mance, tantièmes, vantaggi valutabili in denaro risultanti
-21
+22
 da partecipazioni di collaboratore e altri vantaggi valutabili in denaro.
 2Le liquidazioni in capitale provenienti da istituzioni previdenziali in rapporto con l’attività
 dipendente come anche analoghi versamenti in capitale del datore di lavoro sono imponibili
 secondo le disposizioni dell’articolo 38.
 3Le spese di formazione e di perfezionamento professionali sostenute dal datore di lavoro,
 comprese le spese di riqualificazione, non costituiscono in nessun caso vantaggi valutabili in
-22
+23
 denaro ai sensi del capoverso 1.
+
+19
+
+Cpv. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84.
+Cpv. modificato dalla L 20.9.2016; in vigore dal 1.1.2017 - BU 2016, 451; precedente modifica: BU
+2002, 224.
+21
+Nota marginale modificata dalla L 18.12.2012; in vigore dal 1.1.2013 - BU 2013, 80.
+22
+Cpv. modificato dalla L 18.12.2012; in vigore dal 1.1.2013 - BU 2013, 80.
+23
+Cpv. introdotto dalla L 22.9.2015; in vigore dal 1.1.2016 - BU 2015, 505.
+20
+
 2. Partecipazioni di collaboratore
 a) In generale
-23
+24
 Art. 16a 1Sono considerate partecipazioni vere e proprie di collaboratore:
 a) le azioni, i buoni di godimento, i buoni di partecipazione, le quote di società cooperative o
 partecipazioni di altro genere che il datore di lavoro, la sua società madre o un’altra società
@@ -366,25 +389,9 @@ b) le opzioni per l’acquisto di partecipazioni di cui alla lettera a.
 contanti.
 b) Proventi di partecipazioni vere e
 proprie di collaboratore
-24
+25
 Art. 16b 1I vantaggi valutabili in denaro risultanti da partecipazioni vere e proprie di
 collaboratore, ad eccezione di quelli risultanti da opzioni bloccate o non quotate in borsa, sono
-18
-
-Cpv. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84.
-Cpv. introdotto dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
-20
-Nota marginale modificata dalla L 18.12.2012; in vigore dal 1.1.2013 - BU 2013, 80.
-21
-Cpv. modificato dalla L 18.12.2012; in vigore dal 1.1.2013 - BU 2013, 80.
-22
-Cpv. introdotto dalla L 22.9.2015; in vigore dal 1.1.2016 - BU 2015, 505.
-23
-Art. introdotto dalla L 18.12.2012; in vigore dal 1.1.2013 - BU 2013, 80.
-24
-Art. introdotto dalla L 18.12.2012; in vigore dal 1.1.2013 - BU 2013, 80.
-19
-
 imponibili al momento dell’acquisto come reddito da attività lucrativa dipendente. La prestazione
 imponibile corrisponde al valore venale della partecipazione diminuito di un eventuale prezzo
 d’acquisto.
@@ -397,11 +404,11 @@ corrisponde al valore venale dell’azione al momento dell’esercizio, diminuit
 esercizio.
 c) Proventi di partecipazioni improprie
 di collaboratore
-25
+26
 Art. 16c I vantaggi valutabili in denaro risultanti da partecipazioni improprie di collaboratore
 sono imponibili al momento in cui si realizzano.
 d) Imposizione proporzionale
-26
+27
 Art. 16d Se il contribuente non aveva domicilio o dimora fiscale in Svizzera durante l’intero
 periodo tra l’acquisto e la nascita del diritto d’esercizio delle opzioni di collaboratore bloccate (art.
 16b cpv. 3), i vantaggi valutabili in denaro risultanti da tali opzioni sono imponibili
@@ -419,23 +426,41 @@ d’impresa siti all’estero è equiparato all’alienazione. La sostanza comme
 valori patrimoniali che servono integralmente o in modo preponderante all’attività lucrativa
 indipendente; lo stesso dicasi delle partecipazioni di almeno il 20 per cento al capitale azionario o
 al capitale sociale di una società di capitali o di una società cooperativa, purché il proprietario le
-27
+28
 dichiari come sostanza commerciale al momento del loro acquisto. Rimane salvo l’articolo 17b.
 3Gli utili conseguiti mediante alienazione, realizzazione o rivalutazione contabile di immobili sono
 imponibili fino a concorrenza delle spese d’investimento.
 4L’articolo 67 si applica per analogia ai contribuenti che tengono una contabilità in buona e debita
 forma.
 2. Fattispecie che giustificano un differimento
-28
+29
 Art. 17a 1L’affitto di un’azienda commerciale è considerato trasferimento nella sostanza privata
 solo su domanda del contribuente.
+
+24
+
+Art. introdotto dalla L 18.12.2012; in vigore dal 1.1.2013 - BU 2013, 80.
+Art. introdotto dalla L 18.12.2012; in vigore dal 1.1.2013 - BU 2013, 80.
+26
+Art. introdotto dalla L 18.12.2012; in vigore dal 1.1.2013 - BU 2013, 80.
+27
+Art. introdotto dalla L 18.12.2012; in vigore dal 1.1.2013 - BU 2013, 80.
+28
+Cpv. modificato dalla L 17.12.2008; in vigore dal 1.1.2010 - BU 2009, 84; precedente modifica: BU
+2001, 8.
+29
+Art. reintrodotto dalla L 17.12.2008; in vigore dal 1.1.2011 - BU 2009, 84; precedente modifica: BU
+2009, 84.
+25
+
 2Se in caso di divisione ereditaria l’azienda commerciale non è proseguita da tutti gli eredi, su
+
 domanda degli eredi che riprendono l’azienda l’imposizione delle riserve occulte è differita sino al
 momento della loro realizzazione, purché la ripresa avvenga ai valori fino a quel momento
 determinanti ai fini dell’imposta sul reddito.
 3. Imposizione parziale dei proventi da
 partecipazioni della sostanza commerciale
-29
+30
 Art. 17b 1I dividendi, le quote di utili, le eccedenze di liquidazione come pure le prestazioni valutabili
 in denaro provenienti da azioni, quote in società a garanzia limitata o in società cooperative e buoni di
 partecipazione, nonché gli utili conseguiti con l’alienazione di tali diritti di partecipazione sono imponibili
@@ -445,24 +470,10 @@ società cooperativa.
 2L’imposizione parziale degli utili conseguiti con l’alienazione è concessa soltanto se i diritti di
 partecipazione alienati erano, per almeno un anno, di proprietà del contribuente o dell’impresa di
 persone.
-25
-
-Art. introdotto dalla L 18.12.2012; in vigore dal 1.1.2013 - BU 2013, 80.
-Art. introdotto dalla L 18.12.2012; in vigore dal 1.1.2013 - BU 2013, 80.
-27
-Cpv. modificato dalla L 17.12.2008; in vigore dal 1.1.2010 - BU 2009, 84; precedente modifica: BU
-2001, 8.
-28
-Art. reintrodotto dalla L 17.12.2008; in vigore dal 1.1.2011 - BU 2009, 84; precedente modifica: BU
-2009, 84.
-29
-Art. introdotto dalla L 17.12.2008; in vigore dal 1.1.2010 - BU 2009, 84.
-26
-
-30
+31
 
 4. Ristrutturazioni
-31
+32
 1Le riserve occulte di un’impresa di persone (ditta individuale, società di persone) non
 Art. 18
 sono imponibili nell’ambito di ristrutturazioni, in particolare in caso di fusione, di scissione o di
@@ -479,9 +490,9 @@ al valore fiscalmente determinante del capitale proprio trasferito; la persona g
 caso far valere corrispondenti riserve occulte già tassate come utili.
 3I capoversi 1 e 2 si applicano per analogia alle imprese in mano comune.
 Reddito da sostanza mobiliare
-32
-1. Principio
 33
+1. Principio
+34
 1Sono imponibili i redditi da sostanza mobiliare, segnatamente:
 Art. 19
 a) gli interessi su averi, compresi quelli versati da assicurazioni riscattabili di capitali con premio
@@ -489,14 +500,14 @@ unico in caso di sopravvivenza o di riscatto, a meno che queste assicurazioni di
 servano alla previdenza. Si considera che serva alla previdenza il pagamento della
 prestazione assicurativa a partire dal momento in cui l’assicurato ha compiuto i 60 anni sulla
 base di un rapporto contrattuale che è durato almeno cinque anni ed è stato istituito prima del
-34
+35
 compimento dei 66 anni. In questo caso la prestazione è esente da imposte;
 b) il reddito proveniente dall’alienazione o dal rimborso di obbligazioni preponderantemente a
 interesse unico (obbligazioni a interesse globale, obbligazioni a cedola zero) versato al
 portatore;
 c) i dividendi, le quote di utili, le eccedenze di liquidazione come pure i vantaggi valutabili in
 denaro risultanti da partecipazioni di qualsiasi genere (comprese le azioni gratuite, gli aumenti
-35
+36
 gratuiti del valore nominale ecc.). In caso di vendita di diritti di partecipazione alla società di
 capitali o alla società cooperativa che li ha emessi, conformemente all’articolo 4a della legge
 federale del 13 ottobre 1965 sull’imposta preventiva (LIP), l’eccedenza di liquidazione è
@@ -507,7 +518,26 @@ e) i proventi da quote di partecipazione a investimenti collettivi di capitale c
 diretto (art. 59 cpv. 2), nella misura in cui la totalità dei proventi supera i proventi del possesso
 fondiario diretto;
 f) i proventi da beni immateriali.
+30
+
+Art. introdotto dalla L 17.12.2008; in vigore dal 1.1.2010 - BU 2009, 84.
+Nota marginale modificata dalla L 17.12.2008; in vigore dal 1.1.2010 - BU 2009, 84; precedente
+modifica: BU 2007, 45.
+32
+Art. modificato dalla L 13.12.2006; in vigore dal 1.1.2007 - BU 2007, 45.
+33
+Nota marginale modificata dalla L 13.12.2006; in vigore dal 1.1.2007 - BU 2007, 45.
+34
+Art. modificato dalla L 17.12.2008; in vigore dal 1.1.2010 - BU 2009, 84; precedenti modifiche: BU
+2001, 8; BU 2009, 84.
+35
+Lett. modificata dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
+36
+Lett. modificata dalla L 18.12.2012; in vigore dal 1.1.2013 - BU 2013, 80.
+31
+
 1bisI dividendi, le quote di utili, le eccedenze di liquidazione come pure le prestazioni valutabili in
+
 denaro provenienti da azioni, quote in società a garanzia limitata o in società cooperative e buoni
 di partecipazione (comprese le azioni gratuite, gli aumenti gratuiti del valore nominale e simili)
 sono imponibili in ragione del 60 per cento se questi diritti di partecipazione rappresentano almeno
@@ -517,35 +547,13 @@ cooperativa.
 che i diritti patrimoniali appartengano alla sostanza privata del contribuente.
 3Il rimborso degli apporti, dell’aggio e dei pagamenti suppletivi forniti dai titolari dei diritti di
 partecipazione dopo il 31 dicembre 1996 è trattato in modo identico al rimborso del capitale
-36
+37
 azionario o sociale.
 2. Casi speciali
-37
+38
 Art. 19a 1È considerato reddito da sostanza mobiliare ai sensi dell’articolo 19 capoverso 1
 lettera c) anche:
-30
-
-Nota marginale modificata dalla L 17.12.2008; in vigore dal 1.1.2010 - BU 2009, 84; precedente
-modifica: BU 2007, 45.
-31
-Art. modificato dalla L 13.12.2006; in vigore dal 1.1.2007 - BU 2007, 45.
-32
-Nota marginale modificata dalla L 13.12.2006; in vigore dal 1.1.2007 - BU 2007, 45.
-33
-Art. modificato dalla L 17.12.2008; in vigore dal 1.1.2010 - BU 2009, 84; precedenti modifiche: BU
-2001, 8; BU 2009, 84.
-34
-Lett. modificata dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
-35
-Lett. modificata dalla L 18.12.2012; in vigore dal 1.1.2013 - BU 2013, 80.
-36
-Cpv. introdotto dalla L 17.12.2008; in vigore dal 1.1.2011 - BU 2009, 84.
-37
-Art. introdotto dalla L 13.12.2006; in vigore dal 1.1.2007 - BU 2007, 45.
-
-a)
-
-il ricavo della vendita di una partecipazione del 20 per cento almeno al capitale azionario o
+a) il ricavo della vendita di una partecipazione del 20 per cento almeno al capitale azionario o
 sociale di una società di capitali o di una società cooperativa, con trasferimento dal patrimonio
 privato al patrimonio commerciale di un’altra persona fisica o di una persona giuridica,
 sempre che nei cinque anni dopo la vendita venga distribuita, con la collaborazione del
@@ -574,10 +582,10 @@ c) i proventi da contratti di superficie;
 d) i proventi dall’estrazione di ghiaia, sabbia o altri elementi costitutivi del suolo.
 2Il valore locativo, tenuto conto della promozione dell’accesso alla proprietà e della previdenza
 personale, è stabilito al 60 - 70 per cento del valore di mercato delle pigioni. Per il suo calcolo è
-38
+39
 possibile considerare in modo adeguato il valore della stima ufficiale.
 3La riduzione di cui al capoverso 2 non è ammessa per gli immobili utilizzati prevalentemente a
-39
+40
 scopo di vacanza.
 Redditi da fonti previdenziali
 1Sono imponibili tutti i proventi dall’assicurazione vecchiaia, superstiti e invalidità,
@@ -587,77 +595,83 @@ vincolata, comprese le liquidazioni in capitale e il rimborso dei versamenti, pr
 2I proventi dalla previdenza professionale comprendono segnatamente le prestazioni delle casse
 previdenziali, delle assicurazioni di risparmio e di gruppo, come anche le polizze di libero
 passaggio.
-3Le rendite vitalizie e i proventi da vitalizi sono imponibili nella misura del 40 per cento. 40
+3Le rendite vitalizie e i proventi da vitalizi sono imponibili nella misura del 40 per cento. 41
 4E’ riservato l’articolo 23 lettera b).
 Altri redditi
 Art. 22
 Sono parimenti imponibili:
 a) qualsiasi provento sostitutivo di provento da attività lucrativa;
-b) le somme uniche o periodiche versate in seguito a decesso, danno corporale permanente o
-pregiudizio durevole della salute;
-c) gli indennizzi per la cessazione o il mancato esercizio di un’attività;
-d) gli indennizzi per il mancato esercizio di un diritto;
+37
+
+Cpv. introdotto dalla L 17.12.2008; in vigore dal 1.1.2011 - BU 2009, 84.
+Art. introdotto dalla L 13.12.2006; in vigore dal 1.1.2007 - BU 2007, 45.
+39
+Cpv. modificato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
+40
+Cpv. introdotto dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84.
 41
-e) le singole vincite da lotterie e da manifestazioni analoghe che superano i 1’000 franchi;
-f) gli alimenti percepiti dal contribuente in caso di divorzio o separazione legale o di fatto,
+Cpv. modificato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
+38
+
+b)
+c)
+d)
+e)
+f)
+
+le somme uniche o periodiche versate in seguito a decesso, danno corporale permanente o
+pregiudizio durevole della salute;
+gli indennizzi per la cessazione o il mancato esercizio di un’attività;
+gli indennizzi per il mancato esercizio di un diritto;
+42
+le singole vincite da lotterie e da manifestazioni analoghe che superano i 1’000 franchi;
+gli alimenti percepiti dal contribuente in caso di divorzio o separazione legale o di fatto,
 nonché gli alimenti percepiti da un genitore per i figli sotto la sua autorità parentale.
 CAPITOLO II
 Redditi esenti
+
 Redditi esenti
 Art. 23
 Sono esenti da imposta:
 a) l’incremento patrimoniale derivante da eredità, legato, donazione o liquidazione del regime
 matrimoniale;
-
-38
-
-Cpv. modificato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
-Cpv. introdotto dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84.
-40
-Cpv. modificato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
-41
-Lett. modificata dalla L 2.11.2015; in vigore dal 1.1.2016 - BU 2015, 568.
-39
-
-l’incremento patrimoniale derivante da assicurazioni private di capitali, soggette a riscatto,
+b) l’incremento patrimoniale derivante da assicurazioni private di capitali, soggette a riscatto,
 eccettuate quelle da polizze di libero passaggio; è riservato l’articolo 19 capoverso 1 lettera
 a);
 c) i pagamenti in capitale versati dal datore di lavoro o da un’istituzione di previdenza
 professionale in occasione di un cambiamento di impiego, a condizione che il beneficiario li
-42
+43
 trasferisca nel termine di un anno ad un’altra istituzione di previdenza professionale;
 d) i sussidi d’assistenza provenienti da fondi pubblici o privati, compresi gli assegni integrativi e
 di prima infanzia, le allocazioni per grandi invalidi e le somme percepite per conseguire un
-43
+44
 titolo di studio o professionale;
 e) le prestazioni versate in adempimento di un obbligo fondato sul diritto di famiglia, eccettuati gli
 alimenti di cui all’articolo 22 lettera f);
 f) il soldo del servizio militare e civile, nonché l’importo giornaliero per le piccole spese versato
-44
+45
 nel servizio civile;
 fbis) il soldo dei pompieri di milizia sino a concorrenza di un importo di 5000.-- franchi all’anno per
 prestazioni in relazione all’adempimento dei compiti fondamentali dei pompieri (esercitazioni,
 servizi di picchetto, corsi, ispezioni e interventi effettivi per salvataggi, lotta contro gli incendi,
 lotta contro i sinistri in generale e contro i sinistri causati da elementi naturali e simili); sono
 eccettuati gli importi forfettari per i quadri, le indennità di funzione, le indennità per i lavori
-45
+46
 amministrativi e le indennità per prestazioni volontarie fornite dai pompieri;
 g) i versamenti a titolo di riparazione morale;
 h) i proventi ricevuti in virtu della legislazione federale sulle prestazioni complementari
 all’assicurazione per la vecchiaia, i superstiti e l’invalidità;
 i)
 i guadagni dei giochi d’azzardo nelle case da gioco ai sensi della legge federale del 18
-46
-dicembre 1998 sulle case da gioco;
 47
+dicembre 1998 sulle case da gioco;
+48
 j)
 le singole vincite da lotterie e da manifestazioni analoghe che non superano i 1’000 franchi.
-b)
-
 CAPITOLO III
 Determinazione del reddito netto
 Norma generale
-48
+49
 Art. 24
 Il reddito netto corrisponde ai proventi lordi imponibili meno le spese di acquisizione e
 le deduzioni generali di cui agli articoli 25-32a.
@@ -667,11 +681,36 @@ Art. 25
 a) le spese di trasporto necessarie dal domicilio al luogo di lavoro;
 b) le spese supplementari necessarie per pasti fuori domicilio o in caso di lavoro a turni;
 c) le altre spese necessarie per l’esercizio della professione; è fatto salvo l’articolo 32,
-49
-capoverso 1, lettera n).
 50
-d) …;
-2Per le spese professionali secondo il capoverso 1 lettere a) - c) sono stabilite deduzioni
+capoverso 1, lettera n);
+51
+d) …
+
+42
+
+Lett. modificata dalla L 2.11.2015; in vigore dal 1.1.2016 - BU 2015, 568.
+Lett. modificata dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
+44
+Lett. modificata dalla L 9.11.2004; in vigore dal 1.1.2005 - BU 2004, 484.
+45
+Lett. modificata dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
+46
+Lett. introdotta dalla L 18.12.2012; in vigore dal 1.1.2013 - BU 2013, 80.
+47
+Lett. introdotta dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
+48
+Lett. introdotta dalla L 2.11.2015; in vigore dal 1.1.2016 - BU 2015, 568.
+49
+Art. modificato dalla L 18.12.2013; in vigore dal 1.1.2014 - BU 2014, 99.
+50
+Lett. modificata dalla L 22.9.2015; in vigore dal 1.1.2016 - BU 2015, 505.
+51
+Lett. abrogata dalla L 22.9.2015; in vigore dal 1.1.2016 - BU 2015, 505.
+43
+
+2Per
+
+le spese professionali secondo il capoverso 1 lettere a) - c) sono stabilite deduzioni
 complessive entro i limiti fissati dal Consiglio di Stato.
 Attività lucrativa indipendente
 1. In generale
@@ -684,39 +723,14 @@ b) le perdite effettive sul patrimonio aziendale, se sono state allibrate;
 c) i versamenti a istituzioni previdenziali in favore del personale, a condizione che sia esclusa
 qualsiasi utilizzazione contraria allo scopo;
 d) gli interessi su debiti commerciali come pure gli interessi versati sulle partecipazioni ai sensi
-51
+52
 dell’articolo 17 capoverso 2;
 e) le spese di formazione e perfezionamento professionali del personale, comprese le spese di
-52
-riqualificazione.
-42
-
-Lett. modificata dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
-Lett. modificata dalla L 9.11.2004; in vigore dal 1.1.2005 - BU 2004, 484.
-44
-Lett. modificata dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
-45
-Lett. introdotta dalla L 18.12.2012; in vigore dal 1.1.2013 - BU 2013, 80.
-46
-Lett. introdotta dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
-47
-Lett. introdotta dalla L 2.11.2015; in vigore dal 1.1.2016 - BU 2015, 568.
-48
-Art. modificato dalla L 18.12.2013; in vigore dal 1.1.2014 - BU 2014, 99.
-49
-Lett. modificata dalla L 22.9.2015; in vigore dal 1.1.2016 - BU 2015, 505.
-50
-Lett. abrogata dalla L 22.9.2015; in vigore dal 1.1.2016 - BU 2015, 505.
-51
-Lett. introdotta dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
-43
-
-3Non sono deducibili i versamenti di retribuzioni corruttive ai sensi del diritto penale svizzero fatti a
-
-pubblici ufficiali svizzeri o stranieri.
-
 53
-
+riqualificazione.
+3Non sono deducibili i versamenti di retribuzioni corruttive ai sensi del diritto penale svizzero fatti a
+54
+pubblici ufficiali svizzeri o stranieri.
 2. Ammortamenti
 1Gli ammortamenti sugli attivi, giustificati dall’uso commerciale, sono ammessi nella
 Art. 27
@@ -724,7 +738,7 @@ misura in cui sono stati contabilizzati o, in mancanza di contabilità commercia
 speciali tabelle di ammortamento.
 2In generale gli ammortamenti sono calcolati in funzione del valore effettivo dei singoli elementi
 patrimoniali oppure sono ripartiti in funzione della durata probabile dell’utilizzazione dei singoli
-54
+55
 elementi.
 3Gli ammortamenti su attivi rivalutati per compensare perdite sono ammessi unicamente se le
 rivalutazioni erano autorizzate dal diritto commerciale e le perdite potevano essere dedotte al
@@ -737,13 +751,13 @@ b) i rischi di perdite su attivi del patrimonio circolante, segnatamente sulle m
 c) gli altri rischi di perdite imminenti dell’esercizio.
 2Gli accantonamenti ammessi negli anni precedenti sono aggiunti al reddito aziendale imponibile
 nella misura in cui non sono più giustificati.
-55
+56
 
 4. Sostituzione di beni
 1In caso di sostituzione di immobilizzi necessari all’azienda, le riserve occulte possono
 Art. 29
 essere trasferite su beni sostitutivi se questi beni sono parimenti necessari all’azienda e sono
-56
+57
 situati in Svizzera. Rimane salva l’imposizione in caso di sostituzione di immobili con beni mobili.
 2Se la sostituzione non avviene nel corso dello stesso esercizio, è ammessa la costituzione di un
 accantonamento pari all’ammontare delle riserve occulte. Tale accantonamento deve essere
@@ -753,7 +767,7 @@ mediante accreditamento nel conto profitti e perdite.
 in particolare esclusi gli elementi patrimoniali utilizzati unicamente per il loro valore di
 collocamento o il loro reddito.
 5. Deduzione delle perdite
-57
+58
 1Le perdite dei sette esercizi commerciali che precedono il periodo fiscale (art. 50)
 Art. 30
 sono dedotte, a condizione che non se ne sia potuto tenere conto al momento del calcolo del
@@ -761,7 +775,26 @@ reddito imponibile di tali anni.
 2Le perdite di esercizi precedenti che non hanno ancora potuto essere dedotte dal reddito
 possono essere imputate sulle prestazioni di terzi destinate ad equilibrare un bilancio deficitario
 nell’ambito di un risanamento.
+52
+
+Lett. introdotta dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
+Lett. introdotta dalla L 22.9.2015; in vigore dal 1.1.2016 - BU 2015, 505.
+54
+Cpv. introdotto dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
+55
+Cfr. DL conc. la concessione di ammortamenti accelerati per nuovi investimenti del 13.11.1996 - BU
+1996, 500 e modifica del 21.2.2005 - BU 2005, 149; precedente modifica: BU 2001, 29 (RL 10.2.1.1.2).
+56
+Nota marginale modificata dalla L 17.12.2008; in vigore dal 1.1.2011 - BU 2009, 84.
+57
+Cpv. modificato dalla L 17.12.2008; in vigore dal 1.1.2011 - BU 2009, 84; precedente modifica: BU
+2001, 8.
+58
+Art. modificato dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
+53
+
 3I capoversi 1 e 2 si applicano anche in caso di trasferimento del domicilio fiscale o di uno
+
 stabilimento d’impresa all’interno della Svizzera.
 Deduzioni sui proventi della sostanza
 1Il contribuente che possiede beni mobili privati può dedurre i costi di amministrazione
@@ -774,29 +807,11 @@ di energia e alla protezione dell’ambiente sono assimilati alle spese di manut
 stabilita per l’imposta federale diretta.
 3Sono inoltre deducibili le spese per lavori di cura dei beni culturali protetti che il contribuente ha
 intrapreso in virtù di disposizioni legali, d'intesa con le autorità o su loro ordine, a condizione che
-58
+59
 tali lavori siano sussidiabili e nella misura in cui la spesa non è coperta da sussidi .
 4Invece della somma effettiva delle spese e dei premi concernenti i beni immobili privati, il
 contribuente può avvalersi di una deduzione complessiva nei limiti fissati dal Consiglio di Stato.
-52
-
-Lett. introdotta dalla L 22.9.2015; in vigore dal 1.1.2016 - BU 2015, 505.
-Cpv. introdotto dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
-54
-Cfr. DL conc. la concessione di ammortamenti accelerati per nuovi investimenti del 13.11.1996 - BU
-1996, 500 e modifica del 21.2.2005 - BU 2005, 149; precedente modifica: BU 2001, 29 (RL 10.2.1.1.2).
-55
-Nota marginale modificata dalla L 17.12.2008; in vigore dal 1.1.2011 - BU 2009, 84.
-56
-Cpv. modificato dalla L 17.12.2008; in vigore dal 1.1.2011 - BU 2009, 84; precedente modifica: BU
-2001, 8.
-57
-Art. modificato dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
-58
-Cpv. modificato dalla L 13.5.1997; in vigore dal 1.11.1997 - BU 1997, 498.
-53
-
-59
+60
 
 Deduzioni generali
 1Sono dedotti dai proventi:
@@ -806,15 +821,15 @@ virtù degli articoli 19, 19a e 20 e di ulteriori 50’000.-- franchi. Non sono 
 sui mutui che una società di capitali concede a una persona fisica che detiene una
 partecipazione determinante al suo capitale o ad altre persone fisiche che le sono altrimenti
 prossime a condizioni che si scostano notevolmente da quelle usuali nelle relazioni d’affari
-60
-con terzi;
 61
+con terzi;
+62
 b) il 40 per cento delle rendite vitalizie e dei vitalizi versati, nonché gli oneri permanenti;
 c) gli alimenti versati al coniuge divorziato o separato legalmente o di fatto nonché gli alimenti
 versati a un genitore per i figli sotto la sua autorità parentale, escluse tuttavia le prestazioni
 versate in virtù di un obbligo di mantenimento o di assistenza fondato sul diritto di famiglia;
 d) i versamenti, premi e contributi legali, statutari o regolamentari all’assicurazione vecchiaia,
-62
+63
 superstiti e invalidità, nonché a istituzioni di previdenza professionale;
 e) i versamenti, premi e contributi per acquisire diritti contrattuali in forme riconosciute della
 previdenza individuale vincolata ai sensi e nei limiti dell’articolo 82 della Legge federale sulla
@@ -828,25 +843,51 @@ somma globale di 10’500.– franchi per i coniugi che vivono in comunione dome
 5’200.– franchi per gli altri contribuenti; per i contribuenti che non versano contributi alle
 istituzioni di previdenza professionale e a forme riconosciute della previdenza individuale
 vincolata queste somme sono aumentate di 4’300.– franchi per i coniugi che vivono in
-63
-comunione domestica e di 2’200.– franchi per gli altri contribuenti;
 64
-h) …;
+comunione domestica e di 2’200.– franchi per gli altri contribuenti;
 65
+h) …;
+66
 i)
 …;
 l)
 le spese per disabilità del contribuente o delle persone disabili ai sensi della legge del 13
 dicembre 2002 sui disabili al cui sostentamento egli provvede, quando tali spese sono
-66
+67
 sopportate dal contribuente medesimo;
 m) fino a concorrenza di un importo di 10'100.-- franchi, i contributi dei membri e i versamenti ai
 partiti:
+
+59
+
+Cpv. modificato dalla L 13.5.1997; in vigore dal 1.11.1997 - BU 1997, 498.
+Nota marginale modificata dal DE 20.12.2011; in vigore dal 1.1.2012 - BU 2011, 605; precedente
+modifica: BU 2009, 84.
+61
+Lett. modificata dalla L 17.12.2008; in vigore dal 1.1.2011 - BU 2009, 84; precedente modifica: BU
+2001, 8.
+62
+Lett. modificata dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
+63
+Lett. modificata dalla L 19.6.2006; in vigore dal 1.1.2005 - BU 2006, 295.
+64
+Lett. modificata dal DE 20.12.2011; in vigore dal 1.1.2012 - BU 2011, 605; precedenti modifiche: BU
+1998, 351; BU 2001, 8; BU 2002, 224; BU 2004, 461; BU 2006, 541; BU 2007, 763; BU 2009, 12.
+65
+Lett. abrogata dalla L 18.12.2013; in vigore dal 1.1.2014 - BU 2014, 99; precedenti modifiche: BU
+2001, 8; BU 2006, 295; BU 2009, 84.
+66
+Lett. abrogata dalla L 2.11.2015; in vigore dal 1.1.2016 - BU 2015, 568; precedenti modifiche: BU
+2001, 8; 2006, 295.
+67
+Lett. introdotta dalla L 19.6.2006; in vigore dal 1.1.2005 - BU 2006, 295.
+60
+
 – iscritti nel registro dei partiti conformemente all’articolo 76a della legge federale del 17
 dicembre 1976 sui diritti politici,
 – rappresentati in un parlamento cantonale, o
 – che hanno ottenuto almeno il 3 per cento dei voti nell’ultima elezione di un parlamento
-67
+68
 cantonale;
 n) le spese di formazione e perfezionamento professionali, comprese le spese di
 riqualificazione, fino a concorrenza di una somma globale di 10’000.- CHF, purché il
@@ -854,47 +895,19 @@ contribuente:
 – abbia conseguito un diploma del livello secondario II conformemente al sistema educativo
 svizzero riconosciuto, oppure
 – abbia compiuto i 20 anni e non si tratti di costi di formazione sostenuti fino al
-68
+69
 conseguimento di un primo diploma del livello secondario II.
 2Se i coniugi vivono in comunione domestica, sono dedotti 7’700.-- franchi dal reddito lavorativo
 che uno dei coniugi consegue indipendentemente dalla professione, dal commercio o dall’impresa
-
-59
-
-Nota marginale modificata dal DE 20.12.2011; in vigore dal 1.1.2012 - BU 2011, 605; precedente
-modifica: BU 2009, 84.
-60
-Lett. modificata dalla L 17.12.2008; in vigore dal 1.1.2011 - BU 2009, 84; precedente modifica: BU
-2001, 8.
-61
-Lett. modificata dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
-62
-Lett. modificata dalla L 19.6.2006; in vigore dal 1.1.2005 - BU 2006, 295.
-63
-Lett. modificata dal DE 20.12.2011; in vigore dal 1.1.2012 - BU 2011, 605; precedenti modifiche: BU
-1998, 351; BU 2001, 8; BU 2002, 224; BU 2004, 461; BU 2006, 541; BU 2007, 763; BU 2009, 12.
-64
-Lett. abrogata dalla L 18.12.2013; in vigore dal 1.1.2014 - BU 2014, 99; precedenti modifiche: BU
-2001, 8; BU 2006, 295; BU 2009, 84.
-65
-Lett. abrogata dalla L 2.11.2015; in vigore dal 1.1.2016 - BU 2015, 568; precedenti modifiche: BU
-2001, 8; 2006, 295.
-66
-Lett. introdotta dalla L 19.6.2006; in vigore dal 1.1.2005 - BU 2006, 295.
-67
-Lett. introdotta dalla L 18.12.2012; in vigore dal 1.1.2013 - BU 2013, 80.
-68
-Lett. introdotta dalla L 22.9.2015; in vigore dal 1.1.2016 - BU 2015, 505.
-
 dell’altro; una deduzione analoga è concessa quando uno dei coniugi collabora in modo
-69
-determinante alla professione, al commercio o all’impresa dell’altro.
 70
-3…
+determinante alla professione, al commercio o all’impresa dell’altro.
 71
+3…
+72
 
 Cura dei figli da terzi
-72
+73
 Art. 32a Dal reddito sono deducibili le spese comprovate per la cura prestata da terzi a ogni
 figlio che non ha ancora compiuto i 14 anni e vive in comunione domestica con il contribuente che
 provvede al suo sostentamento, sempre che queste spese abbiano un nesso causale diretto con
@@ -905,13 +918,13 @@ inferiore o uguale a 80’000 franchi;
 b) 5’500 franchi se il provento imponibile, prima delle deduzioni di cui agli art. da 25 a 32, è
 superiore a 80’000 franchi.
 Spese di malattia e infortunio
-73
+74
 Art. 32b Sono dedotti dai proventi le spese per malattia e infortunio del contribuente o delle
 persone al cui sostentamento egli provvede, quando tali spese sono sopportate dal contribuente
 medesimo e superano il 5 per cento dei proventi imponibili, dopo le deduzioni di cui agli art. da 25
 a 32b.
 Prestazioni volontarie
-74
+75
 Art. 32c 1Sono dedotti dai proventi le prestazioni volontarie in contanti e in altri beni a persone
 giuridiche con sede in Svizzera che sono esentate dalle imposte in virtù del loro scopo pubblico o
 di utilità pubblica (art. 65 lett. f), sempre che tali prestazioni, durante l’anno fiscale, siano di almeno
@@ -930,46 +943,52 @@ Art. 33
 Gli altri costi e spese non possono essere dedotti, in particolare:
 a) le spese per il mantenimento del contribuente e della sua famiglia, nonché le spese private
 causate dalla posizione professionale del contribuente;
+
+68
+
+Lett. introdotta dalla L 18.12.2012; in vigore dal 1.1.2013 - BU 2013, 80.
+Lett. introdotta dalla L 22.9.2015; in vigore dal 1.1.2016 - BU 2015, 505.
+70
+Cpv. modificato dal DE 20.12.2011; in vigore dal 1.1.2012 - BU 2011, 605; precedenti modifiche: BU
+1998, 351; BU 2002, 224 e 311; BU 2006, 541; BU 2007, 763; BU 2009, 12.
+71
+Cpv. abrogato dalla L 2.11.2015; in vigore dal 1.1.2016 - BU 2015, 568; precedente modifica: BU
+2012, 215.
+72
+Nota marginale introdotta dalla L 2.11.2015; in vigore dal 1.1.2016 - BU 2015, 568.
+73
+Art. modificato dalla L 2.11.2015; in vigore dal 1.1.2016 - BU 2015, 568; precedente modifica: BU
+2014, 99.
+74
+Art. introdotto dalla L 2.11.2015; in vigore dal 1.1.2016 - BU 2015, 568.
 75
-b) …;
-c) le spese per l’estinzione di debiti;
-d) le spese di acquisto, di fabbricazione o di miglioria di beni patrimoniali;
-e) le imposte federali, cantonali e comunali sul reddito, sugli utili immobiliari e sulla sostanza,
+Art. introdotto dalla L 2.11.2015; in vigore dal 1.1.2016 - BU 2015, 567 e 568.
+69
+
+b)
+c)
+d)
+e)
+
+76
+
+…;
+le spese per l’estinzione di debiti;
+le spese di acquisto, di fabbricazione o di miglioria di beni patrimoniali;
+le imposte federali, cantonali e comunali sul reddito, sugli utili immobiliari e sulla sostanza,
 come anche le imposte estere analoghe.
 CAPITOLO IV
 Deduzioni sociali
+
 Deduzioni sociali
-76
+77
 1Sono dedotti dal reddito netto:
 Art. 34
 a) per ogni figlio minorenne, a tirocinio o agli studi fino al 28.mo anno di età, al cui
 sostentamento il contribuente provvede, 11’100.-- franchi; se i genitori sono tassati
-69
-
-Cpv. modificato dal DE 20.12.2011; in vigore dal 1.1.2012 - BU 2011, 605; precedenti modifiche: BU
-1998, 351; BU 2002, 224 e 311; BU 2006, 541; BU 2007, 763; BU 2009, 12.
-70
-Cpv. abrogato dalla L 2.11.2015; in vigore dal 1.1.2016 - BU 2015, 568; precedente modifica: BU
-2012, 215.
-71
-Nota marginale introdotta dalla L 2.11.2015; in vigore dal 1.1.2016 - BU 2015, 568.
-72
-Art. modificato dalla L 2.11.2015; in vigore dal 1.1.2016 - BU 2015, 568; precedente modifica: BU
-2014, 99.
-73
-Art. introdotto dalla L 2.11.2015; in vigore dal 1.1.2016 - BU 2015, 568.
-74
-Art. introdotto dalla L 2.11.2015; in vigore dal 1.1.2016 - BU 2015, 567 e 568.
-75
-Lett. abrogata dalla L 22.9.2015; in vigore dal 1.1.2016 - BU 2015, 505.
-76
-Art. modificato dal DE 23.12.2008; in vigore dal 1.1.2009 - BU 2009, 12; precedenti modifiche: BU
-1995, 411; BU 1998, 351; BU 2001, 8; BU 2002, 224; BU 2002, 311; BU 2004, 461; BU 2006, 541; BU
-2007, 763; BU 2008, 647.
-
 separatamente e se il figlio sottostà all’autorità parentale in comune e non sono versati
 alimenti secondo l’articolo 32 capoverso 1 lettera c, anche la deduzione per i figli è ripartita
-77
+78
 per metà;
 b) per ogni persona residente in Svizzera, totalmente o parzialmente incapace di esercitare
 un’attività lucrativa al cui sostentamento il contribuente provvede, comprovatamente, per un
@@ -979,7 +998,7 @@ già accordata la deduzione giusta la lettera a);
 c) per ogni figlio fino al 28.mo anno di età, al cui sostentamento il contribuente provvede, che
 frequenta una scuola o corsi di formazione, oltre al periodo dell’obbligo, un massimo di fr.
 13’400.–, secondo le modalità e nei limiti fissati dal Consiglio di Stato tenuto conto dei costi
-78 79
+79 80
 supplementari sopportati.
 2Dal reddito, al netto delle deduzioni di cui al capoverso 1 e tenuto conto dei redditi che
 sottostanno ad altre sovranità fiscali, dei contribuenti tassati per rendite AVS/AI (art. 21 cpv. 1)
@@ -1001,7 +1020,7 @@ determinazione delle aliquote esse sono prese interamente in considerazione.
 CAPITOLO V
 Calcolo dell’imposta
 Aliquote
-80
+81
 Art. 35
 
 1L’imposta annua sul reddito è calcolata per categorie in base alle seguenti aliquote:
@@ -1011,65 +1030,27 @@ Categorie
 fino
 da fr.
 da fr.
-da fr.
-da fr.
-da fr.
-da fr.
-da fr.
-da fr.
-da fr.
-da fr.
-da fr.
-da fr.
-da fr.
+76
 
 12’100
 16’800
-20’100
-25’100
-29’000
-38’300
-50’600
-55’900
-70’100
-87’800
-109’400
-218’700
-365’400
 
 Aliquotedi
 ogni
 categoria
 %
-a fr. 12’000
-a fr. 16’700
-a fr. 20’000
-a fr. 25’000
-a fr. 28’900
-a fr. 38’200
-a fr. 50’500
-a fr. 55’800
-a fr. 70’000
-a fr. 87’700
-a fr. 109’300
-a fr. 218’600
-a fr. 365’300
-in avanti
+
+a fr.
+a fr.
+a fr.
+
+12’000
+16’700
+20’000
 
 0.163
 5.321
 6.050
-3.990
-7.626
-9.621
-10.553
-11.174
-12.000
-11.794
-12.681
-13.302
-14.278
-15.076
 
 Imposta
 Aliquota effettiva
@@ -1086,25 +1067,92 @@ Fr.
 1.614
 469.35
 2.346
+
+Lett. abrogata dalla L 22.9.2015; in vigore dal 1.1.2016 - BU 2015, 505.
+Art. modificato dal DE 23.12.2008; in vigore dal 1.1.2009 - BU 2009, 12; precedenti modifiche: BU
+1995, 411; BU 1998, 351; BU 2001, 8; BU 2002, 224; BU 2002, 311; BU 2004, 461; BU 2006, 541; BU
+2007, 763; BU 2008, 647.
+78
+Lett. modificata dalla L 11.3.2013; in vigore dal 1.1.2012 - BU 2013, 220; precedente modifica: BU
+2012, 215.
+79
+Cpv. modificato dal DE 20.12.2011; in vigore dal 1.1.2012 - BU 2011, 605.
+80
+Lett. modificata dalla L 23.2.2015; in vigore dal 1.6.2015 - BU 2015, 195.
+81
+Art. modificato dal DE 20.12.2011; in vigore dal 1.1.2012 - BU 2011, 605; precedenti modifiche: BU
+1996, 479; BU 1998, 351; BU 2001, 8; BU 2002, 224 e 311; BU 2004, 461; BU 2006, 541; BU 2007, 763;
+BU 2008, 647; BU 2009, 12.
+77
+
+da fr.
+da fr.
+da fr.
+da fr.
+da fr.
+da fr.
+da fr.
+da fr.
+da fr.
+da fr.
+da fr.
+
+20’100
+25’100
+29’000
+38’300
+50’600
+55’900
+70’100
+87’800
+109’400
+218’700
+365’400
+
+a fr. 25’000
+a fr. 28’900
+a fr. 38’200
+a fr. 50’500
+a fr. 55’800
+a fr. 70’000
+a fr. 87’700
+a fr. 109’300
+a fr. 218’600
+a fr. 365’300
+in avanti
+
+3.990
+7.626
+9.621
+10.553
+11.174
+12.000
+11.794
+12.681
+13.302
+14.278
+15.076
+
 668.85
-2.675
 966.25
-3.343
 1’861.00
-4.871
 3’159.00
-6.255
 3’751.20
-6.722
 5’455.20
-7.793
 7’542.75
-8.600
 10’281.85
-9.406
 24’820.95
-11.354
 45’766.80
+
+2.675
+3.343
+4.871
+6.255
+6.722
+7.793
+8.600
+9.406
+11.354
 12.528
 
 2Per
@@ -1115,30 +1163,6 @@ minorenni o con figli a tirocinio o agli studi fino al 28.mo anno di età al cui
 provvedono oppure con persone bisognose al cui sostentamento provvedono in modo essenziale,
 l’imposta annua sul reddito è calcolata per categorie in base alle seguenti aliquote:
 Categorie
-
-77
-
-Aliquote di Imposta
-ogni
-dovuta per il
-categoria reddito
-
-Aliquota effettiva
-del massimo di
-categoria %
-
-Lett. modificata dalla L 11.3.2013; in vigore dal 1.1.2012 - BU 2013, 220; precedente modifica: BU
-2012, 215.
-78
-Cpv. modificato dal DE 20.12.2011; in vigore dal 1.1.2012 - BU 2011, 605.
-79
-Lett. modificata dalla L 23.2.2015; in vigore dal 1.6.2015 - BU 2015, 195.
-80
-Art. modificato dal DE 20.12.2011; in vigore dal 1.1.2012 - BU 2011, 605; precedenti modifiche: BU
-1996, 479; BU 1998, 351; BU 2001, 8; BU 2002, 224 e 311; BU 2004, 461; BU 2006, 541; BU 2007, 763;
-BU 2008, 647; BU 2009, 12.
-
-%
 
 fino
 da fr.
@@ -1205,55 +1229,64 @@ in avanti
 291’700
 730’800
 
-0.147
-3.990
-4.434
-2.660
-3.990
-6.651
-7.981
-10.287
-11.262
-12.859
-12.238
-13.125
-14.011
-14.544
-14.898
-15.076
-
+Aliquote di Imposta
+ogni
+dovuta per il
+categoria reddito
+%
 massimo di
 ogni categoria
 Fr.
-28.95
 0.147
+28.95
+3.990
 196.55
-0.825
+4.434
 338.45
-1.253
+2.660
 466.15
-1.465
+3.990
 817.25
-2.012
+6.651
 1’169.75
-2.548
+7.981
 2’143.45
-3.689
+10.287
 4’046.55
-5.282
+11.262
 5’184.00
-5.979
+12.859
 9’170.30
-7.791
+12.238
 11’324.20
-8.369
+13.125
 16’639.85
-9.465
+14.011
 22’636.55
-10.355
+14.544
 33’253.65
-11.403
+14.898
 98’670.75
+15.076
+
+Aliquota effettiva
+del massimo di
+categoria %
+
+0.147
+0.825
+1.253
+1.465
+2.012
+2.548
+3.689
+5.282
+5.979
+7.791
+8.369
+9.465
+10.355
+11.403
 13.503
 
 3I redditi inferiori a 12’000.– franchi, per i contribuenti di cui alle categorie del capoverso 1, e a
@@ -1267,14 +1300,14 @@ applicata l’aliquota del capoverso 2 limitatamente al periodo fiscale durante 
 vedovi o è avvenuto il divorzio o la separazione.
 Art. 35a
 
-81
+82
 
 ...
 
 Casi speciali
-82
-1 Vincite da lotterie e da manifestazioni analoghe
 83
+1 Vincite da lotterie e da manifestazioni analoghe
+84
 1Le vincite da lotterie e da manifestazioni analoghe, imponibili secondo gli art. 22 lett.
 Art. 36
 e) e 58 cpv. 1, sono tassate separatamente con un’imposta annua intera.
@@ -1289,8 +1322,18 @@ Se i proventi comprendono liquidazioni in capitale in sostituzione di prestazion
 ricorrenti, l’imposta è calcolata, tenuto conto degli altri proventi e delle deduzioni autorizzate, con
 l’aliquota che sarebbe applicabile se al posto della prestazione unica fosse versata una
 prestazione annua corrispondente.
-Procedura di conteggio semplificata
+
+82
+
+Art. abrogato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8; introdotto dalla L 6.2.2000 - BU
+2000, 75.
+83
+Nota marginale modificata dalla L 2.11.2015; in vigore dal 1.1.2016 - BU 2015, 568.
 84
+Art. modificato dalla L 2.11.2015; in vigore dal 1.1.2016 - BU 2015, 568.
+
+Procedura di conteggio semplificata
+85
 Art. 37a 1Per le piccole rimunerazioni ottenute da un’attività lucrativa dipendente, l’imposta è
 riscossa a un’aliquota del 4,5 per cento, senza tener conto degli altri introiti, né di eventuali spese
 professionali e deduzioni sociali; il presupposto è che il datore di lavoro paghi l’imposta nell’ambito
@@ -1305,20 +1348,7 @@ incassate.
 5Il diritto a una provvigione di riscossione secondo l’art. 121 cpv. 4 è trasferito alla competente
 cassa di compensazione AVS.
 Utili di liquidazione
-
-81
-
-Art. abrogato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8; introdotto dalla L 6.2.2000 - BU
-2000, 75.
-82
-Nota marginale modificata dalla L 2.11.2015; in vigore dal 1.1.2016 - BU 2015, 568.
-83
-Art. modificato dalla L 2.11.2015; in vigore dal 1.1.2016 - BU 2015, 568.
-84
-Art. introdotto dalla L 11.3.2008; in vigore dal 1.10.2008 - BU 2008, 559.
-
-85
-
+86
 Art. 37b 1In caso di cessazione definitiva dell’attività lucrativa indipendente dopo il compimento
 dei 55 anni o per incapacità di esercitare tale attività in seguito a invalidità, le riserve occulte
 realizzate nel corso degli ultimi due esercizi sono sommate e imposte congiuntamente, ma
@@ -1338,15 +1368,15 @@ Art. 38
 permanente o pregiudizio durevole della salute secondo l’articolo 22 lettera b) sono imposte
 separatamente con un’imposta annua intera.
 2L’imposta è calcolata con l’aliquota che sarebbe applicabile se al posto della prestazione unica
-86
+87
 fosse versata una prestazione annua corrispondente. L’aliquota minima è del 2 per cento.
 3Le deduzioni sociali di cui all’articolo 34 non sono ammesse.
-4…87
+4…88
 CAPITOLO SESTO
 Compensazione degli effetti della progressione a freddo
 Compensazione degli effetti della
 progressione a freddo
-88
+89
 1Gli effetti della progressione a freddo sull’imposta gravante il reddito delle persone
 Art. 39
 fisiche sono compensati integralmente mediante pari adeguamento delle aliquote e delle
@@ -1361,6 +1391,20 @@ TITOLO III
 Imposta sulla sostanza
 CAPITOLO I
 Oggetto dell’imposta
+
+85
+
+Art. introdotto dalla L 11.3.2008; in vigore dal 1.10.2008 - BU 2008, 559.
+Art. introdotto dalla L 17.12.2008; in vigore dal 1.1.2011 - BU 2009, 84.
+87
+Cpv. modificato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
+88
+Cpv. abrogato dalla L 19.6.2006; in vigore dal 1.1.2006 - BU 2006, 295; precedente modifica: BU
+2002, 224.
+89
+Art. modificato dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224
+86
+
 Oggetto dell’imposta
 1L’imposta sulla sostanza ha per oggetto la sostanza netta totale.
 Art. 40
@@ -1371,62 +1415,50 @@ In generale
 1Sono imponibili tutti gli attivi mobiliari e immobiliari.
 Art. 41
 2La sostanza è valutata al suo valore venale, riservate le disposizioni che seguono.
-89
+90
 
 Immobili
-1Gli immobili e i loro accessori sono imposti per il valore di stima ufficiale. 90
+1Gli immobili e i loro accessori sono imposti per il valore di stima ufficiale. Se la
 Art. 42
+decisione di stima è impugnata, il valore di stima che sarà contenuto nella decisione di stima
+cresciuta in giudicato ha valenza a partire dalla data di entrata in vigore della stima decretata dal
+Consiglio di Stato. Sono applicabili per analogia le procedure di revisione (art. 232-234) e di
+91
+ricupero d’imposta (art. 236-238a).
 2Il concetto di immobile è quello del Codice civile svizzero (art. 655).
-
-85
-
-Art. introdotto dalla L 17.12.2008; in vigore dal 1.1.2011 - BU 2009, 84.
-Cpv. modificato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
-87
-Cpv. abrogato dalla L 19.6.2006; in vigore dal 1.1.2006 - BU 2006, 295; precedente modifica: BU
-2002, 224.
-88
-Art. modificato dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224
-89
-Nota marginale modificata dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84.
-90
-Cpv. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84.
-86
-
 3Le cose ed i diritti di godimento strettamente connessi ad un immobile (diritti reali di ogni genere,
-
 compresi i diritti acquisiti e concessionati delle acque e delle forze idriche) ne sono considerati
 parte integrante.
 Art. 43
 
-91
+92
 
 …
 
 Beni mobili
 1I beni immateriali e la sostanza mobiliare facenti parte della sostanza commerciale
 Art. 44
-92
+93
 sono imposti al valore determinante ai fini dell’imposta sul reddito.
 2Le suppellettili domestiche e gli oggetti personali di uso corrente non sono imponibili.
 Titoli, crediti e partecipazioni a investimenti
-93
+94
 collettivi di capitale
 1I titoli che sono regolarmente oggetto di transazione sono valutati alla quotazione del
 Art. 45
-94
+95
 giorno determinante per l’imposta sulla sostanza (art. 52).
 2Le azioni, partecipazioni a società cooperative ed altri diritti di partecipazione non regolarmente
 oggetto di transazione, sono valutati tenendo conto del loro valore di reddito e del loro valore
 intrinseco.
 3Le quote di partecipazione a investimenti collettivi di capitale con possesso fondiario diretto sono
 imponibili in funzione della differenza di valore tra il totale degli attivi dell’investimento collettivo di
-95
+96
 capitale e il suo possesso fondiario diretto.
 4Nella valutazione dei diritti e crediti litigiosi o di dubbia esigibilità si tiene conto della perdita
 probabile.
 Stima delle partecipazioni di collaboratore
-96
+97
 Art. 45a 1Le partecipazioni di collaboratore di cui all’articolo 16b capoverso 1 sono stimate al
 valore venale. Eventuali termini di attesa devono essere adeguatamente considerati.
 2Alla loro assegnazione, le partecipazioni di collaboratore di cui agli articoli 16b capoverso 3 e 16c
@@ -1438,6 +1470,28 @@ Art. 46
 imposte al valore di riscatto.
 2Le pretese non ancora esigibili verso istituti di previdenza professionale e altre forme riconosciute
 di previdenza individuale vincolata non soggiacciono all’imposta sulla sostanza.
+
+90
+
+Nota marginale modificata dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84.
+Cpv. modificato dalla L 8.11.2016; in vigore dal 1.1.2017 - BU 2016, 529; precedente modifica: BU
+2009, 84.
+92
+Art. abrogato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84; precedente modifica: BU 1995,
+167.
+93
+Cpv. modificato dalla L 17.12.2008; in vigore dal 1.1.2011 - BU 2009, 84.
+94
+Nota marginale modificata dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84.
+95
+Cpv. modificato dalla L 19.6.2006; in vigore dal 1.1.2005 - BU 2006, 295; precedente modifica: BU
+2002, 224.
+96
+Cpv. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84.
+97
+Art. introdotto dalla L 18.12.2012; in vigore dal 1.1.2013 - BU 2013, 80.
+91
+
 CAPITOLO III
 Passivi
 Debiti
@@ -1448,36 +1502,16 @@ contribuente risponde effettivamente.
 CAPITOLO IV
 Calcolo dell’imposta
 Deduzioni sociali
-97
+98
 Art. 48
 Sono dedotti dalla sostanza netta:
 a) per i coniugi viventi in comunione domestica 60'000.-- franchi;
 b) per ogni figlio minorenne al cui sostentamento il contribuente provvede, 30'000.-- franchi.
 Aliquote
-98
+99
 Art. 49
 
-91
-
 1L’imposta sulla sostanza è prelevata per categorie in base alle seguenti aliquote:
-
-Art. abrogato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84; precedente modifica: BU 1995,
-167.
-92
-Cpv. modificato dalla L 17.12.2008; in vigore dal 1.1.2011 - BU 2009, 84.
-93
-Nota marginale modificata dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84.
-94
-Cpv. modificato dalla L 19.6.2006; in vigore dal 1.1.2005 - BU 2006, 295; precedente modifica: BU
-2002, 224.
-95
-Cpv. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84.
-96
-Art. introdotto dalla L 18.12.2012; in vigore dal 1.1.2013 - BU 2013, 80.
-97
-Art. modificato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
-98
-Art. modificato dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
 
 Categorie
 
@@ -1533,13 +1567,13 @@ TITOLO IV
 Basi temporali
 CAPITOLO I
 Periodo fiscale
-99
+100
 
 Periodo fiscale, anno fiscale
-100 1
+101 1
 Art. 50
 Le imposte sul reddito e sulla sostanza sono fissate e riscosse per ogni periodo
-101
+102
 fiscale.
 2Il periodo fiscale corrisponde all’anno civile.
 3Se le condizioni d’assoggettamento sono realizzate unicamente per una parte del periodo fiscale,
@@ -1548,10 +1582,10 @@ di imposta si determina in funzione del reddito calcolato su 12 mesi. I proventi
 sono convertiti in un reddito annuo per la fissazione dell’aliquota. Restano riservati gli articoli 36 e
 38.
 4Il capoverso 3 si applica per analogia anche alle deduzioni.
-102
+103
 
 Determinazione del reddito
-103 1
+104 1
 Art. 51
 Il reddito imponibile è determinato in base ai proventi conseguiti durante il periodo
 fiscale.
@@ -1560,14 +1594,33 @@ commerciale chiuso durante il periodo fiscale.
 3I contribuenti che esercitano un’attività lucrativa indipendente devono procedere alla chiusura dei
 conti ogni periodo fiscale e alla fine dell’assoggettamento. La chiusura dei conti può non essere
 eseguita se l’attività indipendente ha avuto inizio nell’ultimo trimestre del periodo fiscale.
-104
+105
 
 Determinazione della sostanza
-105 1
+106 1
 Art. 52
 La sostanza imponibile è determinata in base al suo stato alla fine del periodo fiscale
 o dell’assoggettamento.
+98
+
+Art. modificato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
+Art. modificato dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
+100
+Nota marginale modificata dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
+101
+Art. modificato dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
+102
+Cpv. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 475.
+103
+Nota marginale modificata dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
+104
+Art. modificato dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
+105
+Nota marginale modificata dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
+99
+
 2Con l’accordo del contribuente i titoli non quotati possono essere determinati sulla base del loro
+
 valore all’inizio del periodo fiscale o dell’assoggettamento.
 3Per i contribuenti che esercitano un’attività lucrativa indipendente i cui esercizi commerciali non
 coincidono con l’anno civile, la sostanza commerciale imponibile è determinata in base al capitale
@@ -1577,42 +1630,20 @@ fiscale, è prelevata solo l’imposta corrispondente a questa parte. È riserva
 5Se il contribuente eredita sostanza nel corso del periodo fiscale fa stato per analogia il capoverso
 4.
 Tassazione in caso di matrimonio
-106
+107
 o di suo scioglimento
-107 1
+108 1
 Art. 53
 In caso di matrimonio i coniugi sono tassati congiuntamente per tutto il periodo fiscale.
 2In caso di divorzio o di separazione legale o di fatto ogni coniuge è tassato individualmente per
 tutto il periodo fiscale.
-
-99
-
-Nota marginale modificata dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
-Art. modificato dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
-101
-Cpv. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 475.
-102
-Nota marginale modificata dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
-103
-Art. modificato dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
-104
-Nota marginale modificata dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
-105
-Art. modificato dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
-106
-Nota marginale modificata dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
-107
-Art. modificato dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
-100
-
 3Se uno dei coniugi muore nel corso del periodo fiscale, i due coniugi sono tassati congiuntamente
-
 fino al giorno del decesso. Il decesso fa stato quale conclusione dell’assoggettamento di entrambi
 i coniugi e quale inizio dell’assoggettamento del coniuge superstite.
-108
+109
 
 Modifica dell’assoggettamento
-109 1
+110 1
 Art. 54
 In caso di cambiamento del domicilio fiscale all’interno della Svizzera,
 l’assoggettamento in virtù dell’appartenenza personale si realizza per l’intero periodo fiscale nel
@@ -1625,25 +1656,25 @@ soppresso nel corso dell’anno. In tal caso, il valore degli elementi della sos
 proporzionatamente alla durata dell’appartenenza. Per il rimanente, il reddito e la sostanza sono
 ripartiti fra i Cantoni interessati sulla base delle regole del diritto federale concernenti il divieto di
 doppia imposizione intercantonale, applicabili per analogia.
-110
+111
 
 Art. 55-57 …
 
 Periodo fiscale per redditi imposti separatamente
-111 1
+112 1
 Art. 58
 L’imposta annua intera per vincite da lotterie e da manifestazioni analoghe (art. 36) o
 per prestazioni in capitale provenienti dalla previdenza (art. 38) è dovuta per l’anno fiscale nel
 corso del quale il reddito straordinario è stato conseguito. Se sono stati conseguiti diversi redditi
 straordinari nello stesso anno fiscale, l’imposta è commisurata alla totalità dei redditi straordinari
 imponibili. Per la commisurazione dell’imposta, le vincite secondo l’art. 36 sono considerate
-112
+113
 separatamente dai proventi secondo l’art. 38.
 2L’imposta annua intera per i terreni agricoli (art. 308a cpv. 2) è dovuta per l’anno fiscale nel corso
-113
+114
 del quale ne sono dati i rispettivi presupposti.
 3L’imposta annua intera per gli utili di liquidazione (art. 37b) è dovuta per l’anno fiscale nel corso
-114
+115
 del quale è avvenuta la cessazione definitiva dell’attività indipendente.
 PARTE TERZA
 IMPOSIZIONE DELLE PERSONE GIURIDICHE
@@ -1654,12 +1685,37 @@ Definizione di persona giuridica
 Definizione di persona giuridica
 1Sono imponibili come persone giuridiche:
 Art. 59
-a) le società di capitali (società anonime, società in accomandita per azioni e società a garanzia
+
+106
+
+Art. modificato dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
+Nota marginale modificata dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
+108
+Art. modificato dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
+109
+Nota marginale modificata dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
+110
+Art. modificato dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
+111
+Art. abrogati dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
+112
+Art. modificato dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
+113
+Cpv. modificato dalla L 2.11.2015; in vigore dal 1.1.2016 - BU 2015, 568.
+114
+Cpv. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84.
+115
+Cpv. introdotto dalla L 17.12.2008; in vigore dal 1.1.2011 - BU 2009, 84.
+107
+
+a)
+
+le società di capitali (società anonime, società in accomandita per azioni e società a garanzia
 limitata) come pure le società cooperative;
 b) le associazioni, le fondazioni e le altre persone giuridiche.
 2Gli investimenti collettivi di capitale con possesso fondiario diretto ai sensi dell’articolo 58 LICol
 sono assimilati alle altre persone giuridiche. Le società di investimento a capitale fisso ai sensi
-115
+116
 dell’articolo 110 LICol sono tassate come le società di capitali.
 3Le persone giuridiche straniere, nonché le società commerciali e le altre comunità di persone
 straniere senza personalità giuridica imponibili giusta l’articolo 10, sono assimilate alle persone
@@ -1671,25 +1727,6 @@ Appartenenza personale
 Art. 60
 Le persone giuridiche sono assoggettate all’imposta in virtù della loro appartenenza
 personale quando hanno sede o amministrazione effettiva nel Cantone.
-108
-
-Nota marginale modificata dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
-Art. modificato dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
-110
-Art. abrogati dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
-111
-Art. modificato dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
-112
-Cpv. modificato dalla L 2.11.2015; in vigore dal 1.1.2016 - BU 2015, 568.
-113
-Cpv. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84.
-114
-Cpv. introdotto dalla L 17.12.2008; in vigore dal 1.1.2011 - BU 2009, 84.
-115
-Cpv. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84; precedente modifica: BU
-2001, 8.
-109
-
 Appartenenza economica
 1Le persone giuridiche con sede e amministrazione effettiva fuori Cantone sono
 Art. 61
@@ -1723,10 +1760,10 @@ realizza utili nel corso dei sette anni successivi, un’ulteriore imposizione v
 esercizi nella misura in cui i riporti di perdite sono compensati nello Stato dello stabilimento
 d’impresa. Le perdite su immobili all’estero sono prese in considerazione soltanto se nello Stato
 interessato esiste uno stabilimento d’impresa. Sono riservate le disposizioni previste dalle
-116
+117
 convenzioni di doppia imposizione.
 4I contribuenti aventi sede e amministrazione effettiva all’estero devono pagare l’imposta almeno
-117
+118
 sull’utile realizzato nel Cantone e sul capitale ivi collocato.
 CAPITOLO III
 Inizio e fine dell’assoggettamento
@@ -1735,14 +1772,25 @@ Inizio e fine dell’assoggettamento
 Art. 63
 trasferimento della sede o dell’amministrazione effettiva nel Cantone o dell’acquisizione di un
 elemento imponibile nel Cantone.
+
+116
+
+Cpv. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84; precedente modifica: BU
+2001, 8.
+117
+Cpv. modificato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
+118
+Cpv. modificato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
+
 2L’assoggettamento cessa il giorno della chiusura della liquidazione della persona giuridica, del
+
 trasferimento della sede o dell’amministrazione effettiva fuori Cantone oppure con l’estinzione
 dell’elemento imponibile nel Cantone.
 3Nel caso di trasferimento di attivi e passivi da una persona giuridica ad un’altra, le imposte dovute
 dalla prima devono essere pagate dalla seconda.
 Inizio, fine e modifica dell’assoggettamento
 nelle relazioni intercantonali
-118
+119
 Art. 63a 1La persona giuridica che trasferisce la sede o l’amministrazione effettiva da un
 Cantone a un altro nel corso di un periodo fiscale è assoggettata all’imposta in entrambi i Cantoni
 per l’intero periodo fiscale. L’autorità di tassazione competente ai sensi dell’articolo 184 capoverso
@@ -1752,15 +1800,6 @@ virtù dell’appartenenza economica, giusta l’articolo 61, vale per l’inter
 cominciato, è stato modificato o è stato soppresso nel corso del periodo stesso.
 3L’utile e il capitale sono ripartiti fra i Cantoni interessati sulla base delle regole del diritto federale
 concernenti il divieto di doppia imposizione intercantonale, applicabili per analogia.
-
-116
-
-Cpv. modificato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
-Cpv. modificato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
-118
-Art. modificato dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224; introdotto dalla L 6.12.2000 BU 2001, 8.
-117
-
 CAPITOLO IV
 Responsabilità solidale
 Responsabilità solidale
@@ -1771,12 +1810,13 @@ da detta persona giuridica fino a concorrenza del ricavo della liquidazione oppu
 la persona giuridica trasferisce all’estero la sede o l’amministrazione effettiva, fino a concorrenza
 della sostanza netta della persona giuridica. Tale responsabilità decade se dette persone provano
 di aver usato la diligenza richiesta dalle circostanze.
-2Se una persona giuridica è assoggettata all’imposta in virtu dell’appartenenza economica, le
+2Se una persona giuridica è assoggettata all’imposta in virtù dell’appartenenza economica, le
 persone incaricate:
 a) dello scioglimento di un’impresa o di uno stabilimento d’impresa nel Cantone;
 b) dell’alienazione o della realizzazione di un fondo nel Cantone o dei crediti garantiti con tale
-fondo rispondono solidalmente delle imposte dovute dalla persona giuridica di cui si tratta fino
-a concorrenza del ricavo netto.
+fondo
+rispondono solidalmente delle imposte dovute dalla persona giuridica di cui si tratta fino a
+concorrenza del ricavo netto.
 3Se una persona giuridica che non ha né sede né amministrazione effettiva in Svizzera serve da
 mediatore in un’operazione immobiliare riguardante un immobile sito nel Cantone, il compratore o
 il venditore dell’immobile è solidalmente responsabile, fino a concorrenza del 3 per cento del
@@ -1804,41 +1844,45 @@ superstiti, eccettuate le società di assicurazione concessionarie;
 f) le persone giuridiche che perseguono uno scopo pubblico o di pubblica utilità, per quanto
 concerne l’utile e il capitale esclusivamente e irrevocabilmente destinati a tali fini. Scopi
 imprenditoriali non sono di norma considerati di interesse pubblico.
+
+119
+
+Art. modificato dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224; introdotto dalla L 6.12.2000 BU 2001, 8.
+
+g)
+h)
+
+i)
+
+l)
+
 L’acquisizione e l’amministrazione di partecipazioni in capitale importanti a imprese sono di
 utilità pubblica quando l’interesse al mantenimento dell’impresa occupa una posizione
 subalterna rispetto allo scopo di utilità pubblica e quando non sono esercitate attività
 dirigenziali;
-g) le persone giuridiche che perseguono, sul piano cantonale o nazionale, fini di culto, per
+le persone giuridiche che perseguono, sul piano cantonale o nazionale, fini di culto, per
 quanto riguarda l’utile e il capitale esclusivamente e irrevocabilmente destinati a tali fini;
-h) le imprese di trasporto e d’infrastruttura, titolari di una concessione federale, che ricevono
+le imprese di trasporto e d’infrastruttura, titolari di una concessione federale, che ricevono
 un’indennità per la loro attività o, in base alla concessione, devono mantenere un’impresa
 annuale di importanza nazionale; sono altresì esenti gli utili liberamente disponibili provenienti
 dall’attività concessionaria; sono tuttavia eccettuati dall’esenzione dall’imposta le aziende
 accessorie e gli immobili che non hanno una relazione necessaria con l’attività
-119
+120
 concessionaria;
-i)
 gli Stati esteri per quanto concerne i loro immobili situati in Svizzera e destinati
 esclusivamente all’uso diretto da parte delle loro rappresentanze diplomatiche e consolari,
 nonché i beneficiari istituzionali di esenzioni fiscali di cui all’articolo 2 capoverso 1 della legge
 del 22 giugno 2007 sullo Stato ospite per gli immobili di cui sono proprietari e che sono
-120
+121
 occupati dai loro servizi;
-l)
 gli investimenti collettivi di capitale con possesso fondiario diretto sempreché i loro investitori
 siano esclusivamente istituzioni di previdenza professionale esentate dall’imposta
-
-119
-120
-
-Cpv. modificato dalla L 7.11.2011; in vigore dal 1.1.2012 - BU 2011, 655.
-Lett. modificata dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84.
-
 conformemente alla lettera d) o casse svizzere d’assicurazioni sociali e di compensazione
-121
-esentate dall’imposta conformemente alla lettera e).
-Agevolazioni fiscali
 122
+esentate dall’imposta conformemente alla lettera e).
+
+Agevolazioni fiscali
+123
 Art. 65a Restano riservate le agevolazioni fiscali previste dalla Legge cantonale sull’innovazione
 economica e dal relativo Regolamento di applicazione.
 TITOLO II
@@ -1851,7 +1895,7 @@ Art. 66
 L’imposta sull’utile ha per oggetto l’utile netto.
 
 Determinazione dell’utile netto imponibile.
-123
+124
 1. In generale
 1Costituiscono utile netto imponibile:
 Art. 67
@@ -1867,9 +1911,9 @@ commerciale;
 c) i ricavi non accreditati al conto profitti e perdite, compresi gli utili in capitale, di liquidazione e
 di rivalutazione, riservato l’articolo 73. Il trasferimento della sede, del centro della direzione
 effettiva o di uno stabilimento d’impresa all’estero, come pure il passaggio da un regime di
-124
-tassazione ordinaria a un regime di tassazione speciale, sono parificati alla liquidazione;
 125
+tassazione ordinaria a un regime di tassazione speciale, sono parificati alla liquidazione;
+126
 d) gli interessi sul capitale proprio occulto e sugli altri debiti non comprovati.
 2Gli utili conseguiti mediante alienazione o rivalutazione di immobili sono imponibili fino a
 concorrenza delle spese di investimento.
@@ -1879,8 +1923,24 @@ determinato applicando per analogia il capoverso 1.
 persone a loro vicine devono essere stimate al valore di mercato, al loro prezzo di costo
 aumentato di un margine adeguato o al loro prezzo di vendita finale diminuito di un margine di utile
 adeguato; il risultato di ciascuna impresa è adattato di conseguenza.
+120
+
+Cpv. modificato dalla L 7.11.2011; in vigore dal 1.1.2012 - BU 2011, 655.
+Lett. modificata dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84.
+122
+Lett. introdotta dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84.
+123
+Art. introdotto dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
+124
+Nota marginale modificata dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
+125
+Lett. modificata dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
+126
+Lett. modificata dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
+121
+
 2. Oneri giustificati dall’uso commerciale
-126 1
+127 1
 Art. 68
 Gli oneri giustificati dall’uso commerciale comprendono anche:
 a) le imposte federali, cantonali e comunali, ma non le multe fiscali;
@@ -1889,7 +1949,7 @@ utilizzazione contraria allo scopo;
 c) le prestazioni volontarie in contanti e in altri beni, fino a concorrenza del 20 per cento dell’utile
 netto, a persone giuridiche con sede in Svizzera che sono esentate dalle imposte in virtù del
 loro scopo pubblico o di utilità pubblica (art. 65 lett. f) nonché alla Confederazione, ai cantoni,
-127
+128
 ai comuni e ai loro stabilimenti (art. 65 lett. a - c);
 bis)
 c
@@ -1898,40 +1958,18 @@ stabilimenti nonché a persone giuridiche controllate dal Cantone o dai Comuni e
 dalle imposte in virtù del loro scopo pubblico o di pubblica utilità (art. 65 lett. f), il Consiglio di
 Stato, sentiti i Comuni interessati, può, in presenza di un interesse pubblico rilevante,
 accordare una deduzione superiore al 20 per cento che non oltrepassi complessivamente il
-128
+129
 50 per cento dell’utile netto;
-
-121
-
-Lett. introdotta dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84.
-Art. introdotto dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
-123
-Nota marginale modificata dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
-124
-Lett. modificata dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
-125
-Lett. modificata dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
-126
-Art. modificato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
-127
-Lett. modificata dalla L 18.12.2013; in vigore dal 1.1.2014 - BU 2014, 99; precedenti modifiche: BU
-2006, 295; BU 2009, 84.
-128
-Lett. introdotta dalla L 2.11.2015; in vigore dal 1.1.2016 - BU 2015, 567.
-122
-
-d)
-
-i ribassi, gli sconti, gli abbuoni e i rimborsi sulla rimunerazione di forniture e prestazioni,
+d) i ribassi, gli sconti, gli abbuoni e i rimborsi sulla rimunerazione di forniture e prestazioni,
 nonché le eccedenze che le società d’assicurazione destinano alla distribuzione agli
 assicurati;
 e) le spese di formazione e perfezionamento professionali del personale, comprese le spese di
-129
+130
 riqualificazione.
 2Gli oneri giustificati dall’uso commerciale non comprendono i versamenti di retribuzioni corruttive
 ai sensi del diritto penale svizzero fatti a pubblici ufficiali svizzeri o stranieri.
 3. Operazioni senza influenza sul risultato
-130
+131
 Art. 69
 Non costituiscono utile imponibile:
 a) gli apporti di soci di società di capitali e di società cooperative, compresi l’aggio e le
@@ -1940,10 +1978,10 @@ b) il trasferimento della sede, del centro della direzione effettiva o di uno st
 in un altro Cantone, a condizione che non intervenga né alienazione né rivalutazione
 contabile;
 c) l’aumento di fondi propri derivante da eredità, legato o donazione.
-131
+132
 
 4. Ristrutturazioni
-132 1
+133 1
 Art. 70
 Le riserve occulte di una persona giuridica non sono imponibili nell’ambito di
 ristrutturazioni, in particolare in caso di fusione, di scissione o di trasformazione, in quanto la
@@ -1967,6 +2005,24 @@ come utili.
 3Partecipazioni dirette o indirette di almeno il 20 per cento al capitale azionario o sociale di un’altra
 società di capitali o società cooperativa, esercizi o rami di attività e immobilizzi aziendali possono
 essere trasferiti, al valore fino ad allora determinante per l’imposta sull’utile, tra società di capitali o
+127
+
+Art. modificato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
+Lett. modificata dalla L 18.12.2013; in vigore dal 1.1.2014 - BU 2014, 99; precedenti modifiche: BU
+2006, 295; BU 2009, 84.
+129
+Lett. introdotta dalla L 2.11.2015; in vigore dal 1.1.2016 - BU 2015, 567.
+130
+Lett. introdotta dalla L 22.9.2015; in vigore dal 1.1.2016 - BU 2015, 505.
+131
+Art. modificato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
+132
+Nota marginale modificata dalla L 13.12.2006; in vigore dal 1.1.2007 - BU 2007, 45.
+133
+Art. modificato dalla L 13.12.2006; in vigore dal 1.1.2007 - BU 2007, 45; precedente modifica: BU
+2001, 8.
+128
+
 cooperative svizzere che, nel contesto delle circostanze concrete, grazie alla detenzione della
 maggioranza dei voti o in altro modo sono riunite sotto la direzione unica di una società di capitali
 o cooperativa. Rimangono salvi il trasferimento a una filiale secondo l’articolo 70 capoverso 1
@@ -1986,29 +2042,16 @@ partecipazione è imponibile.
 Art. 71
 misura in cui sono stati contabilizzati o, in mancanza di contabilità commerciale, figurano in
 speciali tabelle di ammortamento.
-
-129
-
-Lett. introdotta dalla L 22.9.2015; in vigore dal 1.1.2016 - BU 2015, 505.
-Art. modificato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
-131
-Nota marginale modificata dalla L 13.12.2006; in vigore dal 1.1.2007 - BU 2007, 45.
-132
-Art. modificato dalla L 13.12.2006; in vigore dal 1.1.2007 - BU 2007, 45; precedente modifica: BU
-2001, 8.
-130
-
 2In generale gli ammortamenti sono calcolati in funzione del valore effettivo dei singoli elementi
-
 patrimoniali oppure sono ripartiti in funzione della durata probabile dell’utilizzazione dei singoli
-133
+134
 elementi.
 3Gli ammortamenti su attivi rivalutati per compensare perdite sono ammessi unicamente se le
 rivalutazioni erano autorizzate dal diritto commerciale e le perdite potevano essere dedotte al
 momento dell’ammortamento giusta l’articolo 75 capoverso 1.
 4Le rettifiche di valore e gli ammortamenti sul costo d’investimento relativo alle partecipazioni che
 adempiono le condizioni dell’articolo 77 capoverso 5 lettera b) sono aggiunti agli utili imponibili, per
-134
+135
 quanto non siano più giustificati.
 6. Accantonamenti
 1Sono ammessi, a carico del conto profitti e perdite, accantonamenti per:
@@ -2017,23 +2060,23 @@ a) gli impegni sussistenti nel corso dell’esercizio il cui ammontare è ancora
 b) i rischi di perdite su attivi del patrimonio circolante, segnatamente sulle merci e sui debitori;
 c) gli altri rischi di perdite imminenti dell’esercizio.
 d) futuri mandati di ricerca e di sviluppo conferiti a terzi, fino al 10 per cento dell’utile imponibile,
-135
+136
 ma complessivamente non oltre 1 milione di franchi.
 2Gli accantonamenti ammessi negli anni precedenti sono aggiunti all’utile imponibile nella misura
 in cui non sono più giustificati.
-136
+137
 
 7. Sostituzione di beni
 1In caso di sostituzione di immobilizzi necessari all’azienda, le riserve occulte possono
 Art. 73
 essere trasferite su beni sostitutivi se questi beni sono parimenti necessari all’azienda e sono
 situati in Svizzera. Rimane salva l’imposizione in caso di sostituzione di immobili con beni
-137
+138
 mobili.
 1bisIn caso di sostituzione di partecipazioni, le riserve occulte possono essere trasferite su una
 nuova partecipazione se la partecipazione alienata è pari almeno al 10 per cento del capitale
 azionario o sociale o almeno al 10 per cento dell’utile e delle riserve dell’altra società e la società
-138
+139
 di capitali o la società cooperativa l’ha detenuta come tale per almeno un anno.
 2Se la sostituzione non avviene nel corso dello stesso esercizio, è ammessa la costituzione di un
 accantonamento pari all’ammontare delle riserve occulte. Tale accantonamento deve essere
@@ -2042,8 +2085,27 @@ mediante accreditamento nel conto profitti e perdite.
 3Sono considerati necessari all’azienda gli immobilizzi che servono direttamente all’esercizio; sono
 in particolare esclusi gli elementi patrimoniali utilizzati unicamente per il loro valore di
 collocamento o il loro reddito.
-8. Utili di associazioni, fondazioni e
+
+134
+
+Cfr. DL conc. la concessione di ammortamenti accelerati per nuovi investimenti del 13.11.1996 - BU
+1996, 500 e modifica del 21.2.2005 - BU 2005, 149; precedente modifica: BU 2001, 29 (RL 10.2.1.1.2).
+135
+Cpv. modificato dalla L 17.12.2008; in vigore dal 1.1.2011 - BU 2009, 84; precedente modifica: BU
+2001, 8.
+136
+Lett. introdotta dalla L 15.12.2011; in vigore dal 1.1.2012 - BU 2012, 73.
+137
+Nota marginale modificata dalla L 13.12.2006; in vigore dal 1.1.2007 - BU 2007, 45.
+138
+Cpv. modificato dalla L 17.12.2008; in vigore dal 1.1.2011 - BU 2009, 84; precedenti modifiche: BU
+2001, 8; BU 2007, 45.
 139
+Cpv. modificato dalla L 17.12.2008; in vigore dal 1.1.2011 - BU 2009, 84; precedenti modifiche: BU
+2001, 8; BU 2007, 45.
+
+8. Utili di associazioni, fondazioni e
+140
 investimenti collettivi di capitale
 1I contributi alle associazioni versati dai membri e gli apporti al patrimonio delle
 Art. 74
@@ -2052,42 +2114,15 @@ fondazioni non costituiscono utile imponibile.
 necessarie per conseguirli; le altre spese possono essere dedotte solo nella misura in cui
 superano i contributi dei membri.
 3Gli investimenti collettivi di capitale (art. 59 cpv. 2) soggiacciono all’imposta sull’utile per il reddito
-140
+141
 da possesso fondiario diretto.
 9. Deduzione delle perdite
-141 1
+142 1
 Art. 75
 Dall’utile netto del periodo fiscale sono dedotte le perdite dei sette esercizi precedenti
 il periodo fiscale (art. 100), in quanto non se ne sia potuto tener conto per il calcolo dell’utile netto
 imponibile di quegli anni.
-
-133
-
-Cfr. DL conc. la concessione di ammortamenti accelerati per nuovi investimenti del 13.11.1996 - BU
-1996, 500 e modifica del 21.2.2005 - BU 2005, 149; precedente modifica: BU 2001, 29 (RL 10.2.1.1.2).
-134
-Cpv. modificato dalla L 17.12.2008; in vigore dal 1.1.2011 - BU 2009, 84; precedente modifica: BU
-2001, 8.
-135
-Lett. introdotta dalla L 15.12.2011; in vigore dal 1.1.2012 - BU 2012, 73.
-136
-Nota marginale modificata dalla L 13.12.2006; in vigore dal 1.1.2007 - BU 2007, 45.
-137
-Cpv. modificato dalla L 17.12.2008; in vigore dal 1.1.2011 - BU 2009, 84; precedenti modifiche: BU
-2001, 8; BU 2007, 45.
-138
-Cpv. modificato dalla L 17.12.2008; in vigore dal 1.1.2011 - BU 2009, 84; precedenti modifiche: BU
-2001, 8; BU 2007, 45.
-139
-Nota marginale modificata dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84.
-140
-Cpv. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84.
-141
-Art. modificato dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
-
-2Le perdite
-
-degli esercizi anteriori che non abbiano ancora potuto essere dedotte dagli utili
+2Le perdite degli esercizi anteriori che non abbiano ancora potuto essere dedotte dagli utili
 possono essere compensate con le prestazioni destinate a equilibrare un bilancio deficitario
 nell’ambito di un risanamento e che non costituiscono apporti ai sensi dell’articolo 69 lettera a).
 3I capoversi 1 e 2 si applicano anche in caso di trasferimento della sede o dell’amministrazione
@@ -2095,20 +2130,20 @@ effettiva all’interno della Svizzera.
 CAPITOLO II
 Calcolo dell’imposta
 Società di capitali e società cooperative
-1 In generale
-142
+1. In generale
+143
 Art. 76
 L’imposta sull’utile delle società di capitali e delle società cooperative è del 9 per cento
 dell’utile netto.
 2. Riduzione per partecipazioni
-143 1
+144 1
 Art. 77
 L’imposta sull’utile di una società di capitali o di una società cooperativa è ridotta nella
 proporzione esistente fra il ricavo netto dei diritti di partecipazione e l’utile netto complessivo se la
 società:
 a) partecipa in ragione almeno del 10 per cento al capitale azionario o sociale di un’altra società;
 b) partecipa in ragione almeno del 10 per cento agli utili e alle riserve di un’altra società; o
-144
+145
 c) detiene diritti di partecipazione pari a un valore venale di almeno un milione di franchi.
 2Il ricavo netto da partecipazioni secondo il capoverso 1 corrisponde al reddito delle medesime
 dedotti i costi di finanziamento e un contributo del 5 per cento per la copertura delle spese
@@ -2132,8 +2167,23 @@ un’altra società ed era per almeno un anno detenuta dalla società di capital
 cooperativa alienante; se in seguito ad alienazione parziale della partecipazione la
 percentuale scende al di sotto del 10 per cento, la riduzione per ciascun utile ulteriore da
 alienazione può essere chiesta soltanto a condizione che i diritti di partecipazione alla fine
-dell’anno fiscale precedente l’alienazione corrispondevano a un valore venale di almeno un
+140
+
+Nota marginale modificata dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84.
+Cpv. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84.
+142
+Art. modificato dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
+143
+Art. modificato dalla L 2.11.2015; in vigore dal 1.1.2016 - BU 2015, 568; precedente modifica: BU
+2000, 75.
+144
+Art. modificato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
 145
+Cpv. modificato dalla L 17.12.2008; in vigore dal 1.1.2011 - BU 2009, 84.
+141
+
+dell’anno fiscale precedente l’alienazione corrispondevano a un valore venale di almeno un
+146
 milione di franchi.
 6Le operazioni che portano a un risparmio fiscale ingiustificato in seno al gruppo implicano una
 rettifica degli utili imponibili o una diminuzione della riduzione. Vi è risparmio fiscale ingiustificato
@@ -2143,27 +2193,13 @@ Associazioni, fondazioni e altre persone giuridiche
 1L’imposta sull’utile delle associazioni, fondazioni e altre persone giuridiche, comprese
 Art. 78
 le aziende di corporazioni di diritto pubblico non esonerate ai sensi dell’articolo 65 lettera c), è del
-146
+147
 4 per cento dell’utile netto.
 2L’utile inferiore a 5000.– franchi non è imponibile.
-
-142
-
-Art. modificato dalla L 2.11.2015; in vigore dal 1.1.2016 - BU 2015, 568; precedente modifica: BU
-2000, 75.
-143
-Art. modificato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
-144
-Cpv. modificato dalla L 17.12.2008; in vigore dal 1.1.2011 - BU 2009, 84.
-145
-Lett. modificata dalla L 17.12.2008; in vigore dal 1.1.2011 - BU 2009, 84.
-146
-Cpv. modificato dalla L 24.9.2012; in vigore dal 1.1.2013 - BU 2012, 567.
-
-147
+148
 
 Investimenti collettivi di capitale
-148
+149
 Art. 79
 L’imposta sull’utile degli investimenti collettivi di capitale con possesso fondiario diretto
 è del 9 per cento dell’utile netto.
@@ -2172,12 +2208,12 @@ Imposta sul capitale
 CAPITOLO I
 Oggetto dell’imposta
 Principio
-149
+150
 Art. 80
 L’imposta sul capitale ha per oggetto il capitale proprio.
 Società di capitali e società cooperative
-1 In generale
-150 1
+1. In generale
+151 1
 Art. 81
 Il capitale proprio imponibile delle società di capitali e delle società cooperative
 comprende il capitale azionario o sociale liberato, gli apporti, l’aggio e i pagamenti suppletivi ai
@@ -2189,19 +2225,12 @@ pagamenti suppletivi ai sensi dell’articolo 19 capoverso 3, esposti nel bilanc
 riserve palesi e le riserve latenti costituite per il tramite di utili imposti.
 3È imponibile almeno il capitale azionario o sociale liberato, compreso il capitale di partecipazione
 liberato.
-2 Capitale proprio occulto
-1Il capitale proprio imponibile delle società di capitali è aumentato della parte di capitale
-Art. 82
-151
-di terzi che, economicamente, svolge la funzione di capitale proprio.
-2Per le società immobiliari, il capitale proprio corrisponde almeno al 20 per cento del valore dei
-loro attivi determinante per l’imposta sull’utile.
-3E’ considerata società immobiliare la società di capitali che ha quale attività principale la
-costruzione, l’acquisto, l’amministrazione, l’esercizio o l’alienazione di immobili.
-4Le disposizioni dei capoversi 2 e 3 non si applicano alle persone giuridiche considerate di
+2. Capitale proprio occulto
 152
-pubblica utilità secondo la Legge sull’abitazione del 22 ottobre 1985.
-5I capoversi da 1 a 3 si applicano per analogia alle società cooperative.
+Art. 82
+Il capitale proprio imponibile delle società di capitali e delle società cooperative è
+aumentato della parte di capitale di terzi che, economicamente, svolge la funzione di capitale
+proprio.
 Art. 83-84
 
 153
@@ -2221,39 +2250,40 @@ Art. 86
 sostanza immobiliare netta. Gli immobili e i loro accessori sono valutati per il valore di stima
 156
 ufficiale.
-2I debiti in capitale ed interessi, escluse le quote dei soci, sono ammessi nella proporzione
-esistente fra la sostanza lorda imponibile e la sostanza lorda complessiva.
-CAPITOLO II
-Calcolo dell’imposta
-Calcolo dell’imposta
-1L’imposta sul capitale è del 1,5 per mille del capitale imponibile.157
-Art. 87
-147
+146
 
+Lett. modificata dalla L 17.12.2008; in vigore dal 1.1.2011 - BU 2009, 84.
+Cpv. modificato dalla L 24.9.2012; in vigore dal 1.1.2013 - BU 2012, 567.
+148
 Nota marginale modificata dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84.
+149
 Art. modificato dalla L 2.11.2015; in vigore dal 1.1.2016 - BU 2015, 568; precedenti modifiche: BU
 2001, 8; BU 2009, 84.
-149
-Art. modificato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
 150
+Art. modificato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
+151
 Art. modificato dalla L 17.12.2008; in vigore dal 1.1.2011 - BU 2009, 84; precedente modifica: BU
 2001, 8.
-151
-Cpv. modificato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
 152
-Cpv. modificato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
+Art. modificato dalla L 8.11.2016; in vigore dal 1.1.2017 - BU 2016, 529; precedente modifica: BU
+2001, 8.
 153
 Art. abrogati dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
 154
 Art. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84.
 155
 Nota marginale modificata dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84.
-156
-Cpv. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84.
-148
+147
 
+2I debiti in capitale ed interessi, escluse le quote dei soci, sono ammessi nella proporzione
+
+esistente fra la sostanza lorda imponibile e la sostanza lorda complessiva.
+CAPITOLO II
+Calcolo dell’imposta
+Calcolo dell’imposta
+1L’imposta sul capitale è del 1,5 per mille del capitale imponibile.157
+Art. 87
 2Il capitale di associazioni, fondazioni e altre persone giuridiche non è imponibile se è inferiore a
-
 50’000.-- franchi.
 Principio
 Art. 88
@@ -2306,18 +2336,10 @@ Art. 92
 Le società di capitali, le società cooperative e le fondazioni che esercitano un’attività
 amministrativa nel Cantone, senza esercitare un’attività commerciale in Svizzera, pagano
 l’imposta sull’utile come segue:
-a) i ricavi da partecipazioni ai sensi dell’articolo 77, nonché gli utili in capitale e di rivalutazione
-su queste partecipazioni sono esenti da imposta;
-b) gli altri proventi da fonti svizzere sono imposti secondo la tariffa ordinaria (art. 76);
-c) gli altri proventi da fonti estere sono imposti secondo la tariffa ordinaria (art. 76) in funzione
-dell’importanza dell’attività amministrativa esercitata nel Cantone;
-d) gli oneri giustificati dall’uso commerciale, in relazione economica con determinati redditi e
-proventi sono previamente dedotti dai medesimi. Le perdite subite su partecipa zioni ai sensi
-della lettera a) possono essere compensate soltanto con i ricavi ivi menzionati .
-2Esse pagano un’imposta sul capitale dello 0.15 per mille del capitale proprio imponibile
-determinato secondo l’articolo 81 capoverso 2.
-157
 
+156
+
+Cpv. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84.
 Cpv. modificato dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224; precedenti modifiche: BU
 1996, 479; BU 2000, 75.
 158
@@ -2332,10 +2354,22 @@ Cpv modificato dalla L 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 479.
 Nota marginale modificata dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
 163
 Art. modificato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
+157
 
+i ricavi da partecipazioni ai sensi dell’articolo 77, nonché gli utili in capitale e di rivalutazione
+su queste partecipazioni sono esenti da imposta;
+b) gli altri proventi da fonti svizzere sono imposti secondo la tariffa ordinaria (art. 76);
+c) gli altri proventi da fonti estere sono imposti secondo la tariffa ordinaria (art. 76) in funzione
+dell’importanza dell’attività amministrativa esercitata nel Cantone;
+d) gli oneri giustificati dall’uso commerciale, in relazione economica con determinati redditi e
+proventi sono previamente dedotti dai medesimi. Le perdite subite su partecipazioni ai sensi
+della lettera a) possono essere compensate soltanto con i ricavi ivi menzionati .
+2Esse pagano un’imposta sul capitale dello 0.15 per mille del capitale proprio imponibile
+determinato secondo l’articolo 81 capoverso 2.
 3L’imposta sull’utile e sul capitale è almeno di 500.-- franchi indipendentemente dalla durata
-
 dell’assoggettamento.
+a)
+
 Società ausiliarie
 164 1
 Art. 93
@@ -2385,18 +2419,7 @@ Aliquote
 Art. 98
 L’imposta immobiliare è calcolata con le seguenti aliquote:
 a) 1 per mille per immobili appartenenti a associazioni, fondazioni e altre persone giuridiche;
-b) 2 per mille per immobili appartenenti a società di capitali, società cooperative e a investimenti
-collettivi di capitale;
-c) …
-CAPITOLO III
-Riversamento ai comuni
-Riversamento ai comuni dell’imposta
-immobiliare cantonele delle aziende idroelettriche
-170
-Art. 99
-Lo Stato corrisponde il 40 per cento dell’importo dell’imposta immobiliare della aziende
-idroelettriche ai comuni partecipanti a qualsiasi titolo al riparto, in base alla legge speciale,
-proporzionalmente all’imposta base loro assegnata.
+
 164
 
 Art. modificato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
@@ -2413,6 +2436,22 @@ Art. modificato dalla L 2.11.2015; in vigore dal 1.1.2016 - BU 2015, 568; preced
 2009, 84.
 165
 
+b)
+c)
+
+2 per mille per immobili appartenenti a società di capitali, società cooperative e a investimenti
+collettivi di capitale;
+…
+CAPITOLO III
+Riversamento ai comuni
+
+Riversamento ai comuni dell’imposta
+immobiliare cantonale delle aziende idroelettriche
+170
+Art. 99
+Lo Stato corrisponde il 40 per cento dell’importo dell’imposta immobiliare delle aziende
+idroelettriche ai comuni partecipanti a qualsiasi titolo al riparto, in base alla legge speciale,
+proporzionalmente all’imposta base loro assegnata.
 TITOLO VII
 Basi temporali
 Periodo fiscale
@@ -2458,16 +2497,6 @@ Art. 105 1L’imposta alla fonte è calcolata sui proventi lordi.
 2Sono imponibili:
 a) tutti i redditi da attività dipendente, compresi i redditi accessori come indennità per prestazioni
 speciali, provvigioni, assegni, premi per anzianità di servizio, gratificazioni, mance, tantièmes,
-vantaggi valutabili in denaro risultanti da partecipazioni di collaboratore e altri vantaggi
-174
-valutabili in denaro;
-b) tutti i proventi compensativi sostitutivi del reddito da attività dipendente come pure i proventi
-da assicurazioni contro le malattie, da assicurazioni contro gli infortuni o dall’assicurazione
-contro la disoccupazione. Fanno in particolare parte di questi proventi le indennità giornaliere,
-le rendite parziali e i versamenti in capitale sostitutivi di queste ultime.
-3Le prestazioni in natura sono, di regola, valutate secondo le norme dell’assicurazione federale
-per la vecchiaia e i superstiti.
-CAPITOLO II
 170
 
 Art. reintrodotto dalla L 26.9.2009; in vigore dal 1.1.2009 - BU 2009, 345, precedente modifica: BU
@@ -2478,9 +2507,17 @@ Cpv. modificato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
 Cpv. modificato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
 173
 Cpv. modificato dalla L 11.3.2008; in vigore dal 1.10.2008 - BU 2008, 559.
-174
-Lett. modificata dalla L 18.12.2012; in vigore dal 1.1.2013 - BU 2013, 80.
 
+vantaggi valutabili in denaro risultanti da partecipazioni di collaboratore e altri vantaggi
+174
+valutabili in denaro;
+b) tutti i proventi compensativi sostitutivi del reddito da attività dipendente come pure i proventi
+da assicurazioni contro le malattie, da assicurazioni contro gli infortuni o dall’assicurazione
+contro la disoccupazione. Fanno in particolare parte di questi proventi le indennità giornaliere,
+le rendite parziali e i versamenti in capitale sostitutivi di queste ultime.
+3Le prestazioni in natura sono, di regola, valutate secondo le norme dell’assicurazione federale
+per la vecchiaia e i superstiti.
+CAPITOLO II
 Calcolo della trattenuta d’imposta
 Principio
 Art. 106 1Il Consiglio di Stato stabilisce le aliquote per le imposte alla fonte conformemente alle
@@ -2530,6 +2567,21 @@ a) Versamento tramite il datore di lavoro
 Art. 110 Le indennità giornaliere e gli altri proventi compensativi versati dal datore di lavoro
 sono tassati, congiuntamente al reddito da attività lucrativa dipendente, conformemente alle
 corrispondenti aliquote d’imposta alla fonte.
+174
+
+Lett. modificata dalla L 18.12.2012; in vigore dal 1.1.2013 - BU 2013, 80.
+Cpv. modificato dalla L 5.11.2014; in vigore dal 1.1.2015 - BU 2014, 589.
+176
+Lett. modificata dalla L 22.9.2008; in vigore dal 1.1.2009 - BU 2008, 647; precedente modifica: BU
+2007, 45.
+177
+Lett. modificata dalla L 17.12.2013; in vigore dal 1.1.2014 - BU 2014, 85.
+178
+Cpv. abrogato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84.
+179
+Cpv. modificato dalla L 17.12.2013; in vigore dal 1.1.2014 - BU 2014, 85.
+175
+
 b) Versamento tramite gli istituti di assicurazione
 Art. 111 1Le indennità versate dagli istituti di assicurazione, direttamente al contribuente
 assicurato, a integrale compensazione del reddito da attività lucrativa dipendente sono tassate
@@ -2539,22 +2591,6 @@ e che non tengono conto del guadagno assicurato o che sono aggiuntive ad un even
 da attività lucrativa dipendente, l’aliquota d’imposta alla fonte (federale, cantonale e comunale) è
 180
 del 10 per cento.
-
-175
-
-Cpv. modificato dalla L 5.11.2014; in vigore dal 1.1.2015 - BU 2014, 589.
-Lett. modificata dalla L 22.9.2008; in vigore dal 1.1.2009 - BU 2008, 647; precedente modifica: BU
-2007, 45.
-177
-Lett. modificata dalla L 17.12.2013; in vigore dal 1.1.2014 - BU 2014, 85.
-178
-Cpv. abrogato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84.
-179
-Cpv. modificato dalla L 17.12.2013; in vigore dal 1.1.2014 - BU 2014, 85.
-180
-Cpv. modificato dalla L 26.6.1995; in vigore dal 1.1.1995 - BU 1995, 411.
-176
-
 CAPITOLO III
 Riserva della tassazione ordinaria
 Tassazione ordinaria complementare
@@ -2602,6 +2638,15 @@ Amministratori
 182
 Art. 116 1Le persone, domiciliate all’estero, membri dell’amministrazione o della direzione di
 persone giuridiche aventi sede o amministrazione effettiva nel Cantone, devono l’imposta sui
+
+180
+
+Cpv. modificato dalla L 26.6.1995; in vigore dal 1.1.1995 - BU 1995, 411.
+Cpv. introdotto dalla L 5.11.2014; in vigore dal 1.1.2015 - BU 2014, 589.
+182
+Art. modificato dalla L 18.12.2012; in vigore dal 1.1.2013 - BU 2013, 80.
+181
+
 tantièmes, gettoni di presenza, indennità fisse, partecipazioni di collaboratore e altre rimunerazioni
 loro versate.
 2Le persone, domiciliate all’estero, membri dell’amministrazione o della direzione di imprese
@@ -2611,13 +2656,6 @@ addebitate allo stabilimento d’impresa.
 3L’aliquota della trattenuta per l’imposta cantonale e comunale è stabilita al 25 per cento dei
 proventi lordi.
 Creditori ipotecari
-
-181
-182
-
-Cpv. introdotto dalla L 5.11.2014; in vigore dal 1.1.2015 - BU 2014, 589.
-Art. modificato dalla L 18.12.2012; in vigore dal 1.1.2013 - BU 2013, 80.
-
 Art. 117 1Le persone, domiciliate all’estero, titolari o usufruttuarie di crediti garantiti mediante
 pegno immobiliare o manuale su fondi situati nel Cantone, devono l’imposta sugli interessi loro
 versati.
@@ -2671,17 +2709,6 @@ a) trattenere l’imposta dovuta alla scadenza delle prestazioni pecuniarie e di
 contribuente o il lavoratore, l’imposta dovuta sulle altre prestazioni (segnatamente le
 prestazioni in natura e le mance);
 b) fornire al contribuente una distinta o un’attestazione relativa alla trattenuta d’imposta;
-c) versare periodicamente le imposte all’autorità fiscale competente, allestire, all’intenzione di
-quest’ultima, i conteggi corrispondenti e consentire alla medesima la consultazione di tutti i
-documenti utili al controllo della riscossione dell’imposta.
-d) versare la quota proporzionale dell’imposta sulle opzioni di collaboratore esercitate all’estero;
-il datore di lavoro deve la quota proporzionale dell’imposta anche se il vantaggio valutabile in
-189
-denaro è versato da una società estera del gruppo.
-1bisIl debitore della prestazione imponibile che omette di inviare i conteggi d’imposta o che
-presenta i conteggi incompleti, è diffidato a rimediarvi entro un congruo termine. Per ogni diffida è
-190
-percepita una tassa stabilita dal Consiglio di Stato.
 183
 
 Nota marginale modificata dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
@@ -2694,13 +2721,21 @@ Art. introdotto dalla L 18.12.2012; in vigore dal 1.1.2013 - BU 2013, 80.
 Art. introdotto dalla L 18.12.2012; in vigore dal 1.1.2013 - BU 2013, 80.
 188
 Nota marginale modificata dalla L 17.12.2014; in vigore dal 1.1.2015 - BU 2015, 33.
-189
-Lett. introdotta dalla L 18.12.2012; in vigore dal 1.1.2013 - BU 2013, 80.
 184
 
+versare periodicamente le imposte all’autorità fiscale competente, allestire, all’intenzione di
+quest’ultima, i conteggi corrispondenti e consentire alla medesima la consultazione di tutti i
+documenti utili al controllo della riscossione dell’imposta.
+d) versare la quota proporzionale dell’imposta sulle opzioni di collaboratore esercitate all’estero;
+il datore di lavoro deve la quota proporzionale dell’imposta anche se il vantaggio valutabile in
+189
+denaro è versato da una società estera del gruppo.
+1bisIl debitore della prestazione imponibile che omette di inviare i conteggi d’imposta o che
+presenta i conteggi incompleti, è diffidato a rimediarvi entro un congruo termine. Per ogni diffida è
+190
+percepita una tassa stabilita dal Consiglio di Stato.
 1terContro la diffida è data facoltà di reclamo all’autorità fiscale e di ricorso alla Camera di diritto
 191
-
 tributario entro i termini stabiliti dagli articoli 206 e 227.
 2Per i contribuenti di cui all’articolo 104 l’imposta deve essere parimenti trattenuta se il
 contribuente ha domicilio o dimora fiscali in un altro Cantone.
@@ -2714,6 +2749,8 @@ ridotta dall’autorità fiscale se il debitore della prestazione imponibile con
 procedurali. Essa decade completamente nel caso in cui l’autorità fiscale deve procedere ad una
 192
 tassazione d’ufficio per la mancata presentazione del conteggio di cui al capoverso 1 lettera c).
+c)
+
 TITOLO IV
 Relazioni intercantonali
 Relazioni intercantonali
@@ -2747,30 +2784,38 @@ trasferimento di proprietà.
 2Sono in particolare imponibili:
 a) le compravendite immobiliari;
 b) le permute;
-c) lo scioglimento delle proprietà collettive;
-d) le costituzioni a favore di terzi e le alienazioni di diritti di superficie che abbiano il carattere del
-diritto per sé stante e permanente i cui effetti siano economicamente parificabili a
-un’alienazione della proprietà;
-e) le costituzioni di servitù di diritto privato se limitano lo sfruttamento incondizionato o
-diminuiscono il valore venale di un fondo in modo duraturo e importante e si fanno dietro
-versamento di un’indennità;
-f) le cessioni successive di diritti, in particolare le cessioni di diritti di compera;
-g) gli apporti a una società;
+189
 
-190
-
+Lett. introdotta dalla L 18.12.2012; in vigore dal 1.1.2013 - BU 2013, 80.
 Cpv. introdotto dalla L 23.3.2015; in vigore dal 1.1.2015 - BU 2015, 221.
+191
 Cpv. introdotto dalla L 23.3.2015; in vigore dal 1.1.2015 - BU 2015, 221.
 192
 Cpv. modificato dalla L 17.12.2014; in vigore dal 1.1.2015 - BU 2015, 33; precedenti modifiche: BU
 2006, 295; BU 2014, 85.
 193
 Cpv. introdotto dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
-191
+190
 
+c)
+d)
+
+e)
+
+f)
+g)
 h)
 i)
 
+lo scioglimento delle proprietà collettive;
+le costituzioni a favore di terzi e le alienazioni di diritti di superficie che abbiano il carattere del
+diritto per sé stante e permanente i cui effetti siano economicamente parificabili a
+un’alienazione della proprietà;
+le costituzioni di servitù di diritto privato se limitano lo sfruttamento incondizionato o
+diminuiscono il valore venale di un fondo in modo duraturo e importante e si fanno dietro
+versamento di un’indennità;
+le cessioni successive di diritti, in particolare le cessioni di diritti di compera;
+gli apporti a una società;
 le alienazioni di azioni o di quote di società immobiliari o di altre società, se nel patrimonio
 hanno un valore preponderante i fondi e le partecipazioni a società immobiliari;
 le espropriazioni formali e materiali.
@@ -2822,13 +2867,7 @@ del 22 giugno 2007 sullo Stato ospite per gli immobili di cui sono proprietari e
 occupati dai loro servizi.
 CAPITOLO III
 Debitore dell’imposta e garanzia
-Debitore dell’imposta e ipoteca legale
-Art. 127 1Debitore dell’imposta è l’alienante.
-2Il coniuge e i figli sono imposti separatamente per gli utili immobiliari da loro conseguiti.
-3A garanzia del pagamento dell’imposta è data un’ipoteca legale conformemente agli articoli 252254.
-CAPITOLO IV
-Oggetto dell’imposizione
-Utile immobiliare
+
 194
 
 Lett. modificata dalla L 26.6.1995; in vigore dal 1.1.1995 - BU 1995, 411.
@@ -2845,6 +2884,13 @@ Lett. modificata dalla L 7.11.2011; in vigore dal 1.1.2012 - BU 2011, 655; prece
 Lett. introdotta dalla L 7.11.2011; in vigore dal 1.1.2012 - BU 2011, 655.
 195
 
+Debitore dell’imposta e ipoteca legale
+Art. 127 1Debitore dell’imposta è l’alienante.
+2Il coniuge e i figli sono imposti separatamente per gli utili immobiliari da loro conseguiti.
+3A garanzia del pagamento dell’imposta è data un’ipoteca legale conformemente agli articoli 252254.
+CAPITOLO IV
+Oggetto dell’imposizione
+Utile immobiliare
 Art. 128 1L’utile imponibile corrisponde alla differenza tra il valore di alienazione e il valore di
 investimento (valore di acquisto e costi di investimento).
 2Per il calcolo dell’utile e la durata della proprietà è determinante il precedente trasferimento.
@@ -2898,6 +2944,10 @@ immobile quando non è stato assoggettato all’imposta sul reddito o sull’uti
 indennizzi assicurativi e le prestazioni di terzi che l’alienante non reinveste o non rimborsa.
 4Le perdite e gli utili derivanti da alienazioni di quote di comproprietà o di proprietà per piani di un
 unico immobile oppure di case a schiera facenti parte di un unico complesso immobiliare possono
+200
+
+Cpv. modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 44.
+
 essere compensati a condizione che si riferiscano alle alienazioni avvenute entro l’anno dal
 rilascio del primo permesso di abitabilità anche parziale. Per la determinazione delle perdite
 compensabili l’autorità fiscale stabilisce d’ufficio il valore di alienazione quando il prezzo indicato
@@ -2908,10 +2958,25 @@ sull’utile.
 chiedere in deduzione le perdite subite nella gestione dell’immobile durante il primo anno di
 abitabilità anche parziale.
 In tal caso le perdite non possono essere fatte valere nell’imposta ordinaria sul reddito e sull’utile.
-200
-
-Cpv. modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 44.
-
+Computo delle perdite aziendali
+201
+1In mancanza di altri redditi o utili, le perdite d’esercizio di un periodo fiscale sono
+Art. 134a
+computate con gli utili immobiliari realizzati dal contribuente, nel medesimo periodo fiscale, tramite
+trasferimento della proprietà di immobili appartenenti alla sostanza aziendale. Se dopo questo
+primo computo resta un’eccedenza, sono computate le perdite ai sensi degli articoli 30 e 75.
+2Le perdite ai sensi degli articoli 30 e 75, sono anzitutto computate sugli utili d’esercizio o altri
+redditi imponibili ordinariamente e, in secondo luogo, sugli utili immobiliari realizzati dal
+contribuente, nel medesimo periodo fiscale, tramite trasferimento della proprietà di immobili
+appartenenti alla sostanza aziendale.
+3Le perdite ai sensi dei capoversi 1 e 2, computabili sugli utili immobiliari della sostanza aziendale,
+sono ripartite in proporzione agli utili conseguiti su ciascun immobile venduto nel corso del periodo
+fiscale.
+4Le perdite risultanti dopo le compensazioni secondo i capoversi 1 e 2 sono riportate
+conformemente agli articoli 30 e 75.
+5Nelle relazioni intercantonali ed internazionali, per la determinazione degli utili e delle perdite
+d’esercizio ai sensi dei capoversi 1 e 2, sono applicabili i principi del diritto federale concernenti il
+divieto di doppia imposizione intercantonale.
 Alienazione parziale
 Art. 135 Nel caso di alienazione parziale con versamento di un’indennità di svalutazione per la
 parte residua, il relativo valore di investimento è, ai fini dell’imposizione, calcolato
@@ -2921,7 +2986,7 @@ Art. 136 1Se immobili acquistati in epoche diverse sono ceduti per un valore glo
 alienazione è ripartito proporzionalmente al valore commerciale dei singoli immobili.
 2La durata della proprietà è stabilita per ogni singolo immobile.
 Immobili acquistati per un valore globale
-201
+202
 Art. 137
 Se un immobile acquistato assieme ad altri per un valore globale è alienato
 separatamente, il valore di acquisto è ripartito proporzionalmente al valore commerciale dei singoli
@@ -2936,7 +3001,7 @@ sull’utile o sul reddito.
 CAPITOLO V
 Calcolo dell’imposta
 Aliquote
-202
+203
 Art. 139 L’aliquota d’imposta corrisponde, se l’alienante è proprietario del fondo:
 fino a
 da oltre
@@ -2944,6 +3009,56 @@ da oltre
 da oltre
 da oltre
 da oltre
+201
+
+1
+1
+2
+3
+4
+5
+
+anno
+anno e fino a
+anni e fino a
+anni e fino a
+anni e fino a
+anni e fino a
+
+2
+3
+4
+5
+6
+
+al
+anni al
+anni al
+anni al
+anni al
+anni al
+
+31
+30
+29
+28
+27
+26
+
+per cento
+per cento
+per cento
+per cento
+per cento
+per cento
+
+Art. introdotto dalla L 8.11.2016; in vigore dal 1.1.2017 - BU 2016, 529.
+Art. modificato dalla L 26.6.1995; in vigore dal 1.1.1995 - BU 1995, 411.
+203
+Art. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84; precedente modifica: BU
+2001, 8.
+202
+
 da oltre
 da oltre
 da oltre
@@ -2957,12 +3072,6 @@ da oltre
 da oltre
 da oltre
 
-1
-1
-2
-3
-4
-5
 6
 7
 8
@@ -2976,12 +3085,10 @@ da oltre
 20
 30
 
-anno
-anno e fino a
-anni e fino a
-anni e fino a
-anni e fino a
-anni e fino a
+Art. 140
+
+…
+
 anni e fino a
 anni e fino a
 anni e fino a
@@ -2995,11 +3102,6 @@ anni e fino a
 anni e fino a
 anni
 
-2
-3
-4
-5
-6
 7
 8
 9
@@ -3012,12 +3114,6 @@ anni
 20
 30
 
-al
-anni al
-anni al
-anni al
-anni al
-anni al
 anni al
 anni al
 anni al
@@ -3031,12 +3127,6 @@ anni al
 anni al
 al
 
-31
-30
-29
-28
-27
-26
 23
 20
 17
@@ -3062,20 +3152,9 @@ per cento
 per cento
 per cento
 per cento
-per cento
-per cento
-per cento
-per cento
-per cento
-per cento
 
-Riparto dell’imposta
-203
-Art. 140
-Il gettito d'imposta è ripartito in ragione del 40% ai comuni di situazione dei fondi e
-il rimanente allo Stato, per quanto il moltiplicatore comunale d'imposta sia almeno del 100 per
-cento; in caso contrario la quota spettante al Comune è ridotta proporzionalmente ai punti del
-moltiplicatore inferiori al 100 per cento e attribuita allo Stato. Il riparto è eseguito annualmente.
+204
+
 PARTE SESTA
 IMPOSIZIONE DELLE SUCCESSIONI E DONAZIONI
 TITOLO I
@@ -3085,29 +3164,13 @@ Oggetti
 Imposta sulle successioni
 Art. 141 Sono sottoposti all’imposta sulle successioni:
 a) le trasmissioni di beni e di diritti per successione legittima;
-
-201
-
-Art. modificato dalla L 26.6.1995; in vigore dal 1.1.1995 - BU 1995, 411.
-Art. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84; precedente modifica: BU
-2001, 8.
-203
-Art. modificato dalla L 3.11.1997; in vigore dal 1.1.1997 - BU 1997, 564.
-202
-
-b)
-
-c)
-d)
-
-le trasmissioni di beni e di diritti e le liberalità per disposizione a causa di morte,
+b) le trasmissioni di beni e di diritti e le liberalità per disposizione a causa di morte,
 segnatamente mediante istituzione di erede o legato (per testamento o contratto
 successorio), sostituzione volgare, sostituzione fedecommissaria, fondazione o donazione;
-le immissioni in possesso anche provvisorie nei beni di una persona scomparsa (art. 546
+c) le immissioni in possesso anche provvisorie nei beni di una persona scomparsa (art. 546
 CCS), riservata la restituzione dell’imposta in caso di ricomparsa (art. 547 CCS);
-le prestazioni derivanti da assicurazioni private di capitali soggette a riscatto acquisite al
+d) le prestazioni derivanti da assicurazioni private di capitali soggette a riscatto acquisite al
 decesso dell’assicurato, quando il beneficiario non è identico allo stipulante.
-
 Imposta sulle donazioni
 1 In genere
 Art. 142 1All’imposta sulle donazioni sono soggette tutte le liberalità e assegnazioni tra vivi,
@@ -3140,6 +3203,11 @@ c) sull’ottavo del valore dei beni gravati, se egli ha più di 69 anni.
 2In caso di usufrutto temporaneo, l’usufruttuario deve l’imposta sul valore capitalizzato del diritto,
 calcolato in base all’articolo 145 capoverso 1 lettera b).
 3Il nudo proprietario deve l’imposta sulla parte non tassata a carico dell’usufruttuario.
+204
+
+Art. abrogato dalla L 20.9.2016; in vigore dal 1.1.2017 - BU 2016, 451; precedente modifica: BU
+1997, 564.
+
 2 Pensioni, rendite e altre prestazioni annue
 Art. 145 1Qualora i beni trasmessi per successione, legato o liberalità siano gravati da una
 prestazione annua gratuita in favore di terze persone, il beneficiario della prestazione deve
@@ -3204,13 +3272,9 @@ a
 
 Se la durata supera i 20 anni, la percentuale d’imposizione diminuisce del 5 per cento per ogni
 periodo di 5 anni.
-
 2Il debitore della prestazione deve l’imposta sulla parte non tassata a carico del beneficiario della
-
+205
 prestazione.
-
-204
-
 3 Oneri gravanti trasmissioni esenti
 Art. 146 L’usufruttuario e il beneficiario di prestazioni annue, menzionati negli articoli 144 e 145,
 devono l’imposta anche se l’erede, il legatario o il donatario cui furono trasmessi i beni gravati è
@@ -3223,7 +3287,7 @@ a) il defunto aveva domicilio o dimora fiscali nel Cantone al momento del decess
 b) la successione si è aperta nel Cantone;
 c) alla successione appartengono immobili e relativi accessori nel Cantone oppure crediti
 garantiti da pegno immobiliare o manuale su immobili nel Cantone.
-205
+206
 d) alla successione appartengono stabilimenti d’impresa nel Cantone.
 Imposta sulle donazioni
 Art. 148 L’obbligazione tributaria sorge quando:
@@ -3232,7 +3296,7 @@ patrimoniale;
 b) vengono donati immobili situati nel Cantone;
 c) il donatario con domicilio o dimora fiscali nel Cantone riceve beni mobili da un donante
 all’estero.
-206
+207
 d) vengono donati stabilimenti d’impresa nel Cantone.
 CAPITOLO III
 Rapporti con altre sovranità fiscali
@@ -3241,11 +3305,22 @@ Art. 149 Per le successioni aperte nel Cantone, l’imposta è dovuta su tutti i
 qualsiasi natura e ovunque posti, e sui beni immobili nel Cantone, facenti parte dell’asse
 ereditario.
 Successioni aperte fuori Cantone
-207
+208
 1Per le successioni aperte in un altro Cantone l’imposta è dovuta sui beni immobili
 Art. 150
 nel Cantone e relativi accessori (art. 644 CCS).
+205
+
+Cpv. modificato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
+Lett. introdotta dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
+207
+Lett. introdotta dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
+208
+Art. modificato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
+206
+
 2Per le successioni aperte all’estero l’imposta è dovuta sui beni descritti al capoverso 1 e sui
+
 crediti garantiti da pegno immobiliare o manuale su immobili nel Cantone e sui beni di uno
 stabilimento d’impresa nel Cantone.
 CAPITOLO IV
@@ -3265,16 +3340,6 @@ di donazione concomitante a più persone, sino a concorrenza delle quote ricevut
 pagamento dell’imposta dovuta sui suddetti crediti.
 5Non si dà responsabilità quando il responsabile prova di aver usato la diligenza imposta dalle
 circostanze.
-204
-
-Cpv. modificato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
-Lett. introdotta dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
-206
-Lett. introdotta dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
-207
-Art. modificato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
-205
-
 Contestazione fra eredi, legatari o donatari
 Art. 153 1Lo Stato ha il diritto di percepire l’imposta anche in caso di contestazione fra gli eredi,
 legatari o donatari, in base al patrimonio accertato, alla legge e, ove vi siano disposizioni a causa
@@ -3297,7 +3362,7 @@ fini;
 e) le istituzioni di previdenza professionale di imprese che hanno domicilio, sede o stabilimento
 d’impresa in Svizzera, e di imprese che sono loro vicine, a condizione che le risorse di tali
 istituzioni siano durevolmente ed esclusivamente devolute alla previdenza professionale;
-208
+209
 f) il coniuge, i discendenti e ascendenti in linea diretta, compresi gli adottivi.
 2Gli enti di cui al capoverso 1 lettera d) soggiacciono all’imposta di successione e donazione per le
 devoluzioni e le liberalità che, entro un lasso ragionevole di tempo, non vengono impiegate
@@ -3311,12 +3376,21 @@ Di quote
 Art. 155 1Sono esenti dall’imposta di donazione:
 a) i doni usuali e di beneficenza e regali occasionali fino a 10’000.- franchi all’anno per
 donatario;
-209
-b) ...
 210
+b) ...
+211
 c) ...
-d) il condono di debiti nella misura in cui il debitore è insolvibile;
-e) i premi d’onore conferiti da enti con sede nel Cantone che beneficiano dell’esenzione a norma
+209
+210
+
+Lett. modificata dalla L 6.2.2000; in vigore dal 1.1.2000 - BU 2000, 75.
+Lett. abrogata dalla L 6.2.2000; in vigore dal 1.1.2000 - BU 2000, 75.
+
+d)
+e)
+
+il condono di debiti nella misura in cui il debitore è insolvibile;
+i premi d’onore conferiti da enti con sede nel Cantone che beneficiano dell’esenzione a norma
 dell’articolo 154. Il Consiglio di Stato può esentare i premi d’onore conferiti da enti di chiara
 fama con sede all’estero.
 2Per le successioni apertesi a partire dal 1° gennaio 1987 sono esenti da imposta i primi 50’000.franchi di capitali depositati su libretti o conti di risparmio o di deposito o di stipendio.
@@ -3324,7 +3398,7 @@ fama con sede all’estero.
 dall'imposta di successione questi beni, a condizione che i medesimi siano affidati gratuitamente e
 irrevocabilmente, per un periodo di almeno 20 anni, al Cantone o ad un'istituzione culturale
 riconosciuta con sede nel Cantone, esonerata dall'imposta di successione ai sensi dell'art. 154,
-211
+212
 che si impegna ad esporli al pubblico .
 Accordi di reciprocità
 Art. 156 Il Consiglio di Stato è autorizzato a stipulare con gli altri cantoni accordi di reciprocità
@@ -3334,16 +3408,6 @@ TITOLO II
 Determinazione della sostanza imponibile
 CAPITOLO I
 Momento determinante
-208
-
-Lett. modificata dalla L 6.2.2000; in vigore dal 1.1.2000 - BU 2000, 75.
-Lett. abrogata dalla L 6.2.2000; in vigore dal 1.1.2000 - BU 2000, 75.
-210
-Lett. abrogata dalla L 6.2.2000; in vigore dal 1.1.2000 - BU 2000, 75.
-211
-Cpv. introdotto dalla L 13.5.1997; in vigore dal 1.11.1997 - BU 1997, 498.
-209
-
 Momento determinante
 Art. 157 Per la determinazione della sostanza imponibile fa stato il valore al momento
 dell’apertura della successione o dell’esecuzione della liberalità.
@@ -3380,6 +3444,13 @@ stessi.
 in virtu di un obbligo legale (art. 328 e 329, cpv. 2 CCS).
 4Nel caso di assoggettamento limitato all’imposta di successione, i debiti riconosciuti sono
 deducibili nella proporzione esistente fra attivo lordo complessivo e attivo lordo nel Cantone.
+
+211
+212
+
+Lett. abrogata dalla L 6.2.2000; in vigore dal 1.1.2000 - BU 2000, 75.
+Cpv. introdotto dalla L 13.5.1997; in vigore dal 1.11.1997 - BU 1997, 498.
+
 Della donazione
 Art. 161 1Dal valore dei beni ceduti sono deducibili:
 a) i debiti comprovati del donante posti a carico del donatario con l’atto di donazione, se
@@ -3398,18 +3469,14 @@ CAPITOLO II
 Aliquote
 Art. 163
 
-212
-
-212
+213
 
 ...
 
-Art. abrogato dalla L 6.2.2000; in vigore dal 1.1.2000 - BU 2000, 75.
-
-213
+214
 
 Aliquote
-214
+215
 1L’imposta sulle successioni e sulle donazioni per i gradi di parentela di cui alla
 Art. 164
 lettera b) è prelevata in base alle aliquote e ai coefficienti che seguono:
@@ -3510,13 +3577,25 @@ massima
 
 affini, salvo quelli sopra
 specificati, devono l’imposta prevista per i parenti di ogni altro grado e i non parenti.
-4...215
+4...216
 CAPITOLO III
 Devoluzioni successive
 Devoluzioni successive
 Art. 165 1Nel caso in cui lo stesso beneficiario riceva dalla medesima persona ripetute
 devoluzioni, l’imposta è commisurata all’importo complessivo delle devoluzioni.
+213
+
+Art. abrogato dalla L 6.2.2000; in vigore dal 1.1.2000 - BU 2000, 75.
+Nota marginale modificata dalla L 6.2.2000; in vigore dal 1.1.2000 - BU 2000, 75.
+215
+Cpv. 1 modificato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8; precedente modifica BU
+2000, 75.
+216
+Cpv. abrogato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
+214
+
 2Dall’imposta così determinata viene tuttavia dedotta l’imposta relativa alle precedenti devoluzioni,
+
 ricalcolata con le aliquote applicabili alla devoluzione attuale.
 3Le devoluzioni non imponibili nel Cantone sono considerate unicamente per la determinazione
 dell’aliquota.
@@ -3535,20 +3614,11 @@ terzo. Qualora si estingua la sostituzione, è dovuta anche la differenza dei du
 è dovuta l’intera imposta.
 3Il sostituito deve al momento della trasmissione l’intera imposta sul valore della sostanza
 trasmessagli, avuto riguardo alla sua parentela con il disponente.
-213
-
-Nota marginale modificata dalla L 6.2.2000; in vigore dal 1.1.2000 - BU 2000, 75.
-Cpv. 1 modificato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8; precedente modifica BU
-2000, 75.
-215
-Cpv. abrogato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
-214
-
 CAPITOLO VI
 Partecipazione dei comuni all’imposta di successione
 Art. 168
 
-216
+217
 
 ...
 
@@ -3584,6 +3654,11 @@ sprovviste di sostanza.
 eredi o loro rappresentanti che hanno assistito alle operazioni. Il verbale menziona le formalità
 osservate, il luogo ove sono depositati gli oggetti messi sotto sigillo e viene trasmesso
 immediatamente all’autorità fiscale.
+
+217
+
+Art. abrogato dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 56.
+
 CAPITOLO II
 Inventario
 Allestimento
@@ -3604,16 +3679,8 @@ Art. 173 Le operazioni d’inventario hanno inizio:
 a) quando l’autorità ne fissa la data di apertura convocando almeno uno degli eredi maggiorenni
 raggiungibile e i rappresentanti degli eredi minorenni o interdetti; la non comparsa non
 pregiudica la validità degli inventari;
-
-216
-
-Art. abrogato dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 56.
-
-b)
-
-quando l’autorità intima agli eredi, o ai loro rappresentanti, l’atto ufficiale per la notifica
+b) quando l’autorità intima agli eredi, o ai loro rappresentanti, l’atto ufficiale per la notifica
 dell’inventario; l’intimazione è ritenuta valida se fatta ad almeno uno degli eredi.
-
 Levata dei sigilli
 Art. 174 1All’inizio delle operazioni di inventario l’autorità provvede alla levata dei sigilli con
 l’assistenza del delegato comunale che li ha apposti. Se constata una manomissione, ne fa
@@ -3649,12 +3716,17 @@ Organizzazione tributaria
 Autorità di vigilanza
 Art. 179 Il Consiglio di Stato esercita la vigilanza sull’applicazione della presente legge per il
 tramite del Dipartimento competente.
+
 Autorità di applicazione
 Art. 180 1L’applicazione della presente legge è affidata alla Divisione delle contribuzioni che
 elabora le direttive di applicazione della legge, dei regolamenti e delle ordinanze ed è responsabile
 della tassazione corretta ed uniforme nel Cantone.
 2La Divisione delle contribuzioni ha tutte le facoltà conferite dalla presente legge all’autorità fiscale
-e di tassazione. Essa assicura in particolare un’adeguata informazione ai contribuenti.
+e di tassazione. Essa assicura in particolare un’adeguata informazione ai contribuenti e può
+emanare delle disposizioni che regolano la trasmissione di dati fiscali in forma cartacea ed
+elettronica tra autorità fiscali e contribuenti, rispettivamente terzi legittimati, nonché la
+218
+conservazione e la distruzione di tali dati.
 3Il Consiglio di Stato disciplina l’organizzazione della Divisione delle contribuzioni e stabilisce le
 competenze della stessa e dei suoi Uffici.
 CAPITOLO II
@@ -3668,9 +3740,7 @@ l’autorità di tassazione nell’esame delle dichiarazioni dei contribuenti so
 Comune.
 3I membri della delegazione tributaria e il segretario sono tenuti all’obbligo del segreto
 conformemente all’articolo 183.
-
 4La nomina della delegazione tributaria e il periodo di carica sono disciplinati dalla legge organica
-
 comunale.
 TITOLO II
 Principi generali di procedura
@@ -3680,9 +3750,9 @@ Ricusazione
 Art. 182 1Chiunque, nell’esecuzione della presente legge, deve prendere una decisione o
 partecipare in modo determinante alla sua elaborazione, è tenuto ad astenersi se:
 a) ha un interesse personale nella causa;
-217
+219
 b) è il coniuge o il partner registrato di una parte o convive di fatto con lei;
-218
+220
 bbis) è parente o affine in linea retta, o in linea collaterale fino al terzo grado, con una parte;
 c) è rappresentante di una parte o ha agito per essa nella medesima causa;
 d) può avere per altri motivi una prevenzione nella causa.
@@ -3704,9 +3774,19 @@ informazioni necessarie alle autorità fiscali della Confederazione, dei cantoni
 possono permettere loro, a domanda, di consultare gli atti ufficiali. I fatti annunciati o accertati in
 applicazione della presente prescrizione soggiacciono all’obbligo del segreto secondo l’articolo
 183.
-2Se risulta dalla dichiarazione di imposta di una persona con domicilio o sede nel Cantone che è
-parimenti contribuente in un altro Cantone, l’autorità di tassazione comunica alle autorità fiscali
+
+218
+
+Cpv. modificato dalla L 8.11.2016; in vigore dal 1.1.2017 - BU 2016, 528.
+Lett. modificata dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 582.
+220
+Lett. introdotta dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 582.
 219
+
+2Se risulta dalla dichiarazione di imposta di una persona con domicilio o sede nel Cantone che è
+
+parimenti contribuente in un altro Cantone, l’autorità di tassazione comunica alle autorità fiscali
+221
 dell’altro Cantone la dichiarazione di imposta e la tassazione.
 Assistenza di altre autorità
 Art. 185 1Le autorità amministrative e giudiziarie della Confederazione, dei cantoni e dei
@@ -3718,10 +3798,10 @@ attività, che possono configurare un’infrazione ai doveri fiscali.
 all’amministrazione pubblica, come pure gli enti sussidiati sottostanno, per quanto riguarda il
 dovere di collaborare, agli stessi obblighi delle autorità menzionate al capoverso 1.
 3Sono esonerati dall’obbligo di informare e di comunicare gli organi della Posta svizzera e degli
-220
+222
 istituti pubblici di credito, per fatti vincolati a un segreto speciale imposto dalla legge.
 Trattamento dei dati
-221
+223
 1La Divisione delle contribuzioni gestisce, per l’adempimento dei compiti in virtù
 Art. 185a
 della presente legge, un sistema d’informazione. Quest’ultimo può contenere dati personali degni
@@ -3730,21 +3810,7 @@ di particolare protezione riguardanti sanzioni amministrative e penali rilevanti
 184 sono autorizzate a utilizzare sistematicamente il numero d’assicurato dell’assicurazione
 vecchiaia e superstiti conformemente alle disposizioni della legge federale del 20 dicembre 1946
 sull’assicurazione per la vecchiaia e per i superstiti.
-
-217
-
-Lett. modificata dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 582.
-Lett. introdotta dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 582.
-219
-Cpv. introdotto dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
-220
-Cpv. modificato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
-221
-Art. introdotto dalla L 7.11.2011; in vigore dal 1.1.2012 - BU 2011, 655.
-218
-
 3Alfine di garantire l’assistenza amministrativa di cui agli art. 184 e 185, i dati sono trasmessi
-
 singolarmente, mediante liste o su supporti elettronici di dati. Possono essere resi accessibili
 anche mediante una procedura di richiamo. L’assistenza amministrativa è gratuita.
 4Devono essere trasmessi tutti i dati dei contribuenti che possono servire alla tassazione e alla
@@ -3776,6 +3842,15 @@ qualora l’autorità gliene abbia comunicato oralmente o per scritto il contenu
 gli abbia dato la possibilità di pronunciarsi e di indicare prove contrarie.
 4A domanda del contribuente, l’autorità che nega il diritto d’esame gli conferma il diniego mediante
 decisione impugnabile con ricorso alla Camera di diritto tributario.
+
+221
+
+Cpv. introdotto dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
+Cpv. modificato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
+223
+Art. introdotto dalla L 7.11.2011; in vigore dal 1.1.2012 - BU 2011, 655.
+222
+
 Ammissione delle prove
 Art. 188 Le prove offerte dal contribuente devono essere ammesse nella misura in cui siano
 idonee ad accertare fatti rilevanti per la tassazione.
@@ -3797,21 +3872,15 @@ congiuntamente.
 Rappresentanza obbligatoria
 Art. 191 Le autorità fiscali possono esigere che il contribuente con domicilio o sede all’estero
 designi un rappresentante in Svizzera.
-222
-
-CAPITOLO IIIA
-223
-Attestazioni fiscali e copie di documenti
-222
-223
-
-Capitolo introdotto dalla L 17.12.2013; in vigore dal 1.1.2014 - BU 2014, 85.
-Titolo modificato dalla L 17.12.2014; in vigore dal 1.1.2015 - BU 2015, 33.
-
 224
 
-Tasse
+CAPITOLO IIIA
 225
+Attestazioni fiscali e copie di documenti
+226
+
+Tasse
+227
 Art. 191a
 Per ogni attestazione fiscale o per ogni copia di documento è percepita una tassa
 stabilita dal Consiglio di Stato a dipendenza dell’aggravio amministrativo.
@@ -3831,33 +3900,49 @@ giunto all’ufficio incompetente o è consegnato a un ufficio postale svizzero 
 scadenza.
 5La restituzione dei termini è data se è provato che l’inosservanza degli stessi è da attribuire a
 servizio militare o a servizio civile, a malattia, ad assenza dal Cantone o ad altri motivi gravi
-226
+228
 riguardanti il contribuente o il suo rappresentante.
 CAPITOLO V
 Prescrizione
 Prescrizione del diritto di tassare
-Art. 193 1Il diritto di tassare si prescrive in cinque anni dalla fine del periodo fiscale e, per gli utili
-immobiliari, dalla fine dell’anno in cui è avvenuta l’iscrizione a registro fondiario, rispettivamente la
-conclusione del negozio giuridico.
+229
+Art. 193 1Il diritto di tassare si prescrive in cinque anni dalla fine del periodo fiscale.
 2Per l’imposizione delle successioni e donazioni il diritto di tassare si prescrive in dieci anni dalla
 fine dell’anno in cui ebbe luogo l’apertura della successione o l’esecuzione della liberalità.
 3La prescrizione non inizia a decorrere o è sospesa:
-a) durante la procedura di reclamo, di ricorso o di revisione;
-b) fino a quando il credito fiscale è assicurato da garanzie o fruisce di una dilazione di
+224
+
+Capitolo introdotto dalla L 17.12.2013; in vigore dal 1.1.2014 - BU 2014, 85.
+Titolo modificato dalla L 17.12.2014; in vigore dal 1.1.2015 - BU 2015, 33.
+226
+Nota marginale modificata dalla L 17.12.2014; in vigore dal 1.1.2015 - BU 2015, 33.
+227
+Art. modificato dalla L 17.12.2014; in vigore dal 1.1.2015 - BU 2015, 33; precedente modifica: BU
+2014, 85.
+228
+Cpv. modificato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
+229
+Art. modificato dalla L 8.11.2016; in vigore dal 1.1.2017 - BU 2016, 528.
+225
+
+a)
+b)
+
+durante la procedura di reclamo, di ricorso o di revisione;
+fino a quando il credito fiscale è assicurato da garanzie o fruisce di una dilazione di
 pagamento;
 c) fino a quando né il contribuente, né il corresponsabile dell’imposta hanno domicilio o dimora
 fiscali in Svizzera.
-4Un nuovo termine di prescrizione decorre con :
+4Un nuovo termine di prescrizione decorre con:
 a) ogni atto ufficiale inteso all’accertamento o alla riscossione del credito fiscale, comunicato al
 contribuente o al corresponsabile dell’imposta;
 b) ogni riconoscimento esplicito del debito fiscale da parte del contribuente o del
 corresponsabile dell’imposta;
 c) la presentazione di una domanda di condono;
 d) il promovimento di un’azione penale per sottrazione consumata d’imposta o per delitto fiscale.
-5Il diritto di tassare si prescrive, in ogni caso, in quindici anni dalla fine del periodo fiscale o dalla
-fine dell’anno in cui ebbe luogo l’apertura della successione o l’esecuzione della liberalità e, per gli
-utili immobiliari, dalla fine dell’anno in cui è avvenuta l’iscrizione a registro fondiario,
-rispettivamente la conclusione del negozio giuridico.
+5Il diritto di tassare si prescrive, in ogni caso, in quindici anni dalla fine del periodo fiscale. Per le
+imposte di successione e donazione il diritto di tassare si prescrive in quindici anni dalla fine
+dell’anno in cui ebbe luogo l’apertura della successione o l’esecuzione della liberalità.
 Prescrizione del diritto di riscossione
 Art. 194 1I crediti fiscali si prescrivono in cinque anni dalla crescita in giudicato della tassazione.
 2La sospensione e l’interruzione della prescrizione sono disciplinate dall’articolo 193 capoversi 3 e
@@ -3868,15 +3953,6 @@ TITOLO III
 Procedura ordinaria di tassazione
 CAPITOLO I
 Obblighi di procedura
-224
-
-Nota marginale modificata dalla L 17.12.2014; in vigore dal 1.1.2015 - BU 2015, 33.
-Art. modificato dalla L 17.12.2014; in vigore dal 1.1.2015 - BU 2015, 33; precedente modifica: BU
-2014, 85.
-226
-Cpv. modificato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
-225
-
 Registro dei contribuenti
 Art. 195 1I municipi allestiscono e tengono a giorno il registro dei contribuenti secondo le
 modalità stabilite dalla Divisione delle contribuzioni.
@@ -3909,6 +3985,8 @@ incompleto, è diffidato a rimediarvi entro un congruo termine.
 4Per ogni diffida è percepita una tassa stabilita dal Consiglio di Stato.
 5Contro la diffida è data facoltà di reclamo all’autorità fiscale e di ricorso alla Camera di diritto
 tributario entro i termini stabiliti dagli articoli 206 e 227.
+
+Allegati
 Art. 199 1Le persone fisiche devono allegare alla dichiarazione d’imposta, in particolare:
 a) i certificati di salario concernenti tutti i proventi da attività lucrativa dipendente;
 b) le attestazioni sui compensi ricevuti come membri dell’amministrazione o di un altro organo di
@@ -3926,7 +4004,7 @@ prelevamenti privati;
 b) gli elenchi completi dei titoli, crediti e debiti;
 c) per le persone giuridiche le attestazioni sui compensi ai membri dell’amministrazione o di un
 altro organo di una persona giuridica;
-227
+230
 d) copia della dichiarazione dei salari AVS.
 Altra collaborazione
 Art. 200 1Il contribuente deve fare tutto il necessario per consentire una tassazione completa ed
@@ -3934,17 +4012,11 @@ esatta.
 2Deve segnatamente fornire, a domanda dell’autorità di tassazione, informazioni orali e scritte e
 presentare libri contabili, giustificativi e altri attestati, come anche documenti concernenti le
 relazioni d’affari.
-227
-
-Cpv. modificato dalla L 7.11.2011; in vigore dal 1.1.2012 - BU 2011, 655; precedente modifica: BU
-2002, 224.
-
 3Le persone fisiche con reddito da attività lucrativa indipendente e le persone giuridiche devono
-
 conservare per dieci anni i libri di commercio e le distinte di cui all’articolo 199 capoverso 2 nonché
 gli altri giustificativi relativi alla loro attività. Le modalità secondo cui devono essere tenuti e
 conservati tali documenti sono disciplinate dalle disposizioni applicabili del Codice delle
-228
+231
 obbligazioni relative alla contabilità commerciale e alla presentazione dei conti.
 CAPITOLO IV
 Obblighi dei terzi
@@ -3973,9 +4045,19 @@ prestazioni fornite ai loro stipulanti di previdenza o beneficiari (art. 21 cpv.
 capoverso 2;
 c) le società semplici e le società di persone, su tutti i rapporti importanti per la tassazione dei
 loro soci, segnatamente sulla loro quota al reddito e al patrimonio della società.
-d) i datori di lavoro che accordano partecipazioni di collaboratore ai loro dipendenti, sui dati
+230
+
+Cpv. modificato dalla L 7.11.2011; in vigore dal 1.1.2012 - BU 2011, 655; precedente modifica: BU
+2002, 224.
+231
+Cpv. modificato dalla L 23.3.2015; in vigore dal 1.1.2015 - BU 2015, 221; precedente modifica: BU
+2009, 84.
+
+d)
+
+i datori di lavoro che accordano partecipazioni di collaboratore ai loro dipendenti, sui dati
 necessari per la relativa tassazione; i particolari sono disciplinati per ordinanza dal Consiglio
-229
+232
 federale.
 2Le attestazioni di cui al capoverso 1 lettera b) riguardanti prestazioni in capitale fornite a
 beneficiari che, senza permesso di domicilio della polizia degli stranieri, hanno domicilio o dimora
@@ -3984,7 +4066,7 @@ giorni prima del versamento.
 3Un doppio dell’attestato deve essere inviato al contribuente.
 4Gli investimenti collettivi di capitale con possesso fondiario diretto (art. 59 cpv. 2) devono
 presentare all’autorità fiscale, per ogni periodo fiscale, un’attestazione concernente tutti i rapporti
-230
+233
 determinanti per la tassazione del possesso fondiario diretto e dei suoi redditi.
 CAPITOLO V
 Tassazione
@@ -3998,24 +4080,14 @@ coefficienti sperimentali, dell’evoluzione patrimoniale e del tenore di vita d
 Notifica
 Art. 205 1L’autorità di tassazione fissa, nella decisione di tassazione, gli elementi imponibili,
 l’aliquota e l’ammontare dell’imposta.
-228
-
-Cpv. modificato dalla L 23.3.2015; in vigore dal 1.1.2015 - BU 2015, 221; precedente modifica: BU
-2009, 84.
-229
-Lett. introdotta dalla L 18.12.2012; in vigore dal 1.1.2013 - BU 2013, 80.
-230
-Cpv. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84.
-
 2Le modifiche rispetto alla dichiarazione d’imposta sono comunicate con breve motivazione al
-
 contribuente al momento della notifica della decisione di tassazione.
 3Una copia della decisione di tassazione va al Comune cui spetta il prelevamento dell’imposta
 comunale.
 CAPITOLO VI
 Reclamo
 Presupposti
-231
+234
 1Contro la decisione di tassazione il contribuente può reclamare per scritto
 Art. 206
 all’autorità di tassazione, entro trenta giorni dalla notificazione.
@@ -4038,6 +4110,15 @@ spetta il prelevamento dell’imposta comunale.
 3La procedura di reclamo è gratuita. L’articolo 197 capoverso 3 è applicabile per analogia.
 TITOLO IV
 Procedura di riscossione dell’imposta alla fonte
+
+232
+
+Lett. introdotta dalla L 18.12.2012; in vigore dal 1.1.2013 - BU 2013, 80.
+Cpv. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84.
+234
+Art. modificato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
+233
+
 Obblighi procedurali
 Art. 209 Il contribuente e il debitore della prestazione imponibile devono fornire a richiesta alle
 autorità di tassazione ogni informazione orale e scritta sugli elementi determinanti ai fini della
@@ -4064,10 +4145,6 @@ degli utili immobiliari
 In generale
 Art. 213 In mancanza di norme particolari sono applicabili per analogia le disposizioni della
 procedura ordinaria di tassazione (art. 195–208).
-231
-
-Art. modificato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
-
 Dichiarazione di imposta
 Art. 214 1L’alienante è tenuto a presentare una dichiarazione di imposta completa e veritiera per
 la tassazione degli utili immobiliari. Essa indica in particolare il valore dell’alienazione, quello del
@@ -4079,10 +4156,10 @@ dall’iscrizione a registro fondiario, rispettivamente dalla conclusione del ne
 assoggettato all’imposta sugli utili immobiliari. In via eccezionale e per fondati motivi il termine di
 trenta giorni può essere prorogato dall’autorità di tassazione.
 4I contribuenti che non hanno domicilio o dimora fiscali, sede o amministrazione effettiva in
-232
+235
 Svizzera sono tenuti ad eleggere un rappresentante in Svizzera.
 5I membri di una comunione ereditaria, al momento della stipulazione del contratto di trasferimento
-233
+236
 della proprietà immobiliare, sono tenuti a designare un rappresentante in Svizzera.
 Doveri del notaio
 Art. 215 1Il notaio è tenuto a richiamare alle parti l’obbligo di indicare nell’atto pubblico il prezzo
@@ -4090,19 +4167,31 @@ effettivo informandole sulle conseguenze di indicazioni inveritiere.
 2Esso le informa pure dell’esistenza di un’ipoteca legale a garanzia del pagamento dell’imposta.
 L’informazione deve essere data conformemente all’articolo 254.
 3Il notaio deve inoltre informare il contribuente domiciliato all’estero sul suo obbligo di eleggere un
-234
+237
 rappresentante in Svizzera.
 4Al momento della firma dell’atto pubblico il notaio è tenuto a consegnare all’alienante il formulario
 per la dichiarazione di imposta.
 5Se l’alienante è una comunione ereditaria il notaio deve indicare nell’atto pubblico le generalità
-235
+238
 del rappresentante designato dagli eredi giusta l’art. 214 cpv. 5.
 Notifica; reclamo e ricorso
 Art. 216 1L’autorità notifica la tassazione all’alienante.
+
+235
+
+Cpv. modificato dalla L 18.12.2012; in vigore dal 1.1.2013 - BU 2013, 80.
+Cpv. introdotto dalla L 18.12.2012; in vigore dal 1.1.2013 - BU 2013, 80.
+237
+Cpv. modificato dalla L 18.12.2012; in vigore dal 1.1.2013 - BU 2013, 80.
+238
+Cpv. introdotto dalla L 18.12.2012; in vigore dal 1.1.2013 - BU 2013, 80.
+236
+
 2Contro la notifica di tassazione è dato reclamo secondo gli articoli 206-208 e ricorso secondo gli
+
 articoli 227-231.
 Calcolo provvisorio
-236
+239
 Art. 216a
 L’autorità può emettere un calcolo provvisorio d’ufficio o su richiesta dell’alienante.
 TITOLO VI
@@ -4126,19 +4215,6 @@ e, se questi fosse domiciliato fuori Cantone, anche dal donante al più tardi al
 presentazione della successiva dichiarazione in materia di imposta ordinaria.
 2Alla notifica va allegata una distinta dei beni donati con l’indicazione del loro valore. Deve inoltre
 essere precisato il grado di parentela fra donante e donatario.
-
-232
-
-Cpv. modificato dalla L 18.12.2012; in vigore dal 1.1.2013 - BU 2013, 80.
-Cpv. introdotto dalla L 18.12.2012; in vigore dal 1.1.2013 - BU 2013, 80.
-234
-Cpv. modificato dalla L 18.12.2012; in vigore dal 1.1.2013 - BU 2013, 80.
-235
-Cpv. introdotto dalla L 18.12.2012; in vigore dal 1.1.2013 - BU 2013, 80.
-236
-Art. introdotto dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 475.
-233
-
 Intimazioni, comunicazioni e convocazioni
 1 Successioni
 Art. 220 1Le intimazioni, comunicazioni, convocazioni sono, in ogni stadio della procedura
@@ -4170,6 +4246,11 @@ ispezionare anche i loro locali e mobili.
 degli eredi, l’amministratore giudiziario, vengono a conoscenza di beni della successione che non
 figurano nell’inventario ne devono informare la competente autorità nei dieci giorni successivi al
 loro ritrovamento.
+
+239
+
+Art. introdotto dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 475.
+
 Informazioni dei notai
 Art. 223 I notai sono tenuti a trasmettere all’autorità fiscale:
 a) una copia delle disposizioni di ultima volontà, entro 8 giorni dalla loro pubblicazione;
@@ -4195,16 +4276,12 @@ ad una tassazione provvisoria parziale con forza esecutiva.
 Rimedi giuridici
 Art. 226 Contro la notifica di tassazione è dato reclamo secondo gli articoli 206–208 e ricorso
 secondo gli articoli 227–231.
-237
+240
 
 TITOLO VIA
 Procedura di esenzione
-237
-
-Titolo introdotto dalla L 17.12.2013; in vigore dal 1.1.2014 - BU 2014, 85.
-
 Tassa e rimedi giuridici
-238
+241
 1Per ogni decisione o preavviso di esenzione è percepita una tassa stabilita dal
 Art. 226a
 Consiglio di Stato.
@@ -4215,7 +4292,7 @@ Procedura di ricorso
 Presupposti
 Art. 227 1Il contribuente può impugnare con ricorso scritto la decisione su reclamo dell’autorità
 di tassazione, entro trenta giorni dalla notifica, davanti alla Camera di diritto tributario. È riservato
-239
+242
 l’articolo 206 capoverso 2.
 2Il ricorrente deve indicare, nell’atto di ricorso, le conclusioni, i fatti sui quali esse sono fondate e i
 mezzi di prova; i documenti probatori devono essere allegati o designati esattamente. Se il ricorso
@@ -4229,11 +4306,20 @@ dell’autorità di tassazione nella procedura di tassazione.
 2I ricorsi sono trasmessi all’autorità fiscale che invia gli atti; essa ha la facoltà di chiedere, entro il
 termine di trenta giorni, di poter presentare delle osservazioni scritte. Resta riservata la facoltà
 della Camera di diritto tributario di chiedere all’autorità fiscale un supplemento di inchiesta.
-3Il ricorrente ha il diritto di essere sentito. Egli ha la facoltà di ritirare il ricorso in ogni momento.240
+3Il ricorrente ha il diritto di essere sentito. Egli ha la facoltà di ritirare il ricorso in ogni momento.243
 Deliberazioni
 Art. 229
+240
 
 Le sedute e le deliberazioni non sono pubbliche.
+
+Titolo introdotto dalla L 17.12.2013; in vigore dal 1.1.2014 - BU 2014, 85.
+Art. introdotto dalla L 17.12.2013; in vigore dal 1.1.2014 - BU 2014, 85.
+242
+Cpv. modificato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
+243
+Cpv. modificato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
+241
 
 Decisioni
 Art. 230 1La Camera di diritto tributario decide le questioni di ordine e di merito in base alle
@@ -4244,14 +4330,14 @@ modificare la tassazione anche a svantaggio del medesimo.
 3La decisione è motivata e notificata al contribuente e inviata in copia al Comune cui spetta il
 prelevamento dell’imposta comunale; con essa vanno restituiti i documenti prodotti. È riservato il
 ricorso al Tribunale federale ai sensi dell’articolo 73 della legge federale sull’armonizzazione delle
-241
+244
 imposte dirette dei cantoni e dei comuni.
 Tassa di giustizia e spese
-242
+245
 Art. 231 1La Camera di diritto tributario può esigere dal ricorrente non dimorante in Ticino o in
 mora con il pagamento di pubblici tributi cantonali il versamento di un adeguato importo a titolo di
 garanzia per le tasse di giustizia e le spese di procedura e gli assegna un congruo termine per il
-243
+246
 pagamento con la comminatoria dell’irricevibilità del ricorso.
 2La tassa di giustizia e le spese di procedura davanti alla Camera di diritto tributario sono poste a
 carico della parte soccombente; se il ricorso è ammesso parzialmente, le spese sono ripartite
@@ -4264,23 +4350,7 @@ diritto tributario.
 congruo anticipo. Il mancato versamento dell’anticipo ha per effetto la rinuncia alla richiesta prova.
 5In caso di accoglimento totale o parziale del ricorso, alla parte ricorrente è riconosciuta
 un’indennità a titolo di ripetibili.
-238
-
-Art. introdotto dalla L 17.12.2013; in vigore dal 1.1.2014 - BU 2014, 85.
-Cpv. modificato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
-240
-Cpv. modificato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
-241
-Cpv. modificato dalla L 7.11.2011; in vigore dal 1.1.2012 - BU 2011, 655; precedente modifica: BU
-2006, 295.
-242
-Art. modificato dalla L 9.11.1999; in vigore dal 31.12.1999 - BU 1999, 35.
-243
-Cpv. modificato dalla L 7.11.2011; in vigore dal 1.1.2012 - BU 2011, 655.
-239
-
 6Le decisioni della Camera di diritto tributario sono soggette ad una tassa di giustizia da un
-
 minimo di 100.-- franchi a un massimo di 10'000.-- franchi.
 TITOLO VIII
 Modificazione delle decisioni cresciute in giudicato
@@ -4296,13 +4366,13 @@ procedura;
 c) se un crimine o un delitto ha influito sulla decisione o sulla sentenza.
 d) se, in caso di conflitti in materia di doppia imposizione intercantonale o internazionale
 l’autorità che ha deciso giunge alla conclusione che, secondo le norme applicabili per evitare
-244
+247
 la doppia imposizione, il Cantone deve limitare il proprio diritto di imporre.
 2La revisione è esclusa se l’istante, ove avesse usato la diligenza che da lui poteva essere
 ragionevolmente pretesa, avrebbe potuto far valere già nel corso della procedura ordinaria il
 motivo di revisione invocato.
 Termine
-245
+248
 Art. 233
 La domanda di revisione deve essere presentata entro novanta giorni dalla
 scoperta del motivo di revisione per i casi previsti dalle lettere a), b) e c) del capoverso 1
@@ -4310,7 +4380,22 @@ dell’articolo 232 e entro trenta giorni per il caso della lettera d) del medes
 tardi entro dieci anni dalla notifica della decisione o della sentenza
 Procedura e decisione
 Art. 234 1La revisione compete all’autorità che ha emanato la decisione o sentenza.
+
+244
+
+Cpv. modificato dalla L 7.11.2011; in vigore dal 1.1.2012 - BU 2011, 655; precedente modifica: BU
+2006, 295.
+245
+Art. modificato dalla L 9.11.1999; in vigore dal 31.12.1999 - BU 1999, 35.
+246
+Cpv. modificato dalla L 7.11.2011; in vigore dal 1.1.2012 - BU 2011, 655.
+247
+Lett. introdotta dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
+248
+Art. modificato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
+
 2Se esiste un motivo di revisione, l’autorità annulla la decisione o la sentenza precedente e decide
+
 di nuovo.
 3La reiezione della domanda di revisione e la nuova decisione o sentenza possono essere
 impugnate con gli stessi rimedi giuridici ammessi contro la decisione o sentenza anteriori.
@@ -4326,7 +4411,7 @@ cinque anni dalla notifica.
 giuridici ammessi contro la decisione o sentenza.
 CAPITOLO III
 Ricupero d’imposta
-246
+249
 
 Recupero ordinario d’imposta
 Art. 236 1L’autorità fiscale procede al ricupero dell’imposta non incassata, compresi gli interessi,
@@ -4335,19 +4420,7 @@ stata indebitamente omessa o che la tassazione cresciuta in giudicato è incompl
 una tassazione omessa o incompleta è dovuta a un crimine o a un delitto contro l’autorità fiscale.
 2Il ricupero d’imposta non può essere operato, nemmeno nel caso di valutazione insufficiente, se il
 contribuente ha presentato una dichiarazione completa e precisa degli elementi imponibili.
-3...247
-
-244
-
-Lett. introdotta dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
-Art. modificato dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
-246
-Nota marginale modificata dalla L 2.12.2008; in vigore dal 1.1.2010 - BU 2009, 42.
-247
-Cpv. abrogato dalla L 2.12.2008; in vigore dal 1.1.2010 - BU 2009, 42; precedente modifica: BU
-2001, 41.
-245
-
+3...250
 Perenzione
 Art. 237 1Il diritto di avviare la procedura di ricupero d’imposta decade dopo 10 anni dalla fine
 del periodo fiscale o dalla fine dell’anno in cui ebbe luogo l’apertura della successione o
@@ -4363,7 +4436,7 @@ Procedura
 Art. 238 1L’avvio della procedura di ricupero è comunicato per scritto al contribuente.
 1bisSe nessun procedimento penale per sottrazione d’imposta è avviato o pendente o escluso a
 priori al momento dell’avvio della procedura, il contribuente è informato che un siffatto
-248
+251
 procedimento nei suoi confronti può essere avviato ulteriormente.
 2La procedura non ancora avviata o non ancora conclusa alla morte del contribuente è avviata o
 proseguita contro gli eredi.
@@ -4371,7 +4444,7 @@ proseguita contro gli eredi.
 tassazione e quella di ricorso.
 Procedura semplificata di ricupero
 d’imposta per gli eredi
-249
+252
 1Ogni erede ha diritto, indipendentemente dagli altri eredi, al ricupero semplificato
 Art. 238a
 d’imposta sugli elementi della sostanza e del reddito sottratti dal defunto, a condizione che:
@@ -4381,7 +4454,19 @@ reddito sottratti; e
 c) si adoperi seriamente per pagare l’imposta dovuta.
 2Il ricupero d’imposta è calcolato sui tre periodi fiscali che precedono l’anno del decesso secondo
 le prescrizioni della tassazione ordinaria e l’imposta è riscossa unitamente agli interessi di mora.
+249
+
+Nota marginale modificata dalla L 2.12.2008; in vigore dal 1.1.2010 - BU 2009, 42.
+Cpv. abrogato dalla L 2.12.2008; in vigore dal 1.1.2010 - BU 2009, 42; precedente modifica: BU
+2001, 41.
+251
+Cpv. introdotto dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84.
+252
+Art. introdotto dalla L 2.12.2008; in vigore dal 1.1.2010 - BU 2009, 42.
+250
+
 3Il ricupero semplificato d’imposta è escluso in caso di liquidazione della successione in via
+
 fallimentare o d’ufficio.
 4Anche l’esecutore testamentario o l’amministratore della successione può domandare il ricupero
 semplificato d’imposta.
@@ -4403,23 +4488,13 @@ acconto.
 2L’autorità fiscale può stabilire termini particolari di scadenza dell’imposta di contribuenti per i quali
 l’anno fiscale non coincide con l’anno civile (art. 100 cpv. 2).
 3Con la notifica della decisione di tassazione scadono:
-250
+253
 a) l’imposta annua intera sulle vincite da lotterie e da manifestazioni analoghe (art. 36);
 b) l’imposta sulle prestazioni in capitale provenienti dalla previdenza (art. 38);
-251
+254
 c) il ricupero dell’imposta sulla sostanza per i terreni agricoli (art. 308a);
-252
-d) …
-248
-
-Cpv. introdotto dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84.
-Art. introdotto dalla L 2.12.2008; in vigore dal 1.1.2010 - BU 2009, 42.
-250
-Lett. modificata dalla L 2.11.2015; in vigore dal 1.1.2016 - BU 2015, 568.
-251
-Lett. modificata dalla L 18.12.2012; in vigore dal 1.1.2013 - BU 2013, 80.
-249
-
+255
+d) …;
 e) l’imposta sugli utili immobiliari;
 f) l’imposta sulle successioni e sulle donazioni;
 g) il ricupero d’imposta (art. 236), come pure le multe (art. da 257 a 265) e le spese (art. 197).
@@ -4447,16 +4522,31 @@ tassazione o dell’importo presumibilmente dovuto.
 definitiva.
 4Se l’importo riscosso è insufficiente, è chiesta la differenza; l’eccedenza è rimborsata d’ufficio con
 un interesse rimunerativo fissato dal Consiglio di Stato. L’autorità di riscossione emette i relativi
-253
+256
 conteggi definitivi.
-5Contro i conteggi definitivi è data facoltà di reclamo all’autorità di riscossione e di ricorso alla
+
+253
+
+Lett. modificata dalla L 2.11.2015; in vigore dal 1.1.2016 - BU 2015, 568.
+Lett. modificata dalla L 18.12.2012; in vigore dal 1.1.2013 - BU 2013, 80.
+255
+Lett. abrogata dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
+256
+Cpv. modificato dalla L 23.3.2015; in vigore dal 1.1.2015 - BU 2015, 221; precedente modifica: BU
+2013, 93.
 254
+
+5Contro i conteggi definitivi è data facoltà di reclamo all’autorità di riscossione e di ricorso alla
+
 Camera di diritto tributario entro i termini stabiliti dagli articoli 206 e 227.
+
+257
+
 Pagamento
 Art. 242 1Le imposte e gli interessi devono essere pagati nei trenta giorni successivi alla loro
 scadenza.
 2Sui pagamenti eseguiti dal contribuente prima della scadenza è dovuto un interesse rimunerativo
-255
+258
 secondo le modalità e i tassi stabiliti dal Consiglio di Stato.
 3In caso di inosservanza dei termini di pagamento, per ogni diffida è percepita una tassa stabilita
 dal Consiglio di Stato.
@@ -4467,7 +4557,7 @@ Art. 243 1Il debitore dell’imposta deve pagare, per gli importi che non ha ver
 stabilito, un interesse di ritardo fissato dal Consiglio di Stato.
 2L’interesse è dovuto anche in caso di tassazione provvisoria parziale, di reclamo o di ricorso.
 Importi minimi, rinuncia alla riscossione
-256
+259
 Art. 243a
 Per motivi di economicità amministrativa le imposte e gli interessi rimunerativi e di
 ritardo di modesta entità non sono riscosse, rispettivamente conteggiati. Il Consiglio di Stato
@@ -4477,22 +4567,7 @@ Art. 244 1Se l’ammontare dell’imposta non è stato pagato nonostante diffida
 esecutiva.
 2Se l’obbligato non ha domicilio in Svizzera o se è stato ordinato il sequestro di beni che gli
 appartengono, l’esecuzione può essere promossa senza precedente diffida.
-
-252
-
-Lett. abrogata dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
-Cpv. modificato dalla L 23.3.2015; in vigore dal 1.1.2015 - BU 2015, 221; precedente modifica: BU
-2013, 93.
-254
-Cpv. introdotto dalla L 23.3.2015; in vigore dal 1.1.2015 - BU 2015, 221.
-255
-Cpv. modificato dalla L 23.3.2015; in vigore dal 1.1.2015 - BU 2015, 221.
-256
-Art. introdotto dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
-253
-
 3Nella procedura di esecuzione, le decisioni di tassazione cresciute in giudicato delle autorità
-
 incaricate dell’applicazione della presente legge esplicano gli stessi effetti di una sentenza
 giudiziaria esecutiva.
 Facilitazioni di pagamento
@@ -4517,18 +4592,28 @@ per le imposte ordinarie, nei casi di poco conto.
 3Per un medesimo periodo fiscale può essere presentata una sola domanda di condono. Contro la
 decisione di condono è data facoltà di reclamo all’autorità di condono e contro la decisione su
 reclamo è data facoltà di ricorso alla Camera di diritto tributario entro i termini stabiliti dagli articoli
-257
+260
 206 e 227.
 4La domanda di condono o di facilitazioni di pagamento non sospende l’obbligo del pagamento,
 salvo decisione contraria dell’autorità competente.
 CAPITOLO V
 Restituzione dell’imposta
+257
+
+Cpv. introdotto dalla L 23.3.2015; in vigore dal 1.1.2015 - BU 2015, 221.
+Cpv. modificato dalla L 23.3.2015; in vigore dal 1.1.2015 - BU 2015, 221.
+259
+Art. introdotto dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
+260
+Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 41.
+258
+
 Restituzione dell’imposta
 Art. 247 1Il contribuente può chiedere la restituzione di un’imposta non dovuta o dovuta solo in
 parte, che egli ha pagato per errore.
 1aPer motivi di economicità amministrativa, nella procedura di restituzione dell’imposta alla fonte,
 l’autorità fiscale non restituisce l’imposta versata in eccedenza di lieve entità. Il Consiglio di Stato
-258
+261
 stabilisce i relativi importi minimi.
 2Gli importi restituiti più di trenta giorni dopo il loro versamento fruttano, dalla data di versamento,
 un interesse al tasso stabilito dal Consiglio di Stato.
@@ -4551,18 +4636,12 @@ negoziabili o fideiussione solidale o bancaria.
 3La richiesta di garanzia è notificata al debitore d’imposta e può essere impugnata, entro il termine
 di trenta giorni, mediante ricorso alla Camera di diritto tributario.
 4Il ricorso non sospende l’esecuzione della richiesta di garanzia.
-257
-258
-
-Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 41.
-Cpv. introdotto dalla L 2.11.2015; in vigore dal 1.1.2016 - BU 2015, 568.
-
 Conseguenze
 Art. 249 1La decisione di richiesta di garanzia è parificata al decreto di sequestro giusta l’articolo
 274 della Legge federale sull’esecuzione e il fallimento. Il sequestro è eseguito dal competente
 ufficio di esecuzione.
 2Non è ammessa l’opposizione al decreto di sequestro prevista nell’articolo 278 della legge
-259
+262
 federale sulla esecuzione e sul fallimento.
 Divieto di disporre dei beni
 Art. 250 L’autorità fiscale può emanare un divieto di disporre dei beni del defunto fino al
@@ -4573,7 +4652,7 @@ Art. 251 1L’autorità cantonale e l’autorità comunale si prestano, in caso 
 reciproco aiuto e informazione.
 2Il sequestro o la garanzia possono essere estesi anche all’imposta comunale.
 Ipoteca legale
-1 In generale
+1. In generale
 Art. 252 1Per il pagamento di tutte le imposte cantonali e comunali, che hanno una relazione
 particolare con l’immobile conformemente all’articolo 836 CC, è riconosciuta al Cantone e ai
 Comuni un’ipoteca legale secondo gli articoli 183 e seguenti LAC.
@@ -4584,26 +4663,35 @@ c) imposta sul reddito e sulla sostanza e ai relativi supplementi;
 d) imposta sull’utile e ai relativi supplementi;
 e) imposta di successione e donazione.
 Per le lettere c)-e) l’ipoteca legale è data unicamente per la parte d’imposta che ha una relazione
-260
+263
 particolare con l’immobile.
 2Essa è di rango prevalente agli altri pegni immobiliari e, per la sua validità, non necessita di
 iscrizione a registro fondiario.
+261
+
+Cpv. introdotto dalla L 2.11.2015; in vigore dal 1.1.2016 - BU 2015, 568.
+Cpv. modificato dalla L 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 479.
+263
+Cpv. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 475.
+262
+
 3L’ipoteca legale decade se, entro cinque anni dalla crescita in giudicato della tassazione a cui si
+
 riferisce, non è notificato il conteggio conformemente all’articolo 253.
 4L’autorità fiscale rilascia, a richiesta del notaio o di terze persone autorizzate dal debitore
 dell’imposta, come pure di terze persone portatrici del pegno immobiliare sul fondo oggetto della
 domanda, attestazioni vincolanti sull’importo del credito garantito da ipoteca legale anche quando
 la relativa imposta non è ancora scaduta.
 5Le attestazioni vincolanti comprendono tutte le ipoteche legali costituite entro il 31 dicembre
-261
+264
 2011.
-6È riservato l’articolo 253a.262
+6È riservato l’articolo 253a.265
 2. Calcolo provvisorio
-263
+266
 Art. 252a
 Dopo l’emissione del calcolo provvisorio l’autorità fiscale può procedere con
 l’iscrizione dell’ipoteca legale nel registro fondiario.
-264
+267
 
 3. Procedura
 Art. 253 1La pretesa di imposta garantita da ipoteca legale è stabilita dall’autorità fiscale
@@ -4615,24 +4703,8 @@ termini stabiliti dagli articoli 206 e 227.
 3Con il reclamo e il ricorso possono essere contestati il principio dell’ipoteca legale, l’ammontare
 della stessa e l’oggetto del pegno.
 4L’autorità fiscale può rinunciare all’ipoteca legale quando l’importo dell’imposta è di poco conto.
-
-259
-
-Cpv. modificato dalla L 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 479.
-Cpv. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 475.
-261
-Cpv. modificato dalla L 2.11.2015; in vigore dal 1.1.2016 - BU 2015, 568; precedente modifica: BU
-2012, 475.
-262
-Cpv. introdotto dalla L 27.6.2012; in vigore dal 1.1.2014 - BU 2012, 475.
-263
-Art. introdotto dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 475.
-264
-Nota marginale modificata dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 475.
-260
-
 4. Obbligo di deposito
-265
+268
 1Nei casi di trasferimento di proprietà immobiliare o di negozi giuridici parificabili
 Art. 253a
 economicamente a un trasferimento di proprietà ai sensi dell’art. 124, l’alienante deve versare allo
@@ -4650,10 +4722,10 @@ dal trasferimento della proprietà, ritenuto che per i trapassi immobiliari fa s
 dell’avvenuta iscrizione del trapasso di proprietà nel libro mastro del Registro fondiario.
 2bisL’alienante che omette di versare il deposito o di prestare una garanzia bancaria irrevocabile è
 diffidato a rimediarvi entro un congruo termine. Per ogni diffida è percepita una tassa stabilita dal
-266
+269
 Consiglio di Stato.
 2terContro la diffida è data facoltà di reclamo all’autorità di riscossione e di ricorso alla Camera di
-267
+270
 diritto tributario entro i termini stabiliti dagli articoli 206 e 227.
 3L’alienante è esonerato dal pagamento del deposito:
 a) quando è un soggetto esente dall’imposta sugli utili immobiliari ai sensi dell’articolo 126;
@@ -4666,14 +4738,34 @@ del pegno, ma non per il debitore d’imposta, per tutte le ipoteche legali cost
 che non richiedono l’iscrizione nel registro fondiario.
 5Le imposte scadute garantite da ipoteche legali che risultano dal relativo conteggio, nella misura
 in cui sono scoperte, saranno compensate con il deposito versato.
+
+264
+
+Cpv. modificato dalla L 2.11.2015; in vigore dal 1.1.2016 - BU 2015, 568; precedente modifica: BU
+2012, 475.
+265
+Cpv. introdotto dalla L 27.6.2012; in vigore dal 1.1.2014 - BU 2012, 475.
+266
+Art. introdotto dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 475.
+267
+Nota marginale modificata dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 475.
+268
+Art. modificato dalla L 2.11.2015; in vigore dal 1.1.2016 - BU 2015, 568; precedente modifica: BU
+2012, 475.
+269
+Cpv. introdotto dalla L 23.3.2015; in vigore dal 1.1.2015 - BU 2015, 221.
+270
+Cpv. introdotto dalla L 23.3.2015; in vigore dal 1.1.2015 - BU 2015, 221.
+
 6Sul deposito versato è dovuto un interesse rimunerativo secondo le modalità e i tassi stabiliti dal
+
 Consiglio di Stato.
 7La durata del deposito è legata alla prescrizione dei relativi crediti d’imposta garantiti da ipoteca
 legale.
-268
+271
 
 5. Doveri del notaio
-269
+272
 Art. 254 1Il notaio rogante informa esplicitamente le parti sull’esistenza, la portata e le
 conseguenze dell’istituto dell’ipoteca legale prevista dagli articoli 127 e 252-253a della legge,
 nonché dagli articoli 183 e seguenti LAC a garanzia del pagamento dei crediti d’imposta del
@@ -4684,7 +4776,7 @@ imposte non ancora scadute che hanno una relazione particolare con l’immobile.
 2bisIl notaio rogante informa le parti sull’obbligo di effettuare il versamento di un deposito su un
 conto bancario del Cantone o di prestare una garanzia bancaria irrevocabile (art. 253a), a
 garanzia delle ipoteche legali costituite dopo il 1° gennaio 2012 e sugli effetti in caso
-270
+273
 d’inosservanza.
 3Dell’avvenuta informazione nei termini stabiliti dal presente articolo deve essere data conferma
 nell’atto pubblico.
@@ -4692,22 +4784,6 @@ Cancellazione dal registro di commercio
 Art. 255 Una persona giuridica può essere cancellata dal registro di commercio soltanto quando
 l’autorità fiscale abbia comunicato all’ufficio del registro di commercio che l’imposta dovuta è stata
 pagata o coperta da garanzie.
-
-265
-
-Art. modificato dalla L 2.11.2015; in vigore dal 1.1.2016 - BU 2015, 568; precedente modifica: BU
-2012, 475.
-266
-Cpv. introdotto dalla L 23.3.2015; in vigore dal 1.1.2015 - BU 2015, 221.
-267
-Cpv. introdotto dalla L 23.3.2015; in vigore dal 1.1.2015 - BU 2015, 221.
-268
-Nota marginale modificata dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 475.
-269
-Art. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 475.
-270
-Cpv. introdotto dalla L 27.6.2012; in vigore dal 1.1.2014 - BU 2012, 475.
-
 Costituzione di garanzie per l’imposta
 dovuta in caso di mediazione di fondi
 Art. 256 Se una persona fisica o giuridica che non ha domicilio né sede, né amministrazione
@@ -4727,10 +4803,10 @@ quest’ultima, in particolare:
 a) non consegna la dichiarazione d’imposta o gli allegati;
 b) non adempie all’obbligo di fornire attestazioni, informazioni o comunicazioni;
 c) viola gli obblighi che gli incombono come erede o terzo nella procedura d’inventario;
-è punito con la multa.
 d) non versa il deposito o non presta la garanzia bancaria irrevocabile previsti dall’articolo
-271
+274
 253a;
+è punito con la multa.
 2La multa è di 1000.- franchi al massimo e, in casi gravi o di recidiva, 10’000.- franchi al massimo.
 CAPITOLO II
 Sottrazione d’imposta
@@ -4742,16 +4818,27 @@ trattiene o la trattiene in misura insufficiente,
 chiunque, intenzionalmente o per negligenza, ottiene una restituzione illecita d’imposta o un
 condono ingiustificato,
 è punito con la multa.
+271
+
+Nota marginale modificata dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 475.
+Art. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 475.
+273
+Cpv. introdotto dalla L 27.6.2012; in vigore dal 1.1.2014 - BU 2012, 475.
+274
+Lett. introdotta dalla L 27.6.2012; in vigore dal 1.1.2014 - BU 2012, 475.
+272
+
 2La multa equivale di regola all’importo dell’imposta sottratta. In caso di colpa lieve, può essere
+
 ridotta fino a un terzo e, in caso di colpa grave, aumentata fino al triplo dell’imposta sottratta.
 3Se il contribuente denuncia spontaneamente per la prima volta una sottrazione d’imposta, si
 prescinde dall’aprire un procedimento penale (autodenuncia esente da pena), a condizione che:
 a) la sottrazione d’imposta non sia nota ad alcuna autorità fiscale;
 b) egli aiuti senza riserve l’amministrazione a determinare l’ammontare dell’imposta sottratta; e
-272
+275
 c) si adoperi seriamente per pagare l’imposta dovuta.
 4Ad ogni ulteriore autodenuncia la multa è ridotta a un quinto dell’imposta sottratta, sempre che
-273
+276
 siano adempiute le condizioni di cui al capoverso 3.
 Tentativo di sottrazione
 Art. 259 1Chiunque tenta di sottrarre un’imposta è punito con la multa.
@@ -4766,23 +4853,13 @@ per il pagamento dell’imposta sottratta.
 massimo.
 3Se una persona di cui al capoverso 1 si denuncia spontaneamente per la prima volta e se sono
 adempiute le condizioni di cui all’articolo 258 capoverso 3 lettere a e b, si prescinde dall’aprire un
-274
+277
 procedimento penale e la responsabilità solidale decade.
-271
-
-Lett. introdotta dalla L 27.6.2012; in vigore dal 1.1.2014 - BU 2012, 475.
-Cpv. modificato dalla L 2.12.2008; in vigore dal 1.1.2010 - BU 2009, 42.
-273
-Cpv. introdotto dalla L 2.12.2008; in vigore dal 1.1.2010 - BU 2009, 42.
-274
-Cpv. introdotto dalla L 2.12.2008; in vigore dal 1.1.2010 - BU 2009, 42.
-272
-
 Dissimulazione o distrazione di
 valori nella procedura di inventario
 Art. 261 1Chiunque dissimula o distrae beni successori di cui è tenuto ad annunciare l’esistenza
 nella procedura d’inventario, nell’intento di sottrarli all’inventario, chiunque istiga a un tale atto o vi
-275
+278
 presta aiuto, è punito con la multa.
 2La multa è di 10’000.- franchi al massimo e, in casi gravi o di recidiva, di 50’000.- franchi al
 massimo.
@@ -4793,11 +4870,11 @@ prescinde dall’aprire un procedimento penale per dissimulazione o distrazione 
 nella procedura d’inventario o per eventuali altri reati commessi in questo ambito (autodenuncia
 esente da pena), a condizione che:
 a) l’infrazione non sia nota ad alcuna autorità fiscale; e
-276
+279
 b) la persona aiuti senza riserve l’amministrazione a correggere l’inventario.
 Art. 262
 
-277
+280
 
 …
 
@@ -4807,13 +4884,30 @@ contribuente è tenuto a pagare soltanto l’importo sottratto e l’interesse d
 dall’articolo 236. Il rappresentante legale è colpito personalmente con le multe previste dal
 presente titolo.
 Responsabilità dei coniugi in caso di sottrazione
-278
+281
 Art. 264 Il contribuente che vive in comunione domestica con il proprio coniuge è multato
 soltanto per la sottrazione dei suoi elementi imponibili. È fatto salvo l’articolo 260. Il solo fatto di
 controfirmare la dichiarazione d’imposta non costituisce infrazione ai sensi dell’articolo 260.
 CAPITOLO III
 Persone giuridiche
+
+275
+
+Cpv. modificato dalla L 2.12.2008; in vigore dal 1.1.2010 - BU 2009, 42.
+Cpv. introdotto dalla L 2.12.2008; in vigore dal 1.1.2010 - BU 2009, 42.
+277
+Cpv. introdotto dalla L 2.12.2008; in vigore dal 1.1.2010 - BU 2009, 42.
+278
+Cpv. modificato dalla L 2.12.2008; in vigore dal 1.1.2010 - BU 2009, 42.
 279
+Cpv. introdotto dalla L 2.12.2008; in vigore dal 1.1.2010 - BU 2009, 42.
+280
+Art. abrogato dalla L 19.6.2006; in vigore dal 1.1.2005 - BU 2006, 295.
+281
+Art. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84.
+276
+
+282
 
 In generale
 Art. 265 1Se la violazione degli obblighi procedurali, la sottrazione o il tentativo di sottrazione
@@ -4825,7 +4919,7 @@ l’articolo 260.
 4I capoversi da 1 a 3 si applicano per analogia alle corporazioni e agli stabilimenti di diritto estero,
 come anche alle comunità di persone straniere senza personalità giuridica.
 Autodenuncia
-280
+283
 1Se una persona giuridica assoggettata all’imposta denuncia spontaneamente per
 Art. 265a
 la prima volta una sottrazione d’imposta commessa nell’esercizio della sua attività, si prescinde
@@ -4842,23 +4936,7 @@ della trasformazione;
 c) dalla persona giuridica che sussiste dopo un’incorporazione (art. 3 cpv. 1 lett. a LFus) o una
 separazione (art. 29 lett. b LFus), per le sottrazioni d’imposta commesse prima
 dell’incorporazione o della separazione.
-
-275
-
-Cpv. modificato dalla L 2.12.2008; in vigore dal 1.1.2010 - BU 2009, 42.
-Cpv. introdotto dalla L 2.12.2008; in vigore dal 1.1.2010 - BU 2009, 42.
-277
-Art. abrogato dalla L 19.6.2006; in vigore dal 1.1.2005 - BU 2006, 295.
-278
-Art. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84.
-279
-Nota marginale modificata dalla L 2.12.2008; in vigore dal 1.1.2010 - BU 2009, 42.
-280
-Art. introdotto dalla L 2.12.2008; in vigore dal 1.1.2010 - BU 2009, 42.
-276
-
 3L’autodenuncia esente da pena deve essere presentata dagli organi o dai rappresentanti della
-
 persona giuridica. Nei loro confronti non si procede penalmente e la loro responsabilità solidale
 decade.
 4Se un ex membro di un organo della persona giuridica o un ex rappresentante della persona
@@ -4873,7 +4951,7 @@ presentare autodenuncia.
 CAPITOLO IV
 Procedura
 Procedura
-281
+284
 Art. 266 1Le multe per violazione di obblighi di procedura di cui all’articolo 257 sono pronunciate
 dall’autorità fiscale competente.
 2Le procedure penali per sottrazione d’imposta sono di competenza dell’autorità fiscale che vi dà
@@ -4887,29 +4965,42 @@ prova ai sensi dell’articolo 206 capoverso 3, né sotto comminatoria di una mu
 degli obblighi procedurali.
 3Se la procedura per sottrazione d’imposta non è ancora stata iniziata o conclusa al momento del
 decesso del contribuente, sarà iniziata o conclusa nei confronti degli eredi.
-4Alle procedure per violazione degli obblighi procedurali e a quelle per sottrazione d’imposta sono
-applicabili le norme della procedura di tassazione e di ricorso.
+4L’autorità competente ai sensi dei cpv. 1 e 2 del presente articolo, terminata l’istruttoria, emana
+una decisione che è notificata per scritto all’interessato. Alle procedure per violazione degli
+obblighi procedurali e a quelle per sottrazione d’imposta sono applicabili le norme della procedura
+285
+di tassazione e di ricorso.
+
+282
+
+Nota marginale modificata dalla L 2.12.2008; in vigore dal 1.1.2010 - BU 2009, 42.
+Art. introdotto dalla L 2.12.2008; in vigore dal 1.1.2010 - BU 2009, 42.
+284
+Art. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84.
+285
+Cpv. modificato dalla L 8.11.2016; in vigore dal 1.1.2017 - BU 2016, 528.
+283
+
 CAPITOLO V
 Prescrizione dell’azione penale
 Prescrizione dell’azione penale
+286
 Art. 267 1L’azione penale si prescrive:
-a) nel caso di violazione di obblighi procedurali, in due anni, e nel caso di tentativo di sottrazione
-d’imposta, in quattro anni dopo la chiusura definitiva del procedimento durante il quale sono
-stati violati gli obblighi procedurali oppure è stato commesso il tentativo di sottrazione;
-b) nel caso di sottrazione consumata d’imposta, in dieci anni dalla fine del periodo fiscale oppure
-dell’anno in cui è avvenuta l’iscrizione a registro fondiario, rispettivamente la conclusione del
-negozio giuridico per i quali il contribuente non è stato tassato o è stato tassato
-insufficientemente oppure per il quale la ritenuta d’imposta alla fonte non è stata effettuata
-conformemente alla legge, oppure in dieci anni a contare dalla fine dell’anno civile nel corso
-del quale sono stati ottenuti una restituzione indebita d’imposta o un condono ingiustificato
-d’imposta oppure sono stati dissimulati o distratti beni nella procedura d’inventario;
+a) nel caso di violazione di obblighi procedurali, in tre anni, e nel caso di tentativo di sottrazione
+d’imposta, in sei anni dopo la chiusura definitiva del procedimento durante il quale sono stati
+violati gli obblighi procedurali oppure è stato commesso il tentativo di sottrazione;
+b) nel caso di sottrazione consumata d’imposta:
+- in dieci anni dalla fine del periodo fiscale per il quale il contribuente non è stato tassato o è
+stato tassato insufficientemente oppure per il quale la ritenuta d’imposta alla fonte non è
+stata effettuata conformemente alla legge, oppure
+- in dieci anni dalla fine dell’anno civile nel corso del quale sono stati ottenuti una
+restituzione indebita d’imposta o un condono ingiustificato d’imposta o sono stati
+dissimulati o distratti beni successori nella procedura d’inventario;
 c) nel caso di sottrazione consumata d’imposta sulle successioni e sulle donazioni, in dieci anni
 dalla fine dell’anno in cui ebbero luogo l’apertura della successione o l’esecuzione della
 liberalità.
-2La prescrizione è interrotta da ogni atto del procedimento penale nei confronti del contribuente o
-di una delle persone menzionate dall’articolo 260. L’interruzione è opponibile al contribuente e a
-queste persone. Un nuovo termine decorre a contare da ogni interruzione, ma la prescrizione non
-può protrarsi complessivamente per più della metà della sua durata iniziale.
+2La prescrizione non interviene se prima della scadenza del termine di prescrizione è pronunciata
+una decisione dall’autorità competente di prima istanza (art. 266 cpv. 4).
 CAPITOLO VI
 Riscossione e prescrizione delle multe e delle spese
 Riscossione e prescrizione
@@ -4917,58 +5008,70 @@ delle multe e delle spese
 Art. 268 1Le multe e le spese stabilite nella procedura fiscale penale sono riscosse secondo gli
 articoli 239, 242-255.
 2La prescrizione è retta dall’articolo 194.
-
-281
-
-Art. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84.
-
 TITOLO II
 Delitti fiscali
 Frode fiscale
 Art. 269 1Chiunque per commettere una sottrazione d’imposta ai sensi degli articoli 258-260, fa
 uso, a scopo di inganno, di documenti falsi, alterati o contenutisticamente inesatti, quali libri
 contabili, bilanci, conti economici o certificati di salario e altre attestazioni di terzi, è punito con la
-282
-pena detentiva fino a tre anni o con la pena pecuniaria.
+pena detentiva fino a tre anni o con la pena pecuniaria. Oltre alla pena condizionalmente sospesa
+287
+il giudice può infliggere una multa sino a 10 000 franchi.
 2E’ riservata la pena per sottrazione d’imposta.
 3In caso di autodenuncia ai sensi degli articoli 258 capoverso 3 o 265a capoverso 1, si prescinde
 dall’aprire un procedimento penale per tutti gli altri reati commessi allo scopo della sottrazione
 d’imposta di cui si tratta. La presente disposizione è applicabile anche ai casi di cui agli articoli 260
-283
+288
 capoverso 3 e 265a capoversi 3 e 4.
 Appropriazione indebita di imposte alla fonte
 Art. 270 1Chiunque, tenuto a trattenere un’imposta alla fonte, impiega a profitto proprio o di un
-terzo la ritenuta d’imposta, è punito con la pena detentiva fino a tre anni o con la pena
-284
-pecuniaria.
+terzo la ritenuta d’imposta, è punito con la pena detentiva fino a tre anni o con la pena pecuniaria.
+Oltre alla pena condizionalmente sospesa il giudice può infliggere una multa sino a 10 000
+289
+franchi.
 2Se viene commessa un’appropriazione indebita di imposte alla fonte nella sfera di affari di una
 persona giuridica, di una società di persone, di una corporazione o di un’istituzione di diritto
 pubblico è applicabile il capoverso 1 alle persone che hanno agito o che avrebbero dovuto
-285
+290
 agire.
 3In caso di autodenuncia ai sensi degli articoli 258 capoverso 3 o 265a capoverso 1, si prescinde
 dall’aprire un procedimento penale per appropriazione indebita d’imposte alla fonte e per altri reati
 commessi a tale scopo. La presente disposizione è applicabile anche ai casi di cui agli articoli 260
-286
+291
 capoverso 3 e 265a capoversi 3 e 4.
+286
+
+Art. modificato dalla L 8.11.2016; in vigore dal 1.1.2017 - BU 2016, 528.
+Cpv. modificato dalla L 8.11.2016; in vigore dal 1.1.2017 - BU 2016, 528; precedente modifica: BU
+2007, 20.
+288
+Cpv. introdotto dalla L 2.12.2008; in vigore dal 1.1.2010 - BU 2009, 42.
+289
+Cpv. modificato dalla L 8.11.2016; in vigore dal 1.1.2017 - BU 2016, 528; precedente modifica: BU
+2007, 20.
+290
+Cpv. introdotto dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
+291
+Cpv. introdotto dalla L 2.12.2008; in vigore dal 1.1.2010 - BU 2009, 42.
+287
+
 Procedura
 Art. 271 1I delitti fiscali sono perseguiti secondo le disposizioni del codice di procedura penale
-287
+292
 del 5 ottobre 2007.
 2La procedura penale sarà aperta su richiesta della Divisione delle contribuzioni trasmettendo gli
 atti al Ministero pubblico.
 3La Divisione delle contribuzioni deve trasmettere gli atti al Ministero pubblico se ha fondati motivi
 per ritenere realizzato un delitto fiscale.
 Prescrizione dell’azione penale
-Art. 272 1L’azione penale per delitti fiscali si prescrive in dieci anni dall’ultima attività delittuosa.
-2La prescrizione è interrotta da ogni atto del procedimento penale nei confronti dell’autore, dell’
-istigatore o del complice. L’interruzione è opponibile a ciascuna di queste persone. Un nuovo
-termine decorre a contare da ogni interruzione, ma la prescrizione non può protrarsi
-complessivamente per più di cinque anni.
+293
+Art. 272 1L’azione penale per delitti fiscali si prescrive in 15 anni dall’ultima attività delittuosa.
+2La prescrizione non interviene se prima della scadenza del termine di prescrizione è pronunciata
+una decisione dall’autorità competente di prima istanza.
 Rapporti con il Codice penale svizzero
 Art. 273 1Le disposizioni generali del Codice penale svizzero sono applicabili, riservate le
 prescrizioni contrarie della presente legge.
-2L’articolo 49 del codice penale si applica unicamente alle pene privative di libertà. 288
+2L’articolo 49 del codice penale si applica unicamente alle pene privative di libertà.294
 PARTE NONA
 IMPOSTE COMUNALI
 TITOLO I
@@ -4979,25 +5082,7 @@ a) un’imposta sul reddito e sulla sostanza delle persone fisiche;
 b) un’imposta sull’utile e sul capitale delle persone giuridiche;
 c) un’imposta immobiliare;
 d) un’imposta personale.
-
-282
-
-Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 20.
-Cpv. introdotto dalla L 2.12.2008; in vigore dal 1.1.2010 - BU 2009, 42.
-284
-Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 20.
-285
-Cpv. introdotto dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
-286
-Cpv. introdotto dalla L 2.12.2008; in vigore dal 1.1.2010 - BU 2009, 42.
-287
-Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 260.
-288
-Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 20.
-283
-
 2Essi partecipano all’imposta alla fonte prelevata dal Cantone conformemente agli articoli 104-122
-
 sul reddito di determinate persone fisiche e giuridiche.
 Norme applicabili
 Art. 275 In mancanza di norme particolari sono applicabili per analogia le disposizioni della
@@ -5010,41 +5095,58 @@ Norma generale
 Art. 276 1L’imposta comunale è prelevata in base alle classificazioni per l’imposta cantonale del
 medesimo anno.
 2Essa è calcolata applicando il moltiplicatore comunale all’imposta cantonale base. Resta
-289
+295
 riservato l’articolo 114 capoverso 2.
 3La definizione di moltiplicatore comunale e le modalità di calcolo del medesimo sono stabilite
 dall’articolo 162 della legge organica comunale.
 CAPITOLO II
 Assoggettamento all’imposta
 Appartenenza personale e appartenenza economica
-290
+296
 1Le persone fisiche assoggettate nel Cantone a motivo della loro appartenenza
 Art. 277
 personale devono l’imposta nel Comune in cui hanno il domicilio o la dimora fiscali alla fine del
-291
+297
 periodo fiscale e nei comuni dove sono dati i presupposti per un’appartenenza economica.
+
+292
+
+Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 260.
+Art. modificato dalla L 8.11.2016; in vigore dal 1.1.2017 - BU 2016, 528.
+294
+Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 20.
+295
+Cpv. modificato dalla L 5.11.2014; in vigore dal 1.1.2015 - BU 2014, 589; precedenti modifiche: BU
+1996, 481; BU 1998, 412; BU 2001, 18.
+296
+Art. modificato dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
+297
+Cpv. modificato dalla L 19.6.2006; in vigore dal 1.1.2005 - BU 2006, 295.
+293
+
 2Le persone giuridiche assoggettate nel Cantone a motivo della loro appartenenza personale
+
 devono l’imposta nel Comune dove hanno la sede o l’amministrazione effettiva e nei comuni dove
 sono dati i presupposti per un’appartenenza economica.
 3Le persone fisiche e giuridiche assoggettate nel Cantone a motivo della loro appartenenza
 economica devono l’imposta nei comuni dove sono dati i presupposti di assoggettamento.
 3bisI frontalieri assoggettati nel Cantone a motivo della loro appartenenza economica, devono
 l’imposta al Cantone. Il Cantone assegna una quota dell’imposta ai Comuni, in base a una chiave
-292
+298
 di riparto intercomunale, stabilita dal Consiglio di Stato.
 4Per le imposte annue intere degli articoli 36 e 38 sono determinanti il domicilio o la dimora fiscali
 al momento del conseguimento del provento. L’imposta annua intera dell’articolo 308a capoverso
-293
+299
 2 è dovuta nel Comune di situazione degli immobili.
 Inizio e fine dell’assoggettamento
-294
+300
 1In caso di appartenenza personale per l’inizio e la fine dell’assoggettamento
 Art. 278
 all’imposta comunale valgono per analogia le disposizioni degli articoli 7 e 63.
 2Nelle relazioni intercomunali gli effetti dovuti all’inizio, alla modifica o alla fine
 dell’assoggettamento in virtù dell’appartenenza personale sono disciplinati dagli articoli 54
 capoverso 1 e 63a capoverso 1 nonché, per le persone fisiche assoggettate all’imposta secondo
-295
+301
 gli articoli 104 e 113, dall’articolo 122 capoverso 4.
 3In caso di appartenenza economica l’assoggettamento all’imposta comunale comincia con l’inizio
 del periodo fiscale durante il quale sono stati acquisiti gli elementi imponibili nel Comune e cessa
@@ -5054,28 +5156,9 @@ l’assoggettamento nel Comune di situazione dell’immobile cessa con l’inizi
 durante il quale sono stati alienati. In quest’ultimo caso il reddito non più ripartibile è assegnato al
 Comune di domicilio o dimora fiscali alla fine del periodo fiscale. Per i frontalieri l’assoggettamento
 all’imposta comunale comincia dal primo giorno d’inizio dell’attività lucrativa e cessa con la fine
-296
+302
 dell’esercizio dell’attività lucrativa nel Cantone.
 CAPITOLO III
-289
-
-Cpv. modificato dalla L 5.11.2014; in vigore dal 1.1.2015 - BU 2014, 589; precedenti modifiche: BU
-1996, 481; BU 1998, 412; BU 2001, 18.
-290
-Art. modificato dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
-291
-Cpv. modificato dalla L 19.6.2006; in vigore dal 1.1.2005 - BU 2006, 295.
-292
-Cpv. introdotto dalla L 5.11.2014; in vigore dal 1.1.2015 - BU 2014, 589.
-293
-Cpv. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84.
-294
-Art. modificato dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
-295
-Cpv. modificato dalla L 19.6.2006; in vigore dal 1.1.2005 - BU 2006, 295.
-296
-Cpv. modificato dalla L 5.11.2014; in vigore dal 1.1.2015 - BU 2014, 589.
-
 Riparto intercomunale
 Regola generale
 Art. 279 Se le condizioni di assoggettamento si verificano in più comuni è stabilito un riparto
@@ -5101,10 +5184,24 @@ elementi di cui al capoverso 1.
 Esclusione dal riparto
 Art. 283 1Non si dà luogo al riparto:
 a) quando i requisiti di cui agli articoli 281 e 282 si verificano per meno di tre mesi;
-297
+
+298
+
+Cpv. introdotto dalla L 5.11.2014; in vigore dal 1.1.2015 - BU 2014, 589.
+Cpv. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84.
+300
+Art. modificato dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
+301
+Cpv. modificato dalla L 19.6.2006; in vigore dal 1.1.2005 - BU 2006, 295.
+302
+Cpv. modificato dalla L 5.11.2014; in vigore dal 1.1.2015 - BU 2014, 589.
+299
+
+303
+
 b) …;
 c) quando la quotaparte d’imposta cantonale base è inferiore a 30.-- franchi;
-298
+304
 d) in difetto di tempestiva rivendicazione.
 2La quotaparte d’imposta non ripartita è attribuita al Comune di domicilio o dimora fiscali, di sede o
 amministrazione effettiva e, per i contribuenti limitatamente imponibili, al Comune con la maggior
@@ -5121,6 +5218,7 @@ dati i presupposti oppure prima che la relativa tassazione sia passata in giudic
 2Il riparto deve essere eseguito d’ufficio se i requisiti sono desumibili dagli atti in possesso
 dell’autorità di tassazione.
 3Il riparto è intimato al contribuente e ai comuni interessati.
+
 2 Reclamo
 Art. 286 1Contro il riparto, il contribuente e i comuni interessati possono inoltrare reclamo
 all’autorità di tassazione in tante copie quanti sono gli interessati, più una, entro trenta giorni dalla
@@ -5133,12 +5231,6 @@ diritto tributario in tante copie quanti sono gli interessati, più una, entro i
 dalla notifica.
 2La Camera di diritto tributario trasmette un esemplare del ricorso ad ogni interessato, con la
 fissazione di un termine di 30 giorni per le osservazioni.
-297
-298
-
-Lett. abrogata dalla L 5.11.2014; in vigore dal 1.1.2015 - BU 2014, 589.
-Cpv. modificato dalla L 19.6.2006; in vigore dal 1.1.2005 - BU 2006, 295.
-
 4 Validità del reclamo e del ricorso
 Art. 288 I termini di reclamo e di ricorso di cui agli articoli precedenti sono considerati rispettati
 se osservati da un interessato; le decisioni valgono in ogni caso nei confronti di tutti gli interessati.
@@ -5149,7 +5241,7 @@ conformità della relativa decisione.
 TITOLO III
 Imposta personale
 Assoggettamento e importo
-299
+305
 Art. 290 1L’imposta personale è dovuta da tutte le persone fisiche che, alla fine del periodo
 fiscale o dell’assoggettamento nel Cantone, sono assoggettate in virtù della loro appartenenza
 personale e hanno compiuto il 18.mo anno di età.
@@ -5159,6 +5251,16 @@ TITOLO IV
 Imposta immobiliare
 CAPITOLO I
 Assoggettamento all’imposta
+
+303
+
+Lett. abrogata dalla L 5.11.2014; in vigore dal 1.1.2015 - BU 2014, 589.
+Cpv. modificato dalla L 19.6.2006; in vigore dal 1.1.2005 - BU 2006, 295.
+305
+Art. modificato dalla L 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 72; precedente modifica: BU
+2002, 224.
+304
+
 Assoggettamento
 Art. 291 1Le persone fisiche e giuridiche devono pagare un’imposta immobiliare sugli immobili di
 loro proprietà alla fine dell’anno civile.1)
@@ -5168,19 +5270,19 @@ Art. 292 Non soggiacciono all’imposta immobiliare:
 a) gli immobili appartenenti a soggetti dichiarati esenti dalla presente legge ad eccezione di
 quelli appartenenti alle istituzioni di previdenza professionale (art. 65 lett. d), alle casse
 malattia (art. 65 lett. e), alle imprese di trasporto concessionarie (art. 65 lett. h) e agli
-300
+306
 investimenti collettivi di capitale con possesso fondiario diretto di cui all’articolo 65 lettera l);
-301
+307
 b) …
 CAPITOLO II
 Calcolo dell’imposta
 In generale
-302
+308
 Art. 293
 L’imposta immobiliare è dell’1 per mille del valore di stima ufficiale alla fine
 dell’anno civile, esclusa ogni deduzione di debiti.
 Per i terreni agricoli e forestali
-303
+309
 1Per i terreni riconosciuti agricoli o forestali secondo l’articolo 308a e appartenenti
 Art. 294
 a persone fisiche, l’imposta immobiliare è dell’1 per mille del valore di reddito.
@@ -5190,21 +5292,6 @@ TITOLO V
 Procedura e riscossione
 CAPITOLO I
 Procedura
-
-299
-
-Art. modificato dalla L 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 72; precedente modifica: BU
-2002, 224.
-300
-Lett. modificata dalla L 7.11.2011; in vigore dal 1.1.2012 - BU 2011, 655; precedente modifica: BU
-2009, 84.
-301
-Lett. abrogata dalla L 18.12.2012; in vigore dal 1.1.2013 - BU 2013, 80.
-302
-Art. modificato dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
-303
-Art. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84.
-
 Notifica
 Art. 295 L’intimazione del calcolo dell’imposta comunale avviene per iscritto e deve indicare
 almeno l’ammontare dell’imposta cantonale, il moltiplicatore comunale, l’ammontare dell’imposta
@@ -5220,16 +5307,32 @@ giudicato o della presunta imposta dovuta.
 dell’imposta o di multe.
 4L’autorità cantonale può rappresentare il Comune nella procedura di riscossione delle imposte
 comunali. Nelle procedure di riscossione particolarmente complesse il Consiglio di Stato stabilisce
-304
+310
 la provvigione a favore dell’autorità cantonale.
 5Nelle procedure di riscossione dell’imposta alla fonte, l’autorità cantonale trattiene una quota
 dell’imposta da riversare ai Comuni. Il Consiglio di Stato fissa la quota dell’imposta da
-305
+311
 trattenere.
 Scadenza, termini di pagamento
 Art. 297 La scadenza delle singole rate è fissata annualmente dal Municipio e resa nota
 mediante pubblico avviso. Il termine di pagamento non può essere inferiore a trenta giorni dalle
 scadenze.
+
+306
+
+Lett. modificata dalla L 7.11.2011; in vigore dal 1.1.2012 - BU 2011, 655; precedente modifica: BU
+2009, 84.
+307
+Lett. abrogata dalla L 18.12.2012; in vigore dal 1.1.2013 - BU 2013, 80.
+308
+Art. modificato dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
+309
+Art. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84.
+310
+Cpv. modificato dalla L 17.12.2013; in vigore dal 1.1.2014 - BU 2014, 85.
+311
+Cpv. introdotto dalla L 5.11.2014; in vigore dal 1.1.2015 - BU 2014, 589.
+
 Facilitazioni di pagamento, condono
 Art. 298 1I municipi sono competenti a decidere sulle facilitazioni di pagamento, attenendosi per
 analogia all’articolo 245.
@@ -5261,18 +5364,12 @@ Art. 301 In deroga all’articolo 30, nel primo periodo fiscale di applicazione 
 deducibili unicamente le perdite a partire dai sei anni precedenti l’entrata in vigore della legge,
 sempreché non siano state considerate nel calcolo del reddito imponibile degli anni precedenti.
 Deduzioni generali
-304
-305
-
-Cpv. modificato dalla L 17.12.2013; in vigore dal 1.1.2014 - BU 2014, 85.
-Cpv. introdotto dalla L 5.11.2014; in vigore dal 1.1.2015 - BU 2014, 589.
-
 Art. 302 In deroga all’articolo 32 capoverso 2, e fino al 31 dicembre 2000, la deduzione
 generale per coniugi con doppio reddito è ammessa anche se un coniuge lavora e l’altro beneficia
 di una rendita d’invalidità in base alla legislazione federale.
 Adeguamenti urgenti nell’imposizione
 delle imprese; retroattività
-306
+312
 Art. 302a
 L’articolo 19a capoverso 1 lettera a) si applica anche alla tassazione dei redditi
 conseguiti negli anni fiscali dal 2003 in poi, rispettivamente negli anni di computo 2001 e 2002,
@@ -5293,6 +5390,10 @@ o pregiudizio durevole della salute
 Art. 305 In parziale deroga agli articoli 22 lettera b) e 38, e fino al 31 dicembre 2000, le somme
 uniche o periodiche versate per danno corporale permanente o pregiudizio durevole della salute
 sono esenti da imposta in quanto non rappresentino reddito di compensazione.
+312
+
+Art. introdotto dalla L 13.12.2006; in vigore dal 1.1.2007 - BU 2007, 45.
+
 Prestazioni in capitale provenienti
 dalla previdenza professionale
 Art. 306 In deroga all’articolo 38 capoverso 2, e fino al 31 dicembre 2000, le prestazioni in
@@ -5326,7 +5427,7 @@ conseguiti nei due anni precedenti l’entrata in vigore della presente legge ch
 precedente, erano imponibili nel periodo fiscale successivo, sono tassati, nel primo anno del
 periodo fiscale dell’entrata in vigore della legge, con un’imposta annua intera secondo l’articolo 57.
 Immobili agricoli
-307
+313
 1I proprietari di terreno utilizzato a scopo agricolo o forestale che, nella tassazione
 Art. 308a
 del periodo fiscale 2008, beneficiano della possibilità di essere imposti, per l’intera superficie
@@ -5336,12 +5437,6 @@ al capoverso 1 dell’articolo 42.
 2Se il terreno è alienato interamente o in parte e se al momento della sua alienazione il valore di
 stima ufficiale è superiore a 2.-- fr. il mq. o se cessa la destinazione agricola o forestale, la
 differenza fino al valore di stima ufficiale è colpita, senza deduzione alcuna di debiti, dall’imposta
-306
-307
-
-Art. introdotto dalla L 13.12.2006; in vigore dal 1.1.2007 - BU 2007, 45.
-Art. introdotto dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84.
-
 separata sulla sostanza, distinta da quella ordinaria, che è calcolata per il tempo effettivo
 intercorso dall’inizio della tassazione secondo il valore di reddito, al massimo però per 20 anni e
 prelevata a carico del venditore, senza interessi, con l’aliquota dell’1 per mille.
@@ -5366,7 +5461,12 @@ periodo fiscale di applicazione della stessa.
 2Se i presupposti per una tassazione intermedia si sono verificati prima dell’entrata in vigore della
 presente legge, la richiesta deve essere presentata all’autorità fiscale, o la relativa procedura
 iniziata da quest’ultima, entro 3 anni dalla scadenza del periodo fiscale a cui si riferisce.
-308
+
+313
+
+Art. introdotto dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84.
+
+314
 
 1L’imposta calcolata applicando le aliquote dell’articolo 35 cpv. 1 e 2 è,
 Art. 309a
@@ -5375,14 +5475,14 @@ limitatamente al periodo fiscale 2004, aumentata del 3.823%.
 moltiplicatore comunale secondo l’articolo 276 cpv. 2.
 
 Neutralizzazione 2005 delle aliquote dell’art. 35
-309
+315
 1Per il periodo fiscale 2005, l’imposta calcolata applicando le aliquote dell’articolo
 Art. 309b
 35 capoversi 1 e 2 è aumentata del 2.215%.
 2Tale aumento non si applica ai fini del calcolo dell’imposta cantonale base alla quale applicare il
 moltiplicatore comunale secondo l’articolo 276 capoverso 2.
 Supplemento d’imposta comunale 2006
-310
+316
 1Per il periodo fiscale 2006, l’imposta comunale sul reddito delle persone fisiche
 Art. 309c
 calcolata in base all’articolo 276 è aumentata di un supplemento del 2.215 %.
@@ -5393,10 +5493,10 @@ determina il moltiplicatore d’imposta del periodo fiscale 2006.
 del calcolo del contributo di livellamento degli art. 4, 5 e 6 della LPI;
 del calcolo dell’indice di forza finanziaria degli articoli 8 e 9 LPI;
 del calcolo degli aiuti agli investimenti dell’art. 14 LPI.
-4Il supplemento d’imposta decade se non entra in vigore l’articolo 314d.
+4…317
 Compensazione degli effetti
 alla progressione a freddo
-311
+318
 1In deroga all’articolo 39 e limitatamente alle deduzioni di cui all’articolo 34
 Art. 309d
 capoverso 1 lettere a), b) e c), non si fa luogo alla compensazione degli effetti della progressione a
@@ -5405,19 +5505,7 @@ freddo per il periodo fiscale 2009.
 dell’adeguamento delle deduzioni di cui al capoverso 1 è di 102.6 punti al 31.12.2007 (scala 2005
 = 100 punti).
 Imposizione globale secondo il dispendio
-
-308
-
-Art. introdotto dalla L 18.12.2003; in vigore dal 1.1.2004 - BU 2004, 67.
-Art. introdotto dalla L 14.12.2004; in vigore dal 1.1.2005 - BU 2005,163.
-310
-Art. introdotto dalla L 14.12.2005; in vigore dal 1.1.2006 - BU 2006, 42.
-311
-Art. introdotto dalla L 22.9.2008; in vigore dal 1.1.2009 - BU 2008, 647.
-309
-
-312
-
+319
 Art. 309e
 Per le persone fisiche che al momento dell’entrata in vigore della presente
 modifica di legge erano tassate secondo il dispendio, l’articolo 13 del diritto anteriore si applica
@@ -5436,12 +5524,29 @@ non siano utilizzati per la copertura delle perdite di cui è autorizzata la ded
 patrimoniali, lo scioglimento di accantonamenti e l’omissione di ammortamenti e di
 accantonamenti giustificati dall’uso commerciale.
 Immobili agricoli
-313
+320
 Art. 311
 I terreni utilizzati a scopo agricolo o forestale appartenenti ad associazioni,
 fondazioni e altre persone giuridiche, che, al momento dell’entrata in vigore della legge, erano
 tassati per il loro valore di reddito sono, in caso di alienazione o di cessazione della destinazione
 agricola o forestale, assoggettati al disciplinamento dell’articolo 308a capoverso 2.
+
+314
+
+Art. introdotto dalla L 18.12.2003; in vigore dal 1.1.2004 - BU 2004, 67.
+Art. introdotto dalla L 14.12.2004; in vigore dal 1.1.2005 - BU 2005,163.
+316
+Art. introdotto dalla L 14.12.2005; in vigore dal 1.1.2006 - BU 2006, 42.
+317
+Cpv. abrogato dalla L 20.9.2016; in vigore dal 1.1.2017 - BU 2016, 451.
+318
+Art. introdotto dalla L 22.9.2008; in vigore dal 1.1.2009 - BU 2008, 647.
+319
+Art. introdotto dalla L 2.11.2015; in vigore dal 1.1.2016 - BU 2015, 571.
+320
+Art. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84.
+315
+
 Oneri deducibili
 Art. 312 Non costituiscono oneri giustificati dall’uso commerciale conformemente all’articolo 68
 lettera a) le imposte federali, cantonali e comunali concernenti i periodi fiscali antecedenti l’entrata
@@ -5456,7 +5561,7 @@ delle società cooperative, come pure delle persone giuridiche di cui all’arti
 dei fondi di investimento con possesso fondiario diretto (art. 59 cpv. 2) è aumentata di 1 punto
 percentuale per i quattro periodi fiscali successivi all’entrata in vigore della presente legge.
 Partecipazioni esistenti al 31.12.1996
-314
+321
 1Gli utili in capitale su partecipazioni nonché il ricavo dalla vendita dei relativi diritti
 Art. 314a
 d’opzione non sono considerati nel calcolo del ricavo netto conformemente all’articolo 77
@@ -5478,21 +5583,11 @@ attivi e passivi o è liquidata. La società di capitali o la società cooperati
 sua dichiarazione d’imposta un elenco delle partecipazioni oggetto di una riserva non imposta ai
 sensi del presente articolo. La riserva non imposta è sciolta senza incidenze fiscali il 31 dicembre
 2006.
-
-312
-
-Art. introdotto dalla L 2.11.2015; in vigore dal 1.1.2016 - BU 2015, 571.
-Art. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 84.
-314
-Art. introdotto dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
-313
-
 4Se l’esercizio commerciale termina dopo l’entrata in vigore della modifica della presente legge,
-
 l’imposta sull’utile è calcolata secondo il nuovo diritto per detto esercizio commerciale.
 Imposta sull’utile delle persone giuridiche;
 supplemento d’imposta
-315
+322
 1Per i periodi fiscali 2005, 2006 e 2007 l’aliquota dell’imposta sull’utile delle società
 Art. 314b
 di capitali e delle società cooperative, come pure delle persone giuridiche di cui all’articolo 59
@@ -5508,11 +5603,20 @@ cantonale base alla quale applicare il moltiplicatore comunale secondo l’artic
 4Ai fini dell’applicazione del capoverso 2, sono determinanti l’autofinanziamento ed il risultato del
 conto d’esercizio dopo il calcolo dell’imposta senza considerare il supplemento, dedotto il valore
 nominale della quota parte cantonale sui proventi della vendita degli attivi liberi della Banca
-316
+323
 Nazionale Svizzera.
+
+321
+
+Art. introdotto dalla L 6.12.2000; in vigore dal 1.1.2001 - BU 2001, 8.
+Art. introdotto dalla L 14.12.2004; in vigore dal 1.1.2005 - BU 2005, 163.
+323
+Cpv. introdotto dal DL 8.11.2005; in vigore dal 10.1.2006 - BU 2006, 20.
+322
+
 Imposta immobiliare cantonale delle persone
 giuridiche; supplemento d’imposta
-317
+324
 1Per il periodo fiscale 2005, le aliquote dell’imposta immobiliare cantonale delle
 Art. 314c
 persone giuridiche previste all’articolo 98 sono oggetto di un supplemento d’imposta calcolato
@@ -5543,38 +5647,15 @@ supplementi di cui ai cpv. 1, 2 e 2bis decadono interamente se il conto d’eser
 dopo il calcolo dell’imposta senza considerare il supplemento, chiude in pareggio o con risultato
 positivo. Le imposte nel frattempo eventualmente pagate sono, nella stessa misura, restituite al
 contribuente. La restituzione avviene senza interessi.
-4Il riversamento ai comuni previsto dall’articolo 99 non si applica ai supplementi d’imposta di cui al
-presente articolo.
+325
+4…
 5Ai fini dell’applicazione del capoverso 3, sono determinanti l’autofinanziamento ed il risultato del
 conto d’esercizio dopo il calcolo dell’imposta senza considerare il supplemento, dedotto il valore
 nominale della quota parte cantonale sui proventi della vendita degli attivi liberi della Banca
 Nazionale Svizzera.
-Partecipazione dei comuni alle imposte;
-decadenza transitoria
+326
 
-315
-
-Art. introdotto dalla L 14.12.2004; in vigore dal 1.1.2005 - BU 2005, 163.
-Cpv. introdotto dal DL 8.11.2005; in vigore dal 10.1.2006 - BU 2006, 20.
-317
-Art. modificato dalla L 2.11.2015; in vigore dal 1.1.2016 - BU 2015, 572; precedenti modifiche: BU
-2005, 163; BU 2006, 20; BU 2008, 111; BU 2012, 56.
-316
-
-318
-
-1Lo Stato corrisponde il 40% dell’importo dell’imposta immobiliare di cui all’articolo
-Art. 314d
-95 e seguenti ai comuni di situazione degli immobili. Non si fa luogo tuttavia al riversamento ai
-comuni per le imposte immobiliari a partire dal periodo fiscale 2006 compreso. Resta riservato il
-capoverso 1bis.
-1bisIn deroga al capoverso 1 e all’articolo 99, non si fa luogo al riversamento ai comuni per le
-imposte immobiliari delle aziende idroelettriche a partire dal periodo fiscale 2006 e fino al periodo
-fiscale 2008 compresi.
-2In deroga all’articolo 140 non si fa luogo al riparto d’imposta ai comuni per le imposte sugli utili
-immobiliari relative ai trasferimenti di proprietà iscritti a registro fondiario, rispettivamente alle
-contrattazioni concluse a partire dall’anno 2006 e fino all’anno 2009 compreso.
-3...319
+Art. 314d …
 
 CAPITOLO III
 Imposizione alla fonte
@@ -5593,6 +5674,17 @@ dell’entrata in vigore della legge la cui imposizione non è più oggetto di d
 l’articolo 125 fa stato la situazione dell’ultimo trasferimento imponibile.
 CAPITOLO V
 Procedura
+
+324
+
+Art. modificato dalla L 2.11.2015; in vigore dal 1.1.2016 - BU 2015, 572; precedenti modifiche: BU
+2005, 163; BU 2006, 20; BU 2008, 111; BU 2012, 56.
+325
+Cpv. abrogato dalla L 20.9.2016; in vigore dal 1.1.2017 - BU 2016, 451.
+326
+Art. abrogato dalla L 20.9.2016; in vigore dal 1.1.2017 - BU 2016, 451; precedenti modifiche: BU
+2005, 389; BU 2008, 111; BU 2009, 84; BU 2012, 56; BU 2015, 221.
+
 Rimedi di diritto
 Art. 317 Contro le tassazioni notificate prima dell’entrata in vigore della presente legge e, per
 l’imposta sul maggior valore immobiliare, contro quelle emanate in virtu della Legge concernente
@@ -5612,38 +5704,29 @@ all’articolo 237 non si applicano ai periodi fiscali e alle fattispecie già p
 precedente.
 Disposizione transitoria relativa alla procedura
 semplificata di ricupero d’imposta per gli eredi
-320
+327
 Art. 319a
 Alle successioni aperte prima dell’entrata in vigore dell’articolo 238a sono
 applicabili le disposizioni sul ricupero d’imposta del diritto anteriore.
 CAPITOLO VI
 Disposizioni penali
-
-318
-
-Art. modificato dalla L 23.3.2015; in vigore dal 1.1.2015 - BU 2015, 221; precedenti modifiche: BU
-2005, 389; BU 2008, 111; BU 2009, 84; BU 2012, 56.
-319
-Cpv. abrogato dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 56.
-320
-Art. introdotto dalla L 2.12.2008; in vigore dal 1.1.2010 - BU 2009, 42.
-
 Diritto applicabile
 Art. 320 Alle procedure penali che riguardano periodi fiscali e trasferimenti, come pure
 successioni apertesi e liberalità eseguite prima dell’entrata in vigore della presente legge si
 applicano le disposizioni del diritto precedente nella misura in cui la presente legge non è più
 favorevole al contribuente o all’alienante.
 Prescrizione
-Art. 321 Per le procedure apertesi dopo l’entrata in vigore della legge i termini di cui agli articoli
-267 e 272 non si applicano ai periodi fiscali e alle fattispecie già prescritti in virtù del diritto
-precedente.
-321
+328
+Art. 321 Il nuovo diritto in materia di prescrizione si applica al giudizio dei reati commessi in un
+periodo fiscale precedente l’entrata in vigore della presente modifica di legge, per quanto esso sia
+più favorevole del diritto vigente nel periodo fiscale in cui il reato è stato commesso.
+329
 
 CAPITOLO VII
 Disposizioni concernenti il cambiamento delle basi temporali
 per le persone fisiche
 Principio
-322
+330
 Art. 321a
 Il nuovo diritto concernente la tassazione annuale per le persone fisiche è
 applicabile per la prima volta al periodo fiscale 2003. La tassazione e la riscossione delle imposte
@@ -5651,18 +5734,33 @@ fino all’anno 2002 compreso sono disciplinati dal vecchio diritto.
 Passaggio alla tassazione annuale delle
 persone fisiche
 a) Contribuenti interessati
-323
+331
 Art. 321b
 Il disciplinamento concernente il passaggio alla tassazione annuale delle persone
 fisiche è applicabile ai contribuenti che sono assoggettati all’imposta nel Cantone all’inizio
 dell’anno 2003 e che lo erano anche durante il periodo fiscale 2001/2002.
 b) Imposta sul reddito e sulla sostanza
-324
+332
 Art. 321c
 Le imposte sul reddito e sulla sostanza del periodo fiscale 2003 sono tassate e
 riscosse conformemente al nuovo diritto.
+
+327
+
+Art. introdotto dalla L 2.12.2008; in vigore dal 1.1.2010 - BU 2009, 42.
+Art. modificato dalla L 8.11.2016; in vigore dal 1.1.2017 - BU 2016, 528.
+329
+Capitolo introdotto dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
+330
+Art. introdotti dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
+331
+Art. introdotto dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
+332
+Art. introdotti dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
+328
+
 c) Proventi straordinari degli anni 2001 e 2002
-325
+333
 1I proventi straordinari conseguiti negli anni 2001 e 2002 o in un esercizio che si è
 Art. 321d
 concluso in questi anni soggiacciono, per l’anno fiscale in cui sono stati realizzati, a un’imposta
@@ -5676,7 +5774,7 @@ ammortamenti e degli accantonamenti usuali nel rispettivo esercizio, nonché alt
 derivanti da un’attività lucrativa indipendente.
 Procedura di tassazione dei proventi straordinari
 degli anni 2001 e 2002
-326
+334
 1I proventi straordinari del medesimo anno sono cumulati e soggiacciono,
 Art. 321e
 assieme, ad una sola imposta annua intera.
@@ -5688,32 +5786,13 @@ conseguimento dei proventi straordinari possono essere dedotte.
 5L’imposta comunale è assegnata al Comune dove sono dati i presupposti per l’assoggettamento
 secondo l’articolo 277 capoverso 1.
 Spese straordinarie degli anni 2001 e 2002
-327
+335
 1Dal reddito imponibile tassato nel periodo fiscale 2001/2002 di contribuenti
 Art. 321f
 assoggettati nel Cantone il 1° gennaio 2003 possono essere dedotte le spese straordinarie
 sostenute mediamente negli anni 2001 e 2002.
-321
-
-Capitolo introdotto dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
-Art. introdotti dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
-323
-Art. introdotto dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
-324
-Art. introdotti dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
-325
-Art. introdotto dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
-326
-Art. introdotto dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
-327
-Art. introdotto dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
-322
-
 2Sono considerate spese straordinarie unicamente:
-
-a)
-
-le spese di manutenzione per immobili (art. 31 cpv. 2 e 3), nella misura in cui superano
+a) le spese di manutenzione per immobili (art. 31 cpv. 2 e 3), nella misura in cui superano
 annualmente la deduzione complessiva prevista dall’articolo 31 capoverso 4;
 b) i contributi dell’assicurato a istituzioni della previdenza professionale per il riscatto di anni
 contributivi (art. 32 cpv. 1 lett. d);
@@ -5725,7 +5804,7 @@ applicabile è quella dell’articolo 234. La presentazione della dichiarazione 
 all’articolo 321h è considerata quale domanda di revisione.
 Modifica dell’assoggettamento nelle relazioni
 intercantonali negli anni 2001 o 2002
-328
+336
 1In caso di partenza dal Cantone negli anni 2001 o 2002 i proventi straordinari
 Art. 321g
 dell’articolo 321d e le spese straordinarie dell’articolo 321f conseguiti o sostenuti fino alla data di
@@ -5734,7 +5813,7 @@ partenza sono imponibili, rispettivamente deducibili in Ticino.
 spese straordinarie dell’articolo 321f conseguiti o sostenuti dalla data di arrivo nel Cantone fino al
 31 dicembre 2002 sono imponibili, rispettivamente deducibili in Ticino.
 Dichiarazione di imposta per gli anni 2001 e 2002
-329
+337
 1I contribuenti devono presentare, nell’anno 2003, una dichiarazione di imposta
 Art. 321h
 completa compilata conformemente alle disposizioni concernenti la tassazione biennale
@@ -5743,9 +5822,22 @@ dell’imposta preventiva, a procedere alle comunicazioni all’AVS per gli indi
 senza attività lucrativa e a verificare i casi di tassazione intermedia.
 2La dichiarazione di imposta deve essere comprensiva dei redditi straordinari (art. 321d) e delle
 spese straordinarie di cui si chiede la deduzione (art. 321f).
+
+333
+
+Art. introdotto dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
+Art. introdotto dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
+335
+Art. introdotto dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
+336
+Art. introdotto dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
+337
+Art. introdotti dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
+334
+
 Tassazione intermedia per cessazione
 di attività negli anni 2001 o 2002
-330
+338
 Art. 321i
 In relazione all’articolo 55 lettera b) della Legge tributaria del 21 giugno 1994 la
 tassazione intermedia è data anche quando la cessazione dell’attività lavorativa ha una durata di
@@ -5758,34 +5850,20 @@ legge.
 2Esso definisce le autorità competenti previste dalla legge ed è autorizzato a delegare i propri
 compiti alle autorità amministrative a lui subordinate.
 Collaborazione in materia di imposta federale diretta
-331
+339
 1Quando in materia di imposta federale diretta, di imposta preventiva, di tassa
 Art. 323
 d’esenzione dall’obbligo militare o di convenzioni internazionali di doppia imposizione è prevista la
 collaborazione delle autorità cantonali, il Consiglio di Stato è autorizzato a designare le autorità
 competenti e a stabilire, entro i limiti del diritto federale, le necessarie disposizioni esecutive.
 2La Camera di diritto tributario del Tribunale di appello funge da commissione cantonale di ricorso
-332
+340
 ai sensi della legislazione fiscale federale.
 TITOLO III
 Diritto previgente
 Abrogazioni
 Art. 324 1Con l’entrata in vigore della presente legge sono abrogati la Legge tributaria del 28
 settembre 1976, nonché il Decreto legislativo del 13 marzo 1979 che deroga ad alcune norme
-328
-
-Art. introdotto dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
-Art. introdotti dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224.
-330
-Art. introdotto dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224. L’articolo 321i è applicato
-retroattivamente agli eventi che si verificano negli anni 2001 e 2002 - BU 2002, 232.
-331
-Art. modificato dalla L 9.6.1997; in vigore dal 22.7.1997 - BU 1997, 375; precedente modifica: BU
-1995, 411.
-332
-Cpv. introdotto dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 260.
-329
-
 della Legge tributaria del 28 settembre 1976, come pure la Legge concernente l’imposta sul
 maggior valore immobiliare del 17 dicembre 1964.
 2Con riserva delle disposizioni transitorie, la Legge tributaria del 28 settembre 1976 e la Legge
@@ -5798,31 +5876,49 @@ Art. 325
 I.
 La Legge sulla compensazione intercomunale del 18 dicembre 1979 è modificata nel modo
 seguente:
-333
+341
 Art. 10 cpv. 1 lett. b)
 II.
 La Legge sulla costituzione di riserve di crisi al beneficio di sgravi fiscali del 19 settembre 1988 è
 modificata nel modo seguente:
-334
+342
 Art. 2; 5; 8
 III.
 La Legge per il riparto in sede comunale dell’imposta delle aziende idroelettriche, delle aziende del
 gas e dell’acqua potabile, delle imprese ferroviarie, tramvie e funicolari e delle aziende
 municipalizzate del 13 novembre 1957 è modificata nel modo seguente:
-335
+343
 Ingresso
-336
+344
 Art. 3; 10
 IV.
+338
+
+Art. introdotto dalla L 4.6.2002; in vigore dal 1.1.2003 - BU 2002, 224. L’articolo 321i è applicato
+retroattivamente agli eventi che si verificano negli anni 2001 e 2002 - BU 2002, 232.
+339
+Art. modificato dalla L 9.6.1997; in vigore dal 22.7.1997 - BU 1997, 375; precedente modifica: BU
+1995, 411.
+340
+Cpv. introdotto dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 260.
+341
+Le modifiche qui appresse sono inserite nella L menzionata.
+342
+Le modifiche qui appresse sono inserite nella L menzionata.
+343
+Le modifiche qui appresse sono inserite nella L menzionata.
+344
+Le modifiche qui appresse sono inserite nella L menzionata.
+
 La legge sull’imposta di bollo e sugli spettacoli cinematografici del 20 ottobre 1986 è modificata nel
 modo seguente:
 Art. 7 cpv. 3; 11 cpv. 1, 12 cpv. 1 e 2; 22 cpv. 2 lett. b); 28 cpv. 1 e 2; 30 cpv. 2; 37 cpv. 2; 38;
-337
+345
 39; 40; 41; 42 cpv. 1 e 4; 43; 44; 47; 52; 53.
 V.
 La Legge sull’assicurazione obbligatoria contro le malattie del 28 maggio 1986 è modificata nel
 seguente modo:
-338
+346
 Art. 16 cpv. 2 lett. a) b) c)
 VI.
 La Legge di sovvenzione cantonale alla costruzione delle ferrovie del 24 gennaio 1902 è
@@ -5830,7 +5926,7 @@ modificata nel modo seguente:
 Art. 15 Stralcio.
 VII.
 La Legge sul notariato del 23 febbraio 1983 è modificata nel modo seguente:
-339
+347
 Art. 4
 TITOLO IV
 Entrata in vigore
@@ -5842,20 +5938,12 @@ vigore, nonché ai trasferimenti di proprietà iscritti a registro fondiario, ri
 contrattazioni concluse, come pure alle successioni apertesi e alle liberalità eseguite a partire dalla
 sua entrata in vigore.
 
-333
+Pubblicata nel BU 1994, 345.
+
+345
 
 Le modifiche qui appresse sono inserite nella L menzionata.
 Le modifiche qui appresse sono inserite nella L menzionata.
-335
+347
 Le modifiche qui appresse sono inserite nella L menzionata.
-336
-Le modifiche qui appresse sono inserite nella L menzionata.
-337
-Le modifiche qui appresse sono inserite nella L menzionata.
-338
-Le modifiche qui appresse sono inserite nella L menzionata.
-339
-Le modifiche qui appresse sono inserite nella L menzionata.
-334
-
-Pubblicato nel BU 1994, 345.
+346
