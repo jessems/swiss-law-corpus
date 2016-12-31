@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "811.01"
 title: "Gesundheitsgesetz"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/105926/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/105933/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20182"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur la santé publique * (LSP)
-du 02.12.1984 (état au 01.01.2014)
+du 02.12.1984 (état au 01.01.2017)
 
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
@@ -37,9 +37,8 @@ publiques et privées de la santé publique.
 3
 
 Sont réservées les dispositions spéciales du droit fédéral, du droit cantonal et
-des conventions intercantonales en matière de santé publique et de
-prévoyance sociale, en particulier la législation sur les hôpitaux, sur les
-épidémies et sur les œuvres sociales. *
+des conventions intercantonales en matière de santé publique et de prévoyance sociale, en particulier la législation sur les hôpitaux, sur les épidémies
+et sur les œuvres sociales. *
 Art. 2
 
 Soins de santé publique
@@ -69,8 +68,7 @@ Art. 3
 2 En particulier
 2.1 Coordination, prévention
 1
-L'Etat et les communes favorisent la coordination entre le traitement
-ambulatoire et le traitement hospitalier.
+L'Etat et les communes favorisent la coordination entre le traitement ambulatoire et le traitement hospitalier.
 2
 
 Ils veillent à favoriser de manière appropriée la promotion de la santé et les
@@ -98,15 +96,12 @@ formation, formation continue et perfectionnement,
 saisie et évaluation de données sur l’état de santé de la population et sur
 la couverture en soins.
 2
-Il peut conclure avec les prestataires désignés à l’alinéa 1 des contrats fixant
-le type, le volume et la qualité des prestations ainsi que leur rétribution et les
-exigences en matière d’assurance qualité.
+Il peut conclure avec les prestataires désignés à l’alinéa 1 des contrats. *
 Art. 4a *
 2.3 Maladies transmissibles
 1
 Le Conseil-exécutif règle par voie d'ordonnance la lutte contre les maladies
-transmissibles de l'homme prescrite par la législation fédérale sur les
-épidémies et la tuberculose.
+transmissibles de l'homme prescrite par la législation fédérale sur les épidémies et la tuberculose.
 2
 
 Les subventions en faveur de la lutte contre les maladies transmissibles de
@@ -118,24 +113,24 @@ Police sanitaire
 Des prescriptions seront édictées et des mesures de police sanitaire seront
 prises afin de prévenir ou d'éliminer les faits qui constituent un danger pour la
 santé.
+2
+
+La présente loi ainsi que les ordonnances du Conseil-exécutif règlent notamment la surveillance dans les domaines suivants: *
+a
+b
+
+l'exercice des professions sanitaires,
+le commerce des médicaments,
 
 3
 
 811.01
 
-2
-
-La présente loi ainsi que les ordonnances du Conseil-exécutif règlent
-notamment la surveillance dans les domaines suivants: *
-a
-b
 c*
 d*
 e*
 f*
 
-l'exercice des professions sanitaires,
-le commerce des médicaments,
 le commerce des produits chimiques,
 le commerce des denrées alimentaires,
 les piscines et
@@ -145,8 +140,7 @@ les inhumations.
 Art. 6
 Principe
 1
-L'Etat et les communes appliquent la présente loi conformément aux
-dispositions qui suivent.
+L'Etat et les communes appliquent la présente loi conformément aux dispositions qui suivent.
 Art. 7
 
 Tâches de l'Etat
@@ -156,9 +150,8 @@ Le Conseil-exécutif exerce la haute surveillance sur la santé publique.
 Art. 8 *
 2 Direction de la santé publique et de la prévoyance sociale
 1
-La Direction de la santé publique et de la prévoyance sociale applique la
-présente loi dans tous les domaines où aucune autre autorité ou institution
-n'est déclarée compétente.
+La Direction de la santé publique et de la prévoyance sociale applique la présente loi dans tous les domaines où aucune autre autorité ou institution n'est
+déclarée compétente.
 2
 
 Elle est compétente pour délier une personne du secret professionnel au
@@ -183,6 +176,11 @@ prévoyance sociale. *
 
 Le Conseil-exécutif est autorisé à constituer d'autres commissions pour
 l'étude de questions spécifiques dans le domaine de la santé publique.
+3
+
+Le Conseil-exécutif arrête par voie d'ordonnance les tâches, l'organisation et
+le règlement interne du Collège de santé et des commissions.
+
 1)
 
 RS 311.0
@@ -191,10 +189,6 @@ RS 311.0
 
 4
 
-3
-
-Le Conseil-exécutif arrête par voie d'ordonnance les tâches, l'organisation et
-le règlement interne du Collège de santé et des commissions.
 Art. 10
 4 Planification de la santé publique, évaluation
 1
@@ -202,17 +196,14 @@ La Direction de la santé publique et de la prévoyance sociale procède à la
 planification de la santé publique, puis à l'évaluation des expériences faites. *
 2
 
-Les principes de la planification de la santé publique sont soumis à
-l'approbation du Grand Conseil.
+Les principes de la planification de la santé publique sont soumis à l'approbation du Grand Conseil.
 3
 
 Les institutions de la santé publique qui bénéficient du soutien financier des
-pouvoirs publics se doivent de mettre à la disposition de la Direction de la
-santé publique et de la prévoyance sociale , tout en garantissant la protection
-de la personnalité, les informations qui sont nécessaires à la planification et à
-l'évaluation. Lorsque les institutions non subventionnées fournissent
-spontanément les informations nécessaires, elles peuvent recevoir une
-indemnité appropriée pour le travail effectué. *
+pouvoirs publics se doivent de mettre à la disposition de la Direction de la santé publique et de la prévoyance sociale , tout en garantissant la protection de la
+personnalité, les informations qui sont nécessaires à la planification et à l'évaluation. Lorsque les institutions non subventionnées fournissent spontanément
+les informations nécessaires, elles peuvent recevoir une indemnité appropriée
+pour le travail effectué. *
 Art. 11 *
 
 …
@@ -220,10 +211,8 @@ Art. 11 *
 Art. 12
 Tâches des communes
 1
-Les communes sont chargées des tâches relevant des soins de la santé
-publique et de la police sanitaire au niveau local. Elles s'acquittent également
-des tâches que leur attribue la législation sur la santé publique et mettent en
-application les décisions des autorités et organes compétents.
+Les communes sont chargées des tâches relevant des soins de la santé publique et de la police sanitaire au niveau local. Elles s'acquittent également des
+tâches que leur attribue la législation sur la santé publique et mettent en application les décisions des autorités et organes compétents.
 2
 
 Certaines tâches de l'Etat dans le domaine de la santé publique peuvent être
@@ -237,23 +226,22 @@ incombent en matière de santé publique.
 Les communes municipales et mixtes ainsi que les syndicats de communes
 auxquels a été délégué l'accomplissement de tâches dans le domaine de la
 santé publique doivent être dotés d'une ou de plusieurs autorités compétentes
-en matière de santé publique. Sauf disposition contraire du règlement
-d'organisation, le conseil communal est compétent.
+en matière de santé publique. Sauf disposition contraire du règlement d'organisation, le conseil communal est compétent.
 Art. 13
 Institutions publiques et privées
 1
 Certaines tâches de l'Etat et des communes peuvent être déléguées à des
 institutions publiques ou privées.
-
-5
-
-811.01
-
 2
 
 Le Conseil-exécutif pose par voie d'ordonnance les exigences auxquelles
 doivent répondre les institutions bénéficiant de subventions dans les domaines
 de l'organisation, de la comptabilité, de la direction et de la surveillance.
+
+5
+
+811.01
+
 3
 
 Les modalités de détail sont précisées dans les arrêtés concernant chaque
@@ -274,21 +262,18 @@ physiologiques ou psychiques et recours à des mesures prophylactiques;
 b
 obstétrique;
 c
-fabrication, vente, prescription, dispensation ou utilisation de
-médicaments.
+fabrication, vente, prescription, dispensation ou utilisation de médicaments.
 2
-Sont réputés professionnels et professionnelles de la santé (ci-après
-professionnels de la santé) les personnes qui exercent une activité sanitaire au
-sens de l'article 15.
+Sont réputés professionnels et professionnelles de la santé (ci-après professionnels de la santé) les personnes qui exercent une activité sanitaire au sens
+de l'article 15.
 Art. 15 *
 
 Autorisation d'exercer
 1 Principe
 1
-Celui ou celle qui exerce une activité sanitaire soumise à des exigences
-particulières pour assurer la qualité des soins médicaux doit requérir
-l'autorisation au service compétent de la Direction de la santé publique et de la
-prévoyance sociale.
+Celui ou celle qui exerce une activité sanitaire soumise à des exigences particulières pour assurer la qualité des soins médicaux doit requérir l'autorisation
+au service compétent de la Direction de la santé publique et de la prévoyance
+sociale.
 2
 
 Le Conseil-exécutif désigne les activités ou professions qui requièrent une
@@ -310,51 +295,38 @@ RS 811.11
 
 Art. 15a * 2 Exceptions
 1
-L'autorisation d'exercer au sens de l'article 15 n'est pas requise pour les
-professionnels de la santé qui
+L'autorisation d'exercer au sens de l'article 15 n'est pas requise pour les professionnels de la santé qui
 a
 b
 c
 
 travaillent sous la surveillance et la responsabilité d'une personne titulaire
-d'une autorisation d'exercer l'activité concernée et bénéficient de la
-formation correspondant à cette activité;
+d'une autorisation d'exercer l'activité concernée et bénéficient de la formation correspondant à cette activité;
 sont autorisés à exercer dans d'autres cantons ou à l'étranger et dont
-l'avis est requis dans des cas isolés par un professionnel ou une
-professionnelle de la santé titulaires de l'autorisation;
+l'avis est requis dans des cas isolés par un professionnel ou une professionnelle de la santé titulaires de l'autorisation;
 sont autorisés à exercer conformément à un accord international.
 
 Art. 15b * 3 Conditions d'octroi de l'autorisation
 1
-L'autorisation d'exercer est accordée aux professionnels de la santé à
-condition qu'ils
+L'autorisation d'exercer est accordée aux professionnels de la santé à condition qu'ils
 a
 
-soient titulaires d'un certificat de capacité reconnu par le droit fédéral,
-intercantonal ou cantonal ou par un accord international;
+soient titulaires d'un certificat de capacité reconnu par le droit fédéral, intercantonal ou cantonal ou par un accord international;
 b
 bénéficient de l'expérience pratique requise;
-c * soient dignes de confiance et présentent, tant physiquement que
-psychiquement, les garanties nécessaires à un exercice irréprochable de
-la profession;
+c * soient dignes de confiance et présentent, tant physiquement que psychiquement, les garanties nécessaires à un exercice irréprochable de la profession;
 d* …
 e* …
 f* …
 g* …
 2
-L’autorisation d’exercer une profession médicale universitaire à titre
-indépendant est octroyée conformément aux conditions fixées à l’article 36
-LPMéd. *
+L’autorisation d’exercer une profession médicale universitaire à titre indépendant est octroyée conformément aux conditions fixées à l’article 36 LPMéd. *
 3
 
-L’autorisation peut être soumise à des restrictions
-géographiques ou techniques ainsi qu’à des charges. *
+L’autorisation peut être soumise à des restrictions temporelles, géographiques ou techniques ainsi qu’à des charges. *
 4
 
-temporelles,
-
-Le requérant ou la requérante est tenu(e) de fournir tous les documents
-nécessaires pour examiner sa demande ou s'assurer qu'il ou elle respecte les
+Le requérant ou la requérante est tenu(e) de fournir tous les documents nécessaires pour examiner sa demande ou s'assurer qu'il ou elle respecte les
 conditions ou charges dont est assortie l'autorisation.1)
 
 1)
@@ -377,21 +349,17 @@ Art. 16 *
 Autorisation d'exploiter
 1 Principe
 1
-Les entreprises exerçant des activités soumises à autorisation doivent
-disposer d’une autorisation d’exploiter du service compétent de la Direction de
-la santé publique et de la prévoyance sociale dès lors que les locaux et les
-équipements ou les prestations qu’elles proposent requièrent un contrôle du
-canton visant à protéger la santé. *
+Les entreprises exerçant des activités soumises à autorisation doivent disposer d’une autorisation d’exploiter du service compétent de la Direction de la
+santé publique et de la prévoyance sociale dès lors que les locaux et les équipements ou les prestations qu’elles proposent requièrent un contrôle du canton
+visant à protéger la santé. *
 2
 
 Le Conseil-exécutif désigne les entreprises qui sont soumises à autorisation
 et réglemente les contrôles de qualité.
 Art. 16a * 2 Exceptions
 1
-Les entreprises titulaires d'une autorisation d'exploiter en vertu de la
-législation sur les hôpitaux ou les œuvres sociales ou d'autres dispositions
-spéciales cantonales ou fédérales sont dispensées d'une autorisation au sens
-de la présente loi.
+Les entreprises titulaires d'une autorisation d'exploiter en vertu de la législation sur les hôpitaux ou les œuvres sociales ou d'autres dispositions spéciales
+cantonales ou fédérales sont dispensées d'une autorisation au sens de la présente loi.
 Art. 16b * 3 Conditions d'octroi de l'autorisation
 1
 L'autorisation d'exploiter est accordée lorsque l'entreprise
@@ -412,8 +380,7 @@ morales ainsi qu'à des sociétés commerciales. Elle peut être limitée dans l
 temps ou assortie de conditions ou de charges si des faits concrets le justifient.
 3
 
-Le requérant ou la requérante est tenu(e) de fournir tous les documents
-nécessaires pour examiner sa demande ou s'assurer qu'il ou elle respecte les
+Le requérant ou la requérante est tenu(e) de fournir tous les documents nécessaires pour examiner sa demande ou s'assurer qu'il ou elle respecte les
 conditions ou charges dont est assortie l'autorisation.
 2)
 
@@ -435,14 +402,11 @@ Art. 17a * 2 Mesures disciplinaires
 1
 En cas de violation des devoirs professionnels ou d’autres prescriptions de
 santé publique, le service compétent de la Direction de la santé publique et de
-la prévoyance sociale peut prononcer à l’encontre du ou de la titulaire de
-l’autorisation d’exercer les mesures disciplinaires prévues à l’article 43 LPMéd.
+la prévoyance sociale peut prononcer à l’encontre du ou de la titulaire de l’autorisation d’exercer les mesures disciplinaires prévues à l’article 43 LPMéd.
 Art. 17b * 3 Mesures à l’encontre des titulaires d’une autorisation d’exploiter
 1
-En cas de violation du devoir de diligence lié à l’entreprise ou d’autres
-prescriptions de santé publique, le service compétent de la Direction de la
-santé publique et de la prévoyance sociale peut prononcer à l’encontre du ou
-de la titulaire de l’autorisation d’exploiter les mesures suivantes:
+En cas de violation du devoir de diligence lié à l’entreprise ou d’autres prescriptions de santé publique, le service compétent de la Direction de la santé
+publique et de la prévoyance sociale peut prononcer à l’encontre du ou de la ti tulaire de l’autorisation d’exploiter les mesures suivantes:
 a
 b
 c
@@ -458,8 +422,7 @@ Art. 17c * 4 Obligation d’informer
 1
 Les autorités judiciaires et administratives annoncent sans retard au service
 compétent de la Direction de la santé publique et de la prévoyance sociale les
-faits susceptibles de constituer une violation du devoir de diligence lié à la
-profession ou à l’entreprise.
+faits susceptibles de constituer une violation du devoir de diligence lié à la profession ou à l’entreprise.
 Art. 18 *
 5 Prescription *
 1
@@ -485,16 +448,13 @@ a
 à exercer une activité diagnostique ou thérapeutique requérant les
 connaissances d'un professionnel ou d'une professionnelle de la santé;
 b
-à traiter des maladies contagieuses au sens de la législation sur les
-épidémies;
+à traiter des maladies contagieuses au sens de la législation sur les épidémies;
 c
 à faire de la publicité trompeuse ou mensongère ni à utiliser des titres ou
 des qualifications pouvant prêter à confusion sur leur formation.
 3
 Si certaines activités exercées librement sont susceptibles de présenter un
-danger pour la santé, le Conseil-exécutif peut prescrire qu'elles soient
-pratiquées uniquement par des personnes placées sous la surveillance et la
-responsabilité d'un professionnel ou d'une professionnelle de la santé.
+danger pour la santé, le Conseil-exécutif peut prescrire qu'elles soient pratiquées uniquement par des personnes placées sous la surveillance et la responsabilité d'un professionnel ou d'une professionnelle de la santé.
 Art. 19a * 2 Mesures de l'autorité de surveillance
 1
 Le service compétent de la Direction de la santé publique et de la prévoyance
@@ -503,26 +463,19 @@ elle met en danger la santé des personnes traitées ou y porte atteinte.
 2
 
 Lorsqu'il existe une présomption sérieuse qu'une activité mette la santé en
-danger, le service compétent de la Direction de la santé publique et de la
-prévoyance sociale peut exiger la preuve de son caractère inoffensif. A titre
-préventif, il peut en interdire l'exercice si cela s'avère nécessaire pour protéger
-les personnes traitées.
+danger, le service compétent de la Direction de la santé publique et de la prévoyance sociale peut exiger la preuve de son caractère inoffensif. A titre préventif, il peut en interdire l'exercice si cela s'avère nécessaire pour protéger les
+personnes traitées.
 Art. 20 *
 Communications, publication
 1
-Les professionnels de la santé dont l'activité requiert une autorisation
-communiquent au service compétent de la Direction de la santé publique et de
-la prévoyance sociale l'adresse de leur cabinet et l'arrêt définitif de leur activité.
+Les professionnels de la santé dont l'activité requiert une autorisation communiquent au service compétent de la Direction de la santé publique et de la prévoyance sociale l'adresse de leur cabinet et l'arrêt définitif de leur activité.
 2
 
 Les titulaires d'une autorisation d'exercer ou d'exploiter sont inscrits dans un
-registre officiel tenu par le service compétent de la Direction de la santé
-publique et de la prévoyance sociale, dont la consultation est gratuite.
+registre officiel tenu par le service compétent de la Direction de la santé publique et de la prévoyance sociale, dont la consultation est gratuite.
 3
 
-La Direction de la santé publique et de la prévoyance sociale peut rendre
-public le registre au sens de l’alinéa 2 au moyen d’une procédure d’appel sur
-Internet. *
+La Direction de la santé publique et de la prévoyance sociale peut rendre public le registre au sens de l’alinéa 2 au moyen d’une procédure d’appel sur Internet. *
 4
 
 Le retrait d'une autorisation d'exercer ou d'exploiter de même que l'interdiction
@@ -550,8 +503,7 @@ ou le droit intercantonal sont réservées.
 Art. 22 *
 Devoirs professionnels
 1
-Les professionnels de la santé sont tenus d’observer les devoirs
-professionnels énumérés à l’article 40 LPMéd.
+Les professionnels de la santé sont tenus d’observer les devoirs professionnels énumérés à l’article 40 LPMéd.
 2
 
 Les dispositions de la présente section ainsi que les prescriptions sur les
@@ -566,9 +518,7 @@ ou d’une patiente.
 2
 
 Ils sont tenus d’informer celui-ci ou celle-ci de leur éventuel problème de
-conscience avant d’entamer le traitement. Ils doivent en outre exposer
-clairement leur position à leur employeur et communiquer sans tarder leurs
-éventuelles réserves.
+conscience avant d’entamer le traitement. Ils doivent en outre exposer clairement leur position à leur employeur et communiquer sans tarder leurs éventuelles réserves.
 Art. 24 *
 
 …
@@ -577,10 +527,8 @@ Art. 25 *
 Exercice personnel, remplacement
 1
 Les professionnels de la santé doivent exercer personnellement l'activité pour
-laquelle ils ont obtenu une autorisation. Ils peuvent cependant déléguer
-certaines tâches à des personnes placées sous leur surveillance et leur
-responsabilité si ces dernières possèdent les certificats de capacité et les
-qualifications nécessaires.
+laquelle ils ont obtenu une autorisation. Ils peuvent cependant déléguer certaines tâches à des personnes placées sous leur surveillance et leur responsabilité si ces dernières possèdent les certificats de capacité et les qualifications
+nécessaires.
 2
 
 Ils peuvent se faire remplacer uniquement par des personnes titulaires d'une
@@ -594,24 +542,19 @@ autorisation d'exercer la même activité.
 
 En cas de maladie, de vacances ou d'empêchement momentané, ils peuvent,
 avec l'accord du service compétent de la Direction de la santé publique et de la
-prévoyance sociale, être remplacés par une personne non titulaire de
-l'autorisation d'exercer, pour autant qu'elle possède les qualifications
-professionnelles requises.
+prévoyance sociale, être remplacés par une personne non titulaire de l'autorisation d'exercer, pour autant qu'elle possède les qualifications professionnelles
+requises.
 Art. 26 *
 Documentation obligatoire
 1
 Les professionnels de la santé sont tenus de noter régulièrement les données
-essentielles relatives au traitement de leurs patients et patientes et d'en
-consigner le déroulement de manière adéquate. Ils doivent y consigner leurs
-observations, le diagnostic, les formes thérapeutiques prescrites, ainsi que le
-détail des informations fournies aux patients et patientes.
+essentielles relatives au traitement de leurs patients et patientes et d'en consigner le déroulement de manière adéquate. Ils doivent y consigner leurs observations, le diagnostic, les formes thérapeutiques prescrites, ainsi que le détail
+des informations fournies aux patients et patientes.
 2
 
 Les dossiers doivent être conservés en toute sécurité aussi longtemps qu'ils
-revêtent de l'importance pour la santé du patient ou de la patiente, mais au
-minimum pendant dix ans. Le Conseil-exécutif peut fixer des durées plus
-longues pour certaines activités si l'intérêt du patient ou de la patiente le
-justifie.
+revêtent de l'importance pour la santé du patient ou de la patiente, mais au mi nimum pendant dix ans. Le Conseil-exécutif peut fixer des durées plus longues
+pour certaines activités si l'intérêt du patient ou de la patiente le justifie.
 3
 
 La durée de l'obligation fixée au 2e alinéa est également valable en cas de
@@ -620,10 +563,8 @@ les dossiers sont conservés conformément au devoir de discrétion et qu'ils so
 accessibles aux patients et patientes.
 4
 
-Les professionnels de la santé peuvent se dégager de leur obligation
-moyennant l'accord écrit de leurs patients et patientes en leur remettant leurs
-dossiers ou en les transmettant au professionnel ou à la professionnelle de la
-santé assurant la continuation du traitement.
+Les professionnels de la santé peuvent se dégager de leur obligation moyennant l'accord écrit de leurs patients et patientes en leur remettant leurs dossiers
+ou en les transmettant au professionnel ou à la professionnelle de la santé assurant la continuation du traitement.
 5
 
 Si des professionnels de la santé manquent à leur obligation de conserver les
@@ -649,8 +590,7 @@ légale prévoit un droit ou une obligation d'informer.
 Art. 28 *
 Droit et obligation d'informer
 1
-Les professionnels de la santé sont tenus de déclarer immédiatement aux
-autorités compétentes de poursuite pénale tout décès extraordinaire constaté
+Les professionnels de la santé sont tenus de déclarer immédiatement aux autorités compétentes de poursuite pénale tout décès extraordinaire constaté
 dans l'exercice de leur profession.
 2
 
@@ -690,13 +630,11 @@ Service des urgences
 1
 Les médecins et les dentistes ainsi que les maïeuticiens et les sages-femmes
 titulaires d'une autorisation d'exercer sont tenus de participer à un service des
-urgences. Ils en assurent eux-mêmes l'organisation ou la confient aux
-associations professionnelles.
+urgences. Ils en assurent eux-mêmes l'organisation ou la confient aux associations professionnelles.
 2
 
 Dans les localités comptant au moins deux pharmacies publiques, celles-ci
-sont tenues d'assurer une permanence pour l'approvisionnement en
-médicaments.
+sont tenues d'assurer une permanence pour l'approvisionnement en médicaments.
 
 1)
 
@@ -710,8 +648,7 @@ RSB 271.1
 
 Le service compétent de la Direction de la santé publique et de la prévoyance
 sociale doit être informé de l'organisation du service des urgences. Il la règle
-lui-même si elle n'est pas assurée par une personne ou une association
-désignée à cet effet et tranche les différends y relatifs.
+lui-même si elle n'est pas assurée par une personne ou une association désignée à cet effet et tranche les différends y relatifs.
 Art. 30b * 2 Exceptions
 1
 L'obligation de participer au service des urgences disparaît si, pour de justes
@@ -720,15 +657,12 @@ ou l'en ont exclue.
 2
 
 Les personnes dispensées ou exclues du service des urgences peuvent être
-obligées d'y participer ultérieurement si le motif de la dispense ou de
-l'exclusion devient caduc ou si cela s'avère nécessaire pour assurer
-l'assistance médicale.
+obligées d'y participer ultérieurement si le motif de la dispense ou de l'exclu sion devient caduc ou si cela s'avère nécessaire pour assurer l'assistance médicale.
 3
 
 Les professionnels de la santé ne participant pas au service des urgences
 sont tenus de verser une taxe d’exemption aux organisateurs de ce service.
-Celle-ci se monte à 500 francs par garde, mais au plus à 15'000 francs par
-année. *
+Celle-ci se monte à 500 francs par garde, mais au plus à 15'000 francs par année. *
 Art. 31 *
 
 Approvisionnement en médicaments
@@ -754,12 +688,9 @@ sociale autorise à tenir une pharmacie privée
 a
 b
 
-les médecins exerçant dans des localités où la dispensation de
-médicaments en urgence n'est pas assurée par au moins deux
-pharmacies publiques;
-les institutions de santé publique, dans la mesure où leur activité le
-requiert et pour autant qu'un pharmacien, une pharmacienne ou un
-médecin titulaire d'une autorisation d'exercer en assume la responsabilité.
+les médecins exerçant dans des localités où la dispensation de médicaments en urgence n'est pas assurée par au moins deux pharmacies publiques;
+les institutions de santé publique, dans la mesure où leur activité le requiert et pour autant qu'un pharmacien, une pharmacienne ou un médecin
+titulaire d'une autorisation d'exercer en assume la responsabilité.
 
 811.01
 
@@ -767,8 +698,7 @@ médecin titulaire d'une autorisation d'exercer en assume la responsabilité.
 
 2
 
-Dans les autres cas, l'octroi de l'autorisation relève par analogie des
-dispositions de l'article 16b.
+Dans les autres cas, l'octroi de l'autorisation relève par analogie des dispositions de l'article 16b.
 Art. 33 *
 3 Stocks de médicaments
 1
@@ -782,13 +712,10 @@ Une recherche expérimentale sur l'être humain est autorisée uniquement si
 elle a été approuvée par la Commission cantonale d'éthique.
 2
 
-Les personnes capables de discernement peuvent être associées à une
-recherche expérimentale uniquement si elles ont donné leur consentement
-écrit après explication complète et compréhensible. Le Conseil-exécutif
-détermine en se fondant sur les normes reconnues dans l'ensemble de la
-Suisse à quelles conditions une recherche expérimentale est autorisée, à titre
-exceptionnel, sur des personnes mineures, incapables de discernement ou
-sous curatelle de portée générale. *
+Les personnes capables de discernement peuvent être associées à une recherche expérimentale uniquement si elles ont donné leur consentement écrit
+après explication complète et compréhensible. Le Conseil-exécutif détermine
+en se fondant sur les normes reconnues dans l'ensemble de la Suisse à
+quelles conditions une recherche expérimentale est autorisée, à titre exceptionnel, sur des personnes mineures, incapables de discernement ou sous curatelle de portée générale. *
 3
 
 Sont seules autorisées à pratiquer la recherche expérimentale les personnes
@@ -802,19 +729,15 @@ a
 b
 
 à la protection des patients et patientes,
-au choix, à la composition, aux tâches et au mode de travail de la
-Commission cantonale d'éthique.
+au choix, à la composition, aux tâches et au mode de travail de la Commission cantonale d'éthique.
 
 Art. 35 *
 Autopsie
 1
-Une autopsie peut être pratiquée à condition que la personne décédée, sa
-famille ou ses proches aient donné leur consentement exprès.
+Une autopsie peut être pratiquée à condition que la personne décédée, sa famille ou ses proches aient donné leur consentement exprès.
 2
 
-Il est possible d'effectuer le prélèvement d'un organe pour garantir le
-diagnostic si les personnes directement concernées n'en ont pas décidé
-autrement.
+Il est possible d'effectuer le prélèvement d'un organe pour garantir le diagnostic si les personnes directement concernées n'en ont pas décidé autrement.
 3
 
 Les dispositions de la procédure pénale et les mesures spécifiques du service
@@ -836,12 +759,10 @@ personne décédée, ni sa famille, ni ses proches n’en ont disposé autrement
 3
 
 Le prélèvement d’organes et de tissus à d’autres fins est autorisé uniquement
-si la personne décédée, sa famille ou ses proches ont donné leur
-consentement exprès. *
+si la personne décédée, sa famille ou ses proches ont donné leur consentement exprès. *
 4
 
-La population doit être dûment informée des droits et devoirs régissant le
-prélèvement d'organes.
+La population doit être dûment informée des droits et devoirs régissant le prélèvement d'organes.
 Art. 35b *
 
 ...
@@ -853,8 +774,7 @@ Art. 36 *
 Art. 37
 Diagnostic de la mort
 1
-La constatation du décès est régie par la législation fédérale sur la
-transplantation. *
+La constatation du décès est régie par la législation fédérale sur la transplantation. *
 Art. 38 *
 Dispositions d'exécution
 1
@@ -871,9 +791,8 @@ et de la prévoyance sociale.
 Art. 39 *
 Informations
 1
-Les professionnels de la santé sont tenus de fournir à leurs patients et
-patientes des informations complètes en termes appropriés et
-compréhensibles dans le domaine relevant de leur compétence.
+Les professionnels de la santé sont tenus de fournir à leurs patients et patientes des informations complètes en termes appropriés et compréhensibles
+dans le domaine relevant de leur compétence.
 
 811.01
 2
@@ -884,13 +803,11 @@ Les informations doivent porter en particulier
 
 a
 
-sur l'état de santé du patient ou de la patiente et, dans le domaine
-relevant de la compétence du professionnel ou de la professionnelle de la
+sur l'état de santé du patient ou de la patiente et, dans le domaine relevant de la compétence du professionnel ou de la professionnelle de la
 santé, sur le diagnostic posé,
 b
-sur l'objet, les modalités, le but, les risques, les avantages et
-inconvénients et les coûts des mesures prévues à titre préventif,
-diagnostique ou thérapeutique,
+sur l'objet, les modalités, le but, les risques, les avantages et inconvénients et les coûts des mesures prévues à titre préventif, diagnostique ou
+thérapeutique,
 c
 sur les autres traitements envisageables.
 3
@@ -901,10 +818,9 @@ exceptionnellement être différées si une action immédiate s'impose. Dans ce
 cas, le patient ou la patiente doit être informé(e) sitôt que son état le permet.
 Art. 39a * Consultation et remise du dossier médical
 1
-Après avoir informé leur patient ou leur patiente, les professionnels de la
-santé sont tenus, s'il ou si elle en fait la demande, de lui assurer l'accès à tous
-les dossiers concernant son traitement et de lui en expliquer le contenu. Le
-patient ou la patiente est en droit d'en exiger la remise.
+Après avoir informé leur patient ou leur patiente, les professionnels de la santé sont tenus, s'il ou si elle en fait la demande, de lui assurer l'accès à tous les
+dossiers concernant son traitement et de lui en expliquer le contenu. Le patient
+ou la patiente est en droit d'en exiger la remise.
 2
 
 La consultation des dossiers est gratuite. *
@@ -918,23 +834,19 @@ b
 
 aux notes personnelles du professionnel ou de la professionnelle de la
 santé qui ne sont pas intégrées dans les dossiers ni
-aux données concernant des tiers lorsque leurs intérêts dignes de
-protection prévalent.
+aux données concernant des tiers lorsque leurs intérêts dignes de protection prévalent.
 
 Art. 40 *
 
 Consentement
 1 Principe
 1
-Les professionnels de la santé ne peuvent effectuer une mesure
-diagnostique, préventive ou thérapeutique que si le patient ou la patiente a
-donné son consentement après avoir été informé(e).
+Les professionnels de la santé ne peuvent effectuer une mesure diagnostique, préventive ou thérapeutique que si le patient ou la patiente a donné son
+consentement après avoir été informé(e).
 2
 
-En cas d'urgence, le consentement est présumé si la mesure s'impose
-immédiatement pour préserver la vie ou la santé du patient ou de la patiente et
-si personne n'a connaissance d'une manifestation d'opinion contraire. Le
-consentement doit être demandé dès que les circonstances le permettent.
+En cas d'urgence, le consentement est présumé si la mesure s'impose immédiatement pour préserver la vie ou la santé du patient ou de la patiente et si
+personne n'a connaissance d'une manifestation d'opinion contraire. Le consentement doit être demandé dès que les circonstances le permettent.
 Art. 40a *
 
 …
@@ -997,8 +909,7 @@ le financement, ces dispositions sont applicables.
 Art. 45
 Emoluments
 1
-La perception d'émoluments est régie par les dispositions de la loi sur les
-finances de l'Etat de Berne1).
+La perception d'émoluments est régie par les dispositions de la loi sur les finances de l'Etat de Berne1).
 Art. 45a *
 
 …
@@ -1045,23 +956,19 @@ c
 d
 
 celui ou celle qui, sans autorisation ou en vertu d'une autorisation obtenue
-au moyen d'indications fausses, exerce une activité ou exploite une
-entreprise requérant une autorisation;
+au moyen d'indications fausses, exerce une activité ou exploite une entreprise requérant une autorisation;
 celui ou celle qui fournit à l'autorité compétente des indications fausses
 sur des faits essentiels dans le but d'obtenir une autorisation d'exercer ou
 d'exploiter;
-celui ou celle qui se prétend représentant ou représentante d'une
-profession requérant une autorisation sans être au bénéfice du titre
-correspondant;
+celui ou celle qui se prétend représentant ou représentante d'une profession requérant une autorisation sans être au bénéfice du titre correspondant;
 celui ou celle qui exerce une activité sanitaire en dépit d'une interdiction
 ou d'une charge au sens de l'article 19a.
 
 Art. 48 *
 2 Autres infractions
 1
-Celui qui enfreint d’autres dispositions de la présente loi ou des actes
-législatifs s’y rapportant est puni de l’amende. Les infractions graves ou
-répétées peuvent être punies d’une amende de 50'000 francs au plus.
+Celui qui enfreint d’autres dispositions de la présente loi ou des actes législatifs s’y rapportant est puni de l’amende. Les infractions graves ou répétées
+peuvent être punies d’une amende de 50'000 francs au plus.
 
 1)
 2)
@@ -1079,23 +986,17 @@ Art. 49
 Lorsqu'une infraction est commise dans la gestion d'une personne morale,
 d'une société en nom collectif ou en commandite, d'une entreprise individuelle
 ou d'une collectivité sans personnalité juridique ou de quelque autre manière
-dans l'exercice d'une activité pour un tiers, les dispositions pénales sont
-applicables aux personnes physiques qui ont commis l'acte.
+dans l'exercice d'une activité pour un tiers, les dispositions pénales sont applicables aux personnes physiques qui ont commis l'acte.
 2
 
-Le chef d'entreprise, l'employeur, le mandant ou le représenté qui,
-intentionnellement ou par négligence et en violation d'une obligation juridique,
-omet de prévenir une infraction commise par le subordonné, le mandataire ou
-le représentant ou d'en supprimer les effets, tombe sous le coup des
-dispositions pénales applicables à l'auteur ayant agi intentionnellement ou par
-négligence.
+Le chef d'entreprise, l'employeur, le mandant ou le représenté qui, intentionnellement ou par négligence et en violation d'une obligation juridique, omet de
+prévenir une infraction commise par le subordonné, le mandataire ou le représentant ou d'en supprimer les effets, tombe sous le coup des dispositions pénales applicables à l'auteur ayant agi intentionnellement ou par négligence.
 3
 
 Lorsque le chef d'entreprise, l'employeur, le mandant ou le représenté est une
-personne morale, une société en nom collectif ou en commandite, une
-entreprise individuelle ou une collectivité sans personnalité juridique, le 2 e
-alinéa s'applique aux organes et à leurs membres, aux associés gérants,
-dirigeants effectifs ou liquidateurs fautifs.
+personne morale, une société en nom collectif ou en commandite, une entreprise individuelle ou une collectivité sans personnalité juridique, le 2 e alinéa
+s'applique aux organes et à leurs membres, aux associés gérants, dirigeants
+effectifs ou liquidateurs fautifs.
 Art. 49a * 4 Information
 1
 Les tribunaux communiquent au service compétent de la Direction de la santé
@@ -1103,8 +1004,7 @@ publique et de la prévoyance sociale les jugements entrés en force concernant
 des violations d'obligations commises par des professionnels de la santé.
 Art. 50
 
-Confiscation; déchéance d'avantages pécuniaires acquis de
-manière illicite
+Confiscation; déchéance d'avantages pécuniaires acquis de manière illicite
 1
 Le service compétent de la Direction de la santé publique et de la prévoyance
 sociale est autorisé à ordonner la confiscation administrative d'installations ou
@@ -1137,9 +1037,8 @@ Pharmacies privées
 Les médecins qui tiennent une pharmacie privée au moment où la présente
 loi entre en vigueur, sans que la condition énoncée à l'article 29, 2 e alinéa, soit
 remplie, peuvent continuer de le faire pendant 10 ans au plus, pour autant que
-la pharmacie soit tenue de façon irréprochable et qu'elle soit pourvue de
-l'équipement nécessaire. Ils doivent informer la Direction de l'hygiène publique
-dans le délai d'un an.
+la pharmacie soit tenue de façon irréprochable et qu'elle soit pourvue de l'équipement nécessaire. Ils doivent informer la Direction de l'hygiène publique dans
+le délai d'un an.
 2
 
 Les demandes d'autorisation au sens de l'article 29 doivent être déposées à
@@ -1147,10 +1046,9 @@ la Direction de l'hygiène publique dans l'année qui suit l'entrée en vigueur 
 présente loi.
 3
 
-Lorsque, après l'entrée en vigueur de la présente loi, l'ouverture d'une
-pharmacie publique supplémentaire entraîne la suppression des conditions
-ayant déterminé l'autorisation de tenir une pharmacie privée existante, le
-médecin a le droit de maintenir cette dernière pendant 10 ans au plus.
+Lorsque, après l'entrée en vigueur de la présente loi, l'ouverture d'une pharmacie publique supplémentaire entraîne la suppression des conditions ayant
+déterminé l'autorisation de tenir une pharmacie privée existante, le médecin a
+le droit de maintenir cette dernière pendant 10 ans au plus.
 
 5.3 Dispositions finales
 Art. 53
@@ -1192,11 +1090,8 @@ gardent leur validité. Sont réservées
 a
 b
 
-les autorisations accordées pour des activités sanitaires au sens de
-l'article 15 et pour des entreprises conformément à l'article 16 qui ne
-requièrent plus d'autorisation et
-les autorisations pour lesquelles le Conseil-exécutif a prévu une durée
-limitée par voie d'ordonnance.
+les autorisations accordées pour des activités sanitaires au sens de l'article 15 et pour des entreprises conformément à l'article 16 qui ne requièrent plus d'autorisation et
+les autorisations pour lesquelles le Conseil-exécutif a prévu une durée limitée par voie d'ordonnance.
 
 Berne, le 16 février 1984
 
@@ -1207,10 +1102,8 @@ le vice-chancelier: Nuspliger
 ACE n° 4718 du 19 décembre 1984:
 1. La loi sur la santé publique entre en vigueur le 1 er janvier 1985, sous réserve
 du point 2.
-2. Les dispositions relatives aux ergothérapeutes (art. 38, lit. d), aux
-diététiciens (art. 38, lit. e), aux chefs de laboratoires médicaux, autorisation
-d'exploiter comprise (art. 17 et art. 38, lit. h) et aux psychothérapeutes (art. 38,
-lit. k) entreront en vigueur lorsque les ordonnances correspondantes auront été
+2. Les dispositions relatives aux ergothérapeutes (art. 38, lit. d), aux diététiciens (art. 38, lit. e), aux chefs de laboratoires médicaux, autorisation d'exploiter comprise (art. 17 et art. 38, lit. h) et aux psychothérapeutes (art. 38, lit. k)
+entreront en vigueur lorsque les ordonnances correspondantes auront été
 édictées.
 
 811.01
@@ -1243,8 +1136,7 @@ Décision
 29.11.2000
 06.02.2001
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.1985
 15.12.1992
 01.01.1993
@@ -1333,8 +1225,7 @@ Art. 45a
 Art. 45b
 Art. 45c
 Art. 45d
-Titre de l'acte
-législatif
+Titre de l'acte législatif
 Art. 3 al. 2
 Titre 2
 Art. 14
@@ -1485,8 +1376,7 @@ Décision
 19.01.2010
 
 811.01
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2002
 01.01.2002
 01.01.2002
@@ -1709,10 +1599,10 @@ Décision
 01.02.2012
 13.06.2013
 13.06.2013
+09.09.2015
 
 24
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2011
 01.01.2011
 01.01.2011
@@ -1747,6 +1637,7 @@ vigueur
 01.01.2013
 01.01.2014
 01.01.2014
+01.01.2017
 
 Elément
 
@@ -1788,6 +1679,7 @@ Art. 41d
 Art. 41e
 Art. 17c
 Art. 18
+Art. 4 al. 2
 
 modifié
 abrogé
@@ -1823,6 +1715,7 @@ abrogé
 abrogé
 introduit
 titre modifié
+modifié
 
 10-86
 10-86
@@ -1858,6 +1751,7 @@ titre modifié
 12-47
 13-89
 13-89
+16-079
 
 25
 
@@ -1875,17 +1769,16 @@ Référence ROB
 02.12.1984
 06.02.2001
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.1985
 01.01.2002
 
 Texte législatif
-Titre de l'acte
-législatif
+Titre de l'acte législatif
 Art. 1 al. 3
 Art. 3 al. 2
 Art. 4
+Art. 4 al. 2
 Art. 4a
 Art. 5 al. 2
 Art. 5 al. 2, c
@@ -1920,7 +1813,6 @@ Art. 17
 Art. 17a
 Art. 17b
 Art. 17c
-Art. 18
 
 première version
 modifié
@@ -1931,6 +1823,7 @@ modifié
 16.03.1993
 06.02.2001
 19.01.2010
+09.09.2015
 16.03.1993
 19.01.2010
 19.01.2010
@@ -1965,11 +1858,11 @@ modifié
 19.01.2010
 19.01.2010
 13.06.2013
-19.01.2010
 
 01.01.1994
 01.01.2002
 01.01.2011
+01.01.2017
 01.01.1994
 01.01.2011
 01.01.2011
@@ -2004,11 +1897,11 @@ modifié
 01.01.2011
 01.01.2011
 01.01.2014
-01.01.2011
 
 modifié
 modifié
 modifié
+modifié
 introduit
 modifié
 modifié
@@ -2043,11 +1936,11 @@ modifié
 modifié
 introduit
 introduit
-modifié
 
 1993 d 233 | f 245
 01-83
 10-86
+16-079
 1993 d 233 | f 245
 10-86
 10-86
@@ -2082,7 +1975,6 @@ modifié
 10-86
 10-86
 13-89
-10-86
 
 811.01
 
@@ -2092,6 +1984,7 @@ Elément
 
 Décision
 
+Art. 18
 Art. 18
 Art. 19
 Art. 19a
@@ -2135,8 +2028,8 @@ Titre 3
 Titre 3.1
 Art. 39
 Art. 39a
-Art. 39a al. 2
 
+19.01.2010
 13.06.2013
 06.02.2001
 06.02.2001
@@ -2180,10 +2073,9 @@ Art. 39a al. 2
 06.02.2001
 06.02.2001
 06.02.2001
-31.03.2008
 
-Entrée en
-vigueur
+Entrée en vigueur
+01.01.2011
 01.01.2014
 01.01.2002
 01.01.2002
@@ -2227,12 +2119,12 @@ vigueur
 01.01.2002
 01.01.2002
 01.01.2002
-01.12.2008
 
 Modification
 
 Référence ROB
 
+modifié
 titre modifié
 modifié
 introduit
@@ -2276,8 +2168,8 @@ modifié
 introduit
 modifié
 introduit
-modifié
 
+10-86
 13-89
 01-83
 01-83
@@ -2321,7 +2213,6 @@ modifié
 01-83
 01-83
 01-83
-08-102
 
 27
 
@@ -2331,6 +2222,7 @@ Elément
 
 Décision
 
+Art. 39a al. 2
 Art. 40
 Art. 40a
 Art. 40b
@@ -2366,6 +2258,7 @@ Art. T1-1
 Titre T2
 Art. T2-1
 
+31.03.2008
 06.02.2001
 01.02.2012
 01.02.2012
@@ -2401,8 +2294,8 @@ Art. T2-1
 06.02.2001
 06.02.2001
 
-Entrée en
-vigueur
+Entrée en vigueur
+01.12.2008
 01.01.2002
 01.01.2013
 01.01.2013
@@ -2443,6 +2336,7 @@ Modification
 Référence ROB
 
 modifié
+modifié
 abrogé
 abrogé
 introduit
@@ -2477,6 +2371,7 @@ introduit
 introduit
 introduit
 
+08-102
 01-83
 12-47
 12-47
