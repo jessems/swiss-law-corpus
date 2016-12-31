@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "912.4"
 title: "Verordnung über Kinder- und Jugendheime"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/70700/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/70701/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14003"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über Kinder- und Jugendheime
-vom 21. September 1999 (Stand 1. Januar 2013)
+vom 21. September 1999 (Stand 1. Januar 2017)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -41,9 +41,16 @@ b) wenigstens sechs Kinder unter zwölf Jahren regelmässig tagsüber zu betreue
 Für anerkannte Sonderschulen mit Internatsbetrieb und für private Einrichtungen nach der Gesundheitsgesetzgebung bleiben besondere Vorschriften vorbehalten.
 2
 
-Auf die kantonalen Spitäler, die Gemeindespitäler, das Jugendheim Platanenhof
-sowie stationäre Einrichtungen für die Unterbringung minderjähriger Asylsuchender wird diese Verordnung nicht angewendet.
+Auf die kantonalen Spitäler und das Jugendheim Platanenhof wird diese Verordnung nicht angewendet.*
 3
+
+Art. 2*
+
+Betriebsbewilligung
+
+Das Amt für Soziales erteilt die Betriebsbewilligung, wenn:
+a) die bundesrechtlichen Voraussetzungen der Bewilligung erfüllt sind;
+1
 
 1
 2
@@ -56,18 +63,10 @@ Abgekürzt KJV. In Vollzug ab 1. Januar 2000.
 nGS 34–121
 
 912.4
-Art. 2*
-
-Betriebsbewilligung
-
-Das Amt für Soziales erteilt die Betriebsbewilligung, wenn:
-a) die bundesrechtlichen Voraussetzungen der Bewilligung erfüllt sind;
 b) die interne Aufsicht sichergestellt ist;
 c) die Einrichtung über ein Betriebskonzept verfügt, welches:
 1. das Wohl der untergebrachten Minderjährigen gewährleistet;
 2. Massnahmen zur Qualitätssicherung vorsieht.
-1
-
 Der Erziehungsrat bewilligt privaten Volksschulen 4 das Führen von Internaten in
 sachgemässer Anwendung von Abs. 1 dieser Bestimmung.
 2
@@ -99,14 +98,6 @@ c) Datum der Betriebsbewilligung.
 Das Amt für Volksschule führt das Verzeichnis für Internate von privaten Volksschulen.
 3
 
-4
-
-2
-
-Art. 116 VSG, sGS 213.1.
-
-912.4
-
 II. Aufsicht
 Art. 5*
 
@@ -117,8 +108,24 @@ Meldepflicht
 Die Leitung der Einrichtung meldet dem Amt für Soziales:
 a) den Wechsel der Leitung5 und Änderungen in Trägerschaft und interner Aufsicht;
 b) Änderungen der Verhältnisse und besondere Vorkommnisse; 6
-c) alle sechs Monate das Verzeichnis der aufgenommenen Minderjährigen. 7
 1
+
+4
+5
+6
+
+2
+
+Art. 116 VSG, sGS 213.1.
+Art. 16 der eidgV über die Aufnahme von Pflegekindern vom 19. Oktober 1977, SR
+211.222.338.
+Art. 18 der eidgV über die Aufnahme von Pflegekindern vom 19. Oktober 1977, SR
+211.222.338.
+
+912.4
+c)
+
+alle sechs Monate das Verzeichnis der aufgenommenen Minderjährigen. 7
 
 Art. 6*
 
@@ -154,20 +161,6 @@ Es informiert einweisende Stellen und gesetzliche Vertreter, wenn das Wohl der
 untergebrachten Minderjährigen gefährdet ist.
 2
 
-5
-6
-7
-
-Art. 16 der eidgV über die Aufnahme von Pflegekindern vom 19. Oktober 1977, SR
-211.222.338.
-Art. 18 der eidgV über die Aufnahme von Pflegekindern vom 19. Oktober 1977, SR
-211.222.338.
-Art. 17 der eidgV über die Aufnahme von Pflegekindern vom 19. Oktober 1977, SR
-211.222.338.
-
-3
-
-912.4
 Das Recht und die Pflicht, Strafanzeige zu erstatten, richten sich nach dem Einführungsgesetz zur Schweizerischen Straf- und Jugendstrafprozessordnung 8.
 3
 
@@ -182,6 +175,17 @@ Internate von privaten Volksschulen
 Der Bezirksschulrat beaufsichtigt die Internate von privaten Volksschulen in
 sachgemässer Anwendung von Art. 5 bis 8 dieser Verordnung.
 1
+
+7
+8
+
+Art. 17 der eidgV über die Aufnahme von Pflegekindern vom 19. Oktober 1977, SR
+211.222.338.
+Art. 47 und 48, sGS 962.1.
+
+3
+
+912.4
 
 III. Qualitätssicherung und Beratung
 Art. 10
@@ -218,14 +222,6 @@ c) beobachtet die Entwicklungen in der Heimpflege, vermittelt den Einrichtungen 
 d) fördert Massnahmen zur Fort- und Weiterbildung des Personals.
 1
 
-8
-
-4
-
-Art. 47 und 48, sGS 962.1.
-
-912.4
-
 IV. Schlussbestimmungen
 Art. 17
 
@@ -245,14 +241,19 @@ Vollzugsbeginn
 Diese Verordnung wird, mit Ausnahme von Art. 8 Abs. 3, ab 1. Januar 2000 angewendet.
 1
 
+9
+
+4
+
+sGS 912.3.
+
+912.4
 Art. 8 Abs. 3 wird ab Vollzugsbeginn des Strafprozessgesetzes vom 1. Juli 199910
 angewendet.
 2
 
-9
 10
 
-sGS 912.3.
 Referendumsvorlage siehe ABl 1999, 1041 ff.
 
 5
@@ -265,6 +266,7 @@ Erlass
 Gliederungstitel 1.
 Art. 1
 Art. 1
+Art. 1, Abs. 3
 Art. 2
 Art. 3
 Art. 5
@@ -283,6 +285,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 
@@ -291,6 +294,7 @@ nGS-Fundstelle
 48–46
 40–48
 48–46
+2017-025
 48–46
 48–46
 48–46
@@ -304,6 +308,7 @@ Erlassdatum
 04.12.2012
 31.05.2005
 04.12.2012
+07.03.2017
 04.12.2012
 04.12.2012
 04.12.2012
@@ -317,6 +322,7 @@ Vollzugsbeginn
 01.01.2013
 keine Angabe
 01.01.2013
+01.01.2017
 01.01.2013
 01.01.2013
 01.01.2013
@@ -337,6 +343,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
 nGS-Fundstelle
 34–121
@@ -350,6 +357,7 @@ nGS-Fundstelle
 48–46
 48–46
 48–46
+2017-025
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -364,6 +372,7 @@ Erlassdatum
 04.12.2012
 04.12.2012
 04.12.2012
+07.03.2017
 
 6
 
@@ -379,6 +388,7 @@ keine Angabe
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2017
 
 Bestimmung
 Erlass
@@ -392,3 +402,4 @@ Art. 5
 Art. 6
 Art. 8
 Art. 11
+Art. 1, Abs. 3
