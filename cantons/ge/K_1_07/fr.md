@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 07"
 title: "Loi sur l'Institution de maintien, d'aide et de soins à domicile"
 lang: "fr"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/177242/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/177243/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31584"
 format: "pdf"
 ---
@@ -32,13 +32,18 @@ Art. 2 Utilité publique et siège
 1 L'institution est déclarée d'utilité publique.
 2 Elle a son siège dans le canton de Genève et est inscrite au registre du commerce du même canton.
 Art. 3 Missions
-1 L'institution est chargée d'assurer des prestations d'aide, de soins et d'accompagnement socialfavorisant le maintien à domicile des personnes et permettant de préserver leur
-autonomie. Ces prestations sont fournies à domicile, dans les centres de maintien à domicile et leurs antennes, ainsi que dans les structures intermédiaires, en collaboration avec le
-médecin traitant, la famille et les proches.
-2 L'institution participe activement aux programmes de prévention des maladies et des accidents et de promotion de la santé, notamment en matière d'information et d'éducation à la
-santé, coordonnés par le département chargé de la santé.
-3 L'institution est également chargée d'évaluer les besoins et d'orienter les personnes au sein du réseau de soins conformément aux procédures définies par le Conseil d'Etat.
-4 Dans le cadre de ses activités, elle coopère avec les autres partenaires du réseau de soins, publics ou privés, les communes et les milieux associatifs.
+1 L’institution est chargée d’assurer des prestations de soins à domicile dûment prescrites par un médecin. (3)
+2 L’institution est également chargée d’assurer des actions ayant pour but de préserver l’autonomie à domicile lorsque l’état de santé ou de dépendance exige des soins et une aide
+pratique, à savoir notamment :
+a) les prestations d’aide, comprenant notamment la suppléance parentale, l'alimentation, la sécurité à domicile et le maintien du lien social;
+b) les prestations d’aide au ménage à domicile, qui incluent les tâches d’économie domestique, pour autant que les besoins requis aient fait l’objet d’une évaluation;
+c) les prestations d'accompagnement, notamment social, des bénéficiaires, et un appui administratif;
+d) les prestations et mesures de soutien et d’accompagnement aux proches aidants;
+e) l’information du public et des bénéficiaires. (3)
+3 L'institution participe activement aux programmes de prévention des maladies et des accidents et de promotion de la santé, notamment en matière d'information et d'éducation à la
+santé, coordonnés par le département chargé de la santé.(3)
+4 L'institution est également chargée d'évaluer les besoins et d'orienter les personnes au sein du réseau de soins conformément aux procédures définies par le Conseil d'Etat. (3)
+5 Dans le cadre de ses activités, elle coopère avec les autres partenaires du réseau de soins, publics ou privés, les communes et les milieux associatifs. (3)
 Art. 4 Contrat de prestations
 1 Un contrat de prestations est conclu avec l'Etat, dans lequel sont notamment définis les prestations à accomplir par l'institution, les objectifs à atteindre pour chaque type de
 prestations, les indicateurs de résultats, le plan financier et le calcul de l'indemnité annuelle de l'Etat.
@@ -88,11 +93,11 @@ Art. 12 Qualifications et devoirs des administrateurs
 soins, ainsi qu'en matière de gestion d'une institution de cette importance.
 2 La composition du conseil d'administration doit refléter, dans la mesure du possible, les différentes tendances de la vie économique et sociale du canton.
 3 Ses administrateurs doivent être dotés des aptitudes nécessaires pour garantir la formation de décisions dans le cadre d'un échange de vues pertinent avec la direction.
+
 4 Ils exercent leurs attributions avec toute la diligence nécessaire et veillent fidèlement aux intérêts de l'institution.
 Art. 13 Indépendance des administrateurs
 1 Les administrateurs, quel que soit leur mode de nomination, doivent exercer leur mandat de manière indépendante.
 2 Ils ne doivent pas avoir des conflits d'intérêts dans l'exercice de leur mandat. En particulier, ils ne doivent être ni directement, ni indirectement fournisseurs de l'institution ou chargés
-
 de travaux pour son compte ou bénéficiaires de prestations de celle-ci.
 3 Si un conflit d'intérêts surgit ponctuellement, l'administrateur concerné en informe immédiatement le président du conseil d'administration. Dans ce cas, il ne participe pas aux
 délibérations et aux prises de décisions.
@@ -174,20 +179,19 @@ conseil d'administration peut étendre son mandat à d'autres objets spécifique
 3 L'organe de révision collabore de manière appropriée avec les personnes responsables du contrôle interne.
 4 Ses rapports sont communiqués au conseil d'administration et au Conseil d'Etat.
 Art. 25 Budget et comptes
+
 L'institution tient une comptabilité, établit un budget et les comptes annuels, en respectant les dispositions législatives cantonales et fédérales ainsi que les directives édictées en la
 matière par le Conseil d'Etat.
 
 Chapitre VII Organisation
 Art. 26 Centres et antennes de maintien à domicile
-
 1 L'institution organise la délivrance des prestations d'aide, de soins et d'accompagnement à domicile à partir de centres de maintien à domicile et leurs antennes.
 2 La gestion financière, administrative et logistique des prestations est effectuée dans les centres.
-3 Les centres et leurs antennes sont répartis dans des secteurs socio-sanitaires et situés à proximité des bénéficiaires. Les communes sont associées à leur planification géographique
-et mettent à disposition les locaux, moyennant l'octroi de subventions conformément à la loi sur le réseau de soins et le maintien à domicile, du 26 juin 2008.
+3 (3)
 4 Ces centres ont pour fonction :
 a) d'accueillir et d'informer le public et les bénéficiaires;
-b) d'évaluer les besoins des personnes dont l'état de santé et/ou de dépendance exige des prestations à domicile;
-c) d'exécuter les prestations à domicile ou en ambulatoire.
+b) d'exécuter certaines prestations en ambulatoire;
+c) d’organiser et de coordonner l’ensemble des prestations des antennes appartenant au secteur socio-sanitaire sous leur responsabilité. (3)
 Art. 27 Comités de gestion
 1 Chaque centre est géré par un comité de gestion composé notamment :
 a) du directeur, responsable du bon fonctionnement du centre;
@@ -201,10 +205,14 @@ f) d'un membre représentant le personnel élu selon les modalités fixées à l
 Art. 28 Structures intermédiaires
 1 L'institution fournit des prestations de nature socio-hôtelière, médico-sociale, d'animation, de transport ou d'accompagnement dans des structures intermédiaires qu'elle gère.
 2 Ces structures assurent un accueil jour-nuit ou un séjour de courte durée pour des personnes en perte d'autonomie partielle et/ou provisoire.
-3 Les communes participent à la mise à disposition de locaux pour les foyers de jour et dans les immeubles avec encadrement, moyennant l'octroi de subventions, conformément à la
-loi sur le réseau de soins et le maintien à domicile, du 26 juin 2008. Les modalités de cette participation sont fixées par règlement du Conseil d'Etat, en accord avec les communes.
-4 Les communes sont associées à la planification géographique de ces structures.
-5 L'institution est tenue de collaborer avec les structures intermédiaires qui le demandent et quine relèvent pas de sa responsabilité de gestion, par le biais d'accords de collaboration.
+3 L'institution est tenue de collaborer avec les structures intermédiaires qui le demandent et quine relèvent pas de sa responsabilité de gestion, par le biais d'accords de
+collaboration.(3)
+Art. 28A(3) Locaux et financement
+1 Les locaux sont situés à proximité des bénéficiaires.
+2 Ils font l’objet d’une planification géographique à laquelle les communes sont associées.
+3 Le financement des locaux est à la charge exclusive du canton.
+4 Conformément à l’article 5 de la loi sur la répartition des tâches entre les communes et le canton (1 er train), du 18 mars 2016, l’institution est titulaire des baux à loyer ou des droits
+réels ou personnels sur les locaux nécessaires à l’exercice des tâches qui lui sont attribuées.
 Art. 29 Accès aux soins et orientation
 1 Outre ses prestations de maintien à domicile, l'institution est également chargée, au sens de la loi sur le réseau de soins et le maintien à domicile, du 26 juin 2008 :
 a) d'évaluer, à but d'orientation, les degrés de dépendance des personnes, en particulier des personnes âgées, et d'élaborer un plan de soins et/ou d'aide personnalisé;
@@ -255,6 +263,7 @@ Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la p
 Art. 36 Entrée en vigueur
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 Art. 37 Dispositions transitoires
+
 Conseil d'administration
 
 1 La durée du premier mandat des membres du conseil d'administration couvre la période courant de la date de la constitution de l'institution à la date de renouvellement des
@@ -289,12 +298,17 @@ Entrée en vigueur
 —
 04.10.2013
 01.09.2014
+18.03.2016
 
 —
 01.01.2014
 01.09.2014
+01.01.2017
 
 Modifications et commentaire :
 a. ad 11 (article inexistant)
 1. n. : 32/3;n.t. :18/2k, 32/2
 2. n.t. : rectification selon 7C/1, B 2 05 (23)
+3. n. : (d. : 3/2-4 >> 3/3-5) 3/2, 28A;
+n.t. : 3/1, 26/4;
+a. : 26/3, 28/3, 28/4 (d. : 28/5 >> 28/3)
