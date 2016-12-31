@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "121.100"
 title: "Bürgerrechtsgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/121.100/versions/2360/show_as_json"
+version: "2017-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/121.100/versions/3955/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3542"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Bürgerrechtsgesetz \*
 
 (BüRG)
 
-Vom 29. April 1992 (Stand 1. Januar 2013)
+Vom 29. April 1992 (Stand 1. Januar 2017)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -144,7 +144,13 @@ durch behördlichen Beschluss.
 
 <sup>1</sup> Bewerberinnen und Bewerber können die Aufnahme in das Bürgerrecht ihrer Wohnsitzgemeinde beantragen, wenn sie seit mindestens zwei Jahren in dieser Gemeinde wohnen.
 
-<sup>2</sup> Die Aufnahme erfolgt gegen Entrichtung kommunaler und kantonaler Gebühren.
+<sup>2</sup> … \*
+
+###### § 17a \* Gebühren
+
+<sup>1</sup> Die Aufnahme in das Bürgerrecht erfolgt gegen Entrichtung kommunaler und kantonaler Gebühren.
+
+<sup>2</sup> Ausländerinnen und Ausländer, die in der Schweiz geboren sind, sowie Schweizer Bürgerinnen und Bürger werden bis zur Vollendung des 19. Lebensjahres bei der erstmaligen Gesuchseinreichung von den Gebühren nach Abs. 1 befreit. Der Kanton trägt die Kosten.
 
 ###### § 18 \* …
 
@@ -357,6 +363,8 @@ KB 06.05.1992
 | 08.02.2012 | 01.07.2012 | § 30 Abs. 2 | geändert | - |
 | 08.02.2012 | 01.07.2012 | § 38 | totalrevidiert | - |
 | 12.09.2012 | 01.01.2013 | § 15 Abs. 2 | geändert | - |
+| 21.09.2016 | 01.01.2017 | § 17 Abs. 2 | aufgehoben | KB 24.09.2016 |
+| 21.09.2016 | 01.01.2017 | § 17a | eingefügt | KB 24.09.2016 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -371,6 +379,8 @@ KB 06.05.1992
 | § 14 | 18.10.2006 | 01.01.2007 | totalrevidiert | - |
 | § 15 Abs. 2 | 12.09.2012 | 01.01.2013 | geändert | - |
 | § 17 | 08.02.2012 | 01.07.2012 | totalrevidiert | - |
+| § 17 Abs. 2 | 21.09.2016 | 01.01.2017 | aufgehoben | KB 24.09.2016 |
+| § 17a | 21.09.2016 | 01.01.2017 | eingefügt | KB 24.09.2016 |
 | § 18 | 08.02.2012 | 01.07.2012 | aufgehoben | - |
 | § 19 | 08.02.2012 | 01.07.2012 | aufgehoben | - |
 | § 20 | 08.02.2012 | 01.07.2012 | aufgehoben | - |
