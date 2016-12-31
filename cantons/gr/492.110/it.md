@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "492.110"
 title: "Sprachenverordnung des Kantons Graubünden"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/51379/it"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/242200/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9749"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 492.110
 
 Ordinanza sulle lingue del Cantone dei Grigioni (OCLing)
-del 11 dicembre 2007 (stato 1 gennaio 2016)
+del 11 dicembre 2007 (stato 1 gennaio 2017)
 
 emanata dal Governo l'11 dicembre 2007
 visto l'art. 45 della Costituzione cantonale1)
@@ -26,12 +26,12 @@ a)
 l'uso delle lingue ufficiali cantonali da parte delle autorità cantonali (Gran
 Consiglio, Governo e Amministrazione);
 b)
-la traduzione di testi ufficiali del Gran Consiglio, del Governo e dell'Ammini strazione;
+la traduzione di testi ufficiali del Gran Consiglio, del Governo e dell'Amministrazione;
 c)
 la competenza e la procedura nell'ambito della promozione della lingua romancia e italiana, nonché negli scambi fra le comunità linguistiche cantonali;
-d) * la cooperazione tra il Cantone e i comuni, le corporazioni comunali, i distretti,
-le regioni e altri enti di diritto pubblico nella determinazione delle loro lingue
-ufficiali e scolastiche.
+d) * la cooperazione tra il Cantone e i comuni, le corporazioni comunali, le regioni
+e altri enti di diritto pubblico nella determinazione delle loro lingue ufficiali e
+scolastiche.
 Art. 2
 
 Competenza
@@ -57,7 +57,7 @@ Art. 3
 2. Dipartimenti e servizi
 1
 I Dipartimenti e i servizi redigono i testi ufficiali della loro sfera di competenza
-nella rispettiva lingua ufficiale, nei limiti delle loro capacità di personale e speciali stiche.
+nella rispettiva lingua ufficiale, nei limiti delle loro capacità di personale e specialistiche.
 2
 È possibile fare capo a servizi traduzioni privati soltanto se non è possibile conve nire in tempo utile soluzioni interne all'Amministrazione.
 Art. 4
@@ -93,7 +93,7 @@ spiegazioni;
 f)
 risposte a interventi parlamentari in Gran Consiglio;
 g)
-intestazioni di lettere, buste, nonché le Homepage dei Dipartimenti e dei servi zi;
+intestazioni di lettere, buste, nonché le Homepage dei Dipartimenti e dei servizi;
 h)
 moduli destinati al pubblico.
 2
@@ -137,7 +137,7 @@ ubicazione; a Coira questi edifici recano insegne in tutte e tre le lingue uffic
 Su cartelli di località, indicatori di direzione e cartelli segnaletici lungo strade cantonali vengono utilizzate le lingue ufficiali della rispettiva località.
 3
 Per il resto fanno stato le disposizioni dell'ordinanza federale del 5 settembre 1979
-sulla segnaletica stradale1).
+sulla segnaletica stradale2).
 
 3. Promozione della lingua romancia e italiana / Scambi fra le
 comunità linguistiche
@@ -147,10 +147,10 @@ Promozione delle lingue
 1. Istituzioni
 a) Accordo di prestazioni
 1
-Le organizzazioni linguistiche aventi diritto a sussidi Lia Rumantscha e Pro Grigioni Italiano, nonché l'Agentura da Novitads Rumantscha ricevono i sussidi federali e
+Le organizzazioni linguistiche aventi diritto a sussidi Lia Rumantscha e Pro Grigioni Italiano, nonché la Fundaziun Medias Rumantschas ricevono i sussidi federali e
 cantonali sulla base di accordi di prestazioni, in considerazione della loro indipendenza istituzionale.
 
-1)
+2)
 
 RS 741.21
 
@@ -167,8 +167,7 @@ un piano finanziario con un elenco delle spese e dei ricavi attesi per i servizi
 da fornire e i progetti da realizzare.
 3
 Gli accordi di prestazioni devono essere coordinati dal punto di vista contenutistico
-e temporale con il programma di Governo e con il piano finanziario del Cantone.
-Essi sono soggetti all'approvazione del Governo.
+e temporale con il programma di Governo e con il piano finanziario del Cantone. Essi sono soggetti all'approvazione del Governo.
 Art. 10
 
 b) Rapporto di pianificazione,
@@ -200,10 +199,10 @@ a) Sussidi del Cantone
 1
 I sussidi cantonali a favore della Lia Rumantscha e della Pro Grigioni Italiano variano tra il 10 e il 30 per cento della spesa complessiva determinante. Insieme agli
 aiuti finanziari della Confederazione, i sussidi cantonali non possono superare il 75
-per cento della spesa complessiva determinante della Lia Rumantscha, rispettiva mente il 95 per cento della spesa complessiva determinante della Pro Grigioni Italiano.
+per cento della spesa complessiva determinante della Lia Rumantscha, rispettivamente il 95 per cento della spesa complessiva determinante della Pro Grigioni Italiano.
 2
-L'Agentura da Novitads Rumantscha riceve un sussidio cantonale compreso tra il
-30 e il 50 per cento della spesa complessiva determinante.
+La Fundaziun Medias Rumantschas riceve un sussidio cantonale compreso tra il 30
+e il 50 per cento della spesa complessiva determinante.
 3
 Il Gran Consiglio decide sull'ammontare dei sussidi nell'ambito del preventivo.
 
@@ -226,7 +225,7 @@ Art. 13
 b) Documentazione di domanda
 1
 Le domande di sussidio per progetti e per particolari misure di promozione ai sensi
-dell'articolo 12 della legge sulle lingue 1) devono essere inoltrate all'Ufficio della cultura, unitamente alla documentazione necessaria, prima dell'avvio del progetto, rispettivamente della misura.
+dell'articolo 12 della legge sulle lingue3) devono essere inoltrate all'Ufficio della cultura, unitamente alla documentazione necessaria, prima dell'avvio del progetto, rispettivamente della misura.
 2
 Le domande devono contenere in particolare:
 a)
@@ -260,7 +259,7 @@ lingua romancia;
 f)
 al 25 fino al 35 per cento delle spese per corsi di lingua romancia o italiana
 volti all'integrazione di persone alloglotte;
-1)
+3)
 
 CSC 492.100
 
@@ -278,7 +277,7 @@ La garanzia dei sussidi avviene nei limiti dei crediti disponibili.
 Art. 15
 d) Presupposti e calcolo dei sussidi
 1
-Un progetto è degno di essere promosso se esistono i presupposti per i sussidi con formemente all'articolo 12 capoverso 2 della legge sulle lingue1).
+Un progetto è degno di essere promosso se esistono i presupposti per i sussidi con formemente all'articolo 12 capoverso 2 della legge sulle lingue4).
 2
 Nei limiti delle aliquote di sussidio, i sussidi si calcolano secondo:
 a)
@@ -296,11 +295,11 @@ d) Scuole bilingui
 1
 Il Cantone versa sussidi forfettari alle spese per la realizzazione di scuole o classi
 bilingui in comuni di lingua tedesca per un ammontare massimo di 500 franchi per
-scolaro, nonché alle spese per la gestione di scuole o classi bilingui per un ammonta re massimo di 400 franchi per scolaro. *
+scolaro, nonché alle spese per la gestione di scuole o classi bilingui per un ammontare massimo di 400 franchi per scolaro. *
 2
 L'ammontare dei sussidi è determinato dal numero di scolari del rispettivo tipo di
 scuola. Si applicano per analogia le disposizioni sui sussidi dell'ordinanza sullo stipendio degli insegnanti di scuola popolare e di scuola dell'infanzia nel Cantone dei
-Grigioni2).
+Grigioni5).
 Art. 17
 
 Scambio
@@ -315,9 +314,9 @@ Art. 18
 2. Sussidi promozionali
 1
 Le domande di enti scolastici per l'ottenimento di sussidi cantonali per lo scambio
-di classi e insegnanti devono essere presentate al servizio competente del Diparti mento dell'educazione, cultura e protezione dell'ambiente.
-1)
-2)
+di classi e insegnanti devono essere presentate al servizio competente del Dipartimento dell'educazione, cultura e protezione dell'ambiente.
+4)
+5)
 
 6
 
@@ -344,16 +343,16 @@ oggetto il cambiamento della lingua ufficiale o scolastica comunale devono esser
 sottoposte al Governo per l'approvazione.
 2
 Nell'ambito della procedura di approvazione, il Governo esamina se sono state rispettate le direttive del diritto di rango superiore, in particolare lo svolgimento regolare della votazione popolare conformemente all'articolo 24 capoverso 2 della legge
-sulle lingue1).
+sulle lingue6).
 Art. 19a *
 Rilevamento di dati
 1
 Su richiesta di comuni che in occasione dell'ultimo rilevamento di dati si situavano
-fino a 10 punti percentuali al di sopra o al di sotto del valore soglia conformemente all'articolo 16 capoverso 2 della legge sulle lingue2) oppure superavano fino a 10
+fino a 10 punti percentuali al di sopra o al di sotto del valore soglia conformemente all'articolo 16 capoverso 2 della legge sulle lingue7) oppure superavano fino a 10
 punti percentuali quello conformemente all'articolo 16 capoverso 3 della legge sulle
 lingue, il Cantone procede a corrispondenti rilevamenti di dati nel senso di un rilevamento completo secondo l'articolo 16 capoverso 4 della legge sulle lingue.
 2
-Nei comuni risultati da aggregazioni di comuni monolingui e/o plurilingui con comuni di lingua tedesca, i dati vanno rilevati separatamente entro i perimetri dei co muni precedenti. Un rilevamento di dati può avvenire soltanto se tutti i comuni precedenti rientrano nelle fasce fissate conformemente al capoverso 1.
+Nei comuni risultati da aggregazioni di comuni monolingui e/o plurilingui con comuni di lingua tedesca, i dati vanno rilevati separatamente entro i perimetri dei comuni precedenti. Un rilevamento di dati può avvenire soltanto se tutti i comuni precedenti rientrano nelle fasce fissate conformemente al capoverso 1.
 3
 Le spese per lo svolgimento dei rilevamenti di dati sono a carico del Cantone e del
 comune richiedente, in ragione della metà ciascuno.
@@ -366,8 +365,8 @@ Art. 20
 Abrogazione del diritto previgente
 1
 Le direttive del Governo concernenti la traduzione di testi ufficiali in lingua italiana e romancia del 21 gennaio 1991 sono abrogate.
-1)
-2)
+6)
+7)
 
 CSC 492.100
 CSC 492.100
@@ -381,7 +380,7 @@ Disposizioni transitorie
 1. Accordi di prestazioni
 1
 Gli accordi di prestazioni con le organizzazioni linguistiche Lia Rumantscha e Pro
-Grigioni Italiano, nonché con l'Agentura da Novitads Rumantscha vengono stipulati
+Grigioni Italiano, nonché con la Fundaziun Medias Rumantschas vengono stipulati
 per la prima volta per il periodo di legislatura 2009 - 2012. Fino a quel momento si
 applicano le regolamentazioni finora vigenti.
 Art. 22
@@ -390,13 +389,13 @@ Art. 22
 Se i dati rilevati dalla Confederazione nell'ambito del censimento federale della popolazione o di un rilevamento a campione delle strutture non sono sufficienti per attribuire un comune a un'area linguistica, il Cantone provvede a rilevamenti complementari nei comuni interessati.
 2
 È fatta salva l'emanazione di regolamentazioni cantonali nell'ambito dell'attuazione
-definitiva della nuova legge sul censimento federale della popolazione 1).
+definitiva della nuova legge sul censimento federale della popolazione8).
 Art. 23
 Entrata in vigore
 1
 La presente ordinanza entra in vigore il 1° gennaio 2008.
 
-1)
+8)
 
 8
 
@@ -413,6 +412,7 @@ Decisione
 24.03.2015
 23.06.2015
 23.06.2015
+24.05.2016
 
 Entrata in vigore
 01.01.2008
@@ -422,6 +422,7 @@ Entrata in vigore
 01.05.2015
 01.01.2016
 01.01.2016
+01.01.2017
 
 Elemento
 atto normativo
@@ -431,6 +432,7 @@ Art. 16 cpv. 1
 Art. 19a
 Art. 1 cpv. 1, d)
 Art. 4 cpv. 2
+Art. 1 cpv. 1, d)
 
 Cambiamento
 prima versione
@@ -440,11 +442,13 @@ modifica
 introduzione
 modifica
 modifica
+modifica
 
 Rimando AGS
 2015-015
 2015-019
 2015-019
+2016-010
 
 9
 
@@ -453,6 +457,7 @@ Rimando AGS
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 1 cpv. 1, d)
 Art. 1 cpv. 1, d)
 Art. 4 cpv. 2
 Art. 5 cpv. 1, e)
@@ -465,6 +470,7 @@ Art. 19a
 Decisione
 11.12.2007
 23.06.2015
+24.05.2016
 23.06.2015
 22.12.2009
 22.12.2009
@@ -474,6 +480,7 @@ Decisione
 Entrata in vigore
 01.01.2008
 01.01.2016
+01.01.2017
 01.01.2016
 01.01.2010
 01.01.2010
@@ -485,11 +492,13 @@ prima versione
 modifica
 modifica
 modifica
+modifica
 revisione totale
 modifica
 introduzione
 
 Rimando AGS
 2015-019
+2016-010
 2015-019
 2015-015

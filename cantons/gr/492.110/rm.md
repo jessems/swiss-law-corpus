@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "492.110"
 title: "Sprachenverordnung des Kantons Graubünden"
 lang: "rm"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/51379/rm"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/242200/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9749"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 492.110
 
 Ordinaziun da linguas dal chantun Grischun (OLing)
-dals 11-12-2007 (versiun dals 01-01-2016)
+dals 11-12-2007 (versiun dals 01-01-2017)
 
 sa basond sin l'art. 45 da la constituziun chantunala1)
 relaschada da la regenza ils 11 da december 2007
@@ -33,9 +33,8 @@ la cumpetenza e la procedura en il sectur da la promoziun da la lingua
 rumantscha e taliana sco er tar il barat tranter las cuminanzas linguisticas
 chantunalas;
 d) * la collavuraziun dal chantun cun las vischnancas, cun las corporaziuns da
-vischnancas, cun ils districts, cun las regiuns sco er cun autras corporaziuns da
-dretg public tar la determinaziun da lur linguas uffizialas e da lur linguas da
-scola.
+vischnancas, cun las regiuns sco er cun autras corporaziuns da dretg public tar
+la determinaziun da lur linguas uffizialas e da lur linguas da scola.
 Art. 2
 
 Cumpetenza
@@ -164,9 +163,9 @@ lung da las vias chantunalas vegnan duvradas mintgamai las linguas uffizialas da
 lieu.
 3
 Dal rest valan las disposiziuns da l'ordinaziun federala dals 5 da settember 1979
-davart la signalisaziun da las vias 1).
+davart la signalisaziun da las vias2).
 
-1)
+2)
 
 CS 741.21
 
@@ -182,7 +181,7 @@ Promoziun da linguas
 a) cunvegna da prestaziun
 1
 Las organisaziuns linguisticas che han il dretg da survegnir contribuziuns, vul dir la
-Lia rumantscha, la Pro Grigioni italiano e l'Agentura da novitads rumantscha,
+Lia rumantscha, la Pro Grigioni italiano e la Fundaziun Medias Rumantschas,
 survegnan las contribuziuns federalas e chantunalas sin basa da cunvegnas da
 prestaziun. En quest connex vegn resguardada lur independenza instituziunala.
 2
@@ -238,7 +237,7 @@ agids finanzials da la confederaziun na dastgan las contribuziuns chantunalas be
 surpassar 75 pertschient da las expensas totalas decisivas tar la Lia rumantscha e 95
 pertschient da las expensas totalas decisivas tar la Pro Grigioni italiano.
 2
-L'Agentura da novitads rumantscha survegn ina contribuziun chantunala da 30 fin
+La Fundaziun Medias Rumantschas survegn ina contribuziun chantunala da 30 fin
 50 pertschient da las expensas totalas decisivas.
 3
 Davart l'autezza da las contribuziuns decida il cussegl grond en il rom dal
@@ -260,7 +259,7 @@ Art. 13
 b) documents da dumonda
 1
 Las dumondas per survegnir contribuziuns per projects e per mesiras da promoziun
-spezialas en il senn da l'artitgel 12 da la lescha da linguas 1) ston vegnir inoltradas en
+spezialas en il senn da l'artitgel 12 da la lescha da linguas 3) ston vegnir inoltradas en
 scrit – ensemen cun ils documents necessaris – a l'uffizi da cultura, e quai avant che
 cumenzar cun quests projects u cun questas mesiras.
 2
@@ -277,8 +276,8 @@ quint u las qualas èn gia vegnidas garantidas.
 Sch'ils documents na bastan betg per giuditgar ina dumonda, pon vegnir
 pretendidas ulteriuras indicaziuns u ulteriurs documents.
 4
-L'uffizi da cultura examinescha e giuditgescha las dumondas e propona a l'autoritad
-che decida, da garantir ina contribuziun chantunala.
+L'uffizi da cultura examinescha e giuditgescha las dumondas e propona a
+l'autoritad che decida, da garantir ina contribuziun chantunala.
 Art. 14
 c) autezza da las contribuziuns
 1
@@ -286,7 +285,7 @@ Las contribuziuns chantunalas importan:
 a)
 10 fin 35 pertschient dals custs da mesiras generalas e da projects generals per
 mantegnair e per promover la lingua rumantscha e taliana;
-1)
+3)
 
 DG 492.100
 
@@ -324,7 +323,7 @@ d) premissas per conceder e per calcular las contribuziuns
 1
 Sch'in project è degn da vegnir promovì, dependa da la dumonda, sche las
 premissas per conceder contribuziuns tenor l'artitgel 12 alinea 2 da la lescha da
-linguas1) èn dadas.
+linguas4) èn dadas.
 2
 Entaifer la dimensiun da las tariffas da contribuziun vegnan las contribuziuns
 calculadas tenor:
@@ -348,7 +347,7 @@ paja il chantun contribuziuns pauschalas da maximalmain 500 francs per scolara u
 per scolar ed als custs per manar scolas bilinguas u classas bilinguas maximalmain
 400 francs per scolara u per scolar. *
 
-1)
+4)
 
 6
 
@@ -360,7 +359,7 @@ DG 492.100
 L'autezza da las contribuziuns sa drizza tenor il dumber da scolaras e da scolars dal
 tip da scola correspundent. Las disposiziuns da subvenziun da l'ordinaziun davart la
 salarisaziun da las persunas d'instrucziun da la scola populara e da las persunas
-d'instrucziun da la scolina en il chantun Grischun 1) vegnan applitgadas confurm al
+d'instrucziun da la scolina en il chantun Grischun5) vegnan applitgadas confurm al
 senn.
 Art. 17
 
@@ -401,10 +400,10 @@ relaschs u questas midadas vegnir suttamess a la regenza per l'approvaziun.
 En il rom da la procedura d'approvaziun examinescha la regenza, sche las
 premissas dal dretg surordinà èn vegnidas observadas, en spezial, sche la votaziun
 dal pievel è vegnida realisada confurm a l'obligaziun tenor l'artitgel 24 alinea 2 da la
-lescha da linguas2).
+lescha da linguas6).
 
-1)
-2)
+5)
+6)
 
 DG 421.080
 DG 492.100
@@ -417,7 +416,7 @@ Retschertga da datas
 1
 Sin dumonda da vischnancas che han – tar l'ultima retschertga da datas – surpassà
 respectivamain sutpassà la valur minimala tenor l'artitgel 16 alinea 2 da la lescha da
-linguas1) per fin a 10 puncts procentuals u che han surpassà quella da
+linguas7) per fin a 10 puncts procentuals u che han surpassà quella da
 l'artitgel 16 alinea 3 da la lescha da linguas per fin a 10 puncts procentuals fa il
 chantun retschertgas da datas correspundentas en il senn d'ina retschertga cumplaina
 analogamain a l'artitgel 16 alinea 4 da la lescha da linguas.
@@ -446,7 +445,7 @@ Disposiziuns transitoricas
 1. cunvegnas da prestaziun
 1
 Las cunvegnas da prestaziun cun las organisaziuns linguisticas, vul dir cun la Lia
-rumantscha, cun la Pro Grigioni italiano e cun l'Agentura da novitads rumantscha,
+rumantscha, cun la Pro Grigioni italiano e cun la Fundaziun Medias Rumantschas,
 vegnan fatgas per l'emprima giada per la perioda da legislatura dals onns 2009 fin
 2012. Fin a quest termin valan las regulaziuns vertentas.
 Art. 22
@@ -459,9 +458,9 @@ vischnanca ad in territori linguistic, procura il chantun ch'i vegnian fatgas en
 supplementaras en questa vischnanca.
 2
 Resalvà resta il relasch da regulaziuns chantunalas en il rom da la realisaziun
-definitiva da la nova lescha federala davart la dumbraziun federala dal pievel 2).
-1)
-2)
+definitiva da la nova lescha federala davart la dumbraziun federala dal pievel8).
+7)
+8)
 
 8
 
@@ -487,6 +486,7 @@ Conclus
 24-03-2015
 23-06-2015
 23-06-2015
+24-05-2016
 
 10
 
@@ -498,6 +498,7 @@ Entrada en vigur
 01-05-2015
 01-01-2016
 01-01-2016
+01-01-2017
 
 Element
 relasch
@@ -507,6 +508,7 @@ Art. 16 al. 1
 Art. 19a
 Art. 1 al. 1, d)
 Art. 4 al. 2
+Art. 1 al. 1, d)
 
 Modificaziun
 emprima versiun
@@ -516,17 +518,20 @@ midada
 integraziun
 midada
 midada
+midada
 
 Publicaziun en la CUL
 2015-015
 2015-019
 2015-019
+2016-010
 
 492.110
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 1 al. 1, d)
 Art. 1 al. 1, d)
 Art. 4 al. 2
 Art. 5 al. 1, e)
@@ -537,6 +542,7 @@ Art. 19a
 Conclus
 11-12-2007
 23-06-2015
+24-05-2016
 23-06-2015
 22-12-2009
 22-12-2009
@@ -546,6 +552,7 @@ Conclus
 Entrada en vigur
 01-01-2008
 01-01-2016
+01-01-2017
 01-01-2016
 01-01-2010
 01-01-2010
@@ -557,12 +564,14 @@ emprima versiun
 midada
 midada
 midada
+midada
 revisiun totala
 midada
 integraziun
 
 Publicaziun en la CUL
 2015-019
+2016-010
 2015-019
 2015-015
 
