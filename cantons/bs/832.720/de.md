@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "832.720"
 title: "Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/832.720/versions/2029/show_as_json"
+version: "2017-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/832.720/versions/4231/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4658"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den E
 
 (KBV)
 
-Vom 18. Dezember 2007 (Stand 1. Januar 2012)
+Vom 18. Dezember 2007 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -39,9 +39,7 @@ beschliesst:
 
 <sup>4</sup> Bei Anwendung von Art. 14 Abs. 5 ELG gelten die Abs. 2 und 3 sinngemäss.
 
-###### § 3 Vergütung nach dem Tod des Versicherten
-
-<sup>1</sup> Ist eine versicherte Person gestorben, welche in die Berechnung der jährlichen Ergänzungsleistung einbezogen war, so werden die von ihr verursachten Krankheits- und Behinderungskosten sowie Kosten für Hilfsmittel vergütet, wenn ihre Rechtsnachfolgerin oder ihr Rechtsnachfolger dies innert zwölf Monaten nach ihrem Tod verlangen und die Frist nach Art. 15 lit. a ELG eingehalten ist.
+###### § 3 \* …
 
 ###### § 4 Im Ausland entstandene Krankheits- und Hilfsmittelkosten
 
@@ -103,7 +101,7 @@ beschliesst:
 
 ###### § 13 Kosten für Hilfe, Pflege und Betreuung zu Hause durch Anbieter mit einer kantonalen Spitex-Bewilligung
 
-<sup>1</sup> Kosten für Hilfe, Pflege und Betreuung, die infolge Alter, Invalidität, Unfall oder Krankheit notwendig ist und von öffentlichen oder gemeinnützigen Trägern erbracht wird, werden vergütet. Massgebend sind dabei die vom Regierungsrat genehmigten Spitex-Tarife.
+<sup>1</sup> Kosten für Hilfe, Pflege und Betreuung, die infolge Alter, Invalidität, Unfall oder Krankheit notwendig ist und von öffentlichen oder gemeinnützigen Trägern erbracht wird, werden vergütet, sofern sie nicht in den Geltungsbereich der Behindertenhilfe fallen. Massgebend sind dabei die vom Regierungsrat genehmigten Spitex-Tarife. \*
 
 <sup>2</sup> Die Vergütung kann von der Zustimmung der Abteilung Langzeitpflege des Gesundheitsdepartements abhängig gemacht werden.
 
@@ -118,9 +116,10 @@ beschliesst:
 <sup>1</sup> Ausgewiesene Kosten für die notwendige Hilfe und Betreuung im Haushalt werden bis höchstens 25 Franken pro Stunde und höchstens 4800 Franken pro Kalenderjahr vergütet, wenn die Hilfe von einer Person erbracht wird, welche:
 
 - a) nicht im gleichen Haushalt lebt; oder
-- b) nicht über einen Anbieter mit einer kantonalen Spitex-Bewilligung eingesetzt wird.
+- b) \* nicht über einen Anbieter mit einer kantonalen Spitex-Bewilligung eingesetzt wird; und
+- c) \* nicht im Rahmen der Behindertenhilfe vergütet werden kann.
 
-<sup>2</sup> Bei Personen, die Leistungen durch eine anerkannte Einrichtung gemäss Verordnung zur Anerkennung von Institutionen zur Förderung der Eingliederung von invaliden Erwachsenen (Anerkennungsverordnung) vom 16. Oktober 2007 beziehen, werden höchstens die im Leistungsauftrag festgelegten Tarife vergütet. Der Höchstbetrag gemäss Art. 14 Abs. 3 lit. a Ziff. 1 ELG wird in diesen Fällen auf 60'000 Franken erhöht. \*
+<sup>2</sup> Beim Bezug von Leistungen durch eine anerkannte Institution gemäss § 27 des Gesetzes über die Behindertenhilfe (BHG) vom 14. September 2016 werden bei Personen mit Behinderung im Sinne von § 4 BHG die Kosten für die nicht personalen Leistungen vergütet, bei allen übrigen Personen die Kosten für die personalen und die nicht personalen Leistungen. Die Höchstbeträge gemäss Art. 14 Abs. 3 lit. a. ELG werden in diesen Fällen auf 60’000 Franken für Einzelpersonen und Vollwaisen bzw. 120’000 Franken für Ehepaare erhöht. \*
 
 <sup>3</sup> Bei Personen, die Leistungen durch eine anerkannte Einrichtung gemäss kantonaler Liste der anerkannten Institutionen für Wohnungen mit Serviceangebot für Betagte beziehen, werden höchstens die in der Leistungsvereinbarung festgelegten Tarife vergütet. \*
 
@@ -147,11 +146,11 @@ beschliesst:
 
 ###### § 17 Kosten für Hilfe, Pflege und Betreuung in Tages- und Nachtstrukturen
 
-<sup>1</sup> Bei zu Hause lebenden Personen werden Kosten für Hilfe, Pflege und Betreuung, die in einem Tagesheim, einem Tagesspital, einem Ambulatorium, einer Beschäftigungsstätte oder einer ähnlichen Tagesstruktur von einem öffentlichen oder gemeinnützigen privaten Träger erbracht wird, vergütet. Von diesem Betrag ist der Naturallohnansatz für die Essen (Art. 11 Abs. 2 AHVV), welche die Person in der Tagesstruktur erhält, abzuziehen.
+<sup>1</sup> Bei zu Hause lebenden Personen werden Kosten für Hilfe, Pflege und Betreuung, die in einem Tagesheim, einem Tagesspital, einem Ambulatorium, einer Beschäftigungsstätte oder einer ähnlichen Tagesstruktur von einem öffentlichen oder gemeinnützigen privaten Träger erbracht wird, vergütet, sofern sie nicht in den Geltungsbereich der Behindertenhilfe fallen. Von diesem Betrag ist der Naturallohnansatz für die Essen (Art. 11 Abs. 2 AHVV), welche die Person in der Tagesstruktur erhält, abzuziehen. \*
 
 <sup>2</sup> Abs. 1 gilt sinngemäss auch für die Vergütung der Kosten für Hilfe, Pflege und Betreuung in Nachtstrukturen.
 
-<sup>3</sup> Bei invaliden Personen in Heimen erfolgt eine Vergütung der Kosten für Hilfe, Pflege und Betreuung in einer Tagesstruktur, sofern eine Kostenübernahmegarantie der Abteilung Behindertenhilfe des Departements für Wirtschaft, Soziales und Umwelt vorliegt. § 17 Abs. 1 Satz 2 dieser Verordnung gelangt nicht zur Anwendung. Der Höchstbetrag gemäss Art. 14 Abs. 3 lit. b ELG wird in diesen Fällen auf 25'000 Franken erhöht. \*
+<sup>3</sup> … \*
 
 ###### § 18 Transportkosten
 
@@ -163,7 +162,7 @@ beschliesst:
 - b) Personenwagen: höchstens 65 Rappen pro km;
 - c) Taxi: Tatsächliche Auslagen.
 
-<sup>3</sup> Tages- und Nachtstrukturen nach § 17 sind den medizinischen Behandlungsorten im Sinne von Abs. 2 gleichgestellt. Bei invaliden Personen in Heimen, die für den Transport zu und von Werkstätten und Tagesstätten auf private Anbieter für Behindertentransporte angewiesen sind, werden diese Kosten vergütet, sofern eine Kostenübernahmegarantie der Abteilung Behindertenhilfe des Departements für Wirtschaft, Soziales und Umwelt für den Aufenthalt in der Werk- oder Tagesstätte vorliegt. Der Höchstbetrag gemäss Art. 14 Abs. 3 lit. b ELG wird in diesen Fällen auf 25'000 Franken erhöht. \*
+<sup>3</sup> Tages- und Nachtstrukturen nach § 17 sind den medizinischen Behandlungsorten im Sinne von Abs. 2 gleichgestellt. Bei Personen mit Behinderung in anerkannten Heimen, die für den Transport zu und von Werkstätten und Tagesstätten auf private Anbieter für Behindertentransporte angewiesen sind, werden diese Kosten vergütet, sofern eine Bewilligung des Leistungsbezugs gemäss § 14 BHG für den Aufenthalt in der Werk- oder Tagesstätte vorliegt. Der Höchstbetrag gemäss Art. 14 Abs. 3 lit. b ELG wird in diesen Fällen auf 25'000 Franken erhöht. \*
 
 <sup>4</sup> Kosten für Fahrbegleitungen werden nicht vergütet. \*
 
@@ -208,13 +207,18 @@ KB 22.12.2007
 |---|---|---|---|---|
 | 18.12.2007 | 01.01.2008 | Erlass | Erstfassung | KB 22.12.2007 |
 | 09.12.2008 | 01.01.2009 | § 19 Abs. 1 | geändert | - |
-| 22.12.2009 | 01.01.2010 | § 17 Abs. 3 | eingefügt | - |
 | 22.12.2009 | 01.01.2010 | § 18 Abs. 4 | geändert | - |
 | 25.10.2011 | 01.01.2012 | § 2 Abs. 2 | geändert | - |
 | 25.10.2011 | 01.01.2012 | § 13a | eingefügt | - |
-| 25.10.2011 | 01.01.2012 | § 14 Abs. 2 | geändert | - |
-| 25.10.2011 | 01.01.2012 | § 18 Abs. 3 | geändert | - |
 | 10.01.2012 | 01.01.2012 | § 14 Abs. 3 | eingefügt | - |
+| 29.11.2016 | 01.01.2017 | § 3 | aufgehoben | KB 29.12.2016 |
+| 29.11.2016 | 01.01.2017 | § 13 Abs. 1 | geändert | KB 29.12.2016 |
+| 29.11.2016 | 01.01.2017 | § 14 Abs. 1, lit. b) | geändert | KB 29.12.2016 |
+| 29.11.2016 | 01.01.2017 | § 14 Abs. 1, lit. c) | eingefügt | KB 29.12.2016 |
+| 29.11.2016 | 01.01.2017 | § 17 Abs. 1 | geändert | KB 29.12.2016 |
+| 29.11.2016 | 01.01.2017 | § 17 Abs. 3 | aufgehoben | KB 29.12.2016 |
+| 29.11.2016 | 01.01.2017 | § 18 Abs. 3 | geändert | KB 29.12.2016 |
+| 27.06.2017 | 01.01.2017 | § 14 Abs. 2 | geändert | KB 13.09.2017 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -222,11 +226,16 @@ KB 22.12.2007
 |---|---|---|---|---|
 | Erlass | 18.12.2007 | 01.01.2008 | Erstfassung | KB 22.12.2007 |
 | § 2 Abs. 2 | 25.10.2011 | 01.01.2012 | geändert | - |
+| § 3 | 29.11.2016 | 01.01.2017 | aufgehoben | KB 29.12.2016 |
+| § 13 Abs. 1 | 29.11.2016 | 01.01.2017 | geändert | KB 29.12.2016 |
 | § 13a | 25.10.2011 | 01.01.2012 | eingefügt | - |
-| § 14 Abs. 2 | 25.10.2011 | 01.01.2012 | geändert | - |
+| § 14 Abs. 1, lit. b) | 29.11.2016 | 01.01.2017 | geändert | KB 29.12.2016 |
+| § 14 Abs. 1, lit. c) | 29.11.2016 | 01.01.2017 | eingefügt | KB 29.12.2016 |
+| § 14 Abs. 2 | 27.06.2017 | 01.01.2017 | geändert | KB 13.09.2017 |
 | § 14 Abs. 3 | 10.01.2012 | 01.01.2012 | eingefügt | - |
-| § 17 Abs. 3 | 22.12.2009 | 01.01.2010 | eingefügt | - |
-| § 18 Abs. 3 | 25.10.2011 | 01.01.2012 | geändert | - |
+| § 17 Abs. 1 | 29.11.2016 | 01.01.2017 | geändert | KB 29.12.2016 |
+| § 17 Abs. 3 | 29.11.2016 | 01.01.2017 | aufgehoben | KB 29.12.2016 |
+| § 18 Abs. 3 | 29.11.2016 | 01.01.2017 | geändert | KB 29.12.2016 |
 | § 18 Abs. 4 | 22.12.2009 | 01.01.2010 | geändert | - |
 | § 19 Abs. 1 | 09.12.2008 | 01.01.2009 | geändert | - |
 
