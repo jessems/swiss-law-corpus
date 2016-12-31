@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/785"
 title: "Ordonnance du 31 octobre 2012 sur le transport de marchandises dangereuses par chemin de fer et par installation à câbles (RSD)"
 short: "RSD"
 lang: "fr"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/785/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-785-20160701-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/785/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-785-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ par chemin de fer et par installation à câbles
 742.412
 
 (RSD)
-du 31 octobre 2012 (Etat le 1er juillet 2016)
+du 31 octobre 2012 (Etat le 1er janvier 2017)
 
 Le Conseil fédéral suisse,
 vu les art. 5, al. 1, 20, al. 3, et 24, al. 1, de la loi du 25 septembre 2015 sur le
@@ -56,8 +56,13 @@ Rapport avec l’ordonnance sur les conseillers à la sécurité
 
 Les dispositions de l’ordonnance du 15 juin 2001 sur les conseillers à la sécurité4
 s’appliquent en outre aux personnes physiques ou morales qui transportent, emballent, remplissent, expédient, chargent ou déchargent des marchandises dangereuses.
+Art. 3
 
-RO 2012 6541
+Droit international
+
+1 Le règlement concernant le transport international ferroviaire des marchandises
+
+dangereuses (RID), appendice C à la Convention du 9 mai 1980 relative aux transRO 2012 6541
 1
 RS 742.41
 2
@@ -71,15 +76,10 @@ RS 741.622
 1
 
 742.412
-Art. 3
 
 Chemins de fer
 
-Droit international
-
-1 Le règlement concernant le transport international ferroviaire des marchandises
-
-dangereuses (RID), appendice C à la Convention du 9 mai 1980 relative aux transports internationaux ferroviaires (COTIF)5 dans la version du protocole modificateur
+ports internationaux ferroviaires (COTIF)5 dans la version du protocole modificateur
 du 3 juin 19996 s’applique également au transport de marchandises dangereuses par
 chemin de fer et par installation à câbles dans le trafic national.
 2 La version applicable du RID est indiquée à l’annexe 1.
@@ -130,6 +130,12 @@ Modifications du RID
 1 L’OFT décide si les modifications du RID sont acceptées ou non.
 2 Le DETEC adapte l’annexe 1 aux modifications du RID.
 
+Art. 7
+
+Obligation de renseigner
+
+Les personnes auxquelles s’applique la présente ordonnance doivent fournir à
+l’autorité compétente tous les renseignements nécessaires à l’application de ladite
 5
 6
 7
@@ -143,14 +149,8 @@ RS 930.111.4
 Transport de marchandises dangereuses
 par chemin de fer et par installation à câbles. O
 
-Art. 7
-
 742.412
 
-Obligation de renseigner
-
-Les personnes auxquelles s’applique la présente ordonnance doivent fournir à
-l’autorité compétente tous les renseignements nécessaires à l’application de ladite
 ordonnance et lui donner accès à l’entreprise pour qu’elle puisse y procéder aux
 enquêtes nécessaires.
 Art. 8
@@ -204,12 +204,7 @@ c.
 n’assume pas ou assume de manière insuffisante les obligations d’annoncer
 conformément à la section 1.8.5 du RID.
 
-3
-
-742.412
 Art. 10
-
-Chemins de fer
 
 Infractions aux dispositions sur le transport des marchandises
 
@@ -221,6 +216,12 @@ citernes ne répondant pas aux exigences particulières de construction et
 d’équipement visées aux annexes 2.1 ou 2.2 de la présente ordonnance ou à
 la partie 4, à la partie 6 ou au chap. 1.6 du RID, ou qui utilise des moyens de
 transport qui n’ont pas été contrôlés conformément aux prescriptions;
+
+3
+
+742.412
+
+Chemins de fer
 
 b.
 
@@ -263,18 +264,17 @@ Annexe 18
 (art. 3, al. 2)
 
 Version applicable du RID
-Sont applicables les prescriptions de l’édition 2015 du RID9.
+Sont applicables les prescriptions de l’édition 2017 du RID9.
 
 8
 9
 
-Nouvelle teneur selon le ch. I al. 1 de l’O du DETEC du 19 nov. 2014, en vigueur depuis
-le 1er janv. 2015 (RO 2014 4349).
-Le RID (appendice C à la Convention du 9 mai 1980 relative aux transports internationaux ferroviaires; COTIF; RS 0.742.403.12) n’est publié ni au RO ni au RS.
-Des exemplaires tirés à part incluant les modifications peuvent être commandés à l’Office
-fédéral des constructions et de la logistique, Vente des publications fédérales, 3003 Berne,
-ou directement à l’Organisation intergouvernementale pour les transports internationaux
-ferroviaires (OTIF), www.otif.org
+Nouvelle teneur selon le ch. I de l’O du DETEC du 5 déc. 2016, en vigueur depuis le
+1er janv. 2017 (RO 2016 4915).
+Le texte du RID (appendice C à la Convention du 9 mai 1980 relative aux transports
+internationaux ferroviaires; COTIF; RS 0.742.403.12) n’est pas publié au RO. Le texte
+peut être consulté sur le site Internet de l’Organisation intergouvernementale pour les
+transports internationaux ferroviaires (OTIF), www.otif.org > Marchandises dangereuses.
 
 5
 
