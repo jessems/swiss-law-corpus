@@ -4,8 +4,8 @@ sr: "221.415"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/78"
 title: "Ordonnance du 15 février 2006 sur la Feuille officielle suisse du commerce (Ordonnance FOSC, OFOSC)"
 lang: "fr"
-version: "2015-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/78/20150901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-78-20150901-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/78/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-78-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur la Feuille officielle suisse du commerce
 221.415
 
 (Ordonnance FOSC)
-du 15 février 2006 (Etat le 1er septembre 2015)
+du 15 février 2006 (Etat le 1er janvier 2017)
 
 Le Conseil fédéral suisse,
 vu l’art. 931, al. 2bis et 3 du code des obligations1,
@@ -162,10 +162,10 @@ Forme et date de la publication
 1 La FOSC est publiée sous forme électronique et sous forme imprimée. La publica-
 
 tion sous forme électronique précède celle sous forme imprimée.5
-2 L’éditeur pourvoit les données de la FOSC d’une signature électronique. Cette
+2 L’éditeur pourvoit les données de la FOSC d’une signature ou d’un cachet électro-
 
-signature doit être fondée sur un certificat qualifié émis par un fournisseur de services de certification reconnu au sens de la loi fédérale du 19 décembre 2003 sur les
-services de certification dans le domaine de la signature électronique6.
+niques au sens de l’art. 2, let. c, d ou e, de la loi du 18 mars 2016 sur la signature
+électronique (SCSE)6.7
 Art. 9
 
 Version faisant foi
@@ -185,7 +185,7 @@ tronique. Le SECO établit à cet effet des formulaires interactifs.
 d’annonces qui lui livrent régulièrement des quantités importantes de données.
 3 A défaut de formulaire interactif et d’interface directe, les avis peuvent être dépo-
 
-sés sous une autre forme électronique.7
+sés sous une autre forme électronique.8
 
 Section 6
 
@@ -204,16 +204,19 @@ au maximum. Les avis concernant les faillites de particuliers sont accessibles p
 par avis.
 4 Les avis qui ne sont plus accessibles dans les archives en ligne peuvent être consul-
 
-tés à la Bibliothèque nationale suisse8.9
+tés à la Bibliothèque nationale suisse9.10
 5
 6
 7
 8
 9
+10
 
 Nouvelle teneur selon le ch. I de l’O du 26 janv. 2011, en vigueur depuis le 1er mars 2011
 (RO 2011 529).
 RS 943.03
+Nouvelle teneur selon le ch. II 5 de l’annexe à l’O du 23 nov. 2016, en vigueur depuis le
+1er janv. 2017 (RO 2016 4667).
 Nouvelle teneur selon le ch. I de l’O du 26 janv. 2011, en vigueur depuis le 1er mars 2011
 (RO 2011 529).
 http://e-helvetica.nb.admin.ch
@@ -235,7 +238,7 @@ nique et structurée.
 2 Il propose un choix de rubriques d’abonnement, de fréquences de livraisons et de
 
 formats de données.
-3 …10
+3 …11
 
 Art. 13
 
@@ -244,7 +247,8 @@ Exigences relatives à l’exploitation des données
 1 L’exploitation sous forme électronique des données visées à l’art. 12 doit se faire
 
 conformément aux exigences suivantes:
-a.11 …
+a.12 les données doivent être assorties de la remarque suivante: «Ceci n’est pas
+une publication officielle. Seules font foi les données que le SECO a pourvues d’une signature ou d’un cachet électroniques»;
 b.
 
 le contenu des données ne doit pas être modifié;
@@ -259,17 +263,36 @@ d.
 les indications apportées par le SECO au sujet de la qualité des données
 fournies doivent aussi être publiées.
 
-2 L’exploitation des données dépourvues d’une signature électronique qualifiée doit
+2 L’exploitation des données dépourvues d’une signature ou d’un cachet électro-
 
-répondre en outre aux exigences suivantes:
-a.
-
-les données doivent être assorties de la remarque suivante: «Ceci n’est pas
-une publication officielle. Seules font foi les données que le SECO a pourvues d’une signature électronique»;
-
+niques au sens de l’art. 2, let. c, d ou e, SCSE13 doit répondre en outre aux exigences
+suivantes:14
+a.15 les données doivent être assorties de la remarque suivante: «Ceci n’est pas
+une publication officielle. Seules font foi les données que le SECO a pourvues d’une signature ou d’un cachet électroniques»;
 b.
 
+11
+12
+13
+14
+15
+
+4
+
 ni la publicité, ni l’emballage, le support de données ou le média électronique ne doivent donner l’impression qu’il s’agit d’une publication officielle.
+
+Abrogé par le ch. I de l’O du 26 janv. 2011, avec effet au 1er mars 2011 (RO 2011 529).
+Nouvelle teneur selon le ch. I 5 de l’annexe à l’O du 23 nov. 2016, en vigueur depuis le
+1er janv. 2017 (RO 2016 4667).
+RS 943.03
+Nouvelle teneur selon le ch. II 5 de l’annexe à l’O du 23 nov. 2016, en vigueur depuis le
+1er janv. 2017 (RO 2016 4667).
+Nouvelle teneur selon le ch. II 5 de l’annexe à l’O du 23 nov. 2016, en vigueur depuis le
+1er janv. 2017 (RO 2016 4667).
+
+221.415
+
+O FOSC
 
 Section 7
 
@@ -281,7 +304,7 @@ Assujettissement aux émoluments et aux taxes d’abonnement
 
 1 Est tenue de payer des émoluments ou une taxe d’abonnement toute personne:
 
-a.12 qui dépose des avis dont la publication est exigée par la loi ou des annonces
+a.16 qui dépose des avis dont la publication est exigée par la loi ou des annonces
 d’entreprises;
 b.
 
@@ -294,21 +317,6 @@ qui acquiert par abonnement des données sous forme électronique.
 2 Les unités de l’administration fédérale centrale ne paient pas d’émolument ni de
 
 taxe d’abonnement.
-10
-11
-12
-
-4
-
-Abrogé par le ch. I de l’O du 26 janv. 2011, avec effet au 1er mars 2011 (RO 2011 529).
-Abrogée par le ch. I de l’O du 26 janv. 2011, avec effet au 1er mars 2011 (RO 2011 529).
-Nouvelle teneur selon le ch. I de l’O du 12 août 2015, en vigueur depuis le 1er sept. 2015
-(RO 2015 2745).
-
-221.415
-
-O FOSC
-
 Art. 15
 
 Emoluments de publication
@@ -316,7 +324,7 @@ Emoluments de publication
 1 Les émoluments de publication sont déterminés selon le barème annexé.
 2 Sauf disposition contraire de la présente ordonnance, les émoluments de publica-
 
-tion sont régis par l’ordonnance générale du 8 septembre 2004 sur les émoluments13.
+tion sont régis par l’ordonnance générale du 8 septembre 2004 sur les émoluments17.
 Art. 16
 
 Taxes d’abonnement
@@ -324,7 +332,7 @@ Taxes d’abonnement
 1 Les taxes pour les abonnements à la FOSC sous forme imprimée ou sous forme
 
 électronique sont déterminées conformément à l’ordonnance du 23 novembre 2005
-sur les émoluments applicables à la diffusion des publications de la Confédération14.
+sur les émoluments applicables à la diffusion des publications de la Confédération18.
 2 Les unités de l’administration fédérale décentralisée, les autorités intercantonales,
 
 les cantons et les communes bénéficient d’un abonnement gratuit à la FOSC.
@@ -337,7 +345,7 @@ Art. 17
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 7 juin 1937 sur la Feuille officielle suisse du commerce15 est
+L’ordonnance du 7 juin 1937 sur la Feuille officielle suisse du commerce19 est
 abrogée.
 Art. 18
 
@@ -345,10 +353,13 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mars 2006.
 
-13
-14
-15
+16
+17
+18
+19
 
+Nouvelle teneur selon le ch. I de l’O du 12 août 2015, en vigueur depuis le 1er sept. 2015
+(RO 2015 2745).
 RS 172.041.1
 [RO 2005 5433. RO 2014 4329 art. 8]. Voir actuellement l’O du 19 nov. 2014 sur les
 émoluments relatifs aux publications (RS 172.041.11).
@@ -360,7 +371,7 @@ RS 172.041.1
 
 Dispositions complémentaires et d’exécution du CO
 
-Annexe16
+Annexe20
 (art. 15)
 
 Emoluments de publication
@@ -412,7 +423,7 @@ Inscriptions provenant du registre du commerce
 
 Le régime des émoluments pour la publication dans la FOSC d’inscriptions au
 registre du commerce est déterminé par l’ordonnance du 3 décembre 1954 sur les
-émoluments en matière de registre du commerce17.
+émoluments en matière de registre du commerce21.
 
 2
 
@@ -421,8 +432,8 @@ Bilans au sens de l’art. 2
 L’émolument perçu pour la publication de bilans s’élève à 100 francs par bilan et
 par langue.
 
-16
-17
+20
+21
 
 6
 
