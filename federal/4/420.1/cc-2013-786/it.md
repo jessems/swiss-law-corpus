@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/786"
 title: "Legge federale del 14 dicembre 2012 sulla promozione della ricerca e dell'innovazione (LPRI)"
 short: "LPRI"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/786/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-786-20150101-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/786/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-786-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla promozione della ricerca e dell’innovazione
 420.1
 
 (LPRI)
-del 14 dicembre 2012 (Stato 1° gennaio 2015)
+del 14 dicembre 2012 (Stato 1° gennaio 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 64 capoversi 1 e 3 della Costituzione federale1;
@@ -101,16 +101,14 @@ le seguenti istituzioni di promozione della ricerca:
 – l’Accademia svizzera delle scienze mediche (ASSM)
 – l’Accademia svizzera delle scienze tecniche (ASST);
 
-b.
-
-la Commissione per la tecnologia e l’innovazione (CTI);
-
+b.3 l’Agenzia svizzera per la promozione dell’innovazione (Innosuisse) secondo
+la legge del 17 giugno 20164 su Innosuisse;
 c.
 
 i centri di ricerca universitari seguenti:
 1. i politecnici federali (PF) e gli istituti di ricerca del settore dei PF,
-2.3 le scuole universitarie e gli altri istituti accademici, accreditati secondo
-la legge federale del 30 settembre 20114 sulla promozione e sul coordinamento del settore universitario svizzero (LPSU),
+2. le scuole universitarie e gli altri istituti accademici, accreditati secondo
+la legge federale del 30 settembre 20115 sulla promozione e sul coordinamento del settore universitario svizzero (LPSU),
 3. le strutture di ricerca d’importanza nazionale sostenute dalla Confederazione in base alla presente legge (art. 15);
 
 d.
@@ -129,6 +127,7 @@ ricerca secondo l’articolo 4, il cui scopo è di fare ricerca e che adempiono 
 
 3
 4
+5
 
 2
 
@@ -141,7 +140,9 @@ b.
 per livello e qualità, la ricerca è comparabile a quella dei centri di ricerca
 universitari.
 
-In vigore dal 1° gen. 2015
+Nuovo testo giusta il n. 2 dell’all. alla L del 17 giu. 2016 su Innosuisse, in vigore dal 1°
+gen. 2017 (RU 2016 4259; FF 2015 7833).
+RS 420.2
 RS 414.20
 
 Promozione della ricerca e dell’innovazione. LF
@@ -203,14 +204,17 @@ Compiti
 1 La Confederazione promuove la ricerca e l’innovazione secondo la presente legge
 
 come pure secondo le leggi speciali, mediante:
+
+6
+7
+
 a.
 
 l’esercizio dei due PF e degli istituti di ricerca del settore dei PF;
 
-b.5 i sussidi secondo la LPSU6;
+b.
 
-5
-6
+i sussidi secondo la LPSU6;
 
 c.
 
@@ -225,16 +229,13 @@ e.
 la ricerca del settore pubblico, compresi l’istituzione e l’esercizio di istituti
 federali di ricerca;
 
-f.
+f.7
 
-l’istituzione della CTI e altri provvedimenti di promozione dell’innovazione;
+l’esercizio di Innosuisse e altri provvedimenti di promozione dell’innovazione;
 
-g.
-
-la cooperazione scientifica internazionale.
-
-In vigore dal 1° gen. 2015
 RS 414.20
+Nuovo testo giusta il n. 2 dell’all. alla L del 17 giu. 2016 su Innosuisse, in vigore dal 1°
+gen. 2017 (RU 2016 4259; FF 2015 7833).
 
 3
 
@@ -242,15 +243,14 @@ RS 414.20
 
 Promozione della ricerca e dell’innovazione
 
+g.8 la cooperazione internazionale nel settore della ricerca e dell’innovazione.
 2 Per consolidare la posizione della Svizzera come polo di ricerca e d’innovazione,
 la Confederazione può sostenere l’istituzione di un parco svizzero dell’innovazione.
-3 Il Consiglio federale può incaricare le istituzioni di promozione della ricerca e la
+3 Il Consiglio federale può incaricare le istituzioni di promozione della ricerca e
+Innosuisse9 di realizzare programmi di promozione tematici.
+4 Il Consiglio federale può affidare alle istituzioni di promozione della ricerca e a
 
-CTI di realizzare programmi di promozione tematici.
-4 Il Consiglio federale può affidare alle istituzioni di promozione della ricerca com-
-
-piti nell’ambito della cooperazione internazionale il cui adempimento necessita della
-loro competenza specifica.
+Innosuisse compiti nell’ambito della cooperazione internazionale il cui adempimento necessita della loro competenza specifica.10
 Art. 8
 
 Convenzioni sulle prestazioni
@@ -288,7 +288,26 @@ promozione della ricerca fondamentale.
 alle seguenti condizioni:
 a.
 
+8
+9
+
+10
+
+4
+
 l’indipendenza scientifica delle persone incaricate della ricerca è garantita;
+
+Nuovo testo giusta il n. 2 dell’all. alla L del 17 giu. 2016 su Innosuisse, in vigore dal 1°
+gen. 2017 (RU 2016 4259; FF 2015 7833).
+Nuova espressione giusta il n. 2 dell’all. alla L del 17 giu. 2016 su Innosuisse, in vigore
+dal 1° gen. 2017 (RU 2016 4259; FF 2015 7833). Di detta mod. è tenuto conto in tutto il
+presente testo.
+Nuovo testo giusta il n. 2 dell’all. alla L del 17 giu. 2016 su Innosuisse, in vigore dal 1°
+gen. 2017 (RU 2016 4259; FF 2015 7833).
+
+Promozione della ricerca e dell’innovazione. LF
+
+420.1
 
 b.
 
@@ -306,12 +325,6 @@ Fondo nazionale svizzero
 1 Il Fondo nazionale svizzero per la ricerca scientifica (FNS) è l’organo della Confe-
 
 derazione incaricato di promuovere la ricerca scientifica in tutte le discipline presenti nei centri di ricerca universitari.
-4
-
-Promozione della ricerca e dell’innovazione. LF
-
-420.1
-
 2 Il FNS impiega i sussidi accordatigli dalla Confederazione segnatamente per:
 
 a.
@@ -373,19 +386,20 @@ sono stati affidati.
 6 Per garantire la continuità delle sue attività di promozione della ricerca, il FNS può
 
 impiegare una parte dei sussidi della Confederazione per costituire un capitale
+
+5
+
+420.1
+
+Promozione della ricerca e dell’innovazione
+
 proprio sotto forma di riserve. In un anno contabile il totale delle riserve non può
 eccedere il 10 per cento del sussidio federale annuo.
 7 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI) con-
 
 clude periodicamente con il FNS una convenzione sulle prestazioni fondata sui
 decreti di finanziamento dell’Assemblea federale. In tale convenzione sono specificati anche i compiti supplementari delegati dal Consiglio federale.
-
-5
-
-420.1
 Art. 11
-
-Promozione della ricerca e dell’innovazione
 
 Accademie svizzere
 
@@ -434,7 +448,14 @@ una convenzione sulle prestazioni fondata sui decreti di finanziamento dell’As
 Accademie di effettuare valutazioni, svolgere progetti scientifici, gestire strutture di
 cui al capoverso 6 e svolgere altri compiti speciali nell’ambito dei compiti di cui ai
 capoversi 1–4.
+
+6
+
+Promozione della ricerca e dell’innovazione. LF
+
 Art. 12
+
+420.1
 
 Integrità scientifica e buona prassi scientifica; sanzioni
 
@@ -447,12 +468,6 @@ prassi scientifica.
 procedure di promozione e di controllo possono chiedere informazioni a istituzioni o
 persone svizzere ed estere interessate o fornire informazioni a tali istituzioni o
 persone.
-6
-
-Promozione della ricerca e dell’innovazione. LF
-
-420.1
-
 3 Nei loro regolamenti prevedono sanzioni di diritto amministrativo per le violazioni
 
 dell’integrità scientifica e della buona prassi scientifica in relazione all’acquisizione
@@ -476,9 +491,9 @@ l’esclusione temporanea da altre procedure di domanda di sussidio.
 4 Le istituzioni di promozione della ricerca possono informare delle violazioni e
 
 delle sanzioni l’istituzione datrice di lavoro.
-5 I reati di cui agli articoli 37 e 38 della legge del 5 ottobre 19907 sui sussidi com-
+5 I reati di cui agli articoli 37 e 38 della legge del 5 ottobre 199011 sui sussidi com-
 
-messi nell’ambito della promozione della ricerca sono perseguiti dalla SEFRI conformemente alle disposizioni della legge federale del 22 marzo 19748 sul diritto
+messi nell’ambito della promozione della ricerca sono perseguiti dalla SEFRI conformemente alle disposizioni della legge federale del 22 marzo 197412 sul diritto
 penale amministrativo.
 Art. 13
 
@@ -486,7 +501,7 @@ Procedura e tutela giurisdizionale
 
 1 Le istituzioni di promozione della ricerca disciplinano la procedura di concessione
 
-dei loro sussidi. Tale procedura deve essere conforme ai requisiti di cui agli articoli 10 e 26–38 della legge federale del 20 dicembre 19689 sulla procedura amministrativa (PA).
+dei loro sussidi. Tale procedura deve essere conforme ai requisiti di cui agli articoli 10 e 26–38 della legge federale del 20 dicembre 196813 sulla procedura amministrativa (PA).
 2 In caso di procedura di promozione transfrontaliera, l’articolo 11b PA si applica
 
 alla notificazione di decisioni a richiedenti all’estero.
@@ -504,13 +519,10 @@ l’accertamento inesatto o incompleto di fatti giuridicamente rilevanti.
 4 I nomi dei relatori e dei periti scientifici possono essere comunicati al ricorrente
 
 soltanto se gli interessati vi acconsentono.
-5 Per il resto, la procedura di ricorso è retta dalle disposizioni generali sull’ammini-
 
-strazione della giustizia federale.
-
-7
-8
-9
+11
+12
+13
 
 RS 616.1
 RS 313.0
@@ -521,6 +533,10 @@ RS 172.021
 420.1
 
 Promozione della ricerca e dell’innovazione
+
+5 Per il resto, la procedura di ricorso è retta dalle disposizioni generali sull’ammini-
+
+strazione della giustizia federale.
 
 Sezione 3:
 Ricerca e promozione della ricerca da parte dell’Amministrazione
@@ -581,21 +597,22 @@ per le infrastrutture di ricerca, al massimo al 50 per cento dell’onere comple
 b.
 
 per le istituzioni di ricerca, al massimo al 50 per cento del finanziamento di
-base (onere complessivo per gli investimenti e l’esercizio, dedotti i mezzi finanziari acquisiti su base competitiva e i mandati); il sussidio non può superare la somma dei sussidi versati da Cantoni, altri enti pubblici, scuole universitarie e privati;
-
-c.
-
-per i centri di competenza per la tecnologia, al massimo al 50 per cento del
-finanziamento di base (onere complessivo per gli investimenti e l’esercizio,
+base (onere complessivo per gli investimenti e l’esercizio, dedotti i mezzi finanziari acquisiti su base competitiva e i mandati); il sussidio non può supe-
 
 Promozione della ricerca e dell’innovazione. LF
 
 420.1
 
+rare la somma dei sussidi versati da Cantoni, altri enti pubblici, scuole universitarie e privati;
+c.
+
+per i centri di competenza per la tecnologia, al massimo al 50 per cento del
+finanziamento di base (onere complessivo per gli investimenti e l’esercizio,
 dedotti i mezzi finanziari acquisiti su base competitiva); il sussidio non può
 superare la somma dei contributi dell’economia nell’ambito di cooperazioni
 in materia di ricerca e sviluppo e dei sussidi versati da Cantoni, altri enti
 pubblici, scuole universitarie e privati.
+
 6 Il Consiglio federale specifica i criteri di calcolo di cui al capoverso 5. Può preve-
 
 dere, per i centri di competenza per la tecnologia che sviluppano nuovi settori
@@ -626,8 +643,7 @@ programmi di ricerca;
 c.
 
 realizzazione di propri programmi di ricerca, segnatamente in collaborazione
-con centri di ricerca universitari, istituzioni di promozione della ricerca, la
-CTI o altre organizzazioni di promozione;
+con centri di ricerca universitari, istituzioni di promozione della ricerca, Innosuisse o altre organizzazioni di promozione;
 
 d.
 
@@ -636,13 +652,27 @@ conferimento di mandati di ricerca (ricerca su commissione).
 3 Le istituzioni di ricerca del settore pubblico che non sono centri federali di ricerca,
 
 ma che, in aggiunta ai provvedimenti di cui al capoverso 2, devono svolgere propri
-progetti di ricerca per adempiere i loro compiti in modo appropriato, possono acquisire mezzi finanziari di terzi presso organizzazioni di promozione nazionali e internazionali o partecipare su base competitiva a programmi di tali organizzazioni.
+progetti di ricerca per adempiere i loro compiti in modo appropriato, possono presentare domanda a Innosuisse e ad altre organizzazioni di promozione nazionali e
+internazionali per ottenere mezzi finanziari di terzi o per partecipare a programmi di
+tali organizzazioni.14
 4 La ricerca del settore pubblico si attiene ai principi di cui all’articolo 6 capoversi 1
 
 lettere a e c, 3 e 4.
 5 I Dipartimenti sono competenti per la ricerca del settore pubblico nei rispettivi
 
 settori di attività.
+
+14
+
+Nuovo testo giusta il n. 2 dell’all. alla L del 17 giu. 2016 su Innosuisse, in vigore dal 1°
+gen. 2017 (RU 2016 4259; FF 2015 7833).
+
+9
+
+420.1
+
+Promozione della ricerca e dell’innovazione
+
 6 Nell’ambito dei provvedimenti di cui al capoverso 2 lettere b e c, le competenti
 
 unità amministrative versano sussidi volti a compensare i costi indiretti di ricerca
@@ -657,12 +687,6 @@ Centri federali di ricerca
 1 La Confederazione può, mediante norme contenute in leggi speciali, istituire centri
 
 di ricerca propri e rilevare completamente o parzialmente centri esistenti.
-9
-
-420.1
-
-Promozione della ricerca e dell’innovazione
-
 2 I centri federali di ricerca devono essere smantellati se non ve ne è più il bisogno o
 
 se i loro compiti possono essere svolti più efficacemente e con una qualità equivalente da centri di ricerca universitari.
@@ -676,6 +700,10 @@ competente. Sono fatte salve le norme sulla competenza previste in leggi special
 
 organi di ricerca, la Conferenza svizzera delle scuole universitarie o il Consiglio dei
 PF devono essere previamente sentiti.
+6 I centri federali di ricerca possono presentare domanda a Innosuisse e ad altre
+
+organizzazioni di promozione nazionali e internazionali per ottenere mezzi finanziari
+di terzi o per partecipare a programmi di tali organizzazioni.15
 
 Sezione 4: Promozione dell’innovazione
 Art. 18
@@ -697,21 +725,37 @@ attività è fondata sulla scienza;
 c.
 
 la valorizzazione del sapere e il trasferimento di sapere e tecnologie tra le
-scuole universitarie, l’economia e la società.
+scuole universitarie, l’economia e la società;
 
+d.16 le nuove leve nel settore dell’innovazione.
 3 Elabora le basi per la promozione dell’innovazione.
+
+15
+16
+
+10
+
+Introdotto dal n. 2 dell’all. alla L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen.
+2017 (RU 2016 4259; FF 2015 7833).
+Introdotta dal n. 2 dell’all. alla L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen.
+2017 (RU 2016 4259; FF 2015 7833).
+
+Promozione della ricerca e dell’innovazione. LF
+
+420.1
+
 4 Assicura la valutazione dell’attività di promozione.
 
 Art. 19
 
 Promozione di progetti d’innovazione
 
-1 La Confederazione promuove progetti d’innovazione accordando sussidi ai centri
+1 Quale organo della Confederazione incaricato di promuovere l’innovazione fonda-
 
-di ricerca universitari e ai centri di ricerca extrauniversitari a scopo non lucrativo.
+ta sulla scienza secondo la legge del 17 giugno 201617 su Innosuisse, Innosuisse
+promuove progetti d’innovazione accordando sussidi ai centri di ricerca universitari
+e ai centri di ricerca extrauniversitari a scopo non lucrativo.18
 2 I sussidi sono accordati soltanto se sono adempiute le seguenti condizioni:
-
-10
 
 a.
 
@@ -735,18 +779,15 @@ Consiglio federale può prevedere deroghe a questa regola segnatamente per:
 1. progetti con un potenziale di successo superiore alla media,
 2. progetti dai cui risultati può trarre beneficio un’ampia cerchia di utenti;
 
-Promozione della ricerca e dell’innovazione. LF
-
 e.
-
-420.1
 
 il progetto contribuisce alla formazione orientata alla pratica delle nuove leve scientifiche.
 
-3 La Confederazione può promuovere studi di fattibilità, prototipi e impianti speri-
+3 Innosuisse può promuovere studi di fattibilità, prototipi e impianti sperimentali
 
-mentali anche senza partner attuatori, se sono realizzati da centri di ricerca universitari o da centri di ricerca extrauniversitari a scopo non lucrativo e se presentano un
-notevole potenziale innovativo.
+anche senza partner attuatori, se sono realizzati da centri di ricerca universitari o da
+centri di ricerca extrauniversitari a scopo non lucrativo e se presentano un notevole
+potenziale innovativo.19
 4 Essa può inoltre prevedere strumenti di partecipazione ai costi degli esami volti a
 
 valutare il potenziale di sfruttamento dei progetti delle imprese.
@@ -761,21 +802,36 @@ Art. 20
 
 Altri provvedimenti di sostegno
 
-1 La Confederazione può sostenere l’imprenditorialità fondata sulla scienza median-
+1 Innosuisse può sostenere l’imprenditorialità fondata sulla scienza mediante: 20
 
-te:
-a.
+17
+18
+19
+20
 
-la sensibilizzazione e la formazione di persone che intendono costituire o
-hanno appena costituito un’impresa;
+RS 420.2
+Nuovo testo giusta il n. 2 dell’all. alla L del 17 giu. 2016 su Innosuisse, in vigore dal 1°
+gen. 2017 (RU 2016 4259; FF 2015 7833).
+Nuovo testo giusta il n. 2 dell’all. alla L del 17 giu. 2016 su Innosuisse, in vigore dal 1°
+gen. 2017 (RU 2016 4259; FF 2015 7833).
+Nuovo testo giusta il n. 2 dell’all. alla L del 17 giu. 2016 su Innosuisse, in vigore dal 1°
+gen. 2017 (RU 2016 4259; FF 2015 7833).
 
+11
+
+420.1
+
+Promozione della ricerca e dell’innovazione
+
+a.21 la sensibilizzazione e la formazione di persone che intendono costituire o
+hanno appena costituito un’impresa oppure intendono acquisirne una;
 b.
 
 offerte di informazione e di consulenza.
 
-2 Può sostenere la costituzione e lo sviluppo di imprese la cui attività è fondata sulla
+2 Innosuisse può sostenere la costituzione e lo sviluppo di imprese la cui attività è
 
-scienza mediante:
+fondata sulla scienza mediante: 22
 a.
 
 l’assistenza, la consulenza e l’accompagnamento operativo destinati a giovani imprenditori;
@@ -788,117 +844,132 @@ c.
 
 offerte di informazione e di consulenza.
 
-3 La Confederazione può sostenere la valorizzazione del sapere e il trasferimento di
+3 Essa può sostenere la valorizzazione del sapere e il trasferimento di sapere e tecno-
 
-sapere e tecnologie, segnatamente promuovendo lo scambio di informazioni tra le
-scuole universitarie e l’economia.
-Art. 21
+logie, segnatamente promuovendo lo scambio di informazioni tra le scuole universitarie e l’economia.23
+Art. 2124
 
-Istituzione e organizzazione della Commissione per la tecnologia
-e l’innovazione
+Indennità per l’assistenza, la consulenza, l’accompagnamento
+operativo e il mentorato
 
-1 Per promuovere l’innovazione, la Confederazione istituisce una commissione
-decisionale denominata «Commissione per la tecnologia e l’innovazione (CTI)».
-2 La CTI si compone di rappresentanti del mondo scientifico ed economico e, in
+1 Per quanto riguarda l’assistenza, la consulenza e l’accompagnamento operativo
 
-singoli casi motivati, di rappresentanti delle istituzioni pubbliche.
-3 La CTI si suddivide in settori di promozione con potere decisionale.
-4 Il Consiglio federale nomina la presidenza; questa si compone del presidente e dei
-presidenti dei settori di promozione.
-5 Il Consiglio federale nomina gli altri membri su proposta della presidenza.
+secondo l’articolo 20 capoverso 2 lettera a nonché la promozione dello scambio di
+informazioni tra le scuole universitarie e l’economia secondo l’articolo 20 capoverso 3 sotto forma di mentorato per l’innovazione, sono indennizzate unicamente le
+prestazioni di fornitori di prestazioni che si sono qualificati in una procedura di
+selezione di Innosuisse.
+2 Innosuisse tiene un elenco accessibile al pubblico dei fornitori di prestazioni quali-
 
-11
-
-420.1
-
-Promozione della ricerca e dell’innovazione
-
-6 La CTI decide senza essere vincolata da istruzioni.
-7 È aggregata amministrativamente al DEFR.
-
-Art. 22
-
-Segreteria della CTI
-
-1 La CTI dispone di una segreteria.
-2 La segreteria prepara gli affari della CTI e ne esegue le decisioni. Tratta direttamente con le parti interessate, i terzi e le autorità.
-3 Il Consiglio federale designa il direttore della segreteria. La presidenza della CTI
-
-designa i quadri. Il direttore designa il personale rimanente.
-4 I rapporti di servizio sono retti dalla legislazione sul personale federale.
-5 Il presidente della CTI vigila sull’attività della segreteria.
-
-Art. 23
-
-Regolamento interno e regolamento sui sussidi della CTI
-
-1 La CTI emana:
+ficati.
+3 Le indennità sono accordate per sostenere:
 
 a.
 
-un regolamento interno che disciplina i dettagli della sua organizzazione,
-compresa quella della segreteria;
+i giovani imprenditori o le giovani imprese, per finanziare l’assistenza, la
+consulenza e l’accompagnamento operativo (art. 20 cpv. 2 lett. a);
 
 b.
 
-un regolamento sui sussidi che stabilisce i suoi strumenti di promozione,
-precisa i principi di calcolo dei sussidi, disciplina le modalità di versamento
-degli stessi e definisce le sanzioni nonché i diritti e gli obblighi d’informazione di cui all’articolo 12 capoversi 2–4.
+le imprese, per finanziare il mentorato per l’innovazione (art. 20 cpv. 3).
 
-2 Il regolamento interno e il regolamento sui sussidi sottostanno all’approvazione del
+4 Innosuisse e i beneficiari dei sussidi di cui al capoverso 3 stabiliscono per contratto
 
-Consiglio federale.
-Art. 24
+le prestazioni sostenute e l’importo massimo disponibile a tale scopo. In casi semplici l’indennità è accordata mediante decisione.
 
-Compiti della CTI
-
-1 La CTI è l’organo della Confederazione incaricato di promuovere l’innovazione
-
-fondata sulla scienza in tutte le discipline presenti nei centri di ricerca universitari.
-2 Nei limiti degli obiettivi fissati dall’Assemblea federale e dal Consiglio federale e
-
-dei crediti stanziati dall’Assemblea federale, la CTI prende decisioni:
-a.
-
-sulla promozione di progetti d’innovazione;
-
-b.
-
-sugli altri provvedimenti di sostegno di cui all’articolo 18 capoverso 2.
-
-3 …10
-4 Nell’ambito della promozione internazionale dell’innovazione di cui all’articolo 28
-
-capoverso 2 lettera c, la CTI prende provvedimenti e decisioni per quanto nei trattati
-internazionali non sia prevista una diversa assegnazione delle competenze.
-5 Può avviare cooperazioni con organizzazioni di promozione estere per promuovere
-
-partner di ricerca svizzeri nell’ambito di progetti d’innovazione transfrontalieri.
-
-10
+21
+22
+23
+24
 
 12
 
-Non ancora in vigore.
+Nuovo testo giusta il n. 2 dell’all. alla L del 17 giu. 2016 su Innosuisse, in vigore dal 1°
+gen. 2017 (RU 2016 4259; FF 2015 7833).
+Nuovo testo giusta il n. 2 dell’all. alla L del 17 giu. 2016 su Innosuisse, in vigore dal 1°
+gen. 2017 (RU 2016 4259; FF 2015 7833).
+Nuovo testo giusta il n. 2 dell’all. alla L del 17 giu. 2016 su Innosuisse, in vigore dal 1°
+gen. 2017 (RU 2016 4259; FF 2015 7833).
+Nuovo testo giusta il n. 2 dell’all. alla L del 17 giu. 2016 su Innosuisse, in vigore dal 1°
+gen. 2017 (RU 2016 4259; FF 2015 7833).
 
 Promozione della ricerca e dell’innovazione. LF
 
+Art. 2225
+
 420.1
 
-6 Nel suo ambito di competenza, la CTI promuove l’informazione sui programmi
+Promozione delle nuove leve
 
-nazionali e internazionali e sulla presentazione delle domande di sussidio.
-7 La CTI presenta annualmente un rapporto d’attività al Consiglio federale. In questo
+1 Innosuisse può promuovere tramite borse di studio o mutui senza interessi le nuove
 
-rapporto può formulare raccomandazioni destinate alle unità amministrative attive
-nel settore della promozione dell’innovazione.
+leve altamente qualificate nel settore dell’innovazione.
+2 I contributi di cui al capoverso 1 sono accordati nell’ambito di un programma di
+
+promozione individuale definito da Innosuisse. Quest’ultimo prevede un periodo da
+trascorrere:
+a.
+
+in un’impresa la cui attività è fondata sulla scienza, allo scopo di acquisire
+competenze pratiche; o
+
+b.
+
+in un centro di ricerca secondo l’articolo 4 lettera c o l’articolo 5, allo scopo
+di approfondire competenze nella ricerca orientata all’applicazione.
+
+3 I contributi di cui al capoverso 1 sono accordati soltanto se il programma di cui al
+
+capoverso 2 non può essere realizzato nell’ambito di un progetto d’innovazione
+secondo l’articolo 19 o come provvedimento secondo l’articolo 20.
+4 La durata del periodo di cui al capoverso 2 non può eccedere i tre anni.
+5 L’ammontare delle borse di studio, la partecipazione finanziaria delle imprese e le
+
+modalità di rimborso dei mutui senza interessi sono stabiliti nell’ordinanza sui sussidi di Innosuisse.
+Art. 2326
+
+Compensazione dei costi indiretti di ricerca
+
+1 Nell’ambito delle sue attività di promozione, Innosuisse accorda ai centri di ricerca
+
+universitari e ai centri di ricerca extrauniversitari a scopo non lucrativo sussidi volti
+a compensare i costi indiretti di ricerca («overhead»).
+2 Il Consiglio federale disciplina i principi del calcolo dei sussidi.
+
+Art. 2427
+
+Applicabilità della legge sui sussidi
+
+Alla promozione dell’innovazione da parte di Innosuisse si applicano le disposizioni
+della legge del 5 ottobre 199028 sui sussidi.
 Art. 25
 
 Perseguimento penale
 
-I reati di cui agli articoli 37 e 38 della legge del 5 ottobre 199011 sui sussidi commessi nell’ambito della promozione dell’innovazione sono perseguiti dal DEFR
-conformemente alle disposizioni della legge federale del 22 marzo 197412 sul diritto
+I reati di cui agli articoli 37 e 38 della legge del 5 ottobre 199029 sui sussidi commessi nell’ambito della promozione dell’innovazione sono perseguiti dal DEFR
+conformemente alle disposizioni della legge federale del 22 marzo 197430 sul diritto
 penale amministrativo.
+25
+26
+27
+28
+29
+30
+
+Nuovo testo giusta il n. 2 dell’all. alla L del 17 giu. 2016 su Innosuisse, in vigore dal 1°
+gen. 2017 (RU 2016 4259; FF 2015 7833).
+Nuovo testo giusta il n. 2 dell’all. alla L del 17 giu. 2016 su Innosuisse, in vigore dal 1°
+gen. 2017 (RU 2016 4259; FF 2015 7833).
+Nuovo testo giusta il n. 2 dell’all. alla L del 17 giu. 2016 su Innosuisse, in vigore dal 1°
+gen. 2017 (RU 2016 4259; FF 2015 7833).
+RS 616.1
+RS 616.1
+RS 313.0
+
+13
+
+420.1
+
+Promozione della ricerca e dell’innovazione
 
 Sezione 5:
 Condizioni supplementari per la promozione: competenza
@@ -947,21 +1018,7 @@ Valorizzazione dei risultati della ricerca
 
 1 Il Consiglio federale può subordinare la concessione di aiuti finanziari ai centri di
 
-ricerca universitari alla condizione che questi presentino, per le loro attività di ricer-
-
-11
-12
-
-RS 616.1
-RS 313.0
-
-13
-
-420.1
-
-Promozione della ricerca e dell’innovazione
-
-ca e innovazione, una strategia per la valorizzazione del sapere e per il trasferimento
+ricerca universitari alla condizione che questi presentino, per le loro attività di ricerca e innovazione, una strategia per la valorizzazione del sapere e per il trasferimento
 di sapere e tecnologie tra le scuole universitarie e l’economia.
 2 Può inoltre subordinare la concessione di aiuti finanziari a una o più delle seguenti
 
@@ -985,6 +1042,11 @@ il partner incaricato della ricerca e il partner attuatore presentano una regola
 
 di cui al capoverso 2 lettera b, gli inventori possono chiedere il ritrasferimento della
 proprietà intellettuale o dei diritti di utilizzazione.
+14
+
+Promozione della ricerca e dell’innovazione. LF
+
+420.1
 
 Sezione 6:
 Cooperazione internazionale nel settore della ricerca e dell’innovazione
@@ -1026,12 +1088,6 @@ Sussidi e provvedimenti
 1 Nei limiti dei crediti stanziati, il Consiglio federale può accordare i sussidi qui
 
 appresso e prevedere i seguenti provvedimenti:
-14
-
-Promozione della ricerca e dell’innovazione. LF
-
-420.1
-
 a.
 
 sussidi a programmi e progetti di ricerca e tecnologici che permettono o facilitano la partecipazione svizzera a esperimenti e progetti di organizzazioni e
@@ -1049,13 +1105,25 @@ c.
 sussidi a centri di ricerca universitari per la cooperazione bilaterale o multilaterale nel settore della ricerca condotta al di fuori di programmi e organizzazioni internazionali; può esigere che le istituzioni beneficiarie forniscano
 adeguate prestazioni nell’interesse della politica internazionale della Svizzera in materia di ricerca e innovazione;
 
-d.13 sussidi a imprese svizzere per l’elaborazione di proposte di progetti per la
+d.31 sussidi a imprese svizzere per l’elaborazione di proposte di progetti per la
 partecipazione ai programmi quadro di ricerca dell’Unione europea;
-e.14 sussidi a imprese svizzere per promuovere la loro partecipazione a programmi quadro di ricerca dell’Unione europea, nonché a iniziative e programmi cofinanziati da tali programmi quadro, per quanto la partecipazione
+
+31
+
+Introdotta dal n. I della LF del 27 set. 2013, in vigore dal 1° mar. 2014 (RU 2014 463;
+FF 2013 1687).
+
+15
+
+420.1
+
+Promozione della ricerca e dell’innovazione
+
+e.32 sussidi a imprese svizzere per promuovere la loro partecipazione a programmi quadro di ricerca dell’Unione europea, nonché a iniziative e programmi cofinanziati da tali programmi quadro, per quanto la partecipazione
 presupponga che le imprese ricevano un sussidio statale;
-f.15 promozione dell’informazione delle cerchie interessate in Svizzera su attività e programmi di cooperazione scientifica internazionale nel settore della
+f.33 promozione dell’informazione delle cerchie interessate in Svizzera su attività e programmi di cooperazione scientifica internazionale nel settore della
 ricerca e dell’innovazione;
-g.16 consulenza e supporto alle cerchie interessate in Svizzera nell’elaborazione e
+g.34 consulenza e supporto alle cerchie interessate in Svizzera nell’elaborazione e
 nella presentazione di domande concernenti programmi e progetti internazionali nel settore della ricerca e dell’innovazione.
 2 Il Consiglio federale disciplina il calcolo dei sussidi e la procedura.
 
@@ -1065,12 +1133,6 @@ Mandati al FNS
 
 Il Consiglio federale può attribuire al FNS, nell’ambito dei suoi compiti e delle sue
 competenze specifiche, segnatamente i seguenti compiti:
-
-13
-14
-15
-16
-
 a.
 
 rappresentare gli interessi svizzeri in seno a organi internazionali cui compete l’ideazione e pianificazione di programmi di promozione internazionali
@@ -1083,19 +1145,6 @@ esaminare le domande concernenti programmi con partecipazione svizzera;
 c.
 
 attuare provvedimenti di promozione nazionali a sostegno di analoghi provvedimenti di promozione internazionali della Confederazione;
-
-Introdotta dal n. I della LF del 27 set. 2013, in vigore dal 1° mar. 2014 (RU 2014 463;
-FF 2013 1687).
-Introdotta dal n. I della LF del 27 set. 2013, in vigore dal 1° mar. 2014 (RU 2014 463;
-FF 2013 1687).
-Originaria lett. d
-Originaria lett. e
-
-15
-
-420.1
-
-Promozione della ricerca e dell’innovazione
 
 d.
 
@@ -1112,6 +1161,12 @@ Consiglio federale può concludere trattati internazionali sulla cooperazione
 internazionale nel settore della ricerca e dell’innovazione.
 
 2 Nei trattati può anche stipulare accordi concernenti:
+
+32
+33
+34
+
+16
 
 a.
 
@@ -1133,7 +1188,16 @@ e.
 
 l’adesione a organizzazioni internazionali;
 
+Introdotta dal n. I della LF del 27 set. 2013, in vigore dal 1° mar. 2014 (RU 2014 463;
+FF 2013 1687).
+Originaria lett. d
+Originaria lett. e
+
+Promozione della ricerca e dell’innovazione. LF
+
 f.
+
+420.1
 
 le attività di controllo svolte da rappresentanti di Paesi terzi e da organizzazioni internazionali in centri di ricerca universitari e in altre istituzioni di ricerca private o pubbliche in Svizzera.
 
@@ -1176,14 +1240,7 @@ delle attività di innovazione in Svizzera.
 2 L’Assemblea federale autorizza mediante decreto federale semplice il sostegno
 
 della Confederazione in favore di un parco svizzero dell’innovazione.
-
-16
-
-Promozione della ricerca e dell’innovazione. LF
-
 Art. 33
-
-420.1
 
 Provvedimenti di sostegno e relative condizioni
 
@@ -1219,6 +1276,12 @@ altre modalità di finanziamento appropriate.
 
 2 Il sostegno può essere accordato alle condizioni seguenti:
 
+17
+
+420.1
+
+Promozione della ricerca e dell’innovazione
+
 a.
 
 al momento dell’adozione del decreto federale di cui all’articolo 32 capoverso 2 le condizioni in materia di pianificazione del territorio e delle zone
@@ -1250,12 +1313,7 @@ delle sedi possono essere previsti diversi enti responsabili secondo il capovers
 lettera b. Le condizioni di cui al capoverso 2 lettera c si applicano a ogni istituzione.
 Le istituzioni responsabili delle varie sedi devono inoltre offrire sufficienti garanzie
 per un’interconnessione appropriata tra le sedi.
-17
-
-420.1
 Art. 34
-
-Promozione della ricerca e dell’innovazione
 
 Contratto di diritto pubblico
 
@@ -1264,6 +1322,8 @@ Contratto di diritto pubblico
 federale conclude un contratto di diritto pubblico con l’istituzione responsabile di
 cui all’articolo 33 capoverso 2 lettera b.
 2 Il contratto disciplina segnatamente i seguenti aspetti:
+
+18
 
 a.
 
@@ -1278,6 +1338,10 @@ c.
 
 le modalità di rimborso alla Confederazione nel caso in cui lo scopo non sia
 raggiunto.
+
+Promozione della ricerca e dell’innovazione. LF
+
+420.1
 
 Sezione 8: Finanziamento
 Art. 35
@@ -1312,36 +1376,29 @@ b.
 il limite di spesa per i sussidi destinati alle strutture di ricerca d’importanza
 nazionale;
 
-c.
-
-il credito d’impegno per la promozione dell’innovazione della CTI;
-
+c.35 il limite di spesa per la promozione dell’innovazione da parte di Innosuisse;
 d.
-
-i crediti d’impegno per i sussidi nell’ambito della cooperazione internazionale nel settore della ricerca e dell’innovazione.
 
 Art. 37
 
+i crediti d’impegno per i sussidi nell’ambito della cooperazione internazionale nel settore della ricerca e dell’innovazione.
 Liberazione e versamento dei mezzi finanziari
 
 1 I sussidi federali destinati alle istituzioni di promozione della ricerca sono liberati
 
 sulla base dei piani di promozione presentati annualmente dalle istituzioni e approvati dai servizi federali competenti (art. 48).
-
-18
-
-Promozione della ricerca e dell’innovazione. LF
-
-420.1
-
 2 I sussidi federali destinati alle strutture di ricerca d’importanza nazionale (art. 15)
 
 sono liberati conformemente a quanto disposto nelle relative decisioni e nelle convenzioni sulle prestazioni.
 3 I sussidi federali liberati sono versati conformemente all’articolo 23 della legge del
 
-5 ottobre 199017 sui sussidi.
+5 ottobre 199036 sui sussidi.
 4 I sussidi federali destinati alla cooperazione internazionale sono liberati e versati
+
 conformemente a quanto disposto:
+
+35
+36
 
 a.
 
@@ -1350,6 +1407,16 @@ nei trattati internazionali; o
 b.
 
 nelle relative decisioni e nelle convenzioni.
+
+Nuovo testo giusta il n. 2 dell’all. alla L del 17 giu. 2016 su Innosuisse, in vigore dal 1°
+gen. 2017 (RU 2016 4259; FF 2015 7833).
+RS 616.1
+
+19
+
+420.1
+
+Promozione della ricerca e dell’innovazione
 
 Sezione 9: Restituzione e rimborso
 Art. 38
@@ -1387,16 +1454,6 @@ un’adeguata partecipazione agli utili.
 cipazioni agli utili per i compiti loro conferiti dalla Confederazione. Riferiscono in
 merito nei loro rapporti annuali.
 
-17
-
-RS 616.1
-
-19
-
-420.1
-
-Promozione della ricerca e dell’innovazione
-
 Capitolo 3: Coordinamento e pianificazione
 Sezione 1: Autocoordinamento
 Art. 40
@@ -1406,14 +1463,22 @@ con il suo sostegno.
 2 Gli organi di ricerca coordinano le attività tra di loro informandosi reciprocamente
 
 e tempestivamente.
-3 Le istituzioni di promozione della ricerca, la CTI e l’Amministrazione federale, per
+3 Le istituzioni di promozione della ricerca, Innosuisse e l’Amministrazione federa-
 
-quanto svolga compiti di promozione della ricerca o dell’innovazione, coordinano le
-loro attività armonizzando i provvedimenti di promozione e collaborando
+le, per quanto svolga compiti di promozione della ricerca o dell’innovazione, coordinano le loro attività armonizzando i provvedimenti di promozione e collaborando
 nell’ambito delle rispettive attività di promozione. Nei loro sforzi di coordinamento,
 tengono conto delle esigenze dell’insegnamento, della ricerca svolta senza l’aiuto
 della Confederazione, della ricerca condotta all’estero e del coordinamento secondo
-la LPSU18.
+la LPSU37.
+37
+
+20
+
+RS 414.20
+
+Promozione della ricerca e dell’innovazione. LF
+
+420.1
 
 Sezione 2: Coordinamento da parte del Consiglio federale
 Art. 41
@@ -1446,11 +1511,6 @@ politica estera generale della Svizzera.
 infrastrutture di ricerca particolarmente onerose, per assicurare un’armonizzazione
 coerente della promozione internazionale della ricerca e dell’innovazione della
 Confederazione con:
-
-18
-
-20
-
 a.
 
 i piani di sviluppo nel settore dei PF; e
@@ -1459,16 +1519,10 @@ b.
 
 il coordinamento della politica universitaria a livello svizzero e la ripartizione dei compiti nei settori particolarmente onerosi.
 
-RS 414.20
-
-Promozione della ricerca e dell’innovazione. LF
-
-420.1
-
 5 Esso coordina la pianificazione e lo svolgimento di iniziative nazionali di promo-
 
 zione della ricerca e dell’innovazione che, a causa della loro portata organizzativa e
-finanziaria, non possono essere realizzate nell’ambito dei compiti ordinari di promozione delle istituzioni di promozione della ricerca e della CTI.
+finanziaria, non possono essere realizzate nell’ambito dei compiti ordinari di promozione delle istituzioni di promozione della ricerca e di Innosuisse.
 6 Al riguardo assicura che gli organi di ricerca, la Conferenza svizzera delle scuole
 
 universitarie e il Consiglio dei PF siano coinvolti nella pianificazione. D’intesa con
@@ -1490,6 +1544,12 @@ coordinamento.
 a.
 
 coordina i lavori di elaborazione dei programmi pluriennali (art. 45 cpv. 3);
+
+21
+
+420.1
+
+Promozione della ricerca e dell’innovazione
 
 b.
 
@@ -1527,21 +1587,15 @@ della Confederazione
 1 Il DEFR incarica commissioni composte di esperti nazionali o internazionali di
 
 verificare periodicamente la politica svizzera di promozione della ricerca e dell’innovazione o parti di essa.
-2 Chiede al Consiglio svizzero della scienza e dell’innovazione un parere sui risul-
+2 Chiede al Consiglio svizzero della scienza38 un parere sui risultati.
+3 In casi specifici può incaricare il Consiglio svizzero della scienza di effettuare o di
 
-tati.
-21
-
-420.1
-
-Promozione della ricerca e dell’innovazione
-
-3 In casi specifici può incaricare il Consiglio svizzero della scienza e dell’innovazione di effettuare o di coordinare le verifiche di cui al capoverso 1.
+coordinare le verifiche di cui al capoverso 1.
 4 Sulla base delle verifiche di cui al capoverso 1, il Consiglio federale definisce
 
 l’orientamento strategico della politica di promozione della ricerca e dell’innovazione della Confederazione. Al tal fine sente dapprima la Conferenza svizzera delle
-scuole universitarie, il Consiglio dei PF, il FNS, la CTI e all’occorrenza altri organi
-di ricerca interessati.
+scuole universitarie, il Consiglio dei PF, il FNS, Innosuisse e all’occorrenza altri
+organi di ricerca interessati.
 5 Il Consiglio federale adegua l’orientamento della politica di promozione all’evol-
 
 versi della situazione.
@@ -1549,7 +1603,20 @@ versi della situazione.
 
 rapporto sui risultati delle verifiche di cui al capoverso 1 e sulla propria strategia in
 materia di politica di promozione della ricerca e dell’innovazione.
+
+38
+
+22
+
+Nuova espressione giusta il n. 2 dell’all. alla L del 17 giu. 2016 su Innosuisse, in vigore
+dal 1° gen. 2017 (RU 2016 4259; FF 2015 7833). Di detta mod. è tenuto conto in tutto il
+presente testo.
+
+Promozione della ricerca e dell’innovazione. LF
+
 Art. 45
+
+420.1
 
 Programmi pluriennali
 
@@ -1568,7 +1635,7 @@ di promozione della ricerca.
 di piani di ricerca plurisettoriali. In questi programmi l’Amministrazione federale
 informa sugli indirizzi principali della sua ricerca. Al riguardo, tiene segnatamente
 conto dei poli di ricerca delle scuole universitarie, dei programmi di promozione
-condotti dal FNS su mandato della Confederazione e dell’attività della CTI.
+condotti dal FNS su mandato della Confederazione e dell’attività di Innosuisse.
 Art. 46
 
 Obbligo di elaborazione dei programmi pluriennali
@@ -1581,7 +1648,7 @@ le istituzioni di promozione della ricerca;
 
 b.
 
-la CTI;
+Innosuisse;
 
 c.
 
@@ -1592,33 +1659,23 @@ d.
 
 i servizi dell’Amministrazione federale designati dal Consiglio federale.
 
-2 Le scuole universitarie che ricevono sussidi secondo il capitolo 8 della LPSU19
+2 Le scuole universitarie che ricevono sussidi secondo il capitolo 8 della LPSU39
 
 forniscono le informazioni necessarie sulle loro ricerche nell’ambito della procedura
-prevista dalla LPSU.20
-
-19
-20
-
-22
-
-RS 414.20
-In vigore dal 1° gen. 2015
-
-Promozione della ricerca e dell’innovazione. LF
-
-420.1
-
+prevista dalla LPSU.
 3 I due PF e i centri di ricerca del settore dei PF forniscono le informazioni necessa-
 
 rie sulle loro ricerche nell’ambito della procedura prevista dalla legge del 4 ottobre
-199121 sui PF.
+199140 sui PF.
 Art. 47
 
 Procedura
 
 1 Il Consiglio federale stabilisce i requisiti formali dei programmi pluriennali.
 2 I programmi pluriennali sono sottoposti:
+
+39
+40
 
 a.
 
@@ -1632,6 +1689,15 @@ la ricerca universitaria;
 c.
 
 per parere al Consiglio dei PF, se concernono il settore dei PF.
+
+RS 414.20
+RS 414.110
+
+23
+
+420.1
+
+Promozione della ricerca e dell’innovazione
 
 3 Il Consiglio federale può esigere la rielaborazione dei programmi pluriennali se
 
@@ -1660,33 +1726,23 @@ Art. 49
 
 Informazione sulle attività di promozione
 
-1 Le istituzioni di promozione della ricerca, la CTI e l’Amministrazione federale
+1 Le istituzioni di promozione della ricerca, Innosuisse e l’Amministrazione federale
 
 informano in modo adeguato il pubblico sulle loro attività di promozione.
 2 A tal fine gestiscono sistemi di informazione accessibili al pubblico sui progetti da
 
 essi promossi nel settore della ricerca e dell’innovazione.
-
-21
-
-RS 414.110
-
-23
-
-420.1
 Art. 50
-
-Promozione della ricerca e dell’innovazione
 
 Accessibilità dei risultati della ricerca
 
-Le istituzioni di promozione della ricerca, la CTI e l’Amministrazione federale
+Le istituzioni di promozione della ricerca, Innosuisse e l’Amministrazione federale
 provvedono affinché i risultati della ricerca siano accessibili al pubblico conformemente a quanto previsto dalle disposizioni di legge.
 Art. 51
 
 Garanzia della qualità
 
-1 Le istituzioni di promozione della ricerca e la CTI dispongono di un adeguato
+1 Le istituzioni di promozione della ricerca e Innosuisse dispongono di un adeguato
 
 sistema di garanzia della qualità dei processi decisionali e dei programmi.
 2 Nell’ambito dei compiti e delle competenze loro conferite, verificano inoltre perio-
@@ -1702,7 +1758,13 @@ Rapporti
 
 1 Le istituzioni di promozione della ricerca e l’Amministrazione federale, per quanto
 
-svolga o promuova attività di ricerca, riferiscono periodicamente al Consiglio federale o al dipartimento competente sulla loro attività e sulla realizzazione dei programmi pluriennali.
+svolga o promuova attività di ricerca, riferiscono periodicamente al Consiglio fede24
+
+Promozione della ricerca e dell’innovazione. LF
+
+420.1
+
+rale o al dipartimento competente sulla loro attività e sulla realizzazione dei programmi pluriennali.
 2 Il dipartimento competente disciplina la forma, la portata e il momento della pre-
 
 sentazione dei rapporti, se del caso nell’ambito della convenzione sulle prestazioni
@@ -1716,46 +1778,51 @@ Art. 53
 della presente legge.
 2 Sente dapprima gli organi di ricerca interessati e, se le rilevazioni concernono i
 
-beneficiari dei sussidi secondo la LPSU22 o la legge del 4 ottobre 199123 sui PF, la
+beneficiari dei sussidi secondo la LPSU41 o la legge del 4 ottobre 199142 sui PF, la
 Conferenza svizzera delle scuole universitarie o il Consiglio dei PF.
 3 Nei limiti previsti dall’articolo 50, assicura l’informazione sui progetti di ricerca e
 
 d’innovazione dell’Amministrazione federale e del settore dei PF.
 4 La SEFRI gestisce una banca dati sui progetti di ricerca del settore pubblico.
 
-22
-23
-
-24
-
-RS 414.20
-RS 414.110
-
-Promozione della ricerca e dell’innovazione. LF
-
-420.1
-
-Capitolo 6: Consiglio svizzero della scienza e dell’innovazione
+Capitolo 6: Consiglio svizzero della scienza
 Art. 54
 
 Compiti
 
-1 Il Consiglio svizzero della scienza e dell’innovazione (CSSI) è una commissione
+1 Il Consiglio svizzero della scienza (CSS)43 è una commissione extraparlamentare
 
-extraparlamentare ai sensi dell’articolo 57a capoverso 1 della legge del 21 marzo
-199724 sull’organizzazione del Governo e dell’Amministrazione. Presta consulenza
-al Consiglio federale, di propria iniziativa o su mandato del Consiglio federale o del
+ai sensi dell’articolo 57a capoverso 1 della legge del 21 marzo 199744
+sull’organizzazione del Governo e dell’Amministrazione. Presta consulenza al
+Consiglio federale, di propria iniziativa o su mandato del Consiglio federale o del
 DEFR, in tutte le questioni relative alla politica della ricerca e dell’innovazione.
 2 Su mandato del Consiglio federale o del DEFR, svolge i seguenti compiti:
 
 a.
 
+41
+42
+43
+
+44
+
 valuta segnatamente:
 1. i provvedimenti di promozione della Confederazione,
 2. l’adempimento dei compiti da parte degli organi di ricerca,
 3. gli strumenti di promozione delle istituzioni di promozione della ricerca
-e della CTI,
-4. l’efficacia dei provvedimenti della ricerca del settore pubblico;
+e di Innosuisse,
+RS 414.20
+RS 414.110
+Nuova espressione giusta il n. 2 dell’all. alla L del 17 giu. 2016 su Innosuisse, in vigore
+dal 1° gen. 2017 (RU 2016 4259; FF 2015 7833). Di detta mod. è tenuto conto in tutto il
+presente testo.
+RS 172.010
+
+25
+
+420.1
+
+Promozione della ricerca e dell’innovazione
 
 b.
 
@@ -1770,17 +1837,21 @@ d.
 
 presta consulenza al Consiglio federale nell’esecuzione della presente legge.
 
+4.
+
 Art. 55
+
+l’efficacia dei provvedimenti della ricerca del settore pubblico;
 
 Nomina e organizzazione
 
-1 Il Consiglio federale nomina i membri del CSSI e ne designa il presidente.
-2 Il CSSI si compone di 10–15 membri. Questi dispongono di comprovate compe-
+1 Il Consiglio federale nomina i membri del CSS e ne designa il presidente.
+2 Il CSS si compone di 10–15 membri. Questi dispongono di comprovate competen-
 
-tenze interdisciplinari in materia di scienza, formazione professionale e innovazione.
-3 Il CSSI disciplina la sua organizzazione e la sua gestione in un regolamento. Que-
+ze interdisciplinari in materia di scienza, formazione professionale e innovazione.
+3 Il CSS disciplina la sua organizzazione e la sua gestione in un regolamento. Questo
 
-sto sottostà all’approvazione del Consiglio federale.
+sottostà all’approvazione del Consiglio federale.
 
 Capitolo 7: Disposizioni finali
 Art. 56
@@ -1788,37 +1859,54 @@ Art. 56
 Esecuzione
 
 Il Consiglio federale emana le disposizioni d’esecuzione.
-
-24
-
-RS 172.010
-
-25
-
-420.1
 Art. 57
-
-Promozione della ricerca e dell’innovazione
 
 Abrogazione e modifica del diritto vigente
 
-1 Fatto salvo il capoverso 2, la legge federale del 7 ottobre 198325 sulla promozione
+1 Fatto salvo il capoverso 2, la legge federale del 7 ottobre 198345 sulla promozione
 
 della ricerca e dell’innovazione è abrogata.
 2 Gli articoli 5 lettera b numeri 2 e 3, 6 capoverso 1 lettere b e c nonché 24 capover-
 
 so 2 della legge federale del 7 ottobre 1983 sulla promozione della ricerca e
-dell’innovazione restano applicabili fino all’entrata in vigore della LPSU26.
+dell’innovazione restano applicabili fino all’entrata in vigore della LPSU46.
 3 La LPSU è modificata come segue:
 
-…27
+…47
+Art. 57a48
+
+Disposizione transitoria della modifica del 17 giugno 2016
+
+I consulenti che al momento dell’entrata in vigore della modifica del 17 giugno 2016
+esercitano una delle attività di cui all’articolo 20 capoversi 2 lettera a e 3 sono considerati qualificati ai sensi dell’articolo 21 nel quadro del contratto in corso.
+
+45
+
+46
+47
+48
+
+26
+
+[RU 1984 28, 1992 1027 art. 19, 1993 901 all. 3 n. 3 2080 all. n. 9, 1996 99, 2000 1858,
+2003 4265, 2004 4261, 2006 2197 all. n. 39, 2008 433, 2010 651, 2011 4497 n. I 1,
+2012 3655 n. I 13, 2013 2639]
+RS 414.20
+La mod. può essere consultata alla RU 2013 4425.
+Introdotto dal n. I della LF del 27 set. 2013, in vigore dal 1° mar. 2014 (RU 2014 463;
+FF 2013 1687).
+
+Promozione della ricerca e dell’innovazione. LF
+
 Art. 58
+
+420.1
 
 Referendum ed entrata in vigore
 
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
-3 Mette in vigore le disposizioni qui appresso simultaneamente alla LPSU28:
+3 Mette in vigore le disposizioni qui appresso simultaneamente alla LPSU49:
 
 a.
 
@@ -1834,50 +1922,21 @@ articolo 46 capoverso 2.
 
 4 All’entrata in vigore della LPSU, gli articoli 5 lettera b numeri 2 e 3, 6 capoverso 1
 
-lettere b e c nonché 24 capoverso 2 della legge federale del 7 ottobre 198329 sulla
+lettere b e c nonché 24 capoverso 2 della legge federale del 7 ottobre 198350 sulla
 promozione della ricerca e dell’innovazione sono abrogati.
-Data dell’entrata in vigore: 1° gennaio 201430
+Data dell’entrata in vigore: 1° gennaio 201451
 Art. 4 lett. c n. 2, 7 cpv. 1 lett. b e 46 cpv. 2 entrano in vigore simultaneamente alla LPSU
-(art. 58 cpv. 3).
-Art. 24 cpv. 3, entra in vigore simultaneamente alle disp. sul finanziamento e sui sussidi
-federali dei Cap. 7 e 8 della LPSU, ma al più tardi il 1° gen. 2017. Fino all’entrata in vigore
-dell’art. 24 cpv. 3, restano applicabili gli art. 8 cpv. 5 e 16b cpv. 4 della LF del 7 ott. 198331
-sulla promozione della ricerca e dell’innovazione.
+(art. 58 cpv. 3). 52
 
-25
+49
+50
+51
+52
 
-26
-27
-28
-29
-30
-31
-
-26
-
-[RU 1984 28, 1992 1027 art. 19, 1993 901 all. 3 n. 3 2080 all. n. 9, 1996 99, 2000 1858,
-2003 4265, 2004 4261, 2006 2197 all. n. 39, 2008 433, 2010 651, 2011 4497 n. I 1,
-2012 3655 n. I 13, 2013 2639]
-RS 414.20; in vigore dal 1° gen. 2015
-La mod. può essere consultata alla RU 2013 4425.
-RS 414.20; in vigore dal 1° gen. 2015
+RS 414.20
 [RU 1984 28, 2008 433]
 DCF del 29 nov. 2013
-RU 2008 433, 2010 651
-
-Promozione della ricerca e dell’innovazione. LF
-
-420.1
-
-Disposti della legge federale del 7 ottobre 1983 ancora in vigore:
-Art. 8 cpv. 5
-5 Nell’ambito delle sue attività promozionali il Fondo nazionale svizzero può conce-
-
-dere contributi per compensare i costi indiretti di ricerca (overhead) sostenuti dagli
-organi della ricerca universitaria e da altre istituzioni di ricerca sostenute con mezzi
-pubblici.
-Art. 16b cpv. 4
-4 Gli articoli 8 capoverso 5 e 11a capoversi 1 e 2 si applicano per analogia.
+RS 414.20; in vigore dal 1° gen. 2015 (RU 2014 4103).
 
 27
 
