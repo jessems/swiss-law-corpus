@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/414"
 title: "Loi fédérale du 16 décembre 2005 sur la protection des animaux (LPA)"
 short: "LPA"
 lang: "fr"
-version: "2014-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/414/20140501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-414-20140501-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/414/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-414-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection des animaux
 455
 
 (LPA)
-du 16 décembre 2005 (Etat le 1er mai 2014)
+du 16 décembre 2005 (Etat le 1er janvier 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 80, al. 1 et 2, et 120, al. 2, de la Constitution1,
@@ -55,6 +55,7 @@ a.
 dignité: la valeur propre de l’animal, qui doit être respectée par les personnes qui s’en occupent; il y a atteinte à la dignité de l’animal lorsque la
 contrainte qui lui est imposée ne peut être justifiée par des intérêts prépondérants; il y a contrainte notamment lorsque des douleurs, des maux ou des
 dommages sont causés à l’animal, lorsqu’il est mis dans un état d’anxiété ou
+avili, lorsqu’on lui fait subir des interventions modifiant profondément son
 
 RO 2008 2965
 1
@@ -78,7 +79,6 @@ RS 916.40
 
 Protection de la nature et du paysage
 
-avili, lorsqu’on lui fait subir des interventions modifiant profondément son
 phénotype ou ses capacités, ou encore lorsqu’il est instrumentalisé de
 manière excessive;
 b.
@@ -99,8 +99,9 @@ expérience sur les animaux: toute intervention au cours de laquelle des animaux
 1. vérifier une hypothèse scientifique,
 2. vérifier les effets d’une mesure déterminée sur l’animal,
 3. tester une substance,
-4. prélever ou examiner des cellules, des organes ou des liquides organiques, sauf si ces actes sont réalisés dans le cadre de la production agricole ou d’une activité diagnostique ou curative sur l’animal, ou dans le
-but de vérifier le statut sanitaire de populations animales,
+4. prélever ou examiner des cellules, des organes ou des liquides organiques, sauf si ces actes sont réalisés dans le cadre de la production
+agricole ou d’une activité diagnostique ou curative sur l’animal, ou
+dans le but de vérifier le statut sanitaire de populations animales,
 5. obtenir ou reproduire des organismes étrangers à l’espèce,
 6. l’enseignement, la formation ou la formation continue.
 
@@ -523,7 +524,7 @@ des intérêts privés ou publics prépondérants dignes de protection.
 Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er mai 2014
 (RO 2012 6279, 2013 3707; FF 2011 6505).
 La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
 été tenu compte de cette mod. dans tout le texte.
 
 Protection des animaux. LF
@@ -561,11 +562,7 @@ d.
 données sur les annonces des lignées ou des souches animales présentant un
 phénotype invalidant;
 
-e.
-
-données relatives à la formation de base, à la formation qualifiante et à la
-formation continue;
-
+e.27 données relatives à la formation et à la formation continue;
 f.
 
 données nécessaires à la publication de la statistique annuelle de l’expérimentation animale;
@@ -604,11 +601,13 @@ le commerce, dans leur domaine de compétence.
 2 Les collaborateurs des autorités cantonales chargées d’établir les autorisations et
 
 les membres des commissions cantonales peuvent consulter en ligne les données
-concernant les demandes d’autorisation déposées dans les autres cantons et les
 26
+27
 
 Introduite par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 6279; FF 2011 6505).
+Nouvelle teneur selon le ch. 20 de l’annexe à la LF du 20 juin 2014 sur la formation
+continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689; FF 2013 3265).
 
 9
 
@@ -616,6 +615,7 @@ Introduite par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv.
 
 Protection de la nature et du paysage
 
+concernant les demandes d’autorisation déposées dans les autres cantons et les
 décisions prises en la matière, pour autant que cela soit nécessaire à l’accomplissement de leurs tâches légales.
 Art. 20d
 
@@ -709,8 +709,7 @@ Interdiction de détenir des animaux
 détention, le commerce ou l’élevage d’animaux, ou l’exercice d’une activité professionnelle impliquant l’utilisation d’animaux:
 a.
 
-aux personnes qui ont été sanctionnées pour avoir enfreint à plusieurs reprises ou de manière grave des dispositions de la présente loi, des dispositions
-d’exécution ou des décisions d’application;
+aux personnes qui ont été sanctionnées pour avoir enfreint à plusieurs reprises ou de manière grave des dispositions de la présente loi, des dispositions d’exécution ou des décisions d’application;
 
 b.
 
@@ -722,10 +721,10 @@ d’élever des animaux.
 territoire suisse.
 3 L’OSAV tient un registre des interdictions qui ont été prononcées. Ce registre peut
 
-être consulté par les services cantonaux spécialisés visés à l’art. 33 pour l’accomplissement de leurs tâches légales.27
+être consulté par les services cantonaux spécialisés visés à l’art. 33 pour l’accomplissement de leurs tâches légales.28
 4 Le Conseil fédéral peut conclure des traités internationaux d’échange d’informa-
 
-tions sur les interdictions prononcées. Il peut prévoir que les interdictions prononcées à l’étranger sont applicables sur le territoire suisse.28
+tions sur les interdictions prononcées. Il peut prévoir que les interdictions prononcées à l’étranger sont applicables sur le territoire suisse.29
 Art. 24
 
 Intervention de l’autorité
@@ -741,9 +740,9 @@ effet, elle peut faire appel aux organes de police.
 de procédure.
 3 Les autorités chargées de l’exécution dénoncent toutes les infractions à la présente
 
-loi qu’elles ont constatées.29
-27
+loi qu’elles ont constatées.30
 28
+29
 
 Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le
 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
@@ -756,9 +755,9 @@ Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 
 
 Protection de la nature et du paysage
 
-4 Dans les cas de peu de gravité, elles peuvent renoncer à dénoncer l’infraction.30
+4 Dans les cas de peu de gravité, elles peuvent renoncer à dénoncer l’infraction.31
 
-Art. 2531
+Art. 2532
 
 Droit de recours des autorités
 
@@ -779,7 +778,7 @@ Mauvais traitements infligés aux animaux
 
 1 Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécu-
 
-niaire quiconque, intentionnellement:32
+niaire quiconque, intentionnellement:33
 a.
 
 maltraite un animal, le néglige ou le surmène inutilement ou porte atteinte à
@@ -806,20 +805,20 @@ exploitation, dans l’intention de s’en défaire.
 
 2 Si l’auteur agit par négligence, il est puni d’une peine pécuniaire de 180 jours-
 
-amende au plus.33
-Art. 2734
+amende au plus.34
+Art. 2735
 
 Infractions en matière de circulation d’animaux et de produits
 d’origine animale
 
 1…
 
-29
 30
 31
 32
 33
 34
+35
 
 12
 
@@ -853,7 +852,7 @@ Autres infractions
 
 1 Sous réserve de l’art. 26, est puni d’une amende de 20 000 francs au plus qui-
 
-conque, intentionnellement:35
+conque, intentionnellement:36
 a.
 
 contrevient aux dispositions concernant la détention d’animaux;
@@ -885,22 +884,22 @@ g.
 se livre sur des animaux à d’autres pratiques interdites par la présente loi ou
 par son ordonnance;
 
-h.36 contrevient aux dispositions concernant le commerce d’animaux à titre professionnel;
-i.37 contrevient aux dispositions concernant l’utilisation d’animaux vivants à des
+h.37 contrevient aux dispositions concernant le commerce d’animaux à titre professionnel;
+i.38 contrevient aux dispositions concernant l’utilisation d’animaux vivants à des
 fins publicitaires.
 2 La tentative, la complicité et l’instigation sont punissables. Si l’auteur agit par
-négligence, il est puni de l’amende.38
+négligence, il est puni de l’amende.39
 3 Est puni d’une amende quiconque, intentionnellement ou par négligence, contre-
 
 vient à une disposition d’exécution dont la violation a été déclarée punissable ou à
 une décision qui lui a été signifiée sous la menace de la peine prévue au présent
-article.39
+article.40
 
-35
 36
 37
 38
 39
+40
 
 Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le
 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
@@ -929,8 +928,8 @@ Art. 30
 
 Personnes morales et sociétés commerciales
 
-L’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif40 est applicable.
-Art. 3141
+L’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif41 est applicable.
+Art. 3142
 
 Poursuite pénale
 
@@ -940,7 +939,7 @@ Poursuite pénale
 les infractions visées à l’art. 27, al. 2, qui sont constatées lors de l’importation, du
 transit ou de l’exportation d’animaux ou de produits d’origine animale aux postes
 d’inspection frontaliers agréés. S’il y a simultanément infraction à la loi du 18 mars
-2005 sur les douanes42 ou à la loi du 12 juin 2009 sur la TVA43, l’Administration
+2005 sur les douanes43 ou à la loi du 12 juin 2009 sur la TVA44, l’Administration
 fédérale des douanes poursuit et juge les infractions.
 3 En
 
@@ -952,13 +951,12 @@ TVA.
 4 Si un acte constitue à la fois une infraction visée aux al. 1 à 3 et une infraction à la
 
 loi du 18 mars 2005 sur les douanes, à la loi du 12 juin 2009 sur la TVA, à la loi du
-9 octobre 1992 sur les denrées alimentaires44, à la loi du 1er juillet 1966 sur les
-épizooties45, à la loi du 20 juin 1986 sur la chasse46 ou à la loi fédérale du 21 juin
-1991 sur la pêche47 et qu’elles sont poursuivies par la même autorité, la peine prévue
+9 octobre 1992 sur les denrées alimentaires45, à la loi du 1er juillet 1966 sur les
+épizooties46, à la loi du 20 juin 1986 sur la chasse47 ou à la loi fédérale du 21 juin
+1991 sur la pêche48 et qu’elles sont poursuivies par la même autorité, la peine prévue
 pour l’infraction la plus grave est appliquée; cette peine peut être augmentée de
 manière appropriée.
 
-40
 41
 42
 43
@@ -966,6 +964,7 @@ manière appropriée.
 45
 46
 47
+48
 
 14
 
@@ -995,14 +994,14 @@ Exécution par la Confédération et les cantons
 
 1 Le Conseil fédéral édicte les dispositions d’exécution. Il peut autoriser l’OSAV à
 
-édicter des dispositions de caractère technique.48
+édicter des dispositions de caractère technique.49
 2 Si la loi n’en dispose pas autrement, l’exécution incombe aux cantons. Ces derniers
 
 peuvent régionaliser l’exécution.
 2bis Le Conseil fédéral peut obliger les cantons à informer la Confédération des
 
 mesures d’exécution qu’ils ont prises et des résultats des examens et des contrôles
-qu’ils ont effectués.49
+qu’ils ont effectués.50
 3 Le Conseil fédéral détermine dans quelle mesure les lieux servant à la détention
 
 d’animaux doivent être contrôlés et comment l’exécution des expériences sur les
@@ -1010,26 +1009,26 @@ animaux doit être surveillée. Le contrôle des lieux servant à la détention 
 qu’exige la législation sur l’agriculture, les épizooties et les denrées alimentaires.
 4 Le Conseil fédéral réglemente la formation et la formation continue des personnes
 
-qui exercent des fonctions dans le cadre de l’exécution de la présente loi.50
+qui exercent des fonctions dans le cadre de l’exécution de la présente loi.51
 5 L’exécution de la procédure d’autorisation visée à l’art. 7, al. 2, la surveillance de
 
 l’importation, du transit et de l’exportation d’animaux et de produits d’origine
 animale aux postes d’inspection frontaliers agréés et la surveillance de la circulation
 des animaux et des plantes d’espèces protégées en vertu de la convention du 3 mars
-1973 sur le commerce international des espèces de faune et de flore sauvages menacées d’extinction51 incombent à la Confédération.52
-Art. 32a53
+1973 sur le commerce international des espèces de faune et de flore sauvages menacées d’extinction52 incombent à la Confédération.53
+Art. 32a54
 
 Collaboration internationale
 
 Le Conseil fédéral peut conclure des traités internationaux portant sur la formation,
 l’exécution des contrôles et l’échange d’informations dans le domaine de la protection des animaux.
 
-48
 49
 50
 51
 52
 53
+54
 
 Nouvelle teneur de la phrase selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le
 1er janv. 2013 (RO 2012 6279; FF 2011 6505). Voir aussi l’art. 45a.
@@ -1049,7 +1048,7 @@ Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 
 
 Protection de la nature et du paysage
 
-Art. 32b54
+Art. 32b55
 
 Opposition
 
@@ -1081,10 +1080,10 @@ Commission fédérale pour les expériences sur animaux
 1 Le Conseil fédéral institue une commission pour l’expérimentation animale com-
 
 posée de spécialistes. Celle-ci conseille l’OSAV et se tient à la disposition des
-cantons pour les questions de principe et les cas controversés.55
+cantons pour les questions de principe et les cas controversés.56
 2 Cette commission collabore avec la Commission fédérale d’éthique pour la biotechnologie dans le domaine non humain.
 
-Art. 35a56
+Art. 35a57
 
 Commissions d’examens
 
@@ -1097,9 +1096,9 @@ de la présente loi sont soumises.
 
 mens.
 
-54
 55
 56
+57
 
 16
 
@@ -1118,7 +1117,7 @@ Art. 36
 
 Statistique des expériences sur les animaux
 
-L’OSAV publie chaque année une statistique de toutes les expériences sur les animaux effectuées en Suisse.57 Elle informe le public des questions touchant à
+L’OSAV publie chaque année une statistique de toutes les expériences sur les animaux effectuées en Suisse.58 Elle informe le public des questions touchant à
 l’expérimentation animale ainsi que des modifications obtenues par génie génétique
 sur l’animal.
 Art. 37
@@ -1131,17 +1130,17 @@ Art. 38
 
 Participation d’organisations et d’entreprises
 
-1 La Confédération et les cantons peuvent associer des organisations et des entrepri-
+1 La Confédération et les cantons peuvent associer des organisations et des entre-
 
-ses à l’exécution de la présente loi ou créer des organisations appropriées à cet effet.
+prises à l’exécution de la présente loi ou créer des organisations appropriées à cet effet.
 2 Ils surveillent la participation de ces organisations et de ces entreprises. L’autorité
 
 compétente définit leurs tâches et leurs attributions dans un mandat de prestations.
 Leur gestion et leurs comptes sont soumis à l’approbation de cette autorité. Le
 contrôle parlementaire de la Confédération et des cantons est réservé.
-3 Le Conseil fédéral et les cantons peuvent autoriser les organisations et les entrepri-
+3 Le Conseil fédéral et les cantons peuvent autoriser les organisations et les entre-
 
-ses mandatées à facturer des émoluments pour leur activité.
+prises mandatées à facturer des émoluments pour leur activité.
 Art. 39
 
 Droit d’accès
@@ -1152,7 +1151,7 @@ Art. 40
 
 Haute surveillance de la Confédération
 
-Le Département fédéral de l’intérieur58 exerce la haute surveillance de la Confédération sur l’exécution de la présente loi par les cantons.
+Le Département fédéral de l’intérieur59 exerce la haute surveillance de la Confédération sur l’exécution de la présente loi par les cantons.
 Art. 41
 
 Emoluments
@@ -1163,8 +1162,8 @@ disposition contraire de la présente loi, l’exécution de cette dernière est
 exempte d’émoluments.
 2 Les cantons sont autorisés à percevoir des émoluments pour:
 
-57
 58
+59
 
 a.
 
@@ -1212,7 +1211,7 @@ Art. 43
 
 Abrogation du droit en vigueur
 
-La loi fédérale du 9 mars 1978 sur la protection des animaux59 est abrogée.
+La loi fédérale du 9 mars 1978 sur la protection des animaux60 est abrogée.
 Art. 44
 
 Disposition transitoire concernant l’art. 16
@@ -1227,23 +1226,23 @@ Disposition transitoire relative aux voies de droit
 
 Les dispositions générales de la procédure fédérale sont applicables. Par ailleurs,
 jusqu’à l’entrée en vigueur de la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral60, les voies de droit sont réglées comme suit: la commission de recours du
+fédéral61, les voies de droit sont réglées comme suit: la commission de recours du
 Département fédéral de l’économie statue sur les recours contre les décisions de
 l’OSAV.
-Art. 45a61
+Art. 45a62
 
 Disposition de coordination
 
 Quel que soit l’ordre dans lequel la loi fédérale du 16 mars 2012 sur les espèces
-protégées62 ou la modification du 15 juin 2012 de la LPA entrent en vigueur, à
+protégées63 ou la modification du 15 juin 2012 de la LPA entrent en vigueur, à
 l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en vigueur simultanée,
 les art. 27, al. 1, 31 et 32, al. 5, LPA sont modifiés comme suit:
-…63
-59
+…64
 60
 61
 62
 63
+64
 
 18
 
@@ -1268,16 +1267,16 @@ Art. 46
 2 Elle sera publiée dans la Feuille fédérale si l’initiative «Pour une conception mo-
 
 derne de la protection des animaux (Oui à la protection des animaux!)» est retirée ou
-rejetée64.
+rejetée65.
 3 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er septembre 200865
+Date de l’entrée en vigueur: 1er septembre 200866
 
-64
 65
+66
 
 L’initiative populaire a été retirée (voir FF 2006 377).
-ACF du 23 avril 2008
+ACF du 23 avr. 2008.
 
 19
 
