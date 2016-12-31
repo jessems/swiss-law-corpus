@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BeE 640.100"
 title: "Steuerordnung der Gemeinde Bettingen"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/22195/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/22196/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5063"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ BeE 640.100
 Steuerordnung
 
 Steuerordnung der Gemeinde Bettingen 1)
-Vom 7. Dezember 1999 (Stand 1. Januar 2016)
+Vom 7. Dezember 1999 (Stand 1. Januar 2017)
 Die Gemeindeversammlung der Einwohnergemeinde Bettingen,
 gestützt auf § 9 des Gemeindegesetzes vom 17. Oktober 1984 2) und
 auf § 6 der Gemeindeordnung der Einwohnergemeinde Bettingen
@@ -264,14 +264,14 @@ zu § 10 Abs. 2
 
 Vergütungs- und Verzugszins für Steuerzahlungen:
 Der Vergütungs- und Verzugszinssatz ist wie folgt festgelegt worden:
-- Vergütungszins vom 1. 1. - 31. 8. 2014 auf Vorauszahlungen: 1,5 %,
-Verzugszins für das Steuerjahr 2014 auf Steuerausstände: 4 %
-(GB vom 14. 10. 2013, KtBl 2013 II 1809);
 - Vergütungszins vom 1. 1. - 31. 8. 2015 auf Vorauszahlungen: 1,5 %,
 Verzugszins für das Steuerjahr 2015 auf Steuerausstände: 4 %
 (GB vom 13. 10. 2014, KtBl 2014 II 1991);
 - Vergütungszins vom 1. 1. - 31. 8. 2016 auf Vorauszahlungen: 1 %,
 Verzugszins für das Steuerjahr 2016 auf Steuerausstände: 4 %
-(GB vom 5. 10. 2015, KtBl 2015 II 2023).
+(GB vom 5. 10. 2015, KtBl 2015 II 2023);
+- Vergütungszins vom 1. 1. - 31. 8. 2017 auf Vorauszahlungen: 0,25 %,
+Verzugszins für das Steuerjahr 2017 auf Steuerausstände: 3 %
+(GB vom 17. 10. 2016, KtBl 2016 II 2011).
 
 1
