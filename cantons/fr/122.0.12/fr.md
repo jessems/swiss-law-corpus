@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.12"
 title: "Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2016-03-01"
-source: "https://www.lexfind.ch/tolv/18760/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/18762/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4371"
 format: "pdf"
 ---
@@ -282,7 +282,8 @@ h) les élections et votations ;
 i) les légalisations ;
 j) le protocole et l’organisation des manifestations officielles ;
 k) le service des huissiers et le courrier interne ;
-l) la législation générale,
+l) la législation générale ;
+m) la médiation administrative,
 et les autres tâches placées dans sa compétence.
 Art. 9a
 Instruction des recours au Conseil d’Etat
