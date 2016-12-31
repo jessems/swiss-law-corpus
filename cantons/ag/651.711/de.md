@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "651.711"
 title: "Verordnung über die Quellensteuer"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/180578/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/180579/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32076"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Quellensteuer (QStV-AG)
-Vom 22. November 2000 (Stand 1. Januar 2016)
+Vom 22. November 2000 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 114 Abs. 1, 119 Abs. 2, 122 Abs. 4, 125 Abs. 3, 136 Abs. 1, 137
@@ -23,21 +23,19 @@ beschliesst:
 1. Arbeitnehmerinnen und Arbeitnehmer *
 § 1
 Steuertarife für Arbeitnehmerinnen und Arbeitnehmer *
-1
 Für den Steuerabzug an der Quelle werden die folgenden Tarifcodes den nachstehend aufgeführten Arbeitnehmerinnen und Arbeitnehmern zugewiesen: *
-a) * Tarifcode A: ledigen, geschiedenen, gerichtlich oder tatsächlich getrennt
-lebenden und verwitweten Personen, die nicht mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben;
+a) * Tarifcode A: ledigen, geschiedenen, gerichtlich oder tatsächlich getrennt lebenden und verwitweten Personen, die nicht mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben;
 b) * Tarifcode B: in rechtlich und tatsächlich ungetrennter Ehe lebenden Ehegatten, bei denen nur ein Ehegatte erwerbstätig ist;
 c) * Tarifcode C: in rechtlich und tatsächlich ungetrennter Ehe lebenden Ehegatten, bei denen beide Ehegatten erwerbstätig sind;
 d) * Tarifcode D:
 1.
-Personen, die eine Nebenerwerbstätigkeit ausüben, für die
-Nebenerwerbseinkünfte,
+Personen, die eine Nebenerwerbstätigkeit ausüben, für die Nebenerwerbseinkünfte,
 2.
 Personen, die vom Versicherer Ersatzeinkünfte gemäss § 113 Abs. 2
 lit. b des Gesetzes beziehen, für diese Einkünfte;
 e) * Tarifcode E: Personen, die im vereinfachten Abrechnungsverfahren gemäss
 den §§ 20a ff. besteuert werden;
+1
 
 1)
 
@@ -56,14 +54,12 @@ Tarifcode F: Grenzgängerinnen und Grenzgängern gemäss Vereinbarung vom
 Grenzgänger und den finanziellen Ausgleich zugunsten der italienischen
 Grenzgemeinden 1), die in einer italienischen Grenzgemeinde leben und deren
 Ehemann oder Ehefrau ausserhalb der Schweiz erwerbstätig ist;
-g) * Tarifcode H: ledigen, geschiedenen, gerichtlich oder tatsächlich getrennt
-lebenden und verwitweten Personen, die mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt
+g) * Tarifcode H: ledigen, geschiedenen, gerichtlich oder tatsächlich getrennt lebenden und verwitweten Personen, die mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt
 zur Hauptsache bestreiten;
 h) * Tarifcode L: Grenzgängerinnen und Grenzgängern gemäss Abkommen vom
 11. August 1971 zwischen der Schweizerischen Eidgenossenschaft und der
 Bundesrepublik Deutschland zur Vermeidung der Doppelbesteuerung auf dem
-Gebiete der Steuern vom Einkommen und vom Vermögen 2) (DBA-D), welche
-die Voraussetzungen für den Tarifcode A erfüllen;
+Gebiete der Steuern vom Einkommen und vom Vermögen 2) (DBA-D), welche die Voraussetzungen für den Tarifcode A erfüllen;
 i) * Tarifcode M: Grenzgängerinnen und Grenzgängern gemäss DBA-D, welche
 die Voraussetzungen für den Tarifcode B erfüllen;
 j) * Tarifcode N: Grenzgängerinnen und Grenzgängern gemäss DBA-D, welche
@@ -73,8 +69,7 @@ die Voraussetzungen für den Tarifcode D erfüllen;
 l) * Tarifcode P: Grenzgängerinnen und Grenzgängern gemäss DBA-D, welche
 die Voraussetzungen für den Tarifcode H erfüllen.
 2
-Die Tarife B und C sind sinngemäss auch bei Partnerschaften gemäss Bundesgesetz
-über die eingetragene Partnerschaft gleichgeschlechtlicher Paare (Partnerschaftsgesetz, PartG) vom 18. Juni 2004 3) anzuwenden. *
+Die Tarife B und C sind sinngemäss auch bei Partnerschaften gemäss Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher Paare (Partnerschaftsgesetz, PartG) vom 18. Juni 2004 3) anzuwenden. *
 3
 Die Tarife A, B, C und H werden je separat für Personen, die der Kirchensteuerpflicht unterstehen, und für solche ohne Zugehörigkeit zu einer Landeskirche festgelegt. Diese Tarife sowie die Berechnungsgrundlagen finden sich im Anhang 2. *
 § 2
@@ -85,8 +80,8 @@ oder H, die Unterhaltsbeiträge leisten, kann die Steuerbehörde zur Milderung v
 Härtefällen bei der Anwendung der Tarife Kinderabzüge bis höchstens zur Höhe der
 Unterhaltsbeiträge berücksichtigen. *
 2
-Wurden Unterhaltsbeiträge bei der Anwendung der Tarife gemäss Absatz 1 berücksichtigt, so wird im Folgejahr die effektive Steuerschuld von Steuerpflichtigen mit
-dem Tarifcode A, B, C oder H von Amtes wegen nachberechnet. *
+Wurden Unterhaltsbeiträge bei der Anwendung der Tarife gemäss Absatz 1 berücksichtigt, so wird im Folgejahr die effektive Steuerschuld von Steuerpflichtigen
+mit dem Tarifcode A, B, C oder H von Amtes wegen nachberechnet. *
 3
 …*
 3bis
@@ -106,9 +101,10 @@ SR 211.231
 651.711
 § 3
 Nebenerwerb *
+Bei mehreren Erwerbstätigkeiten einer steuerpflichtigen Person gilt diejenige Tätigkeit mit dem höchsten Bruttoeinkommen als Haupterwerbstätigkeit. Alle anderen
+Tätigkeiten stellen Nebenerwerbstätigkeiten dar. *
 1
-Bei mehreren Erwerbstätigkeiten einer steuerpflichtigen Person gilt diejenige
-Tätigkeit mit dem höchsten Bruttoeinkommen als Haupterwerbstätigkeit. Alle anderen Tätigkeiten stellen Nebenerwerbstätigkeiten dar. *
+
 § 3a * Bewertung von Naturalleistungen und Trinkgeldern
 1
 Naturalleistungen und Trinkgelder werden nach den für die eidgenössische Altersund Hinterlassenenversicherung geltenden Ansätzen bewertet.
@@ -117,13 +113,14 @@ Naturalleistungen und Trinkgelder werden nach den für die eidgenössische Alter
 steuerrechtlichem Wohnsitz oder Aufenthalt in der Schweiz *
 § 4*
 Pauschalsteuer auf Wertschriftenerträgen und Lotteriegewinnen
-1
 Beträgt am massgebenden Stichtag das Wertschriftenvermögen einer quellensteuerpflichtigen Person weniger als Fr. 100'000.– oder resultieren in einer Periode steuerbare Wertschriftenerträge von weniger als Fr. 10'000.–, werden die Wertschriftenerträge mit einer Pauschalsteuer von 15 % erfasst.
 2
 Betragen die in einer Periode erzielten Lotterie- und Totogewinne, ohne Berücksichtigung der abzugsfähigen Einsatzkosten, weniger als Fr. 10'000.–, werden diese
 Gewinne einer Pauschalsteuer von 15 % unterworfen.
 3
 Die quellensteuerpflichtige Person kann in diesen Fällen eine ordentliche Veranlagung verlangen.
+1
+
 § 5
 Massgebende Verhältnisse
 1
@@ -132,9 +129,8 @@ Für den Steuerabzug massgebend sind die Verhältnisse im Zeitpunkt der Auszahlu
 Ordentliche Veranlagung bei Vergütungen aus dem Ausland
 1
 Erhält die steuerpflichtige Person die Vergütungen von einer Leistungsschuldnerin
-oder einem Leistungsschuldner im Ausland und werden diese nicht von einer
-Betriebsstätte oder einer festen Einrichtung in der Schweiz getragen, unterliegen sie
-der ordentlichen Veranlagung.
+oder einem Leistungsschuldner im Ausland und werden diese nicht von einer Betriebsstätte oder einer festen Einrichtung in der Schweiz getragen, unterliegen sie der
+ordentlichen Veranlagung.
 § 7
 Nachträgliche ordentliche Veranlagung; Einkommenslimite
 1
@@ -147,13 +143,15 @@ Fr. 120'000.–.
 651.711
 § 8
 Erhalt der Niederlassungsbewilligung
-1
 Erhält eine bisher an der Quelle besteuerte Person die Niederlassungsbewilligung,
 so wird sie ab Beginn des folgenden Monats im ordentlichen Verfahren veranlagt.
+1
+
 § 9
 Heirat mit einer ordentlich besteuerten Person
 1
-Heiratet eine bisher an der Quelle besteuerte Person eine Person, die ordentlich besteuert wird, so ist für beide Eheleute ab folgendem Monat eine gemeinsame ordentliche Veranlagung vorzunehmen.
+Heiratet eine bisher an der Quelle besteuerte Person eine Person, die ordentlich
+besteuert wird, so ist für beide Eheleute ab folgendem Monat eine gemeinsame ordentliche Veranlagung vorzunehmen.
 § 10
 Überführung in die ordentliche Veranlagung eines Eheteils
 1
@@ -206,8 +204,7 @@ Quellensteuern
 1
 Arbeitgebende haben die Anstellung von ausländischen Personen ohne Niederlassungsbewilligung innert 8 Tagen dem Kantonalen Steueramt zu melden.
 2
-Das Amt für Migration und Integration Kanton Aargau (MIKA) erstattet dem
-Kantonalen Steueramt laufend Meldung über die erteilten Arbeits- und Niederlassungsbewilligungen. *
+Das Amt für Migration und Integration Kanton Aargau (MIKA) erstattet dem Kantonalen Steueramt laufend Meldung über die erteilten Arbeits- und Niederlassungsbewilligungen. *
 3
 Die Einwohnerkontrolle erstattet dem Gemeindesteueramt laufend Meldung über
 geänderte Familienverhältnisse im Sinne der §§ 9 und 11 dieser Verordnung (Heirat,
@@ -229,7 +226,14 @@ bei falscher Tarifanwendung;
 b) * …
 c)
 für zu Unrecht abgezogenen Feuerwehrpflichtersatz;
+
+5
+
+651.711
 d)
+
+e)
+
 zur individuellen Gewährung folgender im Tarif nicht berücksichtigter Abzüge
 1.
 Schuldzinsen nach Massgabe der geltenden Ausscheidungsgrundsätze
@@ -239,13 +243,7 @@ Schuldzinsen nach Massgabe der geltenden Ausscheidungsgrundsätze
 Weiterbildungs- und Umschulungskosten, die mit dem Beruf zusammenhängen (§ 35 Abs. 1 lit. e des Gesetzes),
 4. * Mehrkosten wegen Drittbetreuung von Kindern (§ 40 Abs. 1 lit. n des
 Gesetzes),
-5
-
-651.711
 5.
-
-e)
-
 Beiträge an anerkannte Formen der gebundenen Selbstvorsorge (§ 40
 lit. e des Gesetzes),
 6.
@@ -265,19 +263,22 @@ Bezugsprovision
 Die Bezugsprovision beträgt 2 % der abgezogenen Quellensteuern.
 § 19
 Aufteilung des Steuerbetrages; Teilablieferungen
-1
 Das Kantonale Steueramt nimmt auf Ende des nächstfolgenden Monats nach Ablauf jedes Kalenderquartals Teilablieferungen der eingegangenen Quellensteuern an
 die entsprechenden kantonalen Steuerhoheiten (Einwohner- und Kirchgemeinden)
 vor.
+1
+
 § 20
 Schlussabrechnung
 1
-Das Kantonale Steueramt erstellt nach Ablauf jedes Kalenderjahres eine Schlussabrechnung und weist die sich ergebenden Anteile den entsprechenden Steuerhoheiten
-(Bund, Kanton, Einwohner- und Kirchgemeinden) zu.
+Das Kantonale Steueramt erstellt nach Ablauf jedes Kalenderjahres eine Schlussabrechnung und weist die sich ergebenden Anteile den entsprechenden Steuerhoheiten (Bund, Kanton, Einwohner- und Kirchgemeinden) zu.
 2
 Auf den Anteilen der Kirchgemeinden ist ein Abzug für Verwaltungskosten von
 5 % vorzunehmen.
 
+6
+
+651.711
 3bis. Vereinfachtes Abrechnungsverfahren (§§ 119a und 128a
 StG) *
 § 20a * Anwendbares Recht
@@ -286,36 +287,42 @@ Soweit sich aus den §§ 119a beziehungsweise 128a des Gesetzes und aus den Best
 Verordnung sinngemäss.
 § 20b * Besteuerungsgrundlage
 1
-Die Steuer wird auf der Grundlage des vom Arbeitgebenden der AHV-Ausgleichskasse gemeldeten Bruttolohns erhoben.
-
-6
-
-651.711
+Die Steuer wird auf der Grundlage des vom Arbeitgebenden der AHVAusgleichskasse gemeldeten Bruttolohns erhoben.
 2
-
 Beträgt der jährliche Bruttolohn weniger als der Minimalbetrag für das AHVAbrechnungsverfahren, entfällt eine Quellenbesteuerung nach dem vereinfachten
 Abrechnungsverfahren und die Einkünfte sind nach den Regeln des massgebenden
 Veranlagungsverfahrens zu versteuern. Vorbehalten bleibt das vereinfachte Abrechnungsverfahren bei Lohnzahlungen von in Privathaushalten beschäftigten Personen
 sowie bei einer freiwilligen Unterstellung.
 § 20c * Ablieferung der Quellensteuer durch den Arbeitgebenden *
 1
-Für die Abrechnung und die Ablieferung der Quellensteuer an die zuständige AHVAusgleichskasse gelten die Bestimmungen der Verordnung über die Alters- und Hinterlassenenversicherung (AHVV) vom 31. Oktober 1947 1) über das vereinfachte
-Verfahren sinngemäss.
+Für die Abrechnung und die Ablieferung der Quellensteuer an die zuständige
+AHV-Ausgleichskasse gelten die Bestimmungen der Verordnung über die Altersund Hinterlassenenversicherung (AHVV) vom 31. Oktober 1947 1) über das vereinfachte Verfahren sinngemäss.
 2
 Wird die Steuer auf Mahnung der AHV-Ausgleichskasse hin nicht bezahlt, erstattet
 diese der kantonalen Steuerverwaltung desjenigen Kantons Meldung, in welchem
 der Arbeitgebende seinen Sitz oder Wohnsitz hat. Bei Bedarf sorgt die kantonale
-Steuerverwaltung für eine entsprechende Weitermeldung, damit die zuständige Steuerbehörde den Bezug der Steuern nach den Vorschriften der Steuergesetzgebung
+Steuerverwaltung für eine entsprechende Weitermeldung, damit die zuständige
+Steuerbehörde den Bezug der Steuern nach den Vorschriften der Steuergesetzgebung
 durchführen kann.
 § 20d * Ablieferung der Quellensteuer durch die AHV-Ausgleichskassen
-1
-Die AHV-Ausgleichskassen mit Sitz im Kanton haben die im vereinfachten Verfah ren erhobenen Quellensteuern an die Steuerbehörde des Kantons abzuliefern, in welchem der Arbeitnehmende am 31. Dezember der massgebenden Abrechnungsperiode
-seinen Wohnsitz hatte.
+Die AHV-Ausgleichskassen mit Sitz im Kanton haben die im vereinfachten Verfahren erhobenen Quellensteuern an die Steuerbehörde des Kantons abzuliefern, in
+welchem der Arbeitnehmende am 31. Dezember der massgebenden Abrechnungsperiode seinen Wohnsitz hatte.
 2
 Hat der Arbeitnehmende Wohnsitz oder Aufenthalt im Ausland, haben die AHVAusgleichskassen die im vereinfachten Verfahren erhobenen Quellensteuern an die
-Steuerbehörde des Kantons abzuliefern, in welchem der Arbeitnehmende am 31. Dezember der massgebenden Abrechnungsperiode seinen Arbeitsort hatte.
+Steuerbehörde des Kantons abzuliefern, in welchem der Arbeitnehmende am
+31. Dezember der massgebenden Abrechnungsperiode seinen Arbeitsort hatte.
+1
+
+1)
+
+SR 831.101
+
+7
+
+651.711
 3
-Sind der AHV-Ausgleichskasse weder Wohnsitz noch Arbeitsort des Arbeitnehmenden bekannt, sind die Quellensteuern mit der Steuerbehörde am Sitz des Arbeit gebenden abzurechnen.
+
+Sind der AHV-Ausgleichskasse weder Wohnsitz noch Arbeitsort des Arbeitnehmenden bekannt, sind die Quellensteuern mit der Steuerbehörde am Sitz des Arbeitgebenden abzurechnen.
 4
 Die Abrechnungen der Quellensteuern haben bis spätestens Ende Juni des nächsten
 Jahres zu erfolgen.
@@ -326,17 +333,9 @@ Steuerfüsse auf Kanton, Einwohner- und Kirchgemeinden zu verteilen.
 2
 Auf den Anteilen der Kirchgemeinden ist ein Abzug für Verwaltungskosten von
 5 % vorzunehmen.
-1)
-
-SR 831.101
-
-7
-
-651.711
 § 20f * Bezugsprovision
 1
-Den AHV-Ausgleichskassen wird eine Bezugsprovision von 10 % der abgelieferten
-Quellensteuern gewährt.
+Den AHV-Ausgleichskassen wird eine Bezugsprovision von 10 % der abgelieferten Quellensteuern gewährt.
 
 4. Schluss- und Übergangsbestimmungen
 § 21
@@ -349,13 +348,18 @@ Vorbehalt der ordentlichen Veranlagung
 1
 Steuerpflichtige Personen, die nach bisherigem Recht infolge Erreichens der Einkommenslimite ordentlich veranlagt wurden, bleiben weiterhin dem ordentlichen
 Veranlagungsverfahren unterstellt.
+
+8
+
+651.711
+
 § 23
 Publikation und Inkrafttreten; Aufhebung bisherigen Rechts
-1
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar 2001 in Kraft.
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am
+1. Januar 2001 in Kraft.
 2
-Mit dem Inkrafttreten dieser Verordnung ist die Verordnung über die Quellensteuer
-vom 2. November 1994 1) aufgehoben.
+Mit dem Inkrafttreten dieser Verordnung ist die Verordnung über die Quellensteuer vom 2. November 1994 1) aufgehoben.
+1
 
 Aarau, 18. Dezember 2013
 
@@ -367,9 +371,9 @@ GRÜNENFELDER
 
 1)
 
-8
-
 AGS Bd. 14 S. 669; 1996 S. 366; 1998 S. 362
+
+9
 
 651.711
 
@@ -436,6 +440,9 @@ Beschluss
 19.11.2014
 11.11.2015
 11.11.2015
+16.11.2016
+
+10
 
 Inkrafttreten
 01.01.2003
@@ -499,6 +506,7 @@ Inkrafttreten
 01.01.2015
 01.01.2016
 01.01.2016
+01.01.2017
 
 Element
 §4
@@ -562,6 +570,7 @@ Anhang 2
 Anhang 3
 Anhang 2
 Anhang 3
+Anhang 2
 
 Änderung
 totalrevidiert
@@ -619,6 +628,7 @@ geändert
 geändert
 eingefügt
 Titel geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -688,8 +698,25 @@ AGS 2014/6-19
 AGS 2014/6-19
 AGS 2015/6-25
 AGS 2015/6-25
+AGS 2016/7-48
 
-9
+651.711
+Beschluss
+16.11.2016
+
+Inkrafttreten
+01.01.2017
+
+Element
+Anhang 3
+
+Änderung
+Inhalt geändert
+
+AGS Fundstelle
+AGS 2016/7-48
+
+11
 
 651.711
 
@@ -750,6 +777,7 @@ Anhang 2
 Anhang 2
 Anhang 2
 Anhang 2
+Anhang 2
 Anhang 3
 Anhang 3
 Anhang 3
@@ -757,7 +785,7 @@ Anhang 3
 Anhang 3
 Anhang 3
 
-10
+12
 
 Beschluss
 18.12.2013
@@ -815,6 +843,7 @@ Beschluss
 18.12.2013
 19.11.2014
 11.11.2015
+16.11.2016
 10.11.2010
 09.11.2011
 07.11.2012
@@ -878,6 +907,7 @@ Inkrafttreten
 01.01.2014
 01.01.2015
 01.01.2016
+01.01.2017
 01.01.2011
 01.01.2012
 01.01.2013
@@ -947,6 +977,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2013/7-35
@@ -1004,6 +1035,7 @@ AGS 2012/7-32
 AGS 2013/7-35
 AGS 2014/6-19
 AGS 2015/6-25
+AGS 2016/7-48
 AGS 2010/5-27
 AGS 2011/6-23
 AGS 2012/7-32
@@ -1012,8 +1044,22 @@ AGS 2014/6-19
 AGS 2015/6-25
 
 651.711
+Element
+Anhang 3
 
-11
+Beschluss
+16.11.2016
+
+Inkrafttreten
+01.01.2017
+
+Änderung
+Inhalt geändert
+
+AGS Fundstelle
+AGS 2016/7-48
+
+13
 
 651.711
 
@@ -1055,12 +1101,12 @@ Anhang 1
 651.711
 
 Quellensteuer
-2016
+2017
 Monatstarif ohne Kirchensteuer (N)
 
 Anhang 2 zur Verordnung über die
 Quellensteuer vom 22. November 2000
-Gültig ab 1. Januar 2016
+Gültig ab 1. Januar 2017
 
 INHALTSVERZEICHNIS
 Seite
@@ -1155,7 +1201,7 @@ CHF
 Falls nicht die volle freie Station gewährt wird, gelten folgende Ansätze:
 Für den Quellensteuerabzug ist der im Schnittpunkt der Einkommensstufe
 CHF 9101.– bis 9150.– und der Kolonne Alleinstehende (A0N) aufgeführte
-Steuersatz von 13,0 % anzuwenden. Die Steuer beträgt CHF 1186.25.
+Steuersatz von 13,1 % anzuwenden. Die Steuer beträgt CHF 1195.40.
 Teilsteuer-Berechnung (angebrochene Zahltagsperiode)
 Bei Ein- und Austritten während der Zahltagsperiode ist eine Teilsteuer-­
 Berechnung vorzunehmen. Mit Hilfe des Prozentsatzes im Tarif lässt sich die
@@ -1266,7 +1312,7 @@ CHF
 
 6
 
-Ausgabe 2016
+Ausgabe 2017
 
 %
 
@@ -1623,7 +1669,7 @@ CHF
 
 8
 
-Ausgabe 2016
+Ausgabe 2017
 
 %
 
@@ -1978,7 +2024,7 @@ und Nebenleistungen)
 
 10
 
-Ausgabe 2016
+Ausgabe 2017
 
 Ledige, Getrennte,
 Geschiedene, Verwitwete
@@ -2060,12 +2106,12 @@ CHF
 
 18
 21
-21
+25
 25
 
 0.6
 0.7
-0.7
+0.8
 0.8
 
 3
@@ -2211,12 +2257,12 @@ CHF
 68
 72
 77
-78
+82
 
 2.0
 2.1
 2.2
-2.2
+2.3
 
 3
 3
@@ -2283,12 +2329,12 @@ CHF
 5.3
 5.3
 
-83
+87
 88
 93
 98
 
-2.3
+2.4
 2.4
 2.5
 2.6
@@ -2351,12 +2397,12 @@ CHF
 206
 213
 219
-222
+226
 
 5.4
 5.5
 5.6
-5.6
+5.7
 
 103
 116
@@ -2423,15 +2469,15 @@ CHF
 4101 – 4150
 4151 – 4200
 
-229
+233
 236
 255
-258
+263
 
-5.7
+5.8
 5.8
 6.2
-6.2
+6.3
 
 128
 134
@@ -2498,23 +2544,23 @@ CHF
 4301 – 4350
 4351 – 4400
 
-266
+270
 273
 281
 284
 
-6.3
+6.4
 6.4
 6.5
 6.5
 
 152
-153
+158
 160
 166
 
 3.6
-3.6
+3.7
 3.7
 3.8
 
@@ -2580,7 +2626,7 @@ und Nebenleistungen)
 
 12
 
-Ausgabe 2016
+Ausgabe 2017
 
 Ledige, Getrennte,
 Geschiedene, Verwitwete
@@ -2651,12 +2697,12 @@ CHF
 4551 – 4600
 
 292
-295
+299
 303
 311
 
 6.6
-6.6
+6.7
 6.7
 6.8
 
@@ -2725,12 +2771,12 @@ CHF
 4701 – 4750
 4751 – 4800
 
-314
+319
 322
 330
 339
 
-6.8
+6.9
 6.9
 7.0
 7.1
@@ -2801,13 +2847,13 @@ CHF
 4951 – 5000
 
 347
-351
-359
+355
+364
 368
 
 7.2
-7.2
 7.3
+7.4
 7.4
 
 226
@@ -2820,25 +2866,25 @@ CHF
 4.9
 5.2
 
-125
+130
 131
 137
 144
 
-2.6
+2.7
 2.7
 2.8
 2.9
 
 24
 29
-29
-59
+34
+64
 
 0.5
 0.6
-0.6
-1.2
+0.7
+1.3
 
 4
 4
@@ -2877,23 +2923,23 @@ CHF
 
 376
 385
-389
+394
 398
 
 7.5
 7.6
-7.6
+7.7
 7.7
 
 266
 268
 276
-279
+284
 
 5.3
 5.3
 5.4
-5.4
+5.5
 
 150
 152
@@ -2951,41 +2997,41 @@ CHF
 5351 – 5400
 
 407
-411
-420
+416
+426
 430
 
 7.8
-7.8
 7.9
+8.0
 8.0
 
 287
 295
-298
+303
 306
 
 5.5
 5.6
-5.6
+5.7
 5.7
 
-167
+172
 184
 191
 193
 
-3.2
+3.3
 3.5
 3.6
 3.6
 
-78
+83
 84
 90
 91
 
-1.5
+1.6
 1.6
 1.7
 1.7
@@ -3038,21 +3084,21 @@ CHF
 314
 323
 331
-334
+340
 
 5.8
 5.9
 6.0
-6.0
+6.1
 
 200
 208
-209
+215
 217
 
 3.7
 3.8
-3.8
+3.9
 3.9
 
 97
@@ -3102,41 +3148,41 @@ CHF
 
 472
 482
-486
+492
 496
 
 8.4
 8.5
-8.5
+8.6
 8.6
 
 348
 357
-360
-369
+366
+375
 
 6.2
 6.3
-6.3
 6.4
+6.5
 
-225
+230
 232
 240
 259
 
-4.0
+4.1
 4.1
 4.2
 4.5
 
 129
-130
+136
 137
 144
 
 2.3
-2.3
+2.4
 2.4
 2.5
 
@@ -3182,7 +3228,7 @@ und Nebenleistungen)
 
 14
 
-Ausgabe 2016
+Ausgabe 2017
 
 Ledige, Getrennte,
 Geschiedene, Verwitwete
@@ -3255,41 +3301,41 @@ CHF
 506
 517
 527
-531
+537
 
 8.7
 8.8
 8.9
-8.9
+9.0
 
-378
-387
-396
+384
+393
+402
 406
 
-6.5
 6.6
 6.7
+6.8
 6.8
 
 267
 276
-278
+284
 286
 
 4.6
 4.7
-4.7
+4.8
 4.8
 
 151
 158
-159
+165
 167
 
 2.6
 2.7
-2.7
+2.8
 2.8
 
 69
@@ -3330,32 +3376,32 @@ CHF
 542
 552
 563
-568
+574
 
 9.0
 9.1
 9.2
-9.2
+9.3
 
 415
 425
 434
-438
+444
 
 6.9
 7.0
 7.1
-7.1
+7.2
 
 295
 303
 312
-314
+321
 
 4.9
 5.0
 5.1
-5.1
+5.2
 
 186
 194
@@ -3405,31 +3451,31 @@ CHF
 578
 589
 600
-605
+612
 
 9.3
 9.4
 9.5
-9.5
+9.6
 
-448
+454
 458
 468
 478
 
-7.2
+7.3
 7.3
 7.4
 7.5
 
-323
+329
 332
-341
+347
 350
 
-5.2
 5.3
-5.4
+5.3
+5.5
 5.5
 
 211
@@ -3445,12 +3491,12 @@ CHF
 105
 119
 126
-127
+133
 
 1.7
 1.9
 2.0
-2.0
+2.1
 
 18
 25
@@ -3479,22 +3525,22 @@ CHF
 
 616
 628
-632
+639
 644
 
 9.6
 9.7
-9.7
+9.8
 9.8
 
 488
-492
-502
+498
+508
 512
 
 7.6
-7.6
 7.7
+7.8
 7.8
 
 359
@@ -3510,12 +3556,12 @@ CHF
 237
 259
 267
-269
+276
 
 3.7
 4.0
 4.1
-4.1
+4.2
 
 134
 142
@@ -3553,43 +3599,43 @@ CHF
 6751 – 6800
 
 655
-660
+667
 672
 684
 
 9.9
-9.9
+10.0
 10.0
 10.1
 
 523
-527
-538
+534
+544
 548
 
 7.9
-7.9
 8.0
+8.1
 8.1
 
 397
-400
+407
 410
 420
 
 6.0
-6.0
+6.1
 6.1
 6.2
 
 278
 287
-289
+295
 298
 
 4.2
 4.3
-4.3
+4.4
 4.4
 
 159
@@ -3627,45 +3673,45 @@ CHF
 6901 – 6950
 6951 – 7000
 
-689
-701
+696
+708
 713
-718
+725
 
-10.1
 10.2
 10.3
 10.3
+10.4
 
 559
 570
-574
+581
 585
 
 8.2
 8.3
-8.3
+8.4
 8.4
 
 429
 440
-443
-453
+450
+460
 
 6.3
 6.4
-6.4
 6.5
+6.6
 
 307
 316
 325
-327
+334
 
 4.5
 4.6
 4.7
-4.7
+4.8
 
 197
 199
@@ -3702,43 +3748,43 @@ CHF
 7101 – 7150
 7151 – 7200
 
-730
+737
 742
-748
+755
 760
 
-10.4
 10.5
 10.5
 10.6
+10.6
 
 597
-601
+608
 612
 624
 
 8.5
-8.5
+8.6
 8.6
 8.7
 
 463
 474
 484
-487
+495
 
 6.6
 6.7
 6.8
-6.8
+6.9
 
-337
-346
+344
+353
 356
 365
 
-4.8
 4.9
+5.0
 5.0
 5.1
 
@@ -3755,12 +3801,12 @@ CHF
 126
 127
 135
-136
+143
 
 1.8
 1.8
 1.9
-1.9
+2.0
 
 28
 28
@@ -3784,7 +3830,7 @@ und Nebenleistungen)
 
 16
 
-Ausgabe 2016
+Ausgabe 2017
 
 Ledige, Getrennte,
 Geschiedene, Verwitwete
@@ -3855,34 +3901,34 @@ CHF
 7351 – 7400
 
 773
-778
+785
 791
-796
+803
 
 10.7
-10.7
 10.8
 10.8
+10.9
 
 635
-640
+647
 651
-656
+663
 
-8.8
 8.8
 8.9
 8.9
+9.0
 
-498
+505
 509
 520
-523
+531
 
-6.9
+7.0
 7.0
 7.1
-7.1
+7.2
 
 375
 385
@@ -3915,12 +3961,12 @@ CHF
 2.2
 
 65
-65
+72
 73
 73
 
 0.9
-0.9
+1.0
 1.0
 1.0
 
@@ -3942,41 +3988,41 @@ CHF
 668
 680
 692
-696
+704
 
 9.0
 9.1
 9.2
-9.2
+9.3
 
 534
 545
 556
-560
+568
 
 7.2
 7.3
 7.4
-7.4
+7.5
 
 408
 418
 428
-431
+439
 
 5.5
 5.6
 5.7
-5.7
+5.8
 
 289
 299
-301
+308
 310
 
 3.9
 4.0
-4.0
+4.1
 4.1
 
 170
@@ -4006,62 +4052,62 @@ CHF
 
 846
 859
-865
+872
 878
 
 11.1
 11.2
-11.2
+11.3
 11.3
 
 709
 721
-726
+733
 738
 
 9.3
 9.4
-9.4
+9.5
 9.5
 
 571
 583
 594
-598
+606
 
 7.5
 7.6
 7.7
-7.7
+7.8
 
 442
 452
 463
-466
+474
 
 5.8
 5.9
 6.0
-6.0
+6.1
 
 320
 330
 339
-342
+349
 
 4.2
 4.3
 4.4
-4.4
+4.5
 
 205
 214
-216
+224
 225
 
 2.7
 2.8
-2.8
+2.9
 2.9
 
 99
@@ -4080,44 +4126,44 @@ CHF
 7951 – 8000
 
 892
-897
-911
+905
+919
 925
 
 11.4
-11.4
 11.5
 11.6
+11.6
 
-743
+751
 756
 768
-773
+781
 
-9.5
+9.6
 9.6
 9.7
-9.7
+9.8
 
 610
 622
-626
+634
 638
 
 7.8
 7.9
-7.9
+8.0
 8.0
 
 477
 488
 499
-502
+510
 
 6.1
 6.2
 6.3
-6.3
+6.4
 
 352
 362
@@ -4130,22 +4176,22 @@ CHF
 4.8
 
 234
-236
+244
 261
-263
+271
 
 3.0
-3.0
+3.1
 3.3
-3.3
+3.4
 
 133
-133
+141
 142
 151
 
 1.7
-1.7
+1.8
 1.8
 1.9
 
@@ -4154,72 +4200,72 @@ CHF
 8101 – 8150
 8151 – 8200
 
-930
-944
+938
+952
 958
 972
 
-11.6
 11.7
+11.8
 11.8
 11.9
 
 786
-791
-804
+799
+812
 817
 
 9.8
-9.8
 9.9
+10.0
 10.0
 
 650
-654
+662
 666
 678
 
 8.1
-8.1
+8.2
 8.2
 8.3
 
 513
 524
 536
-539
+547
 
 6.4
 6.5
 6.6
-6.6
+6.7
 
-385
+393
 395
 406
 416
 
-4.8
+4.9
 4.9
 5.0
 5.1
 
 272
 282
-284
+292
 294
 
 3.4
 3.5
-3.5
+3.6
 3.6
 
-152
+160
 161
 170
 188
 
-1.9
+2.0
 2.0
 2.1
 2.3
@@ -4229,52 +4275,52 @@ CHF
 8301 – 8350
 8351 – 8400
 
-978
+987
 993
-999
-1013
+1007
+1021
 
-11.9
 12.0
 12.0
 12.1
+12.2
 
-822
+830
 835
-840
+849
 854
 
-10.0
 10.1
 10.1
 10.2
+10.2
 
-682
+690
 695
 707
-711
+720
 
-8.3
+8.4
 8.4
 8.5
-8.5
+8.6
 
 551
 562
-566
+574
 577
 
 6.7
 6.8
-6.8
+6.9
 6.9
 
-419
+427
 430
 441
 452
 
-5.1
+5.2
 5.2
 5.3
 5.4
@@ -4305,62 +4351,62 @@ CHF
 8551 – 8600
 
 1027
-1033
-1048
+1042
+1057
 1063
 
 12.2
-12.2
 12.3
 12.4
+12.4
 
-859
-872
+867
+881
 886
-891
+900
 
-10.2
 10.3
 10.4
 10.4
+10.5
 
 724
 737
-741
+750
 754
 
 8.6
 8.7
-8.7
+8.8
 8.8
 
 589
-593
+601
 605
 617
 
 7.0
-7.0
+7.1
 7.1
 7.2
 
-454
+463
 466
 477
-480
+488
 
-5.4
+5.5
 5.5
 5.6
-5.6
+5.7
 
 337
-339
+347
 349
 360
 
 4.0
-4.0
+4.1
 4.1
 4.2
 
@@ -4386,7 +4432,7 @@ und Nebenleistungen)
 
 18
 
-Ausgabe 2016
+Ausgabe 2017
 
 Ledige, Getrennte,
 Geschiedene, Verwitwete
@@ -4456,73 +4502,73 @@ CHF
 8701 – 8750
 8751 – 8800
 
-1069
-1084
+1078
+1093
 1099
-1105
+1114
 
-12.4
 12.5
 12.6
 12.6
+12.7
 
-905
+914
 919
 933
-938
+947
 
-10.5
+10.6
 10.6
 10.7
-10.7
+10.8
 
-759
+767
 772
 785
-789
+798
 
-8.8
+8.9
 8.9
 9.0
-9.0
+9.1
 
 629
 633
 645
-649
+658
 
 7.3
 7.3
 7.4
-7.4
+7.5
 
-491
+500
 503
 514
-517
+526
 
-5.7
+5.8
 5.8
 5.9
-5.9
+6.0
 
 370
-373
+381
 383
 394
 
 4.3
-4.3
+4.4
 4.4
 4.5
 
 258
-260
+268
 270
 280
 
 3.0
-3.0
+3.1
 3.1
 3.2
 
@@ -4532,73 +4578,73 @@ CHF
 8951 – 9000
 
 1120
-1127
-1142
+1136
+1151
 1157
 
 12.7
-12.7
 12.8
 12.9
+12.9
 
-953
+961
 967
-972
+981
 987
 
-10.8
 10.9
 10.9
 11.0
+11.0
 
 803
-807
+816
 821
-825
+834
 
 9.1
-9.1
 9.2
 9.2
+9.3
 
 661
 674
-678
+687
 691
 
 7.5
 7.6
-7.6
+7.7
 7.7
 
 529
 541
-544
+553
 556
 
 6.0
 6.1
-6.1
+6.2
 6.2
 
 405
-408
+417
 419
 430
 
 4.6
-4.6
+4.7
 4.7
 4.8
 
 282
 292
-294
+303
 305
 
 3.2
 3.3
-3.3
+3.4
 3.4
 
 9001 – 9050
@@ -4606,65 +4652,65 @@ CHF
 9101 – 9150
 9151 – 9200
 
-1164
+1173
 1179
-1186
+1195
 1201
 
-12.9
 13.0
 13.0
 13.1
+13.1
 
 1001
-1007
+1016
 1022
 1036
 
 11.1
-11.1
+11.2
 11.2
 11.3
 
 839
 853
-857
+866
 871
 
 9.3
 9.4
-9.4
+9.5
 9.5
 
 703
-707
+716
 720
 734
 
 7.8
-7.8
+7.9
 7.9
 8.0
 
 568
-571
+580
 584
 596
 
 6.3
-6.3
+6.4
 6.4
 6.5
 
-433
+442
 444
 456
-458
+467
 
-4.8
+4.9
 4.9
 5.0
-5.0
+5.1
 
 315
 326
@@ -4681,55 +4727,55 @@ CHF
 9301 – 9350
 9351 – 9400
 
-1208
-1224
+1217
+1233
 1240
-1246
+1256
 
-13.1
 13.2
 13.3
 13.3
+13.4
 
-1042
+1051
 1057
 1072
-1078
+1087
 
-11.3
+11.4
 11.4
 11.5
-11.5
+11.6
 
-876
-890
+885
+899
 904
 918
 
-9.5
 9.6
+9.7
 9.7
 9.8
 
 738
 751
-755
+764
 768
 
 8.0
 8.1
-8.1
+8.2
 8.2
 
-599
+608
 612
 624
-628
+637
 
-6.5
+6.6
 6.6
 6.7
-6.7
+6.8
 
 470
 482
@@ -4757,63 +4803,63 @@ CHF
 9551 – 9600
 
 1262
-1269
+1279
 1285
-1292
+1302
 
 13.4
-13.4
 13.5
 13.5
+13.6
 
 1093
-1099
-1114
+1108
+1123
 1129
 
 11.6
-11.6
 11.7
 11.8
+11.8
 
-923
+933
 938
 952
-957
+967
 
-9.8
+9.9
 9.9
 10.0
-10.0
+10.1
 
 782
 786
 800
-804
+813
 
 8.3
 8.3
 8.4
-8.4
+8.5
 
 640
-644
-657
+653
+666
 670
 
 6.8
-6.8
 6.9
+7.0
 7.0
 
 508
 521
-523
+533
 536
 
 5.4
 5.5
-5.5
+5.6
 5.6
 
 386
@@ -4832,54 +4878,54 @@ CHF
 9751 – 9800
 
 1309
-1315
+1325
 1332
-1339
+1348
 
-13.6
 13.6
 13.7
 13.7
+13.8
 
-1135
+1145
 1151
-1157
-1173
+1167
+1182
 
-11.8
 11.9
 11.9
 12.0
+12.1
 
 972
 986
-991
+1001
 1006
 
 10.1
 10.2
-10.2
+10.3
 10.3
 
 818
-822
+832
 836
 850
 
 8.5
-8.5
+8.6
 8.6
 8.7
 
-673
+683
 686
 700
-703
+713
 
-7.0
+7.1
 7.1
 7.2
-7.2
+7.3
 
 548
 551
@@ -4894,12 +4940,12 @@ CHF
 413
 425
 437
-439
+449
 
 4.3
 4.4
 4.5
-4.5
+4.6
 
 9801 – 9850
 9851 – 9900
@@ -4907,43 +4953,43 @@ CHF
 9951 – 10000
 
 1355
-1362
+1372
 1379
-1386
+1396
 
 13.8
-13.8
 13.9
 13.9
+14.0
 
 1188
-1194
+1204
 1210
-1216
+1226
 
 12.1
-12.1
 12.2
 12.2
+12.3
 
 1021
-1027
+1036
 1042
 1057
 
 10.4
-10.4
+10.5
 10.5
 10.6
 
 854
 869
-873
+883
 887
 
 8.7
 8.8
-8.8
+8.9
 8.9
 
 717
@@ -4958,12 +5004,12 @@ CHF
 
 579
 592
-595
+605
 608
 
 5.9
 6.0
-6.0
+6.1
 6.1
 
 451
@@ -5025,7 +5071,7 @@ CHF
 
 20
 
-Ausgabe 2016
+Ausgabe 2017
 
 %
 
@@ -5063,32 +5109,32 @@ CHF
 15.1
 15.6
 
-12.5
-13.0
+12.6
+13.1
 13.5
 14.0
 
 10.9
 11.5
-12.0
+12.1
 12.5
 
 9.3
-9.9
-10.5
+10.0
+10.6
 11.1
 
 7.8
 8.4
-9.0
-9.6
+9.1
+9.7
 
-6.4
-7.0
+6.5
+7.1
 7.6
-8.2
+8.3
 
-5.1
+5.2
 5.8
 6.4
 6.9
@@ -5098,17 +5144,17 @@ CHF
 13001 – 13500
 13501 – 14000
 
-16.0
-16.4
-16.8
-17.2
+16.1
+16.5
+16.9
+17.3
 
 14.5
 15.0
-15.4
-15.8
+15.5
+15.9
 
-12.9
+13.0
 13.5
 14.0
 14.5
@@ -5116,21 +5162,21 @@ CHF
 11.6
 12.1
 12.6
-13.1
+13.2
 
-10.2
-10.7
-11.2
-11.7
+10.3
+10.8
+11.3
+11.8
 
-8.8
-9.4
+8.9
+9.5
 10.0
 10.5
 
 7.5
-8.1
-8.7
+8.2
+8.8
 9.3
 
 14001 – 14500
@@ -5138,34 +5184,34 @@ CHF
 15001 – 15500
 15501 – 16000
 
-17.6
+17.7
 18.0
-18.3
+18.4
 18.7
 
-16.2
-16.6
-17.0
-17.4
+16.3
+16.7
+17.1
+17.5
 
-14.9
-15.3
-15.7
-16.1
+15.0
+15.4
+15.8
+16.2
 
 13.6
-14.0
+14.1
 14.5
 14.9
 
 12.3
 12.8
-13.2
+13.3
 13.7
 
 11.0
 11.5
-12.0
+12.1
 12.5
 
 9.8
@@ -5183,33 +5229,33 @@ CHF
 19.6
 19.9
 
-17.7
+17.8
 18.1
 18.4
-18.7
+18.8
 
-16.5
-16.9
-17.2
-17.5
+16.6
+17.0
+17.3
+17.6
 
 15.3
-15.7
+15.8
 16.1
-16.4
+16.5
 
 14.1
-14.5
-14.9
-15.3
+14.6
+15.0
+15.4
 
-12.9
+13.0
 13.4
-13.7
+13.8
 14.2
 
 11.8
-12.2
+12.3
 12.7
 13.1
 
@@ -5218,34 +5264,34 @@ CHF
 19001 – 19500
 19501 – 20000
 
-20.2
-20.5
+20.3
+20.6
 20.8
 21.1
 
-19.0
-19.3
-19.6
-19.9
+19.1
+19.4
+19.7
+20.0
 
 17.9
 18.2
-18.5
-18.8
+18.6
+18.9
 
 16.8
 17.1
-17.4
-17.7
+17.5
+17.8
 
 15.7
-16.0
-16.3
+16.1
+16.4
 16.7
 
 14.6
 15.0
-15.3
+15.4
 15.7
 
 13.5
@@ -5258,38 +5304,38 @@ CHF
 21001 – 21500
 21501 – 22000
 
-21.3
+21.4
 21.6
-21.8
-22.0
+21.9
+22.1
 
-20.2
-20.5
+20.3
+20.6
 20.8
-21.0
+21.1
 
-19.1
-19.4
-19.7
-20.0
+19.2
+19.5
+19.8
+20.1
 
 18.1
-18.4
-18.7
-19.0
+18.5
+18.8
+19.1
 
-17.0
-17.3
+17.1
+17.4
 17.7
-18.0
+18.1
 
 16.0
-16.3
-16.6
+16.4
+16.7
 17.0
 
 15.0
-15.3
+15.4
 15.7
 16.0
 
@@ -5298,40 +5344,40 @@ CHF
 23001 – 23500
 23501 – 24000
 
-22.2
-22.4
-22.6
-22.8
+22.3
+22.5
+22.7
+22.9
 
-21.2
-21.5
-21.7
-21.9
+21.3
+21.6
+21.8
+22.0
 
 20.3
-20.5
+20.6
 20.8
-21.0
+21.1
 
 19.3
 19.6
-19.8
+19.9
 20.1
 
-18.3
-18.6
+18.4
+18.7
 18.9
-19.1
+19.2
 
-17.3
-17.6
-17.9
-18.2
+17.4
+17.7
+18.0
+18.3
 
-16.3
+16.4
 16.7
 17.0
-17.3
+17.4
 
 21
 
@@ -5382,7 +5428,7 @@ CHF
 
 22
 
-Ausgabe 2016
+Ausgabe 2017
 
 %
 
@@ -5415,40 +5461,40 @@ CHF
 25001 – 25500
 25501 – 26000
 
-23.0
-23.2
+23.1
 23.3
-23.5
+23.4
+23.6
 
-22.1
-22.3
-22.5
+22.2
+22.4
+22.6
 22.7
 
-21.2
-21.4
-21.6
-21.8
+21.3
+21.5
+21.7
+21.9
 
-20.3
-20.5
-20.7
+20.4
+20.6
+20.8
 21.0
 
-19.4
-19.6
+19.5
+19.7
 19.9
-20.1
+20.2
 
-18.5
+18.6
 18.8
-19.0
+19.1
 19.3
 
-17.6
+17.7
 17.9
-18.1
-18.4
+18.2
+18.5
 
 26001 – 26500
 26501 – 27000
@@ -5456,38 +5502,38 @@ CHF
 27501 – 28000
 
 23.7
-23.8
+23.9
 24.0
-24.1
+24.2
 
-22.8
-23.0
+22.9
 23.1
-23.3
+23.2
+23.4
 
-22.0
+22.1
 22.2
-22.3
-22.5
+22.4
+22.6
 
 21.2
 21.4
-21.5
-21.7
+21.6
+21.8
 
-20.3
-20.5
-20.7
-20.9
+20.4
+20.6
+20.8
+21.0
 
-19.5
-19.7
-19.9
+19.6
+19.8
+20.0
 20.2
 
 18.7
-18.9
-19.1
+19.0
+19.2
 19.4
 
 28001 – 28500
@@ -5495,39 +5541,39 @@ CHF
 29001 – 29500
 29501 – 30000
 
-24.2
+24.3
 24.4
-24.5
 24.6
+24.7
 
-23.4
-23.6
+23.5
 23.7
+23.8
 23.9
 
 22.7
-22.8
-23.0
+22.9
 23.1
+23.2
 
-21.9
+22.0
 22.1
-22.2
-22.4
+22.3
+22.5
 
-21.1
-21.3
-21.5
+21.2
+21.4
+21.6
 21.7
 
-20.3
-20.5
-20.7
-20.9
+20.4
+20.6
+20.8
+21.0
 
 19.6
-19.8
-20.0
+19.9
+20.1
 20.2
 
 30001 – 35000
@@ -5535,144 +5581,144 @@ CHF
 40001 – 45000
 45001 – 50000
 
-25.2
-26.2
-26.9
-27.5
-
-24.5
-25.6
-26.4
+25.3
+26.3
 27.0
+27.6
 
-23.8
-25.0
-25.9
-26.6
+24.6
+25.7
+26.5
+27.1
+
+23.9
+25.1
+26.0
+26.7
 
 23.2
-24.4
-25.3
-26.1
+24.5
+25.4
+26.2
 
-22.5
+22.6
+23.9
+24.9
+25.7
+
+21.9
+23.3
+24.4
+25.2
+
+21.2
+22.6
 23.8
 24.8
-25.6
-
-21.8
-23.2
-24.3
-25.1
-
-21.1
-22.6
-23.7
-24.7
 
 50001 – 55000
 55001 – 60000
 60001 – 65000
 65001 – 70000
 
-28.0
-28.4
-28.7
-29.0
+28.1
+28.5
+28.8
+29.1
 
-27.6
-28.0
-28.4
-28.7
+27.7
+28.1
+28.5
+28.8
 
-27.1
-27.6
-28.0
-28.3
-
-26.7
 27.2
-27.6
-28.0
+27.7
+28.1
+28.4
 
-26.3
 26.8
 27.3
 27.7
+28.1
 
-25.9
 26.4
 26.9
-27.3
+27.4
+27.8
 
-25.4
-26.0
-26.6
+25.9
+26.5
 27.0
+27.4
+
+25.5
+26.1
+26.6
+27.1
 
 70001 – 75000
 75001 – 80000
 80001 – 85000
 85001 – 90000
 
-29.2
-29.4
+29.3
 29.5
 29.6
+29.6
 
-28.9
-29.1
+29.0
 29.2
 29.3
+29.4
 
+28.7
+28.9
+29.0
+29.2
+
+28.4
 28.6
 28.8
 28.9
-29.1
 
+28.1
 28.3
 28.5
 28.7
-28.8
 
-28.0
+27.8
+28.1
 28.2
 28.4
-28.6
 
-27.7
+27.5
+27.8
 28.0
 28.2
-28.3
-
-27.4
-27.7
-27.9
-28.1
 
 90001 – 95000
 95001 – 100000
 
-29.6
 29.7
+29.8
 
-29.4
 29.5
+29.6
 
-29.2
 29.3
+29.4
 
-28.9
 29.0
+29.1
 
-28.7
 28.8
+28.9
 
-28.5
 28.6
+28.7
 
-28.2
-28.4
+28.3
+28.5
 
 23
 
@@ -5720,7 +5766,7 @@ CHF
 
 24
 
-Ausgabe 2016
+Ausgabe 2017
 
 %
 
@@ -6074,7 +6120,7 @@ CHF
 
 26
 
-Ausgabe 2016
+Ausgabe 2017
 
 %
 
@@ -6359,12 +6405,12 @@ CHF
 2901 – 2950
 2951 – 3000
 
-25
+28
 28
 29
 32
 
-0.9
+1.0
 1.0
 1.0
 1.1
@@ -6411,7 +6457,7 @@ und Nebenleistungen)
 
 28
 
-Ausgabe 2016
+Ausgabe 2017
 Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
 leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
 Gilt auch für eingetragene Partnerschaften.
@@ -6554,12 +6600,12 @@ CHF
 3301 – 3350
 3351 – 3400
 
-38
+41
 45
 49
 50
 
-1.2
+1.3
 1.4
 1.5
 1.5
@@ -6856,12 +6902,12 @@ CHF
 
 92
 97
-99
+103
 104
 
 2.3
 2.4
-2.4
+2.5
 2.5
 
 40
@@ -7009,7 +7055,7 @@ und Nebenleistungen)
 
 30
 
-Ausgabe 2016
+Ausgabe 2017
 Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
 leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
 Gilt auch für eingetragene Partnerschaften.
@@ -7077,14 +7123,14 @@ CHF
 4501 – 4550
 4551 – 4600
 
-128
+132
 134
-135
+140
 141
 
-2.9
 3.0
 3.0
+3.1
 3.1
 
 61
@@ -7227,22 +7273,22 @@ CHF
 4901 – 4950
 4951 – 5000
 
-159
+164
 165
 172
 174
 
-3.3
+3.4
 3.4
 3.5
 3.5
 
-86
+91
 92
 93
 99
 
-1.8
+1.9
 1.9
 1.9
 2.0
@@ -7387,12 +7433,12 @@ CHF
 3.9
 3.9
 
-120
+125
 126
 127
 134
 
-2.3
+2.4
 2.4
 2.4
 2.5
@@ -7407,12 +7453,12 @@ CHF
 1.2
 1.3
 
-20
+26
 26
 26
 26
 
-0.4
+0.5
 0.5
 0.5
 0.5
@@ -7538,12 +7584,12 @@ CHF
 4.3
 
 151
-153
+158
 160
 167
 
 2.7
-2.7
+2.8
 2.8
 2.9
 
@@ -7607,7 +7653,7 @@ und Nebenleistungen)
 
 32
 
-Ausgabe 2016
+Ausgabe 2017
 Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
 leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
 Gilt auch für eingetragene Partnerschaften.
@@ -7750,24 +7796,24 @@ CHF
 6101 – 6150
 6151 – 6200
 
-277
+283
 285
 294
-296
+302
 
-4.6
+4.7
 4.7
 4.8
-4.8
+4.9
 
 186
 194
-196
+202
 203
 
 3.1
 3.2
-3.2
+3.3
 3.3
 
 126
@@ -7827,22 +7873,22 @@ CHF
 
 305
 313
-316
+322
 325
 
 4.9
 5.0
-5.0
+5.1
 5.1
 
 205
 213
-215
+221
 223
 
 3.3
 3.4
-3.4
+3.5
 3.5
 
 143
@@ -7903,21 +7949,21 @@ CHF
 334
 336
 345
-348
+355
 
 5.2
 5.2
 5.3
-5.3
+5.4
 
 224
 233
-234
+241
 243
 
 3.5
 3.6
-3.6
+3.7
 3.7
 
 160
@@ -7985,12 +8031,12 @@ CHF
 5.5
 5.6
 
-245
+251
 253
 262
 264
 
-3.7
+3.8
 3.8
 3.9
 3.9
@@ -8005,12 +8051,12 @@ CHF
 2.8
 2.8
 
-106
+112
 120
 121
 128
 
-1.6
+1.7
 1.8
 1.8
 1.9
@@ -8050,25 +8096,25 @@ CHF
 6901 – 6950
 6951 – 7000
 
-382
+389
 391
-394
+401
 404
 
-5.6
 5.7
 5.7
+5.8
 5.8
 
 273
 275
 283
-285
+292
 
 4.0
 4.0
 4.1
-4.1
+4.2
 
 197
 199
@@ -8083,21 +8129,21 @@ CHF
 129
 137
 138
-139
+146
 
 1.9
 2.0
 2.0
-2.0
+2.1
 
 68
 68
-76
+83
 83
 
 1.0
 1.0
-1.1
+1.2
 1.2
 
 27
@@ -8128,12 +8174,12 @@ CHF
 414
 417
 427
-430
+437
 
 5.9
 5.9
 6.0
-6.0
+6.1
 
 295
 304
@@ -8158,12 +8204,12 @@ CHF
 147
 155
 156
-157
+165
 
 2.1
 2.2
 2.2
-2.2
+2.3
 
 84
 91
@@ -8205,7 +8251,7 @@ und Nebenleistungen)
 
 34
 
-Ausgabe 2016
+Ausgabe 2017
 Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
 leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
 Gilt auch für eingetragene Partnerschaften.
@@ -8275,12 +8321,12 @@ CHF
 
 440
 451
-454
+461
 464
 
 6.1
 6.2
-6.2
+6.3
 6.3
 
 325
@@ -8306,12 +8352,12 @@ CHF
 166
 174
 175
-177
+184
 
 2.3
 2.4
 2.4
-2.4
+2.5
 
 101
 101
@@ -8349,22 +8395,22 @@ CHF
 7551 – 7600
 
 475
-478
+485
 489
 499
 
 6.4
-6.4
+6.5
 6.5
 6.6
 
 348
-351
+358
 361
 371
 
 4.7
-4.7
+4.8
 4.8
 4.9
 
@@ -8379,21 +8425,21 @@ CHF
 3.6
 
 185
-186
+194
 195
 196
 
 2.5
-2.5
+2.6
 2.6
 2.6
 
-118
+126
 127
 127
 136
 
-1.6
+1.7
 1.7
 1.7
 1.8
@@ -8425,22 +8471,22 @@ CHF
 
 503
 514
-517
+525
 528
 
 6.6
 6.7
-6.7
+6.8
 6.8
 
 373
 383
-386
+393
 396
 
 4.9
 5.0
-5.0
+5.1
 5.1
 
 282
@@ -8464,12 +8510,12 @@ CHF
 2.8
 
 137
-138
+145
 146
 147
 
 1.8
-1.8
+1.9
 1.9
 1.9
 
@@ -8498,25 +8544,25 @@ CHF
 7901 – 7950
 7951 – 8000
 
-532
+539
 543
 554
 558
 
-6.8
+6.9
 6.9
 7.0
 7.0
 
-399
+406
 409
 420
-422
+430
 
-5.1
+5.2
 5.2
 5.3
-5.3
+5.4
 
 305
 307
@@ -8528,14 +8574,14 @@ CHF
 4.0
 4.0
 
-219
+226
 228
-229
+237
 239
 
-2.8
 2.9
 2.9
+3.0
 3.0
 
 156
@@ -8550,12 +8596,12 @@ CHF
 
 93
 94
-95
+103
 103
 
 1.2
 1.2
-1.2
+1.3
 1.3
 
 39
@@ -8576,41 +8622,41 @@ CHF
 569
 573
 585
-588
+596
 
 7.1
 7.1
 7.2
-7.2
+7.3
 
 433
 444
-446
+455
 457
 
 5.4
 5.5
-5.5
+5.6
 5.6
 
 329
 331
-333
+341
 343
 
 4.1
 4.1
-4.1
+4.2
 4.2
 
-240
+248
 250
-251
+260
 261
 
-3.0
 3.1
 3.1
+3.2
 3.2
 
 176
@@ -8635,12 +8681,12 @@ CHF
 
 56
 56
-56
+65
 65
 
 0.7
 0.7
-0.7
+0.8
 0.8
 
 8201 – 8250
@@ -8649,24 +8695,24 @@ CHF
 8351 – 8400
 
 600
-604
+612
 616
-619
+628
 
 7.3
-7.3
 7.4
 7.4
+7.5
 
 468
 471
 482
-485
+494
 
 5.7
 5.7
 5.8
-5.8
+5.9
 
 345
 355
@@ -8678,22 +8724,22 @@ CHF
 4.3
 4.4
 
-263
+271
 273
 274
 284
 
-3.2
+3.3
 3.3
 3.3
 3.4
 
-189
+197
 198
 199
 209
 
-2.3
+2.4
 2.4
 2.4
 2.5
@@ -8724,34 +8770,34 @@ CHF
 8551 – 8600
 
 631
-635
+644
 647
-651
+660
 
 7.5
-7.5
 7.6
 7.6
+7.7
 
 497
-500
+508
 511
 523
 
 5.9
-5.9
+6.0
 6.0
 6.1
 
 370
-372
+381
 383
-385
+394
 
 4.4
-4.4
 4.5
 4.5
+4.6
 
 286
 296
@@ -8766,22 +8812,22 @@ CHF
 210
 220
 221
-222
+231
 
 2.5
 2.6
 2.6
-2.6
+2.7
 
 143
 152
 153
-154
+162
 
 1.7
 1.8
 1.8
-1.8
+1.9
 
 84
 84
@@ -8803,7 +8849,7 @@ und Nebenleistungen)
 
 36
 
-Ausgabe 2016
+Ausgabe 2017
 Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
 leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
 Gilt auch für eingetragene Partnerschaften.
@@ -8872,23 +8918,23 @@ CHF
 8751 – 8800
 
 664
-667
+676
 680
 693
 
 7.7
-7.7
+7.8
 7.8
 7.9
 
 526
 537
-540
+549
 552
 
 6.1
 6.2
-6.2
+6.3
 6.3
 
 396
@@ -8904,12 +8950,12 @@ CHF
 310
 320
 322
-324
+333
 
 3.6
 3.7
 3.7
-3.7
+3.8
 
 232
 234
@@ -8946,34 +8992,34 @@ CHF
 8901 – 8950
 8951 – 9000
 
-697
+706
 710
-714
+722
 726
 
-7.9
 8.0
 8.0
 8.1
+8.1
 
-555
+564
 568
-571
+580
 583
 
-6.3
 6.4
 6.4
 6.5
+6.5
 
-423
+432
 434
-437
+446
 448
 
-4.8
 4.9
 4.9
+5.0
 5.0
 
 335
@@ -8998,12 +9044,12 @@ CHF
 
 185
 186
-187
+196
 197
 
 2.1
 2.1
-2.1
+2.2
 2.2
 
 123
@@ -9021,65 +9067,65 @@ CHF
 9101 – 9150
 9151 – 9200
 
-731
+740
 744
 757
 761
 
-8.1
+8.2
 8.2
 8.3
 8.3
 
-586
+595
 598
-602
+611
 614
 
-6.5
 6.6
 6.6
+6.7
 6.7
 
 460
 462
 474
-477
+486
 
 5.1
 5.1
 5.2
-5.2
+5.3
 
-351
+361
 363
-365
+374
 376
 
-3.9
 4.0
 4.0
+4.1
 4.1
 
 279
 281
-282
+292
 293
 
 3.1
 3.1
-3.1
+3.2
 3.2
 
 198
 208
 209
-211
+220
 
 2.2
 2.3
 2.3
-2.3
+2.4
 
 135
 136
@@ -9097,23 +9143,23 @@ CHF
 9351 – 9400
 
 774
-779
+788
 792
-796
+806
 
-8.4
 8.4
 8.5
 8.5
+8.6
 
-618
+627
 630
-634
+643
 646
 
-6.7
 6.8
 6.8
+6.9
 6.9
 
 488
@@ -9172,24 +9218,24 @@ CHF
 9551 – 9600
 
 810
-814
+824
 828
-833
+842
 
 8.6
-8.6
 8.7
 8.7
+8.8
 
 659
 663
 676
-679
+689
 
 7.0
 7.0
 7.1
-7.1
+7.2
 
 518
 530
@@ -9202,42 +9248,42 @@ CHF
 5.7
 
 405
-407
+416
 419
-421
+430
 
 4.3
-4.3
 4.4
 4.4
+4.5
 
 320
-322
+331
 333
 335
 
 3.4
-3.4
+3.5
 3.5
 3.5
 
-235
+245
 246
-247
+257
 258
 
-2.5
 2.6
 2.6
 2.7
+2.7
 
 169
-170
+180
 180
 181
 
 1.8
-1.8
+1.9
 1.9
 1.9
 
@@ -9247,33 +9293,33 @@ CHF
 9751 – 9800
 
 847
-851
+861
 865
-869
+879
 
 8.8
-8.8
 8.9
 8.9
+9.0
 
 693
 706
-709
+719
 723
 
 7.2
 7.3
-7.3
+7.4
 7.4
 
 548
 561
-564
+573
 576
 
 5.7
 5.8
-5.8
+5.9
 5.9
 
 433
@@ -9288,12 +9334,12 @@ CHF
 
 346
 348
-350
+359
 361
 
 3.6
 3.6
-3.6
+3.7
 3.7
 
 259
@@ -9308,12 +9354,12 @@ CHF
 
 192
 193
-194
+204
 205
 
 2.0
 2.0
-2.0
+2.1
 2.1
 
 9801 – 9850
@@ -9322,62 +9368,62 @@ CHF
 9951 – 10000
 
 884
-888
+898
 903
-907
+917
 
-9.0
 9.0
 9.1
 9.1
+9.2
 
-727
+736
 740
-744
+754
 758
 
-7.4
 7.5
 7.5
 7.6
+7.6
 
-579
+589
 592
 595
 608
 
-5.9
+6.0
 6.0
 6.0
 6.1
 
 461
 464
-466
+476
 478
 
 4.7
 4.7
-4.7
+4.8
 4.8
 
 363
 375
 377
-379
+389
 
 3.7
 3.8
 3.8
-3.8
+3.9
 
 284
-286
+296
 297
 299
 
 2.9
-2.9
+3.0
 3.0
 3.0
 
@@ -9437,7 +9483,7 @@ CHF
 
 38
 
-Ausgabe 2016
+Ausgabe 2017
 
 %
 
@@ -9472,7 +9518,7 @@ CHF
 
 9.4
 9.9
-10.3
+10.4
 10.8
 
 7.9
@@ -9481,54 +9527,54 @@ CHF
 9.4
 
 6.4
-6.9
+7.0
 7.5
 8.0
 
 5.0
-5.5
+5.6
 6.1
-6.6
+6.7
 
 4.1
 4.5
 4.9
-5.3
+5.4
 
-3.2
+3.3
 3.6
 4.1
-4.4
+4.5
 
 2.5
 2.9
-3.2
-3.6
+3.3
+3.7
 
 12001 – 12500
 12501 – 13000
 13001 – 13500
 13501 – 14000
 
-11.2
+11.3
 11.7
-12.1
+12.2
 12.6
 
-9.8
+9.9
 10.3
-10.7
+10.8
 11.2
 
 8.5
-8.9
+9.0
 9.4
 9.9
 
-7.1
-7.6
-8.1
-8.6
+7.2
+7.7
+8.2
+8.7
 
 5.9
 6.4
@@ -9551,38 +9597,38 @@ CHF
 15501 – 16000
 
 13.0
-13.4
-13.9
-14.4
+13.5
+14.0
+14.5
 
-11.6
+11.7
 12.1
-12.5
+12.6
 13.0
 
-10.3
+10.4
 10.8
-11.2
+11.3
 11.7
 
 9.1
-9.5
+9.6
 10.0
-10.4
+10.5
 
 7.9
-8.3
+8.4
 8.8
-9.2
+9.3
 
 6.7
 7.2
-7.6
+7.7
 8.1
 
 5.6
-6.0
-6.5
+6.1
+6.6
 7.0
 
 16001 – 16500
@@ -9591,38 +9637,38 @@ CHF
 17501 – 18000
 
 14.9
-15.3
-15.7
-16.1
+15.4
+15.8
+16.2
 
-13.5
+13.6
 14.0
-14.4
+14.5
 14.9
 
-12.1
-12.6
-13.1
+12.2
+12.7
+13.2
 13.6
 
 10.9
-11.3
-11.8
-12.3
+11.4
+11.9
+12.4
 
 9.7
-10.1
+10.2
 10.6
 11.1
 
-8.5
+8.6
 9.0
-9.4
+9.5
 9.9
 
-7.4
+7.5
 7.9
-8.3
+8.4
 8.8
 
 18001 – 18500
@@ -9630,40 +9676,40 @@ CHF
 19001 – 19500
 19501 – 20000
 
-16.5
-16.8
+16.6
+16.9
 17.2
-17.5
+17.6
 
 15.3
-15.6
-16.0
+15.7
+16.1
 16.4
 
-14.0
-14.4
-14.8
-15.2
+14.1
+14.5
+14.9
+15.3
 
 12.8
-13.2
+13.3
 13.7
 14.1
 
 11.6
-12.0
+12.1
 12.5
-12.9
+13.0
 
-10.3
-10.8
-11.3
+10.4
+10.9
+11.4
 11.8
 
-9.2
+9.3
 9.7
-10.1
-10.6
+10.2
+10.7
 
 20001 – 20500
 20501 – 21000
@@ -9673,7 +9719,7 @@ CHF
 17.8
 18.1
 18.4
-18.6
+18.7
 
 16.7
 17.0
@@ -9682,25 +9728,25 @@ CHF
 
 15.6
 15.9
-16.2
-16.5
+16.3
+16.6
 
-14.4
-14.8
+14.5
+14.9
 15.2
 15.5
 
-13.3
-13.7
-14.1
+13.4
+13.8
+14.2
 14.5
 
-12.2
-12.6
-13.0
-13.4
+12.3
+12.7
+13.1
+13.5
 
-11.1
+11.2
 11.6
 12.0
 12.4
@@ -9710,40 +9756,40 @@ CHF
 23001 – 23500
 23501 – 24000
 
-18.9
+19.0
 19.2
-19.4
-19.6
+19.5
+19.7
 
 17.9
-18.1
-18.4
+18.2
+18.5
 18.7
 
-16.8
-17.1
-17.4
+16.9
+17.2
+17.5
 17.7
 
-15.8
-16.1
-16.4
-16.7
+15.9
+16.2
+16.5
+16.8
 
 14.8
-15.1
-15.4
-15.7
+15.2
+15.5
+15.8
 
 13.8
-14.1
+14.2
 14.5
 14.8
 
 12.8
-13.1
+13.2
 13.5
-13.8
+13.9
 
 39
 
@@ -9791,7 +9837,7 @@ CHF
 
 40
 
-Ausgabe 2016
+Ausgabe 2017
 
 %
 
@@ -9827,26 +9873,26 @@ CHF
 19.9
 20.1
 20.3
-20.5
+20.6
 
-18.9
-19.1
+19.0
+19.2
 19.4
 19.6
 
-17.9
-18.2
-18.4
+18.0
+18.3
+18.5
 18.7
 
-17.0
+17.1
 17.3
-17.5
+17.6
 17.8
 
-16.0
-16.3
-16.6
+16.1
+16.4
+16.7
 16.9
 
 15.1
@@ -9854,7 +9900,7 @@ CHF
 15.7
 16.0
 
-14.1
+14.2
 14.5
 14.8
 15.1
@@ -9866,37 +9912,37 @@ CHF
 
 20.7
 20.9
-21.0
-21.2
+21.1
+21.3
 
-19.8
-20.0
-20.2
+19.9
+20.1
+20.3
 20.4
 
-18.9
-19.1
-19.3
-19.5
+19.0
+19.2
+19.4
+19.6
 
-18.0
+18.1
 18.3
 18.5
-18.7
+18.8
 
-17.1
+17.2
 17.4
-17.6
+17.7
 17.9
 
 16.3
-16.5
+16.6
 16.8
-17.0
+17.1
 
 15.4
 15.7
-15.9
+16.0
 16.2
 
 28001 – 28500
@@ -9905,39 +9951,39 @@ CHF
 29501 – 30000
 
 21.4
-21.5
+21.6
 21.7
-21.8
+21.9
 
-20.5
-20.7
-20.9
+20.6
+20.8
 21.0
+21.1
 
-19.7
-19.9
-20.1
+19.8
+20.0
+20.2
 20.3
 
-18.9
-19.1
-19.3
+19.0
+19.2
+19.4
 19.5
 
 18.1
-18.3
-18.5
-18.7
+18.4
+18.6
+18.8
 
 17.3
-17.5
-17.7
-17.9
+17.6
+17.8
+18.0
 
-16.4
+16.5
 16.7
-16.9
-17.1
+17.0
+17.2
 
 30001 – 35000
 35001 – 40000
@@ -9945,143 +9991,143 @@ CHF
 45001 – 50000
 
 22.6
-23.7
+23.8
 24.7
 25.4
 
-21.8
-23.1
-24.1
+21.9
+23.2
+24.2
 24.9
 
-21.1
+21.2
 22.5
-23.5
+23.6
 24.4
 
-20.4
-21.8
+20.5
+21.9
 23.0
 23.9
 
-19.7
-21.2
-22.4
+19.8
+21.3
+22.5
 23.4
 
 19.0
 20.6
-21.8
+21.9
 22.9
 
 18.3
-19.9
+20.0
 21.3
-22.3
+22.4
 
 50001 – 55000
 55001 – 60000
 60001 – 65000
 65001 – 70000
 
-25.9
-26.4
-26.8
-27.2
-
-25.5
 26.0
-26.4
+26.5
 26.9
+27.3
 
-25.0
 25.6
 26.1
 26.5
+26.9
 
-24.6
-25.2
+25.1
 25.7
 26.1
+26.6
 
-24.1
-24.8
+24.7
 25.3
+25.8
+26.2
+
+24.2
+24.8
+25.4
 25.8
 
 23.7
-24.3
-24.9
-25.4
-
-23.2
-23.9
-24.5
+24.4
 25.0
+25.5
+
+23.3
+24.0
+24.6
+25.1
 
 70001 – 75000
 75001 – 80000
 80001 – 85000
 85001 – 90000
 
-27.6
+27.7
+28.0
+28.2
+28.5
+
+27.3
+27.7
 27.9
 28.2
-28.4
 
-27.2
+27.0
+27.3
 27.6
 27.9
-28.1
 
-26.9
-27.3
-27.6
-27.8
-
-26.6
-26.9
-27.3
-27.6
-
-26.2
 26.6
 27.0
 27.3
+27.6
 
-25.9
 26.3
 26.7
-27.0
+27.1
+27.4
 
-25.5
 26.0
 26.4
-26.7
+26.8
+27.1
+
+25.6
+26.1
+26.5
+26.8
 
 90001 – 95000
 95001 – 100000
 
-28.5
 28.6
+28.7
 
 28.3
-28.4
+28.5
 
-28.0
+28.1
 28.2
 
-27.7
-27.9
+27.8
+28.0
 
+27.6
+27.8
+
+27.3
 27.5
-27.7
 
-27.2
-27.4
-
-27.0
-27.2
+27.1
+27.3
 
 41
 
@@ -10129,7 +10175,7 @@ CHF
 
 42
 
-Ausgabe 2016
+Ausgabe 2017
 
 %
 
@@ -10362,11 +10408,11 @@ CHF
 
 2
 3
-3
+5
 5
 
 0.3
-0.3
+0.4
 0.4
 
 2
@@ -10404,12 +10450,12 @@ CHF
 1501 – 1550
 1551 – 1600
 
-11
+12
 13
 15
 17
 
-0.8
+0.9
 0.9
 1.0
 1.1
@@ -10459,7 +10505,7 @@ und Nebenleistungen)
 
 44
 
-Ausgabe 2016
+Ausgabe 2017
 Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
 Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
 wird auch angewandt bei eingetragenen Partnerschaften.
@@ -10521,12 +10567,12 @@ CHF
 
 19
 23
-25
+27
 28
 
 1.2
 1.4
-1.5
+1.6
 1.6
 
 3
@@ -10581,12 +10627,12 @@ CHF
 
 12
 15
-15
+17
 17
 
 0.7
 0.8
-0.8
+0.9
 0.9
 
 2
@@ -10789,12 +10835,12 @@ CHF
 2751 – 2800
 
 91
-93
+96
 98
 102
 
 3.5
-3.5
+3.6
 3.6
 3.7
 
@@ -10924,7 +10970,7 @@ und Nebenleistungen)
 
 46
 
-Ausgabe 2016
+Ausgabe 2017
 Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
 Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
 wird auch angewandt bei eingetragenen Partnerschaften.
@@ -11070,20 +11116,20 @@ CHF
 148
 153
 159
-162
+165
 
 4.6
 4.7
 4.8
-4.8
+4.9
 
 106
-108
+111
 113
 118
 
 3.3
-3.3
+3.4
 3.4
 3.5
 
@@ -11098,12 +11144,12 @@ CHF
 2.5
 
 41
-42
+45
 46
 50
 
 1.3
-1.3
+1.4
 1.4
 1.5
 
@@ -11155,30 +11201,30 @@ CHF
 123
 128
 133
-135
+139
 
 3.6
 3.7
 3.8
-3.8
+3.9
 
 89
-90
+93
 95
 100
 
 2.6
-2.6
+2.7
 2.7
 2.8
 
 54
-59
+62
 63
 67
 
 1.6
-1.7
+1.8
 1.8
 1.9
 
@@ -11217,12 +11263,12 @@ CHF
 3701 – 3750
 3751 – 3800
 
-188
+192
 194
 201
 207
 
-5.2
+5.3
 5.3
 5.4
 5.5
@@ -11238,21 +11284,21 @@ CHF
 4.2
 
 105
-106
+110
 111
 117
 
 2.9
-2.9
+3.0
 3.0
 3.1
 
-68
+72
 73
 78
 83
 
-1.9
+2.0
 2.0
 2.1
 2.2
@@ -11293,33 +11339,33 @@ CHF
 3951 – 4000
 
 214
-217
-223
+220
+227
 230
 
 5.6
-5.6
 5.7
 5.8
+5.8
 
-160
+164
 166
 172
-174
+178
 
-4.2
+4.3
 4.3
 4.4
-4.4
+4.5
 
 122
 127
-129
+133
 135
 
 3.2
 3.3
-3.3
+3.4
 3.4
 
 87
@@ -11379,12 +11425,12 @@ CHF
 
 181
 187
-189
+193
 196
 
 4.5
 4.6
-4.6
+4.7
 4.7
 
 140
@@ -11410,12 +11456,12 @@ CHF
 68
 73
 78
-79
+83
 
 1.7
 1.8
 1.9
-1.9
+2.0
 
 40
 40
@@ -11443,33 +11489,33 @@ CHF
 4351 – 4400
 
 266
-269
+273
 276
 284
 
 6.3
-6.3
+6.4
 6.4
 6.5
 
 202
 209
-211
+216
 218
 
 4.8
 4.9
-4.9
+5.0
 5.0
 
 160
 166
-168
+173
 175
 
 3.8
 3.9
-3.9
+4.0
 4.0
 
 118
@@ -11522,7 +11568,7 @@ und Nebenleistungen)
 
 48
 
-Ausgabe 2016
+Ausgabe 2017
 Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
 Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
 wird auch angewandt bei eingetragenen Partnerschaften.
@@ -11592,13 +11638,13 @@ CHF
 
 292
 299
-303
-311
+307
+315
 
 6.6
 6.7
-6.7
 6.8
+6.9
 
 225
 232
@@ -11620,12 +11666,12 @@ CHF
 4.2
 4.3
 
-137
+141
 143
 149
 155
 
-3.1
+3.2
 3.2
 3.3
 3.4
@@ -11640,15 +11686,15 @@ CHF
 2.4
 2.5
 
-66
+70
 71
 76
-77
+82
 
-1.5
+1.6
 1.6
 1.7
-1.7
+1.8
 
 35
 40
@@ -11677,20 +11723,20 @@ CHF
 
 254
 261
-264
-272
+269
+276
 
 5.5
 5.6
-5.6
 5.7
+5.8
 
-198
+203
 205
 212
 219
 
-4.3
+4.4
 4.4
 4.5
 4.6
@@ -11717,12 +11763,12 @@ CHF
 
 83
 88
-89
+94
 95
 
 1.8
 1.9
-1.9
+2.0
 2.0
 
 50
@@ -11742,13 +11788,13 @@ CHF
 
 352
 360
-364
-373
+369
+378
 
 7.3
 7.4
-7.4
 7.5
+7.6
 
 279
 287
@@ -11763,12 +11809,12 @@ CHF
 221
 229
 236
-238
+243
 
 4.6
 4.7
 4.8
-4.8
+4.9
 
 178
 185
@@ -11801,12 +11847,12 @@ CHF
 2.3
 
 67
-68
+73
 73
 79
 
 1.4
-1.4
+1.5
 1.5
 1.6
 
@@ -11818,20 +11864,20 @@ CHF
 381
 390
 399
-403
+408
 
 7.6
 7.7
 7.8
-7.8
+7.9
 
-306
-314
+311
+319
 322
 331
 
-6.1
 6.2
+6.3
 6.3
 6.4
 
@@ -11890,12 +11936,12 @@ CHF
 5301 – 5350
 5351 – 5400
 
-412
+418
 422
 431
 440
 
-7.9
+8.0
 8.0
 8.1
 8.2
@@ -11903,40 +11949,40 @@ CHF
 339
 348
 356
-360
+365
 
 6.5
 6.6
 6.7
-6.7
+6.8
 
-266
-274
+271
+279
 282
 290
 
-5.1
 5.2
+5.3
 5.3
 5.4
 
-219
+224
 226
 234
-236
+241
 
-4.2
+4.3
 4.3
 4.4
-4.4
+4.5
 
 177
-179
+184
 186
 193
 
 3.4
-3.4
+3.5
 3.5
 3.6
 
@@ -11951,12 +11997,12 @@ CHF
 2.8
 
 99
-100
+105
 106
 112
 
 1.9
-1.9
+2.0
 2.0
 2.1
 
@@ -11965,45 +12011,45 @@ CHF
 5501 – 5550
 5551 – 5600
 
-444
+450
 454
-458
+464
 468
 
-8.2
 8.3
 8.3
 8.4
+8.4
 
-368
+374
 377
-381
+386
 390
 
-6.8
 6.9
 6.9
 7.0
+7.0
 
 298
-301
+306
 309
 317
 
 5.5
-5.5
+5.6
 5.6
 5.7
 
 244
-246
+251
 254
-256
+262
 
 4.5
-4.5
 4.6
 4.6
+4.7
 
 195
 202
@@ -12040,54 +12086,54 @@ CHF
 5701 – 5750
 5751 – 5800
 
-472
+478
 482
-486
+492
 496
 
-8.4
 8.5
 8.5
 8.6
+8.6
 
 399
-402
+408
 412
-415
+421
 
-7.1
 7.1
 7.2
 7.2
+7.3
 
-320
+326
 329
 337
-340
+346
 
-5.7
+5.8
 5.8
 5.9
-5.9
+6.0
 
 264
-266
+272
 274
-277
+282
 
-4.7
 4.7
 4.8
 4.8
+4.9
 
-213
+219
 221
-223
+229
 231
 
-3.8
 3.9
 3.9
+4.0
 4.0
 
 174
@@ -12120,7 +12166,7 @@ und Nebenleistungen)
 
 50
 
-Ausgabe 2016
+Ausgabe 2017
 Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
 Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
 wird auch angewandt bei eingetragenen Partnerschaften.
@@ -12188,72 +12234,72 @@ CHF
 5901 – 5950
 5951 – 6000
 
-500
+506
 511
 521
 525
 
-8.6
+8.7
 8.7
 8.8
 8.8
 
 425
 434
-438
+444
 448
 
 7.3
 7.4
-7.4
+7.5
 7.5
 
 349
 358
-361
+367
 370
 
 6.0
 6.1
-6.1
+6.2
 6.2
 
 285
-287
+293
 296
 298
 
 4.9
-4.9
+5.0
 5.0
 5.0
 
-233
+238
 240
 248
 250
 
-4.0
+4.1
 4.1
 4.2
 4.2
 
-186
+192
 193
 201
 203
 
-3.2
+3.3
 3.3
 3.4
 3.4
 
-145
+151
 152
 154
 161
 
-2.5
+2.6
 2.6
 2.6
 2.7
@@ -12264,34 +12310,34 @@ CHF
 6151 – 6200
 
 536
-540
+546
 551
-555
+561
 
-8.9
 8.9
 9.0
 9.0
+9.1
 
-451
+457
 461
 471
 475
 
-7.5
+7.6
 7.6
 7.7
 7.7
 
-373
+379
 382
 392
-395
+401
 
-6.2
+6.3
 6.3
 6.4
-6.4
+6.5
 
 307
 309
@@ -12313,24 +12359,24 @@ CHF
 4.4
 4.4
 
-204
+210
 212
-214
+220
 222
 
-3.4
 3.5
 3.5
+3.6
 3.6
 
 162
 170
-171
+177
 179
 
 2.7
 2.8
-2.8
+2.9
 2.9
 
 6201 – 6250
@@ -12339,33 +12385,33 @@ CHF
 6351 – 6400
 
 566
-571
+577
 581
-586
+592
 
 9.1
-9.1
 9.2
 9.2
+9.3
 
 485
-489
+495
 499
-503
+510
 
 7.8
-7.8
 7.9
 7.9
+8.0
 
 404
 414
-417
+423
 427
 
 6.5
 6.6
-6.6
+6.7
 6.7
 
 329
@@ -12400,12 +12446,12 @@ CHF
 
 180
 188
-189
+196
 197
 
 2.9
 3.0
-3.0
+3.1
 3.1
 
 6401 – 6450
@@ -12414,34 +12460,34 @@ CHF
 6551 – 6600
 
 597
-602
+608
 613
-618
+624
 
 9.3
-9.3
 9.4
 9.4
+9.5
 
 514
-518
+524
 528
 539
 
 8.0
-8.0
+8.1
 8.1
 8.2
 
-430
+436
 440
 450
-453
+460
 
-6.7
+6.8
 6.8
 6.9
-6.9
+7.0
 
 353
 362
@@ -12453,14 +12499,14 @@ CHF
 5.7
 5.7
 
-295
+301
 304
-306
+313
 315
 
-4.6
 4.7
 4.7
+4.8
 4.8
 
 250
@@ -12489,14 +12535,14 @@ CHF
 6751 – 6800
 
 629
-634
+640
 645
-650
+657
 
 9.5
-9.5
 9.6
 9.6
+9.7
 
 543
 554
@@ -12509,31 +12555,31 @@ CHF
 8.4
 
 463
-467
+473
 477
 487
 
 7.0
-7.0
+7.1
 7.1
 7.2
 
 384
-387
+393
 396
 406
 
 5.8
-5.8
+5.9
 5.9
 6.0
 
-318
+324
 327
 329
 338
 
-4.8
+4.9
 4.9
 4.9
 5.0
@@ -12564,23 +12610,23 @@ CHF
 6951 – 7000
 
 662
-666
+673
 678
-683
+690
 
-9.7
 9.7
 9.8
 9.8
+9.9
 
-573
+580
 584
-588
+595
 599
 
-8.4
 8.5
 8.5
+8.6
 8.6
 
 491
@@ -12595,23 +12641,23 @@ CHF
 
 409
 419
-422
+429
 432
 
 6.0
 6.1
-6.1
+6.2
 6.2
 
 341
 350
 353
-355
+362
 
 5.0
 5.1
 5.1
-5.1
+5.2
 
 293
 295
@@ -12624,14 +12670,14 @@ CHF
 4.4
 
 238
-240
+247
 249
-251
+258
 
 3.5
-3.5
 3.6
 3.6
+3.7
 
 7001 – 7050
 7051 – 7100
@@ -12639,74 +12685,74 @@ CHF
 7151 – 7200
 
 695
-700
+707
 712
-717
+724
 
-9.9
 9.9
 10.0
 10.0
+10.1
 
-604
+611
 615
-619
+627
 631
 
-8.6
 8.7
 8.7
 8.8
+8.8
 
-519
+526
 530
-534
+541
 545
 
-7.4
 7.5
 7.5
 7.6
+7.6
 
 442
-445
+452
 456
-459
+466
 
 6.3
-6.3
 6.4
 6.4
+6.5
 
 365
 374
 377
-380
+387
 
 5.2
 5.3
 5.3
-5.3
+5.4
 
 316
 318
-320
+327
 330
 
 4.5
 4.5
-4.5
+4.6
 4.6
 
 259
 268
 270
-272
+279
 
 3.7
 3.8
 3.8
-3.8
+3.9
 
 51
 
@@ -12718,7 +12764,7 @@ und Nebenleistungen)
 
 52
 
-Ausgabe 2016
+Ausgabe 2017
 Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
 Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
 wird auch angewandt bei eingetragenen Partnerschaften.
@@ -12787,12 +12833,12 @@ CHF
 7351 – 7400
 
 729
-734
+742
 747
 752
 
 10.1
-10.1
+10.2
 10.2
 10.2
 
@@ -12829,105 +12875,105 @@ CHF
 390
 400
 402
-405
+413
 
 5.4
 5.5
 5.5
-5.5
+5.6
 
-332
+339
 341
 344
 354
 
-4.6
+4.7
 4.7
 4.7
 4.8
 
 281
-283
+291
 293
-295
+302
 
 3.9
-3.9
 4.0
 4.0
+4.1
 
 7401 – 7450
 7451 – 7500
 7501 – 7550
 7551 – 7600
 
-757
+764
 769
-775
+782
 787
 
-10.2
 10.3
 10.3
 10.4
+10.4
 
-668
+675
 680
 692
 696
 
-9.0
+9.1
 9.1
 9.2
 9.2
 
 586
-590
+598
 602
-606
+613
 
-7.9
 7.9
 8.0
 8.0
+8.1
 
-497
+504
 508
-511
+519
 522
 
-6.7
 6.8
 6.8
+6.9
 6.9
 
 415
 426
-428
+436
 439
 
 5.6
 5.7
-5.7
+5.8
 5.8
 
 356
-358
+366
 368
-371
+378
 
 4.8
-4.8
 4.9
 4.9
+5.0
 
 304
-306
+313
 316
 318
 
 4.1
-4.1
+4.2
 4.2
 4.2
 
@@ -12936,35 +12982,35 @@ CHF
 7701 – 7750
 7751 – 7800
 
-793
+800
 805
-811
+818
 824
 
-10.4
 10.5
 10.5
 10.6
+10.6
 
-701
+709
 713
 726
 730
 
-9.2
+9.3
 9.3
 9.4
 9.4
 
 617
-621
+629
 633
-637
+645
 
 8.1
-8.1
 8.2
 8.2
+8.3
 
 533
 537
@@ -12976,23 +13022,23 @@ CHF
 7.1
 7.1
 
-442
+449
 452
 463
-466
+474
 
-5.8
+5.9
 5.9
 6.0
-6.0
+6.1
 
 381
-383
+391
 393
 396
 
 5.0
-5.0
+5.1
 5.1
 5.1
 
@@ -13012,52 +13058,52 @@ CHF
 7951 – 8000
 
 829
-834
+842
 847
-853
+861
 
-10.6
 10.6
 10.7
 10.7
+10.8
 
-735
+743
 748
-752
+760
 765
 
-9.4
 9.5
 9.5
 9.6
+9.6
 
 649
-653
+661
 665
 677
 
 8.3
-8.3
+8.4
 8.4
 8.5
 
 563
-567
+574
 578
-582
+590
 
 7.2
-7.2
 7.3
 7.3
+7.4
 
 477
-480
+488
 491
 502
 
 6.1
-6.1
+6.2
 6.2
 6.3
 
@@ -13071,14 +13117,14 @@ CHF
 5.3
 5.3
 
-344
+352
 354
-356
+364
 366
 
-4.4
 4.5
 4.5
+4.6
 4.6
 
 8001 – 8050
@@ -13087,23 +13133,23 @@ CHF
 8151 – 8200
 
 866
-872
+880
 885
-891
+899
 
-10.8
 10.8
 10.9
 10.9
+11.0
 
-770
+778
 783
-788
+796
 801
 
-9.6
 9.7
 9.7
+9.8
 9.8
 
 682
@@ -13117,23 +13163,23 @@ CHF
 8.7
 
 593
-597
+605
 609
 621
 
 7.4
-7.4
+7.5
 7.5
 7.6
 
 505
 516
-520
+528
 531
 
 6.3
 6.4
-6.4
+6.5
 6.5
 
 433
@@ -13149,12 +13195,12 @@ CHF
 369
 379
 381
-384
+392
 
 4.6
 4.7
 4.7
-4.7
+4.8
 
 8201 – 8250
 8251 – 8300
@@ -13162,21 +13208,21 @@ CHF
 8351 – 8400
 
 904
-910
+918
 924
-929
+938
 
-11.0
 11.0
 11.1
 11.1
+11.2
 
-806
+814
 819
 824
 837
 
-9.8
+9.9
 9.9
 9.9
 10.0
@@ -13201,22 +13247,22 @@ CHF
 7.7
 7.8
 
-534
+542
 546
-549
+557
 561
 
-6.5
 6.6
 6.6
 6.7
+6.7
 
-452
+460
 463
 466
 477
 
-5.5
+5.6
 5.6
 5.6
 5.7
@@ -13238,42 +13284,42 @@ CHF
 
 943
 949
-954
+963
 968
 
 11.2
 11.2
-11.2
+11.3
 11.3
 
 842
-847
+855
 861
-866
+874
 
 10.0
-10.0
 10.1
 10.1
+10.2
 
 749
 762
 767
-771
+780
 
 8.9
 9.0
 9.0
-9.0
+9.1
 
 657
 669
-673
+682
 686
 
 7.8
 7.9
-7.9
+8.0
 8.0
 
 572
@@ -13288,12 +13334,12 @@ CHF
 
 480
 491
-494
+502
 505
 
 5.7
 5.8
-5.8
+5.9
 5.9
 
 421
@@ -13316,7 +13362,7 @@ und Nebenleistungen)
 
 54
 
-Ausgabe 2016
+Ausgabe 2017
 Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
 Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
 wird auch angewandt bei eingetragenen Partnerschaften.
@@ -13384,55 +13430,55 @@ CHF
 8701 – 8750
 8751 – 8800
 
-974
+983
 988
-994
+1003
 1009
 
-11.3
 11.4
 11.4
 11.5
+11.5
 
 879
-884
+893
 898
-903
+912
 
 10.2
-10.2
 10.3
 10.3
+10.4
 
 784
-789
+798
 802
-807
+816
 
-9.1
 9.1
 9.2
 9.2
+9.3
 
-690
+698
 702
-706
+715
 719
 
-8.0
 8.1
 8.1
 8.2
+8.2
 
 603
-607
+615
 619
-623
+631
 
 7.0
-7.0
 7.1
 7.1
+7.2
 
 517
 520
@@ -13444,14 +13490,14 @@ CHF
 6.1
 6.1
 
-439
+448
 451
-453
+462
 465
 
-5.1
 5.2
 5.2
+5.3
 5.3
 
 8801 – 8850
@@ -13460,71 +13506,71 @@ CHF
 8951 – 9000
 
 1014
-1020
+1029
 1035
-1041
+1050
 
 11.5
-11.5
 11.6
 11.6
+11.7
 
 917
-923
+931
 937
 942
 
 10.4
-10.4
+10.5
 10.5
 10.5
 
 820
-825
+834
 838
-843
+852
 
-9.3
 9.3
 9.4
 9.4
+9.5
 
-723
+732
 736
-740
+749
 753
 
-8.2
 8.3
 8.3
 8.4
+8.4
 
 635
-639
+647
 651
-655
+664
 
 7.2
-7.2
 7.3
 7.3
+7.4
 
 547
-550
+559
 562
-565
+574
 
-6.2
 6.2
 6.3
 6.3
+6.4
 
-467
+476
 479
 481
 493
 
-5.3
+5.4
 5.4
 5.4
 5.5
@@ -13535,72 +13581,72 @@ CHF
 9151 – 9200
 
 1055
-1061
+1070
 1076
 1082
 
 11.7
-11.7
+11.8
 11.8
 11.8
 
 956
 961
-967
+976
 981
 
 10.6
 10.6
-10.6
+10.7
 10.7
 
 857
-862
+871
 876
 880
 
 9.5
-9.5
+9.6
 9.6
 9.6
 
-758
+767
 771
-775
+784
 789
 
-8.4
 8.5
 8.5
 8.6
+8.6
 
 667
-671
+680
 684
-688
+697
 
 7.4
-7.4
 7.5
 7.5
+7.6
 
 577
-580
+589
 593
-596
+605
 
 6.4
-6.4
 6.5
 6.5
+6.6
 
 496
-499
+508
 511
 513
 
 5.5
-5.5
+5.6
 5.6
 5.6
 
@@ -13609,44 +13655,44 @@ CHF
 9301 – 9350
 9351 – 9400
 
-1088
+1097
 1103
-1109
+1119
 1125
 
-11.8
 11.9
 11.9
 12.0
+12.0
 
-987
+996
 1001
-1007
+1016
 1021
 
-10.7
 10.8
 10.8
 10.9
+10.9
 
-885
+894
 899
-904
+913
 918
 
-9.6
 9.7
 9.7
 9.8
+9.8
 
-793
+802
 806
-811
+820
 825
 
-8.6
 8.7
 8.7
+8.8
 8.8
 
 701
@@ -13671,12 +13717,12 @@ CHF
 
 525
 528
-531
+540
 543
 
 5.7
 5.7
-5.7
+5.8
 5.8
 
 9401 – 9450
@@ -13685,33 +13731,33 @@ CHF
 9551 – 9600
 
 1131
-1137
+1146
 1152
-1158
+1168
 
 12.0
-12.0
 12.1
 12.1
+12.2
 
 1027
-1032
+1042
 1047
-1053
+1062
 
-10.9
 10.9
 11.0
 11.0
+11.1
 
-923
+933
 938
-942
+952
 957
 
-9.8
 9.9
 9.9
+10.0
 10.0
 
 829
@@ -13744,12 +13790,12 @@ CHF
 6.9
 7.0
 
-546
+556
 559
 571
 574
 
-5.8
+5.9
 5.9
 6.0
 6.0
@@ -13761,43 +13807,43 @@ CHF
 
 1174
 1180
-1186
+1196
 1202
 
 12.2
 12.2
-12.2
+12.3
 12.3
 
 1068
-1073
+1083
 1089
-1094
+1104
 
-11.1
 11.1
 11.2
 11.2
+11.3
 
-962
+972
 977
-982
+991
 997
 
-10.0
 10.1
 10.1
 10.2
+10.2
 
 866
-870
+880
 884
-889
+899
 
 9.0
-9.0
 9.1
 9.1
+9.2
 
 770
 783
@@ -13811,68 +13857,68 @@ CHF
 
 673
 686
-690
+700
 703
 
 7.0
 7.1
-7.1
+7.2
 7.2
 
 587
 590
 602
-606
+615
 
 6.1
 6.1
 6.2
-6.2
+6.3
 
 9801 – 9850
 9851 – 9900
 9901 – 9950
 9951 – 10000
 
-1208
+1218
 1224
-1230
+1240
 1246
 
-12.3
 12.4
 12.4
+12.5
 12.5
 
 1110
 1115
-1121
+1131
 1137
 
 11.3
 11.3
-11.3
+11.4
 11.4
 
-1002
+1011
 1017
 1022
-1027
+1037
 
-10.2
 10.3
 10.3
 10.3
+10.4
 
 903
-908
+918
 923
-927
+937
 
 9.2
-9.2
 9.3
 9.3
+9.4
 
 805
 819
@@ -13884,25 +13930,25 @@ CHF
 8.3
 8.4
 
-707
+717
 720
-724
+734
 738
 
-7.2
 7.3
 7.3
+7.4
 7.4
 
 618
 622
 635
-638
+648
 
 6.3
 6.3
 6.4
-6.4
+6.5
 
 55
 
@@ -13950,7 +13996,7 @@ CHF
 
 56
 
-Ausgabe 2016
+Ausgabe 2017
 
 %
 
@@ -13984,32 +14030,32 @@ CHF
 11501 – 12000
 
 12.7
-13.1
-13.5
+13.2
+13.6
 14.0
 
-11.6
-12.0
+11.7
+12.1
 12.5
 12.9
 
 10.6
-11.0
-11.4
+11.1
+11.5
 11.9
 
 9.6
-10.0
+10.1
 10.5
-10.9
+11.0
 
 8.6
 9.1
-9.5
+9.6
 10.0
 
 7.7
-8.1
+8.2
 8.6
 9.1
 
@@ -14023,37 +14069,37 @@ CHF
 13001 – 13500
 13501 – 14000
 
-14.4
+14.5
 14.9
-15.3
-15.7
+15.4
+15.8
 
-13.3
-13.8
-14.3
+13.4
+13.9
+14.4
 14.8
 
-12.3
+12.4
 12.8
 13.3
 13.8
 
-11.3
+11.4
 11.8
 12.3
-12.7
+12.8
 
-10.4
+10.5
 10.9
-11.3
+11.4
 11.8
 
 9.5
 10.0
-10.4
+10.5
 10.9
 
-8.6
+8.7
 9.1
 9.6
 10.0
@@ -14063,40 +14109,40 @@ CHF
 15001 – 15500
 15501 – 16000
 
-16.1
-16.5
-16.8
+16.2
+16.6
+16.9
 17.2
 
 15.2
 15.6
 16.0
-16.3
+16.4
 
+14.3
+14.7
+15.1
+15.5
+
+13.3
+13.8
 14.2
 14.6
-15.1
-15.4
 
-13.2
-13.7
-14.1
-14.6
-
-12.2
-12.7
-13.2
+12.3
+12.8
+13.3
 13.7
 
-11.3
+11.4
 11.8
 12.3
 12.8
 
-10.4
-10.9
+10.5
+11.0
 11.4
-11.8
+11.9
 
 16001 – 16500
 16501 – 17000
@@ -14104,39 +14150,39 @@ CHF
 17501 – 18000
 
 17.5
-17.8
+17.9
 18.1
 18.4
 
-16.6
+16.7
 17.0
 17.3
-17.6
+17.7
 
-15.8
+15.9
 16.2
 16.5
-16.8
+16.9
 
 15.0
-15.3
+15.4
 15.7
-16.0
+16.1
 
 14.1
-14.5
+14.6
 14.9
-15.2
+15.3
 
-13.2
+13.3
 13.7
 14.1
-14.4
+14.5
 
-12.3
+12.4
 12.8
-13.2
-13.6
+13.3
+13.7
 
 18001 – 18500
 18501 – 19000
@@ -14144,19 +14190,19 @@ CHF
 19501 – 20000
 
 18.7
-18.9
+19.0
 19.2
-19.4
+19.5
 
-17.9
-18.2
-18.4
-18.7
-
-17.1
-17.4
-17.7
 18.0
+18.2
+18.5
+18.8
+
+17.2
+17.5
+17.8
+18.1
 
 16.4
 16.7
@@ -14164,59 +14210,59 @@ CHF
 17.3
 
 15.6
-15.9
-16.2
+16.0
+16.3
 16.6
 
+14.9
+15.2
+15.6
+15.9
+
+14.1
+14.5
 14.8
 15.2
-15.5
-15.8
-
-14.0
-14.4
-14.8
-15.1
 
 20001 – 20500
 20501 – 21000
 21001 – 21500
 21501 – 22000
 
-19.6
+19.7
 19.9
 20.1
 20.3
 
 19.0
-19.2
-19.4
-19.6
+19.3
+19.5
+19.7
 
 18.3
-18.5
+18.6
 18.8
-19.0
+19.1
 
 17.6
-17.8
-18.1
+17.9
+18.2
 18.4
 
 16.9
 17.2
 17.5
-17.7
+17.8
 
 16.2
 16.5
 16.8
 17.1
 
-15.4
+15.5
 15.8
-16.1
-16.4
+16.2
+16.5
 
 22001 – 22500
 22501 – 23000
@@ -14225,38 +14271,38 @@ CHF
 
 20.5
 20.7
-20.8
-21.0
+20.9
+21.1
 
 19.9
 20.1
 20.3
-20.4
+20.5
 
-19.2
+19.3
 19.5
 19.7
 19.9
 
-18.6
-18.8
+18.7
+18.9
 19.1
 19.3
 
 18.0
-18.2
+18.3
 18.5
-18.7
+18.8
 
-17.3
-17.6
+17.4
+17.7
 17.9
-18.1
+18.2
 
 16.7
 17.0
-17.2
-17.5
+17.3
+17.6
 
 57
 
@@ -14304,7 +14350,7 @@ CHF
 
 58
 
-Ausgabe 2016
+Ausgabe 2017
 
 %
 
@@ -14337,74 +14383,74 @@ CHF
 25001 – 25500
 25501 – 26000
 
-21.2
 21.3
-21.5
+21.4
+21.6
 21.7
 
-20.6
-20.8
+20.7
+20.9
 21.0
-21.1
+21.2
 
 20.1
-20.2
-20.4
-20.6
+20.3
+20.5
+20.7
 
-19.5
-19.7
+19.6
+19.8
 19.9
 20.1
 
-18.9
-19.1
-19.3
-19.5
+19.0
+19.2
+19.4
+19.6
 
-18.3
+18.4
 18.6
 18.8
-19.0
+19.1
 
 17.8
-18.0
-18.2
-18.4
+18.1
+18.3
+18.5
 
 26001 – 26500
 26501 – 27000
 27001 – 27500
 27501 – 28000
 
-21.8
 21.9
-22.1
+22.0
 22.2
+22.3
 
-21.3
 21.4
-21.6
+21.5
 21.7
+21.8
 
 20.8
-20.9
-21.1
+21.0
+21.2
 21.3
 
 20.3
-20.4
-20.6
+20.5
+20.7
 20.8
 
-19.7
-19.9
-20.1
+19.8
+20.0
+20.2
 20.3
 
-19.2
-19.4
-19.6
+19.3
+19.5
+19.7
 19.8
 
 18.7
@@ -14418,38 +14464,38 @@ CHF
 29501 – 30000
 
 22.4
-22.5
 22.6
+22.7
 22.8
 
 21.9
-22.0
+22.1
 22.2
-22.3
+22.4
 
-21.4
 21.5
-21.7
+21.6
 21.8
+21.9
 
-20.9
+21.0
 21.1
-21.2
+21.3
 21.4
 
-20.4
-20.6
+20.5
+20.7
 20.8
-20.9
+21.0
 
-19.9
-20.1
+20.0
+20.2
 20.3
-20.4
+20.5
 
-19.4
-19.6
-19.8
+19.5
+19.7
+19.9
 20.0
 
 30001 – 35000
@@ -14457,39 +14503,39 @@ CHF
 40001 – 45000
 45001 – 50000
 
-23.4
-24.4
+23.5
+24.5
 25.2
-25.8
+25.9
 
-23.0
-24.0
-24.8
-25.5
+23.1
+24.1
+24.9
+25.6
 
 22.6
 23.7
-24.5
-25.2
-
-22.1
-23.3
-24.2
-24.9
-
-21.7
-22.9
-23.9
 24.6
+25.3
+
+22.2
+23.4
+24.3
+25.0
+
+21.8
+23.0
+24.0
+24.7
 
 21.3
 22.6
 23.6
 24.4
 
-20.8
-22.2
-23.2
+20.9
+22.3
+23.3
 24.1
 
 50001 – 55000
@@ -14497,39 +14543,39 @@ CHF
 60001 – 65000
 65001 – 70000
 
+26.4
+26.8
+27.2
+27.6
+
+26.1
+26.6
+27.0
+27.4
+
+25.9
 26.3
-26.7
-27.1
-27.5
+26.8
+27.2
 
-26.0
+25.6
+26.1
 26.5
-26.9
-27.3
-
-25.8
-26.2
-26.7
-27.1
-
-25.5
-26.0
-26.5
-26.9
+27.0
 
 25.3
-25.8
-26.2
-26.7
+25.9
+26.3
+26.8
 
-25.0
-25.5
-26.0
+25.1
+25.6
+26.1
 26.5
 
-24.7
-25.3
-25.8
+24.8
+25.4
+25.9
 26.3
 
 70001 – 75000
@@ -14537,63 +14583,63 @@ CHF
 80001 – 85000
 85001 – 90000
 
+27.9
+28.2
+28.4
+28.6
+
+27.7
+28.0
+28.3
+28.4
+
+27.5
 27.8
 28.1
 28.3
-28.5
 
+27.3
 27.6
 27.9
-28.2
-28.3
+28.1
 
-27.4
-27.7
-28.0
-28.2
-
-27.2
-27.6
+27.1
+27.5
 27.8
 28.0
 
+26.9
+27.3
+27.6
+27.8
+
+26.8
 27.1
 27.4
 27.7
-27.9
-
-26.9
-27.2
-27.5
-27.8
-
-26.7
-27.0
-27.4
-27.6
 
 90001 – 95000
 95001 – 100000
 
+28.7
+28.8
+
 28.6
 28.7
 
-28.5
+28.4
 28.6
 
 28.3
-28.5
+28.4
 
 28.2
 28.3
 
-28.1
+28.0
 28.2
 
 27.9
-28.1
-
-27.8
 28.0
 
 59
@@ -14638,7 +14684,7 @@ CHF
 
 60
 
-Ausgabe 2016
+Ausgabe 2017
 
 %
 
@@ -14949,7 +14995,7 @@ CHF
 
 62
 
-Ausgabe 2016
+Ausgabe 2017
 
 %
 
@@ -15231,7 +15277,7 @@ und Nebenleistungen)
 
 64
 
-Ausgabe 2016
+Ausgabe 2017
 Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
 lebende und verwitwete steuerpflichtige Personen, die mit Kindern
 im gleichen Haushalt zusammen leben (Alleinerziehende).
@@ -15293,12 +15339,12 @@ CHF
 
 6
 6
-6
+9
 9
 
 0.2
 0.2
-0.2
+0.3
 0.3
 
 3
@@ -15616,12 +15662,12 @@ CHF
 4101 – 4150
 4151 – 4200
 
-52
+56
 57
 57
 62
 
-1.3
+1.4
 1.4
 1.4
 1.5
@@ -15682,12 +15728,12 @@ CHF
 4351 – 4400
 
 63
-64
+68
 69
 70
 
 1.5
-1.5
+1.6
 1.6
 1.6
 
@@ -15751,7 +15797,7 @@ und Nebenleistungen)
 
 66
 
-Ausgabe 2016
+Ausgabe 2017
 Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
 lebende und verwitwete steuerpflichtige Personen, die mit Kindern
 im gleichen Haushalt zusammen leben (Alleinerziehende).
@@ -15822,12 +15868,12 @@ CHF
 1.9
 
 30
-31
+35
 36
 36
 
 0.7
-0.7
+0.8
 0.8
 0.8
 
@@ -15941,12 +15987,12 @@ CHF
 4901 – 4950
 4951 – 5000
 
-101
+106
 107
 108
 119
 
-2.1
+2.2
 2.2
 2.2
 2.4
@@ -15964,12 +16010,12 @@ CHF
 9
 9
 9
-19
+24
 
 0.2
 0.2
 0.2
-0.4
+0.5
 
 4
 4
@@ -16008,12 +16054,12 @@ CHF
 
 125
 126
-128
+133
 134
 
 2.5
 2.5
-2.5
+2.6
 2.6
 
 60
@@ -16072,12 +16118,12 @@ CHF
 5351 – 5400
 
 135
-137
+142
 143
 145
 
 2.6
-2.6
+2.7
 2.7
 2.7
 
@@ -16139,12 +16185,12 @@ CHF
 151
 153
 160
-161
+167
 
 2.8
 2.8
 2.9
-2.9
+3.0
 
 86
 93
@@ -16271,7 +16317,7 @@ und Nebenleistungen)
 
 68
 
-Ausgabe 2016
+Ausgabe 2017
 Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
 lebende und verwitwete steuerpflichtige Personen, die mit Kindern
 im gleichen Haushalt zusammen leben (Alleinerziehende).
@@ -16463,33 +16509,33 @@ CHF
 
 224
 232
-234
+240
 242
 
 3.6
 3.7
-3.7
+3.8
 3.8
 
 155
 163
-164
+170
 172
 
 2.5
 2.6
-2.6
+2.7
 2.7
 
 93
-94
+100
 101
-102
+108
 
 1.5
-1.5
 1.6
 1.6
+1.7
 
 37
 50
@@ -16526,33 +16572,33 @@ CHF
 6501 – 6550
 6551 – 6600
 
-244
+250
 252
 261
 269
 
-3.8
+3.9
 3.9
 4.0
 4.1
 
-173
+179
 181
 189
 190
 
-2.7
+2.8
 2.8
 2.9
 2.9
 
 109
-116
+123
 123
 124
 
 1.7
-1.8
+1.9
 1.9
 1.9
 
@@ -16593,22 +16639,22 @@ CHF
 
 271
 280
-282
+289
 291
 
 4.1
 4.2
-4.2
+4.3
 4.3
 
 198
 200
-201
+208
 210
 
 3.0
 3.0
-3.0
+3.1
 3.1
 
 132
@@ -16657,21 +16703,21 @@ CHF
 6951 – 7000
 
 300
-302
+309
 311
 320
 
 4.4
-4.4
+4.5
 4.5
 4.6
 
-211
+218
 220
 221
 230
 
-3.1
+3.2
 3.2
 3.2
 3.3
@@ -16723,22 +16769,22 @@ CHF
 
 323
 332
-334
+342
 344
 
 4.6
 4.7
-4.7
+4.8
 4.8
 
 231
 240
-242
+249
 251
 
 3.3
 3.4
-3.4
+3.5
 3.5
 
 168
@@ -16791,7 +16837,7 @@ und Nebenleistungen)
 
 70
 
-Ausgabe 2016
+Ausgabe 2017
 Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
 lebende und verwitwete steuerpflichtige Personen, die mit Kindern
 im gleichen Haushalt zusammen leben (Alleinerziehende).
@@ -16852,14 +16898,14 @@ CHF
 7351 – 7400
 
 354
-356
+363
 366
-368
+376
 
 4.9
-4.9
 5.0
 5.0
+5.1
 
 260
 261
@@ -16873,12 +16919,12 @@ CHF
 
 187
 189
-190
+197
 199
 
 2.6
 2.6
-2.6
+2.7
 2.7
 
 122
@@ -16891,12 +16937,12 @@ CHF
 1.8
 1.8
 
-57
+65
 65
 65
 66
 
-0.8
+0.9
 0.9
 0.9
 0.9
@@ -16918,12 +16964,12 @@ CHF
 
 378
 388
-391
+398
 401
 
 5.1
 5.2
-5.2
+5.3
 5.3
 
 282
@@ -16946,12 +16992,12 @@ CHF
 2.8
 2.9
 
-133
+141
 142
 142
 151
 
-1.8
+1.9
 1.9
 1.9
 2.0
@@ -16981,22 +17027,22 @@ CHF
 7701 – 7750
 7751 – 7800
 
-404
+411
 414
 424
-427
+435
 
-5.3
+5.4
 5.4
 5.5
-5.5
+5.6
 
-297
+305
 307
 316
 318
 
-3.9
+4.0
 4.0
 4.1
 4.1
@@ -17048,22 +17094,22 @@ CHF
 
 438
 448
-451
+459
 462
 
 5.6
 5.7
-5.7
+5.8
 5.8
 
-320
+328
 330
-332
+340
 342
 
-4.1
 4.2
 4.2
+4.3
 4.3
 
 242
@@ -17086,12 +17132,12 @@ CHF
 2.3
 2.4
 
-101
+109
 110
 118
 127
 
-1.3
+1.4
 1.4
 1.5
 1.6
@@ -17114,12 +17160,12 @@ CHF
 473
 476
 487
-490
+498
 
 5.9
 5.9
 6.0
-6.0
+6.1
 
 345
 355
@@ -17162,12 +17208,12 @@ CHF
 1.7
 
 64
-64
+72
 73
 81
 
 0.8
-0.8
+0.9
 0.9
 1.0
 
@@ -17177,12 +17223,12 @@ CHF
 8351 – 8400
 
 501
-504
+513
 516
 527
 
 6.1
-6.1
+6.2
 6.2
 6.3
 
@@ -17197,31 +17243,31 @@ CHF
 4.7
 
 287
-289
+297
 299
-301
+309
 
 3.5
-3.5
 3.6
 3.6
+3.7
 
 213
 215
-216
+224
 226
 
 2.6
 2.6
-2.6
+2.7
 2.7
 
-139
+148
 148
 149
 159
 
-1.7
+1.8
 1.8
 1.8
 1.9
@@ -17243,31 +17289,31 @@ CHF
 
 530
 542
-545
+554
 557
 
 6.3
 6.4
-6.4
+6.5
 6.5
 
-395
+404
 406
 417
-420
+428
 
-4.7
+4.8
 4.8
 4.9
-4.9
+5.0
 
 311
-313
+322
 323
 325
 
 3.7
-3.7
+3.8
 3.8
 3.8
 
@@ -17284,12 +17330,12 @@ CHF
 160
 169
 170
-171
+180
 
 1.9
 2.0
 2.0
-2.0
+2.1
 
 101
 101
@@ -17311,7 +17357,7 @@ und Nebenleistungen)
 
 72
 
-Ausgabe 2016
+Ausgabe 2017
 Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
 lebende und verwitwete steuerpflichtige Personen, die mit Kindern
 im gleichen Haushalt zusammen leben (Alleinerziehende).
@@ -17371,14 +17417,14 @@ CHF
 8701 – 8750
 8751 – 8800
 
-560
+569
 572
-575
+584
 587
 
-6.5
 6.6
 6.6
+6.7
 6.7
 
 431
@@ -17393,12 +17439,12 @@ CHF
 
 336
 338
-340
+349
 351
 
 3.9
 3.9
-3.9
+4.0
 4.0
 
 250
@@ -17446,22 +17492,22 @@ CHF
 6.9
 6.9
 
-458
+467
 470
-473
+481
 484
 
-5.2
 5.3
 5.3
 5.4
+5.4
 
-353
+361
 363
 365
 376
 
-4.0
+4.1
 4.1
 4.1
 4.2
@@ -17469,21 +17515,21 @@ CHF
 273
 284
 285
-287
+296
 
 3.1
 3.2
 3.2
-3.2
+3.3
 
 202
 204
-205
+214
 215
 
 2.3
 2.3
-2.3
+2.4
 2.4
 
 132
@@ -17502,54 +17548,54 @@ CHF
 9151 – 9200
 
 631
-635
+644
 647
-651
+660
 
 7.0
-7.0
 7.1
 7.1
+7.2
 
 496
 499
 511
-513
+522
 
 5.5
 5.5
 5.6
-5.6
+5.7
 
 379
-381
+390
 392
-394
+403
 
 4.2
-4.2
 4.3
 4.3
+4.4
 
 297
-299
+308
 310
 311
 
 3.3
-3.3
+3.4
 3.4
 3.4
 
 216
 226
 228
-229
+238
 
 2.4
 2.5
 2.5
-2.5
+2.6
 
 153
 154
@@ -17577,22 +17623,22 @@ CHF
 7.4
 
 525
-528
+537
 540
-543
+553
 
 5.7
-5.7
 5.8
 5.8
+5.9
 
 405
-408
+417
 419
 421
 
 4.4
-4.4
+4.5
 4.5
 4.5
 
@@ -17607,12 +17653,12 @@ CHF
 3.6
 
 239
-241
+250
 251
 253
 
 2.6
-2.6
+2.7
 2.7
 2.7
 
@@ -17631,23 +17677,23 @@ CHF
 9501 – 9550
 9551 – 9600
 
-697
+706
 710
-714
+723
 727
 
-7.4
 7.5
 7.5
 7.6
+7.6
 
 556
-559
+568
 571
 584
 
 5.9
-5.9
+6.0
 6.0
 6.1
 
@@ -17696,34 +17742,34 @@ CHF
 9701 – 9750
 9751 – 9800
 
-731
+741
 744
 758
-762
+772
 
-7.6
+7.7
 7.7
 7.8
-7.8
+7.9
 
 587
 599
-602
+612
 615
 
 6.1
 6.2
-6.2
+6.3
 6.3
 
-452
+462
 464
-466
+476
 478
 
-4.7
 4.8
 4.8
+4.9
 4.9
 
 365
@@ -17736,14 +17782,14 @@ CHF
 3.9
 3.9
 
-279
+288
 290
-291
+301
 303
 
-2.9
 3.0
 3.0
+3.1
 3.1
 
 211
@@ -17762,54 +17808,54 @@ CHF
 9951 – 10000
 
 776
-780
+790
 794
-798
+807
 
-7.9
 7.9
 8.0
 8.0
+8.1
 
-618
+628
 632
-635
+645
 648
 
-6.3
 6.4
 6.4
 6.5
+6.5
 
-481
+491
 493
-496
+506
 508
 
-4.9
 5.0
 5.0
+5.1
 5.1
 
 393
 395
-397
+406
 408
 
 4.0
 4.0
-4.0
+4.1
 4.1
 
 304
 316
 317
-319
+329
 
 3.1
 3.2
 3.2
-3.2
+3.3
 
 225
 227
@@ -17863,7 +17909,7 @@ CHF
 
 74
 
-Ausgabe 2016
+Ausgabe 2017
 
 %
 
@@ -17898,18 +17944,18 @@ CHF
 9.8
 
 6.8
-7.3
+7.4
 7.9
 8.4
 
 5.4
-5.9
+6.0
 6.5
 7.0
 
-4.3
-4.7
-5.1
+4.4
+4.8
+5.2
 5.7
 
 3.5
@@ -17919,7 +17965,7 @@ CHF
 
 2.7
 3.1
-3.4
+3.5
 3.9
 
 12001 – 12500
@@ -17930,10 +17976,10 @@ CHF
 10.3
 10.7
 11.2
-11.6
+11.7
 
 8.9
-9.3
+9.4
 9.8
 10.3
 
@@ -17943,16 +17989,16 @@ CHF
 9.0
 
 6.2
-6.7
-7.2
+6.8
+7.3
 7.8
 
-5.0
+5.1
 5.5
-6.0
-6.5
+6.1
+6.6
 
-4.2
+4.3
 4.6
 5.0
 5.4
@@ -17963,49 +18009,49 @@ CHF
 15501 – 16000
 
 12.1
-12.5
+12.6
 13.0
-13.5
+13.6
 
-10.7
+10.8
 11.2
 11.7
-12.1
+12.2
 
 9.5
-9.9
+10.0
 10.4
-10.8
+10.9
 
-8.2
+8.3
 8.7
 9.2
-9.6
+9.7
 
-7.0
-7.5
+7.1
+7.6
 8.0
-8.4
+8.5
 
 5.9
 6.4
 6.9
-7.3
+7.4
 
 16001 – 16500
 16501 – 17000
 17001 – 17500
 17501 – 18000
 
-14.0
+14.1
 14.5
-14.9
-15.3
+15.0
+15.4
 
-12.6
-13.1
-13.6
-14.0
+12.7
+13.2
+13.7
+14.1
 
 11.3
 11.8
@@ -18013,48 +18059,48 @@ CHF
 12.8
 
 10.1
-10.5
+10.6
 11.0
 11.5
 
 8.9
 9.4
-9.8
+9.9
 10.3
 
 7.8
-8.2
+8.3
 8.7
-9.1
+9.2
 
 18001 – 18500
 18501 – 19000
 19001 – 19500
 19501 – 20000
 
-15.7
+15.8
 16.1
-16.4
+16.5
 16.8
 
 14.5
 14.9
 15.3
-15.6
+15.7
 
-13.2
+13.3
 13.7
 14.1
 14.5
 
-12.0
+12.1
 12.5
-12.9
-13.3
+13.0
+13.4
 
 10.8
 11.3
-11.7
+11.8
 12.2
 
 9.6
@@ -18074,26 +18120,26 @@ CHF
 
 16.0
 16.3
-16.6
-16.9
+16.7
+17.0
 
 14.9
-15.2
-15.5
+15.3
+15.6
 15.9
 
-13.7
-14.1
+13.8
+14.2
 14.5
-14.8
+14.9
 
-12.6
-13.0
-13.4
+12.7
+13.1
+13.5
 13.8
 
-11.5
-11.9
+11.6
+12.0
 12.4
 12.8
 
@@ -18102,15 +18148,15 @@ CHF
 23001 – 23500
 23501 – 24000
 
-18.2
-18.5
+18.3
+18.6
 18.8
-19.0
+19.1
 
-17.2
-17.5
+17.3
+17.6
 17.8
-18.0
+18.1
 
 16.2
 16.5
@@ -18122,14 +18168,14 @@ CHF
 15.8
 16.1
 
-14.1
+14.2
 14.5
-14.8
-15.1
+14.9
+15.2
 
-13.1
+13.2
 13.5
-13.8
+13.9
 14.2
 
 75
@@ -18176,7 +18222,7 @@ CHF
 
 76
 
-Ausgabe 2016
+Ausgabe 2017
 
 %
 
@@ -18205,69 +18251,69 @@ CHF
 25001 – 25500
 25501 – 26000
 
-19.2
+19.3
 19.5
-19.7
-19.9
+19.8
+20.0
 
-18.3
-18.5
+18.4
+18.6
 18.8
-19.0
+19.1
 
-17.3
-17.6
+17.4
+17.7
 17.9
-18.1
+18.2
 
 16.4
 16.7
-16.9
-17.2
+17.0
+17.3
 
-15.4
-15.7
-16.0
-16.3
+15.5
+15.8
+16.1
+16.4
 
 14.5
 14.8
 15.1
-15.4
+15.5
 
 26001 – 26500
 26501 – 27000
 27001 – 27500
 27501 – 28000
 
-20.1
-20.3
-20.5
+20.2
+20.4
+20.6
 20.7
 
-19.2
-19.4
-19.6
-19.8
+19.3
+19.5
+19.7
+19.9
 
-18.3
+18.4
 18.6
 18.8
-19.0
+19.1
 
 17.5
-17.7
-17.9
+17.8
+18.0
 18.2
 
 16.6
-16.8
+16.9
 17.1
-17.3
+17.4
 
 15.7
 16.0
-16.2
+16.3
 16.5
 
 28001 – 28500
@@ -18275,103 +18321,103 @@ CHF
 29001 – 29500
 29501 – 30000
 
-20.8
-21.0
+20.9
+21.1
 21.2
-21.3
+21.4
 
-20.0
-20.2
+20.1
+20.3
 20.4
-20.5
+20.6
 
-19.2
-19.4
+19.3
+19.5
 19.6
 19.8
 
 18.4
-18.6
-18.8
+18.7
+18.9
 19.0
 
 17.6
 17.8
-18.0
-18.2
+18.1
+18.3
 
-16.7
+16.8
 17.0
-17.2
-17.4
+17.3
+17.5
 
 30001 – 35000
 35001 – 40000
 40001 – 45000
 45001 – 50000
 
-22.1
-23.3
-24.3
-25.0
+22.2
+23.4
+24.4
+25.1
 
-21.4
-22.7
-23.7
-24.5
+21.5
+22.8
+23.8
+24.6
 
 20.7
 22.1
 23.2
-24.0
+24.1
 
 20.0
-21.4
-22.6
-23.5
-
-19.2
-20.8
-22.0
-23.0
-
-18.5
-20.1
 21.5
-22.5
+22.7
+23.6
+
+19.3
+20.9
+22.1
+23.1
+
+18.6
+20.2
+21.5
+22.6
 
 50001 – 55000
 55001 – 60000
 60001 – 65000
 65001 – 70000
 
-25.6
-26.1
-26.6
-27.0
-
-25.2
 25.7
 26.2
-26.6
+26.7
+27.1
 
-24.7
 25.3
 25.8
 26.3
+26.7
 
-24.3
-24.9
+24.8
 25.4
 25.9
+26.3
 
-23.8
-24.5
+24.4
 25.0
 25.5
+26.0
+
+23.9
+24.6
+25.1
+25.6
 
 23.4
-24.1
+24.2
 24.7
 25.2
 
@@ -18381,55 +18427,55 @@ CHF
 85001 – 90000
 
 27.4
-27.7
-28.0
-28.2
+27.8
+28.1
+28.3
 
-27.0
-27.4
-27.7
-27.9
-
-26.7
-27.0
-27.4
-27.7
-
-26.3
-26.7
 27.1
 27.4
+27.8
+28.0
 
-26.0
+26.8
+27.1
+27.5
+27.7
+
 26.4
 26.8
-27.1
+27.2
+27.5
 
-25.7
 26.1
 26.5
-26.8
+26.9
+27.2
+
+25.7
+26.2
+26.6
+26.9
 
 90001 – 95000
 95001 – 100000
 
-28.3
-28.5
+28.4
+28.6
 
-28.1
 28.2
+28.3
 
+27.9
+28.1
+
+27.7
 27.8
-28.0
 
+27.4
 27.6
-27.8
 
-27.3
-27.5
-
-27.1
-27.3
+27.2
+27.4
 
 10 % Nebenerwerb
 
@@ -18500,12 +18546,12 @@ www.ag.ch/steuern
 80
 
 Quellensteuer
-2016
+2017
 Monatstarif mit Kirchensteuer (Y)
 
 Anhang 2 zur Verordnung über die
 Quellensteuer vom 22. November 2000
-Gültig ab 1. Januar 2016
+Gültig ab 1. Januar 2017
 
 INHALTSVERZEICHNIS
 Seite
@@ -18711,7 +18757,7 @@ CHF
 
 6
 
-Ausgabe 2016
+Ausgabe 2017
 
 %
 
@@ -19068,7 +19114,7 @@ CHF
 
 8
 
-Ausgabe 2016
+Ausgabe 2017
 
 %
 
@@ -19364,15 +19410,15 @@ CHF
 2901 – 2950
 2951 – 3000
 
-93
+96
 97
 105
-107
+110
 
-3.3
+3.4
 3.4
 3.6
-3.6
+3.7
 
 11
 14
@@ -19423,7 +19469,7 @@ und Nebenleistungen)
 
 10
 
-Ausgabe 2016
+Ausgabe 2017
 
 Ledige, Getrennte,
 Geschiedene, Verwitwete
@@ -19496,12 +19542,12 @@ CHF
 124
 129
 134
-136
+139
 
 4.1
 4.2
 4.3
-4.3
+4.4
 
 18
 21
@@ -19578,12 +19624,12 @@ CHF
 4.7
 4.8
 
-29
+32
 32
 66
 70
 
-0.9
+1.0
 1.0
 2.0
 2.1
@@ -19644,23 +19690,23 @@ CHF
 3551 – 3600
 
 167
-170
+173
 179
 196
 
 4.9
-4.9
+5.0
 5.1
 5.5
 
 75
 79
-81
+84
 85
 
 2.2
 2.3
-2.3
+2.4
 2.4
 
 3
@@ -19728,12 +19774,12 @@ CHF
 5.7
 5.8
 
-90
+94
 95
 100
 105
 
-2.5
+2.6
 2.6
 2.7
 2.8
@@ -19794,12 +19840,12 @@ CHF
 3951 – 4000
 
 225
-228
+232
 239
 242
 
 5.9
-5.9
+6.0
 6.1
 6.1
 
@@ -19868,14 +19914,14 @@ CHF
 4101 – 4150
 4151 – 4200
 
-249
+253
 256
-276
+280
 283
 
-6.2
 6.3
-6.7
+6.3
+6.8
 6.8
 
 140
@@ -19891,12 +19937,12 @@ CHF
 28
 32
 66
-66
+70
 
 0.7
 0.8
 1.6
-1.6
+1.7
 
 4
 4
@@ -19944,23 +19990,23 @@ CHF
 4351 – 4400
 
 291
-294
-302
+299
+307
 310
 
 6.9
-6.9
 7.0
+7.1
 7.1
 
 164
-166
-173
+171
+177
 179
 
 3.9
-3.9
 4.0
+4.1
 4.1
 
 71
@@ -20025,7 +20071,7 @@ und Nebenleistungen)
 
 12
 
-Ausgabe 2016
+Ausgabe 2017
 
 Ledige, Getrennte,
 Geschiedene, Verwitwete
@@ -20098,20 +20144,20 @@ CHF
 318
 322
 330
-333
+338
 
 7.2
 7.2
 7.3
-7.3
+7.4
 
 199
-201
+205
 208
 215
 
 4.5
-4.5
+4.6
 4.6
 4.7
 
@@ -20170,12 +20216,12 @@ CHF
 4701 – 4750
 4751 – 4800
 
-342
+346
 350
 359
 367
 
-7.4
+7.5
 7.5
 7.6
 7.7
@@ -20248,42 +20294,42 @@ CHF
 376
 385
 394
-398
+402
 
 7.8
 7.9
 8.0
-8.0
+8.1
 
 246
 253
 261
-278
+283
 
 5.1
 5.2
 5.3
-5.6
+5.7
 
 139
-141
-147
+146
+152
 154
 
 2.9
-2.9
 3.0
+3.1
 3.1
 
 28
 29
 34
-64
+69
 
 0.6
 0.6
 0.7
-1.3
+1.4
 
 4
 4
@@ -20320,12 +20366,12 @@ CHF
 5101 – 5150
 5151 – 5200
 
-407
+412
 416
 425
 434
 
-8.1
+8.2
 8.2
 8.3
 8.4
@@ -20352,12 +20398,12 @@ CHF
 
 70
 76
-76
+82
 82
 
 1.4
 1.5
-1.5
+1.6
 1.6
 
 5
@@ -20407,23 +20453,23 @@ CHF
 
 313
 321
-324
+330
 333
 
 6.0
 6.1
-6.1
+6.2
 6.2
 
 182
 200
 207
-209
+215
 
 3.5
 3.8
 3.9
-3.9
+4.0
 
 88
 89
@@ -20470,12 +20516,12 @@ CHF
 5501 – 5550
 5551 – 5600
 
-471
+477
 481
 491
 501
 
-8.7
+8.8
 8.8
 8.9
 9.0
@@ -20548,12 +20594,12 @@ CHF
 511
 522
 532
-537
+542
 
 9.1
 9.2
 9.3
-9.3
+9.4
 
 376
 385
@@ -20627,7 +20673,7 @@ und Nebenleistungen)
 
 14
 
-Ausgabe 2016
+Ausgabe 2017
 
 Ledige, Getrennte,
 Geschiedene, Verwitwete
@@ -20697,13 +20743,13 @@ CHF
 5901 – 5950
 5951 – 6000
 
-547
-558
+553
+564
 568
 579
 
-9.4
 9.5
+9.6
 9.6
 9.7
 
@@ -20720,12 +20766,12 @@ CHF
 291
 299
 308
-310
+316
 
 5.0
 5.1
 5.2
-5.2
+5.3
 
 163
 170
@@ -20774,23 +20820,23 @@ CHF
 
 590
 601
-606
-617
+612
+623
 
 9.8
 9.9
-9.9
 10.0
+10.1
 
 451
 461
 471
-475
+481
 
 7.5
 7.6
 7.7
-7.7
+7.8
 
 319
 328
@@ -20850,21 +20896,21 @@ CHF
 628
 640
 651
-656
+663
 
 10.1
 10.2
 10.3
-10.3
+10.4
 
-485
+491
 495
-506
+512
 516
 
-7.8
 7.9
-8.0
+7.9
+8.1
 8.1
 
 354
@@ -20878,14 +20924,14 @@ CHF
 6.0
 
 230
-232
+238
 246
-248
+255
 
 3.7
-3.7
+3.8
 3.9
-3.9
+4.0
 
 112
 131
@@ -20925,12 +20971,12 @@ CHF
 668
 679
 691
-696
+703
 
 10.4
 10.5
 10.6
-10.6
+10.7
 
 526
 537
@@ -20999,41 +21045,41 @@ CHF
 
 708
 720
-726
-738
+733
+745
 
 10.7
 10.8
-10.8
 10.9
+11.0
 
-563
+569
 574
 585
 596
 
-8.5
+8.6
 8.6
 8.7
 8.8
 
 430
 440
-443
-453
+450
+460
 
 6.5
 6.6
-6.6
 6.7
+6.8
 
 304
-307
+313
 316
 325
 
 4.6
-4.6
+4.7
 4.7
 4.8
 
@@ -21074,30 +21120,30 @@ CHF
 
 750
 763
-768
-781
+775
+788
 
 11.0
 11.1
-11.1
 11.2
+11.3
 
 607
-611
+618
 623
 634
 
 8.9
-8.9
+9.0
 9.0
 9.1
 
-464
+470
 474
 484
 495
 
-6.8
+6.9
 6.9
 7.0
 7.1
@@ -21105,22 +21151,22 @@ CHF
 334
 343
 353
-355
+362
 
 4.9
 5.0
 5.1
-5.1
+5.2
 
 211
 220
-221
-230
+228
+237
 
 3.1
 3.2
-3.2
 3.3
+3.4
 
 102
 110
@@ -21135,12 +21181,12 @@ CHF
 20
 20
 20
-20
+27
 
 0.3
 0.3
 0.3
-0.3
+0.4
 
 7001 – 7050
 7051 – 7100
@@ -21148,44 +21194,44 @@ CHF
 7151 – 7200
 
 793
-799
+806
 812
 825
 
 11.3
-11.3
+11.4
 11.4
 11.5
 
 646
 657
-662
+669
 674
 
 9.2
 9.3
-9.3
+9.4
 9.4
 
 505
 516
-520
+527
 530
 
 7.2
 7.3
-7.3
+7.4
 7.4
 
 372
 382
-384
-394
+391
+401
 
 5.3
 5.4
-5.4
 5.5
+5.6
 
 238
 247
@@ -21229,7 +21275,7 @@ und Nebenleistungen)
 
 16
 
-Ausgabe 2016
+Ausgabe 2017
 
 Ledige, Getrennte,
 Geschiedene, Verwitwete
@@ -21299,64 +21345,64 @@ CHF
 7301 – 7350
 7351 – 7400
 
-830
-843
+838
+851
 857
-862
+870
 
-11.5
 11.6
 11.7
 11.7
+11.8
 
 686
 698
-703
+710
 715
 
 9.5
 9.6
-9.6
+9.7
 9.7
 
 541
 552
 564
-567
+575
 
 7.5
 7.6
 7.7
-7.7
+7.8
 
-404
+411
 414
 424
 435
 
-5.6
+5.7
 5.7
 5.8
 5.9
 
-281
+289
 291
 300
 309
 
-3.9
+4.0
 4.0
 4.1
 4.2
 
 158
 167
-168
+175
 177
 
 2.2
 2.3
-2.3
+2.4
 2.4
 
 72
@@ -21376,42 +21422,42 @@ CHF
 
 876
 889
-895
+903
 909
 
 11.8
 11.9
-11.9
+12.0
 12.0
 
 727
 740
-744
+752
 757
 
 9.8
 9.9
-9.9
+10.0
 10.0
 
-579
-590
+586
+598
 602
 613
 
-7.8
 7.9
+8.0
 8.0
 8.1
 
 445
 455
-459
+466
 469
 
 6.0
 6.1
-6.1
+6.2
 6.2
 
 311
@@ -21449,33 +21495,33 @@ CHF
 7701 – 7750
 7751 – 7800
 
-915
+922
 928
 942
-948
+956
 
-12.0
+12.1
 12.1
 12.2
-12.2
+12.3
 
 770
-775
+782
 787
 800
 
 10.1
-10.1
+10.2
 10.2
 10.3
 
-617
-629
+625
+637
 641
 653
 
-8.1
 8.2
+8.3
 8.3
 8.4
 
@@ -21489,14 +21535,14 @@ CHF
 6.5
 6.6
 
-343
+350
 360
-363
+370
 373
 
-4.5
+4.6
 4.7
-4.7
+4.8
 4.8
 
 221
@@ -21527,39 +21573,39 @@ CHF
 962
 976
 990
-996
+1004
 
 12.3
 12.4
 12.5
-12.5
+12.6
 
-805
+813
 819
 832
-837
+845
 
-10.3
+10.4
 10.4
 10.5
-10.5
+10.6
 
-657
+665
 669
 681
 693
 
-8.4
+8.5
 8.5
 8.6
 8.7
 
-516
+524
 527
 538
 550
 
-6.6
+6.7
 6.7
 6.8
 6.9
@@ -21601,72 +21647,72 @@ CHF
 
 1011
 1025
-1031
-1046
+1040
+1054
 
 12.6
 12.7
-12.7
 12.8
+12.9
 
 850
 864
-869
+877
 882
 
 10.6
 10.7
-10.7
+10.8
 10.8
 
-698
+706
 710
 723
 735
 
-8.7
+8.8
 8.8
 8.9
 9.0
 
 561
-565
-576
+573
+585
 588
 
 7.0
-7.0
 7.1
+7.2
 7.2
 
 425
-427
-438
+436
+446
 449
 
 5.3
-5.3
 5.4
+5.5
 5.5
 
 296
 306
-308
+316
 318
 
 3.7
 3.8
-3.8
+3.9
 3.9
 
 168
 177
-178
+186
 204
 
 2.1
 2.2
-2.2
+2.3
 2.5
 
 8201 – 8250
@@ -21676,61 +21722,61 @@ CHF
 
 1061
 1075
-1082
-1097
+1090
+1105
 
 12.9
 13.0
-13.0
 13.1
+13.2
 
 896
 901
 915
-921
+929
 
 10.9
 10.9
 11.0
-11.0
+11.1
 
-740
+748
 753
 765
-770
+778
 
-9.0
+9.1
 9.1
 9.2
-9.2
+9.3
 
 600
-604
+612
 616
 628
 
 7.3
-7.3
+7.4
 7.4
 7.5
 
 460
 471
-474
+482
 485
 
 5.6
 5.7
-5.7
+5.8
 5.8
 
 329
-331
+339
 341
 351
 
 4.0
-4.0
+4.1
 4.1
 4.2
 
@@ -21750,64 +21796,64 @@ CHF
 8551 – 8600
 
 1112
-1118
-1133
+1127
+1142
 1149
 
 13.2
-13.2
 13.3
+13.4
 13.4
 
 935
 949
-954
-968
+963
+977
 
 11.1
 11.2
-11.2
 11.3
+11.4
 
 783
 796
-801
-814
+809
+823
 
 9.3
 9.4
-9.4
 9.5
+9.6
 
 640
-644
+652
 656
 668
 
 7.6
-7.6
+7.7
 7.7
 7.8
 
 497
 508
-511
-523
+520
+531
 
 5.9
 6.0
-6.0
 6.1
+6.2
 
 362
 372
 383
-385
+394
 
 4.3
 4.4
 4.5
-4.5
+4.6
 
 235
 245
@@ -21831,7 +21877,7 @@ und Nebenleistungen)
 
 18
 
-Ausgabe 2016
+Ausgabe 2017
 
 Ledige, Getrennte,
 Geschiedene, Verwitwete
@@ -21902,71 +21948,71 @@ CHF
 8751 – 8800
 
 1164
-1171
+1179
 1186
-1193
+1202
 
 13.5
-13.5
 13.6
 13.6
+13.7
 
 983
 997
-1003
-1017
+1012
+1026
 
 11.4
 11.5
-11.5
 11.6
+11.7
 
 828
-832
+841
 846
 859
 
 9.6
-9.6
+9.7
 9.7
 9.8
 
 681
-685
+694
 698
 710
 
 7.9
-7.9
+8.0
 8.0
 8.1
 
 534
 546
 558
-561
+570
 
 6.2
 6.3
 6.4
-6.4
+6.5
 
-396
+405
 407
 418
 429
 
-4.6
+4.7
 4.7
 4.8
 4.9
 
-276
+284
 286
 296
 298
 
-3.2
+3.3
 3.3
 3.4
 3.4
@@ -21976,63 +22022,63 @@ CHF
 8901 – 8950
 8951 – 9000
 
-1209
+1217
 1224
-1231
+1240
 1247
 
-13.7
 13.8
 13.8
+13.9
 13.9
 
 1032
 1047
-1053
+1062
 1068
 
 11.7
 11.8
-11.8
+11.9
 11.9
 
-864
+873
 878
 892
-897
+906
 
-9.8
+9.9
 9.9
 10.0
-10.0
+10.1
 
-714
+723
 727
 740
-744
+753
 
-8.1
+8.2
 8.2
 8.3
-8.3
+8.4
 
 573
 585
 597
-601
+610
 
 6.5
 6.6
 6.7
-6.7
+6.8
 
 441
-443
+452
 455
 466
 
 5.0
-5.0
+5.1
 5.1
 5.2
 
@@ -22051,45 +22097,45 @@ CHF
 9101 – 9150
 9151 – 9200
 
-1254
-1270
+1263
+1279
 1286
-1293
+1302
 
-13.9
 14.0
 14.1
 14.1
+14.2
 
 1083
-1089
-1104
+1098
+1113
 1119
 
 12.0
-12.0
 12.1
+12.2
 12.2
 
 911
-916
+925
 930
 945
 
 10.1
-10.1
+10.2
 10.2
 10.3
 
 758
 771
 784
-789
+798
 
 8.4
 8.5
 8.6
-8.6
+8.7
 
 613
 626
@@ -22101,24 +22147,24 @@ CHF
 7.0
 7.0
 
-469
-480
+478
+490
 492
 504
 
-5.2
 5.3
+5.4
 5.4
 5.5
 
 342
 353
-355
+365
 367
 
 3.8
 3.9
-3.9
+4.0
 4.0
 
 9201 – 9250
@@ -22128,61 +22174,61 @@ CHF
 
 1309
 1326
-1333
+1342
 1350
 
 14.2
 14.3
-14.3
+14.4
 14.4
 
-1125
-1140
+1134
+1150
 1156
 1171
 
-12.2
 12.3
+12.4
 12.4
 12.5
 
-950
-964
+959
+973
 979
 993
 
-10.3
 10.4
+10.5
 10.5
 10.6
 
 802
 816
-820
+829
 834
 
 8.7
 8.8
-8.8
+8.9
 8.9
 
 654
 667
-671
+680
 684
 
 7.1
 7.2
-7.2
+7.3
 7.3
 
-507
-519
+516
+528
 531
 543
 
-5.5
 5.6
+5.7
 5.7
 5.8
 
@@ -22201,45 +22247,45 @@ CHF
 9501 – 9550
 9551 – 9600
 
-1357
+1366
 1373
-1381
+1390
 1397
 
-14.4
 14.5
 14.5
 14.6
+14.6
 
-1178
+1187
 1193
 1209
-1216
+1225
 
-12.5
+12.6
 12.6
 12.7
-12.7
+12.8
 
-999
+1008
 1013
 1028
 1043
 
-10.6
+10.7
 10.7
 10.8
 10.9
 
-838
+848
 852
 866
-871
+880
 
-8.9
+9.0
 9.0
 9.1
-9.1
+9.2
 
 697
 701
@@ -22251,12 +22297,12 @@ CHF
 7.5
 7.6
 
-546
+556
 559
 571
 584
 
-5.8
+5.9
 5.9
 6.0
 6.1
@@ -22276,74 +22322,74 @@ CHF
 9701 – 9750
 9751 – 9800
 
-1405
+1414
 1422
-1429
-1446
+1439
+1456
 
-14.6
 14.7
 14.7
 14.8
+14.9
 
 1232
-1238
-1254
+1248
+1264
 1270
 
 12.8
-12.8
 12.9
 13.0
+13.0
 
-1049
+1058
 1064
 1079
-1085
+1094
 
-10.9
+11.0
 11.0
 11.1
-11.1
+11.2
 
 885
-890
-904
+899
+914
 918
 
 9.2
-9.2
 9.3
 9.4
+9.4
 
-731
+741
 744
 758
-762
+772
 
-7.6
+7.7
 7.7
 7.8
-7.8
+7.9
 
-587
+596
 599
 612
 625
 
-6.1
+6.2
 6.2
 6.3
 6.4
 
 452
 464
-466
+476
 478
 
 4.7
 4.8
-4.8
+4.9
 4.9
 
 9801 – 9850
@@ -22352,72 +22398,72 @@ CHF
 9951 – 10000
 
 1463
-1471
-1478
-1496
+1481
+1488
+1506
 
-14.9
-14.9
 14.9
 15.0
+15.0
+15.1
 
-1277
+1287
 1293
-1300
-1316
+1310
+1326
 
-13.0
 13.1
 13.1
 13.2
+13.3
 
 1100
 1115
-1121
-1137
+1131
+1147
 
 11.2
 11.3
-11.3
 11.4
+11.5
 
-923
+933
 938
 952
-957
+967
 
-9.4
+9.5
 9.5
 9.6
-9.6
+9.7
 
 776
 790
-794
+803
 807
 
 7.9
 8.0
-8.0
+8.1
 8.1
 
 628
 641
-645
-658
+655
+668
 
 6.4
 6.5
-6.5
 6.6
+6.7
 
 491
-493
+503
 506
 518
 
 5.0
-5.0
+5.1
 5.1
 5.2
 
@@ -22470,7 +22516,7 @@ CHF
 
 20
 
-Ausgabe 2016
+Ausgabe 2017
 
 %
 
@@ -22504,37 +22550,37 @@ CHF
 11501 – 12000
 
 15.3
-15.7
-16.2
-16.7
+15.8
+16.3
+16.8
 
-13.5
-14.0
-14.5
-15.0
+13.6
+14.1
+14.6
+15.1
 
 11.8
 12.4
 13.0
 13.5
 
-10.0
-10.7
+10.1
+10.8
 11.4
-11.9
+12.0
 
-8.4
+8.5
 9.1
 9.8
-10.4
+10.5
 
 7.0
 7.6
-8.2
+8.3
 8.9
 
 5.6
-6.2
+6.3
 6.9
 7.5
 
@@ -22543,7 +22589,7 @@ CHF
 13001 – 13500
 13501 – 14000
 
-17.2
+17.3
 17.7
 18.1
 18.5
@@ -22551,32 +22597,32 @@ CHF
 15.6
 16.1
 16.6
-17.0
+17.1
 
-13.9
-14.5
-15.0
+14.0
+14.6
+15.1
 15.6
 
 12.5
 13.0
-13.5
-14.1
+13.6
+14.2
 
-11.0
+11.1
 11.6
-12.1
+12.2
 12.7
 
 9.6
 10.2
 10.8
-11.3
+11.4
 
 8.1
 8.8
 9.4
-10.0
+10.1
 
 14001 – 14500
 14501 – 15000
@@ -22586,36 +22632,36 @@ CHF
 18.9
 19.3
 19.7
-20.0
+20.1
 
-17.4
-17.8
+17.5
+17.9
 18.3
-18.6
+18.7
 
-16.0
-16.4
+16.1
+16.5
 16.9
-17.3
+17.4
 
-14.6
+14.7
 15.1
-15.5
+15.6
 16.0
 
-13.2
-13.7
-14.2
+13.3
+13.8
+14.3
 14.7
 
-11.8
+11.9
 12.4
-12.9
-13.4
+13.0
+13.5
 
 10.6
 11.1
-11.6
+11.7
 12.2
 
 16001 – 16500
@@ -22623,79 +22669,79 @@ CHF
 17001 – 17500
 17501 – 18000
 
-20.3
-20.6
-20.9
-21.2
+20.4
+20.7
+21.0
+21.3
 
-19.0
+19.1
 19.4
 19.7
-20.0
+20.1
 
-17.7
-18.1
+17.8
+18.2
 18.5
-18.8
+18.9
 
 16.4
-16.8
-17.2
-17.6
+16.9
+17.3
+17.7
 
-15.1
+15.2
 15.6
 16.0
-16.4
+16.5
 
 13.9
-14.3
+14.4
 14.8
-15.2
+15.3
 
 12.7
-13.1
+13.2
 13.6
-14.0
+14.1
 
 18001 – 18500
 18501 – 19000
 19001 – 19500
 19501 – 20000
 
-21.6
-21.9
-22.2
-22.5
+21.7
+22.0
+22.3
+22.6
 
-20.3
+20.4
 20.7
-21.0
-21.3
+21.1
+21.4
 
-19.1
+19.2
 19.5
 19.8
-20.1
+20.2
 
 18.0
 18.3
-18.6
+18.7
 19.0
 
-16.8
+16.9
 17.2
-17.5
+17.6
 17.9
 
-15.6
-16.0
-16.4
+15.7
+16.1
+16.5
 16.8
 
 14.5
 14.9
-15.3
+15.4
 15.7
 
 20001 – 20500
@@ -22704,77 +22750,77 @@ CHF
 21501 – 22000
 
 22.8
-23.0
+23.1
 23.3
-23.5
+23.6
 
-21.6
-21.9
+21.7
+22.0
 22.2
-22.4
+22.5
 
 20.5
 20.8
-21.1
+21.2
 21.4
 
-19.3
+19.4
 19.7
-20.0
-20.3
+20.1
+20.4
 
 18.2
-18.5
-18.9
-19.2
+18.6
+19.0
+19.3
 
-17.1
-17.4
-17.8
+17.2
+17.5
+17.9
 18.2
 
 16.1
-16.4
+16.5
 16.8
-17.1
+17.2
 
 22001 – 22500
 22501 – 23000
 23001 – 23500
 23501 – 24000
 
-23.7
-23.9
-24.1
-24.3
+23.8
+24.0
+24.2
+24.4
 
 22.7
-22.9
-23.1
+23.0
+23.2
 23.4
 
-21.6
-21.9
-22.1
+21.7
+22.0
+22.2
 22.4
 
-20.6
+20.7
 20.9
-21.1
-21.4
+21.2
+21.5
 
-19.5
+19.6
 19.9
-20.1
-20.4
+20.2
+20.5
 
-18.5
-18.8
+18.6
+18.9
 19.2
-19.4
+19.5
 
 17.5
-17.8
+17.9
 18.2
 18.5
 
@@ -22827,7 +22873,7 @@ CHF
 
 22
 
-Ausgabe 2016
+Ausgabe 2017
 
 %
 
@@ -22860,60 +22906,105 @@ CHF
 25001 – 25500
 25501 – 26000
 
-24.5
-24.7
-24.9
+24.6
+24.8
 25.0
+25.1
 
 23.6
 23.8
 24.0
-24.1
+24.2
 
-22.6
-22.8
-23.0
-23.2
+22.7
+22.9
+23.1
+23.3
 
-21.6
-21.9
-22.1
-22.3
+21.7
+22.0
+22.2
+22.4
 
-20.7
+20.8
 21.0
-21.2
-21.4
+21.3
+21.5
 
-19.7
-20.0
+19.8
+20.1
 20.3
-20.5
+20.6
 
 18.8
 19.1
 19.4
-19.6
+19.7
 
 26001 – 26500
 26501 – 27000
 27001 – 27500
 27501 – 28000
 
-25.2
+25.3
 25.4
-25.5
+25.6
 25.7
 
-24.3
+24.4
+24.6
+24.7
+24.9
+
+23.5
+23.7
+23.9
+24.1
+
+22.6
+22.8
+23.0
+23.2
+
+21.7
+22.0
+22.2
+22.4
+
+20.9
+21.1
+21.3
+21.5
+
+20.0
+20.2
+20.5
+20.7
+
+28001 – 28500
+28501 – 29000
+29001 – 29500
+29501 – 30000
+
+25.9
+26.0
+26.1
+26.3
+
+25.0
+25.2
+25.3
+25.5
+
+24.2
+24.4
 24.5
 24.7
-24.8
 
 23.4
 23.6
-23.8
-24.0
+23.7
+23.9
 
 22.6
 22.8
@@ -22921,203 +23012,158 @@ CHF
 23.1
 
 21.7
-21.9
-22.1
-22.3
-
-20.8
-21.0
-21.2
-21.5
-
-19.9
-20.2
-20.4
-20.6
-
-28001 – 28500
-28501 – 29000
-29001 – 29500
-29501 – 30000
-
-25.8
-25.9
-26.1
-26.2
-
-25.0
-25.1
-25.3
-25.4
-
-24.1
-24.3
-24.5
-24.6
-
-23.3
-23.5
-23.7
-23.8
-
-22.5
-22.7
-22.9
-23.1
-
-21.7
-21.9
-22.1
+22.0
+22.2
 22.3
 
 20.9
-21.1
-21.3
-21.5
+21.2
+21.4
+21.6
 
 30001 – 35000
 35001 – 40000
 40001 – 45000
 45001 – 50000
 
-26.8
-27.8
-28.6
-29.2
-
-26.1
-27.2
-28.1
+26.9
+27.9
 28.7
+29.3
+
+26.2
+27.3
+28.1
+28.8
 
 25.4
 26.6
-27.5
-28.2
+27.6
+28.3
 
 24.7
-25.9
-26.9
-27.7
+26.0
+27.0
+27.8
 
-23.9
-25.3
-26.4
-27.2
-
-23.2
-24.6
-25.8
-26.7
-
-22.5
 24.0
-25.2
-26.2
+25.4
+26.4
+27.3
+
+23.3
+24.7
+25.9
+26.8
+
+22.6
+24.1
+25.3
+26.3
 
 50001 – 55000
 55001 – 60000
 60001 – 65000
 65001 – 70000
 
-29.7
+29.8
+30.2
+30.6
+30.9
+
+29.4
+29.8
 30.2
 30.5
-30.8
 
-29.3
-29.7
-30.1
-30.4
-
-28.8
-29.3
-29.7
-30.1
-
-28.4
 28.9
 29.4
-29.7
+29.8
+30.2
 
-27.9
 28.5
 29.0
 29.4
+29.8
+
+28.0
+28.6
+29.1
+29.5
 
 27.5
-28.1
-28.6
-29.0
-
-27.0
-27.7
 28.2
 28.7
+29.1
+
+27.1
+27.7
+28.3
+28.8
 
 70001 – 75000
 75001 – 80000
 80001 – 85000
 85001 – 90000
 
-31.0
-31.2
+31.1
 31.3
 31.4
+31.5
 
-30.7
-30.9
+30.8
 31.0
 31.1
+31.2
 
-30.4
-30.6
+30.5
 30.7
+30.8
 30.9
 
+30.2
+30.4
+30.5
+30.7
+
+29.8
 30.1
 30.3
 30.4
-30.6
 
-29.7
+29.5
+29.8
 30.0
 30.2
-30.3
 
-29.4
+29.2
+29.5
 29.7
 29.9
-30.1
-
-29.1
-29.4
-29.6
-29.8
 
 90001 – 95000
 95001 – 100000
 
-31.5
-31.5
+31.6
+31.6
 
-31.2
 31.3
+31.4
 
-31.0
 31.1
+31.2
 
-30.7
 30.8
+30.9
 
-30.5
 30.6
+30.7
 
-30.2
-30.4
+30.3
+30.5
 
-30.0
 30.1
+30.2
 
 23
 
@@ -23165,7 +23211,7 @@ CHF
 
 24
 
-Ausgabe 2016
+Ausgabe 2017
 
 %
 
@@ -23519,7 +23565,7 @@ CHF
 
 26
 
-Ausgabe 2016
+Ausgabe 2017
 
 %
 
@@ -23856,7 +23902,7 @@ und Nebenleistungen)
 
 28
 
-Ausgabe 2016
+Ausgabe 2017
 Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
 leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
 Gilt auch für eingetragene Partnerschaften.
@@ -24235,12 +24281,12 @@ CHF
 2.4
 
 34
-34
+38
 39
 39
 
 0.9
-0.9
+1.0
 1.0
 1.0
 
@@ -24454,7 +24500,7 @@ und Nebenleistungen)
 
 30
 
-Ausgabe 2016
+Ausgabe 2017
 Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
 leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
 Gilt auch für eingetragene Partnerschaften.
@@ -24525,19 +24571,19 @@ CHF
 141
 143
 149
-150
+155
 
 3.2
 3.2
 3.3
-3.3
+3.4
 
-66
+70
 71
 72
 77
 
-1.5
+1.6
 1.6
 1.6
 1.7
@@ -24598,24 +24644,24 @@ CHF
 4751 – 4800
 
 157
-158
+163
 165
-167
+171
 
 3.4
-3.4
 3.5
 3.5
+3.6
 
 83
 88
 89
-90
+95
 
 1.8
 1.9
 1.9
-1.9
+2.0
 
 32
 37
@@ -24674,12 +24720,12 @@ CHF
 
 173
 180
-182
+187
 189
 
 3.6
 3.7
-3.7
+3.8
 3.8
 
 96
@@ -24758,22 +24804,22 @@ CHF
 4.0
 
 110
-111
+116
 117
-119
+124
 
-2.2
 2.2
 2.3
 2.3
+2.4
 
 55
-55
+60
 61
 62
 
 1.1
-1.1
+1.2
 1.2
 1.2
 
@@ -24825,19 +24871,19 @@ CHF
 214
 216
 223
-225
+231
 
 4.1
 4.1
 4.2
-4.2
+4.3
 
-130
+135
 137
 138
 145
 
-2.5
+2.6
 2.6
 2.6
 2.7
@@ -24898,12 +24944,12 @@ CHF
 5551 – 5600
 
 233
-235
+240
 243
 250
 
 4.3
-4.3
+4.4
 4.4
 4.5
 
@@ -24920,12 +24966,12 @@ CHF
 75
 87
 88
-89
+94
 
 1.4
 1.6
 1.6
-1.6
+1.7
 
 32
 32
@@ -25052,7 +25098,7 @@ und Nebenleistungen)
 
 32
 
-Ausgabe 2016
+Ausgabe 2017
 Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
 leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
 Gilt auch für eingetragene Partnerschaften.
@@ -25121,22 +25167,22 @@ CHF
 5951 – 6000
 
 279
-282
+287
 290
 298
 
 4.8
-4.8
+4.9
 4.9
 5.0
 
 186
-188
+193
 195
 203
 
 3.2
-3.2
+3.3
 3.3
 3.4
 
@@ -25195,12 +25241,12 @@ CHF
 6101 – 6150
 6151 – 6200
 
-301
+307
 309
 318
 327
 
-5.0
+5.1
 5.1
 5.2
 5.3
@@ -25225,22 +25271,22 @@ CHF
 2.4
 2.4
 
-66
+72
 72
 73
 80
 
-1.1
+1.2
 1.2
 1.2
 1.3
 
-24
+30
 30
 30
 30
 
-0.4
+0.5
 0.5
 0.5
 0.5
@@ -25273,21 +25319,21 @@ CHF
 329
 338
 347
-350
+357
 
 5.3
 5.4
 5.5
-5.5
+5.6
 
 224
 232
-234
+240
 242
 
 3.6
 3.7
-3.7
+3.8
 3.8
 
 155
@@ -25347,43 +25393,43 @@ CHF
 
 359
 369
-371
+378
 381
 
 5.6
 5.7
-5.7
+5.8
 5.8
 
-244
+250
 252
 261
 263
 
-3.8
+3.9
 3.9
 4.0
 4.0
 
 173
-174
+181
 182
 190
 
 2.7
-2.7
+2.8
 2.8
 2.9
 
 102
 103
 110
-111
+118
 
 1.6
 1.6
 1.7
-1.7
+1.8
 
 51
 51
@@ -25423,20 +25469,20 @@ CHF
 390
 393
 403
-406
+413
 
 5.9
 5.9
 6.0
-6.0
+6.1
 
 271
-273
+280
 282
 291
 
 4.1
-4.1
+4.2
 4.2
 4.3
 
@@ -25507,50 +25553,50 @@ CHF
 
 293
 302
-304
+311
 313
 
 4.3
 4.4
-4.4
+4.5
 4.5
 
-211
+218
 220
-221
+228
 230
 
-3.1
 3.2
 3.2
 3.3
+3.3
 
 143
-144
+151
 152
 153
 
 2.1
-2.1
+2.2
 2.2
 2.2
 
 75
 75
-83
+90
 90
 
 1.1
 1.1
-1.2
+1.3
 1.3
 
-27
+34
 34
 34
 34
 
-0.4
+0.5
 0.5
 0.5
 0.5
@@ -25570,15 +25616,15 @@ CHF
 7101 – 7150
 7151 – 7200
 
-442
+449
 452
 463
-466
+473
 
-6.3
+6.4
 6.4
 6.5
-6.5
+6.6
 
 323
 332
@@ -25590,23 +25636,23 @@ CHF
 4.7
 4.8
 
-231
+238
 240
-242
+249
 251
 
-3.3
 3.4
 3.4
 3.5
+3.5
 
 161
-162
+169
 171
 179
 
 2.3
-2.3
+2.4
 2.4
 2.5
 
@@ -25650,7 +25696,7 @@ und Nebenleistungen)
 
 34
 
-Ausgabe 2016
+Ausgabe 2017
 Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
 leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
 Gilt auch für eingetragene Partnerschaften.
@@ -25718,12 +25764,12 @@ CHF
 7301 – 7350
 7351 – 7400
 
-476
+484
 487
 498
 501
 
-6.6
+6.7
 6.7
 6.8
 6.8
@@ -25731,12 +25777,12 @@ CHF
 354
 356
 366
-368
+376
 
 4.9
 4.9
 5.0
-5.0
+5.1
 
 260
 261
@@ -25761,12 +25807,12 @@ CHF
 108
 116
 117
-118
+125
 
 1.5
 1.6
 1.6
-1.6
+1.7
 
 57
 58
@@ -25795,12 +25841,12 @@ CHF
 
 512
 523
-526
+534
 537
 
 6.9
 7.0
-7.0
+7.1
 7.1
 
 378
@@ -25814,14 +25860,14 @@ CHF
 5.3
 
 282
-284
+291
 293
-295
+303
 
 3.8
-3.8
 3.9
 3.9
+4.0
 
 200
 209
@@ -25834,12 +25880,12 @@ CHF
 2.9
 
 133
-134
+142
 142
 143
 
 1.8
-1.8
+1.9
 1.9
 1.9
 
@@ -25869,21 +25915,21 @@ CHF
 7751 – 7800
 
 549
-552
+560
 563
-567
+575
 
-7.2
 7.2
 7.3
 7.3
+7.4
 
-404
+411
 414
 424
 427
 
-5.3
+5.4
 5.4
 5.5
 5.5
@@ -25945,22 +25991,22 @@ CHF
 
 579
 590
-594
+602
 606
 
 7.4
 7.5
-7.5
+7.6
 7.6
 
 438
 448
-451
+459
 462
 
 5.6
 5.7
-5.7
+5.8
 5.8
 
 328
@@ -25974,12 +26020,12 @@ CHF
 4.4
 
 242
-244
+252
 253
 263
 
 3.1
-3.1
+3.2
 3.2
 3.3
 
@@ -26018,23 +26064,23 @@ CHF
 8101 – 8150
 8151 – 8200
 
-609
+617
 621
-625
+633
 637
 
-7.6
 7.7
 7.7
 7.8
+7.8
 
 473
-476
+484
 487
 498
 
 5.9
-5.9
+6.0
 6.0
 6.1
 
@@ -26096,22 +26142,22 @@ CHF
 649
 653
 666
-670
+678
 
 7.9
 7.9
 8.0
-8.0
+8.1
 
-501
+509
 513
 524
-527
+536
 
-6.1
+6.2
 6.2
 6.3
-6.3
+6.4
 
 378
 388
@@ -26123,33 +26169,33 @@ CHF
 4.7
 4.8
 
-287
+296
 297
-299
+308
 309
 
-3.5
 3.6
 3.6
+3.7
 3.7
 
 213
 215
-216
+224
 226
 
 2.6
 2.6
-2.6
+2.7
 2.7
 
 139
-140
+148
 149
 150
 
 1.7
-1.7
+1.8
 1.8
 1.8
 
@@ -26169,14 +26215,14 @@ CHF
 8551 – 8600
 
 682
-686
+694
 699
-703
+711
 
 8.1
-8.1
 8.2
 8.2
+8.3
 
 539
 550
@@ -26189,31 +26235,31 @@ CHF
 6.6
 
 404
-406
+415
 417
-420
+428
 
-4.8
 4.8
 4.9
 4.9
+5.0
 
-311
+320
 322
-323
+332
 334
 
-3.7
 3.8
 3.8
 3.9
+3.9
 
-227
+235
 237
 238
 248
 
-2.7
+2.8
 2.8
 2.8
 2.9
@@ -26248,7 +26294,7 @@ und Nebenleistungen)
 
 36
 
-Ausgabe 2016
+Ausgabe 2017
 Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
 leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
 Gilt auch für eingetragene Partnerschaften.
@@ -26318,42 +26364,42 @@ CHF
 
 715
 728
-732
+741
 745
 
 8.3
 8.4
-8.4
+8.5
 8.5
 
-569
+577
 581
 593
 596
 
-6.6
+6.7
 6.7
 6.8
 6.8
 
 431
-433
+442
 444
 456
 
 5.0
-5.0
+5.1
 5.1
 5.2
 
-336
+345
 347
-349
+357
 359
 
-3.9
 4.0
 4.0
+4.1
 4.1
 
 250
@@ -26379,12 +26425,12 @@ CHF
 103
 112
 113
-114
+122
 
 1.2
 1.3
 1.3
-1.3
+1.4
 
 8801 – 8850
 8851 – 8900
@@ -26392,41 +26438,41 @@ CHF
 8951 – 9000
 
 758
-763
+772
 776
-780
+789
 
 8.6
-8.6
 8.7
 8.7
+8.8
 
 608
-612
+621
 624
-628
+637
 
 6.9
-6.9
 7.0
 7.0
+7.1
 
 467
 470
 481
-484
+493
 
 5.3
 5.3
 5.4
-5.4
+5.5
 
-361
+370
 372
 374
 385
 
-4.1
+4.2
 4.2
 4.2
 4.3
@@ -26441,12 +26487,12 @@ CHF
 3.2
 3.3
 
-194
+202
 204
 205
 215
 
-2.2
+2.3
 2.3
 2.3
 2.4
@@ -26468,43 +26514,43 @@ CHF
 
 794
 807
-812
+821
 825
 
 8.8
 8.9
-8.9
+9.0
 9.0
 
 640
-644
+653
 657
-660
+669
 
 7.1
-7.1
 7.2
 7.2
+7.3
 
 496
 508
-511
+520
 522
 
 5.5
 5.6
-5.6
+5.7
 5.7
 
 388
 399
 401
-403
+412
 
 4.3
 4.4
 4.4
-4.4
+4.5
 
 297
 308
@@ -26529,24 +26575,24 @@ CHF
 144
 154
 155
-155
+165
 
 1.6
 1.7
 1.7
-1.7
+1.8
 
 9201 – 9250
 9251 – 9300
 9301 – 9350
 9351 – 9400
 
-830
+839
 844
 857
 862
 
-9.0
+9.1
 9.1
 9.2
 9.2
@@ -26562,24 +26608,24 @@ CHF
 7.5
 
 535
-537
+547
 550
-553
+562
 
 5.8
-5.8
 5.9
 5.9
+6.0
 
 415
-417
+426
 428
-431
+440
 
 4.5
-4.5
 4.6
 4.6
+4.7
 
 322
 333
@@ -26592,12 +26638,12 @@ CHF
 3.7
 
 239
-241
+250
 251
 253
 
 2.6
-2.6
+2.7
 2.7
 2.7
 
@@ -26617,44 +26663,44 @@ CHF
 9551 – 9600
 
 876
-881
+890
 895
-900
+909
 
-9.3
 9.3
 9.4
 9.4
+9.5
 
-706
+716
 720
 733
-737
+746
 
-7.5
+7.6
 7.6
 7.7
-7.7
+7.8
 
 565
-568
+577
 581
 593
 
 6.0
-6.0
+6.1
 6.1
 6.2
 
 442
-445
+454
 457
-459
+469
 
 4.7
-4.7
 4.8
 4.8
+4.9
 
 348
 360
@@ -26692,52 +26738,52 @@ CHF
 9751 – 9800
 
 914
-919
+928
 933
-938
+948
 
 9.5
-9.5
 9.6
 9.6
+9.7
 
 750
 764
-768
+778
 782
 
 7.8
 7.9
-7.9
+8.0
 8.0
 
 596
 609
-612
+622
 625
 
 6.2
 6.3
-6.3
+6.4
 6.4
 
 471
-474
+483
 486
-488
+498
 
 4.9
-4.9
 5.0
 5.0
+5.1
 
 375
-377
+387
 389
 391
 
 3.9
-3.9
+4.0
 4.0
 4.0
 
@@ -26751,12 +26797,12 @@ CHF
 3.1
 3.1
 
-202
+211
 212
 213
 224
 
-2.1
+2.2
 2.2
 2.2
 2.3
@@ -26767,53 +26813,53 @@ CHF
 9951 – 10000
 
 953
-957
+967
 972
 987
 
 9.7
-9.7
+9.8
 9.8
 9.9
 
-786
+795
 799
 813
-817
+827
 
-8.0
+8.1
 8.1
 8.2
-8.2
+8.3
 
-628
+638
 641
-645
+655
 658
 
-6.4
 6.5
 6.5
 6.6
+6.6
 
 501
-503
+513
 516
-518
+528
 
 5.1
-5.1
 5.2
 5.2
+5.3
 
 402
 404
-406
+416
 418
 
 4.1
 4.1
-4.1
+4.2
 4.2
 
 314
@@ -26882,7 +26928,7 @@ CHF
 
 38
 
-Ausgabe 2016
+Ausgabe 2017
 
 %
 
@@ -26915,39 +26961,39 @@ CHF
 11001 – 11500
 11501 – 12000
 
-10.1
+10.2
 10.7
 11.2
-11.6
+11.7
 
-8.5
-9.0
+8.6
+9.1
 9.6
 10.1
 
-6.9
-7.5
+7.0
+7.6
 8.1
 8.6
 
 5.5
 6.0
-6.6
+6.7
 7.2
 
 4.5
 4.9
-5.3
+5.4
 5.8
 
-3.5
+3.6
 4.0
 4.4
 4.9
 
 2.7
 3.1
-3.5
+3.6
 4.0
 
 12001 – 12500
@@ -26957,38 +27003,38 @@ CHF
 
 12.1
 12.6
-13.0
-13.5
+13.1
+13.6
 
 10.6
 11.1
 11.6
 12.1
 
-9.1
+9.2
 9.7
 10.2
-10.6
+10.7
 
-7.7
+7.8
 8.3
 8.8
-9.3
+9.4
 
 6.4
-6.9
+7.0
 7.5
 8.0
 
-5.2
+5.3
 5.7
 6.2
-6.7
+6.8
 
 4.4
 4.8
 5.2
-5.6
+5.7
 
 14001 – 14500
 14501 – 15000
@@ -26996,26 +27042,26 @@ CHF
 15501 – 16000
 
 14.0
-14.4
-14.9
+14.5
+15.0
 15.5
 
-12.5
+12.6
 13.0
 13.5
 14.0
 
-11.1
-11.6
+11.2
+11.7
 12.1
 12.6
 
 9.8
 10.3
 10.8
-11.2
+11.3
 
-8.5
+8.6
 9.0
 9.5
 10.0
@@ -27035,39 +27081,39 @@ CHF
 17001 – 17500
 17501 – 18000
 
-15.9
-16.4
-16.8
-17.2
+16.0
+16.5
+16.9
+17.3
 
 14.5
 15.0
 15.5
 15.9
 
-13.0
+13.1
 13.6
 14.1
 14.6
 
-11.7
+11.8
 12.2
 12.7
-13.2
+13.3
 
 10.5
-10.9
+11.0
 11.4
 11.9
 
-9.2
-9.7
+9.3
+9.8
 10.2
 10.7
 
 8.1
 8.6
-9.0
+9.1
 9.5
 
 18001 – 18500
@@ -27075,39 +27121,39 @@ CHF
 19001 – 19500
 19501 – 20000
 
-17.6
+17.7
 18.0
-18.3
+18.4
 18.7
 
-16.3
-16.7
+16.4
+16.8
 17.1
 17.5
 
-15.0
+15.1
 15.5
 15.9
 16.3
 
-13.7
+13.8
 14.2
-14.6
+14.7
 15.1
 
-12.4
-12.9
+12.5
+13.0
 13.4
 13.9
 
-11.1
+11.2
 11.7
 12.2
 12.7
 
 10.0
-10.4
-10.9
+10.5
+11.0
 11.5
 
 20001 – 20500
@@ -27120,34 +27166,34 @@ CHF
 19.6
 19.9
 
-17.8
-18.1
-18.4
-18.7
+17.9
+18.2
+18.5
+18.8
 
-16.6
+16.7
 17.0
-17.3
-17.6
+17.4
+17.7
 
 15.5
-15.8
+15.9
 16.2
-16.5
+16.6
 
 14.3
 14.7
 15.1
-15.4
+15.5
 
-13.1
-13.5
+13.2
+13.6
 14.0
 14.4
 
-11.9
+12.0
 12.4
-12.8
+12.9
 13.3
 
 22001 – 22500
@@ -27155,39 +27201,39 @@ CHF
 23001 – 23500
 23501 – 24000
 
-20.1
-20.4
+20.2
+20.5
 20.7
-20.9
+21.0
 
-19.0
-19.3
-19.6
+19.1
+19.4
+19.7
 19.9
 
-17.9
+18.0
 18.3
 18.6
-18.8
+18.9
 
 16.9
 17.2
-17.5
-17.8
+17.6
+17.9
 
 15.8
-16.1
+16.2
 16.5
 16.8
 
-14.7
-15.1
-15.4
+14.8
+15.2
+15.5
 15.8
 
 13.7
 14.1
-14.4
+14.5
 14.8
 
 39
@@ -27236,7 +27282,7 @@ CHF
 
 40
 
-Ausgabe 2016
+Ausgabe 2017
 
 %
 
@@ -27269,38 +27315,38 @@ CHF
 25001 – 25500
 25501 – 26000
 
-21.1
+21.2
 21.4
 21.6
-21.8
+21.9
 
-20.1
+20.2
 20.4
-20.6
-20.8
+20.7
+20.9
 
-19.1
+19.2
 19.4
-19.6
-19.9
+19.7
+20.0
 
-18.1
-18.4
+18.2
+18.5
 18.7
-18.9
+19.0
 
-17.1
-17.4
-17.7
+17.2
+17.5
+17.8
 18.0
 
-16.1
-16.4
-16.7
-17.0
+16.2
+16.5
+16.8
+17.1
 
-15.1
-15.4
+15.2
+15.5
 15.8
 16.1
 
@@ -27309,37 +27355,37 @@ CHF
 27001 – 27500
 27501 – 28000
 
-22.0
+22.1
 22.2
 22.4
-22.5
+22.6
 
 21.1
 21.3
 21.5
 21.7
 
-20.1
-20.3
+20.2
+20.4
 20.6
 20.8
 
-19.2
-19.4
+19.3
+19.5
 19.7
-19.9
+20.0
 
 18.3
-18.5
+18.6
 18.8
-19.0
+19.1
 
-17.3
-17.6
+17.4
+17.7
 17.9
-18.1
+18.2
 
-16.4
+16.5
 16.7
 17.0
 17.3
@@ -27349,14 +27395,14 @@ CHF
 29001 – 29500
 29501 – 30000
 
-22.7
-22.9
+22.8
 23.0
-23.2
+23.1
+23.3
 
-21.8
-22.0
-22.2
+21.9
+22.1
+22.3
 22.4
 
 21.0
@@ -27364,24 +27410,24 @@ CHF
 21.4
 21.6
 
-20.1
-20.3
-20.5
-20.7
+20.2
+20.4
+20.6
+20.8
 
-19.2
+19.3
 19.5
-19.7
-19.9
+19.8
+20.0
 
 18.4
-18.6
+18.7
 18.9
 19.1
 
-17.5
+17.6
 17.8
-18.0
+18.1
 18.3
 
 30001 – 35000
@@ -27390,78 +27436,78 @@ CHF
 45001 – 50000
 
 24.0
-25.2
+25.3
 26.2
-26.9
+27.0
 
-23.2
-24.5
+23.3
+24.6
 25.6
-26.4
+26.5
 
 22.5
 23.9
-25.0
+25.1
 25.9
 
-21.7
-23.2
-24.4
-25.3
-
-20.9
-22.5
-23.8
-24.8
-
-20.2
 21.8
-23.2
+23.3
+24.5
+25.4
+
+21.0
+22.6
+23.9
+24.9
+
+20.3
+21.9
+23.3
 24.3
 
-19.4
+19.5
 21.2
-22.6
-23.7
+22.7
+23.8
 
 50001 – 55000
 55001 – 60000
 60001 – 65000
 65001 – 70000
 
-27.5
-28.0
-28.4
-28.9
-
-27.0
-27.6
-28.0
-28.5
-
-26.6
-27.1
 27.6
 28.1
+28.5
+29.0
 
-26.1
-26.7
+27.1
+27.7
+28.1
+28.6
+
+26.6
 27.2
 27.7
+28.2
 
-25.6
-26.3
+26.2
 26.8
 27.3
+27.8
 
-25.1
-25.8
-26.4
+25.7
+26.3
 26.9
+27.4
 
-24.6
-25.4
-26.0
+25.2
+25.9
+26.5
+27.0
+
+24.7
+25.5
+26.1
 26.6
 
 70001 – 75000
@@ -27469,64 +27515,64 @@ CHF
 80001 – 85000
 85001 – 90000
 
-29.2
+29.3
+29.7
+29.9
+30.2
+
+29.0
+29.3
 29.6
 29.9
-30.1
 
-28.9
-29.2
-29.5
-29.8
-
-28.5
-28.9
-29.2
-29.5
-
-28.2
 28.6
-28.9
-29.2
+29.0
+29.3
+29.6
 
-27.8
-28.2
-28.6
-28.9
+28.3
+28.7
+29.0
+29.3
 
-27.5
 27.9
 28.3
-28.6
+28.7
+29.0
 
-27.1
-27.6
+27.5
 28.0
-28.3
+28.4
+28.7
+
+27.2
+27.6
+28.1
+28.4
 
 90001 – 95000
 95001 – 100000
 
-30.2
-30.4
+30.3
+30.5
 
-30.0
 30.1
+30.2
 
+29.8
+30.0
+
+29.5
 29.7
-29.9
-
-29.4
-29.6
 
 29.2
 29.4
 
-28.9
-29.1
+29.0
+29.2
 
-28.6
-28.8
+28.7
+28.9
 
 41
 
@@ -27574,7 +27620,7 @@ CHF
 
 42
 
-Ausgabe 2016
+Ausgabe 2017
 
 %
 
@@ -27904,7 +27950,7 @@ und Nebenleistungen)
 
 44
 
-Ausgabe 2016
+Ausgabe 2017
 Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
 Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
 wird auch angewandt bei eingetragenen Partnerschaften.
@@ -28025,12 +28071,12 @@ CHF
 2.3
 
 14
-15
+16
 17
 19
 
 0.8
-0.8
+0.9
 0.9
 1.0
 
@@ -28122,12 +28168,12 @@ CHF
 66
 70
 74
-76
+78
 
 3.0
 3.1
 3.2
-3.2
+3.3
 
 33
 36
@@ -28174,12 +28220,12 @@ CHF
 2501 – 2550
 2551 – 2600
 
-80
+82
 86
 90
 95
 
-3.3
+3.4
 3.5
 3.6
 3.7
@@ -28194,12 +28240,12 @@ CHF
 2.1
 2.2
 
-19
+21
 22
 27
 30
 
-0.8
+0.9
 0.9
 1.1
 1.2
@@ -28236,21 +28282,21 @@ CHF
 99
 104
 109
-111
+113
 
 3.8
 3.9
 4.0
-4.0
+4.1
 
 65
 69
-70
+73
 74
 
 2.5
 2.6
-2.6
+2.7
 2.7
 
 31
@@ -28369,7 +28415,7 @@ und Nebenleistungen)
 
 46
 
-Ausgabe 2016
+Ausgabe 2017
 Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
 Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
 wird auch angewandt bei eingetragenen Partnerschaften.
@@ -28460,12 +28506,12 @@ CHF
 60
 67
 71
-73
+76
 
 2.0
 2.2
 2.3
-2.3
+2.4
 
 30
 33
@@ -28523,12 +28569,12 @@ CHF
 5.3
 
 116
-117
+121
 123
 128
 
 3.6
-3.6
+3.7
 3.7
 3.8
 
@@ -28588,13 +28634,13 @@ CHF
 3551 – 3600
 
 184
-187
-193
+191
+197
 200
 
 5.4
-5.4
 5.5
+5.6
 5.6
 
 133
@@ -28675,12 +28721,12 @@ CHF
 155
 161
 167
-169
+173
 
 4.3
 4.4
 4.5
-4.5
+4.6
 
 112
 117
@@ -28738,64 +28784,64 @@ CHF
 3951 – 4000
 
 233
-236
-243
-250
+240
+247
+254
 
-6.1
 6.1
 6.2
 6.3
+6.4
 
 175
 182
 188
-190
+194
 
 4.6
 4.7
 4.8
-4.8
+4.9
 
 133
 139
-141
+145
 147
 
 3.5
 3.6
-3.6
+3.7
 3.7
 
 95
-96
+100
 102
 107
 
 2.5
-2.5
+2.6
 2.6
 2.7
 
 57
 65
-66
+70
 71
 
 1.5
 1.7
-1.7
+1.8
 1.8
 
 30
 31
 35
-35
+39
 
 0.8
 0.8
 0.9
-0.9
+1.0
 
 7
 11
@@ -28812,12 +28858,12 @@ CHF
 4101 – 4150
 4151 – 4200
 
-257
+261
 264
 272
 279
 
-6.4
+6.5
 6.5
 6.6
 6.7
@@ -28825,12 +28871,12 @@ CHF
 197
 203
 210
-212
+217
 
 4.9
 5.0
 5.1
-5.1
+5.2
 
 152
 158
@@ -28897,22 +28943,22 @@ CHF
 7.0
 7.1
 
-219
+223
 226
 233
 240
 
-5.2
+5.3
 5.3
 5.4
 5.5
 
-173
+177
 179
 185
 192
 
-4.1
+4.2
 4.2
 4.3
 4.4
@@ -28967,7 +29013,7 @@ und Nebenleistungen)
 
 48
 
-Ausgabe 2016
+Ausgabe 2017
 Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
 Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
 wird auch angewandt bei eingetragenen Partnerschaften.
@@ -29035,14 +29081,14 @@ CHF
 4501 – 4550
 4551 – 4600
 
-314
-322
-330
+318
+326
+334
 338
 
-7.1
 7.2
 7.3
+7.4
 7.4
 
 247
@@ -29055,12 +29101,12 @@ CHF
 5.8
 5.9
 
-194
+199
 201
 208
 215
 
-4.4
+4.5
 4.5
 4.6
 4.7
@@ -29077,21 +29123,21 @@ CHF
 
 110
 116
-117
+122
 123
 
 2.5
 2.6
-2.6
+2.7
 2.7
 
 75
-76
+80
 81
 86
 
 1.7
-1.7
+1.8
 1.8
 1.9
 
@@ -29121,31 +29167,31 @@ CHF
 7.8
 
 277
-280
-288
-296
+285
+292
+300
 
-6.0
 6.0
 6.1
 6.2
+6.3
 
-217
+222
 224
 231
 238
 
-4.7
+4.8
 4.8
 4.9
 5.0
 
-171
+175
 177
 184
 191
 
-3.7
+3.8
 3.8
 3.9
 4.0
@@ -29161,12 +29207,12 @@ CHF
 3.0
 
 92
-93
+98
 99
 105
 
 2.0
-2.0
+2.1
 2.1
 2.2
 
@@ -29188,19 +29234,19 @@ CHF
 381
 390
 398
-402
+407
 
 7.9
 8.0
 8.1
-8.1
+8.2
 
-303
+308
 312
 320
 328
 
-6.3
+6.4
 6.4
 6.5
 6.6
@@ -29218,22 +29264,22 @@ CHF
 193
 199
 206
-208
+213
 
 4.0
 4.1
 4.2
-4.2
+4.3
 
 149
 156
 162
-164
+169
 
 3.1
 3.2
 3.3
-3.3
+3.4
 
 110
 112
@@ -29247,12 +29293,12 @@ CHF
 
 72
 78
-78
+83
 84
 
 1.5
 1.6
-1.6
+1.7
 1.7
 
 5001 – 5050
@@ -29260,13 +29306,13 @@ CHF
 5101 – 5150
 5151 – 5200
 
-412
-421
+417
+426
 430
 439
 
-8.2
 8.3
+8.4
 8.4
 8.5
 
@@ -29280,15 +29326,15 @@ CHF
 6.9
 7.0
 
-266
+271
 274
 281
-284
+289
 
-5.3
+5.4
 5.4
 5.5
-5.5
+5.6
 
 216
 223
@@ -29337,23 +29383,23 @@ CHF
 
 449
 458
-463
-473
+468
+478
 
 8.6
 8.7
-8.7
 8.8
+8.9
 
 370
 379
-383
-392
+388
+397
 
 7.1
 7.2
-7.2
 7.3
+7.4
 
 292
 300
@@ -29368,12 +29414,12 @@ CHF
 240
 247
 255
-258
+263
 
 4.6
 4.7
 4.8
-4.8
+4.9
 
 193
 200
@@ -29385,12 +29431,12 @@ CHF
 3.8
 3.9
 
-146
+151
 152
 159
 166
 
-2.8
+2.9
 2.9
 3.0
 3.1
@@ -29411,42 +29457,42 @@ CHF
 5551 – 5600
 
 482
-487
+492
 497
 507
 
 8.9
-8.9
+9.0
 9.0
 9.1
 
 401
 410
-414
+419
 423
 
 7.4
 7.5
-7.5
+7.6
 7.6
 
 325
-328
+333
 337
 345
 
 6.0
-6.0
+6.1
 6.1
 6.2
 
 265
-268
+273
 276
 284
 
 4.9
-4.9
+5.0
 5.0
 5.1
 
@@ -29485,32 +29531,32 @@ CHF
 5701 – 5750
 5751 – 5800
 
-511
+517
 522
-526
+532
 537
 
-9.1
 9.2
 9.2
 9.3
+9.3
 
 433
-436
+442
 446
 456
 
 7.7
-7.7
+7.8
 7.8
 7.9
 
-348
+354
 357
 366
 375
 
-6.2
+6.3
 6.3
 6.4
 6.5
@@ -29526,33 +29572,33 @@ CHF
 5.3
 
 236
-238
+244
 246
 254
 
 4.2
-4.2
+4.3
 4.3
 4.4
 
-185
+191
 192
-194
+200
 202
 
-3.3
 3.4
 3.4
+3.5
 3.5
 
 140
 147
-148
+154
 155
 
 2.5
 2.6
-2.6
+2.7
 2.7
 
 49
@@ -29565,7 +29611,7 @@ und Nebenleistungen)
 
 50
 
-Ausgabe 2016
+Ausgabe 2017
 Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
 Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
 wird auch angewandt bei eingetragenen Partnerschaften.
@@ -29633,62 +29679,62 @@ CHF
 5901 – 5950
 5951 – 6000
 
-541
-552
+547
+558
 562
-567
+573
 
-9.3
 9.4
 9.5
 9.5
+9.6
 
-460
+466
 470
 479
 483
 
-7.9
+8.0
 8.0
 8.1
 8.1
 
-378
+384
 387
 396
-400
+406
 
-6.5
+6.6
 6.6
 6.7
-6.7
+6.8
 
-308
+314
 317
-319
+325
 328
 
-5.3
 5.4
 5.4
+5.5
 5.5
 
 256
 264
-266
+272
 274
 
 4.4
 4.5
-4.5
+4.6
 4.6
 
-203
+209
 211
 219
 221
 
-3.5
+3.6
 3.6
 3.7
 3.7
@@ -29709,51 +29755,51 @@ CHF
 6151 – 6200
 
 578
-583
+589
 594
 605
 
 9.6
-9.6
+9.7
 9.7
 9.8
 
 494
-498
+504
 508
 518
 
 8.2
-8.2
+8.3
 8.3
 8.4
 
 409
 419
-422
+428
 432
 
 6.8
 6.9
-6.9
+7.0
 7.0
 
-331
+337
 340
-343
+349
 351
 
-5.5
 5.6
 5.6
 5.7
+5.7
 
-277
+283
 285
 294
 296
 
-4.6
+4.7
 4.7
 4.8
 4.8
@@ -29769,12 +29815,12 @@ CHF
 3.9
 
 180
-182
+188
 189
 197
 
 3.0
-3.0
+3.1
 3.1
 3.2
 
@@ -29785,40 +29831,40 @@ CHF
 
 610
 621
-626
+632
 637
 
 9.8
 9.9
-9.9
+10.0
 10.0
 
 522
 533
-537
+543
 548
 
 8.4
 8.5
-8.5
+8.6
 8.6
 
 441
-445
+451
 455
 465
 
 7.1
-7.1
+7.2
 7.2
 7.3
 
-354
+361
 363
 373
 382
 
-5.7
+5.8
 5.8
 5.9
 6.0
@@ -29834,12 +29880,12 @@ CHF
 5.0
 
 249
-251
+257
 259
 267
 
 4.0
-4.0
+4.1
 4.1
 4.2
 
@@ -29858,64 +29904,64 @@ CHF
 6501 – 6550
 6551 – 6600
 
-642
+648
 653
 665
 670
 
-10.0
+10.1
 10.1
 10.2
 10.2
 
-552
+558
 563
 574
-578
+585
 
-8.6
+8.7
 8.7
 8.8
-8.8
+8.9
 
-469
+475
 479
 489
 493
 
-7.3
+7.4
 7.4
 7.5
 7.5
 
-385
+391
 394
 404
-407
+414
 
-6.0
+6.1
 6.1
 6.2
-6.2
+6.3
 
 327
 330
 339
-341
+348
 
 5.1
 5.1
 5.2
-5.2
+5.3
 
 269
 278
-280
+287
 289
 
 4.2
 4.3
-4.3
+4.4
 4.4
 
 218
@@ -29936,30 +29982,30 @@ CHF
 682
 687
 699
-704
+711
 
 10.3
 10.3
 10.4
-10.4
+10.5
 
 589
-594
+600
 605
 616
 
 8.9
-8.9
+9.0
 9.0
 9.1
 
 503
-507
+513
 517
 528
 
 7.6
-7.6
+7.7
 7.7
 7.8
 
@@ -29976,21 +30022,21 @@ CHF
 351
 353
 363
-365
+372
 
 5.3
 5.3
 5.4
-5.4
+5.5
 
-291
+298
 300
-302
+309
 311
 
-4.4
 4.5
 4.5
+4.6
 4.6
 
 238
@@ -30009,54 +30055,54 @@ CHF
 6951 – 7000
 
 716
-721
+728
 734
-739
+746
 
-10.5
 10.5
 10.6
 10.6
+10.7
 
-621
+627
 632
-637
+644
 648
 
-9.1
 9.2
 9.2
 9.3
+9.3
 
-532
+539
 543
-547
+554
 558
 
-7.8
 7.9
 7.9
+8.0
 8.0
 
 450
 453
 463
-467
+474
 
 6.6
 6.6
 6.7
-6.7
+6.8
 
 375
 378
 387
-390
+397
 
 5.5
 5.5
 5.6
-5.6
+5.7
 
 320
 323
@@ -30084,14 +30130,14 @@ CHF
 7151 – 7200
 
 751
-757
+764
 769
-774
+782
 
 10.7
-10.7
 10.8
 10.8
+10.9
 
 660
 665
@@ -30104,34 +30150,34 @@ CHF
 9.5
 
 569
-573
+580
 584
-588
+595
 
-8.1
 8.1
 8.2
 8.2
+8.3
 
-477
+484
 488
-491
+498
 502
 
-6.8
 6.9
 6.9
 7.0
+7.0
 
 400
-403
+410
 413
-416
+423
 
 5.7
-5.7
 5.8
 5.8
+5.9
 
 344
 346
@@ -30143,14 +30189,14 @@ CHF
 5.0
 5.0
 
-281
+288
 290
-292
+299
 301
 
-4.0
 4.1
 4.1
+4.2
 4.2
 
 51
@@ -30163,7 +30209,7 @@ und Nebenleistungen)
 
 52
 
-Ausgabe 2016
+Ausgabe 2017
 Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
 Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
 wird auch angewandt bei eingetragenen Partnerschaften.
@@ -30232,24 +30278,24 @@ CHF
 7351 – 7400
 
 787
-792
+800
 805
-811
+818
 
 10.9
-10.9
 11.0
 11.0
+11.1
 
 693
-698
+705
 710
-715
+722
 
 9.6
-9.6
 9.7
 9.7
+9.8
 
 599
 611
@@ -30262,24 +30308,24 @@ CHF
 8.5
 
 512
-516
+523
 527
 538
 
 7.1
-7.1
+7.2
 7.2
 7.3
 
 426
 436
 439
-442
+449
 
 5.9
 6.0
 6.0
-6.0
+6.1
 
 368
 371
@@ -30307,12 +30353,12 @@ CHF
 7551 – 7600
 
 824
-829
+837
 842
 848
 
 11.1
-11.1
+11.2
 11.2
 11.2
 
@@ -30326,24 +30372,24 @@ CHF
 9.9
 10.0
 
-631
+638
 642
-647
+654
 659
 
-8.5
 8.6
 8.6
 8.7
+8.7
 
-542
+549
 553
-556
+564
 568
 
-7.3
 7.4
 7.4
+7.5
 7.5
 
 452
@@ -30356,14 +30402,14 @@ CHF
 6.3
 6.3
 
-386
+393
 396
-398
+406
 409
 
-5.2
 5.3
 5.3
+5.4
 5.4
 
 334
@@ -30381,64 +30427,64 @@ CHF
 7701 – 7750
 7751 – 7800
 
-854
+861
 867
 880
 886
 
-11.2
+11.3
 11.3
 11.4
 11.4
 
 762
 775
-780
+787
 793
 
 10.0
 10.1
-10.1
+10.2
 10.2
 
 671
-675
+683
 687
-691
+699
 
 8.8
-8.8
 8.9
 8.9
+9.0
 
 579
-583
+590
 594
-598
+606
 
 7.6
-7.6
 7.7
 7.7
+7.8
 
 488
-491
+498
 502
 513
 
 6.4
-6.4
+6.5
 6.5
 6.6
 
-411
+419
 422
-424
+432
 435
 
-5.4
 5.5
 5.5
+5.6
 5.6
 
 358
@@ -30456,62 +30502,62 @@ CHF
 7901 – 7950
 7951 – 8000
 
-892
+899
 905
-911
+919
 925
 
-11.4
 11.5
 11.5
+11.6
 11.6
 
 798
 811
-816
+824
 829
 
 10.2
 10.3
-10.3
+10.4
 10.4
 
 704
-708
+716
 721
 733
 
 9.0
-9.0
+9.1
 9.1
 9.2
 
 610
-614
+622
 626
 638
 
 7.8
-7.8
+7.9
 7.9
 8.0
 
-516
+524
 527
 538
 542
 
-6.6
+6.7
 6.7
 6.8
 6.8
 
-438
+446
 448
 459
 462
 
-5.6
+5.7
 5.7
 5.8
 5.8
@@ -30531,74 +30577,74 @@ CHF
 8101 – 8150
 8151 – 8200
 
-930
+938
 944
-950
+958
 964
 
-11.6
 11.7
 11.7
+11.8
 11.8
 
 834
 847
-853
+861
 866
 
 10.4
 10.5
-10.5
+10.6
 10.6
 
 738
 750
-755
+763
 768
 
 9.2
 9.3
-9.3
+9.4
 9.4
 
-642
+650
 654
-658
+666
 670
 
-8.0
 8.1
 8.1
 8.2
+8.2
 
 553
-557
+565
 568
 580
 
 6.9
-6.9
+7.0
 7.0
 7.1
 
-465
+473
 476
 487
 490
 
-5.8
+5.9
 5.9
 6.0
 6.0
 
-401
+409
 411
-414
+422
 425
 
-5.0
 5.1
 5.1
+5.2
 5.2
 
 8201 – 8250
@@ -30606,64 +30652,64 @@ CHF
 8301 – 8350
 8351 – 8400
 
-970
+978
 984
-990
+999
 1005
 
-11.8
 11.9
 11.9
 12.0
+12.0
 
 871
-877
+885
 890
 904
 
 10.6
-10.6
+10.7
 10.7
 10.8
 
-773
+781
 786
-790
+799
 804
 
-9.4
 9.5
 9.5
 9.6
+9.6
 
-674
+682
 686
 699
-703
+711
 
-8.2
+8.3
 8.3
 8.4
-8.4
+8.5
 
 583
 595
-599
+607
 611
 
 7.1
 7.2
-7.2
+7.3
 7.3
 
-493
+501
 504
-507
+516
 519
 
-6.0
 6.1
 6.1
+6.2
 6.2
 
 427
@@ -30681,65 +30727,65 @@ CHF
 8501 – 8550
 8551 – 8600
 
-1011
+1019
 1025
-1031
+1040
 1046
 
-12.0
 12.1
 12.1
 12.2
+12.2
 
 909
-915
+923
 929
-934
+943
 
-10.8
 10.8
 10.9
 10.9
+11.0
 
-808
+817
 822
-826
+835
 840
 
-9.6
 9.7
 9.7
 9.8
+9.8
 
 716
-720
+728
 733
-737
+746
 
 8.5
-8.5
 8.6
 8.6
+8.7
 
 623
 627
 639
-643
+651
 
 7.4
 7.4
 7.5
-7.5
+7.6
 
-522
+530
 533
 545
-548
+557
 
-6.2
+6.3
 6.3
 6.4
-6.4
+6.5
 
 454
 466
@@ -30761,7 +30807,7 @@ und Nebenleistungen)
 
 54
 
-Ausgabe 2016
+Ausgabe 2017
 Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
 Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
 wird auch angewandt bei eingetragenen Partnerschaften.
@@ -30829,34 +30875,34 @@ CHF
 8701 – 8750
 8751 – 8800
 
-1052
+1060
 1067
 1073
-1079
+1088
 
-12.2
 12.3
 12.3
 12.3
+12.4
 
 948
 962
 968
-974
+982
 
 11.0
 11.1
 11.1
-11.1
+11.2
 
-845
+853
 858
-863
+872
 877
 
-9.8
 9.9
 9.9
+10.0
 10.0
 
 750
@@ -30870,14 +30916,14 @@ CHF
 8.9
 
 655
-659
+667
 671
-675
+684
 
 7.6
-7.6
 7.7
 7.7
+7.8
 
 560
 572
@@ -30905,43 +30951,43 @@ CHF
 8951 – 9000
 
 1094
-1100
+1109
 1115
-1121
+1130
 
 12.4
-12.4
 12.5
 12.5
+12.6
 
 988
 1002
 1008
-1014
+1023
 
 11.2
 11.3
 11.3
-11.3
+11.4
 
-882
+891
 896
-901
+910
 915
 
-10.0
 10.1
 10.1
 10.2
+10.2
 
-785
+794
 798
-803
+812
 816
 
-8.9
 9.0
 9.0
+9.1
 9.1
 
 688
@@ -30954,14 +31000,14 @@ CHF
 7.9
 8.0
 
-591
+600
 603
-606
+615
 619
 
-6.7
 6.8
 6.8
+6.9
 6.9
 
 511
@@ -30980,74 +31026,74 @@ CHF
 9151 – 9200
 
 1137
-1143
+1152
 1158
-1165
+1174
 
 12.6
-12.6
 12.7
 12.7
+12.8
 
 1028
-1034
+1043
 1049
-1055
+1064
 
-11.4
 11.4
 11.5
 11.5
+11.6
 
-920
+929
 934
-939
+949
 954
 
-10.2
 10.3
 10.3
 10.4
+10.4
 
-821
+830
 834
-839
+848
 853
 
-9.1
 9.2
 9.2
 9.3
+9.3
 
-722
+731
 735
-739
+748
 752
 
-8.0
 8.1
 8.1
+8.2
 8.2
 
 631
 635
 647
-651
+660
 
 7.0
 7.0
 7.1
-7.1
+7.2
 
 541
 553
 556
-559
+568
 
 6.0
 6.1
 6.1
-6.1
+6.2
 
 9201 – 9250
 9251 – 9300
@@ -31055,72 +31101,72 @@ CHF
 9351 – 9400
 
 1180
-1187
-1193
+1196
+1202
 1209
 
 12.8
-12.8
-12.8
+12.9
+12.9
 12.9
 
 1070
-1075
+1085
 1091
-1096
+1106
 
-11.6
 11.6
 11.7
 11.7
+11.8
 
-959
+968
 973
-979
+988
 993
 
-10.4
 10.5
 10.5
 10.6
+10.6
 
-857
+867
 871
-876
+885
 890
 
-9.3
 9.4
 9.4
 9.5
+9.5
 
-756
+765
 769
 783
-787
+796
 
-8.2
+8.3
 8.3
 8.4
-8.4
+8.5
 
 664
-667
+677
 680
-684
+693
 
 7.2
-7.2
 7.3
 7.3
+7.4
 
 571
-575
+584
 587
 590
 
 6.2
-6.2
+6.3
 6.3
 6.3
 
@@ -31129,73 +31175,73 @@ CHF
 9501 – 9550
 9551 – 9600
 
-1215
+1225
 1231
-1238
+1247
 1254
 
-12.9
 13.0
 13.0
 13.1
+13.1
 
 1112
-1118
+1127
 1133
-1139
+1149
 
-11.8
 11.8
 11.9
 11.9
+12.0
 
-999
+1008
 1013
-1019
+1028
 1034
 
-10.6
 10.7
 10.7
 10.8
+10.8
 
-895
+904
 909
-914
+923
 928
 
-9.5
 9.6
 9.6
 9.7
+9.7
 
 801
-805
+814
 819
-823
+833
 
 8.5
-8.5
 8.6
 8.6
+8.7
 
 697
 710
-714
+723
 727
 
 7.4
 7.5
-7.5
+7.6
 7.6
 
 603
-606
+615
 619
 631
 
 6.4
-6.4
+6.5
 6.5
 6.6
 
@@ -31205,73 +31251,73 @@ CHF
 9751 – 9800
 
 1260
-1267
+1277
 1283
-1290
+1300
 
 13.1
-13.1
 13.2
 13.2
+13.3
 
 1155
 1161
-1167
+1176
 1182
 
 12.0
 12.0
-12.0
+12.1
 12.1
 
-1039
+1049
 1054
-1060
+1069
 1075
 
-10.8
 10.9
 10.9
 11.0
+11.0
 
-933
+943
 948
-953
+962
 967
 
-9.7
 9.8
 9.8
 9.9
+9.9
 
 837
-841
+851
 855
-860
+869
 
-8.7
 8.7
 8.8
 8.8
+8.9
 
-731
+741
 744
-748
+758
 762
 
-7.6
 7.7
 7.7
+7.8
 7.8
 
 635
 648
-651
+661
 664
 
 6.6
 6.7
-6.7
+6.8
 6.8
 
 9801 – 9850
@@ -31280,73 +31326,73 @@ CHF
 9951 – 10000
 
 1306
-1313
+1323
 1329
-1336
+1346
 
-13.3
 13.3
 13.4
 13.4
+13.5
 
-1188
+1198
 1204
-1210
+1220
 1226
 
-12.1
 12.2
 12.2
 12.3
+12.3
 
-1080
+1090
 1096
-1101
+1111
 1117
 
-11.0
 11.1
 11.1
 11.2
+11.2
 
-972
+982
 987
-992
+1002
 1007
 
-9.9
 10.0
 10.0
 10.1
+10.1
 
 874
-878
+888
 893
 907
 
 8.9
-8.9
+9.0
 9.0
 9.1
 
-766
+776
 780
 794
-798
+807
 
-7.8
+7.9
 7.9
 8.0
-8.0
+8.1
 
-668
+677
 681
-684
+694
 698
 
-6.8
 6.9
 6.9
+7.0
 7.0
 
 55
@@ -31395,7 +31441,7 @@ CHF
 
 56
 
-Ausgabe 2016
+Ausgabe 2017
 
 %
 
@@ -31428,38 +31474,38 @@ CHF
 11001 – 11500
 11501 – 12000
 
-13.6
+13.7
 14.1
-14.5
-15.0
+14.6
+15.1
 
-12.5
+12.6
 13.0
-13.4
+13.5
 13.9
 
-11.4
+11.5
 11.9
-12.3
+12.4
 12.8
 
 10.4
-10.8
-11.3
+10.9
+11.4
 11.8
 
-9.3
-9.8
+9.4
+9.9
 10.3
 10.8
 
 8.3
-8.8
+8.9
 9.3
 9.8
 
 7.3
-7.8
+7.9
 8.4
 8.9
 
@@ -31470,72 +31516,22 @@ CHF
 
 15.5
 16.0
-16.4
-16.8
+16.5
+16.9
 
-14.3
+14.4
 14.9
-15.3
-15.8
+15.4
+15.9
 
 13.3
-13.7
+13.8
 14.3
 14.8
 
-12.2
-12.7
-13.2
-13.7
-
-11.2
-11.7
-12.2
-12.7
-
-10.3
-10.8
-11.2
-11.7
-
-9.3
-9.8
-10.3
-10.8
-
-14001 – 14500
-14501 – 15000
-15001 – 15500
-15501 – 16000
-
-17.2
-17.6
-18.0
-18.3
-
-16.2
-16.7
-17.1
-17.4
-
-15.2
-15.7
-16.1
-16.5
-
-14.2
-14.7
-15.2
-15.6
-
-13.2
-13.7
-14.2
-14.7
-
-12.2
-12.7
-13.2
+12.3
+12.8
+13.3
 13.7
 
 11.3
@@ -31543,45 +31539,95 @@ CHF
 12.2
 12.7
 
+10.3
+10.8
+11.3
+11.8
+
+9.4
+9.9
+10.4
+10.8
+
+14001 – 14500
+14501 – 15000
+15001 – 15500
+15501 – 16000
+
+17.3
+17.7
+18.0
+18.4
+
+16.3
+16.7
+17.1
+17.5
+
+15.3
+15.8
+16.2
+16.6
+
+14.3
+14.8
+15.2
+15.7
+
+13.2
+13.8
+14.2
+14.7
+
+12.2
+12.7
+13.3
+13.8
+
+11.3
+11.8
+12.3
+12.8
+
 16001 – 16500
 16501 – 17000
 17001 – 17500
 17501 – 18000
 
-18.6
+18.7
 19.0
-19.3
-19.6
+19.4
+19.7
 
 17.8
-18.1
-18.4
+18.2
+18.5
 18.8
 
-16.9
+17.0
 17.3
-17.6
-17.9
+17.7
+18.0
 
+16.1
+16.5
+16.8
+17.2
+
+15.2
+15.6
 16.0
 16.4
-16.8
-17.1
-
-15.1
-15.5
-15.9
-16.3
 
 14.2
-14.6
+14.7
 15.1
 15.5
 
-13.2
-13.7
+13.3
+13.8
 14.2
-14.6
+14.7
 
 18001 – 18500
 18501 – 19000
@@ -31590,37 +31636,37 @@ CHF
 
 19.9
 20.2
-20.4
+20.5
 20.7
 
 19.1
 19.4
 19.7
-19.9
+20.0
 
 18.3
-18.6
-18.9
-19.2
+18.7
+19.0
+19.3
 
 17.5
-17.8
-18.1
+17.9
+18.2
 18.5
 
 16.7
-17.0
-17.3
+17.1
+17.4
 17.7
 
 15.9
-16.2
+16.3
 16.6
-16.9
+17.0
 
-15.0
-15.4
-15.8
+15.1
+15.5
+15.9
 16.2
 
 20001 – 20500
@@ -31628,78 +31674,78 @@ CHF
 21001 – 21500
 21501 – 22000
 
-20.9
-21.1
+21.0
+21.2
 21.4
 21.6
 
-20.2
-20.4
-20.7
-20.9
+20.3
+20.5
+20.8
+21.0
 
 19.5
-19.7
-20.0
+19.8
+20.1
 20.3
 
-18.7
-19.0
-19.3
+18.8
+19.1
+19.4
 19.6
 
-18.0
-18.3
-18.6
-18.9
+18.1
+18.4
+18.7
+19.0
 
 17.3
 17.6
-17.9
-18.2
+18.0
+18.3
 
-16.5
-16.8
+16.6
+16.9
 17.2
-17.5
+17.6
 
 22001 – 22500
 22501 – 23000
 23001 – 23500
 23501 – 24000
 
-21.8
-22.0
+21.9
+22.1
 22.2
 22.4
 
-21.1
+21.2
 21.4
 21.6
 21.8
 
-20.5
-20.7
-20.9
-21.1
+20.6
+20.8
+21.0
+21.2
 
-19.8
+19.9
 20.1
-20.3
-20.5
+20.4
+20.6
 
 19.2
-19.4
+19.5
 19.7
-19.9
+20.0
 
-18.5
+18.6
 18.8
-19.0
+19.1
 19.3
 
-17.8
-18.1
+17.9
+18.2
 18.4
 18.7
 
@@ -31749,7 +31795,7 @@ CHF
 
 58
 
-Ausgabe 2016
+Ausgabe 2017
 
 %
 
@@ -31782,20 +31828,20 @@ CHF
 25001 – 25500
 25501 – 26000
 
-22.5
-22.7
+22.6
+22.8
 22.9
-23.0
+23.1
 
 22.0
-22.1
-22.3
-22.5
+22.2
+22.4
+22.6
 
 21.4
 21.6
-21.7
-21.9
+21.8
+22.0
 
 20.8
 21.0
@@ -31805,57 +31851,57 @@ CHF
 20.2
 20.4
 20.6
-20.8
+20.9
 
-19.5
-19.8
-20.0
-20.2
-
-18.9
-19.2
-19.4
 19.6
+19.8
+20.1
+20.3
+
+19.0
+19.2
+19.5
+19.7
 
 26001 – 26500
 26501 – 27000
 27001 – 27500
 27501 – 28000
 
-23.2
 23.3
-23.5
+23.4
 23.6
+23.7
 
-22.6
-22.8
+22.7
+22.9
 23.0
-23.1
+23.2
 
-22.1
+22.2
 22.3
-22.4
-22.6
+22.5
+22.7
 
 21.6
-21.7
-21.9
+21.8
+22.0
 22.1
 
-21.0
-21.2
+21.1
+21.3
 21.4
 21.6
 
-20.4
-20.6
-20.8
-21.0
+20.5
+20.7
+20.9
+21.1
 
 19.9
-20.1
-20.3
-20.5
+20.2
+20.4
+20.6
 
 28001 – 28500
 28501 – 29000
@@ -31863,37 +31909,37 @@ CHF
 29501 – 30000
 
 23.8
-23.9
+24.0
 24.1
-24.2
+24.3
 
 23.3
-23.4
+23.5
 23.6
-23.7
+23.8
 
 22.8
-22.9
 23.0
-23.2
+23.1
+23.3
 
-22.2
-22.4
+22.3
+22.5
 22.6
-22.7
+22.8
 
-21.7
-21.9
+21.8
+22.0
 22.1
-22.2
+22.3
 
-21.2
-21.4
+21.3
+21.5
 21.6
-21.7
+21.8
 
-20.7
-20.9
+20.8
+21.0
 21.1
 21.3
 
@@ -31902,39 +31948,39 @@ CHF
 40001 – 45000
 45001 – 50000
 
-24.9
-25.9
-26.7
+25.0
+26.0
+26.8
 27.4
 
-24.4
-25.5
+24.5
+25.6
 26.4
 27.1
 
-24.0
-25.1
-26.0
+24.1
+25.2
+26.1
 26.8
 
-23.5
+23.6
 24.8
-25.7
+25.8
 26.5
 
-23.1
+23.2
 24.4
 25.4
 26.2
 
-22.6
+22.7
 24.0
-25.0
+25.1
 25.9
 
 22.2
 23.6
-24.7
+24.8
 25.6
 
 50001 – 55000
@@ -31942,37 +31988,37 @@ CHF
 60001 – 65000
 65001 – 70000
 
-27.9
-28.3
+28.0
+28.4
 28.8
-29.1
+29.2
 
-27.6
-28.1
-28.5
-28.9
+27.7
+28.2
+28.6
+29.0
 
-27.3
-27.8
-28.3
-28.7
-
-27.1
-27.6
-28.1
-28.5
-
-26.8
 27.4
-27.8
-28.3
+27.9
+28.4
+28.8
 
-26.5
-27.1
-27.6
+27.2
+27.7
 28.1
+28.6
 
-26.3
+26.9
+27.4
+27.9
+28.4
+
+26.6
+27.2
+27.7
+28.2
+
+26.4
 26.9
 27.4
 27.9
@@ -31982,64 +32028,64 @@ CHF
 80001 – 85000
 85001 – 90000
 
-29.5
-29.8
-30.0
-30.2
-
-29.3
 29.6
 29.9
 30.1
+30.3
 
-29.1
 29.4
 29.7
-29.9
+30.0
+30.1
 
-28.9
 29.2
 29.5
 29.8
+30.0
 
-28.7
-29.0
-29.4
-29.6
-
-28.5
-28.9
-29.2
-29.4
-
-28.3
-28.7
 29.0
 29.3
+29.6
+29.8
+
+28.8
+29.1
+29.4
+29.7
+
+28.6
+29.0
+29.3
+29.5
+
+28.4
+28.8
+29.1
+29.4
 
 90001 – 95000
 95001 – 100000
 
 30.4
-30.5
+30.6
+
+30.3
+30.4
 
 30.2
 30.3
 
-30.1
+30.0
 30.2
 
 29.9
-30.1
+30.0
 
-29.8
+29.7
 29.9
 
 29.6
 29.8
-
-29.5
-29.7
 
 59
 
@@ -32083,7 +32129,7 @@ CHF
 
 60
 
-Ausgabe 2016
+Ausgabe 2017
 
 %
 
@@ -32394,7 +32440,7 @@ CHF
 
 62
 
-Ausgabe 2016
+Ausgabe 2017
 
 %
 
@@ -32676,7 +32722,7 @@ und Nebenleistungen)
 
 64
 
-Ausgabe 2016
+Ausgabe 2017
 Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
 lebende und verwitwete steuerpflichtige Personen, die mit Kindern
 im gleichen Haushalt zusammen leben (Alleinerziehende).
@@ -32869,12 +32915,12 @@ CHF
 27
 31
 31
-32
+35
 
 0.8
 0.9
 0.9
-0.9
+1.0
 
 3
 3
@@ -33126,22 +33172,22 @@ CHF
 4301 – 4350
 4351 – 4400
 
-67
+71
 72
 73
 78
 
-1.6
+1.7
 1.7
 1.7
 1.8
 
-25
+29
 29
 30
 30
 
-0.6
+0.7
 0.7
 0.7
 0.7
@@ -33196,7 +33242,7 @@ und Nebenleistungen)
 
 66
 
-Ausgabe 2016
+Ausgabe 2017
 Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
 lebende und verwitwete steuerpflichtige Personen, die mit Kindern
 im gleichen Haushalt zusammen leben (Alleinerziehende).
@@ -33268,12 +33314,12 @@ CHF
 
 35
 35
-36
+40
 41
 
 0.8
 0.8
-0.8
+0.9
 0.9
 
 4
@@ -33343,12 +33389,12 @@ CHF
 
 4
 4
-4
+9
 9
 
 0.1
 0.1
-0.1
+0.2
 0.2
 
 4
@@ -33461,23 +33507,23 @@ CHF
 2.8
 2.8
 
-65
+70
 71
 71
 77
 
-1.3
+1.4
 1.4
 1.4
 1.5
 
 25
-25
+30
 30
 31
 
 0.5
-0.5
+0.6
 0.6
 0.6
 
@@ -33527,12 +33573,12 @@ CHF
 3.0
 
 78
-84
+89
 90
 91
 
 1.5
-1.6
+1.7
 1.7
 1.7
 
@@ -33581,14 +33627,14 @@ CHF
 5501 – 5550
 5551 – 5600
 
-162
+168
 169
-171
+176
 178
 
-3.0
 3.1
 3.1
+3.2
 3.2
 
 97
@@ -33604,12 +33650,12 @@ CHF
 43
 43
 49
-50
+55
 
 0.8
 0.8
 0.9
-0.9
+1.0
 
 5
 5
@@ -33647,12 +33693,12 @@ CHF
 5751 – 5800
 
 185
-187
+192
 194
 202
 
 3.3
-3.3
+3.4
 3.4
 3.5
 
@@ -33667,12 +33713,12 @@ CHF
 2.3
 
 56
-56
+62
 62
 63
 
 1.0
-1.0
+1.1
 1.1
 1.1
 
@@ -33716,7 +33762,7 @@ und Nebenleistungen)
 
 68
 
-Ausgabe 2016
+Ausgabe 2017
 Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
 lebende und verwitwete steuerpflichtige Personen, die mit Kindern
 im gleichen Haushalt zusammen leben (Alleinerziehende).
@@ -33841,24 +33887,24 @@ CHF
 6101 – 6150
 6151 – 6200
 
-222
+228
 230
 238
 240
 
-3.7
+3.8
 3.8
 3.9
 3.9
 
 150
 157
-159
+165
 166
 
 2.5
 2.6
-2.6
+2.7
 2.7
 
 84
@@ -33909,22 +33955,22 @@ CHF
 249
 251
 259
-261
+267
 
 4.0
 4.0
 4.1
-4.1
+4.2
 
 174
 175
 183
-184
+191
 
 2.8
 2.8
 2.9
-2.9
+3.0
 
 99
 106
@@ -34102,12 +34148,12 @@ CHF
 6951 – 7000
 
 327
-330
+336
 339
 348
 
 4.8
-4.8
+4.9
 4.9
 5.0
 
@@ -34121,12 +34167,12 @@ CHF
 3.5
 3.6
 
-156
+163
 165
 173
 174
 
-2.3
+2.4
 2.4
 2.5
 2.5
@@ -34166,22 +34212,22 @@ CHF
 7101 – 7150
 7151 – 7200
 
-351
+358
 360
 370
 373
 
-5.0
+5.1
 5.1
 5.2
 5.2
 
-252
+259
 261
 270
 272
 
-3.6
+3.7
 3.7
 3.8
 3.8
@@ -34196,12 +34242,12 @@ CHF
 2.7
 2.7
 
-105
+112
 113
 114
 121
 
-1.5
+1.6
 1.6
 1.6
 1.7
@@ -34236,7 +34282,7 @@ und Nebenleistungen)
 
 70
 
-Ausgabe 2016
+Ausgabe 2017
 Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
 lebende und verwitwete steuerpflichtige Personen, die mit Kindern
 im gleichen Haushalt zusammen leben (Alleinerziehende).
@@ -34309,12 +34355,12 @@ CHF
 281
 283
 293
-295
+302
 
 3.9
 3.9
 4.0
-4.0
+4.1
 
 202
 203
@@ -34326,12 +34372,12 @@ CHF
 2.9
 2.9
 
-130
+137
 138
 139
 147
 
-1.8
+1.9
 1.9
 1.9
 2.0
@@ -34361,15 +34407,15 @@ CHF
 7501 – 7550
 7551 – 7600
 
-408
+415
 418
 428
-431
+439
 
-5.5
+5.6
 5.6
 5.7
-5.7
+5.8
 
 304
 313
@@ -34382,12 +34428,12 @@ CHF
 4.3
 
 222
-224
+231
 233
 234
 
 3.0
-3.0
+3.1
 3.1
 3.1
 
@@ -34404,12 +34450,12 @@ CHF
 81
 89
 90
-90
+98
 
 1.1
 1.2
 1.2
-1.2
+1.3
 
 37
 37
@@ -34428,12 +34474,12 @@ CHF
 
 442
 452
-455
+463
 466
 
 5.8
 5.9
-5.9
+6.0
 6.0
 
 327
@@ -34477,12 +34523,12 @@ CHF
 1.4
 
 45
-46
+53
 54
 54
 
 0.6
-0.6
+0.7
 0.7
 0.7
 
@@ -34492,12 +34538,12 @@ CHF
 7951 – 8000
 
 477
-480
+488
 491
 502
 
 6.1
-6.1
+6.2
 6.2
 6.3
 
@@ -34512,12 +34558,12 @@ CHF
 4.7
 
 266
-267
+275
 277
 287
 
 3.4
-3.4
+3.5
 3.5
 3.6
 
@@ -34556,15 +34602,15 @@ CHF
 8101 – 8150
 8151 – 8200
 
-505
+513
 516
 528
-531
+539
 
-6.3
+6.4
 6.4
 6.5
-6.5
+6.6
 
 377
 387
@@ -34632,12 +34678,12 @@ CHF
 6.8
 
 403
-405
+413
 416
 427
 
 4.9
-4.9
+5.0
 5.0
 5.1
 
@@ -34652,22 +34698,22 @@ CHF
 4.0
 
 230
-231
+239
 241
 242
 
 2.8
-2.8
+2.9
 2.9
 2.9
 
 156
-157
+165
 166
 175
 
 1.9
-1.9
+2.0
 2.0
 2.1
 
@@ -34689,20 +34735,20 @@ CHF
 581
 584
 596
-600
+608
 
 6.9
 6.9
 7.0
-7.0
+7.1
 
 438
-440
+449
 451
 463
 
 5.2
-5.2
+5.3
 5.3
 5.4
 
@@ -34719,22 +34765,22 @@ CHF
 252
 254
 264
-265
+274
 
 3.0
 3.0
 3.1
-3.1
+3.2
 
 176
-177
+186
 187
-188
+197
 
 2.1
-2.1
 2.2
 2.2
+2.3
 
 109
 110
@@ -34756,7 +34802,7 @@ und Nebenleistungen)
 
 72
 
-Ausgabe 2016
+Ausgabe 2017
 Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
 lebende und verwitwete steuerpflichtige Personen, die mit Kindern
 im gleichen Haushalt zusammen leben (Alleinerziehende).
@@ -34817,21 +34863,21 @@ CHF
 8751 – 8800
 
 612
-615
+624
 628
-631
+640
 
-7.1
 7.1
 7.2
 7.2
+7.3
 
-465
+474
 477
 488
 491
 
-5.4
+5.5
 5.5
 5.6
 5.6
@@ -34847,14 +34893,14 @@ CHF
 4.4
 
 276
-277
+286
 287
-289
+298
 
 3.2
-3.2
 3.3
 3.3
+3.4
 
 198
 199
@@ -34867,12 +34913,12 @@ CHF
 2.4
 
 129
-130
+138
 139
 140
 
 1.5
-1.5
+1.6
 1.6
 1.6
 
@@ -34883,12 +34929,12 @@ CHF
 
 644
 656
-660
+669
 673
 
 7.3
 7.4
-7.4
+7.5
 7.5
 
 503
@@ -34902,24 +34948,24 @@ CHF
 5.9
 
 388
-390
+399
 401
 403
 
 4.4
-4.4
+4.5
 4.5
 4.5
 
 300
-301
+310
 312
-314
+323
 
 3.4
-3.4
 3.5
 3.5
+3.6
 
 220
 221
@@ -34946,22 +34992,22 @@ CHF
 9101 – 9150
 9151 – 9200
 
-676
+685
 689
 702
 706
 
-7.5
+7.6
 7.6
 7.7
 7.7
 
-532
+541
 544
 556
 559
 
-5.9
+6.0
 6.0
 6.1
 6.1
@@ -34977,14 +35023,14 @@ CHF
 4.7
 
 324
-326
+335
 337
-339
+348
 
 3.6
-3.6
 3.7
 3.7
+3.8
 
 234
 245
@@ -35022,32 +35068,32 @@ CHF
 8.0
 
 571
-575
+584
 587
 600
 
 6.2
-6.2
+6.3
 6.3
 6.4
 
 442
-445
+454
 456
-459
+468
 
 4.8
-4.8
 4.9
 4.9
+5.0
 
 350
-352
+361
 363
 365
 
 3.8
-3.8
+3.9
 3.9
 3.9
 
@@ -35076,35 +35122,35 @@ CHF
 9501 – 9550
 9551 – 9600
 
-754
+763
 767
 781
 785
 
-8.0
+8.1
 8.1
 8.2
 8.2
 
 603
 615
-619
+628
 631
 
 6.4
 6.5
-6.5
+6.6
 6.6
 
 471
 473
 485
-488
+497
 
 5.0
 5.0
 5.1
-5.1
+5.2
 
 377
 379
@@ -35142,23 +35188,23 @@ CHF
 9751 – 9800
 
 798
-803
+812
 816
 830
 
 8.3
-8.3
+8.4
 8.4
 8.5
 
-635
+644
 648
-651
+661
 664
 
-6.6
 6.7
 6.7
+6.8
 6.8
 
 500
@@ -35171,12 +35217,12 @@ CHF
 5.3
 5.3
 
-394
+404
 406
 408
 420
 
-4.1
+4.2
 4.2
 4.2
 4.3
@@ -35191,12 +35237,12 @@ CHF
 3.3
 3.4
 
-221
+231
 232
 233
 244
 
-2.3
+2.4
 2.4
 2.4
 2.5
@@ -35208,12 +35254,12 @@ CHF
 
 835
 849
-853
+863
 867
 
 8.5
 8.6
-8.6
+8.7
 8.7
 
 677
@@ -35227,12 +35273,12 @@ CHF
 7.1
 
 530
-533
+543
 545
 558
 
 5.4
-5.4
+5.5
 5.5
 5.6
 
@@ -35247,14 +35293,14 @@ CHF
 4.5
 
 334
-335
+345
 347
-349
+359
 
 3.4
-3.4
 3.5
 3.5
+3.6
 
 245
 256
@@ -35308,7 +35354,7 @@ CHF
 
 74
 
-Ausgabe 2016
+Ausgabe 2017
 
 %
 
@@ -35339,17 +35385,17 @@ CHF
 
 9.0
 9.5
-10.0
+10.1
 10.6
 
 7.4
 8.0
 8.5
-9.0
+9.1
 
 5.9
-6.4
-7.0
+6.5
+7.1
 7.6
 
 4.7
@@ -35363,7 +35409,7 @@ CHF
 5.1
 
 2.9
-3.3
+3.4
 3.8
 4.2
 
@@ -35372,20 +35418,20 @@ CHF
 13001 – 13500
 13501 – 14000
 
-11.0
-11.5
-12.0
-12.5
+11.1
+11.6
+12.1
+12.6
 
 9.6
 10.1
 10.6
 11.1
 
-8.1
+8.2
 8.7
 9.2
-9.7
+9.8
 
 6.8
 7.3
@@ -35408,14 +35454,14 @@ CHF
 15501 – 16000
 
 13.0
-13.4
+13.5
 14.0
 14.5
 
 11.6
 12.1
-12.5
-13.0
+12.6
+13.1
 
 10.2
 10.7
@@ -35427,48 +35473,48 @@ CHF
 9.9
 10.4
 
-7.6
+7.7
 8.2
 8.7
-9.1
+9.2
 
 6.4
-6.9
+7.0
 7.5
-7.9
+8.0
 
 16001 – 16500
 16501 – 17000
 17001 – 17500
 17501 – 18000
 
-15.0
+15.1
 15.5
-15.9
+16.0
 16.4
 
-13.5
+13.6
 14.1
 14.6
-15.0
+15.1
 
-12.1
+12.2
 12.7
 13.2
 13.7
 
 10.9
-11.3
-11.8
+11.4
+11.9
 12.4
 
-9.6
-10.1
+9.7
+10.2
 10.6
 11.1
 
-8.4
-8.9
+8.5
+9.0
 9.4
 9.9
 
@@ -35479,31 +35525,31 @@ CHF
 
 16.8
 17.2
-17.5
+17.6
 17.9
 
 15.5
-15.9
-16.3
+16.0
+16.4
 16.7
 
 14.2
-14.6
+14.7
 15.1
 15.5
 
 12.9
 13.4
-13.8
+13.9
 14.3
 
 11.6
-12.1
+12.2
 12.6
 13.1
 
 10.4
-10.8
+10.9
 11.4
 11.9
 
@@ -35512,34 +35558,34 @@ CHF
 21001 – 21500
 21501 – 22000
 
-18.2
-18.5
-18.8
-19.1
+18.3
+18.6
+18.9
+19.2
 
-17.0
+17.1
 17.4
-17.7
-18.0
+17.8
+18.1
 
 15.9
-16.2
+16.3
 16.6
-16.9
+17.0
 
 14.7
 15.1
 15.5
-15.8
+15.9
 
-13.5
-13.9
+13.6
+14.0
 14.4
-14.7
+14.8
 
 12.4
 12.8
-13.2
+13.3
 13.7
 
 22001 – 22500
@@ -35547,35 +35593,35 @@ CHF
 23001 – 23500
 23501 – 24000
 
-19.4
-19.7
+19.5
+19.8
 20.0
-20.2
+20.3
 
-18.3
-18.6
-18.9
-19.2
+18.4
+18.7
+19.0
+19.3
 
-17.2
+17.3
 17.6
 17.9
 18.2
 
 16.2
-16.5
-16.8
-17.1
+16.6
+16.9
+17.2
 
-15.1
+15.2
 15.5
-15.8
-16.1
+15.9
+16.2
 
-14.0
-14.4
+14.1
+14.5
 14.8
-15.1
+15.2
 
 75
 
@@ -35621,7 +35667,7 @@ CHF
 
 76
 
-Ausgabe 2016
+Ausgabe 2017
 
 %
 
@@ -35650,69 +35696,69 @@ CHF
 25001 – 25500
 25501 – 26000
 
-20.5
-20.7
+20.6
+20.8
 21.0
 21.2
 
 19.5
-19.7
+19.8
 20.0
-20.2
+20.3
 
 18.5
 18.8
-19.0
+19.1
 19.3
 
 17.5
 17.8
-18.0
-18.3
+18.1
+18.4
 
-16.4
+16.5
 16.8
 17.1
 17.4
 
 15.5
 15.8
-16.1
-16.4
+16.2
+16.5
 
 26001 – 26500
 26501 – 27000
 27001 – 27500
 27501 – 28000
 
-21.4
-21.6
-21.8
+21.5
+21.7
+21.9
 22.0
 
 20.5
 20.7
-20.9
-21.1
+21.0
+21.2
 
-19.5
+19.6
 19.8
-20.0
-20.2
+20.1
+20.3
 
 18.6
-18.8
-19.1
-19.3
+18.9
+19.2
+19.4
 
 17.7
-17.9
-18.2
-18.4
+18.0
+18.3
+18.5
 
-16.7
-17.0
-17.3
+16.8
+17.1
+17.4
 17.6
 
 28001 – 28500
@@ -35721,33 +35767,33 @@ CHF
 29501 – 30000
 
 22.2
-22.3
-22.5
+22.4
+22.6
 22.7
 
-21.3
+21.4
 21.5
 21.7
-21.8
+21.9
 
-20.4
-20.6
-20.8
-21.0
+20.5
+20.7
+20.9
+21.1
 
 19.6
 19.8
-20.0
-20.2
+20.1
+20.3
 
 18.7
-18.9
+19.0
 19.2
 19.4
 
-17.8
+17.9
 18.1
-18.3
+18.4
 18.6
 
 30001 – 35000
@@ -35756,125 +35802,125 @@ CHF
 45001 – 50000
 
 23.5
-24.8
-25.8
+24.9
+25.9
 26.6
 
-22.7
-24.1
-25.2
-26.0
+22.8
+24.2
+25.3
+26.1
 
 22.0
-23.4
-24.6
-25.5
+23.5
+24.7
+25.6
 
-21.2
+21.3
 22.8
-24.0
-25.0
+24.1
+25.1
 
 20.5
-22.1
-23.4
-24.4
+22.2
+23.5
+24.5
 
-19.7
-21.4
-22.8
-23.9
+19.8
+21.5
+22.9
+24.0
 
 50001 – 55000
 55001 – 60000
 60001 – 65000
 65001 – 70000
 
-27.2
-27.7
-28.2
-28.6
-
-26.7
 27.3
 27.8
-28.2
+28.3
+28.7
 
-26.2
-26.9
+26.8
 27.4
+27.9
+28.3
+
+26.3
+26.9
+27.5
 27.9
 
 25.8
-26.4
-27.0
+26.5
+27.1
 27.5
 
-25.3
-26.0
+25.4
+26.1
 26.6
-27.1
+27.2
 
-24.8
-25.5
+24.9
+25.6
 26.2
-26.7
+26.8
 
 70001 – 75000
 75001 – 80000
 80001 – 85000
 85001 – 90000
 
-29.0
+29.1
 29.4
 29.7
-29.9
+30.0
 
 28.7
-29.0
-29.3
-29.6
+29.1
+29.4
+29.7
 
-28.3
-28.7
-29.0
-29.3
-
-27.9
 28.4
-28.7
-29.0
+28.8
+29.1
+29.4
 
-27.6
 28.0
 28.4
-28.7
+28.8
+29.1
 
-27.2
 27.7
 28.1
-28.4
+28.5
+28.8
+
+27.3
+27.8
+28.2
+28.5
 
 90001 – 95000
 95001 – 100000
 
-30.1
 30.2
+30.3
 
-29.8
+29.9
 30.0
 
-29.5
-29.7
+29.6
+29.8
 
 29.3
-29.4
+29.5
 
+29.1
+29.3
+
+28.8
 29.0
-29.2
-
-28.7
-28.9
 
 10 % Nebenerwerb
 
@@ -35943,13 +35989,12 @@ quellensteuer@ag.ch
 www.ag.ch/steuern
 
 651.711
-
-Anhang 3 zur Verordnung über die Quellensteuer vom 22. November 2000
+Anhang 3 zur Verordnung über die Quellensteuer vom 22. November 2000 (SAR 651.711)
 
 Tarif
 für die Quellensteuer auf Kapitalleistungen aus Vorsorge an
 Personen mit Wohnsitz im Ausland
-Gültig ab 1. Januar 2016
+Gültig ab 1. Januar 2017
 
 Tarif A
 Alleinstehende:
@@ -35974,55 +36019,94 @@ Personen, die in eingetragenen Partnerschaften leben.
 Zu beziehen
 beim Kantonalen Steueramt, Sektion Quellensteuer, Tellistrasse 67, Postfach 2531, 5001 Aarau
 
-651.711
-
 Tarif A
 Alleinstehende
-Ausgabe 2016
+Ausgabe 2017
 
 Kapitalleistung
 CHF
-0
-CHF 16'001
-CHF 17'001
-CHF 19'001
-CHF 20'001
-CHF 21'001
-CHF 22'001
-CHF 24'001
-CHF 25'001
-CHF 26'001
-CHF 27'001
-CHF 29'001
-CHF 30'001
-CHF 32'001
-CHF 33'001
-CHF 35'001
-CHF 36'001
-CHF 38'001
-CHF 40'001
-CHF 41'001
-CHF 43'001
-CHF 45'001
-CHF 47'001
-CHF 49'001
-CHF 51'001
-CHF 53'001
-CHF 55'001
-CHF 58'001
-CHF 60'001
-CHF 63'001
-CHF 65'001
-CHF 68'001
-CHF 71'001
-CHF 74'001
-CHF 77'001
-CHF 80'001
-CHF 84'001
-CHF 87'001
-CHF 91'001
-CHF 95'001
-CHF 100'001
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+
+*1'000
+16'001
+17'001
+19'001
+20'001
+21'001
+22'001
+24'001
+25'001
+26'001
+27'001
+29'001
+30'001
+32'001
+33'001
+34'001
+36'001
+38'001
+40'001
+41'001
+43'001
+45'001
+47'001
+49'001
+51'001
+53'001
+55'001
+57'001
+60'001
+62'001
+65'001
+68'001
+71'001
+74'001
+77'001
+80'001
+83'001
+86'001
+90'001
+94'001
+99'001
 
 Steuersatz
 bis 16'000
@@ -36039,7 +36123,7 @@ bis 29'000
 bis 30'000
 bis 32'000
 bis 33'000
-bis 35'000
+bis 34'000
 bis 36'000
 bis 38'000
 bis 40'000
@@ -36051,21 +36135,21 @@ bis 49'000
 bis 51'000
 bis 53'000
 bis 55'000
-bis 58'000
+bis 57'000
 bis 60'000
-bis 63'000
+bis 62'000
 bis 65'000
 bis 68'000
 bis 71'000
 bis 74'000
 bis 77'000
 bis 80'000
-bis 84'000
-bis 87'000
-bis 91'000
-bis 95'000
-bis 100'000
-bis 104'000
+bis 83'000
+bis 86'000
+bis 90'000
+bis 94'000
+bis 99'000
+bis 103'000
 
 1.0
 1.1
@@ -36194,46 +36278,46 @@ CHF
 CHF
 CHF
 
-104'001
-108'001
-113'001
-118'001
-123'001
-128'001
-133'001
-138'001
-143'001
-149'001
-154'001
-160'001
-166'001
-171'001
-177'001
-184'001
-190'001
-198'001
-206'001
-215'001
-224'001
-235'001
-246'001
-258'001
-272'001
-288'001
-305'001
-325'001
-344'001
-364'001
-387'001
-414'001
-444'001
-478'001
-519'001
-567'001
-625'001
-696'001
-785'001
-902'001
+103'001
+107'001
+112'001
+117'001
+122'001
+127'001
+132'001
+137'001
+142'001
+148'001
+153'001
+158'001
+164'001
+170'001
+176'001
+182'001
+189'001
+196'001
+204'001
+212'001
+222'001
+232'001
+243'001
+255'001
+268'001
+283'001
+300'001
+319'001
+339'001
+358'001
+381'001
+406'001
+434'001
+468'001
+506'001
+552'001
+606'001
+673'001
+755'001
+862'001
 
 Steuersatz
 bis
@@ -36278,45 +36362,45 @@ bis
 bis
 über
 
-108'000
-113'000
-118'000
-123'000
-128'000
-133'000
-138'000
-143'000
-149'000
-154'000
-160'000
-166'000
-171'000
-177'000
-184'000
-190'000
-198'000
-206'000
-215'000
-224'000
-235'000
-246'000
-258'000
-272'000
-288'000
-305'000
-325'000
-344'000
-364'000
-387'000
-414'000
-444'000
-478'000
-519'000
-567'000
-625'000
-696'000
-785'000
-902'000
+107'000
+112'000
+117'000
+122'000
+127'000
+132'000
+137'000
+142'000
+148'000
+153'000
+158'000
+164'000
+170'000
+176'000
+182'000
+189'000
+196'000
+204'000
+212'000
+222'000
+232'000
+243'000
+255'000
+268'000
+283'000
+300'000
+319'000
+339'000
+358'000
+381'000
+406'000
+434'000
+468'000
+506'000
+552'000
+606'000
+673'000
+755'000
+862'000
 1'000'000
 1'000'000
 
@@ -36362,53 +36446,54 @@ bis
 9.0
 9.0
 
-%
-%
-%
-%
-%
-%
-%
-%
-%
-%
-%
-%
-%
-%
-%
-%
-%
-%
-%
-%
-%
-%
-%
-%
-%
-%
-%
-%
-%
-%
-%
-%
-%
-%
-%
-%
-%
-%
-%
-%
-%
+* Bei Leistungen von weniger als CHF 1'000.- im Kalenderjahr entfällt die Quellensteuerpflicht gemäss Anhang 1
+der Verordnung über die Quellensteuer (QStV-AG) vom 22.11.2000
 
-651.711
+%
+%
+%
+%
+%
+%
+%
+%
+%
+%
+%
+%
+%
+%
+%
+%
+%
+%
+%
+%
+%
+%
+%
+%
+%
+%
+%
+%
+%
+%
+%
+%
+%
+%
+%
+%
+%
+%
+%
+%
+%
 
 Tarif B
 Verheiratete / Halbfamilien / Partnerschaften
-Ausgabe 2016
+Ausgabe 2017
 
 Kapitalleistung
 CHF
@@ -36451,19 +36536,19 @@ CHF
 CHF
 CHF
 
-0
+*1'000
 31'001
 33'001
-36'001
+35'001
 38'001
 40'001
 42'001
 45'001
-48'001
+47'001
 50'001
 52'001
 54'001
-57'001
+56'001
 59'001
 62'001
 65'001
@@ -36472,24 +36557,24 @@ CHF
 73'001
 76'001
 79'001
-82'001
-85'001
-88'001
+81'001
+84'001
+87'001
 91'001
-95'001
+94'001
 98'001
-102'001
-105'001
-109'001
-113'001
-117'001
-121'001
+101'001
+104'001
+108'001
+112'001
+116'001
+120'001
 125'001
-129'001
-133'001
-137'001
+128'001
+132'001
+136'001
 141'001
-146'001
+145'001
 
 Steuersatz
 bis
@@ -36534,43 +36619,43 @@ bis
 
 31'000
 33'000
-36'000
+35'000
 38'000
 40'000
 42'000
 45'000
-48'000
+47'000
 50'000
 52'000
 54'000
-57'000
+56'000
 59'000
 62'000
-65'000
+64'000
 67'000
 70'000
 73'000
 76'000
 79'000
-82'000
-85'000
-88'000
+81'000
+84'000
+87'000
 91'000
-95'000
+94'000
 98'000
-102'000
-105'000
-109'000
-113'000
-117'000
-121'000
+101'000
+104'000
+108'000
+112'000
+116'000
+120'000
 125'000
-129'000
-133'000
-137'000
+128'000
+132'000
+136'000
 141'000
-146'000
-150'000
+145'000
+149'000
 
 1.0
 1.1
@@ -36692,46 +36777,49 @@ CHF
 CHF
 CHF
 CHF
+CHF
 
-150'001
-154'001
-159'001
-163'001
-168'001
-173'001
-178'001
-184'001
-190'001
-196'001
-204'001
-210'001
-218'001
-225'001
-234'001
-242'001
-252'001
-262'001
-273'001
-286'001
-299'001
-314'001
-330'001
-345'001
-362'001
-380'001
-401'001
-424'001
-449'001
-478'001
-511'001
-548'001
-592'001
-643'001
-693'001
-748'001
-811'001
-886'001
+149'001
+153'001
+158'001
+162'001
+167'001
+172'001
+177'001
+183'001
+189'001
+195'001
+202'001
+209'001
+216'001
+224'001
+232'001
+240'001
+250'001
+260'001
+271'001
+283'001
+296'001
+310'001
+326'001
+341'001
+357'001
+375'001
+395'001
+417'001
+442'001
+470'001
+501'001
+537'001
+579'001
+628'001
+679'001
+731'001
+791'001
+863'001
+968'001
 
+bis
 bis
 bis
 bis
@@ -36773,43 +36861,44 @@ bis
 über
 
 Steuersatz
-154'000
-159'000
-163'000
-168'000
-173'000
-178'000
-184'000
-190'000
-196'000
-204'000
-210'000
-218'000
-225'000
-234'000
-242'000
-252'000
-262'000
-273'000
-286'000
-299'000
-314'000
-330'000
-345'000
-362'000
-380'000
-401'000
-424'000
-449'000
-478'000
-511'000
-548'000
-592'000
-643'000
-693'000
-748'000
-811'000
-886'000
+153'000
+158'000
+162'000
+167'000
+172'000
+177'000
+183'000
+189'000
+195'000
+202'000
+209'000
+216'000
+224'000
+232'000
+240'000
+250'000
+260'000
+271'000
+283'000
+296'000
+310'000
+326'000
+341'000
+357'000
+375'000
+395'000
+417'000
+442'000
+470'000
+501'000
+537'000
+579'000
+628'000
+679'000
+731'000
+791'000
+863'000
+968'000
 1'000'000
 1'000'000
 
@@ -36851,8 +36940,13 @@ Steuersatz
 8.4
 8.5
 8.6
-8.6
+8.7
+8.7
 
+* Bei Leistungen von weniger als CHF 1'000.- im Kalenderjahr entfällt die Quellensteuerpflicht gemäss Anhang 1
+der Verordnung über die Quellensteuer (QStV-AG) vom 22.11.2000
+
+%
 %
 %
 %
