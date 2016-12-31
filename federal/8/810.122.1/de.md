@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/132"
 title: "Verordnung vom 14. Februar 2007 über genetische Untersuchungen beim Menschen (GUMV)"
 short: "GUMV"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/132/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-132-20130101-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/132/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-132-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 810.122.1
 
 (GUMV)
-vom 14. Februar 2007 (Stand am 1. Januar 2013)
+vom 14. Februar 2007 (Stand am 1. Januar 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 8 Absätze 2 und 3 Buchstabe b, 12 Absatz 4 und 35 Absatz 1
@@ -47,10 +47,10 @@ c.
 die Zusammensetzung und die Organisation der Expertenkommission für
 genetische Untersuchungen beim Menschen (Expertenkommission).
 
-2 Sie legt zudem die genetischen Untersuchungen fest, deren Durchführung keiner
+2 Sie legt zudem die zyto- und molekulargenetischen Untersuchungen fest, die ohne
 
-Bewilligung bedarf.
-Art. 22
+Bewilligung durchgeführt werden dürfen.2
+Art. 23
 
 Zuständige Bundesstelle
 
@@ -65,22 +65,24 @@ AS 2007 651
 1
 SR 810.12
 2
+Fassung gemäss Ziff. I der V vom 23. Nov. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4917).
+3
 Fassung gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 15. Sept. 2010
 (AS 2010 3829).
 
 1
 
 810.122.1
-Art. 43
+Art. 44
 
 Medizin und Menschenwürde
 
 Ausnahmen von der Bewilligungspflicht
 
-Genetische Untersuchungen zur Typisierung von Blutgruppen sowie Blut- und
-Gewebemerkmalen dürfen ohne Bewilligung durchgeführt werden, ausser wenn sie
-im Rahmen der Abklärung einer Erbkrankheit oder einer Krankheitsveranlagung
-stattfinden.
+Zyto- und molekulargenetische Untersuchungen zur Typisierung von Blutgruppen
+sowie Blut- und Gewebemerkmalen dürfen ohne Bewilligung durchgeführt werden,
+ausser wenn sie im Rahmen der Abklärung einer Erbkrankheit oder einer Krankheitsveranlagung stattfinden.
 
 2. Kapitel:
 Durchführung zyto- und molekulargenetischer Untersuchungen
@@ -110,77 +112,68 @@ Qualifikation der Laborleiterin oder des Laborleiters
 
 1 Die Laborleiterin oder der Laborleiter muss sich über einen der folgenden Titel
 
-oder Studienabschlüsse ausweisen können:4
+oder Studienabschlüsse ausweisen können:5
+a.6 Spezialistin oder Spezialist für medizinisch-genetische Analytik FAMH oder
+Spezialistin oder Spezialist für Labormedizin FAMH, medizinische Genetik;
+b.7 Spezialistin oder Spezialist für klinisch-chemische Analytik FAMH oder
+Spezialistin oder Spezialist für Labormedizin FAMH, Schwerpunkt klinische Chemie;
+c.8 Spezialistin oder Spezialist für hämatologische Analytik FAMH oder Spezialistin oder Spezialist für Labormedizin FAMH, Schwerpunkt Hämatologie;
 
-3
 4
 5
 6
+7
+8
 
 2
 
-a.
-
-Spezialistin oder Spezialist für medizinisch-genetische Analytik FAMH;
-
-b.
-
-Spezialistin oder Spezialist für klinisch-chemische Analytik FAMH;
-
-c.
-
-Spezialistin oder Spezialist für hämatologische Analytik FAMH;
-
-d.
-
-Spezialistin oder Spezialist für klinisch-immunologische Analytik FAMH;
-
-e.
-
-Spezialistin oder Spezialist für labormedizinische Analytik FAMH (pluridisziplinär);
-
-f.5
-
-Fachärztin oder Facharzt für Pathologie nach dem Medizinalberufegesetz
-vom 23. Juni 20066 (MedBG) mit einem von der FMH erteilten Schwerpunkt in Molekularpathologie;
-
+Fassung gemäss Ziff. I der V vom 23. Nov. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4917).
 Fassung gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 15. Sept. 2010
 (AS 2010 3829).
-Fassung gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 15. Sept. 2010
-(AS 2010 3829).
-Fassung gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 15. Sept. 2010
-(AS 2010 3829).
-SR 811.11
+Fassung gemäss Ziff. I der V vom 23. Nov. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4917).
+Fassung gemäss Ziff. I der V vom 23. Nov. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4917).
+Fassung gemäss Ziff. I der V vom 23. Nov. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4917).
 
 Genetische Untersuchungen beim Menschen. V
 
 810.122.1
 
-g.7 ein abgeschlossenes Studium einer universitären Hochschule im Sinne von
-Artikel 3 Absatz 1 des Universitätsförderungsgesetzes vom 8. Oktober 19998
-oder einer staatlich anerkannten oder akkreditierten ausländischen universitären Hochschule im Bereich der Chemie, der Biochemie, der Mikrobiologie
-oder der Biologie;
-h.9 eine abgeschlossene universitäre Ausbildung nach dem MedBG in Humanmedizin, Zahnmedizin, Veterinärmedizin oder Pharmazie.
+d.9 Spezialistin oder Spezialist für klinisch-immunologische Analytik FAMH
+oder Spezialistin oder Spezialist für Labormedizin FAMH, Schwerpunkt
+Immunologie;
+e.
+
+Spezialistin oder Spezialist für labormedizinische Analytik FAMH (pluridisziplinär);
+
+f.10 Fachärztin oder Facharzt für Pathologie, speziell Molekularpathologie;
+g.11 ein abgeschlossenes Studium einer universitären Hochschule im Sinne von
+Artikel 3 Absatz 1 des Universitätsförderungsgesetzes vom 8. Oktober
+199912 oder einer staatlich anerkannten oder akkreditierten ausländischen
+universitären Hochschule im Bereich der Chemie, der Biochemie, der Mikrobiologie oder der Biologie;
+h.13 eine abgeschlossene universitäre Ausbildung nach dem MedBG in Humanmedizin, Zahnmedizin, Veterinärmedizin oder Pharmazie.
 2 Wurde ein Titel nach Absatz 1 Buchstaben b–e vor dem 1. März 2003 erworben,
 
 so wird der Zusatz «inkl. DNS/RNS-Diagnostik» benötigt.
-3 Das Eidgenössische Departement des Innern (EDI) entscheidet über die Gleich-
+3 Das BAG entscheidet über die Gleichwertigkeit ausländischer Titel mit Titeln nach
 
-wertigkeit ausländischer Titel mit Titeln nach Absatz 1 Buchstaben a–e.10
+Absatz 1 Buchstaben a–e.14
 3bis Das BAG kann Laboratorien, deren Leiterin oder Leiter über einen anderen Titel
 oder Studienabschluss verfügt, eine auf die Dauer des Verfahrens betreffend die
-Anerkennung der Gleichwertigkeit befristete Bewilligung erteilen.11
-4 …12
+Anerkennung der Gleichwertigkeit befristete Bewilligung erteilen.15
+4 …16
 
-Art. 713
+Art. 717
 
 Qualifikation des Laborpersonals
 
 Mindestens die Hälfte des mit Analysen beauftragten Laborpersonals muss sich
 ausweisen können über:
+a.
 
-7
-8
 9
 10
 11
@@ -188,29 +181,23 @@ ausweisen können über:
 13
 14
 15
-
-a.
+16
+17
+18
 
 einen der folgenden Abschlüsse nach dem Berufsbildungsgesetz vom
-13. Dezember 200214 (BBG):
-1. ein eidgenössisches Diplom als biomedizinische Analytikerin oder
-biomedizinischer Analytiker,
-2. eine Berufsausbildung als Laborantin oder Laborant EFZ (Biologie),
-3. einen gestützt auf Artikel 68 des BBG als gleichwertig mit den Abschlüssen nach den Ziffern 1 und 2 anerkannten ausländischen Berufsabschluss;
-
-b.
-
-ein abgeschlossenes Studium einer universitären Hochschule im Sinne von
-Artikel 3 Absatz 1 des Universitätsförderungsgesetzes vom 8. Oktober 199915
-oder einer staatlich anerkannten oder akkreditierten ausländischen Hoch-
-
+13. Dezember 200218 (BBG):
+Fassung gemäss Ziff. I der V vom 23. Nov. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4917).
+Fassung gemäss Ziff. I der V vom 23. Nov. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4917).
 Eingefügt durch Ziff. I der V vom 18. Aug. 2010, in Kraft seit 15. Sept. 2010
 (AS 2010 3829).
 SR 414.20
 Eingefügt durch Ziff. I der V vom 18. Aug. 2010, in Kraft seit 15. Sept. 2010
 (AS 2010 3829).
-Fassung gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 15. Sept. 2010
-(AS 2010 3829).
+Fassung gemäss Ziff. III der V vom 9. Dez. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4927).
 Eingefügt durch Ziff. I der V vom 18. Aug. 2010, in Kraft seit 15. Sept. 2010
 (AS 2010 3829).
 Aufgehoben durch Ziff. I der V vom 18. Aug. 2010, mit Wirkung seit 15. Sept. 2010
@@ -218,7 +205,6 @@ Aufgehoben durch Ziff. I der V vom 18. Aug. 2010, mit Wirkung seit 15. Sept. 201
 Fassung gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 15. Sept. 2010
 (AS 2010 3829).
 SR 412.10
-SR 414.20
 
 3
 
@@ -226,18 +212,32 @@ SR 414.20
 
 Medizin und Menschenwürde
 
-schule im Bereich der Chemie, der Biochemie, der Mikrobiologie oder der
+1.
+
+ein eidgenössisches Diplom als biomedizinische Analytikerin oder biomedizinischer Analytiker,
+eine Berufsausbildung als Laborantin oder Laborant EFZ (Biologie),
+einen gestützt auf Artikel 68 des BBG als gleichwertig mit den Abschlüssen nach den Ziffern 1 und 2 anerkannten ausländischen Berufsabschluss;
+
+2.
+3.
+
+b.
+
+ein abgeschlossenes Studium einer universitären Hochschule im Sinne von
+Artikel 3 Absatz 1 des Universitätsförderungsgesetzes vom 8. Oktober 199919
+oder einer staatlich anerkannten oder akkreditierten ausländischen Hochschule im Bereich der Chemie, der Biochemie, der Mikrobiologie oder der
 Biologie;
+
 c.
 
 ein abgeschlossenes Diplomstudium einer Fachhochschule im Sinne des
-Fachhochschulgesetzes vom 6. Oktober 199516 (FHSG) oder ein gestützt auf
+Fachhochschulgesetzes vom 6. Oktober 199520 (FHSG) oder ein gestützt auf
 Artikel 7 Absatz 5 FHSG anerkanntes ausländisches Diplom im Bereich der
 Chemie, der Biochemie, der Mikrobiologie oder der Biologie; oder
 
 d.
 
-eine abgeschlossene universitäre Ausbildung nach dem MedBG17 in Humanmedizin, Zahnmedizin, Veterinärmedizin oder Pharmazie.
+eine abgeschlossene universitäre Ausbildung nach dem MedBG21 in Humanmedizin, Zahnmedizin, Veterinärmedizin oder Pharmazie.
 
 Art. 8
 
@@ -254,8 +254,15 @@ Bewilligungsgesuch
 
 1 Das Gesuch um Bewilligung zur Durchführung zyto- oder molekulargenetischer
 
-Untersuchungen ist dem BAG18 einzureichen.
+Untersuchungen ist dem BAG22 einzureichen.
 2 Das Gesuch muss enthalten:
+
+19
+20
+21
+22
+
+4
 
 a.
 
@@ -275,7 +282,17 @@ d.
 eine Liste der Untersuchungen, die durchgeführt werden sollen, und der
 hierzu verwendeten Verfahren.
 
+SR 414.20
+SR 414.71
+SR 811.11
+Ausdruck gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 15. Sept. 2010
+(AS 2010 3829). Die Anpassung wurde im ganzen Text vorgenommen.
+
+Genetische Untersuchungen beim Menschen. V
+
 Art. 10
+
+810.122.1
 
 Geltungsdauer der Bewilligung
 
@@ -284,48 +301,32 @@ Geltungsdauer der Bewilligung
 
 Ablauf einzureichen. Es muss die Angaben nach Artikel 9 Absatz 2 enthalten oder
 bestätigen.
-
-16
-17
-18
-
-4
-
-SR 414.71
-SR 811.11
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
-wurde im ganzen Text vorgenommen.
-
-Genetische Untersuchungen beim Menschen. V
-
 Art. 11
-
-810.122.1
 
 Sachlicher Umfang der Bewilligung
 
 1 Laboratorien, die von einer Spezialistin oder einem Spezialisten für medizinisch-
 
-genetische Analytik FAMH geleitet werden, sind zur Durchführung aller zyto- und
-molekulargenetischen Untersuchungen zugelassen.
-2 Das EDI19 bestimmt, welche molekulargenetischen Untersuchungen Laboratorien,
-die von einer Spezialistin oder einem Spezialisten mit einem Titel nach Artikel 6
-Absatz 1 Buchstaben b–f geleitet werden, durchführen dürfen. Es berücksichtigt
-dabei die fachlichen Anforderungen an die einzelnen Untersuchungen.
+genetische Analytik FAMH oder einer Spezialistin oder einem Spezialisten für
+Labormedizin FAMH, medizinische Genetik, geleitet werden, sind zur Durchführung aller zyto- und molekulargenetischen Untersuchungen zugelassen.23
+2 Das Eidgenössische Departement des Innern (EDI) bestimmt, welche molekular-
+
+genetischen Untersuchungen Laboratorien, die von einer Spezialistin oder einem
+Spezialisten mit einem Titel nach Artikel 6 Absatz 1 Buchstaben b–f geleitet werden, durchführen dürfen. Es berücksichtigt dabei die fachlichen Anforderungen an
+die einzelnen Untersuchungen.24
 3 Laboratorien, deren Leiterin oder Leiter über einen Studienabschluss nach Arti-
 
 kel 6 Absatz 1 Buchstabe g oder h verfügt, können zur Durchführung derjenigen
 genetischen Untersuchungen zugelassen werden, die keines der nach Artikel 8
 GUMG bewilligten Laboratorien durchführt. Die Leiterin oder der Leiter muss
-nachweisen, dass sie oder er für die Durchführung und Interpretation dieser Untersuchungen über die notwendige Fachkompetenz verfügt.20
+nachweisen, dass sie oder er für die Durchführung und Interpretation dieser Untersuchungen über die notwendige Fachkompetenz verfügt.25
 4 Bietet nach Erteilung einer Bewilligung nach Absatz 3 eines der nach Artikel 8
 
 GUMG bewilligten Laboratorien die Durchführung der gleichen Untersuchungen an,
 so kann die Bewilligung nach Absatz 3 erneuert werden, wenn die Leiterin oder der
 Leiter nachweist, dass sie oder er weiterhin über die notwendige Fachkompetenz
 verfügt. Bei einem Wechsel in der Laborleitung erteilt das BAG nur noch eine
-Bewilligung nach Absatz 1 oder 2.21
+Bewilligung nach Absatz 1 oder 2.26
 Art. 12
 
 Kontrolle
@@ -336,6 +337,27 @@ stimmungen dieser Verordnung eingehalten werden.
 2 Es kann jederzeit angemeldete oder unangemeldete Inspektionen durchführen oder
 
 anordnen.
+
+23
+24
+25
+26
+
+Fassung gemäss Ziff. I der V vom 23. Nov. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4917).
+Fassung gemäss Ziff. III der V vom 9. Dez. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4927).
+Eingefügt durch Ziff. I der V vom 18. Aug. 2010, in Kraft seit 15. Sept. 2010
+(AS 2010 3829).
+Eingefügt durch Ziff. I der V vom 18. Aug. 2010, in Kraft seit 15. Sept. 2010
+(AS 2010 3829).
+
+5
+
+810.122.1
+
+Medizin und Menschenwürde
+
 3 Es kann für die Durchführung der Inspektionen externe Expertinnen und Experten
 
 beiziehen.
@@ -350,27 +372,7 @@ Akkreditierte Laboratorien
 1 Verfügt ein nach Artikel 8 Absatz 1 GUMG bewilligtes Laboratorium über eine
 
 Akkreditierung nach der Akkreditierungs- und Bezeichnungsverordnung vom
-
-19
-
-20
-21
-
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
-wurde im ganzen Text vorgenommen.
-Eingefügt durch Ziff. I der V vom 18. Aug. 2010, in Kraft seit 15. Sept. 2010
-(AS 2010 3829).
-Eingefügt durch Ziff. I der V vom 18. Aug. 2010, in Kraft seit 15. Sept. 2010
-(AS 2010 3829).
-
-5
-
-810.122.1
-
-Medizin und Menschenwürde
-
-17. Juni 199622, so ersetzen die Nachkontrollen der Schweizerischen Akkreditierungsstelle im akkreditierten Bereich die periodischen Inspektionen nach Artikel 12
+17. Juni 199627, so ersetzen die Nachkontrollen der Schweizerischen Akkreditierungsstelle im akkreditierten Bereich die periodischen Inspektionen nach Artikel 12
 Absatz 1.
 2 Die Schweizerische Akkreditierungsstelle informiert das BAG laufend über die
 
@@ -399,13 +401,29 @@ Qualitätsmanagementsystem und externe Qualitätskontrolle
 
 1 Das Laboratorium muss für die Durchführung der zyto- oder molekulargenetischen
 
-Untersuchungen ein geeignetes Qualitätsmanagementsystem betreiben; es berücksichtigt dabei die Normen nach Anhang 1. Das EDI kann dazu einen Leitfaden erlassen.
+Untersuchungen ein geeignetes Qualitätsmanagementsystem betreiben; es berücksichtigt dabei die Normen nach Anhang 1. Das EDI28 kann dazu einen Leitfaden erlassen.
 2 Das
 
 Laboratorium muss sich regelmässig der externen Qualitätskontrolle nach
-Anhang 2 unterziehen.23
+Anhang 2 unterziehen.29
+
+27
+28
+29
+
+6
+
+SR 946.512
+Ausdruck gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 15. Sept. 2010
+(AS 2010 3829). Die Anpassung wurde im ganzen Text vorgenommen.
+Fassung gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 15. Sept. 2010
+(AS 2010 3829).
+
+Genetische Untersuchungen beim Menschen. V
 
 Art. 16
+
+810.122.1
 
 Aufbewahrung von Unterlagen
 
@@ -421,21 +439,7 @@ berichte sicher aufzubewahren oder, falls dies nicht möglich ist, dem BAG zu ü
 
 sorgen, dass die Untersuchungsberichte und weitere Patientendaten vor unbefugtem
 Zugriff gesichert sind.
-
-22
-23
-
-6
-
-SR 946.512
-Fassung gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 15. Sept. 2010
-(AS 2010 3829).
-
-Genetische Untersuchungen beim Menschen. V
-
 Art. 17
-
-810.122.1
 
 Stellvertretung der Laborleiterin oder des Laborleiters
 
@@ -455,8 +459,11 @@ b.
 
 einem bewilligten Laboratorium im Rahmen eines Unterauftrags;
 
-c.24 Laboratorien im Ausland, die in ihrem Land zur Durchführung genetischer
+c.30
+
+Laboratorien im Ausland, die in ihrem Land zur Durchführung genetischer
 Untersuchungen berechtigt sind.
+
 Art. 19
 
 Melde- und Berichterstattungspflicht
@@ -467,7 +474,11 @@ leiters und die Verlegung der Räumlichkeiten innerhalb von 30 Tagen melden.
 2 Es muss dem BAG einmal jährlich einen Tätigkeitsbericht erstatten.
 3 Der Bericht muss jeweils bis Ende Juni für das vergangene Kalenderjahr einge-
 
-reicht werden und insbesondere die folgenden Punkte umfassen:25
+reicht werden und insbesondere die folgenden Punkte umfassen:31
+
+30
+31
+
 a.
 
 Anzahl und Art der durchgeführten zyto- oder molekulargenetischen Untersuchungen;
@@ -476,12 +487,22 @@ b.
 
 verwendete Methoden;
 
+Eingefügt durch Ziff. I der V vom 18. Aug. 2010, in Kraft seit 15. Sept. 2010
+(AS 2010 3829).
+Fassung gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 15. Sept. 2010
+(AS 2010 3829).
+
+7
+
+810.122.1
 c.
+
+Medizin und Menschenwürde
 
 Vergabe von Unteraufträgen ins Ausland: Art und Anzahl der zyto- oder
 molekulargenetischen Untersuchungen sowie Name und Adresse des unterbeauftragten Laboratoriums;
 
-d.26 Zusammenstellung der Auswertungen der externen Qualitätskontrolle nach
+d.32 Zusammenstellung der Auswertungen der externen Qualitätskontrolle nach
 Artikel 15 Absatz 2.
 Art. 20
 
@@ -492,24 +513,6 @@ Unteraufträge
 Unterauftrag in der Schweiz nur an ein anderes Laboratorium weitergeleitet werden,
 wenn dieses im Bereich, in dem es mit der Untersuchung beauftragt wird, über die
 notwendige Bewilligung verfügt.
-
-24
-25
-26
-
-Eingefügt durch Ziff. I der V vom 18. Aug. 2010, in Kraft seit 15. Sept. 2010
-(AS 2010 3829).
-Fassung gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 15. Sept. 2010
-(AS 2010 3829).
-Fassung gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 15. Sept. 2010
-(AS 2010 3829).
-
-7
-
-810.122.1
-
-Medizin und Menschenwürde
-
 2 Das weiterleitende Laboratorium muss der veranlassenden Ärztin oder dem veran-
 
 lassenden Arzt melden, an welches Laboratorium es den Auftrag weiterleitet.
@@ -525,7 +528,7 @@ dem Stand von Wissenschaft und Technik gewährleistet ist.
 Ärztin oder dem veranlassenden Arzt melden, an welches ausländische Laboratorium es den Auftrag weiterleitet.
 3 Für die Weiterleitung von Patientendaten an ein ausländisches Laboratorium gelten
 
-die Anforderungen nach Artikel 6 des Bundesgesetzes vom 19. Juni 199227 über den
+die Anforderungen nach Artikel 6 des Bundesgesetzes vom 19. Juni 199233 über den
 Datenschutz.
 
 3. Kapitel: Durchführung von Reihenuntersuchungen
@@ -538,6 +541,11 @@ Bewilligungsgesuch
 BAG einzureichen.
 2 Das Gesuch muss enthalten:
 
+32
+33
+
+8
+
 a.
 
 das Anwendungskonzept;
@@ -547,7 +555,15 @@ b.
 den Nachweis, dass die Voraussetzungen nach Artikel 12 Absatz 2 GUMG
 erfüllt sind.
 
+Fassung gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 15. Sept. 2010
+(AS 2010 3829).
+SR 235.1
+
+Genetische Untersuchungen beim Menschen. V
+
 Art. 23
+
+810.122.1
 
 Erteilung der Bewilligung
 
@@ -564,17 +580,6 @@ Meldungen
 1 Die Inhaberin oder der Inhaber der Bewilligung muss den Abschluss der Reihen-
 
 untersuchung innerhalb von 30 Tagen dem BAG melden.
-
-27
-
-8
-
-SR 235.1
-
-Genetische Untersuchungen beim Menschen. V
-
-810.122.1
-
 2 Beim Abbruch einer Reihenuntersuchung verkürzt sich diese Frist auf 15 Tage. In
 
 der Meldung sind die Gründe für den Abbruch anzugeben.
@@ -638,6 +643,12 @@ neue wissenschaftliche Erkenntnisse dies gebieten.
 Änderungen im Anwendungskonzept bedürfen der vorgängigen
 Bewilligung des BAG.
 
+9
+
+810.122.1
+
+Medizin und Menschenwürde
+
 4. Kapitel: Information
 Art. 27
 
@@ -651,12 +662,6 @@ Information der Kantone
 
 Das BAG informiert die Kantone über die Erteilung, die Erneuerung, den Entzug
 oder die Sistierung von Bewilligungen zur Durchführung von zyto- oder molekulargenetischen Untersuchungen.
-
-9
-
-810.122.1
-
-Medizin und Menschenwürde
 
 5. Kapitel: Gebühren
 Art. 29
@@ -680,7 +685,7 @@ Inspektion (pro Halbtag und Inspektorin/Inspektor)
 
 2 Für Verfügungen und Dienstleistungen nach Artikel 5 Absatz 3 der Allgemeinen
 
-Gebührenverordnung vom 8. September 200428 (AllgGebV) kann ein Zuschlag von
+Gebührenverordnung vom 8. September 200434 (AllgGebV) kann ein Zuschlag von
 bis zu 50 Prozent des ordentlichen Gebührenansatzes erhoben werden.
 3 Im Übrigen gelten die Bestimmungen der AllgGebV.
 
@@ -693,6 +698,11 @@ Zusammensetzung und Wahl
 2 Sie setzt sich zusammen aus Ärztinnen oder Ärzten, die genetische Untersuchun-
 
 gen veranlassen, sowie aus Fachpersonen folgender Bereiche:
+
+34
+
+10
+
 a.
 
 medizinische Genetik;
@@ -705,6 +715,10 @@ c.
 
 Arbeitsmedizin;
 
+SR 172.041.1
+
+Genetische Untersuchungen beim Menschen. V
+
 d.
 
 Qualitätssicherung;
@@ -716,6 +730,8 @@ Forschung im Bereich der medizinischen Genetik;
 f.
 
 Erstellung von DNA-Profilen.
+
+810.122.1
 
 3 Der Bundesrat wählt die Präsidentin oder den Präsidenten und die weiteren Mit-
 
@@ -732,18 +748,7 @@ kann sie für öffentlich erklären.
 2 Die Mitglieder der Expertenkommission und alle anderen Personen, die sie zur
 
 Erfüllung ihrer Aufgaben beizieht, sind zur Wahrung des Amtsgeheimnisses verpflichtet, soweit das EDI sie im Einzelfall nicht ausdrücklich davon entbindet.
-
-28
-
-10
-
-SR 172.041.1
-
-Genetische Untersuchungen beim Menschen. V
-
 Art. 32
-
-810.122.1
 
 Interne Organisation und Sekretariat
 
@@ -768,12 +773,28 @@ Finanzierung
 1 Die Tätigkeiten der Expertenkommission werden vom EDI finanziert.
 2 Die Mitglieder der Expertenkommission werden nach der Regierungs- und Ver-
 
-waltungsorganisationsverordnung vom 25. November 199829 entschädigt.30
-Art. 3531
+waltungsorganisationsverordnung vom 25. November 199835 entschädigt.36
+Art. 3537
 
 Anwendbares Recht
 
-Im Übrigen gelten die Bestimmungen der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 199832.
+Im Übrigen gelten die Bestimmungen der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 199838.
+
+35
+36
+37
+38
+
+SR 172.010.1
+Fassung gemäss Ziff. I 2.6 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
+Fassung gemäss Ziff. I 2.6 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
+SR 172.010.1
+
+11
+
+810.122.1
+
+Medizin und Menschenwürde
 
 7. Kapitel: Schlussbestimmungen
 Art. 36
@@ -782,32 +803,13 @@ Nachführung von Anhängen
 
 Das EDI kann die Anhänge entsprechend der internationalen oder der technischen
 Entwicklung nachführen. Es nimmt Nachführungen, die sich als technische Handelshemmnisse auswirken können, im Einvernehmen mit dem Eidgenössischen
-Departement für Wirtschaft, Bildung und Forschung33 vor.
-
-29
-30
-31
-32
-33
-
-SR 172.010.1
-Fassung gemäss Ziff. I 2.6 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
-Fassung gemäss Ziff. I 2.6 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
-SR 172.010.1
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
-
-11
-
-810.122.1
+Departement für Wirtschaft, Bildung und Forschung39 vor.
 Art. 37
-
-Medizin und Menschenwürde
 
 Änderung bisherigen Rechts
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…34
+…40
 Art. 38
 
 Übergangsbestimmung
@@ -816,7 +818,7 @@ Das BAG kann Laboratorien, die vor Inkrafttreten dieser Verordnung genetische
 Untersuchungen durchgeführt haben und die Anforderungen nach Artikel 6 Absätze
 1–3 und Artikel 7 nicht erfüllen, für höchstens drei Jahre eine Bewilligung erteilen,
 sofern sie den weiteren Bewilligungsvoraussetzungen genügen.
-Art. 38a35
+Art. 38a41
 
 Übergangsbestimmungen zur Änderung vom 18. August 2010
 
@@ -843,11 +845,15 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. April 2007 in Kraft.
 
-34
-35
+39
+
+40
+41
 
 12
 
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
 Die Änderungen können unter AS 2007 651 konsultiert werden.
 Eingefügt durch Ziff. I der V vom 18. Aug. 2010, in Kraft seit 15. Sept. 2010
 (AS 2010 3829).
@@ -855,21 +861,21 @@ Eingefügt durch Ziff. I der V vom 18. Aug. 2010, in Kraft seit 15. Sept. 2010
 Genetische Untersuchungen beim Menschen. V
 
 810.122.1
-Anhang 136
+Anhang 142
 (Art. 15 Abs. 1)
 
 Qualitätsmanagementsystem
-Europäische Norm ISO/IEC 17025:2005 (Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien) oder ISO 15189:2007 (Medizinische
-Laboratorien – besondere Anforderungen an die Qualität und Kompetenz).37
+Norm ISO/IEC 17025:2005 (Allgemeine Anforderungen an die Kompetenz von
+Prüf- und Kalibrierlaboratorien) oder ISO 15189:2012 (Medizinische Laboratorien –
+Anforderungen an die Qualität und Kompetenz).43
 
-36
-37
+42
+43
 
-Fassung gemäss Ziff. II der V vom 18. Aug. 2010, in Kraft seit 15. Sept. 2010
-(AS 2010 3829).
-Der Text dieser Normen kann beim Bundesamt für Gesundheit, 3003 Bern eingesehen
-werden; er kann auch bezogen werden beim Schweiz. Informationszentrum für technische
-Regeln (switec), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+Fassung gemäss Ziff. II der V vom 23. Nov. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4917).
+Der Text dieser Normen kann beim Bundesamt für Gesundheit, Schwarzenburgstrasse 153, 3097 Liebefeld, kostenlos eingesehen oder bei der Schweizerischen NormenVereinigung, Bürglistrasse 29, 8400 Winterthur, www.snv.ch, gegen Bezahlung bezogen
+werden.
 
 13
 
@@ -877,15 +883,15 @@ Regeln (switec), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
 
 Medizin und Menschenwürde
 
-Anhang 238
+Anhang 244
 (Art. 15 Abs. 2)
 
 Externe Qualitätskontrolle
 Konzept QUALAB für Qualitätssicherung im medizinischen Labor (Version 1.1,
-1999)39 oder eine gleichwertige externe Qualitätskontrolle.
+1999)45 oder eine gleichwertige externe Qualitätskontrolle.
 
-38
-39
+44
+45
 
 14
 
