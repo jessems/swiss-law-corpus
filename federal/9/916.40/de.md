@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604"
 title: "Tierseuchengesetz vom 1. Juli 1966 (TSG)"
 short: "TSG"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1565_1621_1604-20140101-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1565_1621_1604-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Tierseuchengesetz
 916.40
 
 (TSG)1
-vom 1. Juli 1966 (Stand am 1. Januar 2014)
+vom 1. Juli 1966 (Stand am 1. Januar 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 95 Absatz 1 und 118 Absatz 2 Buchstabe b
@@ -63,6 +63,11 @@ b.
 
 der gesundheitlichen, gesellschaftlichen und wirtschaftlichen Folgen; und
 
+c.
+
+der Auswirkungen auf den innerstaatlichen oder internationalen Handel mit
+Tieren und tierischen Produkten.
+
 AS 1966 1565
 1
 Fassung des Tit. gemäss Ziff. I des BG vom 19. Dez. 1975, in Kraft seit 1. Juli 1977
@@ -86,14 +91,9 @@ Fassung des zweiten Satzes gemäss Ziff. I des BG vom 16. März 2012, in Kraft s
 1
 
 916.40
-c.
+Art. 1a
 
 Landwirtschaftliche Produktion
-
-der Auswirkungen auf den innerstaatlichen oder internationalen Handel mit
-Tieren und tierischen Produkten.
-
-Art. 1a
 
 Ziele der Tierseuchenbekämpfung
 
@@ -693,7 +693,7 @@ Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4237; BBl 2002 4534).
 Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Jan. 2014
 (AS 2008 2269, 2013 943; BBl 2006 6337).
-Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Jan. 2014
+Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013
 (AS 2013 907; BBl 2011 7027).
 Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013
 (AS 2013 907; BBl 2011 7027).
@@ -760,7 +760,7 @@ Art. 2653
 Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juni 2008
 (AS 2008 2269; BBl 2006 6337).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013
 (AS 2013 907; BBl 2011 7027).
 Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juni 2008
@@ -1322,8 +1322,10 @@ Art. 5291
 Strafverfolgung
 
 1 Verfolgung und Beurteilung strafbarer Handlungen sind Sache der Kantone.
-2 Das BVET verfolgt und beurteilt Widerhandlungen bei der Ein-, Durch- und
-Ausfuhr von Tieren und Tierprodukten, die an den zugelassenen Grenzkontrollstellen festgestellt werden. Liegt gleichzeitig eine Widerhandlung gegen das Zollgesetz
+2 Das BLV verfolgt und beurteilt Widerhandlungen bei der Ein-, Durch- und Aus-
+
+fuhr von Tieren und Tierprodukten, die an den zugelassenen Grenzkontrollstellen
+festgestellt werden. Liegt gleichzeitig eine Widerhandlung gegen das Zollgesetz
 vom 18. März 200592 oder das Mehrwertsteuergesetz vom 12. Juni 200993 vor, so
 verfolgt und beurteilt die Eidgenössische Zollverwaltung die Widerhandlungen.
 3 Liegt bei der Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten ausserhalb
@@ -1422,23 +1424,17 @@ Vollzug
 1 Soweit dieses Gesetz oder die Vorschriften des Bundesrates keine Ausnahmen
 
 vorsehen, ist der Vollzug Sache der Kantone; für die Ein-, Durch- und Ausfuhr von
-Tieren und Tierprodukten an den zugelassenen Grenzkontrollstellen ist er Sache des
-Bundes.104
+
 100
-101
-102
-103
-104
 
 Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013
+(AS 2013 907; BBl 2011 7027). Die Änd. gemäss BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017, betrifft nur den italienischen Text (AS 2016 689;
+BBl 2013 3729).
+101 Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013
 (AS 2013 907; BBl 2011 7027).
-Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013
-(AS 2013 907; BBl 2011 7027).
-Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juni 2008
+102 Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juni 2008
 (AS 2008 2269; BBL 2006 6337).
-Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013
-(AS 2013 907; BBl 2011 7027).
-Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013
+103 Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013
 (AS 2013 907; BBl 2011 7027).
 
 21
@@ -1447,6 +1443,8 @@ Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013
 
 Landwirtschaftliche Produktion
 
+Tieren und Tierprodukten an den zugelassenen Grenzkontrollstellen ist er Sache des
+Bundes.104
 1bis Werden strafbare Verstösse gegen die Vorschriften dieses Gesetzes festgestellt,
 so erstatten die für den Vollzug zuständigen Behörden Strafanzeige.105
 1ter In leichten Fällen kann die für den Vollzug zuständige Behörde auf eine Straf-
@@ -1481,7 +1479,14 @@ nutzen.
 ten des Bundes und zu zwei Dritteln zulasten der Kantone. Die Beiträge der einzelnen Kantone berechnen sich im Verhältnis zur Anzahl Zugangsstationen.
 7 Der Bundesrat regelt:
 
+104
 105
+106
+107
+
+108
+
+22
 
 a.
 
@@ -1495,25 +1500,24 @@ Informationssystems;
 c.
 
 die Verantwortlichkeiten für die Datenbearbeitung;
-
-d.
-
-die Zugriffsrechte, namentlich den Umfang der Online-Zugriffe;
-
+Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013
+(AS 2013 907; BBl 2011 7027).
 Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013
 (AS 2013 907; BBl 2011 7027).
-106 Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013
+Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013
 (AS 2013 907; BBl 2011 7027).
-107 Ausdruck gemäss Ziff. I 29 der V vom 15. Juni 2012 (Neugliederung der Departemente),
+Ausdruck gemäss Ziff. I 29 der V vom 15. Juni 2012 (Neugliederung der Departemente),
 in Kraft seit 1. Jan. 2013 (AS 2012 3655). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-108 Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juni 2008
+Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juni 2008
 (AS 2008 2269; BBl 2006 6337).
-
-22
 
 Tierseuchengesetz
 
 916.40
+
+d.
+
+die Zugriffsrechte, namentlich den Umfang der Online-Zugriffe;
 
 e.
 
