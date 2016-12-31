@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 18.01"
 title: "Règlement d'application relatif à la loi sur l'interdiction de fumer dans les lieux publics"
 lang: "fr"
-version: "2014-07-02"
-source: "https://www.lexfind.ch/tolv/179298/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/179299/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31795"
 format: "pdf"
 ---
@@ -26,7 +26,8 @@ arrête :
 Art. 1 Autorités compétentes
 1 Le département chargé de l'économie (ci-après : département) est chargé de l'application de la loi et du présent règlement. (4)
 2 Afin de procéder aux inspections et contrôles nécessaires, le département peut requérir la collaboration de la police et des agents de la police municipale, ainsi que des agents
-publics du service de la consommation et des affaires vétérinaires, du service du commerce et du service de l’air, du bruit et des rayonnements non ionisants.(4)
+publics du service de la consommation et des affaires vétérinaires, du service de police du commerce et de lutte contre le travail au noir(5) et du service de l’air, du bruit et des
+rayonnements non ionisants. (4)
 3 Les autorités compétentes collaborent entre elles et se concertent pour assurer une bonne exécution de la loi.
 Art. 2 Approbation des modalités d'application des exceptions à l'interdiction de fumer
 1 L'exploitant ou le responsable des lieux décrits à l'article 4, alinéa 1, de la loi soumet au préalable et par écrit au département la demande d'approbation des modalités
@@ -93,14 +94,17 @@ Entrée en vigueur
 25.04.2012
 07.11.2012
 25.06.2014
+01.01.2017
 
 01.01.2011
 01.05.2012
 14.11.2012
 02.07.2014
+01.01.2017
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (4)
 2. n.t. : 1/1, 2/4
 3. n.t. : Remplacement de « service de protection de l’air » par « service de l’air, du bruit et des rayonnements non ionisants » : 1/2
 4. n.t. : 1/1, 1/2, 2/1, 2/3, 6/1
+5. n.t. : rectification selon 7C/1, B 2 05 (1/2)
