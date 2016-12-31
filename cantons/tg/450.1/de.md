@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "450.1"
 title: "Gesetz zum Schutz und zur Pflege der Natur und der Heimat"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/450.1/versions/801/show_as_json"
+version: "2017-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/450.1/versions/2147/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18346"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Gesetz zum Schutz und zur Pflege der Natur und der Heimat
 
-vom 08.04.1992 (Stand 01.01.2008)
+(TG NHG)
+
+vom 08.04.1992 (Stand 01.01.2017)
 
 # 1. Allgemeines
 
@@ -50,21 +52,21 @@ vom 08.04.1992 (Stand 01.01.2008)
 
 ###### § 5 Leistungen des Gemeinwesens
 
-<sup>1</sup> Kanton und Gemeinden unterstützen Eigentümer und andere Berechtigte bei Erhaltung und Pflege erhaltenswerter, namentlich geschützter Objekte. Sie leisten Hilfe nach Massgabe der §§ 14, 15, 18 und 20. \*
+<sup>1</sup> Kanton und Gemeinden unterstützen Eigentümer und andere Berechtigte bei Erhaltung und Pflege erhaltenswerter, namentlich geschützter Objekte. Sie leisten Hilfe nach Massgabe von § 14, § 15, § 18 und § 20. \*
 
 ###### § 6 Untersuchung auf Erhaltungswürdigkeit
 
 <sup>1</sup> Eigentümer oder andere Berechtigte haben zu dulden, dass ein Objekt durch den Kanton in Zusammenarbeit mit der Gemeinde oder durch die Gemeinde auf seine Erhaltungswürdigkeit untersucht wird. \*
 
-<sup>2</sup> Entsteht dabei Schaden, ist er zu vergüten. Über streitige Ansprüche entscheidet die Enteignungskommission im Verfahren nach den §§ 32 folgende des Enteignungsgesetzes[^1].
+<sup>2</sup> Entsteht dabei Schaden, ist er zu vergüten. Über streitige Ansprüche entscheidet die Enteignungskommission im Verfahren nach § 32 ff. des Enteignungsgesetzes (TG EntG)[^1].
 
 ###### § 7 Eingriffe in Objekte
 
-<sup>1</sup> Eingriffe in Objekte, die nach den §§ 10, 12 oder 16 geschützt sind, bedürfen einer Bewilligung. Unterhalt und Pflege im üblichen Rahmen sind davon ausgenommen.
+<sup>1</sup> Eingriffe in Objekte, die nach § 10, § 12 oder § 16 geschützt sind, bedürfen einer Bewilligung. Unterhalt und Pflege im üblichen Rahmen sind davon ausgenommen.
 
-<sup>2</sup> Zuständig ist bei Objekten, welche durch Anordnungen gemäss den §§ 10 oder 12 geschützt sind, die Ortsbehörde, bei Schutzobjekten aufgrund von § 16 das Departement für Bau und Umwelt. Die zuständigen Fachstellen des Kantons beraten Ortsbehörde und Gesuchsteller. \*
+<sup>2</sup> Zuständig ist bei Objekten, welche durch Anordnungen gemäss § 10 oder § 12 geschützt sind, die Ortsbehörde, bei Schutzobjekten aufgrund von § 16 das Departement für Bau und Umwelt. Die zuständigen Fachstellen des Kantons beraten Ortsbehörde und Gesuchsteller. \*
 
-<sup>3</sup> Das Bewilligungsverfahren richtet sich sinngemäss nach den entsprechenden Bestimmungen des Planungs- und Baugesetzes[^2]. \*
+<sup>3</sup> Das Bewilligungsverfahren richtet sich sinngemäss nach den entsprechenden Bestimmungen des Planungs- und Baugesetzes (PBG)[^2]. \*
 
 ###### § 8 Bewilligung, Ersatzprinzip
 
@@ -82,7 +84,7 @@ vom 08.04.1992 (Stand 01.01.2008)
 
 ###### § 10 Geschützte Objekte
 
-<sup>1</sup> Die Gemeinden sichern Schutz und Pflege erhaltenswerter Objekte in erster Linie durch Reglemente oder Nutzungspläne nach Baugesetz[^3]. Zum gleichen Zweck können die Gemeindebehörden Anordnungen über erhaltenswerte Einzelobjekte durch Entscheid treffen. \*
+<sup>1</sup> Die Gemeinden sichern Schutz und Pflege erhaltenswerter Objekte in erster Linie durch Reglemente oder Nutzungspläne nach PBG. Zum gleichen Zweck können die Gemeindebehörden Anordnungen über erhaltenswerte Einzelobjekte durch Entscheid treffen. \*
 
 <sup>2</sup> Die Anordnungen der Gemeinden können in Eingliederungs- oder Gestaltungsvorschriften, Abbruchverboten, Nutzungsbeschränkungen, umfassenden Eingriffsverboten oder Bewirtschaftungsvorschriften bestehen. Sie haben den Grundsatz der Verhältnismässigkeit in sachlicher und örtlicher Hinsicht zu wahren.
 
@@ -122,7 +124,7 @@ vom 08.04.1992 (Stand 01.01.2008)
 
 <sup>1</sup> Das Departement für Bau und Umwelt kann nach erfolgloser Mahnung gegenüber der Gemeinde Anordnungen gemäss § 10 treffen. \*
 
-<sup>2</sup> Um den bestehenden Zustand zu erhalten oder drohenden Schaden abzuwenden, kann das Departement nach erfolgloser Mahnung gegenüber der Gemeindebehörde die Einstellung von Eingriffen und allfällige wietere Schutzmassnahmen verfügen. Solche Verfügungen sind sofort vollstreckbar. Für das weitere Verfahren sind § 12 Absatz 2 und § 16 Absatz 1 anwendbar. \*
+<sup>2</sup> Um den bestehenden Zustand zu erhalten oder drohenden Schaden abzuwenden, kann das Departement nach erfolgloser Mahnung gegenüber der Gemeindebehörde die Einstellung von Eingriffen und allfällige weitere Schutzmassnahmen verfügen. Solche Verfügungen sind sofort vollstreckbar. Für das weitere Verfahren sind § 12 Abs. 2 und § 16 Abs. 1 anwendbar. \*
 
 ###### § 17 Biotope, ökologischer Ausgleich
 
@@ -143,7 +145,7 @@ vom 08.04.1992 (Stand 01.01.2008)
 
 <sup>2</sup> Die Höhe des Beitrags richtet sich namentlich nach der Bedeutung des Objektes oder Projektes und den anrechenbaren Kosten. An den Beitrag können Bedingungen oder Auflagen, insbesondere in Verbindung mit der Pflicht zur Rückerstattung, geknüpft werden. Eigentümer oder andere Berechtigte haben Anspruch auf angemessene Beiträge, sofern Anordnungen von Gemeinden oder des Kantons die Nutzung einschränken oder zu erheblichen finanziellen Belastungen führen. \*
 
-<sup>3</sup> Der Kanton leistet Eigentümern oder anderen Berechtigten, die erhaltenswerte Objekte bewirtschaften, eine angemessene Abgeltung, sofern sie im Interesse des Schutzziels die landwirtschaftliche Nutzung einschränken oder eine Leistung ohne entsprechenden wirtschaftlichen Ertrag erbringen. Der Entscheid über streitige Abgeltungen obliegt der Enteignungskommission im Verfahren nach den §§ 32 folgende des Enteignungsgesetzes[^4].
+<sup>3</sup> Der Kanton leistet Eigentümern oder anderen Berechtigten, die erhaltenswerte Objekte bewirtschaften, eine angemessene Abgeltung, sofern sie im Interesse des Schutzziels die landwirtschaftliche Nutzung einschränken oder eine Leistung ohne entsprechenden wirtschaftlichen Ertrag erbringen. Der Entscheid über streitige Abgeltungen obliegt der Enteignungskommission im Verfahren nach § 32 ff. TG EntG.
 
 <sup>4</sup> Der Kanton übernimmt die Gebäudeversicherungsprämien für den historischen Mehrwert jener Gebäude, die der Regierungsrat bezeichnet hat.
 
@@ -159,14 +161,14 @@ vom 08.04.1992 (Stand 01.01.2008)
 
 ###### § 21 \* Spezialfinanzierung
 
-<sup>1</sup> Zur Erfüllung der Aufgaben gemäss den §§ 17 bis 20 wird eine Spezialfinanzierung geführt. Sie wird gespeist durch:
+<sup>1</sup> Zur Erfüllung der Aufgaben gemäss § 17 bis § 20 wird eine Spezialfinanzierung geführt. Sie wird gespeist durch:
 
 - 1. allgemeine Staatsmittel;
 - 2. zweckgebundene Beiträge und Abgeltungen des Bundes.
 
 <sup>2</sup> Der Grosse Rat entscheidet über die Höhe der Einlagen aus allgemeinen Staatsmitteln mit dem Voranschlag.
 
-<sup>3</sup> Der Regierungsrat kann für denkmalpflegerische Belange zusätzliche Einlagen aus dem Lotteriefonds tätigen.
+<sup>3</sup> Für denkmalpflegerische Belange können zusätzliche Einlagen aus dem Lotteriefonds getätigt werden. \*
 
 <sup>4</sup> Über die Verwendung der Spezialfinanzierung entscheidet der Regierungsrat.
 
@@ -178,13 +180,13 @@ vom 08.04.1992 (Stand 01.01.2008)
 
 ###### § 23 Anmerkung im Grundbuch
 
-<sup>1</sup> Anordnungen von Gemeinden oder des Kantons sowie Verträge, an denen diese Gemeinwesen beteiligt sind, können im Grundbuch angemerkt werden[^5].
+<sup>1</sup> Anordnungen von Gemeinden oder des Kantons sowie Verträge, an denen diese Gemeinwesen beteiligt sind, können im Grundbuch angemerkt werden[^3].
 
 ###### § 24 Spezielle Rechtsmittelberechtigung
 
-<sup>1</sup> Kantonal tätigen Organisationen, welche sich gemäss ihren Statuten seit mindestens zehn Jahren dem Natur- und Heimatschutz oder verwandten, rein ideellen Zielen widmen, steht die Rechtsmittelberechtigung im Rahmen von § 7 Absatz 1 erster Satz und der §§ 10, 12 und 13 zu, soweit die Interessen des Natur- und Heimatschutzes berührt sind.
+<sup>1</sup> Kantonal tätigen Organisationen, welche sich gemäss ihren Statuten seit mindestens zehn Jahren dem Natur- und Heimatschutz oder verwandten, rein ideellen Zielen widmen, steht die Rechtsmittelberechtigung im Rahmen von § 7 Abs. 1 erster Satz und § 10, § 12 und § 13 zu, soweit die Interessen des Natur- und Heimatschutzes berührt sind.
 
-<sup>2</sup> Die zuständige Behörde hat Gesuche nach § 7 Absatz 1 erster Satz sowie Anordnungen und Verfügungen gemäss den §§ 10, 12 und 13 den vom Regierungsrat als rechtsmittelberechtigt bezeichneten Organisationen mitzuteilen.
+<sup>2</sup> Die zuständige Behörde hat Gesuche nach § 7 Abs. 1 erster Satz sowie Anordnungen und Verfügungen gemäss § 10, § 12 und § 13 den vom Regierungsrat als rechtsmittelberechtigt bezeichneten Organisationen mitzuteilen.
 
 <sup>3</sup> Gegen Entscheide des Departementes für Bau und Umwelt steht das Beschwerderecht auch der Gemeinde zu. \*
 
@@ -198,7 +200,7 @@ vom 08.04.1992 (Stand 01.01.2008)
 
 ###### § 26 Strafbestimmung
 
-<sup>1</sup> Wer ein geschütztes oder vorsorglich geschütztes Objekt vorsätzlich oder fahrlässig beseitigt, beschädigt oder verunstaltet, wird mit Busse bis zu 20 000 Franken bestraft. Wird die Widerhandlung aus Gewinnsucht begangen, ist die Höhe der Busse unbeschränkt. \*
+<sup>1</sup> Wer ein geschütztes oder vorsorglich geschütztes Objekt vorsätzlich oder fahrlässig beseitigt, beschädigt oder verunstaltet, wird mit Busse bis zu Fr. 20'000 bestraft. Wird die Widerhandlung aus Gewinnsucht begangen, ist die Höhe der Busse unbeschränkt. \*
 
 <sup>2</sup> Die Verfolgungsverjährung beträgt drei Jahre.
 
@@ -212,13 +214,7 @@ vom 08.04.1992 (Stand 01.01.2008)
 
 <sup>1</sup> Bis zur Rechtskraft der Anordnungen der Gemeinden gemäss § 10 gilt für die Pflicht der Gemeinden zu Beitragsleistungen im Bereich der Denkmalpflege das bisherige Recht.
 
-###### § 28 ...[^6]
-
-###### § 29 ...[^7]
-
-###### § 30 Inkrafttreten
-
-<sup>1</sup> Dieses Gesetz tritt auf einen vom Regierungsrat festzusetzenden Zeitpunkt in Kraft[^8].
+###### § 28–30 …
 
 ABl. 16/1992
 
@@ -244,6 +240,7 @@ ABl. 16/1992
 | § 18 Abs. 1, 6. | 25.04.2007 | 01.01.2008 | geändert | 18/2007 |
 | § 18 Abs. 2 | 25.04.2007 | 01.01.2008 | geändert | 18/2007 |
 | § 21 | 25.04.2007 | 01.01.2008 | geändert | 18/2007 |
+| § 21 Abs. 3 | 31.08.2016 | 01.01.2017 | geändert | 36/2016 |
 | § 22 Abs. 1 | 25.04.2007 | 01.01.2008 | geändert | 18/2007 |
 | § 24 Abs. 3 | 25.04.2007 | 01.01.2008 | geändert | 18/2007 |
 | § 25 Abs. 2 | 25.04.2007 | 01.01.2008 | geändert | 18/2007 |
@@ -251,11 +248,6 @@ ABl. 16/1992
 | § 27 Abs. 1 | 25.04.2007 | 01.01.2008 | geändert | 18/2007 |
 | § 27a | 24.10.2001 | 01.04.2002 | eingefügt | 43/2001 |
 
-[^1]: 710
-[^2]: 700
-[^3]: Jetzt Planungs- und Baugesetz vom 21. November 2011; 700.
-[^4]: 710
-[^5]: Vom Bund genehmigt am 22. Februar 2006.
-[^6]: Änderung und Aufhebung bisherigen Rechtes, ABl. 1992, Seiten 759 und 760.
-[^7]: Änderung und Aufhebung bisherigen Rechtes, ABl. 1992, Seiten 759 und 760.
-[^8]: In Kraft gesetzt auf den 1. April 1994.
+[^1]: RB 710
+[^2]: RB 700
+[^3]: Vom Bund genehmigt am 22. Februar 2006.
