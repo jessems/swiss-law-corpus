@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/153"
 title: "Accordo europeo del 26 maggio 2000 sul trasporto internazionale di merci pericolose per via navigabile interna (ADN) (con R)"
 short: "ADN"
 lang: "it"
-version: "2016-11-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/153/20161110/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-153-20161110-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/153/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-153-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approvato dall’Assemblea federale il 1° ottobre 20102
 Ratificato dalla Svizzera con strumento depositato l’8 febbraio 2011
 Entrato in vigore per la Svizzera l’8 marzo 2011
 
-(Stato 10 novembre 2016)
+(Stato 1° gennaio 2017)
 
 Le Parti Contraenti,
 desiderando stabilire di comune accordo dei principi e delle regole uniformi allo
@@ -770,6 +770,11 @@ Dichiarazioni
 Svizzera7
 Art. 14 cpv. 3 lett. a
 La Svizzera dichiara che il presente Accordo non si applica:
+
+6
+
+7
+
 a.
 
 al Reno a monte del ponte stradale di Rheinfelden;
@@ -777,12 +782,6 @@ al Reno a monte del ponte stradale di Rheinfelden;
 b.
 
 ai laghi di Costanza, Lemano, Maggiore e di Lugano.
-
-Art. 14 cpv. 3 lett. b
-La Svizzera dichiara che l’applicazione del presente Accordo al Reno a valle del
-ponte «Mittlere Rheinbrücke» di Basilea è subordinata alla conformità con le proce6
-
-7
 
 RU 2011 1015, 2014 315 e 2016 2775.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
@@ -795,7 +794,9 @@ RU 2011 2015
 
 Navigazione
 
-dure previste dallo statuto della Commissione centrale per la navigazione sul Reno.
+Art. 14 cpv. 3 lett. b
+La Svizzera dichiara che l’applicazione del presente Accordo al Reno a valle del
+ponte «Mittlere Rheinbrücke» di Basilea è subordinata alla conformità con le procedure previste dallo statuto della Commissione centrale per la navigazione sul Reno.
 Di conseguenza le disposizioni dell’Accordo e dei suoi allegati nonché le relative
 modifiche devono essere attuate conformemente alla Convenzione riveduta per la
 navigazione sul Reno, firmata a Mannheim il 17 ottobre 18688, tra il Granducato di

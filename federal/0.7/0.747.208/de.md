@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/153"
 title: "Europäisches Übereinkommen vom 26. Mai 2000 über die internationale Beförderung von gefährlichen Gütern auf Binnenwasserstrassen (ADN) (mit V)"
 short: "ADN"
 lang: "de"
-version: "2016-11-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/153/20161110/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-153-20161110-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/153/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-153-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 1. Oktober 20101
 Schweizerische Beitrittsurkunde hinterlegt am 8. Februar 2011
 In Kraft getreten für die Schweiz am 8. März 2011
 
-(Stand am 10. November 2016)
+(Stand am 1. Januar 2017)
 
 Die Vertragsparteien,
 in dem Wunsche, gemeinsam einheitliche Prinzipien und Regeln aufzustellen mit
@@ -104,28 +104,25 @@ Art. 3
 Begriffsbestimmungen
 
 Für die Anwendung dieses Übereinkommens bedeutet:
-
-2
-
-2
-
 a.
+
+2
+
+2
 
 «Schiff» ein Binnenschiff oder ein Seeschiff;
 
-b.
-
-«gefährliche Güter» die Stoffe und Gegenstände, deren internationale Beförderung nach der beigefügten Verordnung verboten oder nur unter gewissen Auflagen gestattet ist;
-
-Der Text dieser Verordnung wird nicht in der AS veröffentlicht. Es wurde zusammen mit
-seinen Änd. wurden vom Generalsekretär der Vereinten Nationen in Anwendung von Artikel 20 am 2. Okt. 2012 (AS 2012 7483) und erneut am 2. Okt. 2014 auf den 1. Jan. 2015
-in Kraft gesetzt (AS 2014 4709). Die Schweiz, Deutschland und die Niederlande haben
-Abweichungen beschlossen, welche vom 19. Aug. 2016 bis zum 31. Dez. 2019
-(AS 2016 3097), vom 10. Nov. 2016 bis zum 31. Dez. 2017 (AS 2016 5301) und vom
-10. Nov. 2016 bis zum 31. Dez. 2021 (AS 2016 5303) anwendbar sind.
+Der Text dieser Verordnung wird nicht in der AS veröffentlicht. Er wurde zusammen mit
+seinen Änd. vom Generalsekretär der Vereinten Nationen in Anwendung von Artikel 20
+am 2. Okt. 2012 (AS 2012 7483), am 2. Okt. 2014 (AS 2014 4709) und am 7. Okt. 2016
+auf den 1. Jan. 2017 in Kraft gesetzt (AS 2016 3865). Die Schweiz, Deutschland und die
+Niederlande haben Abweichungen beschlossen, welche vom 19. Aug. 2016 bis zum
+31. Dez. 2019 (AS 2016 3097), vom 10. Nov. 2016 bis zum 31. Dez. 2017
+(AS 2016 5301) und vom 10. Nov. 2016 bis zum 31. Dez. 2021 (AS 2016 5303) anwendbar sind.
 Der Text kann beim Bundesamt für Verkehr, Mühlestrasse 6, 3063 Ittigen gratis eingesehen oder im Internet unter www.bav.admin.ch > Rechtliches > Weitere Rechtsgrundlagen und Vorschriften > Internationale Vereinbarungen > Europäisches Übereinkommen
 über die internationale Beförderung von gefährlichen Gütern auf Binnenwasserstrassen
-(ADN 2015) www.unece.org > Our work > Transport > Dangerous Goods > Legal Instruments and Recommendations (in französischer, englischer und russischer Sprache)
+(ADN 2015) sowie www.unece.org > Our work > Transport > Dangerous Goods > Legal
+Instruments and Recommendations (in französischer, englischer und russischer Sprache)
 abgerufen werden. Separatdrucke sind beim BBL, Verkauf Bundespublikationen,
 3003 Bern (www.bundespublikationen.admin.ch) erhältlich.
 
@@ -133,6 +130,10 @@ Internationale Beförderung von gefährlichen Gütern
 auf Binnenwasserstrassen. Europäisches Übereink.
 
 0.747.208
+
+b.
+
+«gefährliche Güter» die Stoffe und Gegenstände, deren internationale Beförderung nach der beigefügten Verordnung verboten oder nur unter gewissen Auflagen gestattet ist;
 
 c.
 
@@ -186,14 +187,15 @@ Befreiungen
 
 Dieses Übereinkommen findet insoweit keine Anwendung auf die Beförderung von
 gefährlichen Gütern, als deren Freistellung in der beigefügten Verordnung vorgesehen ist. Befreiungen können nur vorgesehen werden, wenn aufgrund der Menge der
-freigestellten Güter oder der Art der freigestellten Beförderungen oder der Verpackung die Sicherheit der Beförderung gewährleistet ist.
 
 3
 
 0.747.208
-Art. 6
 
 Schifffahrt
+
+freigestellten Güter oder der Art der freigestellten Beförderungen oder der Verpackung die Sicherheit der Beförderung gewährleistet ist.
+Art. 6
 
 Rechte der Staaten
 

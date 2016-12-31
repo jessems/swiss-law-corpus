@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/153"
 title: "Accord européen du 26 mai 2000 relatif au transport international des marchandises dangereuses par voies de navigation intérieures (ADN) (avec R)"
 short: "ADN"
 lang: "fr"
-version: "2016-11-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/153/20161110/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-153-20161110-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/153/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-153-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approuvé par l’Assemblée fédérale le 1er octobre 20101
 Instrument d’adhésion déposé par la Suisse le 8 février 2011
 Entré en vigueur pour la Suisse le 8 mars 2011
 
-(Etat le 10 novembre 2016)
+(Etat le 1er janvier 2017)
 
 Les Parties Contractantes,
 désireuses d’établir d’un commun accord des principes et des règles uniformes aux
@@ -805,10 +805,3 @@ Prusse7.
 
 Art. 1 al. 3 de l’AF du 1er oct. 2010 (RO 2011 1013)
 RS 0.747.224.101
-
-Transport international des marchandises dangereuses
-par voies de navigation intérieures. Ac. européen
-
-0.747.208
-
-15
