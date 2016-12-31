@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121"
 title: "Verordnung über die Organisation und die Aufgaben der Gesundheits- und Fürsorgedirektion"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/127567/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/127569/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22769"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Organisation und die Aufgaben der Gesundheits- und
 Fürsorgedirektion (Organisationsverordnung GEF, OrV GEF)
-vom 29.11.2000 (Stand 01.01.2016)
+vom 29.11.2000 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 21, 25, 28 und 50 Buchstabe b des Gesetzes vom 20. Juni
@@ -75,19 +75,15 @@ Kantonales Laboratorium (KL).
 2
 Das Generalsekretariat und die Ämter gliedern sich nach Bedarf in Stäbe, Abteilungen, Unterabteilungen und Dienststellen.
 Art. 3 *
-Gleichgestellte Organisationseinheiten
 1
-Der Gesundheits- und Fürsorgedirektion sind die folgenden kantonalen
-Psychiatrieinstitutionen unterstellt:
-a
-b
-c
+…*
 
-Universitäre Psychiatrische Dienste Bern (UPD),
-Psychiatriezentrum Münsingen (PZM),
-Psychiatrische Dienste Biel-Seeland-Berner Jura (PDBBJ).
+Gleichgestellte Organisationseinheiten
+
 2
-Die folgenden kantonalen pädagogischen und sozialpädagogischen Institutionen sind ihr ebenfalls unterstellt:
+
+Der Gesundheits- und Fürsorgedirektion sind die folgenden kantonalen
+pädagogischen und sozialpädagogischen Institutionen unterstellt: *
 a
 b
 c
@@ -111,6 +107,11 @@ d
 e*
 f*
 g
+h*
+i
+k
+l*
+m
 1)
 
 …
@@ -120,6 +121,11 @@ Fachkommission natürliche Heilmethoden,
 Heimkommissionen der kantonalen pädagogischen und sozialpädagogischen Institutionen der Gesundheits- und Fürsorgedirektion,
 …
 Kantonale Kommission für den schulärztlichen Dienst,
+Kantonale Kommission für Gesundheitsförderungs- und Suchtfragen,
+Kommission Psychiatrie,
+Kommission Rettungswesen,
+Kommission für Sozial-, Existenzsicherungs- und Familienpolitik,
+Sanitätskollegium,
 
 BSG 811.05
 
@@ -127,13 +133,6 @@ BSG 811.05
 
 152.221.121
 
-h * Kantonale Kommission für Gesundheitsförderungs- und Suchtfragen,
-i
-Kommission Psychiatrie,
-k
-Kommission Rettungswesen,
-l * Kommission für Sozial-, Existenzsicherungs- und Familienpolitik,
-m Sanitätskollegium,
 n
 Spitalversorgungskommission,
 o * Kantonale Kommission für die Integration der ausländischen Bevölkerung,
@@ -371,9 +370,8 @@ h
 den Vollzug der Bundesgesetzgebung über die Krankenversicherung,
 i
 die Vorbereitung und den Vollzug interkantonaler Abkommen über die Abgeltung gegenseitiger Leistungen,
-k
-Beratung und Information der Leistungserbringer in Fachfragen sowie in
-Fragen des Finanz-, Rechnungs- und Personalwesens.
+k * Beratung und Information der Leistungserbringer in Fachfragen sowie in
+Fragen des Finanz-, Rechnungs- und Personalwesens,
 l* …
 m * die Bereitstellung der erforderlichen Plätze in geeigneten Einrichtungen
 und Heimen zum Vollzug der fürsorgerischen Unterbringung.
@@ -444,7 +442,7 @@ o*
 
 die Vorbereitung und den Vollzug interkantonaler Abkommen über die Abgeltung gegenseitiger Leistungen,
 …
-die Beratung und Information von Organen und Personal der Sozialdienste sowie der Sozialhilfeinstitutionen in Fachfragen und Fragen der Fortund Weiterbildung.2)
+die Beratung und Information von Organen und Personal der Sozialdienste sowie der Sozialhilfeinstitutionen in Fachfragen und Fragen der Fortund Weiterbildung.1)
 
 p*
 q
@@ -493,7 +491,7 @@ Das Kantonsapothekeramt bearbeitet alle Geschäfte, die ihm die Gesetzgebung zuw
 2
 
 a
-2)
+1)
 
 Es ist insbesondere zuständig für
 die pharmazeutischen Belange der Gesundheitsvorsorge und Gesundheitsförderung,
@@ -678,26 +676,13 @@ SR 916.171
 
 das Bewilligungswesen in seinem Bereich.12)
 4
-Die Kantonschemikerin oder der Kantonschemiker muss im Besitz des eidgenössischen Lebensmittelchemikerdiploms sein.5)
+Die Kantonschemikerin oder der Kantonschemiker muss im Besitz des eidgenössischen Lebensmittelchemikerdiploms sein.2)
 k
 
 Art. 17 *
-Kantonale Psychiatrieinstitutionen *
-1
-Die drei kantonalen Psychiatrieinstitutionen gemäss Artikel 3 Buchstaben a
-bis c erfüllen die ihnen erteilten Leistungsaufträge. *
-2
 
-Die Gesundheits- und Fürsorgedirektorin oder der Gesundheits- und Fürsorgedirektor legt die Organisationsstrukturen, Leitungsfunktionen und Verantwortlichkeitsbereiche in den kantonalen Psychiatrieinstitutionen fest. *
-3
+…*
 
-Die kantonalen Psychiatrieinstitutionen regeln im Übrigen die internen Abläufe
-und Zuständigkeiten in Geschäftsreglementen, welche durch die Gesundheitsund Fürsorgedirektorin oder den Gesundheits- und Fürsorgedirektor zu genehmigen sind. *
-4
-
-Vorbehalten bleiben die Vorschriften der Verordnung vom 18. Dezember 2013
-über den Übergangsrat der Universitären Psychiatrischen Dienste Bern 6) sowie
-abweichende Bestimmungen der Universitätsgesetzgebung, soweit den kantonalen Psychiatrieinstitutionen universitäre Aufgaben übertragen sind. *
 Art. 18 *
 
 …
@@ -712,24 +697,12 @@ b
 
 c*
 
-12)
-5)
-6)
-
 erfüllen den ihnen erteilten Leistungsauftrag,
 legen ihre Organisationsstrukturen und die Verantwortlichkeitsbereiche für
 ihre Abteilungen, Gruppen und Dienste in Organisations- oder Geschäftsreglementen und Organigrammen fest, welche von der Gesundheits- und
 Fürsorgedirektorin oder vom Gesundheits- und Fürsorgedirektor zu genehmigen sind,
 werden von einer Vorsteherin oder einem Vorsteher geleitet, deren oder
 dessen Stellvertretung im Organisations- oder Geschäftsreglement zu regeln ist.
-
-Entspricht dem bisherigen Buchstaben i
-Entspricht dem bisherigen Absatz 3
-BSG 812.51
-
-152.221.121
-
-14
 
 5 Personal
 Art. 20
@@ -739,16 +712,26 @@ a
 b*
 c
 d*
+e*
 
 eine Generalsekretärin oder einen Generalsekretär,
 zwei stellvertretende Generalsekretärinnen oder Generalsekretäre,
 sieben Amtsvorsteherinnen oder Amtsvorsteher,
-eine Vorsitzende oder einen Vorsitzenden der Geschäftsleitung der UPD
-sowie je eine Klinikdirektorin einen Klinikdirektor des PZM und der PDBBJ,
-e * drei Vorsteherinnen oder Vorsteher der kantonalen pädagogischen und
+…
+drei Vorsteherinnen oder Vorsteher der kantonalen pädagogischen und
 sozialpädagogischen Institutionen.
 2
 Die Geschäftsordnung bezeichnet die übrigen Kaderstellen.
+
+12)
+2)
+
+Entspricht dem bisherigen Buchstaben i
+Entspricht dem bisherigen Absatz 3
+
+152.221.121
+
+14
 
 6 Schlussbestimmungen
 Art. 21
@@ -1235,19 +1218,44 @@ BAG-Fundstelle
 17
 Beschluss
 04.11.2015
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
 
 152.221.121
 Inkrafttreten
 01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Element
 Art. 16 Abs. 3, a
+Art. 3 Abs. 1
+Art. 3 Abs. 2
+Art. 11 Abs. 2, k
+Art. 17
+Art. 20 Abs. 1, d
 
 Änderung
 geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
 
 BAG-Fundstelle
 15-91
+16-070
+16-070
+16-070
+16-070
+16-070
 
 152.221.121
 
@@ -1258,6 +1266,8 @@ Element
 Erlass
 Art. 1 Abs. 1
 Art. 3
+Art. 3 Abs. 1
+Art. 3 Abs. 2
 Art. 3 Abs. 3
 Art. 4 Abs. 1
 Art. 4 Abs. 1, a
@@ -1285,6 +1295,7 @@ Art. 9 Abs. 1, d
 Art. 10 Abs. 2
 Art. 11 Abs. 2
 Art. 11 Abs. 2, a
+Art. 11 Abs. 2, k
 Art. 11 Abs. 2, l
 Art. 11 Abs. 2, m
 Art. 11 Abs. 3
@@ -1294,14 +1305,13 @@ Art. 12 Abs. 2, b
 Art. 12 Abs. 2, d
 Art. 12 Abs. 2, e
 Art. 12 Abs. 2, h
-Art. 12 Abs. 2, l
-Art. 12 Abs. 2, m
-Art. 12 Abs. 2, n
 
 Beschluss
 29.11.2000
 26.10.2005
 01.06.2011
+26.10.2016
+26.10.2016
 20.08.2014
 20.08.2014
 19.12.2007
@@ -1329,6 +1339,7 @@ Beschluss
 01.06.2011
 01.06.2011
 22.11.2006
+26.10.2016
 01.06.2011
 24.10.2012
 01.06.2011
@@ -1338,14 +1349,13 @@ Beschluss
 01.06.2011
 01.06.2011
 22.10.2014
-24.10.2012
-01.06.2011
-01.06.2011
 
 Inkrafttreten
 01.02.2001
 01.01.2006
 01.07.2011
+01.01.2017
+01.01.2017
 01.09.2014
 01.09.2014
 01.01.2008
@@ -1373,6 +1383,7 @@ Inkrafttreten
 01.07.2011
 01.07.2011
 01.02.2007
+01.01.2017
 01.07.2011
 01.01.2013
 01.07.2011
@@ -1382,14 +1393,13 @@ Inkrafttreten
 01.07.2011
 01.07.2011
 01.01.2015
-01.01.2013
-01.07.2011
-01.07.2011
 
 Änderung
 Erstfassung
 geändert
 geändert
+aufgehoben
+geändert
 eingefügt
 geändert
 aufgehoben
@@ -1417,11 +1427,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 eingefügt
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -1434,6 +1442,8 @@ BAG-Fundstelle
 01-1
 05-123
 11-56
+16-070
+16-070
 14-75
 14-75
 08-6
@@ -1461,6 +1471,7 @@ BAG-Fundstelle
 11-56
 11-56
 07-11
+16-070
 11-56
 12-97
 11-56
@@ -1470,12 +1481,12 @@ BAG-Fundstelle
 11-56
 11-56
 14-95
-12-97
-11-56
-11-56
 
 19
 Element
+Art. 12 Abs. 2, l
+Art. 12 Abs. 2, m
+Art. 12 Abs. 2, n
 Art. 12 Abs. 2, o
 Art. 12 Abs. 2, p
 Art. 13 Abs. 2
@@ -1510,6 +1521,7 @@ Art. 16 Abs. 3, h
 Art. 16 Abs. 3, i
 Art. 17
 Art. 17
+Art. 17
 Art. 17 Abs. 1
 Art. 17 Abs. 2
 Art. 17 Abs. 3
@@ -1517,13 +1529,12 @@ Art. 17 Abs. 4
 Art. 18
 Art. 19
 Art. 19 Abs. 1
-Art. 19 Abs. 1, c
-Art. 20 Abs. 1, b
-Art. 20 Abs. 1, d
-Art. 20 Abs. 1, e
 
 152.221.121
 Beschluss
+24.10.2012
+01.06.2011
+01.06.2011
 01.06.2011
 01.06.2011
 01.06.2011
@@ -1558,6 +1569,7 @@ Beschluss
 22.11.2006
 03.07.2002
 19.12.2007
+26.10.2016
 19.12.2007
 19.12.2007
 19.12.2007
@@ -1565,12 +1577,11 @@ Beschluss
 26.10.2005
 01.06.2011
 01.06.2011
-22.11.2006
-26.10.2005
-22.11.2006
-01.06.2011
 
 Inkrafttreten
+01.01.2013
+01.07.2011
+01.07.2011
 01.07.2011
 01.07.2011
 01.07.2011
@@ -1605,6 +1616,7 @@ Inkrafttreten
 01.02.2007
 01.08.2002
 01.01.2008
+01.01.2017
 01.01.2008
 01.01.2008
 01.01.2008
@@ -1612,12 +1624,11 @@ Inkrafttreten
 01.01.2006
 01.07.2011
 01.07.2011
-01.02.2007
-01.01.2006
-01.02.2007
-01.07.2011
 
 Änderung
+geändert
+geändert
+geändert
 geändert
 aufgehoben
 geändert
@@ -1652,6 +1663,7 @@ geändert
 aufgehoben
 geändert
 Titel geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -1659,12 +1671,11 @@ geändert
 aufgehoben
 Titel geändert
 geändert
-geändert
-geändert
-geändert
-geändert
 
 BAG-Fundstelle
+12-97
+11-56
+11-56
 11-56
 11-56
 11-56
@@ -1699,6 +1710,7 @@ BAG-Fundstelle
 07-11
 02-49
 08-6
+16-070
 08-6
 08-6
 08-6
@@ -1706,26 +1718,47 @@ BAG-Fundstelle
 05-123
 11-56
 11-56
-07-11
-05-123
-07-11
-11-56
 
 152.221.121
 Element
+Art. 19 Abs. 1, c
+Art. 20 Abs. 1, b
+Art. 20 Abs. 1, d
+Art. 20 Abs. 1, d
+Art. 20 Abs. 1, e
 Anhang 1
 
 20
 Beschluss
+22.11.2006
+26.10.2005
+22.11.2006
+26.10.2016
+01.06.2011
 01.06.2011
 
 Inkrafttreten
+01.02.2007
+01.01.2006
+01.02.2007
+01.01.2017
+01.07.2011
 01.07.2011
 
 Änderung
+geändert
+geändert
+geändert
+aufgehoben
+geändert
 Inhalt geändert
 
 BAG-Fundstelle
+07-11
+05-123
+07-11
+16-070
+11-56
 11-56
 
 1
