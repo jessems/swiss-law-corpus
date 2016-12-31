@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "817.11"
 title: "Spitalgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/817.11/versions/4092/show_as_json"
+version: "2017-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/817.11/versions/4581/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15460"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Spitalgesetz
 
 (SpiG)
 
-Vom 12.05.2004 (Stand 01.01.2013)
+Vom 12.05.2004 (Stand 01.01.2017)
 
 Der Kantonsrat von Solothurn
 
@@ -133,15 +133,9 @@ beschliesst:
 
 <sup>2</sup> Der Regierungsrat regelt die Entschädigung der Mitglieder des Verwaltungsrates.\*
 
-###### § 7<sup>bis</sup>\* Mehrjähriges Globalbudget
+###### § 7<sup>bis</sup>\* …
 
-<sup>1</sup> Der Kantonsrat beschliesst für die Finanzierung der gemeinwirtschaftlichen Leistungen sowie der weiteren besonderen Leistungen des kantonalen Spitals einen mehrjährigen Leistungsauftrag samt Verpflichtungskredit im Sinne von § 13 des Gesetzes über die wirkungsorientierte Verwaltungsführung (WoVG) vom 3. September 2003[^4]. Die weiteren Bestimmungen der Gesetzgebung über die wirkungsorientierte Verwaltungsführung sind anwendbar.
-
-###### § 7<sup>ter</sup>\* Finanzkompetenzen bei Investitionen
-
-<sup>1</sup> Der Regierungsrat entscheidet abschliessend über Verpflichtungskredite für Investitionen zugunsten des kantonalen Spitals bis zu einem Betrag von 5 Millionen Franken.
-
-<sup>2</sup> Der Kantonsrat entscheidet abschliessend über Verpflichtungskredite für neue Ausgaben zugunsten des kantonalen Spitals von 5 bis 10 Millionen Franken.
+###### § 7<sup>ter</sup>\* …
 
 # 3. …\*
 
@@ -179,11 +173,11 @@ beschliesst:
 
 <sup>1</sup> Das Kantonsspital Olten, das Bürgerspital Solothurn, das Spital Grenchen, das Spital Dornach, die solothurnische Höhenklinik Allerheiligenberg sowie die psychiatrischen Dienste des Kantons Solothurn werden unter der Firma «Solothurner Spitäler» in eine gemeinnützige Aktiengesellschaft eingebracht.
 
-<sup>2</sup> Die Mobilien, welche im Eigentum der bisherigen Institutionen oder im Eigentum des Kantons standen und von diesen Institutionen benützt wurden, gehen als Sacheinlage in die Aktiengesellschaft ein. Der Kanton behält oder übernimmt das Eigentum an den Immobilien der Spitäler. Er vermietet diese an die Aktiengesellschaft.
+<sup>2</sup> …\*
 
-<sup>2<sup>bis</sup></sup> Der Kantonsrat entscheidet abweichend von Absatz 2 abschliessend über die Übertragung des Eigentums an den Immobilien an die Aktiengesellschaft.\*
+<sup>2<sup>bis</sup></sup> Der Kantonsrat entscheidet abschliessend über die Übertragung des Eigentums an den Immobilien an die Aktiengesellschaft.\*
 
-<sup>2<sup>ter</sup></sup> Nach der Eigentumsübertragung ist die Verwendung des Investitionsanteils in Abweichung von § 7<sup>ter</sup> Sache der Aktiengesellschaft. Die Aktiengesellschaft hat die entsprechenden Rückstellungen zu bilden. Der Regierungsrat bestimmt die Modalitäten.\*
+<sup>2<sup>ter</sup></sup> …\*
 
 <sup>3</sup> Der Kanton ist bei der Gründung der Aktiengesellschaft alleiniger Aktionär.
 
@@ -197,11 +191,7 @@ beschliesst:
 
 <sup>2</sup> Der Regierungsrat übt alle dem Kanton zustehenden Aktionärsrechte aus. Er gibt dem Kantonsrat Kenntnis über die aktienrechtliche Jahresrechnung und den Jahresbericht. Er informiert den Kantonsrat über die Veräusserung von Aktien.
 
-###### § 18 Spitalbetriebe
-
-<sup>1</sup> Die Aktiengesellschaft unterhält bei ihrer Gründung an allen bisherigen Standorten der in § 16 Absatz 1 erwähnten Spitäler einen Spitalbetrieb. Der Kantonsrat beschliesst über die Errichtung und die Aufhebung von Spitalbetrieben mit Ausnahme der Betriebsstätten der psychiatrischen Dienste.
-
-<sup>2</sup> Jeder Spitalbetrieb muss mindestens eine medizinische Disziplin der stationären oder ambulanten Behandlung akuter Krankheiten oder der Durchführung von Massnahmen der medizinischen Rehabilitation anbieten.
+###### § 18\* …
 
 ###### § 19\* Rechtsbeziehungen zu Dritten
 
@@ -213,7 +203,7 @@ beschliesst:
 
 ###### § 19<sup>bis</sup>\* Haftung; Grundsatz
 
-<sup>1</sup> Die Haftung der Aktiengesellschaft und ihres Personals richtet sich nach dem Gesetz über die Haftung des Staates, der Gemeinden, der öffentlich-rechtlichen Körperschaften und Anstalten und die Verantwortlichkeit der Behörden, Beamten und öffentlichen Angestellten und Arbeiter (Verantwortlichkeitsgesetz) vom 26. Juni 1966[^5].
+<sup>1</sup> Die Haftung der Aktiengesellschaft und ihres Personals richtet sich nach dem Gesetz über die Haftung des Staates, der Gemeinden, der öffentlich-rechtlichen Körperschaften und Anstalten und die Verantwortlichkeit der Behörden, Beamten und öffentlichen Angestellten und Arbeiter (Verantwortlichkeitsgesetz) vom 26. Juni 1966[^4].
 
 ###### § 19<sup>ter</sup>\* Einreichung und Behandlung des Schadenersatzbegehrens
 
@@ -225,9 +215,9 @@ beschliesst:
 
 ###### § 19<sup>quater</sup>\* Weitere Verfahrensbestimmungen
 
-<sup>1</sup> Im Verfahren vor der Staatskanzlei und dem Verwaltungsgericht können Verfahrens- und Gerichtskosten auferlegt und Parteientschädigungen zugesprochen werden, wofür § 76<sup>bis</sup> und § 77 Satz 1 des Gesetzes über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 15. November 1970[^6] sinngemäss anwendbar sind und der Gebührentarif (GT) vom 24. Oktober 1979[^7] massgebend ist. Der Aktiengesellschaft wird in der Regel keine Parteientschädigung zugesprochen.
+<sup>1</sup> Im Verfahren vor der Staatskanzlei und dem Verwaltungsgericht können Verfahrens- und Gerichtskosten auferlegt und Parteientschädigungen zugesprochen werden, wofür § 76<sup>bis</sup> und § 77 Satz 1 des Gesetzes über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 15. November 1970[^5] sinngemäss anwendbar sind und der Gebührentarif (GT) vom 24. Oktober 1979[^6] massgebend ist. Der Aktiengesellschaft wird in der Regel keine Parteientschädigung zugesprochen.
 
-<sup>2</sup> Im Übrigen richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz vom 15. November 1970[^8].
+<sup>2</sup> Im Übrigen richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz vom 15. November 1970[^7].
 
 # 5. Übergangs- und Schlussbestimmungen
 
@@ -253,7 +243,7 @@ beschliesst:
 
 ###### § 23 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Spitalvorlage IV vom 26. Mai 1963[^9] und die Spitalvorlage VI vom 23. Juni 1974[^10] sind aufgehoben.
+<sup>1</sup> Die Spitalvorlage IV vom 26. Mai 1963[^8] und die Spitalvorlage VI vom 23. Juni 1974[^9] sind aufgehoben.
 
 <sup>2</sup> Die unter dem bisherigen Recht zulasten des Fonds der Spezialfinanzierung Spitalbauten bewilligten Verpflichtungskredite und die entsprechenden Beschlüsse behalten ihre Gültigkeit. Der Aufwand wird ab Inkrafttreten des Gesetzes der allgemeinen Staatsrechnung belastet.
 
@@ -331,6 +321,12 @@ GS 99, 127
 | 29.08.2012 | 01.01.2013 | § 19<sup>ter</sup> | eingefügt | GS 2012, 52 |
 | 29.08.2012 | 01.01.2013 | § 19<sup>quater</sup> | eingefügt | GS 2012, 52 |
 | 29.08.2012 | 01.01.2013 | § 22<sup>bis</sup> | eingefügt | GS 2012, 52 |
+| 16.11.2016 | 01.01.2017 | § 7<sup>bis</sup> | aufgehoben | GS 2016, 41 |
+| 16.11.2016 | 01.01.2017 | § 7<sup>ter</sup> | aufgehoben | GS 2016, 41 |
+| 16.11.2016 | 01.01.2017 | § 16 Abs. 2 | aufgehoben | GS 2016, 41 |
+| 16.11.2016 | 01.01.2017 | § 16 Abs. 2<sup>bis</sup> | geändert | GS 2016, 41 |
+| 16.11.2016 | 01.01.2017 | § 16 Abs. 2<sup>ter</sup> | aufgehoben | GS 2016, 41 |
+| 16.11.2016 | 01.01.2017 | § 18 | aufgehoben | GS 2016, 41 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -358,7 +354,9 @@ GS 99, 127
 | § 6 Abs. 3 | 24.08.2011 | 01.01.2012 | geändert | GS 2011, 21 |
 | § 7 Abs. 2 | 24.08.2011 | 01.01.2012 | eingefügt | GS 2011, 21 |
 | § 7<sup>bis</sup> | 24.08.2011 | 01.01.2012 | eingefügt | GS 2011, 21 |
+| § 7<sup>bis</sup> | 16.11.2016 | 01.01.2017 | aufgehoben | GS 2016, 41 |
 | § 7<sup>ter</sup> | 24.08.2011 | 01.01.2012 | eingefügt | GS 2011, 21 |
+| § 7<sup>ter</sup> | 16.11.2016 | 01.01.2017 | aufgehoben | GS 2016, 41 |
 | Titel 3. | 24.08.2011 | 01.01.2012 | aufgehoben | GS 2011, 21 |
 | Titel 3.1. | 24.08.2011 | 01.01.2012 | aufgehoben | GS 2011, 21 |
 | § 8 | 24.08.2011 | 01.01.2012 | aufgehoben | GS 2011, 21 |
@@ -376,8 +374,12 @@ GS 99, 127
 | § 14<sup>bis</sup> | 24.08.2011 | 01.01.2012 | aufgehoben | GS 2011, 21 |
 | Titel 3.4. | 24.08.2011 | 01.01.2012 | aufgehoben | GS 2011, 21 |
 | § 15 | 24.08.2011 | 01.01.2012 | aufgehoben | GS 2011, 21 |
+| § 16 Abs. 2 | 16.11.2016 | 01.01.2017 | aufgehoben | GS 2016, 41 |
 | § 16 Abs. 2<sup>bis</sup> | 24.08.2011 | 01.01.2012 | eingefügt | GS 2011, 43 |
+| § 16 Abs. 2<sup>bis</sup> | 16.11.2016 | 01.01.2017 | geändert | GS 2016, 41 |
 | § 16 Abs. 2<sup>ter</sup> | 24.08.2011 | 01.01.2012 | eingefügt | GS 2011, 43 |
+| § 16 Abs. 2<sup>ter</sup> | 16.11.2016 | 01.01.2017 | aufgehoben | GS 2016, 41 |
+| § 18 | 16.11.2016 | 01.01.2017 | aufgehoben | GS 2016, 41 |
 | § 19 | 28.10.2008 | 01.03.2009 | totalrevidiert | - |
 | § 19 Abs. 1 | 29.08.2012 | 01.01.2013 | geändert | GS 2012, 52 |
 | § 19<sup>bis</sup> | 29.08.2012 | 01.01.2013 | eingefügt | GS 2012, 52 |
@@ -388,10 +390,9 @@ GS 99, 127
 [^1]: BGS 111.11.
 [^2]: SR 832.10.
 [^3]: SR 832.10.
-[^4]: BGS 115.1.
-[^5]: BGS 124.21.
-[^6]: BGS 124.11.
-[^7]: BGS 615.11.
-[^8]: BGS 124.11.
-[^9]: GS 82, 406 (BGS 817.12).
-[^10]: GS 86, 398 (BGS 817.11).
+[^4]: BGS 124.21.
+[^5]: BGS 124.11.
+[^6]: BGS 615.11.
+[^7]: BGS 124.11.
+[^8]: GS 82, 406 (BGS 817.12).
+[^9]: GS 86, 398 (BGS 817.11).
