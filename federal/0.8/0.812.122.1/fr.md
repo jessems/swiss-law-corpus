@@ -4,8 +4,8 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Convention du 16 novembre 1989 contre le dopage (avec annexe)"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20160101-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,12 +19,13 @@ Approuvée par l’Assemblée fédérale le 22 septembre 19921
 Instrument de ratification déposé par la Suisse le 5 novembre 1992
 Entrée en vigueur pour la Suisse le 1er janvier 1993
 
-(Etat le 1er janvier 2016)
+(Etat le 1er janvier 2017)
 
 Préambule
-Les Etats membres du Conseil de l’Europe, les autres Etats parties à la Convention
-culturelle européenne2, ainsi que les autres Etats, signataires de la présente
-Convention,
+Les Etats membres du Conseil de l’Europe,
+les autres Etats parties à la Convention culturelle européenne2,
+ainsi que les autres Etats,
+signataires de la présente Convention,
 considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite
 entre ses membres afin de sauvegarder et de promouvoir les idéaux et les principes
 qui sont leur patrimoine commun et de favoriser leur progrès économique et social;
@@ -48,7 +49,6 @@ appropriés;
 rappelant les résolutions sur le dopage adoptées par la Conférence des ministres
 européens responsables du Sport et en particulier la Résolution no 1 adoptée à la
 6e Conférence à Reykjavik en 1989;
-
 RO 1993 1238; FF 1992 II 1321
 1
 RO 1993 1237
@@ -493,8 +493,11 @@ Le Secrétaire Général du Conseil de l’Europe notifie aux Parties, aux autre
 membres du Conseil de l’Europe, aux autres Etats parties à la Convention culturelle
 européenne, aux Etats ayant participé à l’élaboration de la présente Convention et à
 tout Etat qui y a adhéré ou qui a été invité à y adhérer:
+a)
 
 3
+
+toute signature conformément à l’article 14;
 
 RS 0.192.030
 
@@ -503,10 +506,6 @@ RS 0.192.030
 0.812.122.1
 
 Substances thérapeutiques. Matériel médical et de laboratoire
-
-a)
-
-toute signature conformément à l’article 14;
 
 b)
 
@@ -559,14 +558,14 @@ Dopage. Conv.
 0.812.122.1
 Annexe4
 
-La liste des interdictions 2015/Code mondial antidopage:
-substances et méthodes interdites en permanence (en et
-hors compétition)
+La liste des interdictions 2017/Code mondial antidopage:
+substances et méthodes interdites en permanence
+(en et hors compétition)
 
 4
 
-Cette annexe n’est pas publiée au RO (RO 2016 263). Elle peut être obtenue auprès de
-l’Office fédéral du sport, 2532 Macolin
+Cette annexe n’est pas publiée au RO (RO 2017 465). Elle peut être obtenue auprès de
+l’Office fédéral du sport, 2532 Macolin.
 
 11
 
