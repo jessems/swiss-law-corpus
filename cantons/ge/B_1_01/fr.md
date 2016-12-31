@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 lang: "fr"
-version: "2016-11-20"
-source: "https://www.lexfind.ch/tolv/174698/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/174699/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31350"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ r) se prononcer sur les demandes de levée d'immunité; revêtant un caractère 
 fédéral, les décisions en matière de levée d’immunité ne sont pas sujettes à recours cantonal;(83)
 s) saisir la Cour des comptes. Cette compétence est exercée par la commission des finances ou la commission de contrôle de gestion. (111)
 Art. 3 (105) Modes d’initiatives
-Les membres du Grand Conseil exercent leur droit d’initiative en présentant : (117)
+Les membres du Grand Conseil exercent leur droit d’initiative en présentant : (118)
 a) un projet de loi;
 b) une proposition de motion;
 c) une proposition de résolution;
@@ -196,9 +196,8 @@ Art. 26 Documents remis aux députés
 a) un exemplaire de la constitution de la République et canton de Genève;
 b) un exemplaire de la loi portant règlement du Grand Conseil; (39)
 c) une pièce prouvant sa qualité.
-2 Lui sont adressés régulièrement :
-a) le Mémorial des séances;
-b) la Feuille d’avis officielle.
+2 Lui est adressé régulièrement : (117)
+– le Mémorial des séances.
 Art. 26A(96) Communications des députés
 1 Les députés ne sont pas autorisés à s’exprimer au nom du Grand Conseil ou d’une commission, ni à donner à leurs communications une forme de nature à induire en erreur quant à
 l’identité de leur auteur.
@@ -262,8 +261,8 @@ d) gérer les rubriques budgétaires propres à l’activité du Grand Conseil;
 e) désigner ses représentants dans les commissions à l’activité desquelles il doit participer;
 f) convoquer les chefs de groupe avant chaque session; (19)
 g) se prononcer sur les demandes de levée du secret de fonction des membres du secrétariat général du Grand Conseil, à moins que le secret ne porte sur des informations à
-
 propos desquelles le secret est imposé aux députés.(76)
+
 2 Le bureau peut nommer, après consultation des chefs de groupes, des commissions formées de députés pour étudier des projets dont il entend prendre l’initiative.
 Art. 32A(96) Respect du règlement
 1 Sous réserve des compétences du président, le bureau veille à l’application du règlement.
@@ -349,8 +348,8 @@ Fonctions et attributions du sautier
 a) de la garde et de l’apposition du sceau du Grand Conseil;
 b) de la tenue des registres;
 c) de la gestion active des archives du Grand Conseil et de leur bonne transmission aux Archives d’Etat de Genève (103);
-
 d) de la rédaction et de la distribution rapide du procès-verbal des séances du Grand Conseil qu’il contresigne;
+
 e) de l'établissement, selon les instructions du bureau, du projet de budget et de la préparation du compte rendu administratif et financier du Grand Conseil et du secrétariat
 général du Grand Conseil;(76)
 f) de la réception et de l’acheminement (le cas échéant de la multiplication et de l’impression) des textes déposés par les députés ou par le Conseil d’Etat, ainsi que des
@@ -436,8 +435,8 @@ b) (83)
 Art. 50 Déplacements
 Les frais de déplacements autorisés par le président sont à la charge de l’Etat.
 Art. 51 Bureau
-
 Les membres du bureau reçoivent, en outre, une indemnité annuelle.
+
 Art. 52 Contre-appel
 Le député qui ne répond pas à l’un des contre-appels ne touche pas son indemnité de séance.
 
@@ -459,7 +458,7 @@ Art. 57 Attitude
 4 Le président peut inviter les personnes placées aux tribunes à se lever.
 Art. 58(38) Maintien de l’ordre
 1 En cas de nécessité, le président prend toutes les mesures destinées à prévenir le désordre, soit aux tribunes, soit aux abords de la salle des séances.
-2 Il peut faire appel à la police cantonale (119), qui est alors placée sous ses ordres.
+2 Il peut faire appel à la police cantonale (120), qui est alors placée sous ses ordres.
 Art. 59 Exclusion des tribunes
 Le président peut exclure des tribunes toute personne qui ne se conforme pas à ses instructions.
 Art. 60 Troubles dans les tribunes
@@ -723,7 +722,7 @@ formées par un député au nom du bureau ou d'une commission unanime.(106)
 controversés.(106)
 6 Outre ce type d’objet, le bureau, après accord unanime des chefs de groupes, peut inscrire à l’ordre du jour des extraits des rapports sur des pétitions, les objets revenant
 automatiquement de commission pour cause de non-respect du délai prévu à l’article 194 de la présente loi, ainsi que les propositions de motion, les propositions de résolution, les
-postulats et les rapports divers à l’ordre du jour depuis plus d’une année.(118)
+postulats et les rapports divers à l’ordre du jour depuis plus d’une année.(119)
 7 Le bureau peut fixer l’heure du débat. (106)
 Art. 98 Regroupement
 1 Le bureau peut proposer la discussion conjointe d’objets présentant des analogies.
@@ -2027,9 +2026,10 @@ n.t. : 106/2, 107A/1, 109/1, 115
 115. n. : 145/2, 145/3, 145/4, 145/5, 234/4;
 n.t. : 145 (note)
 116. n.t. : 2/i
-117. n.t. : 3 phr. 1
-118. n.t. : 97/6
-119. n.t. : rectification selon 7C/1, B 2 05 (58/2)
+117. n.t. : 26/2 phr. 1; a. : 26/2b
+118. n.t. : 3 phr. 1
+119. n.t. : 97/6
+120. n.t. : rectification selon 7C/1, B 2 05 (58/2)
 
 14.06.2007 28.08.2007
 
@@ -2085,6 +2085,7 @@ n.t. : 145 (note)
 05.06.2015 29.08.2015
 29.01.2016 30.03.2016
 22.04.2016 18.06.2016
+22.04.2016 01.01.2017
 02.06.2016 27.08.2016
 03.06.2016 27.08.2016
 20.11.2016 20.11.2016
