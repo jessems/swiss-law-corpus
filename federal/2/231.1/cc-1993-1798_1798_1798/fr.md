@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798"
 title: "Loi fédérale du 9 octobre 1992 sur le droit d'auteur et les droits voisins (Loi sur le droit d'auteur, LDA)"
 short: "LDA"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1798_1798_1798-20110101-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1798_1798_1798-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ sur le droit d’auteur et les droits voisins
 231.1
 
 (Loi sur le droit d’auteur, LDA)1
-du 9 octobre 1992 (Etat le 1er janvier 2011)
+du 9 octobre 1992 (Etat le 1er janvier 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 31bis, al. 2, 64 et 64bis de la constitution2,3
+vu les art. 95 et 122 de la Constitution2,3
 vu le message du Conseil fédéral du 19 juin 19894,
 arrête:
 
@@ -65,18 +65,21 @@ a.
 les œuvres recourant à la langue, qu’elles soient littéraires, scientifiques ou
 autres;
 
+b.
+
+les œuvres musicales et autres œuvres acoustiques;
+
 RO 1993 1798
 
 Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 1
-Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008
 (RO 2008 2421; FF 2006 3263).
 2
-[RS 1 3]. Aux dispositions mentionnées correspondent actuellement les art. 95, 122 et 123
-de la Constitution du 18 avril 1999 (RS 101).
+RS 101
 3
-Nouvelle teneur selon le ch. 9 de l’annexe à la loi du 24 mars 2000 sur les fors,
-en vigueur depuis le 1er janv. 2001 (RO 2000 2355; FF 1999 2591).
+Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 21 juin 2013, en vigueur depuis
+le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
 4
 FF 1989 III 465
 
@@ -85,10 +88,6 @@ FF 1989 III 465
 231.1
 
 Droit d’auteur
-
-b.
-
-les œuvres musicales et autres œuvres acoustiques;
 
 c.
 
@@ -152,8 +151,6 @@ Oeuvres non protégées
 
 1 Ne sont pas protégés par le droit d’auteur:
 
-2
-
 a.
 
 les lois, ordonnances, accords internationaux et autres actes officiels;
@@ -171,13 +168,13 @@ d.
 
 les fascicules de brevet et les publications de demandes de brevet.
 
-Droit d’auteur – LF
-
-231.1
-
 2 Ne sont pas non plus protégés, les recueils et les traductions, officiels ou exigés par
 
 la loi, des œuvres mentionnées à l’al. 1.
+
+2
+
+L sur le droit d’auteur
 
 Chapitre 2
 
@@ -186,6 +183,8 @@ L’auteur
 Art. 6
 
 Définition
+
+231.1
 
 Par auteur, on entend la personne physique qui a créé l’œuvre.
 Art. 7
@@ -236,6 +235,9 @@ d’auteur.
 2 Il a le droit exclusif de décider si, quand, de quelle manière et sous quel nom son
 
 œuvre sera divulguée.
+3 Une œuvre est divulguée lorsqu’elle est rendue accessible pour la première fois,
+
+par l’auteur ou avec son consentement, à un grand nombre de personnes ne constituant pas un cercle de personnes étroitement liées au sens de l’art. 19, al. 1, let. a.
 
 3
 
@@ -243,9 +245,6 @@ d’auteur.
 
 Droit d’auteur
 
-3 Une œuvre est divulguée lorsqu’elle est rendue accessible pour la première fois,
-
-par l’auteur ou avec son consentement, à un grand nombre de personnes ne constituant pas un cercle de personnes étroitement liées au sens de l’art. 19, al. 1, let. a.
 Art. 10
 
 Utilisation de l’œuvre
@@ -309,17 +308,18 @@ l’œuvre portant atteinte à sa personnalité.
 3 L’utilisation d’œuvres existantes pour la création de parodies ou d’imitations ana-
 
 logues est licite.
+
 5
 6
 
 4
 
-Nouvelle teneur selon l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008
 (RO 2008 2497; FF 2006 3263).
-Nouvelle teneur selon l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008
 (RO 2008 2497; FF 2006 3263).
 
-Droit d’auteur – LF
+L sur le droit d’auteur
 
 231.1
 
@@ -382,8 +382,9 @@ priétaire ou du possesseur qu’il le lui remette à cette fin à condition qu�
 
 7
 
-Introduit par l’art. 36 ch. 3 de la loi du 14 déc. 2001 sur le cinéma (RO 2002 1904;
-FF 2000 5019). Nouvelle teneur selon le ch. II de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1385; FF 2002 1911 5128).
+Introduit par l’art. 36 ch. 3 de la LF du 14 déc. 2001 sur le cinéma (RO 2002 1904;
+FF 2000 5019). Nouvelle teneur selon le ch. II de la LF du 20 juin 2003, en vigueur
+depuis le 1er avril 2004 (RO 2004 1385; FF 2002 1911 5128).
 
 5
 
@@ -443,7 +444,7 @@ l’autorisation de l’auteur.
 
 6
 
-Droit d’auteur – LF
+L sur le droit d’auteur
 
 Chapitre 5
 
@@ -514,11 +515,11 @@ d’un tiers selon l’art. 19, al. 2, est tenue de verser une rémunération à
 9
 10
 
-Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008
 (RO 2008 2421; FF 2006 3263).
-Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008
 (RO 2008 2421; FF 2006 3263).
-Introduit par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juillet 2008
+Introduit par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008
 (RO 2008 2421; FF 2006 3263).
 
 7
@@ -590,13 +591,13 @@ c.
 
 les droits de reproduction nécessaires à l’utilisation selon les let. a et b.
 
-Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008
 (RO 2008 2421; FF 2006 3263).
-Introduit par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juillet 2008
+Introduit par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008
 (RO 2008 2421; FF 2006 3263).
 RS 784.40
 
-Droit d’auteur – LF
+L sur le droit d’auteur
 
 231.1
 
@@ -663,9 +664,9 @@ b.
 
 l’émission est consacrée à un thème non musical qui domine l’aspect musical et qui a été annoncé avant l’émission selon la manière habituelle;
 
-Introduit par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juillet 2008
+Introduit par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008
 (RO 2008 2421; FF 2006 3263).
-Introduit par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juillet 2008
+Introduit par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008
 (RO 2008 2421; FF 2006 3263).
 
 9
@@ -737,12 +738,12 @@ d.
 elle n’a pas de signification économique indépendante.
 
 Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl – RS 171.10).
-Introduit par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juillet 2008
+Introduit par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008
 (RO 2008 2421; FF 2006 3263).
-Introduit par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juillet 2008
+Introduit par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008
 (RO 2008 2421; FF 2006 3263).
 
-Droit d’auteur – LF
+L sur le droit d’auteur
 
 Art. 24b19
 
@@ -782,7 +783,7 @@ Art. 25
 
 Citations
 
-1 Les citations tirées d’œuvres divulguées sont licites dans la mesure ou elles servent
+1 Les citations tirées d’œuvres divulguées sont licites dans la mesure où elles servent
 
 de commentaire, de référence ou de démonstration et pour autant que leur emploi en
 justifie l’étendue.
@@ -801,10 +802,10 @@ s’applique également à l’édition de catalogues d’expositions et de vent
 20
 21
 
-Introduit par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juillet 2008
+Introduit par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008
 (RO 2008 2421; FF 2006 3263).
 RS 784.40
-Introduit par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juillet 2008
+Introduit par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008
 (RO 2008 2421; FF 2006 3263).
 
 11
@@ -886,12 +887,12 @@ fin 50 ou respectivement 70 ans après le décès de son auteur.25
 
 12
 
-Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC - RO 1974 1051].
-Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC - RO 1974 1051].
-Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC - RO 1974 1051].
-Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC - RO 1974 1051].
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC: RO 1974 1051).
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
 
-Droit d’auteur – LF
+L sur le droit d’auteur
 
 231.1
 
@@ -952,13 +953,13 @@ l’exploitation ne relève pas de l’organisme de diffusion d’origine;
 29
 30
 
-Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC - RO 1974 1051].
-Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC - RO 1974 1051].
-Nouvelle teneur selon l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juillet 2008
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
+Nouvelle teneur selon l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008
 (RO 2008 2497; FF 2006 3263).
-Nouvelle teneur selon l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008
 (RO 2008 2497; FF 2006 3263).
-Nouvelle teneur selon l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008
 (RO 2008 2497; FF 2006 3263).
 
 13
@@ -991,16 +992,17 @@ Art. 3435
 
 Pluralité d’artistes interprètes
 
-1 Si plusieurs personnes ont participé sur le plan artistique à l’exécution d’une œu-
+1 Si
 
-vre, les droits voisins leur appartiennent en commun selon les règles de l’art. 7.
+plusieurs personnes ont participé sur le plan artistique à l’exécution d’une
+œuvre, les droits voisins leur appartiennent en commun selon les règles de l’art. 7.
+
 2 Si plusieurs artistes interprètes se produisent en qualité de groupe, sous un nom
 
 commun, un représentant désigné par le groupe est habilité à faire valoir les droits de
 ses membres. Aussi longtemps que le groupe n’a pas désigné de représentant,
-l’organisateur, le producteur de phonogrammes, de vidéogrammes ou d’autres
-supports de données, ou encore l’organisme de diffusion, est habilité à faire valoir
-ces droits.
+l’organisateur, le producteur de phonogrammes, de vidéogrammes ou d’autres supports de données, ou encore l’organisme de diffusion, est habilité à faire valoir ces
+droits.
 3 Lorsque la prestation est effectuée par un chœur ou un orchestre ou dans le cadre
 d’un spectacle, il suffit, pour qu’elle puisse être utilisée au sens de l’art. 33, que les
 personnes suivantes aient donné leur consentement:
@@ -1029,17 +1031,17 @@ d.
 
 un représentant désigné par le groupe au sens de l’al. 2.
 
-Nouvelle teneur selon l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008
 (RO 2008 2497; FF 2006 3263).
-Nouvelle teneur selon l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008
 (RO 2008 2497; FF 2006 3263).
-Introduit par l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juillet 2008
+Introduit par l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008
 (RO 2008 2497; FF 2006 3263).
 RS 210
-Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008
 (RO 2008 2421; FF 2006 3263).
 
-Droit d’auteur – LF
+L sur le droit d’auteur
 
 231.1
 
@@ -1113,7 +1115,7 @@ d.
 de proposer au public, d’aliéner ou, de quelque autre manière, de mettre en
 circulation les exemplaires de son émission;
 
-Nouvelle teneur selon l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008
 (RO 2008 2497; FF 2006 3263).
 
 15
@@ -1136,11 +1138,10 @@ Art. 39
 
 Durée de la protection
 
-1 La protection commence avec l’exécution de l’œuvre ou de l’expression du folklo-
+1 La protection commence avec l’exécution de l’œuvre ou de l’expression du fol-
 
-re par l’artiste interprète, avec la publication du phonogramme ou du vidéogramme,
-ou avec sa confection s’il n’a pas fait l’objet d’une publication, ou avec la diffusion
-de l’émission; elle prend fin après 50 ans.38
+klore par l’artiste interprète, avec la publication du phonogramme ou du vidéogramme, ou avec sa confection s’il n’a pas fait l’objet d’une publication, ou avec la
+diffusion de l’émission; elle prend fin après 50 ans.38
 1bis Le droit de faire reconnaître sa qualité d’artiste interprète conformément à
 l’art. 33a, al. 1, prend fin avec le décès de l’artiste interprète, mais pas avant
 l’expiration du délai de protection prévu à l’al. 1.39
@@ -1171,16 +1172,16 @@ d’autres objets protégés.
 
 16
 
-Introduite par l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juillet 2008
+Introduite par l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008
 (RO 2008 2497; FF 2006 3263).
-Nouvelle teneur selon l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008
 (RO 2008 2497; FF 2006 3263).
-Introduit par l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juillet 2008
+Introduit par l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008
 (RO 2008 2497; FF 2006 3263).
-Introduit par l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juillet 2008
+Introduit par l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008
 (RO 2008 2497; FF 2006 3263).
 
-Droit d’auteur – LF
+L sur le droit d’auteur
 
 231.1
 
@@ -1244,7 +1245,8 @@ est apposé sur un phonogramme, un vidéogramme ou un support de données;
 
 b.
 
-apparaît en relation avec la communication sans support physique d’une œuvre ou d’un autre objet protégé.
+apparaît en relation avec la communication sans support physique d’une
+œuvre ou d’un autre objet protégé.
 
 17
 
@@ -1286,7 +1288,8 @@ Art. 41
 Principe
 
 La personne qui gère des droits soumis à la surveillance de la Confédération doit
-être titulaire d’une autorisation de l’Institut Fédéral de la Propriété Intellectuelle44.
+être titulaire d’une autorisation de l’Institut Fédéral de la Propriété Intellectuelle
+(IPI)44.
 
 41
 42
@@ -1295,17 +1298,17 @@ La personne qui gère des droits soumis à la surveillance de la Confédération
 
 18
 
-Introduite par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juillet 2008
+Introduite par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008
 (RO 2008 2421; FF 2006 3263).
-Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008
 (RO 2008 2421; FF 2006 3263).
-Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008
 (RO 2008 2421; FF 2006 3263).
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
-de cette modification dans tout le présent texte.
+Nouvelle expression selon le ch. 3 de l’annexe à la LF du 21 juin 2013, en vigueur depuis
+le 1er janv. 2017 (RO 2015 3631; FF 2009 7711). Il a été tenu compte de cette mod. dans
+tout le texte.
 
-Droit d’auteur – LF
+L sur le droit d’auteur
 
 Art. 42
 
@@ -1447,7 +1450,7 @@ lui présentent chaque année un rapport sur l’exercice écoulé.
 
 20
 
-Droit d’auteur – LF
+L sur le droit d’auteur
 
 Chapitre 4
 
@@ -1472,10 +1475,8 @@ Art. 52
 
 Autorité de surveillance
 
-1 La surveillance des sociétés de gestion incombe à l’Institut fédéral de la propriété
-
-intellectuelle (autorité de surveillance).
-2 ...45
+1 La surveillance des sociétés de gestion incombe à l’IPI (autorité de surveillance).
+2 …45
 
 Art. 53
 
@@ -1505,7 +1506,7 @@ ses décisions qui sont passées en force.
 
 45
 
-Abrogé par le ch. I de la LF du 5 oct. 2007, avec effet au 1er juillet 2008
+Abrogé par le ch. I de la LF du 5 oct. 2007, avec effet au 1er juil. 2008
 (RO 2008 2421; FF 2006 3263).
 
 21
@@ -1576,7 +1577,7 @@ activités.
 
 RS 172.021
 
-Droit d’auteur – LF
+L sur le droit d’auteur
 
 Art. 59
 
@@ -1714,20 +1715,20 @@ d.
 assurer à titre provisoire la prévention ou la cessation du trouble.
 
 Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2551; FF 2006 1).
-Introduit par l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juillet 2008
+1er juil. 2008 (RO 2008 2551; FF 2006 1).
+Introduit par l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008
 (RO 2008 2497; FF 2006 3263).
 RS 220
 Introduit par le ch. 1 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2551; FF 2006 1).
+1er juil. 2008 (RO 2008 2551; FF 2006 1).
 Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2551; FF 2006 1).
-Abrogé par le ch. II 9 de l'annexe 1 au code de procédure civile du 19 déc. 2008,
-avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
-Nouvelle teneur selon le ch. II 9 de l'annexe 1 au code de procédure civile du
-19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+1er juil. 2008 (RO 2008 2551; FF 2006 1).
+Abrogé par le ch. II 9 de l’annexe 1 au CPC du 19 déc. 2008, avec effet au 1er janv. 2011
+(RO 2010 1739; FF 2006 6841).
+Nouvelle teneur selon le ch. II 9 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur depuis
+le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
 
-Droit d’auteur – LF
+L sur le droit d’auteur
 
 Art. 66
 
@@ -1741,7 +1742,7 @@ Art. 66a54
 
 Communication des jugements
 
-Les tribunaux communiquent gratuitement à l’Institut les jugements exécutoires en
+Les tribunaux communiquent gratuitement à l’IPI les jugements exécutoires en
 version intégrale.
 
 Chapitre 2
@@ -1802,12 +1803,12 @@ i.57 fait voir ou entendre une œuvre mise à disposition, diffusée ou retransm
 57
 
 Introduit par le ch. 1 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2551; FF 2006 1).
+1er juil. 2008 (RO 2008 2551; FF 2006 1).
 Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2551; FF 2006 1).
-Introduit par l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juillet 2008
+1er juil. 2008 (RO 2008 2551; FF 2006 1).
+Introduit par l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008
 (RO 2008 2497; FF 2006 3263).
-Nouvelle teneur selon l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008
 (RO 2008 2497; FF 2006 3263).
 
 25
@@ -1829,7 +1830,7 @@ loue un logiciel.
 
 d’office. La peine est une peine privative de liberté de cinq ans au plus ou une peine
 pécuniaire. En cas de peine privative de liberté, une peine pécuniaire est également
-prononcée. 58
+prononcée.58
 Art. 6859
 
 Omission de la source
@@ -1846,7 +1847,8 @@ Violation de droits voisins
 d’une peine pécuniaire quiconque, intentionnellement et sans droit:
 a.
 
-diffuse la prestation d’un artiste interprète (prestation) par la radio, la télévision ou des moyens analogues, soit par voie hertzienne, soit par câble ou autres conducteurs;
+diffuse la prestation d’un artiste interprète (prestation) par la radio, la télévision ou des moyens analogues, soit par voie hertzienne, soit par câble ou
+autres conducteurs;
 
 b.
 
@@ -1875,18 +1877,18 @@ d’artiste choisi par l’artiste interprète;
 
 26
 
-Nouvelle teneur selon l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008
 (RO 2008 2497; FF 2006 3263).
 Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2551; FF 2006 1).
+1er juil. 2008 (RO 2008 2551; FF 2006 1).
 Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2551; FF 2006 1).
-Nouvelle teneur selon l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juillet 2008
+1er juil. 2008 (RO 2008 2551; FF 2006 1).
+Nouvelle teneur selon l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008
 (RO 2008 2497; FF 2006 3263).
-Introduit par l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juillet 2008
+Introduit par l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008
 (RO 2008 2497; FF 2006 3263).
 
-Droit d’auteur – LF
+L sur le droit d’auteur
 
 231.1
 
@@ -1928,8 +1930,8 @@ pécuniaire. En cas de peine privative de liberté, une peine pécuniaire est é
 prononcée.64
 Art. 69a65
 
-Violation de la protection des mesures techniques ou
-de l’information sur le régime des droits
+Violation de la protection des mesures techniques ou de
+l’information sur le régime des droits
 
 1 Sur plainte du lésé, est puni d’une amende quiconque, intentionnellement et sans
 
@@ -1946,17 +1948,18 @@ l’intention de faire une utilisation illicite d’œuvres ou d’autres objets
 
 b.
 
-fabrique, importe, propose au public, aliène ou met en circulation de quelqu’autre manière, loue, confie pour usage, fait de la publicité pour ou possède dans un but lucratif des dispositifs, produits ou composants, ou propose
-ou fournit des services:
+fabrique, importe, propose au public, aliène ou met en circulation de
+quelqu’autre manière, loue, confie pour usage, fait de la publicité pour ou
+possède dans un but lucratif des dispositifs, produits ou composants, ou propose ou fournit des services:
 1. qui font l’objet d’une promotion, d’une publicité ou d’une commercialisation visant le contournement de mesures techniques efficaces,
 2. qui n’ont, le contournement de mesures techniques efficaces mis à part,
 qu’une finalité ou utilité économique limitée,
 
-Introduit par l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juillet 2008
+Introduit par l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008
 (RO 2008 2497; FF 2006 3263).
-Nouvelle teneur selon l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008
 (RO 2008 2497; FF 2006 3263).
-Introduit par l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juillet 2008
+Introduit par l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008
 (RO 2008 2497; FF 2006 3263).
 
 27
@@ -1978,7 +1981,9 @@ d’auteur et des droits voisins au sens de l’art. 39c, al. 2;
 
 d.
 
-reproduit, importe, propose au public, aliène ou met en circulation de quelqu’autre manière, diffuse, fait voir ou entendre ou met à disposition des œuvres ou d’autres objets protégés dont les informations sur le régime des
+reproduit, importe, propose au public, aliène ou met en circulation de
+quelqu’autre manière, diffuse, fait voir ou entendre ou met à disposition des
+œuvres ou d’autres objets protégés dont les informations sur le régime des
 droits au sens de l’art. 39c, al. 2, ont été supprimées ou modifiées.
 
 2 Si l’auteur de l’infraction agit par métier, il est poursuivi d’office. La peine est une
@@ -2012,10 +2017,10 @@ Art. 73
 Poursuite pénale
 
 1 La poursuite pénale incombe aux cantons.
-2 Les infractions définies à l’art. 70 sont poursuivies et jugées par l’Institut fédéral
+2 Les infractions définies à l’art. 70 sont poursuivies et jugées par l’IPI conformé-
 
-de la propriété intellectuelle conformément à la loi fédérale du 22 mars 1974 sur le
-droit pénal administratif70.
+ment à la loi fédérale du 22 mars 1974 sur le droit pénal administratif70.
+
 66
 67
 68
@@ -2025,14 +2030,14 @@ droit pénal administratif70.
 28
 
 Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2551; FF 2006 1).
+1er juil. 2008 (RO 2008 2551; FF 2006 1).
 RS 313.0
 Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2551; FF 2006 1).
+1er juil. 2008 (RO 2008 2551; FF 2006 1).
 RS 311.0
 RS 313.0
 
-Droit d’auteur – LF
+L sur le droit d’auteur
 
 231.1
 
@@ -2058,9 +2063,9 @@ Dénonciation de produits suspects
 
 des douanes est habilitée à informer les titulaires de droits
 d’auteur ou de droits voisins et les sociétés de gestion agréées lorsqu’il y a lieu de
-soupçonner que l’importation, l’exportation ou le transit de produits dont la mise en
-circulation contrevient à la législation en vigueur en Suisse dans le domaine du droit
-d’auteur ou des droits voisins sont imminents.
+soupçonner que l’introduction dans le territoire douanier suisse de produits dont la
+mise en circulation contrevient à la législation en vigueur en Suisse dans le domaine
+du droit d’auteur ou des droits voisins ou leur sortie sont imminentes.73
 
 2 Dans ce cas, l’Administration des douanes est habilitée à retenir les produits pen-
 
@@ -2070,51 +2075,52 @@ Art. 76
 
 Demande d’intervention
 
-1 Lorsque le titulaire de droits d’auteur ou de droits voisins, le preneur de licence
+1 Lorsque le titulaire de droits d’auteur ou de droits voisins, le preneur de licence qui
 
-ayant qualité pour agir ou une société de gestion agréée ont des indices sérieux
-permettant de soupçonner l’importation, l’exportation ou le transit imminents de
-produits dont la mise en circulation contrevient à la législation en vigueur en Suisse
-dans le domaine du droit d’auteur ou des droits voisins, ils peuvent demander par
-écrit à l’Administration des douanes de refuser la mainlevée de ces produits.73
+a qualité pour agir ou une société de gestion agréée ont des indices sérieux permettant de soupçonner que l’introduction dans le territoire douanier suisse de produits
+dont la mise en circulation contrevient à la législation en vigueur en Suisse dans le
+domaine du droit d’auteur ou des droits voisins ou leur sortie sont imminentes, ils
+peuvent demander par écrit à l’Administration des douanes de refuser la mainlevée
+de ces produits.74
 2 Le requérant fournira à l’Administration des douanes toutes les indications dont
 
 celle-ci a besoin pour statuer sur sa demande. Il lui remettra notamment une description précise des produits.
-3 L’Administration des douanes statue définitivement sur la demande. Elle peut
-
-percevoir un émolument pour couvrir les frais administratifs.74
 
 71
 72
 73
 74
 
-Nouvelle teneur selon le ch. 19 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+Nouvelle teneur selon le ch. 19 de l’annexe à la LF du 17 juin 2005 sur le TAF,
+en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2551; FF 2006 1).
-Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2551; FF 2006 1).
-Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2551; FF 2006 1).
+1er juil. 2008 (RO 2008 2551; FF 2006 1).
+Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 21 juin 2013, en vigueur depuis le
+1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 21 juin 2013, en vigueur depuis le
+1er janv. 2017 (RO 2015 3631; FF 2009 7711).
 
 29
 
 231.1
-Art. 7775
 
 Droit d’auteur
+
+3 L’Administration des douanes statue définitivement sur la demande. Elle peut
+
+percevoir un émolument pour couvrir les frais administratifs.75
+Art. 7776
 
 Rétention des produits
 
 1 Lorsque,
 
 à la suite d’une demande d’intervention au sens de l’art. 76, al. 1,
-l’Administration des douanes a des raisons fondées de soupçonner que l’importation,
-l’exportation ou le transit des produits contrevient à la législation en vigueur en
-Suisse dans le domaine du droit d’auteur ou des droits voisins, elle en informe le
-requérant, d’une part, et le déclarant, le possesseur ou le propriétaire des produits,
-d’autre part.
+l’Administration des douanes a des raisons fondées de soupçonner que l’introduction
+dans le territoire douanier suisse de produits ou leur sortie contrevient à la législation
+en vigueur en Suisse dans le domaine du droit d’auteur ou des droits voisins, elle en
+informe le requérant, d’une part, et le déclarant, le possesseur ou le propriétaire des
+produits, d’autre part.77
 
 2 Afin de permettre au requérant d’obtenir des mesures provisionnelles, elle retient
 
@@ -2123,7 +2129,7 @@ l’information au sens de l’al. 1.
 3 Si les circonstances le justifient, elle peut retenir les produits en cause pendant une
 durée supplémentaire de dix jours ouvrables au plus.
 
-Art. 77a76
+Art. 77a78
 
 Echantillons
 
@@ -2136,7 +2142,7 @@ fins d’examen ou à le laisser examiner sur place les produits retenus.
 
 autant que cela se justifie. Si des échantillons demeurent chez le requérant, ils sont
 soumis aux dispositions de la législation douanière.
-Art. 77b77
+Art. 77b79
 
 Protection des secrets de fabrication ou d’affaires
 
@@ -2148,43 +2154,48 @@ le laisser examiner sur place les produits retenus.
 2 Le déclarant, le possesseur ou le propriétaire des produits peut demander d’assister
 
 à l’examen afin de protéger ses secrets de fabrication ou d’affaires.
+
+75
+76
+77
+78
+79
+
+30
+
+Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
+1er juil. 2008 (RO 2008 2551; FF 2006 1).
+Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
+1er juil. 2008 (RO 2008 2551; FF 2006 1).
+Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 21 juin 2013, en vigueur depuis le
+1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+Introduit par le ch. 1 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
+1er juil. 2008 (RO 2008 2551; FF 2006 1).
+Introduit par le ch. 1 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
+1er juil. 2008 (RO 2008 2551; FF 2006 1).
+
+L sur le droit d’auteur
+
+231.1
+
 3 Sur demande motivée du déclarant, du possesseur ou du propriétaire des produits,
 
 l’Administration des douanes peut refuser la remise d’échantillons.
-Art. 77c78
+Art. 77c80
 
 Demande de destruction des produits
 
 1 Lorsqu’il dépose une demande au sens de l’art. 76, al. 1, le requérant peut deman-
 
 der par écrit à l’Administration des douanes la destruction des produits.
-75
-76
-77
-78
-
-30
-
-Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2551; FF 2006 1).
-Introduit par le ch. 1 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2551; FF 2006 1).
-Introduit par le ch. 1 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2551; FF 2006 1).
-Introduit par le ch. 1 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2551; FF 2006 1).
-
-Droit d’auteur – LF
-
-231.1
-
 2 Lorsqu’une demande de destruction est déposée, l’Administration des douanes en
+
 informe le déclarant, le possesseur ou le propriétaire des produits dans le cadre de
 l’information visée à l’art. 77, al. 1.
 3 La demande de destruction ne donne pas lieu à une prolongation des délais prévus
 
 à l’art. 77, al. 2 et 3 pour l’obtention de mesures provisionnelles.
-Art. 77d79
+Art. 77d81
 
 Approbation
 
@@ -2195,13 +2206,13 @@ du propriétaire.
 
 priétaire des produits ne s’oppose pas expressément à leur destruction dans les délais
 prévus à l’art. 77, al. 2 et 3.
-Art. 77e80
+Art. 77e82
 
 Moyens de preuve
 
 Avant la destruction des produits, l’Administration des douanes prélève des échantillons et les conserve en tant que moyens de preuve en vue d’une éventuelle action en
 dommages-intérêts.
-Art. 77f81
+Art. 77f83
 
 Dommages-intérêts
 
@@ -2212,28 +2223,27 @@ mage qui en résulte.
 
 par écrit à leur destruction et que celle-ci se révèle par la suite infondée, le requérant
 ne peut être tenu de verser des dommages-intérêts.
-Art. 77g82
+Art. 77g84
 
 Coûts
 
 1 Le requérant supporte les frais liés à la destruction des produits.
-2 La question des coûts liés au prélèvement et à la conservation des échantillons au
-
-sens de l’art. 77e est tranchée par le juge dans le cadre de l’appréciation des dommages-intérêts visés à l’art. 77f, al. 1.
-
-79
 80
 81
 82
+83
+84
 
 Introduit par le ch. 1 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2551; FF 2006 1).
+1er juil. 2008 (RO 2008 2551; FF 2006 1).
 Introduit par le ch. 1 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2551; FF 2006 1).
+1er juil. 2008 (RO 2008 2551; FF 2006 1).
 Introduit par le ch. 1 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2551; FF 2006 1).
+1er juil. 2008 (RO 2008 2551; FF 2006 1).
 Introduit par le ch. 1 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2551; FF 2006 1).
+1er juil. 2008 (RO 2008 2551; FF 2006 1).
+Introduit par le ch. 1 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
+1er juil. 2008 (RO 2008 2551; FF 2006 1).
 
 31
 
@@ -2241,7 +2251,10 @@ Introduit par le ch. 1 de l’annexe à la LF du 22 juin 2007, en vigueur depuis
 
 Droit d’auteur
 
-Art. 77h83
+2 La question des coûts liés au prélèvement et à la conservation des échantillons au
+
+sens de l’art. 77e est tranchée par le juge dans le cadre de l’appréciation des dommages-intérêts visés à l’art. 77f, al. 1.
+Art. 77h85
 
 Déclaration de responsabilité et dommages-intérêts
 
@@ -2272,11 +2285,12 @@ Abrogation de lois fédérales
 Sont abrogées:
 a.
 
-la loi fédérale du 7 décembre 1922 concernant le droit d’auteur sur les œuvres littéraires et artistiques84;
+la loi fédérale du 7 décembre 1922 concernant le droit d’auteur sur les
+œuvres littéraires et artistiques86;
 
 b.
 
-la loi fédérale du 25 septembre 1940 concernant la perception de droits d’auteur85.
+la loi fédérale du 25 septembre 1940 concernant la perception de droits d’auteur87.
 
 Chapitre 2
 
@@ -2296,19 +2310,18 @@ vidéogrammes ainsi qu’aux émissions créés avant son entrée en vigueur.
 grammes ou d’une émission, licite sous l’empire de l’ancienne loi, est prohibée par
 la présente, elle peut être achevée, pour autant qu’elle ait été entreprise avant
 l’entrée en vigueur du nouveau droit.
-
-83
-84
 85
+86
+87
 
 32
 
 Introduit par le ch. 1 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2551; FF 2006 1).
+1er juil. 2008 (RO 2008 2551; FF 2006 1).
 [RS 2 807; RO 1955 877]
 [RS 2 824]
 
-Droit d’auteur – LF
+L sur le droit d’auteur
 
 Art. 81
 
@@ -2324,7 +2337,7 @@ contrats.
 2 Sauf stipulation contraire, ces contrats ne s’appliquent pas aux droits instaurés par
 
 la présente loi.
-Art. 81a86
+Art. 81a88
 
 Qualité pour agir des preneurs de licence
 
@@ -2336,7 +2349,7 @@ Art. 82
 Autorisation de gérer des droits d’auteur
 
 Les sociétés de gestion de droits d’auteur autorisées à exercer leur activité en vertu
-de la loi fédérale du 25 septembre 1940 concernant la perception de droits d’auteur87
+de la loi fédérale du 25 septembre 1940 concernant la perception de droits d’auteur89
 doivent demander une nouvelle autorisation (art. 41) dans les six mois qui suivent
 l’entrée en vigueur de la présente loi.
 Art. 83
@@ -2358,17 +2371,17 @@ Art. 84
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur:88 1er juillet 1993
+Date de l’entrée en vigueur:90 1er juillet 1993
 Art. 74, al. 1: 1er janvier 1994
 
-86
-87
 88
+89
+90
 
 Introduit par le ch. 1 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2551; FF 2006 1).
+1er juil. 2008 (RO 2008 2551; FF 2006 1).
 [RS 2 824]
-ACF du 26 avril 1993
+ACF du 26 avr. 1993
 
 33
 
