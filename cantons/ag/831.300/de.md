@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "831.300"
 title: "Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung im Kanton Aargau"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/4901/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/193757/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1342"
 format: "pdf"
 ---
@@ -14,17 +14,17 @@ format: "pdf"
 Gesetz
 über Ergänzungsleistungen zur Alters-, Hinterlassenenund Invalidenversicherung im Kanton Aargau
 (Ergänzungsleistungsgesetz Aargau, ELG-AG)
-Vom 26. Juni 2007 (Stand 1. Januar 2013)
+Vom 26. Juni 2007 (Stand 1. Januar 2017)
 
 Der Grosse Rat des Kantons Aargau,
-gestützt auf § 39 der Kantonsverfassung sowie die Art. 10 Abs. 2, 14 und 21 des
-Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG) vom 6. Oktober 2006 1),
+gestützt auf § 39 der Kantonsverfassung sowie die Art. 10 Abs. 2, 11 Abs. 2, 14 und
+21 des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und
+Invalidenversicherung (ELG) vom 6. Oktober 2006 1), *
 beschliesst:
 § 1
 Zweck und Geltungsbereich
-Dieses Gesetz regelt den Vollzug der eidgenössischen Ergänzungsleistungsgesetzgebung.
 1
-
+Dieses Gesetz regelt den Vollzug der eidgenössischen Ergänzungsleistungsgesetzgebung.
 § 2
 Anerkannte Ausgaben
 1
@@ -46,7 +46,7 @@ schweren Hilflosenentschädigung betroffen sind.
 SR 831.30
 
 * Änderungstabellen am Schluss des Erlasses
-AGS 2007 S. 338
+2007 S. 338
 
 1
 
@@ -61,38 +61,34 @@ Die Tagestaxe gemäss Absatz 1 lit. a Ziff. 1 umfasst nur die Kosten für Unterk
 Verpflegung und Betreuung. Sie erhöht sich um die Patientenbeteiligung gemäss
 § 14a Abs. 1 des Pflegegesetzes (PflG) vom 26. Juni 2007 1) sowie die jeweiligen
 Leistungen der Hilflosenentschädigung der AHV, IV, Militär- oder Unfallversicherung. *
+§ 2a * Vermögensverzehr
+1
+Der als Einnahme anzurechnende Vermögensverzehr wird bei Altersrentnerinnen
+und -rentnern in Heimen oder Spitälern auf einen Fünftel festgelegt.
 § 3
 Krankheits- und Behinderungskosten
-Der Anspruch auf Vergütung der Krankheits- und Behinderungskosten gemäss Art.
-14 Abs. 1 lit. a–f ELG besteht im Umfang einer wirtschaftlichen und zweckmässigen Leistungserbringung. Einzelheiten regelt der Regierungsrat durch Verordnung.
+1
+Der Anspruch auf Vergütung der Krankheits- und Behinderungskosten gemäss
+Art. 14 Abs. 1 lit. a–f ELG besteht im Umfang einer wirtschaftlichen und zweck mässigen Leistungserbringung. Einzelheiten regelt der Regierungsrat durch Verordnung.
 2
 Als Höchstbeträge für Krankheits- und Behinderungskosten gelten die in Art. 14
 Abs. 3–5 ELG festgesetzten Ansätze.
-1
-
 § 4
 Verrechnungsverbot
 1
-Die Ergänzungsleistungen dürfen nicht mit geschuldeten öffentlichen Abgaben
-verrechnet werden.
+Die Ergänzungsleistungen dürfen nicht mit geschuldeten öffentlichen Abgaben verrechnet werden.
 § 5
 Kantonale Ausgleichskasse; Berichterstattung und Information
 1
 Die Durchführung dieses Gesetzes wird der kantonalen Ausgleichskasse übertragen.
 2
-Die kantonale Ausgleichskasse erstattet über die Ergänzungsleistungen jährlich
-Bericht, legt die Jahresrechnung vor und sorgt für eine angemessene Information der
+Die kantonale Ausgleichskasse erstattet über die Ergänzungsleistungen jährlich Bericht, legt die Jahresrechnung vor und sorgt für eine angemessene Information der
 möglichen anspruchsberechtigten Personen.
 § 6
 Gemeindezweigstellen
 1
 Die Mitwirkung der Gemeindezweigstellen richtet sich sinngemäss nach der Gesetzgebung über die Alters- und Hinterlassenenversicherung. Die Gemeinden haben
 die Vollzugskosten ihrer Zweigstelle zu tragen.
-§ 7
-Gesuchseinreichung und Entscheid
-1
-Gesuche um Gewährung einer Ergänzungsleistung sind der Gemeindezweigstelle
-am Wohnsitz der gesuchstellenden Person oder direkt bei der kantonalen Ausgleichskasse einzureichen.
 1)
 
 2
@@ -100,16 +96,18 @@ am Wohnsitz der gesuchstellenden Person oder direkt bei der kantonalen Ausgleich
 SAR 301.200
 
 831.300
+§ 7
+Gesuchseinreichung und Entscheid
+1
+Gesuche um Gewährung einer Ergänzungsleistung sind der Gemeindezweigstelle
+am Wohnsitz der gesuchstellenden Person oder direkt bei der kantonalen Ausgleichskasse einzureichen.
 2
-
 Die kantonale Ausgleichskasse entscheidet über das Gesuch.
-
 § 8
 Publikation und Inkrafttreten
+1
 Dieses Gesetz ist nach unbenütztem Ablauf der Referendumsfrist beziehungsweise
 nach Annahme durch das Volk in der Gesetzessammlung zu publizieren. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
-
-1
 
 Aarau, 26. Juni 2007
 
@@ -138,6 +136,8 @@ Beschluss
 28.06.2011
 28.06.2011
 28.06.2011
+13.09.2016
+13.09.2016
 
 4
 
@@ -148,6 +148,8 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2017
+01.01.2017
 
 Element
 § 2 Abs. 1, lit. a), 2.
@@ -156,6 +158,8 @@ Element
 § 2 Abs. 1, lit. b), 1.
 § 2 Abs. 1, lit. b), 2.
 § 2 Abs. 2
+Ingress
+§ 2a
 
 Änderung
 geändert
@@ -164,56 +168,70 @@ geändert
 eingefügt
 eingefügt
 geändert
+geändert
+eingefügt
 
 AGS Fundstelle
-AGS 2012/7-1
-AGS 2012/7-1
-AGS 2012/7-1
-AGS 2012/7-1
-AGS 2012/7-1
-AGS 2012/7-1
+2012/7-01
+2012/7-01
+2012/7-01
+2012/7-01
+2012/7-01
+2012/7-01
+2016/7-13
+2016/7-13
 
 831.300
 
 Änderungstabelle - Nach Paragraph
 Element
+Ingress
 § 2 Abs. 1, lit. a), 2.
 § 2 Abs. 1, lit. a), 3.
 § 2 Abs. 1, lit. b)
 § 2 Abs. 1, lit. b), 1.
 § 2 Abs. 1, lit. b), 2.
 § 2 Abs. 2
+§ 2a
 
 Beschluss
+13.09.2016
 28.06.2011
 28.06.2011
 28.06.2011
 28.06.2011
 28.06.2011
 28.06.2011
+13.09.2016
 
 Inkrafttreten
+01.01.2017
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2017
 
 Änderung
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 geändert
+eingefügt
 
 AGS Fundstelle
-AGS 2012/7-1
-AGS 2012/7-1
-AGS 2012/7-1
-AGS 2012/7-1
-AGS 2012/7-1
-AGS 2012/7-1
+2016/7-13
+2012/7-01
+2012/7-01
+2012/7-01
+2012/7-01
+2012/7-01
+2012/7-01
+2016/7-13
 
 5
