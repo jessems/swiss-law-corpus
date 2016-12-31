@@ -5,541 +5,286 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/821"
 title: "Bundesgesetz vom 5. Oktober 2007 über die Landessprachen und die Verständigung zwischen den Sprachgemeinschaften (Sprachengesetz, SpG)"
 short: "SpG"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/821/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-821-20160101-de-pdf-a.pdf"
-format: "pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/821/20170101/de/xml/fedlex-data-admin-ch-eli-cc-2009-821-20170101-de-xml-1.xml"
+format: "akn"
 ---
 
-Bundesgesetz
-über die Landessprachen und die Verständigung
-zwischen den Sprachgemeinschaften
-
 441.1
+
+Bundesgesetz *<br>*über die Landessprachen und die Verständigung <br>zwischen den Sprachgemeinschaften
 
 (Sprachengesetz, SpG)
-vom 5. Oktober 2007 (Stand am 1. Januar 2016)
+
+vom 5. Oktober 2007 (Stand am 1. Januar 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 4, 18 und 70 der Bundesverfassung1,
-nach Einsicht in den Bericht der Kommission für Wissenschaft, Bildung und
-Kultur des Nationalrates vom 15. September 20062
-und in die Stellungnahme des Bundesrates vom 18. Oktober 20063,
+
+gestützt auf die Artikel 4, 18 und 70 der Bundesverfassung[^1], <br>nach Einsicht in den Bericht der Kommission für Wissenschaft, Bildung und <br>Kultur des Nationalrates vom 15. September 2006[^2] <br>und in die Stellungnahme des Bundesrates vom 18. Oktober 2006[^3],
+
 beschliesst:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Gegenstand
+###### Art. 1 Gegenstand
 
 Dieses Gesetz regelt:
-a.
 
-den Gebrauch der Amtssprachen durch die Bundesbehörden und im Verkehr
-mit ihnen;
+- a. den Gebrauch der Amtssprachen durch die Bundesbehörden und im Verkehr mit ihnen;
+- b. die Förderung der Verständigung und des Austausches zwischen den Sprachgemeinschaften;
+- c. die Unterstützung der mehrsprachigen Kantone bei der Erfüllung ihrer besonderen Aufgaben;
+- d. die Unterstützung von Massnahmen der Kantone Graubünden und Tessin zugunsten des Rätoromanischen und des Italienischen.
 
-b.
-
-die Förderung der Verständigung und des Austausches zwischen den
-Sprachgemeinschaften;
-
-c.
-
-die Unterstützung der mehrsprachigen Kantone bei der Erfüllung ihrer besonderen Aufgaben;
-
-d.
-
-die Unterstützung von Massnahmen der Kantone Graubünden und Tessin
-zugunsten des Rätoromanischen und des Italienischen.
-
-Art. 2
-
-Zweck
+###### Art. 2 Zweck
 
 Mit diesem Gesetz will der Bund:
-a.
 
-die Viersprachigkeit als Wesensmerkmal der Schweiz stärken;
+- a. die Viersprachigkeit als Wesensmerkmal der Schweiz stärken;
+- b. den inneren Zusammenhalt des Landes festigen;
+- c. die individuelle und die institutionelle Mehrsprachigkeit in den Landessprachen fördern;
+- d. das Rätoromanische und das Italienische als Landessprachen erhalten und fördern.
 
-b.
+###### Art. 3 Grundsätze
 
-den inneren Zusammenhalt des Landes festigen;
+<sup>1</sup>
 
-c.
+Der Bund beachtet bei der Erfüllung seiner Aufgaben insbesondere folgende Grundsätze:
 
-die individuelle und die institutionelle Mehrsprachigkeit in den Landessprachen fördern;
+- a. Er achtet darauf, die vier Landessprachen gleich zu behandeln.
+- b. Er gewährleistet und verwirklicht die Sprachenfreiheit in allen Bereichen seines Handelns.
+- c. Er trägt der herkömmlichen sprachlichen Zusammensetzung der Gebiete Rechnung.
+- d. Er fördert die Verständigung zwischen den Sprachgemeinschaften.
 
-d.
+<sup>2</sup> Er arbeitet bei der Erfüllung seiner sprach- und verständigungspolitischen Aufgaben mit den Kantonen zusammen.
 
-das Rätoromanische und das Italienische als Landessprachen erhalten und
-fördern.
+# 2. Abschnitt: Amtssprachen des Bundes
 
-AS 2009 6605
-1
-SR 101
-2
-BBl 2006 8977
-3
-BBl 2006 9047
+###### Art. 4 Geltungsbereich
 
-1
+<sup>1</sup>
 
-441.1
+Dieser Abschnitt gilt für folgende Bundesbehörden:
 
-Sprache
+- a. die Bundesversammlung und ihre Organe;
+- b. den Bundesrat;
+- c. die Bundesverwaltung nach Artikel 2 Absätze 1–3 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^4] (RVOG);
+- d. die eidgenössischen Gerichte;
+- e. die ausserparlamentarischen Kommissionen des Bundes.
 
-Art. 3
+<sup>2</sup>
 
-Grundsätze
+Soweit die in diesem Gesetz festgelegten Ziele es erfordern, kann der Bundesrat vorsehen, dass:
 
-1 Der
+- a. Bestimmungen dieses Abschnitts auf Organisationen oder Personen nach Artikel 2 Absatz 4 RVOG, die gestützt auf Bundesrecht mit Verwaltungsaufgaben betraut werden, anwendbar sind;
+- b. die Erteilung von Konzessionen oder Aufträgen sowie die Zusprache von Finanzhilfen mit der Auflage zu verbinden sind, Bestimmungen dieses Abschnitts zu befolgen.
 
-Bund beachtet bei der Erfüllung seiner Aufgaben insbesondere folgende
-Grundsätze:
-a.
+###### Art. 5 Amtssprachen
 
-Er achtet darauf, die vier Landessprachen gleich zu behandeln.
+<sup>1</sup> Die Amtssprachen des Bundes sind Deutsch, Französisch und Italienisch. Rätoromanisch ist Amtssprache im Verkehr mit Personen dieser Sprache.
 
-b.
+<sup>2</sup> Die Bundesbehörden verwenden die Amtssprachen in ihren Standardformen.
 
-Er gewährleistet und verwirklicht die Sprachenfreiheit in allen Bereichen
-seines Handelns.
+###### Art. 6 Wahl der Sprache
 
-c.
+<sup>1</sup> Wer sich an eine Bundesbehörde wendet, kann dies in der Amtssprache eigener Wahl tun.
 
-Er trägt der herkömmlichen sprachlichen Zusammensetzung der Gebiete
-Rechnung.
+<sup>2</sup> Die Bundesbehörden antworten in der Amtssprache, in der sie angegangen werden. Sie können sich mit den Personen, die an sie gelangen, auf eine andere Amtssprache einigen.
 
-d.
+<sup>3</sup> Personen rätoromanischer Sprache können sich in deren Idiomen oder in Rumantsch grischun an die Bundesbehörden wenden. Diese antworten in Rumantsch grischun.
 
-Er fördert die Verständigung zwischen den Sprachgemeinschaften.
+<sup>4</sup> Der Bundesrat kann die freie Wahl der Amtssprachen einschränken für den Verkehr mit Behörden, deren Tätigkeit regional begrenzt ist.
 
-2 Er arbeitet bei der Erfüllung seiner sprach- und verständigungspolitischen Auf-
+<sup>5</sup> Im Verkehr mit Personen, die keine Amtssprache beherrschen, verwenden die Bundesbehörden nach Möglichkeit eine Sprache, welche diese Personen verstehen.
 
-gaben mit den Kantonen zusammen.
+<sup>6</sup> Die besonderen Bestimmungen der Bundesrechtpflege sind vorbehalten.
 
-2. Abschnitt: Amtssprachen des Bundes
-Art. 4
+###### Art. 7 Verständlichkeit
 
-Geltungsbereich
+<sup>1</sup> Die Bundesbehörden bemühen sich um eine sachgerechte, klare und bürgerfreundliche Sprache und achten auf geschlechtergerechte Formulierungen.
 
-1 Dieser Abschnitt gilt für folgende Bundesbehörden:
+<sup>2</sup> Der Bundesrat trifft die notwendigen Massnahmen; er sorgt insbesondere für die Aus- und Weiterbildung des Personals und für die nötigen Hilfsmittel.[^5]
 
-a.
+###### Art. 8 Bundesversammlung
 
-die Bundesversammlung und ihre Organe;
+<sup>1</sup> In den Beratungen der eidgenössischen Räte und ihrer Kommissionen äussert sich jedes Mitglied in einer Landessprache seiner Wahl.
 
-b.
+<sup>2</sup> Für die Behandlung in den Räten und in ihren Kommissionen müssen Botschaften, Berichte, Erlassentwürfe und Anträge in der Regel in Deutsch, Französisch und Italienisch vorliegen.
 
-den Bundesrat;
+###### Art. 9 Bundesrat und Bundesverwaltung
 
-c.
+<sup>1</sup> Die Mitglieder des Bundesrates, die Bundeskanzlerin oder der Bundeskanzler und die Angestellten der Bundesverwaltung arbeiten wahlweise in deutscher, französischer oder italienischer Sprache.
 
-die Bundesverwaltung nach Artikel 2 Absätze 1–3 des Regierungs- und
-Verwaltungsorganisationsgesetzes vom 21. März 19974 (RVOG);
+<sup>2</sup> Die Arbeitgeber des Bundes im Sinne der Bundespersonalgesetzgebung stellen die erforderlichen Hilfsmittel zur Verfügung.
 
-d.
+###### Art. 10 Veröffentlichungen in Deutsch, Französisch und Italienisch
 
-die eidgenössischen Gerichte;
+<sup>1</sup> Die Erlasse des Bundes und andere Texte, die nach dem Publikationsgesetz vom 18. Juni 2004[^6] oder aufgrund anderer Bestimmungen des Bundesrechts in der Amtlichen und der Systematischen Sammlung des Bundesrechts oder im Bundesblatt zu veröffentlichen sind, werden in Deutsch, Französisch und Italienisch veröffentlicht, soweit das Gesetz nichts anderes vorsieht.[^7]
 
-e.
+<sup>2</sup> Die Veröffentlichung erfolgt gleichzeitig in Deutsch, Französisch und Italienisch.
 
-die ausserparlamentarischen Kommissionen des Bundes.
+###### Art. 11 Veröffentlichungen in Rätoromanisch
 
-2 Soweit die in diesem Gesetz festgelegten Ziele es erfordern, kann der Bundesrat
+Texte von besonderer Tragweite sowie die Unterlagen für eidgenössische Wahlen und Abstimmungen werden auch in Rätoromanisch veröffentlicht. Die Bundeskanzlei bestimmt diese Texte nach Anhörung der Standeskanzlei des Kantons Graubünden und der interessierten Bundesstellen.
 
-vorsehen, dass:
-a.
+###### Art. 12 Bekanntmachungen, Beschriftungen und Ausweise
 
-Bestimmungen dieses Abschnitts auf Organisationen oder Personen nach
-Artikel 2 Absatz 4 RVOG, die gestützt auf Bundesrecht mit Verwaltungsaufgaben betraut werden, anwendbar sind;
+<sup>1</sup> Für Bekanntmachungen wählen die Bundesbehörden die lokale Amtssprache.
 
-b.
+<sup>2</sup>
 
-die Erteilung von Konzessionen oder Aufträgen sowie die Zusprache von
-Finanzhilfen mit der Auflage zu verbinden sind, Bestimmungen dieses Abschnitts zu befolgen.
+Die Bundesbehörden treten nach aussen in den vier Amtssprachen auf, insbesondere bei der Gestaltung:
 
-Art. 5
+- a. ihrer Drucksachen;
+- b. der Interneteinstiegsseiten;
+- c. der Beschriftungen ihrer Gebäude.
 
-Amtssprachen
+<sup>3</sup> Persönliche Ausweise werden in den vier Amtssprachen gestaltet.
 
-1 Die Amtssprachen des Bundes sind Deutsch, Französisch und Italienisch. Rätoro-
+<sup>4</sup> Für die Öffentlichkeit bestimmte Formulare des Bundes müssen in allen Amtssprachen verfügbar sein. Die Bundesbehörden können Ausnahmen vorsehen für Formulare, die für einen beschränkten Personenkreis bestimmt sind.
 
-manisch ist Amtssprache im Verkehr mit Personen dieser Sprache.
-2 Die Bundesbehörden verwenden die Amtssprachen in ihren Standardformen.
+###### Art. 13 Völkerrechtliche Verträge
 
-4
+<sup>1</sup> Von bilateralen Verträgen, die der Publikationspflicht unterstehen, muss eine Originalfassung in mindestens einer Amtssprache des Bundes vorliegen.
 
-2
+<sup>2</sup> Bei multilateralen Verträgen, die der Publikationspflicht unterstehen, ist darauf zu achten, dass eine Originalfassung in mindestens einer Amtssprache des Bundes erstellt wird.
 
-SR 172.010
+<sup>3</sup> Vorbehalten bleiben Ausnahmen nach Artikel 14 Absatz 2 des Publikationsgesetzes vom 18. Juni 2004[^8] und aufgrund besonderer Bestimmungen der Bundesgesetzgebung.
 
-441.1
+# 3. Abschnitt: Förderung der Verständigung und des Austauschs zwischen <br>den Sprachgemeinschaften
 
-Sprachengesetz
+###### Art. 14 Schulischer Austausch
 
-Art. 6
+<sup>1</sup> Bund und Kantone fördern den Austausch von Schülerinnen und Schülern sowie von Lehrkräften aller Schulstufen.
 
-Wahl der Sprache
+<sup>2</sup> Der Bund kann den Kantonen sowie Austauschorganisationen Finanzhilfen gewähren.
 
-1 Wer sich an eine Bundesbehörde wendet, kann dies in der Amtssprache eigener
+###### Art. 15 Unterricht
 
-Wahl tun.
-2 Die Bundesbehörden antworten in der Amtssprache, in der sie angegangen werden.
+<sup>1</sup> Bund und Kantone sorgen im Rahmen ihrer Zuständigkeit dafür, dass die Unterrichtssprache, namentlich ihre Standardform, auf allen Unterrichtsstufen besonders gepflegt wird.
 
-Sie können sich mit den Personen, die an sie gelangen, auf eine andere Amtssprache
-einigen.
-3 Personen rätoromanischer Sprache können sich in deren Idiomen oder in Rum-
+<sup>2</sup> Sie fördern im Rahmen ihrer Zuständigkeit die Mehrsprachigkeit der Lernenden und Lehrenden.
 
-antsch grischun an die Bundesbehörden wenden. Diese antworten in Rumantsch
-grischun.
-4 Der Bundesrat kann die freie Wahl der Amtssprachen einschränken für den Ver-
+<sup>3</sup> Sie setzen sich im Rahmen ihrer Zuständigkeit für einen Fremdsprachenunterricht ein, der gewährleistet, dass die Schülerinnen und Schüler am Ende der obligatorischen Schulzeit über Kompetenzen in mindestens einer zweiten Landessprache und einer weiteren Fremdsprache verfügen. Der Unterricht in den Landessprachen trägt den kulturellen Aspekten eines mehrsprachigen Landes Rechnung.
 
-kehr mit Behörden, deren Tätigkeit regional begrenzt ist.
-5 Im Verkehr mit Personen, die keine Amtssprache beherrschen, verwenden die
-
-Bundesbehörden nach Möglichkeit eine Sprache, welche diese Personen verstehen.
-6 Die besonderen Bestimmungen der Bundesrechtpflege sind vorbehalten.
-
-Art. 7
-
-Verständlichkeit
-
-1 Die Bundesbehörden bemühen sich um eine sachgerechte, klare und bürgerfreund-
-
-liche Sprache und achten auf geschlechtergerechte Formulierungen.
-2 Der Bundesrat trifft die notwendigen Massnahmen; er sorgt insbesondere für die
-
-Aus- und Weiterbildung des Personals und für die nötigen Hilfsmittel.
-Art. 8
-
-Bundesversammlung
-
-1 In den Beratungen der eidgenössischen Räte und ihrer Kommissionen äussert sich
-
-jedes Mitglied in einer Landessprache seiner Wahl.
-2 Für die Behandlung in den Räten und in ihren Kommissionen müssen Botschaften,
-
-Berichte, Erlassentwürfe und Anträge in der Regel in Deutsch, Französisch und
-Italienisch vorliegen.
-Art. 9
-
-Bundesrat und Bundesverwaltung
-
-1 Die Mitglieder des Bundesrates, die Bundeskanzlerin oder der Bundeskanzler und
-
-die Angestellten der Bundesverwaltung arbeiten wahlweise in deutscher, französischer oder italienischer Sprache.
-2 Die Arbeitgeber des Bundes im Sinne der Bundespersonalgesetzgebung stellen die
-
-erforderlichen Hilfsmittel zur Verfügung.
-
-3
-
-441.1
-Art. 10
-
-Sprache
-
-Veröffentlichungen in Deutsch, Französisch und Italienisch
-
-1 Die Erlasse des Bundes und andere Texte, die nach dem Publikationsgesetz vom
-
-18. Juni 20045 oder aufgrund anderer Bestimmungen des Bundesrechts in der Amtlichen und der Systematischen Sammlung des Bundesrechts oder im Bundesblatt zu
-veröffentlichen sind, werden in Deutsch, Französisch und Italienisch veröffentlicht,
-soweit das Gesetz nichts anderes vorsieht.6
-2 Die Veröffentlichung erfolgt gleichzeitig in Deutsch, Französisch und Italienisch.
-
-Art. 11
-
-Veröffentlichungen in Rätoromanisch
-
-Texte von besonderer Tragweite sowie die Unterlagen für eidgenössische Wahlen
-und Abstimmungen werden auch in Rätoromanisch veröffentlicht. Die Bundeskanzlei bestimmt diese Texte nach Anhörung der Standeskanzlei des Kantons Graubünden und der interessierten Bundesstellen.
-Art. 12
-
-Bekanntmachungen, Beschriftungen und Ausweise
-
-1 Für Bekanntmachungen wählen die Bundesbehörden die lokale Amtssprache.
-2 Die Bundesbehörden treten nach aussen in den vier Amtssprachen auf, insbeson-
-
-dere bei der Gestaltung:
-a.
-
-ihrer Drucksachen;
-
-b.
-
-der Interneteinstiegsseiten;
-
-c.
-
-der Beschriftungen ihrer Gebäude.
-
-3 Persönliche Ausweise werden in den vier Amtssprachen gestaltet.
-4 Für die Öffentlichkeit bestimmte Formulare des Bundes müssen in allen Amtsspra-
-
-chen verfügbar sein. Die Bundesbehörden können Ausnahmen vorsehen für Formulare, die für einen beschränkten Personenkreis bestimmt sind.
-Art. 13
-
-Völkerrechtliche Verträge
-
-1 Von
-
-bilateralen Verträgen, die der Publikationspflicht unterstehen, muss eine
-Originalfassung in mindestens einer Amtssprache des Bundes vorliegen.
-
-2 Bei multilateralen Verträgen, die der Publikationspflicht unterstehen, ist darauf zu
-
-achten, dass eine Originalfassung in mindestens einer Amtssprache des Bundes
-erstellt wird.
-3 Vorbehalten bleiben Ausnahmen nach Artikel 14 Absatz 2 des Publikationsgeset-
-
-zes vom 18. Juni 20047 und aufgrund besonderer Bestimmungen der Bundesgesetzgebung.
-
-5
-6
-7
-
-4
-
-SR 170.512
-Fassung gemäss Anhang Ziff. 5 des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
-(AS 2015 3977; BBl 2013 7057).
-SR 170.512
-
-441.1
-
-Sprachengesetz
-
-3. Abschnitt:
-Förderung der Verständigung und des Austauschs zwischen
-den Sprachgemeinschaften
-Art. 14
-
-Schulischer Austausch
-
-1 Bund und Kantone fördern den Austausch von Schülerinnen und Schülern sowie
-
-von Lehrkräften aller Schulstufen.
-2 Der Bund kann den Kantonen sowie Austauschorganisationen Finanzhilfen gewäh-
-
-ren.
-Art. 15
-
-Unterricht
-
-1 Bund und Kantone sorgen im Rahmen ihrer Zuständigkeit dafür, dass die Unter-
-
-richtssprache, namentlich ihre Standardform, auf allen Unterrichtsstufen besonders
-gepflegt wird.
-2 Sie fördern im Rahmen ihrer Zuständigkeit die Mehrsprachigkeit der Lernenden
-
-und Lehrenden.
-3 Sie setzen sich im Rahmen ihrer Zuständigkeit für einen Fremdsprachenunterricht
-
-ein, der gewährleistet, dass die Schülerinnen und Schüler am Ende der obligatorischen Schulzeit über Kompetenzen in mindestens einer zweiten Landessprache und
-einer weiteren Fremdsprache verfügen. Der Unterricht in den Landessprachen trägt
-den kulturellen Aspekten eines mehrsprachigen Landes Rechnung.
-Art. 16
-
-Weitere Massnahmen zur Sprachförderung
+###### Art. 16 Weitere Massnahmen zur Sprachförderung
 
 Der Bund kann den Kantonen Finanzhilfen gewähren für:
-a.
 
-die Gestaltung der Grundvoraussetzungen für den Unterricht einer zweiten
-und dritten Landessprache;
+- a. die Gestaltung der Grundvoraussetzungen für den Unterricht einer zweiten und dritten Landessprache;
+- b. die Förderung der Kenntnisse Anderssprachiger in der lokalen Landessprache;
+- c. die Förderung der Kenntnisse Anderssprachiger in ihrer Erstsprache.
 
-b.
+###### Art. 17 Wissenschaftliche Institutionzur Förderung der Mehrsprachigkeit
 
-die Förderung der Kenntnisse Anderssprachiger in der lokalen Landessprache;
+Zur Koordination, Einführung und Durchführung der angewandten Forschung im Bereich der Sprachen und der Mehrsprachigkeit können der Bund und die Kantone ein hierfür geeignetes wissenschaftliches Kompetenzzentrum unterstützen.
 
-c.
-
-die Förderung der Kenntnisse Anderssprachiger in ihrer Erstsprache.
-
-Art. 17
-
-Wissenschaftliche Institution zur Förderung der Mehrsprachigkeit
-
-Zur Koordination, Einführung und Durchführung der angewandten Forschung im
-Bereich der Sprachen und der Mehrsprachigkeit können der Bund und die Kantone
-ein hierfür geeignetes wissenschaftliches Kompetenzzentrum unterstützen.
-Art. 18
-
-Unterstützung von Organisationen
+###### Art. 18 Unterstützung von Organisationen
 
 Der Bund kann Finanzhilfen gewähren an:
-a.
 
-Nachrichtenagenturen von gesamtschweizerischer Bedeutung, die über die
-vier Sprachregionen des Landes berichten;
+- a. Nachrichtenagenturen von gesamtschweizerischer Bedeutung, die über die vier Sprachregionen des Landes berichten;
+- b. nicht gewinnorientierte Organisationen und Institutionen von gesamtschweizerischer Bedeutung, die durch ihre Tätigkeit in mindestens einer Sprachregion die Verständigung fördern oder Grundlagenarbeit für die Förderung der Mehrsprachigkeit leisten und die Ergebnisse vermitteln;
+- c. Gemeinwesen, die Projekte zugunsten der Verständigung zwischen den Sprachgemeinschaften unterstützen.
 
-5
-
-441.1
-
-Sprache
-
-b.
-
-nicht gewinnorientierte Organisationen und Institutionen von gesamtschweizerischer Bedeutung, die durch ihre Tätigkeit in mindestens einer Sprachregion die Verständigung fördern oder Grundlagenarbeit für die Förderung
-der Mehrsprachigkeit leisten und die Ergebnisse vermitteln;
-
-c.
-
-Gemeinwesen, die Projekte zugunsten der Verständigung zwischen den
-Sprachgemeinschaften unterstützen.
-
-Art. 19
-
-Finanzhilfen für Übersetzungen
+###### Art. 19 Finanzhilfen für Übersetzungen
 
 Der Bund kann gesamtschweizerisch tätigen, nicht gewinnorientierten Organisationen und Institutionen Finanzhilfen gewähren für schriftliche Übersetzungen zwischen den Landessprachen.
-Art. 20
 
-Mehrsprachigkeit im öffentlichen Dienst
+###### Art. 20 Mehrsprachigkeit im öffentlichen Dienst
 
-1 Der Bund fördert die Kenntnisse seines Personals in den Landessprachen.
-2 Der Bund sorgt für eine angemessene Vertretung der Sprachgemeinschaften in den
+<sup>1</sup> Der Bund fördert die Kenntnisse seines Personals in den Landessprachen.
 
-Bundesbehörden sowie in den ausserparlamentarischen Kommissionen und fördert
-die Mehrsprachigkeit in der Armee.
-3 Bund und Kantone stellen sich gegenseitig die Terminologiedatenbanken unent-
+<sup>2</sup> Der Bund sorgt für eine angemessene Vertretung der Sprachgemeinschaften in den Bundesbehörden sowie in den ausserparlamentarischen Kommissionen und fördert die Mehrsprachigkeit in der Armee.
 
-geltlich zur Verfügung.
+<sup>3</sup> Bund und Kantone stellen sich gegenseitig die Terminologiedatenbanken unentgeltlich zur Verfügung.
 
-4. Abschnitt: Unterstützung der mehrsprachigen Kantone
-Art. 21
-1 Im Rahmen der bewilligten Kredite gewährt der Bund den mehrsprachigen Kanto-
+# 4. Abschnitt: Unterstützung der mehrsprachigen Kantone
 
-nen Finanzhilfen für die Erfüllung ihrer besonderen Aufgaben.
-2 Als mehrsprachig gelten die Kantone Bern, Freiburg, Graubünden und Wallis.
-3 Als besondere Aufgaben gelten namentlich:
+###### Art. 21
 
-6
+<sup>1</sup> Im Rahmen der bewilligten Kredite gewährt der Bund den mehrsprachigen Kantonen Finanzhilfen für die Erfüllung ihrer besonderen Aufgaben.
 
-a.
+<sup>2</sup> Als mehrsprachig gelten die Kantone Bern, Freiburg, Graubünden und Wallis.
 
-die Schaffung geeigneter Voraussetzungen und Hilfsmittel für die mehrsprachige Arbeit in politischen Behörden, Justiz und Verwaltung;
+<sup>3</sup>
 
-b.
+Als besondere Aufgaben gelten namentlich:
 
-die Förderung der Mehrsprachigkeit der Lernenden und Lehrenden in den
-Amtssprachen des Kantons auf allen Unterrichtsstufen.
+- a. die Schaffung geeigneter Voraussetzungen und Hilfsmittel für die mehrsprachige Arbeit in politischen Behörden, Justiz und Verwaltung;
+- b. die Förderung der Mehrsprachigkeit der Lernenden und Lehrenden in den Amtssprachen des Kantons auf allen Unterrichtsstufen.
 
-441.1
+# 5. Abschnitt: Erhaltung und Förderung der rätoromanischen und der italienischen Sprache und Kultur
 
-Sprachengesetz
+###### Art. 22
 
-5. Abschnitt:
-Erhaltung und Förderung der rätoromanischen und der italienischen
-Sprache und Kultur
-Art. 22
-1 Im Rahmen der bewilligten Kredite gewährt der Bund den Kantonen Graubünden
+<sup>1</sup>
 
-und Tessin Finanzhilfen zur Unterstützung:
-a.
+Im Rahmen der bewilligten Kredite gewährt der Bund den Kantonen Graubünden und Tessin Finanzhilfen zur Unterstützung:
 
-von Massnahmen zur Erhaltung und Förderung der rätoromanischen und der
-italienischen Sprache und Kultur;
+- a. von Massnahmen zur Erhaltung und Förderung der rätoromanischen und der italienischen Sprache und Kultur;
+- b. von Organisationen und Institutionen, die überregionale Aufgaben der Erhaltung und Förderung der rätoromanischen und der italienischen Sprache und Kultur wahrnehmen;
+- c. der Verlagstätigkeit in der rätoromanisch- und italienischsprachigen Schweiz.
 
-b.
+<sup>2</sup> Zur Erhaltung und Förderung der rätoromanischen Sprache kann der Bund Massnahmen zur Förderung der rätoromanischen Presse unterstützen.
 
-von Organisationen und Institutionen, die überregionale Aufgaben der Erhaltung und Förderung der rätoromanischen und der italienischen Sprache und
-Kultur wahrnehmen;
+<sup>3</sup> Die Finanzhilfe des Bundes beträgt höchstens 75 Prozent der Gesamtkosten.
 
-c.
+# 6. Abschnitt: Vollzug und Evaluation
 
-der Verlagstätigkeit in der rätoromanisch- und italienischsprachigen Schweiz.
+###### Art. 23 Gewährung von Finanzhilfen
 
-2 Zur Erhaltung und Förderung der rätoromanischen Sprache kann der Bund Mass-
+<sup>1</sup> Der Bund gewährt die Finanzhilfen auf Gesuch hin. Die Gesuche müssen Auskunft über die beabsichtigten Massnahmen geben und einen Finanzierungsplan enthalten.
 
-nahmen zur Förderung der rätoromanische Presse unterstützen.
-3 Die Finanzhilfe des Bundes beträgt höchstens 75 Prozent der Gesamtkosten.
+<sup>2</sup> Der Bund spricht die Finanzhilfen in der Form der Leistungsvereinbarung oder der Verfügung zu. Leistungsvereinbarungen werden nach Möglichkeit über mehrere Jahre abgeschlossen.
 
-6. Abschnitt: Vollzug und Evaluation
-Art. 23
+###### Art. 24 Ausschluss von Mehrfachunterstützung
 
-Gewährung von Finanzhilfen
+Für dieselbe Massnahme können nicht mehrere Finanzhilfen nach diesem Gesetz gewährt werden.
 
-1 Der Bund gewährt die Finanzhilfen auf Gesuch hin. Die Gesuche müssen Auskunft
+###### Art. 25 Berichterstattung und Evaluation
 
-über die beabsichtigten Massnahmen geben und einen Finanzierungsplan enthalten.
-2 Der Bund spricht die Finanzhilfen in der Form der Leistungsvereinbarung oder der
+<sup>1</sup> Die Kantone, Organisationen und Institutionen berichten dem Bund periodisch über die Verwendung der Finanzhilfen.
 
-Verfügung zu. Leistungsvereinbarungen werden nach Möglichkeit über mehrere
-Jahre abgeschlossen.
-Art. 24
+<sup>2</sup> Der Bund überprüft regelmässig die Zweckmässigkeit und Wirksamkeit der Massnahmen.
 
-Ausschluss von Mehrfachunterstützung
+# 7. Abschnitt: Schlussbestimmungen
 
-Für dieselbe Massnahme können nicht mehrere Finanzhilfen nach diesem Gesetz
-gewährt werden.
-Art. 25
-
-Berichterstattung und Evaluation
-
-1 Die Kantone, Organisationen und Institutionen berichten dem Bund periodisch
-
-über die Verwendung der Finanzhilfen.
-2 Der Bund überprüft regelmässig die Zweckmässigkeit und Wirksamkeit der Mass-
-
-nahmen.
-
-7
-
-441.1
-
-Sprache
-
-7. Abschnitt: Schlussbestimmungen
-Art. 26
-
-Aufhebung und Änderung bisherigen Rechts
+###### Art. 26 Aufhebung und Änderung bisherigen Rechts
 
 Die Aufhebung und die Änderung bisherigen Rechts werden im Anhang geregelt.
-Art. 27
 
-Referendum und Inkrafttreten
+###### Art. 27 Referendum und Inkrafttreten
 
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten.
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-Datum des Inkrafttretens: 1. Januar 2010
-Ziffer I des Anhangs wird zum gleichen Zeitpunkt wie die Sprachenverordnung in Kraft
-gesetzt.8
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-8
+Datum des Inkrafttretens:[^9] 1. Januar 2010 <br>Ziffer I des Anhangs wird zum gleichen Zeitpunkt wie die Sprachenverordnung in Kraft gesetzt.
 
-8
-
-BRB vom 4. Dez. 2009 (AS 2009 6612)
-
-Sprachengesetz
-
-441.1
 Anhang
+
 (Art. 26)
 
-Aufhebung und Änderung bisherigen Rechts
+# Aufhebung und Änderung bisherigen Rechts
+
 I
-Das Bundesgesetz vom 6. Oktober 19959 über Finanzhilfen für die Erhaltung und
-Förderung der rätoromanischen und der italienischen Sprache und Kultur wird
-aufgehoben.
+
+Das Bundesgesetz vom 6. Oktober 1995[^10] über Finanzhilfen für die Erhaltung und Förderung der rätoromanischen und der italienischen Sprache und Kultur wird aufgehoben.
+
 II
+
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-…10
 
-9
-10
+…[^11]
 
-[AS 1996 2280 2514]
-Die Änderungen können unter AS 2009 6605 konsultiert werden
-
-9
-
-441.1
-
-10
-
-Sprache
+[^1]: SR 101
+[^2]: BBl 2006 8977
+[^3]: BBl 2006 9047
+[^4]: SR 172.010
+[^5]: Die Änd. gemäss BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017, betrifft nur den französischen und den italienischen Text (AS 2016 689; BBl 2013 3729).
+[^6]: SR 170.512
+[^7]: Fassung gemäss Anhang Ziff. 5 des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3977; BBl 2013 7057).
+[^8]: SR 170.512
+[^9]: BRB vom 4. Dez. 2009
+[^10]: [AS 1996 2280 2514]
+[^11]: Die Änderungen können unter AS 2009 6605 konsultiert werden
