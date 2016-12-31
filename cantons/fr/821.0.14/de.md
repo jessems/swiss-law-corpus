@@ -3,177 +3,130 @@ jurisdiction: "FR"
 number: "821.0.14"
 title: "Verordnung über das Verfahren bei straflosem Schwangerschaftsabbruch"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/29264/de"
+version: "2017-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.14/versions/5466/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6165"
-format: "pdf"
+format: "lexwork"
 ---
 
 821.0.14
-Verordnung
-vom 24. September 2002
 
-über das Verfahren bei straflosem
-Schwangerschaftsabbruch
+Verordnung über das Verfahren bei straflosem Schwangerschaftsabbruch
+
+vom 24.09.2002 (Fassung in Kraft getreten am 01.01.2017)
+
 Der Staatsrat des Kantons Freiburg
-gestützt auf die Artikel 119 und 120 des Schweizerischen
-Strafgesetzbuches vom 21. Dezember 1937 (StGB);
-gestützt auf Artikel 16 Abs. 2 des Einführungsgesetzes vom 9. Mai 1974
-zum Strafgesetzbuch;
+
+gestützt auf die Artikel 119 und 120 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 (StGB);
+
+gestützt auf Artikel 16 Abs. 2 des Einführungsgesetzes vom 9. Mai 1974 zum Strafgesetzbuch;
+
 gestützt auf Artikel 14 des Spitalgesetzes vom 23. Februar 1984;
+
 gestützt auf das Gesundheitsgesetz vom 16. November 1999;
+
 auf Antrag der Direktion für Gesundheit und Soziales,
 
 beschliesst:
-Art. 1
-Gegenstand
-Diese Verordnung führt die Bestimmungen des Schweizerischen
-Strafgesetzbuches über den straflosen Schwangerschaftsabbruch aus. Sie
-bezeichnet die zuständigen Behörden, präzisiert die besonderen
-Bedingungen bei der Durchführung dieses Eingriffs und regelt das
-Verfahren.
-Art. 2
 
-Behörden
-a) Sektor für Familienplanung und Sexualinformation des
-Kantonsarztamtes
-1
-Der Sektor für Familienplanung und Sexualinformation des
-Kantonsarztamtes
-ist
-die
-öffentliche
-Beratungsstelle
-für
-Schwangerschaftsfragen. Er informiert und berät die Öffentlichkeit und alle
-Personen, die dies wünschen, ebenfalls über Fragen im Zusammenhang mit
-einem allfälligen Schwangerschaftsabbruch. Er gewährleistet die
-Weiterbetreuung von Personen, die dies verlangen.
-2 Er arbeitet mit den Spitälern und Ärzten des Kantons zusammen, indem er
-ihnen Informationen über seine Dienstleistungen und allgemeine
-Informationen über den Schwangerschaftsabbruch zur Verfügung stellt.
-1
+###### Art. 1 Gegenstand
 
-Verfahren bei straflosem Schwangerschaftsabbruch – V
+<sup>1</sup> Diese Verordnung führt die Bestimmungen des Schweizerischen Strafgesetzbuches über den straflosen Schwangerschaftsabbruch aus. Sie bezeichnet die zuständigen Behörden, präzisiert die besonderen Bedingungen bei der Durchführung dieses Eingriffs und regelt das Verfahren.
 
-821.0.14
+###### Art. 2 Behörden – Freiburger Fachstelle für sexuelle Gesundheit
 
-Art. 3
-b) Kantonsarztamt
-1 Das Kantonsarztamt überwacht gemäss der Gesetzgebung über das
-Gesundheitswesen, ob die Schwangerschaftsabbrüche fachgerecht
-durchgeführt werden und ob die Gesundheitsfachpersonen ihre Aufgaben in
-diesem Gebiet erfüllen.
-2
-Es
-führt
-eine
-anonymisierte
-Datensammlung
-über
-Schwangerschaftsabbrüche.
-Art. 4
+<sup>1</sup> Die Freiburger Fachstelle für sexuelle Gesundheit, die ein Sektor des Kantonsarztamtes ist, übernimmt die Aufgabe einer Schwangerschaftsberatungsstelle. Er informiert und berät die Öffentlichkeit und alle Personen, die dies wünschen, ebenfalls über Fragen im Zusammenhang mit einem allfälligen Schwangerschaftsabbruch. Er gewährleistet die Weiterbetreuung von Personen, die dies verlangen.
 
-c) Direktion für Gesundheit und Soziales
+<sup>2</sup> Er arbeitet mit den Spitälern und Ärzten des Kantons zusammen, indem er ihnen Informationen über seine Dienstleistungen und allgemeine Informationen über den Schwangerschaftsabbruch zur Verfügung stellt.
 
-1 Die Direktion für Gesundheit und Soziales (die Direktion) erstellt den
+###### Art. 3 Behörden – Kantonsarztamt
 
-Leitfaden nach Artikel 120 Abs. 1 Bst. b StGB und achtet darauf, dass die
-Informationen objektiv und wertneutral sind. Der Leitfaden muss ebenfalls
-Adressen von privaten Vereinen und Stellen enthalten, die moralische und
-materielle Hilfe anbieten.
-2 Sie kann nach Stellungnahme des Kantonsarztamtes gewisse Arten des
-Schwangerschaftsabbruches einschränken oder verbieten, wenn die
-medizinische Sicherheit oder die öffentliche Gesundheit dies verlangt.
-3 Sie übt alle übrigen Aufgaben und Kompetenzen aus, für die kein anderes
-staatliches Organ zuständig ist.
-Art. 5
+<sup>1</sup> Das Kantonsarztamt kontrolliert gemäss der Gesetzgebung über das Gesundheitswesen, ob die Schwangerschaftsabbrüche nach den Regeln der medizinischen Wissenschaft durchgeführt werden und ob die Gesundheitsfachpersonen ihre Aufgaben auf diesem Gebiet erfüllen.
 
-Besondere Bedingungen
-a) Spitäler
-1 Die Spitäler, die auf der Liste der Spitäler des Kantons Freiburg
-aufgeführt sind und gemäss ihrem Leistungsauftrag Gynäkologie und
-Chirurgie
-anbieten,
-sind
-ermächtigt,
-Schwangerschaftsabbrüche
-durchzuführen.
-2 Die auf dieser Liste aufgeführten öffentlichen Spitäler müssen
-Schwangerschaftsabbrüche gemäss den gesetzlichen Bestimmungen
-durchführen.
-Art. 6
-b) Gynäkologen
-Die Schwangerschaftsabbrüche müssen unter der direkten Verantwortung
-einer Ärztin oder eines Arztes mit dem Weiterbildungstitel in Gynäkologie
-und Geburtshilfe und einer Bewilligung zur Berufsausübung im Kanton
-durchgeführt werden.
-Art. 7
+<sup>2</sup> Es führt eine anonymisierte Datensammlung über Schwangerschaftsabbrüche.
 
-Verfahren beim freiwilligen Schwangerschaftsabbruch
-a) Schriftliches Gesuch
-Die schwangere Frau, die ihre Schwangerschaft unterbrechen will, muss ein
-schriftliches Gesuch an eine Gynäkologin oder einen Gynäkologen richten.
-Die Direktion erstellt zu diesem Zweck ein Formular.
-2
+###### Art. 4 Behörden – Direktion für Gesundheit und Soziales
 
-Verfahren bei straflosem Schwangerschaftsabbruch – V
+<sup>1</sup> Die Direktion für Gesundheit und Soziales (die Direktion) erstellt den Leitfaden nach Artikel 120 Abs. 1 Bst. b StGB und achtet darauf, dass die Informationen objektiv und wertneutral sind. Der Leitfaden muss ebenfalls Adressen von privaten Vereinen und Stellen enthalten, die moralische und materielle Hilfe anbieten.
 
-821.0.14
+<sup>2</sup> Sie kann nach Stellungnahme des Kantonsarztamtes gewisse Arten des Schwangerschaftsabbruches einschränken oder verbieten, wenn die medizinische Sicherheit oder die öffentliche Gesundheit dies verlangt.
 
-Art. 8
-b) Gespräch und Übermittlung von Informationen
-Die
-Gynäkologinnen
-und
-Gynäkologen,
-die
-einen
-Schwangerschaftsabbruch durchführen, müssen persönlich ein eingehendes
-Gespräch mit der schwangeren Frau führen, sie beraten, sie über die
-gesundheitlichen Risiken des Eingriffs informieren und ihr den von der
-Direktion erstellten Leitfaden aushändigen.
-Art. 9
-c) Schwangere Frau unter 16 Jahren
-Die
-Gynäkologinnen
-und
-Gynäkologen,
-die
-einen
-Schwangerschaftsabbruch bei einer Frau unter 16 Jahren vornehmen,
-müssen sich vergewissern, dass mit einer Mitarbeiterin oder einem
-Mitarbeiter des Sektors für Familienplanung und Sexualinformation des
-Kantonsarztamtes ein Gespräch stattgefunden hat. Die Direktion erstellt zu
-diesem Zweck ein Bestätigungsformular.
-Art. 10
+<sup>3</sup> Sie übt alle übrigen Aufgaben und Kompetenzen aus, für die kein anderes staatliches Organ zuständig ist.
 
-Schwangerschaftsabbruch nach 12 Wochen
+###### Art. 5 Besondere Bedingungen – Spitäler
 
-Das nach Artikel 119 Abs. 1 StGB verlangte ärztliche Urteil muss
-schriftlich erstellt werden. Es wird in das Patientendossier integriert. Diese
-ärztlichen Urteile können ebenfalls von anderen Ärztinnen und Ärzten
-ausgestellt werden als denjenigen, die den Schwangerschaftsabbruch
-durchführen, vorausgesetzt, dass sie über eine Bewilligung zur
-Berufsausübung im Kanton Freiburg verfügen.
-Art. 11
-Weiterleitung von Informationen und Datenschutz
-1
-Die
-Gynäkologinnen
-und
-Gynäkologen,
-die
-einen
-Schwangerschaftsabbruch durchgeführt haben, müssen dies auf dem
-amtlichen Formular dem Kantonsarztamt mitteilen.
-2 Die Personendaten unterliegen dem Arztgeheimnis. Jede Bearbeitung von
-Daten zu statistischen Zwecken muss vorgängig der Kantonale Behörde für
-Öffentlichkeit und Datenschutz zur Stellungnahme unterbreitet werden.
-Art. 12
+<sup>1</sup> Die Spitäler, die auf der Liste der Spitäler des Kantons Freiburg aufgeführt sind und gemäss ihrem Leistungsauftrag Gynäkologie und Chirurgie anbieten, sind ermächtigt, Schwangerschaftsabbrüche durchzuführen.
 
-Inkrafttreten
+<sup>2</sup> Die auf dieser Liste aufgeführten Spitäler und Kliniken müssen Schwangerschaftsabbrüche gemäss den gesetzlichen Bestimmungen durchführen.
 
-Diese Verordnung tritt am 1. Oktober 2002 in Kraft.
+###### Art. 6 Besondere Bedingungen – Gynäkologen
 
-3
+<sup>1</sup> Schwangerschaftsabbrüche müssen nach den Regeln der medizinischen Wissenschaft und der Guten Praxis unter der direkten Verantwortung einer Gynäkologin oder eines Gynäkologen mit einer Bewilligung zur Berufsausübung im Kanton durchgeführt werden.
+
+###### Art. 7 Verfahren beim freiwilligen Schwangerschaftsabbruch – Schriftliches Gesuch
+
+<sup>1</sup> Die schwangere Frau, die ihre Schwangerschaft unterbrechen will, muss ein schriftliches Gesuch an eine Gynäkologin oder einen Gynäkologen richten. Die Direktion erstellt zu diesem Zweck ein Formular.
+
+###### Art. 8 Verfahren beim freiwilligen Schwangerschaftsabbruch – Gespräch und Übermittlung von Informationen
+
+<sup>1</sup> Die Gynäkologinnen und Gynäkologen, die einen Schwangerschaftsabbruch durchführen, müssen persönlich ein eingehendes Gespräch mit der schwangeren Frau führen, sie beraten, sie über die gesundheitlichen Risiken des Eingriffs informieren und ihr den von der Direktion erstellten Leitfaden aushändigen.
+
+###### Art. 9 Verfahren beim freiwilligen Schwangerschaftsabbruch – Schwangere Frau unter 16 Jahren
+
+<sup>1</sup> Gynäkologinnen und Gynäkologen, die einen Schwangerschaftsabbruch bei einer Frau unter 16 Jahren vornehmen, müssen sich vergewissern, dass ein Gespräch mit einer Mitarbeiterin oder einem Mitarbeiter der Freiburger Fachstelle für sexuelle Gesundheit stattgefunden hat. Die Direktion erstellt zu diesem Zweck ein Bestätigungsformular.
+
+###### Art. 10 Schwangerschaftsabbruch nach 12 Wochen
+
+<sup>1</sup> Das nach Artikel 119 Abs. 1 StGB verlangte ärztliche Urteil muss schriftlich erstellt werden. Es wird in das Patientendossier integriert. Diese ärztlichen Urteile können ebenfalls von anderen Ärztinnen und Ärzten ausgestellt werden als denjenigen, die den Schwangerschaftsabbruch durchführen, vorausgesetzt, dass sie über eine Bewilligung zur Berufsausübung im Kanton Freiburg verfügen.
+
+###### Art. 11 Weiterleitung von Informationen und Datenschutz
+
+<sup>1</sup> Gynäkologinnen und Gynäkologen, die einen Schwangerschaftsabbruch durchgeführt haben, müssen dies auf dem amtlichen Formular dem Bundesamt für Statistik mitteilen.
+
+<sup>2</sup> Die Personendaten unterliegen dem Arztgeheimnis. Jede Bearbeitung von Daten zu statistischen Zwecken muss vorgängig der Kantonale Behörde für Öffentlichkeit und Datenschutz zur Stellungnahme unterbreitet werden.
+
+###### Art. 12 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Oktober 2002 in Kraft.
+
+2002_102
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 24.09.2002 | Erlass | Grunderlass | 01.10.2002 | 2002_102 |
+| 14.11.2002 | Art. 4 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 7 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 8 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 9 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 11 | geändert | 01.01.2003 | 2002_120 |
+| 14.12.2010 | Art. 11 | geändert | 01.01.2011 | 2010_144 |
+| 28.02.2012 | Art. 2 | geändert | 01.01.2012 | 2012_017 |
+| 28.02.2012 | Art. 9 | geändert | 01.01.2012 | 2012_017 |
+| 04.07.2016 | Art. 2 | geändert | 01.01.2017 | 2016_093 |
+| 04.07.2016 | Art. 3 | geändert | 01.01.2017 | 2016_093 |
+| 04.07.2016 | Art. 5 | geändert | 01.01.2017 | 2016_093 |
+| 04.07.2016 | Art. 6 | geändert | 01.01.2017 | 2016_093 |
+| 04.07.2016 | Art. 9 | geändert | 01.01.2017 | 2016_093 |
+| 04.07.2016 | Art. 11 | geändert | 01.01.2017 | 2016_093 |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 24.09.2002 | 01.10.2002 | 2002_102 |
+| Art. 2 | geändert | 28.02.2012 | 01.01.2012 | 2012_017 |
+| Art. 2 | geändert | 04.07.2016 | 01.01.2017 | 2016_093 |
+| Art. 3 | geändert | 04.07.2016 | 01.01.2017 | 2016_093 |
+| Art. 4 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 5 | geändert | 04.07.2016 | 01.01.2017 | 2016_093 |
+| Art. 6 | geändert | 04.07.2016 | 01.01.2017 | 2016_093 |
+| Art. 7 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 8 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 9 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 9 | geändert | 28.02.2012 | 01.01.2012 | 2012_017 |
+| Art. 9 | geändert | 04.07.2016 | 01.01.2017 | 2016_093 |
+| Art. 11 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 11 | geändert | 14.12.2010 | 01.01.2011 | 2010_144 |
+| Art. 11 | geändert | 04.07.2016 | 01.01.2017 | 2016_093 |
