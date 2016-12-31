@@ -1,0 +1,1712 @@
+---
+jurisdiction: "BL"
+number: "853.11"
+title: "Verordnung über die Behindertenhilfe"
+lang: "de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/14194/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/3415"
+format: "pdf"
+---
+
+1
+
+853.11
+
+Verordnung
+über die Behindertenhilfe (BHV)
+Vom 6. Dezember 2016 (Stand 1. Januar 2017)
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf das Gesetz vom 29. September 2016 1) über die Behindertenhilfe
+(BHG),
+beschliesst:
+
+1 Leistungen der Behindertenhilfe
+§ 1
+Personale Leistungen
+1
+Behinderungsbedingt notwendige Leistungen in folgenden Bereichen sind unter Berücksichtigung der Grundsätze gemäss § 2 BHG als personale Leistungen anrechenbar:
+a.
+alltägliche Lebensverrichtungen;
+b.
+Haushalt;
+c.
+Tagesstruktur;
+d.
+gesellschaftliche Teilhabe und Freizeit;
+e.
+persönliche Überwachung am Tag sowie Hilfe in der Nacht (Nachtdienst);
+f.
+Planung und Organisation;
+g.
+subsidiäre Pflege und therapeutische Unterstützung.
+2
+Die einzelnen Leistungskategorien sind entsprechend den Lebensbereichen
+Wohnen und Tagesstruktur im Anhang 1 geregelt.
+3
+Nach Erreichen der Altersgrenze der Alters- und Hinterlassenenversicherung
+(AHV) kommen nur noch tagesstrukturierende Elemente in reduziertem Umfang ohne Lohnanspruch zum Tragen.
+4
+Ein Sonderbedarf liegt vor, wenn ausserordentlich erhöhte personale Leistungen benötigt werden. Er kann nur in den Bereichen Wohnen und Tagesgestaltung erfolgen. Kumulative Indikatoren sind:
+a.
+tagsüber und abends: mindestens eine qualifizierte 1:1-Betreuung mit
+spezifischer Methoden- und Fachkompetenz ausschliesslich für die Person mit Behinderung;
+1) GS 2016.071, SGS 853
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.072
+
+2
+
+853.11
+
+b.
+c.
+
+nachts: Präsenz einer qualifizierten Betreuungsperson;
+erhebliche Überschreitung des Leistungsangebots einer auf Personen mit
+intensivem Betreuungs- bzw. Pflegebedarf ausgerichteten Institution.
+5
+Ein Zusatzbedarf liegt vor, wenn personale Leistungen gezielt eingesetzt werden, um einen Entwicklungsschritt zu erreichen,
+a.
+im Bereich Wohnen im Hinblick auf einen Wechsel in eine selbständigere
+Wohnform,
+b.
+im Bereich Arbeit im Hinblick auf einen geschützten Arbeitsplatz im ersten
+Arbeitsmarkt sowie
+c.
+im Bereich Tagesgestaltung in eine tiefere Bedarfsstufe.
+§ 2
+Nicht personale Leistungen
+1
+Als nicht personale in Institutionen gemäss dem Bundesgesetz vom 6. Oktober 20061) über die Institutionen zur Förderung der Eingliederung von invaliden
+Personen (IFEG) erbrachte Leistungen (IFEG-Leistungen) sind behinderungsbedingt notwendige personenunabhängige und personenabhängige Leistungen
+anrechenbar, insbesondere:
+a.
+Unterkunft und Infrastruktur inklusive Gebäude- und Verwaltungskosten,
+b.
+Organisation und Administration für die Zurverfügungstellung der personalen und nicht personalen Leistungen sowie
+c.
+Verpflegung.
+2
+Als nicht personale ambulante Leistungen sind ausschliesslich Organisation
+und Administration für die Zurverfügungstellung der behinderungsbedingt notwendigen personalen Leistungen anrechenbar.
+§ 3
+Weitere Leistungen
+1
+Bei Neueintritten stehen für die Wahl zwischen IFEG- und ambulanten Leis tungen sowie zur Unterstützung der individuellen Bedarfsermittlung mittels Individuellen Hilfeplans (IHP) und der Selbsteinschätzung im Individuellen Betreuungsbedarf (IBBplus) Beratungsangebote bei Informations- und Beratungsstellen (INBES) zur Verfügung.
+2
+Diese Angebote können auch bei Wechsel zwischen IFEG und ambulanten
+Leistungen, Bedarfsüberprüfungen, Zusatzbedarf und Sonderbedarf in Anspruch genommen werden.
+3
+Weitere Leistungen können zudem Beiträge an folgende Leistungen umfassen:
+a.
+Beratungsangebote:
+1.
+Sozialberatung von Personen mit Behinderung bzw. Angehörigen
+und weiteren Bezugspersonen (einzeln oder in Gruppen);
+1) SR 831.26
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.072
+
+853.11
+
+3
+2.
+
+Bauberatung von Personen mit Behinderung bzw. von Angehörigen
+und weiteren Bezugspersonen;
+3.
+Rechtsberatung von Personen mit Behinderung bzw. von Angehörigen und weiteren Bezugspersonen;
+b.
+Betreuung von Personen mit Behinderung in Gruppen oder ausnahmsweise einzeln in Treffpunkten;
+c.
+Bildungsangebote zur Erhöhung der sozialen Teilhabe;
+d.
+Unterstützung der Organisation und Durchführung von Selbsthilfeangeboten.
+4
+Die Unterstützung kann von einer angemessenen Kostenbeteiligung der Nutzerinnen und Nutzer bzw. einer Kontingentierung der Leistungen abhängig gemacht werden.
+5
+Weitere Leistungen gemäss Absatz 3 stehen Personen mit Behinderung bzw.
+deren Angehörigen und weiteren Bezugspersonen ohne individuelle Bedarfsermittlung zur Verfügung.
+
+2 Zugang zu den Leistungen
+2.1 Methoden
+§ 4
+Individueller Hilfeplan (IHP)
+1
+Der Individuelle Hilfeplan (IHP) definiert den Zugang zu Leistungen der Behindertenhilfe mittels individueller Bedarfsermittlung auf der Basis einer Beschreibung des Unterstützungsbedarfs durch die Person mit Behinderung, welche mit
+einer fachlichen Sicht ergänzt wird. Der Hilfeplan wird anschliessend durch die
+fachliche Abklärungsstelle (FAS) plausibilisiert und in anerkannte Leistungen
+übersetzt.
+§ 5
+Individueller Betreuungsbedarf (IBBplus)
+1
+Der Individuelle Betreuungsbedarf (IBBplus) definiert den Zugang zu Leistungen der Behindertenhilfe mittels individueller Bedarfsermittlung auf der Basis
+eines Indikatorenrasters.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.072
+
+4
+
+853.11
+
+2.2 Bedarfsstufen
+§ 6
+Bedarfsstufen beim IHP
+1
+Im Instrument IHP stehen 20 Bedarfsstufen (Wohnen) und 10 Bedarfsstufen
+(Tagesstruktur) zur Verfügung. Diese basieren auf dem Bedarf an Stunden zur
+Deckung des individuellen Bedarfs an personalen Leistungen, wobei zwischen
+Fachleistungsstunden, Assistenzstunden und Bereitschaftsdienst am Tag und
+nachts im Lebensbereich Wohnen und Fachleistungsstunden und Assistenzstunden am Tag im Lebensbereich Tagesstruktur unterschieden wird.
+2
+Basis für die Definition der Bedarfsstufen beim IHP bildet die Fachleistungsstunde im Bereich Wohnen am Tag. Alle weiteren Stundenkategorien werden
+in einem Faktor gemäss § 27 dieser Verordnung von der Fachleistungsstunde
+abgeleitet.
+3
+Die Bedarfsstufen umfassen eine Maximalzahl an Fachleistungsstunden. Sie
+gliedern sich in die Bedarfsstufen Wohnen (Anhang 2), betreute Tagesgestaltung (Anhang 3), begleitete Arbeit (Anhang 4) und Entlastung des familiären
+Umfelds (Anhang 5).
+§ 7
+Bedarfsstufen für personale Leistungen beim IBBplus
+1
+Im Instrument IBBplus stehen 5 Bedarfsstufen in den Lebensbereichen Wohnen und Tagesstruktur zur Verfügung.
+2
+Der Bedarf ermittelt sich über die individuelle Bedarfsermittlung gestützt auf
+ein Indikatorenraster, welches den Bedarf mit Punkten (0 – 100 im Lebensbereich Wohnen und 0 – 60 im Lebensbereich Tagesstruktur) ausweist.
+3
+Die Bedarfsstufen umfassen jeweils eine identische Anzahl Punkte. Sie gliedern sich in die Bedarfsstufen Wohnen (Anhang 2), betreute Tagesgestaltung
+(Anhang 3) und begleitete Arbeit (Anhang 4).
+§ 8
+Umrechnung Bedarfsstufen IHP zu Bedarfsstufe IBBplus
+1
+Erfolgt die individuelle Bedarfsermittlung gemäss § 4 dieser Verordnung mit
+IHP und möchte die Person mit Behinderung Leistungen in einer Institution gemäss IFEG beziehen, wird die Bedarfsstufe IHP gemäss den Anhängen 2-4 ei ner Bedarfsstufe IBBplus zugeordnet.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.072
+
+5
+
+853.11
+
+2.3 Bedarfsermittlungsverfahren
+§ 9
+
+Anmeldung und anzuwendendes Instrument für die individuelle Bedarfsermittlung
+1
+Personen mit Behinderung oder mit Anspruch auf Bedarfsermittlung gemäss
+§ 10 Absatz 1 BHG, die erstmals Leistungen der Behindertenhilfe Basel-Landschaft beantragen wollen, melden sich zur Bedarfsermittlung beim Amt für
+Kind, Jugend und Behindertenangebote (AKJB) an.
+2
+Das AKJB prüft die Zugangsberechtigung und teilt diese der Person mit Behinderung schriftlich mit dem Hinweis auf die Möglichkeit der Unterstützung bei
+der individuellen Bedarfsermittlung durch INBES mit. Die Ablehnung der Zugangsberechtigung erfolgt mittels Verfügung.
+3
+Zur Bedarfsermittlung im Bereich Arbeit muss eine durch eine Institution gemäss IFEG betreute Arbeitsstelle vorliegen bzw. in Aussicht gestellt worden
+sein.
+4
+Die Anmeldung zur Bedarfsermittlung im Bereich Tagesstruktur ausserhalb
+von Institutionen gemäss IFEG kann sich nur auf Leistungen zur Unterstützung
+des betreuenden familiären Umfelds beziehen.
+5
+Die individuelle Bedarfsermittlung erfolgt in folgenden Fällen mittels IHP:
+a.
+bei der erstmaligen Inanspruchnahme von Leistungen in den Lebensbereichen Wohnen und Tagesstruktur, die innerhalb von anerkannten Institutionen gemäss IFEG erbracht werden, ausser wenn ausschliesslich
+Leistungen im Lebensbereich Tagesstruktur in Anspruch genommen werden wollen oder wenn der Standortkanton der Institution ein vergleichbares Bedarfsermittlungsverfahren für IBBplus kennt;
+b.
+bei der Inanspruchnahme von Leistungen von ambulanten Leistungen,
+die in selbständigen Wohnformen durch in den Kantonen Basel-Landschaft und Basel-Stadt anerkannte Institutionen oder nicht institutionelle
+Anbietende erbracht werden und zwar bei der erstmaligen Inanspruchnahme sowie bei der Überprüfung des individuellen Bedarfs;
+c.
+bei Zusatzbedarf bzw. Sonderbedarf.
+6
+Die individuelle Bedarfsermittlung erfolgt in folgenden Fällen mittels IBBplus:
+a.
+bei der erstmaligen, ausschliesslichen Inanspruchnahme von Leistungen
+im Lebensbereich Tagesstruktur in Institutionen gemäss IFEG;
+b.
+bei der Überprüfung des individuellen Bedarfs bei Inanspruchnahme von
+Leistungen in Wohnheimen, Werkstätten und Tagesstätten in den von
+den Kantonen Basel-Landschaft und Basel-Stadt anerkannten Institutionen gemäss IFEG;
+c.
+zum Zeitpunkt der Einführung der individuellen Bedarfsermittlung bei bestehender Inanspruchnahme von Leistungen in Institutionen gemäss
+IFEG;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.072
+
+6
+
+853.11
+
+d.
+
+bei Personen mit Wohnsitz ausserhalb der Kantone Basel-Landschaft
+und Basel-Stadt im Hinblick auf die Inanspruch-nahme einer IFEG-Leistung im Kanton Basel-Landschaft.
+7
+Personen mit Behinderung, die einen Platz bzw. mehrere Plätze (für Wohnen
+und Tagesstruktur) in Institutionen gemäss IFEG in einem anderen Kanton mit
+einem vergleichbaren Bedarfsermittlungsverfahren in Aussicht haben, durchlaufen das Bedarfsermittlungsverfahren vor Ort, sofern der aufnehmende
+Kanton dies zulässt.
+§ 10
+
+Abklärung der Zugangsberechtigung zur Bedarfsermittlung für
+Personen ohne IV-Berechtigung
+1
+Behinderte Minderjährige gemäss § 4 Absatz 3 BHG gelten als Personen mit
+Behinderung, wenn eine Indikation für die Sonderschulung einer vom Kanton
+bestimmten Abklärungsstelle für den schulischen Bereich unmittelbar vor Inanspruchnahme der Leistungen der Behindertenhilfe vorgelegen hat. Sie gelten
+als behindert mit einem IV-Grad von 100%.
+2
+Bei Personen, die gemäss § 4 Absatz 2 BHG als Personen mit Behinderung
+gelten und die persönlichen Voraussetzungen für einen Anspruch auf Ergänzungsleistungen bzw. auf eine Hilflosenentschädigung nicht erfüllen, stellt die
+FAS bei nicht eindeutigen Fällen den Rentengrad bzw. die Stufe der Hilflosenentschädigung fest.
+§ 11
+Bedarfsermittlung mittels IHP
+1
+Die Person mit Behinderung erklärt selbst oder mit der Unterstützung einer
+Vertrauensperson oder einer INBES ihren Unterstützungsbedarf mittels IHP auf
+einem kantonalen Fragebogen.
+2
+Der IHP wird von einer Person aus dem betreuenden Umfeld mit einer fachlichen Einschätzung ergänzt.
+3
+Die Person mit Behinderung reicht den ausgefüllten IHP der FAS ein.
+4
+Die FAS überprüft den IHP und nimmt gegebenenfalls eine Differenzbereinigung mit der Person mit Behinderung vor. Dabei kann sie der Person mit Behinderung Empfehlungen für den Leistungsbezug abgeben.
+5
+Sie plausibilisiert und quantifiziert den individuellen Bedarf, legt den Leistungsumfang und den Überprüfungszeitpunkt des IHP fest und übermittelt die
+Bedarfsermittlung an das AKJB.
+6
+Das AKJB informiert die Person mit Behinderung über die voraussichtliche
+Bedarfsstufenzuweisung und stellt ihr das Antragsformular für die Kostenübernahmegarantie zu.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.072
+
+7
+
+853.11
+
+§ 12
+Bedarfsermittlung mittels IBBplus
+1
+Die Bedarfsermittlung mittels IBBplus erfolgt durch die Institutionen gemäss
+IFEG auf der Grundlage von Indikatorenrastern jeweils für die Bereiche Woh nen und Tagesstruktur und unterschieden nach Indikatoren für Menschen mit
+geistiger bzw. körperlicher Behinderung (GB / KB) sowie psychischer bzw.
+Suchtbehinderung (PB / SB).
+2
+Die Fremdeinschätzung gemäss Absatz 1 kann mit einer Selbsteinschätzung
+durch die Person mit Behinderung selbst oder mit der Unterstützung einer Vertrauensperson oder einer INBES ergänzt werden.
+3
+Erfolgt nur eine Fremdeinschätzung gemäss Absatz 1 übermittelt die Institution gemäss IFEG die Bedarfsermittlung an das AKJB.
+4
+Erfolgt eine Fremdeinschätzung gemäss Absatz 1 sowie eine Selbsteinschätzung gemäss Absatz 2 übermitteln die Institution gemäss IFEG sowie die Person mit Behinderung ihre jeweilige Bedarfsermittlung an die FAS.
+5
+Die FAS legt bei abweichender Fremd- und Selbsteinschätzung den individuellen Unterstützungsbedarf fest. Sie kann hierzu ein Abklärungsgespräch mit
+den Beteiligten durchführen und übermittelt den festgelegten Bedarf an das
+AKJB.
+6
+Das AKJB informiert die Person mit Behinderung über die voraussichtliche
+Bedarfsstufenzuweisung und stellt ihr das Antragsformular für die Kostenübernahmegarantie zu.
+§ 13
+Bedarfsermittlung bei Sonderbedarf
+1
+Bei Sonderbedarf erfolgt die Bedarfsermittlung in jedem Fall mit IHP.
+2
+Die Bedarfsermittlung setzt eine Anmeldung gemäss § 9 dieser Verordnung
+voraus.
+3
+Die Anmeldung zur Bedarfsermittlung für Sonderbedarf bezieht sich grundsätzlich auf Leistungen in Institutionen gemäss IFEG. In begründeten Fällen
+mit deutlicher Kostenoptimierung ist eine Bedarfsermittlung im ambulanten Bereich möglich.
+§ 14
+Bedarfsermittlung bei Zusatzbedarf
+1
+Die Ermittlung eines zeitlich befristeten Zusatzbedarfs im Hinblick auf einen
+Entwicklungsschritt erfolgt zusätzlich zur zugewiesenen Bedarfsstufe mit IHP.
+2
+Die Bedarfsermittlung setzt eine Anmeldung gemäss § 9 dieser Verordnung
+voraus.
+3
+Leistungen, die durch den ermittelten Zusatzbedarf entfallen, werden in der
+Bedarfsermittlung berücksichtigt.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.072
+
+8
+
+853.11
+
+§ 15
+Bewilligung des Leistungsbezugs
+1
+Die Person mit Behinderung beantragt die Kostenübernahmegarantie zum institutionellen Leistungsbezug oder mit einem Kostendach (persönliches Budget) beim AKJB unter Angabe des oder der von ihr gewählten Leistungserbringenden.
+2
+Leistungen können im Bereich Wohnen und Tagesstruktur bei unterschiedlichen Leistungserbringenden beantragt werden; der Leistungsbezug im Bereich
+Tagesstruktur ist kombinierbar. Bezieht die Person mit Behinderung IFEG-Leistungen im Bereich Tagesstruktur bzw. Leistungen im Lebensbereich Wohnen,
+kann sie nicht gleichzeitig Unterstützungsbedarf durch das betreuende familiäre Umfeld geltend machen. Eine Doppelfinanzierung ist nicht möglich.
+3
+Bei ausserkantonalem Leistungsbezug erfolgt der Antrag auf Leistungsbezug
+durch ein IVSE-Kostenübernahmegarantiegesuch des Standortkantons der
+leistungserbringenden Institution.
+4
+Das AKJB entscheidet mittels Verfügung über die Bedarfsstufenzuweisung,
+den allfälligen Zusatzbedarf, den allfälligen Sonderbedarf sowie die Kostenübernahmegarantie. Im nicht institutionellen ambulanten Bereich erfolgt die
+Kostengutsprache mittels eines Kostendachs für das persönliche Budget.
+5
+Besteht ein Anspruch auf zweckbestimmte Leistungen von Sozialversicherungen, Privatversicherungen und öffentlich-rechtlichen Körperschaften, werden
+diese zweckbestimmten Leistungen beim Bezug von den Kantonsbeiträgen in
+Abzug gebracht.
+6
+Bezieht eine Person mit Behinderung keine Leistungen in den Bereichen
+Wohnen und Tagesstruktur und wird sie vom familiären Umfeld betreut, werden
+Leistungen mit einem Kostendach gemäss Anhang 5 bewilligt. Eine Verrechnung mit einer allfälligen Hilflosenentschädigung erfolgt nicht.
+§ 16
+Mindestbedarf und Wahlfreiheit
+1
+Liegt der Bedarf im Lebensbereich Wohnen unter 5 IBBplus-Punkten pro Tag
+bzw. unter 2 Fachleistungsstunden pro Monat, im Lebensbereich Tagesstruktur
+unter 3 IBBplus-Punkten pro Tag bzw. unter 2 Fachleistungsstunden pro Monat
+besteht kein Anspruch auf Leistungen der Behindertenhilfe.
+2
+Liegt der Bedarf im Lebensbereich Wohnen unter 9 Fachleistungsstunden pro
+Monat, besteht in der Regel kein Zugang zu IFEG-Leistungen. Der Bedarf wird
+mittels ambulanten Leistungen gedeckt. Liegt der Bedarf im Lebensbereich
+Wohnen über 32 Fachleistungsstunden pro Monat besteht in der Regel kein
+Zugang zu ambulanten Leistungen. Der Bedarf wird mittels IFEG-Leistungen
+gedeckt. Wer Leistungen der Behindertenhilfe bezieht und diese Schwellenwerte über- oder unterschreitet, erhält angemessene Zeit zur Neuorientierung.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.072
+
+9
+
+853.11
+
+§ 17
+Bedarfsüberprüfung
+1
+Die Überprüfung des Bedarfs richtet sich nach den Vorgaben der Bedarfsermittlung gemäss den §§ 11 und 12 dieser Verordnung. Sie erfolgt bei Bedarfsermittlungen gemäss IBBplus in der Regel jährlich und bei Bedarfsermittlungen
+gemäss IHP auf den Ablauf der Befristung des Hilfeplans hin, jedoch spätestens nach 3 Jahren, bzw. bei Zusatzbedarf bzw. Sonderbedarf spätestens nach
+1 Jahr mittels Zielüberprüfungsbogen. Eine frühere Überprüfung ist auf begründeten Antrag der Person mit Behinderung möglich.
+2
+Bei Neueintritten, die gemäss § 8 von einer IHP-Bedarfsstufe in eine IBBBedarfsstufe umgerechnet wurden, ist nach 3 Monaten eine Bedarfsüberprüfung gemäss IBBplus durch die Institution gemäss IFEG vorzunehmen.
+3
+Bei Neueintritten in Tagesstrukturen mit Bedarfsermittlung durch IBBplus ist
+nach 3 Monaten eine Bedarfsüberprüfung durch die Institution gemäss IFEG
+vorzunehmen.
+4
+Auf Erreichen der Altersgrenze der AHV erfolgt im Lebensbereich Tagesstruktur immer eine Überprüfung.
+5
+Eine Überprüfung von Amtes wegen ist jederzeit möglich.
+§ 18
+Beschleunigtes Verfahren
+1
+Ist ein sofortiger Eintritt in eine Institution gemäss IFEG oder der ambulante
+Leistungsbezug bei institutionellen Anbietenden notwendig und kann vorgängig
+das reguläre Bedarfsermittlungsverfahren nicht durchgeführt werden, erhält die
+Institution für diese Person mit Behinderung die institutionsspezifische Pauschale der Bedarfsstufe IBB2 bzw. IHP4 für maximal 3 Monate.
+2
+Die Institution gemäss IFEG bzw. die oder der ambulant Leistungserbringende übermittelt innert 5 Arbeitstagen die Anmeldung der Person mit Behinderung gemäss § 9 dieser Verordnung.
+3
+Nach Abschluss der individuellen Bedarfsermittlung wird mit der Institution
+rückwirkend ab Eintritt der Person mit Behinderung entsprechend der definitiven Bedarfsstufenzuweisung abgerechnet.
+
+3 Finanzierung der Leistungen
+3.1 Festlegung der Normkosten
+3.1.1 IFEG-Leistungen
+§ 19
+Grundsatz
+1
+Die Finanzierung von IFEG-Leistungen erfolgt subjektorientiert und aufgrund
+der jeweils geltenden, institutionsspezifischen Pauschalen.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.072
+
+10
+
+853.11
+
+§ 20
+Festlegung der Normkosten für personale IFEG-Leistungen
+1
+Für personale Leistungen in den Bereichen Wohnen, Tagesgestaltung und
+Arbeit gemäss IFEG legt der Regierungsrat auf der Basis von Kosten-, Leistungs- und Bedarfsdaten die Normkosten jährlich in Form von Normtaxpunkten
+(TaxpunktNorm) fest.
+2
+Der Wert des Normtaxpunkts je Leistungsbereich berechnet sich grundsätzlich aus der Summe der Ist-Kosten in den beiden Kantonen Basel-Landschaft
+und Basel-Stadt pro Leistungsbereich des Vorjahres dividiert durch die Summe
+des Betreuungsbedarfs (in IBB-Punkten) beider Kantone pro Leistungsbereich.
+3
+Der Regierungsrat kann die Normkosten abweichend von Absatz 2 festlegen.
+Er orientiert sich dabei an den IBB-Vergleichswerten der Sozialdirektorenkonferenz Ostschweiz sowie des Kantons Zürich (SODK Ost+) und des Kantons Basel-Stadt sowie an den finanzpolitischen Rahmenbedingungen im Kanton.
+§ 21
+
+Angleichung der institutionsspezifischen Pauschalen für personale IFEG-Leistungen (Betreuungspauschale) an Normkosten
+1
+Die erstmalige Festsetzung der institutionsspezifischen Taxpunkte (TaxpunktInst) für IFEG-Leistungen erfolgt grundsätzlich auf der Basis des für das Vorjahr vereinbarten anrechenbaren Nettoaufwandes je Institution und Leistungsbereich.
+2
+Liegen die institutionsspezifischen Betreuungspauschalen über den Normkosten, so werden sie auf das Niveau der Normkosten gesenkt. Die Senkung erfolgt schrittweise jeweils auf Beginn jedes Kalenderjahres.
+3
+Die Institutionen gemäss IFEG legen einen Plan zur Kostensenkung innerhalb
+von maximal 5 Jahren vor, welcher vom AKJB genehmigt wird. Der Plan ist
+jährlich zu aktualisieren.
+4
+Wird der Plan nicht genehmigt, erfolgt die Senkung linear innert 5 Jahren.
+5
+Liegen die institutionsspezifischen Betreuungspauschalen unter den Normkosten, erfolgt keine automatische Erhöhung. Eine Erhöhung in begründeten
+Fällen, insbesondere. zur Erreichung der anvisierten Qualitätsstandards, bleibt
+vorbehalten.
+6
+Die Bildungs-, Kultur- und Sportdirektion (BKSD) kann Abweichungen für die
+einzelnen Institutionen bzw. Leistungsbereiche vorsehen.
+§ 22
+Berechnung der Betreuungspauschalen
+1
+Die Betreuungspauschalen für die Leistungen im Bereich Wohnen berechnen
+sich nach Bedarfsstufe wie folgt:
+Bedarfsstufe Institutionsspezifische Betreuungs-pauschale pro Monat Normkosten für personale IFEG-Leistungen
+pro Monat
+a. 0
+TaxpunktInst x 360/12 x 10
+TaxpunktNorm x 360/12 x 10
+b. 1
+TaxpunktInst x 360/12 x 30
+TaxpunktNorm x 360/12 x 30
+c. 2
+TaxpunktInst x 360/12 x 50
+TaxpunktNorm x 360/12 x 50
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.072
+
+11
+
+853.11
+
+Bedarfsstufe Institutionsspezifische Betreuungs-pauschale pro Monat Normkosten für personale IFEG-Leistungen
+pro Monat
+d. 3
+TaxpunktInst x 360/12 x 70
+TaxpunktNorm x 360/12 x 70
+e. 4
+TaxpunktInst x 360/12 x 90
+TaxpunktNorm x 360/12 x 90
+
+Die Betreuungspauschalen für die Leistungen in den Bereichen Tagesgestaltung und Arbeit berechnen sich (bei einem Pensum von 100%) wie folgt:
+2
+
+Bedarfsstufe Institutionsspezifische Betreuungs-pauschale pro Monat Normkosten für personale IFEG-Leistungen
+pro Monat
+a. 0
+TaxpunktInst x 260/12 x 6
+TaxpunktNorm x 260/12 x 6
+b. 1
+TaxpunktInst x 260/12 x 18
+TaxpunktNorm x 260/12 x 18
+c. 2
+TaxpunktInst x 260/12 x 30
+TaxpunktNorm x 260/12 x 30
+d. 3
+TaxpunktInst x 260/12 x 42
+TaxpunktNorm x 260/12 x 42
+e. 4
+TaxpunktInst x 260/12 x 54
+TaxpunktNorm x 260/12 x 54
+
+§ 23
+
+Festlegung der Normkosten für nicht personale IFEG-Leistungen
+1
+Für nicht personale IFEG-Leistungen in den Bereichen Wohnen, Tagesgestaltung und Arbeit legt der Regierungsrat die jeweiligen Objektnormkosten fest
+(ObjektkostenNorm).
+2
+Der Wert der Objektnormkosten berechnet sich grundsätzlich als Summe der
+Ist-Kosten des Vorjahres in den beiden Kantonen Basel-Landschaft und BaselStadt pro Leistungsbereich dividiert durch die Summe der massgeblichen
+Betreuungstage beider Kantone des Vorjahres.
+3
+Der Regierungsrat kann für Gruppen von Institutionen mit ähnlicher Angebotsstruktur unterschiedliche Normkosten definieren.
+4
+Er kann die Objektnormkosten tiefer festlegen als gemäss Absätzen 2 und 3.
+Er orientiert sich dabei an den IBBplus-Vergleichswerten der SODK Ost+ und
+des Kantons Basel-Stadt sowie an den finanzpolitischen Rahmenbedingungen
+im Kanton.
+§ 24
+
+Angleichung der institutionsspezifischen Pauschalen für nicht
+personale IFEG-Leistungen (Objektpauschale) an Normkosten
+1
+Die erstmalige Festsetzung der institutionsspezifischen Objektpauschale (ObjektkostenInst) für IFEG-Leistungen erfolgt grundsätzlich auf Basis des für das
+Vorjahr vereinbarten anrechenbaren Nettoaufwandes je Institution und Leistungsbereich.
+2
+Liegen die institutionsspezifischen Objektpauschalen über den Normkosten,
+so werden sie auf das Niveau der Normkosten gesenkt, es sei denn, die BKSD
+beteiligt sich nicht an den Produktionskosten im Lebensbereich Arbeit. Die
+Senkung erfolgt schrittweise jeweils auf Beginn jedes Kalenderjahres.
+3
+Die Institutionen gemäss IFEG legen einen Plan zur Kostensenkung innerhalb
+von maximal 5 Jahren vor, welcher vom AKJB genehmigt wird. Der Plan ist
+jährlich zu aktualisieren.
+4
+Wird der Plan nicht genehmigt, erfolgt die Senkung linear innert 5 Jahren.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.072
+
+853.11
+
+12
+
+Liegen die institutionsspezifischen Objektpauschalen unter den Normkosten,
+erfolgt keine automatische Erhöhung. Eine Erhöhung in begründeten Fällen,
+insbesondere zur Erreichung einer adäquaten Infrastruktur, bleibt vorbehalten.
+6
+Die BKSD kann Abweichungen für die einzelnen Institutionen bzw. Leistungsbereiche vorsehen.
+5
+
+§ 25
+Berechnung der Objektpauschalen
+1
+Die Objektpauschale für die Leistungen im Bereich Wohnen berechnet sich
+wie folgt:
+Institutionsspezifische Objektpauschale pro Monat
+(ObjektkostenInst pro Jahr/Anzahl Belegungstage) x 360/12
+
+Normkosten für nicht personale IFEG-Leistungen
+pro Monat
+ObjektkostenNorm pro Belegungstag x 360/12
+
+Die Objektpauschalen für die Leistungen in den Bereichen Tagesgestaltung
+und Arbeit berechnen sich (bei einem Pensum von 100%) wie folgt:
+2
+
+Institutionsspezifische Objektpauschale pro Monat
+Normkosten für nicht personale IFEG-Leistungen pro Monat
+(ObjektkostenInst pro Jahr/Anzahl Belegungstage) x 260/12 ObjektkostenNorm pro Belegungstag x 260/12
+
+3.1.2 Ambulante Leistungen
+§ 26
+Grundsatz
+1
+Die Finanzierung erfolgt beim institutionellen Leistungsbezug subjektorientiert
+und aufgrund von Normkosten je Bedarfsstufe.
+2
+Bei nicht institutionellem Leistungsbezug erfolgt die Finanzierung mittels
+normkostengestützten Kostendachs gestützt auf den festgestellten individuellen Begleitstundenaufwand. Nicht institutionell können nur Assistenzleistungen
+bezogen werden.
+§ 27
+
+Festlegung der Normkosten für ambulante personale Leistungen
+1
+Für personale ambulante Leistungen legt der Regierungsrat die Normkosten
+pro anrechenbare (direkte) Begleitstunde in Form eines Referenzansatzes für
+die Fachleistungsstunde im Bereich Wohnen am Tag bei institutionellen Leistungserbringenden fest.
+2
+Die Stundenansätze für die anderen Leistungstypen institutioneller ambulanter personaler Leistungen ergeben sich durch Multiplikation des Stundenansatzes gemäss Absatz 1 mit den Faktoren aus der nachfolgenden Tabelle:
+Leistungskategorie
+Fachleistungsstunde institutionell Wohnen Tag
+Fachleistungsstunde institutionell Wohnen Nacht
+Assistenzstunde institutionell Wohnen Tag
+Assistenzstunde institutionell Wohnen Nacht
+Bereitschaftsdienst
+
+* Änderungstabellen am Schluss des Erlasses
+
+Anrechnungsfaktor
+1
+1,21
+0,56
+0,72
+0,01
+
+GS 2016.072
+
+13
+
+853.11
+
+Für die Festlegung der Bedarfsstufe im Bereich Tagesstruktur kommen die
+Fachleistungsstunden institutionell Wohnen am Tag sowie die Assistenzstunde
+institutionell Wohnen am Tag zur Anwendung.
+4
+Die Stundenansätze für Assistenzleistungen für Wohnen am Tag und in der
+Nacht bei nicht institutionellem Leistungsbezug legt der Regierungsrat jährlich
+fest.
+5
+Leistungen zur Unterstützung des betreuenden familiären Umfelds werden als
+Pauschalen für Assistenz ausgerichtet.
+3
+
+§ 28
+
+Festlegung der Normkosten für ambulante nicht personale
+Leistungen
+1
+Für ambulante, nicht personale Leistungen im institutionellen Bereich legt der
+Regierungsrat Normkosten pro Fachleistungsstunde fest.
+3.2 Festlegung der Kosten des Sonderbedarfs, des Zusatzbedarfs und
+des ausserkantonalen Leistungsbezugs
+§ 29
+Sonderbedarf
+1
+Bei Sonderbedarf bestimmt sich die monatliche Betreuungspauschale anhand
+des IHP. Er beträgt maximal einen Faktor 1,5 der Taxpunkte der Betreuungspauschale in der Bedarfsstufe 4 und darf einen anrechenbaren Nettoaufwand
+von CHF 30‘000 pro Monat nicht übersteigen.
+§ 30
+Zusatzbedarf im Hinblick auf einen Entwicklungsschritt
+1
+Für den Zusatzbedarf im Hinblick auf einen Entwicklungsschritt bestimmt sich
+die monatliche, zusätzliche Betreuungspauschale anhand des IHP. Sie umfasst
+maximal den Umfang einer IHP-Stufe 3.
+2
+Massnahmen des Zusatzbedarfs sind immer Fachleistungsstunden durch anerkannte Leistungserbringende.
+§ 31
+Ausserkantonaler Leistungsbezug
+1
+Für den ausserkantonalen Leistungsbezug in einem anderen Kanton mit vergleichbarem Bedarfsermittlungsverfahren gemäss § 9 Absatz 7 dieser Verordnung werden die massgeblichen IVSE-Tarife garantiert.
+2
+Für den ausserkantonalen Leistungsbezug in allen anderen Kantonen kommen die massgeblichen Normkostenzielwerte für die bewilligte Bedarfsstufe für
+die personalen und nicht personalen Leistungen zur Anwendung.
+3
+Wenn im Rahmen der Normkosten gemäss Absatz 2 im Kanton Basel-Landschaft kein geeignetes Angebot verfügbar ist, kann das AKJB eine Kostenüber nahmegarantie über den massgeblichen Normkostenzielwerten garantieren.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.072
+
+14
+
+853.11
+
+3.3 Vergütung der Leistungen
+§ 32
+Rechnungsstellung und Auszahlung
+1
+Beim persönlichen Budget sowie beim Bezug von Leistungen zur Unterstützung des familiären Umfelds reicht die Person mit Behinderung quartalsweise
+unter Angabe der bezogenen Leistungen eine Rechnung beim AKJB ein.
+2
+In allen übrigen Fällen reichen die Leistungserbringenden ihre Rechnungen
+periodisch unter Angabe der betreuten Personen mit Behinderung und der von
+diesen bezogenen Leistungen beim AKJB ein. Einzelheiten sind in den Leistungsvereinbarungen zu regeln.
+3
+Die Auszahlung erfolgt bei Zusprache eines persönlichen Budgets an die Per son mit Behinderung. In allen übrigen Fällen erfolgt sie an die Leistungserbringenden.
+3.4 Planungsbeiträge und Baudarlehen
+§ 33
+Voraussetzungen
+1
+Voraussetzungen für Planungsbeiträge und Baudarlehen sind:
+a.
+ein quantitativer und qualitativer Bedarf gemäss Bedarfsplanung der Behindertenhilfe;
+b.
+eine plausible und gesicherte Finanzierung; und
+c.
+eine Projektplanung.
+2
+Das AKJB beantragt bei dem gemäss Finanzhaushaltsgesetz vom 18. Juni
+19871) bezeichneten zuständigen Organ die Beiträge bzw. das Darlehen und
+schliesst nach deren bzw. dessen Bewilligung mit dem oder der Beitrags- bzw.
+Darlehensnehmenden eine Leistungsvereinbarung für die Umsetzung des Vorhabens ab.
+3
+Es erlässt hierzu Vorgaben für die Durchführung von Raumprojekten.
+
+1) GS 29.492 , SGS 310
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.072
+
+15
+
+853.11
+
+4 Anforderungen an die Leistungserbringenden
+4.1 Mindestanforderungen
+§ 34
+
+Fachliche Anforderungen an Leistungserbringende der personalen Leistungen
+1
+Die Anforderungen an die Betreuungspersonen richten sich nach der Intensität des Schutzbedürfnisses der aufzunehmenden Zielgruppe. Dabei sind die
+Persönlichkeitsrechte der Personen mit Behinderung zu wahren, namentlich ihr
+Recht auf Selbstbestimmung, auf Privatsphäre, auf individuelle Förderung, auf
+soziale Kontakte, auf Schutz vor Missbrauch und Misshandlung sowie ihr
+Recht und das ihrer Angehörigen auf Mitwirkung.
+2
+Jede Betreuungsperson muss vor Aufnahme ihrer Betreuungstätigkeit der
+künftigen Arbeitgeberin bzw. dem künftigen Arbeitgeber einen Privat- sowie
+einen Sonderprivatauszug aus dem Strafregister beibringen.
+3
+Die Betreuung von Personen setzt den Besuch von Fachkursen im Bereich
+der Betreuung der Zielgruppe im Umfang von mindestens 5 Tagen sowie alle
+3 Jahre den Besuch von Fachkursen im Umfang von 3 Tagen voraus. Die zugelassenen Fachkurse werden jährlich vom AKJB bekanntgegeben.
+4
+Die Planung und fachliche Begleitung der Betreuung von Personen mit
+Sonderbedarf setzt eine 3-jährige Fachausbildung sowie qualifizierte Weiterbildungen in Bezug auf den jeweiligen Unterstützungsbedarf und die spezifischen
+Anforderungen an die Betreuung bzw. Pflege der Person mit Behinderung voraus. Die FAS legt fest, über welche Zusatzqualifikation die Betreuungsperson
+verfügen bzw. welche spezifische Weiterbildung die Person besuchen muss.
+5
+Bei Verrichtungen der subsidiären Pflege und therapeutischen Unterstützung
+wird die fachkompetente Ausführung sichergestellt.
+§ 35
+Unabhängige Anlaufstelle
+1
+Die oder der Leistungserbringende bezeichnet eine wirtschaftlich und persönlich von ihr oder ihm unabhängige Anlaufstelle im Betreuungsvertrag und
+gewährleistet den Zugang zu dieser.
+2
+Die oder der Leistungserbringende informiert die betreute Person mit Behinderung sowie ihre gesetzliche Vertretung über die Beanstandungsmöglichkeiten.
+3
+Die unabhängige Anlaufstelle für Beanstandungen hört die Person an, klärt
+den Sachverhalt ab und vermittelt.
+4
+Sie informiert das AKJB, wenn sie behördliche Massnahmen als angezeigt erachtet.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.072
+
+16
+
+853.11
+
+§ 36
+
+Mindestanforderung an bauliche Standards im Bereich Wohnen
+1
+Die Räumlichkeiten entsprechen den Bedürfnissen der betreuten Person mit
+Behinderung.
+2
+Der Zugang zur Liegenschaft ist gewährleistet. Angemessene Hilfsmittel sind
+installiert.
+3
+Für jede betreute Person mit Behinderung steht ein Einzelzimmer zur Verfü gung; Ausnahmen werden konzeptionell begründet.
+4
+Es besteht die Möglichkeit, die allgemeinen Räumlichkeiten wie Küche,
+Wohnzimmer und Waschküche mitzubenutzen und Gemeinschaft zu pflegen.
+§ 37
+Arbeitsleistungen der Person mit Behinderung
+1
+Die oder der Leistungserbringende entlöhnt wirtschaftlich verwertbare Arbeit
+der betreuten Person mit Behinderung angemessen, auch dann, wenn die
+Leistung ausserhalb der von der Behindertenhilfe finanzierten Tagesstruktur erfolgt.
+§ 38
+
+Anmeldung und Registrierung nicht institutioneller Leistungserbringender
+1
+Die Person mit Behinderung beantragt für nicht institutionelle Leistungserbringende beim AKJB vor Beginn der Leistungserbringung eine Registrierung.
+2
+Das AKJB überprüft das Vorliegen der Mindestanforderungen und genehmigt
+im Rahmen der Bewilligung des Leistungsbezugs die Leistungserbringung
+durch die nicht institutionelle Leistungserbringende oder den nicht institutionellen Leistungserbringenden.
+3
+Es führt ein Register über die nicht institutionellen Leistungserbringenden.
+4.2 Anerkennung
+§ 39
+Anerkennung
+1
+Die Anerkennung erfolgt gestützt auf § 27 BHG in der Regel für die Dauer von
+3 Jahren.
+2
+Sie wird erteilt, wenn die Qualitätssicherung gewährleistet ist. Diese wird in
+Anlehnung an das Referenzsystem „Qualitäts-Richtlinien der SODK Ost+ für
+die Einrichtungen für erwachsene Menschen mit Behinderung (invalide Personen gemäss IFEG)“ vom 12. September 20111) überprüft.
+3
+Für die erstmalige Anerkennung muss die betriebsführende Trägerschaft die
+Einhaltung der Anforderungen des Referenzsystems durch eine externe fachliche Überprüfung (Audit) dokumentieren.
+1) http://www.sodk.ch/fileadmin/user_upload/Fachbereiche/Behindertenpolitik/IFEG/2011.09.12_SODKOST__QRichtlinien_def_111116.pdf (Zugriff am 10. August 2016).
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.072
+
+17
+4
+
+853.11
+
+Das Referenzsystem umfasst die Themenbereiche gemäss Anhang 6.
+
+§ 40
+Aufsicht über die anerkannten Leistungserbringenden
+1
+Die Aufsicht erfolgt durch:
+a.
+Aufsichtsbesuche durch das AKJB, mindestens alle 3 Jahre;
+b.
+die Berichterstattung der Leistungserbringenden an das AKJB zusammen
+mit dem externen Prüfungsbericht (Audit) alle 3 Jahre.
+2
+Bei Leistungserbringenden gemäss IFEG erfolgt zudem jährlich ein Betriebsgespräch zur Überprüfung der Erfüllung der Leistungsvereinbarung gemäss
+§ 37 BHG.
+§ 41
+
+Aufsicht über nicht anerkannte Wohnheime für urteilsunfähige
+Personen mit Behinderung
+1
+Die Aufsicht erfolgt auf der Grundlage von Artikel 5 Absatz 1 IFEG durch Berichterstattung der Leistungserbringenden an das AKJB zusammen mit dem
+externen Prüfungsbericht (Audit) alle 3 Jahre.
+2
+Das Referenzsystem richtet sich nach § 39 Absatz 4 dieser Verordnung.
+3
+Die Leistungserbringenden müssen den Nachweis betreffend Zugang zu einer unabhängigen Anlaufstelle gemäss § 35 dieser Verordnung erbringen.
+
+5 Bedarfsplanung
+§ 42
+Eckwerte
+1
+Die Bedarfsplanung wird periodisch alle 3 Jahre erstellt und umfasst jeweils
+einen Zeitraum von 3 Jahren.
+2
+Die Kommission „Gemeinsame Planung Behindertenhilfe BL/BS“ gibt vor dem
+Entscheid des Regierungsrates über die Bedarfsplanung ihre Stellungnahme
+ab.
+
+6 Rechtsmittel
+§ 43
+Mündliche Einsprache
+1
+Bei einer mündlich erhobenen Einsprache hält das AKJB die Einsprache in einem Protokoll fest; die Person mit Behinderung, welche die Einsprache führt,
+oder ihre Vertretung muss das Protokoll unterzeichnen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.072
+
+18
+
+853.11
+
+7 Übergangsbestimmungen
+§ 44
+Übergangsbestimmung zu § 1 Absatz 3 dieser Verordnung
+1
+Personen, die gemäss § 1 Absatz 3 bei Inkrafttreten dieser Verordnung die
+Altersgrenze der AHV erreicht haben und Leistungen der Tagesstruktur beziehen, geniessen Besitzstand während 2 Jahren.
+§ 45
+Übergangsbestimmung zu §§ 13 und 14 dieser Verordnung
+1
+Eine Bedarfsermittlung für Sonder- bzw. Zusatzbedarf für Personen mit Behinderung, die zum Zeitpunkt des Inkrafttretens des BHG Leistungen der Behindertenhilfe beziehen, kann frühestens 1 Jahr nach Inkrafttreten des BHG
+beantragt werden.
+§ 46
+Übergangsbestimmung zu § 15 Absatz 5 dieser Verordnung
+1
+Personen mit Behinderung, welche bei Inkrafttreten dieser Verordnung im Bereich Wohnen ambulante Leistungen der Behindertenhilfe und parallel einen
+Assistenzbeitrag der IV (Art. 42quater ff. IVG) beziehen, geniessen Besitzstand
+bis 31. Dezember 2018.
+§ 47
+Übergangsbestimmung zu § 16 dieser Verordnung
+1
+Personen mit Behinderung, welche bei Inkrafttreten dieser Verordnung Leistungen im Bereich Wohnen in einer Institution gemäss IFEG beziehen und gemäss § 16 dieser Verordnung keinen Anspruch auf IFEG-Leistungen haben,
+geniessen Besitzstand.
+§ 48
+Rücklagen der Institutionen gemäss IFEG
+1
+Bis zur Einführung von Normkosten führen die Institutionen ein zweckgebundenes Rücklagenkonto. Dieses umfasst alle Leistungsbereiche gemäss IFEG.
+Das Betriebsergebnis pro Jahr wird dem Rücklagenkonto gutgeschrieben oder
+belastet. Entnahmen bedürfen der Bewilligung des AKJB. Sie können für alle
+anrechenbaren Investitionen, die im Zusammenhang mit Leistungen der Behindertenhilfe stehen, beantragt werden. Eine Doppelfinanzierung von Investitionen durch die Entnahme aus dem Rücklagenkonto und einer Belastung in der
+Erfolgsrechnung ist nicht möglich.
+2
+Bestehende Rücklagen, die aus der Leistungserbringung auf der Grundlage
+einer Leistungsvereinbarung im Rahmen der Behindertenhilfe bis 31. Dezember 2016 entstanden sind, werden per 1. Januar 2017 überführt.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.072
+
+19
+
+853.11
+
+Grundsätzlich werden mit Erreichen von Normkosten für die Institution in allen
+von ihr angebotenen Leistungsarten die bestehenden Rücklagen gemäss Absatz 1 aufgelöst. Bei den Institutionen noch bestehende Guthaben aus diesen
+Rücklagen sind dem Kanton geschuldet. Verlustvorträge verbleiben bei der
+Trägerschaft der Institution. Der Zeitpunkt der Auflösung richtet sich nach der
+Umsetzung der Angleichung der institutionsspezifischen Pauschalen gemäss
+den §§ 21 und 24 dieser Verordnung.
+4
+Erreicht eine Institution gemäss IFEG in allen Leistungsbereichen Normkosten vor dem 1. Januar 2023, verbleibt auch ein positiver Saldo als zweckgebundenes Fremdkapital bis zu diesem Datum bei der Institution. Entnahmen
+richten sich grundsätzlich nach Absatz 1. In Ausnahmefällen können Entnahmen zur Deckung von Verlusten bewilligt werden.
+3
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.072
+
+853.11
+
+20
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+06.12.2016
+
+01.01.2017
+
+Erlass
+
+Erstfassung
+
+GS 2016.072
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.072
+
+853.11
+
+21
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+Erlass
+
+06.12.2016
+
+01.01.2017
+
+Erstfassung
+
+GS 2016.072
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.072
+
+Anhang 1: Leistungskatalog personale Leistungen (§ 1 Absatz 2 BHV)
+LEISTUNGEN DER BEHINDERTENHILFE
+Lebensbereich Wohnen (Kernaufgaben)
+Die untenstehenden Leistungen werden ergänzt
+durch unterstützende Gespräche, Begleitung und
+Kontrolle.
+Unterstützungsleistungen nach
+Lebensbereichen, wobei beim ambulanten
+Leistungsbezug gemäss den Ziffern 1 bis 4
+des Leistungskatalogs für den Lebensbereich
+Wohnen ausschliesslich anleitende bzw.
+begleitende Unterstützung enthalten ist
+1. Alltägliche Lebensverrichtungen
+a.
+An-/Auskleiden
+b.
+Aufstehen / Absitzen / Abliegen /
+Fortbewegen zu Hause
+c.
+Essen und Trinken
+d.
+Körperpflege
+e.
+Toilette / WC
+2. Haushalt
+a.
+Administration
+b.
+Ernährung
+c.
+Wohnungspflege
+d.
+Einkaufen / Besorgungen
+e.
+Wäsche- und Kleiderpflege
+3. Tagesstruktur
+a.
+b.
+c.
+d.
+-
+
+Lebensbereich Tagesstruktur (Kernaufgaben)
+Die untenstehenden Leistungen werden ergänzt
+durch unterstützende Gespräche, Begleitung und
+Kontrolle. Für Personale Leistungen zur
+Entlastung des familiären Umfelds umfasst der
+Leistungskatalog für den Lebensbereich
+Tagesstruktur zusätzlich Essen und Trinken (1c)
+und Freizeit und Teilhabe am gesellschaftlichen
+Leben (4b)
+Unterstützungsleistungen nach
+Lebensbereichen
+1. Alltägliche Lebensverrichtungen
+a.
+An-/Auskleiden
+b.
+Aufstehen / Absitzen / Abliegen /
+Fortbewegen zu Hause
+c.
+d.
+e.
+Toilette / WC
+2. Haushalt
+a.
+b.
+c.
+d.
+e.
+3. Tagesstruktur
+a.
+Arbeit / Beschäftigung
+b.
+Gemeinnütziges Engagement
+c.
+Kindererziehung
+d.
+Gewährleistung des Arbeitswegs
+
+4. Gesellschaftliche Teilhabe und Freizeit
+a.
+Fort- / Weiterbildung
+b.
+Freizeit und Teilhabe am
+gesellschaftlichen Leben
+
+4. Gesellschaftliche Teilhabe und Freizeit
+a.
+Fort- / Weiterbildung
+b.
+-
+
+5. Persönliche Überwachung am Tag sowie
+Hilfe in der Nacht (Nachtdienst)
+a.
+Persönliche Überwachung am Tag
+b.
+Persönliche Überwachung in der Nacht
+(Nachtdienst)
+
+5. Persönliche Überwachung am Tag sowie
+Hilfe in der Nacht (Nachtdienst)
+a.
+Persönliche Überwachung am Tag
+b.
+-
+
+6. Planung und Organisation
+a.
+Planung des Helfernetzes
+b.
+Suche eines Aus-/
+Weiterbildungsplatzes
+c.
+Suche einer Stelle
+(Arbeitsplatz/Beschäftigung)
+7. Subsidiäre Pflege / therapeutische
+Unterstützung
+a.
+subsidiäre medizinische Pflege
+
+6. Planung und Organisation
+a.
+b.
+c.
+
+-
+
+7. Subsidiäre Pflege / therapeutische
+Unterstützung
+a.
+-
+
+Anhang 2: PERSONALE LEISTUNGEN WOHNEN
+Personale Leistungen Wohnen
+
+IHP-Stunden
+pro Monat
+(FLS)
+
+Subjektpauschale
+institutionell
+pro Monat
+(ambulant)
+
+IBB-Punkte
+
+IBBStufe
+
+Leistungsbezug
+
+in CHF*
+
+1
+
+4
+
+1
+
+225
+
+5
+
+8
+
+2
+
+585
+
+9
+
+12
+
+3
+
+945
+
+13
+
+16
+
+4
+
+1‘305
+
+17
+
+20
+
+5
+
+1‘665
+
+21
+
+24
+
+6
+
+2‘025
+
+25
+
+28
+
+7
+
+2‘385
+
+29
+
+32
+
+8
+
+2‘745
+
+33
+
+36
+
+9
+
+3‘105
+
+37
+
+40
+
+10
+
+3‘465
+
+41
+
+44
+
+11
+
+3‘825
+
+45
+
+48
+
+12
+
+4‘185
+
+49
+
+59
+
+13
+
+4‘860
+
+60
+
+70
+
+14
+
+5‘850
+
+71
+
+81
+
+15
+
+6‘840
+
+82
+
+92
+
+16
+
+7‘830
+
+93
+
+103
+
+17
+
+8‘820
+
+104
+
+114
+
+18
+
+9‘810
+
+115
+
+137
+
+19
+
+11‘340
+
+138
+
+>138
+
+20
+
+max. 13‘000
+
+0-20
+
+0
+
+21-40
+
+1
+
+41-60
+
+2
+
+61-80
+
+3
+
+81-100
+
+4
+
+i.d.R. nur
+ambulant
+
+ambulant
+oder
+stationär
+
+bis
+
+i.d.R. nur stationär
+
+von
+
+IHPStufe
+
+*Stundenansatz Fachleistung institutionell Wohnen Tag: CHF 90.00
+
+Zusatzbedarf
+
+Anhang 3: PERSONALE LEISTUNGEN BETREUTE TAGESGESTALTUNG
+
+Personale Leistungen Betreute Tagesgestaltung
+
+IHP-Stunden
+pro Monat
+(FLS)
+
+IBB-Punkte
+
+IBBStufe
+
+0-12
+
+0
+
+13-24
+
+1
+
+25-36
+
+2
+
+37-48
+
+3
+
+49-60
+
+4
+
+Leistungsbezug
+
+in CHF*
+
+bis
+1
+
+4
+
+1
+
+225
+
+5
+
+8
+
+2
+
+585
+
+9
+
+12
+
+3
+
+945
+
+13
+
+16
+
+4
+
+1‘305
+
+17
+
+23
+
+5
+
+1‘800
+
+24
+
+30
+
+6
+
+2‘430
+
+31
+
+37
+
+7
+
+3‘060
+
+38
+
+58
+
+8
+
+4‘320
+
+59
+
+79
+
+9
+
+6‘210
+
+80
+
+>80
+
+10
+
+max. 8‘000
+
+i.d.R. nur in IFEG-Institution
+möglich
+
+von
+
+IHPStufe
+
+Subjektpauschale
+institutionell
+pro Monat
+(ambulant)
+
+*Stundenansatz Fachleistung institutionell Wohnen Tag: CHF 90.00
+
+Zusatzbedarf
+
+Anhang 4: PERSONALE LEISTUNGEN BEGLEITETE ARBEIT
+
+Personale Leistungen Begleitete Arbeit
+
+IHP-Stunden
+pro Monat
+(FLS)
+
+Subjektpauschale
+institutionell
+pro Monat
+(ambulant)
+
+IBB-Punkte
+
+IBBStufe
+
+0-12
+
+0
+
+13-24
+
+1
+
+25-36
+
+2
+
+37-48
+
+3
+
+49-60
+
+4
+
+Leistungsbezug
+
+in CHF*
+
+bis
+1
+
+4
+
+1
+
+225
+
+5
+
+8
+
+2
+
+585
+
+9
+
+12
+
+3
+
+945
+
+13
+
+16
+
+4
+
+1‘305
+
+17
+
+20
+
+5
+
+1‘665
+
+21
+
+24
+
+6
+
+2‘025
+
+25
+
+30
+
+7
+
+2‘475
+
+31
+
+50
+
+8
+
+3‘645
+
+51
+
+79
+
+9
+
+5‘850
+
+80
+
+>80
+
+10
+
+max. 8‘000
+
+i.d.R. nur in IFEG-Institution
+möglich
+
+von
+
+IHPStufe
+
+*Stundenansatz Fachleistung institutionell Wohnen Tag: CHF 90.00
+
+Zusatzbedarf
+
+Anhang 5: PERSONALE LEISTUNGEN ENTLASTUNG FAMILIÄRES UMFELD
+
+Entlastung familiäres Umfeld
+
+IBB-Stufe
+
+Entlastung
+in Stunden
+pro Monat
+
+0
+
+4
+
+148
+
+1
+
+8
+
+296
+
+2
+
+12
+
+444
+
+3
+
+16
+
+592
+
+Max.
+Kostendach
+in CHF*
+
+4
+20
+740
+* Stundenansatz Assistenz nicht-institutionell Tagesstruktur Tag: CHF 37.00, kein Abzug
+Hilflosenentschädigung
+
+Anhang 6: Themenbereiche Referenzsystem (§ 39 Absatz 4 BHV)
+
+a.
+
+Themenbereich Grundlagen
+1. Es besteht ein Leitbild.
+2. Es bestehen Grundlagen, welche die strategische Führung und Organisation beschreiben.
+3. Es bestehen Grundlagen, welche die operative Führung und Organisation beschreiben, namentlich betreffend
+- Aufbau- und Ablauforganisation
+- Vernetzung
+- Qualitätssicherung und -entwicklung
+- Personalmanagement
+- Lohnsystem
+4. Es bestehen Grundlagen, welche die Finanzierung beschreiben.
+5. Es bestehen Grundlagen, welche die Leistungen beschreiben, namentlich betreffend
+- Alle leistungsbezogenen Grundlagen
+- Betreuung und Begleitung
+- Tagesstruktur
+- Freiheitsbeschränkende Massnahmen
+- Sicherheit
+- Ernährung
+- Gesundheitsversorgung
+- Hygiene und Raumpflege
+
+b.
+
+Themenbereich Organisation und Infrastruktur
+6. Bauten, Ausstattung inkl. Einrichtungen sind zweckmässig und klientengerecht.
+
+c.
+
+Themenbereich Personal und Führung
+7. Die Leitung ist fachlich und persönlich geeignet für die Führung der Einrichtung.
+8. Das Personal ist fachlich und persönlich geeignet für seine Tätigkeiten und entspricht in der
+Anzahl dem Betreuungsbedarf.
+
+d.
+
+Themenbereich Klient/innen und Fachlichkeit
+9. Die Rechte und Pflichten der Klient/innen sind schriftlich festgehalten.
+10. Die seelische, geistige und körperliche Integrität der Klient/innen ist geschützt.
+11. Das Recht auf Selbstbestimmung sowie die Privat- und Intimsphäre der Klient/innen sind gewahrt.
+12. Die Aufnahme-, Übertritts- und Austrittsverfahren sind transparent und nachvollziehbar geregelt.
+13. Es wird mit Klient/innen zielorientiert gearbeitet und die Zielorientierung ist schriftlich nachvollziehbar.
+14. Die Angehörigen und/oder gesetzliche Vertretung sind angemessen einbezogen und ihre Interessen ausreichend berücksichtigt.
+
+1
