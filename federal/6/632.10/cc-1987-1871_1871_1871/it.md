@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871"
 title: "Legge del 9 ottobre 1986 sulla tariffa delle dogane (LTD)"
 short: "LTD"
 lang: "it"
-version: "2016-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20160801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20160801-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Legge sulla tariffa delle dogane
 632.10
 
 (LTD)
-del 9 ottobre 1986 (Stato 1° agosto 2016)
+del 9 ottobre 1986 (Stato 1° gennaio 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 101 e 133 della Costituzione federale1,2
@@ -412,20 +412,20 @@ Tariffa Doganale32
 
 32
 
-Conformemente all’art. 5 cpv. 1 della L del 18 giu. 2004 sulle pubblicazioni ufficiali
-(RS 170.512), la tariffa generale non è pubblicata nella RU. I testi delle mod. possono
-essere consultati presso la Direzione generale delle dogane, 3003 Berna. Sono inoltre
-ripresi nella tariffa generale pubblicata in Internet all’indirizzo www.dogana.admin.ch, e
-parimenti nella tariffa doganale pubblicata in virtù dell’art. 15 cpv. 2 della L del 9 ott.
-1986 sulla tariffa delle dogane, consultabile in Intenet all’indirizzo www.tares.ch (RU
-1987 1876 2311, 1988 1067, 1989 139 art. 1 1124 art. 1 2389 art. 1, 1991 1599 art. 1,
-1992 1232 art. 1, 1993 955 all. 2004 art. 1, 1994 1430 art. 1 1634 n. I 9 2785 art. 1, 1995
-1829 art. 1 4932 art. 1 e 2 5366 art. 1, 1996 3045 all. n. 1 3310 art. 1 3371 all. 2 n. 3, 1997
-2236 2632 art. 1 2633 art. 1 2831 art. 1, 1998 1592 art. 1, 1999 314 art. 1 1514 art. 1 1709
-art. 1 1727 art. 1, 2001 2091 art. 1 2409 art. 1 cpv. 2, 2002 3643, 2003 529 art. 1, 2005
-503 art. 1 e 2 5447 art. 1, 2006 867 art. 1 – 3 2995 art. 1 – 3, 2007 2271 art. 1 2885 art. 1
-2887 art. 1, 2010 5057 n. I cpv. 1, 2011 3331 art. 1 e 2 5249 n. I cpv. 1 5923 art. 1, 2016
-1401 n. II).
+Giusta l’art. 5 cpv. 1 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), la
+tariffa generale non è pubblicata nella RU. L’O con il testo di queste mod. può essere
+consultata presso la Direzione generale delle dogane, 3003 Berna. Inoltre le modificazioni
+sono inserite nella tariffa generale pubblicata su Internet all’indirizzo
+www.dogana.admin.ch. Quest’ultime saranno parimenti inserite nella tariffa doganale
+pubblicata in virtù dell’art. 15 cpv. 2 della L del 9 ott. 1986 sulla tariffa delle dogane,
+consultabile all’indirizzo www.tares.ch (RU 1987 1876 2311, 1988 1067, 1989 139 art. 1
+1124 art. 1 2389 art. 1, 1991 1599 art. 1, 1992 1232 art. 1, 1993 955 all. 2004 art. 1, 1994
+1430 art. 1 1634 n. I 9 2785 art. 1, 1995 1829 art. 1 4932 art. 1 e 2 5366 art. 1, 1996 3045
+all. n. 1 3310 art. 1 3371 all. 2 n. 3, 1997 2236 2632 art. 1 2633 art. 1 2831 art. 1, 1998
+1592 art. 1, 1999 314 art. 1 1514 art. 1 1709 art. 1 1727 art. 1, 2001 2091 art. 1 2409 art. 1
+cpv. 2, 2002 3643, 2003 529 art. 1, 2005 503 art. 1 e 2 5447 art. 1, 2006 867 art. 1 – 3
+2995 art. 1 – 3, 2007 2271 art. 1 2885 art. 1 2887 art. 1, 2010 5057 n. I cpv. 1, 2011 3331
+art. 1 e 2 5249 n. I cpv. 1 5923 art. 1, 2016 1401 n. II 2445 art. 1 2647 art. 1).
 
 7
 
