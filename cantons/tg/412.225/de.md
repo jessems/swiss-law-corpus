@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "412.225"
 title: "Reglement des Departementes für Erziehung und Kultur über die Ausbildung zur diplomierten Betriebswirtschafterin HF beziehungsweise zum diplomierten Betriebswirtschafter HF"
 lang: "de"
-version: "2011-11-29"
-source: "https://www.lexfind.ch/tolv/93035/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/184315/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18531"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Reglement des Departementes für Erziehung und Kultur
 über die Ausbildung zur diplomierten
 Betriebswirtschafterin HF beziehungsweise zum
 diplomierten Betriebswirtschafter HF
-vom 14. Januar 2011 (Stand 29. Januar 2011)
+vom 14. Januar 2011 (Stand 1. Januar 2017)
 
 1. Allgemeines
 § 1
@@ -64,7 +64,8 @@ Aufnahmeprüfung
 1 Eine Aufnahmeprüfung hat zu absolvieren, wer über kein eidgenössisches Fähigkeitszeugnis im Berufsfeld Kaufmann/Kauffrau Profil E beziehungsweise KV 86
 verfügt.
 2 Ebenfalls eine Aufnahmeprüfung hat zu absolvieren, wer im Fähigkeitszeugnis
-Kaufmann/Kauffrau Profil E beziehungsweise KV 86 in den Fachbereichen Wirtschaft und Gesellschaft oder Rechnungswesen eine Note unter 4.5 erreicht hat.
+Kaufmann/Kauffrau Profil E beziehungsweise KV 86 in den Fachbereichen
+Wirtschaft und Gesellschaft oder Rechnungswesen eine Note unter 4.5 erreicht hat.
 § 6
 Prüfungsumfang
 1 Die Aufnahmeprüfung erstreckt sich über Kenntnisse im Rechnungswesen auf dem
@@ -115,16 +116,14 @@ Promotion
 1.
 der auf eine Dezimalstelle gerundete Durchschnitt der Lernfeldnoten muss
 mindestens 4 betragen;
-2.
-es dürfen höchsten drei Lernfeldnoten unter 4 liegen;
+2. * …
 3.
 keine Lernfeldnote darf unter 3 sein.
 2 Die Noten basieren auf nicht gewichteten Lernfeldnoten.
 § 13
 
 Übertritt / Anerkennung von Prüfungsresultaten anderer Ausbildungsinstitutionen
-1 Wechselt eine Studierende beziehungsweise ein Studierender von einer anerkannten Höheren Fachschule für Wirtschaft in diese Ausbildung, so werden die Lern- und
-Handlungsfeldnoten in der Regel übernommen.
+1 Wechselt eine Studierende beziehungsweise ein Studierender von einer anerkannten Höheren Fachschule für Wirtschaft in diese Ausbildung, so werden die Lernund Handlungsfeldnoten in der Regel übernommen.
 2 Sofern die Semester in Bezug auf die Lerninhalte vergleichbar sind, werden sie in
 der Regel angerechnet.
 3 Bei Wechseln von Studierenden anderer Ausbildungsinstitutionen entscheidet die
@@ -157,8 +156,7 @@ Unredlichkeit bei der Prüfung
 § 17
 Bestehen des Qualifikationsverfahrens
 1 Das Qualifikationsverfahren gilt als bestanden, wenn
-1.
-höchstens zwei Handlungsfeldnoten unter 4.0 liegen,
+1. * …
 2.
 keine Handlungsfeldnote unter 3.0 liegt,
 3.
@@ -188,17 +186,27 @@ Reglement Ausbildung zur diplomierten Betriebswirtschafterin
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+§ 12 Abs. 1, 2.
+§ 17 Abs. 1, 1.
 
 Beschluss
 14.01.2011
+12.09.2016
+12.09.2016
 
 Inkrafttreten
 29.01.2011
+01.01.2017
+01.01.2017
 
 Änderung
 Erstfassung
+aufgehoben
+aufgehoben
 
 Amtsblatt
 ABl. 4/2011
+40/2016
+40/2016
 
 5
