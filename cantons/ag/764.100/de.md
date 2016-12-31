@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "764.100"
 title: "Wassernutzungsgesetz"
 lang: "de"
-version: "2016-12-31"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/764.100/versions/2292/show_as_json"
+version: "2017-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/764.100/versions/2305/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1379"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Wassernutzungsgesetz
 
 (WnG)
 
-Vom 11.03.2008 (Stand 31.12.2016)
+Vom 11.03.2008 (Stand 01.01.2017)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -264,7 +264,7 @@ beschliesst:
 
 <sup>1</sup> Die Nutzungsberechtigten haben einen alljährlichen Wasserzins im Rahmen des Bundesrechts zu bezahlen. Der Grosse Rat regelt den Wasserzins durch Dekret.
 
-<sup>2</sup> Mindestens 10 % des jährlichen Wasserzinsertrags sind für die Renaturierung, Vernetzung und ökologische Aufwertung der Gewässer zu verwenden.
+<sup>2</sup> Mindestens 5 % des jährlichen Wasserzinsertrags sind für die Renaturierung, Vernetzung und ökologische Aufwertung der Gewässer zu verwenden. \*
 
 # 3. Übrige Nutzungen
 
@@ -392,6 +392,7 @@ i.V. Ommerli
 | 06.12.2011 | 01.01.2013 | § 2 Abs. 3 | geändert | 2012/5-02 |
 | 21.06.2016 | 31.12.2016 | § 2 Abs. 1 | geändert | 2016/7-03 |
 | 21.06.2016 | 31.12.2016 | § 2 Abs. 1<sup>bis</sup> | eingefügt | 2016/7-03 |
+| 13.09.2016 | 01.01.2017 | § 32 Abs. 2 | geändert | 2016/7-12 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -403,6 +404,7 @@ i.V. Ommerli
 | § 2 Abs. 3 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 13 Abs. 1 | 24.05.2011 | 01.01.2012 | geändert | 2011/6-07 |
 | § 13 Abs. 2 | 24.05.2011 | 01.01.2012 | eingefügt | 2011/6-07 |
+| § 32 Abs. 2 | 13.09.2016 | 01.01.2017 | geändert | 2016/7-12 |
 
 [^1]: SR 721.80
 [^2]: SR 814.20
