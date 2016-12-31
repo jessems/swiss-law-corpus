@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "412.225"
 title: "Reglement des Departementes für Erziehung und Kultur über die Ausbildung zur diplomierten Betriebswirtschafterin HF beziehungsweise zum diplomierten Betriebswirtschafter HF"
 lang: "de"
-version: "2011-11-29"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/412.225/versions/768/show_as_json"
+version: "2017-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/412.225/versions/2373/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18531"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement des Departementes für Erziehung und Kultur über die Ausbildung zur diplomierten Betriebswirtschafterin HF beziehungsweise zum diplomierten Betriebswirtschafter HF
 
-vom 14.01.2011 (Stand 29.01.2011)
+vom 14.01.2011 (Stand 01.01.2017)
 
 # 1. Allgemeines
 
@@ -93,7 +93,7 @@ vom 14.01.2011 (Stand 29.01.2011)
 <sup>1</sup> Die Promotionsbedingungen sind bei folgenden Voraussetzungen erfüllt:
 
 - 1. der auf eine Dezimalstelle gerundete Durchschnitt der Lernfeldnoten muss mindestens 4 betragen;
-- 2. es dürfen höchsten drei Lernfeldnoten unter 4 liegen;
+- 2. \* …
 - 3. keine Lernfeldnote darf unter 3 sein.
 
 <sup>2</sup> Die Noten basieren auf nicht gewichteten Lernfeldnoten.
@@ -126,7 +126,7 @@ vom 14.01.2011 (Stand 29.01.2011)
 
 <sup>1</sup> Das Qualifikationsverfahren gilt als bestanden, wenn
 
-- 1. höchstens zwei Handlungsfeldnoten unter 4.0 liegen,
+- 1. \* …
 - 2. keine Handlungsfeldnote unter 3.0 liegt,
 - 3. die Note der Diplomarbeit und die Gesamtnote mindestens 4.0 betragen und
 - 4. die Prüfungen gemäss Promotionsbedingungen bestanden wurden.
@@ -148,5 +148,7 @@ ABl. 4/2011
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 14.01.2011 | 29.01.2011 | Erstfassung | ABl. 4/2011 |
+| § 12 Abs. 1, 2. | 12.09.2016 | 01.01.2017 | aufgehoben | 40/2016 |
+| § 17 Abs. 1, 1. | 12.09.2016 | 01.01.2017 | aufgehoben | 40/2016 |
 
 [^1]: In Kraft getreten am 29. Januar 2011.
