@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 05.01"
 title: "Règlement d’application de la loi sur l'inspection et les relations du travail"
 lang: "fr"
-version: "2016-08-03"
-source: "https://www.lexfind.ch/tolv/174504/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/174506/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31332"
 format: "pdf"
 ---
@@ -685,43 +685,69 @@ Heures à effectuer
 
 F
 
-1 à
+1
 
-20 30
+à
 
-21 à
+20
 
-50 60
+30
 
-51 à
+21
+
+à
+
+50
+
+60
+
+51
+
+à
 
 100
 
-101 à
-
-500 120
-
-501 à
-
-1 000 160
-
 80
 
-1 001 à
+101
 
-2 000 250
+à
 
-2 001 à
+500
 
-3 000 400
+120
+
+501
+
+à
+
+1 000
+
+160
+
+1 001
+
+à
+
+2 000
+
+250
+
+2 001
+
+à
+
+3 000
+
+400
 
 plus 200 F par tranche de 1 000 heures jusqu'à concurrence d'un maximum de 1 400 F. (19)
 Art. 69(19) Emolument pour la délivrance de l’attestation relative à l’emploi
 L'office perçoit un émolument de 60 F pour la délivrance de l'attestation prévue à l'article 25 de la loi.
-Art. 69A(19) Emoluments perçus par le service de la main-d’œuvre étrangère)
+Art. 69A(19) Emoluments perçus par le service de la main-d’œuvre étrangère
 En matière de main-d'œuvre étrangère, l'office perçoit les émoluments prévus par les dispositions cantonales d'exécution de la loi fédérale sur les étrangers, du 16 décembre 2005, et
 de ses ordonnances. L’article 66 du présent règlement est réservé.
-Art. 69B(8)Emoluments perçus par le service du travail au noir (19)
+Art. 69B(8)Emoluments perçus par le service de police du commerce et de lutte contre le travail au noir (21)(19)
 1 Des frais de contrôle sont mis à la charge des personnes contrôlées dans la mesure où celles-ci n'ont pas respecté leurs obligations en matière d'annonce et d'autorisation visées à
 l'article 6 de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005.
 2 Un tarif horaire de 150 F est appliqué.
@@ -744,7 +770,7 @@ Section 2(19) Mesures et sanctions administratives
 Art. 73 Exécution forcée et recours à des tiers (19)
 1 Les frais résultant de l'exécution forcée ou du recours à des tiers, au sens de l'article 44 de la loi, sont mis à la charge des intéressés par la notification d'un bordereau.
 2 Ce bordereau peut être frappé d'un recours, conformément à l'article 47 de la loi.
-3 L’article 66, alinéa 9, du présent règlement, est applicable pour le surplus. (19)
+3 L’article 66, alinéa 9, du présent règlement est applicable pour le surplus. (19)
 Art. 74(19) Liste des entreprises en infraction
 La mise à jour de la liste des entreprises visées à l'article 45, alinéa 3, de la loi est hebdomadaire.
 Art. 75 Amendes administratives
@@ -821,6 +847,7 @@ n.t. : 4, section 2 du chap. II, 10, 11, 12, 13, 15/2, 15/3, 16, 17, 19/1, 19/3,
 du chap. VI, 73 (note), 73/3, 74, 75/6;
 a. : 9, 14, 38/3, 59/1j, 59/1q (d. : 59/1k-p >> 59/1j-o)
 20. n. : 1A; n.t. : 1 (note)
+21. n.t. : rectification selon 7C/1, B 2 05 (69B (note))
 
 15.02.2006 23.02.2006
 30.05.2006 30.05.2006
@@ -844,3 +871,4 @@ a. : 9, 14, 38/3, 59/1j, 59/1q (d. : 59/1k-p >> 59/1j-o)
 24.06.2015 01.07.2015
 
 27.07.2016 03.08.2016
+01.01.2017 01.01.2017
