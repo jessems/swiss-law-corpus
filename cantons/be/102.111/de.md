@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "102.111"
 title: "Verordnung über das Sonderstatut des Berner Juras und über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel"
 lang: "de"
-version: "2013-09-01"
-source: "https://www.lexfind.ch/tolv/130160/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/130166/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23135"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verordnung
 über das Sonderstatut des Berner Juras und über die
 französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel
 (Sonderstatutsverordnung, SStV)
-vom 02.11.2005 (Stand 01.09.2013)
+vom 02.11.2005 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 31 Buchstaben f und g, Artikel 33 Absatz 3 und Artikel 68
@@ -130,8 +130,13 @@ Wird der Finanzrahmen gemäss Artikel 20 SStG 1) in einem Jahr nicht ausgeschöp
 Art. 9 *
 Einreichung der Gesuche und Geschäftsverwaltung
 1
-Die aus dem Berner Jura stammenden Gesuche um Staatsbeiträge aus dem
-Kulturförderungsfonds sind beim Amt für Kultur einzureichen.
+Die Gesuche um Staatsbeiträge aus dem Kulturförderungsfonds an kulturelle
+Tätigkeiten im Berner Jura oder mit besonderem Bezug zum Berner Jura sind
+beim BJR einzureichen, sofern der Beitrag nicht Vorhaben von nationaler, interkantonaler oder gesamtkantonaler Bedeutung dient, mit Ausnahme der interjurassischen Vorhaben. *
+1a
+
+Der BJR bestätigt den Empfang und leitet das Gesuch weiter an das Amt für
+Kultur. *
 2
 
 Das Amt für Kultur registriert und verwaltet die Gesuche und überweist sie gegebenenfalls mit einem Antrag der französischsprachigen Kommission für allgemeine kulturelle Fragen an den BJR.
@@ -140,15 +145,6 @@ Befugnisse des BJR
 1
 Der BJR führt das Verfahren in Zusammenarbeit mit dem Amt für Kultur, das
 Anträge stellen kann, durch.
-2
-
-Übersteigt die Höhe des in Aussicht gestellten Beitrags die Ausgabenbefugnis
-des BJR, leitet er das Geschäft mit einem allfälligen Antrag an das Amt für Kultur weiter. Das Amt für Kultur erstellt die entsprechende Vorlage für die Erziehungsdirektion zu Händen der zuständigen Behörde und nimmt zum Antrag
-des BJR Stellung.
-3
-
-Die Ablehnung von Beitragsgesuchen aus dem Berner Jura wird vom BJR
-verfügt und begründet.
 
 1)
 
@@ -158,6 +154,15 @@ BSG 102.1
 
 4
 
+2
+
+Übersteigt die Höhe des in Aussicht gestellten Beitrags die Ausgabenbefugnis
+des BJR, leitet er das Geschäft mit einem allfälligen Antrag an das Amt für Kultur weiter. Das Amt für Kultur erstellt die entsprechende Vorlage für die Erziehungsdirektion zu Händen der zuständigen Behörde und nimmt zum Antrag
+des BJR Stellung.
+3
+
+Die Ablehnung von Beitragsgesuchen aus dem Berner Jura wird vom BJR
+verfügt und begründet.
 Art. 11
 Finanzielle Verwaltung
 1
@@ -190,12 +195,6 @@ Französischsprachige Kommission für allgemeine kulturelle Fragen und FRAKO
 1
 Die französischsprachige Kommission für allgemeine kulturelle Fragen ist beratendes Organ für den BJR. Sie nimmt in dieser Eigenschaft die in den Artikeln 11 und 12 der Verordnung vom 7. November 2012 über die Organisation
 der kantonalen Kulturförderung und die Kulturkommissionen (OKKV) 2) genannten Aufgaben wahr.3) *
-2
-
-Die Französischsprachige Koordinationskonferenz (FRAKO) koordiniert die
-Beziehungen zwischen den zuständigen Organisationseinheiten und beteiligt
-sich an der administrativen Verwaltung der Geschäfte.
-
 1)
 2)
 3)
@@ -207,6 +206,12 @@ Fassung vom 7. 11. 2012
 5
 
 102.111
+
+2
+
+Die Französischsprachige Koordinationskonferenz (FRAKO) koordiniert die
+Beziehungen zwischen den zuständigen Organisationseinheiten und beteiligt
+sich an der administrativen Verwaltung der Geschäfte.
 
 7 Schulkoordination mit der französischsprachigen Schweiz und
 dem Kanton Jura
@@ -242,13 +247,6 @@ und ständigen Kommissionen der Interkantonalen Erziehungsdirektorenkonferenz de
 Sie nehmen im Hinblick auf die Vor- und Nachbereitung der Sitzungen der
 Konferenzen und ständigen Kommissionen regelmässig Rücksprache mit den
 Delegationen des BJR und des RFB.
-Art. 18
-
-3. Innerhalb der nicht ständigen Kommissionen und der interkantonalen Arbeitsgruppen der EDK/SR+TI
-1
-Die durch den BJR und den RFB bezeichneten Delegationen oder einzelne
-Mitglieder dieser Delegationen bilden zusammen mit den Mitgliedern der FRAKO die Delegation des französischsprachigen Kantonsteils in den nicht ständigen Kommissionen sowie in den interkantonalen Arbeitsgruppen der
-EDK/SR+TI.
 
 1)
 2)
@@ -260,12 +258,20 @@ BSG 102.1
 
 6
 
+Art. 18
+
+3. Innerhalb der nicht ständigen Kommissionen und der interkantonalen Arbeitsgruppen der EDK/SR+TI
+1
+Die durch den BJR und den RFB bezeichneten Delegationen oder einzelne
+Mitglieder dieser Delegationen bilden zusammen mit den Mitgliedern der FRAKO die Delegation des französischsprachigen Kantonsteils in den nicht ständigen Kommissionen sowie in den interkantonalen Arbeitsgruppen der
+EDK/SR+TI.
+
 8 Politische Mitwirkung
 Art. 19
-Gegenstände gemäss Artikel 31 Buchstaben f und g SStG
+Gegenstände gemäss Artikel 31 Buchstaben g und h SStG *
 1
-Die in Artikel 31 Buchstabe f SStG 3) vorgesehene politische Mitwirkung betrifft
-folgende Geschäfte aus den Direktionen und der Staatskanzlei:
+Die in Artikel 31 Buchstabe g SStG1) vorgesehene politische Mitwirkung
+betrifft folgende Geschäfte aus den Direktionen und der Staatskanzlei: *
 a
 
 Entscheidungen, die den Berner Jura besonders betreffen und die für ihn
@@ -277,7 +283,7 @@ c
 Entscheidungen im Zusammenhang mit den gemeinsamen Institutionen
 gemäss Artikel 27 und 28 SStG.
 2
-Die in Artikel 31 Buchstabe g SStG vorgesehene politische Mitwirkung betrifft
+Die in Artikel 31 Buchstabe h SStG vorgesehene politische Mitwirkung betrifft
 die Ernennungsverfügungen für folgende Funktionen: *
 a
 b
@@ -285,13 +291,10 @@ b
 c*
 d*
 e*
-f
+f*
 g
-h
-i*
-k*
 
-3)
+1)
 
 französischsprachige Vizestaatsschreiberin bzw. französischsprachiger
 Vizestaatsschreiber,
@@ -301,15 +304,9 @@ Berner Jura,
 …
 Vorsteherin bzw. Vorsteher oder stellvertretende Vorsteherin bzw. stellvertretender Vorsteher des regionalen Betreibungs- und Konkursamts Berner
 Jura,
-Direktorin bzw. Direktor der Psychiatrischen Dienste Biel-Seeland-Berner
-Jura (PDBBJ),
+…
 Oberingenieurin bzw. Oberingenieur der Dienststelle Berner Jura des
 Oberingenieurkreises III,
-Chefin bzw. Chef der stationierten und der mobilen Polizei des Berner Juras,
-Leiterin oder Leiter der französischsprachigen Verwaltungsstelle des Amts
-für Gemeinden und Raumordnung (AGR),
-Präsidentin oder Präsident der Kindes- und Erwachsenenschutzbehörde
-Berner Jura (KESB Berner Jura),
 
 BSG 102.1
 
@@ -317,10 +314,15 @@ BSG 102.1
 
 102.111
 
-l*
+h
 
-Leiterin oder Leiter der Zweigstelle Berner Jura des Amts für Bevölkerungsschutz, Sport und Militär (BSM),
-m * Leiterin oder Leiter der französischsprachigen Abteilung des Amts für Kultur (AK),
+Chefin bzw. Chef der stationierten und der mobilen Polizei des Berner Juras,
+i * Leiterin oder Leiter der französischsprachigen Verwaltungsstelle des Amts
+für Gemeinden und Raumordnung (AGR),
+k * Präsidentin oder Präsident der Kindes- und Erwachsenenschutzbehörde
+Berner Jura (KESB Berner Jura),
+l * Leiterin oder Leiter der Zweigstelle Berner Jura des Amts für Bevölkerungsschutz, Sport und Militär (BSM),
+m * Beauftragte oder Beauftragter für französischsprachige und zweisprachige Angelegenheiten des Amts für Kultur (AK) und gleichzeitig Kulturbeauftragte oder Kulturbeauftragter des BJR,
 n * Leiterin oder Leiter der französischsprachigen Abteilung des Amts für Kindergarten, Volksschule und Beratung (AKVB),
 o * Leiterin oder Leiter der französischsprachigen Abteilung des Mittelschulund Berufsbildungsamts (MBA),
 p * Leiterin oder Leiter der französischsprachigen Abteilung des Amts für
@@ -336,28 +338,30 @@ Gegenstände gemäss Artikel 46 Absatz 1 SStG
 1
 Die in Artikel 46 Absatz 1 SStG 1) vorgesehene politische Mitwirkung betrifft folgende Geschäfte aus den Direktionen und der Staatskanzlei:
 a
-
-Entscheidungen, die die französischsprachige Bevölkerung des zweisprachigen Amtsbezirks Biel besonders betreffen und die für sie von allgemeiner Tragweite sind oder denen grosse politische Bedeutung zukommt;
 b
-Entscheidungen, die das französischsprachige Personal der Kantonsverwaltung besonders und insgesamt betreffen.
-2
-Die in Artikel 46 Absatz 1 Buchstabe b SStG vorgesehene politische Mitwirkung betrifft die Staatsbeitragsgesuche für kulturelle Tätigkeiten aus dem zweisprachigen Amtsbezirk Biel. *
-3
-
-Die in Artikel 46 Absatz 2 Buchstabe d SStG vorgesehene politische Mitwirkung betrifft die Ernennungsverfügungen für folgende Funktionen:
-a
 
 1)
 
-französischsprachige Vizestaatsschreiberin bzw. französischsprachiger
-Vizestaatsschreiber,
+Entscheidungen, die die französischsprachige Bevölkerung des zweisprachigen Amtsbezirks Biel besonders betreffen und die für sie von allgemeiner Tragweite sind oder denen grosse politische Bedeutung zukommt;
+Entscheidungen, die das französischsprachige Personal der Kantonsverwaltung besonders und insgesamt betreffen.
+
 BSG 102.1
 
 102.111
-b
 
 8
 
+2
+
+Die in Artikel 46 Absatz 1 Buchstabe b SStG vorgesehene politische Mitwirkung betrifft die Staatsbeitragsgesuche für kulturelle Tätigkeiten aus dem zweisprachigen Amtsbezirk Biel. *
+3
+
+Die in Artikel 46 Absatz 1 Buchstabe d SStG vorgesehene politische Mitwirkung betrifft die Ernennungsverfügungen für folgende Funktionen: *
+a
+
+französischsprachige Vizestaatsschreiberin bzw. französischsprachiger
+Vizestaatsschreiber,
+b
 französischsprachige Generalsekretärin bzw. französischsprachiger Generalsekretär oder französischsprachige stellvertretende Generalsekretärin bzw. französischsprachiger stellvertretender Generalsekretär der Erziehungsdirektion,
 c
 Grundbuchverwalterin bzw. Grundbuchverwalter des Grundbuchkreises II,
@@ -368,30 +372,34 @@ Region Seeland-Berner Jura,
 e
 Vorsteherin bzw. Vorsteher oder stellvertretende Vorsteherin bzw. stellvertretender Vorsteher des regionalen Betreibungs- und Konkursamts Berner
 Jura-Seeland,
-f
-Direktorin bzw. Direktor der Psychiatrischen Dienste Biel-Seeland-Berner
-Jura (PDBBJ),
+f* …
 g * Leiterin oder Leiter der französischsprachigen Verwaltungsstelle des Amts
 für Gemeinden und Raumordnung (AGR),
 h * Präsidentin oder Präsident der Kindes- und Erwachsenenschutzbehörde
 Biel/Bienne (KESB Biel/Bienne),
 i * Leiterin oder Leiter der französischsprachigen Verwaltungsstelle des Amts
 für Bevölkerungsschutz, Sport und Militär (BSM),
-k * Leiterin oder Leiter der französischsprachigen Abteilung des Amts für Kultur (AK),
+k * Beauftragte oder Beauftragter für französischsprachige und zweisprachige Angelegenheiten des Amts für Kultur (AK) und gleichzeitig Kulturbeauftragte oder Kulturbeauftragter des BJR,
 l * Leiterin oder Leiter der französischsprachigen Abteilung des Amts für Kindergarten, Volksschule und Beratung (AKVB),
 m * Leiterin oder Leiter der französischsprachigen Abteilung des Mittelschulund Berufsbildungsamts (MBA),
 n * Leiterin oder Leiter der französischsprachigen Abteilung des Amts für
 Hochschulen (AH),
 o * Schulinspektorinnen und Schulinspektoren des regionalen Schulinspektorats Welschbiel-Berner Jura,
-p * Regionalleiterin oder Regionalleiter sowie stellvertretende Regionalleiterin
-oder stellvertretender Regionalleiter des Berufsberatungs- und Informationszentrums der Region Französischsprachiger Kantonsteil (BIZ der Region Französischsprachiger Kantonsteil),
-q * stellvertretende Regierungsstatthalterin oder stellvertretender Regierungsstatthalter des Verwaltungskreises Biel/Bienne, sofern die Regierungsstatthalterin oder der Regierungsstatthalter deutschsprachig ist,
-r * Regionalpfarrerin oder Regionalpfarrer für den evangelisch-reformierten
-Pfarrkreis Jura-Bienne.
 
 9
 
 102.111
+
+p*
+
+Regionalleiterin oder Regionalleiter sowie stellvertretende Regionalleiterin
+oder stellvertretender Regionalleiter des Berufsberatungs- und Informationszentrums der Region Französischsprachiger Kantonsteil (BIZ der Region Französischsprachiger Kantonsteil),
+stellvertretende Regierungsstatthalterin oder stellvertretender Regierungsstatthalter des Verwaltungskreises Biel/Bienne, sofern die Regierungsstatthalterin oder der Regierungsstatthalter deutschsprachig ist,
+Regionalpfarrerin oder Regionalpfarrer für den evangelisch-reformierten
+Pfarrkreis Jura-Bienne.
+
+q*
+r*
 
 Art. 21
 Verfahren
@@ -423,6 +431,17 @@ Artikel 15 und 19 SStG2) gelten nicht für Beitragsgesuche, die vor der vollstä
 Die Finanzrahmen, die dem BJR für das Jahr 2006 zur Verfügung stehen (Art.
 17 und 20 SStG), werden um den Betrag der Beiträge reduziert, die vor der
 vollständigen Einsetzung des BJR bewilligt worden sind.
+
+1)
+2)
+
+BSG 151.211.1
+BSG 102.1
+
+102.111
+
+10
+
 Art. 23
 Änderung von Erlassen
 1
@@ -430,34 +449,18 @@ Folgende Erlasse werden geändert:
 1.
 2.
 3.
-
-1)
-2)
-3)
-4)
-5)
-
-Verordnung vom 10. Dezember 1980 über die politischen Rechte (VPR) 3):
-Verordnung vom 18. Oktober 1995 über die Organisation und die Aufgaben der Staatskanzlei (Organisationsverordnung STA, OrV STA)4):
-Verordnung vom 27. November 1995 über die Organisation und die Aufgaben der Erziehungsdirektion (Organisationsverordnung ERZ, OrV
-ERZ)5):
-BSG 151.211.1
-BSG 102.1
-Aufgehoben durch V vom 4. 9. 2013 über die politischen Rechte, BSG 141.112
-BSG 152.211
-BSG 152.221.181
-
-102.111
 4.
 5.
 6.
 
-10
-
+Verordnung vom 10. Dezember 1980 über die politischen Rechte (VPR) 1):
+Verordnung vom 18. Oktober 1995 über die Organisation und die Aufgaben der Staatskanzlei (Organisationsverordnung STA, OrV STA)2):
+Verordnung vom 27. November 1995 über die Organisation und die Aufgaben der Erziehungsdirektion (Organisationsverordnung ERZ, OrV
+ERZ)3):
 Verordnung vom 7. Oktober 1998 über die kulturellen Kommissionen
-(VKK)1):
-Sportfondsverordnung vom 29. Oktober 20032):
-Lotterieverordnung (LV) vom 20. Oktober 20043):
+(VKK)4):
+Sportfondsverordnung vom 29. Oktober 20035):
+Lotterieverordnung (LV) vom 20. Oktober 20046):
 
 Art. 24
 Aufhebung eines Erlasses
@@ -475,11 +478,17 @@ Bern, 2. November 2005
 1)
 2)
 3)
+4)
+5)
+6)
 
 Im Namen des Regierungsrates
 Der Präsident: Annoni
 Der Staatsschreiber: Nuspliger
 
+Aufgehoben durch V vom 4. 9. 2013 über die politischen Rechte, BSG 141.112
+BSG 152.211
+BSG 152.221.181
 Aufgehoben, jetzt Kantonale Kulturförderungsverordnung vom 13. 11. 2013; BSG 423.411.1
 Aufgehoben durch Sportfondsverordnung vom 24. 3. 2010; BSG 437.63
 BSG 935.520
@@ -523,6 +532,15 @@ Beschluss
 03.07.2013
 03.07.2013
 03.07.2013
+26.10.2016
+26.10.2016
+21.12.2016
+21.12.2016
+21.12.2016
+21.12.2016
+21.12.2016
+21.12.2016
+21.12.2016
 
 Inkrafttreten
 01.01.2005
@@ -558,6 +576,15 @@ Inkrafttreten
 01.09.2013
 01.09.2013
 01.09.2013
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Element
 Erlass
@@ -593,6 +620,15 @@ Art. 20 Abs. 3, o
 Art. 20 Abs. 3, p
 Art. 20 Abs. 3, q
 Art. 20 Abs. 3, r
+Art. 19 Abs. 2, f
+Art. 20 Abs. 3, f
+Art. 9 Abs. 1
+Art. 9 Abs. 1a
+Art. 19
+Art. 19 Abs. 1
+Art. 19 Abs. 2
+Art. 19 Abs. 2, m
+Art. 20 Abs. 3
 
 Änderung
 Erstfassung
@@ -628,6 +664,15 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 05-130
@@ -657,6 +702,257 @@ BAG-Fundstelle
 13-62
 13-62
 13-62
+13-62
+13-62
+13-62
+13-62
+13-62
+13-62
+16-070
+16-070
+17-002
+17-002
+17-002
+17-002
+17-002
+17-002
+17-002
+
+102.111
+Beschluss
+21.12.2016
+
+12
+Inkrafttreten
+01.01.2017
+
+Element
+Art. 20 Abs. 3, k
+
+Änderung
+geändert
+
+BAG-Fundstelle
+17-002
+
+13
+
+102.111
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Titel 4
+Art. 9
+Art. 9 Abs. 1
+Art. 9 Abs. 1a
+Titel 5
+Art. 12
+Art. 14 Abs. 1
+Art. 19
+Art. 19 Abs. 1
+Art. 19 Abs. 2
+Art. 19 Abs. 2
+Art. 19 Abs. 2, c
+Art. 19 Abs. 2, d
+Art. 19 Abs. 2, e
+Art. 19 Abs. 2, f
+Art. 19 Abs. 2, i
+Art. 19 Abs. 2, k
+Art. 19 Abs. 2, l
+Art. 19 Abs. 2, m
+Art. 19 Abs. 2, m
+Art. 19 Abs. 2, n
+Art. 19 Abs. 2, o
+Art. 19 Abs. 2, p
+Art. 19 Abs. 2, q
+Art. 19 Abs. 2, r
+Art. 19 Abs. 2, s
+Art. 19 Abs. 2, t
+Art. 20 Abs. 2
+Art. 20 Abs. 3
+Art. 20 Abs. 3, f
+Art. 20 Abs. 3, g
+Art. 20 Abs. 3, h
+Art. 20 Abs. 3, i
+Art. 20 Abs. 3, k
+Art. 20 Abs. 3, k
+Art. 20 Abs. 3, l
+Art. 20 Abs. 3, m
+Art. 20 Abs. 3, n
+Art. 20 Abs. 3, o
+Art. 20 Abs. 3, p
+Art. 20 Abs. 3, q
+
+Beschluss
+02.11.2005
+07.11.2012
+07.11.2012
+21.12.2016
+21.12.2016
+07.11.2012
+07.11.2012
+07.11.2012
+21.12.2016
+21.12.2016
+03.07.2013
+21.12.2016
+14.10.2009
+14.10.2009
+14.10.2009
+26.10.2016
+03.07.2013
+03.07.2013
+03.07.2013
+03.07.2013
+21.12.2016
+03.07.2013
+03.07.2013
+03.07.2013
+03.07.2013
+03.07.2013
+03.07.2013
+03.07.2013
+07.11.2012
+21.12.2016
+26.10.2016
+03.07.2013
+03.07.2013
+03.07.2013
+03.07.2013
+21.12.2016
+03.07.2013
+03.07.2013
+03.07.2013
+03.07.2013
+03.07.2013
+03.07.2013
+
+Inkrafttreten
+01.01.2005
+01.01.2013
+01.01.2013
+01.01.2017
+01.01.2017
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2017
+01.01.2017
+01.09.2013
+01.01.2017
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2017
+01.09.2013
+01.09.2013
+01.09.2013
+01.09.2013
+01.01.2017
+01.09.2013
+01.09.2013
+01.09.2013
+01.09.2013
+01.09.2013
+01.09.2013
+01.09.2013
+01.01.2013
+01.01.2017
+01.01.2017
+01.09.2013
+01.09.2013
+01.09.2013
+01.09.2013
+01.01.2017
+01.09.2013
+01.09.2013
+01.09.2013
+01.09.2013
+01.09.2013
+01.09.2013
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+05-130
+12-105
+12-105
+17-002
+17-002
+12-105
+12-105
+12-105
+17-002
+17-002
+13-62
+17-002
+09-119
+09-119
+09-119
+16-070
+13-62
+13-62
+13-62
+13-62
+17-002
+13-62
+13-62
+13-62
+13-62
+13-62
+13-62
+13-62
+12-105
+17-002
+16-070
+13-62
+13-62
+13-62
+13-62
+17-002
 13-62
 13-62
 13-62
@@ -665,181 +961,18 @@ BAG-Fundstelle
 13-62
 
 102.111
-
-12
-
-Änderungstabelle - nach Artikel
 Element
-Erlass
-Titel 4
-Art. 9
-Titel 5
-Art. 12
-Art. 14 Abs. 1
-Art. 19 Abs. 2
-Art. 19 Abs. 2, c
-Art. 19 Abs. 2, d
-Art. 19 Abs. 2, e
-Art. 19 Abs. 2, i
-Art. 19 Abs. 2, k
-Art. 19 Abs. 2, l
-Art. 19 Abs. 2, m
-Art. 19 Abs. 2, n
-Art. 19 Abs. 2, o
-Art. 19 Abs. 2, p
-Art. 19 Abs. 2, q
-Art. 19 Abs. 2, r
-Art. 19 Abs. 2, s
-Art. 19 Abs. 2, t
-Art. 20 Abs. 2
-Art. 20 Abs. 3, g
-Art. 20 Abs. 3, h
-Art. 20 Abs. 3, i
-Art. 20 Abs. 3, k
-Art. 20 Abs. 3, l
-Art. 20 Abs. 3, m
-Art. 20 Abs. 3, n
-Art. 20 Abs. 3, o
-Art. 20 Abs. 3, p
-Art. 20 Abs. 3, q
 Art. 20 Abs. 3, r
 
+14
 Beschluss
-02.11.2005
-07.11.2012
-07.11.2012
-07.11.2012
-07.11.2012
-07.11.2012
-03.07.2013
-14.10.2009
-14.10.2009
-14.10.2009
-03.07.2013
-03.07.2013
-03.07.2013
-03.07.2013
-03.07.2013
-03.07.2013
-03.07.2013
-03.07.2013
-03.07.2013
-03.07.2013
-03.07.2013
-07.11.2012
-03.07.2013
-03.07.2013
-03.07.2013
-03.07.2013
-03.07.2013
-03.07.2013
-03.07.2013
-03.07.2013
-03.07.2013
-03.07.2013
 03.07.2013
 
 Inkrafttreten
-01.01.2005
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.09.2013
-01.01.2010
-01.01.2010
-01.01.2010
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.01.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
 01.09.2013
 
 Änderung
-Erstfassung
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 eingefügt
 
 BAG-Fundstelle
-05-130
-12-105
-12-105
-12-105
-12-105
-12-105
-13-62
-09-119
-09-119
-09-119
-13-62
-13-62
-13-62
-13-62
-13-62
-13-62
-13-62
-13-62
-13-62
-13-62
-13-62
-12-105
-13-62
-13-62
-13-62
-13-62
-13-62
-13-62
-13-62
-13-62
-13-62
-13-62
 13-62
