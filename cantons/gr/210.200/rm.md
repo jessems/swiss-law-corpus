@@ -3,20 +3,21 @@ jurisdiction: "GR"
 number: "210.200"
 title: "Einführungsgesetz zum Schweizerischen Obligationenrecht"
 lang: "rm"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/49251/rm"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/242141/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9292"
 format: "pdf"
 ---
 
 210.200
 
-Lescha introductiva tar il dretg d'obligaziuns svizzer 1)
-dals 20-10-2004 (versiun dals 01-01-2016)
+Lescha introductiva tar il dretg d'obligaziuns svizzer1) *
+(LItDO)
+dals 20-10-2004 (versiun dals 01-01-2017)
 
 Il cussegl grond dal chantun Grischun,
 sa basond sin l'art. 31 da la constituziun chantunala2),
-suenter avair gì invista da la missiva da la regenza dals 29 da zercladur 2004 3),
+suenter avair gì invista da la missiva da la regenza dals 29 da zercladur 20043),
 concluda:
 
 1. Disposiziuns generalas
@@ -37,13 +38,6 @@ Art. 3 *
 
 …
 
-Art. 4
-Publicaziuns
-1
-Las publicaziuns, las communicaziuns publicas, ils appels ed ils cloms publics
-ch'èn previs en il dretg d'obligaziuns succedan – premess che quai na saja betg
-prescrit autramain tras la lescha u tras in'ordinaziun dal cussegl grond – en il fegl
-uffizial dal chantun Grischun.
 1)
 2)
 3)
@@ -61,8 +55,14 @@ DG 320.100
 1
 
 210.200
+Art. 4
+Publicaziuns
+1
+Las publicaziuns, las communicaziuns publicas, ils appels ed ils cloms publics
+ch'èn previs en il dretg d'obligaziuns succedan – premess che quai na saja betg
+prescrit autramain tras la lescha u tras in'ordinaziun dal cussegl grond – en il fegl
+uffizial dal chantun Grischun.
 2
-
 Resalvadas restan l'autorisaziun da l'autoritad cumpetenta per autras publicaziuns
 adattadas sco er las publicaziuns en il fegl uffizial svizzer da commerzi ch'èn
 prescrittas en il dretg d'obligaziuns.
@@ -71,11 +71,12 @@ prescrittas en il dretg d'obligaziuns.
 Art. 5
 Garanzia tar il commerzi da muvel
 1
-La cumpetenza per manar la procedura preliminara ha la presidenta u il president
-da la dretgira districtuala, en il circul d'uffizi da la quala u dal qual sa chatta l'animal.
+La cumpetenza per manar la procedura preliminara ha la derschadra singula u il
+derschader singul da la dretgira regiunala, en il circul d'uffizi da la quala u dal qual
+sa chatta l'animal. *
 2
 Dal rest sa drizza la procedura tenor las prescripziuns da la confederaziun, tenor il
-cudesch da procedura civila1) e tenor la legislaziun introductiva chantunala2). *
+cudesch da procedura civila6) e tenor la legislaziun introductiva chantunala7). *
 Art. 6 *
 
 Ingiant public
@@ -102,7 +103,18 @@ cundiziuns d'ingiant, avant che cumenzar l'ingiant.
 2
 Durant l'ingiant duai mintgina e mintgin pudair prender invista da las cundiziuns
 d'ingiant.
+
+6)
+7)
+
+2
+
+CS 272
+DG 320.100
+
+210.200
 3
+
 En cas d'in ingiant d'in bain immobigliar è la regiun cumpetenta per communitgar
 l'agiudicaziun a l'administratura u a l'administratur dal register funsil
 (art. 235 al. 2). *
@@ -112,15 +124,6 @@ Art. 6c *
 Davart l'ingiant sto vegnir fatg in protocol. En quel sto vegnir inditgà:
 1.
 l'adempliment da las formalitads legalas;
-1)
-2)
-
-2
-
-CS 272
-DG 320.100
-
-210.200
 2.
 l'object da vendita;
 3.
@@ -143,7 +146,7 @@ Art. 6d *
 La regenza po relaschar ina tariffa da custs per ordinar e per realisar ils ingiants
 publics.
 2
-Las disposiziuns spezialas dal dretg federal davart il commerzi ambulant 1) restan
+Las disposiziuns spezialas dal dretg federal davart il commerzi ambulant 8) restan
 resalvadas.
 Art. 7
 Donaziun
@@ -163,7 +166,16 @@ Locaziun e fittanza
 1
 L'autoritad da mediaziun è il post da deposit per tschains da locaziun en il senn dal
 dretg federal.
+
+8)
+
+CS 943.1
+
+3
+
+210.200
 2
+
 Il departament approvescha ils formulars per la desditga da locals d'abitar e da
 fatschenta sco er per augments dal tschains da locaziun e per autras midadas
 unilateralas dal contract tras la locatura u tras il locatur. El metta a disposiziun ils
@@ -175,14 +187,6 @@ copia da la cunvegna dal tschains da locaziun sco formular giuridicamain suffizi
 A norma dal dretg federal communitgeschan las dretgiras a la confederaziun
 sentenzias davart tschains da locaziun contestads e davart autras pretensiuns da la
 locatura u dal locatur.
-
-1)
-
-CS 943.1
-
-3
-
-210.200
 Art. 9
 Contract collectiv da lavur
 1
@@ -223,6 +227,9 @@ Register da commerzi
 1. organisaziun
 1
 Per il chantun Grischun vegn manà in register da commerzi.
+4
+
+210.200
 Art. 14b *
 2. surveglianza e meds legals
 1
@@ -230,15 +237,7 @@ Il departament è l'instanza da surveglianza.
 2
 Cunter las decisiuns da l'uffizi ch'è incumbensà cun l'administraziun dal register da
 commerzi poi vegnir fatg appellaziun tar la dretgira chantunala en il senn dal
-cudesch da procedura civila1). *
-
-1)
-
-4
-
-CS 272
-
-210.200
+cudesch da procedura civila9). *
 Art. 14c *
 3. publicaziuns
 1
@@ -255,9 +254,9 @@ necessarias.
 Art. 14e *
 5. reinscripziun
 1
-La presidenta u il president da la dretgira districtuala decida en la procedura da la
-giurisdicziun voluntara, sch'ina unitad giuridica extinguida duai vegnir reinscritta en
-il register da commerzi.
+La derschadra singula u il derschader singul da la dretgira regiunala decida en la
+procedura da la giurisdicziun voluntara, sch'ina unitad giuridica extinguida duai
+vegnir reinscritta en il register da commerzi. *
 2
 …*
 Art. 14f *
@@ -280,16 +279,24 @@ Art. 15
 Referendum, entrada en vigur
 1
 Questa lescha è suttamessa al referendum facultativ.
-2
-La regenza fixescha il termin da l'entrada en vigur 1) da questa lescha.
+9)
 
-1)
+CS 272
+
+5
+
+210.200
+2
+
+La regenza fixescha il termin da l'entrada en vigur10) da questa lescha.
+
+10)
+
+6
 
 Il termin da referendum è scadì ils 26 da schaner 2005. Entaifer quest termin n'èn vegnids
 inoltrads nagins referendums. Messa en vigur retroactivamain cun CR dal 1. da favrer 2005
 per il 1. da schaner 2005.
-
-5
 
 210.200
 
@@ -319,8 +326,9 @@ Conclus
 13-01-2015
 13-01-2015
 13-01-2015
-
-6
+02-02-2016
+02-02-2016
+02-02-2016
 
 Entrada en vigur
 01-01-2005
@@ -347,6 +355,9 @@ Entrada en vigur
 01-01-2016
 01-01-2016
 01-01-2016
+01-01-2017
+01-01-2017
+01-01-2017
 
 Element
 relasch
@@ -373,6 +384,9 @@ Art. 6b al. 3
 Art. 6c al. 3
 Art. 7 al. 1, 2.
 Art. 7 al. 1, 3.
+titel dal relasch
+Art. 5 al. 1
+Art. 14e al. 1
 
 Modificaziun
 emprima versiun
@@ -399,6 +413,9 @@ midada
 midada
 midada
 midada
+midada
+midada
+midada
 
 Publicaziun en la CUL
 2010, 2488
@@ -418,15 +435,22 @@ Publicaziun en la CUL
 2015-005
 2015-005
 2015-005
+2016-001
+2016-001
+2016-001
+
+7
 
 210.200
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+titel dal relasch
 Art. 1
 Art. 2
 Art. 3
+Art. 5 al. 1
 Art. 5 al. 2
 Art. 6
 Art. 6 al. 1
@@ -445,14 +469,19 @@ Art. 14b al. 2
 Art. 14c
 Art. 14d
 Art. 14e
+Art. 14e al. 1
 Art. 14e al. 2
 Art. 14f
 
+8
+
 Conclus
 20-10-2004
+02-02-2016
 16-06-2010
 16-06-2010
 16-06-2010
+02-02-2016
 16-06-2010
 16-06-2010
 13-01-2015
@@ -471,14 +500,17 @@ Conclus
 16-02-2010
 16-02-2010
 16-02-2010
+02-02-2016
 16-06-2010
 16-06-2010
 
 Entrada en vigur
 01-01-2005
+01-01-2017
 01-01-2011
 01-01-2011
 01-01-2011
+01-01-2017
 01-01-2011
 01-01-2011
 01-01-2016
@@ -497,39 +529,45 @@ Entrada en vigur
 01-09-2010
 01-09-2010
 01-09-2010
+01-01-2017
 01-01-2011
 01-01-2011
 
 Modificaziun
 emprima versiun
+midada
 revisiun totala
 aboliziun
 aboliziun
 midada
-revisiun totala
-midada
-integraziun
-integraziun
-midada
-integraziun
-midada
-integraziun
-midada
 midada
 revisiun totala
+midada
+integraziun
+integraziun
+midada
+integraziun
+midada
+integraziun
+midada
+midada
+revisiun totala
 integraziun
 integraziun
 midada
 integraziun
 integraziun
 integraziun
+midada
 aboliziun
 integraziun
 
 Publicaziun en la CUL
+2016-001
 2010, 2488
 2010, 2488
 2010, 2488
+2016-001
 2010, 2488
 2010, 2488
 2015-005
@@ -542,7 +580,6 @@ Publicaziun en la CUL
 2015-005
 2015-005
 2010, 2488
+2016-001
 2010, 2488
 2010, 2488
-
-7
