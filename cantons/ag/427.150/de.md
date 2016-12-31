@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "427.150"
 title: "Interkantonale Vereinbarung über den schweizerischen Hochschulbereich"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/6423/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/244082/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1716"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Interkantonale Vereinbarung
 über den schweizerischen Hochschulbereich
 (Hochschulkonkordat)
-Vom 20. Juni 2013 (Stand 1. Januar 2015)
+Vom 20. Juni 2013 (Stand 1. Januar 2017)
 
 Die Schweizerische Konferenz der kantonalen Erziehungsdirektoren (EDK),
 gestützt auf Artikel 63a Absätze 3 und 4 der Schweizerischen Bundesverfassung
@@ -42,14 +42,13 @@ Bundesgesetz über die Förderung der Hochschulen und die Koordination im schwei
 30. September 2011 (SR 414.20)
 
 * Änderungstabellen am Schluss des Erlasses
-AGS 2015/1-2
 
 1
 
 427.150
 Art. 2 Vereinbarungskantone
 1
-Die Vereinbarungskantone sind Mitglieder der Schweizerischen Hochschulkonferenz und auf diese Weise gemeinsam mit dem Bund an der Koordination im Hoch schulbereich beteiligt.
+Die Vereinbarungskantone sind Mitglieder der Schweizerischen Hochschulkonferenz und auf diese Weise gemeinsam mit dem Bund an der Koordination im Hochschulbereich beteiligt.
 2
 Sie sind Hochschulkantone, sofern sie Träger einer anerkannten Hochschule oder
 einer Institution gemäss Artikel 3 Buchstabe d sind.
@@ -67,16 +66,17 @@ von den Kantonen geführte Institutionen der Hochschullehre im Bereich der
 Grundausbildung, die vom Bund als beitragsberechtigt anerkannt sind.
 Art. 4 Zusammenarbeit mit dem Bund
 1
-Die Vereinbarungskantone schliessen mit dem Bund zur Erfüllung der gemeinsa men Aufgaben eine Zusammenarbeitsvereinbarung gemäss Artikel 6 HFKG ab.
+Die Vereinbarungskantone schliessen mit dem Bund zur Erfüllung der gemeinsamen Aufgaben eine Zusammenarbeitsvereinbarung gemäss Artikel 6 HFKG ab.
 2
 Die Konferenz der Vereinbarungskantone kann zur Erreichung des in Artikel 1 umschriebenen Zwecks mit dem Bund weitere Vollzugsvereinbarungen abschliessen.
 3
-Wird die Zusammenarbeitsvereinbarung nicht abgeschlossen oder aufgehoben, ergreifen die Vereinbarungskantone die nötigen Massnahmen, um die Koordination ihrer Hochschulpolitik zu gewährleisten.
+Wird die Zusammenarbeitsvereinbarung nicht abgeschlossen oder aufgehoben, ergreifen die Vereinbarungskantone die nötigen Massnahmen, um die Koordination
+ihrer Hochschulpolitik zu gewährleisten.
 
 2. Gemeinsame Organe
 Art. 5 Grundsatz
 1
-Die Vereinbarungskantone und der Bund schaffen mit der Zusammenarbeitsvereinbarung die im HFKG definierten Organe zur gemeinsamen Koordination im schwei zerischen Hochschulbereich.
+Die Vereinbarungskantone und der Bund schaffen mit der Zusammenarbeitsvereinbarung die im HFKG definierten Organe zur gemeinsamen Koordination im schweizerischen Hochschulbereich.
 2
 Die Schweizerische Hochschulkonferenz ist das gemeinsame Organ von Bund und
 Kantonen.
@@ -116,15 +116,13 @@ Art. 7 Gewichtung der Stimmen bei Beschlüssen des Hochschulrats
 Für die Gewichtung der Stimmen bei Beschlüssen des Hochschulrats gemäss Artikel 17 HFKG erhält jede kantonale Vertretung im Hochschulrat eine Anzahl Punkte
 proportional zur Anzahl immatrikulierter Studierender, die auf dem Gebiet des
 Kantons an den kantonalen Hochschulen und an interkantonalen Hochschulen oder
-deren Teilschulen studieren. Die Mitglieder des Hochschulrats erhalten im Minimum
-einen Punkt. Die Zuteilung der Punkte ist im Anhang dargestellt.
+deren Teilschulen studieren. Die Mitglieder des Hochschulrats erhalten im Minimum einen Punkt. Die Zuteilung der Punkte ist im Anhang dargestellt.
 Art. 8 Finanzierung der gemeinsamen Organe
 1
 Die Vereinbarungskantone beteiligen sich zu höchstens 50 Prozent an den Kosten
 der Schweizerischen Hochschulkonferenz gemäss Artikel 9 Absatz 2 HFKG.
 2
-Der Beitrag gemäss Absatz 1 wird von den Vereinbarungskantonen nach folgendem
-Verteilschlüssel getragen:
+Der Beitrag gemäss Absatz 1 wird von den Vereinbarungskantonen nach folgendem Verteilschlüssel getragen:
 a)
 eine Hälfte entsprechend ihrer Einwohnerzahl;
 b)
@@ -154,12 +152,12 @@ Art. 9 Zusammensetzung und Organisation
 Die Konferenz der Vereinbarungskantone setzt sich aus den Erziehungsdirektoren
 und Erziehungsdirektorinnen der Kantone zusammen, die der Vereinbarung beigetreten sind. Sie konstituiert sich selbst.
 2
-Sie fasst ihre Beschlüsse mit der Mehrheit von zwei Dritteln der anwesenden Mit glieder.
+Sie fasst ihre Beschlüsse mit der Mehrheit von zwei Dritteln der anwesenden Mitglieder.
 Art. 10 Aufgaben und Kompetenzen
 1
 Die Konferenz der Vereinbarungskantone ist verantwortlich für den Vollzug der
 Vereinbarung. Insbesondere ist sie zuständig für den Abschluss von Vereinbarungen
-gemäss Artikel 4 Absatz 1 und 2, für den Entscheid über Massnahmen gemäss Arti kel 4 Absatz 3 und alle zwei Jahre für die Festlegung der Punkte für die Stimmengewichtung im Hochschulrat gemäss Artikel 7.
+gemäss Artikel 4 Absatz 1 und 2, für den Entscheid über Massnahmen gemäss Artikel 4 Absatz 3 und alle zwei Jahre für die Festlegung der Punkte für die Stimmengewichtung im Hochschulrat gemäss Artikel 7.
 2
 Sie schlägt der Plenarversammlung der Schweizerischen Hochschulkonferenz zwei
 Erziehungsdirektorinnen oder Erziehungsdirektoren zur Wahl als Vizepräsidentin
@@ -168,15 +166,15 @@ oder als Vizepräsidenten vor.
 4. Interkantonale Finanzierung der Hochschulen
 Art. 11 Interkantonale Hochschulbeiträge
 1
-Die interkantonalen Hochschulbeiträge werden auf der Grundlage der Interkantonalen Universitätsvereinbarung (IUV) vom 20. Februar 1997 1) und der Interkantonalen Fachhochschulvereinbarung (FHV) vom 12. Juli 2003 2) ausgerichtet.
+Die interkantonalen Hochschulbeiträge werden auf der Grundlage der Interkantonalen Universitätsvereinbarung (IUV) vom 20. Februar 1997 2) und der Interkantonalen Fachhochschulvereinbarung (FHV) vom 12. Juli 2003 3) ausgerichtet.
 
 5. Titelschutz
 Art. 12 Bezeichnungs- und Titelschutz
 1
 Der Schutz der Hochschulbezeichnungen richtet sich nach Artikel 62 HFKG.
 
-1)
 2)
+3)
 
 4
 
@@ -207,18 +205,17 @@ Massgabe der Einwohnerzahl unter den Vereinbarungskantonen verteilt.
 Art. 14 Streitbeilegung
 1
 Auf Streitigkeiten, die sich aus dem vorliegenden Hochschulkonkordat ergeben,
-wird das Streitbeilegungsverfahren gemäss der Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich (IRV) vom 24. Juni 2005 1) angewendet.
+wird das Streitbeilegungsverfahren gemäss der Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich (IRV) vom 24. Juni 2005 4) angewendet.
 2
-Kann die Streitigkeit nicht beigelegt werden, entscheidet auf Klage hin das Bun desgericht gemäss Artikel 120 Absatz 1 Buchstabe b des Bundesgerichtsgesetzes 2).
+Kann die Streitigkeit nicht beigelegt werden, entscheidet auf Klage hin das Bundesgericht gemäss Artikel 120 Absatz 1 Buchstabe b des Bundesgerichtsgesetzes 5).
 Art. 15 Beitritt
 1
-Der Beitritt zu dieser Vereinbarung wird dem Vorstand der Schweizerischen Konfe renz der kantonalen Erziehungsdirektoren gegenüber erklärt.
+Der Beitritt zu dieser Vereinbarung wird dem Vorstand der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren gegenüber erklärt.
 Art. 16 Austritt
 1
-Der Austritt aus der Vereinbarung muss dem Vorstand der Schweizerischen Konfe renz der kantonalen Erziehungsdirektoren gegenüber erklärt werden. Er tritt auf
-Ende des dritten Kalenderjahres, das der Austrittserklärung folgt, in Kraft.
-1)
-2)
+Der Austritt aus der Vereinbarung muss dem Vorstand der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren gegenüber erklärt werden. Er tritt auf Ende des dritten Kalenderjahres, das der Austrittserklärung folgt, in Kraft.
+4)
+5)
 
 SAR 615.010
 Bundesgesetz über das Bundesgericht vom 17. Juni 2005 (Bundesgerichtsgesetz, BGG);
@@ -256,14 +253,64 @@ Beitritt erklärt.
 6
 
 427.150
-Anhang 1 (Stand 1. Januar 2015)
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+20.06.2013
+23.06.2016
+
+Inkrafttreten
+01.01.2015
+01.01.2017
+
+Element
+Erlass
+Anhang 1
+
+Änderung
+Erstfassung
+Inhalt geändert
+
+AGS Fundstelle
+2015/1-02
+2017/4-02
+
+7
+
+427.150
+
+Änderungstabelle - Nach Paragraph
+Element
+Erlass
+Anhang 1
+
+8
+
+Beschluss
+20.06.2013
+23.06.2016
+
+Inkrafttreten
+01.01.2015
+01.01.2017
+
+Änderung
+Erstfassung
+Inhalt geändert
+
+AGS Fundstelle
+2015/1-02
+2017/4-02
+
+427.150
+Anhang 1 (Stand 1. Januar 2017)
 Vertretung im Hochschulrat gemäss Artikel 6 und Zuordnung von Punkten bei der
 Gewichtung der Stimmen bei Beschlüssen des Hochschulrats gemäss Artikel 7
 Die Berechnung der Punkte erfolgt alle zwei Jahre aufgrund der Durchschnittswerte
 der vorangehenden Jahre. Die Konferenz der Vereinbarungskantone veröffentlicht
 die jeweils aktuelle Zuteilung in diesem Anhang zur Vereinbarung. Die nachstehend
 aufgelisteten Punkte basieren auf dem Durchschnitt der Studierendenzahlen
-2010/2011 und 2011/2012 (Quelle: Bundesamt für Statistik) sowie auf den Angaben
+2014/2015 und 2015/2016 (Quelle: Bundesamt für Statistik) sowie auf den Angaben
 der Kantone.
 Vertretung im Hochschulrat und Punkteverteilung
 1. Vertretung der Universitätskantone im Hochschulrat
@@ -282,45 +329,54 @@ Nordwestschweiz im Kanton Basel-Stadt
 Freiburg: Universität Freiburg, Pädagogische Hochschule Freiburg,
 Standorte der Haute école spécialisée de Suisse occidentale im Kanton
 Freiburg
-St. Gallen: Universität St. Gallen, Pädagogische Hochschule des
-Kantons St. Gallen, Standorte der Fachhochschule Ostschweiz im
-Kanton St. Gallen
+St. Gallen: Universität St. Gallen, Pädagogische Hochschule St. Gallen,
+Schweizer Hochschule für Logopädie Rorschach, Standorte der
+Fachhochschule Ostschweiz im Kanton St. Gallen
 Luzern: Universität Luzern, Standorte der Fachhochschule
 Zentralschweiz (Hochschule Luzern) im Kanton Luzern, Pädagogische
-Hochschule Luzern (ab 2013)
+Hochschule Luzern
 
 1
 
-Punkte
-42
+2
+
+Punkte 2
+45
+24
+
 22
-19
-18
-15
+
+20
+16
+13
+
+13
+
 11
-11
-9
 
 Anhang zur Interkantonalen Vereinbarung über den schweizerischen Hochschulbereich
 (Hochschulkonkordat) vom 20. Juni 2013 (SAR 427.150)
+Beschluss der Konferenz der Vereinbarungskantone vom 23. Juni 2016; Inkrafttreten am
+1. Januar 2017
 
 1
 
 427.150
-Neuenburg: Universität Neuenburg, Standorte der Haute école spécialisée de Suisse occidentale im Kanton Neuenburg, Standorte der Haute
-école pédagogique BEJUNE im Kanton Neuenburg
-Tessin: Universität Tessin, Scuola universitaria professionale della
-Svizzera italiana
+Tessin: Universität der italienischen Schweiz, Scuola universitaria
+professionale della Svizzera italiana
+Neuenburg: Universität Neuenburg, Standorte der Haute école
+spécialisée de Suisse occidentale im Kanton Neuenburg, Standorte der
+Haute école pédagogique BEJUNE im Kanton Neuenburg
 
-6
+7
 6
 
 2. Weitere Vertretungen im Hochschulrat gemäss Artikel 6 Absatz 3
 Gemäss Artikel 6 Absatz 3 wählt die Konferenz der Vereinbarungskantone jeweils
 auf vier Jahre jene vier weiteren Trägerkantone, die im Hochschulrat Einsitz
-nehmen. Basierend auf dieser Bestimmung können die Erziehungsdirektorinnen und
-Erziehungsdirektoren der Träger folgender Hochschulen in den Hochschulrat
-gewählt werden:
+nehmen. Basierend auf dieser Bestimmung können die Mitträgerkantone der unter
+Punkt 1 genannten Hochschulen und die Trägerkantone folgender Hochschulen in
+den Hochschulrat gewählt werden:
 •
 •
 •
@@ -336,8 +392,8 @@ Pädagogische Hochschule Wallis
 Pädagogische Hochschule Graubünden
 Pädagogische Hochschule Thurgau
 Pädagogische Hochschule Schaffhausen
-Pädagogische Hochschule Schwyz (ab 2013)
-Pädagogische Hochschule Zug (ab 2013)
+Pädagogische Hochschule Schwyz
+Pädagogische Hochschule Zug
 Standorte der Haute école pédagogique BEJUNE im Kanton Jura
 Standorte der Fachhochschule Nordwestschweiz in den Kantonen Aargau,
 Basel-Landschaft, Solothurn
@@ -346,7 +402,7 @@ Wallis und Jura
 Standorte der Fachhochschule Ostschweiz im Kanton Graubünden
 
 Die Zahl der Studierenden sämtlicher Hochschulen entspricht einem Total von
-170 Punkten. Davon entfallen elf Punkte auf die unter Ziffer 2 des Anhangs
+193 Punkten. Davon entfallen 16 Punkte auf die unter Ziffer 2 des Anhangs
 aufgeführten Hochschulen.
 
 2
