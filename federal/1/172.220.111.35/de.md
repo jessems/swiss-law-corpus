@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/154"
 title: "Verordnung vom 20. Februar 2013 über die Pensionierung von Angehörigen der besonderen Personalkategorien (VPABP)"
 short: "VPABP"
 lang: "de"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/154/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-154-20130701-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/154/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-154-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ der besonderen Personalkategorien
 172.220.111.35
 
 (VPABP)
-vom 20. Februar 2013 (Stand am 1. Juli 2013)
+vom 20. Februar 2013 (Stand am 1. Januar 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 37 des Bundespersonalgesetzes vom 24. März 20001 (BPG),
@@ -376,10 +376,28 @@ Pensionierung nach dem geltenden Recht verlangen. Hauptamtlichen höheren Stabso
 3 Die Angestellten nach den Absätzen 1 und 2, die nach dem bisherigen Recht
 
 pensioniert werden, erhalten keine zusätzlichen Beiträge des Arbeitgebers.
+Art. 8a22
+
+Übergangsbestimmung zur Rückerstattung von bezahlten
+AHV-Beiträgen
+
+1 Angehörigen des Berufsmilitärs und des Grenzwachtkorps nach Artikel 8 Absatz 1
+
+Buchstabe a Ziffer 1 und Buchstabe b sowie den hauptamtlichen höheren Staboffizieren im Range eines Brigadiers nach Artikel 8 Absatz 2 werden die seit dem
+1. Januar 2009 während des Vorruhestandsurlaubs (Art. 34 BPV23) als Nichterwerbstätige bezahlten Beiträge nach Artikel 28–30 der Verordnung vom 31. Oktober
+194724 über die Alters- und Hinterlassenenversicherung vom Arbeitgeber zurückerstattet.
+2 Die
+
+Höhe der Rückerstattungen entspricht den von der Eidgenössischen Ausgleichskasse rechtskräftig verfügten und in Rechnung gestellten Beträgen. Die
+Rückerstattungen erfolgen ohne Zins.
+
+3 Die Rückerstattungen werden durch das jeweils zuständige Departement vorge-
+
+nommen; die Beträge werden dessen Personalkredit belastet.
 Art. 9
 
 Übergangsbestimmungen zur Überführung in die besonderen
-Vorsorgepläne22
+Vorsorgepläne25
 
 1 Angehörige der besonderen Personalkategorien nach Artikel 2 Buchstaben a Zif-
 
@@ -389,13 +407,33 @@ einmalige Gutschrift.
 2 Die Gutschrift berechnet sich als Produkt aus dem durchschnittlichen versicherten
 
 Verdienst während der bis zum Inkrafttreten dieser Verordnung anrechenbaren
-Dienstjahre, dem Prozentsatz nach Artikel 3 Absatz 2 und:23
-a.24 der Anzahl Dienstjahre nach abgeschlossener Grundausbildung in einer
+Dienstjahre, dem Prozentsatz nach Artikel 3 Absatz 2 und:26
+
+22
+23
+24
+25
+26
+
+6
+
+Eingefügt durch Ziff. I der V vom 23. Nov. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4519).
+AS 2009 6417, 2013 771
+SR 831.101
+Fassung gemäss Ziff. I der V vom 7. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1613).
+Fassung gemäss Ziff. I der V vom 7. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1613).
+
+Pensionierung von Angehörigen der besonderen Personalkategorien. V
+
+172.220.111.35
+
+a.27 der Anzahl Dienstjahre nach abgeschlossener Grundausbildung in einer
 Funktion als Angehörige des Berufsmilitärs nach Artikel 2 Buchstabe a Ziffern 1 und 2 oder des Grenzwachtkorps nach Artikel 2 Buchstabe b Ziffern
 1, 2 und 4; oder
 b.
 
-der Anzahl gewichteter Aufenthaltsjahre nach Anhang 1 Ziffer 3 der Verordnung des EDA vom 20. September 200225 zur Bundespersonalverordnung,
+der Anzahl gewichteter Aufenthaltsjahre nach Anhang 1 Ziffer 3 der Verordnung des EDA vom 20. September 200228 zur Bundespersonalverordnung,
 die sich aus der Hälfte von höchstens 396 Indexpunkten ergibt, die die versetzungspflichtigen Angestellten des EDA und die Angehörigen des Rotationspersonals der DEZA gesamthaft erworben haben.
 
 3 Die nach Absatz 2 Buchstabe a ermittelten Dienstjahre werden auf das nächste
@@ -408,28 +446,11 @@ Absatz 1 Buchstabe c Ziffer 3 angerechnet.
 Funktion keine zusätzlichen Beiträge des Arbeitgebers erlangen können, erhalten die
 Gutschrift nach den Absätzen 2 und 3. Der Berechnung des durchschnittlichen
 versicherten Verdienstes werden die Lohnklasse und der Ortszuschlag vor der Beförderung oder dem Funktionswechsel nach Artikel 4 Absatz 1 Buchstabe a, höchstens jedoch die Lohnklasse 29 zugrunde gelegt. Massgebend für die Berechnung ist
-22
-23
-24
-25
-
-6
-
-Fassung gemäss Ziff. I der V vom 7. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1613).
-Fassung gemäss Ziff. I der V vom 7. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1613).
-Fassung gemäss Anhang 2 Ziff. 2 der V vom 20. Juni 2014, in Kraft seit 1. Juli 2013
-(AS 2014 2171).
-SR 172.220.111.343.3
-
-Pensionierung von Angehörigen der besonderen Personalkategorien. V
-
-172.220.111.35
-
-maximal der Höchstbetrag der Lohnklasse 29 und des entsprechenden Ortszuschlages am 30. Juni 2013.26
+maximal der Höchstbetrag der Lohnklasse 29 und des entsprechenden Ortszuschlages am 30. Juni 2013.29
 5 Als Dienstjahre nach abgeschlossener Grundausbildung für die Berechnung der
 
 Gutschrift gelten für höhere Stabsoffizierinnen und Stabsoffiziere die Dienstjahre als
-Berufsoffizierin, Berufsoffizier, Berufsmilitärpilotin oder Berufsmilitärpilot, während derer sie höchstens in der Lohnklasse 29 eingereiht waren.27
+Berufsoffizierin, Berufsoffizier, Berufsmilitärpilotin oder Berufsmilitärpilot, während derer sie höchstens in der Lohnklasse 29 eingereiht waren.30
 Art. 10
 
 Übergangsbestimmungen für das zivile Flugdienstpersonal
@@ -437,7 +458,7 @@ Art. 10
 1 Zivile
 
 Transportpilotinnen und Transportpiloten des Lufttransportdienstes des
-Bundes nach Artikel 33 Absatz 2 Buchstabe b BPV28 und Angehörige des zivilen
+Bundes nach Artikel 33 Absatz 2 Buchstabe b BPV31 und Angehörige des zivilen
 Flugdienstpersonals des Bundesamtes für Zivilluftfahrt nach Artikel 33 Absatz 2
 Buchstaben c BPV, die beim Inkrafttreten dieser Verordnung das 50., aber noch
 nicht das 55. Altersjahr vollendet haben, erhalten für jedes Dienstjahr im zivilen
@@ -448,6 +469,25 @@ nach Absatz 1, die beim Inkrafttreten dieser Verordnung das
 55. Altersjahr vollendet haben, erhalten die Abfindung nach Artikel 88h BPV, die
 sie bei der Pensionierung mit Vollendung des 62. Altersjahres erhalten hätten. Zusätzlich erhalten sie den Arbeitgeberanteil an der Überbrückungsrente nach Artikel
 88f BPV, den der Arbeitgeber bei Beginn der Altersrente übernommen hätte.
+
+27
+28
+29
+30
+31
+
+Fassung gemäss Anhang 2 Ziff. 2 der V vom 20. Juni 2014, in Kraft seit 1. Juli 2013
+(AS 2014 2171).
+SR 172.220.111.343.3
+Fassung gemäss Ziff. I der V vom 7. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1613).
+Eingefügt durch Ziff. I der V vom 7. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1613).
+AS 2007 2871
+
+7
+
+172.220.111.35
+
+Bundesrat und Bundesverwaltung
 
 3 Massgebend für die Ermittlung der Abfindung nach Artikel 88h BPV ist der letzte
 
@@ -472,18 +512,4 @@ Inkrafttreten
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Juli 2013 in Kraft.
 2 Artikel 8 Absatz 2 tritt am 1. April 2013 in Kraft.
 
-26
-27
-28
-
-Fassung gemäss Ziff. I der V vom 7. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1613).
-Eingefügt durch Ziff. I der V vom 7. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1613).
-AS 2007 2871
-
-7
-
-172.220.111.35
-
 8
-
-Bundesrat und Bundesverwaltung

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/154"
 title: "Ordinanza del 20 febbraio 2013 concernente il pensionamento in particolari categorie di personale (OPPCPers)"
 short: "OPPCPers"
 lang: "it"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/154/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-154-20130701-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/154/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-154-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 concernente il pensionamento in particolari categorie
 di personale
 (OPPCPers)
-del 20 febbraio 2013 (Stato 1° luglio 2013)
+del 20 febbraio 2013 (Stato 1° gennaio 2017)
 
 Il Consiglio federale svizzero,
 visto l’articolo 37 della legge del 24 marzo 20001 sul personale federale (LPers),
@@ -391,24 +391,33 @@ compiono il loro 55° anno di età prima del 1° luglio 2013.
 3 Gli impiegati ai sensi dei capoversi 1 e 2 che sono pensionati secondo il diritto
 anteriore non ricevono alcun contributo supplementare del datore di lavoro.
 
+Art. 8a22
+
+Disposizione transitoria per la restituzione di contributi AVS pagati
+
+1 Il datore di lavoro restituisce ai membri del personale militare e del Corpo delle
+
+guardie di confine secondo l’articolo 8 capoverso 1 lettera a numero 1 e lettera b
+nonché agli alti ufficiali superiori con il grado di brigadiere ed esercitanti la loro
+funzione a titolo principale secondo l’articolo 8 capoverso 2 i contributi pagati dal
+1° gennaio 2009 durante il congedo di prepensionamento (art. 34 OPers23) in quanto
+persone senza attività lucrativa ai sensi degli articoli 28–30 dell’ordinanza del
+31 ottobre 194724 sull’assicurazione per la vecchiaia e per i superstiti.
+2 L’importo della restituzione corrisponde ai contributi disposti dalla Cassa federale
+
+di compensazione mediante decisione passata in giudicato e fatturati. L’importo è
+restituito senza applicazione di interessi.
+3 Le restituzioni sono effettuate dal dipartimento competente; gli importi sono a
+
+carico del credito di personale del relativo dipartimento.
 Art. 9
 
-Disposizioni transitorie per il passaggio nei piani
-di previdenza particolari22
+Disposizioni transitorie per il passaggio nei piani di previdenza
+particolari25
 
 1 Gli assicurati di particolari categorie di personale ai sensi dell’articolo 2 lettera a
 numeri 1 e 2 nonché lettere b e c che non hanno ancora compiuto l’età necessaria di
 cui all’articolo 8 capoverso 1 o che non hanno presentato la richiesta di cui all’articolo 8 capoverso 2 ricevono sul loro avere di vecchiaia un accredito unico finanziato dal datore di lavoro.
-2 L’accredito è calcolato come prodotto del guadagno medio assicurato durante gli
-
-anni di servizio computabili fino all’entrata in vigore della presente ordinanza, del
-contributo supplementare del datore di lavoro ai sensi dell’articolo 3 capoverso 2
-e:23
-a.24 del numero di anni di servizio, dopo la conclusione della formazione di base,
-in una funzione di militare di professione ai sensi dell’articolo 2 lettera a
-numeri 1 e 2 o di membro del Corpo delle guardie di confine ai sensi
-dell’articolo 2 lettera b numeri 1, 2 e 4; oppure
-b.
 
 22
 23
@@ -417,21 +426,30 @@ b.
 
 6
 
-di ogni anno ponderato di soggiorno ai sensi dell’allegato 1 numero 3 dell’ordinanza del DFAE del 20 settembre 200225 concernente l’ordinanza sul
-personale federale che risulta dalla metà di un massimo di 396 punti di
-indice acquisiti complessivamente dagli impiegati del DFAE soggetti all’obbligo del trasferimento e dal personale della DSC soggetto a rotazione.
-
+Introdotto dal n. I dell’O del 23 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4519).
+RU 2009 6417, 2013 771
+RS 831.101
 Nuovo testo giusta il n. I dell’O del 7 giu. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1613).
-Nuovo testo giusta il n. I dell’O del 7 giu. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1613).
-Nuovo testo giusta l’all. 2 n. 2 dell’O del 20 giu. 2014, in vigore dal 1° lug. 2013
-(RU 2014 2171).
-RS 172.220.111.343.3
 
 Pensionamento in particolari categorie di personale. O
 
 172.220.111.35
+
+2 L’accredito è calcolato come prodotto del guadagno medio assicurato durante gli
+
+anni di servizio computabili fino all’entrata in vigore della presente ordinanza, del
+contributo supplementare del datore di lavoro ai sensi dell’articolo 3 capoverso 2
+e:26
+a.27 del numero di anni di servizio, dopo la conclusione della formazione di base,
+in una funzione di militare di professione ai sensi dell’articolo 2 lettera a
+numeri 1 e 2 o di membro del Corpo delle guardie di confine ai sensi
+dell’articolo 2 lettera b numeri 1, 2 e 4; oppure
+b.
+
+di ogni anno ponderato di soggiorno ai sensi dell’allegato 1 numero 3 dell’ordinanza del DFAE del 20 settembre 200228 concernente l’ordinanza sul
+personale federale che risulta dalla metà di un massimo di 396 punti di
+indice acquisiti complessivamente dagli impiegati del DFAE soggetti all’obbligo del trasferimento e dal personale della DSC soggetto a rotazione.
 
 3 Gli anni di servizio calcolati in base al capoverso 2 lettera a e arrotondati al pros-
 
@@ -445,11 +463,11 @@ funzione ricevono l’accredito secondo i capoversi 2 e 3. Il calcolo del guadag
 medio assicurato avviene in base alla classe di stipendio, ma al massimo alla classe
 di stipendio 29, e all’indennità di residenza prima della promozione o del cambiamento di funzione ai sensi dell’articolo 4 capoverso 1 lettera a. Per il calcolo è
 determinante al massimo l’importo più elevato della classe di stipendio 29 e la
-rispettiva indennità di residenza al 30 giugno 2013.26
+rispettiva indennità di residenza al 30 giugno 2013.29
 5 Per il calcolo dell’accredito destinato agli alti ufficiali superiori sono considerati
 
 anni di servizio successivi alla conclusione della formazione di base gli anni di
-servizio prestati in qualità di ufficiali di professione o di piloti militari di professione, durante i quali erano assegnati al massimo alla classe di stipendio 29.27
+servizio prestati in qualità di ufficiali di professione o di piloti militari di professione, durante i quali erano assegnati al massimo alla classe di stipendio 29.30
 Art. 10
 
 Disposizione transitoria concernente il personale addetto al servizio
@@ -457,8 +475,31 @@ di volo civile
 
 1 I piloti civili di trasporto del Servizio di trasporto aereo della Confederazione ai
 
-sensi dell’articolo 33 capoverso 2 lettera b OPers28 e i membri del personale addetto
+sensi dell’articolo 33 capoverso 2 lettera b OPers31 e i membri del personale addetto
 al servizio di volo civile dell’Ufficio federale dell’aviazione civile ai sensi dell’articolo 33 capoverso 2 lettera c OPers che all’entrata in vigore della presente ordinanza
+26
+27
+28
+29
+30
+31
+
+Nuovo testo giusta il n. I dell’O del 7 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1613).
+Nuovo testo giusta l’all. 2 n. 2 dell’O del 20 giu. 2014, in vigore dal 1° lug. 2013
+(RU 2014 2171).
+RS 172.220.111.343.3
+Nuovo testo giusta il n. I dell’O del 7 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1613).
+Introdotto dal n. I dell’O del 7 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1613).
+RU 2007 2871
+
+7
+
+172.220.111.35
+
+Consiglio federale e Amministrazione federale
+
 hanno compiuto il 50° ma non ancora il 55° anno di età ricevono per ogni anno di
 servizio presso il servizio di volo civile un trentesimo dell’ultimo stipendio annuo.
 Gli anni di servizio di volo civile iniziati sono arrotondati all’anno intero.
@@ -471,26 +512,11 @@ assunto all’inizio della rendita di vecchiaia.
 3 Per stabilire l’indennità ai sensi dell’articolo 88h OPers è determinante l’ultimo
 stipendio annuo. La quota del datore di lavoro alla rendita transitoria è determinata
 secondo le disposizioni regolamentari vigenti.
-4 L’indennità e la quota del datore di lavoro alla rendita transitoria ai sensi del capo-
+4 L’indennità e la quota del datore di lavoro alla rendita transitoria ai sensi del
 
-verso 2 sono rimunerate per il numero di anni compreso tra il compimento del
+capoverso 2 sono rimunerate per il numero di anni compreso tra il compimento del
 62° anno di età e l’età dell’avente diritto all’entrata in vigore della presente ordinanza. È determinante in merito il saggio di interesse valido per le obbligazioni della
 Confederazione. Gli anni iniziati sono arrotondati al prossimo anno intero.
-26
-27
-28
-
-Nuovo testo giusta il n. I dell’O del 7 giu. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1613).
-Introdotto dal n. I dell’O del 7 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1613).
-RU 2007 2871
-
-7
-
-172.220.111.35
-
-Consiglio federale e Amministrazione federale
-
 5 Ove dopo il pagamento dell’indennità assuma volontariamente un’altra funzione
 
 all’infuori del servizio di volo civile oppure ne dia la disdetta, l’impiegato ai sensi
