@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 04.01"
 title: "Règlement d'exécution de la loi sur l'insertion et l'aide sociale individuelle"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/178974/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/178975/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31755"
 format: "pdf"
 ---
@@ -72,21 +72,40 @@ montants maximaux admis. A défaut de telles démarches avérées, le loyer pris
 3 Au-delà de l’échéance contractuelle, les montants maximaux admis s’appliquent.
 4 L’allocation de logement est déduite du loyer réel, et non des montants maximaux admis.
 5 Le paiement du loyer fait l'objet d'un contrôle mensuel systématique. Sans preuve originale de paiement, les loyers suivants ne seront plus pris en compte.
-Art. 4 Prime d’assurance-maladie obligatoire des soins
-1 Lorsque la prime d’assurance-maladie effective est supérieure à la prime moyenne cantonale fixée par le Département fédéral de l’intérieur, elle est prise en charge, à concurrence
-d’un montant ne dépassant pas le 120% de la prime maximale cantonale, jusqu’au terme de résiliation le plus proche.(1)
-2 Au-delà de ce terme, aucune prime supérieure à la prime moyenne cantonale n'est prise en charge. (1)
-3 La part de la prestation financière d'aide sociale qui, après déduction du subside partiel versé par le service de l'assurance-maladie, est destinée à la couverture du solde de la prime
+Art. 4 (22) Prime d’assurance-maladie obligatoire des soins
+Prime cantonale de référence
+
+1 Le calcul de la prime cantonale de référence au sens de l'article 21A, alinéa 1, de la loi se fonde sur les critères suivants :
+a) une sélection des 10 assureurs proposant, dans le cadre de l'assurance de base, les primes les moins chères, avec une franchise à option maximale et la couverture du risque
+accident;
+b) un effectif d'assurés par assureur supérieur à 1 000 assurés.
+2 La prime cantonale de référence correspond à la prime la plus chère proposée par les assureurs sélectionnés sur la base de l'alinéa 1.
+3 Une prime cantonale de référence distincte est établie, par arrêté du Conseil d'Etat, pour les adultes et pour les jeunes adultes (18 à 25 ans révolus).
+Dérogations à l'application de la prime cantonale de référence
+
+4 En application de l'article 21A, alinéa 4, lettre a, de la loi, la prime est prise en charge avec une franchise minimale, à concurrence de la prime moyenne cantonale fixée par le
+Département fédéral de l'intérieur, lorsque l'intérêt de l'assuré le requiert en raison de ses frais de maladie élevés ou sur la base d'une attestation médicale.
+Exceptions temporaires pour les nouveaux bénéficiaires d'aide sociale
+
+5 Lorsque la prime d’assurance-maladie effective est supérieure à la prime cantonale de référence au sens de l'article 21A, alinéa 1, de la loi, elle est prise en charge, en application de
+l'article 21A, alinéa 4, lettre b, de la loi, jusqu’au terme de résiliation le plus proche, à concurrence d’un montant ne dépassant pas le 120% de la prime moyenne cantonale. Au-delà de
+ce terme, aucune prime supérieure à la prime cantonale de référence n'est prise en charge.
+6 Le principe précisé à l'alinéa 5 s'applique par analogie en cas de dépassement temporaire de la prime moyenne cantonale dans le cadre des articles 21A, alinéa 4, lettre a, et 21B,
+alinéa 2, de la loi.
+Paiement à l'assureur en lien avec le service de l'assurance-maladie
+
+7 La part de la prestation financière d'aide sociale qui, après déduction du subside partiel versé par le service de l'assurance-maladie, est destinée à la couverture du solde de la prime
 de l'assurance obligatoire des soins selon la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 1994, est directement payée à l'assureur LAMal par l'intermédiaire du service de
-l'assurance-maladie.(4)
-4 Si le solde de la prime de l'assurance-maladie obligatoire des soins est supérieur à la prestation financière d'aide sociale, le service de l'assurance-maladie verse le montant
+l'assurance-maladie.
+8 Si le solde de la prime de l'assurance-maladie obligatoire des soins est supérieur à la prestation financière d'aide sociale, le service de l'assurance-maladie verse le montant
 nécessaire pour couvrir le solde à l'assureur LAMal à titre d'avance. Ce montant est remboursé par le bénéficiaire au service de l'assurance-maladie. L'Hospice général est chargé de
 son encaissement, pour le compte du service de l'assurance-maladie. Lorsque le bénéficiaire refuse de rembourser le montant de cette avance, le complément d'aide sociale n'est pas
-octroyé et il est mis fin à l'avance.(4)
+octroyé et il est mis fin à l'avance.
 Art. 4A (7) Pensions alimentaires et contributions d'entretien
 1 En application de l'article 22, alinéa 3, de la loi, les pensions alimentaires ainsi que les contributions d'entretien fixées par le juge ou une autorité compétente sont prises en compte
 contre remise des justificatifs de versement et à concurrence des montants fixés par la loi sur l'avance et le recouvrement des pensions alimentaires, du 22 avril 1977, et son règlement
 d'application, du 2 juin 1986, pour autant qu'elles aient été régulièrement versées par le débiteur avant l'ouverture de son droit à l'aide sociale.
+
 2 Ne sont pas pris en compte les montants versés en remboursement d'arriérés de pensions alimentaires et de contributions d'entretien, que celles-ci fassent ou non l'objet de
 poursuites.
 3 Le paiement des pensions alimentaires et des contributions d'entretien fait l'objet d'un contrôle mensuel systématique. Sans preuve originale du paiement, ces montants ne sont pas
@@ -98,7 +117,6 @@ alimentaires les fait parvenir au créancier.
 disposition, les prestations d'assurance versées à raison des enfants telles que des rentes pour enfant de l'assurance-vieillesse et survivants, de l'assurance-invalidité ou de la
 prévoyance professionnelle, sont remboursables à concurrence des montants payés en application de la présente disposition au titre de la prise en charge des contributions d'entretien.
 Art. 5 Prestations circonstancielles
-
 1 En application de l'article 21, alinéa 2, lettre d, de la loi, les prestations circonstancielles décrites ci-après destinées à prendre en charge des frais indispensables et dûment établis
 sont accordées au bénéficiaire de prestations d'aide financière, aux conditions cumulatives et dans les limites suivantes :
 a) les frais concernent des prestations de tiers reçues durant une période d’aide financière au sens de l’article 28 de la loi;
@@ -176,12 +194,11 @@ conditions cumulatives et dans les limites suivantes :
 a) les frais concernent des prestations de tiers reçues durant une période d’aide financière au sens de l’article 28 de la loi;
 b) la facture du prestataire ou le décompte de l’assureur relatif à ces frais sont présentés au remboursement dans le délai de 3 mois à compter de la date à laquelle ils sont
 établis. (7)
-Franchises et quotes-parts – participation aux frais médicaux
+Franchises et quotes-parts
 
-2 Les franchises minimales et les quotes-parts annuelles prévues par la LAMal (article 103 de l’ordonnance d’exécution de la LAMal) sont prises en charge sur présentation du
-décompte établi par l’assureur et des preuves de paiement originaux.
-3 Une franchise à option supérieure à la franchise minimale prévue par la LAMal est prise en charge jusqu’au prochain terme légal, à condition que le bénéficiaire demande à son
-assureur le passage à la franchise minimale prévue par la législation. Au-delà du terme légal, seule la franchise minimale est prise en compte.
+2 Les franchises et les quotes-parts annuelles prévues par la LAMal, découlant de l'application des articles 21A et 21B de la loi, sont prises en charge sur présentation du décompte
+établi par l'assureur ou des factures. (22)
+3 La preuve du paiement des factures précédentes peut être demandée avant la prise en charge des factures suivantes. (22)
 Frais dentaires
 
 4 Les soins dentaires de base ou effectués en urgence sont pris en charge sans devis, à concurrence de 500 F par année civile et par personne, sur présentation des factures
@@ -201,7 +218,6 @@ ou plus, sur présentation du contrat d’assurance et du décompte annuel de pr
 concurrence de 300 F par an.(7)
 8 La prime d'assurance-vie à concurrence de 80 F par mois est prise en charge sur présentation du contrat, s’il est préjudiciable pour le bénéficiaire de résilier ce contrat ou s’il est
 impossible de suspendre les versements.
-
 9 La prime de l'assurance perte de gain en cas de maladie est prise en charge, sur présentation du contrat, lorsque le paiement de cette prime permet d'obtenir des prestations
 d'assurance.
 10 Les primes d’assurance-maladie complémentaire ne sont remboursées que s’il est préjudiciable de résilier le contrat pour des raisons médicales, en particulier pour éviter
@@ -293,6 +309,7 @@ b) ne pas faire ménage commun avec son père et/ou sa mère. (3)
 3 En complément aux prestations définies à l'article 19, l’étudiant ou la personne en première formation est mis au bénéfice d’un supplément d’intégration en application de l'article 7 du
 présent règlement.
 4 L’étudiant de moins de 25 ans ou la personne en formation qui fait ménage commun avec son père et/ou sa mère est intégré au groupe familial de celui‑ci.
+
 5 Sont au bénéfice de l'aide ordinaire :
 a) les personnes en formation dans une filière professionnelle postobligatoire, de niveau secondaire II (attestation fédérale ou certificat fédéral de capacité) ou tertiaire non
 universitaire (écoles professionnelles supérieures);
@@ -303,7 +320,6 @@ suit aucune formation.
 2 L’aide financière exceptionnelle est accordée pour une période initiale de trois mois au maximum, durant laquelle l'Hospice général fait une évaluation et un bilan portant sur les
 compétences, aptitudes et souhaits professionnels du jeune adulte.
 3 Au terme de cette évaluation, l’aide financière en faveur du jeune adulte sans formation est maintenue s'il s’engage dans une démarche d’insertion ou dans la recherche d’un emploi.
-
 Cette aide est complétée par un supplément d’intégration.
 4 L’aide financière est suspendue en cas de refus de collaborer, d’entrer dans une démarche d’insertion ou de recherche d’emploi.
 5 Elle est rétablie, sans effet rétroactif, dès que le jeune adulte accepte d’entrer dans une démarche d’insertion ou de recherche d’emploi.
@@ -382,6 +398,7 @@ b) une aide à la réinstallation à concurrence de 3 000 F par dossier (personn
 c) une aide individuelle supplémentaire de 1 000 F par personne adulte et de 500 F par enfant composant le groupe familial;
 d) si nécessaire, une aide médicale destinée à la prise en charge de médicaments pendant une durée de 3 mois, à concurrence de 1 500 F par dossier (personnes seules ou
 groupes familiaux).
+
 3 Les personnes qui perçoivent une prestation d'aide au retour en application de l'alinéa 2 ont en outre droit à la prise en charge des mesures d'accompagnement fournies par le centre
 cantonal de conseil en vue du retour, ainsi que par les organismes mandatés par celui-ci, telles que la recherche d'informations dans le pays du retour, l'assistance au voyage, le
 versement dans le pays de retour de l'aide financière pour la réalisation du projet de réinstallation sur la base des vérifications utiles, le suivi de la réalisation de ce projet.
@@ -392,7 +409,6 @@ Chapitre III Personnes séjournant dans un établissement
 Art. 20(3) Personnes majeures
 1 En application de l’article 12, alinéa 1, de la loi, les personnes majeures qui séjournent à des fins thérapeutiques, socio-éducatives ou d'hébergement social dans un établissement
 reconnu bénéficient d’une aide financière lorsque leurs ressources, après déduction de la franchise sur le revenu provenant d'une activité lucrative au sens de l'article 8 du présent
-
 règlement, sont insuffisantes pour couvrir le prix de pension et les dépenses prévues à l’alinéa 4, lettres a, b et c.
 2 Le prix de pension fait l’objet d’une convention entre l’établissement de séjour et l’Hospice général. En cas de séjour dans un établissement situé en dehors du canton de Genève et
 soumis à la convention intercantonale relative aux institutions sociales, du 13 décembre 2002, le prix de pension est fixé dans la demande de garantie financière établie par le canton
@@ -449,9 +465,12 @@ mesures d'insertion professionnelle prévues par la loi.
 3 A l'issue du stage d'évaluation à l'emploi, le service interprète les observations et recommandations émises par les prestataires. Sur cette base, le service peut soit :
 a) transférer la personne à un centre d'action sociale pour l'établissement d'un contrat d'aide sociale individuel selon l'article 15, lettres a, b et d, de la loi;
 b) mettre en place avec le bénéficiaire un contrat d'aide sociale individuel selon l'article 15, lettre c, de la loi.
+4 Lorsque la personne dispose d'un motif d'équivalence au sens de l'article 23D, alinéa 2, du présent règlement, l'alinéa 3 ci-dessus s'applique par analogie. Le service examine la suite
+à donner sur la base de l'ensemble des éléments figurant au dossier.(21)
 Art. 23B(7) Activités
-1 A la signature du contrat d'aide sociale individuel dont les objectifs visent à l'insertion professionnelle et sur la base des observations, recommandations et cibles professionnelles
-émises dans le bilan de stage, le service établit un plan de réinsertion professionnelle et octroie, si nécessaire, les mesures adéquates au bénéficiaire.
+1 A la signature du contrat d'aide sociale individuel dont les objectifs visent à l'insertion professionnelle, le service établit un plan de réinsertion professionnelle et octroie, si nécessaire,
+les mesures adéquates au bénéficiaire. Il se fonde sur les observations, recommandations et cibles professionnelles émises dans le bilan de stage, respectivement sur les éléments
+figurant au dossier de la personne qui bénéficie d'un motif d'équivalence. (21)
 2 Pendant toute la durée de sa prise en charge, le service offre à chaque bénéficiaire un suivi individualisé de son plan de réinsertion; il veille en particulier à maintenir un rythme de
 suivi continu, de sorte à ne pas interrompre le processus de réinsertion; il veille aussi à ce que chaque mesure se justifie dans une perspective de réinsertion professionnelle et soit en
 adéquation avec la cible professionnelle retenue; à tout moment le service peut revoir et modifier le plan de réinsertion si les cibles définies doivent être adaptées.
@@ -467,6 +486,7 @@ d) si la cible professionnelle n’est plus en adéquation avec le marché du tr
 alors transférée à un centre d'action sociale.
 Art. 23C(7) Collaboration entre services et pilotage
 1 Le service collabore étroitement avec le service des mesures pour l'emploi de l'office cantonal de l'emploi pour la mise en place, l'évaluation continue et l'adaptation du stage
+
 d'évaluation à l'emploi. Cette collaboration intervient de la manière suivante :
 a) le service des mesures pour l'emploi est responsable de la relation contractuelle avec le ou les prestataires;
 b) l'évaluation de la prestation et la décision d'éventuelles adaptations se font conjointement entre le service et le service des mesures pour l'emploi;
@@ -483,15 +503,22 @@ d) le service est l'interlocuteur des prestataires pour ce qui est du suivi indi
 3 Le service pilote l'ensemble des flux, des délais, et des trajectoires individuelles. A cet effet, il met en place des instruments de monitoring et de reporting appropriés. Les statistiques
 et indicateurs de résultat sont établis trimestriellement et communiqués au département de l’emploi, des affaires sociales et de la santé (17).
 
-Section 2(7) Stage d'évaluation à l'emploi et mesures d'insertion professionnelle
-Art. 23D(7) Inscription au stage d'évaluation à l'emploi
+Section 2(21) Stage d'évaluation à l'emploi ou motif d'équivalence et mesures d'insertion professionnelle
+Art. 23D(7) Inscription au stage d'évaluation à l'emploi ou motif d'équivalence (21)
 1 Avant toute inscription au stage d'évaluation à l'emploi, l'Hospice général vérifie que le bénéficiaire dispose de la pleine disponibilité nécessaire pour pouvoir participer au stage de
 manière efficace.
-2 Le stage n'est pas assimilé à une activité non rémunérée au sens de l'article 5, alinéa 5. Néanmoins, un supplément d'intégration de 225 F est automatiquement octroyé à l'issue du
-stage, sans qu'il soit possible pour la même personne de le cumuler avec un autre supplément d'intégration.(20)
+2 Dans ce cadre, l'Hospice général examine préalablement si la personne concernée peut être dispensée du stage d'évaluation à l'emploi sur la base d'un motif d'équivalence. Un motif
+d'équivalence peut être admis lorsque les objectifs du stage visés par l'article 42B, alinéa 1, de la loi se trouvent déjà réalisés. Tel peut notamment être le cas lorsque la personne :
+a) a déjà effectué des mesures récentes qui permettent d'établir la distance à l'emploi et qui proposent des cibles professionnelles;
+b) dispose d'une expérience professionnelle récente;
+c) a suivi récemment un projet d'activité indépendante évalué comme réaliste et réalisable;
+d) a fait l'objet d'une évaluation dans le cadre de la collaboration interinstitutionnelle dont il résulte qu'elle se trouve proche du marché du travail et qu'un plan de réinsertion
+professionnelle est établi. (21)
+3 Le stage n'est pas assimilé à une activité non rémunérée au sens de l'article 5, alinéa 5. Néanmoins, un supplément d'intégration de 225 F est automatiquement octroyé à l'issue du
+stage, sans qu'il soit possible pour la même personne de le cumuler avec un autre supplément d'intégration.(21)
 Art. 23E (7) Déroulement du stage d'évaluation à l'emploi
-1 Le stage d'évaluation à l'emploi est d'une durée fixe de 4 semaines qui ne peut être ni réduite, ni prolongée. Il doit en principe être suivi à plein temps. De manière exceptionnelle, les
-personnes ayant une disponibilité comprise entre 50% et 100% peuvent le suivre à temps partiel. Les personnes ayant une disponibilité inférieure à 50% ne suivent pas le stage.
+1 Le stage d'évaluation à l'emploi est d'une durée maximale de 4 semaines. Il doit en principe être suivi à plein temps. De manière exceptionnelle, les personnes ayant une disponibilité
+comprise entre 50% et 100% peuvent le suivre à temps partiel. Les personnes ayant une disponibilité inférieure à 50% ne suivent pas le stage.(21)
 2 Il consiste à observer la personne dans l'exercice d'une activité professionnelle à raison de 4 journées et demie par semaine. La demi-journée restante est consacrée à un entretien
 entre la personne et son référent.
 3 Une grille d'évaluation des compétences est complétée chaque semaine par le prestataire. A l'issue du stage, il établit avec le bénéficiaire ses observations et recommandations sous
@@ -567,7 +594,6 @@ Centre de santé migrants des Hôpitaux universitaires de Genève, les mineurs n
 leur situation.
 2 En dérogation à l'article 24, lettre b, elles peuvent toucher des prestations financières de 10 F par jour destinées à couvrir les frais de nourriture. Les prestations financières sont
 adaptées en fonction de la composition du groupe familial, jusqu'à concurrence de :
-
 a) 17,50 F pour 2 personnes;
 b) 23,00 F pour 3 personnes;
 c) 27,00 F pour 4 personnes;
@@ -630,6 +656,7 @@ de 15 à 30 jours ouvrables s'agissant des personnes visées par la section 1A d
 la situation de l'intéressé. (1)
 4 Dans le cas où le demandeur ne dispose pas de documents permettant son identification par l'office, il lui est demandé de se soumettre à une identification formelle avec prise
 d'empreintes effectuée par la police, en collaboration avec l'office.
+
 5 Si l'office ne peut établir le document de contrôle dans l'immédiat, il établit un document provisoire.
 Art. 31 Procédure à l'Hospice général
 1 Pour obtenir les prestations d'aide d'urgence, le demandeur doit présenter à l'Hospice général le document de contrôle établi par l'office.
@@ -647,7 +674,6 @@ L'évaluation mise en place par l'Office fédéral des migrations (monitoring) e
 migrations(17). Elle porte notamment sur les données statistiques des personnes ayant demandé des prestations d'aide d'urgence au sens des articles 43 et suivants de la loi.
 
 Chapitre VII(7) Réduction des prestations d’aide financière
-
 Art. 35 Taux de réduction applicables
 1 Les prestations d’aide financière peuvent être réduites dans les cas visés à l’article 35 de la loi pendant une durée maximale de 12 mois.
 2 En cas de manquement aux devoirs imposés par la loi, le forfait pour l’entretien de la personne fautive est réduit de 15% et toutes ses prestations circonstancielles sont supprimées, à
@@ -714,6 +740,7 @@ c) enfin, les personnes bénéficiaires des prestations transitoires au sens de 
 Cumul de prestations
 
 3 En application de l'article 60, alinéa 7, de la loi et pendant les 36 mois suivant son entrée en vigueur, les personnes bénéficiaires des prestations transitoires au sens de l'article 60,
+
 alinéa 3 et suivants, ne peuvent se voir octroyer de suppléments d'intégration au sens de l'article 25, alinéa 1, lettre a, de la loi, ni de franchise sur le revenu au sens de l'article 22,
 alinéa 2, lettre f, de la loi.
 Loyers et charges – Modifications du 4 avril 2012
@@ -721,6 +748,15 @@ Loyers et charges – Modifications du 4 avril 2012
 4 Pour les personnes déjà au bénéfice des prestations d'aide financière au moment de l'entrée en vigueur du règlement du 25 janvier 2012 modifiant le règlement d'exécution de la loi
 sur l'aide sociale individuelle, du 25 juillet 2007, et dont la situation serait péjorée en raison de l'application de l'article 3, alinéa 1, et de l'article 19, alinéa 2, lettre e, les limites de loyer
 antérieures à la modification du 25 janvier 2012 sont maintenues jusqu'à la cessation du versement des prestations. (9)
+Prime cantonale de référence – Modifications du 2 novembre 2016
+
+5 En application de l'article 60, alinéa 13, de la loi, les personnes qui, au 31 décembre 2016, sont bénéficiaires de prestations d'aide sociale sont incitées, dès l'entrée en vigueur de la
+prime cantonale de référence, à modifier leur contrat d'assurance permettant une prise en charge selon la prime cantonale de référence si elles ont des frais de santé peu élevés et en
+l'absence de revenus les plaçant à la limite des barèmes d'aide sociale. Dès le 1er janvier 2019, le nouveau droit s'applique, et les contrats d'assurance sont adaptés dans cette
+perspective durant l'année 2018.(22)
+6 Pour les personnes qui sont mises au bénéfice de prestations d'aide sociale dès le 1 er janvier 2017, le nouveau droit s'applique dès son entrée en vigueur. (22)
+7 En application de l'article 60, alinéa 14, de la loi, si un bénéficiaire identifié au 31 décembre 2016 perd son droit à l'aide sociale en raison de l'application de la prime cantonale de
+référence, son droit à l'aide sociale est calculé selon l'ancien droit, à condition qu'il ait bénéficié de manière ininterrompue de l'aide sociale depuis le 31 décembre 2016.(22)
 
 RSG
 
@@ -765,6 +801,9 @@ l'office de l'enfance et de la jeunesse » : 5/6
 n.t. : 7A/2, 7A/3
 19. n.t. : 23B/3, 23D/2
 20. n.t. : 7A, 23B/3, 23D/2
+21. n. : 23A/4, (d. : 23D/2 >> 23D/3) 23D/2;
+n.t. : 23B/1, section 2 du chap. V, 23D (note), 23E/1
+22. n. : 43/5, 43/6, 43/7; n.t. : 4, 9/2, 9/3
 
 10.12.2007 01.01.2008
 11.11.2008 11.11.2008
@@ -787,3 +826,5 @@ n.t. : 7A/2, 7A/3
 11.06.2014 01.09.2014
 23.07.2014 01.09.2014
 04.02.2015 01.01.2015
+25.05.2016 01.01.2017
+02.11.2016 01.01.2017
