@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "820.210"
 title: "Energieverordnung des Kantons Graubünden"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/41250/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/41255/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7894"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 820.210
 
 Energieverordnung des Kantons Graubünden (BEV)
-Vom 12. Oktober 2010 (Stand 1. Januar 2014)
+Vom 12. Oktober 2010 (Stand 1. Januar 2017)
 
 Von der Regierung beschlossen am 12. Oktober 2010
 
@@ -69,7 +69,7 @@ Norm SIA 384.201 "Heizungsanlagen in Gebäuden – Verfahren zur Berechnung der 
 g)
 Norm SIA 416/1 "Kennzahlen für die Gebäudetechnik – Bauteilabmessungen,
 Bezugsgrössen und Kennzahlen für die Bauphysik", Ausgabe 2007;
-h) * SIA Merkblatt 2024 "Standard-Nutzungsbedingungen für Energie- und Gebäudetechnik", Ausgabe 2006;
+h) * SIA Merkblatt 2024 "Standard-Nutzungsbedingungen für Energie- und Gebäudetechnik", Ausgabe 2015;
 i) * Merkblatt SIA 2028 "Klimadaten für Bauphysik, Energie- und Gebäudetechnik", Ausgabe 2010.
 3
 Vollzugshilfen der EnDK und EnFK sind im Anhang 1 aufgeführt.
@@ -107,8 +107,7 @@ Neubauten, welche beheizt, belüftet, gekühlt oder befeuchtet werden;
 820.210
 b)
 
-Umbauten und Umnutzungen von bestehenden Gebäuden, welche beheizt,
-belüftet, gekühlt oder befeuchtet werden, auch wenn diese Massnahmen baurechtlich nicht bewilligungspflichtig sind;
+Umbauten und Umnutzungen von bestehenden Gebäuden, welche beheizt, belüftet, gekühlt oder befeuchtet werden, auch wenn diese Massnahmen baurechtlich nicht bewilligungspflichtig sind;
 c)
 Installationen neuer haustechnischer Anlagen zur Aufbereitung und Verteilung
 von Wärme, Kälte, Warmwasser und Raumluft, auch wenn diese Massnahmen
@@ -176,14 +175,12 @@ Kühlräumen, die nicht auf unter 8 °C aktiv gekühlt werden;
 c)
 Gebäuden, deren Baubewilligung auf maximal drei Jahre befristet ist (provisorische Gebäude).
 2
-Von den Anforderungen an den winterlichen Wärmeschutz der Gebäudehülle
-gemäss Artikel 7 sind befreit:
+Von den Anforderungen an den winterlichen Wärmeschutz der Gebäudehülle gemäss Artikel 7 sind befreit:
 a)
 Umnutzungen, wenn damit keine Erhöhung oder Absenkung der Raumlufttemperaturen verbunden ist und somit keine höhere Temperaturdifferenz bei
 der thermischen Gebäudehülle entsteht.
 3
-Von den Anforderungen an den sommerlichen Wärmeschutz der Gebäudehülle
-gemäss Artikel 8 sind befreit:
+Von den Anforderungen an den sommerlichen Wärmeschutz der Gebäudehülle gemäss Artikel 8 sind befreit:
 a)
 Gebäude, deren Baubewilligung auf maximal drei Jahre befristet ist (provisorische Gebäude);
 b)
@@ -288,15 +285,13 @@ U-Wert opake Bauteile gegen aussen ≤ 0,15 W/m²K und U-Wert Fenster
 ≤ 1,0 W/m²K.
 2.
 Sonnenkollektoren für Wassererwärmung mindestens zwei Prozent der
-Energiebezugsfläche; als Mass der Sonnenkollektorfläche gilt die
-Fläche von verglasten, selektiv beschichteten Absorbern.
+Energiebezugsfläche; als Mass der Sonnenkollektorfläche gilt die Fläche von verglasten, selektiv beschichteten Absorbern.
 Holzfeuerung, Solaranlage:
 1.
 Holzfeuerung für Heizung.
 2.
 Sonnenkollektoren für Wassererwärmung mindestens zwei Prozent der
-Energiebezugsfläche. Als Mass der Sonnenkollektorfläche gilt die
-Fläche von verglasten, selektiv beschichteten Absorbern.
+Energiebezugsfläche. Als Mass der Sonnenkollektorfläche gilt die Fläche von verglasten, selektiv beschichteten Absorbern.
 Automatische Holzfeuerung:
 1.
 Automatische Holzfeuerung für Heizung und Wassererwärmung ganzjährig (insbesondere Pelletheizung).
@@ -366,8 +361,7 @@ höchstens 35 °C betragen. Ausgenommen sind Hallenheizungen mittels Bandstrahle
 sowie Heizungssysteme für Gewächshäuser und ähnliches, sofern diese nachweislich eine höhere Vorlauftemperatur benötigen.
 2
 Folgende neue oder im Rahmen eines Umbaus neu erstellte Installationen inklusive
-Armaturen und Pumpen sind durchgehend mindestens mit den Dämmstärken
-gemäss Anhang 7 gegen Wärmeverluste zu dämmen:
+Armaturen und Pumpen sind durchgehend mindestens mit den Dämmstärken gemäss Anhang 7 gegen Wärmeverluste zu dämmen:
 a)
 Verteilleitungen der Heizung in unbeheizten Räumen und im Freien;
 b)
@@ -437,8 +431,7 @@ Wärmedämmung von lüftungstechnischen Anlagen
 Luftkanäle, Rohre und Geräte von Lüftungs- und Klimaanlagen müssen je nach
 Temperaturdifferenz im Auslegungsfall und λ-Wert des Dämmmaterials gemäss Anhang 9 gegen Wärmeübertragung (Wärmeverlust und Wärmeaufnahme) geschützt
 werden. In begründeten Fällen wie namentlich bei Kreuzungen, Wand- und Deckendurchbrüchen, wenig benutzten Leitungen mit Klappen im Bereich der thermischen
-Hülle sowie bei Platzproblemen bei Ersatz und Erneuerungen können die
-Dämmstärken reduziert werden.
+Hülle sowie bei Platzproblemen bei Ersatz und Erneuerungen können die Dämmstärken reduziert werden.
 Art. 21
 Kühlen, Be- und Entfeuchten
 1
@@ -616,8 +609,7 @@ ausgerüstet ist.
 Art. 33
 Mobile Heizungen im Freien
 1
-Um die Zulässigkeit des Betriebs zu bescheinigen, müssen mobile Heizungen
-gemäss Artikel 11 Absatz 2 des Gesetzes mit einer Vignette versehen sein.
+Um die Zulässigkeit des Betriebs zu bescheinigen, müssen mobile Heizungen gemäss Artikel 11 Absatz 2 des Gesetzes mit einer Vignette versehen sein.
 2
 Der Betreiber kann bei der Gemeinde kostenlos eine Vignette beziehen, wenn er
 den verursachten CO2-Ausstoss nachweislich kompensiert.
@@ -659,12 +651,11 @@ bei der Sanierung des Heizverteilsystems in Mehrfamilienhäusern.
 Art. 36
 Vorbildfunktion
 1
-Neubauten haben den MINERGIE-P Standard, Ausgabe 2009, oder einen vergleichbaren Standard zu erfüllen, soweit dies technisch machbar und wirtschaftlich
-tragbar ist.
+Neubauten haben den MINERGIE-P-Standard oder einen vergleichbaren Standard
+zu erfüllen, soweit dies technisch machbar und wirtschaftlich tragbar ist. *
 2
-Wesentliche Um- und Anbauten haben den MINERGIE-Standard, Ausgabe 2009,
-oder einen vergleichbaren Standard zu erfüllen, soweit dies technisch machbar und
-wirtschaftlich tragbar ist.
+Wesentliche Um- und Anbauten haben den MINERGIE-Standard oder einen vergleichbaren Standard zu erfüllen, soweit dies technisch machbar und wirtschaftlich
+tragbar ist. *
 3
 Die kantonseigenen Bauten und technischen Anlagen sind energetisch fachgerecht
 zu betreiben und zu unterhalten. Das zuständige Departement erlässt entsprechende
@@ -681,108 +672,107 @@ eine entsprechende Wertung abzugeben.
 Art. 38
 Neubauten mit Vorbildcharakter
 1
-An Neubauten und Ersatzneubauten mit Vorbildcharakter können Beiträge gemäss
-Artikel 18 des Gesetzes ausgerichtet werden, wenn sie die nachfolgenden Voraussetzungen erfüllen:
-a)
-der Heizwärmebedarf des Gebäudes liegt mindestens 40 Prozent unter dem
-Grenzwert der massgebenden Fachnorm bei Neubauten;
-b)
-das Gebäude ist mit einer effizienten Lüftungsanlage mit Wärmerückgewinnung ausgerüstet;
-c)
-die Anforderungen der massgebenden Fachnorm an den Verbrauch von elektrischer Energie im Gebäude werden erfüllt;
-d)
-die Anforderungen der massgebenden Fachnorm an die Luftdichtigkeit der
-Gebäudehülle werden erfüllt;
+An Neubauten und Ersatzneubauten können Beiträge gemäss Artikel 18 des Gesetzes ausgerichtet werden, wenn sie den MINERGIE-P-Standard oder einen vergleichbaren Standard erfüllen. *
+a) * …
+b) * …
+c) * …
+d) * …
+e) * …
+
 14
 
 820.210
-e)
-
-bei Luftheizungen beträgt der spezifische Wärmeleistungsbedarf höchstens
-10 W/m² Energiebezugsfläche.
-
 Art. 39
 Gebäudehülle
 1
 Beiträge gemäss Artikel 19 des Gesetzes können ausgerichtet werden, wenn die
-wärmetechnische Sanierung der Gebäudehülle im Rahmen einer Gesamtsanierung
-erfolgt.
+wärmetechnische Sanierung der Gebäudehülle im Rahmen einer Teil- oder Gesamtsanierung erfolgt. *
 2
-Eine Gesamtsanierung liegt vor, wenn alle drei Hauptflächen eines Gebäudes
-(Fassade, Fenster, Dach/Estrichboden) gleichzeitig erneuert werden und die energetischen Anforderungen gemäss Anhang 10 erfüllen.
+Förderberechtigt sind die Bauteile der thermischen Gebäudehülle, wobei insbesondere verlangt wird, dass sie die energetischen Anforderungen gemäss Anhang 10 erfüllen. Fenster sind nur förderberechtigt, wenn gleichzeitig die sie umgebende
+Fassaden- oder Dachfläche saniert wird. *
+3
+Für Gesamtsanierungen kann der Kanton einen Beitragsbonus gewähren. Eine Gesamtsanierung liegt vor, wenn alle drei Hauptflächen eines Gebäudes (Fassade,
+Fenster, Dach/Estrichboden) gleichzeitig erneuert werden und die Fördervoraussetzungen erfüllen. *
+4
+Als Voraussetzung für die Ausrichtung von Förderbeiträgen kann ein Gebäudeenergieausweis der Kantone mit Beratungspflicht (GEAK Plus) verlangt werden. *
 Art. 40
-Haustechnik
+Wärmepumpen, Holzfeuerungen und thermische Solaranlagen *
 1
-Unter die beitragsberechtigten haustechnischen Anlagen für Raumwärme und
-Brauchwarmwasser gemäss Artikel 20 und 22 des Gesetzes fallen namentlich Wärmepumpen und Holzfeuerungen. Einer gesonderten Regelung unterstehen thermische Solaranlagen und Wärmepumpenboiler.
+Unter die beitragsberechtigte Haustechnik gemäss Artikel 20 und 22 des Gesetzes
+fallen Anlagen für Raumwärme und Brauchwarmwasser in bestehenden Bauten, wie
+namentlich Wärmepumpen, Holzfeuerungen und thermische Solaranlagen. Für Wärmeverbünde gelten die Vorgaben von Artikel 41. *
 2
 Bei Wärmeerzeugungsanlagen ist nur das Hauptheizsystem beitragsberechtigt. Die
-Heizleistung muss mindestens zu 75 Prozent mit erneuerbarer Energie erbracht werden.
+Wärmemenge muss mindestens zu 75 Prozent mit erneuerbarer Energie erzeugt werden und es muss eine bestehende Ölheizung, Erdgasheizung oder elektrische Widerstandsheizung ersetzt werden. *
 3
-Als Massnahmen zur Steigerung der Energieeffizienz gelten insbesondere der Einbau oder Ersatz einer Komfortlüftungsanlage.
+Für Erstinstallationen von Wärmeverteilsystemen können Zusatzbeiträge ausgerichtet werden, sofern diese gleichzeitig mit dem Einbau förderberechtigter Wärme erzeugungsanlagen erfolgen. *
 4
-Beiträge können unter der Voraussetzung ausgerichtet werden, dass zwei der drei
-Hauptflächen (Fassade, Fenster, Dach/Estrichboden) des betroffenen Gebäudes den
-Anforderungen gemäss Anhang 11 entsprechen.
+Für thermische Solaranlagen zur Erzeugung von Brauchwarmwasser sowie zur
+Heizungsunterstützung können Beiträge ausgerichtet werden, sofern es sich um eine
+Erstinstallation einer Anlage mit einer thermischen Kollektor-Nennleistung von mindestens 2 kW handelt oder um eine Anlagenerweiterung, bei welcher die zusätzliche
+thermische Kollektor-Nennleistung mindestens 2 kW beträgt. *
 5
-Als Voraussetzung für die Ausrichtung von Förderbeiträgen kann ein Nachweis
-über die Qualitätssicherung verlangt werden. Bei Anlagen mit einer Heizleistung
-von über 70 kW kann zusätzlich ein Qualitätsmanagement gefordert werden.
+Gefördert werden nur Anlagen, welche dem Stand der Technik entsprechen. Als
+Voraussetzung für die Ausrichtung von Förderbeiträgen kann ein Nachweis über die
+Qualitätssicherung verlangt werden. Bei Anlagen mit einer Heizleistung von über
+70 kW kann zusätzlich ein Qualitätsmanagement gefordert werden. *
+
+15
+
+820.210
 Art. 40a *
 Luft-Wasser-Wärmepumpen
 1
 Für Luft-Wasser-Wärmepumpen können Beiträge ausgerichtet werden, wenn die
 Voraussetzungen gemäss Artikel 40 erfüllt sind und die Anlagen an einem Standort
-mit einer Jahresmitteltemperatur von mehr als 7,3 °C realisiert werden.
+mit einer Jahresmitteltemperatur von mehr als 7,3 °C realisiert werden. Die zusätzliche Anforderung betreffend Jahresmitteltemperatur am Standort gilt nicht für bivalent betriebene Luft-Wasser-Wärmepumpen. *
 2
-Die Berechnung der Jahresmitteltemperatur gemäss Absatz 1 erfolgt gestützt auf
-die Norm SIA 381/3 und basierend auf den Meteodaten nach SIA Merkblatt 2028
-(Ausgabe 2010). Befindet sich die Luft-Wasser-Wärmepumpe in einer im Anhang
-12 aufgeführten Gemeinde, kann der Gesuchsteller von der Pflicht zum Nachweis
-der Jahresmitteltemperatur befreit werden.
+Für die Jahresmitteltemperatur gemäss Absatz 1 sind die Meteodaten des Bundesamts für Meteorologie und Klimatologie (Meteo Schweiz), Datensatz Tnorm8110,
+massgeblich. *
 Art. 40b *
-Bivalente Anlagen
-1
-Für bivalent betriebene Luft-Wasser-Wärmepumpen können Beiträge ausgerichtet
-werden, wenn die Voraussetzungen gemäss Artikel 40 erfüllt sind und die Anlagen
-eine hohe Energieeffizienz aufweisen.
-15
 
-820.210
-2
+…
 
-Der Förderbeitrag bemisst sich am Anteil der durch die Wärmepumpe erzeugten
-Wärmemenge.
 Art. 41 *
 Wärmeverbund
 1
-Unter den Voraussetzungen von Artikel 40 können Beiträge an einen Wärmeverbund sowie an die jeweiligen Anschlüsse ausgerichtet werden. Erfolgt der Anschluss
-im Zuge der Neuerstellung oder Erweiterung eines Wärmeverbundes, so entfallen
-die Anforderungen von Artikel 40 Absatz 4.
+Beiträge gemäss Artikel 20 und 22 des Gesetzes können an die Neuerstellung oder
+Erweiterung von Wärmeverbünden ausgerichtet werden (Wärmeerzeugungsanlage
+und Wärmenetz), sofern die verteilte Wärme für die Erzeugung von Raumwärme
+und Brauchwarmwasser in bestehenden Bauten eingesetzt wird. *
 2
-Beitragsberechtigt ist ein Wärmeverbund, wenn die Wärmeerzeugungsanlage eine
-Heizleistung von mindestens 70 kW erbringt und davon ein Anteil von mindestens
-75 Prozent mit erneuerbarer Energie gedeckt wird.
+Beitragsberechtigt sind Wärmeverbünde, wenn die Wärmeerzeugungsanlage eine
+Heizleistung von mindestens 70 kW erbringt und die Wärmemenge mindestens zu
+75 Prozent mit erneuerbarer Energie erzeugt wird. Erfolgt die Speisung des Wärmeverbundes mittels Abwärme einer Kehrichtverbrennungsanlage, muss die Wärmemenge für die Ausrichtung von Beiträgen mindestens zu 50 Prozent mit erneuerbarer
+Energie erzeugt werden. *
 3
-Erfolgt die Speisung des Wärmeverbundes mittels Abwärme einer Kehrichtverbrennungsanlage, muss die Heizleistung für die Ausrichtung von Beiträgen mindestens zu 50 Prozent mit erneuerbarer Energie erbracht werden.
+Massgebend für die Berechnung der Heizleistung gemäss Absatz 2 ist der Wärmebezug bestehender Gebäude, in denen durch den Wärmenetzanschluss bestehende
+Ölheizungen, Erdgasheizungen oder elektrische Widerstandsheizung ersetzt werden. *
 4
-Massgebend für die Berechnung der Heizleistung ist nur der Wärmebezug bestehender Gebäude.
+Für Anschlüsse an in Betrieb stehenden Wärmeverbünde können Beiträge ausgerichtet werden, wenn damit bestehende Ölheizungen, Erdgasheizungen oder elektrische Widerstandsheizungen ersetzt werden und keine Erweiterung des Wärmeverbunds im Sinne von Absatz 1 vorliegt. *
+5
+Gefördert werden nur Anlagen, welche dem Stand der Technik entsprechen. Als
+Voraussetzung für die Ausrichtung von Förderbeiträgen kann ein Nachweis über die
+Qualitätssicherung verlangt und zusätzlich ein Qualitätsmanagement gefordert werden. *
 Art. 42
-Bestehende Bauten und haustechnische Anlagen
+Komfortlüftungsanlagen *
 1
-Bauten und haustechnische Anlagen gelten zur Bestimmung der Förderberechtigung als bestehend, wenn sie vor mehr als fünf Jahren erstellt worden sind.
+Als Massnahme zur Steigerung der Energieeffizienz gemäss Artikel 20 des Gesetzes gilt insbesondere die Erstinstallation einer Komfortlüftungsanlage mit Zuluft,
+Abluft und Wärmerückgewinnung in einer bestehenden Baute. Gefördert werden nur
+Anlagen, welche dem Stand der Technik entsprechen. *
+
+16
+
+820.210
 Art. 43
-Thermische Solaranlagen und Wärmepumpenboiler
+Bestehende Bauten und haustechnische Anlagen *
 1
-Beiträge gemäss Artikel 20 des Gesetzes können an thermische Solaranlagen und
-Wärmepumpenboiler zur Erzeugung von Brauchwarmwasser sowie zur Heizungsunterstützung ausgerichtet werden, unabhängig von der energetischen Qualität des
-betroffenen Gebäudes.
+Bauten und haustechnische Anlagen gelten zur Bestimmung der Förderberechtigung als bestehend, wenn sie vor mehr als fünf Jahren erstellt worden sind. *
 2
-Die Absorberfläche thermischer Solaranlagen hat mindestens 4 m² zu betragen. Sie
-darf sieben Prozent der Energiebezugsfläche nicht übersteigen.
+Beiträge gemäss Artikel 19 des Gesetzes werden nur für Massnahmen an bestehenden Bauten oder Gebäudeteilen ausgerichtet, deren Errichtung vor dem Jahr 2000
+bewilligt wurde (Baubewilligungsjahr). *
 3
-Als Voraussetzung für die Ausrichtung von Förderbeiträgen kann ein Nachweis
-über die Qualitätssicherung verlangt werden.
+…*
 Art. 44
 Nutzungsgradverbesserungen
 1
@@ -792,20 +782,17 @@ Art. 45
 Beitragsrahmen
 1
 Gemäss Artikel 18 des Gesetzes werden für Neubauten mit Vorbildcharakter Beiträge bis 100 000 Franken ausgerichtet.
-
-16
-
-820.210
 2
-
-Gemäss Artikel 19 des Gesetzes werden für Massnahmen an der Gebäudehülle Beiträge bis 100 000 Franken ausgerichtet.
+Gemäss Artikel 19 des Gesetzes werden für Massnahmen an der Gebäudehülle Beiträge bis 200 000 Franken ausgerichtet (einschliesslich eines allfälligen Gesamtsanierungsbonus). *
 3
-Gemäss Artikel 20 und 22 des Gesetzes werden folgende Beiträge ausgerichtet:
-a)
-bei Massnahmen an haustechnischen Anlagen bis 200 000 Franken;
-b)
-bei thermischen Solaranlagen und Wärmepumpenboiler bis 50 000 Franken;
-c) * bei Wärmeverbünden bis 200 000 Franken.
+Gemäss Artikel 20 und 22 des Gesetzes werden bei Massnahmen an haustechnischen Anlagen folgende Beiträge ausgerichtet: *
+a) * bei Holzheizungen und Wärmepumpen bis 200 000 Franken (einschliesslich
+eines allfälligen Zusatzbeitrags für das Wärmeverteilsystem);
+b) * bei thermischen Solaranlagen bis 50 000 Franken;
+c) * bei Wärmeverbünden bis 200 000 Franken für das Wärmenetz;
+d) * bei Anschlüssen an einen in Betrieb stehenden Wärmeverbund bis 100 000
+Franken (einschliesslich eines allfälligen Zusatzbeitrags für das Wärmeverteilsystem);
+e) * bei Komfortlüftungsanlagen bis 100 000 Franken.
 4
 Gemäss Artikel 21 des Gesetzes werden an Nutzungsgradverbesserungen Beiträge
 bis 100 000 Franken ausgerichtet.
@@ -815,6 +802,14 @@ CO2-Wirkung der geförderten Massnahmen
 Erzielt eine vom Kanton finanziell geförderte Massnahme eine Wirkung in Form
 einer CO2-Einsparung, so beansprucht der Kanton diese CO2-Wirkung für die Abrechnung der Globalbeiträge gegenüber dem Bund. Die CO2-Wirkung kann nicht
 aufgeteilt oder anderen Organisationen abgetreten werden.
+
+17
+
+820.210
+2
+
+Die von der CO2-Abgabe gemäss dem Bundesgesetz über die Reduktion der CO2Emissionen1) befreiten Unternehmen sind nicht förderberechtigt, sofern es sich um
+Förderprogramme handelt, die vom Bund durch Globalbeiträge mitfinanziert werden. *
 Art. 46
 Vollzugsrichtlinien
 1
@@ -843,10 +838,6 @@ ab und erlässt Anordnungen nach Artikel 14 des Gesetzes, soweit nichts anderes 
 Die Zuständigkeit zur Durchführung von Verfahren nach dem V. Titel des Gesetzes,
 namentlich zur Verfolgung und Beurteilung von Übertretungen, liegt in kantonalen
 Angelegenheiten beim Amt für Energie und Verkehr. *
-
-17
-
-820.210
 Art. 49
 Inhalt des Baugesuches
 1
@@ -857,6 +848,14 @@ Das Baugesuch hat die für das Objekt relevanten energetischen Daten zur Ermittl
 zudem die erwartete Veränderung des Energiebedarfs auszuweisen.
 3
 Das zuständige Departement legt die Einzelheiten fest.
+
+1)
+
+18
+
+SR 641.71
+
+820.210
 Art. 50
 Kommunale Vollzugsaufgaben
 1
@@ -889,7 +888,7 @@ Inkrafttreten
 1
 Diese Verordnung tritt auf den 1. Januar 2011 in Kraft.
 
-18
+19
 
 820.210
 
@@ -907,6 +906,53 @@ Beschluss
 17.12.2013
 17.12.2013
 17.12.2013
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+
+20
 
 Inkrafttreten
 01.01.2011
@@ -921,6 +967,51 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Element
 Erlass
@@ -935,6 +1026,51 @@ Art. 45 Abs. 3, c)
 Art. 45a
 Art. 48 Abs. 2
 Art. 48 Abs. 3
+Art. 3 Abs. 2, h)
+Art. 36 Abs. 1
+Art. 36 Abs. 2
+Art. 38 Abs. 1
+Art. 38 Abs. 1, a)
+Art. 38 Abs. 1, b)
+Art. 38 Abs. 1, c)
+Art. 38 Abs. 1, d)
+Art. 38 Abs. 1, e)
+Art. 39 Abs. 1
+Art. 39 Abs. 2
+Art. 39 Abs. 3
+Art. 39 Abs. 4
+Art. 40
+Art. 40 Abs. 1
+Art. 40 Abs. 2
+Art. 40 Abs. 3
+Art. 40 Abs. 4
+Art. 40 Abs. 5
+Art. 40a Abs. 1
+Art. 40a Abs. 2
+Art. 40b
+Art. 41 Abs. 1
+Art. 41 Abs. 2
+Art. 41 Abs. 3
+Art. 41 Abs. 4
+Art. 41 Abs. 5
+Art. 42
+Art. 42 Abs. 1
+Art. 43
+Art. 43 Abs. 1
+Art. 43 Abs. 2
+Art. 43 Abs. 3
+Art. 45 Abs. 2
+Art. 45 Abs. 3
+Art. 45 Abs. 3, a)
+Art. 45 Abs. 3, b)
+Art. 45 Abs. 3, c)
+Art. 45 Abs. 3, d)
+Art. 45 Abs. 3, e)
+Art. 45a Abs. 2
+Anhang 05
+Anhang 10
+Anhang 11
+Anhang 12
 
 Änderung
 Erstfassung
@@ -949,11 +1085,98 @@ geändert
 eingefügt
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+Inhalt geändert
+Inhalt geändert
+aufgehoben
+aufgehoben
 
 AGS Fundstelle
--
-
-19
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
 
 820.210
 
@@ -962,45 +1185,178 @@ Element
 Erlass
 Art. 3 Abs. 2, d)
 Art. 3 Abs. 2, h)
+Art. 3 Abs. 2, h)
 Art. 3 Abs. 2, i)
 Art. 27 Abs. 1
+Art. 36 Abs. 1
+Art. 36 Abs. 2
+Art. 38 Abs. 1
+Art. 38 Abs. 1, a)
+Art. 38 Abs. 1, b)
+Art. 38 Abs. 1, c)
+Art. 38 Abs. 1, d)
+Art. 38 Abs. 1, e)
+Art. 39 Abs. 1
+Art. 39 Abs. 2
+Art. 39 Abs. 3
+Art. 39 Abs. 4
+Art. 40
+Art. 40 Abs. 1
+Art. 40 Abs. 2
+Art. 40 Abs. 3
+Art. 40 Abs. 4
+Art. 40 Abs. 5
 Art. 40a
+Art. 40a Abs. 1
+Art. 40a Abs. 2
+Art. 40b
 Art. 40b
 Art. 41
+Art. 41 Abs. 1
+Art. 41 Abs. 2
+Art. 41 Abs. 3
+Art. 41 Abs. 4
+Art. 41 Abs. 5
+Art. 42
+Art. 42 Abs. 1
+Art. 43
+Art. 43 Abs. 1
+Art. 43 Abs. 2
+Art. 43 Abs. 3
+Art. 45 Abs. 2
+Art. 45 Abs. 3
+Art. 45 Abs. 3, a)
+Art. 45 Abs. 3, b)
 Art. 45 Abs. 3, c)
+Art. 45 Abs. 3, c)
+Art. 45 Abs. 3, d)
+Art. 45 Abs. 3, e)
 Art. 45a
+Art. 45a Abs. 2
 Art. 48 Abs. 2
 Art. 48 Abs. 3
-
-20
+Anhang 05
+Anhang 10
+Anhang 11
+Anhang 12
 
 Beschluss
 12.10.2010
 17.12.2013
 17.12.2013
+25.10.2016
 17.12.2013
 17.12.2013
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+17.12.2013
+25.10.2016
+25.10.2016
+17.12.2013
+25.10.2016
+17.12.2013
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+17.12.2013
+25.10.2016
+25.10.2016
+25.10.2016
+17.12.2013
+25.10.2016
 17.12.2013
 17.12.2013
-17.12.2013
-17.12.2013
-17.12.2013
-17.12.2013
-17.12.2013
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
 
 Inkrafttreten
 01.01.2011
 01.01.2014
 01.01.2014
+01.01.2017
 01.01.2014
 01.01.2014
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2014
+01.01.2017
+01.01.2017
+01.01.2014
+01.01.2017
+01.01.2014
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2014
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2014
+01.01.2017
 01.01.2014
 01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Änderung
 Erstfassung
@@ -1008,16 +1364,107 @@ aufgehoben
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
 eingefügt
 eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
 totalrevidiert
 geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 geändert
 eingefügt
+Inhalt geändert
+Inhalt geändert
+aufgehoben
+aufgehoben
 
 AGS Fundstelle
--
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+
+21
 
 820.210-A1
 
@@ -1363,175 +1810,108 @@ Hallenbäder
 
 Anhang 5: Die für den Systemnachweis zu verwendenden
 Klimastationen der einzelnen Gemeinden (Art. 7 BEV)
-(Stand 1. Januar 2014)
-
+(Stand 1. Januar 2017)
 Die Gemeinden des Kantons Graubünden sind jeweils einer von insgesamt sechs
 Klimastationen (Chur, Davos, Disentis, Samedan, Scuol und Robbia) zugeordnet.
 Die Klimadaten der einzelnen Stationen sind im Merkblatt SIA 2028, Klimadaten
 für Bauphysik, Energie- und Gebäudetechnik, Ausgabe 2010, festgelegt.
-
-Gemeinde/Ort
-
-Station
-
-Gemeinde/Ort
+Gemeinde
 
 Station
 
-Almens
+Gemeinde
 
-Chur
+Station
 
-Brusio
-
-Robbia
-
-Alvaneu
+Albula/Alvra
 
 Davos
 
-Buseno
+Celerina/Schlarigna
 
-Robbia
-
-Alvaschein
-
-Davos
-
-Cama
-
-Robbia
+Samedan
 
 Andeer
 
 Davos
 
-Castaneda
+Chur
 
-Robbia
+Chur
 
 Andiast
 
 Disentis
 
-Casti-Wergenstein
+Churwalden
 
 Davos
-
-Ardez
-
-Scuol
-
-Cauco
-
-Robbia
 
 Arosa
 
 Davos
 
-Cazis
+Conters i.P.
 
-Chur
-
-Arvigo
-
-Robbia
-
-Celerina /
-Schlarigna
-
-Samedan
+Davos
 
 Avers
 
 Davos
 
-Chur
+Davos
 
-Chur
+Davos
 
 Bergün/Bravuogn
 
 Davos
 
-Churwalden
+Disentis/Mustér
 
-Davos
+Disentis
 
 Bever
 
 Samedan
 
-Conters i.P.
+Domat/Ems
 
-Davos
-
-Bivio
-
-Davos
-
-Cunter
-
-Davos
+Chur
 
 Bonaduz
 
 Chur
 
-Davos
+Domleschg
 
-Davos
-
-Braggio
-
-Robbia
-
-Disentis/Mustér
-
-Disentis
+Chur
 
 Bregaglia
 
 Robbia
 
-Domat/Ems
+Donat
 
-Chur
+Davos
 
 Breil/Brigels
 
 Disentis
 
-Donat
-
-Davos
-
-Brienz/Brinzauls
-
-Davos
-
 Falera
 
 Disentis
 
-1
+Brusio
 
-820.210-A5
-
-Gemeinde/Ort
-
-Station
-
-Gemeinde/Ort
-
-Station
+Robbia
 
 Felsberg
 
 Chur
 
-Leggia
+Buseno
 
 Robbia
 
@@ -1539,15 +1919,15 @@ Ferrera
 
 Davos
 
-Lohn
+Calanca
 
-Davos
+Robbia
 
 Fideris
 
 Chur
 
-Lostallo
+Cama
 
 Robbia
 
@@ -1555,83 +1935,50 @@ Filisur
 
 Davos
 
-Lumnezia
+Castaneda
 
-Disentis
+Robbia
 
 Fläsch
 
 Chur
 
-Luzein
+Casti-Wergenstein
 
-Chur
+Davos
 
 Flerden
 
 Chur
 
-Madulain
+Cazis
 
-Samedan
+Chur
 
 Flims
 
 Disentis
 
-Maienfeld
+1
 
-Chur
+820.210-A5
+Gemeinde
 
-Ftan
+Station
 
-Scuol
+Gemeinde
 
-Maladers
-
-Chur
+Station
 
 Furna
 
 Chur
 
-Malans
-
-Chur
-
-Fürstenau
-
-Chur
-
-Marmorera
-
-Davos
-
-Grono
-
-Robbia
-
-Masein
-
-Chur
-
-Grüsch
-
-Chur
-
-Mathon
-
-Davos
-
-Guarda
-
-Scuol
-
 Medel/Lucmagn
 
 Disentis
 
-Haldenstein
+Fürstenau
 
 Chur
 
@@ -1639,35 +1986,59 @@ Mesocco
 
 Robbia
 
+Grono
+
+Robbia
+
+Mutten
+
+Davos
+
+Grüsch
+
+Chur
+
+Nufenen
+
+Davos
+
+Haldenstein
+
+Chur
+
+Obersaxen Mundaun
+
+Disentis
+
 Hinterrhein
 
 Davos
 
-Mon
+Pontresina
 
-Davos
+Samedan
 
 Ilanz/Glion
 
 Disentis
 
-Mulegns
+Poschiavo
 
-Davos
+Robbia
 
 Jenaz
 
 Chur
 
-Mundaun
+Rhäzüns
 
-Disentis
+Chur
 
 Jenins
 
 Chur
 
-Mutten
+Rongellen
 
 Davos
 
@@ -1675,116 +2046,19 @@ Klosters-Serneus
 
 Davos
 
-Nufenen
+Rossa
 
-Davos
+Robbia
 
 Küblis
 
 Davos
 
-Obersaxen
-
-Disentis
-
-Laax
-
-Disentis
-
-Paspels
-
-Chur
-
-Landquart
-
-Chur
-
-Pontresina
-
-Samedan
-
-Lantsch/Lenz
-
-Davos
-
-Poschiavo
-
-Robbia
-
-Lavin
-
-Scuol
-
-Pratval
-
-Chur
-
-La Punt
-Chamues-ch
-
-Samedan
-
-Schmitten
-
-Davos
-
-2
-
-820.210-A5
-
-Gemeinde/Ort
-
-Station
-
-Gemeinde/Ort
-
-Station
-
-Rhäzüns
-
-Chur
-
-Scuol
-
-Scuol
-
-Riom-Parsonz
-
-Davos
-
-Seewis i.P.
-
-Chur
-
-Rodels
-
-Chur
-
-Selma
-
-Robbia
-
-Rongellen
-
-Davos
-
-Sent
-
-Scuol
-
-Rossa
-
-Robbia
-
-Sils i.D.
-
-Chur
-
 Rothenbrunnen
 
 Chur
 
-Sils i.E./Segl
+La Punt Chamues-ch
 
 Samedan
 
@@ -1792,119 +2066,63 @@ Roveredo
 
 Robbia
 
-Silvaplana
-
-Samedan
-
-San Vittore
-
-Robbia
-
-Soazza
-
-Robbia
-
-St. Antönien
-
-Davos
-
-Splügen
-
-Davos
-
-St. Martin
+Laax
 
 Disentis
-
-Stierva
-
-Davos
-
-St. Moritz
-
-Samedan
-
-Sufers
-
-Davos
-
-Sta. Maria i.C.
-
-Robbia
-
-Sumvitg
-
-Disentis
-
-Saas i.P.
-
-Davos
-
-Sur
-
-Davos
 
 Safiental
 
 Disentis
 
-Surava
+Landquart
 
-Davos
+Chur
 
 Sagogn
 
 Disentis
 
-Susch
-
-Scuol
-
-Salouf
+Lantsch/Lenz
 
 Davos
 
-Tamins
-
-Chur
-
 Samedan
 
 Samedan
 
-Tarasp
+Leggia
 
-Scuol
+Robbia
 
 Samnaun
 
 Scuol
 
-Thusis
-
-Chur
-
-Savognin
+Lohn
 
 Davos
 
-Tiefencastel
+San Vittore
 
-Davos
+Robbia
+
+Lostallo
+
+Robbia
 
 S-chanf
 
 Samedan
 
-Tinizong-Rona
+Lumnezia
 
-Davos
+Disentis
 
 Scharans
 
 Chur
 
-Tomils
+Luzein
 
 Chur
 
@@ -1912,51 +2130,74 @@ Schiers
 
 Chur
 
-Trimmis
+Madulain
 
-Chur
+Samedan
 
 Schluein
 
 Disentis
 
-Trin
-
-Disentis
-
-Trun
-
-Disentis
-
-Valsot
-
-Scuol
-
-Tschappina
+Maienfeld
 
 Chur
 
-Vaz/Obervaz
+Schmitten
 
 Davos
 
-3
+Maladers
+
+Chur
+
+Scuol
+
+Scuol
+
+Malans
+
+Chur
+
+Seewis i.P.
+
+Chur
+
+Masein
+
+Chur
+
+Sils i.D.
+
+Chur
+
+Mathon
+
+Davos
+
+Sils i.E./Segl
+
+Samedan
+
+2
 
 820.210-A5
-
-Gemeinde/Ort
-
-Station
-
-Gemeinde/Ort
+Gemeinde
 
 Station
 
-TschiertschenPraden
+Gemeinde
+
+Station
+
+Silvaplana
+
+Samedan
+
+Tschiertschen-Praden
 
 Davos
 
-Verdabbio
+Soazza
 
 Robbia
 
@@ -1964,12 +2205,71 @@ Tujetsch
 
 Disentis
 
-Waltensburg /
-Vuorz
+Splügen
+
+Davos
+
+Untervaz
+
+Chur
+
+St. Moritz
+
+Samedan
+
+Urmein
+
+Chur
+
+Sta. Maria i.C.
+
+Robbia
+
+Val Müstair
+
+Scuol
+
+Sufers
+
+Davos
+
+Vals
 
 Disentis
 
-Untervaz
+Sumvitg
+
+Disentis
+
+Valsot
+
+Scuol
+
+Surses
+
+Davos
+
+Vaz/Obervaz
+
+Davos
+
+Tamins
+
+Chur
+
+Verdabbio
+
+Robbia
+
+Thusis
+
+Chur
+
+Waltensburg/Vuorz
+
+Disentis
+
+Trimmis
 
 Chur
 
@@ -1977,31 +2277,31 @@ Zernez
 
 Scuol
 
-Urmein
+Trin
 
-Chur
+Disentis
 
 Zillis-Reischen
 
 Davos
 
-Val Müstair
+Trun
 
-Scuol
+Disentis
 
 Zizers
 
 Chur
 
-Vals
+Tschappina
 
-Disentis
+Chur
 
 Zuoz
 
 Samedan
 
-4
+3
 
 820.210-A6
 
@@ -2146,9 +2446,9 @@ bei λ > 0,03 W/mK bis λ ≤ 0,05 W/mK
 
 Anhang 10: U-Wert-Grenzwerte bei Förderbeiträgen an
 die Gebäudehülle (Art. 39 BEV)
-(Stand 1. Januar 2014)
+(Stand 1. Januar 2017)
 
-Grenzwerte U li in W/(m2K)
+Grenzwerte Uli in W/(m2K)
 Bauteil gegen
 
 Aussenklima oder weniger
@@ -2167,165 +2467,18 @@ opake Bauteile
 0,25
 0,25
 
-Fenster, U Glas
+Fenster, UGlas
 
 0,70
 
 0,70
 
-Bauteil
+Glasabstandhalter aus
+Kunststoff oder Edelstahl
 
-1
-
-820.210-A11
-
-Anhang 11: U-Wert-Grenzwerte bei Förderbeiträgen an
-haustechnische Anlagen (Art. 40 BEV)
-(Stand 1. Januar 2014)
-
-Grenzwerte U li in W/(m2K)
-Bauteil gegen
-
-Aussenklima oder weniger
-als 2 m im Erdreich
-
-unbeheizte Räume oder
-mehr als 2 m im Erdreich
-
-opake Bauteile
-- Dach, Decke,
-- Wand, Boden
-
-0,30
-0,30
-
-0,40
-0,40
-
-Fenster, U Glas
-
-1,20
-
-1,20
+Glasabstandhalter aus
+Kunststoff oder Edelstahl
 
 Bauteil
-
-1
-
-820.210-A12
-
-Anhang 12: Gemeinden mit einer Jahresmitteltemperatur
-von mehr als 7,3° C (Art. 40a BEV)
-(Stand 1. Januar 2014)
-
-Berechnet gemäss Norm SIA 381/3 und basierend auf den Meteodaten nach SIA
-Merkblatt 2028 (Ausgabe 2010).
-Almens
-
-Fläsch
-
-Masein
-
-Schluein
-
-Arvigo
-
-Fürstenau
-
-Mesocco
-
-Selma
-
-Bonaduz
-
-Grono
-
-Paspels
-
-Sils i.D.
-
-Bregalia
-
-Grüsch
-
-Poschiavo
-
-Soazza
-
-Brusio
-
-Haldenstein
-
-Pratval
-
-Sta. Maria i.C.
-
-Buseno
-
-Jenaz
-
-Rhäzüns
-
-Tamins
-
-Cama
-
-Jenins
-
-Rodels
-
-Thusis
-
-Castaneda
-
-Landquart
-
-Rossa
-
-Tomils
-
-Cauco
-
-Leggia
-
-Rothenbrunnen
-
-Trimmis
-
-Cazis
-
-Lostallo
-
-Roveredo
-
-Untervaz
-
-Chur
-
-Luzein
-
-Sagogn
-
-Verdabbio
-
-Domat/Ems
-
-Maienfeld
-
-San Vittore
-
-Zizers
-
-Felsberg
-
-Maladers
-
-Scharans
-
-Fideris
-
-Malans
-
-Schiers
 
 1
