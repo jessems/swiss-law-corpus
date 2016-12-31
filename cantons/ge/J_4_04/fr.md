@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 04"
 title: "Loi sur l’insertion et l'aide sociale individuelle"
 lang: "fr"
-version: "2015-12-19"
-source: "https://www.lexfind.ch/tolv/179029/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/179030/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31759"
 format: "pdf"
 ---
@@ -51,8 +51,6 @@ Art. 4 Collaboration interinstitutionnelle
 2 A cet effet, il établit des conventions de collaboration avec les différents services publics concernés, lesquelles règlent notamment la clarification des compétences et la coordination
 entre services, dans le cadre des dispositions légales et réglementaires.
 3 L'Hospice général peut établir un contrat de prestations avec des organismes privés, dans le cadre des dispositions légales et réglementaires.
-4 Les communes mettent à disposition les locaux nécessaires à l'Hospice général pour les activités d'aide sociale, moyennant l'octroi de subventions tenant compte de leur capacité
-financière.(1)
 
 Titre II Prestations
 Chapitre I Accompagnement social
@@ -92,10 +90,10 @@ b) de l'obligation d'entretien des père et mère prévue par les articles 276 e
 3 En cas de désaccord ou lorsque le débiteur refuse de s'acquitter de sa contribution, l'Hospice général est habilité à saisir les tribunaux. (3)
 4 Le département des finances est autorisé à communiquer au personnel de l'Hospice général chargé de l'application de la présente disposition les renseignements nécessaires pour
 évaluer les ressources des personnes visées par l'alinéa 2, soit en particulier leur revenu net retenu pour déterminer le taux d’imposition, ainsi que leur fortune nette avant déductions
-
 sociales, selon la législation genevoise sur l’imposition des personnes physiques.(3)
 
 Section 2 Bénéficiaires
+
 Art. 11 Principes
 1 Ont droit à des prestations d'aide financière prévues par la présente loi les personnes qui :
 a) ont leur domicile et leur résidence effective sur le territoire de la République et canton de Genève,
@@ -181,15 +179,29 @@ ne dépasse pas les limites fixées par règlement du Conseil d'Etat.
 2 Font partie des besoins de base :
 a) le forfait pour l'entretien fixé par règlement du Conseil d'Etat;
 b) le loyer ainsi que les charges ou, si le demandeur est propriétaire de sa demeure permanente, les intérêts hypothécaires, dans les limites fixées par règlement du Conseil
-
 d'Etat;
-c) la prime d'assurance-maladie obligatoire des soins, mais au maximum le montant correspondant à la prime moyenne cantonale fixée par le Département fédéral de l'intérieur,
-sous réserve des exceptions temporaires prévues par règlement du Conseil d'Etat pour les nouvelles personnes présentant une demande d'aide sociale et dont la prime
-d'assurance-maladie obligatoire dépasse la prime moyenne cantonale;
+c) la prime d’assurance-maladie obligatoire des soins, prise en charge selon les modalités définies aux articles 21A et 21B; (12)
 d) les prestations circonstancielles destinées à prendre en charge d'autres frais, définies par règlement du Conseil d'Etat.
+
 3 Le Conseil d'Etat définit par règlement les suppléments d'intégration pris en compte, en dérogation à l'article 25, alinéa 1, lettre a, dans le calcul du droit aux prestations d'aide
 financière. Il en fixe les montants et les conditions d'octroi.(4)
 4 Le Conseil d’Etat peut indexer les prestations d’aide financière selon l'évolution des barèmes intercantonaux. (4)
+Art. 21A(12) Modalités relatives à la prise en charge de la prime d’assurance-maladie obligatoire des soins des adultes et des jeunes adultes âgés entre 18 et 25 ans révolus
+1 Pour les adultes et les jeunes adultes âgés entre 18 et 25 ans révolus, la prime d’assurance-maladie obligatoire des soins est prise en charge à concurrence de la prime cantonale de
+référence.
+2 La prime cantonale de référence, fixée chaque année par arrêté du Conseil d’Etat, se fonde sur les primes les plus économiques proposées par une sélection d’assureurs pratiquant
+dans le canton. Les modalités de calcul de cette prime sont précisées par règlement.
+3 La prime cantonale de référence est inférieure à la prime moyenne cantonale fixée par le Département fédéral de l’intérieur.
+4 Le Conseil d’Etat définit par règlement :
+a) les situations des personnes, dont notamment celles qui ont des frais de maladie élevés, qui permettent, en dérogation à l’alinéa 1, une prise en charge de la prime
+d’assurance-maladie obligatoire des soins, avec une franchise minimale, à concurrence de la prime moyenne cantonale définie par le Département fédéral de l’intérieur;
+b) les exceptions temporaires pour les nouvelles personnes présentant une demande d’aide sociale et dont la prime d’assurance-maladie obligatoire des soins dépasse la prime
+cantonale de référence au sens de l’alinéa 1, respectivement la prime moyenne cantonale mentionnée à la lettre a.
+Art. 21B(12) Modalités relatives à la prise en charge de la prime d’assurance-maladie obligatoire des soins des assurés âgés de moins de 18 ans révolus
+1 Pour les assurés âgés de moins de 18 ans révolus, la prime d’assurance-maladie obligatoire des soins est prise en charge à concurrence de la prime moyenne cantonale fixée par le
+Département fédéral de l’intérieur.
+2 Sont réservées les exceptions temporaires prévues par règlement du Conseil d’Etat pour les nouvelles personnes présentant une demande d’aide sociale et dont la prime
+d’assurance-maladie obligatoire des soins dépasse la prime moyenne cantonale.
 Art. 22(9) Revenus pris en compte
 1 Sont pris en compte les revenus et les déductions sur le revenu prévus aux articles 4 et 5 de la loi sur le revenu déterminant unifié, du 19 mai 2005, sous réserve des exceptions
 figurant aux alinéas 2 et 3 ci-dessous.
@@ -256,6 +268,7 @@ les affecter à ce but, l'Hospice général verse les prestations à un tiers qu
 3 Les prestations versées à un tiers ne peuvent être compensées avec des créances à l'égard du bénéficiaire. Elles doivent être utilisées exclusivement pour l'entretien du bénéficiaire
 et des personnes dont il a la charge.
 4 Le tiers qui reçoit les prestations d'aide financière doit faire rapport sur leur emploi à l'Hospice général.
+
 5 Le conjoint ou le partenaire enregistré est assimilé à un tiers.
 Art. 30 Compensation
 L'Hospice général peut compenser les sommes dues par le bénéficiaire avec des prestations d’aide financière échues qu’il est tenu de verser au sens de la présente loi, pour autant
@@ -267,7 +280,6 @@ Les prestations d'aide financière prévues par la présente loi doivent faire l
 Art. 32 Collaboration du demandeur
 1 Le demandeur ou son représentant légal doit fournir gratuitement tous les renseignements nécessaires pour établir son droit et fixer le montant des prestations d'aide financière.
 2 Il doit autoriser l'Hospice général à prendre des informations à son sujet qui sont nécessaires pour déterminer son droit. En particulier, il doit lever le secret bancaire et fiscal à la
-
 demande de l'Hospice général.
 3 Il doit se soumettre à une enquête de l’Hospice général lorsque celui-ci le demande.
 4 Ces obligations valent pour tous les membres du groupe familial.
@@ -342,6 +354,7 @@ pas de son travail, ou encore lorsque l'équité l'exige pour d'autres raisons.
 plus tard 10 ans après la survenance du fait.
 Art. 41 Obligations des héritiers
 1 Lorsqu'une personne décède alors qu'elle est au bénéfice des prestations d'aide financière prévue par la présente loi, ses héritiers doivent rembourser les prestations dont a bénéficié
+
 le défunt à concurrence de l'actif net recueilli, avant calcul des droits de succession.
 2 Le droit de demander le remboursement se prescrit par 10 ans à partir du dernier versement de prestations d'aide financière octroyée par l'Hospice général.
 Art. 42 Remise
@@ -352,7 +365,6 @@ Art. 42 Remise
 Chapitre III(6) Insertion professionnelle
 Art. 42A(6) Principe
 1 Toute personne majeure bénéficiant de prestations d'aide financière met tout en œuvre pour retrouver un emploi.
-
 2 A cette fin, elle peut bénéficier des mesures d’insertion professionnelle mises en place par l’Etat dans le cadre des dispositifs prévus par la présente loi ainsi que de l’allocation de
 retour en emploi et des emplois de solidarité sur le marché complémentaire prévus par la loi en matière de chômage, du 11 novembre 1983.(11)
 3 Dans la mise en place des mesures d'insertion professionnelle, l'Etat veille à éviter toute concurrence tant avec les entreprises commerciales genevoises, en particulier celles régies
@@ -427,6 +439,7 @@ c) la mise à disposition de vêtements et d'articles d'hygiène de base;
 d) les soins de santé indispensables;
 e) l'octroi, en cas de besoin établi, d'autres prestations de première nécessité.
 2 Le règlement d'exécution précise la nature et l'étendue des prestations d'aide d'urgence.
+
 Art. 45 Subsidiarité des prestations et procédure
 1 Les prestations d'aide d'urgence sont subsidiaires à toute autre prestation ou source de revenu.
 2 Le demandeur doit collaborer à l'établissement des faits nécessaires au traitement de sa demande.
@@ -437,7 +450,6 @@ Art. 46 Information
 Les organes d'application veillent à ce que les personnes concernées disposent de l'information sur l'obtention et la nature de ces prestations d'aide.
 Art. 47 Décisions et voies de droit
 Les décisions rendues en application des dispositions du présent chapitre sont écrites et motivées. Elles indiquent les voies de droit, sont notifiées sans délai et remises en mains
-
 propres du destinataire.
 
 Titre III Procédure, voies de droit, dispositions pénales
@@ -529,7 +541,6 @@ du bénéficiaire ou en cas d'aliénation de l'immeuble. (6)
 Hypothèques légales
 
 11 Les hypothèques légales constituées en application des articles 8 et 25 de l'ancienne loi sont maintenues et garantissent la créance de l'Hospice général pour les prestations
-
 accordées sur la base de ladite loi. (6)
 Principe et calcul des prestations d’aide financière
 
@@ -537,6 +548,21 @@ Principe et calcul des prestations d’aide financière
 règlement d’application, pour :
 a) le loyer et les charges ou, si le demandeur est propriétaire de sa demeure permanente, les intérêts hypothécaires;
 b) la franchise mensuelle déduite sur le revenu d’une activité lucrative. (6)
+Modifications du 17 décembre 2015
+Application progressive de la prime cantonale de référence
+
+13 L’application de la prime cantonale de référence intervient de manière progressive :
+a) pendant un délai de 2 ans dès l’entrée en vigueur des modifications du 17 décembre 2015, les bénéficiaires de prestations d’aide sociale sont incités à choisir un contrat
+d’assurance-maladie obligatoire des soins permettant la prise en charge de leur prime en application des modalités définies par les nouvelles dispositions. Pendant ce délai, la
+prise en charge de la prime d’assurance-maladie obligatoire des soins selon l’ancien droit reste possible;
+b) dès la troisième année suivant l’entrée en vigueur des modifications du 17 décembre 2015, la prime d’assurance-maladie obligatoire des soins est prise en charge
+exclusivement en application du nouveau droit.(12)
+Exception à l’application de la prime cantonale de référence pour les bénéficiaires qui perdraient leur droit à l’aide sociale
+
+14 Pour les personnes qui sont au bénéfice de l’aide sociale au moment de l’entrée en vigueur des modifications du 17 décembre 2015 et qui perdraient leur droit à ces prestations en
+raison de la prise en compte de la prime cantonale de référence, les besoins de base au sens de l’article 21, alinéa 2, continuent à être calculés selon l’ancien droit, soit avec la prise
+en compte de la prime d’assurance-maladie obligatoire des soins, à concurrence de la prime moyenne cantonale fixée par le Département fédéral de l’intérieur, et cela aussi longtemps
+qu’elles remplissent les autres conditions pour être bénéficiaires de prestations d’aide sociale.(12)
 
 RSG
 
@@ -570,6 +596,8 @@ a. : 19
 9. n. : (d. : 23/4 >> 23/5) 23/4; n.t. : 22, 23/1
 10. n.t. : 4°cons.
 11. n.t. : 42A/2
+12. n. : 21A, 21B, 60/13, 60/14; n.t. : 21/2c
+13. a. : 4/4
 
 26.06.2008
 11.11.2008
@@ -589,9 +617,13 @@ a. : 19
 05.06.2014
 23.01.2015
 18.09.2015
+17.12.2015
+18.03.2016
 
 01.11.2012
 15.05.2014
 06.09.2014
 21.03.2015
 19.12.2015
+01.01.2017
+01.01.2017
