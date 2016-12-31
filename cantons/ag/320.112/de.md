@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "320.112"
 title: "Verordnung über den Vollzug der eidgenössischen Epidemiengesetzgebung"
 lang: "de"
-version: "2016-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/320.112/versions/2178/show_as_json"
+version: "2017-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/320.112/versions/2332/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1719"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über den Vollzug der eidgenössischen Epidemiengesetzgebung
 
 (VV EpiG)
 
-Vom 28.10.2015 (Stand 01.01.2016)
+Vom 28.10.2015 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -33,7 +33,7 @@ beschliesst:
 
 <sup>2</sup> Sie oder er wird unterstützt durch
 
-- a) die Amtsärztinnen und -ärzte,
+- a) \* die Infektionsärztinnen und -ärzte,
 - b) die Kantonsapothekerin oder den Kantonsapotheker,
 - c) die Kantonstierärztin oder den Kantonstierarzt,
 - d) die Kantonschemikerin oder den Kantonschemiker.
@@ -92,12 +92,14 @@ Grünenfelder
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 28.10.2015 | 01.01.2016 | Erlass | Erstfassung | 2015/6-20 |
+| 02.11.2016 | 01.01.2017 | § 2 Abs. 2, lit. a) | geändert | 2016/7-37 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 28.10.2015 | 01.01.2016 | Erstfassung | 2015/6-20 |
+| § 2 Abs. 2, lit. a) | 02.11.2016 | 01.01.2017 | geändert | 2016/7-37 |
 
 [^1]: SR 818.101
 [^2]: SR 818.101.1
