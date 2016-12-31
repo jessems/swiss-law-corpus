@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "163.120"
 title: "Dekret über die Aargauische Pensionskasse"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/4758/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/4759/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1314"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Dekret
 über die Aargauische Pensionskasse
 (Pensionskassendekret)
-Vom 5. Dezember 2006 (Stand 1. Januar 2014)
+Vom 5. Dezember 2006 (Stand 1. Januar 2017)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 82 Abs. 1 lit. e der Kantonsverfassung und die §§ 5b und 5c des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung
@@ -32,13 +32,7 @@ vom 25. Juni 1982 2).
 Die APK hat ihren Sitz in Aarau.
 3
 Die APK wird im Kapitaldeckungsverfahren geführt. Sie bilanziert in geschlossener Kasse (Art. 65 BVG). *
-§ 2
-Zweck
-1
-Die APK versichert im Rahmen der bundesrechtlichen Vorschriften die Mitglieder
-des Obergerichts, die Angestellten und Beamten des Kantons und seiner selbstständigen Anstalten sowie die Angestellten der Gemeinden, deren Lohn direkt durch den
-Kanton ausgerichtet wird, gegen die wirtschaftlichen Folgen von Alter, Tod und
-Invalidität.
+
 1)
 2)
 
@@ -51,14 +45,21 @@ AGS 2007 S. 273
 1
 
 163.120
+§ 2
+Zweck
+Die APK versichert im Rahmen der bundesrechtlichen Vorschriften die Mitglieder
+des Regierungsrats, die nach dem 31. Dezember 2016 ihr Amt angetreten haben, die
+Mitglieder des Obergerichts, die Angestellten, die Beamtinnen und Beamten des
+Kantons und seiner selbstständigen Anstalten sowie die Angestellten der Gemeinden, deren Lohn direkt durch den Kanton ausgerichtet wird, gegen die wirtschaftlichen Folgen von Alter, Tod und Invalidität. *
 2
-
 Die APK kann in Absprache mit dem Regierungsrat einzelne Personalgruppen von
 der Beitrittspflicht ausnehmen, wenn diese bei einer anderen Vorsorgeeinrichtung
 im Rahmen der bundesrechtlichen Vorschriften versichert sind.
 3
 Die APK kann mit schriftlicher Anschlussvereinbarung weitere Arbeitgebende für
 die Versicherung ihres Personals aufnehmen.
+1
+
 § 3
 Selbstständigkeitsbereich
 Die APK ist im Rahmen dieses Dekrets und der bundesrechtlichen Bestimmungen
@@ -70,8 +71,10 @@ in der Gestaltung ihrer Leistungen und deren Finanzierung wie auch in ihrer Orga
 Vorsorgepläne *
 1
 Die APK legt unter Berücksichtigung der in den §§ 5–11 enthaltenen Eckwerte den
-Kernplan für die Mitglieder des Obergerichts, die Angestellten und Beamten des
-Kantons sowie die Angestellten der Gemeinden, deren Lohn direkt durch den Kanton ausgerichtet wird, fest. *
+Kernplan fest für die Mitglieder des Regierungsrats, die nach dem 31. Dezember
+2016 ihr Amt angetreten haben, die Mitglieder des Obergerichts, die Angestellten,
+die Beamtinnen und Beamten des Kantons sowie die Angestellten der Gemeinden,
+deren Lohn direkt durch den Kanton ausgerichtet wird. *
 2
 Für einzelne Personalgruppen kann die APK auf Verlangen Zusatzpläne vorsehen. *
 3
@@ -86,16 +89,18 @@ Als anrechenbarer Jahreslohn gilt der AHV-Jahreslohn vermindert um Lohnbestandte
 3
 Der Koordinationsabzug beträgt 30 % des anrechenbaren Jahreslohns, mindestens
 60 % und höchstens 100 % der maximalen AHV-Altersrente.
-§ 6
-Altersrücktritt
-1
-Das ordentliche Pensionierungsalter beträgt 65 Jahre.
-2
-Der Altersrücktritt kann auch vor oder nach Erreichen des ordentlichen Pensionierungsalters sowie in Teilschritten erfolgen.
 
 2
 
 163.120
+§ 6
+Altersrücktritt
+Das ordentliche Pensionierungsalter beträgt 65 Jahre.
+2
+Der Altersrücktritt kann auch vor oder nach Erreichen des ordentlichen Pensionierungsalters sowie in Teilschritten erfolgen.
+
+1
+
 § 7
 Sparguthaben, Spargutschriften
 Für die Versicherten wird mit Einlagen, Spargutschriften und Zinsen ein individuelles Sparguthaben gebildet, welches im Zeitpunkt des Altersrücktritts in eine Altersrente umgewandelt wird.
@@ -148,7 +153,6 @@ Umwandlungssatz wird nach versicherungstechnischen Grundsätzen festgelegt.
 Die Alterskinderrente beträgt 12,5 % der Altersrente.
 § 9
 Todesfallleistungen
-1
 Die Rente an die hinterbliebene Ehegattin beziehungsweise den hinterbliebenen
 Ehegatten oder die hinterbliebene Lebenspartnerin beziehungsweise den hinterbliebenen Lebenspartner beträgt:
 a)
@@ -156,17 +160,15 @@ beim Tod von Versicherten 60 % der vollen Invalidenrente,
 b)
 beim Tod von Rentnerinnen oder Rentnern 60 % der zuletzt ausgerichteten
 Alters- beziehungsweise Invalidenrente.
-2
-Werden keine Todesfallleistungen an die hinterbliebene Ehegattin beziehungsweise den hinterbliebenen Ehegatten oder die hinterbliebene Lebenspartnerin
-beziehungsweise den hinterbliebenen Lebenspartner fällig, so kann die APK ein
-Todesfallkapital ausrichten. Dieses darf nicht höher sein als das Sparguthaben der
-verstorbenen Person im Zeitpunkt des Todes.
+1
 
 3
 
 163.120
-3
+2
 
+Werden keine Todesfallleistungen an die hinterbliebene Ehegattin beziehungsweise den hinterbliebenen Ehegatten oder die hinterbliebene Lebenspartnerin beziehungsweise den hinterbliebenen Lebenspartner fällig, so kann die APK ein Todesfallkapital ausrichten. Dieses darf nicht höher sein als das Sparguthaben der verstorbenen Person im Zeitpunkt des Todes.
+3
 Die Rente an die Waisen sowie Pflegekinder, für deren Unterhalt die verstorbene
 Person aufgekommen ist, beträgt:
 a)
@@ -204,6 +206,13 @@ festgelegt werden. *
 
 …
 
+1)
+
+4
+
+SR 831.20
+
+163.120
 4. Organisation
 § 14
 Organe der APK
@@ -212,22 +221,14 @@ Die Organe der APK sind die Delegiertenversammlung, der Vorstand und die Geschä
 a) * …
 b) * …
 c) * …
-1)
-
-4
-
-SR 831.20
-
-163.120
 § 15
 Delegiertenversammlung
+1
 …*
 2
 …*
 3
 Das Organisationsreglement legt Wahl, Organisation und Zuständigkeiten der Delegiertenversammlung fest. *
-1
-
 § 16
 Vorstand
 1
@@ -262,20 +263,16 @@ werden vom Vorstand bestimmt und erfüllen die Aufgaben nach der Bundesgesetzgeb
 § 19 *
 
 …
+5
 
+163.120
 § 20
 Arbeitgeberbeitragsreserve zur Absicherung der Wertschwankungsreserve
-1
 Die Ausfinanzierung der notwendigen Wertschwankungsreserve erfolgt über eine
 zinslose Arbeitgeberbeitragsreserve (AGBR), auf deren Verwendung der Kanton,
 die selbständigen Anstalten und die angeschlossenen Arbeitgebenden verzichten.
 Für die Dauer einer Unterdeckung wird diese AGBR in eine AGBR mit Verwendungsverzicht bei Unterdeckung nach Art. 65e BVG umgewandelt.
-
-5
-
-163.120
 2
-
 Solange die AGBR zur Absicherung der Wertschwankungsreserve besteht, werden
 die Sparguthaben mit einem Zinssatz verzinst, der in der Regel 2 Prozentpunkte über
 der Entwicklung der Teuerung liegt, jedoch mindestens dem technischen Zinssatz
@@ -303,6 +300,8 @@ Höhe geäufnet. Der dafür nicht benötigte Teil wird in die ordentliche AGBR
 6
 Weitere Details regelt der Vorstand im Reglement der AGBR für die Absicherung
 der Wertschwankungsreserve.
+1
+
 § 21 *
 
 …
@@ -312,16 +311,18 @@ Rentnerinnen und Rentner
 1
 Laufende Renten werden entsprechend den bisherigen Versicherungsbedingungen
 der APK weiter bezahlt.
+
+6
+
+163.120
 2
+
 Der Anspruch auf eine Ehegattenrente und auf Waisenrenten beim Tod einer Rentnerin beziehungsweise eines Rentners richtet sich nach den bisherigen Versicherungsbedingungen der APK.
 3
 Laufende Teuerungszulagen gemäss Dekret über Teuerungszulagen für die staatlichen Rentenbezüger vom 30. November 1964 werden in der bisherigen Höhe weiter
 bezahlt. Mit Inkrafttreten dieses Dekrets geht diese Zahlungsverpflichtung an die
 APK über. Der Kanton überweist der APK das dafür notwendige Vorsorgekapital
 zuzüglich der dafür notwendigen Wertschwankungsreserve.
-6
-
-163.120
 § 23 *
 
 …
@@ -335,6 +336,11 @@ zuzüglich der dafür notwendigen Wertschwankungsreserve.
 Publikation und Inkrafttreten
 1
 Dieses Dekret ist in der Gesetzessammlung zu publizieren. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+
+7
+
+163.120
+
 § 26
 Aufhebung geltenden Rechts
 Es sind aufgehoben:
@@ -364,12 +370,12 @@ Inkrafttreten: 1. Januar 2008 4)
 3)
 4)
 
+8
+
 AGS Bd. 2 S. 324
 AGS 2003 S. 139 (SAR 413.310)
 AGS Bd. 6 S. 161; 1998 S. 261
 RRB vom 7. November 2007
-
-7
 
 163.120
 
@@ -445,6 +451,8 @@ Inkrafttreten
 12.11.2013
 12.11.2013
 12.11.2013
+13.09.2016
+13.09.2016
 
 01.01.2014
 01.01.2014
@@ -473,8 +481,8 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
-
-8
+01.01.2017
+01.01.2017
 
 Element
 § 1 Abs. 3
@@ -537,6 +545,8 @@ Titel 3.
 § 21
 § 23
 § 24
+§ 2 Abs. 1
+§ 4 Abs. 1
 
 Änderung
 eingefügt
@@ -609,6 +619,8 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
+geändert
 
 AGS 2013/7-29
 AGS 2013/7-29
@@ -637,15 +649,21 @@ AGS 2013/7-29
 AGS 2013/7-29
 AGS 2013/7-29
 AGS 2013/7-29
+AGS 2016/7-5
+AGS 2016/7-5
+
+9
 
 163.120
 
 Änderungstabelle - Nach Paragraph
 Element
 § 1 Abs. 3
+§ 2 Abs. 1
 § 3 Abs. 1
 Titel 2.
 §4
+§ 4 Abs. 1
 § 4 Abs. 1
 § 4 Abs. 2
 § 4 Abs. 3
@@ -703,22 +721,28 @@ Titel 3.
 § 23
 § 24
 
+10
+
 Beschluss
 12.11.2013
+13.09.2016
 12.11.2013
 12.11.2013
 12.11.2013
 12.11.2013
+13.09.2016
 12.11.2013
 12.11.2013
 12.11.2013
 
 Inkrafttreten
 01.01.2014
+01.01.2017
 01.01.2014
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2017
 01.01.2014
 01.01.2014
 01.01.2014
@@ -727,7 +751,9 @@ Inkrafttreten
 eingefügt
 geändert
 geändert
+geändert
 Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -735,10 +761,12 @@ eingefügt
 
 AGS Fundstelle
 AGS 2013/7-29
+AGS 2016/7-5
 AGS 2013/7-29
 AGS 2013/7-29
 AGS 2013/7-29
 AGS 2013/7-29
+AGS 2016/7-5
 AGS 2013/7-29
 AGS 2013/7-29
 AGS 2013/7-29
@@ -902,5 +930,3 @@ AGS 2013/7-29
 AGS 2013/7-29
 AGS 2013/7-29
 AGS 2013/7-29
-
-9
