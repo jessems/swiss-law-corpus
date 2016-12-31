@@ -3,40 +3,40 @@ jurisdiction: "ZH"
 number: "177.11"
 title: "Personalverordnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/128587/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/128590/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22910"
 format: "pdf"
 ---
 
-Personalverordnung
+Personalverordnung (PVO)
 
 177.11
 
-Personalverordnung
+Personalverordnung (PVO)22
 (vom 16. Dezember 1998)1
 I. Allgemeine Bestimmungen
 § 1. 1 Diese Verordnung regelt den Vollzug des Personalgesetzes2 Zweck,
 Geltungsfür das Personal der Verwaltung und der Rechtspflege.
 bereich,
-2 In dieser Verordnung werden bezeichnet15
+2 In dieser Verordnung werden bezeichnet17
 Begriffe
-a. als Personal der Verwaltung: das Personal der Zentral- und Bezirksverwaltung und der unselbständigen staatlichen Anstalten,
+a.22 als Personal der Verwaltung: das Personal der Zentral- und Bezirksverwaltung und der unselbstständigen kantonalen Anstalten,
 b. als Personal der Rechtspflege: das Personal der obersten kantonalen Gerichte, der dem Obergericht angegliederten Gerichte, der
 Bezirksgerichte, des Baurekursgerichts, des Steuerrekursgerichts
 und der Notariate,
 c. als Direktion: die Direktionen des Regierungsrates und die Staatskanzlei.
 § 2. 1 Soweit keine besonderen gesetzlichen Vorschriften beste- Behörden
 hen, gelten das Personalgesetz2 und seine Ausführungsbestimmungen im Nebenamt
-auch für15
+auch für17
 a.
 die Mitglieder und Ersatzmitglieder der Bezirksräte,
 b.
 nicht vollamtliche Bezirksrichterinnen und Bezirksrichter sowie
 Ersatzmitglieder der Bezirksgerichte,
-c.15, 16 die Mitglieder des Verkehrsrates,
-d.
-die Mitglieder des Handelsgerichts, die Beisitzenden der Arbeitsgerichte und der Mietgerichte sowie die Mitglieder und Ersatzmitglieder des Landwirtschaftsgerichts,
+c.17, 18 die Mitglieder des Verkehrsrates,
+d.22 die Mitglieder des Handelsgerichts sowie die Beisitzenden der
+Arbeitsgerichte und der Mietgerichte,
 e.
 die Ersatzmitglieder des Steuerrekursgerichts und die Mitglieder und Ersatzmitglieder des Baurekursgerichts.
 2 Die Bestimmungen des Personalgesetzes2 über die Beendigung
@@ -46,13 +46,13 @@ für die Mitglieder der Kommissionen des Regierungsrates und seiner
 Direktionen sowie für Personen mit weiteren nebenamtlichen Aufgaben nach Massgabe der besonderen Verordnungen und Beschlüsse des
 Regierungsrates.
 
-1. 1. 14 - 83
+1. 7. 17 - 97
 
 1
 
 177.11
 
-Personalverordnung
+Personalverordnung (PVO)
 
 II. Arbeitsverhältnis
 Hoheitliche
@@ -75,11 +75,11 @@ teilweise an ihm nachgeordnete Stellen delegiert.
 Anstellung
 durch Vertrag
 
-§ 5. 1 Die Anstellung mit öffentlichrechtlichem Vertrag ist zulässig für:
+§ 5. 1 Die Anstellung mit öffentlich-rechtlichem Vertrag ist zulässig für:22
 a. persönliche Mitarbeiterinnen und Mitarbeiter der Mitglieder des
 Regierungsrates,
 b. Angestellte, deren Lohn durch Drittmittel finanziert wird,
-c. Lehrlinge nach der Bundesgesetzgebung über die Berufsbildung.
+c. Lernende nach der Bundesgesetzgebung über die Berufsbildung6.
 2 Im Übrigen ist die vertragliche Anstellung nur ausnahmsweise
 und nur für Spezialistenfunktionen zulässig, zu deren Besetzung zwingend vom Personalrecht abgewichen werden muss. Die vertragliche
 Anstellung bedarf in diesen Fällen der Genehmigung durch die vorgesetzte Direktion oder das zuständige oberste kantonale Gericht.
@@ -103,7 +103,7 @@ b. vom 41. bis zum 50. Altersjahr: zwei bis 12 Monatslöhne,
 c. ab dem 51. Altersjahr: drei bis 15 Monatslöhne.
 2
 
-Personalverordnung
+Personalverordnung (PVO)
 
 177.11
 
@@ -135,13 +135,13 @@ die Stellen ab Lohnklasse 24 ein sowie neugeschaffene Stellen, für die
 der Einreihungsplan keine Richtposition vorsieht. Sie bestimmen die
 Zuständigkeit zur Einreihung bis Lohnklasse 23.
 
-1. 1. 14 - 83
+1. 7. 17 - 97
 
 3
 
 177.11
 
-Personalverordnung
+Personalverordnung (PVO)
 
 3 In Fällen, in denen sich eine Stelle aufgrund der Richtpositionsumschreibungen und weiterer Unterlagen nicht zuordnen lässt, wird
 diese von der Direktion zusammen mit dem Personalamt oder vom
@@ -158,7 +158,7 @@ dienstliche Verrichtungen werden keine besondern Vergütungen geleistet.
 der Vollzugsverordnung zum Personalgesetz3.
 3 Die Angestellten haben für die zu ihren Pflichten gehörenden
 Verrichtungen keinen Anspruch auf Gebührenanteile, Taggelder, Provisionen und sonstige Entschädigungen. Solche Leistungen fallen an
-den Staat.
+den Kanton.22
 
 Auszahlung
 des Jahreslohnes
@@ -171,7 +171,7 @@ welchen Zulagen der 13. Monatslohn entrichtet wird.
 Lohnklassen
 und Lohnstufen
 
-§ 13.14 1 Für jede Lohnklasse besteht ein Minimum und ein Maximum. Das Maximum beträgt rund 146% des Minimums.
+§ 13.16 1 Für jede Lohnklasse besteht ein Minimum und ein Maximum. Das Maximum beträgt rund 146% des Minimums.
 2 Jede Lohnklasse besteht aus 29 Lohnstufen. In der Lohnklasse 28
 bestehen 27, in der Lohnklasse 29 bestehen 25 Lohnstufen.
 3 Dem Minimum der Lohnklassen sind zwei Anlaufstufen vorangestellt, die rund 7 bzw. 3,5% unterhalb des Minimums der betreffenden Lohnklasse liegen.
@@ -191,11 +191,11 @@ Anfangslohn,
 Anlaufstufen
 
 § 15. 1 Der Anfangslohn wird in der Regel in den Lohnstufen 1–17
-der Einreihungsklasse festgesetzt.14
+der Einreihungsklasse festgesetzt.16
 
 4
 
-Personalverordnung
+Personalverordnung (PVO)
 
 177.11
 
@@ -210,40 +210,40 @@ an die Ausbildung oder Erfahrung noch nicht erfüllt,
 b. eine besonders intensive Einarbeitung benötigt,
 c. die Funktion anfänglich nur mit beschränkter Verantwortung übernimmt.
 4 Wird der Lohn in den Anlaufstufen festgesetzt, ist er innert dreier
-Jahre in die Lohnstufen zu führen. Der Aufstieg innerhalb der Anlaufstufen und aus diesen heraus ist auf Beginn eines Monats zulässig.14
+Jahre in die Lohnstufen zu führen. Der Aufstieg innerhalb der Anlaufstufen und aus diesen heraus ist auf Beginn eines Monats zulässig.16
 
-§ 16.14 1 Die durchschnittliche Lohnentwicklung orientiert sich Lohngrundsätzlich an jener von Arbeitgebern mit Bedeutung für den Wirt- entwicklung
+§ 16.16 1 Die durchschnittliche Lohnentwicklung orientiert sich Lohngrundsätzlich an jener von Arbeitgebern mit Bedeutung für den Wirt- entwicklung
 schaftsraum Zürich. Die Situation des kantonalen Finanzhaushalts
 wird dabei angemessen berücksichtigt.
 2 Der Lohn kann sich aufgrund einer Individuellen Lohnerhöhung,
 eines Ausgleichs der Jahresteuerung oder einer Reallohnerhöhung
 entwickeln.
-§ 17.18 1 Angestellten mit der Qualifikation «Gut» kann pro Ka- Individuelle
+§ 17.20 1 Angestellten mit der Qualifikation «Gut» kann pro Ka- Individuelle
 lenderjahr eine Individuelle Lohnerhöhung um bis zwei Lohnstufen Lohnerhöhungen
 bis zum Maximum der Einreihungsklasse gewährt werden.
 a. Einreihungs2 Angestellten, die mit mindestens «Sehr gut» qualifiziert werden,
 klasse
 kann pro Kalenderjahr eine Individuelle Lohnerhöhung um bis fünf
 Lohnstufen bis zum Maximum der Einreihungsklasse gewährt werden.
-§ 18.14 1 Angestellten in Lohnstufe 25 oder höher der Einreihungs- b. Leistungsklasse, die mindestens mit «Sehr gut» qualifiziert werden, kann eine klassen
+§ 18.16 1 Angestellten in Lohnstufe 25 oder höher der Einreihungs- b. Leistungsklasse, die mindestens mit «Sehr gut» qualifiziert werden, kann eine klassen
 Individuelle Lohnerhöhung in die erste Leistungsklasse gewährt werden.
 2 Angestellten in Lohnstufe 25 oder höher der ersten Leistungsklasse, die mit «Vorzüglich» qualifiziert werden, kann eine Individuelle
 Lohnerhöhung in die zweite Leistungsklasse gewährt werden.
 3 Der Regierungsrat regelt die Lohnentwicklung bei der Überführung in die neue Klasse.
 4 Angestellten in der ersten Leistungsklasse, die mit mindestens
 «Sehr gut» qualifiziert werden, und Angestellten in der zweiten Leistungsklasse, die mit «Vorzüglich» qualifiziert werden, kann pro Kalenderjahr eine Individuelle Lohnerhöhung um bis fünf Lohnstufen
-gewährt werden.18
-1. 1. 14 - 83
+gewährt werden.20
+1. 7. 17 - 97
 
 5
 
 177.11
 
-Personalverordnung
+Personalverordnung (PVO)
 
 Rückstufung
 
-§ 19.14 1 Angestellte in der Einreihungsklasse können um bis zwei
+§ 19.16 1 Angestellte in der Einreihungsklasse können um bis zwei
 Lohnstufen zurückversetzt werden, wenn sie mit «Ungenügend» qualifiziert werden.
 2 Angestellte in der ersten Leistungsklasse können um eine bis vier
 Lohnstufen oder in die Einreihungsklasse zurückversetzt werden, wenn
@@ -261,7 +261,7 @@ Rückstufung erfolgen. Es ist eine Mitarbeiterbeurteilung durchzuführen und wie
 Förderung der
 Gleichstellung
 
-§ 19 a.13 1 Bei Individuellen Lohnerhöhungen ist darauf zu achten,
+§ 19 a.15 1 Bei Individuellen Lohnerhöhungen ist darauf zu achten,
 dass bei gleicher Leistung das Verhältnis zwischen Frauen und Männern
 sowie zwischen Angestellten in den unteren, mittleren und oberen
 Lohnklassen ausgewogen ist.
@@ -271,14 +271,14 @@ diese Vorgaben eingehalten werden. Bei Bedarf trifft dieser Massnahmen.
 Mitarbeiterbeurteilung
 
 § 20. 1 Individuelle Lohnerhöhungen und Rückstufungen setzen
-eine Mitarbeiterbeurteilung mit den gemäss §§ 17–19 verlangten Qualifikationen voraus.14
+eine Mitarbeiterbeurteilung mit den gemäss §§ 17–19 verlangten Qualifikationen voraus.16
 2 Die Vollzugsverordnung3 regelt das Nähere.
 
 Ergänzende
 Bestimmungen
 und Sonderregelungen
 
-§ 21.14 1 Individuelle Lohnerhöhungen sind nur im Rahmen der
+§ 21.16 1 Individuelle Lohnerhöhungen sind nur im Rahmen der
 bewilligten Kredite und Quoten zulässig.
 2 Der Regierungsrat und die obersten kantonalen Gerichte regeln
 übereinstimmend weitere Einzelheiten über die Individuellen Lohnerhöhungen, namentlich Bestandesquoten in den Leistungsklassen,
@@ -290,7 +290,7 @@ Naturalleistungen
 Abzug unter Berücksichtigung der Verhältnisse fest.
 6
 
-Personalverordnung
+Personalverordnung (PVO)
 
 177.11
 
@@ -318,39 +318,39 @@ Solche Zulagen sind nach den Bestimmungen zum Einreihungsverfahren zu begründen
 3 Besondere Leistungen können durch Einmalzulagen oder andere
 Anreize, wie durch zusätzliche Frei-Tage oder Naturalien, belohnt
 werden. Einmalzulagen sind zu budgetieren. Der Regierungsrat regelt
-die Einzelheiten.14
+die Einzelheiten.16
 4 Einmalzulagen sind nur im Rahmen der bewilligten Kredite und
-Quoten zulässig.14
+Quoten zulässig.16
 § 27. Die Anstellungsbehörde kann zur Gewinnung oder Erhal- Gewinnung
 tung vorzüglicher Angestellter in wichtiger Stellung ausnahmsweise eine oder Erhaltung
 Erhöhung des Lohnes bis auf einen Viertel über den vorgesehenen vorzüglicher
 Angestellter
 Höchstlohn gewähren.
-§ 28.8 1 Für treue Tätigkeit im Staatsdienst wird den Angestellten Dienstaltersnach Vollendung von 10, 15, 20, 30, 35, 45 und 50 Jahren je 15 Arbeits- geschenk
-tage besoldeter Urlaub als Dienstaltersgeschenk gewährt. Nach Vollendung von 25 Jahren beträgt der Urlaub 22, nach Vollendung von
-40 Jahren 30 Arbeitstage.
-1. 1. 14 - 83
+§ 28.22 1 Für treue Tätigkeit im Dienst des Kantons wird den An- Dienstaltersgestellten nach Vollendung von 10, 15, 20, 30, 35, 45 und 50 Jahren je geschenk
+15 Arbeitstage bezahlter Urlaub als Dienstaltersgeschenk gewährt.
+Nach Vollendung von 25 Jahren beträgt der Urlaub 22, nach Vollendung von 40 Jahren 30 Arbeitstage.
+1. 7. 17 - 97
 
 7
 
 177.11
 
-Personalverordnung
+Personalverordnung (PVO)
 
 2 Auf Wunsch der oder des Angestellten, oder wenn die betrieblichen Verhältnisse den Urlaub nicht zulassen, wird das Dienstaltersgeschenk ausbezahlt.
 3 Ein Anteil des nächstfälligen Dienstaltersgeschenks wird gewährt,
 wenn bei Auflösung des Arbeitsverhältnisses mindestens 21 Jahre im
-Staatsdienst zurückgelegt sind und bis zur Fälligkeit des nächsten
-Dienstaltersgeschenks nicht mehr als vier Dienstjahre fehlen.
+Dienst des Kantons zurückgelegt sind und bis zur Fälligkeit des nächsten Dienstaltersgeschenks nicht mehr als vier Dienstjahre fehlen.
 4 Der Anteil wird nicht ausgerichtet:
-a. wenn das Arbeitsverhältnis durch den Staat gekündigt und die Beendigung durch die Angestellte oder den Angestellten verschuldet
-ist,
+a. wenn das Arbeitsverhältnis durch den Kanton gekündigt und die
+Beendigung durch die Angestellte oder den Angestellten verschuldet ist,
 b. wenn das Arbeitsverhältnis aus wichtigen Gründen aufgelöst wird
 und die Beendigung durch die Angestellte oder den Angestellten
 verschuldet ist,
 c. bei einer Kündigung durch die Angestellte oder den Angestellten,
-bei Verzicht auf Wiederwahl bei Ablauf der Amtsdauer, bei Entlassung auf eigenes Gesuch bei gewählten Angestellten; handelt es
-sich um einen Altersrücktritt im Sinne der Statuten der Versicherungskasse für das Staatspersonal, wird der Anteil ausgerichtet,
+bei Ablauf der Amtsdauer, bei Entlassung auf eigenes Gesuch bei
+gewählten Angestellten; handelt es sich um einen Altersrücktritt
+im Sinne von § 24 a des Personalgesetzes2, wird der Anteil ausgerichtet,
 d. im Todesfall.
 
 C. Verwaltungs- und Gerichtsbehörden im Nebenamt
@@ -359,37 +359,41 @@ Grundsatz,
 Beschäftigungsgrad, Geschäftslast
 
 § 29. 1 Die in diesem Abschnitt aufgeführten Mitglieder von nebenamtlichen Behörden erhalten nach Massgabe ihres Beschäftigungsgrads einen Teil-Jahreslohn gemäss Lohnstufen 19–23 der jeweiligen
-Lohnklasse.14
+Lohnklasse.16
 2 Für Richterinnen und Richter im Nebenamt gelten die §§ 14 bis 20.
 3 Der Regierungsrat, das Obergericht und der Kantonsrat legen
 den Beschäftigungsgrad in der Regel auf Beginn der Amtsdauer, bei
 Bedarf auch während derselben, auf der Grundlage der Geschäftslast
-der betreffenden Behörde fest.15
+der betreffenden Behörde fest.17
 
 Bezirksbehörden
 
-§ 30. Die Mitglieder der Bezirksräte und die nicht vollamtlichen
-Mitglieder der Bezirksgerichte werden gemäss Lohnklasse 23 besoldet.
+§ 30.22 Die Mitglieder der Bezirksräte und die nicht vollamtlichen
+Mitglieder der Bezirksgerichte werden gemäss Lohnklasse 23 entlöhnt.
+
+Baurekursgericht
+
+§ 31.17 1 Die Mitglieder des Baurekursgerichts werden gemäss
+Lohnklasse 23, die Abteilungspräsidentinnen und Abteilungspräsidenten gemäss Lohnklasse 24 entlöhnt.
 
 8
 
-Personalverordnung
+Personalverordnung (PVO)
 
 177.11
 
-§ 31.15 1 Die Mitglieder des Baurekursgerichts werden gemäss BaurekursLohnklasse 23, die Abteilungspräsidentinnen und Abteilungspräsi- gericht
-denten gemäss Lohnklasse 24 entlöhnt.
 2 Das Verwaltungsgericht legt die Höhe der besonderen Entschädigungen für Referententätigkeit, Teilnahme an Augenscheinen, schriftliche Fachberichte und für weitere besondere Leistungen sowie die
 jährlichen Zulagen für die Gerichtspräsidentin oder den Gerichtspräsidenten und die Gerichtsvizepräsidentin oder den Gerichtsvizepräsidenten fest.
+
 § 32. 1 Die Mitglieder des Verkehrsrates werden gemäss Lohn- Verkehrsrat
-klasse 24 entlöhnt.15, 16
+klasse 24 entlöhnt.17, 18
 2 Für jede Sitzung wird ihnen ausserdem das gleiche Taggeld wie
 den Mitgliedern der Kommissionen des Kantonsrates ausgerichtet,
 ausgenommen die Vertreterinnen oder Vertreter des Kantons im Verkehrsrat.
 
 2. Taggelder und weitere Vergütungen
 § 33. Die Mitglieder nebenamtlicher Behörden nach §§ 34, 38 Grundsatz
-und 39 erhalten Taggelder gemäss dem Minimum der jeweiligen Lohnklasse.15 Diese gelten für eine ganztägige Beanspruchung und schliessen den Anteil für Ferien und Frei-Tage sowie, soweit nichts anderes
+und 39 erhalten Taggelder gemäss dem Minimum der jeweiligen Lohnklasse.17 Diese gelten für eine ganztägige Beanspruchung und schliessen den Anteil für Ferien und Frei-Tage sowie, soweit nichts anderes
 bestimmt ist, den Aufwand für Vorbereitungen mit ein. Für Beanspruchungen von weniger als einem Tag wird die Vergütung anteilmässig
 ausgerichtet.
 § 34. 1 Ersatzmitglieder der Bezirksräte erhalten ein Taggeld Ersatzmitglieder
@@ -400,51 +404,41 @@ Lohnklasse 24. Die Präsidentin oder der Präsident des Bezirksgerichts
 kann für Referate oder die Beteiligung an der Prozessleitung nach
 Massgabe der geleisteten Arbeit zusätzlich ganze oder halbe Taggelder
 gewähren.
-§ 35.15 Ersatzmitglieder des Baurekursgerichts erhalten eine Fall- Ersatzmitglieder
+§ 35.17 Ersatzmitglieder des Baurekursgerichts erhalten eine Fall- Ersatzmitglieder
 pauschale, die das Verwaltungsgericht festlegt. Für Referententätigkeit, des BaurekursAugenscheine und Fachberichte werden zusätzlich die besonderen gerichts
 Vergütungen nach § 31 ausgerichtet.
-§ 36.9
+§ 36.11
+§ 37.14
 
-1. 1. 14 - 83
+1. 7. 17 - 97
 
 9
 
 177.11
 
-Personalverordnung
+Personalverordnung (PVO)
 
-§ 37.12
 Handelsgericht
 
-§ 38.15 1 Handelsrichterinnen und Handelsrichter erhalten, die Vorbereitung eingeschlossen, ein Taggeld gemäss Lohnklasse 25.
+§ 38.17 1 Handelsrichterinnen und Handelsrichter erhalten, die Vorbereitung eingeschlossen, ein Taggeld gemäss Lohnklasse 25.
 2 Das Obergericht bestimmt für die Handelsrichterinnen und Handelsrichter die Vergütung für die Vorbereitung einer in der Folge nicht
 stattfindenden Sitzung und für die Mitwirkung bei Zirkularbeschlüssen. Für ausserordentliche Bemühungen kann die oder der Vorsitzende eine angemessene Zulage bewilligen.
 
 Arbeits- und
 Mietgerichte,
-Schlichtungsbehörden,
-Landwirtschaftsgericht
+Schlichtungsbehörden22
 
-§ 39. 1 Beisitzende der Arbeits- und Mietgerichte sowie die Mitglieder der Paritätischen Schlichtungsbehörden in Miet- und Pachtsachen erhalten ein Taggeld gemäss Lohnklasse 23.15
+§ 39.22 1 Beisitzende der Arbeits- und Mietgerichte sowie die Mitglieder der Paritätischen Schlichtungsbehörden in Miet- und Pachtsachen erhalten ein Taggeld gemäss Lohnklasse 23.17
 2 Die Mitglieder der Paritätischen Schlichtungsbehörde für Streitigkeiten nach dem Gleichstellungsgesetz vom 24. März 19955 erhalten
 ein Taggeld gemäss Lohnklasse 23. Für die Vorsitzende oder den Vorsitzenden und für deren Stellvertretung gelten die Ansätze für Ersatzmitglieder der Bezirksgerichte; für die Beanspruchung ausserhalb von
 Sitzungen werden nach Massgabe der geleisteten Arbeit zusätzliche
-halbe oder ganze Taggelder ausgerichtet.15
-3 Den Mitgliedern und Ersatzmitgliedern des Landwirtschaftsgerichts wird ein Taggeld gemäss Lohnklasse 25 ausgerichtet. Die Präsidentin oder der Präsident und deren Stellvertretung erhalten für jede
-Sitzung ein Taggeld gemäss Lohnklasse 26.
-4 Das Taggeld einer Juristischen Sekretärin oder eines Juristischen
-Sekretärs des Landwirtschaftsgerichts bemisst sich nach Lohnklasse
-18. Für die Beanspruchung ausserhalb von Sitzungen erhalten die Präsidentin oder der Präsident, deren Stellvertretung und die Juristische
-Sekretärin oder der Juristische Sekretär eine Stundenvergütung, die
-das Obergericht festlegt.
-5 Das Landwirtschaftsgericht kann für die Führung seiner Kanzlei
-Vergütungen ausrichten.
+halbe oder ganze Taggelder ausgerichtet.17
 
 Ersatz der
 Fahrauslagen
 
-§ 40.15 Den in §§ 34, 35, 38 und 39 dieser Verordnung genannten
-Behördenmitgliedern steht der Ersatz19 der Fahrauslagen vom Wohnort zum Arbeitsort gemäss den Regelungen betreffend den Ersatz der
+§ 40.17 Den in §§ 34, 35, 38 und 39 dieser Verordnung genannten
+Behördenmitgliedern steht der Ersatz21 der Fahrauslagen vom Wohnort zum Arbeitsort gemäss den Regelungen betreffend den Ersatz der
 dienstlichen Auslagen zu.
 
 Kommissionen,
@@ -453,13 +447,6 @@ Vergütungen
 
 § 41. 1 Der Regierungsrat regelt die Taggelder und die weiteren
 Vergütungen für die Kommissionen seiner Direktionen. Der Vorbereitungsaufwand kann in besondern Fällen separat vergütet werden.
-
-10
-
-Personalverordnung
-
-177.11
-
 2 Angestellte haben für die Mitwirkung in Kommissionen gemäss
 Abs. 1 keinen Anspruch auf eine Vergütung, sofern die Mitwirkung zu
 ihrem Aufgabenkreis gehört oder während der Arbeitszeit erfolgt. Die
@@ -468,9 +455,15 @@ als Vertreterin oder Vertreter des Regierungsrates oder von Direktionen fallen i
 3 Der Regierungsrat und die obersten kantonalen Gerichte regeln
 für ihren Zuständigkeitsbereich die Taggelder und Vergütungen weiterer nebenamtlich beschäftigter Behördenmitglieder sowie die Vergütung für andere nebenamtlich ausgeübte Funktionen.
 
-D. Teuerungszulagen, Reallohnerhöhung14, Familienzulagen11
+10
+
+Personalverordnung (PVO)
+
+177.11
+
+D. Teuerungszulagen, Reallohnerhöhung16, Familienzulagen13
 1. Teuerungszulagen
-§ 42.14 1 Der Regierungsrat setzt jeweils gemäss dem Stand des Grundsatz
+§ 42.16 1 Der Regierungsrat setzt jeweils gemäss dem Stand des Grundsatz
 Landesindexes der Konsumentenpreise vom September die Teuerungs- und Vollzug
 zulage auf den 1. Januar des folgenden Jahres fest. Er berücksichtigt
 dabei angemessen die Lohnentwicklung bei Arbeitgebern mit Bedeutung für den Wirtschaftsraum Zürich sowie den kantonalen Finanzhaushalt.
@@ -481,29 +474,28 @@ oder aufgrund reduzierter Teuerungszulagen der Vorjahre als angemessen erscheint
 Grundlohn eingebaut.
 4 Der Regierungsrat regelt die Einzelheiten.
 
-2. Familienzulagen11
-§ 43.11 Der Anspruch auf Familienzulagen richtet sich nach dem Massgebendes
-Bundesgesetz über die Familienzulagen vom 24. März 20066 und dem Recht
+2. Familienzulagen13
+§ 43.13 Der Anspruch auf Familienzulagen richtet sich nach dem Massgebendes
+Bundesgesetz über die Familienzulagen vom 24. März 20068 und dem Recht
 hierzu erlassenen kantonalen Einführungsrecht4.
-§ 44.12
+§ 44.14
 
-1. 1. 14 - 83
+E. Mitsprache
+§ 45. 1 Die Vereinigten Personalverbände sind die ständigen Ver- Mitsprache
+handlungspartner des Regierungsrates in personalpolitischen Fragen. der Personalverbände
+2 Die Federführung für die Verhandlungen nach Abs. 1 obliegt der
+Finanzdirektion.
+3 Die Vereinigten Personalverbände werden vor dem Erlass oder
+der Änderung von Bestimmungen des Personalrechts zur Vernehmlassung eingeladen.
+
+1. 7. 17 - 97
 
 11
 
 177.11
 
-Personalverordnung
+Personalverordnung (PVO)
 
-E. Mitsprache
-Mitsprache
-der Personalverbände
-
-§ 45. 1 Die Vereinigten Personalverbände sind die ständigen Verhandlungspartner des Regierungsrates in personalpolitischen Fragen.
-2 Die Federführung für die Verhandlungen nach Abs. 1 obliegt der
-Finanzdirektion.
-3 Die Vereinigten Personalverbände werden vor dem Erlass oder
-der Änderung von Bestimmungen des Personalrechts zur Vernehmlassung eingeladen.
 4 Personalverbände, die nicht den Vereinigten Personalverbänden
 angehören, werden vor Änderungen des Personalgesetzes2, der Personalverordnung, der Spezialverordnungen und der Vollzugsverordnung3
 von der Fachdirektion zur Vernehmlassung eingeladen, sofern sie
@@ -532,25 +524,25 @@ ihnen vertretenen Personals in betrieblichen und organisatorischen
 Fragen, ausgenommen in Angelegenheiten persönlicher Natur, wie
 Anstellung, Einreihung, Individuelle Lohnerhöhung, Versetzung oder
 Entlassung. Sie fördern die Zusammenarbeit zwischen der Leitung des
-Amtes und dem Personal.14
+Amtes und dem Personal.16
 2 Die Personalausschüsse haben insbesondere folgende Befugnisse:
 a. Stellungnahme zu Fragen der Organisation, des Arbeitsablaufs
 und der Arbeitszeitregelung, soweit das Amt zu deren Gestaltung
 zuständig ist,
 b. Stellungnahmen zu Rationalisierungsmassnahmen sowie zu technischen und betrieblichen Neuerungen,
-
-12
-
-Personalverordnung
-
-177.11
-
 c. Stellungnahmen zur betrieblichen Aus- und Weiterbildung,
 d. Stellungnahmen zur Verpflegung sowie zu Sozial- und Freizeiteinrichtungen,
 e. Stellungnahmen zu Fragen, die ihnen von der Amtsleitung unterbreitet werden,
 f. Wahrnehmung der besondern Mitwirkungsrechte gemäss § 51,
 g. Mitwirkung bei der Organisation von Personalanlässen,
 h. Unterbreitung von Vorschlägen aller Art.
+
+12
+
+Personalverordnung (PVO)
+
+177.11
+
 3 Das Recht auf Vernehmlassung zu allgemeinen personalpolitischen Fragen und Änderungen des Personalrechts bleibt gemäss § 45
 grundsätzlich den Personalverbänden vorbehalten. Den Personalausschüssen steht das Recht auf Vernehmlassung zu Änderungen von
 personalrechtlichen Bestimmungen zu, die spezifisch die von ihnen
@@ -559,6 +551,7 @@ und innert derselben Frist, innert welcher auch die Amtsleitung ein
 Vernehmlassungsrecht hat.
 4 Die Personalausschüsse informieren das von ihnen vertretene
 Personal über wichtige Angelegenheiten und mindestens einmal jährlich über ihre Tätigkeit.
+
 § 48. 1 Die Amtsdauer der Personalausschüsse beträgt vier Jahre. c. Wahl
 Sie entspricht, je nach organisatorischer Eingliederung des Amtes, der
 Amtsdauer des Regierungsrates oder der Bezirksbehörden.
@@ -577,19 +570,18 @@ verlangt.
 Mitglieder anwesend ist. Wahlen und Abstimmungen erfolgen offen,
 wobei das einfache Mehr entscheidet. Bei Stimmengleichheit steht der
 oder dem Vorsitzenden der Stichentscheid zu.
+3 Über die Sitzungen wird ein Beschlussprotokoll geführt. Dieses
+wird der Amtsleitung zugestellt.
+4 Die Amtsleitung ist berechtigt, ihre Anliegen vor dem Personalausschuss zu vertreten. Der Personalausschuss kann eine Vertretung
+der Personalverbände mit beratender Stimme zur Sitzung beiziehen.
 
-1. 1. 14 - 83
+1. 7. 17 - 97
 
 13
 
 177.11
 
-Personalverordnung
-
-3 Über die Sitzungen wird ein Beschlussprotokoll geführt. Dieses
-wird der Amtsleitung zugestellt.
-4 Die Amtsleitung ist berechtigt, ihre Anliegen vor dem Personalausschuss zu vertreten. Der Personalausschuss kann eine Vertretung
-der Personalverbände mit beratender Stimme zur Sitzung beiziehen.
+Personalverordnung (PVO)
 
 e. Ergänzende
 Bestimmungen
@@ -601,11 +593,10 @@ hinsichtlich der Grösse und Zusammensetzung sowie des Wahlverfahrens.
 Besondere
 Informationsund Mitwirkungsrechte
 
-§ 51. 1 Die besondern Mitwirkungsrechte des Personals und der
-Personalausschüsse in Fragen der Arbeitssicherheit und des Gesundheitsschutzes, bei der Auslagerung oder beim Übergang von Ämtern
-sowie bei der Schliessung von Ämtern oder Teilen davon richten sich
-nach dem Bundesgesetz über die Information und Mitsprache der
-Arbeitnehmerinnen und Arbeitnehmer in den Betrieben.
+§ 51. 1 Die besonderen Mitwirkungsrechte des Personals und der
+Personalausschüsse in Fragen der Arbeitssicherheit und des Gesundheitsschutzes, bei der Auslagerung oder beim Übergang von Ämtern,
+bei der Schliessung von Ämtern oder Teilen davon sowie beim Anschluss an eine Einrichtung der beruflichen Vorsorge und bei der Auflösung eines Anschlussvertrages richten sich nach dem Bundesgesetz
+vom 17. Dezember 1993 über die Information und Mitsprache der Arbeitnehmerinnen und Arbeitnehmer in den Betrieben7.22
 2 Die Personalverbände und Personalausschüsse haben das Recht, in
 der Nähe aller Eingänge zu den Verwaltungs- und Betriebsgebäuden
 Anschlagbretter für ihre Informationen und Flugblätter anzubringen.
@@ -623,13 +614,13 @@ Aufhebung
 früheren Rechts
 
 § 53. 1 Diese Verordnung tritt nach Genehmigung durch den
-Kantonsrat7 am 1. Juli 1999 in Kraft.
+Kantonsrat9 am 1. Juli 1999 in Kraft.
 2 Auf den gleichen Zeitpunkt wird die Verordnung über das Dienstverhältnis der Beamten der Verwaltung und der Rechtspflege vom
 15. Mai 1991 aufgehoben.
 
 14
 
-Personalverordnung
+Personalverordnung (PVO)
 
 177.11
 
@@ -644,40 +635,44 @@ LS 177.10.
 3 LS 177.111.
 4 LS 836.1, LS 836.11.
 5 SR 151.1.
-6 SR 836.2.
-7 Genehmigt am 22. März 1999.
-8 Fassung gemäss RRB vom 5. Mai 2004 (OS 59, 351). In Kraft seit 1. Januar
+6 SR 412.10.
+7 SR 822.14.
+8 SR 836.2.
+9 Genehmigt am 22. März 1999.
+10 Fassung gemäss RRB vom 5. Mai 2004 (OS 59, 351). In Kraft seit 1. Januar
 2005.
-9 Aufgehoben durch RRB vom 5. Mai 2004 (OS 59, 351). In Kraft seit 1. Januar
+11 Aufgehoben durch RRB vom 5. Mai 2004 (OS 59, 351). In Kraft seit 1. Januar
 2005.
-10 Fassung gemäss RRB vom 3. Dezember 2008 (OS 63, 665; ABl 2008, 2285).
+12 Fassung gemäss RRB vom 3. Dezember 2008 (OS 63, 665; ABl 2008, 2285).
 In Kraft seit 1. Januar 2009.
-11 Fassung gemäss RRB vom 11. Februar 2009 (OS 64, 270; ABl 2009, 339). In
+13 Fassung gemäss RRB vom 11. Februar 2009 (OS 64, 270; ABl 2009, 339). In
 Kraft seit 1. Januar 2009.
-12 Aufgehoben durch RRB vom 11. Februar 2009 (OS 64, 270; ABl 2009, 339).
+14 Aufgehoben durch RRB vom 11. Februar 2009 (OS 64, 270; ABl 2009, 339).
 In Kraft seit 1. Januar 2009.
-13 Eingefügt durch RRB vom 17. Juni 2009 (OS 65, 98; ABl 2009, 1076). In Kraft
+15 Eingefügt durch RRB vom 17. Juni 2009 (OS 65, 98; ABl 2009, 1076). In Kraft
 seit 1. Januar 2010.
-14 Fassung gemäss RRB vom 17. Juni 2009 (OS 65, 98; ABl 2009, 1076). In Kraft
+16 Fassung gemäss RRB vom 17. Juni 2009 (OS 65, 98; ABl 2009, 1076). In Kraft
 seit 1. Januar 2010.
-15 Fassung gemäss RRB vom 3. November 2010 (OS 66, 322; ABl 2010, 2407). In
+17 Fassung gemäss RRB vom 3. November 2010 (OS 66, 322; ABl 2010, 2407). In
 Kraft seit 1. Januar 2011.
-16 Fassung gemäss RRB vom 11. Februar 2009 (OS 64, 270; ABl 2009, 339). In
+18 Fassung gemäss RRB vom 11. Februar 2009 (OS 64, 270; ABl 2009, 339). In
 Kraft seit 1. Juli 2011.
-17 Fassung gemäss RRB vom 2. November 2011 (OS 66, 978; ABl 2011, 3236).
+19 Fassung gemäss RRB vom 2. November 2011 (OS 66, 978; ABl 2011, 3236).
 In Kraft seit 1. Januar 2012.
-18 Fassung gemäss RRB vom 12. Juni 2013 (OS 68, 415; ABl 2013-06-28). In
+20 Fassung gemäss RRB vom 12. Juni 2013 (OS 68, 415; ABl 2013-06-28). In
 Kraft seit 1. Januar 2014.
-19 Redaktionell berichtigt.
+21 Redaktionell berichtigt.
+22 Fassung gemäss RRB vom 18. Mai 2016 (OS 72, 329; ABl 2016-06-03). In Kraft
+seit 1. Januar 2017.
 2
 
-1. 1. 14 - 83
+1. 7. 17 - 97
 
 15
 
 177.11
 
-Personalverordnung
+Personalverordnung (PVO)
 
 Anhang17
 Mindest- und Höchstbeträge der Lohnklassen
