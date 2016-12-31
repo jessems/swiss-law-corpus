@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "243"
 title: "Notariatsgebührenverordnung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/129642/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/129646/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23069"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ früherer Investitionsbeiträge und Darlehen des Kantons und der
 Gemeinden im Sinne von §§ 28–30 des Spitalplanungs- und -finanzierungsgesetzes vom 2. Mai 20115.
 a.
 
-1. 1. 15 - 87
+1. 1. 17 - 95
 
 1
 
@@ -140,7 +140,7 @@ von 5% geschuldet.
 § 16. Rechtskräftige Rechnungen über die Notariats- und Grund- Rechtsöffnungsbuchgebühren sowie den Auslagenersatz sind vollstreckbaren gericht- titel
 lichen Urteilen gleichgestellt (Art. 80 Abs. 2 SchKG9).
 
-1. 1. 15 - 87
+1. 1. 17 - 95
 
 3
 
@@ -170,6 +170,8 @@ Kraft seit 1. März 2013.
 Kraft seit 1. Januar 2015.
 12 Fassung gemäss B vom 20. Oktober 2014 (OS 69, 507; ABl 2013-12-06). In
 Kraft seit 1. Januar 2015.
+13 Fassung gemäss B vom 6. Juli 2015 (OS 71, 399; ABl 2015-03-06). In Kraft seit
+1. Januar 2017 (ABl 2016-07-01).
 2
 
 4
@@ -220,7 +222,7 @@ pro Abtretungsobjekt
 Vermögensübertragungen und Sacheinlagen
 pro Stunde
 
-1. 1. 15 - 87
+1. 1. 17 - 95
 
 2.2.1, 2.2.2,
 2.2.4, 2.2.9,
@@ -397,7 +399,7 @@ höchstens
 0,5‰
 2500
 
-1. 1. 15 - 87
+1. 1. 17 - 95
 
 2.5.4
 
@@ -411,11 +413,6 @@ Ansatz/Fr.
 2
 2.1
 
-2.2
-2.2.1
-
-2.2.2
-
 Grundbuchgebühren
 Aufnahme eines Grundstücks
 (Liegenschaft, selbstständiges und dauerndes
@@ -425,12 +422,15 @@ pro Grundstück
 50–500
 bei Korporationen pro Blatt
 20
+
+2.2
 Eigentum
-Eigentumsänderung im Allgemeinen
+2.2.113 Eigentumsänderung im Allgemeinen
 vom Verkehrswert
 mindestens
+2.2.2
 
-1,5‰
+1‰
 100
 
 Eigentumsänderung im Quartierplanverfahren
@@ -449,6 +449,12 @@ pro Grundstück
 2.2.3.2 Abtretung an öffentliches Strassengebiet
 pro Abtretungsobjekt
 
+8
+
+Erbfolge
+pro Grundstück
+im Rahmen von
+
 1.3,
 1.4.1
 
@@ -461,23 +467,14 @@ pro Abtretungsobjekt
 1.1.2.2
 50
 
-2.2.4
-
-Eigentumsänderung an Bauten als Folge
+2.2.413 Eigentumsänderung an Bauten als Folge
 der Aufnahme eines Baurechts oder der Löschung
 eines aufgenommenen Baurechts
 vom Verkehrswert
-1,5‰
+1‰
 mindestens
 100
-
 2.2.5
-
-Erbfolge
-pro Grundstück
-im Rahmen von
-
-8
 
 Beurkundungsgebühren
 siehe Ziff.:
@@ -500,23 +497,23 @@ unter Zuweisung an einen Ehegatten
 pro Grundstück
 im Rahmen von
 
+Beurkundungsgebühren
+siehe Ziff.:
+
 50
 100–300
 
-2.2.7
-
-Eigentumsänderung infolge Einbringen eines
+2.2.713 Eigentumsänderung infolge Einbringen eines
 Grundstücks in ein Gesamthandverhältnis,
 Übernahme eines Grundstücks durch einen
 Beteiligten einer Gesamthandschaft, Ein- oder
 Austritt eines Gesamthänders
 vom Verkehrswert
-1,5‰
+1‰
 berechnet von dem von der Eigentumsänderung
 betroffenen Wertanteil
 mindestens
 100
-
 2.2.8
 
 Umwandlung eines Gesamthandverhältnisses
@@ -542,10 +539,7 @@ oder Bildung von Gemeinden
 pro Grundstück
 höchstens
 
-1. 1. 15 - 87
-
-Beurkundungsgebühren
-siehe Ziff.:
+1. 1. 17 - 95
 
 1.1.3,
 4.4.3.2
@@ -574,24 +568,22 @@ pro Grundstück
 Eigentümern im Rahmen von
 100–300
 2.3
-2.3.1
-
 Grundpfandrechte
-Eintragung und Erhöhung eines Grundpfandrechtes
+2.3.113 Eintragung und Erhöhung eines Grundpfandrechts
 jeder Art
 von der Pfandsumme
-1,5‰
+1‰
 mindestens
 100
 
-2.3.2
+1.2.1
 
-Errichtung und Erhöhung von Pfandrechten bei
+2.3.213 Errichtung und Erhöhung von Pfandrechten bei
 gleichzeitiger Löschung oder Teillöschung solcher
 Rechte zulasten des gleichen Pfandes
 – vom Betrag, um den der neue Gesamtbetrag
 der Pfandsumme den bisherigen übersteigt
-1,5‰
+1‰
 pro neues Pfandrecht mindestens
 100
 – wenn die neue Pfandsumme die bisherige
@@ -601,12 +593,10 @@ pro neues Pfandrecht
 
 1.2.2
 
-2.3.3
-
-Pfandeinsetzung, pro Pfandrecht
+2.3.313 Pfandeinsetzung, pro Pfandrecht
 vom Verkehrswert des einzusetzenden Pfandes
 mindestens
-höchstens 1,5‰ der Pfandsumme
+höchstens 1‰ der Pfandsumme
 
 1.2.4
 
@@ -628,8 +618,6 @@ Ziff. 2.3.1 oder 2.3.2 geschuldet werden
 50
 
 10
-
-1.2.1
 
 1.2.5
 
@@ -686,7 +674,7 @@ je Dienstbarkeit mindestens
 pro Grundstück
 im Rahmen von
 
-1. 1. 15 - 87
+1. 1. 17 - 95
 
 1.2.6
 1.2.3
@@ -866,7 +854,7 @@ siehe Ziff.:
 Änderung von Anmerkungen
 die Hälfte der Gebühr für die Anmerkung
 
-1. 1. 15 - 87
+1. 1. 17 - 95
 
 13
 
@@ -960,7 +948,7 @@ pro angefangenen oder ganzen Monat
 pro Geschäft pro ganzes oder angefangenes
 Jahr insgesamt mindestens
 
-1. 1. 15 - 87
+1. 1. 17 - 95
 
 80
 
@@ -1119,7 +1107,7 @@ Grundgebühr
 nach Ziff. 1.1.1
 – für übriges Vermögen zusätzlich
 
-1. 1. 15 - 87
+1. 1. 17 - 95
 
 150
 10
@@ -1234,7 +1222,7 @@ wie Eidesstattliche Erklärung, Entkräftung eines
 Schuldscheins, Verlosung, Wettbewerb usw.
 100–10 000
 
-1. 1. 15 - 87
+1. 1. 17 - 95
 
 19
 
@@ -1354,7 +1342,7 @@ im Rahmen von
 
 11
 
-1. 1. 15 - 87
+1. 1. 17 - 95
 
 21
 
