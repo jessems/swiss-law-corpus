@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "810.12"
 title: "Verordnung über eine Fachstelle für Gesellschaftsfragen"
 lang: "de"
-version: "2016-02-01"
-source: "https://www.lexfind.ch/tolv/66494/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/66497/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12914"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 810.12
 Verordnung
 über eine Fachstelle für Gesellschaftsfragen
-vom 11. März 2010 (Stand 1. Februar 2016)
+vom 11. März 2010 (Stand 1. Januar 2017)
 Der Kantonsrat des Kantons Obwalden,
 in Ausführung des Bundesgesetzes über die Ausländerinnen und Ausländer (AuG) vom 16. Dezember 20051), von Artikel 4 Absatz 1 Buchstabe a,
 Artikel 65 Absatz 3 des Gesundheitsgesetzes vom 3. Dezember 2015 2)
@@ -58,13 +58,9 @@ OGS 2010, 17
 
 810.12
 c.
-d.
-e.
-
 Gesundheitsförderung;
-Integration;
-Gleichstellung von Frau und Mann.
-
+d. * Integration.
+e. * …
 Art. 3
 
 b. Aufgabenerfüllung
@@ -131,7 +127,11 @@ geändert durch
 - das Kinder- und Jugendförderungsgesetz vom 6. Dezember 2012, in
 Kraft seit 1. Februar 2013 (OGS 2012, 69, OGS 2013, 2),
 - Gesundheitsgesetz vom 3. Dezember 2015 (OGS 2015, 64), in Kraft
-seit 1. Februar 2016 (OGS 2016, 1); Botschaft und Antrag des Regierungsrats vom 16. Juni 2015, Sitzungen des Kantonsrats vom 22. Oktober und 3. Dezember 2015 (22.15.03)
+seit 1. Februar 2016 (OGS 2016, 1); Botschaft und Antrag des Regierungsrats vom 16. Juni 2015, Sitzungen des Kantonsrats vom 22. Oktober und 3. Dezember 2015 (22.15.03),
+- das Gesetz über das Konsolidierungs- und Aufgabenüberprüfungspaket
+vom 19. Mai 2016 (OGS 2016, 35), Botschaft und Vorlage des Regierungsrats vom 15. Dezember 2015, Kantonsratssitzungen vom 14. April
+und 19. Mai 2016 (22.15.07), in Kraft seit 1. Januar 2017 (OGS 2016, 35
+und 44)
 
 3
 
@@ -152,26 +152,36 @@ Fundstelle
 06.12.2012
 06.12.2012
 03.12.2015
+19.05.2016
+19.05.2016
 
 01.01.2011
 01.02.2013
 01.02.2013
 01.02.2016
+01.01.2017
+01.01.2017
 
 Erlass
 Ingress
 Art. 2 Abs. 1, b.
 Ingress
+Art. 2 Abs. 1, d.
+Art. 2 Abs. 1, e.
 
 Erstfassung
 geändert
 geändert
 geändert
+geändert
+aufgehoben
 
 OGS 2010, 17
 OGS 2012, 69
 OGS 2012, 69
 OGS 2015, 64
+OGS 2016, 35
+OGS 2016, 35
 
 4
 
@@ -192,25 +202,35 @@ Erlass
 Ingress
 Ingress
 Art. 2 Abs. 1, b.
+Art. 2 Abs. 1, d.
+Art. 2 Abs. 1, e.
 
 11.03.2010
 06.12.2012
 03.12.2015
 06.12.2012
+19.05.2016
+19.05.2016
 
 01.01.2011
 01.02.2013
 01.02.2016
 01.02.2013
+01.01.2017
+01.01.2017
 
 Erstfassung
 geändert
 geändert
 geändert
+geändert
+aufgehoben
 
 OGS 2010, 17
 OGS 2012, 69
 OGS 2015, 64
 OGS 2012, 69
+OGS 2016, 35
+OGS 2016, 35
 
 5
