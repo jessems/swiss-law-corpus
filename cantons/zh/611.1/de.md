@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "611.1"
 title: "Rechnungslegungsverordnung"
 lang: "de"
-version: "2015-01-01"
-source: "https://zh.odat.ch/cc/611.1-087.html"
+version: "2017-01-01"
+source: "https://zh.odat.ch/cc/611.1-095.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23543"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -186,7 +186,7 @@ Als ausserordentlich werden Aufwand und Ertrag gemäss § 50 Abs. 4 CRG ab einer
 Zur Ermittlung des Geldflusses aus betrieblicher Tätigkeit wird das Jahresergebnis nach der indirekten Methode bereinigt hinsichtlich:
 
 - a. nicht geldwirksamer Erfolgsbuchungen,
-- b. Veränderungen der nicht im Fonds enthaltenen Positionen des Umlaufvermögens und des kurzfristigen Fremdkapitals.
+- b. [^7] Veränderungen der nicht in den flüssigen Mitteln enthaltenen Positionen des Umlaufvermögens und des kurzfristigen Fremdkapitals.
 
 ###### § 22 Investitionstätigkeit
 
@@ -207,7 +207,7 @@ Zur Ermittlung des Geldflusses aus betrieblicher Tätigkeit wird das Jahresergeb
 - e. Eventualforderungen und -verbindlichkeiten,
 - f. finanzielle Zusicherungen,
 - g. wesentliche Ereignisse, die sich nach dem Bilanzstichtag zugetragen haben,
-- h. Informationen über die Direktionen und die Staatskanzlei (Segmentinformation).
+- h. [^7] Segmentinformation.
 
 <sup>2</sup> Die zusätzlichen Angaben sind Teil des Anhangs der konsolidierten Rechnung.
 
@@ -247,7 +247,7 @@ Die konsolidierte Rechnung wird nach den gleichen Rechnungslegungsgrundsätzen e
 
 <sup>2</sup> Eine wesentliche Beeinflussung im Sinne von § 54 Abs. 1 lit. c CRG liegt insbesondere vor, wenn der Regierungsrat oder der Kantonsrat durch Festlegung des Budgets, Abnahme der Rechnung, Wahl der obersten Organe oder durch Stimmenmehrheit die Geschicke einer Organisation massgebend mitprägen kann.
 
-<sup>3</sup> Nicht konsolidiert werden Einheiten, die durch den Kanton gemäss § 3 des Staatsbeitragsgesetzes[^7] Subventionen erhalten.
+<sup>3</sup> Nicht konsolidiert werden Einheiten, die durch den Kanton gemäss § 3 des Staatsbeitragsgesetzes[^8] Subventionen erhalten.
 
 <sup>4</sup> Der Regierungsrat legt die zu konsolidierenden Einheiten durch Beschluss fest. Diese werden im Anhang zur konsolidierten Rechnung ausgewiesen.
 
@@ -263,7 +263,7 @@ Die konsolidierte Rechnung wird nach der Methode der Vollkonsolidierung erstellt
 
 ###### § 31 Beteiligungsspiegel
 
-<sup>1</sup> Der Beteiligungsspiegel gemäss § 54 Abs. 3 CRG ist Teil des Anhanges der konsolidierten Rechnung.
+<sup>1</sup> Der Beteiligungsspiegel ist Teil des Anhanges der konsolidierten Rechnung.[^7]
 
 <sup>2</sup> Im Beteiligungsspiegel werden alle Kapitalbeteiligungen des Kantons aufgeführt, die nicht konsolidiert werden.
 
@@ -352,11 +352,11 @@ Die Finanzverwaltung ist insbesondere zuständig für die
 
 ###### § 44 Inkrafttreten
 
-Die Verordnung tritt nach der Genehmigung der §§ 3–5 durch den Kantonsrat[^8] zusammen mit dem Gesetz über Controlling und Rechnungslegung (CRG) in Kraft[^9].
+Die Verordnung tritt nach der Genehmigung der §§ 3–5 durch den Kantonsrat[^9] zusammen mit dem Gesetz über Controlling und Rechnungslegung (CRG) in Kraft[^10].
 
-# Anhang[^3][^10]
+# Anhang[^3][^11]
 
-# Liste der massgeblichen Standards und Abweichungen[^1]
+## A. Liste der massgeblichen Standards und Abweichungen[^1]
 
 - 1. IPSAS 1, Presentation of Financial Statements (Darstellung des Abschlusses), Stand Dezember 2006. Abweichung zu IPSAS 1, § 7: Einlagen in und Entnahmen aus Fonds zur Vorfinanzierung von Investitionen erfolgen abweichend vom Grundsatz der Periodengerechtigkeit.
 - 2. IPSAS 2, Cash Flow Statements (Geldflussrechnung), Stand Mai 2000.
@@ -383,7 +383,7 @@ Die Verordnung tritt nach der Genehmigung der §§ 3–5 durch den Kantonsrat[^8
 - 23. IPSAS 25, Employee Benefits (Leistungen an Arbeitnehmer), Stand Februar 2008. Allgemeine Abweichungen: Vorsorgeverpflichtungen werden nicht bilanziert, sondern im Anhang ausgewiesen. Die Bilanzierung erfolgt nach Swiss GAAP FER 16. Die Bestimmungen zum Ausweis von langfristig fälligen Leistungen an Arbeitnehmer mit anwartschaftlichem Charakter werden nicht angewendet.
 - 24. IPSAS 26, Impairment of Cash-Generating Assets (Wertminderung zahlungsmittelgenerierender Vermögenswerte), Stand Februar 2008.
 - 25. FER 16, Swiss GAAP FER 16, Vorsorgeverpflichtungen, Stand 2011.
-- 26. [^11] IPSAS 27, Agriculture (Landwirtschaft), Stand Dezember 2009.
+- 26. [^12] IPSAS 27, Agriculture (Landwirtschaft), Stand Dezember 2009.
 - 27. IPSAS 31, Intangible Assets (Immaterielle Vermögenswerte), Stand Januar 2010.
 - 28. IPSAS 28, Financial Instruments: Presentation (Finanzinstrumente: Darstellung), Stand Januar 2010.
 - 29. IPSAS 29, Financial Instruments: Recognition and Measurement (Finanzinstrumente: Bilanzierung und Bewertung), Stand Januar 2010. Abweichung zu IPSAS 29, § 48: Die Bewertung von Beteiligungen des Verwaltungsvermögens erfolgt zum Anschaffungswert oder dem tieferen Verkehrswert.
@@ -403,9 +403,10 @@ Die Verordnung tritt nach der Genehmigung der §§ 3–5 durch den Kantonsrat[^8
 [^4]: Eingefügt durch RRB vom 16. Februar 2011 (OS 66, 845; ABl 2011, 618). In Kraft seit 1. Januar 2012.
 [^5]: Eingefügt durch RRB vom 3. September 2013 (OS 69, 291; ABl 2013-09-13). In Kraft seit 1. Januar 2015.
 [^6]: Aufgehoben durch RRB vom 16. Februar 2011 (OS 66, 845; ABl 2011, 618). In Kraft seit 1. Januar 2012.
-[^7]: LS 132.2.
-[^8]: Vom Kantonsrat genehmigt am 10. März 2008.
-[^9]: In Kraft seit 1. April 2008 (OS 63, 134).
-[^10]: Fassung gemäss RRB vom 3. September 2013 (OS 69, 291; ABl 2013-09-13). In Kraft seit 1. Januar 2015.
-[^11]: Fassung gemäss Berichtigung vom 5. Juni 2012 (OS 67, 190). In Kraft seit 1. Januar 2012.
-[^12]: Die Standards können unter www.ifac.org/public-sector oder bei der Staatskanzlei eingesehen werden.
+[^7]: Fassung gemäss RRB vom 29. Juni 2016 (OS 71, 408; ABl 2016-07-08). In Kraft seit 1. Januar 2017.
+[^8]: LS 132.2.
+[^9]: Vom Kantonsrat genehmigt am 10. März 2008.
+[^10]: In Kraft seit 1. April 2008 (OS 63, 134).
+[^11]: Fassung gemäss RRB vom 3. September 2013 (OS 69, 291; ABl 2013-09-13). In Kraft seit 1. Januar 2015.
+[^12]: Fassung gemäss Berichtigung vom 5. Juni 2012 (OS 67, 190). In Kraft seit 1. Januar 2012.
+[^13]: Die Standards können unter www.ifac.org/public-sector oder bei der Staatskanzlei eingesehen werden.
