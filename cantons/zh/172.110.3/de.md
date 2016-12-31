@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.110.3"
 title: "Organisationsverordnung der Finanzdirektion"
 lang: "de"
-version: "2016-04-01"
-source: "https://zh.odat.ch/cc/172.110.3-092.html"
+version: "2017-01-01"
+source: "https://zh.odat.ch/cc/172.110.3-095.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23981"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -179,6 +179,14 @@ Die Verwaltungseinheiten
 
 <sup>3</sup> Die Direktionsvorsteherin oder der Direktionsvorsteher kann die Entscheidkompetenz für bestimmte Arten von Geschäften einer anderen Verwaltungseinheit, insbesondere dem Steueramt, übertragen. Entsprechende Regelungen werden im Internet veröffentlicht.
 
+###### § 13a[^5] c. Vertretung vor Rechtsmittelinstanzen
+
+<sup>1</sup> Hat die Direktionsvorsteherin oder der Direktionsvorsteher namens der Direktion entschieden, vertritt sie oder er diese auch vor den Rechtsmittelinstanzen. Sie oder er kann eine Verwaltungseinheit zur Vertretung ermächtigen.
+
+<sup>2</sup> Hat eine Verwaltungseinheit namens der Direktion entschieden, vertritt sie diese auch vor den Rechtsmittelinstanzen.
+
+<sup>3</sup> Hat eine Verwaltungseinheit in eigenem Namen entschieden, tritt sie in eigenem Namen vor den Rechtsmittelinstanzen auf.
+
 ###### § 14 Ausgaben – a. Befugnisse
 
 <sup>1</sup> Die Direktionsvorsteherin oder der Direktionsvorsteher beschliesst im Rahmen des übergeordneten Rechts über Ausgaben, soweit nicht die Verwaltungseinheiten zuständig sind.
@@ -187,7 +195,7 @@ Die Verwaltungseinheiten
 
 - a. neue oder gebundene einmalige Ausgaben bis Fr. 500 000,
 - b. neue oder gebundene wiederkehrende Ausgaben bis jährlich Fr. 100 000,
-- c. gebundene wiederkehrende Ausgaben über jährlich Fr. 100 000, sofern sie zulasten eines der im Anhang 1 der Finanzcontrollingverordnung (FCV) vom 5. März 2008[^5] aufgeführten Konten des kantonalen Kontenplans zu verbuchen sind oder aufgrund einer der im Anhang 2 der FCV aufgeführten Bestimmungen bewilligt werden.
+- c. gebundene wiederkehrende Ausgaben über jährlich Fr. 100 000, sofern sie zulasten eines der im Anhang 1 der Finanzcontrollingverordnung (FCV) vom 5. März 2008[^6] aufgeführten Konten des kantonalen Kontenplans zu verbuchen sind oder aufgrund einer der im Anhang 2 der FCV aufgeführten Bestimmungen bewilligt werden.
 
 <sup>3</sup> Diese Ausgabenkompetenzen gelten sinngemäss auch für:
 
@@ -198,7 +206,7 @@ Die Verwaltungseinheiten
 <sup>4</sup> Das Generalsekretariat entscheidet zudem über:
 
 - a. die Annahme gesetzlicher Erbschaften gemäss § 49 Abs. 1 FCV sowie anderer Erbschaften und Zuwendungen gemäss § 49 Abs. 3 FCV bis zu einem Nettowert von Fr. 500 000, soweit die Finanzdirektion zuständig ist,
-- b. die Anerkennung von (nicht versicherten) Staatshaftungsbegehren sowie den Abschluss von Vergleichen über solche bis Fr. 20 000.
+- b. [^7] die Anerkennung von (nicht versicherten) Staatshaftungsbegehren und den Abschluss von Vergleichen über solche bis Fr. 500 000 sowie die Ablehnung von Staatshaftungsbegehren.
 
 ###### § 15 b. Bewilligung
 
@@ -358,7 +366,7 @@ Die Kommunikation mit dem Kantonsrat, politischen Parteien, Interessenverbänden
 
 ###### § 34 Gesuche um Informationszugang
 
-<sup>1</sup> Die Verwaltungseinheiten behandeln Gesuche um Informationszugang gemäss dem Gesetz über die Information und den Datenschutz (IDG) vom 12. Februar 2007[^6] in ihrem Zuständigkeitsbereich gemäss dem Anhang zu dieser Verordnung.
+<sup>1</sup> Die Verwaltungseinheiten behandeln Gesuche um Informationszugang gemäss dem Gesetz über die Information und den Datenschutz (IDG) vom 12. Februar 2007[^8] in ihrem Zuständigkeitsbereich gemäss dem Anhang zu dieser Verordnung.
 
 <sup>2</sup> Betrifft ein Gesuch Belange der gesamten Direktion oder die Zuständigkeitsbereiche mehrerer Verwaltungseinheiten, wird es vom Generalsekretariat behandelt.
 
@@ -393,15 +401,15 @@ Die Leiterinnen und Leiter der Verwaltungseinheiten übermitteln der Generalsekr
 | 3. Steuerwesen und Steuerverwaltung | Steueramt |
 | 4. Finanzpolitik einschliesslich Finanz- und Lastenausgleich mit Bund und Kantonen | Finanzverwaltung |
 | 5. Versicherungswesen und Staatshaftung | Generalsekretariat |
-| 6. Salz- und Bergregal | Generalsekretariat |
-| 7. Aufsicht über den Gebührenbezug der Notariate | Generalsekretariat |
-| 8. Lotteriefonds | Generalsekretariat |
-| 9. Zentrales Personalwesen | Personalamt |
-| 10. Personalvorsorge | Personalamt |
-| 11. Zentrale Beschaffung von Drucksachen und Material | Kantonale Drucksachen- und Materialzentrale |
-| 12. Querschnittdienstleistungen in den Bereichen: – Personalwesen und Personalentwicklung – Rechnungswesen – Informatik | Personalamt Finanzverwaltung KITT-Geschäftsstelle (direktionsübergreifend) Generalsekretariat (direktionsintern [Führung]; Betrieb durch eine von der Direktionsvorsteherin oder vom Direktionsvorsteher bestimmte Verwaltungseinheit) |
-| Weitere Zuständigkeitsbereiche der Direktion |  |
-| Erbschaften und Zuwendungen Dritter | Generalsekretariat |
+| 6.<sup>[^5]</sup> Erbschaften und Zuwendungen Dritter | Generalsekretariat |
+| 7.<sup>[^7]</sup> Salzregal | Generalsekretariat |
+| 8. Aufsicht über den Gebührenbezug der Notariate | Generalsekretariat |
+| 9. Lotteriefonds | Generalsekretariat |
+| 10. Zentrales Personalwesen | Personalamt |
+| 11. Personalvorsorge | Personalamt |
+| 12. Zentrale Beschaffung von Drucksachen und Material | Kantonale Drucksachen- und Materialzentrale |
+| 13. Querschnittdienstleistungen in den Bereichen: – Personalwesen und Personalentwicklung – Rechnungswesen – Informatik | Personalamt Finanzverwaltung KITT-Geschäftsstelle (direktionsübergreifend) Generalsekretariat (direktionsintern [Führung]; Betrieb durch eine von der Direktionsvorsteherin oder vom Direktionsvorsteher bestimmte Verwaltungseinheit) |
+| Weitere Zuständigkeitsbereiche der Direktion<sup>[^7]</sup> |  |
 | Sicherstellung von Staatsbeiträgen und Erlass von Darlehen | Generalsekretariat |
 | Inseratewesen | Kommunikationsbeauftragte/r |
 | Rekurse und Aufsichtsbeschwerden | Generalsekretariat (oder andere Verwaltungseinheit gemäss besonderer Regelung der Direktionsvorsteherin oder des Direktionsvorstehers) |
@@ -410,5 +418,7 @@ Die Leiterinnen und Leiter der Verwaltungseinheiten übermitteln der Generalsekr
 [^2]: LS 172.1.
 [^3]: LS 172.11.
 [^4]: LS 631.51.
-[^5]: LS 611.2.
-[^6]: LS 170.4.
+[^5]: Eingefügt durch Vfg. vom 30. September 2016 (OS 71, 470; ABl 2016-10-07). In Kraft seit 1. Januar 2017.
+[^6]: LS 611.2.
+[^7]: Fassung gemäss Vfg. vom 30. September 2016 (OS 71, 470; ABl 2016-10-07). In Kraft seit 1. Januar 2017.
+[^8]: LS 170.4.
