@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/685"
 title: "Ordinanza del 29 novembre 2002 concernente il trasporto di merci pericolose su strada (SDR)"
 short: "SDR"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/685/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-685-20150101-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/685/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-685-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ su strada
 741.621
 
 (SDR)
-del 29 novembre 2002 (Stato 1° gennaio 2015)
+del 29 novembre 2002 (Stato 1° gennaio 2017)
 
 Il Consiglio federale svizzero,
 visti gli articoli 30 capoverso 4, 103 e 106 della legge federale del 19 dicembre 19581
@@ -85,26 +85,28 @@ Abbreviazioni
 Nella presente ordinanza e nei suoi allegati sono utilizzate le seguenti abbreviazioni:
 a. ONC
 
-per l’ordinanza del 13 novembre 19625 sulle norme
-della circolazione stradale;
-per
-l’ordinanza del 5 settembre 19796 sulla segnaletica
-b. OSStr
+per l’ordinanza del 13 novembre 19625 sulle norme della circolazione
 stradale;
+
+b. OSStr
+
+per l’ordinanza del 5 settembre 19796 sulla segnaletica stradale;
+
 c. OAV
 
-per l’ordinanza del 20 novembre 19597 sull’assicurazione
-dei veicoli;
+per l’ordinanza del 20 novembre 19597 sull’assicurazione dei veicoli;
 
-d. OETV per l’ordinanza del 19 giugno 19958 concernente le esigenze tecniche
+d. OETV
+
+per l’ordinanza del 19 giugno 19958 concernente le esigenze tecniche
 per i veicoli stradali;
+
 e. ADR
+
+per l’Accordo europeo del 30 settembre 1957 9 concernente il trasporto internazionale di merci pericolose su strada e per i suoi allegati;
 
 Art. 4
 
-per l’Accordo europeo del 30 settembre 19579 concernente
-il trasporto internazionale di merci pericolose su strada
-e per i suoi allegati;
 Diritto internazionale
 
 1 Per il trasporto di merci pericolose su strada le disposizioni dell’ADR 10 sono
@@ -125,6 +127,13 @@ disposizioni, sempreché il loro scopo sia mantenuto.
 3 Esso può convenire con le autorità competenti di altre Parti contraenti l’ADR
 deroghe temporanee secondo la sezione 1.5.1 dell’ADR.14
 
+Art. 6
+
+Deroghe per trasporti per conto proprio su strade pubbliche
+
+D’intesa con l’USTRA, l’autorità cantonale può autorizzare i trasporti entro un breve
+raggio senza che siano applicate tutte le disposizioni della presente ordinanza – specie
+quelle riguardanti l’imballaggio, l’etichettatura, i divieti di carico in comune, il modo
 5
 6
 7
@@ -153,15 +162,8 @@ Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2
 
 Trasporto di merci pericolose su strada. O
 
-Art. 6
-
 741.621
 
-Deroghe per trasporti per conto proprio su strade pubbliche
-
-D’intesa con l’USTRA, l’autorità cantonale può autorizzare i trasporti entro un breve
-raggio senza che siano applicate tutte le disposizioni della presente ordinanza – specie
-quelle riguardanti l’imballaggio, l’etichettatura, i divieti di carico in comune, il modo
 di trasportare la merce e i veicoli utilizzati – sempreché lo scopo della relativa
 disposizione sia mantenuto.
 Art. 7
@@ -209,6 +211,12 @@ conoscenza dei documenti prescritti.
 
 esigere dallo speditore o dal vettore un’attestazione scritta in cui è precisato che tale
 merce non è pericolosa.
+Art. 11
+
+Carico e scarico fuori della strada pubblica
+
+Le prescrizioni relative al carico e allo scarico di merci pericolose e alla pulizia dei
+veicoli si applicano anche fuori della strada pubblica.
 15
 16
 17
@@ -222,15 +230,9 @@ Abrogato dal n. I dell’O del 29 nov. 2013, con effetto dal 1° gen. 2014 (RU 2
 3
 
 741.621
-Art. 11
+Art. 12
 
 Circolazione stradale
-
-Carico e scarico fuori della strada pubblica
-
-Le prescrizioni relative al carico e allo scarico di merci pericolose e alla pulizia dei
-veicoli si applicano anche fuori della strada pubblica.
-Art. 12
 
 Riempimento e svuotamento delle cisterne
 
@@ -282,6 +284,12 @@ Assicurazione
 Tutti i veicoli a motore e gli autotreni necessitano, per il trasporto di merci pericolose
 non esenti da autorizzazione, della speciale copertura assicurativa prescritta
 nell’articolo 12 capoverso 1 OAV21.
+Art. 15
+
+Iscrizione nella licenza di circolazione
+
+La speciale copertura assicurativa è iscritta nella licenza di circolazione.
+
 18
 19
 20
@@ -297,14 +305,9 @@ RS 741.31
 
 Trasporto di merci pericolose su strada. O
 
-Art. 15
+Art. 16
 
 741.621
-
-Iscrizione nella licenza di circolazione
-
-La speciale copertura assicurativa è iscritta nella licenza di circolazione.
-Art. 16
 
 Obbligo d’informare
 
@@ -333,13 +336,6 @@ Art. 19
 Infrazioni alle disposizioni sulla spedizione della merce
 
 È punito con la multa26 chiunque:
-
-22
-23
-24
-25
-26
-
 a.
 
 affida al trasporto o trasporta una merce pericolosa che l’ordinanza non
@@ -359,6 +355,17 @@ d.
 fa trasportare merci pericolose senza informare il vettore o il conducente circa
 il loro stato e la loro natura.
 
+Art. 20
+
+Infrazioni alle disposizioni sulla manipolazione della merce
+
+È punito con la multa chiunque:
+22
+23
+24
+25
+26
+
 Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008
 (RU 2007 2189).
 RS 741.013
@@ -371,13 +378,9 @@ Nuova espr. giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° gen. 200
 5
 
 741.621
-Art. 20
 
 Circolazione stradale
 
-Infrazioni alle disposizioni sulla manipolazione della merce
-
-È punito con la multa chiunque:
 a.
 
 carica, scarica, imballa o manipola merci pericolose, senza aver osservato gli
@@ -563,40 +566,55 @@ Appendice 139
 
 Disposizioni che si applicano soltanto ai trasporti nazionali
 Parte 1
-Disposizioni generali
+Disposizioni generali40
 Capitolo 1.1
 Campo d’applicazione e applicabilità
 1.1.3
-
 Esenzioni
-
 1.1.3.1
 
 Esenzioni relative alla natura dell’operazione di trasporto
 
 1.1.3.1.1
 
-Per l’applicazione della sottosezione 1.1.3.1 lettera a) ADR sono determinanti le seguenti regole:
-i. La quantità massima di merci a bordo di un’unità di trasporto non può
-essere superiore ai valori indicati nella tabella A.
-Nella tabella sottostante, per «quantità massima ammessa per unità di
-trasporto» s’intende:
-– per gli oggetti: la massa lorda in kg (per gli oggetti della classe 1, la
-massa netta in kg della materia esplosiva);
-– per le materie solide, i gas liquefatti, i gas liquefatti refrigerati e i
-gas disciolti sotto pressione: la massa netta in kg;
-– *per le materie liquide: la quantità totale di merci pericolose contenute, in litri;
-– *per i gas compressi e i prodotti chimici sotto pressione: la capacità in acqua del recipiente, in litri.
+L’esenzione di cui alla sottosezione 1.1.3.1 lettera a ADR si applica
+soltanto alle quantità massime ammesse per unità di trasporto indicate
+nella tabella A.
+Nella tabella A, per «quantità massima ammessa per unità di trasporto» s’intende:
 
 39
 
-*
+40
 
-Il testo della presente appendice e relative modifiche non sono stati finora pubblicati nella
-RU né nella RS (vedi RU 2002 4224, 2005 2351, 2006 4905, 2008 5087, 2009 4735,
-2010 4283, 2012 6533). La versione consolidata dell’appendice contiene le modifiche
-approvate l’11 dic. 2014, in vigore dal 1° gen. 2015 (RU 2014 4627).
-Modificato al 1° gen. 2015
+–
+
+per gli oggetti: la massa lorda in kg;
+
+–
+
+per gli oggetti della classe 1: la massa netta in kg della materia
+esplosiva;
+
+–
+
+per le materie solide, i gas liquefatti, i gas liquefatti refrigerati e i
+gas disciolti sotto pressione: la massa netta in kg;
+
+–
+
+per le materie liquide: la quantità totale di merci pericolose contenute, in litri;
+
+–
+
+per i gas compressi e i prodotti chimici sotto pressione: la capacità
+in acqua del recipiente, in litri.
+
+Il testo della presente appendice e relative mod. originariamente non sono stati pubblicati
+nella RU (RU 2002 4224, 2005 2351, 2006 4905, 2008 5087, 2009 4735, 2010 4283, 2012
+6533). La versione consolidata dell’appendice contiene le mod. approvate l’11 dic. 2014,
+in vigore dal 1 gen. 2015 (RU 2014 4627). Aggiornato dal n. I cpv. 1 dell’O del DATEC del
+26 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3455).
+La struttura della presente appendice rispecchia quella dell’ADR (RS 0.741.621).
 
 9
 
@@ -700,54 +718,48 @@ Trasporto di merci pericolose su strada. O
 741.621
 
 Quando merci pericolose appartenenti a diverse categorie di trasporto
-fissate nella tabella A sono trasportate nella stessa unità di trasporto, la
-somma
-– della quantità di materie e oggetti della categoria «quantità massima
-ammessa 1» moltiplicata per 300,
-– della quantità di materie e oggetti della categoria «quantità massima
-ammessa 5» moltiplicata per 60,
-– della quantità di materie e oggetti della categoria «quantità massima
-ammessa 100» moltiplicata per 3 e
-– della quantità di materie e oggetti della categoria «quantità massima
-ammessa 300»
+fissate nella tabella A sono trasportate nella stessa unità di trasporto,
+la somma
+– della quantità di materie e oggetti della categoria «quantità massima ammessa 1» moltiplicata per 300,
+– della quantità di materie e oggetti della categoria «quantità massima ammessa 5» moltiplicata per 60,
+– della quantità di materie e oggetti della categoria «quantità massima ammessa 100» moltiplicata per 3 e
+– della quantità di materie e oggetti della categoria «quantità massima ammessa 300»
 non deve superare 300.
 1.1.3.1.2
 
-Le disposizioni della sottosezione 1.1.3.1 lettera b) ADR si applicano
-solo ai trasporti di macchinari o dispositivi, comprese le quantità di
-riserva di merci pericolose necessarie per il loro funzionamento, a
-condizione che siano utilizzati come supporti tecnici di lavoro o come
-apparecchiature di sorveglianza.
-Non si applica questa disposizione se gli apparecchi o le quantità di merci
-pericolose in essi contenute rientrano nelle materie della
-classe 7.
+L’esenzione di cui alla sottosezione 1.1.3.1 lettera b ADR non si
+applica a macchinari o dispositivi contenenti materie radioattive.
 
-*1.1.3.1.3
+1.1.3.1.3
 
-Gli imballaggi elencati nella sottosezione 1.1.3.1 lettera c) ADR, inclusi i
-contenitori intermedi per il trasporto alla rinfusa (IBC) e i grandi imballaggi di capacità superiore a 450 litri, devono essere conformi alle
-disposizioni concernenti l’imballaggio, i controlli, l’approvazione e la
-marcatura di cui ai capitoli 4 e 6 ADR.
+Gli imballaggi elencati nella sottosezione 1.1.3.1 lettera c ADR,
+inclusi i contenitori intermedi per il trasporto alla rinfusa (IBC) e i
+grandi imballaggi di capacità superiore a 450 litri, devono essere
+conformi alle disposizioni concernenti l’imballaggio, il controllo,
+l’approvazione e la marcatura di cui alle parti 4 e 6 ADR.
 
 1.1.3.6
 
-Esenzioni relative alle quantità che possono essere trasportate per
-unità di trasporto
-a. Quando il trasporto di determinate merci pericolose in relazione alle
-quantità trasportate per unità di trasporto (1.1.3.6 ADR) è parzialmente esente da limitazioni, non trovano applicazione le seguenti
+Esenzioni relative alle quantità trasportate per unità di trasporto
+a. Nel caso di trasporti per i quali valgono le esenzioni di cui alla
+sottosezione 1.1.3.6 ADR, non trovano applicazione le seguenti
 disposizioni:
 – l’assicurazione responsabilità civile aumentata,
-– le disposizioni relative alla sosta e al parcheggio della presente
-appendice. Vanno rispettate le limitazioni del traffico (art. 13
-SDR).
-b. Esenzioni per il trasporto di container-cisterna di cantiere:
-Il trasporto di al massimo 1150 l di carburante diesel (N° ONU 1202)
-in container-cisterna di cantiere, con una capacità del serbatoio massima di 1210 litri, che soddisfano le prescrizioni del capitolo 6.14,
-sottostà alle esenzioni di cui al 1.1.3.6.2 ADR concernente i colli. La
-
-*
-
-Modificato al 1° gen. 2015
+– le disposizioni relative alla sosta e al parcheggio della presente appendice; vanno rispettate le limitazioni del traffico
+(art. 13).
+b. Esenzioni per il trasporto di container-cisterna di cantiere
+Il trasporto di al massimo 1150 l di carburante diesel (N° ONU
+1202) in container-cisterna di cantiere, con una capacità massima
+del serbatoio di 1210 litri, che soddisfano le prescrizioni del
+capitolo 6.14 della presente appendice, sottostà alle esenzioni di
+cui al punto 1.1.3.6.2 ADR concernente i colli. La marcatura dei
+container-cisterna di cantiere si basa sul capitolo 5.3 dell’ADR. I
+veicoli destinati al loro trasporto non devono essere marcati.
+In galleria, per i container-cisterna di cantiere valgono le stesse
+limitazioni applicate alle unità di trasporto soggette all’obbligo di
+segnalazione.
+c. Documento di trasporto
+Possono essere trasportati senza documento di trasporto:
 
 11
 
@@ -755,67 +767,66 @@ Modificato al 1° gen. 2015
 
 Circolazione stradale
 
-marcatura dei container-cisterna di cantiere si basa sul capitolo 5.3
-dell’ADR. I veicoli destinati al loro trasporto non devono essere
-marcati.
-In galleria, per i container-cisterna di cantiere valgono le stesse
-limitazioni applicate alle unità di trasporto soggette all’obbligo di
-segnalazione.
-*c. Documento di trasporto
-Possono essere trasportati senza documento di trasporto:
-– gli imballaggi vuoti, non ripuliti, della categoria 4 ad eccezione del
-N° ONU 3509;
-– le bombole, piene o vuote, per apparecchi di protezione respiratoria dei servizi di soccorso e per immersione (cl. 2 N° ONU 1002,
-codice di classificazione 1A e N° ONU 3156, codice di classificazione 1O).
-d. Applicazione delle prescrizioni del capitolo 1.10 ADR alla
-classe 1:
-Per i titolari di una autorizzazione valida di brillamento (permesso di
-brillamento/di utilizzazione) rilasciata dall’Ufficio federale della
-formazione professionale e della tecnologia (UFFT) le prescrizioni
-del capitolo 1.10 ADR non si applicano alle materie e agli oggetti
-esplosivi menzionati al primo lemma del 1.1.3.6.2 ADR.
+–
+–
+
+gli imballaggi vuoti, non ripuliti, della categoria 4 ad eccezione del N° ONU 3509;
+le bombole, piene o vuote, per apparecchi di protezione respiratoria dei servizi di soccorso e per immersione (cl. 2 N°
+ONU 1002, codice di classificazione 1A e N° ONU 3156,
+codice di classificazione 1O).
+
+d. Applicazione delle prescrizioni del capitolo 1.10 ADR alle merci
+della classe 1
+Per i titolari di permessi di brillamento o d’uso che riportano le
+sigle FWB o HA (art. 51 e 52 dell’ordinanza del 27 novembre
+200041 sugli esplosivi) le prescrizioni del capitolo 1.10 ADR non
+si applicano alle materie e agli oggetti esplosivi menzionati al
+primo lemma del punto 1.1.3.6.2 ADR.
 1.1.3.6.10
 
-Le imprese che effettuano revisioni di impianti di stoccaggio con liquidi
-pericolosi per l’ambiente acquatico possono trasportare i serbatoi vuoti,
-non ripuliti, che usano per il dépotage durante le operazioni delle cisterne
-stazionarie, in deroga alle prescrizioni della SDR come segue:
-a. Serbatoi e veicoli
-Questi serbatoi non sono soggetti né alle prescrizioni sull’uso di cui ai
-capitoli 4.3 e 4.4 né alle disposizioni concernenti la costruzione,
-l’equipaggiamento, l’approvazione del prototipo, le prove e la marcatura di cui ai capitoli 6.8 e 6.9 ADR. Inoltre, i veicoli non sottostanno alle prescrizioni relative alla costruzione e all’approvazione
-dei veicoli della parte 9 ADR.
-b. Etichettatura
-I due lati e ogni estremità dei serbatoi devono essere muniti di etichette secondo quanto stabilito nel capitolo 5.3 ADR. Se le etichette
-così apposte non sono visibili all’esterno del veicolo che le trasporta,
-le stesse etichette devono essere apposte, inoltre, sulle due fiancate
-laterali e dietro il veicolo. Se il veicolo che le trasporta è un rimorchio,
-una tale etichetta va apposta aggiuntivamente sulla parte anteriore del
-veicolo.
+Le imprese che effettuano revisioni di impianti di stoccaggio con
+liquidi pericolosi per l’ambiente acquatico possono trasportare le cisterne vuote, non ripulite, usate come contenitori durante gli interventi alle cisterne stazionarie, in deroga alle prescrizioni della presente ordinanza come segue:
+a. Cisterne e veicoli
+Le cisterne non sono soggette né alle prescrizioni sull’uso di cui ai
+capitoli 4.3 e 4.4 ADR né alle disposizioni concernenti la
+costruzione, l’equipaggiamento, l’approvazione del prototipo, il
+controllo e la marcatura di cui ai capitoli 6.8 e 6.9 ADR. I veicoli
+non sottostanno alle prescrizioni relative alla costruzione e
+all’approvazione dei veicoli della parte 9 ADR.
+b. Placcatura
+I due lati e ogni estremità delle cisterne devono essere muniti di
+placche secondo il capitolo 5.3 ADR. Se le placche così apposte
+non sono visibili all’esterno del veicolo portante, occorre apporne
+altre anche su entrambe le fiancate e sulla parte posteriore del
+veicolo. Se il veicolo portante è un rimorchio, quest’ultimo deve
+essere munito di placca anche sulla parte anteriore.
+c. Pannelli arancioni
+Sulla parte anteriore e posteriore del veicolo portante deve essere
+apposto un pannello di segnalazione arancione senza numero
+d’identificazione del pericolo secondo il punto 5.3.2.1.1 ADR.
+Si può rinunciare alla marcatura del veicolo portante o del
+rimorchio qualora non venga trasportata alcuna cisterna.
 
-*
+41
 
 12
 
-Modificato al 1° gen. 2015
+RS 941.411
 
 Trasporto di merci pericolose su strada. O
 
 741.621
 
-c. Segnalazione arancio
-Sulla parte anteriore e posteriore del veicolo portante deve essere
-apposto un pannello di segnalazione arancio senza numero d’identificazione del pericolo secondo il 5.3.2.1.1 ADR (per es.: rimorchio
-con serbatoio = un pannello sulla parte anteriore e uno su quella posteriore; veicolo trattore senza serbatoio = nessun pannello).
 d. Trasporto di merci pericolose aggiuntive
 È permesso trasportare aggiuntivamente merci pericolose in colli
 approvati, marcati ed etichettati nei limiti della quantità massima
-riportata nella tabella 1.1.3.6.3 ADR e, inoltre, merci pericolose che
-sottostanno alle esenzioni di cui alla sottosezione 1.1.3.1 c) ADR.
+riportata nella tabella 1.1.3.6.3 ADR e, inoltre, merci pericolose
+che sottostanno alle esenzioni di cui alla sottosezione 1.1.3.1 c)
+ADR.
 e. Formazione
-Il conducente del veicolo non è soggetto alla formazione di cui alla
-sezione 8.2.1.
-Tutte le altre prescrizioni della SDR rimangono applicabili.
+Il conducente del veicolo è esentato dalla formazione di cui alla
+sezione 8.2.1. ADR.
+Tutte le altre prescrizioni della presente ordinanza rimangono applicabili.
 1.1.3.7
 
 Rifiuti domestici contenenti merci pericolose (rifiuti domestici)
@@ -823,50 +834,53 @@ Rifiuti domestici contenenti merci pericolose (rifiuti domestici)
 1.1.3.7.1
 
 Rifiuti domestici contenenti merci pericolose identificabili
-In deroga alle disposizioni dell’ADR relative all’imballaggio, all’imballaggio in comune, all’etichettatura, alla marcatura e alla classificazione, i rifiuti domestici contenenti merci pericolose possono essere
-trasportati dai centri di raccolta agli impianti di smaltimento, a condizione che un esperto autorizzato dalle autorità competenti:
-a. esamini e classifichi questi rifiuti secondo le loro proprietà pericolose,
-tenendo conto delle misure in caso di incidente o evento anormale. È
-ammessa una classificazione semplificata, qualora fossero soddisfatti
-i seguenti presupposti:
-quando la classe di una materia non è conosciuta con precisione,
-devono essere attribuiti una classe, una designazione ufficiale di trasporto e un numero ONU provvisori, sulla base di quello che lo speditore conosce della materia e applicando in particolare:
-– i criteri di classificazione di cui al capitolo 2.2 e
-– i principi secondo 2.1.3.5.2, 2.1.3.5.3 e 2.1.3.5.4 ADR.
-È necessario procedere a una classificazione che tenga in considerazione il pericolo preponderante. In questo caso è ammesso il ricorso
-ad una rubrica n.a.s. adatta.
-b. imballi questi rifiuti in appositi recipienti di raccolta. L’etichettatura e
-la marcatura dei singoli imballaggi non sono necessarie, se queste
-operazioni sono già state svolte per i recipienti di raccolta.
-c. impartisca le istruzioni del caso al conducente.
-Nel documento di trasporto deve essere riportata la dicitura «Trasporto
-secondo 1.1.3.7.1 SDR». La designazione della denominazione tecnica
-secondo la sottosezione 3.1.2.8 ADR non è necessaria e le indicazioni
+In deroga alle disposizioni dell’ADR relative all’imballaggio,
+all’imballaggio in comune, all’etichettatura, alla marcatura e alla
+classificazione, i rifiuti domestici contenenti merci pericolose identificabili possono essere trasportati dai centri di raccolta agli impianti di
+smaltimento alle seguenti condizioni:
+a. un esperto autorizzato dalle autorità competenti deve esaminare e
+classificare questi rifiuti secondo le caratteristiche di pericolosità,
+tenendo conto delle misure in caso di incidente o evento imprevisto. Se non è possibile classificare con certezza una materia,
+l’esperto attribuisce una classe provvisoria, una designazione ufficiale di trasporto e un numero ONU sulla base delle informazioni in possesso dello speditore. A tale scopo applica i criteri di
+classificazione di cui al capitolo 2.2 ADR e i principi secondo i
+punti 2.1.3.5.2–2.1.3.5.4 ADR. La classificazione deve tenere in
+considerazione il pericolo preponderante; è ammesso il ricorso a
+una rubrica n.a.s. adatta;
+b. l’esperto deve imballare i rifiuti in appositi recipienti di raccolta.
+La marcatura e l’etichettatura dei singoli imballaggi non sono
+necessarie qualora i recipienti di raccolta siano già etichettati e
+marcati;
+c. l’esperto impartisce le istruzioni del caso al conducente;
+d. il documento di trasporto deve riportare la dicitura «Trasporto
+secondo il punto 1.1.3.7.1 SDR». Non è necessario indicare la
+denominazione tecnica secondo la sottosezione 3.1.2.8 ADR,
+mentre le informazioni di cui al punto 5.4.1.1.1 lettera e ADR si
+possono limitare alla quantità lorda e al numero di recipienti di
+raccolta.
+
 13
 
 741.621
+1.1.3.7.2
 
 Circolazione stradale
 
-secondo 5.4.1.1.1 e) ADR si possono limitare alla quantità lorda e al
-numero di recipienti di raccolta.
-1.1.3.7.2
-
 Rifiuti domestici contenenti merci pericolose non identificabili
-In deroga alle prescrizioni ADR, i rifiuti domestici che contengono merci
-pericolose e che non possono essere classificati dall’esperto secondo il
-1.1.3.7.1 a), possono essere trasportati in quantità non superiore a 50 kg o
-l per unità di trasporto, in colli che soddisfano le esigenze di prova del
-gruppo di imballaggio II.
-Se questi colli sono imballati come imballaggio interno di un ulteriore
-imballaggio esterno che soddisfa le esigenze di prova del gruppo di
-imballaggio II, la quantità per unità di trasporto può essere aumentata
-fino a 300 kg o l.
-I colli devono recare le etichette di pericolo secondo i modelli 3, 6.1, 8 e 9
-nonché la scritta, apposta in modo durevole e in luogo ben visibile,
-«Merce pericolosa non identificata».
-Bisogna avere un documento di accompagnamento contenente almeno le
-seguenti indicazioni:
+In deroga alle disposizioni dell’ADR relative all’imballaggio,
+all’imballaggio in comune, all’etichettatura, alla marcatura e alla
+classificazione, i rifiuti domestici contenenti merci pericolose che non
+possono essere classificate dall’esperto secondo 1.1.3.7.1 lettera a,
+possono essere trasportati dai centri di raccolta agli impianti di smaltimento, alle seguenti condizioni:
+a. i rifiuti possono essere trasportati in quantità non superiore a
+50 kg o l per unità di trasporto in colli che soddisfano i requisiti di
+prova del gruppo di imballaggio II;
+b. se i colli sono imballati come imballaggio interno di un ulteriore
+imballaggio esterno che soddisfa i requisiti di prova del gruppo di
+imballaggio II, la quantità per unità di trasporto può essere aumentata fino a 300 kg o l;
+c. i colli devono recare le etichette di pericolo secondo i modelli 3,
+6.1, 8 e 9 nonché la scritta, apposta in modo durevole e in luogo
+ben visibile, «Merce pericolosa non identificata»;
+d. si deve portare con sé un documento di accompagnamento contenente almeno le seguenti indicazioni:
 – la dicitura: «Trasporto secondo 1.1.3.7.2 SDR»;
 – il nome e l’indirizzo dello o degli speditori;
 – il nome e l’indirizzo del o dei destinatari;
@@ -875,40 +889,40 @@ seguenti indicazioni:
 1.1.3.8
 
 Riconsegna dei fuochi pirotecnici
-Oss.: Per le esenzioni secondo la sottosezione 1.1.3.6 SDR/ADR è
+Per le esenzioni secondo la sottosezione 1.1.3.6 ADR e SDR è
 determinante la quantità riportata nel documento di trasporto anche
-applicando la sottosezione 1.1.3.8 SDR.
-L’applicazione della presente disposizione è limitata alla riconsegna dei
-fuochi pirotecnici dei N° ONU 0335, 0336 e 0337 dai negozi di vendita al
-dettaglio ai fornitori:
-a. Come massa netta totale dei contenuti di materia esplosiva, in deroga
-alle disposizioni di cui al 5.4.1.2.1 a) ADR, si può riportare il valore
-del documento di trasporto della consegna o la massa lorda dei colli;
-oppure
-b. in deroga alle prescrizioni dell’ADR, i fuochi pirotecnici in questione
-possono essere trasportati secondo la classificazione «N° ONU
-0335». Come massa netta totale dei contenuti di materia esplosiva, in
-deroga alle disposizioni di cui al 5.4.1.2.1 a) ADR, per tutte le materie
-e gli oggetti si può riportare il valore del documento di trasporto della
-consegna o la massa lorda dei colli.
-Il documento di trasporto deve contenere l’indicazione «Riconsegna di
-fuochi pirotecnici secondo 1.1.3.8 SDR».
-
-1.3.3
+per la riconsegna di fuochi pirotecnici. Il documento di trasporto deve
+contenere l’indicazione «Riconsegna di fuochi pirotecnici secondo
+1.1.3.8 SDR».
+Per la riconsegna dei fuochi pirotecnici dei N° ONU 0335, 0336 e
+0337 dai negozi di vendita al dettaglio ai fornitori vale una delle due
+seguenti disposizioni:
+a. come massa netta totale dei contenuti di materia esplosiva, in
+deroga alle disposizioni di cui al punto 5.4.1.2.1 lettera a ADR, si
+può riportare il valore del documento di trasporto della consegna
+o la massa lorda dei colli;
+b. i fuochi pirotecnici possono essere trasportati in deroga alle prescrizioni dell’ADR secondo la classificazione «N° ONU 0335»;
+in deroga alle disposizioni di cui al punto 5.4.1.2.1 lettera a ADR,
+per tutte le materie e gli oggetti si può riportare come massa netta
+totale il valore del documento di trasporto della consegna o la
+massa lorda dei colli.
 
 14
-
-La documentazione dettagliata relativa alla formazione ricevuta ai sensi
-del capitolo 1.3 ADR deve essere conservata per almeno 5 anni.
 
 Trasporto di merci pericolose su strada. O
 
 741.621
 
+Capitolo 1.3
+Formazione delle persone addette al trasporto di merci pericolose
+1.3.3
+Documentazione
+La documentazione dettagliata relativa alla formazione ricevuta ai
+sensi del capitolo 1.3 ADR deve essere conservata per almeno 5 anni.
+
 Capitolo 1.5
 Deroghe
 1.5.2
-
 Consegne militari
 Per le consegne militari sono applicabili le disposizioni relative ai
 trasporti militari su strada.
@@ -917,75 +931,28 @@ Capitolo 1.6
 Misure transitorie
 1.6.1.5
 
-*Le materie e gli oggetti possono essere trasportati fino al 30 giugno
-2015 secondo le disposizioni in vigore fino al 31 dicembre 2014.
+Le materie e gli oggetti possono essere trasportati fino al 30 giugno
+2017 secondo le disposizioni in vigore fino al 31 dicembre 2016.
 
 1.6.1.21
 
-I certificati di formazione rilasciati prima del 1° gennaio 2013 possono
-essere utilizzati fino alla scadenza dei cinque anni di validità al posto dei
-certificati corrispondenti alle disposizioni del 8.2.1.10.3.
+I certificati di formazione rilasciati prima del 1° gennaio 2013 possono essere utilizzati fino alla scadenza dei cinque anni di validità al
+posto dei certificati corrispondenti alle disposizioni del 8.2.1.10.3.
 
 1.6.3
 
-Cisterne fisse (veicoli-cisterna), cisterne smontabili e veicoli batteria
+Cisterne fisse (veicoli-cisterna), cisterne smontabili e
+veicoli batteria
 
-1.6.3.21
-
-Abrogato
-
-1.6.3.22
-
-Abrogato
-
-1.6.3.23
-
-Abrogato
-
-1.6.3.24
-
-Abrogato
-
-1.6.3.25
-
-Le cisterne fisse (veicoli-cisterna) e le cisterne smontabili a sezione
-circolare o ellittica con un raggio di curvatura massimo non superiore a 2
-m, costruiti secondo le Norme EMPA con tolleranza di 50 mm su un
-diametro di confronto di 1800 mm, possono ancora essere utilizzate fino
-al 31 dicembre 2015. Queste cisterne, dal 1° gennaio 2011, non possono
-più essere trasformate o modificate.
-Tutte le altre disposizioni della SDR rimangono applicabili.
-
-1.6.3.26
-
-Le cisterne fisse (veicoli-cisterna) e le cisterne smontabili costruite
-secondo le Norme EMPA e formate da un involucro con qualità dei
-materiali PE460 e da fondi con differenti qualità dei materiali che non
-sono conformi alle disposizioni relative agli spessori previste dal
-6.8.2.1.17 al 6.8.2.1.22 ADR, possono essere utilizzate fino al 31 dicembre 2015. Queste cisterne, dal 1° gennaio 2011, non possono più
-essere trasformate o modificate.
-Tutte le altre disposizioni della SDR rimangono applicabili.
-
-*
-
-Modificato al 1° gen. 2015
-
-15
-
-741.621
-
-Circolazione stradale
-
+1.6.3.21 a 1.6.3.26 Abrogati
 1.6.3.27
 
 Le cisterne per rifiuti operanti sotto vuoto previste per il trasporto di
-rifiuti pericolosi speciali ai sensi della sezione 1.2.1 ADR, costruite
-prima del 1° gennaio 1999 secondo le Norme EMPA in vigore fino al 31
-dicembre 1998, ma che non soddisfano le disposizioni del capitolo 6.10
-ADR applicabili dal 1° gennaio 1999, possono continuare ad essere
-utilizzate per i trasporti nazionali. Queste attrezzature sottostanno alle
-prescrizioni tecniche delle Norme EMPA, eccezion fatta per le prescrizioni che riguardano gli intervalli fra i controlli periodici. Esse sono
-soggette alle frequenze dei controlli prescritte dalla sezione 6.10.4 ADR.
+rifiuti pericolosi ai sensi della sezione 1.2.1 ADR, costruite prima del
+1° gennaio 1999 secondo le Norme EMPA 42 in vigore fino al
+31 dicembre 1998, ma che non soddisfano le disposizioni del capitolo
+6.10 ADR applicabili dal 1° gennaio 1999, possono continuare a essere utilizzate. Queste attrezzature sottostanno alle prescrizioni tecniche delle Norme EMPA, eccezion fatta per le prescrizioni che riguardano gli intervalli fra i controlli periodici. Esse sono soggette alle
+frequenze dei controlli prescritte dalla sezione 6.10.4 ADR.
 
 1.6.3.28
 
@@ -993,17 +960,30 @@ Abrogato
 
 1.6.4
 
-Container-cisterna, cisterne mobili e CGEM40
+Container-cisterna, cisterne mobili e CGEM43
 
 1.6.4.10
 
 I container-cisterna che erano ammessi al trasporto di determinate
 materie secondo le disposizioni previste al marginale 212 127 (5)
-dell’appendice B.1b 41 in vigore fino al 31 dicembre 1987, possono
-ancora essere utilizzati per il trasporto di queste materie come contenitori
-intermedi per il trasporto alla rinfusa (IBC) se soddisfano le seguenti
-disposizioni ADR: 6.5.3, 6.5.4.4, 6.5.4.5. e 6.5.5.1, ad eccezione di
-6.5.5.1.5 e 6.5.5.1.6.
+dell’appendice B.1b della SDR in vigore fino al 31 dicembre 1987
+
+42
+43
+
+Norme EMPA del 31 ottobre 1989.
+CGEM: Container per gas a elementi multipli.
+
+15
+
+741.621
+
+Circolazione stradale
+
+nella versione del 1° maggio 198544 possono ancora essere utilizzati
+per il trasporto di queste materie come contenitori intermedi per il
+trasporto alla rinfusa (IBC) se soddisfano le seguenti disposizioni
+ADR: sezione 6.5.3 e sottosezioni 6.5.4.4, 6.5.4.5 e 6.5.5.1, ad eccezione di 6.5.5.1.5 e 6.5.5.1.6.
 
 1.6.5
 
@@ -1011,10 +991,12 @@ Veicoli
 
 1.6.5.7
 
-In deroga alle osservazioni b), c), d) e g) della tabella della sezione 9.2.1
-ADR, i veicoli che devono essere equipaggiati con dispositivi di frenatura antibloccaggio e di rallentamento secondo la sottosezione 9.2.3.1
-ADR, non sottostanno a nessun obbligo di equipaggiamento supplementare, a condizione che siano stati immatricolati per la prima volta
-prima del 1° gennaio 1994.
+In deroga alle osservazioni d) e g) della tabella della sezione 9.2.1
+ADR, i veicoli che devono essere equipaggiati con dispositivi di
+frenatura antibloccaggio e di rallentamento secondo la sottosezione
+9.2.3.1 ADR non sottostanno a nessun obbligo di equipaggiamento
+supplementare, a condizione che siano stati immatricolati per la prima
+volta prima del 1° gennaio 1994.
 
 1.6.14
 
@@ -1022,36 +1004,22 @@ Container-cisterna di cantiere
 
 1.6.14.1
 
-I container-cisterna di cantiere costruiti prima del 1° gennaio 2013 ma
-che non soddisfano i requisiti di cui alla sezione 6.14.2 SDR concernenti
-il collare possono continuare a essere utilizzati fino al successivo controllo periodico.
+I container-cisterna di cantiere costruiti prima del 1° gennaio 2013,
+ma che non soddisfano i requisiti di cui alla sezione 6.14.2 della
+presente appendice concernenti il collare possono continuare a essere
+utilizzati fino al successivo controllo periodico.
 I container-cisterna di cantiere dotati prima del 1° gennaio 2013 di un
-collare che supera di meno di 25 mm gli elementi più alti da proteggere
-possono continuare a essere utilizzati senza limitazioni.
-I container-cisterna di cantiere sprovvisti di dispositivo tagliafiamma e
-presa di terra, costruiti prima del 1° gennaio 2013, possono essere
-utilizzati fino al prossimo esame periodico anche per carburante diesel di
-cui alle disposizioni speciali 640K e 640L (punto di infiammabilità
-≤ 60°C).
-
-40
-41
-
-16
-
-CGEM: Container per gas a elementi multipli
-SDR, nella versione del 1° mag. 1985
-
-Trasporto di merci pericolose su strada. O
-
-741.621
+collare che supera di meno di 25 mm gli elementi più alti da proteggere possono continuare a essere utilizzati senza limitazioni.
+I container-cisterna di cantiere sprovvisti di dispositivo tagliafiamma
+e presa di terra, costruiti prima del 1° gennaio 2013, possono essere
+utilizzati fino al prossimo esame periodico anche per carburante diesel di cui alle disposizioni speciali 640K e 640L (punto di infiammabilità ≤ 60 °C).
 
 Capitolo 1.10
 Disposizioni concernenti la security
 1.10.2.4
 
-La descrizione dettagliata della formazione ricevuta ai sensi del capitolo
-1.10 ADR deve essere conservata per almeno 5 anni.
+La descrizione dettagliata della formazione ricevuta ai sensi del
+capitolo 1.10 ADR deve essere conservata per almeno 5 anni.
 
 Parte 3
 Lista delle merci pericolose, disposizioni speciali, esenzioni relative alle
@@ -1060,42 +1028,79 @@ Capitolo 3.3
 Disposizioni speciali applicabili ad alcune materie o oggetti
 363
 
+44
+45
+
+16
+
 L’esenzione si applica solo ai macchinari e dispositivi che sottostanno
-alla legge federale del 12 giugno 200942 sulla sicurezza dei prodotti.
+alla legge federale del 12 giugno 200945 sulla sicurezza dei prodotti.
+
+RU 1985 620
+RS 930.11
+
+741.621
+
+Trasporto di merci pericolose su strada. O
 
 Parte 4
-Disposizioni relative all’utilizzazione degli imballaggi e delle cisterne
-Capitolo 4.1
 Utilizzazione di imballaggi, di contenitori intermedi per il trasporto
-alla rinfusa (IBC) e di grandi imballaggi
+alla rinfusa (IBC), di grandi imballaggi e di cisterne
+Capitolo 4.1
+Utilizzazione di imballaggi, compresi i contenitori intermedi per il
+trasporto alla rinfusa (IBC) e i grandi imballaggi
 4.1.1
 
-Disposizioni generali relative all’imballo di merci pericolose diverse da
-quelle delle classi 2, 6.2 e 7, in imballaggi, compresi i IBC o i grandi
-imballaggi.
+Disposizioni generali relative all’imballo di merci pericolose diverse
+da quelle delle classi 2, 6.2 e 7, in imballaggi, compresi i IBC o i
+grandi imballaggi.
 
 4.1.1.17
 
-Gli imballaggi, i IBC e i grandi imballaggi menzionati alla sottosezione
-4.1.1.17 ADR, non sono ammessi.
-Se le merci pericolose sono importate in imballaggi secondo la sottosezione 4.1.1.17 ADR, il loro trasporto fino all’utente finale è ammesso
-senza modifiche.
+Abrogato
 
 4.1.1.19
 
+Abrogato
+
+4.1.1.22
+
 Trasporto di imballaggi cominciati
-Nel caso di trasporti a cui fa riferimento la sottosezione 7.5.2.2, nota a pié
-di pagina a) dell’ADR, le materie esplosive ammesse per le loro proprietà
-esplosive secondo l’ordinanza del 27 novembre 200043 sugli esplosivi
-(OEspl), che si trovano in imballaggi cominciati, devono essere trasportate in recipienti chiusi secondo l’allegato 11.2 della precitata
+Nel caso di trasporti a cui fa riferimento la sottosezione 7.5.2.2, nota a
+pié di pagina a dell’ADR, le materie esplosive ammesse a fini di
+brillamento secondo l’ordinanza del 27 novembre 2000 46 sugli
+esplosivi, che si trovano in imballaggi cominciati, devono essere
+trasportate in recipienti chiusi secondo l’allegato 11.2 della precitata
 ordinanza. I recipienti devono essere omologati in base al capitolo 6.1
-ADR e autorizzati per il trasporto di questi esplosivi. Le prescrizioni del
-2.2.1.1.6, nota 3 ADR, devono essere rispettate.
+ADR e autorizzati per il trasporto di questi esplosivi. Le prescrizioni
+del punto 2.2.1.1.6, nota 3 ADR, devono essere rispettate.
 
-42
-43
+4.1.4
 
-RS 930.11
+Lista delle istruzioni d’imballaggio
+
+4.1.4.1
+
+Istruzioni concernenti l’uso degli imballaggi (esclusi i contenitori
+intermedi per il trasporto alla rinfusa [IBC] e i grandi imballaggi)
+P 200
+
+Istruzione d’imballaggio
+
+P 200
+
+Esami periodici
+(9) I recipienti per i gas dei codici di classificazione 1A e 1O
+utilizzati dai sommozzatori devono essere sottoposti ogni due
+anni e mezzo a un’ispezione visiva e ogni cinque anni a un
+esame periodico completo.
+
+Capitolo 4.2
+...
+Abrogato
+
+46
+
 RS 941.411
 
 17
@@ -1104,118 +1109,79 @@ RS 941.411
 
 Circolazione stradale
 
-4.1.4
-
-Lista delle istruzioni d’imballaggio
-
-4.1.4.1
-
-Istruzioni d’imballaggio concernenti l’uso degli imballaggi
-(salvo i contenitori intermedi per il trasporto alla rinfusa [IBC]
-e i grandi imballaggi)
-P 200
-
-Istruzione d’imballaggio
-
-P 200
-
-C. Esami periodici
-(9)
-
-i)
-
-*Abrogato
-
-ii) I recipienti per i gas dei codici di classificazione 1A e 1O
-utilizzati dai sommozzatori devono essere sottoposti ogni due
-anni e mezzo a un’ispezione visiva e ogni cinque anni a un
-esame periodico completo.
-
-Capitolo 4.2
-Uso delle cisterne mobili
-Le cisterne e i container per gas a elementi multipli (CGEM) menzionati
-nella nota 2 del capitolo 4.2 ADR non sono ammessi.
-
-*Capitolo 4.8
+Capitolo 4.8
 Uso dei container-cisterna di cantiere
-*4.8.1
-
+4.8.1
 Uso
-Nei container-cisterna di cantiere può essere trasportato soltanto carburante diesel (UN 1202).
+Nei container-cisterna di cantiere può essere trasportato soltanto
+carburante diesel (UN 1202).
 
-*4.8.2
+4.8.2
 
 Volume utile
-Il volume utile massimo indicato del 95 % della capacità non può essere
-superato, anche quando non è raggiunto il grado di riempimento ammesso di cui alla sottosezione 4.3.2.2 ADR.
+Il volume utile massimo indicato del 95 % della capacità non può
+essere superato, anche quando non è raggiunto il grado di riempimento ammesso di cui alla sottosezione 4.3.2.2 ADR.
 
 Parte 5
-Abrogata
+Procedure di spedizione
+Capitolo 5.4
+Documentazione
+5.4.1
+Documento di trasporto per le merci pericolose e
+informazioni relative
+5.4.1.4
 
-*
+Forma e lingua
 
-18
+5.4.1.4.1
 
-Modificato al 1° gen. 2015
-
-Trasporto di merci pericolose su strada. O
-
-741.621
+Nel caso di trasporti effettuati all’interno di un Cantone in cui
+l’italiano sia la sola lingua ufficiale, la stesura del documento di trasporto si può limitare alla lingua italiana.
 
 Parte 6
 Prescrizioni relative alla costruzione e alle prove di imballaggi,
 di contenitori intermedi per il trasporto alla rinfusa (IBC),
 di grandi imballaggi e di cisterne
 Capitolo 6.8
-*Abrogato
+Abrogato
 
 Capitolo 6.10
 Prescrizioni relative alla costruzione, agli equipaggiamenti,
-all’approvazione del tipo, ai controlli e alla marcatura
-delle cisterne per rifiuti operanti sotto vuoto
+all’approvazione del tipo, ai controlli e alla marcatura delle cisterne
+per rifiuti operanti sotto vuoto
 6.10.1
-
 In generale
-
 6.10.1.2
 
 Campo di applicazione
 
 6.10.1.2.2
 
-Le Norme tecniche del 31 ottobre 1989 del Laboratorio federale di prova
-dei materiali e di ricerca (Norme EMPA) per cisterne operanti sotto
-vuoto si applicano solo ai serbatoi d’aspirazione e di mandata costruiti
-prima del 31 dicembre 1998.
+Le Norme tecniche del 31 ottobre 1989 del Laboratorio federale di
+prova dei materiali e di ricerca per cisterne operanti sotto vuoto si
+applicano solo ai serbatoi d’aspirazione e di mandata costruiti prima
+del 31 dicembre 1998.
 
-6.10.4.1
+18
 
-Le cisterne operanti sotto vuoto secondo il punto 6.10.1.2.2 della presente appendice sono sottoposte alle frequenze di controlli periodici
-previsti alla sezione 6.10.4 ADR.
-
-Capitolo 6.14
-Prescrizioni relative a costruzione, equipaggiamenti, approvazione
-del prototipo e controlli dei container-cisterna di cantiere
-Nota
-
-1. Per i contenitori intermedi alla rinfusa (IBC), vedere capitolo
-6.5; per le cisterne mobili, vedere capitolo 6.7; per le cisterne
-fisse (veicoli cisterna), cisterne smontabili, container-cisterna
-e casse mobili cisterna, i cui serbatoi sono costruiti con materiali metallici, come pure i veicoli batteria e container per
-gas a elementi multipli (CGEM), vedere capitolo 6.8; per le
-cisterne in materia plastica rinforzata di fibre, vedere capitolo
-6.9.
-2. Il presente capitolo si applica alle cisterne fisse o ai container-cisterna.
-
-*
-
-Modificato al 1° gen. 2015
-
-19
+Trasporto di merci pericolose su strada. O
 
 741.621
 
-Circolazione stradale
+6.10.4
+
+Controlli
+
+6.10.4.1
+
+Le cisterne operanti sotto vuoto di cui al punto 6.10.1.2.2 della
+presente appendice sono sottoposte alle frequenze di controlli periodici previsti alla sezione 6.10.4 ADR.
+
+Capitolo 6.14
+Prescrizioni relative alla costruzione, agli equipaggiamenti,
+all’approvazione del prototipo e ai controlli dei container-cisterna
+di cantiere
+Nota Abrogata
 
 6.14.1
 
@@ -1224,95 +1190,76 @@ In generale
 6.14.1.1
 
 Definizioni
-Container-cisterna di
-cantiere:
 
-Contenitori di carburanti utilizzati per le operazioni di
-rifornimento delle macchine per un periodo di tempo
-limitato.
-Indipendentemente dalle loro dimensioni, vengono
-considerati come container-cisterna o cisterne fisse
-secondo il capitolo 6.8 ADR.
-I container-cisterna di cantiere sono composti da una
-cisterna interna e da un recipiente di raccolta chiuso
-(cisterna esterna).
+Container-cisterna di cantiere:
 
-*Volume utile:
-Nota
+Contenitori di carburanti utilizzati per le operazioni di rifornimento delle macchine per un
+periodo di tempo limitato.
+Indipendentemente dalle loro dimensioni, vengono considerati come container-cisterna o cisterne fisse secondo il capitolo 6.8 ADR.
+I container-cisterna di cantiere sono composti da
+una cisterna interna e da un recipiente di raccolta
+chiuso (cisterna esterna).
+Un container-cisterna o una cisterna fissa che
+soddisfi integralmente le prescrizioni del capitolo
+6.8 ADR non è considerato container-cisterna di
+cantiere.
 
-Livello di riempimento massimo ammesso indicato in
-modo permanente.
-
-– Una cisterna che soddisfa integralmente le disposizioni del
-capitolo 6.8 ADR non è considerata come «contenitore-cisterna di cantiere».
-– La marcatura avviene secondo il capitolo 5.3 ADR.
-
+Volume utile:
 6.14.1.2
 
-*Campo di applicazione
-Le disposizioni delle sezioni da 6.14.2–6.14.4 completano o modificano
-il capitolo 6.8 ADR e si applicano ai container-cisterna di cantiere. Per il
-resto, devono essere rispettate tutte le altre disposizioni del capitolo 6.8
-ADR,
-ad
-eccezione
-delle
-sezioni
-6.8.2.1.3,
-6.8.2.1.4,
-6.8.2.1.15–6.8.2.1.22, 6.8.2.1.23 concernenti i controlli non distruttivi,
-6.8.2.4.3 e 6.8.2.5.2.
+Livello di riempimento massimo ammesso
+indicato in modo permanente.
+Campo di applicazione
+Le disposizioni delle sezioni da 6.14.2–6.14.4 completano o modificano il capitolo 6.8 ADR e si applicano ai container-cisterna di cantiere. Per il resto, devono essere rispettate tutte le altre disposizioni del
+capitolo 6.8 ADR, ad eccezione delle sezioni 6.8.2.1.3, 6.8.2.1.4,
+6.8.2.1.15–6.8.2.1.22, 6.8.2.1.23 concernenti i controlli non distruttivi, 6.8.2.4.3 e 6.8.2.5.2.
 
 6.14.2
 
-*Costruzione
+6.14.2.1
 
-*6.14.2.1
+Costruzione
 
 Spessore minimo del serbatoio, calcolo dello spessore
-Le cisterne interne con un volume utile non superiore a 2000 litri devono
-essere costruite in acciaio con uno spessore di almeno 3 mm, quelle con
-volume utile superiore a 2000 litri, con uno spessore in acciaio di almeno
-5 mm. Sono consentiti anche spessori di parete equivalenti secondo la
-formula prevista al 6.8.2.1.18 ADR; tuttavia, per gli acciai inox austenitici lo spessore minimo delle cisterne interne deve essere di 2,5 mm fino a
-2000 litri di volume utile e 4 mm oltre 2000 litri di volume utile.
-Le cisterne esterne (recipienti di raccolta) devono soddisfare i medesimi
-requisiti di spessore di parete delle cisterne interne.
-
-*6.14.2.2
-
-Dispositivi di protezione
-I container-cisterna di cantiere devono essere dotati di un collare o una
-
-*
-
-20
-
-Modificato al 1° gen. 2015
-
-Trasporto di merci pericolose su strada. O
+Le cisterne interne con un volume utile non superiore a 2000 litri
+devono essere costruite in acciaio con uno spessore di almeno 3 mm,
+quelle con volume utile superiore a 2000 litri, con uno spessore in
+19
 
 741.621
 
-protezione simile che superi di almeno 25 mm gli elementi più alti da
-proteggere. Nei container-cisterna di cantiere con un volume utile non
-superiore a 2000 litri il collare deve essere costruito in acciaio con uno
-spessore di almeno 4 mm. Qualora il volume utile del container-cisterna
-di cantiere sia superiore a 2000 litri, l’acciaio deve essere spesso almeno
-5 mm.
-*6.14.2.3
+Circolazione stradale
+
+acciaio di almeno 5 mm. Sono consentiti anche spessori di parete
+equivalenti secondo la formula prevista al 6.8.2.1.18 ADR; tuttavia,
+per gli acciai inox austenitici lo spessore minimo delle cisterne interne
+deve essere di 2,5 mm fino a 2000 litri di volume utile e 4 mm oltre
+2000 litri di volume utile.
+Le cisterne esterne (recipienti di raccolta) devono soddisfare i medesimi requisiti di spessore di parete delle cisterne interne.
+
+6.14.2.2
+
+Dispositivi di protezione
+I container-cisterna di cantiere devono essere dotati di un collare o
+una protezione simile che superi di almeno 25 mm gli elementi più alti
+da proteggere. Nei container-cisterna di cantiere con un volume utile
+non superiore a 2000 litri il collare deve essere costruito in acciaio con
+uno spessore di almeno 4 mm. Qualora il volume utile del container-cisterna di cantiere sia superiore a 2000 litri, l’acciaio deve essere
+spesso almeno 5 mm.
+
+6.14.2.3
 
 Realizzazione delle saldature
 Tutti i cordoni di saldatura devono essere saldati su entrambi i lati. In
-caso di container-cisterna di cantiere con un volume utile non superiore a
-1000 litri, è tuttavia consentito un cordone di saldatura su un solo lato
-(esterno) per congiungere il tetto con le pareti laterali del container.
-La lunghezza del cordone di saldatura del collare deve essere almeno pari
-alla lunghezza totale di quest’ultimo; è ammessa la saldatura su un solo
-lato o in posizione sfalsata.
+caso di container-cisterna di cantiere con un volume utile non superiore a 1000 litri, è tuttavia consentito un cordone di saldatura su un
+solo lato (esterno) per congiungere il tetto con le pareti laterali del
+container.
+La lunghezza del cordone di saldatura del collare deve essere almeno
+pari alla lunghezza totale di quest’ultimo; è ammessa la saldatura su
+un solo lato o in posizione sfalsata.
 Non è consentito saldare manicotti e raccordi in ghisa malleabile.
 
-*6.14.2.4
+6.14.2.4
 
 Ulteriori requisiti
 I container-cisterna di cantiere devono essere costruiti in modo tale da
@@ -1322,19 +1269,73 @@ protezione delle acque in relazione alla costruzione e dotazione degli
 impianti prismatici di stoccaggio in acciaio.
 
 6.14.3
+
+Controlli e ispezioni
+Si applica la norma EN 12972 (6.8.2.6.2 ADR), tranne il punto 5.12.3.
+La prova di pressione delle cisterne interne si effettua con una pressione idraulica di prova pari a 0,5 bar.
+Le cisterne esterne devono essere sottoposte a ispezione visiva.
+
 6.14.4
 
-Abrogato
-*Esami e ispezioni
-Si applica la norma EN 12972 (6.8.2.6.2 ADR), tranne il punto 5.12.3.
-La prova di pressione delle cisterne interne si effettua con una pressione
-idraulica di prova pari a 0,5 bar.
-Le cisterne esterne (recipienti di raccolta) devono essere sottoposte a
-ispezione visiva.
+Marcatura
+La marcatura dei container-cisterna di cantiere si basa sul capitolo 5.3
+dell’ADR.
 
-*
+20
 
-Modificato al 1° gen. 2015
+Trasporto di merci pericolose su strada. O
+
+741.621
+
+Parte 7
+Disposizioni concernenti le condizioni di trasporto, il carico, lo scarico e
+la movimentazione
+Capitolo 7.4
+Disposizioni relative al trasporto in cisterne
+7.4.1
+
+Qualora per vincoli locali o caratteristiche morfologiche del territorio
+il trasporto di carburante diesel, gasolio o gasolio da riscaldamento,
+soggetti alle disposizioni speciali 640L o 640M in base alla sezione
+3.2.1 tabella A ADR, non sia consentito con veicoli delle categorie N
+e O previste dalle norme UE, è ammesso dietro apposita autorizzazione dell’autorità cantonale se effettuato in cisterne su carri con
+motore (art. 11 cpv. 2 lett. g OETV47) conformi a quanto previsto
+dalla sezione 9.1.2 della presente appendice.
+
+Capitolo 7.5
+Disposizioni concernenti le condizioni di carico, scarico e
+movimentazione
+7.5.2
+Divieti di carico in comune
+7.5.2.2
+
+Carico in comune di mezzi di innesco e materie esplosive sullo
+stesso veicolo
+I titolari di un permesso di brillamento (art. 57 e 58 OEspl48) sono
+autorizzati a caricare insieme sullo stesso veicolo colli contenenti
+oggetti del gruppo di compatibilità B (mezzi di innesco) e colli
+con-tenenti materie e oggetti del gruppo di compatibilità D (materie e
+oggetti esplosivi) alle seguenti condizioni:
+a. il trasporto avviene esclusivamente ai sensi della sottosezione
+1.1.3.6 ADR;
+b. la massa netta di materia esplosiva non supera i 20 kg per unità di
+trasporto;
+c. gli unici mezzi di innesco consentiti sono quelli del gruppo di
+compatibilità B autorizzati dall’Ufficio federale di polizia, Ufficio
+centrale per gli esplosivi e la pirotecnica, purché non superino la
+quantità totale di 50 pezzi per unità di trasporto;
+d. i mezzi di innesco devono essere sistemati sul pavimento del
+veicolo. Le materie e gli oggetti esplosivi devono essere sistemati
+nel baule nel caso di automobili, ovvero sul pianale nel caso di
+furgoni;
+e. non è necessaria una copia dell’approvazione del compartimento
+separato o del sistema speciale di contenimento di protezione ai
+
+47
+48
+
+RS 741.41
+RS 941.411
 
 21
 
@@ -1342,127 +1343,77 @@ Modificato al 1° gen. 2015
 
 Circolazione stradale
 
-Parte 7
-Disposizioni concernenti le condizioni di trasporto, carico, scarico e
-movimentazione
-*7.5.2
-
-Divieto di carico in comune
-
-*7.5.2.2
-
-Carico in comune di mezzi di innesco e materie esplosive
-nello stesso veicolo
-I titolari di un permesso di brillamento (art. 57 e 58 OEspl 44 ) sono
-autorizzati a caricare insieme sullo stesso veicolo colli contenenti oggetti
-del gruppo di compatibilità B (mezzi di innesco) e colli contenenti
-materie e oggetti del gruppo di compatibilità D (materie e oggetti esplosivi) alle seguenti condizioni:
-a. il trasporto avviene esclusivamente ai sensi della sottosezione 1.1.3.6
-ADR;
-b. la massa netta di materia esplosiva non supera i 20 kg per unità di
-trasporto;
-c. gli unici mezzi di innesco consentiti sono quelli del gruppo di compatibilità B autorizzati dall’Ufficio federale di polizia, Ufficio centrale per gli esplosivi e la pirotecnica, purché non superino la quantità
-totale di 50 pezzi per unità di trasporto;
-d. i mezzi di innesco devono essere sistemati sul pavimento del veicolo.
-Le materie e gli oggetti esplosivi devono essere caricati nel baule
-dell’automobile o sul pianale del furgone;
-e. non è necessaria una copia dell’approvazione del compartimento
-separato o del sistema speciale di contenimento di protezione ai sensi
-dei punti 5.4.1.2.1 d) e 8.1.2.2 c) ADR.
-
+sensi del punto 5.4.1.2.1 lettera d e della sottosezione 8.1.2.2
+lettera c ADR.
 7.5.11
 
 Prescrizioni supplementari relative a classi o merci pericolose
-In deroga alla disposizione speciale CV 36, i colli devono essere sempre
-caricati in veicoli aperti o ventilati oppure in container aperti o ventilati.
-
-*
-
-44
-
-22
-
-Modificato al 1° gen. 2015
-RS 941.411
-
-Trasporto di merci pericolose su strada. O
-
-741.621
+In deroga alla disposizione speciale CV 36, i colli devono essere
+sempre caricati in veicoli aperti o ventilati oppure in container aperti o
+ventilati.
 
 Parte 8
-Prescrizioni relative agli equipaggi, all’equipaggiamento, all’esercizio
-dei veicoli e alla documentazione
+Prescrizioni relative agli equipaggi, all’equipaggiamento,
+all’esercizio dei veicoli e alla documentazione
 Capitolo 8.1
 Prescrizioni generali relative alle unità di trasporto e al materiale
 di bordo
 8.1.2.1.d)
-
-I documenti che ogni membro dell’equipaggio deve recare con sé, in base
-alle disposizioni 1.10.1.4 ADR, devono essere certificati ufficiali.
+I documenti di cui alla sottosezione 1.10.1.4 ADR, che ogni membro
+dell’equipaggio deve recare con sé, devono essere certificati ufficiali.
 
 Capitolo 8.2
 Prescrizioni relative alla formazione dell’equipaggio del veicolo
-*8.2.1
-
+8.2.1
 Campo di applicazione e prescrizioni generali relative
 alla formazione dei conducenti
 Senza certificato di formazione ADR è consentito condurre veicoli
 soggetti all’obbligo del contrassegno soltanto in caso di:
 a. trasferimento di veicoli in panne;
 b. corse di prova legate a riparazioni o guasti;
-c. corse con veicoli cisterna per il controllo obbligatorio del veicolo o
-della cisterna;
+c. corse con veicoli cisterna per il controllo obbligatorio del veicolo
+o della cisterna;
 d. corse con veicoli cisterna effettuati da esperti della circolazione
 durante l’esame dei medesimi.
-
 8.2.1.10
 
 Formazione speciale per i conducenti della classe 7
 
 8.2.1.10.1
 
-Le disposizioni della sezione 8.2.1 ADR relative ai corsi di formazione
-riconosciuti e al rilascio di un certificato di formazione approvato
-dall’autorità competente, si applicano ai conducenti di veicoli che
-trasportano le materie radioattive N° ONU da 2912 a 2919, 2977, 2978 e
-da 3321 a 3333.
+Ai conducenti di veicoli che trasportano le materie radioattive
+N° ONU da 2912 a 2919, 2977, 2978 e da 3321 a 3333 si applica la
+sezione 8.2.1 dell’ADR.
 
 8.2.1.10.3
 
 I conducenti di veicoli che trasportano esclusivamente materie della
-classe 7, e questo unicamente all’interno della Svizzera, possono essere
-esonerati dalla partecipazione al corso di formazione di base. Essi
-devono seguire con successo un corso di radioprotezione (8 unità di
-insegnamento) e un corso di specializzazione per il trasporto di materie
-radioattive (8 unità di insegnamento). La partecipazione al corso e il
-superamento dell’esame sono attestati mediante l’apposizione sul certificato di formazione SDR 45 della dicitura «Trasporto di materie radioattive secondo 8.2.1.10.3, appendice 1, SDR, valido unicamente per il
-trasporto in Svizzera». Il certificato è rinnovato per un periodo di cinque
-anni se, nei dodici mesi precedenti la sua scadenza, il candidato ripete la
+classe 7, e questo unicamente all’interno della Svizzera, possono essere esonerati dalla partecipazione al corso di formazione di base. Essi
+devono seguire un corso di radioprotezione e un corso di specializzazione per il trasporto di materie radioattive e superarne gli esami.
+Ciascuno di questi due corsi deve comprendere almeno 8 unità di
+insegnamento. La partecipazione al corso e il superamento dell’esame
+sono attestati mediante l’apposizione sul certificato di formazione
 
-*
+22
 
-45
-
-Modificato al 1° gen. 2015
-L’USTRA redige istruzioni relative al materiale usato per il certificato di formazione SDR
-
-23
+Trasporto di merci pericolose su strada. O
 
 741.621
 
-Circolazione stradale
-
+SDR 49 della dicitura «Trasporto di materie radioattive secondo
+8.2.1.10.3, appendice 1, SDR, valido unicamente per il trasporto in
+Svizzera». Il certificato è rinnovato per un periodo di cinque anni se,
+nei dodici mesi precedenti la sua scadenza, il candidato ripete la
 formazione e supera l’esame.
 8.2.1.11
 
-Formazione dei conducenti che trasportano esplosivi
-I titolari di una autorizzazione valida di brillamento (permesso di brillamento/di utilizzazione) rilasciata dall’Ufficio federale della formazione
-professionale e della tecnologia (UFFT) ancora in diritto di esercire la
-loro attività (art. 57 e 58 OEspl46), sono autorizzati a trasportare merci
-pericolose della classe 1 ADR (materie o oggetti esplosivi) in quantità
-superiori ai limiti di esenzione prescritti. Quest’autorizzazione è tuttavia
-limitata al trasporto di esplosivi e di oggetti pirotecnici che possono
-essere usati secondo i permessi di impiego rilasciati.
+Formazione dei conducenti titolari di abilitazione al brillamento
+o all’utilizzazione
+I titolari di permessi di brillamento o d’uso che riportano le sigle FWB
+o HA (art. 51 e 52 dell’ordinanza del 27 novembre 2000 50 sugli
+esplosivi) sono autorizzati a trasportare senza certificato di formazione ADR merci pericolose della classe 1. Quest’autorizzazione è
+tuttavia limitata agli esplosivi e agli oggetti pirotecnici indicati nei
+permessi rilasciati.
 
 8.2.1.12
 
@@ -1471,69 +1422,86 @@ Abrogato
 Capitolo 8.4
 Prescrizioni relative alla sorveglianza dei veicoli
 8.4.1
+Sosta e parcheggio
+8.4.1.1
 
-Prescrizioni generali sulla sosta e sul parcheggio
-La sosta volontaria e il parcheggio su una strada pubblica di un veicolo
-che trasporta merci soggette alla presente ordinanza sono vietati se le
-necessità di servizio non lo richiedono (carico, scarico, controllo dei
-veicoli e del carico, pausa del conducente, cattive condizioni atmosferiche, ecc.). Nel limite del possibile, le soste volontarie e i parcheggi
-prolungati devono essere effettuati in luoghi non accessibili a terzi non
-autorizzati.
+Sosta e parcheggio in generale
+La sosta volontaria e il parcheggio su strada pubblica di un veicolo
+che trasporta merci soggette alla presente ordinanza sono vietati,
+salvo per esigenze legate al trasporto stesso, quali il carico, lo scarico,
+il controllo del veicolo e del carico, l’approvvigionamento del conducente o la presenza di cattive condizioni atmosferiche. Nel limite
+del possibile, le soste volontarie e i parcheggi prolungati devono essere effettuati in luoghi non accessibili a terzi non autorizzati.
 
-8.4.2
+8.4.1.2
 
 Sosta e parcheggio di notte o in caso di scarsa visibilità
-Quando, di notte o in caso di scarsa visibilità, un veicolo rimane fermo
-sulla carreggiata per il mancato funzionamento delle luci, deve essere
-collocato un segnale d’avvertimento, prescritto alla sezione 8.1.5 ADR,
-davanti e dietro il veicolo a una distanza di 10 m. Inoltre, secondo
-l’articolo 23 capoverso 2 dell’ordinanza del 13 novembre 196247 sulle
-norme della circolazione stradale (ONC), il segnale di veicolo fermo
-deve essere posto dietro il veicolo ad almeno 50 m da esso.
+Quando, di notte o in caso di scarsa visibilità, un veicolo rimane
+fermo sulla carreggiata per il mancato funzionamento delle luci, devono essere collocati i segnali d’avvertimento di cui alla sezione 8.1.5
+ADR davanti e dietro il veicolo a una distanza di 10 m. Inoltre, secondo l’articolo 23 capoverso 2 ONC51, il segnale di veicolo fermo
+deve essere posto ad almeno 50 m di distanza.
 
-8.4.3
+8.4.1.3
 
-Sosta e parcheggio di un veicolo che comporta un particolare
+Sosta e parcheggio di un veicolo che costituisce un particolare
 pericolo
 Se la natura delle merci pericolose trasportate dal veicolo in sosta o in
 parcheggio comporta un particolare pericolo per gli altri utenti della
-strada (ad esempio in caso di spargimento sulla carreggiata di materie
-pericolose per i pedoni, gli animali o i veicoli) e se l’equipaggio del
-veicolo non può rimediare rapidamente a questo pericolo, vanno avvertite immediatamente le autorità competenti più vicine. Inoltre, l’equi-
+strada, in particolare in caso di spargimento sulla carreggiata di materie pericolose per i pedoni, gli animali o i veicoli, e se l’equipaggio
 
-46
-47
+49
+50
+51
 
-24
-
+Cfr. istruzioni dell’USTRA relative al materiale usato per il certificato di formazione SDR.
 RS 941.411
 RS 741.11
 
-Trasporto di merci pericolose su strada. O
-
-741.621
-
-paggio del veicolo prenderà le misure prescritte nelle istruzioni alla
-sezione 5.4.3 ADR/SDR.
-
-Capitolo 8.5
-Prescrizioni supplementari relative a classi o a materie particolari
-Le disposizioni speciali S11 e S12 non sono applicabili.
-
-25
+23
 
 741.621
 
 Circolazione stradale
 
-Appendice 248
+del veicolo non può rimediare rapidamente a questo pericolo, vanno
+avvertite immediatamente le autorità competenti più vicine. Inoltre,
+l’equipaggio del veicolo prenderà le misure prescritte nelle istruzioni
+alla sezione 5.4.3 ADR.
+
+Capitolo 8.5
+Prescrizioni supplementari relative a classi o a materie particolari
+Le disposizioni speciali S11 e S12 non sono applicabili.
+
+Parte 9
+Prescrizioni relative alla costruzione e all’approvazione dei veicoli
+Capitolo 9.1
+Campo di applicazione, definizioni e disposizioni per l’approvazione
+dei veicoli
+9.1.2
+
+Approvazione dei veicoli EX/II, EX/III, FL, OX e AT e delle
+MEMU
+I carri a motore adibiti al trasporto di merci pericolose in cisterne di
+cui alla sezione 7.4.1 della presente appendice devono soddisfare le
+prescrizioni dei capitoli 9.1, 9.2 e 9.7 ADR, ad eccezione della sezione 9.2.5 e della sottosezione 9.7.5.2. La conformità a tali disposizioni è attestata dal certificato di approvazione di cui alla sottosezione
+9.1.3.5 ADR, nel quale dovranno figurare al numero 7 la designazione
+del veicolo AT e al numero 11 la dicitura «Autorizzazione come
+veicolo AT secondo la sezione 7.4.1 appendice 1 SDR» nonché la
+zona d’impiego ammessa.
+
+24
+
+741.621
+
+Trasporto di merci pericolose su strada. O
+
+Appendice 252
 (art. 13 cpv. 2)
 
 Tratti stradali con limitazioni supplementari
-*1.9.549
+1.9.553
 
-Tratti stradali con gallerie:
-elenco dei tratti stradali sottoposti a limitazioni
+Tratti stradali con gallerie: elenco dei tratti stradali sottoposti
+a limitazioni
 Cantone
 
 Tratti stradali
@@ -1546,22 +1514,18 @@ Categoria
 di galleria
 (1.9.5.2 ADR)
 
-NW/UR
 UR/TI
 GR
 TG
 
 N2
-N2
 N13
 SC
 
-Stans–Flüelen
 Göschenen–Airolo
 Thusis–Ticino
 Frauenfeld
 
-Ea)
 E
 E
 E
@@ -1581,7 +1545,6 @@ Lugano
 Crissier
 Martigny–Aosta
 
-Seelisberg50
 San Gottardo
 San Bernardino
 Rotatoria stazione
@@ -1596,127 +1559,236 @@ E
 E
 E
 
-a) Le limitazioni si applicano, 24 ore su 24, il sabato, la domenica e i giorni
-festivi di cui all’articolo 91 capoverso 1 ONC51. Durante gli altri giorni si
-applicano dalle 17.00 alle 07.00.
-
-1.9.6
-
-Tratti stradali in prossimità di acque protette
-
-1.9.6.1
-
-Elenco dei tratti stradali sui quali il trasporto di merci pericolose
-è vietato
-Sui seguenti tratti stradali è vietato il trasporto di merci pericolose
-secondo 1.9.6.2:
+1.9.6 Tratti stradali in prossimità di acque protette
+1.9.6.1 Elenco dei tratti stradali sui quali il trasporto di merci pericolose è
+vietato
+Sui seguenti tratti stradali è vietato il trasporto di merci pericolose secondo
+1.9.6.2:
 AG
-AG
-AG
-
-48
-
-*
-
-49
-50
-
-51
-
-26
 
 Baden/Dättwil, «Täfernstrasse» (lunghezza ca. 250 m);
+
+AG
+
 Frick-Oeschgen, «Oeschgerstrasse» (lunghezza ca. 600 m);
-SC 335, «Brunnenrainstrasse», tratto parziale «Berghof» (punto
+
+AG
+
+Strada cantonale 335, «Brunnenrainstrasse», tratto parziale «Berghof» (punto
 663) fino a «Liegenschaft Restaurant Waldegg»;
 
-Il testo della presente appendice e relative modifiche non sono stati finora pubblicati
-nella RU né nella RS (vedi RU 2002 4224, 2005 2351, 2006 4905, 2007 6829, 2008 5087,
-2009 4735, 2012 6533, 2013 4711). La versione consolidata dell’appendice contiene le
-modifiche approvate il 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 4625 4627).
-Modificato al 1° gen. 2015
+AG
+
+Strada cantonale 420 54 , tratto compreso fra Mülligen, lunghezza 400 m e
+Birmenstorf, lunghezza 500 m;
+
+AG
+
+Reinach, «Brüggelmoosstrasse» (lunghezza 400 m);
+
+AG
+
+Spreitenbach, strada comunale «Müslistrasse» (lunghezza 250 m);
+
+BE
+
+Belp, Gürbebrücke–biforcazione Auhaus/Giessenhof (lunghezza 1,3 km);
+
+52
+
+Il testo della presente appendice originariamente non è stato pubblicato nella RU (RU 2002
+4224, 2005 2351, 2006 4905, 2007 6829, 2008 5087, 2009 4735, 2012 6533, 2013 4711).
+La versione consolidata dell’appendice contiene le mod. approvate il 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 4625 4627). Aggiornato dal n. I dell’O del DATEC del 14
+nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4335).
 La numerazione impiegata nella presente appendice rinvia a quella dell’ADR
 (RS 0.741.621).
-Al termine dei lavori di risanamento in corso nella galleria del Seelisberg
-(N2 Stans–Flüelen), il DATEC stralcia questa galleria dall’elenco di cui all’appendice 2
-numero 1.9.5.
-RS 741.11
+Servizio a domicilio autorizzato.
 
-Trasporto di merci pericolose su strada. O
-
-AG
-AG
-AG
-BE
-BE
-BE
-BE
-BL
-BL
-BL
-BS
-BS
-BS
-BS
-GE
-GE
-GE
-GE
-52
 53
 54
+
+25
+
+741.621
+BE
+
+Circolazione stradale
+
+Strada cantonale 1315, Gimmiz–Aarberg (lunghezza 3 km) compreso
+l’incrocio in direzione di Kappelen (lunghezza ca. 1 km);
+
+BE
+
+Neuenegg, Süri–Matzenried (lunghezza 1,5 km);
+
+BE
+
+Seedorf, strada comunale Räbhalen–biforcazione Holteren/Ruchwil (lunghezza 300 m);
+
+BL
+
+Itingen, «Sonnenbergweg/Weiermattweg» (tratto compreso fra il raccordo T2
+e il limite del Comune di Sissach, lunghezza 750 m);
+
+BL
+
+Muttenz, «Rheinfelderstrasse» (tratto compreso fra «Auhafen» e Anschluss
+Hagnau, lunghezza 2,4 km);
+
+BL
+
+Sissach, «Grienmattweg» (tratto compreso fra «Stebligerweg» e «Icktenweg», lunghezza 800 m);
+
+BS
+
+Basel e Riehen, «Riehenstrasse»–«Äussere Baselstrasse» (tratto fra «Fasanenstrasse/Allmendstrasse» e «Rauracherstrasse», lunghezza ca. 1 km);
+
+BS
+
+Riehen, «Äussere Baselstrasse» (tratto compreso fra «Rauracherstrasse» e
+«Bäumlihofstrasse», lunghezza ca. 200 m)55;
+
+BS
+
+Riehen, «Rauracherstrasse» (tratto compreso fra «Äussere Baselstrasse» e
+«Bäumlihofstrasse», lunghezza ca. 200 m)56;
+
+BS
+
+Riehen, «Weilstrasse» (tratto compreso fra «Lörracherstrasse» e Zollamt
+«Weilstrasse», lunghezza ca. 800 m);
+
+GE
+
+Strada cantonale 75, Chemin de la Greube fino alle ghiaiere di «Bois de
+Bay»57+58 (lunghezza 1,3 km);
+
+GE
+
+Strada cantonale 80, Route de Veyrier–frazione di Vessy 59+60 (lunghezza
+1,1 km);
+
+GE
+
+Pont de la Fontenette61;
+
+GE
+
+Pont de Vessy62;
+
+GE
+
+Pont du Val d’Arve63;
+
+GE
+
+Route du Bout du Monde64+65 (lunghezza 600 m);
+
 55
 56
 57
 58
 59
 60
+61
+62
+63
+64
+65
+
+26
+
+Servizio a domicilio autorizzato.
+Servizio a domicilio autorizzato.
+Servizio a domicilio autorizzato.
+Su questi tratti stradali, il trasporto di liquidi di cui al n. 1.9.6.2 della presente appendice è
+vietato solo se effettuato con veicoli cisterna.
+Servizio a domicilio autorizzato.
+Su questi tratti stradali, il trasporto di liquidi di cui al n. 1.9.6.2 della presente appendice è
+vietato solo se effettuato con veicoli cisterna.
+Su questi tratti stradali, il trasporto di liquidi di cui al n. 1.9.6.2 della presente appendice è
+vietato solo se effettuato con veicoli cisterna.
+Su questi tratti stradali, il trasporto di liquidi di cui al n. 1.9.6.2 della presente appendice è
+vietato solo se effettuato con veicoli cisterna.
+Su questi tratti stradali, il trasporto di liquidi di cui al n. 1.9.6.2 della presente appendice è
+vietato solo se effettuato con veicoli cisterna.
+Servizio a domicilio autorizzato.
+Su questi tratti stradali, il trasporto di liquidi di cui al n. 1.9.6.2 della presente appendice è
+vietato solo se effettuato con veicoli cisterna.
+
+Trasporto di merci pericolose su strada. O
 
 741.621
 
-SC 420 52 , Tratto compreso fra Mülligen, lunghezza 400 m e
-Birmenstorf, lunghezza 500 m;
-Reinach, «Brüggelmoosstrasse» (lunghezza 400 m);
-Spreitenbach, Gemeindestrasse «Müslistrasse» (lunghezza 250 m);
-Belp, Gürbebrücke–biforcazione Auhaus/Giessenhof (lunghezza
-1,3 km);
-SC 1315, Gimmiz–Aarberg (lunghezza 3 km) compreso l’incrocio
-in direzione di Kappelen (lunghezza ca. 1 km);
-Neuenegg, Süri–Matzenried (lunghezza 1,5 km);
-Seedorf, strada comunale Räbhalen–biforcazione Holteren/Ruchwil (lunghezza 300 m);
-Itingen, «Sonnenbergweg/Weiermattweg» (tratto compreso fra il
-raccordo T2 e il limite del Comune di Sissach, lunghezza 750 m);
-Muttenz, «Rheinfelderstrasse» (tratto compreso fra «Auhafen» e
-Anschluss Hagnau, lunghezza 2,4 km);
-Sissach, «Grienmattweg» (Strecke zwischen «Stebligerweg» und
-«Icktenweg», Länge 800 m);
-Basel e Riehen, «Riehenstrasse»–«Äussere Baselstrasse» (tratto
-fra «Fasanenstrasse/Allmendstrasse» e «Rauracherstrasse»,
-lunghezza ca. 1 km);
-Riehen, «Äussere Baselstrasse» (tratto compreso fra «Rauracherstrasse» e «Bäumlihofstrasse», lunghezza ca. 200 m)53;
-Riehen, «Rauracherstrasse» (tratto compreso fra «Äussere Baselstrasse» e «Bäumlihofstrasse», lunghezza ca. 200 m)54;
-Riehen, «Weilstrasse» (tratto compreso fra «Lörracherstrasse» e
-Zollamt «Weilstrasse», lunghezza ca. 800 m);
-SC 75, Chemin de la Greube fino alle ghiaiere di «Bois de
-Bay»55+56 (lunghezza 1,3 km);
-SC 80, Route de Veyrier–frazione di Vessy 57 + 58 (lunghezza
-1,1 km);
-Pont de la Fontenette59;
-Pont de Vessy60;
+GE
 
+Route du Bout du Monde66 (tratto compreso fra il ponte e la frazione di
+Vessy, lunghezza 800 m);
+
+GE
+
+Tratto che costeggia la riva sinistra del Rodano, dal «Barrage de Verbois» in
+direzione del «Moulin-de-Vert»67 (lunghezza 1,5 km);
+
+GE
+
+Strada che costeggia la riva nord del Rodano, dalla «Route de Verbois» alla
+fabbrica di Verbois e alle ghiaiere di Russin 68+69 (Länge 1 km);
+
+GE
+
+Tratto dalla «Route de Peney» alla cosiddetta «Maison Carrée»70+71 (lunghezza 1 km);
+
+NE
+
+Strada cantonale 414, St-Martin–segheria Debrot (lunghezza 1 km);
+
+NE
+
+Strada cantonale 2233, dal sud di Boveresse fino al nord di Môtiers (Place de
+la gare) (lunghezza 950 m)72;
+
+SO
+
+Grenchen, Grenchen–Romont, «Romontstrasse» (lunghezza 400 m);
+
+SG
+
+Strada di congiunzione tra Valens e Vasön (lunghezza 2,3 km);
+
+VD
+
+Strada cantonale 26, Le Brassus–Kreuzung Grand-Fuey (lunghezza 11 km)73;
+
+VD
+
+Strada cantonale 289, Orny–Bavois, par Entreroches (lunghezza 2,2 km).
+
+1.9.6.2 Elenco delle merci il cui trasporto è vietato
+Merci pericolose delle classi da 1 a 9 che soddisfano i criteri del paragrafo
+2.2.9.1.10 ADR.
+
+66
+67
+68
+69
+70
+71
+72
+73
+
+Su questi tratti stradali, il trasporto di liquidi di cui al n. 1.9.6.2 della presente appendice è
+vietato solo se effettuato con veicoli cisterna.
+Su questi tratti stradali, il trasporto di liquidi di cui al n. 1.9.6.2 della presente appendice è
+vietato solo se effettuato con veicoli cisterna.
+Servizio a domicilio autorizzato.
+Su questi tratti stradali, il trasporto di liquidi di cui al n. 1.9.6.2 della presente appendice è
+vietato solo se effettuato con veicoli cisterna.
+Servizio a domicilio autorizzato.
+Su questi tratti stradali, il trasporto di liquidi di cui al n. 1.9.6.2 della presente appendice è
+vietato solo se effettuato con veicoli cisterna.
 Servizio a domicilio autorizzato.
 Servizio a domicilio autorizzato.
-Servizio a domicilio autorizzato.
-Servizio a domicilio autorizzato.
-Su questi tratti stradali, il trasporto di liquidi di cui al n. 1.9.6.2 della presente appendice
-è vietato solo se effettuato con veicoli cisterna.
-Servizio a domicilio autorizzato.
-Su questi tratti stradali, il trasporto di liquidi di cui al n. 1.9.6.2 della presente appendice
-è vietato solo se effettuato con veicoli cisterna.
-Su questi tratti stradali, il trasporto di liquidi di cui al n. 1.9.6.2 della presente appendice
-è vietato solo se effettuato con veicoli cisterna.
-Su questi tratti stradali, il trasporto di liquidi di cui al n. 1.9.6.2 della presente appendice
-è vietato solo se effettuato con veicoli cisterna.
 
 27
 
@@ -1724,95 +1796,22 @@ Su questi tratti stradali, il trasporto di liquidi di cui al n. 1.9.6.2 della pr
 
 Circolazione stradale
 
-GE
-GE
-GE
-GE
-GE
-GE
-NE
-NE
-SO
-SG
-VD
-VD
-1.9.6.2
-
-Pont du Val d’Arve61;
-Route du Bout du Monde62+63 (lunghezza 600 m);
-Route du Bout du Monde 64 (tratto compreso fra il ponte e la
-frazione di Vessy, lunghezza 800 m);
-Tratto che costeggia la riva sinistra del Rodano, dal «Barrage de
-Verbois» in direzione del «Moulin-de-Vert» 65 (lunghezza 1,5
-km);
-Strada che costeggia la riva nord del Rodano, dalla «Route de
-Verbois» alla fabbrica di Verbois e alle ghiaiere di Russin 66+67
-(Länge 1 km);
-Tratto dalla «Route de Peney» alla cosiddetta «Maison Carrée»68+69 (lunghezza 1 km);
-SC 414, St-Martin–segheria Debrot (lunghezza 1 km);
-SC 2233, dal sud di Boveresse fino al nord di Môtiers (Place de la
-gare) (lunghezza 950 m)70;
-Grenchen, Grenchen–Romont, «Romontstrasse» (lunghezza 400
-m);
-Strada di congiunzione tra Valens e Vasön (lunghezza 2300 m);
-SC 26, Le Brassus–Kreuzung Grand-Fuey (lunghezza 11 km)71;
-SC 289, Orny–Bavois, par Entreroches (lunghezza 2200 m).
-
-Elenco delle merci il cui trasporto è vietato
-Merci pericolose delle classi da 1 a 9 che soddisfano i criteri del paragrafo 2.2.9.1.10 ADR.
-
-61
-62
-63
-64
-65
-66
-67
-68
-69
-70
-71
-
-28
-
-Su questi tratti stradali, il trasporto di liquidi di cui al n. 1.9.6.2 della presente appendice
-è vietato solo se effettuato con veicoli cisterna.
-Servizio a domicilio autorizzato.
-Su questi tratti stradali, il trasporto di liquidi di cui al n. 1.9.6.2 della presente appendice
-è vietato solo se effettuato con veicoli cisterna.
-Su questi tratti stradali, il trasporto di liquidi di cui al n. 1.9.6.2 della presente appendice
-è vietato solo se effettuato con veicoli cisterna.
-Su questi tratti stradali, il trasporto di liquidi di cui al n. 1.9.6.2 della presente appendice
-è vietato solo se effettuato con veicoli cisterna.
-Servizio a domicilio autorizzato.
-Su questi tratti stradali, il trasporto di liquidi di cui al n. 1.9.6.2 della presente appendice
-è vietato solo se effettuato con veicoli cisterna.
-Servizio a domicilio autorizzato.
-Su questi tratti stradali, il trasporto di liquidi di cui al n. 1.9.6.2 della presente appendice
-è vietato solo se effettuato con veicoli cisterna.
-Servizio a domicilio autorizzato.
-Servizio a domicilio autorizzato.
-
-741.621
-
-Trasporto di merci pericolose su strada. O
-
-Appendice 372
+Appendice 374
 (art. 13 cpv. 1)
 
-Lista delle merci pericolose sottoposte a disposizioni particolari di
-trasporto
-Nota: Devono essere rispettate le prescrizioni più restrittive delle Appendici 1 e 2.
-N° ONUNome e descrizione
+Lista delle merci pericolose sottoposte a disposizioni particolari
+relative al trasporto
+Devono essere rispettate le prescrizioni più restrittive delle appendici 1 e 2.
+N° ONU Nome e descrizione
+
+Classe
+
+Codice di Gruppo di Etichette Disposizione
+classifica- imballagzione
+gio
 
 3.1.2 ADR
 
-Classe Codice
-Gruppo
-Etichette Disposizione
-di classifi- di
-cazione
-imballaggio
 2.2
 ADR
 
@@ -1823,11 +1822,10 @@ ADR
 
 2
 
-2TC
+2TOC
 
-2.3+8
-
-Peso netto massimo
+2.3+5.1 Peso netto massimo
++8
 ammesso per ogni cassa
 mobile: 1000 kg
 
@@ -1855,149 +1853,56 @@ Peso netto massimo
 ammesso per ogni cassa
 mobile: 1000 kg
 
+5.1
+
+In caso di trasporto in
+unità mobili per la
+fab-bricazione di esplosivi
+(Mobile Explosives
+Manufacturing Units,
+MEMU) secondo 6.12
+ADR in cisterne di
+acciaio:
+– non ammesso con
+capacità ≥ 1000 l;
+– ammesso con capacità
+< 1000 l, a condizione
+che il dispositivo di
+aerazione sia a collo di
+cigno secondo 6.12.4.4
+ADR
+
 3375 NITRATO DI
+5.1
 AMMONIO IN
 EMULSIONE,
-SOSPENSIONE
-o GEL, liquido, per
-la fabbricazione degli
+SOSPENSIONE o GEL,
+liquido o solido, per la
+fabbricazione degli
 esplosivi da mina
 
-5.1
+Materie e oggetti esplosivi1
+
+74
+
+28
 
 O2
 
-5.1
+2.1.1.3
+ADR
 
-Trasporto in unità mobili
-per la fabbricazione di
-esplosivi (Mobile
-Explosives Manufacturing Units, MEMU)
-secondo 6.12 ADR in
-cisterne di acciaio:
-– non ammesso con
-capacità ≥ 1000 l
-– ammesso con
-capacità
-< 1000 l, a condizione che il dispositivo di aerazione sia
-a collo di cigno secondo 6.12.4.4 ADR
-È necessaria
+II
+
+5.2.2
+ADR
+
+In caso di trasporto con
+MEMU: è necessaria
 l’autorizzazione
-dell’USTRA* secondo
+dell’USTRA secondo
 7.5.5.2.3 ADR
 
-72
-
-*
-
-2.1.1.3
-ADR
-
-II
-
-5.2.2
-ADR
-
-Il testo della presente appendice e relative modifiche non sono stati finora pubblicati
-nella RU né nella RS (vedi RU 2002 4224, 2008 5087). La Versione consolidata
-dell’appendice contiene le modifiche approvate l’11 dic. 2014, in vigore dal 1° gen. 2015
-(RU 2014 4627).
-Modificato al 1° gen. 2015
-
-29
-
-741.621
-
-N° ONUNome e descrizione
-
-3.1.2 ADR
-
-Circolazione stradale
-
-Classe Codice
-Gruppo
-Etichette Disposizione
-di classifi- di
-cazione
-imballaggio
-2.2
-ADR
-
-2.2
-ADR
-
-2.1.1.3
-ADR
-
-5.2.2
-ADR
-
-5.1
-
-O2
-
-II
-
-5.1
-
-Trasporto in MEMU
-secondo 6.12 ADR in
-cisterne di acciaio
-– non ammesso con
-capacità ≥ 1000 l
-– ammesso con
-capacità
-< 1000 l, a condizione che il dispositivo di aerazione sia
-a collo di cigno secondo 6.12.4.4 ADR
-È necessaria l’autorizzazione
-dell’USTRA* secondo
-7.5.5.2.3 ADR
-
-1942 NITRATO DI
-5.1
-AMMONIO contenente
-al massimo lo 0,2 % di
-materia combustibile
-totale (comprese le
-materie organiche espresse in equivalente carbonio), ad esclusione di ogni
-altra materia
-
-O2
-
-III
-
-5.1
-
-È necessaria l’autorizzazione dell’USTRA*
-secondo 7.5.5.2.3 ADR
-
-3375 NITRATO DI
-AMMONIO, IN
-EMULSIONE,
-SOSPENSIONE
-o GEL, solido, per
-la fabbricazione degli
-esplosivi da mina
-
-*
-
-30
-
-Detonatori/disposizione
-di detonatori
-
-1
-
-È necessaria l’autorizzazione dell’USTRA*
-secondo 7.5.5.2.3 ADR
-
-Materie esplosive/
-oggetti del gruppo
-di compatibilità D
-
-1
-
-È necessaria l’autorizzazione dell’USTRA*
-secondo 7.5.5.2.3 ADR
-
-Modificato al 1° gen. 2015
+Il testo della presente appendice non è stato pubblicato nella RU (RU 2002 4224, 2008
+5087). Nuovo testo giusta il n. I cpv. 2 dell’O del DATEC del 26 set. 2016, in vigore dal 1°
+gen. 2017 (RU 2016 3455).
