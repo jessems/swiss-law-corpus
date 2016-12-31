@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/221_221_221"
 title: "Bundesgesetz vom 24. Juni 1977 über die Zuständigkeit für die Unterstützung Bedürftiger (Zuständigkeitsgesetz, ZUG)"
 short: "ZUG"
 lang: "de"
-version: "2016-09-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/221_221_221/20160913/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-221_221_221-20160913-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/221_221_221/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-221_221_221-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ für die Unterstützung Bedürftiger
 851.1
 
 (Zuständigkeitsgesetz, ZUG)1
-vom 24. Juni 1977 (Stand am 13. September 2016)
+vom 24. Juni 1977 (Stand am 1. Januar 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 48 der Bundesverfassung2,
@@ -128,7 +128,8 @@ Natur ist.
 
 2
 
-Fassung gemäss Anhang Ziff. 6 des BG vom 18. März 1994 über die Krankenversicherung, in Kraft seit 1. Jan. 1996 (AS 1995 1328 1367 Art. 1 Abs. 1; BBl 1992 I 93).
+Fassung gemäss Anhang Ziff. 6 des BG vom 18. März 1994 über die Krankenversicherung, in Kraft seit 1. Jan. 1996 (AS 1995 1328 1367 Art. 1 Abs. 1;
+BBl 1992 I 93).
 
 Zuständigkeitsgesetz
 
@@ -153,14 +154,14 @@ Minderjährige Kinder12
 
 1 Das minderjährige Kind teilt, unabhängig von seinem Aufenthaltsort, den Unter-
 
-stützungswohnsitz der Eltern oder jenes Elternteils, unter dessen elterlicher Sorge es
-steht.13
-2 Wenn die Eltern keinen gemeinsamen zivilrechtlichen Wohnsitz haben, teilt es den
+stützungswohnsitz der Eltern.13
+2 Haben die Eltern keinen gemeinsamen zivilrechtlichen Wohnsitz, so hat das min-
 
-Unterstützungswohnsitz jenes Elternteils, bei dem es wohnt.
+derjährige Kind einen eigenständigen Unterstützungswohnsitz am Wohnsitz des
+Elternteils, bei dem es überwiegend wohnt.14
 3 Es hat eigenen Unterstützungswohnsitz:
 
-a.14 am Sitz der Kindesschutzbehörde, unter deren Vormundschaft es steht;
+a.15 am Sitz der Kindesschutzbehörde, unter deren Vormundschaft es steht;
 
 9
 10
@@ -168,6 +169,7 @@ a.14 am Sitz der Kindesschutzbehörde, unter deren Vormundschaft es steht;
 12
 13
 14
+15
 
 b.
 
@@ -188,7 +190,10 @@ seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
 Fassung gemäss Ziff. I des BG vom 14. Dez. 1990, in Kraft seit 1. Juli 1992
 (AS 1991 1328; BBl 1990 I 49).
 Fassung gemäss Anhang Ziff. 33 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-Fassung gemäss Anhang Ziff. 33 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+Fassung gemäss Anhang Ziff. 5 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft
+seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+Fassung gemäss Anhang Ziff. 5 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft
+seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
 Fassung gemäss Anhang Ziff. 33 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 3
@@ -197,15 +202,15 @@ Fassung gemäss Anhang Ziff. 33 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Per
 
 Unterstützung bedürftiger Personen in der Schweiz
 
-Art. 815
+Art. 816
 
 Anrechnung der Wohndauer für die Festlegung
 der Kostenersatzpflicht
 
 Für die Regelung der Kostenersatzpflicht (Art. 14 und 16) gelten folgende Grundsätze:
-a.16 Ist die Wohnsitzdauer zusammenlebender Ehegatten oder eingetragener
+a.17 Ist die Wohnsitzdauer zusammenlebender Ehegatten oder eingetragener
 Partnerinnen oder Partner unterschiedlich, so ist stets die längere massgebend.
-b.17 Lösen die Ehegatten, die eingetragenen Partnerinnen oder Partner den gemeinsamen Haushalt auf, so wird ihnen die bisherige Wohndauer angerechnet, sofern sie den Wohnkanton nicht verlassen.
+b.18 Lösen die Ehegatten, die eingetragenen Partnerinnen oder Partner den gemeinsamen Haushalt auf, so wird ihnen die bisherige Wohndauer angerechnet, sofern sie den Wohnkanton nicht verlassen.
 c.
 
 Erhält ein unmündiges Kind einen eigenen Unterstützungswohnsitz, so wird
@@ -219,13 +224,13 @@ Im Allgemeinen
 
 1 Wer aus dem Wohnkanton wegzieht, verliert den bisherigen Unterstützungswohn-
 
-sitz.18
+sitz.19
 2 Ist der Zeitpunkt des Wegzugs zweifelhaft, so gilt derjenige der polizeilichen
 Abmeldung.
 3 Der Eintritt in ein Heim, ein Spital oder in eine andere Einrichtung sowie die
 
 behördliche Unterbringung einer volljährigen Person in Familienpflege beendigen
-einen bestehenden Unterstützungswohnsitz nicht.19
+einen bestehenden Unterstützungswohnsitz nicht.20
 Art. 10
 
 Verbot der Abschiebung
@@ -237,11 +242,11 @@ wegzuziehen, auch nicht durch Umzugsunterstützungen oder andere Begünstigungen
 
 Bedürftigen am bisherigen Wohnort so lange bestehen, als er ihn ohne den behördlichen Einfluss voraussichtlich nicht verlassen hätte, längstens aber während fünf
 Jahren.
-15
 16
 17
 18
 19
+20
 
 4
 
@@ -283,23 +288,23 @@ Grundsatz
 1 Die Unterstützung der Schweizer Bürger obliegt dem Wohnkanton.
 2 Hat der Bedürftige keinen Unterstützungswohnsitz, so wird er vom Aufenthalts-
 
-kanton unterstützt.20
+kanton unterstützt.21
 3 Der Kanton bezeichnet das unterstützungspflichtige Gemeinwesen und die zustän-
 
-dige Fürsorgebehörde.21
+dige Fürsorgebehörde.22
 Art. 13
 
 Notfälle
 
 1 Ist ein Schweizer Bürger ausserhalb seines Wohnkantons auf sofortige Hilfe ange-
 
-wiesen, so muss der Aufenthaltskanton ihm diese leisten.22
-2 …23
+wiesen, so muss der Aufenthaltskanton ihm diese leisten.23
+2 …24
 
-20
 21
 22
 23
+24
 
 Eingefügt durch Ziff. I des BG vom 14. Dez. 1990, in Kraft seit 1. Juli 1992
 (AS 1991 1328; BBl 1990 I 49).
@@ -325,10 +330,10 @@ Wohnort.
 2 Ist der unterstützende Aufenthaltskanton der Heimatkanton des Bedürftigen, so
 
 muss der Wohnkanton die Kosten nur vergüten, wenn der Unterstützungswohnsitz
-seit zwei Jahren besteht.24
+seit zwei Jahren besteht.25
 
 2. Abschnitt: Ersatzpflicht des Heimatkantons
-Art. 1525
+Art. 1526
 
 Anspruch des Aufenthaltskantons
 
@@ -343,7 +348,7 @@ Anspruch des Wohnkantons
 Kanton Wohnsitz hat, so erstattet der Heimatkanton dem Wohnkanton die Kosten
 der Unterstützung, die dieser selber ausgerichtet oder einem Aufenthaltskanton nach
 Artikel 14 vergütet hat.
-2 und 3 …26
+2 und 3 …27
 
 Art. 17
 
@@ -352,12 +357,12 @@ Kostenersatzpflicht bei mehreren Kantonsbürgerrechten
 1 Ist der Unterstützte Bürger mehrerer Kantone, so gilt als Heimatkanton der Kanton,
 
 dessen Bürgerrecht der Unterstützte oder seine Vorfahren zuletzt erworben haben.
-2 …27
+2 …28
 
-24
 25
 26
 27
+28
 
 6
 
@@ -376,7 +381,7 @@ Zuständigkeitsgesetz
 
 3. Abschnitt: Ersatzpflicht des Bundes
 Art. 18
-1 Der Ersatz von Unterstützungskosten durch den Bund nach besonderen Erlassen28
+1 Der Ersatz von Unterstützungskosten durch den Bund nach besonderen Erlassen29
 bleibt vorbehalten.
 2 Anspruch auf Ersatz hat der unterstützende Aufenthalts- oder Wohnkanton.
 
@@ -405,21 +410,21 @@ Ausländer mit Wohnsitz in der Schweiz
 soweit es dessen Gesetzgebung, das Bundesrecht oder völkerrechtliche Verträge vorsehen.
 2 Ist ein Ausländer ausserhalb seines Wohnkantons auf sofortige Hilfe angewiesen,
 
-so gilt Artikel 13 sinngemäss.29
+so gilt Artikel 13 sinngemäss.30
 Art. 21
 
 Ausländer ohne Wohnsitz in der Schweiz
 
 1 Bedarf ein Ausländer, der sich in der Schweiz aufhält, hier aber keinen Wohnsitz
 
-hat, sofortiger Hilfe, so ist der Aufenthaltskanton unterstützungspflichtig.30
+hat, sofortiger Hilfe, so ist der Aufenthaltskanton unterstützungspflichtig.31
 2 Der Aufenthaltskanton sorgt für die Rückkehr des Bedürftigen in seinen Wohnsitz-
 
 oder Heimatstaat, wenn nicht ein Arzt von der Reise abrät.
 
-28
 29
 30
+31
 
 Vgl. SR 141.0, 142.31, 852.1
 Fassung gemäss Ziff. I des BG vom 14. Dez. 1990, in Kraft seit 1. Juli 1992
@@ -436,7 +441,7 @@ Unterstützung bedürftiger Personen in der Schweiz
 
 Heimschaffung
 
-Vorbehalten bleibt die Heimschaffung nach den Bestimmungen von Fürsorgeabkommen oder nach dem Bundesgesetz vom 26. März 193131 über Aufenthalt und
+Vorbehalten bleibt die Heimschaffung nach den Bestimmungen von Fürsorgeabkommen oder nach dem Bundesgesetz vom 26. März 193132 über Aufenthalt und
 Niederlassung der Ausländer.
 
 2. Kapitel: Kostenersatzpflicht
@@ -464,11 +469,11 @@ stützten gelten die allfälligen Staatsverträge.
 Art. 25
 1 Für die Geltendmachung von Unterhalts- oder Unterstützungsbeiträgen, die nach
 
-dem Zivilgesetzbuch32 auf das Gemeinwesen übergegangen sind, ist der Wohnkan-
-
-31
+dem Zivilgesetzbuch33 auf das Gemeinwesen übergegangen sind, ist der Wohnkan-
 
 32
+
+33
 
 8
 
@@ -486,10 +491,10 @@ Zuständigkeitsgesetz
 851.1
 
 ton zuständig, bei Ausländern ohne Wohnsitz in der Schweiz der unterstützende
-Aufenthaltskanton.33
+Aufenthaltskanton.34
 2 Der Heimatkanton ist dafür zuständig, wenn er dem Aufenthaltskanton die Kosten
 
-voll vergütet hat oder vergüten muss.34
+voll vergütet hat oder vergüten muss.35
 3 Der Wohnkanton überweist von den eingenommenen Beiträgen dem Heimatkanton
 
 den Betrag, der dessen Anteil an den Unterstützungskosten entspricht.
@@ -497,7 +502,7 @@ den Betrag, der dessen Anteil an den Unterstützungskosten entspricht.
 3. Kapitel: Rückerstattungen
 Art. 26
 
-…35
+…36
 
 1 Die Rückerstattungspflicht des Unterstützten und seiner Erben richtet sich nach
 
@@ -511,8 +516,8 @@ so ist sein Recht massgebend, und seine Behörden und Gerichte sind zuständig.
 Recht des unterstützenden Kantons, und dessen Behörden und Gerichte sind zuständig.
 4 Hat sich der Heimatkanton an den Unterstützungskosten beteiligt, so überweist ihm
 
-der Wohnkanton den entsprechenden Anteil aus den eingenommenen Beiträgen.36
-Art. 2737
+der Wohnkanton den entsprechenden Anteil aus den eingenommenen Beiträgen.37
+Art. 2738
 
 4. Kapitel: Richtigstellung
 Art. 28
@@ -520,11 +525,11 @@ Art. 28
 
 zungsfall offensichtlich unrichtig geregelt oder beurteilt worden ist.
 
-33
 34
 35
 36
 37
+38
 
 Fassung gemäss Ziff. I des BG vom 14. Dez. 1990, in Kraft seit 1. Juli 1992
 (AS 1991 1328; BBl 1990 I 49).
@@ -563,7 +568,7 @@ stützung oder Kostenvergütung zu leisten hat und welchem die Kostenvergütunge
 der andern Kantone zufliessen sollen.
 
 2. Kapitel: Unterstützungsanzeige
-Art. 3038
+Art. 3039
 
 In Notfällen
 
@@ -577,7 +582,7 @@ In den übrigen Fällen
 
 von Unterstützungskosten verlangt, zeigt diesem den Unterstützungsfall binnen
 60 Tagen an. In begründeten Fällen läuft die Frist längstens ein Jahr. Für später
-gemeldete Unterstützungsfälle besteht keine Ersatzpflicht.39
+gemeldete Unterstützungsfälle besteht keine Ersatzpflicht.40
 2 Die Anzeigefrist beginnt, sobald die zuständige Fürsorgebehörde die Unterstützung
 
 beschliesst oder der Wohnkanton vom Aufenthaltskanton eine Anzeige nach Artikel
@@ -586,8 +591,8 @@ beschliesst oder der Wohnkanton vom Aufenthaltskanton eine Anzeige nach Artikel
 
 zur Feststellung seiner Kostenersatzpflicht nötig sind.
 
-38
 39
+40
 
 10
 
@@ -602,24 +607,27 @@ Zuständigkeitsgesetz
 
 4 Muss die Unterstützung nach einem Unterbruch von weniger als einem Jahr wie-
 
-deraufgenommen werden, so ist keine neue Anzeige erforderlich.40
+deraufgenommen werden, so ist keine neue Anzeige erforderlich.41
 
 3. Kapitel: Abrechnung
 Art. 32
 1 Der anspruchsberechtigte Kanton stellt dem rückerstattungspflichtigen Kanton in
 
-der Regel binnen 60 Tagen nach Ablauf jedes Quartals für die geschuldeten Unterstützungskosten gesamthaft Rechnung.41
+der Regel binnen 60 Tagen nach Ablauf jedes Quartals für die geschuldeten Unterstützungskosten gesamthaft Rechnung.42
 2 Für jeden Unterstützungsfall ist eine gesonderte Aufstellung der Ausgaben und
 
 Einnahmen beizulegen.
 3 In Hausgemeinschaft lebende Ehegatten, eingetragene Partnerinnen oder Partner
 
 und minderjährige Kinder mit gleichem Unterstützungswohnsitz sind rechnerisch als
-ein Unterstützungsfall zu behandeln.42
+ein Unterstützungsfall zu behandeln.43
+3bis Hat das minderjährige Kind einen eigenständigen Unterstützungswohnsitz nach
+Artikel 7 Absatz 2, dann stellt es rechnerisch einen separaten Unterstützungsfall
+dar.44
 4 Der rückerstattungspflichtige Kanton begleicht die Rechnung binnen Monatsfrist,
 
 ungeachtet eines Rückgriffs auf das nach kantonalem Recht unterstützungspflichtige
-Gemeinwesen.43
+Gemeinwesen.45
 
 4. Kapitel: Rechtspflege
 Art. 33
@@ -633,40 +641,39 @@ Abrechnungen nicht anerkennt, so muss er binnen 30 Tagen beim fordernden Kanton 
 
 Einsprachefrist beginnt mit dem Empfang der Unterstützungsanzeige, der
 Abrechnung oder des Begehrens auf Richtigstellung.
-Art. 34
 
-Beschluss und Beschwerde
-
-1 Anerkennt der fordernde Kanton die Einsprache nicht und wird diese nicht zurück-
-
-gezogen, so muss er sie unter Angabe der Gründe und ausdrücklicher Anrufung dieses Artikels abweisen.
-
-40
 41
 42
 43
+44
+45
 
 Die Berichtigung der RedK der BVers vom 31. Aug. 2016, veröffentlicht am
 13. Sept. 2016 betrifft nur den italienischen Text (AS 2016 3171).
 Fassung gemäss Ziff. I des BG vom 14. Dez. 1990, in Kraft seit 1. Juli 1992
 (AS 1991 1328; BBl 1990 I 49).
 Fassung gemäss Anhang Ziff. 33 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+Eingefügt durch Anhang Ziff. 5 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft
+seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
 Eingefügt durch Ziff. I des BG vom 14. Dez. 1990, in Kraft seit 1. Juli 1992
 (AS 1991 1328; BBl 1990 I 49).
 
 11
 
 851.1
+Art. 34
 
 Unterstützung bedürftiger Personen in der Schweiz
 
-2 Der
+Beschluss und Beschwerde
 
-Abweisungsbeschluss wird rechtskräftig, wenn der einsprechende Kanton
+1 Anerkennt der fordernde Kanton die Einsprache nicht und wird diese nicht zurück-
+
+gezogen, so muss er sie unter Angabe der Gründe und ausdrücklicher Anrufung dieses Artikels abweisen.
+2 Der Abweisungsbeschluss wird rechtskräftig, wenn der einsprechende Kanton
 nicht binnen 30 Tagen nach dem Empfang bei der zuständigen richterlichen Behörde
-des Kantons Beschwerde erhebt.44
-
-3 …45
+des Kantons Beschwerde erhebt.46
+3 …47
 
 6. Titel: Schlussbestimmungen
 Art. 35
@@ -688,15 +695,15 @@ Aufhebung von Erlassen
 Es werden aufgehoben:
 1.
 
-das Bundesgesetz vom 22. Juni 187546 über die Kosten der Verpflegung erkrankter und der Beerdigung verstorbener armer Angehöriger anderer Kantone;
+das Bundesgesetz vom 22. Juni 187548 über die Kosten der Verpflegung erkrankter und der Beerdigung verstorbener armer Angehöriger anderer Kantone;
 
 2.
 
-das Konkordat vom 25. Mai 195947 über die wohnörtliche Unterstützung;
+das Konkordat vom 25. Mai 195949 über die wohnörtliche Unterstützung;
 
 3.
 
-die Verwaltungsvereinbarung vom 17. Mai 196348 über die Unterstützung
+die Verwaltungsvereinbarung vom 17. Mai 196350 über die Unterstützung
 von Doppelbürgern.
 
 Art. 37
@@ -709,12 +716,11 @@ sie vor dem Inkrafttreten dieses Gesetzes eingetreten sind.
 2 Für Unterstützungsfälle, die beim Inkrafttreten dieses Gesetzes als Konkordatsfälle
 
 hängig sind, ist keine neue Unterstützungsanzeige erforderlich.
-
-44
-45
 46
 47
 48
+49
+50
 
 12
 
@@ -737,9 +743,9 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 197949
+Datum des Inkrafttretens: 1. Januar 197951
 
-49
+51
 
 BRB vom 16. Jan. 1978
 

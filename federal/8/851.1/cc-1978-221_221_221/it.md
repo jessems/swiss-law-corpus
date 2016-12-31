@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/221_221_221"
 title: "Legge federale del 24 giugno 1977 sulla competenza ad assistere le persone nel bisogno (Legge federale sull'assistenza, LAS)"
 short: "LAS"
 lang: "it"
-version: "2016-09-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/221_221_221/20160913/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-221_221_221-20160913-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/221_221_221/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-221_221_221-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla competenza ad assistere le persone nel bisogno
 851.1
 
 (Legge federale sull’assistenza, LAS)1
-del 24 giugno 1977 (Stato 13 settembre 2016)
+del 24 giugno 1977 (Stato 1° gennaio 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 48 della Costituzione federale2;
@@ -57,7 +57,7 @@ FF 1976 III 1197
 4
 RS 195.1
 5
-RS 142.31, RS 855.1
+RS 142.31, 855.1
 6
 Nuovo testo giusta il n. III 6 dell’all. alla L del 26 set. 2014 sugli Svizzeri all’estero, in
 vigore dal 1° nov. 2015 (RU 2015 3857; FF 2014 1723 2379).
@@ -146,13 +146,22 @@ Minorenni
 
 1 Il minorenne, indipendentemente dal luogo di dimora, condivide il domicilio assi-
 
-stenziale dei genitori o del genitore che esercita l’autorità parentale.
-2 Se i genitori non hanno domicilio comune giusta il diritto civile, il minorenne con-
+stenziale dei genitori.12
+2 Se i genitori non hanno domicilio comune giusta il diritto civile, il minorenne ha il
 
-divide il domicilio assistenziale del genitore con il quale vive.
+proprio domicilio assistenziale presso il domicilio del genitore con il quale prevalentemente vive.13
 3 Il minorenne ha un proprio domicilio assistenziale:
 
-a.12 alla sede dell’autorità di protezione dei minori che si occupa della sua tutela;
+a.14 alla sede dell’autorità di protezione dei minori che si occupa della sua tutela;
+
+9
+
+10
+11
+12
+13
+14
+
 b.
 
 al luogo di cui all’articolo 4, se esercita un’attività lucrativa ed è stato finora
@@ -167,21 +176,6 @@ d.
 
 al suo luogo di dimora, negli altri casi.
 
-Art. 813
-
-Computo della durata di domicilio per la determinazione
-dell’obbligo di rimborsare le spese
-
-L’obbligo di rimborsare le spese (art. 14 e 16) è regolato secondo i principi seguenti:
-
-9
-
-10
-11
-12
-
-13
-
 Nuovo testo giusta il n. 33 dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti,
 diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725;
 FF 2006 6391).
@@ -189,11 +183,13 @@ Nuovo testo giusta il n. 31 dell’all. alla L del 18 giu. 2004 sull’unione do
 registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
 Nuovo testo giusta il n. I della L del 14 dic. 1990, in vigore dal 1° lug. 1992
 (RU 1991 1328; FF 1990 I 46).
+Nuovo testo giusta il n. 5 dell’all. alla LF del 20 mar. 2015 (Mantenimento del figlio), in
+vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+Nuovo testo giusta il n. 5 dell’all. alla LF del 20 mar. 2015 (Mantenimento del figlio), in
+vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
 Nuovo testo giusta il n. 33 dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti,
 diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725;
 FF 2006 6391).
-Nuovo testo giusta il n. I della L del 14 dic. 1990, in vigore dal 1° lug. 1992
-(RU 1991 1328; FF 1990 I 46).
 
 3
 
@@ -201,8 +197,14 @@ Nuovo testo giusta il n. I della L del 14 dic. 1990, in vigore dal 1° lug. 1992
 
 Assistenza alle persone nel bisogno in Svizzera
 
-a.14 se la durata del domicilio di coniugi o partner registrati che vivono in comunione domestica è diversa, determinante è quella più lunga;
-b.15 se la comunione domestica è sciolta, è tenuto conto della durata del domicilio determinante fino a quel momento, purché i coniugi o i partner registrati
+Art. 815
+
+Computo della durata di domicilio per la determinazione
+dell’obbligo di rimborsare le spese
+
+L’obbligo di rimborsare le spese (art. 14 e 16) è regolato secondo i principi seguenti:
+a.16 se la durata del domicilio di coniugi o partner registrati che vivono in comunione domestica è diversa, determinante è quella più lunga;
+b.17 se la comunione domestica è sciolta, è tenuto conto della durata del domicilio determinante fino a quel momento, purché i coniugi o i partner registrati
 non lascino il Cantone di domicilio;
 c.
 
@@ -214,13 +216,13 @@ Art. 9
 
 In genere
 
-1 Il domicilio assistenziale termina con la partenza dal Cantone.16
+1 Il domicilio assistenziale termina con la partenza dal Cantone.18
 2 In caso di dubbio, la partenza si reputa avvenuta il giorno in cui fu annunciata alla
 polizia degli abitanti.
 3 L’entrata in un ospizio, in un ospedale o in un altro istituto e il collocamento di un
 
 maggiorenne in una famiglia deciso da un’autorità non pongono termine al domicilio
-assistenziale.17
+assistenziale.19
 Art. 10
 
 Divieto di sfratto
@@ -234,17 +236,17 @@ meno che ciò non sia nel suo proprio interesse.
 cedente luogo di domicilio per tutto il tempo in cui la persona nel bisogno non
 sarebbe presumibilmente partita senza l’intervento dell’autorità, ma al massimo per
 cinque anni.
-3 Per gli stranieri, sono riservate le disposizioni su la revoca dei permessi di presen-
 
-za, l’espulsione, il rinvio e il rimpatrio.
-
-14
 15
 16
 17
+18
+19
 
 4
 
+Nuovo testo giusta il n. I della L del 14 dic. 1990, in vigore dal 1° lug. 1992
+(RU 1991 1328; FF 1990 I 46).
 Nuovo testo giusta il n. 31 dell’all. alla L del 18 giu. 2004 sull’unione domestica
 registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
 Nuovo testo giusta il n. 31 dell’all. alla L del 18 giu. 2004 sull’unione domestica
@@ -258,6 +260,10 @@ FF 2006 6391).
 LF sull’assistenza
 
 851.1
+
+3 Per gli stranieri, sono riservate le disposizioni su la revoca dei permessi di presen-
+
+za, l’espulsione, il rinvio e il rimpatrio.
 
 Capitolo 4: Dimora
 Art. 11
@@ -279,34 +285,28 @@ Principio
 1 L’assistenza dei cittadini svizzeri incombe al Cantone di domicilio.
 2 Se la persona nel bisogno non ha domicilio assistenziale, l’assistenza incombe al
 
-Cantone di dimora.18
+Cantone di dimora.20
 3 Il Cantone designa l’ente pubblico tenuto all’assistenza e la competente autorità
 
-assistenziale.19
+assistenziale.21
 Art. 13
 
 Casi d’urgenza
 
 1 Se un cittadino svizzero abbisogna di aiuto immediato fuori del Cantone di domi-
 
-cilio, il Cantone di dimora è tenuto ad assisterlo.20
-2 ...21
+cilio, il Cantone di dimora è tenuto ad assisterlo.22
+2 ...23
 
-Capitolo 2: Obbligo di rimborsare le spese
-Sezione 1: Obbligo del Cantone di domicilio
-Art. 14
-1 Il Cantone di domicilio rimborsa al Cantone di dimora le spese dell’assistenza
-
-necessaria in caso d’urgenza e di quella ulteriormente prestata su suo mandato, nonché le spese di ritorno dell’assistito al luogo di domicilio.
-18
-19
 20
 21
+22
+23
 
 Nuovo testo giusta il n. I della L del 14 dic. 1990, in vigore dal 1° lug. 1992
 (RU 1991 1328; FF 1990 I 46).
-Introdotto dal n. I della L del 14 dic. 1990, in vigore dal 1° lug. 1992
-(RU 1991 1328; FF 1990 I 46).
+Introdotto dal n. I della L del 14 dic. 1990, in vigore dal 1° lug. 1992 (RU 1991 1328;
+FF 1990 I 46).
 Nuovo testo giusta il n. I della L del 14 dic. 1990, in vigore dal 1° lug. 1992
 (RU 1991 1328; FF 1990 I 46).
 Abrogato dal n. I della L del 14 dic. 1990, con effetto dal 1° lug. 1992 (RU 1991 1328;
@@ -318,12 +318,18 @@ FF 1990 I 46).
 
 Assistenza alle persone nel bisogno in Svizzera
 
+Capitolo 2: Obbligo di rimborsare le spese
+Sezione 1: Obbligo del Cantone di domicilio
+Art. 14
+1 Il Cantone di domicilio rimborsa al Cantone di dimora le spese dell’assistenza
+
+necessaria in caso d’urgenza e di quella ulteriormente prestata su suo mandato, nonché le spese di ritorno dell’assistito al luogo di domicilio.
 2 Se il Cantone di dimora è anche Cantone d’origine, il Cantone di domicilio deve
 
-rimborsare le spese soltanto se il domicilio assistenziale sussiste da due anni.22
+rimborsare le spese soltanto se il domicilio assistenziale sussiste da due anni.24
 
 Sezione 2: Obbligo del Cantone d’origine
-Art. 1523
+Art. 1525
 
 Rimborso al Cantone di dimora
 
@@ -337,7 +343,7 @@ Rimborso al Cantone di domicilio
 
 Cantone, il Cantone d’origine rimborsa al Cantone di domicilio le spese dell’assistenza che lui stesso ha prestato, o che ha rimborsato al Cantone di dimora secondo
 l’articolo 14.
-2 e 3 ...24
+2 e 3 ...26
 
 Art. 17
 
@@ -346,22 +352,12 @@ Assistiti cittadini di più Cantoni
 1 Se l’assistito è cittadino di più Cantoni, è reputato Cantone d’origine quello in cui
 
 l’assistito o i suoi ascendenti hanno da ultimo acquistato il diritto di cittadinanza.
-2 ...25
+2 ...27
 
-Sezione 3: Obbligo della Confederazione
-Art. 18
-1 È riservato il rimborso di spese d’assistenza da parte della Confederazione in base
-
-a speciali disposti.26
-2 Ha diritto al rimborso il Cantone di dimora o di domicilio che ha prestato l’assi-
-
-stenza.
-
-22
-23
 24
 25
 26
+27
 
 6
 
@@ -373,11 +369,19 @@ Abrogati(o) dal n. I della L del 14 dic. 1990, con effetto dal 1° lug. 1992 (RU
 FF 1990 I 46).
 Abrogati(o) dal n. I della L del 14 dic. 1990, con effetto dal 1° lug. 1992 (RU 1991 1328;
 FF 1990 I 46).
-Vedi RS 141.0, 142.31, 852.1
 
 LF sull’assistenza
 
 851.1
+
+Sezione 3: Obbligo della Confederazione
+Art. 18
+1 È riservato il rimborso di spese d’assistenza da parte della Confederazione in base
+
+a speciali disposti.28
+2 Ha diritto al rimborso il Cantone di dimora o di domicilio che ha prestato l’assi-
+
+stenza.
 
 Sezione 4: Famiglie i cui membri hanno diverso diritto di cittadinanza
 Art. 19
@@ -402,44 +406,39 @@ prechè la legislazione di questo Cantone, il diritto federale o trattati intern
 prevedano.
 2 Se uno straniero abbisogna di aiuto immediato fuori del Cantone di domicilio, l’ar-
 
-ticolo 13 s’applica per analogia.27
+ticolo 13 s’applica per analogia.29
 Art. 21
 
 Stranieri non domiciliati in Svizzera
 
 1 Se uno straniero dimorante in Svizzera ma non quivi domiciliato abbisogna di aiuto
 
-immediato, il Cantone di dimora è tenuto ad assisterlo.28
+immediato, il Cantone di dimora è tenuto ad assisterlo.30
 2 Il Cantone di dimora provvede affinché l’assistito ritorni nello Stato di domicilio o
 
 di origine, salvo parere contrario del medico.
-Art. 22
 
-Rimpatrio
-
-È riservato il rimpatrio giusta le disposizioni delle convenzioni d’assistenza o della
-legge federale del 26 marzo 193129 concernente la dimora e il domicilio degli stranieri.
-
-27
 28
 29
+30
 
+Vedi RS 141.0, 142.31, 852.1
 Nuovo testo giusta il n. I della L del 14 dic. 1990, in vigore dal 1° lug. 1992
 (RU 1991 1328; FF 1990 I 46).
 Nuovo testo giusta il n. I della L del 14 dic. 1990, in vigore dal 1° lug. 1992
 (RU 1991 1328; FF 1990 I 46).
-[CS 1 117; RU 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 cpv. 2, 1991 362 n. II 11
-1034 n. III, 1995 146, 1999 1111 2253 2262 all. n. 1, 2000 1891 n. IV 2, 2002 685 n. I 1
-701 n. I 1 3988 all. n. 3, 2003 4557 all. n. II 2, 2004 1633 n. I 1 4655 n. I 1, 2005 5685 all.
-n. 2, 2006 979 art. 2 n. 1 1931 art. 18 n. 1 2197 all. n. 3 3459 all. n. 1 4745 all. n. 1, 2007
-359 all. n. 1. RU 2007 5437 all. n. I]. La LF del 16 dic. 2005 sugli stranieri (RS 142.20)
-non contiene più dispozioni sul rimpatrio.
 
 7
 
 851.1
+Art. 22
 
 Assistenza alle persone nel bisogno in Svizzera
+
+Rimpatrio
+
+È riservato il rimpatrio giusta le disposizioni delle convenzioni d’assistenza o della
+legge federale del 26 marzo 193131 concernente la dimora e il domicilio degli stranieri.
 
 Capitolo 2: Obbligo di rimborsare le spese
 Art. 23
@@ -464,33 +463,35 @@ plicano gli eventuali trattati internazionali.
 Capitolo 2:
 Contributi di mantenimento e d’assistenza giusta il diritto di famiglia
 Art. 25
-1 Il Cantone di domicilio è competente per far valere i diritti ai contributi di mantenimento o di assistenza trasferiti all’ente pubblico in virtù del Codice civile svizzero30; per gli stranieri non domiciliati in Svizzera è competente il Cantone di dimora.31
-2 La competenza spetta al Cantone d’origine se ha rimborsato o deve rimborsare
+1 Il Cantone di domicilio è competente per far valere i diritti ai contributi di mantenimento o di assistenza trasferiti all’ente pubblico in virtù del Codice civile svizze-
 
-interamente le spese assistenziali al Cantone di dimora.32
-3 Il Cantone di domicilio trasferisce al Cantone di origine una parte dei contributi
-riscossi, proporzionalmente alla partecipazione di questo alle spese assistenziali.
-
-30
 31
-32
 
 8
 
-RS 210
-Nuovo testo giusta il n. I della L del 14 dic. 1990, in vigore dal 1° lug. 1992
-(RU 1991 1328; FF 1990 I 46).
-Nuovo testo giusta il n. I della L del 14 dic. 1990, in vigore dal 1° lug. 1992
-(RU 1991 1328; FF 1990 I 46).
+[CS 1 117; RU 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 cpv. 2, 1991 362 n. II 11
+1034 n. III, 1995 146, 1999 1111 2253 2262 all. n. 1, 2000 1891 n. IV 2, 2002 685 n. I 1
+701 n. I 1 3988 all. n. 3, 2003 4557 all. n. II 2, 2004 1633 n. I 1 4655 n. I 1, 2005 5685 all.
+n. 2, 2006 979 art. 2 n. 1 1931 art. 18 n. 1 2197 all. n. 3 3459 all. n. 1 4745 all. n. 1, 2007
+359 all. n. 1. RU 2007 5437 all. n. I]. La LF del 16 dic. 2005 sugli stranieri (RS 142.20)
+non contiene più dispozioni sul rimpatrio.
 
 LF sull’assistenza
 
 851.1
 
+ro32; per gli stranieri non domiciliati in Svizzera è competente il Cantone di dimora.33
+2 La competenza spetta al Cantone d’origine se ha rimborsato o deve rimborsare
+
+interamente le spese assistenziali al Cantone di dimora.34
+3 Il Cantone di domicilio trasferisce al Cantone di origine una parte dei contributi
+
+riscossi, proporzionalmente alla partecipazione di questo alle spese assistenziali.
+
 Capitolo 3: Restituzioni
 Art. 26
 
-...33
+...35
 
 1 L’obbligo di restituzione dell’assistito e dei suoi eredi è retto dal diritto del Can-
 
@@ -503,8 +504,8 @@ d’origine.
 le autorità e i tribunali competenti sono quelli del Cantone che ha prestato l’assistenza.
 4 Se il Cantone d’origine ha partecipato alle spese assistenziali, il Cantone di domi-
 
-cilio gli versa la quota corrispondente dei contributi riscossi.34
-Art. 2735
+cilio gli versa la quota corrispondente dei contributi riscossi.36
+Art. 2737
 
 Capitolo 4: Rettificazione
 Art. 28
@@ -514,23 +515,22 @@ risulta che la soluzione adottata o la decisione presa è manifestamente errata.
 2 Il Cantone di dimora e il Cantone di origine possono esigere dal precedente Can-
 
 tone di domicilio una rettificazione nel senso dell’articolo 10 capoverso 2 se le
-autorità del Cantone di domicilio hanno indotto la persona nel bisogno a lasciare il
-Cantone.
-3 Il diritto alla rettificazione si restringe alle prestazioni assistenziali nei cinque anni
-precedenti l’istanza.
-
-Titolo quinto: Competenza, procedura e contenzioso
-Capitolo 1: Via di servizio e norme cantonali di competenza
-Art. 29
-1 I Cantoni corrispondono tra loro per il tramite delle autorità cantonali competenti.
+32
 33
 34
 35
+36
+37
 
+RS 210
+Nuovo testo giusta il n. I della L del 14 dic. 1990, in vigore dal 1° lug. 1992
+(RU 1991 1328; FF 1990 I 46).
+Nuovo testo giusta il n. I della L del 14 dic. 1990, in vigore dal 1° lug. 1992
+(RU 1991 1328; FF 1990 I 46).
 Tit. abrogato dal n. I della L del 14 dic. 1990, con effetto dal 1° lug. 1992 (RU 1991 1328;
 FF 1990 I 46). (RU 1991 1328; FF 1990 I 46).
-Introdotto dal n. I della L del 14 dic. 1990, in vigore dal 1° lug. 1992
-(RU 1991 1328; FF 1990 I 46).
+Introdotto dal n. I della L del 14 dic. 1990, in vigore dal 1° lug. 1992 (RU 1991 1328;
+FF 1990 I 46).
 Abrogato dal n. I della L del 14 dic. 1990, con effetto dal 1° lug. 1992 (RU 1991 1328;
 FF 1990 I 46). (RU 1991 1328; FF 1990 I 46).
 
@@ -540,13 +540,22 @@ FF 1990 I 46). (RU 1991 1328; FF 1990 I 46).
 
 Assistenza alle persone nel bisogno in Svizzera
 
+autorità del Cantone di domicilio hanno indotto la persona nel bisogno a lasciare il
+Cantone.
+3 Il diritto alla rettificazione si restringe alle prestazioni assistenziali nei cinque anni
+precedenti l’istanza.
+
+Titolo quinto: Competenza, procedura e contenzioso
+Capitolo 1: Via di servizio e norme cantonali di competenza
+Art. 29
+1 I Cantoni corrispondono tra loro per il tramite delle autorità cantonali competenti.
 2 Ogni Cantone designa l’ente pubblico che deve provvedere all’assistenza o al rim-
 
 borso delle spese e quello a cui devono essere versate le somme rimborsate dagli
 altri Cantoni.
 
 Capitolo 2: Notifica d’assistenza
-Art. 3036
+Art. 3038
 
 Casi d’urgenza
 
@@ -560,7 +569,7 @@ Negli altri casi
 
 al Cantone d’origine deve notificargli il caso assistenziale entro 60 giorni. In casi
 motivati, il termine è di un anno al massimo. L’obbligo del rimborso decade per i
-casi assistenziali notificati a posteriori.37
+casi assistenziali notificati a posteriori.39
 2 Il termine di notifica decorre appena la competente autorità assistenziale decide di
 accordare l’assistenza o appena il Cantone di domicilio riceve dal Cantone di dimora
 la notifica di cui all’articolo 30.
@@ -569,22 +578,11 @@ la notifica di cui all’articolo 30.
 gine per determinare il suo obbligo di rimborsare le spese.
 4 Non è necessaria una nuova notifica se l’assistenza dev’essere ripresa dopo un’in-
 
-terruzione di meno di un anno.38
+terruzione di meno di un anno.40
 
-Capitolo 3: Regolamento dei conti
-Art. 32
-1 Di norma entro 60 giorni dalla scadenza di ogni trimestre civile, il Cantone credi-
-
-tore presenta al Cantone debitore un conto complessivo delle spese d’assistenza
-dovute.39
-2 Per ogni caso assistenziale deve essere allegata una distinta separata delle spese e
-
-degli introiti.
-
-36
-37
 38
 39
+40
 
 10
 
@@ -594,18 +592,28 @@ Nuovo testo giusta il n. I della L del 14 dic. 1990, in vigore dal 1° lug. 1992
 (RU 1991 1328; FF 1990 I 46).
 Correzione della CdR dell’AF del 31 ago. 2016, pubblicata il 13 set. 2016
 (RU 2016 3171).
-Nuovo testo giusta il n. I della L del 14 dic. 1990, in vigore dal 1° lug. 1992
-(RU 1991 1328; FF 1990 I 46).
 
 LF sull’assistenza
 
 851.1
 
+Capitolo 3: Regolamento dei conti
+Art. 32
+1 Di norma entro 60 giorni dalla scadenza di ogni trimestre civile, il Cantone credi-
+
+tore presenta al Cantone debitore un conto complessivo delle spese d’assistenza
+dovute.41
+2 Per ogni caso assistenziale deve essere allegata una distinta separata delle spese e
+
+degli introiti.
 3 I coniugi o i partner registrati che vivono in comunione domestica e i figli mino-
 
-renni con lo stesso domicilio assistenziale devono essere trattati, dall’aspetto contabile, come un solo caso assistenziale.40
+renni con lo stesso domicilio assistenziale devono essere trattati, dall’aspetto contabile, come un solo caso assistenziale.42
+3bis Il figlio minorenne che ha un proprio domicilio assistenziale secondo l’articolo 7
+
+capoverso 2 è considerato, sotto il profilo contabile, un caso assistenziale a sé stante.43
 4 Il Cantone debitore regola il conto entro un mese, indipendentemente dal regresso
-verso l’ente pubblico tenuto all’assistenza secondo il diritto cantonale.41
+verso l’ente pubblico tenuto all’assistenza secondo il diritto cantonale.44
 
 Capitolo 4: Contenzioso
 Art. 33
@@ -627,8 +635,31 @@ Decisione e ricorso
 respingerla indicando i motivi e richiamandosi esplicitamente al presente articolo.
 2 La decisione di rigetto diventa definitiva se il Cantone opponente, entro 30 giorni
 
-dal ricevimento, non interpone ricorso presso l’autorità giudiziaria cantonale competente.42
-3 ...43
+dal ricevimento, non interpone ricorso presso l’autorità giudiziaria cantonale competente.45
+41
+42
+43
+44
+45
+
+Nuovo testo giusta il n. I della L del 14 dic. 1990, in vigore dal 1° lug. 1992
+(RU 1991 1328; FF 1990 I 46).
+Nuovo testo giusta il n. 31 dell’all. alla L del 18 giu. 2004 sull’unione domestica
+registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+Introdotto dal n. 5 dell’all. alla LF del 20 mar. 2015 (Mantenimento del figlio), in vigore
+dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+Introdotto dal n. I della L del 14 dic. 1990, in vigore dal 1° lug. 1992 (RU 1991 1328;
+FF 1990 I 46).
+Nuovo testo giusta il n. 119 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+
+11
+
+851.1
+
+Assistenza alle persone nel bisogno in Svizzera
+
+3 ...46
 
 Titolo sesto: Disposizioni finali
 Art. 35
@@ -641,27 +672,6 @@ Esecuzione
 
 il governo cantonale è autorizzato ad emanare un ordinamento provvisorio valido
 fino all’entrata in vigore delle prescrizioni cantonali modificate.
-
-40
-41
-42
-43
-
-Nuovo testo giusta il n. 31 dell’all. alla L del 18 giu. 2004 sull’unione domestica
-registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-Introdotto dal n. I della L del 14 dic. 1990, in vigore dal 1° lug. 1992
-(RU 1991 1328; FF 1990 I 46).
-Nuovo testo giusta il n. 119 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-Abrogato dal n. 119 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-
-11
-
-851.1
-
-Assistenza alle persone nel bisogno in Svizzera
-
 Art. 36
 
 Abrogazioni
@@ -669,17 +679,17 @@ Abrogazioni
 Sono abrogati:
 1.
 
-la legge federale del 22 giugno 187544 sulle spese di assistenza a malati e di
+la legge federale del 22 giugno 187547 sulle spese di assistenza a malati e di
 sepoltura a decessi poveri di altri Cantoni;
 
 2.
 
-il concordato del 25 maggio 195945 concernente l’assistenza nel luogo di
+il concordato del 25 maggio 195948 concernente l’assistenza nel luogo di
 domicilio;
 
 3.
 
-la convenzione amministrativa del 17 maggio 196346 concernente gli assistiti
+la convenzione amministrativa del 17 maggio 196349 concernente gli assistiti
 cittadini di più Cantoni.
 
 Art. 37
@@ -699,15 +709,18 @@ Referendum e entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 197947
+Data dell’entrata in vigore: 1° gennaio 197950
 
-44
-45
 46
 47
+48
+49
+50
 
 12
 
+Abrogato dal n. 119 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 [CS 8 697]
 [RU 1961 3 1114, 1962 144 800 1506, 1963 400, 1965 949 1316, 1966 1342]
 [RU 1963 1265, 1964 64 367 724, 1965 16 854 950, 1966 1658]
