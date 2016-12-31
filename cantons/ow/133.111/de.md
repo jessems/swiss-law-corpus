@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "133.111"
 title: "Ausführungsbestimmungen über die Aufgaben und Gliederung der Departemente"
 lang: "de"
-version: "2016-11-01"
-source: "https://www.lexfind.ch/tolv/65689/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/65691/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12718"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ausführungsbestimmungen
 über die Aufgaben und Gliederung der
 Departemente
-vom 4. Juni 2002 (Stand 1. November 2016)
+vom 4. Juni 2002 (Stand 1. Januar 2017)
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 30, 31 und 38 der Organisationsverordnung, Fassung
 vom 2. Dezember 20011),
@@ -251,20 +251,16 @@ Kinder- und Jugendheime (Heimvereinbarung), Behinderteneinrichtungen, Pflegekind
 5. * Kindes- und Erwachsenenschutz mit: fürsorgerischer Unterbringung, internationaler Kindesentführung,
 6.
 Betreuung für Asylsuchende und Flüchtlinge,
-8. * Fachstelle Gesellschaftsfragen mit: Familienförderung, Kinderund Jugendförderung, Gesundheitsförderung, Integration, Fahrende, Gleichstellung von Frau und Mann, Beratungen mit
-Suchtberatung sowie Jugend- und Familienberatung, Ehe- und
-Lebensberatung;
+8. * Fachstelle Gesellschaftsfragen mit: Familienförderung, Kinderund Jugendförderung, Gesundheitsförderung, Integration, Fahrende, Beratungen mit Suchtberatung sowie Jugend- und Familienberatung, Ehe- und Lebensberatung;
 7. * …
 Staatsanwaltschaft (unter Vorbehalt der Aufsicht durch das Obergericht):
 1.
 Strafverfolgung,
+2.
+häusliche Gewalt;
 5
 
 133.111
-2.
-
-häusliche Gewalt;
-
 2
 
 Dem Sicherheits- und Justizdepartement sind zugewiesen: *
@@ -309,17 +305,15 @@ Statistik,
 8. * Grundstückerwerb durch Personen im Ausland,
 9. * Grundbuch und Vermessung,
 10. * GIS-Koordination, Landinformationssystem,
-
+11. * Öffentlicher Verkehr mit: Planung und Umsetzung der Leistungen des öffentlichen Verkehrs (Infrastruktur, Rollmaterial und
+Angebot), Vollzug der kantonalen Aufgaben gemäss Eisenbahngesetz, Konzessionen und kantonale Bewilligungen, Angebotsbestellungen und -vereinbarungen, Fahrplanwesen, Tarifverbund;
 6
 
 133.111
-
 c.
 
 d.
 
-11. * Öffentlicher Verkehr mit: Planung und Umsetzung der Leistungen des öffentlichen Verkehrs (Infrastruktur, Rollmaterial und
-Angebot), Vollzug der kantonalen Aufgaben gemäss Eisenbahngesetz, Konzessionen und kantonale Bewilligungen, Angebotsbestellungen und -vereinbarungen, Fahrplanwesen, Tarifverbund;
 Amt für Arbeit:
 1.
 Arbeitsrecht, Arbeitsmarkt,
@@ -348,21 +342,25 @@ Agrarpolitik,
 2. * Beratung mit: Betriebswirtschaft/Marketing, Tierhaltung, Milchwirtschaft, Alpwirtschaft, Pflanzenbau, Weinbau, Ökologie, Tierund Gewässerschutz in der Landwirtschaft, Bodenschutz in der
 Landwirtschaft, Hauswirtschaft (Beratung im ländlichen Raum),
 3. * Strukturverbesserungen und Fördermassnahmen mit: Finanzhilfen (Beiträge, Investitionskredite, Betriebshilfedarlehen, Umschulungsbeiträge, Wohnungsbau im ländlichen Raum, landwirtschaftliche Betriebsleiterwohnungen im Berggebiet), Absatzförderung, Innovationsbeiträge, Förderung der Tierzucht,
-7
-
-133.111
 4. * …
 5.
 Bodenrecht und Pachtrecht,
 6.
 Allgemeine und ökologische Direktzahlungen mit: Agrardatenerhebung,
+
+7
+
+133.111
 7.
+
+8.
+9.
+
 Umweltschutz mit: Luftreinhaltung, Lärmschutz, Störfallvorsorge, nichtionisierende Strahlen, Abfallbewirtschaftung, Sonderabfälle, wassergefährdende Flüssigkeiten, qualitativer und
 quantitativer Gewässerschutz, Bodenschutz, umweltgefährdende Stoffe, Organismen,
-8.
 Fischerei,
-9.
 Gewässernutzung, Wärmenutzung aus Wasser und Boden.
+
 2
 
 Dem Volkswirtschaftsdepartement ist zugewiesen:
@@ -404,15 +402,16 @@ Kantonsschule, Mittelschulen;
 c. * Amt für Berufsbildung:
 1.
 Lehraufsicht,
-8
-
-133.111
 2.
 berufliche Grundausbildung, Berufsmaturität,
 3.
 berufsorientierte und allgemeine Weiterbildung,
 4.
 Berufs- und Weiterbildungsberatung;
+
+8
+
+133.111
 d. * Amt für Kultur und Sport:
 1.
 Kulturförderung, Kulturpflege, Denkmalpflege, Archäologie,
@@ -459,14 +458,15 @@ Waldentwicklung,
 Waldnutzung und Waldpflege,
 3.
 Strukturverbesserungen,
+4.
+Aus- und Weiterbildung des Forstpersonals, Beratung der
+Waldeigentümer,
+
 9
 
 133.111
-4.
-
-Aus- und Weiterbildung des Forstpersonals, Beratung der
-Waldeigentümer,
 5.
+
 Förderungsmassnahmen (forstliche Beiträge und Investitionskredite),
 6.
 Forstschutz, Vollzug Stoffverordnung, Bodenschutz im Wald,
@@ -577,6 +577,7 @@ seit 1. Februar 2013 (OGS 2012, 69 und 2013, 2)
 seit 1. Januar 2014 (OGS 2013, 28),
 - Nachtrag vom 25. Oktober 2016, in Kraft seit 1. November 2016 (OGS
 2016, 56)
+- Ausführungsbestimmungen über das Konsolidierung- und Aufgabenüberprüfungspaket vom 8. November 2016 (OGS 2016, 64)
 
 13
 
@@ -1551,6 +1552,14 @@ OGS 2016, 56
 
 01.11.2016
 
+eingefügt
+
+OGS 2016, 56
+
+08.11.2016
+
+01.01.2017
+
 Art. 3 Abs. 1,
 b., 8.
 Art. 2 Abs. 1,
@@ -1573,10 +1582,12 @@ Art. 3 Abs. 1,
 b., 8.
 Art. 3 Abs. 1, c.,
 3.
+Art. 3 Abs. 1, f.,
+8.
 
-eingefügt
+geändert
 
-OGS 2016, 56
+OGS 2016, 64
 
 18
 
@@ -2031,6 +2042,8 @@ Art. 3 Abs. 1, f.,
 Art. 3 Abs. 1, f.,
 8.
 Art. 3 Abs. 1, f.,
+8.
+Art. 3 Abs. 1, f.,
 7.
 Art. 3 Abs. 1, g.
 Art. 3 Abs. 2
@@ -2058,8 +2071,6 @@ Art. 4 Abs. 1,
 b., 9.
 Art. 4 Abs. 1,
 b., 10.
-Art. 4 Abs. 1,
-b., 11.
 
 21.09.2004
 
@@ -2108,6 +2119,14 @@ OGS 2010, 96
 geändert
 
 OGS 2012, 69
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 64
 
 26.06.2012
 
@@ -2221,14 +2240,6 @@ eingefügt
 
 OGS 2005, 70
 
-14.12.2010
-
-01.01.2011
-
-eingefügt
-
-OGS 2010, 96
-
 21
 
 133.111
@@ -2243,6 +2254,8 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 4 Abs. 1,
+b., 11.
 Art. 4 Abs. 1, c.,
 3.
 Art. 4 Abs. 1, c.,
@@ -2283,8 +2296,14 @@ b., 5.
 Art. 6 Abs. 1,
 b., 7.
 Art. 6 Abs. 1, c.
-Art. 6 Abs. 1, c.,
-12.
+
+14.12.2010
+
+01.01.2011
+
+eingefügt
+
+OGS 2010, 96
 
 14.12.2010
 
@@ -2443,15 +2462,11 @@ aufgehoben
 OGS 2010, 96
 
 20.10.2009
-20.10.2009
 
-01.12.2009
 01.12.2009
 
 geändert
-aufgehoben
 
-OGS 2009, 48
 OGS 2009, 48
 
 22
@@ -2468,6 +2483,8 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 6 Abs. 1, c.,
+12.
 Art. 6 Abs. 1, c.,
 13.
 Art. 6 Abs. 1, c.,
@@ -2489,6 +2506,14 @@ Art. 6 Abs. 1,
 d., 6.
 Art. 6 Abs. 1,
 d., 7.
+
+20.10.2009
+
+01.12.2009
+
+aufgehoben
+
+OGS 2009, 48
 
 20.10.2009
 
