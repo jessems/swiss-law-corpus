@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "740.1"
 title: "Loi sur l'énergie"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/60286/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/60288/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11405"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur l'énergie (LCEn)
 
 Etat au
 er
-1 janvier 2015
+1 janvier 2017
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'énergie (LEne), du 26 juin 19981);
@@ -537,8 +537,8 @@ l'utilisation du sol
 
 Art. 2915) 1Les bâtiments neufs ou rénovés au bénéfice d'un label de qualité
 énergétique officiel peuvent bénéficier d'un bonus allant jusqu'à 10% de l'indice
-d'utilisation du sol maximal ou de la densité maximale fixés par le règlement
-d'aménagement communal.
+brut d'utilisation du sol maximal ou de l'indice de masse maximal fixés par le
+règlement d'aménagement communal.
 2
 
 Si, en raison de l'isolation thermique, l'épaisseur du mur extérieur et celle du
@@ -620,13 +620,15 @@ d'électricité alimentée aux combustibles fossiles (art. 6 LEne) ou utilisant 
 énergies renouvelables est soumise à autorisation.
 
 15)
+
+er
+
+er
+
+Teneur selon L du 1 novembre 2011 (FO 2011 N°45) avec effet au 1 janvier 2013 et L du
+er
+6 novembre 2012 (FO 2012 N° 46) avec effet au 1 janvier 2017
 16)
-
-er
-
-er
-
-Teneur selon L du 1 novembre 2011 (FO 2011 N°45) avec effet au 1 janvier 2013
 er
 er
 Teneur selon L du 1 novembre 2011 (FO 2011 N° 45) avec effet au 1 janvier 2013
@@ -1216,22 +1218,34 @@ présente loi.
 
 Il fixe la date de son entrée en vigueur.
 
+Loi promulguée par le Conseil d'Etat le 22 août 2001.
+L'entrée en vigueur est fixée avec effet au 1er janvier 2002.
 Disposition transitoire à la modification du 1er novembre 201137)
 L'article 32a est applicable à toutes les procédures qui portent sur la
 construction de centrales thermoélectriques à énergie fossile et qui sont en
 suspens au moment de l'entrée en vigueur de la présente disposition
 transitoire.
+Disposition transitoire à la modification du 6 novembre 201238)
+L'article 29, alinéa 1, de la loi sur l'énergie, du 18 juin 2001, reproduit cidessous dans leur teneur du (jour précédant la date d'entrée en vigueur de la
+loi adaptant la législation cantonale à l'accord intercantonal harmonisant la
+terminologie dans le domaine des constructions (AIHC)) reste applicable
+jusqu'à l'entrée en vigueur de l'adaptation des plans d'affectation communaux.
+Art. 29, al. 1
+1
 
-Loi promulguée par le Conseil d'Etat le 22 août 2001.
-L'entrée en vigueur est fixée avec effet au 1er janvier 2002.
-
+Les bâtiments neufs ou rénovés au bénéfice d'un label de qualité
+énergétique officiel peuvent bénéficier d'un bonus allant jusqu'à 10% de
+l'indice d'utilisation du sol maximal ou de la densité maximale fixés par le
+règlement d'aménagement communal.
 36)
-37)
-
-14
 
 RLN VII 904
 FO 2014 N° 7
+38)
+FO 2012 N° 46
+37)
+
+14
 
 740.1
 TABLE DES MATIERES
