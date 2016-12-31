@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 411.600"
 title: "Ordnung für die Schulen der Gemeinden Bettingen und Riehen"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20411.600/versions/3471/show_as_json"
+version: "2017-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20411.600/versions/3944/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4921"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordnung für die Schulen der Gemeinden Bettingen und Riehen
 
 (Schulordnung)
 
-Vom 25. März 2009 (Stand 1. August 2015)
+Vom 25. März 2009 (Stand 1. Januar 2017)
 
 Der Einwohnerrat Riehen
 
@@ -210,10 +210,10 @@ erlässt, auf Antrag des Gemeinderats und der Sachkommission für Bildung, Sozia
 
 ###### § 23 Altersentlastung
 
-<sup>1</sup> Ab dem Schuljahr, welches der Vollendung des 55. Altersjahres folgt, reduziert sich die Anzahl Lektionen à 45 Minuten bei einem 100%-igen Pensum wie folgt: \*
+<sup>1</sup> Ab dem Schuljahr, welches der Vollendung des 57. Altersjahres folgt, reduziert sich die Anzahl Lektionen à 45 Minuten bei einem 100%-igen Pensum wie folgt: \*
 
-- a) bei Kindergartenlehrpersonen von 32 auf 30 Lektionen;
-- b) bei Lehrpersonen der Primarschule von 28 auf 26 Lektionen.
+- a) \* bei Kindergartenlehrpersonen von 32 auf 30 Lektionen;
+- b) \* bei Lehrpersonen der Primarschule von 28 auf 26 Lektionen.
 
 <sup>2</sup> Teilzeitmitarbeitende haben Anrecht auf eine anteilmässige Pensenreduktion. Sie wird auf ganze Lektionen auf- oder abgerundet.
 
@@ -550,9 +550,11 @@ KB 01.04.2009
 | 30.05.2012 | 09.07.2012 | § 45n | eingefügt | - |
 | 25.09.2013 | 01.01.2014 | § 21 Abs. 1 | geändert | - |
 | 25.09.2013 | 01.01.2014 | § 22 | totalrevidiert | - |
-| 25.09.2013 | 01.01.2014 | § 23 Abs. 1 | eingefügt | - |
+| 25.09.2013 | 01.01.2014 | § 23 Abs. 1, lit. a) | geändert | - |
+| 25.09.2013 | 01.01.2014 | § 23 Abs. 1, lit. b) | geändert | - |
 | 29.04.2015 | 01.08.2015 | § 25 Abs. 1 | geändert | KB 09.05.2015 |
 | 29.04.2015 | 01.08.2015 | § 28a Abs. 1 | geändert | KB 09.05.2015 |
+| 26.10.2016 | 01.01.2017 | § 23 Abs. 1 | geändert | KB 02.11.2016 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -568,7 +570,9 @@ KB 01.04.2009
 | § 10 Abs. 1 | 30.05.2012 | 09.07.2012 | geändert | - |
 | § 21 Abs. 1 | 25.09.2013 | 01.01.2014 | geändert | - |
 | § 22 | 25.09.2013 | 01.01.2014 | totalrevidiert | - |
-| § 23 Abs. 1 | 25.09.2013 | 01.01.2014 | eingefügt | - |
+| § 23 Abs. 1 | 26.10.2016 | 01.01.2017 | geändert | KB 02.11.2016 |
+| § 23 Abs. 1, lit. a) | 25.09.2013 | 01.01.2014 | geändert | - |
+| § 23 Abs. 1, lit. b) | 25.09.2013 | 01.01.2014 | geändert | - |
 | § 25 Abs. 1 | 29.04.2015 | 01.08.2015 | geändert | KB 09.05.2015 |
 | § 27 Abs. 2<sup>bis</sup> | 30.05.2012 | 09.07.2012 | eingefügt | - |
 | § 27 Abs. 4 | 30.05.2012 | 09.07.2012 | geändert | - |
