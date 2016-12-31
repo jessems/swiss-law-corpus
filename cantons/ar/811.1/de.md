@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "811.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2016-09-23"
-source: "https://ar.clex.ch/api/de/texts_of_law/811.1/versions/1608/show_as_json"
+version: "2017-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/811.1/versions/1609/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2536"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesundheitsgesetz
 
-vom 25.11.2007 (Stand 23.09.2016)
+vom 25.11.2007 (Stand 01.01.2017)
 
 Die Stimmberechtigten von Appenzell Ausserrhoden,
 
@@ -84,7 +84,7 @@ beschliessen:
 
 <sup>3</sup> Sie können die Aufgaben selber lösen, sich zusammenschliessen, gemeinsame Organe schaffen oder Aufträge an Dritte erteilen.
 
-<sup>4</sup> Die Gemeinden regeln die Finanzierung der Alters- und Pflegeheime, der spitalexternen Kranken- und Gesundheitspflege und des Bestattungswesens.
+<sup>4</sup> Die Gemeinden regeln im Rahmen der Vorgaben des übergeordneten Rechts die Finanzierung der Alters- und Pflegeheime, der spitalexternen Kranken- und Gesundheitspflege und des Bestattungswesens. \*
 
 # (3.) III. Gesundheitsbehörden
 
@@ -112,7 +112,8 @@ beschliessen:
 - f) \* …
 - g) bezeichnet Amtsärztinnen oder Amtsärzte;
 - h) kann im Rahmen der Aufgaben des Kantons Organisations- und Qualitätsvorschriften erlassen oder entsprechende Verbandsrichtlinien verbindlich erklären.
-- i) \* legt nach Massgabe des Bundesgesetzes über die Krankenversicherung[^5] den für die Kantonseinwohnerinnen und -einwohner geltenden kantonalen Anteil zur Abgeltung der stationären Leistungen fest.
+- i) \* legt nach Massgabe des Bundesgesetzes über die Krankenversicherung[^5] den für die Kantonseinwohnerinnen und -einwohner geltenden kantonalen Anteil zur Abgeltung der stationären Leistungen und der Leistungen in der Akut- und Übergangspflege fest;
+- j) \* bestimmt die Vorgaben für die Finanzierung der spitalexternen Kranken- und Gesundheitspflege.
 
 ###### Art. 8 Departement Gesundheit und Soziales
 
@@ -126,7 +127,7 @@ beschliessen:
 - d) \* die Aufsicht über die Spitäler und ähnliche Institutionen;
 - e) die Aufsicht und Beratung im Bereich der Alters- und Pflegeheime und der spitalexternen Kranken- und Gesundheitspflege;
 - e<sup>bis</sup>) \* die Aufsicht über die Gesundheitsfachpersonen und die übrigen Institutionen des Gesundheitswesens;
-- f) die Bezeichnung der Praxen und Spitäler, die zu Schwangerschaftsabbrüchen im Sinn des Schweizerischen Strafgesetzbuches[^6] berechtigt sind.
+- f) \* die Bezeichnung der Praxen und Spitäler, die zu Schwangerschaftsabbrüchen im Sinn des Schweizerischen Strafgesetzbuches[^6] berechtigt sind.
 
 <sup>3</sup> Im Bereich der stationären Versorgung durch Spitäler und ähnliche Institutionen des Gesundheitswesens obliegt dem Departement zudem: \*
 
@@ -427,7 +428,7 @@ beschliessen:
 
 <sup>2</sup> Die Gesundheitsfachperson kann durch die Patientin oder den Patienten oder durch das Departement Gesundheit und Soziales von ihrer Schweigepflicht entbunden werden.
 
-<sup>3</sup> Vorbehalten bleiben die gesetzlichen Bestimmungen über die Auskunftspflicht gegenüber Behörden oder die Pflicht zur Aussage vor Gericht sowie das Berufsgeheimnis in der medizinischen Forschung nach Art. 321<sup>bis</sup> Abs. 2 des Schweizerischen Strafgesetzbuches[^13].
+<sup>3</sup> Vorbehalten bleiben die gesetzlichen Bestimmungen über die Auskunftspflicht gegenüber Behörden oder die Pflicht zur Aussage vor Gericht sowie das Berufsgeheimnis in der medizinischen Forschung nach Art. 321<sup>bis</sup> Abs. 2 des Schweizerischen Strafgesetzbuches[^13]. \*
 
 ###### Art. 42 Notfall-, Präsenz- und Bereitschaftsdienst
 
@@ -896,7 +897,12 @@ Lf. Nr. / Abl. 1037
 | 20.02.2012 | 01.01.2013 | Art. 32 Abs. 2 | geändert | 1206 / 2012, S. 246 |
 | 16.06.2014 | 01.01.2015 | Art. 3 Abs. 3 | aufgehoben | 1266 / 2014, S. 688 |
 | 16.06.2014 | 01.01.2015 | Art. 4 Abs. 1, i) | geändert | 1266 / 2014, S. 688 |
+| 13.06.2016 | 01.01.2017 | Art. 1 Abs. 2<sup>bis</sup> | geändert | 1310 / 2016, S. 833 |
+| 13.06.2016 | 01.01.2017 | Art. 5 Abs. 4 | geändert | 1310 / 2016, S. 833 |
 | 13.06.2016 | 23.09.2016 | Art. 7 Abs. 1, e) | geändert | 1311 / 2016, S. 836 |
+| 13.06.2016 | 01.01.2017 | Art. 7 Abs. 1, i) | geändert | 1310 / 2016, S. 833 |
+| 13.06.2016 | 01.01.2017 | Art. 7 Abs. 1, j) | eingefügt | 1310 / 2016, S. 833 |
+| 13.06.2016 | 01.01.2017 | Art. 8 Abs. 2, f) | geändert | 1310 / 2016, S. 833 |
 | 13.06.2016 | 23.09.2016 | Art. 10 | Titel geändert | 1311 / 2016, S. 836 |
 | 13.06.2016 | 23.09.2016 | Art. 10 Abs. 1 | geändert | 1311 / 2016, S. 836 |
 | 13.06.2016 | 23.09.2016 | Art. 10 Abs. 2, a) | geändert | 1311 / 2016, S. 836 |
@@ -906,10 +912,12 @@ Lf. Nr. / Abl. 1037
 | 13.06.2016 | 23.09.2016 | Art. 10 Abs. 4 | geändert | 1311 / 2016, S. 836 |
 | 13.06.2016 | 23.09.2016 | Art. 10 Abs. 5 | geändert | 1311 / 2016, S. 836 |
 | 13.06.2016 | 23.09.2016 | Art. 10a | eingefügt | 1311 / 2016, S. 836 |
+| 13.06.2016 | 01.01.2017 | Art. 23 Abs. 5 | geändert | 1310 / 2016, S. 833 |
 | 13.06.2016 | 23.09.2016 | Art. 28 Abs. 1 | geändert | 1311 / 2016, S. 836 |
 | 13.06.2016 | 23.09.2016 | Art. 32 Abs. 2 | geändert | 1311 / 2016, S. 836 |
 | 13.06.2016 | 23.09.2016 | Art. 33 Abs. 1 | aufgehoben | 1311 / 2016, S. 836 |
 | 13.06.2016 | 23.09.2016 | Art. 33 Abs. 2 | aufgehoben | 1311 / 2016, S. 836 |
+| 13.06.2016 | 01.01.2017 | Art. 41 Abs. 3 | geändert | 1310 / 2016, S. 833 |
 | 13.06.2016 | 23.09.2016 | Art. 66b Abs. 3 | geändert | 1311 / 2016, S. 836 |
 
 # Änderungstabelle - Nach Artikel
@@ -918,11 +926,13 @@ Lf. Nr. / Abl. 1037
 |---|---|---|---|---|
 | Erlass | 25.11.2007 | 01.01.2008 | Erstfassung | 1037 |
 | Art. 1 Abs. 2<sup>bis</sup> | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 1 Abs. 2<sup>bis</sup> | 13.06.2016 | 01.01.2017 | geändert | 1310 / 2016, S. 833 |
 | Art. 3 Abs. 3 | 16.06.2014 | 01.01.2015 | aufgehoben | 1266 / 2014, S. 688 |
 | Art. 4 Abs. 1, a<sup>bis</sup>) | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
 | Art. 4 Abs. 1, h) | 19.09.2011 | 01.01.2012 | aufgehoben | 1199 / 2011, S. 1104 |
 | Art. 4 Abs. 1, h<sup>bis</sup>) | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
 | Art. 4 Abs. 1, i) | 16.06.2014 | 01.01.2015 | geändert | 1266 / 2014, S. 688 |
+| Art. 5 Abs. 4 | 13.06.2016 | 01.01.2017 | geändert | 1310 / 2016, S. 833 |
 | Art. 6 Abs. 1, b) | 19.09.2011 | 01.01.2012 | aufgehoben | 1199 / 2011, S. 1104 |
 | Art. 6 Abs. 1, c) | 19.09.2011 | 01.01.2012 | aufgehoben | 1199 / 2011, S. 1104 |
 | Art. 6 Abs. 1, d) | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
@@ -936,8 +946,11 @@ Lf. Nr. / Abl. 1037
 | Art. 7 Abs. 1, e) | 13.06.2016 | 23.09.2016 | geändert | 1311 / 2016, S. 836 |
 | Art. 7 Abs. 1, f) | 19.09.2011 | 01.01.2012 | aufgehoben | 1199 / 2011, S. 1104 |
 | Art. 7 Abs. 1, i) | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 7 Abs. 1, i) | 13.06.2016 | 01.01.2017 | geändert | 1310 / 2016, S. 833 |
+| Art. 7 Abs. 1, j) | 13.06.2016 | 01.01.2017 | eingefügt | 1310 / 2016, S. 833 |
 | Art. 8 Abs. 2, d) | 19.09.2011 | 01.01.2012 | geändert | 1198 / 2011, S. 1091 |
 | Art. 8 Abs. 2, e<sup>bis</sup>) | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 8 Abs. 2, f) | 13.06.2016 | 01.01.2017 | geändert | 1310 / 2016, S. 833 |
 | Art. 8 Abs. 3 | 19.09.2011 | 01.01.2012 | geändert | 1198 / 2011, S. 1091 |
 | Art. 8 Abs. 3, a) | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
 | Art. 8 Abs. 3, b) | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
@@ -959,6 +972,7 @@ Lf. Nr. / Abl. 1037
 | Art. 12 Abs. 3 | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
 | Art. 23 | 19.09.2011 | 01.01.2012 | Titel geändert | 1198 / 2011, S. 1091 |
 | Art. 23 Abs. 5 | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 23 Abs. 5 | 13.06.2016 | 01.01.2017 | geändert | 1310 / 2016, S. 833 |
 | Art. 24 Abs. 1 | 20.02.2012 | 01.01.2013 | geändert | 1206 / 2012, S. 246 |
 | Art. 25 Abs. 1 | 19.09.2011 | 01.01.2012 | geändert | 1198 / 2011, S. 1091 |
 | Art. 25 Abs. 2 | 19.09.2011 | 01.01.2012 | geändert | 1198 / 2011, S. 1091 |
@@ -992,6 +1006,7 @@ Lf. Nr. / Abl. 1037
 | Art. 33 Abs. 1 | 13.06.2016 | 23.09.2016 | aufgehoben | 1311 / 2016, S. 836 |
 | Art. 33 Abs. 2 | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
 | Art. 33 Abs. 2 | 13.06.2016 | 23.09.2016 | aufgehoben | 1311 / 2016, S. 836 |
+| Art. 41 Abs. 3 | 13.06.2016 | 01.01.2017 | geändert | 1310 / 2016, S. 833 |
 | Art. 51 | 19.09.2011 | 01.01.2012 | Titel geändert | 1198 / 2011, S. 1091 |
 | Art. 51 Abs. 2 | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
 | Titel 10. | 19.09.2011 | 01.01.2012 | geändert | 1198 / 2011, S. 1091 |
@@ -1021,14 +1036,14 @@ Lf. Nr. / Abl. 1037
 [^3]: Vgl. Art. 48 KV
 [^4]: Vgl. Art. 87 Abs. 3 und 2 KV
 [^5]: KVG (SR 832.10)
-[^6]: Art. 119 StGB (SR 311.0)
+[^6]: Art. 119 des Schweizerischen Strafgesetzbuches (SR 311.0)
 [^7]: KVG (SR 832.10)
 [^8]: bGS 146.1
-[^9]: DGS (SR 235.1)
+[^9]: DSG (SR 235.1)
 [^10]: Strafprozessordnung (StPO; SR 312.0)
 [^11]: SR 810.21
 [^12]: Art. 13 Abs. 2 lit. i Transplantationsgesetz (SR 810.21)
-[^13]: StGB (SR 311.0)
+[^13]: SR 311.0
 [^14]: Vgl. Art. 46 Abs. 2
 [^15]: KVG (SR 832.10)
 [^16]: HMG (SR 812.21)
