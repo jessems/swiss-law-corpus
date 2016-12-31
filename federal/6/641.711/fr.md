@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Ordonnance du 30 novembre 2012 sur la réduction des émissions de CO<sub>2</sub> (Ordonnance sur le CO<sub>2</sub>)"
 lang: "fr"
-version: "2016-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20160801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20160801-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur la réduction des émissions de CO2
 641.711
 
 (Ordonnance sur le CO2)
-du 30 novembre 2012 (Etat le 1er août 2016)
+du 30 novembre 2012 (Etat le 1er janvier 2017)
 
 Le Conseil fédéral suisse,
 vu la loi du 23 décembre 2011 sur le CO2 (loi sur le CO2)1,
@@ -5426,25 +5426,33 @@ oxyde d’éthylène et glycols d’éthylène
 
 O sur le CO2
 
-Annexe 10
+Annexe 10156
 (art. 86, al. 1, et 89, al. 2)
 
 Carburants dont les émissions de CO2 doivent être compensées
 No du tarif
-des douanes156
+des douanes157
+
+Désignation de
+la marchandise
+
+Facteur d’émission
+Facteur d’émission
+en t de CO2/1000 kg en t de CO2/TJ
+
+Facteur d’émission
+en t de CO2/m3
 
 2710.1211
 
-Désignation de la
-marchandise
+Essence et ses fractions, sans l’essence
+pour avions
 
-Facteur d’émission
-en t CO2/1000 kg
+3,15
 
-Essence et ses
-3,14
-fractions, sans
-l’essence pour avions
+73,80
+
+2,32
 
 ex 2710.1211
 
@@ -5452,12 +5460,20 @@ Essence pour avions
 
 3,17
 
+72,50
+
+2,27
+
 2710.1911
 
-Pétrole, y. c.
-pétrole pour avions
+Pétrole, y. c. pétrole
+pour avions
 
-3,15
+3,14
+
+72,80
+
+2,51
 
 2710.1912
 
@@ -5465,113 +5481,95 @@ Huile diesel
 
 3,15
 
+73,30
+
+2,62
+
 2711.1110
 
 Gaz naturel liquéfié
 
-2,56
+2,58
+
+56,4
+
+1,16
 
 2711.2110
 
 Gaz naturel à l’état
 gazeux
 
-2,56
+2,58
 
-GPL
-(butane, propane)
-
-3,01
-
-ex 2711
-
-*
-**
-***
-
-à 15 °C
-à –161.5 °C
-à 0 °C, 1 bar
-
-156
-
-RS 632.10, annexe
-
-Facteur d’émission
-en t CO2/TJ
-
-Facteur d’émission
-en t CO2/m3
-
-73,90
-
-2,34
-
-72,50
-
-2,27
-
-73,20
-
-2,52
-
-73,60
-
-2,63
-
-55,0
-
-1,15
-
-55,0
+56,4
 
 0,002
+
+GPL (butane,
+propane)
+
+3,01
 
 65,50
 
 1,63
 
+ex 2711
+
 pour un pouvoir
 calorifique (PCl)
-de 42,5 MJ/kg
+de 42,6 MJ/kg
 pour un pouvoir
 calorifique (PCl)
 de 43,7 MJ/kg
 pour un pouvoir
 calorifique (PCl)
+de 43,2 MJ/kg
+pour un pouvoir
+calorifique (PCl)
 de 43,0 MJ/kg
 pour un pouvoir
 calorifique (PCl)
-de 42,8 MJ/kg
+de 45,7 MJ/kg
 pour un pouvoir
 calorifique (PCl)
-de 46,5 MJ/kg
-pour un pouvoir
-calorifique (PCl)
-de 46,5 MJ/kg
+de 45,7 MJ/kg
 pour un pouvoir
 calorifique (PCl)
 de 46,0 MJ/kg
 
-pour une
-densité*de 744
-kg/m3
-pour une densité*de 715 kg/m3
+pour une densité*
+de 737 kg/m3
 
 pour une densité*
-de 800 kg/m3
+de 715 kg/m3
 
 pour une densité*
-de 835 kg/m3
+de 799 kg/m3
+
+pour une densité*
+de 830 kg/m3
 
 pour une densité**
 de 451 kg/m3
 
 pour une densité***
-de 0,793 kg/m3
+de 0.795 kg/m3
 
 pour une densité*
 de 540 kg/m3
+
+*
+à 15 °C
+** à –161,5 °C
+*** à 0 °C, 1 bar
+
+156
+
+Nouvelle teneur selon le ch. II de l’O du 22 juin 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 2473).
+157 RS 632.10, annexe
 
 77
 
@@ -5579,13 +5577,13 @@ de 540 kg/m3
 
 Impôts
 
-Annexe 11157
+Annexe 11158
 (art. 94, al. 2)
 
 Tarif de la taxe sur le CO2 appliquée aux combustibles:
 84 francs par tonne de CO2
 No du tarif
-des douanes158
+des douanes159
 
 Désignation de la marchandise
 
@@ -5636,7 +5634,7 @@ par 1000 l
 1991
 1992
 
-157
+158
 
 Huiles de pétrole ou de minéraux bitumineux, autres que les
 huiles brutes; préparations non dénommées ni comprises
@@ -5668,7 +5666,7 @@ autres que les déchets d’huiles:
 
 Nouvelle teneur selon le ch. II de l’O du DETEC du 24 sept. 2015, en vigueur depuis le
 1er janv. 2016 (RO 2015 3939).
-158 RS 632.10, annexe
+159 RS 632.10, annexe
 
 78
 
