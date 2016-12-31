@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.141.1"
 title: "Direktionsverordnung über die Delegation von Befugnissen der Polizei- und Militärdirektion"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/132970/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/132974/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23690"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Direktionsverordnung
 über die Delegation von Befugnissen der Polizei- und Militärdirektion
 (DelDV POM)
-vom 28.02.2011 (Stand 01.08.2016)
+vom 28.02.2011 (Stand 01.01.2017)
 
 Die Polizei- und Militärdirektion des Kantons Bern,
 gestützt auf Artikel 19 Absatz 2 des Personalgesetzes vom 16. September
@@ -78,14 +78,16 @@ Art. 4
 2. Sonderfälle
 2.1 Amt für Justizvollzug *
 1
-Die Vorsteherin oder der Vorsteher des Amts für Justizvollzug (AJV) ist zuständig für die Anstellung ihrer oder seiner Stellvertreterin bzw. ihres oder sei nes Stellvertreters, der Stabschefin oder des Stabschefs, der Vorsteherinnen
-und Vorsteher der Abteilungen, der Vollzuganstalten, der Jugendheime, der
-Gefängnisregionen, der Bewachungsstation und des Transportdienstes. Die
-Vorsteherinnen und Vorsteher dieser Gliederungseinheiten sind zuständig für
-die Anstellung ihrer Mitarbeiterinnen und Mitarbeiter. *
+Die Vorsteherin oder der Vorsteher des Amts für Justizvollzug (AJV) ist zuständig für die Ernennung ihrer oder seiner Stellvertreterin bzw. ihres oder seines Stellvertreters und für die Anstellung der Geschäftsleitungsmitglieder. *
+1a
+
+Die Chefinnen und Chefs der Geschäftsfelder sind zuständig für die Anstellung der Chefinnen und Chefs der Geschäftsbereiche. Diese Anstellungen werden vorgängig durch die Vorsteherin oder den Vorsteher des AJV genehmigt. *
+1b
+
+Die Chefinnen und Chefs der Geschäftsbereiche sind zuständig für die Anstellung ihrer Mitarbeiterinnen und Mitarbeiter. *
 2
 
-Im Verhinderungsfall kommt die Befugnis nach Absatz 1 den Stellvertreterinnen und Stellvertretern zu.
+Im Verhinderungsfall kommen die Befugnisse den jeweiligen Stellvertreterinnen und Stellvertretern zu. *
 Art. 5
 2.2 Strassenverkehrs- und Schifffahrtsamt *
 1
@@ -98,18 +100,18 @@ den Linienvorgesetzten der betroffenen Abteilungen.
 2
 
 Die Kündigung von Anstellungsverhältnissen erfolgt durch die Amtsvorsteherin oder den Amtsvorsteher. Im Verhinderungsfall kommt die Befugnis der Stellvertreterin oder dem Stellvertreter zu.
+
+3
+
+152.221.141.1
+
 Art. 6
 2.3 Kantonspolizei *
 1
 Die Polizeikommandantin oder der Polizeikommandant ist zuständig für die
 Anstellungen für die Stellen der Kaderstufen 3 und 4. Die Chefin oder der Chef
 der Abteilung Ressourcen und Dienstleistungen ist zuständig für die Anstellung
-der übrigen Mitarbeiterinnen und Mitarbeiter. *
-
-3
-
-152.221.141.1
-
+der übrigen Mitarbeiterinnen und Mitarbeiter. Sie oder er kann diese Kompetenz ganz oder teilweise an die Chefin oder den Chef Personaldienst übertragen. *
 2
 
 Im Verhinderungsfalle kommt die Befugnis nach Absatz 1 den Stellvertreterinnen oder Stellvertretern zu.
@@ -134,19 +136,14 @@ PV),
 e
 Bewilligung zur dienstlichen Benützung von privaten Motorfahrzeugen
 (Art. 113 Abs. 1 PV),
-f
-Anordnung von Pikettdienst (Art. 118 PV),
+f * Anordnung von Pikettdienst (Art. 84a ff. PV),
 g
 Anordnung einer Abweichung vom ordentlichen Arbeitszeitrahmen (Art.
 125 PV), vom Jahresarbeitszeitmodell (Art. 128 Abs. 1 und 2 und Art. 129
 PV) und Treffen von speziellen Regelungen gemäss Art. 126 Abs. 3 PV)
 h
 Bewilligung von bezahltem Kurzurlaub (Art. 156 Abs. 1 und 4 PV),
-i
-Bewilligung von unbezahltem Urlaub bis zu einem Monat (Art. 157 Abs. 1
-PV) sowie Bewilligung von länger dauerndem unbezahltem Urlaub, sofern
-keine Beiträge des Kantons an die Versicherungen zu leisten sind (Art.
-157 Abs. 2 PV),
+i * Bewilligung von unbezahltem Urlaub (Art. 157 Abs. 1 PV),
 k
 Bewilligung von Urlaub für den Besuch von externen Weiterbildungsveranstaltungen (Art. 175 Abs. 2 Bst. a und b PV),
 l
@@ -172,9 +169,20 @@ Abteilungsleiterinnen und Abteilungsleiter erteilt.
 
 Die personalrechtlichen Bewilligungen gemäss Absatz 1 Buchstaben c, e und
 h werden im Amt für Bevölkerungsschutz, Sport und Militär (BSM) durch die
-Abteilungsleiterinnen und Abteilungsleiter erteilt. Dasselbe gilt für die Bewilligungen gemäss Absatz 1 Buchstabe g, soweit nicht Abweichungen vom
-Jahresarbeitszeitmodell betreffend, sowie Absatz 1 Buchstabe k, soweit die
-Weiterbildungen nicht nach Artikel 176 ff. PV reverspflichtig sind. *
+Abteilungsleiterinnen und Abteilungsleiter sowie die Leiterin oder den Leiter der
+Geschäftsstelle in La Neuveville erteilt. Dasselbe gilt für die Bewilligungen gemäss Absatz 1 Buchstabe g, soweit nicht Abweichungen vom Jahresarbeitszeitmodell betreffend, sowie Absatz 1 Buchstabe k, soweit die Weiterbildungen
+nicht nach Artikel 176 ff. PV reverspflichtig sind. *
+5
+
+Die personalrechtlichen Bewilligungen gemäss Absatz 1 Buchstaben b, c, i
+und k werden bei der Kantonspolizei durch den oder die Chefin oder den Chef
+Personaldienst erteilt. Im Verhinderungsfall kommt die Befugnis der jeweiligen
+Stellvertreterin oder dem jeweiligen Stellvertreter zu. *
+6
+
+Die personalrechtlichen Bewilligungen gemäss Absatz 1 Buchstaben d, e und
+g werden bei der Kantonspolizei in Absprache mit dem Personaldienst durch
+die Abteilungsleiterinnen und Abteilungsleiter der Kaderstufe 4 erteilt. Diejenigen nach Buchstabe h durch die jeweiligen Vorgesetzten. *
 
 3 Ausgabenbefugnisse
 Art. 8
@@ -201,21 +209,24 @@ neue einmalige Ausgaben bis 200'000 Franken,
 neue wiederkehrende Ausgaben bis 100'000 Franken,
 gebundene einmalige Ausgaben bis 500'000 Franken,
 gebundene wiederkehrende Ausgaben bis 200'000 Franken.
-2
-Im Verhinderungsfalle erstrecken sich diese Ausgabenbefugnisse auf die jeweiligen Stellvertreterinnen und Stellvertreter.
 
 5
 
 152.221.141.1
 
+2
+
+Im Verhinderungsfalle erstrecken sich diese Ausgabenbefugnisse auf die jeweiligen Stellvertreterinnen und Stellvertreter.
 Art. 10
 
 Untergeordnete Gliederungseinheiten
 1. Bereich AJV *
 1
-Die Ausgabenbefugnisse der Amtsvorsteherin oder des Amtsvorstehers des
-AJV werden vollumfänglich an die Stabschefin oder den Stabschef, die Vorsteherinnen und Vorsteher der Abteilungen, der Vollzugsanstalten, der Gefängnisregionen, der Bewachungsstation und des Transportdienstes delegiert, soweit
-sie ihre Gliederungseinheiten betreffen. *
+Die Ausgabenbefugnisse der Vorsteherin oder des Vorstehers des AJV werden gemäss Anhang 1 an die darin bezeichneten Stellen delegiert. *
+1a
+
+Das nächst höhere finanzkompetente Organ des AJV und das Geschäftsfeld
+Ressourcen sind in jedem Falle zu informieren. *
 2
 
 Im Verhinderungsfalle erstrecken sich diese Ausgabenbefugnisse auf die jeweiligen Stellvertreterinnen und Stellvertreter.
@@ -236,21 +247,22 @@ Art. 12
 3. Bereich BSM
 1
 Die Ausgabenbefugnisse der Amtsvorsteherin oder des Amtsvorstehers des
-BSM werden bis zu 10'000 Franken an die Stabschefin oder den Stabschef sowie die Vorsteherinnen und Vorsteher der Abteilungen delegiert, soweit sie ihre
-Gliederungseinheiten betreffen.
+BSM werden bis zu 10'000 Franken an die Stabschefin oder den Stabschef sowie die Vorsteherinnen und Vorsteher der Abteilungen sowie die Leiterin oder
+den Leiter der Geschäftsstelle in La Neuveville delegiert, soweit die Ausgaben
+ihre Gliederungseinheiten betreffen. *
 2
 
 Im Verhinderungsfalle erstrecken sich diese Ausgabenbefugnisse auf die jeweiligen Stellvertreterinnen oder Stellvertreter.
-Art. 13
-4. Bereich Kantonspolizei
-1
-Die Ausgabenbefugnisse der Polizeikommandantin oder des Polizeikommandanten werden gemäss Anhang (Finanzkompetenzen der Kantonspolizei) an
-die darin bezeichneten Stellen delegiert. *
 
 152.221.141.1
 
 6
 
+Art. 13
+4. Bereich Kantonspolizei
+1
+Die Ausgabenbefugnisse der Polizeikommandantin oder des Polizeikommandanten werden gemäss Anhang 2 (Finanzkompetenzen der Kantonspolizei) an
+die darin bezeichneten Stellen delegiert. *
 2
 
 Im Verhinderungsfalle erstrecken sich diese Ausgabenbefugnisse auf die jeweiligen Stellvertreterinnen oder Stellvertreter.
@@ -271,10 +283,9 @@ Art. 14
 Vorbehalt der Lotteriegesetzgebung
 1
 Allfällige abweichende Finanzkompetenzen gemäss der Lotteriegesetzgebung bleiben vorbehalten.
-Art. 15
-Mehrjährige Verpflichtungskredite
-1
-Die Bewilligung von mehrjährigen Verpflichtungskrediten richtet sich nach Artikel 152 FLV.
+Art. 15 *
+
+…
 
 4 Sonstige Entscheid- und Verfügungsbefugnisse oder
 -zuständigkeiten
@@ -283,15 +294,15 @@ Grundsatz
 1
 Die Entscheid- und Verfügungszuständigkeiten innerhalb der Ämter und der
 Kantonspolizei richten sich in erster Linie nach den bestehenden
-spezialgesetzlichen Regelungen, so namentlich in den Bereichen des Ausländer- und Asylrechts, des Zivilstandswesens, des Bürgerrechts sowie des Strafund Massnahmenvollzugs.
-2
-
-Soweit weder diese noch die nachfolgenden Bestimmungen spezielle Vorschriften enthalten, ist jeweils das betroffene Amt oder die Kantonspolizei zuständig.
+spezialgesetzlichen Regelungen, so namentlich in den Bereichen des Ausländer- und Asylrechts, des Zivilstandswesens, des Bürgerrechts sowie des Justizvollzugs. *
 
 7
 
 152.221.141.1
 
+2
+
+Soweit weder diese noch die nachfolgenden Bestimmungen spezielle Vorschriften enthalten, ist jeweils das betroffene Amt oder die Kantonspolizei zuständig.
 Art. 17
 Direktion und Generalsekretariat
 1
@@ -326,12 +337,12 @@ in den übrigen Fällen der Stab/Rechtsdienst.
 Art. 19
 Kantonspolizei
 1
-Wo in der Spezialgesetzgebung die Kantonspolizei als entscheid- und verfügungszuständig bezeichnet wird, wird diese Zuständigkeit von der Polizeikommandantin, dem Polizeikommandanten, der stellvertretenden Polizeikommandantin oder dem stellvertretenden Polizeikommandanten wahrgenommen. Vorbehalten bleiben spezielle Zuständigkeiten im gerichtspolizeilichen Bereich gemäss der Schweizerischen Strafprozess-ordnung vom 5. Oktober 2007
-(StPO)1) sowie die nachfolgend aufgelisteten Fälle: *
+Wo in der Spezialgesetzgebung die Kantonspolizei als entscheid- und verfügungszuständig bezeichnet wird, wird diese Zuständigkeit von der Polizeikommandantin, dem Polizeikommandanten, der stellvertretenden Polizeikommandantin oder dem stellvertretenden Polizeikommandanten wahrgenommen. Vorbehalten bleiben spezielle Zuständigkeiten im gerichtspolizeilichen Bereich gemäss der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (StPO) 1)
+sowie die nachfolgend aufgelisteten Fälle: *
 a*
 
-b
-c
+b*
+c*
 
 d*
 e*
@@ -345,20 +356,18 @@ f*
 5)
 6)
 
-Einziehung und Beschlagnahme von Waffen sowie Rückführung der beschlagnahmten Waffen (Art. 1 und 3 der Verordnung vom 15. Dezember
+Einziehung und Beschlagnahme von Waffen sowie Rückführung der beschlagnahmten Waffen (Art. 1 bis 3 der Verordnung vom 15. Dezember
 2004 über den Vollzug des eidgenössischen Waffenrechts [Kantonale
-Waffenverordnung, KWV2)]: Mitarbeiterin oder Mitarbeiter des Fachbereichs Waffen, Sprengstoff und Gewerbe (WSG), Kriminalabteilung;
-Erteilung eines Waffenscheins; (Art. 1 und 2 KWV): Mitarbeiterin oder Mitarbeiter des Fachbereichs WSG, Kriminalabteilung;
-Erteilung von Erwerbsscheinen für Sprengmittel (Art. 3 der Verordnung
-vom 15. Dezember 2004 zum Bundesgesetz über explosionsgefährliche
-Stoffe [Kantonale Sprengstoffverordnung, KSprstV3)]: Mitarbeiterin oder
-Mitarbeiter des Fachbereichs WSG, Kriminalabteilung;
+Waffenverordnung, KWV]2): Mitarbeiterin oder Mitarbeiter des Fachbereichs Waffen, Sprengstoff und Gewerbe (WSG), Kriminalabteilung,
+Erteilung und Entzug eines Waffenscheins (Art. 1 und 2 KWV): Mitarbeiterin oder Mitarbeiter des Fachbereichs WSG, Kriminalabteilung,
+Erteilung und Entzug von Erwerbsscheinen für Sprengmittel (Art. 1 und 3
+der Verordnung vom 15. Dezember 2004 zum Bundesgesetz über explosionsgefährliche Stoffe [Kantonale Sprengstoffverordnung, KSprstV 3)]: Mitarbeiterin oder Mitarbeiter des Fachbereichs WSG, Kriminalabteilung,
 Sicherstellung von Fahrzeugen (Art. 7 Strassenverkehrsverordnung vom
 20. Oktober 2004 [StrVV4)]: Chefin oder Chef des Fachbereichs Verkehr
-der Abteilung Verkehr, Umwelt und Prävention;
-Sicherstellung von anderen Gegenständen; (Art 40 des Polizeigesetzes
-vom 8. Juni 1997, PolG 5)): alle Mitarbeiterinnen und Mitarbeiter der Regionalpolizeien, der Kriminalabteilung und der Abteilung Verkehr, Umwelt und
-Prävention;
+der Abteilung Verkehr, Umwelt und Prävention,
+Sicherstellung von anderen Gegenständen (Art. 40 des Polizeigesetzes
+vom 8. Juni 1997 [PolG5)]): alle Mitarbeiterinnen und Mitarbeiter der Regionalpolizeien, der Kriminalabteilung und der Abteilung Verkehr, Umwelt
+und Prävention,
 Bewilligungen gemäss Artikel 67 der eidgenössischen Signalisationsverordnung vom 5. September 1979 (SSV 6)): Chefin oder Chef des Fachbereichs Verkehr der Abteilung Verkehr, Umwelt und Prävention.
 
 SR 312.0
@@ -375,9 +384,8 @@ SR 741.21
 2
 
 In den nachfolgenden Fällen wird die Verfügungszuständigkeit der betreffenden Abteilung der Kantonspolizei übertragen, wobei die Polizeikommandantin
-oder der Polizeikommandant im von der Polizei- und Militärdirektorin oder dem
-Polizei- und Militärdirektor genehmigten Reglement der Kantonspolizei festlegt,
-welche Mitarbeiterinnen und Mitarbeiter mit Polizeifunktion innerhalb der jeweiligen Abteilung zur Unterzeichnung ermächtigt sind:
+oder der Polizeikommandant in einem Dienstbefehl festlegt, welche Mitarbeiterinnen und Mitarbeiter mit Polizeifunktion innerhalb der jeweiligen Abteilung zur
+Unterzeichnung ermächtigt sind: *
 a
 b
 
@@ -400,7 +408,8 @@ Art. 20
 BSM
 1
 Wo in der Spezialgesetzgebung das BSM oder die zuständige kantonale Mili tärbehörde als entscheid- und verfügungszuständig bezeichnet wird, wird diese
-Zuständigkeit der betroffenen Abteilung übertragen, unter Vorbehalt des Bereichs Wehrpflichtersatz, in dem Entscheide und Verfügungen auf Stufe Fachbereich ergehen.
+Zuständigkeit grundsätzlich der betroffenen Abteilung übertragen. Im Bereich
+Wehrpflichtersatz wird die Befugnis zum Erlass von Entscheiden und Verfügungen auf Stufe Fachbereich delegiert. Die Kreiskommandantin oder der Kreiskommandant bzw. deren oder dessen Stellvertretung sind berechtigt, Entscheide und Verfügungen in ihrem Zuständigkeitsbereich und im Bereich der Disziplinarstrafen zu erlassen. *
 2
 
 Zuständig für Vernehmlassungen in Beschwerdeverfahren ist das Amt, unter
@@ -408,10 +417,7 @@ Vorbehalt des Bereichs Wehrpflichtersatz, in dem der Fachbereich dafür zuständ
 3
 
 Verfügungen und Entscheide im Bereich des Submissionsverfahrens zur Erstellung von Sirenen ergehen auf Stufe Amt.
-Art. 20a * MIP
-1
-Wo in der Spezialgesetzgebung das MIP als entscheid- und verfügungszuständig bezeichnet wird, wird diese Zuständigkeit der betroffenen Abteilung
-übertragen.
+
 1)
 
 BSG 551.212
@@ -420,6 +426,10 @@ BSG 551.212
 
 10
 
+Art. 20a * MIP
+1
+Wo in der Spezialgesetzgebung das MIP als entscheid- und verfügungszuständig bezeichnet wird, wird diese Zuständigkeit der betroffenen Abteilung
+übertragen.
 2
 
 Zuständig für Vernehmlassungen in Beschwerdeverfahren ist das Amt. Die
@@ -452,14 +462,16 @@ Inkrafttreten
 1
 Diese Verordnung tritt am 1. Mai 2011 in Kraft.
 
+11
 Bern, 28. Februar 2011
 
+152.221.141.1
 Der Polizei- und Militärdirektor
 Hans-Jürg Käser
 
-11
-
 152.221.141.1
+
+12
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -491,6 +503,20 @@ Beschluss
 08.06.2016
 08.06.2016
 08.06.2016
+16.11.2016
+16.11.2016
+16.11.2016
+16.11.2016
+16.11.2016
+16.11.2016
+16.11.2016
+16.11.2016
+16.11.2016
+16.11.2016
+16.11.2016
+16.11.2016
+16.11.2016
+16.11.2016
 
 Inkrafttreten
 01.05.2011
@@ -521,6 +547,20 @@ Inkrafttreten
 01.08.2016
 01.08.2016
 01.08.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Element
 Erlass
@@ -551,6 +591,20 @@ Art. 4
 Art. 4 Abs. 1
 Art. 10
 Art. 10 Abs. 1
+Art. 4 Abs. 1
+Art. 4 Abs. 1a
+Art. 4 Abs. 1b
+Art. 4 Abs. 2
+Art. 6 Abs. 1
+Art. 7 Abs. 1, f
+Art. 7 Abs. 1, i
+Art. 7 Abs. 4
+Art. 7 Abs. 5
+Art. 7 Abs. 6
+Art. 10 Abs. 1
+Art. 10 Abs. 1a
+Art. 12 Abs. 1
+Art. 13 Abs. 1
 
 Änderung
 Erstfassung
@@ -580,6 +634,20 @@ geändert
 Titel geändert
 geändert
 Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
 geändert
 
 BAG-Fundstelle
@@ -611,10 +679,102 @@ BAG-Fundstelle
 16-043
 16-043
 16-043
+16-085
+16-085
+16-085
+16-085
+16-085
+16-085
+16-085
+16-085
+16-085
+16-085
+16-085
+16-085
+16-085
+16-085
+
+13
 
 152.221.141.1
 
-12
+Beschluss
+16.11.2016
+16.11.2016
+16.11.2016
+16.11.2016
+16.11.2016
+16.11.2016
+16.11.2016
+16.11.2016
+16.11.2016
+16.11.2016
+16.11.2016
+
+Inkrafttreten
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+Element
+Art. 15
+Art. 16 Abs. 1
+Art. 19 Abs. 1
+Art. 19 Abs. 1, a
+Art. 19 Abs. 1, b
+Art. 19 Abs. 1, c
+Art. 19 Abs. 1, d
+Art. 19 Abs. 1, e
+Art. 19 Abs. 2
+Art. 20 Abs. 1
+Anhang 1
+
+16.11.2016
+
+01.01.2017
+
+Anhang 2
+
+Änderung
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Name und Inhalt
+geändert
+eingefügt
+
+BAG-Fundstelle
+16-085
+16-085
+16-085
+16-085
+16-085
+16-085
+16-085
+16-085
+16-085
+16-085
+16-085
+16-085
+
+152.221.141.1
+
+14
 
 Änderungstabelle - nach Artikel
 Element
@@ -626,26 +786,40 @@ Art. 3 Abs. 1
 Art. 4
 Art. 4
 Art. 4 Abs. 1
+Art. 4 Abs. 1
+Art. 4 Abs. 1a
+Art. 4 Abs. 1b
+Art. 4 Abs. 2
 Art. 5
 Art. 6
 Art. 6 Abs. 1
+Art. 6 Abs. 1
+Art. 7 Abs. 1, f
+Art. 7 Abs. 1, i
 Art. 7 Abs. 2
 Art. 7 Abs. 4
+Art. 7 Abs. 4
+Art. 7 Abs. 5
+Art. 7 Abs. 6
 Art. 10
 Art. 10 Abs. 1
+Art. 10 Abs. 1
+Art. 10 Abs. 1a
 Art. 11
 Art. 11 Abs. 3
+Art. 12 Abs. 1
+Art. 13 Abs. 1
 Art. 13 Abs. 1
 Art. 13a
+Art. 15
+Art. 16 Abs. 1
 Art. 17 Abs. 2
 Art. 17 Abs. 3
 Art. 19 Abs. 1
+Art. 19 Abs. 1
 Art. 19 Abs. 1, a
-Art. 19 Abs. 1, d
-Art. 19 Abs. 1, e
-Art. 19 Abs. 1, f
-Art. 20a
-Anhang 1
+Art. 19 Abs. 1, a
+Art. 19 Abs. 1, b
 
 Beschluss
 28.02.2011
@@ -656,26 +830,40 @@ Beschluss
 06.12.2013
 08.06.2016
 08.06.2016
+16.11.2016
+16.11.2016
+16.11.2016
+16.11.2016
 06.12.2013
 06.12.2013
 06.12.2013
+16.11.2016
+16.11.2016
+16.11.2016
 06.12.2013
 06.12.2013
+16.11.2016
+16.11.2016
+16.11.2016
 08.06.2016
 08.06.2016
+16.11.2016
+16.11.2016
+06.12.2013
+06.12.2013
+16.11.2016
+06.12.2013
+16.11.2016
+06.12.2013
+16.11.2016
+16.11.2016
 06.12.2013
 06.12.2013
 06.12.2013
+16.11.2016
 06.12.2013
-06.12.2013
-06.12.2013
-06.12.2013
-06.12.2013
-06.12.2013
-06.12.2013
-06.12.2013
-06.12.2013
-06.12.2013
+16.11.2016
+16.11.2016
 
 Inkrafttreten
 01.05.2011
@@ -686,26 +874,40 @@ Inkrafttreten
 01.02.2014
 01.08.2016
 01.08.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.02.2014
 01.02.2014
 01.02.2014
+01.01.2017
+01.01.2017
+01.01.2017
 01.02.2014
 01.02.2014
+01.01.2017
+01.01.2017
+01.01.2017
 01.08.2016
 01.08.2016
+01.01.2017
+01.01.2017
+01.02.2014
+01.02.2014
+01.01.2017
+01.02.2014
+01.01.2017
+01.02.2014
+01.01.2017
+01.01.2017
 01.02.2014
 01.02.2014
 01.02.2014
+01.01.2017
 01.02.2014
-01.02.2014
-01.02.2014
-01.02.2014
-01.02.2014
-01.02.2014
-01.02.2014
-01.02.2014
-01.02.2014
-01.02.2014
+01.01.2017
+01.01.2017
 
 Änderung
 Erstfassung
@@ -716,26 +918,40 @@ geändert
 Titel geändert
 Titel geändert
 geändert
-Titel geändert
-Titel geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-Titel geändert
-geändert
 geändert
 eingefügt
-geändert
 eingefügt
+geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
 geändert
 geändert
 geändert
 geändert
 geändert
 eingefügt
-Inhalt geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 11-25
@@ -746,33 +962,321 @@ BAG-Fundstelle
 14-12
 16-043
 16-043
+16-085
+16-085
+16-085
+16-085
 14-12
 14-12
 14-12
+16-085
+16-085
+16-085
 14-12
 14-12
+16-085
+16-085
+16-085
 16-043
 16-043
+16-085
+16-085
+14-12
+14-12
+16-085
+14-12
+16-085
+14-12
+16-085
+16-085
 14-12
 14-12
 14-12
+16-085
+14-12
+16-085
+16-085
+
+15
+
+152.221.141.1
+
+Element
+Art. 19 Abs. 1, c
+Art. 19 Abs. 1, d
+Art. 19 Abs. 1, d
+Art. 19 Abs. 1, e
+Art. 19 Abs. 1, e
+Art. 19 Abs. 1, f
+Art. 19 Abs. 2
+Art. 20 Abs. 1
+Art. 20a
+Anhang 1
+Anhang 1
+
+Beschluss
+16.11.2016
+06.12.2013
+16.11.2016
+06.12.2013
+16.11.2016
+06.12.2013
+16.11.2016
+16.11.2016
+06.12.2013
+06.12.2013
+16.11.2016
+
+Inkrafttreten
+01.01.2017
+01.02.2014
+01.01.2017
+01.02.2014
+01.01.2017
+01.02.2014
+01.01.2017
+01.01.2017
+01.02.2014
+01.02.2014
+01.01.2017
+
+Anhang 2
+
+16.11.2016
+
+01.01.2017
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Inhalt geändert
+Name und Inhalt
+geändert
+eingefügt
+
+BAG-Fundstelle
+16-085
+14-12
+16-085
+14-12
+16-085
+14-12
+16-085
+16-085
 14-12
 14-12
-14-12
-14-12
-14-12
-14-12
-14-12
-14-12
-14-12
-14-12
+16-085
+16-085
 
 1
 
 152.221.141.1-A1
 
-Anhang 1 zu Artikel 13
-(Stand 01.02.2014)
+Anhang 1 zu Artikel 10 Absatz 1
+(Stand 01.01.2017)
+
+Finanzkompetenzen des AJV
+Neue einmalige Ausgaben
+
+Amtsvorsteher oder
+Amtsvorsteherin bzw.
+seine oder
+ihre Stellvertretung
+
+bis CHF
+50‘000
+bis CHF
+100‘000
+
+Information
+
+bis CHF
+200‘000
+
+Entscheid
+
+Neue wiederkehrende
+Ausgaben
+
+Amtsvorsteher oder
+Amtsvorsteherin bzw.
+seine oder
+ihre Stellvertretung
+
+bis CHF
+25‘000
+bis CHF
+50‘000
+
+Information
+
+Chef/Chefin
+Geschäftsfeld
+oder dessen
+bzw. deren
+Stellvertretung
+
+Chef/Chefin
+Geschäftsbereich oder
+dessen bzw.
+deren Stellvertretung
+
+Geschäftsfeld
+Ressourcen
+
+Information
+
+Entscheid
+
+Information
+
+Entscheid
+
+Information
+
+Information
+
+Chef/Chefin
+Geschäftsfeld
+oder dessen
+bzw. deren
+Stellvertretung
+
+Chef/Chefin
+Geschäftsbereich oder
+dessen bzw.
+deren Stellvertretung
+
+Geschäftsfeld
+Ressourcen
+
+Information
+
+Entscheid
+
+Information
+
+Entscheid
+
+Information
+
+2
+
+152.221.141.1-A1
+
+bis CHF
+100‘000
+
+Entscheid
+
+Gebundene
+einmalige
+Ausgaben
+
+Amtsvorsteher oder
+Amtsvorsteherin bzw.
+seine oder
+ihre Stellvertretung
+
+bis CHF
+100‘000
+bis CHF
+250‘000
+
+Information
+
+bis CHF
+500‘000
+
+Entscheid
+
+Gebundene
+wiederkehrende Ausgaben
+
+Amtsvorsteher oder
+Amtsvorsteherin bzw.
+seine oder
+ihre Stellvertretung
+
+bis CHF
+50‘000
+bis CHF
+100‘000
+
+Information
+
+bis CHF
+200‘000
+
+Entscheid
+
+Information
+
+Chef/Chefin
+Geschäftsfeld
+oder dessen
+bzw. deren
+Stellvertretung
+
+Chef/Chefin
+Geschäftsbereich oder
+dessen bzw.
+deren Stellvertretung
+
+Geschäftsfeld
+Ressourcen
+
+Information
+
+Entscheid
+
+Information
+
+Entscheid
+
+Information
+
+Information
+
+Chef/Chefin
+Geschäftsfeld
+oder dessen
+bzw. deren
+Stellvertretung
+
+Chef/Chefin
+Geschäftsbereich oder
+dessen bzw.
+deren Stellvertretung
+
+Geschäftsfeld
+Ressourcen
+
+Information
+
+Entscheid
+
+Information
+
+Entscheid
+
+Information
+
+Information
+
+1
+
+152.221.141.1-A2
+
+Anhang 2 zu Artikel 13 Absatz 1
+(Stand 01.01.2017)
 
 Finanzkompetenzen der Kantonspolizei
 Zuständigkeit und
@@ -870,7 +1374,7 @@ telle Technik
 1An, 2Mi
 1An, 2Mi
 1An, 2Mi
-11An, 2Mi
+1An, 2Mi
 
 4En
 1An, 4AnD
@@ -973,7 +1477,7 @@ telle Technik
 
 2
 
-152.221.141.1-A1
+152.221.141.1-A2
 
 Ergänzung:
 Für eigene Geschäfte ist immer die nächsthöhere Finanzkompetenz nachzufragen. Im
