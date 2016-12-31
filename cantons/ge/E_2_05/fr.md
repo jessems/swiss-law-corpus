@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 lang: "fr"
-version: "2016-08-27"
-source: "https://www.lexfind.ch/tolv/171597/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/171598/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31050"
 format: "pdf"
 ---
@@ -756,13 +756,14 @@ Le Tribunal criminel connaît des infractions à propos desquelles le Ministère
 Section 5 Tribunal d’application des peines et des mesures
 Art. 101 Composition
 1 Le Tribunal d’application des peines et des mesures siège dans la composition d’un juge unique.
-2 Toutefois, il siège dans la composition de 3 juges dans les procédures postérieures aux jugements rendus par le Tribunal correctionnel ou le Tribunal criminel.
+2 Toutefois, il siège dans la composition de 3 juges dans les procédures postérieures aux jugements rendus par le Tribunal correctionnel ou le Tribunal criminel, relatives aux mesures
+thérapeutiques et à l’internement (art. 56 à 65 CP) ainsi qu’à la libération conditionnelle de l’exécution d’une peine privative de liberté (art. 86 à 89 CP).(26)
 Art. 102 Compétence
 Le Tribunal d’application des peines et des mesures exerce les compétences que la LaCP lui attribue.
 
 Titre IV(12) Tribunal de protection de l’adulte et de l’enfant
-Chapitre I(12) Tribunal de protection de l’adulte et de l’enfant
 
+Chapitre I(12) Tribunal de protection de l’adulte et de l’enfant
 Art. 103 (12) Dotation
 1 Le Tribunal de protection de l’adulte et de l’enfant est doté de 8 postes de juge titulaire.
 2 Un nombre équivalent de juges suppléants sont en outre affectés au Tribunal de protection de l’adulte et de l’enfant.
@@ -838,8 +839,8 @@ Art. 117 Dotation
 2 Un nombre équivalent de juges suppléants sont en outre affectés à la Cour de justice.
 3 10 juges assesseurs, soit 5 représentants des groupements de locataires et 5 représentants des milieux immobiliers, sont rattachés à la chambre des baux et loyers.
 4 5 juges prud’hommes employeurs et 5 juges prud’hommes salariés pour chacun des groupes professionnels visés à l’article 3 de la loi sur le Tribunal des prud’hommes, du 11 février
-2010, sont rattachés à la chambre des prud’hommes. Ils sont désignés selon l’article 6 de cette loi parmi les juges prud’hommes ayant précédemment siégé au Tribunal des
 
+2010, sont rattachés à la chambre des prud’hommes. Ils sont désignés selon l’article 6 de cette loi parmi les juges prud’hommes ayant précédemment siégé au Tribunal des
 prud’hommes pendant 3 ans au moins. (3)
 5 12 juges assesseurs, dont 6 titulaires du brevet d’avocat et 6 bénéficiaires du titre d’expert-réviseur agréé au sens de la loi fédérale sur l’agrément et la surveillance des réviseurs, du
 16 décembre 2005, sont rattachés à la chambre de surveillance.(11)
@@ -909,7 +910,8 @@ c) de statuer sur les plaintes prévues à l’article 17 LP.
 Chapitre III(11) Cour pénale
 Section 1 Chambre pénale de recours
 Art. 127 Composition
-La chambre pénale de recours siège dans la composition de 3 juges.
+1 La chambre pénale de recours siège dans la composition de 3 juges.
+2 L’article 395 CPP est réservé. (26)
 Art. 128 Compétence
 1 La chambre pénale de recours est la juridiction prévue par :
 a) l’article 20, alinéa 1, CPP;
@@ -920,11 +922,13 @@ b) la PPMin attribue à l’autorité de recours des mineurs.
 3 Elle exerce en outre les compétences que la LaCP lui attribue.
 
 Section 2 Chambre pénale d’appel et de révision
-
 Art. 129 Composition
 1 La chambre pénale d’appel et de révision siège dans la composition de 3 juges.
-2 Lorsqu’elle statue en appel ou en révision des jugements du Tribunal criminel, elle s’adjoint 4 juges assesseurs. (11)
-3 Lorsqu’elle statue en appel des jugements du Tribunal des mineurs, elle s’adjoint 2 juges assesseurs, soit un médecin et un spécialiste de l’éducation. (11)
+2 Lorsqu’elle statue en appel ou en révision d’un jugement du Tribunal criminel ou connaît d’une demande de révision d’un propre arrêt rendu en appel d’un jugement du Tribunal
+criminel, elle s’adjoint 4 juges assesseurs.(26)
+3 Dans la procédure pénale des mineurs, elle s’adjoint 2 juges assesseurs, soit un médecin et un spécialiste de l’éducation. (26)
+4 Lorsque des contraventions font seules l’objet du prononcé attaqué et que l’appel ou la demande de révision ne vise pas une déclaration de culpabilité pour un crime ou un délit, la
+direction de la procédure statue; dans la procédure pénale des mineurs, elle s’adjoint 2 juges assesseurs, soit un médecin et un spécialiste de l’éducation. (26)
 Art. 130 Compétence
 1 La chambre pénale d’appel et de révision est la juridiction prévue par :
 a) l’article 21 CPP;
@@ -1001,13 +1005,13 @@ l’assurance-accidents obligatoire prévue par la loi fédérale sur l’assura
 a) des contestations prévues à l'article 43 de la loi sur les prestations complémentaires cantonales, du 25 octobre 1968; (10)
 b) des contestations prévues à l’article 49, alinéa 3, de la loi en matière de chômage, du 11 novembre 1983, en matière de prestations cantonales complémentaires;
 c) des contestations prévues à l’article 66, alinéa 1, de la loi sur la formation professionnelle, du 15 juin 2007;
+
 d) (9)
 e) des contestations prévues à l’article 38A de la loi sur les allocations familiales, du 1 er mars 1996;
 f) des contestations prévues à l’article 20 de la loi instituant une assurance en cas de maternité et d’adoption, du 21 avril 2005;
 g) des contestations prévues à l’article 20, alinéa 2, du règlement relatif à la reprise des mesures de formation scolaire spéciale de l’assurance-invalidité, du 10 décembre 2007.
 
 Titre IX Cour d’appel du pouvoir judiciaire
-
 Art. 135 (11) Dotation et composition
 1 La Cour d’appel du pouvoir judiciaire est dotée de 3 juges.
 2 Un nombre équivalent de juges suppléants sont en outre affectés à la Cour d’appel du pouvoir judiciaire.
@@ -1090,13 +1094,13 @@ h) les juges titulaires, les juges suppléants et les juges assesseurs de la com
 administratif de première instance;
 i) les juges assesseurs de la chambre d’appel en matière de baux et loyers de la Cour de justice sont transférés de plein droit à la chambre des baux et loyers de la Cour de
 justice;
+
 j) les juges titulaires, les juges suppléants, les juges assesseurs et les juges assesseurs suppléants de la commission de surveillance des offices des poursuites et des faillites
 sont transférés de plein droit à la chambre de surveillance de la Cour de justice;(11)
 k) les juges titulaires et les juges suppléants du Tribunal administratif sont transférés de plein droit à la chambre administrative de la Cour de justice;
 l) les juges titulaires, les juges assesseurs et les juges suppléants du Tribunal cantonal des assurances sociales sont transférés de plein droit à la chambre des assurances
 sociales de la Cour de justice;
 m) les juges titulaires et les juges suppléants de la Cour d’appel de la magistrature sont transférés de plein droit à la Cour d’appel du pouvoir judiciaire.
-
 3 Les magistrats visés aux alinéas 1 et 2 conservent le rang qui était le leur la veille de l’entrée en vigueur de la présente loi. Toutefois, les juges d’instruction dont la fonction
 immédiatement précédente était celle de magistrat du Ministère public retrouvent le rang qui était le leur dans cette dernière juridiction. De même, les magistrats de la Cour de justice
 dont la fonction immédiatement précédente était celle de juge au Tribunal administratif, au Tribunal cantonal des assurances sociales ou à la commission de surveillance des offices
@@ -1166,7 +1170,7 @@ a. : 88/2
 16.12.2010 15.02.2011
 9. a. : 134/3d
 11.02.2011 01.02.2012
-10. n.t. :134/3a
+10. n.t. : 134/3a
 11.02.2011 01.11.2012
 11. n. : 6/1i, (d. : 10/2c-e >> 10/2b-d) 10/2a, 29/5, 45/e, 58A, 116/3, 123/3, 134/1a 10°, 141/c, 141/d, 141/e, 141/f, 141/g, 145/5;
 27.05.2011 27.09.2011
@@ -1211,3 +1215,6 @@ n.t. : 1/h 3°, 117/1, 118/2c, 132/1 phr. 2
 12.03.2015 09.05.2015
 25. n. : 145/6
 02.06.2016 27.08.2016
+26. n. : 127/2, 129/4;
+23.09.2016 01.01.2017
+n.t. : 101/2, 129/2, 129/3
