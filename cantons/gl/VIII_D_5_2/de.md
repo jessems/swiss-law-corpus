@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII D/5/2"
 title: "Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über Familienzulagen"
 lang: "de"
-version: "2014-09-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/5/2/versions/1518/show_as_json"
+version: "2017-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/5/2/versions/1912/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6802"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über Fam
 
 (VVO EG FamZG)
 
-Vom 11.11.2008 (Stand 01.09.2014)
+Vom 11.11.2008 (Stand 01.01.2017)
 
 Der Regierungsrat,
 
@@ -85,6 +85,10 @@ verordnet:
 
 ###### Art. 11 \* …
 
+###### Art. 11a \* Bekanntgabe von Daten
+
+<sup>1</sup> Die Einwohnerkontrollen der Gemeinden des Kantons Glarus teilen der Familienausgleichskasse Glarus zur Erfüllung ihrer Aufgaben die notwendigen Mutationen von Personendaten mit. Die Mitteilungen erfolgen kostenlos, wöchentlich und in Listenform.
+
 ###### Art. 12 Verwaltungskosten
 
 <sup>1</sup> Die Familienausgleichskasse Glarus vergütet der Ausgleichskasse Glarus die Besorgung ihrer Geschäfte entsprechend dem Arbeitsaufwand. \*
@@ -133,6 +137,7 @@ SBE XI/1 46
 | 22.04.2014 | 01.09.2014 | Art. 9 Abs. 2 | geändert | SBE 2014 26 |
 | 22.04.2014 | 01.09.2014 | Art. 10 Abs. 1 | geändert | SBE 2014 26 |
 | 22.04.2014 | 01.09.2014 | Art. 12 Abs. 1 | geändert | SBE 2014 26 |
+| 22.11.2016 | 01.01.2017 | Art. 11a | eingefügt | SBE 2016 28 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -162,6 +167,7 @@ SBE XI/1 46
 | Art. 10 Abs. 1 | 20.11.2012 | 01.01.2013 | geändert | SBE XII/5 |
 | Art. 10 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 | Art. 11 | 20.11.2012 | 01.01.2013 | aufgehoben | SBE XII/5 |
+| Art. 11a | 22.11.2016 | 01.01.2017 | eingefügt | SBE 2016 28 |
 | Art. 12 Abs. 1 | 20.11.2012 | 01.01.2013 | geändert | SBE XII/5 |
 | Art. 12 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 
