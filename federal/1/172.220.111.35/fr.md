@@ -5,17 +5,19 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/154"
 title: "Ordonnance du 20 février 2013 sur la retraite des membres des catégories particulières de personnel (ORCPP)"
 short: "ORCPP"
 lang: "fr"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/154/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-154-20130701-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/154/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-154-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-172.220.111.35
 Ordonnance
-sur la retraite des membres des catégories particulières
-de personnel
+sur la retraite des membres des catégories
+particulières de personnel
+
+172.220.111.35
+
 (ORCPP)
-du 20 février 2013 (Etat le 1er juillet 2013)
+du 20 février 2013 (Etat le 1er janvier 2017)
 
 Le Conseil fédéral suisse,
 vu l’art. 37 de la loi du 24 mars 2000 sur le personnel de la Confédération (LPers)1,
@@ -102,8 +104,7 @@ c.
 
 aux employés du DFAE soumis à la discipline des transferts et au personnel
 de rotation de la DDC visés à l’art. 3, let. a et f, de l’ordonnance du DFAE
-du 20 septembre 2002 concernant l’ordonnance sur le personnel de la
-Confédération8, affectés dans des lieux où les conditions de vie sont très difficiles;
+du 20 septembre 2002 concernant l’ordonnance sur le personnel de la Confédération8, affectés dans des lieux où les conditions de vie sont très difficiles;
 
 d.
 
@@ -401,26 +402,62 @@ révolus avant le 1er juillet 2013.
 3 Les employés visés aux al. 1 et 2 qui prennent leur retraite selon l’ancien droit en
 
 ne bénéficient pas des cotisations supplémentaires de l’employeur.
+Art. 8a22
+
+Disposition transitoire relative au remboursement de cotisations
+AVS versées
+
+1 L’employeur rembourse aux militaires de carrière et aux membres du Corps des
+
+gardes-frontière visés à l’art. 8, al. 1, let. a, ch. 1, et let. b, ainsi qu’aux officiers
+généraux à titre principal ayant le rang de brigadier visés à l’art. 8, al. 2, les cotisations que ceux-ci ont versées depuis le 1er janvier 2009 durant leur congé de préretraite (art. 34 OPers23) en tant que personnes n’exerçant aucune activité lucrative
+selon les art. 28 à 30 du règlement du 31 octobre 1947 sur l’assurance-vieillesse et
+survivants24.
+2 Les montants des remboursements correspondent à ceux que la Caisse fédérale de
+
+compensation a fixés par décision exécutoire et facturés. Les cotisations sont remboursées sans intérêts.
+3 Les remboursements sont effectués par le département compétent; leurs montants
+sont imputés au crédit de personnel de ce département.
+
 Art. 9
 
-Dispositions transitoires relatives au transfert dans les plans
-de prévoyance particuliers22
+Dispositions transitoires relatives au transfert dans les plans de
+prévoyance particuliers25
 
 1 Une bonification unique financée par l’employeur est versée sur l’avoir de vieil-
 
 lesse des membres des catégories particulières de personnel visés à l’art. 2, let. a,
 ch. 1 et 2, b et c, qui n’ont pas atteint l’âge requis selon l’art. 8, al. 1, ou n’ont pas
 fait la demande prévue à l’art. 8, al. 2.
+
+22
+23
+24
+25
+
+6
+
+Introduit par le ch. I de l’O du 23 nov. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4519).
+RO 2009 6417, 2013 771
+RS 831.101
+Nouvelle teneur selon le ch. I de l’O du 7 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1613).
+
+Retraite des membres des catégories particulières de personnel. O
+
+172.220.111.35
+
 2 Le montant de la bonification correspond au produit de la multiplication du gain
 
 assuré moyen durant les années de service accomplies jusqu’à l’entrée en vigueur de
-la présente ordonnance par le pourcentage fixé à l’art. 3, al. 2, et par:23
-a.24 le nombre d’années de service, après la fin d’une formation de base, dans
+la présente ordonnance par le pourcentage fixé à l’art. 3, al. 2, et par:26
+a.27 le nombre d’années de service, après la fin d’une formation de base, dans
 une fonction de militaire de carrière selon l’art. 2, let. a, ch. 1 et 2, ou de
 membre du Corps des gardes-frontière selon l’art. 2, let. b, ch. 1, 2 et 4; ou
 b.
 
-le nombre d’années de séjour pondérées selon l’annexe 1, ch. 3, de l’ordonnance du DFAE du 20 septembre 2002 concernant l’ordonnance sur le personnel de la Confédération25, qui correspond à la moitié de 396 points
+le nombre d’années de séjour pondérées selon l’annexe 1, ch. 3, de l’ordonnance du DFAE du 20 septembre 2002 concernant l’ordonnance sur le personnel de la Confédération28, qui correspond à la moitié de 396 points
 d’indice au plus, obtenus par les employés du DFAE soumis à la discipline
 des transferts et par le personnel de rotation de la DDC.
 
@@ -429,25 +466,6 @@ des transferts et par le personnel de rotation de la DDC.
 l’année entière supérieure et le nombre des années de séjour pondérées visées à
 l’al. 2, let. b, est arrondi au mois entier supérieur et pris en compte dans la durée
 d’engagement visée à l’art. 4, al. 1, let. c, ch. 3.
-22
-23
-24
-25
-
-6
-
-Nouvelle teneur selon le ch. I de l’O du 7 juin 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1613).
-Nouvelle teneur selon le ch. I de l’O du 7 juin 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1613).
-Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 20 juin 2014, en vigueur depuis le
-1er juil. 2013 (RO 2014 2171).
-RS 172.220.111.343.3
-
-Retraite des membres des catégories particulières de personnel. O
-
-172.220.111.35
-
 4 Les membres des catégories particulières de personnel qui, en raison de leur clas-
 
 sement ou de leur fonction, n’ont pas droit aux cotisations supplémentaires de
@@ -455,13 +473,13 @@ l’employeur bénéficient de la bonification visée aux al. 2 et 3. Le calcul 
 assuré moyen se fonde sur la classe de salaire, mais au maximum sur la classe de
 salaire 29, et sur l’indemnité de résidence ayant précédé la promotion ou le changement de fonction au sens de l’art. 4, al. 1, let a. Le montant maximal de la classe de
 salaire 29 et de l’indemnité de résidence au 30 juin 2013 est déterminant pour le
-calcul.26
+calcul.29
 5 Dans le calcul de la bonification destinée aux officiers généraux, sont considérées
 
 comme des années de service que l’intéressé a accomplies après avoir achevé une
 formation de base les années de service qu’il a passées en tant qu’officier de carrière
 ou que pilote militaire de carrière avec un salaire rangé au maximum dans la classe
-de salaire 29.27
+de salaire 29.30
 Art. 10
 
 Dispositions transitoires relatives au personnel du service
@@ -469,9 +487,33 @@ de vol civil
 
 1 Les pilotes de transport civils du Service de transport aérien de la Confédération
 
-visés à l’art. 33, al. 2, let. b, OPers28 et les membres du personnel du service de vol
+visés à l’art. 33, al. 2, let. b, OPers31 et les membres du personnel du service de vol
 civil de l’Office fédéral de l’aviation civile visés à l’art. 33, al. 2, let. c, OPers ayant
 atteint 50 ans révolus, mais pas encore 55 ans révolus, au moment de l’entrée en
+26
+27
+28
+29
+30
+31
+
+Nouvelle teneur selon le ch. I de l’O du 7 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1613).
+Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 20 juin 2014, en vigueur depuis le
+1er juil. 2013 (RO 2014 2171).
+RS 172.220.111.343.3
+Nouvelle teneur selon le ch. I de l’O du 7 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1613).
+Introduit par le ch. I de l’O du 7 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1613).
+RO 2007 2871
+
+7
+
+172.220.111.35
+
+Conseil fédéral et administration fédérale
+
 vigueur de la présente ordonnance perçoivent un trente-troisième de leur dernier
 salaire annuel pour chaque année de service accomplie dans le service de vol civil.
 Les années de service partielles accomplies dans le service de vol civil sont arrondies à l’année entière.
@@ -491,23 +533,6 @@ l’ayant droit atteint l’âge de 62 ans révolus et l’âge que celui-ci a l
 vigueur de la présente ordonnance. A cet effet, le taux d’intérêt des obligations de la
 Confédération au moment de l’entrée en vigueur de la présente ordonnance est
 déterminant. Les années partielles sont arrondies à la prochaine année entière.
-
-26
-27
-28
-
-Nouvelle teneur selon le ch. I de l’O du 7 juin 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1613).
-Introduit par le ch. I de l’O du 7 juin 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1613).
-RO 2007 2871
-
-7
-
-172.220.111.35
-
-Conseil fédéral et administration fédérale
-
 5 Si un employé visé à l’al. 2 assume volontairement une autre fonction hors du
 
 service de vol civil ou résilie ses rapports de travail après avoir perçu l’indemnité, il
