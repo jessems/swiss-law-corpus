@@ -1,30 +1,31 @@
 ---
 jurisdiction: "NE"
 number: "821.121.33"
-title: "Arrêté fixant pour l'année 2016 les tarifs des soins de longue durée au sens de l'article 25a LAMal dispensés par les organisations de soins à domicile et par les infirmier-ière-s indépendant-e-s"
+title: "Arrêté fixant pour 2017 les tarifs des soins de longue durée au sens de l’article 25a LAMal dispensés par les organisations de soins à domicile et par les infirmières et infirmiers indépendants"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/64329/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/64333/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12321"
 format: "pdf"
 ---
 
 821.121.33
-11
-mai
+30
+novembre
 2016
 
 Arrêté
-fixant pour l'année 2016 les tarifs des soins de longue
-durée au sens de l'article 25a LAMal dispensés par les
-organisations de soins à domicile et par les infirmier-ières indépendant-e-s
+fixant pour 2017 les tarifs des soins de longue durée au
+sens de l’article 25a LAMal dispensés par les
+organisations de soins à domicile et par les infirmières et
+infirmiers indépendants
 
 État au
 er
-1 janvier 2016
+1 janvier 2017
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
-vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19941) ;
+vu la loi sur l’assurance-maladie (LAMal), du 18 mars 19941) ;
 vu l'ordonnance sur l'assurance-maladie (OAMal), du 27 juin 19952) ;
 vu l'ordonnance du Département fédéral de l'intérieur (DFI) sur les prestations
 dans l'assurance obligatoire des soins en cas de maladie (ordonnance sur les
@@ -34,20 +35,23 @@ vu les articles 11 à 14 du règlement d'introduction de la loi fédérale sur l
 nouveau régime de financement des soins, du 19 décembre 20125) ;
 sur la proposition du conseiller d'État, chef du Département des finances et de
 la santé,
-arrête:
+arrête :
 
 Article premier Les tarifs horaires des soins de longue durée dispensés par
-les organisations de soins à domicile et par les infirmier-ière-s indépendant-e-s
-sont fixés comme suit :
+les organisations de soins à domicile et par les infirmières et infirmiers
+indépendants sont fixés comme suit :
 1) Soins dispensés par NOMAD «Neuchâtel organise le maintien à domicile»,
-par les infirmières et infirmiers indépendant-e-s et par les services privés de
-soins à domicile affiliés à la Convention collective de travail CCT Santé21 :
+par les infirmières et infirmiers indépendants et par les services privés de
+soins à domicile qui appliquent les conditions de la Convention collective de
+travail CCT Santé 21 :
 Tarifs par
-heure (60
-minutes)
+heure
+(60 minutes)
 
 Participation
-des assureursmaladie
+des
+assureursmaladie
+Fr.
 
 Participation
 des clients
@@ -55,16 +59,14 @@ des clients
 Participation
 du canton
 
-Fr.
-
-Fr.
-
-Fr.
-
 Total
 couvrant les
-frais
-effectifs
+frais effectifs
+
+Fr.
+
+Fr.
+
 Fr.
 
 a) évaluation
@@ -102,7 +104,7 @@ base
 
 o
 
-FO 2016 N 19
+FO 2016 N 48
 1)
 RS 832.10
 2)
@@ -118,7 +120,8 @@ RSN 821.107
 
 821.121.33
 2) Soins dispensés par les autres services privés de soins à domicile :
-Tarifs par heure
+Tarifs par
+heure
 (60 minutes)
 
 Participation
@@ -132,18 +135,18 @@ des clients
 Participation
 du canton
 
-Fr.
-
-Fr.
-
 Total
-couvrant
-les frais
-effectifs
+couvrant les
+frais effectifs
+
 Fr.
 
-a) évaluation et
-conseils
+Fr.
+
+Fr.
+
+a) évaluation
+et conseils
 
 79.80
 
@@ -176,15 +179,14 @@ base
 66.20
 
 Art. 2
-2016.
 
 1
 
-Le présent arrêté entre en vigueur avec effet rétroactif au 1er janvier
+Le présent arrêté entre en vigueur au 1er janvier 2017.
 
 2
 
-Il est valable jusqu'au 31 décembre 2016.
+Il est valable jusqu'au 31 décembre 2017.
 
 Art. 3 Le présent arrêté sera publié dans la Feuille officielle et inséré au
 Recueil de la législation neuchâteloise.
