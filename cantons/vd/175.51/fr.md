@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "175.51"
 title: "LOI sur les péréquations intercommunales"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/93377/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/93384/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18568"
 format: "pdf"
 ---
 
-Adopté le 15.06.2010, entrée en vigueur le 01.01.2011 - Etat au 01.01.2014 (en vigueur)
+Adopté le 15.06.2010, entrée en vigueur le 01.01.2011 - Etat au 01.01.2017 (en vigueur)
 
 LOI
 sur les péréquations intercommunales
@@ -203,10 +203,24 @@ Exécution
 1
 Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1,
 lettre a) de la Constitution cantonale et la mettra en vigueur, par voie d'arrêté, conformément à l'article 18 ci-dessus.
+Art. 20
+Dispositions transitoires de la loi du 13 septembre 20162
+1
+La présente loi entre en vigueur le 1er janvier 2019, excepté la suppression du recours au point d'impôt écrêté
+(modifications des articles 5, 6, 7) qui entre en vigueur au 1er janvier 2017, avec les mesures transitoires énoncées à
+l'alinéa 2.
+2
+Jusqu'au 31 décembre 2018, l'utilisation de la valeur du point d'impôt écrêté calculée conformément à l'article 5 LPIC
+dans sa teneur au 31 décembre 2016 est maintenue dans le cadre de l'application des articles 6 et 7 LPIC, avec les
+adaptations suivantes :
+a. jusqu'au 31 décembre 2017, la déduction sur le rendement communal calculé conformément à l'article 2 LPIC
+s'effectue à raison de 65% du prélèvement progressif ;
+b. jusqu'au 31 décembre 2018, la déduction sur le rendement communal calculé conformément à l'article 2 LPIC
+s'effectue à raison de 50% du prélèvement progressif.
 Entrée en vigueur : 01.01.2011
 
 en vigueur
-Etat au 01.01.2014
+Etat au 01.01.2017
 
 Tableau des modifications ( LPIC )
 
@@ -293,6 +307,8 @@ ev le 01.01.2019
 (RA/FAO 13.12.2016)
 Actes liés
 
+Certaines dispositions incluses dans la présente modiﬁcation font l'objet d'une disposition transitoire (art. 20) qui prévoit leur entrée en vigueur
+échelonnée dès le 1er janvier 2017.
 Art.
 1
 
@@ -304,11 +320,6 @@ Alinéa(s)
 2e
 
 2a
-4
-
-2
-
-5
 
 En vigueur le
 
@@ -325,9 +336,17 @@ Introduction
 
 historique
 
+4
+
+2
+
 Modification
 
 historique
+
+5
+
+t,1,2
 
 Modification
 
