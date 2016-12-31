@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/468"
 title: "Ordinanza del 31 ottobre 2001 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (OSCPT)"
 short: "OSCPT"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/468/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-468-20120101-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/468/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-468-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e del traffico delle telecomunicazioni
 780.11
 
 (OSCPT)
-del 31 ottobre 2001 (Stato 1° gennaio 2012)
+del 31 ottobre 2001 (Stato 1° gennaio 2017)
 
 Il Consiglio federale svizzero,
 visto l’articolo 17 della legge federale del 6 ottobre 20001 sulla sorveglianza della
@@ -142,15 +142,16 @@ decisione e le eventuali misure supplementari a tutela della personalità.
 
 2
 
-Nuovo testo giusta il n. I dell'O del 22 ago. 2007 (RU 2007 4029).
+Nuovo testo giusta il n. I dell’O del 22 ago. 2007, in vigore dal 1° set. 2007
+(RU 2007 4029).
 
-Corrispondenza postale e traffico delle telecomunicazioni. O
+Sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni O
 
 780.11
 
 Sezione 2:
-Trattamento di dati personali nell’ambito della sorveglianza
-della corrispondenza postale e del traffico delle telecomunicazioni
+Trattamento di dati personali nell’ambito della sorveglianza della
+corrispondenza postale e del traffico delle telecomunicazioni
 Art. 7
 
 Controllo dell’esecuzione degli ordini di sorveglianza
@@ -206,7 +207,6 @@ tecnologie dell’informazione e della comunicazione dell’ordinanza del 26 set
 2 Gli offerenti di servizi postali o di prestazioni di telecomunicazione si uniformano
 
 alle istruzioni del Servizio per tutte le questioni di sicurezza dei dati connesse con la
-
 5
 6
 7
@@ -217,7 +217,8 @@ Nuovo testo giusta il n. I dell’O del 23 nov. 2011, in vigore dal 1° gen. 201
 Nuovo testo giusta il n. I dell’O del 23 nov. 2011, in vigore dal 1° gen. 2012
 (RU 2011 5955).
 RS 235.11
-RS 172.010.58
+[RU 2003 3687, 2007 3401 art. 22 cpv. 2, 2010 635 all. n. 2, 2011 4491. RU 2011 6093
+art. 29 cpv. 1]. Vedi ora l’O del 9 dic. 2011 (RS 172.010.58).
 
 3
 
@@ -299,7 +300,7 @@ Nuovo testo giusta il n. I dell’O del 23 nov. 2011, in vigore dal 1° gen. 201
 (RU 2011 5955).
 RS 312.0
 
-Corrispondenza postale e traffico delle telecomunicazioni. O
+Sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni O
 
 Art. 12
 
@@ -447,7 +448,7 @@ RS 312.0
 Nuovo testo giusta il n. I dell’O del 23 nov. 2011, in vigore dal 1° gen. 2012
 (RU 2011 5955).
 
-Corrispondenza postale e traffico delle telecomunicazioni. O
+Sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni O
 
 Art. 1616
 
@@ -574,7 +575,7 @@ RS 312.0
 Nuovo testo giusta il n. I dell’O del 23 nov. 2011, in vigore dal 1° gen. 2012
 (RU 2011 5955).
 
-Corrispondenza postale e traffico delle telecomunicazioni. O
+Sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni O
 
 780.11
 
@@ -661,15 +662,15 @@ gratuitamente i servizi di telecomunicazione da essi offerti per verificare la c
 di eseguire misure di sorveglianza. 27
 8 Se necessario, gli offerenti di prestazioni di telecomunicazione assistono il Servizio
 
-nel verificare che i dati raccolti nel corso della sorveglianza e trasmessi corrispondano effettivamente al traffico delle telecomunicazioni delle persone sorvegliate. 28
+nel verificare che i dati raccolti nel corso della sorveglianza e trasmessi corrispondano effettivamente al traffico delle telecomunicazioni delle persone sorvegliate.28
 
 Sezione 5:
-Informazioni sui collegamenti di telecomunicazione, ad eccezione
-di Internet
+Informazioni sui collegamenti di telecomunicazione, ad eccezione di
+Internet
 Art. 19
 
-Sistema di smistamento delle domande di informazioni
-sui collegamenti di telecomunicazione
+Sistema di smistamento delle domande di informazioni sui
+collegamenti di telecomunicazione
 
 1 Il Servizio istituisce e gestisce, in collaborazione con gli offerenti di prestazioni di
 
@@ -711,7 +712,7 @@ Nuovo testo giusta il n. I dell’O del 23 nov. 2011, in vigore dal 1° gen. 201
 (RU 2011 5955).
 Introdotto dal n. I dell’O del 23 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5955).
 
-Corrispondenza postale e traffico delle telecomunicazioni. O
+Sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni O
 
 780.11
 
@@ -724,8 +725,8 @@ all’infrastruttura di cui necessitano per trattare le domande di informazioni;
 
 Art. 19a29
 
-Registrazione di dati personali in occasione della vendita
-di carte SIM prepagate
+Registrazione di dati personali in occasione della vendita di carte
+SIM prepagate
 
 Gli offerenti di prestazioni di telecomunicazione devono garantire che in occasione
 della vendita di carte SIM prepagate i dati personali dei clienti (cognome, nome,
@@ -855,7 +856,7 @@ Nuovo testo giusta il n. I dell’O del 23 nov. 2011, in vigore dal 1° gen. 201
 Nuovo testo giusta il n. I dell’O del 23 nov. 2011, in vigore dal 1° gen. 2012
 (RU 2011 5955).
 
-Corrispondenza postale e traffico delle telecomunicazioni. O
+Sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni O
 
 Art. 2435
 
@@ -997,7 +998,7 @@ secondo il protocollo impiegato,
 
 Introdotto dal n. I dell’O del 23 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5955).
 
-Corrispondenza postale e traffico delle telecomunicazioni. O
+Sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni O
 
 Art. 24c38
 
@@ -1030,6 +1031,41 @@ d’approvazione.
 3 I fornitori di accesso a Internet annunciano al Servizio l’esecuzione delle misure
 
 ordinate.
+4 Su richiesta, i fornitori di accesso a Internet trasmettono i dati al Servizio. Il Servi-
+
+zio stabilisce nelle sue direttive i requisiti di tale trasmissione, previa consultazione
+dei fornitori e tenendo conto degli standard dell’Istituto europeo per le norme di
+telecomunicazione (ETSI).
+5 Nel caso di misure di sorveglianza non espressamente elencate nella presente
+
+ordinanza, i fornitori di accesso a Internet mettono a disposizione del Servizio le
+interfacce esistenti che consentono di trasmettere, in tempo reale e in permanenza, il
+traffico delle telecomunicazioni delle persone sorvegliate al centro di trattamento.
+Per ciascun caso specifico il Servizio disciplina le modalità di sorveglianza.
+6 Se, a seguito di un guasto tecnico o di altra natura, un fornitore di accesso a Inter-
+
+net è temporaneamente impossibilitato ad adempiere ai propri obblighi nel corso di
+una sorveglianza in tempo reale o al momento di eseguire un nuovo ordine di sorveglianza, ne informa immediatamente il Servizio. I dati relativi al traffico non trasmessi al Servizio vanno consegnati ulteriormente.
+7 La sorveglianza è eseguita in modo tale da evitare che le persone sorvegliate o altri
+
+utenti ne vengano a conoscenza. È concepita in modo tale da impedire l’utilizzo non
+autorizzato o abusivo delle informazioni raccolte.
+
+38
+39
+40
+
+Introdotto dal n. I dell’O del 23 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5955).
+Nuovo testo giusta il n. I dell’O del 23 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5955).
+RS 312.0
+
+15
+
+780.11
+
+Misure di sorveglianza
+
 Art. 2641
 
 Obblighi dei fornitori di accesso a Internet
@@ -1054,24 +1090,6 @@ Servizio può esigere dai fornitori di accesso a Internet che collaborino
 all’esecuzione della sorveglianza delle comunicazioni effettuate attraverso più di una
 rete.
 
-38
-39
-40
-41
-
-Introdotto dal n. I dell’O del 23 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5955).
-Nuovo testo giusta il n. I dell’O del 23 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5955).
-RS 312.0
-Nuovo testo giusta il n. I dell’O del 23 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5955).
-
-15
-
-780.11
-
-Misure di sorveglianza
-
 6 I fornitori di accesso a Internet autorizzano il Servizio a utilizzare gratuitamente i
 servizi di telecomunicazione da essi offerti per verificare la capacità di effettuare la
 sorveglianza.
@@ -1085,6 +1103,12 @@ Informazioni sugli utenti di Internet
 1 Su richiesta, i fornitori di accesso a Internet competenti trasmettono al Servizio i
 
 dati seguenti:
+
+41
+42
+
+16
+
 a.
 
 per gli indirizzi IP: il tipo di collegamento, la data e l’ora dell’attribuzione o
@@ -1104,6 +1128,15 @@ a disposizione della clientela da parte dei fornitori di accesso a Internet: il
 nome, l’indirizzo e la professione degli utenti, sempre che tali informazioni
 siano note. 42
 
+Nuovo testo giusta il n. I dell’O del 23 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5955).
+Nuovo testo giusta il n. I dell’O del 23 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5955).
+
+Sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni O
+
+780.11
+
 2 Il Servizio cerca, per mezzo delle banche dati accessibili al pubblico, il fornitore di
 accesso a Internet interessato dalle domande d’informazione e dalle sorveglianze
 degli accessi a Internet. 43
@@ -1111,8 +1144,8 @@ degli accessi a Internet. 43
 Distrugge tali dati allo scadere del termine di conservazione.
 
 Sezione 7:
-Sorveglianza del traffico all’interno di reti di telecomunicazione
-interne o di centralini privati
+Sorveglianza del traffico all’interno di reti di telecomunicazione interne
+o di centralini privati
 Art. 28
 
 Preparazione della sorveglianza
@@ -1121,22 +1154,7 @@ Se l’ordine di sorveglianza prevede la sorveglianza della corrispondenza del t
 di una rete di telecomunicazione interna o di un centralino privato, il Servizio
 determina le modalità di esecuzione della sorveglianza previa intesa con l’esercente
 di tale rete o centralino e, se necessario, con l’autorità che ha ordinato la sorveglianza.
-
-42
-43
-
-16
-
-Nuovo testo giusta il n. I dell’O del 23 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5955).
-Nuovo testo giusta il n. I dell’O del 23 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5955).
-
-Corrispondenza postale e traffico delle telecomunicazioni. O
-
 Art. 29
-
-780.11
 
 Esecuzione della sorveglianza
 
@@ -1158,17 +1176,31 @@ Emolumenti e indennità
 
 care loro l’importo prevedibile degli emolumenti risultanti dalla sorveglianza in
 questione.
-Art. 31
+
+43
+44
+
+Nuovo testo giusta il n. I dell’O del 23 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5955).
+Abrogati dall’art. 7 dell’O del 7 apr. 2004 sulle tasse e indennità nell’ambito della
+sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni,
+con effetto dal 1° mag. 2004 (RU 2004 2021).
+
+17
+
+780.11
+
+Misure di sorveglianza
+
+Art. 3145
 
 Fatturazione
 
-1 Dopo la fine della sorveglianza, il Servizio stila una fattura indicante tutte le pre-
-
-stazioni fornite all’autorità che ha ordinato la sorveglianza.
-2 Gli offerenti di servizi postali o di prestazioni di telecomunicazione trasmettono al
-
-Servizio i loro conteggi al più tardi due mesi dopo la fine della sorveglianza.
-Art. 3245
+La fatturazione delle prestazioni fornite dal Servizio nonché dagli offerenti di servizi
+postali e di telecomunicazione è retta dall’articolo 5 dell’ordinanza del 7 aprile
+200446 sugli emolumenti e le indennità per la sorveglianza della corrispondenza
+postale e del traffico delle telecomunicazioni.
+Art. 3247
 
 Rimedi giuridici
 
@@ -1180,10 +1212,6 @@ Art. 33
 Esecuzione
 
 1 Il Dipartimento disciplina:
-
-44
-
-45
 
 a.
 
@@ -1198,30 +1226,25 @@ in funzione dell’urgenza;
 c.
 
 le esigenze relative alle domande d’informazioni, di cui agli articoli 22 e 27;
-Abrogati dall’art. 7 dell’O del 7 apr. 2004 sulle tasse e indennità nell’ambito della
-sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni
-(RU 2004 2021).
-Nuovo testo giusta il n. II 77 dell’O dell’8 nov. 2006 (revisione totale dell’organizzazione
-giudiziaria federale), in vigore dal 1° gen. 2007 (RU 2006 4705).
-
-17
-
-780.11
-
-Misure di sorveglianza
 
 d.
 
 se necessario, le indicazioni tecniche supplementari di cui all’articolo 15
 capoverso 2;
 
-e.
-
-...46
-
+e.48 ...
 1bis Il Servizio disciplina per il tramite di direttive i dettagli tecnici e amministrativi
-dei singoli tipi di sorveglianza.47
+
+dei singoli tipi di sorveglianza.49
 2 Esso determina forma e contenuto dei moduli seguenti:
+
+45
+46
+47
+48
+49
+
+18
 
 a.
 
@@ -1238,6 +1261,18 @@ c.
 il modulo che le autorità di cui all’articolo 14 capoverso 2 LSCPT utilizzano
 per richiedere al Servizio le informazioni di cui agli articoli 22 e 27.
 
+Nuovo testo giusta il n. II dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4337).
+RS 780.115.1
+Nuovo testo giusta il n. II 77 dell’O dell’8 nov. 2006 (revisione totale dell’organizzazione
+giudiziaria federale), in vigore dal 1° gen. 2007 (RU 2006 4705).
+Abrogata dal n. I dell’O del 12 mar. 2004, con effetto dal 1° apr. 2004 (RU 2004 1431).
+Introdotto dal n. I dell’O del 12 mar. 2004, in vigore dal 1° apr. 2004 (RU 2004 1431).
+
+Sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni O
+
+780.11
+
 3 Se emana le istruzioni tecniche di cui al capoverso 1 lettera e, il Dipartimento
 
 impartisce agli offerenti di servizi postali o di telecomunicazione termini ragionevoli
@@ -1246,12 +1281,12 @@ Art. 34
 
 Abrogazione del diritto previgente
 
-L’ordinanza del 1° dicembre 199748 sul servizio di sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni è abrogata.
+L’ordinanza del 1° dicembre 199750 sul servizio di sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni è abrogata.
 Art. 35
 
 Modifica del diritto vigente
 
-...49
+...51
 Art. 36
 
 Disposizioni transitorie
@@ -1267,23 +1302,7 @@ della sorveglianza.
 3 Gli offerenti di servizi postali o di telecomunicazione comunicano al Servizio, nei
 
 tre mesi successivi all’entrata in vigore della presente ordinanza, quali forme di sorveglianza sono in grado di eseguire tra quelle concernenti i servizi da essi offerti.
-Essi prendono i provvedimenti necessari al fine di potere eseguire tali forme di sor46
-47
-48
-49
-
-18
-
-Abrogata dal n. I dell’O del 12 mar. 2004 (RU 2004 1431).
-Introdotto dal n. I dell’O del 12 mar. 2004 (RU 2004 1431).
-[RU 1997 3022]
-La mod. può essere consultata alla RU 2001 3111.
-
-Corrispondenza postale e traffico delle telecomunicazioni. O
-
-780.11
-
-veglianza entro i termini impartiti di volta in volta dal Servizio e lo avvertono non
+Essi prendono i provvedimenti necessari al fine di potere eseguire tali forme di sorveglianza entro i termini impartiti di volta in volta dal Servizio e lo avvertono non
 appena sono in grado di farlo.
 4 Entro il 1° aprile 2004, gli offerenti di prestazioni di telecomunicazione trasmetto-
 
@@ -1292,13 +1311,28 @@ offerenti che già tra il 1° aprile 2003 e il 1° aprile 2004 trasmettono quest
 secondo le nuove esigenze; le spese supplementari non sono addossate alle autorità
 che hanno ordinato la sorveglianza. Il Dipartimento può convenire con gli offerenti
 un riporto dell’inizio della trasmissione dei dati. Tale riporto dipende dalle capacità
-tecniche degli offerenti e può essere fissato al più tardi al momento della soppressione dei centri regionali.50
+tecniche degli offerenti e può essere fissato al più tardi al momento della soppressione dei centri regionali.52
 5 Dal 1° aprile 2003, gli offerenti Internet trasmettono al Servizio i dati raccolti nel
 corso di ogni sorveglianza. Anteriormente a tale data, forniscono le informazioni di
 cui all’articolo 14 LSCPT e trasmettono i dati sul traffico di cui sono in possesso.
-6 ...51
+50
+51
+52
 
-Art. 36a52
+[RU 1997 3022]
+La mod. può essere consultata alla RU 2001 3111.
+Nuovo testo giusta il n. I dell’O del 12 mar. 2004, in vigore dal 1° apr. 2004
+(RU 2004 1431).
+
+19
+
+780.11
+
+Misure di sorveglianza
+
+6 ...53
+
+Art. 36a54
 
 Disposizione transitoria relativa alla modifica del 23 giugno 2004
 
@@ -1306,7 +1340,7 @@ Entro il 31 ottobre 2004 gli offerenti di prestazioni di telecomunicazione devon
 registrare i dati menzionati nell’articolo 19a concernenti i clienti la cui carta SIM
 prepagata è stata messa in servizio dopo il 1° novembre 2002. Trascorso questo
 termine, i numeri dei clienti non registrati sono posti fuori servizio.
-Art. 36b53
+Art. 36b55
 
 Disposizione transitoria sulla modifica del 23 novembre 2011
 
@@ -1321,34 +1355,29 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2002.
 
-50
-51
-
-52
 53
-
-Nuovo testo giusta il n. I dell’O del 12 mar. 2004 (RU 2004 1431).
-Abrogato dall’art. 7 dell’O del 7 apr. 2004 sulle tasse e indennità nell’ambito della
-sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni
-(RU 2004 2021).
-Introdotto dal n. I dell’O del 23 giu. 2004, in vigore dal 1° ago. 2004 (RU 2004 3383).
-Introdotto dal n. I dell’O del 23 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5955).
-
-19
-
-780.11
-
-Misure di sorveglianza
-
-Allegato54
-(art. 2)
-
-Termini e abbreviazioni
 
 54
 55
 
 20
+
+Abrogato dall’art. 7 dell’O del 7 apr. 2004 sulle tasse e indennità nell’ambito della
+sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni,
+con effetto dal 1° mag. 2004 (RU 2004 2021).
+Introdotto dal n. I dell’O del 23 giu. 2004, in vigore dal 1° ago. 2004 (RU 2004 3383).
+Introdotto dal n. I dell’O del 23 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5955).
+
+Sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni O
+
+780.11
+Allegato56
+(art. 2)
+
+Termini e abbreviazioni
+
+56
+57
 
 1.
 
@@ -1392,7 +1421,7 @@ telecomunicazioni e della fatturazione;
 8.
 
 Elementi d’indirizzo: i parametri di comunicazione e gli elementi di numerazione quali gli indicativi, i numeri di chiamata e i numeri brevi (art. 3 lett. f
-della L del 30 apr. 199755 sulle telecomunicazioni; LTC);
+della L del 30 apr. 199757 sulle telecomunicazioni; LTC);
 
 9.
 
@@ -1403,18 +1432,19 @@ Nuovo testo giusta il n. I dell’O del 23 nov. 2011, in vigore dal 1° gen. 201
 (RU 2011 5955).
 RS 784.10
 
-Corrispondenza postale e traffico delle telecomunicazioni. O
+21
 
 780.11
 
+Misure di sorveglianza
+
 10. Numero E.164: l’elemento d’indirizzo del piano di numerazione E.164 (cfr.
-capitolo 2 dell’O del 6 ott. 199756 concernente gli elementi d’indirizzo nel
+capitolo 2 dell’O del 6 ott. 199758 concernente gli elementi d’indirizzo nel
 settore delle telecomunicazioni);
 11. Numero IMEI (International Mobile Equipment Identity): il numero internazionale identificativo degli apparecchi di telefonia mobile;
 12. Numero IMSI (International Mobile Subscribers Identity): il numero internazionale identificativo dell’utente in una rete di telefonia mobile;
 13. Indirizzo IP (Internet Protocol Address): il numero identificativo di tutti gli
-apparecchi collegati a una rete informatica che impiegano il protocollo
-Internet;
+apparecchi collegati a una rete informatica che impiegano il protocollo Internet;
 14. Indirizzo MAC (Media Access Control Address): il codice hardware sulla
 scheda di rete o sull’adattatore di rete utilizzato come indirizzo univoco al
 livello dello strato 2 OSI;
@@ -1438,23 +1468,22 @@ permette il trasferimento di dati a pacchetto tramite GSM;
 26. UMTS (Universal Mobile Telecommunications System): lo standard della
 terza generazione di telefonia mobile;
 27. LTE (Long Term Evolution): lo standard della quarta generazione di telefonia mobile;
-56
+58
+
+22
 
 RS 784.104
 
-21
+Sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni O
 
 780.11
-
-Misure di sorveglianza
 
 28. Modello di riferimento OSI (Open Systems Interconnection): il modello conforme alla norma ISO 7498 per l’interconnessione di architetture di comunicazione aperte nelle reti informatiche;
 29. Strato 2 OSI: il collegamento (Data Link Layer) nel modello OSI;
 30. Strato 3 OSI: la rete (Network Layer) nel modello OSI;
 31. Ethernet: famiglia di tecnologie di rete degli strati 1 e 2 OSI fondati sulla
 norma IEEE 802.3;
-32. Network Access Server (NAS): server gestito da un fornitore di accesso a
-Internet per permettere ai clienti l’accesso a Internet;
+32. Network Access Server (NAS): server gestito da un fornitore di accesso a Internet per permettere ai clienti l’accesso a Internet;
 33. Messaggistica istantanea (Instant Messaging): la comunicazione sincrona in
 tempo reale fra due o più utenti. Esistono diversi servizi di messaggistica
 istantanea e in parte utilizzano protocolli proprietari. Spesso, oltre ai messaggi di testo, è possibile trasmettere contenuti multimediali.
@@ -1474,4 +1503,10 @@ informale che elabora la maggior parte degli standard per Internet;
 sostenibile delle reti di telecomunicazione e dell’informazione;
 42. UIT-T: il settore dell’UIT che emette raccomandazioni in materia di standardizzazione della telecomunicazione.
 
-22
+23
+
+780.11
+
+24
+
+Misure di sorveglianza
