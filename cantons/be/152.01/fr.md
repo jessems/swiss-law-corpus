@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.01"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/128509/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/128518/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22883"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Loi
 sur l'organisation du Conseil-exécutif et de l'administration (Loi
 d'organisation, LOCA)
-du 20.06.1995 (état au 01.01.2016)
+du 20.06.1995 (état au 01.01.2017)
 
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
@@ -38,8 +38,7 @@ Il se compose de sept membres.
 Art. 2
 Obligations gouvernementales
 1
-Le Conseil-exécutif s'acquitte de ses obligations en accomplissant en
-particulier les tâches suivantes:
+Le Conseil-exécutif s'acquitte de ses obligations en accomplissant en particulier les tâches suivantes:
 a
 
 il suit et analyse le cours des événements d'importance pour le canton et
@@ -48,8 +47,7 @@ b
 il se consacre à l'étude de questions fondamentales de grande portée;
 c
 il définit pour sa politique gouvernementale des objectifs et des stratégies
-clairs, les ajuste aux moyens disponibles et veille à une mise en uvre
-efficace et respectueuse des délais;
+clairs, les ajuste aux moyens disponibles et veille à une mise en uvre ef ficace et respectueuse des délais;
 d
 il planifie et coordonne les activités essentielles des autorités cantonales;
 e
@@ -72,7 +70,7 @@ Programme gouvernemental de législature
 1
 Au début de chaque législature, le Conseil-exécutif fixe les objectifs et les
 stratégies de sa politique dans le programme gouvernemental de législature.
-Celui fournit en particulier des indications sur
+Celui-ci fournit en particulier des indications sur
 a
 
 les intentions et les considérations fondamentales qui guident le Conseilexécutif en sa qualité d’autorité collégiale pendant la législature;
@@ -88,16 +86,13 @@ l’évolution des finances cantonales;
 f
 sa vision de l’avenir ultérieur à la législature.
 2
-Le programme gouvernemental de législature est harmonisé avec le plan
-intégré «mission-financement», avec le plan directeur cantonal et avec les
-principales planifications sectorielles.
+Le programme gouvernemental de législature est harmonisé avec le plan intégré «mission-financement», avec le plan directeur cantonal et avec les principales planifications sectorielles.
 
 1.1.2 Organisation et procédure
 Art. 3
 Principe
 1
-Le Conseil-exécutif prend en collège les décisions fondamentales et les
-décisions de grande portée.
+Le Conseil-exécutif prend en collège les décisions fondamentales et les décisions de grande portée.
 Art. 4
 Délibérations
 1
@@ -108,8 +103,7 @@ Il consacre des entretiens particuliers et des journées de réflexion aux enjeu
 fondamentaux.
 3
 
-Chaque membre du Conseil-exécutif peut en tout temps demander la
-convocation d'une séance.
+Chaque membre du Conseil-exécutif peut en tout temps demander la convocation d'une séance.
 Art. 5
 Prise de décisions
 1
@@ -117,9 +111,8 @@ Le Conseil-exécutif délibère valablement si quatre au moins de ses membres
 sont présents.
 2
 
-Le Conseil-exécutif prend ses décisions à la majorité des voix. Pour être
-valable, une décision doit réunir les voix de trois membres au moins.
-L'abstention n'est pas admise.
+Le Conseil-exécutif prend ses décisions à la majorité des voix. Pour être valable, une décision doit réunir les voix de trois membres au moins. L'abstention
+n'est pas admise.
 
 3
 
@@ -132,8 +125,7 @@ voix, son vote compte double.
 4
 
 En cas de catastrophe ou en situation d'urgence, les décisions sont arrêtées
-conformément à la loi sur les secours en cas de catastrophe et la défense
-générale1). *
+conformément à la loi sur les secours en cas de catastrophe et la défense gé nérale1). *
 Art. 6
 Récusation
 1
@@ -147,9 +139,7 @@ pas un motif de récusation.
 Art. 7
 Information
 1
-Le Conseil-exécutif informe le public sur ses activités conformément aux
-principes inscrits dans la Constitution 4) et dans la loi sur l'information du
-public5).
+Le Conseil-exécutif informe le public sur ses activités conformément aux principes inscrits dans la Constitution4) et dans la loi sur l'information du public 5).
 2
 
 Les délibérations du Conseil-exécutif ne sont pas publiques.
@@ -161,15 +151,17 @@ Les membres du Conseil-exécutif se remplacent mutuellement.
 Art. 9
 Délégations gouvernementales
 1
-Le Conseil-exécutif peut constituer parmi ses membres des cellules de
-réflexion pour traiter les affaires relevant de domaines particuliers. Ces cellules
+Le Conseil-exécutif peut constituer parmi ses membres des cellules de réflexion pour traiter les affaires relevant de domaines particuliers. Ces cellules
 comptent en règle générale trois membres.
 Art. 10
 Délégués
 1
-Le Conseil-exécutif peut confier à des délégués des tâches déterminées
-limitées dans le temps.
-
+Le Conseil-exécutif peut confier à des délégués des tâches déterminées limitées dans le temps.
+Art. 11
+Crédit de représentation
+1
+Le Conseil-exécutif dispose d'un crédit de représentation. Le montant en est
+défini chaque année dans le budget.
 1)
 
 2)
@@ -187,12 +179,6 @@ RSB 107.1
 152.01
 
 4
-
-Art. 11
-Crédit de représentation
-1
-Le Conseil-exécutif dispose d'un crédit de représentation. Le montant en est
-défini chaque année dans le budget.
 
 1.1.3 Président ou présidente du gouvernement
 Art. 12
@@ -228,46 +214,40 @@ L'élection a lieu selon les dispositions régissant l'élection du président o
 la présidente du gouvernement.
 3
 
-Le nouveau président ou la nouvelle présidente du gouvernement peut,
-d'entente avec le collège, autoriser le président sortant ou la présidente
-sortante à poursuivre la conduite d'une affaire commencée durant la période de
-fonctions précédente.
+Le nouveau président ou la nouvelle présidente du gouvernement peut, d'entente avec le collège, autoriser le président sortant ou la présidente sortante à
+poursuivre la conduite d'une affaire commencée durant la période de fonctions
+précédente.
 Art. 15
 Décision présidentielle
 1
-Dans les cas d'urgence particulière, le président ou la présidente du
-gouvernement ordonne des mesures provisoires. S'il est impossible de réunir
-le Conseil-exécutif en séance ordinaire ou extraordinaire, le président ou la
-présidente décide en lieu et place du gouvernement.
+Dans les cas d'urgence particulière, le président ou la présidente du gouvernement ordonne des mesures provisoires. S'il est impossible de réunir le
+Conseil-exécutif en séance ordinaire ou extraordinaire, le président ou la présidente décide en lieu et place du gouvernement.
+2
+
+Le président ou la présidente du gouvernement peut en outre à titre exceptionnel décider en lieu et place du Conseil-exécutif s'il ne peut y avoir de doute
+quant à la manière de régler l'affaire.
 
 5
 
 152.01
 
-2
-
-Le président ou la présidente du gouvernement peut en outre à titre
-exceptionnel décider en lieu et place du Conseil-exécutif s'il ne peut y avoir de
-doute quant à la manière de régler l'affaire.
 3
 
 Les décisions présidentielles au sens du 1 er et du 2e alinéa sont soumises
 sans délai au Conseil-exécutif pour approbation.
 4
 
-Le Conseil-exécutif peut déléguer au président ou à la présidente du
-gouvernement la compétence exclusive de régler des affaires de caractère
-formel.
+Le Conseil-exécutif peut déléguer au président ou à la présidente du gouvernement la compétence exclusive de régler des affaires de caractère formel.
 
 1.1.4 Membres du Conseil-exécutif
 Art. 16
-Eligibilité, serment ou promesse
+Serment ou promesse *
 1
-L'élection ou la réélection au Conseil-exécutif n'est plus possible lorsque le
-candidat ou la candidate a atteint l'âge de 65 ans.
+A l’issue de leur élection ou de leur réélection, les membres du Conseil-exécutif prêtent serment ou font la promesse devant le Grand Conseil. *
 2
 
-A l'issue de leur élection ou de leur réélection, les membres du Conseilexécutif prêtent serment ou font la promesse devant le Grand Conseil.
+…*
+
 Art. 17 *
 Activités annexes
 1
@@ -278,34 +258,30 @@ aucune autre activité professionnelle.
 
 Avec l’approbation du Conseil-exécutif, ils peuvent siéger dans les organes
 administratifs d’entreprises et d’organisations économiques ou d’utilité publique
-si l’intérêt du canton le requiert. Le Conseil-exécutif rend compte de ces
-activités dans le rapport de gestion.
+si l’intérêt du canton le requiert. Le Conseil-exécutif rend compte de ces activités dans le rapport de gestion.
 3
 
 Dans les six derniers mois de leur mandat, les membres du Conseil-exécutif
-peuvent, avec l’approbation du Conseil-exécutif, exercer une autre activité
-annexe pour autant qu’aucun intérêt public prépondérant ne s’y oppose. Le
-Conseil-exécutif communique les activités annexes approuvées à la
-Commission de gestion, les publie dans la Feuille officielle cantonale et en
-rend compte dans le rapport de gestion.
+peuvent, avec l’approbation du Conseil-exécutif, exercer une autre activité annexe pour autant qu’aucun intérêt public prépondérant ne s’y oppose. Le
+Conseil-exécutif communique les activités annexes approuvées à la Commission de gestion, les publie dans la Feuille officielle cantonale et en rend compte
+dans le rapport de gestion.
 4
 
-La rémunération obtenue dans l'exercice de tels mandats est versée au
-canton, à l'exception des jetons de présence et des remboursements de frais.
+Toutes les rémunérations obtenues dans l’exercice de tels mandats reviennent au canton. *
 5
 
 Le Conseil-exécutif arrête la décision d’approbation en qualité de dernière
 instance cantonale.
-
-152.01
-
-6
-
 Art. 17a * Election à l’Assemblée fédérale
 1
 Les membres du Conseil-exécutif qui sont élus à l’Assemblée fédérale
 quittent leurs fonctions gouvernementales au plus tard six mois après avoir pris
 leur mandat parlementaire.
+
+152.01
+
+6
+
 Art. 18
 Immunité
 1
@@ -324,8 +300,7 @@ d
 e
 
 dirige l'état-major du Conseil-exécutif;
-seconde le Conseil-exécutif et le président ou la présidente du
-gouvernement dans l'accomplissement de leurs tâches;
+seconde le Conseil-exécutif et le président ou la présidente du gouvernement dans l'accomplissement de leurs tâches;
 assure la liaison avec le Grand Conseil;
 seconde la présidence du Grand Conseil et celle du Conseil-exécutif dans
 la coordination de leurs activités;
@@ -337,12 +312,10 @@ la loi sur le Grand Conseil.
 Art. 20
 Organisation
 1
-L’administration cantonale se compose de l’administration centrale et de
-l’administration cantonale décentralisée. *
+L’administration cantonale se compose de l’administration centrale et de l’administration cantonale décentralisée. *
 2
 
-L'administration cantonale comprend en outre les unités administratives
-régionales conformément à la loi.
+L'administration cantonale comprend en outre les unités administratives régionales conformément à la loi.
 3
 
 Dans les limites de la Constitution, l'accomplissement de tâches cantonales
@@ -352,17 +325,16 @@ l'administration.
 
 Le Conseil-exécutif veille à l'organisation efficace de l'administration dans les
 limites de la Constitution et de la loi. Il l'adapte aux conditions nouvelles.
+Art. 21
+Répartition des tâches
+1
+Le Conseil-exécutif définit par voie d'ordonnance, dans les limites de la présente loi, les tâches des Directions et de la Chancellerie d'Etat ainsi que des
+offices et des autres unités administratives qui leur sont assimilées.
 
 7
 
 152.01
 
-Art. 21
-Répartition des tâches
-1
-Le Conseil-exécutif définit par voie d'ordonnance, dans les limites de la
-présente loi, les tâches des Directions et de la Chancellerie d'Etat ainsi que
-des offices et des autres unités administratives qui leur sont assimilées.
 2
 
 Il peut confier le détail de l'attribution des tâches au sein des offices et des
@@ -370,11 +342,11 @@ unités administratives qui leur sont assimilées au membre compétent du
 Conseil-exécutif (directeur, directrice).
 Art. 21a * Conclusion de conventions-programmes avec la Confédération
 1
-Le Conseil-exécutif est compétent pour conclure des conventionsprogrammes avec la Confédération.
+Le Conseil-exécutif est compétent pour conclure des conventions-programmes avec la Confédération.
 2
 
-Le Conseil-exécutif procède à l'audition des communes ou de leurs
-groupements d'intérêts avant de conclure une convention-programme, si celleci touche les intérêts communaux.
+Le Conseil-exécutif procède à l'audition des communes ou de leurs groupements d'intérêts avant de conclure une convention-programme, si celle-ci
+touche les intérêts communaux.
 Art. 22 *
 Contrats de prestations
 1
@@ -384,8 +356,7 @@ contrats de prestations qui en particulier précisent la définition des produit
 fixent le solde des produits.
 2
 
-Le Conseil-exécutif règle le contenu et la périodicité des contrats de
-prestations par voie d'ordonnance.
+Le Conseil-exécutif règle le contenu et la périodicité des contrats de prestations par voie d'ordonnance.
 Art. 23
 Direction
 1
@@ -394,8 +365,7 @@ Le Conseil-exécutif est responsable de la conduite de l'administration. Il veil
 aux besoins de la population.
 2
 
-Chaque membre du Conseil-exécutif est à la tête d'une Direction, qui est
-placée sous sa responsabilité politique.
+Chaque membre du Conseil-exécutif est à la tête d'une Direction, qui est placée sous sa responsabilité politique.
 3
 
 Le chancelier ou la chancelière dirige la Chancellerie d'Etat, qui sert d'étatmajor au Grand Conseil et au Conseil-exécutif et assure la liaison entre ces
@@ -406,26 +376,25 @@ Principes et outils de direction
 1
 Le Conseil-exécutif met l’accent sur
 a
-
-la direction stratégique,
-
-152.01
-
-8
-
 b
 c
 d
 
+la direction stratégique,
 les effets produits par l’action publique,
 les prestations fournies par l’administration,
 les coûts et les rentrées financières.
+
+152.01
 2
+
+8
+
 Le Conseil-exécutif et ses membres
+
 a
 
-se dotent d’instruments de gestion et d’organisation modernes et en
-assurent l’actualisation;
+se dotent d’instruments de gestion et d’organisation modernes et en assurent l’actualisation;
 b
 énoncent les grandes lignes de la conduite des affaires publiques, fixent
 des objectifs à l’administration et définissent des priorités;
@@ -449,9 +418,8 @@ L'administration centrale se compose de sept Directions et de la Chancellerie
 d'Etat.
 2
 
-Les Directions et la Chancellerie d'Etat se composent d'offices et d'unités
-administratives assimilées. Le Conseil-exécutif désigne par voie d'ordonnance
-les offices et les unités administratives qui leur sont assimilées.
+Les Directions et la Chancellerie d'Etat se composent d'offices et d'unités administratives assimilées. Le Conseil-exécutif désigne par voie d'ordonnance les
+offices et les unités administratives qui leur sont assimilées.
 3
 
 Chaque Direction dispose d'un secrétariat général.
@@ -481,41 +449,28 @@ donne son accord.
 Art. 27 *
 Direction de l'économie publique
 1
-La Direction de l’économie publique accomplit les tâches qui lui sont
-attribuées dans les domaines du développement économique, du marché de
-l’emploi, de l’agriculture y compris la formation professionnelle, des affaires
-vétérinaires, de l’économie forestière, de la protection de la nature, de la
-pêche, de la chasse et dans d’autres secteurs relevant de la protection de
-l'environnement.
+La Direction de l’économie publique accomplit les tâches qui lui sont attribuées dans les domaines du développement économique, du marché de l’emploi, de l’agriculture y compris la formation professionnelle, des affaires vétérinaires, de l’économie forestière, de la protection de la nature, de la pêche, de
+la chasse et dans d’autres secteurs relevant de la protection de l'environnement.
 Art. 28 *
 Direction de la santé publique et de la prévoyance sociale
 1
 La Direction de la santé publique et de la prévoyance sociale accomplit les
-tâches qui lui sont attribuées dans les domaines de la santé et de l’aide
-sociale, de l’aide aux victimes d’infractions, de l’intégration de la population
-étrangère, ainsi que celles relevant de la législation sur les médicaments, les
-stupéfiants, les denrées alimentaires et les toxiques, de même que celles
-relevant du domaine de la protection de l’environnement.
+tâches qui lui sont attribuées dans les domaines de la santé et de l’aide sociale, de l’aide aux victimes d’infractions, de l’intégration de la population étrangère, ainsi que celles relevant de la législation sur les médicaments, les stupéfiants, les denrées alimentaires et les toxiques, de même que celles relevant
+du domaine de la protection de l’environnement.
 Art. 29 *
 
 Direction de la justice, des affaires communales et des affaires
 ecclésiastiques
 1
-La Direction de la justice, des affaires communales et des affaires
-ecclésiastiques accomplit les tâches qui lui sont attribuées dans les domaines
-de la Constitution, de l’organisation judiciaire, des affaires ecclésiastiques, des
-affaires communales, de l’aménagement du territoire, de la police des
-constructions, de la protection de l’enfant et de l’adulte, de l’aide à la jeunesse
-et à la famille, de la justice administrative, de la prévoyance professionnelle, du
-notariat et du barreau, de la surveillance des fondations et des assurances
-sociales.
+La Direction de la justice, des affaires communales et des affaires ecclésiastiques accomplit les tâches qui lui sont attribuées dans les domaines de la
+Constitution, de l’organisation judiciaire, des affaires ecclésiastiques, des affaires communales, de l’aménagement du territoire, de la police des constructions, de la protection de l’enfant et de l’adulte, de l’aide à la jeunesse et à la
+famille, de la justice administrative, de la prévoyance professionnelle, du nota riat et du barreau, de la surveillance des fondations et des assurances sociales.
 Art. 30 *
 Direction de la police et des affaires militaires
 1
 La Direction de la police et des affaires militaires accomplit les tâches qui lui
-sont attribuées dans les domaines des affaires de police, de la circulation
-routière et de la navigation, de l'état civil et du droit de cité, de l'immigration, de
-la privation de liberté, des affaires militaires, de la protection de la population et
+sont attribuées dans les domaines des affaires de police, de la circulation routière et de la navigation, de l'état civil et du droit de cité, de l'immigration, de la
+privation de liberté, des affaires militaires, de la protection de la population et
 de la protection civile, de l’approvisionnement économique ainsi que du sport.
 
 152.01
@@ -532,28 +487,20 @@ l'administration.
 Art. 32 *
 Direction de l'instruction publique
 1
-La Direction de l'instruction publique accomplit les tâches qui lui sont
-attribuées dans les domaines de la formation et de la culture.
+La Direction de l'instruction publique accomplit les tâches qui lui sont attribuées dans les domaines de la formation et de la culture.
 Art. 33 *
 Direction des travaux publics, des transports et de l'énergie
 1
 La Direction des travaux publics, des transports et de l'énergie accomplit les
-tâches qui lui sont attribuées dans les domaines des constructions, de
-l'administration des domaines, de la géoinformation et de l’infrastructure des
-données géographiques, de la construction des routes, des transports publics,
-de l'aménagement des eaux, de l'utilisation et de la protection des eaux, de
-l'énergie, des déchets et d'autres secteurs relevant de la protection de
-l'environnement; elle coordonne les activités déployées dans le domaine de la
-protection de l'environnement. *
+tâches qui lui sont attribuées dans les domaines des constructions, de l'administration des domaines, de la géoinformation et de l’infrastructure des données géographiques, de la construction des routes, des transports publics, de
+l'aménagement des eaux, de l'utilisation et de la protection des eaux, de l'énergie, des déchets et d'autres secteurs relevant de la protection de l'environnement; elle coordonne les activités déployées dans le domaine de la protection
+de l'environnement. *
 Art. 34
 Chancellerie d'Etat
 1
 La Chancellerie d’Etat remplit les fonctions d’état-major qui sont les siennes
-et accomplit les tâches qui lui sont attribuées dans les domaines de la
-planification politique, des droits politiques, de la publication officielle des actes
-législatifs, de l’information du public, des langues, de l’accompagnement
-législatif, des affaires du Jura bernois, de l’égalité entre la femme et l’homme,
-et des archives. *
+et accomplit les tâches qui lui sont attribuées dans les domaines de la planification politique, des droits politiques, de la publication officielle des actes législatifs, de l’information du public, des langues, de l’accompagnement législatif,
+des affaires du Jura bernois, de l’égalité entre la femme et l’homme, et des archives. *
 2
 
 Au sein de l'administration cantonale, la Chancellerie d'Etat a le statut d'une
@@ -563,8 +510,7 @@ Direction.
 Art. 35
 Principes
 1
-Le Conseil-exécutif assure en temps utile et de manière efficace la
-coordination des activités des Directions et de la Chancellerie d'Etat.
+Le Conseil-exécutif assure en temps utile et de manière efficace la coordination des activités des Directions et de la Chancellerie d'Etat.
 2
 
 Il peut confier les affaires qui relèvent de plusieurs unités administratives à un
@@ -583,14 +529,12 @@ une Direction particulière.
 4
 
 Au surplus, toutes les parties concernées échangent spontanément et en
-temps utile les informations dont elles disposent et veillent à la coordination
-rationnelle de l'activité administrative.
+temps utile les informations dont elles disposent et veillent à la coordination rationnelle de l'activité administrative.
 Art. 36
 Corapports
 1
 Si plusieurs Directions ou états-majors sont parties prenantes à une affaire ou
-y sont intéressés, le service auquel incombe la responsabilité principale
-organise une procédure de corapport.
+y sont intéressés, le service auquel incombe la responsabilité principale organise une procédure de corapport.
 2
 
 La Direction des finances prend position sur les affaires relatives aux finances
@@ -598,14 +542,11 @@ cantonales, conformément à la législation sur les finances.
 Art. 37
 Recours à des spécialistes externes
 1
-Le Conseil-exécutif, les Directions et la Chancellerie d'Etat peuvent avoir
-recours à des experts ou expertes extérieurs à l'administration cantonale.
+Le Conseil-exécutif, les Directions et la Chancellerie d'Etat peuvent avoir recours à des experts ou expertes extérieurs à l'administration cantonale.
 2
 
 Ils peuvent constituer des commissions dans lesquelles sont appelés à siéger
-des experts ou expertes ou des personnes représentant des groupes de
-population déterminés. Dans ces commissions, les deux sexes sont si possible
-représentés à raison de 30 pour cent au moins.
+des experts ou expertes ou des personnes représentant des groupes de population déterminés. Dans ces commissions, les deux sexes sont si possible représentés à raison de 30 pour cent au moins.
 3
 
 Les sensibilités spécifiques de la minorité francophone seront également
@@ -633,8 +574,7 @@ noms sont définies à l’annexe 1. *
 4
 
 Le Conseil-exécutif procède aux adaptations de l’annexe requises suite à la
-création, à la suppression ou à la fusion de communes. Il adapte l’annexe
-lorsqu’il approuve le changement de nom d’une commune. *
+création, à la suppression ou à la fusion de communes. Il adapte l’annexe lorsqu’il approuve le changement de nom d’une commune. *
 5
 
 …*
@@ -650,20 +590,11 @@ Les régions administratives et les arrondissements administratifs sont les
 subdivisions administratives décentralisées ordinaires du canton.
 2
 
-Les régions administratives comprennent chacune un ou plusieurs
-arrondissements administratifs et constituent les zones de compétence des
-bureaux du registre foncier et des offices des poursuites et des faillites. *
+Les régions administratives comprennent chacune un ou plusieurs arrondissements administratifs et constituent les zones de compétence des bureaux du
+registre foncier et des offices des poursuites et des faillites. *
 3
 
-Le territoire cantonal est subdivisé comme suit
-administratives avec leurs arrondissements administratifs:
-
-en
-
-cinq
-
-régions
-
+Le territoire cantonal est subdivisé comme suit en cinq régions administratives avec leurs arrondissements administratifs:
 a
 
 région administrative du Jura bernois: arrondissement administratif du
@@ -672,22 +603,19 @@ b
 région administrative du Seeland: arrondissements administratifs de
 Biel/Bienne et du Seeland;
 c
-région administrative de l’Emmental et de la Haute-Argovie:
-arrondissements administratifs de l’Emmental et de la Haute-Argovie;
+région administrative de l’Emmental et de la Haute-Argovie: arrondissements administratifs de l’Emmental et de la Haute-Argovie;
 d
 région administrative de Berne-Mittelland: arrondissement administratif de
 Berne-Mittelland;
 e
 région administrative de l’Oberland: arrondissements administratifs de
-Thoune, du Haut-Simmental et de Gessenay, de Frutigen et du BasSimmental, et d’Interlaken-Oberhasli.
+Thoune, du Haut-Simmental et de Gessenay, de Frutigen et du Bas-Simmental, et d’Interlaken-Oberhasli.
 4
-La répartition des communes entre les arrondissements administratifs est
-précisée à l’annexe 2.
+La répartition des communes entre les arrondissements administratifs est précisée à l’annexe 2.
 5
 
 Le Conseil-exécutif procède aux adaptations de l’annexe requises suite à la
-création, à la suppression ou à la fusion de communes. Il adapte l’annexe
-lorsqu’il approuve le changement de nom d’une commune. *
+création, à la suppression ou à la fusion de communes. Il adapte l’annexe lorsqu’il approuve le changement de nom d’une commune. *
 6
 
 …*
@@ -698,17 +626,13 @@ lorsqu’il approuve le changement de nom d’une commune. *
 
 Art. 39b *
 
-Tâches des autorités des régions et des arrondissements
-administratifs
+Tâches des autorités des régions et des arrondissements administratifs
 1
-La législation spéciale fixe les tâches des autorités des régions
-administratives et des arrondissements administratifs.
+La législation spéciale fixe les tâches des autorités des régions administratives et des arrondissements administratifs.
 Art. 40 *
 Langue officielle dans la région administrative du Seeland
 1
-Dans la région administrative bilingue du Seeland ainsi que dans
-l’arrondissement administratif bilingue de Biel/Bienne, la langue utilisée dans
-une procédure est celle de la personne qui y participe. *
+Dans la région administrative bilingue du Seeland ainsi que dans l’arrondissement administratif bilingue de Biel/Bienne, la langue utilisée dans une procédure est celle de la personne qui y participe. *
 2
 
 Si plusieurs personnes participent à une procédure, la langue utilisée est celle
@@ -724,8 +648,7 @@ La langue utilisée est
 en procédure administrative et en procédure de justice administrative, la
 langue des particuliers participant à la procédure ou de la majorité d'entre
 eux;
-en procédure civile, la langue de la partie défenderesse ou de la partie
-requise;
+en procédure civile, la langue de la partie défenderesse ou de la partie requise;
 en procédure de poursuite pour dettes et de faillite, la langue du débiteur
 ou de la débitrice;
 en procédure pénale, la langue de la personne inculpée.
@@ -733,8 +656,7 @@ en procédure pénale, la langue de la personne inculpée.
 2a Contrôle des finances *
 Art. 40a *
 1
-Le Contrôle des finances est un office indépendant conformément à la
-législation spéciale sur le Contrôle des finances.
+Le Contrôle des finances est un office indépendant conformément à la législation spéciale sur le Contrôle des finances.
 
 3 Dispositions diverses
 3.1 Procédure de consultation et élaboration d'actes législatifs
@@ -746,8 +668,7 @@ L'organisation en incombe à la Direction compétente ou à la Chancellerie
 d'Etat.
 2
 
-Le Conseil-exécutif désigne les autorités et les organisations qui sont
-appelées à participer à chaque procédure de consultation. Les Directions et la
+Le Conseil-exécutif désigne les autorités et les organisations qui sont appelées à participer à chaque procédure de consultation. Les Directions et la
 Chancellerie d'Etat désignent dans leur domaine spécialisé celles qui doivent
 en outre être entendues.
 
@@ -757,8 +678,7 @@ en outre être entendues.
 
 3
 
-Les autorités, organisations et particuliers qui ne comptent pas parmi les
-destinataires reçoivent sur demande le projet en consultation.
+Les autorités, organisations et particuliers qui ne comptent pas parmi les destinataires reçoivent sur demande le projet en consultation.
 4
 
 Les prises de position peuvent être consultées auprès du service compétent
@@ -790,9 +710,8 @@ Ordonnances exploratoires
 Le Conseil-exécutif peut édicter des ordonnances exploratoires si
 a
 
-les réglementations servent à tester de nouvelles tâches, des tâches
-modifiées ou de nouvelles formes d’action de l’administration, de
-nouveaux processus de travail et de nouveaux modes d’organisation;
+les réglementations servent à tester de nouvelles tâches, des tâches modifiées ou de nouvelles formes d’action de l’administration, de nouveaux
+processus de travail et de nouveaux modes d’organisation;
 b
 l’ordonnance est édictée dans le cadre d’un projet-pilote encadré ou d’un
 projet de réforme;
@@ -823,12 +742,10 @@ la durée de validité.
 Les ordonnances exploratoires peuvent contenir des dispositions qui, dans le
 cadre du droit constitutionnel cantonal, des conventions intercantonales et du
 droit fédéral, dérogent aux lois cantonales. Les dispositions légales abrogées
-pour la durée des essais sont indiquées de manière détaillée dans
-l’ordonnance.
+pour la durée des essais sont indiquées de manière détaillée dans l’ordonnance.
 4
 
-Aussitôt qu’il édicte une ordonnance exploratoire, le Conseil-exécutif en
-informe le Grand Conseil et lui fait parvenir les documents correspondants.
+Aussitôt qu’il édicte une ordonnance exploratoire, le Conseil-exécutif en informe le Grand Conseil et lui fait parvenir les documents correspondants.
 5
 
 Le Grand Conseil peut, sur proposition du Conseil-exécutif, prolonger une
@@ -840,8 +757,7 @@ Incompatibilités
 1
 Une personne ne peut pas assumer simultanément deux fonctions
 déclarées incompatibles par la Constitution1) (art. 68, 1er et 2e al. ConstC),
-placées dans un rapport hiérarchique de subordination directe dans
-l'administration cantonale.
+placées dans un rapport hiérarchique de subordination directe dans l'administration cantonale.
 
 a
 b
@@ -857,10 +773,8 @@ c*
 
 parents et enfants, grand-parents et petits-enfants,
 frères et sœurs,
-époux, époux divorcés, partenaires enregistrés, personnes dont le
-partenariat enregistré a été dissous, personnes menant de fait une vie de
-couple, beaux-parents et beaux-enfants, parents par alliance en ligne
-collatérale au 2e degré.
+époux, époux divorcés, partenaires enregistrés, personnes dont le partenariat enregistré a été dissous, personnes menant de fait une vie de
+couple, beaux-parents et beaux-enfants, parents par alliance en ligne collatérale au 2e degré.
 2
 De même, les personnes dont les liens de parenté ou d'alliance sont définis
 au 1er alinéa ne peuvent occuper simultanément des postes placés dans un
@@ -880,24 +794,19 @@ Représentation devant les tribunaux
 1
 Le canton est représenté devant les tribunaux et les instances de recours
 cantonaux ou fédéraux par les organes ou les mandataires de la Chancellerie
-d'Etat ou de la Direction dont le champ d'activité est concerné par l'objet du
-litige, sauf si le Conseil-exécutif en dispose autrement dans un cas particulier.
+d'Etat ou de la Direction dont le champ d'activité est concerné par l'objet du litige, sauf si le Conseil-exécutif en dispose autrement dans un cas particulier.
 2
 
-L'acceptation d'une transaction et le désistement ou l'acquiescement
-nécessitent l'approbation de la Direction compétente ou de la Chancellerie
-d'Etat, dans les limites de leur compétence en matière d'autorisation de
-dépenses. Pour les montants plus importants, le Conseil-exécutif statue
-souverainement.
+L'acceptation d'une transaction et le désistement ou l'acquiescement nécessitent l'approbation de la Direction compétente ou de la Chancellerie d'Etat,
+dans les limites de leur compétence en matière d'autorisation de dépenses.
+Pour les montants plus importants, le Conseil-exécutif statue souverainement.
 Art. 48
 Représentants et représentantes du canton
 1
 Au sein d'organes de personnes morales et de commissions de surveillance,
-les intérêts du canton sont sauvegardés par des représentants ou
-représentantes spécialement désignés, dans la mesure où la législation le
-prévoit ou que le Conseil-exécutif en décide ainsi dans les cas dûment
-motivés. En règle générale, il n'y a pas de représentation particulière au sein
-des institutions subventionnées.
+les intérêts du canton sont sauvegardés par des représentants ou représentantes spécialement désignés, dans la mesure où la législation le prévoit ou
+que le Conseil-exécutif en décide ainsi dans les cas dûment motivés. En règle
+générale, il n'y a pas de représentation particulière au sein des institutions subventionnées.
 2
 
 Les représentants et représentantes du canton s'emploient à faire prévaloir
@@ -916,8 +825,7 @@ qui leur sont subordonnées.
 2
 
 Elles peuvent instaurer des systèmes d’assurance-qualité et, dans des cas
-dûment motivés, faire certifier certaines unités administratives ou certains
-processus par des organismes reconnus.
+dûment motivés, faire certifier certaines unités administratives ou certains processus par des organismes reconnus.
 3
 
 Le Conseil-exécutif peut régler les détails par voie d‘ordonnance.
@@ -928,16 +836,13 @@ Le Conseil-exécutif peut régler les détails par voie d‘ordonnance.
 
 Art. 48b * Sondages
 1
-Pour garantir la qualité et pour évaluer les prestations, les Directions et les
-offices peuvent réaliser ou faire réaliser par des tiers des sondages auprès de
-la population, des bénéficiaires des prestations cantonales ou du personnel.
+Pour garantir la qualité et pour évaluer les prestations, les Directions et les offices peuvent réaliser ou faire réaliser par des tiers des sondages auprès de la
+population, des bénéficiaires des prestations cantonales ou du personnel.
 Art. 48c * Benchmarking
 1
 Pour évaluer les prestations et la qualité des prestations de l’administration,
-les Directions et les offices peuvent effectuer des comparaisons des
-prestations à la fois au sein de l’administration cantonale et avec des services
-d’autres administrations ou participer à des comparaisons de prestations
-réalisées par des tiers.
+les Directions et les offices peuvent effectuer des comparaisons des prestations à la fois au sein de l’administration cantonale et avec des services
+d’autres administrations ou participer à des comparaisons de prestations réalisées par des tiers.
 
 4 Dispositions finales
 Art. 49
@@ -963,11 +868,8 @@ l'organisation et les tâches des Directions et de la Chancellerie d'Etat,
 l'organisation des procédures de corapport,
 l'organisation des procédures de consultation,
 les modalités de désignation des représentants et des représentantes du
-canton, la durée de leur période de fonctions ainsi que le devoir
-d'information et de communication qui leur incombe,
-les détails de la réglementation relative à l’usage des langues dans
-l’arrondissement administratif de Biel/Bienne et, pour les autorités
-régionales, dans l’arrondissement administratif du Seeland,
+canton, la durée de leur période de fonctions ainsi que le devoir d'information et de communication qui leur incombe,
+les détails de la réglementation relative à l’usage des langues dans l’arrondissement administratif de Biel/Bienne et, pour les autorités régionales, dans l’arrondissement administratif du Seeland,
 les principes régissant les activités des services cantonaux sur le marché
 pour l’exploitation marginale du patrimoine administratif,
 l’assurance-qualité des activités de l’administration.
@@ -979,20 +881,16 @@ l’assurance-qualité des activités de l’administration.
 Art. 51
 Rapport avec la législation antérieure
 1
-Les dispositions de la présente loi et ses dispositions d'exécution dans
-lesquelles des tâches sont attribuées aux Directions, à la Chancellerie d'Etat,
-aux offices et aux unités administratives qui leur sont assimilées et dans
-lesquelles sont énoncées les dénominations de ces unités administratives,
-priment les dispositions d'autres actes législatifs en vigueur au moment de
-l'entrée en vigueur de la présente loi.
+Les dispositions de la présente loi et ses dispositions d'exécution dans lesquelles des tâches sont attribuées aux Directions, à la Chancellerie d'Etat, aux
+offices et aux unités administratives qui leur sont assimilées et dans lesquelles
+sont énoncées les dénominations de ces unités administratives, priment les
+dispositions d'autres actes législatifs en vigueur au moment de l'entrée en vigueur de la présente loi.
 2
 
 Le Conseil-exécutif instaure par voie d'ordonnance, dans les deux ans à
-compter de l'entrée en vigueur de la présente loi, la concordance entre les
-dispositions de lois, de décrets, d'ordonnances et d'autres actes législatifs dans
+compter de l'entrée en vigueur de la présente loi, la concordance entre les dispositions de lois, de décrets, d'ordonnances et d'autres actes législatifs dans
 lesquelles sont attribuées des tâches ou énoncées les dénominations d'unités
-administratives, et les dispositions de la présente loi et ses dispositions
-d'exécution.
+administratives, et les dispositions de la présente loi et ses dispositions d'exécution.
 Art. 52
 Modification d'actes législatifs
 1
@@ -1024,11 +922,9 @@ Les actes législatifs suivants sont abrogés:
 4)
 
 loi du 5 décembre 1977 sur les droits de coopération du Laufonnais,
-loi du 19 novembre 1975 fixant les modalités d'engagement et
-d'application de la procédure de rattachement du district de Laufon à un
-canton voisin,
-loi du 13 mai 1992 sur l'adaptation de la législation aux nouvelles
-dénominations des Directions du Conseil-exécutif (loi d'adaptation),
+loi du 19 novembre 1975 fixant les modalités d'engagement et d'application de la procédure de rattachement du district de Laufon à un canton
+voisin,
+loi du 13 mai 1992 sur l'adaptation de la législation aux nouvelles dénominations des Directions du Conseil-exécutif (loi d'adaptation),
 décret du 16 novembre 1939 sur la circonscription du canton de Berne en
 27 districts,
 décret du 1er février 1971 concernant l'organisation du Conseil-exécutif,
@@ -1045,18 +941,15 @@ RSB 152.04
 
 décret du 14 mars 1853 supprimant la publicité des séances du Conseilexécutif,
 décret du 7 novembre 1989 sur l'organisation de la Chancellerie d'Etat,
-décret du 23 mars 1992 concernant l'organisation de la Direction de
-l'économie publique,
+décret du 23 mars 1992 concernant l'organisation de la Direction de l'économie publique,
 décret du 8 septembre 1992 concernant l'organisation de la Direction de
 la santé publique et de la prévoyance sociale,
 décret du 17 septembre 1992 concernant l'organisation de la Direction de
 la justice, des affaires communales et des affaires ecclésiastiques,
-décret du 17 mars 1992 concernant l'organisation de la Direction de la
-police et des affaires militaires,
+décret du 17 mars 1992 concernant l'organisation de la Direction de la police et des affaires militaires,
 décret du 17 septembre 1992 concernant l'organisation de la Direction
 des finances,
-décret du 30 juin 1992 concernant l'organisation de la Direction de
-l'instruction publique,
+décret du 30 juin 1992 concernant l'organisation de la Direction de l'instruction publique,
 décret du 17 septembre 1992 concernant l'organisation de la Direction
 des travaux publics, des transports et de l'énergie,
 décret du 26 février 1952 concernant la langue officielle dans le district de
@@ -1090,11 +983,8 @@ communes suivantes: *
 District germanophone d'Aarberg, ayant pour chef-lieu Aarberg:
 a) Commune municipale d'Aarberg, Commune municipale de Bargen
 (BE), Commune municipale de Grossaffoltern, Commune municipale
-de Kallnach, Commune municipale de Kappelen, Commune
-municipale de Lyss, Commune municipale de Meikirch, Commune
-municipale de Radelfingen, Commune municipale de Rapperswil
-(BE), Commune municipale de Schüpfen, Commune municipale de
-Seedorf (BE).
+de Kallnach, Commune municipale de Kappelen, Commune municipale de Lyss, Commune municipale de Meikirch, Commune municipale de Radelfingen, Commune municipale de Rapperswil (BE),
+Commune municipale de Schüpfen, Commune municipale de Seedorf (BE).
 
 152.01
 2.
@@ -1108,39 +998,28 @@ Seedorf (BE).
 
 District germanophone d'Aarwangen, ayant pour chef-lieu Aarwangen:
 a) Commune municipale d'Aarwangen, Commune municipale d'Auswil,
-Commune municipale de Bannwil, Commune municipale de
-Bleienbach, Commune municipale de Busswil bei Melchnau,
-Commune municipale de Gondiswil, Commune municipale de
-Langenthal, Commune municipale de Lotzwil, Commune municipale
-de Madiswil, Commune municipale de Melchnau, Commune
-municipale d'Obersteckholz, Commune municipale d'Öschenbach,
-Commune municipale de Reisiswil, Commune municipale de
-Roggwil (BE), Commune municipale de Rohrbach, Commune
-municipale de Rohrbachgraben, Commune municipale de
-Rütschelen, Commune municipale de Schwarzhäusern, Commune
-municipale de Thunstetten, Commune municipale d'Ursenbach,
-Commune municipale de Wynau.
+Commune municipale de Bannwil, Commune municipale de Bleienbach, Commune municipale de Busswil bei Melchnau, Commune
+municipale de Gondiswil, Commune municipale de Langenthal,
+Commune municipale de Lotzwil, Commune municipale de Madiswil,
+Commune municipale de Melchnau, Commune municipale d'Obersteckholz, Commune municipale d'Öschenbach, Commune municipale de Reisiswil, Commune municipale de Roggwil (BE), Commune
+municipale de Rohrbach, Commune municipale de Rohrbachgraben,
+Commune municipale de Rütschelen, Commune municipale de
+Schwarzhäusern, Commune municipale de Thunstetten, Commune
+municipale d'Ursenbach, Commune municipale de Wynau.
 District germanophone de Berne, ayant pour chef-lieu Bern:
 a) Commune municipale de Bern, Commune municipale de Bolligen,
-Commune municipale de Bremgarten bei Bern, Commune
-municipale d'Ittigen, Commune municipale de Kirchlindach,
-Commune municipale de Köniz, Commune municipale de Muri bei
-Bern, Commune municipale d'Oberbalm, Commune municipale
-d'Ostermundigen, Commune municipale de Stettlen, Commune
-municipale de Vechigen, Commune municipale de Wohlen bei Bern,
-Commune municipale de Zollikofen.
+Commune municipale de Bremgarten bei Bern, Commune municipale d'Ittigen, Commune municipale de Kirchlindach, Commune municipale de Köniz, Commune municipale de Muri bei Bern, Commune
+municipale d'Oberbalm, Commune municipale d'Ostermundigen,
+Commune municipale de Stettlen, Commune municipale de Vechigen, Commune municipale de Wohlen bei Bern, Commune municipale de Zollikofen.
 District bilingue de Bienne, ayant pour chef-lieu Biel/Bienne:
-a) Commune municipale de Biel/Bienne, Commune municipale
-d'Evilard.
+a) Commune municipale de Biel/Bienne, Commune municipale d'Evilard.
 District germanophone de Büren, ayant pour chef-lieu Büren:
 a) Commune municipale d'Arch, Commune municipale de Büetigen,
 Commune municipale de Büren an der Aare, Commune municipale
-de Diessbach bei Büren, Commune municipale de Dotzigen,
-Commune municipale de Lengnau (BE), Commune municipale de
-Leuzigen, Commune municipale de Meienried, Commune municipale
-de Meinisberg, Commune municipale d'Oberwil bei Büren,
-Commune municipale de Pieterlen, Commune municipale de Rüti bei
-Büren, Commune municipale de Wengi.
+de Diessbach bei Büren, Commune municipale de Dotzigen, Commune municipale de Lengnau (BE), Commune municipale de Leuzigen, Commune municipale de Meienried, Commune municipale de
+Meinisberg, Commune municipale d'Oberwil bei Büren, Commune
+municipale de Pieterlen, Commune municipale de Rüti bei Büren,
+Commune municipale de Wengi.
 
 21
 
@@ -1149,34 +1028,20 @@ Büren, Commune municipale de Wengi.
 6.
 
 District germanophone de Berthoud, ayant pour chef-lieu Burgdorf:
-a) * Commune
-municipale
-d'Aefligen,
-Commune
-municipale
-d'Alchenstorf, Commune municipale de Bäriswil, Commune
-municipale de Burgdorf, Commune municipale d'Ersigen, Commune
-municipale de Hasle bei Burgdorf, Commune municipale de
-Heimiswil, Commune municipale de Hellsau, Commune municipale
-de Hindelbank, Commune municipale de Höchstetten, Commune
-municipale de Kernenried, Commune municipale de Kirchberg (BE),
-Commune municipale de Koppigen, Commune municipale de
-Krauchtal, Commune municipale de Lyssach, Commune municipale
-de Mötschwil, Commune municipale d'Oberburg, Commune
-municipale de Rüdtligen–Alchenflüh, Commune municipale de
-Rumendingen, Commune municipale de Rüti bei Lyssach, Commune
-municipale de Willadingen, Commune municipale de Wynigen.
+a) * Commune municipale d'Aefligen, Commune municipale d'Alchenstorf, Commune municipale de Bäriswil, Commune municipale de
+Burgdorf, Commune municipale d'Ersigen, Commune municipale de
+Hasle bei Burgdorf, Commune municipale de Heimiswil, Commune
+municipale de Hellsau, Commune municipale de Hindelbank, Commune municipale de Höchstetten, Commune municipale de Kernenried, Commune municipale de Kirchberg (BE), Commune municipale
+de Koppigen, Commune municipale de Krauchtal, Commune municipale de Lyssach, Commune municipale de Mötschwil, Commune
+municipale d'Oberburg, Commune municipale de Rüdtligen–Alchenflüh, Commune municipale de Rumendingen, Commune municipale
+de Rüti bei Lyssach, Commune municipale de Willadingen, Commune municipale de Wynigen.
 District francophone de Courtelary, ayant pour chef-lieu Courtelary:
-a) Commune municipale de Corgémont, Commune municipale de
-Cormoret, Commune municipale de Cortébert, Commune municipale
-de Courtelary, Commune municipale de La Ferrière, Commune
-municipale de Mont-Tramelan, Commune municipale d'Orvin,
-Commune municipale de Péry-La Heutte, Commune municipale de
-Renan (BE), Commune municipale de Romont (BE), Commune
-municipale de Saint-Imier, Commune municipale de Sauge,
-Commune municipale de Sonceboz–Sombeval, Commune
-municipale de Sonvilier, Commune municipale de Tramelan,
-Commune municipale de Villeret.
+a) Commune municipale de Corgémont, Commune municipale de Cormoret, Commune municipale de Cortébert, Commune municipale de
+Courtelary, Commune municipale de La Ferrière, Commune municipale de Mont-Tramelan, Commune municipale d'Orvin, Commune
+municipale de Péry-La Heutte, Commune municipale de Renan (BE),
+Commune municipale de Romont (BE), Commune municipale de
+Saint-Imier, Commune municipale de Sauge, Commune municipale
+de Sonceboz–Sombeval, Commune municipale de Sonvilier, Commune municipale de Tramelan, Commune municipale de Villeret.
 District germanophone de Cerlier, ayant pour chef-lieu Erlach:
 a) Commune municipale de Brüttelen, Commune municipale d'Erlach,
 Commune municipale de Finsterhennen, Commune municipale de
@@ -1195,224 +1060,132 @@ Vinelz.
 
 22
 
-District germanophone de Fraubrunnen, ayant pour chef-lieu
-Fraubrunnen:
+District germanophone de Fraubrunnen, ayant pour chef-lieu Fraubrunnen:
 a) * Commune municipale de Bätterkinden, Commune municipale de
 Deisswil bei Münchenbuchsee, Commune municipale de Diemerswil,
-Commune municipale de Fraubrunnen, Commune municipale de
-Jegenstorf, Commune municipale d'Iffwil, Commune municipale de
-Mattstetten, Commune municipale de Moosseedorf, Commune
-municipale de Münchenbuchsee, Commune municipale d'UrtenenSchönbühl,
-Commune
-municipale
-d'Utzenstorf,
-Commune
-municipale de Wiggiswil, Commune municipale de Wiler bei
-Utzenstorf, Commune municipale de Zielebach, Commune
-municipale de Zuzwil (BE).
+Commune municipale de Fraubrunnen, Commune municipale de Jegenstorf, Commune municipale d'Iffwil, Commune municipale de
+Mattstetten, Commune municipale de Moosseedorf, Commune municipale de Münchenbuchsee, Commune municipale d'UrtenenSchönbühl, Commune municipale d'Utzenstorf, Commune municipale de Wiggiswil, Commune municipale de Wiler bei Utzenstorf,
+Commune municipale de Zielebach, Commune municipale de Zuzwil
+(BE).
 10. District germanophone de Frutigen, ayant pour chef-lieu Frutigen:
 a) Commune municipale d'Adelboden, Commune mixte d'Aeschi bei
 Spiez, Commune municipale de Frutigen, Commune municipale de
-Kandergrund, Commune municipale de Kandersteg, Commune
-municipale de Krattigen, Commune municipale de Reichenbach im
-Kandertal.
+Kandergrund, Commune municipale de Kandersteg, Commune municipale de Krattigen, Commune municipale de Reichenbach im Kandertal.
 11. District germanophone d'Interlaken, ayant pour chef-lieu Interlaken:
-a) Commune municipale de Beatenberg, Commune municipale de
-Bönigen, Commune municipale de Brienz (BE), Commune mixte de
-Brienzwiler, Commune municipale de Därligen, Commune
-municipale de Grindelwald, Commune municipale de Gsteigwiler,
-Commune municipale de Gündlischwand, Commune municipale de
-Habkern, Commune municipale de Hofstetten bei Brienz, Commune
-municipale d'Interlaken, Commune mixte d'Iseltwald, Commune
-municipale de Lauterbrunnen, Commune municipale de Leissigen,
-Commune mixte de Lütschental, Commune municipale de Matten
-bei Interlaken, Commune municipale de Niederried bei Interlaken,
-Commune mixte d'Oberried am Brienzersee, Commune municipale
-de Ringgenberg (BE), Commune municipale de Saxeten, Commune
-municipale de Schwanden bei Brienz, Commune municipale
-d'Unterseen, Commune municipale de Wilderswil.
-b) Il comprend en outre les eaux du lac de Brienz touchant aux
-communes riveraines.
+a) Commune municipale de Beatenberg, Commune municipale de Bönigen, Commune municipale de Brienz (BE), Commune mixte de
+Brienzwiler, Commune municipale de Därligen, Commune municipale de Grindelwald, Commune municipale de Gsteigwiler, Commune municipale de Gündlischwand, Commune municipale de Habkern, Commune municipale de Hofstetten bei Brienz, Commune municipale d'Interlaken, Commune mixte d'Iseltwald, Commune municipale de Lauterbrunnen, Commune municipale de Leissigen, Commune mixte de Lütschental, Commune municipale de Matten bei Interlaken, Commune municipale de Niederried bei Interlaken, Commune mixte d'Oberried am Brienzersee, Commune municipale de
+Ringgenberg (BE), Commune municipale de Saxeten, Commune
+municipale de Schwanden bei Brienz, Commune municipale d'Unterseen, Commune municipale de Wilderswil.
+b) Il comprend en outre les eaux du lac de Brienz touchant aux communes riveraines.
 
 23
 
 152.01
 
 12. District germanophone de Konolfingen, ayant pour chef-lieu Schlosswil:
-a) Commune municipale d'Allmendingen, Commune municipale d'Arni
-(BE), Commune municipale de Biglen, Commune municipale de
-Bowil, Commune municipale de Brenzikofen, Commune municipale
-de Freimettigen, Commune municipale de Grosshöchstetten,
-Commune municipale de Häutligen, Commune municipale de
-Herbligen, Commune municipale de Kiesen, Commune municipale
-de Konolfingen, Commune municipale de Landiswil, Commune
-municipale de Linden, Commune municipale de Mirchel, Commune
-municipale de Münsingen, Commune municipale de Niederhünigen,
-Commune municipale d'Oberdiessbach, Commune municipale
-d'Oberhünigen, Commune municipale d'Oberthal, Commune
-municipale d'Oppligen, Commune municipale de Rubigen, Commune
-municipale de Schlosswil, Commune municipale de Tägertschi,
-Commune municipale de Walkringen, Commune municipale de
-Wichtrach, Commune municipale de Worb, Commune municipale de
-Zäziwil.
+a) * Commune municipale d'Allmendingen, Commune municipale d'Arni
+(BE), Commune municipale de Biglen, Commune municipale de Bowil, Commune municipale de Brenzikofen, Commune municipale de
+Freimettigen, Commune municipale de Grosshöchstetten, Commune
+municipale de Häutligen, Commune municipale de Herbligen, Commune municipale de Kiesen, Commune municipale de Konolfingen,
+Commune municipale de Landiswil, Commune municipale de Linden, Commune municipale de Mirchel, Commune municipale de
+Münsingen, Commune municipale de Niederhünigen, Commune municipale d'Oberdiessbach, Commune municipale d'Oberhünigen,
+Commune municipale d'Oberthal, Commune municipale d'Oppligen,
+Commune municipale de Rubigen, Commune municipale de
+Schlosswil, Commune municipale de Walkringen, Commune municipale de Wichtrach, Commune municipale de Worb, Commune municipale de Zäziwil.
 13. District germanophone de Laupen, ayant pour chef-lieu Laupen:
-a) Commune municipale de Clavaleyres, Commune municipale de
-Ferenbalm, Commune municipale de Frauenkappelen, Commune
-municipale de Golaten, Commune municipale de Gurbrü, Commune
-municipale de Kriechenwil, Commune municipale de Laupen,
-Commune municipale de Mühleberg, Commune municipale de
-Münchenwiler, Commune municipale de Neuenegg, Commune
-municipale de Wileroltigen.
+a) Commune municipale de Clavaleyres, Commune municipale de Ferenbalm, Commune municipale de Frauenkappelen, Commune municipale de Golaten, Commune municipale de Gurbrü, Commune
+municipale de Kriechenwil, Commune municipale de Laupen, Commune municipale de Mühleberg, Commune municipale de Münchenwiler, Commune municipale de Neuenegg, Commune municipale de
+Wileroltigen.
 14. District francophone de Moutier, ayant pour chef-lieu Moutier:
-a) * Commune mixte de Belprahon, Commune mixte de Champoz,
-Commune mixte de Corcelles (BE), Commune municipale de Court,
-Commune mixte de Crémines, Commune mixte d'Eschert,
-Commune municipale de Grandval, Commune mixte de Loveresse,
-Commune municipale de Moutier, Commune municipale de
-Perrefitte, Commune municipale de Petit-Val, Commune municipale
-de Rebévelier, Commune municipale de Reconvilier, Commune
-mixte de Roches (BE), Commune municipale de Saicourt, Commune
-mixte de Saules (BE), Commune municipale de Schelten, Commune
-municipale de Seehof, Commune municipale de Sorvilier, Commune
-municipale de Tavannes, Commune mixte de Valbirse.
+a) * Commune mixte de Belprahon, Commune mixte de Champoz, Commune mixte de Corcelles (BE), Commune municipale de Court, Commune mixte de Crémines, Commune mixte d'Eschert, Commune municipale de Grandval, Commune mixte de Loveresse, Commune municipale de Moutier, Commune municipale de Perrefitte, Commune
+municipale de Petit-Val, Commune municipale de Rebévelier, Commune municipale de Reconvilier, Commune mixte de Roches (BE),
+Commune municipale de Saicourt, Commune mixte de Saules (BE),
+Commune municipale de Schelten, Commune municipale de Seehof,
+Commune municipale de Sorvilier, Commune municipale de Tavannes, Commune mixte de Valbirse.
+15. District francophone de La Neuveville, ayant pour chef-lieu La Neuveville:
+a) Commune municipale de La Neuveville, Commune mixte de Nods,
+Commune mixte de Plateau de Diesse.
 
 152.01
 
 24
 
-15. District francophone de La Neuveville, ayant pour chef-lieu La Neuveville:
-a) Commune municipale de La Neuveville, Commune mixte de Nods,
-Commune mixte de Plateau de Diesse.
 16. District germanophone de Nidau, ayant pour chef-lieu Nidau:
-a) Commune municipale d'Aegerten, Commune municipale de
-Bellmund, Commune municipale de Brügg, Commune municipale de
-Bühl, Commune municipale d'Epsach, Commune municipale de
-Hagneck, Commune municipale de Hermrigen, Commune
-municipale de Jens, Commune municipale d'Ipsach, Commune
-municipale de Ligerz, Commune municipale de Merzligen, Commune
-municipale de Mörigen, Commune municipale de Nidau, Commune
-municipale d'Orpund, Commune municipale de Port, Commune
-municipale de Safnern, Commune municipale de Scheuren,
-Commune municipale de Schwadernau, Commune municipale de
-Studen, Commune municipale de Sutz–Lattrigen, Commune
-municipale de Täuffelen, Commune municipale de Twann-Tüscherz,
-Commune municipale de Walperswil, Commune municipale de
-Worben.
-b) Il comprend en outre les eaux du lac de Bienne de la frontière
-neuchâteloise jusqu'à la limite des districts de Bienne et de Nidau.
+a) Commune municipale d'Aegerten, Commune municipale de Bellmund, Commune municipale de Brügg, Commune municipale de
+Bühl, Commune municipale d'Epsach, Commune municipale de Hagneck, Commune municipale de Hermrigen, Commune municipale
+de Jens, Commune municipale d'Ipsach, Commune municipale de
+Ligerz, Commune municipale de Merzligen, Commune municipale de
+Mörigen, Commune municipale de Nidau, Commune municipale
+d'Orpund, Commune municipale de Port, Commune municipale de
+Safnern, Commune municipale de Scheuren, Commune municipale
+de Schwadernau, Commune municipale de Studen, Commune municipale de Sutz–Lattrigen, Commune municipale de Täuffelen, Commune municipale de Twann-Tüscherz, Commune municipale de Walperswil, Commune municipale de Worben.
+b) Il comprend en outre les eaux du lac de Bienne de la frontière neuchâteloise jusqu'à la limite des districts de Bienne et de Nidau.
 17. District germanophone du Bas-Simmental, ayant pour chef-lieu Wimmis:
 a) Commune municipale de Därstetten, Commune mixte de Diemtigen,
-Commune municipale d'Erlenbach im Simmental, Commune
-municipale d'Oberwil im Simmental, Commune municipale de
-Reutigen, Commune municipale de Spiez, Commune municipale de
-Wimmis.
+Commune municipale d'Erlenbach im Simmental, Commune municipale d'Oberwil im Simmental, Commune municipale de Reutigen,
+Commune municipale de Spiez, Commune municipale de Wimmis.
 18. District germanophone d'Oberhasli, ayant pour chef-lieu Meiringen:
-a) Commune municipale de Guttannen, Commune municipale de
-Hasliberg, Commune municipale d'Innertkirchen, Commune
-municipale de Meiringen, Commune mixte de Schattenhalb.
-19. District germanophone du Haut-Simmental, ayant pour chef-lieu
-Blankenburg:
+a) Commune municipale de Guttannen, Commune municipale de Hasliberg, Commune municipale d'Innertkirchen, Commune municipale
+de Meiringen, Commune mixte de Schattenhalb.
+19. District germanophone du Haut-Simmental, ayant pour chef-lieu Blankenburg:
 a) Commune municipale de Boltigen, Commune municipale de Lenk,
 Commune municipale de St. Stephan, Commune municipale de
 Zweisimmen.
 20. District germanophone de Gessenay, ayant pour chef-lieu Saanen:
 a) Commune municipale de Gsteig, Commune municipale de Lauenen,
 Commune municipale de Saanen.
+21. District germanophone de Schwarzenbourg, ayant pour chef-lieu Schwarzenburg:
+a) Commune municipale de Guggisberg, Commune mixte de Rüschegg, Commune municipale de Schwarzenburg.
 
 25
 
 152.01
 
-21. District germanophone de Schwarzenbourg, ayant pour chef-lieu
-Schwarzenburg:
-a) Commune municipale de Guggisberg, Commune mixte de
-Rüschegg, Commune municipale de Schwarzenburg.
 22. District germanophone de Seftigen, ayant pour chef-lieu Belp:
 a) Commune municipale de Belp, Commune municipale de Burgistein,
 Commune municipale de Gelterfingen, Commune municipale de
-Gerzensee, Commune municipale de Gurzelen, Commune
-municipale de Jaberg, Commune municipale de Kaufdorf, Commune
-municipale de Kehrsatz, Commune municipale de Kirchdorf (BE),
-Commune municipale de Kirchenthurnen, Commune municipale de
-Lohnstorf, Commune municipale de Mühledorf (BE), Commune
-municipale
-de
-Mühlethurnen,
-Commune
-municipale
-de
-Niedermuhlern, Commune municipale de Noflen, Commune
-municipale de Riggisberg, Commune municipale de Rüeggisberg,
-Commune municipale de Rümligen, Commune municipale de
-Seftigen, Commune municipale de Toffen, Commune municipale
-d'Uttigen, Commune municipale de Wald (BE), Commune municipale
-de Wattenwil,
+Gerzensee, Commune municipale de Gurzelen, Commune municipale de Jaberg, Commune municipale de Kaufdorf, Commune municipale de Kehrsatz, Commune municipale de Kirchdorf (BE), Commune municipale de Kirchenthurnen, Commune municipale de
+Lohnstorf, Commune municipale de Mühledorf (BE), Commune municipale de Mühlethurnen, Commune municipale de Niedermuhlern,
+Commune municipale de Noflen, Commune municipale de Riggisberg, Commune municipale de Rüeggisberg, Commune municipale
+de Rümligen, Commune municipale de Seftigen, Commune municipale de Toffen, Commune municipale d'Uttigen, Commune municipale de Wald (BE), Commune municipale de Wattenwil,
 23. District germanophone de Signau, ayant pour chef-lieu Langnau:
 a) Commune municipale d'Eggiwil, Commune municipale de Langnau
-im Emmental, Commune municipale de Lauperswil, Commune
-municipale de Rüthenbach im Emmental, Commune municipale de
-Rüderswil, Commune municipale de Schangnau, Commune
-municipale de Signau, Commune municipale de Trub, Commune
-municipale de Trubschachen.
+im Emmental, Commune municipale de Lauperswil, Commune municipale de Rüthenbach im Emmental, Commune municipale de Rüderswil, Commune municipale de Schangnau, Commune municipale
+de Signau, Commune municipale de Trub, Commune municipale de
+Trubschachen.
+24. District germanophone de Thoune, ayant pour chef-lieu Thun:
+a) Commune municipale d'Amsoldingen, Commune municipale de Blumenstein, Commune municipale de Buchholterberg, Commune municipale d'Eriz, Commune municipale de Fahrni, Commune municipale de Forst-Längenbühl, Commune municipale de Heiligenschwendi, Commune municipale de Heimberg, Commune municipale de
+Hilterfingen, Commune municipale de Homberg, Commune municipale de Horrenbach–Buchen, Commune municipale d'Oberhofen am
+Thunersee, Commune municipale d'Oberlangenegg, Commune municipale de Pohlern, Commune municipale de Schwendibach, Commune municipale de Sigriswil, Commune municipale de Steffisburg,
+Commune municipale de Stocken-Höfen, Commune municipale de
+Teuffenthal (BE), Commune municipale de Thierachern, Commune
+municipale de Thun, Commune municipale d'Uebeschi, Commune
+municipale d'Uetendorf, Commune municipale d'Unterlangenegg,
+Commune municipale de Wachseldorn, Commune municipale de
+Zwieselberg.
 
 152.01
+b)
 
 26
 
-24. District germanophone de Thoune, ayant pour chef-lieu Thun:
-a) Commune municipale d'Amsoldingen, Commune municipale de
-Blumenstein, Commune municipale de Buchholterberg, Commune
-municipale d'Eriz, Commune municipale de Fahrni, Commune
-municipale de Forst-Längenbühl, Commune municipale de
-Heiligenschwendi, Commune municipale de Heimberg, Commune
-municipale de Hilterfingen, Commune municipale de Homberg,
-Commune
-municipale
-de
-Horrenbach–Buchen,
-Commune
-municipale d'Oberhofen am Thunersee, Commune municipale
-d'Oberlangenegg, Commune municipale de Pohlern, Commune
-municipale de Schwendibach, Commune municipale de Sigriswil,
-Commune municipale de Steffisburg, Commune municipale de
-Stocken-Höfen, Commune municipale de Teuffenthal (BE),
-Commune municipale de Thierachern, Commune municipale de
-Thun, Commune municipale d'Uebeschi, Commune municipale
-d'Uetendorf, Commune municipale d'Unterlangenegg, Commune
-municipale de Wachseldorn, Commune municipale de Zwieselberg.
-b) Il comprend en outre les eaux du lac de Thoune touchant aux
-communes riveraines.
-25. District germanophone de Trachselwald, ayant pour chef-lieu
-Trachselwald:
-a) Commune municipale d'Affoltern im Emmental, Commune
-municipale de Dürrenroth, Commune municipale d'Eriswil, Commune
-municipale de Huttwil, Commune municipale de Lützelflüh,
-Commune municipale de Rüegsau, Commune municipale de
-Sumiswald, Commune municipale de Trachselwald, Commune
-municipale de Walterswil (BE), Commune municipale de Wyssachen.
-
-27
-
-152.01
-
+Il comprend en outre les eaux du lac de Thoune touchant aux communes riveraines.
+25. District germanophone de Trachselwald, ayant pour chef-lieu Trachselwald:
+a) Commune municipale d'Affoltern im Emmental, Commune municipale de Dürrenroth, Commune municipale d'Eriswil, Commune municipale de Huttwil, Commune municipale de Lützelflüh, Commune
+municipale de Rüegsau, Commune municipale de Sumiswald, Commune municipale de Trachselwald, Commune municipale de Walterswil (BE), Commune municipale de Wyssachen.
 26. District germanophone de Wangen, ayant pour chef-lieu Wangen:
 a) * Commune municipale d'Attiswil, Commune municipale de Berken,
 Commune municipale de Bettenhausen, Commune municipale de
 Farnern, Commune municipale de Graben, Commune municipale de
-Heimenhausen, Commune municipale de Herzogenbuchsee,
-Commune municipale d'Inkwil, Commune municipale de Niederbipp,
-Commune municipale d'Oberbipp, Commune municipale de
-Niederönz, Commune municipale d'Ochlenberg, Commune
-municipale de Rumisberg, Commune municipale de Seeberg,
-Commune municipale de Thörigen, Commune municipale de
-Walliswil bei Niederbipp, Commune municipale de Walliswil bei
-Wangen, Commune municipale de Wangen an der Aare, Commune
-municipale de Wangenried, Commune municipale de Wiedlisbach,
-Commune mixte de Wolfisberg.
+Heimenhausen, Commune municipale de Herzogenbuchsee, Commune municipale d'Inkwil, Commune municipale de Niederbipp,
+Commune municipale d'Oberbipp, Commune municipale de Niederönz, Commune municipale d'Ochlenberg, Commune municipale
+de Rumisberg, Commune municipale de Seeberg, Commune municipale de Thörigen, Commune municipale de Walliswil bei Niederbipp,
+Commune municipale de Walliswil bei Wangen, Commune municipale de Wangen an der Aare, Commune municipale de Wangenried,
+Commune municipale de Wiedlisbach, Commune mixte de Wolfisberg.
+
+27
 
 152.01
-
-28
 
 A2 Annexe 2 à l'article 39a *
 Art. A2-1 *
@@ -1421,315 +1194,176 @@ Les régions administratives et les arrondissements administratifs énumérés �
 l'article 39a se composent des communes suivantes:
 1.
 
-Région administrative francophone du Jura bernois et arrondissement
-administratif francophone du Jura bernois
-a) * Commune mixte de Belprahon, Commune mixte de Champoz,
-Commune mixte de Corcelles (BE), Commune municipale de
-Corgémont, Commune municipale de Cormoret, Commune
-municipale de Cortébert, Commune municipale de Court, Commune
-municipale de Courtelary, Commune mixte de Crémines, Commune
-mixte d'Eschert, Commune municipale de Grandval, Commune
-municipale de La Ferrière, Commune municipale de La Neuveville,
-Commune mixte de Loveresse, Commune municipale de MontTramelan, Commune municipale de Moutier, Commune municipale
-d'Orvin, Commune mixte de Nods, Commune municipale de
-Perrefitte, Commune municipale de Péry-La Heutte, Commune
-municipale de Petit-Val, Commune mixte de Plateau de Diesse,
-Commune municipale de Rebévelier, Commune municipale de
-Reconvilier, Commune municipale de Renan (BE), Commune mixte
-de Roches (BE), Commune municipale de Romont (BE), Commune
-municipale de Saicourt, Commune municipale de Saint-Imier,
-Commune municipale de Sauge, Commune mixte de Saules (BE),
-Commune municipale de Schelten, Commune municipale de Seehof,
-Commune
-municipale
-de
-Sonceboz-Sombeval,
-Commune
-municipale de Sonvilier, Commune municipale de Sorvilier,
-Commune municipale de Tavannes, Commune municipale de
-Tramelan, Commune mixte de Valbirse, Commune municipale de
+Région administrative francophone du Jura bernois et arrondissement administratif francophone du Jura bernois
+a) * Commune mixte de Belprahon, Commune mixte de Champoz, Commune mixte de Corcelles (BE), Commune municipale de Corgémont,
+Commune municipale de Cormoret, Commune municipale de Cortébert, Commune municipale de Court, Commune municipale de Courtelary, Commune mixte de Crémines, Commune mixte d'Eschert,
+Commune municipale de Grandval, Commune municipale de La Ferrière, Commune municipale de La Neuveville, Commune mixte de
+Loveresse, Commune municipale de Mont-Tramelan, Commune municipale de Moutier, Commune municipale d'Orvin, Commune mixte
+de Nods, Commune municipale de Perrefitte, Commune municipale
+de Péry-La Heutte, Commune municipale de Petit-Val, Commune
+mixte de Plateau de Diesse, Commune municipale de Rebévelier,
+Commune municipale de Reconvilier, Commune municipale de Renan (BE), Commune mixte de Roches (BE), Commune municipale
+de Romont (BE), Commune municipale de Saicourt, Commune municipale de Saint-Imier, Commune municipale de Sauge, Commune
+mixte de Saules (BE), Commune municipale de Schelten, Commune
+municipale de Seehof, Commune municipale de Sonceboz-Sombeval, Commune municipale de Sonvilier, Commune municipale de
+Sorvilier, Commune municipale de Tavannes, Commune municipale
+de Tramelan, Commune mixte de Valbirse, Commune municipale de
 Villeret.
+
+152.01
+2.
+
+28
+
+Région administrative bilingue du Seeland
+a) Arrondissement administratif de Biel/Bienne: Commune municipale
+d'Aegerten, Commune municipale de Bellmund, Commune municipale de Biel/Bienne, Commune municipale de Brügg, Commune municipale d'Ipsach, Commune municipale de Lengnau (BE), Commune
+municipale d'Evilard, Commune municipale de Ligerz, Commune
+municipale de Meinisberg, Commune municipale de Mörigen, Commune municipale de Nidau, Commune municipale d'Orpund, Commune municipale de Pieterlen, Commune municipale de Port, Commune municipale de Safnern, Commune municipale de Scheuren,
+Commune municipale de Schwadernau, Commune municipale de
+Sutz-Lattrigen, Commune municipale de Twann-Tüscherz. Il comprend en outre les eaux du lac de Bienne jusqu'à la frontière cantonale Berne-Neuchâtel.
+b) * Arrondissement administratif du Seeland: Commune municipale
+d'Aarberg, Commune municipale d'Arch, Commune municipale de
+Bargen (BE), Commune municipale de Brüttelen, Commune municipale de Büetigen, Commune municipale de Bühl, Commune municipale de Büren an der Aare, Commune municipale de Diessbach bei
+Büren, Commune municipale de Dotzigen, Commune municipale
+d'Epsach, Commune municipale d'Erlach, Commune municipale de
+Finsterhennen, Commune municipale de Gals, Commune municipale
+de Gampelen, Commune municipale de Grossaffoltern, Commune
+municipale de Hagneck, Commune municipale de Hermrigen, Commune municipale de Jens, Commune municipale d'Ins, Commune
+municipale de Kallnach, Commune municipale de Kappelen, Commune municipale de Leuzigen, Commune municipale de Lüscherz,
+Commune municipale de Lyss, Commune municipale de Meienried,
+Commune municipale de Merzligen, Commune municipale de Müntschemier, Commune municipale d'Oberwil bei Büren, Commune municipale de Radelfingen, Commune municipale de Rapperswil (BE),
+Commune municipale de Rüti bei Büren, Commune municipale de
+Schüpfen, Commune municipale de Seedorf (BE), Commune municipale de Siselen, Commune municipale de Studen, Commune municipale de Täuffelen, Commune mixte de Treiten, Commune municipale
+de Tschugg, Commune mixte de Vinelz, Commune municipale de
+Walperswil, Commune municipale de Wengi, Commune municipale
+de Worben. Il comprend en outre les eaux du lac de Bienne jusqu'à
+la frontière cantonale Berne-Neuchâtel.
 
 29
 
 152.01
 
-2.
+3.
 
-Région administrative bilingue du Seeland
-a) Arrondissement administratif de Biel/Bienne: Commune municipale
-d'Aegerten, Commune municipale de Bellmund, Commune
-municipale de Biel/Bienne, Commune municipale de Brügg,
-Commune municipale d'Ipsach, Commune municipale de Lengnau
-(BE), Commune municipale d'Evilard, Commune municipale de
-Ligerz, Commune municipale de Meinisberg, Commune municipale
-de Mörigen, Commune municipale de Nidau, Commune municipale
-d'Orpund, Commune municipale de Pieterlen, Commune municipale
-de Port, Commune municipale de Safnern, Commune municipale de
-Scheuren, Commune municipale de Schwadernau, Commune
-municipale de Sutz-Lattrigen, Commune municipale de TwannTüscherz. Il comprend en outre les eaux du lac de Bienne jusqu'à la
-frontière cantonale Berne-Neuchâtel.
+Région administrative germanophone de l'Emmental et de la Haute-Argovie
+a) * Arrondissement administratif de la Haute-Argovie: Commune municipale d'Aarwangen, Commune municipale d'Attiswil, Commune municipale d'Auswil, Commune municipale de Bannwil, Commune municipale de Berken, Commune municipale de Bettenhausen, Commune
+municipale de Bleienbach, Commune municipale de Busswil bei
+Melchnau, Commune municipale d'Eriswil, Commune municipale de
+Farnern, Commune municipale de Gondiswil, Commune municipale
+de Graben, Commune municipale de Heimenhausen, Commune municipale de Herzogenbuchsee, Commune municipale de Huttwil,
+Commune municipale d'Inkwil, Commune municipale de Langenthal,
+Commune municipale de Lotzwil, Commune municipale de Madiswil,
+Commune municipale de Melchnau, Commune municipale de Niederbipp, Commune municipale de Niederönz, Commune municipale
+d'Obersteckholz, Commune municipale d'Oberbipp, Commune municipale d'Ochlenberg, Commune municipale d'Oeschenbach, Commune municipale de Reisiswil, Commune municipale de Roggwil
+(BE), Commune municipale de Rohrbach, Commune municipale de
+Rohrbachgraben, Commune municipale de Rumisberg, Commune
+municipale de Rütschelen, Commune municipale de Schwarzhäusern, Commune municipale de Seeberg, Commune municipale de
+Thörigen, Commune municipale de Thunstetten, Commune municipale d'Ursenbach, Commune municipale de Walliswil bei Niederbipp,
+Commune municipale de Walliswil bei Wangen, Commune municipale de Walterswil (BE), Commune municipale de Wangen an der
+Aare, Commune municipale de Wangenried, Commune municipale
+de Wiedlisbach, Commune mixte de Wolfisberg, Commune municipale de Wynau, Commune municipale de Wyssachen.
 
 152.01
 
 30
 
-b) * Arrondissement administratif du Seeland: Commune municipale
-d'Aarberg, Commune municipale d'Arch, Commune municipale de
-Bargen (BE), Commune municipale de Brüttelen, Commune
-municipale de Büetigen, Commune municipale de Bühl, Commune
-municipale de Büren an der Aare, Commune municipale de
-Diessbach bei Büren, Commune municipale de Dotzigen, Commune
-municipale d'Epsach, Commune municipale d'Erlach, Commune
-municipale de Finsterhennen, Commune municipale de Gals,
-Commune municipale de Gampelen, Commune municipale de
-Grossaffoltern, Commune municipale de Hagneck, Commune
-municipale de Hermrigen, Commune municipale de Jens, Commune
-municipale d'Ins, Commune municipale de Kallnach, Commune
-municipale de Kappelen, Commune municipale de Leuzigen,
-Commune municipale de Lüscherz, Commune municipale de Lyss,
-Commune municipale de Meienried, Commune municipale de
-Merzligen, Commune municipale de Müntschemier, Commune
-municipale d'Oberwil bei Büren, Commune municipale de
-Radelfingen, Commune municipale de Rapperswil (BE), Commune
-municipale de Rüti bei Büren, Commune municipale de Schüpfen,
-Commune municipale de Seedorf (BE), Commune municipale de
-Siselen, Commune municipale de Studen, Commune municipale de
-Täuffelen, Commune mixte de Treiten, Commune municipale de
-Tschugg, Commune mixte de Vinelz, Commune municipale de
-Walperswil, Commune municipale de Wengi, Commune municipale
-de Worben. Il comprend en outre les eaux du lac de Bienne jusqu'à
-la frontière cantonale Berne-Neuchâtel.
+b) * Arrondissement administratif de l'Emmental: Commune municipale
+d'Aefligen, Commune municipale d'Affoltern im Emmental, Commune
+municipale d'Alchenstorf, Commune municipale de Bätterkinden,
+Commune municipale de Burgdorf, Commune municipale de Dürrenroth, Commune municipale d'Eggiwil, Commune municipale d'Ersigen, Commune municipale de Hasle bei Burgdorf, Commune municipale de Heimiswil, Commune municipale de Hellsau, Commune municipale de Hindelbank, Commune municipale de Höchstetten, Commune municipale de Kernenried, Commune municipale de Kirchberg
+(BE), Commune municipale de Koppigen, Commune municipale de
+Krauchthal, Commune municipale de Langnau im Emmental, Commune municipale de Lauperswil, Commune municipale de Lützelflüh,
+Commune municipale de Lyssach, Commune municipale de Mötschwil, Commune municipale d'Oberburg, Commune municipale de Röthenbach im Emmental, Commune municipale de Rüderswil, Commune municipale de Rüdtligen-Alchenflüh, Commune municipale de
+Rüegsau, Commune municipale de Rumendingen, Commune municipale de Rüti bei Lyssach, Commune municipale de Schangnau,
+Commune municipale de Signau, Commune municipale de Sumiswald, Commune municipale de Trachselwald, Commune municipale
+de Trub, Commune municipale de Trubschachen, Commune municipale d'Utzenstorf, Commune municipale de Willadingen, Commune
+municipale de Wynigen, Commune municipale de Wiler bei Utzenstorf, Commune municipale de Zielebach.
 
 31
 
 152.01
 
-3.
+4.
 
-Région administrative germanophone de l'Emmental et de la HauteArgovie
-a) * Arrondissement administratif de la Haute-Argovie: Commune
-municipale d'Aarwangen, Commune municipale d'Attiswil, Commune
-municipale d'Auswil, Commune municipale de Bannwil, Commune
-municipale de Berken, Commune municipale de Bettenhausen,
-Commune municipale de Bleienbach, Commune municipale de
-Busswil bei Melchnau, Commune municipale d'Eriswil, Commune
-municipale de Farnern, Commune municipale de Gondiswil,
-Commune municipale de Graben, Commune municipale de
-Heimenhausen, Commune municipale de Herzogenbuchsee,
-Commune municipale de Huttwil, Commune municipale d'Inkwil,
-Commune municipale de Langenthal, Commune municipale de
-Lotzwil, Commune municipale de Madiswil, Commune municipale de
-Melchnau, Commune municipale de Niederbipp, Commune
-municipale de Niederönz, Commune municipale d'Obersteckholz,
-Commune
-municipale
-d'Oberbipp,
-Commune
-municipale
-d'Ochlenberg, Commune municipale d'Oeschenbach, Commune
-municipale de Reisiswil, Commune municipale de Roggwil (BE),
-Commune municipale de Rohrbach, Commune municipale de
-Rohrbachgraben, Commune municipale de Rumisberg, Commune
-municipale
-de
-Rütschelen,
-Commune
-municipale
-de
-Schwarzhäusern, Commune municipale de Seeberg, Commune
-municipale de Thörigen, Commune municipale de Thunstetten,
-Commune municipale d'Ursenbach, Commune municipale de
-Walliswil bei Niederbipp, Commune municipale de Walliswil bei
-Wangen, Commune municipale de Walterswil (BE), Commune
-municipale de Wangen an der Aare, Commune municipale de
-Wangenried, Commune municipale de Wiedlisbach, Commune mixte
-de Wolfisberg, Commune municipale de Wynau, Commune
-municipale de Wyssachen.
+Région administrative germanophone de Berne-Mittelland et arrondissement administratif de Berne-Mittelland
 
 152.01
 
 32
 
-b) * Arrondissement administratif de l'Emmental: Commune municipale
-d'Aefligen, Commune municipale d'Affoltern im Emmental, Commune
-municipale d'Alchenstorf, Commune municipale de Bätterkinden,
-Commune municipale de Burgdorf, Commune municipale de
-Dürrenroth, Commune municipale d'Eggiwil, Commune municipale
-d'Ersigen, Commune municipale de Hasle bei Burgdorf, Commune
-municipale de Heimiswil, Commune municipale de Hellsau,
-Commune municipale de Hindelbank, Commune municipale de
-Höchstetten, Commune municipale de Kernenried, Commune
-municipale de Kirchberg (BE), Commune municipale de Koppigen,
-Commune municipale de Krauchthal, Commune municipale de
-Langnau im Emmental, Commune municipale de Lauperswil,
-Commune municipale de Lützelflüh, Commune municipale de
-Lyssach, Commune municipale de Mötschwil, Commune municipale
-d'Oberburg, Commune municipale de Röthenbach im Emmental,
-Commune municipale de Rüderswil, Commune municipale de
-Rüdtligen-Alchenflüh, Commune municipale de Rüegsau, Commune
-municipale de Rumendingen, Commune municipale de Rüti bei
-Lyssach, Commune municipale de Schangnau, Commune
-municipale de Signau, Commune municipale de Sumiswald,
-Commune municipale de Trachselwald, Commune municipale de
-Trub, Commune municipale de Trubschachen, Commune municipale
-d'Utzenstorf, Commune municipale de Willadingen, Commune
-municipale de Wynigen, Commune municipale de Wiler bei
-Utzenstorf, Commune municipale de Zielebach.
+a) * Commune municipale d'Allmendingen, Commune municipale d'Arni,
+Commune municipale de Bäriswil, Commune municipale de Belp,
+Commune municipale de Bern, Commune municipale de Biglen,
+Commune municipale de Bolligen, Commune municipale de Bowil,
+Commune municipale de Bremgarten bei Bern, Commune municipale de Brenzikofen, Commune municipale de Clavaleyres, Commune municipale de Diemerswil, Commune municipale de Deisswil
+bei Münchenbuchsee, Commune municipale de Fraubrunnen, Commune municipale de Ferenbalm, Commune municipale de Frauenkappelen, Commune municipale de Freimettigen, Commune municipale de Gelterfingen, Commune municipale de Gerzensee, Commune municipale de Golaten, Commune municipale de Grosshöchstetten, Commune municipale de Guggisberg, Commune municipale
+de Gurbrü, Commune municipale de Häutligen, Commune municipale de Herbligen, Commune municipale d'Iffwil, Commune municipale d'Ittigen, Commune municipale de Jaberg, Commune municipale de Jegenstorf, Commune municipale de Kaufdorf, Commune
+municipale de Kehrsatz, Commune municipale de Kiesen, Commune
+municipale de Kirchdorf (BE), Commune municipale de Kirchenthurnen, Commune municipale de Kirchlindach, Commune municipale
+de Konolfingen, Commune municipale de Köniz, Commune municipale de Kriechenwil, Commune municipale de Landiswil, Commune
+municipale de Laupen, Commune municipale de Linden, Commune
+municipale de Lohnstorf, Commune municipale de Mattstetten, Commune municipale de Meikirch, Commune municipale de Mirchel,
+Commune municipale de Moosseedorf, Commune municipale de
+Mühleberg, Commune municipale de Mühledorf (BE), Commune municipale de Mühlethurnen, Commune municipale de Münchenbuchsee, Commune municipale de Münchenwiler, Commune municipale
+de Münsingen, Commune municipale de Muri bei Bern, Commune
+municipale de Neuenegg, Commune municipale de Niederhünigen,
+Commune municipale de Niedermuhlern, Commune municipale de
+Noflen, Commune municipale d'Oberbalm, Commune municipale
+d'Oberdiessbach, Commune municipale d'Oberhünigen, Commune
+municipale d'Oberthal, Commune municipale d'Oppligen, Commune
+municipale d'Ostermundigen, Commune municipale de Riggisberg,
+Commune municipale de Rubigen, Commune municipale de Rüeggisberg, Commune municipale de Rümligen, Commune municipale
+de Rüschegg, Commune municipale de Schlosswil, Commune muni-
 
 33
-4.
+
+5.
 
 152.01
-Région
-administrative
-germanophone
-de
-arrondissement administratif de Berne-Mittelland
-
-Berne-Mittelland
-
-et
+cipale de Stettlen, Commune municipale de Toffen, Commune municipale d'Urtenen-Schönbühl, Commune municipale de Vechigen,
+Commune municipale de Schwarzenburg, [Teneur du 19. 10. 2010]
+Commune municipale de Wald (BE), Commune municipale de Walkringen, Commune municipale de Wichtrach, Commune municipale
+de Wiggiswil, Commune municipale de Wileroltigen, Commune municipale de Wohlen bei Bern, Commune municipale de Worb, Commune municipale de Zäziwil, Commune municipale de Zollikofen,
+Commune municipale de Zuzwil (BE).
+Région administrative germanophone de l'Oberland
+a) Arrondissement administratif de Thoune: Commune municipale
+d'Amsoldingen, Commune municipale de Blumenstein, Commune
+municipale de Buchholterberg, Commune municipale de Burgistein,
+Commune municipale d'Eriz, Commune municipale de Fahrni, Commune municipale de Forst-Längenbühl, Commune municipale de
+Gurzelen, Commune municipale de Heiligenschwendi, Commune
+municipale de Heimberg, Commune municipale de Hilterfingen,
+Commune municipale de Homberg, Commune municipale de Horrenbach-Buchen, Commune municipale d'Oberhofen am Thunersee,
+Commune municipale d'Oberlangenegg, Commune municipale de
+Pohlern, Commune municipale de Reutigen, Commune municipale
+de Schwendibach, Commune municipale de Seftigen, Commune
+municipale de Sigriswil, Commune municipale de Steffisburg, Commune municipale de Stocken-Höfen, Commune municipale de Teuffenthal (BE), Commune municipale de Thierachern, Commune municipale de Thun, Commune municipale d'Uebeschi, Commune municipale d'Uetendorf, Commune municipale d'Unterlangenegg, Commune municipale d'Uttigen, Commune municipale de Wachseldorn,
+Commune municipale de Wattenwil, Commune municipale de Zwieselberg. Il comprend en outre les eaux du lac de Thoune touchant
+aux communes riveraines.
+b) Arrondissement administratif du Haut-Simmental et de Gessenay:
+Commune municipale de Boltigen, Commune municipale de Gsteig,
+Commune municipale de Lauenen, Commune municipale de Lenk,
+Commune municipale de Saanen, Commune municipale de St. Stephan, Commune municipale de Zweisimmen.
 
 152.01
 
 34
 
-a)
-
-Commune municipale d'Allmendingen, Commune municipale d'Arni,
-Commune municipale de Bäriswil, Commune municipale de Belp,
-Commune municipale de Bern, Commune municipale de Biglen,
-Commune municipale de Bolligen, Commune municipale de Bowil,
-Commune municipale de Bremgarten bei Bern, Commune
-municipale de Brenzikofen, Commune municipale de Clavaleyres,
-Commune municipale de Diemerswil, Commune municipale de
-Deisswil bei Münchenbuchsee, Commune municipale de
-Fraubrunnen, Commune municipale de Ferenbalm, Commune
-municipale de Frauenkappelen, Commune municipale de
-Freimettigen, Commune municipale de Gelterfingen, Commune
-municipale de Gerzensee, Commune municipale de Golaten,
-Commune municipale de Grosshöchstetten, Commune municipale
-de Guggisberg, Commune municipale de Gurbrü, Commune
-municipale de Häutligen, Commune municipale de Herbligen,
-Commune municipale d'Iffwil, Commune municipale d'Ittigen,
-Commune municipale de Jaberg, Commune municipale de
-Jegenstorf, Commune municipale de Kaufdorf, Commune municipale
-de Kehrsatz, Commune municipale de Kiesen, Commune municipale
-de Kirchdorf (BE), Commune municipale de Kirchenthurnen,
-Commune municipale de Kirchlindach, Commune municipale de
-Konolfingen, Commune municipale de Köniz, Commune municipale
-de Kriechenwil, Commune municipale de Landiswil, Commune
-municipale de Laupen, Commune municipale de Linden, Commune
-municipale de Lohnstorf, Commune municipale de Mattstetten,
-Commune municipale de Meikirch, Commune municipale de Mirchel,
-Commune municipale de Moosseedorf, Commune municipale de
-Mühleberg, Commune municipale de Mühledorf (BE), Commune
-municipale
-de
-Mühlethurnen,
-Commune
-municipale
-de
-Münchenbuchsee, Commune municipale de Münchenwiler,
-Commune municipale de Münsingen, Commune municipale de Muri
-bei Bern, Commune municipale de Neuenegg, Commune municipale
-de Niederhünigen, Commune municipale de Niedermuhlern,
-Commune municipale de Noflen, Commune municipale d'Oberbalm,
-Commune municipale d'Oberdiessbach, Commune municipale
-d'Oberhünigen, Commune municipale d'Oberthal, Commune
-municipale d'Oppligen, Commune municipale d'Ostermundigen,
-Commune municipale de Riggisberg, Commune municipale de
-Rubigen, Commune municipale de Rüeggisberg, Commune
-
-35
-
-5.
-
-152.01
-municipale de Rümligen, Commune municipale de Rüschegg,
-Commune municipale de Schlosswil, Commune municipale de
-Stettlen, Commune municipale de Tägertschi, Commune municipale
-de Toffen, Commune municipale d'Urtenen-Schönbühl, Commune
-municipale de Vechigen, Commune municipale de Schwarzenburg,
-[Teneur du 19. 10. 2010] Commune municipale de Wald (BE),
-Commune municipale de Walkringen, Commune municipale de
-Wichtrach, Commune municipale de Wiggiswil, Commune
-municipale de Wileroltigen, Commune municipale de Wohlen bei
-Bern, Commune municipale de Worb, Commune municipale de
-Zäziwil, Commune municipale de Zollikofen, Commune municipale
-de Zuzwil (BE).
-Région administrative germanophone de l'Oberland
-a) Arrondissement administratif de Thoune: Commune municipale
-d'Amsoldingen, Commune municipale de Blumenstein, Commune
-municipale de Buchholterberg, Commune municipale de Burgistein,
-Commune municipale d'Eriz, Commune municipale de Fahrni,
-Commune municipale de Forst-Längenbühl, Commune municipale
-de Gurzelen, Commune municipale de Heiligenschwendi, Commune
-municipale de Heimberg, Commune municipale de Hilterfingen,
-Commune municipale de Homberg, Commune municipale de
-Horrenbach-Buchen, Commune municipale d'Oberhofen am
-Thunersee, Commune municipale d'Oberlangenegg, Commune
-municipale de Pohlern, Commune municipale de Reutigen,
-Commune municipale de Schwendibach, Commune municipale de
-Seftigen, Commune municipale de Sigriswil, Commune municipale
-de Steffisburg, Commune municipale de Stocken-Höfen, Commune
-municipale de Teuffenthal (BE), Commune municipale de
-Thierachern, Commune municipale de Thun, Commune municipale
-d'Uebeschi,
-Commune
-municipale
-d'Uetendorf,
-Commune
-municipale d'Unterlangenegg, Commune municipale d'Uttigen,
-Commune municipale de Wachseldorn, Commune municipale de
-Wattenwil, Commune municipale de Zwieselberg. Il comprend en
-outre les eaux du lac de Thoune touchant aux communes riveraines.
-b) Arrondissement administratif du Haut-Simmental et de Gessenay:
-Commune municipale de Boltigen, Commune municipale de Gsteig,
-Commune municipale de Lauenen, Commune municipale de Lenk,
-Commune municipale de Saanen, Commune municipale de St.
-Stephan, Commune municipale de Zweisimmen.
-
-152.01
-
-36
-
 c)
 
-Arrondissement administratif de Frutigen et du Bas-Simmental:
-Commune municipale d'Adelboden, Commune mixte d'Aeschi bei
-Spiez, Commune municipale de Därstetten, Commune mixte de
-Diemtigen, Commune municipale d'Erlenbach im Simmental,
-Commune municipale de Frutigen, Commune municipale de
-Kandergrund, Commune municipale de Kandersteg, Commune
-municipale de Krattigen, Commune municipale d'Oberwil im
-Simmental, Commune municipale de Reichenbach im Kandertal,
-Commune municipale de Spiez, Commune municipale de Wimmis.
-Arrondissement administratif d'Interlaken-Oberhasli: Commune
-municipale de Beatenberg, Commune municipale de Bönigen,
-Commune municipale de Brienz (BE), Commune mixte de
-Brienzwiler, Commune municipale de Därligen, Commune
-municipale de Grindelwald, Commune municipale de Gsteigwiler,
-Commune municipale de Gündlischwand, Commune municipale de
-Guttannen, Commune municipale de Habkern, Commune municipale
-de Hasliberg, Commune municipale de Hofstetten bei Brienz,
-Commune
-municipale
-d'Interlaken,
-Commune
-municipale
-d'Innertkirchen, Commune mixte d'Iseltwald, Commune municipale
-de Lauterbrunnen, Commune municipale de Leissigen, Commune
-mixte de Lütschental, Commune municipale de Matten bei
-Interlaken, Commune municipale de Meiringen, Commune
-municipale de Niederried bei Interlaken, Commune mixte d'Oberried
-am Brienzersee, Commune municipale de Ringgenberg (BE),
-Commune municipale de Saxeten, Commune mixte de Schattenhalb,
-Commune municipale de Schwanden bei Brienz, Commune
-municipale d'Unterseen, Commune municipale de Wilderswil. Il
-comprend en outre les eaux du lac de Brienz touchant aux
-communes riveraines.
+Arrondissement administratif de Frutigen et du Bas-Simmental: Commune municipale d'Adelboden, Commune mixte d'Aeschi bei Spiez,
+Commune municipale de Därstetten, Commune mixte de Diemtigen,
+Commune municipale d'Erlenbach im Simmental, Commune municipale de Frutigen, Commune municipale de Kandergrund, Commune
+municipale de Kandersteg, Commune municipale de Krattigen, Commune municipale d'Oberwil im Simmental, Commune municipale de
+Reichenbach im Kandertal, Commune municipale de Spiez, Commune municipale de Wimmis.
+Arrondissement administratif d'Interlaken-Oberhasli: Commune municipale de Beatenberg, Commune municipale de Bönigen, Commune municipale de Brienz (BE), Commune mixte de Brienzwiler,
+Commune municipale de Därligen, Commune municipale de Grindelwald, Commune municipale de Gsteigwiler, Commune municipale de
+Gündlischwand, Commune municipale de Guttannen, Commune municipale de Habkern, Commune municipale de Hasliberg, Commune
+municipale de Hofstetten bei Brienz, Commune municipale d'Interlaken, Commune municipale d'Innertkirchen, Commune mixte d'Iseltwald, Commune municipale de Lauterbrunnen, Commune municipale de Leissigen, Commune mixte de Lütschental, Commune municipale de Matten bei Interlaken, Commune municipale de Meiringen,
+Commune municipale de Niederried bei Interlaken, Commune mixte
+d'Oberried am Brienzersee, Commune municipale de Ringgenberg
+(BE), Commune municipale de Saxeten, Commune mixte de Schattenhalb, Commune municipale de Schwanden bei Brienz, Commune
+municipale d'Unterseen, Commune municipale de Wilderswil. Il comprend en outre les eaux du lac de Brienz touchant aux communes riveraines.
 
 d)
 
@@ -1740,10 +1374,9 @@ le président: Emmenegger
 le chancelier: Nuspliger
 
 ACE n° 3233 du 29 novembre 1995:
-entrée en vigueur le 1er janvier 1996. L'article 53, chiffre 15 LOCA n'entre en
-vigueur que le 1er janvier 1997.
+entrée en vigueur le 1er janvier 1996. L'article 53, chiffre 15 LOCA n'entre en vigueur que le 1er janvier 1997.
 
-37
+35
 
 152.01
 
@@ -1791,8 +1424,7 @@ Décision
 18.11.2013
 18.11.2013
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.1996
 01.01.2001
 01.01.2001
@@ -1970,7 +1602,7 @@ modifié
 152.01
 Décision
 
-38
+36
 
 19.03.2014
 19.03.2014
@@ -1983,8 +1615,7 @@ Décision
 28.10.2015
 28.10.2015
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2015
 01.01.2015
 01.01.2015
@@ -2023,6 +1654,22 @@ vigueur
 28.10.2015
 
 01.01.2016
+
+18.01.2016
+18.01.2016
+18.01.2016
+18.01.2016
+16.11.2016
+
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+16.11.2016
+
+01.01.2017
 
 Elément
 
@@ -2055,6 +1702,14 @@ Art. A2-1 al. 1, 3.,
 a)
 Art. A2-1 al. 1, 3.,
 b)
+Art. 16
+Art. 16 al. 1
+Art. 16 al. 2
+Art. 17 al. 4
+Art. A1-1 al. 1,
+12., a)
+Art. A2-1 al. 1, 4.,
+a)
 
 modifié
 modifié
@@ -2106,7 +1761,23 @@ modifié
 
 15-88
 
-39
+titre modifié
+modifié
+abrogé
+modifié
+modifié
+
+16-048
+16-048
+16-048
+16-048
+16-081
+
+modifié
+
+16-081
+
+37
 
 152.01
 
@@ -2118,7 +1789,11 @@ Décision
 Texte législatif
 Art. 2a
 Art. 5 al. 4
+Art. 16
+Art. 16 al. 1
+Art. 16 al. 2
 Art. 17
+Art. 17 al. 4
 Art. 17a
 Art. 20 al. 1
 Art. 21a
@@ -2152,15 +1827,15 @@ Art. 40 al. 1
 Titre 2a
 Art. 40a
 Art. 44
-Art. 46 al. 1, c
-Titre 3.4
-Art. 48a
-Art. 48b
 
 20.06.1995
 26.03.2002
 24.06.2004
+18.01.2016
+18.01.2016
+18.01.2016
 07.04.2009
+18.01.2016
 07.04.2009
 28.03.2006
 28.11.2006
@@ -2194,17 +1869,16 @@ Art. 48b
 01.12.1999
 01.12.1999
 26.03.2002
-08.09.2005
-26.03.2002
-26.03.2002
-26.03.2002
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.1996
 01.01.2005
 01.01.2005
+01.01.2017
+01.01.2017
+01.01.2017
 01.11.2009
+01.01.2017
 01.11.2009
 01.01.2010
 01.01.2008
@@ -2238,10 +1912,6 @@ vigueur
 01.01.2001
 01.01.2001
 01.01.2005
-01.01.2007
-01.01.2005
-01.01.2005
-01.01.2005
 
 Modification
 
@@ -2250,6 +1920,10 @@ Référence ROB
 première version
 introduit
 modifié
+titre modifié
+modifié
+abrogé
+modifié
 modifié
 introduit
 modifié
@@ -2284,15 +1958,15 @@ modifié
 introduit
 introduit
 modifié
-modifié
-introduit
-introduit
-introduit
 
 95-116
 03-115
 04-100
+16-048
+16-048
+16-048
 09-98
+16-048
 09-98
 08-134
 07-88
@@ -2326,14 +2000,10 @@ introduit
 00-29
 00-29
 03-115
-06-39
-03-115
-03-115
-03-115
 
 152.01
 
-40
+38
 
 Elément
 
@@ -2343,6 +2013,10 @@ Modification
 
 Référence ROB
 
+08.09.2005
+26.03.2002
+26.03.2002
+26.03.2002
 26.03.2002
 11.06.2009
 26.03.2002
@@ -2352,8 +2026,11 @@ Référence ROB
 28.10.2015
 28.10.2015
 
-Entrée en
-vigueur
+Entrée en vigueur
+01.01.2007
+01.01.2005
+01.01.2005
+01.01.2005
 01.01.2005
 01.01.2011
 01.01.2005
@@ -2363,6 +2040,10 @@ vigueur
 01.01.2016
 01.01.2016
 
+Art. 46 al. 1, c
+Titre 3.4
+Art. 48a
+Art. 48b
 Art. 48c
 Art. 50 al. 1, f
 Art. 50 al. 1, g
@@ -2374,6 +2055,8 @@ Art. A1-1 al. 1, 6.,
 a)
 Art. A1-1 al. 1, 9.,
 a)
+Art. A1-1 al. 1,
+12., a)
 Art. A1-1 al. 1,
 14., a)
 Art. A1-1 al. 1,
@@ -2388,7 +2071,13 @@ Art. A2-1 al. 1, 3.,
 a)
 Art. A2-1 al. 1, 3.,
 b)
+Art. A2-1 al. 1, 4.,
+a)
 
+modifié
+introduit
+introduit
+introduit
 introduit
 modifié
 introduit
@@ -2398,6 +2087,10 @@ modifié
 modifié
 modifié
 
+06-39
+03-115
+03-115
+03-115
 03-115
 09-147 | 10-44
 03-115
@@ -2415,6 +2108,14 @@ modifié
 
 15-88
 
+16.11.2016
+
+01.01.2017
+
+modifié
+
+16-081
+
 28.10.2015
 
 01.01.2016
@@ -2470,3 +2171,11 @@ modifié
 modifié
 
 15-88
+
+16.11.2016
+
+01.01.2017
+
+modifié
+
+16-081

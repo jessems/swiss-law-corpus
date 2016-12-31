@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.01"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/128509/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/128518/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22883"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 über die Organisation des Regierungsrates und der Verwaltung
 (Organisationsgesetz, OrG)
-vom 20.06.1995 (Stand 01.01.2016)
+vom 20.06.1995 (Stand 01.01.2017)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -237,14 +237,14 @@ Der Regierungsrat kann Geschäfte förmlicher Natur abschliessend an die Regieru
 
 1.1.4 Mitglieder des Regierungsrates
 Art. 16
-Wählbarkeit, Eid oder Gelübde
+Eid oder Gelübde *
 1
-Eine Neu- oder Wiederwahl in den Regierungsrat ist nach Vollendung des 65.
-Altersjahres nicht zulässig.
+Die Mitglieder des Regierungsrates haben nach der Neu- oder Wiederwahl
+den Eid oder das Gelübde vor dem Grossen Rat abzulegen. *
 2
 
-Die Mitglieder des Regierungsrates haben nach der Neu- oder Wiederwahl
-den Eid oder das Gelübde vor dem Grossen Rat abzulegen.
+…*
+
 Art. 17 *
 Nebenbeschäftigung
 1
@@ -261,8 +261,8 @@ werden der Geschäftsprüfungskommission mitgeteilt, im Amtsblatt publiziert
 und im Geschäftsbericht ausgewiesen.
 4
 
-Entschädigungen aus solcher Tätigkeit gehen an den Kanton. Ausgenommen
-sind Sitzungsgelder und Spesenvergütungen.
+Sämtliche Entschädigungen aus solcher Tätigkeit stehen dem Kanton zu. *
+
 5
 
 Der Entscheid des Regierungsrates über die Genehmigung ist kantonal letztinstanzlich.
@@ -270,17 +270,16 @@ Art. 17a * Wahl in die Bundesversammlung
 1
 Mitglieder des Regierungsrates, die in die Bundesversammlung gewählt werden, scheiden spätestens sechs Monate nach Antritt ihres parlamentarischen
 Mandats aus dem Regierungsamt aus.
-
-152.01
-
-6
-
 Art. 18
 Verfolgungsprivileg
 1
 Die strafrechtliche Verfolgung eines Mitglieds des Regierungsrates wegen
 Verbrechen oder Vergehen im Amt bedarf der Ermächtigung durch den
 Grossen Rat.
+
+152.01
+
+6
 
 1.2 Staatsschreiberin oder Staatsschreiber
 Art. 19
@@ -322,16 +321,16 @@ Aufgabenzuteilung
 Der Regierungsrat bestimmt im Rahmen dieses Gesetzes durch Verordnung
 die Aufgaben der Direktionen und der Staatskanzlei sowie der Ämter und der
 ihnen gleichgestellten Organisationseinheiten.
-
-7
-
-152.01
-
 2
 
 Er kann die Zuweisung der einzelnen Aufgaben innerhalb der Ämter und der
 ihnen gleichgestellten Organisationseinheiten an das zuständige Mitglied des
 Regierungsrates (Direktorin, Direktor) übertragen.
+
+7
+
+152.01
+
 Art. 21a * Abschluss von Programmvereinbarungen mit dem Bund
 1
 Für den Abschluss von Programmvereinbarungen mit dem Bund ist der Regierungsrat zuständig.
@@ -379,20 +378,20 @@ Kosten- und Erlösorientierung.
 2
 Der Regierungsrat und seine Mitglieder
 a
+b
+c
 
 schaffen und unterhalten moderne Führungs- und Organisationsinstrumente,
+bestimmen die Leitlinien ihrer Führung, geben der Verwaltung Ziele vor
+und setzen Prioritäten,
+beurteilen die Verwaltungstätigkeit und überprüfen periodisch die vorgegebenen Ziele,
 
 152.01
 
 8
 
-b
-
-bestimmen die Leitlinien ihrer Führung, geben der Verwaltung Ziele vor
-und setzen Prioritäten,
-c
-beurteilen die Verwaltungstätigkeit und überprüfen periodisch die vorgegebenen Ziele,
 d
+
 sorgen für eine zweckmässige Delegation von Aufgaben, Kompetenzen
 und Verantwortung,
 e
@@ -578,7 +577,7 @@ Verwaltungsregion Seeland: Verwaltungskreise Biel/Bienne und Seeland,
 Verwaltungsregion Emmental-Oberaargau: Verwaltungskreise Emmental
 und Oberaargau,
 Verwaltungsregion Bern-Mittelland: Verwaltungskreis Bern-Mittelland,
-Verwaltungsregion Oberland: Verwaltungskreise Thun, Obersimmental-Saanen, Frutigen-Niedersimmental und Interlaken-Oberhasli.
+Verwaltungsregion Oberland: Verwaltungskreise Thun, ObersimmentalSaanen, Frutigen-Niedersimmental und Interlaken-Oberhasli.
 
 152.01
 
@@ -1014,11 +1013,8 @@ Einwohnergemeinde Ersigen, Einwohnergemeinde Hasle bei Burgdorf, Einwohnergemein
 Einwohnergemeinde Hindelbank, Einwohnergemeinde Höchstetten,
 Einwohnergemeinde Kernenried, Einwohnergemeinde Kirchberg
 (BE), Einwohnergemeinde Koppigen, Einwohnergemeinde Krauchthal, Einwohnergemeinde Lyssach, Einwohnergemeinde Mötschwil,
-Einwohnergemeinde
-Oberburg,
-Einwohnergemeinde
-Rüdtligen-Alchenflüh, Einwohnergemeinde Rumendingen, Einwohnergemeinde Rüti bei Lyssach, Einwohnergemeinde Willadingen,
-Einwohnergemeinde Wynigen.
+Einwohnergemeinde Oberburg, Einwohnergemeinde RüdtligenAlchenflüh, Einwohnergemeinde Rumendingen, Einwohnergemeinde
+Rüti bei Lyssach, Einwohnergemeinde Willadingen, Einwohnergemeinde Wynigen.
 Französischsprachiger Amtsbezirk Courtelary mit Hauptort Courtelary:
 a) Einwohnergemeinde Corgémont, Einwohnergemeinde Cormoret,
 Einwohnergemeinde Cortébert, Einwohnergemeinde Courtelary,
@@ -1078,7 +1074,7 @@ der anliegenden Gemeinden.
 22
 
 12. Deutschsprachiger Amtsbezirk Konolfingen mit Hauptort Schlosswil:
-a) Einwohnergemeinde Allmendingen, Einwohnergemeinde Arni (BE),
+a) * Einwohnergemeinde Allmendingen, Einwohnergemeinde Arni (BE),
 Einwohnergemeinde Biglen, Einwohnergemeinde Bowil, Einwohnergemeinde
 Brenzikofen,
 Einwohnergemeinde
@@ -1092,9 +1088,8 @@ Mirchel,
 Einwohnergemeinde Münsingen, Einwohnergemeinde Niederhünigen, Einwohnergemeinde Oberdiessbach, Einwohnergemeinde
 Oberhünigen, Einwohnergemeinde Oberthal, Einwohnergemeinde
 Oppligen, Einwohnergemeinde Rubigen, Einwohnergemeinde
-Schlosswil, Einwohnergemeinde Tägertschi, Einwohnergemeinde
-Walkringen, Einwohnergemeinde Wichtrach, Einwohnergemeinde
-Worb, Einwohnergemeinde Zäziwil.
+Schlosswil, Einwohnergemeinde Walkringen, Einwohnergemeinde
+Wichtrach, Einwohnergemeinde Worb, Einwohnergemeinde Zäziwil.
 13. Deutschsprachiger Amtsbezirk Laupen mit Hauptort Laupen:
 a) Einwohnergemeinde Clavaleyres, Einwohnergemeinde Ferenbalm,
 Einwohnergemeinde Frauenkappelen, Einwohnergemeinde Golaten,
@@ -1272,9 +1267,10 @@ Einwohnergemeinde
 Lyss,
 Einwohnergemeinde Meienried, Einwohnergemeinde Merzligen,
 Einwohnergemeinde Müntschemier, Einwohnergemeinde Oberwil bei
-Büren, Einwohnergemeinde Radelfingen, Einwohnergemeinde Rapperswil (BE), Einwohnergemeinde Rüti bei Büren, Einwohnergemeinde Schüpfen, Einwohnergemeinde Seedorf (BE), Einwohnergemeinde Siselen, Einwohnergemeinde Studen, Einwohnergemeinde Täuffelen, Gemischte Gemeinde Treiten, Einwohnergemeinde Tschugg,
-Gemischte Gemeinde Vinelz, Einwohnergemeinde Walperswil,
-Einwohnergemeinde Wengi, Einwohnergemeinde Worben.
+Büren, Einwohnergemeinde Radelfingen, Einwohnergemeinde
+Rapperswil (BE), Einwohnergemeinde Rüti bei Büren, Einwohnergemeinde Schüpfen, Einwohnergemeinde Seedorf (BE), Einwohnergemeinde Siselen, Einwohnergemeinde Studen, Einwohnergemeinde
+Täuffelen, Gemischte Gemeinde Treiten, Einwohnergemeinde
+Tschugg, Gemischte Gemeinde Vinelz, Einwohnergemeinde Walperswil, Einwohnergemeinde Wengi, Einwohnergemeinde Worben.
 
 152.01
 3.
@@ -1324,11 +1320,7 @@ Einwohnergemeinde Affoltern im Emmental, Einwohnergemeinde Alchenstorf, Einwohne
 Burgdorf, Einwohnergemeinde Dürrenroth, Einwohnergemeinde Eggiwil, Einwohnergemeinde Ersigen, Einwohnergemeinde Hasle bei
 Burgdorf, Einwohnergemeinde Heimiswil, Einwohnergemeinde Hellsau, Einwohnergemeinde Hindelbank, Einwohnergemeinde Höchstetten, Einwohnergemeinde Kernenried, Einwohnergemeinde Kirchberg (BE), Einwohnergemeinde Koppigen, Einwohnergemeinde
 Krauchthal, Einwohnergemeinde Langnau im Emmental, Einwohnergemeinde Lauperswil, Einwohnergemeinde Lützelflüh, Einwohnergemeinde Lyssach, Einwohnergemeinde Mötschwil, Einwohnergemeinde Oberburg, Einwohnergemeinde Röthenbach im Emmental,
-Einwohnergemeinde
-Rüderswil,
-Einwohnergemeinde
-Rüdtligen-Alchenflüh, Einwohnergemeinde Rüegsau, Einwohnergemeinde
-Rumendingen, Einwohnergemeinde Rüti bei Lyssach, Einwohnergemeinde Schangnau, Einwohnergemeinde Signau, Einwohnergemeinde Sumiswald, Einwohnergemeinde Trachselwald, Einwohnergemeinde Trub, Einwohnergemeinde Trubschachen, Einwohnergemeinde Utzenstorf, Einwohnergemeinde Willadingen, Einwohnergemeinde Wynigen, Einwohnergemeinde Wiler bei Utzenstorf,
+Einwohnergemeinde Rüderswil, Einwohnergemeinde RüdtligenAlchenflüh, Einwohnergemeinde Rüegsau, Einwohnergemeinde Rumendingen, Einwohnergemeinde Rüti bei Lyssach, Einwohnergemeinde Schangnau, Einwohnergemeinde Signau, Einwohnergemeinde Sumiswald, Einwohnergemeinde Trachselwald, Einwohnergemeinde Trub, Einwohnergemeinde Trubschachen, Einwohnergemeinde Utzenstorf, Einwohnergemeinde Willadingen, Einwohnergemeinde Wynigen, Einwohnergemeinde Wiler bei Utzenstorf,
 Einwohnergemeinde Zielebach.
 
 152.01
@@ -1341,9 +1333,7 @@ Deutschsprachige Verwaltungsregion Bern-Mittelland:
 31
 
 152.01
-a)
-
-Verwaltungskreis Bern-Mittelland: Einwohnergemeinde Allmendingen, Einwohnergemeinde Arni, Einwohnergemeinde Bäriswil,
+a) * Verwaltungskreis Bern-Mittelland: Einwohnergemeinde Allmendingen, Einwohnergemeinde Arni, Einwohnergemeinde Bäriswil,
 Einwohnergemeinde Belp, Einwohnergemeinde Bern, Einwohnergemeinde Biglen, Einwohnergemeinde Bolligen, Einwohnergemeinde
 Bowil, Einwohnergemeinde Bremgarten bei Bern, Einwohnergemeinde Brenzikofen, Einwohnergemeinde Clavaleyres, Einwohnergemeinde Diemerswil, Einwohnergemeinde Deisswil bei Münchenbuchsee, Einwohnergemeinde Fraubrunnen, Einwohnergemeinde Ferenbalm, Einwohnergemeinde Frauenkappelen, Einwohnergemeinde
 Freimettigen, Einwohnergemeinde Gelterfingen, Einwohnergemeinde
@@ -1368,8 +1358,8 @@ Einwohnergemeinde Moosseedorf, Einwohnergemeinde Mühleberg,
 Einwohnergemeinde Mühledorf (BE), Einwohnergemeinde Mühlethurnen, Einwohnergemeinde Münchenbuchsee, Einwohnergemeinde Münchenwiler, Einwohnergemeinde Münsingen, Einwohnergemeinde Muri bei Bern, Einwohnergemeinde Neuenegg,
 Einwohnergemeinde Niederhünigen, Einwohnergemeinde Niedermuhlern, Einwohnergemeinde Noflen, Einwohnergemeinde Oberbalm,
 Einwohnergemeinde Oberdiessbach, Einwohnergemeinde Oberhünigen, Einwohnergemeinde Oberthal, Einwohnergemeinde Oppligen,
-Einwohnergemeinde Ostermundigen, Einwohnergemeinde Riggisberg, Einwohnergemeinde Rubigen, Einwohnergemeinde Rüeggisberg, Einwohnergemeinde Rümligen, Einwohnergemeinde Rüschegg, Einwohnergemeinde Schlosswil, Einwohnergemeinde Stettlen, Einwohnergemeinde Tägertschi, Einwohnergemeinde Toffen,
-Einwohnergemeinde Urtenen-Schönbühl, Einwohnergemeinde Vechigen, Einwohnergemeinde Schwarzenburg, Einwohnergemeinde
+Einwohnergemeinde Ostermundigen, Einwohnergemeinde Riggisberg, Einwohnergemeinde Rubigen, Einwohnergemeinde Rüeggisberg, Einwohnergemeinde Rümligen, Einwohnergemeinde Rüschegg, Einwohnergemeinde Schlosswil, Einwohnergemeinde Stettlen, Einwohnergemeinde Toffen, Einwohnergemeinde UrtenenSchönbühl, Einwohnergemeinde Vechigen, Einwohnergemeinde
+Schwarzenburg, Einwohnergemeinde Wald (BE), Einwohnergemein-
 
 152.01
 
@@ -1377,8 +1367,11 @@ Einwohnergemeinde Urtenen-Schönbühl, Einwohnergemeinde Vechigen, Einwohnergeme
 
 32
 
-Wald (BE), Einwohnergemeinde Walkringen, Einwohnergemeinde
-Wichtrach, Einwohnergemeinde Wiggiswil, Einwohnergemeinde Wileroltigen, Einwohnergemeinde Wohlen bei Bern, Einwohnergemeinde Worb, Einwohnergemeinde Zäziwil, Einwohnergemeinde Zollikofen, Einwohnergemeinde Zuzwil (BE).
+de Walkringen, Einwohnergemeinde Wichtrach, Einwohnergemeinde
+Wiggiswil, Einwohnergemeinde Wileroltigen, Einwohnergemeinde
+Wohlen bei Bern, Einwohnergemeinde Worb, Einwohnergemeinde
+Zäziwil, Einwohnergemeinde Zollikofen, Einwohnergemeinde Zuzwil
+(BE).
 Deutschsprachige Verwaltungsregion Oberland:
 a) Verwaltungskreis
 Thun:
@@ -1717,6 +1710,22 @@ Inkrafttreten
 
 01.01.2016
 
+18.01.2016
+18.01.2016
+18.01.2016
+18.01.2016
+16.11.2016
+
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+16.11.2016
+
+01.01.2017
+
 Element
 Art. 30
 Titel A1
@@ -1742,6 +1751,14 @@ Art. A2-1 Abs. 1,
 3., a)
 Art. A2-1 Abs. 1,
 3., b)
+Art. 16
+Art. 16 Abs. 1
+Art. 16 Abs. 2
+Art. 17 Abs. 4
+Art. A1-1 Abs. 1,
+12., a)
+Art. A2-1 Abs. 1,
+4., a)
 
 Änderung
 geändert
@@ -1793,6 +1810,22 @@ geändert
 
 15-88
 
+Titel geändert
+geändert
+aufgehoben
+geändert
+geändert
+
+16-048
+16-048
+16-048
+16-048
+16-081
+
+geändert
+
+16-081
+
 152.01
 
 36
@@ -1802,7 +1835,11 @@ Element
 Erlass
 Art. 2a
 Art. 5 Abs. 4
+Art. 16
+Art. 16 Abs. 1
+Art. 16 Abs. 2
 Art. 17
+Art. 17 Abs. 4
 Art. 17a
 Art. 20 Abs. 1
 Art. 21a
@@ -1837,16 +1874,16 @@ Titel 2a
 Art. 40a
 Art. 44
 Art. 46 Abs. 1, c
-Titel 3.4
-Art. 48a
-Art. 48b
-Art. 48c
 
 Beschluss
 20.06.1995
 26.03.2002
 24.06.2004
+18.01.2016
+18.01.2016
+18.01.2016
 07.04.2009
+18.01.2016
 07.04.2009
 28.03.2006
 28.11.2006
@@ -1881,16 +1918,16 @@ Beschluss
 01.12.1999
 26.03.2002
 08.09.2005
-26.03.2002
-26.03.2002
-26.03.2002
-26.03.2002
 
 Inkrafttreten
 01.01.1996
 01.01.2005
 01.01.2005
+01.01.2017
+01.01.2017
+01.01.2017
 01.11.2009
+01.01.2017
 01.11.2009
 01.01.2010
 01.01.2008
@@ -1925,15 +1962,15 @@ Inkrafttreten
 01.01.2001
 01.01.2005
 01.01.2007
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
 
 Änderung
 Erstfassung
 eingefügt
 geändert
+Titel geändert
+geändert
+aufgehoben
+geändert
 geändert
 eingefügt
 geändert
@@ -1969,16 +2006,16 @@ eingefügt
 eingefügt
 geändert
 geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 
 BAG-Fundstelle
 95-116
 03-115
 04-100
+16-048
+16-048
+16-048
 09-98
+16-048
 09-98
 08-134
 07-88
@@ -2013,13 +2050,13 @@ BAG-Fundstelle
 00-29
 03-115
 06-39
-03-115
-03-115
-03-115
-03-115
 
 37
 Element
+Titel 3.4
+Art. 48a
+Art. 48b
+Art. 48c
 Art. 50 Abs. 1, f
 Art. 50 Abs. 1, g
 Art. 50 Abs. 1, h
@@ -2030,6 +2067,8 @@ Art. A1-1 Abs. 1,
 6., a)
 Art. A1-1 Abs. 1,
 9., a)
+Art. A1-1 Abs. 1,
+12., a)
 Art. A1-1 Abs. 1,
 14., a)
 Art. A1-1 Abs. 1,
@@ -2044,9 +2083,15 @@ Art. A2-1 Abs. 1,
 3., a)
 Art. A2-1 Abs. 1,
 3., b)
+Art. A2-1 Abs. 1,
+4., a)
 
 152.01
 Beschluss
+26.03.2002
+26.03.2002
+26.03.2002
+26.03.2002
 11.06.2009
 26.03.2002
 26.03.2002
@@ -2056,6 +2101,10 @@ Beschluss
 28.10.2015
 
 Inkrafttreten
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
 01.01.2011
 01.01.2005
 01.01.2005
@@ -2065,6 +2114,10 @@ Inkrafttreten
 01.01.2016
 
 Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
 eingefügt
 eingefügt
@@ -2074,6 +2127,10 @@ geändert
 geändert
 
 BAG-Fundstelle
+03-115
+03-115
+03-115
+03-115
 09-147 | 10-44
 03-115
 03-115
@@ -2090,6 +2147,14 @@ geändert
 
 15-88
 
+16.11.2016
+
+01.01.2017
+
+geändert
+
+16-081
+
 28.10.2015
 
 01.01.2016
@@ -2145,3 +2210,11 @@ geändert
 geändert
 
 15-88
+
+16.11.2016
+
+01.01.2017
+
+geändert
+
+16-081
