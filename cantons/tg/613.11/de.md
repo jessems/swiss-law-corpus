@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "613.11"
 title: "Verordnung des Regierungsrates zum Gesetz über den Finanzausgleich der Politischen Gemeinden"
 lang: "de"
-version: "2015-10-01"
-source: "https://www.lexfind.ch/tolv/88493/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/88499/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17914"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates zum Gesetz über den
 Finanzausgleich der Politischen Gemeinden
-vom 4. März 2003 (Stand 1. Oktober 2015)
+vom 4. März 2003 (Stand 1. Januar 2017)
 
 1. Zweck und Gegenstand
 § 1*
@@ -34,8 +34,7 @@ Steuerkraft, statistische Grundlagen *
 2 Für die Ermittlung der Einwohnerzahl ist die Statistik «Wohnbevölkerung der
 Gemeinden am 31. Dezember» massgebend. *
 3 Massgebend für die Sozialhilfekosten ist die kantonale Statistik «Öffentliche Sozialhilfe der Gemeinden».
-4 Für die Berechnung des strukturellen Lastenausgleichs wird die Landfläche
-gemäss Arealstatistik des Bundesamtes für Statistik verwendet. *
+4 Für die Berechnung des strukturellen Lastenausgleichs wird die Landfläche gemäss Arealstatistik des Bundesamtes für Statistik verwendet. *
 
 * Änderungstabelle am Schluss des Erlasses
 
@@ -54,10 +53,9 @@ fest (Anhang). *
 § 5*
 Besondere Belastungsfaktoren
 1 Als besondere Belastungsfaktoren im Sinne von § 8 Absatz 4 des Gesetzes 1) gelten
-insbesondere hohe Aufwendungen aus der Korrektion und dem Unterhalt von
-Bächen, der Erstellung, dem Unterhalt und der Sanierung von Strassen, der Erstel lung der amtlichen Vermessung, dem Erhalt und der Pflege von Kultur-, Natur- und
-Landschaftsschutzobjekten, der Beseitigung von Folgen eines Naturereignisses oder
-eines anderen aussergewöhnlichen Schadensereignisses.
+insbesondere hohe Aufwendungen aus der Korrektion und dem Unterhalt von Bächen, der Erstellung, dem Unterhalt und der Sanierung von Strassen, der Erstellung
+der amtlichen Vermessung, dem Erhalt und der Pflege von Kultur-, Natur- und Landschaftsschutzobjekten, der Beseitigung von Folgen eines Naturereignisses oder eines
+anderen aussergewöhnlichen Schadensereignisses.
 2 Beiträge können nur Gemeinden mit einer überdurchschnittlichen Steuerbelastung
 geltend machen. Zur Beitragsbemessung werden insbesondere die Entwicklung der
 Gemeindefinanzkennzahlen im Vergleich zu den Mittelwerten aller Gemeinden sowie die finanziellen Aussichten beigezogen.
@@ -65,16 +63,14 @@ Gemeindefinanzkennzahlen im Vergleich zu den Mittelwerten aller Gemeinden sowie 
 § 6*
 Lastenausgleich für Sozialhilfekosten
 1 Gemeinden, deren Sozialhilfekosten pro Einwohner mehr als 120 % des kantonalen
-Durchschnittes betragen, erhalten nach einem Index abgestufte Beiträge. Die Indexierung erfolgt in Schritten von 10 Prozentpunkten ab 120 %.
+Durchschnittes betragen, erhalten nach einem Index abgestufte Beiträge. Die Indexierung erfolgt in Schritten von 5 Prozentpunkten ab 120 %. Der maximale Ausgleich pro Gemeinde wird auf die Hälfte ihrer durchschnittlichen Sozialhilfekosten
+begrenzt. *
 2 Der Regierungsrat legt die Indexierung und den Wert des Indexpunktes periodisch
 fest (Anhang).
 3 Die im Sinne von § 9 Absatz 2 des Gesetzes massgebenden Sozialhilfekosten berechnen sich aus dem Mittel der Sozialhilfekosten der letzten drei Jahre dividiert
 durch die Einwohnerzahl des letzten Jahres.
 4 Zu den Sozialhilfekosten zählt auch der Nettoaufwand für die Alimentenbevorschussung. *
-§ 6a *
-Verzichtsausgleich
-1 Gemeinden, welche im Rahmen ihrer Zonen- und Richtpläne nachhaltig auf Siedlungsgebiet verzichten, können beim Departement ein Gesuch für einen Beitrag zum
-Ausgleich für diesen Verzicht einreichen.
+
 1)
 
 2
@@ -85,14 +81,17 @@ RRV Finanzausgleich der Politischen Gemeinden
 
 613.11
 
-Das Departement entscheidet unter Beizug des Departementes für Bau und Umwelt
+§ 6a *
+Verzichtsausgleich
+1 Gemeinden, welche im Rahmen ihrer Zonen- und Richtpläne nachhaltig auf Siedlungsgebiet verzichten, können beim Departement ein Gesuch für einen Beitrag zum
+Ausgleich für diesen Verzicht einreichen.
+2 Das Departement entscheidet unter Beizug des Departementes für Bau und Umwelt
 über Beitragsleistungen. Der Beitrag kann einmalig oder über mehrere Jahre aufgeteilt ausbezahlt werden.
 3 Zur Beitragsbemessung wird neben raumplanerischen Kriterien auch die Entwicklung der Gemeindefinanzkennzahlen im Vergleich zu den Mittelwerten aller
 Gemeinden herangezogen.
 4 Beitragsleistungen können mit Auflagen versehen werden, deren Nichteinhaltung
 zu einer Rückerstattung führt.
 5 Beitragsleistungen unter diesem Titel gelten für den Kanton als gebundene Ausgaben.
-2
 
 3. Verfahren
 § 7
@@ -135,7 +134,7 @@ oder Nettovermögen pro Einwohner, Bruttoverschuldungsanteil und Investitionsant
 
 § 12 *
 Wirkungsüberprüfung
-1 Die Wirkung des Finanzausgleichs wird alle vier Jahre überprüft.
+1 Die Wirkung des Finanzausgleichs wird alle vier bis sechs Jahre überprüft. *
 § 13
 
 ...1)
@@ -168,6 +167,7 @@ Titel 2.
 §5
 § 5 Abs. 3
 §6
+§ 6 Abs. 1
 § 6 Abs. 4
 § 6a
 § 7 Abs. 1
@@ -178,6 +178,7 @@ Titel 2.
 § 10 Abs. 2
 § 11
 § 12
+§ 12 Abs. 1
 Anhang 1
 
 Beschluss
@@ -193,6 +194,7 @@ Beschluss
 13.11.2007
 17.09.2013
 13.11.2007
+04.10.2016
 17.09.2013
 17.09.2013
 17.09.2013
@@ -203,6 +205,7 @@ Beschluss
 13.11.2007
 25.04.2007
 13.11.2007
+04.10.2016
 17.09.2013
 
 Inkrafttreten
@@ -218,6 +221,7 @@ Inkrafttreten
 01.01.2008
 01.01.2014
 01.01.2008
+01.01.2017
 01.01.2014
 01.01.2014
 01.01.2014
@@ -228,13 +232,17 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2008
+01.01.2017
 01.01.2014
 
 Anhang 1
+Anhang 1
 
 29.09.2015
+04.10.2016
 
 01.10.2015
+01.01.2017
 
 Änderung
 Erstfassung
@@ -249,6 +257,7 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -258,9 +267,11 @@ aufgehoben
 geändert
 geändert
 aufgehoben
+geändert
 geändert
 Name und Inhalt
 geändert
+Inhalt geändert
 Inhalt geändert
 
 Amtsblatt
@@ -276,6 +287,7 @@ Amtsblatt
 46/2007
 38/2013
 46/2007
+40/2016
 38/2013
 38/2013
 38/2013
@@ -286,8 +298,10 @@ Amtsblatt
 46/2007
 46/2007
 46/2007
+40/2016
 38/2013
 40/2015
+40/2016
 
 5
 
@@ -324,8 +338,10 @@ Abschöpfung in % der Überschreitung des Durchschnitts
 
 Massgebend ist der Durchschnitt der Steuerkraft der letzten drei Jahre. Die Steuerkräfte werden in den Berechnungstabellen gerundet ausgewiesen. Die Berechnungen
 basieren indessen auf den effektiven (ungerundeten) Werten.
+Die kantonalen Zentren werden wie die übrigen Gemeinden behandelt: Der Abschöpfungssatz wird ausgehend von der effektiven (unbereinigten) Steuerkraft berechnet, d.h. die Abgeltung für die Zentrumsfunktion in Form einer Reduktion der
+Steuerkraft wirkt sich lediglich auf den Abschöpfungsbetrag aus.
 
-1) Fassung gemäss RRB vom 29. September 2015, in Kraft gesetzt auf den 1. Oktober 2015.
+1) Fassung gemäss RRB vom 4. Oktober 2016, in Kraft gesetzt auf den 1. Januar 2017.
 
 1
 
@@ -432,55 +448,153 @@ Basis: Durchschnitt von drei Jahren (§ 9 FAG)
 
 ab
 
+4
+
 in % vom
 Durchschnitt
 120
+125
 130
+135
 140
+145
 150
+155
 160
+165
 170
+175
 180
+185
 190
+195
 200
+205
 210
+215
 220
+225
+230
+235
+240
+245
 
 Index
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+4.0
+4.5
+5.0
+5.5
+6.0
+6.5
+7.0
+7.5
+8.0
+8.5
+9.0
+9.5
+10.0
+10.5
+11.0
+11.5
+12.0
+12.5
+13.0
+13.5
 
-Bewertung in Fr./Einwohner
-1
-2
-3
+zusätzlicher
+Punktwert
+8
+4
+4
+4
+4
+4
+4
+4
+4
+4
+4
 4
 5
+5
+5
+5
+6
+6
+6
 6
 7
+7
+7
+7
+7
+7
+
+Bewertung in
+Fr./Einwohner
+8
+12
+16
+20
+24
+28
+32
+36
+40
+44
+48
+52
+57
+62
+67
+72
+78
+84
+90
+96
+103
+110
+117
+124
+131
+138
+
+613.11
+ab
+
+250
+255
+260
+265
+270
+
+14.0
+14.5
+15.0
+15.5
+16.0
+
+8
 8
 9
+9
 10
-11
 
-8
-16
-24
-32
-40
-48
-56
-64
-72
-80
-88
+146
+154
+163
+172
+182
 
-Pro Indexpunkt gilt ein Wert von Fr. 8.– pro Einwohner.
 Die den Prozentsätzen entsprechenden Sozialhilfekosten pro Einwohner werden
 jährlich aufgrund der aktuellen Zahlen auf zwei Kommastellen berechnet in den
 Index für die Berechnung der aktuellen Beiträge aufgenommen.
-
-4
-
-613.11
 
 6. Index für Verzichtsausgleich (§ 2 Absatz 3 FAG)
 
