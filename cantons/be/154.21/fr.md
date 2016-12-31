@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "fr"
-version: "2016-11-01"
-source: "https://www.lexfind.ch/tolv/125104/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/125112/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -16,11 +16,10 @@ format: "pdf"
 Ordonnance
 fixant les émoluments de l'administration cantonale (Ordonnance sur les
 émoluments; OEmo)
-du 22.02.1995 (état au 01.11.2016)
+du 22.02.1995 (état au 01.01.2017)
 
 Le Conseil-exécutif du canton de Berne,
-vu les articles 36 à 38 et 40 à 42c de la loi du 10 novembre 1987 sur les
-finances1),
+vu les articles 36 à 38 et 40 à 42c de la loi du 10 novembre 1987 sur les finances1),
 sur proposition de la Direction des finances,
 arrête:
 
@@ -28,25 +27,21 @@ arrête:
 Art. 1
 Champ d'application
 1
-La présente ordonnance avec les annexes I à IX régit la perception
-d'émoluments par l'administration cantonale.
+La présente ordonnance avec les annexes I à IX régit la perception d'émoluments par l'administration cantonale.
 2
 
-Les dispositions de la législation spéciale en matière d'émoluments sont
-réservées ainsi que la rétribution de prestations de services que fournit l'Etat
+Les dispositions de la législation spéciale en matière d'émoluments sont réservées ainsi que la rétribution de prestations de services que fournit l'Etat
 sans en avoir la souveraineté.
 Art. 2
 
-Prestations soumises à émolument, absence de disposition
-tarifaire
+Prestations soumises à émolument, absence de disposition tarifaire
 1
 Les prestations indiquées dans la présente ordonnance et ses annexes sont
 soumises à émolument.
 2
 
-Les prestations de services dont l'Etat a la souveraineté qui ne sont pas
-indiquées dans la présente ordonnance et ses annexes sont fournies à titre
-gratuit sauf si elles relèvent d'une procédure administrative.
+Les prestations de services dont l'Etat a la souveraineté qui ne sont pas indiquées dans la présente ordonnance et ses annexes sont fournies à titre gratuit
+sauf si elles relèvent d'une procédure administrative.
 3
 
 Les prestations qui relèvent d'une procédure administrative et qui ne sont pas
@@ -70,13 +65,11 @@ Les émoluments doivent couvrir l’ensemble des coûts occasionnés au canton
 par la prestation concernée. La législation spéciale est réservée.
 2
 
-La couverture des coûts est évaluée sur la base des éléments de coûts
-présentés dans le calcul des marges contributives (art. 22 LFP 1)).
+La couverture des coûts est évaluée sur la base des éléments de coûts présentés dans le calcul des marges contributives (art. 22 LFP 1)).
 Art. 3
 Ajustement périodique
 1
-Le Conseil-exécutif contrôle et ajuste régulièrement le montant des
-émoluments.
+Le Conseil-exécutif contrôle et ajuste régulièrement le montant des émoluments.
 Art. 4
 Système de points
 1
@@ -118,8 +111,7 @@ Art. 7
 Principes de calcul
 1 Barème cadre
 1
-Les émoluments auxquels s'applique le barème cadre sont calculés en
-fonction
+Les émoluments auxquels s'applique le barème cadre sont calculés en fonction
 a
 1)
 
@@ -159,8 +151,7 @@ des coûts pour l'ensemble de l'administration. Dans les annexes, un tarif rédu
 peut être prévu pour certaines prestations de services.
 3
 
-Les autorités qui tiennent leur propre comptabilité analytique peuvent
-appliquer des taux horaires dérogatoires.
+Les autorités qui tiennent leur propre comptabilité analytique peuvent appliquer des taux horaires dérogatoires.
 Art. 9
 
 3 Opérations exigeant un nombre considérable d'heures
@@ -176,8 +167,7 @@ même nature
 1
 Lorsque, dans une même phase de travail, un grand nombre de prestations
 de services de même nature est fourni à des bénéficiaires ou qu’une prestation
-de service est fournie à un grand nombre de bénéficiaires, l’émolument
-normalement dû pour cette prestation peut être réduit d’un quart au maximum.
+de service est fournie à un grand nombre de bénéficiaires, l’émolument normalement dû pour cette prestation peut être réduit d’un quart au maximum.
 Art. 10
 
 Composition des émoluments
@@ -185,8 +175,7 @@ Composition des émoluments
 1
 Les émoluments fixés dans l'ordonnance et ses annexes comprennent les
 charges administratives habituelles nécessaires à la prestation des services,
-telles que frais de personnel, de locaux, de matériel, des appareils et des
-machines ainsi que les frais postaux et téléphoniques.
+telles que frais de personnel, de locaux, de matériel, des appareils et des machines ainsi que les frais postaux et téléphoniques.
 
 154.21
 
@@ -195,8 +184,7 @@ machines ainsi que les frais postaux et téléphoniques.
 Art. 11
 2 Services particuliers
 1
-Les services particuliers au sens de l'article 42, 2e alinéa de la loi sur les
-finances1) sont facturés en supplément. Cela concerne en particulier les avis de
+Les services particuliers au sens de l'article 42, 2e alinéa de la loi sur les finances1) sont facturés en supplément. Cela concerne en particulier les avis de
 droit et les recherches confiés à des tiers et analogues, ainsi que les dépenses
 spéciales en débours, matériel et appareils.
 Art. 12
@@ -206,9 +194,7 @@ Les charges concernant les corapports sont comprises dans les émoluments
 forfaitaires.
 2
 
-Lorsque l'émolument est calculé en fonction du temps, les charges
-concernant les corapports, elles aussi calculées en fonction du temps, lui sont
-additionnées.
+Lorsque l'émolument est calculé en fonction du temps, les charges concernant les corapports, elles aussi calculées en fonction du temps, lui sont additionnées.
 3
 
 Dans les cas où le barème cadre s'applique, on tient équitablement compte
@@ -220,13 +206,10 @@ l'article 9 sont réservées.
 Art. 13
 Indigence
 1
-Si la personne assujettie prouve qu'elle se trouve dans l'indigence, les
-émoluments peuvent, sur requête, être remis en partie ou totalement.
+Si la personne assujettie prouve qu'elle se trouve dans l'indigence, les émoluments peuvent, sur requête, être remis en partie ou totalement.
 2
 
-L'autorité qui perçoit les émoluments ou la division administrative
-financièrement compétente qui est désignée par la Direction ou la Chancellerie
-d'Etat ordonne cette remise des émoluments.
+L'autorité qui perçoit les émoluments ou la division administrative financièrement compétente qui est désignée par la Direction ou la Chancellerie d'Etat ordonne cette remise des émoluments.
 Art. 13a * Perception des intérêts moratoires
 1
 Les intérêts moratoires dont le montant est inférieur à 10 points ne sont pas
@@ -237,8 +220,7 @@ Art. 14
 Absence de dispositions tarifaires
 1
 Dans les cas où ni la présente ordonnance, ni ses annexes, ni quelque autre
-texte législatif ne contiennent de dispositions tarifaires concernant une
-procédure administrative, les émoluments sont calculés en fonction du temps.
+texte législatif ne contiennent de dispositions tarifaires concernant une procédure administrative, les émoluments sont calculés en fonction du temps.
 
 1)
 
@@ -261,9 +243,7 @@ restent dus.
 Art. 16
 Reconsidération
 1
-Un émolument de 100 à 400 points est perçu pour le traitement d'une
-demande de reconsidération si l'absence de motifs de reconsidération est
-constatée.
+Un émolument de 100 à 400 points est perçu pour le traitement d'une demande de reconsidération si l'absence de motifs de reconsidération est constatée.
 Art. 17
 Règlements, plans *
 1
@@ -271,20 +251,16 @@ L’approbation de règlements et de plans des communes et des régions
 d’aménagement n’est pas soumise à émolument. *
 2
 
-Pour les opérations exigeant un nombre considérable d’heures de travail,
-notamment lorsque l’administration traite et admet des oppositions
-nombreuses ou délicates, les communes et les régions d’aménagement
-concernées versent un émolument de 400 à 4000 points. *
+Pour les opérations exigeant un nombre considérable d’heures de travail, notamment lorsque l’administration traite et admet des oppositions nombreuses
+ou délicates, les communes et les régions d’aménagement concernées versent
+un émolument de 400 à 4000 points. *
 3
 
-L’examen préalable d’actes législatifs communaux au sens de l’article 55,
-alinéa 2 de la loi du 16 mars 1998 sur les communes (LCo) 1) est facturé en
-fonction du temps requis. *
+L’examen préalable d’actes législatifs communaux au sens de l’article 55, alinéa 2 de la loi du 16 mars 1998 sur les communes (LCo) 1) est facturé en fonction du temps requis. *
 Art. 18
 Etude d'impact sur l'environnement
 1
-L'émolument pour la participation d'autorités cantonales à des études
-d'impact sur l'environnement est fixé en fonction du temps requis.
+L'émolument pour la participation d'autorités cantonales à des études d'impact sur l'environnement est fixé en fonction du temps requis.
 Art. 18a *
 
 Procédure directrice au sens de la loi de coordination et permis de
@@ -292,10 +268,8 @@ construire
 1
 L’autorité directrice au sens de la loi de coordination du 21 mars 1994
 (LCoord)2) et l’autorité d’octroi du permis de construire perçoivent, en sus de
-l’émolument forfaitaire (art. 10), les émoluments qui lui sont facturés pour
-l’établissement de rapports officiels et de rapports techniques ainsi que pour
-d’autres décisions qui doivent être notifiées avec la décision globale ou le
-permis de construire.
+l’émolument forfaitaire (art. 10), les émoluments qui lui sont facturés pour l’établissement de rapports officiels et de rapports techniques ainsi que pour
+d’autres décisions qui doivent être notifiées avec la décision globale ou le permis de construire.
 1)
 2)
 
@@ -321,8 +295,7 @@ Art. 20
 Cas particuliers
 1 Emoluments supplémentaires
 1
-Un émolument supplémentaire de 150 à 600 points est perçu pour les
-audiences d'instruction et les inspections des lieux.
+Un émolument supplémentaire de 150 à 600 points est perçu pour les audiences d'instruction et les inspections des lieux.
 2
 
 Le montant de l'émolument forfaitaire global peut être raisonnablement relevé
@@ -332,8 +305,7 @@ Art. 21
 1
 Lorsqu'un recours est irrecevable ou lorsqu'une procédure est liquidée parce
 qu'elle est devenue sans objet ou du fait d'une transaction, d'un désistement ou
-d'un acquiescement, le montant de l'émolument peut être raisonnablement
-réduit ou l'émolument totalement supprimé.
+d'un acquiescement, le montant de l'émolument peut être raisonnablement réduit ou l'émolument totalement supprimé.
 2
 
 En règle générale, les émoluments de l'article 11 restent dus.
@@ -346,12 +318,10 @@ peut être raisonnablement réduit.
 Art. 22
 3 Révision, interprétation et rectification
 1
-Un émolument de 100 à 500 points est perçu pour le traitement d'une
-demande de révision si l'absence de motifs de révision est constatée.
+Un émolument de 100 à 500 points est perçu pour le traitement d'une demande de révision si l'absence de motifs de révision est constatée.
 2
 
-La procédure d'interprétation ou de rectification ne donne pas lieu au
-versement d'émoluments.
+La procédure d'interprétation ou de rectification ne donne pas lieu au versement d'émoluments.
 
 4. Autres émoluments
 Art. 23
@@ -375,8 +345,7 @@ pour les légalisations de signatures: 25 points;
 pour les confirmations des faits et les attestations d'entrée en force: 30
 points.
 2
-Les Directions fixent elles-mêmes la hauteur des émoluments qu’elles
-perçoivent pour les photocopies. Elles peuvent accorder des rabais de quantité
+Les Directions fixent elles-mêmes la hauteur des émoluments qu’elles perçoivent pour les photocopies. Elles peuvent accorder des rabais de quantité
 dans les limites du barème-cadre. *
 Art. 24
 
@@ -462,8 +431,7 @@ Un supplément de deux points est perçu pour les exemplaires spéciaux de
 textes législatifs reliés.
 4
 
-Un supplément de deux à cinq points est perçu pour des équipements
-spéciaux (par ex. registre à encoches).
+Un supplément de deux à cinq points est perçu pour des équipements spéciaux (par ex. registre à encoches).
 5
 
 Les étudiants et les apprentis bénéficient d'un rabais de 20 points sur ce tarif.
@@ -556,12 +524,10 @@ Un supplément de trois points est perçu pour les exemplaires reliés.
 
 4
 
-Un supplément de deux à cinq points est perçu pour des équipements
-spéciaux (par ex. registre à encoches).
+Un supplément de deux à cinq points est perçu pour des équipements spéciaux (par ex. registre à encoches).
 5
 
-Un supplément de deux à cinq points est perçu pour les documents
-comportant des illustrations polychromes.
+Un supplément de deux à cinq points est perçu pour les documents comportant des illustrations polychromes.
 6
 
 Un supplément maximal de 30 points peut être perçu pour les documents
@@ -576,9 +542,7 @@ lorsque cela sert l'accomplissement de tâches publiques.
 Art. 26
 Adresses
 1
-Les adresses (étiquettes) sont fournies à des fins commerciales au tarif
-suivant: 40 points pour un nombre inférieur à 100 et 10 points pour chaque
-centaine supplémentaire (même incomplète).
+Les adresses (étiquettes) sont fournies à des fins commerciales au tarif suivant: 40 points pour un nombre inférieur à 100 et 10 points pour chaque centaine supplémentaire (même incomplète).
 Art. 27
 Renseignements oraux
 1
@@ -594,18 +558,14 @@ Autres renseignements
 1 Principe
 1
 Les renseignements écrits, les expertises et documents analogues qui ne
-concernent pas des procédures cantonales pendantes sont facturés en
-fonction du temps requis.
+concernent pas des procédures cantonales pendantes sont facturés en fonction du temps requis.
 2
 3
 
 Les émoluments inférieurs à 100 points ne sont pas perçus.
 
-L'autorité ou la division administrative compétente peut, dans des cas
-particuliers ou pour certaines catégories de renseignements de ce genre,
-renoncer à percevoir des émoluments dans le cadre de ses compétences en
-matière d'autorisation de dépenses, lorsque l'intérêt du canton l'exige ou
-lorsqu'il serait choquant d'exiger des émoluments.
+L'autorité ou la division administrative compétente peut, dans des cas particuliers ou pour certaines catégories de renseignements de ce genre, renoncer à
+percevoir des émoluments dans le cadre de ses compétences en matière d'autorisation de dépenses, lorsque l'intérêt du canton l'exige ou lorsqu'il serait choquant d'exiger des émoluments.
 
 154.21
 
@@ -633,8 +593,7 @@ La consultation de documents officiels conformément à l'article 30 de la loi s
 l'information1) est en principe gratuite.
 2
 
-Les travaux extraordinaires (recherches spéciales, traitement de dossiers
-volumineux, etc.) sont facturés en fonction du temps requis.
+Les travaux extraordinaires (recherches spéciales, traitement de dossiers volumineux, etc.) sont facturés en fonction du temps requis.
 3
 
 La consultation des documents officiels est gratuite une fois la procédure de
@@ -642,18 +601,15 @@ consultation achevée. *
 Art. 31
 
 Protection des données
-1 Conformément à l'article 20 de la loi sur la protection des
-données
+1 Conformément à l'article 20 de la loi sur la protection des données
 1
 La consultation du registre des fichiers est gratuite.
 Art. 32 *
 
-2 Conformément à l'article 21 de la loi sur la protection des
-données
+2 Conformément à l'article 21 de la loi sur la protection des données
 1
-La communication de renseignements et la consultation de données
-conformément à l’article 21 de la loi du 19 février 1986 sur la protection des
-données (LCPD)2) sont gratuites.
+La communication de renseignements et la consultation de données conformément à l’article 21 de la loi du 19 février 1986 sur la protection des données
+(LCPD)2) sont gratuites.
 Art. 33
 
 3 Conformément aux articles 23 s. de la loi sur la protection des
@@ -663,8 +619,7 @@ Les décisions positives prises conformément aux articles 23 et 24 de la loi su
 la protection des données3) sont en principe gratuites.
 2
 
-Un émolument de traitement de 30 à 200 points est exigé de la personne
-requérante qui a été à l'origine d'un traitement de données illicite.
+Un émolument de traitement de 30 à 200 points est exigé de la personne requérante qui a été à l'origine d'un traitement de données illicite.
 1)
 2)
 3)
@@ -684,8 +639,7 @@ de rejet.
 Art. 34
 Cours et exposés
 1
-Pour assister aux cours et aux exposés organisés par l'administration
-cantonale, les tiers versent un émolument de 125 à 400 points par demijournée.
+Pour assister aux cours et aux exposés organisés par l'administration cantonale, les tiers versent un émolument de 125 à 400 points par demi-journée.
 2
 
 Un émolument fixé en fonction du temps requis est dû pour la collaboration
@@ -698,15 +652,12 @@ communes et les particuliers auxquels est confié l'accomplissement de tâches
 publiques.
 4
 
-Aucun émolument n'est prélevé lorsque les manifestations intéressent
-exclusivement le canton.
+Aucun émolument n'est prélevé lorsque les manifestations intéressent exclusivement le canton.
 Art. 35
 Enquêtes menées dans l'exercice du droit de surveillance
 1
 Lorsqu'une enquête menée dans l'exercice du droit de surveillance révèle des
-faits contraires à l'ordre ou à la loi, les émoluments sont en règle générale
-imputés à la personne, la corporation ou l'établissement qui a fait l'objet de
-l'enquête, en fonction des conclusions de celle-ci.
+faits contraires à l'ordre ou à la loi, les émoluments sont en règle générale imputés à la personne, la corporation ou l'établissement qui a fait l'objet de l'enquête, en fonction des conclusions de celle-ci.
 2
 
 Les enquêtes menées dans l'exercice du droit de surveillance sont facturées
@@ -723,13 +674,18 @@ Modification de textes législatifs
 Les textes suivants sont modifiés:
 1.
 2.
+3.
+
+1)
 
 Ordonnance du 3 mars 1982 sur l'admission de travailleurs étrangers
 (RSB 122.27):
 Ordonnance du 30 novembre 1977 sur les communes (RSB 170.111):
+Ordonnance du 10 novembre 1993 concernant la surveillance des fondations et des institutions de prévoyance (Ordonnance sur les fondations;
+RSB 212.223.1)1):
+Abrogée par O du 22. 10. 2009 sur la surveillance des fondations et des institutions de prévoyance (OSFI); RSB 212.223.1
 
 154.21
-3.
 4.
 5.
 6.
@@ -741,6 +697,8 @@ Ordonnance du 30 novembre 1977 sur les communes (RSB 170.111):
 12.
 13.
 14.
+15.
+
 1)
 
 2)
@@ -750,80 +708,69 @@ Ordonnance du 30 novembre 1977 sur les communes (RSB 170.111):
 4)
 
 5)
-
 6)
 
 12
 
-Ordonnance du 10 novembre 1993 concernant la surveillance des
-fondations et des institutions de prévoyance (Ordonnance sur les
-fondations; RSB 212.223.1)1):
 Ordonnance du 21 août 1985 concernant l'Ecole normale de pédagogie
 spécialisée pour la partie germanophone du canton de Berne (RSB
-430.210.511)2):
+430.210.511)1):
 Ordonnance du 28 mai 1986 sur les examens du brevet d'enseignement
 secondaire pour la partie de langue allemande du canton de Berne (RSB
-430.213.311)3):
+430.213.311)2):
 Ordonnance du 7 juillet 1982 sur la formation et les examens du brevet
 secondaire (RSB 430.213.321.1):
 Ordonnance du 22 novembre 1977 sur la formation, les examens et le
 brevet des maîtres de l'enseignement supérieur (OBES) (RSB
-430.214.11)4):
+430.214.11)3):
 Ordonnance du 16 septembre 1992 concernant la formation, les examens
-et le diplôme des maîtres et maîtresses de branches économiques
-(magister rerum politicarum) (RSB 430.215.1)5):
+et le diplôme des maîtres et maîtresses de branches économiques (magister rerum politicarum) (RSB 430.215.1)4):
 Ordonnance du 18 septembre 1974 sur la formation et les examens de
 maîtres et de spécialistes des sciences de l'éducation et de la formation
 (RSB 430.218.61):
 Ordonnance du 12 avril 1978 concernant la formation et les examens des
 conseillers en matière d'éducation – psychologues scolaires (RSB
 431.51):
-Ordonnance du 17 août 1988 concernant les examens ordinaires de
-maturité dans les gymnases du canton de Berne (RSB 433.351):
+Ordonnance du 17 août 1988 concernant les examens ordinaires de maturité dans les gymnases du canton de Berne (RSB 433.351):
 Ordonnance du 15 août 1990 concernant les examens de diplôme dans
-les écoles cantonales du degré diplôme (RSB 433.520)6):
+les écoles cantonales du degré diplôme (RSB 433.520)5):
 Ordonnance du 14 décembre 1983 sur l'apprentissage (RSB 435.211):
 Ordonnance du 17 août 1988 concernant les examens extraordinaires de
 maturité dans le canton de Berne (RSB 436.722):
+Ordonnance du 23 avril 1986 sur la réclame extérieure et la réclame routière (RSB 722.51)6):
 
-Abrogée par O du 22. 10. 2009 sur la surveillance des fondations et des institutions de
-prévoyance (OSFI); RSB 212.223.1
 Abrogée par O du 13. 4. 2005 sur la Haute école pédagogique germanophone (OHEP): RSB
 436.911
-Abrogée par la modification du 28. 6. 2006 de l'O sur la Haute école pédagogique
-germanophone (OHEP); RSB 436.911; ROB 06–77
+Abrogée par la modification du 28. 6. 2006 de l'O sur la Haute école pédagogique germano phone (OHEP); RSB 436.911; ROB 06–77
 Abrogée par O du 13. 4. 2005 sur la Haute école pédagogique germanophone (OHEP): RSB
 436.911
 Abrogée par O du 13. 4. 2005 sur la Haute école pédagogique germanophone (OHEP): RSB
 436.911
 Abrogée, actuellement O du 7. 11. 2007 sur les écoles moyennes (OEM); RSB 433.121
+Abrogée au 31. 12. 2009, actuellement D concernant la procédure d'octroi du permis de
+construire (DPC); RSB 725.1
 
 13
 
 154.21
 
-15. Ordonnance du 23 avril 1986 sur la réclame extérieure et la réclame
-routière (RSB 722.51)1):
 16. Ordonnance du 15 novembre 1989 sur l'aménagement des eaux (RSB
 751.111.1):
 17. Ordonnance du 24 octobre 1990 sur la perception de redevances pour
 l'usage commun accru ou l'usage particulier des voies d'eau publiques
 (RSB 767.25):
 18. Ordonnance du 18 décembre 1985 sur les titres de médecin spécialiste
-(RSB 811.114)2):
-19. Ordonnance du 10 août 1988 sur les techniciennes-dentistes et les
-techniciens-dentistes (RSB 811.132):
-20. Ordonnance du 5 septembre 1990 sur les chiropraticiens et les
-chiropraticiennes (RSB 811.21):
+(RSB 811.114)1):
+19. Ordonnance du 10 août 1988 sur les techniciennes-dentistes et les techniciens-dentistes (RSB 811.132):
+20. Ordonnance du 5 septembre 1990 sur les chiropraticiens et les chiropraticiennes (RSB 811.21):
 21. Ordonnance du 4 mai 1988 sur les physiothérapeutes (RSB 811.61):
 22. Ordonnance du 14 septembre 1988 sur les psychothérapeutes (RSB
 811.67):
-23. Ordonnance du 2 octobre 1985 sur l'autorisation d'exploiter un hôpital
-privé ou une autre institution de soins aux malades (RSB 812.131.11) 3):
+23. Ordonnance du 2 octobre 1985 sur l'autorisation d'exploiter un hôpital privé ou une autre institution de soins aux malades (RSB 812.131.11) 2):
 24. Ordonnance du 1er mai 1985 relative à la loi fédérale sur les stupéfiants
-(RSB 813.131)4):
+(RSB 813.131)3):
 25. Ordonnance d'introduction du 27 octobre 1993 de la loi fédérale sur le
-commerce des toxiques (RSB 813.151)5):
+commerce des toxiques (RSB 813.151)4):
 26. Ordonnance du 21 mars 1990 sur les pharmacies publiques et privées
 ainsi que les pharmacies d'hôpitaux (Ordonnance sur les pharmacies)
 (RSB 813.41):
@@ -832,49 +779,43 @@ ainsi que les pharmacies d'hôpitaux (Ordonnance sur les pharmacies)
 (RSB 815.171):
 29. Ordonnance du 21 septembre 1994 portant introduction de la loi fédérale
 sur les denrées alimentaires (OiLDA) (RSB 817.0):
-
+30. Ordonnance du 19 mai 1993 sur l'exploitation de distributeurs automatiques de marchandises et de prestations de services (Ordonnance sur
+les distributeurs automatiques; RSB 817.015):
+31. Ordonnance du 10 mars 1993 sur les emballages pour boissons (OCEB)
+(RSB 817.016)5):
 1)
-
 2)
 3)
+
 4)
 
 5)
 
-Abrogée au 31. 12. 2009, actuellement D concernant la procédure d'octroi du permis de
-construire (DPC); RSB 725.1
 Abrogée le 18. 9. 2002; ROB 02–62
 Abrogée, actuellement O du 23. 10. 2013 sur les soins hospitaliers (OSH); RSB 812.112
 Abrogée par O du 20. 6. 2012 portant introduction de la législation fédérale sur les stupéfiants
 (OiLStup); RSB 813.131
 Abrogée par O du 24. 5. 2006 portant introduction de la loi fédérale sur les produits chimiques
 (OiLChim); RSB 813.151
+Abrogée par la modification du 23. 10. 2002 de l'O sur l'organisation et les tâches de la Direc-
 
 154.21
 
 14
 
-30. Ordonnance du 19 mai 1993 sur l'exploitation de distributeurs
-automatiques de marchandises et de prestations de services
-(Ordonnance sur les distributeurs automatiques; RSB 817.015):
-31. Ordonnance du 10 mars 1993 sur les emballages pour boissons (OCEB)
-(RSB 817.016)1):
 32. Ordonnance du 1er décembre 1982 sur le commerce des vins (RSB
 817.421):
-33. Ordonnance du 16 mai 1990 relative à l'étude d'impact sur
-l'environnement (OCEIE) (RSB 820.111)2):
-34. Ordonnance du 16 mai 1990 sur les substances (RSB 820.121)3):
-35. Ordonnance du 22 septembre 1993 d'introduction de l'ordonnance
-fédérale sur les accidents majeurs (OiOPAM; RSB 820.131):
+33. Ordonnance du 16 mai 1990 relative à l'étude d'impact sur l'environnement (OCEIE) (RSB 820.111)1):
+34. Ordonnance du 16 mai 1990 sur les substances (RSB 820.121)2):
+35. Ordonnance du 22 septembre 1993 d'introduction de l'ordonnance fédérale sur les accidents majeurs (OiOPAM; RSB 820.131):
 36. Ordonnance du 23 mai 1990 d'exécution de la loi sur la protection de l'air
 (OCPAIR) (RSB 823.111):
 37. Ordonnance du 16 mai 1990 sur la protection contre le bruit (OCPB) (RSB
-824.761)4):
+824.761)3):
 38. Ordonnance du 4 juillet 1990 sur la protection du sol (OPS) (RSB
 825.111):
 39. Ordonnance d'exécution du 22 décembre 1982 de l'ordonnance fédérale
-du 6 mai 1981 sur la durée du travail et du repos des conducteurs
-professionnels de véhicules automobiles (RSB 832.521):
+du 6 mai 1981 sur la durée du travail et du repos des conducteurs professionnels de véhicules automobiles (RSB 832.521):
 40. Ordonnance du 18 septembre 1973 concernant les soins donnés à titre
 professionnel dans des foyers et des familles à des personnes âgées ou
 handicapées (RSB 862.51):
@@ -883,37 +824,37 @@ sur les épizooties (RSB 916.51):
 42. ACE du 2 décembre 1960 concernant les taxes pour commerce de bétail
 (RSB 916.761):
 43. Ordonnance du 24 avril 1985 portant introduction de la législation fédérale
-sur la protection des animaux (RSB 916.812)5):
-
+sur la protection des animaux (RSB 916.812)4):
+44. Ordonnance du 25 mars 1992 sur la chasse et sur la protection du gibier
+et des oiseaux (RSB 922.111)5):
+45. Ordonnance du 4 juin 1975 concernant les examens d'aptitude des chasseurs (RSB 922.21)6):
+46. Ordonnance du 14 octobre 1992 sur l'examen complémentaire pour les
+chasseurs (RSB 922.25)7) :
 1)
 
 2)
 
 3)
-
 4)
 5)
+6)
+7)
 
-Abrogée par la modification du 23. 10. 2002 de l'O sur l'organisation et les tâches de la
-Direction de la santé publique et de la prévoyance sociale (OO SAP), RSB 152.221.121; ROB
-02–75
+tion de la santé publique et de la prévoyance sociale (OO SAP), RSB 152.221.121; ROB 02–75
 Abrogée par O du 14. 10. 2009 relative à l'étude d'impact sur l'environnement (OCEIE); RSB
 820.111
 Abrogée par O du 24. 5. 2006 portant introduction de la loi fédérale sur les produits chimiques
 (OiLChim); RSB 813.151
 Abrogée par O cantonale du 14. 10. 2009 sur la protection contre le bruit (OCPB); RSB 824.761
 Abrogée par O cantonale du 21. 1. 2009 sur la protection des animaux (OCPA); RSB 916.812
+Abrogée par O du 26. 2. 2003 sur la chasse (OCh); RSB 922.111
+Abrogée par O du 26. 2. 2003 sur la chasse (OCh); RSB 922.111
+Abrogée par O du 26. 2. 2003 sur la chasse (OCh); RSB 922.111
 
 15
 
 154.21
 
-44. Ordonnance du 25 mars 1992 sur la chasse et sur la protection du gibier
-et des oiseaux (RSB 922.111)6):
-45. Ordonnance du 4 juin 1975 concernant les examens d'aptitude des
-chasseurs (RSB 922.21)2):
-46. Ordonnance du 14 octobre 1992 sur l'examen complémentaire pour les
-chasseurs (RSB 922.25)3) :
 47. Ordonnance du 17 mai 1977 sur la pêche professionnelle (RSB 923.21):
 48. Ordonnance du 23 décembre 1981 concernant les guides de montagne
 (RSB 935.221):
@@ -923,7 +864,7 @@ chasseurs (RSB 922.25)3) :
 sur la projection des films (RSB 935.411):
 51. Ordonnance du 30 mai 1990 sur les appareils de jeu (RSB 935.551):
 52. Ordonnance du 19 décembre 1990 sur les opticiens et les opticiennes
-(RSB 935.981.1)4):
+(RSB 935.981.1)1):
 53. Ordonnance du 30 juillet 1968 concernat l'exercice du métier de nettoyeur
 d'onglons (RSB 935.991.1):
 54. Ordonnance du 19 mai 1993 sur l'industrie ambulante (RSB 935.993.4):
@@ -940,29 +881,26 @@ Les textes suivants sont abrogés:
 1.
 2.
 3.
-
-6)
-2)
-3)
-4)
-
-Ordonnance du 9 septembre 1992 fixant les émoluments de la
-Chancellerie d'Etat (RSB 154.210)
-Ordonnance du 17 juin 1992 fixant les émoluments de la Direction de
-l'économie publique (RSB 154.211)
-Ordonnance du 20 mai 1992 sur les émoluments de la Direction de
-l'hygiène publique et des oeuvres sociales (RSB 154.212)
-Abrogée par O du 26. 2. 2003 sur la chasse (OCh); RSB 922.111
-Abrogée par O du 26. 2. 2003 sur la chasse (OCh); RSB 922.111
-Abrogée par O du 26. 2. 2003 sur la chasse (OCh); RSB 922.111
-Abrogée par modification du 26. 10. 2005 de l'O sur les activités professionnelles dans le
-secteur sanitaire (OSP), RSB 811.111; ROB 05–124
-
-154.21
 4.
 5.
 6.
 7.
+
+1)
+
+Ordonnance du 9 septembre 1992 fixant les émoluments de la Chancellerie d'Etat (RSB 154.210)
+Ordonnance du 17 juin 1992 fixant les émoluments de la Direction de
+l'économie publique (RSB 154.211)
+Ordonnance du 20 mai 1992 sur les émoluments de la Direction de l'hygiène publique et des oeuvres sociales (RSB 154.212)
+Ordonnance du 12 décembre 1992 fixant les émoluments de la Direction
+de la justice (RSB 154.213)
+Ordonnance (1) du 10 décembre 1975 fixant les émoluments de la Direction de la police et des affaires militaires (RSB 154.214)
+Ordonnance (2) du 13 novembre 1984 fixant les émoluments de la Direction de la police et des affaires militaires (RSB 154.215)
+Ordonnance du 18 décembre 1991 sur les émoluments de la Direction
+des finances (RSB 154.217)
+Abrogée par modification du 26. 10. 2005 de l'O sur les activités professionnelles dans le secteur sanitaire (OSP), RSB 811.111; ROB 05–124
+
+154.21
 8.
 9.
 10.
@@ -976,29 +914,17 @@ secteur sanitaire (OSP), RSB 811.111; ROB 05–124
 
 16
 
-Ordonnance du 12 décembre 1992 fixant les émoluments de la Direction
-de la justice (RSB 154.213)
-Ordonnance (1) du 10 décembre 1975 fixant les émoluments de la
-Direction de la police et des affaires militaires (RSB 154.214)
-Ordonnance (2) du 13 novembre 1984 fixant les émoluments de la
-Direction de la police et des affaires militaires (RSB 154.215)
-Ordonnance du 18 décembre 1991 sur les émoluments de la Direction
-des finances (RSB 154.217)
-Ordonnance du 7 août 1991 sur les émoluments de la Direction de
-l'instruction publique (RSB 154.218)
-Ordonnance du 14 novembre 1990 concernant les émoluments et
-débours de la Direction des travaux publics (RSB 154.219)
+Ordonnance du 7 août 1991 sur les émoluments de la Direction de l'instruction publique (RSB 154.218)
+Ordonnance du 14 novembre 1990 concernant les émoluments et débours de la Direction des travaux publics (RSB 154.219)
 Ordonnance du 13 mars 1991 concernant les émoluments de la Direction
 des transports, de l'énergie et des eaux (RSB 154.220)
 Ordonnance du 25 août 1981 concernant les émoluments de la Direction
 des affaires communales (RSB 154.224)
 Ordonnance du 16 décembre 1992 fixant les émoluments des préfectures
 (RSB 154.31)
-Ordonnance du 27 mai 1992 concernant les émoluments du registre
-foncier (RSB 215.326.1)
+Ordonnance du 27 mai 1992 concernant les émoluments du registre foncier (RSB 215.326.1)
 Ordonnance du 27 février 1985 sur les émoluments d'examen du brevet
-d'instituteur et d'institutrice, de maître et de maîtresse d'économie
-familiale, de travaux manuels et de jardin d'enfants (RSB 430.210.36)
+d'instituteur et d'institutrice, de maître et de maîtresse d'économie familiale, de travaux manuels et de jardin d'enfants (RSB 430.210.36)
 Tarif du 26 juin 1907 des honoraires des membres du corps médical (RSB
 811.91)
 Ordonnance du 29 avril 1899 concernant les honoraires des sagesfemmes (RSB 811.981)
@@ -1018,17 +944,15 @@ Les nouveaux montants (chiffre 2.4) s'appliquent à partir de l'année fiscale
 1995 à tous les plans de répartition qui n'ont pas encore été notifiés à cette
 date.
 
-17
-
-154.21
-
 T2 Disposition transitoire de la modification du 24.06.1998 *
 Art. T2-1 *
 1
 Les émoluments annuels au sens du chiffre 2.1, lettre c de l'annexe VIII de
-l'ordonnance du 22 février 1995 fixant les émoluments de l'administration
-cantonale s'appliquent également aux contrats de remise de données par
-abonnement conclus avant l'entrée en vigueur de la présente modification.
+l'ordonnance du 22 février 1995 fixant les émoluments de l'administration cantonale s'appliquent également aux contrats de remise de données par abonne ment conclus avant l'entrée en vigueur de la présente modification.
+
+17
+
+154.21
 
 T3 Dispositions transitoires de la modification du 24.10.2001 *
 Art. T3-1 *
@@ -1044,24 +968,14 @@ semestre d'hiver 2001/2002.
 T4 Disposition transitoire de la modification du 24.08.2005 *
 Art. T4-1 *
 1
-L'émolument annuel pour les droits d'accès déjà octroyés sur le système
-d'information sur les données relatives aux immeubles selon chiffre 2.6 sera
-exigible le 1er novembre 2005. En 2005, un sixième de l'émolument annuel
-sera dû.
+L'émolument annuel pour les droits d'accès déjà octroyés sur le système d'information sur les données relatives aux immeubles selon chiffre 2.6 sera exigible le 1er novembre 2005. En 2005, un sixième de l'émolument annuel sera
+dû.
 
 T5 Disposition transitoire de la modification du 20.06.2007 *
 Art. T5-1 *
 1
-L'émolument de 2007 dû par les communes pour l'accès à GRUDIS est
-calculé en application de la présente modification à condition que cela soit plus
-favorable pour la commune. Dans le cas contraire, l'émolument de 2007 est
-déterminé conformément à l'ancien droit, pour autant que le droit d'accès ait
-été accordé à la commune avant l'entrée en vigueur de la présente
-modification.
-
-154.21
-
-18
+L'émolument de 2007 dû par les communes pour l'accès à GRUDIS est calculé en application de la présente modification à condition que cela soit plus favorable pour la commune. Dans le cas contraire, l'émolument de 2007 est déterminé conformément à l'ancien droit, pour autant que le droit d'accès ait été
+accordé à la commune avant l'entrée en vigueur de la présente modification.
 
 T6 Dispositions transitoires de la modification du 09.11.2011 *
 Art. T6-1 *
@@ -1071,8 +985,7 @@ s'appliquent seulement aux examens passés à partir de l'année scolaire
 2012/2013.
 2
 
-Les émoluments prévus aux chiffres II 4., 5. et 6. sont prélevés selon le
-nouveau tarif à partir du semestre de printemps 2012.
+Les émoluments prévus aux chiffres II 4., 5. et 6. sont prélevés selon le nouveau tarif à partir du semestre de printemps 2012.
 
 Berne, 22 février 1995
 
@@ -1080,9 +993,9 @@ Au nom du Conseil-exécutif,
 le président: Annoni
 le chancelier: Nuspliger
 
-19
-
 154.21
+
+18
 
 Tableau des modifications par date de décision
 Décision
@@ -1128,8 +1041,7 @@ Décision
 21.10.1998
 21.10.1998
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.05.1995
 01.10.1995
 01.01.1996
@@ -1304,7 +1216,7 @@ Contenu modifié
 98-75
 98-75
 
-154.21
+19
 Décision
 21.10.1998
 21.10.1998
@@ -1351,9 +1263,8 @@ Décision
 23.10.2002
 27.11.2002
 
-20
-Entrée en
-vigueur
+154.21
+Entrée en vigueur
 01.01.1999
 01.01.1999
 01.01.1999
@@ -1383,9 +1294,9 @@ vigueur
 01.02.2001
 01.01.2002
 01.01.2002
-01.01.2001
-01.01.2002
 01.08.2001
+01.01.2002
+01.01.2001
 01.01.2002
 01.01.2002
 01.01.2002
@@ -1540,7 +1451,7 @@ Contenu modifié
 02-86
 03-4
 
-21
+154.21
 Décision
 27.11.2002
 11.12.2002
@@ -1587,9 +1498,8 @@ Décision
 19.10.2005
 19.10.2005
 
-154.21
-Entrée en
-vigueur
+20
+Entrée en vigueur
 01.01.2003
 01.01.2003
 01.01.2003
@@ -1776,10 +1686,10 @@ introduit
 05-120
 05-120
 
-154.21
+21
 Décision
 
-22
+154.21
 
 19.10.2005
 26.10.2005
@@ -1816,8 +1726,7 @@ Décision
 27.05.2009
 27.05.2009
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2006
 01.01.2006
 01.01.2006
@@ -1904,18 +1813,14 @@ Art. 23 al. 1, a
 Art. 23 al. 1, b
 Art. 23 al. 1, c
 Art. 23 al. 2
-Art. 24 al. 1,
-Tableau, "1 à 4" /
+Art. 24 al. 1, Tableau, "1 à 4" /
 "Points"
-Art. 24 al. 1,
-Tableau, "5 à 8" /
+Art. 24 al. 1, Tableau, "5 à 8" /
 "Points"
-Art. 24 al. 1,
-Tableau, "9 à
-16" / "Points"
-Art. 24 al. 1,
-Tableau, "17 à
-24" / "Points"
+Art. 24 al. 1, Tableau, "9 à 16" /
+"Points"
+Art. 24 al. 1, Tableau, "17 à 24" /
+"Points"
 
 introduit
 Contenu modifié
@@ -1999,15 +1904,14 @@ modifié
 
 09-57
 
-23
+154.21
 Décision
 
-154.21
+22
 
 27.05.2009
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.08.2009
 
 27.05.2009
@@ -2074,52 +1978,37 @@ Modification
 
 Référence ROB
 
-Art. 24 al. 1,
-Tableau, "25 à
-40" / "Points"
-Art. 24 al. 1,
-Tableau, "41 à
-56" / "Points"
-Art. 24 al. 1,
-Tableau, "57 à
-92" / "Points"
-Art. 24 al. 1,
-Tableau, "93 à
+Art. 24 al. 1, Tableau, "25 à 40" /
+"Points"
+Art. 24 al. 1, Tableau, "41 à 56" /
+"Points"
+Art. 24 al. 1, Tableau, "57 à 92" /
+"Points"
+Art. 24 al. 1, Tableau, "93 à
 128" / "Points"
-Art. 24 al. 1,
-Tableau, "129 à
+Art. 24 al. 1, Tableau, "129 à
 164" / "Points"
-Art. 24 al. 1,
-Tableau, "165 à
+Art. 24 al. 1, Tableau, "165 à
 200" / "Points"
-Art. 24 al. 1,
-Tableau, "201 à
+Art. 24 al. 1, Tableau, "201 à
 236" / "Points"
-Art. 24 al. 1,
-Tableau, "237 à
+Art. 24 al. 1, Tableau, "237 à
 272" / "Points"
-Art. 24 al. 1,
-Tableau, "273 à
+Art. 24 al. 1, Tableau, "273 à
 308" / "Points"
-Art. 24 al. 1,
-Tableau, "plus de
+Art. 24 al. 1, Tableau, "plus de
 308" / "Points"
 Art. 25 al. 1
-Art. 25 al. 1,
-Tableau, "1 à 4" /
+Art. 25 al. 1, Tableau, "1 à 4" /
 "Points"
-Art. 25 al. 1,
-Tableau, "5 à 8" /
+Art. 25 al. 1, Tableau, "5 à 8" /
 "Points"
-Art. 25 al. 1,
-Tableau, "9 à
-16" / "Points"
-Art. 25 al. 1,
-Tableau, "17 à
-24" / "Points"
-Art. 25 al. 1,
-Tableau, "25 à
-40" / "Points"
+Art. 25 al. 1, Tableau, "9 à 16" /
+"Points"
+Art. 25 al. 1, Tableau, "17 à 24" /
+"Points"
+Art. 25 al. 1, Tableau, "25 à 40" /
+"Points"
 
 modifié
 
@@ -2183,15 +2072,14 @@ modifié
 
 09-57
 
-154.21
+23
 Décision
 
-24
+154.21
 
 27.05.2009
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.08.2009
 
 27.05.2009
@@ -2270,32 +2158,23 @@ Modification
 
 Référence ROB
 
-Art. 25 al. 1,
-Tableau, "41 à
-56" / "Points"
-Art. 25 al. 1,
-Tableau, "57 à
-92" / "Points"
-Art. 25 al. 1,
-Tableau, "93 à
+Art. 25 al. 1, Tableau, "41 à 56" /
+"Points"
+Art. 25 al. 1, Tableau, "57 à 92" /
+"Points"
+Art. 25 al. 1, Tableau, "93 à
 128" / "Points"
-Art. 25 al. 1,
-Tableau, "129 à
+Art. 25 al. 1, Tableau, "129 à
 164" / "Points"
-Art. 25 al. 1,
-Tableau, "165 à
+Art. 25 al. 1, Tableau, "165 à
 200" / "Points"
-Art. 25 al. 1,
-Tableau, "201 à
+Art. 25 al. 1, Tableau, "201 à
 236" / "Points"
-Art. 25 al. 1,
-Tableau, "237 à
+Art. 25 al. 1, Tableau, "237 à
 272" / "Points"
-Art. 25 al. 1,
-Tableau, "273 à
+Art. 25 al. 1, Tableau, "273 à
 308" / "Points"
-Art. 25 al. 1,
-Tableau, "plus de
+Art. 25 al. 1, Tableau, "plus de
 308" / "Points"
 Annexe 01
 Annexe 04A
@@ -2390,7 +2269,7 @@ Contenu modifié
 10-76
 10-108
 
-25
+154.21
 Décision
 27.10.2010
 24.11.2010
@@ -2437,9 +2316,8 @@ Décision
 19.02.2014
 21.05.2014
 
-154.21
-Entrée en
-vigueur
+24
+Entrée en vigueur
 01.01.2011
 01.02.2011
 01.03.2011
@@ -2626,7 +2504,7 @@ Contenu modifié
 14-29
 14-52
 
-154.21
+25
 Décision
 21.05.2014
 03.09.2014
@@ -2652,10 +2530,11 @@ Décision
 10.02.2016
 22.06.2016
 31.08.2016
+26.10.2016
+26.10.2016
 
-26
-Entrée en
-vigueur
+154.21
+Entrée en vigueur
 01.08.2014
 01.01.2015
 01.01.2015
@@ -2666,8 +2545,8 @@ vigueur
 01.02.2015
 01.02.2015
 01.01.2016
-01.03.2016
 01.01.2016
+01.03.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -2680,6 +2559,8 @@ vigueur
 01.04.2016
 01.09.2016
 01.11.2016
+01.01.2017
+01.01.2017
 
 Elément
 
@@ -2711,7 +2592,11 @@ Annexe 08
 Annexe 05B
 Annexe 02E
 Annexe 02E
+Annexe 02E
+Annexe 07
 
+Contenu modifié
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -2761,10 +2646,12 @@ Contenu modifié
 16-016
 16-044
 16-057
-
-27
+16-069
+16-069
 
 154.21
+
+26
 
 Tableau des modifications par disposition
 Elément
@@ -2795,8 +2682,7 @@ Référence ROB
 27.05.2009
 27.05.2009
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.05.1995
 01.01.2005
 01.01.2001
@@ -2835,29 +2721,21 @@ Art. 23 al. 1, b
 Art. 23 al. 1, c
 Art. 23 al. 1, c
 Art. 23 al. 2
-Art. 24 al. 1,
-Tableau, "1 à 4" /
+Art. 24 al. 1, Tableau, "1 à 4" /
 "Points"
-Art. 24 al. 1,
-Tableau, "5 à 8" /
+Art. 24 al. 1, Tableau, "5 à 8" /
 "Points"
-Art. 24 al. 1,
-Tableau, "9 à
-16" / "Points"
-Art. 24 al. 1,
-Tableau, "17 à
-24" / "Points"
-Art. 24 al. 1,
-Tableau, "25 à
-40" / "Points"
-Art. 24 al. 1,
-Tableau, "41 à
-56" / "Points"
-Art. 24 al. 1,
-Tableau, "57 à
-92" / "Points"
-Art. 24 al. 1,
-Tableau, "93 à
+Art. 24 al. 1, Tableau, "9 à 16" /
+"Points"
+Art. 24 al. 1, Tableau, "17 à 24" /
+"Points"
+Art. 24 al. 1, Tableau, "25 à 40" /
+"Points"
+Art. 24 al. 1, Tableau, "41 à 56" /
+"Points"
+Art. 24 al. 1, Tableau, "57 à 92" /
+"Points"
+Art. 24 al. 1, Tableau, "93 à
 128" / "Points"
 
 première version
@@ -2956,9 +2834,9 @@ modifié
 
 09-57
 
-154.21
+27
 
-28
+154.21
 
 Elément
 
@@ -2970,55 +2848,40 @@ Référence ROB
 
 27.05.2009
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.08.2009
 
-Art. 24 al. 1,
-Tableau, "129 à
+Art. 24 al. 1, Tableau, "129 à
 164" / "Points"
-Art. 24 al. 1,
-Tableau, "165 à
+Art. 24 al. 1, Tableau, "165 à
 200" / "Points"
-Art. 24 al. 1,
-Tableau, "201 à
+Art. 24 al. 1, Tableau, "201 à
 236" / "Points"
-Art. 24 al. 1,
-Tableau, "237 à
+Art. 24 al. 1, Tableau, "237 à
 272" / "Points"
-Art. 24 al. 1,
-Tableau, "273 à
+Art. 24 al. 1, Tableau, "273 à
 308" / "Points"
-Art. 24 al. 1,
-Tableau, "plus de
+Art. 24 al. 1, Tableau, "plus de
 308" / "Points"
 Art. 25 al. 1
 Art. 25 al. 1
 Art. 25 al. 1
 Art. 25 al. 1
-Art. 25 al. 1,
-Tableau, "1 à 4" /
+Art. 25 al. 1, Tableau, "1 à 4" /
 "Points"
-Art. 25 al. 1,
-Tableau, "5 à 8" /
+Art. 25 al. 1, Tableau, "5 à 8" /
 "Points"
-Art. 25 al. 1,
-Tableau, "9 à
-16" / "Points"
-Art. 25 al. 1,
-Tableau, "17 à
-24" / "Points"
-Art. 25 al. 1,
-Tableau, "25 à
-40" / "Points"
-Art. 25 al. 1,
-Tableau, "41 à
-56" / "Points"
-Art. 25 al. 1,
-Tableau, "57 à
-92" / "Points"
-Art. 25 al. 1,
-Tableau, "93 à
+Art. 25 al. 1, Tableau, "9 à 16" /
+"Points"
+Art. 25 al. 1, Tableau, "17 à 24" /
+"Points"
+Art. 25 al. 1, Tableau, "25 à 40" /
+"Points"
+Art. 25 al. 1, Tableau, "41 à 56" /
+"Points"
+Art. 25 al. 1, Tableau, "57 à 92" /
+"Points"
+Art. 25 al. 1, Tableau, "93 à
 128" / "Points"
 
 modifié
@@ -3145,9 +3008,9 @@ modifié
 
 09-57
 
-29
-
 154.21
+
+28
 
 Elément
 
@@ -3159,27 +3022,20 @@ Référence ROB
 
 27.05.2009
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.08.2009
 
-Art. 25 al. 1,
-Tableau, "129 à
+Art. 25 al. 1, Tableau, "129 à
 164" / "Points"
-Art. 25 al. 1,
-Tableau, "165 à
+Art. 25 al. 1, Tableau, "165 à
 200" / "Points"
-Art. 25 al. 1,
-Tableau, "201 à
+Art. 25 al. 1, Tableau, "201 à
 236" / "Points"
-Art. 25 al. 1,
-Tableau, "237 à
+Art. 25 al. 1, Tableau, "237 à
 272" / "Points"
-Art. 25 al. 1,
-Tableau, "273 à
+Art. 25 al. 1, Tableau, "273 à
 308" / "Points"
-Art. 25 al. 1,
-Tableau, "plus de
+Art. 25 al. 1, Tableau, "plus de
 308" / "Points"
 Art. 30 al. 3
 Art. 30 al. 3
@@ -3365,9 +3221,9 @@ Contenu modifié
 98-2
 98-75
 
-154.21
+29
 
-30
+154.21
 
 Elément
 
@@ -3463,14 +3319,13 @@ Annexe 02D
 22.10.2003
 22.10.2003
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.08.1999
 01.01.2000
 01.08.2000
 01.01.2001
-01.01.2002
 01.08.2001
+01.01.2002
 01.01.2001
 01.09.2002
 01.01.2003
@@ -3604,9 +3459,9 @@ Contenu modifié
 03-96
 03-96
 
-31
-
 154.21
+
+30
 
 Elément
 
@@ -3625,6 +3480,7 @@ Annexe 02E
 Annexe 02E
 Annexe 02E
 Annexe 02E
+Annexe 02E
 Annexe 02F
 Annexe 02F
 Annexe 02F
@@ -3649,7 +3505,6 @@ Annexe 03
 Annexe 03
 Annexe 03
 Annexe 03
-Annexe 04A
 Annexe 04A
 Annexe 04A
 Annexe 04A
@@ -3670,6 +3525,7 @@ Annexe 04A
 21.10.2015
 22.06.2016
 31.08.2016
+26.10.2016
 26.11.1997
 21.10.1998
 25.10.2000
@@ -3700,10 +3556,8 @@ Annexe 04A
 18.09.2002
 25.06.2003
 17.09.2008
-24.06.2009
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.1997
 01.02.1998
 01.01.2001
@@ -3717,6 +3571,7 @@ vigueur
 01.01.2016
 01.09.2016
 01.11.2016
+01.01.2017
 01.02.1998
 01.01.1999
 01.01.2001
@@ -3747,7 +3602,6 @@ vigueur
 22.08.2002
 01.09.2003
 01.01.2009
-01.09.2009
 
 Modification
 
@@ -3811,6 +3665,7 @@ Contenu modifié
 15-82
 16-044
 16-057
+16-069
 98-2
 98-75
 00-114
@@ -3841,11 +3696,10 @@ Contenu modifié
 02-58
 03-70
 08-107
-09-71
+
+31
 
 154.21
-
-32
 
 Elément
 
@@ -3855,6 +3709,7 @@ Annexe 04A
 Annexe 04A
 Annexe 04A
 Annexe 04A
+Annexe 04A
 Annexe 04B
 Annexe 04B
 Annexe 04B
@@ -3893,9 +3748,9 @@ Annexe 05B
 Annexe 05B
 Annexe 05B
 Annexe 05B
-Annexe 05C
 Annexe 05C
 
+24.06.2009
 21.10.2009
 25.08.2010
 26.10.2011
@@ -3939,10 +3794,9 @@ Annexe 05C
 03.12.2014
 10.02.2016
 26.02.1997
-17.09.2003
 
-Entrée en
-vigueur
+Entrée en vigueur
+01.09.2009
 01.01.2010
 01.11.2010
 01.01.2012
@@ -3986,12 +3840,12 @@ vigueur
 01.02.2015
 01.04.2016
 01.05.1997
-01.01.2004
 
 Modification
 
 Référence ROB
 
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -4035,8 +3889,8 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Titre modifié
-Contenu modifié
 
+09-71
 09-127
 10-68
 11-129
@@ -4080,11 +3934,10 @@ Contenu modifié
 15-4
 16-016
 97-28
-03-88
-
-33
 
 154.21
+
+32
 
 Elément
 
@@ -4096,6 +3949,7 @@ Annexe 05C
 Annexe 05C
 Annexe 05C
 Annexe 05C
+Annexe 05C
 Annexe 06
 Annexe 06
 Annexe 06
@@ -4119,8 +3973,7 @@ Annexe 07
 Annexe 07
 Annexe 07
 Annexe 07
-Annexe 08
-Annexe 08
+Annexe 07
 Annexe 08
 Annexe 08
 Annexe 08
@@ -4135,6 +3988,7 @@ Annexe 08
 Annexe 08
 Annexe 08
 
+17.09.2003
 23.03.2005
 17.10.2007
 29.04.2009
@@ -4164,6 +4018,7 @@ Annexe 08
 07.05.2008
 09.11.2011
 21.05.2014
+26.10.2016
 17.09.1997
 21.01.1998
 24.06.1998
@@ -4177,11 +4032,9 @@ Annexe 08
 20.06.2007
 29.10.2008
 29.10.2008
-14.10.2009
-22.09.2010
 
-Entrée en
-vigueur
+Entrée en vigueur
+01.01.2004
 01.06.2005
 01.01.2008
 01.07.2009
@@ -4211,6 +4064,7 @@ vigueur
 01.08.2008
 01.01.2012
 01.08.2014
+01.01.2017
 01.01.1998
 01.04.1998
 01.10.1998
@@ -4224,8 +4078,6 @@ vigueur
 01.09.2007
 01.01.2009
 01.01.2009
-01.01.2010
-01.01.2011
 
 Modification
 
@@ -4276,6 +4128,7 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 
+03-88
 05-25
 07-108
 09-49
@@ -4305,6 +4158,7 @@ Contenu modifié
 08-57
 11-134
 14-52
+16-069
 97-75
 98-7
 98-45
@@ -4318,17 +4172,17 @@ Contenu modifié
 07-75
 08-124
 08-125
-09-118
-10-76
+
+33
 
 154.21
-
-34
 
 Elément
 
 Décision
 
+Annexe 08
+Annexe 08
 Annexe 08
 Annexe 08
 Annexe 08
@@ -4354,6 +4208,8 @@ Annexe 09
 Annexe 09
 Annexe 10
 
+14.10.2009
+22.09.2010
 24.11.2010
 04.05.2011
 26.10.2011
@@ -4379,8 +4235,9 @@ Annexe 10
 05.12.2012
 24.10.2012
 
-Entrée en
-vigueur
+Entrée en vigueur
+01.01.2010
+01.01.2011
 01.02.2011
 01.08.2011
 01.01.2012
@@ -4423,6 +4280,8 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
+Contenu modifié
 abrogé
 introduit
 Contenu modifié
@@ -4435,6 +4294,8 @@ Contenu modifié
 Contenu modifié
 introduit
 
+09-118
+10-76
 10-104
 11-44
 11-125
@@ -5684,12 +5545,11 @@ gratuit
 154.21-A2E
 
 Annexe 2E: Emoluments de l'Office de l'économie bernoise (beco)
-(état au 01.11.2016)
+(état au 01.01.2017)
 Les émoluments suivants sont exprimés en points. Leur équivalent en francs
 est obtenu en multipliant le nombre de points par la valeur du point indiquée à
 l'article 4 de la partie générale. Les émoluments fixés en fonction du temps sont
 régis par l'article 8 de la partie générale.
-Points
 1.
 1.1
 1.2
@@ -5708,6 +5568,7 @@ Points
 3.1.6
 3.1.7
 3.1.8
+3.1.9
 3.2
 3.2.1
 3.2.2
@@ -5717,71 +5578,60 @@ Points
 3.3.2
 3.4
 3.5
-3.5.1
-3.5.2
 
+Points
 Loi sur le travail
 Approbations de plans
-La contribution de la Commission fédérale de coordination pour la sécurité du
-travail (CFST) sera déduite des émoluments.
+selon le temps
+La contribution de la Commission fédérale de coordination pour la sécurirequis
+té du travail (CFST) sera déduite des émoluments.
+selon le temps
 Corapports, prises de position et expertises
+requis
 Autorisation d’exploiter
+240
 Autorisations d'heures de travail
 Autorisations d'heures de travail
+140
 ...
-Autorisations d'heures de travail avec investigations supplémentaires, dans la
-mesure où le temps requis dépasse une heure
+Autorisations d'heures de travail avec investigations supplémentaires,
+selon le temps
+dans la mesure où le temps requis dépasse une heure
+requis
 Activité lucrative de ressortissants étrangers
 Décisions préalables des autorités de marché du travail pour les employeurs et
 employeuses
 Prise de l'activité lucrative en Suisse, dans la mesure où un contingent est
+300 à 500
 nécessaire
 Prise de l'activité lucrative en Suisse, dans la mesure où aucun contingent n'est
+200
 nécessaire
 ...
-Occupation collective, sans utilité publique, de requérants d'asile, par personne
-Programmes d'occupation des pouvoirs publics pour requérants d'asile
+…
+…
 Prolongation d'une autorisation à durée limitée
+100
 …
 Passage à l'activité lucrative indépendante
-Autorisation d'exploiter pour l'occupation de danseuses de cabaret
-Etablissements occupant jusqu'à six danseuses de cabaret
-Etablissements occupant sept danseuses de cabaret ou plus
-Modification de l'autorisation
-Décisions préalables des autorités de marché du travail pour les employeurs et
-employeuses concernant les danseuses de cabaret
-Prise de l'activité lucrative en Suisse
-Modification de l'horaire ou du lieu de travail
-Regroupement familial (par personne)
-Sanctions
-Menace de blocage d'autorisations
-Blocage d'autorisations
-
-selon le temps requis
-selon le temps requis
-240
-140
-
-selon le temps requis
-
-300 à 500
-200
-
-100
-gratuit
-100
 300
-500
-720
-200
-
-500
-200
+Toutes les procédures qui concernent les personnes possédant un permis N, F
+gratuit
+ou S ainsi que les réfugiés reconnus
+…
+…
+…
+…
+…
+…
+…
+Regroupement familial (par personne)
 100
-selon le temps requis
-selon le temps requis
+Sanctions
 
 2
+3.5.1
+3.5.2
 3.5.3
 3.5.4
 3.5.5
@@ -5817,10 +5667,10 @@ selon le temps requis
 8.2.3
 8.2.4
 8.3
-8.3.1
-8.3.2
 
 154.21-A2E
+Menace de blocage d'autorisations
+Blocage d'autorisations
 Décision de renvoi
 Décision de renvoi avec prise de position personnelle préalable
 Décision d’annulation après publication de la décision de renvoi
@@ -5834,8 +5684,8 @@ Acquisition d'immeubles par des personnes à l'étranger
 Investigations et décisions en rapport avec l'obligation de surveiller
 Attribution des contingents et contrôle des décisions des autorités de première
 instance
-Protection contre les immissions, protection contre le bruit, protection de
-l'air et rayonnement non ionisant
+Protection contre les immissions, protection contre le bruit, protection de l'air et
+rayonnement non ionisant
 Contrôles de réception, contrôles de fonctionnement et contrôles périodiques
 Rapports techniques, prises de position et expertises
 Décisions d'assainissement
@@ -5861,10 +5711,10 @@ Jusqu'à 100 kg
 Plus de 100 kg jusqu'à 500 kg
 Plus de 500 kg jusqu'à 1000 kg
 Plus de 1000 kg
-Pesée sur des instruments publics de pesage (ponts bascules)
-Par pesée
-Pesée de bétail, par animal
+…
 
+selon le temps requis
+selon le temps requis
 100
 200
 200
@@ -5894,10 +5744,10 @@ selon le temps requis
 60
 90
 120
-15 à 40
-15
 
 3
+8.3.1
+8.3.2
 8.4
 8.4.1
 8.4.2
@@ -5920,6 +5770,8 @@ selon le temps requis
 10.1
 
 154.21-A2E
+…
+…
 Taux de débours selon le droit fédéral sur l'étalonnage
 Indemnité pour véhicule, par km
 Indemnité pour véhicule avec remorque, par km
@@ -8471,8 +8323,7 @@ selon le temps requis
 154.21-A7
 
 Annexe 7: Emoluments de la Direction de l'instruction publique
-(état au 01.08.2014)
-
+(état au 01.01.2017)
 Les émoluments suivants sont exprimés en points. Leur équivalent en francs
 est obtenu en multipliant le nombre de points par la valeur du point indiquée à
 l'article 4 de la partie générale. Les émoluments fixés en fonction du temps sont
@@ -8523,7 +8374,8 @@ Diplôme de conseiller d'éducation - psychologue scolaire, conseillère d'éduc
 Colloque final
 Répétition
 Examen de reconnaissance
-Office de l'enseignement secondaire du 2e degré et de la formation professionnelle
+Office de l'enseignement secondaire du 2e degré et de la formation
+professionnelle
 Formations en école de culture générale
 Examen du certificat d'école de culture générale
 Examen de maturité spécialisée
@@ -8534,7 +8386,7 @@ besoins des adultes
 Ecoles moyennes, réprimande écrite
 Ecoles de maturité professionnelle pour les professionnels qualifiés
 Inscription
-Examen final
+…
 Duplicata de diplômes et de certificats
 Ecoles professionnelles, réprimande écrite
 Procédure d'admission à l'École d'Arts Visuels Berne et Bienne
@@ -8560,7 +8412,6 @@ de 600 à 2400
 150
 50 à 100
 150
-250
 50 à 100
 50 à 100
 150
