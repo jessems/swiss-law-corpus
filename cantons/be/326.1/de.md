@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "326.1"
 title: "Einführungsgesetz zum Bundesgesetz über die Hilfe an Opfer von Straftaten"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/132624/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/132626/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23623"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Einführungsgesetz zum Bundesgesetz über die Hilfe an Opfer von
 Straftaten (EG OHG)
-vom 02.09.2009 (Stand 01.01.2011)
+vom 02.09.2009 (Stand 01.01.2017)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 9, 15 und 29 des Bundesgesetzes vom 23. März 2007 über
@@ -69,24 +69,12 @@ eine der Aufgabe entsprechende Organisation der Beratungsstellen.
 2
 Beim Abschluss von Leistungsverträgen ist auf die Einhaltung der orts- und
 branchenüblichen Arbeitsbedingungen zu achten.
-Art. 4
-2 Inhalt
-1
-Die Leistungsverträge regeln insbesondere folgenden Inhalt:
-a
-b
-c
-d
-e
+Art. 4 *
 
-die zu erbringenden Leistungen,
-die Abgeltung,
-die Folgen einer Unter- oder Überdeckung,
-die Ziele und die Überprüfung von deren Erreichung,
-die Bereitstellung der notwendigen Daten und Informationen.
+…
 
 Art. 5
-3 Verletzung der Verträge
+2 Verletzung der Verträge *
 1
 Verletzt eine Beratungsstelle vertragliche Pflichten, kann die zuständige Stelle
 der Gesundheits- und Fürsorgedirektion die Abgeltungen nach erfolgloser Mahnung durch Verfügung kürzen, einstellen oder sie samt Zins seit der Auszahlung zurückfordern.
@@ -227,22 +215,32 @@ zur Jugendstrafprozessordnung; BSG 271.1
 Beschluss
 02.09.2009
 27.10.2010
+09.09.2015
+09.09.2015
 
 Inkrafttreten
 01.07.2010
 01.01.2011
+01.01.2017
+01.01.2017
 
 Element
 Erlass
 Art. 11
+Art. 4
+Art. 5
 
 Änderung
 Erstfassung
 geändert
+aufgehoben
+Titel geändert
 
 BAG-Fundstelle
 10-43
 10-109
+16-079
+16-079
 
 326.1
 
@@ -251,20 +249,30 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 4
+Art. 5
 Art. 11
 
 Beschluss
 02.09.2009
+09.09.2015
+09.09.2015
 27.10.2010
 
 Inkrafttreten
 01.07.2010
+01.01.2017
+01.01.2017
 01.01.2011
 
 Änderung
 Erstfassung
+aufgehoben
+Titel geändert
 geändert
 
 BAG-Fundstelle
 10-43
+16-079
+16-079
 10-109
