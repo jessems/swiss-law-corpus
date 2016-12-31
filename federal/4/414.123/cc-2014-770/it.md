@@ -4,8 +4,8 @@ sr: "414.123"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/770"
 title: "Ordinanza del 5 dicembre 2014 sulle finanze e sulla contabilità nel settore dei PF"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/770/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-770-20150101-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/770/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-770-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sulle finanze e sulla contabilità nel settore dei PF
 
 414.123
 
-del 5 dicembre 2014 (Stato 1° gennaio 2015)
+del 5 dicembre 2014 (Stato 1° gennaio 2017)
 
 Il Consiglio federale svizzero,
 visti gli articoli 35a capoverso 5 e 39 capoverso 2 della legge del 4 ottobre 19911
@@ -57,10 +57,18 @@ non disponga altrimenti.
 
 alle competenti autorità federali informazioni sulla provenienza e sull’impiego dei
 mezzi di terzi, nonché sullo stadio di avanzamento dei progetti.
+Art. 2a2
+
+Liberalità vincolate a condizioni
+
+Se la destinazione di una liberalità (eredità, legato o donazione) vincolata a condizioni non può più essere realizzata, il servizio competente per l’amministrazione dei
+mezzi decide sul loro impiego.
 
 RU 2014 4579
 1
 RS 414.110
+2
+Introdotto dal n. I dell'O del 7 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3227).
 
 1
 
@@ -107,7 +115,7 @@ Norme di riferimento per la presentazione dei conti
 
 1 La presentazione dei conti è retta dagli International Public Sector Accounting
 
-Standards (IPSAS)2.
+Standards (IPSAS)3.
 2 Le deroghe agli IPSAS sono disciplinate nell’allegato 1. Le specifiche IPSAS
 figurano nell’allegato 2.
 
@@ -126,7 +134,7 @@ Piano contabile generale
 Il Consiglio dei PF stabilisce in istruzioni il piano contabile generale dei conti annuali conformemente al piano contabile generale del consuntivo consolidato della
 Confederazione.
 
-2
+3
 
 2
 
@@ -736,13 +744,13 @@ Art. 38
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza del Consiglio dei PF del 5 febbraio 20043 sulla contabilità nel settore
+L’ordinanza del Consiglio dei PF del 5 febbraio 20044 sulla contabilità nel settore
 dei PF è abrogata.
 Art. 39
 
 Modifica di altri atti normativi
 
-...4
+...5
 Art. 40
 
 Disposizione transitoria
@@ -755,8 +763,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2015.
 
-3
 4
+5
 
 [RU 2004 3309]
 Le mod. possono essere consultate alla RU 2014 4579.
@@ -784,10 +792,11 @@ istruzioni.
 
 12
 
+414.123
+
 Finanze e contabilità nel settore dei PF. O
 
-414.123
-Allegato 2
+Allegato 26
 (art. 4 cpv. 2 e 16 cpv. 5)
 
 Specifiche IPSAS riguardanti il consolidamento dei conti annuali
@@ -797,51 +806,37 @@ N. IPSAS
 
 Specifiche
 
-IPSAS 6, 7, 8
+35, 36, 37, 38
 
 1. Le partecipazioni a persone giuridiche sono integrate e pubblicate nei conti annuali consolidati del settore dei PF, del Consiglio dei PF, dei PF e degli istituti di ricerca a partire da un totale
 di bilancio di 5,0 milioni di franchi (per le unità controllate:
-IPSAS 6) o da una quota di capitale proprio di 2,0 milioni di
-franchi (per unità sulle quali è esercitata un’influenza importante: IPSAS 7, 8). Per le persone giuridiche che non soddisfano
-i criteri menzionati, il numero complessivo e il totale delle
-somme di bilancio sono da indicare nell’allegato.
+IPSAS 35) o da una quota di capitale proprio di 2,0 milioni di
+franchi (per unità sulle quali è esercitata un’influenza importante: IPSAS 36; per unità controllate congiuntamente: IPSAS 37).
+Per le persone giuridiche che non soddisfano i criteri menzionati, il numero complessivo e il totale delle somme di bilancio
+sono da indicare nell’allegato.
 2. Le partecipazioni a società semplici sono integrate e pubblicate
 nei conti annuali consolidati del settore dei PF, del Consiglio
 dei PF, dei PF e degli istituti di ricerca a partire da una cifra
 d’affari annua di 0,5 milioni di franchi o da un totale di bilancio
 di 5 milioni di franchi. Per le altre società semplici, ad eccezione delle società semplici che eseguono mandati di ricerca congiunti (cooperazioni nell’ambito della ricerca), il numero complessivo e il totale delle somme di bilancio sono da indicare
 nell’allegato.
-3. Nel caso di partecipazioni a fondazioni, associazioni e cooperative dalle quali il Consiglio dei PF, il PF o l’istituto di ricerca
-trae benefici direttamente o indirettamente, ma di cui è chiamato
-anche a sostenere i rischi, è considerato controllo o influenza
-importante quanto segue:
-a. è esercitato un controllo se il Consiglio dei PF, il PF o
-l’istituto di ricerca può approvare decisioni importanti o può
-opporvisi oppure detiene più del 50 per cento dei diritti di
-voto.
-b. è esercitata un’influenza importante se il Consiglio dei PF, il
-PF o l’istituto di ricerca detiene tra il 20 e il 50 per cento dei
-diritti di voto.
-4. Se la quota di partecipazione di cui al numero 3 non può essere
-determinata sulla base dello statuto o di altri documenti o contratti, essa è determinata in funzione della percentuale dei diritti
-di voto detenuta nell’organo direttivo.
+3. Le partecipazioni che superano i valori soglia di cui ai numeri 1
+e 2 per due anni consecutivi devono essere integrate e pubblicate l’anno successivo nei conti annuali consolidati del settore dei
+PF, del Consiglio dei PF, dei PF e degli istituti di ricerca.
+4. Le partecipazioni che sono state integrate e pubblicate almeno
+una volta nei conti annuali consolidati del settore dei PF, del
+Consiglio dei PF, dei PF e degli istituti di ricerca devono continuare a essere integrate e pubblicate nei conti annuali anche nel
+caso in cui siano inferiori a tali valori soglia.
+
+6
+
+Nuovo testo giusta il n. II dell'O del 7 set. 2016, in vigore dal 1° gen. 2017
+(RU 2016 3227).
 
 13
 
 414.123
 
-N. IPSAS
+14
 
 Scuola universitaria
-
-Specifiche
-
-5. Le partecipazioni che superano i valori soglia di cui ai numeri 1
-e 2 per due anni consecutivi devono essere integrate e pubblicate l’anno successivo nei conti annuali consolidati del settore dei
-PF, del Consiglio dei PF, dei PF e degli istituti di ricerca.
-6. Le partecipazioni che sono state integrate e pubblicate almeno
-una volta nei conti annuali consolidati del settore dei PF, del
-Consiglio dei PF, dei PF e degli istituti di ricerca devono continuare a essere integrate e pubblicate nei conti annuali anche nel
-caso in cui siano inferiori a tali valori soglia.
-
-14
