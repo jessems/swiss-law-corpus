@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/697"
 title: "Ordonnance du 14 octobre 2015 sur les concessions, la planification et le financement de l'infrastructure ferroviaire (OCPF)"
 short: "OCPF"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/697/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-697-20160101-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/697/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-697-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,11 @@ Ordonnance
 sur les concessions, la planification et le financement
 de l’infrastructure ferroviaire
 (OCPF)
-du 14 octobre 2015 (Etat le 1er janvier 2016)
+du 14 octobre 2015 (Etat le 1er janvier 2017)
 
 Le Conseil fédéral suisse,
-vu les art. 1, al. 3, 6 et 8, 57, al. 3, et 97 de la loi fédérale du 20 décembre 1957
-sur les chemins de fer (LCdF)1,
+vu les art. 1, al. 3, 6, 8, 9b, 57, al. 3, et 97 de la loi fédérale du 20 décembre 1957
+sur les chemins de fer (LCdF)1,2
 arrête:
 
 Section 1
@@ -62,10 +62,7 @@ g.
 
 l’allocation d’aides financières en cas de dégâts considérables dus aux phénomènes naturels;
 
-h.
-
-le financement de mandats de recherche.
-
+h.3 le financement de la recherche.
 Art. 2
 
 Séparation du transport et de l’infrastructure: portée
@@ -73,21 +70,28 @@ Séparation du transport et de l’infrastructure: portée
 1 Les installations de l’infrastructure et le financement y relatif sont présentés sépa-
 
 rément des autres secteurs dans le bilan des gestionnaires d’infrastructure.
-2 L’Office
-
-fédéral des transports (OFT) peut obliger les gestionnaires d’infrastructure à séparer les fonds d’investissement destinés à l’infrastructure des autres
-liquidités.
 
 RO 2015 4147
 1
 RS 742.101
+2
+Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4159).
+3
+Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4159).
 
 1
 
 742.120
-Art. 3
 
 Chemins de fer
+
+2 L’Office
+
+fédéral des transports (OFT) peut obliger les gestionnaires d’infrastructure à séparer les fonds d’investissement destinés à l’infrastructure des autres
+liquidités.
+Art. 3
 
 Séparation du transport et de l’infrastructure: comptes par secteurs
 
@@ -148,23 +152,23 @@ dispositifs de communication aux exigences du trafic.
 
 a.
 
+2
+
 à l’augmentation de la capacité en vue de trains-kilomètres supplémentaires
 en transport de voyageurs ou de marchandises;
 
+Concessions, planification et financement de l’infrastructure ferroviaire. O
+
 b.
+
+742.120
 
 à la réduction du temps de parcours.
 
 3 Si les mesures destinées au flux des personnes dans les gares énumérées à l’annexe
 
 entraînent des investissements de plus de dix millions de francs, elles sont considérées comme un aménagement.
-2
-
-Concessions, planification et financement de l’infrastructure ferroviaire. O
-
 Art. 6
-
-742.120
 
 Pilotage
 
@@ -227,19 +231,22 @@ un rapport de synthèse incluant les indications suivantes:
 3. motivation de la demande (objectif, importance du chemin de fer, offre
 existante, demande escomptée, choix de lignes, type de chemin de fer,
 emplacement des stations, etc.),
-4. raccordement au réseau ferroviaire existant et financement y relatif,
-5. calendrier de réalisation du projet,
-6. organisation de l’exploitation et de l’entretien,
-7. coordination avec d’autres procédures d’approbation,
-
 3
 
 742.120
+4.
+5.
+6.
+7.
 8.
 9.
 
 Chemins de fer
 
+raccordement au réseau ferroviaire existant et financement y relatif,
+calendrier de réalisation du projet,
+organisation de l’exploitation et de l’entretien,
+coordination avec d’autres procédures d’approbation,
 concept de sécurité,
 prise en compte des besoins des personnes à mobilité réduite;
 
@@ -263,7 +270,7 @@ d.
 
 un rapport sur les répercussions de l’installation sur l’environnement au sens
 des art. 7 à 11 de l’ordonnance du 19 octobre 1988 relative à l’étude de
-l’impact sur l’environnement2 (1er niveau);
+l’impact sur l’environnement4 (1er niveau);
 
 e.
 
@@ -296,11 +303,7 @@ concernés.
 2 Les cantons publient de manière appropriée les demandes d’octroi ou de modifica-
 
 tion des concessions. Ils informent l’OFT des prises de position reçues de tiers.
-3 Lorsqu’il s’agit de nouvelles lignes, le délai d’audition est de trois mois. Dans les
-
-autres cas, il est d’un mois.
-
-2
+4
 
 4
 
@@ -308,9 +311,12 @@ RS 814.011
 
 Concessions, planification et financement de l’infrastructure ferroviaire. O
 
-Art. 10
-
 742.120
+
+3 Lorsqu’il s’agit de nouvelles lignes, le délai d’audition est de trois mois. Dans les
+autres cas, il est d’un mois.
+
+Art. 10
 
 Contenu
 
@@ -375,6 +381,12 @@ tonnes-kilomètres) sur le tronçon concerné.
 4 Les détenteurs visés à l’art. 17a, al. 2, LCdF peuvent consulter les données les
 concernant établies par les entreprises ferroviaires.
 
+5
+
+742.120
+
+Chemins de fer
+
 Section 3
 
 Planification du maintien de la qualité des infrastructures
@@ -388,12 +400,6 @@ Maintien de la qualité des infrastructures
 structure. Pour ce faire, ils tiennent compte des principes de planification visés à
 l’art. 15, al. 1, et concertent les principaux contenus de cette planification avec
 l’OFT.
-5
-
-742.120
-
-Chemins de fer
-
 2 L’OFT informe les gestionnaires d’infrastructure au moins deux ans à l’avance des
 
 conditions-cadre des conventions de prestations visées à l’art. 51 LCdF.
@@ -423,7 +429,7 @@ les coûts et les recettes du transport;
 c.
 
 les critères visés à l’art. 31a, al. 3, de la loi du 20 mars 2009 sur le transport
-de voyageurs (LTV)3;
+de voyageurs (LTV)5;
 
 d.
 
@@ -448,6 +454,17 @@ sur les aménagements décidés et déduit, sur la base des modèles de trafic n
 une analyse des besoins pour l’étape d’aménagement concernée. Il tient notamment
 compte des prescriptions d’aménagement du territoire, de politique environnementale, mobilitaire et financière ainsi que des conditions de fonctionnement du matériel
 roulant.
+
+5
+
+6
+
+RS 745.1
+
+Concessions, planification et financement de l’infrastructure ferroviaire. O
+
+742.120
+
 2 Il informe les cantons, les représentants de la branche du transport de marchandises
 
 et les entreprises ferroviaires des principes de planification, de la manière de procéder et de l’échéancier.
@@ -460,16 +477,6 @@ Déroulement de la planification
 voyageurs dans les régions de planification visées à l’art. 48d, al. 2, LCdF et ils les
 harmonisent entre eux. Ils peuvent se prononcer sur les planifications visées aux
 al. 2 et 3.
-3
-
-6
-
-RS 745.1
-
-Concessions, planification et financement de l’infrastructure ferroviaire. O
-
-742.120
-
 2 L’OFT élabore le projet d’offre du transport de marchandises. Pour ce faire, il fait
 
 appel à des représentants de la branche du transport de marchandises et tient compte
@@ -483,10 +490,9 @@ doivent tenir compte des intérêts des cantons concernés.
 prises ferroviaires de développer les mesures requises sur l’infrastructure et sur le
 matériel roulant. Il évalue chacune des mesures, les priorise et les classe par degrés
 d’urgence.
-5 Il élabore une conception globale pour le transport de voyageurs et de marchan-
+5 Il élabore un projet d’offre pour le transport de voyageurs et de marchandises à
 
-dises à partir de mesures sélectionnées dans le premier degré d’urgence. Les mesures
-infrastructurelles ainsi réunies forment une étape d’aménagement.
+partir de mesures sélectionnées dans le premier degré d’urgence. Les mesures infrastructurelles nécessaires à cet effet forment une étape d’aménagement.6
 Art. 17
 
 Modification de mesures
@@ -500,16 +506,28 @@ Art. 18
 Rapport sur la prochaine étape d’aménagement
 
 Le rapport sur la prochaine étape d’aménagement contient notamment:
-a.
-
-la conception globale visée à l’art. 16, al. 5, y compris une présentation graphique du plan d’utilisation du réseau ferroviaire aux heures où le nombre de
-sillons est le plus élevé de la journée et de la semaine, avec un complément
+a.7 le projet d’offre visé à l’art. 16, al. 5, y compris une présentation graphique
+du plan d’utilisation du réseau ferroviaire aux heures où le nombre de sillons
+est le plus élevé de la journée et de la semaine, avec un complément
 d’informations déterminantes par tronçon;
-
 b.
+
+6
+7
 
 des indications sur les conditions-cadre de la mobilité, notamment les scénarios d’évolution démographique, les prévisions du trafic et les critères de
 qualification et d’évaluation;
+
+Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4159).
+Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4159).
+
+7
+
+742.120
+
+Chemins de fer
 
 c.
 
@@ -520,22 +538,87 @@ d.
 une liste des mesures d’aménagement de l’infrastructure indiquant leurs
 coûts et leur utilité.
 
-Art. 19
+Section 4a
 
-Force obligatoire de l’utilisation du réseau définie
+Stratégie d’utilisation du réseau8
 
-1 L’utilisation
+Art. 199
 
-du réseau ferroviaire définie pour une étape d’aménagement est
-contraignante pour les gestionnaires d’infrastructure.
+Base
 
-2 L’OFT peut autoriser une dérogation temporaire.
+La stratégie d’utilisation du réseau visée à l’art. 9b LCdF se fonde sur les étapes
+d’aménagement décidées.
+Art. 19a10
 
-7
+Contenu
+
+1 La stratégie d’utilisation du réseau définit, pour une étape d’aménagement, l’utili-
+
+sation des sillons planifiée par heure-type.
+2 Elle peut définir une utilisation alternative de certains sillons par divers types de
+
+transport.
+3 Elle prévoit des réserves de capacités pour le trafic non planifiable à long terme.
+4 Elle indique l’utilisation des sillons par les types de transport suivants:
+
+a.
+
+transport de voyageurs sur de longues distances;
+
+b.
+
+transport régional de voyageurs;
+
+c.
+
+transport de marchandises;
+
+d.
+
+autres types de transport, notamment le transport de véhicules routiers
+accompagnés (chargement des automobiles).
+
+5 Elle peut contenir des indications spécifiques aux différents tronçons et impor-
+
+tantes pour l’utilisation d’un sillon.
+Art. 19b11
+
+Force obligatoire
+
+La stratégie d’utilisation du réseau a force obligatoire pour les gestionnaires de
+l’infrastructure et les autorités concernées.
+
+8
+9
+10
+11
+
+8
+
+Introduit par le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4159).
+Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4159).
+Introduit par le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4159).
+Introduit par le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4159).
+
+Concessions, planification et financement de l’infrastructure ferroviaire. O
+
+Art. 19c12
 
 742.120
 
-Chemins de fer
+Adaptations de portée mineure
+
+L’OFT peut apporter des adaptations de portée mineure à la stratégie d’utilisation du
+réseau.
+Art. 19d13
+
+Publication
+
+L’OFT publie la stratégie d’utilisation du réseau sous forme électronique.
 
 Section 5
 
@@ -574,7 +657,7 @@ régi par des conventions sur les prestations telles que visées à l’art. 51 
 telles que visées à l’art. 48f LCdF. Ces conventions sont valables jusqu’à l’achèvement des projets.
 3 Les ressources sont prélevées sur le fonds d’infrastructure ferroviaire conformé-
 
-ment à la loi du 21 juin 2013 sur le fonds d’infrastructure ferroviaire4. Les projets
+ment à la loi du 21 juin 2013 sur le fonds d’infrastructure ferroviaire14. Les projets
 déjà commencés ont priorité sur les nouveaux projets.
 Art. 22
 
@@ -584,11 +667,28 @@ Tronçons de desserte capillaire
 
 considérés comme tronçons de desserte capillaire exclus des prestations
 fédérales conformément à l’art. 49 LCdF les tronçons:
+
+12
+13
+14
+
+Introduit par le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4159).
+Introduit par le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4159).
+RS 742.140
+
+9
+
+742.120
+
+Chemins de fer
+
 a.
 
 qui font majoritairement l’objet d’offres conformément aux art. 3 ou 7, al. 7,
 de l’ordonnance du 11 novembre 2009 sur l’indemnisation du trafic régional
-de voyageurs5;
+de voyageurs15;
 
 b.
 
@@ -605,26 +705,13 @@ Cofinancement par les cantons
 1 La clé de calcul des participations cantonales aux mises de fond visées à l’art. 57,
 
 al. 1, LCdF pondère à égalité les voyageurs-kilomètres et les trains-kilomètres
-4
-5
-
-8
-
-RS 742.140
-RS 745.16
-
-Concessions, planification et financement de l’infrastructure ferroviaire. O
-
-742.120
-
 commandés conjointement par la Confédération et les cantons en transport régional
 des voyageurs.
 2 L’OFT calcule annuellement les participations pour l’année de contribution sui-
 
-vante en se fondant sur les données planifiées des conventions de prestations conformément à l’art. 31a LTV6 qui ont été signées pour l’année précédente. Ce faisant,
-il tient compte des offres de prestations sur les tronçons et les sections bénéficiant de
-contributions d’infrastructure issues du fonds d’infrastructure ferroviaire. Il communique le résultat du calcul pour l’année de contribution suivante aux cantons à la fin
-février.
+vante en se fondant sur les données planifiées des conventions de prestations conformément à l’art. 31a LTV16 qui ont été signées pour l’année précédente. Ce faisant, il tient compte des offres de prestations sur les tronçons et les sections
+bénéficiant de contributions d’infrastructure issues du fonds d’infrastructure ferroviaire. Il communique le résultat du calcul pour l’année de contribution suivante aux
+cantons à la fin février.
 3 Une fois par trimestre, la mise de fond est portée au débit du compte courant du
 
 canton concerné auprès de la Banque nationale suisse.
@@ -650,9 +737,22 @@ Formes de financement
 
 58a LCdF et qui correspond aux amortissements effectifs, y compris les amortissements directs, est comptabilisée au titre de l’indemnité. Les fonds résiduels sont
 convertis au 31 décembre en prêts sans intérêt, conditionnellement remboursables.
+
+15
+16
+
+10
+
+RS 745.16
+RS 745.1
+
+Concessions, planification et financement de l’infrastructure ferroviaire. O
+
+742.120
+
 2 L’OFT exige le remboursement des prêts dans les cas prévus par l’art. 51b, al. 2,
 
-LCdF et par l’art. 29 de la loi du 5 octobre 1990 sur les subventions7.
+LCdF et par l’art. 29 de la loi du 5 octobre 1990 sur les subventions17.
 3 L’OFT décide s’il veut renoncer à des remboursements de prêts ou à leur conver-
 
 sion en capital propre dans les conditions visées à l’art. 51b, al. 3, LCdF. Lorsque les
@@ -667,21 +767,9 @@ Conventions de collaboration entre entreprises de transport
 les conventions sur les rémunérations versées au titre de l’utilisation
 d’ouvrages, d’installations – en particulier de biens-fonds et de points de vente –, et
 d’équipements (art. 34, al. 2, et 35 LCdF), les entreprises de transport prennent en
-
-6
-7
-
-RS 745.1
-RS 616.1
-
-9
-
-742.120
-
-Chemins de fer
-
 considération les intérêts des commanditaires des prestations de transport visées à
-l’art. 28 LTV8.
+l’art. 28 LTV18.
+
 2 Elles conviennent en particulier de compensations qui, en plus de l’imputation des
 
 coûts financiers, prévoient un intérêt calculé. Ce dernier ne s’élève généralement pas
@@ -733,16 +821,23 @@ une confirmation du respect des prescriptions financières et fonctionnelles.
 3 Les documents doivent être remis sous forme électronique, interprétable par ordi-
 
 nateur.
+
+17
+18
+
+RS 616.1
+RS 745.1
+
+11
+
+742.120
 Art. 28
+
+Chemins de fer
 
 Teneur de la convention sur les prestations
 
 La convention sur les prestations visée à l’art. 51 LCdF contient:
-
-8
-
-10
-
 a.
 
 la description des hypothèses fondamentales;
@@ -765,10 +860,6 @@ e.
 les indicateurs et leurs valeurs-cibles servant à mesurer la réalisation des
 objectifs;
 
-RS 745.1
-
-Concessions, planification et financement de l’infrastructure ferroviaire. O
-
 f.
 
 les prescriptions relatives à l’établissement de rapports (art. 31).
@@ -776,8 +867,6 @@ les prescriptions relatives à l’établissement de rapports (art. 31).
 Art. 29
 
 Modification de la convention sur les prestations
-
-742.120
 
 1 Si, pendant la durée de validité d’une convention sur les prestations, des écarts
 
@@ -807,6 +896,12 @@ d’infrastructure concernant le secteur Infrastructure.
 
 les objectifs atteints, sur l’état du réseau, sur la sollicitation et le taux d’utilisation de
 l’infrastructure, ainsi que sur l’avancement des investissements et sur la collaboration des entreprises de transport ferroviaire. L’OFT règle les détails de l’établissement des rapports.
+12
+
+Concessions, planification et financement de l’infrastructure ferroviaire. O
+
+742.120
+
 3 L’OFT peut publier les rapports.
 4 Si les prestations commandées ne sont pas fournies comme convenu, si les objec-
 
@@ -815,12 +910,6 @@ ordonner des mesures correctives ou exiger le remboursement de prestations finan
 5 Si un projet comporte des risques considérables, notamment géologiques, l’OFT
 
 peut exiger un rapport spécial conformément à l’art. 37, al. 1.
-
-11
-
-742.120
-
-Chemins de fer
 
 Section 7
 
@@ -883,7 +972,15 @@ Modification de la convention de mise en œuvre
 
 1 Si, pendant la durée de validité d’une convention de mise en œuvre, des écarts
 
-importants sont constatés par rapport aux hypothèses sur lesquelles se base la convention ou par rapport aux objectifs prescrits, les parties contractantes entament des
+importants sont constatés par rapport aux hypothèses sur lesquelles se base la con-
+
+13
+
+742.120
+
+Chemins de fer
+
+vention ou par rapport aux objectifs prescrits, les parties contractantes entament des
 négociations afin de d’adapter la convention.
 2 L’OFT peut convenir, avec les gestionnaires d’infrastructure ou avec les sociétés
 
@@ -892,13 +989,7 @@ ou aux réglementations techniques de la convention de mise en œuvre (art. 33, 
 let. d à f).
 3 Toute modification de la convention de mise en œuvre requiert la forme écrite.
 
-12
-
-Concessions, planification et financement de l’infrastructure ferroviaire. O
-
 Art. 35
-
-742.120
 
 Financement de mesures supplémentaires ou de substitution par
 des tiers
@@ -946,6 +1037,9 @@ Financement préalable
 1 Les conventions sur le financement préalable de mesures décidées doivent respec-
 
 ter les principes suivants:
+
+14
+
 a.
 
 la Confédération rembourse les coûts préfinancés; elle n’est redevable
@@ -956,7 +1050,11 @@ b.
 le remboursement des coûts préfinancés a lieu à la date initialement prévue
 pour la mise en œuvre de la mesure;
 
+Concessions, planification et financement de l’infrastructure ferroviaire. O
+
 c.
+
+742.120
 
 les mesures préfinancées ne doivent pas entraver d’autres mesures de maintien ou d’aménagement.
 
@@ -966,13 +1064,7 @@ sociétés de construction, des conventions de mise en œuvre des mesures préfi
 3 Si l’Assemblée fédérale n’a décidé que la planification d’une mesure, le finance-
 
 ment préalable est limité aux coûts de planification.
-
-13
-
-742.120
 Art. 37
-
-Chemins de fer
 
 Rapports et surveillance de l’aménagement
 
@@ -992,12 +1084,12 @@ Investissements dans les installations de transport à câbles
 Art. 38
 1 Les investissements dans les installations de transport à câbles indemnisées par la
 
-Confédération et les cantons conformément aux art. 28 à 31c LTV9 peuvent faire
+Confédération et les cantons conformément aux art. 28 à 31c LTV19 peuvent faire
 l’objet de conventions de financement. Ces conventions sont valables jusqu’à
 l’achèvement du projet.
 2 Sont considérés comme investissements dans l’infrastructure des installations de
 
-transport à câbles au sens de l’art. 18a, let. b, de la loi du 23 juin 2006 sur les installations à câbles10 50 % d’un investissement global. Les contributions d’investissement sont versées à fonds perdus.
+transport à câbles au sens de l’art. 18a, let. b, de la loi du 23 juin 2006 sur les installations à câbles20 50 % d’un investissement global. Les contributions d’investissement sont versées à fonds perdus.
 
 Section 9
 
@@ -1011,27 +1103,26 @@ Les aides financières visées à l’art. 59 LCdF peuvent être accordées lors
 réparation des dommages dépasse les moyens financiers des gestionnaires d’infrastructure, notamment au cas où la réparation entraînerait des coûts non couverts dans
 les comptes annuels de plus de 20 pour cent des indemnités annuelles d’exploitation
 ou de plus d’un million de francs.
+
+19
+20
+
+RS 745.1
+RS 743.01
+
+15
+
+742.120
 Art. 40
+
+Chemins de fer
 
 Imputation d’autres prestations
 
 Les contributions allouées par la Confédération en vertu d’autres actes législatifs et
 les prestations versées par des assurances publiques et privées sont prises en compte
 lors de la fixation de l’aide financière.
-
-9
-10
-
-14
-
-RS 745.1
-RS 743.01
-
-Concessions, planification et financement de l’infrastructure ferroviaire. O
-
 Art. 41
-
-742.120
 
 Procédure
 
@@ -1048,18 +1139,19 @@ accorder des avances.
 
 Section 10
 
-Mandats de recherche
+Recherche21
 
 Art. 42
-1 L’OFT statue sur les demandes de financement de mandats de recherche. Ce fai-
+1 L’OFT statue sur les demandes de financement de la recherche. Ce faisant, il tient
 
-sant, il tient compte de leur utilité pour la conservation de la valeur et pour l’efficience et la sécurité de l’infrastructure ferroviaire ainsi que de la délimitation par
-rapport à d’autres instruments d’encouragement.
+compte de leur utilité pour la conservation de la valeur et pour l’efficience et la
+sécurité de l’infrastructure ferroviaire ainsi que de la délimitation par rapport à
+d’autres instruments d’encouragement.22
 2 Les travaux de planification visés aux art. 48a à 48e LCdF ne sont pas considérés
 comme des travaux de recherche.
 3 Les principes généraux d’encouragement énoncés à l’art. 9 de la loi fédérale du
 
-14 décembre 2012 sur l’encouragement de la recherche et de l’innovation11 sont
+14 décembre 2012 sur l’encouragement de la recherche et de l’innovation23 sont
 applicables.
 
 Section 11
@@ -1070,8 +1162,27 @@ Art. 43
 
 Abrogation d’un autre acte
 
-L’ordonnance du 4 novembre 2009 sur les concessions et le financement de l’infrastructure ferroviaire12 est abrogée.
+L’ordonnance du 4 novembre 2009 sur les concessions et le financement de l’infrastructure ferroviaire24 est abrogée.
+
+21
+22
+23
+24
+
+16
+
+Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4159).
+Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4159).
+RS 420.1
+[RO 2009 5981, 2013 1649]
+
+Concessions, planification et financement de l’infrastructure ferroviaire. O
+
 Art. 44
+
+742.120
 
 Dispositions transitoires
 
@@ -1084,19 +1195,6 @@ vigueur et sont financées par le fonds d’infrastructure ferroviaire à partir
 
 vigueur. La contribution de la Confédération et des cantons concernés prévue pour
 2016 est prélevée sur le fonds d’infrastructure ferroviaire.
-
-11
-12
-
-RS 420.1
-[RO 2009 5981, 2013 1649]
-
-15
-
-742.120
-
-Chemins de fer
-
 3 Les projets d’aménagement mentionnés dans les conventions sur les prestations
 
 2013–2016 et qui ne sont pas encore achevés le 31 décembre 2016 restent financés
@@ -1113,14 +1211,14 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2016.
 
-16
-
-Concessions, planification et financement de l’infrastructure ferroviaire. O
+17
 
 742.120
+
+Chemins de fer
+
 Annexe
 (art. 5, al. 3)
-
 Aarau
 Baden
 Basel Bad. Bf.
@@ -1157,6 +1255,8 @@ Solothurn
 St. Gallen
 Stettbach
 
+18
+
 Thalwil
 Thun
 Uster
@@ -1174,11 +1274,3 @@ Zürich Hardbrücke
 Zürich HB (voies 3 à 44)
 Zürich Oerlikon
 Zürich Stadelhofen
-
-17
-
-742.120
-
-18
-
-Chemins de fer
