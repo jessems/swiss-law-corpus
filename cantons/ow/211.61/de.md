@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "211.61"
 title: "Verordnung betreffend die Einführung des Kindes- und Erwachsenenschutzrechts"
 lang: "de"
-version: "2016-02-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/211.61/versions/1024/show_as_json"
+version: "2017-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/211.61/versions/1107/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13883"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>betreffend die Einführung des Kindes- und Erwachsenenschutzrechts
 
-vom 03.05.2012 (Stand 01.02.2016)
+vom 03.05.2012 (Stand 01.01.2017)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -202,7 +202,7 @@ beschliesst:
 
 ###### Art. 23 Abgeltung der Behördenorganisation
 
-<sup>1</sup> Die Abgeltung der kantonalen Behördenorganisation (Fachbehörde, unterstützende Dienste, Bewährungshilfe) durch die Einwohnergemeinden beträgt für die Jahre 2015 bis 2016 0,065 und für das Jahr 2017 0,055 Steuereinheiten. \*
+<sup>1</sup> Die Abgeltung der kantonalen Behördenorganisation (Fachbehörde, unterstützende Dienste, Bewährungshilfe) durch die Einwohnergemeinden beträgt für die Jahre 2015 bis 2016 0,065 und für die Jahre 2017 bis 2020 0,055 Steuereinheiten. \*
 
 <sup>2</sup> Die Basis für die Berechnung der abzugeltenden Steuereinheiten ist der Durchschnitt der Steuererträge der Einkommens- und Vermögenssteuern der natürlichen Personen der drei vorausgehenden Jahre. \*
 
@@ -252,7 +252,7 @@ beschliesst:
 
 ###### Art. 31 Evaluation
 
-<sup>1</sup> Der Regierungsrat überprüft nach mindestens drei, aber höchstens fünf Jahren nach Inkrafttreten der Kindes- und Erwachsenenschutzgesetzgebung deren Wirksamkeit und Ergebnisse.
+<sup>1</sup> Der Regierungsrat legt dem Kantonsrat nach Ablauf von sieben Jahren seit Inkrafttreten der Kindes- und Erwachsenenschutzgesetzgebung einen Evaluationsbericht vor und beantragt allfällige Massnahmen. \*
 
 ###### Art. 32 Übergangsbestimmungen
 
@@ -274,8 +274,9 @@ Sitzung des Kantonsrats vom 15. März 2012 und 3. Mai 2012 (22.12.01)
 
 geändert durch:
 
-- Nachtrag vom 4. Dezember 2014, in Kraft seit 1. Januar 2015 (OGS 2014, 57; Botschaft und Vorlage des Regierungsrats vom 14. Oktober 2014, Sitzung des Kantonsrats vom 4. Dezember 2014 [23.14.03]),
-- Gesundheitsgesetz vom 3. Dezember 2015 (OGS 2015, 64), in Kraft seit 1. Februar 2016 (OGS 2016, 1); Botschaft und Antrag des Regierungsrats vom 16. Juni 2015, Sitzungen des Kantonsrats vom 22. Oktober und 3. Dezember 2015 (22.15.03)
+- Nachtrag vom 4. Dezember 2014, in Kraft seit 1. Januar 2015 (OGS 2014, 57), Botschaft und Vorlage des Regierungsrats vom 14. Oktober 2014, Sitzung des Kantonsrats vom 4. Dezember 2014 (23.14.03),
+- Gesundheitsgesetz vom 3. Dezember 2015 (OGS 2015, 64), in Kraft seit 1. Februar 2016 (OGS 2016, 1); Botschaft und Vorlage des Regierungsrats vom 16. Juni 2015, Sitzungen des Kantonsrats vom 22. Oktober und 3. Dezember 2015 (22.15.03),
+- Nachtrag vom 1. Juli 2016, in Kraft seit 1. Januar 2017 (OGS 2016, 46), Botschaft und Vorlage des Regierungsrats vom 13. Oktober 2015, Sitzung des Kantonsrats vom 1. Juli 2016 (23.16.04)
 
 OGS 2012, 30
 
@@ -289,6 +290,8 @@ OGS 2012, 30
 | 04.12.2014 | 01.01.2015 | Art. 23 Abs. 2 | geändert | OGS 2014, 57 |
 | 04.12.2014 | 01.01.2015 | Art. 23 Abs. 3 | geändert | OGS 2014, 57 |
 | 03.12.2015 | 01.02.2016 | Art. 22 Abs. 1 | aufgehoben | OGS 2015, 64 |
+| 01.07.2016 | 01.01.2017 | Art. 23 Abs. 1 | geändert | OGS 2016, 46 |
+| 01.07.2016 | 01.01.2017 | Art. 31 Abs. 1 | geändert | OGS 2016, 46 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -298,8 +301,10 @@ OGS 2012, 30
 | Art. 2 Abs. 1 | 04.12.2014 | 01.01.2015 | geändert | OGS 2014, 57 |
 | Art. 22 Abs. 1 | 03.12.2015 | 01.02.2016 | aufgehoben | OGS 2015, 64 |
 | Art. 23 Abs. 1 | 04.12.2014 | 01.01.2015 | geändert | OGS 2014, 57 |
+| Art. 23 Abs. 1 | 01.07.2016 | 01.01.2017 | geändert | OGS 2016, 46 |
 | Art. 23 Abs. 2 | 04.12.2014 | 01.01.2015 | geändert | OGS 2014, 57 |
 | Art. 23 Abs. 3 | 04.12.2014 | 01.01.2015 | geändert | OGS 2014, 57 |
+| Art. 31 Abs. 1 | 01.07.2016 | 01.01.2017 | geändert | OGS 2016, 46 |
 
 [^1]: SR 210; Änderung vom 19. Dezember 2008 (AS 2011 725)
 [^2]: GDB 210.1
