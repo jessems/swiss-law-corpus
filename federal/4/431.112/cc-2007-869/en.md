@@ -2,451 +2,239 @@
 jurisdiction: "CH"
 sr: "431.112"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/869"
-title: "Bundesgesetz vom 22. Juni 2007 über die eidgenössische Volkszählung (Volkszählungsgesetz)"
+title: "Federal Act of 22 June 2007 on the Federal Census (Census Act)"
 lang: "en"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/869/20080101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2007-869-20080101-en-pdf-a.pdf"
-format: "pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/869/20170101/en/xml/fedlex-data-admin-ch-eli-cc-2007-869-20170101-en-xml-9.xml"
+format: "akn"
 ---
 
 431.112
-English is not an official language of the Swiss Confederation. This translation is
-provided for information purposes only and has no legal force.
 
-Federal Act
-on the Federal Census
+English is not an official language of the Swiss Confederation. This translation is provided for information purposes only and has no legal force.
+
+Federal Act *<br>*on the Federal Census
+
 (Census Act)
-of 22 June 2007 (Status as of 1 January 2008)
 
-Please note: this translation does not yet include the amendments of 01.01.2017
+of 22 June 2007 (Status as of 1 January 2017)
 
 The Federal Assembly of the Swiss Confederation,
-based on Article 65 of the Federal Constitution1,
-and having considered the Federal Council Dispatch dated 29 November 20062,
+
+based on Article 65 of the Federal Constitution[^1], <br>and having considered the Federal Council Dispatch dated 29 November 2006[^2],
+
 decrees:
 
-Section 1:
+# Section 1 General Provisions
 
-General Provisions
+###### Art. 1 Principles
 
-Art. 1
+<sup>1</sup> Data shall be collected annually or at shorter intervals on the structure of the population and social developments in Switzerland.
 
-Principles
+<sup>2</sup>
 
-1 Data shall be collected annually or at shorter intervals on the structure of the popu-
+Data shall be collected on:
 
-lation and social developments in Switzerland.
-2 Data shall be collected on:
+- a. the status, structure and development of the population;
+- b. families, households and living conditions;
+- c. work and earnings;
+- d. health and social issues;
+- e.[^3] continuing education and training;
+- f. migration;
+- g. languages, religions and culture;
+- h. transport and environment;
+- i. buildings, apartments and workplaces and school establishments.
 
-a.
+<sup>3</sup> As far as possible, the survey is based on official registers.
 
-the status, structure and development of the population;
+<sup>4</sup> For attributes not contained in the registers, random sample surveys shall be carried out.
 
-b.
+###### Art. 2 Subject matter
 
-families, households and living conditions;
+The census is a survey of persons, households as well as buildings and dwellings that provides the authorities, the business community, research institutions and other interested parties with statistical data that forms the basis for:
 
-c.
+- a. planning;
+- b. political decisions;
+- c. research;
+- d. information given to the general public;
+- e. the compilation of other statistics.
 
-work and earnings;
+###### Art. 3 Statistical populations and survey attributes
 
-d.
+<sup>1</sup> The Federal Council determines the statistical populations and the survey attributes for the census in an overview.
 
-health and social issues;
+<sup>2</sup> It updates the overview regularly.
 
-e.
+<sup>3</sup> It consults with the cantons in advance and seeks their cooperation.
 
-basic and advanced education and training;
+# Section 2 Elements of the Census
 
-f.
+###### Art. 4 Register-related surveys and random sample surveys
 
-migration;
+<sup>1</sup> The census comprises register-related surveys and additional random sample surveys.
 
-g.
+<sup>2</sup> The census is constituted by all register-related surveys and random sample surveys in accordance with this Act over ten years.
 
-languages, religions and culture;
+<sup>3</sup>
 
-h.
+For the census in general, the Federal Council shall issue more detailed regulations in particular on:
 
-transport and environment;
+- a. the subject matter of the survey;
+- b. the modalities of the survey;
+- c. the identifiers;
+- d. the quality assurance measures.
 
-i.
+###### Art. 5 Register-related survey
 
-buildings, apartments and workplaces and school establishments.
+<sup>1</sup>
 
-3 As far as possible, the survey is based on official registers.
-4 For attributes not contained in the registers, random sample surveys shall be car-
+In the case of the register-related surveys, in order to compile statistics on persons and household as well as statistics on buildings and dwellings, data in electronic form or in the form of data carriers is compiled from:
 
-ried out.
+- a. the harmonised official federal registers of persons of the Confederation, the cantons and the communes;
+- b. the Federal Register of Buildings and Dwellings.
 
-AS 2007 6743
-1
-SR 101
-2
-BBl 2007 53
+<sup>2</sup>
 
-1
+The provision of data is governed by:
 
-431.112
-Art. 2
+- a. the Register Harmonisation Act of 23 June 2006[^4] (RHA) and the related implementing provisions;
+- b. the provisions on the Federal Register of Buildings and Dwellings.
 
-Statistics
+<sup>3</sup> If the official registers of persons of the Confederation, the cantons and the communes are not harmonised within the periods laid down in the RHA and the related implementing provisions, the competent agencies responsible for maintaining the registers must provide the data in another suitable form on the same due date as the harmonised register data. The Federal Council may instruct the Federal Statistical Office to issue directives that regulate the details.
 
-Subject matter
+###### Art. 6 Random sampling
 
-The census is a survey of persons, households as well as buildings and dwellings
-that provides the authorities, the business community, research institutions and other
-interested parties with statistical data that forms the basis for
-a.
+<sup>1</sup> Random sampling is the representative collection of data from a section of the population or from another group under investigation that is selected randomly according to scientific principles.
 
-planning;
+<sup>2</sup>
 
-b.
+It includes:
 
-political decisions;
+- a. a structure survey: random sample survey on attributes that are not contained in the Federal Register of Buildings and Dwellings or in the harmonised official federal registers of persons of the Confederation, the cantons or the communes;
+- b. thematic random sample surveys: random sample surveys on various social, demographic and cultural subject areas.
 
-c.
+<sup>3</sup>
 
-research;
+The Federal Council shall issue more detailed regulations for each random sample survey and in particular on:
 
-d.
+- a. the subject matter of the survey;
+- b. the body responsible for the survey;
+- c. the periodicity;
+- d. the time;
+- e. the conduct of the survey;
+- f. the method.
 
-information given to the general public;
+###### Art. 7 Standard programme
 
-e.
+<sup>1</sup> The standard programme consists of the register-related surveys and those random sample surveys that are regularly conducted by the Confederation independently of the surveys conducted by the cantons.
 
-the compilation of other statistics.
+<sup>2</sup> It is carried out throughout the territory of Switzerland.
 
-Art. 3
+<sup>3</sup> The Federal Council determines the standard programme. It publishes the standard programme at the same time as the overview of the statistical populations and survey attributes.
 
-Statistical populations and survey attributes
+###### Art. 8 Additional programmes
 
-1 The Federal Council determines the statistical populations and the survey attributes
+<sup>1</sup> The cantons may request the Federal Statistical Office for an expansion of the scope of the structure survey and the thematic random sample surveys. The expanded thematic random sample surveys do not include any new subject areas.
 
-for the census in an overview.
-2 It updates the overview regularly.
-3 It consults with the cantons in advance and seeks their cooperation.
+<sup>2</sup> The Federal Council regulates competences, territorial limits, the scope, deadlines and costs of the additional programmes as well as rights and obligations of the commissioning party.
 
-Section 2:
+<sup>3</sup> The Federal Statistical Office and the commissioning canton shall enter into an agreement on the supplementary programme.
 
-Elements of the Census
+# Section 3 Responsibility
 
-Art. 4
+###### Art. 9
 
-Register-related surveys and random sample surveys
+<sup>1</sup> The body responsible for the survey is the Federal Statistical Office.
 
-1 The
+<sup>2</sup> The Federal Statistical Office may entrust third parties with the conduct of the surveys.
 
-census comprises register-related surveys and additional random sample
-surveys.
+# Section 4 Disclosure Obligation, Use of Data and Data Protection, Dissemination
 
-2 The census is constituted by all register-related surveys and random sample sur-
+###### Art. 10 Disclosure obligation
 
-veys in accordance with this Act over ten years.
-3 For the census in general, the Federal Council shall issue more detailed regulations
+<sup>1</sup> Anyone who is interviewed within the terms of the structure survey is obliged to provide information.
 
-in particular on:
-a.
+<sup>2</sup> In the case of the thematic random sample surveys, the Federal Council may impose a disclosure obligation.
 
-the subject matter of the survey;
+<sup>3</sup> Natural persons are obliged to provide information on themselves and on those that they legally represent.
 
-b.
+<sup>4</sup> The interviewees must provide the survey offices with the information truthfully, punctually and free of charge.
 
-the modalities of the survey;
+<sup>5</sup> The procedure in the event of any violation of the disclosure obligation is governed by cantonal law.
 
-c.
+###### Art. 11 Inconvenience fees
 
-the identifiers;
+<sup>1</sup> Anyone who fails to answer the questions in full or who does so incorrectly, or who fails to return the survey forms or other documents in time despite receiving a reminder must the pay a fee to the competent authority for the inconvenience.
 
-d.
+<sup>2</sup> The Federal Council stipulates the hourly rate. The fee may not exceed 1000 francs.
 
-the quality assurance measures.
+<sup>3</sup> Persons who are not able to answer the questions, or to process the survey forms or have them processed are exempt from the obligation to pay a fee.
 
-Art. 5
+###### Art. 12 Data control, data protection and official secrecy
 
-Register-related survey
+<sup>1</sup> The Federal Statistical Office has control over the data from the standard programme.
 
-1 In the case of the register-related surveys, in order to compile statistics on persons
+<sup>2</sup> The Federal Statistical Office and the relevant commissioning canton have joint control over the data from additional programmes.
 
-and household as well as statistics on buildings and dwellings, data in electronic
-form or in the form of data carriers is complied from:
+<sup>3</sup> As soon as the data from the census has been reviewed, it shall be rendered anonymous and the names of persons deleted. Article 16 paragraph 3 RHA[^5] remains reserved.
 
-2
+<sup>4</sup> The data from the census may be used for purposes not related to specific persons, and in particular for research, planning and statistics. The results of the survey may be disseminated only if the persons concerned are not identifiable.
 
-a.
+<sup>5</sup> The Federal Council shall issue more detailed provisions on data protection, and in particular on the rights of persons required to provide information and on the destruction of the survey forms after the collection of the data.
 
-the harmonised official federal registers of persons of the Confederation, the
-cantons and the communes;
+<sup>6</sup> Anyone who is instructed to conduct the census is bound by official secrecy in terms of Article 320 of the Criminal Code[^6].
 
-b.
+###### Art. 13 Dissemination of the residential population numbers
 
-the Federal Register of Buildings and Dwellings.
+Every four years, the Federal Council shall authoritatively establish the residential population numbers and publish them in the Official Federal Gazette. The figures from the register-related surveys that are conducted in the first calendar year following the general elections to the National Council are decisive.
 
-431.112
+# Section 5 Costs
 
-Census Act
+###### Art. 14
 
-2 The provision of data is governed by:
+<sup>1</sup> The Confederation shall bear the costs of the census in accordance with the standard programme, and in particular the costs of its conduct, the compilation and analysis of the data and the dissemination of the results.
 
-a.
+<sup>2</sup> The Federal Assembly may approve a spending ceiling for the census in a simple federal decree.
 
-the Register Harmonisation Act of 23 June 20063 (RHA) and the related implementing provisions;
+<sup>3</sup> The costs of the additional programmes are borne in their entirety by the commissioning canton.
 
-b.
+# Section 6 Final Provisions
 
-the provisions on the Federal Register of Buildings and Dwellings.
+###### Art. 15 Law also applicable
 
-3 If the official registers of persons of the Confederation, the cantons and the com-
+The provisions of the Federal Statistics Act of 9 October 1992[^7] and the related implementing provisions also apply.
 
-munes are not harmonised within the periods laid down in the RHA and the related
-implementing provisions, the competent agencies responsible for maintaining the
-registers must provide the data in another suitable form on the same due date as the
-harmonised register data. The Federal Council may instruct the Federal Statistical
-Office to issue directives that regulate the details.
-Art. 6
+###### Art. 16 Repeal of current law
 
-Random sampling
+The Federal Act of 26 June 1998[^8] on the Federal Census is repealed.
 
-1 Random sampling is the representative collection of data from a section of the
+###### Art. 17 Amendment of current legislation
 
-population or from another group under investigation that is selected randomly
-according to scientific principles.
-2 It includes:
+The legislative instruments listed below are amended as follos:
 
-a.
+...[^9]
 
-a structure survey: random sample survey on attributes that are not contained
-in the Federal Register of Buildings and Dwellings or in the harmonised official federal registers of persons of the Confederation, the cantons or the
-communes;
+###### Art. 18 Transitional provisions
 
-b.
+<sup>1</sup> The census shall be conducted according to the new law from 2010.
 
-thematic random sample surveys: random sample surveys on various social,
-demographic and cultural subject areas.
+<sup>2</sup> The Federal Council shall provide the Federal Assembly with an analysis report on the 2010 census at the appropriate time. It shall present the results in the individual survey areas and evaluate the effects of the change of system.
 
-3 The Federal Council shall issue more detailed regulations for each random sample
+###### Art. 19 Referendum and commencement
 
-survey and in particular on:
-a.
+<sup>1</sup> This Act is subject to an optional referendum.
 
-the subject matter of the survey;
+<sup>2</sup> The Federal Council determines the date on which this Act comes into force.
 
-b.
+Commencement date: 1 January 2008[^10]
 
-the body responsible for the survey;
-
-c.
-
-the periodicity;
-
-d.
-
-the time;
-
-e.
-
-the conduct of the survey;
-
-f.
-
-the method.
-
-Art. 7
-
-Standard programme
-
-1 The standard programme consists of the register-related surveys and those random
-
-sample surveys that are regularly conducted by the Confederation independently of
-the surveys conducted by the cantons.
-2 It is carried out throughout the territory of Switzerland.
-
-3
-
-SR 431.02
-
-3
-
-431.112
-
-Statistics
-
-3 The Federal Council determines the standard programme. It publishes the standard
-
-programme at the same time as the overview of the statistical populations and survey
-attributes.
-Art. 8
-
-Additional programmes
-
-1 The cantons may request the Federal Statistical Office for an expansion of the
-
-scope of the structure survey and the thematic random sample surveys. The expanded thematic random sample surveys do not include any new subject areas.
-2 The Federal Council regulates competences, territorial limits, the scope, deadlines
-
-and costs of the additional programmes as well as rights and obligations of the
-commissioning party.
-3 The Federal Statistical Office and the commissioning canton shall enter into an
-
-agreement on the supplementary programme.
-
-Section 3:
-
-Responsibility
-
-Art. 9
-1 The body responsible for the survey is the Federal Statistical Office.
-2 The Federal Statistical Office may entrust third parties with the conduct of the
-
-surveys.
-
-Section 4:
-Disclosure Obligation, Use of Data and Data Protection, Dissemination
-Art. 10
-
-Disclosure obligation
-
-1 Anyone who is interviewed within the terms of the structure survey is obliged to
-
-provide information.
-2 In the case of the thematic random sample surveys, the Federal Council may im-
-
-pose a disclosure obligation.
-3 Natural persons are obliged to provide information on themselves and on those that
-
-they legally represent.
-4 The interviewees must provide the survey offices with the information truthfully,
-
-punctually and free of charge.
-5 The procedure in the event of any violation of the disclosure obligation is governed
-
-by cantonal law.
-
-4
-
-431.112
-
-Census Act
-
-Art. 11
-
-Inconvenience fees
-
-1 Anyone who fails to answer the questions in full or who does so incorrectly, or
-
-who fails to return the survey forms or other documents in time despite receiving a
-reminder must the pay a fee to the competent authority for the inconvenience.
-2 The Federal Council stipulates the hourly rate. The fee may not exceed 1000
-
-francs.
-3 Persons who are not able to answer the questions, or to process the survey forms or
-
-have them processed are exempt from the obligation to pay a fee.
-Art. 12
-
-Data control, data protection and official secrecy
-
-1 The Federal Statistical Office has control over the data from the standard pro-
-
-gramme.
-2 The Federal Statistical Office and the relevant commissioning canton have joint
-
-control over the data from additional programmes.
-3 As soon as the data from the census has been reviewed, it shall be rendered anon-
-
-ymous and the names of persons deleted. Article 16 paragraph 3 RHA4 remains
-reserved.
-4 The data from the census may be used for purposes not related to specific persons,
-
-and in particular for research, planning and statistics. The results of the survey may
-be disseminated only if the persons concerned are not identifiable.
-5 The Federal Council shall issue more detailed provisions on data protection, and in
-
-particular on the rights of persons required to provide information and on the destruction of the survey forms after the collection of the data.
-6 Anyone who is instructed to conduct the census is bound by official secrecy in
-
-terms of Article 320 of the Criminal Code5.
-Art. 13
-
-Dissemination of the residential population numbers
-
-Every four years, the Federal Council shall authoritatively establish the residential
-population numbers and publish them in the Official Federal Gazette. The figures
-from the register-related surveys that are conducted in the first calendar year following the general elections to the National Council are decisive.
-
-Section 5:
-
-Costs
-
-Art. 14
-1 The Confederation shall bear the costs of the census in accordance with the stand-
-
-ard programme, and in particular the costs of its conduct, the compilation and analysis of the data and the dissemination of the results.
-4
-5
-
-SR 431.02
-SR 311.0
-
-5
-
-431.112
-
-Statistics
-
-2 The Federal Assembly may approve a spending ceiling for the census in a simple
-
-federal decree.
-3 The costs of the additional programmes are borne in their entirety by the commis-
-
-sioning canton.
-
-Section 6:
-
-Final Provisions
-
-Art. 15
-
-Law also applicable
-
-The provisions of the Federal Statistics Act of 9 October 19926 and the related
-implementing provisions also apply.
-Art. 16
-
-Repeal of current law
-
-The Federal Act of 26 June 19987 on the Federal Census is repealed.
-Art. 17
-
-Amendment of current legislation
-
-…8
-Art. 18
-
-Transitional provisions
-
-1 The census shall be conducted according to the new law from 2010.
-2 The Federal Council shall provide the Federal Assembly with an analysis report on
-
-the 2010 census at the appropriate time. It shall present the results in the individual
-survey areas and evaluate the effects of the change of system.
-Art. 19
-
-Referendum and commencement
-
-1 This Act is subject to an optional referendum.
-2 The Federal Council determines the date on which this Act comes into force.
-
-Commencement date: 1 January 20089
-
-6
-7
-8
-9
-
-6
-
-SR 431.01
-AS 1999 917
-The amendments may be consulted under AS 2007 6743.
-Federal Council Decree of 7 Dec. 2007
+[^1]: SR 101
+[^2]: BBl 2007 53
+[^3]: The amendment in accordance with the Federal Act of 20 June 2014 on Continuing Education and Training, in force since 1 Jan. 2017 concerns the French and Italian texts only (AS 2016 689; BBl 2013 3729).
+[^4]: SR 431.02
+[^5]: SR 431.02
+[^6]: SR 311.0
+[^7]: SR 431.01
+[^8]: [AS 1999 917]
+[^9]: The amendments may be consulted under AS 2007 6743.
+[^10]: FCD of 7 Dec. 2007.
