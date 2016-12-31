@@ -4,8 +4,8 @@ sr: "172.021"
 eli: "https://fedlex.data.admin.ch/eli/cc/1969/737_757_755"
 title: "Bundesgesetz vom 20. Dezember 1968 über das Verwaltungsverfahren (Verwaltungsverfahrensgesetz, VwVG)"
 lang: "en"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/737_757_755/20150101/en/pdf-a/fedlex-data-admin-ch-eli-cc-1969-737_757_755-20150101-en-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/737_757_755/20170101/en/pdf-a/fedlex-data-admin-ch-eli-cc-1969-737_757_755-20170101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ provided for information purposes only and has no legal force.
 Federal Act
 on Administrative Procedure
 (Administrative Procedure Act, APA)1
-of 20 December 1968 (Status as of 1 January 2015)
+of 20 December 1968 (Status as of 1 January 2017)
 
 The Federal Assembly of the Swiss Confederation,
 on the basis of Article 103 of the Federal Constitution2,3
@@ -70,7 +70,7 @@ SR 172.221.10. Now the Federal Personnel Act of 24 March 2000 (SR 172.220.1).
 
 172.021
 
-Administrative Procedure
+Federal Council and Federal Administration
 
 c.
 
@@ -134,7 +134,7 @@ b.
 in relation to federal personnel, the procedure in the first instance relating to the establishment of an employment relationship, to the promotion of federal personnel, and to employment
 
 Inserted by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
-force since 1 Jan. 2007 (SR 173.32).
+force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 SR 831.10
 Wording of sentence according to Annex No 2 of the Federal Act of 6 Oct. 2000 on the
 General Provisions of Social Insurance Law, in force since 1 Jan. 2003 (SR 830.1).
@@ -142,11 +142,11 @@ Amended by No II 7 of the Federal Act of 24 June 1977 (9 OASI Review), in force 
 1 Jan. 1979 (AS 1978 391 419; BBl 1976 III 1).
 SR 173.32
 Inserted by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
-force since 1 Jan. 2007 (SR 173.32).
+force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+
+Administrative Procedure
 
 172.021
-
-Federal Act
 
 related directives to federal personnel14 and the procedure for
 the authorisation of the prosecution of federal personnel;
@@ -214,7 +214,7 @@ Federal Act of 24 March 2006 on Radio and Television, with effect from 1 April 2
 
 172.021
 
-Administrative Procedure
+Federal Council and Federal Administration
 
 a.
 
@@ -282,11 +282,11 @@ this in a ruling if a party contests its jurisdiction.
 4
 
 Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
-force since 1 Jan. 2007 (SR 173.32).
+force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+
+Administrative Procedure
 
 172.021
-
-Federal Act
 
 2 An authority that regards itself as not having jurisdiction shall issue a
 
@@ -346,7 +346,7 @@ power of attorney.
 28
 
 Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
-force since 1 Jan. 2007 (SR 173.32).
+force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 Amended by Annex No 5 of the Same-Sex Partnerships Act of 18 June 2004, in force
 since 1 Jan. 2007 (SR 211.231).
 Inserted by Annex No 5 of the Same-Sex Partnerships Act of 18 June 2004, in force since
@@ -354,13 +354,13 @@ Inserted by Annex No 5 of the Same-Sex Partnerships Act of 18 June 2004, in forc
 Amended by Annex No 3 of the Federal Act of 4 Oct. 1991, in force since 15 Feb. 1992
 (AS 1992 288; SR 173.110.0 Art. 2 para. 1 let. b; BBl 1991 II 465).
 Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
-force since 1 Jan. 2007 (SR 173.32).
+force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
 5
 
 172.021
 
-Administrative Procedure
+Federal Council and Federal Administration
 
 3 As long as the party does not revoke the power of attorney, the
 
@@ -434,18 +434,18 @@ expert opinions.
 Inserted by Annex No 3 of the Federal Act of 4 Oct. 1991, in force since 15 Feb. 1992
 (AS 1992 288; SR 173.110.0 Art. 2 para. 1 let. b; BBl 1991 II 465).
 Inserted by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
-force since 1 Jan. 2007 (SR 173.32).
+force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
-Federal Act
+Administrative Procedure
 
 172.021
 
+Art. 13
 II. Cooperation
 by the parties
 
 1 The parties are obliged to cooperate in establishing the facts of the
 
-Art. 13
 case:
 a.
 
@@ -507,7 +507,7 @@ Provisions on Lawyers' Professional Secrecy, in force since 1 May 2013 (AS 2013 
 BBl 2011 8181).
 Title according to unpublished Federal Council Decree of 19 Dec. 1997.
 Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
-force since 1 Jan. 2007 (SR 173.32).
+force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 Inserted by Annex No 2 of the Cartels Act of 6 Oct. 1995, in force since 1 July 1996
 (SR 251).
 SR 251
@@ -520,7 +520,7 @@ through Audit Companies), in force since 1 Jan. 2015 (AS 2014 4073; BBl 2013 685
 
 172.021
 
-Administrative Procedure
+Federal Council and Federal Administration
 
 2 The authorities mentioned in paragraph 1 letters a, b, d and e shall
 
@@ -586,7 +586,7 @@ Amended by Annex No 2 of the Cartels Act of 6 Oct. 1995, in force since 1 July 1
 (SR 251).
 SR 273
 Inserted by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
-force since 1 Jan. 2007 (SR 173.32).
+force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 Repealed by No I 1 of the Federal Act of 23. June 2000 on the Amendment of Federal
 Legislation in order to Guarantee the Protection of Journalistic Sources
 (AS 2001 118; BBl 1999 7966).
@@ -595,9 +595,9 @@ Second sentence inserted by No I 2 of the Federal Act of 28 Sept. 2012 on the Am
 of Procedural Provisions on Lawyers' Professional Secrecy, in force since 1 May
 (AS 2013 847; BBl 2011 8181).
 
-172.021
+Administrative Procedure
 
-Federal Act
+172.021
 
 2 To safeguard essential public or private interests, the witnesses may
 
@@ -652,18 +652,18 @@ the latest on the last day of the period.
 
 SR 273
 Inserted by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
-force since 1 Jan. 2007 (SR 173.32).
+force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
-force since 1 Jan. 2007 (SR 173.32).
+force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
-force since 1 Jan. 2007 (SR 173.32).
+force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 Now Swiss Post
 
 9
 
 172.021
 
-Administrative Procedure
+Federal Council and Federal Administration
 
 1bis Written submissions to the Federal Institute of Intellectual Property50 may not be validly filed via a Swiss diplomatic or consular mission.51
 2 If the party files the submission in time but with an authority that is
@@ -677,16 +677,29 @@ Art. 21a53
 2. Electronic
 mail service
 
-1 Submissions may be sent to the authority electronically, using the
+1 Submissions may be sent to the authority electronically.
+2 The submission must be furnished with a qualified electronic signa-
 
-format prescribed by the Federal Council.
-2 The entire message must be furnished with a recognised electronic
+ture of the party or its representative in accordance with the Federal
+Act of 18 March 201654 on Electronic Signatures.
+3 For compliance with a deadline, the decisive time is that when the
 
-signature of the party or its representative; where federal law requires,
-individual documents must also be signed in the same manner.
-3 The deadline is deemed to have been complied with, if the computer
-system to which the electronic postal address of the authority belongs
-has confirmed receipt before its expiry.
+receipt was issued confirming that all procedural steps required of the
+party or its representative for transmission have been completed.
+4 The Federal Council shall regulate:
+
+a.
+
+the format of the submission and its accompanying documents;
+
+b.
+
+the form and method of transmission;
+
+c.
+
+the requirements by which documents may be re-submitted on
+paper in the event of technical problems.
 
 Art. 22
 III. Extension
@@ -696,18 +709,37 @@ III. Extension
 
 reasonable grounds provided the party requests the extension before
 expiry of the period.
-Art. 22a54
-IIIa Legal
-holidays
 
 50
 51
 
 52
 53
+
 54
 
 10
+
+Title according to unpublished Federal Council Decree of 19 Dec. 1997. This amendment
+has been taken into account throughout this Act.
+Inserted by No II of the Federal Act of 17. Dec. 1976 on the Amendment of the Federal
+Act on Patents for Inventions, in force since 1 Jan. 1978 (AS 1977 1997 2026;
+BBl 1976 II 1).
+Inserted by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
+force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Inserted by Annex No 10 of the Federal Administrative Court Act of 17 June 2005
+(AS 2006 2197; BBl 2001 4202). Amended by Annex No II 1 of the Federal Act of
+18 March 2016 on Electronic Signatures, in force since 1 Jan. 2017 (AS 2016 4651;
+BBl 2014 1001).
+SR 943.03
+
+Administrative Procedure
+
+172.021
+
+Art. 22a55
+IIIa Legal
+holidays
 
 1 Statutory or official periods that are stipulated in days do not run:
 
@@ -720,26 +752,10 @@ b.
 
 from 15 July up to and including 15 August;
 
-Title according to unpublished Federal Council Decree of 19 Dec. 1997. This amendment
-has been taken into account throughout this Act.
-Inserted by No II of the Federal Act of 17. Dec. 1976 on the Amendment of the Federal
-Act on Patents for Inventions, in force since 1 Jan. 1978 (AS 1977 1997 2026;
-BBl 1976 II 1).
-Inserted by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
-force since 1 Jan. 2007 (SR 173.32).
-Inserted by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
-force since 1 Jan. 2007 (SR 173.32).
-Inserted by Annex No 3 of the Federal Act of 4 Oct. 1991, in force since 15 Feb 1992
-(AS 1992 288 337 Art. 2 para. 1 let. b; BBl 1991 II 465).
-
-172.021
-
-Federal Act
-
-c.55 from 18 December up to and including 2 January.
+c.56 from 18 December up to and including 2 January.
 2 Paragraph 1 does not apply in proceedings relating to the granting of
 
-suspensive effect and other precautionary measures.56
+suspensive effect and other precautionary measures.57
 Art. 23
 IV. Consequences of noncompliance
 
@@ -753,10 +769,10 @@ V. Reinstatement 1 If the applicant or his representative is prevented through n
 his own from acting before the expiry of the period, the period shall be
 reinstated provided he requests the same stating the reasons therefor
 within 30 days of the discontinuation of the impediment and carries
-out the legal act required; Article 32 paragraph 2 is reserved.57
+out the legal act required; Article 32 paragraph 2 is reserved.58
 2 Paragraph 1 does not apply to periods that must be complied with in
 
-patent cases before the Federal Institute of Intellectual Property.58
+patent cases before the Federal Institute of Intellectual Property.59
 Art. 25
 F. Declaratory
 procedure
@@ -771,7 +787,32 @@ cant demonstrates an interest that is worthy of protection.
 3 No party may be prejudiced by acting in justified reliance on a de-
 
 claratory ruling.
-Art. 25a59
+
+55
+56
+57
+58
+59
+
+Inserted by Annex No 3 of the Federal Act of 4 Oct. 1991
+(AS 1992 288 337 Art. 2 para. 1 let. b; BBl 1991 II 465).
+Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
+force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Inserted by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
+force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
+force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Inserted by No II of the Federal Act of 17 Dec. 1976 on the Amendment of the Federal
+Act on Patents for Inventions, in force since 1 Jan. 1978 (AS 1977 1997 2026;
+BBl 1976 II 1).
+
+11
+
+172.021
+
+Federal Council and Federal Administration
+
+Art. 25a60
 Fbis. Ruling on
 real acts
 
@@ -781,32 +822,7 @@ request from the authority that is responsible for acts that are based on
 federal public law and which affect rights or obligations that it:
 a.
 
-55
-56
-57
-58
-
-59
-
 refrains from, discontinues or revokes unlawful acts;
-
-Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
-force since 1 Jan. 2007 (SR 173.32).
-Inserted by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
-force since 1 Jan. 2007 (SR 173.32).
-Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
-force since 1 Jan. 2007 (SR 173.32).
-Inserted by No II of the Federal Act of 17 Dec. 1976 on the Amendment of the Federal
-Act on Patents for Inventions, in force since 1 Jan. 1978 (AS 1977 1997 2026;
-BBl 1976 II 1).
-Inserted by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
-force since 1 Jan. 2007 (SR 173.32).
-
-11
-
-172.021
-
-Administrative Procedure
 
 b.
 
@@ -842,7 +858,7 @@ copies of rulings already issued.
 
 1bis The authority may make the documents available for inspection
 
-electronically provided the party or his representative is in agreement.60
+electronically provided the party or his representative is in agreement.61
 2 The authority issuing the ruling may charge a fee for the inspection
 
 of the files of a case that has been concluded; the Federal Council shall
@@ -869,23 +885,26 @@ concluded so requires.
 2 Any refusal to allow inspection may only extend to the documents
 
 that must remain confidential.
+
+60
+61
+
+12
+
+Inserted by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
+force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Inserted by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
+force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+
+Administrative Procedure
+
+172.021
+
 3 At no time may a party be refused the right to inspect his own sub-
 
 missions, the official documents he has submitted in evidence or
 rulings issued to him; he may be refused the right to inspect the transcripts of his own statements only if the investigation has not yet been
 concluded
-
-60
-
-12
-
-Inserted by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
-force since 1 Jan. 2007 (SR 173.32).
-
-172.021
-
-Federal Act
-
 Art. 28
 III. Relevance of
 secret documents
@@ -906,7 +925,7 @@ The parties shall have the right to be heard.
 
 II. Preliminary
 hearing
-1. General61
+1. General62
 
 1 The authority shall hear the parties before issuing a ruling.
 
@@ -936,23 +955,18 @@ any delay, the parties have the right to appeal against the ruling
 and no other provision of federal law guarantees the right to
 preliminary hearing.
 
-Art. 30a62
+Art. 30a63
 2. Special
 opposition
 procedure
+
+62
+63
 
 1 If it is probable that a ruling will affect numerous persons or if it is
 not possible to identify all the parties without incurring unreasonable
 expense, the authority, before issuing its ruling, may publish the application or the intended ruling without stating the grounds in an official
 gazette while at the same time making the application or the intended
-ruling with the grounds therefor available for public inspection, giving
-notice of where it may be inspected.
-2 It shall hear the parties, by allowing them an appropriate period to
-
-file their opposition.
-
-61
-62
 
 Amended by Annex No 3 of the Federal Act of 4 Oct. 1991, in force since 15 Feb. 1992
 (AS 1992 288 337 Art. 2 para. 1 let. b; BBl 1991 II 465).
@@ -963,12 +977,17 @@ Inserted by Annex No 3 of the Federal Act of 4 Oct. 1991, in force since 15 Feb.
 
 172.021
 
-Administrative Procedure
+Federal Council and Federal Administration
 
+ruling with the grounds therefor available for public inspection, giving
+notice of where it may be inspected.
+2 It shall hear the parties, by allowing them an appropriate period to
+
+file their opposition.
 3 The authority shall give notice in its publication of the obligation of
+
 the parties to appoint an agent where necessary and to pay procedural
 costs and legal costs.
-
 Art. 31
 III. Hearing for
 the respondent
@@ -998,7 +1017,7 @@ for determining the facts of the case.
 
 party will be liable for costs if the ruling is not in his favour, the authority may make the taking of evidence dependent on the party making an advance payment, within a specific period, of the costs that may
 reasonably be incurred; a party without financial means shall be exempted from the obligation to make advance payment.
-Art. 33a63
+Art. 33a64
 Hbis. Language
 of the proceedings
 
@@ -1015,20 +1034,20 @@ decisive. If the parties use a different official language, the proceedings may 
 
 the authority may with the consent of the other parties waive the
 requirement of a translation.
-4 If necessary, the authority shall order a translation to be obtained.
-
-63
+64
 
 14
 
-Inserted by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
-force since 1 Jan. 2007 (SR 173.32).
+Inserted by Annex No 10 of the Federal Administrative Court Act of 17 June 2005 in force
+since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+
+Administrative Procedure
 
 172.021
 
-Federal Act
+4 If necessary, the authority shall order a translation to be obtained.
 
-Art. 33b64
+Art. 33b65
 Hter. Amicable
 agreement and
 mediation
@@ -1064,44 +1083,63 @@ of writing
 
 1 The authority shall notify the parties of its rulings in writing.
 1bis With the consent of the party, notification of a ruling may be given
-by electronic means. The ruling must carry a recognised electronic
-signature. The Federal Council shall regulate the requirements for
-notification by electronic means.65
+by electronic means. The ruling must carry an electronic signature in
+accordance with the Federal Act of 18 March 201666 on Electronic
+Signatures. The Federal Council shall regulate:
+
+a.
+
+the form of signature to be used;
+
+b.
+
+the format of the ruling and its accompanying documents;
+
+c.
+
+the form and method of transmission;
+
+d.
+
+the time at which notification is deemed to have been given.67
+
 2 The
 
 authority may verbally notify the parties present of interim
 orders, but it must confirm the ruling to them in writing if any party
-requests this at the time; the period allowed for applying for legal
-remedies in this case begins from the time of written confirmation.66
-Art. 35
 
-2. Statement of
-grounds and
-instructions on
-legal remedies
-
-64
 65
+
 66
+67
 
-1 Written rulings must, even if the authority issues them in the form of
-
-a letter, be designated as such, must state the grounds on which they
-are based and contain instructions on legal remedies.
-
-Inserted by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
-force since 1 Jan. 2007 (SR 173.32).
-Inserted by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
-force since 1 Jan. 2007 (SR 173.32).
-Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
-force since 1 Jan. 2007 (SR 173.32).
+Inserted by Annex No 10 of the Federal Administrative Court Act of 17 June 2005
+(AS 2006 2197 1069; BBl 2001 4202). Amended by Annex No II 1 of the Federal Act of
+18 March 2016 on Electronic Signatures, in force since 1 Jan. 2017.
+SR 943.03
+Inserted by Annex No 10 of the Administrative Court Act of 17 June 2005,
+(AS 2006 2197; BBl 2001 4202). Amended by Annex No II 1 of the Federal Act of
+18 March 2016 on Electronic Signatures, in force since 1 Jan. 2017 (AS 2016 4651; BBl
+2014 1001).
 
 15
 
 172.021
 
-Administrative Procedure
+Federal Council and Federal Administration
 
+requests this at the time; the period allowed for applying for legal
+remedies in this case begins from the time of written confirmation.68
+Art. 35
+2. Statement of
+grounds and
+instructions on
+legal remedies
+
+1 Written rulings must, even if the authority issues them in the form of
+
+a letter, be designated as such, must state the grounds on which they
+are based and contain instructions on legal remedies.
 2 The instructions on legal remedies must indicate the ordinary reme-
 
 dies, the competent authority and the period for applying for legal
@@ -1114,18 +1152,44 @@ Art. 36
 II. Official
 publication
 
-The authority may notify its rulings by publication in an official gazette:67
+The authority may notify its rulings by publication in an official gazette:69
 a.
 
 to any party whose place of residence is unknown and who has
 no contactable representative;
 
-b.68 to any party who resides abroad and has no contactable representative provided service at their place of residence is impossible or if the party, in contravention of Article 11b paragraph
+b.70 to any party who resides abroad and has no contactable representative provided service at their place of residence is impossible or if the party, in contravention of Article 11b paragraph
 1, has failed to indicate a domicile for service in Switzerland;
-c.69 in any case with numerous parties;
-d.70 in any case which the identification of all the parties would entail unreasonable expense.
-Art. 3771
+c.71 in any case with numerous parties;
+d.72 in any case which the identification of all the parties would entail unreasonable expense.
+Art. 3773
 III. …
+
+68
+69
+70
+71
+72
+73
+
+16
+
+Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
+force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Amended by Annex No 3 of the Federal Act of 4 Oct. 1991, in force since 15 Feb. 1992
+(AS 1992 288 337 Art. 2 para. 1 let. b; BBl 1991 II 465).
+Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
+force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Amended by Annex No 3 of the Federal Act of 4 Oct. 1991, in force since 15 Feb. 1992
+(AS 1992 288 337 Art. 2 para. 1 let. b; BBl 1991 II 465).
+Inserted by Annex No 3 of the Federal Act of 4 Oct. 1991, in force since 15 Feb.. 1992
+(AS 1992 288 337 Art. 2 para. 1 let. b; BBl 1991 II 465).
+Repealed by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, with
+effect from 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+
+Administrative Procedure
+
+172.021
 
 Art. 38
 IV. Defective
@@ -1136,14 +1200,6 @@ Art. 39
 
 K. Enforcement
 I. Requirements
-
-67
-68
-69
-70
-71
-
-16
 
 The authority may enforce its rulings provided:
 a.
@@ -1158,29 +1214,14 @@ c.
 
 the suspensive effect of the legal remedy has been revoked.
 
-Amended by Annex No 3 of the Federal Act of 4 Oct. 1991, in force since 15 Feb. 1992
-(AS 1992 288 337 Art. 2 para. 1 let. b; BBl 1991 II 465).
-Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
-force since 1 Jan. 2007 (SR 173.32).
-Amended by Annex No 3 of the Federal Act of 4 Oct. 1991, in force since 15 Feb. 1992
-(AS 1992 288 337 Art. 2 para. 1 let. b; BBl 1991 II 465).
-Inserted by Annex No 3 of the Federal Act of 4 Oct. 1991, in force since 15 Feb.. 1992
-(AS 1992 288 337 Art. 2 para. 1 let. b; BBl 1991 II 465).
-Repealed by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, with
-effect from 1 Jan. 2007 (SR 173.32).
-
-172.021
-
-Federal Act
-
-Art. 4072
+Art. 4074
 II. Enforcement
 measures
 1. Debt collection procedures
 
 Rulings on the payment of money or the provision of security must be
 enforced by means of debt collection proceedings in accordance with
-the Federal Act of 11 April 188973 on Debt Collection and Bankruptcy.
+the Federal Act of 11 April 188975 on Debt Collection and Bankruptcy.
 Art. 41
 
 2. Other
@@ -1209,7 +1250,7 @@ penalty;
 d.
 
 prosecution for contempt under Article 292 of the Criminal
-Code74 if no other criminal law provision applies.
+Code76 if no other criminal law provision applies.
 
 2 Before the authority takes any enforcement measure, it shall give
 
@@ -1219,21 +1260,10 @@ which to comply, indicating the statutory penalties in the cases referred to in 
 
 with giving notice of the enforcement measure and allowing a period
 for compliance if there is a risk in any delay.
-Art. 42
-3. Proportionality
 
-The authority must not use a more rigorous enforcement measure than
-the circumstances require.
-Art. 43
-
-III. Mutual
-assistance
-
-72
-73
 74
-
-The cantons shall provide the federal authorities with mutual assistance in enforcing rulings.
+75
+76
 
 Amended by Annex No 1 of the Federal Act of 16. Dec. 1994, in force since 1 Jan. 1997
 (AS 1995 1227 1307; BBl 1991 III 1).
@@ -1244,17 +1274,29 @@ SR 311.0
 
 172.021
 
-Administrative Procedure
+Federal Council and Federal Administration
+
+Art. 42
+3. Proportionality
+
+The authority must not use a more rigorous enforcement measure than
+the circumstances require.
+Art. 43
+
+III. Mutual
+assistance
+
+The cantons shall provide the federal authorities with mutual assistance in enforcing rulings.
 
 Section 3
 
 Appeal Procedure in General
 
 Art. 44
-A. Principle75
+A. Principle77
 
 Any ruling shall be subject to an appeal.
-Art. 4576
+Art. 4578
 
 B. Appeal
 against interim
@@ -1267,7 +1309,7 @@ and recusal
 jurisdiction and on requests for recusal.
 2 These rulings may not be contested at a later date.
 
-Art. 4677
+Art. 4679
 II. Other
 interim orders
 
@@ -1290,7 +1332,25 @@ time or money in prolonged evidentiary proceedings.
 appeal has not been exercised, the interim orders concerned shall be
 contestable by appeal against the final ruling, provided they have an
 effect on the content of the final ruling.
-Art. 46a78
+
+77
+78
+79
+
+18
+
+Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
+force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
+force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
+force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+
+Administrative Procedure
+
+172.021
+
+Art. 46a80
 Bbis. Denial of
 justice and
 unjustified delay
@@ -1308,34 +1368,11 @@ a.
 
 the Federal Council under Articles 72 ff.;
 
-b.79 the Federal Administrative Court under Articles 31–34 of the
-Administrative Court Act of 17 June 200580;
-75
-76
-77
-78
-79
-
-18
-
-Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
-force since 1 Jan. 2007 (SR 173.32).
-Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
-force since 1 Jan. 2007 (SR 173.32).
-Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
-force since 1 Jan. 2007 (SR 173.32).
-Inserted by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
-force since 1 Jan. 2007 (SR 173.32).
-Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
-force since 1 Jan. 2007 (SR 173.32).
-
-172.021
-
-Federal Act
-
-c.81 other authorities that are designated as appellate authorities by
+b.81 the Federal Administrative Court under Articles 31–34 of the
+Administrative Court Act of 17 June 200582;
+c.83 other authorities that are designated as appellate authorities by
 a federal act;
-d.82 the supervisory authority if an appeal to the Federal Administrative Court is incompetent and federal law does not designate
+d.84 the supervisory authority if an appeal to the Federal Administrative Court is incompetent and federal law does not designate
 any other appellate authority.
 2 If an appellate authority not responsible for the final decision has
 
@@ -1343,14 +1380,47 @@ issued an instruction in an individual case that a lower instance should
 decide or has issued that instance with instructions on the content of
 that decision, the ruling must be referred directly to the next highest
 appellate authority; attention must be drawn to the foregoing in the
-instructions on legal remedies.83
-3 …84
+instructions on legal remedies.85
+3 …86
 4 Instructions that an appellate authority issues if it decides in the case
 
 and refers the same back to the lower instance are not regarded as
 instructions within the meaning of paragraph 2.
-Art. 47a85
-Art. 4886
+Art. 47a87
+
+80
+81
+82
+83
+84
+85
+86
+87
+
+Inserted by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
+force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
+force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+SR 173.32
+Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
+force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Inserted by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
+force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Amended by Art. 67 of the Administration Organisation Act of 19 Sept. 1978, in force
+since 1 June 1979 [AS 1979 114].
+Repealed by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, with
+effect from 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Inserted by Annex No 1 of the Government and Administration Organisation Act
+(SR 172.010). Repealed by Annex No 10 of the Federal Administrative Court Act of
+17 June 2005, with effect from 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+
+19
+
+172.021
+
+Federal Council and Federal Administration
+
+Art. 4888
 D. Locus standi
 
 1 A right of appeal shall be accorded to anyone who:
@@ -1371,37 +1441,6 @@ amendment of the ruling.
 2 Persons, organisations and authorities who are granted a right of
 
 appeal by another federal act shall also be entitled to appeal.
-
-80
-81
-82
-83
-84
-85
-
-86
-
-SR 173.32
-Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
-force since 1 Jan. 2007 (SR 173.32).
-Inserted by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
-force since 1 Jan. 2007 (SR 173.32).
-Amended by Art. 67 of the Administration Organisation Act of 19 Sept. 1978, in force
-since 1 June 1979 [AS 1979 114].
-Repealed by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, with
-effect from 1 Jan. 2007 (SR 173.32).
-Inserted by Annex No 1 of the Government and Administration Organisation Act
-(SR 172.010). Repealed by Annex No 10 of the Federal Administrative Court Act of
-17 June 2005, with effect from 1 Jan. 2007 (SR 173.32).
-Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
-force since 1 Jan. 2007 (SR 173.32).
-
-19
-
-172.021
-
-Administrative Procedure
-
 Art. 49
 E. Grounds of
 appeal
@@ -1421,7 +1460,7 @@ c.
 the ruling is inadequate; a plea of inadequacy is inadmissible if
 a cantonal authority has ruled as the appellate authority.
 
-Art. 5087
+Art. 5089
 F. Period for
 filing an appeal
 
@@ -1429,7 +1468,7 @@ filing an appeal
 2 An appeal may be filed at any time against the unlawful refusal of or
 
 delay in issuing a ruling.
-Art. 5188
+Art. 5190
 G. Appeal
 petition
 I. …
@@ -1438,6 +1477,12 @@ Art. 52
 II. Content
 and form
 
+88
+89
+90
+
+20
+
 1 The
 
 appeal petition must contain the application, the grounds of
@@ -1445,6 +1490,17 @@ appeal with details of the evidence and the signature of the appellant or
 his agent; the official copy of the contested ruling and documents cited
 as evidence must be attached, provided they are in the appellant’s
 possession.
+
+Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
+force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
+force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Repealed by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, with
+effect from 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+
+Administrative Procedure
+
+172.021
 
 2 If the appeal fails to satisfy these requirements, or if the application
 
@@ -1456,21 +1512,6 @@ grant the appellant a short additional period to revise the appeal petition.
 sponse within the additional period, it shall decide on the basis of the
 case files or in the absence of an application, grounds or a signature, to
 declare the appeal inadmissible.
-
-87
-88
-
-20
-
-Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
-force since 1 Jan. 2007 (SR 173.32).
-Repealed by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, with
-effect from 1 Jan. 2007 (SR 173.32).
-
-172.021
-
-Federal Act
-
 Art. 53
 III. Supplementary appeal
 petition
@@ -1503,50 +1544,45 @@ Art. 55
 
 instance may revoke the suspensive effect of any appeal in its ruling;
 once the appeal has been filed, the appellate authority, its president or
-the instructing judge has the same power.89
+the instructing judge has the same power.91
 3 The appellate authority, its president or the instructing judge may
 
 reinstate the suspensive effect revoked by the lower instance; an application for the reinstatement of the suspensive effect must be decided
-immediately.90
+immediately.92
 4 If the suspensive effect is revoked arbitrarily or an application for the
 
 reinstatement of the suspensive effect is arbitrarily not granted or
 granted late, the public corporation or autonomous institution on
 whose behalf the authority has issued the ruling shall be liable for any
 loss or damage incurred thereby.
-5 The provisions of other federal acts under which an appeal does not
 
-have a suspensive effect are reserved.91
-Art. 5692
-2. Other
-measures
-
-89
-90
 91
 92
 
-Once the appeal has been filed, the appellate authority, its president or
-the instructing judge may take other precautionary measures ex officio
-or in response to an application by a party, in ruling to preserve the
-current situation or to temporarily safeguard interests that are at risk.
-
 Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
-force since 1 Jan. 2007 (SR 173.32).
+force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
-force since 1 Jan. 2007 (SR 173.32).
-Inserted by No 5 of the Annex to the Insurance Supervision Act of 23 June 1978, in force
-since 1 Jan. 1979 [AS 1978 1836].
-Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
-force since 1 Jan. 2007 (SR 173.32).
+force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
 21
 
 172.021
 
-Administrative Procedure
+Federal Council and Federal Administration
 
+5 The provisions of other federal acts under which an appeal does not
+
+have a suspensive effect are reserved.93
+Art. 5694
+2. Other
+measures
+
+Once the appeal has been filed, the appellate authority, its president or
+the instructing judge may take other precautionary measures ex officio
+or in response to an application by a party, in ruling to preserve the
+current situation or to temporarily safeguard interests that are at risk.
 Art. 57
+
 III. Exchange of
 written submissions
 
@@ -1555,7 +1591,7 @@ written submissions
 and any respondents or other parties involved of any appeal that is not
 fundamentally inadmissible or groundless, allow them a period within
 which to respond and at the same time request the lower instance to
-produce its case files.93
+produce its case files.95
 2 It may invite the parties to exchange written submissions at any stage
 
 of the proceedings or arrange a oral debate with them.
@@ -1576,17 +1612,34 @@ different or creates a legal position that is substantially different.
 Art. 59
 V. Recusal
 
+93
+94
+95
+
+22
+
 The appellate authority may not appoint persons to hear the appeal
 who serve the lower instance or who participated in the drafting of the
 contested ruling; if the contested ruling is based on an instruction from
 the appellate authority, Article 47 paragraphs 2–4 also apply.
 
+Inserted by No 5 of the Annex to the Insurance Supervision Act of 23 June 1978, in force
+since 1 Jan. 1979 [AS 1978 1836].
+Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
+force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
+force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+
+Administrative Procedure
+
+172.021
+
+Art. 6096
 VI. Procedural
 penalties
 
 1 The appellate authority may issue a reprimand to or impose a disci-
 
-Art. 6094
 plinary fine of up to 500 francs on parties or their representatives who
 offend against the propriety or disrupt the conduct of the proceedings.
 2 In cases of vexatious or irresponsible litigation, the party and his
@@ -1597,21 +1650,6 @@ francs or of up to 3000 francs in the event of reoffending.
 
 comply with his instructions removed from the room and may impose
 a disciplinary fine of up to 500 francs.
-
-93
-94
-
-22
-
-Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
-force since 1 Jan. 2007 (SR 173.32).
-Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
-force since 1 Jan. 2007 (SR 173.32).
-
-172.021
-
-Federal Act
-
 Art. 61
 J. Appeal
 decision
@@ -1654,9 +1692,21 @@ Art. 63
 III. Procedural
 costs
 
+96
+
 1 In its judgment, the appellate authority shall normally impose the
 
 procedural costs, consisting of the authority's own fees, the registrar’s
+
+Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
+force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+
+23
+
+172.021
+
+Federal Council and Federal Administration
+
 fees and cash outlays on the unsuccessful party. If the party is only
 partly unsuccessful, the procedural costs shall be reduced. In exceptional cases, they may be remitted.
 2 No procedural costs shall be imposed on lower instances or appellant
@@ -1672,14 +1722,8 @@ costs were incurred through a violation of procedural duties.
 
 obtain from the appellant an advance payment to cover costs equivalent to the expected level of the costs. The appellant must be allowed a
 suitable period within which to make payment, subject to the case
-23
-
-172.021
-
-Administrative Procedure
-
 being dismissed without entering into its substance in the event of nonpayment. If there are special reasons, the advance payment to cover
-costs may be waived in full or in part.95
+costs may be waived in full or in part.97
 4bis The authority's own fees are governed by the extent and difficulty
 of the matter in dispute, the form of the proceedings and the financial
 circumstances of the parties. They shall amount to:
@@ -1690,13 +1734,13 @@ a.
 
 b.
 
-100–50 000 francs in other disputes.96
+100–50 000 francs in other disputes.98
 
 5 The Federal Council shall regulate the details of the calculation of
 
-the fees.97 Article 16 paragraph 1 letter a of the Federal Administrative
-Court Act of 17 June 200598 and Article 73 of the Law Enforcement
-Authorities Act of 19 March 201099 are reserved.100
+the fees.99 Article 16 paragraph 1 letter a of the Federal Administrative
+Court Act of 17 June 2005100 and Article 73 of the Law Enforcement
+Authorities Act of 19 March 2010101 are reserved.102
 Art. 64
 IV. Reimbursement of representation costs
 
@@ -1707,6 +1751,28 @@ has incurred that were reasonable and necessary.
 2 The award shall be quantified in the decision and imposed on the
 
 public corporation or autonomous institute in whose name the lower
+
+97
+
+Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
+force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+98
+Inserted by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
+force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+99
+Amended by Annex No 10 of the Administrative Court Act of 17 June 2005,
+in force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+100 SR 173.32
+101 SR 173.71
+102 Second sentence amended by Annex No II 3 of the Law Enforcement Authorities Act of
+19 March 2010, in force since 1 Jan. 2011 (AS 2010 3267; BBl 2008 8125).
+
+24
+
+Administrative Procedure
+
+172.021
+
 instance issued its ruling, unless it may be imposed on an unsuccessful
 respondent.
 3 It may be imposed on an unsuccessful respondent, depending on his
@@ -1718,36 +1784,11 @@ filing an independent application.
 lower instance issued its ruling shall be liable for the payment of an
 award imposed on an unsuccessful respondent in the event that it is
 found to be unrecoverable.
-5 The Federal Council shall regulate the calculation of the award.101
+5 The Federal Council shall regulate the calculation of the award.103
 Article 16 paragraph 1 letter a of the Administrative Court Act of
+17 June 2005104 and Article 73 of the Law Enforcement Authorities
+Act of 19 March 2010105 are reserved.106
 
-95
-
-Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
-force since 1 Jan. 2007 (SR 173.32).
-96
-Inserted by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
-force since 1 Jan. 2007 (SR 173.32).
-97
-Amended by Annex No 10 of the Administrative Court Act of 17 June 2005,
-in force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-98
-SR 173.32
-99
-SR 173.71
-100 Second sentence amended by Annex No II 3 of the Law Enforcement Authorities Act of
-19 March 2010, in force since 1 Jan. 2011 (AS 2010 3267; BBl 2008 8125).
-101 Amended by Annex No 10 of the Administrative Court Act of 17 June 2005, in force since
-1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-
-24
-
-172.021
-
-Federal Act
-
-17 June 2005102 and Article 73 of the Law Enforcement Authorities
-Act of 19 March 2010103 are reserved.104
 Art. 65
 V. Legal aid
 
@@ -1755,11 +1796,11 @@ V. Legal aid
 
 or the instructing judge shall on request relieve a party who does not
 have the required financial means of the requirement to pay procedural
-costs, unless his application appears to have no prospect of success.105
+costs, unless his application appears to have no prospect of success.107
 2 If it is necessary in order to safeguard his rights, the appellate author-
 
 ity, its president or the instructing judge shall appoint a lawyer to
-represent the party.106
+represent the party.108
 3 The liability for the lawyer's costs and fees is determined in accord-
 
 ance with Article 64 paragraphs 2–4.
@@ -1770,19 +1811,8 @@ that has paid the lawyer's fees and costs.
 5 The
 
 Federal Council shall regulate the assessment of fees and
-costs.107 Article 16 paragraph 1 letter a of the Administrative Court
-Act of 17 June 2005108 and Article 73 of the Law Enforcement Authorities Act of 19 March 2010109 are reserved.110
-Art. 66111
-K. Review
-I. Grounds
-
-1 The appellate authority shall review their decision ex officio or on
-
-the application of a party if its has been influenced by a felony or
-misdemeanour.
-2 It shall also review its decision on the application of a party if:
-
-102
+costs.109 Article 16 paragraph 1 letter a of the Administrative Court
+Act of 17 June 2005110 and Article 73 of the Law Enforcement Authorities Act of 19 March 2010111 are reserved.112
 103
 104
 105
@@ -1793,6 +1823,37 @@ misdemeanour.
 110
 111
 
+Amended by Annex No 10 of the Administrative Court Act of 17 June 2005, in force since
+1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+SR 173.32
+SR 173.71
+Second sentence amended by Annex No II 3 of the Law Enforcement Authorities Act of
+19 March 2010, in force since 1 Jan. 2011 (AS 2010 3267; BBl 2008 8125).
+Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
+force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
+force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Amended by Annex No 10 of the Administrative Court Act of 17 June 2005, in force since
+1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+SR 173.32
+SR 173.71
+
+25
+
+172.021
+
+Federal Council and Federal Administration
+
+Art. 66113
+K. Review
+I. Grounds
+
+1 The appellate authority shall review their decision ex officio or on
+
+the application of a party if its has been influenced by a felony or
+misdemeanour.
+2 It shall also review its decision on the application of a party if:
+
 a.
 
 the party introduces relevant new facts or evidence;
@@ -1801,29 +1862,6 @@ b.
 
 the party demonstrates that the appellate authority overlooked
 relevant facts that were on record or specific applications;
-
-SR 173.32
-SR 173.71
-Second sentence amended by Annex No II 3 of the Law Enforcement Authorities Act of
-19 March 2010, in force since 1 Jan. 2011 (AS 2010 3267; BBl 2008 8125).
-Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
-force since 1 Jan. 2007 (SR 173.32).
-Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
-force since 1 Jan. 2007 (SR 173.32).
-Amended by Annex No 10 of the Administrative Court Act of 17 June 2005, in force since
-1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-SR 173.32
-SR 173.71
-Second sentence amended by Annex No II 3 of the Law Enforcement Authorities Act of
-19 March 2010, in force since 1 Jan. 2011 (AS 2010 3267; BBl 2008 8125).
-Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
-force since 1 Jan. 2007 (SR 173.32).
-
-25
-
-172.021
-
-Administrative Procedure
 
 c.
 
@@ -1834,7 +1872,7 @@ be heard; or
 
 d.
 
-the European Court of Human Rights has held in a final judgment that there has been a violation of the European Convention on Human Rights of 4 November 1950112 or of the Protocols113 thereto, provided an award of damages is not sufficient
+the European Court of Human Rights has held in a final judgment that there has been a violation of the European Convention on Human Rights of 4 November 1950114 or of the Protocols115 thereto, provided an award of damages is not sufficient
 to remedy the consequences of the violation and the review is
 necessary in ruling to redress the violation.
 
@@ -1850,10 +1888,37 @@ II. Application
 
 ty within 90 days of becoming aware of the grounds for a review, but
 at the latest within 10 years of receipt of written notification of the
-appeal decision.114
+appeal decision.116
 1bis In the case referred to in Article 66 paragraph 2 letter d, the application for a review must be filed within 90 days of the relevant judgment of the European Court of Human Rights under Article 44 the
-European Convention on Human Rights of 4 November 1950115 taking
-full legal effect.116
+European Convention on Human Rights of 4 November 1950117 taking
+full legal effect.118
+
+112
+113
+114
+115
+116
+117
+118
+
+26
+
+Second sentence amended by Annex No II 3 of the Law Enforcement Authorities Act of
+19 March 2010, in force since 1 Jan. 2011 (AS 2010 3267; BBl 2008 8125).
+Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
+force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+SR 0.101
+SR 0.101.06/.093
+Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
+force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+SR 0.101
+Inserted by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
+force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+
+Administrative Procedure
+
+172.021
+
 2 If 10 years have elapsed since notification of the appeal decision, an
 
 application for a review is only admissible on the grounds cited in
@@ -1864,25 +1929,6 @@ review are governed by Articles 52 and 53; the statement of grounds
 must in particular indicate the grounds for the review and confirmation
 that the application for a review has been filed in time. This must also
 contain the application in the event that a new appeal decision is made.
-
-112
-113
-114
-
-SR 0.101
-SR 0.101.06/.093
-Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
-force since 1 Jan. 2007 (SR 173.32).
-115 SR 0.101
-116 Inserted by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
-force since 1 Jan. 2007 (SR 173.32).
-
-26
-
-172.021
-
-Federal Act
-
 Art. 68
 III. Decision
 
@@ -1909,7 +1955,7 @@ atory statement.
 
 have no influence on the decision or on the essential content of the
 grounds may be corrected by the appellate authority at any time.
-Art. 70117
+Art. 70119
 M. Special forms
 of appeal
 I. …
@@ -1925,30 +1971,25 @@ that require action to be taken ex officio in the public interest against
 an authority.
 2 The person making the report does not have the rights of a party.
 
-Section 4
-
-Special Authorities118
-
-Art. 71a–71d119
-A. …
-
-117
+119
 
 Repealed by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, with
-effect from 1 Jan. 2007 (SR 173.32).
-118 Amended by Annex No 3 of the Federal Act of 4 Oct. 1991, in force since 1 Jan. 1994
-(AS 1992 288, 1993 877 Art. 2 para. 1; BBl 1991 II 465).
-119 Inserted by Annex No 3 of the Federal Act of 4 Oct. 1991 (AS 1992 288, 1993 877 Art. 2
-para. 1; BBl 1991 II 465). Repealed by Annex No 10 of the Federal Administrative Court
-Act of 17 June 2005, with effect from 1 Jan. 2007 (SR 173.32).
+effect from 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
 27
 
 172.021
 
-Administrative Procedure
+Federal Council and Federal Administration
 
-Art. 72120
+Section 4
+
+Special Authorities120
+
+Art. 71a–71d121
+A. …
+
+Art. 72122
 B. Federal
 Council
 I. As appellate
@@ -1970,7 +2011,7 @@ b.
 first instance rulings on the performance-related element of the
 salaries of federal personnel.
 
-Art. 73121
+Art. 73123
 b. Lower
 instances
 
@@ -1988,7 +2029,7 @@ c.
 
 issued by cantonal authorities of final instance.
 
-Art. 74122
+Art. 74124
 c. Subsidiarity
 
 An appeal to the Federal Council is inadmissible against rulings that
@@ -1996,7 +2037,37 @@ may be contested by appeal to another federal authority or by objection.
 Art. 75
 
 2. Appeal
-briefing procedure123
+briefing procedure125
+120
+121
+
+122
+123
+
+124
+125
+
+28
+
+Amended by Annex No 3 of the Federal Act of 4 Oct. 1991, in force since 1 Jan. 1994
+(AS 1992 288, 1993 877 Art. 2 para. 1; BBl 1991 II 465).
+Inserted by Annex No 3 of the Federal Act of 4 Oct. 1991 (AS 1992 288, 1993 877 Art. 2
+para. 1; BBl 1991 II 465). Repealed by Annex No 10 of the Federal Administrative Court
+Act of 17 June 2005, with effect from 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
+force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Repealed by No I 1 of the Federal Act of 8. Oct. 1999 on Procedural Amendments to the
+new Federal Constitution (AS 2000 416; BBl 1999 7922). Amended by Annex No 10 of
+the Federal Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006
+2197 1069; BBl 2001 4202).
+Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
+force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
+force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+
+Administrative Procedure
+
+172.021
 
 1 The
 
@@ -2011,28 +2082,8 @@ to another department.
 
 Council and shall exercise the powers held by the Federal Council as
 appellate authority until the decision is made.
-
-120
-
-Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
-force since 1 Jan. 2007 (SR 173.32).
-121 Repealed by No I 1 of the Federal Act of 8. Oct. 1999 on Procedural Amendments to the
-new Federal Constitution (AS 2000 416; BBl 1999 7922). Amended by Annex No 10 of
-the Federal Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 (SR
-173.32).
-122 Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
-force since 1 Jan. 2007 (SR 173.32).
-123 Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
-force since 1 Jan. 2007 (SR 173.32).
-
-28
-
-172.021
-
-Federal Act
-
-Art. 76124
-3. Recusal125
+Art. 76126
+3. Recusal127
 
 1 The member of the Federal Council against whose department the
 
@@ -2040,19 +2091,19 @@ appeal is filed shall not participate in the decision of the Federal Council.
 2 His department may participate in the proceedings before the Federal
 
 Council as if it were an appellant and also within the framework of the
-joint reporting procedure under Article 54 of the Administration Organisation Act of 19 September 1978126.
+joint reporting procedure under Article 54 of the Administration Organisation Act of 19 September 1978128.
 3 If the joint reporting procedure leads to new factual or legal submis-
 
 sions being made, the appellant, any respondents or other parties
 involved must be heard on these submissions.
 Art. 77
 4. Supplementary procedural
-provisions127
+provisions129
 
 Articles 45–70 also apply.
 
 II. As sole or
-first instance128
+first instance130
 
 1 If the Federal Council issues a ruling as the sole or first instance, the
 
@@ -2062,30 +2113,17 @@ proposal on the ruling.
 2 The department shall exercise the powers held by the Federal Coun-
 
 cil until the ruling has been issued.
-3 Articles 7–43 also apply.
-
-Art. 79
-C. Federal
-Assembly129
-
-124
-125
 126
-
 127
 128
+
 129
 130
-
-1 An
-
-appeal to the Federal Assembly is admissible against appeal
-decisions and rulings if a federal act so provides.130
 
 Amended by Annex No 3 of the Federal Act of 4 Oct. 1991, in force since 15 Feb.. 1992
 (AS 1992 288 337 Art. 2 para. 1 let. b; BBl 1991 II 465).
 Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
-force since 1 Jan. 2007 (SR 173.32).
+force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 [AS 1979 114, 1983 170 931 Art. 59 No 2, 1985 699, 1987 226 No II 2 808,
 1989 2116, 1990 3 Art. 1 1530 No II 1 1587 Art. 1, 1991 362 No I, 1992 2 Art. 1 288
 Annex No 2 510 581 Annex No 2, 1993 1770, 1995 978 4093 Annex No 2 4362 Art. 1
@@ -2093,20 +2131,26 @@ Annex No 2 510 581 Annex No 2, 1993 1770, 1995 978 4093 Annex No 2 4362 Art. 1
 See now the Government and Administration Organisation Act of 21 March 1997 (SR
 172.010).
 Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in
-force since 1 Jan. 2007 (SR 173.32).
+force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 Amended by Annex No 3 of the Federal Act of 4 Oct. 1991, in force since 1 Jan. 1994
 (AS 1992 288, 1993 877 Art. 2 para. 1; BBl 1991 II 465).
-Amended by Annex No 3 of the Federal Act of 4 Oct. 1991, in force since 1 Jan. 1994
-(AS 1992 288, 1993 877 Art. 2 para. 1; BBl 1991 II 465).
-Amended by No I 1 of the Federal Act of 8. Oct. 1999 on Procedural Amendments to the
-new Federal Constitution, in force since 1. March 2000 (AS 2000 416 418; BBl 1999
-7922).
 
 29
 
 172.021
 
-Administrative Procedure
+Federal Council and Federal Administration
+
+3 Articles 7–43 also apply.
+
+Art. 79
+C. Federal
+Assembly131
+
+1 An
+
+appeal to the Federal Assembly is admissible against appeal
+decisions and rulings if a federal act so provides.132
 
 2 The appeal must be filed with the Federal Assembly within 30 days
 
@@ -2127,12 +2171,12 @@ legislation
 On commencement of this Act, the following are repealed:
 a.
 
-Article 23bis of the Federal Act of 26 March 1914131 on the
+Article 23bis of the Federal Act of 26 March 1914133 on the
 Organisation of the Federal Administration;
 
 b.
 
-Articles 124–134, 158 and 164 of the Federal Justice Act132;
+Articles 124–134, 158 and 164 of the Federal Justice Act134;
 
 c.
 
@@ -2143,23 +2187,20 @@ Art. 81
 B. Transitional
 provision
 
+131
+
 This Act does not apply to disputes before authorities of administrative
 justice at the time of its commencement and to appeals or objections
 against rulings issued before its commencement; in such cases, the
 previous provisions on procedure and provisions apply.
-Art. 82
 
-C. Commencement
-
-The Federal Council shall determine the date on which this Act comes
-into force.
-Commencement date: 1 October 1969133
-
-131
-132
-
-[BS 1 261. AS 1979 114 Art. 72 let. a]
-[BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 767, 1977 237
+Amended by Annex No 3 of the Federal Act of 4 Oct. 1991, in force since 1 Jan. 1994
+(AS 1992 288, 1993 877 Art. 2 para. 1; BBl 1991 II 465).
+132 Amended by No I 1 of the Federal Act of 8. Oct. 1999 on Procedural Amendments to the
+new Federal Constitution, in force since 1. March 2000 (AS 2000 416 418; BBl 1999
+7922).
+133 [BS 1 261. AS 1979 114 Art. 72 let. a]
+134 [BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 767, 1977 237
 No II 3 862 Art. 52 No 2 1323 No III, 1978 688 Art. 88 No 3 1450, 1979 42,
 1980 31 No IV 1718 Art. 52 No 2 1819 Art. 12 para. 1, 1982 1676 Annex No 13,
 1983 1886 Art. 36 No 1, 1986 926 Art. 59 No 1, 1987 226 No II 1 1665 No II,
@@ -2173,27 +2214,35 @@ No I 1 2355 Annex No 1 2719, 2001 114 No I 4 894 Art. 40 No 3 1029 Art. 11 para.
 2003 2133 Annex No 7 3543 Annex No II 4 let. a 4557 Annex No II 1,
 2004 1985 Annex No II 1 4719 Annex No II 1, 2005 5685 Annex No 7.
 AS 2006 1205 Art. 131 para. 1]
-133 Federal Council Decree of 10 Sept. 1969 (AS 1969 759)
 
 30
 
+Administrative Procedure
+
 172.021
 
-Federal Act
+Art. 82
+C. Commencement
 
-Final Provision of the Amendment of 18 March 1994134
+The Federal Council shall determine the date on which this Act comes
+into force.
+Commencement date: 1 October 1969135
+
+Final Provision of the Amendment of 18 March 1994136
 The new law applies to all appeals that are filed with an appellate
 authority following the commencement of the Amendment of
 18 March 1994.
 
-Final Provision to the Amendment of 17 June 2005135
+Final Provision to the Amendment of 17 June 2005137
 The Federal Council may for ten years following the commencement
 of the Amendment of 17 June 2005 limit the possibility of filing submissions electronically with authorities to proceedings before specific
 authorities.
 
-134
 135
+136
+137
 
+Federal Council Decree of 10 Sept. 1969 (AS 1969 759)
 AS 1994 1634 No I 8.2; BBl 1993 IV 293
 AS 2006 2197 Annex No 10; BBl 2001 4202
 
@@ -2203,4 +2252,4 @@ AS 2006 2197 Annex No 10; BBl 2001 4202
 
 32
 
-Administrative Procedure
+Federal Council and Federal Administration
