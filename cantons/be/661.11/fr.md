@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.11"
 title: "Steuergesetz"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/110230/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/110241/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20589"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur les impôts (LI)
-du 21.05.2000 (état au 01.01.2016)
+du 21.05.2000 (état au 01.01.2017)
 
 Le Grand Conseil du canton de Berne,
 en application de l'article 103, 1 er alinéa et de l'article 113, 1 er et 2e alinéas de la
@@ -3102,7 +3102,7 @@ Anciens alinéas 2 et 3
 Art. 90 *
 Charges justifiées par l'usage commercial
 1
-1 Les charges justifiées par l’usage commercial comprennent également *
+Les charges justifiées par l’usage commercial comprennent également *
 a
 
 les impôts fédéraux, cantonaux et communaux, mais non les amendes
@@ -6490,37 +6490,41 @@ Art. 229
 Prescription
 1
 La poursuite pénale se prescrit:
-a
+a*
+b*
 
-en cas de violation des obligations en procédure par deux ans et en cas
-de tentative de soustraction d'impôt par quatre ans à compter de la clôture
-définitive de la procédure au cours de laquelle la violation des obligations
-en procédure ou la tentative de soustraction a été commise;
+en cas de violation des obligations de procédure, par trois ans à compter
+de la clôture définitive de la procédure au cours de laquelle la violation
+des obligations de procédure a été commise;
+en cas de tentative de soustraction d’impôt, par six ans à compter de la
+clôture définitive de la procédure au cours de laquelle la tentative de
+soustraction a été commise;
 
 113
 
 661.11
 
-b
+c*
 
-en cas de soustraction d'impôt consommée, par dix ans à compter de la
-fin de la période fiscale pour laquelle la taxation n'a pas été effectuée ou
-l'a été de façon incomplète, ou pour laquelle l'impôt à la source n'a pas
-été perçu conformément à la loi, ou par dix ans à compter de la fin de
-l'année civile au cours de laquelle une restitution d'impôt illégale ou une
-remise d'impôt injustifiée a été obtenue, ou des biens ont été dissimulés
-ou distraits dans la procédure d'inventaire;
-c
-en cas de délit fiscal, par dix ans, à compter du jour où le délinquant ou la
-délinquante a exercé son activité coupable.
+en cas de soustraction d’impôt consommée,
+1. * par dix ans ans à compter de la fin de la période fiscale pour laquelle
+la taxation n’a pas été effectuée ou l’a été de façon incomplète, ou
+pour laquelle l’impôt à la source n’a pas été perçu conformément à la
+loi;
+2. * par dix ans à compter de la fin de l’année civile au cours de laquelle
+une restitution d’impôt illicite ou une remise d’impôt injustifiée a été
+obtenue, ou des biens successoraux ont été dissimulés ou distraits
+dans la procédure d’inventaire;
+d * en cas de délit fiscal, par quinze ans à compter du jour où le délinquant
+ou la délinquante a commis son dernier acte délictueux.
 2
-La prescription est interrompue par tout acte de procédure tendant à la
-poursuite de la personne contribuable ou de l'une des personnes visées à
-l'article 219. L'interruption est opposable à toutes ces personnes.
+La prescription de la poursuite pénale ne court plus dès que l’autorité
+cantonale compétente rend une décision ou un jugement en première
+instance. *
 3
 
-Un nouveau délai commence à courir à chaque interruption; la prescription ne
-peut toutefois être prolongée de plus de la moitié de sa durée initiale.
+…*
+
 4
 
 Les prétentions au paiement des amendes et des frais se prescrivent par dix
@@ -9382,6 +9386,9 @@ modifié
 
 661.11
 Décision
+
+146
+
 26.03.2013
 26.03.2013
 26.03.2013
@@ -9389,6 +9396,35 @@ Décision
 26.03.2013
 26.03.2013
 26.03.2013
+26.03.2013
+26.03.2013
+26.03.2013
+26.03.2013
+26.03.2013
+26.03.2013
+26.03.2013
+
+Entrée en
+vigueur
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+26.03.2013
+
+01.01.2017
+
 26.03.2013
 26.03.2013
 26.03.2013
@@ -9416,34 +9452,14 @@ Décision
 09.09.2015
 09.09.2015
 09.09.2015
-09.09.2015
-09.09.2015
-09.09.2015
-09.09.2015
-09.09.2015
 
-146
-Entrée en
-vigueur
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2014
 01.01.2014
 01.01.2014
 01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -9481,6 +9497,16 @@ Art. 159 al. 2
 Art. 172 al. 1, d
 Art. 172 al. 2
 Art. 186 al. 1, e
+Art. 229 al. 1, a
+Art. 229 al. 1, b
+Art. 229 al. 1, c
+Art. 229 al. 1, c,
+1.
+Art. 229 al. 1, c,
+2.
+Art. 229 al. 1, d
+Art. 229 al. 2
+Art. 229 al. 3
 Art. 259 al. 4, b
 Titre T5
 Art. T5-1
@@ -9505,11 +9531,6 @@ Art. 90 al. 1, e
 Art. 100 al. 2
 Art. 124 al. 1
 Art. 164 al. 2
-Art. 164 al. 3
-Art. 164 al. 4
-Art. 164 al. 5
-Art. 164 al. 6
-Art. 241 al. 1, b
 
 modifié
 modifié
@@ -9522,34 +9543,9 @@ modifié
 modifié
 modifié
 modifié
-introduit
-introduit
-abrogé
-introduit
-modifié
-modifié
-modifié
-abrogé
-abrogé
-introduit
 modifié
 modifié
 introduit
-introduit
-introduit
-abrogé
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-modifié
 
 13-77
 13-77
@@ -9558,6 +9554,46 @@ modifié
 13-77
 13-77
 13-77
+13-77
+13-77
+13-77
+13-77
+13-77
+13-77
+13-77
+
+introduit
+
+13-77
+
+introduit
+modifié
+abrogé
+modifié
+introduit
+introduit
+abrogé
+introduit
+modifié
+modifié
+modifié
+abrogé
+abrogé
+introduit
+modifié
+modifié
+introduit
+introduit
+introduit
+abrogé
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+
 13-77
 13-77
 13-77
@@ -9585,15 +9621,73 @@ modifié
 16-012
 16-012
 16-012
-16-012
-16-012
-16-012
-16-012
-16-012
 
 147
+Décision
 
 661.11
+
+09.09.2015
+09.09.2015
+09.09.2015
+09.09.2015
+09.09.2015
+
+Entrée en
+vigueur
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2017
+
+09.09.2015
+
+01.01.2017
+
+09.09.2015
+
+01.01.2016
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 164 al. 3
+Art. 164 al. 4
+Art. 164 al. 5
+Art. 164 al. 6
+Art. 229 al. 1, c,
+1.
+Art. 229 al. 1, c,
+2.
+Art. 241 al. 1, b
+
+modifié
+introduit
+introduit
+introduit
+modifié
+
+16-012
+16-012
+16-012
+16-012
+16-012
+
+modifié
+
+16-012
+
+modifié
+
+16-012
+
+661.11
+
+148
 
 Tableau des modifications par disposition
 Elément
@@ -9816,9 +9910,9 @@ modifié
 16-012
 16-012
 
-661.11
+149
 
-148
+661.11
 
 Elément
 
@@ -10030,9 +10124,9 @@ modifié
 11-99
 12-43
 
-149
-
 661.11
+
+150
 
 Elément
 
@@ -10215,9 +10309,9 @@ modifié
 16-012
 10-113
 
-661.11
+151
 
-150
+661.11
 
 Elément
 
@@ -10454,9 +10548,9 @@ abrogé
 08-28
 02-69
 
-151
-
 661.11
+
+152
 
 Elément
 
@@ -10693,58 +10787,17 @@ modifié
 08-28
 13-77
 
-661.11
+153
 
-152
+661.11
 
 Elément
 
 Décision
 
-Art. 172 al. 2
-Art. 173
-Art. 176 al. 1
-Art. 176 al. 3
-Art. 178 al. 3
-Art. 178 al. 3, e
-Art. 186 al. 1, c
-Art. 186 al. 1, e
-Art. 186 al. 3
-Art. 186a
-Art. 206
-Art. 208 al. 1
-Art. 208a
-Art. 212 al. 4
-Art. 214 al. 3
-Art. 214 al. 4
-Art. 214 al. 6
-Art. 215 al. 1, g
-Art. 217 al. 3
-Art. 217 al. 4
-Art. 219 al. 3
-Art. 220 al. 1, a
-Art. 220 al. 4
-Art. 221 al. 3
-Art. 222a
-Art. 223 al. 1
-Art. 223 al. 3
-Art. 224 al. 1
-Art. 224 al. 3
-Art. 225
-Art. 226 al. 1
-Art. 227
-Art. 227 al. 3
-Art. 227 al. 4
-Art. 228
-Art. 233 al. 3
-Art. 233 al. 4
-Art. 233 al. 5
-Art. 233 al. 6
-Art. 235
-Art. 237 al. 1
-Art. 237 al. 3
-Art. 239 al. 5
-Art. 240 al. 3, a
+Modification
+
+Référence ROB
 
 26.03.2013
 24.02.2008
@@ -10781,15 +10834,10 @@ Art. 240 al. 3, a
 23.03.2010
 23.03.2010
 24.02.2008
-24.02.2008
-24.02.2008
-23.03.2010
-23.03.2010
-23.03.2010
-23.03.2010
-24.02.2008
-24.02.2008
-24.02.2008
+26.03.2013
+26.03.2013
+26.03.2013
+26.03.2013
 
 Entrée en
 vigueur
@@ -10828,19 +10876,55 @@ vigueur
 01.01.2011
 01.01.2011
 01.01.2008
-01.01.2008
-01.01.2008
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2008
-01.01.2008
-01.01.2008
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
-Modification
-
-Référence ROB
+Art. 172 al. 2
+Art. 173
+Art. 176 al. 1
+Art. 176 al. 3
+Art. 178 al. 3
+Art. 178 al. 3, e
+Art. 186 al. 1, c
+Art. 186 al. 1, e
+Art. 186 al. 3
+Art. 186a
+Art. 206
+Art. 208 al. 1
+Art. 208a
+Art. 212 al. 4
+Art. 214 al. 3
+Art. 214 al. 4
+Art. 214 al. 6
+Art. 215 al. 1, g
+Art. 217 al. 3
+Art. 217 al. 4
+Art. 219 al. 3
+Art. 220 al. 1, a
+Art. 220 al. 4
+Art. 221 al. 3
+Art. 222a
+Art. 223 al. 1
+Art. 223 al. 3
+Art. 224 al. 1
+Art. 224 al. 3
+Art. 225
+Art. 226 al. 1
+Art. 227
+Art. 227 al. 3
+Art. 227 al. 4
+Art. 228
+Art. 229 al. 1, a
+Art. 229 al. 1, b
+Art. 229 al. 1, c
+Art. 229 al. 1, c,
+1.
+Art. 229 al. 1, c,
+1.
+Art. 229 al. 1, c,
+2.
 
 modifié
 modifié
@@ -10877,15 +10961,10 @@ titre modifié
 modifié
 modifié
 abrogé
-introduit
-introduit
 modifié
-introduit
 modifié
 modifié
 introduit
-introduit
-modifié
 
 13-77
 08-28
@@ -10922,24 +11001,59 @@ modifié
 10-113
 10-113
 08-28
-08-28
-08-28
-10-113
-10-113
-10-113
-10-113
-08-28
-08-28
-08-28
+13-77
+13-77
+13-77
+13-77
 
-153
+09.09.2015
+
+01.01.2017
+
+modifié
+
+16-012
+
+26.03.2013
+
+01.01.2017
+
+introduit
+
+13-77
 
 661.11
+
+154
 
 Elément
 
 Décision
 
+Modification
+
+Référence ROB
+
+09.09.2015
+
+Entrée en
+vigueur
+01.01.2017
+
+Art. 229 al. 1, c,
+2.
+Art. 229 al. 1, d
+Art. 229 al. 2
+Art. 229 al. 3
+Art. 233 al. 3
+Art. 233 al. 4
+Art. 233 al. 5
+Art. 233 al. 6
+Art. 235
+Art. 237 al. 1
+Art. 237 al. 3
+Art. 239 al. 5
+Art. 240 al. 3, a
 Art. 240 al. 5
 Art. 240 al. 7
 Art. 240a
@@ -10970,17 +11084,23 @@ Art. 265
 Art. 270
 Art. 288
 Titre T1
-Art. T1-1
-Titre T2
-Art. T2-1
-Titre T3
-Art. T3-1
-Titre T4
-Art. T4-1
-Art. T4-2
-Titre T5
-Art. T5-1
 
+modifié
+
+16-012
+
+26.03.2013
+26.03.2013
+26.03.2013
+24.02.2008
+24.02.2008
+23.03.2010
+23.03.2010
+23.03.2010
+23.03.2010
+24.02.2008
+24.02.2008
+24.02.2008
 24.02.2008
 24.02.2008
 23.03.2010
@@ -11011,19 +11131,19 @@ Art. T5-1
 16.06.2011
 23.03.2010
 23.11.2004
-23.11.2004
-24.02.2008
-24.02.2008
-23.03.2010
-23.03.2010
-23.09.2012
-23.09.2012
-23.09.2012
-26.03.2013
-26.03.2013
 
-Entrée en
-vigueur
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2008
+01.01.2008
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2008
+01.01.2008
+01.01.2008
 01.01.2008
 01.01.2008
 01.01.2011
@@ -11054,21 +11174,19 @@ vigueur
 01.01.2012
 01.01.2011
 01.01.2005
-01.01.2005
-01.01.2008
-01.01.2008
-01.01.2011
-01.01.2011
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2014
-01.01.2014
 
-Modification
-
-Référence ROB
-
+introduit
+modifié
+abrogé
+introduit
+introduit
+modifié
+introduit
+modifié
+modifié
+introduit
+introduit
+modifié
 modifié
 introduit
 introduit
@@ -11099,17 +11217,19 @@ abrogé
 modifié
 modifié
 introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
 
+13-77
+13-77
+13-77
+08-28
+08-28
+10-113
+10-113
+10-113
+10-113
+08-28
+08-28
+08-28
 08-28
 08-28
 10-113
@@ -11140,6 +11260,65 @@ introduit
 11-116
 10-113
 05-27
+
+155
+
+661.11
+
+Elément
+
+Décision
+
+Art. T1-1
+Titre T2
+Art. T2-1
+Titre T3
+Art. T3-1
+Titre T4
+Art. T4-1
+Art. T4-2
+Titre T5
+Art. T5-1
+
+23.11.2004
+24.02.2008
+24.02.2008
+23.03.2010
+23.03.2010
+23.09.2012
+23.09.2012
+23.09.2012
+26.03.2013
+26.03.2013
+
+Entrée en
+vigueur
+01.01.2005
+01.01.2008
+01.01.2008
+01.01.2011
+01.01.2011
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2014
+01.01.2014
+
+Modification
+
+Référence ROB
+
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+
 05-27
 08-28
 08-28
