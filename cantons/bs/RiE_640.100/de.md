@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 640.100"
 title: "Steuerordnung der Gemeinde Riehen"
 lang: "de"
-version: "2016-01-18"
-source: "https://www.lexfind.ch/tolv/21101/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/21103/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4815"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ RiE 640.100
 Steuerordnung
 
 Steuerordnung der Gemeinde Riehen 1)
-Vom 26. März 2003 (Stand 18. Januar 2016)
+Vom 26. März 2003 (Stand 1. Januar 2017)
 Der Einwohnerrat Riehen,
 beschliesst auf Antrag des Gemeinderats und gestützt auf § 2 Abs. 1
 und 2 des Gesetzes über die direkten Steuern (Steuergesetz) vom 12.
@@ -520,11 +520,11 @@ Riehen: Einwohnergemeinde
 
 4. Fussnote zu § 23, Vergütungs- und Belastungszinssatz
 § 23: Der Vergütungs- und Verzugszinssatz ist wie folgt festgelegt worden:
-– für 2014 auf 1,5 % Vergütungszins, auf 4 % Belastungszins (GB vom 10.
-12. 2013, KtBl 2013 II 2113);
 – für 2015 auf 1,5 % Vergütungszins, auf 4,0 % Belastungszins (GB vom
 16. 12. 2014, KtBl 2014 II 2276);
 – für 2016 auf 1,25 % Vergütungszins, auf 4,0 % Belastungszins (GB vom
-8. 12. 2015, KtBl 2015 II 2390).
+8. 12. 2015, KtBl 2015 II 2390);
+– für 2017 auf 1,25 % Vergütungszins, auf 4,0 % Belastungszins (GB vom
+29. 11. 2016, KtBl 2016 II 2285).
 
 2
