@@ -3,16 +3,16 @@ jurisdiction: "GR"
 number: "210.300"
 title: "Notariatsgesetz"
 lang: "rm"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/49206/rm"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/49216/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9281"
 format: "pdf"
 ---
 
 210.300
 
-Lescha davart il notariat
-dals 18-10-2004 (versiun dals 01-01-2016)
+Lescha davart il notariat * (LNot)
+dals 18-10-2004 (versiun dals 01-01-2017)
 
 Il cussegl grond dal chantun Grischun,
 sa basond sin l'art. 31 da la constituziun chantunala1),
@@ -103,8 +103,8 @@ ed in'administratura u in administratur dal register funsil patentà;
 b)
 trais titularas u titulars da l'attest grischun da qualificaziun per persunas da
 notariat;
-c)
-ina commembra u in commember d'ina dretgira chantunala.
+c) * ina commembra u in commember da la dretgira chantunala u da la dretgira
+administrativa.
 
 2
 
@@ -855,8 +855,8 @@ vegl è pli favuraivel per las persunas pertutgadas.
 
 Las midadas dal dretg vertent na vegnan betg inditgadas.
 Il termin da referendum è scadì ils 26 da schaner 2005. Entaifer quest termin n'èn vegnids
-inoltrads nagins referendums. Messa en vigur retroactivamain cun CR dal 1. da favrer 2005
-per il 1. da schaner 2005.
+inoltrads nagins referendums. Messa en vigur cun CR dals 26 d'avrigl 2005 per il 1. da matg
+2005.
 
 15
 
@@ -899,6 +899,8 @@ Conclus
 13-01-2015
 13-01-2015
 13-01-2015
+02-02-2016
+02-02-2016
 
 16
 
@@ -938,6 +940,8 @@ Entrada en vigur
 01-01-2016
 01-01-2016
 01-01-2016
+01-01-2017
+01-01-2017
 
 Element
 relasch
@@ -975,6 +979,8 @@ Art. 43 al. 1, 2.
 Art. 43 al. 3
 Art. 48 al. 1
 Art. 51a
+titel dal relasch
+Art. 4 al. 2, c)
 
 Modificaziun
 emprima versiun
@@ -1012,6 +1018,8 @@ midada
 midada
 midada
 integraziun
+midada
+midada
 
 Publicaziun en la CUL
 2006, 3312
@@ -1045,12 +1053,15 @@ Publicaziun en la CUL
 2015-006
 2015-006
 2015-006
+2016-001
+2016-001
 
 210.300
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+titel dal relasch
 Art. 1 al. 1
 Art. 1 al. 1, b)
 Art. 1 al. 2
@@ -1059,6 +1070,7 @@ Art. 2 al. 3
 Art. 3 al. 2
 Art. 4 al. 2
 Art. 4 al. 2, a)
+Art. 4 al. 2, c)
 Art. 8 al. 1, a)
 Art. 9
 Titel 3.
@@ -1088,6 +1100,7 @@ Art. 51a
 
 Conclus
 18-10-2004
+02-02-2016
 13-01-2015
 13-01-2015
 13-01-2015
@@ -1096,6 +1109,7 @@ Conclus
 13-01-2015
 13-01-2015
 13-01-2015
+02-02-2016
 13-01-2015
 31-08-2006
 13-01-2015
@@ -1125,6 +1139,7 @@ Conclus
 
 Entrada en vigur
 01-01-2005
+01-01-2017
 01-01-2016
 01-01-2016
 01-01-2016
@@ -1133,6 +1148,7 @@ Entrada en vigur
 01-01-2016
 01-01-2016
 01-01-2016
+01-01-2017
 01-01-2016
 01-01-2007
 01-01-2016
@@ -1171,6 +1187,8 @@ midada
 midada
 midada
 midada
+midada
+midada
 revisiun totala
 midada
 midada dal titel
@@ -1198,6 +1216,7 @@ midada
 integraziun
 
 Publicaziun en la CUL
+2016-001
 2015-006
 2015-006
 2015-006
@@ -1206,6 +1225,7 @@ Publicaziun en la CUL
 2015-006
 2015-006
 2015-006
+2016-001
 2015-006
 2006, 3312
 2015-006
