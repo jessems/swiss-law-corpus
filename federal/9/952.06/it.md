@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/883"
 title: "Ordinanza del 30 novembre 2012 sulla liquidità delle banche e delle società di intermediazione mobiliare (Ordinanza sulla liquidità, OLiq)"
 short: "OLiq"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/883/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-883-20150101-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/883/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-883-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla liquidità delle banche
 952.06
 
 (Ordinanza sulla liquidità, OLiq)
-del 30 novembre 2012 (Stato 1° gennaio 2015)
+del 30 novembre 2012 (Stato 1° gennaio 2017)
 
 Il Consiglio federale svizzero,
 visti gli articoli 4 capoverso 2, 10 capoverso 4 lettera a e 56 della legge
@@ -52,10 +52,7 @@ Rilevamento dei dati
 1 La FINMA può esigere che le banche presentino un rapporto sulla liquidità con-
 
 formemente alle prescrizioni del Comitato di Basilea per la vigilanza bancaria3.
-2 Essa è segnatamente autorizzata a rilevare dati ai fini del computo della quota
 
-strutturale di liquidità (Net Stable Funding Ratio, NSFR) e, se necessario, di ulteriori
-indicatori a livello di gruppo finanziario e di singolo istituto.4
 RU 2012 7251
 1
 RS 952.0
@@ -70,9 +67,14 @@ misurazione, la regolamentazione e il monitoraggio del rischio di liquidità, di
 1
 
 952.06
-Art. 45
 
 Banche e casse di risparmio
+
+2 Essa è segnatamente autorizzata a rilevare dati ai fini del computo della quota
+
+strutturale di liquidità (Net Stable Funding Ratio, NSFR) e, se necessario, di ulteriori
+indicatori a livello di gruppo finanziario e di singolo istituto.4
+Art. 45
 
 Compiti della società di audit
 
@@ -115,9 +117,6 @@ deflussi di fondi nelle posizioni di bilancio e fuori bilancio.6
 2 Esse individuano, gestiscono e sorvegliano i rischi di liquidità nonché il fabbiso-
 
 gno di finanziamento del gruppo finanziario e di tutte le entità giuridiche, i settori di
-attività e le valute rilevanti per il rischio di liquidità, considerando le restrizioni
-legali, regolamentari e operative al trasferimento di liquidità.
-
 4
 5
 6
@@ -135,6 +134,8 @@ Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 201
 
 O sulla liquidità
 
+attività e le valute rilevanti per il rischio di liquidità, considerando le restrizioni
+legali, regolamentari e operative al trasferimento di liquidità.
 3 Esse individuano, gestiscono e sorvegliano i rischi di liquidità infragiornalieri. I
 
 rischi di liquidità incorsi non devono pregiudicare né gli obblighi né i sistemi di
@@ -190,9 +191,6 @@ Piano d’emergenza
 
 caso di mancanza di liquidità. Esse stabiliscono in forma adeguata nelle direttive
 interne e nelle istruzioni le competenze, i mezzi di comunicazione e le misure necessarie.
-2 L’elaborazione del piano d’emergenza deve tenere conto in particolare degli sce-
-
-nari di stress di cui all’articolo 9 capoverso 1 nonché dei risultati degli stress test.
 
 7
 
@@ -202,9 +200,13 @@ Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 201
 3
 
 952.06
-Art. 11
 
 Banche e casse di risparmio
+
+2 L’elaborazione del piano d’emergenza deve tenere conto in particolare degli sce-
+
+nari di stress di cui all’articolo 9 capoverso 1 nonché dei risultati degli stress test.
+Art. 11
 
 Compiti della società di audit
 
@@ -254,6 +256,11 @@ all’articolo 13 risulta almeno pari a 1.
 2 Il requisito LCR deve essere adempito separatamente a livello di gruppo finanzia-
 
 rio e di singolo istituto per quanto riguarda:
+
+8
+
+4
+
 a.
 
 la totalità delle posizioni elencate negli articoli 15a, 15b e 16 in tutte le
@@ -263,18 +270,14 @@ b.
 
 la totalità delle posizioni elencate negli articoli 15a, 15b e 16 in franchi svizzeri tenendo in considerazione l’articolo 17.
 
-3 La FINMA stabilisce:
-
-8
-
-4
-
-Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015
-(RU 2014 2321).
+Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015, art. 17e cpv.
+2 e 3 in vigore dal 1° gen. 2017 (RU 2014 2321).
 
 952.06
 
 O sulla liquidità
+
+3 La FINMA stabilisce:
 
 a.
 
@@ -330,6 +333,8 @@ che soddisfano gli altri requisiti conformemente all’articolo 15d.
 
 2 Possono essere considerate HQLA:
 
+9
+
 a.
 
 le attività liquide di elevata qualità ai sensi dell’articolo 15a (categoria 1);
@@ -339,14 +344,6 @@ b.
 le attività liquide di elevata qualità ai sensi dell’articolo 15b (categorie 2a
 e 2b).
 
-Art. 15a
-
-HQLA: Attivi della categoria 1
-
-1 Gli attivi della categoria 1 comprendono i seguenti valori patrimoniali:
-
-9
-
 RS 952.03
 
 5
@@ -354,6 +351,12 @@ RS 952.03
 952.06
 
 Banche e casse di risparmio
+
+Art. 15a
+
+HQLA: Attivi della categoria 1
+
+1 Gli attivi della categoria 1 comprendono i seguenti valori patrimoniali:
 
 a.
 
@@ -413,10 +416,6 @@ in caso di crediti garantiti, sussiste la garanzia esplicita, irrevocabile e
 incondizionata di un Governo centrale o di un ente territoriale subordinato
 oppure la responsabilità solidale di più enti territoriali;
 
-c.
-
-non rappresentano un impegno di un istituto finanziario ai sensi dell’allegato 1 o di una società correlata a un istituto finanziario. Costituiscono
-un’eccezione i prestiti di istituti finanziari istituiti da un Governo centrale o
 Comitato di Basilea per la vigilanza bancaria - Basilea II: International Convergence of
 Capital Measurement and Capital Standards A Revised Framework Comprehensive
 Version; consultabile al sito: www.bis.org > Monetary & financial stability > Basel
@@ -427,9 +426,14 @@ Committee on Banking Supervision > Basel III > Related Information Basel II – 
 
 O sulla liquidità
 
+c.
+
+non rappresentano un impegno di un istituto finanziario ai sensi dell’allegato 1 o di una società correlata a un istituto finanziario. Costituiscono
+un’eccezione i prestiti di istituti finanziari istituiti da un Governo centrale o
 dal Governo di un ente territoriale di diritto pubblico subordinato, allo scopo
 di assegnare prestiti con finalità di incentivazione su mandato statale, su
 base non concorrenziale e senza scopo di lucro.
+
 3 Gli attivi della categoria 1 sono calcolati al valore attuale di mercato.
 
 Art. 15b
@@ -464,8 +468,8 @@ correlato ai sensi dell’allegato 1. Possono essere conteggiati anche i prestit
 ipotecari emessi dalle centrali di emissione di obbligazioni fondiarie conformemente alla legge del 25 giugno 193011 sulle obbligazioni fondiarie.
 
 2 I titoli negoziabili di cui al capoverso 1 lettere a e abis possono rientrare nella
-categoria 2a solo se soddisfano le seguenti condizioni:
 
+categoria 2a solo se soddisfano le seguenti condizioni:
 a.
 
 presentano una ponderazione del rischio del 20 per cento al massimo conformemente al paragrafo 53 del metodo standard secondo Basilea II;
@@ -481,16 +485,10 @@ non concorrenziale e senza scopo di lucro.
 3 I prestiti di imprese di cui al capoverso 1 lettera b e i titoli di credito coperti con-
 
 formemente al capoverso 1 lettera c possono rientrare nella categoria 2a se:
-a.
 
 11
-12
 
-dispongono di almeno una valutazione a lungo termine corrispondente alla
-classe di rating 1 o 2 conformemente all’allegato 2 dell’ordinanza del
-1° giugno 201212 sui fondi propri, oppure, in sua mancanza, hanno ottenuto
 RS 211.423.4
-RS 952.03
 
 7
 
@@ -498,8 +496,14 @@ RS 952.03
 
 Banche e casse di risparmio
 
+a.
+
+dispongono di almeno una valutazione a lungo termine corrispondente alla
+classe di rating 1 o 2 conformemente all’allegato 2 dell’ordinanza del
+1° giugno 201212 sui fondi propri, oppure, in sua mancanza, hanno ottenuto
 una valutazione a corto termine equiparabile da parte di un’agenzia di rating
 riconosciuta dalla FINMA;
+
 b.
 
 non dispongono di una valutazione ai sensi della lettera a, ma la loro probabilità di inadempienza valutata internamente corrisponde a una valutazione
@@ -564,17 +568,21 @@ svolgere le operazioni di finanziamento garantite che:
 3. hanno una durata di al massimo 30 giorni di calendario.
 
 3 I limiti massimi vanno rispettati a livello di gruppo finanziario e di singolo istituto.
-4 La FINMA definisce le modalità di computo dei limiti massimi.
-5 Gli attivi delle categorie 1 e 2 che rappresentano titoli, prestiti o titoli di credito
 
-emessi all’estero possono essere conteggiati nel volume di HQLA solo se:
+12
 
 8
+
+RS 952.03
 
 952.06
 
 O sulla liquidità
 
+4 La FINMA definisce le modalità di computo dei limiti massimi.
+5 Gli attivi delle categorie 1 e 2 che rappresentano titoli, prestiti o titoli di credito
+
+emessi all’estero possono essere conteggiati nel volume di HQLA solo se:
 a.
 
 sono riconosciuti quali HQLA dalla competente autorità estera di vigilanza;
@@ -637,6 +645,13 @@ comprende sia il prestito di attivi non coperto sia la vendita di attivi non cop
 5 Per le operazioni effettuate con la BNS che prevedono contrattualmente la possibi-
 
 lità di disdetta, il termine di disdetta è determinante per calcolare la durata residua.
+
+9
+
+952.06
+
+Banche e casse di risparmio
+
 Art. 16
 
 Deflusso netto di fondi
@@ -645,12 +660,6 @@ Deflusso netto di fondi
 
 nell’orizzonte temporale di 30 giorni conformemente allo scenario di stress dai
 deflussi complessivi prospettati per lo stesso periodo.
-9
-
-952.06
-
-Banche e casse di risparmio
-
 2 Nel computo gli afflussi di fondi prospettati possono essere presi in considerazione
 
 per un importo massimo pari al 75 per cento dei deflussi di fondi prospettati.
@@ -708,15 +717,15 @@ rilevante.
 2 Ai fini del computo del requisito LCR, i limiti massimi del 15 e del 40 per cento
 
 previsti nell’articolo 15c capoverso 1 lettere b e c devono essere rispettati per ogni
-valuta estera rilevante. Il limite massimo del 75 per cento per gli afflussi di fondi di
-cui all’articolo 16 capoverso 2 non si applica.
-3 La FINMA disciplina:
-
 10
 
 952.06
 
 O sulla liquidità
+
+valuta estera rilevante. Il limite massimo del 75 per cento per gli afflussi di fondi di
+cui all’articolo 16 capoverso 2 non si applica.
+3 La FINMA disciplina:
 
 a.
 
@@ -773,18 +782,19 @@ l’adempimento del requisito LCR.
 
 liquidità, le banche si fondano sulla chiusura allestita conformemente alle norme in
 materia di rendiconto.
-3 Le banche senza rilevanza sistemica inoltrano mensilmente la documentazione
 
-sulla liquidità alla BNS, al più tardi entro il giorno 20 del mese seguente.
-4 Le banche di rilevanza sistemica inoltrano mensilmente la documentazione sulla
-
-liquidità alla BNS, al più tardi entro il giorno 15 del mese seguente.
 11
 
 952.06
 
 Banche e casse di risparmio
 
+3 Le banche senza rilevanza sistemica inoltrano mensilmente la documentazione
+
+sulla liquidità alla BNS, al più tardi entro il giorno 20 del mese seguente.
+4 Le banche di rilevanza sistemica inoltrano mensilmente la documentazione sulla
+
+liquidità alla BNS, al più tardi entro il giorno 15 del mese seguente.
 5 La data di riferimento è l’ultimo giorno del mese.
 6 Se una banca lo richiede, in casi motivati la FINMA può stabilire una frequenza
 
@@ -817,7 +827,13 @@ Pubblicazione
 1 Le banche informano regolarmente e in modo adeguato il pubblico in merito al
 
 loro requisito LCR.
-2 e 3 ...13
+2 Le banche di rilevanza sistemica sono tenute a indicare il requisito LCR sotto
+
+forma di media giornaliera degli ultimi 90 giorni. Se sussiste solo un obbligo di
+pubblicazione semestrale, vanno utilizzati i dati giornalieri degli ultimi 180 giorni.
+3 La FINMA può assoggettare ulteriori banche all’obbligo di indicare il requisito
+
+LCR sotto forma di media giornaliera se lo ritiene adeguato dal profilo della valutazione del rischio o del bisogno d’informazione del pubblico.
 4 La FINMA disciplina i particolari della pubblicazione. In particolare definisce
 
 quali informazioni supplementari e rilevanti per il requisito LCR vanno pubblicate.
@@ -827,29 +843,21 @@ Società di audit
 
 La società di audit è tenuta a confermare l’esattezza dei dati comunicati nella documentazione sulla liquidità e il rispetto del requisito LCR conformemente alle prescrizioni previste dal sistema di verifica.
 
-Sezione 3: Esigenze quantitative per depositi privilegiati
-Art. 1814
-1 Le banche comunicano alla FINMA, nell’ambito delle procedure generali di noti-
-
-fica, la somma di:
-
-13
-14
-
 12
-
-Entrano in vigore il 1° gen. 2017.
-Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015
-(RU 2014 2321).
 
 952.06
 
 O sulla liquidità
 
+Sezione 3: Esigenze quantitative per depositi privilegiati
+Art. 1813
+1 Le banche comunicano alla FINMA, nell’ambito delle procedure generali di noti-
+
+fica, la somma di:
 a.
 
 depositi iscritti alla chiusura dell’esercizio nelle poste di bilancio di cui
-all’allegato 1 numeri 2.3 e 2.7 dell’ordinanza del 30 aprile 201415 sulle banche;
+all’allegato 1 numeri 2.3 e 2.7 dell’ordinanza del 30 aprile 201414 sulle banche;
 
 b.
 
@@ -885,16 +893,14 @@ Scopo
 obblighi di pagamento anche in una situazione eccezionalmente difficile.
 2 Oltre alle esigenze applicabili a tutte le banche, esse devono soddisfare le partico-
 
-lari esigenze quantitative in materia di liquidità conformemente al presente capitolo.16
-Art. 20
+lari esigenze quantitative in materia di liquidità conformemente al presente capitolo.15
 
-Cerchia di consolidamento
-
-Le banche di rilevanza sistemica soddisfano le esigenze a livello di gruppo finanziario e di singolo istituto comprese tutte le succursali.
-
+13
+14
 15
-16
 
+Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015
+(RU 2014 2321).
 RS 952.02
 Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015
 (RU 2014 2321).
@@ -902,8 +908,13 @@ Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 201
 13
 
 952.06
+Art. 20
 
 Banche e casse di risparmio
+
+Cerchia di consolidamento
+
+Le banche di rilevanza sistemica soddisfano le esigenze a livello di gruppo finanziario e di singolo istituto comprese tutte le succursali.
 
 Sezione 2: Esigenze quantitative
 Art. 21
@@ -969,18 +980,17 @@ Afflussi e deflussi di liquidità
 1 In uno scenario di stress gli afflussi di liquidità vengono calcolati moltiplicando
 
 diverse categorie di crediti di bilancio per i rispettivi tassi di afflusso. Non devono
-essere calcolati come afflussi di liquidità i titoli che confluiscono nel portafoglio
-titoli del cuscinetto di liquidità conformemente all’articolo 25.
-2 I deflussi di liquidità vengono calcolati moltiplicando diverse categorie di impegni
-
-di bilancio o fuori bilancio per i rispettivi tassi di prelievo.
-
 14
 
 952.06
 
 O sulla liquidità
 
+essere calcolati come afflussi di liquidità i titoli che confluiscono nel portafoglio
+titoli del cuscinetto di liquidità conformemente all’articolo 25.
+2 I deflussi di liquidità vengono calcolati moltiplicando diverse categorie di impegni
+
+di bilancio o fuori bilancio per i rispettivi tassi di prelievo.
 3 La FINMA stabilisce la classificazione dei crediti e degli impegni nonché i tassi
 
 minimi di prelievo e i tassi massimi di afflusso.
@@ -1050,7 +1060,6 @@ titoli della parte primaria.
 7 In un orizzonte temporale di 30 giorni tale liquidità deve essere composta per
 
 almeno il 50 per cento da titoli della parte primaria.
-
 15
 
 952.06
@@ -1147,8 +1156,8 @@ Disposizioni transitorie
 esigere da tutte le banche il relativo rendiconto.
 2 Il periodo di osservazione termina conformemente alle indicazioni del Comitato di
 
-Basilea17, al più tardi tuttavia con l’introduzione dell’indicatore NSFR.18
-Art. 31a19
+Basilea16, al più tardi tuttavia con l’introduzione dell’indicatore NSFR.17
+Art. 31a18
 
 Disposizioni transitorie della modifica del 25 giugno 2014
 
@@ -1180,12 +1189,12 @@ Art. 32
 
 Modifica del diritto vigente
 
-...20
-17
+...19
+16
 
+17
 18
 19
-20
 
 Comitato di Basilea per la vigilanza bancaria - Basilea III: The Liquidity Coverage Ratio
 and liquidity risk monitoring tools; consultabile al sito: www.bis.org > Monetary &
@@ -1220,7 +1229,7 @@ sivo alla loro approvazione da parte dell’Assemblea federale.
 
 O sulla liquidità
 
-Allegato 121
+Allegato 120
 (art. 15a cpv. 2 lett. c e 15b cpv. 2 lett. b)
 
 Istituto finanziario
@@ -1263,7 +1272,7 @@ sono consolidati fornitori di prestazioni di servizi conformemente alla lettera 
 C. Non sono considerate quale istituto finanziario le filiali di istituti non finanziari
 che non dispongono dell’autorizzazione di esercitare come banca e che forniscono
 una o più delle attività sopracitate esclusivamente a società di gruppo.
-21
+20
 
 Introdotto dal n. II dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2321).
 
@@ -1273,7 +1282,7 @@ Introdotto dal n. II dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 
 
 Banche e casse di risparmio
 
-Allegato 222
+Allegato 221
 (art. 16 cpv. 3)
 
 Deflussi di fondi e tassi di deflusso
@@ -1339,7 +1348,7 @@ da membri di un gruppo finanziario
 2.4 Depositi di istituti non finanziari, Governi centrali, banche centrali, enti territoriali subordinati e altri enti di
 diritto pubblico e banche multilaterali di sviluppo, se:
 
-22
+21
 
 20
 
@@ -1806,7 +1815,7 @@ istituto)
 
 O sulla liquidità
 
-Allegato 323
+Allegato 322
 (art. 16 cpv. 5)
 
 Afflussi di fondi e tassi di afflusso
@@ -1879,7 +1888,7 @@ Altri afflussi, suddivisi secondo la controparte
 
 5.1 Crediti nei confronti di clienti privati e piccole imprese
 
-23
+22
 
 50
 
