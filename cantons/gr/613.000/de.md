@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "613.000"
 title: "Polizeigesetz des Kantons Graubünden"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/43999/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/44000/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8176"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 613.000
 
 Polizeigesetz des Kantons Graubünden (PolG)
-Vom 20. Oktober 2004 (Stand 1. Januar 2013)
+Vom 20. Oktober 2004 (Stand 1. Januar 2017)
 
 Der Grosse Rat des Kantons Graubünden,
 gestützt auf Art. 79 der Kantonsverfassung1),
@@ -274,19 +274,19 @@ Art. 16 *
 Eingreifen bei häuslicher Gewalt
 1
 Die Kantonspolizei kann die sofortige Ausweisung gemäss Artikel 28b Absatz 4
-ZGB für längstens zehn Tage verfügen. Die Verfügung ist mit einer Rechtsmittelbelehrung zu versehen und:
+ZGB für längstens zehn Tage verfügen. Die Verfügung ist mit einer Rechtsmittelbelehrung zu versehen und: *
 a)
 der ausgewiesenen Person und dem Opfer spätestens nach dem Einschreiten
 schriftlich abzugeben;
-b) * dem Bezirksgerichtspräsidium und, sofern Kinder betroffen sind, der Kindesschutzbehörde innert 24 Stunden zu übermitteln;
+b) * der Einzelrichterin oder dem Einzelrichter am Regionalgericht und, sofern
+Kinder betroffen sind, der Kindesschutzbehörde innert 24 Stunden zu übermitteln;
 c)
 der Beratungsstelle für Gewalt ausübende Personen mit allenfalls weiteren
 notwendigen Unterlagen zu übermitteln.
 2
 Die Verfügung der Kantonspolizei kann während der Ausweisung mit Beschwerde
-beim Bezirksgerichtspräsidium schriftlich angefochten werden. In der Beschwerde
-ist mit kurzer Begründung anzugeben, welche Punkte angefochten und welche
-Abänderungen beantragt werden. *
+bei der Einzelrichterin oder dem Einzelrichter am Regionalgericht schriftlich ange fochten werden. In der Beschwerde ist mit kurzer Begründung anzugeben, welche
+Punkte angefochten und welche Abänderungen beantragt werden. *
 3
 Die Kantonspolizei informiert:
 a)
@@ -318,14 +318,15 @@ Durchsuchen von Sachen
 Die Kantonspolizei kann Fahrzeuge und andere Sachen durchsuchen, wenn
 a)
 sie sich im Gewahrsam einer Person befinden, die gemäss Artikel 17 durchsucht werden darf;
-b)
-Verdacht besteht, dass sich in ihnen eine Person befindet, die widerrechtlich
-festgehalten wird oder die in Gewahrsam zu nehmen ist;
+
 6
 
 613.000
-c)
+b)
 
+Verdacht besteht, dass sich in ihnen eine Person befindet, die widerrechtlich
+festgehalten wird oder die in Gewahrsam zu nehmen ist;
+c)
 Verdacht besteht, dass sich in ihnen ein Gegenstand befindet, der sicherzustellen ist.
 2
 Die Massnahme wird wenn möglich in Gegenwart der Person durchgeführt, welche
@@ -398,8 +399,7 @@ Die Anwendung unmittelbaren Zwanges ist vorher anzudrohen, soweit es die Umstän
 Art. 24
 Fesselung
 1
-Die Kantonspolizei kann Personen, die sie gestützt auf das vorliegende Gesetz
-festhält, mit Fesseln sichern, wenn der Verdacht besteht, dass diese
+Die Kantonspolizei kann Personen, die sie gestützt auf das vorliegende Gesetz fest hält, mit Fesseln sichern, wenn der Verdacht besteht, dass diese
 a)
 Menschen angreifen, Widerstand leisten oder Sachen beschädigen werden;
 b)
@@ -601,8 +601,7 @@ im amtlichen Meldeschein für die polizeiliche Kontrolle der Beherbergten unrich
 Art. 36f *
 Grober Unfug
 1
-Wer eine andere Person aus Bosheit oder Mutwillen in grober Weise stört oder
-belästigt, ohne dass damit ein unter schwerere Strafe gestellter Tatbestand erfüllt ist,
+Wer eine andere Person aus Bosheit oder Mutwillen in grober Weise stört oder belästigt, ohne dass damit ein unter schwerere Strafe gestellter Tatbestand erfüllt ist,
 wird mit Busse bestraft.
 Art. 36g *
 Unanständiges Benehmen, Ruhestörung
@@ -695,6 +694,9 @@ Beschluss
 16.10.2010
 07.12.2011
 07.12.2011
+02.02.2016
+02.02.2016
+02.02.2016
 
 14
 
@@ -720,6 +722,9 @@ Inkrafttreten
 01.01.2011
 01.01.2013
 01.01.2013
+01.01.2017
+01.01.2017
+01.01.2017
 
 Element
 Erlass
@@ -743,6 +748,9 @@ Titel 11.
 Art. 1 Abs. 3
 Art. 14
 Art. 16 Abs. 1, b)
+Art. 16 Abs. 1
+Art. 16 Abs. 1, b)
+Art. 16 Abs. 2
 
 Änderung
 Erstfassung
@@ -766,6 +774,9 @@ eingefügt
 geändert
 totalrevidiert
 geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 2010, 2491
@@ -785,7 +796,9 @@ AGS Fundstelle
 2010, 2407
 2010, 2407
 2010, 2407
--
+2016-001
+2016-001
+2016-001
 
 613.000
 
@@ -795,7 +808,10 @@ Erlass
 Art. 1 Abs. 3
 Art. 14
 Art. 16
+Art. 16 Abs. 1
 Art. 16 Abs. 1, b)
+Art. 16 Abs. 1, b)
+Art. 16 Abs. 2
 Art. 16 Abs. 2
 Art. 22 Abs. 2
 Art. 26 Abs. 2
@@ -818,8 +834,11 @@ Beschluss
 16.10.2010
 07.12.2011
 27.08.2009
+02.02.2016
 07.12.2011
+02.02.2016
 16.06.2010
+02.02.2016
 16.06.2010
 16.06.2010
 16.06.2010
@@ -841,8 +860,11 @@ Inkrafttreten
 01.01.2011
 01.01.2013
 01.01.2010
+01.01.2017
 01.01.2013
+01.01.2017
 01.01.2011
+01.01.2017
 01.01.2011
 01.01.2011
 01.01.2011
@@ -869,6 +891,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -884,7 +909,10 @@ eingefügt
 
 AGS Fundstelle
 2010, 2407
+2016-001
+2016-001
 2010, 2491
+2016-001
 2010, 2407
 2010, 2407
 2010, 2407
