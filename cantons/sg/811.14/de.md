@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "811.14"
 title: "Regierungsbeschluss über die Ausgleichs-, Verzugs- und Rückerstattungszinsen für Steuerbeträge"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/76765/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/185007/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15378"
 format: "pdf"
 ---
@@ -16,17 +16,18 @@ Gesetzessammlung des Kantons St.Gallen
 Regierungsbeschluss
 über die Ausgleichs-, Verzugs- und Rückerstattungszinsen für
 Steuerbeträge
-vom 8. Dezember 2015 (Stand 1. Januar 2016)
+vom 6. Dezember 2016 (Stand 1. Januar 2017)
 
 Die Regierung des Kantons St.Gallen
 erlässt
 in Anwendung von Art. 221 Abs. 2 des Steuergesetzes vom 9. April 19981
-als Beschluss: 2
+als Beschluss:2
 Art. 1
 
 Ausgleichszins
 
-Der Ausgleichszins zugunsten und zulasten des Steuerpflichtigen beträgt 0,5 Prozent.
+Der Ausgleichszins zugunsten und zulasten des Steuerpflichtigen beträgt 0,25
+Prozent.
 1
 
 Art. 2
@@ -44,7 +45,7 @@ Art. 3
 Rückerstattungszins
 
 Für Steuerbeträge, die aufgrund einer Schlussrechnung, einer Revision, einer Berichtigung oder nach Art. 87 Abs. 2 der Steuerverordnung vom 20. Oktober 19983
-zurückzuzahlen sind, wird ein Rückerstattungszins von 0,5 Prozent gutgeschrieben.
+zurückzuzahlen sind, wird ein Rückerstattungszins von 0,25 Prozent gutgeschrieben.
 1
 
 Dieser Zinssatz gilt anteilmässig für die Steuerbeträge, die während der Gültigkeitsdauer dieses Beschlusses zurückzuzahlen sind.
@@ -54,12 +55,11 @@ Dieser Zinssatz gilt anteilmässig für die Steuerbeträge, die während der Gü
 2
 3
 
-sGS 811.1.
-Im Amtsblatt veröffentlicht am 21. Dezember 2015, ABl 2015, 3844 f.; in Vollzug ab 1. Januar
-2016.
+811.1.
+Im Amtsblatt veröffentlicht am 27. Dezember 2016, ABl 2016, 3681 f.; in Vollzug ab 1. Januar 2017.
 sGS 811.11.
 
-nGS 2016-017
+nGS 2017-010
 
 811.14
 
@@ -71,24 +71,22 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-2016-017
+2017-010
 
 Erlassdatum Vollzugsbeginn
-08.12.2015
-01.01.2016
+06.12.2016
+01.01.2017
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn
-08.12.2015
-01.01.2016
+Erlassdatum Vollzugsbeginn Bestimmung
+06.12.2016
+01.01.2017
+Erlass
 
 2
-
-Bestimmung
-Erlass
 
 Änderungstyp
 Grunderlass
 
 nGS-Fundstelle
-2016-017
+2017-010
