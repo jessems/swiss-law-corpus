@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "673.100"
 title: "Gesetz über die Gebäudeversicherung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/2633/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/2634/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/860"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über die Gebäudeversicherung
 (Gebäudeversicherungsgesetz, GebVG)
-Vom 19. September 2006 (Stand 1. Januar 2016)
+Vom 19. September 2006 (Stand 1. Januar 2017)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf §§ 55 Abs. 1 lit. f, 56, 93 Abs. 3 und 94 Abs. 3 der Kantonsverfassung,
@@ -278,8 +278,7 @@ Erhöhungen des Risikos durch Nutzungsänderung oder andere Umstände sind von
 der Eigentümerin oder dem Eigentümer unverzüglich der Gebäudeversicherung zu
 melden.
 
-2.2.4. Prämien und Abgaben zur Schadenverhütung und
--bekämpfung (Präventionsabgaben) *
+2.2.4. Prämien und Abgaben zur Schadenverhütung und bekämpfung (Präventionsabgaben) *
 § 18
 Höhe der Prämien und Präventionsabgaben *
 1
@@ -352,9 +351,9 @@ Der Verwaltungsrat kann für Gebäude mit erhöhter Schadengefahr risikobezogene
 Selbstbehalte festlegen. Der Selbstbehalt kann bis zu 10 % der Entschädigung betragen, höchstens aber Fr. 10'000.– bei Gebäuden, die ausschliesslich Wohn- und
 Landwirtschaftszwecken dienen, beziehungsweise höchstens Fr. 50'000.– bei allen
 übrigen Gebäuden. *
+
 § 24
 Ermittlung der Schadensumme
-1
 Ist ein Gebäude völlig zerstört, entspricht die Schadensumme dem Versicherungswert.
 2
 Ist ein Gebäude teilweise zerstört, wird die Schadensumme ausgehend vom Versicherungswert nach dem Verhältnis des beschädigten zum unbeschädigten Teil bestimmt.
@@ -371,6 +370,8 @@ Wiederverwendung.
 6
 Ist ein Gebäude zum Abbruch bestimmt, entspricht die Schadensumme maximal
 dem Abbruchwert.
+1
+
 § 25
 Nebenleistungen
 1
@@ -425,7 +426,6 @@ Die Entschädigung wird gekürzt oder fällt ganz weg, wenn infolge verspäteter
 Schadenmeldung die Ursachen oder das Ausmass des Schadens nicht mehr festgestellt werden können.
 § 28
 Auszahlung und Befriedigung des Pfandgläubigers
-1
 Anspruch auf Auszahlung der Entschädigung hat die Eigentümerin oder der Eigentümer im Zeitpunkt des Schadenereignisses. Bei ganzem oder teilweisem Verlust
 des Anspruchs der Eigentümerin oder des Eigentümers bleibt die Gebäudeversicherung den Grundpfandgläubigerinnen und Grundpfandgläubigern gegenüber zur Ausrichtung der Entschädigung in dem Masse verpflichtet, als ihre Forderung sonst
 nicht abgedeckt ist.
@@ -433,6 +433,7 @@ nicht abgedeckt ist.
 Die Forderungen der Grundpfandgläubigerinnen und Grundpfandgläubiger gehen
 auf die Gebäudeversicherung über, soweit sie ihnen Entschädigungen ausgerichtet
 hat.
+1
 
 9
 
@@ -545,9 +546,10 @@ Der Regierungsrat legt im Rahmen des Bundesrechts durch Verordnung die Beiträge
 gegen Feuer versichern, als jährlichen Beitrag zu leisten haben.
 § 38
 Unterstützung des vorbeugenden Brandschutzes
-1
 Beiträge aus dem Fonds zur Verhütung und Bekämpfung von Feuerschäden können geleistet werden an die Kosten von Massnahmen, die zu einer Verbesserung der
 Brandsicherheit führen, die über die gesetzlichen Anforderungen hinausgeht.
+1
+
 § 39
 Unterstützung des bekämpfenden Brand- und Elementarschadenschutzes
 1
@@ -604,6 +606,11 @@ Zweckbindung der Mittel
 1
 Die verschiedenen Versicherungssparten, namentlich obligatorische und freiwillige
 Sparten sowie durch Dekret übertragene Zusatzaufgaben, sind selbsttragend zu führen.
+§ 44a * Überschuss
+Bleibt bei der freiwilligen Gebäudewasserversicherung und den durch Dekret übertragenen Zusatzaufgaben insgesamt ein Jahresüberschuss, sind davon 18 % dem
+Kanton abzuliefern. Vom Jahresüberschuss können Verluste aus sieben vorangegangenen Geschäftsjahren abgezogen werden, soweit sie bei der Berechnung der Überschüsse dieser Jahre nicht berücksichtigt werden konnten. Bestehen während mehrerer Jahre Überschüsse, sind die Prämien oder Leistungen anzupassen.
+
+1
 
 4.2. Organisation
 § 45
@@ -615,16 +622,16 @@ Amtsdauer von einem Jahr. *
 Wählbar sind Personen, die bei Amtsantritt das 70. Altersjahr noch nicht vollendet und noch nicht 16 Jahre dem Verwaltungsrat angehört haben. *
 2
 Der Verwaltungsrat konstituiert sich selbst.
-3
-Dem Verwaltungsrat obliegt die oberste Unternehmensleitung. Für die Führung
-des Unternehmens, die Verantwortlichkeiten und die Befugnisse der obersten Organe erlässt er ein Allgemeines Geschäftsreglement. Dieses orientiert sich an allgemein anerkannten Standards für die Unternehmensführung. Es ist vom Regierungsrat zu genehmigen.
 1
 
 13
 
 673.100
-4
+3
 
+Dem Verwaltungsrat obliegt die oberste Unternehmensleitung. Für die Führung
+des Unternehmens, die Verantwortlichkeiten und die Befugnisse der obersten Organe erlässt er ein Allgemeines Geschäftsreglement. Dieses orientiert sich an allgemein anerkannten Standards für die Unternehmensführung. Es ist vom Regierungsrat zu genehmigen.
+4
 Folgende Aufgaben des Verwaltungsrats sind nicht übertragbar:
 a)
 Bestimmung der Grundzüge der Geschäftspolitik mit den nötigen Weisungen,
@@ -663,15 +670,16 @@ die Pflicht zur Anmeldung für die obligatorische Versicherung aufmerksam zu mac
 3
 Die Gemeinden wirken bei Bedarf bei der Organisation der Schätzung mit. Die
 Kosten trägt die Gebäudeversicherung.
+
+14
+
+673.100
 § 49
 Zusammenarbeit beim Kanton
 1
 Für die Zusammenarbeit innerhalb der kantonalen Verwaltung gelten die Bestimmungen des Organisationsgesetzes. Der Regierungsrat regelt durch Verordnung die
 gegenseitige Abgeltung von Leistungen.
 
-14
-
-673.100
 5. Verfahren und Rechtsschutz
 § 50
 Einsprache
@@ -707,22 +715,20 @@ Strafgesetzbuches bestraft.
 Die Beurteilung erfolgt durch die für Übertretungen zuständigen ordentlichen
 Strafbehörden in dem hierfür geltenden Verfahren.
 
+15
+
+673.100
 6. Schluss- und Übergangsbestimmungen
 § 53
 Publikation und Inkrafttreten
 1
 Dieses Gesetz ist nach unbenütztem Ablauf der Referendumsfrist beziehungsweise
 nach Annahme durch das Volk in der Gesetzessammlung zu publizieren. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
-
-15
-
-673.100
 § 54
 Aufhebung bisherigen Rechts
+1
 Das Gesetz über die Gebäudeversicherung (Gebäudeversicherungsgesetz, GebVG)
 vom 15. Januar 1934 1) wird aufgehoben.
-1
-
 § 55
 Übergangsbestimmungen
 Für die bestehenden Versicherungsverhältnisse gilt ab dem Inkrafttreten dieses
@@ -741,6 +747,19 @@ dieses Gesetzes hängig sind, werden nach bisherigem Recht beurteilt. Anstelle d
 Oberschätzungsbehörde entscheidet das Spezialverwaltungsgericht. *
 1
 
+1)
+
+16
+
+AGS Bd. 2 S. 509; Bd. 13 S. 251, 437; 1996 S. 327; 1998 S. 202; 2000 S. 246; 2006 S. 330
+
+673.100
+
+§ 55a * Übergangsrecht zur Änderung vom 13. September 2016
+Vom Jahresüberschuss gemäss § 44a können Verluste erstmals aus dem Geschäftsjahr 2017 und den Folgejahren abgezogen werden.
+
+1
+
 Aarau, 19. September 2006
 
 Präsidentin des Grossen Rats
@@ -750,15 +769,13 @@ SCHMID
 
 Datum der Veröffentlichung: 20. November 2006
 Ablauf der Referendumsfrist: 19. Februar 2007
-Inkrafttreten: 1. Januar 2008 2)
+Inkrafttreten: 1. Januar 2008 1)
 
 1)
-2)
 
-16
-
-AGS Bd. 2 S. 509; Bd. 13 S. 251, 437; 1996 S. 327; 1998 S. 202; 2000 S. 246; 2006 S. 330
 RRB vom 2. Mai 2007
+
+17
 
 673.100
 
@@ -795,6 +812,10 @@ Beschluss
 06.12.2011
 30.06.2015
 30.06.2015
+13.09.2016
+13.09.2016
+
+18
 
 Inkrafttreten
 01.01.2009
@@ -828,6 +849,8 @@ Inkrafttreten
 01.01.2013
 01.01.2016
 01.01.2016
+01.01.2017
+01.01.2017
 
 Element
 § 50 Abs. 1
@@ -861,6 +884,8 @@ Titel 2.2.4.
 § 55 Abs. 5
 § 45 Abs. 1
 § 45 Abs. 1bis
+§ 44a
+§ 55a
 
 Änderung
 geändert
@@ -893,6 +918,8 @@ geändert
 aufgehoben
 geändert
 geändert
+eingefügt
+eingefügt
 eingefügt
 
 AGS Fundstelle
@@ -927,8 +954,8 @@ AGS 2012/5-2
 AGS 2012/5-2
 AGS 2015/6-10
 AGS 2015/6-10
-
-17
+AGS 2016/7-10
+AGS 2016/7-10
 
 673.100
 
@@ -957,6 +984,7 @@ Titel 2.2.4.
 § 36 Abs. 3
 § 37 Abs. 2
 § 40 Abs. 2
+§ 44a
 § 45 Abs. 1
 § 45 Abs. 1
 § 45 Abs. 1bis
@@ -965,8 +993,7 @@ Titel 2.2.4.
 § 51 Abs. 1
 § 51 Abs. 4
 § 55 Abs. 5
-
-18
+§ 55a
 
 Beschluss
 15.11.2011
@@ -992,6 +1019,7 @@ Beschluss
 15.11.2011
 15.11.2011
 15.11.2011
+13.09.2016
 15.11.2011
 30.06.2015
 30.06.2015
@@ -1000,6 +1028,7 @@ Beschluss
 06.12.2011
 06.12.2011
 06.12.2011
+13.09.2016
 
 Inkrafttreten
 01.07.2012
@@ -1025,6 +1054,7 @@ Inkrafttreten
 01.07.2012
 01.07.2012
 01.07.2012
+01.01.2017
 01.07.2012
 01.01.2016
 01.01.2016
@@ -1033,6 +1063,7 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2017
 
 Änderung
 aufgehoben
@@ -1058,6 +1089,7 @@ eingefügt
 geändert
 geändert
 eingefügt
+eingefügt
 geändert
 geändert
 eingefügt
@@ -1066,6 +1098,7 @@ geändert
 geändert
 aufgehoben
 geändert
+eingefügt
 
 AGS Fundstelle
 AGS 2012/3-6
@@ -1091,6 +1124,7 @@ AGS 2012/3-6
 AGS 2012/3-6
 AGS 2012/3-6
 AGS 2012/3-6
+AGS 2016/7-10
 AGS 2012/3-6
 AGS 2015/6-10
 AGS 2015/6-10
@@ -1099,3 +1133,6 @@ AGS 2008 S. 368
 AGS 2012/5-2
 AGS 2012/5-2
 AGS 2012/5-2
+AGS 2016/7-10
+
+19
