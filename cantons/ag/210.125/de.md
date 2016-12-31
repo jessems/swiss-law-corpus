@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.125"
 title: "Verordnung über das Kindes- und Erwachsenenschutzrecht"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/6115/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/6116/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1612"
 format: "pdf"
 ---
@@ -13,11 +13,11 @@ format: "pdf"
 
 Verordnung
 über das Kindes- und Erwachsenenschutzrecht (V KESR)
-Vom 30. Mai 2012 (Stand 1. Januar 2013)
+Vom 30. Mai 2012 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 91 Abs. 2 der Kantonsverfassung und die §§ 63 Abs. 4, 64 Abs. 4, 67
-Abs. 3 und 4 sowie 67s Abs. 1 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz (EG ZGB) vom 27. März 1911 1)
+Abs. 3 und 4 sowie 67s Abs. 1 des Einführungsgesetzes zum Schweizerischen Zivil gesetzbuch und Partnerschaftsgesetz (EG ZGB) vom 27. März 1911 1)
 beschliesst:
 
 1. Verfahren
@@ -31,13 +31,13 @@ Er teilt der Kindes- und Erwachsenenschutzbehörde mit, wer diese Funktion ausü
 Die Koordinationsperson organisiert die Entgegennahme und Erledigung der Aufträge der Kindes- und Erwachsenenschutzbehörde und ist für die reibungslose Zusammenarbeit der Gemeinde mit der Kindes- und Erwachsenenschutzbehörde verantwortlich.
 § 2
 Koordinationsperson der Kindes- und Erwachsenenschutzbehörde
+1
 Die Kindes- und Erwachsenenschutzbehörde bestimmt eine Koordinationsperson
 und deren Stellvertretung, die für die Beantwortung von Fragen und die Beratung
 der Gemeinden sowie der Beiständinnen und Beistände sorgt.
 2
 Sie teilt den Gemeinden sowie den Beiständinnen und Beiständen mit, wer diese
 Funktion ausübt.
-1
 
 1)
 
@@ -52,23 +52,23 @@ AGS 2012/6-7
 § 3
 Abklärungen
 1
-Die Abklärungen der Gemeinden erfolgen im Auftrag der Kindes- und Erwachsenenschutzbehörde im Rahmen eines Amts- oder eines Sozialberichts.
+Die Abklärungen der Gemeinden erfolgen im Auftrag der Kindes- und Erwach senenschutzbehörde im Rahmen eines Amts- oder eines Sozialberichts.
 2
 Zu den Abklärungen der Gemeinden gehört auch die Beratung nicht miteinander
-verheirateter Eltern bei der Erstellung von Verträgen, die den Unterhalt und allenfalls die gemeinsame elterliche Sorge regeln, und bei der Begründung des Kindesverhältnisses durch Anerkennung.
+verheirateter Eltern bei der Erstellung von Verträgen, die den Unterhalt und allen falls die gemeinsame elterliche Sorge regeln, und bei der Begründung des Kindesverhältnisses durch Anerkennung.
 § 4
 Amtsbericht
 1
 Amtsberichte sind Zusammenstellungen der bereits bei der Gemeinde vorhandenen
 Informationen. Sie enthalten weder eine Analyse noch eine Bewertung der Daten.
 2
-Bei Bedarf kann die Kindes- und Erwachsenenschutzbehörde die Gemeinde auffordern, zusätzliche Informationen zu erheben. Diese hat sie in ihrem Auftrag zu
-bezeichnen.
+Bei Bedarf kann die Kindes- und Erwachsenenschutzbehörde die Gemeinde auffordern, zusätzliche Informationen zu erheben. Diese hat sie in ihrem Auftrag zu bezeichnen.
 § 5
 Sozialbericht
 1
-Die Kindes- und Erwachsenenschutzbehörde bezeichnet im Auftrag an die Gemeinde zur Erstellung eines Sozialberichts die zu bearbeitenden Fragestellungen und
-abzuklärenden Themenbereiche, wie namentlich
+Die Kindes- und Erwachsenenschutzbehörde bezeichnet im Auftrag an die
+Gemeinde zur Erstellung eines Sozialberichts die zu bearbeitenden Fragestellungen
+und abzuklärenden Themenbereiche, wie namentlich
 a)
 persönliche Situation,
 b)
@@ -91,7 +91,9 @@ Vertretungs-, Betreuungs- und Verwaltungsbedarf.
 Sozialberichte sind Beschreibungen von Lebenssituationen der betroffenen Personen. Sie schildern, analysieren und bewerten den Schwächezustand, die Gefährdungssituation sowie die vorhandenen Fähigkeiten und zeigen den Handlungsbedarf
 auf.
 3
-In komplexen Themenbereichen sind Sozialberichte von Fachpersonen zu erstellen, die über die erforderliche Ausbildung und Erfahrung zur Abklärung und Bewertung der beauftragten Themenbereiche verfügen. Dies gilt namentlich bei
+In komplexen Themenbereichen sind Sozialberichte von Fachpersonen zu erstellen,
+die über die erforderliche Ausbildung und Erfahrung zur Abklärung und Bewertung
+der beauftragten Themenbereiche verfügen. Dies gilt namentlich bei
 a)
 Gefährdung des Kindeswohls,
 b)
@@ -112,16 +114,16 @@ Für die Erstellung von Sozialberichten in weniger komplexen Themenbereichen,
 namentlich betreffend Betagte, können auch andere Personen mit beruflicher Erfahrung im Kindes- und Erwachsenenschutz eingesetzt werden.
 5
 Sozialberichte müssen nachvollziehbar, transparent und sachlich formuliert sein,
-die bezeichneten Themenbereiche eingehend abhandeln und bewerten sowie die
-gestellten Fragen vollständig beantworten. Die abklärende Person nimmt Stellung
-im Sinn eines Fazits.
+die bezeichneten Themenbereiche eingehend abhandeln und bewerten sowie die gestellten Fragen vollständig beantworten. Die abklärende Person nimmt Stellung im
+Sinn eines Fazits.
 § 6
 Einbezug der Gemeinde
-Die Gemeinde ist im Sinne von § 64 Abs. 1 EG ZGB in ihren Interessen wesentlich berührt, wenn der Entscheid der Kindes- und Erwachsenenschutzbehörde eine
-direkte, mindestens vorläufige finanzielle Leistungspflicht der unterstützungspflichtigen Gemeinde bewirkt.
+1
+Die Gemeinde ist im Sinne von § 64 Abs. 1 EG ZGB in ihren Interessen wesentlich
+berührt, wenn der Entscheid der Kindes- und Erwachsenenschutzbehörde eine direkte, mindestens vorläufige finanzielle Leistungspflicht der unterstützungspflichtigen
+Gemeinde bewirkt.
 2
 Die Gemeinde hat im Übrigen das Recht, jederzeit eine Stellungnahme einzureichen.
-1
 
 2. Mandatsführung
 § 7
@@ -132,13 +134,11 @@ der Gemeinde nach geeigneten Berufsbeiständinnen und -beiständen oder nach Pri
 2
 Diese Anfrage entfällt, wenn aufgrund der Umstände die Person der Beiständin
 oder des Beistands bereits feststeht, namentlich wenn es sich um Angehörige oder
-andere nahe stehende geeignete Personen handelt oder die betroffene Person eine
-geeignete Vertrauensperson als Beiständin oder Beistand wünscht.
+andere nahe stehende geeignete Personen handelt oder die betroffene Person eine geeignete Vertrauensperson als Beiständin oder Beistand wünscht.
 § 8
 Persönliche Anforderungen an Berufsbeiständinnen und -beistände
-Die Gemeinden haben im Rahmen des Auswahlverfahrens von Berufsbeiständinnen und -beiständen Betreibungsregister- und Strafregisterauszüge einzuverlangen.
 1
-
+Die Gemeinden haben im Rahmen des Auswahlverfahrens von Berufsbeiständinnen und -beiständen Betreibungsregister- und Strafregisterauszüge einzuverlangen.
 § 9
 Rechnungsablage und Berichterstattung
 1
@@ -168,48 +168,46 @@ Die Angaben in Absatz 1 lit. a–c sind zu belegen.
 3
 Zusammen mit der Beistandschaftsrechnung ist auch der Bericht über die Lage der
 betroffenen Person und die Ausübung der Beistandschaft in doppelter Ausfertigung
-einzureichen. Soweit notwendig, beantragt die Beiständin oder der Beistand die
-Anpassung der Massnahme.
+einzureichen. Soweit notwendig, beantragt die Beiständin oder der Beistand die Anpassung der Massnahme.
 § 11
 Prüfungsentscheid
+1
 Die Kindes- und Erwachsenenschutzbehörde hat Rechnung und Bericht zu prüfen
 (Art. 415 ZGB) und ihren Prüfungsentscheid in beide Rechnungs- und Berichtsdoppel einzutragen.
 2
 Die Kindes- und Erwachsenenschutzbehörde entscheidet in der Regel innert drei
 Monaten über die Genehmigung von Rechnung und Bericht.
-1
-
 § 12
 Aufbewahrung
-Ein Rechnungs- und Berichtsexemplar mit den Belegen ist von der Kindes- und
-Erwachsenenschutzbehörde aufzubewahren, das andere an die Beiständin oder den
-Beistand zurückzugeben.
-
 1
-
+Ein Rechnungs- und Berichtsexemplar mit den Belegen ist von der Kindes- und Erwachsenenschutzbehörde aufzubewahren, das andere an die Beiständin oder den
+Beistand zurückzugeben.
 § 13
 Entschädigung der Beiständinnen und Beistände; Allgemeines
-Die Kindes- und Erwachsenenschutzbehörde bemisst die Entschädigung entweder
-nach dem notwendigen zeitlichen Aufwand oder nach einem nach Schwierigkeit des
-Mandats zu bestimmenden Pauschalbetrag.
+1
+Die Kindes- und Erwachsenenschutzbehörde bemisst die Entschädigung nach einem nach Schwierigkeit des Mandats zu bestimmenden Pauschalbetrag. *
 2
-Der Stundenansatz beträgt Fr. 80.–. Die Entschädigung für eine zweijährige Rechnungs- beziehungsweise Berichtsperiode beträgt im Gesamten maximal Fr. 20'000.–.
-In begründeten Einzelfällen kann vom Stundenansatz und vom Gesamtbetrag abgewichen werden.
+Der Pauschalbetrag für eine zweijährige Rechnungs- beziehungsweise Berichtsperiode beträgt Fr. 500.– bis Fr. 4'000.–. *
 3
-Der Pauschalbetrag für eine zweijährige Rechnungs- beziehungsweise Berichtsperiode beträgt Fr. 500.– bis Fr. 4'000.–.
+In begründeten Einzelfällen kann die Kindes- und Erwachsenenschutzbehörde
+einen höheren Pauschalbetrag festlegen oder die Entschädigung nach dem notwendigen zeitlichen Aufwand im Stundenansatz bemessen. *
+3bis
+Der Stundenansatz beträgt Fr. 80.–. Die Entschädigung für eine zweijährige
+Rechnungs- beziehungsweise Berichtsperiode beträgt im Gesamten maximal
+Fr. 20'000.–. Sind besondere Fachkenntnisse erforderlich, kann vom Stundenansatz
+und vom Gesamtbetrag abgewichen werden. *
+
 4
+
+210.125
+4
+
 Ausgewiesene Spesen und Auslagen sind zusätzlich zu ersetzen. Für Reisespesen
 gelten die §§ 4 bis 10 der Verordnung über Spesen, Sitzungsgelder und übrige Entschädigungen vom 31. Januar 2001 1). Bei geringfügigem Spesenaufwand kann eine
 Pauschale in der Höhe von Fr. 20.– bis Fr. 50.– gewährt werden.
-1
-
-1)
-
-4
-
-SAR 165.171
-
-210.125
+5
+Die mit der Führung einer Beistandschaft beauftragte Privatperson kann auf die
+Entschädigung sowie den Spesen- und Auslagenersatz verzichten. *
 § 14
 Kostentragung
 1
@@ -222,12 +220,13 @@ von der Kindes- und Erwachsenenschutzbehörde festgelegte Entschädigung sowie
 den Spesen- und Auslagenersatz aus dem Vermögen der verbeiständeten Person für
 die Gemeinde vereinnahmen.
 § 15
-Aktenführung
-Die Beiständin oder der Beistand hat alle für die betroffene Person wichtigen Unterlagen bis zur Beendigung des Mandats sicher aufzubewahren und wesentliche
-Ereignisse in geeigneter Form festzuhalten.
-2
-Nach Beendigung des Mandats sind die Akten der Kindes- und Erwachsenenschutzbehörde zu übergeben.
+Aktenführung und -aufbewahrung *
 1
+Die Beiständin oder der Beistand hat alle für die betroffene Person wichtigen Unterlagen bis zur Beendigung des Mandats sicher aufzubewahren und wesentliche Ereignisse in geeigneter Form festzuhalten.
+2
+Nach Beendigung der Massnahme sind die Akten der Kindes- und Erwachsenen schutzbehörde zu übergeben. Diese kann Berufsbeiständinnen und -beiständen die
+Aufbewahrung von Akten auch nach Beendigung der Massnahme erlauben, wenn
+ein Verzeichnis dieser Akten bei der Kindes- und Erwachsenenschutzbehörde geführt wird. *
 
 3. Erfahrungsaustausch, Praxisentwicklung und Fachtagung
 § 16
@@ -237,17 +236,25 @@ Zum Zweck der Qualitätssicherung sowie der Qualitäts- und Praxisentwicklung
 sorgt die Kindes- und Erwachsenenschutzbehörde für einen regelmässigen Erfahrungsaustausch zwischen ihr, den Gemeinden, den mit den Abklärungen betrauten
 Personen sowie den Berufsbeiständinnen und -beiständen. Sie führt dazu mindestens
 eine Veranstaltung pro Jahr durch.
+
+1)
+
+SAR 165.171
+
+5
+
+210.125
 § 17
 Fachtagung
 1
 Die Kindes- und Erwachsenenschutzbehörde führt für die Gemeinden, die mit den
 Abklärungen betrauten Personen sowie die Beiständinnen und Beistände regelmässig eine Fachtagung zu ausgewählten Fachfragen durch.
 
-5
-
-210.125
-
-4. Schlussbestimmung
+4. Schluss- und Übergangsbestimmungen *
+§ 17a * Übergangsrecht
+1
+Für Mandate, deren Rechnungs- beziehungsweise Berichtsperiode vor dem 1. Januar 2017 beginnt, bemisst sich die Entschädigung der Beiständinnen und Beistände
+nach dem bisherigen Recht.
 § 18
 Inkrafttreten
 1
@@ -262,3 +269,123 @@ Staatsschreiber
 GRÜNENFELDER
 
 6
+
+210.125
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+28.09.2016
+28.09.2016
+28.09.2016
+28.09.2016
+28.09.2016
+28.09.2016
+28.09.2016
+28.09.2016
+28.09.2016
+
+Inkrafttreten
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+Element
+§ 13 Abs. 1
+§ 13 Abs. 2
+§ 13 Abs. 3
+§ 13 Abs. 3bis
+§ 13 Abs. 5
+§ 15
+§ 15 Abs. 2
+Titel 4.
+§ 17a
+
+Änderung
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+
+AGS Fundstelle
+AGS 2016/7-18
+AGS 2016/7-18
+AGS 2016/7-18
+AGS 2016/7-18
+AGS 2016/7-18
+AGS 2016/7-18
+AGS 2016/7-18
+AGS 2016/7-18
+AGS 2016/7-18
+
+7
+
+210.125
+
+Änderungstabelle - Nach Paragraph
+Element
+§ 13 Abs. 1
+§ 13 Abs. 2
+§ 13 Abs. 3
+§ 13 Abs. 3bis
+§ 13 Abs. 5
+§ 15
+§ 15 Abs. 2
+Titel 4.
+§ 17a
+
+8
+
+Beschluss
+28.09.2016
+28.09.2016
+28.09.2016
+28.09.2016
+28.09.2016
+28.09.2016
+28.09.2016
+28.09.2016
+28.09.2016
+
+Inkrafttreten
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+Änderung
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+
+AGS Fundstelle
+AGS 2016/7-18
+AGS 2016/7-18
+AGS 2016/7-18
+AGS 2016/7-18
+AGS 2016/7-18
+AGS 2016/7-18
+AGS 2016/7-18
+AGS 2016/7-18
+AGS 2016/7-18
