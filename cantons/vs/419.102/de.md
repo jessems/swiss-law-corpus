@@ -3,17 +3,17 @@ jurisdiction: "VS"
 number: "419.102"
 title: "Verordnung betreffend das Statut des Personals der Pädagogischen Hochschule Wallis"
 lang: "de"
-version: "2008-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/419.102/versions/1770/show_as_json"
+version: "2017-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/419.102/versions/2330/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18854"
 format: "lexwork"
 ---
 
 419.102
 
-Verordnung<br>betreffend das Statut des Personals der Pädagogischen Hochschule Wallis
+Verordnung<br>betreffend das Statut des Personals der Pädagogischen Hochschule Wallis \*
 
-vom 12.01.2000 (Stand 01.09.2008)
+vom 12.01.2000 (Stand 01.01.2017)
 
 Der Staatsrat des Kantons Wallis
 
@@ -31,111 +31,142 @@ verordnet:
 
 <sup>1</sup> Die vorliegende Verordnung definiert das Statut des angegliederten Personals der Pädagogischen Hochschule Wallis (nachfolgend: PH-VS).
 
-<sup>2</sup> Die Verordnung legt die Voraussetzungen und die Anstellungsbedingungen fest.
+<sup>2</sup> Sie legt die Voraussetzungen und die Anstellungsbedingungen des Personals fest. \*
 
-<sup>3</sup> Die Verordnung hält die Rechte und Pflichten des Personals fest und bestimmt die Ernennungsbehörde.
+<sup>3</sup> Die Verordnung hält die Rechte und Pflichten des Personals fest und bestimmt die Anstellungsbehörden. \*
 
 ###### Art. 2 Anwendungsbereiche
 
-<sup>1</sup> Die vorliegende Verordnung findet Anwendung für nachfolgende Kategorien des Personals:
+<sup>1</sup> Die vorliegende Verordnung findet Anwendung auf nachfolgende Kategorien des Personals: \*
 
-- a) Direktor;
-- b) Adjunkten;
-- c) \* Professoren/Lehrbeauftragte;
-- d) Lehrbeauftragte.
+- a) \* Direktor;
+- b) \* Adjunkten;
+- c) \* Studiengangsleiter;
+- d) \* Professoren/Lehrbeauftragte;
+- e) \* Lehrbeauftragte.
 
-<sup>2</sup> Für die in der vorliegenden Verordnung nicht geregelten Fälle gelten für die im vorhergehenden Absatz aufgeführten Kategorien des Personals analog die Bestimmungen des Gesetzes betreffend das Dienstverhältnis der Beamten und Angestellten des Kantons Wallis (Beamtengesetz).
+<sup>2</sup> Für die in der vorliegenden Verordnung nicht geregelten Fälle gelten für das in den vorhergehenden Absätzen aufgeführte Personal analog die Bestimmungen des Gesetzes und der Verordnung über das Personal des Staates Wallis. \*
 
-<sup>3</sup> Die Ernennung und das Dienstverhältnis des administrativen und technischen Personals sind im Gesetz betreffend das Dienstverhältnis der Beamten und Angestellten des Kantons Wallis (Beamtengesetz) geregelt. Vorbehalten bleiben die besonderen Bestimmungen von Artikel 19 der vorliegenden Verordnung.
+<sup>3</sup> Die Anstellung und die Dienstverhältnisse des administrativen und technischen Personals sind im Gesetz über das Personal des Staates Wallis geregelt. \*
 
-<sup>4</sup> Die Ernennung und das Dienstverhältnis des Mittelbaus sind im Gesetz betreffend das Statut der Beamten und Angestellten des Kantons Wallis geregelt. Vorbehalten bleiben die besonderen Bestimmungen der vorliegenden Verordnung. \*
+<sup>4</sup> Die vorliegende Verordnung gilt auch für die pädagogischen Fachberater, was ihre Anstellung an der PH-VS anbelangt. \*
 
-# 2 Definition: Professoren/Lehrbeauftragte, Lehrbeauftragte, Mittelbau, technisches und administratives Personal \*
+# 2 Begriffe \*
 
-###### Art. 3 Professoren/Lehrbeauftragte und Lehrbeauftragte
+###### Art. 3 Professor/Lehrbeauftragter und Lehrbeauftragter \*
 
-<sup>1</sup> Gelten als Professoren/Lehrbeauftragte und werden als solche ernannt, Lehrpersonen, welche: \*
+<sup>1</sup> Als Professor/Lehrbeauftragter gilt und wird als solcher angestellt, wer: \*
 
-- a) \* die in Artikel 36 des Gesetzes vorgesehenen Bedingungen erfüllen;
+- a) \* die im Artikel 35 des Gesetzes vorgesehenen Bedingungen erfüllt;
 - b) \* die in der vorliegenden Verordnung vorgeschriebenen Qualifikationsbedingungen erfüllen;
 - c) \* die in Artikel 13 der vorliegenden Verordnung vorgesehenen Aufgaben, zu den von der Direktion festgelegten Beschäftigungsgraden erfüllen.
 
-<sup>2</sup> Als Lehrbeauftragte gelten und werden als solche ernannt, Lehrpersonen, welche:
+<sup>2</sup> Als Lehrbeauftragter gilt und wird als solcher angestellt, wer: \*
 
 - a) die in der vorliegenden Verordnung vorgeschriebenen Qualifikationsbedingungen erfüllen;
 - b) die im Artikel 15 festgelegten Aufgaben erfüllen.
 
+###### Art. 3a \* Mittelbau
+
+<sup>1</sup> Die wissenschaftlichen Mitarbeitenden und die Assistenten bilden den Mittelbau.
+
+<sup>2</sup> Ihr Gehalt wird gemäss der Lohnskala der Lehrpersonen des Kantons Wallis geregelt und in besonderen Fällen, die ganz oder teilweise von Drittmitteln finanziert werden, durch die Reglementierung dieser Drittmittel.
+
 ###### Art. 4 Administratives und technisches Personal
 
-<sup>1</sup> Als Mitglieder des administrativen und technischen Personals gelten die Mitarbeiter, die weder dem Lehrkörper noch dem Mittelbau angehören. \*
+<sup>1</sup> Als administratives und technisches Personal gelten jene Mitarbeitenden, die weder zum Lehrkörper, den pädagogischen Fachberatern noch zum Mittelbau gehören. \*
 
-# 3 Ernennung
+###### Art. 4a \* Pädagogischer Fachberater
 
-###### Art. 5 Ernennungsbehörde
+<sup>1</sup> Als pädagogischer Fachberater gilt jene Lehrperson der obligatorischen Schulzeit oder der allgemeinen Sekundarstufe II, die:
 
-<sup>1</sup> Der Staatsrat ernennt die Mitglieder des Lehrkörpers und die wissenschaftlichen Adjunkten. \*
+- a) einen Beratungsauftrag zugunsten der Schulen ausführt, die prinzipiell einer weiteren Aufgabe im Unterrichtswesen entspricht, um in einem bestimmten Bereich den Lehrpersonen und den Studierenden der PH-VS eine pädagogische Unterstützung zu bieten;
+- b) gemäss Artikel 4 des Gesetzes über das Personal der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule vom 14. September 2011 vom Departement für Bildung und Sicherheit (nachfolgend: das Departement) angestellt wird;
+- c) die in Artikel 16b der vorliegenden Verordnung vorgesehenen Aufgaben zu den von der Direktion festgelegten Beschäftigungsgraden erfüllt.
 
-<sup>2</sup> Bei Abwesenheit von Professoren/Lehrbeauftragten und/oder Lehrbeauftragten kann die Direktion Stellvertretungen einsetzen. Eine Stellvertretung darf nicht länger als zwölf Monate dauern.
+# 3 Anstellung \*
 
-<sup>3</sup> Die Direktion stellt mit Vertrag die Assistenten grundsätzlich für zwei Jahre an; die Anstellung kann um höchstens zwei Jahre verlängert werden. \*
+###### Art. 5 Anstellungsbehörden \*
+
+<sup>1</sup> Der Staatsrat stellt die Mitglieder des Lehrkörpers an. \*
+
+<sup>1<sup>bis</sup></sup> Das Departement stellt die Fachberater an. \*
+
+<sup>1<sup>ter</sup></sup> Die zuständige Behörde stellt die wissenschaftlichen Mitarbeitenden an. \*
+
+<sup>2</sup> Die Direktion stellt die Assistenten grundsätzlich für eine Dauer von zwei Jahren an. Die Anstellung ist für maximal zwei weitere Jahre erneuerbar. \*
+
+<sup>3</sup> Bei Abwesenheit von Professoren/Lehrbeauftragten, Lehrbeauftragten und/oder Fachberatern kann die Direktion Stellvertretungen einsetzen. Eine Stellvertretung darf nicht länger als zwölf Monate dauern. \*
 
 ###### Art. 6 Ausschreibung
 
 <sup>1</sup> Alle frei gewordenen Stellen, ausser den Assistentenstellen, müssen im kantonalen Amtsblatt offiziell ausgeschrieben werden, falls erforderlich auch in Zeitungen und/oder Fachzeitschriften. \*
 
-###### Art. 7 Anstellungsverfügung
+###### Art. 7 Anstellungsverfügung \*
 
-<sup>1</sup> Die Mitglieder des Lehrkörpers werden durch eine Verwaltungsverfügung ernannt, die den Betroffenen schriftlich eröffnet wird. Die Verfügung beinhaltet insbesondere:
+<sup>1</sup> Die Mitglieder des Lehrkörpers werden mittels einer Verwaltungsverfügung angestellt, die den Betroffenen schriftlich eröffnet wird. Der Entscheid enthält unter anderem: \*
 
-- a) die Art der Ernennung - provisorisch/definitiv;
+- a) \* Art der Anstellung (auf Probe, befristete/unbefristete Zeit);
 - b) \* die Funktion;
 - c) \* den Beschäftigungsgrad, gegebenenfalls die möglichen Schwankungen;
 - d) das Datum des Stellenantritts;
-- e) \* die Gehaltsklasse der Professoren/Lehrbeauftragten;
-- f) \* die Gehaltsklasse der Lehrbeauftragten;
-- g) \* die Berechnungsgrundlagen im Zusammenhang mit den Gehaltsklassen;
-- h) \* die Aufnahme in die Ruhegehaltsklasse;
-- i) \* der(die) Arbeitsort(e);
-- j) \* den Vorbehalt, aufgrund dessen der Staatsrat eine Änderung der Funktion, beziehungsweise der Besoldung während der Verwaltungsperiode bei Bedarf der Schule beschliessen kann.
+- e) \* die Gehaltsklasse;
+- f) \* der Prozentsatz anfänglicher Erhöhung;
+- g) \* die Aufnahme in die Pensionskasse;
+- h) \* der oder die Arbeitsort(e);
+- i) \* den Vorbehalt, wonach der Staatsrat je nach Bedürfnis der Schule eine Änderung der Funktion beziehungsweise der Besoldung von einem Verwaltungsjahr auf das nächste beschliessen kann;
+- j) \* die der PH-VS offen stehende Möglichkeit, die Stundendotationen aufgrund der Bedürfnisse der Schule und im Rahmen der verfügbaren Budgetmittel geringfügig zu ändern (plus oder minus 10 Prozent im Verhältnis zum im vorhergehenden Entscheid festgelegten Prozentsatz).
 
-<sup>2</sup> Der Staatsrat kann in ausserordentlichen Situationen oder für zeitlich befristete Aufträge, Professoren/Lehrbeauftragte oder Lehrbeauftragte mittels privatrechtlichen Vertrags anstellen. \*
+<sup>2</sup> … \*
 
 ###### Art. 8 Verwaltungsjahr
 
-<sup>1</sup> Für den Lehrkörper beginnt das Verwaltungsjahr am 1. September und endet am 31. August. Es zählt zwei Semester.
+<sup>1</sup> Für den Lehrkörper und die Fachberater beginnt das Verwaltungsjahr grundsätzlich am 1. September und endet am 31. August. Es zählt zwei Semester. \*
 
-###### Art. 9 Verwaltungsperiode
+###### Art. 9 \* …
 
-<sup>1</sup> Die Dauer der Verwaltungsperiode beträgt vier Jahre. Die Verwaltungsperiode beginnt am 1. September des Jahres der Erneuerung des Staatsrates.
+###### Art. 10 Anstellungsbedingungen des Lehrkörpers \*
 
-###### Art. 10 Ernennungsbedingungen des Lehrkörpers
+<sup>1</sup> Um als Professor/Lehrbeauftragter oder als Lehrbeauftragter angestellt zu werden, muss der Kandidat insbesondere: \*
 
-<sup>1</sup> Um als Professoren/Lehrbeauftragte oder Lehrbeauftragte ernannt zu werden, müssen die Kandidaten insbesondere nachfolgende Bedingungen erfüllen:
-
-- a) Inhaber eines von einer Hochschule anerkannten Titels sein (Uni, ETH, FH);
+- a) \* Inhaber eines Hochschuldiploms in dem(den) zu unterrichtenden Fach(Fächern) sein (Masterdiplom oder höher oder ein als gleichwertig eingestuftes Diplom);
 - b) sich über Unterrichtserfahrung ausweisen können und eine Zusatzqualifikation in Erziehungswissenschaften erworben haben;
-- c) sich ausweisen können über didaktische Qualifikationen;
+- c) \* didaktische Qualifikationen nachweisen, die den Anforderungen der Zuhörerschaft einer Hochschule gerecht werden;
 - d) Sinn für Teamarbeit haben;
 - e) die deutsche oder französische Sprache beherrschen und prinzipiell über solide Kenntnisse in der zweiten Sprache verfügen;
-- f) gegebenenfalls bereit sein, seine Tätigkeit im anderen Standort der PH-VS auszuüben.
+- f) \* gegebenenfalls bereit sein, seine Tätigkeit am anderen Standort der PH-VS auszuüben;
+- g) \* die von der Direktion verlangten Ausbildungen abschliessen, um eine unbefristete Anstellung zu erhalten.
 
-<sup>2</sup> Um als Direktor oder Adjunkt ernannt zu werden, müssen die Kandidaten zusätzlich nachfolgende Bedingungen erfüllen:
+<sup>1<sup>bis</sup></sup> Personen, welche die in Absatz 1 aufgeführten Bedingungen nicht vollständig erfüllen, werden bis zum Erwerb des Diploms in eine tiefere Lohnklasse eingestuft. \*
+
+<sup>2</sup> Um als Direktor oder Adjunkt angestellt zu werden, müssen die Kandidaten zusätzlich nachfolgende Bedingungen erfüllen: \*
 
 - a) sich über pädagogische und wissenschaftliche Kompetenzen in einem der Arbeitsfelder der PH-VS ausweisen können;
 - b) Qualitätsnachweis erbringen in Führungsaufgaben sowie Fähigkeiten in Verwaltungsaufgaben, in Kommunikation und Zusammenarbeit mit allen mit der PH-VS im Verhältnis stehenden Kreisen.
 
-<sup>3</sup> Der Staatsrat kann zusätzliche Anforderungen festlegen.
+<sup>3</sup> Der Staatsrat kann für all diese Anstellungen zusätzliche Anforderungen festlegen. Er regelt die besonderen Fälle. \*
 
-###### Art. 10a \* Ernennungsbedingungen des Mittelbaus
+###### Art. 10a \* Anstellungsbedingungen des Mittelbaus \*
 
-<sup>1</sup> Um als wissenschaftliche Adjunkten ernannt zu werden, müssen die Kandidaten insbesondere nachfolgende Bedingungen erfüllen:
+<sup>1</sup> Um eine Anstellung als wissenschaftlicher Mitarbeitender oder als Assistent zu erhalten, muss der Kandidat: \*
 
-- a) Inhaber eines von einer Hochschule ausgestellten Diploms (Universität, Eidgenössische Technische Hochschule, FH, PH) oder eines gleichwertigen Titels sein;
-- b) eine mehrjährige Berufserfahrung im Tätigkeitsgebiet, das bei der Ausschreibung erwähnt wurde, nachweisen;
-- c) die deutsche oder französische Sprache beherrschen und prinzipiell über solide Kenntnisse in der zweiten Sprache verfügen;
-- d) die nötigen Eignungen für Teamarbeiten mitbringen.
+- a) \* Inhaber eines Hochschuldiploms oder eines als gleichwertig anerkannten Titels sein;
+- b) \* im Prinzip eine Berufserfahrung in jenem Tätigkeitsbereich nachweisen, der in der Stellenausschreibung erwähnt ist;
+- c) \* Deutsch oder Französisch beherrschen und gute Kenntnisse der zweiten Amtssprache haben;
+- d) \* teamfähig sein;
+- e) \* als Assistent, entweder in einer Ausbildung eingeschrieben sein oder sich für eine Einschreibung in einer Ausbildung verpflichten.
 
 <sup>2</sup> Die Assistenten müssen Inhaber eines von einer Hochschule ausgestellten Diploms (Universität, Eidgenössische Technische Hochschule, FH, PH) oder eines gleichwertigen Titels sein.
+
+###### Art. 10b \* Anstellungsbedingungen der pädagogischen Fachberater
+
+<sup>1</sup> Um eine Anstellung als pädagogischer Fachberater zu erhalten, muss der Kandidat:
+
+- a) grundsätzlich in der von der Beratertätigkeit betroffenen Altersklasse unterrichten oder unterrichtet haben;
+- b) im von der pädagogischen Fachberatung betroffenen Bereich sowie in Erwachsenenbildung eine Zusatzausbildung absolviert haben oder sich dazu verpflichten, eine solche Zusatzausbildung zu absolvieren;
+- c) als Professor/Lehrbeauftragter oder Lehrbeauftragter fächerspezifische Kompetenzen haben, falls er auf der von der Beratertätigkeit betroffenen Altersstufe keine Tätigkeit ausübt.
+
+<sup>2</sup> Das Departement regelt die besonderen Fälle, in Absprache mit der Dienststelle für Unterrichtswesen und der PH-VS.
 
 # 4 Auftrag und Tätigkeitsbereiche
 
@@ -145,13 +176,13 @@ verordnet:
 
 <sup>2</sup> Der Direktor ist verantwortlich für die Einführung und Anwendung des Qualitätssystems.
 
-<sup>3</sup> Der Staatsrat kann ihm Unterrichtsaufgaben zuteilen.
+<sup>3</sup> Dem Direktor können weitere Aufgaben übertragen werden, die mit seinem Pflichtenheft gemäss Artikel 33 Absatz 1 des Gesetzes über die Pädagogische Hochschule Wallis vom 4. Oktober 1996 vereinbar sind. \*
 
-###### Art. 12 Adjunkten
+###### Art. 12 Direktionsadjunkten \*
 
-<sup>1</sup> Die Adjunkten sind für die ihnen zukommenden operativen Führungsaufgaben der PH-VS verantwortlich. Sie sind zudem für einen Sektor verantwortlich (Grundausbildung, Weiterbildung, Forschung und Entwicklung sowie Dienstleistungen), welcher zum Auftrag der PH-VS gehört.
+<sup>1</sup> Die Direktionsadjunkten sind für die ihnen zukommenden operativen Führungsaufgaben der PH-VS verantwortlich. Sie sind zudem für einen Sektor verantwortlich (Grundausbildung, Weiterbildung, Zusatzausbildung, Forschung und Entwicklung sowie Dienstleistungen), welcher zum Auftrag der PH-VS gehört. \*
 
-<sup>2</sup> Je nach Bedürfnissen der Schule und auf Antrag des Direktors können sie Unterrichtsaufgaben übernehmen, deren Umfang vom Staatsrat festgelegt wird. \*
+<sup>2</sup> Den Direktionsadjunkten können weitere Aufgaben (Unterricht, Forschung und Entwicklung, Dienstleistungen usw.) übertragen werden, die mit ihrem Pflichtenheft gemäss Artikel 34 Absatz 1 des Gesetzes über die Pädagogische Hochschule Wallis vom 4. Oktober 1996 vereinbar sind. \*
 
 <sup>3</sup> … \*
 
@@ -169,15 +200,23 @@ verordnet:
   -  die Berufseinführung,
   -  die Weiter- und Zusatzausbildung in schulischen Bereichen;
 - c) Tätigkeiten angewandter Forschung in Geistes- und Erziehungswissenschaft (nachfolgend: Forschung) sowie Entwicklung und Dienstleistungen;
-- d) besondere Aufgaben pädagogischer, wissenschaftlicher und administrativer Art insbesondere jene in der Verantwortung der Praxisbegleitung oder der Weiter- und Zusatzausbildung in jeder Einheit.
+- d) \* besondere Aufgaben pädagogischer, wissenschaftlicher und administrativer Art wie insbesondere die Leitung eines Studienganges, der pädagogischen Fachberatung, der transversalen Aufgaben oder des Bereiches der Weiter- und Zusatzausbildung in jeder der einzelnen Abteilungen.
 
-<sup>2</sup> In der Ausführung ihrer Tätigkeiten achten sie darauf, im Team zu arbeiten. In diesem Sinne nehmen sie obligatorisch an den gemeinsamen Tätigkeiten des Lehrpersonals teil, insbesondere an den durch die Direktion einberufenen Konferenzen. \*
+<sup>2</sup> Bei der Ausführung ihrer Tätigkeiten wird Teamarbeit gefördert. In diesem Sinne nehmen sie obligatorisch an den gemeinsamen Tätigkeiten des Lehrpersonals teil, insbesondere an den durch die Direktion einberufenen Konferenzen und Treffen des Lehrkörpers. \*
 
 <sup>3</sup> Im Allgemeinen unterhalten und entwickeln sie die erforderlichen Beziehungen zu betroffenen Kreisen.
 
-###### Art. 13a \* Konferenz des Lehrpersonals
+###### Art. 13a \* Studiengangsleiter \*
 
-<sup>1</sup> Die allgemeine Konferenz des Lehrpersonals versammelt sich mindestens einmal pro Semester.
+<sup>1</sup> Die Studiengangsleiter sind Professoren/Lehrbeauftragte oder Lehrbeauftragte, welche die allgemeine Leitung eines Studiengangs übernehmen, für die Qualität verantwortlich sind und an der strategischen Entwicklung teilnehmen. \*
+
+<sup>2</sup> Als Teil ihrer Tätigkeit und gemäss der jährlichen Anstellungsübersicht übernehmen die Studiengangsleiter die unter Artikel 13 beschriebenen Aufgaben. \*
+
+###### Art. 13b \* Konferenz des Lehrkörpers
+
+<sup>1</sup> Die allgemeine Konferenz des Lehrkörpers der PH-VS versammelt sich mindestens einmal pro Jahr.
+
+<sup>2</sup> Je nach Traktanden kann auch das übrige Personal der PH-VS teilnehmen.
 
 ###### Art. 14 Professoren/Lehrbeauftragte
 
@@ -187,17 +226,33 @@ verordnet:
 
 <sup>1</sup> Die Lehrbeauftragten sind angehalten, die unter Buchstabe a des Artikels 13 Absatz 1 vorgesehenen Tätigkeiten auszuführen. Sie können zudem aufgefordert werden, die Aufgaben, beziehungsweise Aufträge zu erfüllen, die unter Buchstabe b vorgesehen sind. \*
 
-###### Art. 16 Pflichtenheft und Pflichtenblatt
+###### Art. 16 Pflichtenheft und Anstellungsübersicht \*
 
 <sup>1</sup> Jedes Mitglied des Personals der PH-VS ist Inhaber eines Pflichtenheftes.
 
-<sup>2</sup> Die Pflichtenhefte der Professoren/Lehrbeauftragten und Lehrbeauftragten werden jährlich im Pflichtenblatt näher umschrieben, die den verschiedenen Tätigkeitsfeldern die zugewiesene Arbeitszeit festlegt.
+<sup>2</sup> Die Pflichtenhefte der Professoren/Lehrbeauftragten und Lehrbeauftragten werden von der Direktion jährlich in der Anstellungsübersicht näher beschrieben, wobei die Direktion den verschiedenen Tätigkeitsfeldern die dafür vorgesehene Arbeitszeit zuweist. \*
+
+<sup>3</sup> Die Anstellungsübersicht erlaubt die genaue Berechnung des Beschäftigungsgrades auf ein Verwaltungsjahr oder ein Semester. \*
+
+<sup>4</sup> Die Pflichtenhefte der pädagogischen Fachberater werden regelmässig in den durch die PH-VS definierten Aktionsplänen präzisiert und von der Dienststelle für Unterrichtswesen validiert. \*
 
 ###### Art. 16a \* Mittelbau
 
-<sup>1</sup> Die wissenschaftlichen Adjunkten erbringen einen wissenschaftlichen Beitrag zur Entwicklung des Gebiets, dem sie zugewiesen sind. Sie können verpflichtet werden, die Mitglieder des Lehrkörpers im Unterricht zu unterstützen und bei der Leitung von Projekten der angewandten Forschung und Entwicklung und bei Dienstleistungen mitzuwirken. Ihr Tätigkeitsbereich kann auf die Personalführung und die Verwaltung von materiellen Mitteln ausgedehnt werden.
+<sup>1</sup> Die wissenschaftlichen Adjunkten leisten einen wissenschaftlichen Beitrag zur Entwicklung jenes Bereichs, dem sie zugeteilt sind. Sie können verpflichtet werden, den Lehrkörper beim Unterricht zu unterstützen und bei der Führung von Projekten in der angewandten Forschung und Entwicklung sowie bei den Dienstleistungen mitzuarbeiten. Ihr Tätigkeitsbereich kann auf die Personalführung und die Verwaltung der administrativen und/oder materiellen Mittel ausgeweitet werden. \*
 
-<sup>2</sup> Die Assistenten erfüllen Aufgaben bei der angewandten Forschung und Entwicklung, beim Wissenstransfer und helfen im Unterricht bei der Durchführung von praktischen Arbeiten und Projekten.
+<sup>2</sup> Die Assistenten haben ähnliche Aktivitäten wie die wissenschaftlichen Adjunkten: Arbeiten in der angewandten Forschung - Entwicklung, im Transfer von Kenntnissen und/oder in der Lehrunterstützung im Rahmen von praktischen Arbeiten oder Projekten. Ihre Verantwortung umfasst weder die Leitung von Forschungsprojekten noch Aufgaben der Personalentwicklung und Personalführung. Ihre Anstellung ist zeitlich begrenzt gemäss Artikel 5 der vorliegenden Verordnung. \*
+
+###### Art. 16b \* Pädagogische Fachberater
+
+<sup>1</sup> Die pädagogischen Fachberater sind in der Regel Lehrpersonen, die vom zuständigen Departement je nach Bedarf Teilzeit und/oder für eine befristete Dauer angestellt werden, um besondere Aufgaben oder pädagogische Aufträge wahrzunehmen. Aufgrund der zeitlichen Limitierung ihres Mandates behalten die Lehrpersonen mit besonderen Funktionen den zeitlichen Anstellungsansatz, den Sie zur Zeit Ihrer Anstellung innehatten. Die pädagogischen Aufträge der Fachberater werden in einem von der PH-VS elaborierten Pflichtenheft und Aktionsplan beschrieben.
+
+<sup>2</sup> Im Rahmen des von der PH-VS und der Dienststelle für Unterrichtswesen validierten Aktionsplanes ist die Hauptaktivität der pädagogischen Fachberater die pädagogische Unterstützung vor Ort für die Lehrpersonen der öffentlichen Walliser Schulen gemäss den vom Departement definierten Prioritäten.
+
+<sup>3</sup> Die anderen Aktivitäten können unter anderen sein:
+
+- a) die Koordination mit den Professoren/Lehrbeauftragten, den Lehrbeauftragten und den Verantwortlichen für die pädagogische Fachberatung der PH-VS und mit den anderen pädagogischen Fachberatern;
+- b) die Ausführung der von der PH-VS erteilten Aufgaben gemäss von der Dienststelle für Unterrichtswesen validiertem Aktionsplan;
+- c) die persönliche Weiterbildung.
 
 # 5 Rechte
 
@@ -205,7 +260,9 @@ verordnet:
 
 <sup>1</sup> Der Lehrkörper hat Anspruch auf eine Besoldung gemäss der Besoldungstabelle und den Lohnkomponenten, wie sie in der besonderen Gesetzgebung festgelegt sind.
 
-<sup>2</sup> Das Gehalt des administrativen und technischen Personals wird gemäss der Gesetzgebung, welche das Gehalt der Beamten und Angestellten des Staates Wallis regelt, festgelegt.
+<sup>2</sup> Das Gehalt des administrativen und technischen Personals wird gemäss der Gesetzgebung, welche das Gehalt der Angestellten des Staates Wallis regelt, festgelegt. \*
+
+<sup>3</sup> Die pädagogischen Fachberater werden gemäss ihrer Anstellung in ihrer Basislohnklasse entlöhnt. Sie erhalten dazu eine zusätzliche spezifische Entschädigung gemäss dem Beschluss des Staatsrates. \*
 
 ###### Art. 18 Urheberrechte
 
@@ -215,41 +272,41 @@ verordnet:
 
 ###### Art. 19 Ferien
 
-<sup>1</sup> Die Professoren/Lehrbeauftragten und Lehrbeauftragten haben Anspruch auf sieben Wochen Ferien pro Jahr. Um die gute Ausführung der Arbeit nicht zu stören, organisieren sie ihre Ferien im Einverständnis mit der Direktion.
+<sup>1</sup> Die Professoren/Lehrbeauftragten, die Lehrbeauftragten und die pädagogischen Fachberater haben Anspruch auf sieben Wochen Ferien pro Jahr. Um die gute Ausführung der Arbeit nicht zu beeinträchtigen, organisieren sie ihre Ferien im Einverständnis mit der Direktion. \*
 
-<sup>2</sup> Der Ferienanspruch des Direktors und der Adjunkte, des administrativen und technischen Personals und des Mittelbaus entspricht demjenigen der Angestellten des Kantons Wallis. \*
+<sup>2</sup> Der Ferienanspruch des Direktors, der Adjunkten, des administrativen und technischen Personals und des Mittelbaus entspricht demjenigen des Staatspersonals. \*
 
 <sup>3</sup> Die Direktion der PH kann - aufgrund von Arbeits- und Sachzwängen - die Ferienzeit für das gesamte Personal der PH-VS festsetzen.
 
 ###### Art. 20 Spezialurlaube
 
-<sup>1</sup> Das gesamte Personal der PH hat Anspruch auf Spezialurlaube (Hochzeit, Geburt, Todesfälle, usw.) wie sie im Statut betreffend die Dienstverhältnisse der Beamten vorgesehen sind, insofern das Ereignis ausserhalb der Ferien eintrifft.
+<sup>1</sup> Das gesamte Personal der PH-VS hat gemäss Gesetz über das Personal des Staates Wallis Anrecht auf Sonderurlaub (Hochzeit, Geburt, Todesfall usw.), vorausgesetzt, das Ereignis trifft ausserhalb der Ferien ein. \*
 
 ###### Art. 21 Unbezahlte Urlaube
 
-<sup>1</sup> Der Staatsrat kann dem Lehrkörper unbezahlte Urlaube gewähren, insofern der Betrieb der PH-VS dadurch nicht beeinträchtigt wird.
+<sup>1</sup> Das Departement kann dem Lehrkörper und den Fachberatern unbezahlte Urlaube gewähren, sofern der Betrieb der PH-VS dadurch nicht beeinträchtigt wird. \*
 
 ###### Art. 22 Sabbatjahr
 
 <sup>1</sup> Das Sabbatjahr ist ein Urlaub, der im Allgemeinen den Professoren/Lehrbeauftragten und Lehrbeauftragten vorbehalten ist. Die Bewilligung erfolgt durch das Departement und kann nur denen erteilt werden, welche über ein berufliches, an die Tätigkeiten der PH-VS gebundenes Projekt, verfügen, das von der Direktion zugelassen und vom Departement gebilligt wird.
 
-<sup>2</sup> Der Staatsrat regelt die weiteren Bedingungen zur Erlangung eines Sabbatjahres.
+<sup>2</sup> Die Bedingungen zur Gewährung eines Sabbatjahrs sind im Reglement betreffend das Anstellungsverhältnis des Personals der Pädagogischen Hochschule Wallis vom 29. Juni 2005 festgelegt. \*
 
 ###### Art. 23 Berufsverband - Konsultation
 
-<sup>1</sup> Die Professoren/Lehrbeauftragten und Lehrbeauftragten können sich zu Berufsverbänden zusammenschliessen.
+<sup>1</sup> Die Professoren/Lehrbeauftragten, die Lehrbeauftragten und der Mittelbau können sich zu Berufsverbänden zusammenschliessen. \*
 
 <sup>2</sup> Die Berufsverbände werden in allen Fragen über das Statut konsultiert. Sie können Vorschläge unterbreiten.
 
 # 6 Aufgaben
 
-###### Art. 24 Jährliche Arbeitszeit
+###### Art. 24 Jahresarbeitszeit \*
 
-<sup>1</sup> Grundsätzlich entspricht die Arbeitszeit des Personals der PH-VS der in der kantonalen Verwaltung geltenden Arbeitszeit. Der Staatsrat kann für die Professoren/Lehrbeauftragten und Lehrbeauftragten die Arbeitszeit anpassen.
+<sup>1</sup> Grundsätzlich entspricht die Arbeitszeit des gesamten PH-Personals der in der Kantonsverwaltung geltenden Arbeitszeit. \*
 
-<sup>2</sup> Die im Teilamt angestellten Professoren/Lehrbeauftragten und Lehrbeauftragten leisten die im Ernennungsbeschluss festgelegte Arbeitszeit.
+<sup>2</sup> Die im Teilamt angestellten Professoren/Lehrbeauftragten, Lehrbeauftragten und pädagogischen Fachberater sowie der Mittelbau deren Jahresarbeitszeit in der Anstellungsverfügung festgelegt ist, müssen den verschiedenen Aktivitäten jene Zeit widmen, für die sie angestellt sind. \*
 
-<sup>3</sup> Die Arbeitszeit der Professoren/Lehrbeauftragten und Lehrbeauftragten wird jährlich gemäss Pflichtenblatt aufgeteilt.
+<sup>3</sup> Die Arbeitszeit der Professoren/Lehrbeauftragten und Lehrbeauftragten sowie diejenige des Mittelbaus wird jährlich gemäss Anstellungsübersicht aufgeteilt. Die Arbeitszeit der pädagogischen Fachberater wird gestützt auf den Aktionsplan aufgeteilt. \*
 
 ###### Art. 25 Gliederung der Arbeitszeit der Professoren/Lehrbeauftragten und Lehrbeauftragten
 
@@ -277,11 +334,13 @@ verordnet:
 
 ###### Art. 27 Verantwortlichkeit
 
-<sup>1</sup> Die Professoren/Lehrbeauftragten und Lehrbeauftragten sind für den ihnen anvertrauten Unterricht verantwortlich.
+<sup>1</sup> Die Professoren/Lehrbeauftragten und die Lehrbeauftragten sind für den ihnen anvertrauten Unterricht verantwortlich. \*
 
-<sup>2</sup> Die Professoren/Lehrbeauftragten und Lehrbeauftragten führen überdies persönlich und gewissenhaft die in ihrem Pflichtenheft vorgesehenen Aufgaben gemäss dem Pflichtenblatt aus. Sie sorgen darüber hinaus, dass die ausgeführten Arbeiten mit dem Qualitätssystem übereinstimmen.
+<sup>2</sup> Die Professoren/Lehrbeauftragten, die Lehrbeauftragten, der Mittelbau und die pädagogischen Fachberater führen überdies persönlich und gewissenhaft die in ihrem Pflichtenheft und allenfalls in ihrer Anstellungsübersicht oder in ihrem Aktionsplan vorgesehenen Aufgaben aus. Sie sorgen darüber hinaus, dass die ausgeführten Arbeiten mit dem Qualitätssystem übereinstimmen. \*
 
-<sup>3</sup> Ihre Leistungen werden jährlich evaluiert.
+<sup>3</sup> Ihre Aktivitäten und ihr Verhalten werden regelmässig mit der Hierarchie abgesprochen. \*
+
+<sup>4</sup> Die Direktion vergewissert sich, dass periodische Gespräche mit dem Personal geführt werden, die unter anderen die Aktivitäten und das Verhalten betreffen, dies jedes Mal, wenn sie es für nötig hält oder wenn es die Umstände verlangen. \*
 
 ###### Art. 28 Pädagogische Ausbildung
 
@@ -289,9 +348,11 @@ verordnet:
 
 ###### Art. 29 Weiterbildung
 
-<sup>1</sup> Die Professoren/Lehrbeauftragten und Lehrbeauftragten sind für ihre Weiterbildung verantwortlich und müssen sich deshalb fortwährend über die wissenschaftliche und pädagogische Entwicklung auf dem Laufenden halten.
+<sup>1</sup> Die Professoren/Lehrbeauftragten, die Lehrbeauftragten, der Mittelbau und die pädagogischen Fachberater sind für ihre Weiterbildung verantwortlich und müssen sich deshalb fortwährend über die wissenschaftliche und pädagogische Entwicklung auf dem Laufenden halten. \*
 
-<sup>2</sup> Die Direktion der PH-VS begünstigt die berufsspezifische Weiterbildung der Professoren/Lehrbeauftragten und Lehrbeauftragten.
+<sup>2</sup> Die Direktion der PH-VS begünstigt die berufsspezifische Entwicklung und die Weiterbildung der Professoren/Lehrbeauftragten, der Lehrbeauftragten, des Mittelbaus und der pädagogischen Fachberater. Die einzelnen Weiterbildungsaktivitäten werden auf der Anstellungsübersicht festgehalten. \*
+
+<sup>3</sup> Die Weiterbildung des Lehrkörpers der PH-VS und der pädagogischen Fachberater wird vom Departement reglementiert. \*
 
 ###### Art. 30 Amtsgeheimnis
 
@@ -299,88 +360,141 @@ verordnet:
 
 <sup>2</sup> Es darf vor Gericht nur mit ausdrücklicher Erlaubnis des Staatsrates über Tatsachen aussagen, die es in Ausübung seiner Funktion in Erfahrung gebracht hat. Diese Erlaubnis muss auch eingeholt werden, wenn das Anstellungsverhältnis aufgelöst ist.
 
-###### Art. 31 Nebenbeschäftigungen
+###### Art. 31 Nebenbeschäftigung \*
 
-<sup>1</sup> Dem Lehrkörper ist jede in ihrer Tätigkeit oder dem Ansehen der PH-VS abträgliche Nebenbeschäftigung untersagt.
+<sup>1</sup> Die Mitglieder des Lehrkörpers der PH-VS, der Mittelbau, die pädagogischen Fachberater und das administrative und das technische Personal dürfen einer Nebenbeschäftigung nachgehen, sofern sich diese nicht nachteilig auf ihre Tätigkeit oder auf das Image der PH-VS auswirkt. \*
 
-<sup>2</sup> Die Mitglieder des zugeteilten Personals der PH-VS mit einem Anstellungsverhältnis von 70 Prozent und mehr dürfen keiner lukrativen Nebenbeschäftigung ohne eine entsprechende Bewilligung des Staatsrates nachgehen. Grundsätzlich sind nachfolgende Tätigkeiten mit dem Lehrauftrag unvereinbar:
+<sup>2</sup> Unvereinbar mit der Tätigkeit eines Vollzeitangestellten sind: \*
 
-- a) die Ausübung einer Tätigkeit in Industrie und Handel;
-- b) die Mitgliedschaft in einem Verwaltungsrat, in der Direktion einer gewinnbringenden Gesellschaft ausser, wenn die Person im Interesse der Schule, im Auftrag des Staatsrates oder mit dessen Genehmigung handelt.
+- a) \* jede Ausübung eines Gewerbes und jeder Betrieb von Handelsgeschäften mit gewinnbringendem Zweck;
+- b) \* die Mitgliedschaft in einem Verwaltungsrat oder die Leitung einer Erwerbsgesellschaft, es sei denn, die Lehrperson handle im Auftrag des Staatsrates oder mit dessen Bewilligung im Auftrag eines Gemeinwesens.
+
+<sup>3</sup> Vor der Ausübung einer bezahlten Nebenbeschäftigung müssen Lehrpersonen der PH-VS mit einem Beschäftigungsgrad von über 75 Prozent bei der zuständigen Behörde einen schriftlichen Antrag auf eine Bewilligung einreichen und diese erlangen. \*
+
+<sup>4</sup> Ausnahmen können zugelassen werden, wenn es sich um Unternehmen mit Familiencharakter oder mit hauptsächlich allgemeinen Interessen handelt und wenn die durch die Tätigkeit beanspruchte Zeit und das dadurch erzielte Einkommen in einem kleinen Rahmen bleiben. \*
+
+<sup>5</sup> Die Ausübungsbewilligung für Nebenbeschäftigungen und die entsprechenden Bestimmungen (mögliche Herabsetzung des Beschäftigungsgrads und damit einhergehende Kürzung der Besoldung) werden in einer Weisung des Staatsrates geregelt. \*
 
 ###### Art. 32 Öffentliches Amt
 
-<sup>1</sup> Alle Mitglieder des Lehrkörpers, die für ein öffentliches Amt kandidieren, müssen die Ernennungsbehörde darüber schriftlich benachrichtigen. Diese nimmt davon Kenntnis, informiert den Gesuchsteller über allfällige Unvereinbarkeiten und macht ihn auf die daraus folgenden Konsequenzen - eingeschlossen lohnwirksame - aufmerksam.
+<sup>1</sup> Alle Mitglieder des Lehrkörpers, des Mittelbaus, des administrativen und technischen Personals sowie alle Fachberater, die für ein öffentliches Amt kandidieren, müssen die Anstellungsbehörde darüber schriftlich benachrichtigen. Diese nimmt davon Kenntnis, informiert den Gesuchsteller über allfällige Unvereinbarkeiten und macht ihn auf die daraus folgenden Konsequenzen - eingeschlossen lohnwirksame - aufmerksam. \*
 
 ###### Art. 33 Geschenke oder andere Vorteile
 
 <sup>1</sup> Das gesamte Personal darf weder für sich noch für andere Geschenke oder sonstige Vorteile beanspruchen, annehmen oder sich versprechen lassen, wenn dies aufgrund seiner amtlichen Stellung geschieht.
 
-###### Art. 34 Disziplinarverfahren
+###### Art. 34 Disziplinarrecht \*
 
-<sup>1</sup> Das Personal der PH ist den Disziplinarmassnahmen des Beamtengesetzes unterstellt.
+<sup>1</sup> Das Personal der PH-VS ist dem Disziplinarrecht unterstellt, das für die Angestellten des Staates Wallis gilt. \*
 
-###### Art. 35 Ruhegehaltskasse
+###### Art. 35 Berufliche Vorsorge \*
 
-<sup>1</sup> Das Personal der PH-VS, welches der obligatorischen Berufsvorsorge unterliegt, muss der beruflichen Vorsorgekasse für das Personal des Staates Wallis beitreten.
+<sup>1</sup> Unter Vorbehalt der spezifischen gesetzlichen Bestimmungen ist das Lehrpersonal der PH-VS gegen die wirtschaftlichen Folgen von Alter, Invalidität und Tod bei der PKWAL versichert. \*
 
 # 7 Anstellung, Abänderung sowie Beendigung des Dienstverhältnisses
 
-###### Art. 36 Provisorische Ernennung
+###### Art. 36 Anstellung auf Probe \*
 
-<sup>1</sup> Die Mitglieder des Lehrkörpers werden für die Dauer von zwei Jahren provisorisch ernannt.
+<sup>1</sup> In der Regel werden die Mitglieder des Lehrkörpers und die Fachberater für ein Jahr auf Probe angestellt. \*
 
-<sup>2</sup> Ausnahmsweise kann diese provisorische Ernennung einmal aber höchstens für zwei Jahre verlängert werden, sofern hinreichende Gründe vorhanden sind.
+<sup>2</sup> Die zuständige Behörde kann die Anstellung auf Probe um ein Jahr verlängern, um es der Person zu ermöglichen, ihre Leistungen oder ihr Verhalten zu verbessern. Die Verlängerung wird bis zum 1. Mai mitgeteilt. \*
 
-###### Art. 37 Auflösung des provisorischen Dienstverhältnisses
+<sup>3</sup> Während einer Anstellung auf Probe kann das Dienstverhältnis grundsätzlich beidseitig nur auf Ende des Verwaltungsjahres durch eine entsprechende schriftliche Mitteilung bis spätestens 1. Mai gekündigt werden. Diese Fristen können im gegenseitigen Einverständnis abgeändert werden. \*
 
-<sup>1</sup> Während der Dauer des provisorischen Dienstverhältnisses ist die Kündigung von beiden Seiten auf Ende des Verwaltungsjahres unter Einhaltung einer Voranzeigefrist von mindestens vier Monaten zulässig.
+###### Art. 37 Anstellung als Gastdozent \*
 
-###### Art. 38 Definitive Ernennung
+<sup>1</sup> Die Direktion der PH-VS kann je nach budgetären Verfügbarkeiten und mit dem Einverständnis der Dienststelle, der sie angegliedert ist, für eine bestimmte Zeitdauer aber maximal für ein Jahr Gastdozenten anstellen. \*
 
-<sup>1</sup> Mindestens vier Monate vor Beendigung des provisorischen Dienstverhältnisses muss die zuständige Ernennungsbehörde die Lehrperson über einen der folgenden Punkte in Kenntnis setzen:
+<sup>2</sup> Mit Ausnahme der Anstellungsdauer gelten für die Gastdozenten die gleichen Bestimmungen wie für die Professoren/Lehrbeauftragte und die Lehrbeauftragte. \*
 
-- a) den Ernennungsbeschluss für die laufende Verwaltungsperiode, aber im Maximum für die gesamte Dauer der Verwaltungsperiode;
-- b) ausnahmsweise die Verlängerung der provisorischen Ernennung;
-- c) den Beschluss über die Auflösung des Dienstverhältnisses.
+###### Art. 38 Unbefristete Anstellung \*
 
-###### Art. 39 Rücktritt
+<sup>1</sup> Im Allgemeinen folgt auf eine Anstellung auf Probe die unbefristete Anstellung. \*
 
-<sup>1</sup> Das für eine Verwaltungsperiode ernannte Personal kann seinen Rücktritt auf Ende eines Verwaltungsjahres unter Einhaltung einer Frist von sechs Monaten einreichen.
+- a) \* …
+- b) \* …
+- c) \* …
 
-<sup>2</sup> Auf Verlangen der betroffenen Person kann die Ernennungsbehörde einen Rücktritt auch im Verlaufe des Jahres akzeptieren, wenn dadurch das gute Funktionieren der PH nicht beeinträchtigt wird.
+<sup>2</sup> Die unbefristete Anstellung erfolgt gestützt auf einen Bericht der Schuldirektion per schriftlichen Neuentscheid der zuständigen Behörde. \*
 
-###### Art. 40 Aufhebung einer Stelle
+###### Art. 38a \* Befristete Anstellung
 
-<sup>1</sup> Im Falle einer vollständigen oder teilweisen Aufhebung einer Stelle kann das Dienstverhältnis des für die Verwaltungsperiode ernannten Personals auf Ende des Verwaltungsjahres unter Einhaltung einer Voranzeigefrist von mindestens sechs Monaten vollständig oder teilweise aufgelöst werden.
+<sup>1</sup> Am Ende der Anstellung auf Probe und soweit die Person zufriedenstellend arbeitet, bildet die Anstellung auf befristete Dauer eine Ausnahme und muss durch spezielle Umstände oder durch gegenseitige Vereinbarung gerechtfertigt sein.
 
-<sup>2</sup> Wird eine Stelle im Sinne des vorgenannten Absatzes aufgehoben, schlägt die Ernennungsbehörde der betroffenen Lehrkraft nach Möglichkeit eine andere, ihren Fähigkeiten entsprechende Stelle vor.
+###### Art. 38b \* Beendigung des Dienstverhältnisses
 
-###### Art. 40a \*
+<sup>1</sup> Das Dienstverhältnis endet ohne Kündigung:
 
-<sup>1</sup> Je nach Bedürfnissen der Schule kann der Staatsrat im Verlauf der Verwaltungsperiode entscheiden, eine Funktion, beziehungsweise die Besoldung der betreffenden Lehrpersonen zu ändern.
+- a) beim Erreichen der von der AHV gesetzlich vorgesehenen Altersgrenze;
+- b) beim Tod des Betroffenen;
+- c) drei Monate nach dem Verschollensein des Betroffenen bei Todesgefahr oder ohne Nachricht zu hinterlassen;
+- d) nach Ablauf der befristeten Anstellung, ausser bei einer Verlängerung der Anstellung.
 
-###### Art. 41 Ausserordentliche Kündigung
+###### Art. 38c \* Altersgrenze AHV
 
-<sup>1</sup> Wenn ausreichende Gründe vorliegen, kann die Ernennungsbehörde dem Lehrkörper jederzeit kündigen.
+<sup>1</sup> Die Altersgrenze, welche vom Mitglied des Lehrkörpers oder des pädagogischen Fachberaters für die Ausübung seiner Tätigkeit festgelegt ist, ist die gesetzliche AHV Altersgrenze.
 
-###### Art. 42 Erneuerung des Anstellungsverhältnisses
+<sup>2</sup> In gegenseitigem Einverständnis zwischen dem Mitglied des Lehrkörpers oder dem pädagogischen Fachberater und der zuständigen Behörde kann der Arbeitsvertrag über das AHV-Alter hinaus verlängert werden, dies bis höchstens zum Ende des laufenden Verwaltungsjahres.
 
-<sup>1</sup> Ohne anderslautenden Entscheid der Ernennungsbehörde aufgrund objektiv vorliegender Gründe wird am Ende der Verwaltungsperiode das Anstellungsverhältnis für die nächste Verwaltungsperiode stillschweigend erneuert.
+<sup>3</sup> Die endgültige Auflösung des Dienstverhältnisses findet grundsätzlich am Ende des Monats statt, in dem das Mitglied des Lehrkörpers oder der Fachberater die Altersgrenze erreicht.
 
-<sup>2</sup> Unter bestimmten Umständen kann die Ernennungsbehörde die Erneuerung mit Vorbehalten versehen, sowie mit einem allgemeinen Vorbehalt wegen Umstrukturierungen und/oder Reduzierungen/Abbau von Stellen während der Verwaltungsperiode.
+<sup>4</sup> Für die in Absatz 2 geregelten Fälle wird die Besoldung des Mitglieds des Lehrkörpers oder des Fachberaters um die Höhe der von der Vorsorgekasse ausbezahlten Rente gekürzt und dies ab ihrer ersten Auszahlung. Die Vorsorgekasse informiert die zuständige Dienststelle des Departements und die Kantonale Finanzverwaltung über die Auszahlung und deren Höhe. Die AHV-Rente steht der betroffenen Lehrperson zu.
 
-###### Art. 43 Entscheid der Nicht-Erneuerung oder Erneuerung mit Vorbehalt
+###### Art. 38d \* Ordentliche Kündigung einer befristeten Anstellung durch die zuständige Behörde
 
-<sup>1</sup> Der Entscheid der Ernennungsbehörde, das Dienstverhältnis nicht oder nur unter Vorbehalt zu erneuern muss spätestens sechs Monate vor Ablauf der Verwaltungsperiode bekannt gegeben werden.
+<sup>1</sup> Bei unbefristeten Anstellungen kann die zuständige Behörde das Dienstverhältnis aus objektiven Gründen auf Ende des Verwaltungsjahres durch eine entsprechende schriftliche Verfügung spätestens bis zum 1. März kündigen.
+
+###### Art. 38e \* Kündigung einer unbefristeten Anstellung durch die zuständige Anstellungsbehörde bei bleibender Arbeitsunfähigkeit - Pensionierung
+
+<sup>1</sup> Für das der vorliegenden Verordnung unterstellte Personal sind die Bestimmungen des Gesetzes über das Personal des Staates Wallis anwendbar.
+
+###### Art. 39 Kündigung \*
+
+<sup>1</sup> Lehrpersonen mit einer unbefristeten Anstellung können das Dienstverhältnis auf Ende des laufenden Verwaltungsjahres mittels schriftlicher Kündigung bis spätestens 1. Mai auflösen. \*
+
+<sup>2</sup> Auf Antrag der betroffenen Person kann die zuständige Behörde eine Kündigung im Verlaufe des Jahres annehmen, sofern der reibungslose Betrieb der PH-VS nicht darunter leidet. \*
+
+###### Art. 40 Aufheben einer Stelle \*
+
+<sup>1</sup> Wird eine Stelle ganz oder teilweise aufgehoben, kann das Dienstverhältnis einer Lehrperson, die befristet oder unbefristet angestellt ist, durch einen spätestens per 1. Mai zugestellten Beschluss aufgelöst oder ihr Beschäftigungsgrad herabgesetzt werden. \*
+
+<sup>2</sup> Wird eine Stelle im Sinne des vorgenannten Absatzes aufgehoben, schlägt die zuständige Behörde der betroffenen Lehrperson nach Möglichkeit eine andere, ihren Fähigkeiten entsprechende Stelle vor. \*
+
+<sup>3</sup> Im Falle der Aufhebung einer Stelle, wie sie in Absatz 1 beschrieben wird, erleichtert die Anstellungsbehörde dem Betroffenen die Suche nach einer anderen Stelle. \*
+
+###### Art. 40a \* …
+
+###### Art. 41 Fristlose Auflösung aus wichtigen Gründen \*
+
+<sup>1</sup> Die zuständige Behörde kann eine Anstellung jederzeit aus wichtigen Gründen fristlos auflösen. \*
+
+<sup>2</sup> Als wichtiger Grund gilt namentlich jeder Umstand, unter welchem dem Arbeitgeber nach Treu und Glauben die Fortsetzung des Dienstverhältnisses nicht mehr zugemutet werden kann. \*
+
+<sup>3</sup> Das Verfahren zur Auflösung aus wichtigen Gründen kann anstelle eines Disziplinarverfahrens verwendet werden. \*
+
+###### Art. 41a \* Kündigung einer befristeten Anstellung
+
+<sup>1</sup> Befristete Anstellungen können vor Ende des Vertrags in gegenseitigem Einvernehmen der Parteien oder falls wichtige Gründe vorliegen, aufgelöst werden.
+
+###### Art. 41b \* Zuständigkeit
+
+<sup>1</sup> Die für die Auflösung zuständige Behörde ist die Anstellungsbehörde.
+
+###### Art. 41c \* Auswirkungen einer rechtlich unbegründeten Kündigung
+
+<sup>1</sup> Bei rechtlich unbegründeten Kündigungen gelten analog die Bestimmungen des Personals des Staates Wallis.
+
+###### Art. 42 \* …
+
+###### Art. 43 \* …
 
 # 8 Rechtsweg
 
 ###### Art. 44 Beschwerdeinstanzen
 
-<sup>1</sup> Gegen Verfügungen des Staatsrates, die in Anwendung der vorliegenden Verordnung erlassen werden, kann beim Kantonsgericht Beschwerde erhoben werden.
+<sup>1</sup> Gegen Entscheide des Staatsrates, die in Anwendung der vorliegenden Verordnung erlassen werden, kann beim Kantonsgericht Beschwerde eingereicht werden. \*
 
-<sup>2</sup> Gegen Verfügungen der Direktion, die in Anwendung der vorliegenden Verordnung erlassen werden, ist der Staatsrat Beschwerdeinstanz.
+<sup>2</sup> Gegen Entscheide des Departements und der Direktion, die in Anwendung der vorliegenden Verordnung erlassen werden, kann beim Staatsrat Beschwerde eingereicht werden. \*
 
 <sup>3</sup> Das Beschwerdeverfahren erfolgt nach dem Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege.
 
@@ -430,38 +544,322 @@ CSW RO/AGS 2001 f 113 | d 117
 | 19.09.2007 | 01.09.2008 | Art. 10a | eingefügt | BO/Abl. 50/2008 |
 | 19.09.2007 | 01.09.2008 | Art. 16a | eingefügt | BO/Abl. 50/2008 |
 | 19.09.2007 | 01.09.2008 | Art. 19 Abs. 2 | geändert | BO/Abl. 50/2008 |
+| 20.09.2017 | 01.01.2017 | Erlasstitel | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 1 Abs. 2 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 1 Abs. 3 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 2 Abs. 1 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 2 Abs. 1, a) | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 2 Abs. 1, b) | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 2 Abs. 1, c) | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 2 Abs. 1, d) | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 2 Abs. 1, e) | eingefügt | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 2 Abs. 2 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 2 Abs. 3 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 2 Abs. 4 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Titel 2 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 3 | Titel geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 3 Abs. 1 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 3 Abs. 1, a) | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 3 Abs. 2 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 3a | eingefügt | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 4 Abs. 1 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 4a | eingefügt | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Titel 3 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 5 | Titel geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 5 Abs. 1 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 5 Abs. 1<sup>bis</sup> | eingefügt | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 5 Abs. 1<sup>ter</sup> | eingefügt | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 5 Abs. 2 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 5 Abs. 3 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 7 | Titel geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 7 Abs. 1 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 7 Abs. 1, a) | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 7 Abs. 1, e) | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 7 Abs. 1, f) | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 7 Abs. 1, g) | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 7 Abs. 1, h) | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 7 Abs. 1, i) | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 7 Abs. 1, j) | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 7 Abs. 2 | aufgehoben | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 8 Abs. 1 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 9 | aufgehoben | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 10 | Titel geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 10 Abs. 1 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 10 Abs. 1, a) | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 10 Abs. 1, c) | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 10 Abs. 1, f) | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 10 Abs. 1, g) | eingefügt | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 10 Abs. 1<sup>bis</sup> | eingefügt | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 10 Abs. 2 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 10 Abs. 3 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 10a | Titel geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 10a Abs. 1 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 10a Abs. 1, a) | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 10a Abs. 1, b) | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 10a Abs. 1, c) | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 10a Abs. 1, d) | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 10a Abs. 1, e) | eingefügt | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 10b | eingefügt | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 11 Abs. 3 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 12 | Titel geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 12 Abs. 1 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 12 Abs. 2 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 13 Abs. 1, d) | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 13 Abs. 2 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 13a | Titel geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 13a Abs. 1 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 13a Abs. 2 | eingefügt | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 13b | eingefügt | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 16 | Titel geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 16 Abs. 2 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 16 Abs. 3 | eingefügt | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 16 Abs. 4 | eingefügt | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 16a Abs. 1 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 16a Abs. 2 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 16b | eingefügt | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 17 Abs. 2 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 17 Abs. 3 | eingefügt | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 19 Abs. 1 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 19 Abs. 2 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 20 Abs. 1 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 21 Abs. 1 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 22 Abs. 2 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 23 Abs. 1 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 24 | Titel geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 24 Abs. 1 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 24 Abs. 2 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 24 Abs. 3 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 27 Abs. 1 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 27 Abs. 2 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 27 Abs. 3 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 27 Abs. 4 | eingefügt | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 29 Abs. 1 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 29 Abs. 2 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 29 Abs. 3 | eingefügt | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 31 | Titel geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 31 Abs. 1 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 31 Abs. 2 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 31 Abs. 2, a) | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 31 Abs. 2, b) | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 31 Abs. 3 | eingefügt | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 31 Abs. 4 | eingefügt | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 31 Abs. 5 | eingefügt | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 32 Abs. 1 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 34 | Titel geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 34 Abs. 1 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 35 | Titel geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 35 Abs. 1 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 36 | Titel geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 36 Abs. 1 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 36 Abs. 2 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 36 Abs. 3 | eingefügt | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 37 | Titel geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 37 Abs. 1 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 37 Abs. 2 | eingefügt | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 38 | Titel geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 38 Abs. 1 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 38 Abs. 1, a) | aufgehoben | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 38 Abs. 1, b) | aufgehoben | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 38 Abs. 1, c) | aufgehoben | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 38 Abs. 2 | eingefügt | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 38a | eingefügt | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 38b | eingefügt | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 38c | eingefügt | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 38d | eingefügt | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 38e | eingefügt | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 39 | Titel geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 39 Abs. 1 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 39 Abs. 2 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 40 | Titel geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 40 Abs. 1 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 40 Abs. 2 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 40 Abs. 3 | eingefügt | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 40a | aufgehoben | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 41 | Titel geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 41 Abs. 1 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 41 Abs. 2 | eingefügt | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 41 Abs. 3 | eingefügt | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 41a | eingefügt | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 41b | eingefügt | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 41c | eingefügt | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 42 | aufgehoben | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 43 | aufgehoben | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 44 Abs. 1 | geändert | BO/Abl. 39/2017 |
+| 20.09.2017 | 01.01.2017 | Art. 44 Abs. 2 | geändert | BO/Abl. 39/2017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 12.01.2000 | 01.03.2001 | Erstfassung | RO/AGS 2001 f 113 \| d 117 |
+| Erlasstitel | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 1 Abs. 2 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 1 Abs. 3 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 2 Abs. 1 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 2 Abs. 1, a) | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 2 Abs. 1, b) | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
 | Art. 2 Abs. 1, c) | 19.09.2007 | 01.09.2008 | geändert | BO/Abl. 50/2008 |
+| Art. 2 Abs. 1, c) | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 2 Abs. 1, d) | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 2 Abs. 1, e) | 20.09.2017 | 01.01.2017 | eingefügt | BO/Abl. 39/2017 |
+| Art. 2 Abs. 2 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 2 Abs. 3 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
 | Art. 2 Abs. 4 | 19.09.2007 | 01.09.2008 | eingefügt | BO/Abl. 50/2008 |
+| Art. 2 Abs. 4 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
 | Titel 2 | 19.09.2007 | 01.09.2008 | geändert | BO/Abl. 50/2008 |
+| Titel 2 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 3 | 20.09.2017 | 01.01.2017 | Titel geändert | BO/Abl. 39/2017 |
 | Art. 3 Abs. 1 | 16.08.2006 | 01.09.2006 | geändert | BO/Abl. 20/2007 |
+| Art. 3 Abs. 1 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
 | Art. 3 Abs. 1, a) | 16.08.2006 | 01.09.2006 | geändert | BO/Abl. 20/2007 |
+| Art. 3 Abs. 1, a) | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
 | Art. 3 Abs. 1, b) | 16.08.2006 | 01.09.2006 | geändert | BO/Abl. 20/2007 |
 | Art. 3 Abs. 1, c) | 16.08.2006 | 01.09.2006 | eingefügt | BO/Abl. 20/2007 |
+| Art. 3 Abs. 2 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 3a | 20.09.2017 | 01.01.2017 | eingefügt | BO/Abl. 39/2017 |
 | Art. 4 Abs. 1 | 19.09.2007 | 01.09.2008 | geändert | BO/Abl. 50/2008 |
+| Art. 4 Abs. 1 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 4a | 20.09.2017 | 01.01.2017 | eingefügt | BO/Abl. 39/2017 |
+| Titel 3 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 5 | 20.09.2017 | 01.01.2017 | Titel geändert | BO/Abl. 39/2017 |
 | Art. 5 Abs. 1 | 19.09.2007 | 01.09.2008 | geändert | BO/Abl. 50/2008 |
+| Art. 5 Abs. 1 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 5 Abs. 1<sup>bis</sup> | 20.09.2017 | 01.01.2017 | eingefügt | BO/Abl. 39/2017 |
+| Art. 5 Abs. 1<sup>ter</sup> | 20.09.2017 | 01.01.2017 | eingefügt | BO/Abl. 39/2017 |
+| Art. 5 Abs. 2 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
 | Art. 5 Abs. 3 | 19.09.2007 | 01.09.2008 | eingefügt | BO/Abl. 50/2008 |
+| Art. 5 Abs. 3 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
 | Art. 6 Abs. 1 | 19.09.2007 | 01.09.2008 | geändert | BO/Abl. 50/2008 |
+| Art. 7 | 20.09.2017 | 01.01.2017 | Titel geändert | BO/Abl. 39/2017 |
+| Art. 7 Abs. 1 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 7 Abs. 1, a) | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
 | Art. 7 Abs. 1, b) | 16.08.2006 | 01.09.2006 | geändert | BO/Abl. 20/2007 |
 | Art. 7 Abs. 1, c) | 16.08.2006 | 01.09.2006 | geändert | BO/Abl. 20/2007 |
 | Art. 7 Abs. 1, e) | 16.08.2006 | 01.09.2006 | geändert | BO/Abl. 20/2007 |
+| Art. 7 Abs. 1, e) | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
 | Art. 7 Abs. 1, f) | 16.08.2006 | 01.09.2006 | geändert | BO/Abl. 20/2007 |
+| Art. 7 Abs. 1, f) | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
 | Art. 7 Abs. 1, g) | 16.08.2006 | 01.09.2006 | geändert | BO/Abl. 20/2007 |
+| Art. 7 Abs. 1, g) | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
 | Art. 7 Abs. 1, h) | 16.08.2006 | 01.09.2006 | eingefügt | BO/Abl. 20/2007 |
+| Art. 7 Abs. 1, h) | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
 | Art. 7 Abs. 1, i) | 16.08.2006 | 01.09.2006 | eingefügt | BO/Abl. 20/2007 |
+| Art. 7 Abs. 1, i) | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
 | Art. 7 Abs. 1, j) | 16.08.2006 | 01.09.2006 | eingefügt | BO/Abl. 20/2007 |
+| Art. 7 Abs. 1, j) | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
 | Art. 7 Abs. 2 | 16.08.2006 | 01.09.2006 | geändert | BO/Abl. 20/2007 |
+| Art. 7 Abs. 2 | 20.09.2017 | 01.01.2017 | aufgehoben | BO/Abl. 39/2017 |
+| Art. 8 Abs. 1 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 9 | 20.09.2017 | 01.01.2017 | aufgehoben | BO/Abl. 39/2017 |
+| Art. 10 | 20.09.2017 | 01.01.2017 | Titel geändert | BO/Abl. 39/2017 |
+| Art. 10 Abs. 1 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 10 Abs. 1, a) | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 10 Abs. 1, c) | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 10 Abs. 1, f) | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 10 Abs. 1, g) | 20.09.2017 | 01.01.2017 | eingefügt | BO/Abl. 39/2017 |
+| Art. 10 Abs. 1<sup>bis</sup> | 20.09.2017 | 01.01.2017 | eingefügt | BO/Abl. 39/2017 |
+| Art. 10 Abs. 2 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 10 Abs. 3 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
 | Art. 10a | 19.09.2007 | 01.09.2008 | eingefügt | BO/Abl. 50/2008 |
+| Art. 10a | 20.09.2017 | 01.01.2017 | Titel geändert | BO/Abl. 39/2017 |
+| Art. 10a Abs. 1 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 10a Abs. 1, a) | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 10a Abs. 1, b) | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 10a Abs. 1, c) | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 10a Abs. 1, d) | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 10a Abs. 1, e) | 20.09.2017 | 01.01.2017 | eingefügt | BO/Abl. 39/2017 |
+| Art. 10b | 20.09.2017 | 01.01.2017 | eingefügt | BO/Abl. 39/2017 |
+| Art. 11 Abs. 3 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 12 | 20.09.2017 | 01.01.2017 | Titel geändert | BO/Abl. 39/2017 |
+| Art. 12 Abs. 1 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
 | Art. 12 Abs. 2 | 16.08.2006 | 01.09.2006 | geändert | BO/Abl. 20/2007 |
+| Art. 12 Abs. 2 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
 | Art. 12 Abs. 3 | 16.08.2006 | 01.09.2006 | aufgehoben | BO/Abl. 20/2007 |
+| Art. 13 Abs. 1, d) | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
 | Art. 13 Abs. 2 | 16.08.2006 | 01.09.2006 | geändert | BO/Abl. 20/2007 |
+| Art. 13 Abs. 2 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
 | Art. 13a | 16.08.2006 | 01.09.2006 | eingefügt | BO/Abl. 20/2007 |
+| Art. 13a | 20.09.2017 | 01.01.2017 | Titel geändert | BO/Abl. 39/2017 |
+| Art. 13a Abs. 1 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 13a Abs. 2 | 20.09.2017 | 01.01.2017 | eingefügt | BO/Abl. 39/2017 |
+| Art. 13b | 20.09.2017 | 01.01.2017 | eingefügt | BO/Abl. 39/2017 |
 | Art. 15 Abs. 1 | 16.08.2006 | 01.09.2006 | geändert | BO/Abl. 20/2007 |
+| Art. 16 | 20.09.2017 | 01.01.2017 | Titel geändert | BO/Abl. 39/2017 |
+| Art. 16 Abs. 2 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 16 Abs. 3 | 20.09.2017 | 01.01.2017 | eingefügt | BO/Abl. 39/2017 |
+| Art. 16 Abs. 4 | 20.09.2017 | 01.01.2017 | eingefügt | BO/Abl. 39/2017 |
 | Art. 16a | 19.09.2007 | 01.09.2008 | eingefügt | BO/Abl. 50/2008 |
+| Art. 16a Abs. 1 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 16a Abs. 2 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 16b | 20.09.2017 | 01.01.2017 | eingefügt | BO/Abl. 39/2017 |
+| Art. 17 Abs. 2 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 17 Abs. 3 | 20.09.2017 | 01.01.2017 | eingefügt | BO/Abl. 39/2017 |
+| Art. 19 Abs. 1 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
 | Art. 19 Abs. 2 | 19.09.2007 | 01.09.2008 | geändert | BO/Abl. 50/2008 |
+| Art. 19 Abs. 2 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 20 Abs. 1 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 21 Abs. 1 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 22 Abs. 2 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 23 Abs. 1 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 24 | 20.09.2017 | 01.01.2017 | Titel geändert | BO/Abl. 39/2017 |
+| Art. 24 Abs. 1 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 24 Abs. 2 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 24 Abs. 3 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 27 Abs. 1 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 27 Abs. 2 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 27 Abs. 3 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 27 Abs. 4 | 20.09.2017 | 01.01.2017 | eingefügt | BO/Abl. 39/2017 |
+| Art. 29 Abs. 1 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 29 Abs. 2 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 29 Abs. 3 | 20.09.2017 | 01.01.2017 | eingefügt | BO/Abl. 39/2017 |
+| Art. 31 | 20.09.2017 | 01.01.2017 | Titel geändert | BO/Abl. 39/2017 |
+| Art. 31 Abs. 1 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 31 Abs. 2 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 31 Abs. 2, a) | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 31 Abs. 2, b) | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 31 Abs. 3 | 20.09.2017 | 01.01.2017 | eingefügt | BO/Abl. 39/2017 |
+| Art. 31 Abs. 4 | 20.09.2017 | 01.01.2017 | eingefügt | BO/Abl. 39/2017 |
+| Art. 31 Abs. 5 | 20.09.2017 | 01.01.2017 | eingefügt | BO/Abl. 39/2017 |
+| Art. 32 Abs. 1 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 34 | 20.09.2017 | 01.01.2017 | Titel geändert | BO/Abl. 39/2017 |
+| Art. 34 Abs. 1 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 35 | 20.09.2017 | 01.01.2017 | Titel geändert | BO/Abl. 39/2017 |
+| Art. 35 Abs. 1 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 36 | 20.09.2017 | 01.01.2017 | Titel geändert | BO/Abl. 39/2017 |
+| Art. 36 Abs. 1 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 36 Abs. 2 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 36 Abs. 3 | 20.09.2017 | 01.01.2017 | eingefügt | BO/Abl. 39/2017 |
+| Art. 37 | 20.09.2017 | 01.01.2017 | Titel geändert | BO/Abl. 39/2017 |
+| Art. 37 Abs. 1 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 37 Abs. 2 | 20.09.2017 | 01.01.2017 | eingefügt | BO/Abl. 39/2017 |
+| Art. 38 | 20.09.2017 | 01.01.2017 | Titel geändert | BO/Abl. 39/2017 |
+| Art. 38 Abs. 1 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 38 Abs. 1, a) | 20.09.2017 | 01.01.2017 | aufgehoben | BO/Abl. 39/2017 |
+| Art. 38 Abs. 1, b) | 20.09.2017 | 01.01.2017 | aufgehoben | BO/Abl. 39/2017 |
+| Art. 38 Abs. 1, c) | 20.09.2017 | 01.01.2017 | aufgehoben | BO/Abl. 39/2017 |
+| Art. 38 Abs. 2 | 20.09.2017 | 01.01.2017 | eingefügt | BO/Abl. 39/2017 |
+| Art. 38a | 20.09.2017 | 01.01.2017 | eingefügt | BO/Abl. 39/2017 |
+| Art. 38b | 20.09.2017 | 01.01.2017 | eingefügt | BO/Abl. 39/2017 |
+| Art. 38c | 20.09.2017 | 01.01.2017 | eingefügt | BO/Abl. 39/2017 |
+| Art. 38d | 20.09.2017 | 01.01.2017 | eingefügt | BO/Abl. 39/2017 |
+| Art. 38e | 20.09.2017 | 01.01.2017 | eingefügt | BO/Abl. 39/2017 |
+| Art. 39 | 20.09.2017 | 01.01.2017 | Titel geändert | BO/Abl. 39/2017 |
+| Art. 39 Abs. 1 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 39 Abs. 2 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 40 | 20.09.2017 | 01.01.2017 | Titel geändert | BO/Abl. 39/2017 |
+| Art. 40 Abs. 1 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 40 Abs. 2 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 40 Abs. 3 | 20.09.2017 | 01.01.2017 | eingefügt | BO/Abl. 39/2017 |
 | Art. 40a | 16.08.2006 | 01.09.2006 | eingefügt | BO/Abl. 20/2007 |
+| Art. 40a | 20.09.2017 | 01.01.2017 | aufgehoben | BO/Abl. 39/2017 |
+| Art. 41 | 20.09.2017 | 01.01.2017 | Titel geändert | BO/Abl. 39/2017 |
+| Art. 41 Abs. 1 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 41 Abs. 2 | 20.09.2017 | 01.01.2017 | eingefügt | BO/Abl. 39/2017 |
+| Art. 41 Abs. 3 | 20.09.2017 | 01.01.2017 | eingefügt | BO/Abl. 39/2017 |
+| Art. 41a | 20.09.2017 | 01.01.2017 | eingefügt | BO/Abl. 39/2017 |
+| Art. 41b | 20.09.2017 | 01.01.2017 | eingefügt | BO/Abl. 39/2017 |
+| Art. 41c | 20.09.2017 | 01.01.2017 | eingefügt | BO/Abl. 39/2017 |
+| Art. 42 | 20.09.2017 | 01.01.2017 | aufgehoben | BO/Abl. 39/2017 |
+| Art. 43 | 20.09.2017 | 01.01.2017 | aufgehoben | BO/Abl. 39/2017 |
+| Art. 44 Abs. 1 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
+| Art. 44 Abs. 2 | 20.09.2017 | 01.01.2017 | geändert | BO/Abl. 39/2017 |
