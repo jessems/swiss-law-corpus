@@ -5,17 +5,19 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/221_221_221"
 title: "Loi fédérale du 24 juin 1977 sur la compétence en matière d'assistance des personnes dans le besoin (Loi fédérale en matière d'assistance, LAS)"
 short: "LAS"
 lang: "fr"
-version: "2016-09-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/221_221_221/20160913/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-221_221_221-20160913-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/221_221_221/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-221_221_221-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-851.1
 Loi fédérale
 sur la compétence en matière d’assistance
 des personnes dans le besoin
+
+851.1
+
 (Loi fédérale en matière d’assistance, LAS)1
-du 24 juin 1977 (Etat le 13 septembre 2016)
+du 24 juin 1977 (Etat le 1er janvier 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 48 de la constitution2,
@@ -38,6 +40,18 @@ besoin qui séjourne en Suisse.
 les Suisses de l’étranger4; l’assistance des requérants d’asile, des réfugiés, des personnes à protéger, des personnes admises provisoirement et des apatrides est régie
 par des actes législatifs particuliers de la Confédération5.6
 
+Chapitre 2
+
+Définitions
+
+Art. 2
+
+Personne dans le besoin
+
+1 Une personne est dans le besoin lorsqu’elle ne peut subvenir à son entretien d’une
+
+manière suffisante ou à temps, par ses propres moyens.7
+
 RO 1978 221
 1
 Nouvelle teneur selon le ch. I de la LF du 14 déc. 1990, en vigueur depuis le 1er juil. 1992
@@ -53,6 +67,9 @@ RS 142.31, RS 855.1
 6
 Nouvelle teneur selon le ch. III 6 de l’annexe à la L du 26 sept. 2014 sur les Suisses de
 l’étranger, en vigueur depuis le 1er nov. 2015 (RO 2015 3857; FF 2014 1851 2541).
+7
+Nouvelle teneur selon le ch. I de la LF du 14 déc. 1990, en vigueur depuis le 1er juil. 1992
+(RO 1991 1328; FF 1990 I 46).
 
 1
 
@@ -60,17 +77,6 @@ l’étranger, en vigueur depuis le 1er nov. 2015 (RO 2015 3857; FF 2014 1851 25
 
 Assistance des personnes dans le besoin séjournant en Suisse
 
-Chapitre 2
-
-Définitions
-
-Art. 2
-
-Personne dans le besoin
-
-1 Une personne est dans le besoin lorsqu’elle ne peut subvenir à son entretien d’une
-
-manière suffisante ou à temps, par ses propres moyens.7
 2 Les prescriptions et principes en vigueur au lieu d’assistance déterminent si une
 
 personne est dans le besoin.
@@ -93,12 +99,6 @@ que d’autres contributions ayant le caractère de subventions;
 
 b.8 les cotisations minimales d’assurances obligatoires qu’une collectivité
 assume en lieu et place des assurés;
-
-7
-8
-
-2
-
 c.
 
 les contributions provenant de fonds de secours spéciaux de l’Etat et des
@@ -121,17 +121,8 @@ g.
 
 le règlement des frais d’enterrement.
 
-Nouvelle teneur selon le ch. I de la LF du 14 déc. 1990, en vigueur depuis le 1er juil. 1992
-(RO 1991 1328; FF 1990 I 46).
-Nouvelle teneur selon le ch. 6 de l’annexe à la LF du 18 mars 1994 sur l’assurancemaladie, en vigueur depuis le 1er janv. 1996 (RO 1995 1328 1367 art. 1 al. 1;
-FF 1992 I 77).
-
-LF en matière d’assistance
-
 Chapitre 3
 Section 1
-
-851.1
 
 Le domicile d’assistance
 Constitution du domicile en général
@@ -145,6 +136,16 @@ appelé canton de domicile.
 
 les étrangers, par la délivrance d’une autorisation de résidence, à moins qu’il ne soit
 prouvé que le séjour a commencé plus tôt ou plus tard ou encore qu’il n’est que provisoire.
+8
+
+2
+
+Nouvelle teneur selon le ch. 6 de l’annexe à la LF du 18 mars 1994 sur l’assurancemaladie, en vigueur depuis le 1er janv. 1996 (RO 1995 1328 1367 art. 1 al. 1;
+FF 1992 I 77).
+
+LF en matière d’assistance
+
+851.1
 
 Section 2
 Pensionnaires de homes et d’autres établissements et personnes placées
@@ -168,33 +169,23 @@ Enfants mineurs
 
 1 Quel que soit son lieu de séjour, l’enfant mineur partage le domicile d’assistance
 
-de ses parents ou de celui d’entre eux qui détient l’autorité parentale.
-2 Si les parents n’ont pas de domicile civil commun, il partage le domicile d’assis-
+de ses parents.12
+2 Si les parents n’ont pas de domicile civil commun, l’enfant mineur a un domicile
 
-tance du parent avec lequel il vit.
+d’assistance indépendant au lieu de domicile du parent avec lequel il vit de manière
+prépondérante.13
+3 Il a un domicile d’assistance indépendant:
+
+a.14 au siège de l’autorité de protection de l’enfant qui exerce la tutelle;
 
 9
 
 10
 11
+12
+13
+14
 
-Nouvelle teneur selon le ch. 33 de l’annexe à la LF du 19 déc. 2008 (Protection de
-l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013
-(RO 2011 725; FF 2006 6635).
-Nouvelle teneur selon le ch. 31 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en
-vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-Nouvelle teneur selon le ch. I de la LF du 14 déc. 1990, en vigueur depuis le 1er juil. 1992
-(RO 1991 1328; FF 1990 I 46).
-
-3
-
-851.1
-
-Assistance des personnes dans le besoin séjournant en Suisse
-
-3 Il a un domicile d’assistance indépendant:
-
-a.12 au siège de l’autorité de protection de l’enfant qui exerce la tutelle;
 b.
 
 au lieu fixé à l’art. 4, lorsqu’il exerce une activité lucrative et qu’il est normalement capable de pourvoir à son entretien;
@@ -208,15 +199,36 @@ d.
 
 à son lieu de séjour dans les autres cas.
 
-Art. 813
+Nouvelle teneur selon le ch. 33 de l’annexe à la LF du 19 déc. 2008 (Protection de
+l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013
+(RO 2011 725; FF 2006 6635).
+Nouvelle teneur selon le ch. 31 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en
+vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+Nouvelle teneur selon le ch. I de la LF du 14 déc. 1990, en vigueur depuis le 1er juil. 1992
+(RO 1991 1328; FF 1990 I 46).
+Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 20 mars 2015 (Entretien de
+l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
+Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 20 mars 2015 (Entretien de
+l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
+Nouvelle teneur selon le ch. 33 de l’annexe à la LF du 19 déc. 2008 (Protection de
+l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013
+(RO 2011 725; FF 2006 6635).
+
+3
+
+851.1
+
+Assistance des personnes dans le besoin séjournant en Suisse
+
+Art. 815
 
 Calcul de la durée du domicile pour fixer l’obligation de
 rembourser les frais
 
 L’obligation de rembourser les frais (art. 14 et 16) est régie par les principes suivants:
-a.14 lorsque des époux ou des partenaires enregistrés vivant en ménage commun
+a.16 lorsque des époux ou des partenaires enregistrés vivant en ménage commun
 n’ont pas la même durée de domicile, la plus longue est déterminante;
-b.15 lorsque le ménage commun est dissous, la durée du domicile comptant
+b.17 lorsque le ménage commun est dissous, la durée du domicile comptant
 jusqu’alors est prise en considération dans la mesure où les conjoints ou les
 partenaires enregistrés ne quittent pas le canton de domicile;
 c.
@@ -235,40 +247,14 @@ En général
 
 1 La personne quittant son canton de domicile perd le domicile d’assistance qu’elle
 
-avait jusqu’alors.16
+avait jusqu’alors.18
 2 En cas de doute, le départ est censé avoir lieu le jour où il est annoncé à la police
 
 des habitants.
-
-12
-
-13
-14
-15
-16
-
-4
-
-Nouvelle teneur selon le ch. 33 de l’annexe à la LF du 19 déc. 2008 (Protection de
-l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013
-(RO 2011 725; FF 2006 6635).
-Nouvelle teneur selon le ch. I de la LF du 14 déc. 1990, en vigueur depuis le 1er juil. 1992
-(RO 1991 1328; FF 1990 I 46).
-Nouvelle teneur selon le ch. 31 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en
-vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-Nouvelle teneur selon le ch. 31 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en
-vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-Nouvelle teneur selon le ch. I de la LF du 14 déc. 1990, en vigueur depuis le 1er juil. 1992
-(RO 1991 1328; FF 1990 I 46).
-
-LF en matière d’assistance
-
-851.1
-
 3 L’entrée dans un home, un hôpital ou toute autre institution et, s’il s’agit d’une
-personne majeure, le placement dans une famille, décidé par une autorité ne mettent
-pas fin au domicile d’assistance. 17
 
+personne majeure, le placement dans une famille, décidé par une autorité ne mettent
+pas fin au domicile d’assistance. 19
 Art. 10
 
 Interdiction d’inviter au départ
@@ -281,6 +267,31 @@ avantages, à moins que ce ne soit dans son intérêt.
 
 cien lieu de domicile pour tout le temps où l’intéressé y serait probablement resté s’il
 n’avait été influencé par l’autorité, mais pour une durée de cinq ans au plus.
+
+15
+16
+17
+18
+19
+
+4
+
+Nouvelle teneur selon le ch. I de la LF du 14 déc. 1990, en vigueur depuis le 1er juil. 1992
+(RO 1991 1328; FF 1990 I 46).
+Nouvelle teneur selon le ch. 31 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en
+vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+Nouvelle teneur selon le ch. 31 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en
+vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+Nouvelle teneur selon le ch. I de la LF du 14 déc. 1990, en vigueur depuis le 1er juil. 1992
+(RO 1991 1328; FF 1990 I 46).
+Nouvelle teneur selon le ch. 33 de l’annexe à la LF du 19 déc. 2008 (Protection de
+l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013
+(RO 2011 725; FF 2006 6635).
+
+LF en matière d’assistance
+
+851.1
+
 3 S’il s’agit d’étrangers, les dispositions concernant la révocation des autorisations
 
 de résidence, l’expulsion, le renvoi et le rapatriement sont réservés.
@@ -312,39 +323,40 @@ Principe
 1 Il incombe au canton de domicile d’assister les citoyens suisses.
 2 Lorsque la personne dans le besoin n’a pas de domicile d’assistance, le canton de
 
-séjour l’assiste.18
+séjour l’assiste.20
 3 Le canton désigne la collectivité publique chargée de l’assistance ainsi que l’auto-
 
-rité d’assistance compétente.19
-
-17
-
-18
-19
-
-Nouvelle teneur selon le ch. 33 de l’annexe à la LF du 19 déc. 2008 (Protection de
-l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013
-(RO 2011 725; FF 2006 6635).
-Introduit par le ch. I de la LF du 14 déc. 1990, en vigueur depuis le 1er juil. 1992
-(RO 1991 1328; FF 1990 I 46).
-Anciennement al. 2.
-
-5
-
-851.1
+rité d’assistance compétente.21
 Art. 13
-
-Assistance des personnes dans le besoin séjournant en Suisse
 
 Cas d’urgence
 
 1 Lorsqu’un citoyen suisse a besoin d’une aide immédiate hors de son canton de
 
-domicile, le canton de séjour doit la lui accorder.20
-2 …21
+domicile, le canton de séjour doit la lui accorder.22
+2 …23
+
+20
+21
+22
+23
+
+Introduit par le ch. I de la LF du 14 déc. 1990, en vigueur depuis le 1er juil. 1992
+(RO 1991 1328; FF 1990 I 46).
+Anciennement al. 2.
+Nouvelle teneur selon le ch. I de la LF du 14 déc. 1990, en vigueur depuis le 1er juil. 1992
+(RO 1991 1328; FF 1990 I 46).
+Abrogé par le ch. I de la LF du 14 déc. 1990, avec effet au 1er juil. 1992 (RO 1991 1328;
+FF 1990 I 46).
+
+5
+
+851.1
 
 Chapitre 2
 Section 1
+
+Assistance des personnes dans le besoin séjournant en Suisse
 
 Obligation de rembourser les frais
 Obligations du canton de domicile
@@ -356,13 +368,13 @@ sur mandat du canton de domicile; il en est de même des frais de retour au lieu
 domicile.
 2 Le canton de domicile ne doit toutefois rembourser les frais au canton de séjour,
 
-lorsque celui-ci est également canton d’origine, que si la durée du domicile d’assistance est inférieure à deux ans.22
+lorsque celui-ci est également canton d’origine, que si la durée du domicile d’assistance est inférieure à deux ans.24
 
 Section 2
 
 Obligations du canton d’origine
 
-Art. 1523
+Art. 1525
 
 Remboursement au canton de séjour
 
@@ -376,48 +388,45 @@ Remboursement au canton de domicile
 un autre canton que son canton d’origine, celui-ci rembourse au canton de domicile
 les frais d’assistance qu’il a assumés lui-même ou dont il a versé la contre-valeur à
 un canton de séjour en vertu de l’art. 14.
-2 et 3 …24
-
-20
-21
-22
-23
-24
-
-6
-
-Nouvelle teneur selon le ch. I de la LF du 14 déc. 1990, en vigueur depuis le 1er juil. 1992
-(RO 1991 1328; FF 1990 I 46).
-Abrogé par le ch. I de la LF du 14 déc. 1990, avec effet au 1er juil. 1992 (RO 1991 1328;
-FF 1990 I 46).
-Nouvelle teneur selon le ch. I de la LF du 14 déc. 1990, en vigueur depuis le 1er juil. 1992
-(RO 1991 1328; FF 1990 I 46).
-Nouvelle teneur selon le ch. I de la LF du 14 déc. 1990, en vigueur depuis le 1er juil. 1992
-(RO 1991 1328; FF 1990 I 46).
-Abrogés par le ch. I de la LF du 14 déc. 1990, avec effet au 1er juil. 1992 (RO 1991 1328;
-FF 1990 I 46).
-
-LF en matière d’assistance
+2 et 3 …26
 
 Art. 17
-
-851.1
 
 Assistés ressortissants de plusieurs cantons
 
 1 Est considéré comme canton d’origine de l’assisté ressortissant de plusieurs can-
 
 tons, le canton dont l’intéressé ou ses ascendants ont acquis le droit de cité en dernier lieu.
-2 …25
+2 …27
+
+24
+25
+26
+27
+
+6
+
+Nouvelle teneur selon le ch. I de la LF du 14 déc. 1990, en vigueur depuis le 1er juil. 1992
+(RO 1991 1328; FF 1990 I 46).
+Nouvelle teneur selon le ch. I de la LF du 14 déc. 1990, en vigueur depuis le 1er juil. 1992
+(RO 1991 1328; FF 1990 I 46).
+Abrogés par le ch. I de la LF du 14 déc. 1990, avec effet au 1er juil. 1992 (RO 1991 1328;
+FF 1990 I 46).
+Abrogé par le ch. I de la LF du 14 déc. 1990, avec effet au 1er juil. 1992 (RO 1991 1328;
+FF 1990 I 46).
+
+LF en matière d’assistance
 
 Section 3
+
+851.1
 
 Obligations de la Confédération
 
 Art. 18
 1 Le remboursement de frais d’assistance par la Confédération en vertu d’actes légis-
 
-latifs particuliers26 est réservé.
+latifs particuliers28 est réservé.
 2 Le droit au remboursement appartient au canton de séjour ou de domicile qui
 
 accorde l’assistance.
@@ -450,38 +459,38 @@ Etrangers domiciliés en Suisse
 mesure où sa propre législation, le droit fédéral ou des traités internationaux le prescrivent.
 2 Lorsqu’un étranger a besoin d’une aide immédiate hors de son canton de domicile,
 
-l’art. 13 est applicable par analogie.27
+l’art. 13 est applicable par analogie.29
+Art. 21
 
-25
-26
-27
+Etrangers non domiciliés en Suisse
 
-Abrogé par le ch. I de la LF du 14 déc. 1990, avec effet au 1er juil. 1992 (RO 1991 1328;
-FF 1990 I 46).
+1 Lorsqu’un étranger séjournant en Suisse sans y être domicilié a besoin d’une aide
+
+immédiate, il incombe au canton de séjour de la lui accorder.30
+2 Le canton de séjour pourvoit au retour de l’intéressé dans son pays de domicile ou
+
+d’origine, sauf avis contraire d’un médecin.
+
+28
+29
+30
+
 Voir RS 141.0, 142.31, 852.1
+Nouvelle teneur selon le ch. I de la LF du 14 déc. 1990, en vigueur depuis le 1er juil. 1992
+(RO 1991 1328; FF 1990 I 46).
 Nouvelle teneur selon le ch. I de la LF du 14 déc. 1990, en vigueur depuis le 1er juil. 1992
 (RO 1991 1328; FF 1990 I 46).
 
 7
 
 851.1
-Art. 21
+Art. 22
 
 Assistance des personnes dans le besoin séjournant en Suisse
 
-Etrangers non domiciliés en Suisse
-
-1 Lorsqu’un étranger séjournant en Suisse sans y être domicilié a besoin d’une aide
-
-immédiate, il incombe au canton de séjour de la lui accorder.28
-2 Le canton de séjour pourvoit au retour de l’intéressé dans son pays de domicile ou
-
-d’origine, sauf avis contraire d’un médecin.
-Art. 22
-
 Rapatriement
 
-Le rapatriement selon les dispositions des conventions d’assistance ou de la loi fédérale du 26 mars 1931 sur le séjour et l’établissement des étrangers29 est réservé.
+Le rapatriement selon les dispositions des conventions d’assistance ou de la loi fédérale du 26 mars 1931 sur le séjour et l’établissement des étrangers31 est réservé.
 
 Chapitre 2
 
@@ -510,13 +519,18 @@ soins, applique les mêmes tarifs qu’à ses habitants.
 
 le cas échéant, par les traités internationaux.
 
-28
-29
+Chapitre 2
+Obligation d’entretien et dette alimentaire fondées sur le droit
+de la famille
+Art. 25
+1 Le canton de domicile est compétent pour faire valoir les contributions au titre de
+
+l’obligation d’entretien ou de la dette alimentaire pour lesquelles la collectivité
+
+31
 
 8
 
-Nouvelle teneur selon le ch. I de la LF du 14 déc. 1990, en vigueur depuis le 1er juil. 1992
-(RO 1991 1328; FF 1990 I 46).
 [RS 1 113; RO 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 al. 2, 1991 362 ch. II 11
 1034 ch. III, 1995 146, 1999 1111 2253 2262 annexe ch. 1, 2000 1891 ch. IV 2, 2002 685
 ch. I 1 701 ch. I 1 3988 annexe ch. 3, 2003 4557 annexe ch. II 2, 2004 1633 ch. I 1 4655
@@ -529,18 +543,11 @@ LF en matière d’assistance
 
 851.1
 
-Chapitre 2
-Obligation d’entretien et dette alimentaire fondées sur le droit
-de la famille
-Art. 25
-1 Le canton de domicile est compétent pour faire valoir les contributions au titre de
-
-l’obligation d’entretien ou de la dette alimentaire pour lesquelles la collectivité
-publique est subrogée dans les droits de l’assisté en vertu du code civil suisse30; il en
-est de même du canton de séjour pour les étrangers non domiciliés en Suisse.31
+publique est subrogée dans les droits de l’assisté en vertu du code civil suisse32; il en
+est de même du canton de séjour pour les étrangers non domiciliés en Suisse.33
 2 Le canton d’origine est compétent s’il a remboursé ou doit rembourser la totalité
 
-des frais au canton de séjour.32
+des frais au canton de séjour.34
 3 Sur les contributions perçues, le canton de domicile restitue au canton d’origine le
 
 montant qui correspond à la participation de celui-ci.
@@ -551,7 +558,7 @@ Remboursement
 
 Art. 26
 
-…33
+…35
 
 1 L’obligation de rembourser incombant à l’assisté et à ses héritiers est déterminée
 
@@ -566,15 +573,25 @@ sont compétents lorsqu’il a remboursé les frais d’assistance au canton de 
 l’aide est applicable; les autorités et tribunaux de ce canton sont compétents.
 4 Lorsque le canton d’origine a participé aux frais d’assistance, le canton de domicile
 
-lui verse la part correspondante des sommes perçues.34
-Art. 2735
+lui verse la part correspondante des sommes perçues.36
+Art. 2737
 
-30
-31
+Chapitre 4
+
+Rectification
+
+Art. 28
+1 Tout canton intéressé peut demander une rectification de la solution adoptée ou de
+
+la décision prise dans un cas d’assistance, lorsqu’il apparaît que cette solution ou
+cette décision repose manifestement sur une erreur.
+
 32
 33
 34
 35
+36
+37
 
 RS 210
 Nouvelle teneur selon le ch. I de la LF du 14 déc. 1990, en vigueur depuis le 1er juil. 1992
@@ -592,17 +609,8 @@ FF 1990 I 46).
 
 851.1
 
-Chapitre 4
-
 Assistance des personnes dans le besoin séjournant en Suisse
 
-Rectification
-
-Art. 28
-1 Tout canton intéressé peut demander une rectification de la solution adoptée ou de
-
-la décision prise dans un cas d’assistance, lorsqu’il apparaît que cette solution ou
-cette décision repose manifestement sur une erreur.
 2 Le canton de séjour et le canton d’origine peuvent demander à l’ancien canton de
 
 domicile une rectification au sens de l’art. 10, al. 2, lorsque les autorités du canton
@@ -628,7 +636,7 @@ Chapitre 2
 
 Avis d’assistance
 
-Art. 3036
+Art. 3038
 
 Cas d’urgence
 
@@ -643,10 +651,17 @@ Autres cas
 
 remboursement des frais d’assistance lui notifie le cas dans les 60 jours. Ce délai
 peut être prolongé jusqu’à une année si les circonstances le justifient. Il n’y a pas
-d’obligation de remboursement dans les cas d’assistance qui sont signalés ultérieurement.37
+d’obligation de remboursement dans les cas d’assistance qui sont signalés ultérieurement.39
+2 Le délai de notification court à partir du moment où l’autorité compétente décide
 
-36
-37
+d’accorder l’assistance ou dès que le canton de domicile a reçu du canton de séjour
+un avis selon l’art. 30.
+3 L’avis d’assistance contiendra les indications nécessaires au canton d’origine pour
+
+déterminer son obligation de rembourser les frais.
+
+38
+39
 
 10
 
@@ -659,16 +674,9 @@ LF en matière d’assistance
 
 851.1
 
-2 Le délai de notification court à partir du moment où l’autorité compétente décide
-
-d’accorder l’assistance ou dès que le canton de domicile a reçu du canton de séjour
-un avis selon l’art. 30.
-3 L’avis d’assistance contiendra les indications nécessaires au canton d’origine pour
-
-déterminer son obligation de rembourser les frais.
 4 Un nouvel avis n’est pas nécessaire lorsque des prestations doivent être allouées
 
-après une interruption de moins d’un an.38
+après une interruption de moins d’un an.40
 
 Chapitre 3
 
@@ -677,15 +685,17 @@ Comptes
 Art. 32
 1 En principe, dans les 60 jours qui suivent la fin de chaque trimestre civil, le canton
 
-créancier présente au canton débiteur un compte global des frais à rembourser.39
+créancier présente au canton débiteur un compte global des frais à rembourser.41
 2 Il y joint pour chaque cas un état des dépenses et des recettes.
 3 Les conjoints ou partenaires enregistrés et les enfants mineurs qui vivent en com-
 
 munauté domestique et ont le même domicile d’assistance doivent être traités sur le
-plan comptable comme un seul cas d’assistance.40
+plan comptable comme un seul cas d’assistance.42
+3bis L’enfant mineur ayant un domicile d’assistance indépendant au sens de l’art. 7,
+al. 2, doit être traité sur le plan comptable comme un cas d’assistance séparé.43
 4 Le canton débiteur règle le compte dans le délai d’un mois, indépendamment d’un
 
-recours contre la collectivité publique tenue à l’assistance en vertu du droit cantonal.41
+recours contre la collectivité publique tenue à l’assistance en vertu du droit cantonal.44
 Art. 33
 
 Opposition
@@ -705,11 +715,14 @@ Décision et recours
 
 rée, il doit la rejeter par une décision dûment motivée, en se référant expressément
 au présent article.
-
-38
-39
+2 La décision de rejet entre en force si le canton opposant ne recourt pas dans les
+30 jours qui suivent la notification auprès de l’autorité judiciaire compétente du
+canton qui a statué.45
 40
 41
+42
+43
+44
 
 Erratum de la CdR de l’Ass. féd. du 31 août 2016, publié le 13 sept. 2016, ne concerne
 que le texte italien (RO 2016 3171).
@@ -717,6 +730,8 @@ Nouvelle teneur selon le ch. I de la LF du 14 déc. 1990, en vigueur depuis le 1
 (RO 1991 1328; FF 1990 I 46).
 Nouvelle teneur selon le ch. 31 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en
 vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+Introduit par le ch. 5 de l’annexe à la LF du 20 mars 2015 (Entretien de l’enfant), en
+vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
 Introduit par le ch. I de la LF du 14 déc. 1990, en vigueur depuis le 1er juil. 1992
 (RO 1991 1328; FF 1990 I 46).
 
@@ -726,10 +741,7 @@ Introduit par le ch. I de la LF du 14 déc. 1990, en vigueur depuis le 1er juil.
 
 Assistance des personnes dans le besoin séjournant en Suisse
 
-2 La décision de rejet entre en force si le canton opposant ne recourt pas dans les
-30 jours qui suivent la notification auprès de l’autorité judiciaire compétente du
-canton qui a statué.42
-3 …43
+3 …46
 
 Titre 6
 
@@ -753,15 +765,15 @@ Sont abrogés:
 1.
 
 la loi fédérale du 22 juin 1875 concernant les frais d’entretien et de sépulture
-des ressortissants pauvres d’autres cantons44;
+des ressortissants pauvres d’autres cantons47;
 
 2.
 
-le concordat du 25 mai 1959 sur l’assistance au lieu de domicile45;
+le concordat du 25 mai 1959 sur l’assistance au lieu de domicile48;
 
 3.
 
-la convention administrative du 17 mai 1963 relative aux assistés ressortissants de plusieurs cantons46.
+la convention administrative du 17 mai 1963 relative aux assistés ressortissants de plusieurs cantons49.
 
 Art. 37
 
@@ -773,12 +785,18 @@ sont produits avant l’entrée en vigueur de la présente loi.
 2 Un nouvel avis d’assistance n’est pas nécessaire dans les cas relevant du concordat
 
 qui sont pendants au moment de l’entrée en vigueur de la présente loi.
+Art. 38
 
-42
-43
-44
+Référendum et entrée en vigueur
+
+1 La présente loi est soumise au référendum facultatif.
+2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
+
+Date de l’entrée en vigueur: 1er janvier 197950
+
 45
 46
+47
 
 12
 
@@ -786,8 +804,3 @@ Nouvelle teneur selon le ch. 119 de l’annexe à la loi du 17 juin 2005 sur le 
 vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 Abrogé par le ch. 119 de l’annexe à la loi du 17 juin 2005 sur le TAF, avec effet au
 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[RS 8 719]
-[RO 1961 3 1220, 1962 144 779 1494, 1963 381, 1965 958 1328, 1966 1350]
-[RO 1963 1223, 1964 367 716, 1965 16 860 959, 1966 1674]
-
-LF en matière d’assistance
