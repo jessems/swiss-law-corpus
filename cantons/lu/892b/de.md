@@ -3,15 +3,15 @@ jurisdiction: "LU"
 number: "892b"
 title: "Kantonale Asylverordnung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/57867/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/57870/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10951"
 format: "pdf"
 ---
 
 Nr. 892b
 Kantonale Asylverordnung
-vom 24. November 2015 (Stand 1. Januar 2016)
+vom 24. November 2015 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die Artikel 27, 28 und 80–82a des Asylgesetzes vom 26. Juni 1998 1, die Artikel 85 und 86 des Bundesgesetzes über die Ausländerinnen und Ausländer vom 16. Dezember 20052 sowie auf die §§ 53 Absatz 4, 54 Absatz 4 und 55 Absatz 2 des Sozialhilfegesetzes vom 16. März 20153,
@@ -28,8 +28,8 @@ Diese Verordnung regelt die Einzelheiten der Sozialhilfe für Personen aus dem A
 § 2
 
 Zuständige Dienststelle
-Zuständige Dienststelle im Sinn dieser Verordnung ist die Dienststelle Soziales und
-Gesellschaft.
+Zuständige Dienststelle im Sinn dieser Verordnung ist die Dienststelle Asyl- und
+Flüchtlingswesen. *
 1
 
 1
@@ -640,18 +640,23 @@ Nr. 892b
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 2 Abs. 1
 
 Beschlussdatum
 24.11.2015
+30.08.2016
 
 Inkrafttreten
 01.01.2016
+01.01.2017
 
 Änderung
 Erstfassung
+geändert
 
 Fundstelle G
 G 2015 285
+G 2016-38
 
 14
 
@@ -660,15 +665,20 @@ Nr. 892b
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
 24.11.2015
+30.08.2016
 
 Inkrafttreten
 01.01.2016
+01.01.2017
 
 Element
 Erlass
+§ 2 Abs. 1
 
 Änderung
 Erstfassung
+geändert
 
 Fundstelle G
 G 2015 285
+G 2016-38
