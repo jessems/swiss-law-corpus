@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "546.270"
 title: "Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/44461/it"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/44463/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8252"
 format: "pdf"
 ---
@@ -13,11 +13,13 @@ format: "pdf"
 
 Disposizioni esecutive della legge cantonale sull'assistenza *
 (DELCAss)
-del 8 novembre 2005 (stato 1 gennaio 2016)
+del 8 novembre 2005 (stato 1 gennaio 2017)
 
 emanate dal Governo l'8 novembre 2005
 visti l'art. 45 cpv. 1 della Costituzione cantonale1) e l'art. 18 della legge cantonale
 sull'assistenza2)
+
+1. Prestazioni assistenziali del comune *
 Art. 1
 Principio
 1
@@ -44,10 +46,6 @@ le spese per la frequenza di scuole, corsi, formazioni, formazioni continue e
 perfezionamenti professionali riconosciuti dal comune competente, più le spese di vitto e alloggio nel caso in cui non sia possibile far rientro a casa;
 h)
 le spese per la partecipazione a misure di integrazione.
-Art. 3 *
-Forfait
-1
-Il forfait per il mantenimento ammonta a
 1)
 2)
 
@@ -59,6 +57,10 @@ CSC 546.250
 1
 
 546.270
+Art. 3 *
+Forfait
+1
+Il forfait per il mantenimento ammonta a
 Grandezza del nucleo familiare
 
 Forfait per mese
@@ -139,7 +141,6 @@ massimo per famiglia
 fr. 10 000.–
 2
 Il mobilio e gli effetti personali non devono essere considerati nel calcolo della sostanza.
-
 2
 
 546.270
@@ -252,6 +253,96 @@ Obbligo di notifica dei servizi sociali
 1
 I servizi sociali sono tenuti a notificare immediatamente al comune competente informazioni che possono portare ad una riduzione del contributo di assistenza delle
 persone assistite.
+
+2. Somme forfettarie globali della Confederazione per rifugiati
+riconosciuti e ammessi provvisoriamente *
+Art. 12a *
+Utilizzazione delle somme forfettarie globali
+1
+Le somme forfettarie globali versate dalla Confederazione al Cantone per rifugiati
+riconosciuti e ammessi provvisoriamente conformemente all'ordinanza 2 sull'asilo
+relativa alle questioni finanziarie 3) vengono utilizzate per:
+a)
+le spese di aiuto sociale dei comuni per rifugiati riconosciuti e ammessi provvisoriamente;
+b)
+i compiti sovraordinati dei comuni nel settore dei rifugiati che vengono eseguiti dal Cantone.
+Art. 12b *
+Utilizzazione per le spese di aiuto sociale dei comuni
+1
+Facendo capo alle somme forfettarie globali, il Cantone versa ai comuni contributi
+per le spese di aiuto sociale per rifugiati riconosciuti e ammessi provvisoriamente.
+1)
+2)
+3)
+
+RS 0.142.112.681
+RS 0.632.31
+RS 142.312
+
+5
+
+546.270
+2
+
+I contributi vengono convertiti in somme forfettarie e versati in maniera graduata
+secondo l'entità del dossier. La base per determinare l'entità del dossier è costituita
+dal Sistema d'informazione centrale sulla migrazione (SIMIC).
+3
+Per la graduazione secondo l'entità del dossier fanno stato i fattori di ponderazione
+seguenti, i quali si conformano al forfait per il mantenimento e ai valori standard per
+le pigioni:
+Entità del dossier
+
+Fattore di ponderazione per persona
+
+1 persona
+
+1,00
+
+2 persone
+
+0,71
+
+3 persone
+
+0,58
+
+4 persone
+
+0,51
+
+5 persone
+
+0,46
+
+6 persone
+
+0,41
+
+a partire da 7 persone
+
+0,38
+
+Art. 12c *
+
+Utilizzazione per compiti sovraordinati dei comuni nel settore dei rifugiati
+1
+Facendo capo alle somme forfettarie globali, il Cantone copre i costi per i compiti
+sovraordinati dei comuni nel settore dei rifugiati. Sono compiti sovraordinati:
+a)
+l'assistenza e il collocamento temporanei di rifugiati riconosciuti e ammessi
+provvisoriamente che vivono in strutture dell'Ufficio della migrazione e del
+diritto civile;
+b)
+l'assistenza e il collocamento temporanei di rifugiati riconosciuti nel quadro
+della rilocazione della Confederazione;
+c)
+la mediazione di alloggi per rifugiati riconosciuti e ammessi provvisoriamente.
+Art. 12d *
+Verifica periodica
+1
+L'Ufficio cantonale del servizio sociale verifica periodicamente il grado di copertura dei costi garantito dai contributi versati ai comuni nonché i compiti sovraordinati
+e i relativi costi.
 Art. 13
 Disposizione finale e transitoria *
 1
@@ -259,13 +350,7 @@ Le presenti disposizioni esecutive entrano in vigore il 1° gennaio 2006.
 2
 A partire dal 1° aprile 2016, i casi di assistenza in corso dovranno essere gestiti secondo le disposizioni vigenti dal 1° gennaio 2016. *
 
-1)
-2)
-
-RS 0.142.112.681
-RS 0.632.31
-
-5
+6
 
 546.270
 
@@ -329,6 +414,12 @@ Entrata in vigore
 15.12.2015
 15.12.2015
 15.12.2015
+24.01.2017
+24.01.2017
+24.01.2017
+24.01.2017
+24.01.2017
+24.01.2017
 
 01.01.2016
 01.01.2016
@@ -341,8 +432,12 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 01.01.2016
-
-6
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Elemento
 atto normativo
@@ -380,6 +475,12 @@ Art. 11 cpv. 1, b)
 Art. 11 cpv. 2
 Art. 13
 Art. 13 cpv. 2
+Titolo 1.
+Titolo 2.
+Art. 12a
+Art. 12b
+Art. 12c
+Art. 12d
 
 Cambiamento
 prima versione
@@ -425,6 +526,12 @@ modifica
 introduzione
 modifica titolo
 modifica
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
 
 2015-048
 2015-048
@@ -437,6 +544,14 @@ modifica
 2015-048
 2015-048
 2015-048
+2017-001
+2017-001
+2017-001
+2017-001
+2017-001
+2017-001
+
+7
 
 546.270
 
@@ -444,6 +559,7 @@ Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
 titolo dell'atto normativo
+Titolo 1.
 Art. 3
 Art. 3 cpv. 1, tabella, "5
 persone"
@@ -475,29 +591,40 @@ Art. 11 cpv. 1, a)
 Art. 11 cpv. 1, a)
 Art. 11 cpv. 1, b)
 Art. 11 cpv. 2
+Titolo 2.
+Art. 12a
+Art. 12b
+Art. 12c
+Art. 12d
 Art. 13
 Art. 13 cpv. 2
+
+8
 
 Decisione
 08.11.2005
 14.04.2015
+24.01.2017
 06.11.2012
 15.12.2015
 
 Entrata in vigore
 01.01.2006
 01.05.2015
+01.01.2017
 01.01.2013
 01.01.2016
 
 Cambiamento
 prima versione
 modifica
+introduzione
 revisione totale
 rinominato
 
 Rimando AGS
 2015-016
+2017-001
 2015-048
 
 15.12.2015
@@ -539,6 +666,11 @@ introduzione
 15.12.2015
 15.12.2015
 15.12.2015
+24.01.2017
+24.01.2017
+24.01.2017
+24.01.2017
+24.01.2017
 15.12.2015
 15.12.2015
 
@@ -565,6 +697,11 @@ introduzione
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2016
 01.01.2016
 
@@ -591,6 +728,11 @@ modifica
 modifica
 modifica
 introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
 modifica titolo
 modifica
 
@@ -604,7 +746,10 @@ modifica
 2015-048
 2015-048
 2015-048
+2017-001
+2017-001
+2017-001
+2017-001
+2017-001
 2015-048
 2015-048
-
-7
