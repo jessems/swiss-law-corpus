@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "642.11.6"
 title: "RÈGLEMENT concernant la perception des contributions"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/130114/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/130122/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23120"
 format: "pdf"
 ---
 
-Adopté le 16.03.2005, entrée en vigueur le 01.01.2005 - Etat au 01.01.2015 (en vigueur)
+Adopté le 16.03.2005, entrée en vigueur le 01.01.2005 - Etat au 01.01.2017 (en vigueur)
 
 RÈGLEMENT
 concernant la perception des contributions
@@ -34,12 +34,12 @@ Art. 1
 
 Les dettes fiscales définitives et exécutoires d'un montant inférieur à 20 francs ne sont pas perçues. L'article 2 est réservé.
 
-Art. 2 3, 5, 7, 8
+Art. 2 3, 5, 7, 8, 11, 12
 1
 
 L'intérêt rémunératoire sur les montants versés avant les échéances fixées par les règlements du Conseil d'Etat relatifs à la
-perception échelonnée des impôts des personnes physiquesA et des personnes moralesB (art. 223, al. 2 LIC ) est calculé au
-taux de :
+perception échelonnée des impôts des personnes physiques et des personnes morales (art. 223, al. 2 LIA) est calculé au taux
+de :
 – 1,5 % l'an dès le 1er janvier 2001 ;
 – 2 % l'an dès le 1er mars 2001 ;
 – 1,5 % l'an dès le 1er mars 2002 ;
@@ -47,7 +47,8 @@ taux de :
 – 1,5 % l'an dès le 1er janvier 2008 ;
 – 1 % l'an dès le 1er janvier 2010 ;
 – 0,5 % l'an dès le 1er janvier 2013 ;
-– 0,25 % l'an dès le 1er janvier 2016.
+– 0,25 % l'an dès le 1er janvier 2016 ;
+– 0,125 % l'an dès le 1er janvier 2017.
 2
 L'intérêt moratoire sur les tranches qui n'ont pas été acquittées à temps (art. 217, al. 1, 218, al. 2, 220, al. 1, 221,
 al. 2 et 223 LI) est calculé au taux de :
@@ -57,11 +58,12 @@ al. 2 et 223 LI) est calculé au taux de :
 – 3,5% l'an dès le 1er janvier 2004 ;
 – 4% l'an dès le 1er janvier 2008 ;
 – 3,5% l'an dès le 1er janvier 2010 ;
-– 3% l'an dès le 1er janvier 2012.
+– 3% l'an dès le 1er janvier 2012 ;
+– 3,5 % l'an dès le 1er janvier 2017.
 3
 L'intérêt compensatoire (art. 220, al. 4 et 221, al. 2 LI) en faveur du contribuable (personne morale) ou de la collectivité
 créancière est calculé aux taux prévus à l'alinéa 1.
-Art. 3 3, 4, 5
+Art. 3 3, 4, 5, 11, 12
 1
 
 L'intérêt compensatoire (art. 217a, al. 3 LIA) en faveur du contribuable (personne physique) ou de la collectivité créancière
@@ -70,20 +72,21 @@ est calculé au taux de :
 – 1,5 % l'an dès le 1er janvier 2008 ;
 – 1 % l'an dès le 1er janvier 2010 ;
 – 0,5 % l'an dès le 1er janvier 2013 ;
-– 0,25 % l'an dès le 1er janvier 2016.
-2
-Pour chaque période fiscale, l'intérêt compensatoire au sens de l'alinéa 1 court depuis le terme général d'échéance fixé par
-la loi annuelle d'impôt.
+– 0,25 % l'an dès le 1er janvier 2016 ;
+– 0,125 % l’an dès le 1er janvier 2017.
 
 642.11.6
 
 R. perception des contributions
 
-3
+2
 
+Pour chaque période fiscale, l'intérêt compensatoire au sens de l'alinéa 1 court depuis le terme général d'échéance fixé par
+la loi annuelle d'impôt.
+3
 Les montants de l'intérêt compensatoire en faveur de la collectivité créancière inférieurs à 20 francs par période fiscale ne
 sont pas perçus. La compensation est réservée entre les intérêts en faveur du contribuable et de la collectivité créancière.
-Art. 4 3, 4, 5, 6, 8
+Art. 4 3, 4, 5, 6, 8, 11, 12
 1
 
 L'intérêt compensatoire en faveur de la collectivité créancière se calcule depuis le 60ème jour suivant l'aliénation d'un
@@ -92,13 +95,14 @@ immeuble ou l'obtention d'une prestation en capital provenant de la prévoyance 
 – 1,5 % l'an dès le 1er janvier 2008 ;
 – 1 % l'an dès le 1er janvier 2010 ;
 – 0,5 % l'an dès le 1er janvier 2013 ;
-– 0,25 % l'an dès le 1er janvier 2016.
+– 0,25 % l'an dès le 1er janvier 2016 ;
+– 0,125 % l'an dès le 1er janvier 2017.
 1bis
 L'alinéa 1 s'applique dès le 1er janvier 2011 à l'impôt sur les gains immobiliers des personnes morales (art. 221,
 al. 3 LI).
 2
 Les montants de l'intérêt compensatoire en faveur de la collectivité créancière inférieurs à 20 francs ne sont pas perçus.
-Art. 5 3, 4, 5, 8
+Art. 5 3, 4, 5, 8, 11, 12
 1
 
 L'intérêt compensatoire en faveur de la collectivité créancière se calcule depuis le 120ème jour suivant la date du décès ou
@@ -107,7 +111,8 @@ de la déclaration d'absence (art. 58b LMSDA) au taux de :
 – 1,5 % l'an dès le 1er janvier 2008 ;
 – 1 % l'an dès le 1er janvier 2010 ;
 – 0,5 % l'an dès le 1er janvier 2013 ;
-– 0,25 % l'an dès le 1er janvier 2016.
+– 0,25 % l'an dès le 1er janvier 2016 ;
+– 0,125 % l'an dès le 1er janvier 2017.
 2
 Les montants de l'intérêt compensatoire en faveur de la collectivité créancière inférieurs à 20 francs ne sont pas perçus.
 Art. 6
@@ -134,7 +139,7 @@ Art. 9
 
 L'escompte en cas de remboursement d'avances (art. 226, al. 1 LI A) est égal à la moitié de l'intérêt rémunératoire versé sur
 les avances remboursées. Il est au minimum de 20 francs.
-Art. 10 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
+Art. 10 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12
 1
 
 Pour la période fiscale 2003, le montant des tranches fixé sur la base de l'impôt 2002 est indexé de 8 % pour l'impôt sur le
@@ -153,19 +158,19 @@ et de 2 % pour l'impôt sur la fortune des personnes physiques.
 6
 Pour le calcul des tranches 2008, l'indexation se rapportant à la période fiscale 2008 est de 3 % pour l'impôt sur le revenu
 et de 2 % pour l'impôt sur la fortune des personnes physiques.
-7
-Pour le calcul des tranches 2009, l'indexation se rapportant à la période fiscale 2009 est de 3% pour l'impôt sur le revenu
-des personnes physiques. Il n'y a pas d'indexation pour l'impôt sur la fortune.
-8
-Pour le calcul des tranches 2010, il n'y a pas d'indexation se rapportant à la période fiscale 2010 pour l'impôt sur le revenu
-et la fortune.
 
 Impôts cantonaux sur le revenu et la fortune
 
 642.11.6
 
-9
+7
 
+Pour le calcul des tranches 2009, l'indexation se rapportant à la période fiscale 2009 est de 3% pour l'impôt sur le revenu
+des personnes physiques. Il n'y a pas d'indexation pour l'impôt sur la fortune.
+8
+Pour le calcul des tranches 2010, il n'y a pas d'indexation se rapportant à la période fiscale 2010 pour l'impôt sur le revenu
+et la fortune.
+9
 Pour le calcul des tranches 2011, l'indexation se rapportant à la période fiscale 2011 est de 1% pour l'impôt sur le revenu
 des personnes physiques. Il n'y a pas d'indexation pour l'impôt sur la fortune.
 10
@@ -183,6 +188,12 @@ et pour l'impôt sur la fortune des personnes physiques.
 14
 Pour le calcul des tranches 2016, l'indexation se rapportant à la période fiscale 2016 est de 1% pour l'impôt sur le revenu
 et pour l'impôt sur la fortune des personnes physiques.
+15
+Pour le calcul des tranches 2017, l'indexation se rapportant à la période fiscale 2017 est de 1% pour l'impôt sur le revenu
+et de 2% pour l'impôt sur la fortune des personnes physiques.
+16
+Pour le calcul des tranches 2018, l’indexation se rapportant à la période fiscale 2018 est de 1% pour l’impôt sur le revenu
+et de 1% pour l'impôt sur la fortune des personnes physiques.
 Art. 11 1
 
 …
@@ -239,13 +250,17 @@ Art. 18
 
 Le règlement du 28 janvier 2004 concernant la perception des contributions est abrogé.
 
+642.11.6
+
+R. perception des contributions
+
 Art. 19
 1
 
 Le Département des finances est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2005.
 
 en vigueur
-Etat au 01.01.2015
+Etat au 01.01.2017
 
 Tableau des modifications ( RPerc )
 
@@ -680,8 +695,6 @@ Alinéa(s)
 
 3
 
-En vigueur le
-
 Etat
 Modification
 
@@ -717,6 +730,89 @@ Introduction
 
 historique
 
+642.11.6-12
+
+En vigueur le
+
+modif. en
+bloc le 14.12.2016
+
+(RA/FAO 30.12.2016)
+
+ev le 01.01.2017
+
+(RA/FAO 30.12.2016)
+Actes liés
+
+Art.
+2
+
+Alinéa(s)
+1,2
+
+3
+
+En vigueur le
+
+Etat
+Modification
+
+historique
+
+1
+
+Modification
+
+historique
+
+4
+
+1
+
+Modification
+
+historique
+
+5
+
+1
+
+Modification
+
+historique
+
+10
+
+15
+
+Introduction
+
+historique
+
+642.11.6-13
+
+modif. en
+bloc le 06.12.2017
+
+(RA/FAO 15.12.2017)
+
+Art.
+10
+
+En vigueur le
+
+Etat
+Introduction
+
+Alinéa(s)
+16
+
+ev le 01.01.2018
+
+(RA/FAO 15.12.2017)
+
+historique
+
 642.11.6
 
 Tableau des commentaires (RPerc)
@@ -739,14 +835,11 @@ Art. 2
 
 lien vers article
 
+Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux (RSV 642.11)
 Comm. A : Règlement du 22.11.2006 relatif à la perception échelonnée des impôts des personnes
-physiques (RSV 642.11.7)
-Comm. A : Règlement du 28.01.2004 relatif à la perception échelonnée des impôts des personnes
 physiques (RSV 642.11.7)
 Comm. B : Règlement du 12.03.2003 relatif à la perception échelonnée des impôts des personnes
 morales (RSV 642.11.8)
-Comm. B : Règlement du 28.01.2004 relatif à la perception échelonnée des impôts des personnes
-physiques (RSV 642.11.7)
 Comm. C : Loi du 04.07.2000 sur les impôts directs cantonaux (RSV 642.11)
 
 Art. 3
