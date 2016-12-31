@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.221"
 title: "Verordnung über die Kantonale Schule für Berufsbildung"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/4932/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/193692/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1348"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Kantonale Schule für Berufsbildung
-Vom 7. November 2007 (Stand 1. August 2016)
+Vom 7. November 2007 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 7 Abs. 2 und 46 Abs. 2 des Gesetzes über die Berufs- und Weiterbildung (GBW) vom 6. März 2007 1),
@@ -33,7 +33,8 @@ Die Schulleitung entscheidet über die Durchführung berufsorientierter Weiterbi
 § 2
 Aufsicht
 1
-Die Kantonale Schule für Berufsbildung untersteht der Aufsicht der Abteilung Berufsbildung und Mittelschule.
+Die Kantonale Schule für Berufsbildung untersteht der Aufsicht der Abteilung
+Berufsbildung und Mittelschule.
 2
 Die Abteilung Berufsbildung und Mittelschule kann insbesondere eine externe
 Evaluation anordnen.
@@ -43,7 +44,7 @@ Evaluation anordnen.
 SAR 422.200
 
 * Änderungstabellen am Schluss des Erlasses
-AGS 2007 S. 424
+2007 S. 424
 
 1
 
@@ -81,7 +82,7 @@ Unterstützung der Lernenden bei der Suche nach einem angemessenen Praktikums- u
 Angebote
 1
 Die Brückenangebote gliedern sich in schulische und mit beruflichen Praktika
-kombinierte Angebote. Sie dauern ein oder zwei Semester.
+kombinierte Angebote. Sie dauern ein bis vier Semester. *
 2
 Die Ausbildung in den Brückenangeboten erfolgt in Abteilungen und in abteilungsübergreifenden Lerngruppen.
 § 8
@@ -145,8 +146,7 @@ Austritt
 1
 Der Austritt von Lernenden aus einem Lehrgang im Laufe des Semesters ist der
 Schulleitung schriftlich mitzuteilen.
-2
-Die Lernenden erhalten eine Bestätigung über die Art und Dauer ihres Schulbesuchs.
+
 1)
 
 SR 412.10
@@ -154,6 +154,9 @@ SR 412.10
 3
 
 422.221
+2
+
+Die Lernenden erhalten eine Bestätigung über die Art und Dauer ihres Schulbesuchs.
 § 14
 Schriftliche Beurteilung
 1
@@ -172,11 +175,12 @@ schlechteste Note darstellt. Die Note 4 bedeutet genügend. Halbe Noten sind zul
 § 15
 Versicherung
 1
-Die Lernenden werden in Ergänzung zur obligatorischen Krankenversicherung
-gemäss Bundesgesetz über die Krankenversicherung (KVG) vom 18. März 1994 1)
-gegen die Folgen von Unfällen im Zusammenhang mit dem Schulbebtrieb versichert.
+Die Lernenden werden in Ergänzung zur obligatorischen Krankenversicherung gemäss Bundesgesetz über die Krankenversicherung (KVG) vom 18. März 1994 1) gegen die Folgen von Unfällen im Zusammenhang mit dem Schulbebtrieb versichert.
 
 2.2. Aufnahmeverfahren
+§ 15a * Altersgrenze
+1
+Für die Aufnahme in ein Brückenangebot liegt die obere Altersgrenze bei Lernenden in der Regel beim vollendeten 21. Altersjahr.
 § 16
 Aufnahmevoraussetzungen
 1
@@ -190,6 +194,14 @@ Publikation des Anmeldetermins
 1
 Die Abteilung Berufsbildung und Mittelschule bestimmt und publiziert den Termin
 zur Einreichung der schriftlichen Anmeldung. *
+
+1)
+
+4
+
+SR 832.10
+
+422.221
 § 18
 Aufnahmeentscheid; Abklärungen im Rahmen des Triageprozesses *
 1
@@ -199,15 +211,7 @@ von Fachpersonen aus verschiedenen Bereichen (Triageprozess) unter Berücksichti
 2
 Sie kann angemeldete Personen im Rahmen des Triageprozesses auffordern, Referenzen insbesondere der letzten Klassenlehrperson der Volksschule oder einer Beratungsstelle beizubringen, und die angemeldete Person aufbieten zu *
 a) * …
-1)
-
-4
-
-SR 832.10
-
-422.221
 b)
-
 Einzelgesprächen und Gruppengesprächen, die einer beruflichen und schulischen Standortbestimmung dienen.
 3
 Die Lernenden haben keinen Anspruch auf Zuteilung in ein bestimmtes Angebot
@@ -244,18 +248,17 @@ Zusammensetzung und Organisation
 1
 Die Schulleitung besteht aus einer Rektorin beziehungsweise einem Rektor, einer
 Stellvertreterin beziehungsweise einem Stellvertreter und mindestens einem weiteren Mitglied. Die Rektorin beziehungsweise der Rektor steht der Schulleitung vor.
+5
+
+422.221
 § 25
 Aufgaben und Kompetenzen
 1
 Aufgaben und Kompetenzen der Schulleitung ergeben sich im Wesentlichen aus
 deren Berufsauftrag und den bei der Anstellung auszuhandelnden Pflichtenheften.
 2
-Die Schulleitung erlässt ein Organisationsstatut. Dieses regelt insbesondere die
-Zuständigkeiten der Schulleitung und der Konferenzen.
+Die Schulleitung erlässt ein Organisationsstatut. Dieses regelt insbesondere die Zuständigkeiten der Schulleitung und der Konferenzen.
 
-5
-
-422.221
 3.2. Schulkommission
 § 26
 Zusammensetzung
@@ -287,15 +290,15 @@ Lernenden sowie deren Eltern behandeln. Als Fachkommission kann sie die Schullei
 2
 Sie kann der Abteilung Berufsbildung und Mittelschule in allen mit der Schule zusammenhängenden Fragen Anträge zur Prüfung unterbreiten.
 
+6
+
+422.221
 4. Schlussbestimmung
 § 29
 Inkraftsetzung
 1
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar 2008 in Kraft.
 
-6
-
-422.221
 Aarau, 7. November 2007
 
 Regierungsrat Aargau
@@ -328,6 +331,8 @@ Beschluss
 14.01.2015
 14.01.2015
 25.11.2015
+25.05.2016
+25.05.2016
 
 8
 
@@ -350,6 +355,8 @@ Inkrafttreten
 01.03.2015
 01.03.2015
 01.08.2016
+01.01.2017
+01.01.2017
 
 Element
 § 11 Abs. 1
@@ -370,6 +377,8 @@ Titel 2.3.
 § 22
 § 23
 § 11 Abs. 1
+§ 7 Abs. 1
+§ 15a
 
 Änderung
 geändert
@@ -390,34 +399,40 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
+geändert
+eingefügt
 
 AGS Fundstelle
-AGS 2012/3-15
-AGS 2015/1-6
-AGS 2015/1-6
-AGS 2015/1-6
-AGS 2015/1-6
-AGS 2015/1-6
-AGS 2015/1-6
-AGS 2015/1-6
-AGS 2015/1-6
-AGS 2015/1-6
-AGS 2015/1-6
-AGS 2015/1-6
-AGS 2015/1-6
-AGS 2015/1-6
-AGS 2015/1-6
-AGS 2015/1-6
-AGS 2015/1-6
-AGS 2016/3-7
+2012/3-15
+2015/1-06
+2015/1-06
+2015/1-06
+2015/1-06
+2015/1-06
+2015/1-06
+2015/1-06
+2015/1-06
+2015/1-06
+2015/1-06
+2015/1-06
+2015/1-06
+2015/1-06
+2015/1-06
+2015/1-06
+2015/1-06
+2016/3-07
+2016/6-03
+2016/6-03
 
 422.221
 
 Änderungstabelle - Nach Paragraph
 Element
+§ 7 Abs. 1
 § 11 Abs. 1
 § 11 Abs. 1
 § 11 Abs. 1
+§ 15a
 § 16 Abs. 1
 § 16 Abs. 2
 § 16 Abs. 3
@@ -435,9 +450,11 @@ Titel 2.3.
 § 23
 
 Beschluss
+25.05.2016
 09.05.2012
 14.01.2015
 25.11.2015
+25.05.2016
 14.01.2015
 14.01.2015
 14.01.2015
@@ -455,9 +472,11 @@ Beschluss
 14.01.2015
 
 Inkrafttreten
+01.01.2017
 01.08.2012
 01.03.2015
 01.08.2016
+01.01.2017
 01.03.2015
 01.03.2015
 01.03.2015
@@ -479,6 +498,8 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
 geändert
 aufgehoben
 geändert
@@ -495,23 +516,25 @@ aufgehoben
 aufgehoben
 
 AGS Fundstelle
-AGS 2012/3-15
-AGS 2015/1-6
-AGS 2016/3-7
-AGS 2015/1-6
-AGS 2015/1-6
-AGS 2015/1-6
-AGS 2015/1-6
-AGS 2015/1-6
-AGS 2015/1-6
-AGS 2015/1-6
-AGS 2015/1-6
-AGS 2015/1-6
-AGS 2015/1-6
-AGS 2015/1-6
-AGS 2015/1-6
-AGS 2015/1-6
-AGS 2015/1-6
-AGS 2015/1-6
+2016/6-03
+2012/3-15
+2015/1-06
+2016/3-07
+2016/6-03
+2015/1-06
+2015/1-06
+2015/1-06
+2015/1-06
+2015/1-06
+2015/1-06
+2015/1-06
+2015/1-06
+2015/1-06
+2015/1-06
+2015/1-06
+2015/1-06
+2015/1-06
+2015/1-06
+2015/1-06
 
 9
