@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "492.100"
 title: "Sprachengesetz des Kantons Graubünden"
 lang: "rm"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/51493/rm"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/242199/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9763"
 format: "pdf"
 ---
@@ -12,11 +12,11 @@ format: "pdf"
 492.100
 
 Lescha da linguas dal chantun Grischun (LLing)
-dals 19-10-2006 (versiun dals 01-01-2016)
+dals 19-10-2006 (versiun dals 01-01-2017)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 3 da la constituziun chantunala2),
-suenter avair gì invista da la missiva da la regenza dals 16 da matg 2006 3),
+suenter avair gì invista da la missiva da la regenza dals 16 da matg 20063),
 concluda:
 
 1. Disposiziuns generalas
@@ -41,9 +41,9 @@ f)
 stgaffir premissas en il chantun per in institut per la plurilinguitad.
 2
 Cun ademplir lur incumbensas tegnan il chantun, las regiuns, las vischnancas, las
-corporaziuns da vischnancas, ils districts sco er autras corporaziuns da dretg public
-quint da la cumposiziun linguistica usitada dals territoris e prendan resguard da la
-communitad linguistica tradiziunala. *
+corporaziuns da vischnancas sco er autras corporaziuns da dretg public quint da la
+cumposiziun linguistica usitada dals territoris e prendan resguard da la communitad
+linguistica tradiziunala. *
 
 1)
 2)
@@ -69,10 +69,9 @@ b)
 las mesiras per mantegnair e per promover la lingua e la cultura rumantscha e
 taliana sco er il barat tranter las cuminanzas linguisticas chantunalas;
 c) * l'attribuziun da las vischnancas e da las regiuns als territoris linguistics sco er
-la collavuraziun dal chantun cun las vischnancas, cun las regiuns, cun las
-corporaziuns da vischnancas e cun ils districts sco er cun autras corporaziuns
-da dretg public tar la determinaziun da lur linguas uffizialas e da lur linguas da
-scola.
+la collavuraziun dal chantun cun las vischnancas, cun las regiuns e cun las
+corporaziuns da vischnancas sco er cun autras corporaziuns da dretg public tar
+la determinaziun da lur linguas uffizialas e da lur linguas da scola.
 
 2. Linguas chantunalas uffizialas
 Art. 3
@@ -90,12 +89,14 @@ da vischnancas dovran ellas las linguas uffizialas da talas. En proceduras da re
 sa drizza la lingua da procedura tenor la lingua uffiziala che vegn duvrada en la
 decisiun contestada. *
 4
-En la communicaziun en scrit dovran las autoritads chantunalas e las dretgiras
-chantunalas las linguas uffizialas en lur furmas da standard.
+En la correspundenza dovran las autoritads chantunalas, la dretgira chantunala, la
+dretgira administrativa e la dretgira da mesiras repressivas las linguas uffizialas en
+lur furmas da standard. *
 5
-La furma rumantscha da standard da las autoritads chantunalas e da las dretgiras
-chantunalas è il rumantsch grischun. Persunas da lingua rumantscha pon sa drizzar al
-chantun en ils idioms u en rumantsch grischun.
+La furma rumantscha da standard da las autoritads chantunalas, da la dretgira
+chantunala, da la dretgira administrativa e da la dretgira da mesiras repressivas
+è rumantsch grischun. Persunas da lingua rumantscha pon sa drizzar al chantun en
+ils idioms u en rumantsch grischun. *
 Art. 4
 Cussegl grond
 1
@@ -155,10 +156,13 @@ la tractativa respectivamain da la sentenzia. *
 En enclegientscha cun las partidas èsi admess da divergiar da las disposiziuns da
 questa lescha.
 Art. 8
-2. dretgiras chantunalas
+
+2. dretgira chantunala, dretgira administrativa e dretgira da mesiras
+repressivas *
 1
-Davant las dretgiras chantunalas pon las partidas duvrar ina lingua chantunala
-uffiziala da lur tscherna per lur scrittiras giuridicas e per lur inoltraziuns.
+Davant la dretgira chantunala, davant la dretgira administrativa e davant la dretgira
+da mesiras repressivas pon las partidas duvrar ina lingua chantunala uffiziala da lur
+tscherna per lur scrittiras giuridicas e per lur inoltraziuns. *
 2
 La lingua da procedura sa drizza per regla tenor la lingua uffiziala che vegn
 duvrada en la decisiun contestada respectivamain tenor la lingua uffiziala che vegn
@@ -169,37 +173,38 @@ discurrida e duvrada da la partida accusada.
 492.100
 Art. 9
 
-3. dretgiras districtualas
-a) districts monolings
+3. dretgiras regiunalas
+a) regiuns monolinguas *
+
 1
-Districts che sa cumponan da circuls monolings cun ina lingua uffiziala identica
-valan sco districts monolings. La lingua uffiziala d'in district monoling correspunda
-a tala dals circuls.
-2
-Per scrittiras giuridicas e per inoltraziuns sto vegnir duvrada la lingua uffiziala dal
-district.
+
+…*
+Per scrittiras giuridicas e per inoltraziuns sto vegnir duvrada la lingua uffiziala da
+la regiun. *
 3
-La tractativa principala vegn fatga en la lingua uffiziala dal district.
+La tractativa principala vegn fatga en la lingua uffiziala da la regiun. *
+2
+
 Art. 10
-b) districts plurilings
+b) regiuns plurilinguas *
 1
-Districts che sa cumponan da circuls monolings cun differentas linguas uffizialas
-respectivamain da circuls plurilings valan sco districts plurilings. Las linguas
-uffizialas d'in district pluriling èn tut las linguas uffizialas dals circuls.
+…*
 2
 Per lur scrittiras giuridicas e per lur inoltraziuns pon las partidas duvrar ina lingua
-uffiziala dal district.
+uffiziala da la regiun. *
 3
-La tractativa principala vegn per regla fatga en la lingua uffiziala che vegn
-discurrida e duvrada da la partida accusada respectivamain da la persuna accusada.
+La tractativa principala vegn per regla fatga en ina lingua uffiziala da la regiun che
+vegn discurrida e duvrada da la partida accusada respectivamain da la persuna
+accusada. *
 Art. 10a *
 4. autoritads da mediaziun
 1
 Sch'ina autoritad da mediaziun è cumpetenta per l'entir chantun, vegnan
-applitgadas las disposiziuns davart las dretgiras chantunalas.
+applitgadas las disposiziuns davart la dretgira chantunala, davart la dretgira
+administrativa e davart la dretgira da mesiras repressivas. *
 2
 Per las proceduras davant las ulteriuras autoritads da mediaziun vegnan applitgadas
-confurm al senn las disposiziuns davart las dretgiras districtualas.
+confurm al senn las disposiziuns davart las dretgiras regiunalas. *
 
 3. Promoziun da la lingua rumantscha e taliana / barat tranter
 las cuminanzas linguisticas
@@ -208,8 +213,8 @@ Art. 11
 Chantun
 1. instituziuns
 1
-A la lia rumantscha, a la pro Grigioni italiano ed a l'agentura da novitads
-rumantscha paja il chantun contribuziuns periodicas annualas per mantegnair e per
+A la Lia rumantscha, a la Pro Grigioni italiano ed a la Fundaziun Medias
+Rumantschas paja il chantun contribuziuns periodicas annualas per mantegnair e per
 promover la lingua e la cultura rumantscha respectivamain taliana.
 2
 La concessiun da las contribuziuns chantunalas vegn fatga dependenta da
@@ -222,13 +227,12 @@ per l'approvaziun.
 4
 Las contribuziuns chantunalas importan 10 fin 50 pertschient dals custs
 cumprovads tenor la cunvegna da prestaziun.
+5
+Il cussegl grond fixescha en atgna cumpetenza ils credits per las contribuziuns
+chantunalas.
 4
 
 492.100
-5
-
-Il cussegl grond fixescha en atgna cumpetenza ils credits per las contribuziuns
-chantunalas.
 Art. 12
 
 2. projects e mesiras da promoziun spezialas
@@ -287,8 +291,8 @@ Per quest intent po il chantun pajar contribuziuns ad organisaziuns da barat.
 5
 
 492.100
-4. Linguas uffizialas e linguas da scola da las vischnancas e dals
-circuls
+4. Linguas uffizialas e linguas da scola da las vischnancas e da las
+regiuns *
 Art. 16
 
 Vischnancas
@@ -433,7 +437,7 @@ en cooperaziun cun la regenza. *
 5. Disposiziuns finalas
 Art. 26
 
-Midadas dal dretg vertent1)
+Midadas dal dretg vertent4)
 
 Art. 27
 Disposiziun transitorica
@@ -443,7 +447,7 @@ vischnancas na vegnan betg applitgadas per conclus da vischnancas ch'èn vegnids
 prendids avant l'entrada en vigur da questa lescha sco er per fatgs ch'èn capitads
 avant questa data.
 
-1)
+4)
 
 8
 
@@ -459,13 +463,13 @@ che questa lescha è entrada en vigur.
 Art. 29
 Referendum ed entrada en vigur
 1
-Questa lescha è suttamessa al referendum facultativ 1).
+Questa lescha è suttamessa al referendum facultativ5).
 2
-La regenza fixescha il termin da l'entrada en vigur 2) da questa lescha.
+La regenza fixescha il termin da l'entrada en vigur6) da questa lescha.
 
-1)
+5)
 
-2)
+6)
 
 Il referendum dal pievel è reussì; las votantas ed ils votants grischuns han acceptà questa
 lescha ils 19 d'october 2006.
@@ -493,6 +497,23 @@ Conclus
 13-01-2015
 13-01-2015
 13-01-2015
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
 
 10
 
@@ -513,6 +534,23 @@ Entrada en vigur
 01-01-2016
 01-01-2016
 01-01-2016
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
 
 Element
 relasch
@@ -531,6 +569,23 @@ Art. 25
 Art. 25 al. 1
 Art. 25 al. 2
 Art. 25 al. 4
+Art. 1 al. 2
+Art. 2 al. 1, c)
+Art. 3 al. 4
+Art. 3 al. 5
+Art. 8
+Art. 8 al. 1
+Art. 9
+Art. 9 al. 1
+Art. 9 al. 2
+Art. 9 al. 3
+Art. 10
+Art. 10 al. 1
+Art. 10 al. 2
+Art. 10 al. 3
+Art. 10a al. 1
+Art. 10a al. 2
+Titel 4.
 
 Modificaziun
 emprima versiun
@@ -546,6 +601,23 @@ midada
 midada
 midada
 midada dal titel
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada dal titel
+midada
+midada dal titel
+aboliziun
+midada
+midada
+midada dal titel
+aboliziun
+midada
+midada
 midada
 midada
 midada
@@ -566,6 +638,23 @@ Publicaziun en la CUL
 2015-005
 2015-005
 2015-005
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
 
 492.100
 
@@ -573,13 +662,30 @@ Tabella da las modificaziuns - tenor element
 Element
 relasch
 Art. 1 al. 2
+Art. 1 al. 2
+Art. 2 al. 1, c)
 Art. 2 al. 1, c)
 Art. 3 al. 3
+Art. 3 al. 4
+Art. 3 al. 5
 Art. 7
 Art. 7 al. 2
 Art. 7 al. 3
 Art. 7 al. 4
+Art. 8
+Art. 8 al. 1
+Art. 9
+Art. 9 al. 1
+Art. 9 al. 2
+Art. 9 al. 3
+Art. 10
+Art. 10 al. 1
+Art. 10 al. 2
+Art. 10 al. 3
 Art. 10a
+Art. 10a al. 1
+Art. 10a al. 2
+Titel 4.
 Art. 21 al. 1
 Art. 23 al. 2
 Art. 25
@@ -591,13 +697,30 @@ Art. 25 al. 4
 Conclus
 19-10-2006
 13-01-2015
+02-02-2016
 13-01-2015
+02-02-2016
 13-01-2015
+02-02-2016
+02-02-2016
 16-06-2010
 16-06-2010
 16-06-2010
 16-06-2010
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
 23-12-2010
+02-02-2016
+02-02-2016
+02-02-2016
 13-01-2015
 13-01-2015
 13-01-2015
@@ -609,13 +732,30 @@ Conclus
 Entrada en vigur
 01-01-2008
 01-01-2016
+01-01-2017
 01-01-2016
+01-01-2017
 01-01-2016
+01-01-2017
+01-01-2017
 01-01-2011
 01-01-2011
 01-01-2011
 01-01-2011
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
 01-01-2011
+01-01-2017
+01-01-2017
+01-01-2017
 01-01-2016
 01-01-2016
 01-01-2016
@@ -629,11 +769,28 @@ emprima versiun
 midada
 midada
 midada
+midada
+midada
+midada
+midada
 midada dal titel
 midada
 midada
 midada
+midada dal titel
+midada
+midada dal titel
+aboliziun
+midada
+midada
+midada dal titel
+aboliziun
+midada
+midada
 integraziun
+midada
+midada
+midada
 midada
 midada
 midada dal titel
@@ -644,13 +801,30 @@ midada
 
 Publicaziun en la CUL
 2015-005
+2016-001
 2015-005
+2016-001
 2015-005
+2016-001
+2016-001
 2010, 2553
 2010, 2553
 2010, 2553
 2010, 2553
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
 2010, 2553
+2016-001
+2016-001
+2016-001
 2015-005
 2015-005
 2015-005

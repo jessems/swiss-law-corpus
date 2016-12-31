@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "492.100"
 title: "Sprachengesetz des Kantons Graubünden"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/51493/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/242199/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9763"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 492.100
 
 Sprachengesetz des Kantons Graubünden (SpG)
-Vom 19. Oktober 2006 (Stand 1. Januar 2016)
+Vom 19. Oktober 2006 (Stand 1. Januar 2017)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 3 der Kantonsverfassung2),
@@ -38,8 +38,9 @@ unterstützen;
 f)
 im Kanton Voraussetzungen für ein Institut für Mehrsprachigkeit zu schaffen.
 2
-Kanton, Regionen, Gemeinden, Gemeindeverbände, Bezirke sowie andere öffentlich-rechtliche Körperschaften tragen beim Erfüllen ihrer Aufgaben der herkömmlichen sprachlichen Zusammensetzung der Gebiete Rechnung und nehmen Rücksicht
-auf die angestammte Sprachgemeinschaft. *
+Kanton, Regionen, Gemeinden, Gemeindeverbände sowie andere öffentlich-rechtliche Körperschaften tragen beim Erfüllen ihrer Aufgaben der herkömmlichen
+sprachlichen Zusammensetzung der Gebiete Rechnung und nehmen Rücksicht auf
+die angestammte Sprachgemeinschaft. *
 
 1)
 2)
@@ -64,7 +65,9 @@ und die Gerichte;
 b)
 die Massnahmen zur Erhaltung und Förderung der rätoromanischen und italienischen Sprache sowie den Austausch zwischen den kantonalen Sprachgemeinschaften;
 c) * die Zuordnung der Gemeinden und Regionen zu den Sprachgebieten sowie
-das Zusammenwirken des Kantons mit den Gemeinden, Regionen, Gemeindeverbänden und Bezirken sowie mit anderen öffentlich-rechtlichen Körperschaften bei der Bestimmung ihrer Amts- und Schulsprachen.
+das Zusammenwirken des Kantons mit den Gemeinden, Regionen und
+Gemeindeverbänden sowie mit anderen öffentlich-rechtlichen Körperschaften
+bei der Bestimmung ihrer Amts- und Schulsprachen.
 
 2. Kantonale Amtssprachen
 Art. 3
@@ -72,42 +75,40 @@ Grundsätze
 1
 Die Amtssprachen des Kantons finden Anwendung in Rechtssetzung, Rechtsanwendung und Rechtsprechung.
 2
-Jede Person kann sich in einer Amtssprache ihrer Wahl an die kantonalen Behörden
-wenden.
+Jede Person kann sich in einer Amtssprache ihrer Wahl an die kantonalen Behörden wenden.
 3
 Die kantonalen Behörden antworten in der Amtssprache, in der sie angegangen
 werden. Im Verkehr mit Gemeinden, Regionen und Gemeindeverbänden verwenden
 sie deren Amtssprachen. In Beschwerdeverfahren richtet sich die Verfahrenssprache
 nach der im angefochtenen Entscheid verwendeten Amtssprache. *
 4
-Im Schriftverkehr benutzen die kantonalen Behörden und kantonalen Gerichte die
-Amtssprachen in ihren Standardformen.
+Im Schriftverkehr benutzen die kantonalen Behörden, das Kantons-, das Verwaltungs- und das Zwangsmassnahmengericht die Amtssprachen in ihren Standardformen. *
 5
-Rätoromanische Standardform der kantonalen Behörden und kantonalen Gerichte
-ist Rumantsch Grischun. Personen rätoromanischer Sprache können sich in den Idiomen oder in Rumantsch Grischun an den Kanton wenden.
+Rätoromanische Standardform der kantonalen Behörden, des Kantons-, des Verwaltungs- und des Zwangsmassnahmengerichts ist Rumantsch Grischun. Personen
+rätoromanischer Sprache können sich in den Idiomen oder in Rumantsch Grischun
+an den Kanton wenden. *
 Art. 4
 Grosser Rat
 1
-Bei den Beratungen im Grossen Rat und in seinen Kommissionen äussert sich je des Mitglied in der Amtssprache seiner Wahl.
+Bei den Beratungen im Grossen Rat und in seinen Kommissionen äussert sich jedes Mitglied in der Amtssprache seiner Wahl.
 2
 Jedes Ratsmitglied ist berechtigt, Übersetzungen gestellter Anträge in die ihm verständliche Amtssprache zu verlangen.
 3
 Amtliche Texte, die für die Veröffentlichung im Bündner Rechtsbuch vorgesehen
 sind, müssen für die Behandlung im Grossen Rat und in seinen Kommissionen in allen Amtssprachen vorliegen.
-Art. 5
-Regierung
-1
-Die Mitglieder der Regierung arbeiten in der Amtssprache ihrer Wahl.
 
 2
 
 492.100
+Art. 5
+Regierung
+1
+Die Mitglieder der Regierung arbeiten in der Amtssprache ihrer Wahl.
 2
-
 Die Regierung regelt in einer besonderen Verordnung die Übersetzung von amtlichen Texten, Bekanntmachungen, Medienmitteilungen, Internetauftritten, Dokumenten, Korrespondenz sowie Anschriften von kantonalen Gebäuden und Strassen in die
 kantonalen Amtssprachen.
 3
-Der Kanton fördert die Kenntnisse seines Personals in den kantonalen Amtsspra chen.
+Der Kanton fördert die Kenntnisse seines Personals in den kantonalen Amtssprachen.
 Art. 6
 Anstellungen
 1
@@ -134,47 +135,47 @@ eine unentgeltliche Übersetzung der Verhandlung beziehungsweise des Urteils an.
 Ein Abweichen von den Bestimmungen dieses Gesetzes ist im Einvernehmen mit
 den Parteien zulässig.
 Art. 8
-2. Kantonale Gerichte
+2. Kantons-, Verwaltungs- und Zwangsmassnahmengericht *
 1
-An den kantonalen Gerichten können die Parteien für ihre Rechtsschriften und Eingaben eine kantonale Amtssprache ihrer Wahl verwenden.
+Am Kantons-, Verwaltungs- und Zwangsmassnahmengericht können die Parteien
+für ihre Rechtsschriften und Eingaben eine kantonale Amtssprache ihrer Wahl verwenden. *
 2
 Die Verfahrenssprache richtet sich in der Regel nach der im angefochtenen Entscheid verwendeten Amtssprache beziehungsweise nach der Amtssprache, welcher
 die beklagte Partei mächtig ist.
 Art. 9
-
-3. Bezirksgerichte
-a) Einsprachige Bezirke
 1
-Bezirke, welche sich aus einsprachigen Kreisen mit identischer Amtssprache zusammensetzen, gelten als einsprachige Bezirke. Die Amtssprache eines einsprachigen Bezirks entspricht jener der Kreise.
-2
-Für Rechtsschriften und Eingaben muss die Amtssprache des Bezirks verwendet
-werden.
+
+3. Regionalgerichte
+a) Einsprachige Regionen *
+
+…*
+
 3
 
 492.100
-3
-
-Die Hauptverhandlung wird in der Amtssprache des Bezirks geführt.
-
-Art. 10
-b) Mehrsprachige Bezirke
-1
-Bezirke, welche sich aus einsprachigen Kreisen mit verschiedener Amtssprache beziehungsweise mehrsprachigen Kreisen zusammensetzen, gelten als mehrsprachige
-Bezirke. Amtssprachen eines mehrsprachigen Bezirks sind sämtliche Amtssprachen
-der Kreise.
 2
-Die Parteien können für ihre Rechtsschriften und Eingaben eine Amtssprache des
-Bezirks verwenden.
+
+Für Rechtsschriften und Eingaben muss die Amtssprache der Region verwendet
+werden. *
 3
-Die Hauptverhandlung wird in der Regel in der Amtssprache geführt, welcher die
-beklagte Partei beziehungsweise die oder der Angeklagte mächtig ist.
+Die Hauptverhandlung wird in der Amtssprache der Region geführt. *
+Art. 10
+b) Mehrsprachige Regionen *
+1
+…*
+2
+Die Parteien können für ihre Rechtsschriften und Eingaben eine Amtssprache der
+Region verwenden. *
+3
+Die Hauptverhandlung wird in der Regel in einer Amtssprache der Region geführt,
+welcher die beklagte Partei beziehungsweise die oder der Angeklagte mächtig ist. *
 Art. 10a *
 4. Schlichtungsbehörden
 1
-Ist eine Schlichtungsbehörde für den ganzen Kanton zuständig, finden die Bestimmungen für die kantonalen Gerichte Anwendung.
+Ist eine Schlichtungsbehörde für den ganzen Kanton zuständig, finden die Bestimmungen für das Kantons-, Verwaltungs- und Zwangsmassnahmengericht Anwendung. *
 2
 Für die Verfahren vor den übrigen Schlichtungsbehörden finden die Bestimmungen
-über die Bezirksgerichte sinngemäss Anwendung.
+über die Regionalgerichte sinngemäss Anwendung. *
 
 3. Förderung der rätoromanischen und italienischen Sprache /
 Austausch zwischen den Sprachgemeinschaften
@@ -184,7 +185,7 @@ Kanton
 1. Institutionen
 1
 Der Kanton leistet an die Lia Rumantscha, an die Pro Grigioni Italiano und an die
-Agentura da Novitads Rumantscha jährlich wiederkehrende Beiträge zur Erhaltung
+Fundaziun Medias Rumantschas jährlich wiederkehrende Beiträge zur Erhaltung
 und Förderung der rätoromanischen beziehungsweise italienischen Sprache und Kultur.
 2
 Die Gewährung der Kantonsbeiträge wird von der Einhaltung von Leistungsvereinbarungen zwischen dem Kanton und den beitragsberechtigten Institutionen abhängig
@@ -250,7 +251,7 @@ Er kann zu diesem Zweck an Austauschorganisationen Beiträge leisten.
 5
 
 492.100
-4. Amts- und Schulsprachen der Gemeinden und Kreise
+4. Amts- und Schulsprachen der Gemeinden und Regionen *
 Art. 16
 
 Gemeinden
@@ -310,7 +311,8 @@ Schulgesetzes.
 Art. 20
 c) Mehrsprachige und deutschsprachige Gemeinden
 1
-In mehrsprachigen Gemeinden erfolgt der Unterricht in der Erstsprache in der angestammten Sprache.
+In mehrsprachigen Gemeinden erfolgt der Unterricht in der Erstsprache in der
+angestammten Sprache.
 2
 In mehrsprachigen und deutschsprachigen Gemeinden kann die Regierung auf Antrag der Gemeinde im Interesse der Erhaltung der angestammten Sprache die Führung einer zweisprachigen Volksschule bewilligen.
 3
@@ -343,10 +345,7 @@ Weise die sprachliche Situation der einzelnen Gemeinden. *
 Art. 24
 5. Sprachenwechsel
 1
-Der Wechsel von einer einsprachigen zu einer mehrsprachigen Gemeinde und umgekehrt sowie von einer mehrsprachigen zu einer deutschsprachigen Gemeinde unterliegt der Volksabstimmung. Ein entsprechender Antrag setzt voraus, dass der Anteil der Angehörigen der angestammten Sprachgemeinschaft beim Wechsel von einer
-einsprachigen zu einer mehrsprachigen Gemeinde unter 40 Prozent, beim Wechsel
-von einer mehrsprachigen zu einer deutschsprachigen Gemeinde unter 20 Prozent
-gefallen ist.
+Der Wechsel von einer einsprachigen zu einer mehrsprachigen Gemeinde und umgekehrt sowie von einer mehrsprachigen zu einer deutschsprachigen Gemeinde unterliegt der Volksabstimmung. Ein entsprechender Antrag setzt voraus, dass der Anteil der Angehörigen der angestammten Sprachgemeinschaft beim Wechsel von einer einsprachigen zu einer mehrsprachigen Gemeinde unter 40 Prozent, beim Wechsel von einer mehrsprachigen zu einer deutschsprachigen Gemeinde unter 20 Prozent gefallen ist.
 2
 Ein Sprachenwechsel gilt als angenommen, wenn beim Übergang von der einsprachigen zur mehrsprachigen Gemeinde die Mehrheit, beim Übergang von der mehrsprachigen zur deutschsprachigen Gemeinde zwei Drittel der Stimmenden nach
 Abzug der leeren und ungültigen Stimmen dem Wechsel zustimmen.
@@ -370,7 +369,7 @@ Die Regionen regeln die Einzelheiten über den Anwendungsbereich ihrer Amtssprac
 5. Schlussbestimmungen
 Art. 26
 
-Änderungen bisherigen Rechts1)
+Änderungen bisherigen Rechts4)
 
 Art. 27
 Übergangsbestimmung
@@ -380,7 +379,7 @@ gefasst wurden, sowie auf Sachverhalte, welche vor diesem Datum eingetreten sind
 finden die Bestimmungen über die Amts- und Schulsprachen der Gemeinden keine
 Anwendung.
 
-1)
+4)
 
 8
 
@@ -396,13 +395,13 @@ anzupassen.
 Art. 29
 Referendum und In-Kraft-Treten
 1
-Dieses Gesetz untersteht dem fakultativen Referendum 1).
+Dieses Gesetz untersteht dem fakultativen Referendum5).
 2
-Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens 2) dieses Gesetzes.
+Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens6) dieses Gesetzes.
 
-1)
+5)
 
-2)
+6)
 
 Das Volksreferendum ist zustande gekommen. Das Bündner Stimmvolk hat dem Gesetz am
 19. Oktober 2006 zugestimmt.
@@ -430,6 +429,23 @@ Beschluss
 13.01.2015
 13.01.2015
 13.01.2015
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
 
 10
 
@@ -450,6 +466,23 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Element
 Erlass
@@ -468,6 +501,23 @@ Art. 25
 Art. 25 Abs. 1
 Art. 25 Abs. 2
 Art. 25 Abs. 4
+Art. 1 Abs. 2
+Art. 2 Abs. 1, c)
+Art. 3 Abs. 4
+Art. 3 Abs. 5
+Art. 8
+Art. 8 Abs. 1
+Art. 9
+Art. 9 Abs. 1
+Art. 9 Abs. 2
+Art. 9 Abs. 3
+Art. 10
+Art. 10 Abs. 1
+Art. 10 Abs. 2
+Art. 10 Abs. 3
+Art. 10a Abs. 1
+Art. 10a Abs. 2
+Titel 4.
 
 Änderung
 Erstfassung
@@ -483,6 +533,23 @@ geändert
 geändert
 geändert
 Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+aufgehoben
+geändert
+geändert
+Titel geändert
+aufgehoben
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -503,6 +570,23 @@ AGS Fundstelle
 2015-005
 2015-005
 2015-005
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
 
 492.100
 
@@ -510,13 +594,30 @@ AGS Fundstelle
 Element
 Erlass
 Art. 1 Abs. 2
+Art. 1 Abs. 2
+Art. 2 Abs. 1, c)
 Art. 2 Abs. 1, c)
 Art. 3 Abs. 3
+Art. 3 Abs. 4
+Art. 3 Abs. 5
 Art. 7
 Art. 7 Abs. 2
 Art. 7 Abs. 3
 Art. 7 Abs. 4
+Art. 8
+Art. 8 Abs. 1
+Art. 9
+Art. 9 Abs. 1
+Art. 9 Abs. 2
+Art. 9 Abs. 3
+Art. 10
+Art. 10 Abs. 1
+Art. 10 Abs. 2
+Art. 10 Abs. 3
 Art. 10a
+Art. 10a Abs. 1
+Art. 10a Abs. 2
+Titel 4.
 Art. 21 Abs. 1
 Art. 23 Abs. 2
 Art. 25
@@ -528,13 +629,30 @@ Art. 25 Abs. 4
 Beschluss
 19.10.2006
 13.01.2015
+02.02.2016
 13.01.2015
+02.02.2016
 13.01.2015
+02.02.2016
+02.02.2016
 16.06.2010
 16.06.2010
 16.06.2010
 16.06.2010
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
 23.12.2010
+02.02.2016
+02.02.2016
+02.02.2016
 13.01.2015
 13.01.2015
 13.01.2015
@@ -546,13 +664,30 @@ Beschluss
 Inkrafttreten
 01.01.2008
 01.01.2016
+01.01.2017
 01.01.2016
+01.01.2017
 01.01.2016
+01.01.2017
+01.01.2017
 01.01.2011
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2011
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2016
 01.01.2016
 01.01.2016
@@ -566,11 +701,28 @@ Erstfassung
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
 Titel geändert
 geändert
 geändert
 geändert
+Titel geändert
+geändert
+Titel geändert
+aufgehoben
+geändert
+geändert
+Titel geändert
+aufgehoben
+geändert
+geändert
 eingefügt
+geändert
+geändert
+geändert
 geändert
 geändert
 Titel geändert
@@ -581,13 +733,30 @@ geändert
 
 AGS Fundstelle
 2015-005
+2016-001
 2015-005
+2016-001
 2015-005
+2016-001
+2016-001
 2010, 2553
 2010, 2553
 2010, 2553
 2010, 2553
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
 2010, 2553
+2016-001
+2016-001
+2016-001
 2015-005
 2015-005
 2015-005
