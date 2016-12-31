@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.100"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/48318/it"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/48322/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9100"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Legge d'applicazione del Codice di diritto processuale
 penale svizzero (LACPP)
-del 16 giugno 2010 (stato 1 gennaio 2016)
+del 16 giugno 2010 (stato 1 gennaio 2017)
 
 Il Gran Consiglio del Cantone dei Grigioni 1),
 visto l'art. 31 della Costituzione cantonale2),
@@ -312,7 +312,7 @@ Per decisioni successive è competente la Procura pubblica.
 Art. 19
 Tribunale di prima istanza
 1
-Il tribunale distrettuale funge da tribunale penale di prima istanza.
+Il tribunale regionale funge da tribunale penale di prima istanza. *
 2
 Esso decide nella composizione di cinque giudici:
 a)
@@ -329,7 +329,7 @@ chiede un internamento o una misura terapeutica stazionaria;
 chiede una privazione della libertà superiore ai cinque anni, in caso di
 contemporanea revoca di sanzioni condizionali.
 3
-Negli altri casi il tribunale distrettuale decide nella composizione di tre giudici.
+Negli altri casi il tribunale regionale decide nella composizione di tre giudici. *
 
 6
 
@@ -337,7 +337,7 @@ Negli altri casi il tribunale distrettuale decide nella composizione di tre giud
 Art. 20
 Tribunale dei minorenni
 1
-Il tribunale distrettuale funge da tribunale dei minorenni.
+Il tribunale regionale funge da tribunale dei minorenni. *
 Art. 21
 Giudice delle misure coercitive
 1
@@ -790,6 +790,9 @@ Decisione
 16.06.2010
 07.12.2011
 13.01.2015
+02.02.2016
+02.02.2016
+02.02.2016
 
 16
 
@@ -797,44 +800,71 @@ Entrata in vigore
 01.01.2011
 01.01.2013
 01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
 
 Elemento
 atto normativo
 Art. 27
 Art. 34 cpv. 1, a)
+Art. 19 cpv. 1
+Art. 19 cpv. 3
+Art. 20 cpv. 1
 
 Cambiamento
 prima versione
 revisione totale
 modifica
+modifica
+modifica
+modifica
 
 Rimando AGS
 2015-005
+2016-001
+2016-001
+2016-001
 
 350.100
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 19 cpv. 1
+Art. 19 cpv. 3
+Art. 20 cpv. 1
 Art. 27
 Art. 34 cpv. 1, a)
 
 Decisione
 16.06.2010
+02.02.2016
+02.02.2016
+02.02.2016
 07.12.2011
 13.01.2015
 
 Entrata in vigore
 01.01.2011
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2013
 01.01.2016
 
 Cambiamento
 prima versione
+modifica
+modifica
+modifica
 revisione totale
 modifica
 
 Rimando AGS
+2016-001
+2016-001
+2016-001
 2015-005
 
 17
