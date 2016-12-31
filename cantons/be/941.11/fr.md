@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "941.11"
 title: "Verordnung über das Mass- und Gewichtswesen"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/99499/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/99503/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19463"
 format: "pdf"
 ---
@@ -15,13 +15,11 @@ format: "pdf"
 
 Ordonnance
 sur les poids et mesures (OPM)
-du 16.08.2000 (état au 01.01.2016)
+du 16.08.2000 (état au 01.01.2017)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 12, 16, alinéa 1, 17 et 24, alinéa 1 de la loi fédérale du 17 juin
-2011 sur la métrologie (LMétr) 1) ainsi que l'article 2, alinéas 1 et 2 de
-l’ordonnance fédérale du 7 décembre 2012 sur les compétences en matière de
-métrologie (OCMétr)2), *
+2011 sur la métrologie (LMétr)1) ainsi que l'article 2, alinéas 1 et 2 de l’ordonnance fédérale du 7 décembre 2012 sur les compétences en matière de métrologie (OCMétr)2), *
 arrête:
 
 1 Organisation
@@ -33,14 +31,12 @@ de l'économie bernoise (beco). *
 Art. 2 *
 Exécution
 1
-La responsabilité de l’exécution incombe au beco, aux vérificateurs et
-vérificatrices ainsi qu’à leur personnel assistant.
+La responsabilité de l’exécution incombe au beco, aux vérificateurs et vérificatrices ainsi qu’à leur personnel assistant.
 2
 
-Le beco conclut un contrat de prestations avec les vérificateurs et les
-vérificatrices et règle l’indemnisation de leurs travaux, pour autant que ceux-ci
-ne soient pas couverts par les émoluments et prévus dans la législation
-fédérale sur la métrologie. *
+Le beco conclut un contrat de prestations avec les vérificateurs et les vérificatrices et règle l’indemnisation de leurs travaux, pour autant que ceux-ci ne
+soient pas couverts par les émoluments et prévus dans la législation fédérale
+sur la métrologie. *
 Art. 3 *
 Offices de vérification
 1
@@ -51,8 +47,7 @@ b
 
 1)
 
-Office de vérification BE+1: arrondissements administratifs du HautSimmental et de Gessenay, de Frutigen et du Bas-Simmental, et
-d’Interlaken-Oberhasli,
+Office de vérification BE+1: arrondissements administratifs du Haut-Simmental et de Gessenay, de Frutigen et du Bas-Simmental, et d’InterlakenOberhasli,
 Office de vérification BE+2: arrondissement administratif de Thoune et
 communes selon l’annexe 1,
 
@@ -70,9 +65,8 @@ e
 2
 
 Office de vérification BE+3: communes selon l’annexe 2,
-Office de vérification BE+4: arrondissement administratif de la HauteArgovie et communes selon l’annexe 3,
-Office de vérification BE+5: arrondissements administratifs du Jura
-bernois, de Biel-Bienne et du Seeland.
+Office de vérification BE+4: arrondissement administratif de la Haute-Argovie et communes selon l’annexe 3,
+Office de vérification BE+5: arrondissements administratifs du Jura bernois, de Biel-Bienne et du Seeland.
 
 Art. 4
 Organisation des offices de vérification
@@ -127,8 +121,7 @@ contre les personnes fautives auprès du ministère public compétent. *
 Art. 9
 1
 Les décisions prononcées par les vérificateurs et les vérificatrices ainsi que
-par le beco peuvent faire l'objet, dans les 30 jours à compter de leur
-notification, d'un recours adressé à la Direction de l'économie publique. *
+par le beco peuvent faire l'objet, dans les 30 jours à compter de leur notification, d'un recours adressé à la Direction de l'économie publique. *
 2
 
 La procédure de recours est régie par la loi sur la procédure et la juridiction
@@ -148,40 +141,27 @@ La présente ordonnance entre en vigueur le 1er janvier 2001.
 A1 Annexe 1: Office de vérification BE+2 (à l'art. 3, lit. b) *
 Art. A1-1 * Office de vérification BE+2
 1
-Allmendingen, Arni (BE), Belp, Biglen, Bowil, Brenzikofen, Eggiwil,
-Freimettigen, Gelterfingen, Gerzensee, Grosshöchstetten, Guggisberg,
-Häutligen, Herbligen, Jaberg, Kaufdorf, Kehrsatz, Kiesen, Kirchdorf (BE),
-Kirchenthurnen, Konolfingen, Landiswil, Langnau im Emmental, Lauperswil,
-Linden, Lohnstorf, Mirchel, Mühledorf (BE), Mühlethurnen, Münsingen,
-Niederhünigen, Niedermuhlern, Noflen, Oberdiessbach, Oberhünigen,
-Oberthal, Oppligen, Riggisberg, Röthenbach im Emmental, Rubigen,
-Rüderswil, Rüeggisberg, Rümligen, Rüschegg, Schangnau, Schlosswil,
-Schwarzenburg, Signau, Tägertschi, Toffen, Trub, Trubschachen, Wald (BE),
-Walkringen, Wichtrach, Worb, Zäziwil. *
-
-941.11
-
-4
+Allmendingen, Arni (BE), Belp, Biglen, Bowil, Brenzikofen, Eggiwil, Freimettigen, Gelterfingen, Gerzensee, Grosshöchstetten, Guggisberg, Häutligen, Herbligen, Jaberg, Kaufdorf, Kehrsatz, Kiesen, Kirchdorf (BE), Kirchenthurnen, Konolfingen, Landiswil, Langnau im Emmental, Lauperswil, Linden, Lohnstorf,
+Mirchel, Mühledorf (BE), Mühlethurnen, Münsingen, Niederhünigen, Niedermuhlern, Noflen, Oberdiessbach, Oberhünigen, Oberthal, Oppligen, Riggisberg, Röthenbach im Emmental, Rubigen, Rüderswil, Rüeggisberg, Rümligen,
+Rüschegg, Schangnau, Schlosswil, Schwarzenburg, Signau, Toffen, Trub,
+Trubschachen, Wald (BE), Walkringen, Wichtrach, Worb, Zäziwil. *
 
 A2 Annexe 2: Office de vérification BE+3 (à l'art. 3, lit. c) *
 Art. A2-1 * Office de vérification BE+3
 1
 Affoltern i. E., Bern, Bolligen, Bremgarten b. Bern, Clavaleyres, Dürrenroth,
-Ferenbalm, Frauenkappelen, Golaten, Gurbrü, Hasle b. Burgdorf, Ittigen,
-Kirchlindach, Köniz, Krauchthal, Kriechenwil, Laupen, Lützelflüh, Meikirch,
-Mühleberg, Münchenwiler, Muri b. Bern, Neuenegg, Oberbalm, Oberburg,
-Ostermundigen, Rüegsau, Stettlen, Sumiswald, Trachselwald, Vechigen,
-Wileroltigen, Wohlen b. Bern, Zollikofen.
+Ferenbalm, Frauenkappelen, Golaten, Gurbrü, Hasle b. Burgdorf, Ittigen, Kirchlindach, Köniz, Krauchthal, Kriechenwil, Laupen, Lützelflüh, Meikirch, Mühleberg, Münchenwiler, Muri b. Bern, Neuenegg, Oberbalm, Oberburg, Ostermundigen, Rüegsau, Stettlen, Sumiswald, Trachselwald, Vechigen, Wileroltigen,
+Wohlen b. Bern, Zollikofen.
+
+941.11
+
+4
 
 A3 Annexe 3: Office de vérification BE+4 (à l'art. 3, lit. d) *
 Art. A3-1 * Office de vérification BE+4
 1
 Aefligen, Alchenstorf, Bäriswil, Bätterkinden, Burgdorf, Deisswil b. M´buchsee,
-Diemerswil, Ersigen, Fraubrunnen, Heimiswil, Hellsau, Hindelbank,
-Höchstetten, Iffwil, Jegenstorf, Kernenried, Kirchberg (BE), Koppigen, Lyssach,
-Mattstetten, Moosseedorf, Mötschwil, Münchenbuchsee, Rüdtligen-Alchenflüh,
-Rumendingen, Rüti b. Lyssach, Urtenen-Schönbühl, Utzenstorf, Wiggiswil,
-Wiler b. Utzenstorf, Willadingen, Wynigen, Zielebach, Zuzwil (BE). *
+Diemerswil, Ersigen, Fraubrunnen, Heimiswil, Hellsau, Hindelbank, Höchstetten, Iffwil, Jegenstorf, Kernenried, Kirchberg (BE), Koppigen, Lyssach, Mattstetten, Moosseedorf, Mötschwil, Münchenbuchsee, Rüdtligen-Alchenflüh, Rumendingen, Rüti b. Lyssach, Urtenen-Schönbühl, Utzenstorf, Wiggiswil, Wiler b. Utzenstorf, Willadingen, Wynigen, Zielebach, Zuzwil (BE). *
 
 Berne, le 16 août 2000
 
@@ -235,9 +215,9 @@ Décision
 21.10.2015
 21.10.2015
 28.10.2015
+16.11.2016
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2001
 01.05.2003
 01.05.2003
@@ -275,6 +255,7 @@ vigueur
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2017
 
 Elément
 
@@ -319,6 +300,7 @@ Art. 6
 Art. 6 al. 1
 Art. 7
 Art. A3-1 al. 1
+Art. A1-1 al. 1
 
 première version
 modifié
@@ -356,6 +338,7 @@ modifié
 titre modifié
 modifié
 abrogé
+modifié
 modifié
 
 00-65
@@ -395,6 +378,7 @@ modifié
 15-84
 15-84
 15-89
+16-082
 
 941.11
 
@@ -432,6 +416,7 @@ Art. 9 al. 1
 Titre A1
 Titre A1
 Art. A1-1
+Art. A1-1 al. 1
 Art. A1-1 al. 1
 Art. A1-1 al. 1
 Art. A1-1 al. 1
@@ -473,6 +458,7 @@ Art. A3-1 al. 1
 01.12.2010
 07.11.2012
 06.11.2013
+16.11.2016
 16.09.2009
 16.09.2009
 16.09.2009
@@ -481,8 +467,7 @@ Art. A3-1 al. 1
 13.11.2013
 28.10.2015
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2001
 01.01.2010
 01.01.2016
@@ -513,6 +498,7 @@ vigueur
 01.01.2011
 01.01.2013
 01.01.2014
+01.01.2017
 01.01.2010
 01.01.2010
 01.01.2010
@@ -555,6 +541,7 @@ introduit
 modifié
 modifié
 modifié
+modifié
 introduit
 introduit
 introduit
@@ -593,6 +580,7 @@ modifié
 10-105
 12-104
 13-98
+16-082
 09-106
 09-106
 09-106
