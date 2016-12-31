@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/485"
 title: "Ordinanza del DFF del 6 dicembre 2001 concernente l'ordinanza sul personale federale (O-OPers)"
 short: "O-OPers"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-485-20160101-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-485-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza del DFF
 concernente l’ordinanza sul personale federale
 (O-OPers)
-del 6 dicembre 2001 (Stato 1° gennaio 2016)
+del 6 dicembre 2001 (Stato 1° gennaio 2017)
 
 Il Dipartimento federale delle finanze (DFF),1
 visto l’articolo 116 capoverso 1 dell’ordinanza del 3 luglio 20012 sul personale
@@ -126,7 +126,7 @@ lingua, età e sesso dell’impiegato.6
 Nuovo testo giusta il n. I 1 dell’O del DFF del 20 gen. 2009 sull’ottimizzazione del
 sistema salariale del personale federale, in vigore dal 1° feb. 2009 (RU 2009 351).
 
-Personale federale. O del DFF
+Ordinanza sul personale federale. O del DFF
 
 Art. 6
 
@@ -279,9 +279,27 @@ Introdotta dal n. I dell’O del DFF del 12 giu. 2015, in vigore dal 1° ago. 20
 Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1605).
 
-Personale federale. O del DFF
+Ordinanza sul personale federale. O del DFF
+
+Art. 10a14
 
 172.220.111.31
+
+Stipendio dei praticanti universitari
+(art. 25a OPers)
+
+Lo stipendio annuo dei praticanti universitari ammonta a:
+a.
+
+32 021 franchi per gli studenti senza diploma;
+
+b.
+
+44 830 franchi per i diplomati titolari di un bachelor;
+
+c.
+
+50 168 franchi per i diplomati titolari di un master.
 
 Sezione 2: Supplementi di stipendio
 Art. 11
@@ -304,7 +322,7 @@ di lavoro, è stabilita l’indennità del luogo di residenza.
 
 residenza viene adeguata il primo giorno del mese successivo al cambiamento. Nel
 caso in cui un impiegato soggetto all’obbligo di trasferimento si trasferisca
-dall’estero in Svizzera o viceversa, l’indennità di residenza viene adeguata immediatamente.14
+dall’estero in Svizzera o viceversa, l’indennità di residenza viene adeguata immediatamente.15
 Art. 12
 
 Indennità per lavoro domenicale e notturno
@@ -316,30 +334,20 @@ pari al 33 per cento dello stipendio orario.
 2 Sono
 
 ritenuti giorni festivi che danno diritto a indennità quelli menzionati
-nell’articolo 66 capoverso 2 OPers.15
+nell’articolo 66 capoverso 2 OPers.16
 
 3 Per ogni ora di lavoro ordinata tra le ore 20 e le ore 6 oppure il sabato dalle ore 18
 
-è versata un’indennità di 6.59 franchi.16
+è versata un’indennità di 6.59 franchi.17
 4 Per gli impiegati delle aziende industriali le indennità ai sensi dei capoversi 1 e 3
-sono disciplinate di massima dalla legge del 13 marzo 196417 sul lavoro. La definizione delle aziende industriali e la fissazione dell’importo delle indennità avviene
-d’intesa con l’UFPER.
-
-Art. 13
-
-Servizio di picchetto
-
-1 L’indennità per il servizio di picchetto per gli impiegati assegnati alla 20a classe di
-
-stipendio o alle classi inferiori ammonta a 6.59 franchi all’ora. L’indennità per gli
-impiegati dalla 21a classe di stipendio in poi ammonta a 7.68 franchi all’ora.18
-
-14
+sono disciplinate di massima dalla legge del 13 marzo 196418 sul lavoro. La defini14
 15
 16
 17
 18
 
+Introdotto dal n. I dell’O del DFF del 5 dic. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4515).
 Introdotto dal n. I dell’O del DFF del 12 giu. 2015, in vigore dal 1° ago. 2015
 (RU 2015 2249).
 Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014
@@ -347,8 +355,6 @@ Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° 
 Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1605).
 RS 822.11
-Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1605).
 
 5
 
@@ -356,18 +362,28 @@ Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° 
 
 Consiglio federale e Amministrazione federale
 
+zione delle aziende industriali e la fissazione dell’importo delle indennità avviene
+d’intesa con l’UFPER.
+Art. 13
+
+Servizio di picchetto
+
+1 L’indennità per il servizio di picchetto per gli impiegati assegnati alla 20a classe di
+
+stipendio o alle classi inferiori ammonta a 6.59 franchi all’ora. L’indennità per gli
+impiegati dalla 21a classe di stipendio in poi ammonta a 7.68 franchi all’ora.19
 2 Invece dell’indennità secondo il capoverso 1 il servizio competente può assegnare
 
 una compensazione oraria pari al 10 per cento del tempo di lavoro e un’indennità
-pari a 1.30 franchi.19
+pari a 1.30 franchi.20
 2bis Il servizio competente può stabilire un’indennità inferiore del 70 per cento al
 massimo rispetto a quella prevista nel capoverso 1 per gli impiegati la cui mobilità
-non è limitata dal servizio di picchetto.20
+non è limitata dal servizio di picchetto.21
 3 Al servizio di picchetto sono applicabili anche gli articoli 14 e 15 dell’ordinanza 1
 
-del 10 maggio 200021 concernente la legge sul lavoro.
-Art. 1422
-Art. 1523
+del 10 maggio 200022 concernente la legge sul lavoro.
+Art. 1423
+Art. 1524
 
 Indennità per impieghi nel quadro di piani di servizio fissi
 (art. 45 cpv. 1 lett. c OPers)
@@ -378,22 +394,13 @@ piani di servizio fissi.
 2 I dipartimenti designano le unità organizzative che versano un’indennità per gli
 
 impieghi e stabiliscono le relative condizioni.
-Art. 1624
+Art. 1625
 Art. 17
 
 Indennità in funzione del mercato del lavoro
 (art. 50 OPers)
 
 L’indennità in funzione del mercato del lavoro è verificata almeno una volta all’anno. Essa non è più versata se non sussistono le condizioni per la sua concessione.
-Art. 1825
-Art. 19
-
-Stipendio orario e supplementi allo stipendio orario
-
-1 Lo stipendio orario di un impiegato corrisponde alla 2100a parte della somma di
-
-stipendio annuale, indennità di residenza, prestazioni che integrano l’assegno fami-
-
 19
 20
 21
@@ -406,6 +413,8 @@ stipendio annuale, indennità di residenza, prestazioni che integrano l’assegn
 
 Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1605).
+Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1605).
 Introdotto dal n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1605).
 RS 822.111
@@ -415,16 +424,23 @@ Nuovo testo giusta il n. I dell’O del DFF del 12 giu. 2015, in vigore dal 1° 
 (RU 2015 2249).
 Abrogato dal n. I 1 dell’O del DFF del 20 gen. 2009 sull’ottimizzazione del
 sistema salariale del personale federale, con effetto dal 1° feb. 2009 (RU 2009 351).
-Abrogato dal n. I dell’O del DFF del 16 dic. 2008, con effetto dal 1° gen. 2009
-(RU 2008 6413).
 
-Personale federale. O del DFF
+Ordinanza sul personale federale. O del DFF
 
 172.220.111.31
 
-liare e assegno per il sostegno a congiunti. Il 13° stipendio mensile è compreso nello
-stipendio orario.26
-2 ...27
+Art. 1826
+Art. 19
+
+Stipendio orario e supplementi allo stipendio orario
+
+1 Lo stipendio orario di un impiegato corrisponde alla 2100a parte della somma di
+
+stipendio annuale e indennità di residenza. Il 13° stipendio mensile è compreso nello
+stipendio orario.27
+1bis Il diritto ad assegni familiari, a prestazioni che integrano l’assegno familiare e
+all’assegno per il sostegno a congiunti è disciplinato negli articoli 51–51b OPers.28
+2 ...29
 3 Il supplemento sostitutivo del diritto alle vacanze ammonta a:
 
 a.
@@ -437,7 +453,7 @@ b.
 
 c.
 
-15,56 per cento per sette settimane di vacanza.28
+15,56 per cento per sette settimane di vacanza.30
 
 Sezione 3: Valutazione della funzione
 Art. 20
@@ -454,12 +470,7 @@ colo 52 capoverso 3 OPers e del confronto con gli altri posti.
 3 La Conferenza delle risorse umane (CRU) coordina l’assegnazione delle funzioni
 
 comparabili a livello interdipartimentale alle classi di stipendio tra 1 e 17.
-4 …29
-
-Art. 21 e 2230
-
-Sezione 4: Prestazioni sociali
-Art. 2331
+4 …31
 
 26
 27
@@ -468,25 +479,30 @@ Art. 2331
 30
 31
 
-Nuovo testo giusta il n. I dell’O del DFF del 12 giu. 2015, in vigore dal 1° gen. 2016
-(RU 2015 2249).
-Abrogato dal n. I dell’O del DFF del 12 giu. 2015, con effetto dal 1° gen. 2016
-(RU 2015 2249).
+Abrogato dal n. I dell’O del DFF del 16 dic. 2008, con effetto dal 1° gen. 2009
+(RU 2008 6413).
+Nuovo testo giusta il n. I dell’O del DFF del 5 dic. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4515).
+Introdotto dal n. I dell’O del DFF del 5 dic. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4515).
+Nuovo testo giusta il n. I dell’O del DFF del 5 dic. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4515).
 Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014
 (RU 2013 1605).
-Abrogato dal n. I dell’O del DFF del 31 mag. 2013, con effetto dal 1° lug. 2013
-(RU 2013 1605).
-Abrogati dal n. I 1 dell’O del DFF del 20 gen. 2009 sull’ottimizzazione del sistema
-salariale del personale federale, con effetto dal 1° feb. 2009 (RU 2009 351).
 Abrogato dal n. I dell’O del DFF del 31 mag. 2013, con effetto dal 1° lug. 2013
 (RU 2013 1605).
 
 7
 
 172.220.111.31
-Art. 24
 
 Consiglio federale e Amministrazione federale
+
+Art. 21 e 2232
+
+Sezione 4: Prestazioni sociali
+Art. 2333
+Art. 24
 
 Computo delle prestazioni delle assicurazioni sociali sullo stipendio
 (art. 58 OPers)
@@ -496,17 +512,17 @@ Computo delle prestazioni delle assicurazioni sociali sullo stipendio
 caso di malattia o infortunio, queste sono computate sui pagamenti effettuati
 all’impiegato conformemente all’articolo 56 OPers fino a quel momento ma al più
 tardi fino alla sua uscita dall’Amministrazione federale. Non sono inserite nel computo le rendite del coniuge e dei figli dell’impiegato percepite a causa della loro
-invalidità.32
+invalidità.34
 2 La parte delle prestazioni delle assicurazioni sociali che supera i pagamenti previsti
 
 all’articolo 56 OPers, rimane all’impiegato fatte salve le compensazioni tra gli istituti di sicurezza sociale.
 3 Se l’impiegato soggiorna in uno stabilimento ospedaliero a spese dell’assicura-
 
 zione militare o dell’INSAI i diritti ai sensi dell’articolo 27 dell’ordinanza del
-20 dicembre 198233 sull’assicurazione contro gli infortuni oppure quelli ai sensi
-dell’articolo 21 dell’ordinanza del 10 novembre 199334 sull’assicurazione militare
+20 dicembre 198235 sull’assicurazione contro gli infortuni oppure quelli ai sensi
+dell’articolo 21 dell’ordinanza del 10 novembre 199336 sull’assicurazione militare
 sono ridotti.
-Art. 2535
+Art. 2537
 
 Assegni sociali
 (art. 57 cpv. 1, 59 cpv. 5 e 60 cpv. 1 OPers)
@@ -522,7 +538,6 @@ Prestazioni in caso di infortunio professionale
 1 Si ritengono guadagno determinante:
 
 a.
-
 32
 33
 34
@@ -533,27 +548,27 @@ a.
 8
 
 per l’impiegato divenuto invalido a causa di un infortunio professionale
-1.36 l’ultimo stipendio da esso percepito prima dell’infortunio (inclusi
-indennità di residenza, assegno familiare, prestazioni che integrano
-l’assegno familiare, assegno per il sostegno a congiunti e compensazione del rincaro),
-2.37 le indennità di funzione e i premi di prestazione versati in virtù degli articoli 46 e 49 OPers nell’anno precedente all’infortunio nonché le indennità percepite ai sensi dell’articolo 45 capoverso 1 lettera a e
-dell’articolo 70 capoverso 2 OPers,
+Abrogati dal n. I 1 dell’O del DFF del 20 gen. 2009 sull’ottimizzazione del sistema
+salariale del personale federale, con effetto dal 1° feb. 2009 (RU 2009 351).
+Abrogato dal n. I dell’O del DFF del 31 mag. 2013, con effetto dal 1° lug. 2013
+(RU 2013 1605).
 Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1605).
 RS 832.202
 RS 833.11
 Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1605).
-Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1605).
-Nuovo testo giusta il n. I 1 dell’O del DFF del 20 gen. 2009 sull’ottimizzazione del
-sistema salariale del personale federale, in vigore dal 1° feb. 2009 (RU 2009 351).
 
-Personale federale. O del DFF
+Ordinanza sul personale federale. O del DFF
 
 172.220.111.31
 
-3.38 gli aumenti di stipendio corrispondenti al livello di valutazione 3 che
+1.38 l’ultimo stipendio da esso percepito prima dell’infortunio (inclusi
+indennità di residenza, assegno familiare, prestazioni che integrano
+l’assegno familiare, assegno per il sostegno a congiunti e compensazione del rincaro),
+2.39 le indennità di funzione e i premi di prestazione versati in virtù degli articoli 46 e 49 OPers nell’anno precedente all’infortunio nonché le indennità percepite ai sensi dell’articolo 45 capoverso 1 lettera a e
+dell’articolo 70 capoverso 2 OPers,
+3.40 gli aumenti di stipendio corrispondenti al livello di valutazione 3 che
 l’impiegato poteva aspettarsi nei successivi tre anni, ma non superiori
 all’importo massimo della classe di stipendio stabilita nel contratto,
 4. le indennità in funzione del mercato del lavoro ai sensi dell’articolo 50
@@ -563,7 +578,7 @@ b.
 
 per il coniuge superstite oppure per il convivente
 1. con diritto alle rendite per superstiti ai sensi della legge del 20 dicembre
-194639 su l’assicurazione per la vecchiaia e i superstiti (LAVS) e
+194641 su l’assicurazione per la vecchiaia e i superstiti (LAVS) e
 dell’INSAI con figli: 100 per cento del guadagno determinante ai sensi
 della lettera a,
 2. con diritto alle rendite per superstiti ai sensi della LAVS e dell’INSAI
@@ -586,6 +601,26 @@ sensi della lettera a.
 3 Le prestazioni in caso d’infortunio professionale o di menomazioni dovute a una
 
 malattia professionale equiparabile a un infortunio professionale sono versate soltanto nei limiti in cui l’impiegato interessato, il coniuge, il convivente e i figli possono far valere diritti alle prestazioni della Cassa pensioni della Confederazione.
+
+38
+39
+40
+41
+
+Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1605).
+Nuovo testo giusta il n. I 1 dell’O del DFF del 20 gen. 2009 sull’ottimizzazione del
+sistema salariale del personale federale, in vigore dal 1° feb. 2009 (RU 2009 351).
+Nuovo testo giusta il n. I 1 dell’O del DFF del 20 gen. 2009 sull’ottimizzazione del
+sistema salariale del personale federale, in vigore dal 1° feb. 2009 (RU 2009 351).
+RS 831.10
+
+9
+
+172.220.111.31
+
+Consiglio federale e Amministrazione federale
+
 4 In caso di decesso dell’impiegato a seguito di un infortunio sul lavoro i superstiti
 
 ricevono un contributo dell’importo di 5000 franchi per le spese del rito funebre.
@@ -600,34 +635,22 @@ malattia o infortunio
 mente ridotte oppure in casi particolarmente gravi rifiutate se:
 a.
 
-38
-39
-
 l’impiegato ha causato o peggiorato l’evento dannoso intenzionalmente o nel
 compimento intenzionale di un crimine o di un delitto; oppure
 
-Nuovo testo giusta il n. I 1 dell’O del DFF del 20 gen. 2009 sull’ottimizzazione del
-sistema salariale del personale federale, in vigore dal 1° feb. 2009 (RU 2009 351).
-RS 831.10
-
-9
-
-172.220.111.31
 b.
-
-Consiglio federale e Amministrazione federale
 
 l’impiegato si è esposto consapevolmente a un pericolo eccezionale o ha affrontato un’impresa rischiosa.
 
 2 In caso di grave negligenza sono determinanti i principi dell’articolo 37 della legge
 
-federale del 20 marzo 198140 sull’assicurazione contro gli infortuni.
+federale del 20 marzo 198142 sull’assicurazione contro gli infortuni.
 
 Sezione 5: Tempo di lavoro, vacanze, congedi
-Art. 2841
+Art. 2843
 
 Tempo di lavoro
-(art. 64 OPers)
+(art. 64 e 64a OPers)44
 
 1 Gli impiegati lavorano di regola da lunedì a venerdì tra le ore 6 e le ore 20. Per
 
@@ -647,13 +670,30 @@ consentito lasciare il posto di lavoro.
 5 La durata massima del lavoro non può mediamente superare le 45 ore settimanali
 
 sull’arco di un anno civile.
-Art. 2942
+
+42
+43
+44
+
+10
+
+RS 832.20
+Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014
+(RU 2013 1605).
+Nuovo testo giusta il n. I dell’O del DFF del 5 dic. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4515).
+
+Ordinanza sul personale federale. O del DFF
+
+Art. 2945
+
+172.220.111.31
 
 Convenzione sul modello di orario di lavoro
-(art. 64 OPers)
+(art. 64 e 64a OPers)46
 
 Gli impiegati assegnati alle classi di stipendio 1–29 convengono con il loro superiore il modello di orario di lavoro.
-Art. 3043
+Art. 3047
 
 Orario di lavoro calcolato sull’arco dell’anno
 (art. 64 OPers)
@@ -664,30 +704,10 @@ fine dell’anno civile è limitato a una fascia compresa fra +50 e –25 ore.
 2 Il saldo attivo che alla fine dell’anno civile eccede il limite superiore della fascia
 
 decade senza indennità.
-
-40
-41
-42
-43
-
-10
-
-RS 832.20
-Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014
-(RU 2013 1605).
-Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014
-(RU 2013 1605).
-Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014
-(RU 2013 1605).
-
-Personale federale. O del DFF
-
-172.220.111.31
-
 3 D’intesa con il superiore la durata annua del lavoro convenuta può essere portata a
 
 termine in meno di 12 mesi. In tal caso lo stipendio mensile rimane invariato.
-Art. 3144
+Art. 3148
 
 Orario di lavoro flessibile
 (art. 64 OPers)
@@ -698,7 +718,7 @@ limitato a una fascia compresa fra +50 e –25 ore.
 2 Il saldo attivo che alla fine del mese eccede il limite superiore della fascia decade
 
 senza indennità.
-Art. 3245
+Art. 3249
 
 Modello con diverse varianti di durata del lavoro
 (art. 64 OPers)
@@ -714,32 +734,17 @@ cento dello stipendio danno diritto a cinque giorni supplementari di compensazio
 
 nasce il diritto agli stessi. Ove ciò non fosse possibile per ragioni di malattia, infortunio o congedo di maternità, essi devono essere presi nel corso dell’anno successivo. I giorni di compensazione non presi per qualsiasi altro motivo decadono senza
 indennità.
-4 Se viene scelta una variante con una riduzione dello stipendio, i supplementi di
 
-stipendio sono ridotti proporzionalmente alla diminuzione dello stipendio.
-Art. 3346
-
-Telelavoro
-(art. 64 e 64a OPers)
-
-D’intesa con il servizio competente, gli impiegati possono svolgere il loro lavoro
-integralmente o parzialmente fuori del posto di lavoro.
-Art. 34
-
-Congedo sabbatico
-(art. 64 OPers)
-
-1 Il servizio competente conviene con l’impiegato l’apertura di un conto sabbatico e
-
-l’utilizzo del congedo sabbatico se l’esercizio e i mezzi finanziari lo consentono.47
-
-44
 45
 46
 47
+48
+49
 
 Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014
 (RU 2013 1605).
+Nuovo testo giusta il n. I dell’O del DFF del 5 dic. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4515).
 Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014
 (RU 2013 1605).
 Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014
@@ -753,8 +758,28 @@ Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° 
 
 Consiglio federale e Amministrazione federale
 
-1bis Per un congedo sabbatico possono essere riportate su un conto sabbatico complessivamente un massimo di 100 ore di lavoro aggiuntivo o di lavoro straordinario
-all’anno.48
+4 Se viene scelta una variante con una riduzione dello stipendio, i supplementi di
+
+stipendio sono ridotti proporzionalmente alla diminuzione dello stipendio.
+Art. 3350
+
+Telelavoro
+(art. 64 e 64a OPers)
+
+D’intesa con il servizio competente, gli impiegati possono svolgere il loro lavoro
+integralmente o parzialmente fuori del posto di lavoro.
+Art. 34
+
+Congedo sabbatico
+(art. 64 e 64a OPers)51
+
+1 Il servizio competente conviene con l’impiegato l’apertura di un conto sabbatico e
+
+l’utilizzo del congedo sabbatico se l’esercizio e i mezzi finanziari lo consentono.52
+1bis Per un congedo sabbatico possono essere riportate su un conto sabbatico com-
+
+plessivamente un massimo di 100 ore di lavoro aggiuntivo o di lavoro straordinario
+all’anno.53
 2 Il congedo sabbatico può essere concesso agli impiegati a partire dalla 24a classe.
 
 In casi giustificati il congedo sabbatico può essere concesso a anche impiegati assegnati a una classe inferiore.
@@ -764,28 +789,58 @@ congedo sabbatico supplementare può essere convenuto con l’impiegato.
 4 Il saldo attivo decade dopo cinque anni dal suo riporto nel conto sabbatico. In casi
 
 giustificati il termine può essere prolungato.
-5 … 49
+5 … 54
 
-Art. 3550
+Art. 3555
 
 Lavoro a squadre
 (art. 64 OPers)
 
 1 Sono applicabili al lavoro a squadre le disposizioni sulla tutela dei lavoratori della
 
-legge del 13 marzo 196451 sul lavoro e dell’ordinanza 1 del 10 maggio 200052
+legge del 13 marzo 196456 sul lavoro e dell’ordinanza 1 del 10 maggio 200057
 concernente la legge sul lavoro.
 2 I dipartimenti sono competenti per l’autorizzazione del lavoro a squadre e per
 
 l’approvazione dei relativi turni.
-Art. 35a53
+50
+51
+52
+53
+54
+55
+56
+57
+
+12
+
+Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014
+(RU 2013 1605).
+Nuovo testo giusta il n. I dell’O del DFF del 5 dic. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4515).
+Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014
+(RU 2013 1605).
+Abrogato dal n. I dell’O del DFF del 31 mag. 2013, con effetto dal 1° gen. 2014
+(RU 2013 1605).
+Introdotto dal n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014
+(RU 2013 1605).
+Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1605).
+RS 822.11
+RS 822.111
+
+Ordinanza sul personale federale. O del DFF
+
+Art. 35a58
+
+172.220.111.31
 
 Calcolo dell’indennità in contanti in caso di orario di lavoro basato
 sulla fiducia
 (art. 64a OPers)
 
 Lo stipendio annuo che funge da base per il calcolo dell’indennità in contanti
-secondo l’articolo 64a capoverso 5 OPers comprende:54
+secondo l’articolo 64a capoverso 5 OPers comprende:59
 a.
 
 lo stipendio ai sensi dell’articolo 36 OPers;
@@ -802,36 +857,9 @@ Giorni di libero
 1 I giorni festivi che cadono in un periodo di assenza per malattia, infortunio o servi-
 
 zio obbligatorio si ritengono presi.
-48
-49
-50
-51
-52
-53
-54
-
-12
-
-Abrogato dal n. I dell’O del DFF del 31 mag. 2013, con effetto dal 1° gen. 2014
-(RU 2013 1605).
-Introdotto dal n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014
-(RU 2013 1605).
-Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1605).
-RS 822.11
-RS 822.111
-Introdotto dal n. I dell’O del DFF del 16 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6413).
-Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1605).
-
-Personale federale. O del DFF
-
-172.220.111.31
-
 2 I giorni festivi di cui all’articolo 66 capoverso 2 OPers che cadono in un periodo di
-vacanza non contano come giorni di vacanza.55
 
+vacanza non contano come giorni di vacanza.60
 Art. 37
 
 Interruzione delle vacanze
@@ -862,7 +890,24 @@ dal lavoro.
 3 Se il rapporto di lavoro si scioglie per decesso dell’impiegato le vacanze non sono
 
 compensate.
-Art. 3956
+
+58
+59
+60
+
+Introdotto dal n. I dell’O del DFF del 16 dic. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6413).
+Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1605).
+Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014
+(RU 2013 1605).
+
+13
+
+172.220.111.31
+Art. 3961
+
+Consiglio federale e Amministrazione federale
 
 Vacanze in caso di modifica del tasso di occupazione
 (art. 67 OPers)
@@ -885,20 +930,7 @@ giornaliera del lavoro prevista dal nuovo tasso di occupazione.
 4 La modifica del tasso di occupazione può essere eseguita soltanto se in base al
 
 calcolo secondo i capoversi 2 e 3 il diritto alle vacanze secondo l’articolo 67 capoverso 1 OPers è garantito.
-55
-56
-
-Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014
-(RU 2013 1605).
-Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1605).
-
-13
-
-172.220.111.31
 Art. 40
-
-Consiglio federale e Amministrazione federale
 
 Congedi
 (art. 68 OPers)
@@ -909,6 +941,10 @@ impiegati può essere concesso, tenuto conto delle esigenze aziendali e
 dell’oggetto del congedo, un congedo pagato, parzialmente pagato o non pagato.
 
 2 Un congedo pagato può essere concesso in particolare per le seguenti attività:
+
+61
+
+14
 
 a.
 
@@ -935,6 +971,13 @@ d.
 perfezionamento, specialmente di natura sindacale: il tempo necessario fino
 a un massimo di sei giorni lavorativi in due anni;
 
+Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1605).
+
+Ordinanza sul personale federale. O del DFF
+
+172.220.111.31
+
 e.
 
 operazioni all’estero in corpi volontari in caso di catastrofe nonché
@@ -948,37 +991,20 @@ massimo di 30 giorni lavorativi all’anno.
 
 3 Un congedo pagato viene concesso all’impiegato per i seguenti eventi:
 
-a.57 matrimonio, compreso il matrimonio civile, oppure registrazione dell’unione
+a.62 matrimonio, compreso il matrimonio civile, oppure registrazione dell’unione
 domestica: 1 giorno lavorativo;
-b.58 nascita di un figlio proprio (congedo paternità) oppure di quello del partner
+b.63 nascita di un figlio proprio (congedo paternità) oppure di quello del partner
 registrato: dieci giorni lavorativi, da prendere di seguito o singolarmente, nei
 12 mesi successivi alla nascita di uno o più figli;
-c.59 malattia o infortunio di un membro della famiglia o del convivente, per le
+c.64 malattia o infortunio di un membro della famiglia o del convivente, per le
 prime cure e l’organizzazione delle cure successive: il tempo necessario fino
 a un massimo di due giorni lavorativi per ogni evento;
 d.
 
-57
-58
-59
-
-14
-
 decesso del coniuge, del convivente, di un genitore o di un figlio: tre giorni
 lavorativi;
 
-Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1605).
-Nuovo testo giusta il n. I dell’O del DFF del 26 nov. 2013, in vigore dal 1° gen. 2014
-(RU 2013 4401).
-Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1605).
-
-Personale federale. O del DFF
-
 e.
-
-172.220.111.31
 
 decesso di un altro parente o di un terzo per consentire la partecipazione al
 rito funebre: il tempo necessario fino a un massimo di 1 giorno lavorativo;
@@ -993,13 +1019,20 @@ convocazione da parte di un’autorità: il tempo necessario nei limiti in cui
 l’appuntamento non può essere spostato fuori dall’orario di lavoro e non si
 tratta di una questione privata;
 
-h.60 brevi assenze per consultazione del medico o del dentista: il tempo necessario per la visita e al massimo 1 ora per il viaggio di andata e ritorno, ma
+h.65 brevi assenze per consultazione del medico o del dentista: il tempo necessario per la visita e al massimo un’ora per il viaggio di andata e ritorno, ma
 l’assenza sommata alle ore di lavoro effettuate non deve superare la durata
-giornaliera del lavoro convenuta.
+giornaliera del lavoro convenuta; il congedo può essere negato se gli appuntamenti pianificabili per consultazione del medico o del dentista non sono
+fissati in orari marginali o nei giorni di libero senza ragioni plausibili.
 4 I congedi previsti dai capoversi 2 e 3 sono computati sulla durata dell’impiego.
 5 In caso di concessione di congedi, in particolare di quelli di più lunga durata e non
 
 pagati, la persona interessata è informata sull’obbligo di mantenimento delle assicurazioni sociali e sono inoltre con essa concordati:
+
+62
+63
+64
+65
+
 a.
 
 le condizioni della ripresa del lavoro;
@@ -1008,9 +1041,49 @@ b.
 
 il computo o meno del congedo sulla durata dell’impiego;
 
+Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1605).
+Nuovo testo giusta il n. I dell’O del DFF del 26 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4401).
+Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1605).
+Nuovo testo giusta il n. I dell’O del DFF del 5 dic. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4515).
+
+15
+
+172.220.111.31
 c.
 
+Consiglio federale e Amministrazione federale
+
 la continuazione o meno della previdenza professionale nonché in particolare l’obbligo di versare i contributi.
+
+Art. 40a66
+
+Tempo concesso per l’allattamento
+(art. 68 OPers)
+
+1 Durante il primo anno di vita del bambino, per l’allattamento e il tiraggio del latte
+
+materno è concesso per ogni figlio un tempo retribuito per l’allattamento pari a:
+a.
+
+30 minuti per una durata del lavoro giornaliero fino a quattro ore;
+
+b.
+
+60 minuti per una durata del lavoro giornaliero superiore a quattro ore;
+
+c.
+
+90 minuti per una durata del lavoro giornaliero superiore a sette ore.
+
+2 La durata del lavoro giornaliero è calcolata in base alle ore di lavoro effettivamente
+
+prestate e al tempo retribuito concesso alla madre per l’allattamento nel corso del
+giorno lavorativo. La somma del tempo di lavoro e del tempo concesso per
+l’allattamento non deve superare la durata giornaliera del lavoro convenuta.
 
 Sezione 6: Altre prestazioni del datore di lavoro
 Art. 41
@@ -1023,102 +1096,116 @@ Spese
 raggio di dieci chilometri in linea d’aria dal luogo di lavoro e di quello di domicilio
 sono rimborsate purché esse non siano risarcite da terzi oppure da un altro servizio
 di compensazione della Confederazione o non vengano sostenute direttamente dal
-datore di lavoro.61
+datore di lavoro.67
 1bis Sono rimborsate anche le spese per l’utilizzazione dei mezzi di trasporto pubblici
 sostenute dall’impiegato nell’esercizio della sua attività all’interno di un raggio di
-dieci chilometri in linea d’aria dal luogo di lavoro e di quello di domicilio.62
+dieci chilometri in linea d’aria dal luogo di lavoro e di quello di domicilio.68
 2 Gli impiegati occupati a tempo parziale ricevono le stesse indennità degli impiegati
 
 occupati a tempo pieno.
-
-60
-61
-62
-
-Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1605).
-Nuovo testo giusta il n. I dell’O del DFF del 12 giu. 2015, in vigore dal 1° ago. 2015
-(RU 2015 2249).
-Introdotto dal n. I dell’O del DFF del 31 mag. 2013 (RU 2013 1605). Nuovo testo giusta
-il n. I dell’O del DFF del 12 giu. 2015, in vigore dal 1° ago. 2015
-(RU 2015 2249).
-
-15
-
-172.220.111.31
 Art. 42
 
-Consiglio federale e Amministrazione federale
-
 Viaggi di servizio
-(art. 72 lett. a e b OPers)
+(art. 72 cpv. 2 lett. a e b OPers)69
 
 1 Per i viaggi di servizio si utilizzano di massima i mezzi di trasporto pubblici oppu-
 
 re i veicoli a motore appartenenti alla Confederazione.
+66
+67
+68
+69
+
+16
+
+Introdotto dal n. I dell’O del DFF del 5 dic. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4515).
+Nuovo testo giusta il n. I dell’O del DFF del 12 giu. 2015, in vigore dal 1° ago. 2015
+(RU 2015 2249).
+Introdotto dal n. I dell’O del DFF del 31 mag. 2013 (RU 2013 1605). Nuovo testo giusta
+il n. I dell’O del DFF del 12 giu. 2015, in vigore dal 1° ago. 2015 (RU 2015 2249).
+Nuovo testo giusta il n. I dell’O del DFF del 5 dic. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4515).
+
+Ordinanza sul personale federale. O del DFF
+
+172.220.111.31
+
 2 L’utilizzo di veicoli a motore privati può essere autorizzato se ne risulta un note-
 
 vole risparmio di tempo o denaro e se non sono disponibili veicoli della Confederazione.
+3 In casi giustificati il servizio competente può rilasciare un’autorizzazione generale
+
+per l’utilizzo di un veicolo a motore privato per viaggi di servizio. L’autorizzazione
+è limitata a un anno. Se per motivi di servizio l’impiegato ha costantemente bisogno
+di utilizzare un veicolo a motore privato, l’autorizzazione può essere rilasciata per
+un periodo più lungo.70
 Art. 43
 
 Indennità per i pasti
 (art. 72 cpv. 2 lett. a OPers)
 
 1 Le spese per i pasti fuori del luogo di lavoro o di domicilio sono rimborsate con i
-seguenti importi forfettari:63
 
+seguenti importi forfettari:71
 a.
 
 14 franchi per la colazione;
 
 b.
 
-27.50 franchi per il pranzo o la cena.64
+27.50 franchi per il pranzo o la cena.72
 
 2 Il servizio competente può rimborsare con questi importi forfettari le spese per
 
 pasti nel luogo di lavoro resi necessari da ragioni di servizio.
 3 In casi giustificati al posto degli importi forfettari si possono rimborsare le spese
 
-effettive.65
-Art. 44
+effettive.73
+Art. 4474
 
 Rimborso dei pernottamenti
 (art. 72 cpv. 2 lett. a OPers)
 
 Per pernottamenti con colazione fuori dal luogo di domicilio sono rimborsate le
-spese effettive nei limiti dei costi di un alloggio di livello medio. I dipartimenti
-determinano l’importo massimo.
+spese effettive nei limiti dei costi di un alloggio di livello medio, fino a un massimo
+di 180 franchi; in casi eccezionali e giustificati, tali spese possono essere rimborsate
+fino a un massimo di 250 franchi.
 Art. 45
 
 Rimborso dei biglietti ferroviari
 (art. 72 cpv. 2 lett. a OPers)
 
-1 Le spese del biglietto ordinario sono rimborsate se gli impiegati non ricevono una
-
-carta giornaliera di percorso delle FFS.
+1 Gli impiegati hanno diritto al rimborso del costo del biglietto ordinario.75
 2 Gli impiegati a partire della 16° classe di stipendio possono utilizzare la 1a classe
-
 nei mezzi di trasporto pubblici.
 
-63
-64
-65
+70
+71
+72
+73
+74
+75
 
-16
-
+Introdotto dal n. I dell’O del DFF del 5 dic. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4515).
 Nuovo testo giusta il n. I dell’O del DFF del 12 giu. 2015, in vigore dal 1° ago. 2015
 (RU 2015 2249).
 Nuovo testo giusta il n. I dell’O del DFF del 16 dic. 2008, in vigore dal 1° gen. 2009
 (RU 2008 6413).
 Nuovo testo giusta il n. I dell’O del DFF del 12 giu. 2015, in vigore dal 1° ago. 2015
 (RU 2015 2249).
+Nuovo testo giusta il n. I dell’O del DFF del 5 dic. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4515).
+Nuovo testo giusta il n. I dell’O del DFF del 5 dic. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4515).
 
-Personale federale. O del DFF
-
-Art. 4666
+17
 
 172.220.111.31
+Art. 4676
+
+Consiglio federale e Amministrazione federale
 
 Rimborso per l’utilizzo di veicoli a motore privati
 (art. 72 cpv. 2 lett. a OPers)
@@ -1134,20 +1221,20 @@ Viaggi in aereo
 1 Per i viaggi in aereo dalla Svizzera verso l’estero, all’estero o dall’estero verso la
 
 Svizzera si applicano le seguenti condizioni:
-a.67 fino a 4 ore di viaggio (dal decollo fino all’atterraggio alla destinazione finale): per tutti gli impiegati, il pacchetto più vantaggioso in classe «Economy»
+a.77 fino a 4 ore di viaggio (dal decollo fino all’atterraggio alla destinazione finale): per tutti gli impiegati, il pacchetto più vantaggioso in classe «Economy»
 di una compagnia aerea IATA;
-b.68 oltre 4 ore di viaggio (dal decollo fino all’atterraggio alla destinazione finale): per tutti gli impiegati, il pacchetto più vantaggioso in classe «Economy»
+b.78 oltre 4 ore di viaggio (dal decollo fino all’atterraggio alla destinazione finale): per tutti gli impiegati, il pacchetto più vantaggioso in classe «Economy»
 o, con l’approvazione del servizio competente, in classe «Business» di una
 compagnia aerea IATA;
 c.
 
 se lo esigono motivi impellenti, il servizio competente può autorizzare una
-classe più elevata.69
+classe più elevata.79
 
 2 Con l’approvazione del servizio competente, gli impiegati possono far prenotare i
 
-viaggi in aereo dalla Centrale viaggi della Confederazione anche presso una compagnia aerea non IATA. A questo proposito, le compagnie aeree70 che figurano sulla
-lista nera delle compagnie aeree bandite dall’UE possono essere prese in considerazione soltanto se la destinazione del viaggio non è raggiungibile con un’altra compagnia.71
+viaggi in aereo dalla Centrale viaggi della Confederazione anche presso una compagnia aerea non IATA. A questo proposito, le compagnie aeree80 che figurano sulla
+lista nera delle compagnie aeree bandite dall’UE possono essere prese in considerazione soltanto se la destinazione del viaggio non è raggiungibile con un’altra compagnia.81
 3 Se il pacchetto scelto dall’impiegato è vincolato alla condizione di un soggiorno di
 
 uno o più giorni nel luogo di destinazione (pacchetto speciale) e tali giorni non sono
@@ -1156,13 +1243,15 @@ pernottamento del primo giorno di libero nel luogo di destinazione. Le spese tot
 per il volo e il pernottamento non devono superare quelle del pacchetto proposto
 dalla Centrale viaggi della Confederazione.
 
-66
-67
-68
-69
-70
+76
+77
+78
+79
+80
 
-71
+81
+
+18
 
 Nuovo testo giusta il n. I dell’O del DFF del 16 dic. 2008, in vigore dal 1° gen. 2009
 (RU 2008 6413).
@@ -1173,16 +1262,13 @@ Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° 
 Nuovo testo giusta il n. I dell’O del DFF dell’8 dic. 2005, in vigore dal 1° gen. 2006
 (RU 2006 17).
 La versione attuale della lista può essere consultata sul sito Internet dell’Ufficio federale
-dell’aviazione civile (www.ufac.admin.ch > Servizi > Compagnie aeree con divieto di
-atterraggio in Svizzera).
+dell’aviazione civile (www.ufac.admin.ch > Servizi > Compagnie aeree con divieto di atterraggio in Svizzera).
 Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1605).
 
-17
+Ordinanza sul personale federale. O del DFF
 
 172.220.111.31
-
-Consiglio federale e Amministrazione federale
 
 4 Per ragioni di sicurezza o per insufficiente copertura assicurativa la Centrale viaggi
 
@@ -1190,16 +1276,20 @@ della Confederazione può rifiutare il pacchetto speciale proposto dall’impieg
 Art. 48
 
 Rimborso delle spese per i viaggi di servizio all’estero e
-la partecipazione a conferenze internazionali72
+la partecipazione a conferenze internazionali82
 (art. 72 cpv. 2 lett. b e c OPers)
 
 1 Il rimborso dei pasti e dei pernottamenti è determinato in base alle spese usuali e
 
 ammissibili sul posto.
-2 È fatto salvo il disciplinamento delle spese ai sensi delle Direttive del Consiglio
+1bis In caso di viaggi di servizio all’estero le spese devono essere pagate mediante la
 
-federale del 7 dicembre 201273 concernenti l’invio di delegazioni a conferenze
-internazionali.74
+Travelcard della Confederazione (carta di credito aziendale per gli impiegati della
+Confederazione).83
+2 È fatto salvo il disciplinamento delle spese ai sensi delle Direttive del Consiglio
+federale del 7 dicembre 201284 concernenti l’invio di delegazioni a conferenze
+internazionali.85
+
 Art. 49
 
 Rimborso in caso di trasloco per motivi di servizio
@@ -1233,6 +1323,26 @@ versare un importo forfettario fino a un massimo di 10 000 franchi all’anno.
 
 funzione, dell’entità degli compiti di rappresentanza nonché della presenza del
 coniuge o del convivente.
+
+82
+83
+84
+85
+
+Nuovo testo giusta il n. I dell’O del DFF del 12 giu. 2015, in vigore dal 1° ago. 2015
+(RU 2015 2249).
+Introdotto dal n. I dell’O del DFF del 5 dic. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4515).
+FF 2012 8341
+Nuovo testo giusta il n. I dell’O del DFF del 12 giu. 2015, in vigore dal 1° ago. 2015
+(RU 2015 2249).
+
+19
+
+172.220.111.31
+
+Consiglio federale e Amministrazione federale
+
 3 Il capo di Dipartimento e il Cancelliere della Confederazione possono autorizzare
 
 il versamento di un importo forfettario ad altri impiegati del loro ambito di competenze se sono loro assegnati compiti di rappresentanza periodici.
@@ -1241,23 +1351,7 @@ le spese di rappresentanza superiori all’importo previsto al capoverso 1.
 5 Gli importi forfettari non costituiscono reddito, né sono soggetti all’obbligo di
 
 conteggio.
-72
-73
-74
-
-18
-
-Nuovo testo giusta il n. I dell’O del DFF del 12 giu. 2015, in vigore dal 1° ago. 2015
-(RU 2015 2249).
-FF 2012 8341
-Nuovo testo giusta il n. I dell’O del DFF del 12 giu. 2015, in vigore dal 1° ago. 2015
-(RU 2015 2249).
-
-Personale federale. O del DFF
-
 Art. 51
-
-172.220.111.31
 
 Rimborso di altre spese
 (art. 72 OPers)
@@ -1275,7 +1369,7 @@ c.
 
 di rappresentanza della Confederazione.
 
-Art. 51a75
+Art. 51a86
 
 Sostegno di strutture destinate alla custodia di bambini
 complementare alla famiglia da parte dei dipartimenti
@@ -1295,10 +1389,10 @@ b.
 finanziare posti in strutture di custodia esterne e riservarli per i bambini dei
 loro impiegati.
 
-Art. 51b76
+Art. 51b87
 
-Rimborso dei costi della custodia di bambini complementare
-alla famiglia
+Rimborso dei costi della custodia di bambini complementare alla
+famiglia
 (art. 75a cpv. 2 OPers)
 
 1 L’importo del rimborso dei costi per la custodia di bambini complementare alla
@@ -1310,11 +1404,23 @@ rare i 3600 franchi mensili, mentre per quella di un bambino di età maggiore il
 rimborso non può superare i 2400 franchi mensili.
 3 Dal rimborso sono dedotti:
 
-a.77 …
+a.88 …
+86
+87
+88
 
-75
-76
-77
+20
+
+Introdotto dal n. I dell’O del DFF dell’8 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5967).
+Introdotto dal n. I dell’O del DFF dell’8 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5967).
+Abrogata dal n. I dell’O del DFF del 30 nov. 2012, con effetto dal 1° gen. 2013
+(RU 2012 6973).
+
+Ordinanza sul personale federale. O del DFF
+
+172.220.111.31
 
 b.
 
@@ -1326,22 +1432,9 @@ i risparmi fiscali calcolati su base forfettaria dall’Amministrazione federale
 delle contribuzioni a seguito di deduzioni per la custodia dei bambini
 nell’ambito dell’imposta federale diretta.
 
-Introdotto dal n. I dell’O del DFF dell’8 dic. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5967).
-Introdotto dal n. I dell’O del DFF dell’8 dic. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5967).
-Abrogata dal n. I dell’O del DFF del 30 nov. 2012, con effetto dal 1° gen. 2013
-(RU 2012 6973).
-
-19
-
-172.220.111.31
-
-Consiglio federale e Amministrazione federale
-
 4 Il rimborso proporzionale per figlio corrisponde alla somma dei tassi di occupa-
 
-zione delle persone che vivono in un’unione domestica ai sensi dell’articolo 75b lettera a OPers diminuita del 100 per cento.78
+zione delle persone che vivono in un’unione domestica ai sensi dell’articolo 75b lettera a OPers diminuita del 100 per cento.89
 Art. 52
 
 Premi di fedeltà
@@ -1349,11 +1442,11 @@ Premi di fedeltà
 
 1 Il premio di fedeltà è esigibile il giorno del compimento degli anni d’impiego
 
-necessari.79
+necessari.90
 2 Il congedo pagato deve essere preso entro cinque anni dalla sua esigibilità.
 3 L’importo in contanti dipende dalle componenti dello stipendio assicurabile ai
 sensi dell’allegato 2 OPers, percepito dall’impiegato il giorno dell’esigibilità. Non si
-tiene conto dei premi di prestazione secondo l’allegato 2 lettera h OPers.80
+tiene conto dei premi di prestazione secondo l’allegato 2 lettera h OPers.91
 4 In caso di orario di lavoro irregolare o di tasso di occupazione variabile, il premio
 
 di fedeltà è versato corrispondentemente al tasso di occupazione medio degli ultimi
@@ -1364,31 +1457,26 @@ annuale computato al 100 per cento al momento della esigibilità del premio.
 al momento del versamento del premio di fedeltà il tasso di occupazione
 dell’impiegato è inferiore al suo tasso di occupazione medio degli ultimi cinque
 anni, possono essere concessi al massimo i seguenti giorni di congedo pagato:
-a.81 ...
+a.92 ...
 b.
 
 11 giorni dopo dieci o quindici anni d’impiego;
 
 c.
 
-22 giorni dopo ulteriori cinque anni d’impiego.82
+22 giorni dopo ulteriori cinque anni d’impiego.93
 
-6 Il resto dei premi di fedeltà di cui al capoverso 5 è corrisposto in contanti.83
+6 Il resto dei premi di fedeltà di cui al capoverso 5 è corrisposto in contanti.94
 7 In caso di modifica del tasso di occupazione, per determinare i giorni di congedo
 occorre dividere la durata complessiva dei restanti giorni di congedo del precedente
 tasso di occupazione per la durata giornaliera del lavoro prevista dal nuovo tasso di
-occupazione. Per quanto concerne il numero massimo possibile di giorni di congedo
-si applicano per analogia i capoversi 5 e 6.84
 
-78
-79
-80
-81
-82
-83
-84
-
-20
+89
+90
+91
+92
+93
+94
 
 Nuovo testo giusta il n. I dell’O del DFF del 26 nov. 2013, in vigore dal 1° gen. 2014
 (RU 2013 4401).
@@ -1402,20 +1490,23 @@ Introdotto dal n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 20
 (RU 2013 1605).
 Introdotto dal n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1605).
-Introdotto dal n. I dell’O del DFF del 12 giu. 2015, in vigore dal 1° ago. 2015
-(RU 2015 2249).
 
-Personale federale. O del DFF
-
-Art. 5385
+21
 
 172.220.111.31
+
+Consiglio federale e Amministrazione federale
+
+occupazione. Per quanto concerne il numero massimo possibile di giorni di congedo
+si applicano per analogia i capoversi 5 e 6.95
+Art. 5396
 
 Abbonamento generale e abbonamento metà-prezzo delle FFS
 (art. 76 OPers)
 
-1 Per tutta la durata del rapporto di lavoro gli impiegati hanno diritto a:
+1 A partire da una durata contrattuale dell’impiego di almeno tre mesi gli impiegati
 
+hanno diritto a:97
 a.
 
 un abbonamento metà-prezzo gratuito delle FFS; oppure
@@ -1444,7 +1535,7 @@ d.
 viaggiano per ragioni di servizio almeno 90 giorni all’anno: al 100 per cento.
 
 2bis Sono considerati viaggi di servizio ai sensi del capoverso 2 gli impieghi professionali al di fuori di un raggio di dieci chilometri in linea d’aria dal luogo di lavoro e
-di quello di domicilio degli impiegati.86
+di quello di domicilio degli impiegati.98
 3 In luogo di abbonamenti generali ai sensi del capoverso 2 lettere b–d, possono
 
 essere rilasciati eccezionalmente abbonamenti di percorso oppure altri titoli di
@@ -1454,8 +1545,33 @@ trasporto se ciò è più vantaggioso per la Confederazione.
 
 privatamente a condizioni più vantaggiose rispetto a quelle del capoverso 2, le spese
 di viaggio gli sono rimborsate per un importo annuo massimo pari al 5 per cento del
-costo dell’abbonamento generale «adulti».87
-Art. 5488
+costo dell’abbonamento generale «adulti».99
+Art. 54100
+
+95
+
+Introdotto dal n. I dell’O del DFF del 12 giu. 2015, in vigore dal 1° ago. 2015
+(RU 2015 2249).
+96
+Nuovo testo giusta il n. I dell’O del DFF dell’11 dic. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6575).
+97
+Nuovo testo giusta il n. I dell’O del DFF del 5 dic. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4515).
+98
+Introdotto dal n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1605).
+99
+Introdotto dal n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1605).
+100 Abrogato dal n. I dell’O del DFF del 31 mag. 2013, con effetto dal 1° lug. 2013
+(RU 2013 1605).
+
+22
+
+Ordinanza sul personale federale. O del DFF
+
+172.220.111.31
 
 Sezione 7: Gestione delle idee
 Art. 55
@@ -1465,27 +1581,7 @@ Obiettivi
 
 L’obiettivo della gestione delle idee consiste nel favorire e nello sfruttare le potenzialità di creatività e di innovazione degli impiegati e delle unità organizzative, nel
 promuovere un modo di pensare e di agire responsabile ed efficace e contribuire in
-tal modo a un’attività mirata ed efficiente. Gli impiegati e i gruppi devono parte85
-86
-87
-88
-
-Nuovo testo giusta il n. I dell’O del DFF dell’11 dic. 2009, in vigore dal 1° gen. 2010
-(RU 2009 6575).
-Introdotto dal n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1605).
-Introdotto dal n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1605).
-Abrogato dal n. I dell’O del DFF del 31 mag. 2013, con effetto dal 1° lug. 2013
-(RU 2013 1605).
-
-21
-
-172.220.111.31
-
-Consiglio federale e Amministrazione federale
-
-cipare attivamente ai processi di cambiamento e di miglioramento. I superiori
+tal modo a un’attività mirata ed efficiente. Gli impiegati e i gruppi devono partecipare attivamente ai processi di cambiamento e di miglioramento. I superiori
 devono essere integrati nel processo di innovazione.
 Art. 56
 
@@ -1510,7 +1606,7 @@ sibile raddoppiare l’importo massimo di cui al capoverso 4.
 6 I premi e le prestazioni sono iscritti nella rubrica «retribuzione del personale» e
 
 sono a carico dell’unità organizzativa che trae beneficio dall’idea.
-Art. 5789
+Art. 57101
 
 Competenze
 (art. 74 OPers)
@@ -1518,8 +1614,19 @@ Competenze
 I dipartimenti definiscono le categorie dei partecipanti, l’organizzazione, le competenze, il sistema dei premi e delle prestazioni, le competenze finanziarie e i settori
 d’innovazione da promuovere.
 
+101
+
+Nuovo testo giusta il n. I dell’O del DFF dell’11 dic. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6575).
+
+23
+
+172.220.111.31
+
+Consiglio federale e Amministrazione federale
+
 Capitolo 5: Obblighi del personale
-Art. 5890
+Art. 58102
 Art. 59
 
 Alloggio di servizio
@@ -1531,28 +1638,12 @@ un alloggio di servizio. L’importo del compenso è calcolato in base alla supe
 dell’alloggio moltiplicata per il prezzo al metro quadrato. Esso viene stabilito
 tenendo conto del livello locale delle pigioni nonché dei vantaggi e degli svantaggi
 propri dell’alloggio.
-
-89
-90
-
-22
-
-Nuovo testo giusta il n. I dell’O del DFF dell’11 dic. 2009, in vigore dal 1° gen. 2010
-(RU 2009 6575).
-Abrogato dal n. I dell’O del DFF del 31 mag. 2013, con effetto dal 1° lug. 2013
-(RU 2013 1605).
-
-Personale federale. O del DFF
-
-172.220.111.31
-
 2 Il DFF emana direttive concernenti il compenso e le spese accessorie per l’utilizza-
 
 zione di un alloggio di servizio.
 Art. 60
 
-Obbligo di fornire tutto o parte del reddito da attività a favore
-di terzi
+Obbligo di fornire tutto o parte del reddito da attività a favore di terzi
 (art. 92 OPers)
 
 1 Il reddito proveniente da attività a favore di terzi determinante per il calcolo
@@ -1578,11 +1669,25 @@ medico al servizio competente. In caso di assenze ripetute per malattia tale ter
 può essere ridotto.
 2bis In caso di pandemie che costituiscono una minaccia per la salute pubblica, il
 termine di cui al capoverso 2 è prorogato a dieci giorni di lavoro. Il DFF stabilisce
-l’inizio e la fine della misura.91
+l’inizio e la fine della misura.103
+
+102
+
+Abrogato dal n. I dell’O del DFF del 31 mag. 2013, con effetto dal 1° lug. 2013
+(RU 2013 1605).
+103 Introdotto dal n. I dell’O del DFF del 22 set. 2009, in vigore dal 1° ott. 2009
+(RU 2009 4771).
+
+24
+
+Ordinanza sul personale federale. O del DFF
+
+172.220.111.31
+
 2ter Gli impiegati che in seguito a malattia o infortunio sono inabili al lavoro per
 
 almeno tre giorni di vacanza consecutivi possono recuperare i giorni di vacanza su
-presentazione di un certificato medico.92
+presentazione di un certificato medico.104
 3 Se il ritorno da un viaggio all’estero è reso impossibile da una malattia o da un
 
 infortunio un medico deve certificare la durata dell’incapacità di viaggiare.
@@ -1591,21 +1696,7 @@ infortunio un medico deve certificare la durata dell’incapacità di viaggiare.
 tare una domanda scritta al servizio competente. Esso allega alla richiesta in busta
 chiusa un corrispondente certificato all’attenzione del servizio medico oppure lo
 consegna direttamente a quest’ultimo.
-
-91
-92
-
-Introdotto dal n. I dell’O del DFF del 22 set. 2009, in vigore dal 1° ott. 2009
-(RU 2009 4771).
-Introdotto n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1605).
-
-23
-
-172.220.111.31
 Art. 62
-
-Consiglio federale e Amministrazione federale
 
 Obbligo di annuncio
 
@@ -1616,7 +1707,7 @@ favore di terzi.
 2 Se
 
 ha sciolto il rapporto di lavoro e riceve prestazioni in virtù dell’articolo 63 OPers, l’impiegato annuncia all’ultima unità organizzativa presso cui era
-impiegato gli altri redditi da attività lucrativa o rendite.93
+impiegato gli altri redditi da attività lucrativa o rendite.105
 
 3 Gli
 
@@ -1631,11 +1722,6 @@ Comitato di seguito delle parti sociali
 
 Il comitato di seguito osserva la prassi delle remunerazioni, come pure le questioni
 riguardanti il tempo di lavoro e i congedi concernenti in particolare:
-
-93
-
-24
-
 a.
 
 la valutazione della funzione;
@@ -1657,35 +1743,12 @@ e.
 
 l’utilizzazione da parte del superiore di un più grande margine di apprezzamento nella concessione dei congedi.
 
-Nuovo testo giusta il n. I dell’O del DFF del 12 giu. 2015, in vigore dal 1° ago. 2015
+104
+
+Introdotto n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1605).
+105 Nuovo testo giusta il n. I dell’O del DFF del 12 giu. 2015, in vigore dal 1° ago. 2015
 (RU 2015 2249).
-
-Personale federale. O del DFF
-
-172.220.111.31
-
-Capitolo 7: Disposizioni finali
-Art. 64 e 6594
-Art. 6695
-Art. 6796
-Art. 68
-
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° gennaio 2002.
-
-94
-95
-
-96
-
-Abrogati dal n. I dell’O del DFF del 31 mag. 2013, con effetto dal 1° lug. 2013
-(RU 2013 1605).
-Abrogato dal n. I1 dell’O del DFF del 16 giu. 2008 concernente modifiche del diritto
-federale in seguito al cambiamento di primato presso PUBLICA, con effetto dal
-1° lug. 2008 (RU 2008 2739).
-Abrogato dal n. I dell’O del DFF del 31 mag. 2013, con effetto dal 1° lug. 2013
-(RU 2013 1605).
 
 25
 
@@ -1693,6 +1756,31 @@ Abrogato dal n. I dell’O del DFF del 31 mag. 2013, con effetto dal 1° lug. 20
 
 Consiglio federale e Amministrazione federale
 
+Capitolo 7: Disposizioni finali
+Art. 64 e 65106
+Art. 66107
+Art. 67108
+Art. 68
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° gennaio 2002.
+
+106
+
+Abrogati dal n. I dell’O del DFF del 31 mag. 2013, con effetto dal 1° lug. 2013
+(RU 2013 1605).
+107 Abrogato dal n. I1 dell’O del DFF del 16 giu. 2008 concernente modifiche del diritto
+federale in seguito al cambiamento di primato presso PUBLICA, con effetto dal
+1° lug. 2008 (RU 2008 2739).
+108 Abrogato dal n. I dell’O del DFF del 31 mag. 2013, con effetto dal 1° lug. 2013
+(RU 2013 1605).
+
+26
+
+Ordinanza sul personale federale. O del DFF
+
+172.220.111.31
 Allegato 1
 (art. 11)
 
@@ -1700,6 +1788,7 @@ Indennità di residenza
 1. Principio
 La suddivisione dei luoghi di lavoro in zone per il periodo 1989–1993 rimane in
 vigore fino a nuovo avviso.
+
 2. Zone e importi dell’indennità di residenza
 Zona 1
 Zona 2
@@ -1729,17 +1818,18 @@ Zona 13
 4572.–
 4953.–
 
-3. Elenco dei luoghi di lavoro che danno diritto all’indennità di residenza
+3. Elenco dei luoghi di lavoro che danno diritto all’indennità di
+residenza
 La prima parte contiene l’elenco alfabetico dei luoghi di lavoro con l’indicazione
 della relativa zona. L’asterisco (*) significa che un comune o una parte di comune dà
 diritto a un supplemento per la lontananza oppure è classificato nella zona 2 a causa
 della propria altitudine superiore a 1200 metri. Gli eventuali supplementi per altitudine sono compresi nella classificazione.
 La seconda parte contiene centri d’esercizio e parti di esercizi che continuano a formare un’unità con l’esercizio principale ma sono stati trasferiti in un’altra località
 per motivi geografici od organizzativi.
-4. Indennità di soggiorno all’estero per i comuni delle zone di confine all’estero
-1.
 
-26
+4. Indennità di soggiorno all’estero per i comuni delle zone di confine
+all’estero
+1.
 
 Gli impiegati di nazionalità svizzera che lavorano all’estero in una zona di
 confine ricevono un’indennità di soggiorno all’estero. Questa è composta da:
@@ -1748,12 +1838,16 @@ indicata nella terza parte,
 b. un supplemento per le spese particolari di soggiorno all’estero in tutti i
 comuni della zona di confine all’estero. L’importo del supplemento è
 indicato nella terza parte,
-c. un supplemento per ogni figlio dall’inizio alla conclusione delle scuole
-obbligatorie. L’importo del supplemento è indicato nella terza parte.
+
+27
 
 172.220.111.31
+c.
 
-Personale federale. O del DFF
+Consiglio federale e Amministrazione federale
+
+un supplemento per ogni figlio dall’inizio alla conclusione delle scuole
+obbligatorie. L’importo del supplemento è indicato nella terza parte.
 
 2.
 
@@ -1800,10 +1894,6 @@ Luogo di lavoro
 6601
 5061
 1121
-2121
-6102
-851
-402
 
 Aadorf
 Aarau
@@ -1835,12 +1925,8 @@ Aigle
 Aire-la-Ville
 Airolo
 Alberswil
-Albeuve
-Albinen
-Albligen
-Alchenstorf
 
-*
+28
 
 Zona
 1989
@@ -1882,11 +1968,11 @@ Zona
 5
 3
 0
-0
-2
-1
-1
 
+2121
+6102
+851
+402
 5851
 6771
 2802
@@ -1913,15 +1999,11 @@ Zona
 3701
 30
 1202
-3441
-6602
-2841
-3101
-5421
-5031
-6261
-5001
 
+Albeuve
+Albinen
+Albligen
+Alchenstorf
 Allaman
 Alle
 Allschwil
@@ -1948,15 +2030,11 @@ Amsoldingen
 Andeer
 Andelfingen
 Andermatt
-Andwil (SG)
-Anières
-Anwil
-Appenzell
-Apples
-Aquila
-Arbaz
-Arbedo-Castione
 
+0
+2
+1
+1
 0
 0
 13
@@ -1983,28 +2061,36 @@ Arbedo-Castione
 0
 0
 5
-0
-5
-0
-1
-1
-0
-0
-4
 
-27
+*
 
 172.220.111.31
 
-N. Comune
+Ordinanza sul personale federale. O del DFF
 
-Consiglio federale e Amministrazione federale
+N. Comune
 
 Luogo di lavoro
 
 Zona
 1989
 
+3441
+Andwil (SG)
+6602
+Anières
+2841
+Anwil
+3101
+Appenzell
+5421
+Apples
+5031
+Aquila
+6261
+Arbaz
+5001
+Arbedo-Castione
 2881
 Arboldswil
 4401
@@ -2068,21 +2154,15 @@ Aumont
 6191
 Ausserberg
 6051 * Ausserbinn
-3702 * Ausserferrera
-322
-Auswil
-2173
-Autigny
-6401
-Auvernier
-4223
-Auw
-5302
-Avegno
-5451
-Avenches
-3681 * Avers
 
+0
+5
+0
+1
+1
+0
+0
+4
 0
 3
 1
@@ -2116,21 +2196,28 @@ Avenches
 0
 1
 2
-2
-1
-1
-4
-0
-1
-3
-5
-
-28
 
 N. Comune
 
 Luogo di lavoro
 
+Zona
+1989
+
+3702 * Ausserferrera
+322
+Auswil
+2173
+Autigny
+6401
+Auvernier
+4223
+Auw
+5302
+Avegno
+5451
+Avenches
+3681 * Avers
 3681 A* Avers-am Bach/Juf
 2122
 Avry-devant-Pont
@@ -2143,6 +2230,23 @@ Avusy
 6082
 Ayent
 6231 * Ayer
+
+2
+1
+1
+4
+0
+1
+3
+5
+6
+0
+1
+4
+4
+1
+3
+
 1701
 51
 81
@@ -2168,6 +2272,84 @@ Ayent
 302
 2931
 403
+
+4
+4
+0
+2
+8
+2
+4
+4
+4
+4
+3
+0
+0
+0
+0
+2
+0
+1
+1
+0
+9
+1
+1
+1
+3
+
+A
+B
+C
+D
+
+Baar
+Bachenbülach
+Bachs
+Bad Ragaz
+Baden
+Bagnes
+Bagnes/Médières
+Bagnes/Sarreyer
+Bagnes/Verbier-Mondzeu
+Bagnes/Verbier-Village
+Balerna
+Balgach
+Ballaigues
+Ballens
+Ballwil
+Balsthal
+Baltschieder
+Bannwil
+Barbengo
+Barberêche
+Bardonnex
+Bäretswil
+Bargen (BE)
+Bargen (SH)
+Bäriswil
+
+29
+
+172.220.111.31
+
+Consiglio federale e Amministrazione federale
+
+N. Comune
+
+Luogo di lavoro
+
+Zona
+1989
+
+N. Comune
+
+Luogo di lavoro
+
+Zona
+1989
+
 2611
 2280
 4531
@@ -2176,107 +2358,6 @@ Ayent
 52
 5703
 533
-
-A
-B
-C
-D
-
-Zona
-1989
-
-6
-0
-1
-4
-4
-1
-3
-
-Baar
-4
-Bachenbülach
-4
-Bachs
-0
-Bad Ragaz
-2
-Baden
-8
-Bagnes
-2
-Bagnes/Médières
-4
-Bagnes/Sarreyer
-4
-Bagnes/Verbier-Mondzeu 4
-Bagnes/Verbier-Village
-4
-Balerna
-3
-Balgach
-0
-Ballaigues
-0
-Ballens
-0
-Ballwil
-0
-Balsthal
-2
-Baltschieder
-0
-Bannwil
-1
-Barbengo
-1
-Barberêche
-0
-Bardonnex
-9
-Bäretswil
-1
-Bargen (BE)
-1
-1
-Bargen (SH)
-Bäriswil
-3
-Bärschwil
-1
-Bas-Vully
-0
-Basadingen
-1
-Basel
-13
-Bassecourt
-1
-Bassersdorf
-7
-Bassins
-1
-Bätterkinden
-3
-
-172.220.111.31
-
-Personale federale. O del DFF
-
-N. Comune
-
-Luogo di lavoro
-
-Zona
-1989
-
-N. Comune
-
-Luogo di lavoro
-
-Zona
-1989
-
 2471
 5745
 171
@@ -2310,15 +2391,15 @@ Zona
 5512
 3211
 4892
-23
-4023
-3521
-4062
-2932
-4801
-351
-3233
 
+Bärschwil
+Bas-Vully
+Basadingen
+Basel
+Bassecourt
+Bassersdorf
+Bassins
+Bätterkinden
 Bättwil
 Baulmes
 Bauma
@@ -2352,15 +2433,15 @@ Benzenschwil
 Bercher
 Berg (SG)
 Berg (TG)
-Berg am Irchel
-Bergdietikon
-Bergün/Bravuogn
-Berikon
-Beringen
-Berlingen
-Bern
-Berneck
 
+1
+0
+1
+13
+1
+7
+1
+3
 2
 1
 0
@@ -2394,15 +2475,15 @@ Berneck
 0
 0
 1
-0
-3
-3
-3
-3
-0
-13
-0
 
+23
+4023
+3521
+4062
+2932
+4801
+351
+3233
 6607
 1081
 212
@@ -2436,15 +2517,15 @@ Berneck
 4024
 5153
 4092
-4093
-4132
-2807
-4902
-4471
-5154
-6173
-3531
 
+Berg am Irchel
+Bergdietikon
+Bergün/Bravuogn
+Berikon
+Beringen
+Berlingen
+Bern
+Berneck
 Bernex
 Beromünster
 Bertschikon
@@ -2478,15 +2559,15 @@ Birmensdorf (ZH)
 Birmenstorf (AG)
 Bironico
 Birr
-Birrhard
-Birrwil
-Birsfelden
-Birwinken
-Bischofszell
-Bissone
-Bitsch
-Bivio
 
+0
+3
+3
+3
+3
+0
+13
+0
 9
 3
 0
@@ -2520,28 +2601,18 @@ Bivio
 0
 0
 0
-0
-0
-12
-0
-1
-0
-1
-2
+
+30
 
 *
 
 *
 
 *
-
-*
-
-29
 
 172.220.111.31
 
-Consiglio federale e Amministrazione federale
+Ordinanza sul personale federale. O del DFF
 
 N. Comune
 
@@ -2557,6 +2628,14 @@ Luogo di lavoro
 Zona
 1989
 
+4093
+4132
+2807
+4902
+4471
+5154
+6173
+3531
 6192
 641
 324
@@ -2590,15 +2669,15 @@ Zona
 4228
 5514
 4273
-4686
-2808
-4303
-6471
-6404
-6032
-6502
-6131
 
+Birrhard
+Birrwil
+Birsfelden
+Birwinken
+Bischofszell
+Bissone
+Bitsch
+Bivio
 Blatten
 Blauen
 Bleienbach
@@ -2632,15 +2711,15 @@ Bossonnens
 Boswil
 Bottens
 Bottenwil
-Bottighofen
-Bottmingen
-Böttstein
-Boudevilliers
-Boudry
-Bourg-St-Pierre
-Boveresse
-Bovernier
 
+0
+0
+12
+0
+1
+0
+1
+2
 2
 1
 1
@@ -2674,15 +2753,23 @@ Bovernier
 0
 0
 0
-1
-9
-2
-0
-3
-2
-0
-0
 
+4686
+Bottighofen
+2808
+Bottmingen
+4303
+Böttstein
+6471
+Boudevilliers
+6404
+Boudry
+6032
+Bourg-St-Pierre
+6502
+Boveresse
+6131
+Bovernier
 605
 Bowil
 4094
@@ -2745,22 +2832,15 @@ Brügg
 Brunegg
 2292
 Brünisried
-3371
-Brunnadern
-5160
-Brusino-Arsizio
-3551
-Brusio
-3551 A * Brusio-Viano
-491
-Brüttelen
-213
-Brütten
-2823
-Bubendorf
-112
-Bubikon
 
+1
+9
+2
+0
+3
+2
+0
+0
 1
 0
 4
@@ -2794,17 +2874,8 @@ Bubikon
 7
 0
 0
-0
-0
-0
-4
-1
-1
-1
-1
 
-30
-
+*
 *
 
 *
@@ -2815,98 +2886,100 @@ Bubikon
 
 *
 *
+
+31
 
 172.220.111.31
-
-Personale federale. O del DFF
 
 N. Comune
 
 Luogo di lavoro
 
+3371
+Brunnadern
+5160
+Brusino-Arsizio
+3551
+Brusio
+3551 A * Brusio-Viano
+491
+Brüttelen
+213
+Brütten
+2823
+Bubendorf
+112
+Bubikon
 24
-2933
-923
-5623
-1052
-4003
-1124
-3271
-83
-2843
-382
-734
-3021
-6777
-53
-2125
-5552
-4229
-1502
-6193
-6778
-2472
-383
-534
-4133
-404
-863
-4911
-1205
-1082
-5853
-5854
-2614
-5624
-4921
-4761
-384
-3391
-6503
-4064
-1083
-
 Buch am Irchel
+2933
 Buchberg
+923
 Buchholterberg
+5623
 Buchillon
+1052
 Buchrain
+4003
 Buchs (AG)
+1124
 Buchs (LU)
+3271
 Buchs (SG)
+83
 Buchs (ZH)
+2843
 Buckten
+382
 Büetigen
+734
 Bühl
+3021
 Bühler
+6777
 Buix
+53
 Bülach
+2125
 Bulle
+5552
 Bullet
+4229
 Bünzen
+1502
 Buochs
+6193
 Bürchen
+6778
 Bure
+2472
 Büren (SO)
+383
 Büren an der Aare
+534
 Büren zum Hof
+4133
 Burg (AG)
+404
 Burgdorf
+863
 Burgistein
+4911
 Bürglen (TG)
+1205
 Bürglen (UR)
+1082
 Büron
+5853
 Bursins
+5854
 Burtigny
+2614
 Büsserach
-Bussigny-près-Lausanne
-Bussnang
-Busswil (TG)
-Busswil bei Büren
-Bütschwil
-Buttes
-Büttikon
-Buttisholz
+
+32
+
+Consiglio federale e Amministrazione federale
 
 Zona
 1989
@@ -2915,6 +2988,17 @@ N. Comune
 
 Luogo di lavoro
 
+Zona
+1989
+
+0
+0
+0
+4
+1
+1
+1
+1
 0
 0
 1
@@ -2948,6 +3032,29 @@ Luogo di lavoro
 0
 0
 0
+
+5624
+4921
+4761
+384
+3391
+6503
+4064
+1083
+4230
+2844
+
+Bussigny-près-Lausanne
+Bussnang
+Busswil (TG)
+Busswil bei Büren
+Bütschwil
+Buttes
+Büttikon
+Buttisholz
+Buttwil
+Buus
+
 8
 0
 1
@@ -2956,12 +3063,8 @@ Luogo di lavoro
 0
 0
 1
-
-4230
-2844
-
-Buttwil
-Buus
+0
+0
 
 5161
 Cademario
@@ -3013,26 +3116,7 @@ Castel San Pietro
 Cavergno
 5099
 Cavigliano
-3661
-Cazis
-3782
-Celerina/Schlarigna
-6610
-Céligny
-5309 * Cerentino
-6434
-Le Cerneux-Péquignot
-6434 A Le Cerneux/Douane
-2126
-Cerniat (FR)
-6472
-Cernier
 
-Zona
-1989
-
-0
-0
 0
 2
 1
@@ -3063,27 +3147,10 @@ Zona
 2
 0
 2
-0
-8
-4
-2
-0
-1
-0
-0
-
-31
 
 172.220.111.31
 
-N. Comune
-
-Consiglio federale e Amministrazione federale
-
-Luogo di lavoro
-
-Zona
-1989
+Ordinanza sul personale federale. O del DFF
 
 N. Comune
 
@@ -3092,6 +3159,27 @@ Luogo di lavoro
 Zona
 1989
 
+N. Comune
+
+Luogo di lavoro
+
+Zona
+1989
+
+3661
+Cazis
+3782
+Celerina/Schlarigna
+6610
+Céligny
+5309 * Cerentino
+6434
+Le Cerneux-Péquignot
+6434 A Le Cerneux/Douane
+2126
+Cerniat (FR)
+6472
+Cernier
 6472 A * Cernier/Montagnes de
 5310
 Cevio
@@ -3155,22 +3243,15 @@ Le Chenit
 5872 A * Le Chenit/Le Brassus-D.
 6234
 Chermignon
-6234 A Chermignon/Crans-Sierre
-5909
-Cheseaux-Noréaz
-5582
-Cheseaux-sur-Lausanne
-5709
-Chéserex
-6780
-Chevenez
-5601
-Chexbres
-2010
-Cheyres
-6473
-Chézard-St-Martin
 
+0
+8
+4
+2
+0
+1
+0
+0
 1
 0
 0
@@ -3204,15 +3285,15 @@ Chézard-St-Martin
 2
 3
 1
-6
-1
-4
-0
-0
-4
-0
-0
 
+6234
+5909
+5582
+5709
+6780
+5601
+2010
+6473
 5250
 5069
 5628
@@ -3246,15 +3327,15 @@ Chézard-St-Martin
 6705
 5404
 6407
-5785
-5816
-5751
-2247
-431
-2183
-432
-6451
 
+Chermignon/Crans-Sierre
+Cheseaux-Noréaz
+Cheseaux-sur-Lausanne
+Chéserex
+Chevenez
+Chexbres
+Cheyres
+Chézard-St-Martin
 Chiasso
 Chiggiogna
 Chigny
@@ -3288,15 +3369,15 @@ Coppet
 Corban
 Corbeyrier
 Corcelles-Cormondrèche
-Corcelles-le-Jorat
-Corcelles-près-Payerne
-Corcelles-sur-Chavornay
-Cordast
-Corgémont
-Corminboeuf
-Cormoret
-Cornaux
 
+6
+1
+4
+0
+0
+4
+0
+0
 5
 0
 1
@@ -3330,29 +3411,49 @@ Cornaux
 0
 1
 3
-1
-0
-0
-0
-0
-3
-0
-1
 
-32
+A
 
 *
 
 *
+
+33
 
 172.220.111.31
 
-Personale federale. O del DFF
+N. Comune
+
+Consiglio federale e Amministrazione federale
+
+Luogo di lavoro
+
+Zona
+1989
 
 N. Comune
 
 Luogo di lavoro
 
+Zona
+1989
+
+5785
+Corcelles-le-Jorat
+5816
+Corcelles-près-Payerne
+5751
+Corcelles-sur-Chavornay
+2247
+Cordast
+431
+Corgémont
+2183
+Corminboeuf
+432
+Cormoret
+6451
+Cornaux
 6782
 Cornol
 2184
@@ -3417,33 +3518,15 @@ Cresciano
 Cressier (FR)
 6452
 Cressier (NE)
-2326
-Le Crêt
-5583
-Crissier
-5178
-Croglio
-5479
-Cuarnens
-5456
-Cudrefin
-5104
-Cugnasco
-2011
-Cugy (FR)
-5516
-Cugy (VD)
 
-Zona
-1989
-
-N. Comune
-
-Luogo di lavoro
-
-Zona
-1989
-
+1
+0
+0
+0
+0
+3
+0
+1
 0
 0
 3
@@ -3477,6 +3560,35 @@ Zona
 1
 0
 1
+
+2326
+5583
+5178
+5479
+5456
+5104
+2011
+5516
+5786
+5602
+5179
+5180
+5181
+
+Le Crêt
+Crissier
+Croglio
+Cuarnens
+Cudrefin
+Cugnasco
+Cugy (FR)
+Cugy (VD)
+Les Cullayes
+Cully
+Cureggia
+Cureglia
+Curio
+
 1
 9
 0
@@ -3485,19 +3597,6 @@ Zona
 1
 0
 2
-
-5786
-5602
-5179
-5180
-5181
-
-Les Cullayes
-Cully
-Cureggia
-Cureglia
-Curio
-
 1
 4
 1
@@ -3531,14 +3630,6 @@ Curio
 2884
 86
 762
-2845
-3234
-1053
-385
-721
-4541
-243
-54
 
 Dachsen
 Dägerlen
@@ -3567,14 +3658,6 @@ Develier
 Diegten
 Dielsdorf
 Diemtigen
-Diepflingen
-Diepoldsau
-Dierikon
-Diessbach bei Büren
-Diesse
-Diessenhofen
-Dietikon
-Dietlikon
 
 1
 0
@@ -3603,24 +3686,16 @@ Dietlikon
 2
 4
 2
-1
-0
-3
-2
-1
-2
-9
-7
+
+34
 
 *
 
-33
-
 172.220.111.31
 
-N. Comune
+Ordinanza sul personale federale. O del DFF
 
-Consiglio federale e Amministrazione federale
+N. Comune
 
 Luogo di lavoro
 
@@ -3631,6 +3706,25 @@ N. Comune
 
 Luogo di lavoro
 
+Zona
+1989
+
+2845
+Diepflingen
+3234
+Diepoldsau
+1053
+Dierikon
+385
+Diessbach bei Büren
+721
+Diesse
+4541
+Diessenhofen
+243
+Dietikon
+54
+Dietlikon
 4231
 Dietwil
 216
@@ -3689,6 +3783,14 @@ Dürrenäsch
 952
 Dürrenroth
 
+1
+0
+3
+2
+1
+2
+9
+7
 0
 0
 0
@@ -3721,6 +3823,10 @@ Dürrenroth
 
 1126
 1054
+
+0
+6
+
 3352
 5518
 5633
@@ -3729,18 +3835,6 @@ Dürrenroth
 5482
 5787
 5635
-
-0
-6
-1
-2
-6
-0
-3
-0
-1
-13
-
 2188
 4096
 2401
@@ -3774,15 +3868,15 @@ Dürrenroth
 4026
 1505
 1506
-2132
-1002
-5584
-2189
-5603
-2574
-2885
-953
 
+Ebnat-Kappel
+Echallens
+Echandens
+Echarlens
+Echichens
+Eclépens
+Ecoteaux
+Ecublens (VD)
 Ecuvillens
 Effingen
 Egerkingen
@@ -3816,31 +3910,15 @@ Ennenda
 Ennetbaden
 Ennetbürgen
 Ennetmoos
-Enney
-Entlebuch
-Epalinges
-Ependes (FR)
-Epesses
-Eppenberg-Wöschnau
-Eptingen
-Eriswil
 
-34
-
-Ebersecken
-Ebikon
-Ebnat-Kappel
-Echallens
-Echandens
-Echarlens
-Echichens
-Eclépens
-Ecoteaux
-Ecublens (VD)
-
-Zona
-1989
-
+1
+2
+6
+0
+3
+0
+1
+13
 0
 1
 1
@@ -3874,6 +3952,111 @@ Zona
 8
 1
 0
+
+Ebersecken
+Ebikon
+
+35
+
+172.220.111.31
+
+N. Comune
+
+Luogo di lavoro
+
+2132
+1002
+5584
+2189
+5603
+2574
+2885
+953
+924
+492
+4479
+151
+763
+4005
+4646
+1025
+6056
+3331
+6105
+2615
+405
+1206
+1026
+3332
+4806
+692
+4762
+1003
+5520
+5856
+2133
+2015
+5521
+5636
+2809
+1128
+4162
+2518
+372
+6213
+6083
+
+Enney
+Entlebuch
+Epalinges
+Ependes (FR)
+Epesses
+Eppenberg-Wöschnau
+Eptingen
+Eriswil
+Eriz
+Erlach
+Erlen
+Erlenbach (ZH)
+Erlenbach im Simmental
+Erlinsbach
+Ermatingen
+Ermensee
+Ernen
+Ernetschwil
+Erschmatt
+Erschwil
+Ersigen
+Erstfeld
+Eschenbach (LU)
+Eschenbach (SG)
+Eschenz
+Eschert
+Eschlikon
+Escholzmatt
+Essertines sur Yverdon
+Essertines-sur-Rolle
+Estavannens
+Estavayer-le-Lac
+Etagnières
+Etoy
+Ettingen
+Ettiswil
+Etzgen
+Etziken
+Evilard
+Evionnaz
+Evolène
+
+36
+
+*
+
+Consiglio federale e Amministrazione federale
+
+Zona
+1989
+
 0
 2
 8
@@ -3882,10 +4065,39 @@ Zona
 1
 0
 1
-
-172.220.111.31
-
-Personale federale. O del DFF
+2
+1
+0
+8
+2
+3
+0
+0
+1
+0
+2
+0
+1
+0
+0
+1
+0
+0
+1
+2
+0
+0
+0
+2
+0
+1
+4
+1
+0
+0
+8
+0
+2
 
 N. Comune
 
@@ -3894,135 +4106,23 @@ Luogo di lavoro
 Zona
 1989
 
-924
-Eriz
-492
-Erlach
-4479
-Erlen
-151
-Erlenbach (ZH)
-763
-Erlenbach im Simmental
-4005
-Erlinsbach
-4646
-Ermatingen
-1025
-Ermensee
-6056
-Ernen
-3331
-Ernetschwil
-6105 * Erschmatt
-2615
-Erschwil
-405
-Ersigen
-1206
-Erstfeld
-1026
-Eschenbach (LU)
-3332
-Eschenbach (SG)
-4806
-Eschenz
-692
-Eschert
-4762
-Eschlikon
-1003
-Escholzmatt
-5520
-Essertines sur Yverdon
-5856
-Essertines-sur-Rolle
-2133
-Estavannens
-2015
-Estavayer-le-Lac
-5521
-Etagnières
-5636
-Etoy
-2809
-Ettingen
-1128
-Ettiswil
-4162
-Etzgen
-2518
-Etziken
-372
-Evilard
-6213
-Evionnaz
-6083
-Evolène
 6083 A * Evolène/Arolla
 6083 B * Evolène/La Sage
 5716
 Eysins
 
-2
-1
-0
-8
-2
-3
-0
-0
-1
-0
-2
-0
-1
-0
-0
-1
-0
-0
-1
-2
-0
-0
-0
-2
-0
-1
-4
-1
-0
-0
-8
-0
-2
 4
 3
 3
 
 925
-4196
-6789
-5072
-
-1
-0
-0
-2
-
 Fahrni
+4196
 Fahrwangen
+6789
 Fahy
+5072
 Faido
-
-N. Comune
-
-Luogo di lavoro
-
-Zona
-1989
-
 3572
 Falera
 193
@@ -4086,6 +4186,53 @@ Fischenthal
 Fischingen
 4306
 Fisibach
+
+1
+0
+0
+2
+2
+4
+0
+0
+0
+0
+2
+0
+0
+1
+2
+1
+0
+2
+2
+1
+2
+0
+4
+0
+0
+0
+1
+1
+3
+0
+4
+0
+0
+0
+0
+0
+0
+
+172.220.111.31
+
+Ordinanza sul personale federale. O del DFF
+
+N. Comune
+
+Luogo di lavoro
+
 4027
 Fislisbach
 28
@@ -4101,65 +4248,6 @@ Fleurier
 Flims
 1207
 Flüelen
-
-2
-4
-0
-0
-0
-0
-2
-0
-0
-1
-2
-1
-0
-2
-2
-1
-2
-0
-4
-0
-0
-0
-1
-1
-3
-0
-4
-0
-0
-0
-0
-0
-0
-4
-0
-0
-3
-2
-0
-2
-0
-
-35
-
-172.220.111.31
-
-N. Comune
-
-Zona
-1989
-
-N. Comune
-
-Luogo di lavoro
-
-Zona
-1989
-
 1004
 Flühli
 2545
@@ -4220,6 +4308,24 @@ Fully
 3862 * Furna
 5312 * Fusio
 
+Zona
+1989
+
+N. Comune
+
+Luogo di lavoro
+
+Zona
+1989
+
+4
+0
+0
+3
+2
+0
+2
+0
 1
 0
 1
@@ -4261,16 +4367,6 @@ Fully
 1342
 2259
 494
-
-0
-0
-2
-1
-5
-1
-0
-0
-
 6107
 495
 3272
@@ -4304,15 +4400,15 @@ Fully
 2294
 5857
 5428
-5719
-5073
-4165
-1055
-1403
-5005
-2197
-5720
 
+Gächlingen
+Gachnang
+Gadmen
+Gais
+Gaiserwald
+Galgenen
+Galmiz
+Gals
 Gampel
 Gampelen
 Gams
@@ -4346,15 +4442,15 @@ Giez
 Giffers
 Gilly
 Gimel
-Gingins
-Giornico
-Gipf-Oberfrick
-Gisikon
-Giswil
-Giubiasco
-Givisiez
-Givrins
 
+0
+0
+2
+1
+5
+1
+0
+0
 0
 1
 0
@@ -4388,29 +4484,6 @@ Givrins
 0
 0
 1
-0
-0
-0
-1
-1
-4
-5
-0
-
-36
-
-Luogo di lavoro
-
-Consiglio federale e Amministrazione federale
-
-Gächlingen
-Gachnang
-Gadmen
-Gais
-Gaiserwald
-Galgenen
-Galmiz
-Gals
 
 A
 
@@ -4418,9 +4491,11 @@ A
 
 *
 
+37
+
 172.220.111.31
 
-Personale federale. O del DFF
+Consiglio federale e Amministrazione federale
 
 N. Comune
 
@@ -4433,6 +4508,14 @@ N. Comune
 
 Luogo di lavoro
 
+5719
+5073
+4165
+1055
+1403
+5005
+2197
+5720
 5721
 1609
 58
@@ -4466,15 +4549,15 @@ Luogo di lavoro
 6792
 5561
 694
-5605
-2134
-2328
-2198
-5818
-4006
-5187
-6176
 
+Gingins
+Giornico
+Gipf-Oberfrick
+Gisikon
+Giswil
+Giubiasco
+Givisiez
+Givrins
 Gland
 Glarus
 Glattfelden
@@ -4508,15 +4591,15 @@ Grandcour
 Grandfontaine
 Grandson
 Grandval
-Grandvaux
-Grandvillard
-Granges (Veveyse)
-Granges-Paccot
-Granges-près-Marmand
-Gränichen
-Gravesano
-Greich
 
+0
+0
+0
+1
+1
+4
+5
+0
 6
 1
 1
@@ -4550,15 +4633,15 @@ Greich
 0
 1
 1
-3
-0
-0
-5
-0
-4
-2
-2
 
+5605
+2134
+2328
+2198
+5818
+4006
+5187
+6176
 194
 646
 2546
@@ -4592,15 +4675,15 @@ Greich
 2547
 4554
 2578
-1087
-2262
-1209
-867
-782
-6108
-4656
-6624
 
+Grandvaux
+Grandvillard
+Granges (Veveyse)
+Granges-Paccot
+Granges-près-Marmand
+Gränichen
+Gravesano
+Greich
 Greifensee
 Grellingen
 Grenchen
@@ -4634,14 +4717,8 @@ Gündlischwand
 Günsberg
 Guntershausen bei Aadorf
 Gunzgen
-Gunzwil
-Gurmels
-Gurtnellen
-Gurzelen
-Guttannen
-Guttet
-Güttingen
-Gy
+
+38
 
 *
 
@@ -4658,6 +4735,14 @@ Gy
 Zona
 1989
 
+3
+0
+0
+5
+0
+4
+2
+2
 4
 1
 5
@@ -4691,22 +4776,12 @@ Zona
 1
 3
 0
-1
-0
-0
-1
-1
-2
-0
-4
-
-37
 
 172.220.111.31
 
-N. Comune
+Ordinanza sul personale federale. O del DFF
 
-Consiglio federale e Amministrazione federale
+N. Comune
 
 Luogo di lavoro
 
@@ -4717,6 +4792,22 @@ N. Comune
 
 Luogo di lavoro
 
+1087
+Gunzwil
+2262
+Gurmels
+1209
+Gurtnellen
+867
+Gurzelen
+782
+Guttannen
+6108
+Guttet
+4656
+Güttingen
+6624
+Gy
 579
 Habkern
 220
@@ -4782,65 +4873,57 @@ Heimiswil
 Heitenried
 4251
 Hellikon
+
+1
+0
+0
+1
+1
+2
+0
+4
+2
+0
+3
+0
+1
+1
+1
+2
+0
+0
+0
+1
+1
+1
+0
+3
+0
+0
+1
+3
+0
+5
+0
+0
+1
+0
+2
+3
+5
+1
+0
+0
+0
+
 3372
-Hemberg
 2934
-Hemmental
 4198
-Hendschiken
 31
-Henggart
 2424
-Herbetswil
 610
-Herbligen
 4811
-Herdern
 6084
-Hérémence
-
-2
-0
-3
-0
-1
-1
-1
-2
-0
-0
-0
-1
-1
-1
-0
-3
-0
-0
-1
-3
-0
-5
-0
-0
-1
-0
-2
-3
-5
-1
-0
-0
-0
-1
-0
-0
-2
-0
-1
-0
-0
-
 6084
 1507
 1132
@@ -4874,15 +4957,15 @@ Hérémence
 4199
 2425
 2886
-4136
-931
-153
-4816
-133
-60
-4421
-4167
 
+Hemberg
+Hemmental
+Hendschiken
+Henggart
+Herbetswil
+Herbligen
+Herdern
+Hérémence
 Hérémence seulement
 Hergiswil (NW)
 Hergiswil bei Willisau
@@ -4916,16 +4999,6 @@ Hohentannen
 Holderbank (AG)
 Holderbank (SO)
 Hölstein
-Holziken
-Homberg
-Hombrechtikon
-Homburg
-Horgen
-Höri
-Horn
-Hornussen
-
-38
 
 A
 
@@ -4934,6 +5007,14 @@ A
 Zona
 1989
 
+1
+0
+0
+2
+0
+1
+0
+0
 3
 2
 1
@@ -4967,18 +5048,12 @@ Zona
 0
 0
 0
-0
-1
-3
-0
-5
-3
-1
-0
+
+39
 
 172.220.111.31
 
-Personale federale. O del DFF
+Consiglio federale e Amministrazione federale
 
 N. Comune
 
@@ -4989,6 +5064,19 @@ Zona
 
 N. Comune
 
+Luogo di lavoro
+
+Zona
+1989
+
+4136
+931
+153
+4816
+133
+60
+4421
+4167
 2523
 1058
 1210
@@ -5005,6 +5093,14 @@ N. Comune
 954
 4821
 
+Holziken
+Homberg
+Hombrechtikon
+Homburg
+Horgen
+Höri
+Horn
+Hornussen
 Horriwil
 Horw
 Hospental
@@ -5022,6 +5118,14 @@ Huttwil
 Hüttwilen
 
 0
+1
+3
+0
+5
+3
+1
+0
+0
 7
 2
 0
@@ -5037,70 +5141,26 @@ Hüttwilen
 1
 0
 
-6239
-Icogne
-3942
-Igis
-3942 A Igis/Landquart
-3574
-Ilanz
-1363
-Illgau
-4661
-Illighausen
-174
-Illnau-Effretikon
-5110 * Indemini
-1364
-Ingenbohl
-980
-Inkwil
-3706 * Innerferrera
-784
-Innertkirchen
-496
-Ins
-581
-Interlaken
-5111
-Intragna
-5111 A * Intragna/Rasa/Verdasio
-1033
-Inwil
 739
-Ipsach
 5284
-Iragna
 582
-Iseltwald
 1211
-Isenthal
 6134
-Isérables
 5486
-L’Isle
 5009
-Isone
 2849
-Itingen
+362
 
-0
-0
-2
-2
-0
-0
-7
-2
-2
-1
-4
-2
-1
-4
-0
-1
-0
+Ipsach
+Iragna
+Iseltwald
+Isenthal
+Isérables
+L’Isle
+Isone
+Itingen
+Ittigen
+
 5
 0
 1
@@ -5109,18 +5169,6 @@ Itingen
 0
 0
 3
-
-*
-
-Luogo di lavoro
-
-Zona
-1989
-
-362
-
-Ittigen
-
 13
 
 2138
@@ -5180,14 +5228,6 @@ Jussy
 1404
 2265
 4426
-2403
-2492
-611
-135
-4030
-6197
-412
-3392
 
 Kaiseraugst
 Kaiserstuhl
@@ -5207,14 +5247,6 @@ Kernenried
 Kerns
 Kerzers
 Kesswil
-Kestenholz
-Kienberg
-Kiesen
-Kilchberg (ZH)
-Killwangen
-Kippel
-Kirchberg (BE)
-Kirchberg (SG)
 
 3
 0
@@ -5234,20 +5266,63 @@ Kirchberg (SG)
 1
 4
 0
+
+*
+
+6239
+Icogne
+3942
+Igis
+3942 A Igis/Landquart
+3574
+Ilanz
+1363
+Illgau
+4661
+Illighausen
+174
+Illnau-Effretikon
+5110 * Indemini
+1364
+Ingenbohl
+980
+Inkwil
+3706 * Innerferrera
+784
+Innertkirchen
+496
+Ins
+581
+Interlaken
+5111
+Intragna
+5111 A * Intragna/Rasa/Verdasio
+1033
+Inwil
+
+40
+
 0
+0
+2
+2
+0
+0
+7
+2
+2
+1
+4
+2
+1
+4
 0
 1
-8
-5
-2
-2
-2
-
-39
+0
 
 172.220.111.31
 
-Consiglio federale e Amministrazione federale
+Ordinanza sul personale federale. O del DFF
 
 N. Comune
 
@@ -5260,9 +5335,14 @@ N. Comune
 
 Luogo di lavoro
 
-Zona
-1989
-
+2403
+2492
+611
+135
+4030
+6197
+412
+3392
 872
 873
 4275
@@ -5296,13 +5376,15 @@ Zona
 2525
 1059
 3354
-3882
-4031
-154
-1331
-4008
-2453
 
+Kestenholz
+Kienberg
+Kiesen
+Kilchberg (ZH)
+Killwangen
+Kippel
+Kirchberg (BE)
+Kirchberg (SG)
 Kirchdorf (BE)
 Kirchenthurnen
 Kirchleerau
@@ -5336,13 +5418,15 @@ Kriechenwil
 Kriegstetten
 Kriens
 Krummenau
-Küblis
-Künten
-Küsnacht (ZH)
-Küssnacht am Rigi
-Küttigen
-Kyburg-Buchegg
 
+0
+0
+1
+8
+5
+2
+2
+2
 0
 1
 0
@@ -5376,17 +5460,32 @@ Kyburg-Buchegg
 0
 8
 1
-0
-0
-8
-1
-4
-0
 
+3882
+4031
+154
+1331
+4008
+2453
+
+Küblis
+Künten
+Küsnacht (ZH)
+Küssnacht am Rigi
+Küttigen
+Kyburg-Buchegg
+
+A
+B
+C
+D
+E
+F
+G
+H
+
+3575
 Laax
-
-1
-
 1344
 Lachen
 6627
@@ -5450,6 +5549,64 @@ Lauperswil
 Lausanne
 2828
 Lausen
+
+Zona
+1989
+
+0
+0
+8
+1
+4
+0
+1
+1
+4
+2
+0
+0
+0
+2
+0
+13
+1
+1
+2
+1
+3
+4
+5
+0
+4
+0
+2
+3
+2
+2
+0
+0
+3
+2
+1
+2
+0
+1
+13
+5
+
+41
+
+172.220.111.31
+
+N. Comune
+
+Consiglio federale e Amministrazione federale
+
+Luogo di lavoro
+
+Zona
+1989
+
 584
 Lauterbrunnen
 584 A Lauterbrunnen-Mürren
@@ -5462,70 +5619,6 @@ Lavey-Morcles
 5637
 Lavigny
 3743 * Lavin
-
-1
-4
-2
-0
-0
-0
-2
-0
-13
-1
-1
-2
-1
-3
-4
-5
-0
-4
-0
-2
-3
-2
-2
-0
-0
-3
-2
-1
-2
-0
-1
-13
-5
-3
-6
-6
-0
-3
-5
-0
-2
-
-3575
-
-40
-
-A
-B
-C
-D
-E
-F
-G
-H
-
-172.220.111.31
-
-Personale federale. O del DFF
-
-N. Comune
-
-Luogo di lavoro
-
 6061
 Lax
 4311
@@ -5589,24 +5682,15 @@ Lindau
 614
 Linden
 5315 * Linescio
-1613
-Linthal
-1060 A Littau/Reussbühl
-5113
-Locarno
-6436
-Le Locle
-5285
-Lodrino
-3707 * Lohn (GR)
-2917
-Lohn (SH)
-2526
-Lohn (SO)
 
-Zona
-1989
-
+3
+6
+6
+0
+3
+5
+0
+2
 1
 0
 0
@@ -5632,26 +5716,35 @@ Zona
 6
 2
 2
+
+42
+
 3
 0
 1
 1
 0
 1
-1
-1
-8
-8
-6
-2
-3
-0
 1
 
 N. Comune
 
 Luogo di lavoro
 
+1613
+Linthal
+1060 A Littau/Reussbühl
+5113
+Locarno
+6436
+Le Locle
+5285
+Lodrino
+3707 * Lohn (GR)
+2917
+Lohn (SH)
+2526
+Lohn (SO)
 2903
 Löhningen
 4738
@@ -5714,24 +5807,18 @@ Luthern
 Lütisburg
 5606
 Lutry
-586
-Lütschental
-955
-Lützelflüh
-3033
-Lutzenberg
-3891
-Luzein
-1061
-Luzern
-306
-Lyss
-415
-Lyssach
 
 Zona
 1989
 
+1
+8
+8
+6
+2
+3
+0
+1
 0
 0
 1
@@ -5765,6 +5852,34 @@ Zona
 0
 0
 8
+
+172.220.111.31
+
+Ordinanza sul personale federale. O del DFF
+
+N. Comune
+
+Luogo di lavoro
+
+Zona
+1989
+
+586
+955
+3033
+3891
+1061
+306
+415
+
+Lütschental
+Lützelflüh
+Lutzenberg
+Luzein
+Luzern
+Lyss
+Lyssach
+
 1
 1
 0
@@ -5772,14 +5887,6 @@ Zona
 8
 6
 0
-
-41
-
-172.220.111.31
-
-N. Comune
-
-Luogo di lavoro
 
 332
 3783
@@ -5814,14 +5921,6 @@ Luogo di lavoro
 8
 6085
 5196
-6215
-2086
-3943
-5919
-3708
-2208
-1615
-587
 
 Madiswil
 Madulain
@@ -5856,28 +5955,6 @@ Martisberg
 Maschwanden
 Mase
 Massagno
-Massongex
-Massonnens
-Mastrils
-Mathod
-Mathon
-Matran
-Matt
-Matten bei Interlaken
-
-42
-
-*
-
-*
-*
-
-*
-
-Consiglio federale e Amministrazione federale
-
-Zona
-1989
 
 1
 3
@@ -5912,14 +5989,11 @@ Zona
 0
 2
 8
-1
-1
-0
-0
-2
-2
-0
-4
+
+*
+
+*
+*
 
 N. Comune
 
@@ -5928,6 +6002,21 @@ Luogo di lavoro
 Zona
 1989
 
+6215
+Massongex
+2086
+Massonnens
+3943
+Mastrils
+5919
+Mathod
+3708 * Mathon
+2208
+Matran
+1615
+Matt
+587
+Matten bei Interlaken
 543
 Mattstetten
 2427
@@ -5991,6 +6080,69 @@ Mervelier
 Merzligen
 3822
 Mesocco
+
+1
+1
+0
+0
+2
+2
+0
+4
+3
+0
+0
+0
+4
+0
+2
+3
+3
+6
+1
+6
+6
+9
+1
+4
+0
+0
+1
+2
+1
+1
+0
+4
+2
+2
+0
+2
+0
+0
+0
+1
+0
+
+43
+
+172.220.111.31
+
+N. Comune
+
+Consiglio federale e Amministrazione federale
+
+Luogo di lavoro
+
+Zona
+1989
+
+N. Comune
+
+Luogo di lavoro
+
+Zona
+1989
+
 3822 A * Mesocco/San Bernardino
 2457
 Messen
@@ -6006,40 +6158,70 @@ Meyriez
 Meyrin
 2087
 Mézières (FR)
+5791
+Mézières (VD)
+5199
+Mezzovico-Vira
+2088
+Middes
+6794
+Miécourt
+6241
+Miège
+5723
+Mies
+5118
+Minusio
+615
+Mirchel
+2272
+Misery
+1616
+Mitlödi
+3406
+Mogelsberg
+4254
+Möhlin
+6242
+Mollens (VS)
+1617
+Mollis
+3502 * Mon
+196
+Mönchaltorf
+5587
+Le Mont-sur-Lausanne
+5859
+Mont-sur-Rolle
+5201
+Montagnola
+2028
+Montagny-la-Ville
+2029
+Montagny-les-Monts
+5922
+Montagny-près-Yverdon
+6243
+Montana
+6243 A Montana-Station
+6243 B Montana-Village
+5756
+Montcherand
+5013
+Monte Carasso
+5202
+Monteggio
+2032
+Montet (Broye)
+6751
+Montfaucon
+4106
+Mönthal
+6153
+Monthey
+6482
+Montmollin
 
-3
-0
-0
-0
-4
-0
-2
-3
-3
-6
-1
-6
-6
-9
-1
-4
-0
-0
-1
-2
-1
-1
-0
-4
-2
-2
-0
-2
-0
-0
-0
-1
-0
 3
 0
 1
@@ -6048,48 +6230,40 @@ Mézières (FR)
 0
 13
 0
+1
+0
+0
+0
+0
+3
+8
+1
+0
+0
+0
+2
+0
+1
+2
+2
+8
+1
+2
+0
+0
+1
+2
+6
+6
+0
+4
+0
+0
+0
+0
+3
+0
 
-172.220.111.31
-
-Personale federale. O del DFF
-
-N. Comune
-
-Luogo di lavoro
-
-5791
-5199
-2088
-6794
-6241
-5723
-5118
-615
-2272
-1616
-3406
-4254
-6242
-1617
-3502
-196
-5587
-5859
-5201
-2028
-2029
-5922
-6243
-6243
-6243
-5756
-5013
-5202
-2032
-6751
-4106
-6153
-6482
 5792
 5886
 5492
@@ -6098,106 +6272,6 @@ Luogo di lavoro
 544
 5257
 5258
-
-Mézières (VD)
-Mezzovico-Vira
-Middes
-Miécourt
-Miège
-Mies
-Minusio
-Mirchel
-Misery
-Mitlödi
-Mogelsberg
-Möhlin
-Mollens (VS)
-Mollis
-Mon
-Mönchaltorf
-Le Mont-sur-Lausanne
-Mont-sur-Rolle
-Montagnola
-Montagny-la-Ville
-Montagny-les-Monts
-Montagny-près-Yverdon
-Montana
-Montana-Station
-Montana-Village
-Montcherand
-Monte Carasso
-Monteggio
-Montet (Broye)
-Montfaucon
-Mönthal
-Monthey
-Montmollin
-Montpreveyres
-Montreux
-Montricher
-Montsevelier
-Moosleerau
-Moosseedorf
-Morbio Inferiore
-Morbio Superiore
-
-*
-
-A
-B
-
-Zona
-1989
-
-N. Comune
-
-Luogo di lavoro
-
-Zona
-1989
-
-1
-0
-0
-0
-0
-3
-8
-1
-0
-0
-0
-2
-0
-1
-2
-2
-8
-1
-2
-0
-0
-1
-2
-6
-6
-0
-4
-0
-0
-0
-0
-3
-0
-1
-8
-0
-0
-0
-7
-4
-1
-
 5203
 6179
 5642
@@ -6228,6 +6302,14 @@ Zona
 4255
 546
 
+Montpreveyres
+Montreux
+Montricher
+Montsevelier
+Moosleerau
+Moosseedorf
+Morbio Inferiore
+Morbio Superiore
 Morcote
 Mörel
 Morges
@@ -6261,15 +6343,15 @@ Zollikofen Station
 Münchenbuchsee
 Münchenstein
 Münchenwiler
-Münchringen
-Münchwilen (AG)
-Münchwilen (TG)
-Mund
-Münsingen
-Münster (VS)
-Muntelier
-Müntschemier
 
+1
+8
+0
+0
+0
+7
+4
+1
 0
 1
 7
@@ -6300,17 +6382,11 @@ Müntschemier
 0
 12
 
+44
+
 546
 2810
 669
-547
-4172
-4746
-6006
-616
-6063
-2274
-498
 
 *
 
@@ -6325,20 +6401,10 @@ A
 8
 12
 1
-0
-0
-0
-2
-7
-2
-1
-1
-
-43
 
 172.220.111.31
 
-Consiglio federale e Amministrazione federale
+Ordinanza sul personale federale. O del DFF
 
 N. Comune
 
@@ -6351,6 +6417,14 @@ N. Comune
 
 Luogo di lavoro
 
+547
+4172
+4746
+6006
+616
+6063
+2274
+498
 3202
 1367
 1367
@@ -6366,6 +6440,14 @@ Luogo di lavoro
 2811
 5205
 
+Münchringen
+Münchwilen (AG)
+Münchwilen (TG)
+Mund
+Münsingen
+Münster (VS)
+Muntelier
+Müntschemier
 Muolen
 Muotathal
 Muotathal/Bisistal
@@ -6381,6 +6463,14 @@ Mutten
 Muttenz
 Muzzano
 
+0
+0
+0
+2
+7
+2
+1
+1
 0
 0
 1
@@ -6414,14 +6504,6 @@ Neuchâtel
 Neudorf
 Neuendorf
 Neuenegg
-Neuenegg-Thörishaus
-Neuenhof
-Neuenkirch
-Neuhausen am Rheinfall
-Neuheim
-Neukirch an der Thur
-Neunkirch
-La Neuveville
 
 0
 4
@@ -6441,15 +6523,15 @@ La Neuveville
 0
 0
 3
-5
-6
-0
-5
-3
-0
-0
-3
 
+670
+4034
+1093
+2937
+1705
+4498
+2904
+723
 2211
 743
 981
@@ -6483,12 +6565,15 @@ La Neuveville
 5207
 5260
 5408
-3693
-2478
-2621
-64
-5724
 
+Neuenegg-Thörishaus
+Neuenhof
+Neuenkirch
+Neuhausen am Rheinfall
+Neuheim
+Neukirch an der Thur
+Neunkirch
+La Neuveville
 Neyruz (FR)
 Nidau
 Niederbipp
@@ -6522,12 +6607,49 @@ Nottwil
 Novaggio
 Novazzano
 Noville
-Nufenen
-Nuglar-St. Pantaleon
-Nunningen
-Nürensdorf
-Nyon
 
+1619
+6007
+6086
+1137
+88
+223
+5206
+2144
+6024
+6024
+6024
+2459
+3355
+1620
+6458
+1092
+2404
+670
+
+A
+
+*
+*
+
+A
+B
+
+A
+
+*
+
+Zona
+1989
+
+5
+6
+0
+5
+3
+0
+0
+3
 2
 8
 2
@@ -6561,75 +6683,22 @@ Nyon
 1
 1
 1
-3
-0
-1
-4
-9
 
-Oberägeri
-Oberbalm
-
-1
-1
-
-1619
-6007
-6086
-1137
-88
-223
-5206
-2144
-6024
-6024
-6024
-2459
-3355
-1620
-6458
-1092
-2404
-670
-670
-4034
-1093
-2937
-1705
-4498
-2904
-723
-
-44
-
-A
-
-*
-*
-
-A
-B
-
-A
-
-1706
-357
-
-*
-
-*
-
-Zona
-1989
+45
 
 172.220.111.31
-
-Personale federale. O del DFF
 
 N. Comune
 
 Luogo di lavoro
 
+3693
+2478
+2621
+64
+5724
+1706
+357
 983
 4108
 2406
@@ -6663,15 +6732,38 @@ Luogo di lavoro
 4256
 984
 589
-137
-3254
-4037
-4237
-3612
-2298
-4038
-36
 
+46
+
+*
+
+*
+
+*
+
+Consiglio federale e Amministrazione federale
+
+Zona
+1989
+
+N. Comune
+
+Luogo di lavoro
+
+Nufenen
+Nuglar-St. Pantaleon
+Nunningen
+Nürensdorf
+Nyon
+
+3
+0
+1
+4
+9
+
+Oberägeri
+Oberbalm
 Oberbipp
 Oberbözberg
 Oberbuchsiten
@@ -6705,26 +6797,9 @@ Oberlunkhofen
 Obermumpf
 Oberönz
 Oberried am Brienzersee
-Oberrieden
-Oberriet (SG)
-Oberrohrdorf
-Oberrüti
-Obersaxen
-Oberschrot
-Obersiggenthal
-Oberstammheim
 
-*
-
-*
-
-Zona
-1989
-
-N. Comune
-
-Luogo di lavoro
-
+1
+1
 1
 0
 1
@@ -6758,15 +6833,15 @@ Luogo di lavoro
 0
 2
 1
-6
-1
-2
-0
-2
-0
-5
-0
 
+137
+3254
+4037
+4237
+3612
+2298
+4038
+36
 334
 620
 1623
@@ -6784,6 +6859,14 @@ Luogo di lavoro
 6798
 6798
 
+Oberrieden
+Oberriet (SG)
+Oberrohrdorf
+Oberrüti
+Obersaxen
+Oberschrot
+Obersiggenthal
+Oberstammheim
 Obersteckholz
 Oberthal
 Oberurnen
@@ -6817,15 +6900,6 @@ Olten
 Oltingen
 Onex
 Onnens (FR)
-Opfikon
-Oppligen
-Orbe
-Origlio
-Ormalingen
-Ormont-Dessous
-Ormont-Dessous/
-Comballaz
-Ormont-Dessous/Forclaz
 
 2529
 2407
@@ -6843,14 +6917,6 @@ Ormont-Dessous/Forclaz
 2855
 6631
 2215
-66
-622
-5757
-5208
-2856
-5410
-5410
-5410
 
 *
 
@@ -6860,12 +6926,17 @@ A
 B
 C
 
-A
-B
-
 Zona
 1989
 
+6
+1
+2
+0
+2
+0
+5
+0
 1
 1
 2
@@ -6898,51 +6969,32 @@ Zona
 0
 13
 0
-9
-1
-3
-1
-2
-2
-3
-3
-
-45
 
 172.220.111.31
 
-Consiglio federale e Amministrazione federale
+Ordinanza sul personale federale. O del DFF
 
 N. Comune
 
 Luogo di lavoro
 
-Zona
-1989
-
-N. Comune
-
-Luogo di lavoro
-
-Zona
-1989
-
+66
+622
+5757
+5208
+2856
 5410
-5411
-5793
-744
-5121
-6034
-6034
-438
-5286
-37
-363
-94
-4205
-11
-5529
+5410
 
+Opfikon
+Oppligen
+Orbe
+Origlio
+Ormalingen
+Ormont-Dessous
+Ormont-Dessous/
+Comballaz
+Ormont-Dessous/Forclaz
 Ormont-Dessous/Mosses
 Ormont-Dessus
 Oron-la-Ville
@@ -6959,6 +7011,7 @@ Othmarsingen
 Ottenbach
 Oulens-sous-Echallens
 
+3
 3
 2
 0
@@ -6991,15 +7044,6 @@ Pazzallo
 Peccia
 Peist
 Penthalaz
-Penthaz
-Perly-Certoux
-Perrefitte
-Perroy
-Personico
-Péry
-Peseux
-Pfäfers
-Pfäfers-Margrethenberg
 
 2
 1
@@ -7017,16 +7061,89 @@ Pfäfers-Margrethenberg
 2
 2
 2
-2
-9
-0
-0
-0
-1
-4
-1
-4
 
+5410
+5410
+5411
+5793
+744
+5121
+6034
+6034
+438
+5286
+37
+363
+94
+4205
+11
+5529
+3928
+5530
+5122
+5795
+5209
+5494
+2145
+5210
+3913
+3634
+5588
+5822
+5211
+5320
+3929
+5495
+
+A
+B
+C
+
+A
+
+*
+*
+
+*
+
+*
+*
+
+Zona
+1989
+
+9
+1
+3
+1
+2
+2
+3
+
+N. Comune
+
+Luogo di lavoro
+
+Zona
+1989
+
+5496
+Penthaz
+6632
+Perly-Certoux
+701
+Perrefitte
+5860
+Perroy
+5076
+Personico
+439
+Péry
+6412
+Peseux
+3294
+Pfäfers
+3294 A Pfäfers-Margrethenberg
 177
 Pfäffikon
 1139
@@ -7086,21 +7203,16 @@ Porza
 3561
 Poschiavo
 3561 A * Poschiavo-la Motta
-3561 B * Poschiavo-la Rösa
-3561 C * Poschiavo-Osp. Bernina
-3561 D * Poschiavo-Sfazu
-2219
-Posieux
-5725
-Prangins
-2220
-Praroman
-5078
-Prato (Leventina)
-5321 * Prato-Sornico
-2831
-Pratteln
 
+2
+9
+0
+0
+0
+1
+4
+1
+4
 4
 1
 0
@@ -7133,6 +7245,63 @@ Pratteln
 1
 1
 4
+
+47
+
+172.220.111.31
+
+N. Comune
+
+Consiglio federale e Amministrazione federale
+
+Luogo di lavoro
+
+Zona
+1989
+
+N. Comune
+
+3561 B * Poschiavo-la Rösa
+3561 C * Poschiavo-Osp. Bernina
+3561 D * Poschiavo-Sfazu
+2219
+Posieux
+5725
+Prangins
+2220
+Praroman
+5078
+Prato (Leventina)
+5321 * Prato-Sornico
+2831
+Pratteln
+5215
+Pregassona
+6634
+Pregny-Chambesy
+725
+Prêles
+5015
+Preonzo
+6635
+Presinge
+5643
+Préverenges
+2221
+Prez-vers-Noréaz
+5589
+Prilly
+5607
+Puidoux
+5590
+Pully
+3785
+La Punt-Chamues-ch
+6636
+Puplinge
+5216
+Pura
+
 3
 3
 3
@@ -7142,92 +7311,6 @@ Pratteln
 1
 2
 9
-
-3928
-5530
-5122
-5795
-5209
-5494
-2145
-5210
-3913
-3634
-5588
-5822
-5211
-5320
-3929
-5495
-5496
-6632
-701
-5860
-5076
-439
-6412
-3294
-3294
-
-46
-
-C
-
-A
-
-*
-*
-
-*
-
-*
-*
-
-A
-
-172.220.111.31
-
-Personale federale. O del DFF
-
-N. Comune
-
-Luogo di lavoro
-
-Zona
-1989
-
-N. Comune
-
-Luogo di lavoro
-
-5215
-6634
-725
-5015
-6635
-5643
-2221
-5589
-5607
-5590
-3785
-6636
-5216
-
-Pregassona
-Pregny-Chambesy
-Prêles
-Preonzo
-Presinge
-Préverenges
-Prez-vers-Noréaz
-Prilly
-Puidoux
-Pully
-La Punt-Chamues-ch
-Puplinge
-Pura
-
 8
 10
 0
@@ -7241,54 +7324,6 @@ Pura
 3
 9
 1
-
-703
-95
-96
-3034
-567
-
-Reconvilier
-Regensberg
-Regensdorf
-Rehetobel
-Reichenbach im
-Kandertal
-Reichenburg
-Reiden
-Reigoldswil
-Reinach (AG)
-Reinach (BL)
-Reitnau
-Rekingen (AG)
-Remaufens
-Remetschwil
-Remigen
-Renan (BE)
-Renens (VD)
-Reute (AR)
-Reutigen
-Rhäzüns
-Rheinau
-Rheineck
-Rheinfelden
-Riaz
-Richenthal
-Richterswil
-Rickenbach (BL)
-Rickenbach (LU)
-Rickenbach (SO)
-Rickenbach (ZH)
-Rickenbach bei Wil
-Riddes
-Ried bei Brig
-Ried bei Kerzers
-Rieden
-Riedern
-Riedholz
-Riehen
-Riein
-Riemenstalden
 
 3295
 Quarten
@@ -7324,6 +7359,20 @@ Randogne
 6244 A Randogne/MontanaVermala
 310
 Rapperswil (BE)
+
+3
+1
+0
+0
+2
+4
+1
+0
+0
+2
+1
+6
+
 3336
 Rapperswil (SG)
 6199
@@ -7340,20 +7389,79 @@ Reckingen (VS)
 6801
 Réclère
 6801 A * Réclère/Les Grottes
+703
+Reconvilier
+95
+Regensberg
+96
+Regensdorf
+3034
+Rehetobel
+567
+Reichenbach im
+Kandertal
+1345
+Reichenburg
+1140
+Reiden
+2893
+Reigoldswil
+4141
+Reinach (AG)
+2814
+Reinach (BL)
+4281
+Reitnau
+4315
+Rekingen (AG)
+2333
+Remaufens
+4039
+Remetschwil
+4110
+Remigen
+441
+Renan (BE)
+5591
+Renens (VD)
+3035
+Reute (AR)
+767
+Reutigen
+3723
+Rhäzüns
+38
+Rheinau
+3235
+Rheineck
+4258
+Rheinfelden
+2148
+Riaz
+1141
+Richenthal
+138
+Richterswil
+2857
+Rickenbach (BL)
+1097
+Rickenbach (LU)
+2582
+Rickenbach (SO)
+225
+Rickenbach (ZH)
+4751
+Rickenbach bei Wil
 
-3
-1
+48
+
 0
-0
-2
-4
-1
-0
-0
-2
-1
-6
-0
+
+Luogo di lavoro
+
+Zona
+1989
+
 5
 0
 3
@@ -7363,49 +7471,6 @@ Réclère
 2
 0
 1
-
-1345
-1140
-2893
-4141
-2814
-4281
-4315
-2333
-4039
-4110
-441
-5591
-3035
-767
-3723
-38
-3235
-4258
-2148
-1141
-138
-2857
-1097
-2582
-225
-4751
-6139
-6008
-2276
-3314
-1625
-2554
-2703
-3579
-1369
-
-*
-*
-
-Zona
-1989
-
 1
 1
 8
@@ -7437,23 +7502,12 @@ Zona
 2
 2
 3
-2
-1
-0
-0
-1
-0
-11
-2
-1
-
-47
 
 172.220.111.31
 
-N. Comune
+Ordinanza sul personale federale. O del DFF
 
-Consiglio federale e Amministrazione federale
+N. Comune
 
 Luogo di lavoro
 
@@ -7464,6 +7518,22 @@ N. Comune
 
 Luogo di lavoro
 
+6139
+Riddes
+6008
+Ried bei Brig
+2276
+Ried bei Kerzers
+3314
+Rieden
+1625
+Riedern
+2554
+Riedholz
+2703
+Riehen
+3579 * Riein
+1369 * Riemenstalden
 4316
 Rietheim
 12
@@ -7525,24 +7595,16 @@ Romanshorn
 Römerswil
 2096
 Romont (FR)
-1007
-Romoos
-3537 * Rona
-5125
-Ronco sopra Ascona
-1065
-Root
-5798
-Ropraz
-68
-Rorbas
-3215
-Rorschach
-3216
-Rorschacherberg
-650
-Röschenz
 
+2
+1
+0
+0
+1
+0
+11
+2
+1
 0
 0
 2
@@ -7575,22 +7637,31 @@ Röschenz
 3
 0
 3
-0
-2
-0
-1
-0
-4
-3
-4
-1
 
+1007
+3537
+5125
+1065
+5798
+68
+3215
+3216
+650
 3808
 6721
 2222
 5842
 986
 
+Romoos
+Rona
+Ronco sopra Ascona
+Root
+Ropraz
+Rorbas
+Rorschach
+Rorschacherberg
+Röschenz
 Rossa
 Rossemaison
 Rossens (FR)
@@ -7624,17 +7695,6 @@ Rümlang
 Rümlingen
 Rünenberg
 Rupperswil
-Rüschegg
-Ruschein
-Rüschlikon
-Russikon
-Russin
-Ruswil
-Rüte
-Rüthi (Rheintal)
-Rüti (GL)
-
-48
 
 904
 3637
@@ -7662,21 +7722,23 @@ Rüti (GL)
 881
 2860
 4206
-853
-3580
-139
-178
-6637
-1098
-3103
-3256
-1626
+
+*
 
 *
 
 Zona
 1989
 
+0
+2
+0
+1
+0
+4
+3
+4
+1
 1
 0
 0
@@ -7708,30 +7770,39 @@ Zona
 1
 0
 0
-1
-0
-7
-0
-4
-2
-0
-0
-0
+
+49
 
 172.220.111.31
-
-Personale federale. O del DFF
 
 N. Comune
 
 Luogo di lavoro
 
+853
+3580
+139
+178
+6637
+1098
+3103
+3256
+1626
 118
 393
 882
 340
 2555
 
+Rüschegg
+Ruschein
+Rüschlikon
+Russikon
+Russin
+Ruswil
+Rüte
+Rüthi (Rheintal)
+Rüti (GL)
 Rüti (ZH)
 Rüti bei Büren
 Rüti bei Riggisberg
@@ -7788,25 +7859,23 @@ Salins
 Salmsach
 5265
 Salorino
-3538 * Salouf
-6218
-Salvan
-3786
-Samedan
-3752 * Samnaun
-5127
-San Nazzaro
-3835
-San Vittore
-5017
-Sant’Antonino
-5018 A * Sant’Antonio/Carena
-3296
-Sargans
+
+50
+
+Consiglio federale e Amministrazione federale
 
 Zona
 1989
 
+1
+0
+7
+0
+4
+2
+0
+0
+0
 3
 1
 1
@@ -7838,20 +7907,26 @@ Zona
 2
 1
 0
-2
-1
-8
-4
-0
-0
-1
-1
-2
 
 N. Comune
 
 Luogo di lavoro
 
+3538 * Salouf
+6218
+Salvan
+3786
+Samedan
+3752 * Samnaun
+5127
+San Nazzaro
+3835
+San Vittore
+5017
+Sant’Antonino
+5018 A * Sant’Antonio/Carena
+3296
+Sargans
 4076
 Sarmenstorf
 1407
@@ -7913,27 +7988,19 @@ Schlatt-Haslen
 Schleinikon
 2952
 Schleitheim
-1100
-Schlierbach
-247
-Schlieren
-4142
-Schlossrued
-624
-Schlosswil
-3582
-Schluein
-3338
-Schmerikon
-4143
-Schmiedrued
-2305
-Schmitten (FR)
-3514 * Schmitten (GR)
 
 Zona
 1989
 
+2
+1
+8
+4
+0
+0
+1
+1
+2
 0
 1
 0
@@ -7966,24 +8033,24 @@ Zona
 0
 0
 1
-0
-8
-0
-0
-0
-0
-0
-2
-2
-
-49
 
 172.220.111.31
+
+Ordinanza sul personale federale. O del DFF
 
 N. Comune
 
 Luogo di lavoro
 
+1100
+247
+4142
+624
+3582
+3338
+4143
+2305
+3514
 4318
 2461
 99
@@ -8016,16 +8083,16 @@ Luogo di lavoro
 119
 709
 1215
-4208
-2480
-3972
-883
-6069
-2833
-2556
-6035
-5019
 
+Schlierbach
+Schlieren
+Schlossrued
+Schlosswil
+Schluein
+Schmerikon
+Schmiedrued
+Schmitten (FR)
+Schmitten (GR)
 Schneisingen
 Schnottwil
 Schöfflisdorf
@@ -8058,27 +8125,23 @@ Seedorf (UR)
 Seegräben
 Seehof
 Seelisberg
-Seengen
-Seewen
-Seewis im Prättigau
-Seftigen
-Selkingen
-Seltisberg
-Selzach
-Sembrancher
-Sementina
-
-50
 
 *
 
 *
-
-Consiglio federale e Amministrazione federale
 
 Zona
 1989
 
+0
+8
+0
+0
+0
+0
+0
+2
+2
 0
 0
 1
@@ -8111,20 +8174,28 @@ Zona
 1
 1
 0
-0
-0
-0
-1
-2
-1
-2
-0
-3
 
 N. Comune
 
 Luogo di lavoro
 
+4208
+Seengen
+2480
+Seewen
+3972
+Seewis im Prättigau
+883
+Seftigen
+6069 * Selkingen
+2833
+Seltisberg
+2556
+Selzach
+6035
+Sembrancher
+5019
+Sementina
 1102
 Sempach
 2336
@@ -8184,26 +8255,19 @@ Siviriez
 3823
 Soazza
 5081 * Sobrio
-3774 * Soglio
-2601
-Solothurn
-5322
-Someo
-4446
-Sommeri
-3985
-Somvix
-444
-Sonceboz-Sombeval
-5129 * Sonogno
-5224
-Sonvico
-445
-Sonvilier
 
 Zona
 1989
 
+0
+0
+0
+1
+2
+1
+2
+0
+3
 2
 0
 0
@@ -8236,21 +8300,14 @@ Zona
 0
 0
 1
-2
-5
-0
-0
-1
-0
-1
-1
-1
+
+51
 
 172.220.111.31
 
-Personale federale. O del DFF
-
 N. Comune
+
+Consiglio federale e Amministrazione federale
 
 Luogo di lavoro
 
@@ -8264,6 +8321,22 @@ Luogo di lavoro
 Zona
 1989
 
+3774 * Soglio
+2601
+Solothurn
+5322
+Someo
+4446
+Sommeri
+3985
+Somvix
+444
+Sonceboz-Sombeval
+5129 * Sonogno
+5224
+Sonvico
+445
+Sonvilier
 6639
 Soral
 5225
@@ -8321,23 +8394,16 @@ St-Cergue
 St-Cierges
 5434
 St-George
-6155
-St-Gingolph
-443
-St-Imier
-6245 * St-Jean
-5888
-St-Légier-la-Chiésaz
-6246
-St-Léonard
-5435
-St-Livres
-6247 * St-Luc
-2335
-St-Martin (FR)
-6087
-St-Martin (VS)
 
+2
+5
+0
+0
+1
+0
+1
+1
+1
 4
 7
 0
@@ -8370,16 +8436,23 @@ St-Martin (VS)
 3
 1
 0
-2
-2
-2
-3
-2
-0
-2
-1
-2
 
+6155
+St-Gingolph
+443
+St-Imier
+6245 * St-Jean
+5888
+St-Légier-la-Chiésaz
+6246
+St-Léonard
+5435
+St-Livres
+6247 * St-Luc
+2335
+St-Martin (FR)
+6087
+St-Martin (VS)
 6217
 St-Maurice
 5646
@@ -8439,23 +8512,16 @@ Steinach
 Steinen
 1374
 Steinerberg
-6070 * Steinhaus
-1708
-Steinhausen
-101
-Steinmaur
-179
-Sternenberg
-4041
-Stetten (AG)
-2919
-Stetten (SH)
-4606
-Stettfurt
-358
-Stettlen
-3504 * Stierva
 
+2
+2
+2
+3
+2
+0
+2
+1
+2
 2
 3
 0
@@ -8488,21 +8554,12 @@ Stettlen
 2
 2
 0
-2
-4
-1
-0
-0
-0
-0
-7
-2
 
-51
+52
 
 172.220.111.31
 
-Consiglio federale e Amministrazione federale
+Ordinanza sul personale federale. O del DFF
 
 N. Comune
 
@@ -8511,6 +8568,22 @@ Luogo di lavoro
 Zona
 1989
 
+N. Comune
+
+Luogo di lavoro
+
+Zona
+1989
+
+6070
+1708
+101
+179
+4041
+2919
+4606
+358
+3504
 4116
 4285
 749
@@ -8528,6 +8601,15 @@ Zona
 3744
 750
 
+Steinhaus
+Steinhausen
+Steinmaur
+Sternenberg
+Stetten (AG)
+Stetten (SH)
+Stettfurt
+Stettlen
+Stierva
 Stilli
 Strengelbach
 Studen
@@ -8545,6 +8627,15 @@ Sursee
 Susch
 Sutz-Lattrigen
 
+2
+4
+1
+0
+0
+0
+0
+7
+2
 0
 2
 4
@@ -8577,15 +8668,6 @@ Tegerfelden
 Tegna
 Tenero-Contra
 Tenna
-Tenniken
-Tentlingen
-Termen
-Tesserete
-Teufen (AR)
-Teufenthal (AG)
-Thal
-Thalheim (AG)
-Thalheim an der Thur
 
 1
 1
@@ -8602,31 +8684,7 @@ Thalheim an der Thur
 1
 4
 3
-0
-0
-1
-1
-3
-0
-1
-0
-0
 
-2306
-4077
-625
-4696
-3733
-5729
-3745
-6295
-751
-713
-2862
-4320
-5130
-5131
-3652
 2863
 2307
 6010
@@ -8636,105 +8694,90 @@ Thalheim an der Thur
 3237
 4117
 39
-
-52
-
-*
-
-*
-*
-*
-
-*
-
-*
-
-N. Comune
-
-Luogo di lavoro
-
 141
-Thalwil
 2920
-Thayngen
 2816
-Therwil
 6460
-Thielle-Wavre
 941
-Thierachern
 5689
-Thierrens
 6640
-Thônex
 989
-Thörigen
 942
-Thun
 4612
-Thundorf
 342
-Thunstetten
 2864
-Thürnen
 3668
-Thusis
-3541 * Tinizon
+3541
 2894
-Titterten
 4773
-Tobel
 884
-Toffen
 5649
-Tolochenaz
 6296
-Törbel
 5227
-Torricella-Taverne
 5889
-La Tour-de-Peilz
 2154
-La Tour-de-Trême
 958
-Trachselwald
 446
-Tramelan
-3641 * Trans
+3641
 2973
-Trasadingen
 6510
-Travers
 500
-Treiten
 5730
-Trélex
 5267
-Tremona
 2226
-Treyvaux
 1104
+
+Tenniken
+Tentlingen
+Termen
+Tesserete
+Teufen (AR)
+Teufenthal (AG)
+Thal
+Thalheim (AG)
+Thalheim an der Thur
+Thalwil
+Thayngen
+Therwil
+Thielle-Wavre
+Thierachern
+Thierrens
+Thônex
+Thörigen
+Thun
+Thundorf
+Thunstetten
+Thürnen
+Thusis
+Tinizon
+Titterten
+Tobel
+Toffen
+Tolochenaz
+Törbel
+Torricella-Taverne
+La Tour-de-Peilz
+La Tour-de-Trême
+Trachselwald
+Tramelan
+Trans
+Trasadingen
+Travers
+Treiten
+Trélex
+Tremona
+Treyvaux
 Triengen
-6142 * Trient
-2500
-Trimbach
-3945
-Trimmis
-3734
-Trin
-3025
-Trogen
-6641
-Troinex
-6156
-Troistorrents
-6156 A * Troistorrents/Morgins
-908
-Trub
 
-Zona
-1989
-
+0
+0
+1
+1
+3
+0
+1
+0
+0
 7
 2
 6
@@ -8767,86 +8810,131 @@ Zona
 0
 0
 1
-4
-5
-1
-0
-2
-11
-2
-4
-1
+
+2306
+4077
+625
+4696
+3733
+5729
+3745
+6295
+751
+713
+2862
+4320
+5130
+5131
+3652
+
+*
+
+*
+
+*
+
+*
+*
+*
+
+*
+
+*
+
+*
+
+*
+
+53
 
 172.220.111.31
-
-Personale federale. O del DFF
 
 N. Comune
 
 Luogo di lavoro
+
+Consiglio federale e Amministrazione federale
 
 Zona
 1989
 
-N. Comune
-
-Luogo di lavoro
-
+6142 * Trient
+4
+2500
+Trimbach
+5
+3945
+Trimmis
+1
+3734
+Trin
+0
+3025
+Trogen
+2
+6641
+Troinex
+11
+6156
+Troistorrents
+2
+6156 A * Troistorrents/Morgins
+4
+908
+Trub
+1
 909
 Trubschachen
+0
 40
 Trüllikon
+0
 3987
 Trun
+0
 41
 Truttikon
+0
 3669 * Tschappina
+2
 3915 * Tschiertschen
+2
 3845 * Tschierv
+4
 3753 * Tschlin
+4
 3753 A * Tschlin-Martina/Strada
+3
 501
 Tschugg
+0
 3218
 Tübach
+0
 1347
 Tuggen
+0
 3986
 Tujetsch
+2
+3
 3986 A * Tujetsch/Rueras
-3986 B * Tujetsch/Tscharmut-Selva
+3986 B * Tujetsch/Tscharmut-Selva 3
 228
 Turbenthal
+0
 4042
 Turgi
+4
 6114
 Turtmann
+0
 752
 Tüscherz-Alfermée
+4
 753
 Twann
-
-0
-0
-0
-0
-2
-2
-4
-4
-3
-0
-0
-0
-2
-3
-3
-0
-4
-0
-4
 5
-
 1067
 2308
 943
@@ -8858,15 +8946,20 @@ Twann
 4078
 1144
 1145
-248
-6071
-4118
-1709
-6201
-4119
-3219
-4043
-249
+
+54
+
+Udligenswil
+Ueberstorf
+Uebeschi
+Ueken
+Uerkheim
+Uesslingen
+Uetendorf
+Uetikon am See
+Uezwil
+Uffikon
+Ufhusen
 
 1
 0
@@ -8879,16 +8972,20 @@ Twann
 0
 0
 0
-7
-2
-2
-2
-2
-0
-0
-2
-6
 
+N. Comune
+
+Luogo di lavoro
+
+248
+6071
+4118
+1709
+6201
+4119
+3219
+4043
+249
 4013
 1375
 4146
@@ -8912,6 +9009,15 @@ Twann
 3339
 3408
 
+Uitikon
+Ulrichen
+Umiken
+Unterägeri
+Unterbäch
+Unterbözberg
+Untereggen
+Unterehrendingen
+Unterengstringen
 Unterentfelden
 Unteriberg
 Unterkulm
@@ -8935,6 +9041,15 @@ Utzenstorf
 Uznach
 Uzwil
 
+7
+2
+2
+2
+2
+0
+0
+2
+6
 5
 1
 0
@@ -8967,15 +9082,6 @@ Valcolla
 Valeyres-sous-Montagny
 Valeyres-sous-Rances
 Vallorbe
-Vals
-Vandoeuvres
-Varen
-Le Vaud
-Vauffelin
-Vaulion
-Vaulruz
-Vaz/Obervaz
-Vaz/Lenzerheide/Lai
 
 4
 1
@@ -8986,38 +9092,6 @@ Vaz/Lenzerheide/Lai
 0
 0
 2
-2
-9
-0
-0
-1
-0
-0
-2
-4
-
-*
-
-Udligenswil
-Ueberstorf
-Uebeschi
-Ueken
-Uerkheim
-Uesslingen
-Uetendorf
-Uetikon am See
-Uezwil
-Uffikon
-Ufhusen
-Uitikon
-Ulrichen
-Umiken
-Unterägeri
-Unterbäch
-Unterbözberg
-Untereggen
-Unterehrendingen
-Unterengstringen
 
 5268
 5228
@@ -9028,33 +9102,22 @@ Unterengstringen
 5933
 5763
 5764
-3603
-6642
-6116
-5731
-447
-5765
-2155
-3506
-3506
+
+*
 
 *
 
 *
 *
-
-A
 
 Zona
 1989
-
-53
 
 172.220.111.31
 
-N. Comune
+Ordinanza sul personale federale. O del DFF
 
-Consiglio federale e Amministrazione federale
+N. Comune
 
 Luogo di lavoro
 
@@ -9065,6 +9128,23 @@ N. Comune
 
 Luogo di lavoro
 
+3603
+Vals
+6642
+Vandoeuvres
+6116
+Varen
+5731
+Le Vaud
+447
+Vauffelin
+5765
+Vaulion
+2155
+Vaulruz
+3506
+Vaz/Obervaz
+3506 A Vaz/Lenzerheide/Lai
 3506 B Vaz/Valbella/Vaz
 359
 Vechigen
@@ -9124,25 +9204,16 @@ Villa (GR)
 Villa Luganese
 2279
 Villarepos
-2109
-Villarimboud
-5570
-Villars-Burquin
-5537
-Villars-le-Terroir
-5651
-Villars-Ste-Croix
-2228
-Villars-sur-Glâne
-5538
-Villars-Tiercelin
-2111
-Villaz-St-Pierre
-5414
-Villeneuve (VD)
-448
-Villeret
 
+2
+9
+0
+0
+1
+0
+0
+2
+4
 4
 6
 0
@@ -9175,16 +9246,16 @@ Villeret
 2
 1
 0
-0
-0
-1
-1
-5
-1
-0
-3
-1
 
+2109
+5570
+5537
+5651
+2228
+5538
+2111
+5414
+448
 5612
 4121
 4080
@@ -9213,6 +9284,15 @@ Villeret
 5803
 5654
 
+Villarimboud
+Villars-Burquin
+Villars-le-Terroir
+Villars-Ste-Croix
+Villars-sur-Glâne
+Villars-Tiercelin
+Villaz-St-Pierre
+Villeneuve (VD)
+Villeret
 Villette (Lavaux)
 Villigen
 Villmergen
@@ -9241,6 +9321,15 @@ Vuisternens-en-Ogoz
 Vulliens
 Vullierens
 
+0
+0
+1
+1
+5
+1
+0
+3
+1
 4
 3
 2
@@ -9273,36 +9362,30 @@ Wachseldorn
 Wädenswil
 Wagenhausen
 Wahlen
-Wahlern
-Walchwil
-Wald (AR)
-Wald (ZH)
-Waldenburg
-Wäldi
-Waldkirch
-Waldstatt
-Walenstadt
 
 1
 6
 0
 1
-3
-2
-1
-1
-0
-0
-0
-0
-1
-
-54
 
 946
 142
 4873
 651
+
+*
+
+Zona
+1989
+
+55
+
+172.220.111.31
+
+N. Comune
+
+Luogo di lavoro
+
 854
 1710
 3036
@@ -9312,20 +9395,6 @@ Walenstadt
 3444
 3007
 3298
-
-*
-
-Zona
-1989
-
-172.220.111.31
-
-Personale federale. O del DFF
-
-N. Comune
-
-Luogo di lavoro
-
 626
 4261
 69
@@ -9358,16 +9427,16 @@ Luogo di lavoro
 180
 2429
 394
-2865
-1009
-4045
-14
-121
-4081
-3238
-995
-3523
 
+Wahlern
+Walchwil
+Wald (AR)
+Wald (ZH)
+Waldenburg
+Wäldi
+Waldkirch
+Waldstatt
+Walenstadt
 Walkringen
 Wallbach
 Wallisellen
@@ -9400,17 +9469,10 @@ Weiningen (ZH)
 Weisslingen
 Welschenrohr
 Wengi
-Wenslingen
-Werthenstein
-Wettingen
-Wettswil am Albis
-Wetzikon (ZH)
-Widen
-Widnau
-Wiedlisbach
-Wiesen (GR)
 
-*
+56
+
+Consiglio federale e Amministrazione federale
 
 Zona
 1989
@@ -9419,6 +9481,15 @@ N. Comune
 
 Luogo di lavoro
 
+3
+2
+1
+1
+0
+0
+0
+0
+1
 1
 0
 9
@@ -9451,16 +9522,16 @@ Luogo di lavoro
 0
 0
 1
-0
-2
-7
-3
-5
-3
-0
-1
-2
 
+2865
+1009
+4045
+14
+121
+4081
+3238
+995
+3523
 229
 4954
 1147
@@ -9493,16 +9564,16 @@ Luogo di lavoro
 3204
 2481
 4181
-4082
-360
-4046
-1511
-3038
-4182
-2408
-1107
-1323
 
+Wenslingen
+Werthenstein
+Wettingen
+Wettswil am Albis
+Wetzikon (ZH)
+Widen
+Widnau
+Wiedlisbach
+Wiesen (GR)
 Wiesendangen
 Wigoltingen
 Wikon
@@ -9535,15 +9606,8 @@ Wislikofen
 Wittenbach
 Witterswil
 Wittnau
-Wohlen (AG)
-Wohlen bei Bern
-Wohlenschwil
-Wolfenschiessen
-Wolfhalden
-Wölflinswil
-Wolfwil
-Wolhusen
-Wollerau
+
+*
 
 A
 B
@@ -9553,6 +9617,15 @@ D
 Zona
 1989
 
+0
+2
+7
+3
+5
+3
+0
+1
+2
 3
 0
 1
@@ -9585,26 +9658,24 @@ Zona
 5
 3
 0
-4
-8
-0
-0
-0
-0
-0
-2
-2
-
-55
 
 172.220.111.31
 
-Consiglio federale e Amministrazione federale
+Ordinanza sul personale federale. O del DFF
 
 N. Comune
 
 Luogo di lavoro
 
+4082
+360
+4046
+1511
+3038
+4182
+2408
+1107
+1323
 627
 627
 755
@@ -9616,6 +9687,15 @@ Luogo di lavoro
 424
 960
 
+Wohlen (AG)
+Wohlen bei Bern
+Wohlenschwil
+Wolfenschiessen
+Wolfhalden
+Wölflinswil
+Wolfwil
+Wolhusen
+Wollerau
 Worb
 Worb-Rüfenacht
 Worben
@@ -9627,6 +9707,15 @@ Wynau
 Wynigen
 Wyssachen
 
+4
+8
+0
+0
+0
+0
+0
+2
+2
 6
 8
 2
@@ -9658,36 +9747,20 @@ Yvorne
 4183
 4263
 1150
-231
-6299
-6300
-3746
 
 Zäziwil
 Zeglingen
 Zeihen
 Zeiningen
 Zell (LU)
-Zell (ZH)
-Zeneggen
-Zermatt
-Zernez
 
 2
 0
 0
 0
 0
-2
-2
-6
-4
-
-56
 
 A
-
-*
 
 Zona
 1989
@@ -9696,6 +9769,13 @@ N. Comune
 
 Luogo di lavoro
 
+231
+Zell (ZH)
+6299 * Zeneggen
+6300
+Zermatt
+3746
+Zernez
 3746 A * Zernez-la Drossa
 4147
 Zetzwil
@@ -9747,6 +9827,10 @@ Zwingen
 Zona
 1989
 
+2
+2
+6
+4
 5
 0
 0
@@ -9773,13 +9857,15 @@ Zona
 1
 5
 
+57
+
 172.220.111.31
 
-Personale federale. O del DFF
+Consiglio federale e Amministrazione federale
 
 Seconda parte
-Indennità di residenza per centri d’esercizio o parti di esercizi trasferiti
-in un’altra località
+Indennità di residenza per centri d’esercizio o parti di esercizi trasferiti in
+un’altra località
 I centri d’esercizio o le parti di esercizi trasferiti in un’altra località per motivi geografici od organizzativi che continuano a formare un’unità organica o funzionale con
 l’esercizio principale o ai quali sono assegnate funzioni di natura regionale o interregionale sono classificati tenuto conto delle loro circostanze particolari.
 Sono centri d’esercizio o parti di esercizi nel senso sopra definito:
@@ -9803,11 +9889,11 @@ Zimmerwald, UFTRM
 5
 13
 
-57
+58
 
 172.220.111.31
 
-Consiglio federale e Amministrazione federale
+Ordinanza sul personale federale. O del DFF
 
 Terza parte
 Indennità di residenza ai sensi del numero 4 capoverso 1 lettera a
@@ -9855,13 +9941,13 @@ Supplemento ai sensi del numero 4 capoverso 1 lettera c
 Il supplemento ammonta a 1099 franchi all’anno per i figli fino ai 12 anni. Per quelli
 oltre i 12 anni esso ammonta a 1275 franchi (stato dell’indice del 2001).
 
-58
+59
 
 172.220.111.31
 
-Personale federale. O del DFF
+Consiglio federale e Amministrazione federale
 
-Allegato 297
+Allegato 2109
 (art. 51b cpv. 1)
 
 Tariffe per il rimborso dei costi per la custodia di bambini
@@ -9882,7 +9968,9 @@ domestica al mese (in franchi) costi in %
 4 600 – 5 199
 meno di 4 600
 
-97
+109
+
+60
 
 50
 55
@@ -9898,11 +9986,3 @@ meno di 4 600
 
 Introdotto dal n. II dell’O del DFF dell’8 dic. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5967).
-
-59
-
-172.220.111.31
-
-60
-
-Consiglio federale e Amministrazione federale
