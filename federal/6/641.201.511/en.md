@@ -4,8 +4,8 @@ sr: "641.201.511"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/829"
 title: "Verordnung des EFD vom 11. Dezember 2009 über elektronische Daten und Informationen (ElDI-V)"
 lang: "en"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/829/20100101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2009-829-20100101-en-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/829/20170101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2009-829-20170101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,9 +16,9 @@ provided for information purposes only and has no legal force.
 Ordinance of the FDF
 on Electronic Data and Information
 (OElDI)
-of 11 December 2009 (Status as on 1 January 2010)
+of 11 December 2009 (Status as of 1 January 2017)
 
-The Federal Department of Finance,
+The Federal Department of Finance (FDF),
 based on Article 125 of the Value Added Tax Ordinance of 27 November 20091
 (VATO),
 ordains:
@@ -46,77 +46,41 @@ b.
 the inspection of data that the taxpayer is required to make available on the
 basis of the applicable law conducted at the offices of the Federal Tax Administration (FTA).
 
-2 In this Ordinance, electronic signatures means advanced signatures which meet the
-
-following conditions in accordance with Article 2 letter b of the Federal Act of 19
-December 20032 on Electronic Signatures (Electronic Signatures Act):
-a.
-
-They are based on a certificate issued in accordance with Article 3 of the
-Electronic Signatures Act by an accredited provider of certification services
-subject to the obligations in accordance with the fifth paragraph of the
-Electronic Signatures Act and containing the following indications:
+2 In this Ordinance, electronic signatures means signatures in accordance with
+Article 2 letters c–e of the Federal Act of 18 March 20162 on Electronic Signatures
+provided they contain no restrictions that preclude their use for the purposes of this
+Ordinance.3
 
 AS 2009 6803
 1
 SR 641.201
 2
 SR 943.03
+3
+Amended by No I of the FDF Ordinance of 23 Nov. 2016, in force since 1 Jan. 2017
+(AS 2016 4615).
 
 1
 
 641.201.511
-1.
-2.
-3.
-4.
-5.
-b.
 
 Taxation
 
-the serial number,
-the name of the individual or the company who/which owns the
-signature authentication key,
-the signature authentication key,
-the period of validity,
-and the name, the state of residence and the advanced electronic
-signature of the provider through which the certificate was issued.
+3 and 4 …4
 
-The requirements for generating signature keys and signature authentication
-keys in accordance with Article 6 paragraph 1 of the Electronic Signatures
-Act, as well as the requirements of signature creation devices according to
-Article 6 paragraph 2 letters b and c of the Electronic Signatures Act are
-met.
-
-3 Provided they do not comprise any restrictions that exclude the application of this
-
-Ordinance, electronic signatures which meet the provisions of Article 14 paragraph
-2bis of the Swiss Code of Obligations3 are deemed equivalent to the electronic
-signatures in accordance with paragraph 2.
-4 The
-
-FTA may issue technical and administrative regulations for advanced
-signatures and for certificates in accordance with paragraph 2, in particular
-concerning their generation, release and usage.
 Art. 3
 
 Evidential value
 
-1 The conditions for evidential value required in Article 122 paragraph 1 VATO are
+1 If electronic data is transmitted and stored with a signature, the conditions for
 
-fulfilled when:
+evidential value are fulfilled when:5
 a.
 
 electronic signatures are used to safeguard the transmission and storage of
 data;
 
-b.
-
-the certificate issued by a provider of certification services in accordance
-with Article 2 paragraph 2 was valid at the time when the signature was
-established;
-
+b.6 the certificate was valid at the time when the signature was established;
 c.
 
 the electronic data is sufficiently checked before expiry of the storage period
@@ -126,25 +90,12 @@ case of automated processing, the electronic data is systematically verified
 after transmission has occurred, but at the latest before the data is used, and
 the result is documented;
 
-d.
-
-the public key needed to check the electronic signature is kept with the
-secured data; this also applies to certificates issued by an accredited provider
-of certification services in accordance with letter b, insofar as the certificates
-have not been published;
-
+d.7 the public key needed to check the electronic signature is kept with the
+secured data, unless the certificate has been published;
 e.
 
 on application of encryption tools, the key to decode encrypted data is
 retained;
-
-3 SR 220
-
-2
-
-Electronic Data and Information
-
-641.201.511
 
 f.
 
@@ -172,6 +123,27 @@ Data security
 
 to be processed and could be required for tax collection purposes is captured and in
 addition cannot be suppressed or altered unnoticed.
+
+4
+5
+6
+7
+
+2
+
+Repealed by No I of the FDF Ordinance of 23 Nov. 2016, with effect from 1 Jan. 2017
+(AS 2016 4615).
+Amended by No I of the FDF Ordinance of 23 Nov. 2016, in force since 1 Jan. 2017
+(AS 2016 4615).
+Amended by No I of the FDF Ordinance of 23 Nov. 2016, in force since 1 Jan. 2017
+(AS 2016 4615).
+Amended by No I of the FDF Ordinance of 23 Nov. 2016, in force since 1 Jan. 2017
+(AS 2016 4615).
+
+Electronic Data and Information. Ordinance of the FDF
+
+641.201.511
+
 2 All records of data and data processing systems which may be relevant for tax
 
 purposes and corresponding audits by the FTA must be protected against
@@ -188,7 +160,7 @@ accounting system).
 
 2 The provisions of Article 4 paragraph 1 of the Accounts Ordinance of 24 April
 
-20024 are applicable mutatis mutandis concerning the size and structure of this
+20028 are applicable mutatis mutandis concerning the size and structure of this
 procedural record.
 3 Master files and control tables must be documented.
 4 The
@@ -210,17 +182,6 @@ Reproduction
 
 and the working instructions and other organisational documents necessary for its
 comprehension, such as table settings, are readable without unreasonable delay.
-
-4
-
-SR 221.431
-
-3
-
-641.201.511
-
-Taxation
-
 2 Moreover, the taxpayer is obliged to provide all necessary documents for
 comprehension of the data and organisational documents, and if necessary furnish
 reproductions which are readable without the need for other aids.
@@ -242,6 +203,16 @@ with the taxpayer's consent.
 processed digitally in accordance with its instructions or that the stored electronic
 data be put at its disposal free of charge on a data carrier capable of automated
 processing specified by the FTA, insofar as this is necessary for the inspection.
+8
+
+SR 221.431
+
+3
+
+641.201.511
+
+Taxation
+
 3 The taxpayer must take all necessary precautions to ensure that data access by the
 
 FTA does not result in data being altered or any other damage occurring to its data
@@ -272,17 +243,11 @@ recipient is permissible for data relevant for tax collection purposes (e.g. inv
 only if the following conditions are met:
 a.
 
-4
-
 An agreement exists between the principal and the intervening third party
 which authorises the third party to pass on data. Should data be passed on in
 electronic form for invoicing or establishment of a statement of account or
 credit note issuing, there must be an explicit or implicit authorisation for
 each individual data transfer which is apparent to the recipient.
-
-Electronic Data and Information
-
-641.201.511
 
 b.
 
@@ -305,7 +270,18 @@ intervening third party.
 4 Intervening third parties are subject to the same obligation to provide information
 
 as the party required to provide information under Article 73 of the Value Added
-Tax Act of 12 June 20095 (VAT Act).
+Tax Act of 12 June 20099 (VAT Act).
+
+9
+
+4
+
+SR 641.20
+
+Electronic Data and Information. Ordinance of the FDF
+
+641.201.511
+
 5 Intervening third parties must be entered in the Swiss commercial register.
 
 Art. 10
@@ -335,22 +311,8 @@ Duration of storage
 
 The duration of storage and deletion of electronic data relevant for tax collection
 purposes is subject to the provisions of Article 70 paragraphs 2 and 3 of the VAT
-Act6 as well as Article 41 of the Customs Act of 18 March 20057.
-
-5
-6
-7
-
-SR 641.20
-SR 641.20
-SR 631.0
-
-5
-
-641.201.511
+Act10 as well as Article 41 of the Customs Act of 18 March 200511.
 Art. 12
-
-Taxation
 
 Monitoring of information technology developments
 
@@ -363,34 +325,35 @@ Art. 13
 
 Amendment of current legislation
 
-The Ordinance of the Department of Finance of 30 January 20028 on Electronic
+The Ordinance of the Department of Finance of 30 January 200212 on Electronic
 Data and Information is repealed.
-Art. 14
+Art. 1413
 
-Transitional provisions
+Transitional provision to the Amendment of 23 November 2016
 
-1 As long as taxpayers are unable to obtain certificates from recognised providers of
+Certificates retain their validity until the end of their term of validity. If this term
+exceeds three years, the certificate must be declared invalid at the end of this threeyear period.
 
-certification services in accordance with Article 2 paragraph 2 of the Electronic
-Signatures Act9, the FTA will also accept certificates issued by a provider of
-certification services which demonstrably and unequivocally fulfils the requirements
-which at a given time would enable it to be recognised by the certification authority
-as such under Article 4 of the Electronic Signatures Act.
-2 Certificates which were accepted by the FTA based on paragraph 1 retain their
+10
+11
+12
+13
 
-validity for at most one year from the point in time when certificates in accordance
-with Article 2 paragraph 2 became available from a provider of certification services
-in accordance with Article 3 of the Electronic Signatures Act.
+SR 641.20
+SR 631.0
+[AS 2002 259, 2007 4689]
+Amended by No I of the FDF Ordinance of 23 Nov. 2016, in force since 1 Jan. 2017
+(AS 2016 4615).
+
+5
+
+641.201.511
 Art. 15
+
+Taxation
 
 Commencement
 
 This Ordinance comes into force on 1 January 2010.
 
-8
-9
-
 6
-
-AS 2002 259, 2007 4689
-SR 943.03
