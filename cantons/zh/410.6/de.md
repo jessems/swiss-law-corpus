@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "410.6"
 title: "Musikschulverordnung"
 lang: "de"
-version: "2012-08-01"
-source: "https://zh.odat.ch/cc/410.6-078.html"
+version: "2017-01-01"
+source: "https://zh.odat.ch/cc/410.6-097.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22079"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -50,11 +50,11 @@ Der Staat und die Gemeinden leisten Beiträge an Musikschulen, sofern
 
 ###### § 5 Weitere Beiträge
 
-<sup>1</sup> Der Staat richtet als Entgelt für die von der Vereinigung der Musikschulen des Kantons Zürich erbrachten Dienstleistungen den gemäss § 2 staatsbeitragsberechtigten Mitgliedern der Vereinigung eine zusätzliche Pauschale aus. Diese beträgt pro Schülerin oder Schüler und Schuljahr Fr. 1.
+<sup>1</sup> Der Staat richtet als Entgelt für die von der Vereinigung der Musikschulen des Kantons Zürich erbrachten Dienstleistungen den gemäss § 2 staatsbeitragsberechtigten Mitgliedern der Vereinigung eine zusätzliche Pauschale aus. Diese beträgt pro Schülerin oder Schüler und Schuljahr Fr. 1.50.[^2]
 
 <sup>2</sup> § 3 Abs. 2 und 3 sind sinngemäss anwendbar.
 
-<sup>3</sup> Die von der Vereinigung zu erbringenden Dienstleistungen werden in einer Vereinbarung zwischen dem Volksschulamt und der Vereinigung geregelt.[^2]
+<sup>3</sup> Die von der Vereinigung zu erbringenden Dienstleistungen werden in einer Vereinbarung zwischen dem Volksschulamt und der Vereinigung geregelt.[^3]
 
 ###### § 6 Schülerzahlen
 
@@ -66,7 +66,7 @@ Der Staat und die Gemeinden leisten Beiträge an Musikschulen, sofern
 
 <sup>1</sup> Die Musikschulen reichen die Staatsbeitragsgesuche jeweils bis zum 30. September an die Vereinigung ein.
 
-<sup>2</sup> Der Anspruch auf einen Staatsbeitrag verfällt, wenn das Gesuch nicht fristgerecht eingereicht wird. Das Volksschulamt kann die Frist in begründeten Fällen erstrecken.[^2]
+<sup>2</sup> Der Anspruch auf einen Staatsbeitrag verfällt, wenn das Gesuch nicht fristgerecht eingereicht wird. Das Volksschulamt kann die Frist in begründeten Fällen erstrecken.[^3]
 
 ###### § 8 Elternbeiträge
 
@@ -87,4 +87,5 @@ Der Staat und die Gemeinden leisten Beiträge an Musikschulen, sofern
 Diese Verordnung tritt rückwirkend auf Beginn des Schuljahres 1998/99 in Kraft.
 
 [^1]: OS 54, 711.
-[^2]: Fassung gemäss RRB vom 9. Mai 2012 (OS 67, 208; ABl 2012, 1053). In Kraft seit 1. August 2012.
+[^2]: Fassung gemäss RRB vom 15. Februar 2017 (OS 72, 177; ABl 2017-02-24). In Kraft seit 1. Januar 2017.
+[^3]: Fassung gemäss RRB vom 9. Mai 2012 (OS 67, 208; ABl 2012, 1053). In Kraft seit 1. August 2012.
