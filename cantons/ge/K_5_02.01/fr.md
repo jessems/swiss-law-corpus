@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 5 02.01"
 title: "Règlement sur le contrôle des denrées alimentaires et des objets usuels"
 lang: "fr"
-version: "2011-04-14"
-source: "https://www.lexfind.ch/tolv/176849/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/176851/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31546"
 format: "pdf"
 ---
@@ -29,13 +29,14 @@ arrête :
 
 Titre I Organisation
 Art. 1 Compétences du chimiste cantonal (art. 40 LDAl et art. 1 et 2 LaLDAl)
-1 Le chimiste cantonal dirige le service de la consommation et des affaires vétérinaires, qui est rattaché au département des affaires régionales, de l'économie et de la santé (6).(5)
+1 Le chimiste cantonal dirige le service de la consommation et des affaires vétérinaires, qui est rattaché au département de l'emploi, des affaires sociales et de la santé (8).
 2 Le service contrôle les denrées alimentaires et les objets usuels dans les domaines de la fabrication, du traitement, de l’entreposage, du transport et de la distribution. Il a notamment
 les tâches et attributions suivantes :
 a) il réalise des contrôles (inspections, prélèvements d’échantillons, analyses) et prononce des contestations au sens des articles 24 et suivants de la LDAl;
 b) il ordonne des mesures au sens des articles 28 à 31 LDAl;
-c) il collabore avec la Confédération dans la mesure nécessaire à l'application de la présente législation; il reçoit des administrations concernées, en particulier du service du
-commerce et de l'office cantonal de l'inspection et des relations du travail, toute information utile relative aux commerces de denrées alimentaires et d'objets usuels;(5)
+c) il collabore avec la Confédération dans la mesure nécessaire à l'application de la présente législation; il reçoit des administrations concernées, en particulier du service de
+police du commerce et de lutte contre le travail au noir (9) et de l'office cantonal de l'inspection et des relations du travail, toute information utile relative aux commerces de
+denrées alimentaires et d'objets usuels;(5)
 d) il pourvoit à la formation et à la formation continue des personnes chargées du contrôle (art. 41 LDAl);
 e) il informe le public conformément à l’article 43 LDAl;
 f) il effectue des analyses ou des expertises à la demande de tiers, y compris de collectivités publiques.
@@ -94,8 +95,8 @@ Lorsqu’une autre peine que l’amende lui paraît devoir être prononcée, le 
 
 Titre V Dispositions finales et transitoires
 Art. 10 Clause abrogatoire
-Sont abrogés les règlements suivants :
 
+Sont abrogés les règlements suivants :
 a) règlement transitoire d’application de la loi fédérale sur les denrées alimentaires et les objets usuels, du 31 juillet 1996;
 b) règlement concernant la surexpertise des denrées alimentaires, du 21 novembre 1933;
 c) règlement concernant le commerce des articles de boulangerie, pâtisserie et articles similaires, du 10 février 1933;
@@ -104,7 +105,7 @@ e) règlement concernant le commerce de la glace, du 24 février 1940;
 f) règlement concernant la vente du lait au détail et l’autorisation d’exploiter un magasin de laiterie, du 13 mars 1935;
 g) règlement concernant la vente du beurre, du 28 septembre 1937;
 h) règlement sur le contrôle des viandes, du 6 février 1991;
-i) règlement sur vente des pains pesant moins de 500 grammes, du 26 juin 1974.
+i) règlement sur la vente des pains pesant moins de 500 grammes, du 26 juin 1974.
 Art. 11 Entrée en vigueur
 Le présent règlement entre en vigueur le 10 février 2000.
 
@@ -131,6 +132,8 @@ Entrée en vigueur
 10.12.2007
 18.05.2010
 06.04.2011
+15.05.2014
+01.01.2017
 
 14.02.2002
 03.04.2003
@@ -139,6 +142,8 @@ Entrée en vigueur
 01.01.2008
 18.05.2010
 14.04.2011
+15.05.2014
+01.01.2017
 
 Modifications :
 1. n.t. : 1/2c
@@ -148,3 +153,5 @@ Modifications :
 5. n.t. : 1/1, 1/2c; a. : 2/3
 6. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 7. n.t. : 6/1, 8/2, 9
+8. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+9. n.t. : rectification selon 7C/1, B 2 05 (1/2c)
