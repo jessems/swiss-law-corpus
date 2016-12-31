@@ -3,197 +3,459 @@ jurisdiction: "AI"
 number: "935.110"
 title: "Tourismusförderungsverordnung"
 lang: "de"
-version: "2004-10-25"
-source: "https://www.lexfind.ch/tolv/187715/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/2614/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/858"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Kanton Appenzell Innerrhoden
 
-657
+935.110
 
-1
-
-Tourismusförderungsverordnung (TFV)
-vom 13. September 19991
+Tourismusförderungsverordnung *
+(TFV)
+vom 13. September 1999 (Stand 1. Januar 2017)
 Der Grosse Rat des Kantons Appenzell I.Rh.,
-gestützt auf Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872 und
-Art 19 des Tourismusförderungsgesetzes vom 25. April 1999 (TFG),2
+gestützt auf Art 19 des Tourismusförderungsgesetzes vom 25. April 1999
+(TFG), *
 beschliesst:
-Art. 1
-Diese Verordnung regelt die Höhe der Beiträge:
-a) der Beherbergungsbetriebe und der Gastwirtschaftsbetriebe;
-b) der übrigen am Tourismus interessierten Unternehmen und Betriebe im Sinne
-von Art. 13 TFG.
+Art. 1 *
+1
 
 Grundsatz
 
-Art. 23
-Es werden pro Person und Nacht folgende Beiträge erhoben:
-a) Hotelbetriebe (Erwachsene)
-Hotelbetriebe (Jugendliche von 6-16 Jahren)
-b) Touristenlager in Ferienheimen, Herbergen, öffentlichen
-Unterkünften und Berghütten
-c) Parahotelleriebetriebe (Erwachsene)
-Parahotelleriebetriebe (Jugendliche von 6-16 Jahren)
-d) Klubhäuser, Klubhütten und andere Beherbergungsbetriebe
-e) Campingplätze
-f) andere entgeltliche Übernachtungsmöglichkeiten
-(wie z.B. Senn- und Alphütten etc.)
+Diese Verordnung regelt die Höhe der Beiträge (exkl. allfällige MWST):
 
-Fr.
-Fr.
+a)
+b)
 
-1.80
-1.—
+der Beherbergungsbetriebe und der Gastwirtschaftsbetriebe;
+der übrigen am Tourismus interessierten Unternehmen und Betriebe
+im Sinne von Art. 13 TFG.
 
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
+Art. 2 *
 
-1.10
-1.80
-1.—
-1.10
-1.10
+Höhe der Beiträge der Beherbergungsbetriebe
 
-Fr.
+Es werden pro Person (ab vollendetem 16. Altersjahr) und Nacht folgende
+Beiträge erhoben:
+1
 
-1.10
+a)
+b)
+c)
+d)
+e)
+f)
 
+Hotelbetriebe:
+Touristenlager in Ferienheimen, Herbergen, öffentlichen Unterkünften und Berghütten:
+Parahotelleriebetriebe:
+Klubhäuser, Klubhütten und andere Beherbergungsbetriebe:
+Campingplätze:
+andere entgeltliche Übernachtungsmöglichkeiten (wie
+z.B. Senn- und Alphütten etc.):
+
+Fr. 2.70
+Fr. 1.70
+Fr. 2.70
+Fr. 1.70
+Fr. 1.70
+Fr. 1.70
+
+Inhaber, Eigentümer oder Dauermieter von Parahotelleriebetrieben, Campingplätzen, Klubhäusern, Klubhütten und anderen Beherbergungsbetrieben
+entrichten nachfolgende Pauschalen. In den Pauschalen inbegriffen sind nur
+Familienangehörige, Personal und unentgeltlich beherbergte Gäste:
 2
 
-Inhaber, Eigentümer oder Dauermieter von Parahotelleriebetrieben, Campingplätzen, Klubhäusern, Klubhütten und anderen Beherbergungsbetrieben, die in Appenzell I.Rh. keinen gesetzlich regulierten Wohnsitz aufweisen, entrichten nachfolgende
-Pauschalen. In den Pauschalen inbegriffen sind nur Familienangehörige, Personal
-und unentgeltlich beherbergte Gäste.
-–
+a)
 
-–
+Ferienhaus, Ferienwohnung:
+1.
+Grundtaxe bis und mit 5 Betten:
 
-Ferienhaus, Ferienwohnung
-– Grundtaxe bis und mit 5 Betten
-– Zuschlag für jedes weitere Bett
-Ferienhütten
+Fr. 160.-1
 
-1 Mit Revision vom 25. Oktober 2004.
-2 Titel und Ingress abgeändert durch GrRB vom 25. Oktober 2004.
-3 Aufgehoben (Abs. 3) durch GrRB vom 25. Oktober 2004.
+* vgl. Änderungstabelle am Schluss des Erlasses
 
-Fr. 160.—
-Fr. 25.—
-Fr. 90.—
+935.110
 
-Höhe der Beiträge der Beherbergungs-betriebe
+b)
+c)
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Kanton Appenzell Innerrhoden
 
-657
-
-–
-
-2
-
+2.
+Zuschlag für jedes weitere Bett:
+Ferien- sowie Senn- und Alphütten
 Abgestellte Wohnwagen, Zelte usw. auf öffentlichen
 oder privaten Campingplätzen
 
-Fr. 120.—
+Art. 3 *
 
-Art. 31
+Fr. 25.-Fr. 90.-Fr. 120.--
+
 Höhe der Beiträge der Gastwirtschaftsbetriebe
 
-Für die Gastwirtschaftsbetriebe werden Beiträge nach Anzahl Sitzplätzen (getrennt
-nach Restaurantsitzplätzen und Saal-/Gartensitzplätzen) erhoben:
-a) Restaurantsitzplätze
-Fr. 4.—
-b) Saal-/Gartensitzplätze
-Fr. 3.—.
-Art. 42
-
-Beiträge der Unternehmen und
-Betriebe
-
+Für die Gastwirtschaftsbetriebe werden Beiträge nach Anzahl Sitzplätzen
+(getrennt nach Restaurantsitzplätzen und Saal-/Gartensitzplätzen) erhoben:
 1
 
-Die Höhe der Beiträge der Unternehmen und Betriebe im Sinne von Art. 13 TFG
-richtet sich nach dem Nutzen aus dem Tourismus.
+a)
+b)
+Art. 4
+
+Restaurantsitzplätze:
+Saal- / Gartensitzplätze:
+
+Fr. 4.-Fr. 3.--
+
+Beiträge der Unternehmen und Betriebe *
+
+Die Höhe der Beiträge der Unternehmen und Betriebe im Sinne von Art. 13
+TFG richtet sich nach dem Nutzen aus dem Tourismus.
+1
+
 2
 
 Für die Beurteilung des Nutzens gelten folgende Kriterien:
-a) der Anteil der tourismusrelevanten Produkte und Dienstleistungen am Gesamtsortiment und Umsatz (doppelt gewichtet);
-b) die Anzahl der tourismusrelevanten Arbeitsplätze (einfach gewichtet);
-c) die Tourismusrelevanz des Standorts (einfach gewichtet).
+
+a)
+b)
+c)
+
+der Anteil der tourismusrelevanten Produkte und Dienstleistungen am
+Gesamtsortiment und Umsatz (doppelt gewichtet);
+die Anzahl der tourismusrelevanten Arbeitsplätze (einfach gewichtet);
+die Tourismusrelevanz des Standorts (einfach gewichtet).
+
 3
 
 Der Bestimmung der Beitragshöhe dient die Tabelle im Anhang.
 
 4
 
-Der Mindestbeitrag beträgt Fr. 100.—, der Maximalbeitrag Fr. 1'000. —.
+Der Mindestbeitrag beträgt Fr. 100.--, der Maximalbeitrag Fr. 1'000. --.
 
+Als Unternehmen und Betriebe im Sinne von Art. 13 TFG gelten insbesondere: Ärzte, Ausflugsbahnen, Apotheken, Architekturbüros, Banken, Bauhaupt- und Nebengewerbe, Coiffeur- und Kosmetikgeschäfte, Detailhandel,
+Drogerien, Druckereien, Fahrrad- und Motorradhandel, Galerien, Garagen,
+Ingenieurbüros, Möbel- und Kunsthandwerk, Rechtsanwälte, Transportgewerbe, Treuhandbüros, Versicherungsgewerbe, Werbe- und Grafikateliers,
+Zulieferbetriebe des Gastgewerbes etc. *
 5
 
-Als Unternehmen und Betriebe im Sinne von Art. 13 TFG gelten insbesondere:
-Ärzte, Ausflugsbahnen, Apotheken, Architekturbüros, Banken, Bauhaupt- und Nebengewerbe, Coiffeur- und Kosmetikgeschäfte, Detailhandel, Drogerien, Druckereien, Fahrrad- und Motorradhandel, Galerien, Garagen, Ingenieurbüros, Möbel- und
-Kunsthandwerk, Rechtsanwälte, Transportgewerbe, Treuhandbüros, Versicherungsgewerbe, Werbe- und Grafikateliers, Zulieferbetriebe des Gastgewerbes etc.
-
 Art. 5
+
 Freiwillige Beiträge
 
-Öffentliche Institutionen, Beherbergungs- und Gastwirtschaftsbetriebe, Unternehmen
-und Private können freiwillige Beiträge leisten.
-
-Befreiung von
-der Beitragspflicht
-
+Öffentliche Institutionen, Beherbergungs- und Gastwirtschaftsbetriebe, Unternehmen und Private können freiwillige Beiträge leisten.
 1
 
-Art. 6
-In Sonderfällen entscheidet auf Gesuch hin die Standeskommission über eine teilweise oder gänzliche Beitragsbefreiung.
 2
 
-Von der Beitragsleistung nach Art. 12 Abs. 1 TFG sind befreit:
+Kanton Appenzell Innerrhoden
+Art. 6
 
-1 Abgeändert durch GrRB vom 25. Oktober 2004.
-2 Abgeändert (Marginalie und Abs. 5) durch GrRB vom 25. Oktober 2004.
+935.110
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
-3
+Befreiung von der Beitragspflicht
 
-657
+In Sonderfällen entscheidet auf Gesuch hin die Standeskommission über
+eine teilweise oder gänzliche Beitragsbefreiung.
+1
 
-a) Inhaber, Eigentümer oder Dauermieter von Parahotelleriebetrieben, Campingplätzen, Klubhäusern, Klubhütten und anderen Beherbergungsbetrieben, mit gesetzlichem Wohnsitz in Appenzell I.Rh. (nur für Eigennutzung, Drittvermietung
-ist abgabepflichtig);
-b) Kinder unter 16 Jahren mit Ausnahmen gemäss Art. 2 Abs. 1 lit. a und c dieser
-Verordnung;
-c) Angehörige der Armee und des Zivilschutzes, die sich im Dienst befinden;
-d) Schulen bei Schulausflügen in Begleitung von Lehrkräften.
-Art. 71
+2
+
+Von der Beitragsleistung nach Art. 12 Abs. 1 TFG sind befreit: *
+
+a)
+b)
+c)
+
+Kinder unter 16 Jahren;
+Angehörige der Armee und des Zivilschutzes, die sich im Dienst befinden;
+Schulen bei Schulausflügen in Begleitung von Lehrkräften.
+
+Art. 7 *
+
+…
+
 Art. 8
-Diese Verordnung tritt nach Annahme durch den Grossen Rat zusammen mit dem
-Gesetz über die Förderung des Tourismus vom 25. April 1999 am 1. Januar 2000 in
-Kraft.
-
-1 Aufgehoben durch GrRB vom 25. Oktober 2004.
 
 Inkrafttreten
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Diese Verordnung tritt nach Annahme durch den Grossen Rat zusammen
+mit dem Gesetz über die Förderung des Tourismus vom 25. April 1999 am
+1. Januar 2000 in Kraft.
+1
 
-657
+3
+
+935.110
+
+Kanton Appenzell Innerrhoden
+
+Änderungstabelle – Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+13.09.1999
+
+01.01.2000
+
+Erlass
+
+Erstfassung
+
+-
+
+25.10.2004
+
+25.10.2004
+
+Erlasstitel
+
+geändert
+
+-
+
+25.10.2004
+
+25.10.2004
+
+Ingress
+
+geändert
+
+-
+
+25.10.2004
+
+25.10.2004
+
+Art. 2
+
+geändert
+
+-
+
+25.10.2004
+
+25.10.2004
+
+Art. 3
+
+geändert
+
+-
+
+25.10.2004
+
+25.10.2004
+
+Art. 4
+
+Titel geändert
+
+-
+
+25.10.2004
+
+25.10.2004
+
+Art. 4 Abs. 5
+
+geändert
+
+-
+
+25.10.2004
+
+25.10.2004
+
+Art. 7
+
+aufgehoben
+
+-
+
+20.06.2016
+
+01.01.2017
+
+Art. 1
+
+geändert
+
+-
+
+20.06.2016
+
+01.01.2017
+
+Art. 2
+
+geändert
+
+-
+
+20.06.2017
+
+01.01.2017
+
+Art. 6 Abs. 2
+
+geändert
+
+-
 
 4
 
-Anhang
-(Art. 4 TFV)
+935.110
 
-Bemessung des Nutzens aus dem Tourismus für Unternehmen und Betriebe im
+Kanton Appenzell Innerrhoden
+
+Änderungstabelle – Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
+Erlass
+
+13.09.1999
+
+01.01.2000
+
+Erstfassung
+
+-
+
+Erlasstitel
+
+25.10.2004
+
+25.10.2004
+
+geändert
+
+-
+
+Ingress
+
+25.10.2004
+
+25.10.2004
+
+geändert
+
+-
+
+Art. 1
+
+20.06.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 2
+
+25.10.2004
+
+25.10.2004
+
+geändert
+
+-
+
+Art. 2
+
+20.06.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 3
+
+25.10.2004
+
+25.10.2004
+
+geändert
+
+-
+
+Art. 4
+
+25.10.2004
+
+25.10.2004
+
+Titel geändert
+
+-
+
+Art. 4 Abs. 5
+
+25.10.2004
+
+25.10.2004
+
+geändert
+
+-
+
+Art. 6 Abs. 2
+
+20.06.2017
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 7
+
+25.10.2004
+
+25.10.2004
+
+aufgehoben
+
+-
+
+5
+
+935.110-A1
+
+Kanton Appenzell Innerrhoden
+
+Anhang 1: Bemessung des Nutzens aus dem
+Tourismus für Unternehmen und Betriebe im
 Sinne von Art. 13 TFG
+(Stand 1. Januar 2000)
 
-Anteil der tourismusrelevanten Produkte und Dienstleistungen am Gesamtsortiment und Umsatz
-
+Anteil der tourismusrelevanten Produkte und Dienstleistungen am
+Gesamt-sortiment und Umsatz
 bis 1/3
 2
 
@@ -230,9 +492,9 @@ bis 3
 
 5
 
-über 7
 6
 
+über 7
 7
 
 8
@@ -265,4 +527,8 @@ günstig
 
 10
 
-Die zutreffenden Werte sind anzukreuzen. Die Summe dieser Werte ergibt eine Gesamtpunktzahl. Der zu leistende Beitrag beträgt Fr. 25.— mal die Anzahl Punkte.
+Die zutreffenden Werte sind anzukreuzen. Die Summe dieser Werte ergibt
+eine Gesamtpunktzahl. Der zu leistende Beitrag beträgt Fr. 25.-- mal die
+Anzahl Punkte.
+
+1
