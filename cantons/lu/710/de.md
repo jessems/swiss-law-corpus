@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "710"
 title: "Natur- und Landschaftsschutzverordnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/710/versions/2927/show_as_json"
+version: "2017-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/710/versions/2939/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11534"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Natur- und Landschaftsschutzverordnung \*
 
 (NLV)
 
-vom 04.06.1991 (Stand 01.01.2014)
+vom 04.06.1991 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -204,6 +204,8 @@ K 1991 1409 | G 1991 137
 | § 12 | 06.12.2013 | 01.01.2014 | geändert | G 2013 643 |
 | Titel 3.3 | 30.11.2007 | 01.01.2008 | aufgehoben | G 2007 412 |
 | § 13 | 06.12.2013 | 01.01.2014 | geändert | G 2013 643 |
+| § 13 Abs. 1, a., 1. | 06.12.2016 | 01.01.2017 | geändert | G 2016-61 |
+| § 13 Abs. 1, a., 2. | 06.12.2016 | 01.01.2017 | geändert | G 2016-61 |
 | § 14 | 30.11.2007 | 01.01.2008 | aufgehoben | G 2007 412 |
 | § 17 | 18.12.2009 | 01.01.2010 | geändert | G 2009 470 |
 | Titel 4 | 30.11.2007 | 01.01.2008 | aufgehoben | G 2007 412 |
@@ -245,6 +247,8 @@ K 1991 1409 | G 1991 137
 | 06.12.2013 | 01.01.2014 | § 11a | eingefügt | G 2013 643 |
 | 06.12.2013 | 01.01.2014 | § 12 | geändert | G 2013 643 |
 | 06.12.2013 | 01.01.2014 | § 13 | geändert | G 2013 643 |
+| 06.12.2016 | 01.01.2017 | § 13 Abs. 1, a., 1. | geändert | G 2016-61 |
+| 06.12.2016 | 01.01.2017 | § 13 Abs. 1, a., 2. | geändert | G 2016-61 |
 
 [^1]: SRL Nr. 709a
 [^2]: SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
