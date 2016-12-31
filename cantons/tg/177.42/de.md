@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "177.42"
 title: "Reglement der Pensionskasse Thurgau"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/89883/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/89889/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18123"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 177.42
 
 Reglement der Pensionskasse Thurgau (R PKTG)
-vom 20. Juni 2005 (Stand 1. Januar 2016)
+vom 20. Juni 2005 (Stand 1. Januar 2017)
 
 1. Einleitung
 § 1
@@ -216,29 +216,28 @@ Risiko
 23 – 32
 1,21 %
 0,11 %
-0,00 % *
+0,79 % *
 7,45 % *
-8,77 % *
+9,56 % *
 33 – 52
 1,21 %
 0,11 %
-0,00 % *
+0,79 % *
 8,45 % *
-9,77 % *
+10,56 % *
 53 – 63 *
 1,21 %
 0,11 %
-0,00 % *
+0,79 % *
 9,45 % *
-10,77 % *
+11,56 % *
 64 – 68 *
 1,21 %
 0,11 %
-0,00 % *
+0,79 % *
 9,00 % *
-10,32 % *
-2
-Angehörige des Polizeikorps erbringen ihre Beiträge auf der Summe der beitragspflichtigen Besoldung wie folgt: *
+11,11 % *
+2 Angehörige des Polizeikorps erbringen ihre Beiträge auf der Summe der beitragspflichtigen Besoldung wie folgt: *
 Alter2)
 Beiträge
 Verwaltung Sanierung Sparen
@@ -247,33 +246,33 @@ Risiko
 20 – 32 *
 1,21 %
 0,11 %
-0,00 % *
+0,79 % *
 7,85 % *
-9,17 % *
+9,96 % *
 33 – 42 *
 1,21 %
 0,11 %
-0,00 %
+0,79 % *
 8,50 %
-9,82 %
+10,61 % *
 43 – 52
 1,21 %
 0,11 %
-0,00 % *
+0,79 % *
 9,60 % *
-10,92 % *
+11,71 % *
 53 – 60 *
 1,21 %
 0,11 %
-0,00 % *
+0,79 % *
 10,35 % *
-11,67 % *
+12,46 % *
 61 – 62 *
 1,21 %
 0,11 %
-0,00 %
+0,79 % *
 9,50 %
-10,82 %
+11,61 % *
 3 … *
 4 Weiterversicherte haben zusätzlich die Arbeitgeberbeiträge aufzubringen.
 5 Die Risikobeiträge dienen der Finanzierung der Schadenfälle bei Tod und Invalidi tät, der Zusatzrente, des Beitrages an den Sicherheitsfonds und von versicherungs technischen Massnahmen. *
@@ -339,9 +338,9 @@ Risiko
 23 – 68
 1,54 %
 0,14 %
-0,00 % *
+1,00 % *
 11,20 % *
-12,88 % *
+13,88 % *
 2ter Die Arbeitgeber erbringen für die Versicherten des Polizeikorps ihre Beiträge
 kollektiv auf der Summe der beitragspflichtigen Besoldung wie folgt: *
 Alter2)
@@ -352,9 +351,9 @@ Risiko
 20 – 62
 1,54 %
 0,14 %
-0,00 % *
+1,00 % *
 11,66 % *
-13,34 % *
+14,34 % *
 3 … *
 4 Die Absätze 5 bis 7 von § 16 gelten sinngemäss. *
 § 21 *
@@ -1649,27 +1648,28 @@ Element
 § 16 Abs. 1, Tabelle, "23 – 32" /
 "Sanierung"
 § 16 Abs. 1, Tabelle, "23 – 32" /
+"Sanierung"
+§ 16 Abs. 1, Tabelle, "23 – 32" /
 "Sparen"
+§ 16 Abs. 1, Tabelle, "23 – 32" /
+"Total"
 § 16 Abs. 1, Tabelle, "23 – 32" /
 "Total"
 § 16 Abs. 1, Tabelle, "33 – 52" /
 "Sanierung"
 § 16 Abs. 1, Tabelle, "33 – 52" /
+"Sanierung"
+§ 16 Abs. 1, Tabelle, "33 – 52" /
 "Sparen"
+§ 16 Abs. 1, Tabelle, "33 – 52" /
+"Total"
 § 16 Abs. 1, Tabelle, "33 – 52" /
 "Total"
 § 16 Abs. 1, Tabelle, "53 – 63"
 § 16 Abs. 1, Tabelle, "53 – 63" /
 "Sanierung"
 § 16 Abs. 1, Tabelle, "53 – 63" /
-"Sparen"
-§ 16 Abs. 1, Tabelle, "53 – 63" /
-"Total"
-§ 16 Abs. 1, Tabelle, "64 – 68"
-§ 16 Abs. 1, Tabelle, "64 – 68" /
 "Sanierung"
-§ 16 Abs. 1, Tabelle, "64 – 68" /
-"Sparen"
 
 28
 
@@ -1715,6 +1715,14 @@ geändert
 7/2014
 39/2015
 
+30.11.2016
+
+01.01.2017
+
+geändert
+
+50/2016
+
 10.06.2015
 
 01.01.2016
@@ -1731,6 +1739,30 @@ geändert
 
 39/2015
 
+30.11.2016
+
+01.01.2017
+
+geändert
+
+50/2016
+
+10.06.2015
+
+01.01.2016
+
+geändert
+
+39/2015
+
+30.11.2016
+
+01.01.2017
+
+geändert
+
+50/2016
+
 10.06.2015
 
 01.01.2016
@@ -1747,13 +1779,13 @@ geändert
 
 39/2015
 
-10.06.2015
+30.11.2016
 
-01.01.2016
+01.01.2017
 
 geändert
 
-39/2015
+50/2016
 
 10.06.2015
 
@@ -1771,83 +1803,50 @@ geändert
 
 39/2015
 
-10.06.2015
+30.11.2016
 
-01.01.2016
-
-geändert
-
-39/2015
-
-10.06.2015
-
-01.01.2016
+01.01.2017
 
 geändert
 
-39/2015
-
-10.06.2015
-
-01.01.2016
-
-umbenannt
-
-39/2015
-
-10.06.2015
-
-01.01.2016
-
-geändert
-
-39/2015
-
-10.06.2015
-
-01.01.2016
-
-geändert
-
-39/2015
+50/2016
 
 177.42
 
 Reglement Pensionskasse Thurgau (R PKTG)
 
 Element
+§ 16 Abs. 1, Tabelle, "53 – 63" /
+"Sparen"
+§ 16 Abs. 1, Tabelle, "53 – 63" /
+"Total"
+§ 16 Abs. 1, Tabelle, "53 – 63" /
+"Total"
+§ 16 Abs. 1, Tabelle, "64 – 68"
+§ 16 Abs. 1, Tabelle, "64 – 68" /
+"Sanierung"
+§ 16 Abs. 1, Tabelle, "64 – 68" /
+"Sanierung"
+§ 16 Abs. 1, Tabelle, "64 – 68" /
+"Sparen"
 § 16 Abs. 1, Tabelle, "64 – 68" /
 "Total"
-§ 16 Abs. 2
+§ 16 Abs. 1, Tabelle, "64 – 68" /
+"Total"
 § 16 Abs. 2
 § 16 Abs. 2
 § 16 Abs. 2, Tabelle, "20 – 32"
 § 16 Abs. 2, Tabelle, "20 – 32" /
 "Sanierung"
 § 16 Abs. 2, Tabelle, "20 – 32" /
+"Sanierung"
+§ 16 Abs. 2, Tabelle, "20 – 32" /
 "Sparen"
 § 16 Abs. 2, Tabelle, "20 – 32" /
 "Total"
+§ 16 Abs. 2, Tabelle, "20 – 32" /
+"Total"
 § 16 Abs. 2, Tabelle, "33 – 42"
-§ 16 Abs. 2, Tabelle, "43 – 52" /
-"Sanierung"
-§ 16 Abs. 2, Tabelle, "43 – 52" /
-"Sparen"
-§ 16 Abs. 2, Tabelle, "43 – 52" /
-"Total"
-§ 16 Abs. 2, Tabelle, "53 – 60"
-§ 16 Abs. 2, Tabelle, "53 – 60" /
-"Sanierung"
-§ 16 Abs. 2, Tabelle, "53 – 60" /
-"Sparen"
-§ 16 Abs. 2, Tabelle, "53 – 60" /
-"Total"
-§ 16 Abs. 2, Tabelle, "61 – 62"
-§ 16 Abs. 3
-§ 16 Abs. 5
-§ 16 Abs. 5
-§ 16 Abs. 6
-§ 16 Abs. 6
 
 Beschluss
 10.06.2015
@@ -1861,26 +1860,6 @@ geändert
 Amtsblatt
 39/2015
 
-07.10.2011
-22.01.2014
-10.06.2015
-10.06.2015
-
-01.01.2012
-23.01.2014
-01.01.2016
-01.01.2016
-
-geändert
-geändert
-geändert
-umbenannt
-
-43/2011
-7/2014
-39/2015
-39/2015
-
 10.06.2015
 
 01.01.2016
@@ -1889,53 +1868,13 @@ geändert
 
 39/2015
 
-10.06.2015
+30.11.2016
 
-01.01.2016
-
-geändert
-
-39/2015
-
-10.06.2015
-
-01.01.2016
+01.01.2017
 
 geändert
 
-39/2015
-
-10.06.2015
-
-01.01.2016
-
-eingefügt
-
-39/2015
-
-10.06.2015
-
-01.01.2016
-
-geändert
-
-39/2015
-
-10.06.2015
-
-01.01.2016
-
-geändert
-
-39/2015
-
-10.06.2015
-
-01.01.2016
-
-geändert
-
-39/2015
+50/2016
 
 10.06.2015
 
@@ -1953,6 +1892,14 @@ geändert
 
 39/2015
 
+30.11.2016
+
+01.01.2017
+
+geändert
+
+50/2016
+
 10.06.2015
 
 01.01.2016
@@ -1968,6 +1915,70 @@ geändert
 geändert
 
 39/2015
+
+30.11.2016
+
+01.01.2017
+
+geändert
+
+50/2016
+
+07.10.2011
+22.01.2014
+10.06.2015
+
+01.01.2012
+23.01.2014
+01.01.2016
+
+geändert
+geändert
+umbenannt
+
+43/2011
+7/2014
+39/2015
+
+10.06.2015
+
+01.01.2016
+
+geändert
+
+39/2015
+
+30.11.2016
+
+01.01.2017
+
+geändert
+
+50/2016
+
+10.06.2015
+
+01.01.2016
+
+geändert
+
+39/2015
+
+10.06.2015
+
+01.01.2016
+
+geändert
+
+39/2015
+
+30.11.2016
+
+01.01.2017
+
+geändert
+
+50/2016
 
 10.06.2015
 
@@ -1976,35 +1987,196 @@ geändert
 eingefügt
 
 39/2015
-
-22.01.2014
-07.10.2011
-22.01.2014
-07.10.2011
-22.01.2014
-
-23.01.2014
-01.01.2012
-23.01.2014
-01.01.2012
-23.01.2014
-
-aufgehoben
-geändert
-geändert
-eingefügt
-geändert
-
-7/2014
-43/2011
-7/2014
-43/2011
-7/2014
 
 29
 
 177.42
 Element
+§ 16 Abs. 2, Tabelle, "33 – 42" /
+"Sanierung"
+§ 16 Abs. 2, Tabelle, "33 – 42" /
+"Total"
+§ 16 Abs. 2, Tabelle, "43 – 52" /
+"Sanierung"
+§ 16 Abs. 2, Tabelle, "43 – 52" /
+"Sanierung"
+§ 16 Abs. 2, Tabelle, "43 – 52" /
+"Sparen"
+§ 16 Abs. 2, Tabelle, "43 – 52" /
+"Total"
+§ 16 Abs. 2, Tabelle, "43 – 52" /
+"Total"
+§ 16 Abs. 2, Tabelle, "53 – 60"
+§ 16 Abs. 2, Tabelle, "53 – 60" /
+"Sanierung"
+§ 16 Abs. 2, Tabelle, "53 – 60" /
+"Sanierung"
+§ 16 Abs. 2, Tabelle, "53 – 60" /
+"Sparen"
+§ 16 Abs. 2, Tabelle, "53 – 60" /
+"Total"
+§ 16 Abs. 2, Tabelle, "53 – 60" /
+"Total"
+§ 16 Abs. 2, Tabelle, "61 – 62"
+§ 16 Abs. 2, Tabelle, "61 – 62" /
+"Sanierung"
+§ 16 Abs. 2, Tabelle, "61 – 62" /
+"Total"
+§ 16 Abs. 3
+
+30
+
+Reglement Pensionskasse Thurgau (R PKTG)
+
+Beschluss
+30.11.2016
+
+Inkrafttreten
+01.01.2017
+
+Änderung
+geändert
+
+Amtsblatt
+50/2016
+
+30.11.2016
+
+01.01.2017
+
+geändert
+
+50/2016
+
+10.06.2015
+
+01.01.2016
+
+geändert
+
+39/2015
+
+30.11.2016
+
+01.01.2017
+
+geändert
+
+50/2016
+
+10.06.2015
+
+01.01.2016
+
+geändert
+
+39/2015
+
+10.06.2015
+
+01.01.2016
+
+geändert
+
+39/2015
+
+30.11.2016
+
+01.01.2017
+
+geändert
+
+50/2016
+
+10.06.2015
+
+01.01.2016
+
+umbenannt
+
+39/2015
+
+10.06.2015
+
+01.01.2016
+
+geändert
+
+39/2015
+
+30.11.2016
+
+01.01.2017
+
+geändert
+
+50/2016
+
+10.06.2015
+
+01.01.2016
+
+geändert
+
+39/2015
+
+10.06.2015
+
+01.01.2016
+
+geändert
+
+39/2015
+
+30.11.2016
+
+01.01.2017
+
+geändert
+
+50/2016
+
+10.06.2015
+
+01.01.2016
+
+eingefügt
+
+39/2015
+
+30.11.2016
+
+01.01.2017
+
+geändert
+
+50/2016
+
+30.11.2016
+
+01.01.2017
+
+geändert
+
+50/2016
+
+22.01.2014
+
+23.01.2014
+
+aufgehoben
+
+7/2014
+
+177.42
+
+Reglement Pensionskasse Thurgau (R PKTG)
+
+Element
+§ 16 Abs. 5
+§ 16 Abs. 5
+§ 16 Abs. 6
+§ 16 Abs. 6
 § 16 Abs. 7
 § 18 Abs. 3
 § 18 Abs. 4
@@ -2017,7 +2189,13 @@ Tabelle, "23 –
 68" / "Sanierung"
 § 20 Abs. 2bis,
 Tabelle, "23 –
+68" / "Sanierung"
+§ 20 Abs. 2bis,
+Tabelle, "23 –
 68" / "Sparen"
+§ 20 Abs. 2bis,
+Tabelle, "23 –
+68" / "Total"
 § 20 Abs. 2bis,
 Tabelle, "23 –
 68" / "Total"
@@ -2027,10 +2205,153 @@ Tabelle, "20 –
 62" / "Sanierung"
 § 20 Abs. 2ter,
 Tabelle, "20 –
+62" / "Sanierung"
+§ 20 Abs. 2ter,
+Tabelle, "20 –
 62" / "Sparen"
 § 20 Abs. 2ter,
 Tabelle, "20 –
 62" / "Total"
+§ 20 Abs. 2ter,
+Tabelle, "20 –
+62" / "Total"
+
+Beschluss
+07.10.2011
+22.01.2014
+07.10.2011
+22.01.2014
+22.01.2014
+07.10.2011
+07.10.2011
+22.01.2014
+07.10.2011
+22.01.2014
+22.01.2014
+10.06.2015
+
+Inkrafttreten
+01.01.2012
+23.01.2014
+01.01.2012
+23.01.2014
+23.01.2014
+01.01.2012
+01.01.2012
+23.01.2014
+01.01.2012
+23.01.2014
+23.01.2014
+01.01.2016
+
+Änderung
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+
+Amtsblatt
+43/2011
+7/2014
+43/2011
+7/2014
+7/2014
+43/2011
+43/2011
+7/2014
+43/2011
+7/2014
+7/2014
+39/2015
+
+30.11.2016
+
+01.01.2017
+
+geändert
+
+50/2016
+
+10.06.2015
+
+01.01.2016
+
+geändert
+
+39/2015
+
+10.06.2015
+
+01.01.2016
+
+geändert
+
+39/2015
+
+30.11.2016
+
+01.01.2017
+
+geändert
+
+50/2016
+
+22.01.2014
+10.06.2015
+
+23.01.2014
+01.01.2016
+
+eingefügt
+geändert
+
+7/2014
+39/2015
+
+30.11.2016
+
+01.01.2017
+
+geändert
+
+50/2016
+
+10.06.2015
+
+01.01.2016
+
+geändert
+
+39/2015
+
+10.06.2015
+
+01.01.2016
+
+geändert
+
+39/2015
+
+30.11.2016
+
+01.01.2017
+
+geändert
+
+50/2016
+
+31
+
+177.42
+Element
 § 20 Abs. 3
 § 20 Abs. 4
 § 21
@@ -2049,176 +2370,6 @@ Tabelle, "20 –
 § 28 Abs. 3
 § 30 Abs. 2
 § 33 Abs. 1
-
-30
-
-Reglement Pensionskasse Thurgau (R PKTG)
-
-Beschluss
-22.01.2014
-07.10.2011
-07.10.2011
-22.01.2014
-07.10.2011
-22.01.2014
-22.01.2014
-10.06.2015
-
-Inkrafttreten
-23.01.2014
-01.01.2012
-01.01.2012
-23.01.2014
-01.01.2012
-23.01.2014
-23.01.2014
-01.01.2016
-
-Änderung
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-
-Amtsblatt
-7/2014
-43/2011
-43/2011
-7/2014
-43/2011
-7/2014
-7/2014
-39/2015
-
-10.06.2015
-
-01.01.2016
-
-geändert
-
-39/2015
-
-10.06.2015
-
-01.01.2016
-
-geändert
-
-39/2015
-
-22.01.2014
-10.06.2015
-
-23.01.2014
-01.01.2016
-
-eingefügt
-geändert
-
-7/2014
-39/2015
-
-10.06.2015
-
-01.01.2016
-
-geändert
-
-39/2015
-
-10.06.2015
-
-01.01.2016
-
-geändert
-
-39/2015
-
-22.01.2014
-22.01.2014
-22.01.2014
-10.06.2015
-10.06.2015
-10.06.2015
-22.01.2014
-22.01.2014
-22.01.2014
-07.10.2011
-22.01.2014
-22.01.2014
-07.10.2011
-22.01.2014
-07.10.2011
-07.10.2011
-07.10.2011
-22.01.2014
-
-23.01.2014
-23.01.2014
-23.01.2014
-01.01.2016
-01.01.2016
-01.01.2016
-23.01.2014
-23.01.2014
-23.01.2014
-01.01.2012
-23.01.2014
-23.01.2014
-01.01.2012
-23.01.2014
-01.01.2012
-01.01.2012
-01.01.2012
-23.01.2014
-
-aufgehoben
-eingefügt
-aufgehoben
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-
-7/2014
-7/2014
-7/2014
-39/2015
-39/2015
-39/2015
-7/2014
-7/2014
-7/2014
-43/2011
-7/2014
-7/2014
-43/2011
-7/2014
-43/2011
-43/2011
-43/2011
-7/2014
-
-177.42
-
-Reglement Pensionskasse Thurgau (R PKTG)
-
-Element
 § 33 Abs. 2
 § 34
 § 35
@@ -2235,16 +2386,30 @@ Element
 "Umwandlungssatz"
 § 35 Abs. 1, Tabelle, "63" /
 "Umwandlungssatz"
-§ 35 Abs. 1, Tabelle, "64" /
-"Umwandlungssatz"
-§ 35 Abs. 1, Tabelle, "65" /
-"Umwandlungssatz"
-§ 35 Abs. 1, Tabelle, "66" /
-"Umwandlungssatz"
-§ 35 Abs. 1, Tabelle, "67" /
-"Umwandlungssatz"
+
+32
+
+Reglement Pensionskasse Thurgau (R PKTG)
 
 Beschluss
+22.01.2014
+22.01.2014
+22.01.2014
+10.06.2015
+10.06.2015
+10.06.2015
+22.01.2014
+22.01.2014
+22.01.2014
+07.10.2011
+22.01.2014
+22.01.2014
+07.10.2011
+22.01.2014
+07.10.2011
+07.10.2011
+07.10.2011
+22.01.2014
 22.01.2014
 07.10.2011
 07.10.2011
@@ -2253,12 +2418,48 @@ Beschluss
 
 Inkrafttreten
 23.01.2014
+23.01.2014
+23.01.2014
+01.01.2016
+01.01.2016
+01.01.2016
+23.01.2014
+23.01.2014
+23.01.2014
+01.01.2012
+23.01.2014
+23.01.2014
+01.01.2012
+23.01.2014
+01.01.2012
+01.01.2012
+01.01.2012
+23.01.2014
+23.01.2014
 01.01.2012
 01.01.2012
 01.01.2016
 01.01.2016
 
 Änderung
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -2266,6 +2467,24 @@ geändert
 geändert
 
 Amtsblatt
+7/2014
+7/2014
+7/2014
+39/2015
+39/2015
+39/2015
+7/2014
+7/2014
+7/2014
+43/2011
+7/2014
+7/2014
+43/2011
+7/2014
+43/2011
+43/2011
+43/2011
+7/2014
 7/2014
 43/2011
 43/2011
@@ -2312,42 +2531,19 @@ geändert
 
 39/2015
 
-10.06.2015
-
-01.01.2016
-
-geändert
-
-39/2015
-
-10.06.2015
-
-01.01.2016
-
-geändert
-
-39/2015
-
-10.06.2015
-
-01.01.2016
-
-geändert
-
-39/2015
-
-10.06.2015
-
-01.01.2016
-
-geändert
-
-39/2015
-
-31
-
 177.42
+
+Reglement Pensionskasse Thurgau (R PKTG)
+
 Element
+§ 35 Abs. 1, Tabelle, "64" /
+"Umwandlungssatz"
+§ 35 Abs. 1, Tabelle, "65" /
+"Umwandlungssatz"
+§ 35 Abs. 1, Tabelle, "66" /
+"Umwandlungssatz"
+§ 35 Abs. 1, Tabelle, "67" /
+"Umwandlungssatz"
 § 35 Abs. 1, Tabelle, "68" /
 "Umwandlungssatz"
 § 35 Abs. 2
@@ -2376,6 +2572,163 @@ Element
 § 52 Abs. 3
 § 53 Abs. 1
 § 53 Abs. 3
+
+Beschluss
+10.06.2015
+
+Inkrafttreten
+01.01.2016
+
+Änderung
+geändert
+
+Amtsblatt
+39/2015
+
+10.06.2015
+
+01.01.2016
+
+geändert
+
+39/2015
+
+10.06.2015
+
+01.01.2016
+
+geändert
+
+39/2015
+
+10.06.2015
+
+01.01.2016
+
+geändert
+
+39/2015
+
+10.06.2015
+
+01.01.2016
+
+geändert
+
+39/2015
+
+10.06.2015
+07.10.2011
+22.01.2014
+07.10.2011
+07.10.2011
+07.10.2011
+07.10.2011
+07.10.2011
+10.06.2015
+07.10.2011
+07.10.2011
+22.01.2014
+22.01.2014
+07.10.2011
+22.01.2014
+22.01.2014
+07.10.2011
+22.01.2014
+07.10.2011
+07.10.2011
+07.10.2011
+07.10.2011
+07.10.2011
+07.10.2011
+22.01.2014
+07.10.2011
+
+01.01.2016
+01.01.2012
+23.01.2014
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2016
+01.01.2012
+01.01.2012
+23.01.2014
+23.01.2014
+01.01.2012
+23.01.2014
+23.01.2014
+01.01.2012
+23.01.2014
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+23.01.2014
+01.01.2012
+
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+
+39/2015
+43/2011
+7/2014
+43/2011
+43/2011
+43/2011
+43/2011
+43/2011
+39/2015
+43/2011
+43/2011
+7/2014
+7/2014
+43/2011
+7/2014
+7/2014
+43/2011
+7/2014
+43/2011
+43/2011
+43/2011
+43/2011
+43/2011
+43/2011
+7/2014
+43/2011
+
+33
+
+177.42
+Element
 § 53 Abs. 3
 § 53 Abs. 4
 § 54 Abs. 3
@@ -2391,196 +2744,6 @@ Element
 § 61 Abs. 2, 3.
 § 61 Abs. 2, 3.
 § 61 Abs. 3, 3.
-
-32
-
-Reglement Pensionskasse Thurgau (R PKTG)
-
-Beschluss
-10.06.2015
-
-Inkrafttreten
-01.01.2016
-
-Änderung
-geändert
-
-Amtsblatt
-39/2015
-
-10.06.2015
-07.10.2011
-22.01.2014
-07.10.2011
-07.10.2011
-07.10.2011
-07.10.2011
-07.10.2011
-10.06.2015
-07.10.2011
-07.10.2011
-22.01.2014
-22.01.2014
-07.10.2011
-22.01.2014
-22.01.2014
-07.10.2011
-22.01.2014
-07.10.2011
-07.10.2011
-07.10.2011
-07.10.2011
-07.10.2011
-07.10.2011
-22.01.2014
-07.10.2011
-10.06.2015
-07.10.2011
-22.01.2014
-07.10.2011
-07.10.2011
-22.01.2014
-10.06.2015
-22.01.2014
-10.06.2015
-10.06.2015
-22.01.2014
-22.01.2014
-07.10.2011
-22.01.2014
-07.10.2011
-
-01.01.2016
-01.01.2012
-23.01.2014
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2016
-01.01.2012
-01.01.2012
-23.01.2014
-23.01.2014
-01.01.2012
-23.01.2014
-23.01.2014
-01.01.2012
-23.01.2014
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-23.01.2014
-01.01.2012
-01.01.2016
-01.01.2012
-23.01.2014
-01.01.2012
-01.01.2012
-23.01.2014
-01.01.2016
-23.01.2014
-01.01.2016
-01.01.2016
-23.01.2014
-23.01.2014
-01.01.2012
-23.01.2014
-01.01.2012
-
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-
-39/2015
-43/2011
-7/2014
-43/2011
-43/2011
-43/2011
-43/2011
-43/2011
-39/2015
-43/2011
-43/2011
-7/2014
-7/2014
-43/2011
-7/2014
-7/2014
-43/2011
-7/2014
-43/2011
-43/2011
-43/2011
-43/2011
-43/2011
-43/2011
-7/2014
-43/2011
-39/2015
-43/2011
-7/2014
-43/2011
-43/2011
-7/2014
-39/2015
-7/2014
-39/2015
-39/2015
-7/2014
-7/2014
-43/2011
-7/2014
-43/2011
-
-177.42
-
-Reglement Pensionskasse Thurgau (R PKTG)
-
-Element
 § 61 Abs. 3, 3.
 § 61 Abs. 5
 § 62 Abs. 1
@@ -2611,6 +2774,204 @@ Element
 § 66 Abs. 2, 3.
 § 66 Abs. 2, 4.
 § 66 Abs. 2, 5.
+
+34
+
+Reglement Pensionskasse Thurgau (R PKTG)
+
+Beschluss
+10.06.2015
+07.10.2011
+22.01.2014
+07.10.2011
+07.10.2011
+22.01.2014
+10.06.2015
+22.01.2014
+10.06.2015
+10.06.2015
+22.01.2014
+22.01.2014
+07.10.2011
+22.01.2014
+07.10.2011
+22.01.2014
+22.01.2014
+07.10.2011
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+07.10.2011
+
+Inkrafttreten
+01.01.2016
+01.01.2012
+23.01.2014
+01.01.2012
+01.01.2012
+23.01.2014
+01.01.2016
+23.01.2014
+01.01.2016
+01.01.2016
+23.01.2014
+23.01.2014
+01.01.2012
+23.01.2014
+01.01.2012
+23.01.2014
+23.01.2014
+01.01.2012
+23.01.2014
+23.01.2014
+23.01.2014
+23.01.2014
+23.01.2014
+23.01.2014
+23.01.2014
+23.01.2014
+23.01.2014
+23.01.2014
+23.01.2014
+23.01.2014
+23.01.2014
+23.01.2014
+23.01.2014
+23.01.2014
+23.01.2014
+23.01.2014
+23.01.2014
+23.01.2014
+23.01.2014
+23.01.2014
+23.01.2014
+23.01.2014
+23.01.2014
+23.01.2014
+01.01.2012
+
+Änderung
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+
+Amtsblatt
+39/2015
+43/2011
+7/2014
+43/2011
+43/2011
+7/2014
+39/2015
+7/2014
+39/2015
+39/2015
+7/2014
+7/2014
+43/2011
+7/2014
+43/2011
+7/2014
+7/2014
+43/2011
+7/2014
+7/2014
+7/2014
+7/2014
+7/2014
+7/2014
+7/2014
+7/2014
+7/2014
+7/2014
+7/2014
+7/2014
+7/2014
+7/2014
+7/2014
+7/2014
+7/2014
+7/2014
+7/2014
+7/2014
+7/2014
+7/2014
+7/2014
+7/2014
+7/2014
+7/2014
+43/2011
+
+177.42
+
+Reglement Pensionskasse Thurgau (R PKTG)
+
+Element
 § 66 Abs. 2, 5.
 § 66 Abs. 2, 6.
 § 66 Abs. 2, 7.
@@ -2626,199 +2987,6 @@ Element
 § 72
 § 73
 § 74
-
-Beschluss
-22.01.2014
-22.01.2014
-07.10.2011
-22.01.2014
-22.01.2014
-22.01.2014
-22.01.2014
-22.01.2014
-22.01.2014
-22.01.2014
-22.01.2014
-22.01.2014
-22.01.2014
-22.01.2014
-22.01.2014
-22.01.2014
-22.01.2014
-22.01.2014
-22.01.2014
-22.01.2014
-22.01.2014
-22.01.2014
-22.01.2014
-22.01.2014
-22.01.2014
-22.01.2014
-22.01.2014
-22.01.2014
-22.01.2014
-07.10.2011
-22.01.2014
-22.01.2014
-22.01.2014
-22.01.2014
-22.01.2014
-22.01.2014
-22.01.2014
-22.01.2014
-22.01.2014
-07.10.2011
-22.01.2014
-10.06.2015
-07.10.2011
-07.10.2011
-07.10.2011
-
-Inkrafttreten
-23.01.2014
-23.01.2014
-01.01.2012
-23.01.2014
-23.01.2014
-23.01.2014
-23.01.2014
-23.01.2014
-23.01.2014
-23.01.2014
-23.01.2014
-23.01.2014
-23.01.2014
-23.01.2014
-23.01.2014
-23.01.2014
-23.01.2014
-23.01.2014
-23.01.2014
-23.01.2014
-23.01.2014
-23.01.2014
-23.01.2014
-23.01.2014
-23.01.2014
-23.01.2014
-23.01.2014
-23.01.2014
-23.01.2014
-01.01.2012
-23.01.2014
-23.01.2014
-23.01.2014
-23.01.2014
-23.01.2014
-23.01.2014
-23.01.2014
-23.01.2014
-23.01.2014
-01.01.2012
-23.01.2014
-01.01.2016
-01.01.2012
-01.01.2012
-01.01.2012
-
-Änderung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-Titel geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-
-Amtsblatt
-7/2014
-7/2014
-43/2011
-7/2014
-7/2014
-7/2014
-7/2014
-7/2014
-7/2014
-7/2014
-7/2014
-7/2014
-7/2014
-7/2014
-7/2014
-7/2014
-7/2014
-7/2014
-7/2014
-7/2014
-7/2014
-7/2014
-7/2014
-7/2014
-7/2014
-7/2014
-7/2014
-7/2014
-7/2014
-43/2011
-7/2014
-7/2014
-7/2014
-7/2014
-7/2014
-7/2014
-7/2014
-7/2014
-7/2014
-43/2011
-7/2014
-39/2015
-43/2011
-43/2011
-43/2011
-
-33
-
-177.42
-Element
 § 74
 § 74 Abs. 1
 § 74 Abs. 1bis
@@ -2843,11 +3011,22 @@ Element
 Anhang 1
 Anhang 1
 
-34
-
-Reglement Pensionskasse Thurgau (R PKTG)
-
 Beschluss
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+07.10.2011
+22.01.2014
+10.06.2015
+07.10.2011
+07.10.2011
+07.10.2011
 10.06.2015
 10.06.2015
 10.06.2015
@@ -2873,6 +3052,21 @@ Beschluss
 10.06.2015
 
 Inkrafttreten
+23.01.2014
+23.01.2014
+23.01.2014
+23.01.2014
+23.01.2014
+23.01.2014
+23.01.2014
+23.01.2014
+23.01.2014
+01.01.2012
+23.01.2014
+01.01.2016
+01.01.2012
+01.01.2012
+01.01.2012
 01.01.2016
 01.01.2016
 01.01.2016
@@ -2898,6 +3092,21 @@ Inkrafttreten
 01.01.2016
 
 Änderung
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
 Titel geändert
 aufgehoben
 eingefügt
@@ -2923,6 +3132,21 @@ Inhalt geändert
 Inhalt geändert
 
 Amtsblatt
+7/2014
+7/2014
+7/2014
+7/2014
+7/2014
+7/2014
+7/2014
+7/2014
+7/2014
+43/2011
+7/2014
+39/2015
+43/2011
+43/2011
+43/2011
 39/2015
 39/2015
 39/2015
@@ -2946,6 +3170,8 @@ Amtsblatt
 43/2011
 7/2014
 39/2015
+
+35
 
 177.42
 
