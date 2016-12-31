@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "611"
 title: "Loi sur les finances cantonales"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/49381/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/49382/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9312"
 format: "pdf"
 ---
@@ -44,18 +44,39 @@ réglées par la loi.
 Equilibre
 financier
 
-Art. 3 1 Les revenus et les charges de fonctionnement doivent s'équilibrer
-à moyen terme.
-2 L'endettement doit se conformer au mécanisme du frein à l'endettement.4)
+Art. 3 1 Les revenus et les charges de fonctionnement doivent
+s'équilibrer à moyen terme.
+2
+
+L'endettement
+l'endettement.4)
+
+doit
+
+se
+
+conformer
+
+au
+
+mécanisme
+
+du
+
+frein
+
+à
 
 1
 
 611
-3 …5)
-4 La planification des recettes et des dépenses prend également en compte
 
-l'évolution de la conjoncture économique et l'opportunité d'appliquer une
-politique anticyclique.
+3 …5)
+4
+
+La planification des recettes et des dépenses prend également en
+compte l'évolution de la conjoncture économique et l'opportunité
+d'appliquer une politique anticyclique.
 Non-affectation
 des impôts
 
@@ -81,17 +102,18 @@ et efficiente
 Art. 6 1 Dans la mesure où leur définition est sensée, des objectifs
 quantitatifs et qualitatifs sont assignés aux tâches et aux prestations lors
 de la définition des politiques à suivre.
-2 Les interventions de l'Etat et les prestations fournies doivent correspondre
+2
 
-au mieux aux objectifs.
-3 Le meilleur rapport entre les interventions et les prestations d'une part, et
+Les interventions de l'Etat et les prestations fournies doivent
+correspondre au mieux aux objectifs.
+3 Le meilleur rapport entre les interventions et les prestations d'une part,
 
-les coûts d'autre part, doit être recherché.
-4 Un mode de gestion incitant à l'efficacité et à l'efficience, par exemple au
+et les coûts d'autre part, doit être recherché.
+4 Un mode de gestion incitant à l'efficacité et à l'efficience, par exemple
 
-moyen de contrats de prestations ou d'enveloppes budgétaires, doit être
-appliqué aux institutions fournissant des prestations pour le compte de
-l'Etat.
+au moyen de contrats de prestations ou d'enveloppes budgétaires, doit
+être appliqué aux institutions fournissant des prestations pour le compte
+de l'Etat.
 Causalité
 
 Art. 7 1 Le coût des prestations et des interventions de l'Etat est mis à
@@ -116,10 +138,11 @@ des projets
 Art. 8 1 Tout projet de loi, décret, ordonnance ou arrêté est accompagné
 d'un plan de financement et d'une analyse détaillée de ses répercussions
 sur les finances, l'état du personnel et les coûts administratifs.
-2 Lors de la conception de projets importants, compte tenu de l'objectif visé,
+2 Lors de la conception de projets importants, compte tenu de l'objectif
 
-le Gouvernement choisit la variante la plus avantageuse économiquement,
-sur la base d'une analyse comparative des coûts et des bénéfices.
+visé, le Gouvernement choisit la variante la plus avantageuse
+économiquement, sur la base d'une analyse comparative des coûts et
+des bénéfices.
 Collaboration
 entre collectivités
 
@@ -155,15 +178,14 @@ compte
 Art. 12 1 L'Etat applique le modèle de compte harmonisé des cantons.
 2 Le compte d'Etat se compose du bilan et du compte administratif.
 
-3 Le compte administratif
-
-comprend le compte de fonctionnement et le
-compte des investissements.
-
 3
 
 611
 
+3 Le compte administratif
+
+comprend le compte de fonctionnement et le
+compte des investissements.
 Patrimoine
 administratif et
 patrimoine
@@ -189,12 +211,13 @@ financier à l'accomplissement d'une tâche publique.
 2
 
 Un placement est un engagement de moyens financiers auquel
-correspond une contre-valeur réalisable, qui n'entraîne qu'une modification
-à l'intérieur du patrimoine financier sans en faire varier le total.
+correspond une contre-valeur réalisable, qui n'entraîne qu'une
+modification à l'intérieur du patrimoine financier sans en faire varier le
+total.
 3 Les recettes proviennent :
 
-a) des opérations financières qui augmentent la fortune nette ou diminuent
-le découvert;
+a) des opérations financières qui augmentent la fortune nette ou
+diminuent le découvert;
 b) de la cession de biens du patrimoine administratif;
 c) des prestations de tiers pour la constitution de biens du patrimoine
 administratif.
@@ -219,23 +242,22 @@ analytique à titre complémentaire.
 La tenue de la comptabilité analytique repose notamment sur la
 généralisation des imputations internes des prestations effectuées entre
 unités administratives.
+4
+
+611
+
 3
 
 La pratique des imputations internes peut également être instaurée
 lorsqu'il est nécessaire d'obtenir une facturation plus précise envers les
 tiers ou pour les financements spéciaux.
-
-4
-
-611
-
 CHAPITRE IV : Moyens de gestion
 Moyens de la
 gestion
 financière
 
-Art. 174) La gestion financière s'appuie notamment sur le plan financier, la
-planification des investissements, le budget, les comptes, la statistique
+Art. 174) La gestion financière s'appuie notamment sur le plan financier,
+la planification des investissements, le budget, les comptes, la statistique
 financière, les tableaux de bord relatifs aux tâches et aux prestations et le
 mécanisme du frein à l'endettement.
 
@@ -255,8 +277,9 @@ investissements nets;
 c) les investissements nets correspondent à la différence entre les
 dépenses d'investissements brutes et les recettes qui s'y rapportent;
 d) la dette brute est constituée des dettes à court, moyen et long terme,
-mais sans les prêts de la Confédération transitant dans le bilan de l'Etat
-en faveur de tiers; elle est arrêtée sur la base du dernier bilan publié;
+mais sans les prêts de la Confédération transitant dans le bilan de
+l'Etat en faveur de tiers; elle est arrêtée sur la base du dernier bilan
+publié;
 e) les impôts cantonaux sont constitués de l'ensemble des recettes
 fiscales inscrites au budget de l'Etat, à l'exception des taxes sur les
 véhicules; ils sont arrêtés sur la base du budget en cause.
@@ -274,15 +297,15 @@ fonctionnement et la planification des investissements.
 
 fois par législature; le Parlement est périodiquement informé de son état
 de réalisation.3)
-4 Le Canton encourage les efforts tendant à harmoniser et à coordonner la
-
-planification financière des collectivités publiques ainsi que celle de leurs
-exploitations et établissements.
 
 5
 
 611
 
+4 Le Canton encourage les efforts tendant à harmoniser et à coordonner
+
+la planification financière des collectivités publiques ainsi que celle de
+leurs exploitations et établissements.
 b) Contenu
 
 Art. 19 Le plan financier indique principalement, pour la période de
@@ -310,11 +333,12 @@ l'endettement;
 le programme d'amortissement du découvert;
 les paramètres qui ont servi de base aux prévisions formulées.
 
-Art. 20 1 La planification détaillée des investissements est établie au moins
-une fois par législature, pour une période de quatre à six ans.3)
+Art. 20 1 La planification détaillée des investissements est établie au
+moins une fois par législature, pour une période de quatre à six ans.3)
 2 Elle indique la liste des dépenses d'investissement importantes prévues
 
-ainsi que les enveloppes par service et par domaine pour les autres objets.
+ainsi que les enveloppes par service et par domaine pour les autres
+objets.
 3
 
 La planification des investissements est soumise à l'approbation du
@@ -326,8 +350,8 @@ importante apportée à la planification.
 Budget
 a) Généralités
 
-Art. 21 1 Le budget est établi d'après le plan financier. Il indique de manière
-séparée les dépenses et les recettes de fonctionnement et
+Art. 21 1 Le budget est établi d'après le plan financier. Il indique de
+manière séparée les dépenses et les recettes de fonctionnement et
 d'investissement prévues au compte administratif pour l'année à venir.
 2
 
@@ -337,18 +361,20 @@ expliqués.
 3 Le contenu des rubriques qui contiennent des dépenses ou des recettes
 
 relatives à différents objets est en principe détaillé.
-4 Le budget est remis au Parlement au plus tard à la fin octobre de l'exercice
 
-précédent.
+6
+
+611
+
+4
+
+Le budget est remis au Parlement au plus tard à la fin octobre de
+l'exercice précédent.
 5 Le Parlement vote le budget avant l'exercice qu'il concerne; si le budget
 
 n'est pas approuvé avant le début de l'exercice, le Gouvernement est
 autorisé à engager les dépenses absolument liées et les dépenses
 indispensables à l'activité administrative.
-6
-
-611
-
 b) Respect du
 frein à
 l'endettement
@@ -356,10 +382,10 @@ l'endettement
 Art. 224) 1 S'il s'avère que le budget ne respecte pas le frein à
 l'endettement, le Gouvernement adopte, dans le cadre de la procédure
 budgétaire, toutes les mesures utiles de sa compétence.
-2 Lorsque, en dépit des mesures mentionnées à l'alinéa 1, il s'avère que le
+2 Lorsque, en dépit des mesures mentionnées à l'alinéa 1, il s'avère que
 
-budget ne respecte pas le frein à l'endettement, le Gouvernement soumet
-au Parlement des mesures supplémentaires visant à le respecter.
+le budget ne respecte pas le frein à l'endettement, le Gouvernement
+soumet au Parlement des mesures supplémentaires visant à le respecter.
 Comptes
 a) Généralités
 
@@ -369,9 +395,9 @@ ou comptables.
 
 Ils indiquent de manière séparée les dépenses et les recettes de
 fonctionnement et d'investissement.
-3 Ils sont bouclés au 31 décembre et transmis au Parlement au plus tard le
+3 Ils sont bouclés au 31 décembre et transmis au Parlement au plus tard
 
-30 avril de l'année suivante.
+le 30 avril de l'année suivante.
 b) Informations
 annexes
 
@@ -381,8 +407,9 @@ subventions promises et non encore payées.
 2 Les principaux écarts entre le budget et les comptes sont expliqués.
 3 Lorsque des budgets et des comptabilités séparés sont tenus pour des
 
-propres établissements, leurs recettes et leurs dépenses sont consolidées
-et présentées avec le compte administratif dans un document récapitulatif.
+propres établissements, leurs recettes et leurs dépenses sont
+consolidées et présentées avec le compte administratif dans un
+document récapitulatif.
 Statistique
 financière
 
@@ -396,8 +423,8 @@ appuyer efficacement la planification et la gestion financières.
 Tableaux de
 bord
 
-Art. 26 1 Le Gouvernement introduit des tableaux de bord par tâche et par
-prestation.
+Art. 26 1 Le Gouvernement introduit des tableaux de bord par tâche et
+par prestation.
 2
 
 Les tableaux de bord contiennent notamment, pour les tâches et
@@ -425,9 +452,10 @@ qualitative
 
 Art. 28 1 Les rubriques budgétaires définissent l'affectation des moyens
 financiers; elles sont subdivisées en cas de besoin.
-2 Le montant inscrit sous une rubrique budgétaire ne peut être affecté qu'au
+2 Le montant inscrit
 
-but défini par son libellé.
+sous une rubrique budgétaire ne peut être affecté
+qu'au but défini par son libellé.
 3
 
 Les aperçus qui spécifient l'utilisation du montant figurant sous une
@@ -453,24 +481,26 @@ Art. 30 1 Le budget alloue les moyens financiers pour une année.
 
 Echéance
 
-Art. 31 1 Les dépenses sont comptabilisées au moment où elles sont dues,
-les recettes lorsqu'elles sont facturées.
+Art. 31 1 Les dépenses sont comptabilisées au moment où elles sont
+dues, les recettes lorsqu'elles sont facturées.
 2 La comptabilisation des avoirs et des engagements doit être effectuée,
 
-en liaison avec le bouclement des comptes, au plus tard à la fin de l'année
-déterminante.
+en liaison avec le bouclement des comptes, au plus tard à la fin de
+l'année déterminante.
 Produit brut
 
-Art. 32 1 L'intégralité des dépenses et des recettes doit être comptabilisée.
+1 L'intégralité des dépenses et des recettes doit être
+Art. 32
+comptabilisée.
 2
 
 Les opérations de compensation entre dépenses et recettes sont
 prohibées.
 Bilan
 
-Art. 33 1 Le bilan présente l'état du patrimoine administratif, du patrimoine
-financier, des engagements, de la fortune nette ou du découvert au
-moment du bouclement annuel.
+Art. 33 1 Le bilan présente l'état du patrimoine administratif, du
+patrimoine financier, des engagements, de la fortune nette ou du
+découvert au moment du bouclement annuel.
 2 Les actifs figurent au bilan au plus pour leur prix d'achat ou de revient,
 
 déduction faite des amortissements.
@@ -481,11 +511,11 @@ Compte
 administratif
 
 Art. 34 1 Le compte administratif enregistre les dépenses et les recettes
-de l'année civile. Il fait apparaître le solde du financement et la variation de
-la fortune.
-2 Le compte de fonctionnement comprend les dépenses et les recettes qui
+de l'année civile. Il fait apparaître le solde du financement et la variation
+de la fortune.
+2 Le compte de fonctionnement comprend les dépenses et les recettes
 
-modifient la fortune nette ou le découvert.
+qui modifient la fortune nette ou le découvert.
 3 Le compte des investissements comprend les dépenses et les recettes
 
 d'investissement.
@@ -494,16 +524,17 @@ spécial
 
 Art. 35 1 On entend par financement spécial l'affectation par la loi de
 moyens financiers à une tâche publique déterminée.
+
+9
+
+611
 2
 
 Tout financement spécial fait l'objet d'un contrôle périodique
 d'opportunité. S'il dégage un excédent de recettes important, les
 attributions en sa faveur peuvent être réduites ou supprimées, même en
-9
-
-611
-dérogation aux règles portant sur son alimentation. Si son but est atteint ou
-qu'il est devenu sans objet, le financement spécial est annulé.
+dérogation aux règles portant sur son alimentation. Si son but est atteint
+ou qu'il est devenu sans objet, le financement spécial est annulé.
 3
 
 Les attributions ne peuvent dépasser ni les recettes affectées au
@@ -516,12 +547,18 @@ les dépenses.
 
 L'avoir du financement spécial et les avances en sa faveur sont
 rémunérés à un taux d'intérêt interne.
+6 En principe, l'Etat prélève en sa faveur un montant correspondant aux
+
+frais découlant de l'administration (temps de travail, frais divers, etc.) de
+ces financements spéciaux. Le Gouvernement peut, pour certains
+financements spéciaux, y renoncer en tout ou partie.11)
 Amortissements
 du patrimoine
 administratif
 
-Art. 364) 1 Les biens du patrimoine administratif sont amortis de manière à
-constater la dépréciation de leur valeur et à permettre leur renouvellement.
+Art. 364) 1 Les biens du patrimoine administratif sont amortis de manière
+à constater la dépréciation de leur valeur et à permettre leur
+renouvellement.
 2 L'amortissement est effectué sur la valeur résiduelle au bilan de clôture
 
 de l'exercice antérieur.
@@ -546,25 +583,29 @@ Amortissement
 du découvert
 
 Art. 38 1 Le découvert reporté au bilan est amorti à moyen terme.
-2 Le programme d'amortissement du découvert fait partie du plan financier.
 
 10
 
 611
 
+2
+
+Le programme d'amortissement du découvert fait partie du plan
+financier.
 Transfert d'actifs
 
 Art. 39 1 Le transfert de biens du patrimoine financier au patrimoine
-administratif s'opère au prix d'achat ou de revient. La valeur de transfert ne
-doit pas excéder la valeur vénale.
+administratif s'opère au prix d'achat ou de revient. La valeur de transfert
+ne doit pas excéder la valeur vénale.
 2
 
 Les biens qui ne sont plus utilisés à des fins d'utilité publique sont
 transférés du patrimoine administratif au patrimoine financier à leur valeur
 comptable résiduelle.
-3 La vente de biens du patrimoine financier à des tiers intervient à la valeur
+3
 
-vénale, sous réserve de raisons majeures d'intérêt public.
+La vente de biens du patrimoine financier à des tiers intervient à la
+valeur vénale, sous réserve de raisons majeures d'intérêt public.
 CHAPITRE VI : La procédure de dépense
 SECTION 1 : Principes
 Conditions à la
@@ -572,14 +613,14 @@ dépense
 
 Art. 40 1 L'engagement de toute dépense nécessite une base légale
 suffisante et une allocation budgétaire.
-2 Lorsque la base légale détermine la dépense ou que la dépense est liée,
+2 Lorsque la base légale détermine la dépense ou que la dépense est
 
-la base légale est réputée suffisante. Dans ce cas, la dépense ne requiert
-pas de nouvel arrêté de crédit.
+liée, la base légale est réputée suffisante. Dans ce cas, la dépense ne
+requiert pas de nouvel arrêté de crédit.
 3 Lorsque la dépense est nouvelle, la base légale est réputée insuffisante.
 
-Dans ce cas, la dépense requiert l'adoption de la base légale et d'un arrêté
-de crédit, sous réserve des compétences déléguées aux unités
+Dans ce cas, la dépense requiert l'adoption de la base légale et d'un
+arrêté de crédit, sous réserve des compétences déléguées aux unités
 administratives.
 Dépense liée
 
@@ -589,29 +630,28 @@ manœuvre restreinte quant au principe de la dépense, à son montant,
 à son moment et à ses autres modalités importantes;
 b) la dépense permet d'améliorer l'exécution d'une tâche sans en
 augmenter le coût;
-c) elle sert à fournir les moyens nécessaires à l'activité administrative et à
-assurer leur entretien, leur réparation et leur renouvellement, à
+c) elle sert à fournir les moyens nécessaires à l'activité administrative et
+à assurer leur entretien, leur réparation et leur renouvellement, à
 l'exception des nouvelles constructions;
 d) elle consiste en l'exécution d'un crédit d'engagement.
-2 Lorsque la base légale ne laisse plus aucune marge de manœuvre à
-
-l'autorité d'exécution, la dépense est réputée absolument liée.
 
 11
 
 611
+2 Lorsque la base légale ne laisse plus aucune marge de manœuvre à
 
+l'autorité d'exécution, la dépense est réputée absolument liée.
 Dépense
 nouvelle
 
-Art. 42 Est réputée nouvelle toute dépense qui n'est pas liée; tel est le cas
-lorsque :
+Art. 42 Est réputée nouvelle toute dépense qui n'est pas liée; tel est le
+cas lorsque :
 a) la dépense ne résulte d'aucune loi;
 b) la loi laisse une marge d'appréciation notable à l'autorité d'exécution;
-c) la dépense permet de remplir une tâche publique de façon entièrement
-nouvelle et avec un coût supplémentaire important;
-d) des transformations sont apportées à un ouvrage en vue d'une nouvelle
-affectation;
+c) la dépense permet de remplir une tâche publique de façon
+entièrement nouvelle et avec un coût supplémentaire important;
+d) des transformations sont apportées à un ouvrage en vue d'une
+nouvelle affectation;
 e) un nouvel ouvrage est construit.
 SECTION 2 : Base légale et arrêté de crédit
 
@@ -631,8 +671,8 @@ Autorités
 compétentes
 a) En général
 
-Art. 44 1 L'adoption d'une base légale ou d'un arrêté de crédit relève de la
-compétence des autorités désignées par la Constitution.
+Art. 44 1 L'adoption d'une base légale ou d'un arrêté de crédit relève de
+la compétence des autorités désignées par la Constitution.
 2 La délégation de compétences demeure réservée.
 
 b) Peuple et
@@ -640,32 +680,36 @@ Parlement
 
 Art. 45 1 Le peuple est compétent pour adopter toute base légale ou tout
 arrêté de crédit qui implique une dépense nouvelle unique supérieure à
-cinq centièmes du montant des recettes portées au dernier budget, ou une
-dépense périodique supérieure à cinq millièmes du même montant.
-2 Sous réserve du référendum facultatif, le Parlement est compétent pour :
+cinq centièmes du montant des recettes portées au dernier budget, ou
+une dépense périodique supérieure à cinq millièmes du même montant.
+2
+
+Sous réserve du référendum facultatif, le Parlement est compétent
+pour :
+
+12
+
+611
 
 a) adopter toute base légale ou tout arrêté de crédit qui implique une
 dépense unique supérieure à cinq millièmes du montant des recettes
 portées au dernier budget, ou une dépense périodique supérieure à
 cinq dix-millièmes du même montant;
-
-12
-
-611
 b) adopter les transactions immobilières relevant du patrimoine
 administratif, les cautionnements et la participation à une entreprise
-économique si les montants en jeu sont supérieurs à cinq millièmes du
-montant des recettes portées au dernier budget.
+économique si les montants en jeu sont supérieurs à cinq millièmes
+du montant des recettes portées au dernier budget.
 3 Le Parlement est seul compétent :
 
-a) pour adopter toute base légale ou tout arrêté de crédit qui implique une
-dépense unique supérieure à cinq dix-millièmes du montant des
+a) pour adopter toute base légale ou tout arrêté de crédit qui implique
+une dépense unique supérieure à cinq dix-millièmes du montant des
 recettes portées au dernier budget, ou une dépense périodique
 supérieure à cinq cent-millièmes de ce montant;
-b) pour statuer sur la conclusion de transactions immobilières relevant du
-patrimoine administratif, l'octroi de cautionnements et la participation à
-des entreprises économiques si les montants en jeu sont supérieurs à
-cinq dix-millièmes du montant des recettes portées au dernier budget.
+b) pour statuer sur la conclusion de transactions immobilières relevant
+du patrimoine administratif, l'octroi de cautionnements et la
+participation à des entreprises économiques si les montants en jeu
+sont supérieurs à cinq dix-millièmes du montant des recettes portées
+au dernier budget.
 c) Gouvernement
 
 Art. 46 1 Le Gouvernement est compétent pour :
@@ -676,10 +720,10 @@ b) décider la conclusion de transactions immobilières relevant du
 patrimoine administratif, l'octroi de cautionnements et la participation à
 des entreprises économiques si les montants en jeu ne dépassent pas
 cinq dix-millièmes des recettes portées au dernier budget.
-2 Le Gouvernement peut déléguer par voie d'ordonnance une partie de ses
+2 Le Gouvernement peut déléguer par voie d'ordonnance une partie de
 
-compétences aux départements, à la Chancellerie ainsi qu'aux services ou
-offices subordonnés.
+ses compétences aux départements, à la Chancellerie ainsi qu'aux
+services ou offices subordonnés.
 SECTION 3 : Formes de crédits
 En général
 
@@ -690,16 +734,15 @@ Crédit simple
 
 Art. 48 1 Le crédit simple est l'autorisation d'effectuer une dépense au
 cours d'une année pour un objet précis.
-2 Le montant du crédit simple doit bénéficier d'une allocation budgétaire.
-3 En cas d'insuffisance, le montant du crédit simple peut être augmenté au
-
-moyen d'un crédit complémentaire si l'allocation budgétaire est suffisante
-ou d'un crédit supplémentaire si celle-ci est dépassée.
 
 13
 
 611
+2 Le montant du crédit simple doit bénéficier d'une allocation budgétaire.
+3 En cas d'insuffisance, le montant du crédit simple peut être augmenté
 
+au moyen d'un crédit complémentaire si l'allocation budgétaire est
+suffisante ou d'un crédit supplémentaire si celle-ci est dépassée.
 Crédit
 d'engagement
 a) Définition
@@ -723,9 +766,9 @@ garanties quant à leur principe et à leur montant.
 montant brut.
 4 Le montant du crédit d'engagement peut être augmenté au moyen d'un
 
-crédit complémentaire si son montant total s'avère insuffisant ou d'un crédit
-supplémentaire si une tranche annuelle dépasse l'allocation budgétaire
-disponible.
+crédit complémentaire si son montant total s'avère insuffisant ou d'un
+crédit supplémentaire si une tranche annuelle dépasse l'allocation
+budgétaire disponible.
 c) Péremption,
 bouclement
 
@@ -741,6 +784,11 @@ montant fixe pour un programme qui s'étend sur plusieurs années.
 2 L'arrêté de crédit désigne l'autorité compétente pour répartir le montant
 
 global en crédits partiels et pour déterminer leur affectation.
+
+14
+
+611
+
 3 Les tranches annuelles correspondant aux crédits partiels figurent au
 
 budget.
@@ -751,13 +799,8 @@ supplémentaire est requis.
 5
 
 Si le maintien d'une trésorerie suffisante et l'équilibre du compte de
-fonctionnement nécessitent des limitations particulières, le Parlement peut
-décider des crédits-cadres pour l'octroi de subventions cantonales.
-
-14
-
-611
-
+fonctionnement nécessitent des limitations particulières, le Parlement
+peut décider des crédits-cadres pour l'octroi de subventions cantonales.
 SECTION 4 : Allocation et rallonge budgétaires
 Allocation
 budgétaire
@@ -770,8 +813,8 @@ budget.
 2
 
 L'allocation budgétaire portant sur une dépense prévisible mais
-dépourvue de base légale lors de l'adoption du budget est bloquée jusqu'à
-l'entrée en vigueur de la base légale requise.
+dépourvue de base légale lors de l'adoption du budget est bloquée
+jusqu'à l'entrée en vigueur de la base légale requise.
 Rallonge
 budgétaire
 
@@ -795,9 +838,14 @@ appropriée.
 Crédit
 complémentaire
 
-Art. 56 1 Si un arrêté de crédit s'avère insuffisant, un crédit complémentaire
-doit être requis auprès de l'autorité compétente avant tout nouvel
-engagement.
+1 Si un arrêté de crédit s'avère insuffisant, un crédit
+Art. 56
+complémentaire doit être requis auprès de l'autorité compétente avant
+tout nouvel engagement.
+
+15
+
+611
 2
 
 L'autorité compétente est celle qui a accordé le crédit initial. Le
@@ -807,14 +855,11 @@ a) le crédit complémentaire n'excède pas 10 % du crédit initial et se situe
 dans la limite des compétences financières du Gouvernement en
 matière de dépenses nouvelles;
 b) une dépense complémentaire ne peut être différée, sous peine de
-conséquences dommageables; dans ce cas, le Gouvernement informe
-le Parlement sans retard.
+conséquences dommageables; dans ce cas, le Gouvernement
+informe le Parlement sans retard.
 3 Si un crédit d'engagement contient une clause d'indexation des prix, les
 
 dépenses supplémentaires liées au renchérissement sont approuvées
-15
-
-611
 dans le cadre du budget. En cas de baisse des prix, le crédit est réduit
 d'autant.
 Crédit
@@ -826,21 +871,23 @@ insuffisante ou inexistante, sous réserve des dépenses absolument liées
 et des cas où un dépassement de crédit peut être autorisé par le
 Gouvernement.
 2 Le crédit supplémentaire est accordé par le Parlement.
-3 Lorsque l'engagement de la dépense ne souffre aucun retard sous peine
+3
 
-de conséquences particulièrement dommageables, la commission de
-gestion et des finances du Parlement peut autoriser l'utilisation anticipée
-de tout ou partie du crédit.8)
+Lorsque l'engagement de la dépense ne souffre aucun retard sous
+peine de conséquences particulièrement dommageables, la commission
+de gestion et des finances du Parlement peut autoriser l'utilisation
+anticipée de tout ou partie du crédit.8)
 4 Si l'urgence est telle qu'il n'est pas possible d'attendre la décision de la
 
 commission de gestion et des finances et que la dépense est nécessaire
 pour faire face à un événement grave et imprévisible, le Gouvernement
-peut autoriser l'utilisation anticipée de tout ou partie du crédit. Cas échéant,
-il informe la commission de gestion et des finances en indiquant les motifs
-de l'urgence.8)
-5 Les crédits supplémentaires urgents sont intégrés dans le rapport annuel
+peut autoriser l'utilisation anticipée de tout ou partie du crédit. Cas
+échéant, il informe la commission de gestion et des finances en indiquant
+les motifs de l'urgence.8)
+5
 
-sur les comptes en vue de leur ratification par le Parlement. 9)
+Les crédits supplémentaires urgents sont intégrés dans le rapport
+annuel sur les comptes en vue de leur ratification par le Parlement.9)
 Dépassement
 de crédit
 
@@ -849,23 +896,23 @@ Art. 58
 Gouvernement pour une dépense :
 
 a) à laquelle correspondent des recettes de même montant au moins;
-b) qui n'excède pas 10 % des compétences financières du Gouvernement
-en matière de dépenses nouvelles.
+b) qui n'excède pas 10 % des compétences financières du
+Gouvernement en matière de dépenses nouvelles.
+16
+
+611
 2 L'autorisation préalable du Gouvernement n'est pas nécessaire lorsque
 
 le dépassement de crédit se rapporte à une dépense absolument liée.
-3 L'ensemble des dépassements de crédits est présenté au Parlement avec
+3 L'ensemble
 
-le compte d'Etat.
+des dépassements de crédits est présenté au Parlement
+avec le compte d'Etat.
 SECTION 6 : Engagement de la dépense
 Principe
 
 Art. 59 1 L'engagement de la dépense est l'acte administratif qui affecte
 les fonds disponibles à leur destination.
-
-16
-
-611
 2 Avant d'engager la dépense, l'autorité vérifie si la base légale, l'arrêté de
 
 crédit pour les dépenses nouvelles et l'allocation budgétaire sont acquis.
@@ -879,7 +926,8 @@ Actes connexes,
 coordination
 
 Art. 61 1 L'autorité prend les mesures prescrites ou indiquées afin de
-garantir que l'utilisation des fonds dépensés est conforme à leur affectation.
+garantir que l'utilisation des fonds dépensés est conforme à leur
+affectation.
 2 Si de telles mesures figurent dans des actes connexes à l'engagement
 
 de la dépense, l'autorité assure leur coordination.
@@ -892,41 +940,43 @@ d'une prestation pécuniaire. Le cas échéant, elle peut compenser le
 versement de celle-ci avec lesdites dettes.
 2 La compensation doit respecter notamment les conditions des articles
 
-120 et suivants du Code des obligations7) et les règles particulières en cas
-de poursuite pour dettes et faillites.
+120 et suivants du Code des obligations7) et les règles particulières en
+cas de poursuite pour dettes et faillites.
 3 L'autorité compétente informe sans délai le bénéficiaire concerné par la
 
 compensation et, si nécessaire, rend une décision.
+
+17
+
+611
+
 CHAPITRE VII : Autorités et compétences de gestion financière
 Renvoi
 
 Art. 62 Les compétences du peuple, du Parlement et du Gouvernement
 en matière de dépenses sont traitées sous chapitre VI.
 
-17
-
-611
-
 Parlement
 
 Art. 63 Le Parlement :
 a) approuve le plan financier et la planification des investissements;
-b)4) arrête le budget, sous réserve des compétences du peuple en matière
-de frein à l'endettement;
+b)4) arrête le budget, sous réserve des compétences du peuple en
+matière de frein à l'endettement;
 c) octroie les crédits supplémentaires et les crédits complémentaires de
 sa compétence;
 d) approuve les comptes et les dépassements de crédit;
 e) autorise les emprunts publics;
 f) exerce la haute surveillance sur la gestion des finances cantonales,
 en faisant usage de ses propres compétences et en chargeant sa
-commission de gestion et des finances de compétences particulières.
+commission de gestion et des finances de compétences
+particulières.
 
 Gouvernement
 
 Art. 64 1 Le Gouvernement :
 a) en coordination avec le programme de législature, élabore le plan
-financier, la planification des investissements, les projets de budgets et
-de crédits ainsi que les comptes;
+financier, la planification des investissements, les projets de budgets
+et de crédits ainsi que les comptes;
 b) arrête la politique en matière de placements et d'emprunts;
 c) met en place le contrôle de gestion, de manière progressive;
 d) décide du changement d'affectation de biens du patrimoine
@@ -940,11 +990,18 @@ conformément à l'article 57, alinéas 3 et 4, et les dépassements de
 crédits, puis en informe le Parlement;
 h) désigne les secteurs qui font l'objet d'une comptabilité analytique;
 i) surveille les activités de gestion financière déployées par les
-départements et les unités administratives dans le cadre de son pouvoir
-de direction de l'administration.
-2 Le Gouvernement peut déléguer certaines attributions aux départements,
+départements et les unités administratives dans le cadre de son
+pouvoir de direction de l'administration.
+2
 
-à la Chancellerie ainsi qu'à des services ou offices subordonnés.
+Le Gouvernement peut déléguer certaines attributions aux
+départements, à la Chancellerie ainsi qu'à des services ou offices
+subordonnés.
+
+18
+
+611
+
 Département des
 Finances
 
@@ -955,12 +1012,6 @@ Parlement.
 2 En particulier, il :
 
 a)
-
-prépare le plan financier, la planification des investissements, le
-budget et les comptes;
-18
-
-611
 b)
 c)
 d)
@@ -973,12 +1024,15 @@ j)4)
 k)
 l)
 
+prépare le plan financier, la planification des investissements, le
+budget et les comptes;
 organise et gère la comptabilité et les archives comptables;
 examine, sous l'angle financier, l'ensemble des projets d'actes
 législatifs, d'arrêtés de crédits, de décisions et de contrats;
 gère la trésorerie et le patrimoine financier;
 conclut les emprunts, à l'exception des emprunts publics;
-obtient les crédits nécessaires au maintien d'une trésorerie suffisante;
+obtient les crédits nécessaires au maintien d'une trésorerie
+suffisante;
 tient la statistique financière;
 préavise les directives départementales en matière de gestion
 financière;
@@ -991,12 +1045,13 @@ le cadre de ses compétences spécifiques;
 est habilité à conclure des contrats d'échanges (swaps) de taux
 d'intérêts dans la gestion des échéances de taux sur les opérations
 d'emprunts; l'utilisation d'autres instruments dérivés doit
-expressément faire l'objet d'une décision gouvernementale qui indique
-les buts, les risques et la finalité de l'opération.
+expressément faire l'objet d'une décision gouvernementale qui
+indique les buts, les risques et la finalité de l'opération.
 
-3 Le Département des Finances peut déléguer certaines de ses attributions
+3
 
-à la Trésorerie générale ou à un autre service.4)
+Le Département des Finances peut déléguer certaines de ses
+attributions à la Trésorerie générale ou à un autre service.4)
 Départements et
 services
 
@@ -1005,7 +1060,8 @@ a)
 
 faire un usage efficace, efficient et rentable des moyens financiers et
 des éléments de patrimoine mis à leur disposition;
-b)4) défendre de manière adéquate les intérêts pécuniaires de l'Etat,
+4)
+b) défendre de manière adéquate les intérêts pécuniaires de l'Etat,
 notamment en conduisant des procès, au besoin avec l'appui du
 Service juridique;
 c) contrôler le respect des crédits et des allocations budgétaires;
@@ -1013,6 +1069,9 @@ d) tenir de manière conforme les livres et les inventaires;
 e) préparer les documents requis par la gestion financière;
 f) facturer les prestations fournies, conformément aux dispositions
 légales.
+19
+
+611
 2 Un délai de paiement n'est accordé pour une créance que s'il ne la met
 
 pas davantage en péril; un intérêt et, dans la mesure du possible, des
@@ -1021,11 +1080,6 @@ garanties sont exigés.
 
 de chance de succès ou que les frais sont en disproportion évidente avec
 la créance à récupérer.
-
-19
-
-611
-
 CHAPITRE VIII : Surveillance
 Parlement
 
@@ -1033,15 +1087,15 @@ Art. 67 1 Le Parlement exerce la haute surveillance sur la gestion des
 finances cantonales; il dispose des moyens découlant de sa haute
 surveillance sur l'administration et les tribunaux.
 2 Il exerce la surveillance du chef du Contrôle des finances.
-3 Il peut confier des mandats particuliers à sa commission de gestion et des
+3 Il peut confier des mandats particuliers à sa commission de gestion et
 
-finances et au Contrôle des finances.
+des finances et au Contrôle des finances.
 4
 
 La commission de gestion et des finances a accès à toutes les
 informations ayant une incidence sur la gestion financière, y compris aux
-rapports de mandats que le Gouvernement ou un chef de département ont
-confiés au Contrôle des finances.
+rapports de mandats que le Gouvernement ou un chef de département
+ont confiés au Contrôle des finances.
 Gouvernement
 
 Art. 68 1 Le Gouvernement surveille les activités de gestion financière
@@ -1061,18 +1115,19 @@ Fonction et statut
 
 Art. 70 1 Le Contrôle des finances est l'organe administratif supérieur
 chargé du contrôle financier et administratif.
-2 Il est dirigé par le contrôleur général des finances, élu par le Parlement
-
-pour la législature; le contrôleur général des finances est rééligible.3)
 
 20
 
 611
+
+2 Il est dirigé par le contrôleur général des finances, élu par le Parlement
+
+pour la législature; le contrôleur général des finances est rééligible.3)
 3 Le Contrôle des finances exerce son activité de manière autonome et
 
 indépendante. Il est à disposition du Parlement, par l'intermédiaire de la
-commission de gestion et des finances, et du Gouvernement. Il est rattaché
-administrativement au Département des Finances.
+commission de gestion et des finances, et du Gouvernement. Il est
+rattaché administrativement au Département des Finances.
 4
 
 Le Contrôle des finances peut s'adjoindre des spécialistes lorsqu'un
@@ -1091,16 +1146,16 @@ Réquisition
 
 Art. 72 Le Contrôle des finances exerce ses activités :
 a) sur mandat du Parlement, du Bureau, de la commission de gestion et
-des finances ou de toute autre commission parlementaire permanente,
-spéciale ou d'enquête;
+des finances ou de toute autre commission parlementaire
+permanente, spéciale ou d'enquête;
 b) sur mandat du Gouvernement et des départements;
 c) de sa propre initiative.
 
 Organes soumis
 au contrôle
 
-Art. 73 La surveillance du Contrôle des finances s'étend, sous réserve de
-dispositions légales particulières :
+Art. 73 La surveillance du Contrôle des finances s'étend, sous réserve
+de dispositions légales particulières :
 a) aux départements, aux subdivisions de l'administration et aux
 tribunaux;
 b) aux établissements cantonaux autonomes et non autonomes;
@@ -1117,13 +1172,12 @@ a) procède à l'examen courant de l'ensemble de la gestion financière, à
 tous les stades d'exécution;
 b) contrôle les valeurs du patrimoine et les inventaires;
 c) révise les comptes de constructions;
-d) autorise l'élimination de créances irrécouvrables;
-e) vérifie annuellement les comptes de l'Etat;
-f) examine les taxations fiscales;
-
 21
 
 611
+d) autorise l'élimination de créances irrécouvrables;
+e) vérifie annuellement les comptes de l'Etat;
+f) examine les taxations fiscales;
 g) contribue au contrôle périodique de l'opportunité des financements
 spéciaux, en collaboration avec le Département des Finances;
 h) examine l'organisation des services de caisse et de comptabilité, en
@@ -1134,7 +1188,8 @@ j) contrôle les flux financiers des organismes transfrontaliers, y compris
 les subventions communautaires;
 k) examine l'organisation et les méthodes de travail, sous l'angle de la
 gestion financière, des unités administratives;
-l) participe à l'élaboration des prescriptions touchant la gestion financière;
+l) participe à l'élaboration des prescriptions touchant la gestion
+financière;
 m) contrôle l'efficacité des offices de révision propres à certains
 organismes et coordonne les activités de contrôle.
 2 Le Contrôle des finances ne peut, en règle générale, être chargé de
@@ -1149,7 +1204,8 @@ renseigner
 Art. 75 1 Toutes les décisions qui touchent la gestion financière sont
 communiquées au Contrôle des finances, par écrit et sans délai. La
 Chancellerie transmet les décisions du Parlement et du Gouvernement.
-Les départements et les services transmettent directement leurs décisions.
+Les départements et les services transmettent directement leurs
+décisions.
 2 Les organes soumis à surveillance remettent au Contrôle des finances,
 
 sur demande et nonobstant l'obligation de garder le secret, tout
@@ -1158,44 +1214,46 @@ renseignement ou document nécessaire au contrôle.
 
 de la législation sur la protection des données. Il peut accéder, sur
 demande, à des données personnelles protégées traitées par l'organe
-contrôlé, pour autant que les besoins du contrôle l'exigent; le Contrôle des
-finances ne révèle pas de telles données dans son rapport ou dans tout
-autre document transmis ou accessible à des tiers.
+contrôlé, pour autant que les besoins du contrôle l'exigent; le Contrôle
+des finances ne révèle pas de telles données dans son rapport ou dans
+tout autre document transmis ou accessible à des tiers.
 4 Les organes soumis au contrôle fournissent l'aide requise.
-5 Les organes de révision particuliers adressent leur rapport de contrôle au
-
-Contrôle des finances, qui peut établir des directives sur la suite à donner
-aux remarques des réviseurs.
-Rapport de
-révision
-
-Art. 76 1 Le Contrôle des finances consigne dans un rapport écrit le résultat
-de toutes ses investigations. Il est signé par l'inspecteur qui a effectué la
 
 22
 
 611
-révision. Il est visé par le contrôleur général des finances qui certifie ainsi
-en avoir pris connaissance et en approuver la teneur.
-2 Préalablement à la rédaction de son rapport, le Contrôle des finances clôt
 
-son examen par un entretien final avec les responsables de l'organe
+5 Les organes de révision particuliers adressent leur rapport de contrôle
+
+au Contrôle des finances, qui peut établir des directives sur la suite à
+donner aux remarques des réviseurs.
+Rapport de
+révision
+
+Art. 76 1 Le Contrôle des finances consigne dans un rapport écrit le
+résultat de toutes ses investigations. Il est signé par l'inspecteur qui a
+effectué la révision. Il est visé par le contrôleur général des finances qui
+certifie ainsi en avoir pris connaissance et en approuver la teneur.
+2 Préalablement à la rédaction de son rapport, le Contrôle des finances
+
+clôt son examen par un entretien final avec les responsables de l'organe
 contrôlé. Il leur communique ses intentions de recommandations et de
-propositions et discute notamment des mesures correctives déjà prises ou
-à prendre.
+propositions et discute notamment des mesures correctives déjà prises
+ou à prendre.
 3 Le rapport indique la voie de recours.
 
 Notification du
 rapport
 
-Art. 77 1 Le Contrôle des finances transmet son rapport à l'organe contrôlé
-et au département concerné. L'entité contrôlée doit prendre position par
-écrit, dans le délai fixé par le Contrôle des finances, sur le rapport si celuici contient des recommandations ou des propositions.
+Art. 77 1 Le Contrôle des finances transmet son rapport à l'organe
+contrôlé et au département concerné. L'entité contrôlée doit prendre
+position par écrit, dans le délai fixé par le Contrôle des finances, sur le
+rapport si celui-ci contient des recommandations ou des propositions.
 2 Le Contrôle des finances adresse un exemplaire de chaque rapport de
 
-révision, accompagné de la prise de position intégrale de l'organe contrôlé,
-au président de la commission de gestion et des finances, au président du
-Gouvernement et au chef du Département des Finances.
+révision, accompagné de la prise de position intégrale de l'organe
+contrôlé, au président de la commission de gestion et des finances, au
+président du Gouvernement et au chef du Département des Finances.
 3
 
 Le rapport de mandat est transmis conformément aux exigences du
@@ -1205,26 +1263,29 @@ au rapport
 
 Art. 78 1 Le Gouvernement décide des mesures à prendre en cas de
 manquements graves.
-2 Lorsque le Contrôle des finances découvre des irrégularités susceptibles
+2
 
-de poursuites pénales, il prend immédiatement les mesures conservatoires
-nécessaires et en informe le procureur général, le président de la
-commission de gestion et des finances, le président du Gouvernement, le
-chef du département concerné et le chef du Département des Finances.
-3 Les mesures conservatoires consistent au blocage des paiements, à la
-
-suppression du droit à la signature, à la mise en sécurité des données et
-des documents ou à la confiscation de clés.
+Lorsque le Contrôle des finances découvre des irrégularités
+susceptibles de poursuites pénales, il prend immédiatement les mesures
+conservatoires nécessaires et en informe le procureur général, le
+président de la commission de gestion et des finances, le président du
+Gouvernement, le chef du département concerné et le chef du
+Département des Finances.
 
 23
 
 611
-4 Tout paiement ou tout engagement relatif à une affaire qui fait l'objet d'une
 
-recommandation ou d'une proposition du Contrôle des finances ne peut
-être réalisé ou contracté qu'avec l'aval de celui-ci. Cette mesure n'est pas
-touchée par le dépôt d'un recours contre le rapport du Contrôle des
-finances.
+3 Les mesures conservatoires consistent au blocage des paiements, à la
+
+suppression du droit à la signature, à la mise en sécurité des données et
+des documents ou à la confiscation de clés.
+4 Tout paiement ou tout engagement relatif à une affaire qui fait l'objet
+
+d'une recommandation ou d'une proposition du Contrôle des finances ne
+peut être réalisé ou contracté qu'avec l'aval de celui-ci. Cette mesure
+n'est pas touchée par le dépôt d'un recours contre le rapport du Contrôle
+des finances.
 5
 
 Sous réserve de dispositions légales particulières, le Gouvernement
@@ -1232,7 +1293,8 @@ décide si et dans quelle mesure il y a lieu de demander le remboursement
 des dépenses effectuées indûment.
 6 Les suites à donner au rapport de mandat ainsi que les modalités de
 
-diffusion figurent dans le rapport d'activité annuel du Contrôle des finances.
+diffusion figurent dans le rapport d'activité annuel du Contrôle des
+finances.
 Recours
 
 Art. 79 1 L'organe contrôlé peut contester les recommandations et les
@@ -1257,17 +1319,18 @@ organes soumis au contrôle.
 
 du Gouvernement. Le rapport est transmis au Parlement en même temps
 que les comptes annuels.
-CHAPITRE X : Dispositions finales
-Clause
-dérogatoire
-
-Art. 81 1 Le Parlement peut déroger à la présente loi par voie d'arrêté afin
-d'expérimenter de nouvelles méthodes de gestion dans certaines unités
-administratives.
 
 24
 
 611
+
+CHAPITRE X : Dispositions finales
+Clause
+dérogatoire
+
+Art. 81 1 Le Parlement peut déroger à la présente loi par voie d'arrêté
+afin d'expérimenter de nouvelles méthodes de gestion dans certaines
+unités administratives.
 2
 
 L'arrêté précise les méthodes de gestion, les unités administratives
@@ -1278,6 +1341,14 @@ d'application
 
 Art. 82 1 Le Gouvernement règle par voie d'ordonnance les dispositions
 d'application de la présente loi.
+1bis
+
+En particulier, il peut confier, par voie d'ordonnance, la gestion
+centralisée du suivi des débiteurs ainsi que celle des actes de défaut de
+biens à une unité administrative et prévoir la transmission et l'échange
+des données nécessaire à l'accomplissement de ces tâches, y compris
+les données sensibles, telles que celles relatives à des condamnations
+pénales ou à l'octroi de l'aide sociale.10)
 2 Il gère l'introduction progressive du contrôle de gestion et des tableaux
 
 de bord, selon les priorités qu'il a fixées et les ressources dont il dispose.
@@ -1302,38 +1373,30 @@ REPUBLIQUE ET CANTON DU JURA
 La présidente : Elisabeth Baume-Schneider
 Le vice-chancelier : Jean-Claude Montavon
 
-1)
-2)
-3)
-
-4)
-
-5)
-6)
-
-7)
-
-RSJU 101
-1er janvier 2001
-Nouvelle teneur selon le ch. XX de la loi du 1er septembre 2010 modifiant les actes
-législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre 2010
-Nouvelle teneur selon le ch. I de la loi du 1 er septembre 2010, en vigueur depuis le
-1er janvier 2011
-Abrogé par le ch. I de la loi du 1er septembre 2010, en vigueur depuis le 1er janvier 2011
-Introduit par le ch. I de la loi du 1 er septembre 2010, en vigueur depuis le 1er janvier
-2011
-
-RS 220
-
 25
 
 611
-8)
 
-9)
+1)
 
-Nouvelle teneur selon le ch. I de la loi du 24 avril 2013, en vigueur depuis le 1 er août
+RSJU 101
+1er janvier 2001
+3) Nouvelle teneur selon le ch. XX de la loi du 1 er septembre 2010 modifiant les actes
+législatifs liés à la prolongation de la législature, en vigueur depuis le 1 er décembre
+2010
+4) Nouvelle teneur selon le ch. I de la loi du 1 er septembre 2010, en vigueur depuis le
+1er janvier 2011
+5) Abrogé par le ch. I de la loi du 1er septembre 2010, en vigueur depuis le 1er janvier
+2011
+6) Introduit par le ch. I de la loi du 1er septembre 2010, en vigueur depuis le 1 er janvier
+2011
+7) RS 220
+8) Nouvelle teneur selon le ch. I de la loi du 24 avril 2013, en vigueur depuis le 1 er août
 2013
-Introduit par le ch. I de la loi du 24 avril 2013, en vigueur depuis le 1 er août 2013
+9) Introduit par le ch. I de la loi du 24 avril 2013, en vigueur depuis le 1 er août 2013
+10) Introduit par le ch. I de la loi du 17 décembre 2014, en vigueur depuis le 1 er janvier
+2017
+11) Introduit par le ch. I de la loi du 22 juin 2016, en vigueur depuis le 1 er janvier 2017
+2)
 
 26
