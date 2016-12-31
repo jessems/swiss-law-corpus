@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "610.111"
 title: "Ausführungsbestimmungen über den Vollzug des Finanzhaushaltsgesetzes durch den Kanton"
 lang: "de"
-version: "2013-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/610.111/versions/223/show_as_json"
+version: "2017-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/610.111/versions/1136/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13325"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über den Vollzug des Finanzhaushaltsgesetzes durch den Kanton
 
-vom 27.11.2012 (Stand 01.01.2013)
+vom 27.11.2012 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -152,7 +152,7 @@ beschliesst:
 
 <sup>2</sup> Erträge, die aus speziellen Anlagen von Fonds- und Spezialfinanzierungen stammen, sind diesen gutzuschreiben. Sind die Fonds- und Spezialfinanzierungen nicht speziell angelegt, ist ihnen der Ertrag aufgrund eines marktkonformen Zinssatzes gutzuschreiben.
 
-<sup>3</sup> Der marktkonforme Zinssatz richtet sich nach der Rendite der zehnjährigen Schweizer Bundesobligationen. Es gilt das arithmetische Mittel der vorangehenden zwölf Monatswerte Oktober bis September, veröffentlicht durch die Schweizerische Nationalbank.
+<sup>3</sup> Der marktkonforme Zinssatz richtet sich nach der Rendite der dreijährigen Schweizer Bundesobligationen. Es gilt das arithmetische Mittel der vorangehenden zwölf Monatswerte Oktober bis September, veröffentlicht durch die Schweizerische Nationalbank. \*
 
 ## 1.6. Jahresabschluss
 
@@ -246,6 +246,16 @@ beschliesst:
 
 <sup>1</sup> Diese Ausführungsbestimmungen treten am 1. Januar 2013 in Kraft.
 
+**Informationen zum Erlass**
+
+Ursprüngliche Fundstelle: OGS 2012, 17
+
+Ursprüngliches Inkrafttreten: 1. Januar 2013
+
+Geändert durch:
+
+- Ausführungsbestimmungen über das Konsolidierung- und Aufgabenüberprüfungspaket vom 8. November 2016 (OGS 2016, 64)
+
 OGS 2012, 71
 
 # Änderungstabelle - Nach Beschluss
@@ -253,12 +263,14 @@ OGS 2012, 71
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 27.11.2012 | 01.01.2013 | Erlass | Erstfassung | OGS 2012, 71 |
+| 08.11.2016 | 01.01.2017 | Art. 12 Abs. 3 | geändert | OGS 2016, 64 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 27.11.2012 | 01.01.2013 | Erstfassung | OGS 2012, 71 |
+| Art. 12 Abs. 3 | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
 
 [^1]: GDB 610.1
 [^2]: OGS 2000, 29, OGS 2007, 26 und 35
