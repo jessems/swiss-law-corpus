@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "412.615"
 title: "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen"
 lang: "de"
-version: "2015-11-01"
-source: "https://www.lexfind.ch/tolv/89703/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/237285/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18095"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Interkantonale Vereinbarung über die Anerkennung von
 Ausbildungsabschlüssen
-vom 18. Februar 1993 (Stand 1. November 2015)
+vom 18. Februar 1993 (Stand 1. Januar 2017)
 
 Art. 1
 Zweck
@@ -21,10 +21,11 @@ Zweck
 Führung einer Liste über Lehrpersonen ohne Unterrichtsberechtigung sowie eines
 Registers über Gesundheitsfachpersonen. *
 2 Sie regelt in Anwendung nationalen und internationalen Rechts die Anerkennung
-ausländischer Ausbildungsabschlüsse. *
+ausländischer Ausbildungsabschlüsse sowie die Umsetzung der Meldepflicht von
+Dienstleistungserbringerinnen und -erbringern. *
 3 Sie fördert den freien Zugang zu weiterführenden Schulen und zur Berufsausübung. Sie hilft mit, die Qualität der Ausbildungen für die gesamte Schweiz sicherzustellen.
 4 Sie bildet die Grundlage für Vereinbarungen zwischen Bund und Kantonen gemäss
-Artikel 16 Absatz 2 des Fachhochschulgesetzes des Bundes1). *
+Art. 16 Abs. 2 des Fachhochschulgesetzes des Bundes1). *
 Art. 2
 Geltungsbereich
 1 Die Vereinbarung gilt für alle Ausbildungen und Berufe, deren Regelung in die Zuständigkeit der Kantone fällt.
@@ -40,13 +41,14 @@ im Allgemeinen;
 c.
 Anerkennung der Lehrdiplome für Berufsfachschulen;
 d.
-Festlegung der Grundsätze für das Angebot an Diplomstudiengängen im Fachhochschulbereich und
+Festlegung der Grundsätze für das Angebot an Diplomstudiengängen im
+Fachhochschulbereich und
 e.
 Mitsprache und Mitwirkung der Kantone in internationalen Angelegenheiten.
 
 1)
 
-SR 414.71
+Heute: Bundesgesetz über die Förderung der Hochschulen und die Koordination im schweizerischen Hochschulbereich (HFKG; SR 414.20)
 
 * Änderungstabelle am Schluss des Erlasses
 
@@ -56,9 +58,8 @@ SR 414.71
 
 Interkant. Vereinbarung Anerkennung von Ausbildungsabschlüssen
 
-Die Zuständigkeit für den Abschluss von Vereinbarungen gemäss Artikel 1 Absatz
-4 liegt bei der Plenarversammlung der Erziehungsdirektorenkonferenz (EDK). Im
-Bereich der Gesundheitsberufe ist die Gesundheitsdirektorenkonferenz (GDK) in die
+Die Zuständigkeit für den Abschluss von Vereinbarungen gemäss Art. 1 Abs. 4
+liegt bei der Plenarversammlung der Erziehungsdirektorenkonferenz (EDK). Im Bereich der Gesundheitsberufe ist die Gesundheitsdirektorenkonferenz (GDK) in die
 Verhandlungen zum Abschluss einer Vereinbarung einzubeziehen.
 3
 
@@ -77,20 +78,16 @@ Art. 6
 Anerkennungsreglemente
 1 Anerkennungsreglemente legen für einzelne Ausbildungsabschlüsse oder für Gruppen verwandter Ausbildungsabschlüsse insbesondere fest:
 a.
-die Voraussetzungen der Anerkennung (Artikel 7);
-b.
-das Anerkennungsverfahren und
-c.
-die Voraussetzungen für die Anerkennung ausländischer Ausbildungsabschlüsse.
-2 Die Anerkennungsbehörde erlässt nach Anhören der unmittelbar beteiligten Berufsorganisationen und Berufsverbände das Anerkennungsreglement. Im Fall einer Delegation des Vollzugs gemäss Artikel 5 Absatz 3 obliegt ihr die Genehmigung des An erkennungsreglements.
+die Voraussetzungen der Anerkennung (Art. 7);
+b. * das Anerkennungsverfahren;
+c. * die Voraussetzungen für die Anerkennung ausländischer Ausbildungsabschlüsse und
+d. * das Verfahren betreffend die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern.
+2 Die Anerkennungsbehörde erlässt nach Anhören der unmittelbar beteiligten
+Berufsorganisationen und Berufsverbände das Anerkennungsreglement. Im Fall einer Delegation des Vollzugs gemäss Art. 5 Abs. 3 obliegt ihr die Genehmigung des
+Anerkennungsreglements.
 3 Das Anerkennungsreglement, beziehungsweise dessen Genehmigung, bedarf der
 Zustimmung von zwei Dritteln der stimmberechtigten Mitglieder der zuständigen
 Anerkennungsbehörde.
-Art. 7
-Anerkennungsvoraussetzungen
-1 Die Anerkennungsvoraussetzungen nennen die minimalen Anforderungen, denen
-ein Ausbildungsabschluss genügen muss. Schweizerische Ausbildungs- und Berufsstandards sowie allenfalls internationale Anforderungen sind dabei in angemessener
-Weise zu berücksichtigen.
 
 2
 
@@ -98,7 +95,12 @@ Interkant. Vereinbarung Anerkennung von Ausbildungsabschlüssen
 
 412.615
 
-Die folgenden Anforderungen sind zwingend festzuhalten:
+Art. 7
+Anerkennungsvoraussetzungen
+1 Die Anerkennungsvoraussetzungen nennen die minimalen Anforderungen, denen
+ein Ausbildungsabschluss genügen muss. Schweizerische Ausbildungs- und Berufsstandards sowie allenfalls internationale Anforderungen sind dabei in angemessener
+Weise zu berücksichtigen.
+2 Die folgenden Anforderungen sind zwingend festzuhalten:
 a.
 die mit dem Abschluss ausgewiesene Qualifikation und
 b.
@@ -112,29 +114,27 @@ c.
 die Lehrgegenstände und
 d.
 die Qualifikation des Lehrpersonals.
-2
-
 Art. 8
 Wirkungen der Anerkennung
 1 Die Anerkennung weist aus, dass der Ausbildungsabschluss den in dieser Vereinbarung und im betreffenden Anerkennungsreglement festgelegten Voraussetzungen
 entspricht.
 2 Die Vereinbarungskantone gewähren den Inhabern und Inhaberinnen eines anerkannten Ausbildungsabschlusses den gleichen Zugang zu kantonal reglementierten
 Berufen wie den entsprechend diplomierten Angehörigen des eigenen Kantons.
-3 Die Vereinbarungskantone lassen Inhaber und Inhaberinnen eines anerkannten Ausbildungsabschlusses unter den gleichen Voraussetzungen zu weiterführenden Schulen zu wie entsprechend diplomierte Angehörige des eigenen Kantons. Vorbehalten
-bleiben die Aufnahmekapazität der Schulen und angemessene finanzielle Abgeltungen.
-4 Inhaber und Inhaberinnen eines anerkannten Ausbildungsabschlusses sind berechtigt, einen entsprechenden geschützten Titel zu tragen, sofern das Anerkennungsre glement dies ausdrücklich vorsieht.
+3 Die Vereinbarungskantone lassen Inhaber und Inhaberinnen eines anerkannten
+Ausbildungsabschlusses unter den gleichen Voraussetzungen zu weiterführenden
+Schulen zu wie entsprechend diplomierte Angehörige des eigenen Kantons. Vorbehalten bleiben die Aufnahmekapazität der Schulen und angemessene finanzielle Abgeltungen.
+4 Inhaber und Inhaberinnen eines anerkannten Ausbildungsabschlusses sind berechtigt, einen entsprechenden geschützten Titel zu tragen, sofern das Anerkennungsreglement dies ausdrücklich vorsieht.
 Art. 9
 Dokumentation, Publikation
 1 Die Erziehungsdirektorenkonferenz führt eine Dokumentation über die anerkannten Ausbildungsabschlüsse.
 2 Die Vereinbarungskantone verpflichten sich, die Anerkennungsreglemente in den
-amtlichen Publikationsorganen zu veröffentlichen 1).
-
+amtlichen Publikationsorganen zu veröffentlichen1).
 1)
 
 Hochschuldiplome für Lehrkräfte der Vorschulstufe und der Primarstufe, ABl. 1999, Seite
-2284 ff; Hochschuldiplome für Lehrkräfte der Sekundarstufe I, ABl. 1999, Seite
-2294 ff; Lehrdiplome für Maturitätsschulen, ABl. 2008, Seite 1651 ff.; Diplome im Bereich
-der Sonderpädagogik, ABl. 2008, Seite 1658 ff.; Anerkennung und Nachprüfung von ausländischen Berufsqualifikationen in Osteopathie, ABl. 2012, Seite 3099 f.
+2284 ff; Hochschuldiplome für Lehrkräfte der Sekundarstufe I, ABl. 1999, Seite 2294 ff;
+Lehrdiplome für Maturitätsschulen, ABl. 2008, Seite 1651 ff.; Diplome im Bereich der Sonderpädagogik, ABl. 2008, Seite 1658 ff.; Anerkennung und Nachprüfung von ausländischen
+Berufsqualifikationen in Osteopathie, ABl. 2012, Seite 3099 f.
 
 3
 
@@ -143,48 +143,55 @@ der Sonderpädagogik, ABl. 2008, Seite 1658 ff.; Anerkennung und Nachprüfung vo
 Interkant. Vereinbarung Anerkennung von Ausbildungsabschlüssen
 
 Art. 10 * Rechtsschutz
-1 Über die Anfechtung von Reglementen und Entscheiden der Anerkennungsbehörden durch einen Kanton und über andere Streitigkeiten zwischen den Kantonen entscheidet auf Klage hin das Bundesgericht gemäss Artikel 120 des Bundesgerichtsgesetzes1).
-2 Gegen Entscheide der Anerkennungsbehörden kann von betroffenen Privaten binnen 30 Tagen seit Eröffnung bei einer vom Vorstand der jeweiligen Konferenz eingesetzten Rekurskommission schriftlich und begründet Beschwerde erhoben werden.
-Die Vorschriften des Verwaltungsgerichtsgesetzes 2) finden sinngemäss Anwendung.
-Entscheide der Rekurskommissionen können gemäss Artikel 82 des Bundesgerichtsgesetzes beim Bundesgericht mit Beschwerde angefochten werden.
-3 Der Vorstand der jeweiligen Konferenz regelt die Zusammensetzung und die Organisation der Rekurskommission in einem Reglement 3).
-Art. 11
-Strafbestimmung
-1 Wer einen im Sinne von Artikel 8 Absatz 4 geschützten Titel führt, ohne über einen
-anerkannten Ausbildungsabschluss zu verfügen, oder wer einen Titel verwendet, der
+1 Über die Anfechtung von Reglementen und Entscheiden der Anerkennungsbehörden durch einen Kanton und über andere Streitigkeiten zwischen den Kantonen entscheidet auf Klage hin das Bundesgericht gemäss Art. 120 des Bundesgerichtsgesetzes1).
+2 Gegen Entscheide der Anerkennungsbehörden sowie gegen Entscheide betreffend
+die Gebühren gemäss Art. 12ter Abs. 8 kann von betroffenen Privaten binnen 30 Tagen seit Eröffnung bei einer vom Vorstand der jeweiligen Konferenz eingesetzten
+Rekurskommission schriftlich und begründet Beschwerde erhoben werden. Die Vorschriften des Verwaltungsgerichtsgesetzes2) finden sinngemäss Anwendung. Entscheide der Rekurskommission können von den Anerkennungsbehörden wie auch
+von den betroffenen Privaten gestützt auf die Art. 82 ff. des Bundesgerichtsgesetzes
+beim Bundesgericht mit Beschwerde angefochten werden. *
+3 Der Vorstand der jeweiligen Konferenz regelt die Zusammensetzung und die
+Organisation der Rekurskommission in einem Reglement3).
+Art. 11 Strafbestimmung
+1 Wer einen im Sinne von Art. 8 Abs. 4 geschützten Titel führt, ohne über einen anerkannten Ausbildungsabschluss zu verfügen, oder wer einen Titel verwendet, der
 den Eindruck erweckt, er habe einen anerkannten Ausbildungsabschluss erworben,
 wird mit Haft oder Busse bestraft. Fahrlässigkeit ist strafbar. Die Strafverfolgung
 obliegt den Kantonen.
-Art. 12 * Kosten
+Art. 12 * Kosten und Gebühren *
 1 Die Kosten, die sich aus dieser Vereinbarung ergeben, werden unter Vorbehalt von
-Absatz 2 und 3 von den Vereinbarungskantonen nach Massgabe der Einwohnerzahl
-getragen.
-2 Für Entscheide und Beschwerdeentscheide betreffend die nachträgliche gesamtschweizerische Anerkennung eines kantonalen Diploms oder die Anerkennung
-ausländischer Berufsdiplome können Entscheidgebühren in der Höhe von mindestens Fr. 100.– bis höchstens Fr. 2 000.– erhoben werden. Die Entscheidgebühr bemisst sich nach dem Zeit- und Arbeitsaufwand für die Bearbeitung des Anerkennungsgesuchs.
-3 Der Vorstand der jeweiligen Konferenz legt die einzelnen Entscheidgebühren in einem Gebührenreglement4) fest.
+Abs. 2 bis Abs. 4 von den Vereinbarungskantonen nach Massgabe der Einwohnerzahl getragen. *
+2 Für das Ausstellen von Bescheinigungen über die nachträgliche gesamtschweizerische Anerkennung eines kantonalen Diploms und von Bescheinigungen im Zusammenhang mit der Meldepflicht der Dienstleistungserbringerinnen und -erbringer sowie für die Erfassung der gemäss Art. 12ter Abs. 5 notwendigen Daten und für die
+Erteilung von Auskünften aus dem Register der Gesundheitsfachpersonen gemäss
+Art. 12ter Abs. 8 können Gebühren in der Höhe von mindestens Fr. 100 bis höchstens
+Fr. 1'000 erhoben werden. *
+
 1)
 2)
 3)
+
+4
 
 SR 173.110
 SR 173.32
 Reglement über die Rekurskommission der EDK und der GDK vom 6. September 2007,
 ABl. 2009, Seite 3082 und ABl. 2015, Seite 1683 f.
-4)
-Gebührenverordnung der GDK vom 6. Juli 2006, ABl. 2009, Seite 2009 ff.; Gebührenreglement der EDK vom 7. September 2006, ABl. 2009, Seite 3083 ff. und ABl. 2014, Seite
-2484 f.
-
-4
 
 Interkant. Vereinbarung Anerkennung von Ausbildungsabschlüssen
 
 412.615
 
+Für Entscheide und Beschwerdeentscheide betreffend *
+a. * die nachträgliche gesamtschweizerische Anerkennung eines kantonalen Diploms,
+b. * die Anerkennung ausländischer Ausbildungsabschlüsse,
+c. * die Meldepflicht für Dienstleistungserbringerinnen und -erbringer und
+d. * die Nachprüfung der beruflichen Qualifikationen der Dienstleistungserbringerinnen und -erbringer
+können Gebühren in der Höhe von mindestens Fr. 100 bis höchstens Fr. 3'000 erhoben werden.
+4 Der Vorstand der jeweiligen Konferenz legt die einzelnen Gebühren in einem Gebührenreglement1) fest. Sie bemisst sich nach dem jeweiligen Zeit- und Arbeitsaufwand sowie nach dem öffentlichen Interesse an der jeweiligen Tätigkeit. *
+3
+
 Art. 12bis *Liste über Lehrpersonen ohne Unterrichtsberechtigung
 1 Die EDK führt eine Liste über Lehrpersonen, denen im Rahmen eines kantonalen
-Entscheides die Unterrichtsberechtigung oder die Berufsausübungsbewilligung entzogen wurde. Die Kantone sind verpflichtet, die Personendaten gemäss Absatz 2
-dem Generalsekretariat der EDK nach Rechtskraft des entsprechenden Entscheides
-mitzuteilen.
+Entscheides die Unterrichtsberechtigung oder die Berufsausübungsbewilligung entzogen wurde. Die Kantone sind verpflichtet, die Personendaten gemäss Abs. 2 dem
+Generalsekretariat der EDK nach Rechtskraft des entsprechenden Entscheides mitzuteilen.
 2 Die Liste enthält den Namen der Lehrperson, das Datum des Diploms oder der Berufsausübungsbewilligung, das Datum der Entzugsverfügung, die Entzugsbehörde
 und die Dauer des Entzugs gegebenenfalls das Datum des Entzugs des Lehrdiploms.
 Kantonale und kommunale Behörden im Bildungsbereich erhalten auf schriftliche
@@ -194,18 +201,14 @@ gewährleistet.
 4 Nach Ablauf der Entzugsdauer, bei Wiedererteilung der Unterrichtsberechtigung
 oder nach Vollendung des 70. Altersjahrs wird der Eintrag gelöscht.
 5 Betroffene Lehrpersonen können sich gegen den Listeneintrag innert 30 Tagen seit
-Zustellung des Eintragungsbescheides bei der Rekurskommission gemäss Artikel 10
-Absatz 2 schriftlich und begründet beschweren.
+Zustellung des Eintragungsbescheides bei der Rekurskommission gemäss Art. 10
+Abs. 2 schriftlich und begründet beschweren.
 6 Im Übrigen finden die Grundsätze des Datenschutzrechtes des Kantons Bern sinngemäss Anwendung.
-Art. 12ter *Register über Gesundheitsfachpersonen
-1 Die GDK führt ein Register über die Inhaberinnen und Inhaber von in- und ausländischen Ausbildungsabschlüssen in den im Anhang zu dieser Vereinbarung aufgeführten Gesundheitsberufen. Sie kann diese Aufgabe an Dritte delegieren.
-2 Das Zentralsekretariat der GDK passt den Anhang jeweils dem neuesten Stand an.
-3 Das Register dient dem Schutz und der Information von Patientinnen und Patienten, der Information von in- und ausländischen Stellen, der Qualitätssicherung sowie
-zu statistischen Zwecken.
-4 Das Register enthält die Personendaten (Name, Mädchenname, Geburtsdatum und
-Geburtsort, Nationalität) der Diplominhaberinnen und -inhaber. Es enthält ausserdem die Diplomart, das Datum und den Ort der Diplomausstellung sowie Angaben
-zu allfälligen von den zuständigen Behörden erteilten Berufsausübungsbewilligungen einschliesslich deren Erlöschen. Entzug, Verweigerung und Änderungen der Bewilligungen sowie andere rechtskräftige aufsichtsrechtliche Massnahmen werden
-unter Nennung der verfügenden Behörde und Angabe des Verfügungsdatums im Register eingetragen.
+
+1)
+
+Gebührenverordnung der GDK vom 6. Juli 2006, ABl. 2009, Seite 2009 ff., ABl. 2013, Seite 732 f. und ABl. 2017, Seite 1266 ff.; Gebührenreglement der EDK vom 7. September
+2006, ABl. 2009, Seite 3083 ff. und ABl. 2014, Seite 2428 f.
 
 5
 
@@ -213,21 +216,47 @@ unter Nennung der verfügenden Behörde und Angabe des Verfügungsdatums im Regi
 
 Interkant. Vereinbarung Anerkennung von Ausbildungsabschlüssen
 
-Die für die Diplomerteilung zuständigen und die in den Kantonen mit der Aufsicht
-über die Berufe des Gesundheitswesens betrauten Stellen sorgen für die unverzügliche Übermittlung der Daten.
-6 Bei Nachweis eines berechtigten Interesses werden auf schriftliche Anfrage Auskünfte über konkrete Einträge gemäss Absatz 4 Satz 1 und 2, insbesondere an kanto nale und ausländische Behörden, Krankenversicherer und Arbeitgeber erteilt. Auskünfte über Einträge betreffend aufsichtsrechtliche Massnahmen werden nur den für
-die Erteilung von Berufsausübungsbewilligungen zuständigen Behörden erteilt.
-7 Für die Erteilung von Auskünften an Private und ausserkantonale Stellen wird eine
-Kanzleigebühr erhoben.
-8 Alle Eintragungen zu einer Person werden mit Vollendung des 70. Lebensjahres
-oder wenn eine Behörde deren Ableben meldet aus dem Register entfernt. Verwarnungen, Verweise und Bussen werden fünf Jahre nach deren Anordnung, der Eintrag
-von Einschränkungen der Berufsausübung fünf Jahre nach deren Aufhebung im Register mit dem Vermerk „gelöscht“ versehen. Beim Eintrag eines befristeten Berufsausübungsverbotes wird zehn Jahre nach dessen Aufhebung der Vermerk „gelöscht“
-angebracht.
-9 Das
+Art. 12ter *Register über Gesundheitsfachpersonen
+1 Die GDK führt ein Register über die Inhaberinnen und Inhaber von inländischen,
+im Anhang zu dieser Vereinbarung aufgeführten nichtuniversitären Ausbildungsabschlüssen in Gesundheitsberufen sowie die Inhaberinnen und Inhaber entsprechender als gleichwertig anerkannter ausländischer Ausbildungsabschlüsse. Das Register
+erfasst ausserdem Personen, die sich nach dem BGMD gemeldet haben und über den
+Abschluss in einem Beruf gemäss Anhang verfügen *
+2 Die GDK kann die Führung des Registers an Dritte delegieren. *
+3 Der Vorstand der GDK passt den Anhang jeweils dem neuesten Stand an. *
+4 Das Register dient dem Schutz und der Information von Patientinnen und Patienten, der Information von in- und ausländischen Stellen, der Qualitätssicherung sowie
+zu statistischen Zwecken. Es dient ausserdem der Vereinfachung der für die Erteilung der Berufsausübungsbewilligungen notwendigen Abläufe *
+5 Das Register enthält die Daten, die zur Erreichung des Zwecks nach Abs. 4 benötigt werden. Dazu gehören auch die in Abs. 7 Satz 2 genannten besonders schützenswerte Personendaten. Im Register wird ebenfalls die Versichertennummer gemäss
+Art. 50e Abs. 3 des Bundesgesetzes vom 20. Dezember 1946 über die Alters- und
+Hinterlassenenversicherung1) zur eindeutigen Identifizierung der im Register aufgeführten Personen sowie der Aktualisierung der Personendaten systematisch verwendet. Der Vorstand der GDK erlässt nähere Bestimmungen. *
+6 Die für die Erteilung von inländischen und die für die Anerkennung von ausländischen Ausbildungsabschlüssen zuständigen Stellen teilen der registerführenden Stelle unverzüglich jeden erteilten beziehungsweise anerkannten Ausbildungsabschluss
+mit. Die zuständigen kantonalen Behörden teilen der registerführenden Stelle unverzüglich die Erteilung, die Verweigerung, den Entzug und jede Änderung der Bewilligung zur Berufsausübung, namentlich jede Einschränkung der Berufsausübung, jede andere aufsichtsrechtliche Massnahme sowie die Personen mit, die sich nach dem
+BGMD gemeldet haben und ihre Tätigkeit ausüben dürfen. Die in Abs. 1 genannten
+Personen liefern der registerführenden Stelle alle im Sinne des Abs. 5 erforderlichen
+Daten, soweit sie über diese verfügen und nicht andere Stellen zur Datenlieferung
+verpflichtet sind. *
+7 Die im Register enthaltenen Daten werden durch ein Abrufverfahren bekannt gegeben. Gründe für den Entzug beziehungsweise die Verweigerung der Berufsausübungsbewilligungen sowie Daten zu aufgehobenen Einschränkungen und zu anderen aufsichtsrechtlichen Massnahmen stehen nur den für die Erteilung von Berufsausübungsbewilligungen sowie den für die Aufsicht zuständigen Behörden zur Verfügung. Die Versichertennummer steht nur der registerführenden Stelle sowie den
+für die Erteilung von Berufsausübungsbewilligungen zuständigen Behörden zur Verfügung. Alle anderen Daten sind öffentlich zugänglich. *
+1)
+
+6
+
+SR 831.10
+
+Interkant. Vereinbarung Anerkennung von Ausbildungsabschlüssen
+
+412.615
+
+Für die Erfassung der nach Abs. 5 notwendigen Daten werden bei den in Abs. 1 genannten Personen, für die Erteilung von Auskünften an Private und ausserkantonale
+Stellen von den Auskunftsersuchenden Gebühren gemäss Art. 12 erhoben. *
+9 Alle Einträge zu einer Person werden aus dem Register entfernt, sobald eine Behörde deren Ableben meldet. Die Daten können danach in anonymisierter Form für
+statistische Zwecke verwendet werden. Der Eintrag von Verwarnungen, Verweisen
+und Bussen wird fünf Jahre nach ihrer Anordnung, der Eintrag von Einschränkungen
+der Bewilligung fünf Jahre nach deren Aufhebung entfernt. Beim Eintrag eines befristeten Berufsausübungsverbotes wird zehn Jahre nach seiner Aufhebung im Register der Vermerk "gelöscht" angebracht. *
+10 Das
 Einsichtsrecht der betroffenen Gesundheitsfachpersonen ist jederzeit
-gewährleistet.
-10 Im Übrigen finden die Grundsätze des Datenschutzrechtes des Kantons Bern sinngemäss Anwendung.
-5
+gewährleistet. *
+11 Im Übrigen finden die Grundsätze des Datenschutzrechtes des Kantons Bern sinngemäss Anwendung *
+8
 
 Art. 13 Beitritt/Kündigung
 1 Der Beitritt zu dieser Vereinbarung wird dem Vorstand der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren gegenüber erklärt. Dieser teilt die Beitrittserklärung dem Bundesrat mit.
@@ -239,45 +268,97 @@ wenn ihr mindestens 17 Kantone beigetreten sind und wenn sie vom Bund genehmigt 
 
 1)
 
-6
-
 Vom Bund genehmigt am 24. November 1994; Beitritt des Kantons Thurgau am 20. Oktober 1993, in Kraft gesetzt auf den 1. Januar 1995.
 
-Interkant. Vereinbarung Anerkennung von Ausbildungsabschlüssen
+7
 
 412.615
+
+Interkant. Vereinbarung Anerkennung von Ausbildungsabschlüssen
 
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
 Art. 1 Abs. 1
 Art. 1 Abs. 2
+Art. 1 Abs. 2
 Art. 1 Abs. 4
 Art. 3
 Art. 4
 Art. 5 Abs. 2
 Art. 5 Abs. 3
+Art. 6 Abs. 1, b.
+Art. 6 Abs. 1, c.
+Art. 6 Abs. 1, d.
 Art. 10
+Art. 10 Abs. 2
 Art. 12
+Art. 12
+Art. 12 Abs. 1
+Art. 12 Abs. 2
+Art. 12 Abs. 3
+Art. 12 Abs. 3, a.
+Art. 12 Abs. 3, b.
+Art. 12 Abs. 3, c.
+Art. 12 Abs. 3, d.
+Art. 12 Abs. 4
 Art. 12bis
 Art. 12ter
+Art. 12ter Abs. 1
+Art. 12ter Abs. 2
+Art. 12ter Abs. 3
+Art. 12ter Abs. 4
+Art. 12ter Abs. 5
+Art. 12ter Abs. 6
+Art. 12ter Abs. 7
+Art. 12ter Abs. 8
+Art. 12ter Abs. 9
+Art. 12ter Abs. 10
+Art. 12ter Abs. 11
 Anhang 1
 Anhang 1
 Anhang 1
+
+8
 
 Beschluss
 18.02.1993
 16.06.2005
 16.06.2005
+21.11.2013
 16.06.2005
 16.06.2005
 16.06.2005
 16.06.2005
 16.06.2005
+21.11.2013
+21.11.2013
+21.11.2013
+16.06.2005
+21.11.2013
+16.06.2005
+21.11.2013
+21.11.2013
+21.11.2013
+21.11.2013
+21.11.2013
+21.11.2013
+21.11.2013
+21.11.2013
+21.11.2013
 16.06.2005
 16.06.2005
-16.06.2005
-16.06.2005
+21.11.2013
+21.11.2013
+21.11.2013
+21.11.2013
+21.11.2013
+21.11.2013
+21.11.2013
+21.11.2013
+21.11.2013
+21.11.2013
+21.11.2013
 26.04.2014
 09.04.2015
 22.10.2015
@@ -286,15 +367,40 @@ Inkrafttreten
 01.01.1995
 01.01.2008
 01.01.2008
+01.01.2017
 01.01.2008
 01.01.2008
 01.01.2008
 01.01.2008
 01.01.2008
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2008
+01.01.2017
+01.01.2008
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2008
 01.01.2008
-01.01.2008
-01.01.2008
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.09.2014
 01.05.2015
 01.11.2015
@@ -311,7 +417,32 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 eingefügt
 Inhalt geändert
 Inhalt geändert
@@ -319,20 +450,43 @@ Inhalt geändert
 Amtsblatt
 11/2006
 11/2006
+34/2014
 11/2006
 11/2006
 11/2006
 11/2006
 11/2006
+34/2014
+34/2014
+34/2014
+11/2006
+34/2014
+11/2006
+34/2014
+34/2014
+34/2014
+34/2014
+34/2014
+34/2014
+34/2014
+34/2014
+34/2014
 11/2006
 11/2006
-11/2006
-11/2006
+34/2014
+34/2014
+34/2014
+34/2014
+34/2014
+34/2014
+34/2014
+34/2014
+34/2014
+34/2014
+34/2014
 43/2014
 19/2015
 46/2015
-
-7
 
 412.615
 Anhang1)
