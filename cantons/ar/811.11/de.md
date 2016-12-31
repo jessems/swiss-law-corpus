@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "811.11"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "de"
-version: "2016-09-30"
-source: "https://www.lexfind.ch/tolv/7043/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/244375/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1951"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 zum Gesundheitsgesetz
-vom 11. Dezember 2007 (Stand 30. September 2016)
+vom 11. Dezember 2007 (Stand 1. Januar 2017)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 7 lit. b des Gesundheitsgesetzes vom 25. November 20071),
@@ -108,13 +108,14 @@ Das Amt für Soziales hat insbesondere folgende Aufgaben: Es *
 
 a)
 
-vollzieht die eidgenössische und kantonale Gesetzgebung im Bereich
-der Sozialen Einrichtungen, insbesondere der Heime gemäss Heimverordnung1),
-b) * …
+b) *
 c)
-entscheidet bei Beschwerden.
 Art. 8
 
+vollzieht die eidgenössische und kantonale Gesetzgebung im Bereich
+der Sozialen Einrichtungen, insbesondere der Heime gemäss Heimverordnung5),
+…
+entscheidet bei Beschwerden.
 Kantonsärztlicher Dienst
 
 1
@@ -123,17 +124,17 @@ Dem kantonsärztlichen Dienst obliegen insbesondere die folgenden Aufgaben: Er
 a)
 b)
 
-1)
-2)
+5)
+6)
 
 2
 
 ist zuständig für das Kostengutsprachewesen gemäss
-Art. 41 Abs. 3 des Bundesgesetzes über die Krankenversicherung2),
+Art. 41 Abs. 3 des Bundesgesetzes über die Krankenversicherung6),
 übt die Aufsicht über den schulärztlichen Dienst aus und organisiert
 diesen,
 
-bGS 811.113
+bGS 811.14
 KVG (SR 832.10)
 
 Ausserrhodische Gesetzessammlung
@@ -143,18 +144,16 @@ c)
 d)
 e)
 f)
-
-ist im Rahmen der Substitutionsbehandlungen zuständig für die Erteilung von Bewilligungen und den Vollzug des Betäubungsmittelgesetzes2),
-vollzieht die eidgenössische und kantonale Gesetzgebung im Bereich
-der ansteckenden Krankheiten (Epidemiengesetz3),),
-ist Mitglied des kantonalen Führungsstabes und koordiniert den Sanitätsdienst in ausserordentlichen Lagen,
-überwacht den Vollzug des legalisierten Schwangerschaftsabbruchs.
-
 Art. 9
 1
 
 811.11
 
+ist im Rahmen der Substitutionsbehandlungen zuständig für die Erteilung von Bewilligungen und den Vollzug des Betäubungsmittelgesetzes7),
+vollzieht die eidgenössische und kantonale Gesetzgebung im Bereich
+der ansteckenden Krankheiten (Epidemiengesetz8),),
+ist Mitglied des kantonalen Führungsstabes und koordiniert den Sanitätsdienst in ausserordentlichen Lagen,
+überwacht den Vollzug des legalisierten Schwangerschaftsabbruchs.
 Veterinärdienst
 
 Dem Veterinärdienst obliegen insbesondere die folgenden Aufgaben: Er
@@ -168,32 +167,35 @@ e)
 
 f)
 
-vollzieht das Lebensmittelgesetz4) in den Bereichen Tierhaltung, Primärproduktion Milch, Schlachtung und Teilen der Fleischproduktion,
-vollzieht das Landwirtschaftsgesetz5) im Bereich Primärproduktion
+vollzieht das Lebensmittelgesetz9) in den Bereichen Tierhaltung, Primärproduktion Milch, Schlachtung und Teilen der Fleischproduktion,
+vollzieht das Landwirtschaftsgesetz10) im Bereich Primärproduktion
 Milch,
-vollzieht das Heilmittelgesetz6) im Bereich Tierarzneimittel7),
+vollzieht das Heilmittelgesetz11) im Bereich Tierarzneimittel12),
 ist zuständig für die Erteilung der Berufsausübungsbewilligungen und
 die Überwachung der Praxen von Tierärztinnen und Tierärzten sowie
-von Tierheilpraktikerinnen und Tierheilpraktikern8),
+von Tierheilpraktikerinnen und Tierheilpraktikern13),
 erteilt Bewilligungen und überwacht bestehende Privatapotheken von
-Tierärztinnen und Tierärzten sowie von Tierheilpraktikerinnen und Tierheilpraktikern,
-erteilt Betriebsbewilligungen für weitere tierarzneimittelführende Betriebe, vorbehältlich der Zuständigkeit von Bundesstellen und der Fachstelle Gesundheitsfachpersonen und Heilmittelkontrolle.
+Tierärztinnen und Tierärzten sowie von Tierheilpraktikerinnen und
+Tierheilpraktikern,
+erteilt Betriebsbewilligungen für weitere tierarzneimittelführende
+Betriebe, vorbehältlich der Zuständigkeit von Bundesstellen und der
+Fachstelle Gesundheitsfachpersonen und Heilmittelkontrolle.
 
-2)
+7)
 
 BetmG (SR 812.121)
 EpG (SR 818.101)
-4)
+9)
 LMG (SR 817.0)
-5)
+10)
 LwG (SR 910.1)
-6)
+11)
 HMG (SR 812.21)
-7)
+12)
 Vgl. Tierarzneimittelverordnung (TAMV; SR 812.212.27)
-8)
+13)
 Vgl. Art. 16 V über die Gesundheitsfachpersonen (bGS 811.13)
-3)
+8)
 
 3
 
@@ -221,22 +223,17 @@ f)
 g)
 h)
 
-sorgt für die Arzneimittelsicherheit und setzt die amtlichen und gesundheitspolizeilichen Belange gemäss eidgenössischer und kantonaler
-Gesetzgebung um,
+sorgt für die Arzneimittelsicherheit und setzt die amtlichen und gesundheitspolizeilichen Belange gemäss eidgenössischer und kantonaler Gesetzgebung um,
 erteilt Bewilligungen für Apotheken, Drogerien, Praxen, Blutlager in
 den Bereichen der Heilmittel und Zulassung von Spezialitäten in kleinen Mengen; sie erteilt und entzieht im Weiteren in ihrem Bereich
 Sonderbewilligungen für die Abgabe bzw. Anwendung von Heilmitteln,
-regelt die Zulassung von Hausspezialitäten in kleinen Mengen gemäss
-Art. 9 Abs. 2 Heilmittelgesetz1),
-überwacht die Herstellung, den Vertrieb und die Inverkehrbringung von
-Arzneimitteln, Medizinprodukten, Blutlagern und Betäubungsmitteln,
-die der Arzneimittelgesetzgebung unterstellt sind,
-ist gemäss Art. 66 Abs. 3 HMG für Verwaltungsmassnahmen zuständig
-und ist mit dem Vollzug desselben nach Art. 58 betraut,
-vollzieht die Verordnung über die Gesundheitsfachpersonen2) in ihrem
-Bereich,
-vollzieht das Prüfungsreglement über die Heilpraktiker,3)
-vollzieht das eidgenössische Medizinalberufegesetz4).
+regelt die Zulassung von Hausspezialitäten in kleinen Mengen gemäss Art. 9 Abs. 2 Heilmittelgesetz14),
+überwacht die Herstellung, den Vertrieb und die Inverkehrbringung
+von Arzneimitteln, Medizinprodukten, Blutlagern und Betäubungsmitteln, die der Arzneimittelgesetzgebung unterstellt sind,
+ist gemäss Art. 66 Abs. 3 HMG für Verwaltungsmassnahmen zuständig und ist mit dem Vollzug desselben nach Art. 58 betraut,
+vollzieht die Verordnung über die Gesundheitsfachpersonen15) in ihrem Bereich,
+vollzieht das Prüfungsreglement über die Heilpraktiker,16)
+vollzieht das eidgenössische Medizinalberufegesetz17).
 
 2
 
@@ -246,15 +243,15 @@ Der Veterinärdienst ist für Betriebe zuständig, deren Sortiment überwiegend 
 Das Departement bezeichnet eine zentrale Stelle für die Administration und
 Verwaltung der Dossiers aller Gesundheitsfachpersonen gemäss Gesundheitsgesetz.
 
-1)
+14)
 
 HMG (SR 812.21)
 bGS 811.13
-3)
+16)
 bGS 811.11.1
-4)
+17)
 MedBG (SR 811.11)
-2)
+15)
 
 4
 
@@ -276,11 +273,12 @@ b)
 
 c)
 
-vollzieht die Aufgaben in den Bereichen Beratung, Früherkennung und
-Prävention gemäss Einführungsgesetz zum Bundesgesetz über die
-Betäubungsmittel1),
-ist zuständig für die Beratung von Personen mit Alkoholproblemen und
-anderen substanzgebundenen und substanzungebundenen Suchtformen,
+vollzieht die Aufgaben in den Bereichen Beratung, Früherkennung
+und Prävention gemäss Einführungsgesetz zum Bundesgesetz über
+die Betäubungsmittel18),
+ist zuständig für die Beratung von Personen mit Alkoholproblemen
+und anderen substanzgebundenen und substanzungebundenen
+Suchtformen,
 koordiniert, plant, organisiert und begleitet Aktionen, Projekte, Veranstaltungen und Anlässe im Bereich Prävention und Gesundheitsförderung in Gemeinden, Schulen, Betrieben und Vereinen.
 
 Art. 12
@@ -303,22 +301,16 @@ Heimaufsicht und -beratung
 
 1
 
-Die Aufgaben der Heimaufsicht und -beratung sind in der Heimverordnung2) festgelegt. *
-Art. 14
+Die Aufgaben der Heimaufsicht und -beratung sind in der Heimverordnung19) festgelegt. *
+Art. 14 *
 
-Spitexaufsicht und -beratung
+18)
+19)
 
-1
-
-Die Aufgaben der Spitexaufsicht und -beratung sind in der Spitex-Verordnung3) festgelegt.
-
-1)
-2)
-3)
+…
 
 bGS 813.21
 bGS 811.14
-bGS 812.113
 
 5
 
@@ -333,7 +325,7 @@ III. Leistungsvereinbarungen (Zuständigkeit und Inhalt)
 Art. 15
 1
 
-Der Regierungsrat1) und das Departement Gesundheit und Soziales 2) können Leistungsaufträge erteilen. *
+Der Regierungsrat20) und das Departement Gesundheit und Soziales 21) können Leistungsaufträge erteilen. *
 2
 
 Der Leistungsauftrag weist insbesondere die folgenden Merkmale auf: Er
@@ -354,8 +346,8 @@ m)
 n)
 o)
 
-1)
-2)
+20)
+21)
 
 6
 
@@ -372,8 +364,7 @@ regelt die Qualitätssicherung,
 umschreibt die Auflagen,
 regelt die Vertragsänderungen und die Vertragsauflösung,
 legt die Konsequenzen bei Nicht- oder Schlechterfüllung fest,
-regelt die Art der Leistungsüberprüfung (z.B. Selbstevaluation, externe
-QM-Firma),
+regelt die Art der Leistungsüberprüfung (z.B. Selbstevaluation, externe QM-Firma),
 bestimmt die Vertragsdauer,
 bestimmt den Gerichtsstand.
 
@@ -388,7 +379,7 @@ Art. 16
 811.11
 (4.)
 
-Bekämpfung des Suchtmittelmissbrauchs1)
+Bekämpfung des Suchtmittelmissbrauchs22)
 
 1
 
@@ -418,7 +409,7 @@ Bei Fest-, Kultur- und Sportanlässen auf Schularealen, die ausserhalb der
 Schulzeit stattfinden, können die Veranstaltenden abgegrenzte Raucherareale im Freien bezeichnen. *
 Art. 17
 
-Schutz vor Passivrauchen2)
+Schutz vor Passivrauchen23)
 
 1
 
@@ -441,12 +432,11 @@ Gemeinde Meldung. *
 
 …*
 
-1)
+22)
+23)
 
 Vgl. Art. 16 Abs. 2 Gesundheitsgesetz
 Vgl. Art. 17 Gesundheitsgesetz
-
-2)
 
 7
 
@@ -477,7 +467,7 @@ a)
 b)
 
 als Leistungserbringer nach Art. 36 des Bundesgesetzes über die
-Krankenversicherung1) zugelassen sind,
+Krankenversicherung24) zugelassen sind,
 in nach Art. 36a des Bundesgesetzes über die Krankenversicherung
 zugelassenen Einrichtungen arbeiten.
 
@@ -500,7 +490,7 @@ Inkrafttreten
 Die Verordnung tritt am 1. Januar 2008 in Kraft.
 
 Übergangsbestimmung der Änderung vom 13.04.2010 (lf. Nr. 1152): Raucherräume erfüllen die Anforderungen an die ausreichende Belüftung spätestens ab 1. Mai 2011.
-1)
+24)
 
 8
 
@@ -539,6 +529,7 @@ Beschluss
 27.09.2016
 27.09.2016
 27.09.2016
+20.12.2016
 
 Inkrafttreten
 01.05.2010
@@ -568,6 +559,7 @@ Inkrafttreten
 30.09.2016
 30.09.2016
 30.09.2016
+01.01.2017
 
 Element
 Art. 16 Abs. 3
@@ -597,6 +589,7 @@ Art. 19 Abs. 1
 Art. 6
 Art. 7
 Art. 7 Abs. 1
+Art. 14
 
 Änderung
 eingefügt
@@ -626,6 +619,7 @@ geändert
 aufgehoben
 Titel geändert
 geändert
+aufgehoben
 
 Lf. Nr. / Abl.
 1146 / 2009, S. 1673
@@ -655,6 +649,7 @@ Lf. Nr. / Abl.
 1321 / 2016, S. 1332
 1321 / 2016, S. 1332
 1321 / 2016, S. 1332
+1330 / 2016, S. 1710
 
 9
 
@@ -675,6 +670,7 @@ Art. 7
 Art. 7 Abs. 1
 Art. 7 Abs. 1, b)
 Art. 13 Abs. 1
+Art. 14
 Art. 15 Abs. 1
 Art. 16 Abs. 3
 Art. 17 Abs. 1
@@ -706,6 +702,7 @@ Beschluss
 27.09.2016
 13.12.2011
 11.05.2015
+20.12.2016
 11.05.2015
 15.12.2009
 15.12.2009
@@ -735,6 +732,7 @@ Inkrafttreten
 30.09.2016
 01.01.2012
 01.01.2016
+01.01.2017
 01.01.2016
 01.05.2010
 01.05.2010
@@ -764,6 +762,7 @@ Titel geändert
 geändert
 aufgehoben
 geändert
+aufgehoben
 geändert
 eingefügt
 aufgehoben
@@ -793,6 +792,7 @@ Lf. Nr. / Abl.
 1321 / 2016, S. 1332
 1200 / 2011, S. 1452
 1287 / 2015, S. 588
+1330 / 2016, S. 1710
 1287 / 2015, S. 588
 1146 / 2009, S. 1673
 1146 / 2009, S. 1673
