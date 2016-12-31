@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/594"
 title: "Ordonnance du 6 novembre 2002 relative à la loi fédérale sur le crédit à la consommation (OLCC)"
 short: "OLCC"
 lang: "fr"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/594/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-594-20160701-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/594/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-594-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 relative à la loi fédérale sur le crédit à la consommation
 (OLCC)
-du 6 novembre 2002 (Etat le 1er juillet 2016)
+du 6 novembre 2002 (Etat le 1er janvier 2017)
 
 Le Conseil fédéral,
 vu les art. 14, 23, al. 3, et 40, al. 3, de la loi fédérale du 23 mars 2001 sur le crédit
@@ -61,9 +61,9 @@ RS 221.214.1
 Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er juil. 2016
 (RO 2016 273).
 3
-Le taux d’intérêt maximal s’élève, jusqu’à fin 2016 à 10 % et à 12 % pour les crédits
-consentis sous la forme d’une avance (art. 1 de l’O du DFJP du 17 juin 2016, RO 2016
-2083).
+Le taux d’intérêt maximal s’élève, du 1er janv. 2017 au 31 déc. 2017 à 10 % et à 12 %
+pour les crédits consentis sous la forme d’une avance (art. 1 de l’O du DFJP sur le taux
+d’intérêt maximal pour les crédits à la consommation du 22 déc. 2016, RO 2017 477).
 4
 Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er mars 2006
 (RO 2006 95).
