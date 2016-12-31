@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "362.12"
 title: "Verordnung über die Prämienverbilligung in der Krankenpflegeversicherung"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/9574/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/9577/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2669"
 format: "pdf"
 ---
@@ -17,8 +17,7 @@ Verordnung
 über die Prämienverbilligung in der
 Krankenpflegeversicherung
 (Prämienverbilligungsverordnung, PVV)
-Vom 12. November 2002 (Stand 1. Juli 2016)
-
+Vom 12. November 2002 (Stand 1. Januar 2017)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf die §§ 2 Absatz 1, 8 Absatz 4, 8a Absatz 2, 9 Absatz 5 Buchstabe b, 11 Absatz 3, 13 Absatz 2 sowie 15 Absatz 1 des Einführungsgesetzes
 vom 25. März 19961) zum Bundesgesetz über die Krankenversicherung (EG
@@ -45,7 +44,7 @@ Verfahren (§ 8 Abs. 4 Satz 1 EG KVG)
 Die Prämienverbilligung wird anhand der Steuerveranlagung festgelegt. In
 den Spezialfällen gemäss Abschnitt C wird sie im Gesuchsverfahren festgelegt.
 
-1) SGS 362, GS 32.474
+1) GS 32.474, SGS 362
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -110,7 +109,7 @@ GS 34.0694
 § 8
 Wegzug in einen anderen Kanton
 1
-Bei Wegzug in einen anderen Kanton endet der Anspruch auf Prämienverbilligung am Ende des laufenden Jahres.
+Bei Wegzug in einen anderen Kanton endet der Anspruch auf Prämienverbilli gung am Ende des laufenden Jahres.
 
 2 Verfahren anhand der Steuerveranlagung
 § 9
@@ -236,13 +235,12 @@ zusammen durch die Steuerveranlagung als Steuersubjekte erfasst sind.
 
 GS 34.0694
 
-6
-
 362.12
 
+6
 § 14c *
 
-Einkommensuntergrenzen für günstige, wirtschaftliche Verhältnisse
+Einkommensuntergrenzen für günstige wirtschaftliche Verhältnisse
 1
 Personen, die ein Gesuch nach § 14a stellen, haben Anspruch auf Prämienverbilligung, wenn das massgebende Jahreseinkommen ihrer Eltern höchstens
 um den Faktor 2,75 grösser ist als die anspruchsabschliessende Obergrenze
@@ -251,18 +249,9 @@ der Prämienverbilligung1).
 2
 Leben die Eltern der gesuchstellenden Person nicht miteinander in ungetrennter Ehe, besteht Anspruch auf Prämienverbilligung, wenn das massgebende Jahreseinkommen beider Elternteile je einzeln die Grenze nach Absatz 1 nicht überschreitet.
 § 15 *
-Quellenbesteuerte Personen
-1
-Personen, die quellenbesteuert werden und im Kanton wohnen oder sich aufhalten, können der Ausgleichskasse bis zum 31. Dezember des Anspruchsjahres schriftlich ein Gesuch um Prämienverbilligung stellen.
-2
-Sie haben im dem Zuzugsjahr folgenden Kalenderjahr erstmals Anspruch auf
-Prämienverbilligung.
-3
-Das massgebende Jahreseinkommen für das Anspruchsjahr entspricht 70%
-des Bruttoeinkommens des Vor-Vorjahres. Im 1. Anspruchsjahr wird das im
-Zuzugsjahr erzielte Bruttoeinkommen auf 1 Jahr umgerechnet.
-4
-Die Berechnungseinheit wird analog zu § 9 Absatz 4 EG KVG bestimmt.
+
+…
+
 § 16
 
 Personen in einem Mitgliedstaat der Europäischen
@@ -276,21 +265,10 @@ schriftlich ein Gesuch um Prämienverbilligung einreichen. *
 Sie haben im Kalenderjahr, das dem Krankenpflegeversicherungsbeginn
 folgt, erstmals Anspruch auf Prämienverbilligung.
 3
-Der Anspruch erlischt unterjährig auf den Zeitpunkt hin, in dem die Krankenpflegeversicherungsvoraussetzungen nicht mehr erfüllt sind.
+Der Anspruch erlischt unterjährig auf den Zeitpunkt hin, in dem die Kranken pflegeversicherungsvoraussetzungen nicht mehr erfüllt sind.
 4
 Das massgebende Jahreseinkommen für das Anspruchsjahr entspricht 80%
 des der Kaufkraft im Wohnland angepassten Bruttoeinkommens des vorangehenden Jahres. Im 1. Anspruchsjahr wird das im Jahr des Beginns der Krankenpflegeversicherung erzielte Bruttoeinkommen auf 1 Jahr umgerechnet.
-
-1) SGS 362.1, GS 35.1060
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0694
-
-362.12
-
-7
-
 § 17
 Weitere anspruchsberechtigte Personen
 1
@@ -302,9 +280,20 @@ wird für das Anspruchsjahr anhand der rechtskräftigen Steuerveranlagung für
 das Vorjahr ermittelt.
 3
 Die Berechnungseinheit wird analog zu § 9 Absatz 4 EG KVG, jedoch basierend auf den Verhältnissen des Vorjahres bestimmt.
-4
+1) GS 35.1060, SGS 362.1
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0694
+
+362.12
+
+7
+
 Die Auszahlung der Prämienverbilligung ist bis zum Vorliegen rechtskräftiger
 Steuerdaten sistiert.
+4
+
 § 18
 Personen in veränderten Verhältnissen (§ 9a Abs. 1 EG KVG)
 1
@@ -337,6 +326,16 @@ Die Berechnung und Auszahlung der Prämienverbilligung erfolgen gemäss
 
 …
 
+4bis Verfahren für quellenbesteuerte Personen *
+§ 18c * Quellenbesteuerte Personen
+1
+Personen, die im Quellensteuerregister erfasst sind, stellt die Ausgleichskasse von Amtes wegen ein Gesuchs- oder ein Antragsformular zu.
+2
+Personen, die nicht im Quellensteuerregister erfasst sind oder nach Absatz 1
+kein Gesuchs- oder Antragsformular erhalten haben und im Kanton wohnen
+oder sich aufhalten, können der Ausgleichskasse bis zum 31. Dezember des
+Anspruchsjahres schriftlich ein Gesuch um Prämienverbilligung stellen.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0694
@@ -344,8 +343,18 @@ GS 34.0694
 362.12
 
 8
-5 Schlussbestimmungen
 
+Sie haben im dem Zuzugsjahr folgenden Kalenderjahr erstmals Anspruch auf
+Prämienverbilligung.
+4
+Das massgebende Jahreseinkommen für das Anspruchsjahr entspricht 70%
+des Bruttoeinkommens des Vor-Vorjahres. Im 1. Anspruchsjahr wird das im
+Zuzugsjahr erzielte Bruttoeinkommen auf 1 Jahr umgerechnet.
+5
+Die Berechnungseinheit wird analog zu § 9 Absatz 4 EG KVG1) bestimmt.
+3
+
+5 Schlussbestimmungen
 § 19
 Einspracheverfahren (§ 15 Abs. 1 EG KVG)
 1
@@ -364,32 +373,22 @@ Die Einsprache ist innert 30 Tagen seit Zustellung des Antragsformulars oder
 der Verfügung schriftlich und begründet der Ausgleichskasse einzureichen.
 3
 Das Einspracheverfahren ist parteientschädigungs- und kostenlos. Für das
-Verfahren gilt im Weiteren das Verwaltungsverfahrensgesetz 1).
+Verfahren gilt im Weiteren das Verwaltungsverfahrensgesetz 2).
 § 20
 Aufhebung bisherigen Rechts
 1
 Es werden aufgehoben:
 a.
-die Verordnung vom 3. Oktober 1995 2) über den Vollzug der Prämienverbilligung in der Krankenversicherung (Verordnung I zur Prämienverbilligung),
+die Verordnung vom 3. Oktober 1995 3) über den Vollzug der Prämienverbilligung in der Krankenversicherung (Verordnung I zur Prämienverbilligung),
 b.
-die Verordnung vom 3. Oktober 1995 3) über die Zuständigkeiten beim
+die Verordnung vom 3. Oktober 1995 4) über die Zuständigkeiten beim
 Vollzug der Prämienverbilligung in der Krankenversicherung (Verordnung
 II zur Prämienverbilligung),
 c.
-die Verordnung vom 24. September 1996 4) über den Zahlungsverzug von
+die Verordnung vom 24. September 1996 5) über den Zahlungsverzug von
 Krankenversicherten,
 d.
-die Verordnung vom 7. November 20005) über die Richtprämie für die Prämienverbilligung in der Krankenpflegeversicherung,
-e.
-die Verordnung vom 17. Oktober 20006) über die Prämienverbilligung in
-der Krankenversicherung im Jahre 2002,
-f.
-der Regierungsratsbeschluss Nr. 1634 vom 16. Oktober 2001 7) über die
-Anpassung der Krankenversicherungsprämienverbilligung für 2002.
-§ 21
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. Januar 2003 in Kraft.
+die Verordnung vom 7. November 2000 6) über die Richtprämie für die Prämienverbilligung in der Krankenpflegeversicherung,
 
 1)
 2)
@@ -397,15 +396,38 @@ Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 4)
 5)
 6)
-7)
 
-SGS 175, GS 29.677
+GS 32.474, SGS 362
+GS 29.677, SGS 175
 GS 32.257, SGS 362.12
 GS 32.263, SGS 362.13
 GS 32.564, SGS 362.14
 GS 33.1405, SGS 362.15
-GS 33.1361, SGS 362.16
-Nicht publiziert.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0694
+
+9
+
+362.12
+
+e.
+
+die Verordnung vom 17. Oktober 20001) über die Prämienverbilligung in
+der Krankenversicherung im Jahre 2002,
+der Regierungsratsbeschluss Nr. 1634 vom 16. Oktober 2001 2) über die
+Anpassung der Krankenversicherungsprämienverbilligung für 2002.
+
+f.
+
+§ 21
+Inkrafttreten
+1
+Diese Verordnung tritt am 1. Januar 2003 in Kraft.
+
+1) GS 33.1361, SGS 362.16
+2) Nicht publiziert.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -413,7 +435,7 @@ GS 34.0694
 
 362.12
 
-9
+10
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -812,7 +834,7 @@ GS 34.0694
 
 362.12
 
-10
+11
 Beschluss
 
 Inkraft seit
@@ -943,13 +965,43 @@ eingefügt
 
 GS 2016.024
 
+05.07.2016
+
+01.01.2017
+
+§ 15
+
+aufgehoben
+
+GS 2016.030
+
+05.07.2016
+
+01.01.2017
+
+Titel 4bis
+
+eingefügt
+
+GS 2016.030
+
+05.07.2016
+
+01.01.2017
+
+§ 18c
+
+eingefügt
+
+GS 2016.030
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0694
 
 362.12
 
-11
+12
 
 Änderungstabelle - Nach Artikel
 Element
@@ -1348,7 +1400,7 @@ GS 34.0694
 
 362.12
 
-12
+13
 Element
 
 Beschluss
@@ -1378,6 +1430,16 @@ GS 2014.101
 totalrevidiert
 
 GS 37.775
+
+§ 15
+
+05.07.2016
+
+01.01.2017
+
+aufgehoben
+
+GS 2016.030
 
 § 16 Abs. 1
 
@@ -1468,6 +1530,26 @@ GS 37.775
 aufgehoben
 
 GS 37.775
+
+Titel 4bis
+
+05.07.2016
+
+01.01.2017
+
+eingefügt
+
+GS 2016.030
+
+§ 18c
+
+05.07.2016
+
+01.01.2017
+
+eingefügt
+
+GS 2016.030
 
 § 19 Abs. 1, lit. e.
 
