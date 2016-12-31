@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "812.11"
 title: "Spitalversorgungsgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/105565/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/105569/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20147"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 812.11
 
 Spitalversorgungsgesetz (SpVG)
-vom 13.06.2013 (Stand 01.01.2014)
+vom 13.06.2013 (Stand 01.01.2017)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 41 der Kantonsverfassung 1) und gestützt auf das Bundesgesetz vom 18. März 1994 über die Krankenversicherung (KVG)2),
@@ -144,18 +144,13 @@ Spitalversorgung zusätzlich zu denjenigen erbracht, die aufgrund der Leistungsa
 Art. 9
 2. Inhalt
 1
-Die Leistungsverträge regeln insbesondere
-a
-b
-c
-d
-e
-
-die zu erbringenden Leistungen,
-die Abgeltung,
-die Ziele und die Überprüfung der Zielerreichung,
-die allfällige Pflicht zur Zusammenarbeit,
-die Bereitstellung der notwendigen Daten und Informationen.
+Die Leistungsverträge regeln zusätzlich zu den Vorgaben gemäss der Staatsbeitragsgesetzgebung die allfällige Pflicht zur Zusammenarbeit mit anderen
+Leistungserbringern. *
+a* …
+b* …
+c* …
+d* …
+e* …
 2
 Werden Leistungsverträge mit Leistungserbringern abgeschlossen, für welche
 die Pflichten dieses Gesetzes nicht gelten, können diese vertraglich zu deren
@@ -283,7 +278,7 @@ BSG 842.11
 Art. 19
 Rechtsform
 1
-Die RSZ werden als Aktiengesellschaften nach Artikel 620 ff. des Obligationenrechts (OR)1) geführt. Sie verfolgen einen öffentlichen Zweck im Sinn der
+Die RSZ werden als Aktiengesellschaften nach Artikel 620 ff. des Obligationenrechts (OR)2) geführt. Sie verfolgen einen öffentlichen Zweck im Sinn der
 Steuergesetzgebung.
 2
 
@@ -323,7 +318,7 @@ oder mehrere Direktionen delegieren.
 Er berücksichtigt bei der Wahl des Verwaltungsrats eines RSZ die regionalen
 Interessen im Rahmen der ihm zustehenden Aktionärsrechte angemessen. Die
 Mitglieder des Verwaltungsrats dürfen nicht der kantonalen Verwaltung angehören.
-1)
+2)
 
 SR 220
 
@@ -2153,18 +2148,48 @@ BSG 860.1
 Änderungstabelle - nach Beschluss
 Beschluss
 13.06.2013
+09.09.2015
+09.09.2015
+09.09.2015
+09.09.2015
+09.09.2015
+09.09.2015
 
 Inkrafttreten
 01.01.2014
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Element
 Erlass
+Art. 9 Abs. 1
+Art. 9 Abs. 1, a
+Art. 9 Abs. 1, b
+Art. 9 Abs. 1, c
+Art. 9 Abs. 1, d
+Art. 9 Abs. 1, e
 
 Änderung
 Erstfassung
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 
 BAG-Fundstelle
 13-89
+16-079
+16-079
+16-079
+16-079
+16-079
+16-079
 
 45
 
@@ -2173,15 +2198,45 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 9 Abs. 1
+Art. 9 Abs. 1, a
+Art. 9 Abs. 1, b
+Art. 9 Abs. 1, c
+Art. 9 Abs. 1, d
+Art. 9 Abs. 1, e
 
 Beschluss
 13.06.2013
+09.09.2015
+09.09.2015
+09.09.2015
+09.09.2015
+09.09.2015
+09.09.2015
 
 Inkrafttreten
 01.01.2014
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Änderung
 Erstfassung
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 
 BAG-Fundstelle
 13-89
+16-079
+16-079
+16-079
+16-079
+16-079
+16-079
