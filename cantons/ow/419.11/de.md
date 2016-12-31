@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "419.11"
 title: "Verordnung über die Ausrichtung von Ausbildungsbeiträgen"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/69266/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/236806/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13546"
 format: "pdf"
 ---
@@ -13,9 +13,9 @@ format: "pdf"
 Verordnung
 über die Ausrichtung von Ausbildungsbeiträgen
 (Stipendienverordnung)
-vom 16. April 2014 (Stand 1. August 2014)
+vom 16. April 2014 (Stand 1. Januar 2017)
 Der Kantonsrat des Kantons Obwalden,
-gestützt auf Artikel 47 Absatz 2 des Bildungsgesetzes vom 16. Mai 2006 1),
+gestützt auf Artikel 47 Absatz 2 des Bildungsgesetzes vom 16. Mai 20061),
 beschliesst:
 1. Allgemeine Bestimmungen
 Art. 1
@@ -41,8 +41,10 @@ Grundsatz
 
 1
 
-Der Kanton leistet im Rahmen dieser Verordnung Ausbildungsbeiträge in
-Form von Stipendien und/oder Darlehen an die Ausbildungs- und Lebenshaltungskosten während der Erstausbildung auf der Sekundarstufe II (eingeschlossen Brückenangebote und Passerellen) sowie auf der Tertiärstufe und während der Zweitausbildung.
+Der Kanton leistet im Rahmen dieser Verordnung Ausbildungsbeiträge
+in Form von Stipendien und/oder Darlehen an die Ausbildungs- und
+Lebenshaltungskosten während der Erstausbildung auf der Sekundarstufe II (eingeschlossen Brückenangebote und Passerellen) sowie auf der
+Tertiärstufe und während der Zweitausbildung.
 2
 
 Die Ausbildungsfinanzierung ist in erster Linie Sache der Erziehungsberechtigten und weiterer Personen, soweit die Gesetzgebung sie hierzu
@@ -96,7 +98,9 @@ a. beitragsberechtigte Ausbildungen
 1
 
 Als beitragsberechtigt gelten Ausbildungen auf der Sekundarstufe II und
-der Tertiärstufe (Tertiär A und B). Falls Art. 7 Abs. 4 dieser Verordnung angewendet wird, gelten auch Ausbildungen auf der Volksschulstufe als beitragsberechtigt.
+der Tertiärstufe (Tertiär A und B). Falls Art. 7 Abs. 4 dieser Verordnung
+angewendet wird, gelten auch Ausbildungen auf der Volksschulstufe als
+beitragsberechtigt.
 2
 
 Auf der Tertiärstufe sind höchstens zwei Ausbildungen beitragsberechtigt.
@@ -247,17 +251,16 @@ Die zumutbare Eigen- und Fremdleistung bestimmt sich nach dem anrechenbaren Eink
 gemäss Absatz 2.
 2
 
-Das anrechenbare Einkommen wird gemäss Art. 7a der Verordnung zum
-Einführungsgesetz zum Krankenversicherungsgesetz 4) (Anspruch auf Prämienverbilligung) ermittelt. Bei steuerlichen Ermessensveranlagungen
+Das anrechenbare Einkommen wird gemäss Art. 7a der Verordnung
+zum Einführungsgesetz zum Krankenversicherungsgesetz4) (Anspruch auf
+Prämienverbilligung) ermittelt. Bei steuerlichen Ermessensveranlagungen
 und bei fehlenden, nicht aktuellen oder nicht rechtskräftigen Steuerveranlagungen muss die gesuchstellende Person das anrechenbare Einkommen nachweisen.
 3
 
 Hat die gesuchstellende Person die Erstausbildung abgeschlossen und
-das 25. Altersjahr vollendet oder war sie vor Beginn der neuen Ausbildung
-während mindestens vier Jahren durch eigene Erwerbstätigkeit finanziell
-unabhängig oder führte sie den Haushalt der eigenen Familie, werden die
-zumutbaren Leistungen der Erziehungsberechtigten nur noch teilweise
-berücksichtigt.
+das 25. Altersjahr vollendet oder war sie vor Beginn der neuen Ausbildung während mindestens vier Jahren durch eigene Erwerbstätigkeit finanziell unabhängig oder führte sie den Haushalt der eigenen Familie,
+werden die zumutbaren Leistungen der Erziehungsberechtigten nur noch
+teilweise berücksichtigt.
 4
 
 Der Regierungsrat regelt weitere Einzelheiten zum anrechenbaren Einkommen, insbesondere zu Vollzeitausbildungen und zum Einbezug des
@@ -295,9 +298,7 @@ Der Regierungsrat legt Höchst- und Mindestansätze für die Ausbildungsbeiträg
 in Ausführungsbestimmungen fest.
 2
 
-Er regelt das Verhältnis von Stipendien zu Darlehen für die Erstausbildung auf der Tertiärstufe in Ausführungsbestimmungen. Vom berechneten
-Ausbildungsbeitrag dürfen höchstens 20 Prozent als Darlehen ausbezahlt
-werden.
+Er regelt das Verhältnis von Stipendien zu Darlehen für die Erstausbildung auf der Tertiärstufe in Ausführungsbestimmungen. Vom berechneten Ausbildungsbeitrag dürfen höchstens 30 Prozent als Darlehen ausbezahlt werden. *
 Art. 14
 
 Dauer der Beitragsgewährung
@@ -407,9 +408,14 @@ Ursprüngliche Fundstelle: OGS 2014, 18
 Botschaft und Entwurf des Regierungsrats vom 17. Dezember 2013,
 Kantonsratssitzung vom 16. April 2014 (23.14.02)
 Aufgebobene Erlasse:
-Verordnung über Ausbildungsbeiträge vom 23. April 1992 (OGS 1993, 22,
-OGS 1997, 116, OGS 2001, 83, OGS 2004, 73, OGS 2007, 13, OGS
+Verordnung über Ausbildungsbeiträge vom 23. April 1992 (OGS 1993,
+22, OGS 1997, 116, OGS 2001, 83, OGS 2004, 73, OGS 2007, 13, OGS
 2007, 38, OGS 2012, 29 und 43)
+Geändert durch:
+- das Gesetz über das Konsolidierungs- und Aufgabenüberprüfungspaket
+vom 19. Mai 2016 (OGS 2016, 35), Botschaft und Vorlage des Regierungsrats vom 15. Dezember 2015, Kantonsratssitzungen vom 14. April
+und 19. Mai 2016 (22.15.07), in Kraft seit 1. Januar 2017 (OGS 2016, 35
+und 44)
 
 8
 
@@ -427,14 +433,19 @@ Element
 Fundstelle
 
 16.04.2014
+19.05.2016
 
 01.08.2014
+01.01.2017
 
 Erlass
+Art. 13 Abs. 2
 
 Erstfassung
+geändert
 
 OGS 2014, 18
+OGS 2016, 35
 
 9
 
@@ -452,13 +463,18 @@ Inkrafttreten
 Fundstelle
 
 Erlass
+Art. 13 Abs. 2
 
 16.04.2014
+19.05.2016
 
 01.08.2014
+01.01.2017
 
 Erstfassung
+geändert
 
 OGS 2014, 18
+OGS 2016, 35
 
 10
