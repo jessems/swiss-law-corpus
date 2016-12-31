@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "165.100"
 title: "Gesetz betreffend die Versicherung der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt bei Unfall und Krankheit"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/165.100/versions/2262/show_as_json"
+version: "2017-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/165.100/versions/3993/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4106"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz betreffend die Versicherung der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt bei Unfall und Krankheit
 
-Vom 29. April 1992 (Stand 1. Januar 2013)
+Vom 29. April 1992 (Stand 1. Januar 2017)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -47,7 +47,7 @@ beschliesst:
 
 <sup>2</sup> Die Prämien für die Versicherung der Berufsunfälle und Berufskrankheiten trägt der Kanton. \*
 
-<sup>3</sup> Alle Mitarbeitenden haben von ihrem Bruttolohn und den bei der SUVA versicherten Zulagen an die Prämie für die Nichtberufsunfallversicherung einen Beitrag zu leisten. Dieser beträgt einen Drittel desjenigen Prozentsatzes, der von der SUVA jährlich als Prämie für die Nichtberufsunfallversicherung festgelegt wird. \*
+<sup>3</sup> Die Prämien für die obligatorische Versicherung der Nichtberufsunfälle gehen zu zwei Dritteln zu Lasten der Arbeitnehmenden und zu einem Drittel zu Lasten des Kantons. \*
 
 ###### § 4 \*
 
@@ -157,7 +157,6 @@ KB 06.05.1992
 | 11.01.2012 | 01.01.2013 | § 1 | totalrevidiert | - |
 | 11.01.2012 | 01.01.2013 | § 2 | totalrevidiert | - |
 | 11.01.2012 | 01.01.2013 | § 3 Abs. 2 | geändert | - |
-| 11.01.2012 | 01.01.2013 | § 3 Abs. 3 | geändert | - |
 | 11.01.2012 | 01.01.2013 | § 4 | totalrevidiert | - |
 | 11.01.2012 | 01.01.2013 | § 5 | totalrevidiert | - |
 | 11.01.2012 | 01.01.2013 | § 6 | totalrevidiert | - |
@@ -171,6 +170,7 @@ KB 06.05.1992
 | 11.01.2012 | 01.01.2013 | § 14 | totalrevidiert | - |
 | 11.01.2012 | 01.01.2013 | § 15 | totalrevidiert | - |
 | 11.01.2012 | 01.01.2013 | § 16 | aufgehoben | - |
+| 09.03.2016 | 01.01.2017 | § 3 Abs. 3 | geändert | KB 12.03.2016 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -181,7 +181,7 @@ KB 06.05.1992
 | Titel II. | 17.11.1999 | 01.07.2000 | eingefügt | - |
 | § 2 | 11.01.2012 | 01.01.2013 | totalrevidiert | - |
 | § 3 Abs. 2 | 11.01.2012 | 01.01.2013 | geändert | - |
-| § 3 Abs. 3 | 11.01.2012 | 01.01.2013 | geändert | - |
+| § 3 Abs. 3 | 09.03.2016 | 01.01.2017 | geändert | KB 12.03.2016 |
 | § 4 | 11.01.2012 | 01.01.2013 | totalrevidiert | - |
 | § 5 | 11.01.2012 | 01.01.2013 | totalrevidiert | - |
 | § 6 | 11.01.2012 | 01.01.2013 | totalrevidiert | - |
