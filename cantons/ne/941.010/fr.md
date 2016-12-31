@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "941.010"
 title: "Règlement d'exécution des lois sur la police du commerce et sur les établissements publics"
 lang: "fr"
-version: "2015-05-01"
-source: "https://www.lexfind.ch/tolv/59209/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/59214/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11206"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ d'exécution des lois sur la police du commerce et sur les
 
 Etat au
 er
-1 mai 2015
+1 janvier 2017
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur la police du commerce (LPCom), du 18 février 20141),
@@ -59,13 +59,11 @@ g) les éventuelles charges et conditions.
 Modification de
 l'autorisation
 
-Art. 3 1La modification de clauses de l'autorisation requiert le dépôt d'une
+Art. 33) 1La modification de clauses de l'autorisation requiert le dépôt d'une
 demande de modification.
 2
 
 L'activité peut être poursuivie durant la procédure de modification:
-
-a) si elle reste conforme aux clauses de l'autorisation ou;
 o
 
 FO 2014 N 51
@@ -73,13 +71,15 @@ FO 2014 N 51
 RSN 941.01
 2)
 RSN 933.10
+3)
+er
+Teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 janvier 2017
 
 1
 
 941.010
-b) si elle n'est plus conforme aux clauses de l'autorisation en ce qui concerne
-l'article 2, lettre b, pour autant que la demande porte sur la modification de
-ces clauses.
+a) si elle reste conforme aux clauses de l'autorisation ou;
+b) si elle porte sur l'identité de la personne responsable.
 Délais
 1. autorisation
 
@@ -128,25 +128,29 @@ b) la personne qui en exerce la présidence les remplit, dans les autres cas.
 2
 
 Une collectivité publique, un établissement de droit public ou une institution au
-sens de la loi de santé (LS), du 6 février 19953), sont considérés comme
+sens de la loi de santé (LS), du 6 février 19954), sont considérés comme
 entités remplissant d'office les conditions d'octroi de l'autorisation selon l'article
 17 LPCom.
 Documents requis
 
-Art. 8 1L'absence de condamnation au sens de l'article 17, alinéa 1, lettre b,
+Art. 85) 1L'absence de condamnation au sens de l'article 17, alinéa 1, lettre b,
 LPCom est établie par la production d'un extrait du casier judiciaire datant de
 moins d'un mois, pour les activités suivantes:
 a) tenir un établissement public;
-b) organiser une loterie dont la valeur d'émission est supérieure à 5.000
+b) organiser une loterie dont la valeur d'émission est supérieure à 8'000
 francs;
 c) exercer le commerce de détail de boissons alcooliques;
 d) exercer une activité de détective ou d'agent d'investigation privé;
 e) exercer le tatouage, le maquillage permanent et le perçage;
-3)
+
+4)
+5)
 
 2
 
 RSN 800.1
+er
+Teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 janvier 2017
 
 941.010
 f) exercer l’octroi de crédits à la consommation et le courtage en crédit.
@@ -186,14 +190,17 @@ l'envoi d'une photocopie d'un de ces documents.
 Annonce de
 suppléance
 
-Art. 9 Si la personne responsable désigne un suppléant, elle en communique
-l'identité au service.
+Art. 96) Si la personne responsable désigne un suppléant, elle en
+communique l'identité au service.
+2
 
+Dans des cas particuliers, le service peut accepter la désignation de plus d’un
+suppléant.
 Présence de la
 personne
 responsable
 
-Art. 10 1La personne responsable doit exercer pleinement sa responsabilité
+Art. 107) 1La personne responsable doit exercer pleinement sa responsabilité
 par sa présence dans l'entreprise durant la plus grande partie de la durée de
 l'activité autorisée et par l'exercice de la direction opérationnelle de l'activité.
 2
@@ -203,8 +210,13 @@ responsable doit être présente dans l'entreprise selon ce que les usages de la
 branche prévoient pour un emploi à plein temps.
 3
 
-En l'absence de la personne responsable, le suppléant doit être présent dans
-l'entreprise lorsque l'activité autorisée y est exercée.
+En l'absence de la personne responsable, le ou les suppléants doivent être
+présents dans l'entreprise lorsque l’activité autorisée y est exercée.
+4
+
+Si toutefois l’activité est exercée plus de 84 heures par semaine, le suppléant
+doit être présent dans l’entreprise selon ce que les usages de la branche
+prévoient pour un emploi à plein temps.
 Remplacement de
 la personne
 responsable
@@ -216,6 +228,19 @@ l'autorisation doit la remplacer dans les meilleurs délais.
 Dans l'intervalle, le suppléant ou à défaut la personne qui dirige l'entité ou à
 défaut celle qui préside son organe décisionnel, est considéré comme
 personne responsable.
+
+6)
+7)
+
+er
+
+Teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 janvier 2017
+er
+Teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 janvier 2017
+
+3
+
+941.010
 Adresse postale
 
 Art. 12 1Le titulaire de l'autorisation ou la personne responsable doit disposer
@@ -229,10 +254,6 @@ l'autorisation
 
 Art. 13 1Les autorisations doivent être affichées à la vue du public selon les
 modalités suivantes:
-
-3
-
-941.010
 a) autorisation de tenir un établissement public: au lieu d'accueil principal;
 b) autorisation de tenir une piscine publique: à la caisse;
 c) autorisation d'organiser une loterie: à chaque lieu de vente de billets;
@@ -267,19 +288,30 @@ infractions répétées peuvent conduire à un retrait d'autorisation.
 2
 
 Il ne constitue pas une décision au sens de la loi sur la procédure et la
-juridiction administratives (LPJA), du 27 juin 19794).
+juridiction administratives (LPJA), du 27 juin 19798).
 
 CHAPITRE 3
 Etablissements publics, maisons de jeu et logements de vacances
 Exemption
 
-Art. 16 Les établissements publics temporaires qui font partie d'une
-manifestation publique ne sont pas soumis à autorisation.
+Art. 169) Les établissements publics qui font partie d'une manifestation
+publique ne sont pas soumis à autorisation.
 
 Emplacement
 
 Art. 17 1L'autorisation de tenir un établissement public est liée à un
 établissement défini.
+
+8)
+9)
+
+4
+
+RSN 152.130
+er
+Teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 janvier 2017
+
+941.010
 2
 
 Une entité peut être titulaire de plusieurs autorisations, pour des
@@ -287,26 +319,20 @@ Une entité peut être titulaire de plusieurs autorisations, pour des
 Domaines
 d'activité et taille
 
-Art. 18 1L'autorisation précise les domaines d'activité selon les catégories
+Art. 1810) 1L'autorisation précise les domaines d'activité selon les catégories
 suivantes:
 a) hôtellerie;
 b) camping;
 c) logement d'hôtes;
 d) remise de boissons;
-4)
-
-4
-
-RSN 152.130
-
-941.010
 e) remise de denrées alimentaires préemballées acquises de tiers;
 f) préparation et remise de denrées alimentaires;
 g) organisation régulière de danses publiques;
 h) organisation régulière d'attractions;
 i) offre régulière de jeux publics;
 j) utilisation régulière de sonorisation ou de faisceau laser;
-k) accueil de manifestations.
+k) accueil de manifestations;
+l) prostitution.
 2
 
 Le domaine d'activité est considéré comme régulier s'il excède 10 jours par
@@ -324,7 +350,7 @@ matière de
 denrées
 alimentaires
 
-Art. 19 1Sont soumis à l'exigence d'un concept d'autocontrôle selon l'article
+Art. 1911) 1Sont soumis à l'exigence d'un concept d'autocontrôle selon l'article
 17, alinéa 2, LPCom les établissements qui exercent des activités énumérées
 à l'article 18, alinéa 1, lettres d à f.
 2
@@ -351,17 +377,29 @@ b) requérir que les directives de travail lui soient remises dans une traductio
 française si elles sont rédigées dans une autre langue.
 6
 
-Les établissements publics temporaires sont soumis à des exigences
-d'autocontrôle limitées à la traçabilité des denrées alimentaires et à des
-directives de travail conformes aux bonnes pratiques d'hygiène.
+Abrogé.
+
 Accès aux locaux
 par le requérant
 
 Art. 20 Le titulaire du permis d’exploiter et le titulaire de l’autorisation doivent
 permettre au requérant d’une future autorisation agréée par le titulaire du
+
+10)
+
+er
+
+Teneur selon R du 14 décembre 2016 (RSN 941.71; FO 2016 N° 50) avec effet au 1 janvier
+2017
+11)
+er
+Teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 janvier 2017
+
+5
+
+941.010
 permis d’exploiter, de visiter l’établissement public dans toute la mesure
 nécessaire à l’élaboration du concept d’autocontrôle.
-
 Logements de
 vacances
 
@@ -379,10 +417,6 @@ c) sont généralement loués pour des durées prédéfinies.
 
 Le logement mis à disposition de tiers à titre onéreux par celui qui y habite est
 assimilé à un logement de vacances durant la période de mise à disposition.
-
-5
-
-941.010
 3
 
 Les logements de vacances ne relèvent pas de l'hôtellerie ou de la
@@ -403,7 +437,7 @@ cette conformité.
 Le service peut en tout temps requérir du titulaire de l'autorisation la
 communication du dernier rapport de la commission de salubrité publique
 relatif à son établissement.
-Contrôle des hôtes Art. 23
+Contrôle des hôtes Art. 2312)
 
 1
 
@@ -415,8 +449,9 @@ La transmission est effectuée par le guichet unique.
 
 3
 
-Pour les très petits établissements, le service peut autoriser une autre forme
-de transmission.
+Pour les petits établissements totalisant moins de cinquante nuitées par
+année civile ou rencontrant des situations particulières, le service peut, avec
+l’accord préalable de la police, autoriser une autre forme de transmission.
 Mandat de
 prestations
 
@@ -439,9 +474,24 @@ contenu et à la procédure de délivrance du permis.
 Prolongations
 occasionnelles
 
-Art. 26 1Les prolongations occasionnelles selon l'article 20, alinéa 1, LEP
-doivent être émises en utilisant la prestation ad hoc du guichet unique, au plus
-tard une heure avant la fermeture ordinaire.
+Art. 2613) 1Les prolongations occasionnelles selon l'article 20, alinéa 1 LEP
+doivent être émises en utilisant la procédure ad hoc du guichet unique, au plus
+tard 48 heures avant la fermeture ordinaire. Dans des cas particuliers,
+
+12)
+13)
+
+6
+
+er
+
+Teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 janvier 2017
+er
+Teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 janvier 2017
+
+941.010
+notamment en cas de forte affluence, la prolongation peut être annoncée au
+plus tard une heure avant la fermeture ordinaire.
 2
 
 La commune peut bloquer temporairement la délivrance de prolongations
@@ -451,8 +501,8 @@ Prolongations
 permanentes
 1. secteurs exclus
 
-Art. 27 Le Conseil général délimite les éventuels secteurs à l'intérieur
-desquels des prolongations permanentes ne sont pas accordées.
+Art. 2714) La commune délimite les éventuels secteurs à l’intérieur desquels
+des prolongations permanentes ne sont pas accordées.
 
 2. procédure
 
@@ -469,9 +519,6 @@ requérant et les opposants.
 Le Conseil communal rend une décision dans les 30 jours qui suivent:
 
 a) la fin de l'enquête publique s'il n'y a pas d'opposition;
-6
-
-941.010
 b) la fin de la procédure de conciliation s'il y a opposition.
 4
 
@@ -518,58 +565,73 @@ contre les nuisances sonores et les rayons laser s'ils sont utilisés dans un
 Redevance
 1. perception
 
-Art. 33 1La taxe de base est perçue pour l'année en cours, auprès de l'entité
-qui exploite l'établissement public au 1er janvier.
+Art. 3315) 1La taxe de base est perçue pour l'année en cours, auprès de
+l'entité qui exploite l'établissement public au 1er janvier.
+14)
+15)
+
+er
+
+Teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 janvier 2017
+er
+Teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 janvier 2017
+
+7
+
+941.010
 2
+
+En cas de cessation d'activité au cours du premier semestre, l'établissement
+peut demander la rétrocession de la moitié de la taxe de base.
+3
 
 En cas d’ouverture d’un nouvel établissement public en cours d’année, la taxe
 de base pour la première année est perçue au prorata, pour le nombre de mois
 d’exploitation.
-3
+4
+
+Il n’est pas perçu de taxe de base lorsque le chiffre d’affaires annuel est
+inférieur ou égal à 10'000 francs ou lorsque l’établissement est ouvert au
+maximum 50 jours par an et que son chiffre d’affaires annuel ne dépasse pas
+30'000 francs.
+5
 
 La taxe proportionnelle est perçue sur le chiffre d'affaires de l'année
-précédente.
-4
+précédente. En cas d'ouverture en cours d'année, la taxe est calculée sur la
+base d'une estimation du chiffre d'affaires qui sera réalisé durant l'année.
+6
 
 En cas de cessation d'activité, il est établi une taxation de bouclement sur le
 chiffre d'affaires réalisé jusqu'à la date de l'annulation de l'autorisation.
 2. taxation d'office
 
-Art. 34 1Si au 30 juin, malgré un rappel, le titulaire d'une autorisation de
-durée indéterminée n'a pas déclaré le chiffre d'affaires soumis à redevance et
-fourni les documents probants demandés, le service procède à une estimation
-et à une taxation d'office.
+Art. 3416) 1Si, malgré un rappel, le titulaire d'une autorisation de durée
+indéterminée n'a pas déclaré le chiffre d'affaires soumis à redevance et fourni
+les documents demandés dans les délais octroyés, le service procède à une
+estimation et à une taxation d'office.
 2
 
-Le service ne reconsidère sa décision que si l'assujetti peut démontrer, avant
-le 31 décembre, que l'estimation était manifestement inexacte.
+Le service ne reconsidère sa décision que si l'assujetti peut démontrer que
+l'estimation était manifestement inexacte.
 Redevance pour
 activité
 occasionnelle
 
-Art. 355) 1La taxe de base pour autorisation d’exploiter un établissement
+Art. 3517) 1La taxe de base pour autorisation d’exploiter un établissement
 public moins de 25 jours par an est de 20 francs par jour.
 2
 
-La taxe de base doit être payée avant la délivrance de l'autorisation.
+Abrogé.
 
-5)
-
-er
-
-Teneur selon A du 16 février 2015 (FO 2015 N° 7) avec effet rétroactif au 1 janvier 2015
-
-7
-
-941.010
 3
 
 La taxe proportionnelle est perçue à la fin de l'activité, sur le chiffre d'affaires
 réalisé durant la période d'activité.
 4
 
-Pour les établissements d'hôtellerie et de parahôtellerie qui comptent moins
-de 250 nuitées dans l'année, la taxe de base est de 2 francs par nuitée.
+Pour les établissements d'hôtellerie et de parahôtellerie d'une capacité
+maximale de 6 personnes, la taxe de base est de 2 francs par nuitée,
+plafonnée à 100 francs par an.
 Taxe de séjour
 1. montant
 
@@ -590,6 +652,21 @@ sus.
 
 a) les mineurs;
 b) les militaires et personnes astreintes à la protection civile en service;
+
+16)
+17)
+
+8
+
+er
+
+Teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 janvier 2017
+er
+Teneur selon A du 16 février 2015 (FO 2015 N° 7) avec effet rétroactif au 1 janvier 2015 et
+er
+A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 janvier 2017
+
+941.010
 c) les membres d'une association à but non lucratif logeant dans un dortoir lui
 appartenant;
 d) les personnes qui séjournent plus de 60 jours consécutifs dans le même
@@ -597,8 +674,8 @@ d) les personnes qui séjournent plus de 60 jours consécutifs dans le même
 e) les personnes qui ont leur résidence principale dans l'établissement public.
 2. encaissement
 
-Art. 37 1Le responsable de l'encaissement de la taxe de séjour doit fournir
-chaque année au service un décompte des nuitées de l'année précédente.
+Art. 3718) 1Le responsable de l'encaissement de la taxe de séjour doit fournir
+tous les trois mois au service un décompte des nuitées.
 2
 
 Le service procède à l'encaissement de la taxe de séjour auprès du
@@ -623,22 +700,15 @@ Les maisons de jeux peuvent ouvrir de 10h00 à 4h00.
 Les établissements publics situés dans le bâtiment qui abrite la maison de
 jeux et qui entretiennent un lien de connexité avec elle peuvent ouvrir selon les
 mêmes horaires.
-Danses publiques
-
-Art. 39 Il est interdit d'organiser une danse publique le Vendredi-Saint et le
-jour de Noël.
+Art. 3919)
 
 CHAPITRE 4
 Manifestations publiques
 Exclusion
 
-Art. 40 1Ne constituent pas des manifestations publiques, les événements ou
-prestations qui sont:
+Art. 4020) 1Ne constituent pas des manifestations publiques, les événements
+ou prestations qui sont:
 a) réservés à des invités selon une liste préétablie;
-
-8
-
-941.010
 b) destinés aux personnes qui fréquentent un établissement scolaire ou de
 soins et leur famille;
 c) destinés aux habitants d'un quartier, ne font pas l'objet de publicité au-delà,
@@ -650,14 +720,31 @@ e) organisés dans ses locaux par le titulaire d'une autorisation d'exploiter un
 établissement public, dans le respect des conditions de l'autorisation.
 2
 
-Les établissements publics temporaires actifs dans le cadre des événements
-ou prestations décrits à l'alinéa 1 lettres a, b et c bénéficient de l'exemption
-prévue à l'article 16.
+Abrogé.
+
 Points de vente
 
-Art. 41 1Lorsque la manifestation publique comprend plusieurs points de
+Art. 4121) 1Lorsque la manifestation publique comprend plusieurs points de
 vente, le requérant de l'autorisation accompagne sa demande d'une liste de
 ces points de vente avec description de leur activité.
+18)
+
+er
+
+Teneur selon A du 15 février 2017 (FO 2017 N° 7) avec rétroactif effet au 1 janvier 2017
+er
+Abrogé par A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 janvier 2017
+20)
+er
+Teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 janvier 2017
+21)
+er
+Teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 janvier 2017
+19)
+
+9
+
+941.010
 2
 
 Il doit transmettre aux points de vente les documents fournis par l'Etat ou la
@@ -666,6 +753,11 @@ commune, qui leur sont destinés.
 
 Le respect des activités annoncées pour chaque point de vente constitue une
 charge liée à l'autorisation.
+4
+
+Dans le cadre de la fixation des redevances dues, si l’organisateur exploite
+lui-même des points de vente, ses cinq premiers points de vente sont
+comptabilisés comme un seul, avec la classification d’alcool la plus haute.
 Domaines
 d'activité et taille
 
@@ -699,13 +791,11 @@ de manifestations publiques;
 b) un risque manifeste pour la sécurité ou l'ordre public engendré par les
 activités prévues, qui ne peut être maitrisé par des moyens raisonnables.
 
-9
-
-941.010
 Redevance
 
-Art. 446) 1La redevance due par le titulaire d'une autorisation de manifestation
-publique qui se tient à l’intérieur d’un bâtiment ou d’une tente est:
+Art. 4422) 1La redevance due par le titulaire d'une autorisation de
+manifestation publique qui se tient à l’intérieur d’un bâtiment ou d’une tente
+est:
 a) de 50 francs par jour pour les manifestations de taille A et B;
 b) de 200 francs par jour pour les manifestations de taille C;
 c) de 500 francs par jour dans les autres cas.
@@ -720,14 +810,25 @@ qui se déroule entièrement ou partiellement à l’extérieur est de 50 francs
 jour et par commerce ou point de vente.
 4
 
-La redevance doit être payée avant la délivrance de l'autorisation.
+Abrogé.
 
+22)
+
+10
+
+er
+
+Teneur selon A du 13 mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1 mai 2015 et A du
+er
+15 février 2017 (FO 2017 N° 7) avec effet au 1 janvier 2017
+
+941.010
 CHAPITRE 5
 Boissons alcooliques
 Emplacements
 
-Art. 45 1L'autorisation d'exercer le commerce de détail ou le débit de
-boissons alcooliques est liée à un commerce ou une manifestation définis.
+Art. 4523) 1L'autorisation d'exercer le commerce de détail ou le débit de
+boissons alcooliques est liée à un commerce fixe ou une manifestation défini.
 2
 
 Une entité peut être titulaire de plusieurs autorisations, pour des commerces
@@ -748,7 +849,7 @@ manifestation publique est délivrée à l'entité organisatrice.
 Domaines
 d'activité
 
-Art. 48 1L'autorisation précise les domaines d'activité selon les catégories
+Art. 4824) 1L’autorisation précise les domaines d’activité selon les catégories
 suivantes:
 
 dans
@@ -756,48 +857,60 @@ dans
 une
 
 a) commerce de détail de boissons fermentées;
-b) commerce de détail de boissons alcooliques;
-c) débit de boissons fermentées;
-d) débit de boissons alcooliques.
+b) commerce de détail de boissons spiritueuses;
+c) commerce de détail de boissons alcooliques;
+d) débit de boissons fermentées;
+e) débit de boissons alcooliques.
 2
-
-Elle indique la durée de validité selon les modalités suivantes:
-
-a) autorisation permanente;
-b) autorisation pour manifestation publique, de durée déterminée;
-c) autorisation pour établissement public temporaire, de durée déterminée.
-3
 
 Une manifestation publique ne peut obtenir d'autorisation de commerce de
 détail.
+3
+
+L'autorisation indique la durée de validité selon les modalités suivantes:
+
+a) autorisation permanente;
+b) autorisation de durée inférieure à une année.
+4
+
+Une autorisation pour manifestation publique est toujours de durée
+déterminée.
 Protection de la
 jeunesse
 
-Art. 497) 1Le requérant d'une autorisation de débit de boissons alcooliques
+Art. 4925) 1Le requérant d'une autorisation de débit de boissons alcooliques
 dans une manifestation publique doit fournir un concept de protection de la
 jeunesse.
 2
 
 Le concept indique notamment:
 
-6)
-7)
-
-10
-
-er
-
-Teneur selon A du 13 mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1 mai 2015
-er
-Teneur selon A du 16 février 2015 (FO 2015 N° 7) avec effet rétroactif au 1 janvier 2015
-
-941.010
 a) les mesures prises pour assurer le respect de la législation en ce qui
 concerne la vente de boissons alcooliques aux mineurs;
 b) les mesures prises pour la promotion des boissons sans alcool auprès des
 jeunes;
 c) d'éventuelles restrictions de vente de boissons alcooliques durant une
 période appropriée précédant la fin de la manifestation;
+
+23)
+
+er
+
+Teneur selon A du 13 mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1 mai 2015 et A du
+er
+15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 janvier 2017
+24)
+er
+Teneur selon A du 13 mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1 mai 2015 et A du
+er
+15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 janvier 2017
+25)
+er
+Teneur selon A du 16 février 2015 (FO 2015 N° 7) avec effet rétroactif au 1 janvier 2015
+
+11
+
+941.010
 d) la manière dont la mise en œuvre du concept par d'autres entités qui
 débitent des boissons alcooliques au sein de la manifestation est assurée.
 3
@@ -823,19 +936,19 @@ La redevance pour débit de boissons alcooliques est due pour chaque lieu de
 vente.
 Taxation d'office
 
-Art. 51 1Si au 30 juin, malgré un rappel, le titulaire de l'autorisation n'a pas
-déclaré le chiffre d'affaires soumis à redevance et fourni les documents
-probants demandés, le service procède à une estimation et à une taxation
+Art. 5126) 1Si, malgré un rappel, le titulaire de l'autorisation n'a pas déclaré le
+chiffre d'affaires soumis à redevance et fourni les documents demandés dans
+les délais octroyés, le service procède à une estimation et à une taxation
 d'office.
 2
 
-Le service ne reconsidère sa décision que si l'assujetti peut démontrer, avant
-le 31 décembre, que l'estimation était manifestement inexacte.
+Le service ne reconsidère sa décision que si l'assujetti peut démontrer que
+l'estimation était manifestement inexacte.
 Redevance pour
 manifestations
 publiques
 
-Art. 528) 1La redevance due par le titulaire d'une autorisation de débit de
+Art. 5227) 1La redevance due par le titulaire d'une autorisation de débit de
 boissons alcooliques dans une manifestation publique qui se tient à l’intérieur
 d’un bâtiment ou d’une tente est:
 a) de 80 francs par jour pour les manifestations de taille A et B;
@@ -858,36 +971,71 @@ activité commerciale au sein de la manifestation que si elles débitent des
 boissons alcooliques.
 5
 
-La redevance doit être payée avant la délivrance de l'autorisation.
+Abrogé.
 
-8)
-
-er
-
-Teneur selon A du 13 mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1 mai 2015
-
-11
-
-941.010
 Redevance pour
 autorisation
 temporaire
 
-Art. 53 1La redevance minimale pour autorisation de commerce de détail ou
-de débit de boissons alcooliques occasionnels est de 80 francs par jour et par
-point de vente.
+Art. 5328) 1La redevance minimale pour autorisation de commerce de détail
+ou de débit de boissons alcooliques occasionnels est de 80 francs par jour et
+par point de vente.
 2
 
 Elle est de 40 francs par jour et par point de vente si l’autorisation ne
+
+26)
+
+er
+
+Teneur selon A du 16 février 2015 (FO 2015 N° 7) avec effet rétroactif au 1 janvier 2015
+er
+Teneur selon A du 13 mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1 mai 2015 et A du
+er
+15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 janvier 2017
+28)
+er
+Teneur selon A du 13 mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1 mai 2015 et A du
+er
+15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 janvier 2017
+27)
+
+12
+
+941.010
 concerne que les boissons fermentées.
 3
 
-La redevance minimale doit être payée avant la délivrance de l'autorisation.
+Abrogé.
 
 4
 
-Le solde éventuel est perçu à la fin de l'activité, sur le chiffre d'affaires réalisé
-durant la période d'activité.
+Abrogé.
+
+Redevance pour
+débits
+occasionnels
+
+Art. 53a29) Il n’est pas perçu de redevance annuelle pour les établissements
+publics dont le chiffre d’affaires annuel n’excède pas 10’000 francs.
+
+Redevance pour
+commerces
+occasionnels
+
+Art. 53b30) 1Les commerces dont le chiffre d’affaires annuel pour les boissons
+alcooliques fermentées n’excède pas 10'000 francs sont soumis à une
+redevance annuelle de 100 francs.
+2
+
+Les commerces dont le chiffre d’affaires annuel pour les boissons alcooliques
+distillées est inférieur à 5'000 francs sont soumis à une redevance annuelle de
+100 francs.
+3
+
+Les commerces dont le chiffre d’affaires annuel pour les boissons alcooliques
+distillées se situe entre 5'000 francs et 15'000 francs sont soumis à une
+redevance annuelle de 250 francs.
 
 CHAPITRE 6
 Produits du tabac
@@ -920,25 +1068,35 @@ est majeur, à moins que l'automate puisse déterminer son âge.
 
 CHAPITRE 7
 Loteries, lotos et tombolas
-Exemption
-
-Art. 57 1Les tombolas et lotos dont la valeur d'émission est inférieure à 5.000
-francs ne sont pas soumis à autorisation.
-2
-
-Si plusieurs tombolas ou lotos sont organisés simultanément par la même
-entité ou de manière successive au cours d'une même réunion, la valeur
-d'émission totale de ces jeux est déterminante.
+Art. 5731)
 Teneur de
 l'autorisation
 
 Art. 58 L'autorisation comprend les clauses spécifiques suivantes:
 a) le but auquel sera affecté le produit du jeu;
+29)
+
+er
+
+Introduit par A du 13 mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1 mai 2015 et
+er
+modifié par A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 janvier 2017
+30)
+er
+Introduit par A du 13 mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1 mai 2015 et
+er
+modifié par A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 janvier 2017
+31)
+er
+Abrogé par A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 janvier 2017
+
+13
+
+941.010
 b) le nombre, le prix, ainsi que la valeur totale des billets;
 c) le nombre et la valeur totale des lots;
 d) le lot le plus élevé;
 e) le délai d'exploitation.
-
 Exigences pour les Art. 59
 tombolas
 
@@ -947,9 +1105,6 @@ Les tombolas doivent être conformes aux règles suivantes:
 a) le 10% au moins des billets doit être gagnant;
 b) la vente, le tirage et la délivrance des lots ont lieu exclusivement durant la
 réunion récréative à l'occasion de laquelle la tombola est organisée.
-12
-
-941.010
 Organisateurs de
 loteries
 
@@ -1008,6 +1163,8 @@ Autocontrôle et
 bonnes pratiques
 de travail
 
+14
+
 Art. 65
 
 1
@@ -1015,6 +1172,8 @@ Art. 65
 L'octroi de l'autorisation est conditionné à la mise en place:
 
 a) d'un concept d'autocontrôle relatif aux matériaux utilisés et;
+
+941.010
 b) des bonnes pratiques de travail de la branche dont l'application est
 recommandée par la Confédération.
 2
@@ -1029,10 +1188,6 @@ concept d'autocontrôle et les bonnes pratiques de travail.
 
 Les directives de travail doivent être rédigées de manière à être comprises
 par les employés du titulaire de l'autorisation.
-
-13
-
-941.010
 5
 
 Le service peut:
@@ -1047,10 +1202,10 @@ CHAPITRE 9
 Commerce professionnel d'occasions et achat de métaux précieux
 Assujettissement
 
-Art. 66 1Exerce le commerce professionnel d'occasions celui qui acquiert
+Art. 6632) 1Exerce le commerce professionnel d'occasions celui qui acquiert
 pour les revendre des objets mobiliers auprès de tiers qui n'en font pas
 professionnellement commerce ou agit comme intermédiaire pour de telles
-transactions, il:
+transactions et il:
 a) est inscrit au registre du commerce ou;
 b) procède à plus de cinq transactions par année ou à des transactions dont le
 montant total dépasse 20.000 francs.
@@ -1094,8 +1249,18 @@ a) le nom et l'adresse du commerçant;
 b) le lieu de l'activité;
 c) la désignation exacte (marque et modèle) de la balance utilisée;
 d) la limite de validité de la vérification métrologique;
-e) la période d'activité, si elle n'est pas permanente.
+32)
 
+er
+
+Teneur selon A du 13 mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1 mai 2015 et A du
+er
+15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 janvier 2017
+
+15
+
+941.010
+e) la période d'activité, si elle n'est pas permanente.
 Transactions
 importantes
 
@@ -1110,9 +1275,6 @@ Si le vendeur est une personne morale, la personne qui exerce le commerce
 professionnel d'occasions ou l'achat de métaux précieux doit vérifier que la
 personne physique qui établit la transaction dispose des pouvoirs nécessaires.
 
-14
-
-941.010
 CHAPITRE 10
 Solariums et activités esthétiques à risque
 Solarium:
@@ -1166,15 +1328,23 @@ c) la nature des activités exercées;
 d) le nombre d'appareils pour chaque activité;
 e) les produits utilisés.
 
+16
+
+941.010
 CHAPITRE 11
 Foires et marchés
 Restrictions de
 vente
 
-Art. 75 Les interdictions et restrictions de vente de marchandises énumérées
-à l'annexe 1, chiffre 1, lettres a, b et c et chiffre 2, lettres c, d et e, de
-l'ordonnance sur le commerce itinérant, du 4 septembre 2002, s'appliquent
+Art. 7533) Les interdictions et restrictions de vente de marchandises
+énumérées à l'annexe 1, chiffre 1, lettres a, b et c et chiffre 2, lettres c, d et e,
+de l'ordonnance sur le commerce itinérant, du 4 septembre 2002, s'appliquent
 également aux foires et marchés.
+2
+
+Les stands présentant des activités telles que décrites aux lettres d, h et i de
+l'article 4 de la loi sur les établissements publics (LEP), du 18 février 2014,
+doivent adresser des demandes d’autorisation individuelles au service.
 
 CHAPITRE 12
 Dispositions transitoires et finales
@@ -1184,9 +1354,6 @@ d'exploitation
 Art. 76 1Le permis d'exploitation octroyé selon l'article 53 LEP est provisoire;
 il est remplacé par un permis définitif lorsque la conformité de l'immeuble au
 sens de l'article 15 LEP a été établie.
-15
-
-941.010
 2
 
 S'il apparaît que l'immeuble au bénéfice d'un permis provisoire ne remplit pas
@@ -1201,14 +1368,14 @@ provisoire pour les
 prolongations
 occasionnelles
 
-Art. 77 1En dérogation à l'article 26, les dispositions du présent article sont
+Art. 7734) 1En dérogation à l'article 26, les dispositions du présent article sont
 applicables tant que la prestation n'est pas disponible sur le guichet unique.
 2
 
 Les prolongations occasionnelles sont:
 
 a) éditées par la commune, sur la base d'un modèle fourni par le service;
-b) délivrées par lots de 12 au minimum;
+b) abrogée;
 c) valables tant que le titulaire de l'autorisation ne change pas.
 3
 
@@ -1225,8 +1392,27 @@ Le titulaire doit:
 a) afficher sa prolongation occasionnelle complétée, à l'entrée de son
 établissement, de manière visible de l'extérieur, avant l'heure de fermeture
 ordinaire;
-b) aviser la police par voie électronique, selon les modalités prescrites, au plus
-tard une heure avant la fermeture ordinaire.
+b) aviser la police et la commune par voie électronique selon les modalités
+prescrites, au plus tard 48 heures avant la fermeture ordinaire. Dans des
+cas particuliers, notamment en cas de forte affluence, la prolongation peut
+être annoncée au plus tard une heure avant la fermeture ordinaire.
+
+33)
+
+er
+
+Introduit par A du 13 mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1 mai 2015 et
+er
+modifié par A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 janvier 2017
+34)
+er
+Teneur selon A du 13 mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1 mai 2015 et A du
+er
+15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 janvier 2017
+
+17
+
+941.010
 5
 
 La commune peut également suspendre la délivrance de nouvelles
@@ -1260,25 +1446,17 @@ Abrogations
 
 Art. 81 Sont abrogés:
 a) le règlement d'exécution de la loi sur la police du commerce, du 4 novembre
-19929);
+199235);
 b) le règlement d'exécution de la loi sur les établissements publics (RLEP), du
-28 juin 199310);
-9)
-10)
-
-16
-
-RLN XVI 539
-FO 1993 N° 50
-
-941.010
+28 juin 199336);
 c) le règlement concernant les loteries et le commerce professionnel des
-valeurs à lots, du 14 août 200211);
-d) l’arrêté d'exécution de la loi sur les collectes, du 4 novembre 199212);
+valeurs à lots, du 14 août 200237);
+d) l’arrêté d'exécution de la loi sur les collectes, du 4 novembre 199238);
 e) l’arrêté désignant les autorités compétentes en matière de commerce
-itinérant, du 8 janvier 200313);
+itinérant, du 8 janvier 200339);
 f) le règlement concernant l'obtention du certificat neuchâtelois de capacité
-pour chef-fe d'établissement, du 25 octobre 199514).
+pour chef-fe d'établissement, du 25 octobre 199540).
+
 Entrée en vigueur
 
 Art. 82 1Le règlement entre en vigueur le 1er janvier 2015, à l'exception de
@@ -1288,14 +1466,18 @@ l'article 56, alinéa 3, qui entre en vigueur le 1er janvier 2016.
 Il est publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-11)
+35)
 
+RLN XVI 539
+FO 1993 N° 50
+37)
 FO 2002 N° 61
+38)
 RLN XVI 547
-13)
+39)
 FO 2003 N° 4
-14)
+40)
 FO 1995 N° 83
-12)
+36)
 
-17
+18
