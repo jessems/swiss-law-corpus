@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.000"
 title: "Steuergesetz für den Kanton Graubünden"
 lang: "de"
-version: "2016-11-01"
-source: "https://www.lexfind.ch/tolv/43342/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/43345/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8092"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 720.000
 
 Steuergesetz für den Kanton Graubünden
-Vom 8. Juni 1986 (Stand 1. November 2016)
+Vom 8. Juni 1986 (Stand 1. Januar 2017)
 
 Vom Volke angenommen am 8. Juni 19861)
 
@@ -2704,9 +2704,10 @@ der Daten.
 Art. 123
 3. Amtshilfe anderer Behörden
 1
-Die Behörden des Bundes und des Kantons sowie der Bezirke, Regionen und
-Gemeinden erteilen den mit dem Vollzug dieses Gesetzes betrauten Behörden ungeachtet einer allfälligen Geheimhaltungspflicht auf Ersuchen hin kostenlos alle erfor derlichen Auskünfte. Sie können diese Behörden von sich aus informieren, wenn sie
-vermuten, dass eine Veranlagung unvollständig ist. *
+Die Behörden des Bundes und des Kantons sowie der Regionen und Gemeinden
+erteilen den mit dem Vollzug dieses Gesetzes betrauten Behörden ungeachtet einer
+allfälligen Geheimhaltungspflicht auf Ersuchen hin kostenlos alle erforderlichen
+Auskünfte. Sie können diese Behörden von sich aus informieren, wenn sie vermuten, dass eine Veranlagung unvollständig ist. *
 
 55
 
@@ -3231,7 +3232,7 @@ Art. 150
 III. Behörden
 1
 Inventaraufnahme und Siegelung erfolgen durch die kantonale Steuerverwaltung.
-Von den Inventaraufnahmen, die durch das Bezirksgericht oder die Kindes- und Erwachsenenschutzbehörde angeordnet werden, ist der Steuerverwaltung eine Kopie
+Von den Inventaraufnahmen, die durch das Regionalgericht oder die Kindes- und Erwachsenenschutzbehörde angeordnet werden, ist der Steuerverwaltung eine Kopie
 zuzustellen. *
 2
 Der Inventaraufnahme sollen mindestens ein handlungsfähiger Erbe und der gesetzliche Vertreter minderjähriger oder unter umfassender Beistandschaft stehender
@@ -3843,17 +3844,18 @@ Art. 181
 9. Verfolgungsverjährung
 1
 Die Strafverfolgung verjährt: *
-a)
-bei Verletzung von Verfahrenspflichten zwei Jahre und bei versuchter Steuerhinterziehung vier Jahre nach dem rechtskräftigen Abschluss des Verfahrens,
-in dem die Verfahrenspflichten verletzt oder die versuchte Steuerhinterziehung
-begangen wurden;
-b)
-bei vollendeter Steuerhinterziehung zehn Jahre nach dem Ablauf der Steuerperiode, für die der Steuerpflichtige nicht oder unvollständig veranlagt wurde
-oder der Steuerabzug an der Quelle nicht gesetzmässig erfolgte, oder zehn
-Jahre nach Ablauf des Kalenderjahres, in dem eine unrechtmässige Rückerstattung oder ein ungerechtfertigter Erlass erwirkt wurde oder Vermögenswerte im Inventarverfahren verheimlicht oder beiseite geschafft wurden.
+a) * bei Verletzung von Verfahrenspflichten drei Jahre und bei versuchter Steuerhinterziehung sechs Jahre nach dem rechtskräftigen Abschluss des Verfahrens,
+in dem die Verfahrenspflichten verletzt oder die Steuern zu hinterziehen ver sucht wurden;
+b) * bei vollendeter Steuerhinterziehung zehn Jahre nach Ablauf:
+1. * der Steuerperiode, für welche die steuerpflichtige Person nicht oder unvollständig veranlagt wurde oder der Steuerabzug an der Quelle nicht
+gesetzmässig erfolgte (Art. 174 Abs. 1 lit. a und b);
+2. * des Kalenderjahres, in dem eine unrechtmässige Rückerstattung oder
+ein ungerechtfertigter Erlass erwirkt wurde (Art. 174 Abs. 1 lit. c) oder
+Nachlasswerte im Inventarverfahren verheimlicht oder beiseitegeschafft
+wurden (Art. 176a).
 2
-Die Verjährung wird durch jede Strafverfolgungshandlung gegenüber dem Steuerpflichtigen oder gegenüber einer der in Artikel 176 genannten Personen unterbrochen. Die Unterbrechung wirkt sowohl gegenüber dem Steuerpflichtigen wie gegenüber diesen andern Personen. Mit jeder Unterbrechung beginnt die Verjährungsfrist
-neu zu laufen; sie kann aber insgesamt nicht um mehr als die Hälfte ihrer ursprünglichen Dauer verlängert werden. *
+Die Verjährung tritt nicht ein, wenn die zuständige kantonale Behörde
+(Art. 179 Abs. 3) vor Ablauf der Verjährungsfrist eine Verfügung erlassen hat. *
 3
 …*
 4
@@ -3865,6 +3867,7 @@ Bussen und Kosten verjähren fünf Jahre nach Ablauf des Kalenderjahres, in dem
 sie rechtskräftig festgesetzt worden sind.
 2
 Artikel 126 Absätze 2 bis 4 bleiben vorbehalten. *
+
 78
 
 720.000
@@ -3875,7 +3878,7 @@ II. Vergehen
 1
 Wer zum Zwecke der Steuerhinterziehung im Sinne von Artikel 174 bis 176 gefälschte, verfälschte oder inhaltlich unwahre Urkunden wie Geschäftsbücher, Bilanzen, Erfolgsrechnungen, Lohnausweise oder andere Bescheinigungen Dritter zur
 Täuschung gebraucht, wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe
-bestraft. *
+bestraft. Eine bedingte Strafe kann mit Busse bis zu 10 000 Franken verbunden werden. *
 2
 Die Bestrafung wegen Steuerhinterziehung bleibt vorbehalten.
 3
@@ -3887,7 +3890,8 @@ Art. 183 *
 2. Veruntreuung von Quellensteuern
 1
 Wer zum Steuerabzug an der Quelle verpflichtet ist und abgezogene Steuern zu seinem oder eines andern Nutzen verwendet, wird mit Freiheitsstrafe bis zu drei Jahren
-oder mit Geldstrafe bestraft. *
+oder mit Geldstrafe bestraft. Eine bedingte Strafe kann mit Busse bis zu
+10 000 Franken verbunden werden. *
 2
 Werden Quellensteuern im Geschäftsbereich einer juristischen Person, einer Personenunternehmung, einer Körperschaft oder Anstalt des öffentlichen Rechts veruntreut, ist Absatz 1 auf die Personen anwendbar, die für sie gehandelt haben oder hätten handeln sollen.
 3
@@ -3901,11 +3905,10 @@ Das Verfahren richtet sich nach den Vorschriften der Strafprozessordnung 1) und 
 kantonalen Einführungsgesetzgebung.
 Art. 183b * 4. Verjährung
 1
-Die Strafverfolgung der Steuervergehen verjährt nach Ablauf von zehn Jahren, seitdem der Täter die strafbare Tätigkeit ausgeführt hat.
+Die Strafverfolgung der Steuervergehen verjährt 15 Jahre nachdem der Täter die
+letzte strafbare Tätigkeit ausgeführt hat. *
 2
-Die Verjährung wird durch jede Strafverfolgungshandlung gegenüber dem Täter,
-dem Anstifter oder dem Gehilfen unterbrochen. Die Unterbrechung wirkt gegenüber
-allen Beteiligten. Mit jeder Unterbrechung beginnt die Verjährungsfrist neu zu laufen; sie kann aber insgesamt nicht um mehr als fünf Jahre hinausgeschoben werden.
+Die Verjährung tritt nicht ein, wenn vor Ablauf der Verjährungsfrist ein erstinstanzliches Urteil ergangen ist. *
 
 1)
 
@@ -4004,6 +4007,10 @@ Sachverhalte Anwendung.
 Art. 187e * Besteuerung nach dem Aufwand
 1
 Für natürliche Personen, die im Zeitpunkt des Inkrafttretens der revidierten Artikel 14 und 15 nach dem Aufwand besteuert wurden, gilt während fünf Jahren weiterhin das bisherige Recht.
+Art. 187f *
+Lex mitior
+1
+Für die Beurteilung von Straftaten, die in Steuerperioden vor Inkrafttreten der Teilrevision vom 20. Oktober 2015 begangen wurden, ist das neue Recht anwendbar, sofern dieses milder ist als das in jenen Steuerperioden geltende Recht.
 Art. 188
 
 5. Sonderbestimmungen für natürliche Personen
@@ -4011,9 +4018,6 @@ a) Im Allgemeinen *
 1
 Bemessungsgrundlage für die Veranlagung des Einkommens für die Steuerperiode
 1987/1988 sind die Verhältnisse in den Kalenderjahren 1985 und 1986.
-2
-Artikel 73 dieses Gesetzes ist auch dann anzuwenden, wenn seine Wirkung in die
-Kalenderjahre 1985 und 1986 hineinreicht.
 
 2)
 
@@ -4022,6 +4026,10 @@ Bundesgesetz vom 3. Oktober 2003 über Fusion, Spaltung, Umwandlung und Vermöge
 81
 
 720.000
+2
+
+Artikel 73 dieses Gesetzes ist auch dann anzuwenden, wenn seine Wirkung in die
+Kalenderjahre 1985 und 1986 hineinreicht.
 Art. 188a * b) Wechsel zur Präponderanzmethode
 1
 Werden Liegenschaften, die insgesamt oder teilweise dem Geschäftsvermögen zugehören, durch den Wechsel zur Präponderanzmethode dem Privatvermögen zugeordnet, sind Gewinne nur in dem Umfang als Einkommen steuerbar, in dem früher
@@ -4053,16 +4061,15 @@ zum vollen Betrag in den übrigen Fällen.
 Den Leistungen des Steuerpflichtigen im Sinne von Absatz 1 Litera a und b sind
 die Leistungen von Angehörigen gleichgestellt; dasselbe gilt für die Leistungen von
 Dritten, wenn der Steuerpflichtige den Versicherungsanspruch durch Erbgang, Vermächtnis oder Schenkung erworben hat.
-Art. 188d * e) Wechsel der zeitlichen Bemessung
-1
-Die Einkommens- und Vermögenssteuern für die Steuerperiode 2001 werden nach
-neuem Recht erhoben.
 
 82
 
 720.000
+Art. 188d * e) Wechsel der zeitlichen Bemessung
+1
+Die Einkommens- und Vermögenssteuern für die Steuerperiode 2001 werden nach
+neuem Recht erhoben.
 2
-
 Die ausserordentlichen Einkünfte, die in den Jahren 1999 und 2000 oder in einem
 in diesen Jahren abgeschlossenen Geschäftsjahr erzielt werden, werden mit einer
 Jahressteuer nach den Bestimmungen des bisherigen Steuergesetzes erfasst. Aufwendungen, die mit der Erzielung der ausserordentlichen Einkünfte unmittelbar zusammenhängen, können abgezogen werden. Die Jahressteuer wird zum Satz des Gesamteinkommens der Jahre 1999 und 2000 erhoben.
@@ -4095,6 +4102,10 @@ Im Kalenderjahr 2001 ist eine nach bisherigem Steuergesetz ausgefüllte Steuerer
 7
 Für die Bemessungsjahre 1999 und 2000 ermittelt die Veranlagungsbehörde das
 Eigenkapital der Selbständigerwerbenden sowie das Vermögen von Nichterwerbstätigen für die Ausgleichskassen.
+
+83
+
+720.000
 Art. 188e * f) Wechsel der Steuerpflicht
 1
 Beim Wechsel der Steuerpflicht kraft persönlicher Zugehörigkeit innerhalb der
@@ -4102,9 +4113,6 @@ Schweiz wird die Steuerpflicht hinsichtlich der Einkommens- und Vermögenssteuer
 für die laufende Steuerperiode zwischen dem Kanton Graubünden und dem andern
 Kanton aufgeteilt, falls der andere Kanton die zeitliche Bemessung gemäss der zwei jährigen Vergangenheitsbemessung vornimmt oder keine Artikel 70 entsprechende
 Bestimmung kennt.
-83
-
-720.000
 Art. 188f *
 g) Nachlasssteuer: Erbvorbezug
 1
@@ -4136,6 +4144,10 @@ j) Gratisaktien, Gratisnennwerterhöhung
 1
 Die Rückzahlung von Gratisaktien und Gratisnennwerterhöhungen, die vor dem
 1. Januar 2011 erworben wurden, unterliegt der Einkommensbesteuerung.
+
+84
+
+720.000
 Art. 188j *
 k) Revision Erbvorbezüge
 1
@@ -4147,10 +4159,6 @@ die vor dem 1. Januar 2001 ausgerichtet wurden und bei denen der Zuwendende den
 1. Januar 2008 erlebt hat.
 3
 Diese Bestimmung findet sinngemäss auch Anwendung für die Gemeindesteuern.
-
-84
-
-720.000
 Art. 189
 
 6. Sonderbestimmungen für juristische Personen
@@ -4180,6 +4188,10 @@ Art. 189b * c) Stockwerkeigentümergemeinschaften
 Die Stockwerkeigentümergemeinschaften sind bis Ende 2000 steuerpflichtig und
 haben auf dieses Datum hin einen Abschluss zu erstellen und eine Steuererklärung
 einzureichen.
+
+85
+
+720.000
 Art. 189c * d) Immobiliengesellschaft: Wirtschaftliche Handänderung
 1
 Wurde nach dem 31. Dezember 1996 der Verkauf der Aktien an einer Immobiliengesellschaft mit der Grundstückgewinnsteuer erfasst, können die noch gehaltenen
@@ -4189,14 +4201,8 @@ Art. 190
 e) Anrechnung von Steuern früherer Jahre *
 1
 Soweit das im Kalenderjahr 1987 zu Ende gehende Geschäftsjahr in frühere Kalenderjahre hineinreicht, wird die diesem Zeitraum entsprechende Steuer nach bisherigem Recht auf die auf den gleichen Zeitraum entfallende, gemäss diesem Gesetz erhobene Steuer angerechnet.
-
-85
-
-720.000
 2
-
 Ein Überschuss wird nicht zurückerstattet.
-
 Art. 191 *
 7. Quellensteuererhebung
 1
@@ -4228,17 +4234,23 @@ Insbesondere ist das Steuergesetz vom 21. Juni 19641) mit den seitherigen Änder
 4
 Ist in Bestimmungen des kantonalen Rechtes auf Vorschriften verwiesen, die durch
 das vorliegende Gesetz aufgehoben wurden, sind diese Verweisungen auf die entsprechenden Bestimmungen dieses Gesetzes zu beziehen.
-5
-Das Gesetz über die Erhebung einer Kultussteuer von den juristischen Personen
-vom 26. Oktober 1958 wird aufgehoben2). *
-
 1)
-2)
 
 86
 
 AGS 1964, 441 und Änderungen gemäss Register BR
+
+720.000
+5
+
+Das Gesetz über die Erhebung einer Kultussteuer von den juristischen Personen
+vom 26. Oktober 1958 wird aufgehoben1). *
+
+1)
+
 AGS 1958, 159 und AGS 2004, KA 773
+
+87
 
 720.000
 
@@ -4306,6 +4318,8 @@ Beschluss
 10.03.1996
 10.03.1996
 
+88
+
 Inkrafttreten
 01.01.1987
 01.10.1994
@@ -4498,8 +4512,6 @@ eingefügt
 AGS Fundstelle
 -
 
-87
-
 720.000
 Beschluss
 10.03.1996
@@ -4568,8 +4580,6 @@ Beschluss
 13.06.1999
 13.06.1999
 13.06.1999
-
-88
 
 Inkrafttreten
 01.01.1997
@@ -4778,6 +4788,8 @@ eingefügt
 AGS Fundstelle
 -
 
+89
+
 720.000
 Beschluss
 13.06.1999
@@ -4846,6 +4858,8 @@ Beschluss
 13.06.1999
 13.06.1999
 13.06.1999
+
+90
 
 Inkrafttreten
 01.01.2001
@@ -5054,8 +5068,6 @@ geändert
 AGS Fundstelle
 -
 
-89
-
 720.000
 Beschluss
 13.06.1999
@@ -5124,8 +5136,6 @@ Beschluss
 31.08.2006
 31.08.2006
 31.08.2006
-
-90
 
 Inkrafttreten
 01.01.2001
@@ -5350,6 +5360,8 @@ AGS Fundstelle
 2006, 3319
 2006, 3319
 
+91
+
 720.000
 Beschluss
 31.08.2006
@@ -5418,6 +5430,8 @@ Beschluss
 17.10.2006
 17.10.2006
 17.10.2006
+
+92
 
 Inkrafttreten
 01.01.2007
@@ -5630,8 +5644,6 @@ AGS Fundstelle
 2006, 3319
 -
 
-91
-
 720.000
 Beschluss
 17.10.2006
@@ -5700,8 +5712,6 @@ Beschluss
 17.10.2006
 17.10.2006
 17.10.2006
-
-92
 
 Inkrafttreten
 01.01.2007
@@ -5910,6 +5920,8 @@ geändert
 AGS Fundstelle
 -
 
+93
+
 720.000
 Beschluss
 17.10.2006
@@ -5978,6 +5990,8 @@ Beschluss
 18.06.2009
 18.06.2009
 18.06.2009
+
+94
 
 Inkrafttreten
 01.01.2008
@@ -6186,8 +6200,6 @@ eingefügt
 AGS Fundstelle
 -
 
-93
-
 720.000
 Beschluss
 18.06.2009
@@ -6256,8 +6268,6 @@ Beschluss
 31.08.2012
 31.08.2012
 31.08.2012
-
-94
 
 Inkrafttreten
 01.01.2010
@@ -6468,6 +6478,8 @@ AGS Fundstelle
 2010, 2409
 -
 
+95
+
 720.000
 Beschluss
 31.08.2012
@@ -6536,6 +6548,8 @@ Beschluss
 18.11.2014
 13.01.2015
 13.01.2015
+
+96
 
 Inkrafttreten
 01.01.2013
@@ -6774,14 +6788,24 @@ AGS Fundstelle
 2015-005
 2015-005
 
-95
-
 720.000
 Beschluss
 13.01.2015
 13.01.2015
 13.01.2015
 13.01.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
 15.02.2016
 15.02.2016
 15.02.2016
@@ -6809,13 +6833,23 @@ Beschluss
 15.02.2016
 19.04.2016
 
-96
-
 Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2016
 01.01.2016
 01.01.2016
@@ -6848,6 +6882,18 @@ Art. 122 Abs. 1
 Art. 122a Abs. 1
 Art. 123 Abs. 1
 Art. 150 Abs. 3
+Art. 123 Abs. 1
+Art. 150 Abs. 1
+Art. 181 Abs. 1, a)
+Art. 181 Abs. 1, b)
+Art. 181 Abs. 1, b), 1.
+Art. 181 Abs. 1, b), 2.
+Art. 181 Abs. 2
+Art. 182a Abs. 1
+Art. 183 Abs. 1
+Art. 183b Abs. 1
+Art. 183b Abs. 2
+Art. 187f
 Art. 17 Abs. 2
 Art. 31 Abs. 1, b)
 Art. 31 Abs. 1, c)
@@ -6880,6 +6926,18 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 eingefügt
 geändert
 geändert
@@ -6912,6 +6970,18 @@ AGS Fundstelle
 2015-005
 2015-005
 2015-006
+2016-001
+2016-001
+2016-003
+2016-003
+2016-003
+2016-003
+2016-003
+2016-003
+2016-003
+2016-003
+2016-003
+2016-003
 2016-003
 2016-003
 2016-003
@@ -6938,6 +7008,8 @@ AGS Fundstelle
 2016-003
 2016-003
 2016-019
+
+97
 
 720.000
 
@@ -7004,6 +7076,8 @@ Art. 15 Abs. 1, b)
 Art. 15 Abs. 1, c)
 Art. 15 Abs. 2
 Art. 15 Abs. 2, a)
+
+98
 
 Beschluss
 08.06.1986
@@ -7211,8 +7285,6 @@ AGS Fundstelle
 2014-020
 2014-020
 
-97
-
 720.000
 Element
 Art. 15 Abs. 2, b)
@@ -7281,8 +7353,6 @@ Art. 30 Abs. 1, n)
 Art. 31 Abs. 1, b)
 Art. 31 Abs. 1, c)
 Art. 31 Abs. 1, c)
-
-98
 
 Beschluss
 23.09.2014
@@ -7500,6 +7570,8 @@ AGS Fundstelle
 2016-003
 2016-003
 
+99
+
 720.000
 Element
 Art. 31 Abs. 1, d)
@@ -7568,6 +7640,8 @@ Art. 44
 Art. 44 Abs. 1
 Art. 44 Abs. 2
 Art. 44 Abs. 3
+
+100
 
 Beschluss
 17.10.2006
@@ -7781,8 +7855,6 @@ AGS Fundstelle
 2016-003
 2016-003
 
-99
-
 720.000
 Element
 Art. 47 Abs. 2
@@ -7851,8 +7923,6 @@ Art. 78 Abs. 2
 Art. 78 Abs. 4
 Art. 79 Abs. 1, c)
 Art. 79 Abs. 1, d)
-
-100
 
 Beschluss
 18.06.2009
@@ -8063,6 +8133,8 @@ AGS Fundstelle
 2015-005
 -
 
+101
+
 720.000
 Element
 Art. 79 Abs. 3
@@ -8131,6 +8203,8 @@ Art. 97e
 Art. 97f
 Art. 97g
 Art. 97g Abs. 3
+
+102
 
 Beschluss
 10.03.1996
@@ -8344,8 +8418,6 @@ AGS Fundstelle
 2014-031
 2014-031
 
-101
-
 720.000
 Element
 Art. 97h
@@ -8414,8 +8486,6 @@ Art. 110 Abs. 5
 Art. 111 Abs. 1
 Art. 112 Abs. 1
 Art. 113 Abs. 3
-
-102
 
 Beschluss
 31.08.2012
@@ -8631,6 +8701,8 @@ AGS Fundstelle
 2016-003
 -
 
+103
+
 720.000
 Element
 Art. 114
@@ -8653,6 +8725,7 @@ Art. 122a Abs. 1
 Art. 122b
 Art. 122c
 Art. 122d
+Art. 123 Abs. 1
 Art. 123 Abs. 1
 Art. 123 Abs. 1
 Art. 123 Abs. 2
@@ -8698,7 +8771,8 @@ Art. 137 Abs. 4
 Art. 137a
 Art. 138 Abs. 4
 Art. 139 Abs. 1
-Art. 139 Abs. 2
+
+104
 
 Beschluss
 17.10.2006
@@ -8723,6 +8797,7 @@ Beschluss
 31.08.2012
 13.06.1999
 13.01.2015
+20.10.2015
 10.03.1996
 20.10.2004
 13.06.1999
@@ -8766,7 +8841,6 @@ Beschluss
 31.08.2006
 13.06.1999
 31.08.2006
-31.08.2006
 
 Inkrafttreten
 01.01.2008
@@ -8791,6 +8865,7 @@ Inkrafttreten
 01.01.2013
 01.01.2001
 01.01.2016
+01.01.2017
 01.01.1997
 01.01.2005
 01.01.2001
@@ -8834,7 +8909,6 @@ Inkrafttreten
 01.01.2007
 01.01.2001
 01.01.2007
-01.01.2007
 
 Änderung
 totalrevidiert
@@ -8861,6 +8935,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -8902,25 +8977,23 @@ geändert
 eingefügt
 geändert
 geändert
-geändert
 
 AGS Fundstelle
 2015-005
 2016-019
 2015-005
 2015-005
+2016-001
 2006, 3319
 2006, 3319
 2016-003
 2016-003
 2006, 3319
 2006, 3319
-2006, 3319
-
-103
 
 720.000
 Element
+Art. 139 Abs. 2
 Art. 139 Abs. 3
 Art. 139 Abs. 4
 Art. 140 Abs. 1
@@ -8942,6 +9015,7 @@ Art. 147 Abs. 4
 Art. 147 Abs. 5
 Art. 147a
 Art. 148 Abs. 2
+Art. 150 Abs. 1
 Art. 150 Abs. 1
 Art. 150 Abs. 2
 Art. 150 Abs. 3
@@ -8985,12 +9059,9 @@ Art. 165 Abs. 1
 Art. 165 Abs. 2
 Art. 165 Abs. 3
 Art. 165a
-Art. 165a Abs. 1, c)
-Art. 165a Abs. 1, d)
-
-104
 
 Beschluss
+31.08.2006
 31.08.2006
 31.08.2012
 31.08.2006
@@ -9013,6 +9084,7 @@ Beschluss
 18.06.2009
 13.06.1999
 07.12.2011
+20.10.2015
 07.12.2011
 13.01.2015
 31.08.2012
@@ -9055,10 +9127,9 @@ Beschluss
 17.10.2006
 18.06.2009
 19.10.2010
-15.02.2016
-18.11.2014
 
 Inkrafttreten
+01.01.2007
 01.01.2007
 01.01.2013
 01.01.2007
@@ -9081,6 +9152,7 @@ Inkrafttreten
 01.01.2010
 01.01.2001
 01.01.2013
+01.01.2017
 01.01.2013
 01.01.2016
 01.01.2013
@@ -9123,10 +9195,9 @@ Inkrafttreten
 01.01.2008
 01.01.2010
 01.01.2011
-01.01.2016
-01.01.2016
 
 Änderung
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -9151,6 +9222,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 totalrevidiert
 geändert
 geändert
@@ -9191,8 +9263,6 @@ geändert
 geändert
 eingefügt
 eingefügt
-geändert
-geändert
 
 AGS Fundstelle
 2006, 3319
@@ -9202,7 +9272,9 @@ AGS Fundstelle
 2006, 3319
 2006, 3319
 2006, 3319
+2006, 3319
 2016-003
+2016-001
 2015-006
 2006, 3320
 2006, 3320
@@ -9214,11 +9286,14 @@ AGS Fundstelle
 2006, 3319
 2006, 3319
 2006, 3319
-2016-003
-2014-031
+-
+
+105
 
 720.000
 Element
+Art. 165a Abs. 1, c)
+Art. 165a Abs. 1, d)
 Art. 165a Abs. 1, f)
 Art. 165a Abs. 1, g)
 Art. 165a Abs. 1, h)
@@ -9268,25 +9343,27 @@ Art. 179 Abs. 6
 Art. 180 Abs. 1
 Art. 180 Abs. 2
 Art. 181 Abs. 1
+Art. 181 Abs. 1, a)
+Art. 181 Abs. 1, b)
+Art. 181 Abs. 1, b), 1.
+Art. 181 Abs. 1, b), 2.
+Art. 181 Abs. 2
 Art. 181 Abs. 2
 Art. 181 Abs. 3
 Art. 181 Abs. 4
 Art. 182 Abs. 2
 Art. 182a
 Art. 182a Abs. 1
+Art. 182a Abs. 1
 Art. 182a Abs. 3
 Art. 183
 Art. 183 Abs. 1
-Art. 183 Abs. 3
-Art. 183a
-Art. 183b
-Art. 185
-Art. 186
-Art. 186 Abs. 1
-Art. 186 Abs. 2
-Art. 186 Abs. 3
+
+106
 
 Beschluss
+15.02.2016
+18.11.2014
 19.10.2010
 15.02.2016
 15.02.2016
@@ -9336,25 +9413,25 @@ Beschluss
 10.03.1996
 10.03.1996
 13.06.1999
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
 13.06.1999
+20.10.2015
 13.06.1999
 13.06.1999
 13.06.1999
 13.06.1999
 24.04.2006
+20.10.2015
 18.06.2009
 13.06.1999
 24.04.2006
-18.06.2009
-16.06.2010
-13.06.1999
-17.10.2006
-17.10.2006
-17.10.2006
-17.10.2006
-17.10.2006
 
 Inkrafttreten
+01.01.2016
+01.01.2016
 01.01.2014
 01.01.2016
 01.01.2016
@@ -9404,25 +9481,25 @@ Inkrafttreten
 01.01.1997
 01.01.1997
 01.01.2001
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2001
+01.01.2017
 01.01.2001
 01.01.2001
 01.01.2001
 01.01.2001
 01.01.2007
+01.01.2017
 01.01.2010
 01.01.2001
 01.01.2007
-01.01.2010
-01.01.2011
-01.01.2001
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
 
 Änderung
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -9473,35 +9550,49 @@ geändert
 aufgehoben
 geändert
 geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
 aufgehoben
 aufgehoben
 eingefügt
 eingefügt
+geändert
 geändert
 eingefügt
 totalrevidiert
 geändert
-eingefügt
-totalrevidiert
-eingefügt
-aufgehoben
-Titel geändert
-geändert
-eingefügt
-eingefügt
 
 AGS Fundstelle
+2016-003
+2014-031
 2016-003
 2016-003
 2010, 2409
 2014-031
-2010, 2409
+2016-003
+2016-003
+2016-003
+2016-003
+2016-003
+2016-003
 -
-
-105
 
 720.000
 Element
+Art. 183 Abs. 1
+Art. 183 Abs. 3
+Art. 183a
+Art. 183b
+Art. 183b Abs. 1
+Art. 183b Abs. 2
+Art. 185
+Art. 186
+Art. 186 Abs. 1
+Art. 186 Abs. 2
+Art. 186 Abs. 3
 Art. 186 Abs. 4
 Art. 187a
 Art. 187b
@@ -9509,6 +9600,7 @@ Art. 187b Abs. 3
 Art. 187c
 Art. 187d
 Art. 187e
+Art. 187f
 Art. 188
 Art. 188a
 Art. 188b
@@ -9533,9 +9625,18 @@ Art. 191
 Art. 192
 Art. 193 Abs. 5
 
-106
-
 Beschluss
+20.10.2015
+18.06.2009
+16.06.2010
+13.06.1999
+20.10.2015
+20.10.2015
+17.10.2006
+17.10.2006
+17.10.2006
+17.10.2006
+17.10.2006
 17.10.2006
 10.03.1996
 13.06.1999
@@ -9543,6 +9644,7 @@ Beschluss
 31.08.2012
 11.06.2013
 23.09.2014
+20.10.2015
 11.06.2013
 10.03.1996
 10.03.1996
@@ -9568,6 +9670,17 @@ Beschluss
 17.10.2006
 
 Inkrafttreten
+01.01.2017
+01.01.2010
+01.01.2011
+01.01.2001
+01.01.2017
+01.01.2017
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
 01.01.2008
 01.01.1997
 01.01.2001
@@ -9575,6 +9688,7 @@ Inkrafttreten
 01.01.2013
 01.12.2013
 01.01.2016
+01.01.2017
 01.12.2013
 01.01.1997
 01.01.1997
@@ -9600,11 +9714,23 @@ Inkrafttreten
 01.01.2008
 
 Änderung
+geändert
+eingefügt
+totalrevidiert
+eingefügt
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
 eingefügt
 aufgehoben
+eingefügt
 eingefügt
 eingefügt
 Titel geändert
@@ -9632,5 +9758,12 @@ Titel geändert
 eingefügt
 
 AGS Fundstelle
+2016-003
+2010, 2409
+2016-003
+2016-003
 2014-020
+2016-003
 -
+
+107
