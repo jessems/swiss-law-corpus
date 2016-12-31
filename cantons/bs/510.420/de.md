@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "510.420"
 title: "Verordnung über die Meldung von gefährdenden Personen im Rahmen eines Pilotversuchs («Erweiterte Gefährderansprache»)"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/510.420/versions/3618/show_as_json"
+version: "2017-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/510.420/versions/3996/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32096"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Meldung von gefährdenden Personen im Rahmen eines Pilotver
 
 («Erweiterte Gefährderansprache»)
 
-Vom 25. August 2015 (Stand 1. Januar 2016)
+Vom 25. August 2015 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Basel-Stadt beschliesst:
 
@@ -55,7 +55,7 @@ Der Regierungsrat des Kantons Basel-Stadt beschliesst:
 
 ###### § 8 Dauer des Pilotversuchs
 
-<sup>1</sup> Der Pilotversuch dauert vom 1. Januar bis 31. Dezember 2016.
+<sup>1</sup> Der Pilotversuch dauert vom 1. Januar 2016 bis 31. Dezember 2018. \*
 
 ###### § 9 Evaluation
 
@@ -70,9 +70,11 @@ KB 29.08.2015
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 25.08.2015 | 01.01.2016 | Erlass | Erstfassung | KB 29.08.2015 |
+| 25.08.2015 | 01.01.2017 | § 8 Abs. 1 | geändert | KB 29.12.2016 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 25.08.2015 | 01.01.2016 | Erstfassung | KB 29.08.2015 |
+| § 8 Abs. 1 | 25.08.2015 | 01.01.2017 | geändert | KB 29.12.2016 |
