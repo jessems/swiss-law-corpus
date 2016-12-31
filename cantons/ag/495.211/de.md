@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "495.211"
 title: "Verordnung zum Kulturgesetz"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/5390/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/5394/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1441"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 zum Kulturgesetz (VKG)
-Vom 4. November 2009 (Stand 1. August 2016)
+Vom 4. November 2009 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 10 Abs. 2, 16 Abs. 2, 27 Abs. 3, 43 Abs. 3, 47 Abs. 4 und 55 des
@@ -249,7 +249,8 @@ Schloss Habsburg,
 d)
 Klosterkirche Königsfelden,
 e) * Sammlungsdepot in Egliswil,
-f) * Vindonissa-Museum.
+f) * Vindonissa-Museum,
+g) * Schloss Wildegg.
 § 15
 
 Kommission Museum Aargau
@@ -323,7 +324,6 @@ der Aus- und Weiterbildung beratend zur Verfügung.
 § 21
 Bibliothekstag
 Für die Angestellten der allgemeinen öffentlichen Bibliotheken und der kommunalen Schulbibliotheken organisiert das Departement BKS zusammen mit der Bibliothekskommission in der Regel einmal pro Kalenderjahr einen Bibliothekstag.
-
 1
 
 3.5. Archäologische Sammlung
@@ -536,8 +536,8 @@ Dokumentation der Arbeiten gemäss Vereinbarung mit der Fachstelle.
 b) Bemessung bei Baudenkmälern
 1
 Der Beitrag des Kantons an die Restaurierung und Pflege von kantonal geschützten
-Baudenkmälern berechnet sich nach der Formel: Punktzahl der Bedeutung des Objekts × 5 = Beitrag in Prozent der denkmalpflegerischen Mehrkosten. Vorbehalten
-sind die Absätze 5–7.
+Baudenkmälern berechnet sich nach der Formel: Punktzahl der Bedeutung des Objekts × 4 = Beitrag in Prozent der denkmalpflegerischen Mehrkosten. Vorbehalten
+sind die Absätze 5–7. *
 2
 Die kantonale Denkmalpflege stuft die Bedeutung der Objekte ein. Maximal können 12 Punkte vergeben werden. Kriterien sind dabei die künstlerische, historische,
 volkskundliche, typologische und ortsbildliche Bedeutung.
@@ -551,7 +551,7 @@ Tagesrapporten mit Angabe der entsprechenden Arbeiten nachgewiesen werden.
 5
 Bei Objekten mit hohem Nutzwert kann der Beitrag herabgesetzt werden. Bei Objekten ohne Nutzwert bemessen sich die Beiträge nach den Ansätzen auf den ausgewiesenen Kosten gemäss Anhang.
 6
-Bei Planungen, Erforschung und Dokumentation sowie beim Erwerb von Baudenkmälern beträgt der Beitrag des Kantons maximal 50 % der ausgewiesenen Kosten, wobei die finanziellen Möglichkeiten der Eigentümerschaft berücksichtigt werden.
+Bei Planungen, Erforschung und Dokumentation sowie beim Erwerb von Baudenkmälern beträgt der Beitrag des Kantons maximal 40 % der ausgewiesenen Kosten, wobei die finanziellen Möglichkeiten der Eigentümerschaft berücksichtigt werden. *
 7
 Bei Unterhaltsarbeiten einfacher Art können Beiträge bis zu einem Betrag von
 Fr. 3'000.– pauschalisiert werden.
@@ -627,6 +627,11 @@ Beschluss
 05.12.2012
 09.12.2015
 09.12.2015
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
 
 14
 
@@ -634,21 +639,41 @@ Inkrafttreten
 01.08.2013
 01.08.2016
 01.08.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Element
 § 39 Abs. 1
 § 14 Abs. 1, lit. e)
 § 14 Abs. 1, lit. f)
+§ 14 Abs. 1, lit. f)
+§ 14 Abs. 1, lit. g)
+§ 35 Abs. 1
+§ 35 Abs. 6
+Anhang 1
 
 Änderung
 geändert
 geändert
 eingefügt
+geändert
+eingefügt
+geändert
+geändert
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2013/1-17
 AGS 2016/3-13
 AGS 2016/3-13
+AGS 2016/7-46
+AGS 2016/7-46
+AGS 2016/7-46
+AGS 2016/7-46
+AGS 2016/7-46
 
 495.211
 
@@ -656,38 +681,64 @@ AGS 2016/3-13
 Element
 § 14 Abs. 1, lit. e)
 § 14 Abs. 1, lit. f)
+§ 14 Abs. 1, lit. f)
+§ 14 Abs. 1, lit. g)
+§ 35 Abs. 1
+§ 35 Abs. 6
 § 39 Abs. 1
+Anhang 1
 
 Beschluss
 09.12.2015
 09.12.2015
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
 05.12.2012
+09.11.2016
 
 Inkrafttreten
 01.08.2016
 01.08.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.08.2013
+01.01.2017
 
 Änderung
 geändert
 eingefügt
 geändert
+eingefügt
+geändert
+geändert
+geändert
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2016/3-13
 AGS 2016/3-13
+AGS 2016/7-46
+AGS 2016/7-46
+AGS 2016/7-46
+AGS 2016/7-46
 AGS 2013/1-17
+AGS 2016/7-46
 
 15
 
 495.211
 
-Anhang
-
-Anhang
+Anhang 1 (Stand 1. Januar 2017)
 
 1. Denkmalpflegerische Mehrkosten in prozentualen Anteilen der
 ausgewiesenen Gesamtkosten (§ 35 Abs. 3)
+
+1
+
 Satz
 100 %
 
@@ -755,27 +806,25 @@ Beispiele
 - Glaserarbeiten
 - Maler- und Gipserarbeiten
 
+Anhang zur Verordnung zum Kulturgesetz (VKG) vom 4. November 2009 (SAR 495.211)
+
 1
 
 495.211
-
 10 %
-
-1%
-
-Anhang
 
 Unterhalts- und
 Ergänzungsarbeiten in einfacher
 Ausführung sowie Grundlagenbeschaffung und
 Überwachungstätigkeiten seitens
 der Planenden
-Kosten der Mitsprache
 
-- Gebäudeaufnahmen
 - Rückbau nach Denkmalpflege
 - Baustelleneinrichtungen
 - Honorare
+
+Kosten der Mitsprache
+
 - sakrale Kultgegenstände
 - Umgebungsarbeiten
 
