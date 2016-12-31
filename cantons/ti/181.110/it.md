@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "181.110"
 title: "Regolamento di applicazione della Legge organica comunale"
 lang: "it"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/124553/it"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/124556/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22359"
 format: "pdf"
 ---
@@ -57,22 +57,19 @@ Art. 4
 I conti inerenti ai legati e ai fondi speciali di qualsiasi natura affidati all’amministrazione
 del municipio, sono sottoposti all’approvazione dell’assemblea, rispettivamente al consiglio
 comunale, secondo le norme previste per l’approvazione del consuntivo del comune.
+
+1
+2
+
+Art. modificato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
+Art. modificato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
+
 Informazioni all’Assemblea e al Consiglio
 comunale sull’attività svolta
 3
 attraverso organismi esterni
 (art. 13 cpv. 1 lett. b) e f), 193 cpv. 3 legge)
-
-1
-
-Art. modificato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
-Art. modificato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
-3
-Nota marginale modificata dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
-2
-
 4
-
 1Il municipio informa annualmente l’Assemblea e il Consiglio comunale sull’esecuzione
 Art. 5
 di compiti comunali attraverso organismi esterni di diritto pubblico e privato; l’informazione è data
@@ -92,7 +89,6 @@ politica tariffaria applicata dall’organismo esterno direttamente agli utenti 
 4Il municipio risponde altresì a richieste di informazioni del Legislativo, come pure secondo i
 disposti di norme statutarie o di convenzione.
 5Sono riservate le disposizioni di leggi superiori e speciali.
-
 Deleghe di competenze dal Legislativo al Municipio
 - Spese non preventivate
 (art. 13 cpv. 2, 115, 193a legge)
@@ -139,18 +135,23 @@ Abitanti del Comune
 Importo massimo di
 Regolamento in fr.
 Fino a 1’000
-15’000.-Da 1’000 a 5'000
-30’000.-Da 5’000 a 10’000
-40’000.-Da 10’000 a 20’000
-60’000.-Da 20’000 a 50’000
-80’000.-Oltre 50’000
-100’000.-4
+15’000.-3
 
+Nota marginale modificata dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
 Art. modificato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
+5
 Art. introdotto dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
 6
 Cpv. modificato dal R 8.9.2009; in vigore dall’11.9.2009 - BU 2009, 374.
-5
+4
+
+Da 1’000 a 5'000
+Da 5’000 a 10’000
+Da 10’000 a 20’000
+Da 20’000 a 50’000
+Oltre 50’000
+
+30’000.-40’000.-60’000.-80’000.-100’000.--
 
 Ufficio presidenziale: funzionamento
 (art. 23 e 48 legge)
@@ -199,6 +200,16 @@ municipali.
 2Entro 7 giorni dalla ricezione dei messaggi, il Presidente della Commissione della gestione sentiti
 gli altri membri informa il municipio ed il Presidente del Legislativo qualora la Commissione
 intende avvalersi della facoltà di pronunciarsi ai sensi dell’art. 172 cpv. 3 lett. b) LOC.
+
+7
+
+Cpv. modificato dal R 16.4.2013; in vigore dal 19.4.2013 - BU 2013, 204.
+Nota marginale modificata dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
+9
+Art. modificato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640; precedente modifica: BU
+1999, 316.
+8
+
 Messaggi e rapporti - Consultazione
 10
 (art. 33, 56, 71 legge)
@@ -208,22 +219,6 @@ Art. 11
 altre persone interessate durante le ore di apertura della cancelleria, nel periodo che va dal
 licenziamento dei messaggi fino a quando la decisione del legislativo diviene definitiva.
 2È riservata la legge sull’informazione e sulla trasparenza dello Stato del 15 marzo 2011.
-
-7
-
-Cpv. modificato dal R 16.4.2013; in vigore dal 19.4.2013 - BU 2013, 204.
-Nota marginale modificata dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
-9
-Art. modificato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640; precedente modifica: BU
-1999, 316.
-10
-Nota marginale modificata dal R 5.9.2012; in vigore dal 1.1.2013 - BU 2012, 440; precedente
-modifica: BU 1999, 316.
-11
-Art. modificato dal R 5.9.2012; in vigore dal 1.1.2013 - BU 2012, 440; precedente modifica: BU 1999,
-316.
-8
-
 Trasmissione di atti ai cittadini e ai consiglieri
 comunali in formato elettronico
 12
@@ -273,22 +268,14 @@ comunale.
 3...
 4Il trasferimento di domicilio, il decesso e i casi di sopravvenuta incompatibilità non soggiacciono
 alle procedure dei capoversi precedenti.
-Art. 16
+10
 
-19
-
-...
-
-Mozioni in consiglio comunale
-20
-(art. 67 legge)
-21
-1Le mozioni presentate in forma scritta alla trattanda “mozioni e interpellanze” devono
-Art. 17
-essere demandate immediatamente dal consiglio comunale ad una commissione permanente o
-speciale e trasmesse contemporaneamente al municipio.
+Nota marginale modificata dal R 5.9.2012; in vigore dal 1.1.2013 - BU 2012, 440; precedente
+modifica: BU 1999, 316.
+11
+Art. modificato dal R 5.9.2012; in vigore dal 1.1.2013 - BU 2012, 440; precedente modifica: BU 1999,
+316.
 12
-
 Nota marginale modificata dal R 17.6.2015; in vigore dal 1.7.2015 - BU 2015, 316; precedente
 modifica: BU 2012, 440.
 13
@@ -304,15 +291,22 @@ Art. introdotto dal R 14.12.1999; in vigore dal 1.1.2000 - BU 1999, 316.
 Nota marginale modificata dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
 18
 Art. modificato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
+
+Art. 16
+
 19
-Art. abrogato dal R 14.12.1999; in vigore dal 1.1.2000 - BU 1999, 316.
+
+...
+
+Mozioni in consiglio comunale
 20
-Nota marginale modificata dal R 14.12.1999; in vigore dal 1.1.2000 - BU 1999, 316.
+(art. 67 legge)
 21
-Art. modificato dal R 14.12.1999; in vigore dal 1.1.2000 - BU 1999, 316.
-
+1Le mozioni presentate in forma scritta alla trattanda “mozioni e interpellanze” devono
+Art. 17
+essere demandate immediatamente dal consiglio comunale ad una commissione permanente o
+speciale e trasmesse contemporaneamente al municipio.
 2Il municipio deve esprimersi sul rapporto della commissione di cui all’art. 67 cpv. 5 legge entro
-
 due mesi e mettere l’oggetto all’ordine del giorno, di regola, per la più prossima seduta del
 consiglio comunale.
 TITOLO IV
@@ -358,6 +352,24 @@ sono rilasciate dal municipio conformemente al dispositivo risultante dal verbal
 dei presenti e del risultato della votazione.
 2È inoltre data la facoltà al municipio di completare l’estratto con l’indicazione, nelle linee
 essenziali, della motivazione.
+
+19
+
+Art. abrogato dal R 14.12.1999; in vigore dal 1.1.2000 - BU 1999, 316.
+Nota marginale modificata dal R 14.12.1999; in vigore dal 1.1.2000 - BU 1999, 316.
+21
+Art. modificato dal R 14.12.1999; in vigore dal 1.1.2000 - BU 1999, 316.
+22
+Cpv. abrogato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640; precedente modifica: BU
+1999, 316.
+23
+Art. introdotto dal R 10.6.2014; in vigore dal 1.9.2014 - BU 2014, 300.
+24
+Art. modificato dal R 14.12.1999; in vigore dal 1.1.2000 - BU 1999, 316.
+25
+Nota marginale modificata dal R 16.4.2013; in vigore dal 19.4.2013 - BU 2013, 204.
+20
+
 Conservazione degli atti
 (art. 106 legge)
 26
@@ -367,22 +379,7 @@ degli atti concernenti l’amministrazione del comune (registri, processi verbal
 convenzioni, messaggi e rapporti, corrispondenza, ecc.).
 2È inoltre riservata la legge sull’archiviazione e sugli archivi pubblici del 15 marzo 2011.
 Misure di polizia:
-22
-
-Cpv. abrogato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640; precedente modifica: BU
-1999, 316.
-23
-Art. introdotto dal R 10.6.2014; in vigore dal 1.9.2014 - BU 2014, 300.
-24
-Art. modificato dal R 14.12.1999; in vigore dal 1.1.2000 - BU 1999, 316.
-25
-Nota marginale modificata dal R 16.4.2013; in vigore dal 19.4.2013 - BU 2013, 204.
-26
-Art. modificato dal R 16.4.2013; in vigore dal 19.4.2013 - BU 2013, 204; precedente modifica: BU
-2008, 640.
-
 27
-
 a) ordine, tranquillità e sicurezza
 (art. 107 lett. a), 9 cpv. 4 e 5 legge)
 28
@@ -430,6 +427,24 @@ circostanze lo giustificano;
 per eliminare i pericoli dipendenti da costruzioni cadenti o altre opere e per impedire il
 deturpamento dell’estetica e delle bellezze dell’abitato;
 per disciplinare il carreggio e lo sgombero della neve.
+
+26
+
+Art. modificato dal R 16.4.2013; in vigore dal 19.4.2013 - BU 2013, 204; precedente modifica: BU
+2008, 640.
+27
+Nota marginale modificata dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
+28
+Art. modificato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
+29
+Nota marginale modificata dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
+30
+Art. modificato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
+31
+Nota marginale modificata dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
+32
+Art. modificato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
+
 33
 
 d) beni comunali: uso particolare
@@ -445,32 +460,12 @@ per disciplinare l’uso accresciuto ed esclusivo delle attività commerciali o 
 svolgono sulle strade e piazze pubbliche.
 Mezzi d’informazione
 (art. 112 legge)
-27
-
-Nota marginale modificata dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
-Art. modificato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
-29
-Nota marginale modificata dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
-30
-Art. modificato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
-31
-Nota marginale modificata dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
-32
-Art. modificato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
-33
-Nota marginale modificata dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
-34
-Art. modificato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
-28
-
 35
-
 1L’informazione alla popolazione su problemi comunali di particolare interesse può
 Art. 27
 essere fatta dal municipio segnatamente tramite bollettini, circolari, conferenze stampa, dibattiti,
 comunicati.
 2È inoltre riservata la legge sull’informazione e sulla trasparenza dello Stato del 15 marzo 2011.
-
 Tasse di cancelleria:
 a) ammontare
 1Il municipio fissa con ordinanza l’ammontare delle tasse di cancelleria, tenendo conto
@@ -512,6 +507,17 @@ Art. 32
 ai sensi dell’art. 100 della legge.
 2Verificandosi questa circostanza, come pure nel caso di impedimento d’altra natura, il municipio
 provvederà, caso per caso, alla nomina di un perito straordinario.
+
+33
+
+Nota marginale modificata dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
+Art. modificato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
+35
+Art. modificato dal R 16.4.2013; in vigore dal 19.4.2013 - BU 2013, 204.
+36
+Art. abrogato dal R 14.12.1999; in vigore dal 1.1.2000 - BU 1999, 316.
+34
+
 Segreto d’ufficio
 (art. 131 legge)
 1L’obbligo del segreto d’ufficio vale per tutti i dipendenti del comune e delle sue
@@ -526,15 +532,7 @@ Provvedimenti disciplinari
 Art. 34
 municipio quando, pur essendo giustificato il licenziamento, vi fossero ragioni meritevoli per
 mantenere in servizio il dipendente.
-
-35
-36
-
-Art. modificato dal R 16.4.2013; in vigore dal 19.4.2013 - BU 2013, 204.
-Art. abrogato dal R 14.12.1999; in vigore dal 1.1.2000 - BU 1999, 316.
-
 2La decisione deve indicare la durata del provedimento e ha l’effetto di togliere al dipendente la
-
 garanzia dell’impiego per la durata in carica.
 3Il municipio può sciogliere il rapporto di servizio provvisorio con il preavviso di tre mesi.
 TITOLO VII
@@ -576,7 +574,20 @@ Divieto di speculazione
 40
 1I beni comunali non possono essere impiegati in operazioni speculative.
 Art. 38
+
+37
+
+Nota marginale modificata dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
+Art. modificato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640, 695; precedenti modifiche:
+BU 1994, 423; BU 1999, 316.
+39
+Cpv. modificato dal R 15.12.2009; in vigore dal 1.1.2010 - BU 2009, 559.
+40
+Art. modificato dal R 14.12.1999; in vigore dal 1.1.2000 - BU 1999, 316.
+38
+
 2Per speculazione giusta le norme dell’art. 184 della legge si intende l’impiego dei beni comunali
+
 in operazioni prettamente commerciali, comportanti di regola un rischio economico, rivolte come
 scopo principale al conseguimento di un lucro nell’ambito dell’economia di mercato.
 TITOLO IX
@@ -590,25 +601,9 @@ a) il nome del comune, il numero e la denominazione delle frazioni e delle altre
 3 e 4 legge);
 b) i limiti territoriali delle frazioni e delle altre suddivisioni (art. 2 RALOC);
 c) la rappresentazione grafica e la descrizione araldica dello stemma (art. 8 legge e 3 RALOC);
-37
-
-Nota marginale modificata dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
-Art. modificato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640, 695; precedenti modifiche:
-BU 1994, 423; BU 1999, 316.
-39
-Cpv. modificato dal R 15.12.2009; in vigore dal 1.1.2010 - BU 2009, 559.
-40
-Art. modificato dal R 14.12.1999; in vigore dal 1.1.2000 - BU 1999, 316.
-41
-Art. modificato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640; precedente modifica: BU
-1999, 316.
-38
-
-d)
-
-gli organi del comune, il numero dei municipali, dei supplenti e dei consiglieri comunali (art. 9,
+d) gli organi del comune, il numero dei municipali, dei supplenti e dei consiglieri comunali (art. 9,
 42 e 81 legge);
-e) ...
+e) ...;
 f) le modalità per la supplenza dei membri dell’ufficio presidenziale (art. 6 RALOC);
 g) le modalità per la pubblicità dell’assemblea o del consiglio comunale (art. 26 e 55 legge e 8
 RALOC);
@@ -625,7 +620,7 @@ discussioni con le dichiarazioni di voto (art. 62 cpv. 3 legge);
 n) la denominazione delle commissioni e delle delegazioni municipali obbligatorie e facoltative,
 disciplinandone competenze e funzionamento (art. 91 legge);
 o) le tasse e le tariffe in materia di polizia locale (art. 107 cpv. 4 legge);
-p) ...
+p) ...;
 q) l’importo annuo complessivo delle spese correnti non preventivate che possono essere fatte
 dal municipio entro il limite di fr. 100’000.--, avuto riguardo dei criteri dell’art. 5a (art. 117
 legge);
@@ -652,12 +647,20 @@ materiale diverso (art. 3 cpv. 3 RALOC);
 b) la delega di competenze decisionali municipali che la legge non attribuisce in modo vincolante
 al municipio e di facoltà di spese di gestione corrente, ai servizi dell’amministrazione e alle
 commissioni amministratrici delle aziende municipalizzate (art. 9 cpv. 4 legge);
-c) la delega a favore del municipio delle competenze di cui alle lett. e), g), h) e l) dell’art. 13
+41
+
+Art. modificato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640; precedente modifica: BU
+1999, 316.
+42
+Art. modificato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640; precedente modifica: BU
+1999, 316.
+
+la delega a favore del municipio delle competenze di cui alle lett. e), g), h) e l) dell’art. 13
 legge e per le convenzioni (art. 193 LOC), avuto riguardo dei criteri dell’art. 5a (art. 13 cpv. 2
 legge);
 d) le modalità di verbalizzazione e di approvazione del riassunto delle discussioni
 dell’assemblea comunale (art. 25 cpv. 2 legge);
-e) ...
+e) ...;
 f) i casi per i quali è prescritto il sistema di voto (art. 29 cpv. 3 legge);
 g) l’istituto dell’interrogazione per i comuni con il consiglio comunale, disciplinandone le modalità
 (art. 65 legge);
@@ -669,22 +672,13 @@ l)
 le altre commissioni permanenti (art. 13 lett. q) e 68 cpv. 1 legge);
 m) i compiti particolari da affidare alla commissione della gestione (art. 72 cpv. 2 legge);
 n) le modalità per disciplinare la supplenza del segretario comunale (art. 35 cpv. 2 RALOC);
-42
-
-Art. modificato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640; precedente modifica: BU
-1999, 316.
-
-o)
-
-p)
-q)
-
-i valori soglia inferiori a quelli previsti dalla Legge sulle commesse pubbliche del 20 febbraio
+o) i valori soglia inferiori a quelli previsti dalla Legge sulle commesse pubbliche del 20 febbraio
 2001 per le procedure ad invito e ad incarico diretto (Legge sulle commesse pubbliche - art.
 11 cpv. 2 e 13 cpv. 2);
-i casi eccezionali in cui i cittadini possono essere obbligati dal municipio a prestare, anche
+p) i casi eccezionali in cui i cittadini possono essere obbligati dal municipio a prestare, anche
 gratuitamente, giornate di lavoro (art. 181 legge).
-il rimborso delle spese di rappresentanza ai membri di municipio (art. 117 legge).
+q) il rimborso delle spese di rappresentanza ai membri di municipio (art. 117 legge).
+c)
 
 Regolamenti: esposizione - modalità
 (art. 187 legge)
@@ -718,9 +712,17 @@ Il Dipartimento delle istituzioni è il Dipartimento competente per l’applicaz
 LOC e delle relative disposizioni esecutive.
 Art. 46
 
+43
+
 45
 
 ...
+
+Art. modificato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
+Nota marginale modificata dal R 14.12.1999; in vigore dal 1.1.2000 - BU 1999, 316.
+45
+Art. abrogato dal R 14.12.1999; in vigore dal 1.1.2000 - BU 1999, 316.
+44
 
 Sezione degli enti locali
 46
@@ -737,49 +739,26 @@ c) fornire alle autorità comunali consulenza e collaborazione;
 d) emanare le direttive ai comuni per l’applicazione di leggi federali e cantonali che li
 concernono;
 48
-e) ...
+e) ...;
 f) fornire, su richiesta, un preavviso alle autorità cantonali.
 2È inoltre informato di ogni provvedimento dell’amministrazione cantonale concernente i comuni.
 Denuncia privata
-43
-
-Art. modificato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
-Nota marginale modificata dal R 14.12.1999; in vigore dal 1.1.2000 - BU 1999, 316.
-45
-Art. abrogato dal R 14.12.1999; in vigore dal 1.1.2000 - BU 1999, 316.
-46
-Nota marginale modificata dal R 14.12.1999; in vigore dal 1.1.2000 - BU 1999, 316.
-47
-Art. modificato dal R 14.12.1999; in vigore dal 1.1.2000 - BU 1999, 316.
-48
-Lett. abrogata dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640; precedente modifica: BU
-1999, 316
-44
-
 49
-
 (art. 196 cpv. 1, 196a, 196b legge)
 1Al cittadino e alle persone è data la facoltà di segnalare indizi di cattiva
 Art. 48
 50
 amministrazione all’autorità di vigilanza.
 2La denuncia va inoltrata nella forma dell’istanza d’intervento.
+Art. 49
+
 51
 
-Crediti di investimento; ratifica e procedura
-(art. 205 legge)
-52
-1Le domande dei comuni per ottenere la ratifica delle risoluzioni dell’assemblea o del
-Art. 49
-consiglio comunale concernenti crediti di investimento vanno inoltrate alla Sezione degli enti locali
-trascorsi i termini di ricorso e di referendum.
-Esse devono essere corredate:
-a) dalla risoluzione dell’assemblea o del consiglio comunale;
-b) del messaggio municipale e del rapporto della commissione competente.
-2...
+…
+
 Mancata approvazione dei conti
 (art. 206 legge)
-53
+52
 1La mancata approvazione dei conti comunali dev’essere segnalata dal municipio al
 Art. 50
 Consiglio di Stato con specifico rapporto accompagnato:
@@ -793,23 +772,27 @@ Disposizioni finali
 Entrata in vigore
 Art. 51
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
-54
+53
 esecutivi ed entra in vigore a contare dalla data di pubblicazione.
 
 Pubblicato nel BU 1987, 206.
 
-49
+46
 
 Nota marginale modificata dal R 14.12.1999; in vigore dal 1.1.2000 - BU 1999, 316.
+Art. modificato dal R 14.12.1999; in vigore dal 1.1.2000 - BU 1999, 316.
+48
+Lett. abrogata dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640; precedente modifica: BU
+1999, 316.
+49
+Nota marginale modificata dal R 14.12.1999; in vigore dal 1.1.2000 - BU 1999, 316.
+50
 Cpv. modificato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
 51
-Nota marginale modificata dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640; precedente
-modifica: BU 1999, 316.
+Art. abrogato dal R 30.11.2016; in vigore dal 1.1.2017 - BU 2016, 499; precedenti modifiche: BU
+1999, 316; 2008, 640.
 52
-Art. modificato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640; precedente modifica: BU
-1999, 316.
-53
 Art. modificato dal R 14.12.1999; in vigore dal 1.1.2000 - BU 1999, 316.
-54
+53
 Entrata in vigore: 7 luglio 1987 - BU 1987, 206.
-50
+47
