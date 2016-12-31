@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.311"
 title: "Lehrpersonalverordnung"
 lang: "de"
-version: "2016-12-01"
-source: "https://www.lexfind.ch/tolv/127528/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/127536/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22767"
 format: "pdf"
 ---
@@ -388,7 +388,7 @@ auf die Mitarbeiterbeurteilung verzichten.24
 2 Eine Mitarbeiterbeurteilung mit der Qualifikation «Ungenügend»
 wird spätestens nach einem Jahr überprüft.
 3 Die Schulpflege13 kann für die Mitarbeiterbeurteilung Fachpersonen beiziehen.
-§ 24.22 1 In den Lohnstufen 1 und 2 (Anlaufstufen) wird der Lohn Lohnerhöhung
+§ 24.41 1 In den Lohnstufen 1 und 2 (Anlaufstufen) wird der Lohn Lohnerhöhung
 und
 auf Beginn des folgenden Kalenderjahres um eine Stufe erhöht.
 Rückstufung
@@ -401,13 +401,17 @@ Rückstufung
 
 Lehrpersonalverordnung (LPVO)
 
-2 In den Lohnstufen 3, 5, 7, 9, 11 und 12 wird der Lohn auf Beginn
-des folgenden Kalenderjahres um eine Stufe erhöht, sofern die Lehrperson in der Mitarbeiterbeurteilung mit «Gut» qualifiziert worden ist.
-Mit der Qualifikation «Sehr gut» kann zudem eine Individuelle Lohnerhöhung um eine weitere Stufe gewährt werden.
+2 In den Lohnstufen 3, 5, 7, 9, 11 und 12 wird der Lohn auf den
+1. Juli um eine Stufe erhöht, sofern die Lehrperson vor dem 1. Januar
+angestellt wurde und in der Mitarbeiterbeurteilung mit «Gut» qualifiziert worden ist. Mit der Qualifikation «Sehr gut» kann zudem eine
+Individuelle Lohnerhöhung um eine weitere Stufe gewährt werden.
 3 In den Lohnstufen 4, 6, 8, 10 und 13–22 kann mit der Qualifikation
-«Gut» eine Individuelle Lohnerhöhung um eine Stufe, mit der Qualifikation «Sehr gut» eine solche um eine oder zwei Stufen gewährt werden.
-4 Ab Lohnstufe 23 kann mit der Qualifikation «Sehr gut» eine
-Individuelle Lohnerhöhung um eine Lohnstufe gewährt werden.
+«Gut» auf den 1. Juli eine Individuelle Lohnerhöhung um eine Stufe,
+mit der Qualifikation «Sehr gut» eine solche um eine oder zwei Stufen
+gewährt werden.
+4 Ab Lohnstufe 23 kann mit der Qualifikation «Sehr gut» auf den
+1. Juli eine Individuelle Lohnerhöhung um eine Lohnstufe gewährt
+werden.
 5 Eine Lohnerhöhung gemäss Abs. 2–4 wird nur gestützt auf die
 aktuelle, im laufenden oder in den drei vorangegangenen Schuljahren
 durchgeführte Mitarbeiterbeurteilung gewährt.39
@@ -805,6 +809,8 @@ seit 1. August 2015.
 seit 1. Juli 2016.
 40 Fassung gemäss RRB vom 26. Oktober 2016 (OS 71, 454; ABl 2016-11-04). In
 Kraft seit 1. Dezember 2016.
+41 Fassung gemäss RRB vom 26. Oktober 2016 (OS 71, 478; ABl 2016-11-04). In
+Kraft seit 1. Januar 2017.
 1. 1. 17 - 95
 
 19
