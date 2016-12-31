@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059"
 title: "Procedura penale militare del 23 marzo 1979 (PPM)"
 short: "PPM"
 lang: "it"
-version: "2016-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059/20161001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1059_1059_1059-20161001-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1059_1059_1059-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Procedura penale militare
 322.1
 
 (PPM)
-del 23 marzo 1979 (Stato 1° ottobre 2016)
+del 23 marzo 1979 (Stato 1° gennaio 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 20 della Costituzione federale1;2
@@ -1344,11 +1344,10 @@ altrimenti le indagini risulterebbero vane o eccessivamente difficili.
 
 2 La sorveglianza può essere disposta per perseguire i reati di cui alle disposizioni
 
-seguenti del Codice penale militare del 13 giugno 192749: articoli 86, 86a, 103
-numero 1, 106 capoversi 1 e 2, 108–114a, 115, 116, 121, 130–132, 134 capoverso 3,
-135 capoversi 1, 2 e 4, 137a, 137b, 141, 142, 151a–151c, 155, 156, 160 capoversi 1
-e 2, 161 numero 1, 162, 164–169, 169a numero 1, 170 capoverso 1, 171b, 172 e
-177.50
+seguenti del CPM49: articoli 86, 86a, 103 numero 1, 106 capoversi 1 e 2, 108–114a,
+115, 116, 121, 130–132, 134 capoverso 3, 135 capoversi 1, 2 e 4, 137a, 137b, 141,
+142, 151a–151d, 155, 156, 160 capoversi 1 e 2, 161 numero 1, 162, 164–169, 169a
+numero 1, 170 capoverso 1, 171b, 172 e 177.50
 3 Se il giudizio di un reato che sottostà alla giurisdizione ordinaria è deferito alla
 
 giurisdizione militare, la sorveglianza può inoltre essere disposta per perseguire i
@@ -1369,9 +1368,9 @@ personale (RU 1979 1170; FF 1976 I 479 II 1545). Nuovo testo giusta il n. II 12 
 al Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011
 (RU 2010 1881; FF 2006 989).
 RS 321.0
-Nuovo testo giusta il n. I 5 della LF del 18 giu. 2010 sulla modifica di leggi federali per
-l’attuazione dello Statuto di Roma della Corte penale internazionale, in vigore dal
-1° gen. 2011 (RU 2010 4963; FF 2008 3293).
+Nuovo testo giusta il n. 4 dell’all. 2 al DF del 18 dic. 2015 che approva e traspone nel
+diritto svizzero la Convenzione internazionale per la protezione di tutte le persone dalla
+sparizione forzata, in vigore dal 1° gen. 2017 (RU 2016 4687; FF 2014 417).
 RS 312.0
 
 Procedura penale militare

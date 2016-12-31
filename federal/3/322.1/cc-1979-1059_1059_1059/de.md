@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059"
 title: "Militärstrafprozess vom 23. März 1979 (MStP)"
 short: "MStP"
 lang: "de"
-version: "2016-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059/20161001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1059_1059_1059-20161001-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1059_1059_1059-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Militärstrafprozess
 322.1
 
 (MStP)
-vom 23. März 1979 (Stand am 1. Oktober 2016)
+vom 23. März 1979 (Stand am 1. Januar 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 20 der Bundesverfassung1,2
@@ -1347,12 +1347,11 @@ die bisherigen Untersuchungshandlungen erfolglos geblieben sind oder die
 Ermittlungen sonst aussichtslos wären oder unverhältnismässig erschwert
 würden.
 
-2 Die Überwachung kann zur Verfolgung der in den folgenden Artikeln des Militär-
+2 Die Überwachung kann zur Verfolgung der in den folgenden Artikeln des MStG50
 
-strafgesetzes vom 13. Juni 192750 aufgeführten Straftaten angeordnet werden: Artikel 86, 86a, 103 Ziffer 1, 106 Absätze 1 und 2, 108–114a, 115, 116, 121, 130–132,
-134 Absatz 3, 135 Absätze 1, 2 und 4, 137a, 137b, 141, 142, 151a–151c, 155, 156,
-160 Absätze 1 und 2, 161 Ziffer 1, 162, 164–169, 169a Ziffer 1, 170 Absatz 1, 171b,
-172 und 177.51
+aufgeführten Straftaten angeordnet werden: Artikel 86, 86a, 103 Ziffer 1, 106 Absätze 1 und 2, 108–114a, 115, 116, 121, 130–132, 134 Absatz 3, 135 Absätze 1, 2 und
+4, 137a, 137b, 141, 142, 151a–151d, 155, 156, 160 Absätze 1 und 2, 161 Ziffer 1,
+162, 164–169, 169a Ziffer 1, 170 Absatz 1, 171b, 172 und 177.51
 
 48
 49
@@ -1368,8 +1367,9 @@ Geheimsphäre (AS 1979 1170; BBl 1976 I 529 II 1569). Fassung gemäss Anhang 1
 Ziff. II 12 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011
 (AS 2010 1881; BBl 2006 1085).
 SR 321.0
-Fassung gemäss Ziff. I 5 des BG vom 18. Juni 2010 über die Änderung von Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft
-seit 1. Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+Fassung gemäss Anhang 2 Ziff. 4 des BB vom 18. Dez. 2015 über die Genehmigung und
+die Umsetzung des Internationalen Übereinkommens zum Schutz aller Personen vor dem
+Verschwindenlassen, in Kraft seit 1. Jan. 2017 (AS 2016 4687; BBl 2014 453).
 
 Militärstrafprozess
 
@@ -2069,8 +2069,7 @@ Begriff
 
 1 Verdeckte Fahndung liegt vor, wenn Angehörige der Polizei im Rahmen kurzer
 
-Einsätze in einer Art und Weise, dass ihre wahre Identität und Funktion nicht
-erkennbar ist, Verbrechen und Vergehen aufzuklären versuchen und dabei insbesondere Scheingeschäfte abschliessen oder den Willen zum Abschluss vortäuschen.
+Einsätze in einer Art und Weise, dass ihre wahre Identität und Funktion nicht erkennbar ist, Verbrechen und Vergehen aufzuklären versuchen und dabei insbesondere Scheingeschäfte abschliessen oder den Willen zum Abschluss vortäuschen.
 2 Verdeckte Fahnderinnen und Fahnder werden nicht mit einer Legende im Sinne
 
 von Artikel 73 ausgestattet. Ihre wahre Identität und Funktion wird in den Verfahrensakten und bei Einvernahmen offengelegt.
@@ -2132,9 +2131,8 @@ im Falle einer Anordnung durch die Polizei die Genehmigung der Fortsetzung durch
 
 c.
 
-die verdeckte Fahnderin oder der verdeckte Fahnder oder die Führungsperson Instruktionen nicht befolgt oder in anderer Weise ihre Pflichten nicht
-erfüllt, namentlich den Untersuchungsrichter wissentlich falsch informiert
-oder die Zielperson in unzulässiger Weise zu beeinflussen versucht.
+die verdeckte Fahnderin oder der verdeckte Fahnder oder die Führungsperson Instruktionen nicht befolgt oder in anderer Weise ihre Pflichten nicht erfüllt, namentlich den Untersuchungsrichter wissentlich falsch informiert oder
+die Zielperson in unzulässiger Weise zu beeinflussen versucht.
 
 2 Die Polizei teilt dem Untersuchungsrichter die Beendigung der verdeckten Fahn-
 
@@ -3615,18 +3613,18 @@ Ausbleiben des Verteidigers oder eines Sachverständigen
 Muss die Verhandlung wegen nicht entschuldigten Ausbleibens des Verteidigers
 oder eines Sachverständigen verschoben werden, so kann ihm das Gericht die
 dadurch verursachten Kosten auferlegen.
-Art. 134
-
-Eröffnung der Hauptverhandlung
-
-1 Der Präsident des Militärgerichts eröffnet die Hauptverhandlung.
 
 52
 
 Militärstrafprozess
 
+Art. 134
+
 322.1
 
+Eröffnung der Hauptverhandlung
+
+1 Der Präsident des Militärgerichts eröffnet die Hauptverhandlung.
 2 Er gibt die Zusammensetzung des Gerichts bekannt und stellt die Anwesenheit der
 
 Parteien fest.
@@ -4995,6 +4993,7 @@ BRB vom 11. Juli 1979
 Militärstrafrechtspflege
 
 Inhaltsverzeichnis
+
 Erster Titel: Gerichtsordnung
 Erstes Kapitel: Grundsatz
 Unabhängigkeit .............................................................................. Art. 1
@@ -5033,14 +5032,13 @@ Kenntnisgabe von Strafakten ....................................................
 Zulässigkeit der Rechtshilfe ........................................................ Art. 20
 Streitigkeiten ................................................................................ Art. 21
 Vorsorgliche Amtshandlungen militärischer Strafbehörden ....... Art. 22
-
+Vorsorgliche Amtshandlungen ziviler Strafbehörden ................. Art. 23
 74
 
 Militärstrafprozess
 
 322.1
 
-Vorsorgliche Amtshandlungen ziviler Strafbehörden ..................Art. 23
 Vorladungen ziviler Gerichte an Angehörigen der Armee...........Art. 24
 Unentgeltlichkeit ..........................................................................Art. 25
 
@@ -5082,13 +5080,12 @@ Wiederherstellung...............................................................
 Sechster Abschnitt: Öffentlichkeit und Sitzungspolizei
 Öffentlichkeit ................................................................................Art. 48
 Sitzungspolizei .............................................................................Art. 49
+Sitzungslokal; Vollzugsorgan .......................................................Art. 50
 75
 
 322.1
 
 Militärstrafrechtspflege
-
-Sitzungslokal; Vollzugsorgan ...................................................... Art. 50
 
 Siebenter Abschnitt:
 Einvernahme des Beschuldigten; freies Geleit
@@ -5130,13 +5127,13 @@ Schutz von Berufsgeheimnissen ................................................ A
 Genehmigungspflicht und Rahmenbewilligung .........................Art. 70c
 Verkehrs- und Rechnungsdaten, Teilnehmeridentifikation ....... Art. 70d
 Genehmigungsverfahren .............................................................Art. 70e
+Beendigung der Überwachung ................................................... Art. 70f
 76
 
 Militärstrafprozess
 
 322.1
 
-Beendigung der Überwachung ................................................... Art. 70f
 Nicht benötigte Ergebnisse aus genehmigten
 Überwachungen ..........................................................................Art. 70g
 Verwertbarkeit von Ergebnissen aus nicht genehmigten
@@ -5177,14 +5174,13 @@ Begriff.........................................................................
 Voraussetzungen.........................................................................Art. 73p
 Anforderungen an die eingesetzten Personen und
 Durchführung .............................................................................Art. 73q
+Beendigung und Mitteilung ........................................................ Art. 73r
 
 77
 
 322.1
 
 Militärstrafrechtspflege
-
-Beendigung und Mitteilung ........................................................ Art. 73r
 
 Elfter Abschnitt: Zeugen und Auskunftspersonen
 Zeugnispflicht .............................................................................. Art. 74
@@ -5226,13 +5222,13 @@ Dreizehnter Abschnitt: Augenschein
 
 Vierzehnter Abschnitt: Dolmetscher und Übersetzer
 Beizug .......................................................................................... Art. 95
+Schweigepflicht ........................................................................... Art. 96
 78
 
 Militärstrafprozess
 
 322.1
 
-Schweigepflicht ............................................................................Art. 96
 Straffolgen bei falscher Übersetzung ...........................................Art. 97
 Ausstand .......................................................................................Art. 98
 
@@ -5273,13 +5269,13 @@ Rekurs und Disziplinargerichtsbeschwerde ...............................Art. 118
 Zweiter Abschnitt: Strafmandatverfahren
 Voraussetzungen.........................................................................Art. 119
 Form und Inhalt ..........................................................................Art. 120
+Eröffnung ....................................................................................Art. 121
 79
 
 322.1
 
 Militärstrafrechtspflege
 
-Eröffnung ................................................................................... Art. 121
 Einsprache.................................................................................. Art. 122
 Rechtskraft, Rückzug der Einsprache ........................................ Art. 123
 
