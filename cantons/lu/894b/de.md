@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "894b"
 title: "Verordnung zum Gesetz über soziale Einrichtungen"
 lang: "de"
-version: "2015-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/894b/versions/2735/show_as_json"
+version: "2017-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/894b/versions/2950/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32113"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Gesetz über soziale Einrichtungen
 
-vom 11.12.2007 (Stand 01.01.2015)
+vom 11.12.2007 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -406,6 +406,8 @@ G 2007 544
 | Ingress | 15.12.2009 | 01.01.2010 | geändert | G 2009 468 |
 | § 14 Abs. 1 | 15.12.2009 | 01.01.2010 | geändert | G 2009 468 |
 | § 19 Abs. 1, a. | 09.12.2014 | 01.01.2015 | geändert | G 2014 421 |
+| § 19 Abs. 1, a., 1. | 20.12.2016 | 01.01.2017 | geändert | G 2016-73 |
+| § 19 Abs. 1, a., 2. | 20.12.2016 | 01.01.2017 | geändert | G 2016-73 |
 | § 28 | 15.12.2009 | 01.01.2010 | geändert | G 2009 468 |
 | § 29 | 15.12.2009 | 01.01.2010 | aufgehoben | G 2009 468 |
 | § 31 Abs. 2 | 15.12.2009 | 01.01.2010 | geändert | G 2009 468 |
@@ -425,6 +427,8 @@ G 2007 544
 | 15.12.2009 | 01.01.2010 | § 33a | eingefügt | G 2009 468 |
 | 14.12.2010 | 01.01.2011 | § 40 Abs. 4 | geändert | G 2010 358 |
 | 09.12.2014 | 01.01.2015 | § 19 Abs. 1, a. | geändert | G 2014 421 |
+| 20.12.2016 | 01.01.2017 | § 19 Abs. 1, a., 1. | geändert | G 2016-73 |
+| 20.12.2016 | 01.01.2017 | § 19 Abs. 1, a., 2. | geändert | G 2016-73 |
 
 [^1]: SRL Nr. 894
 [^2]: SRL Nr. 896
