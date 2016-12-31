@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "762.413"
 title: "Verordnung über die regionalen Verkehrskonferenzen"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/131155/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/131159/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23313"
 format: "pdf"
 ---
@@ -15,14 +15,13 @@ format: "pdf"
 
 Ordonnance
 sur les conférences régionales des transports (OCRT)
-du 24.10.2007 (état au 01.01.2016)
+du 24.10.2007 (état au 01.01.2017)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 139, alinéas 1 et 3 de la loi du 16 mars 1998 sur les communes
 (LCo)1) et l’article 15, lettre g de la loi du 16 septembre 1993 sur les transports
 publics2),
-sur proposition de la Direction des travaux publics, des transports et de
-l’énergie,
+sur proposition de la Direction des travaux publics, des transports et de l’énergie,
 arrête:
 
 1 Dispositions générales
@@ -75,8 +74,7 @@ Double affiliation, droit d’accueil
 Le Conseil-exécutif peut approuver la double affiliation d’une commune, sur
 sa demande, si elle est située dans la zone limitrophe entre deux conférences
 régionales des transports voisines. La commune et la CRT voisine règlent les
-détails, notamment les modalités de la consultation et le montant des
-contributions.
+détails, notamment les modalités de la consultation et le montant des contributions.
 2
 
 Une CRT peut accorder à des communes appartenant au périmètre d’une
@@ -105,13 +103,11 @@ Lorsqu’une conférence régionale est créée, elle remplace la CRT existante
 dans le périmètre concerné et reprend ses tâches, ses droits et ses obligations.
 2
 
-Les communes figurant sur la liste en annexe font partie de la conférence
-régionale dès que celle-ci est créée. Les délais de transition ne s’appliquent
-pas dans ce cas.
+Les communes figurant sur la liste en annexe font partie de la conférence régionale dès que celle-ci est créée. Les délais de transition ne s’appliquent pas
+dans ce cas.
 3
 
-Sur demande d’une commune, le Conseil-exécutif décide si elle peut
-continuer à bénéficier d’une double affiliation.
+Sur demande d’une commune, le Conseil-exécutif décide si elle peut continuer à bénéficier d’une double affiliation.
 
 3 Dispositions transitoires et dispositions finales
 Art. 6
@@ -132,14 +128,12 @@ L’annexe définit les communes concernées et le délai de transition pour le
 changement.
 3
 
-Les communes concernées peuvent, avec l’approbation des CRT
-intéressées, passer de la CRT dont elles faisaient partie jusqu’ici à la CRT fixée
-dans l’annexe, avant le terme du délai de transition défini à l’alinéa 1.
-L’ancienne et la nouvelle CRT adaptent leurs statuts en conséquence.
+Les communes concernées peuvent, avec l’approbation des CRT intéressées, passer de la CRT dont elles faisaient partie jusqu’ici à la CRT fixée dans
+l’annexe, avant le terme du délai de transition défini à l’alinéa 1. L’ancienne et
+la nouvelle CRT adaptent leurs statuts en conséquence.
 Art. 7
 
-Réglementation transitoire lors de la création d’une conférence
-régionale
+Réglementation transitoire lors de la création d’une conférence régionale
 1
 Une commune qui, au moment de la création d’une conférence régionale, est
 rattachée à un autre périmètre, passe à ce moment dans le périmètre de la
@@ -152,9 +146,7 @@ Art. 8
 Abrogation d’un arrêté du Conseil-exécutif
 1
 L’arrêté du Conseil-exécutif numéro 3028 du 21 septembre 1994, intitulé
-«Fixation de la compétence territoriale des conférences régionales des
-transports selon l'article 15 lettre f de la loi sur les transports publics du 16
-septembre 1993», est abrogé.
+«Fixation de la compétence territoriale des conférences régionales des transports selon l'article 15 lettre f de la loi sur les transports publics du 16 septembre 1993», est abrogé.
 Art. 9
 Entrée en vigueur
 1
@@ -176,31 +168,18 @@ bernois:
 Aarberg, Aegerten, Arch, Bargen (BE), Bellmund, Belprahon, Biel/Bienne,
 Brügg, Brüttelen, Büetigen, Bühl, Büren an der Aare, Champoz, Corcelles (BE),
 Corgémont, Cormoret, Cortébert, Court, Courtelary, Crémines, Diessbach bei
-Büren, Dotzigen, Epsach, Erlach, Eschert, Evilard, Finsterhennen, Gals,
-Gampelen, Grandval, Grossaffoltern, Hagneck, Hermrigen, Ins (Anet), Ipsach,
-Jens, Kallnach, Kappelen, La Ferrière, La Neuveville, Lengnau (BE), Leuzigen,
-Ligerz, Loveresse, Lüscherz, Lyss, Meienried, Meinisberg, Merzligen, MontTramelan, Mörigen, Moutier, Müntschemier, Nidau, Nods, Oberwil bei Büren,
-Orpund, Orvin, Perrefitte, Péry-La Heutte, 70a. Petit-Val, Pieterlen, Plateau de
-Diesse, Port, Radelfingen, Rapperswil (BE) (au plus tard dès le 1.1.2010) 1),
-Rebévelier, Reconvilier, Renan (BE), Roches (BE), Romont (BE), Rüti bei
-Büren, Safnern, Saicourt, Sauge, Saules (BE), Schelten, Scheuren, Schüpfen
-(au plus tard dès le 1.1.2010)2), Schwadernau, Seedorf (BE), Seehof, Siselen,
-Sonceboz-Sombeval, Sonvilier, Sorvilier, St-Imier, Studen (BE), Sutz-Lattrigen,
-Täuffelen, Tavannes, Tramelan, Treiten, Tschugg, Twann-Tüscherz , Valbirse,
-Villeret, Vinelz, Walperswil, Wengi bei Büren, Worben *
+Büren, Dotzigen, Epsach, Erlach, Eschert, Evilard, Finsterhennen, Gals, Gampelen, Grandval, Grossaffoltern, Hagneck, Hermrigen, Ins (Anet), Ipsach, Jens,
+Kallnach, Kappelen, La Ferrière, La Neuveville, Lengnau (BE), Leuzigen, Ligerz, Loveresse, Lüscherz, Lyss, Meienried, Meinisberg, Merzligen, Mont-Tramelan, Mörigen, Moutier, Müntschemier, Nidau, Nods, Oberwil bei Büren, Orpund, Orvin, Perrefitte, Péry-La Heutte, 70a. Petit-Val, Pieterlen, Plateau de
+Diesse, Port, Radelfingen, Rapperswil (BE) (au plus tard dès le 1.1.2010) 1), Rebévelier, Reconvilier, Renan (BE), Roches (BE), Romont (BE), Rüti bei Büren,
+Safnern, Saicourt, Sauge, Saules (BE), Schelten, Scheuren, Schüpfen (au plus
+tard dès le 1.1.2010)2), Schwadernau, Seedorf (BE), Seehof, Siselen, Sonceboz-Sombeval, Sonvilier, Sorvilier, St-Imier, Studen (BE), Sutz-Lattrigen, Täuffelen, Tavannes, Tramelan, Treiten, Tschugg, Twann-Tüscherz , Valbirse, Villeret, Vinelz, Walperswil, Wengi bei Büren, Worben *
 Art. A1-2 * Conférence régionale des transports de la Haute-Argovie (CRT
 2) / Conférence régionale de la Haute-Argovie
 1
-Communes de la CRT 2 / Conférence régionale de la Haute-Argovie:
-Aarwangen, Attiswil, Auswil, Bannwil, Berken, Bettenhausen, Bleienbach,
-Busswil bei Melchnau, Dürrenroth (au plus tard jusqu'au 31.12.2009), Eriswil,
-Farnern, Gondiswil, Graben, Heimenhausen, Herzogenbuchsee, Huttwil,
-Inkwill, Langenthal, Lotzwil, Madiswil, Melchnau, Niederbipp, Niederönz,
-Oberbipp, Obersteckholz, Ochlenberg, Oeschenbach, Reisiswil, Roggwil (BE),
-Rohrbach, Rohrbachgraben, Rumisberg, Rütschelen, Schwarzhäusern,
-Seeberg, Thörigen, Thunstetten, Ursenbach, Walliswil bei Niederbipp, Walliswil
-bei Wangen, Walterswil (BE), Wangen an der Aare, Wangenried, Wiedlisbach,
-Wolfisberg, Wynau, Wyssachen. *
+Communes de la CRT 2 / Conférence régionale de la Haute-Argovie: Aarwangen, Attiswil, Auswil, Bannwil, Berken, Bettenhausen, Bleienbach, Busswil bei
+Melchnau, Dürrenroth (au plus tard jusqu'au 31.12.2009), Eriswil, Farnern,
+Gondiswil, Graben, Heimenhausen, Herzogenbuchsee, Huttwil, Inkwill, Langenthal, Lotzwil, Madiswil, Melchnau, Niederbipp, Niederönz, Oberbipp, Obersteckholz, Ochlenberg, Oeschenbach, Reisiswil, Roggwil (BE), Rohrbach, Rohrbachgraben, Rumisberg, Rütschelen, Schwarzhäusern, Seeberg, Thörigen,
+Thunstetten, Ursenbach, Walliswil bei Niederbipp, Walliswil bei Wangen, Walterswil (BE), Wangen an der Aare, Wangenried, Wiedlisbach, Wolfisberg, Wynau, Wyssachen. *
 Art. A1-3 * Conférence régionale des transports de l'Emmental (CRT 3) /
 Conférence régionale de l'Emmental
 1
@@ -221,22 +200,17 @@ Aefligen, Affoltern im Emmental, Alchenstorf, Arni (BE) (au plus tard jusqu'au
 jusqu'au 31.12.2009), Bowil (au plus tard jusqu'au 31.12.2009), Brenzikofen
 (au plus tard jusqu'au 31.12.2009), Burgdorf, Dürrenroth (au plus tard dès le
 1.1.2010)2), Eggiwil, Ersigen, Freimettigen (au plus tard jusqu'au 31.12.2009),
-Grosshöchstetten (au plus tard jusqu'au 31.12.2009), Hasle bei Burgdorf,
-Häutligen (au plus tard jusqu'au 31.12.2009), Heimiswil, Hellsau, Herbligen (au
-plus tard jusqu'au 31.12.2009), Hindelbank (au plus tard dès le 1.1.2010) 3),
-Höchstetten, Kernenried (au plus tard dès le 1.1.2010) 4), Kirchberg (BE),
-Konolfingen (au plus tard jusqu'au 31.12.2009), Koppigen, Krauchthal (au plus
-tard dès le 1.1.2010)5), Landiswil (au plus tard jusqu'au 31.12.2009), Langnau
-im Emmental, Lauperswil, Linden (au plus tard jusqu'au 31.12.2009),
-Lützelflüh, Lyssach, Mirchel (au plus tard jusqu'au 31.12.2009), Mötschwil,
-Niederhünigen (au plus tard jusqu'au 31.12.2009), Oberburg, Oberdiessbach
-(au plus tard jusqu'au 31.12.2009), Oberhünigen (au plus tard jusqu'au
-31.12.2009), Oberthal (au plus tard jusqu'au 31.12.2009), Röthenbach im
-Emmental, Rüderswil, Rüdtligen-Alchenflüh, Rüegsau, Rumendingen, Rüti bei
-Lyssach, Schangnau, Schlosswil (au plus tard jusqu'au 31.12.2009), Signau,
-Sumiswald, Trachselwald, Trub, Trubschachen, Utzenstorf, Walkringen (au plus
-tard jusqu'au 31.12.2009), Wiler bei Utzenstorf, Willadingen, Wynigen, Zäziwil
-(au plus tard jusqu'au 31.12.2009), Zielebach. *
+Grosshöchstetten (au plus tard jusqu'au 31.12.2009), Hasle bei Burgdorf, Häutligen (au plus tard jusqu'au 31.12.2009), Heimiswil, Hellsau, Herbligen (au plus
+tard jusqu'au 31.12.2009), Hindelbank (au plus tard dès le 1.1.2010) 3), Höchstetten, Kernenried (au plus tard dès le 1.1.2010) 4), Kirchberg (BE), Konolfingen
+(au plus tard jusqu'au 31.12.2009), Koppigen, Krauchthal (au plus tard dès le
+1.1.2010)5), Landiswil (au plus tard jusqu'au 31.12.2009), Langnau im Emmental, Lauperswil, Linden (au plus tard jusqu'au 31.12.2009), Lützelflüh, Lyssach,
+Mirchel (au plus tard jusqu'au 31.12.2009), Mötschwil, Niederhünigen (au plus
+tard jusqu'au 31.12.2009), Oberburg, Oberdiessbach (au plus tard jusqu'au
+31.12.2009), Oberhünigen (au plus tard jusqu'au 31.12.2009), Oberthal (au
+plus tard jusqu'au 31.12.2009), Röthenbach im Emmental, Rüderswil, Rüdtligen-Alchenflüh, Rüegsau, Rumendingen, Rüti bei Lyssach, Schangnau,
+Schlosswil (au plus tard jusqu'au 31.12.2009), Signau, Sumiswald, Trachselwald, Trub, Trubschachen, Utzenstorf, Walkringen (au plus tard jusqu'au
+31.12.2009), Wiler bei Utzenstorf, Willadingen, Wynigen, Zäziwil (au plus tard
+jusqu'au 31.12.2009), Zielebach. *
 Art. A1-4 * Conférence régionale des transports de Berne-Mittelland (CRT
 4) / Conférence régionale de Berne-Mittelland
 1
@@ -262,26 +236,20 @@ Allmendingen, Arni (BE) (au plus tard dès le 1.1.2010) 1), Bangerten (au plus
 tard jusqu'au 31.12.2009), Bäriswil, Bätterkinden (au plus tard jusqu'au
 31.12.2009), Belp, Bern, Biglen (au plus tard dès le 1.1.2010) 2), Bolligen, Bowil
 (au plus tard dès le 1.1.2010)3), Bremgarten bei Bern, Brenzikofen (au plus tard
-dès le 1.1.2010)4), Clavaleyres, Deisswil bei Münchenbuchsee, Diemerswil,
-Ferenbalm, Fraubrunnen, Frauenkappelen, Freimettigen (au plus tard dès le
+dès le 1.1.2010)4), Clavaleyres, Deisswil bei Münchenbuchsee, Diemerswil, Ferenbalm, Fraubrunnen, Frauenkappelen, Freimettigen (au plus tard dès le
 1.1.2010)5), Gelterfingen, Gerzensee, Golaten, Grosshöchstetten (au plus tard
 dès le 1.1.2010)6), Guggisberg, Gurbrü, Häutligen (au plus tard dès le
 1.1.2010)7), Herbligen (au plus tard dès le 1.1.2010) 8), Hindelbank (au plus tard
 jusqu'au 31.12.2009), Iffwil, Ittigen, Jaberg, Jegenstorf, Kaufdorf, Kehrsatz,
-Kernenried (au plus tard jusqu'au 31.12.2009), Kiesen, Kirchdorf (BE),
-Kirchenthurnen, Kirchlindach, Köniz, Kernenried (au plus tard jusqu'au
-31.12.2009), Krauchthal (au plus tard jusqu'au 31.12.2009), Kriechenwil,
-Landiswil (au plus tard dès le 1.1.2010) 9), Laupen, Linden (au plus tard dès le
-1.1.2010)10), Lohnstorf (au plus tard dès le 1.1.2010) 11), Mattstetten, Meikirch,
-Mirchel (au plus tard dès le 1.1.2010) 12), Moosseedorf, Mühleberg, Mühledorf
-(BE), Mühlethurnen, Münchenbuchsee, Münchenwiler, Münsingen, Muri bei
-Bern, Neuenegg, Niederhünigen (au plus tard dès le 1.1.2010) 13),
-Niedermuhlern, Noflen (au plus tard dès le 1.1.2010) 14), Oberbalm,
-Oberdiessbach (au plus tard dès le 1.1.2010) 15), Oberhünigen (au plus tard dès
-le 1.1.2010)16), Oberthal (au plus tard dès le 1.1.2010) 17), Oppligen,
-Ostermundigen, Rapperswil (BE) (au plus tard jusqu'au 31.12.2009),
-Riggisberg, Rubigen, Rüeggisberg, Rümligen, Rüschegg, Schlosswil (au plus
-tard dès le 1.1.2010)18), Schüpfen (au plus tard jusqu'au 31.12.2009), 90a.
+Kernenried (au plus tard jusqu'au 31.12.2009), Kiesen, Kirchdorf (BE), Kirchenthurnen, Kirchlindach, Köniz, Kernenried (au plus tard jusqu'au 31.12.2009),
+Krauchthal (au plus tard jusqu'au 31.12.2009), Kriechenwil, Landiswil (au plus
+tard dès le 1.1.2010)9), Laupen, Linden (au plus tard dès le 1.1.2010) 10), Lohnstorf (au plus tard dès le 1.1.2010) 11), Mattstetten, Meikirch, Mirchel (au plus tard
+dès le 1.1.2010)12), Moosseedorf, Mühleberg, Mühledorf (BE), Mühlethurnen,
+Münchenbuchsee, Münchenwiler, Münsingen, Muri bei Bern, Neuenegg, Niederhünigen (au plus tard dès le 1.1.2010) 13), Niedermuhlern, Noflen (au plus
+tard dès le 1.1.2010)14), Oberbalm, Oberdiessbach (au plus tard dès le
+1.1.2010)15), Oberhünigen (au plus tard dès le 1.1.2010) 16), Oberthal (au plus
+tard dès le 1.1.2010)17), Oppligen, Ostermundigen, Rapperswil (BE) (au plus
+tard jusqu'au 31.12.2009), Riggisberg, Rubigen, Rüeggisberg, Rümligen, Rüschegg, Schlosswil (au plus tard dès le 1.1.2010) 18), Schüpfen (au plus tard jusqu'au 31.12.2009), 90a. Schwarzenburg, Stettlen, Toffen, Urtenen-Schönbühl,
 1)
 
 auparavant: CRT Emmental
@@ -324,39 +292,26 @@ auparavant: CRT Emmental
 
 762.413
 
-Schwarzenburg, Stettlen, Tägertschi, Toffen, Urtenen-Schönbühl, Vechigen,
-Wald (BE), Walkringen (au plus tard dès le 1.1.2010) 1), Wichtrach, Wiggiswil,
-Wileroltigen, Wohlen bei Bern, Worb, Zäziwil (au plus tard dès le 1.1.2010) 2),
-Zollikofen, Zuzwil (BE). *
+Vechigen, Wald (BE), Walkringen (au plus tard dès le 1.1.2010) 1), Wichtrach,
+Wiggiswil, Wileroltigen, Wohlen bei Bern, Worb, Zäziwil (au plus tard dès le
+1.1.2010)2), Zollikofen, Zuzwil (BE). *
 Art. A1-5 * Conférence régionale des transports de l'Oberland occidental
 (CRT 5) / Conférence régionale de Thoune- Oberland occidental
 1
-Communes de la CRT 5 / Conférence régionale de Thoune-Oberland
-occidental:
-Adelboden, Aeschi bei Spiez, Amsoldingen, Blumenstein, Boltigen,
-Buchholterberg, Burgistein, Därstetten, Diemtigen, Eriz, Erlenbach im
-Simmental, Fahrni,
-Forst-Längenbühl, Frutigen,
-Gsteig,
-Gurzelen,
-Heiligenschwendi, Heimberg, Hilterfingen, Homberg, Horrenbach-Buchen,
-Kandergrund, Kandersteg, Krattigen, Lauenen, Lenk, Lohnstorf (au plus tard
-jusqu'au 31.12.2009), Noflen (au plus tard jusqu'au 31.12.2009), Oberhofen am
-Thunersee, Oberlangenegg, Oberwil im Simmental, Pohlern, Reichenbach im
-Kandertal, Reutigen, Saanen, Schwendibach, Seftigen, Sigriswil, Spiez, St.
-Stephan, Steffisburg, Stocken-Höfen , Teuffenthal (BE), Thierachern, Thoune,
-Uebeschi, Uetendorf, Unterlangenegg, Uttigen, Wachseldorn, Wattenwil,
-Wimmis, Zweisimmen, Zwieselberg.
+Communes de la CRT 5 / Conférence régionale de Thoune-Oberland occidental:
+Adelboden, Aeschi bei Spiez, Amsoldingen, Blumenstein, Boltigen, Buchholterberg, Burgistein, Därstetten, Diemtigen, Eriz, Erlenbach im Simmental, Fahrni,
+Forst-Längenbühl, Frutigen, Gsteig, Gurzelen, Heiligenschwendi, Heimberg,
+Hilterfingen, Homberg, Horrenbach-Buchen, Kandergrund, Kandersteg, Krattigen, Lauenen, Lenk, Lohnstorf (au plus tard jusqu'au 31.12.2009), Noflen (au
+plus tard jusqu'au 31.12.2009), Oberhofen am Thunersee, Oberlangenegg,
+Oberwil im Simmental, Pohlern, Reichenbach im Kandertal, Reutigen, Saanen,
+Schwendibach, Seftigen, Sigriswil, Spiez, St. Stephan, Steffisburg, StockenHöfen , Teuffenthal (BE), Thierachern, Thoune, Uebeschi, Uetendorf, Unterlangenegg, Uttigen, Wachseldorn, Wattenwil, Wimmis, Zweisimmen, Zwieselberg.
 Art. A1-6 * Conférence régionale des transports de l'Oberland oriental (CRT
 6) / Conférence régionale de l'Oberland oriental
 1
 Communes de la CRT 6 / Conférence régionale de l'Oberland oriental:
-Beatenberg, Bönigen, Brienz (BE), Brienzwiler, Därligen, Grindelwald,
-Gsteigwiler, Gündlischwand, Guttannen, Habkern, Hasliberg, Hofstetten bei
-Brienz, Innertkirchen, Interlaken, Iseltwald, Lauterbrunnen, Leissigen,
-Lütschenthal, Matten bei Interlaken, Meiringen, Niederried bei Interlaken,
-Oberried am Brienzersee, Ringgenberg (BE), Saxeten, Schattenhalb,
-Schwanden bei Brienz, Unterseen, Wilderswil.
+Beatenberg, Bönigen, Brienz (BE), Brienzwiler, Därligen, Grindelwald, Gsteigwiler, Gündlischwand, Guttannen, Habkern, Hasliberg, Hofstetten bei Brienz,
+Innertkirchen, Interlaken, Iseltwald, Lauterbrunnen, Leissigen, Lütschenthal,
+Matten bei Interlaken, Meiringen, Niederried bei Interlaken, Oberried am Brienzersee, Ringgenberg (BE), Saxeten, Schattenhalb, Schwanden bei Brienz, Unterseen, Wilderswil.
 
 Berne, le 24 octobre 2007
 
@@ -396,9 +351,9 @@ Décision
 28.10.2015
 28.10.2015
 28.10.2015
+16.11.2016
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2008
 01.01.2009
 01.01.2010
@@ -419,6 +374,7 @@ vigueur
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2017
 
 Elément
 
@@ -446,8 +402,10 @@ Art. A1-1
 Art. A1-1 al. 1
 Art. A1-2 al. 1
 Art. A1-3 al. 1
+Art. A1-4 al. 1
 
 première version
+modifié
 modifié
 modifié
 modifié
@@ -488,6 +446,7 @@ modifié
 15-89
 15-89
 15-89
+16-082
 
 9
 
@@ -516,6 +475,7 @@ Art. A1-4 al. 1
 Art. A1-4 al. 1
 Art. A1-4 al. 1
 Art. A1-4 al. 1
+Art. A1-4 al. 1
 Art. A1-5
 Art. A1-6
 
@@ -537,11 +497,11 @@ Art. A1-6
 11.11.2009
 14.12.2011
 07.11.2012
+16.11.2016
 06.11.2013
 06.11.2013
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2008
 01.01.2015
 01.01.2010
@@ -560,6 +520,7 @@ vigueur
 01.01.2010
 01.01.2012
 01.01.2013
+01.01.2017
 01.01.2014
 01.01.2014
 
@@ -568,6 +529,7 @@ Modification
 Référence ROB
 
 première version
+modifié
 modifié
 modifié
 modifié
@@ -606,5 +568,6 @@ modifié
 09-142
 12-8
 12-104
+16-082
 13-98
 13-98
