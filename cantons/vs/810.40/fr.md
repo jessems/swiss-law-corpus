@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "810.40"
 title: "Verordnung über das Walliser Gesundheitsobservatorium"
 lang: "fr"
-version: "2015-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/810.40/versions/2070/show_as_json"
+version: "2017-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/810.40/versions/2263/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19602"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance<br>sur l'Observatoire valaisan de la santé
 
-du 01.10.2014 (état 01.01.2015)
+du 01.10.2014 (état 01.01.2017)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -23,7 +23,7 @@ vu l'article 19 de la loi sur les établissements et institutions sanitaires du 
 
 sur la proposition du Département de la santé, des affaires sociales et de la culture,
 
-ordonne:
+ordonne:[^1]
 
 # 1 Dispositions générales
 
@@ -37,7 +37,9 @@ ordonne:
 
 <sup>1</sup> L'OVS est un établissement autonome de droit public, doté de la personnalité juridique, dont le siège est à Sion.
 
-<sup>2</sup> Il est hébergé à l'Institut central des hôpitaux valaisans (ci-après: ICHV) afin de bénéficier de l'environnement médical et scientifique de cet institut. Les conditions d'hébergement et de collaboration sont précisées par voie de convention.
+<sup>1<sup>bis</sup></sup> L'indépendance scientifique des travaux de l'OVS est garantie. \*
+
+<sup>2</sup> … \*
 
 <sup>3</sup> L'OVS est inscrit au registre du commerce.
 
@@ -53,6 +55,14 @@ ordonne:
 
 # 3 Organisation
 
+###### Art. 3a \* Conseil d'Etat
+
+<sup>1</sup> Le Conseil d'Etat exerce les compétences suivantes envers l'OVS:
+
+- a) il attribue le mandat de prestations pour les tâches déléguées;
+- b) il nomme les membres du conseil d'administration ainsi que son président pour la durée d'une période administrative, en veillant à une représentation équilibrée des régions du canton;
+- c) il adopte la rémunération des membres du conseil d'administration et approuve la rémunération des membres de la direction.
+
 ###### Art. 4 Organes
 
 <sup>1</sup> Les organes de l'OVS sont les suivants:
@@ -61,38 +71,39 @@ ordonne:
 - b) la direction;
 - c) l'organe de révision.
 
-<sup>2</sup> Deux conseils consultatifs sont créés pour apporter un soutien aux activités de l'OVS:
+<sup>2</sup> Un conseil consultatif est créé pour apporter un soutien scientifique aux activités de l'OVS (ci-après: conseil scientifique). \*
 
-- a) le conseil scientifique;
-- b) le conseil "Système d'information sanitaire" (ci-après: conseil Système d'information).
+- a) \* …
+- b) \* …
 
 ###### Art. 5 Conseil d'administration a) Composition
 
-<sup>1</sup> Le conseil d'administration est composé de cinq membres.
+<sup>1</sup> Le conseil d'administration est composé de sept membres. \*
 
-<sup>2</sup> Sont membres de droit du conseil d'administration:
+<sup>2</sup> Il réunit notamment des compétences médicales, soignantes, de santé publique, statistiques et juridiques. \*
 
-- a) le chef du Service de la santé publique (président);
-- b) le médecin cantonal;
-- c) un représentant de l'ICHV;
-- d) un représentant des établissements et institutions sanitaires du canton;
-- e) un représentant du secteur ambulatoire.
+- a) \* …
+- b) \* …
+- c) \* …
+- d) \* …
+- e) \* …
 
-<sup>3</sup> Le représentant de l'ICHV, le représentant des établissements et institutions sanitaires et le représentant du secteur ambulatoire sont nommés par le Conseil d'Etat pour la durée d'une période administrative.
+<sup>3</sup> … \*
 
-###### Art. 6 b) Compétences
+###### Art. 6 b) Compétences \*
 
-<sup>1</sup> Le conseil d'administration accomplit notamment les tâches suivantes:
+<sup>1</sup> Le conseil d'administration accomplit notamment les tâches suivantes: \*
 
-- a) définition de la stratégie et de la planification pluriannuelle des activités de l'OVS;
-- b) nomination de la direction et définition de son cahier des charges;
-- c) nomination des cadres;
-- d) approbation des budgets et des comptes proposés par la direction;
-- e) approbation de l'organigramme proposé par la direction;
-- f) proposition au département en charge de la santé (ci-après: le département), en vue de nomination, des membres du conseil scientifique et du conseil Système d'information;
-- g) définition du cahier des charges et des règles de fonctionnement de ces conseils;
-- h) définition des compétences de la direction en matière d'engagements contractuels portant notamment sur la fourniture à des tiers de prestations dans le domaine de la santé publique ou de l'économie de la santé;
-- i) nomination de l'organe de révision.
+- a) \* il définit la stratégie et la planification pluriannuelle des activités et du financement de l'OVS, dans le respect de la bonne exécution des tâches déléguées par le canton;
+- b) \* il définit ses règles de fonctionnement qu'il soumet pour approbation au Conseil d'Etat;
+- c) \* il s'assure de la bonne exécution des tâches déléguées;
+- d) \* il nomme la direction et définit son cahier des charges; il soumet la nomination du directeur à l'approbation préalable du Conseil d'Etat;
+- e) \* il nomme les cadres;
+- f) \* il nomme les membres du conseil scientifique, définit son cahier des charges et ses règles de fonctionnement;
+- g) \* il nomme l'organe de révision;
+- h) \* il approuve les budgets et les comptes proposés par la direction ainsi que le rapport de gestion;
+- i) \* il approuve l'organigramme et définit l'organisation de l'OVS;
+- j) \* il définit les compétences de la direction en matière d'engagements contractuels portant notamment sur la fourniture à des tiers de prestations dans le domaine de la santé publique ou de l'économie de la santé; il s'assure que ces engagements ne présentent pas un conflit d'intérêt avec les tâches déléguées.
 
 ###### Art. 7 c) Fonctionnement
 
@@ -122,15 +133,13 @@ ordonne:
 
 <sup>1</sup> Le conseil scientifique apporte son appui et son expertise pour les activités épidémiologiques, en santé publique et en médecine sociale et préventive menées au sein de l'OVS et pour leur développement, notamment dans la cadre de la collaboration avec les universités et instituts de recherches actifs dans ce domaine.
 
-<sup>2</sup> Les membres sont désignés par le département sur proposition du conseil d'administration. Un membre de la direction de l'OVS et le médecin cantonal sont membres du conseil scientifique.
+<sup>2</sup> … \*
 
-###### Art. 10 Conseil Système d'information
+<sup>3</sup> Il apporte son appui à la cohérence et à la pérennité des informations au sein du système d'information sanitaire de l'OVS. \*
 
-<sup>1</sup> Le conseil Système d'information assure la cohérence et la pérennité des informations au sein du système d'information sanitaire cantonal. Il définit notamment les référentiels nécessaires pour assurer l'échange d'informations entre les partenaires du système d'information et l'exploitation des données par l'OVS.
+<sup>4</sup> Il conseille l'OVS en matière d'éthique et de protection des données. \*
 
-<sup>2</sup> En principe, les membres du conseil Système d'information sont des personnes en charge des applications informatiques composant le système d'information au sein des institutions partenaires.
-
-<sup>3</sup> Les membres sont désignés par le département sur proposition du conseil d'administration. Un membre de la direction de l'OVS et le chef du Service de la santé publique sont membres du conseil Système d'information.
+###### Art. 10 \* …
 
 ###### Art. 11 Responsabilité
 
@@ -144,44 +153,50 @@ ordonne:
 
 # 4 Activités
 
-###### Art. 12 Tâches
+###### Art. 12 Tâches déléguées \*
 
-<sup>1</sup> Sur délégation du département, l'OVS accomplit notamment les tâches suivantes formalisées par des contrats de prestations:
+<sup>1</sup> L'OVS accomplit notamment les tâches déléguées suivantes formalisées par un mandat de prestations: \*
 
-- a) le développement et la gestion du système d'information sanitaire cantonal via l'informatisation du système sanitaire;
-- b) la gestion des relevés statistiques destinés à l'Office fédéral de la statistique et au canton, selon les dispositions légales en vigueur (LAMal, LSF, LEIS);
-- c) le "monitoring" du système de santé (réalisation d'indicateurs sanitaires);
-- d) la réalisation d'études sur l'état de santé de la population et d'autres études épidémiologiques spécifiques, notamment grâce au Registre des tumeurs;
-- e) l'évaluation des besoins de la population en soins hospitaliers et extra-hospitaliers;
-- f) l'évaluation de la qualité des prestations de soins.
+- a) \* la gestion des relevés statistiques destinés à l'Office fédéral de la statistique et au canton, selon les dispositions légales en vigueur (LAMal, LSF, LEIS);
+- b) \* la réalisation d'indicateurs sanitaires;
+- c) \* la réalisation d'études spécifiques sur mandat du canton, notamment grâce au Registre des tumeurs;
+- d) \* le soutien scientifique auprès des autorités cantonales en matière de santé publique, notamment l'évaluation des indicateurs de qualité.
+- e) \* …
+- f) \* …
 
-<sup>2</sup> Avec l'accord du conseil d'administration, l'OVS peut conclure avec des tiers des accords portant sur la fourniture de prestations dans le domaine de la santé publique ou de l'économie de la santé, notamment.
+<sup>2</sup> Le Conseil d'Etat peut déléguer d'autres activités dans le cadre du mandat de prestations. \*
 
-<sup>3</sup> L'OVS peut faire appel à des experts extérieurs pour l'assister dans les tâches qu'il accomplit.
+<sup>3</sup> … \*
 
-<sup>4</sup> L'OVS invite, en principe chaque année, les acteurs de la santé publique valaisanne à une journée d'information et d'échange sur ses activités.
+<sup>4</sup> … \*
 
-# 5 Financement
+###### Art. 12a \* Autres tâches
+
+<sup>1</sup> Sous réserve de conflits d'intérêt, l'OVS peut conclure avec des tiers ou avec le canton des accords portant sur la fourniture de prestations dans le domaine de la santé publique ou de l'économie de la santé.
+
+<sup>2</sup> L'OVS invite, en principe chaque année, les acteurs de la santé publique valaisanne à une journée d'information et d'échange sur ses activités.
+
+# 5 Financement des tâches déléguées \*
 
 ###### Art. 13 Ressources financières
 
-<sup>1</sup> Les dépenses retenues de fonctionnement et d'investissement de l'OVS sont prises en charge par le canton dans le cadre des budgets alloués par le département.
+<sup>1</sup> Les dépenses retenues de fonctionnement et d'investissement de l'OVS liées au mandat de prestations sont prises en charge par le canton dans le cadre des budgets alloués par le département en charge de la santé (ci-après: le département). \*
 
 <sup>2</sup> Les subventions du canton sont versées mensuellement.
 
 ###### Art. 14 Contrat de prestations
 
-<sup>1</sup> L'OVS conclut avec le département un contrat de prestations fixant notamment:
+<sup>1</sup> L'OVS conclut annuellement avec le département un contrat de prestations précisant le mandat et fixant notamment: \*
 
 - a) les prestations à effectuer;
 - b) les objectifs quantitatifs et qualitatifs retenus;
 - c) les indicateurs permettant d'évaluer et de gérer la qualité, la pertinence et l'économicité des données sanitaires collectées;
-- d) les ressources humaines et financières nécessaires;
-- e) les modalités de financement et de subventionnement;
-- f) les mesures de controlling et d'évaluation;
-- g) la procédure de règlement des différends et de médiation.
+- d) \* les ressources humaines et financières nécessaires;
+- e) \* les modalités de financement et de subventionnement;
+- f) \* les mesures de controlling et d'évaluation;
+- g) \* la procédure de règlement des différends et de médiation.
 
-<sup>2</sup> Le contrat de prestations est régulièrement mis à jour.
+<sup>2</sup> … \*
 
 ###### Art. 15 Fonds de roulement
 
@@ -195,7 +210,7 @@ ordonne:
 
 ###### Art. 17 Rapports de gestion et comptes annuels
 
-<sup>1</sup> Pour le 30 avril de chaque année civile, l'OVS remet à l'autorité de surveillance un rapport de gestion accompagné de l'ensemble des comptes annuels et du rapport de révision établi par l'organe de révision.
+<sup>1</sup> Pour le 30 avril de chaque année civile, l'OVS remet au Conseil d'Etat un rapport de gestion accompagné de l'ensemble des comptes annuels et du rapport de révision établi par l'organe de révision. \*
 
 # 6 Statut du personnel
 
@@ -276,9 +291,113 @@ RCV BO/Abl. 39/2014, 41/2014
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 01.10.2014 | 01.01.2015 | Acte législatif | première version | BO/Abl. 39/2014, 41/2014 |
+| 07.12.2016 | 01.01.2017 | Art. 2 al. 1<sup>bis</sup> | introduit | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 2 al. 2 | abrogé | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 3a | introduit | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 4 al. 2 | modifié | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 4 al. 2, a) | abrogé | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 4 al. 2, b) | abrogé | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 5 al. 1 | modifié | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 5 al. 2 | modifié | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 5 al. 2, a) | abrogé | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 5 al. 2, b) | abrogé | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 5 al. 2, c) | abrogé | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 5 al. 2, d) | abrogé | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 5 al. 2, e) | abrogé | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 5 al. 3 | abrogé | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 6 | titre modifié | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 6 al. 1 | modifié | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 6 al. 1, a) | modifié | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 6 al. 1, b) | modifié | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 6 al. 1, c) | modifié | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 6 al. 1, d) | modifié | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 6 al. 1, e) | modifié | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 6 al. 1, f) | modifié | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 6 al. 1, g) | modifié | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 6 al. 1, h) | modifié | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 6 al. 1, i) | modifié | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 6 al. 1, j) | introduit | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 9 al. 2 | abrogé | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 9 al. 3 | introduit | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 9 al. 4 | introduit | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 10 | abrogé | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 12 | titre modifié | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 12 al. 1 | modifié | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 12 al. 1, a) | modifié | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 12 al. 1, b) | modifié | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 12 al. 1, c) | modifié | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 12 al. 1, d) | modifié | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 12 al. 1, e) | abrogé | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 12 al. 1, f) | abrogé | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 12 al. 2 | modifié | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 12 al. 3 | abrogé | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 12 al. 4 | abrogé | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 12a | introduit | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Titre 5 | modifié | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 13 al. 1 | modifié | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 14 al. 1 | modifié | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 14 al. 1, d) | modifié | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 14 al. 1, e) | modifié | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 14 al. 1, f) | modifié | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 14 al. 1, g) | modifié | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 14 al. 2 | abrogé | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 17 al. 1 | modifié | BO/Abl. 51/2016 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 01.10.2014 | 01.01.2015 | première version | BO/Abl. 39/2014, 41/2014 |
+| Art. 2 al. 1<sup>bis</sup> | 07.12.2016 | 01.01.2017 | introduit | BO/Abl. 51/2016 |
+| Art. 2 al. 2 | 07.12.2016 | 01.01.2017 | abrogé | BO/Abl. 51/2016 |
+| Art. 3a | 07.12.2016 | 01.01.2017 | introduit | BO/Abl. 51/2016 |
+| Art. 4 al. 2 | 07.12.2016 | 01.01.2017 | modifié | BO/Abl. 51/2016 |
+| Art. 4 al. 2, a) | 07.12.2016 | 01.01.2017 | abrogé | BO/Abl. 51/2016 |
+| Art. 4 al. 2, b) | 07.12.2016 | 01.01.2017 | abrogé | BO/Abl. 51/2016 |
+| Art. 5 al. 1 | 07.12.2016 | 01.01.2017 | modifié | BO/Abl. 51/2016 |
+| Art. 5 al. 2 | 07.12.2016 | 01.01.2017 | modifié | BO/Abl. 51/2016 |
+| Art. 5 al. 2, a) | 07.12.2016 | 01.01.2017 | abrogé | BO/Abl. 51/2016 |
+| Art. 5 al. 2, b) | 07.12.2016 | 01.01.2017 | abrogé | BO/Abl. 51/2016 |
+| Art. 5 al. 2, c) | 07.12.2016 | 01.01.2017 | abrogé | BO/Abl. 51/2016 |
+| Art. 5 al. 2, d) | 07.12.2016 | 01.01.2017 | abrogé | BO/Abl. 51/2016 |
+| Art. 5 al. 2, e) | 07.12.2016 | 01.01.2017 | abrogé | BO/Abl. 51/2016 |
+| Art. 5 al. 3 | 07.12.2016 | 01.01.2017 | abrogé | BO/Abl. 51/2016 |
+| Art. 6 | 07.12.2016 | 01.01.2017 | titre modifié | BO/Abl. 51/2016 |
+| Art. 6 al. 1 | 07.12.2016 | 01.01.2017 | modifié | BO/Abl. 51/2016 |
+| Art. 6 al. 1, a) | 07.12.2016 | 01.01.2017 | modifié | BO/Abl. 51/2016 |
+| Art. 6 al. 1, b) | 07.12.2016 | 01.01.2017 | modifié | BO/Abl. 51/2016 |
+| Art. 6 al. 1, c) | 07.12.2016 | 01.01.2017 | modifié | BO/Abl. 51/2016 |
+| Art. 6 al. 1, d) | 07.12.2016 | 01.01.2017 | modifié | BO/Abl. 51/2016 |
+| Art. 6 al. 1, e) | 07.12.2016 | 01.01.2017 | modifié | BO/Abl. 51/2016 |
+| Art. 6 al. 1, f) | 07.12.2016 | 01.01.2017 | modifié | BO/Abl. 51/2016 |
+| Art. 6 al. 1, g) | 07.12.2016 | 01.01.2017 | modifié | BO/Abl. 51/2016 |
+| Art. 6 al. 1, h) | 07.12.2016 | 01.01.2017 | modifié | BO/Abl. 51/2016 |
+| Art. 6 al. 1, i) | 07.12.2016 | 01.01.2017 | modifié | BO/Abl. 51/2016 |
+| Art. 6 al. 1, j) | 07.12.2016 | 01.01.2017 | introduit | BO/Abl. 51/2016 |
+| Art. 9 al. 2 | 07.12.2016 | 01.01.2017 | abrogé | BO/Abl. 51/2016 |
+| Art. 9 al. 3 | 07.12.2016 | 01.01.2017 | introduit | BO/Abl. 51/2016 |
+| Art. 9 al. 4 | 07.12.2016 | 01.01.2017 | introduit | BO/Abl. 51/2016 |
+| Art. 10 | 07.12.2016 | 01.01.2017 | abrogé | BO/Abl. 51/2016 |
+| Art. 12 | 07.12.2016 | 01.01.2017 | titre modifié | BO/Abl. 51/2016 |
+| Art. 12 al. 1 | 07.12.2016 | 01.01.2017 | modifié | BO/Abl. 51/2016 |
+| Art. 12 al. 1, a) | 07.12.2016 | 01.01.2017 | modifié | BO/Abl. 51/2016 |
+| Art. 12 al. 1, b) | 07.12.2016 | 01.01.2017 | modifié | BO/Abl. 51/2016 |
+| Art. 12 al. 1, c) | 07.12.2016 | 01.01.2017 | modifié | BO/Abl. 51/2016 |
+| Art. 12 al. 1, d) | 07.12.2016 | 01.01.2017 | modifié | BO/Abl. 51/2016 |
+| Art. 12 al. 1, e) | 07.12.2016 | 01.01.2017 | abrogé | BO/Abl. 51/2016 |
+| Art. 12 al. 1, f) | 07.12.2016 | 01.01.2017 | abrogé | BO/Abl. 51/2016 |
+| Art. 12 al. 2 | 07.12.2016 | 01.01.2017 | modifié | BO/Abl. 51/2016 |
+| Art. 12 al. 3 | 07.12.2016 | 01.01.2017 | abrogé | BO/Abl. 51/2016 |
+| Art. 12 al. 4 | 07.12.2016 | 01.01.2017 | abrogé | BO/Abl. 51/2016 |
+| Art. 12a | 07.12.2016 | 01.01.2017 | introduit | BO/Abl. 51/2016 |
+| Titre 5 | 07.12.2016 | 01.01.2017 | modifié | BO/Abl. 51/2016 |
+| Art. 13 al. 1 | 07.12.2016 | 01.01.2017 | modifié | BO/Abl. 51/2016 |
+| Art. 14 al. 1 | 07.12.2016 | 01.01.2017 | modifié | BO/Abl. 51/2016 |
+| Art. 14 al. 1, d) | 07.12.2016 | 01.01.2017 | modifié | BO/Abl. 51/2016 |
+| Art. 14 al. 1, e) | 07.12.2016 | 01.01.2017 | modifié | BO/Abl. 51/2016 |
+| Art. 14 al. 1, f) | 07.12.2016 | 01.01.2017 | modifié | BO/Abl. 51/2016 |
+| Art. 14 al. 1, g) | 07.12.2016 | 01.01.2017 | modifié | BO/Abl. 51/2016 |
+| Art. 14 al. 2 | 07.12.2016 | 01.01.2017 | abrogé | BO/Abl. 51/2016 |
+| Art. 17 al. 1 | 07.12.2016 | 01.01.2017 | modifié | BO/Abl. 51/2016 |
+
+[^1]: Dans la présente ordonnance, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.
