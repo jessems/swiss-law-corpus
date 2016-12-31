@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "894b"
 title: "Verordnung zum Gesetz über soziale Einrichtungen"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/180981/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/180983/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32113"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 894b
 Verordnung
 zum Gesetz über soziale Einrichtungen
-vom 11. Dezember 2007 (Stand 1. Januar 2015)
+vom 11. Dezember 2007 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 4 Absatz 1a, 5 Absatz 2c und d, 9 Absatz 2, 12 Absatz 2, 13 Absatz 3,
@@ -219,8 +219,9 @@ Die Anerkennung ist auf vier Jahre befristet.
 
 Qualitätsentwicklung und -sicherung
 Die anerkannten sozialen Einrichtungen verfügen über ein prozessorientiertes Qualitätsmanagementsystem eigener Wahl, das klare Aussagen über die Qualität der
-Betriebsstrukturen, der Arbeitsabläufe und der Dienstleistungen ermöglicht. Es gewährleistet die Sicherung und Weiterentwicklung der Qualität in allen Hauptprozessen der im
-Rahmen des Gesetzes anerkannten Angebote der Einrichtung.
+Betriebsstrukturen, der Arbeitsabläufe und der Dienstleistungen ermöglicht. Es
+gewährleistet die Sicherung und Weiterentwicklung der Qualität in allen Hauptprozessen
+der im Rahmen des Gesetzes anerkannten Angebote der Einrichtung.
 1
 
 2
@@ -346,18 +347,16 @@ Abschreibungen
 Abschreibungen auf Immobilien, Mobilien, Fahrzeugen, Maschinen, EDV und anderem (Konten 4470–4490) sind nach betriebswirtschaftlichen Grundsätzen vorzunehmen.
 Sie werden linear vom Anschaffungswert berechnet. Es gelten folgende jährliche Maximalsätze:
 a. * Immobilien
-1.
-Hochbauten
-3 Prozent
+1. * Hochbauten
+2,5 Prozent
 1
 
 Nr. 894b
 
 7
 
-2.
-Umbauten, Installationen
-3 Prozent
+2. * Umbauten, Installationen
+2,5 Prozent
 Mobilien
 1.
 Mobiliar, Ausstattungen, Maschinen
@@ -815,6 +814,8 @@ Erlass
 Ingress
 § 14 Abs. 1
 § 19 Abs. 1, a.
+§ 19 Abs. 1, a., 1.
+§ 19 Abs. 1, a., 2.
 § 28
 § 29
 § 31 Abs. 2
@@ -826,6 +827,8 @@ Beschlussdatum
 15.12.2009
 15.12.2009
 09.12.2014
+20.12.2016
+20.12.2016
 15.12.2009
 15.12.2009
 15.12.2009
@@ -837,6 +840,8 @@ Inkrafttreten
 01.01.2010
 01.01.2010
 01.01.2015
+01.01.2017
+01.01.2017
 01.01.2010
 01.01.2010
 01.01.2010
@@ -845,6 +850,8 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -859,6 +866,8 @@ G 2007 544
 G 2009 468
 G 2009 468
 G 2014 421
+G 2016-73
+G 2016-73
 G 2009 468
 G 2009 468
 G 2009 468
@@ -880,6 +889,8 @@ Beschlussdatum
 15.12.2009
 14.12.2010
 09.12.2014
+20.12.2016
+20.12.2016
 
 Inkrafttreten
 01.01.2008
@@ -891,6 +902,8 @@ Inkrafttreten
 01.01.2010
 01.01.2011
 01.01.2015
+01.01.2017
+01.01.2017
 
 Element
 Erlass
@@ -902,6 +915,8 @@ Ingress
 § 33a
 § 40 Abs. 4
 § 19 Abs. 1, a.
+§ 19 Abs. 1, a., 1.
+§ 19 Abs. 1, a., 2.
 
 Änderung
 Erstfassung
@@ -911,6 +926,8 @@ geändert
 aufgehoben
 geändert
 eingefügt
+geändert
+geändert
 geändert
 geändert
 
@@ -924,3 +941,5 @@ G 2009 468
 G 2009 468
 G 2010 358
 G 2014 421
+G 2016-73
+G 2016-73
