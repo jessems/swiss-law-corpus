@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "439.140"
 title: "Verordnung betreffend die Entschädigungen für die Mitwirkung an Aufnahme- und Abschlussprüfungen"
 lang: "de"
-version: "2008-02-24"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/439.140/versions/3595/show_as_json"
+version: "2017-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/439.140/versions/3959/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4241"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung betreffend die Entschädigungen für die Mitwirkung an Aufnahme- und 
 
 (Prüfungsentschädigungsverordnung)
 
-Vom 19. Februar 2008 (Stand 24. Februar 2008)
+Vom 19. Februar 2008 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -25,7 +25,7 @@ beschliesst:
 
 ###### § 1
 
-<sup>1</sup> Diese Verordnung regelt die Entschädigungen für die Mitwirkung an den Aufnahme- und Abschlussprüfungen der Gymnasien, der Berufsmaturitäts-, Fachmaturitäts- und Handelsmittelschule, der Maturitätskurse für Berufstätige, der Passerelle von der Berufsmaturitätsschule zum Allgemeinen Hochschulzugang, den Höheren Fachschulen sowie den Ergänzungsprüfungen vor der Kantonalen Maturitätskommission.
+<sup>1</sup> Diese Verordnung regelt die Entschädigungen für die Mitwirkung an den Aufnahme- und Abschlussprüfungen der Gymnasien, der Berufsmaturitäts-, Fachmaturitäts- und Handelsmittelschule, der Maturitätskurse für Berufstätige, der Passerelle von der Berufsmaturitätsschule zum Allgemeinen Hochschulzugang sowie den Höheren Fachschulen. \*
 
 ###### § 2 Aufnahmeprüfungen
 
@@ -35,35 +35,23 @@ CHF 60 pro Arbeitsstunde für die Stellung der schriftlichen Aufgaben
 
 CHF 60 pro Arbeitsstunde für Vorbereitung, Einsatz und Korrektur.
 
-###### § 3 Abschlussprüfungen und Ergänzungsprüfungen vor der Kantonalen Maturitätskommission
+###### § 3 Abschlussprüfungen \*
 
-<sup>1</sup> Die Tätigkeit der Examinatorinnen und Examinatoren bei den Abschlussprüfungen ist mit dem Lohn abgegolten. Davon ausgenommen sind die Examinatorinnen und Examinatoren der Ergänzungsprüfungen vor der Kantonalen Maturitätskommission.
+<sup>1</sup> Die Tätigkeit der Examinatorinnen und Examinatoren bei den Abschlussprüfungen ist mit dem Lohn abgegolten. \*
 
 <sup>2</sup> Das Erstellen von Nachprüfungen bei schriftlichen Abschlussprüfungen wird mit CHF 60 pro Arbeitsstunde entschädigt.
 
-###### § 4
-
-<sup>1</sup> Den Examinatorinnen und Examinatoren bei den Ergänzungsprüfungen vor der Kantonalen Maturitätskommission werden folgende Entschädigungen ausgerichtet:
-
-CHF 60 pro Arbeitsstunde für Vorbereitung, Einsatz und Korrektur
-
-CHF 60 pro Arbeitsstunde für die Stellung der schriftlichen Aufgaben
-
-CHF 40 für die Teilnahme an der Schlusssitzung.
+###### § 4 \* …
 
 ###### § 5
 
-<sup>1</sup> Die Expertinnen und Experten bei den Abschlussprüfungen und an den Ergänzungsprüfungen vor der Kantonalen Maturitätskommission werden wie folgt entschädigt:
+<sup>1</sup> Die Expertinnen und Experten bei den Abschlussprüfungen werden wie folgt entschädigt:
 
-CHF 60 pro Arbeitsstunde für Vorbereitung, Einsatz und Korrektur
+CHF 60 pro Arbeitsstunde für Vorbereitung, Einsatz und Korrektur;
 
-CHF 60 pro Arbeitsstunde für die Stellung der schriftlichen Aufgaben
+CHF 60 pro Arbeitsstunde für die Begutachtung der schriftlichen Aufgaben. \*
 
-CHF 40 für die Teilnahme an der Schlusssitzung.
-
-###### § 6
-
-<sup>1</sup> Aufsichtspersonen bei den schriftlichen Ergänzungsprüfungen vor der Kantonalen Maturitätskommission erhalten CHF 40 pro Stunde.
+###### § 6 \* …
 
 ###### § 7 Schlussbestimmung
 
@@ -78,12 +66,24 @@ KB 23.02.2008
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 19.02.2008 | 24.02.2008 | Erlass | Erstfassung | KB 23.02.2008 |
+| 18.10.2016 | 01.01.2017 | § 1 Abs. 1 | geändert | KB 22.10.2016 |
+| 18.10.2016 | 01.01.2017 | § 3 | Titel geändert | KB 22.10.2016 |
+| 18.10.2016 | 01.01.2017 | § 3 Abs. 1 | geändert | KB 22.10.2016 |
+| 18.10.2016 | 01.01.2017 | § 4 | aufgehoben | KB 22.10.2016 |
+| 18.10.2016 | 01.01.2017 | § 5 Abs. 1 | geändert | KB 22.10.2016 |
+| 18.10.2016 | 01.01.2017 | § 6 | aufgehoben | KB 22.10.2016 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 19.02.2008 | 24.02.2008 | Erstfassung | KB 23.02.2008 |
+| § 1 Abs. 1 | 18.10.2016 | 01.01.2017 | geändert | KB 22.10.2016 |
+| § 3 | 18.10.2016 | 01.01.2017 | Titel geändert | KB 22.10.2016 |
+| § 3 Abs. 1 | 18.10.2016 | 01.01.2017 | geändert | KB 22.10.2016 |
+| § 4 | 18.10.2016 | 01.01.2017 | aufgehoben | KB 22.10.2016 |
+| § 5 Abs. 1 | 18.10.2016 | 01.01.2017 | geändert | KB 22.10.2016 |
+| § 6 | 18.10.2016 | 01.01.2017 | aufgehoben | KB 22.10.2016 |
 
 [^1]: SG 164.100.
 [^2]: Wirksam seit 24. 2. 2008.
