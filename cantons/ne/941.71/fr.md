@@ -1,62 +1,65 @@
 ---
 jurisdiction: "NE"
 number: "941.71"
-title: "Règlement d’exécution de la loi sur la prostitution et la pornographie"
+title: "Règlement d'exécution de la loi sur la prostitution et la pornographie"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/63005/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/63006/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11981"
 format: "pdf"
 ---
 
 941.71
-26
-juin
-2006
+14
+décembre
+2016
 
-Règlement d’exécution
-de la loi sur la prostitution et la pornographie (ReLProst)
+Règlement
+d'exécution de la loi sur la prostitution et la pornographie
+(RELProst)
 
-Etat au
+État au
 er
-1 août 2013
+1 janvier 2017
 
-Le Conseil d’Etat de la République et Canton de Neuchâtel,
-vu la loi sur la prostitution et la pornographie (LProst), du 29 juin 20051);
-sur la proposition du conseiller d'Etat, chef du Département de l'économie,
-arrête:
+Le Conseil d’État de la République et Canton de Neuchâtel,
+vu la loi sur la prostitution et la pornographie (LProst), du 30 août 20161) ;
+sur la proposition du conseiller d'État, chef du Département de l'économie et
+de l'action sociale,
+arrête :
 
 CHAPITRE PREMIER
 Organisation
-Département
+Organisation
 
-Article premier2) Le Département de l'économie et de l'action sociale (ciaprès: le département) est chargé de l'application de la loi sur la prostitution et
-la pornographie (LProst), du 29 juin 2005, et de ses dispositions d'application.
+Article premier 1Le Département de l'économie et de l'action sociale (ciaprès : le département) est chargé de l'application de la loi.
+2
 
-Office
+L'office de contrôle, rattaché au service de l'emploi (ci-après : l'office), est
+l'organe d'exécution du département.
+3
 
-Art. 2 L’office de surveillance (ci-après: l’office), rattaché au service de
-l'emploi, est l'organe d'exécution du département.
-
+Le service de la consommation et des affaires vétérinaires effectue les tâches
+confiées par la LProst au service en charge de la police du commerce.
 Cellule de
 coordination
 1. composition
 
-Art. 3 1Une cellule de coordination est chargée d'appuyer l’office dans la mise
-en œuvre de la loi. Elle est notamment composée de représentants des
-services cantonaux et communaux suivants:
-a) service de l'emploi;
-b) service des migrations;
-c) police cantonale;
-d) bureau du délégué aux étrangers;
-e) service de la santé publique;
-f) services compétents des villes.
+Art. 2 1La cellule de coordination est composée de représentants des entités
+suivantes, nommés par le Conseil d'État :
+a) service de l'emploi ;
+b) service des migrations ;
+c) police neuchâteloise ;
+d) service de la cohésion multiculturelle ;
+e) service de la santé publique ;
+f) communes ;
+g) institutions privées intéressées.
 2
 
 Ses membres sont indemnisés conformément à l'arrêté concernant les
 indemnités de présence et de déplacement des membres des commissions
 administratives, consultatives, d'examens ou d'experts, du 26 décembre
-19723), qui s’applique par analogie.
+19722).
 3
 
 Elle peut faire appel à des représentants d'autres services ou entités
@@ -64,20 +67,15 @@ administratives, voire à des personnes externes pour l'étude de questions
 particulières.
 2. fonctionnement
 
-Art. 4 1La cellule de coordination est présidée par le chef de l’office et son
+Art. 3 1La cellule de coordination est présidée par le chef de l’office et son
 secrétariat est assuré par l’office.
 
 o
 
-FO 2006 N 48
+FO 2016 N 50
 1)
 RSN 941.70
 2)
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
-3)
 RSN 152.72
 
 1
@@ -85,82 +83,193 @@ RSN 152.72
 941.71
 2
 
-Elle se réunit aussi souvent que nécessaire, mais au moins deux fois par
+Elle se réunit aussi souvent que nécessaire, mais au moins une fois par
 année.
 3
 
 Elle peut délibérer indépendamment du nombre de personnes présentes.
 
 CHAPITRE 2
-Procédure d'annonce
-Personnes
-exerçant la
-prostitution
+Salons et agences d'escorte
+Salons : étendue
+de l'exception
 
-Art. 5 1Toute personne exerçant la prostitution doit s'annoncer auprès de
-l’office avant le début de l'activité, au moyen du formulaire mis à disposition.
+Art. 4 Le nombre maximal de colocataires au sens de l'article 5, alinéa 3
+LProst est de deux et la durée minimale du contrat de bail est d'une année.
+
+Prévention
+
+Art. 5 La personne responsable d'un salon ou d'une agence d'escorte doit
+mettre à disposition du matériel de prévention gratuitement et de manière
+visible. L’office établit la liste du matériel devant être mis à disposition.
+
+Établissements
+Art. 6 Le fait qu'une activité de prostitution est exercée dans les locaux d’un
+publics spécialisés établissement public spécialisé doit être clairement reconnaissable depuis
+1. signalisation
+l'extérieur du bâtiment. L'indication que l'accès est interdit aux mineurs doit
+des
+établissements figurer sur la devanture des locaux.
+publics
+spécialisés
+2. aménagement Art. 7 1Les établissements publics spécialisés ne peuvent pas exploiter des
+
+terrasses.
 2
 
-Elle doit fournir les renseignements suivants:
+Ils ne doivent être équipés que d'un seul accès pour les clients.
 
-a) l'identité complète, soit: nom, prénoms, nom et prénoms du père, nom de
-mariage, nom de jeune fille et prénoms de la mère, date de naissance, lieu
-de naissance, lieu d'origine ou, pour les étrangers, nationalité et type du
-titre de séjour; état civil, profession, domicile;
-b) une photographie;
-c) le lieu où elle exerce la prostitution.
-Responsables de
-salon
+3. activité
 
-Art. 6 Le responsable de salon doit effectuer son annonce auprès de l’office
-au moyen du formulaire mis à disposition. L'annonce portera notamment sur
-l'identité du responsable, ses coordonnées précises, toutes les informations
-permettant de vérifier qu'il remplit les exigences légales et l'identité des
-personnes exerçant la prostitution dans le salon.
+Art. 8 Seules les personnes qui ont annoncé exercer la prostitution dans un
+établissement public spécialisé en particulier peuvent effectivement y travailler.
 
-CHAPITRE 3
-Contrôles et
-pornographie
+4. personne
+responsable
 
-sanctions
+Art. 9 Si une personne morale entend exploiter un établissement public
+spécialisé, la personne responsable est celle annoncée en application de
+l'article 12, alinéa 2 de la loi sur la police du commerce (LPCom), du 18 février
+20143).
 
-en
+Tenue du registre
+par la personne
+responsable
 
-matière
-
-de
-
-prostitution
-
-et
-
-de
-
-Contrôles
-
-Art. 7 Sont chargés d'effectuer des contrôles au sens des articles 12 et 19 de
-la loi, l’office, les polices communales et cantonale et les services communaux
-compétents, conformément aux législations par lesquelles ils sont régis.
-
-Fermeture du
-salon
-
-Art. 8 L’office est compétent pour prononcer un avertissement et procéder à
-la fermeture d'un salon conformément à l'article 13 de la loi.
-
-CHAPITRE 4
-Dispositions finales
-Entrée en vigueur
-et publication
-
-Art. 9
-2
+Art. 10
 
 1
 
-Le présent règlement entre en vigueur le 1er juillet 2006.
-
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
+Le registre doit être tenu dans la forme prescrite par l'office.
 
 2
+
+Les inscriptions portées au registre sont communiquées mensuellement à
+l'office, au plus tard le 10 du mois suivant.
+3
+
+Les données inscrites au registre doivent être conservées pendant six mois
+après la cessation de l'activité. Elles doivent ensuite être détruites.
+
+CHAPITRE 3
+Procédure et émoluments
+Préavis de l'office
+
+Art. 11 1Le préavis que l'office est appelé à délivrer en application de l'article
+14, alinéa 2 LProst porte sur le respect de la législation sur la prostitution et la
+pornographie, notamment de l'article 10 LProst.
+2
+
+Le préavis lie le service de la consommation et des affaires vétérinaires s'il est
+négatif.
+
+3)
+
+2
+
+RSN 941.01
+
+941.70
+Procédure
+d'annonce
+
+Art. 12 Lorsqu'une personne annonce exercer une activité de prostitution, elle
+doit indiquer le lieu où elle exerce son activité, que ce soit un salon, une
+agence d'escorte ou un lieu ne constituant pas un salon au sens de l'article 5,
+alinéa 3 LProst.
+
+Protection des
+données
+
+Art. 13 L’office doit détruire les données collectées en application de l'article
+13 LProst lorsqu’elles ne sont plus nécessaires, mais au plus tard deux ans
+après la cessation de l'activité.
+
+Information
+
+Art. 14 L'office remet à la personne qui s'annonce conformément à l'article 12
+LProst des informations portant notamment sur les questions liées aux risques
+sanitaires inhérents à son activité et comprenant l’indication de contacts à
+disposition en cas de besoin de soutien lié à un problème socio-sanitaire ou à
+une reconversion. La personne reçoit également des informations concernant
+les prescriptions liées aux assurances sociales.
+
+Autorisation
+1. demande
+
+Art. 15 1Lorsque la demande est déposée par une personne physique, elle
+doit comprendre une copie d'une pièce d'identité, de son titre de séjour si elle
+n'est pas de nationalité suisse, d'un extrait du casier judiciaire, du certificat
+AVS et du contrat de bail.
+2
+
+Lorsqu'elle est déposée par une personne morale, elle doit comprendre un
+extrait du registre du commerce et, s'agissant de la personne responsable, une
+copie d'une pièce d'identité, de son titre de séjour si elle n'est pas de
+nationalité suisse et d'un extrait du casier judiciaire.
+3
+
+La demande doit être adressée au service de la consommation et des affaires
+vétérinaires si elle porte sur un établissement public spécialisé et à l'office
+dans les autres cas.
+2. examen
+
+Art. 16 L'office instruit la demande; il peut notamment procéder à une vision
+locale.
+
+Émoluments
+
+Art. 17
+
+1
+
+Le montant des émoluments fait l'objet d'un arrêté spécial.
+
+2
+
+Les émoluments perçus par le service de la consommation et des affaires
+vétérinaires dans le cadre de la procédure d'octroi des autorisations des
+établissements publics sont réservés.
+
+CHAPITRE 4
+Dispositions finales
+Modification du
+droit en vigueur
+
+Art. 18 Le règlement d'exécution des lois sur la police du commerce et sur les
+établissements publics (RELPComEP), du 17 décembre 20144), est modifié
+comme suit :
+Art. 18, al. 1, let. l (nouvelle)
+l) prostitution.
+
+4)
+
+RSN 941.010
+
+3
+
+941.71
+Abrogation
+
+Art. 19 Le règlement d'exécution de la loi sur la prostitution et la pornographie
+(ReLProst), du 26 juin 20065), est abrogé.
+
+Entrée en vigueur
+et publication
+
+Art. 20
+
+1
+
+Le présent règlement entre en vigueur le 1er janvier 2017.
+
+2
+
+Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la
+législation neuchâteloise.
+
+5)
+
+4
+
+FO 2006 N° 48
