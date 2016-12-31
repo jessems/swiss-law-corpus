@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "935.523"
 title: "Verordnung des Regierungsrates über die Verwendung der Mittel aus dem Lotteriefonds"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/935.523/versions/692/show_as_json"
+version: "2017-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/935.523/versions/1343/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17581"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Regierungsrates über die Verwendung der Mittel aus dem Lotteriefonds
 
-vom 06.08.2002 (Stand 01.01.2006)
+vom 06.08.2002 (Stand 01.01.2017)
 
 ###### § 1 Verwendungszweck
 
@@ -92,14 +92,11 @@ vom 06.08.2002 (Stand 01.01.2006)
 
 ###### § 8 \* Entscheid
 
-<sup>1</sup> Der Regierungsrat entscheidet über Beiträge.
+<sup>1</sup> Der Regierungsrat entscheidet über Beiträge gemäss § 3a Absatz 3 des Lotteriegesetzes[^1]. \*
 
-<sup>2</sup> Das Departement entscheidet:
+<sup>2</sup> Das Departement entscheidet über Beiträge bis zu einer Höhe von Fr. 20 000.– und schliesst Leistungsvereinbarungen gemäss Kulturkonzept über beschlossene Beiträge ab. \*
 
-- 1. über Leistungsvereinbarungen gemäss Kostenzusammenstellung im Kulturkonzept;
-- 2. im übrigen Bereich über Beiträge bis Fr. 20 000.–.
-
-<sup>3</sup> Das Departement kann den Entscheid über Beiträge bis Fr. 10 000.– an das Generalsekretariat oder an das Kulturamt delegieren.
+<sup>3</sup> Das Kulturamt entscheidet über Beiträge bis zu einer Höhe von Fr. 10 000.–. \*
 
 ###### § 9 Vollzug
 
@@ -123,3 +120,10 @@ keine Angabe
 | § 3 Abs. 2 | 20.12.2005 | 01.01.2006 | geändert | 51/2005 |
 | § 4 Abs. 1 | 22.12.2003 | 01.01.2004 | geändert | 51/2003 |
 | § 8 | 20.12.2005 | 01.01.2006 | geändert | 51/2005 |
+| § 8 Abs. 1 | 13.12.2016 | 01.01.2017 | geändert | 50/2016 |
+| § 8 Abs. 2 | 13.12.2016 | 01.01.2017 | geändert | 50/2016 |
+| § 8 Abs. 2, 1. | 13.12.2016 | 01.01.2017 | aufgehoben | 50/2016 |
+| § 8 Abs. 2, 2. | 13.12.2016 | 01.01.2017 | aufgehoben | 50/2016 |
+| § 8 Abs. 3 | 13.12.2016 | 01.01.2017 | geändert | 50/2016 |
+
+[^1]: 935.51
