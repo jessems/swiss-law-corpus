@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "142.111"
 title: "Ordonnance concernant le contrôle des habitants"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/45475/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/45476/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8476"
 format: "pdf"
 ---
@@ -204,6 +204,8 @@ l'article 10 de l'ordonnance est réglé comme suit :
 1. Organes de l'administration
 cantonale jurassienne
 
+1.5)
+
 Données au sens de l'art.
 6 LHR auxquelles l'art. 25,
 al. 1, de la loi concernant
@@ -211,16 +213,24 @@ le contrôle des habitants
 ne confère pas un accès
 usuel
 
-Attributs cantonaux au sens
-de l'art. 21, lettre b, de la loi
-concernant le contrôle des
-habitants
+Service de l'économie et de l'emploi
+
 
-1.
-
-Service des arts et métiers et du travail
+En général
 
 n, q, r, s
+
+
+
+Surveillance et régulation
+
+c, n, q, r, s
+
+
+
+Economie
+
+c, q, r, s
 
 2.
 
@@ -228,9 +238,9 @@ Contrôle des finances
 
 q, r, s
 
-3.
+3.5)
 
-Services des communes
+Affaires communales
 
 t
 
@@ -238,11 +248,9 @@ t
 
 Service des contributions
 
-b, c, d, n, q, r, s
+5.5)
 
-5.
-
-Service de l'économie
+Service de l'économie rurale
 
 6.
 
@@ -253,17 +261,43 @@ Office de l'environnement
 Autorité de protection de l'enfant et de
 l'adulte
 
+8.4)
+
+Attributs cantonaux au sens
+de l'art. 21, lettre b, de la loi
+concernant le contrôle des
+habitants
+
+b, c, d, n, q, r, s
+
+1, 2
+
+1, 2, 3, 4
+
+1, 2, 3, 4, 5
+
+b, q, r, s
+1, 2, 3, 4
 n, q, r, s
 
 1, 2, 3, 4, 5
 
-8.
-
-Service juridique
-
 n, q, r
 
 1, 5
+
+b, c, d, n, q, r, s
+
+1, 2, 3, 4, 5
+
+Service juridique
+
+
+En général
+
+
+
+Agent de probation
 
 9.
 
@@ -271,23 +305,15 @@ Office de la culture
 
 c
 
-1, 2, 3, 4
+10.
 
-1, 2, 3, 4, 5
-
-c, q, r, s
-1, 2, 3, 4
-
-10. Office des véhicules
+Office des véhicules
 
 n, q, r, s
 
 2, 5
 
-11. Offices des poursuites et faillites
-Porrentruy, Saignelégier, Delémont
-
-q, r, s
+c, d, q, r, s
 
 1, 2, 4, 5
 
@@ -303,55 +329,82 @@ b, c, d, n, q, r, s
 
 1, 2, 3, 4, 5
 
-12. Police cantonale
-13. Service du registre foncier et du
+11.5) Offices des poursuites et faillites
+Porrentruy, Saignelégier, Delémont
+12.
+
+Police cantonale
+
+13.
+
+Service du registre foncier et du
 commerce
-14. Service de l'action sociale
-15. Service du développement territorial
+
+14.
+
+Service de l'action sociale
+
+15.
+
+Service du développement territorial
 
 c, d, q, r
 
-16. Secrétariat de la Chancellerie d'Etat
+16.
+
+Secrétariat de la Chancellerie d'Etat
 
 t
 
-17. Service de l'enseignement
+17.5) Service de l'enseignement
+18.
+
+Service de la formation des niveaux
+secondaire II et tertiaire
 
 b, n, q, r, s
 
-1, 2, 3, 4
-
-18. Service de la formation des niveaux
-secondaire II et tertiaire
+1, 2, 3, 4, 5
 
 b, c, d, n, q, r
 
 1, 2, 3, 4
 
+5
+
+142.111
+19.
+
+Service de la population
+
 b, c, d, n, q, r, s, t
 
 1, 2, 3, 4, 5
 
-20. Service de la santé publique
+20.
+
+Service de la santé publique
 
 q, r
 
 1, 3
 
-21. Service des ressources humaines
+21.
+
+Service des ressources humaines
 
 n, r, s
 
 1, 3
 
-19. Service de la population
+22.6)
 
-5
+Service de la consommation et des
+affaires vétérinaires
 
-142.111
+n, q, r, s
 
-2. Autres organes de l'administration
-cantonale jurassienne
+1, 2, 5
 
 Données au sens de l'art.
 6 LHR auxquelles l'art. 25,
@@ -364,6 +417,9 @@ Attributs cantonaux au
 sens de l'art. 21, lettre b,
 de la loi concernant le
 contrôle des habitants
+
+2. Autres organes de l'administration
+cantonale jurassienne
 
 1.
 
@@ -381,24 +437,13 @@ n, q, r, s, t
 
 1, 2, 3, 4, 5
 
-3.
-
-Ministère public
-
-n, r, s
+b, c, d, n, q, r, s
 
 1, 2, 3, 4, 5
-
-4.
-
-Tribunal des mineurs
 
 c, d, q, r, s
 
 1, 2, 3, 4, 5
-
-3. Entités hors de l'administration
-cantonale jurassienne
 
 Données au sens de l'art.
 6 LHR auxquelles l'art. 25,
@@ -411,14 +456,21 @@ Attributs cantonaux au
 sens de l'art. 21, lettre b,
 de la loi concernant le
 contrôle des habitants
+1, 2, 3, 4, 5
+
+3.5) Ministère public
+4.
+
+Tribunal des mineurs
+
+3. Entités hors de l'administration
+cantonale jurassienne
 
 1.
 
 Caisse de compensation de la RCJU
 
 b, c, d, n, q, r, s
-
-1, 2, 3, 4, 5
 
 2.
 
@@ -443,6 +495,19 @@ b, c, d, n, q, r, s
 
 1, 2, 3, 4, 5
 
+5.6) Polices communales ou intercommunales
+
+b, c, d, n, q, r, s
+
+1, 2, 3, 4, 5
+
+q, r, s
+
+1
+
+6.6) Registre neuchâtelois et jurassien des
+tumeurs
+
 Ces entités ont également accès aux données usuelles au sens de l'art. 25, al. 1, de la loi concernant le
 contrôle des habitants
 
@@ -452,15 +517,14 @@ b. numéro attribué par l’office à la commune et nom officiel de la commune;
 c. identificateur de bâtiment selon le registre fédéral des bâtiments et des logements (RegBL) de l’office;
 d. identificateur de logement selon le RegBL, ménage dont la personne est membre et type de ménage;
 n. type d’autorisation, si la personne est de nationalité étrangère;
-q. en cas d’arrivée : date, commune ou Etat de provenance;
-r. en cas de départ : date, commune ou Etat de destination;
-s. en cas de déménagement dans la commune : date;
-t. droit de vote et éligibilité aux niveaux fédéral, cantonal et communal.
 
 6
 
 142.111
-
+q. en cas d’arrivée : date, commune ou Etat de provenance;
+r. en cas de départ : date, commune ou Etat de destination;
+s. en cas de déménagement dans la commune : date;
+t. droit de vote et éligibilité aux niveaux fédéral, cantonal et communal.
 2. Selon l'article 21, lettre b, de la loi cantonale concernant le contrôle des habitants :
 1.
 2.
@@ -471,6 +535,12 @@ t. droit de vote et éligibilité aux niveaux fédéral, cantonal et communal.
 1)
 2)
 3)
+
+4)
+
+5)
+
+6)
 
 nom et prénom du père et de la mère, le cas échéant nom de jeune fille de celle-ci;
 nom et prénom de l'époux ou du partenaire enregistré;
@@ -483,6 +553,11 @@ RSJU 142.11
 RS 431.021
 Nouvelle teneur de l'annexe selon le ch. I de l'ordonnance du 10 décembre 2013, en vigueur depuis le
 1er janvier 2014
+Nouvelle teneur selon le ch. I de l'ordonnance du 8 novembre 2016, en vigueur depuis le 1 er janvier
+2017
+Nouvelle teneur selon le ch. I de l'ordonnance du 6 décembre 2016, en vigueur depuis le 1er janvier
+2017
+Introduit par le ch. I de l'ordonnance du 6 décembre 2016, en vigueur depuis le 1er janvier 2017
 
 7
 
