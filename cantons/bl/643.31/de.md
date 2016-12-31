@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "643.31"
 title: "Verordnung über die Abschlussprüfungen der Fachmittelschule an den Gymnasien"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/7268/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/7269/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2010"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Abschlussprüfungen der Fachmittelschule an
 den Gymnasien *
-Vom 18. Dezember 2007 (Stand 1. August 2013)
+Vom 18. Dezember 2007 (Stand 1. Januar 2017)
 Der Regierungsrat,
 gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) und § 88 Absatz 1 Buchstabe f des Bildungsgesetzes vom
@@ -42,8 +42,8 @@ Schüler und Schülerinnen, die aus gesundheitlichen Gründen nicht zu allen
 Prüfungen erscheinen können, haben dies umgehend mit einem Arztzeugnis
 zu belegen. Die Schulleitung legt die Termine der Nachholprüfungen fest.
 3
-Sind im letzten Semester vor den Abschlussprüfungen nicht alle verlangten
-Prüfungen und Leistungen erbracht worden, kann die Schulleitung die Zulassung zu den Abschlussprüfungen verweigern.
+Sind im letzten Schuljahr vor den Abschlussprüfungen nicht alle verlangten
+Prüfungen und Leistungen erbracht worden, kann die Schulleitung die Zulassung zu den Abschlussprüfungen verweigern. *
 
 1) GS 29.276, SGS 100
 2) GS 34.637, SGS 640
@@ -304,21 +304,17 @@ Noten unter 4 stehen für ungenügende Leistungen.
 Berechnung der Abschlussnoten
 1
 In jedem der in § 8 erwähnten Fächer wird ein arithmetischer Mittelwert berechnet. Dabei werden folgende Noten berücksichtigt:
-a.
-in nicht geprüften Fächern die Noten der letzten beiden Zeugnisse;
-b.
-in Fächern mit nur einer Prüfung die Noten der letzten beiden Zeugnisse
-sowie die doppelt gewichtete Prüfungsnote;
-c.
-in Fächern mit 2 Prüfungen die Noten der letzten beiden Zeugnisse sowie
-die beiden Prüfungsnoten;
+a. * …
+b. * in Fächern mit nur 1 Prüfung die Note im letzten Zeugnis sowie die Prüfungsnote;
+c. * in Fächern mit 2 Prüfungen die doppelt gewichtete Note im letzten Zeugnis sowie die beiden Prüfungsnoten;
 d. * ...
+1bis
+In nicht geprüften Fächern zählt die Note des letzten Zeugnisses. *
 2
 Jeder Mittelwert ist anschliessend auf die nächstgelegene ganze oder halbe
 Note auf- oder abzurunden.
 3
 Liegt der Mittelwert genau in der Mitte zwischen einer ganzen und einer halb en Note, ist er aufzurunden.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0457
@@ -387,10 +383,7 @@ Nicht massgebliche Fächer
 1
 In den bis zum Ende des Unterrichts besuchten Freifächern wird die Erfahrungsnote oder der Vermerk «besucht» im Abschlusszeugnis eingetragen.
 2
-Die Erfahrungsnote wird aus dem arithmetischen Mittel der letzten beiden
-Zeugnisnoten durch Auf- oder Abrunden auf die nächstliegende ganze oder
-halbe Note bestimmt. Liegt das Mittel genau zwischen einer ganzen und einer
-halben Note, wird gemäss Antrag der Fachlehrerinnen und Fachlehrer gerundet.
+…*
 § 24
 Fachmittelschul-Ausweis
 1
@@ -417,14 +410,6 @@ die Unterschrift der Schulleitung und der Vorsteherin oder des Vorstehers
 der Bildungs-, Kultur- und Sportdirektion sowie
 i. * den Ort der Fachmittelschule und das Datum.
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0457
-
-8
-
-643.31
-
 2 Fachmaturitätszeugnis
 
 2.1 Allgemeine Bestimmungen
@@ -434,6 +419,15 @@ Zweck
 Durch die nach dem Erwerb des Fachmittelschul-Ausweises zusätzlich erbrachten Leistungen weisen sich die Schülerinnen und Schüler der Berufsfelder Gesundheit, Soziales und Kunst über die Reife aus, die der Besuch einer
 dem Berufsfeld entsprechenden Fachhochschule erfordert. Die Schülerinnen
 und Schüler des Berufsfelds Pädagogik erbringen mit dem erfolgreichen Abschluss des Fachmaturitätskurses Pädagogik den Nachweis über die geforderte Reife und weisen sich über die zusätzlich zum Fachmittelschul-Ausweis geforderte erweiterte Allgemeinbildung aus.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0457
+
+8
+
+643.31
+
 § 26
 Zeitpunkt der Prüfungen
 1
@@ -467,21 +461,10 @@ g.
 die Bestätigung und Beurteilung der praktischen Leistungen oder der ergänzten Allgemeinbildung für den Zugang zu den Pädagogischen Hochschulen;
 h.
 das Thema und die Beurteilung der Fachmaturitätsarbeit;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0457
-
-9
-
-643.31
-
 i.
-
 die Unterschrift der Schulleitung und der Vorsteherin oder des Vorstehers
 der Bildungs-, Kultur- und Sportdirektion sowie
-den Ort der Fachmittelschule und das Datum.
-
-k. *
+k. * den Ort der Fachmittelschule und das Datum.
 
 2.2 Fachmaturität für die Berufsfelder Gesundheit, Kunst und Soziales
 § 28
@@ -494,7 +477,15 @@ b.
 für das Berufsfeld Soziales: eine qualifizierte Arbeitspraxis;
 c.
 für das Berufsfeld Kunst: gestalterischer Vorkurs, gestalterische Arbeitspraxis oder Instrumental-, Gesangs- und Theaterunterricht.
-2
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0457
+
+9
+
+643.31
+
 Über die Anerkennung der praktischen Leistungen entscheidet die SLK auf
 der Grundlage der Vorgaben der Schweizerischen Erziehungsdirektoren Konferenz (EDK) für die Fachmaturität.
 3
@@ -503,6 +494,8 @@ eingehen.
 4
 Die Leiterkonferenz der Fachmittelschule überwacht in Zusammenarbeit mit
 Praktikums- und Ausbildungsinstitutionen die praktischen Leistungen der Schülerinnen und Schüler. *
+2
+
 § 29
 Fachmaturitätsarbeit
 1
@@ -521,17 +514,8 @@ Schüler in einer von der SLK festgelegten Frist die Arbeit verbessern. In diese
 die verbesserte Arbeit höchstens mit der Note 4.0 bewertet werden.
 6
 Die mündliche Präsentation zählt zu 1/3 für die Gesamtnote.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0457
-
-10
-
-643.31
-
-Die SLK erlässt die Ausführungsbestimmungen zu den Fachmaturitätsarbeiten.
 7
-
+Die SLK erlässt die Ausführungsbestimmungen zu den Fachmaturitätsarbeiten.
 § 30
 Fachmaturitätskonferenz
 1
@@ -545,6 +529,15 @@ An der Fachmaturitätskonferenz nehmen die Betreuerinnen und Betreuer der
 Fachmaturitätsarbeiten mit beratender Stimme teil.
 4
 Es wird in jedem einzelnen Fall festgestellt, ob das Fachmaturitätszeugnis erteilt werden darf oder ob es verweigert werden muss.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0457
+
+10
+
+643.31
+
 § 31
 Erteilung des Fachmaturitätszeugnisses
 1
@@ -567,15 +560,6 @@ Die Prüfungsleitung teilt den Schülerinnen und Schülern, welche die Fachmatur
 Praktische Leistungen
 1
 Als praktische Leistung gilt im Berufsfeld Pädagogik ein einsemestriger Unterricht in allgemeinbildenden Fächern.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0457
-
-11
-
-643.31
-
 § 34
 Fachmaturitätsarbeit
 1
@@ -594,8 +578,17 @@ Schüler in einer von der SLK festgelegten Frist die Arbeit verbessern. In diese
 die verbesserte Arbeit höchstens mit der Note 4.0 bewertet werden.
 6
 Die mündliche Präsentation zählt zu 1/3 für die Gesamtnote.
-7
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0457
+
+11
+
+643.31
+
 Die SLK erlässt die Ausführungsbestimmungen zu den Fachmaturitätsarbeiten.
+7
+
 § 35
 Prüfungsleitung und -aufsicht
 1
@@ -622,15 +615,6 @@ Schülerinnen und Schüler, die aus gesundheitlichen Gründen nicht zu allen
 Prüfungen des Fachmaturitätskurses Pädagogik erscheinen können, haben
 dies umgehend mit einem Arztzeugnis zu belegen. Die Schulleitung legt die
 Termine der Nachholprüfungen fest.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0457
-
-12
-
-643.31
-
 § 37
 Fächer des Fachmaturitätskurses
 1
@@ -663,7 +647,16 @@ b.
 Französisch;
 c.
 Mathematik;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0457
+
+12
+
+643.31
+
 d.
+
 Naturwissenschaften, bestehend aus den Fächern Biologie, Chemie und
 Physik;
 e.
@@ -678,13 +671,13 @@ Die Prüfungen finden wie folgt statt:
 a.
 Deutsch
 180 Minuten schriftlich,15 Minuten mündlich;
-*
-b.
-Französisch
+b. * Französisch
 120 Minuten schriftlich, 15 Minuten mündlich;
 c. * Mathematik
 120 Minuten schriftlich, 15 Minuten mündlich;
-d. * Naturwissenschaften
+*
+d.
+Naturwissenschaften
 45 Minuten mündlich;
 1.
 Biologie
@@ -704,14 +697,6 @@ Geschichte
 2.
 Geographie
 15 Minuten mündlich.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0457
-
-13
-
-643.31
-
 § 40 *
 Prüfungsinhalt
 1
@@ -733,11 +718,20 @@ von den Schülerinnen und Schülern an den schriftlichen Fachmaturitätsprüfung
 Die Benutzung unerlaubter Hilfsmittel sowie jede andere Unredlichkeit führen
 zum sofortigen Ausschluss von der ganzen Prüfung und zur Verweigerung des
 Fachmaturitätszeugnisses.
-3
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0457
+
+643.31
+
+13
+
 Von der Prüfungsleitung für nötig erachtete, ergänzende Erklärungen zu den
 schriftlich formulierten Aufgabenstellungen werden den Schülerinnen und
 Schülern vor Beginn der Prüfung mitgeteilt. Die Expertin oder der Experte
 muss darüber in Kenntnis gesetzt werden.
+3
+
 § 43
 Aufsicht und Korrektur der schriftlichen Prüfungen
 1
@@ -760,15 +754,6 @@ Prüfungsnoten
 Die Leistungen in den schriftlichen und mündlichen Prüfungen werden in ganzen und halben Noten ausgedrückt.
 2
 Liegt der Mittelwert genau in der Mitte zwischen einer ganzen und einer halb en Note, ist er aufzurunden.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0457
-
-643.31
-
-14
-
 § 46 *
 Kontrolle der Noten
 1
@@ -789,6 +774,14 @@ Es wird in jedem einzelnen Fall festgestellt, ob gemäss § 48 das Fachmaturitä
 § 47 *
 
 …
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0457
+
+14
+
+643.31
 
 § 48
 Erteilung des Fachmaturitätszeugnisses
@@ -1239,6 +1232,16 @@ totalrevidiert
 
 GS 38.304
 
+14.03.2017
+
+01.01.2017
+
+§ 3 Abs. 3
+
+geändert
+
+GS 2017.018
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0457
@@ -1246,6 +1249,73 @@ GS 36.0457
 643.31
 
 17
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+14.03.2017
+
+01.01.2017
+
+§ 16 Abs. 1, lit. a.
+
+aufgehoben
+
+GS 2017.018
+
+14.03.2017
+
+01.01.2017
+
+§ 16 Abs. 1, lit. b.
+
+geändert
+
+GS 2017.018
+
+14.03.2017
+
+01.01.2017
+
+§ 16 Abs. 1, lit. c.
+
+geändert
+
+GS 2017.018
+
+14.03.2017
+
+01.01.2017
+
+§ 16 Abs. 1bis
+
+eingefügt
+
+GS 2017.018
+
+14.03.2017
+
+01.01.2017
+
+§ 23 Abs. 2
+
+aufgehoben
+
+GS 2017.018
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0457
+
+643.31
+
+18
 
 Änderungstabelle - Nach Artikel
 Element
@@ -1277,6 +1347,16 @@ Erlasstitel
 geändert
 
 GS 37.533
+
+§ 3 Abs. 3
+
+14.03.2017
+
+01.01.2017
+
+geändert
+
+GS 2017.018
 
 §4
 
@@ -1458,6 +1538,36 @@ aufgehoben
 
 GS 37.533
 
+§ 16 Abs. 1, lit. a.
+
+14.03.2017
+
+01.01.2017
+
+aufgehoben
+
+GS 2017.018
+
+§ 16 Abs. 1, lit. b.
+
+14.03.2017
+
+01.01.2017
+
+geändert
+
+GS 2017.018
+
+§ 16 Abs. 1, lit. c.
+
+14.03.2017
+
+01.01.2017
+
+geändert
+
+GS 2017.018
+
 § 16 Abs. 1, lit. d.
 
 17.05.2011
@@ -1467,6 +1577,16 @@ GS 37.533
 aufgehoben
 
 GS 37.533
+
+§ 16 Abs. 1bis
+
+14.03.2017
+
+01.01.2017
+
+eingefügt
+
+GS 2017.018
 
 § 20
 
@@ -1487,6 +1607,16 @@ GS 37.533
 geändert
 
 GS 37.533
+
+§ 23 Abs. 2
+
+14.03.2017
+
+01.01.2017
+
+aufgehoben
+
+GS 2017.018
 
 § 24 Abs. 1, lit. d.
 
@@ -1577,6 +1707,23 @@ GS 38.304
 geändert
 
 GS 38.304
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0457
+
+643.31
+
+19
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 40
 
