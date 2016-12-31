@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1973/1856_1856_1856"
 title: "Verordnung vom 14. November 1973 über die Luftfahrt (Luftfahrtverordnung, LFV)"
 short: "LFV"
 lang: "de"
-version: "2016-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1856_1856_1856/20160401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1856_1856_1856-20160401-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1856_1856_1856/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1856_1856_1856-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 748.01
 
 (Luftfahrtverordnung, LFV)1
-vom 14. November 1973 (Stand am 1. April 2016)
+vom 14. November 1973 (Stand am 1. Januar 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 21. Dezember 19482 über die Luftfahrt
@@ -2840,8 +2840,6 @@ Wirkung seit 5. Sept. 2005 (AS 2005 4243).
 
 40
 
-748.01
-
 Luftfahrtverordnung
 
 –
@@ -2851,6 +2849,8 @@ die Geltungsdauer der geleisteten Sicherheit und
 –
 
 den geographischen Geltungsbereich.
+
+748.01
 
 71a148
 
@@ -2872,6 +2872,43 @@ Haftpflichtansprüche der Reisenden verzichtet werden.
 3 Die Artikel 123, 124 Absatz 1, 126 Absätze 1 und 4, 128 Buchstaben a und c, 129,
 
 131 und 132 sind auf die Haftpflicht gegenüber Reisenden sinngemäss anwendbar.
+4 Dieser Artikel gilt nicht für die Hängegleiter (Art. 132b).151
+
+Art. 132b152
+
+Haftpflicht von Hängegleiterpiloten für Reisende
+
+1 Der Halter oder die Halterin eines Biplace-Hängegleiters ohne Antrieb oder mit
+
+elektrischem Antrieb haftet im Falle eines Unfalls für Tod und Körperverletzung der
+Reisenden nach den Bestimmungen des Obligationenrechts153.
+2 Die Artikel 123, 124 Absatz 1, 126 Absätze 1 und 4, 128 Buchstaben a und c, 129,
+
+131 und 132 sind sinngemäss anwendbar.
+3 Das UVEK setzt die Mindestversicherungssumme fest.
+
+148
+149
+150
+151
+152
+153
+
+Eingefügt durch Anhang Ziff. II der V vom 17. Aug. 2005 über den Lufttransport, in
+Kraft seit 5. Sept. 2005 (AS 2005 4243).
+Eingefügt durch Ziff. I der V vom 17. Febr. 2016, in Kraft seit 1. April 2016
+(AS 2016 739).
+Fassung gemäss Ziff. I der V vom 17. Febr. 2016, in Kraft seit 1. April 2016
+(AS 2016 739).
+Eingefügt Ziff. I der V vom 17. Febr. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 739).
+Eingefügt Ziff. I der V vom 17. Febr. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 739).
+SR 220
+
+41
+
+748.01
+
+Luftfahrt
 
 72
 721
@@ -2909,51 +2946,45 @@ bei öffentlichen Flugveranstaltungen ohne Tiefflugakrobatik, aber mit akrobatis
 
 4 000 000
 
-148
-
-Eingefügt durch Anhang Ziff. II der V vom 17. Aug. 2005 über den Lufttransport, in
-Kraft seit 5. Sept. 2005 (AS 2005 4243).
-149 Eingefügt durch Ziff. I der V vom 17. Febr. 2016, in Kraft seit 1. April 2016
-(AS 2016 739).
-150 Fassung gemäss Ziff. I der V vom 17. Febr. 2016, in Kraft seit 1. April 2016
-(AS 2016 739).
-
-41
-
-748.01
-
-Luftfahrt
-
-Garantiesumme
-Fr.
-
 d.
 
 bei öffentlichen Flugveranstaltungen mit akrobatischen
 Patrouillenflügen und mit Tiefflugakrobatik
 
-10 000 000.151
+10 000 000.154
 
 3 Bei öffentlichen Flugveranstaltungen mit erhöhten Gefahren kann das BAZL diese
-
 Garantiesummen hinaufsetzen.
 
 722
 
 Versicherung für Ansprüche gegen die Halter
 
-Art. 134152
+Art. 134155
 Die Versicherung nach Artikel 133 muss subsidiär die Haftpflichtansprüche gegen
 die Halter der an der Veranstaltung teilnehmenden Luftfahrzeuge decken, wenn die
 Sicherstellung nach Artikel 125 für die Deckung der Ansprüche nicht ausreicht.
 
+154
+
+Fassung gemäss Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995
+(AS 1994 3028).
+155 Fassung gemäss Ziff. I der V vom 29. Mai 1996, in Kraft seit 1. Juli 1996
+(AS 1996 1536).
+
+42
+
+Luftfahrtverordnung
+
 73
 731
 
-Ausländische Luftfahrzeuge
-Sicherstellungs- und Nachweispflicht153
+748.01
 
-Art. 135154
+Ausländische Luftfahrzeuge
+Sicherstellungs- und Nachweispflicht156
+
+Art. 135157
 1 Der Halter eines ausländischen Luftfahrzeuges muss, bevor er es im schweizeri-
 
 schen Luftraum verwendet, die Haftpflichtansprüche Dritter nach den Ansätzen des
@@ -2970,28 +3001,11 @@ tive Verseuchung entstehen, verzichten.
 lung verzichten.
 5 Es kann von den Beteiligten die erforderlichen Auskünfte verlangen.
 
-151
-
-Fassung gemäss Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995
-(AS 1994 3028).
-152 Fassung gemäss Ziff. I der V vom 29. Mai 1996, in Kraft seit 1. Juli 1996
-(AS 1996 1536).
-153 Fassung gemäss Ziff. I der V vom 27. Jan. 1988; in Kraft seit 1. April 1988
-(AS 1988 534).
-154 Fassung gemäss Ziff. I der V vom 27. Jan. 1988; in Kraft seit 1. April 1988
-(AS 1988 534).
-
-42
-
-Luftfahrtverordnung
-
 732
 
-748.01
+Entscheid158
 
-Entscheid155
-
-Art. 136156
+Art. 136159
 1 Das BAZL entscheidet über das Vorliegen einer ausreichenden Sicherstellung. Im
 
 nichtgewerbsmässigen Luftverkehr prüft es die Sicherstellung nur stichprobenweise.
@@ -3009,11 +3023,29 @@ Art. 137
 
 förderungen, die von einem Luftverkehrsunternehmen mit Betriebsbewilligung
 ausgeführt werden, gelten die besonderen Haftungsbestimmungen der Verordnung
-vom 17. August 2005157 über den Lufttransport sowie die Voraussetzungen nach den
-Artikeln 106 und 108.158
+
+156
+
+Fassung gemäss Ziff. I der V vom 27. Jan. 1988; in Kraft seit 1. April 1988
+(AS 1988 534).
+157 Fassung gemäss Ziff. I der V vom 27. Jan. 1988; in Kraft seit 1. April 1988
+(AS 1988 534).
+158 Fassung gemäss Ziff. I der V vom 27. Jan. 1988; in Kraft seit 1. April 1988
+(AS 1988 534).
+159 Fassung gemäss Ziff. I der V vom 27. Jan. 1988; in Kraft seit 1. April 1988
+(AS 1988 534).
+
+43
+
+748.01
+
+Luftfahrt
+
+vom 17. August 2005160 über den Lufttransport sowie die Voraussetzungen nach den
+Artikeln 106 und 108.161
 2 Für andere Beförderungen mit Luftfahrzeugen gelten die Bestimmungen des Obli-
 
-gationenrechts159 über die Haftpflicht.
+gationenrechts162 über die Haftpflicht.
 
 8
 
@@ -3021,13 +3053,6 @@ Luftfahrtinformationen
 
 Art. 138
 Das BAZL veröffentlicht folgende Luftfahrtinformationen:
-
-155
-156
-157
-158
-159
-
 a.
 
 das Luftfahrthandbuch der Schweiz (AIP-Schweiz) mit Informationen von
@@ -3040,22 +3065,7 @@ die Nachrichten für Luftfahrer (NOTAM) und die Luftfahrtinformationsblätter (A
 Luftfahrtanlagen sowie über Verkehrsdienste, Verfahren und Gefahren für
 die Luftfahrt Auskunft geben, deren rechtzeitige Kenntnis für das Luftfahrtpersonal wichtig ist.
 
-Fassung gemäss Ziff. I der V vom 27. Jan. 1988; in Kraft seit 1. April 1988
-(AS 1988 534).
-Fassung gemäss Ziff. I der V vom 27. Jan. 1988; in Kraft seit 1. April 1988
-(AS 1988 534).
-SR 748.411
-Fassung gemäss Anhang Ziff. II der V vom 17. Aug. 2005 über den Lufttransport, in
-Kraft seit 5. Sept. 2005 (AS 2005 4243).
-SR 220
-
-43
-
-748.01
-
-8a160
-
-Luftfahrt
+8a163
 
 Internationale technische Vorschriften
 
@@ -3063,7 +3073,7 @@ Art. 138a
 1 Das
 
 UVEK kann im Rahmen seiner Rechtsetzungsbefugnisse ausnahmsweise
-einzelne Anhänge, einschliesslich zugehöriger technischer Vorschriften, zum Übereinkommen vom 7. Dezember 1944161 über die internationale Zivilluftfahrt sowie
+einzelne Anhänge, einschliesslich zugehöriger technischer Vorschriften, zum Übereinkommen vom 7. Dezember 1944164 über die internationale Zivilluftfahrt sowie
 technische Vorschriften, welche im Rahmen der Zusammenarbeit der europäischen
 Luftfahrtbehörden festgelegt werden, als unmittelbar anwendbar erklären.
 2 Es kann im Einvernehmen mit der Bundeskanzlei eine besondere Art der Veröf-
@@ -3072,7 +3082,28 @@ fentlichung solcher Bestimmungen vorschreiben und bestimmen, dass von einer
 Übersetzung ganz oder teilweise abzusehen ist.
 3 Es entscheidet über die Ablehnung von Anhängen oder Anhangsänderungen im
 
-Sinne von Artikel 90 Buchstabe a zweiter Satz des Übereinkommens vom 7. Dezember 1944 über die internationale Zivilluftfahrt.162
+Sinne von Artikel 90 Buchstabe a zweiter Satz des Übereinkommens vom 7. Dezember 1944 über die internationale Zivilluftfahrt.165
+
+160
+161
+162
+163
+164
+165
+
+44
+
+SR 748.411
+Fassung gemäss Anhang Ziff. II der V vom 17. Aug. 2005 über den Lufttransport, in
+Kraft seit 5. Sept. 2005 (AS 2005 4243).
+SR 220
+Eingefügt durch Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995
+(AS 1994 3028).
+SR 0.748.0. Die Anhänge sind in der AS nicht veröffentlicht.
+Eingefügt durch Ziff. I der V vom 29. Mai 1996, in Kraft seit 1. Juli 1996
+(AS 1996 1536).
+
+Luftfahrtverordnung
 
 9
 
@@ -3081,6 +3112,8 @@ Administrative Bestimmungen
 Art. 139
 
 Formulare
+
+748.01
 
 1 Versicherungsnachweise und Gesuche um Registereintragungen, Erteilung oder
 
@@ -3096,35 +3129,18 @@ Art. 140
 Gebühren
 
 Für die Amtshandlungen der Aufsichtsbehörden werden die in der Gebührenordnung
-zum Luftfahrtgesetz163 festgesetzten Gebühren erhoben.
+zum Luftfahrtgesetz166 festgesetzten Gebühren erhoben.
 Art. 141
 
 Statistik
 
 1 Das BAZL führt und veröffentlicht die Luftfahrtstatistik.
-
-160
-
-Eingefügt durch Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995
-(AS 1994 3028).
-161 SR 0.748.0. Die Anhänge sind in der AS nicht veröffentlicht.
-162 Eingefügt durch Ziff. I der V vom 29. Mai 1996, in Kraft seit 1. Juli 1996
-(AS 1996 1536).
-163 [AS 1976 668, 1979 778. AS 1983 1526 Art. 35 Bst. a]. Heute: in der V vom
-28. Sept. 2007 über die Gebühren des BAZL (SR 748.112.11).
-
-44
-
-Luftfahrtverordnung
-
-748.01
-
 2 Inhaber von Konzessionen und Bewilligungen sowie die Träger von Ausweisen
 
 sind verpflichtet, dem BAZL die zur Führung der Statistik erforderlichen Unterlagen
 zu liefern.
 
-9a164
+9a167
 
 Strafbestimmungen
 
@@ -3145,51 +3161,16 @@ c.
 Papiere, welche gestützt auf eine Bestimmung des Luftfahrtrechts an Bord
 des Luftfahrzeuges mitgeführt werden müssen, nicht mitführt;
 
-d.165 Artikel 4 Absatz 1 der Verordnung (EU) Nr. 376/2014166 verletzt.
-
-10
-
-Übergangs- und Schlussbestimmungen
-
-Art. 142167
-Art. 143
-
-Aufhebung früherer Erlasse
-
-Es werden aufgehoben:
-a.
-
-die Vollziehungsverordnung vom 5. Juni 1950168 zum Luftfahrtgesetz;
-
-b.
-
-die Verordnung vom 22. November 1966169 über photographische Aufnahmen aus der Luft.
-
-Art. 144
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Januar 1974 in Kraft.
-
-164
-165
+d.168 Artikel 4 Absatz 1 der Verordnung (EU) Nr. 376/2014169 verletzt.
 166
-167
-168
 
-169
-
-Eingefügt durch Ziff. I 1 der V vom 4. März 2011, in Kraft seit 1. April 2011
+[AS 1976 668, 1979 778. AS 1983 1526 Art. 35 Bst. a]. Heute: in der V vom
+28. Sept. 2007 über die Gebühren des BAZL (SR 748.112.11).
+167 Eingefügt durch Ziff. I 1 der V vom 4. März 2011, in Kraft seit 1. April 2011
 (AS 2011 1139).
-Eingefügt durch Ziff. I der V vom 17. Febr. 2016, in Kraft seit 1. April 2016
+168 Eingefügt durch Ziff. I der V vom 17. Febr. 2016, in Kraft seit 1. April 2016
 (AS 2016 739).
-Siehe Fussnote zu Art. 77 Abs. 1.
-Aufgehoben durch Ziff. I der V vom 23. Nov. 1994, mit Wirkung seit 1. Jan. 1995
-(AS 1994 3028).
-[AS 1950 I 496, 1951 968 Art. 15, 1958 690, 1960 360 Art. 37 Abs. 2 1257 Art. 45,
-1964 329, 1966 1506 Art. 5 Abs. 2, 1967 873 901 Art. 33 Ziff. 1,
-1968 931 Art. 8 Abs. 2 1341, 1969 1141]
-[AS 1966 1506]
+169 Siehe Fussnote zu Art. 77 Abs. 1.
 
 45
 
@@ -3197,13 +3178,40 @@ Aufgehoben durch Ziff. I der V vom 23. Nov. 1994, mit Wirkung seit 1. Jan. 1995
 
 Luftfahrt
 
-Anhang170
-(Art. 2 Abs. 1 und Art. 23 Abs. 1)
-Fluggeräte
+10
 
-Flugkörper
+Übergangs- und Schlussbestimmungen
 
-Luftfahrzeuge
+Art. 142170
+Art. 143
+
+Aufhebung früherer Erlasse
+
+Es werden aufgehoben:
+a.
+
+die Vollziehungsverordnung vom 5. Juni 1950171 zum Luftfahrtgesetz;
+
+b.
+
+die Verordnung vom 22. November 1966172 über photographische Aufnahmen aus der Luft.
+
+Art. 144
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Januar 1974 in Kraft.
+
+170
+
+Aufgehoben durch Ziff. I der V vom 23. Nov. 1994, mit Wirkung seit 1. Jan. 1995
+(AS 1994 3028).
+171 [AS 1950 I 496, 1951 968 Art. 15, 1958 690, 1960 360 Art. 37 Abs. 2 1257 Art. 45,
+1964 329, 1966 1506 Art. 5 Abs. 2, 1967 873 901 Art. 33 Ziff. 1,
+1968 931 Art. 8 Abs. 2 1341, 1969 1141]
+172 [AS 1966 1506]
+
+46
 
 leichter als Luft
 
@@ -3219,6 +3227,8 @@ Ballone
 
 Luftschiffe
 
+Luftfahrtverordnung
+
 Fesselballone
 
 mit motorischem
@@ -3226,10 +3236,6 @@ Antrieb
 
 ohne motorischen
 Antrieb
-
-Flugzeuge
-
-Segelflugzeuge
 
 Raketen
 
@@ -3254,9 +3260,16 @@ Hagelabwehrgeschosse)
 (z.B. Raketemrucksack usw.;
 ohne Luftkissenfahrzeuge)
 
+Anhang173
+(Art. 2 Abs. 1 und Art. 23 Abs. 1)
+
 Freiballone
 
 Drehflügler
+
+Segelflugzeuge
+
+Flugzeuge
 
 Fallschirme
 
@@ -3269,9 +3282,11 @@ Hubschrauber
 
 Motorsegler
 
-170
+173
 
-46
+47
+
+748.01
 
 Delta
 
@@ -3298,3 +3313,9 @@ mit motorischem Antrieb
 
 Eingefügt durch Ziff. I der V vom 23. Nov. 1994 (AS 1994 3028). Fassung gemäss Ziff. II der V vom 24. Juni 2015, in Kraft seit 15. Juli 2015
 (AS 2015 2175).
+
+748.01
+
+48
+
+Luftfahrt
