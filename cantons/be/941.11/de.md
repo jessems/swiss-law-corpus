@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "941.11"
 title: "Verordnung über das Mass- und Gewichtswesen"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/99499/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/99503/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19463"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über das Mass- und Gewichtswesen (MGV)
-vom 16.08.2000 (Stand 01.01.2016)
+vom 16.08.2000 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 12, Artikel 16 Absatz 1, Artikel 17 und Artikel 24 Absatz 1
@@ -141,8 +141,7 @@ Art. A1-1 * Eichamt BE+2
 1
 Allmendingen, Arni (BE), Belp, Biglen, Bowil, Brenzikofen, Eggiwil, Freimettigen, Gelterfingen, Gerzensee, Grosshöchstetten, Guggisberg, Häutligen, Herbligen, Jaberg, Kaufdorf, Kehrsatz, Kiesen, Kirchdorf (BE), Kirchenthurnen, Konolfingen, Landiswil, Langnau im Emmental, Lauperswil, Linden, Lohnstorf,
 Mirchel, Mühledorf (BE), Mühlethurnen, Münsingen, Niederhünigen, Niedermuhlern, Noflen, Oberdiessbach, Oberhünigen, Oberthal, Oppligen, Riggisberg,
-Röthenbach im Emmental, Rubigen, Rüderswil, Rüeggisberg, Rümligen, Rüschegg, Schangnau, Schlosswil, Schwarzenburg, Signau, Tägertschi, Toffen,
-Trub, Trubschachen, Wald (BE), Walkringen, Wichtrach, Worb, Zäziwil. *
+Röthenbach im Emmental, Rubigen, Rüderswil, Rüeggisberg, Rümligen, Rüschegg, Schangnau, Schlosswil, Schwarzenburg, Signau, Toffen, Trub, Trubschachen, Wald (BE), Walkringen, Wichtrach, Worb, Zäziwil. *
 
 1)
 
@@ -216,6 +215,7 @@ Beschluss
 21.10.2015
 21.10.2015
 28.10.2015
+16.11.2016
 
 Inkrafttreten
 01.01.2001
@@ -255,6 +255,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2017
 
 Element
 Erlass
@@ -294,6 +295,7 @@ Art. 6
 Art. 6 Abs. 1
 Art. 7
 Art. A3-1 Abs. 1
+Art. A1-1 Abs. 1
 
 Änderung
 Erstfassung
@@ -332,6 +334,7 @@ geändert
 Titel geändert
 geändert
 aufgehoben
+geändert
 geändert
 
 BAG-Fundstelle
@@ -372,6 +375,7 @@ BAG-Fundstelle
 15-84
 15-84
 15-89
+16-082
 
 941.11
 
@@ -406,6 +410,7 @@ Art. 9 Abs. 1
 Titel A1
 Titel A1
 Art. A1-1
+Art. A1-1 Abs. 1
 Art. A1-1 Abs. 1
 Art. A1-1 Abs. 1
 Art. A1-1 Abs. 1
@@ -448,6 +453,7 @@ Beschluss
 01.12.2010
 07.11.2012
 06.11.2013
+16.11.2016
 16.09.2009
 16.09.2009
 16.09.2009
@@ -487,6 +493,7 @@ Inkrafttreten
 01.01.2011
 01.01.2013
 01.01.2014
+01.01.2017
 01.01.2010
 01.01.2010
 01.01.2010
@@ -523,6 +530,7 @@ geändert
 eingefügt
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -565,6 +573,7 @@ BAG-Fundstelle
 10-105
 12-104
 13-98
+16-082
 09-106
 09-106
 09-106
