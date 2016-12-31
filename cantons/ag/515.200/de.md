@@ -3,19 +3,19 @@ jurisdiction: "AG"
 number: "515.200"
 title: "Gesetz über den Bevölkerungsschutz und den Zivilschutz im Kanton Aargau"
 lang: "de"
-version: "2013-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/515.200/versions/1752/show_as_json"
+version: "2017-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/515.200/versions/2290/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1247"
 format: "lexwork"
 ---
 
 515.200
 
-Gesetz<br>über den Bevölkerungsschutz und den Zivilschutz im Kanton Aargau
+Gesetz<br>über den Bevölkerungsschutz und den Zivilschutz im Kanton Aargau \*
 
-(Bevölkerungs- und Zivilschutzgesetz Aargau, BZG-AG)
+(Bevölkerungsschutz- und Zivilschutzgesetz Aargau, BZG-AG)
 
-Vom 04.07.2006 (Stand 01.08.2013)
+Vom 04.07.2006 (Stand 01.01.2017)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -27,7 +27,7 @@ beschliesst:
 
 ###### § 1 Zweck
 
-<sup>1</sup> Dieses Gesetz regelt den Vollzug der Bundesgesetzgebung in den Bereichen des Bevölkerungs- und Zivilschutzes, des Kulturgüterschutzes sowie der wirtschaftlichen Landesversorgung.
+<sup>1</sup> Dieses Gesetz regelt den Vollzug der Bundesgesetzgebung in den Bereichen des Bevölkerungsschutzes und des Zivilschutzes, des Kulturgüterschutzes sowie der wirtschaftlichen Landesversorgung. \*
 
 <sup>2</sup> Es regelt die Organisation und die Zuständigkeiten sowie die Aufgaben und deren Finanzierung von Kanton und Gemeinden.
 
@@ -40,6 +40,8 @@ beschliesst:
 <sup>3</sup> Schwere Mangellagen sind Mengenprobleme an lebenswichtigen Gütern und Dienstleistungen, die über eine bestimmte Zeit hinaus landesweit eine normale Versorgung nicht mehr zulassen.
 
 <sup>4</sup> Der bewaffnete Konflikt ist ein Ereignis, das die Bevölkerung, deren Lebensgrundlagen und Kulturgüter durch Waffen- und Gewalteinwirkung aufgrund militärischer Einsätze gefährdet und die Existenz in Frage stellt.
+
+<sup>5</sup> Grossereignisse sind Ereignisse, zu deren Bewältigung zusätzliche Kräfte erforderlich sind, die über die alltäglichen Ressourcen hinausgehen. Grossereignisse erfordern eine Unterstützung und ein Zusammenwirken mehrerer Partnerorganisationen des Bevölkerungsschutzes, bleiben jedoch überschaubar. \*
 
 # 2. Bevölkerungsschutz
 
@@ -56,25 +58,27 @@ beschliesst:
 - c) Sicherstellung der Regierungs- und Verwaltungstätigkeit in ausserordentlichen Lagen,
 - d) Regelung der Warnung und Alarmierung,
 - e) Information der Bevölkerung und Behörden über Gefährdungen, Schutzmöglichkeiten und Schutzmassnahmen,
-- f) Erlass der notwendigen Anordnungen zur Bewältigung von Katastrophen, Notlagen, schweren Mangellagen und bewaffneten Konflikten im Rahmen seiner Zuständigkeit,
+- e<sup>bis</sup>) \* Ausrufung und Erklärung der Beendigung einer Katastrophe oder einer Notlage,
+- f) \* Erlass der notwendigen Anordnungen zur Bewältigung von Grossereignissen, Katastrophen, Notlagen, schweren Mangellagen und bewaffneten Konflikten im Rahmen seiner Zuständigkeit,
 - g) Schaffung der notwendigen Führungsstrukturen und Führungseinrichtungen,
 - h) Ernennung eines Kantonalen Führungsstabs (KFS),
 - i) Bildung eines Kantonalen Katastrophen Einsatzelements (KKE),
-- k) Erstellung einer umfassenden Gefährdungsanalyse in Zusammenarbeit mit dem Bund und Anordnung der daraus erforderlichen Massnahmen,
+- k) \* Sicherstellung einer umfassenden Gefährdungsanalyse in Zusammenarbeit mit dem Bund und Anordnung der daraus erforderlichen Massnahmen,
 - l) Regelung und Sicherstellung der Aus- und Weiterbildung der Führungsorgane,
-- m) Entscheid über Einsatz und Koordination aller für die Bewältigung von Katastrophen und Notlagen notwendigen kantonalen Dienste und Organisationen sowie der selbständigen Staatsanstalten und der privaten Organisationen.
+- m) \* Entscheid über Einsatz und Koordination aller für die Bewältigung von Grossereignissen, Katastrophen, Notlagen, schweren Mangellagen und bewaffneten Konflikten notwendigen kantonalen Dienste und Organisationen sowie der selbständigen Staatsanstalten und der privaten Organisationen,
+- n) \* Das KKE wird organisatorisch dem zuständigen Departement zugeordnet. Dieses ist für die Wahl der Kommandantin beziehungsweise des Kommandanten zuständig.
 
 <sup>3</sup> Der Regierungsrat kann eine Gemeinde zur Zusammenarbeit innerhalb der gemäss Absatz 2 lit. a bezeichneten Bevölkerungsschutzregion verpflichten.
 
 <sup>4</sup> Er regelt die Zusammenarbeit mit Bund, Gemeinden, den anderen Kantonen und dem grenznahen Ausland. Er kann zu diesem Zwecke internationale oder interkantonale Verträge abschliessen. Die Genehmigung des Grossen Rats gemäss § 82 Abs. 1 lit. a der Kantonsverfassung entfällt.
 
-<sup>5</sup> Der Regierungsrat ist bei Katastrophen, Notlagen, schweren Mangellagen und bewaffneten Konflikten befugt, alle für die Hilfeleistung erforderlichen materiellen Mittel einzusetzen sowie die finanziellen Mittel für dringende Massnahmen zur Hilfeleistung bereitzustellen. Er gibt dazu Budgetmittel und Verpflichtungskredite vorzeitig frei. \*
+<sup>5</sup> Der Regierungsrat ist bei Grossereignissen, Katastrophen, Notlagen, schweren Mangellagen und bewaffneten Konflikten befugt, alle für die Hilfeleistung erforderlichen materiellen Mittel einzusetzen sowie die finanziellen Mittel für dringende Massnahmen zur Hilfeleistung bereitzustellen. Er gibt dazu Budgetmittel und Verpflichtungskredite vorzeitig frei. Der Regierungsrat regelt die Einzelheiten durch Verordnung. \*
 
 <sup>6</sup> Bei bewaffneten Konflikten vollzieht der Regierungsrat die Aufträge des Bundes und erlässt die entsprechenden Regelungen.
 
-###### § 4 Kantonaler Führungsstab (KFS)
+###### § 4 Kantonaler Führungsstab \*
 
-<sup>1</sup> Der Kantonale Führungsstab (KFS) ist das Führungsinstrument des Regierungsrats. Bei Katastrophen, Notlagen, schweren Mangellagen und bewaffneten Konflikten informiert und berät er den Regierungsrat, schlägt Massnahmen vor und vollzieht die Entscheide des Regierungsrats.
+<sup>1</sup> Der KFS ist das Führungsinstrument des Regierungsrats. Bei Grossereignissen, Katastrophen, Notlagen, schweren Mangellagen und bewaffneten Konflikten informiert und berät er den Regierungsrat, schlägt Massnahmen vor und vollzieht die Entscheide des Regierungsrats. \*
 
 <sup>2</sup> Er bezeichnet die Einsatzleitung bei Katastrophen, Notlagen und schweren Mangellagen.
 
@@ -82,13 +86,17 @@ beschliesst:
 
 <sup>4</sup> Er berät den Regierungsrat in allen weiteren Fragen des Bevölkerungsschutzes.
 
-###### § 5 Kantonales Katastrophen Einsatzelement (KKE)
+<sup>5</sup> Er kann den Regionalen Führungsorganen (RFO) Planungsaufträge und Aufträge zur Bewältigung von Grossereignissen, Katastrophen, Notlagen, schweren Mangellagen und bewaffneten Konflikten erteilen. \*
 
-<sup>1</sup> Das Kantonale Katastrophen Einsatzelement (KKE) leistet auf Anordnung des Regierungsrats oder des KFS Hilfe und Unterstützung zu Gunsten betroffener Gemeinden oder Regionen sowie im Rahmen ausserkantonaler Hilfe.
+<sup>6</sup> Gemäss den Vorgaben der für den Zivilschutz zuständigen Stelle werden für die Zivilschutzorganisationen Leistungsaufträge und Leistungsprofile erarbeitet und vereinbart. \*
+
+###### § 5 Kantonales Katastrophen Einsatzelement \*
+
+<sup>1</sup> Das KKE leistet bei Bedarf oder auf Anordnung des Regierungsrats oder des KFS Hilfe und Unterstützung zu Gunsten betroffener Gemeinden oder Regionen sowie im Rahmen ausserkantonaler Hilfe. \*
 
 <sup>2</sup> Es hat den Status einer kantonalen Zivilschutzorganisation.
 
-<sup>3</sup> Die Aufwendungen für den Betrieb und den Unterhalt des KKE gehen zu Lasten des Kantons. Die Kosten der auf Gesuch Dritter geleisteten Einsätze werden diesen in Rechnung gestellt. Der Regierungsrat regelt die Einzelheiten durch Verordnung.
+<sup>3</sup> Die Aufwendungen für den Betrieb und den Unterhalt des KKE gehen zu Lasten des Kantons. Die Kosten der auf Gesuch Dritter geleisteten Einsätze können diesen in Rechnung gestellt werden. Der Regierungsrat regelt die Einzelheiten durch Verordnung. \*
 
 ###### § 6 Kantonales Personal
 
@@ -112,54 +120,62 @@ beschliesst:
 
 <sup>2</sup> Die Gemeinden haben insbesondere folgende Aufgaben:
 
-- a) Sicherstellung der Gemeinde- und Verwaltungstätigkeit in ausserordentlichen Lagen,
+- a) \* Sicherstellung der Gemeinde- und Verwaltungstätigkeit bei Grossereignissen, Katastrophen, Notlagen, schweren Mangellagen und bewaffneten Konflikten,
 - b) Bildung von gemeinsamen Regionalen Führungsorganen innerhalb der Bevölkerungsschutzregion entsprechend der gewählten Form der Zusammenarbeit,
 - c) Sicherstellung der Information der Bevölkerung und Behörden über Gefährdungen, Schutzmöglichkeiten und Schutzmassnahmen,
 - d) Regelung der Warnung und Alarmierung,
-- e) Erstellung einer regionalen Gefährdungsanalyse gemäss den Vorgaben des Kantons,
+- e) \* Sicherstellung einer regionalen Gefährdungsanalyse gemäss den Vorgaben des Kantons,
 - f) Erlass der notwendigen Anordnungen zur Bewältigung von Katastrophen, Notlagen, schweren Mangellagen und bewaffneten Konflikten im Rahmen ihrer Zuständigkeit,
 - g) Entscheid über Einsatz und Koordination aller für die Bewältigung von Katastrophen, Notlagen, schweren Mangellagen und bewaffneten Konflikten notwendigen kommunalen und regionalen Dienste und Organisationen sowie der privaten Organisationen,
 - h) Überörtliche Hilfeleistung.
 
-<sup>3</sup> Die Gemeinderäte sind bei Katastrophen, Notlagen, schweren Mangellagen und bewaffneten Konflikten verpflichtet, alle für die Hilfeleistung erforderlichen materiellen und personellen Mittel einzusetzen sowie die finanziellen Mittel für Sofortmassnahmen zur Hilfeleistung bereitzustellen.
+<sup>3</sup> Die Gemeinderäte sind bei Grossereignissen, Katastrophen, Notlagen, schweren Mangellagen und bewaffneten Konflikten verpflichtet, alle für die Hilfeleistung erforderlichen materiellen und personellen Mittel einzusetzen sowie die finanziellen Mittel für Sofortmassnahmen zur Hilfeleistung bereitzustellen. \*
 
 ###### § 10 Regionales Führungsorgan
 
-<sup>1</sup> Die Regionalen Führungsorgane sind das Führungsinstrument der Gemeinden in den Bevölkerungsschutzregionen. Bei Katastrophen, Notlagen, schweren Mangellagen und bewaffneten Konflikten informieren und beraten sie die Gemeinderäte, schlagen Massnahmen vor und vollziehen die Entscheide der Gemeinderäte.
+<sup>1</sup> Die RFO sind das Führungsinstrument der Gemeinden in den Bevölkerungsschutzregionen. Bei Grossereignissen, Katastrophen, Notlagen, schweren Mangellagen und bewaffneten Konflikten informieren und beraten sie die Gemeinderäte, schlagen Massnahmen vor und vollziehen die Entscheide der Gemeinderäte. \*
 
 <sup>2</sup> Sie arbeiten mit dem KFS und der kantonalen Koordinationsstelle für Bevölkerungsschutz zusammen.
 
 <sup>3</sup> Sie sind verpflichtet, die vom Kanton angebotene Aus- und Weiterbildung zu besuchen. Reise- und Verpflegungskosten sowie andere Entschädigungen gehen zu Lasten der Gemeinden.
 
+<sup>4</sup> Sie können die Partner des Bevölkerungsschutzes bei den Vorbereitungen und der Bewältigung von Grossereignissen, Katastrophen, Notlagen, schweren Mangellagen und bewaffneten Konflikten beraten. \*
+
+<sup>5</sup> Die RFO koordinieren die von den Zivilschutzorganisationen (ZSO) umzusetzenden Leistungsaufträge und Leistungsprofile. Sie berücksichtigen dabei die Vorgaben der für den Zivilschutz zuständigen kantonalen Stelle. \*
+
 ## 2.3. Aufgaben und Verantwortung der Partnerorganisationen
 
 ###### § 11 Partner des Bevölkerungsschutzes
 
-<sup>1</sup> Die Partner des Bevölkerungsschutzes treffen im Rahmen ihrer gesetzlichen Vorgaben die notwendigen Massnahmen zur Bewältigung von Katastrophen, Notlagen, schweren Mangellagen und bewaffneten Konflikten.
+<sup>1</sup> Die Partner des Bevölkerungsschutzes treffen im Rahmen ihrer gesetzlichen Vorgaben die notwendigen Massnahmen zur Bewältigung von Grossereignissen, Katastrophen, Notlagen, schweren Mangellagen und bewaffneten Konflikten. \*
 
 ###### § 12 Koordinierter Sanitätsdienst; Zuständigkeit
 
 <sup>1</sup> Das zuständige Departement sorgt unter Aufsicht des Regierungsrats für die Umsetzung des Koordinierten Sanitätsdienstes.
 
+<sup>2</sup> Es kann mit Dritten im Bereich des Koordinierten Sanitätsdienstes Leistungsvereinbarungen abschliessen. \*
+
 ###### § 13 Aufgebot
 
-<sup>1</sup> Der Regierungsrat kann bei Katastrophen, Notlagen, schweren Mangellagen und bewaffneten Konflikten das im Gesundheitswesen tätige Personal beziehungsweise die in diesem Bereich tätigen Institutionen und Organisationen aufbieten, soweit diese nicht für die Bedürfnisse der Gemeinden benötigt werden.
+<sup>1</sup> Der Regierungsrat kann bei Grossereignissen, Katastrophen, Notlagen, schweren Mangellagen und bewaffneten Konflikten das im Gesundheitswesen tätige Personal beziehungsweise die in diesem Bereich tätigen Institutionen und Organisationen aufbieten, soweit diese nicht für die Bedürfnisse der Gemeinden benötigt werden. \*
 
 ###### § 14 Ausbildung
 
 <sup>1</sup> Das zuständige Departement sorgt für ein angemessenes Angebot an Aus- und Weiterbildung für Personen, die gemäss § 13 aufgeboten werden können.
 
+<sup>1<sup>bis</sup></sup> Das zuständige Departement erarbeitet bei Bedarf Einsatzgrundlagen für Betreiber kritischer Infrastrukturen und unterstützt diese bei Bedarf mit der Durchführung von Aus- und Weiterbildungen. Die entsprechenden Dienstleistungen werden den Betreibern in Rechnung gestellt. Der Regierungsrat regelt den Vollzug durch Verordnung. \*
+
 <sup>2</sup> Der Regierungsrat kann im Bedarfsfall die Pflicht zur Ausbildung einführen. Er regelt die Einzelheiten durch Verordnung.
 
 ###### § 15 Arzt- und Spitalwahl
 
-<sup>1</sup> Für die im Rahmen des Koordinierten Sanitätsdienstes zu betreuenden Personen kann der Regierungsrat die Arzt- und Spitalwahl aufheben.
+<sup>1</sup> Für die im Rahmen des Koordinierten Sanitätsdienstes zu behandelnden Personen kann der Regierungsrat die Arzt- und Spitalwahl aufheben. \*
 
 ## 2.4. Weitere Bestimmungen
 
 ###### § 16 Kostentragung durch Dritte
 
-<sup>1</sup> Regierungsrat und Gemeinderäte können Dritte, die für eine Katastrophe, Notlage oder schwere Mangellage die Verantwortung zu übernehmen haben, nach Massgabe der allgemeinen Haftungsregeln zur Kostentragung heranziehen, soweit nicht besondere Haftungsregeln vorgehen.
+<sup>1</sup> Regierungsrat und Gemeinderäte können Dritte, die für Grossereignisse, eine Katastrophe oder Notlage die Verantwortung zu übernehmen haben, nach Massgabe der allgemeinen Haftungsregeln zur Kostentragung heranziehen, soweit nicht besondere Haftungsregeln vorgehen. \*
 
 ###### § 17 Soforthilfe
 
@@ -169,9 +185,11 @@ beschliesst:
 
 <sup>3</sup> Soweit der Kanton im Rahmen der Soforthilfe Leistungen erbringt, für die Dritte einstehen müssten, gehen die Ansprüche der betroffenen Person gegenüber den Dritten von Gesetzes wegen auf den Kanton über.
 
+<sup>4</sup> Die zuständigen Organe sind befugt, die erforderlichen Mittel (bewegliche und unbewegliche Sachen sowie Tiere) gegen Entschädigung zu beschlagnahmen, wenn bei Grossereignissen, Katastrophen oder in Notlagen die öffentlichen Mittel nicht mehr ausreichen und private Mittel nicht auf andere Art zu annehmbaren Bedingungen beschafft werden können. Der Regierungsrat regelt den Vollzug durch Verordnung. \*
+
 ###### § 18 Verbindlichkeit von Anordnungen
 
-<sup>1</sup> Die von den zuständigen Organen im Rahmen der Bewältigung von Katastrophen, Notlagen, schweren Mangellagen und bewaffneten Konflikten erlassenen Anordnungen sind für die Bevölkerung verbindlich.
+<sup>1</sup> Die von den zuständigen Organen im Rahmen der Bewältigung von Grossereignissen, Katastrophen, Notlagen, schweren Mangellagen und bewaffneten Konflikten erlassenen Anordnungen sind für die Bevölkerung verbindlich. \*
 
 # 3. Zivilschutz
 
@@ -183,7 +201,7 @@ beschliesst:
 
 <sup>2</sup> Die Zivilschutzregionen entsprechen den Bevölkerungsschutzregionen gemäss § 3 Abs. 2 lit. a. § 3 Abs. 3 gilt sinngemäss.
 
-<sup>3</sup> Das Regionale Führungsorgan legt im Rahmen der kantonalen Vorgaben gemäss § 20 den Leistungsauftrag der Zivilschutzorganisation fest.
+<sup>3</sup> … \*
 
 ###### § 20 Strukturen
 
@@ -193,13 +211,15 @@ beschliesst:
 
 ###### § 21 Aufgebot für Einsätze
 
-<sup>1</sup> Das Aufgebot von Schutzdienstpflichtigen für Einsätze bei Katastrophen und Notlagen, Instandstellungsarbeiten sowie zu Gunsten der Gemeinschaft liegt in der Kompetenz des in der Region für den Zivilschutz zuständigen Organs.
+<sup>1</sup> Das Aufgebot von Schutzdienstpflichtigen für Einsätze bei Grossereignissen, Katastrophen und Notlagen, Instandstellungsarbeiten sowie zu Gunsten der Gemeinschaft liegt in der Kompetenz des in der Region für den Zivilschutz zuständigen Organs. \*
 
 <sup>2</sup> Der Regierungsrat kann Schutzdienstpflichtige aufbieten:
 
-- a) für Einsätze bei Katastrophen und Notlagen sowie Instandstellungsarbeiten im Rahmen überörtlicher Hilfeleistung, soweit die Nachbarschaftshilfe nicht ausreicht,
+- a) \* für Einsätze bei Grossereignissen, Katastrophen und Notlagen sowie Instandstellungsarbeiten im Rahmen überörtlicher Hilfeleistung, soweit die Nachbarschaftshilfe nicht ausreicht,
 - b) für Einsätze zu Gunsten der Gemeinschaft in besonderen Fällen, namentlich wenn der Einsatz im Interesse des Kantons liegt,
 - c) zur Hilfeleistung in anderen Kantonen und im grenznahen Ausland.
+
+<sup>3</sup> Bei einer Überschreitung der zeitlichen Obergrenze der zulässigen Diensttage bei geplanten Instandstellungsarbeiten oder bei Gemeinschaftseinsätzen wird kein Aufgebot erteilt. Die für den Zivilschutz zuständige Stelle ordnet an, dass die fraglichen Schutzdienstpflichtigen für die betroffene Dienstart nicht aufgeboten werden beziehungsweise dem Aufgebot nicht nachkommen dürfen. Der Regierungsrat regelt das Verfahren durch Verordnung. \*
 
 ## 3.2. Schutzdienstleistung und Kontrollführung
 
@@ -210,7 +230,9 @@ beschliesst:
 - a) freiwillige Schutzdienstleistung,
 - b) vorzeitige Entlassung,
 - c) überörtliche Zuteilung,
-- d) Zuteilung in die Personalreserve.
+- d) \* Zuteilung in die Personalreserve,
+- e) \* Zuteilung in die ZSO,
+- f) \* Ausschluss von der Schutzdienstleistung sowie Aufhebung dieses Ausschlusses.
 
 <sup>2</sup> Der Regierungsrat legt durch Verordnung die Kriterien zur Gesuchsbeurteilung fest.
 
@@ -226,19 +248,23 @@ beschliesst:
 
 <sup>3</sup> Die zuständige kantonale Stelle sorgt für die Aus- und Weiterbildung der für die Kontrollführung verantwortlichen Personen.
 
+<sup>4</sup> Die Kontrollführung der Schutzdienstpflichtigen sowie die Bearbeitung weiterer Zivilschutzaufgaben erfolgen über die Zentrale Datenbank Zivilschutz des Kantons oder das Personalinformationssystem PISA ZS des Bundes. Die ZSO haben sich an den Kosten der Zentralen Datenbank Zivilschutz anteilmässig zu beteiligen. Der Regierungsrat regelt die Weiterverrechnung dieser Kosten durch Verordnung. \*
+
 ## 3.3. Aus- und Weiterbildung
 
 ###### § 24 Grund-, Zusatz- und Kaderausbildung
 
-<sup>1</sup> Die Grundausbildung dauert zwei Wochen.
+<sup>1</sup> Die Grundausbildung dauert zwölf Tage. \*
 
-<sup>2</sup> Die Zusatzausbildung dauert längstens eine Woche und richtet sich an den Erfordernissen der Funktionen aus.
+<sup>2</sup> Die Zusatzausbildung dauert längstens fünf Tage und richtet sich an den Erfordernissen der Funktionen aus. \*
 
-<sup>3</sup> Die Kaderausbildung dauert je nach Funktion ein bis zwei Wochen.
+<sup>3</sup> Die Kaderausbildung dauert je nach Funktion fünf bis zwölf Tage. \*
 
 <sup>4</sup> Grund-, Zusatz- und Kaderausbildung sowie Weiterbildungskurse werden vom Kanton durchgeführt.
 
 <sup>5</sup> Die zuständige kantonale Stelle sorgt im Rahmen der bundesrechtlichen Vorgaben für das Aufgebot.
+
+<sup>6</sup> Freiwillig Schutzdienstleistende absolvieren eine Grundausbildung. Verfügt eine Person bereits über eine gleichwertige Ausbildung, entscheidet die für den Zivilschutz zuständige Stelle, ob die Person eine Grundausbildung leisten muss. Der Regierungsrat regelt das Verfahren durch Verordnung. \*
 
 ###### § 25 Wiederholungskurse
 
@@ -264,13 +290,15 @@ beschliesst:
 
 <sup>1</sup> Beschaffung, Lagerung und Bewirtschaftung des notwendigen Materials ist Sache des für den Zivilschutz in der Region zuständigen Organs.
 
-<sup>2</sup> Die zuständige kantonale Stelle legt nach Anhörung der Gemeinden in einer Materialliste das standardisierte Material fest.
+<sup>2</sup> Nach Anhörung der ZSO legt die zuständige kantonale Stelle in einer Materialliste das standartisierte Material fest. Dabei wird diese von einer paritätischen Arbeitsgruppe in Materialfragen unterstützt. Der Regierungsrat regelt die paritätische Zusammensetzung der Arbeitsgruppe durch Verordnung. \*
 
-<sup>3</sup> Das vom Bund beschaffte und vom Kanton abgegebene Material wird bedarfsgerecht auf die Gemeinden verteilt. Diese sind nach den Vorgaben der zuständigen kantonalen Stelle verantwortlich für Betrieb, Ersatz und Unterhalt.
+<sup>3</sup> Das vom Bund beschaffte und vom Kanton abgegebene Material wird bedarfsgerecht auf die ZSO verteilt. Diese sind nach den Vorgaben der zuständigen kantonalen Stelle verantwortlich für Betrieb, Ersatz und Unterhalt. \*
 
-<sup>4</sup> Die zuständige kantonale Stelle kann auf Ersuchen des für den Zivilschutz in der Region zuständigen Organs die Koordination zur gemeinsamen Beschaffung von Material übernehmen. Sie stellt den Aufwand in Rechnung.
+<sup>4</sup> Die zuständige kantonale Stelle übernimmt im Hinblick auf die Interoperabilität die Koordination zur gemeinsamen Beschaffung von Material. Sie kann den Aufwand in Rechnung stellen. \*
 
 <sup>5</sup> Die zuständige kantonale Stelle führt periodisch Materialkontrollen durch.
+
+<sup>6</sup> Das gesamte Material des Zivilschutzes wird in der Zentralen Datenbank Zivilschutz des Kantons verwaltet. Die ZSO haben sich an den Kosten der Datenbank anteilmässig zu beteiligen. Der Regierungsrat regelt die Weiterverrechnung dieser Kosten durch Verordnung. \*
 
 ###### § 30 Leihmaterial
 
@@ -278,7 +306,7 @@ beschliesst:
 
 ###### § 31 Zentraler Materialpool
 
-<sup>1</sup> Das vom Bund den Gemeinden unentgeltlich abgegebene, überzählige Material wird in einen zentralen Materialpool überführt, der vom Kanton verwaltet wird. Das Material wird den Gemeinden auf Gesuch zur Verfügung gestellt.
+<sup>1</sup> Das vom Bund den ZSO unentgeltlich abgegebene, überzählige Material wird in einen zentralen Materialpool überführt, der vom Kanton verwaltet wird. Das Material wird den ZSO auf Gesuch zur Verfügung gestellt. \*
 
 ###### § 32 Zentrale Reparaturstelle
 
@@ -292,11 +320,11 @@ beschliesst:
 
 ###### § 33 Schutzraumbau
 
-<sup>1</sup> Ein Schutzraum wird ab einem minimalen Fassungsvermögen von 24 Schutzplätzen erstellt. Bei weniger als 24 Schutzplätzen wird die Baupflicht durch die Leistung einer Ersatzabgabe erfüllt.
+<sup>1</sup> … \*
 
-<sup>2</sup> Bei Vorliegen wichtiger Gründe kann mit Bewilligung der zuständigen kantonalen Stelle ausnahmsweise ein Schutzraum mit weniger als 24 Schutzplätzen erstellt werden. Der Regierungsrat regelt die Einzelheiten durch Verordnung.
+<sup>2</sup> Bei Vorliegen wichtiger Gründe kann mit Bewilligung der zuständigen kantonalen Stelle ausnahmsweise ein Schutzraum mit weniger als 25 Schutzplätzen erstellt werden. Der Regierungsrat regelt die Einzelheiten durch Verordnung. \*
 
-<sup>3</sup> Abgelegene und nur zeitweise bewohnte Gebäude können durch die zuständigen kantonalen Stelle von der Schutzraumbaupflicht befreit werden.
+<sup>3</sup> Abgelegene und nur zeitweise bewohnte Gebäude können durch die zuständige kantonale Stelle von der Schutzraumbaupflicht befreit werden. \*
 
 ###### § 34 Steuerung im Schutzraumbau
 
@@ -306,11 +334,11 @@ beschliesst:
 
 ###### § 35 Ersatzbeiträge; Erhebung und Verwendung
 
-<sup>1</sup> Der Regierungsrat legt die Höhe des Ersatzbeitrags durch Verordnung fest.
+<sup>1</sup> Einnahmen und Ausgaben gemäss den bundesrechtlichen Bestimmungen zur Entrichtung der Ersatzbeiträge werden in einer Spezialfinanzierung verbucht und verzinst. Der Regierungsrat legt die Höhe des Ersatzbeitrags nach Massgabe der bundesrechtlich geregelten Bandbreite durch Verordnung fest. \*
 
-<sup>2</sup> Die Ersatzbeiträge werden durch die zuständige kantonale Stelle verfügt und unter Aufsicht des Kantons durch die Gemeinden verwaltet. Der Regierungsrat regelt das Verfahren durch Verordnung.
+<sup>2</sup> Die Ersatzbeiträge werden durch die zuständige kantonale Stelle verfügt und verwaltet. Die Ersatzbeiträge in den Gemeinden werden durch diese verwaltet. Der Regierungsrat regelt das Verfahren durch Verordnung. \*
 
-<sup>3</sup> Die Ersatzbeiträge werden in erster Linie zur Erstellung von öffentlichen Schutzräumen und deren Unterhalt im massgebenden Beurteilungsgebiet verwendet.
+<sup>3</sup> Der Regierungsrat regelt die Verwendung der Ersatzbeiträge für weitere Zivilschutzmassnahmen durch Verordnung. \*
 
 <sup>4</sup> Im Übrigen legt der Regierungsrat die Prioritäten für die weitere Verwendung der Ersatzbeiträge fest, wobei er der Verwendung für bauliche Massnahmen Vorrang einräumt.
 
@@ -322,7 +350,9 @@ beschliesst:
 
 <sup>2</sup> Zur Sicherstellung der ordentlichen Ausführung und Fertigstellung der Schutzräume kann die zuständige kantonale Stelle von der Bauherrin oder vom Bauherrn eine Sicherheitsleistung verlangen.
 
-<sup>3</sup> Die Abnahme der Schutzräume und deren periodische Kontrolle erfolgt nach den Vorgaben des Kantons durch die Gemeinden.
+<sup>3</sup> Die Abnahme der neuen und erneuerten Schutzräume erfolgt durch die zuständige Stelle des Kantons. \*
+
+<sup>4</sup> Die periodische Kontrolle der Schutzräume erfolgt nach Vorgaben des Kantons durch die Gemeinden beziehungsweise durch die ZSO. \*
 
 ###### § 37 Aufhebung von Schutzräumen
 
@@ -338,11 +368,11 @@ beschliesst:
 
 <sup>3</sup> Wird die Erstellung einer Anlage, die verschiedenen Gemeinden dient, von der Mehrheit dieser Gemeinden beschlossen, oder lehnt es eine Gemeinde ab, ihren Beitrag an eine bereits erstellte gemeinsame Anlage zu entrichten, kann der Regierungsrat die ablehnenden Gemeinden verpflichten, sich an Bau, Betrieb, Unterhalt und Erneuerung angemessen zu beteiligen.
 
-<sup>4</sup> Die zuständige kantonale Stelle führt periodisch Kontrollen der Schutzanlagen durch.
+<sup>4</sup> Die zuständige kantonale Stelle prüft Schutzanlagenprojekte und führt periodisch Kontrollen der Schutzanlagen durch. \*
 
 ###### § 39 Geschützte Spitäler
 
-<sup>1</sup> Errichtung, Erneuerung, Unterhalt und Ausrüstung der geschützten Spitäler ist Sache des Kantons.
+<sup>1</sup> Errichtung, Erneuerung und Ausrüstung der geschützten Spitäler ist Sache des Kantons. Die zuständige kantonale Stelle führt periodische Anlagekontrollen durch. \*
 
 # 4. Kulturgüterschutz
 
@@ -353,6 +383,8 @@ beschliesst:
 <sup>2</sup> Die für den Kulturgüterschutz zuständige kantonale Stelle erstellt die Verzeichnisse der zu schützenden Kulturgüter von nationaler und regionaler Bedeutung.
 
 <sup>3</sup> Die Eigentümerin oder der Eigentümer beziehungsweise die Besitzerin oder der Besitzer von Kulturgütern sind für deren Schutz und für die Vorsorgemassnahmen verantwortlich. Die Gemeinde stellt im Rahmen der Möglichkeiten und auf Antrag der verantwortlichen Person technische und personelle Mittel des Zivilschutzes für die Planung und Durchführung von Schutzmassnahmen zur Verfügung. Diese Dienstleistungen sind kostenlos, soweit sie im Rahmen eines ordentlichen Aufgebots des Zivilschutzes erfolgen.
+
+<sup>4</sup> Die zuständige kantonale Stelle entscheidet über die Pflicht zur Ergreifung von baulichen und nichtbaulichen Schutzmassnahmen für unbewegliche und bewegliche Kulturgüter auf kantonaler und regionaler Ebene. \*
 
 ###### § 41 Ausbildung
 
@@ -384,6 +416,10 @@ beschliesst:
 
 <sup>1</sup> Kanton und Gemeinden tragen je die in ihrem Zuständigkeitsbereich entstehenden Kosten, soweit dieses Gesetz nicht ausdrücklich eine andere Kostentragung festlegt.
 
+<sup>2</sup> Für die Übernahme von hoheitlichen Aufgaben der Gemeinden im Bereich des Schutzraumbaus erhält die zuständige kantonale Stelle eine Verwaltungsentschädigung aus der Spezialfinanzierung gemäss § 35 Abs. 1. Der Regierungsrat legt die Höhe der Verwaltungsentschädigung durch Verordnung fest. \*
+
+<sup>3</sup> Der Kanton verrechnet Dritten die tatsächlichen Kosten seiner Leistungen für Alarmierung, Sirenenanlagen und Telematik sowie für die Unterstützung der geschützten Spitäler. Hierfür werden entsprechende Leistungsvereinbarungen abgeschlossen. Der Regierungsrat regelt den Vollzug durch Verordnung. \*
+
 ###### § 46 Aus- und Weiterbildung im Zivilschutz
 
 <sup>1</sup> Die Kosten der Grund- und Zusatzausbildung gemäss § 24 tragen die Gemeinden im Verhältnis ihrer Einwohnerzahlen.
@@ -392,7 +428,7 @@ beschliesst:
 
 - a) der im Zusammenhang mit Einsätzen und mit der Vorbereitung und Durchführung von Wiederholungskursen im Sinne von Art. 25 und 36 BZG entstehenden Aufwendungen,
 - b) der Aus- und Weiterbildung der für die Kontrollführung verantwortlichen Personen,
-- c) der Aus- und Weiterbildung der für die Abnahme und periodische Kontrolle der Schutzräume verantwortlichen Personen.
+- c) \* der Aus- und Weiterbildung der für die periodische Kontrolle der Schutzräume verantwortlichen Personen.
 
 # 7. Haftung und Rechtsschutz
 
@@ -400,11 +436,17 @@ beschliesst:
 
 <sup>1</sup> Bei Vorliegen einer Schadenersatzpflicht von Kanton und Gemeinde im Sinne von Art. 60 Abs. 2 BZG werden die Kosten von Kanton und Gemeinde je zur Hälfte getragen.
 
+###### § 47a \* Rückgriff
+
+<sup>1</sup> Hat der Kanton Schadenersatz gemäss Art. 20a des Bundesgesetzes über den Erwerbsersatz für Dienstleistende und bei Mutterschaft (Erwerbsersatzgesetz, EOG) vom 25. September 1952[^4] geleistet, kann er gegen die Mitglieder und Mitarbeitenden der ZSO Rückgriff nehmen, wenn diese den Schaden vorsätzlich oder grobfahrlässig verursacht haben.
+
+<sup>2</sup> Gegenüber der betreffenden Gemeinde oder gegenüber dem betreffenden Gemeindeverband kann der Kanton auch dann Rückgriff nehmen, wenn die widerrechtlich handelnde Person kein Verschulden trifft.
+
 ###### § 48 \* Nicht vermögensrechtliche Ansprüche
 
 <sup>1</sup> Gegen Verfügungen und Entscheide der Gemeinderäte und des zuständigen Departements in Streitigkeiten nicht vermögensrechtlicher Natur kann innert 30 Tagen Beschwerde beim Regierungsrat erhoben werden.
 
-<sup>2</sup> Im Übrigen gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^4]. § 50 bleibt vorbehalten.
+<sup>2</sup> Im Übrigen gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^5]. § 50 bleibt vorbehalten.
 
 ###### § 49 Vermögensrechtliche Ansprüche
 
@@ -426,7 +468,7 @@ beschliesst:
 
 ###### § 53 Wirkungskontrolle
 
-<sup>1</sup> Im Rahmen der Wirkungskontrolle legt die zuständige kantonale Stelle dem Regierungsrat nach 5 Jahren ab Inkraftsetzung des Gesetzes einen Bericht zu den Abschnitten B. Bevölkerungsschutz und C. Zivilschutz vor. Die Berichterstattung beschränkt sich auf Erlasse, die nicht durch die Bundesgesetzgebung vorgesteuert sind.
+<sup>1</sup> … \*
 
 ###### § 54 Publikation und Inkrafttreten
 
@@ -446,7 +488,7 @@ Schmid
 
 *Ablauf der Referendumsfrist: 4. Dezember 2006*
 
-*Inkrafttreten: 1. Januar 2007*[^5]
+*Inkrafttreten: 1. Januar 2007*[^6]
 
 2006 S. 150
 
@@ -458,18 +500,145 @@ Schmid
 | 04.12.2007 | 01.01.2009 | § 48 | totalrevidiert | 2008 S. 366 |
 | 04.12.2007 | 01.01.2009 | § 50 | totalrevidiert | 2008 S. 366 |
 | 05.06.2012 | 01.08.2013 | § 3 Abs. 5 | geändert | 2013/1-09 |
+| 10.05.2016 | 01.01.2017 | Erlasstitel | geändert | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 1 Abs. 1 | geändert | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 2 Abs. 5 | eingefügt | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 3 Abs. 2, lit. e<sup>bis</sup>) | eingefügt | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 3 Abs. 2, lit. f) | geändert | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 3 Abs. 2, lit. k) | geändert | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 3 Abs. 2, lit. m) | geändert | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 3 Abs. 2, lit. n) | eingefügt | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 3 Abs. 5 | geändert | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 4 | Titel geändert | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 4 Abs. 1 | geändert | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 4 Abs. 5 | eingefügt | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 4 Abs. 6 | eingefügt | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 5 | Titel geändert | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 5 Abs. 1 | geändert | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 5 Abs. 3 | geändert | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 9 Abs. 2, lit. a) | geändert | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 9 Abs. 2, lit. e) | geändert | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 9 Abs. 3 | geändert | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 10 Abs. 1 | geändert | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 10 Abs. 4 | eingefügt | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 10 Abs. 5 | eingefügt | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 11 Abs. 1 | geändert | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 12 Abs. 2 | eingefügt | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 13 Abs. 1 | geändert | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 14 Abs. 1<sup>bis</sup> | eingefügt | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 15 Abs. 1 | geändert | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 16 Abs. 1 | geändert | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 17 Abs. 4 | eingefügt | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 18 Abs. 1 | geändert | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 19 Abs. 3 | aufgehoben | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 21 Abs. 1 | geändert | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 21 Abs. 2, lit. a) | geändert | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 21 Abs. 3 | eingefügt | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 22 Abs. 1, lit. d) | geändert | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 22 Abs. 1, lit. e) | eingefügt | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 22 Abs. 1, lit. f) | eingefügt | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 23 Abs. 4 | eingefügt | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 24 Abs. 1 | geändert | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 24 Abs. 2 | geändert | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 24 Abs. 3 | geändert | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 24 Abs. 6 | eingefügt | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 29 Abs. 2 | geändert | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 29 Abs. 3 | geändert | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 29 Abs. 4 | geändert | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 29 Abs. 6 | eingefügt | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 31 Abs. 1 | geändert | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 33 Abs. 1 | aufgehoben | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 33 Abs. 2 | geändert | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 33 Abs. 3 | geändert | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 35 Abs. 1 | geändert | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 35 Abs. 2 | geändert | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 35 Abs. 3 | geändert | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 36 Abs. 3 | geändert | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 36 Abs. 4 | eingefügt | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 38 Abs. 4 | geändert | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 39 Abs. 1 | geändert | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 40 Abs. 4 | eingefügt | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 45 Abs. 2 | eingefügt | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 45 Abs. 3 | eingefügt | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 46 Abs. 2, lit. c) | geändert | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 47a | eingefügt | 2016/7-01 |
+| 10.05.2016 | 01.01.2017 | § 53 Abs. 1 | aufgehoben | 2016/7-01 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 04.07.2006 | 01.01.2007 | Erstfassung | 2006 S. 150 |
+| Erlasstitel | 10.05.2016 | 01.01.2017 | geändert | 2016/7-01 |
+| § 1 Abs. 1 | 10.05.2016 | 01.01.2017 | geändert | 2016/7-01 |
+| § 2 Abs. 5 | 10.05.2016 | 01.01.2017 | eingefügt | 2016/7-01 |
+| § 3 Abs. 2, lit. e<sup>bis</sup>) | 10.05.2016 | 01.01.2017 | eingefügt | 2016/7-01 |
+| § 3 Abs. 2, lit. f) | 10.05.2016 | 01.01.2017 | geändert | 2016/7-01 |
+| § 3 Abs. 2, lit. k) | 10.05.2016 | 01.01.2017 | geändert | 2016/7-01 |
+| § 3 Abs. 2, lit. m) | 10.05.2016 | 01.01.2017 | geändert | 2016/7-01 |
+| § 3 Abs. 2, lit. n) | 10.05.2016 | 01.01.2017 | eingefügt | 2016/7-01 |
 | § 3 Abs. 5 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
+| § 3 Abs. 5 | 10.05.2016 | 01.01.2017 | geändert | 2016/7-01 |
+| § 4 | 10.05.2016 | 01.01.2017 | Titel geändert | 2016/7-01 |
+| § 4 Abs. 1 | 10.05.2016 | 01.01.2017 | geändert | 2016/7-01 |
+| § 4 Abs. 5 | 10.05.2016 | 01.01.2017 | eingefügt | 2016/7-01 |
+| § 4 Abs. 6 | 10.05.2016 | 01.01.2017 | eingefügt | 2016/7-01 |
+| § 5 | 10.05.2016 | 01.01.2017 | Titel geändert | 2016/7-01 |
+| § 5 Abs. 1 | 10.05.2016 | 01.01.2017 | geändert | 2016/7-01 |
+| § 5 Abs. 3 | 10.05.2016 | 01.01.2017 | geändert | 2016/7-01 |
+| § 9 Abs. 2, lit. a) | 10.05.2016 | 01.01.2017 | geändert | 2016/7-01 |
+| § 9 Abs. 2, lit. e) | 10.05.2016 | 01.01.2017 | geändert | 2016/7-01 |
+| § 9 Abs. 3 | 10.05.2016 | 01.01.2017 | geändert | 2016/7-01 |
+| § 10 Abs. 1 | 10.05.2016 | 01.01.2017 | geändert | 2016/7-01 |
+| § 10 Abs. 4 | 10.05.2016 | 01.01.2017 | eingefügt | 2016/7-01 |
+| § 10 Abs. 5 | 10.05.2016 | 01.01.2017 | eingefügt | 2016/7-01 |
+| § 11 Abs. 1 | 10.05.2016 | 01.01.2017 | geändert | 2016/7-01 |
+| § 12 Abs. 2 | 10.05.2016 | 01.01.2017 | eingefügt | 2016/7-01 |
+| § 13 Abs. 1 | 10.05.2016 | 01.01.2017 | geändert | 2016/7-01 |
+| § 14 Abs. 1<sup>bis</sup> | 10.05.2016 | 01.01.2017 | eingefügt | 2016/7-01 |
+| § 15 Abs. 1 | 10.05.2016 | 01.01.2017 | geändert | 2016/7-01 |
+| § 16 Abs. 1 | 10.05.2016 | 01.01.2017 | geändert | 2016/7-01 |
+| § 17 Abs. 4 | 10.05.2016 | 01.01.2017 | eingefügt | 2016/7-01 |
+| § 18 Abs. 1 | 10.05.2016 | 01.01.2017 | geändert | 2016/7-01 |
+| § 19 Abs. 3 | 10.05.2016 | 01.01.2017 | aufgehoben | 2016/7-01 |
+| § 21 Abs. 1 | 10.05.2016 | 01.01.2017 | geändert | 2016/7-01 |
+| § 21 Abs. 2, lit. a) | 10.05.2016 | 01.01.2017 | geändert | 2016/7-01 |
+| § 21 Abs. 3 | 10.05.2016 | 01.01.2017 | eingefügt | 2016/7-01 |
+| § 22 Abs. 1, lit. d) | 10.05.2016 | 01.01.2017 | geändert | 2016/7-01 |
+| § 22 Abs. 1, lit. e) | 10.05.2016 | 01.01.2017 | eingefügt | 2016/7-01 |
+| § 22 Abs. 1, lit. f) | 10.05.2016 | 01.01.2017 | eingefügt | 2016/7-01 |
+| § 23 Abs. 4 | 10.05.2016 | 01.01.2017 | eingefügt | 2016/7-01 |
+| § 24 Abs. 1 | 10.05.2016 | 01.01.2017 | geändert | 2016/7-01 |
+| § 24 Abs. 2 | 10.05.2016 | 01.01.2017 | geändert | 2016/7-01 |
+| § 24 Abs. 3 | 10.05.2016 | 01.01.2017 | geändert | 2016/7-01 |
+| § 24 Abs. 6 | 10.05.2016 | 01.01.2017 | eingefügt | 2016/7-01 |
+| § 29 Abs. 2 | 10.05.2016 | 01.01.2017 | geändert | 2016/7-01 |
+| § 29 Abs. 3 | 10.05.2016 | 01.01.2017 | geändert | 2016/7-01 |
+| § 29 Abs. 4 | 10.05.2016 | 01.01.2017 | geändert | 2016/7-01 |
+| § 29 Abs. 6 | 10.05.2016 | 01.01.2017 | eingefügt | 2016/7-01 |
+| § 31 Abs. 1 | 10.05.2016 | 01.01.2017 | geändert | 2016/7-01 |
+| § 33 Abs. 1 | 10.05.2016 | 01.01.2017 | aufgehoben | 2016/7-01 |
+| § 33 Abs. 2 | 10.05.2016 | 01.01.2017 | geändert | 2016/7-01 |
+| § 33 Abs. 3 | 10.05.2016 | 01.01.2017 | geändert | 2016/7-01 |
+| § 35 Abs. 1 | 10.05.2016 | 01.01.2017 | geändert | 2016/7-01 |
+| § 35 Abs. 2 | 10.05.2016 | 01.01.2017 | geändert | 2016/7-01 |
+| § 35 Abs. 3 | 10.05.2016 | 01.01.2017 | geändert | 2016/7-01 |
+| § 36 Abs. 3 | 10.05.2016 | 01.01.2017 | geändert | 2016/7-01 |
+| § 36 Abs. 4 | 10.05.2016 | 01.01.2017 | eingefügt | 2016/7-01 |
+| § 38 Abs. 4 | 10.05.2016 | 01.01.2017 | geändert | 2016/7-01 |
+| § 39 Abs. 1 | 10.05.2016 | 01.01.2017 | geändert | 2016/7-01 |
+| § 40 Abs. 4 | 10.05.2016 | 01.01.2017 | eingefügt | 2016/7-01 |
+| § 45 Abs. 2 | 10.05.2016 | 01.01.2017 | eingefügt | 2016/7-01 |
+| § 45 Abs. 3 | 10.05.2016 | 01.01.2017 | eingefügt | 2016/7-01 |
+| § 46 Abs. 2, lit. c) | 10.05.2016 | 01.01.2017 | geändert | 2016/7-01 |
+| § 47a | 10.05.2016 | 01.01.2017 | eingefügt | 2016/7-01 |
 | § 48 | 04.12.2007 | 01.01.2009 | totalrevidiert | 2008 S. 366 |
 | § 50 | 04.12.2007 | 01.01.2009 | totalrevidiert | 2008 S. 366 |
+| § 53 Abs. 1 | 10.05.2016 | 01.01.2017 | aufgehoben | 2016/7-01 |
 
 [^1]: SR 520.1
 [^2]: SR 520.3
 [^3]: SR 531
-[^4]: SAR 271.200
-[^5]: RRB vom 22. November 2006
+[^4]: SR 834.1
+[^5]: SAR 271.200
+[^6]: RRB vom 22. November 2006
