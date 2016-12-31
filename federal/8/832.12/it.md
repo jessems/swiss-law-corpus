@@ -5,1586 +5,712 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/839"
 title: "Legge federale del 26 settembre 2014 concernente la vigilanza sull'assicurazione sociale contro le malattie (Legge sulla vigilanza sull'assicurazione malattie, LVAMal)"
 short: "LVAMal"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/839/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-839-20160101-it-pdf-a.pdf"
-format: "pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/839/20170101/it/xml/fedlex-data-admin-ch-eli-cc-2015-839-20170101-it-xml-1.xml"
+format: "akn"
 ---
 
-Legge federale
-concernente la vigilanza sull’assicurazione sociale
-contro le malattie
-
 832.12
+
+Legge federale<br>concernente la vigilanza sull’assicurazione sociale<br>contro le malattie
 
 (Legge sulla vigilanza sull’assicurazione malattie, LVAMal)
-del 26 settembre 2014 (Stato 1° gennaio 2016)
+
+del 26 settembre 2014 (Stato 1° gennaio 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
-visto l’articolo 117 capoverso 1 della Costituzione federale1;
-visto il messaggio del Consiglio federale del 15 febbraio 20122,
+
+visto l’articolo 117 capoverso 1 della Costituzione federale[^1];<br>visto il messaggio del Consiglio federale del 15 febbraio 2012[^2],
+
 decreta:
 
-Capitolo 1: Disposizioni generali
-Art. 1
+# Capitolo 1: Disposizioni generali
 
-Oggetto e scopo
+###### Art. 1 Oggetto e scopo
 
-1 La presente legge disciplina la vigilanza esercitata dalla Confederazione nell’am-
+<sup>1</sup>
 
-bito dell’assicurazione sociale malattie su:
-a.
+La presente legge disciplina la vigilanza esercitata dalla Confederazione nell’ambito dell’assicurazione sociale malattie su:
 
-le casse malati;
+- a. le casse malati;
+- b. le imprese di assicurazione private sottoposte alla legge del 17 dicembre 2004[^3] sulla sorveglianza degli assicuratori (LSA);
+- c. i riassicuratori;
+- d. l’istituzione comune di cui all’articolo 18 della legge federale del 18 marzo 1994[^4] sull’assicurazione malattie (LAMal).
 
-b.
+<sup>2</sup> La presente legge si prefigge segnatamente di tutelare gli interessi degli assicurati conformemente alla LAMal, in particolare garantendo la trasparenza nell’assicurazione sociale malattie e la solvibilità delle casse malati.
 
-le imprese di assicurazione private sottoposte alla legge del 17 dicembre
-20043 sulla sorveglianza degli assicuratori (LSA);
+###### Art. 2 Casse malati
 
-c.
+<sup>1</sup> Le casse malati sono persone giuridiche di diritto privato o pubblico senza scopo lucrativo che esercitano l’assicurazione sociale malattie conformemente alla LAMal[^5].
 
-i riassicuratori;
+<sup>2</sup> Le casse malati possono offrire, oltre all’assicurazione sociale malattie ai sensi della LAMal, anche assicurazioni complementari; secondo le condizioni e nei limiti massimi determinati dal Consiglio federale possono pure esercitare altri rami d’assicurazione. Tali assicurazioni sono rette dalla legge federale del 2 aprile 1908[^6] sul contratto d’assicurazione.
 
-d.
+<sup>3</sup> Le casse malati possono inoltre esercitare l’assicurazione contro gli infortuni nei limiti previsti dall’articolo 70 capoverso 2 della legge federale del 20 marzo 1981[^7] sull’assicurazione contro gli infortuni.
 
-l’istituzione comune di cui all’articolo 18 della legge federale del 18 marzo
-19944 sull’assicurazione malattie (LAMal).
+###### Art. 3 Imprese di assicurazione private sottoposte alla LSA
 
-2 La presente legge si prefigge segnatamente di tutelare gli interessi degli assicurati
+Le imprese di assicurazione private sottoposte alla LSA[^8] possono esercitare l’assicurazione sociale malattie se dispongono dell’autorizzazione di cui agli articoli <br>4–11.
 
-conformemente alla LAMal, in particolare garantendo la trasparenza nell’assicurazione sociale malattie e la solvibilità delle casse malati.
-Art. 2
+# Capitolo 2: Autorizzazione all’esercizio dell’assicurazione sociale malattie
 
-Casse malati
+###### Art. 4 Autorizzazione
 
-1 Le casse malati sono persone giuridiche di diritto privato o pubblico senza scopo
+<sup>1</sup> L’autorità di vigilanza autorizza gli assicuratori ai sensi degli articoli 2 e 3 (assicuratori) che adempiono i requisiti della presente legge e tutelano gli interessi degli assicurati a esercitare l’assicurazione sociale malattie.
 
-lucrativo che esercitano l’assicurazione sociale malattie conformemente alla LAMal5.
-2 Le casse malati possono offrire, oltre all’assicurazione sociale malattie ai sensi
+<sup>2</sup> Pubblica un elenco degli assicuratori autorizzati.
 
-della LAMal, anche assicurazioni complementari; secondo le condizioni e nei limiti
-massimi determinati dal Consiglio federale possono pure esercitare altri rami d’assi-
-
-RU 2015 5137
-1
-RS 101
-2
-FF 2012 1623
-3
-RS 961.01
-4
-RS 832.10
-5
-RS 832.10
-
-1
-
-832.12
-
-Assicurazione contro le malattie e gli infortuni
-
-curazione. Tali assicurazioni sono rette dalla legge federale del 2 aprile 19086 sul
-contratto d’assicurazione.
-3 Le casse malati possono inoltre esercitare l’assicurazione contro gli infortuni nei
-
-limiti previsti dall’articolo 70 capoverso 2 della legge federale del 20 marzo 19817
-sull’assicurazione contro gli infortuni.
-Art. 3
-
-Imprese di assicurazione private sottoposte alla LSA
-
-Le imprese di assicurazione private sottoposte alla LSA8 possono esercitare l’assicurazione sociale malattie se dispongono dell’autorizzazione di cui agli articoli
-4–11.
-
-Capitolo 2:
-Autorizzazione all’esercizio dell’assicurazione sociale malattie
-Art. 4
-
-Autorizzazione
-
-1 L’autorità di vigilanza autorizza gli assicuratori ai sensi degli articoli 2 e 3 (assicu-
-
-ratori) che adempiono i requisiti della presente legge e tutelano gli interessi degli
-assicurati a esercitare l’assicurazione sociale malattie.
-2 Pubblica un elenco degli assicuratori autorizzati.
-
-Art. 5
-
-Condizioni di autorizzazione
+###### Art. 5 Condizioni di autorizzazione
 
 Gli assicuratori devono:
 
-6
-7
-8
+- a. rivestire la forma giuridica della società anonima, della società cooperativa, dell’associazione o della fondazione;
+- b. avere sede in Svizzera;
+- c. disporre di un’organizzazione e di una gestione garanti dell’osservanza delle prescrizioni legali;
+- d. disporre di un capitale di partenza sufficiente, essere sempre in grado di soddisfare gli obblighi finanziari e, in particolare, disporre delle riserve necessarie;
+- e. disporre di un ufficio di revisione esterno abilitato;
+- f. esercitare l’assicurazione sociale malattie secondo il principio della mutualità e garantire la parità di trattamento degli assicurati; destinano a soli scopi d’assicurazione sociale malattie i fondi provenienti da quest’ultima;
+- g. offrire l’assicurazione sociale malattie anche alle persone tenute ad assicurarsi che risiedono in uno Stato membro dell’Unione europea, in Islanda o in Norvegia; in casi particolari, l’autorità di vigilanza può esentare, su richiesta, taluni assicuratori da questo obbligo;
+- h. esercitare l’assicurazione facoltativa d’indennità giornaliera conformemente alla LAMal[^9];
+- i. accettare, nei limiti del corrispettivo raggio d’attività territoriale, ogni persona tenuta ad assicurarsi o avente diritto a stipulare un’assicurazione facoltativa d’indennità giornaliera;
+- j. essere in grado di adempiere tutti gli altri requisiti della presente legge e della LAMal.
 
-2
+###### Art. 6 Delega di compiti
 
-a.
+<sup>1</sup> Gli assicuratori possono delegare compiti a un’altra impresa del gruppo assicurativo, a una federazione di assicuratori o a terzi.
 
-rivestire la forma giuridica della società anonima, della società cooperativa,
-dell’associazione o della fondazione;
+<sup>2</sup>
 
-b.
+Non possono essere delegati:
 
-avere sede in Svizzera;
+- a. la direzione generale e il controllo da parte del consiglio di amministrazione;
+- b. i rimanenti compiti dirigenziali fondamentali, ivi compresa l’emanazione di decisioni ai sensi dell’articolo 49 della legge federale del 6 ottobre 2000[^10] sulla parte generale del diritto delle assicurazioni sociali (LPGA).
 
-c.
+<sup>3</sup> Gli assicuratori devono garantire che la vigilanza sui compiti delegati possa essere esercitata senza restrizioni.
 
-disporre di un’organizzazione e di una gestione garanti dell’osservanza delle
-prescrizioni legali;
+###### Art. 7 Domanda di autorizzazione
 
-d.
+<sup>1</sup> La domanda di autorizzazione deve essere presentata all’autorità di vigilanza.
 
-disporre di un capitale di partenza sufficiente, essere sempre in grado di soddisfare gli obblighi finanziari e, in particolare, disporre delle riserve necessarie;
+<sup>2</sup>
 
-e.
+La domanda deve essere corredata del piano d’esercizio. Quest’ultimo deve contenere le indicazioni e i documenti seguenti:
 
-disporre di un ufficio di revisione esterno abilitato;
+- a. gli statuti dell’assicuratore, l’atto costitutivo e un estratto del registro di commercio (iscrizione);
+- b. l’organizzazione dell’assicuratore, se del caso anche del gruppo assicurativo a cui esso appartiene;
+- c. i nominativi e i curriculum vitae dei membri degli organi d’amministrazione e di direzione;
+- d. la denominazione dell’ufficio di revisione esterno e il nominativo del capo revisore;
+- e. indicazioni sulle persone che detengono, direttamente o indirettamente, almeno il 10 per cento del capitale o dei voti o che in altro modo possono influenzare notevolmente l’attività dell’assicuratore;
+- f. indicazioni sulla dotazione finanziaria dell’assicurazione obbligatoria delle cure medico-sanitarie e dell’assicurazione facoltativa d’indennità giornaliera secondo la LAMal[^11];
+- g. il bilancio d’apertura della cassa malati;
+- h. i bilanci di previsione e i conti economici di previsione della cassa malati per i primi tre esercizi;
+- i. se del caso, il piano di riassicurazione e i contratti di riassicurazione;
+- j. indicazioni sul rilevamento, la limitazione e il controllo dei rischi;
+- k. indicazioni circa il raggio d’attività territoriale dell’assicuratore;
+- l. se del caso, i contratti e altri accordi mediante i quali si intende delegare a terzi compiti essenziali dell’assicuratore;
+- m. le tariffe dei premi dell’assicurazione obbligatoria delle cure medico-sanitarie e dell’assicurazione facoltativa d’indennità giornaliera;
+- n. le disposizioni sulle forme particolari dell’assicurazione obbligatoria delle cure medico-sanitarie (art. 62 LAMal) e sull’assicurazione facoltativa d’indennità giornaliera (art. 67–77 LAMal), nonché le disposizioni generali di assicurazione;
+- o. se la cassa malati prevede di esercitare assicurazioni complementari e altri rami d’assicurazione, la comunicazione inerente all’avvenuta presentazione della domanda all’Autorità federale di vigilanza sui mercati finanziari (FINMA);
+- p. se l’assicuratore prevede di esercitare l’assicurazione malattia nel Principato del Liechtenstein, la comunicazione inerente all’avvenuta presentazione della relativa domanda in tale Paese.
 
-f.
+<sup>3</sup> L’autorità di vigilanza può chiedere ulteriori indicazioni e documenti, se necessari per decidere in merito alla domanda d’autorizzazione.
 
-esercitare l’assicurazione sociale malattie secondo il principio della mutualità e garantire la parità di trattamento degli assicurati; destinano a soli scopi
-d’assicurazione sociale malattie i fondi provenienti da quest’ultima;
+###### Art. 8 Modifiche del piano d’esercizio
 
-RS 221.229.1
-RS 832.20
-RS 961.01
+<sup>1</sup> Le modifiche che riguardano gli elementi del piano d’esercizio di cui all’articolo 7 capoverso 2 lettere a, i e k–n necessitano dell’autorizzazione dell’autorità di vigilanza.
 
-L sulla vigilanza sull’assicurazione malattie
+<sup>2</sup> Le modifiche che riguardano gli elementi del piano d’esercizio di cui all’articolo 7 capoverso 2 lettere b–f, j, o e p devono essere previamente comunicate all’autorità di vigilanza. Sono considerate autorizzate se l’autorità di vigilanza non avvia una verifica entro otto settimane dalla comunicazione.
 
-832.12
+###### Art. 9 Modifica della struttura giuridica, trasferimento di patrimonio<br>e trasferimento dell’effettivo degli assicurati
 
-g.
+<sup>1</sup> L’assicuratore che intende modificare la propria struttura giuridica o effettuare un trasferimento di patrimonio secondo la legge del 3 ottobre 2003[^12] sulla fusione deve comunicarlo all’autorità di vigilanza.
 
-offrire l’assicurazione sociale malattie anche alle persone tenute ad assicurarsi che risiedono in uno Stato membro dell’Unione europea, in Islanda o
-in Norvegia; in casi particolari, l’autorità di vigilanza può esentare, su
-richiesta, taluni assicuratori da questo obbligo;
+<sup>2</sup> Entro otto settimane dalla comunicazione, l’autorità di vigilanza può proibire o subordinare a condizioni una modifica che può pregiudicare, per il suo genere e la sua entità, l’assicuratore o gli interessi degli assicurati.
 
-h.
+<sup>3</sup> Se è basato su un accordo contrattuale, il trasferimento totale o parziale dell’effettivo degli assicurati a un altro assicuratore richiede l’autorizzazione dell’autorità di vigilanza. Quest’ultima autorizza il trasferimento se gli interessi degli assicurati sono tutelati nel loro insieme.
 
-esercitare l’assicurazione facoltativa d’indennità giornaliera conformemente
-alla LAMal9;
+###### Art. 10 Partecipazioni
 
-i.
+<sup>1</sup> L’assicuratore che intende partecipare a un’altra impresa deve comunicarlo all’autorità di vigilanza se la partecipazione raggiunge o supera il 10, 20, 33 o 50 per cento del capitale o dei diritti di voto dell’altra impresa.
 
-accettare, nei limiti del corrispettivo raggio d’attività territoriale, ogni persona tenuta ad assicurarsi o avente diritto a stipulare un’assicurazione facoltativa d’indennità giornaliera;
+<sup>2</sup> Chiunque intende partecipare direttamente o indirettamente a un assicuratore deve comunicarlo all’autorità di vigilanza se la partecipazione raggiunge o supera il 10, 20, 33 o 50 per cento del capitale o dei diritti di voto dell’assicuratore.
 
-j.
+<sup>3</sup> Chiunque intende ridurre la propria partecipazione a un assicuratore sotto le soglie del 10, 20, 33 o 50 per cento del capitale o dei diritti di voto oppure intende modificare la partecipazione in modo tale che l’assicuratore cessi di essere sua filiale, deve comunicarlo all’autorità di vigilanza.
 
-essere in grado di adempiere tutti gli altri requisiti della presente legge e della LAMal.
+<sup>4</sup> L’autorità di vigilanza può proibire o subordinare a condizioni una partecipazione che può pregiudicare, per il suo genere e la sua entità, l’assicuratore o gli interessi degli assicurati.
 
-Art. 6
+###### Art. 11 Riserva di altre leggi
 
-Delega di compiti
+Sono fatte salve le disposizioni della legge del 6 ottobre 1995[^13] sui cartelli concernenti la valutazione delle concentrazioni di imprese e le disposizioni della legge del 3 ottobre 2003[^14] sulla fusione.
 
-1 Gli assicuratori possono delegare compiti a un’altra impresa del gruppo assicura-
+# Capitolo 3: Esercizio dell’attività assicurativa
 
-tivo, a una federazione di assicuratori o a terzi.
-2 Non possono essere delegati:
+## Sezione 1: Finanziamento
 
-a.
+###### Art. 12 Procedura di finanziamento
 
-la direzione generale e il controllo da parte del consiglio di amministrazione;
+Gli assicuratori finanziano l’assicurazione sociale malattie secondo il sistema di copertura dei bisogni.
 
-b.
+###### Art. 13 Accantonamenti tecnici
 
-i rimanenti compiti dirigenziali fondamentali, ivi compresa l’emanazione di
-decisioni ai sensi dell’articolo 49 della legge federale del 6 ottobre 200010
-sulla parte generale del diritto delle assicurazioni sociali (LPGA).
+<sup>1</sup> Gli assicuratori devono costituire accantonamenti tecnici adeguati.
 
-3 Gli assicuratori devono garantire che la vigilanza sui compiti delegati possa essere
-esercitata senza restrizioni.
+<sup>2</sup> Gli accantonamenti tecnici comprendono gli accantonamenti destinati a coprire i costi di cure già effettuate ma non ancora fatturate, gli accantonamenti per i casi di assicurazione non ancora fatturati nell’assicurazione facoltativa d’indennità giornaliera e, se i premi sono graduati secondo l’età di entrata, gli accantonamenti di senescenza dell’assicurazione facoltativa d’indennità giornaliera.
 
-Art. 7
+###### Art. 14 Riserve
 
-Domanda di autorizzazione
+<sup>1</sup> Per garantire la solvibilità nell’ambito dell’assicurazione sociale malattie, gli assicuratori devono costituire riserve sufficienti.
 
-1 La domanda di autorizzazione deve essere presentata all’autorità di vigilanza.
-2 La domanda deve essere corredata del piano d’esercizio. Quest’ultimo deve conte-
+<sup>2</sup> Il Consiglio federale appronta un modello che permetta di calcolare l’ammontare minimo delle riserve e di determinare la solvibilità. Quest’ultimo si basa sui rischi attuariali assunti dall’assicuratore nonché sui rischi di mercato e di credito cui è esposto nell’intero raggio d’attività.
 
-nere le indicazioni e i documenti seguenti:
+###### Art. 15 Patrimonio vincolato dell’assicurazione sociale malattie
 
-9
-10
+<sup>1</sup> Gli assicuratori devono costituire un patrimonio vincolato dell’assicurazione sociale malattie destinato a garantire le pretese derivanti dai rapporti d’assicurazione e dai contratti di riassicurazione. Ogni anno devono fornirne la prova all’autorità di vigilanza; quest’ultima può esigere la prova in ogni momento.
 
-a.
+<sup>2</sup> L’importo legale del patrimonio vincolato dell’assicurazione sociale malattie corrisponde agli accantonamenti tecnici.
 
-gli statuti dell’assicuratore, l’atto costitutivo e un estratto del registro di
-commercio (iscrizione);
+<sup>3</sup> Gli elementi del patrimonio vincolato dell’assicurazione sociale malattie devono essere designati in quanto tali. Possono essere utilizzati soltanto per sopperire alle pretese che tale patrimonio deve garantire.
 
-b.
+###### Art. 16 Approvazione delle tariffe dei premi
 
-l’organizzazione dell’assicuratore, se del caso anche del gruppo assicurativo
-a cui esso appartiene;
+<sup>1</sup> Le tariffe dei premi per l’assicurazione obbligatoria delle cure medico-sanitarie e l’assicurazione facoltativa d’indennità giornaliera individuale necessitano dell’approvazione dell’autorità di vigilanza. Non possono essere rese pubbliche né applicate prima della loro approvazione.
 
-c.
+<sup>2</sup> L’autorità di vigilanza verifica se le tariffe dei premi presentate garantiscono la solvibilità dell’assicuratore e gli interessi degli assicurati ai sensi della LAMal[^15].
 
-i nominativi e i curriculum vitae dei membri degli organi d’amministrazione
-e di direzione;
+<sup>3</sup> I premi dell’assicuratore coprono i costi specifici dei Cantoni. Determinante è il luogo di domicilio dell’assicurato. L’assicuratore tiene conto in particolare della compensazione dei rischi, delle variazioni degli accantonamenti nonché dell’effettivo degli assicurati nel Cantone interessato e delle variazioni correnti di tale effettivo.
 
-d.
+<sup>4</sup>
 
-la denominazione dell’ufficio di revisione esterno e il nominativo del capo
-revisore;
+L’autorità di vigilanza nega l’approvazione delle tariffe se i premi:
 
-e.
+- a. non rispettano le prescrizioni legali;
+- b. non coprono i costi ai sensi del capoverso 3;
+- c. superano in modo inadeguato i costi ai sensi del capoverso 3;
+- d. comportano la costituzione di riserve eccessive.
 
-indicazioni sulle persone che detengono, direttamente o indirettamente,
-almeno il 10 per cento del capitale o dei voti o che in altro modo possono
-influenzare notevolmente l’attività dell’assicuratore;
-RS 832.10
-RS 830.1
+<sup>5</sup> Se non approva le tariffe dei premi, l’autorità di vigilanza ordina i provvedimenti da prendere.
 
-3
+<sup>6</sup> Prima dell’approvazione delle tariffe dei premi, i Cantoni possono esporre agli assicuratori e all’autorità di vigilanza il loro parere in merito ai costi stimati per il loro territorio; la procedura di approvazione non deve esserne ritardata. I Cantoni possono esigere dagli assicuratori e dall’autorità di vigilanza le informazioni necessarie a tal fine. Tali informazioni non possono essere rese pubbliche né comunicate a terzi.
 
-832.12
+<sup>7</sup> Se le tariffe dei premi sono approvate per un periodo inferiore a un anno, l’autorità di vigilanza esige dall’assicuratore che renda pubblica, unitamente alle tariffe, la durata di validità dell’approvazione.
 
-Assicurazione contro le malattie e gli infortuni
+###### Art. 17 Compensazione dei premi incassati in eccesso
 
-f.
+<sup>1</sup> Se in un anno determinato i premi incassati da un assicuratore in un Cantone sono nettamente superiori ai costi cumulati di tale Cantone, l’anno successivo l’assicuratore può operare una compensazione dei premi. L’importo della compensazione deve essere esplicitamente indicato e motivato dall’assicuratore nella domanda di approvazione. La domanda va presentata all’autorità di vigilanza entro la fine del mese di giugno dell’anno successivo.
 
-indicazioni sulla dotazione finanziaria dell’assicurazione obbligatoria delle
-cure medico-sanitarie e dell’assicurazione facoltativa d’indennità giornaliera
-secondo la LAMal11;
+<sup>2</sup> La compensazione dei premi deve di norma ristabilire l’equilibrio tra i premi e i costi.
 
-g.
+<sup>3</sup> Per valutare l’adeguatezza della compensazione dei premi, l’autorità di vigilanza si basa sul rapporto tra i costi e i premi dell’assicuratore. Essa prende in considerazione la compensazione dei rischi, le variazioni degli accantonamenti, nonché l’entità e le variazioni correnti dell’effettivo degli assicurati nel Cantone interessato. Prende inoltre in considerazione l’insieme della situazione economica dell’assicuratore.
 
-il bilancio d’apertura della cassa malati;
+<sup>4</sup> Il Consiglio federale emana le necessarie disposizioni d’esecuzione relative alla compensazione dei premi. A tal fine sente gli assicuratori.
 
-h.
+###### Art. 18 Modalità della restituzione
 
-i bilanci di previsione e i conti economici di previsione della cassa malati per
-i primi tre esercizi;
+La restituzione avviene sotto forma di rimborso concesso dall’assicuratore alle persone assicurate presso di lui il 31 dicembre dell’anno per il quale i premi sono rimborsati. Il rimborso deve avvenire nell’anno civile in cui è stata presentata la domanda.
 
-i.
+###### Art. 19 Costi amministrativi
 
-se del caso, il piano di riassicurazione e i contratti di riassicurazione;
+<sup>1</sup> Gli assicuratori devono contenere i costi amministrativi dell’assicurazione sociale malattie entro i limiti propri ad una gestione economica. Sono considerati costi amministrativi segnatamente i costi dell’attività degli intermediari e quelli della pubblicità.
 
-j.
+<sup>2</sup> L’assicuratore indica separatamente nel conto annuale i costi per la pubblicità e le provvigioni degli intermediari.
 
-indicazioni sul rilevamento, la limitazione e il controllo dei rischi;
+<sup>3</sup> Gli assicuratori possono concludere un accordo che disciplini la pubblicità telefonica, la rinuncia alle prestazioni dei call center e la fissazione di limiti all’indennizzo dell’attività degli intermediari.
 
-k.
+## Sezione 2: Gestione aziendale e revisione
 
-indicazioni circa il raggio d’attività territoriale dell’assicuratore;
+###### Art. 20 Garanzia di un’attività irreprensibile
 
-l.
+<sup>1</sup> I membri degli organi d’amministrazione e di direzione di un assicuratore o dell’istituzione comune devono godere di buona reputazione e offrire la garanzia di un’attività irreprensibile.
 
-se del caso, i contratti e altri accordi mediante i quali si intende delegare a
-terzi compiti essenziali dell’assicuratore;
+<sup>2</sup> Il Consiglio federale stabilisce le qualifiche professionali che tali persone devono avere.
 
-m. le tariffe dei premi dell’assicurazione obbligatoria delle cure medico-sanitarie e dell’assicurazione facoltativa d’indennità giornaliera;
-n.
+<sup>3</sup> Chi presiede l’organo d’amministrazione non può essere allo stesso tempo presidente dell’organo di direzione.
 
-le disposizioni sulle forme particolari dell’assicurazione obbligatoria delle
-cure medico-sanitarie (art. 62 LAMal) e sull’assicurazione facoltativa d’indennità giornaliera (art. 67–77 LAMal), nonché le disposizioni generali di
-assicurazione;
+<sup>4</sup> Il Consiglio federale emana disposizioni sulla dichiarazione delle relazioni d’interesse e sulla prevenzione dei conflitti d’interessi.
 
-o.
+###### Art. 21 Pubblicazione del sistema retributivo e delle retribuzioni degli organi dirigenti
 
-se la cassa malati prevede di esercitare assicurazioni complementari e altri
-rami d’assicurazione, la comunicazione inerente all’avvenuta presentazione
-della domanda all’Autorità federale di vigilanza sui mercati finanziari
-(FINMA);
+<sup>1</sup> Gli assicuratori espongono nella relazione sulla gestione il loro sistema retributivo.
 
-p.
+<sup>2</sup>
 
-se l’assicuratore prevede di esercitare l’assicurazione malattia nel Principato
-del Liechtenstein, la comunicazione inerente all’avvenuta presentazione della relativa domanda in tale Paese.
+Pubblicano nella relazione sulla gestione:
 
-3 L’autorità di vigilanza può chiedere ulteriori indicazioni e documenti, se necessari
+- a. per l’organo d’amministrazione: l’importo totale delle retribuzioni corrisposte ai membri e l’importo massimo percepito da un singolo membro, senza menzionarne il nominativo;
+- b. per l’organo di direzione: l’importo totale delle retribuzioni corrisposte ai membri e l’importo massimo percepito da un singolo membro, senza menzionarne il nominativo.
 
-per decidere in merito alla domanda d’autorizzazione.
-Art. 8
+<sup>3</sup> Gli assicuratori specificano nella relazione sulla gestione i motivi per cui le retribuzioni sono state modificate rispetto all’esercizio precedente.
 
-Modifiche del piano d’esercizio
+<sup>4</sup>
 
-1 Le modifiche che riguardano gli elementi del piano d’esercizio di cui all’articolo 7
+Sono considerate retribuzioni in particolare:
 
-capoverso 2 lettere a, i e k–n necessitano dell’autorizzazione dell’autorità di vigilanza.
-2 Le modifiche che riguardano gli elementi del piano d’esercizio di cui all’articolo 7
+- a. gli onorari, i salari, i bonus e gli accrediti;
+- b. le indennità di assunzione e di partenza;
+- c. tutte le prestazioni che retribuiscono lavori supplementari.
 
-capoverso 2 lettere b–f, j, o e p devono essere previamente comunicate all’autorità di
-vigilanza. Sono considerate autorizzate se l’autorità di vigilanza non avvia una
-verifica entro otto settimane dalla comunicazione.
+###### Art. 22 Gestione dei rischi
 
-11
+<sup>1</sup> Gli assicuratori devono essere organizzati in modo tale da essere in grado in particolare di individuare, limitare e controllare tutti i rischi essenziali.
 
-4
+<sup>2</sup> Il Consiglio federale emana prescrizioni sull’obiettivo, sul contenuto e sulla documentazione della gestione dei rischi nonché sul controllo dei rischi da parte degli assicuratori.
 
-RS 832.10
+###### Art. 23 Controllo interno
 
-L sulla vigilanza sull’assicurazione malattie
+<sup>1</sup> Gli assicuratori istituiscono un efficace sistema di controllo interno dell’attività, adeguato alle dimensioni e alla complessità dell’impresa. Nominano un ufficio di revisione interno indipendente dalla direzione.
 
-Art. 9
+<sup>2</sup> L’ufficio di revisione interno allestisce, almeno una volta all’anno, un rapporto sulla sua attività e lo presenta all’ufficio di revisione esterno.
 
-832.12
+###### Art. 24 Resoconti
 
-Modifica della struttura giuridica, trasferimento di patrimonio
-e trasferimento dell’effettivo degli assicurati
+<sup>1</sup> Gli assicuratori allestiscono, per il 31 dicembre di ogni anno, una relazione sulla gestione che si compone del conto annuale, del rapporto annuale e, se il Codice delle obbligazioni (CO)[^16] lo prescrive, del conto di gruppo.
 
-1 L’assicuratore che intende modificare la propria struttura giuridica o effettuare un
+<sup>2</sup> Gli assicuratori presentano all’autorità di vigilanza la relazione sulla gestione sull’esercizio trascorso entro il 30 aprile. La decisione sull’approvazione dei conti da parte dell’organo competente dell’assicuratore può essere trasmessa al più tardi entro il 30 giugno.
 
-trasferimento di patrimonio secondo la legge del 3 ottobre 200312 sulla fusione deve
-comunicarlo all’autorità di vigilanza.
-2 Entro otto settimane dalla comunicazione, l’autorità di vigilanza può proibire o
+<sup>3</sup> L’autorità di vigilanza può ordinare che le relazioni siano presentate a scadenze inferiori a un anno.
 
-subordinare a condizioni una modifica che può pregiudicare, per il suo genere e la
-sua entità, l’assicuratore o gli interessi degli assicurati.
-3 Se è basato su un accordo contrattuale, il trasferimento totale o parziale dell’ef-
+<sup>4</sup> Il Consiglio federale stabilisce le prescrizioni in materia di presentazione dei conti. Definisce i requisiti che le relazioni da presentare all’autorità di vigilanza conformemente ai capoversi 1–3 devono soddisfare e può prevedere requisiti particolari per la relazione sulla gestione. Può delegare tali competenze all’autorità di vigilanza.
 
-fettivo degli assicurati a un altro assicuratore richiede l’autorizzazione dell’autorità
-di vigilanza. Quest’ultima autorizza il trasferimento se gli interessi degli assicurati
-sono tutelati nel loro insieme.
-Art. 10
+###### Art. 25 Ufficio di revisione esterno
 
-Partecipazioni
+<sup>1</sup>
 
-1 L’assicuratore che intende partecipare a un’altra impresa deve comunicarlo al-
+Gli assicuratori designano un ufficio di revisione esterno abilitato che:
 
-l’autorità di vigilanza se la partecipazione raggiunge o supera il 10, 20, 33 o 50 per
-cento del capitale o dei diritti di voto dell’altra impresa.
-2 Chiunque intende partecipare direttamente o indirettamente a un assicuratore deve
+- a. verifichi mediante revisione ordinaria il conto annuale e, se del caso, il conto di gruppo (art. 727 segg. CO[^17]);
+- b. verifichi la regolarità della gestione.
 
-comunicarlo all’autorità di vigilanza se la partecipazione raggiunge o supera il 10,
-20, 33 o 50 per cento del capitale o dei diritti di voto dell’assicuratore.
-3 Chiunque intende ridurre la propria partecipazione a un assicuratore sotto le soglie
+<sup>2</sup> Possono fungere da ufficio di revisione le imprese di revisione abilitate quali periti revisori secondo la legge del 16 dicembre 2005[^18] sui revisori.
 
-del 10, 20, 33 o 50 per cento del capitale o dei diritti di voto oppure intende modificare la partecipazione in modo tale che l’assicuratore cessi di essere sua filiale, deve
-comunicarlo all’autorità di vigilanza.
-4 L’autorità di vigilanza può proibire o subordinare a condizioni una partecipazione
+<sup>3</sup> Possono esercitare la funzione di capo revisore le persone fisiche abilitate quali periti revisori secondo la legge sui revisori.
 
-che può pregiudicare, per il suo genere e la sua entità, l’assicuratore o gli interessi
-degli assicurati.
-Art. 11
+###### Art. 26 Compiti dell’ufficio di revisione esterno
 
-Riserva di altre leggi
+<sup>1</sup>
 
-Sono fatte salve le disposizioni della legge del 6 ottobre 199513 sui cartelli concernenti la valutazione delle concentrazioni di imprese e le disposizioni della legge del
-3 ottobre 200314 sulla fusione.
+L’ufficio di revisione esterno:
 
-12
-13
-14
+- a. verifica se il conto annuale è allestito, sotto il profilo formale e contenutistico, conformemente alle prescrizioni legali, agli statuti e ai regolamenti;
+- b. verifica, attenendosi alle istruzioni dell’autorità di vigilanza, che le disposizioni della presente legge, della LAMal[^19] e delle relative ordinanze di esecuzione siano rispettate.
 
-RS 221.301
-RS 251
-RS 221.301
+<sup>2</sup> L’autorità di vigilanza può affidare mandati supplementari all’ufficio di revisione esterno e ordinare verifiche particolari. Qualora sussista un indizio di irregolarità o di atti illegali, le spese sono a carico dell’assicuratore sottoposto a verifica.
 
-5
+<sup>3</sup> L’ufficio di revisione esterno espone i risultati della sua verifica e le sue constatazioni in una relazione ai sensi dell’articolo 728*b* CO[^20]. Presenta detta relazione all’autorità di vigilanza entro il 30 aprile dell’anno seguente.
 
-832.12
+###### Art. 27 Obbligo di notifica dell’ufficio di revisione esterno
 
-Assicurazione contro le malattie e gli infortuni
+L’ufficio di revisione esterno notifica senza indugio all’autorità di vigilanza le seguenti constatazioni:
 
-Capitolo 3: Esercizio dell’attività assicurativa
-Sezione 1: Finanziamento
-Art. 12
+- a. reati;
+- b. gravi irregolarità;
+- c. violazioni dei principi di un’attività irreprensibile;
+- d. fatti che possono compromettere in altro modo la solvibilità dell’assicuratore o gli interessi degli assicurati.
 
-Procedura di finanziamento
+# Capitolo 4: Riassicurazione
 
-Gli assicuratori finanziano l’assicurazione sociale malattie secondo il sistema di
-copertura dei bisogni.
-Art. 13
+###### Art. 28 Autorizzazione
 
-Accantonamenti tecnici
+<sup>1</sup> L’autorità di vigilanza rilascia l’autorizzazione a esercitare la riassicurazione dei rischi assicurativi dell’assicurazione sociale malattie se il riassicuratore adempie le esigenze della presente legge e garantisce gli interessi degli assicurati.
 
-1 Gli assicuratori devono costituire accantonamenti tecnici adeguati.
-2 Gli accantonamenti tecnici comprendono gli accantonamenti destinati a coprire i
-costi di cure già effettuate ma non ancora fatturate, gli accantonamenti per i casi di
-assicurazione non ancora fatturati nell’assicurazione facoltativa d’indennità giornaliera e, se i premi sono graduati secondo l’età di entrata, gli accantonamenti di
-senescenza dell’assicurazione facoltativa d’indennità giornaliera.
+<sup>2</sup> Pubblica un elenco dei riassicuratori autorizzati.
 
-Art. 14
+###### Art. 29 Condizioni di autorizzazione
 
-Riserve
+<sup>1</sup>
 
-1 Per garantire la solvibilità nell’ambito dell’assicurazione sociale malattie, gli as-
+Possono operare in qualità di riassicuratori:
 
-sicuratori devono costituire riserve sufficienti.
-2 Il Consiglio federale appronta un modello che permetta di calcolare l’ammontare
+- a. gli assicuratori di cui all’articolo 2 con almeno un numero d’assicurati pari a quello minimo stabilito dal Consiglio federale;
+- b. gli assicuratori privati autorizzati ad esercitare la riassicurazione conformemente alla LSA[^21] (riassicuratori privati).
 
-minimo delle riserve e di determinare la solvibilità. Quest’ultimo si basa sui rischi
-attuariali assunti dall’assicuratore nonché sui rischi di mercato e di credito cui è
-esposto nell’intero raggio d’attività.
-Art. 15
+<sup>2</sup>
 
-Patrimonio vincolato dell’assicurazione sociale malattie
+I riassicuratori devono:
 
-1 Gli assicuratori devono costituire un patrimonio vincolato dell’assicurazione socia-
+- a. rivestire la forma giuridica della società anonima, della società cooperativa, dell’associazione o della fondazione;
+- b. avere sede in Svizzera;
+- c. disporre di un’organizzazione e di una gestione garanti dell’osservanza delle prescrizioni legali;
+- d. essere sempre in grado di soddisfare gli obblighi finanziari e in particolare, in qualità di cassa malati, disporre di sufficienti riserve o, in qualità di riassicuratore privato, di adempiere le esigenze finanziarie secondo la LSA;
+- e. disporre di un ufficio di revisione esterno abilitato.
 
-le malattie destinato a garantire le pretese derivanti dai rapporti d’assicurazione e dai
-contratti di riassicurazione. Ogni anno devono fornirne la prova all’autorità di vigilanza; quest’ultima può esigere la prova in ogni momento.
-2 L’importo legale del patrimonio vincolato dell’assicurazione sociale malattie corri-
+###### Art. 30 Domanda di autorizzazione
 
-sponde agli accantonamenti tecnici.
-3 Gli elementi del patrimonio vincolato dell’assicurazione sociale malattie devono
+<sup>1</sup> La domanda di autorizzazione deve essere presentata all’autorità di vigilanza.
 
-essere designati in quanto tali. Possono essere utilizzati soltanto per sopperire alle
-pretese che tale patrimonio deve garantire.
-Art. 16
+<sup>2</sup>
 
-Approvazione delle tariffe dei premi
+La domanda dev’essere corredata di un piano d’esercizio. Quest’ultimo deve contenere le indicazioni e i documenti seguenti:
 
-1 Le tariffe dei premi per l’assicurazione obbligatoria delle cure medico-sanitarie e
+- a. il piano di retrocessione per l’assicurazione sociale malattie, qualora il riassicuratore intenda riassicurare i rischi presso un’altra società;
+- b. i conti economici e gli accantonamenti pianificati per esercitare la riassicurazione dell’assicurazione sociale malattie nei tre esercizi successivi.
 
-l’assicurazione facoltativa d’indennità giornaliera individuale necessitano dell’approvazione dell’autorità di vigilanza. Non possono essere rese pubbliche né applicate prima della loro approvazione.
+<sup>3</sup>
 
-6
+Il piano d’esercizio di un riassicuratore privato deve inoltre contenere le indicazioni e i documenti seguenti:
 
-L sulla vigilanza sull’assicurazione malattie
+- a. l’organizzazione del riassicuratore privato e, se del caso, del gruppo assicurativo a cui appartiene;
+- b. i nominativi e i curriculum vitae dei membri degli organi d’amministrazione e di direzione;
+- c. indicazioni sulle persone che detengono, direttamente o indirettamente, almeno il 10 per cento del capitale o dei diritti di voto dell’impresa di riassicurazione o che in altro modo possono influenzarne notevolmente la gestione;
+- d. indicazioni relative alla dotazione finanziaria del riassicuratore e un attestato della FINMA secondo cui il riassicuratore adempie le esigenze finanziarie cui la LSA[^22] subordina l’esercizio della riassicurazione nell’ambito dell’assicurazione sociale malattie;
+- e. la denominazione dell’ufficio di revisione esterno e il nominativo del capo revisore.
 
-832.12
+<sup>4</sup> L’autorità di vigilanza può chiedere ulteriori indicazioni e documenti se necessari per decidere in merito alla domanda d’autorizzazione.
 
-2 L’autorità di vigilanza verifica se le tariffe dei premi presentate garantiscono la
-
-solvibilità dell’assicuratore e gli interessi degli assicurati ai sensi della LAMal15.
-3 I premi dell’assicuratore coprono i costi specifici dei Cantoni. Determinante è il
-
-luogo di domicilio dell’assicurato. L’assicuratore tiene conto in particolare della
-compensazione dei rischi, delle variazioni degli accantonamenti nonché dell’effettivo degli assicurati nel Cantone interessato e delle variazioni correnti di tale
-effettivo.
-4 L’autorità di vigilanza nega l’approvazione delle tariffe se i premi:
-
-a.
-
-non rispettano le prescrizioni legali;
-
-b.
-
-non coprono i costi ai sensi del capoverso 3;
-
-c.
-
-superano in modo inadeguato i costi ai sensi del capoverso 3;
-
-d.
-
-comportano la costituzione di riserve eccessive.
-
-5 Se non approva le tariffe dei premi, l’autorità di vigilanza ordina i provvedimenti
-
-da prendere.
-6 Prima dell’approvazione delle tariffe dei premi, i Cantoni possono esporre agli
-
-assicuratori e all’autorità di vigilanza il loro parere in merito ai costi stimati per il
-loro territorio; la procedura di approvazione non deve esserne ritardata. I Cantoni
-possono esigere dagli assicuratori e dall’autorità di vigilanza le informazioni necessarie a tal fine. Tali informazioni non possono essere rese pubbliche né comunicate a
-terzi.
-7 Se le tariffe dei premi sono approvate per un periodo inferiore a un anno, l’autorità
-
-di vigilanza esige dall’assicuratore che renda pubblica, unitamente alle tariffe, la
-durata di validità dell’approvazione.
-Art. 17
-
-Compensazione dei premi incassati in eccesso
-
-1 Se in un anno determinato i premi incassati da un assicuratore in un Cantone sono
-
-nettamente superiori ai costi cumulati di tale Cantone, l’anno successivo l’assicuratore può operare una compensazione dei premi. L’importo della compensazione
-deve essere esplicitamente indicato e motivato dall’assicuratore nella domanda di
-approvazione. La domanda va presentata all’autorità di vigilanza entro la fine del
-mese di giugno dell’anno successivo.
-2 La compensazione dei premi deve di norma ristabilire l’equilibrio tra i premi e i
-
-costi.
-3 Per valutare l’adeguatezza della compensazione dei premi, l’autorità di vigilanza si
-
-basa sul rapporto tra i costi e i premi dell’assicuratore. Essa prende in considerazione la compensazione dei rischi, le variazioni degli accantonamenti, nonché l’entità e
-le variazioni correnti dell’effettivo degli assicurati nel Cantone interessato. Prende
-inoltre in considerazione l’insieme della situazione economica dell’assicuratore.
-4 Il Consiglio federale emana le necessarie disposizioni d’esecuzione relative alla
-
-compensazione dei premi. A tal fine sente gli assicuratori.
-15
-
-RS 832.10
-
-7
-
-832.12
-Art. 18
-
-Assicurazione contro le malattie e gli infortuni
-
-Modalità della restituzione
-
-La restituzione avviene sotto forma di rimborso concesso dall’assicuratore alle
-persone assicurate presso di lui il 31 dicembre dell’anno per il quale i premi sono
-rimborsati. Il rimborso deve avvenire nell’anno civile in cui è stata presentata la
-domanda.
-Art. 19
-
-Costi amministrativi
-
-1 Gli assicuratori devono contenere i costi amministrativi dell’assicurazione sociale
-
-malattie entro i limiti propri ad una gestione economica. Sono considerati costi
-amministrativi segnatamente i costi dell’attività degli intermediari e quelli della
-pubblicità.
-2 L’assicuratore indica separatamente nel conto annuale i costi per la pubblicità e le
-
-provvigioni degli intermediari.
-3 Gli assicuratori possono concludere un accordo che disciplini la pubblicità telefo-
-
-nica, la rinuncia alle prestazioni dei call center e la fissazione di limiti all’indennizzo
-dell’attività degli intermediari.
-
-Sezione 2: Gestione aziendale e revisione
-Art. 20
-
-Garanzia di un’attività irreprensibile
-
-1 I membri degli organi d’amministrazione e di direzione di un assicuratore o del-
-
-l’istituzione comune devono godere di buona reputazione e offrire la garanzia di
-un’attività irreprensibile.
-2 Il Consiglio federale stabilisce le qualifiche professionali che tali persone devono
-avere.
-3 Chi presiede l’organo d’amministrazione non può essere allo stesso tempo presi-
-
-dente dell’organo di direzione.
-4 Il Consiglio federale emana disposizioni sulla dichiarazione delle relazioni d’inte-
-
-resse e sulla prevenzione dei conflitti d’interessi.
-Art. 21
-
-Pubblicazione del sistema retributivo e delle retribuzioni degli organi
-dirigenti
-
-1 Gli assicuratori espongono nella relazione sulla gestione il loro sistema retributivo.
-2 Pubblicano nella relazione sulla gestione:
-
-8
-
-a.
-
-per l’organo d’amministrazione: l’importo totale delle retribuzioni corrisposte ai membri e l’importo massimo percepito da un singolo membro, senza
-menzionarne il nominativo;
-
-b.
-
-per l’organo di direzione: l’importo totale delle retribuzioni corrisposte ai
-membri e l’importo massimo percepito da un singolo membro, senza menzionarne il nominativo.
-
-L sulla vigilanza sull’assicurazione malattie
-
-832.12
-
-3 Gli assicuratori specificano nella relazione sulla gestione i motivi per cui le retri-
-
-buzioni sono state modificate rispetto all’esercizio precedente.
-4 Sono considerate retribuzioni in particolare:
-
-a.
-
-gli onorari, i salari, i bonus e gli accrediti;
-
-b.
-
-le indennità di assunzione e di partenza;
-
-c.
-
-tutte le prestazioni che retribuiscono lavori supplementari.
-
-Art. 22
-
-Gestione dei rischi
-
-1 Gli assicuratori devono essere organizzati in modo tale da essere in grado in parti-
-
-colare di individuare, limitare e controllare tutti i rischi essenziali.
-2 Il Consiglio federale emana prescrizioni sull’obiettivo, sul contenuto e sulla docu-
-
-mentazione della gestione dei rischi nonché sul controllo dei rischi da parte degli
-assicuratori.
-Art. 23
-
-Controllo interno
-
-1 Gli assicuratori istituiscono un efficace sistema di controllo interno dell’attività,
-
-adeguato alle dimensioni e alla complessità dell’impresa. Nominano un ufficio di
-revisione interno indipendente dalla direzione.
-2 L’ufficio di revisione interno allestisce, almeno una volta all’anno, un rapporto
-
-sulla sua attività e lo presenta all’ufficio di revisione esterno.
-Art. 24
-
-Resoconti
-
-1 Gli assicuratori allestiscono, per il 31 dicembre di ogni anno, una relazione sulla
-
-gestione che si compone del conto annuale, del rapporto annuale e, se il Codice delle
-obbligazioni (CO)16 lo prescrive, del conto di gruppo.
-2 Gli
-
-assicuratori presentano all’autorità di vigilanza la relazione sulla gestione
-sull’esercizio trascorso entro il 30 aprile. La decisione sull’approvazione dei conti da
-parte dell’organo competente dell’assicuratore può essere trasmessa al più tardi
-entro il 30 giugno.
-
-3 L’autorità di vigilanza può ordinare che le relazioni siano presentate a scadenze
-
-inferiori a un anno.
-4 Il Consiglio federale stabilisce le prescrizioni in materia di presentazione dei conti.
-
-Definisce i requisiti che le relazioni da presentare all’autorità di vigilanza conformemente ai capoversi 1–3 devono soddisfare e può prevedere requisiti particolari
-per la relazione sulla gestione. Può delegare tali competenze all’autorità di vigilanza.
-
-16
-
-RS 220
-
-9
-
-832.12
-
-Assicurazione contro le malattie e gli infortuni
-
-Art. 25
-
-Ufficio di revisione esterno
-
-1 Gli assicuratori designano un ufficio di revisione esterno abilitato che:
-
-a.
-
-verifichi mediante revisione ordinaria il conto annuale e, se del caso, il conto
-di gruppo (art. 727 segg. CO17);
-
-b.
-
-verifichi la regolarità della gestione.
-
-2 Possono fungere da ufficio di revisione le imprese di revisione abilitate quali periti
-
-revisori secondo la legge del 16 dicembre 200518 sui revisori.
-3 Possono esercitare la funzione di capo revisore le persone fisiche abilitate quali
-
-periti revisori secondo la legge sui revisori.
-Art. 26
-
-Compiti dell’ufficio di revisione esterno
-
-1 L’ufficio di revisione esterno:
-
-a.
-
-verifica se il conto annuale è allestito, sotto il profilo formale e contenutistico, conformemente alle prescrizioni legali, agli statuti e ai regolamenti;
-
-b.
-
-verifica, attenendosi alle istruzioni dell’autorità di vigilanza, che le disposizioni della presente legge, della LAMal19 e delle relative ordinanze di esecuzione siano rispettate.
-
-2 L’autorità di vigilanza può affidare mandati supplementari all’ufficio di revisione
-
-esterno e ordinare verifiche particolari. Qualora sussista un indizio di irregolarità o
-di atti illegali, le spese sono a carico dell’assicuratore sottoposto a verifica.
-3 L’ufficio di revisione esterno espone i risultati della sua verifica e le sue constata-
-
-zioni in una relazione ai sensi dell’articolo 728b CO20. Presenta detta relazione
-all’autorità di vigilanza entro il 30 aprile dell’anno seguente.
-Art. 27
-
-Obbligo di notifica dell’ufficio di revisione esterno
-
-L’ufficio di revisione esterno notifica senza indugio all’autorità di vigilanza le
-seguenti constatazioni:
-
-17
-18
-19
-20
-
-10
-
-a.
-
-reati;
-
-b.
-
-gravi irregolarità;
-
-c.
-
-violazioni dei principi di un’attività irreprensibile;
-
-d.
-
-fatti che possono compromettere in altro modo la solvibilità dell’assicuratore
-o gli interessi degli assicurati.
-
-RS 220
-RS 221.302
-RS 832.10
-RS 220
-
-L sulla vigilanza sull’assicurazione malattie
-
-832.12
-
-Capitolo 4: Riassicurazione
-Art. 28
-
-Autorizzazione
-
-1 L’autorità di vigilanza rilascia l’autorizzazione a esercitare la riassicurazione dei
-
-rischi assicurativi dell’assicurazione sociale malattie se il riassicuratore adempie le
-esigenze della presente legge e garantisce gli interessi degli assicurati.
-2 Pubblica un elenco dei riassicuratori autorizzati.
-
-Art. 29
-
-Condizioni di autorizzazione
-
-1 Possono operare in qualità di riassicuratori:
-
-a.
-
-gli assicuratori di cui all’articolo 2 con almeno un numero d’assicurati pari a
-quello minimo stabilito dal Consiglio federale;
-
-b.
-
-gli assicuratori privati autorizzati ad esercitare la riassicurazione conformemente alla LSA21 (riassicuratori privati).
-
-2 I riassicuratori devono:
-
-a.
-
-rivestire la forma giuridica della società anonima, della società cooperativa,
-dell’associazione o della fondazione;
-
-b.
-
-avere sede in Svizzera;
-
-c.
-
-disporre di un’organizzazione e di una gestione garanti dell’osservanza delle
-prescrizioni legali;
-
-d.
-
-essere sempre in grado di soddisfare gli obblighi finanziari e in particolare,
-in qualità di cassa malati, disporre di sufficienti riserve o, in qualità di riassicuratore privato, di adempiere le esigenze finanziarie secondo la LSA;
-
-e.
-
-disporre di un ufficio di revisione esterno abilitato.
-
-Art. 30
-
-Domanda di autorizzazione
-
-1 La domanda di autorizzazione deve essere presentata all’autorità di vigilanza.
-2 La
-
-domanda dev’essere corredata di un piano d’esercizio. Quest’ultimo deve
-contenere le indicazioni e i documenti seguenti:
-a.
-
-il piano di retrocessione per l’assicurazione sociale malattie, qualora il riassicuratore intenda riassicurare i rischi presso un’altra società;
-
-b.
-
-i conti economici e gli accantonamenti pianificati per esercitare la riassicurazione dell’assicurazione sociale malattie nei tre esercizi successivi.
-
-3 Il piano d’esercizio di un riassicuratore privato deve inoltre contenere le indica-
-
-zioni e i documenti seguenti:
-a.
-
-21
-
-l’organizzazione del riassicuratore privato e, se del caso, del gruppo assicurativo a cui appartiene;
-RS 961.01
-
-11
-
-832.12
-
-Assicurazione contro le malattie e gli infortuni
-
-b.
-
-i nominativi e i curriculum vitae dei membri degli organi d’amministrazione
-e di direzione;
-
-c.
-
-indicazioni sulle persone che detengono, direttamente o indirettamente,
-almeno il 10 per cento del capitale o dei diritti di voto dell’impresa di riassicurazione o che in altro modo possono influenzarne notevolmente la
-gestione;
-
-d.
-
-indicazioni relative alla dotazione finanziaria del riassicuratore e un attestato
-della FINMA secondo cui il riassicuratore adempie le esigenze finanziarie
-cui la LSA22 subordina l’esercizio della riassicurazione nell’ambito dell’assicurazione sociale malattie;
-
-e.
-
-la denominazione dell’ufficio di revisione esterno e il nominativo del capo
-revisore.
-
-4 L’autorità di vigilanza può chiedere ulteriori indicazioni e documenti se necessari
-
-per decidere in merito alla domanda d’autorizzazione.
-Art. 31
-
-Modifiche del piano d’esercizio
+###### Art. 31 Modifiche del piano d’esercizio
 
 Le modifiche che riguardano gli elementi del piano d’esercizio devono essere comunicate all’autorità di vigilanza.
-Art. 32
 
-Quota minima dei rischi assicurativi assunta dagli assicuratori
+###### Art. 32 Quota minima dei rischi assicurativi assunta dagli assicuratori
 
 Il Consiglio federale stabilisce la quota minima dei rischi assicurativi che gli assicuratori devono assumere a proprio carico.
-Art. 33
 
-Contratti di riassicurazione
+###### Art. 33 Contratti di riassicurazione
 
-1 I premi della riassicurazione devono corrispondere ai rischi assunti. Necessitano
+<sup>1</sup> I premi della riassicurazione devono corrispondere ai rischi assunti. Necessitano dell’approvazione dell’autorità di vigilanza.
 
-dell’approvazione dell’autorità di vigilanza.
-2I
+<sup>2</sup> I riassicuratori devono presentare annualmente all’autorità di vigilanza i conti economici di previsione per l’esercizio della riassicurazione nell’assicurazione sociale malattie e un conteggio per ogni contratto di riassicurazione.
 
-riassicuratori devono presentare annualmente all’autorità di vigilanza i conti
-economici di previsione per l’esercizio della riassicurazione nell’assicurazione sociale malattie e un conteggio per ogni contratto di riassicurazione.
+# Capitolo 5: Vigilanza
 
-Capitolo 5: Vigilanza
-Sezione 1: In generale
-Art. 34
+## Sezione 1: In generale
 
-Compiti, poteri e competenze dell’autorità di vigilanza
+###### Art. 34 Compiti, poteri e competenze dell’autorità di vigilanza
 
-1 L’autorità di vigilanza sorveglia l’esercizio dell’assicurazione sociale malattie. Ha
+<sup>1</sup>
 
-in particolare i compiti seguenti:
+L’autorità di vigilanza sorveglia l’esercizio dell’assicurazione sociale malattie. Ha in particolare i compiti seguenti:
 
-22
+- a. vigila sul rispetto delle disposizioni della presente legge e della LAMal[^23];
+- b. controlla che sia garantita un’attività irreprensibile;
+- c. vigila sul rispetto del piano d’esercizio;
+- d. vigila affinché gli assicuratori siano solvibili, costituiscano le riserve e gli accantonamenti nel rispetto delle prescrizioni, amministrino e investano gli elementi patrimoniali in modo corretto, e affinché tutti i redditi di capitale siano destinati all’assicurazione sociale malattie;
+- e. protegge gli assicurati contro gli abusi.
 
-12
+<sup>2</sup> Provvede affinché gli assicuratori soddisfino durevolmente le condizioni di autorizzazione previste dalla legge. Se le condizioni non sono più soddisfatte, l’autorità di vigilanza esige il ripristino della situazione legale.
 
-RS 961.01
+<sup>3</sup> L’autorità di vigilanza può impartire istruzioni agli assicuratori per l’applicazione uniforme del diritto federale ed effettuare ispezioni presso di essi. Le ispezioni possono essere effettuate senza preavviso. All’autorità di vigilanza deve essere accordato il libero accesso a tutte le informazioni che essa ritiene pertinenti nell’ambito dell’ispezione in corso.
 
-L sulla vigilanza sull’assicurazione malattie
+<sup>4</sup> Per verificare il rispetto della presente legge l’autorità di vigilanza può in ogni momento far capo a terzi. I costi possono essere addebitati all’impresa sottoposta a vigilanza se al momento del controllo sono constatate irregolarità o atti illeciti. Le persone incaricate sono esonerate dall’obbligo del segreto nei confronti dell’autorità di vigilanza.
 
-832.12
+<sup>5</sup> L’esercizio delle assicurazioni di cui all’articolo 2 capoverso 2 soggiace alla vigilanza della FINMA conformemente alla LSA[^24]. L’autorità di vigilanza e la FINMA coordinano le loro attività di vigilanza. Esse si informano reciprocamente non appena abbiano notizia di eventi importanti per l’altra autorità di vigilanza.
 
-a.
+###### Art. 35 Obbligo d’informare e di notificare
 
-vigila sul rispetto delle disposizioni della presente legge e della LAMal23;
+<sup>1</sup> Le imprese sottoposte a vigilanza sono tenute a fornire all’autorità di vigilanza, all’ufficio di revisione esterno o alle persone incaricate dall’autorità di vigilanza tutte le informazioni e i documenti giustificativi necessari all’esercizio della vigilanza sull’assicurazione sociale malattie.
 
-b.
+<sup>2</sup> Sono tenute a fornire annualmente indicazioni sui dati relativi alla loro attività nell’ambito dell’assicurazione sociale malattie. L’autorità di vigilanza può esigere queste indicazioni anche con maggiore frequenza.
 
-controlla che sia garantita un’attività irreprensibile;
+<sup>3</sup> Gli assicuratori devono inoltre notificare senza indugio all’autorità di vigilanza gli eventi di grande importanza ai fini della vigilanza.
 
-c.
+###### Art. 36 Scambio di informazioni e assistenza amministrativa
 
-vigila sul rispetto del piano d’esercizio;
+<sup>1</sup> In deroga all’articolo 33 LPGA[^25], l’autorità di vigilanza è autorizzata, nell’ambito dell’assicurazione sociale malattie, a trasmettere ad altre autorità di vigilanza svizzere e ai Cantoni le informazioni e i documenti non accessibili al pubblico di cui necessitano per adempiere i loro compiti.
 
-d.
+<sup>2</sup> Fatte salve le disposizioni di leggi speciali, le autorità amministrative e giudiziarie della Confederazione e dei Cantoni hanno l’obbligo di collaborare agli accertamenti dell’autorità di vigilanza e, su richiesta scritta e motivata, di comunicarle i dati necessari. All’autorità di vigilanza non possono essere addebitati costi per l’assistenza amministrativa.
 
-vigila affinché gli assicuratori siano solvibili, costituiscano le riserve e gli
-accantonamenti nel rispetto delle prescrizioni, amministrino e investano gli
-elementi patrimoniali in modo corretto, e affinché tutti i redditi di capitale
-siano destinati all’assicurazione sociale malattie;
+###### Art. 37 Pubblicazione delle decisioni
 
-e.
+In deroga all’articolo 33 LPGA[^26], l’autorità di vigilanza può rendere pubblici i provvedimenti da essa adottati e le sanzioni penali.
 
-protegge gli assicurati contro gli abusi.
+## Sezione 2: Provvedimenti di vigilanza
 
-2 Provvede affinché gli assicuratori soddisfino durevolmente le condizioni di auto-
+###### Art. 38 Provvedimenti conservativi
 
-rizzazione previste dalla legge. Se le condizioni non sono più soddisfatte, l’autorità
-di vigilanza esige il ripristino della situazione legale.
-3 L’autorità di vigilanza può impartire istruzioni agli assicuratori per l’applicazione
+<sup>1</sup> L’autorità di vigilanza adotta i provvedimenti conservativi che ritiene necessari per tutelare gli interessi degli assicurati se un assicuratore non rispetta le disposizioni della presente legge e della LAMal[^27], non si conforma agli ordini dell’autorità di vigilanza o gli interessi degli assicurati paiono altrimenti messi in pericolo.
 
-uniforme del diritto federale ed effettuare ispezioni presso di essi. Le ispezioni
-possono essere effettuate senza preavviso. All’autorità di vigilanza deve essere
-accordato il libero accesso a tutte le informazioni che essa ritiene pertinenti nell’ambito dell’ispezione in corso.
-4 Per verificare il rispetto della presente legge l’autorità di vigilanza può in ogni
+<sup>2</sup>
 
-momento far capo a terzi. I costi possono essere addebitati all’impresa sottoposta a
-vigilanza se al momento del controllo sono constatate irregolarità o atti illeciti. Le
-persone incaricate sono esonerate dall’obbligo del segreto nei confronti dell’autorità
-di vigilanza.
-5 L’esercizio delle assicurazioni di cui all’articolo 2 capoverso 2 soggiace alla vigilanza della FINMA conformemente alla LSA24. L’autorità di vigilanza e la FINMA
-coordinano le loro attività di vigilanza. Esse si informano reciprocamente non appena abbiano notizia di eventi importanti per l’altra autorità di vigilanza.
+Essa può in particolare:
 
-Art. 35
+- a. vietare la libera disposizione degli elementi patrimoniali di un assicuratore;
+- b. ordinare il deposito o il blocco degli elementi patrimoniali di un assicuratore;
+- c. trasferire a terzi, parzialmente o totalmente, le attribuzioni degli organi di un assicuratore;
+- d. trasferire l’effettivo degli assicurati a un altro assicuratore conformemente all’articolo 40;
+- e. ordinare la realizzazione del patrimonio vincolato dell’assicurazione sociale malattie;
+- f. esigere la revoca delle persone incaricate della direzione generale, della vigilanza, del controllo o della gestione;
+- g. ordinare un aumento dei premi;
+- h. ordinare l’attuazione di un piano di finanziamento o di risanamento;
+- i. nominare una persona e affidarle compiti e poteri speciali conformemente all’articolo 39;
+- j. assegnare elementi patrimoniali degli assicuratori al patrimonio vincolato dell’assicurazione sociale malattie fino a concorrenza dell’importo legale di cui all’articolo 15 capoverso 2;
+- k. ordinare la moratoria concordataria secondo gli articoli 293–304 della legge federale dell’11 aprile 1889[^28] sulla esecuzione e sul fallimento in caso di pericolo d’insolvenza di un assicuratore;
+- l. esigere da un assicuratore la conclusione di un contratto di riassicurazione.
 
-Obbligo d’informare e di notificare
+<sup>3</sup> Se la situazione finanziaria di un assicuratore è a rischio e gli organi statutari non prendono provvedimenti adeguati, l’autorità di vigilanza può prendere i provvedimenti di cui al capoverso 2 lettere g e h, in modo da garantire il rispetto delle disposizioni legali per i due anni successivi.
 
-1 Le imprese sottoposte a vigilanza sono tenute a fornire all’autorità di vigilanza,
+###### Art. 39 Persona incaricata dall’autorità di vigilanza
 
-all’ufficio di revisione esterno o alle persone incaricate dall’autorità di vigilanza
-tutte le informazioni e i documenti giustificativi necessari all’esercizio della vigilanza sull’assicurazione sociale malattie.
-2 Sono tenute a fornire annualmente indicazioni sui dati relativi alla loro attività
+<sup>1</sup> L’autorità di vigilanza può incaricare uno specialista indipendente di attuare i provvedimenti di vigilanza di cui all’articolo 38 che ha ordinato nei confronti di un’impresa sottoposta a vigilanza.
 
-nell’ambito dell’assicurazione sociale malattie. L’autorità di vigilanza può esigere
-queste indicazioni anche con maggiore frequenza.
-3 Gli assicuratori devono inoltre notificare senza indugio all’autorità di vigilanza gli
+<sup>2</sup> L’autorità di vigilanza definisce i compiti della persona incaricata. Stabilisce in quale misura la persona incaricata può agire al posto degli organi dell’impresa sottoposta a vigilanza.
 
-eventi di grande importanza ai fini della vigilanza.
+<sup>3</sup> L’articolo 35 si applica per analogia ai poteri di informazione della persona incaricata e all’obbligo di informare dell’impresa sottoposta a vigilanza.
 
-23
-24
+<sup>4</sup> I costi per la persona incaricata sono a carico dell’impresa sottoposta a vigilanza. Su richiesta dell’autorità di vigilanza, l’impresa sottoposta a vigilanza versa un anticipo dei costi. In casi eccezionali l’autorità di vigilanza può condonare tali costi del tutto o in parte.
 
-RS 832.10
-RS 961.01
+###### Art. 40 Procedura in caso di trasferimento dell’effettivo degli assicurati
 
-13
+<sup>1</sup> In vista del trasferimento dell’effettivo degli assicurati l’autorità di vigilanza è esonerata dall’obbligo di mantenere il segreto nei confronti degli assicuratori e delle federazioni di assicuratori interessati.
 
-832.12
+<sup>2</sup> L’autorità di vigilanza può trasferire a un altro assicuratore la totalità o una parte dell’effettivo degli assicurati, unitamente al patrimonio vincolato dell’assicurazione sociale malattie, alle riserve nonché ai diritti e agli obblighi ad essi connessi, sempreché l’assicuratore vi dia il proprio consenso. Definisce le condizioni del trasferimento con una decisione.
 
-Assicurazione contro le malattie e gli infortuni
+###### Art. 41 Dichiarazione di fallimento
 
-Art. 36
+<sup>1</sup> La dichiarazione di fallimento di un assicuratore necessita del consenso dell’autorità di vigilanza. Questa rilascia il suo consenso se non esistono possibilità di risanamento.
 
-Scambio di informazioni e assistenza amministrativa
+<sup>2</sup> L’autorità di vigilanza può chiedere al giudice del fallimento di dichiarare il fallimento di una cassa malati.
 
-1 In deroga all’articolo 33 LPGA25, l’autorità di vigilanza è autorizzata, nell’ambito
+###### Art. 42 Mutuo per superare una mancanza di liquidità
 
-dell’assicurazione sociale malattie, a trasmettere ad altre autorità di vigilanza svizzere e ai Cantoni le informazioni e i documenti non accessibili al pubblico di cui
-necessitano per adempiere i loro compiti.
-2 Fatte salve le disposizioni di leggi speciali, le autorità amministrative e giudiziarie
+<sup>1</sup> Per superare una mancanza momentanea di liquidità, il Consiglio federale può concedere all’istituzione comune un mutuo di tesoreria alle condizioni di mercato. La concessione dei mutui di tesoreria può essere vincolata a condizioni.
 
-della Confederazione e dei Cantoni hanno l’obbligo di collaborare agli accertamenti
-dell’autorità di vigilanza e, su richiesta scritta e motivata, di comunicarle i dati
-necessari. All’autorità di vigilanza non possono essere addebitati costi per l’assistenza amministrativa.
-Art. 37
+<sup>2</sup> Per garantire il rimborso del mutuo di tesoreria entro cinque anni, il Consiglio federale può stabilire, destinandolo al fondo per i casi di insolvenza, un supplemento di premio dell’1 per cento al massimo del volume dei premi dell’assicurazione obbligatoria delle cure medico-sanitarie.
 
-Pubblicazione delle decisioni
+## Sezione 3: Cessazione dell’attività assicurativa
 
-In deroga all’articolo 33 LPGA26, l’autorità di vigilanza può rendere pubblici i
-provvedimenti da essa adottati e le sanzioni penali.
+###### Art. 43
 
-Sezione 2: Provvedimenti di vigilanza
-Art. 38
+<sup>1</sup> L’autorità di vigilanza ritira a un assicuratore l’autorizzazione di esercitare l’assicurazione sociale malattie o a un riassicuratore l’autorizzazione di esercitare la riassicurazione dell’assicurazione sociale malattie se questi ne fa richiesta o non adempie più le condizioni legali.
 
-Provvedimenti conservativi
+<sup>2</sup> Se l’autorizzazione è ritirata integralmente e il patrimonio e l’effettivo degli assicurati non sono trasferiti per contratto a un altro assicuratore, l’eventuale saldo attivo dell’assicuratore è accreditato al fondo per i casi d’insolvenza dell’istituzione comune.
 
-1 L’autorità di vigilanza adotta i provvedimenti conservativi che ritiene necessari per
+<sup>3</sup> Se l’autorità di vigilanza ritira a un assicuratore l’autorizzazione di esercitare l’assicurazione obbligatoria delle cure medico-sanitarie solo per parti del suo raggio di attività territoriale, l’assicuratore deve cedere una parte delle sue riserve. Questo importo è ripartito tra gli assicuratori che riprendono gli assicurati toccati dalla limitazione del raggio di attività territoriale. L’autorità di vigilanza può stabilire l’importo e affidarne la ripartizione all’istituzione comune.
 
-tutelare gli interessi degli assicurati se un assicuratore non rispetta le disposizioni
-della presente legge e della LAMal27, non si conforma agli ordini dell’autorità di
-vigilanza o gli interessi degli assicurati paiono altrimenti messi in pericolo.
-2 Essa può in particolare:
+<sup>4</sup> Se un assicuratore o un riassicuratore cessa l’attività assicurativa, l’autorità di vigilanza dispone la revoca della vigilanza con una decisione.
 
-25
-26
-27
+<sup>5</sup> L’autorità di vigilanza comunica la sua decisione all’ufficio del registro di commercio e la pubblica a spese dell’impresa.
 
-14
+# Capitolo 6: Disposizioni particolari per la vigilanza sugli assicuratori
 
-a.
+###### Art. 44
 
-vietare la libera disposizione degli elementi patrimoniali di un assicuratore;
+<sup>1</sup> L’autorità di vigilanza può verificare le transazioni tra un assicuratore nell’assicurazione sociale malattie e altre imprese.
 
-b.
+<sup>2</sup> L’autorità di vigilanza può delegare tale verifica all’ufficio di revisione esterno.
 
-ordinare il deposito o il blocco degli elementi patrimoniali di un assicuratore;
+<sup>3</sup> L’autorità di vigilanza può emanare disposizioni sulla gestione dei rischi e sul sistema di controllo interno sempreché concernano gli assicuratori.
 
-c.
+<sup>4</sup> Gli articoli 20 (Garanzia di un’attività irreprensibile) e 38 capoverso 2 lettera f (revoca di persone) si applicano per analogia alla società holding.
 
-trasferire a terzi, parzialmente o totalmente, le attribuzioni degli organi di un
-assicuratore;
+<sup>5</sup> Con riferimento ai capoversi 1 e 3, l’obbligo d’informare di cui all’articolo 35 si applica per analogia alla società holding dirigente.
 
-d.
+# Capitolo 7: Istituzione comune
 
-trasferire l’effettivo degli assicurati a un altro assicuratore conformemente
-all’articolo 40;
+## Sezione 1: In generale
 
-e.
+###### Art. 45 Ufficio di revisione esterno
 
-ordinare la realizzazione del patrimonio vincolato dell’assicurazione sociale
-malattie;
+L’istituzione comune designa un ufficio di revisione esterno. Gli articoli 25–27 si applicano per analogia.
 
-f.
+###### Art. 46 Rapporti
 
-esigere la revoca delle persone incaricate della direzione generale, della vigilanza, del controllo o della gestione;
+L’istituzione comune trasmette all’autorità di vigilanza, entro il 30 giugno dell’anno seguente, un rapporto annuale sulla sua attività. Al rapporto annuale vanno acclusi:
 
-g.
+- a. un conto d’esercizio per ogni settore di attività;
+- b. un conto globale di esercizio;
+- c. un bilancio;
+- d. un riepilogo delle riserve nel settore della riduzione dei premi;
+- e. la relazione dell’ufficio di revisione.
 
-ordinare un aumento dei premi;
+## Sezione 2: Fondo per i casi d’insolvenza
 
-h.
+###### Art. 47 Gestione del fondo per i casi d’insolvenza
 
-ordinare l’attuazione di un piano di finanziamento o di risanamento;
+L’istituzione comune gestisce un fondo per i casi d’insolvenza che ha per scopo di assumere i costi delle prestazioni legali in vece degli assicuratori insolvibili secondo l’articolo 18 capoverso 2 LAMal[^29].
 
-RS 830.1
-RS 830.1
-RS 832.10
-
-L sulla vigilanza sull’assicurazione malattie
-
-832.12
-
-i.
-
-nominare una persona e affidarle compiti e poteri speciali conformemente
-all’articolo 39;
-
-j.
-
-assegnare elementi patrimoniali degli assicuratori al patrimonio vincolato
-dell’assicurazione sociale malattie fino a concorrenza dell’importo legale di
-cui all’articolo 15 capoverso 2;
-
-k.
-
-ordinare la moratoria concordataria secondo gli articoli 293–304 della legge
-federale dell’11 aprile 188928 sulla esecuzione e sul fallimento in caso di
-pericolo d’insolvenza di un assicuratore;
-
-l.
-
-esigere da un assicuratore la conclusione di un contratto di riassicurazione.
-
-3 Se la situazione finanziaria di un assicuratore è a rischio e gli organi statutari non
-
-prendono provvedimenti adeguati, l’autorità di vigilanza può prendere i provvedimenti di cui al capoverso 2 lettere g e h, in modo da garantire il rispetto delle disposizioni legali per i due anni successivi.
-Art. 39
-
-Persona incaricata dall’autorità di vigilanza
-
-1 L’autorità di vigilanza può incaricare uno specialista indipendente di attuare i
-
-provvedimenti di vigilanza di cui all’articolo 38 che ha ordinato nei confronti di
-un’impresa sottoposta a vigilanza.
-2 L’autorità di vigilanza definisce i compiti della persona incaricata. Stabilisce in
-
-quale misura la persona incaricata può agire al posto degli organi dell’impresa
-sottoposta a vigilanza.
-3 L’articolo 35 si applica per analogia ai poteri di informazione della persona incari-
-
-cata e all’obbligo di informare dell’impresa sottoposta a vigilanza.
-4 I costi per la persona incaricata sono a carico dell’impresa sottoposta a vigilanza.
-
-Su richiesta dell’autorità di vigilanza, l’impresa sottoposta a vigilanza versa un
-anticipo dei costi. In casi eccezionali l’autorità di vigilanza può condonare tali costi
-del tutto o in parte.
-Art. 40
-
-Procedura in caso di trasferimento dell’effettivo degli assicurati
-
-1 In vista del trasferimento dell’effettivo degli assicurati l’autorità di vigilanza è
-
-esonerata dall’obbligo di mantenere il segreto nei confronti degli assicuratori e delle
-federazioni di assicuratori interessati.
-2 L’autorità di vigilanza può trasferire a un altro assicuratore la totalità o una parte
-
-dell’effettivo degli assicurati, unitamente al patrimonio vincolato dell’assicurazione
-sociale malattie, alle riserve nonché ai diritti e agli obblighi ad essi connessi, sempreché l’assicuratore vi dia il proprio consenso. Definisce le condizioni del trasferimento con una decisione.
-
-28
-
-RS 281.1
-
-15
-
-832.12
-Art. 41
-
-Assicurazione contro le malattie e gli infortuni
-
-Dichiarazione di fallimento
-
-1 La dichiarazione di fallimento di un assicuratore necessita del consenso dell’auto-
-
-rità di vigilanza. Questa rilascia il suo consenso se non esistono possibilità di risanamento.
-2 L’autorità di vigilanza può chiedere al giudice del fallimento di dichiarare il falli-
-
-mento di una cassa malati.
-Art. 42
-
-Mutuo per superare una mancanza di liquidità
-
-1 Per superare una mancanza momentanea di liquidità, il Consiglio federale può
-
-concedere all’istituzione comune un mutuo di tesoreria alle condizioni di mercato.
-La concessione dei mutui di tesoreria può essere vincolata a condizioni.
-2 Per garantire il rimborso del mutuo di tesoreria entro cinque anni, il Consiglio
-
-federale può stabilire, destinandolo al fondo per i casi di insolvenza, un supplemento
-di premio dell’1 per cento al massimo del volume dei premi dell’assicurazione
-obbligatoria delle cure medico-sanitarie.
-
-Sezione 3: Cessazione dell’attività assicurativa
-Art. 43
-1 L’autorità
-
-di vigilanza ritira a un assicuratore l’autorizzazione di esercitare
-l’assicurazione sociale malattie o a un riassicuratore l’autorizzazione di esercitare la
-riassicurazione dell’assicurazione sociale malattie se questi ne fa richiesta o non
-adempie più le condizioni legali.
-
-2 Se l’autorizzazione è ritirata integralmente e il patrimonio e l’effettivo degli assicu-
-
-rati non sono trasferiti per contratto a un altro assicuratore, l’eventuale saldo attivo
-dell’assicuratore è accreditato al fondo per i casi d’insolvenza dell’istituzione comune.
-3 Se
-
-l’autorità di vigilanza ritira a un assicuratore l’autorizzazione di esercitare
-l’assicurazione obbligatoria delle cure medico-sanitarie solo per parti del suo raggio
-di attività territoriale, l’assicuratore deve cedere una parte delle sue riserve. Questo
-importo è ripartito tra gli assicuratori che riprendono gli assicurati toccati dalla
-limitazione del raggio di attività territoriale. L’autorità di vigilanza può stabilire
-l’importo e affidarne la ripartizione all’istituzione comune.
-
-4 Se un assicuratore o un riassicuratore cessa l’attività assicurativa, l’autorità di
-
-vigilanza dispone la revoca della vigilanza con una decisione.
-5 L’autorità di vigilanza comunica la sua decisione all’ufficio del registro di com-
-
-mercio e la pubblica a spese dell’impresa.
-
-16
-
-L sulla vigilanza sull’assicurazione malattie
-
-832.12
-
-Capitolo 6:
-Disposizioni particolari per la vigilanza sugli assicuratori
-Art. 44
-1 L’autorità di vigilanza può verificare le transazioni tra un assicuratore nell’as-
-
-sicurazione sociale malattie e altre imprese.
-2 L’autorità di vigilanza può delegare tale verifica all’ufficio di revisione esterno.
-3 L’autorità di vigilanza può emanare disposizioni sulla gestione dei rischi e sul
-
-sistema di controllo interno sempreché concernano gli assicuratori.
-4 Gli articoli 20 (Garanzia di un’attività irreprensibile) e 38 capoverso 2 lettera f
-
-(revoca di persone) si applicano per analogia alla società holding.
-5 Con riferimento ai capoversi 1 e 3, l’obbligo d’informare di cui all’articolo 35 si
-
-applica per analogia alla società holding dirigente.
-
-Capitolo 7: Istituzione comune
-Sezione 1: In generale
-Art. 45
-
-Ufficio di revisione esterno
-
-L’istituzione comune designa un ufficio di revisione esterno. Gli articoli 25–27 si
-applicano per analogia.
-Art. 46
-
-Rapporti
-
-L’istituzione comune trasmette all’autorità di vigilanza, entro il 30 giugno dell’anno
-seguente, un rapporto annuale sulla sua attività. Al rapporto annuale vanno acclusi:
-a.
-
-un conto d’esercizio per ogni settore di attività;
-
-b.
-
-un conto globale di esercizio;
-
-c.
-
-un bilancio;
-
-d.
-
-un riepilogo delle riserve nel settore della riduzione dei premi;
-
-e.
-
-la relazione dell’ufficio di revisione.
-
-Sezione 2: Fondo per i casi d’insolvenza
-Art. 47
-
-Gestione del fondo per i casi d’insolvenza
-
-L’istituzione comune gestisce un fondo per i casi d’insolvenza che ha per scopo di
-assumere i costi delle prestazioni legali in vece degli assicuratori insolvibili secondo
-l’articolo 18 capoverso 2 LAMal29.
-29
-
-RS 832.10
-
-17
-
-832.12
-
-Assicurazione contro le malattie e gli infortuni
-
-Art. 48
-
-Finanziamento del fondo per i casi d’insolvenza
+###### Art. 48 Finanziamento del fondo per i casi d’insolvenza
 
 Il fondo per i casi d’insolvenza è finanziato mediante:
-a.
 
-i contributi degli assicuratori;
+- a. i contributi degli assicuratori;
+- b. l’eventuale saldo attivo degli assicuratori sciolti, il cui patrimonio e il cui effettivo degli assicurati non siano stati trasferiti per contratto a un altro assicuratore;
+- c. le eccedenze che risultano dalla verifica dell’economicità dei medicamenti compresi nell’elenco delle specialità e che le imprese farmaceutiche restituiscono all’istituzione comune;
+- d. le pretese riconosciute mediante regresso (art. 52 cpv. 4).
 
-b.
-
-l’eventuale saldo attivo degli assicuratori sciolti, il cui patrimonio e il cui
-effettivo degli assicurati non siano stati trasferiti per contratto a un altro
-assicuratore;
-
-c.
-
-le eccedenze che risultano dalla verifica dell’economicità dei medicamenti
-compresi nell’elenco delle specialità e che le imprese farmaceutiche restituiscono all’istituzione comune;
-
-d.
-
-le pretese riconosciute mediante regresso (art. 52 cpv. 4).
-
-Art. 49
-
-Ammontare del fondo per i casi d’insolvenza
+###### Art. 49 Ammontare del fondo per i casi d’insolvenza
 
 L’istituzione comune stabilisce l’ammontare del fondo per i casi d’insolvenza.
-Art. 50
 
-Insolvenza
+###### Art. 50 Insolvenza
 
-1 Un assicuratore è considerato insolvente quando nei suoi confronti è stato dichiara-
+<sup>1</sup> Un assicuratore è considerato insolvente quando nei suoi confronti è stato dichiarato il fallimento o se, in un prossimo futuro, non sarà più in grado di soddisfare i suoi obblighi finanziari.
 
-to il fallimento o se, in un prossimo futuro, non sarà più in grado di soddisfare i suoi
-obblighi finanziari.
-2 L’autorità di vigilanza constata formalmente l’insolvenza su domanda dell’assi-
+<sup>2</sup> L’autorità di vigilanza constata formalmente l’insolvenza su domanda dell’assicuratore stesso, su domanda dell’istituzione comune o d’ufficio. Nel contempo stabilisce l’inizio dell’obbligo di fornire prestazioni del fondo per i casi di insolvenza e informa l’istituzione comune.
 
-curatore stesso, su domanda dell’istituzione comune o d’ufficio. Nel contempo
-stabilisce l’inizio dell’obbligo di fornire prestazioni del fondo per i casi di insolvenza e informa l’istituzione comune.
-Art. 51
+###### Art. 51 Genere e portata dell’assunzione delle prestazioni
 
-Genere e portata dell’assunzione delle prestazioni
+<sup>1</sup>
 
-1 L’istituzione comune assume, attingendo dal fondo per i casi d’insolvenza, l’im-
+L’istituzione comune assume, attingendo dal fondo per i casi d’insolvenza, l’importo che manca all’assicuratore insolvente per il pagamento delle prestazioni legali. Queste comprendono:
 
-porto che manca all’assicuratore insolvente per il pagamento delle prestazioni legali.
-Queste comprendono:
-a.
+- a. i costi delle prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie;
+- b. le prestazioni dell’assicurazione facoltativa d’indennità giornaliera;
+- c.[^30] le tasse di rischio ai sensi dell’articolo 16 capoverso 1 LAMal[^31];
+- d. le spese amministrative legate alla concessione delle prestazioni di cui alle lettere a–c.
 
-i costi delle prestazioni dell’assicurazione obbligatoria delle cure medicosanitarie;
+<sup>2</sup> L’istituzione comune stabilisce di volta in volta il modo appropriato di fornire le prestazioni.
 
-b.
+<sup>3</sup> Comunica costantemente all’amministrazione della liquidazione o del fallimento l’ammontare delle prestazioni assunte dal fondo per i casi d’insolvenza. Le prestazioni comunicate sono trattate come crediti della liquidazione e del fallimento.
 
-le prestazioni dell’assicurazione facoltativa d’indennità giornaliera;
+## Sezione 3: Regresso
 
-c.
+###### Art. 52
 
-i contributi per la compensazione dei rischi secondo il numero 2 capoverso 1
-delle disposizioni transitorie della modifica del 21 dicembre 200730 della
-LAMal31 (compensazione dei rischi);
+<sup>1</sup> L’istituzione comune è surrogata, fino all’ammontare delle prestazioni legali di cui il fondo per i casi d’insolvenza si è fatto carico, nei diritti dell’assicuratore insolvente nei confronti di un organo o un terzo responsabile dell’insolvenza dell’assicuratore. Fa valere i propri crediti nella procedura di fallimento.
 
-d.
+<sup>2</sup> Se vi sono più responsabili, questi rispondono in solido per le pretese di regresso dell’istituzione comune.
 
-le spese amministrative legate alla concessione delle prestazioni di cui alle
-lettere a–c.
+<sup>3</sup> Ai diritti passati all’istituzione comune sono applicabili i termini di prescrizione applicabili nei confronti dell’assicuratore. Per il diritto di regresso dell’istituzione comune, i termini decorrono soltanto dal momento in cui essa è venuta a conoscenza delle prestazioni che è chiamata ad erogare e della persona soggetta all’obbligo del risarcimento.
 
-2 L’istituzione comune stabilisce di volta in volta il modo appropriato di fornire le
+<sup>4</sup> La somma ricavata, dedotte le spese di incasso, serve a coprire l’importo di cui il fondo per i casi d’insolvenza si è fatto carico secondo l’articolo 51. L’eccedenza è versata nella massa fallimentare.
 
-prestazioni.
+<sup>5</sup> Le pretese che non passano all’istituzione comune rimangono nella massa fallimentare.
 
-30
-31
+# Capitolo 8: Disposizioni penali
 
-18
+###### Art. 53 Delitti
 
-RU 2009 4755
-RS 832.10
+<sup>1</sup>
 
-L sulla vigilanza sull’assicurazione malattie
+È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque, intenzionalmente:
 
-832.12
+- a. esercita senza autorizzazione l’assicurazione sociale malattie o la riassicurazione ai sensi della presente legge;
+- b. ritira o grava beni del patrimonio vincolato dell’assicurazione sociale malattie di entità tale che l’importo legale non risulta più coperto;
+- c. compie qualsiasi altro atto che diminuisca la sicurezza degli elementi del patrimonio vincolato dell’assicurazione sociale malattie.
 
-3 Comunica costantemente all’amministrazione della liquidazione o del fallimento
+<sup>2</sup> Chi ha agito per negligenza è punito con una pena pecuniaria sino a 180 aliquote giornaliere.
 
-l’ammontare delle prestazioni assunte dal fondo per i casi d’insolvenza. Le prestazioni comunicate sono trattate come crediti della liquidazione e del fallimento.
+###### Art. 54 Contravvenzioni
 
-Sezione 3: Regresso
-Art. 52
-1 L’istituzione comune è surrogata, fino all’ammontare delle prestazioni legali di cui
+<sup>1</sup>
 
-il fondo per i casi d’insolvenza si è fatto carico, nei diritti dell’assicuratore insolvente nei confronti di un organo o un terzo responsabile dell’insolvenza dell’assicuratore. Fa valere i propri crediti nella procedura di fallimento.
-2 Se vi sono più responsabili, questi rispondono in solido per le pretese di regresso
+È punito con la multa sino a 500 000 franchi chiunque, intenzionalmente:
 
-dell’istituzione comune.
-3 Ai diritti passati all’istituzione comune sono applicabili i termini di prescrizione
+- a. viola uno degli obblighi di cui agli articoli 8, 9, 10 o 35;
+- b. violando l’obbligo di informare o di comunicare secondo la presente legge, dà informazioni inveritiere o rifiuta di dare informazioni;
+- c. non costituisce gli accantonamenti di cui all’articolo 13;
+- d. in veste di organo esecutivo ai sensi della presente legge, viola i suoi obblighi, segnatamente l’obbligo del segreto, o abusa della sua funzione a detrimento altrui, a suo profitto o a profitto indebito di terzi;
+- e. si oppone a un controllo ordinato dall’autorità di vigilanza o lo rende altrimenti impossibile;
+- f. si sottrae all’obbligo di assistenza giudiziaria e amministrativa ai sensi dell’articolo 32 LPGA[^32] e dell’articolo 82 LAMal[^33];
+- g. viola il divieto di cui all’articolo 62 capoverso 2<sup>bis</sup> o 64 capoverso 8 LAMal.
 
-applicabili nei confronti dell’assicuratore. Per il diritto di regresso dell’istituzione
-comune, i termini decorrono soltanto dal momento in cui essa è venuta a conoscenza
-delle prestazioni che è chiamata ad erogare e della persona soggetta all’obbligo del
-risarcimento.
-4 La somma ricavata, dedotte le spese di incasso, serve a coprire l’importo di cui il
+<sup>2</sup> Chi ha agito per negligenza nei casi di cui al capoverso 1 è punito con la multa sino a 150 000 franchi.
 
-fondo per i casi d’insolvenza si è fatto carico secondo l’articolo 51. L’eccedenza è
-versata nella massa fallimentare.
-5 Le pretese che non passano all’istituzione comune rimangono nella massa fallimentare.
+<sup>3</sup>
 
-Capitolo 8: Disposizioni penali
-Art. 53
+È punito con la multa sino a 100 000 franchi chiunque, intenzionalmente:
 
-Delitti
+- a. contravviene o non dà seguito a una decisione passata in giudicato dell’autorità di vigilanza o a una decisione delle autorità di ricorso;
+- b. ostacola l’applicazione dell’obbligo d’assicurazione di cui agli articoli 4, 4*a*, 5 e 7 LAMal;
+- c. viola le prescrizioni concernenti la procedura di finanziamento e la presentazione dei conti;
+- d. viola le prescrizioni concernenti il rimborso delle prestazioni secondo l’articolo 34 capoverso 1 LAMal;
+- e. viola le prescrizioni concernenti la partecipazione ai costi secondo l’articolo 64 LAMal;
+- f. viola le prescrizioni concernenti i premi degli assicurati secondo gli articoli 61–63 LAMal;
+- g. non presenta la relazione sulla gestione entro il termine legale.
 
-1 È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiun-
+<sup>4</sup> Chi ha agito per negligenza nei casi di cui al capoverso 3 lettere b–f è punito con la multa sino a 20 000 franchi.
 
-que, intenzionalmente:
-a.
+<sup>5</sup> Le informazioni che l’autorità di vigilanza o la persona incaricata ha ottenuto grazie alla collaborazione di una persona possono essere utilizzate contro tale persona nell’ambito di un procedimento penale soltanto con il suo consenso o se sarebbe stato possibile ottenere tali informazioni anche senza la sua collaborazione.
 
-esercita senza autorizzazione l’assicurazione sociale malattie o la riassicurazione ai sensi della presente legge;
+###### Art. 55 Infrazioni commesse nell’azienda
 
-b.
+Si può prescindere dalla determinazione delle persone punibili e condannare in loro vece l’azienda al pagamento della multa se:
 
-ritira o grava beni del patrimonio vincolato dell’assicurazione sociale malattie di entità tale che l’importo legale non risulta più coperto;
+- a. la determinazione delle persone punibili ai sensi dell’articolo 6 della legge federale del 22 marzo 1974[^34] sul diritto penale amministrativo esige provvedimenti d’inchiesta sproporzionati all’entità della pena; e
+- b. la multa massima applicabile non supera i 20 000 franchi.
 
-c.
+# Capitolo 9: Autorità di vigilanza competente
 
-compie qualsiasi altro atto che diminuisca la sicurezza degli elementi del
-patrimonio vincolato dell’assicurazione sociale malattie.
+###### Art. 56
 
-2 Chi ha agito per negligenza è punito con una pena pecuniaria sino a 180 aliquote
+L’Ufficio federale della sanità pubblica esercita la vigilanza ai sensi della presente legge.
 
-giornaliere.
+# Capitolo 10: Disposizioni finali
 
-19
-
-832.12
-
-Assicurazione contro le malattie e gli infortuni
-
-Art. 54
-
-Contravvenzioni
-
-1 È punito con la multa sino a 500 000 franchi chiunque, intenzionalmente:
-
-a.
-
-viola uno degli obblighi di cui agli articoli 8, 9, 10 o 35;
-
-b.
-
-violando l’obbligo di informare o di comunicare secondo la presente legge,
-dà informazioni inveritiere o rifiuta di dare informazioni;
-
-c.
-
-non costituisce gli accantonamenti di cui all’articolo 13;
-
-d.
-
-in veste di organo esecutivo ai sensi della presente legge, viola i suoi obblighi, segnatamente l’obbligo del segreto, o abusa della sua funzione a detrimento altrui, a suo profitto o a profitto indebito di terzi;
-
-e.
-
-si oppone a un controllo ordinato dall’autorità di vigilanza o lo rende altrimenti impossibile;
-
-f.
-
-si sottrae all’obbligo di assistenza giudiziaria e amministrativa ai sensi
-dell’articolo 32 LPGA32 e dell’articolo 82 LAMal33;
-
-g.
-
-viola il divieto di cui all’articolo 62 capoverso 2bis o 64 capoverso 8 LAMal.
-
-2 Chi ha agito per negligenza nei casi di cui al capoverso 1 è punito con la multa sino
-
-a 150 000 franchi.
-3 È punito con la multa sino a 100 000 franchi chiunque, intenzionalmente:
-
-a.
-
-contravviene o non dà seguito a una decisione passata in giudicato
-dell’autorità di vigilanza o a una decisione delle autorità di ricorso;
-
-b.
-
-ostacola l’applicazione dell’obbligo d’assicurazione di cui agli articoli 4, 4a,
-5 e 7 LAMal;
-
-c.
-
-viola le prescrizioni concernenti la procedura di finanziamento e la presentazione dei conti;
-
-d.
-
-viola le prescrizioni concernenti il rimborso delle prestazioni secondo
-l’articolo 34 capoverso 1 LAMal;
-
-e.
-
-viola le prescrizioni concernenti la partecipazione ai costi secondo l’articolo 64 LAMal;
-
-f.
-
-viola le prescrizioni concernenti i premi degli assicurati secondo gli articoli
-61–63 LAMal;
-
-g.
-
-non presenta la relazione sulla gestione entro il termine legale.
-
-4 Chi ha agito per negligenza nei casi di cui al capoverso 3 lettere b–f è punito con la
-
-multa sino a 20 000 franchi.
-5 Le informazioni che l’autorità di vigilanza o la persona incaricata ha ottenuto
-
-grazie alla collaborazione di una persona possono essere utilizzate contro tale persona nell’ambito di un procedimento penale soltanto con il suo consenso o se sarebbe
-stato possibile ottenere tali informazioni anche senza la sua collaborazione.
-
-32
-33
-
-20
-
-RS 830.1
-RS 832.10
-
-L sulla vigilanza sull’assicurazione malattie
-
-Art. 55
-
-832.12
-
-Infrazioni commesse nell’azienda
-
-Si può prescindere dalla determinazione delle persone punibili e condannare in loro
-vece l’azienda al pagamento della multa se:
-a.
-
-la determinazione delle persone punibili ai sensi dell’articolo 6 della legge
-federale del 22 marzo 197434 sul diritto penale amministrativo esige provvedimenti d’inchiesta sproporzionati all’entità della pena; e
-
-b.
-
-la multa massima applicabile non supera i 20 000 franchi.
-
-Capitolo 9: Autorità di vigilanza competente
-Art. 56
-L’Ufficio federale della sanità pubblica esercita la vigilanza ai sensi della presente
-legge.
-
-Capitolo 10: Disposizioni finali
-Art. 57
-
-Esecuzione
+###### Art. 57 Esecuzione
 
 Il Consiglio federale esegue la presente legge. Emana le disposizioni d’esecuzione.
-Art. 58
 
-Modifica di altri atti normativi
+###### Art. 58 Modifica di altri atti normativi
 
 La modifica di altri atti normativi è disciplinata nell’allegato.
-Art. 59
 
-Disposizioni transitorie
+###### Art. 59 Disposizioni transitorie
 
-1 Entro due anni dall’entrata in vigore della presente legge, gli assicuratori devono:
+<sup>1</sup>
 
-a.
+Entro due anni dall’entrata in vigore della presente legge, gli assicuratori devono:
 
-disporre di un piano d’esercizio secondo l’articolo 7 capoverso 2 lettere a–f
-e i–p e presentarlo all’autorità di vigilanza;
+- a. disporre di un piano d’esercizio secondo l’articolo 7 capoverso 2 lettere a–f e i–p e presentarlo all’autorità di vigilanza;
+- b. garantire le pretese derivanti da rapporti di assicurazione e da contratti di riassicurazione mediante un patrimonio vincolato dell’assicurazione sociale malattie secondo l’articolo 15;
+- c. disporre di una gestione dei rischi secondo l’articolo 22;
+- d. disporre di un ufficio di revisione interno secondo l’articolo 23.
 
-b.
+<sup>2</sup>
 
-garantire le pretese derivanti da rapporti di assicurazione e da contratti di
-riassicurazione mediante un patrimonio vincolato dell’assicurazione sociale
-malattie secondo l’articolo 15;
+Entro cinque anni dall’entrata in vigore della presente legge devono:
 
-c.
+- a. adempiere le condizioni relative alla delega di compiti di cui all’articolo 6;
+- b. offrire la garanzia di un’attività irreprensibile secondo l’articolo 20.
 
-disporre di una gestione dei rischi secondo l’articolo 22;
+###### Art. 60 Coordinamento con la modifica del 21 marzo 2014 della LAMal
 
-d.
+Indipendentemente dal fatto che entri prima in vigore la modifica del 21 marzo 2014[^35] della LAMal[^36] o la presente legge, alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi la disposizione qui appresso della presente modifica avrà il seguente tenore:
 
-disporre di un ufficio di revisione interno secondo l’articolo 23.
+...*[^37]*
 
-2 Entro cinque anni dall’entrata in vigore della presente legge devono:
+###### Art. 61 Referendum ed entrata in vigore
 
-34
+<sup>1</sup> La presente legge sottostà a referendum facoltativo.
 
-a.
+<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-adempiere le condizioni relative alla delega di compiti di cui all’articolo 6;
+Data dell’entrata in vigore: 1° gennaio 2016[^38]
 
-b.
-
-offrire la garanzia di un’attività irreprensibile secondo l’articolo 20.
-
-RS 313.0
-
-21
-
-832.12
-Art. 60
-
-Assicurazione contro le malattie e gli infortuni
-
-Coordinamento con la modifica del 21 marzo 2014 della LAMal
-
-Indipendentemente dal fatto che entri prima in vigore la modifica del 21 marzo
-201435 della LAMal36 o la presente legge, alla seconda di queste entrate in vigore o
-in caso di entrata in vigore simultanea delle due leggi la disposizione qui appresso
-della presente modifica avrà il seguente tenore:
-Art. 51 cpv. 1 lett. c
-1 L’istituzione comune assume, attingendo dal fondo per i casi d’insolvenza, l’im-
-
-porto che manca all’assicuratore insolvente per il pagamento delle prestazioni legali.
-Queste comprendono:
-c.
-
-le tasse di rischio ai sensi dell’articolo 16 capoverso 1 LAMal37;
-
-Art. 61
-
-Referendum ed entrata in vigore
-
-1 La presente legge sottostà a referendum facoltativo.
-2 Il Consiglio federale ne determina l’entrata in vigore.
-
-Data dell’entrata in vigore: 1° gennaio 201638
-
-35
-36
-37
-38
-
-22
-
-RU 2014 3345
-RS 832.10
-RS 832.10
-DCF del 18 nov. 2015.
-
-L sulla vigilanza sull’assicurazione malattie
-
-832.12
 Allegato
+
 (art. 58)
 
-Modifica di altri atti normativi
+# Modifica di altri atti normativi
+
 Le leggi federali qui appresso sono modificate come segue:
-...39
 
-39
+...[^39]
 
-Le mod. possono essere consultate alla RU 2015 5137.
-
-23
-
-832.12
-
-24
-
-Assicurazione contro le malattie e gli infortuni
+[^1]: RS 101
+[^2]: FF 2012 1623
+[^3]: RS 961.01
+[^4]: RS 832.10
+[^5]: RS 832.10
+[^6]: RS 221.229.1
+[^7]: RS 832.20
+[^8]: RS 961.01
+[^9]: RS 832.10
+[^10]: RS 830.1
+[^11]: RS 832.10
+[^12]: RS 221.301
+[^13]: RS 251
+[^14]: RS 221.301
+[^15]: RS 832.10
+[^16]: RS 220
+[^17]: RS 220
+[^18]: RS 221.302
+[^19]: RS 832.10
+[^20]: RS 220
+[^21]: RS 961.01
+[^22]: RS 961.01
+[^23]: RS 832.10
+[^24]: RS 961.01
+[^25]: RS 830.1
+[^26]: RS 830.1
+[^27]: RS 832.10
+[^28]: RS 281.1
+[^29]: RS 832.10
+[^30]: Nuovo testo giusta l’art. 60, in vigore dal 1° gen. 2017.
+[^31]: RS 832.10
+[^32]: RS 830.1
+[^33]: RS 832.10
+[^34]: RS 313.0
+[^35]: RU 2014 3345
+[^36]: RS 832.10
+[^37]: Art. 51 cpv. 1 lett. c introdotto qui avanti.
+[^38]: DCF del 18 nov. 2015.
+[^39]: Le mod. possono essere consultate alla RU 2015 5137.
