@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "401.115"
 title: "Verordnung zur geleiteten Schule"
 lang: "de"
-version: "2015-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/401.115/versions/2087/show_as_json"
+version: "2017-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/401.115/versions/2322/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/136"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zur geleiteten Schule
 
-Vom 23.11.2005 (Stand 01.08.2015)
+Vom 23.11.2005 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -25,7 +25,7 @@ beschliesst:
 
 ###### § 1 Geltungsbereich, Zweck
 
-<sup>1</sup> Diese Verordnung regelt für den Bereich Kindergarten und Volksschule die Details zur Schul-, Kreisschulpflege und Schulleitung, zur Mitwirkung der Lehrpersonen, zum Inspektorat sowie zur externen Schulevaluation.
+<sup>1</sup> Diese Verordnung regelt für den Bereich Kindergarten und Volksschule die Details zur Schul-, Kreisschulpflege und Schulleitung, zur Mitwirkung der Lehrpersonen sowie zur externen Schulevaluation. \*
 
 <sup>2</sup> Sie bezweckt den Aufbau und die Stärkung der geleiteten Schule und die damit verbundene Weiterentwicklung der Schulqualität in den Bereichen Organisation, Unterricht und Personal.
 
@@ -43,7 +43,7 @@ beschliesst:
 
 ###### § 3 Leistungsvereinbarungen
 
-<sup>1</sup> Das Departement Bildung, Kultur und Sport kann zur Unterstützung der Gemeinden bei der Einrichtung von Schulleitungen, zum Erreichen der Qualitätsansprüche und zur Aus- und Weiterbildung von Schulleiterinnen, Schulleitern, Inspektorinnen und Inspektoren Leistungsvereinbarungen mit pädagogischen Hochschulen oder anderen fachlich ausgewiesenen Institutionen abschliessen.
+<sup>1</sup> Das Departement Bildung, Kultur und Sport kann zum Erreichen der Qualitätsansprüche und zur Aus- und Weiterbildung von Schulleiterinnen und Schulleitern Leistungsvereinbarungen mit pädagogischen Hochschulen oder anderen fachlich ausgewiesenen Institutionen abschliessen. \*
 
 <sup>2</sup> Zum Aufbau und Betrieb einer Stelle für externe Schulevaluation wird eine Leistungsvereinbarung mit der pädagogischen Hochschule der Fachhochschule Nordwestschweiz abgeschlossen.
 
@@ -108,62 +108,43 @@ beschliesst:
 
 <sup>2</sup> Die Konferenz der Lehrpersonen ist bei der Ausarbeitung der Massnahmen gemäss § 8 Abs. 1 dieser Verordnung beteiligt, bespricht zusammen mit der Schulleitung alle weiteren Geschäfte, die für die gesamte Schule von Bedeutung sind, und hat ein Antragsrecht an Schulleitung und Schulpflege.
 
-# 5. Inspektorat
+# 5. Aufsicht \*
 
 ## 5.1. Allgemeines
 
-###### § 13 Organisation
+###### § 13 \* …
 
-<sup>1</sup> Das Inspektorat steht unter der Leitung des Departements Bildung, Kultur und Sport und ist in regionale, geleitete Inspektoratsgruppen gegliedert.
+###### § 14 Auskünfte und Akteneinsicht \*
 
-<sup>2</sup> Es teilt den einzelnen öffentlichen und privaten Schulen, bei privater Schulung den Eltern oder Lehrpersonen, die für sie zuständigen Inspektorinnen und Inspektoren zu.
+<sup>1</sup> Die Mitarbeitenden des Departements Bildung, Kultur und Sport haben das Recht, unmittelbar von Lehrpersonen, Schulleitungen, Schulpflegen, Eltern sowie Schülerinnen und Schülern die für ihre Arbeit erforderlichen Auskünfte zu verlangen, Einblick in die einschlägigen Unterlagen zu nehmen und diesbezüglich direkte Weisungen an die betroffenen Personen zu erteilen. \*
 
-<sup>3</sup> Es ist bezüglich der Ausbildung und Erfahrung seiner Inspektorinnen und Inspektoren im Schuldienst sowie der Vertretung von Frau und Mann ausgewogen zusammengesetzt.
+<sup>2</sup> … \*
 
-<sup>4</sup> … \*
-
-###### § 14 Rechte der Inspektorinnen und Inspektoren
-
-<sup>1</sup> Die Inspektorinnen und Inspektoren haben das Recht, unmittelbar von Lehrpersonen, Schulleitungen, Schulpflegen, Eltern sowie Schülerinnen und Schülern die für ihre Arbeit erforderlichen Auskünfte zu verlangen, Einblick in die einschlägigen Unterlagen zu nehmen und diesbezüglich direkte Weisungen an die betroffenen Personen zu erteilen.
-
-<sup>2</sup> Sie treffen Schulpflege und Schulleitung der ihnen zugeteilten Schulen mindestens einmal jährlich zu einem Standortgespräch.
-
-## 5.2. Aufsicht
+## 5.2. … \*
 
 ###### § 15 \* …
 
 ###### § 16 Schulaufsicht
 
-<sup>1</sup> Die Inspektorinnen und Inspektoren überprüfen die Umsetzung von Massnahmen, die aus den Empfehlungen der externen Schulevaluationsteams abgeleitet und von der Schulpflege beschlossen worden sind.
+<sup>1</sup> Das Departement Bildung, Kultur und Sport kann die Umsetzung von Massnahmen überprüfen, die aus dem Bericht der externen Schulevaluation abgeleitet und von der Schulpflege beschlossen worden sind. \*
 
-###### § 17 Aufsicht aufgrund eines departementalen Auftrags
-
-<sup>1</sup> Die Inspektorinnen und Inspektoren beaufsichtigen in Einzelfällen Lehrpersonen und Schulen, wenn ein entsprechender Auftrag des Departements Bildung, Kultur und Sport vorliegt.
+###### § 17 \* …
 
 ###### § 18 Massnahmen
 
-<sup>1</sup> Die Inspektorinnen und Inspektoren können in begründeten Fällen
+<sup>1</sup> Das Departement Bildung, Kultur und Sport kann in begründeten Fällen \*
 
-- a) der zuständigen Schulleitung, Schulpflege und dem Departement Bildung, Kultur und Sport Bericht erstatten;
-- b) im Einvernehmen mit der zuständigen Anstellungsbehörde beim Departement Bildung, Kultur und Sport besondere Massnahmen beantragen;
+- a) \* bei der zuständigen Schulleitung und der Schulpflege einen schriftlichen Bericht einholen,
+- b) \* besondere Massnahmen anordnen,
 - c) der zuständigen Anstellungsbehörde Massnahmen im Rahmen der arbeitsrechtlichen Vorgaben bis hin zur Auflösung von Anstellungsverhältnissen empfehlen.
 
-<sup>2</sup> Berichte an die Schulleitung und die Behörden sind der betroffenen Lehrperson vorgängig zu erläutern.
+<sup>2</sup> … \*
 
-## 5.3. Beratung
+## 5.3. … \*
 
-###### § 19 Beratung der Lehrpersonen
+###### § 19 \* …
 
-<sup>1</sup> Die Inspektorinnen und Inspektoren beraten und unterstützen die Lehrpersonen auf deren Ersuchen.
-
-<sup>2</sup> Sie können Fachpersonen beiziehen oder vermitteln. Das Departement Bildung, Kultur und Sport ernennt entsprechend qualifizierte Personen.
-
-###### § 20 Beratung der Schulen
-
-<sup>1</sup> Die Inspektorinnen und Inspektoren beraten und unterstützen die Schulleitungen und Schulpflegen
-
-- a) bei der Organisations-, Unterrichts- und Personalentwicklung,
-- b) bei der Bewältigung schwieriger Situationen.
+###### § 20 \* …
 
 # 6. Externe Schulevaluation
 
@@ -183,7 +164,7 @@ beschliesst:
 - b) \* …
 - c) Personen aus dem Kreis der Lehrerschaft, der Schulleitung und der Schulpflege anderer Schulen, wobei nicht jede dieser Funktionen vertreten sein muss.
 
-<sup>2</sup> Sie kann bei Bedarf das Inspektorat oder weitere Personen zuziehen. \*
+<sup>2</sup> Sie kann bei Bedarf weitere Personen zuziehen. \*
 
 <sup>3</sup> Es dürfen keine personellen und funktionellen Verflechtungen der Mitglieder mit den Personen der zu evaluierenden Schule vorhanden sein. \*
 
@@ -201,9 +182,9 @@ beschliesst:
 - b) \* Gefährdung der Funktionsfähigkeit,
 - c) \* Funktionsstörung.
 
-<sup>2</sup> Die Evaluationsteams informieren Schulpflege und Schulleitung sowie die zuständige Inspektoratsperson über die Evaluationsergebnisse vorab mündlich und erstatten anschliessend einen detaillierten schriftlichen Bericht. Bei Funktionsstörungen informieren die Evaluationsteams auch die Lehrpersonen direkt. Der Anspruch auf Zugang zum gesamten Evaluationsbericht ist für die vorgenannten Personen gewährleistet. \*
+<sup>2</sup> Die externe Schulevaluation informiert Schulpflege und Schulleitung sowie das Departement Bildung, Kultur und Sport über die Evaluationsergebnisse und erstattet anschliessend einen detaillierten schriftlichen Bericht. Bei Funktionsstörungen informieren die Evaluationsteams auch die Lehrpersonen direkt. Der Anspruch auf Zugang zum gesamten Evaluationsbericht ist für die vorgenannten Personen gewährleistet. \*
 
-<sup>3</sup> Schulpflege und Schulleitung setzen die zuständige Inspektoratsperson im Standortgespräch in Kenntnis über die von ihnen geplanten und beschlossenen Massnahmen. \*
+<sup>3</sup> … \*
 
 <sup>4</sup> … \*
 
@@ -228,11 +209,11 @@ beschliesst:
 
 ###### § 26 Massnahmen; ausserordentliche Schulevaluation
 
-<sup>1</sup> Werden Funktionsstörungen festgestellt, legen Schulpflege und Schulleitung ihre aufgrund des detaillierten Evaluationsberichts geplanten Massnahmen dem Inspektorat zur Genehmigung vor. In der Regel findet innerhalb von zwei Jahren eine Nachevaluation statt. \*
+<sup>1</sup> Werden Funktionsstörungen festgestellt, legen Schulpflege und Schulleitung ihre aufgrund des Evaluationsberichts geplanten Massnahmen dem Departement Bildung, Kultur und Sport zur Genehmigung vor. In der Regel findet innerhalb von zwei Jahren eine Nachevaluation statt. \*
 
-<sup>2</sup> Das Inspektorat kann zusätzliche Massnahmen anordnen, wenn Schulpflege und Schulleitung die festgestellten Qualitätsmängel nicht von sich aus zu beheben vermögen.
+<sup>2</sup> Das Departement Bildung, Kultur und Sport kann zusätzliche Massnahmen anordnen, wenn Schulpflege und Schulleitung die festgestellten Qualitätsmängel nicht von sich aus zu beheben vermögen. \*
 
-<sup>3</sup> Das Departement Bildung, Kultur und Sport kann auf Antrag der Schulevaluationskommission, des Inspektorats oder der betreffenden Schulpflege selber eine ausserordentliche Schulevaluation zur Überprüfung der Massnahmenumsetzung anordnen.
+<sup>3</sup> Das Departement Bildung, Kultur und Sport kann auf Antrag der Schulevaluationskommission oder der betreffenden Schulpflege selber eine ausserordentliche Schulevaluation zur Überprüfung der Massnahmenumsetzung anordnen. \*
 
 ###### § 27 Weitergabe und Veröffentlichung von Berichten
 
@@ -313,36 +294,82 @@ Dr. Grünenfelder
 | 27.06.2012 | 01.08.2013 | § 29 | aufgehoben | 2012/7-08 |
 | 27.06.2012 | 01.08.2013 | Anhang 1 | aufgehoben | 2012/7-08 |
 | 17.12.2014 | 01.08.2015 | § 15 | aufgehoben | 2014/6-22 |
+| 26.10.2016 | 01.01.2017 | § 1 Abs. 1 | geändert | 2016/7-28 |
+| 26.10.2016 | 01.01.2017 | § 3 Abs. 1 | geändert | 2016/7-28 |
+| 26.10.2016 | 01.01.2017 | Titel 5. | geändert | 2016/7-28 |
+| 26.10.2016 | 01.01.2017 | § 13 | aufgehoben | 2016/7-28 |
+| 26.10.2016 | 01.01.2017 | § 14 | Titel geändert | 2016/7-28 |
+| 26.10.2016 | 01.01.2017 | § 14 Abs. 1 | geändert | 2016/7-28 |
+| 26.10.2016 | 01.01.2017 | § 14 Abs. 2 | aufgehoben | 2016/7-28 |
+| 26.10.2016 | 01.01.2017 | Titel 5.2. | aufgehoben | 2016/7-28 |
+| 26.10.2016 | 01.01.2017 | § 16 Abs. 1 | geändert | 2016/7-28 |
+| 26.10.2016 | 01.01.2017 | § 17 | aufgehoben | 2016/7-28 |
+| 26.10.2016 | 01.01.2017 | § 18 Abs. 1 | geändert | 2016/7-28 |
+| 26.10.2016 | 01.01.2017 | § 18 Abs. 1, lit. a) | geändert | 2016/7-28 |
+| 26.10.2016 | 01.01.2017 | § 18 Abs. 1, lit. b) | geändert | 2016/7-28 |
+| 26.10.2016 | 01.01.2017 | § 18 Abs. 2 | aufgehoben | 2016/7-28 |
+| 26.10.2016 | 01.01.2017 | Titel 5.3. | aufgehoben | 2016/7-28 |
+| 26.10.2016 | 01.01.2017 | § 19 | aufgehoben | 2016/7-28 |
+| 26.10.2016 | 01.01.2017 | § 20 | aufgehoben | 2016/7-28 |
+| 26.10.2016 | 01.01.2017 | § 22 Abs. 2 | geändert | 2016/7-28 |
+| 26.10.2016 | 01.01.2017 | § 24 Abs. 2 | geändert | 2016/7-28 |
+| 26.10.2016 | 01.01.2017 | § 24 Abs. 3 | aufgehoben | 2016/7-28 |
+| 26.10.2016 | 01.01.2017 | § 26 Abs. 1 | geändert | 2016/7-28 |
+| 26.10.2016 | 01.01.2017 | § 26 Abs. 2 | geändert | 2016/7-28 |
+| 26.10.2016 | 01.01.2017 | § 26 Abs. 3 | geändert | 2016/7-28 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 23.11.2005 | 01.01.2006 | Erstfassung | 2005 S. 726 |
+| § 1 Abs. 1 | 26.10.2016 | 01.01.2017 | geändert | 2016/7-28 |
 | § 2 Abs. 1 | 17.11.2010 | 01.01.2011 | geändert | 2010/5-33 |
 | § 2 Abs. 1, lit. a) | 17.11.2010 | 01.01.2011 | aufgehoben | 2010/5-33 |
 | § 2 Abs. 1, lit. b) | 17.11.2010 | 01.01.2011 | aufgehoben | 2010/5-33 |
 | § 2 Abs. 1, lit. c) | 17.11.2010 | 01.01.2011 | aufgehoben | 2010/5-33 |
 | § 2 Abs. 1, lit. d) | 17.11.2010 | 01.01.2011 | aufgehoben | 2010/5-33 |
 | § 2 Abs. 1, lit. e) | 17.11.2010 | 01.01.2011 | aufgehoben | 2010/5-33 |
+| § 3 Abs. 1 | 26.10.2016 | 01.01.2017 | geändert | 2016/7-28 |
 | § 10 | 27.06.2012 | 01.08.2013 | aufgehoben | 2012/7-08 |
 | § 11 | 27.06.2012 | 01.08.2013 | aufgehoben | 2012/7-08 |
+| Titel 5. | 26.10.2016 | 01.01.2017 | geändert | 2016/7-28 |
+| § 13 | 26.10.2016 | 01.01.2017 | aufgehoben | 2016/7-28 |
 | § 13 Abs. 4 | 08.11.2006 | 01.01.2007 | eingefügt | 2006 S. 232 |
 | § 13 Abs. 4 | 27.06.2012 | 01.08.2013 | aufgehoben | 2012/7-08 |
+| § 14 | 26.10.2016 | 01.01.2017 | Titel geändert | 2016/7-28 |
+| § 14 Abs. 1 | 26.10.2016 | 01.01.2017 | geändert | 2016/7-28 |
+| § 14 Abs. 2 | 26.10.2016 | 01.01.2017 | aufgehoben | 2016/7-28 |
+| Titel 5.2. | 26.10.2016 | 01.01.2017 | aufgehoben | 2016/7-28 |
 | § 15 | 17.12.2014 | 01.08.2015 | aufgehoben | 2014/6-22 |
+| § 16 Abs. 1 | 26.10.2016 | 01.01.2017 | geändert | 2016/7-28 |
+| § 17 | 26.10.2016 | 01.01.2017 | aufgehoben | 2016/7-28 |
+| § 18 Abs. 1 | 26.10.2016 | 01.01.2017 | geändert | 2016/7-28 |
+| § 18 Abs. 1, lit. a) | 26.10.2016 | 01.01.2017 | geändert | 2016/7-28 |
+| § 18 Abs. 1, lit. b) | 26.10.2016 | 01.01.2017 | geändert | 2016/7-28 |
+| § 18 Abs. 2 | 26.10.2016 | 01.01.2017 | aufgehoben | 2016/7-28 |
+| Titel 5.3. | 26.10.2016 | 01.01.2017 | aufgehoben | 2016/7-28 |
+| § 19 | 26.10.2016 | 01.01.2017 | aufgehoben | 2016/7-28 |
+| § 20 | 26.10.2016 | 01.01.2017 | aufgehoben | 2016/7-28 |
 | § 22 Abs. 1, lit. b) | 17.11.2010 | 01.01.2011 | aufgehoben | 2010/5-33 |
 | § 22 Abs. 2 | 17.11.2010 | 01.01.2011 | geändert | 2010/5-33 |
+| § 22 Abs. 2 | 26.10.2016 | 01.01.2017 | geändert | 2016/7-28 |
 | § 22 Abs. 3 | 17.11.2010 | 01.01.2011 | eingefügt | 2010/5-33 |
 | § 24 Abs. 1 | 17.11.2010 | 01.01.2011 | geändert | 2010/5-33 |
 | § 24 Abs. 1, lit. a) | 17.11.2010 | 01.01.2011 | eingefügt | 2010/5-33 |
 | § 24 Abs. 1, lit. b) | 17.11.2010 | 01.01.2011 | eingefügt | 2010/5-33 |
 | § 24 Abs. 1, lit. c) | 17.11.2010 | 01.01.2011 | eingefügt | 2010/5-33 |
 | § 24 Abs. 2 | 17.11.2010 | 01.01.2011 | geändert | 2010/5-33 |
+| § 24 Abs. 2 | 26.10.2016 | 01.01.2017 | geändert | 2016/7-28 |
 | § 24 Abs. 3 | 17.11.2010 | 01.01.2011 | geändert | 2010/5-33 |
 | § 24 Abs. 3 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-08 |
+| § 24 Abs. 3 | 26.10.2016 | 01.01.2017 | aufgehoben | 2016/7-28 |
 | § 24 Abs. 4 | 17.11.2010 | 01.01.2011 | aufgehoben | 2010/5-33 |
 | § 24a | 17.11.2010 | 01.01.2011 | eingefügt | 2010/5-33 |
 | § 26 Abs. 1 | 17.11.2010 | 01.01.2011 | geändert | 2010/5-33 |
+| § 26 Abs. 1 | 26.10.2016 | 01.01.2017 | geändert | 2016/7-28 |
+| § 26 Abs. 2 | 26.10.2016 | 01.01.2017 | geändert | 2016/7-28 |
+| § 26 Abs. 3 | 26.10.2016 | 01.01.2017 | geändert | 2016/7-28 |
 | § 27 Abs. 1 | 17.11.2010 | 01.01.2011 | geändert | 2010/5-33 |
 | § 27 Abs. 2 | 17.11.2010 | 01.01.2011 | eingefügt | 2010/5-33 |
 | § 28 | 27.06.2012 | 01.08.2013 | aufgehoben | 2012/7-08 |
