@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "331"
 title: "Straf- und Justizvollzugsgesetz"
 lang: "de"
-version: "2016-11-07"
-source: "https://www.lexfind.ch/tolv/125207/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/125210/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22445"
 format: "pdf"
 ---
@@ -387,11 +387,10 @@ sofortigen Vollzugsantritt einverstanden, teilt das Gericht dem Amt
 diesen Entscheid unter Beilage der Akten unverzüglich mit.
 
 § 26.15 1 Nach rechtskräftiger Verurteilung einer Person und bei Bekanntgabe
-Vollzugsanordnungen in hängigen Verfahren stellen Strafverfolgungs- von Personenbehörden und Gerichte der für den Vollzug zuständigen Amtsstelle auf daten
-An Amtsderen Verlangen sämtliche für den Vollzug erforderlichen Akten zu. a.
+Vollzugsanordnungen in hängigen Verfahren stellen Strafverfolgungs- von Personenan Amtsbehörden und Gerichte der für den Vollzug zuständigen Amtsstelle auf daten
 stellen und
-2 Mit dem Vollzug Beauftragte sind im Rahmen ihrer Tätigkeit be- Betroffene
-rechtigt, alle über eine Person angelegten Untersuchungs-, Gerichtsund Vollzugsakten einzusehen, sofern dies für ihre konkrete Aufgabenerfüllung geeignet und erforderlich ist.
+deren Verlangen sämtliche für den Vollzug erforderlichen Akten zu. Betroffene18
+2 Mit dem Vollzug Beauftragte sind im Rahmen ihrer Tätigkeit berechtigt, alle über eine Person angelegten Untersuchungs-, Gerichtsund Vollzugsakten einzusehen, sofern dies für ihre konkrete Aufgabenerfüllung geeignet und erforderlich ist.
 3 Ärztliche Mitarbeitende der für den Vollzug zuständigen Amtsstelle und in ihrem Auftrag tätige Ärztinnen und Ärzte sind zur Einsichtnahme in die Patientendokumentation und ärztlichen Berichte
 über Personen, die sich im Straf- oder Massnahmenvollzug befinden,
 berechtigt, wenn dies für ihre Aufgabenerfüllung notwendig ist.
@@ -401,16 +400,19 @@ auf Zugang zu ihrer Patientendokumentation.
 5 Die Vollzugsakten umfassen nebst den grundlegenden Akten des
 Untersuchungs- und Gerichtsverfahrens die für das Vollzugsverfahren
 wesentlichen Gutachten, Berichte, Protokolle und Verfügungen.
-§ 27. 1 Folgende Personen werden auf schriftliches Gesuch hin b. An Dritte
-über den Straf- und Massnahmenantritt einer verurteilten Person, ihre
-Beurlaubung, Versetzung und Entlassung orientiert:
-a. Opfer von Straftaten des Verurteilten, wenn diese Taten sie in ihrer
-körperlichen, sexuellen oder psychischen Integrität beeinträchtigten,
-b. andere Personen, die gegenüber der verurteilten Person ein höheres
-schutzwürdiges Interesse an der Information nachweisen können.
-2 Die Verurteilten werden über die Mitteilung nicht informiert.
+§ 27.19
 § 27 a.14 1 Die für den Vollzug zuständige Amtsstelle bewahrt ihre AktenAkten nach Abschluss des Vollzugsverfahrens während 15 Jahren auf. aufbewahrung
 2 Der Regierungsrat beschränkt durch Verordnung die Zugriffsrechte für die Zeit nach Ablauf von zehn Jahren.
+§ 27 b.14 Die für den Vollzug zuständige Amtsstelle gewährt fol- Zugriff auf
+genden Stellen direkten elektronischen Zugriff auf die Vollzugsdaten, Vollzugsdaten
+einschliesslich Personendaten und besonderer Personendaten, von hän- a. Zugriffsberechtigte
+gigen und abgeschlossenen Verfahren:
+a. den Strafverfolgungsbehörden gemäss § 86 Abs. 1 lit. b und c GOG5,
+b. der Kantonspolizei und den kommunalen Polizeien.
+§ 27 c.14 1 Der Zugriff ist zulässig, wenn die Daten der berechtig- b. Vorausten Amtsstelle wesentliche Aufschlüsse geben können, insbesondere setzungen
+und Umfang
+zur Erforschung des Aufenthaltsortes von Personen.
+des Zugriffs
 
 1. 1. 17 - 95
 
@@ -420,21 +422,6 @@ schutzwürdiges Interesse an der Information nachweisen können.
 
 Straf- und Justizvollzugsgesetz (StJVG)
 
-Zugriff auf
-Vollzugsdaten
-a. Zugriffsberechtigte
-
-§ 27 b.14 Die für den Vollzug zuständige Amtsstelle gewährt folgenden Stellen direkten elektronischen Zugriff auf die Vollzugsdaten,
-einschliesslich Personendaten und besonderer Personendaten, von hängigen und abgeschlossenen Verfahren:
-a. den Strafverfolgungsbehörden gemäss § 86 Abs. 1 lit. b und c GOG5,
-b. der Kantonspolizei und den kommunalen Polizeien.
-
-b. Voraussetzungen
-und Umfang
-des Zugriffs
-
-§ 27 c.14 1 Der Zugriff ist zulässig, wenn die Daten der berechtigten Amtsstelle wesentliche Aufschlüsse geben können, insbesondere
-zur Erforschung des Aufenthaltsortes von Personen.
 2 Der Regierungsrat stellt sicher, dass der Zugriff der berechtigten
 Amtsstelle auf die für ihre Aufgabenerfüllung notwendigen Daten
 beschränkt ist.
@@ -453,6 +440,8 @@ werden.10
 2 Betrifft eine Anordnung Vollzugsöffnungen gemäss Art. 75 a Abs. 2
 StGB6 gegenüber einer verwahrten oder zu lebenslänglicher Freiheitsstrafe verurteilten Person, ist die Oberstaatsanwaltschaft zur Erhebung
 von Rechtsmitteln legitimiert.
+3 Betrifft die Anordnung der Vollzugsöffnung eine Person, die eine
+Tat gemäss Art. 64 Abs. 1 StGB6 begangen hat, hat die Oberstaatsanwaltschaft im Beschwerdeverfahren vor Verwaltungsgericht Parteistellung.17
 
 Aufsichtsbeschwerde
 
@@ -462,13 +451,19 @@ führen.
 Vollzugsverordnung
 
 § 31. 1 Der Regierungsrat regelt durch Verordnung:
-die Verfahren zur Vorbereitung, Durchführung und Beendigung
+a. die Verfahren zur Vorbereitung, Durchführung und Beendigung
 der gemeinnützigen Arbeit, der Freiheitsstrafen und Massnahmen
 sowie des vorzeitigen Straf- und Massnahmeantritts,
 b. den Vollzug freiheitsentziehender Sanktionen in staatlichen Einrichtungen, insbesondere die Rechte und Pflichten der Verurteilten im Anstaltsalltag,
 c. die Durchführung der Bewährungshilfe und der Weisungskontrolle,
-d.12 die Einzelheiten bei Übertragung von Vollzugsaufgaben an Private gemäss § 17,
-a.
+12
+d. die Einzelheiten bei Übertragung von Vollzugsaufgaben an Private gemäss § 17,
+e. die Einzelheiten der Verpflichtung der verurteilten Person zur
+teilweisen Kostenübernahme gemäss Art. 380 StGB6,
+12
+f.
+Einzelheiten zum Disziplinarrecht.
+2 Der Regierungsrat kann durch Verordnung in sinngemässer Anwendung von § 123 GOG5 Regelungen über die Bestellung von Sachverständigen erlassen.11
 
 10
 
@@ -476,12 +471,6 @@ Straf- und Justizvollzugsgesetz (StJVG)
 
 331
 
-e.
-
-die Einzelheiten der Verpflichtung der verurteilten Person zur
-teilweisen Kostenübernahme gemäss Art. 380 StGB6,
-f.12 Einzelheiten zum Disziplinarrecht.
-2 Der Regierungsrat kann durch Verordnung in sinngemässer Anwendung von § 123 GOG5 Regelungen über die Bestellung von Sachverständigen erlassen.11
 § 32. Der Regierungsrat kann mit andern Kantonen Vereinbarun- Interkantonale
 Vereinbarungen
 gen treffen
@@ -507,6 +496,9 @@ haben.
 § 35.12 Entscheide, die nicht gemäss Art. 43 JStPO9 anfechtbar Rechtsmittel
 sind, können gemäss dem Verwaltungsrechtspflegegesetz4 angefochten
 werden.
+§ 35 a.11 Entziehen sich Jugendliche dem Vollzug der Schutzmass- Sicherung des
+nahme oder Strafe durch Flucht oder widersetzen sie sich ihm beharr- Sanktionenlich, kann die Jugendanwältin oder der Jugendanwalt sie vorüber- vollzugs
+gehend in Haft setzen.
 
 1. 1. 17 - 95
 
@@ -515,11 +507,6 @@ werden.
 331
 
 Straf- und Justizvollzugsgesetz (StJVG)
-
-Sicherung des
-Sanktionenvollzugs
-
-§ 35 a.11 Entziehen sich Jugendliche dem Vollzug der Schutzmassnahme oder Strafe durch Flucht oder widersetzen sie sich ihm beharrlich, kann die Jugendanwältin oder der Jugendanwalt sie vorübergehend in Haft setzen.
 
 Disziplinarrecht
 a. Grundsatz
@@ -561,13 +548,17 @@ Institutionen
 § 35 d.11 In offenen Institutionen sind die Disziplinarmassnahmen
 des Zellen- oder Zimmereinschlusses sowie des Arrestes gemäss § 35 c
 Abs. 1 lit. i nicht zulässig.
+
+Strafvollzugskosten
+
+§ 36. Die Direktion entscheidet auf Antrag der Jugendanwaltschaft über den Beitrag von Verurteilten an die Strafvollzugskosten.
+
 12
 
 Straf- und Justizvollzugsgesetz (StJVG)
 
 331
 
-§ 36. Die Direktion entscheidet auf Antrag der Jugendanwalt- Strafvollzugsschaft über den Beitrag von Verurteilten an die Strafvollzugskosten. kosten
 § 37. Die Direktion erhebt aufgrund der Abklärungen und des MassnahmeAntrages der Jugendanwaltschaft von Verurteilten und ihren Eltern vollzugskosten
 angemessene Ersatzleistungen. Versicherungsleistungen und Schulbeiträge, auf welche Verurteilte einen Rechtsanspruch haben, werden
 zur Kostendeckung verwendet.
@@ -606,6 +597,7 @@ OS 61, 391. Inkrafttreten: 1. Januar 2007 (OS 61, 420).
 ABl 2005, 1483.
 3 Obsolet.
 4 LS 175.2.
+5 LS 211.1.
 2
 
 1. 1. 17 - 95
@@ -614,13 +606,12 @@ ABl 2005, 1483.
 
 331
 
-5
+6
 
 Straf- und Justizvollzugsgesetz (StJVG)
 
-LS 211.1.
 SR 311.0.
-7 SR 311.1.
+SR 311.1.
 8 SR 312.0.
 9 SR 312.1.
 10 Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
@@ -638,6 +629,12 @@ Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 577; ABl 2009,
 15 Fassung gemäss G über die in der Direktion der Justiz und des Innern verwendeten Personendaten vom 27. Oktober 2014 (OS 71, 163; ABl 2013-1115). In Kraft seit 1. Juli 2016.
 16 Eingefügt durch G vom 7. November 2016 (OS 71, 459; ABl 2016-06-24). In
 Kraft seit 7. November 2016 (ABl 2016-11-18).
-6
+17 Eingefügt durch G vom 6. Juni 2016 (OS 71, 461; ABl 2015-11-20). In Kraft
+seit 1. Januar 2017.
+18 Fassung gemäss G vom 6. Juni 2016 (OS 71, 461; ABl 2015-11-20). In Kraft seit
+1. Januar 2017.
+19 Aufgehoben durch G vom 6. Juni 2016 (OS 71, 461; ABl 2015-11-20). In Kraft
+seit 1. Januar 2017.
+7
 
 14
