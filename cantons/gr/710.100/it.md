@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.100"
 title: "Gesetz über den Finanzhaushalt des Kantons Graubünden"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/43721/it"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/245027/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8140"
 format: "pdf"
 ---
@@ -13,9 +13,9 @@ format: "pdf"
 
 Legge sulla gestione finanziaria del Cantone dei Grigioni
 (LGF)
-del 19 ottobre 2011 (stato 1 gennaio 2016)
+del 19 ottobre 2011 (stato 1 gennaio 2017)
 
-Il Gran Consiglio del Cantone dei Grigioni 1),
+Il Gran Consiglio del Cantone dei Grigioni1),
 visto l'art. 31 cpv. 1 della Costituzione cantonale2), visto il messaggio del Governo
 del 21 giugno 20113),
 decide:
@@ -25,7 +25,7 @@ Art. 1
 Campo d'applicazione
 1
 La presente legge fa stato per le autorità cantonali e l'amministrazione, per i loro
-istituti non autonomi, nonché per il Tribunale cantonale e il Tribunale amministrativo.
+istituti non autonomi, i tribunali, nonché le autorità di conciliazione. *
 2
 Per gli istituti autonomi cantonali di diritto pubblico, nonché per la Cassa cantonale
 di disoccupazione le direttive sulla conduzione della gestione finanziaria fanno stato
@@ -68,7 +68,7 @@ Le entrate sono pagamenti di terzi che incrementano i beni patrimoniali o che ve
 2
 Un'uscita è un vincolo di beni patrimoniali per l'adempimento di compiti pubblici. *
 3
-Un investimento è una pratica finanziaria con la quale viene creato un valore libe ramente realizzabile.
+Un investimento è una pratica finanziaria con la quale viene creato un valore liberamente realizzabile.
 Art. 4
 Uscite liberamente determinabili e vincolate
 1
@@ -86,20 +86,20 @@ La gestione finanziaria si conforma ai principi della legalità, dell'equilibrio
 gestione finanziaria, della parsimonia, dell'urgenza, dell'economicità, della causalità,
 del compenso dei vantaggi, del divieto della destinazione vincolata di imposte principali e dell'orientamento ai risultati.
 2
-L'allestimento del preventivo si orienta ai principi dell'annualità, della specificazio ne, dell'universalità, dell'essenzialità, del confronto e dell'espressione al lordo.
+L'allestimento del preventivo si orienta ai principi dell'annualità, della specificazione, dell'universalità, dell'essenzialità, del confronto e dell'espressione al lordo.
 Art. 6
 Equilibrio della gestione finanziaria
 1
 A medio termine il risultato del conto economico deve essere equilibrato.
 2
-A medio termine l'aumento delle spese del Cantone non può essere percentualmen te superiore rispetto all'incremento economico.
+A medio termine l'aumento delle spese del Cantone non può essere percentualmente superiore rispetto all'incremento economico.
 3
 In tempi favorevoli dal profilo congiunturale si deve mirare a eccedenze dei ricavi
 nel conto economico, per quanto siano necessarie a coprire i disavanzi in tempi fi nanziariamente difficili.
 Art. 7
 Disavanzo di bilancio
 1
-Se il bilancio presenta un disavanzo di bilancio, questo va ammortizzato annual mente di almeno il 20 per cento del valore residuo. I relativi importi devono essere
+Se il bilancio presenta un disavanzo di bilancio, questo va ammortizzato annualmente di almeno il 20 per cento del valore residuo. I relativi importi devono essere
 considerati nel preventivo.
 2
 
@@ -112,7 +112,7 @@ a referendum.
 Art. 9
 Piano finanziario
 1
-Il piano finanziario serve alla pianificazione e alla gestione a medio termine di prestazioni e finanze. Esso deve essere rielaborato ogni anno ai sensi di una pianifica zione continua.
+Il piano finanziario serve alla pianificazione e alla gestione a medio termine di prestazioni e finanze. Esso deve essere rielaborato ogni anno ai sensi di una pianificazione continua.
 Art. 10
 Preventivo
 1
@@ -142,7 +142,7 @@ il piano contabile del modello contabile armonizzato 2 (MCA2).
 Art. 12
 Affari straordinari
 1
-Spese e ricavi, nonché uscite ed entrate per investimenti sono considerati straordi nari se non sono prevedibili e se si sottraggono a possibilità d'influsso e di controllo
+Spese e ricavi, nonché uscite ed entrate per investimenti sono considerati straordinari se non sono prevedibili e se si sottraggono a possibilità d'influsso e di controllo
 oppure se non rientrano nel settore operativo.
 2
 Si considerano spese straordinarie anche:
@@ -174,7 +174,7 @@ lo specchietto degli investimenti;
 f)
 ulteriori indicazioni importanti per la valutazione della situazione patrimoniale, finanziaria e dei ricavi, degli impegni e dei rischi finanziari.
 2
-Nello specchietto delle partecipazioni vanno elencati tutti gli istituti di diritto pubblico il cui ente responsabile è l'ente pubblico. Vanno inoltre indicate tutte le orga nizzazioni nelle quali esiste una partecipazione determinante o che possono essere
+Nello specchietto delle partecipazioni vanno elencati tutti gli istituti di diritto pubblico il cui ente responsabile è l'ente pubblico. Vanno inoltre indicate tutte le organizzazioni nelle quali esiste una partecipazione determinante o che possono essere
 influenzate in modo determinante.
 3
 Nello specchietto delle garanzie vanno indicate tutte le organizzazioni nei confronti
@@ -241,7 +241,7 @@ I crediti di preventivo non utilizzati decadono alla fine dell'anno d'esercizio.
 Art. 19
 Blocco temporaneo
 1
-Spese o uscite prevedibili per le quali al momento della deliberazione sul preventi vo manca ancora l'approvazione giuridicamente vincolante, vanno inserite nel preventivo con un blocco temporaneo. Esse rimangono bloccate fino al momento
+Spese o uscite prevedibili per le quali al momento della deliberazione sul preventivo manca ancora l'approvazione giuridicamente vincolante, vanno inserite nel preventivo con un blocco temporaneo. Esse rimangono bloccate fino al momento
 dell'entrata in vigore della base giuridica.
 Art. 20
 Credito suppletivo
@@ -249,12 +249,11 @@ Credito suppletivo
 Il credito suppletivo è il complemento di un credito di preventivo non sufficiente.
 2
 Se un compito deve essere svolto ancora nell'anno in corso, ma manca un credito di
-preventivo oppure esso non è sufficiente, prima di contrarre ogni nuovo impegno
-deve essere richiesto un credito suppletivo.
+preventivo oppure esso non è sufficiente, prima di contrarre ogni nuovo impegno deve essere richiesto un credito suppletivo.
 3
 Un credito suppletivo non è necessario:
 a)
-per le uscite il cui scopo, entità e momento sono fissati in base a diritto federa le, decisione popolare, legge, ordinanza o decisione del Gran Consiglio;
+per le uscite il cui scopo, entità e momento sono fissati in base a diritto federale, decisione popolare, legge, ordinanza o decisione del Gran Consiglio;
 b)
 per le uscite a seguito di una decisione giudiziaria;
 c)
@@ -270,7 +269,7 @@ Esenzione dalla richiesta di crediti suppletivi per il Cantone
 1
 In caso di crediti individuali del Cantone non è inoltre necessario un credito suppletivo:
 a)
-per le uscite supplementari fino a 50 000 franchi oppure, se superano tale importo, fino al 2 per cento per ciascun credito individuale;
+per le uscite supplementari fino a 50 000 franchi oppure, se superano tale im porto, fino al 2 per cento per ciascun credito individuale;
 5
 
 710.100
@@ -290,7 +289,7 @@ Sono possibili finanziamenti speciali se dei mezzi sono vincolati per legge
 all'adempimento di determinati compiti pubblici.
 2
 Spese e ricavi dei finanziamenti speciali vengono registrati nel conto economico, le
-uscite e le entrate per investimenti nel conto degli investimenti. I saldi dei finanzia menti speciali vengono inseriti a bilancio.
+uscite e le entrate per investimenti nel conto degli investimenti. I saldi dei finanziamenti speciali vengono inseriti a bilancio.
 3
 Gli anticipi per finanziamenti speciali sono consentiti solo provvisoriamente, se la
 legge non dispone altrimenti.
@@ -299,7 +298,7 @@ Fondazioni
 1
 L'esecutivo accetta fondazioni dipendenti quali lasciti, legati e fondi di terzi.
 2
-Se la loro destinazione viene meno, non può più essere perseguita in modo adeguato o se una fondazione dipendente dispone solo di scarsi mezzi, l'esecutivo le rag gruppa con altri lasciti o fondazioni dipendenti oppure le scioglie.
+Se la loro destinazione viene meno, non può più essere perseguita in modo adeguato o se una fondazione dipendente dispone solo di scarsi mezzi, l'esecutivo le raggruppa con altri lasciti o fondazioni dipendenti oppure le scioglie.
 3
 Il Cantone può costituire una fondazione collettiva indipendente. Esso può trasferire fondazioni dipendenti che dispongono di scarsi mezzi in questa fondazione collettiva.
 4
@@ -312,18 +311,19 @@ Scopo e standard
 La presentazione dei conti trasmette un'immagine della gestione finanziaria che
 corrisponde alla situazione patrimoniale, finanziaria e di reddito effettiva.
 2
-Per le istituzioni che ricevono considerevoli sussidi d'esercizio, l'esecutivo può fis sare i principi generalmente riconosciuti della presentazione dei conti validi per esse.
+Per le istituzioni che ricevono considerevoli sussidi d'esercizio, l'esecutivo può fissare i principi generalmente riconosciuti della presentazione dei conti validi per esse.
 Art. 25
 Principi
 1
-La presentazione dei conti si orienta ai principi dell'espressione al lordo, della limi tazione del periodo, della continuità, dell'essenzialità, della chiarezza, dell'affidabili tà, della possibilità di confronto e della costanza.
+La presentazione dei conti si orienta ai principi dell'espressione al lordo, della limitazione del periodo, della continuità, dell'essenzialità, della chiarezza, dell'affidabilità, della possibilità di confronto e della costanza.
 
 6
 
 710.100
 2
 
-Tutti gli averi e gli impegni vanno registrati correntemente secondo il principio della scadenza.
+Tutti gli averi e gli impegni vanno registrati correntemente secondo il principio
+della scadenza.
 3
 …*
 Art. 26
@@ -476,7 +476,7 @@ misure necessarie, procedere ad azioni legali e contrarre impegni.
 2
 Se l'adempimento di un compito richiede la cooperazione di diversi Cantoni, il Governo è autorizzato a stipulare i relativi accordi o concordati.
 3
-Il Governo è autorizzato a stipulare accordi con i comuni, in via analoga e comple mentare agli accordi di programma secondo il capoverso 1. Esso trasmette ai comuni
+Il Governo è autorizzato a stipulare accordi con i comuni, in via analoga e complementare agli accordi di programma secondo il capoverso 1. Esso trasmette ai comuni
 i sussidi federali ottenuti a questo scopo.
 
 9
@@ -507,6 +507,13 @@ necessario un credito suppletivo.
 Per quanto necessario per il settore giudiziario, il Tribunale cantonale e il Tribunale
 amministrativo possono, dopo aver sentito il Dipartimento delle finanze e dei comuni e il Controllo delle finanze, emanare tramite ordinanza disposizioni derogatorie di
 diritto finanziario.
+Art. 39a *
+Tribunali regionali e autorità di conciliazione
+1
+Il Tribunale cantonale disciplina in un'ordinanza la competenza decisionale relativa
+ai crediti e ulteriori disposizioni relative al diritto in materia di finanze concernenti i
+tribunali regionali e le autorità di conciliazione dopo aver sentito il Dipartimento
+delle finanze e dei comuni, il Controllo delle finanze, i tribunali regionali e le autori tà di conciliazione.
 
 8. Sussidi cantonali
 Art. 40
@@ -516,6 +523,10 @@ Per quanto beneficiari e ammontare dei sussidi non siano prescritti dalla legge,
 sussidi vengono in linea di massima accordati mediante decisione dell'autorità competente.
 2
 Per quanto opportuno, i sussidi possono essere accordati anche mediante un contratto di diritto pubblico e vincolati a un mandato di prestazioni. Simili contratti de vono contenere una clausola di disdetta oppure essere a tempo determinato. *
+
+10
+
+710.100
 Art. 41
 Riduzioni lineari di sussidi
 1
@@ -525,10 +536,6 @@ Consiglio può decidere, sulla base di un'ordinanza, di ridurre fino a un massim
 normativi cantonali.
 2
 Esso designa i sussidi soggetti alla riduzione e fissa l'ammontare della stessa.
-
-10
-
-710.100
 Art. 42
 Principi di strutturazione
 1
@@ -574,6 +581,9 @@ impiego parsimonioso ed economico e circa l'effetto conseguito.
 3
 Chi chiede diversi sussidi per il medesimo progetto, deve comunicarlo alle autorità
 competenti.
+11
+
+710.100
 Art. 45
 Perenzione
 1
@@ -581,16 +591,11 @@ Il diritto al sussidio viene meno, se l'inizio dei lavori o della costruzione op
 l'ordinazione avvengono prima della garanzia del sussidio o prima dell'approvazione
 secondo i capoversi 2 e 3, oppure se modifiche essenziali con o senza conseguenze
 sui costi, effettuate durante la realizzazione, non sono state precedentemente approvate dall'autorità competente.
-
-11
-
-710.100
 2
-
 L'autorità competente per la concessione di sussidi può eccezionalmente rilasciare
-l'autorizzazione per un inizio dei lavori anticipato, se ciò è previsto in un atto norma tivo. Questa autorizzazione non dà diritto ad alcuna concessione di sussidi.
+l'autorizzazione per un inizio dei lavori anticipato, se ciò è previsto in un atto normativo. Questa autorizzazione non dà diritto ad alcuna concessione di sussidi.
 3
-Se va effettuato un immediato acquisto sostitutivo non prevedibile, il servizio com petente può autorizzare un'ordinazione su riserva della garanzia di sussidio.
+Se va effettuato un immediato acquisto sostitutivo non prevedibile, il servizio competente può autorizzare un'ordinazione su riserva della garanzia di sussidio.
 Art. 46
 Riduzione e rimborso
 1
@@ -598,7 +603,7 @@ In caso di mancato adempimento o di adempimento insufficiente degli oneri e dell
 condizioni, i sussidi devono essere adeguatamente ridotti o ne deve essere chiesto il
 rimborso.
 2
-I sussidi percepiti ingiustamente, destinati ad altro scopo oppure non necessari, de vono essere rimborsati con gli interessi.
+I sussidi percepiti ingiustamente, destinati ad altro scopo oppure non necessari, devono essere rimborsati con gli interessi.
 3
 Il rimborso può essere fatto valere entro un anno dall'accertamento. Il diritto al rimborso si prescrive 20 anni dopo il versamento dei sussidi. Restano riservati termini
 di prescrizione legali più lunghi.
@@ -631,13 +636,13 @@ vigilanza finanziaria del 30 agosto 2007.
 710.100
 Art. 50
 
-Modifica del diritto previgente1)
+Modifica del diritto previgente4)
 
 Art. 51
 Modifica del diritto previgente per adeguamenti terminologici
 1
 La modifica di leggi per la ripresa dei nuovi termini del MCA2 è disciplinata
-nell'appendice2).
+nell'appendice5).
 2
 Se ordinanze del Gran Consiglio non corrispondono alle direttive dell'articolo 32
 capoverso 1 della Costituzione cantonale, il Gran Consiglio può adeguarle per quanto lo richieda la conformità con la terminologia del MCA2.
@@ -655,13 +660,13 @@ dei beni patrimoniali, degli accantonamenti, delle voci della limitazione contab
 dei beni amministrativi del Cantone ad eccezione dei contributi per investimenti e
 delle strade.
 2
-Utili di rivalutazione dei beni finanziari e amministrativi, nonché utili o perdite dovute alla nuova valutazione degli accantonamenti e della limitazione contabile ven gono accreditati o addebitati direttamente al capitale proprio.
+Utili di rivalutazione dei beni finanziari e amministrativi, nonché utili o perdite do vute alla nuova valutazione degli accantonamenti e della limitazione contabile vengono accreditati o addebitati direttamente al capitale proprio.
 3
 I comuni non procedono a una nuova valutazione dei beni amministrativi.
 Art. 53a *
 Rinuncia al principio della limitazione d'imposta
 1
-Lo scioglimento della limitazione contabile attiva dovuta al principio della limita zione d'imposta viene addebitato direttamente al capitale proprio nell'anno dell'entrata in vigore dell'abrogazione dell'articolo 25 capoverso 3.
+Lo scioglimento della limitazione contabile attiva dovuta al principio della limitazione d'imposta viene addebitato direttamente al capitale proprio nell'anno dell'entrata in vigore dell'abrogazione dell'articolo 25 capoverso 3.
 Art. 53b *
 Scioglimento di accantonamenti per sussidi
 1
@@ -669,8 +674,8 @@ Lo scioglimento degli accantonamenti avvenuti a seguito di garanzie di sussidio
 viene accreditato direttamente al capitale proprio al momento dell'entrata in vigore
 della revisione parziale dell'articolo 47 capoverso 1.
 
-1)
-2)
+4)
+5)
 
 Le modifiche del diritto previgente non vengono indicate.
 L'appendice non è contenuta nella CSC, vedi FUC 2011, 3705 segg.
@@ -682,7 +687,7 @@ Art. 54
 Termine transitorio per i comuni
 1
 Ai comuni politici viene concesso un termine transitorio fino al 31 dicembre 2017
-per adeguare la loro gestione finanziaria alla legge. Fino a questo adeguamento ri mane valida la legge sulla gestione e sulla vigilanza finanziaria nella versione del 30
+per adeguare la loro gestione finanziaria alla legge. Fino a questo adeguamento rimane valida la legge sulla gestione e sulla vigilanza finanziaria nella versione del 30
 agosto 2007.
 2
 Il trasferimento di voci di bilancio e la nuova valutazione del bilancio vengono effettuati per il rispettivo momento dell'adeguamento.
@@ -696,12 +701,12 @@ Il conto annuale corrente al momento dell'entrata in vigore della presente legge
 Art. 56
 Referendum ed entrata in vigore
 1
-La presente legge è soggetta a referendum facoltativo 1).
+La presente legge è soggetta a referendum facoltativo6).
 2
-Il Governo stabilisce la data dell'entrata in vigore della presente legge 2).
+Il Governo stabilisce la data dell'entrata in vigore della presente legge7).
 
-1)
-2)
+6)
+7)
 
 14
 
@@ -725,6 +730,8 @@ Decisione
 15.12.2015
 15.12.2015
 15.12.2015
+02.02.2016
+02.02.2016
 
 Entrata in vigore
 01.12.2012
@@ -739,6 +746,8 @@ Entrata in vigore
 01.01.2016
 31.12.2015
 01.01.2016
+01.01.2017
+01.01.2017
 
 Elemento
 atto normativo
@@ -753,6 +762,8 @@ Art. 47 cpv. 1
 Art. 47 cpv. 2
 Art. 53a
 Art. 53b
+Art. 1 cpv. 1
+Art. 39a
 
 Cambiamento
 prima versione
@@ -767,6 +778,8 @@ modifica
 abrogazione
 introduzione
 introduzione
+modifica
+introduzione
 
 Rimando AGS
 2015-005
@@ -778,6 +791,8 @@ Rimando AGS
 2015-049
 2015-049
 2015-049
+2016-001
+2016-001
 
 15
 
@@ -786,12 +801,14 @@ Rimando AGS
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 1 cpv. 1
 Art. 1 cpv. 4
 Art. 3 cpv. 2
 Art. 21 cpv. 1, d)
 Art. 25 cpv. 3
 Art. 38 cpv. 1
 Art. 38 cpv. 2
+Art. 39a
 Art. 40 cpv. 2
 Art. 47 cpv. 1
 Art. 47 cpv. 2
@@ -802,12 +819,14 @@ Art. 53b
 
 Decisione
 19.10.2011
+02.02.2016
 13.01.2015
 15.12.2015
 15.12.2015
 15.12.2015
 04.12.2012
 04.12.2012
+02.02.2016
 15.12.2015
 15.12.2015
 15.12.2015
@@ -816,12 +835,14 @@ Decisione
 
 Entrata in vigore
 01.12.2012
+01.01.2017
 01.01.2016
 01.01.2016
 01.01.2016
 31.12.2015
 01.01.2013
 01.01.2013
+01.01.2017
 01.01.2016
 01.01.2016
 01.01.2016
@@ -833,9 +854,11 @@ prima versione
 modifica
 modifica
 modifica
+modifica
 abrogazione
 modifica
 modifica
+introduzione
 modifica
 modifica
 abrogazione
@@ -843,10 +866,12 @@ introduzione
 introduzione
 
 Rimando AGS
+2016-001
 2015-005
 2015-049
 2015-049
 2015-049
+2016-001
 2015-049
 2015-049
 2015-049

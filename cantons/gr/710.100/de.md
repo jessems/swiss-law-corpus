@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.100"
 title: "Gesetz über den Finanzhaushalt des Kantons Graubünden"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/43721/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/245027/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8140"
 format: "pdf"
 ---
@@ -12,19 +12,19 @@ format: "pdf"
 710.100
 
 Gesetz über den Finanzhaushalt des Kantons Graubünden
-(Finanzhaushaltsgesetz; FHG)
-Vom 19. Oktober 2011 (Stand 1. Januar 2016)
+(Finanzhaushaltsgesetz, FHG)
+Vom 19. Oktober 2011 (Stand 1. Januar 2017)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 31 Abs. 1 der Kantonsverfassung2),
-nach Einsicht in die Botschaft der Regierung vom 21. Juni 2011 3),
+nach Einsicht in die Botschaft der Regierung vom 21. Juni 20113),
 beschliesst:
 
 1. Allgemeine Bestimmungen
 Art. 1
 Geltungsbereich
 1
-Dieses Gesetz gilt für die kantonalen Behörden und die Verwaltung, deren unselbstständige Anstalten sowie für das Kantons- und das Verwaltungsgericht.
+Dieses Gesetz gilt für die kantonalen Behörden und die Verwaltung, deren unselbstständige Anstalten, die Gerichte sowie die Schlichtungsbehörden. *
 2
 Für die kantonalen selbstständigen öffentlich-rechtlichen Anstalten sowie für die
 kantonale Arbeitslosenkasse gelten die Vorgaben über die Führung des Finanzhaushaltes sinngemäss, soweit nicht besondere Bestimmungen gelten.
@@ -193,8 +193,7 @@ Ein Kredit ist die Ermächtigung, für einen bestimmten Zweck bis zu einem besti
 Kredite sind vor dem Eingehen neuer Verpflichtungen einzuholen und aufgrund
 sorgfältiger Schätzungen des voraussichtlichen Bedarfs festzulegen.
 3
-Kredite sind in Form von Verpflichtungs-, Zusatz-, Budget- oder Nachtragskrediten
-zu beschliessen.
+Kredite sind in Form von Verpflichtungs-, Zusatz-, Budget- oder Nachtragskrediten zu beschliessen.
 Art. 15
 Verpflichtungskredit
 1
@@ -249,7 +248,7 @@ Nachtragskredit
 1
 Der Nachtragskredit ist die Ergänzung eines nicht ausreichenden Budgetkredites.
 2
-Soll eine Aufgabe noch im laufenden Jahr erfüllt werden, fehlt aber ein Budgetkredit oder reicht er nicht aus, ist vor jeder neuen Verpflichtung ein Nachtragskredit an zufordern.
+Soll eine Aufgabe noch im laufenden Jahr erfüllt werden, fehlt aber ein Budgetkredit oder reicht er nicht aus, ist vor jeder neuen Verpflichtung ein Nachtragskredit anzufordern.
 3
 Kein Nachtragskredit ist nötig:
 a)
@@ -261,7 +260,8 @@ c)
 wenn durch den Aufschub einer Ausgabe bis zur Kreditgenehmigung Schaden
 zu erwarten ist;
 d)
-im Bereich der Personalaufwendungen für Kreditumlagerungen zwischen Verwaltungseinheiten;
+im Bereich der Personalaufwendungen für Kreditumlagerungen zwischen
+Verwaltungseinheiten;
 e)
 für Ausgaben, welche die Exekutive in eigener Kompetenz beschliessen kann.
 
@@ -359,7 +359,7 @@ Abschreibungen verwenden.
 Art. 29
 Grundsätze der Buchführung
 1
-Die Buchführung richtet sich nach den Grundsätzen der Vollständigkeit, der We sentlichkeit, der Richtigkeit, der Rechtzeitigkeit und der Nachprüfbarkeit.
+Die Buchführung richtet sich nach den Grundsätzen der Vollständigkeit, der Wesentlichkeit, der Richtigkeit, der Rechtzeitigkeit und der Nachprüfbarkeit.
 
 7
 
@@ -367,7 +367,7 @@ Die Buchführung richtet sich nach den Grundsätzen der Vollständigkeit, der We
 Art. 30
 Kosten und Leistungsrechnung für die kantonale Verwaltung
 1
-Die Dienststellen des Kantons haben eine zweckmässige Kosten- und Leistungs rechnung zu führen.
+Die Dienststellen des Kantons haben eine zweckmässige Kosten- und Leistungsrechnung zu führen.
 Art. 31
 Internes Kontrollsystem
 1
@@ -391,9 +391,9 @@ und den zweckmässigen Einsatz des Kontrollsystems in ihrem Zuständigkeitsberei
 Art. 32
 Finanzstatistischer Ausweis
 1
-Die Jahresrechnung enthält einen finanzstatistischen Ausweis. Dieser umfasst einen
-Zeitreihenvergleich und muss auf die Vorgaben der eidgenössischen Finanzstatistik
-abgestimmt, sowie zwischen Gemeinwesen gleicher Ebene sowie zwischen Gemeinwesen verschiedener Ebenen vergleichbar sein.
+Die Jahresrechnung enthält einen finanzstatistischen Ausweis. Dieser umfasst
+einen Zeitreihenvergleich und muss auf die Vorgaben der eidgenössischen Finanzstatistik abgestimmt, sowie zwischen Gemeinwesen gleicher Ebene sowie zwischen
+Gemeinwesen verschiedener Ebenen vergleichbar sein.
 2
 Die politischen Gemeinden, die Regional- und Gemeindeverbände sowie die Bürgergemeinden sind verpflichtet, dem Kanton die für eine zweckmässige Finanzstatistik benötigten Daten zu liefern.
 
@@ -432,7 +432,7 @@ Regierungsprogramm und Finanzplan
 1
 Der Finanzplan ist alle vier Jahre zusammen mit dem Regierungsprogramm zu erstellen.
 2
-Der Grosse Rat legt alle vier Jahre unter Beachtung der Haushaltsgrundsätze fi nanzpolitische Richtwerte für die Erstellung der Budgets fest. Bei wesentlichen Veränderungen passt der Grosse Rat die finanzpolitischen Richtwerte für die entsprechenden Finanzplanjahre an.
+Der Grosse Rat legt alle vier Jahre unter Beachtung der Haushaltsgrundsätze finanzpolitische Richtwerte für die Erstellung der Budgets fest. Bei wesentlichen Veränderungen passt der Grosse Rat die finanzpolitischen Richtwerte für die entsprechenden Finanzplanjahre an.
 3
 Die Ergebnisse der jährlichen Überarbeitung sind dem Grossen Rat zur Kenntnis
 zu bringen.
@@ -495,21 +495,24 @@ Rechtsprechung ist kein Nachtragskredit nötig.
 Soweit dies für den Justizbereich nötig ist, können das Kantons- und das Verwaltungsgericht nach Anhörung des Departementes für Finanzen und Gemeinden und
 der Finanzkontrolle durch Verordnung abweichende finanzrechtliche Bestimmungen
 erlassen.
+Art. 39a *
+Regionalgerichte und Schlichtungsbehörden
+1
+Das Kantonsgericht regelt in einer Verordnung die kreditmässige Entscheidkompetenz sowie weitere finanzrechtliche Bestimmungen bezüglich der Regionalgerichte
+und Schlichtungsbehörden nach Anhörung des Departementes für Finanzen und
+Gemeinden, der Finanzkontrolle, der Regionalgerichte und der Schlichtungsbehörden.
+10
 
+710.100
 8. Kantonsbeiträge
 Art. 40
 Rechtsform der Beitragsgewährung
 1
 Soweit Beitragsempfangende und Beitragshöhe nicht gesetzlich festgelegt sind,
 werden Beiträge grundsätzlich durch Verfügung der zuständigen Instanz gewährt.
-10
-
-710.100
 2
-
 Die Beiträge können soweit zweckmässig auch durch einen öffentlich-rechtlichen
-Vertrag gewährt und mit einem Leistungsauftrag verbunden werden. Solche Verträge
-müssen eine Kündigungsklausel enthalten oder befristet sein. *
+Vertrag gewährt und mit einem Leistungsauftrag verbunden werden. Solche Verträge müssen eine Kündigungsklausel enthalten oder befristet sein. *
 Art. 41
 Lineare Beitragskürzungen
 1
@@ -549,18 +552,18 @@ Art. 44
 Auflagen und Bedingungen
 1
 Die Beiträge müssen dem Zweck oder Leistungsauftrag entsprechen und unter Einhaltung der Auflagen und Bedingungen verwendet werden.
+11
+
+710.100
 2
+
 Der Kanton kann:
 a)
 Beiträge an Bedingungen knüpfen und von der Einhaltung von Fristen abhängig machen;
 b)
 Beiträge von einem angemessenen Mitspracherecht sowie von Leistungen der
 Beitragsempfangenden und Dritten abhängig machen;
-11
-
-710.100
 c)
-
 von den Beitragsempfangenden Rechenschaft über die Verwendung der Mittel, über deren sparsamen und wirtschaftlichen Einsatz und über die erzielte
 Wirkung verlangen.
 3
@@ -576,7 +579,9 @@ der Realisierung nicht vorgängig von der zuständigen Instanz genehmigt wurden.
 Die für die Beitragsgewährung zuständige Instanz kann ausnahmsweise eine vorzeitige Baufreigabe erteilen, wenn dies in einem Rechtserlass vorgesehen ist. Diese
 Bewilligung verleiht keinen Anspruch auf eine Beitragsgewährung.
 3
-Muss eine nicht voraussehbare Ersatzbeschaffung unverzüglich vorgenommen werden, kann die zuständige Dienststelle eine Bestellung unter dem Vorbehalt der Beitragszusicherung bewilligen.
+Muss eine nicht voraussehbare Ersatzbeschaffung unverzüglich vorgenommen
+werden, kann die zuständige Dienststelle eine Bestellung unter dem Vorbehalt der
+Beitragszusicherung bewilligen.
 Art. 46
 Kürzung und Rückerstattung
 1
@@ -586,7 +591,7 @@ sind die Beiträge angemessen zu kürzen oder zurückzufordern.
 Unrechtmässig bezogene oder zweckentfremdete oder nicht benötigte Beiträge sind
 mit Zinsen zurückzuerstatten.
 3
-Die Rückforderung kann innerhalb eines Jahres seit der Feststellung geltend ge macht werden. Der Rückforderungsanspruch verjährt 20 Jahre nach Ausrichtung der
+Die Rückforderung kann innerhalb eines Jahres seit der Feststellung geltend gemacht werden. Der Rückforderungsanspruch verjährt 20 Jahre nach Ausrichtung der
 Beiträge. Vorbehalten bleiben längere gesetzliche Verjährungsfristen.
 Art. 47
 Zusicherung und Auszahlung
@@ -598,15 +603,16 @@ Budgets und des Finanzplans gewährleistet ist. Dabei sind Dringlichkeit und Bed
 3
 Die Regierung bestimmt die minimale Beitragshöhe pro Empfänger und Bereich
 und legt die weiteren Abwicklungsmodalitäten fest.
+
+12
+
+710.100
 Art. 48
 Beitragscontrolling
 1
 Die Regierung sorgt für ein zweckmässiges Beitragscontrolling. Der Grosse Rat ist
 regelmässig über die Ergebnisse zu orientieren.
 
-12
-
-710.100
 9. Schluss- und Übergangsbestimmungen
 Art. 49
 Aufhebung bisherigen Rechts
@@ -615,13 +621,13 @@ Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über den Finanzhaushalt
 und die Finanzaufsicht vom 30. August 2007 aufgehoben.
 Art. 50
 
-Änderung bisherigen Rechts1)
+Änderung bisherigen Rechts4)
 
 Art. 51
 Änderung bisherigen Rechts für Begriffsanpassungen
 1
 Die Änderung von Gesetzen zur Übernahme der neuen Begriffe des HRM2 wird
-im Anhang2) geregelt.
+im Anhang5) geregelt.
 2
 Grossrätliche Verordnungen, die den Vorgaben von Artikel 32 Absatz 1 der
 Kantonsverfassung nicht entsprechen, kann der Grosse Rat anpassen, soweit dies für
@@ -629,25 +635,21 @@ die Übereinstimmung mit den Begriffen des HRM2 erforderlich ist.
 Art. 52
 Überführung von Bilanzpositionen
 1
-Die mit dem Inkrafttreten dieses Gesetzes erforderlichen Überführungen von Vermögenswerten vom Finanz- ins Verwaltungsvermögen werden ohne weiteres Ausgabenbewilligungsverfahren über die Bilanz vorgenommen. Vorbehalten bleibt für den
-Kanton Artikel 16 Ziffer 4 der Kantonsverfassung.
+Die mit dem Inkrafttreten dieses Gesetzes erforderlichen Überführungen von Vermögenswerten vom Finanz- ins Verwaltungsvermögen werden ohne weiteres Ausgabenbewilligungsverfahren über die Bilanz vorgenommen. Vorbehalten bleibt für
+den Kanton Artikel 16 Ziffer 4 der Kantonsverfassung.
 Art. 53
 Neubewertung der Bilanz
 1
-Mit dem Inkrafttreten dieses Gesetzes wird eine Neubewertung des Finanzvermö gens, der Rückstellungen, der Rechnungsabgrenzungsposten und des Verwaltungsvermögens des Kantons mit Ausnahme der Investitionsbeiträge und der Strassen
+Mit dem Inkrafttreten dieses Gesetzes wird eine Neubewertung des Finanzvermögens, der Rückstellungen, der Rechnungsabgrenzungsposten und des Verwaltungsvermögens des Kantons mit Ausnahme der Investitionsbeiträge und der Strassen
 vorgenommen.
 2
 Aufwertungsgewinne des Finanz- und Verwaltungsvermögens sowie Gewinne oder
 Verluste aus der Neubewertung der Rückstellungen und Rechnungsabgrenzungsposten werden direkt dem Eigenkapital gutgeschrieben oder belastet.
 3
 Die Gemeinden nehmen keine Neubewertung des Verwaltungsvermögens vor.
-Art. 53a *
-Aufgabe des Steuerabgrenzungsprinzips
-1
-Die Auflösung der aktiven Rechnungsabgrenzung aufgrund des Steuerabgrenzungsprinzips wird im Jahr des Inkrafttretens der Aufhebung von Artikel 25 Absatz 3 direkt dem Eigenkapital belastet.
 
-1)
-2)
+4)
+5)
 
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Der Anhang ist nicht im BR enthalten, siehe KA 2011, S. 3662 ff.
@@ -655,6 +657,10 @@ Der Anhang ist nicht im BR enthalten, siehe KA 2011, S. 3662 ff.
 13
 
 710.100
+Art. 53a *
+Aufgabe des Steuerabgrenzungsprinzips
+1
+Die Auflösung der aktiven Rechnungsabgrenzung aufgrund des Steuerabgrenzungsprinzips wird im Jahr des Inkrafttretens der Aufhebung von Artikel 25 Absatz 3 direkt dem Eigenkapital belastet.
 Art. 53b *
 Auflösung von Beitragsrückstellungen
 1
@@ -680,12 +686,12 @@ wird nach dem Gesetz über den Finanzhaushalt und die Finanzaufsicht vom 30. Aug
 Art. 56
 Referendum und Inkrafttreten
 1
-Dieses Gesetz untersteht dem fakultativen Referendum 1).
+Dieses Gesetz untersteht dem fakultativen Referendum6).
 2
-Die Regierung bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes 2).
+Die Regierung bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes7).
 
-1)
-2)
+6)
+7)
 
 14
 
@@ -709,6 +715,8 @@ Beschluss
 15.12.2015
 15.12.2015
 15.12.2015
+02.02.2016
+02.02.2016
 
 Inkrafttreten
 01.12.2012
@@ -723,6 +731,8 @@ Inkrafttreten
 01.01.2016
 31.12.2015
 01.01.2016
+01.01.2017
+01.01.2017
 
 Element
 Erlass
@@ -737,6 +747,8 @@ Art. 47 Abs. 1
 Art. 47 Abs. 2
 Art. 53a
 Art. 53b
+Art. 1 Abs. 1
+Art. 39a
 
 Änderung
 Erstfassung
@@ -751,6 +763,8 @@ geändert
 aufgehoben
 eingefügt
 eingefügt
+geändert
+eingefügt
 
 AGS Fundstelle
 2015-005
@@ -762,6 +776,8 @@ AGS Fundstelle
 2015-049
 2015-049
 2015-049
+2016-001
+2016-001
 
 15
 
@@ -770,12 +786,14 @@ AGS Fundstelle
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 1 Abs. 1
 Art. 1 Abs. 4
 Art. 3 Abs. 2
 Art. 21 Abs. 1, d)
 Art. 25 Abs. 3
 Art. 38 Abs. 1
 Art. 38 Abs. 2
+Art. 39a
 Art. 40 Abs. 2
 Art. 47 Abs. 1
 Art. 47 Abs. 2
@@ -786,12 +804,14 @@ Art. 53b
 
 Beschluss
 19.10.2011
+02.02.2016
 13.01.2015
 15.12.2015
 15.12.2015
 15.12.2015
 04.12.2012
 04.12.2012
+02.02.2016
 15.12.2015
 15.12.2015
 15.12.2015
@@ -800,12 +820,14 @@ Beschluss
 
 Inkrafttreten
 01.12.2012
+01.01.2017
 01.01.2016
 01.01.2016
 01.01.2016
 31.12.2015
 01.01.2013
 01.01.2013
+01.01.2017
 01.01.2016
 01.01.2016
 01.01.2016
@@ -817,9 +839,11 @@ Erstfassung
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 geändert
+eingefügt
 geändert
 geändert
 aufgehoben
@@ -827,10 +851,12 @@ eingefügt
 eingefügt
 
 AGS Fundstelle
+2016-001
 2015-005
 2015-049
 2015-049
 2015-049
+2016-001
 2015-049
 2015-049
 2015-049

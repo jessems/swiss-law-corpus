@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.100"
 title: "Gesetz über den Finanzhaushalt des Kantons Graubünden"
 lang: "rm"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/43721/rm"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/245027/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8140"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 710.100
 
 Lescha da finanzas dal chantun Grischun (lescha da
-finanzas; LFC)
-dals 19-10-2011 (versiun dals 01-01-2016)
+finanzas, LFC)
+dals 19-10-2011 (versiun dals 01-01-2017)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 31 al. 1 da la constituziun chantunala 2), suenter avair gì invista da
@@ -25,7 +25,7 @@ Art. 1
 Champ d'applicaziun
 1
 Questa lescha vala per las autoritads chantunalas e per l'administraziun, per lur
-instituts dependents sco er per la dretgira chantunala e per la dretgira administrativa.
+instituts dependents per las dretgiras sco er per las autoritads da mediaziun. *
 2
 Per ils instituts chantunals autonoms da dretg public sco er per la cassa chantunala
 da dischoccupaziun valan las directivas davart la gestiun da las finanzas confurm al
@@ -574,6 +574,15 @@ la controlla da finanzas.
 10
 
 710.100
+Art. 39a *
+Dretgiras regiunalas ed autoritads da mediaziun
+1
+La dretgira chantunala regla en in'ordinaziun la cumpetenza da las dretgiras
+regiunalas e da las autoritads da mediaziun da decider davart ils credits sco er
+ulteriuras disposiziuns areguard las finanzas, suenter avair tadlà il departament da
+finanzas e vischnancas, la controlla da finanzas, las dretgiras regiunalas e las
+autoritads da mediaziun.
+
 8. Contribuziuns chantunalas
 Art. 40
 Furma giuridica per conceder contribuziuns
@@ -598,8 +607,8 @@ dimensiun da la reducziun.
 Art. 42
 Princips da concepziun
 1
-Las tariffas per contribuziuns chantunalas ston vegnir tegnidas flexiblas entaifer ina
-tscherta dimensiun.
+Las tariffas per contribuziuns chantunalas ston vegnir tegnidas flexiblas entaifer
+ina tscherta dimensiun.
 2
 Sch'igl exista in spazi giuridic:
 a)
@@ -617,7 +626,12 @@ Custs imputabels e pauschalisaziun
 1
 Imputabels èn mo custs ch'èn absolutamain necessaris per ademplir adequatamain
 ed economicamain las incumbensas.
+
+11
+
+710.100
 2
+
 Il chantun po pajar contribuziuns sin fundament da custs normads. Ils custs
 normads ston sche pussaivel vegnir fixads ordavant.
 3
@@ -628,9 +642,6 @@ uschenavant ch'i sa mussa che questa furma è pli efficazia e pli economica.
 Per instituziuns che survegnan contribuziuns chantunalas d'ina dimensiun
 considerabla, las qualas dependan da las expensas u dal deficit, valan – areguard il
 svilup dals custs – criteris analogs a quels da l'administraziun chantunala.
-11
-
-710.100
 Art. 44
 Pretensiuns e cundiziuns
 1
@@ -675,17 +686,17 @@ Reducziun e restituziun
 En cas d'in adempliment u d'in adempliment manglus da las pretensiuns e
 cundiziuns ston las contribuziuns vegnir scursanidas adequatamain u pretendidas
 enavos.
+12
+
+710.100
 2
+
 Contribuziuns ch'èn vegnidas retratgas senza dretg u ch'èn vegnidas utilisadas per
 in auter intent u che n'èn betg vegnidas duvradas ston vegnir restituidas cun tschains.
 3
 La restituziun po vegnir fatga valair entaifer 1 onn dapi la constataziun. Il dretg da
 pretender la restituziun surannescha 20 onns suenter il pajament da las
 contribuziuns. Resalvads restan termins legals da surannaziun pli lungs.
-
-12
-
-710.100
 Art. 47
 Garanzia e pajament
 1
@@ -711,28 +722,21 @@ Cun l'entrada en vigur da questa lescha vegn abolida la lescha davart las finanz
 davart la surveglianza da las finanzas dal chantun Grischun dals 30 d'avust 2007.
 Art. 50
 
-Midada dal dretg vertent1)
+Midada dal dretg vertent4)
 
 Art. 51
 Midada dal dretg vertent per adattar noziuns
 1
 Las leschas che ston vegnir adattadas a las novas noziuns dal MAC2 vegnan
-midadas en l'agiunta2).
+midadas en l'agiunta5).
 2
 Ordinaziuns dal cussegl grond che na correspundan betg a las prescripziuns da
 l'artitgel 32 alinea 1 da la constituziun chantunala pon vegnir adattadas tras il
 cussegl grond, uschenavant che quai è necessari per ch'ellas correspundian a las
 noziuns dal MAC2.
-Art. 52
-Transferiment da posiziuns da la bilantscha
-1
-Ils transferiments da valurs da la facultad finanziala en la facultad administrativa,
-ch'èn necessaris suenter che questa lescha è entrada en vigur, vegnan fatgs sur la
-bilantscha senza ulteriura procedura da permissiun d'expensas. Resalvà resta per il
-chantun l'artitgel 16 cifra 4 da la constituziun chantunala.
 
-1)
-2)
+4)
+5)
 
 Las midadas dal dretg vertent na vegnan betg inditgadas.
 L'agiunta n'è betg cuntegnida en il DG, vesair FUC 2011, p. 3662 ss.
@@ -740,6 +744,13 @@ L'agiunta n'è betg cuntegnida en il DG, vesair FUC 2011, p. 3662 ss.
 13
 
 710.100
+Art. 52
+Transferiment da posiziuns da la bilantscha
+1
+Ils transferiments da valurs da la facultad finanziala en la facultad administrativa,
+ch'èn necessaris suenter che questa lescha è entrada en vigur, vegnan fatgs sur la
+bilantscha senza ulteriura procedura da permissiun d'expensas. Resalvà resta per il
+chantun l'artitgel 16 cifra 4 da la constituziun chantunala.
 Art. 53
 Nova valitaziun da la bilantscha
 1
@@ -783,22 +794,27 @@ Termin transitoric per il chantun
 Il quint annual che curra il mument da l'entrada en vigur da questa lescha vegn
 serrà tenor la lescha davart las finanzas e davart la surveglianza da las finanzas dals
 30 d'avust 2007.
+
+14
+
+710.100
 Art. 56
 Referendum ed entrada en vigur
 1
-Questa lescha è suttamessa al referendum facultativ 1).
+Questa lescha è suttamessa al referendum facultativ6).
 2
-La regenza fixescha il termin da l'entrada en vigur da questa lescha 2).
-1)
+La regenza fixescha il termin da l'entrada en vigur da questa lescha7).
 
-2)
+6)
 
-14
+7)
 
 Il termin da referendum è scadì ils 25 da schaner 2012. Entaifer quest termin n'èn vegnids
 inoltrads nagins referendums.
 Messa en vigur cun CR dals 25 da settember 2012 per il 1. da schaner 2006 cun excepziun
 da l'artitgel 50; l'art. 50 vegn mess en vigur per il 1. da schaner 2013.
+
+15
 
 710.100
 
@@ -816,6 +832,10 @@ Conclus
 15-12-2015
 15-12-2015
 15-12-2015
+02-02-2016
+02-02-2016
+
+16
 
 Entrada en vigur
 01-12-2012
@@ -830,6 +850,8 @@ Entrada en vigur
 01-01-2016
 31-12-2015
 01-01-2016
+01-01-2017
+01-01-2017
 
 Element
 relasch
@@ -844,6 +866,8 @@ Art. 47 al. 1
 Art. 47 al. 2
 Art. 53a
 Art. 53b
+Art. 1 al. 1
+Art. 39a
 
 Modificaziun
 emprima versiun
@@ -858,6 +882,8 @@ midada
 aboliziun
 integraziun
 integraziun
+midada
+integraziun
 
 Publicaziun en la CUL
 2015-005
@@ -869,36 +895,38 @@ Publicaziun en la CUL
 2015-049
 2015-049
 2015-049
-
-15
+2016-001
+2016-001
 
 710.100
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 1 al. 1
 Art. 1 al. 4
 Art. 3 al. 2
 Art. 21 al. 1, d)
 Art. 25 al. 3
 Art. 38 al. 1
 Art. 38 al. 2
+Art. 39a
 Art. 40 al. 2
 Art. 47 al. 1
 Art. 47 al. 2
 Art. 53a
 Art. 53b
 
-16
-
 Conclus
 19-10-2011
+02-02-2016
 13-01-2015
 15-12-2015
 15-12-2015
 15-12-2015
 04-12-2012
 04-12-2012
+02-02-2016
 15-12-2015
 15-12-2015
 15-12-2015
@@ -907,12 +935,14 @@ Conclus
 
 Entrada en vigur
 01-12-2012
+01-01-2017
 01-01-2016
 01-01-2016
 01-01-2016
 31-12-2015
 01-01-2013
 01-01-2013
+01-01-2017
 01-01-2016
 01-01-2016
 01-01-2016
@@ -924,9 +954,11 @@ emprima versiun
 midada
 midada
 midada
+midada
 aboliziun
 midada
 midada
+integraziun
 midada
 midada
 aboliziun
@@ -934,12 +966,16 @@ integraziun
 integraziun
 
 Publicaziun en la CUL
+2016-001
 2015-005
 2015-049
 2015-049
 2015-049
+2016-001
 2015-049
 2015-049
 2015-049
 2015-049
 2015-049
+
+17
