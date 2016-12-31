@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "914.45"
 title: "Verordnung über die Prüfung und den Fähigkeitsausweis der Grundbuchverwalter"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/78477/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/185491/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15747"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Verordnung
 über die Prüfung und den Fähigkeitsausweis der
 Grundbuchverwalter
-vom 30. März 1976 (Stand 23. November 2010)
+vom 30. März 1976 (Stand 1. Januar 2017)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 erlassen
@@ -94,14 +94,15 @@ Art. 6*
 
 Prüfung
 
-Die Prüfung besteht aus einem schriftlichen und einem mündlichen Teil. Sie wird
-jährlich einmal durchgeführt, wenn mindestens sechs Bewerber angemeldet sind,
-welche die Zulassungsbedingungen nach Art. 5 Abs. 1 dieses Erlasses erfüllen. Erfüllen weniger Bewerber die Zulassungsbedingungen, so entscheidet die Prüfungskommission unter Berücksichtigung der Dringlichkeit.
+Die Prüfung besteht aus einem schriftlichen und einem mündlichen Teil. Sie
+wird in den Jahren mit ungerader Jahreszahl einmal durchgeführt. In den übrigen
+Jahren findet sie statt, wenn mindestens sechs Bewerber angemeldet sind, welche
+die Zulassungsbedingungen nach Art. 5 Abs. 1 dieses Erlasses erfüllen.*
 1
 
 Art. 7
 
-Prüfungsstof
+Prüfungsstoff
 
 Die Prüfung erstreckt sich auf die praktische Grundbuchführung sowie auf das
 eidgenössische und das st.gallische Privatrecht und öffentliche Recht, soweit es für
@@ -109,6 +110,8 @@ die Grundbuchverwaltung von Bedeutung ist, insbesondere auf:
 a) allgemeine Rechtsbegriffe;
 b) Personen-, Familien- und Erbrecht;
 c) Sachenrecht, Beurkundungs- und Grundbuchrecht;
+d) bäuerliches Bodenrecht, allgemeine Bestimmungen und einzelne Vertragsverhältnisse des Obligationenrechts, Gesellschaftsrecht und juristische Personen,
+Schuldbetreibung und Konkurs;
 1
 
 4
@@ -118,10 +121,11 @@ c) Sachenrecht, Beurkundungs- und Grundbuchrecht;
 Nrn. 27.14.1–3 GebT, sGS 821.5 (Fassung gemäss Art. 17 dieser Verordnung).
 
 914.45
-d) bäuerliches Bodenrecht, allgemeine Bestimmungen und einzelne Vertragsverhältnisse des Obligationenrechts, Gesellschaftsrecht und juristische Personen,
-Schuldbetreibung und Konkurs;
-e) öffentlich-rechtliche Erlasse des Bundes und des Kantons, die sich auf das
+e)
+
+öffentlich-rechtliche Erlasse des Bundes und des Kantons, die sich auf das
 Grundeigentum und den Grundstückverkehr beziehen.
+
 Art. 8
 
 Schriftliche Prüfung
@@ -148,43 +152,70 @@ nicht mehr als drei Kandidaten geprüft.
 Art. 10*
 
 Prüfungsergebnis
+a) Grundsatz*
 
-Nach der mündlichen Prüfung wird das Ergebnis der gesamten Prüfung bewertet
-und der Antrag der Prüfungskommission an das Departement des Innern dem
-Kandidaten in der Regel mündlich eröffnet.
+Das Gesamtergebnis aus schriftlicher und mündlicher Prüfung wird mit bestanden, knapp nicht bestanden oder nicht bestanden bewertet.*
 1
 
-Ist das Prüfungsergebnis nur knapp ungenügend, so kann die Wiederholung der
-mündlichen Prüfung innert Jahresfrist bewilligt werden.
 2
 
-Art. 11
+Knapp nicht bestanden hat, wessen Gesamtergebnis knapp ungenügend ist.*
 
-Nichtbestehen der Prüfung
-
-Wer nach der schriftlichen Prüfung nicht zur mündlichen Prüfung zugelassen
-wird oder eine ungenügende Gesamtprüfung ablegt, hat nicht bestanden.
-1
-
-Die Prüfung gilt auch dann als nicht bestanden, wenn der Kandidat die Anmeldung nach Prüfungsbeginn zurückzieht, zur Prüfung nicht erscheint oder wenn
-die Zulassung zur Prüfung widerrufen wird.
-2
-
-Kandidaten, welche die Prüfung nicht bestanden haben, müssen bei einer erneuten Anmeldung die Zulassungsbedingungen gemäss Art. 5 dieser Verordnung erfüllen und die gesamte Prüfung wiederholen.
+Nicht bestanden hat:*
+a) wer die Anmeldung nach Prüfungsbeginn zurückzieht;
+b) wer zur Prüfung nicht erscheint;
+c) wessen Zulassung zur Prüfung widerrufen wird;
+d) wer nach der schriftlichen Prüfung nicht zur mündlichen Prüfung zugelassen
+wird;
+e) wessen Gesamtergebnis ungenügend ist.
 3
+
+Art. 11*
+
+…
+
+Art. 11a*
+
+b) Verfahren
+
+Das Departement des Innern entscheidet auf Antrag der Prüfungskommission
+über die Nichtzulassung zur mündlichen Prüfung und die Bewertung des Gesamtergebnisses. Es eröffnet den Entscheid dem Kandidaten schriftlich.
+1
 
 3
 
 914.45
-Kandidaten, welche die Prüfung dreimal nicht bestanden haben, werden zu einer
-weiteren Prüfung nicht mehr zugelassen.
-4
+Wird die Prüfung als knapp nicht bestanden oder nicht bestanden bewertet, kann
+der Kandidat innert 14 Tagen seit Eröffnung beim Departement des Innern eine
+schriftlich begründete Verfügung verlangen.
+2
+
+Die Prüfungskommission teilt dem Kandidaten den Antrag betreffend die Nichtzulassung zur mündlichen Prüfung schriftlich und denjenigen betreffend das Gesamtergebnis mündlich mit.
+3
+
+Art. 11b*
+
+Wiederholung der mündlichen Prüfung
+
+Wer knapp nicht bestanden hat, kann die mündliche Prüfung innert Jahresfrist
+einmal wiederholen.
+1
+
+Art. 11c*
+
+Wiederholung der gesamten Prüfung
+
+Wer nicht bestanden hat, muss bei einer erneuten Anmeldung die Zulassungsbedingungen nach Art. 5 dieses Erlasses erfüllen und die gesamte Prüfung wiederholen.
+1
+
+Wer dreimal nicht bestanden hat, wird zu einer weiteren Prüfung nicht mehr zugelassen.
+2
 
 Art. 12*
 
 Erlass der Prüfung
 
-Das Departement des Innern kann auf Antrag der Prüfungskommission die Prüfung einem Bewerber ausnahmsweise ganz oder teilweise erlassen, wenn seine Befähigung aufgrund seiner bisherigen amtlichen Stellung oder Berufstätigkeit feststeht.
+Das Departement des Innern kann auf Antrag der Prüfungskommission die Prüfung einem Bewerber ausnahmsweise ganz oder teilweise erlassen, wenn seine Befähigung aufgrund seiner Ausbildung und Berufstätigkeit feststeht.*
 1
 
 Art. 13*
@@ -203,6 +234,9 @@ Bei Erneuerungsprüfungen kann die Prüfungskommission von den in Art. 5 Abs.
 Bewerber je nach dem Stand seines beruflichen Könnens die Prüfung teilweise erlassen.
 2
 
+4
+
+914.45
 Art. 14*
 
 Erlöschen des Ausweises
@@ -226,14 +260,9 @@ c) aus anderen wichtigen Gründen.
 
 Den Grundbuchverwaltern und Grundbuchverwalter-Stellvertretern sowie dem
 Personal der Grundbuchämter sind der Missbrauch von Amtskenntnissen, der
-Handel mit und die Vermittlung von Grundstücken und Rechten an Grundstücken
-im eigenen und im vertretenen Grundbuchkreis untersagt. Bei Widerhandlung
-kann der Fähigkeitsausweis entzogen werden.
+Handel mit und die Vermittlung von Grundstücken und Rechten an Grundstücken im eigenen und im vertretenen Grundbuchkreis untersagt. Bei Widerhandlung kann der Fähigkeitsausweis entzogen werden.
 2
 
-4
-
-914.45
 Art. 16
 
 Berufsbezeichnung
@@ -259,15 +288,16 @@ b) das Reglement über die Fähigkeitsprüfungen der Grundbuchverwalter vom
 1
 
 Art. 19
+
+Vollzugsbeginn
+
 1
+
+Diese Verordnung wird ab 1. Mai 1976 angewendet.
 
 5
 6
 7
-
-Vollzugsbeginn
-
-Diese Verordnung wird ab 1. Mai 1976 angewendet.
 
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 bGS 5, 194, nGS 3, 539, und nGS 5, 332.
@@ -283,11 +313,9 @@ Erlass
 Art. 2
 Art. 5
 Art. 6
+Art. 6, Abs. 1
 Art. 10
-Art. 12
-Art. 13
-Art. 14
-Art. 15
+Art. 10
 
 Änderungstyp
 Grunderlass
@@ -296,39 +324,95 @@ geändert
 geändert
 geändert
 geändert
+Artikeltitel geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
+geändert
+geändert
+
+Art. 10, Abs. 1
+Art. 10, Abs. 2
+Art. 10, Abs. 3
+Art. 11
+Art. 11a
+Art. 11b
+Art. 11c
+Art. 12
+Art. 12, Abs. 1
+Art. 13
+Art. 14
+Art. 15
 
 nGS-Fundstelle
 46–98
 42–101
 46–38
 46–38
+2017-012
 42–101
-42–101
-46–38
-42–101
-42–101
+2017-012
 
 Erlassdatum
 30.03.1976
 30.10.2007
 23.11.2010
 23.11.2010
+13.12.2016
 30.10.2007
-30.10.2007
-23.11.2010
-30.10.2007
-30.10.2007
+13.12.2016
 
 Vollzugsbeginn
 01.05.1976
 keine Angabe
 keine Angabe
 keine Angabe
+01.01.2017
 keine Angabe
+01.01.2017
+
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+42–101
+2017-012
+46–38
+42–101
+42–101
+
+13.12.2016
+13.12.2016
+13.12.2016
+13.12.2016
+13.12.2016
+13.12.2016
+13.12.2016
+30.10.2007
+13.12.2016
+23.11.2010
+30.10.2007
+30.10.2007
+
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 keine Angabe
+01.01.2017
 keine Angabe
 keine Angabe
 keine Angabe
@@ -343,6 +427,12 @@ geändert
 geändert
 geändert
 geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+eingefügt
+aufgehoben
 
 nGS-Fundstelle
 46–98
@@ -354,6 +444,8 @@ nGS-Fundstelle
 46–38
 46–38
 46–38
+2017-012
+2017-012
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -366,8 +458,8 @@ Erlassdatum
 23.11.2010
 23.11.2010
 23.11.2010
-
-6
+13.12.2016
+13.12.2016
 
 Vollzugsbeginn
 01.05.1976
@@ -379,6 +471,8 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.01.2017
+01.01.2017
 
 Bestimmung
 Erlass
@@ -390,3 +484,60 @@ Art. 15
 Art. 5
 Art. 6
 Art. 13
+Art. 6, Abs. 1
+Art. 10
+
+13.12.2016
+13.12.2016
+13.12.2016
+13.12.2016
+
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+Art. 10, Abs. 1
+Art. 10, Abs. 2
+Art. 10, Abs. 3
+Art. 11
+
+6
+
+2017-012
+2017-012
+2017-012
+2017-012
+
+914.45
+Erlassdatum
+13.12.2016
+13.12.2016
+13.12.2016
+13.12.2016
+
+Vollzugsbeginn
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+Bestimmung
+Art. 11a
+Art. 11b
+Art. 11c
+Art. 12, Abs. 1
+
+Änderungstyp
+eingefügt
+eingefügt
+eingefügt
+geändert
+
+nGS-Fundstelle
+2017-012
+2017-012
+2017-012
+2017-012
+
+7
