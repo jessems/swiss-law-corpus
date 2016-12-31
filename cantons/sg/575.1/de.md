@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "575.1"
 title: "Tourismusgesetz"
 lang: "de"
-version: "1996-04-01"
-source: "https://www.lexfind.ch/tolv/80411/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/184988/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16255"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 575.1
 
 Tourismusgesetz
-vom 26. November 1995 (Stand 1. April 1996)
+vom 26. November 1995 (Stand 1. Januar 2017)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft des Regierungsrates vom 25. Oktober 19941 Kenntnis genommen und
@@ -228,7 +228,6 @@ Zuständige Stelle des Staates
 Die zuständige Stelle des Staates überwacht die Verwendung der Staatsbeiträge.
 
 III. Finanzierung der Tourismusförderung der politischen Gemeinden
-
 (3.)
 
 Art. 16
@@ -258,17 +257,8 @@ e) Verwendung.
 
 2
 
-4
-5
+…*
 
-4
-
-Das Reglement bedarf der Genehmigung des zuständigen Departementes. 5
-
-Volkswirtschaftsdepartement, Art. 21 lit. d GeschR, sGS 141.3.
-Volkswirtschaftsdepartement, Art. 21 lit. d GeschR, sGS 141.3.
-
-575.1
 Art. 18
 
 Übertragung von Aufgaben
@@ -276,6 +266,13 @@ Art. 18
 Die politische Gemeinde kann Veranlagung, Bezug und Verwendung der Tourismusabgaben Dritten übertragen.
 1
 
+4
+
+4
+
+Volkswirtschaftsdepartement, Art. 21 lit. d GeschR, sGS 141.3.
+
+575.1
 Art. 19
 
 Grenzüberschreitende Tourismusgebiete
@@ -330,30 +327,33 @@ Art. 23
 
 Strafbestimmung
 
-Wer vorsätzlich oder fahrlässig seiner Mitwirkungspflicht nicht nachkommt, wird
-von der politischen Gemeinde mit Busse bestraft.
+Wer vorsätzlich oder fahrlässig seiner Mitwirkungspflicht nicht nachkommt,
+wird von der politischen Gemeinde mit Busse bestraft.
 1
 
 2
 
 In leichten Fällen kann eine Verwarnung ausgesprochen werden.
 
-5
-
-575.1
 Art. 24
 1
 
+5
+
 Aufhebung bisherigen Rechts
 
-Das Fremdenverkehrsgesetz vom 25. April 19716 wird aufgehoben.
+Das Fremdenverkehrsgesetz vom 25. April 19715 wird aufgehoben.
+nGS 13–70 (sGS 575.1).
 
+5
+
+575.1
 Art. 25
 
 Übergangsbestimmungen
 a) Fremdenverkehrsfond
 
-Die Mittel des Fremdenverkehrsfondes 7 werden der Tourismusrechnung gutgeschrieben.
+Die Mittel des Fremdenverkehrsfondes 6 werden der Tourismusrechnung gutgeschrieben.
 1
 
 Der Grosse Rat kann über die Belastung der Tourismusrechnung für die Unterstützung touristischer Ausbauten beschliessen.
@@ -371,7 +371,7 @@ Art. 27
 
 c) Rückforderung von Staatsbeiträgen
 
-Staatsbeiträge an den Bau von Anlagen und Einrichtungen für Sport und Erholung, die gestützt auf das Fremdenverkehrsgesetz vom 25. April 19718 ausbezahlt
+Staatsbeiträge an den Bau von Anlagen und Einrichtungen für Sport und Erholung, die gestützt auf das Fremdenverkehrsgesetz vom 25. April 19717 ausbezahlt
 worden sind, werden bis zehn Jahre seit Vollzugsbeginn dieses Gesetzes zurückgefordert, wenn:
 a) Beitragsbedingungen nicht erfüllt oder Auflagen nicht eingehalten werden;
 b) der Unterhalt vernachlässigt wird;
@@ -386,28 +386,25 @@ Die zurückerstatteten Beiträge werden der Tourismusrechnung gutgeschrieben.
 Art. 28
 1
 
-Dieses Gesetz wird mit dem Gastwirtschaftsgesetz 9 rechtsgültig.10
+Dieses Gesetz wird mit dem Gastwirtschaftsgesetz 8 rechtsgültig.9
 
 Art. 29
 1
 
-Rechtsgültigkeit
-
 Vollzugsbeginn
 
-Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes. 11
+Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes. 10
 
-Landammann und Regierung des Kantons St.Gallen
 6
 7
 8
 9
 10
-11
 
 6
 
-nGS 13–70 (sGS 575.1).
+Rechtsgültigkeit
+
 Art. 10 des Fremdenverkehrsgesetzes, nGS 13–70 (sGS 575.1).
 nGS 13–70 (sGS 575.1).
 nGS 31–14 (sGS 553.1).
@@ -415,51 +412,41 @@ nGS 31–14 (sGS 553.1).
 1. April 1996.
 
 575.1
-erklären:12
-Das Tourismusgesetz wurde am 26. November 1995 rechtsgültig13, nachdem innerhalb der Referendumsfrist vom 22. Mai 1995 bis 21. Juni 1995 kein Begehren um
-Anordnung einer Volksabstimmung gestellt worden und das Gastwirtschaftsgesetz
-in der Volksabstimmung vom 26. November 1995 angenommen und rechtsgültig
-geworden ist.14
-Das Gesetz wird ab 1. April 1996 angewendet.
-
-12
-13
-14
-
-ABl 1996, 12.
-Vgl. Art. 28 dieses G.
-Referendumsvorlage siehe ABl 1995, 1260.
-
-7
-
-575.1
 
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 17, Abs. 2
 
 Änderungstyp
 Grunderlass
+aufgehoben
 
 nGS-Fundstelle
 31–15
+2016-094
 
 Erlassdatum Vollzugsbeginn
 26.11.1995
 01.04.1996
+28.06.2016
+01.01.2017
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn
+Erlassdatum Vollzugsbeginn Bestimmung
 26.11.1995
 01.04.1996
-
-8
-
-Bestimmung
 Erlass
+28.06.2016
+01.01.2017
+Art. 17, Abs. 2
 
 Änderungstyp
 Grunderlass
+aufgehoben
 
 nGS-Fundstelle
 31–15
+2016-094
+
+7
