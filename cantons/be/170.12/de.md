@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.12"
 title: "Gesetz zur Förderung von Gemeindezusammenschlüssen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/122786/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/122789/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22120"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 zur Förderung von Gemeindezusammenschlüssen
 (Gemeindefusionsgesetz, GFG)
-vom 25.11.2004 (Stand 01.01.2013)
+vom 25.11.2004 (Stand 01.01.2017)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -132,7 +132,7 @@ Fonds für Sonderfälle gemäss Artikel 49 FILAG zur Verfügung gestellt wird.
 2
 
 Der Grosse Rat bewilligt in Ergänzung zu Absatz 1 einen Rahmenkredit zu
-Lasten der Laufenden Rechnung.
+Lasten der Erfolgsrechnung. *
 Art. 9
 Verfahren und Zuständigkeiten
 1
@@ -214,6 +214,7 @@ Beschluss
 23.09.2012
 23.09.2012
 23.09.2012
+28.11.2013
 
 Inkrafttreten
 01.06.2005
@@ -235,6 +236,7 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2017
 
 Element
 Erlass
@@ -256,6 +258,7 @@ Art. 7
 Art. 7a
 Art. 9 Abs. 3
 Art. 12
+Art. 8 Abs. 2
 
 Änderung
 Erstfassung
@@ -277,6 +280,7 @@ geändert
 eingefügt
 geändert
 Titel geändert
+geändert
 
 BAG-Fundstelle
 05-28
@@ -298,6 +302,7 @@ BAG-Fundstelle
 12-83
 12-83
 12-83
+14-88
 
 170.12
 
@@ -319,6 +324,7 @@ Art. 5
 Art. 6
 Art. 7
 Art. 7a
+Art. 8 Abs. 2
 Art. 9 Abs. 3
 Art. 9 Abs. 4
 Art. 9 Abs. 4
@@ -340,6 +346,7 @@ Beschluss
 23.09.2012
 23.09.2012
 23.09.2012
+28.11.2013
 23.09.2012
 10.04.2008
 29.10.2008
@@ -361,6 +368,7 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2017
 01.01.2013
 01.01.2009
 01.01.2009
@@ -385,6 +393,7 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
 eingefügt
 Titel geändert
 
@@ -403,6 +412,7 @@ BAG-Fundstelle
 12-83
 12-83
 12-83
+14-88
 12-83
 08-109
 08-123
