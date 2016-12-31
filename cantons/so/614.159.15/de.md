@@ -3,16 +3,16 @@ jurisdiction: "SO"
 number: "614.159.15"
 title: "Steuerverordnung Nr. 15: Bemessung des Mietwertes der eigenen Wohnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/75521/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/75525/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15045"
 format: "pdf"
 ---
 
 614.159.15
-Steuerverordnung Nr. 15: Bemessung
-des Mietwertes der eigenen Wohnung
-Vom 28. Januar 1986 (Stand 1. Januar 2014)
+Steuerverordnung Nr. 15: Bemessung des
+Mietwertes der eigenen Wohnung
+Vom 28. Januar 1986 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Solothurn
 Der Regierungsrat des Kantons Solothurn gestützt auf §§ 28 Absatz 3,
@@ -66,9 +66,8 @@ c)*
 
 Gruppe III: Grenchen (nur Staad), Lommiswil, Oberdorf, Riedholz,
 Rüttenen, Selzach (ausser Altreu, Haag, Oberes Moos und Känelmoos); Lüsslingen-Nennigkofen, Lüterkofen-Ichertswil (ausser
-Ichertswil); Aeschi (ausser Burgäschi und Steinhof), Deitingen, Etziken, Kriegstetten, Lohn-Ammannsegg, Luterbach, Subingen; Härkingen, Kestenholz, Neuendorf, Niederbuchsiten, Oberbuchsiten; Däniken, Dulliken, Gretzenbach (ausser Grod), Gunzgen (ausser
-Allmend), Hägendorf, Kappel, Rickenbach; Erlinsbach (nur Niedererlinsbach), Lostorf (ausser Mahren), Niedergösgen, Obergösgen,
-Winznau; Gempen, Hochwald, Hofstetten-Flüh (ausser Flüh); Büsserach, Kleinlützel, Nunningen.
+Ichertswil); Aeschi (ausser Burgäschi und Steinhof), Deitingen, Etziken, Kriegstetten, Lohn-Ammannsegg, Luterbach, Subingen; Härkingen, Kestenholz, Neuendorf, Niederbuchsiten, Oberbuchsiten; Däniken, Dulliken, Gretzenbach (ausser Grod), Gunzgen (ausser Allmend), Hägendorf, Kappel, Rickenbach; Erlinsbach (nur Niedererlinsbach), Lostorf (ausser Mahren), Niedergösgen, Obergösgen, Winznau; Gempen, Hochwald, Hofstetten-Flüh (ausser Flüh); Büsserach,
+Kleinlützel, Nunningen.
 Gruppe IV: Flumenthal, Günsberg, Hubersdorf, Selzach (nur Altreu,
 Haag, Oberes Moos und Känelmoos); Buchegg (nur Aetingen, Buchegg, Hessigkofen, Küttigkofen, Kyburg und Mühledorf), Lüterkofen-Ichertswil (nur Ichertswil), Lüterswil- Gächliwil (ausser Gächliwil),
 Messen (ausser Balm, Brunnenthal und Oberramsern), Schnottwil;
@@ -138,11 +137,49 @@ V
 145
 140
 125
+3
+
+§ 3 ist sinngemäss anwendbar. Der Zuschlag für Einfamilienhäuser beträgt
+in der Regel 20% bei frei stehenden, 15% bei einseitig angebauten und
+10% bei eingebauten Einfamilienhäusern.*
 § 6*
 III. Garagen
 1
 Die Katasterschätzung von Garagen, die funktionell und eigentumsmässig zu einer Wohnung gehören, ist für die Zuordnung nach §§ 1 Absatz 1, 4
 und 5 Absatz 1 sowie für die Bemessung des Mietwertes zur Katasterschät zung der Wohnung hinzuzurechnen.
+2
+Wird der Mietwert nach § 5 ermittelt, beträgt er für Garagen und Abstellplätze in der Regel (Franken pro Jahr):*
+Gemeindegruppe
+I
+II
+III
+IV
+V
+
+Einzelgarage Zusätzlicher EinstellhalGaragenplatz lenplatz
+1'020
+680
+765
+960
+640
+720
+900
+600
+675
+870
+580
+650
+840
+560
+630
+
+Autounterstand
+510
+480
+450
+435
+420
+
 § 7
 IV. Gebäude im Baurecht
 1
@@ -163,30 +200,24 @@ RE
 gut
 gut
 9'700*
-*
+gut
 mittel
 7'500*
-*
+gut
 schlecht
 4'300*
 mittel
 gut
 8'700*
-*
+mittel
 mittel
 6'500*
-*
+mittel
 schlecht
 3'400*
 schlecht
 gut
 8'000*
-*
-mittel
-5'900*
-*
-schlecht
-2'900*
 
 Wohnung
 Wohnung
@@ -207,6 +238,25 @@ RE
 6'000*
 11'000*
 14'000*
+3
+
+614.159.15
+Verkehrslage Zustand der Wohnung
+Wohnung
+klein, bis 8
+RE
+schlecht
+mittel
+5'900*
+schlecht
+schlecht
+2'900*
+
+Wohnung
+Wohnung
+mittel, bis 12 gross, über
+RE
+12 RE
 8'100*
 10'300*
 3'900*
@@ -220,12 +270,8 @@ mitarbeitenden, selbstständig steuerpflichtigen Kinder und Angestellten.
 3
 Abweichend von Absatz 1 wird der Mietwert von Wohnungen landwirtschaftlicher Heimwesen aufgrund der eidgenössischen Pachtzinsgesetzgebung festgesetzt, wenn die Steuerpflichtigen eine aktuelle Schätzung der
 kantonalen Schätzungsstelle vorlegen.
-
-3
-
-614.159.15
 § 9
-VI. Besondere Fälle und ergänzendes Recht
+VI. Besondere Fälle*
 1
 In besonderen Fällen sind die in § 1 und § 8 genannten Pauschalansätze
 nicht massgebend, so etwa einerseits für alte, primitiv eingerichtete oder
@@ -236,7 +282,7 @@ des Betrages, der für die Miete einer gleichartigen Wohnung aufgewendet
 werden müsste (Wohnwert), setzt die Veranlagungsbehörde den Mietwert
 auf 60% des Wohnwertes fest. Beträgt der nach den §§ 1, 5 und 8 ermittelte Mietwert mehr als 90% des Wohnwertes, setzt die Veranlagungsbehörde den Mietwert auf 90% des Wohnwertes fest.*
 2
-Die von der Eidgenössischen Steuerverwaltung herausgegebenen Richtlinien für die Ermittlung des Mietwertes selbstgenutzter Wohnliegenschaften sind ergänzend anwendbar.*
+…*
 § 10
 VII. Inkrafttreten
 1
@@ -316,10 +362,6 @@ Inkrafttreten
 
 01.01.2012
 
-22.08.2011
-
-01.01.2012
-
 Element
 § 2 Abs. 1, a)
 § 2 Abs. 1, b)
@@ -348,19 +390,20 @@ RE"
 "Wohnung
 gross, über 12
 RE"
-§ 8 Abs. 1, Tabelle, ""
-§ 8 Abs. 1, Tabelle, "" /
+§ 8 Abs. 1, Tabelle, "gut" /
 "Wohnung
 klein, bis 8 RE"
-§ 8 Abs. 1, Tabelle, "" /
+§ 8 Abs. 1, Tabelle, "gut" /
 "Wohnung
 mittel, bis 12
 RE"
-§ 8 Abs. 1, Tabelle, "" /
+§ 8 Abs. 1, Tabelle, "gut" /
 "Wohnung
 gross, über 12
 RE"
-§ 8 Abs. 1, Tabelle, ""
+§ 8 Abs. 1, Tabelle, "gut" /
+"Wohnung
+klein, bis 8 RE"
 
 Änderung
 geändert
@@ -395,10 +438,6 @@ geändert
 
 GS 2011, 38
 
-umbenannt
-
-GS 2011, 38
-
 geändert
 
 GS 2011, 38
@@ -411,7 +450,7 @@ geändert
 
 GS 2011, 38
 
-umbenannt
+geändert
 
 GS 2011, 38
 
@@ -456,29 +495,14 @@ Inkrafttreten
 
 01.01.2012
 
-22.08.2011
-
-01.01.2012
-
-22.08.2011
-
-01.01.2012
-
-22.08.2011
-
-01.01.2012
-
 6
 
 Element
-§ 8 Abs. 1, Tabelle, "" /
-"Wohnung
-klein, bis 8 RE"
-§ 8 Abs. 1, Tabelle, "" /
+§ 8 Abs. 1, Tabelle, "gut" /
 "Wohnung
 mittel, bis 12
 RE"
-§ 8 Abs. 1, Tabelle, "" /
+§ 8 Abs. 1, Tabelle, "gut" /
 "Wohnung
 gross, über 12
 RE"
@@ -496,20 +520,22 @@ RE"
 "Wohnung
 gross, über 12
 RE"
-§ 8 Abs. 1, Tabelle, ""
-§ 8 Abs. 1, Tabelle, "" /
+§ 8 Abs. 1, Tabelle,
+"mittel" /
 "Wohnung
 klein, bis 8 RE"
-§ 8 Abs. 1, Tabelle, "" /
+§ 8 Abs. 1, Tabelle,
+"mittel" /
 "Wohnung
 mittel, bis 12
 RE"
-§ 8 Abs. 1, Tabelle, "" /
+§ 8 Abs. 1, Tabelle,
+"mittel" /
 "Wohnung
 gross, über 12
 RE"
-§ 8 Abs. 1, Tabelle, ""
-§ 8 Abs. 1, Tabelle, "" /
+§ 8 Abs. 1, Tabelle,
+"mittel" /
 "Wohnung
 klein, bis 8 RE"
 
@@ -539,23 +565,11 @@ geändert
 
 GS 2011, 38
 
-umbenannt
-
-GS 2011, 38
-
 geändert
 
 GS 2011, 38
 
 geändert
-
-GS 2011, 38
-
-geändert
-
-GS 2011, 38
-
-umbenannt
 
 GS 2011, 38
 
@@ -602,24 +616,14 @@ Inkrafttreten
 
 01.01.2012
 
-22.08.2011
-
-01.01.2012
-
-22.08.2011
-
-01.01.2012
-
-22.08.2011
-
-01.01.2012
-
 Element
-§ 8 Abs. 1, Tabelle, "" /
+§ 8 Abs. 1, Tabelle,
+"mittel" /
 "Wohnung
 mittel, bis 12
 RE"
-§ 8 Abs. 1, Tabelle, "" /
+§ 8 Abs. 1, Tabelle,
+"mittel" /
 "Wohnung
 gross, über 12
 RE"
@@ -637,26 +641,24 @@ RE"
 "Wohnung
 gross, über 12
 RE"
-§ 8 Abs. 1, Tabelle, ""
-§ 8 Abs. 1, Tabelle, "" /
+§ 8 Abs. 1, Tabelle,
+"schlecht" /
 "Wohnung
 klein, bis 8 RE"
-§ 8 Abs. 1, Tabelle, "" /
+§ 8 Abs. 1, Tabelle,
+"schlecht" /
 "Wohnung
 mittel, bis 12
 RE"
-§ 8 Abs. 1, Tabelle, "" /
+§ 8 Abs. 1, Tabelle,
+"schlecht" /
 "Wohnung
 gross, über 12
 RE"
-§ 8 Abs. 1, Tabelle, ""
-§ 8 Abs. 1, Tabelle, "" /
+§ 8 Abs. 1, Tabelle,
+"schlecht" /
 "Wohnung
 klein, bis 8 RE"
-§ 8 Abs. 1, Tabelle, "" /
-"Wohnung
-mittel, bis 12
-RE"
 
 Änderung
 geändert
@@ -680,23 +682,11 @@ geändert
 
 GS 2011, 38
 
-umbenannt
-
-GS 2011, 38
-
 geändert
 
 GS 2011, 38
 
 geändert
-
-GS 2011, 38
-
-geändert
-
-GS 2011, 38
-
-umbenannt
 
 GS 2011, 38
 
@@ -717,24 +707,49 @@ Beschluss
 Inkrafttreten
 01.01.2012
 
+22.08.2011
+
+01.01.2012
+
 26.08.2013
 26.08.2013
 26.08.2013
+27.09.2016
+27.09.2016
+27.09.2016
 
 01.01.2014
 01.01.2014
 01.01.2014
-
-8
+01.01.2017
+01.01.2017
+01.01.2017
 
 Element
-§ 8 Abs. 1, Tabelle, "" /
+§ 8 Abs. 1, Tabelle,
+"schlecht" /
+"Wohnung
+mittel, bis 12
+RE"
+§ 8 Abs. 1, Tabelle,
+"schlecht" /
 "Wohnung
 gross, über 12
 RE"
 § 2 Abs. 1, c)
 § 2 Abs. 1, d)
 § 2 Abs. 1, e)
+§ 5 Abs. 3
+§ 6 Abs. 2
+§9
+
+27.09.2016
+
+01.01.2017
+
+§ 9 Abs. 2
+
+8
 
 Änderung
 geändert
@@ -743,12 +758,25 @@ GS Fundstelle
 GS 2011, 38
 
 geändert
+
+GS 2011, 38
+
 geändert
 geändert
+geändert
+eingefügt
+eingefügt
+Sachüberschrift
+geändert
+aufgehoben
 
 GS 2013, 34
 GS 2013, 34
 GS 2013, 34
+GS 2016, 31
+GS 2016, 31
+GS 2016, 31
+GS 2016, 31
 
 614.159.15
 * Änderungstabelle - Nach Artikel
@@ -768,7 +796,9 @@ Element
 § 2 Abs. 1, e)
 §4
 §5
+§ 5 Abs. 3
 §6
+§ 6 Abs. 2
 §8
 § 8 Abs. 1, Tabelle, "gut" /
 "Wohnung
@@ -781,19 +811,17 @@ RE"
 "Wohnung
 gross, über 12
 RE"
-§ 8 Abs. 1, Tabelle, ""
-§ 8 Abs. 1, Tabelle, "" /
+§ 8 Abs. 1, Tabelle, "gut" /
 "Wohnung
 klein, bis 8 RE"
-§ 8 Abs. 1, Tabelle, "" /
+§ 8 Abs. 1, Tabelle, "gut" /
 "Wohnung
 mittel, bis 12
 RE"
-§ 8 Abs. 1, Tabelle, "" /
+§ 8 Abs. 1, Tabelle, "gut" /
 "Wohnung
 gross, über 12
 RE"
-§ 8 Abs. 1, Tabelle, ""
 
 Beschluss
 26.09.2006
@@ -811,7 +839,9 @@ Beschluss
 26.08.2013
 26.09.2006
 26.09.2006
+27.09.2016
 27.10.1992
+27.09.2016
 26.09.2006
 22.08.2011
 
@@ -831,7 +861,9 @@ Inkrafttreten
 01.01.2014
 01.01.2007
 01.01.2007
+01.01.2017
 01.01.1993
+01.01.2017
 01.01.2007
 01.01.2012
 
@@ -851,7 +883,9 @@ geändert
 geändert
 totalrevidiert
 totalrevidiert
+eingefügt
 totalrevidiert
+eingefügt
 totalrevidiert
 geändert
 
@@ -862,30 +896,8 @@ GS 2011, 38
 GS 2013, 34
 GS 2011, 38
 GS 2013, 34
-GS 2011, 38
-
-22.08.2011
-
-01.01.2012
-
-geändert
-
-GS 2011, 38
-
-22.08.2011
-
-01.01.2012
-
-geändert
-
-GS 2011, 38
-
-22.08.2011
-
-01.01.2012
-
-umbenannt
-
+GS 2016, 31
+GS 2016, 31
 GS 2011, 38
 
 22.08.2011
@@ -916,7 +928,15 @@ GS 2011, 38
 
 01.01.2012
 
-umbenannt
+geändert
+
+GS 2011, 38
+
+22.08.2011
+
+01.01.2012
+
+geändert
 
 GS 2011, 38
 
@@ -924,14 +944,14 @@ GS 2011, 38
 
 614.159.15
 Element
-§ 8 Abs. 1, Tabelle, "" /
+§ 8 Abs. 1, Tabelle, "gut" /
 "Wohnung
 klein, bis 8 RE"
-§ 8 Abs. 1, Tabelle, "" /
+§ 8 Abs. 1, Tabelle, "gut" /
 "Wohnung
 mittel, bis 12
 RE"
-§ 8 Abs. 1, Tabelle, "" /
+§ 8 Abs. 1, Tabelle, "gut" /
 "Wohnung
 gross, über 12
 RE"
@@ -949,20 +969,22 @@ RE"
 "Wohnung
 gross, über 12
 RE"
-§ 8 Abs. 1, Tabelle, ""
-§ 8 Abs. 1, Tabelle, "" /
+§ 8 Abs. 1, Tabelle,
+"mittel" /
 "Wohnung
 klein, bis 8 RE"
-§ 8 Abs. 1, Tabelle, "" /
+§ 8 Abs. 1, Tabelle,
+"mittel" /
 "Wohnung
 mittel, bis 12
 RE"
-§ 8 Abs. 1, Tabelle, "" /
+§ 8 Abs. 1, Tabelle,
+"mittel" /
 "Wohnung
 gross, über 12
 RE"
-§ 8 Abs. 1, Tabelle, ""
-§ 8 Abs. 1, Tabelle, "" /
+§ 8 Abs. 1, Tabelle,
+"mittel" /
 "Wohnung
 klein, bis 8 RE"
 
@@ -1024,14 +1046,6 @@ GS 2011, 38
 
 01.01.2012
 
-umbenannt
-
-GS 2011, 38
-
-22.08.2011
-
-01.01.2012
-
 geändert
 
 GS 2011, 38
@@ -1049,14 +1063,6 @@ GS 2011, 38
 01.01.2012
 
 geändert
-
-GS 2011, 38
-
-22.08.2011
-
-01.01.2012
-
-umbenannt
 
 GS 2011, 38
 
@@ -1070,11 +1076,13 @@ GS 2011, 38
 
 614.159.15
 Element
-§ 8 Abs. 1, Tabelle, "" /
+§ 8 Abs. 1, Tabelle,
+"mittel" /
 "Wohnung
 mittel, bis 12
 RE"
-§ 8 Abs. 1, Tabelle, "" /
+§ 8 Abs. 1, Tabelle,
+"mittel" /
 "Wohnung
 gross, über 12
 RE"
@@ -1092,26 +1100,24 @@ RE"
 "Wohnung
 gross, über 12
 RE"
-§ 8 Abs. 1, Tabelle, ""
-§ 8 Abs. 1, Tabelle, "" /
+§ 8 Abs. 1, Tabelle,
+"schlecht" /
 "Wohnung
 klein, bis 8 RE"
-§ 8 Abs. 1, Tabelle, "" /
+§ 8 Abs. 1, Tabelle,
+"schlecht" /
 "Wohnung
 mittel, bis 12
 RE"
-§ 8 Abs. 1, Tabelle, "" /
+§ 8 Abs. 1, Tabelle,
+"schlecht" /
 "Wohnung
 gross, über 12
 RE"
-§ 8 Abs. 1, Tabelle, ""
-§ 8 Abs. 1, Tabelle, "" /
+§ 8 Abs. 1, Tabelle,
+"schlecht" /
 "Wohnung
 klein, bis 8 RE"
-§ 8 Abs. 1, Tabelle, "" /
-"Wohnung
-mittel, bis 12
-RE"
 
 Beschluss
 22.08.2011
@@ -1161,14 +1167,6 @@ GS 2011, 38
 
 01.01.2012
 
-umbenannt
-
-GS 2011, 38
-
-22.08.2011
-
-01.01.2012
-
 geändert
 
 GS 2011, 38
@@ -1178,22 +1176,6 @@ GS 2011, 38
 01.01.2012
 
 geändert
-
-GS 2011, 38
-
-22.08.2011
-
-01.01.2012
-
-geändert
-
-GS 2011, 38
-
-22.08.2011
-
-01.01.2012
-
-umbenannt
 
 GS 2011, 38
 
@@ -1217,14 +1199,17 @@ GS 2011, 38
 
 614.159.15
 Element
-§ 8 Abs. 1, Tabelle, "" /
+§ 8 Abs. 1, Tabelle,
+"schlecht" /
+"Wohnung
+mittel, bis 12
+RE"
+§ 8 Abs. 1, Tabelle,
+"schlecht" /
 "Wohnung
 gross, über 12
 RE"
-§ 9 Abs. 1bis
-§ 9 Abs. 2
-
-12
+§9
 
 Beschluss
 22.08.2011
@@ -1238,13 +1223,38 @@ geändert
 GS Fundstelle
 GS 2011, 38
 
+22.08.2011
+
+01.01.2012
+
+geändert
+
+GS 2011, 38
+
+27.09.2016
+
+01.01.2017
+
+GS 2016, 31
+
+§ 9 Abs. 1bis
+§ 9 Abs. 2
+§ 9 Abs. 2
+
 28.09.1998
 27.10.1992
+27.09.2016
 
 01.01.1999
 01.01.1993
+01.01.2017
 
+Sachüberschrift
+geändert
 eingefügt
 eingefügt
+aufgehoben
 
--
+12
+
+GS 2016, 31
