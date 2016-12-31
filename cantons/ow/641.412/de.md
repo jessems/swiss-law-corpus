@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "641.412"
 title: "Ausführungsbestimmungen über den steuerlichen Abzug von Berufskosten bei unselbstständiger Erwerbstätigkeit"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/66971/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/66972/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13019"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ausführungsbestimmungen
 über den steuerlichen Abzug von Berufskosten
 bei unselbstständiger Erwerbstätigkeit
-vom 3. Januar 1995 (Stand 1. Januar 2016)
+vom 3. Januar 1995 (Stand 1. Januar 2017)
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 12 der Vollziehungsverordnung zum Steuergesetz (VV
 zum StG) vom 18. November 19941),
@@ -58,8 +58,7 @@ OGS 1995, 57
 Bei Benützung privater Fahrzeuge sind als notwendige Kosten die Auslagen abziehbar, die bei Benützung der öffentlichen Verkehrsmittel anfallen würden.
 3
 
-Steht kein öffentliches Verkehrsmittel zur Verfügung oder ist dessen
-Benützung aus sachlichen Gründen nicht zumutbar, so können die Kosten
+Steht kein öffentliches Verkehrsmittel zur Verfügung oder ist dessen Benützung aus sachlichen Gründen nicht zumutbar, so können die Kosten
 des privaten Fahrzeugs gemäss den Pauschalen im Anhang abgezogen
 werden. Der Nachweis höherer berufsnotwendiger Kosten bleibt vorbehalten (Art. 9 dieser Ausführungsbestimmungen).
 4
@@ -137,8 +136,7 @@ Steuerpflichtige, die an den Arbeitstagen am Arbeitsort bleiben und dort
 die Mehrkosten für den auswärtigen Aufenthalt abziehen.
 2
 
-Für den Abzug der notwendigen Mehrkosten der auswärtigen Verpflegung werden Pauschalansätze im Anhang festgelegt. Der Nachweis
-höherer Kosten ist ausgeschlossen.
+Für den Abzug der notwendigen Mehrkosten der auswärtigen Verpflegung werden Pauschalansätze im Anhang festgelegt. Der Nachweis höherer Kosten ist ausgeschlossen.
 3
 
 Als notwendige Mehrkosten der Unterkunft sind die ortsüblichen Auslagen für ein Zimmer abziehbar. Für Unterkunftskosten bei auswärtigem
@@ -152,8 +150,7 @@ Gelegentlicher Nebenerwerb
 
 1
 
-Für die mit gelegentlicher Nebenerwerbstätigkeit verbundenen Berufskosten ist ein Pauschalabzug gemäss Anhang zulässig. Der Nachweis
-höherer Kosten bleibt vorbehalten (Art. 9 dieser Ausführungsbestimmungen).
+Für die mit gelegentlicher Nebenerwerbstätigkeit verbundenen Berufskosten ist ein Pauschalabzug gemäss Anhang zulässig. Der Nachweis höherer Kosten bleibt vorbehalten (Art. 9 dieser Ausführungsbestimmungen).
 3
 
 641.412
@@ -177,7 +174,8 @@ Diese Ausführungsbestimmungen treten rückwirkend auf den 1. Januar
 
 Informationen zum Erlass
 Urpsüngliche Fundstelle: OGS 1995, 57
-geändert durch
+Ursprüngliches Inkrafttreten: 1. Januar 1995
+Geändert durch:
 - Nachtrag vom 10. Dezember 1996, in Kraft seit 1. Januar 1997 (OGS
 1997, 46),
 - Nachtrag vom 22. Dezember 1998, in Kraft seit 1. Januar 1999 (OGS
@@ -193,7 +191,9 @@ geändert durch
 - Nachtrag vom 18. Oktober 2011, in Kraft rückwirkend ab 1. Januar 2011
 (OGS 2011, 54),
 - Nachtrag vom 1. Dezember 2015, in Kraft seit 1. Januar 2016 (OGS
-2015, 66)
+2015, 66),
+- Nachtrag vom 18. Oktober 2016, in Kraft seit 1. Januar 2017 (OGS
+2016, 57)
 
 4
 
@@ -214,26 +214,31 @@ Fundstelle
 10.12.1996
 01.12.2015
 01.12.2015
+18.10.2016
 
 01.01.1995
 01.01.1997
 01.01.2016
 01.01.2016
+01.01.2017
 
 Erlass
 Art. 3 Abs. 4
 Art. 6
+Anhang 1
 Anhang 1
 
 Erstfassung
 geändert
 aufgehoben
 Inhalt geändert
+Inhalt geändert
 
 OGS 1995, 57
 OGS 1997, 46
 OGS 2015, 66
 OGS 2015, 66
+OGS 2016, 57
 
 5
 
@@ -254,26 +259,31 @@ Erlass
 Art. 3 Abs. 4
 Art. 6
 Anhang 1
+Anhang 1
 
 03.01.1995
 10.12.1996
 01.12.2015
 01.12.2015
+18.10.2016
 
 01.01.1995
 01.01.1997
 01.01.2016
 01.01.2016
+01.01.2017
 
 Erstfassung
 geändert
 aufgehoben
+Inhalt geändert
 Inhalt geändert
 
 OGS 1995, 57
 OGS 1997, 46
 OGS 2015, 66
 OGS 2015, 66
+OGS 2016, 57
 
 6
 
@@ -332,14 +342,25 @@ je Fahrkilometer generell
 
 * Vorbehalten bleibt die Beschränkung für Hin- und Rückfahrt über Mittag
 auf den vollen Abzug für auswärtige Verpflegung (Art. 3 Abs. 4 AB).
-2. 3 Mehrkosten für Verpflegung
-a.
 
 1
 
 2
 
-3
+Geändert durch Nachtrag vom 22. Dezember 1998, Nachtrag vom 12. Dezember
+2000, Nachtrag vom 26. November 2002, Nachtrag vom 5. Dezember 2006,
+Nachtrag vom 9. Dezember 2008, Nachtrag vom 18. Oktober 2011, Nachtrag vom
+1. Dezember 2015 und Nachtrag vom 18. Oktober 2016
+Geändert durch Nachtrag vom 22. Dezember 1998, Nachtrag vom 12. Dezember
+2000, Nachtrag vom 26. November 2002, Nachtrag vom 9. Dezember 2008,
+Nachtrag vom 18. Oktober 2011 und Nachtrag vom 1. Dezember 2015
+
+641.412
+
+2. 3 Mehrkosten für Verpflegung
+a.
+
+b.
 
 Bei auswärtiger Verpflegung bzw. Schicht- oder Nachtarbeit
 (Art. 4 Abs. 1 und 2 AB)
@@ -348,28 +369,13 @@ Fr.
 
 – voller Abzug
 
-15.–
-
 je Hauptmahlzeit bzw. Tag
-
-Geändert durch Nachtrag vom 22. Dezember 1998, Nachtrag vom 12. Dezember
-2000, Nachtrag vom 26. November 2002, Nachtrag vom 5. Dezember 2006,
-Nachtrag vom 9. Dezember 2008, Nachtrag vom 18. Oktober 2011 und Nachtrag
-vom 1. Dezember 2015
-Geändert durch Nachtrag vom 22. Dezember 1998, Nachtrag vom 12. Dezember
-2000, Nachtrag vom 26. November 2002, Nachtrag vom 9. Dezember 2008,
-Nachtrag vom 18. Oktober 2011 und Nachtrag vom 1. Dezember 2015
-Geändert durch Nachtrag vom 22. Dezember 1998, Nachtrag vom 12. Dezember
-2000, Nachtrag vom 26. November 2002 und Nachtrag vom 5. Dezember 2006
-
-641.412
-
-– halber Abzug
-b.
-
 im Jahr
 
+15.–
 3 200.–
+
+– halber Abzug
 
 je Hauptmahlzeit bzw. Tag
 im Jahr
@@ -397,29 +403,27 @@ im Jahr
 4 800.–
 
 3. 4 Übrige Berufskosten (Art. 5 Abs. 1 AB)
-Zehn Prozent des Nettolohns,
-nach Abzug von AHV-, ALV-,
-BVG-Beiträgen, UVG-Prämien
-und der Unkosten gemäss Art. 28
-Bst. a, b, c, d, e und f StG,
+9% des Nettolohns 5
 
 höchstens im Jahr
 
 4 100.–
 
-4. 5 Kosten für die Unterkunft bei auswärtigem Wochenaufenthalt
+4. 6 Kosten für die Unterkunft bei auswärtigem Wochenaufenthalt
 (Art. 7 AB)
 
 im Jahr
 
 4 800.–
 
-5. 6 Gelegentlicher Nebenerwerb (Art. 8 AB)
+5. 7 Gelegentlicher Nebenerwerb (Art. 8 AB)
 20 Prozent der Nettoeinkünfte
 
+3
 4
 5
 6
+7
 
 mindestens im Jahr
 höchstens im Jahr
@@ -428,7 +432,10 @@ höchstens im Jahr
 2 400.–
 
 Geändert durch Nachtrag vom 22. Dezember 1998, Nachtrag vom 12. Dezember
+2000, Nachtrag vom 26. November 2002 und Nachtrag vom 5. Dezember 2006
+Geändert durch Nachtrag vom 22. Dezember 1998, Nachtrag vom 12. Dezember
 2000, Nachtrag vom 26. November 2002
+Geändert durch Nachtrag vom 18. Oktober 2016
 Geändert durch Nachtrag vom 22. Dezember 1998, Nachtrag vom 12. Dezember
 2000, Nachtrag vom 26. November 2002 und Nachtrag vom 18. Oktober 2011
 Geändert durch Nachtrag vom 22. Dezember 1998, Nachtrag vom 12. Dezember
