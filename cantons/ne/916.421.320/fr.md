@@ -3,64 +3,57 @@ jurisdiction: "NE"
 number: "916.421.320"
 title: "Arrêté fixant le tarif des indemnités versées aux vétérinaires officiels"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/56551/fr"
+version: "2017-01-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/916.421.320.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10666"
-format: "pdf"
+format: "portal-html"
 ---
 
-916.421.320
-15
-décembre
-2008
+14 décembre 2016
 
-Arrêté
-fixant le tarif des indemnités versées aux vétérinaires
-officiels
+Arrêté<br>fixant le tarif des indemnités versées aux vétérinaires officiels
 
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur les émoluments, du 10 novembre 19201);
-vu l’article 15, alinéa 2, du règlement concernant la police sanitaire des
-animaux, du 31 mars 19992);
-sur la proposition du conseiller d'Etat, chef du Département de l’économie,
-arrête:
+[^1]
 
-Article premier Les vétérinaires officiels sont indemnisés selon le tarif
-suivant:
-Fr.
-1. Indemnité annuelle de fonction
-Par vétérinaire ............................................................................... 2.000.–
-Cette indemnité est versée par le service de la consommation
-et des affaires vétérinaires.
-2. Vacations
-Par heure .......................................................................................
-Forfait déplacement par exploitation ..............................................
+Le Conseil d’État de la République et Canton de Neuchâtel,
 
-155.–
-32.–
+vu la loi concernant les émoluments, du 10 novembre 1920[^2] ;
 
-Ces montants sont à la charge des usagers lorsque les législations
-l’exigent et du service de la consommation et des affaires vétérinaires
-dans les autres cas.
-Art. 2 L’arrêté fixant le tarif des indemnités versées aux vétérinaires officiels,
-du 18 avril 20073), est abrogé.
-Art. 3
+vu l’article 15, alinéa 2 du règlement concernant la police sanitaire des animaux, du 31 mars 1999[^3] ;
 
-1
+sur la proposition du conseiller d'état, chef du Département du développement territorial et de l'environnement,
 
-Le présent arrêté entre en vigueur avec effet au 1er janvier 2009.
+arrête :
 
-2
+###### Article premier
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
+Les vétérinaires officiels sont indemnisés selon le tarif suivant :
 
-FO 2008 No 57
-1)
-RSN 152.150
-2)
-RSN 916.421
-3)
-FO 2007 N° 30
+|  | *Fr.* |
+|---|---|
+| 1. Indemnité annuelle de fonction |  |
+| Par vétérinaire ........................................................................................................ | 2'000.– |
+| Cette indemnité est versée par le service de la consommation<br> et des affaires vétérinaires. |  |
+| 2. Vacations |  |
+| Par heure ........................................................................................................ | 155.– |
+| Forfait déplacement par exploitation ........................................................................................................ | 32.– |
+| Ces montants sont à la charge des usagers lorsque les législations l’exigent et du service de la consommation et des affaires vétérinaires dans les autres cas. |  |
+| 3. Mandat dans le cadre de la convention de prestations CITES avec la Confédération |  |
+| Par heure ........................................................................................................ | 105.– |
+| Indemnité kilométrique ........................................................................................................ | 1.– |
+| Ces indemnités sont versées par le service de la consommation et des affaires vétérinaires. |  |
 
-1
+###### Art. 2
+
+L’arrêté fixant le tarif des indemnités versées aux vétérinaires officiels, du 15 décembre 2008[^4], est abrogé.
+
+###### Art. 3
+
+<sup>1</sup> Le présent arrêté entre en vigueur le 1<sup>er</sup> janvier 2017.
+
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
+
+[^1]: FO 2016 No 50
+[^2]: RSN 152.150
+[^3]: RSN 916.421
+[^4]: FO 2008 N° 57
