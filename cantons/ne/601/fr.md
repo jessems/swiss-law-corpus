@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601"
 title: "Loi sur les finances de l'Etat et des communes"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/61549/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/61551/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11630"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur les finances de l'Etat et des communes (LFinEC)
 
 Etat au
 er
-1 janvier 2015
+1 janvier 2017
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat du 28 août 2013,
@@ -782,18 +782,24 @@ CHAPITRE 3
 Crédit budgétaire et crédit supplémentaire
 Crédit budgétaire
 
-Art. 44 1Le crédit budgétaire est l'autorisation d'engager des dépenses
+Art. 441) 1Le crédit budgétaire est l'autorisation d'engager des dépenses
 d'investissement ou des charges pour un but déterminé jusqu'à concurrence
 du plafond fixé.
-2
 
-Le crédit budgétaire peut être exprimé comme crédit individuel ou, pour les
-unités administratives gérées par mandat de prestations et enveloppe
-budgétaire, sous forme de solde (crédit global).
+1)
 
 10
 
+er
+
+Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1 janvier 2017
+
 601
+2
+
+Le crédit budgétaire peut être exprimé par nature comptable, groupes de
+natures comptables ou, pour les unités administratives gérées par mandat de
+prestations et enveloppe budgétaire, sous forme de solde (crédit global).
 3
 
 Les crédits inutilisés expirent à la fin de l'exercice, sous réserve des
@@ -816,8 +822,8 @@ crédit supplémentaire n'a pas été accordé par le législatif.
 Dépassement de
 crédit
 
-Art. 46 1Les dépassements de crédits peuvent être autorisés par le Conseil
-d'Etat jusqu'à un montant de 700.000 francs par rubrique budgétaire.
+Art. 462) 1Les dépassements de crédits peuvent être autorisés par le Conseil
+d'Etat jusqu'à un montant de 700’000 francs par crédit budgétaire.
 2
 
 Après consultation préalable de la commission des finances, des
@@ -828,12 +834,12 @@ a) des revenus ou des recettes afférents au même objet et dans le même
 exercice, ou, pour les unités administratives gérées par enveloppe
 budgétaire et mandat de prestations, par la dissolution de réserves
 existantes;
-b) des diminutions de charges du même genre sous d'autres rubriques
+b) des diminutions de charges du même genre sous d'autres crédits
 budgétaires;
 c) des diminutions de dépenses dans le compte des investissements.
 3
 
-Les compensations réciproques entre rubriques budgétaires du compte de
+Les compensations réciproques entre crédits budgétaires du compte de
 résultats et du compte des investissements ne sont pas autorisées.
 4
 
@@ -866,14 +872,20 @@ budgétaires et mandats de prestations (GEM), à reporter sous forme de
 réserves l’amélioration du solde positif de l’enveloppe budgétaire lorsque:
 a) des crédits n'ont pas été utilisés ou ne l'ont pas été entièrement en raison
 de retards liés à un projet (réserves affectées);
+2)
+
+er
+
+Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1 janvier 2017
+
+11
+
+601
 b) après avoir atteint les objectifs quant aux prestations:
 1. elles réalisent des revenus supplémentaires nets provenant de
 prestations supplémentaires non budgétisées (réserves générales);
 2. elles enregistrent des charges inférieures à celles prévues au budget
 pour autant qu'elles résultent d'un effort de gestion (réserves générales).
-11
-
-601
 4
 
 Lors de l’approbation des comptes, l'exécutif informe le législatif sur les
@@ -944,6 +956,9 @@ compte de résultats opérationnel disponible.
 
 L'exécutif communal peut décider, lors de la clôture des comptes, d'une
 attribution à la réserve de politique conjoncturelle.
+12
+
+601
 3
 
 L'attribution ne peut intervenir que si la réserve ne dépasse pas 5% des
@@ -953,10 +968,6 @@ collectivité demeure excédentaire ou à l'équilibre après l'attribution.
 
 La réserve peut être utilisée en cas de mauvaise conjoncture. Le Conseil
 d'Etat fixe les critères.
-
-12
-
-601
 5
 
 Les attributions à la réserve et les prélèvements sur cette dernière
@@ -1021,6 +1032,10 @@ de manière fiable.
 Des provisions sont constituées en vue de couvrir des engagements existants
 dont la date d'exécution ou le montant des sorties de fonds qu'ils entraîneront
 sont incertains.
+
+13
+
+601
 Évaluation des
 Art. 55 1Les capitaux de tiers et du patrimoine financier sont évalués à la
 capitaux de tiers et valeur nominale.
@@ -1034,9 +1049,6 @@ l’établissement du bilan se fait à la valeur vénale au moment de l’entré
 évaluations ultérieures se font à la valeur vénale à la date de clôture du bilan,
 les placements financiers étant réévalués systématiquement chaque année et
 les autres immobilisations périodiquement, au minimum tous les cinq ans.
-13
-
-601
 3
 
 Si une diminution durable de la valeur est prévisible sur une position du
@@ -1100,6 +1112,9 @@ de la collectivité, dans les délais qui leur sont prescrits.
 
 L’exécutif règle les modalités.
 
+14
+
+601
 Méthodes de
 consolidation
 
@@ -1111,10 +1126,6 @@ Les institutions remplissant les critères de l’article 57, alinéa 2, seront
 intégrées dans les comptes selon la méthode:
 a) de la consolidation globale pour les participations dans des organismes de
 droit public ou privé pouvant juridiquement être rattachés à la collectivité ou
-
-14
-
-601
 dans lesquels la collectivité détient une participation de plus de 50% au
 capital, des droits de vote ou de la part aux frais d'exploitation;
 b) de mise en équivalence pour les participations dans des organismes de
@@ -1176,6 +1187,9 @@ leurs domaines de compétence.
 
 L'exécutif édicte les mesures correspondantes.
 
+15
+
+601
 CHAPITRE 2
 Tenue de la comptabilité
 Définition
@@ -1183,9 +1197,6 @@ Définition
 Art. 61 La comptabilité est un enregistrement chronologique et systématique
 des transactions effectuées avec l’extérieur et des facturations internes.
 
-15
-
-601
 Principes
 
 Art. 62 La tenue de la comptabilité est régie par les principes de
@@ -1252,8 +1263,12 @@ obligatoire pour les unités administratives GEM.
 Compétences et
 procédures
 
+16
+
 Art. 68 1Le législatif approuve, par la voie du budget annuel, les enveloppes
 budgétaires des unités administratives GEM.
+
+601
 2
 
 Les charges et revenus du compte de résultats qui n'entrent pas dans le
@@ -1262,14 +1277,10 @@ approuvés séparément.
 Enveloppe
 budgétaire
 
-16
-
 Art. 69 1L'enveloppe budgétaire comprend l'ensemble des charges et des
 revenus d'exploitation du domaine propre de l'administration, c'est-à-dire les
 charges de personnel, les biens, services et marchandises, ainsi que les
 revenus commerciaux et les émoluments.
-
-601
 2
 
 Sont notamment exclus de l'enveloppe:
@@ -1327,15 +1338,14 @@ compétences;
 d) de l'engagement des dépenses dans le cadre des crédits budgétaires
 alloués;
 e) de l’autorisation de dépassements de crédit compensés;
+17
+
+601
 f) des attributions et prélèvements aux réserves;
 g) de l'acquisition d'immeubles destinés au patrimoine financier ou l'aliénation
 d'immeubles faisant partie de celui-ci, sous réserve des alinéas 3 et 4 ciaprès;
 h) des changements d’affectation du patrimoine administratif, pour autant qu’ils
 n'entraînent pas de dépenses;
-
-17
-
-601
 i) du transfert dans le patrimoine financier des biens du patrimoine
 administratif qui ont perdu leur utilité, après consultation de la commission
 des finances;
@@ -1385,6 +1395,10 @@ dépenses et la régularité des recettes;
 f) tenir la comptabilité et la caisse lorsque d'autres organes n'en sont pas
 chargés;
 g) préparer la conclusion d'emprunts à long terme;
+
+18
+
+601
 h) conclure des emprunts à vue ou à court terme destinés à couvrir les
 besoins de la trésorerie;
 i) gérer et placer le patrimoine financier à des conditions judicieuses de
@@ -1393,10 +1407,6 @@ Les capitaux disponibles seront placés en valeurs de tout repos;
 j) procéder par la voie de l'exécution forcée au recouvrement des créances de
 la collectivité lorsqu'un autre département ou dicastère ne peut les
 recouvrer autrement;
-
-18
-
-601
 k) s’agissant du département cantonal en charges des finances, élaborer la
 statistique financière.
 Départements ou
@@ -1439,6 +1449,10 @@ d) respecter les règles relatives au contrôle des crédits d'engagement, à la
 tenue des livres et des inventaires;
 e) tenir à la disposition du Département ou du Dicastère des finances tous les
 documents nécessaires à la gestion financière;
+
+19
+
+601
 f) avertir immédiatement l’organe de révision interne et l’exécutif lors de la
 découverte d'une irrégularité;
 g) faire valoir leurs prétentions financières envers les tiers, sous réserve des
@@ -1448,10 +1462,6 @@ charge des finances.
 
 Elles ne peuvent assumer des engagements ou ordonner des paiements que
 dans les limites des crédits qui leur sont ouverts.
-
-19
-
-601
 Recouvrement de
 créances
 
@@ -1471,7 +1481,7 @@ données administratives, y compris les données fiscales, dans la mesure où
 celles-ci sont nécessaires à l'accomplissement des tâches précitées. Les
 données fiscales portées à sa connaissance sont protégées par le secret de
 fonction selon l'article 20 de la loi sur le statut de la fonction publique, du 28
-juin 19951).
+juin 19953).
 3
 
 Le Conseil d'Etat édicte pour le surplus les règles concernant les procédures
@@ -1493,9 +1503,9 @@ clôture des
 comptes selon
 l’ancien régime
 
-Art. 77 1Les données des états financiers sont établies, présentées et
+Art. 774) 1Les données des états financiers sont établies, présentées et
 évaluées selon les nouvelles dispositions et les normes du MCH2 au plus tard
-avec l'exercice 2017.
+avec l'exercice 2018.
 2
 
 Dans l'intervalle sont appliquées les normes du MCH1, dans le respect du
@@ -1503,10 +1513,23 @@ principe de continuité.
 Retraitement du
 bilan
 
-Art. 78 1Un retraitement du patrimoine financier, du patrimoine administratif,
+Art. 785) 1Un retraitement du patrimoine financier, du patrimoine administratif,
 des provisions et des comptes de régularisation est effectué selon les
 dispositions de la présente loi et les normes MCH2, au plus tard avec état au
-1er janvier 2017.
+1er janvier 2018.
+3)
+4)
+5)
+
+20
+
+RSN 152.510
+er
+Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1 janvier 2017
+er
+Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1 janvier 2017
+
+601
 2
 
 Les bénéfices de retraitement sont portés à la réserve liée au retraitement du
@@ -1515,22 +1538,16 @@ administratif dans le capital propre. Ces réserves de retraitement peuvent
 notamment servir à compenser d’éventuelles réévaluations ultérieures de
 postes du patrimoine financier, des charges d’amortissement plus élevées
 découlant des réévaluations, et à alimenter une réserve de politique
-conjoncturelle.
+conjoncturelle. Dans ce dernier cas, la limite de 5% mentionnée à l’article 50,
+alinéa 3, ne s’applique pas.
 3
 
 Un rapport d'information portant sur le bilan d’ouverture avec les retraitements
-effectués, est présenté au législatif durant l'exercice 2017.
+effectués, est présenté au législatif durant l'exercice 2018.
 4
 
 Le Conseil d'Etat règle les modalités d'application.
 
-1)
-
-20
-
-RSN 152.510
-
-601
 Amortissement du
 découvert d'une
 commune existant
@@ -1557,8 +1574,8 @@ d'autofinancement des investissements inférieur à 70%.
 comptes
 consolidés
 
-Art. 81 1Les comptes des entités correspondant aux critères de l'article 57
-font l’objet d’une consolidation au plus tard avec les comptes 2020.
+Art. 816) 1Les comptes des entités correspondant aux critères de l'article 57
+font l’objet d’une consolidation au plus tard avec les comptes 2021.
 
 2
 
@@ -1573,9 +1590,9 @@ taux inférieur, mais de 10% au moins.
 Dès l'entrée en vigueur de la présente loi et jusqu'à leur consolidation, les
 comptes des entités répondant aux critères de consolidation sont joints en
 annexe des comptes de la collectivité.
-Autres dispositions Art. 82 Le Conseil d'Etat, sur préavis de la commission des finances, peut
+Autres dispositions Art. 827) Le Conseil d'Etat, sur préavis de la commission des finances, peut
 pouvant être
-reporter au plus tard au 1er janvier 2017 l'application d'autres dispositions, pour
+reporter au plus tard au 1er janvier 2018 l'application d'autres dispositions, pour
 différées
 
 des questions techniques ou organisationnelles.
@@ -1587,9 +1604,14 @@ en vigueur
 
 Les actes législatifs suivants sont abrogés:
 
-a) loi sur les finances, du 21 octobre 19802);
+a) loi sur les finances, du 21 octobre 19808);
 b) loi concernant l'affectation des crédits
-investissements, du 8 décembre 20103);
+investissements, du 8 décembre 20109);
+
+6)
+7)
+8)
+9)
 
 inscrits
 
@@ -1599,8 +1621,19 @@ budget
 
 des
 
+er
+
+Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1 janvier 2017
+er
+Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1 janvier 2017
+RLN VII 843
+FO 2010 N° 50
+
+21
+
+601
 c) décret concernant l'amortissement des différents postes de l'actif des bilans
-de l'Etat et des communes, du 23 mars 19714).
+de l'Etat et des communes, du 23 mars 197110).
 Modification du
 droit en vigueur
 
@@ -1624,15 +1657,12 @@ La présente loi entre en vigueur le 1er janvier 2015.
 Le Conseil d’Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
 
 Loi promulguée par le Conseil d'Etat le 20 août 2014.
-2)
-3)
-4)
 
-RLN VII 843
-FO 2010 N° 50
+10)
+
+22
+
 RLN IV 567
-
-21
 
 601
 ANNEXE
@@ -1640,37 +1670,25 @@ ANNEXE
 Les actes législatifs suivants sont modifiés comme suit:
 1. Loi d'organisation du Grand Conseil (OGC), du 30 octobre 2012 (RSN
 151.10)
-Art. 105, let. d5)
-Art. 112, al. 1 et 36)
-Art. 113, al. 1 à 37)
-Art. 114, al. 1 et 28)
-Art. 1159)
+Art. 105, let. d11)
+Art. 112, al. 1 et 312)
+Art. 113, al. 1 à 313)
+Art. 114, al. 1 et 214)
+Art. 11515)
 2. Loi instituant une Caisse de pensions unique pour la fonction
 publique du canton de Neuchâtel (LCPFPub), du 24 juin 2008 (RSN
 152.550)
-Art. 9, al. 310)
+Art. 9, al. 316)
 3. Loi sur les communes (LCo), du 21 décembre 1964 (RSN 171.1)
-Art. 13, al. 111)
-Art. 25, ch. 5, let. g12)
-Art. 3513)
-Art. 42 à 4814)
-Chapitre 4 (art. 57 et 58) 15)
-Chapitre 5 (art. 59 et 60) 16)
-5)
+Art. 13, al. 117)
+Art. 25, ch. 5, let. g18)
+Art. 3519)
+Art. 42 à 4820)
+Chapitre 4 (art. 57 et 58) 21)
+Chapitre 5 (art. 59 et 60) 22)
+11)
 
 Texte inséré dans ladite loi
-Texte inséré dans ladite loi
-7)
-Texte inséré dans ladite loi
-8)
-Texte inséré dans ladite loi
-9)
-Texte inséré dans ladite loi
-10)
-Texte inséré dans ladite loi
-11)
-Texte inséré dans ladite loi
-12)
 Texte inséré dans ladite loi
 13)
 Texte inséré dans ladite loi
@@ -1678,30 +1696,9 @@ Texte inséré dans ladite loi
 Texte inséré dans ladite loi
 15)
 Texte inséré dans ladite loi
-6)
-
-22
-
-601
-Art. 8217)
-4. Loi sur le contrôle des finances (LCCF), du 3 octobre 2006 (RSN 601.3)
-Art. 13, al. 1, let. a18)
-Rapports de
-contrôle d'audit
-interne
-
-Art. 21, note marginale19)
-
-Rapport d'audit sur
-les comptes
-annuels de l'Etat
-
-Art. 21a (nouveau) 20)
-Art. 24, al. 121)
-
 16)
-
 Texte inséré dans ladite loi
+17)
 Texte inséré dans ladite loi
 18)
 Texte inséré dans ladite loi
@@ -1711,6 +1708,39 @@ Texte inséré dans ladite loi
 Texte inséré dans ladite loi
 21)
 Texte inséré dans ladite loi
-17)
+12)
 
 23
+
+601
+Art. 8223)
+4. Loi sur le contrôle des finances (LCCF), du 3 octobre 2006 (RSN 601.3)
+Art. 13, al. 1, let. a24)
+Rapports de
+contrôle d'audit
+interne
+
+Art. 21, note marginale25)
+
+Rapport d'audit sur
+les comptes
+annuels de l'Etat
+
+Art. 21a (nouveau) 26)
+Art. 24, al. 127)
+
+22)
+
+Texte inséré dans ladite loi
+Texte inséré dans ladite loi
+24)
+Texte inséré dans ladite loi
+25)
+Texte inséré dans ladite loi
+26)
+Texte inséré dans ladite loi
+27)
+Texte inséré dans ladite loi
+23)
+
+24
