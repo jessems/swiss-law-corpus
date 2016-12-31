@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "832.1"
 title: "Verordnung zum EG KVG"
 lang: "de"
-version: "2014-01-01"
-source: "https://zh.odat.ch/cc/832.1-083.html"
+version: "2017-01-01"
+source: "https://zh.odat.ch/cc/832.1-095.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22723"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -75,6 +75,8 @@ Personen, die ihrer Versicherungspflicht nicht nachkommen, werden einem Versiche
 
 <sup>2</sup> Die Beträge werden im Amtsblatt veröffentlicht.
 
+<sup>3</sup> Zur Vermeidung einer erheblichen Budgetabweichung kann der Regierungsrat die Werte gemäss Abs. 1 für die zweite Hälfte des Auszahlungsjahres neu festlegen. Die 30%-Quote nach § 8 EG KVG, der 80%-Anteil nach § 17 EG KVG und die gesetzlichen Mindestansprüche sind zu beachten.[^6]
+
 ###### § 9 Ermittlung der Berechtigten – a. quellensteuerpflichtige Personen
 
 <sup>1</sup> Das kantonale Steueramt stellt per Jahresende den Kreis der quellensteuerpflichtigen Personen des Vorjahres und deren Quellensteuerbeträge fest. Es teilt diese Daten den Gemeinden bis Ende Januar mit.
@@ -106,7 +108,7 @@ Richten sich die Prämienverbilligungsbeiträge nach dem Alter der anspruchsbere
 
 ###### § 14 c. quellensteuerpflichtige Versicherte mit Wohnsitz im Ausland
 
-<sup>1</sup> Zur Bestimmung des massgebenden Einkommens von quellensteuerpflichtigen Personen mit Wohnsitz in der EU, in Island oder in Norwegen nach § 16 a Abs. 2 EG KVG wird das quellensteuerpflichtige Einkommen um einen Sozialabzug von 25% und um den Kinderabzug gemäss § 34 des Steuergesetzes vom 8. Juni 1997[^6] vermindert. Der sich daraus ergebende Betrag wird an das Preisniveau im Wohnsitzstaat der anspruchsberechtigten Person angepasst. Im Ausland erzieltes weiteres Einkommen wird hinzugerechnet.
+<sup>1</sup> Zur Bestimmung des massgebenden Einkommens von quellensteuerpflichtigen Personen mit Wohnsitz in der EU, in Island oder in Norwegen nach § 16 a Abs. 2 EG KVG wird das quellensteuerpflichtige Einkommen um einen Sozialabzug von 25% und um den Kinderabzug gemäss § 34 des Steuergesetzes vom 8. Juni 1997[^7] vermindert. Der sich daraus ergebende Betrag wird an das Preisniveau im Wohnsitzstaat der anspruchsberechtigten Person angepasst. Im Ausland erzieltes weiteres Einkommen wird hinzugerechnet.
 
 <sup>2</sup> Das quellensteuerpflichtige Einkommen von Versicherten mit Wohnsitz in der EU, in Island oder in Norwegen gilt als quellensteuerpflichtiges Einkommen ihrer nicht erwerbstätigen Familienangehörigen.
 
@@ -175,7 +177,7 @@ Gewährt eine Gemeinde einer Person Sozialhilfe, kann sie Prämienforderungen de
 
 ###### § 21 Einem Verlustschein gleichgestellte Rechtstitel
 
-Die rechtskräftige Verfügung betreffend Einstellung des Konkursverfahrens mangels Aktiven nach Art. 230 Abs. 1 SchKG[^7] ist ein dem Verlustschein gleichgestellter Rechtstitel im Sinne von Art. 105 i KVV.
+Die rechtskräftige Verfügung betreffend Einstellung des Konkursverfahrens mangels Aktiven nach Art. 230 Abs. 1 SchKG[^8] ist ein dem Verlustschein gleichgestellter Rechtstitel im Sinne von Art. 105 i KVV.
 
 # E. Abrechnung gegenüber dem Kanton
 
@@ -187,7 +189,7 @@ Die Meldungen gemäss Art. 105 f Abs. 1 KVV sind bis zu folgenden Terminen abzul
 
 <sup>1</sup> Die Gemeinde erstellt jährlich bis Ende Februar eine Abrechnung über die Prämienübernahmen gemäss § 18 EG KVG und die Forderungsübernahme gemäss § 20 dieser Verordnung.
 
-<sup>2</sup> Sie lässt die Abrechnung in sinngemässer Anwendung der §§ 34– 35 a der Verordnung über den Gemeindehaushalt vom 26. September 1984[^8] finanztechnisch prüfen. Sie reicht der Gesundheitsdirektion den Prüfungsbericht bis Ende Mai ein.
+<sup>2</sup> Sie lässt die Abrechnung in sinngemässer Anwendung der §§ 34– 35 a der Verordnung über den Gemeindehaushalt vom 26. September 1984[^9] finanztechnisch prüfen. Sie reicht der Gesundheitsdirektion den Prüfungsbericht bis Ende Mai ein.
 
 <sup>3</sup> Erfolgen die Abrechnung und die Berichterstattung nicht fristgerecht oder entsprechen sie nicht den Anforderungen des Kantons und des Bundes, kann der Kanton die Rückvergütung kürzen oder verweigern.
 
@@ -195,9 +197,7 @@ Die Meldungen gemäss Art. 105 f Abs. 1 KVV sind bis zu folgenden Terminen abzul
 
 ###### § 24 Forderungsübergang bei altrechtlicher Prämienübernahme
 
-Begleicht eine Gemeinde eine Prämienforderung gemäss
-
-§ 18 Abs. 2 EG KVG in der bis 31. Dezember 2013 gültigen Fassung, so geht die Forderung auf sie über.
+Begleicht eine Gemeinde eine Prämienforderung gemäss § 18 Abs. 2 EG KVG in der bis 31. Dezember 2013 gültigen Fassung, so geht die Forderung auf sie über.
 
 ###### § 25 Abrechnung über die altrechtliche Verlustscheinbewirtschaftung
 
@@ -222,6 +222,7 @@ Begleicht eine Gemeinde eine Prämienforderung gemäss
 [^3]: LS 832.01.
 [^4]: SR 832.10.
 [^5]: SR 832.102.
-[^6]: LS 631.1.
-[^7]: SR 281.1.
-[^8]: LS 133.1.
+[^6]: Eingefügt durch RRB vom 28. September 2016 (OS 71, 469; ABl 2016-10-07). In Kraft seit 1. Januar 2017.
+[^7]: LS 631.1.
+[^8]: SR 281.1.
+[^9]: LS 133.1.
