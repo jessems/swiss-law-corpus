@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "210.3"
 title: "Gesetz über die öffentliche Beurkundung"
 lang: "de"
-version: "2008-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/210.3/versions/161/show_as_json"
+version: "2017-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/210.3/versions/1667/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13457"
 format: "lexwork"
 ---
@@ -13,9 +13,9 @@ format: "lexwork"
 
 Gesetz<br>über die öffentliche Beurkundung
 
-(Beurkundungsgesetz)
+(Beurkundungsgesetz, BeurkG)
 
-vom 30.11.1980 (Stand 01.01.2008)
+vom 30.11.1980 (Stand 01.01.2017)
 
 Das Volk des Kantons Obwalden erlässt,
 
@@ -47,7 +47,7 @@ als Gesetz:
 
 <sup>2</sup> Notare sind:
 
-- a. der kantonale Amtsnotar und sein Stellvertreter;
+- a. \* …
 - b. die freierwerbenden Notare;
 - c. \* die vom Regierungsrat auf Antrag des Einwohnergemeinderates gewählten Gemeindenotare.
 
@@ -69,7 +69,7 @@ als Gesetz:
 
 ###### Art. 4 Sachliche Zuständigkeit
 
-<sup>1</sup> Der kantonale Amtsnotar und sein Stellvertreter sowie die freierwerbenden Notare sind zur Vornahme aller öffentlichen Beurkundungen und Beglaubigungen gemäss Art. 1 Abs. 1 Bst. a bis e befugt.
+<sup>1</sup> Die freierwerbenden Notare sind zur Vornahme aller öffentlichen Beurkundungen und Beglaubigungen gemäss Art. 1 Abs. 1 Bst. a bis e befugt. \*
 
 <sup>2</sup> Die Gemeindenotare sind zur Vornahme aller öffentlichen Beurkundungen und Beglaubigungen gemäss Art. 1 Abs. 1 Bst. a bis e befugt, sofern diese in jener Gemeinde gelegene Grundstücke oder dort zivilrechtlich wohnhafte natürliche Personen betreffen; ausgenommen sind Beurkundungen von gesellschaftsrechtlichen Tatbeständen.
 
@@ -415,7 +415,8 @@ geändert durch
 - Nachtrag vom 24. Mai 2002, in Kraft seit 1. Juli 2002 (OGS 2002, 16),
 - das Einführungsgesetz zur Änderung des Strafgesetzbuches und des Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom 14. Oktober 2005, in Kraft seit 1. Januar 2007 (OGS 2005, 61, OGS 2006, 91),
 - das Gesetz über die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (OGS 2007, 13 und 25),
-- das Einführungsgesetz zum Partnerschaftsgesetz vom 25. Oktober 2007, in Kraft seit 1. Januar 2008 (OGS 2007, 65 und 78)
+- das Einführungsgesetz zum Partnerschaftsgesetz vom 25. Oktober 2007, in Kraft seit 1. Januar 2008 (OGS 2007, 65 und 78),
+- das Gesetz über das Konsolidierungs- und Aufgabenüberprüfungspaket vom 19. Mai 2016 (OGS 2016, 35), Botschaft und Vorlage des Regierungsrats vom 15. Dezember 2015, Kantonsratssitzungen vom 14. April und 19. Mai 2016 (22.15.07), in Kraft seit 1. Januar 2017 (OGS 2016, 35 und 44)
 
 OGS 1980, 59
 
@@ -436,13 +437,17 @@ OGS 1980, 59
 | 15.03.2007 | 01.08.2007 | Art. 32 Abs. 2 | geändert | OGS 2007, 13 |
 | 15.03.2007 | 01.08.2007 | Art. 36 Abs. 4 | geändert | OGS 2007, 13 |
 | 25.10.2007 | 01.01.2008 | Art. 11 Abs. 1, c., 1. | geändert | OGS 2007, 65 |
+| 19.05.2016 | 01.01.2017 | Art. 2 Abs. 2, a. | aufgehoben | OGS 2016, 35 |
+| 19.05.2016 | 01.01.2017 | Art. 4 Abs. 1 | geändert | OGS 2016, 35 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 30.11.1980 | 01.03.1981 | Erstfassung | OGS 1980, 59 |
+| Art. 2 Abs. 2, a. | 19.05.2016 | 01.01.2017 | aufgehoben | OGS 2016, 35 |
 | Art. 2 Abs. 2, c. | 08.06.1997 | 01.07.1997 | geändert | OGS 1997, 83 |
+| Art. 4 Abs. 1 | 19.05.2016 | 01.01.2017 | geändert | OGS 2016, 35 |
 | Art. 5 Abs. 1 | 24.05.2002 | 01.07.2002 | geändert | OGS 2002, 16 |
 | Art. 6 Abs. 1 | 24.05.2002 | 01.07.2002 | aufgehoben | OGS 2002, 16 |
 | Art. 8 Abs. 1, c. | 14.10.2005 | 01.01.2007 | aufgehoben | OGS 2005, 61 |
