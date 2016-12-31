@@ -5,750 +5,403 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3045_3045_3045"
 title: "Automobilsteuergesetz vom 21. Juni 1996 (AStG)"
 short: "AStG"
 lang: "de"
-version: "2016-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3045_3045_3045/20160801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3045_3045_3045-20160801-de-pdf-a.pdf"
-format: "pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3045_3045_3045/20170101/de/xml/fedlex-data-admin-ch-eli-cc-1996-3045_3045_3045-20170101-de-xml-1.xml"
+format: "akn"
 ---
 
-Automobilsteuergesetz
-
 641.51
+
+Automobilsteuergesetz
 
 (AStG)
-vom 21. Juni 1996 (Stand am 1. August 2016)
+
+vom 21. Juni 1996 (Stand am 1. Januar 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf Artikel 131 Absatz 1 Buchstabe d der Bundesverfassung1,2
-nach Einsicht in die Botschaft des Bundesrates vom 25. Oktober 19953,
+
+gestützt auf Artikel 131 Absatz 1 Buchstabe d der Bundesverfassung[^1],[^2]<br>nach Einsicht in die Botschaft des Bundesrates vom 25. Oktober 1995[^3],
+
 beschliesst:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Grundsatz
+###### Art. 1 Grundsatz
 
-Der Bund erhebt eine Automobilsteuer auf Automobilen für den Personen- oder
-Warentransport.
-Art. 2
+Der Bund erhebt eine Automobilsteuer auf Automobilen für den Personen- oder Warentransport.
 
-Begriffe
+###### Art. 2 Begriffe
 
-1 Als Automobile für den Personen- oder Warentransport im Sinne dieses Gesetzes
+<sup>1</sup>
 
-gelten:
-a.
+Als Automobile für den Personen- oder Warentransport im Sinne dieses Gesetzes gelten:
 
-Automobile zum Befördern von zehn Personen oder mehr, einschliesslich
-Fahrer, im Stückgewicht von nicht mehr als 1600 kg (Zolltarifnummern
-8702.1010 und 8702.90104);
+- a.[^4] Automobile zum Befördern von zehn Personen oder mehr, einschliesslich Fahrer, im Stückgewicht von nicht mehr als 1600 kg (Zolltarifnummern 8702.1030, 8702.2010, 8702.3010, 8702.4010 und 8702.9030[^5]);
+- b.[^6] Personenautomobile und andere hauptsächlich zum Befördern von Personen gebaute Automobile (andere als solche nach Bst. a), einschliesslich «Breaks» und Rennwagen (Zolltarifnummern 8703.1000–9060);
+- c. Automobile zum Befördern von Waren, im Stückgewicht von nicht mehr als 1600 kg (Zolltarifnummern 8704.2110 und 2120, 3110 und 3120, 9010 und 9020).
 
-b.
+<sup>2</sup> Nicht als Automobile im Sinne dieses Gesetzes gelten die Automobilchassis mit Führerkabine für Automobile nach Absatz 1.
 
-Personenautomobile und andere hauptsächlich zum Befördern von Personen
-gebaute Automobile (andere als solche nach Bst. a), einschliesslich
-«Breaks» und Rennwagen (Zolltarifnummern 8703.1000-9030);
+###### Art. 3 Steuerbehörde
 
-c.
+Steuerbehörde ist die Eidgenössische Zollverwaltung. Sie vollzieht alle Massnahmen, die dieses Gesetz vorsieht, und erlässt alle dafür erforderlichen Weisungen, deren Erlass nicht ausdrücklich einer anderen Behörde vorbehalten ist.
 
-Automobile zum Befördern von Waren, im Stückgewicht von nicht mehr als
-1600 kg (Zolltarifnummern 8704.2110 und 2120, 3110 und 3120, 9010 und
-9020).
+###### Art. 4 Kontrollen durch die Steuerbehörde
 
-2 Nicht als Automobile im Sinne dieses Gesetzes gelten die Automobilchassis mit
+<sup>1</sup> Die Steuerbehörde kann bei Steuerpflichtigen und bei anderen Personen jederzeit unangemeldet Kontrollen durchführen.
 
-Führerkabine für Automobile nach Absatz 1.
-Art. 3
+<sup>2</sup> Der Steuerbehörde sind auf Verlangen alle Auskünfte zu geben sowie alle Bücher, Geschäftspapiere und Urkunden vorzulegen, welche für den Vollzug dieses Gesetzes von Bedeutung sind.
 
-Steuerbehörde
+###### Art. 5 Amtshilfe
 
-Steuerbehörde ist die Eidgenössische Zollverwaltung. Sie vollzieht alle Massnahmen, die dieses Gesetz vorsieht, und erlässt alle dafür erforderlichen Weisungen,
-deren Erlass nicht ausdrücklich einer anderen Behörde vorbehalten ist.
-AS 1996 3045
-1
-SR 101
-2
-Fassung gemäss Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016
-(AS 2016 2429; BBl 2015 2883).
-3
-BBl 1995 IV 1689
-4
-SR 632.10 Anhang
+<sup>1</sup> Die Steuerbehörde kann Kantone, Gemeinden und private Organisationen zur Mitarbeit heranziehen.
 
-1
+<sup>2</sup> Die Polizei von Kantonen oder Gemeinden zeigt alle Verletzungen des Automobilsteuerrechts, von denen sie bei der Ausübung ihrer amtlichen Tätigkeit Kenntnis erlangt, der Steuerbehörde an und unterstützt diese bei der Feststellung des Tatbestandes und der Verfolgung der Täterschaft.
 
-641.51
-Art. 4
+<sup>3</sup>
 
-Steuern
+Gegenüber der Steuerbehörde auskunftspflichtig sind, sofern die verlangten Auskünfte für den Vollzug dieses Gesetzes von Bedeutung sein können:
 
-Kontrollen durch die Steuerbehörde
+- a. die Verwaltungsbehörden des Bundes und die autonomen eidgenössischen Anstalten und Betriebe;
+- b. die Behörden der Kantone, Bezirke, Kreise und Gemeinden;
+- c. die mit öffentlich-rechtlichen Aufgaben betrauten Organisationen im Rahmen ihres Aufgabenbereichs.
 
-1 Die Steuerbehörde kann bei Steuerpflichtigen und bei anderen Personen jederzeit
+###### Art. 6 Schweigepflicht
 
-unangemeldet Kontrollen durchführen.
-2 Der Steuerbehörde sind auf Verlangen alle Auskünfte zu geben sowie alle Bücher,
+Personen, die zum Vollzug dieses Gesetzes beigezogen werden oder gegenüber der Steuerbehörde auskunftspflichtig sind, müssen gegenüber Dritten über die in Ausübung ihres Amtes gemachten Wahrnehmungen Stillschweigen bewahren und den Einblick in amtliche Akten verweigern.
 
-Geschäftspapiere und Urkunden vorzulegen, welche für den Vollzug dieses Gesetzes
-von Bedeutung sind.
-Art. 5
-
-Amtshilfe
-
-1 Die Steuerbehörde kann Kantone, Gemeinden und private Organisationen zur Mit-
-
-arbeit heranziehen.
-2 Die Polizei von Kantonen oder Gemeinden zeigt alle Verletzungen des Auto-
-
-mobilsteuerrechts, von denen sie bei der Ausübung ihrer amtlichen Tätigkeit Kenntnis erlangt, der Steuerbehörde an und unterstützt diese bei der Feststellung des
-Tatbestandes und der Verfolgung der Täterschaft.
-3 Gegenüber der Steuerbehörde auskunftspflichtig sind, sofern die verlangten Aus-
-
-künfte für den Vollzug dieses Gesetzes von Bedeutung sein können:
-a.
-
-die Verwaltungsbehörden des Bundes und die autonomen eidgenössischen
-Anstalten und Betriebe;
-
-b.
-
-die Behörden der Kantone, Bezirke, Kreise und Gemeinden;
-
-c.
-
-die mit öffentlich-rechtlichen Aufgaben betrauten Organisationen im Rahmen ihres Aufgabenbereichs.
-
-Art. 6
-
-Schweigepflicht
-
-Personen, die zum Vollzug dieses Gesetzes beigezogen werden oder gegenüber der
-Steuerbehörde auskunftspflichtig sind, müssen gegenüber Dritten über die in Ausübung ihres Amtes gemachten Wahrnehmungen Stillschweigen bewahren und den
-Einblick in amtliche Akten verweigern.
-Art. 7
-
-Anwendbares Recht
+###### Art. 7 Anwendbares Recht
 
 Für die Steuer gilt die Zollgesetzgebung, soweit dieses Gesetz nichts anderes bestimmt.
-Art. 8
 
-Gebühren
+###### Art. 8 Gebühren
 
-Für Verfügungen und Dienstleistungen können Gebühren erhoben werden. Der
-Bundesrat setzt die Gebührensätze fest.
+Für Verfügungen und Dienstleistungen können Gebühren erhoben werden. Der Bundesrat setzt die Gebührensätze fest.
 
-2
+# 2. Abschnitt: Steuerpflicht
 
-Automobilsteuergesetz
+###### Art. 9 Steuerpflichtige Personen
 
-641.51
+<sup>1</sup>
 
-2. Abschnitt: Steuerpflicht
-Art. 9
+Steuerpflichtig sind:
 
-Steuerpflichtige Personen
+- a.[^7] für die eingeführten Automobile: die Zollschuldnerinnen und Zollschuldner;
+- b. für die im Inland hergestellten Automobile: die Hersteller und Herstellerinnen.
 
-1 Steuerpflichtig sind:
+<sup>2</sup> Der Bundesrat legt fest, welche Personen bei der Einfuhr in Zollausschlussgebiete steuerpflichtig sind.
 
-a.5 für die eingeführten Automobile: die Zollschuldnerinnen und Zollschuldner;
-b.
+###### Art. 10 Steuernachfolge
 
-für die im Inland hergestellten Automobile: die Hersteller und Herstellerinnen.
+<sup>1</sup> Der Steuernachfolger oder die Steuernachfolgerin tritt in die sich aus diesem Gesetz ergebenden Rechte und Pflichten der steuerpflichtigen Person ein.
 
-2 Der Bundesrat legt fest, welche Personen bei der Einfuhr in Zollausschlussgebiete
+<sup>2</sup>
 
-steuerpflichtig sind.
-Art. 10
+Die Steuernachfolge treten an:
 
-Steuernachfolge
+- a. die Erben beim Tod der steuerpflichtigen Person beziehungsweise des Steuernachfolgers oder der Steuernachfolgerin;
+- b. die persönlich haftenden Gesellschafter und Gesellschafterinnen oder deren Erben nach Auflösung einer Gesellschaft ohne Rechtspersönlichkeit;
+- c. die juristische Person, die von einer anderen juristischen Person das Vermögen oder ein Geschäft mit Aktiven und Passiven übernimmt.
 
-1 Der
+<sup>3</sup> Die Erben haften solidarisch bis zur Höhe ihrer Erbteile, die persönlich haftenden Gesellschafter und Gesellschafterinnen haften im Rahmen ihrer Haftbarkeit für die Schulden der Gesellschaft.
 
-Steuernachfolger oder die Steuernachfolgerin tritt in die sich aus diesem
-Gesetz ergebenden Rechte und Pflichten der steuerpflichtigen Person ein.
+<sup>4</sup> Treten mehrere Personen die Steuernachfolge an, so kann jede die sich aus diesem Gesetz ergebenden Rechte selbständig ausüben.
 
-2 Die Steuernachfolge treten an:
+###### Art. 11 Mithaftung für die Steuer
 
-a.
+Mit der steuerpflichtigen Person beziehungsweise mit dem Steuernachfolger oder der Steuernachfolgerin haften solidarisch:
 
-die Erben beim Tod der steuerpflichtigen Person beziehungsweise des Steuernachfolgers oder der Steuernachfolgerin;
+- a. für die Steuer einer aufgelösten juristischen Person oder Gesellschaft ohne Rechtspersönlichkeit: die mit der Liquidation betrauten Personen, auch im Konkurs- oder im Nachlassverfahren, bis zum Betrag des Liquidationsergebnisses;
+- b. für die Steuer einer juristischen Person, die ihren Sitz ohne Liquidation ins Ausland verlegt: die Organe persönlich bis zum Betrag des reinen Vermögens der juristischen Person.
 
-b.
+###### Art. 12 Steuerbefreiung
 
-die persönlich haftenden Gesellschafter und Gesellschafterinnen oder deren
-Erben nach Auflösung einer Gesellschaft ohne Rechtspersönlichkeit;
+<sup>1</sup>
 
-c.
+Von der Steuer befreit sind:
 
-die juristische Person, die von einer anderen juristischen Person das Vermögen oder ein Geschäft mit Aktiven und Passiven übernimmt.
+- a. die Einfuhr von Automobilen, die aufgrund besonderer Umstände zollfrei sind;
+- b.[^8] die Einfuhr von Automobilen, für die unter bestimmten Voraussetzungen die Pflicht zur Bezahlung der Zollabgaben aufgehoben wird;
+- c. die Lieferung von im Inland hergestellten Automobilen direkt ins Ausland oder die Lieferung von im Inland hergestellten Automobilen, die nach Buchstabe a bei der Einfuhr zollfrei wären;
+- d. die Einfuhr und die Lieferung von Automobilen, die aufgrund internationaler Abkommen steuerfrei sind;
+- e.[^9] die Einfuhr und die Lieferung von Automobilen, die nach dem Schwerverkehrsabgabegesetz vom 19. Dezember 1997[^10] der Schwerverkehrsabgabe unterliegen.
 
-3 Die Erben haften solidarisch bis zur Höhe ihrer Erbteile, die persönlich haftenden
+<sup>2</sup> Der Bundesrat kann Elektro-Automobile ganz oder teilweise von der Steuer befreien.
 
-Gesellschafter und Gesellschafterinnen haften im Rahmen ihrer Haftbarkeit für die
-Schulden der Gesellschaft.
-4 Treten mehrere Personen die Steuernachfolge an, so kann jede die sich aus diesem
+<sup>3</sup> Er regelt die Einzelheiten.
 
-Gesetz ergebenden Rechte selbständig ausüben.
-Art. 11
+# 3. Abschnitt: Steuersatz
 
-Mithaftung für die Steuer
+###### Art. 13
 
-Mit der steuerpflichtigen Person beziehungsweise mit dem Steuernachfolger oder
-der Steuernachfolgerin haften solidarisch:
-
-5
-
-a.
-
-für die Steuer einer aufgelösten juristischen Person oder Gesellschaft ohne
-Rechtspersönlichkeit: die mit der Liquidation betrauten Personen, auch im
-Konkurs- oder im Nachlassverfahren, bis zum Betrag des Liquidationsergebnisses;
-
-b.
-
-für die Steuer einer juristischen Person, die ihren Sitz ohne Liquidation ins
-Ausland verlegt: die Organe persönlich bis zum Betrag des reinen Vermögens der juristischen Person.
-
-Fassung gemäss Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016
-(AS 2016 2429; BBl 2015 2883).
-
-3
-
-641.51
-Art. 12
-
-Steuern
-
-Steuerbefreiung
-
-1 Von der Steuer befreit sind:
-
-a.
-
-die Einfuhr von Automobilen, die aufgrund besonderer Umstände zollfrei
-sind;
-
-b.6 die Einfuhr von Automobilen, für die unter bestimmten Voraussetzungen die
-Pflicht zur Bezahlung der Zollabgaben aufgehoben wird;
-c.
-
-die Lieferung von im Inland hergestellten Automobilen direkt ins Ausland
-oder die Lieferung von im Inland hergestellten Automobilen, die nach Buchstabe a bei der Einfuhr zollfrei wären;
-
-d.
-
-die Einfuhr und die Lieferung von Automobilen, die aufgrund internationaler
-Abkommen steuerfrei sind;
-
-e.7 die Einfuhr und die Lieferung von Automobilen, die nach dem Schwerverkehrsabgabegesetz vom 19. Dezember 19978 der Schwerverkehrsabgabe unterliegen.
-2 Der Bundesrat kann Elektro-Automobile ganz oder teilweise von der Steuer befrei-
-
-en.
-3 Er regelt die Einzelheiten.
-
-3. Abschnitt: Steuersatz
-Art. 13
 Die Steuer beträgt 4 Prozent.
 
-4. Abschnitt: Steuererhebung
-Art. 14
+# 4. Abschnitt: Steuererhebung
 
-Steueranmeldung bei der Herstellung im Inland
+###### Art. 14 Steueranmeldung bei der Herstellung im Inland
 
-1 Hersteller und Herstellerinnen von Automobilen müssen der Steuerbehörde eine
+<sup>1</sup> Hersteller und Herstellerinnen von Automobilen müssen der Steuerbehörde eine Steueranmeldung abgeben.
 
-Steueranmeldung abgeben.
-2 Die Steueranmeldung ist für die Person, die sie ausgestellt hat, als Grundlage für
+<sup>2</sup> Die Steueranmeldung ist für die Person, die sie ausgestellt hat, als Grundlage für die Festsetzung des Steuerbetrages verbindlich. Das Ergebnis einer amtlichen Prüfung bleibt vorbehalten.
 
-die Festsetzung des Steuerbetrages verbindlich. Das Ergebnis einer amtlichen Prüfung bleibt vorbehalten.
-3 Zur Vereinfachung der Steuererhebung kann die Oberzolldirektion mit einzelnen
+<sup>3</sup> Zur Vereinfachung der Steuererhebung kann die Oberzolldirektion mit einzelnen Steuerpflichtigen Vereinbarungen über die Veranlagung der zu erhebenden Steuer und das Veranlagungsverfahren treffen. Solche Vereinbarungen sind nur zulässig, wenn sie den Abgabenertrag nicht schmälern.
 
-Steuerpflichtigen Vereinbarungen über die Veranlagung der zu erhebenden Steuer
+###### Art. 15 Frist für die Steueranmeldung bei der Herstellung im Inland
 
-6
-7
-8
+<sup>1</sup> Der Bundesrat setzt die Frist für die Steueranmeldung fest.
 
-4
+<sup>2</sup> Bei verspäteter Anmeldung wird ein Verzugszins geschuldet. Das Eidgenössische Finanzdepartement setzt den Zinssatz fest.
 
-Fassung gemäss Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016
-(AS 2016 2429; BBl 2015 2883).
-Fassung gemäss Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016
-(AS 2016 2429; BBl 2015 2883).
-SR 641.81
+###### Art. 16 Veranlagung der Steuer bei der Herstellung im Inland
 
-Automobilsteuergesetz
+Die Steuerbehörde setzt aufgrund der Steueranmeldung den Steuerbetrag fest. Sie stellt der steuerpflichtigen Person die Veranlagungsverfügung zu.
 
-641.51
+###### Art. 17 Fälligkeit der Steuer bei der Herstellung im Inland
 
-und das Veranlagungsverfahren treffen. Solche Vereinbarungen sind nur zulässig,
-wenn sie den Abgabenertrag nicht schmälern.
-Art. 15
+<sup>1</sup> Nach Erhalt der Veranlagungsverfügung muss die steuerpflichtige Person die geschuldete Steuer an die Steuerbehörde einzahlen.
 
-Frist für die Steueranmeldung bei der Herstellung im Inland
+<sup>2</sup> Der Bundesrat setzt die Zahlungsfristen fest.
 
-1 Der Bundesrat setzt die Frist für die Steueranmeldung fest.
-2 Bei verspäteter Anmeldung wird ein Verzugszins geschuldet. Das Eidgenössische
+<sup>3</sup> Bei verspäteter Zahlung wird ein Verzugszins geschuldet. Das Eidgenössische Finanzdepartement setzt den Zinssatz fest.
 
-Finanzdepartement setzt den Zinssatz fest.
-Art. 16
+###### Art. 18 Sicherstellung der Steuer bei der Herstellung im Inland
 
-Veranlagung der Steuer bei der Herstellung im Inland
+<sup>1</sup>
 
-Die Steuerbehörde setzt aufgrund der Steueranmeldung den Steuerbetrag fest. Sie
-stellt der steuerpflichtigen Person die Veranlagungsverfügung zu.
-Art. 17
+Die Steuerbehörde kann Sicherstellung verlangen:
 
-Fälligkeit der Steuer bei der Herstellung im Inland
+- a. wenn die steuerpflichtige Person mit der Zahlung der Steuer im Verzug ist;
+- b. wenn die Steuerforderung aus anderen Gründen als gefährdet erscheint.
 
-1 Nach
+<sup>2</sup> Die Sicherstellungsverfügung ist sofort vollstreckbar. Sie gilt als Arrestbefehl im Sinne von Artikel 274 des Bundesgesetzes vom 11. April 1889[^11] über Schuldbetreibung und Konkurs; die Einsprache gegen den Arrestbefehl ist ausgeschlossen.
 
-Erhalt der Veranlagungsverfügung muss die steuerpflichtige Person die
-geschuldete Steuer an die Steuerbehörde einzahlen.
+###### Art. 19 Nachforderung und Rückzahlung der Steuer
 
-2 Der Bundesrat setzt die Zahlungsfristen fest.
-3 Bei
+<sup>1</sup> Hat die Steuerbehörde eine geschuldete Steuer irrtümlich nicht oder zu niedrig oder einen rückerstatteten Steuerbetrag zu hoch festgesetzt, so fordert sie den Betrag innerhalb eines Jahres nach Eröffnung der Verfügung nach.
 
-verspäteter Zahlung wird ein Verzugszins geschuldet. Das Eidgenössische
-Finanzdepartement setzt den Zinssatz fest.
-Art. 18
+<sup>2</sup> Wird bei einer amtlichen Prüfung der Steuerveranlagung innerhalb eines Jahres festgestellt, dass eine Steuer zu Unrecht erhoben worden ist, so wird der zuviel bezahlte Steuerbetrag von Amtes wegen rückerstattet.
 
-Sicherstellung der Steuer bei der Herstellung im Inland
+###### Art. 20 Verjährung der Steuerforderung
 
-1 Die Steuerbehörde kann Sicherstellung verlangen:
+<sup>1</sup> Die Steuerforderung verjährt zehn Jahre nach Ablauf des Kalenderjahres, in dem sie entstanden ist.
 
-a.
+<sup>2</sup>
 
-wenn die steuerpflichtige Person mit der Zahlung der Steuer im Verzug ist;
+Die Verjährung wird unterbrochen:
 
-b.
+- a. wenn die steuerpflichtige Person die Steuerforderung anerkennt;
+- b. durch jede Amtshandlung, mit der die Steuerforderung bei der steuerpflichtigen Person geltend gemacht wird.
 
-wenn die Steuerforderung aus anderen Gründen als gefährdet erscheint.
+<sup>3</sup> Mit jeder Unterbrechung beginnt die Verjährungsfrist neu zu laufen.
 
-2 Die Sicherstellungsverfügung ist sofort vollstreckbar. Sie gilt als Arrestbefehl im
+<sup>4</sup> Die Steuerforderung verfällt in jedem Fall 15 Jahre nach Ablauf des Kalenderjahres, in dem sie entstanden ist.
 
-Sinne von Artikel 274 des Bundesgesetzes vom 11. April 18899 über Schuldbetreibung und Konkurs; die Einsprache gegen den Arrestbefehl ist ausgeschlossen.
-Art. 19
+###### Art. 21 Erlass der Steuer
 
-Nachforderung und Rückzahlung der Steuer
+<sup>1</sup>
 
-1 Hat die Steuerbehörde eine geschuldete Steuer irrtümlich nicht oder zu niedrig
+Die Oberzolldirektion kann die Steuer ganz oder teilweise erlassen:
 
-oder einen rückerstatteten Steuerbetrag zu hoch festgesetzt, so fordert sie den Betrag
-innerhalb eines Jahres nach Eröffnung der Verfügung nach.
-2 Wird bei einer amtlichen Prüfung der Steuerveranlagung innerhalb eines Jahres
+- a. wenn eine Nachforderung mit Rücksicht auf die besonderen Umstände die steuerpflichtige Person unverhältnismässig belasten würde;
+- b. wenn in anderen Fällen aussergewöhnliche Gründe, die nicht die Bemessung der Steuer betreffen, die Bezahlung als besondere Härte erscheinen liessen.
 
-festgestellt, dass eine Steuer zu Unrecht erhoben worden ist, so wird der zuviel
-bezahlte Steuerbetrag von Amtes wegen rückerstattet.
-Art. 20
+<sup>2</sup> Das Erlassgesuch ist innerhalb eines Jahres ab der Steuerfestsetzung einzureichen.
 
-Verjährung der Steuerforderung
+# 5. Abschnitt: Die Steuer bei der Einfuhr
 
-1 Die Steuerforderung verjährt zehn Jahre nach Ablauf des Kalenderjahres, in dem
+###### Art. 22 Steuerobjekt
 
-sie entstanden ist.
-9
+<sup>1</sup> Der Steuer unterliegt die Einfuhr von Automobilen ins Inland.
 
-SR 281.1
+<sup>2</sup> Als Inland gelten das schweizerische Staatsgebiet und die Zollanschlussgebiete.
 
-5
+###### Art. 23 Entstehung und Fälligkeit der Steuerforderung
 
-641.51
+<sup>1</sup> Die Steuerforderung entsteht zur gleichen Zeit wie die Zollschuld.[^12]
 
-Steuern
+<sup>2</sup> Der Bundesrat regelt das Verfahren für die Einfuhr in die Zollausschlussgebiete.
 
-2 Die Verjährung wird unterbrochen:
+###### Art. 24 Steuerbemessungsgrundlage
 
-a.
+<sup>1</sup>
 
-wenn die steuerpflichtige Person die Steuerforderung anerkennt;
+Die Steuer wird erhoben:
 
-b.
+- a. auf dem vom Importeur entrichteten oder zu entrichtenden Entgelt nach Artikel 30, wenn das Automobil in Erfüllung eines Veräusserungs- oder Kommissionsgeschäfts eingeführt wird;
+- b. auf dem Normalwert in den übrigen Fällen; als Normalwert gilt, was ein Importeur auf der Stufe, auf der die Einfuhr bewirkt wird, einem selbständigen Lieferanten im Herkunftsland des Automobils im Zeitpunkt der Entstehung der Steuerforderung unter den Bedingungen des freien Wettbewerbs zahlen müsste, um das gleiche Automobil zu erhalten.
 
-durch jede Amtshandlung, mit der die Steuerforderung bei der steuerpflichtigen Person geltend gemacht wird.
+<sup>2</sup>
 
-3 Mit jeder Unterbrechung beginnt die Verjährungsfrist neu zu laufen.
-4 Die Steuerforderung verfällt in jedem Fall 15 Jahre nach Ablauf des Kalender-
+In die Bemessungsgrundlage sind einzubeziehen, soweit nicht bereits darin enthalten:
 
-jahres, in dem sie entstanden ist.
-Art. 21
+- a. die ausserhalb des Einfuhrlandes sowie aufgrund der Einfuhr geschuldeten Steuern, Zölle und sonstigen Abgaben mit Ausnahme der zu erhebenden Steuer selbst und der Mehrwertsteuer;
+- b. die Nebenkosten, wie Provisions‑, Beförderungs- und Versicherungskosten, die bis zum ersten inländischen Bestimmungsort entstehen. Als solcher gilt der Ort, der auf dem Frachtbrief oder einem anderen Begleitpapier, mit dem das Automobil ins Inland eingeführt wird, angegeben ist, oder, falls eine solche Angabe fehlt, der Ort, an dem das Automobil im Inland umgeladen wird.
 
-Erlass der Steuer
+<sup>3</sup> Bestehen Zweifel an der Richtigkeit der deklarierten Steuerbemessungsgrundlage oder fehlen Wertangaben, so kann die Steuerbehörde die Steuerbemessungsgrundlage nach pflichtgemässem Ermessen schätzen.
 
-1 Die Oberzolldirektion kann die Steuer ganz oder teilweise erlassen:
+<sup>4</sup> Preis- oder Wertangaben in ausländischer Währung, die zur Ermittlung der Steuerbemessungsgrundlage herangezogen werden, sind nach dem am letzten Börsentag vor der Entstehung der Steuerforderung notierten Devisenkurs (Verkauf) in Schweizerfranken umzurechnen.
 
-a.
+<sup>5</sup> Bei unvollständigen oder unfertigen Automobilen kann die Steuerbehörde den steuerbaren Betrag um den Preis oder Wert der fehlenden Teile erhöhen.
 
-wenn eine Nachforderung mit Rücksicht auf die besonderen Umstände die
-steuerpflichtige Person unverhältnismässig belasten würde;
+# 6. Abschnitt: Die Steuer bei der Herstellung im Inland
 
-b.
+###### Art. 25 Steuerobjekt
 
-wenn in anderen Fällen aussergewöhnliche Gründe, die nicht die Bemessung
-der Steuer betreffen, die Bezahlung als besondere Härte erscheinen liessen.
+<sup>1</sup> Der Steuer unterliegen die Lieferung und der Eigengebrauch bei der Herstellung von Automobilen im Inland.
 
-2 Das Erlassgesuch ist innerhalb eines Jahres ab der Steuerfestsetzung einzureichen.
+<sup>2</sup> Als Herstellung gelten der Bau von Automobilen und die Montage wichtiger Teile. Der Bundesrat regelt die Einzelheiten.
 
-5. Abschnitt: Die Steuer bei der Einfuhr
-Art. 22
+<sup>3</sup> Als Inland gelten das schweizerische Staatsgebiet und die Zollanschlussgebiete.
 
-Steuerobjekt
+###### Art. 26 Lieferung
 
-1 Der Steuer unterliegt die Einfuhr von Automobilen ins Inland.
-2 Als Inland gelten das schweizerische Staatsgebiet und die Zollanschlussgebiete.
+Als Lieferung gilt die erstmalige Abgabe eines Automobils durch den Hersteller oder die Herstellerin an Dritte.
 
-Art. 23
-
-Entstehung und Fälligkeit der Steuerforderung
-
-1 Die Steuerforderung entsteht zur gleichen Zeit wie die Zollschuld.10
-2 Der Bundesrat regelt das Verfahren für die Einfuhr in die Zollausschlussgebiete.
-
-Art. 24
-
-Steuerbemessungsgrundlage
-
-1 Die Steuer wird erhoben:
-
-10
-
-6
-
-a.
-
-auf dem vom Importeur entrichteten oder zu entrichtenden Entgelt nach Artikel 30, wenn das Automobil in Erfüllung eines Veräusserungs- oder Kommissionsgeschäfts eingeführt wird;
-
-b.
-
-auf dem Normalwert in den übrigen Fällen; als Normalwert gilt, was ein Importeur auf der Stufe, auf der die Einfuhr bewirkt wird, einem selbständigen
-Lieferanten im Herkunftsland des Automobils im Zeitpunkt der Entstehung
-der Steuerforderung unter den Bedingungen des freien Wettbewerbs zahlen
-müsste, um das gleiche Automobil zu erhalten.
-
-Fassung gemäss Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016
-(AS 2016 2429; BBl 2015 2883).
-
-Automobilsteuergesetz
-
-641.51
-
-2 In die Bemessungsgrundlage sind einzubeziehen, soweit nicht bereits darin enthal-
-
-ten:
-a.
-
-die ausserhalb des Einfuhrlandes sowie aufgrund der Einfuhr geschuldeten
-Steuern, Zölle und sonstigen Abgaben mit Ausnahme der zu erhebenden
-Steuer selbst und der Mehrwertsteuer;
-
-b.
-
-die Nebenkosten, wie Provisions-, Beförderungs- und Versicherungskosten,
-die bis zum ersten inländischen Bestimmungsort entstehen. Als solcher gilt
-der Ort, der auf dem Frachtbrief oder einem anderen Begleitpapier, mit dem
-das Automobil ins Inland eingeführt wird, angegeben ist, oder, falls eine solche Angabe fehlt, der Ort, an dem das Automobil im Inland umgeladen wird.
-
-3 Bestehen Zweifel an der Richtigkeit der deklarierten Steuerbemessungsgrundlage
-
-oder fehlen Wertangaben, so kann die Steuerbehörde die Steuerbemessungsgrundlage nach pflichtgemässem Ermessen schätzen.
-4 Preis- oder Wertangaben in ausländischer Währung, die zur Ermittlung der Steuer-
-
-bemessungsgrundlage herangezogen werden, sind nach dem am letzten Börsentag
-vor der Entstehung der Steuerforderung notierten Devisenkurs (Verkauf) in Schweizerfranken umzurechnen.
-5 Bei
-
-unvollständigen oder unfertigen Automobilen kann die Steuerbehörde den
-steuerbaren Betrag um den Preis oder Wert der fehlenden Teile erhöhen.
-
-6. Abschnitt: Die Steuer bei der Herstellung im Inland
-Art. 25
-
-Steuerobjekt
-
-1 Der Steuer unterliegen die Lieferung und der Eigengebrauch bei der Herstellung
-
-von Automobilen im Inland.
-2 Als Herstellung gelten der Bau von Automobilen und die Montage wichtiger Teile.
-
-Der Bundesrat regelt die Einzelheiten.
-3 Als Inland gelten das schweizerische Staatsgebiet und die Zollanschlussgebiete.
-
-Art. 26
-
-Lieferung
-
-Als Lieferung gilt die erstmalige Abgabe eines Automobils durch den Hersteller
-oder die Herstellerin an Dritte.
-Art. 27
-
-Eigengebrauch
+###### Art. 27 Eigengebrauch
 
 Eigengebrauch liegt vor, wenn der Hersteller oder die Herstellerin Automobile verwendet:
-a.
 
-für unternehmenseigene Zwecke;
+- a. für unternehmenseigene Zwecke;
+- b. für den Privatbedarf seines oder ihres Personals; oder
+- c. für den eigenen Privatbedarf.
 
-b.
-
-für den Privatbedarf seines oder ihres Personals; oder
-
-c.
-
-für den eigenen Privatbedarf.
-
-7
-
-641.51
-Art. 28
-
-Steuern
-
-Entstehung der Steuerforderung
+###### Art. 28 Entstehung der Steuerforderung
 
 Die Steuerforderung entsteht:
-a.
 
-bei Lieferungen mit ihrer Ausführung;
+- a. bei Lieferungen mit ihrer Ausführung;
+- b. beim Eigengebrauch im Zeitpunkt, in dem er eintritt.
 
-b.
-
-beim Eigengebrauch im Zeitpunkt, in dem er eintritt.
-
-Art. 29
-
-Melde- und Aufzeichnungspflicht
+###### Art. 29 Melde- und Aufzeichnungspflicht
 
 Wer Automobile herstellt, muss:
-a.
 
-sich bei der Steuerbehörde unaufgefordert schriftlich zur Registrierung anmelden;
+- a. sich bei der Steuerbehörde unaufgefordert schriftlich zur Registrierung anmelden;
+- b. über die Produktion, den Verkehr (Ein- und Ausgänge, Eigengebrauch), die Bestände sowie die Preise und Werte der Automobile Aufzeichnungen führen und der Steuerbehörde vierteljährlich Meldung erstatten;
+- c. die entsprechenden Unterlagen mit den Belegen während zehn Jahren aufbewahren.
 
-b.
+###### Art. 30 Steuerbemessungsgrundlage
 
-über die Produktion, den Verkehr (Ein- und Ausgänge, Eigengebrauch), die
-Bestände sowie die Preise und Werte der Automobile Aufzeichnungen führen und der Steuerbehörde vierteljährlich Meldung erstatten;
+<sup>1</sup> Bei der Lieferung in Erfüllung eines Veräusserungs- oder Kommissionsgeschäftes wird die Steuer vom Entgelt berechnet.
 
-c.
+<sup>2</sup> Zum Entgelt gehört alles, was der Hersteller oder die Herstellerin oder an deren Stelle eine dritte Person als Gegenleistung für die Lieferung erhält. Die Gegenleistung umfasst auch den Ersatz aller Kosten, selbst wenn diese gesondert in Rechnung gestellt werden. Im Falle einer Lieferung an eine nahe stehende Person gilt als Entgelt der Wert, der unter unabhängigen Dritten vereinbart würde.
 
-die entsprechenden Unterlagen mit den Belegen während zehn Jahren aufbewahren.
+<sup>3</sup> In allen übrigen Fällen wird die Steuer vom Wert berechnet; dieser bemisst sich nach dem Preis, der einer unabhängigen dritten Person am Ort und im Zeitpunkt der Entstehung der Steuerforderung in Rechnung gestellt würde.
 
-Art. 30
+<sup>4</sup> Beim Tausch von Automobilen gilt der Wert des einen Automobils als Entgelt für das andere Automobil; bei der Leistung an Zahlungs Statt gilt als Entgelt der Betrag, der dadurch ausgeglichen wird.
 
-Steuerbemessungsgrundlage
+<sup>5</sup> Zum Entgelt gehören ferner öffentlich-rechtliche Abgaben, mit Ausnahme der auf der Lieferung geschuldeten Automobilsteuer selbst und der Mehrwertsteuer.
 
-1 Bei der Lieferung in Erfüllung eines Veräusserungs- oder Kommissionsgeschäftes
+<sup>6</sup> Nicht zum Entgelt gehören Beträge, welche der Abnehmer oder die Abnehmerin der steuerpflichtigen Person zurückerstattet für Auslagen, die diese im Namen und auf Rechnung des Abnehmers oder der Abnehmerin getätigt und separat in Rechnung gestellt hat.
 
-wird die Steuer vom Entgelt berechnet.
-2 Zum Entgelt gehört alles, was der Hersteller oder die Herstellerin oder an deren
+<sup>7</sup> Bei unvollständigen oder unfertigen Automobilen kann die Steuerbehörde den steuerbaren Betrag um den Preis oder Wert der fehlenden Teile erhöhen.
 
-Stelle eine dritte Person als Gegenleistung für die Lieferung erhält. Die Gegenleistung umfasst auch den Ersatz aller Kosten, selbst wenn diese gesondert in Rechnung gestellt werden. Im Falle einer Lieferung an eine nahe stehende Person gilt als
-Entgelt der Wert, der unter unabhängigen Dritten vereinbart würde.
-3 In allen übrigen Fällen wird die Steuer vom Wert berechnet; dieser bemisst sich
+###### Art. 31 Statistik
 
-nach dem Preis, der einer unabhängigen dritten Person am Ort und im Zeitpunkt der
-Entstehung der Steuerforderung in Rechnung gestellt würde.
-4 Beim Tausch von Automobilen gilt der Wert des einen Automobils als Entgelt für
+Die Steuerbehörde erfasst die für den Vollzug dieses Gesetzes benötigten Daten und wertet sie statistisch aus.
 
-das andere Automobil; bei der Leistung an Zahlungs Statt gilt als Entgelt der Betrag,
-der dadurch ausgeglichen wird.
-5 Zum Entgelt gehören ferner öffentlich-rechtliche Abgaben, mit Ausnahme der auf
+# 7. Abschnitt: Rechtsmittel
 
-der Lieferung geschuldeten Automobilsteuer selbst und der Mehrwertsteuer.
-6 Nicht zum Entgelt gehören Beträge, welche der Abnehmer oder die Abnehmerin
+###### Art. 32 Einsprache
 
-der steuerpflichtigen Person zurückerstattet für Auslagen, die diese im Namen und
-auf Rechnung des Abnehmers oder der Abnehmerin getätigt und separat in Rechnung gestellt hat.
-7 Bei
-
-unvollständigen oder unfertigen Automobilen kann die Steuerbehörde den
-steuerbaren Betrag um den Preis oder Wert der fehlenden Teile erhöhen.
-
-8
-
-Automobilsteuergesetz
-
-Art. 31
-
-641.51
-
-Statistik
-
-Die Steuerbehörde erfasst die für den Vollzug dieses Gesetzes benötigten Daten und
-wertet sie statistisch aus.
-
-7. Abschnitt: Rechtsmittel
-Art. 32
-
-Einsprache
-
-1 Gegen erstinstanzliche Verfügungen der Oberzolldirektion kann innerhalb von
+<sup>1</sup> Gegen erstinstanzliche Verfügungen der Oberzolldirektion kann innerhalb von
 
 30 Tagen Einsprache erhoben werden. Ausgenommen sind Verfügungen über die
+
 Sicherstellung
-2 Für das Einspracheverfahren gelten sinngemäss die Bestimmungen über das Ver-
 
-waltungsbeschwerdeverfahren (Art. 51 ff. des Verwaltungsverfahrensgesetzes vom
-20. Dez. 196811).
-Art. 33
+<sup>2</sup> Für das Einspracheverfahren gelten sinngemäss die Bestimmungen über das Verwaltungsbeschwerdeverfahren (Art. 51 ff. des Verwaltungsverfahrensgesetzes vom 20. Dez. 1968[^13]).
 
-Beschwerde an die Zollkreisdirektionen und an die Oberzolldirektion
+###### Art. 33 Beschwerde an die Zollkreisdirektionen und an die Oberzolldirektion
 
-1 Gegen Verfügungen der Zollstellen kann innerhalb von 60 Tagen seit Ausstellen
+<sup>1</sup> Gegen Verfügungen der Zollstellen kann innerhalb von 60 Tagen seit Ausstellen der Veranlagungsverfügung Beschwerde bei der Zollkreisdirektion erhoben werden. [^14]
 
-der Veranlagungsverfügung Beschwerde bei der Zollkreisdirektion erhoben werden.
-12
-2 Gegen erstinstanzliche Verfügungen der Zollkreisdirektionen kann innerhalb von
+<sup>2</sup> Gegen erstinstanzliche Verfügungen der Zollkreisdirektionen kann innerhalb von 30 Tagen bei der Oberzolldirektion Beschwerde erhoben werden.[^15]
 
-30 Tagen bei der Oberzolldirektion Beschwerde erhoben werden.13
-Art. 3414
-Art. 35
+###### Art. 34[^16]
 
-Beschwerde gegen Sicherstellungsverfügungen
+###### Art. 35 Beschwerde gegen Sicherstellungsverfügungen
 
-1 ...15
-2 Beschwerden gegen Sicherstellungsverfügungen haben keine aufschiebende Wir-
+<sup>1</sup> ...[^17]
 
-kung.
+<sup>2</sup> Beschwerden gegen Sicherstellungsverfügungen haben keine aufschiebende Wirkung.
 
-11
-12
-13
-14
-15
+# 8. Abschnitt: Strafbestimmungen[^18]
 
-SR 172.021
-Fassung gemäss Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016
-(AS 2016 2429; BBl 2015 2883).
-Fassung gemäss Anhang Ziff. 54 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Aufgehoben durch Anhang Ziff. 54 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Aufgehoben durch Anhang Ziff. 54 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+###### Art. 36 Gefährdung oder Hinterziehung der Steuer
 
-9
+<sup>1</sup> Wer die Steuer vorsätzlich oder fahrlässig bei der Herstellung im Inland oder bei der Einfuhr durch Nichtanmeldung, Verheimlichung, unrichtige Deklaration der Automobile oder in irgendeiner andern Weise ganz oder teilweise hinterzieht oder gefährdet oder sich oder einer andern Person sonst wie einen unrechtmässigen Steuervorteil verschafft oder die gesetzmässige Veranlagung gefährdet, wird mit Busse bis zum Fünffachen der hinterzogenen oder gefährdeten Steuer oder des unrechtmässigen Vorteils bestraft. Vorbehalten bleiben die Artikel 14–16 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^19].
 
-641.51
+<sup>2</sup>
 
-Steuern
+Bei erschwerenden Umständen wird das Höchstmass der angedrohten Busse um die Hälfte erhöht. Zudem kann auf Gefängnis erkannt werden. Als erschwerende Umstände gelten:
 
-8. Abschnitt: Strafbestimmungen16
-Art. 36
+- a. die Anwerbung mehrerer Personen für eine Widerhandlung;
+- b. die gewerbs- oder gewohnheitsmässige Verübung von Widerhandlungen.
 
-Gefährdung oder Hinterziehung der Steuer
+<sup>3</sup> Kann der gefährdete oder hinterzogene Steuerbetrag nicht genau ermittelt werden, so wird er durch die Steuerbehörde geschätzt.
 
-1 Wer die Steuer vorsätzlich oder fahrlässig bei der Herstellung im Inland oder bei
+<sup>4</sup> Erfüllt eine Handlung gleichzeitig den Tatbestand einer Gefährdung oder Hinterziehung der Steuer und einer durch die Zollverwaltung zu verfolgenden Widerhandlung gegen andere Abgabenerlasse des Bundes oder einer Zollwiderhandlung, so wird die für die schwerste Widerhandlung verwirkte Strafe verhängt; diese kann angemessen erhöht werden.
 
-der Einfuhr durch Nichtanmeldung, Verheimlichung, unrichtige Deklaration der
-Automobile oder in irgendeiner andern Weise ganz oder teilweise hinterzieht oder
-gefährdet oder sich oder einer andern Person sonst wie einen unrechtmässigen Steuervorteil verschafft oder die gesetzmässige Veranlagung gefährdet, wird mit Busse
-bis zum Fünffachen der hinterzogenen oder gefährdeten Steuer oder des unrechtmässigen Vorteils bestraft. Vorbehalten bleiben die Artikel 14–16 des Verwaltungsstrafrechtsgesetzes vom 22. März 197417.
-2 Bei erschwerenden Umständen wird das Höchstmass der angedrohten Busse um
+###### Art. 37 Steuerhehlerei
 
-die Hälfte erhöht. Zudem kann auf Gefängnis erkannt werden. Als erschwerende
-Umstände gelten:
-a.
+Wer Automobile, von denen er oder sie weiss oder annehmen muss, dass die darauf geschuldete Steuer hinterzogen worden ist, erwirbt, sich schenken lässt, zu Pfand oder sonst wie in Gewahrsam nimmt, verheimlicht, absetzen hilft oder in Verkehr bringt, wird nach der Strafandrohung bestraft, die für die Täterschaft gilt.
 
-die Anwerbung mehrerer Personen für eine Widerhandlung;
+###### Art. 38 Verletzung der Melde- und Aufzeichnungspflicht
 
-b.
+<sup>1</sup> Wer die in Artikel 29 vorgeschriebenen Aufzeichnungen vorsätzlich oder fahrlässig nicht oder nur mangelhaft führt oder die periodischen Meldungen an die Steuerbehörde ganz oder teilweise unterlässt, wird mit Busse bis zu 10 000 Franken bestraft.
 
-die gewerbs- oder gewohnheitsmässige Verübung von Widerhandlungen.
+<sup>2</sup> In leichten Fällen, namentlich wenn jemand im Eigenbau ein einzelnes Automobil herstellt, kann auf die Erhebung einer Busse verzichtet werden.
 
-3 Kann der gefährdete oder hinterzogene Steuerbetrag nicht genau ermittelt werden,
+###### Art. 39 Ordnungswidrigkeiten
 
-so wird er durch die Steuerbehörde geschätzt.
-4 Erfüllt eine Handlung gleichzeitig den Tatbestand einer Gefährdung oder Hinter-
+Wer vorsätzlich oder fahrlässig einer Vorschrift dieses Gesetzes oder eines Ausführungserlasses oder einer aufgrund solcher Vorschriften erlassenen Weisung oder einer unter Hinweis auf die Strafandrohung dieses Artikels an ihn oder sie gerichteten Einzelverfügung zuwiderhandelt, ohne dass der Tatbestand einer Gefährdung oder Hinterziehung der Steuer oder einer Verletzung der Melde- oder Aufzeichnungspflicht vorliegt, wird mit Busse bis zu 5000 Franken bestraft.
 
-ziehung der Steuer und einer durch die Zollverwaltung zu verfolgenden Widerhandlung gegen andere Abgabenerlasse des Bundes oder einer Zollwiderhandlung, so
-wird die für die schwerste Widerhandlung verwirkte Strafe verhängt; diese kann angemessen erhöht werden.
-Art. 37
+###### Art. 40 Verhältnis zum Verwaltungsstrafrechtsgesetz[^20]
 
-Steuerhehlerei
+<sup>1</sup> Widerhandlungen werden nach dem Verwaltungsstrafrechtsgesetz vom 22. März 1974 verfolgt und beurteilt.
 
-Wer Automobile, von denen er oder sie weiss oder annehmen muss, dass die darauf
-geschuldete Steuer hinterzogen worden ist, erwirbt, sich schenken lässt, zu Pfand
-oder sonst wie in Gewahrsam nimmt, verheimlicht, absetzen hilft oder in Verkehr
-bringt, wird nach der Strafandrohung bestraft, die für die Täterschaft gilt.
-Art. 38
+<sup>2</sup> Verfolgende und urteilende Behörde ist die Eidgenössische Zollverwaltung.
 
-Verletzung der Melde- und Aufzeichnungspflicht
+# 9. Abschnitt: Schlussbestimmungen
 
-1 Wer die in Artikel 29 vorgeschriebenen Aufzeichnungen vorsätzlich oder fahr-
+###### Art. 41 Übergangsbestimmung
 
-lässig nicht oder nur mangelhaft führt oder die periodischen Meldungen an die
-Steuerbehörde ganz oder teilweise unterlässt, wird mit Busse bis zu 10 000 Franken
-bestraft.
-2 In leichten Fällen, namentlich wenn jemand im Eigenbau ein einzelnes Automobil
+Der Steuer unterliegt auch die nachträgliche Überführung von Automobilen, die vor Inkrafttreten dieses Gesetzes zollfrei in Zollausschlussgebiete eingeführt worden sind, in das übrige schweizerische Staatsgebiet oder in die Zollanschlussgebiete. Der Bundesrat regelt die Einzelheiten.
 
-herstellt, kann auf die Erhebung einer Busse verzichtet werden.
-16
+###### Art. 42 Referendum und Inkrafttreten
 
-17
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-10
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
-von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu interpretieren beziehungsweise umzurechnen.
-SR 313.0
-
-Automobilsteuergesetz
-
-Art. 39
-
-641.51
-
-Ordnungswidrigkeiten
-
-Wer vorsätzlich oder fahrlässig einer Vorschrift dieses Gesetzes oder eines Ausführungserlasses oder einer aufgrund solcher Vorschriften erlassenen Weisung oder
-einer unter Hinweis auf die Strafandrohung dieses Artikels an ihn oder sie gerichteten Einzelverfügung zuwiderhandelt, ohne dass der Tatbestand einer Gefährdung
-oder Hinterziehung der Steuer oder einer Verletzung der Melde- oder Aufzeichnungspflicht vorliegt, wird mit Busse bis zu 5000 Franken bestraft.
-Art. 40
-
-Verhältnis zum Verwaltungsstrafrechtsgesetz18
-
-1 Widerhandlungen werden nach dem Verwaltungsstrafrechtsgesetz vom 22. März
-
-1974 verfolgt und beurteilt.
-2 Verfolgende und urteilende Behörde ist die Eidgenössische Zollverwaltung.
-
-9. Abschnitt: Schlussbestimmungen
-Art. 41
-
-Übergangsbestimmung
-
-Der Steuer unterliegt auch die nachträgliche Überführung von Automobilen, die vor
-Inkrafttreten dieses Gesetzes zollfrei in Zollausschlussgebiete eingeführt worden
-sind, in das übrige schweizerische Staatsgebiet oder in die Zollanschlussgebiete. Der
-Bundesrat regelt die Einzelheiten.
-Art. 42
-
-Referendum und Inkrafttreten
-
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten.
-
-Datum des Inkrafttretens: 1. Januar 199719
-
-18
-19
-
-SR 313.0
-BRB vom 20. Nov. 1996
-
-11
-
-641.51
-
-Steuern
+Datum des Inkrafttretens: 1. Januar 1997[^21]
 
 Anhang
 
-Änderung bisherigen Rechts
-...20
+# Änderung bisherigen Rechts
 
-20
+...[^22]
 
-12
-
-Die Änderungen können unter AS 1996 3045 konsultiert werden.
+[^1]: SR 101
+[^2]: Fassung gemäss Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
+[^3]: BBl 1995 IV 1689
+[^4]: Fassung gemäss Anhang 3 Ziff. 1 der V vom 10. Juni 2016 über die Änderung des Zolltarifs, in Kraft seit 1. Jan. 2017 (AS 2016 2445).
+[^5]: SR 632.10 Anhang
+[^6]: Fassung gemäss Anhang 3 Ziff. 1 der V vom 10. Juni 2016 über die Änderung des Zolltarifs, in Kraft seit 1. Jan. 2017 (AS 2016 2445).
+[^7]: Fassung gemäss Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
+[^8]: Fassung gemäss Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
+[^9]: Fassung gemäss Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
+[^10]: SR 641.81
+[^11]: SR 281.1
+[^12]: Fassung gemäss Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
+[^13]: SR 172.021
+[^14]: Fassung gemäss Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
+[^15]: Fassung gemäss Anhang Ziff. 54 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^16]: Aufgehoben durch Anhang Ziff. 54 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^17]: Aufgehoben durch Anhang Ziff. 54 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^18]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu interpretieren beziehungsweise umzurechnen.
+[^19]: SR 313.0
+[^20]: SR 313.0
+[^21]: BRB vom 20. Nov. 1996
+[^22]: Die Änderungen können unter AS 1996 3045 konsultiert werden.
