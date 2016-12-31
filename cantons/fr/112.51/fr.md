@@ -3,240 +3,332 @@ jurisdiction: "FR"
 number: "112.51"
 title: "Verordnung über die Namen der Gemeinden und deren Zugehörigkeit zu den Verwaltungsbezirken"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/32351/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/32362/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6631"
 format: "pdf"
 ---
 
 112.51
-Ordonnance
-du 24 novembre 2015
+Ordonnance indiquant les noms des communes et leur
+rattachement aux districts administratifs (ONCD)
+du 24.11.2015 (version entrée en vigueur le 01.01.2017)
 
-indiquant les noms des communes et leur rattachement aux
-districts administratifs (ONCD)
-
-Le Conseil d’Etat du canton de Fribourg
-Vu l’article 2 al. 2 de la Constitution du canton de Fribourg du 16 mai
-2004 ;
-Vu les articles 2 et 3 de la loi du 17 mars 2015 adaptant la législation
-fribourgeoise à la législation fédérale sur la géoinformation ;
+Le Conseil d'Etat du canton de Fribourg
+Vu l'article 2 al. 2 de la Constitution du canton de Fribourg du 16 mai 2004;
+Vu les articles 2 et 3 de la loi du 17 mars 2015 adaptant la législation fri bourgeoise à la législation fédérale sur la géoinformation;
 Vu la loi du 11 février 1988 déterminant le nombre et la circonscription des
-districts administratifs ;
-Vu l’article 7 de la loi du 25 septembre 1980 sur les communes ;
-Vu les articles 4 et 10 à 19 de l’ordonnance fédérale du 21 mai 2008 sur les
-noms géographiques (ONGéo) ;
-Sur la proposition de la Direction des institutions, de l’agriculture et des
-forêts,
+districts administratifs;
+Vu l'article 7 de la loi du 25 septembre 1980 sur les communes;
+Vu les articles 4 et 10 à 19 de l'ordonnance fédérale du 21 mai 2008 sur les
+noms géographiques (ONGéo);
+Sur la proposition de la Direction des institutions, de l'agriculture et des forêts,
 
-Arrête :
-1. Généralités
+Arrête:
+1
+
+Généralités
+
 Art. 1
-
-Champ d’application
-
-La présente ordonnance :
-a) dresse la liste des communes fribourgeoises et indique leur
-rattachement aux districts administratifs ;
-b) règle la procédure de modification des noms de communes ;
-c) contient, dans son annexe, la liste historisée des communes (mutations
-dues à des modifications territoriales ou de noms).
+Champ d'application
+1
+La présente ordonnance:
+a) dresse la liste des communes fribourgeoises et indique leur rattachement aux districts administratifs;
+b) règle la procédure de modification des noms de communes;
+c) contient, dans son annexe 1, la liste historisée des communes (mutations dues à des modifications territoriales ou de noms).
+Art. 2
+Principes
+1
+Le répertoire officiel des communes de Suisse (répertoire fédéral) fait foi
+pour l'orthographe des noms de communes. L'article 10 de la présente ordonnance demeure réservé.
 
 1
 
-Noms des communes – O
-
-Art. 2
-
 112.51
 
-Principes
-
-1 Le répertoire officiel des communes de Suisse (répertoire fédéral) fait foi
-
-pour l’orthographe des noms de communes. L’article 10 de la présente
-ordonnance demeure réservé.
-2 Dans d’autres actes que la présente ordonnance, les adjonctions
-distinctives telles que « (FR) » peuvent être omises lorsque le risque de
-confusion avec le nom d’une autre commune suisse paraît exclu.
-2. Communes par district administratif
-Art. 3
-
-District de la Sarine
-
-Le district de la Sarine est composé des trente et une communes suivantes :
-Arconciel, Autigny, Avry, Belfaux, La Brillaz, Chénens,
-Chésopelloz, Corminbœuf, Corserey, Cottens (FR), Ependes (FR),
-Ferpicloz, Fribourg, Gibloux, Givisiez, Granges-Paccot, Grolley,
-Hauterive (FR), Marly, Matran, Le Mouret, Neyruz (FR), Noréaz,
-Pierrafortscha, Ponthaux, Prez-vers-Noréaz, Senèdes, La Sonnaz,
-Treyvaux, Villarsel-sur-Marly, Villars-sur-Glâne.
-Art. 4
-
-District de la Singine
-
-Le district de la Singine est composé des dix-neuf communes suivantes :
-Alterswil, Bösingen, Brünisried, Düdingen, Giffers, Heitenried,
-Oberschrot, Plaffeien, Plasselb, Rechthalten, St. Antoni,
-St. Silvester, St. Ursen, Schmitten (FR), Tafers, Tentlingen,
-Ueberstorf, Wünnewil-Flamatt, Zumholz.
-Art. 5
-
-District de la Gruyère
-
-Le district de la Gruyère est composé des vingt-cinq communes suivantes :
-Bas-Intyamon, Botterens, Broc, Bulle, Châtel-sur-Montsalvens,
-Corbières, Crésuz, Echarlens, Grandvillard, Gruyères, Hauteville,
-Haut-Intyamon, Jaun, Marsens, Morlon, Le Pâquier (FR), Pont-enOgoz, Pont-la-Ville, Riaz, La Roche, Sâles, Sorens, Val-deCharmey, Vaulruz, Vuadens.
-Art. 6
-
-District du Lac
-
-Le district du Lac est composé des vingt communes suivantes :
-Barberêche, Courgevaux, Courtepin, Cressier (FR), Fräschels,
-Galmiz, Gempenach, Greng, Gurmels, Kerzers, Kleinbösingen,
-Meyriez, Misery-Courtion, Mont-Vully, Morat 1), Muntelier, Ried
-bei Kerzers, Ulmiz, Villarepos, Wallenried.
+Noms des communes – O
 2
 
-Noms des communes – O
+Dans d'autres actes que la présente ordonnance, les adjonctions distinctives
+telles que «(FR)» peuvent être omises lorsque le risque de confusion avec le
+nom d'une autre commune suisse paraît exclu.
+2
+
+Communes par district administratif
+
+Art. 3
+District de la Sarine
+1
+Le district de la Sarine est composé des trente communes suivantes:
+Arconciel, Autigny, Avry, Belfaux, La Brillaz, Chénens, Corminbœuf, Corserey, Cottens (FR), Ependes (FR), Ferpicloz, Fribourg, Gibloux, Givisiez,
+Granges-Paccot, Grolley, Hauterive (FR), Marly, Matran, Le Mouret, Neyruz (FR), Noréaz, Pierrafortscha, Ponthaux, Prez-vers-Noréaz, Senèdes, La
+Sonnaz, Treyvaux, Villarsel-sur-Marly, Villars-sur-Glâne.
+Art. 4
+District de la Singine
+1
+Le district de la Singine est composé des dix-sept communes suivantes:
+Alterswil, Bösingen, Brünisried, Düdingen, Giffers, Heitenried, Plaffeien,
+Plasselb, Rechthalten, St. Antoni, St. Silvester, St. Ursen, Schmitten (FR),
+Tafers, Tentlingen, Ueberstorf, Wünnewil-Flamatt.
+Art. 5
+District de la Gruyère
+1
+Le district de la Gruyère est composé des vingt-cinq communes suivantes:
+Bas-Intyamon, Botterens, Broc, Bulle, Châtel-sur-Montsalvens, Corbières,
+Crésuz, Echarlens, Grandvillard, Gruyères, Hauteville, Haut-Intyamon,
+Jaun, Marsens, Morlon, Le Pâquier (FR), Pont-en-Ogoz, Pont-la-Ville, Riaz,
+La Roche, Sâles, Sorens, Val-de-Charmey, Vaulruz, Vuadens.
+Art. 6
+District du Lac
+1
+Le district du Lac est composé des dix-sept communes suivantes:
+Courgevaux, Courtepin, Cressier (FR), Fräschels, Galmiz, Gempenach,
+Greng, Gurmels, Kerzers, Kleinbösingen, Meyriez, Misery-Courtion, MontVully, Morat 1), Muntelier, Ried bei Kerzers, Ulmiz.
+Art. 7
+District de la Glâne
+1
+Le district de la Glâne est composé des dix-neuf communes suivantes:
+
+1)
+
+Note d'auteur: Usage selon l'article 10 al.1; dans le répertoire fédéral, le nom est Murten.
+
+2
 
 112.51
 
-1) Usage selon l’article 10 al. 1 ; dans le répertoire fédéral, le nom est
+Noms des communes – O
 
-Murten.
-
-Art. 7
-District de la Glâne
-Le district de la Glâne est composé des dix-neuf communes suivantes :
-Auboranges, Billens-Hennens, Chapelle (Glâne), Le Châtelard,
-Châtonnaye, Ecublens (FR), La Folliaz, Grangettes, Massonnens,
-Mézières (FR), Montet (Glâne), Romont (FR), Rue, Siviriez, Torny,
-Ursy, Villaz-Saint-Pierre, Villorsonnens, Vuisternens-devantRomont.
+Auboranges, Billens-Hennens, Chapelle (Glâne), Le Châtelard, Châtonnaye,
+Ecublens (FR), La Folliaz, Grangettes, Massonnens, Mézières (FR), Montet
+(Glâne), Romont (FR), Rue, Siviriez, Torny, Ursy, Villaz-Saint-Pierre, Vil lorsonnens, Vuisternens-devant-Romont.
 Art. 8
 District de la Broye
-Le district de la Broye est composé des vingt-sept communes suivantes :
-Belmont-Broye, Bussy (FR), Châbles, Châtillon (FR), Cheiry,
-Cheyres, Cugy (FR), Delley-Portalban, Estavayer-le-Lac, Fétigny,
-Gletterens, Lully (FR), Ménières, Montagny (FR), Les Montets,
-Morens (FR), Murist, Nuvilly, Prévondavaux, Rueyres-les-Prés,
-Saint-Aubin (FR), Sévaz, Surpierre, Vallon, Vernay, Villeneuve
-(FR), Vuissens.
+1
+Le district de la Broye est composé des dix-neuf communes suivantes:
+Belmont-Broye, Châtillon (FR), Cheiry, Cheyres-Châbles, Cugy (FR), Delley-Portalban, Estavayer, Fétigny, Gletterens, Lully (FR), Ménières, Montagny (FR), Les Montets, Nuvilly, Prévondavaux, Saint-Aubin (FR), Sévaz,
+Surpierre, Vallon.
 Art. 9
-
 District de la Veveyse
+1
+Le district de la Veveyse est composé des neuf communes suivantes:
+Attalens, Bossonnens, Châtel-Saint-Denis, Le Flon, Granges (Veveyse), Remaufens, Saint-Martin (FR), Semsales, La Verrerie.
+3
 
-Le district de la Veveyse est composé des neuf communes suivantes :
-Attalens, Bossonnens, Châtel-Saint-Denis, Le Flon, Granges
-(Veveyse), Remaufens, Saint-Martin (FR), Semsales, La Verrerie.
-3. Usage des formes linguistiques de certains noms de communes
-propres à l’autre langue officielle (exonymes)
+Usage des formes linguistiques de certains noms de communes
+propres à l'autre langue officielle (exonymes)
+
 Art. 10
-1 Les noms de communes suivants sont utilisés dans la forme linguistique
-
-qui correspond à la langue officielle du contexte :
-a) Fribourg et Morat en français ;
+1
+Les noms de communes suivants sont utilisés dans la forme linguistique
+qui correspond à la langue officielle du contexte:
+a) Fribourg et Morat en français;
 b) Freiburg et Murten en allemand.
-2 L’usage d’autres exonymes courants demeure licite.
+2
+L'usage d'autres exonymes courants demeure licite.
+4
+
+Modification d'un nom de commune en cas de fusion
+
+Art. 11
+Examen préalable
+1
+Le ou les nouveaux noms projetés doivent faire l'objet d'un examen préalable au sens des articles 13 et 14 ONGéo avant que le texte de la conven tion de fusion ne soit définitivement arrêté.
+2
+Le Service des communes lance la procédure d'examen préalable sur la
+base d'une demande des communes parties au projet ou d'une demande de
+leur mandataire pour la fusion.
 
 3
 
-Noms des communes – O
-
 112.51
 
-4. Modification d’un nom de commune en cas de fusion
-Art. 11
-Examen préalable
-1 Le ou les nouveaux noms projetés doivent faire l’objet d’un examen
-préalable au sens des articles 13 et 14 ONGéo avant que le texte de la
-convention de fusion ne soit définitivement arrêté.
-2 Le Service des communes lance la procédure d’examen préalable sur la
-base d’une demande des communes parties au projet ou d’une demande de
-leur mandataire pour la fusion.
-3 Le préavis de la Commission de nomenclature est joint à la demande
-d’examen adressée à l’autorité fédérale. En cas d’urgence, le préavis de la
+Noms des communes – O
+3
+
+Le préavis de la Commission de nomenclature est joint à la demande
+d'examen adressée à l'autorité fédérale. En cas d'urgence, le préavis de la
 Commission de nomenclature peut être requis simultanément au dépôt de la
-demande d’examen préalable.
-4 A défaut d’accord sur le nom proposé dans un projet de convention de
-fusion, le Conseil d’Etat se détermine. La procédure fédérale demeure
-réservée.
+demande d'examen préalable.
+4
+A défaut d'accord sur le nom proposé dans un projet de convention de fusion, le Conseil d'Etat se détermine. La procédure fédérale demeure réservée.
 Art. 12
-
 Examen final
-
-L’approbation de la convention de fusion par le Grand Conseil vaut examen
-final du nom de la nouvelle commune sur le plan cantonal. La procédure
-fédérale au sens des articles 15 et 16 ONGéo demeure réservée.
+1
+L'approbation de la convention de fusion par le Grand Conseil vaut examen final du nom de la nouvelle commune sur le plan cantonal. La procédure fédérale au sens des articles 15 et 16 ONGéo demeure réservée.
 Art. 13
-
 Directives
+1
+Les modalités des examens préalable et final peuvent faire l'objet de directives du Conseil d'Etat.
+5
 
-Les modalités des examens préalable et final peuvent faire l’objet de
-directives du Conseil d’Etat.
-5. Modification d’un nom de commune indépendamment d’une fusion
+Modification d'un nom de commune indépendamment d'une fusion
+
 Art. 14
-Les articles 11 à 13 s’appliquent par analogie à une commune souhaitant
-modifier son nom indépendamment d’une fusion. L’approbation cantonale
-prévue à l’article 12 relève toutefois du Conseil d’Etat.
-6. Service compétent
+1
+Les articles 11 à 13 s'appliquent par analogie à une commune souhaitant
+modifier son nom indépendamment d'une fusion. L'approbation cantonale
+prévue à l'article 12 relève toutefois du Conseil d'Etat.
+6
+
+Service compétent
+
 Art. 15
+1
 Le service compétent au sens des articles 13 et 18 let. b et d ONGéo est le
 Service des communes.
+7
+
+Dispositions finales
+
+Art. 16
+Droit transitoire des modifications de noms de communes
+1
+La présente ordonnance s'applique aux modifications de noms de com munes dont l'examen préalable, au sens de l'article 11, n'a pas encore débuté
+lors de l'entrée en vigueur de la présente ordonnance.
 
 4
 
-Noms des communes – O
-
 112.51
 
-7. Dispositions finales
-Art. 16
-Droit transitoire des modifications de noms de communes
-La présente ordonnance s’applique aux modifications de noms de
-communes dont l’examen préalable, au sens de l’article 11, n’a pas encore
-débuté lors de l’entrée en vigueur de la présente ordonnance.
+Noms des communes – O
+
 Art. 17
 Modifications
-L’adaptation éventuelle des actes législatifs utilisant le nom d’une
-commune existante ou fusionnée se fera ultérieurement et par acte législatif
-séparé.
+1
+L'adaptation éventuelle des actes législatifs utilisant le nom d'une com mune existante ou fusionnée se fera ultérieurement et par acte législatif séparé.
 Art. 18
-
-Suppression de la publication d’une liste
-
+Suppression de la publication d'une liste
+1
 La liste chronologique des fusions, divisions et changements de noms des
-communes (RSF 141.1.2) est retirée des publications systématiques de la
-législation.
+communes (RSF 141.1.2) est retirée des publications systématiques de la lé gislation.
 Art. 19
-
 Entrée en vigueur
+1
+La présente ordonnance entre en vigueur le 1 er janvier 2016.
 
-La présente ordonnance entre en vigueur le 1er janvier 2016.
+ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
+Annexe 1:
+
+Liste historisée des communes (art. 1 let. c)
 
 5
 
 112.51
 
 Noms des communes – O
+Tableau des modifications – Par date d'adoption
+Adoption
 
-ANNEXE
-Liste historisée des communes
+Elément touché
+
+24.11.2015
+31.10.2016
+31.10.2016
+31.10.2016
+31.10.2016
+31.10.2016
+
+Acte
+Art. 3
+Art. 4
+Art. 6
+Art. 8
+Annexe 1
+
+Type de
+modification
+acte de base
+modifié
+modifié
+modifié
+modifié
+contenu modifié
+
+Entrée en
+vigueur
+01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+Source (ROF depuis 2002)
+
+Entrée en
+vigueur
+01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+Source (ROF depuis 2002)
+
+2015_119
+2016_134
+2016_134
+2016_134
+2016_134
+2016_134
+
+Tableau des modifications – Par article
+Elément touché
+Acte
+Art. 3
+Art. 4
+Art. 6
+Art. 8
+Annexe 1
+
+Type de
+modification
+acte de base
+modifié
+modifié
+modifié
+modifié
+contenu modifié
+
+Adoption
+24.11.2015
+31.10.2016
+31.10.2016
+31.10.2016
+31.10.2016
+31.10.2016
+
+6
+
+2015_119
+2016_134
+2016_134
+2016_134
+2016_134
+2016_134
+
+112.51
+
+Noms des communes – O
+
+ANNEXE 1
+Liste historisée des communes (art. 1 let. c)
 1. Mutation due à une division territoriale d’une commune
 Nom de l’ancienne
 commune
 
-Düdingen
-
 Noms des nouvelles
 communes
 
-Entrée
-en vigueur
+Düdingen
 
 Düdingen,
 Schmitten (FR)
+
+Entrée
+en vigueur
 
 Acte d’approbation
 du Grand Conseil
@@ -327,11 +419,14 @@ Rossens
 
 04.05.1972
 
-6
+1
 
 112.51
 
 Noms des communes – O
+
+Acte d’approbation
+du Grand Conseil
 
 Noms des anciennes
 communes
@@ -341,12 +436,6 @@ communes
 
 Entrée
 en vigueur
-
-Acte d’approbation
-du Grand Conseil
-Forme
-
-Date
 
 Macconnens,
 Villarimboud
@@ -468,11 +557,18 @@ LossyFormangueires
 
 10.11.1981
 
-7
+2
+
+Forme
+
+Date
 
 112.51
 
 Noms des communes – O
+
+Acte d’approbation
+du Grand Conseil
 
 Noms des anciennes
 communes
@@ -482,12 +578,6 @@ communes
 
 Entrée
 en vigueur
-
-Acte d’approbation
-du Grand Conseil
-Forme
-
-Date
 
 Chandossel,
 Villarepos
@@ -595,11 +685,25 @@ Gurmels
 
 11.02.2000
 
-8
+01.01.2000 Décret
+
+11.02.2000
+
+Montagny-la-Ville,
+Montagny-lesMontagny (FR)
+Monts
+3
+
+Forme
+
+Date
 
 112.51
 
 Noms des communes – O
+
+Acte d’approbation
+du Grand Conseil
 
 Noms des anciennes
 communes
@@ -609,20 +713,6 @@ communes
 
 Entrée
 en vigueur
-
-Acte d’approbation
-du Grand Conseil
-Forme
-
-Date
-
-Montagny-la-Ville,
-Montagny-lesMontagny (FR)
-Monts
-
-01.01.2000 Décret
-
-11.02.2000
 
 Corsalettes,
 Grolley
@@ -714,7 +804,21 @@ Haut-Intyamon
 
 18.09.2001
 
-9
+01.01.2003 Décret
+
+17.09.2002
+
+Bonnefontaine,
+Essert, Montévraz,
+Oberried,
+Le Mouret
+Praroman,
+Zénauva
+4
+
+Forme
+
+Date
 
 112.51
 
@@ -734,17 +838,6 @@ du Grand Conseil
 Forme
 
 Date
-
-Bonnefontaine,
-Essert, Montévraz,
-Oberried,
-Le Mouret
-Praroman,
-Zénauva
-
-01.01.2003 Décret
-
-17.09.2002
 
 Avry-devant-Pont,
 Pont-en-Ogoz
@@ -804,29 +897,6 @@ La Sonnaz
 
 12.09.2003
 
-Gurmels
-
-10
-
-112.51
-
-Noms des communes – O
-
-Noms des anciennes
-communes
-
-Noms des nouvelles
-communes
-
-Entrée
-en vigueur
-
-Acte d’approbation
-du Grand Conseil
-Forme
-
-Date
-
 MannensGrandsivaz,
 Montagny
 
@@ -846,6 +916,26 @@ Saint-Martin
 
 12.09.2003
 
+Gurmels
+
+5
+
+112.51
+
+Noms des communes – O
+
+Acte d’approbation
+du Grand Conseil
+
+Noms des anciennes
+communes
+
+Noms des nouvelles
+communes
+
+Entrée
+en vigueur
+
 Bouloz, Pont,
 Porsel
 
@@ -857,8 +947,9 @@ Le Flon
 
 Enney,
 Estavannens,
-Bas-Intyamon
 Villars-sous-Mont
+
+Bas-Intyamon
 
 01.01.2004 Décret
 
@@ -924,27 +1015,6 @@ Cugy (FR)
 
 15.06.2004
 
-11
-
-112.51
-
-Noms des communes – O
-
-Noms des anciennes
-communes
-
-Noms des nouvelles
-communes
-
-Entrée
-en vigueur
-
-Acte d’approbation
-du Grand Conseil
-Forme
-
-Date
-
 Lussy,
 Villarimboud
 
@@ -973,9 +1043,31 @@ Cheiry
 
 Cheiry
 
+16.12.2004
+
+Forme
+
 01.01.2005 Décret
 
-16.12.2004
+6
+
+Date
+
+112.51
+
+Noms des communes – O
+
+Acte d’approbation
+du Grand Conseil
+
+Noms des anciennes
+communes
+
+Noms des nouvelles
+communes
+
+Entrée
+en vigueur
 
 Praratoud,
 Surpierre
@@ -1069,32 +1161,11 @@ Büchslen, Morat
 
 Morat
 
+01.01.2013
+
 Loi
 
 11.09.2012
-
-01.01.2013
-
-12
-
-112.51
-
-Noms des communes – O
-
-Noms des anciennes
-communes
-
-Noms des nouvelles
-communes
-
-Entrée
-en vigueur
-
-Acte d’approbation
-du Grand Conseil
-Forme
-
-Date
 
 Cerniat, Charmey
 
@@ -1111,11 +1182,30 @@ Vuisternens-enOgoz
 
 Gibloux
 
-01.01.2016
-
 Loi
 
 20.05.2015
+
+01.01.2016
+
+7
+
+Forme
+
+Date
+
+112.51
+
+Noms des communes – O
+
+Noms des anciennes
+communes
+
+Noms des nouvelles
+communes
+
+Entrée
+en vigueur
 
 Courlevon, Jeuss,
 Lurtigen, Morat,
@@ -1123,17 +1213,23 @@ Salvenach
 
 Morat
 
-01.01.2016
-
-Loi
-
-20.05.2015
-
 Domdidier,
 Dompierre,
 Léchelles, Russy
 
 Belmont-Broye
+
+Acte d’approbation
+du Grand Conseil
+Forme
+
+Date
+
+01.01.2016
+
+Loi
+
+20.05.2015
 
 01.01.2016
 
@@ -1151,13 +1247,86 @@ Loi
 
 Bas-Vully, HautVully
 
+Mont-Vully
+
 01.01.2016
 
 Loi
 
 23.06.2015
 
-Mont-Vully
+Bussy (FR),
+Estavayer-le-Lac,
+Morens (FR),
+Murist, Rueyresles-Prés, Vernay,
+Vuissens
+
+Estavayer
+
+01.01.2017
+
+Loi
+
+13.10.2015
+
+Surpierre,
+Villeneuve (FR)
+
+Surpierre
+
+01.01.2017
+
+Loi
+
+13.10.2015
+
+Chésopelloz,
+Corminbœuf
+
+Corminbœuf
+
+01.01.2017
+
+Loi
+
+16.12.2015
+
+Oberschrot,
+Plaffeien
+Plaffeien, Zumholz
+
+01.01.2017
+
+Loi
+
+16.12.2015
+
+Barberêche,
+Courtepin,
+Villarepos,
+Wallenried
+
+Courtepin
+
+01.01.2017
+
+Loi
+
+16.12.2015
+
+Châbles, Cheyres
+
+Cheyres-Châbles 01.01.2017
+
+Loi
+
+16.12.2015
+
+8
+
+112.51
+
+Noms des communes – O
 
 3. Mutations dues à des changements de nom d’une commune
 Entrée
@@ -1191,4 +1360,4 @@ Haut-Vully
 
 24.05.1977
 
-13
+9
