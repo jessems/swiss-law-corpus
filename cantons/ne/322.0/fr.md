@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "322.0"
 title: "Loi d’introduction du Code de procédure pénale suisse"
 lang: "fr"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/58381/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/58383/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11037"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ d’introduction du Code de procédure pénale suisse
 
 Etat au
 er
-1 juillet 2016
+1 janvier 2017
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu le code de procédure pénale suisse (code de procédure pénale, CPP), du 5
@@ -578,7 +578,7 @@ Ministère public
 (art. 381, al. 2
 CPP)
 
-Art. 3516) Le procureur général et le procureur qui a procédé en première
+Art. 3516) 1Le procureur général et le procureur qui a procédé en première
 instance ont qualité pour:
 a) former recours;
 b) former des appels;
@@ -622,6 +622,19 @@ CPP)
 Art. 37 Chaque autorité pénale se charge des publications que son activité
 nécessite dans la Feuille officielle.
 
+CHAPITRE 12A17)
+Allocation au lésé après le jugement pénal
+Allocation au lésé
+(art. 73, al.3 CP)
+
+Art. 37a18) 1Le Ministère public ou le tribunal qui a prononcé le jugement en
+première instance statue sur les demandes du lésé portant sur l’allocation en
+sa faveur des objets et des valeurs patrimoniales confisqués.
+2
+
+La procédure est celle applicable en cas de décisions judiciaires ultérieures
+indépendantes.
+
 CHAPITRE 13
 Disposition finale
 Abrogation du droit Art. 38
@@ -629,18 +642,25 @@ en vigueur
 
 Les textes législatifs suivants sont abrogés:
 
-a) code de procédure pénale neuchâtelois (CPPN), du 19 avril 194517);
+a) code de procédure pénale neuchâtelois (CPPN), du 19 avril 194519);
 b) loi portant adhésion au concordat sur l'entraide judiciaire et la coopération
-intercantonale en matière pénale, du 1er février 199418).
+intercantonale en matière pénale, du 1er février 199420).
 
-Entrée en vigueur: 1er janvier 201119).
+Entrée en vigueur: 1er janvier 201121).
 Loi promulguée par le Conseil d'Etat le 21 mai 2010.
 
 17)
 
-RLN II 3
-FO 1994 N° 12
+er
+
+Introduit pat L du 26 avril 2016 (FO 2016 N° 19) avec effet au 1 janvier 2017
+er
+Introduit pat L du 26 avril 2016 (FO 2016 N° 19) avec effet au 1 janvier 2017
 19)
+RLN II 3
+20)
+FO 1994 N° 12
+21)
 Chiffre III de la L portant adoption d'une nouvelle organisation judiciaire neuchâteloise et
 adaptation (première partie) de la législation cantonale à la réforme de la justice fédérale, du
 27 janvier 2010 (FO 2010 N° 5).
