@@ -4,8 +4,8 @@ sr: "0.191.111.631"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/199"
 title: "Accord du 3 décembre 2015 entre le Conseil fédéral suisse et le Gouvernement de la République d'Autriche sur la coopération en matière d'affaires consulaires (avec annexes)"
 lang: "fr"
-version: "2016-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/199/20160401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-199-20160401-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/199/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-199-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ d’affaires consulaires
 Conclu le 3 décembre 2015
 Entré en vigueur par échange de notes le 1er avril 2016
 
-(Etat le 1er avril 2016)
+(Etat le 1er janvier 2017)
 
 Le Conseil fédéral suisse,
 représenté par le Chef du Département fédéral des affaires étrangères,
@@ -480,17 +480,84 @@ des données biométriques et examineront les bases légales nécessaires à cet
 
 Relations diplomatiques et consulaires. Missions spéciales
 
-Annexe II
+Annexe II6
 
-Liste des Etats de résidence dans lesquels des fonctions
-consulaires sont transférées à l’autre Partie
-A) Reprise de fonctions consulaires par l’Autriche
-Gambie
-Crête (Grèce)
+Liste des pays d’accueil où le transfert des fonctions consulaires
+est assuré.
+A) Prise en charge par l’Autriche
+
+Europe
+
+Représentation par l’Ambassade
+
+Représentation par CoH
+
+Chisinau (Moldavie)
+
+Crète (Grèce)
 Madère (Portugal)
 
-B) Reprise de fonctions consulaires par la Suisse
+Afrique
+
+Banjul (Gambie)
+
+Amérique
+
+Scarborough (Tobago)
+Basseterre (Saint-Christophe
+et Niévès)
+Castries (Sainte-Lucie)
+
+Asie
+
+Représentation
+ad-hoc/d’urgence
+
+Malé (Maldives)
+
+B) Prise en charge par la Suisse
+Représentation par l’Ambassade
+
+Représentation par Consul
+honoraire
+
+Dar-es-Salaam (Tanzanie)
+
+Bissau (Guinée-Bissau)
+Freetown (Sierra Leone)
+Monrovia (Liberia)
+
+Europe
+Afrique
+
+Ad-hoc/représentation
+d’urgence
+
+Corfou (Grèce)
+
+Amérique
+
+San José (Costa Rica)
+Port-d’Espagne (Trinité)
+Maracaibo (Venezuela)
+
+Asie
+
 Bali (Indonésie)
-Tahiti (France)
+
+Doha (Qatar)
+
+Océanie
+
+Apia (Samoa)
+Papeete (Thaiti)
+Suva (Fidji)
+
+Wellington (NouvelleZélande)
+
+6
 
 10
+
+Nouvelle teneur selon la mod. adoptée par le Comité mixte le 21 avr. 2016, en vigueur
+depuis le 1er janv. 2017 (RO 2017 3659).
