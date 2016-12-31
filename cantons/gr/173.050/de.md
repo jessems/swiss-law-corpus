@@ -1,10 +1,10 @@
 ---
 jurisdiction: "GR"
 number: "173.050"
-title: "Gesetz über die Gehälter und die berufliche Vorsorge der Mitglieder der kantonalen Gerichte"
+title: "Gesetz über die Gehälter und die berufliche Vorsorge der Mitglieder des Kantons- und des Verwaltungsgerichts"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/51468/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/51471/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9761"
 format: "pdf"
 ---
@@ -12,8 +12,9 @@ format: "pdf"
 173.050
 
 Gesetz über die Gehälter und die berufliche Vorsorge der
-Mitglieder der kantonalen Gerichte (GGVG)
-Vom 19. Oktober 2006 (Stand 1. Januar 2009)
+Mitglieder des Kantons- und des Verwaltungsgerichts *
+(GGVG)
+Vom 19. Oktober 2006 (Stand 1. Januar 2017)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 31 der Kantonsverfassung2),
@@ -38,11 +39,7 @@ Sozialzulagen, Leistungen im Todesfall
 1
 Die Regelung der Besonderen Sozialzulage, der Kinderzulagen und der Leistungen
 im Todesfall richtet sich nach der kantonalen Personalgesetzgebung.
-Art. 3
-Gehalt bei Verhinderung an der Arbeitsleistung
-1
-Das Gehalt bei Verhinderung an der Arbeitsleistung, insbesondere während Krankheit, Berufs- und Nichtberufsunfalls sowie während der Schwangerschaft und nach
-der Niederkunft richtet sich nach den Bestimmungen der kantonalen Personalgesetzgebung.
+
 1)
 2)
 3)
@@ -56,6 +53,11 @@ Seite 1079
 1
 
 173.050
+Art. 3
+Gehalt bei Verhinderung an der Arbeitsleistung
+1
+Das Gehalt bei Verhinderung an der Arbeitsleistung, insbesondere während Krankheit, Berufs- und Nichtberufsunfalls sowie während der Schwangerschaft und nach
+der Niederkunft richtet sich nach den Bestimmungen der kantonalen Personalgesetzgebung.
 Art. 4
 Auslagenersatz
 1
@@ -108,6 +110,9 @@ Art. 12 *
 
 …
 
+2
+
+173.050
 Art. 13 *
 
 …
@@ -116,9 +121,6 @@ Art. 14 *
 
 …
 
-2
-
-173.050
 Art. 15
 
 1)
@@ -155,6 +157,7 @@ Beschluss
 19.10.2006
 19.10.2006
 19.10.2006
+02.02.2016
 
 4
 
@@ -170,6 +173,7 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.01.2009
+01.01.2017
 
 Element
 Erlass
@@ -183,6 +187,7 @@ Art. 11
 Art. 12
 Art. 13
 Art. 14
+Erlasstitel
 
 Änderung
 Erstfassung
@@ -196,15 +201,17 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
 
 AGS Fundstelle
--
+2016-001
 
 173.050
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Erlasstitel
 Art. 1 Abs. 1
 Art. 5 Abs. 1
 Art. 7
@@ -218,6 +225,7 @@ Art. 14
 
 Beschluss
 19.10.2006
+02.02.2016
 19.10.2006
 19.10.2006
 19.10.2006
@@ -231,6 +239,7 @@ Beschluss
 
 Inkrafttreten
 01.01.2007
+01.01.2017
 01.01.2009
 01.01.2009
 01.01.2009
@@ -246,6 +255,7 @@ Inkrafttreten
 Erstfassung
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -256,6 +266,7 @@ aufgehoben
 aufgehoben
 
 AGS Fundstelle
+2016-001
 -
 
 5

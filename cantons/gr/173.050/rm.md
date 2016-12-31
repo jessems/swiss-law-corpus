@@ -1,10 +1,10 @@
 ---
 jurisdiction: "GR"
 number: "173.050"
-title: "Gesetz über die Gehälter und die berufliche Vorsorge der Mitglieder der kantonalen Gerichte"
+title: "Gesetz über die Gehälter und die berufliche Vorsorge der Mitglieder des Kantons- und des Verwaltungsgerichts"
 lang: "rm"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/51468/rm"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/51471/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9761"
 format: "pdf"
 ---
@@ -12,9 +12,10 @@ format: "pdf"
 173.050
 
 Lescha davart ils salaris e davart la prevenziun
-professiunala da las commembras e dals commembers da
-las dretgiras chantunalas (LSPD)
-dals 19-10-2006 (versiun dals 01-01-2009)
+professiunala da las commembras e dals commembers da la
+dretgira chantunala e da la dretgira administrativa *
+(LSPD)
+dals 19-10-2006 (versiun dals 01-01-2017)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 31 da la constituziun chantunala2),
@@ -168,6 +169,7 @@ Conclus
 19-10-2006
 19-10-2006
 19-10-2006
+02-02-2016
 
 4
 
@@ -183,6 +185,7 @@ Entrada en vigur
 01-01-2009
 01-01-2009
 01-01-2009
+01-01-2017
 
 Element
 relasch
@@ -196,6 +199,7 @@ Art. 11
 Art. 12
 Art. 13
 Art. 14
+titel dal relasch
 
 Modificaziun
 emprima versiun
@@ -209,15 +213,17 @@ aboliziun
 aboliziun
 aboliziun
 aboliziun
+midada
 
 Publicaziun en la CUL
--
+2016-001
 
 173.050
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+titel dal relasch
 Art. 1 al. 1
 Art. 5 al. 1
 Art. 7
@@ -231,6 +237,7 @@ Art. 14
 
 Conclus
 19-10-2006
+02-02-2016
 19-10-2006
 19-10-2006
 19-10-2006
@@ -244,6 +251,7 @@ Conclus
 
 Entrada en vigur
 01-01-2007
+01-01-2017
 01-01-2009
 01-01-2009
 01-01-2009
@@ -259,6 +267,7 @@ Modificaziun
 emprima versiun
 midada
 midada
+midada
 aboliziun
 aboliziun
 aboliziun
@@ -269,6 +278,7 @@ aboliziun
 aboliziun
 
 Publicaziun en la CUL
+2016-001
 -
 
 5
