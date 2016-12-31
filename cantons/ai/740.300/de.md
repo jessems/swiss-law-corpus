@@ -1,103 +1,82 @@
 ---
 jurisdiction: "AI"
 number: "740.300"
-title: "Gesetz über Beiträge an öffentliche Verkehrsunternehmen"
+title: "Gesetz über den öffentlichen Verkehr"
 lang: "de"
-version: "2015-04-26"
-source: "https://www.lexfind.ch/tolv/2625/de"
+version: "2017-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/740.300/versions/1303/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/861"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
-1
-
 740.300
 
-Gesetz
-über Beiträge an öffentliche
-Verkehrsunternehmen
-vom 24. April 19771
+Gesetz über den öffentlichen Verkehr
 
-Die Landsgemeinde des Kantons Appenzell I.Rh.,
-gestützt auf Art. 49 ff. des Eisenbahngesetzes vom 20. September 1957 (EBG) und
-Art. 30 Abs. 5 des Bundesgesetzes über die Personenbeförderung und die Zulassung als Strassentransportunternehmen vom 7. März 2009 (Personenbeförderungsgesetz, PBG) sowie auf Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat
-1872,2
+(GöV)
+
+vom 24.04.2016 (Stand 01.01.2017)
+
+Die Landsgemeinde des Kantons Appenzell I. Rh.,
+
+gestützt auf Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,
+
 beschliesst:
-Art. 13
-Der Kanton unterstützt konzessionierte Verkehrsunternehmen im Rahmen der Bundesgesetzgebung und der nachstehenden Bestimmungen.
 
-Grundsatz
+###### Art. 1 Grundsatz
 
-Art. 24
-Kantonsbeiträge werden gewährt:
-a) an Verkehrsunternehmen, welche die Voraussetzungen für die Gewährung
-eines Bundesbeitrages gemäss EBG erfüllen;
-b) an andere konzessionierte Verkehrsunternehmen, die für den allgemeinen Verkehr des Kantons oder einer Region von erheblicher Bedeutung sind.
+<sup>1</sup> Kanton und Bezirke sorgen nachfrageorientiert für einen attraktiven öffentlichen Verkehr im Kanton.
 
-Beitragsberechtigte Unternehmen
+###### Art. 2 Beitragsleistungen
 
-Art. 35
-Sind gleichzeitig andere Kantone am Betrieb einer konzessionierten Verkehrsunternehmung beteiligt oder interessiert, setzt die Leistung eines Kantonsbeitrages angemessene Beiträge der anderen Kantone voraus.
+<sup>1</sup> Kanton und Bezirke leisten Beiträge an konzessionierte Verkehrsunternehmen, welche die Voraussetzungen für die Gewährung eines Bundesbeitrags erfüllen (Regionalverkehr), sowie an übergeordnete Verkehrssysteme, wie zum Beispiel Tarifverbünde. Die Unterstützung von Verkehrsunternehmen, welche diese Voraussetzungen nicht erfüllen (Ortsverkehr), ist Sache der Bezirke.
 
-1 Mit Revisionen vom 25. April 2004 und 26. April 2015.
-2 Titel und Ingress abgeändert durch LdsgB vom 25. April 2004. Ingress abgeändert durch LdsgB vom
-26. April 2015.
-3 Abgeändert durch LdsgB vom 25. April 2004.
-4 Abgeändert durch LdsgB vom 25. April 2004.
-5 Abgeändert durch LdsgB vom 25. April 2004.
+<sup>2</sup> Beiträge können auch an Bahnhofinfrastrukturen und Haltestellen von regionalen Buslinien geleistet werden, sofern sich diese im Kanton befinden und die Finanzierung nicht Sache der Verkehrsunternehmen ist oder sie aufgrund anderer Gesetze finanziert werden.
 
-Beteiligung anderer Kantone
+###### Art. 3 Beteiligung anderer Kantone
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+<sup>1</sup> Sind gleichzeitig andere Kantone am Betrieb eines konzessionierten Verkehrsunternehmens beteiligt oder interessiert, setzt die Leistung eines Beitrags angemessene Beiträge der anderen Kantone voraus.
 
-740.300
+###### Art. 4 Zuständigkeit
 
-2
+<sup>1</sup> Das Volkswirtschaftsdepartement ist im Bereich des Regionalverkehrs nach Anhörung der Bezirke für den Abschluss von Angebotsvereinbarungen zuständig und entscheidet über Beiträge gemäss Art. 2.
 
-Art. 4
-Form der Beiträge
+###### Art. 5 Kostenaufteilung
 
-Die Beiträge können gegen Übernahme von Aktien, als Darlehen oder als Subventionen geleistet werden.
-Art. 51
+<sup>1</sup> Im Rahmen ihrer Leistungspflicht tragen der Kanton zwei Drittel und die Bezirke einen Drittel der Beiträge.
 
-Zuständigkeit
+<sup>2</sup> Der Beitrag des Bezirks Oberegg richtet sich nach den auf diesen Bezirk entfallenden Kosten.
 
-1
+<sup>3</sup> Die Anteile der übrigen Bezirke richten sich nach den entsprechenden Ausgaben im inneren Landesteil und bemessen sich nach dem Verhältnis der Einwohnerzahlen.
 
-Der Grosse Rat entscheidet, ob, in welcher Höhe und unter welchen Bedingungen
-ein Kantonsbeitrag ausgerichtet wird.
-2
+<sup>4</sup> Die Standeskommission setzt die Anteile der einzelnen Bezirke alle fünf Jahre neu fest. Die Bezirke werden vorgängig angehört.
 
-Die Standeskommission entscheidet über Kantonsbeiträge im Sinne von Art. 49 ff.
-EBG im Rahmen des Budgets.
-Art. 62
-Beteiligung der
-Bezirke
+<sup>5</sup> Für die ersten fünf Jahre nach Inkrafttreten dieses Gesetzes gilt folgender Verteilschlüssel:
 
-1
+- a) Bezirk Appenzell:
+- b) Bezirk Schwende:
+- c) Bezirk Rüte:
+- d) Bezirk Schlatt-Haslen:
+- e) Bezirk Gonten:
 
-An die Kantonsbeiträge im Sinne dieses Gesetzes haben die am betreffenden Verkehrsunternehmen direkt interessierten Bezirke die Hälfte zu leisten.
-2
+###### Art. 6 Aufhebung bisherigen Rechts
 
-Die Anteile der einzelnen Bezirke werden nach dem Interesse und der Bedeutung
-des Verkehrsunternehmens für die Bezirke festgesetzt.
-3
+<sup>1</sup> Das Gesetz über Beiträge an öffentliche Verkehrsunternehmen vom 24. April 1977 wird aufgehoben.
 
-Die Anteile werden nach Anhören der Bezirke durch die Standeskommission festgesetzt. Gegen diesen Beschluss steht den Bezirken der Weiterzug an den Grossen Rat offen.
-Art. 73
-Art. 84
-Vollzugsbestimmungen
+###### Art. 7 Inkrafttreten
 
-Der Grosse Rat erlässt die zu diesem Gesetz notwendigen Ausführungsbestimmungen.
-Art. 95
+<sup>1</sup> Dieses Gesetz tritt auf den 1. Januar 2017 in Kraft.
 
-Inkrafttreten
+cGS -
 
-Dieses Gesetz tritt nach Annahme durch die Landsgemeinde in Kraft.
+# Änderungstabelle – Nach Beschluss
 
-1 Abgeändert durch LdsgB vom 25. April 2004. Abgeändert (Abs. 1) durch LdsgB vom 26. April 2015.
-2 Abgeändert (Abs. 1 und 3) durch LdsgB vom 25 April 2004.
-3 Aufgehoben durch LdsgB vom 25. April 2004.
-4 Abgeändert durch LdsgB vom 25. April 2004.
-5 Abgeändert durch LdsgB vom 25. April 2004.
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 24.04.2016 | 01.01.2017 | Erlass | Erstfassung | - |
+
+# Änderungstabelle – Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 24.04.2016 | 01.01.2017 | Erstfassung | - |
