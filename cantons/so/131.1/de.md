@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "131.1"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/131.1/versions/4475/show_as_json"
+version: "2017-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/131.1/versions/4561/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15770"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gemeindegesetz
 
 (GG)
 
-Vom 16.02.1992 (Stand 01.01.2016)
+Vom 16.02.1992 (Stand 01.01.2017)
 
 Der Kantonsrat von Solothurn
 
@@ -208,6 +208,10 @@ beschliesst:
 <sup>2</sup> Die Stimmberechtigten können die entsprechenden Unterlagen und Protokolle einsehen.
 
 <sup>3</sup> Aus wichtigen Gründen kann das jeweilige Organ beschliessen, die Öffentlichkeit auszuschliessen.
+
+###### § 31<sup>bis</sup>\* VI. Regelungsdichte und administrative Belastung
+
+<sup>1</sup> Die Organe der Gemeinde sorgen, soweit möglich, für eine geringe Regelungsdichte der Erlasse und eine geringe administrative Belastung von Privatpersonen und Organisationen.
 
 ### 3.1.2. Wahlen und Abstimmungen
 
@@ -2029,6 +2033,7 @@ GS 92, 325
 | 05.11.2014 | 01.01.2016 | Titel 12.5. | eingefügt | GS 2014, 61 |
 | 05.11.2014 | 01.01.2016 | § 219 | Sachüberschrift geändert | GS 2014, 61 |
 | 30.11.2014 | 01.01.2016 | § 190<sup>bis</sup> Abs. 3 | geändert | GS 2014, 67 |
+| 11.05.2016 | 01.01.2017 | § 31<sup>bis</sup> | eingefügt | GS 2016, 17 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -2050,6 +2055,7 @@ GS 92, 325
 | § 19 Abs. 1, a) | 05.11.2014 | 01.01.2016 | geändert | GS 2014, 61 |
 | § 19 Abs. 1, b) | 05.11.2014 | 01.01.2016 | geändert | GS 2014, 61 |
 | § 23 Abs. 1, b) | 26.01.2005 | 01.06.2005 | geändert | - |
+| § 31<sup>bis</sup> | 11.05.2016 | 01.01.2017 | eingefügt | GS 2016, 17 |
 | § 32 Abs. 3 | 26.01.2005 | 01.06.2005 | eingefügt | - |
 | § 35 | 26.01.2005 | 01.06.2005 | totalrevidiert | - |
 | § 52 | 26.01.2005 | 01.06.2005 | aufgehoben | - |
