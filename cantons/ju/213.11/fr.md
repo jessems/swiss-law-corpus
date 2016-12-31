@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "213.11"
 title: "Ordonnance concernant la protection de l'enfant et de l'adulte"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/51058/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/51059/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9665"
 format: "pdf"
 ---
@@ -39,8 +39,8 @@ participation des
 membres non
 permanents
 
-Art. 3 1 L'Autorité de protection de l'enfant et de l'adulte (dénommée ciaprès : "l'Autorité de protection") siège en principe dans une composition
-comprenant ses membres permanents.
+Art. 3 1 L'autorité de protection de l'enfant et de l'adulte (dénommée ciaprès : "l'autorité de protection") siège en principe dans une composition
+comprenant trois de ses membres permanents.25)
 2 En
 
 cas d'empêchement d'un membre permanent ou lorsque l'affaire à
@@ -55,10 +55,22 @@ avis ponctuels.
 
 213.11
 
+Membres
+permanents
+
+Art. 3a26)
+suivants :
+
+L'autorité de protection comprend les membres permanents
+
+a) un juriste, président de l'autorité;
+b) un assistant social;
+c) un psychologue;
+d) une personne du domaine pédagogique.
 Membres non
 permanents
 
-Art. 4 L'Autorité de protection comprend les membres non permanents
+Art. 4 L'autorité de protection comprend les membres non permanents
 suivants :
 a) un médecin généraliste ou un pédiatre;
 b) un psychiatre;
@@ -77,7 +89,7 @@ SECTION 3 : Tuteurs et curateurs
 
 Désignation
 
-Art. 6 1 L'Autorité de protection désigne les tuteurs et les curateurs
+Art. 6 1 L'autorité de protection désigne les tuteurs et les curateurs
 conformément à la législation fédérale.
 2 Pour les mesures ne nécessitant pas de compétences professionnelles,
 
@@ -85,17 +97,22 @@ elle désigne, dans la mesure du possible, des particuliers.
 Formation
 
 Art. 7
-L'Autorité de protection et les Services sociaux régionaux
+L'autorité de protection et les Services sociaux régionaux
 collaborent en vue de la formation des tuteurs et des curateurs.
 
 Rémunération
 
-Art. 8 1 L'Autorité de protection arrête la rémunération et les frais dus au
+Art. 8 1 L'autorité de protection arrête la rémunération et les frais dus au
 tuteur ou au curateur conformément à la législation fédérale.
 2 Lorsque
 
 les montants dus au tuteur ou au curateur ne peuvent être
 prélevés sur les biens de la personne protégée, ils sont versés par l'Etat.
+
+2
+
+213.11
+
 3 Les montants versés par l'Etat aux tuteurs et curateurs sont portés à la
 
 répartition des dépenses de l'action sociale.
@@ -105,22 +122,18 @@ curateur
 
 Art. 9 1 Lorsque le tuteur ou le curateur néglige son obligation de rendre
 un rapport et des comptes périodiques ou tarde à remettre ces documents,
-l'Autorité de protection peut, après sommation, faire procéder à
+l'autorité de protection peut, après sommation, faire procéder à
 l'établissement des documents concernés par un tiers, aux frais du tuteur
 ou du curateur négligent.
-
-2
-
-213.11
-2 L'Autorité de protection peut, dans les mêmes circonstances, réduire ou
+2 L'autorité de protection peut, dans les mêmes circonstances, réduire ou
 
 supprimer la rémunération due au tuteur ou au curateur.
 SECTION 4 : Conservation des dossiers et des archives
 Conservation
 des dossiers
 
-Art. 10 1 L'Autorité de protection est responsable de la conservation des
-dossiers qui lui ont été transférés par les autorités tutélaires et l'Autorité
+Art. 10 1 L'autorité de protection est responsable de la conservation des
+dossiers qui lui ont été transférés par les autorités tutélaires et l'autorité
 tutélaire de surveillance.
 2 Elle
 
@@ -130,8 +143,8 @@ Archivage
 a) à l'Autorité de
 protection
 
-Art. 11 L'Autorité de protection est responsable de l'archivage des
-dossiers qui lui ont été transférés par les autorités tutélaires et l'Autorité
+Art. 11 L'autorité de protection est responsable de l'archivage des
+dossiers qui lui ont été transférés par les autorités tutélaires et l'autorité
 tutélaire de surveillance.
 
 b) dans les
@@ -139,28 +152,28 @@ communes
 
 Art. 12 1 Les communes conservent dans leurs archives, conformément à
 la législation en la matière :
-a) les dossiers liquidés qui n'ont pas été transférés à l'Autorité de
+a) les dossiers liquidés qui n'ont pas été transférés à l'autorité de
 protection;
-b) toutes les pièces justificatives des dossiers transférés à l'Autorité de
+b) toutes les pièces justificatives des dossiers transférés à l'autorité de
 protection dont cette dernière n'a pas exigé la transmission.
-2
+2 Les communes tiennent à disposition de l'autorité de protection les pièces
 
-Les communes tiennent à disposition de l'Autorité de protection les
-pièces archivées dont elle pourrait avoir besoin.
-SECTION 5 : Procédure
-Procédure
-administrative
-
-Art. 13 Le Code de procédure administrative3) s'applique à la procédure
-devant l'Autorité de protection, ainsi que devant le juge administratif du
-Tribunal de première instance et devant la Cour administrative du Tribunal
-cantonal.
+archivées dont elle pourrait avoir besoin.
 
 3
 
 213.11
 
+SECTION 5 : Procédure
+Procédure
+administrative
+
+Art. 13 Le Code de procédure administrative3) s'applique à la procédure
+devant l'autorité de protection, ainsi que devant le juge administratif du
+Tribunal de première instance et devant la Cour administrative du Tribunal
+cantonal.
 SECTION 6 : Dispositions transitoires
+
 Transmission
 des dossiers des
 autorités
@@ -168,14 +181,14 @@ tutélaires à
 l'autorité de
 protection
 
-Art. 14 La transmission des dossiers des autorités tutélaires à l'Autorité de
+Art. 14 La transmission des dossiers des autorités tutélaires à l'autorité de
 protection est réglée par des directives de cette autorité approuvées par le
 Département de la Justice.
 
 Approbation des
 comptes
 
-Art. 15 L'Autorité de protection procède rapidement à un examen
+Art. 15 L'autorité de protection procède rapidement à un examen
 particulier des comptes et des rapports, conformément à l'article 415 du
 Code civil4), pour les dossiers qui lui ont été transférés sans avoir fait
 l'objet d'une approbation par l'autorité tutélaire ou d'un apurement de
@@ -188,7 +201,7 @@ conseil légal
 
 Art. 16 Les demandes d'interdiction et de mise sous conseil légal
 pendantes devant le Tribunal de première instance le 1 er janvier 2013 sont
-transmises d'office à l'Autorité de protection en vue de l'institution d'une
+transmises d'office à l'autorité de protection en vue de l'institution d'une
 mesure adéquate.
 
 Demandes
@@ -200,8 +213,8 @@ surveillance
 Art. 17 Les demandes de retrait d'autorité parentale, les demandes de
 stérilisation et de consentement aux actes mentionnés aux articles 404,
 alinéa 3, et 422 du Code civil suisse4), dans sa teneur au 31 décembre
-2012, pendantes devant l'Autorité tutélaire de surveillance au 1er janvier
-2013 sont transmises d'office à l'Autorité de protection.
+2012, pendantes devant l'autorité tutélaire de surveillance au 1er janvier
+2013 sont transmises d'office à l'autorité de protection.
 
 Recours et
 oppositions
@@ -209,20 +222,19 @@ pendants
 
 Art. 18 1 Les recours et les oppositions aux nominations de tuteurs et
 curateurs pendants devant les autorités tutélaires au 1 er janvier 2013 sont
-transmis d'office à l'Autorité de protection.
-2 Les oppositions pendantes devant l'Autorité tutélaire de surveillance au
+transmis d'office à l'autorité de protection.
+2 Les oppositions pendantes devant l'autorité tutélaire de surveillance au
 
-1er janvier 2013 sont transmises d'office à l'Autorité de protection.
-3
-
-Les recours pendants devant l'Autorité tutélaire de surveillance au
-1er janvier 2013 sont transmis d'office à la Cour administrative du Tribunal
-cantonal.
+1er janvier 2013 sont transmises d'office à l'autorité de protection.
 
 4
 
 213.11
+3
 
+Les recours pendants devant l'autorité tutélaire de surveillance au
+1er janvier 2013 sont transmis d'office à la Cour administrative du Tribunal
+cantonal.
 4 Les recours pendants au 1 er janvier 2013 devant la Cour administrative
 
 du Tribunal cantonal en matière de privation de liberté à des fins
@@ -535,5 +547,12 @@ RSJU 186.1
 22) Texte inséré dans ladite ordonnance
 23) Texte inséré dans ledit contrat-type
 24) Texte inséré dans ledit arrêté
+25) Nouvelle teneur selon le ch. I de l'ordonnance du 6 décembre 2016, en vigueur depuis
+
+le 1er janvier 2017
+par le ch. I de l'ordonnance du 6 décembre 2016, en vigueur depuis le
+1er janvier 2017
+
+26) Introduit
 
 10
