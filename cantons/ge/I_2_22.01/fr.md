@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 22.01"
 title: "Règlement d'exécution de la loi sur la restauration, le débit de boissons, l'hébergement et le divertissement"
 lang: "fr"
-version: "2016-10-26"
-source: "https://www.lexfind.ch/tolv/180361/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/180362/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31995"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ requises.
 6 L’article 62 du présent règlement régit les voies de droit.
 Art. 3 Autorité compétente
 1 Le département de la sécurité et de l'économie (ci-après : département) est chargé de l'application de la loi et du présent règlement.
-2 Il délègue cette compétence au service du commerce (ci-après : service).
+2 Il délègue cette compétence au service de police du commerce et de lutte contre le travail au noir (2) (ci-après : service).
 3 Les compétences attribuées aux autorités de police et autres autorités mentionnées dans la loi et/ou dans le présent règlement sont réservées.
 Art. 4 Autorités de décision en matière d’autorisation (art. 4 de la loi)
 Entreprises vouées à la restauration, au débit de boissons et à l’hébergement
@@ -75,7 +75,7 @@ soumises au champ d’application de la loi;
 c) rapporter aux autorités visées aux articles 3 et 4 du présent règlement ses observations et constats.
 2 La commission est présidée par la direction générale de l'office cantonal de l'inspection et des relations du travail. Elle est en outre composée de 8 membres et 8 suppléants, répartis
 de la manière suivante :
-a) 1 représentant du service du commerce et son suppléant;
+a) 1 représentant du service (2) et son suppléant;
 b) 1 représentant du service de l'inspection du travail et son suppléant;
 c) 1 représentant de la Société des cafetiers, restaurateurs et hôteliers de Genève (SCRHG) et son suppléant;
 d) 1 représentant du Groupement professionnel des restaurateurs et hôteliers (GPRH) et son suppléant;
@@ -103,8 +103,8 @@ Renseignements délivrés aux tiers
 a) existence d’une autorisation en cours de validité;
 b) nom du propriétaire et de l'exploitant titulaire de l'autorisation;
 c) catégorie attribuée à l’établissement;
-d) nom de l'entreprise et de l'enseigne.
 
+d) nom de l'entreprise et de l'enseigne.
 4 Les renseignements délivrés aux tiers sont soumis aux dispositions de la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5
 octobre 2001, relatives aux informations.
 5 Ils sont fournis sur la base des données enregistrées auprès du service; ils n’impliquent aucune responsabilité de l’Etat, notamment dans le cas où ils ne seraient pas conformes à la
@@ -184,6 +184,7 @@ l'hébergement
 Section 1 Requêtes en autorisation
 Art. 18 Types de requêtes
 1 Doivent faire l’objet d’une requête en autorisation :
+
 Autorisation principale (art. 8 de la loi)
 
 a) l’exploitation de toute entreprise visée à l’article 5 de la loi. L’autorisation d’exploiter doit être requise lors de chaque création, changement de catégorie ou de lieu,
@@ -288,8 +289,8 @@ présent règlement et d’experts permanents.
 4 Le régime de la commission d'examens est fixé par la loi sur les commissions officielles, du 18 septembre 2009, et son règlement d'application, du 10 mars 2010. Pour le surplus, la
 commission d'examens s'organise librement; les membres sont rémunérés.(1)
 Art. 22 Plan d’étude et cours
-1 Le plan d'étude élaboré par la commission d’examens renseigne le candidat quant aux connaissances exigées pour l’obtention du diplôme, respectivement du diplôme partiel. Il est
 
+1 Le plan d'étude élaboré par la commission d’examens renseigne le candidat quant aux connaissances exigées pour l’obtention du diplôme, respectivement du diplôme partiel. Il est
 publié sur le site Internet du service.
 2 Le site Internet du service renseigne également le candidat sur les groupements professionnels et entités auxquels le service a confié l’organisation des cours permettant d’atteindre
 les objectifs fixés dans le plan d’étude (art. 18 de la loi). Ces cours sont facultatifs. L’article 70, alinéa 10, de la loi est réservé.
@@ -381,8 +382,8 @@ Toute fraude ou tentative de fraude entraîne, pour le candidat, l’une des san
 a) diminution de la note de l’épreuve, respectivement des épreuves concernées;
 b) attribution de la note zéro à l’épreuve, respectivement aux épreuves concernées;
 c) échec à la session d’examens.
-Art. 29 Contestation des décisions relatives aux examens
 
+Art. 29 Contestation des décisions relatives aux examens
 1 Les décisions du service fondées sur les articles 23, alinéa 6 (dépassement du délai cadre), et 25, alinéa 13 (dispense d’examens), ainsi que les décisions de la commission
 d’examens visées à l’article 26, alinéa 4 (procès-verbaux relatifs aux notes, sanctions pour fraude ou absence du candidat), peuvent être contestées.
 2 L’article 62 régit les voies de droit.
@@ -478,8 +479,8 @@ Dérogation ponctuelle (art. 7, al. 3, de la loi)
 annuelle.
 16 Le service peut refuser d'accorder une dérogation aux établissements ne respectant pas les prescriptions visées aux articles 24 et 25 de la loi. (1)
 17 Pour le surplus, le service suit la procédure ordinaire visée à l'article 31 du présent règlement.
-Art. 34 Autorisation accessoire d'exploiter à titre précaire (art. 12 de la loi)
 
+Art. 34 Autorisation accessoire d'exploiter à titre précaire (art. 12 de la loi)
 Forme de la requête et règles générales
 
 1 La demande d’autorisation d’exploiter à titre précaire doit être faite au moyen de la formule officielle établie par le service. Celle-ci doit être complète et comporter toutes les pièces
@@ -582,10 +583,9 @@ notamment :
 a) imposer l'installation d'un fumoir, en cas de troubles à la tranquillité publique causés par les clients fumeurs de l'établissement ou en cas de non-respect des législations
 fédérales et cantonales en matière d'interdiction de fumer (art. 11, lettre c, de la loi);
 b) exiger la mise en place d’un service d’ordre adéquat, en cas de troubles à l’ordre public ou de nuisances réitérés (art. 24, al. 4, de la loi) ou de non-respect des restrictions
-d’accès fondées sur l’âge (art. 26 de la loi);
-c) imposer des limitations quant aux horaires d’exploitation de l’établissement en concertation avec le service de l'air, du bruit et des rayonnements non ionisants, en cas de non-
 
-respect des normes de protection de l’environnement (art. 63, al. 2, lettre b, de la loi).
+d’accès fondées sur l’âge (art. 26 de la loi);
+c) imposer des limitations quant aux horaires d’exploitation de l’établissement en concertation avec le service de l'air, du bruit et des rayonnements non ionisants, en cas de nonrespect des normes de protection de l’environnement (art. 63, al. 2, lettre b, de la loi).
 Art. 37 Caducité de l’autorisation d’exploiter (art. 13 de la loi)
 Renonciation expresse à l’autorisation d’exploiter (art. 13, al. 1, lettre a, première hypothèse, de la loi)
 
@@ -690,8 +690,8 @@ boisson alcoolique la moins chère et attirer l’attention du consommateur sur 
 Boissons alcooliques (art. 31 de la loi)
 
 3 Il est interdit de servir de l’alcool à des personnes en état d’ébriété et de procéder aux offres visées à l’article 31, alinéa 5, de la loi.
-4 La consommation de boissons alcooliques peut uniquement avoir lieu dans les locaux de l’établissement ou, le cas échéant, à l’intérieur du périmètre de la terrasse.
 
+4 La consommation de boissons alcooliques peut uniquement avoir lieu dans les locaux de l’établissement ou, le cas échéant, à l’intérieur du périmètre de la terrasse.
 Accès de l’établissement aux personnes avec handicap (art. 35, lettre d, de la loi)
 
 5 Les établissements doivent être aisément accessibles à tous les usagers, y compris aux personnes à la mobilité réduite à moins que cela n’occasionne des travaux et des coûts
@@ -788,8 +788,8 @@ Définition
 
 1 Sont notamment considérés comme établissements de divertissement public soumis à la loi :
 a) les salons de jeux, tels que casinos, salons de billards, cybercafés, bowlings, laser-game;
-b) les lieux de récréation pour familles en espace clos, tels que salles de jeux pour petits, mini-kartings, aqua-parcs. (1)
 
+b) les lieux de récréation pour familles en espace clos, tels que salles de jeux pour petits, mini-kartings, aqua-parcs. (1)
 2 Sont également assimilés à des établissements de divertissement public, les fêtes foraines (art. 3, lettre c, de la loi) et autres lieux de récréation en plein air qui font l’objet d’une
 installation fixe et permanente dans un espace dédié, tels que les parcs d’événements ou d’attraction. L’installation peut prévoir de grandes et de petites attractions, des manèges, des
 stands de foire, des étals de foire et de marché.
@@ -886,8 +886,8 @@ Mesures contre le bruit (art. 1, al. 4, de la loi)
 9 Pour les événements à forte incidence sonore, un concept de prévention garantissant le respect des normes environnementales est exigé lorsque les conditions alternatives
 suivantes sont réalisées :
 a) l’animation musicale prévue a lieu en milieu urbain, en plein air et l’horaire de clôture de l’événement est fixé au-delà de 24 h 00;
-b) l’animation musicale prévue a lieu en milieu urbain, en plein air et est programmée sur une durée de plus de 2 jours.
 
+b) l’animation musicale prévue a lieu en milieu urbain, en plein air et est programmée sur une durée de plus de 2 jours.
 10 Pour que l’autorisation d’exploiter puisse être délivrée par le service, l’organisateur doit produire dans le délai prévu à l’article 53, alinéa 2, du présent règlement un concept de
 prévention, préalablement validé par le service de l’air, du bruit et des rayonnements non ionisants. Le concept de prévention est une condition d’octroi de l’autorisation sollicitée.(1)
 11 Pour le surplus, les alinéas 3 à 7 du présent article sont applicables par analogie.
@@ -1051,9 +1051,9 @@ d’exploitation.
 
 Titre V Mesures et sanctions administratives
 Art. 60 Procédure
+
 En cas de constat d’infraction, le service prononce les mesures et sanctions administratives visées aux articles 61 et suivants de la loi après avoir entendu l’administré. L’article 43 de la
 loi sur la procédure administrative, du 12 septembre 1985, est réservé.
-
 Art. 61 Obligation de suivre une formation complémentaire
 1 La mesure prévue à l’article 63, alinéa 1, lettre a, de la loi est une sanction éducative, elle vise à éviter une éventuelle réitération de l’infraction.
 2 Le service détermine la formation complémentaire qui doit être suivie par l’exploitant, en lien avec le domaine dans lequel l’infraction a été commise, parmi les sujets des épreuves
@@ -1128,7 +1128,12 @@ Entrée en vigueur
 
 26.10.2016
 
+01.01.2017
+
+01.01.2017
+
 Modifications :
 1. n. : (d. : 49/4-8 >> 49/5-9) 49/4;
 n.t. : 4/4, 5/2, 5/3, 21/4, 33/16, 35/21, 49/1, 50/5, 56/2, 56/10;
 a. : 50/3 (d. : 50/4 >> 50/3), 50/5-6 ( d. : 50/7-9 >> 50/4-6), 53/2 ( d. : 53/3-6 >> 53/2-5)
+2. n.t. : rectification selon 7C/1, B 2 05 (3/2, 5/2a)
