@@ -3,440 +3,467 @@ jurisdiction: "AI"
 number: "172.310"
 title: "Personalverordnung"
 lang: "de"
-version: "2014-12-01"
-source: "https://www.lexfind.ch/tolv/2465/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/2473/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/824"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
-1
+Kanton Appenzell Innerrhoden
 
 172.310
 
-Personalverordnung (PeV)
-vom 30. November 19981
-
+Personalverordnung *
+(PeV)
+vom 30. November 1998 (Stand 1. Januar 2017)
 Der Grosse Rat des Kantons Appenzell I.Rh.,
-gestützt auf Art. 29 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,2
+gestützt auf Art. 29 Abs. 1 der Kantonsverfassung vom 24. Wintermonat
+1872, *
 beschliesst:
 
 I. Allgemeine Bestimmungen
-
-Art. 1
-1
-
-Diese Verordnung regelt die Rechte und Pflichten der Mitarbeiterinnen und Mitarbeiter des Kantons, sofern die Gesetzgebung keine anderen Bestimmungen enthält.
+Art. 1 *
 
 Geltungsbereich
 
-2
-
-Sie ist sinngemäss anwendbar auf die Mitarbeiterinnen und Mitarbeiter der Bezirke,
-der Schulgemeinden und anderer Gemeinden oder kommunaler Gemeinwesen,
-sofern diese keine entsprechende Regelung getroffen haben.
-3
-
-Diese Verordnung ist nicht anwendbar auf die Behördenmitglieder.
-Art. 23
-
+Diese Verordnung regelt die Rechte und Pflichten der Mitarbeitenden des
+Kantons, sofern die Gesetzgebung keine anderen Bestimmungen enthält.
 1
 
-Soweit diese Verordnung nicht andere Regelungen enthält, gelten die Bestimmungen des Schweizerischen Obligationenrechtes (Art. 319 ff.).
+Diese Verordnung sowie die darauf beruhenden Ausführungserlasse gelten
+sinngemäss auch für die Bezirke, die Feuerschaugemeinde, die Kirchgemeinden und die Schulgemeinden, sofern diese für sich keine abweichende
+Regelung haben oder für sie nicht anderweitige kantonale Regelungen bestehen.
 2
 
-Anwendbares
-Recht
+Art. 2
+
+Anwendbares Recht
+
+Soweit diese Verordnung und darauf beruhende Ausführungserlasse nichts
+anderes regeln, gelten die Bestimmungen des Schweizerischen Obligationenrechts. *
+1
+
+2
 
 Die Anstellungsverhältnisse sind öffentlich-rechtlicher Natur.
 
 3
 
-Mitarbeiterinnen und Mitarbeiter, die keine hoheitlichen Funktionen ausüben, können verlangen, dass das Anstellungsverhältnis privatrechtlicher Natur ist.
+…*
+
 4
 
-Bei kurzfristig oder unregelmässig im Stundenlohn angestellten Mitarbeiterinnen
-und Mitarbeitern ist das Anstellungsverhältnis privatrechtlicher Natur.
-Art. 3
+…*
+
 1
-
-Aufgaben, Kompetenzen und Verantwortung im Personalbereich liegen bei der
-Standeskommission.
-1 Mit Revisionen vom 23. Juni 2003, 27. Juni 2005, 20. November 2006, 24. Juni 2013 und 1. Dezember 2014.
-2 Titel abgeändert durch GrRB vom 23. Juni 2003. Ingress abgeändert durch GrRB vom 1. Dezember
-2014.
-3 Abgeändert (Abs. 3) durch GrRB vom 23. Juni 2003.
-
-Zuständigkeit
-
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
+* vgl. Änderungstabelle am Schluss des Erlasses
 
 172.310
+Art. 3
 
+Kanton Appenzell Innerrhoden
+Zuständigkeit
+
+Soweit diese Verordnung und darauf beruhende Ausführungserlasse nichts
+anderes regeln, liegen die Aufgaben, Kompetenzen und Verantwortung im
+Personalbereich bei der Standeskommission. *
+1
+
+Die Standeskommission kann diese Aufgaben und Kompetenzen einzelnen
+Departementen, Kommissionen oder anderen Verwaltungseinheiten übertragen.
 2
 
-2
-
-Die Standeskommission kann diese Aufgaben und Kompetenzen einzelnen Departementen, Kommissionen oder anderen Verwaltungseinheiten übertragen.
 3
 
-Sie erlässt ergänzende Bestimmungen und kann im Einzelfall von dieser Verordnung abweichende Vereinbarungen treffen.
-Art. 4
-Fachstelle
-Personalwesen
+…*
 
-Die Standeskommission bestimmt eine für das Personalwesen verantwortliche Person. Sie untersteht dem Vorsteher des Finanzdepartementes.
+Art. 4 *
 
-Stellenbeschreibung und Funktionsbewertung
+Personalamt
 
+Das Personalamt ist gegenüber der Standeskommission, den Departementen und den Mitarbeitenden die Dienstleistungsstelle in sämtlichen Personalangelegenheiten.
 1
 
 Art. 5
-Für alle Funktionen werden Stellenbeschreibungen erstellt, welche die Aufgaben,
-Verantwortung und Kompetenzen enthalten.
+
+Stellenbeschreibung und Funktionsbewertung
+
+Für alle Funktionen werden Stellenbeschreibungen erstellt, welche die Aufgaben, Verantwortung und Kompetenzen enthalten.
+1
+
+Die Funktionen werden bewertet. Die Funktionsbewertung bildet den Rahmen für die lohnmässige Einstufung.
 2
 
-Die Funktionen werden bewertet. Die Funktionsbewertung bildet den Rahmen für
-die lohnmässige Einstufung.
-Art. 6
+Art. 6 *
 
 Mitarbeitergespräch
 
+Mit den Mitarbeitenden sind mindestens einmal im Jahr Mitarbeitergespräche durchzuführen.
 1
 
-Mit den Mitarbeiterinnen und Mitarbeitern sind mindestens einmal im Jahr Mitarbeitergespräche durchzuführen.
+Das Mitarbeitergespräch dient der Motivation und Förderung sowie der
+Leistungsbeurteilung der Mitarbeitenden und gibt ihnen Gelegenheit, ihre
+Anliegen vorzubringen.
 2
 
-Das Mitarbeitergespräch dient der Motivation und Förderung sowie der Leistungsbeurteilung der Mitarbeiterinnen und Mitarbeiter und gibt ihnen Gelegenheit, ihre
-Anliegen vorzubringen.
-Art. 7
+Art. 7 *
+1
+
 Aus- und Weiterbildung
 
-1
+Die Mitarbeitenden haben das Recht und die Pflicht, sich fortzubilden.
 
-Die Mitarbeiterinnen und Mitarbeiter haben das Recht und die Pflicht, sich fortzubilden.
+Der Arbeitgeber fördert die Aus- und Weiterbildung der Mitarbeitenden.
+Einzelne Massnahmen können als obligatorisch erklärt werden.
 2
 
-Der Arbeitgeber fördert die Aus- und Weiterbildung seiner Mitarbeiterinnen und
-Mitarbeiter. Einzelne Massnahmen können als obligatorisch erklärt werden.
+2
+
+Kanton Appenzell Innerrhoden
+Art. 7a *
+
+172.310
+
+Datenweitergabe
+
+Die zuständige Stelle darf Personendaten an Dritte nur weitergeben, wenn
+dafür eine rechtliche Grundlage besteht oder die betroffene Person der Datenweitergabe schriftlich zugestimmt hat.
+1
+
+Art. 7b *
+
+Vertrauensärztliche Untersuchung
+
+Die Mitarbeitenden können in begründeten Fällen verpflichtet werden, sich
+einer vertrauensärztlichen Untersuchung zu unterziehen.
+1
+
 II. Die Anstellung
-Art. 8
-Öffentliche
+Art. 8 *
+
 Ausschreibung
 
-Zu besetzende Stellen sind öffentlich auszuschreiben. In begründeten Ausnahmefällen, insbesondere bei internen Umbesetzungen oder wenn es Diskretionsgründe
-erfordern, kann die Standeskommission davon absehen.
-
-Wohnsitznahme
-
+Zu besetzende Stellen sind öffentlich auszuschreiben. In begründeten Ausnahmefällen, insbesondere bei internen Umbesetzungen, kann die Standeskommission davon absehen.
 1
 
 Art. 9
-Die Standeskommission kann, wenn die Tätigkeit es erfordert, die Mitarbeiterinnen
-und Mitarbeiter zur Wohnsitznahme im Kanton verpflichten.
+
+Wohnsitznahme
+
+Die Standeskommission kann, wenn die Tätigkeit es erfordert, die Mitarbeitenden zur Wohnsitznahme im Kanton verpflichten. *
+1
+
 2
 
 Sie kann die Wohnsitzpflicht vertraglich vereinbaren.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
-3
+Art. 9a *
 
-172.310
+Gesundheitsprüfung
+
+Die Standeskommission kann, wenn es die Tätigkeit erfordert, vor der Anstellung eine Gesundheitsprüfung durch einen Vertrauensarzt verlangen.
+1
 
 Art. 10
+1
+
 Die Anstellung erfolgt mit einem schriftlichen Vertrag.
+
+Art. 11
+1
 
 Anstellungsform
 
-Art. 11
-Die ersten drei Monate einer Anstellung gelten als Probezeit.
-
 Probezeit
 
-III. Die Rechte der Mitarbeiterinnen und Mitarbeiter
-Art. 12
-1
+Die ersten drei Monate einer Anstellung gelten als Probezeit.
 
-Der Arbeitgeber gewährt den Mitarbeiterinnen und Mitarbeitern jedes Dienstjahr
-20 Arbeitstage, den Mitarbeiterinnen und Mitarbeitern bis zum vollendeten 20. Altersjahr und ab dem vollendeten 50. Altersjahr 25 Arbeitstage bezahlte Ferien.
+3
+
+172.310
+
+Kanton Appenzell Innerrhoden
+
+III. Die Rechte der Mitarbeitenden *
+Art. 12 *
 
 Ferien
 
+Den Mitarbeitenden stehen in jedem Kalenderjahr 25 bezahlte Ferientage,
+jenen ab dem vollendeten 50. Altersjahr 30 Ferientage zur Verfügung.
+1
+
+Für ein unvollendetes Kalenderjahr sind Ferien entsprechend der Dauer
+des Anstellungsverhältnisses im betreffenden Jahr zu gewähren.
 2
 
-Für ein unvollendetes Dienstjahr sind Ferien entsprechend der Dauer des Arbeitsverhältnisses im betreffenden Dienstjahr zu gewähren.
+Die Ferien sind in der Regel im Verlaufe des betreffenden Kalenderjahres,
+mindestens zwei Wochen zusammenhängend, zu beziehen.
 3
 
-Die Ferien sind in der Regel im Verlaufe des betreffenden Dienstjahres – mindestens zwei Wochen zusammenhängend – zu beziehen. Der Arbeitgeber bestimmt
-den Zeitpunkt der Ferien und nimmt dabei auf die Wünsche der Mitarbeiterinnen
-und Mitarbeiter soweit Rücksicht, als dies mit den Interessen des Betriebes vereinbar ist.
-Art. 13
-Der Ferienanspruch wird bei Dienstleistungen, Krankheiten und anderen unverschuldeten Abwesenheiten vom Arbeitsplatz von jährlich bis zu zwei Monaten Dauer
-nicht gekürzt. Übersteigt die Abwesenheit diese Dauer, wird der Ferienanspruch bei
-jedem Monat zusätzlicher Absenz um einen Zwölftel gekürzt.
-
-Auswirkungen
-unverschuldeter
-Abwesenheit auf
-die Ferien
-
-Art. 141
-1
-
-Bezahlter Urlaub wird in folgenden Fällen gewährt:
-a) Eigene Heirat oder Eintragung einer Partnerschaft
-b) Teilnahme an der Hochzeit bzw. Beurkundung der eingetragenen Partnerschaft von Kindern, Geschwistern,Eltern und
-Patenkindern, sofern die Hochzeit Beurkundung der eingetragenen Partnerschaft auf einen Arbeitstag fällt.
-c) Niederkunft der Ehefrau oder eingetragenen Partnerin
-d) Todesfälle von Ehepartnern, eingetragenen Partnern,
-Lebenspartnern, Kindern und Eltern
-e) Todesfälle von näheren Verwandten und Bekannten, für
-die Teilnahme an der Beerdigung, sofern diese auf
-einen Arbeitstag fällt. bis
-
-Bezahlter Urlaub
-2 Tage
-
-1 Tag
-2 Tage
-3 Tage
-
-1 Tag
-
-1 Abgeändert (Abs. 1 lit. a-d) durch GrRB vom 20. November 2006 (Inkrafttreten: 1. Januar 2007).
-
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
-
-172.310
-
-f)
-g)
-h)
-i)
-
+Der Arbeitgeber bestimmt den Zeitpunkt des Ferienbezugs. Er nimmt auf
+die Wünsche der Mitarbeitenden Rücksicht, soweit dies mit den Interessen
+des Betriebs und jenen der andern Mitarbeitenden vereinbar ist.
 4
 
-bei Wohnungswechsel, sofern das Anstellungsverhältnis nicht gekündigt ist.
-Rekrutierung
-Entlassung aus der Militärdienstpflicht
-Teilnahme an der Jungbürgerfeier
+Art. 13
 
-1 Tag
-1 Tag
-½ Tag
-1 Tag
+Auswirkungen unverschuldeter Abwesenheit auf die Ferien
+
+Der Ferienanspruch wird bei Dienstleistungen, Krankheiten und anderen
+unverschuldeten Abwesenheiten vom Arbeitsplatz von jährlich bis zu zwei
+Monaten Dauer nicht gekürzt. Übersteigt die Abwesenheit diese Dauer, wird
+der Ferienanspruch bei jedem Monat zusätzlicher Absenz um einen Zwölftel
+gekürzt.
+1
+
+Art. 14 *
+
+Bezahlter Urlaub
+
+Für wichtige persönliche oder familiär bedingte Absenzen wird bezahlter
+Urlaub gewährt.
+1
+
+Die Standeskommission regelt das Nähere und kann weitere Urlaubsgründe festlegen.
+2
+
+Die Nachmittage des 24. und 31. Dezember gelten als bezahlte Halbtage,
+sofern sie auf einen Werktag fallen.
+3
+
+Art. 15 *
+
+Unbezahlter Urlaub
+
+Zuständig für die Gewährung und Regelung von unbezahltem Urlaub ist
+die Standeskommission.
+1
 
 2
 
-Weitere Einzelheiten der Urlaubsbewilligung sowie deren Folgen regelt die Standeskommission.
-Art. 15
-Unbezahlter
-Urlaub
-
-1
+4
 
 Es besteht kein Anspruch auf unbezahlten Urlaub.
 
-2
+Kanton Appenzell Innerrhoden
+Art. 16 *
+1
 
-Zuständig für die Gewährung und Regelung von unbezahltem Urlaub ist die Standeskommission.
-Art. 16
+172.310
 
 Arbeitszeugnis
 
-1
+Die Mitarbeitenden können jederzeit ein Arbeitszeugnis verlangen.
 
-Die Mitarbeiterinnen und Mitarbeiter können jederzeit ein Arbeitszeugnis verlangen.
+Auf Wunsch des oder der Mitarbeitenden spricht sich das Zeugnis nur über
+den Tätigkeitsbereich und die Dauer des Anstellungsverhältnisses oder zusätzlich auch über die Leistung und das Verhalten aus.
 2
 
-Je nach Wunsch der Mitarbeiterinnen und Mitarbeiter spricht sich das Zeugnis nur
-über den Tätigkeitsbereich und die Dauer des Dienstverhältnisses oder zusätzlich
-auch über seine Leistung und sein Verhalten aus.
+Ein Zeugnis, das Leistung und Verhalten beurteilt, beruht grundsätzlich auf
+den periodischen Mitarbeiterbeurteilungen.
 3
 
-Grundlage eines allfälligen die Leistung und das Verhalten beurteilenden Zeugnisses ist die periodische Mitarbeiterbeurteilung.
-Art. 17
+Art. 17 *
+
 Spesenentschädigung
 
-Die Standeskommission regelt die Entschädigung für berufsbedingte Auslagen und
-für durch auswärtige Tätigkeiten bedingte Kosten.
-IV. Die Pflichten der Mitarbeiterinnen und Mitarbeiter
-Art. 18
+Die Standeskommission kann die Regelung der Spesenentschädigung einem Departement übertragen.
+1
+
+IV. Die Pflichten der Mitarbeitenden *
+Art. 18 *
 
 Dienstleistung
 
-Die Mitarbeiterinnen und Mitarbeiter sind zur persönlichen Dienstleistung verpflichtet. Sie haben ihre volle Arbeitskraft ihrem Dienst zu widmen und die Obliegenheiten treu und gewissenhaft zu erfüllen. Sie haben alles zu tun, was die Interessen
+Die Mitarbeitenden sind zur persönlichen Dienstleistung verpflichtet. Sie
+haben ihre volle Arbeitskraft ihrem Dienst zu widmen und die Obliegenheiten
+treu und gewissenhaft zu erfüllen. Sie haben alles zu tun, was die Interessen
 des Arbeitgebers fördert, und alles zu unterlassen, was sie beeinträchtigt.
+1
+
+Art. 19 *
 
 Verhaltensregeln
 
+Die Mitarbeitenden sind zur Verschwiegenheit über amtliche Angelegenheiten verpflichtet. Die Schweigepflicht bleibt nach der Auflösung des Anstellungsverhältnisses bestehen.
 1
 
-Art. 19
-Die Mitarbeiterinnen und Mitarbeiter sind zur Verschwiegenheit über amtliche Angelegenheiten verpflichtet. Die Schweigepflicht bleibt nach der Auflösung des Anstellungsverhältnisses bestehen.
+Mitarbeitende dürfen weder für eine amtliche Tätigkeit noch in ihrer amtlichen Tätigkeit für sich oder für andere Geld, geldwerte Leistungen, Geschenke oder sonstige Vorteile fordern oder annehmen.
 2
 
-Die Mitarbeiterinnen und Mitarbeiter dürfen für ihre amtlichen Tätigkeiten für sich
-oder andere weder Geld, geldwerte Leistungen, noch Geschenke noch sonstige
+Die Standeskommission regelt das Nähere, insbesondere den Umgang mit
+Höflichkeitsgeschenken.
+3
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 5
 
 172.310
+Art. 20 *
 
-Vorteile fordern, annehmen oder sich versprechen lassen. Widerrechtlich angenommene Gelder und Geschenke verfallen dem Staat.
-3
+Kanton Appenzell Innerrhoden
+Sorgfalt und Interessenwahrung
 
-Verfehlungen werden durch die Standeskommission geahndet.
-Art. 20
-
-Die Mitarbeiterinnen und Mitarbeiter haben die ihnen übertragene Arbeit sorgfältig
-auszuführen und die Interessen des Arbeitgebers in guten Treuen zu wahren.
-
-Verhalten innerund ausserhalb
-des Dienstes
-
-Art. 21
+Die Mitarbeitenden haben die ihnen übertragene Arbeit sorgfältig auszuführen und die Interessen des Arbeitgebers inner- und ausserhalb des Dienstes
+in guten Treuen zu wahren.
 1
 
-Die ordentlichen Arbeitszeiten werden von der Standeskommission festgelegt.
-
-2
-
-Soweit notwendig haben die Mitarbeiterinnen und Mitarbeiter Überstunden zu leisten.
-
-Arbeitszeit und
-Überstunden
-
-3
-
-Die Standeskommission bestimmt die Voraussetzungen und Rechtsfolgen der
-Überstundenarbeit.
-Art. 22
-Im Bedarfsfall kann den Mitarbeiterinnen und Mitarbeitern auch eine andere ihrer
-Ausbildung und Eignung entsprechende Tätigkeit zugewiesen werden, welche nicht
-zum Aufgabenbereich der Stelle gehört, für die sie angestellt wurden.
-
-Änderung des
-Aufgabenkreises
-
-Art. 23
+Art. 21 *
 1
 
-Bevor sich Mitarbeiterinnen oder Mitarbeiter für ein öffentliches Amt, für das Amtszwang besteht, zur Verfügung stellen, ist der Departementsvorsteher zu informieren.
+Arbeitszeit und Überstunden
 
-Übernahme
-öffentlicher
-Ämter
+Die ordentliche Arbeitszeit beträgt 42,5 Stunden pro Woche.
 
+Die Standeskommission kann für bestimmte Personengruppen und Funktionen, in Arbeitszeitmodellen oder in besonderen Situationen abweichende
+Arbeitszeiten festlegen.
 2
 
-Wenn die persönliche Dienstleistung der Mitarbeiterinnen und Mitarbeiter sich nicht
-mit ihrem öffentlichen Amt verträgt, kann die weitere Anstellung unter Bedingungen
-gestellt, eingeschränkt oder aufgehoben werden.
 3
 
-Für Ämter, die dem Amtszwang nicht unterliegen, aber einen erheblichen Zeitaufwand erfordern, gelten die Bestimmungen über die Nebenbeschäftigung.
-Art. 24
+Soweit notwendig, haben die Mitarbeitenden Überstunden zu leisten.
+
+Die Standeskommission bestimmt die Voraussetzungen und Rechtsfolgen
+der Überstundenarbeit.
+4
+
+Art. 22 *
+
+Änderung des Aufgabenkreises
+
+Im Bedarfsfall kann den Mitarbeitenden auch eine andere ihrer Ausbildung
+und Eignung entsprechende Tätigkeit zugewiesen werden, welche nicht zum
+Aufgabenbereich der Stelle gehört, für die sie angestellt wurden.
 1
 
-Für entgeltliche oder zeitraubende Nebenbeschäftigungen ist eine Bewilligung erforderlich.
+Art. 23 *
+
+Nebenbeschäftigungen und öffentliche Ämter
+
+Die Ausübung von Nebenbeschäftigungen oder die Übernahme öffentlicher
+Ämter ist zulässig, wenn sie die dienstliche Aufgabenerfüllung nicht beeinträchtigt, mit dem Anstellungsverhältnis vereinbar ist und keine Interessenkollisionen zur Folge hat.
+1
+
+Eine Nebenbeschäftigung oder die Ausübung eines öffentlichen Amtes
+kann eingeschränkt oder untersagt werden, wenn die Anstellung beim
+Kanton deswegen beeinträchtigt wird.
 2
 
-Die Bewilligung wird durch den Departementsvorsteher in Absprache mit dem Vorsteher des Finanzdepartementes erteilt. Die Bewilligung umfasst auch die Benützung von Einrichtungen des Kantons sowie deren Entschädigung.
+Bevor ein öffentliches Amt übernommen oder eine Nebenbeschäftigung
+aufgenommen wird, ist der Departementsvorsteher zu informieren.
 3
 
-Wenn die Nebenbeschäftigung die Erfüllung der dienstlichen Aufgaben beeinträchtigt oder mit der Anstellung nicht verträglich ist, kann die weitere Anstellung unter
-Bedingungen gestellt, eingeschränkt oder aufgehoben werden.
-
-Nebenbeschäftigung
-
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
-
-172.310
+4
 
 6
 
-Art. 25
-Verbotene Nebenbeschäftigungen und öffentliche Ämter
+Vorbehalten bleiben Ämter mit Amtszwang.
 
-Mitarbeiterinnen und Mitarbeiter dürfen insbesondere keine Nebenbeschäftigungen
-oder öffentlichen Ämter ausüben,
-1. welche sie in ihrem Verhältnis zum Arbeitgeber befangen erscheinen lassen,
-2. bei deren Ausübung Kenntnisse aus der Amtstätigkeit verwertet werden können,
-3. welche ihre Vertrauenswürdigkeit hinsichtlich ihrer Arbeit beim Arbeitgeber beeinträchtigen können.
-Art. 26
-
-Vermögens- und
-strafrechtliche
-Verantwortlichkeit
-
-1
-
-Der Arbeitgeber haftet für Schäden, die in Ausübung der amtlichen Tätigkeit durch
-widerrechtliche Handlungen oder Unterlassungen entstanden sind.
-2
-
-Für vorsätzlich oder grobfahrlässig dem Arbeitgeber zugefügten Schaden haften
-Mitarbeiterinnen und Mitarbeiter zivilrechtlich nach den Bestimmungen des Obligationenrechtes.
-3
-
-Für die Anhebung von Zivilklagen gegenüber den Mitarbeiterinnen und Mitarbeitern
-ist die Standeskommission zuständig.
-4
-
-Wer eine Übertretung, ein Vergehen oder ein Verbrechen in seiner dienstlichen
-Stellung begeht, wird gemäss den Bestimmungen des Strafrechtes verfolgt. Die
-Antragstellung für Strafuntersuchungen gegen verdächtigte Mitarbeiterinnen und
-Mitarbeiter ist Sache der Standeskommission.
-V. Lohn
-Art. 27
-Lohnrahmen
-
-Die Standeskommission legt den Lohnrahmen fest.
-Art. 28
-
-Festlegung des
-Lohnes
-
-1
-
-Der Lohn wird unter Berücksichtigung der Funktionsbewertung, der Ausbildung,
-der Erfahrung sowie des Arbeitsmarktes festgelegt.
-2
-
-Bei der Festlegung des Lohnes sind auch die individuelle Leistung und das Verhalten zu berücksichtigen.
-Art. 29
-Lohnfortzahlung
-bei Krankheit
-und Unfall
-
-1
-
-Wird die Mitarbeiterin oder der Mitarbeiter aus Gründen, die in ihrer Person liegen,
-wie Krankheit, Unfall oder die Erfüllung gesetzlicher Pflichten ohne ihr Verschulden
-an der Arbeitsleistung verhindert, so hat der Arbeitgeber für eine beschränkte Zeit
-den darauf entfallenden Lohn zu entrichten, samt einer angemessenen Vergütung
-für ausfallenden Naturallohn, sofern das Arbeitsverhältnis mehr als drei Monate
-gedauert hat oder für mehr als drei Monate eingegangen worden ist.
-
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
+Kanton Appenzell Innerrhoden
+Art. 24 *
 
 172.310
 
-7
+Bewilligung
 
+Wird für eine Nebenbeschäftigung oder ein öffentliches Amt Arbeitszeit beansprucht, ist eine Bewilligung der Standeskommission erforderlich. Die Bewilligung kann mit Bedingungen und Auflagen verbunden werden.
+1
+
+Ämter mit Amtszwang unterstehen nicht der Bewilligungspflicht. Beeinträchtigt aber die Amtsausübung die Anstellung beim Kanton, kann letztere
+ebenfalls unter Bedingungen gestellt, mit Auflagen verbunden, angepasst
+oder aufgehoben werden.
 2
 
-Bei unverschuldeter Arbeitsverhinderung beträgt die Dauer der Fortzahlung der
-Besoldung
-im 1. und 2. Dienstjahr
-ab dem 3. Dienstjahr
-ab dem 5. Dienstjahr
-ab dem 11. Dienstjahr
-ab dem 15. Dienstjahr
-ab dem 20. Dienstjahr
-jeweils innert 12 aufeinanderfolgender Monate.
+Art. 25 *
+
+…
+
+Art. 26
+
+Vermögens- und strafrechtliche Verantwortlichkeit
+
+Der Arbeitgeber haftet für Schäden, die in Ausübung der amtlichen Tätigkeit durch widerrechtliche Handlungen oder Unterlassungen entstanden
+sind.
+1
+
+Mitarbeitende, die dem Arbeitgeber vorsätzlich oder grobfahrlässig Schaden zufügen, haften ihm dafür nach den Bestimmungen des Obligationenrechts. Für die Anhebung solcher Klagen ist die Standeskommission zuständig. *
+2
+
+Wer eine Übertretung, ein Vergehen oder ein Verbrechen in seiner dienstlichen Stellung begeht, wird gemäss den Bestimmungen des Strafrechts verfolgt. Namens des Kantons ist für die Antragstellung für Strafuntersuchungen gegen verdächtige Mitarbeitende die Standeskommission zuständig. *
+3
+
+4
+
+…*
+
+Art. 26a * Rechtliche Unterstützung für Mitarbeitende des Kantons
+Mitarbeitenden, die im Zusammenhang mit der Erfüllung einer amtlichen
+Aufgabe rechtlich belangt werden, bietet das Personalamt eine Erstberatung
+an.
+1
+
+Sofern erforderlich, bietet die Standeskommission Rechtsschutz, in der Regel durch Beizug einer juristischen Fachperson aus der Verwaltung.
+2
+
+7
+
+172.310
+
+Kanton Appenzell Innerrhoden
+
+V. Lohn
+Art. 27 *
+
+Festlegung des Lohnes
+
+Der Lohn wird im Rahmen einer Funktionsstufe festgelegt und richtet sich
+insbesondere nach Qualifikation, Erfahrung und Markt.
+1
+
+Für die Lohnentwicklung sind insbesondere die Leistung und das Verhalten
+massgeblich.
+2
+
+Bei ungenügenden Leistungen oder ungenügendem Verhalten sind Lohnkürzungen möglich. Der Departementsvorsteher legt die erforderlichen
+Massnahmen fest.
+3
+
+Art. 28 *
+1
+
+Lohnrahmen
+
+Die Standeskommission legt den Lohnrahmen fest.
+
+Art. 29
+
+Lohnfortzahlung bei Krankheit und Unfall
+
+Werden Mitarbeitende aus Gründen, die in ihrer Person liegen, wie Krankheit, Unfall oder die Erfüllung gesetzlicher Pflichten ohne ihr Verschulden an
+der Arbeitsleistung verhindert, so hat der Arbeitgeber für eine beschränkte
+Zeit den darauf entfallenden Lohn zu entrichten, samt einer angemessenen
+Vergütung für ausfallenden Naturallohn, sofern das Arbeitsverhältnis mehr
+als drei Monate gedauert hat oder für mehr als drei Monate eingegangen
+worden ist. *
+1
+
+Bei unverschuldeter Arbeitsverhinderung beträgt die Dauer der Fortzahlung
+der Besoldung
+2
+
+a)
+b)
+c)
+d)
+e)
+f)
+
+im 1. und 2. Dienstjahr:
+ab dem 3. Dienstjahr:
+ab dem 5. Dienstjahr:
+ab dem 11. Dienstjahr:
+ab dem 15. Dienstjahr:
+ab dem 20. Dienstjahr:
 
 4 Wochen,
 8 Wochen,
@@ -445,180 +472,1698 @@ jeweils innert 12 aufeinanderfolgender Monate.
 20 Wochen,
 24 Wochen,
 
+jeweils innert 12 aufeinanderfolgender Monate.
+Ist die Krankheit oder der Unfall auf grobes Selbstverschulden zurückzuführen, kann die Standeskommission die Lohnfortzahlung nach freiem Ermessen kürzen oder entziehen.
 3
-
-Ist die Krankheit oder der Unfall auf grobes Selbstverschulden zurückzuführen,
-kann die Standeskommission die Lohnfortzahlung nach freiem Ermessen kürzen
-oder entziehen.
-4
-
-Die Lohnfortzahlung endet spätestens mit der Beendigung des Arbeitsverhältnisses.
-Art. 301
-1
-
-Dem Militärdienst in der Schweizerischen Armee wird die Abwesenheit infolge Rotkreuzdienst und Zivilschutz gleichgestellt. Es gelten betreffend Lohnfortzahlung
-folgende Regelungen:
-1. Bei Dienstleistungen in den Formationen und im Zivilschutz besteht ein Anspruch auf die Ausrichtung des vollen Lohnes.
-2. Bei den übrigen Dienstleistungen sowie dem Zivildienst wird der Lohnanteil in
-folgender Höhe ausbezahlt:
-Verheiratete oder in eingetragener Partnerschaft lebende Mitarbeiterinnen und Mitarbeiter
-90%
-Ledige Mitarbeiterinnen und Mitarbeiter mit nachgewiesenen
-Unterstützungspflichten
-90%
-Ledige Mitarbeiterinnen und Mitarbeiter
-70%
-2
-
-Bei freiwilligen Dienstleistungen besteht kein Anspruch auf die Ausrichtung des
-Lohnes.
-3
-
-Die Entschädigungen der Erwerbsersatzordnung fallen dem Arbeitgeber zu, soweit
-sie die Lohnfortzahlungen während der Dienstzeit nicht übersteigen. Dies gilt auch
-für die freie Zeit, Ruhetage, Ferien und bezahlten Urlaub.
-4
-
-Die Standeskommission regelt die Details einer Rückvergütung bei Auflösung des
-Arbeitsverhältnisses während der Dienstzeit oder vor Ablauf von 12 Monaten nach
-Wiederaufnahme der Arbeit.
-
-1 Abgeändert (Abs. 1 Ziff. 2) durch GrRB vom 20. November 2006 (Inkrafttreten: 1. Januar 2007).
-
-Lohnfortzahlung
-bei Militär- , Rotkreuz-, Zivil- und
-Zivilschutzdienst
-
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
-
-172.310
 
 8
 
-Art. 311
-Mutterschaftsentschädigung
+Kanton Appenzell Innerrhoden
 
+172.310
+
+Die Lohnfortzahlung endet spätestens mit der Beendigung des Arbeitsverhältnisses.
+4
+
+Art. 30 *
+
+Lohnzahlung bei obligatorischem Dienst
+
+Hinsichtlich des Lohnes bei obligatorischem Militärdienst, Rotkreuzdienst,
+Zivilschutz und Zivildienst gilt:
 1
 
-Für die Entschädigung der Mitarbeiterinnen bei Mutterschaft gilt Art. 16b ff. des
-Bundesgesetzes über Erwerbsersatz für Dienstleistende und bei Mutterschaft vom
-3. Oktober 2003 (Erwerbsersatzgesetz, EOG).
+1.
+2. *
+
+Bei der Rekrutierung sowie bei Dienstleistungen von bis zu vier Wochen pro Jahr wird der Lohn vollständig ausgezahlt.
+Bei Dienstleistungen, welche vier Wochen pro Jahr übersteigen, wird
+der Lohnanteil zu 70% ausbezahlt. Mitarbeitende mit Unterstützungspflichten erhalten 90%.
+
+Die Entschädigung der Erwerbsersatzordnung fällt dem Arbeitgeber zu, soweit sie die Lohnzahlung während der Dienstzeit nicht übersteigt. Dies gilt
+auch für Dienstleistungen während Ferien, arbeitsfreien Tagen oder bezahltem Urlaub.
 2
 
-Nach mindestens fünf Dienstjahren kann der Mutterschaftsurlaub durch unbezahlten Urlaub um drei Monate verlängert werden.
-Art. 32
-Lohnfortzahlung
-im Todesfall
-
-1
-
-Im Todesfall von Mitarbeiterinnen und Mitarbeitern besteht während dem Sterbemonat Anspruch auf die volle Besoldung.
-2
-
-Sind minderjährige Kinder oder andere unterstützungsbedürftige Personen vorhanden, wird für weitere zwei Monate die Rente der Pensionskasse auf die Höhe
-des bisherigen Lohnes ergänzt.
+Die Standeskommission regelt die Rückvergütung bei Auflösung des Anstellungsverhältnisses während der Dienstzeit oder vor Ablauf von 12 Monaten nach Wiederaufnahme der Arbeit.
 3
 
-Von den Sozialversicherungen ausgerichtete Renten und Leistungen im Todesfall
-werden an die Lohnfortzahlung im Todesfall angerechnet, so dass den Angehörigen
-der Mitarbeiterinnen und Mitarbeiter höchstens 100% des letzten Lohnes ausgerichtet wird.
-VI. Weitere Ansprüche
-Art. 33
-Krankentaggeld
-
+Art. 30a * Freiwilliger Dienst
+Freiwilliger Militärdienst, Rotkreuzdienst, Zivilschutz und Zivildienst ist
+grundsätzlich in der Freizeit zu verrichten.
 1
 
-Der Arbeitgeber schliesst für die Mitarbeiterinnen und Mitarbeiter eine Krankentaggeldversicherung in der Höhe von 80 % des Lohnes für 730 Tage ab.
+Wird Arbeitszeit beansprucht, ist eine Bewilligung erforderlich. Es besteht
+kein Anspruch auf bezahlten oder unbezahlten Urlaub.
 2
 
-Die Mitarbeiterinnen und Mitarbeiter haben einen Beitrag an die Prämien der Krankentaggeldversicherung zu leisten. Die Standeskommission legt den Prämienanteil
-fest.
-Art. 34
-Unfall
+Bei Dienstleistungen während Ferien, arbeitsfreier Zeit oder unbezahltem
+Urlaub steht die Entschädigung der Erwerbsersatzordnung dem Arbeitnehmer zu, andernfalls dem Arbeitgeber.
+3
 
+Art. 31 *
+
+Mutterschaftsurlaub
+
+Mitarbeiterinnen haben einen bezahlten Mutterschaftsurlaub von 14 Wochen.
 1
 
-Der Arbeitgeber versichert die Mitarbeiterinnen und Mitarbeiter gegen die Folgen
-von Unfällen gemäss Unfallversicherungsgesetz.
+Der Urlaub beginnt mit dem Tag der Niederkunft. Bei längerem Spitalaufenthalt des neu geborenen Kindes kann die Mutter beantragen, dass der Urlaub erst mit der Heimkehr des Kindes beginnt.
 2
 
-Die Mitarbeiterinnen und Mitarbeiter übernehmen die Prämien der Nichtbetriebsunfallversicherung.
-Art. 35
-Berufliche
-Vorsorge
-
-Die berufliche Vorsorge richtet sich nach den Bestimmungen über die kantonale
-Versicherungskasse.
-
-1 Neue Fassung durch GrRB vom 27. Juni 2005 (Inkrafttreten: 1. Juli 2005).
-
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
 9
 
 172.310
 
-VII. Die Beendigung
-Art. 36
-Das Anstellungsverhältnis wird beendet durch:
-1. Kündigung
-2. Gegenseitige Vereinbarung
-3. Ablauf der vertraglich vereinbarten Frist
-4. Vorzeitige Pensionierung
-5. Erreichen des Rücktrittsalters
-6. Tod
+Kanton Appenzell Innerrhoden
 
-Beendigung des
-Anstellungsverhältnisses
-
-Art. 371
-1
-
-Mit dem Erreichen des AHV-Rentenalters wird das Anstellungsverhältnis der Mitarbeiterinnen und Mitarbeiter am Endes des Monats altershalber aufgelöst.
-
-Rücktrittsalter
-
-2
-
-Auf Wunsch der Wahlbehörde oder der Mitarbeiterin oder des Mitarbeiters kann
-der Altersrücktritt ab Vollendung des 60. Altersjahres erfolgen. Erfolgt die Pensionierung auf Wunsch der Wahlbehörde vor Erreichen des AHV-Rentenalters, wird
-die AHV-Ersatzrente gemäss den Statuten der kantonalen Versicherungskasse
-durch den Arbeitgeber finanziert.
-Art. 38
-1
-
-Die Kündigungsfrist beträgt:
-a) während der Probezeit 7 Tage;
-b) im ersten Dienstjahr einen Monat;
-c) ab dem 2. Dienstjahr drei Monate.
-2
-
-Die Standeskommission kann für bestimmte Funktionen längere Kündigungsfristen
-festlegen.
+Nach fünf Dienstjahren hat die Mutter Anspruch auf Verlängerung des Mutterschaftsurlaubes um drei Monate unbezahlten Urlaub, sofern die betrieblichen Verhältnisse dies zulassen und das Anstellungsverhältnis danach fortgesetzt wird.
 3
 
-Nach Beendigung der Probezeit ist die Kündigung jeweils auf das Ende eines Monats auszusprechen.
+Art. 31a * Vaterschaftsurlaub
+Den Mitarbeitern wird bei Vaterschaft eine Woche bezahlter Urlaub
+gewährt.
+1
 
-1 Abgeändert durch GrRB vom 27. Juni 2005 (Inkrafttreten: 1. Januar 2006). Aufgehoben (Abs. 3)
-durch Verordnung über die Kantonale Versicherungskasse vom 24. Juni 2013 (Inkrafttreten: 1. Januar 2014).
+Art. 32
 
-Kündigungsfristen
+Lohnfortzahlung im Todesfall
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
+Im Todesfall von Mitarbeitenden besteht für den Sterbemonat Anspruch auf
+die volle Besoldung. *
+1
 
-172.310
+Sind minderjährige Kinder oder andere unterstützungsbedürftige Personen
+vorhanden, wird für weitere zwei Monate die Rente der Pensionskasse auf
+die Höhe des bisherigen Lohnes ergänzt.
+2
+
+Von den Sozialversicherungen ausgerichtete Renten und Leistungen im
+Todesfall werden an die Lohnfortzahlung im Todesfall angerechnet, so dass
+den Angehörigen der Mitarbeitenden höchstens 100% des letzten Lohnes
+ausgerichtet wird. *
+3
+
+Art. 32a * Treueprämie
+Mitarbeitende erhalten nach mindestens zehnjähriger Anstellung eine
+Treueprämie. Das Nähere regelt die Standeskommission.
+1
+
+VI. Weitere Ansprüche
+Art. 33 *
+
+Krankentaggeld
+
+Der Arbeitgeber schliesst für die Mitarbeitenden eine Krankentaggeldversicherung in der Höhe von 80% des Lohnes für 730 Tage ab.
+1
+
+Die Mitarbeitenden haben einen Beitrag an die Prämien der Krankentaggeldversicherung zu leisten. Die Standeskommission legt den Prämienanteil
+fest.
+2
 
 10
 
-VIII. Rechtsmittel
-Art. 391
-IX. Schlussbestimmung2
-Art. 40 - Art. 433
+Kanton Appenzell Innerrhoden
+
+172.310
+
+Entsteht zwischen der Lohnfortzahlung und der Leistung der Krankentaggeldversicherung eine zeitliche Lücke, zahlt der Arbeitgeber während dieser
+Zeit den Lohn zu 80%.
+3
+
+Art. 34 *
+
+Unfall
+
+Der Arbeitgeber versichert die Mitarbeitenden gegen die Folgen von Unfällen gemäss Unfallversicherungsgesetz.
+1
+
+Die Mitarbeitenden übernehmen die Prämien der Nichtbetriebsunfallversicherung.
+2
+
+Art. 35
+
+Berufliche Vorsorge
+
+Die berufliche Vorsorge richtet sich nach den Bestimmungen über die
+kantonale Versicherungskasse.
+1
+
+VII. Die Beendigung
+Art. 36
+1
+
+Beendigung des Anstellungsverhältnisses
+
+Das Anstellungsverhältnis wird beendet durch:
+
+1.
+2.
+3.
+4.
+5.
+6.
+
+Kündigung
+Gegenseitige Vereinbarung
+Ablauf der vertraglich vereinbarten Frist
+Vorzeitige Pensionierung
+Erreichen des Rücktrittsalters
+Tod
+
+Art. 37 *
+
+Altersrücktritt
+
+Das Anstellungsverhältnis gilt mit Ablauf des Monats, in dem das AHVRentenalter erreicht wird, als aufgelöst. In Ausnahmefällen kann die Standeskommission das Anstellungsverhältnis verlängern.
+1
+
+Mit Bewilligung der Standeskommission kann ab vollendetem 60. Altersjahr
+ein Altersrücktritt vorgenommen werden, gegebenenfalls mit einem gestaffelt
+abnehmenden Anstellungsumfang.
+2
+
+11
+
+172.310
+
+Kanton Appenzell Innerrhoden
+
+Die Standeskommission kann im Falle einer Frühpensionierung eine Einlage in die Versicherungskasse leisten.
+3
+
+Die Rentenleistungen werden durch die Kantonale Versicherungskasse geregelt.
+4
+
+Art. 38
+1
+
+Kündigungsfristen
+
+Die Kündigungsfrist beträgt:
+
+a)
+b)
+c)
+
+während der Probezeit 7 Tage;
+im ersten Dienstjahr einen Monat;
+ab dem 2. Dienstjahr drei Monate.
+
+Die Standeskommission kann für bestimmte Funktionen oder Personen
+längere Kündigungsfristen festlegen. *
+2
+
+Nach Beendigung der Probezeit ist die Kündigung jeweils auf das Ende eines Monats auszusprechen.
+3
+
+VIII. Schlussbestimmungen *
+Art. 39 *
+
+Ausführungsrecht
+
+Die Standeskommission erlässt ergänzendes Recht und kann in begründeten Einzelfällen von dieser Verordnung abweichende Vereinbarungen abschliessen.
+1
+
+Für besondere Angestelltenkategorien kann sie von der Verordnung abweichendes Recht vorsehen.
+2
+
+Sie kann diese Befugnisse teilweise oder ganz an öffentlich-rechtliche Anstalten oder Departemente übertragen.
+3
+
+Sie kann im Falle von Revisionen der Personalverordnung den Übergang
+regeln.
+4
+
+12
+
+Kanton Appenzell Innerrhoden
+
+172.310
+
+IX. … *
+Art. 40 *
+
+Übergangsbestimmungen
+
+Für Mitarbeiterinnen, welche zum Zeitpunkt des Inkrafttretens dieser Verordnung den bezahlten Mutterschaftsurlaub beziehen, gilt das neue Recht.
+1
+
+Die Bewilligungen zur Ausübung einer Nebenbeschäftigung oder eines öffentlichen Amtes behalten grundsätzlich ihre Gültigkeit. Die Standeskommission kann die Voraussetzungen zur Ausübung einer Nebenbeschäftigung
+oder eines öffentlichen Amtes überprüfen. Sie kann die Bewilligung
+einschränken oder widerrufen, wenn die Voraussetzungen nach geltendem
+Recht nicht mehr erfüllt sind.
+2
+
+Art. 41 *
+Art. 42 *
+
+…
+
+Art. 43 *
+
+…
+
 Art. 44
+
 Inkrafttreten
 
-Diese Verordnung tritt nach Annahme durch den Grossen Rat am 1. Januar 1999 in
-Kraft.
+Diese Verordnung tritt nach Annahme durch den Grossen Rat am 1. Januar 1999 in Kraft.
+1
 
-1 Aufgehoben durch GrRB vom 23. Juni 2003.
-2 Titel abgeändert durch GrRB vom 23. Juni 2003.
-3 Aufgehoben durch GrRB vom 23. Juni 2003.
+13
+
+172.310
+
+Kanton Appenzell Innerrhoden
+
+Änderungstabelle – Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+30.11.1998
+
+01.01.1999
+
+Erlass
+
+Erstfassung
+
+-
+
+23.06.2003
+
+23.06.2003
+
+Erlasstitel
+
+geändert
+
+-
+
+23.06.2003
+
+23.06.2003
+
+Art. 2 Abs. 3
+
+geändert
+
+-
+
+23.06.2003
+
+23.06.2003
+
+Art. 39
+
+aufgehoben
+
+-
+
+23.06.2003
+
+23.06.2003
+
+Titel IX.
+
+geändert
+
+-
+
+23.06.2003
+
+23.06.2003
+
+Art. 41
+
+aufgehoben
+
+-
+
+23.06.2003
+
+23.06.2003
+
+Art. 42
+
+aufgehoben
+
+-
+
+23.06.2003
+
+23.06.2003
+
+Art. 43
+
+aufgehoben
+
+-
+
+27.06.2005
+
+01.07.2005
+
+Art. 31
+
+geändert
+
+-
+
+27.06.2005
+
+01.01.2006
+
+Art. 37
+
+geändert
+
+-
+
+27.06.2005
+
+01.01.2006
+
+Art. 40
+
+geändert
+
+-
+
+20.11.2006
+
+01.01.2007
+
+Art. 14
+
+geändert
+
+-
+
+20.11.2006
+
+01.01.2007
+
+Art. 30 Abs. 1, 2.
+
+geändert
+
+-
+
+24.06.2013
+
+01.01.2014
+
+Art. 37
+
+geändert
+
+-
+
+24.06.2013
+
+01.01.2014
+
+Art. 40
+
+geändert
+
+-
+
+01.12.2014
+
+01.12.2014
+
+Ingress
+
+geändert
+
+-
+
+24.10.2016
+
+01.01.2017
+
+Art. 1
+
+geändert
+
+-
+
+24.10.2016
+
+01.01.2017
+
+Art. 2 Abs. 1
+
+geändert
+
+-
+
+24.10.2016
+
+01.01.2017
+
+Art. 2 Abs. 3
+
+aufgehoben
+
+-
+
+24.10.2016
+
+01.01.2017
+
+Art. 2 Abs. 4
+
+aufgehoben
+
+-
+
+24.10.2016
+
+01.01.2017
+
+Art. 3 Abs. 1
+
+geändert
+
+-
+
+24.10.2016
+
+01.01.2017
+
+Art. 3 Abs. 3
+
+aufgehoben
+
+-
+
+24.10.2016
+
+01.01.2017
+
+Art. 4
+
+geändert
+
+-
+
+24.10.2016
+
+01.01.2017
+
+Art. 6
+
+geändert
+
+-
+
+24.10.2016
+
+01.01.2017
+
+Art. 7
+
+geändert
+
+-
+
+24.10.2016
+
+01.01.2017
+
+Art. 7a
+
+eingefügt
+
+-
+
+24.10.2016
+
+01.01.2017
+
+Art. 7b
+
+eingefügt
+
+-
+
+24.10.2016
+
+01.01.2017
+
+Art. 8
+
+geändert
+
+-
+
+24.10.2016
+
+01.01.2017
+
+Art. 9 Abs. 1
+
+geändert
+
+-
+
+24.10.2016
+
+01.01.2017
+
+Art. 9a
+
+eingefügt
+
+-
+
+24.10.2016
+
+01.01.2017
+
+Titel III.
+
+geändert
+
+-
+
+14
+
+172.310
+
+Kanton Appenzell Innerrhoden
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+24.10.2016
+
+01.01.2017
+
+Art. 12
+
+geändert
+
+-
+
+24.10.2016
+
+01.01.2017
+
+Art. 14
+
+geändert
+
+-
+
+24.10.2016
+
+01.01.2017
+
+Art. 15
+
+geändert
+
+-
+
+24.10.2016
+
+01.01.2017
+
+Art. 16
+
+geändert
+
+-
+
+24.10.2016
+
+01.01.2017
+
+Art. 17
+
+geändert
+
+-
+
+24.10.2016
+
+01.01.2017
+
+Titel IV.
+
+geändert
+
+-
+
+24.10.2016
+
+01.01.2017
+
+Art. 18
+
+geändert
+
+-
+
+24.10.2016
+
+01.01.2017
+
+Art. 19
+
+geändert
+
+-
+
+24.10.2016
+
+01.01.2017
+
+Art. 20
+
+geändert
+
+-
+
+24.10.2016
+
+01.01.2017
+
+Art. 21
+
+geändert
+
+-
+
+24.10.2016
+
+01.01.2017
+
+Art. 22
+
+geändert
+
+-
+
+24.10.2016
+
+01.01.2017
+
+Art. 23
+
+geändert
+
+-
+
+24.10.2016
+
+01.01.2017
+
+Art. 24
+
+geändert
+
+-
+
+24.10.2016
+
+01.01.2017
+
+Art. 25
+
+aufgehoben
+
+-
+
+24.10.2016
+
+01.01.2017
+
+Art. 26 Abs. 2
+
+geändert
+
+-
+
+24.10.2016
+
+01.01.2017
+
+Art. 26 Abs. 3
+
+geändert
+
+-
+
+24.10.2016
+
+01.01.2017
+
+Art. 26 Abs. 4
+
+aufgehoben
+
+-
+
+24.10.2016
+
+01.01.2017
+
+Art. 26a
+
+eingefügt
+
+-
+
+24.10.2016
+
+01.01.2017
+
+Art. 27
+
+geändert
+
+-
+
+24.10.2016
+
+01.01.2017
+
+Art. 28
+
+geändert
+
+-
+
+24.10.2016
+
+01.01.2017
+
+Art. 29 Abs. 1
+
+geändert
+
+-
+
+24.10.2016
+
+01.01.2017
+
+Art. 30
+
+geändert
+
+-
+
+24.10.2016
+
+01.01.2017
+
+Art. 30a
+
+eingefügt
+
+-
+
+24.10.2016
+
+01.01.2017
+
+Art. 31
+
+geändert
+
+-
+
+24.10.2016
+
+01.01.2017
+
+Art. 31a
+
+eingefügt
+
+-
+
+24.10.2016
+
+01.01.2017
+
+Art. 32 Abs. 1
+
+geändert
+
+-
+
+24.10.2016
+
+01.01.2017
+
+Art. 32 Abs. 3
+
+geändert
+
+-
+
+24.10.2016
+
+01.01.2017
+
+Art. 32a
+
+eingefügt
+
+-
+
+24.10.2016
+
+01.01.2017
+
+Art. 33
+
+geändert
+
+-
+
+24.10.2016
+
+01.01.2017
+
+Art. 34
+
+geändert
+
+-
+
+24.10.2016
+
+01.01.2017
+
+Art. 37
+
+geändert
+
+-
+
+24.10.2016
+
+01.01.2017
+
+Art. 38 Abs. 2
+
+geändert
+
+-
+
+24.10.2016
+
+01.01.2017
+
+Titel VIII.
+
+geändert
+
+-
+
+24.10.2016
+
+01.01.2017
+
+Art. 39
+
+geändert
+
+-
+
+15
+
+172.310
+
+Kanton Appenzell Innerrhoden
+
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+24.10.2016
+
+01.01.2017
+
+Titel IX.
+
+aufgehoben
+
+-
+
+24.10.2016
+
+01.01.2017
+
+Art. 40
+
+geändert
+
+-
+
+16
+
+172.310
+
+Kanton Appenzell Innerrhoden
+
+Änderungstabelle – Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
+Erlass
+
+30.11.1998
+
+01.01.1999
+
+Erstfassung
+
+-
+
+Erlasstitel
+
+23.06.2003
+
+23.06.2003
+
+geändert
+
+-
+
+Ingress
+
+01.12.2014
+
+01.12.2014
+
+geändert
+
+-
+
+Art. 1
+
+24.10.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 2 Abs. 1
+
+24.10.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 2 Abs. 3
+
+23.06.2003
+
+23.06.2003
+
+geändert
+
+-
+
+Art. 2 Abs. 3
+
+24.10.2016
+
+01.01.2017
+
+aufgehoben
+
+-
+
+Art. 2 Abs. 4
+
+24.10.2016
+
+01.01.2017
+
+aufgehoben
+
+-
+
+Art. 3 Abs. 1
+
+24.10.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 3 Abs. 3
+
+24.10.2016
+
+01.01.2017
+
+aufgehoben
+
+-
+
+Art. 4
+
+24.10.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 6
+
+24.10.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 7
+
+24.10.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 7a
+
+24.10.2016
+
+01.01.2017
+
+eingefügt
+
+-
+
+Art. 7b
+
+24.10.2016
+
+01.01.2017
+
+eingefügt
+
+-
+
+Art. 8
+
+24.10.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 9 Abs. 1
+
+24.10.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 9a
+
+24.10.2016
+
+01.01.2017
+
+eingefügt
+
+-
+
+Titel III.
+
+24.10.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 12
+
+24.10.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 14
+
+20.11.2006
+
+01.01.2007
+
+geändert
+
+-
+
+Art. 14
+
+24.10.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 15
+
+24.10.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 16
+
+24.10.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 17
+
+24.10.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Titel IV.
+
+24.10.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 18
+
+24.10.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 19
+
+24.10.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 20
+
+24.10.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 21
+
+24.10.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 22
+
+24.10.2016
+
+01.01.2017
+
+geändert
+
+-
+
+17
+
+172.310
+
+Kanton Appenzell Innerrhoden
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
+Art. 23
+
+24.10.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 24
+
+24.10.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 25
+
+24.10.2016
+
+01.01.2017
+
+aufgehoben
+
+-
+
+Art. 26 Abs. 2
+
+24.10.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 26 Abs. 3
+
+24.10.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 26 Abs. 4
+
+24.10.2016
+
+01.01.2017
+
+aufgehoben
+
+-
+
+Art. 26a
+
+24.10.2016
+
+01.01.2017
+
+eingefügt
+
+-
+
+Art. 27
+
+24.10.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 28
+
+24.10.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 29 Abs. 1
+
+24.10.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 30
+
+24.10.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 30 Abs. 1, 2.
+
+20.11.2006
+
+01.01.2007
+
+geändert
+
+-
+
+Art. 30a
+
+24.10.2016
+
+01.01.2017
+
+eingefügt
+
+-
+
+Art. 31
+
+27.06.2005
+
+01.07.2005
+
+geändert
+
+-
+
+Art. 31
+
+24.10.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 31a
+
+24.10.2016
+
+01.01.2017
+
+eingefügt
+
+-
+
+Art. 32 Abs. 1
+
+24.10.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 32 Abs. 3
+
+24.10.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 32a
+
+24.10.2016
+
+01.01.2017
+
+eingefügt
+
+-
+
+Art. 33
+
+24.10.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 34
+
+24.10.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 37
+
+27.06.2005
+
+01.01.2006
+
+geändert
+
+-
+
+Art. 37
+
+24.06.2013
+
+01.01.2014
+
+geändert
+
+-
+
+Art. 37
+
+24.10.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 38 Abs. 2
+
+24.10.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Titel VIII.
+
+24.10.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 39
+
+23.06.2003
+
+23.06.2003
+
+aufgehoben
+
+-
+
+Art. 39
+
+24.10.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Titel IX.
+
+23.06.2003
+
+23.06.2003
+
+geändert
+
+-
+
+Titel IX.
+
+24.10.2016
+
+01.01.2017
+
+aufgehoben
+
+-
+
+Art. 40
+
+27.06.2005
+
+01.01.2006
+
+geändert
+
+-
+
+Art. 40
+
+24.06.2013
+
+01.01.2014
+
+geändert
+
+-
+
+Art. 40
+
+24.10.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 41
+
+23.06.2003
+
+23.06.2003
+
+aufgehoben
+
+-
+
+18
+
+172.310
+
+Kanton Appenzell Innerrhoden
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
+Art. 42
+
+23.06.2003
+
+23.06.2003
+
+aufgehoben
+
+-
+
+Art. 43
+
+23.06.2003
+
+23.06.2003
+
+aufgehoben
+
+-
+
+19
