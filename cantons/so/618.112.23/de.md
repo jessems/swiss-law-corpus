@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SO"
 number: "618.112.23"
-title: "Anpassung der Gebäudeversicherungswerte an die Baukosten: Index für 2016"
+title: "Anpassung der Gebäudeversicherungswerte an die Baukosten: Index für 2017"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/78224/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/78226/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15691"
 format: "pdf"
 ---
@@ -12,31 +12,34 @@ format: "pdf"
 618.112.23
 Anpassung der
 Gebäudeversicherungswerte an die
-Baukosten: Index für 2016
-Vom 29. Oktober 2015 (Stand 1. Januar 2016)
+Baukosten: Index für 2017
+Vom 27. Oktober 2016 (Stand 1. Januar 2017)
 
 Die Verwaltungskommission der Solothurnischen Gebäudeversicherung
 (SGV)
-gestützt auf § 26 des Gesetzes über die Gebäudeversicherung, Brandverhütung, Feuerwehr und Elementarschadenhilfe vom 24. September 1972 1)
-in Verbindung mit § 2 Buchstabe e der Vollzugsverordnung zum Gesetz
-über die Gebäudeversicherung, Brandverhütung, Feuerwehr und Elementarschadenhilfe vom 13. Januar 19872) sowie auf den Stand des Baupreisindexes Espace Mittelland von 140,9 Punkten am 1. April 2015 als Basiswert
+gestützt auf § 26 des Gesetzes über die Gebäudeversicherung, Brandverhütung, Feuerwehr und Elementarschadenhilfe vom 24. September 19721) in
+Verbindung mit § 2 Buchstabe e der Vollzugsverordnung zum Gesetz über
+die Gebäudeversicherung, Brandverhütung, Feuerwehr und Elementarschadenhilfe vom 13. Januar 1987 sowie auf den Stand des Baupreisindexes
+Espace Mittelland von 141,5 Punkten am 1. April 2016 als Basiswert
 beschliesst:
 § 1
-1
-Die Gesamtversicherungssummen aller Gebäude für das Jahr 2016 werden
+Die Gesamtversicherungssummen aller Gebäude für das Jahr 2017 werden
 wie bisher 140 % (Basis 1988 / 100) betragen.
-§ 2
+
 1
+
+§ 2
 Die Direktion der SGV wird mit dem Vollzug dieses Beschlusses beauftragt.
-Inkrafttreten am 1. Januar 2016.
-Publiziert im Amtsblatt vom 17. November 2015.
+
+1
+
+Inkrafttreten am 1. Januar 2017.
+Publiziert im Amtsblatt vom 2. Dezember 2016.
 
 1)
-2)
 
 BGS 618.111.
-BGS 618.112.
 
-GS 2015, 52
+GS 2016, 43
 
 1
