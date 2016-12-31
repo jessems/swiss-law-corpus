@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "211.1"
 title: "Loi concernant l'introduction du code civil suisse"
 lang: "fr"
-version: "2015-06-01"
-source: "https://www.lexfind.ch/tolv/62041/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/62042/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11724"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant l'introduction du code civil suisse (LI-CC)1)
 
 Etat au
 er
-1 juin 2015
+1 janvier 2017
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat et de la commission législative,
@@ -1013,8 +1013,8 @@ contributions directes (LCdir), du 21 mars 2000;
 de vente ou l'ouverture de la faillite et les primes et la contribution courantes
 dues à l'établissement cantonal de prévention et d'assurance des
 dommages dus à l’incendie et aux éléments naturels, en application de
-l'article 56 de la loi sur la préservation et l'assurance des bâtiments (LAB),
-du 29 avril 2003;
+l'article 52 de la loi sur la préservation et l'assurance des bâtiments (LAB),
+du 30 août 2016;
 3. les contributions d'équipement et les taxes d'équipement dues à la
 commune et les contributions de plus-value dues à l'Etat, en application de
 l'article 123 de la loi cantonale sur l'aménagement du territoire (LCAT), du 2
@@ -1041,9 +1041,11 @@ déchets (LTD), du 13 octobre 198682).
 75)
 
 Teneur selon L du 4 mai 1920
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011 et L du
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011, L du 2
 er
-2 octobre 2012 (RSN 805.10; FO 2012 N° 42) avec effet au 1 juin 2015
+octobre 2012 (RSN 805.10; FO 2012 N° 42) avec effet au 1 juin 2015 et L du 30 août 2016
+er
+(RSN 863.10; FO 2016 N° 37) avec effet au 1 janvier 2017
 77)
 RSN 913.1
 78)
