@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/667"
 title: "Bundesgesetz vom 13. Dezember 2002 über die Beseitigung von Benachteiligungen von Menschen mit Behinderungen (Behindertengleichstellungsgesetz, BehiG)"
 short: "BehiG"
 lang: "de"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/667/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-667-20160701-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/667/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-667-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ von Menschen mit Behinderungen
 151.3
 
 (Behindertengleichstellungsgesetz, BehiG)
-vom 13. Dezember 2002 (Stand am 1. Juli 2016)
+vom 13. Dezember 2002 (Stand am 1. Januar 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 8 Absatz 4, 87, 92 Absatz 1 und 112 Absatz 6
@@ -35,7 +35,7 @@ Zweck
 zu beseitigen, denen Menschen mit Behinderungen ausgesetzt sind.
 2 Es setzt Rahmenbedingungen, die es Menschen mit Behinderungen erleichtern, am
 
-gesellschaftlichen Leben teilzunehmen und insbesondere selbstständig soziale Kontakte zu pflegen, sich aus- und fortzubilden und eine Erwerbstätigkeit auszuüben.
+gesellschaftlichen Leben teilzunehmen und insbesondere selbstständig soziale Kontakte zu pflegen, sich aus- und weiterzubilden und eine Erwerbstätigkeit auszuüben.3
 Art. 2
 
 Begriffe
@@ -43,21 +43,23 @@ Begriffe
 1 In diesem Gesetz bedeutet Mensch mit Behinderungen (Behinderte, Behinderter)
 
 eine Person, der es eine voraussichtlich dauernde körperliche, geistige oder psychische Beeinträchtigung erschwert oder verunmöglicht, alltägliche Verrichtungen
-vorzunehmen, soziale Kontakte zu pflegen, sich fortzubewegen, sich aus- und fortzubilden oder eine Erwerbstätigkeit auszuüben.
+vorzunehmen, soziale Kontakte zu pflegen, sich fortzubewegen, sich aus- und weiterzubilden oder eine Erwerbstätigkeit auszuüben.4
 2 Eine Benachteiligung liegt vor, wenn Behinderte rechtlich oder tatsächlich anders
 als nicht Behinderte behandelt und dabei ohne sachliche Rechtfertigung schlechter
 gestellt werden als diese, oder wenn eine unterschiedliche Behandlung fehlt, die zur
 tatsächlichen Gleichstellung Behinderter und nicht Behinderter notwendig ist.
-3 Eine Benachteiligung beim Zugang zu einer Baute, einer Anlage, einer Wohnung
-
-oder einer Einrichtung oder einem Fahrzeug des öffentlichen Verkehrs liegt vor,
-wenn der Zugang für Behinderte aus baulichen Gründen nicht oder nur unter erschwerenden Bedingungen möglich ist.
 
 AS 2003 4487
 1
 SR 101
 2
 BBl 2001 1715
+3
+Fassung gemäss Anhang Ziff. 3 des BG vom 20. Juni 2014 über die Weiterbildung, in
+Kraft seit 1. Jan. 2017 (AS 2016 689; BBl 2013 3729).
+4
+Fassung gemäss Anhang Ziff. 3 des BG vom 20. Juni 2014 über die Weiterbildung, in
+Kraft seit 1. Jan. 2017 (AS 2016 689; BBl 2013 3729).
 
 1
 
@@ -65,6 +67,10 @@ BBl 2001 1715
 
 Grundrechte
 
+3 Eine Benachteiligung beim Zugang zu einer Baute, einer Anlage, einer Wohnung
+
+oder einer Einrichtung oder einem Fahrzeug des öffentlichen Verkehrs liegt vor,
+wenn der Zugang für Behinderte aus baulichen Gründen nicht oder nur unter erschwerenden Bedingungen möglich ist.
 4 Eine Benachteiligung
 
 bei der Inanspruchnahme einer Dienstleistung liegt vor,
@@ -88,12 +94,12 @@ Geltungsbereich
 
 Das Gesetz gilt für:
 
-3
-4
 5
 6
 7
 8
+9
+10
 
 2
 
@@ -108,25 +114,15 @@ b.
 öffentlich zugängliche Einrichtungen des öffentlichen Verkehrs (Bauten,
 Anlagen, Kommunikationssysteme, Billettbezug) und Fahrzeuge, die einem
 der folgenden Gesetze unterstehen:
-1. dem Eisenbahngesetz vom 20. Dezember 19573,
-2. dem Bundesgesetz vom 20. März 19984 über die Schweizerischen Bundesbahnen,
-3. dem Personenbeförderungsgesetz vom 18. Juni 19935, ausgenommen
+1. dem Eisenbahngesetz vom 20. Dezember 19575,
+2. dem Bundesgesetz vom 20. März 19986 über die Schweizerischen Bundesbahnen,
+3. dem Personenbeförderungsgesetz vom 18. Juni 19937, ausgenommen
 die Skilifte sowie Sesselbahnen und Gondelbahnen mit weniger als
 neun Plätzen pro Transporteinheit,
-4. dem Bundesgesetz vom 29. März 19506 über die Trolleybusunternehmungen,
-5. dem Bundesgesetz vom 3. Oktober 19757 über die Binnenschifffahrt,
+4. dem Bundesgesetz vom 29. März 19508 über die Trolleybusunternehmungen,
+5. dem Bundesgesetz vom 3. Oktober 19759 über die Binnenschifffahrt,
 oder
-6. dem Luftfahrtgesetz vom 21. Dezember 19488;
-
-c.
-
-Wohngebäude mit mehr als acht Wohneinheiten, für welche nach Inkrafttreten dieses Gesetzes eine Bewilligung für den Bau oder für die Erneuerung
-erteilt wird;
-
-d.
-
-Gebäude mit mehr als 50 Arbeitsplätzen, für welche nach Inkrafttreten dieses Gesetzes eine Bewilligung für den Bau oder für die Erneuerung erteilt
-wird;
+6. dem Luftfahrtgesetz vom 21. Dezember 194810;
 
 SR 742.101
 SR 742.31
@@ -139,16 +135,26 @@ Behindertengleichstellungsgesetz
 
 151.3
 
-e.9 grundsätzlich von jedermann beanspruchbare Dienstleistungen Privater, der
-Unternehmen, die eine Infrastrukturkonzession nach Artikel 5 des Eisenbahngesetzes vom 20. Dezember 195710 oder eine Personenbeförderungskonzession nach Artikel 6 des Personenbeförderungsgesetzes vom 20. März
-200911 benötigen, weiterer konzessionierter Unternehmen und des Gemeinwesens;
+c.
+
+Wohngebäude mit mehr als acht Wohneinheiten, für welche nach Inkrafttreten dieses Gesetzes eine Bewilligung für den Bau oder für die Erneuerung
+erteilt wird;
+
+d.
+
+Gebäude mit mehr als 50 Arbeitsplätzen, für welche nach Inkrafttreten dieses Gesetzes eine Bewilligung für den Bau oder für die Erneuerung erteilt
+wird;
+
+e.11 grundsätzlich von jedermann beanspruchbare Dienstleistungen Privater, der
+Unternehmen, die eine Infrastrukturkonzession nach Artikel 5 des Eisenbahngesetzes vom 20. Dezember 195712 oder eine Personenbeförderungskonzession nach Artikel 6 des Personenbeförderungsgesetzes vom 20. März
+200913 benötigen, weiterer konzessionierter Unternehmen und des Gemeinwesens;
 f.
 
 Aus- und Weiterbildung;
 
 g.
 
-Arbeitsverhältnisse nach dem Bundespersonalgesetz vom 24. März 200012.
+Arbeitsverhältnisse nach dem Bundespersonalgesetz vom 24. März 200014.
 
 Art. 4
 
@@ -175,23 +181,10 @@ Dienstleistungen Privater
 Private, die Dienstleistungen öffentlich anbieten, dürfen Behinderte nicht auf Grund
 ihrer Behinderung diskriminieren.
 
-2. Abschnitt: Rechtsansprüche und Verfahren
-Art. 7
-
-Rechtsansprüche bei Bauten, Einrichtungen oder Fahrzeugen
-
-1 Wer im Sinne von Artikel 2 Absatz 3 benachteiligt wird, kann im Falle eines
-
-Neubaus oder einer Erneuerung einer Baute oder Anlage im Sinne von Artikel 3
-Buchstaben a, c und d:
-a.
-
-9
-10
 11
 12
-
-während des Baubewilligungsverfahrens von der zuständigen Behörde verlangen, dass die Benachteiligung unterlassen wird;
+13
+14
 
 Fassung gemäss Anhang Ziff. 1 des BG vom 26. Sept. 2014, in Kraft seit 1. Juli 2016
 (AS 2016 2131; BBl 2013 4975).
@@ -205,6 +198,19 @@ SR 172.220.1
 
 Grundrechte
 
+2. Abschnitt: Rechtsansprüche und Verfahren
+Art. 7
+
+Rechtsansprüche bei Bauten, Einrichtungen oder Fahrzeugen
+
+1 Wer im Sinne von Artikel 2 Absatz 3 benachteiligt wird, kann im Falle eines
+
+Neubaus oder einer Erneuerung einer Baute oder Anlage im Sinne von Artikel 3
+Buchstaben a, c und d:
+a.
+
+während des Baubewilligungsverfahrens von der zuständigen Behörde verlangen, dass die Benachteiligung unterlassen wird;
+
 b.
 
 nach Abschluss des Baubewilligungsverfahrens ausnahmsweise im Zivilverfahren einen Rechtsanspruch auf Beseitigung geltend machen, wenn das
@@ -214,14 +220,14 @@ nicht erkennbar war.
 2 Wer im Sinne von Artikel 2 Absatz 3 benachteiligt wird, kann im Falle einer
 
 Einrichtung oder eines Fahrzeuges des öffentlichen Verkehrs im Sinne von Artikel 3
-Buchstabe b bei der zuständigen Behörde verlangen, dass das konzessionierte Unternehmen die Benachteiligung beseitigt oder unterlässt.13
+Buchstabe b bei der zuständigen Behörde verlangen, dass das konzessionierte Unternehmen die Benachteiligung beseitigt oder unterlässt.15
 Art. 8
 
 Rechtsansprüche bei Dienstleistungen
 
 1 Wer durch ein konzessioniertes Unternehmen oder das Gemeinwesen im Sinne von
 
-Artikel 2 Absatz 4 benachteiligt wird, kann beim Gericht oder bei der Verwaltungsbehörde verlangen, dass der Anbieter der Dienstleistung die Benachteiligung beseitigt oder unterlässt.14
+Artikel 2 Absatz 4 benachteiligt wird, kann beim Gericht oder bei der Verwaltungsbehörde verlangen, dass der Anbieter der Dienstleistung die Benachteiligung beseitigt oder unterlässt.16
 2 Wer durch das Gemeinwesen im Sinne von Artikel 2 Absatz 5 benachteiligt wird,
 
 kann beim Gericht oder bei der Verwaltungsbehörde verlangen, dass das Gemeinwesen die Benachteiligung beseitigt oder unterlässt.
@@ -239,15 +245,21 @@ die sich auf eine grosse Zahl Behinderter auswirken, geltend machen.
 2 Der Bundesrat bezeichnet die zur Beschwerde berechtigten Organisationen.
 3 Diesen Organisationen steht ein Beschwerderecht zu:
 
-13
-14
+a.
+
 15
+16
 
 4
 
-a.
-
 bei Zivilverfahren zur Feststellung einer Diskriminierung im Sinne von Artikel 6;
+
+Fassung gemäss Ziff. I 1 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+Fassung gemäss Ziff. I 1 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+
+Behindertengleichstellungsgesetz
+
+151.3
 
 b.
 
@@ -257,32 +269,20 @@ c.
 
 bei Verfahren der Bundesbehörden zur Plangenehmigung sowie zur Zulassung oder Prüfung von Fahrzeugen nach:
 1. Artikel 13 Absatz 1 des Strassenverkehrsgesetzes vom 19. Dezember
-195815,
-
-Fassung gemäss Ziff. I 1 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-Fassung gemäss Ziff. I 1 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-SR 741.01
-
-Behindertengleichstellungsgesetz
-
-151.3
-
-2.
-3.
-
-Artikel 18 und 18w des Eisenbahngesetzes vom 20. Dezember 195716,
-Artikel 11 und 13 des Bundesgesetzes vom 29. März 195017 über die
+195817,
+2. Artikel 18 und 18w des Eisenbahngesetzes vom 20. Dezember 195718,
+3. Artikel 11 und 13 des Bundesgesetzes vom 29. März 195019 über die
 Trolleybusunternehmungen,
-4. Artikel 8 des Bundesgesetzes vom 3. Oktober 197518 über die Binnenschifffahrt,
-5. Artikel 37 des Luftfahrtgesetzes vom 21. Dezember 194819,
-6.20 Artikel 9 des Seilbahngesetzes vom 23. Juni 200621;
+4. Artikel 8 des Bundesgesetzes vom 3. Oktober 197520 über die Binnenschifffahrt,
+5. Artikel 37 des Luftfahrtgesetzes vom 21. Dezember 194821,
+6.22 Artikel 9 des Seilbahngesetzes vom 23. Juni 200623;
 
 d.
 
 gegen Verfügungen der Bundesbehörden über die Erteilung von Konzessionen nach:
 1. Artikel 28 und 30 des Luftfahrtgesetzes vom 21. Dezember 1948,
-2. Artikel 14 des Fernmeldegesetzes vom 30. April 199722.
-3. Artikel 10 des Bundesgesetzes vom 21. Juni 199123 über Radio und
+2. Artikel 14 des Fernmeldegesetzes vom 30. April 199724.
+3. Artikel 10 des Bundesgesetzes vom 21. Juni 199125 über Radio und
 Fernsehen.
 
 4 Die Behörde eröffnet Verfügungen nach Absatz 3 Buchstaben c und d, die Gegen-
@@ -295,19 +295,7 @@ Verfügung so geändert wird, dass Behinderte dadurch benachteiligt werden.
 
 Gesuch nach Absatz 4 mitzuteilen. Eine Organisation ist nur beschwerdebefugt,
 wenn sie sich am Einspracheverfahren beteiligt hat.
-Art. 10
 
-Unentgeltlichkeit des Verfahrens
-
-1 Die Verfahren nach den Artikeln 7 und 8 sind unentgeltlich.
-2 Einer Partei, die sich mutwillig oder leichtsinnig verhält, können Verfahrenskosten
-
-auferlegt werden.
-3 Für das Verfahren vor dem Bundesgericht richten sich die Gerichtskosten nach
-
-dem Bundesgerichtsgesetz vom 17. Juni 200524.25
-
-16
 17
 18
 19
@@ -318,6 +306,7 @@ dem Bundesgerichtsgesetz vom 17. Juni 200524.25
 24
 25
 
+SR 741.01
 SR 742.101
 SR 744.21
 SR 747.201
@@ -326,15 +315,23 @@ Fassung gemäss Ziff. I 1 des BG vom 16. März 2012 über den zweiten Schritt de
 SR 743.01
 SR 784.10
 SR 784.40
-SR 173.110
-Fassung gemäss Anhang Ziff. 5 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
 5
 
 151.3
+Art. 10
 
 Grundrechte
+
+Unentgeltlichkeit des Verfahrens
+
+1 Die Verfahren nach den Artikeln 7 und 8 sind unentgeltlich.
+2 Einer Partei, die sich mutwillig oder leichtsinnig verhält, können Verfahrenskosten
+
+auferlegt werden.
+3 Für das Verfahren vor dem Bundesgericht richten sich die Gerichtskosten nach
+
+dem Bundesgerichtsgesetz vom 17. Juni 200526.27
 
 3. Abschnitt: Verhältnismässigkeit
 Art. 11
@@ -378,12 +375,17 @@ Investitionsplanung der Unternehmen des öffentlichen Verkehrs zu beachten.
 3 Das Gericht oder die Verwaltungsbehörde verpflichtet das konzessionierte Unter-
 
 nehmen oder das Gemeinwesen, eine angemessene Ersatzlösung anzubieten, wenn
-es oder sie nach Artikel 11 Absatz 1 darauf verzichtet, die Beseitigung einer Benachteiligung anzuordnen.26
+es oder sie nach Artikel 11 Absatz 1 darauf verzichtet, die Beseitigung einer Benachteiligung anzuordnen.28
 
 26
+27
+28
 
 6
 
+SR 173.110
+Fassung gemäss Anhang Ziff. 5 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 Fassung gemäss Ziff. I 1 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
 
 Behindertengleichstellungsgesetz
@@ -401,7 +403,7 @@ Behinderten anzubieten. Bei allen Arbeitsverhältnissen und auf allen Ebenen, na
 2 Absatz 1
 
 gilt für Arbeitgeber nach Artikel 3 des Bundespersonalgesetzes vom
-24. März 200027.
+24. März 200029.
 
 Art. 14
 
@@ -433,10 +435,10 @@ Vorschriften über technische Normen
 
 1 Um ein behindertengerechtes öffentliches Verkehrssystem sicherzustellen, erlässt
 
-der Bundesrat für die konzessionierten Unternehmen Vorschriften über die Gestaltung:28
+der Bundesrat für die konzessionierten Unternehmen Vorschriften über die Gestaltung:30
 
-27
-28
+29
+30
 
 a.
 
@@ -613,11 +615,10 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:29
+Datum des Inkrafttretens:31 1. Jan. 2004
 Anhang Ziff. 2 und 3: 1. Jan. 2005
-alle übrigen Bestimmungen: 1. Jan. 2004
 
-29
+31
 
 10
 
@@ -631,9 +632,9 @@ Anhang
 
 Änderung bisherigen Rechts
 Die nachstehenden Erlasse werden wie folgt geändert:
-…30
+…32
 
-30
+32
 
 Die Änderungen können unter AS 2003 4487 konsultiert werden.
 
