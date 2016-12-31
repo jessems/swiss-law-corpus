@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "642.11"
 title: "LOI sur les impôts directs cantonaux"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/113607/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/113638/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20913"
 format: "pdf"
 ---
 
-Adopté le 04.07.2000, entrée en vigueur le 01.01.2001 - Etat au 01.01.2016 (en vigueur)
+Adopté le 04.07.2000, entrée en vigueur le 01.01.2001 - Etat au 01.01.2017 (en vigueur)
 
 LOI
 sur les impôts directs cantonaux
@@ -138,7 +138,7 @@ SECTION III
 ETENDUE DE L'ASSUJETTISSEMENT
 
 Art. 6
-Etendue de l'assujettissement
+Etendue de l'assujettissement36
 1
 L'assujettissement fondé sur un rattachement personnel est illimité; il ne s'étend toutefois pas aux entreprises, aux
 établissements stables et aux immeubles situés hors du canton.
@@ -158,16 +158,15 @@ par l'établissement stable à l'étranger ne devra être prise en considératio
 l'impôt en Suisse. Dans toutes les autres hypothèses, les pertes subies à l'étranger ne doivent être prises en considération en
 Suisse que lors de la détermination du taux de l'impôt. Les dispositions prévues dans les conventions visant à éviter la
 double imposition sont réservées.
-5
-Les pertes provenant d'un autre canton mises à charge du revenu imposable dans le canton peuvent être déduites, au cours
-des sept années qui suivent, des revenus acquis dans cet autre canton; dans ce cas, le montant de la perte reportée est
-imposable dans le canton, au taux du revenu global ou au moins, au taux correspondant au montant reporté.
 
 Impôts cantonaux sur le revenu et la fortune
 
-SECTION IV
-
 642.11
+
+5
+
+…
+SECTION IV
 
 CALCUL DE L'IMPÔT EN CAS D'ASSUJETTISSEMENT PARTIEL
 
@@ -429,7 +428,7 @@ L. impôts directs cantonaux
 PRODUIT DE L'ACTIVITÉ LUCRATIVE DÉPENDANTE
 
 Art. 20
-Principe 26, 30
+Principe 26, 30, 36
 1
 Sont imposables tous les revenus provenant d'une activité exercée dans le cadre de rapports de travail, qu'elle soit régie
 par le droit privé ou par le droit public, y compris les revenus accessoires, tels que les indemnités pour prestations
@@ -437,7 +436,7 @@ spéciales, les commissions, les allocations, les primes pour ancienneté de ser
 tantièmes, les avantages appréciables en argent dérivant de participations de collaborateur et les autres avantages
 appréciables en argent.
 1bis
-Quel que soit leur montant, les frais de formation et de perfectionnement à des fins professionnelles assumés par
+Quel que soit leur montant, les frais de formation et de formation continue à des fins professionnelles assumés par
 l’employeur, frais de reconversion compris, ne constituent pas des avantages appréciables en argent au sens de l’alinéa 1.
 2
 Les versements de capitaux provenant d'une institution de prévoyance en relation avec une activité dépendante et les
@@ -768,7 +767,7 @@ SECTION III
 ACTIVITÉ LUCRATIVE INDÉPENDANTE
 
 Art. 31
-En général30
+En général30, 36
 1
 Les contribuables exerçant une activité lucrative indépendante peuvent déduire les frais qui sont justifiés par l'usage
 commercial ou professionnel.
@@ -779,7 +778,7 @@ b. les pertes effectives sur des éléments de la fortune commerciale, à condit
 c. les versements à des institutions de prévoyance en faveur du personnel de l'entreprise, à condition que toute
 utilisation contraire à leur but soit exclue ;
 d. les intérêts des dettes commerciales ainsi que les intérêts versés sur les participations visées à l'article 21, alinéa 2 ;
-e. les frais de formation et de perfectionnement à des fins professionnelles du personnel de l'entreprise, frais de
+e. les frais de formation et de formation continue à des fins professionnelles du personnel de l'entreprise, frais de
 reconversion compris.
 3
 
@@ -869,7 +868,7 @@ SECTION V
 DÉDUCTIONS GÉNÉRALES
 
 Art. 37
-Déductions générales 4, 8, 15, 21, 29, 30
+Déductions générales 4, 8, 15, 21, 29, 30, 34, 36
 1
 Sont déduits du revenu :
 a. les intérêts passifs privés à concurrence du rendement imposable de la fortune au sens des articles 23, 23a et 24,
@@ -929,7 +928,7 @@ politiques,
 k. un montant de 7'000 francs au maximum pour chaque enfant dont la garde est assurée par un tiers, si l'enfant a moins
 de 14 ans et vit dans le mêmeménage que le contribuable assurant son entretien et si les frais de garde, documentés, ont un
 lien de causalité direct avec l'activité lucrative, la formation ou l'incapacité de gain du contribuable ;
-l. les frais de formation et de perfectionnement à des fins professionnelles, frais de reconversion compris, jusqu'à
+l. les frais de formation et de formation continue à des fins professionnelles, frais de reconversion compris, jusqu'à
 concurrence de 12'000 francs pour autant que le contribuable remplisse l'une des conditions suivantes :
 1. il est titulaire d'un diplôme du degré secondaire II,
 2. il a atteint l'âge de 20 ans et suit une formation visant à l'obtention d'un dimplôme autre qu'un premier diplôme du
@@ -987,7 +986,7 @@ seule à ses besoins, pour autant que l'aide atteigne au moins ce montant et qu'
 application des articles 37, alinéa 1, lettre c et 43.
 Art. 41 15, 21 …
 Art. 42
-Déduction pour contribuable modeste 7, 21
+Déduction pour contribuable modeste 7, 21, 34
 1
 Une déduction supplémentaire de 14'300 francs est accordée au contribuable dont le revenu net, diminué des éventuelles
 déductions prévues aux articles 37, alinéa 1, lettre k, 39 et 40, n'excède pas 14'399 francs.
@@ -1907,7 +1906,7 @@ prépondérante, à des entreprises qui leur sont proches sont évaluées au pri
 production majoré d'une marge appropriée ou à leur prix de vente final actuel diminué d'une marge de bénéfice; le résultat
 de chaque entreprise est ajusté en conséquence.
 Art. 95
-Charges justifiées par l'usage commercial 8, 30
+Charges justifiées par l'usage commercial 8, 30, 36
 1
 Les charges justifiées par l'usage commercial comprennent également :
 a. les impôts cantonaux, communaux et fédéraux, mais pas les amendes fiscales ;
@@ -1919,7 +1918,7 @@ jusqu'à concurrence de 20% du bénéfice net. Les dons en faveur de la Conféd�
 de leurs établissements (art. 90, al. 1, let. a) à c) sont déductibles dans la même mesure;
 d. les rabais, escomptes, bonifications et ristournes accordés sur la contre-valeur de livraisons et de prestations, ainsi
 que les parts de bénéfice des compagnies d'assurances destinées à être réparties entre les assurés ;
-e. les frais de formation et de perfectionnement à des fins professionnelles du personnel de l'entreprise, frais de
+e. les frais de formation et de formation continue à des fins professionnelles du personnel de l'entreprise, frais de
 reconversion compris.
 2
 
@@ -2050,6 +2049,11 @@ recettes ; les autres dépenses ne peuvent l'être que dans la mesure où elles 
 3
 Les placements collectifs qui possèdent des immeubles en propriété directe sont soumis à l’impôt sur le bénéfice pour le
 rendement de ces immeubles.
+Art. 103a
+Personnes morales poursuivant des buts idéaux32
+1
+Sont exonérés de l'impôt les bénéfices des personnes morales qui poursuivent des buts idéaux pour autant qu'ils
+n'excèdent pas 20'000 francs et qu'ils soient affectés exclusivement et irrévocablement à ces buts.
 Art. 104
 Déduction des pertes 1
 1
@@ -2070,7 +2074,7 @@ Calcul de l'impôt
 SOCIÉTÉS DE CAPITAUX ET COOPÉRATIVES
 
 Art. 105
-Taux28
+Taux28, 33
 1
 L'impôt sur le bénéfice des sociétés de capitaux et des sociétés coopératives est de 8,5% du bénéfice net.
 Art. 106
@@ -2123,7 +2127,7 @@ SECTION II
 RÉGIMES SPÉCIAUX
 
 Art. 108
-Sociétés de participations
+Sociétés de participations33
 1
 Les sociétés de capitaux et les sociétés coopératives dont le but statutaire principal consiste à gérer durablement des
 participations et qui n'ont pas d'activité commerciale en Suisse ne paient pas d'impôt sur le bénéfice net lorsque ces
@@ -2131,7 +2135,7 @@ participations ou leur rendement représentent au moins deux tiers du total des 
 immeubles de ces sociétés est imposable au barème fixé à l'article 105, compte tenu des déductions correspondant à une
 charge hypothécaire usuelle.
 Art. 109
-Sociétés de base
+Sociétés de base33
 1
 Les sociétés de capitaux, les sociétés coopératives et les fondations qui ont en Suisse une activité administrative, mais pas
 d'activité commerciale, paient l'impôt sur le bénéfice comme suit:
@@ -2166,12 +2170,12 @@ MORALES ET PLACEMENTS COLLECTIFS POUR
 LEURS IMMEUBLES EN PROPRIÉTÉ DIRECTE
 
 Art. 111
-Associations, fondations, autres personnes morales et placements collectifs de capitaux 12
+Associations, fondations, autres personnes morales et placements collectifs de capitaux 12, 32
 1
 L'impôt sur le bénéfice des associations, fondations, autres personnes morales et placements collectifs de capitaux qui
 possèdent des immeubles en propriété directe est de 4.75% du bénéfice net.
 2
-Le bénéfice n'est pas imposé lorsqu'il n'atteint pas 12'500 francs.
+Le bénéfice n'est pas imposé lorsqu'il n'excède pas 20'000 francs.
 
 TITRE III
 
@@ -2238,13 +2242,13 @@ Chapitre II
 Calcul de l'impôt
 
 Art. 117
-Régimes spéciaux
+Régimes spéciaux33
 1
 Pour les personnes morales définies aux articles 108 et 109, le capital propre imposable comprend le capital-actions ou le
 capital social libéré, les réserves ouvertes et la part des réserves latentes qui auraient été constituées au moyen de bénéfices
 imposés, si l'impôt sur le bénéfice était prélevé.
 Art. 118
-Taux 3, 9, 12, 20, 23
+Taux 3, 9, 12, 20, 23, 33
 1
 L'impôt sur le capital est de 0.3‰ du capital propre imposable.
 2
@@ -2257,7 +2261,7 @@ L'impôt sur le capital des associations, fondations, autres personnes morales e
 en propriété directe est perçu aux taux prévus à l'article 59. Le capital propre n'est pas imposé lorsqu'il n'atteint
 pas 50'000 francs.
 Art. 118a
-Imputation de l'impôt 15
+Imputation de l'impôt 15, 33
 1
 L'impôt sur le bénéfice dû par les sociétés de capitaux et les sociétés coopératives, à l'exception des sociétés de
 participations imposées selon l'article 108, est imputé sur l'impôt sur le capital.
@@ -2336,7 +2340,7 @@ Les immeubles sont comptés pour le montant de leur estimation fiscale.
 Lorsque l'entreprise s'exploite dans des immeubles appartenant à autrui, les loyers, capitalisés au taux de 10%, sont
 ajoutés aux capitaux investis.
 Art. 126
-Taux 3, 12, 28
+Taux 3, 12, 28, 33
 1
 L'impôt minimum se calcule au taux de 0,13‰ sur les recettes brutes provenant du commerce de gros, de 0,36‰ sur
 celles des entreprises de fabrication et de 0,72‰ sur les autres recettes brutes.
@@ -4116,63 +4120,68 @@ Chapitre V
 Prescription de la poursuite pénale
 
 Art. 254
-Prescription de la poursuite pénale
+Prescription de la poursuite pénale36
 1
 La poursuite pénale se prescrit :
-a. en cas de violation des obligations de procédure par deux ans et en cas de tentative de soustraction d'impôt par
-quatre ans à compter de la clôture définitive de la procédure au cours de laquelle la violation des obligations de
-procédure ou la tentative de soustraction a été commise;
-b. en cas de soustraction d'impôt consommée, par dix ans à compter de la fin de la période fiscale pour laquelle la
-taxation n'a pas été effectuée ou l'a été de façon incomplète, ou pour laquelle l'impôt à la source n'a pas été perçu
-conformément à la loi, ou par dix ans à compter de la fin de l'année civile au cours de laquelle une restitution
-d'impôt illégale ou une remise d'impôt injustifiée a été obtenue, ou des biens ont été dissimulés ou distraits dans la
-procédure d'inventaire.
+a. en cas de violation des obligations de procédure par trois ans et en cas de tentative de soustraction d’impôt par six
+ans à compter de la clôture définitive de la procédure au cours de laquelle la violation des obligations de procédure
+ou la tentative de soustraction a été commise ;
+b. en cas de soustraction d’impôt consommée, par dix ans :
+1. à compter de la fin de la période fiscale pour laquelle la taxation n’a pas été effectuée ou l’a été de façon
+incomplète, ou pour laquelle l’impôt à la source n’a pas été perçu conformément à la loi (art. 242, al. 1) ;
+2. à compter de la fin de l’année civile au cours de laquelle une restitution d’impôt illégale ou une remise d’impôt
+injustifiée a été obtenue (art. 242, al. 1), ou des biens successoraux dissimulés ou distraits dans la procédure
+d’inventaire (art. 245, al. 1 à 3).
 2
-La prescription est interrompue par tout acte de procédure tendant à la poursuite du contribuable ou de l'une des personnes
-visées à l'article 244. L'interruption est opposable tant au contribuable qu'à ces autres personnes. Un nouveau délai
-commence à courir à chaque interruption; la prescription ne peut toutefois être prolongée de plus de la moitié de sa durée
-initiale.
+La prescription ne court plus si une décision a été rendue par l’autorité cantonale compétente (art. 251, al. 1) avant
+l’échéance du délai de prescription.
 
 Chapitre VI
 
 Perception et prescription des amendes et des frais
 
 Art. 255
-Perception et prescription des amendes et des frais
+Perception et prescription des amendes et des frais36
 1
 Les amendes et les frais résultant de la procédure pénale sont perçus selon les dispositions de la cinquième partie, titre
 neuvième.
+2
+La perception des amendes et des frais se prescrit par cinq ans à compter de l’entrée en force de la taxation.
 
 642.11
-2
 
 L. impôts directs cantonaux
 
-Pour la prescription, l'article 238 s'applique par analogie.
+3
+
+La suspension et l’interruption de la prescription sont régies par l’article 170, alinéas 2 et 3.
+La prescription est acquise dans tous les cas dix ans après la fin de l’année au cours de laquelle les impôts ont été fixés
+définitivement.
+4
 
 TITRE II
 
 DÉLITS
 
 Art. 256
-Usage de faux 18
+Usage de faux 18, 36
 1
-Celui qui, dans le but de commettre une soustraction d'impôt au sens des articles 242 à 244, fait usage de titres faux,
-falsifiés ou inexacts quant à leur contenu, dans le dessein de tromper l'autorité fiscale,
-sera puni de l'emprisonnement ou de l'amende jusqu'à 30'000 francs.
+Celui qui, dans le but de commettre une soustraction d’impôt au sens des art. 242 à 244, fait usage de titres faux, falsifiés
+ou inexacts quant à leur contenu, tels que des livres comptables, des bilans, des comptes de résultat ou des certificats de
+salaire et autres attestations de tiers dans le dessein de tromper l’autorité fiscale, est puni d’une peine privative de liberté de
+trois ans au plus ou d’une peine pécuniaire. Une peine avec sursis peut être assortie d’une amende de 10 000 francs au plus.
 2
-
 La répression de la soustraction d'impôt est réservée.
+3
 En cas de dénonciation spontanée d'une soustraction d'impôt au sens des articles 242, alinéa 3, ou 248a, alinéa 1, il est
 renoncé à la poursuite pénale pour toutes les autres infractions commises dans le but de soustraire des impôts. Cette
 disposition s'applique également aux cas visés aux articles 244, alinéa 4, et 248a, alinéas 3 et 4.
-3
-
 Art. 257
-Détournement de l'impôt à la source 18
+Détournement de l'impôt à la source 18, 36
 1
-Celui qui, tenu de percevoir l'impôt à la source, détourne les montants perçus à son profit ou à celui d'un tiers est puni de
-l'emprisonnement ou de l'amende jusqu'à 30'000 francs.
+Celui qui, tenu de percevoir l’impôt à la source, détourne les montants perçus à son profit ou à celui d’un tiers est puni
+d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire. Une peine avec sursis peut être assortie
+d’une amende de 10 000 francs au plus.
 2
 En cas de dénonciation spontanée au sens des articles 242, alinéa 3, ou 248a, alinéa 1, il est renoncé à la poursuite pénale
 pour détournement de l'impôt à la source et pour les autres infractions commises dans le but de détourner des impôts à la
@@ -4190,18 +4199,17 @@ Autorités compétentes
 Le Département des Finances est l'autorité compétente pour la dénonciation des délits fiscaux. Il peut déléguer sa
 compétence à l'Administration cantonale des impôts.
 Art. 260
-Pourvoi en nullité au Tribunal fédéral
+Recours en matière pénale devant le Tribunal fédéral36
 1
-Les décisions de la dernière instance cantonale peuvent faire l'objet d'un pourvoi en nullité devant le Tribunal fédéral.
+Les décisions de la dernière instance cantonale peuvent faire l'objet d'un recours en matière pénale devant le Tribunal
+fédéral.
 Art. 261
-Prescription de la poursuite pénale
+Prescription de la poursuite pénale36
 1
-La poursuite pénale des délits fiscaux se prescrit par dix ans à compter du jour où le délinquant a exercé sa dernière
-activité coupable.
+La poursuite pénale des délits fiscaux se prescrit par quinze ans à compter du jour où l’auteur a commis sa dernière
+infraction.
 2
-La prescription est interrompue par tout acte de procédure tendant à poursuivre l'auteur du délit, l'instigateur ou le
-complice. L'interruption est opposable à chacune de ces personnes. Un nouveau délai commence à courir à chaque
-interruption; la prescription ne peut toutefois être prolongée de plus de cinq ans.
+La prescription ne court plus si un jugement de première instance a été rendu avant l’échéance du délai de prescription.
 
 Partie VII
 
@@ -4224,6 +4232,11 @@ Valeur locative
 Lors de l'entrée en vigueur de la présente loi, le recensement fédéral des bâtiments et logements de 1990 constituera la
 statistique des loyers prévue par l'article 25, alinéa 2. Le règlement du Conseil d'Etat sur la détermination de la valeur
 locative A, dans sa teneur au 31 décembre 2000, déterminera l'adaptation prévue à l'article 25, alinéa 2 dernière phrase.
+
+Impôts cantonaux sur le revenu et la fortune
+
+642.11
+
 Art. 264
 Gains immobiliers - report d'imposition
 1
@@ -4232,11 +4245,6 @@ lettres d et e, et 46 bis de la loi du 26 novembre 1956 sur les impôts directs 
 exclusivement selon la loi en vigueur lors de l'aliénation. Pour le gain immobilier réalisé lors du report d'imposition et non
 imposé en vertu des articles précités, la date d'acquisition de l'immeuble cédé est déterminante pour calculer la durée de
 possession.
-
-Impôts cantonaux sur le revenu et la fortune
-
-642.11
-
 Art. 265
 Gains immobiliers - prix de revient de l'immeuble
 1
@@ -4304,6 +4312,11 @@ du présent article. La réserve non imposée est dissoute sans incidence fiscal
 4
 Si l'exercice commercial se termine après l'entrée en vigueur de la présente loi, l'impôt sur le bénéfice est fixé pour cet
 exercice commercial selon le nouveau droit.
+
+642.11
+
+L. impôts directs cantonaux
+
 Art. 271
 Taxation annuelle 1
 1
@@ -4315,11 +4328,6 @@ Passage à la taxation annuelle 1
 1
 Les règles relatives au passage à la taxation annuelle des personnes physiques visent les contribuables qui sont assujettis à
 l'impôt dans le canton au début de l'année 2003 et qui l'étaient déjà lors de la période fiscale 2001/2002.
-
-642.11
-
-L. impôts directs cantonaux
-
 Art. 273
 Revenus extraordinaires 1
 1
@@ -4383,7 +4391,13 @@ d'imposition bisannuel praenumerando. Elle a pour but en particulier de détermi
 extraordinaires des articles 273 et 275, de demander le remboursement de l'impôt anticipé, de procéder aux
 communications AVS pour les indépendants et pour les personnes sans activité lucrative et de déceler les cas de taxation
 intermédiaire.
+
+Impôts cantonaux sur le revenu et la fortune
+
+642.11
+
 2
+
 En règle générale, la formule de déclaration d'impôt pour la période fiscale de l'année de passage à la taxation annuelle
 (2003) doit être déposée en 2004.
 Art. 277a
@@ -4392,13 +4406,7 @@ Principes régissant l'établissement des barèmes de l'impôt à la source 3, 2
 Pour la période fiscale 2004, les coefficients cantonal et communal prévus à l'article 132, alinéa 2, dernière phrase, sont
 déterminés par le décret du 2 juillet 2003 réglant les détails suite à la suppression du compte de régulation et de l'aide
 scolaire aux communes dans le cadre du projet EtaCom (bascule) A.
-
-Impôts cantonaux sur le revenu et la fortune
-
-642.11
-
 2
-
 Pour la période fiscale 2011, les coefficients cantonal et communal prévus à l'article 132, alinéa 2, dernière phrase, sont
 ceux fixés par l'article 9 du décret du 15 juin 2010 fixant pour les années 2011 à 2018 les modalités d'application de la loi
 sur les péréquations intercommunalesB.
@@ -4411,7 +4419,7 @@ Rappel d'impôt 18
 1
 Les dispositions sur le rappel d'impôt de l'ancien droit s'appliquent aux successions ouvertes avant le 1er janvier 2010.
 Art. 277c
-Taux de l'impôt sur le bénéfice des sociétés de capitaux et coopératives28, 31
+Taux de l'impôt sur le bénéfice des sociétés de capitaux et coopératives28, 31, 32, 33
 1
 L'impôt sur le bénéfice des sociétés de capitaux et des sociétés coopératives est de 9,5% du bénéfice net jusqu'à la fin de
 la période fiscale 2013.
@@ -4422,8 +4430,12 @@ de 9% du bénéfice net.
 Pour la période fiscale 2016, l’impôt sur le bénéfice des sociétés de capitaux et des sociétés coopératives est de 8,5% du
 bénéfice net. Toutefois, le taux est de 9% pour les bénéfices indiqués aux articles 108, 2e phrase, 109, alinéa 1, lettres b et c,
 et 109, alinéa 2.
+4
+Pour les périodes fiscales 2017 et 2018, l'impôt sur le bénéfice des sociétés de capitaux et des sociétés coopératives est
+de 8% du bénéfice net. Toutefois, le taux est de 9% pour les bénéfices indiqués aux articles 108, 2e phrase, 109, alinéa 1,
+lettres b et c, et 109, alinéa 2.
 Art. 277d
-Taux de l'impôt minimum28, 31
+Taux de l'impôt minimum28, 31, 32, 33
 1
 L'impôt minimum se calcule :
 a. jusqu'à la fin de la période fiscale 2013, au taux de 0,15‰ sur les recettes brutes provenant du commerce de gros,
@@ -4431,7 +4443,9 @@ de 0,4‰ sur celles des entreprises de fabrication et de 0,8‰ sur les autres 
 b. pour les périodes fiscales 2014 et 2015, au taux de 0,14‰ sur les recettes brutes provenant du commerce de gros,
 de 0,38‰ sur celles des entreprises de fabrication et de 0,76‰ sur les autres recettes brutes ;
 c. pour la période fiscale 2016, au taux de 0,13‰ sur les recettes brutes provenant du commerce de gros, de 0,36‰ sur
-celles des entreprises de fabrication et de 0,72‰ sur les autres recettes brutes.
+celles des entreprises de fabrication et de 0,72‰ sur les autres recettes brutes ;
+d. pour les périodes fiscales 2017 et 2018, au taux de 0,12‰ sur les recettes brutes provenant du commerce de gros,
+de 0,32‰ sur celles des entreprises de fabrication et de 0,68‰ sur les autres recettes brutes.
 Art. 277e
 Imposition d’après la dépense31
 1
@@ -4439,6 +4453,11 @@ Pour les personnes déjà imposées d’après la dépense avant le 1er janvier 
 au 31 décembre 2015, est applicable encore 5 ans.
 2
 Le Conseil d’Etat édicte les dispositions applicables.
+Art. 277h
+Infractions36
+1
+Le droit en vigueur dès le 1er janvier 2017 s’applique au jugement des infractions commises au cours de périodes fiscales
+antérieures à 2017 s’il est plus favorable que le droit qui existait au cours de ces périodes fiscales.
 Art. 278
 Abrogation de loi 1
 1
@@ -4455,7 +4474,7 @@ de la Constitution cantonale et la mettra en vigueur, par voie d'arrêté, confo
 Entrée en vigueur : 01.01.2001.
 
 en vigueur
-Etat au 01.01.2016
+Etat au 01.01.2017
 
 Tableau des modifications ( LI )
 
@@ -6382,6 +6401,20 @@ bloc le 17.12.2008
 ev le 01.01.2009
 
 (RA/FAO 27.02.2009)
+
+EMPL :
+Législature 2007-2012,
+TOME 7 Conseil d'Etat 4
+
+1er débat :
+TOME 7 Grand Conseil 323
+
+2ème débat :
+TOME 7 Grand Conseil 600
+
+3ème débat :
+TOME 8 Grand Conseil 84
+
 Actes liés
 
 Les modiﬁcations 13, 14, 15, 16 et 17 entrent en vigueur au 1er janvier 2009. Cependant, en raison d'un bug informatique, des dates d'entrée en
@@ -6624,18 +6657,18 @@ historique
 
 3
 
-642.11-20
-
 01.01.2011
 
 Modification
+
+historique
 
 modif. en
 bloc le 28.09.2010
 
 (RA/FAO 12.10.2010)
 
-historique
+642.11-20
 
 ev le 31.12.2010
 
@@ -6922,8 +6955,8 @@ bloc le 13.12.2011
 ev le 01.01.2012
 
 (RA/FAO 14.02.2012)
-Actes liés
 
+Actes liés
 Les modiﬁcations 23, 24 et 25 entrent en vigueur au 1er janvier 2012. Cependant, en raison d'un bug informatique, des dates d'entrée en vigueur
 différentes sont mentionnées.
 Art.
@@ -7560,14 +7593,13 @@ Art.
 
 Alinéa(s)
 
-En vigueur le
-
-Etat
-
 105
 
 1
 
+En vigueur le
+
+Etat
 Modification
 
 historique
@@ -7710,7 +7742,12 @@ Alinéa(s)
 
 2
 
+642.11-36
+
 En vigueur le
+
+modif. en
+bloc le 14.12.2016
 
 Etat
 Introduction
@@ -7720,6 +7757,116 @@ historique
 Modification
 
 historique
+
+(RA/FAO 23.12.2016)
+
+ev le 01.01.2017
+
+(RA/FAO 14.03.2017)
+Actes liés
+
+Art.
+6
+
+Alinéa(s)
+5
+
+20
+
+Etat
+Abrogation
+
+historique
+
+1bis
+
+Modification
+
+historique
+
+31
+
+2e
+
+Modification
+
+historique
+
+37
+
+1l
+
+Modification
+
+historique
+
+95
+
+1e
+
+Modification
+
+historique
+
+254
+
+1,2
+
+Modification
+
+historique
+
+255
+
+2
+
+Modification
+
+historique
+
+255
+
+3,4
+
+Introduction
+
+historique
+
+256
+
+1
+
+Modification
+
+historique
+
+257
+
+1
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+Introduction
+
+historique
+
+260
+261
+277h
+
+1,2
+
+En vigueur le
 
 Tableau des commentaires (LI)
 
