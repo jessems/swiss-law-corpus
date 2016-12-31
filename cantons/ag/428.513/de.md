@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "428.513"
 title: "Verordnung über die integrative Schulung von Kindern und Jugendlichen mit Behinderungen, die Sonderschulung sowie die besonderen Förder- und Stützmassnahmen"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/4378/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/4380/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1242"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Verordnung
 Jugendlichen mit Behinderungen, die Sonderschulung
 sowie die besonderen Förder- und Stützmassnahmen
 (V Sonderschulung)
-Vom 8. November 2006 (Stand 1. August 2015)
+Vom 8. November 2006 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 15 Abs. 6, 28 Abs. 5, 29 Abs. 4, 29a Abs. 1, 58 Abs. 3 sowie 91
@@ -130,7 +130,7 @@ Antrag der Schulpflege am Aufenthaltsort des Kinds oder Jugendlichen.
 …*
 5
 Die Schulleitung plant den Förderunterricht in Zusammenarbeit mit den beteiligten
-Lehrpersonen. Bei Bedarf kann das Inspektorat beigezogen werden. *
+Lehrpersonen. *
 6
 Der Förderunterricht wird von Fachpersonen erteilt, die über eine entsprechende
 Ausbildung verfügen. *
@@ -151,7 +151,7 @@ Antrag der Schulpflege am Aufenthaltsort des Kinds oder Jugendlichen.
 428.513
 3bis
 
-Die Schulleitung plant den Sprachheilunterricht in Zusammenarbeit mit den beteiligten Lehrpersonen. Bei Bedarf kann das Inspektorat beigezogen werden. *
+Die Schulleitung plant den Sprachheilunterricht in Zusammenarbeit mit den beteiligten Lehrpersonen. *
 4
 Bezüglich Durchführung des Sprachheilunterrichts und Transportkosten sind die
 §§ 31 und 36 anwendbar.
@@ -230,6 +230,7 @@ Psychotherapie.
 
 § 13
 Schülertransport
+1
 Für Schülerinnen und Schüler, die den Sonderkindergarten oder die Sonderschule
 nicht selbstständig zu Fuss, mit dem Fahrrad oder mit öffentlichen Verkehrsmitteln
 erreichen können, organisiert die Schule den Transport.
@@ -244,8 +245,6 @@ Schulwoche bei stationärer Sonderschulung. Ist der Transport mit öffentlichen 
 Können sich die Schule und die gesetzliche Vertretung der Schülerin oder des
 Schülers über die Modalitäten des Transports und den Kostenersatz nicht einigen,
 entscheidet darüber das Departement Bildung, Kultur und Sport. *
-1
-
 § 14
 Verpflegung und Betreuung über Mittag
 1
@@ -288,11 +287,11 @@ Kultur und Sport. *
 4
 Bei Platzierungen in Sonderkindergärten und Sonderschulen, die ohne Zustimmung der zuständigen Schulpflege erfolgen, entfällt jede Leistungspflicht von Kanton und Gemeinden.
 § 17 * Abklärungen
-1
 Der Schulpsychologische Dienst führt mit Einverständnis der Inhaber der elterlichen Sorge die notwendigen Abklärungen durch, ermittelt den Bildungs- und Förderbedarf des Kinds oder Jugendlichen mittels standardisiertem Abklärungsverfahren, erstellt einen Fachbericht und gibt eine Empfehlung zur künftigen Schulung ab.
 Abklärungen anderer Fachstellen und Fachpersonen können mitberücksichtigt werden. *
 2
 …*
+1
 
 6
 
@@ -385,6 +384,7 @@ Familienberatung.
 Die Sozialberatung endet in der Regel mit dem Eintritt in den Kindergarten.
 § 25
 Psychomotorik-Therapie
+1
 Psychomotorik-Therapie für Kinder und Jugendliche, die in ihrer Wahrnehmung,
 Aufmerksamkeit, Motorik oder in ihrem Verhalten erheblich beeinträchtigt sind,
 umfasst
@@ -397,8 +397,6 @@ fachliche Beratung und Anleitung der Lehrpersonen und der Eltern.
 2
 Die Psychomotorik-Therapie beginnt in der Regel frühestens mit dem Eintritt in
 den Kindergarten und endet spätestens mit dem Austritt aus der Volksschule.
-1
-
 8
 
 428.513
@@ -447,13 +445,12 @@ Für Massnahmen eines vom Kanton nicht anerkannten Früherziehungsdiensts oder
 einer vom Kanton nicht anerkannten Durchführungsstelle entfällt jede Leistungspflicht von Kanton und Gemeinden.
 § 29
 Psychomotorik-Therapie
+1
 Die Leitung des Ambulatoriums für Psychomotorik-Therapie entscheidet mit dem
 Einverständnis der Inhaber der elterlichen Sorge über die Aufnahme der Kinder und
 Jugendlichen zur Abklärung und Therapie sowie über weitere Massnahmen.
 2
 Die Therapie setzt eine fachärztliche Untersuchung voraus.
-1
-
 9
 
 428.513
@@ -511,7 +508,6 @@ Sprachheilunterricht gemäss § 6 geht nicht zu Lasten des Pensenpools. *
 
 Die Schulpflege beziehungsweise das zuständige Organ des Sprachheilverbands
 entscheidet in Rücksprache mit den Sprachheilfachpersonen über den wirkungsvollsten Einsatz der vorhandenen Ressourcen.
-
 § 34
 Berichterstattung zum Sprachheilunterricht
 Schulpflegen und Sprachheilverbände erstatten dem Departement Bildung, Kultur
@@ -567,10 +563,12 @@ drei Stunden und eine Gruppe von drei Kindern mindestens vier Stunden täglich f
 e) * die unterrichtende Person sich über ausreichende heilpädagogische oder sozialpädagogische Fähigkeiten entsprechend der Art der Behinderung der von ihr
 unterrichteten Kinder ausweisen kann.
 2
-Planung, Umsetzung und Zielerreichung des Unterrichts werden vom Inspektorat
-mindestens einmal jährlich überprüft. Erweist sich der Unterricht als ungenügend,
-beantragt die zuständige Inspektorin oder der zuständige Inspektor der Schulpflege
-die Zuweisung des Kinds oder Jugendlichen in die öffentliche Schule.
+Planung, Umsetzung und Zielerreichung des Unterrichts werden von einer durch
+das Departement Bildung, Kultur und Sport beauftragten Person regelmässig überprüft. Erweist sich der Unterricht als ungenügend, beantragt es der Schulpflege die Zuweisung des Kinds oder Jugendlichen in die öffentliche Schule. *
+3
+Das Departement Bildung, Kultur und Sport und die Schulpflege können von den
+Eltern die Unterzeichnung einer schriftlichen Vereinbarung verlangen, worin die
+einzelnen Modalitäten der privaten Schulung festgelegt sind. *
 
 6. … *
 § 38 *
@@ -593,13 +591,13 @@ die Zuweisung des Kinds oder Jugendlichen in die öffentliche Schule.
 
 …
 
+12
+
+428.513
 § 43 *
 
 …
 
-12
-
-428.513
 7. Übergangs- und Schlussbestimmungen
 § 44
 Aufhebung bisherigen Rechts
@@ -980,6 +978,10 @@ Beschluss
 27.06.2012
 27.06.2012
 21.01.2015
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
 
 Inkrafttreten
 01.08.2011
@@ -1005,6 +1007,10 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2015
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Element
 § 38 Abs. 4
@@ -1030,6 +1036,10 @@ Titel 6.
 § 42
 § 43
 § 33 Abs. 2
+§ 5 Abs. 5
+§ 6 Abs. 3bis
+§ 37 Abs. 2
+§ 37 Abs. 3
 
 Änderung
 geändert
@@ -1055,6 +1065,10 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
+geändert
+geändert
+geändert
+eingefügt
 
 AGS Fundstelle
 AGS 2011/3-22
@@ -1080,6 +1094,10 @@ AGS 2012/7-16
 AGS 2012/7-16
 AGS 2012/7-16
 AGS 2015/2-3
+AGS 2016/7-32
+AGS 2016/7-32
+AGS 2016/7-32
+AGS 2016/7-32
 
 15
 
@@ -1108,10 +1126,12 @@ Ingress
 § 5 Abs. 5
 § 5 Abs. 5
 § 5 Abs. 5
+§ 5 Abs. 5
 § 5 Abs. 6
 § 6 Abs. 1
 § 6 Abs. 3
 § 6 Abs. 3
+§ 6 Abs. 3bis
 § 6 Abs. 3bis
 § 6 Abs. 3bis
 § 6 Abs. 3bis
@@ -1147,8 +1167,6 @@ Ingress
 § 28 Abs. 2
 § 30 Abs. 1
 § 30 Abs. 3
-§ 30 Abs. 3
-§ 30 Abs. 4
 
 16
 
@@ -1174,6 +1192,7 @@ Beschluss
 07.11.2007
 27.04.2011
 27.06.2012
+26.10.2016
 07.11.2007
 27.04.2011
 07.11.2007
@@ -1181,6 +1200,7 @@ Beschluss
 07.11.2007
 27.04.2011
 27.06.2012
+26.10.2016
 27.04.2011
 27.04.2011
 27.04.2011
@@ -1213,8 +1233,6 @@ Beschluss
 27.04.2011
 27.06.2012
 14.03.2007
-27.04.2011
-27.04.2011
 
 Inkrafttreten
 01.08.2013
@@ -1238,6 +1256,7 @@ Inkrafttreten
 01.01.2008
 01.08.2011
 01.08.2013
+01.01.2017
 01.01.2008
 01.08.2011
 01.01.2008
@@ -1245,6 +1264,7 @@ Inkrafttreten
 01.01.2008
 01.08.2011
 01.08.2013
+01.01.2017
 01.08.2011
 01.08.2011
 01.08.2011
@@ -1277,8 +1297,6 @@ Inkrafttreten
 01.08.2011
 01.08.2013
 01.05.2007
-01.08.2011
-01.08.2011
 
 Änderung
 geändert
@@ -1305,8 +1323,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1330,8 +1350,6 @@ aufgehoben
 geändert
 geändert
 aufgehoben
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -1366,6 +1384,7 @@ AGS 2011/3-22
 AGS 2007 S. 475
 AGS 2011/3-22
 AGS 2012/7-16
+AGS 2016/7-32
 AGS 2007 S. 475
 AGS 2011/3-22
 AGS 2007 S. 475
@@ -1373,6 +1392,7 @@ AGS 2011/3-22
 AGS 2007 S. 475
 AGS 2011/3-22
 AGS 2012/7-16
+AGS 2016/7-32
 AGS 2011/3-22
 AGS 2011/3-22
 AGS 2011/3-22
@@ -1405,11 +1425,11 @@ AGS 2011/3-22
 AGS 2011/3-22
 AGS 2012/7-16
 AGS 2007 S. 29
-AGS 2011/3-22
-AGS 2011/3-22
 
 428.513
 Element
+§ 30 Abs. 3
+§ 30 Abs. 4
 § 30 Abs. 4
 § 31 Abs. 1
 § 32 Abs. 1
@@ -1423,6 +1443,8 @@ Element
 § 36 Abs. 1bis
 § 37 Abs. 1
 § 37 Abs. 1, lit. e)
+§ 37 Abs. 2
+§ 37 Abs. 3
 Titel 6.
 § 38
 § 38 Abs. 2, lit. c)
@@ -1435,6 +1457,8 @@ Titel 6.
 § 45
 
 Beschluss
+27.04.2011
+27.04.2011
 27.06.2012
 27.04.2011
 27.06.2012
@@ -1448,6 +1472,8 @@ Beschluss
 27.06.2012
 27.04.2011
 27.04.2011
+26.10.2016
+26.10.2016
 27.06.2012
 27.06.2012
 27.04.2011
@@ -1460,6 +1486,8 @@ Beschluss
 27.04.2011
 
 Inkrafttreten
+01.08.2011
+01.08.2011
 01.08.2013
 01.08.2012
 01.08.2013
@@ -1473,6 +1501,8 @@ Inkrafttreten
 01.01.2013
 01.08.2011
 01.08.2011
+01.01.2017
+01.01.2017
 01.08.2013
 01.08.2013
 01.08.2011
@@ -1493,11 +1523,15 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
 geändert
 geändert
+geändert
+eingefügt
 aufgehoben
 aufgehoben
 geändert
@@ -1510,6 +1544,8 @@ aufgehoben
 aufgehoben
 
 AGS Fundstelle
+AGS 2011/3-22
+AGS 2011/3-22
 AGS 2012/7-16
 AGS 2011/3-22
 AGS 2012/7-16
@@ -1523,6 +1559,8 @@ AGS 2007 S. 475
 AGS 2012/7-16
 AGS 2011/3-22
 AGS 2011/3-22
+AGS 2016/7-32
+AGS 2016/7-32
 AGS 2012/7-16
 AGS 2012/7-16
 AGS 2011/3-22
