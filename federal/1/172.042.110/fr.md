@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/490"
 title: "Ordonnance du 27 octobre 1999 sur les émoluments en matière d'état civil (OEEC)"
 short: "OEEC"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-490-20150101-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-490-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -167,11 +167,11 @@ Introduit par le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2
 
 Emoluments en matière d’état civil. O
 
-Art. 68
-
 172.042.110
 
 Supplément
+
+Art. 68
 
 1 L’émolument est majoré:
 
@@ -218,9 +218,9 @@ les frais d’utilisation d’un autre local que la salle officielle pour la cé
 OEC12);
 
 f.13 le coût de l’étui de documents d’état civil.
-2 Les
+2 Les autorités
 
-autorités et les institutions exemptées du paiement des émoluments selon
+et les institutions exemptées du paiement des émoluments selon
 l’art. 3 paient les débours. Font exception les sommes minimes et les frais énumérés
 à l’al. 1, let. a, lorsqu’ils sont causés par une communication directe entre fournisseur et bénéficiaire de la prestation.
 
@@ -344,8 +344,8 @@ lettres de médiation.
 
 supportés par l’office de l’état civil s’ils ne peuvent être mis à la charge d’un assujetti en vertu de l’art. 2, al. 1, ou s’ils sont irrécouvrables.
 3 Les débours relatifs à la mise à jour du registre de l’état civil qui ne peuvent être
-mis à la charge d’aucune personne sont supportés par l’office de l’état civil compétent pour l’enregistrement.
 
+mis à la charge d’aucune personne sont supportés par l’office de l’état civil compétent pour l’enregistrement.
 Art. 14
 
 Exécution
@@ -401,10 +401,9 @@ La présente ordonnance entre en vigueur le 1er janvier 2000.
 
 6
 
-172.042.110
-
 Emoluments en matière d’état civil. O
 
+172.042.110
 Annexe 125
 (art. 4, let. a)
 
@@ -427,10 +426,10 @@ Etablissement de documents sur la base du registre de l’état civil
 
 1.1
 
-Acte de l’état civil, confirmation, attestation ou renseignement
-écrit concernant un fait d’état civil, un fait, l’état civil ou le droit
-de cité d’une personne, à l’exception des documents mentionnés
-aux ch. 1.2 et 1.3
+Acte de l’état civil, confirmation, attestation ou renseignement écrit
+concernant un fait d’état civil, un fait, l’état civil ou le droit de cité
+d’une personne, à l’exception des documents mentionnés aux
+ch. 1.2 et 1.3
 
 30
 
@@ -445,8 +444,7 @@ d’enregistrement
 1.3
 
 Certificat relatif à l’état de famille enregistré
-– émolument de base, couvrant également l’inscription des
-données du titulaire et celles de ses parents
+– émolument de base, couvrant également l’inscription des données du titulaire et celles de ses parents
 – supplément pour toute autre personne inscrite sur le document
 
 40
@@ -454,36 +452,31 @@ données du titulaire et celles de ses parents
 
 2.
 
-Etablissement de documents tirés des registres de l’état civil
-tenus sur papier
+Etablissement de documents tirés des registres de l’état civil tenus
+sur papier
 
 2.1
 
-Acte de l’état civil, confirmation, attestation ou renseignement
-écrit concernant un fait d’état civil, un fait, l’état civil ou le droit
-de cité d’une personne, à l’exception des documents mentionnés
-aux ch. 2.2 et 2.3
+Acte de l’état civil, confirmation, attestation ou renseignement écrit
+concernant un fait d’état civil, un fait, l’état civil ou le droit de cité
+d’une personne, à l’exception des documents mentionnés aux
+ch. 2.2 et 2.3
 
 30
 
 2.2
 
 Acte de famille
-– émolument de base, couvrant également l’inscription des
-données du titulaire et celles de ses parents
+– émolument de base, couvrant également l’inscription des données du titulaire et celles de ses parents
 – supplément pour toute autre personne inscrite sur le document
 
 40
 10
 
-2.3
-
 25
 
 26
 
-Etablissement d’une copie ou d’une photocopie, y compris le
-certificat de conformité à l’original (art. 47, al. 2, let. b, OEC)
 Nouvelle teneur selon le ch. II de l’O du 4 juin 2010 (RO 2010 3037). Mise à jour selon le
 ch. II de l’O du 7 nov. 2012 (RO 2012 6451) et le ch. I de l’O du 14 mai 2014, en vigueur
 depuis le 1er juil. 2014, sauf le ch. II 5.3 2e partie du 1er par, en vigueur depuis le
@@ -498,10 +491,14 @@ Conseil fédéral et administration fédérale
 
 Fr.
 
-– d’un feuillet du registre des familles sans établissement
-d’un acte de famille
-– d’une inscription figurant dans le registre des naissances,
-des décès ou des mariages sans établissement de l’acte correspondant
+2.3
+
+Etablissement d’une copie ou d’une photocopie, y compris le
+certificat de conformité à l’original (art. 47, al. 2, let. b, OEC)
+– d’un feuillet du registre des familles sans établissement d’un
+acte de famille
+– d’une inscription figurant dans le registre des naissances, des
+décès ou des mariages sans établissement de l’acte correspondant
 – d’une inscription figurant dans le registre des légitimations ou
 des reconnaissances
 
@@ -511,21 +508,22 @@ des reconnaissances
 
 3.
 
-Autres prestations résultant de la divulgation de données d’état
-civil
+Autres prestations résultant de la divulgation de données d’état civil
 
 3.1
 
-Recherches dans les registres de l’état civil et dans les pièces
-justificatives, sur la base d’un mandat de vérification d’un fait,
-par demi-heure
+Recherches dans les registres de l’état civil et dans les pièces justificatives, sur la base d’un mandat de vérification d’un fait, par demi-heure
 
 75
+
+3.2
 
 Collaboration à la consultation par des personnes intéressées des
 registres tenus sur papier (art. 92b, al. 4, OEC), par demi-heure
 
 75
+
+3.3
 
 Etablissement d’une copie ou d’une photocopie d’une pièce
 justificative archivée
@@ -544,39 +542,19 @@ Vérification de l’état civil, par personne
 II.
 
 Réception de déclarations d’état civil
-
-3.2
-3.3
-
-Les conseils et les informations sur les conditions et les conséquences légales des déclarations et la demande d’autorisation
-de réception de la déclaration adressée par l’office de l’état civil
-à l’autorité de surveillance compétente sont compris dans
+Les conseils et les informations sur les conditions et les conséquences légales des déclarations et la demande d’autorisation de
+réception de la déclaration adressée par l’office de l’état civil à
+l’autorité de surveillance compétente sont compris dans
 l’émolument.
+
 4.
 
 Nom
 
 4.1
 
-Déclaration concernant le nom avant le mariage (art. 12 OEC),
-faite indépendamment de la procédure préparatoire du mariage:
-– si la déclaration est faite conjointement
-– si la déclaration est faite individuellement, par personne
-
-75
-60
-
-Déclaration concernant le nom après dissolution du mariage
-(art. 13 OEC)
-
-75
-
-Déclaration de soumission du nom au droit national faite indépendamment de l’annonce d’une naissance ou avant la clôture de
-la procédure préparatoire du mariage ou de la procédure préliminaire à l’enregistrement du partenariat (art. 14, al. 1, OEC)
-
-75
-
-Déclaration concernant le nom avant l’enregistrement du partenariat (art. 12a OEC), faite indépendamment de la procédure préliminaire:
+Déclaration concernant le nom avant le mariage (art. 12 OEC), faite
+indépendamment de la procédure préparatoire du mariage:
 – si la déclaration est faite conjointement
 – si la déclaration est faite individuellement, par personne
 
@@ -584,9 +562,19 @@ Déclaration concernant le nom avant l’enregistrement du partenariat (art. 12a
 60
 
 4.2
+
+Déclaration concernant le nom après dissolution du mariage (art. 13
+OEC)
+
+75
+
 4.3
 
-4.4
+Déclaration de soumission du nom au droit national faite indépendamment de l’annonce d’une naissance ou avant la clôture de la
+procédure préparatoire du mariage ou de la procédure préliminaire
+à l’enregistrement du partenariat (art. 14, al. 1, OEC)
+
+75
 
 8
 
@@ -596,6 +584,16 @@ Emoluments en matière d’état civil. O
 
 Fr.
 
+4.4
+
+Déclaration concernant le nom avant l’enregistrement du partenariat (art. 12a OEC), faite indépendamment de la procédure
+préliminaire:
+– si la déclaration est faite conjointement
+– si la déclaration est faite individuellement, par personne
+
+75
+60
+
 4.5
 
 Déclaration concernant le nom après la dissolution du partenariat
@@ -603,8 +601,10 @@ enregistré (art. 13a OEC)
 
 75
 
-Déclaration concernant le nom de l’enfant faite indépendamment
-de l’annonce de la naissance (art. 37, 37a OEC)
+4.6
+
+Déclaration concernant le nom de l’enfant faite indépendamment de
+l’annonce de la naissance (art. 37, 37a OEC)
 
 75
 
@@ -618,24 +618,18 @@ Déclaration concernant le nom au sens de l’art. 14a OEC
 
 Reconnaissance d’un enfant
 
-4.6
-
 5.1
 
 Déclaration de reconnaissance d’un enfant (art. 11, al. 5, OEC)
 
-75
-
-5. 2
-
-Consentement du représentant légal (art. 11, al. 4, OEC)
-
-30
-
+5. 2 Consentement du représentant légal (art. 11, al. 4, OEC)
 5.3
 
 Déclaration concernant l’autorité parentale conjointe ainsi que la
 convention sur le décompte des bonifications pour tâches éducatives (art. 11b OEC)
+
+75
+30
 
 30
 
@@ -644,54 +638,28 @@ de l’enfant (art. 298a, al. 3, CC)
 6.
 
 Déclaration relative aux conditions de célébration du mariage
-(art. 98, al. 3, CC) effectuée auprès d’un office de l’état civil
-coopérant (art. 69, al. 1, OEC)
+(art. 98, al. 3, CC) effectuée auprès d’un office de l’état civil coopérant (art. 69, al. 1, OEC)
 
 75
 
 7.
 
 Déclaration relative aux conditions de conclusion du partenariat
-enregistré (art. 5, al. 3, LPart) effectuée auprès d’un office de
-l’état civil coopérant (art. 75h, al. 1, OEC)
+enregistré (art. 5, al. 3, LPart) effectuée auprès d’un office de l’état
+civil coopérant (art. 75h, al. 1, OEC)
 
 75
-
-8.
 
 Déclaration des données d’état civil non litigieuses (art. 41 CC et
 17, al. 1, OEC), par demi-heure
 
 75
 
-III.
+8.
 
-Mariage et partenariat enregistré
-Les conseils et les informations sur les conditions et les conséquences légales du mariage ou du partenariat enregistré sont
-compris dans l’émolument.
+III. Mariage et partenariat enregistré
+Les conseils et les informations sur les conditions et les conséquences légales du mariage ou du partenariat enregistré sont compris dans l’émolument.
 
-9.
-
-Procédure préparatoire du mariage et procédure préliminaire
-de la conclusion du partenariat enregistré
-
-9.1
-
-Examen de la demande d’exécution de la procédure préparatoire
-du mariage (art. 63, al. 1, OEC), réception des déclarations relatives aux conditions (art. 98, al. 3, CC et art. 65, al. 1, OEC) et de
-la déclaration concernant le nom (art. 12, ou 14, al. 1, OEC) et
-communication de la clôture de la procédure (art. 67, al. 2, OEC)
-– si les deux déclarations relatives aux conditions sont reçues
-par l’office de l’état civil auprès duquel la demande a été déposée
-– si seule une des deux déclarations relatives aux conditions est
-remise (art. 69, al. 1 ou 2, OEC)
-– si les deux déclarations relatives aux conditions sont remises
-avec une demande d’exécution en la forme écrite
-(art. 69, al. 2, OEC)
-
-150
-125
-100
 9
 
 172.042.110
@@ -700,23 +668,41 @@ Conseil fédéral et administration fédérale
 
 Fr.
 
+9.
+
+Procédure préparatoire du mariage et procédure préliminaire de la
+conclusion du partenariat enregistré
+
+9.1
+
+Examen de la demande d’exécution de la procédure préparatoire du
+mariage (art. 63, al. 1, OEC), réception des déclarations relatives
+aux conditions (art. 98, al. 3, CC et art. 65, al. 1, OEC) et de la déclaration concernant le nom (art. 12, ou 14, al. 1, OEC) et communication de la clôture de la procédure (art. 67, al. 2, OEC)
+– si les deux déclarations relatives aux conditions sont reçues par
+l’office de l’état civil auprès duquel la demande a été déposée
+– si seule une des deux déclarations relatives aux conditions est
+remise (art. 69, al. 1 ou 2, OEC)
+– si les deux déclarations relatives aux conditions sont remises
+avec une demande d’exécution en la forme écrite (art. 69,
+al. 2, OEC)
+
 9.2
 
-9.3
+Examen de la demande d’exécution de la procédure préliminaire du
+partenariat (art. 75b, al. 1, OEC), réception des déclarations relatives aux conditions (art. 5, al. 3, LPart, et 75d, al. 1, OEC) et de la
+déclaration concernant le nom (art 12a, ou 14, al. 1, OEC) et communication de la clôture de la procédure (art. 75f, al. 2, OEC)
+– si les deux déclarations relatives aux conditions sont reçues par
+l’office de l’état civil auprès duquel la demande a été déposée
+–
+–
 
+9.3
 9.4
 10.
 
-Examen de la demande d’exécution de la procédure préliminaire
-du partenariat (art. 75b, al. 1, OEC), réception des déclarations
-relatives aux conditions (art. 5, al. 3, LPart, et 75d, al. 1, OEC) et
-de la déclaration concernant le nom (art 12a, ou 14, al. 1, OEC) et
-communication de la clôture de la procédure (art. 75f, al. 2, OEC)
-– si les deux déclarations relatives aux conditions sont reçues
-par l’office de l’état civil auprès duquel la demande a été déposée
-– si seule une des deux déclarations relatives aux conditions est
+si seule une des deux déclarations relatives aux conditions est
 remise (art. 75h, al. 1 ou 2, OEC)
-– si les deux déclarations relatives aux conditions sont remises
+si les deux déclarations relatives aux conditions sont remises
 avec une demande d’exécution en la forme écrite (art. 75h,
 al. 2, OEC)
 
@@ -724,46 +710,49 @@ al. 2, OEC)
 125
 100
 
-Examen de la demande d’abréger le délai prévu (art. 100,
-al. 2, CC) et de célébrer le mariage immédiatement (mariage
-in extremis)
+150
+125
+100
+
+Examen de la demande d’abréger le délai prévu (art. 100, al. 2, CC)
+et de célébrer le mariage immédiatement (mariage in extremis)
 
 75
 
-Consentement du représentant légal (art. 64, al. 2, et 75c,
-al. 2, OEC)
+Consentement du représentant légal (art. 64, al. 2, et 75c, al. 2,
+OEC)
 
 30
 
 Autorisation de célébrer le mariage ou de conclure le partenariat
 enregistré
 
-10.1
-
-Autorisation de célébrer le mariage (art. 70, al. 3, OEC)
+10.1 Autorisation de célébrer le mariage (art. 70, al. 3, OEC)
 
 30
 
-10.2
-
-Certificat de capacité matrimoniale (art. 75 OEC)
+10.2 Certificat de capacité matrimoniale (art. 75 OEC)
 
 30
 
-10.3
-
-Autorisation de conclure le partenariat enregistré (art. 75i, al. 3,
+10.3 Autorisation de conclure le partenariat enregistré (art. 75i, al. 3,
 OEC)
 
 30
 
-10.4
-
-Annulation de la célébration du mariage ou de la conclusion du
+10.4 Annulation de la célébration du mariage ou de la conclusion du
 partenariat ou renvoi de la date par les fiancés ou les partenaires
 moins de deux jours ouvrables avant la date convenue
 
 100
+
+10
+
+Emoluments en matière d’état civil. O
+
+172.042.110
+
+Fr.
 
 11.
 
@@ -779,23 +768,8 @@ l’arrondissement de l’état civil (art. 3, al. 1, OEC) sans recours
 à un interprète
 – supplément en cas de célébration du mariage ou de conclusion
 du partenariat dans un autre local que la salle ordinaire
-– supplément en l’absence de témoins amenés par les fiancés,
-par témoin mis à leur disposition
-
-10
-
-75
-
-50
-50
-50
-50
-
-Emoluments en matière d’état civil. O
-
-172.042.110
-
-Fr.
+– supplément en l’absence de témoins amenés par les fiancés, par
+témoin mis à leur disposition
 
 IV.
 
@@ -811,14 +785,21 @@ l’assujetti, par demi-heure
 
 75
 
+50
+50
+50
+50
+
+75
+
 V.
 
 Prestations diverses
 
 13.
 
-Déplacements effectués en relation avec une prestation soumise
-à émolument, par demi-heure
+Déplacements effectués en relation avec une prestation soumise à
+émolument, par demi-heure
 
 50
 
@@ -831,8 +812,8 @@ Examen de dossiers où le nom est ou pourrait être régi par le droit
 
 15.
 
-Examen de documents étrangers s’il en résulte un surcroît de
-travail de plus d’un quart d’heure, par demi-heure et par dossier
+Examen de documents étrangers s’il en résulte un surcroît de travail
+de plus d’un quart d’heure, par demi-heure et par dossier
 
 75
 
@@ -844,12 +825,13 @@ Obtention de documents en Suisse et à l’étranger, par commande
 
 17.
 
-Demande de traduction de documents qui ne sont pas établis
-dans une langue officielle suisse (art. 3, al. 4, OEC)
+Demande de traduction de documents qui ne sont pas établis dans
+une langue officielle suisse (art. 3, al. 4, OEC)
 
 20
 
-Recours à un interprète, y compris les instructions et la conclusion du mandat
+Recours à un interprète, y compris les instructions et la conclusion
+du mandat
 
 20
 
@@ -861,42 +843,15 @@ rejetée en raison de l’abus de droit constaté, par demi-heure
 
 75
 
-20.
-
-Transmission d’une copie par télécopie ou par courrier électronique, en plus de l’émolument et des débours pour
-l’établissement et la remise du document
+Transmission d’une copie par télécopie ou par courrier électronique, en plus de l’émolument et des débours pour l’établissement
+et la remise du document
 
 20
-
-21.
-
-Etablissement d’une copie ou d’une photocopie d’un document
-sur demande
-– par page
-– légalisation (art. 18a, al. 2, OEC)
-
-2
-30
 
 18.
 19.
 
-22.
-
-23.
-
-Etablissement d’une copie d’une pièce d’identité à des fins administratives (par ex. passeport, carte d’identité ou permis pour
-étrangers)
-Mandat pour cause d’inaptitude (art. 23a OEC):
-– Inscription de la constitution d’un mandat pour cause d’inaptitude et inscription du lieu de dépôt
-– Modification de l’inscription
-– Radiation de l’inscription
-
-gratuit
-75
-75
-75
-75
+20.
 
 11
 
@@ -906,14 +861,42 @@ Conseil fédéral et administration fédérale
 
 Fr.
 
+21.
+
+Etablissement d’une copie ou d’une photocopie d’un document sur
+demande
+– par page
+– légalisation (art. 18a, al. 2, OEC)
+
+2
+30
+
+22.
+
+Etablissement d’une copie d’une pièce d’identité à des fins administratives (par ex. passeport, carte d’identité ou permis pour étrangers)
+
+gratuit
+
+23.
+
+Mandat pour cause d’inaptitude (art. 23a OEC):
+– Inscription de la constitution d’un mandat pour cause
+d’inaptitude et inscription du lieu de dépôt
+– Modification de l’inscription
+– Radiation de l’inscription
+
 VI.
 
 Prestations effectuées sur la base d’une délégation de compétence de l’autorité cantonale de surveillance de l’état civil
-Les émoluments perçus pour des prestations effectuées sur
-la base d’une délégation de compétence de l’autorité cantonale
-de surveillance de l’état civil sont régis par l’annexe 2.
+Les émoluments perçus pour des prestations effectuées sur la base
+d’une délégation de compétence de l’autorité cantonale de surveillance de l’état civil sont régis par l’annexe 2.
 
 12
+
+75
+75
+75
+75
 
 172.042.110
 
@@ -922,8 +905,7 @@ Emoluments en matière d’état civil. O
 Annexe 227
 (art. 4, let. b)
 
-Prestations des autorités cantonales de surveillance
-de l’état civil
+Prestations des autorités cantonales de surveillance de l’état civil
 Aucun émolument n’est perçu pour la reconnaissance d’une décision ou d’un acte
 étranger concernant l’état civil selon l’art. 32, al. 1, de la loi fédérale du
 18 décembre 1987 sur le droit international privé (LDIP)28 (art. 45, al. 2, ch. 4, CC
@@ -938,30 +920,26 @@ Traitement des demandes
 1.
 
 Autorisation de célébrer le mariage de fiancés étrangers
-– si aucun des fiancés n’est domicilié en Suisse (art. 43, al. 2,
-LDIP)
+– si aucun des fiancés n’est domicilié en Suisse
+(art. 43, al. 2, LDIP)
 – si le mariage doit être célébré conformément au droit national
 de l’un des fiancés (art. 44, al. 2, LDIP)
 
-200
-200
-
 2.
 
-Décision relative à la rectification, au complément, à la radiation
-et au nouvel enregistrement de données, si la faute incombe à
+200
+200
+
+Décision relative à la rectification, au complément, à la radiation et
+au nouvel enregistrement de données, si la faute incombe à
 l’assujetti (art. 43 CC et 29 OEC), par demi-heure
 
 75
-
-3.
 
 Autorisation de recevoir la déclaration de données d’état civil non
 litigieuses, en application de l’art. 41 CC
 
 75
-
-4.
 
 Renseignements sur l’identité des parents biologiques
 (art. 268c CC), par demi-heure
@@ -970,8 +948,7 @@ Renseignements sur l’identité des parents biologiques
 
 5.
 
-Autorisation de divulguer des données d’état civil,
-par demi-heure
+Autorisation de divulguer des données d’état civil, par demi-heure
 
 75
 
@@ -981,8 +958,11 @@ Prestations diverses
 
 6.
 
-Rejet d’un recours contre la décision d’un officier de l’état civil,
-au plus
+Rejet d’un recours contre la décision d’un officier de l’état civil, au
+plus
+
+3.
+4.
 
 1000
 
@@ -994,14 +974,11 @@ Avis de droit et renseignements juridiques, par demi-heure
 
 8.
 
-Vérification de l’état civil en cas de naturalisation,
-par demi-heure
+Vérification de l’état civil en cas de naturalisation, par demi-heure
 
 75
 
-III.
-
-Prestations en suppléance d’un office de l’état civil
+III. Prestations en suppléance d’un office de l’état civil
 Les émoluments perçus pour des prestations effectuées en suppléance d’un office de l’état civil sont régis par l’annexe 1.
 
 27
@@ -1029,40 +1006,42 @@ I.
 
 Echange d’actes entre la Suisse et l’étranger
 
-1
+1.
 
 Documents d’état civil étrangers
 
 1.1
 
 Transmission de documents d’état civil étrangers en Suisse
-Aucun émolument n’est perçu pour la traduction et la légalisation de décisions et de documents d’état civil qui doivent être
-transmis d’office pour enregistrement dans le registre de l’état
-civil, si cette tâche peut être exécutée par le personnel de la
-représentation suisse. Les frais résultant de l’intervention de tiers
-sont facturés à titre de débours.
+Aucun émolument n’est perçu pour la traduction et la légalisation
+de décisions et de documents d’état civil qui doivent être transmis
+d’office pour enregistrement dans le registre de l’état civil, si cette
+tâche peut être exécutée par le personnel de la représentation
+suisse. Les frais résultant de l’intervention de tiers sont facturés à
+titre de débours.
 
 1.2
 
 Démarches visant à l’obtention de documents d’état civil, sauf
 simple demande adressée à l’autorité étrangère, par demi-heure
 
-2
+2.
 
 Documents d’état civil suisses
 
 2.1
 
+Obtention de documents d’état civil en Suisse
+
 75
 
-Obtention de documents d’état civil en Suisse
 Aucun émolument n’est perçu pour la commande
-
 II.
 
 Réception de déclarations
-Les conseils et les informations sur les conditions et conséquences légales des déclarations sont compris dans l’émolument
-(art. 5, al. 1, let. a, OEC31)
+Les conseils et les informations sur les conditions et conséquences
+légales des déclarations sont compris dans l’émolument (art. 5,
+al. 1, let. a, OEC31)
 
 3.
 
@@ -1071,9 +1050,9 @@ Déclarations concernant le nom
 3.1
 
 Déclaration concernant le nom porté avant le mariage faite
-indépendamment de la demande de préparation du mariage
-(art. 63, al. 2, OEC) ou de la déclaration relative aux conditions
-du mariage (art. 98, al. 3, CC et art. 69, al. 2, OEC):
+indépendamment de la demande de préparation du mariage (art. 63,
+al. 2, OEC) ou de la déclaration relative aux conditions du mariage
+(art. 98, al. 3, CC et art. 69, al. 2, OEC):
 – si la déclaration est faite conjointement
 – si la déclaration est faite individuellement, par personne
 
@@ -1082,15 +1061,15 @@ du mariage (art. 98, al. 3, CC et art. 69, al. 2, OEC):
 
 3.2
 
-Déclaration concernant le nom après la dissolution du mariage
-(art. 13 OEC)
+Déclaration concernant le nom après la dissolution du mariage (art.
+13 OEC)
 
 75
 
 3.3
 
-Déclaration de soumission du nom au droit national faite indépendamment de la transmission de la décision ou de l’acte d’état
-civil étrangers (art. 14, al. 2, OEC)
+Déclaration de soumission du nom au droit national faite indépendamment de la transmission de la décision ou de l’acte d’état civil
+étrangers (art. 14, al. 2, OEC)
 
 75
 
@@ -1113,9 +1092,10 @@ Fr.
 
 3.4
 
-Déclaration concernant le nom avant l’enregistrement du partenariat, faite indépendamment de la demande d’exécution de la
-procédure préliminaire (art. 75b, al. 2, OEC) ou de la déclaration
-selon l’art. 75d, al. 1, OEC:
+Déclaration concernant le nom avant l’enregistrement du partenariat,
+faite indépendamment de la demande d’exécution de la procédure
+préliminaire (art. 75b, al. 2, OEC) ou de la déclaration selon l’art.
+75d, al. 1, OEC:
 – si la déclaration est faite conjointement
 – si la déclaration est faite individuellement, par personne
 
@@ -1127,8 +1107,8 @@ enregistré (art. 13a OEC)
 
 75
 
-Déclaration concernant le nom de l’enfant si elle n’est pas faite
-avec l’annonce de la naissance (art. 37, 37a OEC)
+Déclaration concernant le nom de l’enfant si elle n’est pas faite avec
+l’annonce de la naissance (art. 37, 37a OEC)
 
 75
 
@@ -1147,10 +1127,7 @@ Déclaration de reconnaissance d’un enfant (art. 11, al. 6, OEC)
 3.5
 3.6
 
-III.
-
-Préparation du mariage et du partenariat enregistré
-
+III. Préparation du mariage et du partenariat enregistré
 5.
 
 Célébration du mariage ou conclusion du partenariat prévue en
@@ -1158,34 +1135,30 @@ Suisse
 
 5.1
 
-Réception de la demande d’exécution de la procédure préparatoire du mariage (art. 63, al. 2, OEC), remise individuellement ou
-conjointement par les fiancés, des déclarations relatives aux
-conditions du mariage (art. 98, al. 3, CC et art. 69, al. 2, OEC) et
-de la déclaration concernant le nom avant le mariage (art. 12
-OEC) ou de soumission du nom au droit national (art. 14, al. 2,
-OEC)
+Réception de la demande d’exécution de la procédure préparatoire
+du mariage (art. 63, al. 2, OEC), remise individuellement ou conjointement par les fiancés, des déclarations relatives aux conditions
+du mariage (art. 98, al. 3, CC et art. 69, al. 2, OEC) et de la déclaration concernant le nom avant le mariage (art. 12 OEC) ou de soumission du nom au droit national (art. 14, al. 2, OEC)
 
 150
-
-Réception de la demande d’exécution de la procédure préliminaire de la conclusion du partenariat (art. 75b, al. 2, OEC), remise
-individuellement ou conjointement par les partenaires, des déclarations relatives aux conditions de la conclusion du partenariat
-enregistré (art. 5, al. 3, LPart et art. 75h, al. 2, OEC) ainsi que de
-la déclaration concernant le nom porté avant l’enregistrement du
-partenariat (art. 12a OEC) et de la déclaration de soumission de
-nom au droit national (14, al. 2, OEC)
-
-150
-
-Traduction et légalisation de documents étrangers et certificat de
-conformité des traductions effectuées par des tiers qui doivent
-être présentées dans le cadre de la préparation du mariage ou du
-partenariat, par demi-heure
-
-75
 
 5.2
 
+Réception de la demande d’exécution de la procédure préliminaire
+de la conclusion du partenariat (art. 75b, al. 2, OEC), remise individuellement ou conjointement par les partenaires, des déclarations relatives aux conditions de la conclusion du partenariat enregistré
+(art. 5, al. 3, LPart et art. 75h, al. 2, OEC) ainsi que de la déclaration
+concernant le nom porté avant l’enregistrement du partenariat
+(art. 12a OEC) et de la déclaration de soumission de nom au droit
+national (14, al. 2, OEC)
+
+150
+
 5.3
+
+Traduction et légalisation de documents étrangers et certificat de
+conformité des traductions effectuées par des tiers qui doivent être
+présentées dans le cadre de la préparation du mariage ou du partenariat, par demi-heure
+
+75
 
 6.
 
@@ -1194,14 +1167,13 @@ Célébration du mariage prévue à l’étranger
 6.1
 
 Commande d’un certificat de capacité matrimoniale lorsque des
-prestations visées au ch. 5.1 doivent être effectuées en même
-temps
+prestations visées au ch. 5.1 doivent être effectuées en même temps
 
 75
 
 Traduction et légalisation de documents étrangers et certificat de
-conformité des traductions effectuées par des tiers qui doivent
-être présentées lors de la célébration du mariage, par demi-heure
+conformité des traductions effectuées par des tiers qui doivent être
+présentées lors de la célébration du mariage, par demi-heure
 
 75
 
@@ -1221,35 +1193,32 @@ Prestations diverses
 
 7.
 
-Expertise, renseignement juridique ou rapport fournis à la demande d’un office de l’état civil, d’une autorité cantonale de
-surveillance de l’état civil ou de l’Office fédéral de l’état civil,
-y compris l’obtention de documents, les investigations menées
-pour clarifier un fait et le traitement des dossiers confiés à un
-avocat de confiance ou à un autre expert (art. 5, al. 1, let. h,
-OEC), par demi-heure
+Expertise, renseignement juridique ou rapport fournis à la demande
+d’un office de l’état civil, d’une autorité cantonale de surveillance
+de l’état civil ou de l’Office fédéral de l’état civil, y compris
+l’obtention de documents, les investigations menées pour clarifier
+un fait et le traitement des dossiers confiés à un avocat de confiance
+ou à un autre expert (art. 5, al. 1, let. h, OEC), par demi-heure
 
 75
 
 8.
 
-Audition d’une personne ou d’un couple sur demande d’un office
-de l’état civil ou d’une autorité cantonale de surveillance de l’état
-civil pour clarifier les faits indiquant que la personne concernée
-ne veut manifestement pas fonder une communauté conjugale ou
-mener une vie commune mais éluder les dispositions sur
-l’admission et le séjour des étrangers (art. 97a CC et 6, al. 2,
-LPart), y compris l’établissement du rapport si l’autorité compétente rejette la demande du couple en raison de l’abus de droit
-constaté, par demi-heure
+Audition d’une personne ou d’un couple sur demande d’un office de
+l’état civil ou d’une autorité cantonale de surveillance de l’état civil
+pour clarifier les faits indiquant que la personne concernée ne veut
+manifestement pas fonder une communauté conjugale ou mener une
+vie commune mais éluder les dispositions sur l’admission et le séjour des étrangers (art. 97a CC et 6, al. 2, LPart), y compris
+l’établissement du rapport si l’autorité compétente rejette la demande du couple en raison de l’abus de droit constaté, par demiheure
+
+75
+
+Transmission de la demande de renseignements sur l’identité des
+parents biologiques (art. 268c CC) et collaboration lors des investigations nécessaires, par demi-heure
 
 75
 
 9.
-
-Transmission de la demande de renseignements sur l’identité des
-parents biologiques (art. 268c CC) et collaboration lors des
-investigations nécessaires, par demi-heure
-
-75
 
 16
 
@@ -1272,8 +1241,8 @@ Documents d’état civil suisses
 
 1.1
 
-Commande et transmission d’actes d’état civil, de décisions et
-de documents, par office de l’état civil ou autre autorité
+Commande et transmission d’actes d’état civil, de décisions et de
+documents, par office de l’état civil ou autre autorité
 
 30
 
@@ -1291,17 +1260,17 @@ Documents d’état civil étrangers
 
 2.1
 
-Commande et transmission d’actes d’état civil, de décisions et
-de documents, par dossier transmis par une représentation de la
-Suisse à l’étranger
+Commande et transmission d’actes d’état civil, de décisions et de
+documents, par dossier transmis par une représentation de la Suisse
+à l’étranger
 
 50
 
 2.2
 
 Obtention et transmission de traductions, légalisations ou
-d’examens d’authenticité et transmission d’expertises, de documents déjà présentés, par dossier transmis par une représentation
-de la Suisse à l’étranger
+d’examens d’authenticité et transmission d’expertises, de documents déjà présentés, par dossier transmis par une représentation de
+la Suisse à l’étranger
 
 50
 
@@ -1311,9 +1280,8 @@ Prestations diverses
 
 3.
 
-Inscription des données relatives au donneur de sperme,
-par naissance ou date présumée de la naissance, à la charge
-du médecin traitant
+Inscription des données relatives au donneur de sperme, par naissance ou date présumée de la naissance, à la charge du médecin
+traitant
 
 4.
 
@@ -1321,9 +1289,8 @@ Traitement de demandes de renseignements
 
 4.1
 
-Renseignements sur l’identité du donneur de sperme selon
-l’art. 27 de la loi fédérale du 18 décembre 1998 sur la procréation
-médicalement assistée33, par demi-heure
+Renseignements sur l’identité du donneur de sperme selon l’art. 27
+de la loi fédérale du 18 décembre 1998 sur la procréation médicalement assistée33, par demi-heure
 
 75
 
@@ -1344,7 +1311,8 @@ Etablissement de photocopies
 30
 
 Recouvrement d’émoluments impayés
-Mise en demeure écrite de l’assujetti au terme du délai de paiement (au plus tard après trois rappels)
+Mise en demeure écrite de l’assujetti au terme du délai de paiement
+(au plus tard après trois rappels)
 
 20
 

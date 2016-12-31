@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/490"
 title: "Verordnung vom 27. Oktober 1999 über die Gebühren im Zivilstandswesen (ZStGV)"
 short: "ZStGV"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-490-20150101-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-490-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -387,7 +387,6 @@ Dienstleistungen der Zivilstandsämter
 Die Übertragung der Personenstandsdaten aus dem Familienregister in das Personenstandsregister (Art. 93 ZStV27) und die obligatorische Aufnahme von Daten
 (Art. 7, 8 ZStV) und Personen (Art. 15a Abs. 1 und 2 ZStV) in das Personenstandsregister sind gebührenfrei.
 Fr.
-
 I.
 
 Bekanntgabe von Personenstandsdaten
@@ -442,10 +441,8 @@ Familienschein:
 – Grundgebühr, die ebenfalls die Erfassung der Angaben der
 Bezugsperson und deren Eltern im Personenstandsregister
 umfasst
-– Zuschlag für jede weitere im Dokument aufgeführte Person
 
 40
-10
 
 26
 
@@ -462,8 +459,7 @@ Gebühren im Zivilstandswesen. V
 
 172.042.110
 
-Fr.
-
+– Zuschlag für jede weitere im Dokument aufgeführte Person
 2.3
 
 Ausfertigung einer Kopie oder einer Abschrift einschliesslich
@@ -472,6 +468,8 @@ Richtigkeitsbescheinigung (Art. 47 Abs. 2 Bst. b ZStV):
 – einer Eintragung im Geburtsregister, Todesregister oder Eheregister, wenn nicht eine Geburtsurkunde, Todesurkunde oder
 Eheurkunde auszufertigen ist
 – einer Eintragung im Legitimationsregister oder Anerkennungsregister
+
+10
 
 50
 40
@@ -497,8 +495,6 @@ halbe Stunde
 
 75
 
-3.3
-
 Ausfertigung einer Kopie oder einer Abschrift eines archivierten
 Registerbeleges:
 – pro Seite des Dokumentes
@@ -516,10 +512,12 @@ Registerbeleges:
 II.
 
 Entgegennahme von Erklärungen
+
+3.3
+
 In der Gebühr inbegriffen ist die Beratung und Information
 bezüglich Voraussetzungen und Rechtswirkungen sowie das
 allfällige Gesuch des Zivilstandsamtes an die zuständige Aufsichtsbehörde um Bewilligung der Entgegennahme
-
 4.
 
 Namensführung
@@ -554,14 +552,12 @@ Eheschliessung bzw. des Vorverfahrens zur Begründung der eingetragenen Partners
 
 172.042.110
 
-Bundesrat und Bundesverwaltung
-
-Fr.
-
 4.4
 
 4.5
 4.6
+
+Bundesrat und Bundesverwaltung
 
 Namenserklärung vor der Beurkundung der eingetragenen Partnerschaft (Art. 12a ZStV), wenn sie unabhängig vom Vorverfahren abgegeben wird:
 – wenn die Erklärung gemeinsam abgegeben wird
@@ -642,23 +638,9 @@ bezüglich Voraussetzungen und Rechtswirkungen
 
 9.
 
-8
-
 Vorbereitung der Eheschliessung und Vorverfahren zur Begründung der eingetragenen Partnerschaft
 
-Gebühren im Zivilstandswesen. V
-
-172.042.110
-
-Fr.
-
 9.1
-
-9.2
-
-9.3
-
-9.4
 
 Prüfung des Gesuches um Vorbereitung der Eheschliessung
 (Art. 63 Abs. 1 ZStV), Entgegennahme der Erklärungen über die
@@ -666,6 +648,13 @@ Erfüllung der Voraussetzungen (Art. 98 Abs. 3 ZGB; Art. 65
 Abs. 1 ZStV) sowie der Erklärung über die Namensführung
 (Art. 12 oder 14 Abs. 1 ZStV) und Mitteilung über den Abschluss
 (Art. 67 Abs. 2 ZStV) des Verfahrens:
+
+8
+
+Gebühren im Zivilstandswesen. V
+
+172.042.110
+
 – wenn beide Erklärungen über die Erfüllung der Voraussetzungen vom Zivilstandsamt entgegengenommen werden, bei dem
 das Gesuch eingereicht wird
 – wenn eine der beiden Erklärungen über die Erfüllung der
@@ -673,6 +662,11 @@ Voraussetzungen eingereicht wird (Art. 69 Abs. 1 oder 2
 ZStV)
 – wenn beide Erklärungen über die Erfüllung der Voraussetzungen zusammen mit einem schriftlichen Gesuch eingereicht
 werden (Art. 69 Abs. 2 ZStV)
+9.2
+
+9.3
+
+9.4
 
 150
 125
@@ -731,24 +725,28 @@ Ermächtigung zur Begründung der eingetragenen Partnerschaft
 
 30
 
+Annullierung der Trauung oder der Beurkundung der eingetragenen Partnerschaft oder Verschiebung des Datums durch die
+Verlobten oder die Partnerinnen oder Partner weniger als zwei
+Arbeitstage vor dem vereinbarten Termin
+
+100
+
+Trauung oder Begründung der eingetragenen Partnerschaft
+(Art. 70 Abs. 1 und 75i Abs. 1 ZStV):
+– Grundgebühr
+
+75
+
+10.4
+
+11.
+
 9
 
 172.042.110
 
 Bundesrat und Bundesverwaltung
 
-Fr.
-
-10.4
-
-11.
-
-Annullierung der Trauung oder der Beurkundung der eingetragenen Partnerschaft oder Verschiebung des Datums durch die
-Verlobten oder die Partnerinnen oder Partner weniger als zwei
-Arbeitstage vor dem vereinbarten Termin
-Trauung oder Begründung der eingetragenen Partnerschaft
-(Art. 70 Abs. 1 und 75i Abs. 1 ZStV):
-– Grundgebühr
 – Zuschlag für die Durchführung gestützt auf die Ermächtigung
 des Zivilstandsamtes, welches das Vorbereitungsverfahren
 (Art. 70 Abs. 3 ZStV) bzw. das Vorverfahren (Art. 75i Abs. 3
@@ -759,7 +757,6 @@ Sprache des Zivilstandskreises ohne Beizug einer Dolmetscherin oder eines Dolmet
 Trauungslokal als dem ordentlichen
 – Zuschlag für das Zurverfügungstellen von Trauzeugen, wenn
 diese nicht von den Verlobten gestellt werden, pro Trauzeuge
-
 IV.
 
 Bereinigung von beurkundeten Daten
@@ -771,10 +768,6 @@ Berichtigung, Ergänzung, Löschung und Neubeurkundung,
 in eigener Kompetenz der Zivilstandsbeamtin oder des Zivilstandsbeamten oder auf Anordnung der Aufsichtsbehörde oder
 des Gerichts, wenn die betroffene Person ein Verschulden trifft,
 pro halbe Stunde
-
-100
-
-75
 
 50
 50
@@ -802,37 +795,32 @@ Dossier
 
 75
 
+15.
+
 Überprüfung ausländischer Dokumente, wenn der Arbeitsaufwand eine Viertelstunde übersteigt, pro halbe Stunde und Dossier
 
 75
+
+16.
 
 Beschaffung von Dokumenten aus dem Inland oder Ausland,
 pro Auftrag
 
 40
 
+17.
+
 Einholung einer Übersetzung für Urkunden, die nicht in einer
 schweizerischen Amtssprache abgefasst sind (Art. 3 Abs. 4 ZStV)
 
 20
 
+18.
+
 Vermittlung, Instruktion und Beauftragung einer Dolmetscherin
 oder eines Dolmetschers
 
 20
-
-15.
-16.
-17.
-18.
-
-10
-
-Gebühren im Zivilstandswesen. V
-
-172.042.110
-
-Fr.
 
 19.
 
@@ -842,6 +830,12 @@ wenn das Gesuch des betroffenen Paares wegen Rechtsmissbrauchs abgewiesen wird, 
 
 75
 
+10
+
+Gebühren im Zivilstandswesen. V
+
+172.042.110
+
 20.
 
 Übermittlung einer Kopie per Fax oder mit elektronischer Post,
@@ -849,6 +843,8 @@ zusätzlich zur Gebühr und den Auslagen für die Ausfertigung und
 Zustellung des Dokumentes
 
 20
+
+21.
 
 Erstellung einer Kopie oder Abschrift eines Dokumentes auf
 Verlangen:
@@ -858,22 +854,21 @@ Verlangen:
 2
 30
 
+22.
+
 Erstellung einer Kopie eines Ausweises zu administrativen
 Zwecken (z.B. Pass, Identitätskarte, Ausländerausweis)
 
 kostenfrei
 
-21.
-
-22.
 23.
-
-VI.
 
 Vorsorgeauftrag (Art. 23a ZStV):
 – Eintragung der Tatsache, dass eine Person einen Vorsorgeauftrag errichtet hat, und Eintragung des Hinterlegungsortes
 – Änderung des Eintrags
 – Löschung des Eintrags
+
+VI.
 
 75
 75
