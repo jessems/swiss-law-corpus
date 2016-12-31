@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 07"
 title: "Loi sur les agents de la police municipale, les contrôleurs municipaux du stationnement et les gardes auxiliaires des communes"
 lang: "fr"
-version: "2016-11-20"
-source: "https://www.lexfind.ch/tolv/179625/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/179626/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31840"
 format: "pdf"
 ---
@@ -35,7 +35,7 @@ Art. 3 Sélection, formation, habillement, équipement
 1 Le Conseil d'Etat détermine, en accord avec les communes, les conditions de sélection et de formation des agents de la police municipale, ainsi que l'habillement et l'équipement dont
 ils sont dotés.
 2 Les agents de la police municipale travaillent en uniforme; sur demande, ils indiquent leur numéro de matricule, sauf si des circonstances exceptionnelles les en empêchent.
-3 L'uniforme et les insignes des agents de la police municipale, qui leur servent de légitimation, ne doivent prêter à aucune confusion avec ceux des services de la police cantonale (8)
+3 L'uniforme et les insignes des agents de la police municipale, qui leur servent de légitimation, ne doivent prêter à aucune confusion avec ceux des services de la police cantonale (9)
 ou d'autres services officiels.
 4 L'utilisation du terme « police », en particulier son inscription sur les locaux, les uniformes et les véhicules, est réservée à la police cantonale. Les agents de la police municipale
 utilisent exclusivement l'appellation « police municipale ».
@@ -100,8 +100,10 @@ matérielles telles que définies par la présente loi et son règlement d’app
 a) ordonner l’arrestation provisoire et la conduite au poste de police municipale d’une personne soupçonnée, sur la base d’une enquête ou d’autres informations fiables, d’avoir
 commis un crime ou un délit (art. 217, al. 2, CPP);
 b) prolonger au-delà de 3 heures l’arrestation provisoire d’une personne appréhendée en flagrante contravention (art. 219, al. 5, CPP).
-4 Sans préjudice des règles de compétence internes définies par le Conseil administratif ou le maire compétent, le Conseil d’Etat peut réserver par règlement la décision ou la prise
-d’autres mesures de contrainte à des agents de la police municipale titulaires d’un grade ou d’une fonction déterminée, ou au bénéfice d’une formation déterminée.
+4 Sans préjudice des règles de compétence internes définies par le Conseil administratif ou le maire compétent, le Conseil d’Etat peut réserver par règlement la compétence pour
+ordonner ou exécuter d’autres mesures de contrainte à des agents de la police municipale (art. 198, al. 2, CPP) qui :
+a) sont titulaires d’un grade ou d’une fonction déterminés; ou
+b) bénéficient d’une formation déterminée. (8)
 Art. 11(4) Contrôle d'identité et fouille sommaire de sécurité
 1 Les agents de la police municipale sont habilités à exiger de toute personne qu'ils interpellent qu'elle justifie de son identité si ce contrôle se révèle nécessaire à l'exercice des
 compétences qui leur sont attribuées.
@@ -185,12 +187,14 @@ auxiliaires des communes
 09.09.2014
 23.01.2015
 19.03.2015
+23.09.2016
 20.11.2016
 
 23.01.2014
 01.05.2016
 21.03.2015
 01.01.2016
+01.01.2017
 20.11.2016
 
 Modifications :
@@ -202,4 +206,5 @@ n.t. : 1, 5/2, 5/4, 9, 10 phr. 1, 10/b, 11/2, 11/3
 5. n.t. : 11/6, 11/7
 6. n.t. : cons.
 7. n.t. : 10/a 8°; a. : 10/a 9°
-8. n.t. : rectification selon 7C/1, B 2 05 (3/3)
+8. n.t. : 10A/4
+9. n.t. : rectification selon 7C/1, B 2 05 (3/3)
