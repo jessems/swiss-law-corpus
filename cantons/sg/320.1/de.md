@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "320.1"
 title: "Gesetz über die Spitalplanung und -finanzierung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/320.1/versions/1381/show_as_json"
+version: "2017-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/320.1/versions/2168/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17049"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Spitalplanung und -finanzierung
 
 (SPFG)
 
-vom 31.01.2012 (Stand 01.01.2012)
+vom 31.01.2012 (Stand 01.01.2017)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -57,7 +57,9 @@ als Gesetz:[^3]
 
 - a) übt die Oberaufsicht über die stationäre Gesundheitsversorgung aus;
 - b) beschliesst im Rahmen des Voranschlags Kantonsbeiträge für die stationäre Gesundheitsversorgung sowie für gemeinwirtschaftliche Leistungen;
-- c) beschliesst zusätzliche kantonale Beiträge zur Sicherstellung versorgungspolitisch notwendiger Leistungen.
+- c)\* beschliesst zusätzliche kantonale Beiträge zur Sicherstellung versorgungspolitisch notwendiger Leistungen;
+- d)\* nimmt den Wirksamkeitsbericht Spitalplanung zur Kenntnis;
+- e)\* legt auf Grundlage des Wirksamkeitsberichts Spitalplanung die Grundsätze und Ziele der Spitalplanung für die nachfolgende Amtsdauer fest.
 
 ###### Art. 4 Regierung
 
@@ -68,7 +70,8 @@ als Gesetz:[^3]
 - c) erteilt Leistungsaufträge und legt damit verbundene Auflagen und Bedingungen fest;
 - d) genehmigt die Tarifverträge nach dem Bundesgesetz über die Krankenversicherung vom 18. März 1994;[^4]
 - e) setzt die Tarife fest, wenn keine Einigung zwischen den Tarifpartnern zustande kommt;
-- f) kann nach Art. 51 und 54 des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^5] ein Globalbudget für die Finanzierung der Spitäler aufstellen.
+- f)\* kann nach Art. 51 und 54 des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^5] ein Globalbudget für die Finanzierung der Spitäler aufstellen;
+- g)\* erstellt einmal je Amtsdauer einen Wirksamkeitsbericht Spitalplanung. Dieser enthält insbesondere den aktuellen Stand der stationären Spitalversorgung und die Überprüfung der Zielerreichung der vorangegangenen Amtsdauer.
 
 ###### Art. 5 Zuständiges Departement
 
@@ -97,8 +100,9 @@ als Gesetz:[^3]
 
 <sup>2</sup> Grundlagen der Spitalplanung bilden:
 
-- a) die Ziele und der aktuelle Stand der stationären Spitalversorgung;
-- b) der zukünftige Bedarf und die voraussichtlichen Angebote im Bereich der stationären Spitalversorgung.
+- a)\* der aktuelle Stand der stationären Spitalversorgung;
+- b)\* der zukünftige Bedarf und die voraussichtlichen Angebote im Bereich der stationären Spitalversorgung;
+- c)\* der Kantonsratsbeschluss über die Grundsätze und Ziele der Spitalplanung.
 
 ###### Art. 8 Spitalliste
 
@@ -263,6 +267,10 @@ als Gesetz:[^3]
 
 <sup>1</sup> Art. 21 dieses Erlasses wird ab 1. Januar 2017, die übrigen Bestimmungen werden ab 1. Januar 2012 angewendet.
 
+###### Art. 35\* Übergangsbestimmung des Nachtrags vom 28. Juni 2016
+
+<sup>1</sup> Der erste Wirksamkeitsbericht Spitalplanung nach Art. 4 Bst. b dieses Erlasses beschränkt sich auf den Bereich Akutsomatik.
+
 nGS 47–44
 
 # \* Änderungstabelle - Nach Bestimmung
@@ -270,12 +278,30 @@ nGS 47–44
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 47–44 | 31.01.2012 | 01.01.2012 |
+| Art. 3, Abs. 1, c) | geändert | 2016-091 | 28.06.2016 | 01.01.2017 |
+| Art. 3, Abs. 1, d) | eingefügt | 2016-091 | 28.06.2016 | 01.01.2017 |
+| Art. 3, Abs. 1, e) | eingefügt | 2016-091 | 28.06.2016 | 01.01.2017 |
+| Art. 4, Abs. 1, f) | geändert | 2016-091 | 28.06.2016 | 01.01.2017 |
+| Art. 4, Abs. 1, g) | eingefügt | 2016-091 | 28.06.2016 | 01.01.2017 |
+| Art. 7, Abs. 2, a) | geändert | 2016-091 | 28.06.2016 | 01.01.2017 |
+| Art. 7, Abs. 2, b) | geändert | 2016-091 | 28.06.2016 | 01.01.2017 |
+| Art. 7, Abs. 2, c) | eingefügt | 2016-091 | 28.06.2016 | 01.01.2017 |
+| Art. 35 | eingefügt | 2016-091 | 28.06.2016 | 01.01.2017 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 31.01.2012 | 01.01.2012 | Erlass | Grunderlass | 47–44 |
+| 28.06.2016 | 01.01.2017 | Art. 3, Abs. 1, c) | geändert | 2016-091 |
+| 28.06.2016 | 01.01.2017 | Art. 3, Abs. 1, d) | eingefügt | 2016-091 |
+| 28.06.2016 | 01.01.2017 | Art. 3, Abs. 1, e) | eingefügt | 2016-091 |
+| 28.06.2016 | 01.01.2017 | Art. 4, Abs. 1, f) | geändert | 2016-091 |
+| 28.06.2016 | 01.01.2017 | Art. 4, Abs. 1, g) | eingefügt | 2016-091 |
+| 28.06.2016 | 01.01.2017 | Art. 7, Abs. 2, a) | geändert | 2016-091 |
+| 28.06.2016 | 01.01.2017 | Art. 7, Abs. 2, b) | geändert | 2016-091 |
+| 28.06.2016 | 01.01.2017 | Art. 7, Abs. 2, c) | eingefügt | 2016-091 |
+| 28.06.2016 | 01.01.2017 | Art. 35 | eingefügt | 2016-091 |
 
 [^1]: ABl 2011, 1519 ff.
 [^2]: SR 832.10.
