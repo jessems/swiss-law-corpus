@@ -1,215 +1,235 @@
 ---
 jurisdiction: "GE"
 number: "I 1 15.04"
-title: "Règlement sur le secteur de la métrologie du service du commerce"
+title: "Règlement d’application de la loi fédérale sur la métrologie"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/176102/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/218606/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31477"
 format: "pdf"
 ---
 
-Règlement sur le secteur de la métrologie du
-service du commerce
-(RSMSC)
+rsGE I 1 15.04: Règlement d’application de la loi fédérale sur la métrologie (RaLMétr)
+
+Source SILGENEVE PUBLIC
+
+Refonte
+
+Règlement d’application de la loi
+fédérale sur la métrologie
+(RaLMétr)
 
 I 1 15.04
 
-Tableau historique
-du 17 octobre 2007
-(Entrée en vigueur : 1 er décembre 2007)
+du 21 décembre 2016
+(Entrée en vigueur : 1er janvier 2017)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu la loi fédérale sur la métrologie, du 9 juin 1977;
-vu l'ordonnance fédérale sur les tâches et les compétences des cantons en matière de métrologie, du 15 février 2006;
-vu l'ordonnance fédérale sur les instruments de mesure, du 15 février 2006;
-vu l'ordonnance fédérale sur le mesurage et la déclaration de quantité des marchandises mesurables dans les transactions commerciales (ordonnance fédérale sur les déclarations),
-du 8 juin 1998;
-vu l'ordonnance fédérale sur les émoluments de vérification et de contrôle en métrologie (ordonnance fédérale sur les émoluments de vérification), du 23 novembre 2005,
+vu la loi fédérale sur la métrologie, du 17 juin 2011 (ci-après : la loi fédérale);
+vu l’ordonnance fédérale sur les compétences en matière de métrologie, du 7 décembre 2012;
+vu les ordonnances fédérales d’application, dont l’ordonnance fédérale sur les unités, du 23 novembre 1994,
+l’ordonnance fédérale sur les déclarations de quantité dans la vente en vrac et sur les préemballages, du 5
+septembre 2012, et l'ordonnance fédérale sur les instruments de mesure, du 15 février 2006;
+vu l’ordonnance fédérale sur les émoluments de vérification et de contrôle en métrologie, du 23 novembre 2005,
 arrête :
 
-Chapitre I Dispositions générales
-Art. 1 Autorités compétentes
-1 Le canton forme un seul arrondissement de vérification des poids et mesures, confié au secteur de la métrologie.
-2 Le secteur de la métrologie est dirigé par une personne titulaire du diplôme fédéral de « vérificateur diplômé ».
-3 Le secteur de la métrologie est rattaché au service du commerce, agissant comme autorité de surveillance et qui dépend du département de la sécurité et de l'économie (2).
-Art. 2 Attributions
-Les attributions du secteur de la métrologie sont fixées et définies par les lois, ordonnances et règlements relatifs à la surveillance et au contrôle des poids et mesures en usage dans le
-commerce.
-Art. 3 Assistance
-Les autorités municipales et les organes de la police doivent seconder les vérificateurs du secteur de la métrologie dans l'exercice de leurs fonctions.
-
-Chapitre II Emoluments
-Art. 4 Généralités
-Le secteur de la métrologie perçoit les émoluments prévus dans l'annexe de l'ordonnance fédérale sur les émoluments de vérification, du 23 novembre 2005.
-Art. 5 Autres émoluments
-Le secteur de la métrologie est autorisé en outre à percevoir les émoluments suivants :
-a) déplacement, dans tout le canton, en vue de la vérification :
-1° des balances jusqu'à une capacité de pesage de 100 kg et au plus 3 instruments appartenant au même propriétaire
-
-15 F
-
-2° des balances d'une capacité de pesage supérieure à 100 kg
-
-20 F
-
-3° des balances jusqu'à une capacité de pesage de 100 kg lorsqu'il y a plus de 3 instruments appartenant au même propriétaire
-
-25 F
-
-4° des instruments de mesure volumétriques de liquides
-
-25 F
-
-5° des appareils mesureurs des gaz d'échappement
-
-25 F
-
-b) transport des poids :
-jusqu'à 20 kg
-
-12 F
-
-de 21 à 50 kg
-
-20 F
-
-de 51 à 100 kg
-
-27 F
-
-de 101 à 200 kg
-
-34 F
-
-de 201 à 500 kg
-
-43 F
-
-de 501 à 1 000 kg
-
-65 F
-
-de 1 001 à 2 000 kg
-
-78 F
-
-de 2 001 à 5 000 kg
-
-100 F
-
-de 5 001 à 8 000 kg
-
-140 F
-
-de 8 001 à 10 000 kg
-
-160 F
-
-c) transport du matériel technique nécessaire à la vérification des appareils de mesure volumétriques de moins de 60 litres/minute, ainsi que des instruments utiles à divers
-travaux d'étalonnage exécutés hors du bureau cantonal
-
-25 F
-
-d) transport de la jauge étalon de 60 litres et service par journée
-
-40 F
-
-e) transport de la jauge étalon de 1 000 litres et service par journée
-
-120 F
-
-f) transport de la jauge étalon de 10 000 litres et mise à disposition la journée
-
-300 F
-
-g) déclarations diverses, la pièce
-
-40 F
-
-h) plaque et fournitures pour caisses de cubage
-
-20 F
-
-i) contrôles sur demande, émolument horaire, selon tarif fédéral
-
-112 F
-
-j) taxe pour l'emploi du camion grue avec 10 000 kg de poids étalons lors de travaux autres que le contrôle officiel et périodique des appareils de pesage, émolument horaire
-y compris le chauffeur
-
-200 F
-
-k) taxes de pesage effectué au moyen du pont à bascule public du service, par ticket de pesage
-
-20 F
-
-l) location des poids étalons, émolument par fraction de 20 kg et par jour (sans transport)
-
-2F
-
-m) fourniture de gaz de référence par analyseur
-
-28 F
-
-n) supplément pour fourniture de gaz étalon quaternaire
-
-10 F
-
-o) transport et mise à disposition du matériel de vérification spécifique pour les analyseurs de fumée
-
-40 F
-
-p) transport et mise à disposition du matériel spécifique pour les appareils mesureurs des gaz d'échappement
-
-15 F
-
-q) utilisation des poids étalons de précision E2 F2
-
-50 F
-
-r) autres contrôles, émolument horaire
-
-175 F
-
-s) autres déplacements, émolument horaire
-
-175 F
-
-Chapitre III Poursuite pénale
-Art. 6 Contravention
-Les vérificateurs du secteur de la métrologie sont habilités à dresser des procès-verbaux de contravention en matière de poids et mesures.
-
-Chapitre IV Dispositions finales et transitoires
-Art. 7 Clause abrogatoire
-Sont abrogés :
-le règlement sur le service de métrologie de l'office cantonal de l'inspection du commerce, du 2 décembre 1996;
-le règlement fixant les émoluments à percevoir par le service de métrologie de l'office cantonal de l'inspection du commerce, du 4 janvier 1978.
-Art. 8 Entrée en vigueur
-Le présent règlement entre en vigueur le 1 er décembre 2007.
+Chapitre I
+
+Dispositions générales
+
+Art. 1
+Objet
+Le présent règlement désigne les autorités cantonales chargées de la mise en œuvre des dispositions fédérales
+sur la métrologie. Il précise les modalités d’exécution et fixe les émoluments.
+Art. 2
+Autorités compétentes
+1 Le secteur de la métrologie est l’autorité cantonale d’application des dispositions légales mentionnées en
+préambule, sous réserve de l’article 9.
+2 Il est placé sous la surveillance du service de police du commerce et de lutte contre le travail au noir.
+Art. 3
+Attributions
+1 Les vérificateurs en métrologie ont notamment les attributions et devoirs suivants :
+a) vérifier la conformité des instruments de mesure réglementés et y apposer les marques officielles;
+b) contrôler le respect des déclarations de quantité dans la vente en vrac et sur les préemballages;
+c) surveiller le marché des instruments de mesure réglementés;
+d) procéder à des enquêtes techniques sur délégation de l'Institut fédéral de métrologie, du canton ou de
+particuliers;
+e) prendre les mesures prévues par la loi fédérale en cas de non-respect des dispositions fédérales.
+2 Les contrôles visés à l’alinéa 1, lettre b, peuvent être réalisés au moyen des achats-tests prévus à l’article 5.
+3 Les vérificateurs en métrologie peuvent demander l'assistance des autorités de police municipales ou
+cantonales lors des inspections.
+Art. 4
+Obligation de collaborer
+Les personnes assujetties sont tenues de collaborer lors des contrôles, sous peine des sanctions pénales
+prévues à l’article 20 de la loi fédérale.
+Art. 5
+Achats-tests
+1 Le secteur de la métrologie peut effectuer ou organiser des achats-tests afin de vérifier le respect des
+prescriptions de l’ordonnance fédérale sur les déclarations de quantité dans la vente en vrac et sur les
+préemballages, du 5 septembre 2012.
+2 Les achats-tests effectués par des tiers peuvent être utilisés dans des procédures administratives ou pénales
+s’ils réalisent les conditions suivantes :
+a) les achats-tests ont été organisés par le secteur de la métrologie;
+Source SILGENEVE PUBLIC, 1
+
+rsGE I 1 15.04: Règlement d’application de la loi fédérale sur la métrologie (RaLMétr)
+b) les personnes enrôlées ont donné leur accord écrit quant à leur participation aux achats-tests;
+c) il a été examiné que les personnes enrôlées conviennent pour l’engagement prévu et qu’elles y ont été
+suffisamment préparées;
+d) les personnes enrôlées ont rempli leur tâche de manière anonyme;
+e) les achats-tests ont été immédiatement protocolés et documentés.
+
+Chapitre II
+
+Emoluments
+
+Art. 6
+Emoluments
+1 Le secteur de la métrologie perçoit des émoluments pour les postes ci-après :
+a) vérifications métrologiques;
+b) contrôles ultérieurs en cas d’infraction;
+c) contrôles qui n’ont pas pu être réalisés pour une raison imputable à la personne assujettie.
+2 Les émoluments sont perçus par pièce ou sont calculés en fonction de la durée du travail conformément aux
+modalités et montants prévus dans l'ordonnance fédérale sur les émoluments de vérification et de contrôle en
+métrologie, du 23 novembre 2005, et son annexe.
+3 Le secteur de la métrologie peut exiger une avance appropriée en cas de justes motifs, notamment lors
+d’arriérés de paiement ou si la personne assujettie est domiciliée à l’étranger.
+Art. 7
+Autres émoluments
+1 Le secteur de la métrologie perçoit en outre d’autres émoluments conformément à l’article 6 de l’ordonnance
+fédérale sur les émoluments de vérification et de contrôle en métrologie, du 23 novembre 2005, pour les postes
+ci-après :
+a) études préliminaires nécessaires, taux horaire selon
+tarif fédéral :
+123 fr.
+b) déplacement en vue de la vérification :
+– montant forfaitaire du déplacement :
+40 fr.
+– montant forfaitaire du déplacement lors de
+vérifications groupées dans le même périmètre ou
+de vérifications dans un commerce doté d’une
+seule balance de 10 kg au plus :
+15 fr.
+– montant forfaitaire pour chaque quart d’heure
+40 fr.
+d’attente entamé imputable à l’assujetti :
+c) transport des poids :
+–
+montant forfaitaire du transport jusqu’à 20 kg :
+15 fr.
+–
+montant forfaitaire du transport de 21 kg à 99 kg :
+30 fr.
+–
+montant forfaitaire du transport de 100 kg à
+499 kg :
+50 fr.
+–
+taux horaire du transport dès 500 kg avec le
+210 fr.
+camion de 10 tonnes :
+d) transport du matériel technique nécessaire à la
+vérification des appareils de mesure volumétriques
+jusqu’à 150 litres/minute, ainsi que des instruments
+utiles à divers travaux d'étalonnage exécutés hors du
+bureau cantonal :
+30 fr.
+e) transport et mise à disposition de la jauge étalon de
+180 fr.
+1 000 litres, montant forfaitaire journalier :
+f) transport et mise à disposition de la jauge étalon de
+10 000 litres, montant forfaitaire journalier :
+400 fr.
+g) contrôles d’instruments réglementés à la demande de
+particuliers, taux horaire selon tarif fédéral :
+123 fr.
+h) emploi du camion grue avec 10 000 kg de poids
+étalons, avec chauffeur :
+–
+montant forfaitaire pour la 1re heure :
+210 fr.
+e
+–
+taux horaire, dès la 2 heure :
+210 fr.
+i) pesage effectué au moyen du pont à bascule public,
+montant forfaitaire par ticket de pesage :
+25 fr.
+j) location des poids étalons (sans transport), montant
+forfaitaire par jour et par fraction de 20 kg :
+5 fr.
+Source SILGENEVE PUBLIC, 2
+
+rsGE I 1 15.04: Règlement d’application de la loi fédérale sur la métrologie (RaLMétr)
+k) fourniture de gaz de référence par appareil
+50 fr.
+l) transport du matériel de vérification spécifique pour les
+analyseurs de fumée :
+50 fr.
+m) transport du matériel technique nécessaire à la
+vérification des appareils mesureurs des gaz
+d’échappement ainsi que des instruments utiles à
+divers travaux d’étalonnage exécutés hors du bureau
+30 fr.
+cantonal :
+n) attestations diverses, montant par document :
+40 fr.
+o) plaques et fournitures pour caisses de cubage :
+20 fr.
+p) déplacements et contrôles non soumis aux domaines
+réglementés, taux horaire selon tarif cantonal :
+175 fr.
+2 Les frais de location d’instruments de mesure et d’autres moyens auxiliaires nécessaires pourront, le cas
+échéant, être exigés en sus des montants prévus à l’alinéa 1.
+3 Pour le calcul de la durée du travail selon le taux horaire, les quarts d’heure entamés sont facturés dans leur
+totalité.
+4 L’article 6, alinéa 3, du présent règlement est applicable par analogie.
+
+Chapitre III
+
+Mesures administratives et sanctions pénales
+
+Art. 8
+Mesures administratives
+1 Lorsque les exigences légales ne sont pas respectées, le secteur de la métrologie prend les mesures
+administratives prévues par la loi fédérale et ses ordonnances d’application.
+2 Ses décisions peuvent faire l’objet d’un recours dans les 30 jours auprès de la chambre administrative de la
+Cour de justice; elles sont immédiatement exécutoires nonobstant recours.
+Art. 9
+Sanctions pénales
+1 Le service des contraventions est chargé de poursuivre et de juger les contraventions visées aux articles 20
+et 21 de la loi fédérale.
+2 Le secteur de la métrologie procède aux contrôles et enquêtes préliminaires.
+3 Le secteur de la métrologie dénonce au Ministère public les infractions visées à l’article 22 de la loi fédérale.
+
+Chapitre IV
+
+Dispositions finales et transitoires
+
+Art. 10
+Clause abrogatoire
+Le règlement sur le secteur de la métrologie du service du commerce, du 17 octobre 2007, est abrogé.
+Art. 11
+Entrée en vigueur
+Le présent règlement entre en vigueur le 1er janvier 2017.
 
 RSG
 
 Intitulé
 
+R d’application de la loi fédérale sur
+la métrologie
+Modification : néant
 I 1 15.04
 
-R sur le secteur de la métrologie du service du commerce
+Date
+d'adoption
 
-Date d'adoption
+Entrée en
+vigueur
 
-Entrée en vigueur
+21.12.2016
 
-17.10.2007
+01.01.2017
 
-01.12.2007
-
-18.05.2010
-15.05.2014
-
-18.05.2010
-15.05.2014
-
-Modifications :
-1. n.t. : rectification selon 7C/1, B 2 05 (1/3)
-2. n.t. : rectification selon 7C/1, B 2 05 (1/3)
+Source SILGENEVE PUBLIC, 3
