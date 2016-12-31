@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "641.1"
 title: "Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen"
 lang: "de"
-version: "2016-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/641.1/versions/1501/show_as_json"
+version: "2017-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/641.1/versions/1577/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20564"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen
 
 (Verwaltungsgebührentarif)
 
-Vom 11. März 1974 (Stand 1. Januar 2016)
+Vom 11. März 1974 (Stand 1. Januar 2017)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -229,9 +229,10 @@ beschliesst die Erhebung nachfolgender Gebühren für Amtshandlungen in Verwaltu
   -  Liegenschaftsschätzungen;
   -  kriegswirtschaftliche Gebühren;
   -  Grundbuchwesen;
-  -  Grundbuchwesen;
+  -  Motorfahrzeuggebühren;
   -  Wassernutzung;
-  -  Markt- und Hausierwesen.
+  -  Markt- und Hausierwesen;
+  -  Rettungsdienst des Kantons Zug (RDZ).
 - 117. Die Einwohnergemeinden können in ihren Bauordnungen von den in Ziff. 48–60 enthaltenen Ansätzen abweichen. Desgleichen sind sie ermächtigt, für die in dieser Verordnung vorgesehenen Stunden- und Taggeldentschädigungen in ihren gemeindlichen Besoldungsreglementen abweichende Ansätze vorzusehen.
 - 118. Der Regierungsrat ist befugt, die vorstehenden Gebühren periodisch der ausgewiesenen Teuerung anzupassen.
 - 119. Dieser Tarif tritt auf den 1. April 1974 in Kraft.
@@ -386,6 +387,9 @@ GS 20, 403
 | 01.12.2015 | 01.01.2016 | § 12 Abs. 1, 106., b) | geändert | GS 2015/060 |
 | 01.12.2015 | 01.01.2016 | § 12 Abs. 1, 107., a) | geändert | GS 2015/060 |
 | 01.12.2015 | 01.01.2016 | § 12 Abs. 1, 107., b) | geändert | GS 2015/060 |
+| 25.08.2016 | 01.01.2017 | § 13 Abs. 1, 116., h) | geändert | GS 2016/045 |
+| 25.08.2016 | 01.01.2017 | § 13 Abs. 1, 116., k) | geändert | GS 2016/045 |
+| 25.08.2016 | 01.01.2017 | § 13 Abs. 1, 116., l) | eingefügt | GS 2016/045 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -533,6 +537,9 @@ GS 20, 403
 | § 12 Abs. 1, 107., b) | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
 | § 13 Abs. 1, 114. | 26.01.2012 | 01.01.2013 | geändert | GS 31, 441 |
 | § 13 Abs. 1, 116., c) | 26.11.2006 | 01.01.2008 | geändert | GS 29, 33 |
+| § 13 Abs. 1, 116., h) | 25.08.2016 | 01.01.2017 | geändert | GS 2016/045 |
+| § 13 Abs. 1, 116., k) | 25.08.2016 | 01.01.2017 | geändert | GS 2016/045 |
+| § 13 Abs. 1, 116., l) | 25.08.2016 | 01.01.2017 | eingefügt | GS 2016/045 |
 
 [^1]: BGS 111.1
 [^2]: BGS 211.1; § 19 EG ZGB ist heute aufgehoben.
