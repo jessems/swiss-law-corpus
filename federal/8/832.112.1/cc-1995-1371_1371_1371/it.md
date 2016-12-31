@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1371_1371_1371"
 title: "Ordinanza del 12 aprile 1995 sulla compensazione dei rischi nell'assicurazione malattie (OCoR)"
 short: "OCoR"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1371_1371_1371/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1371_1371_1371-20150101-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1371_1371_1371/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1371_1371_1371-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,14 +17,11 @@ nell’assicurazione malattie
 832.112.1
 
 (OCoR)1
-del 12 aprile 1995 (Stato 1° gennaio 2015)
+del 12 aprile 1995 (Stato 1° gennaio 2017)
 
 Il Consiglio federale svizzero,
-visto l’articolo 18 capoversi 3 e 6 della legge federale del 18 marzo 19942
-sull’assicurazione malattie (LAMal);
-vista la cifra II capoversi 5 e 6 delle disposizioni transitorie della modifica del
-21 dicembre 20073 della legge federale sull’assicurazione malattie (Compensazione
-dei rischi),4
+visti gli articoli 16 capoverso 4, 17 capoverso 3 e 17a capoversi 2 e 3 della legge
+federale del 18 marzo 19942 sull’assicurazione malattie (LAMal),3
 ordina:
 
 Art. 1
@@ -33,17 +30,14 @@ Campo d’applicazione della compensazione dei rischi
 
 1 La compensazione dei rischi si applica all’assicurazione obbligatoria delle cure
 
-medico-sanitarie, comprese le forme particolari d’assicurazione ai sensi degli articoli 41 capoverso 4 e 62 LAMal5.6
+medico-sanitarie, comprese le forme particolari d’assicurazione ai sensi degli articoli 41 capoverso 4 e 62 LAMal4.5
 2 Tutti gli assicuratori che esercitano l’assicurazione obbligatoria delle cure medicosanitarie devono fornire le indicazioni necessarie per l’attuazione della compensazione dei rischi.
 
-Art. 27
+Art. 26
 
-Gruppi di rischio
+Rischio di malattia elevato
 
-1 Per
-
-l’attuazione della compensazione dei rischi, gli assicurati sono ripartiti in
-gruppi di rischio secondo i criteri seguenti:
+Il rischio di malattia elevato è definito dai seguenti indicatori di morbilità:
 a.
 
 età;
@@ -54,7 +48,11 @@ sesso;
 
 c.
 
-presenza di un rischio elevato di malattia ai sensi dell’articolo 2a.
+costi dei medicamenti nel corso dell’anno precedente;
+
+d.
+
+degenza in un ospedale o in una casa di cura nel corso dell’anno precedente.
 
 RU 1995 1371
 1
@@ -62,63 +60,133 @@ Introdotta dal n. I dell’O del 15 giu. 1998, in vigore dal 1° gen. 1999 (RU 1
 2
 RS 832.10
 3
-RU 2009 4755
+Nuovo testo giusta il n. I dell’O del 15 ott. 2014, in vigore dal 1° gen. 2017
+(RU 2014 3481).
 4
-Nuovo testo giusta il n. I dell’O del 27 feb. 2013, in vigore dal 1° gen. 2014
-(RU 2013 789).
-5
 Nuova espr. giusta il n. I dell’O del 27 feb. 2013, in vigore dal 1° gen. 2014
 (RU 2013 789). Di detta mod. è tenuto conto in tutto il presente testo.
+5
+Nuovo testo giusta il n. I dell’O del 26 ago. 2009, in vigore dal 1° gen. 2012
+(RU 2009 4761).
 6
-Nuovo testo giusta il n. I dell’O del 26 ago. 2009, in vigore dal 1° gen. 2012
-(RU 2009 4761).
-7
-Nuovo testo giusta il n. I dell’O del 26 ago. 2009, in vigore dal 1° gen. 2012
-(RU 2009 4761).
+Nuovo testo giusta il n. I dell’O del 15 ott. 2014, in vigore dal 1° gen. 2017
+(RU 2014 3481).
 
 1
 
 832.112.1
+Art. 2a7
 
 Assicurazione contro le malattie e gli infortuni
 
-2 L’attribuzione ai gruppi di rischio secondo il criterio dell’età è effettuata in base
+Età
 
-all’anno di nascita degli assicurati. Il primo gruppo comprende gli assicurati dai 18
-ai 25 anni. Gli assicurati dai 26 ai 90 anni sono ripartiti per gruppi di cinque anni
-cadauno. L’ultimo gruppo di rischio comprende gli assicurati di 91 anni e più.
-Art. 2a8
-
-Considerazione del rischio elevato di malattia
-
-1 Quale criterio per il rischio elevato di malattia è determinante una degenza della
-
-durata minima di tre notti successive in un ospedale o in una casa di cura.
-2 Una degenza in uno dei seguenti ospedali o case di cura è presa in considerazione
-
-sempre che durante tale degenza siano fornite prestazioni a carico dell’assicurazione
-obbligatoria delle cure medico-sanitarie in:
+Gli assicurati sono attribuiti ai gruppi di età in base al loro anno di nascita. I gruppi
+di età sono i seguenti:
 a.
 
-un ospedale o una casa di cura figurante nell’elenco di cui all’articolo 39
-LAMal;
+assicurati di età compresa tra 19 e 25 anni;
 
 b.
 
-un ospedale che ha concluso una convenzione secondo l’articolo 49a capoverso 4 LAMal.9
+assicurati di età compresa tra 26 e 90 anni, ripartiti in gruppi di cinque anni;
 
-3 La degenza per maternità ai sensi dell’articolo 29 capoverso 2 lettera b LAMal non
+c.
 
-è preso in considerazione.
-4 Per l’attribuzione della degenza a un anno civile è determinante la data del tratta-
+assicurati di età a partire da 91 anni.
 
-mento. Nel caso di una degenza che si protrae oltre la fine di un anno civile, la sua
-durata è calcolata fino al termine di tale anno. La parte della degenza che si situa nel
-nuovo anno civile è attribuita a quest’ultimo. Una degenza con una durata compresa
-tra tre e cinque notti che si protrae oltre la fine di un anno civile viene attribuita
-all’anno civile nel quale sono state trascorse il maggior numero di notti; se il numero
-di notti per anno è pari, il soggiorno è attribuito all’anno d’ammissione.
-Art. 310
+Art. 2b8
+
+Costi dei medicamenti nel corso dell’anno precedente
+
+1 Per determinare l’indicatore relativo ai costi dei medicamenti nel corso dell’anno
+
+precedente si considerano le prestazioni lorde (prestazioni nette più partecipazioni ai
+costi) nel corso dell’anno precedente per i medicamenti i cui costi sono assunti
+dall’assicurazione obbligatoria delle cure medico-sanitarie, a condizione che le
+prestazioni lorde superino i 5000 franchi e i medicamenti non siano compresi in un
+importo forfettario di cui all’articolo 49 capoverso 1 LAMal.
+2 La data di consegna dei medicamenti è determinante per l’attribuzione delle pre-
+
+stazioni lorde all’anno civile.
+Art. 2c9
+
+Degenza in un ospedale o in una casa di cura nel corso dell’anno
+precedente
+
+1 Per determinare l’indicatore relativo alla degenza in un ospedale o in una casa di
+
+cura nel corso dell’anno precedente si considerano le degenze protrattesi per almeno
+tre notti consecutive in uno dei seguenti ospedali o delle seguenti case di cura, a
+condizione che per la degenza siano state fornite prestazioni a carico dell’assicurazione obbligatoria delle cure medico-sanitarie:
+a.
+
+ospedali o case di cura figuranti nell’elenco di cui all’articolo 39 LAMal;
+
+b.
+
+ospedali che hanno stipulato una convenzione ai sensi dell’articolo 49a
+capoverso 4 LAMal.
+
+2 Le degenze per maternità conformemente all’articolo 29 capoverso 2 lettera b
+
+LAMal non sono prese in considerazione.
+3 Il periodo della degenza è determinante per l’attribuzione all’anno civile. Se la
+
+degenza si protrae oltre la fine dell'anno civile, vale quanto segue:
+
+7
+8
+9
+
+2
+
+a.
+
+una degenza con una durata compresa fra tre e cinque notti è attribuita
+all’anno civile nel quale è trascorso il maggior numero di notti; in caso di
+due notti ciascuno, la degenza è attribuita all’anno dell’ammissione;
+
+b.
+
+in caso di degenza con una durata superiore a cinque notti, la durata della
+degenza è computata fino al termine dell’anno civile. La parte della degenza
+che prosegue nel nuovo anno civile è attribuita a quest’ultimo.
+
+Introdotto dal n. I dell’O del 26 ago. 2009 (RU 2009 4761). Nuovo testo giusta il n. I
+dell’O del 15 ott. 2014, in vigore dal 1° gen. 2017 (RU 2014 3481).
+Introdotto dal n. I dell’O del 15 ott. 2014, in vigore dal 1° gen. 2017 (RU 2014 3481).
+Introdotto dal n. I dell’O del 15 ott. 2014, in vigore dal 1° gen. 2017 (RU 2014 3481).
+
+Compensazione dei rischi nell’assicurazione malattie. O
+
+Art. 2d10
+
+832.112.1
+
+Ripartizione degli assicurati in gruppi di rischio
+
+1 Gli assicurati che presentano un rischio di malattia elevato in base all’indicatore
+
+relativo ai costi dei medicamenti nel corso dell’anno precedente vengono suddivisi
+in due gruppi di rischio in base alle seguenti modalità:
+a.
+
+primo gruppo di rischio: assicurati con un rischio di malattia elevato in base
+all’indicatore relativo alla degenza in un ospedale o in una casa di cura nel
+corso dell’anno precedente;
+
+b.
+
+secondo gruppo di rischio: assicurati senza un rischio di malattia elevato in
+base all’indicatore relativo alla degenza in un ospedale o in una casa di cura
+nel corso dell’anno precedente.
+
+2 Gli assicurati che non presentano un rischio di malattia elevato in base all’indi-
+
+catore relativo ai costi dei medicamenti nel corso dell’anno precedente sono suddivisi in altri gruppi di rischio in base agli indicatori relativi all'età, al sesso e alla
+degenza in un ospedale o in una casa di cura nel corso dell’anno precedente.
+Art. 311
 
 Prestazioni nette
 
@@ -130,93 +198,33 @@ carico dell’assicurazione obbligatoria delle cure medico-sanitarie pagata dagl
 trattamento.
 3 Per impedire divergenze sensibili tra prestazioni nette medie nel confronto tempo-
 
-rale o regionale, il Dipartimento federale dell’interno può stabilire una procedura di
-livellamento fondata su principi statistici riconosciuti.
-
-8
-9
-10
-
-2
-
-Introdotto dal n. I dell’O del 26 ago. 2009, in vigore dal 1° gen. 2012 (RU 2009 4761).
-Nuovo testo giusta il n. I dell’O del 27 feb. 2013, in vigore dal 1° gen. 2014
-(RU 2013 789).
-Nuovo testo giusta il n. I dell’O del 27 feb. 2013, in vigore dal 1° gen. 2014
-(RU 2013 789).
-
-Compensazione dei rischi nell’assicurazione malattie. O
-
+rale o regionale, il Dipartimento federale dell’interno (DFI) può stabilire una procedura di livellamento fondata su principi statistici riconosciuti.12
 Art. 4
-
-832.112.1
 
 Effettivo degli assicurati
 
 1 Per calcolare l’effettivo degli assicurati di un assicuratore è determinante il numero
 
 dei mesi d’assicurazione.
-2 ...11
+2 ...13
 2bis Non sono considerati negli effettivi degli assicurati di cui al capoverso 1:
 
 a.
 
-le persone residenti all’estero assicurate su base contrattuale conformemente
-agli articoli 7a e 132 capoverso 3 OAMal;
-
-b.12 gli assicurati di cui all’articolo 1 capoverso 2 lettera d ed e dell’ordinanza del
-27 giugno 199513 sull’assicurazione malattie (OAMal);
-c.14 i richiedenti l’asilo, le persone ammesse a titolo provvisorio e le persone
-bisognose di protezione non titolari di un permesso di dimora che soggiornano in Svizzera e beneficiano dell’aiuto sociale;
-d.15 gli assicurati di cui agli articoli 4 e 5 OAMal, sempre che per loro non sia
-riscosso un premio per assicurati con domicilio in Svizzera;
-e.16 gli assicurati soggetti all’assicurazione malattie svizzera in virtù dell’Accordo del 30 novembre 197917 relativo alla sicurezza sociale dei battellieri del
-Reno.18
-3 ...19
-
-Art. 520
-Art. 621
-
-Calcolo delle tasse di rischio e dei contributi compensativi
-
-1 Durante l’anno di compensazione, la media delle prestazioni nette in ogni gruppo
-
-di rischio (media di gruppo) è calcolata per tutti gli assicuratori per l’anno civile
-precedente l’anno di compensazione. Per il calcolo sono determinanti:
-
+10
 11
 12
 13
-14
 
-15
-16
-17
-18
+le persone residenti all’estero assicurate su base contrattuale conformemente
+agli articoli 7a e 132 capoverso 3 OAMal;
 
-19
-20
-21
-
-Abrogato dal n. I dell’O del 2 nov. 2011, con effetto dal 1° gen. 2013 (RU 2011 5291).
-Nuovo testo giusta il n. I dell’O del 2 nov. 2011, in vigore dal 1° gen. 2013
-(RU 2011 5291).
-RS 832.102
-Introdotto dal n. I 6 dell’O dell’8 nov. 2006 concernente la modifica di O nel contesto
-della messa in vigore parziale delle modifiche del 16 dic. 2005 della L sull’asilo, della L
-sull’assicurazione malattie e della L sull’assicurazione per la vecchiaia e per i superstiti,
-in vigore dal 1° gen. 2007 (RU 2006 4739).
-Introdotta dal n. I dell’O del 2 nov. 2011 (RU 2011 5291). Nuovo testo giusta il n. I
-dell’O del 27 feb. 2013, in vigore dal 1° gen. 2014 (RU 2013 789).
-Introdotta dal n. I dell’O del 2 nov. 2011, in vigore dal 1° gen. 2013 (RU 2011 5291).
-RS 0.831.107
-Introdotto dal n. I dell’O del 15 giu. 1998, in vigore dal 1° gen. 1999 (RU 1998 1841).
-Nuovo testo giusta il n. I dell’O del 3 lug. 2001, in vigore dal 1° giu. 2002
-(RU 2002 925).
-Abrogato dal n. I dell’O del 27 feb. 2013, con effetto dal 1° gen. 2014 (RU 2013 789).
-Abrogato dal n. I dell’O del 27 feb. 2013, con effetto dal 1° gen. 2014 (RU 2013 789).
+Introdotto dal n. I dell’O del 15 ott. 2014, in vigore dal 1° gen. 2017 (RU 2014 3481).
 Nuovo testo giusta il n. I dell’O del 27 feb. 2013, in vigore dal 1° gen. 2014
 (RU 2013 789).
+Nuovo testo giusta il n. I dell’O del 15 ott. 2014, in vigore dal 1° gen. 2017
+(RU 2014 3481).
+Abrogato dal n. I dell’O del 2 nov. 2011, con effetto dal 1° gen. 2013 (RU 2011 5291).
 
 3
 
@@ -224,17 +232,76 @@ Nuovo testo giusta il n. I dell’O del 27 feb. 2013, in vigore dal 1° gen. 201
 
 Assicurazione contro le malattie e gli infortuni
 
-a.
+b.14 gli assicurati di cui all’articolo 1 capoverso 2 lettera d ed e dell’ordinanza del
+27 giugno 199515 sull’assicurazione malattie (OAMal);
+c.16 i richiedenti l’asilo, le persone ammesse a titolo provvisorio e le persone
+bisognose di protezione non titolari di un permesso di dimora che soggiornano in Svizzera e beneficiano dell’aiuto sociale;
+d.17 gli assicurati di cui agli articoli 4 e 5 OAMal, sempre che per loro non sia
+riscosso un premio per assicurati con domicilio in Svizzera;
+e.18 gli assicurati soggetti all’assicurazione malattie svizzera in virtù dell’Accordo del 30 novembre 197919 relativo alla sicurezza sociale dei battellieri del
+Reno;
+f.20 gli assicurati che non hanno ancora compiuto i 18 anni. 21
+3 ...22
 
-le degenze in un ospedale o in una casa di cura nel corso del penultimo anno
-civile precedente l’anno di compensazione per la determinazione dei gruppi
-di rischio;
+Art. 523
+Art. 624
 
+Calcolo delle tasse di rischio e dei contributi compensativi
+
+1 Durante l’anno di compensazione, la media delle prestazioni nette in ogni gruppo
+
+di rischio (media di gruppo) è calcolata per tutti gli assicuratori per l’anno civile
+precedente l’anno di compensazione. Per il calcolo sono determinanti:
+a.25 le prestazioni lorde per i medicamenti e le degenze in un ospedale o in una
+casa di cura nel corso del penultimo anno civile precedente l’anno di compensazione per la ripartizione degli assicurati nei gruppi di rischio;
 b.
+
+14
+15
+16
+
+17
+18
+19
+20
+21
+
+22
+23
+24
+25
+
+4
 
 gli effettivi degli assicurati nei singoli gruppi di rischio nell’anno civile precedente l’anno di compensazione;
 
+Nuovo testo giusta il n. I dell’O del 2 nov. 2011, in vigore dal 1° gen. 2013
+(RU 2011 5291).
+RS 832.102
+Introdotta dal n. I 6 dell’O dell’8 nov. 2006 concernente la modifica di O nel contesto
+della messa in vigore parziale delle modifiche del 16 dic. 2005 della L sull’asilo, della L
+sull’assicurazione malattie e della L sull’assicurazione per la vecchiaia e per i superstiti,
+in vigore dal 1° gen. 2007 (RU 2006 4739).
+Introdotta dal n. I dell’O del 2 nov. 2011 (RU 2011 5291). Nuovo testo giusta il n. I
+dell’O del 27 feb. 2013, in vigore dal 1° gen. 2014 (RU 2013 789).
+Introdotta dal n. I dell’O del 2 nov. 2011, in vigore dal 1° gen. 2013 (RU 2011 5291).
+RS 0.831.107
+Introdotta dal n. I dell’O del 15 ott. 2014, in vigore dal 1° gen. 2017 (RU 2014 3481).
+Introdotto dal n. I dell’O del 15 giu. 1998, in vigore dal 1° gen. 1999 (RU 1998 1841).
+Nuovo testo giusta il n. I dell’O del 3 lug. 2001, in vigore dal 1° giu. 2002
+(RU 2002 925).
+Abrogato dal n. I dell’O del 27 feb. 2013, con effetto dal 1° gen. 2014 (RU 2013 789).
+Abrogato dal n. I dell’O del 27 feb. 2013, con effetto dal 1° gen. 2014 (RU 2013 789).
+Nuovo testo giusta il n. I dell’O del 27 feb. 2013, in vigore dal 1° gen. 2014
+(RU 2013 789).
+Nuovo testo giusta il n. I dell’O del 15 ott. 2014, in vigore dal 1° gen. 2017
+(RU 2014 3481).
+
+Compensazione dei rischi nell’assicurazione malattie. O
+
 c.
+
+832.112.1
 
 le prestazioni nette dei singoli assicuratori in ogni gruppo di rischio
 nell’anno civile precedente l’anno di compensazione.
@@ -243,12 +310,9 @@ nell’anno civile precedente l’anno di compensazione.
 
 pensazione è calcolato nel corso dell’anno successivo all’anno di compensazione.
 Per il calcolo sono determinanti:
-a.
-
-le degenze in un ospedale o in una casa di cura nel corso dell’anno civile
-precedente l’anno di compensazione per la determinazione dei gruppi di
-rischio;
-
+a.26 le prestazioni lorde per i medicamenti e le degenze in un ospedale o in una
+casa di cura nel corso dell’anno civile precedente l’anno di compensazione
+per la ripartizione degli assicurati nei gruppi di rischio;
 b.
 
 gli effettivi degli assicurati nei singoli gruppi di rischio nell’anno di compensazione;
@@ -278,86 +342,25 @@ compensazione è stata revocata l’autorizzazione d’esercizio dell’assicura
 sociale contro le malattie. I loro dati non sono presi in considerazione nel calcolo di
 cui al capoverso 1. I dati degli assicuratori sciolti, il cui patrimonio ed effettivo di
 assicurati sono stati trasferiti per contratto a un altro assicuratore secondo l’articolo 11 LAMal, sono tuttavia presi in considerazione nel calcolo di cui al capoverso
-1.22
+1.27
+Art. 6a28
 
-22
+Eccezioni per il calcolo
 
-4
+1 Per gli assicurati che nell’anno civile determinante per il calcolo dei costi dei
 
-Nuovo testo giusta il n. I dell’O del 15 ott. 2014, in vigore dal 1° gen. 2015
-(RU 2014 3481).
-
-Compensazione dei rischi nell’assicurazione malattie. O
-
-Art. 6a23
-
-832.112.1
-
-Procedura per gli assicurati che cambiano assicuratore
-
-1 Per determinare le degenze in un ospedale o in una casa di cura, l’assicuratore
-
-considera anche i suoi assicurati che durante l’anno in questione erano assicurati
-presso un altro assicuratore. Il rilevamento di informazioni relative a queste degenze
-presso l’assicuratore precedente non può tuttavia avvenire prima del rilascio
-dell’attestato di affiliazione all’assicuratore precedente.
-2 L’assicuratore precedente ha l’obbligo di comunicare all’assicuratore successivo le
-
-degenze in ospedale o casa di cura dell’anno precedente.
-3 Se un assicurato ha cambiato assicuratore durante un anno civile, ogni assicuratore
-
-deve comunicare all’assicuratore successivo le degenze in ospedale o casa di cura
-avvenuti fino al cambio.
-Art. 6b24
-
-Accantonamenti
-
-Gli assicuratori sono tenuti a costituire annualmente gli accantonamenti necessari
-per il pagamento delle tasse di rischio. A tal fine considerano segnatamente:
-a.
-
-le modifiche dell’effettivo nei gruppi di rischio;
-
-b.
-
-le modifiche delle prestazioni nette.
-
-Art. 7
-
-Saldo, statistica e rapporto sulla compensazione dei rischi25
-
-1 ...26
-2 L’istituzione comune determina l’ammontare delle tasse di rischio e dei contributi
-
-compensativi e trasmette ad ogni assicuratore il corrispettivo saldo e dall’Ufficio
-federale della sanità pubblica (UFSP) i documenti relativi ai calcoli e al saldo per
-ogni assicuratore, stabiliti per Cantone e per tutta la Svizzera.27
-3 Allestisce, per ogni consegna di dati degli assicuratori, una statistica degli assicu-
-
-rati e delle prestazioni nette dell’assicurazione obbligatoria delle cure medicosanitarie nei gruppi di rischio per Cantone e la mette a disposizione della Confederazione, dei Cantoni, degli assicuratori e dello loro federazioni. I costi relativi
-all’allestimento delle statistiche sono a carico dell’istituzione comune. La statistica
-può pure essere messa a disposizione di altre cerchie interessate.28
-4 L’istituzione comune redige annualmente un rapporto sulla gestione della compen-
-
-sazione dei rischi.
-23
-24
-25
+medicamenti e delle degenze in un ospedale o in una casa di cura erano assicurati
+sino a fine anno presso un altro assicuratore, sono considerati solo gli indicatori
 26
 27
 28
 
+Nuovo testo giusta il n. I dell’O del 15 ott. 2014, in vigore dal 1° gen. 2017
+(RU 2014 3481).
+Nuovo testo giusta il n. I dell’O del 15 ott. 2014, in vigore dal 1° gen. 2015
+(RU 2014 3481).
 Introdotto dal n. I dell’O del 15 giu. 1998 (RU 1998 1841). Nuovo testo giusta il n. I
-dell’O del 27 feb. 2013, in vigore dal 1° gen. 2014 (RU 2013 789).
-Introdotto dal n. I dell’O del 27 feb. 2013, in vigore dal 1° gen. 2014 (RU 2013 789).
-Nuovo testo giusta il n. I dell’O del 26 ago. 2009, in vigore dal 1° gen. 2012
-(RU 2009 4761).
-Abrogato dal n. I dell’O del 26 ago. 2009, con effetto dal 1° gen. 2012
-(RU 2009 4761).
-Nuovo testo giusta il n. I dell’O del 26 ago. 2009, in vigore dal 1° gen. 2012
-(RU 2009 4761).
-Nuovo testo giusta il n. I dell’O del 27 feb. 2013, in vigore dal 1° gen. 2014
-(RU 2013 789).
+dell’O del 15 ott. 2014, in vigore dal 1° gen. 2017 (RU 2014 3481).
 
 5
 
@@ -365,9 +368,82 @@ Nuovo testo giusta il n. I dell’O del 27 feb. 2013, in vigore dal 1° gen. 201
 
 Assicurazione contro le malattie e gli infortuni
 
-5 Il contenuto del rapporto e della statistica è determinato congiuntamente dall’istituzione comune e dall’UFSP29. L’istituzione comune pubblica ogni anno questi due
-documenti.
+relativi all’età e al sesso. Questi assicurati sono ripartiti nei gruppi di rischio degli
+assicurati che non presentano un rischio di malattia elevato in base alla degenza in
+un ospedale o in una casa di cura nel corso dell’anno precedente conformemente
+all’articolo 2d capoverso 2.
+2 Per gli assicurati che nell’anno civile determinante per il calcolo dei costi dei
 
+medicamenti e delle degenze in un ospedale o in una casa di cura hanno cambiato
+assicuratore nel corso dell’anno, oltre agli indicatori relativi all’età e al sesso sono
+presi in considerazione anche i costi dei medicamenti forniti tra il cambiamento
+dell’assicuratore e la fine dell’anno civile determinante, fatturati dal nuovo assicuratore, nonché le degenze in un ospedale o in una casa di cura avvenute nello stesso
+periodo, fatturate dal nuovo assicuratore. Questi assicurati sono ripartiti in uno dei
+gruppi di rischio conformemente all’articolo 2d. I costi dei medicamenti e le degenze in un ospedale o in una casa di cura fatturati dal precedente assicuratore non sono
+comunicati al nuovo assicuratore.
+Art. 6b29
+
+Ratei e risconti per la compensazione dei rischi
+
+Gli assicuratori sono tenuti a costituire annualmente i ratei e risconti necessari per il
+pagamento delle tasse di rischio e per i contributi compensativi attesi. A tal fine
+considerano segnatamente:
+a.
+
+le modifiche degli effettivi nei gruppi di rischio;
+
+b.
+
+le modifiche delle prestazioni nette;
+
+c.
+
+le tasse di rischio già versate e il contributo compensativo già ricevuto.
+
+Art. 7
+
+Saldo, statistica e rapporto sulla compensazione dei rischi30
+
+1 ...31
+2 L’istituzione comune determina l’ammontare delle tasse di rischio e dei contributi
+
+compensativi e trasmette ad ogni assicuratore il corrispettivo saldo e all’Ufficio
+federale della sanità pubblica (UFSP) i documenti relativi ai calcoli e al saldo per
+ogni assicuratore, stabiliti per Cantone e per tutta la Svizzera.32
+3 Allestisce, per ogni consegna di dati degli assicuratori, una statistica degli assicu-
+
+rati e delle prestazioni nette dell’assicurazione obbligatoria delle cure medicosanitarie nei gruppi di rischio per Cantone e la mette a disposizione della Confederazione, dei Cantoni, degli assicuratori e dello loro federazioni. I costi relativi
+all’allestimento delle statistiche sono a carico dell’istituzione comune. La statistica
+può pure essere messa a disposizione di altre cerchie interessate.33
+29
+30
+31
+32
+33
+
+6
+
+Introdotto dal n. I dell’O del 27 feb. 2013 (RU 2013 789). Nuovo testo giusta il n. I dell’O
+del 15 ott. 2014, in vigore dal 1° gen. 2017 (RU 2014 3481).
+Nuovo testo giusta il n. I dell’O del 26 ago. 2009, in vigore dal 1° gen. 2012
+(RU 2009 4761).
+Abrogato dal n. I dell’O del 26 ago. 2009, con effetto dal 1° gen. 2012 (RU 2009 4761).
+Nuovo testo giusta il n. I dell’O del 26 ago. 2009, in vigore dal 1° gen. 2012
+(RU 2009 4761).
+Nuovo testo giusta il n. I dell’O del 27 feb. 2013, in vigore dal 1° gen. 2014
+(RU 2013 789).
+
+Compensazione dei rischi nell’assicurazione malattie. O
+
+832.112.1
+
+4 L’istituzione comune redige annualmente un rapporto sulla gestione della compen-
+
+sazione dei rischi.
+5 Il contenuto del rapporto e della statistica è determinato congiuntamente dall’isti-
+
+tuzione comune e dall’UFSP34. L’istituzione comune pubblica ogni anno questi due
+documenti.
 Art. 8
 
 Analisi degli effetti
@@ -377,7 +453,7 @@ scientifica parallela. Vanno in particolare analizzati gli effetti della compens
 dei rischi sull’evoluzione dei costi riguardo ogni assicuratore e sul diritto degli assicurati di cambiare assicuratore. L’UFSP stabilisce le modalità tecniche dell’analisi.
 Per i lavori di ricerca e per la valutazione dei risultati può rivolgersi a un istituto
 scientifico.
-Art. 930
+Art. 935
 
 Spese di amministrazione
 
@@ -401,26 +477,22 @@ le spese per la revisione dei conteggi e del traffico dei pagamenti nella compen
 c.
 
 le spese per i controlli effettuati con prove a saggio secondo l’articolo 11
-capoverso 2.31
+capoverso 2.36
 
 Art. 10
 
-Fornitura di dati32
+Fornitura di dati37
 
 1 Gli assicuratori forniscono i loro dati, suddivisi per Cantone, gruppo di rischio e
 
-anno civile, circa gli effettivi degli assicurati, le prestazioni lorde (prestazioni nette
-più partecipazioni ai costi) e le partecipazioni ai costi secondo le direttive dell’istituzione comune. Trasmettono all’istituzione comune i dati con una copia del modulo
-ufficiale concernente l’effettivo degli assicurati.33
+anno civile, relativi agli effettivi degli assicurati, alle prestazioni lorde e alle partecipazioni ai costi secondo le direttive dell’istituzione comune.38
 
-29
+34
 
-30
-31
-32
-33
-
-6
+35
+36
+37
+38
 
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta mod. è tenuto
@@ -430,29 +502,31 @@ Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005
 Introdotto dal n. I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6163).
 Nuovo testo giusta il n. I dell’O del 26 ago. 2009, in vigore dal 1° gen. 2012
 (RU 2009 4761).
-Nuovo testo giusta il n. I dell’O del 27 feb. 2013, in vigore dal 1° gen. 2014
-(RU 2013 789).
+Nuovo testo giusta il n. I dell’O del 15 ott. 2014, in vigore dal 1° gen. 2017
+(RU 2014 3481).
 
-Compensazione dei rischi nell’assicurazione malattie. O
+7
 
 832.112.1
 
+Assicurazione contro le malattie e gli infortuni
+
 2 Questi dati devono essere forniti all’istituzione comune entro fine aprile dell’anno
 
-di compensazione e di quello che lo esegue. 34
-2bis La fornitura di dati deve prendere in considerazione le prestazioni fatturate fino a
+di compensazione e di quello che lo esegue. 39
+2bis La fornitura dei dati deve prendere in considerazione le prestazioni nette fatturate
 
-due mesi prima della scadenza del termine di consegna, nonché le degenze in ospedale o casa di cura fatturate dall’assicuratore o annunciate dall’assicuratore precedente conformemente all’articolo 6a capoversi 2 e 3 e le modifiche degli effettivi
-degli assicurati che concernono l’anno civile determinante per il rilevamento dei
-dati.35
+fino a due mesi prima della scadenza del termine di consegna, i costi dei medicamenti nel corso dell’anno precedente, le degenze in un ospedale o in una casa di cura
+nel corso dell’anno precedente nonché le modifiche degli effettivi degli assicurati
+che concernono l’anno civile determinante per il rilevamento dei dati.40
 3 Se la segnalazione di una fornitura di dati inesatta viene effettuata dagli assicura-
 
 tori solo dopo 30 giorni dalla comunicazione del saldo ai sensi dell’articolo 7 capoverso 2, l’istituzione comune può rifiutare di ricalcolare la compensazione dei
-rischi.36
+rischi.41
 4 Il nuovo calcolo della compensazione dei rischi è escluso se la segnalazione è
 
-effettuata oltre due anni dopo la scadenza del termine giusta il capoverso 3.37
-Art. 1138
+effettuata oltre due anni dopo la scadenza del termine giusta il capoverso 3.42
+Art. 1143
 
 Controllo dei dati
 
@@ -461,37 +535,44 @@ Controllo dei dati
 organi di revisione degli assicuratori riferiscono all’istituzione comune
 sull’esattezza e la completezza dei dati forniti.
 
-1bis L’UFSP può emanare direttive concernenti le verifiche che gli organi di revisione devono intraprendere.39
+1bis L’UFSP può emanare direttive concernenti le verifiche che gli organi di revisione devono intraprendere.44
 2 L’istituzione comune verifica con prove a saggio, mediante gli organi di revisione
 da essa designati per questo compito, l’esattezza e la completezza dei dati forniti ai
-sensi dell’articolo 10.40
+sensi dell’articolo 10.45
 3 Gli assicuratori si assumono le spese risultanti dai controlli effettuati con prove a
 
-saggio.41
-Art. 1242
+saggio.46
+Art. 1247
 
 Termini di pagamento
 
 1 Per la compensazione dei rischi di ogni anno di compensazione va effettuato:
 
-a.
-
-34
-35
-36
-37
-38
 39
 40
 41
 42
+43
+44
+45
+46
+47
+
+8
+
+a.
 
 un acconto;
+
+b.
+
+un pagamento risultante dal calcolo secondo l’articolo 6, detratto l’acconto
+già versato (pagamento finale).
 
 Nuovo testo giusta il n. I dell’O del 5 giu. 1998, in vigore dal 1° gen. 1999
 (RU 1998 1841).
 Introdotto dal n. I dell’O del 26 ago. 2009 (RU 2009 4761). Nuovo testo giusta il n. I
-dell’O del 27 feb. 2013, in vigore dal 1° gen. 2014 (RU 2013 789).
+dell’O del 15 ott. 2014, in vigore dal 1° gen. 2017 (RU 2014 3481).
 Introdotto dal n. I dell’O dell’11 dic. 2000, in vigore dal 1° gen. 2001 (RU 2001 140).
 Introdotto dal n. I dell’O del 9 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5643).
 Nuovo testo giusta il n. I dell’O del 5 giu. 1998, in vigore dal 1° gen. 1999
@@ -503,15 +584,9 @@ Introdotto dal n. I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 20
 Nuovo testo giusta il n. I dell’O del 27 feb. 2013, in vigore dal 1° gen. 2014
 (RU 2013 789).
 
-7
+Compensazione dei rischi nell’assicurazione malattie. O
 
 832.112.1
-b.
-
-Assicurazione contro le malattie e gli infortuni
-
-un pagamento risultante dal calcolo secondo l’articolo 6, detratto l’acconto
-già versato (pagamento finale).
 
 2 L’acconto ammonta alla metà della tassa di rischio o del contributo compensativo
 
@@ -562,50 +637,49 @@ successivo all’anno di compensazione.
 7 Gli assicuratori che non effettuano i pagamenti tempestivamente devono versare
 
 all’istituzione comune un interesse di mora del 6 per cento all’anno.
-Art. 12a43
+Art. 12a48
 
-Fornitura di dati erronei44
+Fornitura di dati erronei49
 
 1 Anche dopo aver rifiutato il nuovo calcolo secondo l’articolo 10 capoversi 3 e 4,
 
 l’istituzione comune può fatturare agli assicurati che hanno fornito dati erronei,
-43
-44
+traendone profitto, il vantaggio che ne è loro risultato. L’importo risultante viene
 
-8
+48
+49
 
 Introdotto dal n. I dell’O del 9 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5643).
 Introdotto dal n. I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6163).
 
-Compensazione dei rischi nell’assicurazione malattie. O
+9
 
 832.112.1
 
-traendone profitto, il vantaggio che ne è loro risultato. L’importo risultante viene
+Assicurazione contro le malattie e gli infortuni
+
 versato tra gli altri assicurati conformemente alla loro partecipazione (tasse e contributi) alla corrispondente compensazione dei rischi.
 2 Le pretese degli assicurati che hanno fornito dati erronei a proprio svantaggio
 
 decadono con il rifiuto del nuovo calcolo secondo l’articolo 10 capoversi 3 e 4.
 3 Se gli importi secondo il capoverso 1 sono esigui, l’istituzione comune può versarli
 
-insieme agli interessi di cui all’articolo 13a.45
-Art. 1346
+insieme agli interessi di cui all’articolo 13a.50
+Art. 1351
 
 Fondi
 
-1 Con gli interessi accumulati presso l’istituzione comune in ragione del divario dei
+1 Con gli interessi accumulati presso l’istituzione comune per effetto del divario dei
 
 termini previsti tra il versamento e la riscossione degli acconti e i pagamenti finali
 viene alimentato un fondo per un importo massimo di 500 000 franchi. L’istituzione
-comune impiega i mezzi di questo fondo per poter pagare i contributi compensativi
-tempestivamente e senza riduzione, se gli importi dovuti sono esigui. L’ammontare
-di questo fondo sarà rimborsato agli assicuratori dopo la soppressione della compensazione dei rischi.47
-2 L’istituzione comune emana il regolamento del fondo. Esso deve segnatamente
+comune impiega i mezzi di questo fondo per pagare i contributi compensativi tempestivamente e senza riduzione nei casi in cui gli importi dovuti siano esigui.
+2 L’istituzione
 
-definire l’utilizzo dei mezzi finanziari e il corrispettivo rimborso agli assicuratori in
-caso di soppressione della compensazione dei rischi. Il regolamento dev’essere
-approvato dal Dipartimento.
-Art. 13a48
+comune emana il regolamento del fondo che deve segnatamente
+definire l’utilizzo dei mezzi finanziari. Il regolamento deve essere approvato dal
+DFI.
+Art. 13a52
 
 Provento degli interessi
 
@@ -620,83 +694,78 @@ Protezione dei dati
 1 L’istituzione comune, salvo nei confronti dell’UFSP e dei propri organi di revi-
 
 sione, è tenuta a mantenere il segreto sui dati che permettono d’identificare l’assicuratore. Anche i terzi incaricati di elaborare i dati devono mantenere il segreto in
-merito.49
+merito.53
 2 I dati raccolti devono essere utilizzati solo ai fini della gestione della compensa-
 
 zione dei rischi e dell’allestimento della statistica.
-
-45
-46
-47
-48
-49
-
-Introdotto dal n. I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6163).
-Nuovo testo giusta il n. I dell’O del 5 giu. 1998, in vigore dal 1° gen. 1999
-(RU 1998 1841).
-Nuovo testo giusta il n. I dell’O del 27 feb. 2013, in vigore dal 1° gen. 2014
-(RU 2013 789).
-Introdotto dal n. I dell’O del 5 giu. 1998, in vigore dal 1° gen. 1999 (RU 1998 1841).
-Nuovo testo giusta il n. I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011
-(RU 2010 6163).
-
-9
-
-832.112.1
 Art. 15
-
-Assicurazione contro le malattie e gli infortuni
 
 Procedura e contenzioso
 
 1 In caso di contestazione tra un assicuratore e l’istituzione comune riguardo la
 
 gestione della compensazione dei rischi, l’istituzione comune emana una decisione
-ai sensi dell’articolo 5 della legge del 20 dicembre 196850 sulla procedura amministrativa.
-2 ...51
+
+50
+51
+52
+53
+
+10
+
+Introdotto dal n. I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6163).
+Nuovo testo giusta il n. I dell’O del 15 ott. 2014, in vigore dal 1° gen. 2017
+(RU 2014 3481).
+Introdotto dal n. I dell’O del 5 giu. 1998, in vigore dal 1° gen. 1999 (RU 1998 1841).
+Nuovo testo giusta il n. I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 6163).
+
+Compensazione dei rischi nell’assicurazione malattie. O
+
+832.112.1
+
+ai sensi dell’articolo 5 della legge del 20 dicembre 196854 sulla procedura amministrativa.
+2 ...55
 
 Art. 16
 
-Fatturazione delle spese supplementari e misure disciplinari52
+Fatturazione delle spese supplementari e misure disciplinari56
 
 1 L’istituzione comune può fatturare le spese supplementari che ne risultano agli
 
 assicuratori che non ottemperano in modo sufficiente all’obbligo di fornitura di dati
-e di pagamento o che forniscono dati erronei.53
-2 L’UFSP
-
-può proporre al Dipartimento di ritirare l’autorizzazione d’esercizio
+e di pagamento o che forniscono dati erronei.57
+2 L’UFSP può proporre al DFI58 di ritirare l’autorizzazione d’esercizio
 dell’assicurazione sociale contro le malattie agli assicuratori che, malgrado avvertimento, non partecipano alla compensazione dei rischi. Analogo provvedimento vale
 riguardo gli assicuratori che, malgrado diffida scritta dell’istituzione comune, disattendono ripetutamente l’obbligo di fornire i dati e di effettuare i pagamenti.
+
 Art. 17
 
 Disposizioni finali
 
-1 L’ordinanza IX del 31 agosto 199254 sull’assicurazione contro le malattie concer-
+1 L’ordinanza IX del 31 agosto 199259 sull’assicurazione contro le malattie concer-
 
 nente la compensazione dei rischi tra le casse malati (ordinanza IX) è abrogata.
-2 e 3 ...55
-4 La presente ordinanza entra in vigore il 1° gennaio 1996 con effetto sino al 31 dicembre 2005.
-5 La durata di validità della presente ordinanza è prorogata di cinque anni alla sca-
+2 e 3 ...60
+4 La presente ordinanza entra in vigore il 1° gennaio 199661.62
+5 ...63
+6 ...64
+7 ...65
 
-denza del termine secondo il capoverso 4.56
-6 La durata di validità della presente ordinanza è prorogata sino al 31 dicembre
-
-2011.57
-7 La validità della presente ordinanza è prorogata fino al 31 dicembre 2017.58
-
-50
-51
-
-52
-53
 54
 55
+
 56
 57
 58
+59
+60
+61
 
-10
+62
+63
+64
+65
 
 RS 172.021
 Abrogato dal n. II 96 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze
@@ -706,24 +775,36 @@ Nuovo testo giusta il n. I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011
 (RU 2010 6163).
 Nuovo testo giusta il n. I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011
 (RU 2010 6163).
+Nuova epr. giusta il n. I dell’O del 15 ott. 2014, in vigore dal 1° gen. 2017
+(RU 2014 3481).
 [RU 1992 1738, 1993 2013]
 Abrogati dal n. IV 52 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-Introdotto dal n. I dell’O del 9 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5643).
-Introdotto dal n. I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6163).
-Introdotto dal n. I dell’O del 26 ago. 2009, in vigore dal 1° gen. 2012 (RU 2009 4761).
+La limitazione temporale dell’O (RU 1995 1371, 2005 5643, 2010 6163, 2009 4761) è
+stata abrogata con la modifica del 15 ott. 2014, con effetto dal 1° gen. 2017
+(RU 2014 3481).
+Nuovo testo giusta il n. I dell’O del 15 ott. 2014, in vigore dal 1° gen. 2017
+(RU 2014 3481).
+Introdotto dal n. I dell’O del 9 nov. 2005 (RU 2005 5643). Abrogato dal n. I dell’O del 15
+ott. 2014, con effetto dal 1° gen. 2017 (RU 2014 3481).
+Introdotto dal n. I dell’O del 3 dic. 2010 (RU 2010 6163). Abrogato dal n. I dell’O del 15
+ott. 2014, con effetto dal 1° gen. 2017 (RU 2014 3481).
+Introdotto dal n. I dell’O del 26 ago. 2009 (RU 2009 4761). Abrogato dal n. I dell’O del
+15 ott. 2014, con effetto dal 1° gen. 2017 (RU 2014 3481).
 
-Compensazione dei rischi nell’assicurazione malattie. O
+11
 
 832.112.1
 
-Disposizione finale della modifica del 15 giugno 199859
-Disposizione finale della modifica del 3 dicembre 200460
-Disposizione finale della modifica del 9 novembre 200561
+Assicurazione contro le malattie e gli infortuni
+
+Disposizione finale della modifica del 15 giugno 199866
+Disposizione finale della modifica del 3 dicembre 200467
+Disposizione finale della modifica del 9 novembre 200568
 La presente modifica è valida per la compensazione definitiva dei rischi a partire dal
 2004.
 
-Disposizioni transitorie della modifica del 26 agosto 200962
+Disposizioni transitorie della modifica del 26 agosto 200969
 1 Nel 2012 la fornitura dei dati degli assicuratori all’istituzione comune è effettuata,
 
 per la compensazione definitiva dei rischi 2011, secondo il diritto anteriore. Il calcolo della compensazione definitiva dei rischi 2011 è effettuato secondo il diritto
@@ -733,25 +814,27 @@ anteriore.
 comune i dati per la nuova compensazione dei rischi relativi agli anni 2010 e 2011
 conformemente alla modifica d’ordinanza del 26 agosto 2009.
 
-Disposizione transitoria della modifica del 2 novembre 201163
+Disposizione transitoria della modifica del 2 novembre 201170
 Nel 2013 la fornitura dei dati degli assicuratori all’istituzione comune è effettuata,
 per la compensazione definitiva dei rischi 2012 e per il calcolo della compensazione
 definitiva dei rischi 2012, secondo il diritto anteriore.
 
-Disposizione transitoria della modifica del 27 febbraio 201364
+Disposizione transitoria della modifica del 27 febbraio 201371
 Il diritto vigente si applica alla compensazione definitiva dei rischi 2013. L’acconto
 da versare per la compensazione dei rischi 2014 rispettivamente 2015, ammonta, nel
 2014 rispettivamente 2015, al 50 per cento della compensazione definitiva dei rischi
 2012 rispettivamente 2013.
 
-59
+66
 
-60
+67
 
-61
-62
-63
-64
+68
+69
+70
+71
+
+12
 
 RU 1998 1841. Abrogata dal n. IV 52 dell’O del 22 ago. 2007 concernente
 l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008
@@ -764,24 +847,29 @@ RU 2009 4761
 RU 2011 5291
 RU 2013 789
 
-11
+Compensazione dei rischi nell’assicurazione malattie. O
 
 832.112.1
 
-Assicurazione contro le malattie e gli infortuni
+Disposizione transitoria della modifica del 15 ottobre 201472
+1 Nel 2017 la fornitura dei dati degli assicuratori all’istituzione comune è effettuata,
 
-Disposizione transitoria della modifica del 15 ottobre 201465
-1 ... 66
+per la compensazione dei rischi 2016 e per il calcolo della compensazione dei rischi
+2016, secondo il diritto anteriore.
 2 Nel 2017, rispettivamente 2018, gli assicuratori devono essere in grado di fornire
 
 all’istituzione comune i dati per la compensazione dei rischi relativi agli anni 2015 e
 2016, rispettivamente 2016 e 2017, conformemente alla modifica del 15 ottobre
 2014 della presente ordinanza.
 
-65
-66
-
-12
+72
 
 RU 2014 3841
-In vigore dal 1° gen. 2017 (RU 2014 3841).
+
+13
+
+832.112.1
+
+14
+
+Assicurazione contro le malattie e gli infortuni
