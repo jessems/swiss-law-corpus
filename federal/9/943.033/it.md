@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/680"
 title: "Ordinanza del 23 settembre 2011 sugli atti pubblici in forma elettronica (OAPuE)"
 short: "OAPuE"
 lang: "it"
-version: "2012-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/680/20121101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-680-20121101-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/680/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-680-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,12 @@ sugli atti pubblici in forma elettronica
 943.033
 
 (OAPuE)
-del 23 settembre 2011 (Stato 1° novembre 2012)
+del 23 settembre 2011 (Stato 1° gennaio 2017)
 
 Il Consiglio federale svizzero,
 visto l’articolo 55a capoverso 4 del titolo finale del Codice civile1;
-visti gli articoli 7 capoverso 3 e 8 capoverso 2 della legge del 19 dicembre 20032
-sulla firma elettronica (FiEle),
+visti gli articoli 7 capoverso 4 e 9 capoverso 4 della legge del 18 marzo 20162 sulla
+firma elettronica (FiEle),3
 ordina:
 
 Sezione 1: Disposizioni generali
@@ -75,22 +75,22 @@ RU 2011 4779
 RS 210
 2
 RS 943.03
+3
+Nuovo testo giusta il n. II 11 dell’all. all’O del 23 nov. 2016 sulla firma elettronica, in
+vigore dal 1° gen. 2017 (RU 2016 4667).
 
 1
 
 943.033
+c.
 
 Esercizio del commercio
 
-c.
-
 allega l’attestato necessario (verbale) al documento salvato;
 
-d.
-
-firma il documento con una firma elettronica qualificata, basata su un certificato qualificato rilasciato da un prestatore di servizi di certificazione riconosciuto ai sensi della FiEle e vi appone la prova dell’abilitazione a redigere
-atti pubblici e un marcatempo riconosciuto.
-
+d.4 firma il documento con una firma elettronica qualificata corredata di una
+marca temporale elettronica qualificata ai sensi dell’articolo 2 lettere e e j
+FiEle e vi appone la prova dell’abilitazione a redigere atti pubblici.
 2 La prova dell’abilitazione a redigere atti pubblici è fornita mediante una conferma
 di ammissione separata tratta dal registro dei pubblici ufficiali rogatori per l’atto
 pubblico in questione e contenente le seguenti informazioni:
@@ -105,11 +105,11 @@ la designazione della professione o della funzione secondo il diritto cantonale,
 
 c.
 
-il rinvio all’iscrizione nel registro.3
+il rinvio all’iscrizione nel registro.5
 
 3 Il Dipartimento federale di giustizia e polizia (DFGP) stabilisce in un’ordinanza i
 
-formati elettronici riconosciuti e disciplina le prescrizioni tecniche e organizzative.4
+formati elettronici riconosciuti e disciplina le prescrizioni tecniche e organizzative.6
 Art. 4
 
 Obbligo di diligenza dei pubblici ufficiali rogatori
@@ -140,17 +140,20 @@ elettroniche destinate all’estero possono essere realizzate in base ai requisi
 validi, sempreché questi offrano garanzie comparabili in materia di integrità, di
 autenticità e di sicurezza.
 
-3
 4
+5
+6
 
 2
 
+Nuovo testo giusta il n. II 11 dell’all. all’O del 23 nov. 2016 sulla firma elettronica, in
+vigore dal 1° gen. 2017 (RU 2016 4667).
 Nuovo testo giusta il n. I dell’O del 21 set. 2012, in vigore dal 1° nov. 2012
 (RU 2012 5433).
 Nuovo testo giusta il n. I dell’O del 21 set. 2012, in vigore dal 1° nov. 2012
 (RU 2012 5433).
 
-Atti pubblici in forma elettronica
+Atti pubblici in forma elettronica. O
 
 943.033
 
@@ -197,7 +200,7 @@ la designazione della professione o della funzione secondo il diritto cantonale 
 d.
 
 il numero d’identificazione delle imprese (IDI) secondo la legge federale del
-18 giugno 20105 sul numero d’identificazione delle imprese ed eventualmente il numero del pubblico ufficiale rogatore nel Cantone;
+18 giugno 20107 sul numero d’identificazione delle imprese ed eventualmente il numero del pubblico ufficiale rogatore nel Cantone;
 
 e.
 
@@ -223,7 +226,7 @@ cancellate.
 sempreché ciò si fondi su una base legale.
 5 Fatti salvi i dati di cui al capoverso 4, quelli del registro sono pubblici.
 
-5
+7
 
 RS 431.03
 
@@ -290,24 +293,28 @@ c.
 
 alla validità e alla qualità della firma, compresi eventuali attributi giuridicamente rilevanti;
 
-d.
-
-al momento della firma indicando se il documento è munito di un marcatempo riconosciuto.
-
+d.8 al momento della firma indicando se il documento è munito di una marca
+temporale elettronica qualificata ai sensi dell’articolo 2 lettera j FiEle.
 4 Il pubblico ufficiale rogatore appone data e firma sulla stampa corredata del ver-
 
 bale secondo il diritto cantonale.
+
+8
+
+4
+
+Nuovo testo giusta il n. II 11 dell’all. all’O del 23 nov. 2016 sulla firma elettronica, in
+vigore dal 1° gen. 2017 (RU 2016 4667).
+
+Atti pubblici in forma elettronica. O
+
+943.033
+
 5 Il pubblico ufficiale rogatore può certificare anche stampe di documenti realizzati
 
 in un formato elettronico non riconosciuto. In questo caso garantisce la conformità
 soltanto in base a quanto riesce effettivamente a leggere.
-4
-
-Atti pubblici in forma elettronica
-
 Art. 13
-
-943.033
 
 Certificazione elettronica di una firma autografa su un documento
 cartaceo
@@ -350,8 +357,8 @@ b.
 
 capoverso 1.
 
-Sezione 4: Disposizioni finali6
-Art. 14a7
+Sezione 4: Disposizioni finali9
+Art. 14a10
 
 Disposizione transitoria della modifica del 21 settembre 2012
 
@@ -360,13 +367,13 @@ disposizioni su come può essere fornita la prova dell’abilitazione a redigere
 pubblici, senza richiamo della conferma di ammissione ai sensi dell’articolo 3 capoverso 2. Queste disposizioni sono valevoli non oltre il 31 dicembre 2013.
 Art. 15
 
-Entrata in vigore8
+Entrata in vigore11
 
 La presente ordinanza entra in vigore il 1° gennaio 2012.
 
-6
-7
-8
+9
+10
+11
 
 Nuovo testo giusta il n. I dell’O del 21 set. 2012, in vigore dal 1° nov. 2012
 (RU 2012 5433).
