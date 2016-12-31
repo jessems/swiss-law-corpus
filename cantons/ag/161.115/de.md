@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "161.115"
 title: "Arbeitszeitverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/161.115/versions/1542/show_as_json"
+version: "2017-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/161.115/versions/2285/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1151"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Arbeitszeitverordnung
 
 (AZV)
 
-Vom 01.09.1999 (Stand 01.01.2013)
+Vom 01.09.1999 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -136,7 +136,7 @@ beschliesst:
 
 <sup>1</sup> Der Gleitzeitsaldo am Ende des Kalenderjahres ergibt sich aus der Differenz zwischen der jährlich innerhalb des Arbeitszeitrahmens gemäss § 6 geleisteten Arbeitszeit und der jährlich zu leistenden Regel-Sollarbeitszeit gemäss § 5. Vorbehalten bleibt angeordnete Überzeit.
 
-<sup>2</sup> Ein positiver oder negativer Gleitzeitsaldo von höchstens 80 Stunden darf auf das neue Kalenderjahr übertragen werden. Das 80 Stunden übersteigende Gleitzeitguthaben verfällt am Ende des Kalenderjahres ohne Vergütung. Die 80 Stunden übersteigende Gleitzeitschuld führt zu einer entsprechenden Gehaltsreduktion. Bei Teilzeitbeschäftigten bemisst sich der positive oder negative Übertrag des Gleitzeitsaldos im Verhältnis zum Beschäftigungsgrad.
+<sup>2</sup> Ein positiver oder negativer Gleitzeitsaldo von höchstens 42 Stunden darf auf das neue Kalenderjahr übertragen werden. Das 42 Stunden übersteigende Gleitzeitguthaben verfällt am Ende des Kalenderjahres ohne Vergütung. Die 42 Stunden übersteigende Gleitzeitschuld führt zu einer entsprechenden Gehaltsreduktion. Bei Teilzeitbeschäftigten bemisst sich der positive oder negative Übertrag des Gleitzeitsaldos im Verhältnis zum Beschäftigungsgrad. \*
 
 <sup>3</sup> Vor Auflösung des Arbeitsverhältnisses ist ein positiver oder negativer Gleitzeitsaldo abzutragen. Ein Gleitzeitguthaben verfällt grundsätzlich am Austrittstag. Die vorgesetzte Stelle kann ausnahmsweise eine Vergütung bewilligen, wenn eine Kompensation aus betrieblichen Gründen nicht möglich war. Eine Gleitzeitschuld am Austrittstag führt zu einer entsprechenden Gehaltsreduktion.
 
@@ -298,6 +298,7 @@ Pfirter
 | 27.06.2012 | 01.01.2013 | § 3 Abs. 3 | geändert | 2012/5-09 |
 | 27.06.2012 | 01.01.2013 | § 10 Abs. 4 | geändert | 2012/5-09 |
 | 27.06.2012 | 01.01.2013 | § 10 Abs. 5 | geändert | 2012/5-09 |
+| 10.08.2016 | 01.01.2017 | § 14 Abs. 2 | geändert | 2016/6-05 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -312,6 +313,7 @@ Pfirter
 | § 10 Abs. 4 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
 | § 10 Abs. 5 | 20.10.2004 | 01.11.2004 | eingefügt | 2004 S. 289 |
 | § 10 Abs. 5 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
+| § 14 Abs. 2 | 10.08.2016 | 01.01.2017 | geändert | 2016/6-05 |
 | § 24 Abs. 1 | 21.09.2005 | 01.11.2005 | geändert | 2005 S. 478 |
 | § 24 Abs. 2 | 21.09.2005 | 01.11.2005 | geändert | 2005 S. 478 |
 | § 24 Abs. 3 | 21.09.2005 | 01.11.2005 | geändert | 2005 S. 478 |
