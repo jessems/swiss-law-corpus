@@ -1,18 +1,18 @@
 ---
 jurisdiction: "TI"
 number: "173.320"
-title: "Decreto esecutivo sul l’indennità di rincaro 2016"
+title: "Decreto esecutivo sull’indennità di rincaro 2017"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/105358/it"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/105360/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20134"
 format: "pdf"
 ---
 
 2.5.4.5.1
 Decreto esecutivo
-sull’indennità di rincaro 2016
-(del 20 gennaio 2016)
+sull’indennità di rincaro 2017
+(del 21 dicembre 2016)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 –
@@ -22,13 +22,14 @@ richiamata la Legge 10 giugno 1985 concernente l’adeguamento degli stipendi st
 rincaro;
 considerati i seguenti dati:
 indice nazionale dei prezzi al consumo di novembre 2010
-in base al quale sono stati adeguati gli stipendi al 1° gennaio 2011 punti 104.2
-indice nazionale dei prezzi al consumo del mese di novembre 2015 punti 101.8
+in base al quale sono stati adeguati gli stipendi al 1° gennaio 2011
+punti 104.2
+indice nazionale dei prezzi al consumo del mese di novembre 2016 punti 101.5
 decreta:
 
 Art. 1
-Gli stipendi al 1° gennaio 2016 rimangono invariati rispetto a quelli in vigore dal
-1° gennaio 2011 e sono stabiliti su base 104.2 punti (tabella dicembre 2005=100) dell’indice
+Gli stipendi al 1° gennaio 2017 rimangono invariati rispetto a quelli in vigore dal 1°
+gennaio 2011 e sono stabiliti su base 104.2 punti (tabella dicembre 2005=100) dell’indice
 nazionale dei prezzi al consumo (novembre 2010).
 Classe
 B
@@ -136,15 +137,15 @@ Massimo (fr.)
 47’646.–
 
 Art. 2
-L’importo annuo dell’assegno per i figli è determinato dalla legge sugli assegni di
-famiglia del 18 dicembre 2008.
+L’importo annuo dell’assegno per i figli è determinato dalla legge cantonale sugli
+assegni di famiglia del 18 dicembre 2008.
 
 Art. 3
 Le pensioni base dei Magistrati pensionati entrati in carica prima del 1° gennaio 1986 e
 dei loro superstiti, quelle dei Consiglieri di Stato pensionati e quelle dei loro coniugi superstiti,
-acquisite al 31 dicembre 2015, rimangono invariate nei limiti stabiliti dall’art. 1.
+acquisite al 31 dicembre 2016 rimangono invariate nei limiti stabiliti dall’art. 1.
 Art. 4
 Questo decreto viene pubblicato sul Bollettino ufficiale delle leggi e degli atti esecutivi
-ed entra in vigore il 1° gennaio 2016.
+ed entra in vigore il 1° gennaio 2017.
 
-Pubblicato nel BU 2016, 16.
+Pubblicato nel BU 2016, 520.
