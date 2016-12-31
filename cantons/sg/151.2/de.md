@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "151.2"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2014-11-18"
-source: "https://www.lexfind.ch/tolv/81216/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/81218/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16433"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 151.2
 
 Gemeindegesetz
-vom 21. April 2009 (Stand 18. November 2014)
+vom 21. April 2009 (Stand 1. Januar 2017)
 
 Der Kantonsrat des Kantons St.Gallen
 hat von der Botschaft der Regierung vom 11. März 20081 Kenntnis genommen und
@@ -1391,8 +1391,7 @@ Der Rat ist das oberste Leitungs- und Verwaltungsorgan der Gemeinde.
 Er zählt wenigstens drei Mitglieder.
 
 Er heisst in der politischen Gemeinde «Gemeinderat» oder «Stadtrat», in der
-Schulgemeinde «Schulrat» und in den übrigen Spezialgemeinden
-«Verwaltungsrat» oder «Bürgerrat».
+Schulgemeinde «Schulrat» und in den übrigen Spezialgemeinden «Verwaltungsrat» oder «Bürgerrat».
 3
 
 Die Vorsitzende oder der Vorsitzende heisst in der politischen Gemeinde
@@ -1494,6 +1493,13 @@ Das öffentlich-rechtliche Arbeitsverhältnis wird durch Reglement geordnet. Ist
 nichts anderes bestimmt, wird das Personalgesetz vom 25. Januar 20116 sachgemäss angewendet.
 2
 
+6
+
+24
+
+sGS 143.1.
+
+151.2
 Art. 96
 1
 
@@ -1537,17 +1543,6 @@ Die Pflicht zur Verschwiegenheit bleibt auch nach dem Ausscheiden aus dem
 Amt bestehen.
 2
 
-6
-7
-8
-
-24
-
-sGS 143.1.
-In Bezug auf nebenamtliche Angestellte von Gemeinden in Vollzug ab 1. Januar 2013.
-sGS 140.2.
-
-151.2
 Vorbehalten bleiben besondere gesetzliche Vorschriften über die Aufhebung der
 Schweigepflicht.
 3
@@ -1560,6 +1555,15 @@ Behördemitglieder, Verwaltungspersonal und Beauftragte sind nach Massgabe
 der Gesetzgebung disziplinarisch, strafrechtlich und vermögensrechtlich verantwortlich.
 1
 
+7
+8
+
+In Bezug auf nebenamtliche Angestellte von Gemeinden in Vollzug ab 1. Januar 2013.
+sGS 140.2.
+
+25
+
+151.2
 Der Rat, die Geschäftsprüfungskommission oder das Parlament sind zuständig
 zur Erhebung einer Straf- oder Schadenersatzklage.
 2
@@ -1605,9 +1609,6 @@ g) Zirkulationsbeschlüsse und Verfügungen des Präsidiums, die seit der letzte
 Sitzung ergangen sind.
 1
 
-25
-
-151.2
 Art. 104
 1
 
@@ -1618,6 +1619,13 @@ Verhandlungen und Protokoll sind nicht öffentlich.
 Vorbehalten bleiben die Bestimmungen des Öffentlichkeitsgesetzes vom 18. November 20149. *
 2
 
+9
+
+26
+
+sGS 140.2.
+
+151.2
 3
 
 …*
@@ -1674,13 +1682,6 @@ sowie Ausgaben und Einnahmen der Investitionsrechnung eines Rechnungsjahres
 aus.
 2
 
-9
-
-26
-
-sGS 140.2.
-
-151.2
 3
 
 Die Bestandesrechnung weist Aktiven und Passiven bei Rechnungsabschluss aus.
@@ -1692,6 +1693,9 @@ Rechnungsjahr
 
 Rechnungsjahr ist das Kalenderjahr.
 
+27
+
+151.2
 Art. 110
 
 Bestandesrechnung
@@ -1741,12 +1745,12 @@ Voranschlag
 
 Für das Rechnungsjahr wird ein Voranschlag erstellt.
 
-27
-
-151.2
 Der Voranschlag führt, nach Kontenrahmen gegliedert, den zu erwartenden Aufwand und Ertrag sowie die zu erwartenden Ausgaben und Einnahmen auf. Erhebliche Abweichungen gegenüber dem Voranschlag des vorangehenden Rechnungsjahres werden begründet.
 2
 
+28
+
+151.2
 Art. 114
 
 Ausgleich von Aufwand und Ertrag
@@ -1809,13 +1813,13 @@ Dringliche und gebundene Ausgaben
 
 Der Rat kann ohne Kredit eine Ausgabe tätigen, wenn:
 a) eine Verzögerung die Interessen der Gemeinde erheblich gefährdet oder schädigt;
-1
-
-28
-
-151.2
 b) Gesetzgebung, Erlasse der Gemeinde oder andere rechtliche Verpflichtungen
 keinen grösseren Ermessensbereich offenlassen.
+1
+
+29
+
+151.2
 Art. 119
 
 Finanzbedarf der Schulgemeinde
@@ -1870,16 +1874,16 @@ Er enthält insbesondere:
 a) Überblick über die Entwicklung von Aufwand und Ertrag;
 b) Zusammenstellung der Investitionsvorhaben;
 c) Schätzung des Finanzbedarfs;
+d) Übersicht über die Finanzierungsmöglichkeiten.
 2
 
 10
 
+30
+
 sGS 951.1.
 
-29
-
 151.2
-d) Übersicht über die Finanzierungsmöglichkeiten.
 Art. 123
 
 Internes Kontrollsystem
@@ -1932,12 +1936,12 @@ b) vorsehen, dass Verwaltungszweige organisatorisch selbständig als Unternehmen
 Die Gründung und die Auflösung selbständiger öffentlich-rechtlicher Unternehmen unterstehen dem obligatorischen Referendum.
 2
 
-30
-
-151.2
 Reglement und Vereinbarung werden dem zuständigen Departement zur Kenntnis gebracht.
 3
 
+31
+
+151.2
 Art. 126
 
 b) Private
@@ -1990,9 +1994,6 @@ Bei Unternehmen mit wirtschaftlichen Aufgaben regelt ein Reglement die angemesse
 Das Unternehmen ist soweit eigenwirtschaftlich zu führen, als es in unmittelbarem Wettbewerb mit Privaten steht.
 2
 
-31
-
-151.2
 Art. 130
 
 Überschüsse
@@ -2000,6 +2001,9 @@ Art. 130
 Ertragsüberschüsse werden nach kaufmännischen Grundsätzen für Abschreibungen und Rückstellungen verwendet. Der verbleibende Reingewinn wird dem allgemeinen Gemeindehaushalt zugewiesen.
 1
 
+32
+
+151.2
 Aufwandüberschüsse werden vom Unternehmen und, soweit dies nicht möglich
 ist, vom allgemeinen Gemeindehaushalt gedeckt.
 2
@@ -2052,10 +2056,6 @@ Rechte und Pflichten des aufgelösten Unternehmens gehen auf die Gemeinde
 über.
 3
 
-32
-
-151.2
-
 VIII. Zusammenarbeit mit anderen Gemeinwesen
 1. Allgemeines
 Art. 134
@@ -2069,6 +2069,9 @@ Die Gemeinde ist nach Massgabe der Gesetzgebung zur Zusammenarbeit mit
 anderen Gemeinwesen verpflichtet.
 1
 
+33
+
+151.2
 Sie hat insbesondere anderen öffentlichen Verwaltungen im Kanton Rechtshilfe
 zu leisten.
 2
@@ -2109,9 +2112,6 @@ Ein Gemeindeverband oder Zweckverband mit ausserkantonalen Gemeinwesen
 darf nur gegründet werden, wenn eine interkantonale Vereinbarung über das anwendbare Recht, die Aufsicht und den Rechtsschutz abgeschlossen wurde.
 2
 
-33
-
-151.2
 Art. 138
 
 Anordnungen der Regierung
@@ -2125,6 +2125,9 @@ Sie kann auf Verlangen von zwei Dritteln der Mitglieder einen Antrag zum Beschlu
 dem Verbandsinteresse dienen und den ablehnenden Mitgliedern zumutbar sein.
 2
 
+34
+
+151.2
 Art. 139
 
 Privatrechtliche Verträge
@@ -2172,9 +2175,6 @@ b) Verwaltungsrat;
 c) Kontrollstelle.
 1
 
-34
-
-151.2
 Art. 143
 
 Ergänzende Vorschriften
@@ -2188,6 +2188,9 @@ Die Vereinbarung kann vorsehen, dass der Verwaltungsrat aus der Mitte der Delegi
 Die Vorschriften dieses Erlasses für Gemeinden mit Parlament werden sachgemäss angewendet.
 3
 
+35
+
+151.2
 Art. 144
 1
 
@@ -2234,9 +2237,6 @@ a) die Höhe der neuen Ausgaben, welche die Zustimmung aller Mitglieder erforder
 b) weitere Beschlüsse, welche die Zustimmung der Mehrheit oder aller Mitglieder erfordern.
 1
 
-35
-
-151.2
 Art. 148
 
 Information
@@ -2259,6 +2259,9 @@ Eintritt und Austritt
 
 Von neuen Mitgliedern kann eine angemessene Einkaufssumme verlangt werden.
 
+36
+
+151.2
 Austretende Mitglieder haben keinen Anspruch auf Entschädigung, wenn die
 Vereinbarung nichts anderes vorsieht. Sie haften für Verbindlichkeiten des Verbandes, die während der Dauer ihrer Mitgliedschaft entstanden sind.
 2
@@ -2303,9 +2306,6 @@ Die Vorschriften dieses Erlasses über die Zuständigkeit der Bürgerschaft und 
 Ausübung der politischen Rechte werden sachgemäss angewendet. Die Verbandsvereinbarung kann die Zahl der Unterschriften für Referendums- und Initiativbegehren herabsetzen.
 3
 
-36
-
-151.2
 Art. 153
 
 Verbandsvereinbarung
@@ -2320,6 +2320,9 @@ e) Voraussetzungen und Verfahren für Beitritt und Austritt;
 f) das Auflösungsverfahren.
 1
 
+37
+
+151.2
 Art. 154
 
 Ergänzende Vorschriften
@@ -2339,7 +2342,7 @@ Art. 155
 
 Grundsatz und Umfang
 
-Die Staatsaufsicht umfasst nach Massgabe der Kantonsverfassung die öffentlich-rechtliche und die privatrechtliche Tätigkeit der Gemeinde.
+Die Staatsaufsicht umfasst nach Massgabe der Kantonsverfassung die öffentlichrechtliche und die privatrechtliche Tätigkeit der Gemeinde.
 1
 
 Die Vorschriften über die Staatsaufsicht gelten sachgemäss für die selbständigen
@@ -2364,9 +2367,6 @@ b) zuständiges Departement;
 c) weitere Behörden nach Massgabe der Gesetzgebung.
 1
 
-37
-
-151.2
 Art. 157
 1
 
@@ -2389,6 +2389,9 @@ c) Genehmigungen;
 d) Aufhebung von Verfügungen.
 1
 
+38
+
+151.2
 Art. 159
 
 b) Massnahmen
@@ -2426,9 +2429,6 @@ Untersuchungen
 Die Aufsichtsbehörde kann jederzeit Einsicht in die Akten nehmen, Behördemitglieder und Verwaltungspersonal befragen sowie auf andere geeignete Weise Sachverhalte abklären.
 1
 
-38
-
-151.2
 2. Rechtsschutz
 Art. 162
 
@@ -2446,6 +2446,9 @@ Die Aufsichtsbehörde stellt der anzeigenden Person eine schriftliche Stellungna
 Ist die Anzeige offensichtlich unbegründet, kann die anzeigende Person zur Zahlung einer Gebühr und zum Ersatz der entstandenen Kosten verpflichtet werden.
 3
 
+39
+
+151.2
 Art. 163*
 
 Abstimmungsbeschwerde
@@ -2482,15 +2485,20 @@ Die Beschwerde ist innert vierzehn Tagen seit Bekanntwerden des Beschwerdegrunde
 zuständige Departement sagt die Abstimmung ab oder hebt sie auf, wenn der Verfahrensmangel von entscheidendem Einfluss auf das Ergebnis sein könnte, gewesen ist oder hätte sein können.
 3
 
-39
-
-151.2
 Art. 165
 
 c) ergänzende Vorschriften
 
 Soweit dieser Erlass nichts anderes bestimmt, richtet sich die Abstimmungsbeschwerde sachgemäss nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 196511 über die Erhebung von Rekursen.
 1
+
+11
+
+40
+
+sGS 951.1.
+
+151.2
 
 X. Schlussbestimmungen
 Art. 166
@@ -2534,21 +2542,6 @@ Erlasses werden die Art. 96, 111, 121, 124 und 136 des Gemeindegesetzes vom
 23. August 197915 in der bisherigen Fassung angewendet.
 1
 
-11
-12
-13
-14
-15
-
-40
-
-sGS 951.1.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-nGS 36–29 (sGS 151.2).
-nGS 36–29 (sGS 151.2).
-
-151.2
 Art. 171
 
 c) Aufgabenerfüllung von Ortsgemeinden und ortsbürgerlichen Korporationen
@@ -2562,6 +2555,23 @@ Vorbehalten bleiben die Vorschriften des Gemeindevereinigungsgesetzes vom
 17. April 200717 über die Aufhebung von Gemeinden.
 2
 
+12
+13
+14
+15
+16
+17
+
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+nGS 36–29 (sGS 151.2).
+nGS 36–29 (sGS 151.2).
+sGS 151.2.
+sGS 151.3.
+
+41
+
+151.2
 Art. 172
 1
 
@@ -2569,13 +2579,23 @@ Vollzugsbeginn
 
 Die Regierung bestimmt den Vollzugsbeginn dieses Erlasses.
 
-16
-17
+Art. 178*
 
-sGS 151.2.
-sGS 151.3.
+f) Pilotversuche
 
-41
+Gemeinden können zur Umsetzung dieses Nachtrags im Rahmen von Pilotversuchen bis zum Vollzugsbeginn der übrigen Bestimmungen dieses Nachtrags von
+den Bestimmungen des Gemeindegesetzes in der Fassung vom 18. November 2014
+abweichen.
+1
+
+Das Amt für Gemeinden vereinbart mit einzelnen Gemeinden die Teilnahme an
+den Pilotversuchen.
+2
+
+Es stellt den betroffenen Gemeinden die zur Umsetzung dieses Nachtrags erforderlichen Grundlagen zur Verfügung und unterstützt sie beim Vollzug.
+3
+
+42
 
 151.2
 
@@ -2592,6 +2612,7 @@ Art. 105
 Art. 112
 Art. 120, Abs. 2
 Art. 163
+Art. 178
 Anhang 1
 
 Änderungstyp
@@ -2606,6 +2627,7 @@ aufgehoben
 geändert
 geändert
 geändert
+eingefügt
 Name und Inhalt geändert
 
 nGS-Fundstelle
@@ -2620,6 +2642,7 @@ nGS-Fundstelle
 48-75
 2014-037
 45–81
+2018-099
 2014-037
 
 Erlassdatum
@@ -2634,6 +2657,7 @@ Erlassdatum
 29.01.2013
 28.01.2014
 03.08.2010
+28.06.2016
 28.01.2014
 
 Vollzugsbeginn
@@ -2648,6 +2672,7 @@ keine Angabe
 01.01.2013
 01.01.2014
 keine Angabe
+01.01.2017
 01.01.2014
 
 Änderungstyp
@@ -2663,6 +2688,7 @@ Name und Inhalt geändert
 geändert
 geändert
 aufgehoben
+eingefügt
 
 nGS-Fundstelle
 44-102
@@ -2712,20 +2738,24 @@ Anhang 1
 18.11.2014
 18.11.2014
 18.11.2014
+28.06.2016
 
 18.11.2014
 18.11.2014
 18.11.2014
+01.01.2017
 
 Art. 99, Abs. 1
 Art. 104, Abs. 2
 Art. 104, Abs. 3
+Art. 178
 
-42
+2015-003
+2015-003
+2015-003
+2018-099
 
-2015-003
-2015-003
-2015-003
+43
 
 151.2
 Anhang1
