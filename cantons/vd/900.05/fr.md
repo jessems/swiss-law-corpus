@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "900.05"
 title: "LOI sur l'appui au développement économique"
 lang: "fr"
-version: "2009-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/94842411-57ac-476f-bf71-336f0cedfb32/html"
+version: "2017-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/611fc3bb-4af1-41f4-bd1f-fe16893cff76/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21738"
 format: "portal-html"
 ---
@@ -19,7 +19,7 @@ du 12 juin 2007
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
-vu l'article 58 de la Constitution du Canton de Vaud du 14 avril 2003
+vu l'article 58 de la Constitution du Canton de Vaud du 14 avril 2003[^1]
 
 vu le projet de loi présenté par le Conseil d'Etat
 
@@ -45,7 +45,7 @@ décrète
 - f. respecte les principes de subsidiarité et de proportionnalité ;
 - g. veille à ne pas créer de distorsion de concurrence.
 
-###### Art. 3 Définitions[^1]
+###### Art. 3 Définitions[^2]
 
 <sup>1</sup> Au sens de la présente loi, on entend par :
 
@@ -54,8 +54,6 @@ Promotion : ensemble des actions destinées à faire connaître les activités �
 Développement économique : ensemble des mutations positives ayant un impact direct ou indirect sur la production marchande ou non marchande de produits et de services.
 
 Valeur ajoutée : valeur de la production diminuée de la valeur des produits consommés pour leur fabrication ; elle est employée pour appréhender le développement d'un secteur économique ou d'un territoire.
-
-Structure interdépartementale : structure créée par le Conseil d'Etat, où sont représentés plusieurs départements, par exemple le Département en charge de l'économie (ci-après : le département) et celui en charge de l'aménagement du territoire.
 
 ###### Art. 4 Mesures
 
@@ -67,16 +65,29 @@ Structure interdépartementale : structure créée par le Conseil d'Etat, où so
 
 ## Section II Autorités d'octroi et bénéficiaires
 
-###### Art. 5 Autorités d'octroi des subventions[^2]
+###### Art. 5 Autorités d'octroi des subventions[^3]
 
-<sup>1</sup> Les subventions sont accordées par projet ou annuellement par bénéficiaire :
+<sup>1</sup> Dans la limite des taux maximaux prévus par la présente loi, les aides à fonds perdu sont accordées par projet ou annuellement par bénéficiaire :
 
-- a. par le département ou la structure interdépartementale si le Conseil d'Etat en a décidé ainsi, jusqu'à un million de francs, avec compétence de délégation ;
-- b. par le Conseil d'Etat au-delà d'un million de francs.
+- a. jusqu'à CHF 100'000.- par le département en charge de l'économie (ci-après : le département)[^4], avec compétence de délégation ;
+- b. jusqu'à CHF 250'000.- par le chef du département ;
+- c. au-delà de CHF 250'000.- par le Conseil d'Etat.
 
-<sup>2</sup> Les décisions rendues par l'autorité désignée à la lettre a peuvent faire l'objet d'un recours à l'autorité hiérarchique supérieure. Celle-ci statue définitivement.
+<sup>1bis</sup> Dans les limites des taux maximaux prévus par la présente loi, les subventions sous la forme de prêts sans intérêts, de cautions ou d'arrière-cautions sont accordées par projet ou annuellement par bénéficiaire :
+
+- a. jusqu'à CHF 100'000.- par le département avec compétence de délégation ;
+- b. jusqu'à CHF 750'000.- par le chef du département ;
+- c. au-delà de CHF 750'000.- par le Conseil d'Etat.
+
+<sup>2</sup> Les décisions rendues par l'autorité désignée aux lettres a et b des alinéas précédents peuvent faire l'objet d'un recours à l'autorité hiérarchique supérieure. Celle-ci statue définitivement.
 
 <sup>3</sup> Les décisions rendues par le Conseil d'Etat sont définitives.
+
+###### Art. 5a Compétences particulières du Conseil d'Etat[^5]
+
+<sup>1</sup> Exceptionnellement et dans les cas où la situation économique ou l'intérêt du projet le justifie, le Conseil d'Etat peut déroger aux taux de subventionnement prévus par la présente loi.
+
+<sup>2</sup> Le cumul des aides à fonds perdu avec les autres formes d'aides prévues par la présente loi ne peut être autorisé que par décision du Conseil d'Etat.
 
 ###### Art. 6 Bénéficiaires
 
@@ -90,19 +101,17 @@ Structure interdépartementale : structure créée par le Conseil d'Etat, où so
 
 <sup>1</sup> Le département élabore le projet de politique d'appui au développement économique en collaboration avec les départements et les milieux concernés au niveau régional, cantonal, et supracantonal.
 
-###### Art. 8 Adoption[^3]
+###### Art. 8 Adoption[^6]
 
 <sup>1</sup> Le Conseil d'Etat arrête la politique d'appui au développement économique.
 
-<sup>2</sup> Il fait procéder régulièrement, par un organisme indépendant, à l'évaluation des effets et de l'efficacité des mesures prises en application de la présente loi.
+<sup>2</sup> Il fait procéder régulièrement, par un organisme indépendant, et sur la base d'indicateurs macro-économiques pertinents, à l'évaluation des effets et de l'efficacité des mesures prises au titre de la présente loi et de la politique d'appui au développement économique (PADE).
 
 <sup>3</sup> Au moins une fois par législature, il présente un rapport sur cette politique au Grand Conseil qui en prend acte.
 
 <sup>4</sup> Ce rapport contient notamment les constats et les enjeux, les résultats des évaluations, les axes stratégiques de développement et un programme d'actions.
 
-###### Art. 9 Conseil économique[^4]
-
-<sup>1</sup> Pour l'appuyer, le Conseil d'Etat institue une commission sous la dénomination de "Conseil économique".
+###### Art. 9 …[^7]
 
 ###### Art. 10 Cadre d'intervention
 
@@ -114,13 +123,13 @@ Structure interdépartementale : structure créée par le Conseil d'Etat, où so
 
 <sup>1</sup> Par organisme de promotion économique (ci-après : organisme de promotion) on entend toute personne morale composée notamment d'acteurs économiques ou de collectivités publiques, dont le but est de faire connaître les activités économiques, dans un secteur spécifique ou de manière générale, et de valoriser l'image du canton.
 
-###### Art. 12 Reconnaissance des organismes de promotion[^5]
+###### Art. 12 Reconnaissance des organismes de promotion[^8]
 
 <sup>1</sup> Le Conseil d'Etat reconnaît les organismes de promotion actifs à l'échelle cantonale ou supracantonale lorsque ceux-ci :
 
 - a. assument des tâches de promotion ;
 - b. sont dotés d'une organisation et d'une représentativité adéquates ;
-- c. disposent d'une stratégie, préalablement validée par le département, comprenant un positionnement, une analyse des forces et des faiblesses, des objectifs, des axes stratégiques, un programme d'actions, un schéma d'organisation.
+- c. disposent d'une stratégie, préalablement validée par le département, comprenant un positionnement, une analyse des forces et des faiblesses, des objectifs, des axes stratégiques, un programme d'actions, un schéma d'organisation ainsi qu'un dispositif adéquat d'évaluation des résultats quantitatifs et qualitatifs à atteindre.
 
 <sup>2</sup> Le Conseil d'Etat peut confier des tâches spécifiques à ces organismes pour atteindre les objectifs fixés à l'article 4.
 
@@ -154,13 +163,13 @@ Structure interdépartementale : structure créée par le Conseil d'Etat, où so
 
 <sup>1</sup> Par organisme de développement économique régional (ci-après : organisme régional) on entend toute personne morale composée de communes et éventuellement de privés, dont le but est de valoriser le potentiel économique et territorial de la région concernée.
 
-###### Art. 16 Reconnaissance des organismes régionaux[^6]
+###### Art. 16 Reconnaissance des organismes régionaux[^9]
 
 <sup>1</sup> Le Conseil d'Etat reconnaît les organismes régionaux lorsque ceux-ci :
 
 - a. assument des tâches de développement économique régional à une échelle géographique ou économique pertinente et rationnelle ;
 - b. sont dotés d'une organisation et d'un personnel adéquats ;
-- c. disposent d'une stratégie, préalablement validée par le département, comprenant un positionnement, une analyse des forces et des faiblesses, des objectifs, des axes stratégiques, un programme d'actions, un schéma d'organisation.
+- c. disposent d'une stratégie, préalablement validée par le département, comprenant un positionnement, une analyse des forces et des faiblesses, des objectifs, des axes stratégiques, un programme d'actions, un schéma d'organisation ainsi qu'un dispositif adéquat d'évaluation des résultats quantitatifs et qualitatifs à atteindre.
 
 <sup>2</sup> Le Conseil d'Etat peut confier des tâches spécifiques à ces organismes pour atteindre les objectifs fixés à l'article 4.
 
@@ -219,24 +228,30 @@ Structure interdépartementale : structure créée par le Conseil d'Etat, où so
 
 ### Sous-section II Subventionnement
 
-###### Art. 22 Etudes[^7]
+###### Art. 22 Etudes[^10]
 
-<sup>1</sup> Des aides à fonds perdu ponctuelles et uniques peuvent être allouées pour les études à raison de 80 pour cent au plus du coût engendré par l'accomplissement économe et efficace du projet.
+<sup>1</sup> Des aides à fonds perdu ponctuelles et uniques peuvent être allouées pour les études à raison de 50 pour cent au plus du coût engendré par l'accomplissement économe et efficace du projet.
 
 ###### Art. 23 Mesures organisationnelles ou manifestations
 
 <sup>1</sup> Des aides à fonds perdu ponctuelles et uniques peuvent être allouées pour des mesures organisationnelles ou des manifestations, à raison de 50 pour cent au plus du coût engendré par l'accomplissement économe et efficace du projet.
 
-###### Art. 24 Infrastructures[^8]
+###### Art. 24 Infrastructures[^11]
 
 <sup>1</sup> Des subventions pour l'achat, la réalisation, la rénovation et la transformation d'infrastructures, à l'exclusion de l'entretien courant, peuvent être accordées sous les formes suivantes :
 
-- a. des prêts, avec ou sans intérêts, d'une durée maximale de 25ans, à raison de 50 pour cent au plus du coût engendré par l'accomplissement économe et efficace du projet ;
-- b. des cautionnements de prêts de la Confédération ou par des tiers, d'une durée maximale de 25 ans, à raison de 50 pour cent au plus du coût engendré par l'accomplissement économe et efficace du projet.
+- 1. des prêts, avec ou sans intérêts ;
+- 2. des cautionnements de prêts des tiers.
 
-<sup>2</sup> Exceptionnellement, compte tenu des possibilités financières du bénéficiaire et de l'importance du projet pour le développement économique, des aides à fonds perdu pourront être octroyées, à raison de 50 pour cent au plus du coût engendré par l'accomplissement économe et efficace du projet.
+<sup>1bis</sup> Les subventions sont octroyées pour une durée maximale de 25 ans et ne peuvent excéder 35 pour cent du coût engendré par l'accomplissement économe et efficace du projet. Les subventions imposées par la Confédération n'entrent pas dans le calcul de ce taux.
 
-<sup>3</sup> Le cumul des subventions cantonales et fédérales ne peut excéder le 80 pour cent du coût engendré par l'accomplissement économe et efficace du projet.
+<sup>2</sup> Exceptionnellement, compte tenu des possibilités financières du bénéficiaire et de l'importance du projet pour le développement économique, des aides à fonds perdu pourront être octroyées, à raison de 35 pour cent au plus du coût engendré par l'accomplissement économe et efficace du projet.
+
+<sup>3</sup> …
+
+###### Art. 24a Abaissement du prix de vente ou de location des terrains en zones industrielles[^12]
+
+<sup>1</sup> Exceptionnellement, compte-tenu des possibilités financières des communes ou des entités constituées par elles et de l'importance du projet pour l'économie régionale, des aides à fonds perdu à hauteur de 10 pour cent maximum du coût engendré par l'accomplissement efficace et économe du projet peuvent leur être octroyées pour la vente ou la location de terrains destinés à des entreprises industrielles, pour autant qu'elles fournissent un effort financier équivalent.
 
 ###### Art. 25 Modalité de calcul
 
@@ -282,7 +297,7 @@ Structure interdépartementale : structure créée par le Conseil d'Etat, où so
 
 <sup>2</sup> L'aide à fonds perdu fait l'objet d'une décision annuelle. Elle peut être renouvelée. Elle est réexaminée au plus tard tous les 5 ans.
 
-<sup>3</sup> Les modalités de fixation de l'aide forfaitaire sont fixées dans un règlement[^9] .
+<sup>3</sup> Les modalités de fixation de l'aide forfaitaire sont fixées dans un règlement[^13] .
 
 <sup>4</sup> Les prestataires de services mettent en place une procédure d'octroi, de suivi et de contrôle qui doit être validée par le département préalablement à l'engagement de l'aide cantonale.
 
@@ -325,7 +340,7 @@ Structure interdépartementale : structure créée par le Conseil d'Etat, où so
 
 ###### Art. 35 Instruction des dossiers
 
-<sup>1</sup> Le Service en charge de l'appui au développement économique (ci-après : le service) assure l'instruction des dossiers.
+<sup>1</sup> Le Service en charge de l'appui au développement économique (ci-après : le service)[^4] assure l'instruction des dossiers.
 
 <sup>2</sup> Lorsqu'une demande est manifestement irrecevable ou infondée, le service est compétent pour décider de ne pas la soumettre à l'autorité d'octroi.
 
@@ -350,7 +365,7 @@ Structure interdépartementale : structure créée par le Conseil d'Etat, où so
 - a. vérifier l'utilisation de la subvention ;
 - b. s'assurer du respect des charges et conditions ;
 - c. identifier les risques financiers pour l'Etat et le cas échéant mettre en place une procédure de gestion des risques ;
-- d. disposer des données nécessaires à l'examen périodique des subventions prévu par la loi sur les subventions.
+- d. disposer des données nécessaires à l'examen périodique des subventions prévu par la loi sur les subventions[^14].
 
 <sup>3</sup> Lorsque l'autorité d'octroi est le Conseil d'Etat, il peut déléguer le contrôle et le suivi aux départements.
 
@@ -372,7 +387,7 @@ Structure interdépartementale : structure créée par le Conseil d'Etat, où so
 
 ###### Art. 41 Planification financière
 
-<sup>1</sup> Les engagements de l'Etat prévus aux articles 39 et 40 sont intégrés à la planification financière arrêtée conformément à la loi sur les finances[^10] .
+<sup>1</sup> Les engagements de l'Etat prévus aux articles 39 et 40 sont intégrés à la planification financière arrêtée conformément à la loi sur les finances[^15] .
 
 <sup>2</sup> Le Grand Conseil adopte chaque année le montant maximum des engagements annuels prévus à l'article 39.
 
@@ -400,16 +415,18 @@ Structure interdépartementale : structure créée par le Conseil d'Etat, où so
 
 <sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
-[^1]: Historique: Modif. 2 du 06.09.2016 (Modification Al. 1; entrée en vigueur au 01.01.2017; Introduction Art. 5, Al. 1bis; entrée en vigueur au 01.01.2017; Introduction Art. 5a; entrée en vigueur au 01.01.2017; Introduction Art. 24, Al. 1bis; entrée en vigueur au 01.01.2017; Introduction Art. 24a; entrée en vigueur au 01.01.2017)
-[^2]: Historique: Modif. 1 du 06.05.2008 (Introduction Al. 2-3; entrée en vigueur au 01.01.2009) / Modif. 2 du 06.09.2016 (Modification Al. 1,2; entrée en vigueur au 01.01.2017; Introduction Al. 1bis; entrée en vigueur au 01.01.2017; Introduction Art. 5a; entrée en vigueur au 01.01.2017; Introduction Art. 24, Al. 1bis; entrée en vigueur au 01.01.2017; Introduction Art. 24a; entrée en vigueur au 01.01.2017)
-[^3]: Historique: Modif. 2 du 06.09.2016 (Introduction Art. 5, Al. 1bis; entrée en vigueur au 01.01.2017; Introduction Art. 5a; entrée en vigueur au 01.01.2017; Modification Al. 2; entrée en vigueur au 01.01.2017; Introduction Art. 24, Al. 1bis; entrée en vigueur au 01.01.2017; Introduction Art. 24a; entrée en vigueur au 01.01.2017)
-[^4]: Historique: Modif. 2 du 06.09.2016 (Introduction Art. 5, Al. 1bis; entrée en vigueur au 01.01.2017; Introduction Art. 5a; entrée en vigueur au 01.01.2017; Abrogation Art. 9; entrée en vigueur au 01.01.2017; Introduction Art. 24, Al. 1bis; entrée en vigueur au 01.01.2017; Introduction Art. 24a; entrée en vigueur au 01.01.2017)
-[^5]: Historique: Modif. 2 du 06.09.2016 (Introduction Art. 5, Al. 1bis; entrée en vigueur au 01.01.2017; Introduction Art. 5a; entrée en vigueur au 01.01.2017; Modification Al. 1; entrée en vigueur au 01.01.2017; Introduction Art. 24, Al. 1bis; entrée en vigueur au 01.01.2017; Introduction Art. 24a; entrée en vigueur au 01.01.2017)
-[^6]: Historique: Modif. 2 du 06.09.2016 (Introduction Art. 5, Al. 1bis; entrée en vigueur au 01.01.2017; Introduction Art. 5a; entrée en vigueur au 01.01.2017; Modification Al. 1; entrée en vigueur au 01.01.2017; Introduction Art. 24, Al. 1bis; entrée en vigueur au 01.01.2017; Introduction Art. 24a; entrée en vigueur au 01.01.2017)
-[^7]: Historique: Modif. 2 du 06.09.2016 (Introduction Art. 5, Al. 1bis; entrée en vigueur au 01.01.2017; Introduction Art. 5a; entrée en vigueur au 01.01.2017; Modification Al. 1; entrée en vigueur au 01.01.2017; Introduction Art. 24, Al. 1bis; entrée en vigueur au 01.01.2017; Introduction Art. 24a; entrée en vigueur au 01.01.2017)
-[^8]: Historique: Modif. 2 du 06.09.2016 (Introduction Art. 5, Al. 1bis; entrée en vigueur au 01.01.2017; Introduction Art. 5a; entrée en vigueur au 01.01.2017; Modification Al. 1,2; entrée en vigueur au 01.01.2017; Introduction Al. 1bis; entrée en vigueur au 01.01.2017; Abrogation Al. 3; entrée en vigueur au 01.01.2017; Introduction Art. 24a; entrée en vigueur au 01.01.2017)
-[^9]: Règlement du 18.12.2000 sur l'aide financière aux entreprises (BLV 900.05.2)
-[^10]: Loi du 20.09.2005 sur les finances (BLV 610.11)
-[^11]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
-[^12]: Voir l'organigramme de l'Etat de Vaud
-[^13]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
+[^1]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
+[^2]: Historique: Modif. 2 du 06.09.2016 (Modification Al. 1; entrée en vigueur au 01.01.2017)
+[^3]: Historique: Modif. 1 du 06.05.2008 (Introduction Al. 2-3; entrée en vigueur au 01.01.2009) / Modif. 2 du 06.09.2016 (Modification Al. 1,2; entrée en vigueur au 01.01.2017; Introduction Al. 1bis; entrée en vigueur au 01.01.2017)
+[^4]: Voir l'organigramme de l'Etat de Vaud
+[^5]: Historique: Modif. 2 du 06.09.2016 (Introduction Art. 5a; entrée en vigueur au 01.01.2017)
+[^6]: Historique: Modif. 2 du 06.09.2016 (Modification Al. 2; entrée en vigueur au 01.01.2017)
+[^7]: Historique: Modif. 2 du 06.09.2016 (Abrogation Art. 9; entrée en vigueur au 01.01.2017)
+[^8]: Historique: Modif. 2 du 06.09.2016 (Modification Al. 1; entrée en vigueur au 01.01.2017)
+[^9]: Historique: Modif. 2 du 06.09.2016 (Modification Al. 1; entrée en vigueur au 01.01.2017)
+[^10]: Historique: Modif. 2 du 06.09.2016 (Modification Al. 1; entrée en vigueur au 01.01.2017)
+[^11]: Historique: Modif. 2 du 06.09.2016 (Modification Al. 1,2; entrée en vigueur au 01.01.2017; Introduction Al. 1bis; entrée en vigueur au 01.01.2017; Abrogation Al. 3; entrée en vigueur au 01.01.2017)
+[^12]: Historique: Modif. 2 du 06.09.2016 (Introduction Art. 24a; entrée en vigueur au 01.01.2017) / Modif. 3 du 28.02.2023 (Modification Al. 1; entrée en vigueur au 01.06.2023; Introduction Al. 2-3; entrée en vigueur au 01.06.2023)
+[^13]: Règlement du 18.12.2000 sur l'aide financière aux entreprises (BLV 900.05.2)
+[^14]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
+[^15]: Loi du 20.09.2005 sur les finances (BLV 610.11)
