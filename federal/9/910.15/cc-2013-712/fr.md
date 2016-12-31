@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/712"
 title: "Ordonnance du 23 octobre 2013 sur la coordination des contrôles dans les exploitations agricoles (OCCEA)"
 short: "OCCEA"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/712/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-712-20160101-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/712/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-712-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dans les exploitations agricoles
 910.15
 
 (OCCEA)
-du 23 octobre 2013 (Etat le 1er janvier 2016)
+du 23 octobre 2013 (Etat le 1er janvier 2017)
 
 Le Conseil fédéral suisse,
 vu l’art. 32, al. 3, de la loi fédérale du 16 décembre 2005 sur la protection
@@ -129,12 +129,10 @@ Art. 3
 
 Fréquence et coordination des contrôles de base
 
-1 Chaque exploitation fait l’objet de contrôles de base pour chaque domaine, en
+1 Le laps de temps entre deux contrôles de base ne doit, pour chaque domaine, pas
 
-principe dans chaque unité de production et pour chaque branche de production. Le
-laps de temps entre deux contrôles de base ne doit, pour chaque domaine, pas être
-plus long que la période fixée à l’annexe 1, sachant qu’on entend par fin de la
-période la fin de l’année civile concernée.
+être plus long que la période fixée à l’annexe 1, sachant qu’on entend par fin de la
+période la fin de l’année civile concernée.16
 2 Les cantons veillent à la coordination des contrôles de base de manière à ce qu’une
 
 exploitation ne soit, en principe, pas contrôlée plus d’une fois par année civile. Des
@@ -146,7 +144,7 @@ les contrôles de base qui ne requièrent pas la présence de l’exploitant;
 b.
 
 les contrôles de base portant sur les types de paiements directs suivants:
-1.16 contributions à la biodiversité pour la qualité du niveau II et pour la
+1.17 contributions à la biodiversité pour la qualité du niveau II et pour la
 mise en réseau,
 2. contribution à la qualité du paysage,
 3. contributions à l’efficience des ressources.
@@ -159,12 +157,15 @@ contributions au bien-être des animaux sont effectués sans préavis.
 14
 15
 16
+17
 
 2
 
 RS 910.13
 RS 910.17
 RS 916.310
+Nouvelle teneur selon le ch. III de l’O du 16 sept. 2016, en vigueur depuis le
+1er janv. 2017 (RO 2016 3315).
 Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
 (RO 2015 4517).
 
@@ -207,10 +208,10 @@ contrôles sont effectués dans des exploitations choisies aléatoirement.
 3 En ce qui concerne les contributions à la biodiversité pour la qualité du niveau II,
 
 des contrôles prévus aux al. 1 et 2 sont effectués chaque année dans au moins 1 %
-des exploitations annoncées. Lors de ces contrôles, le respect des charges d’exploitation est vérifié pour une sélection de surfaces annoncées.17
+des exploitations annoncées. Lors de ces contrôles, le respect des charges d’exploitation est vérifié pour une sélection de surfaces annoncées.18
 4 En ce qui concerne les exploitations dont les produits sont certifiés conformément
 
-à l’ordonnance du 22 septembre 1997 sur l’agriculture biologique18, il faut en outre
+à l’ordonnance du 22 septembre 1997 sur l’agriculture biologique19, il faut en outre
 tenir compte de l’art. 30 de l’ordonnance sur l’agriculture biologique lors de la
 détermination des contrôles de base selon l’art. 3 et des contrôles supplémentaires
 selon les al. 1 et 2.
@@ -233,10 +234,10 @@ organe de droit privé, effectue les contrôles, la collaboration avec l’autor
 doit veiller au respect des dispositions contractuelles et s’assurer que les prescriptions de la Confédération concernant la réalisation des contrôles sont respectées.
 2 Les organes de droit privé doivent être accrédités conformément à l’ordonnance du
 
-17 juin 1996 sur l’accréditation et la désignation19 selon la norme «SN EN ISO/IEC
-17
+17 juin 1996 sur l’accréditation et la désignation20 selon la norme «SN EN ISO/IEC
 18
 19
+20
 
 Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
 (RO 2015 4517).
@@ -250,14 +251,14 @@ RS 946.512
 Promotion de l’agriculture en général
 
 17020 Critères généraux pour le fonctionnement de différents types d’organismes
-procédant à l’inspection»20. Cette disposition ne s’applique pas au contrôle des
+procédant à l’inspection»21. Cette disposition ne s’applique pas au contrôle des
 données sur les surfaces, des contributions à des cultures particulières et des types de
 paiements directs suivants:
 a.
 
 contribution pour la culture extensive de céréales, de tournesols, de légumineuses et de colza;
 
-b.21 contributions à la biodiversité pour la qualité du niveau II et pour la mise en
+b.22 contributions à la biodiversité pour la qualité du niveau II et pour la mise en
 réseau;
 c.
 
@@ -267,7 +268,7 @@ d.
 
 contributions à l’efficience des ressources.
 
-3 …22
+3 …23
 4 Sont
 
 également déterminantes d’autres dispositions concernant l’accréditation
@@ -311,9 +312,9 @@ Tâches de la Confédération
 L’Office fédéral de l’agriculture surveille l’exécution de la présente ordonnance, en
 collaboration avec l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires, l’Office fédéral de l’environnement et l’Unité fédérale pour la filière alimentaire.
 
-20
 21
 22
+23
 
 4
 
@@ -331,7 +332,7 @@ Art. 9
 
 Abrogation et modification d’autres actes
 
-1 L’ordonnance du 26 octobre 2011 sur la coordination des contrôles23 est abrogée.
+1 L’ordonnance du 26 octobre 2011 sur la coordination des contrôles24 est abrogée.
 2 La modification d’autres actes est réglée dans l’annexe 3.
 
 Art. 10
@@ -340,7 +341,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2014.
 
-23
+24
 
 [RO 2011 5297, 2012 6407 annexe 2 ch. 1]
 
@@ -350,7 +351,7 @@ La présente ordonnance entre en vigueur le 1er janvier 2014.
 
 Promotion de l’agriculture en général
 
-Annexe 124
+Annexe 125
 (art. 2, al. 1, et 3, al. 1)
 
 Domaines soumis aux contrôles de base et fréquence des
@@ -370,7 +371,7 @@ d’estivage
 primaire végétale
 
 Ordonnance du 23 novembre 2005
-sur la production primaire25
+sur la production primaire26
 
 4
 
@@ -393,7 +394,7 @@ laitière
 Ordonnance
 sur la production primaire
 Ordonnance du 20 octobre 2010
-sur le contrôle du lait26
+sur le contrôle du lait27
 
 4
 
@@ -402,7 +403,7 @@ sur le contrôle du lait26
 1.4 Médicaments vétérinaires
 
 Ordonnance du 18 août 2004 sur
-les médicaments vétérinaires27
+les médicaments vétérinaires28
 
 4
 
@@ -411,7 +412,7 @@ les médicaments vétérinaires27
 1.5 Santé animale et épizooties
 
 Ordonnance du 27 juin 1995 sur
-les épizooties28
+les épizooties29
 
 4
 
@@ -421,9 +422,9 @@ les épizooties28
 de bovins*
 
 Ordonnance du 26 octobre 2011
-sur la BDTA29
+sur la BDTA30
 Ordonnance du 23 octobre 2013
-sur les paiements directs (OPD)30;
+sur les paiements directs (OPD)31;
 
 4
 
@@ -433,17 +434,16 @@ sur les paiements directs (OPD)30;
 Ordonnance du 23 avril 2008 sur
 (y compris en tant que partie des
 la protection des animaux
-prestations écologiques requises et (OPAn)31
+prestations écologiques requises et (OPAn)32
 comme condition pour les
 Ordonnance du 31 octobre 2012
-contributions pour la préservation de sur l’élevage32
+contributions pour la préservation de sur l’élevage33
 la race des Franches-Montagnes)
 
 4
 
 8
 
-24
 25
 26
 27
@@ -452,6 +452,7 @@ la race des Franches-Montagnes)
 30
 31
 32
+33
 
 6
 
@@ -483,7 +484,7 @@ d’estivage
 2.1 Protection des eaux (sans le
 Ordonnance du 28 octobre 1998
 contrôle de l’étanchéité des
-sur la protection des eaux33
+sur la protection des eaux34
 installations de stockage des engrais
 de ferme et des digestats liquides
 visés à l’art. 28, al. 2, let. b)
@@ -593,7 +594,7 @@ viande basée sur les herbages
 
 3.7 …
 
-33
+34
 
 RS 814.201
 
@@ -655,7 +656,7 @@ particulières*
 
 Ordonnance du 23 octobre 2013
 sur les contributions à des cultures
-particulières34
+particulières35
 
 4
 
@@ -663,7 +664,7 @@ particulières34
 
 * Cf. instructions relatives aux contrôles de base mentionnés dans l’annexe 2.
 
-34
+35
 
 8
 
@@ -672,7 +673,7 @@ RS 910.17
 Coordination des contrôles dans les exploitations agricoles. O
 
 910.15
-Annexe 235
+Annexe 236
 (art. 2, al. 2)
 
 Instructions relatives aux contrôles de base des effectifs
@@ -704,7 +705,7 @@ déclarées et le respect des obligations en matière de récolte doivent être 
 place. Cette vérification porte sur l’ensemble ou une partie des surfaces annoncées
 pour ces contributions.
 
-35
+36
 
 Mise à jour selon le ch. II al. 2 de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
 (RO 2015 4517).
@@ -719,7 +720,7 @@ Promotion de l’agriculture en général
 3.1 SPB avec contribution pour la qualité de niveau I: le respect des conditions et
 des charges d’exploitation doit être vérifié sur place. Cette vérification a lieu sur une
 sélection de surfaces pour chaque type de SPB mentionné à l’art. 52 de l’ordonnance
-du 23 octobre 2013 sur les paiements directs36.
+du 23 octobre 2013 sur les paiements directs37.
 3.2 SPB avec contribution pour la qualité de niveau II: la qualité de toutes les
 surfaces annoncées pour cette contribution doit être évaluée sur place.
 3.3 …
@@ -727,7 +728,7 @@ surfaces annoncées pour cette contribution doit être évaluée sur place.
 charges d’exploitation doit être vérifié sur place. Cette vérification a lieu sur toutes
 les surfaces annoncées pour cette contribution.
 
-36
+37
 
 10
 
@@ -741,9 +742,9 @@ Annexe 3
 
 Modification d’autres actes
 Les actes suivants sont modifiés comme suit:
-…37
+…38
 
-37
+38
 
 Les mod. peuvent être consultées au RO 2013 3897.
 
