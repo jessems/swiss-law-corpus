@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/43/359_375_369"
 title: "Code pénal militaire du 13 juin 1927 (CPM)"
 short: "CPM"
 lang: "fr"
-version: "2016-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/43/359_375_369/20161001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-43-359_375_369-20161001-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/43/359_375_369/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-43-359_375_369-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 
 Code pénal militaire
 (CPM)
-du 13 juin 1927 (Etat le 1er octobre 2016)
+du 13 juin 1927 (Etat le 1er janvier 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 60 et 123, al. 1 et 3, de la Constitution1,2
@@ -1492,7 +1492,7 @@ Code pénal militaire
 
 Art. 49abis 47
 b. Expulsion non
-obligtoire
+obligatoire
 
 Le juge peut expulser un étranger du territoire suisse pour une durée de
 trois à quinze ans si, pour un crime ou un délit non visé à l’art. 49a,
@@ -4968,6 +4968,26 @@ Code pénal militaire
 été dirigé contre un grand nombre de personnes, le juge pourra prononcer une peine privative de liberté à vie.
 4. Lorsque l’auteur a renoncé à la contrainte et libéré la victime, la
 peine pourra être atténuée (art. 42a).221
+Art. 151d222
+Disparition
+forcée
+
+Est puni d’une peine privative de liberté d’un an au moins quiconque,
+dans l’intention de soustraire une personne à la protection de la loi
+pendant une période prolongée:
+a.
+
+la prive de liberté sur mandat ou avec l’assentiment d’un Etat
+ou d’une organisation politique, toute indication sur le sort qui
+lui est réservé ou sur l’endroit où elle se trouve étant ensuite
+refusée, ou
+
+b.
+
+refuse toute indication sur le sort qui lui est réservé ou sur
+l’endroit où elle se trouve, sur mandat d’un Etat ou d’une
+organisation politique ou en enfreignant une obligation légale.
+
 Art. 152
 Violation de
 domicile
@@ -4978,18 +4998,38 @@ aura pénétré dans une maison, dans une habitation, dans un local fermé
 faisant partie d’une maison, dans un espace, cour ou jardin clos et attenant à une maison, ou dans un chantier, ou y sera demeuré au mépris
 de l’injonction de sortir à lui adressée par un ayant droit, sera puni
 d’une peine privative de liberté de trois ans au plus ou d’une peine
-pécuniaire.222
+pécuniaire.223
 2 L’infraction sera punie disciplinairement si elle est de peu de gravité.
 
-Chapitre 12223 Infractions contre l’intégrité sexuelle
+Chapitre 12224 Infractions contre l’intégrité sexuelle
 Art. 153
 Contrainte
 sexuelle
 
+221
+
 1 Celui qui, notamment en usant de menace ou de violence envers une
 
 personne, en exerçant sur elle des pressions d’ordre psychique ou en la
-mettant hors d’état de résister, l’aura contrainte à subir un acte analogue à l’acte sexuel ou un autre acte d’ordre sexuel, sera puni d’une
+mettant hors d’état de résister, l’aura contrainte à subir un acte analo-
+
+Nouvelle teneur selon le ch. II 2 de la LF du 21 mars 2003, en vigueur depuis le
+1er janv. 2007 (RO 2006 3389; FF 1999 1787).
+222 Introduit par le ch. 3 de l’annexe 2 à l’AF du 18 déc. 2015 portant approbation et mise en
+œuvre de la Conv. internationale pour la protection de toutes les personnes contre les
+disparitions forcées, en vigueur depuis le 1er janv. 2017 (RO 2016 4687; FF 2014 437).
+223 Nouvelle teneur selon le ch. I de la LF du 13 juin 1941, en vigueur depuis le 1er janv. 1942
+(RO 57 1301; FF 1940 1021).
+224 Nouvelle teneur selon le ch. II de la LF du 21 juin 1991, en vigueur depuis le 1er oct. 1992
+(RO 1992 1670; FF 1985 II 1021).
+
+74
+
+Code pénal militaire
+
+321.0
+
+gue à l’acte sexuel ou un autre acte d’ordre sexuel, sera puni d’une
 peine privative de liberté de dix ans au plus ou d’une peine pécuniaire.
 2 Si l’auteur a agi avec cruauté, notamment s’il a fait usage d’une arme
 
@@ -5003,25 +5043,7 @@ Viol
 çant sur sa victime des pressions d’ordre psychique ou en la mettant
 hors d’état de résister, aura contraint une personne de sexe féminin à
 subir l’acte sexuel, sera puni d’une peine privative de liberté de un an à
-dix ans au plus224.
-221
-
-Nouvelle teneur selon le ch. II 2 de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2007 (RO 2006 3389; FF 1999 1787).
-222 Nouvelle teneur selon le ch. I de la LF du 13 juin 1941, en vigueur depuis le 1er janv. 1942
-(RO 57 1301; FF 1940 1021).
-223 Nouvelle teneur selon le ch. II de la LF du 21 juin 1991, en vigueur depuis le 1er oct. 1992
-(RO 1992 1670; FF 1985 II 1021).
-224 Nouvelle expression selon le ch. II 1 al. 4 de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2007 (RO 2006 3389; FF 1999 1787). Il a été tenu compte de cette mod. dans tout
-le texte.
-
-74
-
-Code pénal militaire
-
-321.0
-
+dix ans au plus225.
 2 Si l’auteur a agi avec cruauté, notamment s’il a fait usage d’une arme
 
 dangereuse ou d’un autre objet dangereux, la peine sera une peine
@@ -5038,7 +5060,7 @@ Celui qui, sachant qu’une personne est incapable de discernement ou
 de résistance, en aura profité pour commettre sur elle l’acte sexuel, un
 acte analogue ou un autre acte d’ordre sexuel, sera puni d’une peine
 privative de liberté de dix ans au plus ou d’une peine pécuniaire.
-Art. 155a225
+Art. 155a226
 Art. 156
 
 Actes d’ordre
@@ -5055,26 +5077,14 @@ peine pécuniaire.
 3. Si, au moment de l’acte, l’auteur avait moins de 20 ans et en cas de
 circonstances particulières ou si la victime a contracté mariage ou
 conclu un partenariat enregistré avec l’auteur, l’autorité compétente
-pourra renoncer à le renvoyer devant le tribunal ou à lui infliger une
-peine.226
-4. La peine sera une peine privative de liberté de trois ans au plus ou
-une peine pécuniaire si l’auteur a agi en admettant par erreur que sa
-victime était âgée de 16 ans au moins alors qu’en usant des précautions
-voulues il aurait pu éviter l’erreur.
-5. …227
-6. …228
 
 225
 
-Abrogé par le ch. II de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints ou
+Nouvelle expression selon le ch. II 1 al. 4 de la LF du 21 mars 2003, en vigueur depuis le
+1er janv. 2007 (RO 2006 3389; FF 1999 1787). Il a été tenu compte de cette mod. dans tout
+le texte.
+226 Abrogé par le ch. II de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints ou
 partenaires), avec effet au 1er avr. 2004 (RO 2004 1403; FF 2003 1750 1779).
-226 Nouvelle teneur selon le ch. 22 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en
-vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-227 Abrogé par le ch. II de la LF du 21 mars 1997 (RO 1997 1626; FF 1996 IV 1315 1320).
-228 Introduit par le ch. II de la LF du 21 mars 1997 (RO 1997 1626; FF 1996 IV 1315 1320).
-Abrogé par le ch. II de la LF du 5 oct. 2001 (Prescription de l’action pénale en général et
-en cas d’infraction contre l’intégrité sexuelle des enfants), avec effet au 1er oct. 2002
-(RO 2002 2993; FF 2000 2769).
 
 75
 
@@ -5082,6 +5092,14 @@ en cas d’infraction contre l’intégrité sexuelle des enfants), avec effet a
 
 Code pénal militaire
 
+pourra renoncer à le renvoyer devant le tribunal ou à lui infliger une
+peine.227
+4. La peine sera une peine privative de liberté de trois ans au plus ou
+une peine pécuniaire si l’auteur a agi en admettant par erreur que sa
+victime était âgée de 16 ans au moins alors qu’en usant des précautions
+voulues il aurait pu éviter l’erreur.
+5. …228
+6. …229
 Art. 157
 Exploitation
 d’une situation
@@ -5120,6 +5138,22 @@ sexuel ou par des paroles grossières,
 sera puni d’une amende.
 2 L’infraction sera punie disciplinairement si elle est de peu de gravité.
 
+227
+
+Nouvelle teneur selon le ch. 22 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en
+vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+228 Abrogé par le ch. II de la LF du 21 mars 1997 (RO 1997 1626; FF 1996 IV 1315 1320).
+229 Introduit par le ch. II de la LF du 21 mars 1997 (RO 1997 1626; FF 1996 IV 1315 1320).
+Abrogé par le ch. II de la LF du 5 oct. 2001 (Prescription de l’action pénale en général et
+en cas d’infraction contre l’intégrité sexuelle des enfants), avec effet au 1er oct. 2002
+(RO 2002 2993; FF 2000 2769).
+
+76
+
+Code pénal militaire
+
+321.0
+
 Art. 159b
 Commission en
 commun
@@ -5129,26 +5163,14 @@ durée de la peine, mais pas au-delà de la moitié en sus du maximum de
 la peine prévue pour cette infraction. Il sera, en outre, lié par le maximum légal du genre de peine.
 
 Chapitre 13 Crimes ou délits créant un danger collectif
-Art. 160229
+Art. 160230
 Incendie
 intentionnel
-
-229
-
-76
 
 1 Celui qui, intentionnellement, aura causé un incendie et aura ainsi
 
 porté préjudice à autrui ou fait naître un danger collectif sera puni
 d’une peine privative de liberté de un an au moins.
-
-Nouvelle teneur selon le ch. I de la LF du 13 juin 1941, en vigueur depuis le 1er janv. 1942
-(RO 57 1301; FF 1940 1021).
-
-Code pénal militaire
-
-321.0
-
 2 La peine sera une peine privative de liberté pour trois ans au moins si
 
 le délinquant a sciemment mis en danger la vie ou l’intégrité corporelle des personnes, ou si, en temps de guerre, le délinquant a détruit
@@ -5157,7 +5179,7 @@ des choses servant à l’armée.
 
 au plus ou une peine pécuniaire si le dommage est de peu
 d’importance.
-Art. 160a230
+Art. 160a231
 Incendie par
 négligence
 
@@ -5176,6 +5198,21 @@ Explosion
 1. Celui qui, intentionnellement, aura causé une explosion de gaz, de
 benzine, de pétrole ou de substances analogues, et aura par là sciemment mis en danger la vie ou la santé des personnes, ou la propriété
 d’autrui, sera puni d’une peine privative de liberté de un an au moins.
+
+230
+
+Nouvelle teneur selon le ch. I de la LF du 13 juin 1941, en vigueur depuis le 1er janv. 1942
+(RO 57 1301; FF 1940 1021).
+231 Introduit par le ch. I de la LF du 13 juin 1941 (RO 57 1301; FF 1940 1021). Nouvelle
+teneur selon le ch. II 1 al. 25 de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007
+(RO 2006 3389; FF 1999 1787).
+
+77
+
+321.0
+
+Code pénal militaire
+
 Le juge pourra prononcer une peine privative de liberté de trois ans au
 plus ou une peine pécuniaire si le dommage est de peu d’importance.
 La peine sera une peine privative de liberté pour trois ans au moins si,
@@ -5184,7 +5221,6 @@ en temps de guerre, l’explosion a détruit des choses servant à l’armée.
 une peine pécuniaire si l’explosion a été causée par négligence.
 L’infraction sera punie disciplinairement si elle est de peu de gravité.
 Art. 162
-
 1 Celui qui, intentionnellement et dans un dessein délictueux, aura, au
 Emploi, avec
 dessein
@@ -5192,22 +5228,7 @@ moyen d’explosifs ou de gaz toxiques, exposé à un danger la vie ou
 délictueux,
 d’explosifs ou de l’intégrité corporelle des personnes ou la propriété d’autrui, sera puni
 gaz toxiques
-d’une peine privative de liberté de un an au moins.231
-
-230
-
-Introduit par le ch. I de la LF du 13 juin 1941 (RO 57 1301; FF 1940 1021). Nouvelle
-teneur selon le ch. II 1 al. 25 de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007
-(RO 2006 3389; FF 1999 1787).
-231 Nouvelle teneur selon le ch. I de la LF du 13 juin 1941, en vigueur depuis le 1er janv. 1942
-(RO 57 1301; FF 1940 1021).
-
-77
-
-321.0
-
-Code pénal militaire
-
+d’une peine privative de liberté de un an au moins.232
 2 Le juge pourra prononcer une peine privative de liberté de trois ans
 
 au plus ou une peine pécuniaire si le délinquant n’a exposé que la
@@ -5216,7 +5237,7 @@ propriété à un danger de peu d’importance.
 
 si, en temps de guerre, le délinquant a détruit des choses servant à
 l’armée.
-Art. 163232
+Art. 163233
 Emploi sans
 dessein délictueux ou par
 négligence
@@ -5228,20 +5249,38 @@ par négligence, aura, au moyen d’explosifs ou de gaz toxiques, exposé
 plus ou d’une peine pécuniaire.
 2 Dans
 
-les cas de peu de gravité, l’infraction sera punie disciplinairement.233
+les cas de peu de gravité, l’infraction sera punie disciplinairement.234
 
-Art. 164234
+Art. 164235
 Fabriquer,
 dissimuler et
 transporter des
 explosifs ou des
 gaz toxiques
 
+232
+
 1 Celui qui aura fabriqué des explosifs ou des gaz toxiques, sachant ou
 
 devant présumer qu’ils étaient destinés à un emploi délictueux, sera
 puni d’une peine privative de liberté de dix ans au plus ou d’une peine
 pécuniaire de 180 jours-amende au moins.
+
+Nouvelle teneur selon le ch. I de la LF du 13 juin 1941, en vigueur depuis le 1er janv. 1942
+(RO 57 1301; FF 1940 1021).
+233 Nouvelle teneur selon le ch. I de la LF du 13 juin 1941, en vigueur depuis le 1er janv. 1942
+(RO 57 1301; FF 1940 1021).
+234 Nouvelle teneur selon le ch. II 1 al. 25 de la LF du 21 mars 2003, en vigueur depuis le
+1er janv. 2007 (RO 2006 3389; FF 1999 1787).
+235 Nouvelle teneur selon le ch. I de la LF du 13 juin 1941, en vigueur depuis le 1er janv. 1942
+(RO 57 1301; FF 1940 1021).
+
+78
+
+Code pénal militaire
+
+321.0
+
 2 Celui qui se sera procuré soit des explosifs, soit des gaz toxiques, soit
 
 des substances propres à leur fabrication, ou qui les aura transmis à
@@ -5258,26 +5297,9 @@ Art. 165
 Inondation.
 Ecroulement
 
-232
-
 1. Celui qui, intentionnellement, aura causé une inondation, l’écroulement d’une construction ou un éboulement, et aura par là, sciemment,
-mis en danger la vie ou l’intégrité corporelle des personnes ou la pro-
-
-Nouvelle teneur selon le ch. I de la LF du 13 juin 1941, en vigueur depuis le 1er janv. 1942
-(RO 57 1301; FF 1940 1021).
-233 Nouvelle teneur selon le ch. II 1 al. 25 de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2007 (RO 2006 3389; FF 1999 1787).
-234 Nouvelle teneur selon le ch. I de la LF du 13 juin 1941, en vigueur depuis le 1er janv. 1942
-(RO 57 1301; FF 1940 1021).
-
-78
-
-Code pénal militaire
-
-321.0
-
-priété d’autrui, sera puni d’une peine privative de liberté de un an au
-moins.235
+mis en danger la vie ou l’intégrité corporelle des personnes ou la propriété d’autrui, sera puni d’une peine privative de liberté de un an au
+moins.236
 Le juge pourra prononcer une peine privative de liberté de trois ans au
 plus ou une peine pécuniaire si le dommage est de peu d’importance.
 La peine sera une peine privative de liberté pour trois ans au moins si,
@@ -5287,6 +5309,7 @@ l’armée.
 une peine pécuniaire si le délinquant a agi par négligence. L’infraction
 sera punie disciplinairement si elle est de peu de gravité.
 Art. 166
+
 Dommages aux
 installations
 électriques,
@@ -5307,8 +5330,19 @@ plus ou une peine pécuniaire si le dommage est de peu d’importance.
 2. La peine sera une peine privative de liberté de trois ans au plus ou
 une peine pécuniaire si le délinquant a agi par négligence. L’infraction
 sera punie disciplinairement si elle est de peu de gravité.
-Art. 167236
 
+236
+
+Nouvelle teneur selon le ch. I de la LF du 13 juin 1941, en vigueur depuis le 1er janv. 1942
+(RO 57 1301; FF 1940 1021).
+
+79
+
+321.0
+
+Code pénal militaire
+
+Art. 167237
 Propagation
 d’une maladie de
 l’homme
@@ -5326,24 +5360,11 @@ animaux domestiques, sera puni d’une peine privative de liberté de
 trois ans au plus ou d’une peine pécuniaire.
 La peine sera une peine privative de liberté de un an à cinq ans si, par
 bassesse de caractère, le délinquant a causé un dommage considérable.
-
-235
-
-Nouvelle teneur selon le ch. I de la LF du 13 juin 1941, en vigueur depuis le 1er janv. 1942
-(RO 57 1301; FF 1940 1021).
-236 Nouvelle teneur selon l’art. 86 ch. 2 de la LF du 28 sept. 2012 sur les épidémies, en
-vigueur depuis le 1er janv. 2016 (RO 2015 1435; FF 2011 291).
-
-79
-
-321.0
-
-Code pénal militaire
-
 2. La peine sera une peine privative de liberté de trois ans au plus ou
 une peine pécuniaire si le délinquant a agi par négligence. L’infraction
 sera punie disciplinairement si elle est de peu de gravité.
 Art. 169
+
 Contamination
 de l’eau potable
 
@@ -5357,7 +5378,7 @@ moins.
 
 une peine pécuniaire si le délinquant a agi par négligence. L’infraction
 sera punie disciplinairement si elle est de peu de gravité.
-Art. 169a237
+Art. 169a238
 Entrave à la
 circulation
 publique
@@ -5371,26 +5392,14 @@ Si le délinquant a agi par négligence, l’infraction sera punie disciplinaire
 2. Le juge pourra prononcer une peine privative de liberté de un an à
 dix ans au plus si le délinquant a sciemment mis en danger la vie ou
 l’intégrité corporelle d’un grand nombre de personnes.
-3. Le ch. 1 n’est pas applicable lorsque l’entrave à la circulation publique est provoquée par une violation des règles de la circulation routière.
-Art. 170238
-
-Entrave au
-service des
-chemins de fer
 
 237
 
-1 Celui qui, intentionnellement, aura empêché, troublé ou mis en dan-
-
-ger le service des chemins de fer, et aura par là sciemment mis en danger la vie ou l’intégrité corporelle des personnes ou la propriété
-d’autrui, celui notamment qui aura fait naître le danger d’un déraillement ou d’une collision sera puni d’une peine privative de liberté ou
-d’une peine pécuniaire.
-
-Introduit par le ch. I de la LF du 13 juin 1941 (RO 57 1301; FF 1940 1021). Nouvelle
+Nouvelle teneur selon l’art. 86 ch. 2 de la LF du 28 sept. 2012 sur les épidémies, en
+vigueur depuis le 1er janv. 2016 (RO 2015 1435; FF 2011 291).
+238 Introduit par le ch. I de la LF du 13 juin 1941 (RO 57 1301; FF 1940 1021). Nouvelle
 teneur selon le ch. I de la LF du 5 oct. 1967, en vigueur depuis le 1er mars 1968
 (RO 1968 228; FF 1967 I 605).
-238 Nouvelle teneur selon le ch. I de la LF du 13 juin 1941, en vigueur depuis le 1er janv. 1942
-(RO 57 1301; FF 1940 1021).
 
 80
 
@@ -5398,6 +5407,17 @@ Code pénal militaire
 
 321.0
 
+3. Le ch. 1 n’est pas applicable lorsque l’entrave à la circulation publique est provoquée par une violation des règles de la circulation routière.
+Art. 170239
+Entrave au
+service des
+chemins de fer
+
+1 Celui qui, intentionnellement, aura empêché, troublé ou mis en dan-
+
+ger le service des chemins de fer, et aura par là sciemment mis en danger la vie ou l’intégrité corporelle des personnes ou la propriété
+d’autrui, celui notamment qui aura fait naître le danger d’un déraillement ou d’une collision sera puni d’une peine privative de liberté ou
+d’une peine pécuniaire.
 2 La peine sera une peine privative de liberté de trois ans au plus ou
 
 une peine pécuniaire si le délinquant a agi par négligence et par là mis
@@ -5416,11 +5436,11 @@ télégraphe ou du téléphone,
 celui qui, intentionnellement, aura empêché, troublé ou mis en danger
 l’exploitation d’un établissement ou d’une installation servant à distribuer au public l’eau, la lumière, l’énergie ou la chaleur,
 sera puni d’une peine privative de liberté de cinq ans au plus ou d’une
-peine pécuniaire.239
+peine pécuniaire.240
 2. La peine sera une peine privative de liberté de trois ans au plus ou
 une peine pécuniaire si le délinquant a agi par négligence. L’infraction
 sera punie disciplinairement si elle est de peu de gravité.
-Art. 171a240
+Art. 171a241
 
 Provocation
 publique au
@@ -5431,28 +5451,15 @@ violence
 
 peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 1bis La provocation publique au génocide (art. 108) est également
-punissable lorsqu’elle a eu lieu à l’étranger si tout ou partie du génocide devait être commis en Suisse.241
-2 Celui qui aura provoqué publiquement à un délit impliquant la vio-
-
-lence contre autrui ou contre des biens, sera puni d’une peine privative
-de liberté de trois ans au plus ou d’une peine pécuniaire.
-Art. 171b242
-Actes préparatoires délictueux
-
-1 Est puni d’une peine privative de liberté de cinq ans au plus ou d’une
-
-peine pécuniaire quiconque prend, conformément à un plan, des dispositions concrètes d’ordre technique ou organisationnel, dont la nature
+punissable lorsqu’elle a eu lieu à l’étranger si tout ou partie du génocide devait être commis en Suisse.242
 
 239
 
 Nouvelle teneur selon le ch. I de la LF du 13 juin 1941, en vigueur depuis le 1er janv. 1942
 (RO 57 1301; FF 1940 1021).
-240 Introduit par le ch. I de la LF du 9 oct. 1981, en vigueur depuis le 1er oct. 1982
-(RO 1982 1535; FF 1980 I 1216).
-241 Introduit par le ch. I 2 de la LF du 18 juin 2010 portant mod. de LF en vue de la mise en
-oeuvre du Statut de Rome de la Cour pénale internationale, en vigueur depuis le
-1er janv. 2011 (RO 2010 4963; FF 2008 3461).
-242 Introduit par le ch. I de la LF du 9 oct. 1981, en vigueur depuis le 1er oct. 1982
+240 Nouvelle teneur selon le ch. I de la LF du 13 juin 1941, en vigueur depuis le 1er janv. 1942
+(RO 57 1301; FF 1940 1021).
+241 Introduit par le ch. I de la LF du 9 oct. 1981, en vigueur depuis le 1er oct. 1982
 (RO 1982 1535; FF 1980 I 1216).
 
 81
@@ -5461,6 +5468,16 @@ oeuvre du Statut de Rome de la Cour pénale internationale, en vigueur depuis le
 
 Code pénal militaire
 
+2 Celui qui aura provoqué publiquement à un délit impliquant la vio-
+
+lence contre autrui ou contre des biens, sera puni d’une peine privative
+de liberté de trois ans au plus ou d’une peine pécuniaire.
+Art. 171b243
+Actes préparatoires délictueux
+
+1 Est puni d’une peine privative de liberté de cinq ans au plus ou d’une
+
+peine pécuniaire quiconque prend, conformément à un plan, des dispositions concrètes d’ordre technique ou organisationnel, dont la nature
 et l’ampleur indiquent qu’il s’apprête à passer à l’exécution de l’un des
 actes suivants:
 a.
@@ -5499,9 +5516,10 @@ i.
 
 prise d’otage (art. 151c);
 
+ibis.244 disparition forcée (art. 151d);
 j.
 
-incendie intentionnel (art. 160).243
+incendie intentionnel (art. 160).245
 
 2 Celui qui, de son propre mouvement, aura renoncé à poursuivre jus-
 
@@ -5509,8 +5527,38 @@ qu’au bout son activité préparatoire, sera exempté de toute peine.
 3 Est également punissable celui qui commet les actes préparatoires à
 
 l’étranger lorsque les infractions doivent être commises en Suisse.
-L’art. 10, al. 2, est applicable.244
-Art. 171c245
+L’art. 10, al. 2, est applicable.246
+
+242
+
+243
+244
+
+245
+
+246
+
+82
+
+Introduit par le ch. I 2 de la LF du 18 juin 2010 portant mod. de LF en vue de la mise en
+oeuvre du Statut de Rome de la Cour pénale internationale, en vigueur depuis le
+1er janv. 2011 (RO 2010 4963; FF 2008 3461).
+Introduit par le ch. I de la LF du 9 oct. 1981, en vigueur depuis le 1er oct. 1982
+(RO 1982 1535; FF 1980 I 1216).
+Introduite par le ch. 3 de l’annexe 2 à l’AF du 18 déc. 2015 portant approbation et mise en
+œuvre de la Convention internationale pour la protection de toutes les personnes contre les
+disparitions forcées, en vigueur depuis le 1er janv. 2017 (RO 2016 4687; FF 2014 437).
+Nouvelle teneur selon le ch. I 2 de la LF du 18 juin 2010 portant mod. de LF en vue de la
+mise en oeuvre du Statut de Rome de la Cour pénale internationale, en vigueur depuis le
+1er janv. 2011 (RO 2010 4963; FF 2008 3461).
+Nouvelle teneur de la phrase selon le ch. II 2 de la LF du 21 mars 2003, en vigueur depuis
+le 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
+
+Code pénal militaire
+
+321.0
+
+Art. 171c247
 Discrimination
 raciale
 
@@ -5528,22 +5576,6 @@ par des voies de fait ou de toute autre manière, abaissé ou discriminé
 d’une façon qui porte atteinte à la dignité humaine une personne ou un
 groupe de personnes en raison de leur race, de leur appartenance ethnique ou de leur religion ou qui, pour la même raison, niera, minimisera grossièrement ou cherchera à justifier un génocide ou d’autres
 crimes contre l’humanité,
-243
-
-Nouvelle teneur selon le ch. I 2 de la LF du 18 juin 2010 portant mod. de LF en vue de la
-mise en oeuvre du Statut de Rome de la Cour pénale internationale, en vigueur depuis le
-1er janv. 2011 (RO 2010 4963; FF 2008 3461).
-244 Nouvelle teneur de la phrase selon le ch. II 2 de la LF du 21 mars 2003, en vigueur depuis
-le 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
-245 Introduit par l’art. 2 de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995
-(RO 1994 2887; FF 1992 III 265).
-
-82
-
-Code pénal militaire
-
-321.0
-
 celui qui aura refusé à une personne ou à un groupe de personnes, en
 raison de leur appartenance raciale, ethnique ou religieuse, une prestation destinée à l’usage public,
 sera puni d’une peine privative de liberté de trois ans au plus ou d’une
@@ -5551,7 +5583,7 @@ peine pécuniaire.
 2 L’infraction sera punie disciplinairement si elle est de peu de gravité.
 
 Chapitre 14 Faux dans les titres
-Art. 172246
+Art. 172248
 Faux dans les
 titres
 
@@ -5568,8 +5600,21 @@ peine pécuniaire.
 2. Dans les cas de très peu de gravité l’infraction sera punie d’une
 peine privative de liberté de trois ans au plus ou d’une peine pécuniaire
 ou disciplinairement.
-Art. 173247
 
+247
+
+Introduit par l’art. 2 de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995
+(RO 1994 2887; FF 1992 III 265).
+248 Nouvelle teneur selon le ch. II de la LF du 17 juin 1994, en vigueur depuis le
+1er janv. 1995 (RO 1994 2290; FF 1991 II 933).
+
+83
+
+321.0
+
+Code pénal militaire
+
+Art. 173249
 Obtention
 frauduleuse
 d’une constatation fausse
@@ -5582,40 +5627,25 @@ celui qui aura fait usage d’un titre ainsi obtenu pour tromper autrui sur
 le fait qui y est constaté,
 sera puni d’une peine privative de liberté de cinq ans au plus ou d’une
 peine pécuniaire.
-Art. 174248
+Art. 174250
 
 Suppression de
 titres
 
 Celui qui, dans le dessein de porter atteinte aux intérêts pécuniaires ou
 aux droits d’autrui, ou de se procurer ou de procurer à un tiers un
-
-246
-
-Nouvelle teneur selon le ch. II de la LF du 17 juin 1994, en vigueur depuis le
-1er janv. 1995 (RO 1994 2290; FF 1991 II 933).
-247 Nouvelle teneur selon le ch. I de la LF du 13 juin 1941, en vigueur depuis le 1er janv. 1942
-(RO 57 1301; FF 1940 1021).
-248 Nouvelle teneur selon le ch. I de la LF du 13 juin 1941, en vigueur depuis le 1er janv. 1942
-(RO 57 1301; FF 1940 1021).
-
-83
-
-321.0
-
-Code pénal militaire
-
 avantage illicite, aura endommagé, détruit, fait disparaître ou soustrait
 un titre dont il n’avait pas seul le droit de disposer, sera puni d’une
 peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.
-Art. 175249
+Art. 175251
+
 Dispositions
 communes
 
 1 Sont réputés titres tous écrits destinés et propres à prouver un fait
 
 ayant une portée juridique et tous signes destinés à prouver un tel fait.
-L’enregistrement sur des supports de données et sur des supports-images est assimilé à un écrit, s’il a la même destination.250
+L’enregistrement sur des supports de données et sur des supports-images est assimilé à un écrit, s’il a la même destination.252
 2 Sont réputés titres authentiques tous titres émanant d’une autorité,
 
 d’un fonctionnaire agissant en vertu de sa fonction, ou d’un officier
@@ -5626,6 +5656,23 @@ qui ont trait à des affaires de droit civil.
 
 étrangers.
 
+249
+
+Nouvelle teneur selon le ch. I de la LF du 13 juin 1941, en vigueur depuis le 1er janv. 1942
+(RO 57 1301; FF 1940 1021).
+250 Nouvelle teneur selon le ch. I de la LF du 13 juin 1941, en vigueur depuis le 1er janv. 1942
+(RO 57 1301; FF 1940 1021).
+251 Nouvelle teneur selon le ch. I de la LF du 13 juin 1941, en vigueur depuis le 1er janv. 1942
+(RO 57 1301; FF 1940 1021).
+252 Nouvelle teneur selon le ch. II de la LF du 17 juin 1994, en vigueur depuis le
+1er janv. 1995 (RO 1994 2290; FF 1991 II 933).
+
+84
+
+Code pénal militaire
+
+321.0
+
 Chapitre 15
 Crimes ou délits contre l’administration de la justice
 Art. 176
@@ -5635,42 +5682,18 @@ l’action pénale
 1 Celui qui aura soustrait une personne à une poursuite pénale, ou à
 
 l’exécution d’une peine ou d’une des mesures prévues aux art. 59 à 61,
-63 et 64 CP251 sera puni d’une peine privative de liberté de trois ans au
-plus ou d’une peine pécuniaire.252
+63 et 64 CP253 sera puni d’une peine privative de liberté de trois ans au
+plus ou d’une peine pécuniaire.254
 1bis Encourra la même peine celui qui aura soustrait une personne à une
 poursuite pénale ouverte à l’étranger ou à l’exécution d’une peine
 privative de liberté ou d’une mesure relevant des art. 59 à 61, 63 ou 64
 CP prononcée à l’étranger pour un des crimes visés à l’art. 59 du
-présent code.253
+présent code.255
 2 L’infraction sera punie disciplinairement si elle est de peu de gravité.
-
-249
-250
-251
-252
-253
-
-84
-
-Nouvelle teneur selon le ch. I de la LF du 13 juin 1941, en vigueur depuis le 1er janv. 1942
-(RO 57 1301; FF 1940 1021).
-Nouvelle teneur selon le ch. II de la LF du 17 juin 1994, en vigueur depuis le
-1er janv. 1995 (RO 1994 2290; FF 1991 II 933).
-RS 311.0
-Nouvelle teneur selon le ch. II 2 de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2007 (RO 2006 3389; FF 1999 1787).
-Introduit par le ch. I de la LF du 9 oct. 1981 (RO 1982 1535; FF 1980 I 1216). Nouvelle
-teneur selon le ch. II 2 de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007
-(RO 2006 3389; FF 1999 1787).
-
-Code pénal militaire
-
-321.0
-
 3 Le juge pourra exempter le délinquant de toute peine si les relations
 
 de celui-ci avec la personne par lui favorisée sont assez étroites pour
-rendre sa conduite excusable.254
+rendre sa conduite excusable.256
 Art. 177
 Faire évader des
 détenus
@@ -5679,15 +5702,35 @@ détenus
 évader une personne mise aux arrêts, arrêtée, détenue, ou internée dans
 un établissement par décision de l’autorité ou lui aura prêté assistance
 pour s’évader, sera puni d’une peine privative de liberté de trois ans au
-plus ou d’une peine pécuniaire.255
+plus ou d’une peine pécuniaire.257
 2. Si l’infraction a été commise par une foule ameutée, tous ceux qui
 auront pris part à l’attroupement seront punis d’une peine privative de
 liberté de trois ans au plus ou d’une peine pécuniaire.
 Ceux d’entre eux qui auront commis des violences contre les personnes ou les propriétés, seront punis d’une peine privative de liberté de
 trois ans au plus ou d’une peine pécuniaire de 30 jours-amende au
 moins.
-Art. 178256
 
+253
+254
+
+RS 311.0
+Nouvelle teneur selon le ch. II 2 de la LF du 21 mars 2003, en vigueur depuis le
+1er janv. 2007 (RO 2006 3389; FF 1999 1787).
+255 Introduit par le ch. I de la LF du 9 oct. 1981 (RO 1982 1535; FF 1980 I 1216). Nouvelle
+teneur selon le ch. II 2 de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007
+(RO 2006 3389; FF 1999 1787).
+256 Nouvelle teneur selon le ch. I de la LF du 13 juin 1941, en vigueur depuis le 1er janv. 1942
+(RO 57 1301; FF 1940 1021).
+257 Nouvelle teneur selon le ch. I de la LF du 13 juin 1941, en vigueur depuis le 1er janv. 1942
+(RO 57 1301; FF 1940 1021).
+
+85
+
+321.0
+
+Code pénal militaire
+
+Art. 178258
 Dénonciation
 calomnieuse
 
@@ -5701,7 +5744,7 @@ sera puni d’une peine privative de liberté ou d’une peine pécuniaire.
 une peine pécuniaire si la dénonciation calomnieuse a trait à une
 contravention ou à une faute de discipline. L’infraction sera punie
 disciplinairement si elle est de peu de gravité.
-Art. 179257
+Art. 179259
 
 Faux témoignage. Faux
 rapport. Fausse
@@ -5712,31 +5755,13 @@ justice
 
 cès pénal militaire, aura fait une déposition fausse sur les faits de la
 cause, fourni un constat ou un rapport faux, ou fait une traduction
-
-254
-
-Nouvelle teneur selon le ch. I de la LF du 13 juin 1941, en vigueur depuis le 1er janv. 1942
-(RO 57 1301; FF 1940 1021).
-255 Nouvelle teneur selon le ch. I de la LF du 13 juin 1941, en vigueur depuis le 1er janv. 1942
-(RO 57 1301; FF 1940 1021).
-256 Nouvelle teneur selon le ch. I de la LF du 13 juin 1941, en vigueur depuis le 1er janv. 1942
-(RO 57 1301; FF 1940 1021).
-257 Nouvelle teneur selon le ch. I de la LF du 13 juin 1941, en vigueur depuis le 1er janv. 1942
-(RO 57 1301; FF 1940 1021).
-
-85
-
-321.0
-
-Code pénal militaire
-
 fausse, sera puni d’une peine privative de liberté de cinq ans au plus ou
 d’une peine pécuniaire.
 2 La peine sera une peine pécuniaire de 180 jours-amende au plus si la
 
 fausse déclaration a trait à des faits qui ne peuvent exercer aucune
 influence sur la décision du juge.
-Art. 179a258
+Art. 179a260
 Atténuations de
 peines
 
@@ -5751,7 +5776,24 @@ exempter le délinquant de toute peine.
 que, en disant la vérité, il se serait exposé ou aurait exposé l’un de ses
 proches à une poursuite pénale, le juge pourra atténuer la peine au sens
 de l’art. 42a.
-Art. 179b259
+
+258
+
+Nouvelle teneur selon le ch. I de la LF du 13 juin 1941, en vigueur depuis le 1er janv. 1942
+(RO 57 1301; FF 1940 1021).
+259 Nouvelle teneur selon le ch. I de la LF du 13 juin 1941, en vigueur depuis le 1er janv. 1942
+(RO 57 1301; FF 1940 1021).
+260 Introduit par le ch. I de la LF du 13 juin 1941, en vigueur depuis le 1er janv. 1942
+(RO 57 1301; FF 1940 1021). Nouvelle teneur selon le ch. II 2 de la LF du 21 mars 2003,
+en vigueur depuis le 1erjanv. 2007 (RO 2006 3389; FF 1999 1787).
+
+86
+
+321.0
+
+Code pénal militaire
+
+Art. 179b261
 Procédure devant
 les tribunaux
 internationaux
@@ -5759,14 +5801,12 @@ internationaux
 Les art. 179 et 179a sont aussi applicables à la procédure devant les
 tribunaux internationaux dont la Suisse reconnaît la compétence obligatoire.
 
-Livre 2260
+Livre 2262
 Dispositions concernant les fautes disciplinaires
 Chapitre 1 Dispositions générales
 Art. 180
 Fautes
 disciplinaires
-
-258
 
 1 Commet une faute disciplinaire, à moins que son comportement ne
 
@@ -5779,21 +5819,6 @@ service;
 b.
 
 cause un scandale public;
-
-Introduit par le ch. I de la LF du 13 juin 1941, en vigueur depuis le 1er janv. 1942
-(RO 57 1301; FF 1940 1021). Nouvelle teneur selon le ch. II 2 de la LF du 21 mars 2003,
-en vigueur depuis le 1erjanv. 2007 (RO 2006 3389; FF 1999 1787).
-259 Introduit par le ch. I 2 de la LF du 22 juin 2001 (Infractions aux dispositions sur
-l’administration de la justice devant les tribunaux internationaux), en vigueur depuis le
-1er juil. 2002 (RO 2002 1491; FF 2001 359).
-260 Nouvelle teneur selon le ch. II de la LF du 3 oct. 2003 (Révision du droit disciplinaire), en
-vigueur depuis le 1er mars 2004 (RO 2004 921; FF 2002 7285).
-
-86
-
-Code pénal militaire
-
-321.0
 
 c.
 
@@ -5812,7 +5837,7 @@ circulation routière, conformément à l’art. 218, al. 3;
 
 c.
 
-les infractions à la LStup261, conformément à l’art. 218, al. 4.
+les infractions à la LStup263, conformément à l’art. 218, al. 4.
 
 Art. 181
 Punissabilité
@@ -5829,6 +5854,22 @@ conscience et volonté.
 
 agit sans se rendre compte ou sans tenir compte des conséquences de
 son acte. L’imprévoyance est coupable quand l’auteur de l’acte n’a pas
+
+261
+
+Introduit par le ch. I 2 de la LF du 22 juin 2001 (Infractions aux dispositions sur
+l’administration de la justice devant les tribunaux internationaux), en vigueur depuis le
+1er juil. 2002 (RO 2002 1491; FF 2001 359).
+262 Nouvelle teneur selon le ch. II de la LF du 3 oct. 2003 (Révision du droit disciplinaire), en
+vigueur depuis le 1er mars 2004 (RO 2004 921; FF 2002 7285).
+263 RS 812.121
+
+87
+
+321.0
+
+Code pénal militaire
+
 usé des précautions commandées par les circonstances et par sa situation personnelle.
 4 Si les crimes, délits et contraventions ne sont réprimés que lorsqu’ils
 
@@ -5854,16 +5895,6 @@ infraction (sanction collective) sans qu’il soit tenu compte des circonstances
 6 Lorsqu’une même faute disciplinaire a été commise par plusieurs
 
 personnes appartenant à des unités différentes, les commandants de ces
-261
-
-RS 812.121
-
-87
-
-321.0
-
-Code pénal militaire
-
 formations se concertent avant de prononcer ou de proposer une sanction.
 Art. 183
 Champ
@@ -5877,16 +5908,29 @@ personnes
 2 La responsabilité disciplinaire des membres du corps des gardes-
 
 frontière est régie par les dispositions de la loi du 24 mars 2000 sur le
-personnel de la Confédération262, par l’ordonnance du 3 juillet 2001
-sur le personnel de la Confédération263, ainsi que par les prescriptions
+personnel de la Confédération264, par l’ordonnance du 3 juillet 2001
+sur le personnel de la Confédération265, ainsi que par les prescriptions
 du règlement de la Direction générale des douanes.
 Art. 184
 Prescription de
 la poursuite
 
+264
+265
+
+88
+
 1 Le droit de poursuivre une faute de discipline se prescrit par douze
 
 mois à compter du jour où elle a été commise.
+
+RS 172.220.1
+RS 172.220.111.3
+
+321.0
+
+Code pénal militaire
+
 2 La prescription du droit de poursuivre est suspendue pendant une
 
 enquête en complément de preuves, une enquête ordinaire ou une
@@ -5919,22 +5963,9 @@ Art. 187
 Privation de
 sortie
 
-262
-263
-
-88
-
 1 La personne qui fait l’objet d’une privation de sortie ne peut quitter
 
 le périmètre défini par le commandant que pour les besoins du service.
-
-RS 172.220.1
-RS 172.220.111.3
-
-321.0
-
-Code pénal militaire
-
 L’accès aux cantines et installations analogues n’est pas autorisé.
 L’enfermement ou le transfert dans un local d’arrêts sont interdits.
 2 La privation de sortie ne peut être prononcée et exécutée que durant
@@ -5960,6 +5991,12 @@ b.
 
 à 1000 francs au plus pour les fautes disciplinaires commises
 en dehors du service.
+
+89
+
+321.0
+
+Code pénal militaire
 
 Art. 189
 Recouvrement
@@ -5996,13 +6033,6 @@ Arrêts
 2 La personne mise aux arrêts purge sa peine dans l’isolement. Elle ne
 
 participe pas aux activités du service.
-
-89
-
-321.0
-
-Code pénal militaire
-
 3 Le local d’arrêts doit satisfaire aux exigences de la police de la santé.
 
 La personne mise aux arrêts doit pouvoir faire sa toilette chaque jour
@@ -6028,6 +6058,12 @@ délai ni interruption, dès l’entrée en force de la décision.
 2 Le commandant direct peut exceptionnellement surseoir à l’exécu-
 
 tion des arrêts ou les interrompre pour cause de motifs graves ou s’il
+90
+
+321.0
+
+Code pénal militaire
+
 l’estime nécessaire pour des raisons de service. Dans ce cas, il ne peut
 reporter l’exécution de la peine sur un congé ni au-delà de la fin du
 service.
@@ -6058,18 +6094,10 @@ formation; elle passe son temps de repos et de loisirs au lieu de détention.
 
 des peines ou à la détention préventive n’est autorisée que si le secteur
 disciplinaire est nettement séparé du secteur pénal.
-
-90
-
-321.0
-
-Code pénal militaire
-
 Art. 193
 Confiscation
 
 Les dispositions sur la confiscation sont applicables par analogie.
-Art. 194
 
 Interdiction
 d’autres
@@ -6077,6 +6105,7 @@ sanctions
 
 1 Toute sanction non prévue dans le présent chapitre et toute aggrava-
 
+Art. 194
 tion des conditions d’exécution de la sanction sont interdites.
 2 L’application simultanée de plusieurs sanctions est interdite.
 
@@ -6099,6 +6128,11 @@ aux personnes appartenant à leur formation;
 b.
 
 aux commandants de troupe qui leur sont directement subordonnés;
+91
+
+321.0
+
+Code pénal militaire
 
 c.
 
@@ -6129,14 +6163,8 @@ compétence
 
 Les conflits de compétence sont tranchés par un chef commun. A
 défaut, le DDPS désigne l’autorité compétente.
-
-91
-
-321.0
-
-Code pénal militaire
-
 Art. 197
+
 Compétence du
 commandant
 d’unité
@@ -6187,6 +6215,8 @@ les arrêts.
 
 2 Les autorités militaires peuvent infliger les sanctions suivantes:
 
+92
+
 a.
 
 la réprimande;
@@ -6194,6 +6224,10 @@ la réprimande;
 b.
 
 l’amende disciplinaire;
+
+321.0
+
+Code pénal militaire
 
 c.
 
@@ -6203,8 +6237,6 @@ Art. 199
 Compétence
 dans des cas
 particuliers
-
-92
 
 Le Conseil fédéral règle l’étendue de la compétence disciplinaire:
 a.
@@ -6233,10 +6265,6 @@ f.
 dans les formations d’application, le service de promotion de
 la paix, les formations professionnelles de l’armée, pour les
 militaires de métier et les militaires contractuels.
-
-321.0
-
-Code pénal militaire
 
 Chapitre 4
 
@@ -6272,6 +6300,13 @@ nonobstant ce refus.
 6 Avant que la décision ne soit rendue, le fautif présumé doit avoir
 
 l’occasion de consulter le dossier et d’exprimer son avis.
+
+93
+
+321.0
+
+Code pénal militaire
+
 7 Pour l’établissement des faits, le commandant qui a la compétence de
 
 punir peut faire appel à un militaire qualifié. Il ne peut toutefois déléguer l’audition finale du fautif présumé, la fixation de la sanction ni la
@@ -6298,12 +6333,6 @@ sanction envisagée, transmet le dossier, accompagné de sa proposition
 de sanction, par la voie hiérarchique à l’autorité compétente. Cette
 dernière entend le fautif présumé lorsqu’elle le juge nécessaire ou que
 celui-ci lui en fait la demande; au besoin, elle ordonne un complément
-93
-
-321.0
-
-Code pénal militaire
-
 d’information. Elle peut alors soit suivre la proposition, soit, après
 avoir entendu celui qui l’a émise, prononcer une autre sanction dans
 les limites de sa compétence ou renoncer à sanctionner.
@@ -6317,7 +6346,7 @@ provisoire
 contrôle peut appréhender, afin d’établir son identité et les faits, une
 personne surprise en train de commettre une faute disciplinaire.
 2 L’appréhension et l’arrestation provisoire prévues aux art. 54 à 55a
-de la procédure pénale militaire du 23 mars 1979264 sont réservées.
+de la procédure pénale militaire du 23 mars 1979266 sont réservées.
 
 Art. 203
 Contenu de la
@@ -6337,7 +6366,17 @@ fautif présumé.
 
 a.
 
+266
+
+94
+
+RS 322.1
+
 les renseignements personnels sur le fautif présumé;
+
+321.0
+
+Code pénal militaire
 
 b.
 
@@ -6381,17 +6420,6 @@ Indépendance
 1 L’autorité qui a la compétence de punir prend sa décision de manière
 
 indépendante.
-
-264
-
-94
-
-RS 322.1
-
-321.0
-
-Code pénal militaire
-
 2 Il est interdit de fixer à l’avance des peines déterminées pour des
 
 catégories de fautes disciplinaires.
@@ -6434,6 +6462,12 @@ qu’aux organes de la justice pénale militaire et civile.
 6 Les sanctions disciplinaires prononcées lors du service accompli en
 
 dehors de la formation d’incorporation doivent être immédiatement
+95
+
+321.0
+
+Code pénal militaire
+
 communiquées au commandant de cette unité. Lors d’un changement
 de formation, un extrait du registre des sanctions est transmis au nouveau commandant.
 7 Toute sanction disciplinaire infligée à un officier doit être communi-
@@ -6443,15 +6477,13 @@ prononcé la sanction.
 
 Chapitre 5
 
-Voies de recours265
+Voies de recours267
 
 Art. 206
 1. Recours
 disciplinaire
 Instance de
 recours
-
-265
 
 1 Peut interjeter un recours la personne qui fait l’objet:
 
@@ -6463,14 +6495,6 @@ b.
 
 d’une décision de conversion de l’amende disciplinaire en
 arrêts;
-
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58 al. 1 LParl – RS 171.10).
-
-95
-
-321.0
-
-Code pénal militaire
 
 c.
 
@@ -6513,6 +6537,16 @@ Il est de cinq jours si la décision disciplinaire a été notifiée au recouran
 
 dirigé contre une arrestation provisoire ou une privation de sortie, il
 n’a d’effet suspensif que si l’autorité de recours l’ordonne.
+267
+
+96
+
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58 al. 1 LParl – RS 171.10).
+
+321.0
+
+Code pénal militaire
+
 Art. 208
 Procédure,
 décision et
@@ -6532,9 +6566,6 @@ est autorisée si cela ne retarde pas le déroulement de la procédure.
 3 La décision sur recours ne peut aggraver la sanction prononcée. Elle
 
 peut prononcer:
-
-96
-
 a.
 
 en lieu et place des arrêts: une privation de sortie, une réprimande ou une amende disciplinaire;
@@ -6543,10 +6574,6 @@ b.
 
 en lieu et place de l’amende: une privation de sortie ou une
 réprimande;
-
-321.0
-
-Code pénal militaire
 
 c.
 
@@ -6587,10 +6614,15 @@ Art. 210
 Procédure et
 décision
 
-1 La section du tribunal militaire d’appel et le Tribunal militaire de
+97
 
+321.0
+
+Code pénal militaire
+
+1 La section du tribunal militaire d’appel et le Tribunal militaire de
 cassation appliquent par analogie les dispositions de la procédure
-pénale militaire du 23 mars 1979266 qui concernent la publicité des
+pénale militaire du 23 mars 1979268 qui concernent la publicité des
 débats et la police de l’audience (art. 48 à 50), la préparation des
 débats, ces derniers et le jugement (art. 124 à 154). Les art. 127, 131,
 148, al. 3, 149, al. 1, et 150 de la procédure pénale militaire du
@@ -6609,17 +6641,6 @@ d’acte d’accusation.
 
 tionné et l’autorité de recours peuvent être entendues oralement ou par
 écrit.
-
-266
-
-RS 322.1
-
-97
-
-321.0
-
-Code pénal militaire
-
 5 La section du tribunal militaire d’appel décide en la cause même.
 
 Lorsque des vices de procédure ne peuvent être éliminés, la cause est
@@ -6653,6 +6674,16 @@ sa part, d’agir dans le délai fixé. La demande de restitution doit indiquer 
 dans les 24 heures pendant le service et en dehors du service dans les
 cinq jours à partir du moment où l’empêchement a cessé. Le recours
 omis doit être formé en même temps.
+268
+
+98
+
+RS 322.1
+
+321.0
+
+Code pénal militaire
+
 6 La demande de restitution d’un délai est tranchée par l’autorité de
 
 recours.
@@ -6668,13 +6699,7 @@ Art. 213
 Protection du
 droit de recours
 
-98
-
 Le recourant ne peut être puni pour avoir formé un recours disciplinaire ou un recours au tribunal.
-
-321.0
-
-Code pénal militaire
 
 Chapitre 6
 
@@ -6685,7 +6710,7 @@ Le Conseil fédéral édicte les dispositions nécessaires d’exécution du
 droit disciplinaire.
 
 Livre 3
-Titre 1267
+Titre 1269
 
 Entrée en vigueur et application du code
 Relation entre présent code et l’ancien droit
@@ -6703,7 +6728,7 @@ et 3.
 
 nation a été prononcée, la peine ou la mesure prononcée en vertu de
 l’ancien droit n’est plus exécutée.
-3 Les dispositions du CP268 relatives au régime d’exécution des peines
+3 Les dispositions du CP270 relatives au régime d’exécution des peines
 et des mesures, et aux droits et aux obligations du détenu s’appliquent
 aussi aux auteurs condamnés en vertu de l’ancien droit.
 
@@ -6713,6 +6738,18 @@ Prescription
 1 Sauf disposition contraire de la loi, les dispositions du nouveau droit
 
 concernant la prescription de l’action pénale et des peines sont applicables également aux auteurs d’actes commis ou jugés avant l’entrée
+269
+
+Nouvelle teneur selon le ch. III de la LF du 21 mars 2003, en vigueur depuis le
+1er janv. 2007 (RO 2006 3389; FF 1999 1787).
+270 RS 311.0
+
+99
+
+321.0
+
+Code pénal militaire
+
 en vigueur du nouveau droit si elles leur sont plus favorables que
 celles de l’ancien droit.
 2 Il est tenu compte du temps pendant lequel la prescription a couru
@@ -6721,29 +6758,17 @@ avant l’entrée en vigueur du nouveau droit.
 Art. 217
 Abrogé
 
-267
-
-Nouvelle teneur selon le ch. III de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2007 (RO 2006 3389; FF 1999 1787).
-268 RS 311.0
-
-99
-
-321.0
-
-Code pénal militaire
-
 Titre 2
 
-Juridiction269
+Juridiction271
 
-Art. 218270
+Art. 218272
 Juridiction
 militaire
 
 1 Toute personne à laquelle le droit pénal militaire est applicable est
 
-justiciable des tribunaux militaires, sous réserve des art. 9 et 9a.271
+justiciable des tribunaux militaires, sous réserve des art. 9 et 9a.273
 2 Cette règle est applicable aussi lorsque l’infraction a été commise à
 
 l’étranger.
@@ -6756,28 +6781,17 @@ pénales de droit ordinaire sont applicables. Dans les cas de peu de gravité, l
 4 Est aussi soumis à la juridiction militaire celui qui, sans droit, pen-
 
 dant le service, aura consommé intentionnellement ou possédé des
-quantités minimes de stupéfiants au sens de l’art. 1 de la LStup272 ou
+quantités minimes de stupéfiants au sens de l’art. 1 de la LStup274 ou
 qui, pour assurer sa propre consommation, aura contrevenu à l’art. 19
-LStup. L’auteur sera puni disciplinairement.273
-Art. 219274
+LStup. L’auteur sera puni disciplinairement.275
+Art. 219276
 Tribunaux
 ordinaires
 
-1 Sous réserve de l’art. 218, al. 3 et 4, les personnes soumises au droit
-
-pénal militaire restent justiciables des tribunaux ordinaires pour les
-infractions non prévues par le présent code.275
-2 Si l’infraction est en relation avec la situation militaire de l’inculpé,
-
-la poursuite n’aura lieu qu’avec l’autorisation du DDPS276. Lorsque le
-commandant en chef de l’armée a été élu, la poursuite n’aura lieu
-qu’avec son autorisation si l’inculpé est subordonné au commandement de l’armée.
-269
-270
 271
-
 272
 273
+
 274
 275
 276
@@ -6796,17 +6810,21 @@ Introduit par le ch. II de la LF du 21 juin 1991, en vigueur depuis le 1er janv.
 (RO 1991 2512; FF 1985 II 1021).
 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1967, en vigueur depuis le 1er juil. 1968
 (RO 1968 228; FF 1967 I 605).
-Nouvelle teneur selon le ch. II de la LF du 21 juin 1991, en vigueur depuis le
-1er janv. 1992 (RO 1991 2512; FF 1985 II 1021).
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte
-de cette mod. dans tout le texte.
 
 Code pénal militaire
 
 321.0
 
-Art. 220277
+1 Sous réserve de l’art. 218, al. 3 et 4, les personnes soumises au droit
+
+pénal militaire restent justiciables des tribunaux ordinaires pour les
+infractions non prévues par le présent code.277
+2 Si l’infraction est en relation avec la situation militaire de l’inculpé,
+
+la poursuite n’aura lieu qu’avec l’autorisation du DDPS278. Lorsque le
+commandant en chef de l’armée a été élu, la poursuite n’aura lieu
+qu’avec son autorisation si l’inculpé est subordonné au commandement de l’armée.
+Art. 220279
 Tribunaux
 compétents en
 cas de participation de civils
@@ -6834,7 +6852,25 @@ Lorsqu’une personne est inculpée de plusieurs infractions dont les
 unes sont soumises à la juridiction militaire et les autres à la juridiction
 ordinaire, le Conseil fédéral pourra déférer le jugement de toutes ces
 infractions aux tribunaux militaires ou aux tribunaux ordinaires.
-Art. 221a278
+Art. 221a280
+
+277
+
+Nouvelle teneur selon le ch. II de la LF du 21 juin 1991, en vigueur depuis le
+1er janv. 1992 (RO 1991 2512; FF 1985 II 1021).
+278 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte
+de cette mod. dans tout le texte.
+279 Nouvelle teneur selon le ch. I 2 de la LF du 18 juin 2010 portant mod. de LF en vue de la
+mise en oeuvre du Statut de Rome de la Cour pénale internationale, en vigueur depuis le
+1er janv. 2011 (RO 2010 4963; FF 2008 3461).
+280 Introduit par le ch. I 2 de la LF du 18 juin 2010 portant mod. de LF en vue de la mise en
+oeuvre du Statut de Rome de la Cour pénale internationale, en vigueur depuis le
+1er janv. 2011 (RO 2010 4963; FF 2008 3461).
+
+101
+
+321.0
 
 Tribunaux
 compétents en
@@ -6843,6 +6879,8 @@ génocide, de
 crimes contre
 l’humanité ou de
 crimes de guerre
+
+Code pénal militaire
 
 1 Lorsque
 
@@ -6863,21 +6901,6 @@ ordinaire et que l’une des infractions commises est un génocide ou un
 crime contre l’humanité (partie 2, chap. 6, et art. 114a) ou un crime de
 guerre (partie 2, chap. 6bis, et art. 114a), le jugement de toutes ces
 infractions est déféré:
-277
-
-Nouvelle teneur selon le ch. I 2 de la LF du 18 juin 2010 portant mod. de LF en vue de la
-mise en oeuvre du Statut de Rome de la Cour pénale internationale, en vigueur depuis le
-1er janv. 2011 (RO 2010 4963; FF 2008 3461).
-278 Introduit par le ch. I 2 de la LF du 18 juin 2010 portant mod. de LF en vue de la mise en
-oeuvre du Statut de Rome de la Cour pénale internationale, en vigueur depuis le
-1er janv. 2011 (RO 2010 4963; FF 2008 3461).
-
-101
-
-321.0
-
-Code pénal militaire
-
 a.
 
 aux tribunaux militaires si l’inculpé est assujetti au droit pénal
@@ -6912,74 +6935,71 @@ compétence
 
 1 En cas de conflit de compétence entre la juridiction ordinaire et la
 
-juridiction militaire, le Tribunal pénal fédéral désignera souverainement la juridiction compétente.279
+juridiction militaire, le Tribunal pénal fédéral désignera souverainement la juridiction compétente.281
 2 Si un jugement rendu ou une procédure ouverte par l’une des deux
 
-juridictions implique une atteinte à la compétence de l’autre, le Tribunal pénal fédéral en prononcera l’annulation. Il prendra les mesures
-provisionnelles nécessaires.280
+juridictions implique une atteinte à la compétence de l’autre, le Tribu-
+
+281
+
+102
+
+Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 4 oct. 2002 sur le TPF, en vigueur
+depuis le 1er avr. 2004 (RO 2003 2133 2131; FF 2001 4000).
+
+321.0
+
+Code pénal militaire
+
+nal pénal fédéral en prononcera l’annulation. Il prendra les mesures
+provisionnelles nécessaires.282
 3 La peine subie en vertu du jugement annulé sera imputée sur la peine
 
 qui devrait être subie en vertu de l’autre jugement.
 
 Titre 3
 
-Procédure281
+Procédure283
 
-Art. 224282
-
-279
-
-Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 4 oct. 2002 sur le TPF, en vigueur
-depuis le 1er avr. 2004 (RO 2003 2133 2131; FF 2001 4000).
-280 Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 4 oct. 2002 sur le TPF, en vigueur
-depuis le 1er avr. 2004 (RO 2003 2133 2131; FF 2001 4000).
-281 Nouvelle teneur selon le ch. III de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2007 (RO 2006 3389; FF 1999 1787).
-282 Abrogé par le ch. I 2 de la LF du 23 mars 1979, avec effet au 1er janv. 1980
-(RO 1979 1037; FF 1977 II 1).
-
-102
-
-321.0
-
-Code pénal militaire
+Art. 224284
 
 Titre 4
 
-Exécution du jugement283
+Exécution du jugement285
 
-Art. 225284
+Art. 225286
 
 Titre 5
 
-Casier judiciaire285
+Casier judiciaire287
 
-Art. 226286
+Art. 226288
 Casier judiciaire
 
 1 L’astreinte à un travail d’intérêt public au sens de l’art. 81, al. 3 ou 4,
 
 et les sanctions disciplinaires ne sont pas inscrites au casier judiciaire.
-2 Au surplus, les art. 365 à 371 CP287 sont applicables.
+2 Au surplus, les art. 365 à 371 CP289 sont applicables.
 
-Art. 227288
+Art. 227290
 
-Titre 6
-
-Procédure en réhabilitation289
-
-Art. 228 à 232290
-
+282
 283
 284
 285
 286
-
 287
 288
+
 289
 290
 
+Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 4 oct. 2002 sur le TPF, en vigueur
+depuis le 1er avr. 2004 (RO 2003 2133 2131; FF 2001 4000).
+Nouvelle teneur selon le ch. III de la LF du 21 mars 2003, en vigueur depuis le
+1er janv. 2007 (RO 2006 3389; FF 1999 1787).
+Abrogé par le ch. I 2 de la LF du 23 mars 1979, avec effet au 1er janv. 1980
+(RO 1979 1037; FF 1977 II 1).
 Nouvelle teneur selon le ch. III de la LF du 21 mars 2003, en vigueur depuis le
 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
 Abrogé par le ch. I 2 de la LF du 23 mars 1979, avec effet au 1er janv. 1980
@@ -6992,10 +7012,6 @@ FF 2007 7845).
 RS 311.0
 Abrogé par le ch. I de la LF du 13 juin 1941, avec effet au 1er janv. 1942 (RO 57 1301;
 FF 1940 1021).
-Nouvelle teneur selon le ch. III de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2007 (RO 2006 3389; FF 1999 1787).
-Abrogés par le ch. III de la LF du 21 mars 2003, avec effet au 1er janv. 2007
-(RO 2006 3389; FF 1999 1787).
 
 103
 
@@ -7003,17 +7019,23 @@ Abrogés par le ch. III de la LF du 21 mars 2003, avec effet au 1er janv. 2007
 
 Code pénal militaire
 
-Titre 7291
+Titre 6
 
-Grâce et amnistie292
+Procédure en réhabilitation291
+
+Art. 228 à 232292
+
+Titre 7293
+
+Grâce et amnistie294
 
 Art. 232a
 1. Grâce
-Principe293
+Principe295
 
 La grâce peut être accordée pour toutes les peines prononcées par un
-jugement passé en force, sauf les sanctions294 disciplinaires.
-Art. 232b295
+jugement passé en force, sauf les sanctions296 disciplinaires.
+Art. 232b297
 
 Compétence
 
@@ -7024,7 +7046,7 @@ a.
 au Conseil fédéral ou, si un général a été élu, à celui-ci, dans
 les causes jugées par un tribunal militaire;
 
-b.296 à l’Assemblée fédérale dans les causes jugées par le Tribunal
+b.298 à l’Assemblée fédérale dans les causes jugées par le Tribunal
 pénal fédéral;
 c.
 
@@ -7035,14 +7057,7 @@ Art. 232c
 Recours en grâce 1 Le recours en grâce peut être formé par le condamné, par son repré-
 
 sentant légal et, avec le consentement du condamné, par son défenseur,
-par son conjoint ou par son partenaire enregistré.297
-2 En matière de crimes ou délits politiques et d’infractions connexes
-
-avec un crime ou un délit politique, le Conseil fédéral ou le gouvernement cantonal peuvent ouvrir d’office une procédure en grâce.
-3 L’autorité qui exerce le droit de grâce peut décider qu’un recours
-
-rejeté ne pourra pas être renouvelé avant l’expiration d’un délai déterminé.
-4 …298
+par son conjoint ou par son partenaire enregistré.299
 
 291
 292
@@ -7052,9 +7067,14 @@ rejeté ne pourra pas être renouvelé avant l’expiration d’un délai déter
 296
 297
 298
+299
 
 104
 
+Nouvelle teneur selon le ch. III de la LF du 21 mars 2003, en vigueur depuis le
+1er janv. 2007 (RO 2006 3389; FF 1999 1787).
+Abrogés par le ch. III de la LF du 21 mars 2003, avec effet au 1er janv. 2007
+(RO 2006 3389; FF 1999 1787).
 Introduit par le ch. II de la LF du 13 juin 1941 , en vigueur depuis le 1er janv. 1942
 (RO 57 1301; FF 1940 1021).
 Nouvelle teneur selon le ch. III de la LF du 21 mars 2003, en vigueur depuis le
@@ -7069,17 +7089,23 @@ Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 4 oct. 2002 sur le TPF
 depuis le 1er avr. 2004 (RO 2003 2133 2131; FF 2001 4000).
 Nouvelle teneur selon le ch. 22 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en
 vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-Abrogé par le ch. I de la LF du 20 mars 1992, avec effet au 1er sept. 1992 (RO 1992 1679;
-FF 1991 II 1420, IV 181).
 
 Code pénal militaire
 
 321.0
 
-Art. 232d
-Effets
+2 En matière de crimes ou délits politiques et d’infractions connexes
 
+avec un crime ou un délit politique, le Conseil fédéral ou le gouvernement cantonal peuvent ouvrir d’office une procédure en grâce.
+3 L’autorité qui exerce le droit de grâce peut décider qu’un recours
+
+rejeté ne pourra pas être renouvelé avant l’expiration d’un délai déterminé.
+4 …300
+
+Art. 232d
 1 Par l’effet de la grâce, toutes les peines prononcées par un jugement
+
+Effets
 
 passé en force peuvent être remises, totalement ou partiellement, ou
 commuées en des peines plus douces.
@@ -7087,7 +7113,7 @@ commuées en des peines plus douces.
 3 Les effets civils d’une condamnation pénale, ainsi que l’obligation de
 
 payer les frais, subsistent malgré la grâce.
-Art. 232e299
+Art. 232e301
 2. Amnistie
 
 1 L’Assemblée
@@ -7100,26 +7126,28 @@ pénales auxquelles le présent code ou une autre loi fédérale s’appliquent.
 catégories d’auteurs et entraîne la remise des peines correspondantes.
 
 Titre 8
-Dispositions complémentaires et dispositions finales300
-Art. 233301
-Art. 234302
+Dispositions complémentaires et dispositions finales302
+Art. 233303
+Art. 234304
 Renvoi à des
 dispositions
 abrogées
 
-Lorsqu’une prescription du droit fédéral renvoie à une disposition
-abrogée ou modifiée par le présent code, le renvoi s’applique à la
-disposition de ce code qui règle la matière.
+300
+301
+302
+303
+304
 
-299
-
+Abrogé par le ch. I de la LF du 20 mars 1992, avec effet au 1er sept. 1992 (RO 1992 1679;
+FF 1991 II 1420, IV 181).
 Introduit par le ch. III de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007
 (RO 2006 3389; FF 1999 1787).
-300 Nouvelle teneur selon le ch. III de la LF du 21 mars 2003, en vigueur depuis le
+Nouvelle teneur selon le ch. III de la LF du 21 mars 2003, en vigueur depuis le
 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
-301 Abrogé par le ch. III de la LF du 21 mars 2003, avec effet au 1er janv. 2007
+Abrogé par le ch. III de la LF du 21 mars 2003, avec effet au 1er janv. 2007
 (RO 2006 3389; FF 1999 1787).
-302 Abrogé par le ch. I 2 de la LF du 23 mars 1979 (RO 1979 1037; FF 1977 II 1). Nouvelle
+Abrogé par le ch. I 2 de la LF du 23 mars 1979 (RO 1979 1037; FF 1977 II 1). Nouvelle
 teneur selon le ch. III de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007
 (RO 2006 3389; FF 1999 1787).
 
@@ -7129,22 +7157,26 @@ teneur selon le ch. III de la LF du 21 mars 2003, en vigueur depuis le 1er janv.
 
 Code pénal militaire
 
+Lorsqu’une prescription du droit fédéral renvoie à une disposition
+abrogée ou modifiée par le présent code, le renvoi s’applique à la
+disposition de ce code qui règle la matière.
+
 Art. 235
 Réserve en
 faveur de
 dispositions du
 droit en vigueur
 
-Sont réservées:303
+Sont réservées:305
 1.
 
 les dispositions pénales de l’ordonnance du 7 décembre 1925
-sur les contrôles militaires304, celle de la loi fédérale du 28 juin
-1878 sur la taxe d’exemption du service militaire305 et les
+sur les contrôles militaires306, celle de la loi fédérale du 28 juin
+1878 sur la taxe d’exemption du service militaire307 et les
 autres dispositions concernant des contraventions de police
 militaire;
 
-2.306 les dispositions disciplinaires applicables aux membres du
+2.308 les dispositions disciplinaires applicables aux membres du
 corps des gardes-frontière.
 Art. 236
 1 En cas de service actif, les fonctionnaires, employés et ouvriers souStatut du
@@ -7156,33 +7188,20 @@ moins que le Conseil fédéral n’en décide autrement.
 2 Les chap. 1 à 4 de la partie 2 du livre 1 du présent code leur sont
 
 applicables par analogie.
-Art. 236a307
+Art. 236a309
 Art. 237
 Entrée en
 vigueur
 
-Le présent code entrera en vigueur le 1er janvier 1928.
-
-Dispositions finales de la modification du 23 mars 1979308
-1 La relation entre les dispositions nouvelles et la législation antérieure
-
-est régie par les art. 215, 216, ch. 2, et 217, al. 2309.
-2 Les militaires contre lesquels une enquête ordinaire militaire a été
-
-ouverte avant l’entrée en vigueur de cette loi restent soumis au droit
-pénal militaire pour l’infraction en cause, alors même qu’en vertu du
-nouveau droit ils seraient soumis au droit pénal ordinaire.
-
-303
-304
 305
 306
 307
-
 308
 309
 
 106
+
+Le présent code entrera en vigueur le 1er janvier 1928.
 
 Nouvelle teneur selon le ch. II de la LF du 3 oct. 2003 (Révision du droit disciplinaire), en
 vigueur depuis le 1er mars 2004 (RO 2004 921; FF 2002 7285).
@@ -7195,28 +7214,36 @@ vigueur depuis le 1er mars 2004 (RO 2004 921; FF 2002 7285).
 Introduit par le ch. I de la LF du 5 oct. 1990 (RO 1991 1352; FF 1987 II 1335). Abrogé
 par le ch. III de la LF du 21 mars 2003, avec effet au 1er janv. 2007 (RO 2006 3389 3423;
 FF 1999 1787).
-RO 1979 1037; FF 1977 II 1
-Les art. 215 et 216 ont actuellement une nouvelle teneur et l’art. 217 est abrogé.
 
 Code pénal militaire
 
 321.0
 
-Dispositions finales de la modification du 21 mars 2003310
+Dispositions finales de la modification du 23 mars 1979310
+1 La relation entre les dispositions nouvelles et la législation antérieure
+
+est régie par les art. 215, 216, ch. 2, et 217, al. 2311.
+2 Les militaires contre lesquels une enquête ordinaire militaire a été
+
+ouverte avant l’entrée en vigueur de cette loi restent soumis au droit
+pénal militaire pour l’infraction en cause, alors même qu’en vertu du
+nouveau droit ils seraient soumis au droit pénal ordinaire.
+
+Dispositions finales de la modification du 21 mars 2003312
 1. Exécution des peines
 1 L’art. 40
 
 est applicable à la révocation du sursis accordé par un
 jugement prononcé en vertu de l’ancien droit. Le juge peut ordonner,
 en lieu et place de la peine privative de liberté, une peine pécuniaire
-(art. 28 à 30) ou un travail d’intérêt général (art. 31 à 33).311
+(art. 28 à 30) ou un travail d’intérêt général (art. 31 à 33).313
 
 2 Les peines accessoires que sont l’incapacité d’exercer une charge ou
 
-une fonction (art. 38 ancien312) et l’expulsion en vertu d’un jugement
-pénal (art. 40 ancien313) prononcées en vertu de l’ancien droit sont
+une fonction (art. 38 ancien314) et l’expulsion en vertu d’un jugement
+pénal (art. 40 ancien315) prononcées en vertu de l’ancien droit sont
 supprimées à l’entrée en vigueur de la présente modification.
-3 Les dispositions du CP314 relatives à l’exécution des peines privatives de liberté (art. 74 à 85, 91 et 92 CP), à l’assistance de probation,
+3 Les dispositions du CP316 relatives à l’exécution des peines privatives de liberté (art. 74 à 85, 91 et 92 CP), à l’assistance de probation,
 aux règles de conduite et à l’assistance sociale facultative (art. 93 à 96
 CP) s’appliquent aussi aux auteurs condamnés en vertu de l’ancien
 droit.
@@ -7228,16 +7255,20 @@ CP) s’appliquent également aux jugements prononcés en vertu de
 l’ancien droit.
 2 Les inscriptions radiées en vertu de l’ancien droit n’apparaissent plus
 
-dans les extraits du casier judiciaire destinés aux particuliers.315
+dans les extraits du casier judiciaire destinés aux particuliers.317
 
 310
 311
-
 312
 313
+
 314
 315
+316
+317
 
+RO 1979 1037; FF 1977 II 1
+Les art. 215 et 216 ont actuellement une nouvelle teneur et l’art. 217 est abrogé.
 RO 2006 3389; FF 1999 1787
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle PG
 CPM et autres adaptations), en vigueur depuis le 1er mars 2009 (RO 2009 701;
@@ -7834,6 +7865,7 @@ Abrogé
 Séquestration et enlèvement
 Circonstances aggravantes
 Prise d’otage
+Disparition forcée
 Violation de domicile
 
 Art. 149
@@ -7842,6 +7874,7 @@ Art. 151
 Art. 151a
 Art. 151b
 Art. 151c
+Art. 151d
 Art. 152
 
 Chapitre 12 Infractions contre l’intégrité sexuelle
