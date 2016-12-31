@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "210.200"
 title: "Einführungsgesetz zum Schweizerischen Obligationenrecht"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/49251/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/242141/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9292"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 210.200
 
 Einführungsgesetz zum Schweizerischen
-Obligationenrecht1)
-Vom 20. Oktober 2004 (Stand 1. Januar 2016)
+Obligationenrecht1) * (EGzOR)
+Vom 20. Oktober 2004 (Stand 1. Januar 2017)
 
 Der Grosse Rat des Kantons Graubünden,
 gestützt auf Art. 31 der Kantonsverfassung2),
@@ -24,12 +24,11 @@ beschliesst:
 Art. 1 *
 Gegenstand
 1
-Dieses Gesetz enthält das kantonale Zivilrecht und regelt die zivilrechtlichen
-Zuständigkeiten von Verwaltungsbehörden auf dem Gebiet des Schweizerischen Obligationenrechts.
+Dieses Gesetz enthält das kantonale Zivilrecht und regelt die zivilrechtlichen Zuständigkeiten von Verwaltungsbehörden auf dem Gebiet des Schweizerischen Obligationenrechts.
 2
 Die Zuständigkeit der Schlichtungsbehörden und der Gerichte sowie das Verfahren
 auf dem Gebiet der Zivilgerichtsbarkeit richten sich nach der Zivilprozessordnung 4)
-und der kantonalen Einführungsgesetzgebung 5).
+und der kantonalen Einführungsgesetzgebung5).
 Art. 2 *
 
 …
@@ -58,7 +57,7 @@ BR 320.100
 Art. 4
 Veröffentlichungen
 1
-Die durch das Obligationenrecht 3) vorgesehenen Veröffentlichungen, öffentlichen
+Die durch das Obligationenrecht6) vorgesehenen Veröffentlichungen, öffentlichen
 Bekanntmachungen, Aufforderungen und Auskündungen erfolgen, wo durch Gesetz
 oder grossrätliche Verordnung nichts anderes vorgeschrieben ist, im Amtsblatt des
 Kantons Graubünden.
@@ -71,18 +70,18 @@ Handelsamtsblatt bleiben vorbehalten.
 Art. 5
 Gewährleistung im Viehhandel
 1
-Zur Leitung des Vorverfahrens ist die Bezirksgerichtspräsidentin oder der Bezirksgerichtspräsident zuständig, in deren oder dessen Amtskreis das Tier sich befindet.
+Zur Leitung des Vorverfahrens ist die Einzelrichterin oder der Einzelrichter am Regionalgericht zuständig, in deren oder dessen Amtskreis das Tier sich befindet. *
 2
-Im Übrigen richtet sich das Verfahren nach den Vorschriften des Bundes, der Zivilprozessordnung4) und der kantonalen Einführungsgesetzgebung 5). *
+Im Übrigen richtet sich das Verfahren nach den Vorschriften des Bundes, der Zivilprozessordnung7) und der kantonalen Einführungsgesetzgebung8). *
 Art. 6 *
 
 Öffentliche Versteigerung
 1. Amtliche Leitung
 1
-Die öffentliche Versteigerung muss von der Regionalpräsidentin oder vom Regionalpräsidenten oder von einer oder einem von ihr oder ihm bezeichneten Regionsan gestellten geleitet werden. *
+Die öffentliche Versteigerung muss von der Regionalpräsidentin oder vom Regionalpräsidenten oder von einer oder einem von ihr oder ihm bezeichneten Regionsangestellten geleitet werden. *
 2
-Die Leiterin oder der Leiter der Versteigerung bestellt eine geeignete Person für die
-Protokollführung.
+Die Leiterin oder der Leiter der Versteigerung bestellt eine geeignete Person für
+die Protokollführung.
 Art. 6a *
 2. Bekanntmachung
 1
@@ -96,9 +95,9 @@ Die Leiterin oder der Leiter hat die Steigerungsbedingungen vor Beginn der Verst
 2
 Während der Steigerung sollen die Steigerungsbedingungen für alle zur Einsicht
 aufliegen.
-3)
-4)
-5)
+6)
+7)
+8)
 
 2
 
@@ -138,7 +137,7 @@ Art. 6d *
 1
 Die Regierung kann für Anordnung und Durchführung der öffentlichen Versteigerungen einen Kostentarif erlassen.
 2
-Die Bestimmungen des Bundesrechts über das Reisendengewerbe 1) bleiben vorbehalten.
+Die Bestimmungen des Bundesrechts über das Reisendengewerbe 9) bleiben vorbehalten.
 Art. 7
 Schenkung
 1
@@ -155,7 +154,7 @@ Miete und Pacht
 1
 Die Schlichtungsbehörde ist Hinterlegungsstelle für Mietzinse im Sinne des Bundesrechts.
 
-1)
+9)
 
 SR 943.1
 
@@ -174,7 +173,8 @@ der Vermieterschaft dem Bund nach Massgabe des Bundesrechts mit.
 Art. 9
 Gesamtarbeitsvertrag
 1
-Für die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen und deren Aufhebung ist vorbehältlich des Bundesrechtes die Regierung zuständig.
+Für die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen und deren
+Aufhebung ist vorbehältlich des Bundesrechtes die Regierung zuständig.
 Art. 10
 Normalarbeitsvertrag
 1
@@ -229,13 +229,9 @@ und ihr beziehungsweise ihm jede erforderliche Auskunft unentgeltlich zu erteile
 Art. 14e *
 5. Wiedereintragung
 1
-Die Bezirksgerichtspräsidentin beziehungsweise der Bezirksgerichtspräsident entscheidet im Verfahren der freiwilligen Gerichtsbarkeit über die Wiedereintragung einer im Handelsregister gelöschten Rechtseinheit.
+Die Einzelrichterin beziehungsweise der Einzelrichter am Regionalgericht entscheidet im Verfahren der freiwilligen Gerichtsbarkeit über die Wiedereintragung einer im Handelsregister gelöschten Rechtseinheit. *
 2
 …*
-
-5
-
-210.200
 Art. 14f *
 Unlauterer Wettbewerb
 1
@@ -253,14 +249,13 @@ Referendum, In-Kraft-Treten
 1
 Dieses Gesetz untersteht dem fakultativen Referendum.
 2
-Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens 1) dieses Gesetzes.
-
-1)
-
-6
+Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens10) dieses Gesetzes.
+10)
 
 Die Referendumsfrist am 26. Januar 2005 unbenutzt abgelaufen. Mit RB vom 1. Februar
 2005 rückwirkend auf den 1. Januar 2005 in Kraft gesetzt.
+
+5
 
 210.200
 
@@ -290,6 +285,11 @@ Beschluss
 13.01.2015
 13.01.2015
 13.01.2015
+02.02.2016
+02.02.2016
+02.02.2016
+
+6
 
 Inkrafttreten
 01.01.2005
@@ -316,6 +316,9 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
 
 Element
 Erlass
@@ -342,6 +345,9 @@ Art. 6b Abs. 3
 Art. 6c Abs. 3
 Art. 7 Abs. 1, 2.
 Art. 7 Abs. 1, 3.
+Erlasstitel
+Art. 5 Abs. 1
+Art. 14e Abs. 1
 
 Änderung
 Erstfassung
@@ -368,6 +374,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 2010, 2488
@@ -387,17 +396,20 @@ AGS Fundstelle
 2015-005
 2015-005
 2015-005
-
-7
+2016-001
+2016-001
+2016-001
 
 210.200
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Erlasstitel
 Art. 1
 Art. 2
 Art. 3
+Art. 5 Abs. 1
 Art. 5 Abs. 2
 Art. 6
 Art. 6 Abs. 1
@@ -416,16 +428,17 @@ Art. 14b Abs. 2
 Art. 14c
 Art. 14d
 Art. 14e
+Art. 14e Abs. 1
 Art. 14e Abs. 2
 Art. 14f
 
-8
-
 Beschluss
 20.10.2004
+02.02.2016
 16.06.2010
 16.06.2010
 16.06.2010
+02.02.2016
 16.06.2010
 16.06.2010
 13.01.2015
@@ -444,14 +457,17 @@ Beschluss
 16.02.2010
 16.02.2010
 16.02.2010
+02.02.2016
 16.06.2010
 16.06.2010
 
 Inkrafttreten
 01.01.2005
+01.01.2017
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2017
 01.01.2011
 01.01.2011
 01.01.2016
@@ -470,39 +486,45 @@ Inkrafttreten
 01.09.2010
 01.09.2010
 01.09.2010
+01.01.2017
 01.01.2011
 01.01.2011
 
 Änderung
 Erstfassung
+geändert
 totalrevidiert
 aufgehoben
 aufgehoben
 geändert
-totalrevidiert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
 geändert
 totalrevidiert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+totalrevidiert
 eingefügt
 eingefügt
 geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
 aufgehoben
 eingefügt
 
 AGS Fundstelle
+2016-001
 2010, 2488
 2010, 2488
 2010, 2488
+2016-001
 2010, 2488
 2010, 2488
 2015-005
@@ -515,5 +537,8 @@ AGS Fundstelle
 2015-005
 2015-005
 2010, 2488
+2016-001
 2010, 2488
 2010, 2488
+
+7
