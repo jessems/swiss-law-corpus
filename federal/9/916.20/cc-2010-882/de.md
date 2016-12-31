@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/882"
 title: "Verordnung vom 27. Oktober 2010 über Pflanzenschutz (Pflanzenschutzverordnung, PSV)"
 short: "PSV"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/882/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-882-20160101-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/882/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-882-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 916.20
 
 (Pflanzenschutzverordnung, PSV)
-vom 27. Oktober 2010 (Stand am 1. Januar 2016)
+vom 27. Oktober 2010 (Stand am 1. Januar 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 148a Absatz 3, 149 Absatz 2, 152, 153, 168, 177 und 180
@@ -121,9 +121,7 @@ Pflanzenerzeugnisse: Erzeugnisse pflanzlichen Ursprungs, unverarbeitet oder durc
 
 g.
 
-Anpflanzen: jede Massnahme des Ein- oder Ansetzens von Pflanzen, um
-deren späteres Wachstum oder spätere Fortpflanzung/Vermehrung zu
-gewährleisten;
+Anpflanzen: jede Massnahme des Ein- oder Ansetzens von Pflanzen, um deren späteres Wachstum oder spätere Fortpflanzung/Vermehrung zu gewährleisten;
 
 h.
 
@@ -135,8 +133,7 @@ i.
 
 Schutzgebiet: Gebiet, in dem:
 1. ein oder mehrere besonders gefährliche Schadorganismen, die in einem
-oder mehreren Teilen des Landes angesiedelt sind, trotz günstiger
-Lebensbedingungen weder endemisch noch angesiedelt sind, oder
+oder mehreren Teilen des Landes angesiedelt sind, trotz günstiger Lebensbedingungen weder endemisch noch angesiedelt sind, oder
 2. aufgrund günstiger ökologischer Bedingungen bei einzelnen Kulturen die Gefahr der Ansiedlung bestimmter Schadorganismen besteht,
 obwohl diese Organismen in der Schweiz weder endemisch noch angesiedelt sind;
 
@@ -173,11 +170,9 @@ und den Mitgliedstaaten der Europäischen Union (EU); die Kanarischen Inseln und
 
 p.
 
-Umgang mit besonders gefährlichen Schadorganismen, mit Waren, die
-potenzielle Träger besonders gefährlicher Schadorganismen sind, oder mit
-besonders gefährlichen Unkräutern: jede Tätigkeit mit besonders gefährlichen Schadorganismen, mit Waren, die potenzielle Träger besonders
-gefährlicher Schadorganismen sind, oder mit besonders gefährlichen
-Unkräutern, insbesondere das Einführen, Inverkehrbringen, Halten, Vermehren und Verbreiten;
+Umgang mit besonders gefährlichen Schadorganismen, mit Waren, die potenzielle Träger besonders gefährlicher Schadorganismen sind, oder mit besonders gefährlichen Unkräutern: jede Tätigkeit mit besonders gefährlichen
+Schadorganismen, mit Waren, die potenzielle Träger besonders gefährlicher
+Schadorganismen sind, oder mit besonders gefährlichen Unkräutern, insbesondere das Einführen, Inverkehrbringen, Halten, Vermehren und Verbreiten;
 
 q.
 
@@ -447,14 +442,13 @@ zugelassenen Betriebe müssen eine Kopie des mit einem «Sichtvermerk»
 versehenen Pflanzenschutzzeugnisses oder, falls der «Sichtvermerk» auf einem
 alternativen Dokument wie Frachtbrief oder Transitschein angebracht wurde, eine
 Kopie dieses alternativen Dokuments während mindestens 3 Jahren aufbewahren.
-Art. 12
+Art. 1211
 
 Ausnahmen für die Einfuhr von Waren
 
-1 Das
+1 Das zuständige Bundesamt kann Waren, deren Einfuhr nach Anhang 3 Teil A
 
-Bundesamt für Landwirtschaft (BLW) kann Waren, deren Einfuhr nach
-Anhang 3 Teil A verboten ist, vorübergehend vom Einfuhrverbot ausnehmen, wenn:
+verboten ist, vorübergehend vom Einfuhrverbot ausnehmen, wenn:
 a.
 
 sie in der EU vorübergehend vom Einfuhrverbot ausgenommen sind; und
@@ -463,9 +457,9 @@ b.
 
 die Verbreitung besonders gefährlicher Schadorganismen ausgeschlossen ist.
 
-2 Soweit das BLW für den Vollzug dieser Verordnung zuständig ist, kann es Er-
+2 Das zuständige Bundesamt kann im Vollzug dieser Verordnung Erleichterungen
 
-leichterungen festlegen für:
+festlegen für:
 a.
 
 im Reiseverkehr eingeführte Waren;
@@ -474,7 +468,7 @@ b.
 
 Übersiedlungs-, Erbschafts- und Ausstattungsgut.
 
-Art. 1311
+Art. 1312
 
 Ausnahmen für wissenschaftliche Zwecke
 
@@ -483,11 +477,12 @@ Ausnahmen für wissenschaftliche Zwecke
 ganismen und Waren nach Anhang 3 sowie von Waren, die die Voraussetzungen
 nach Artikel 8 und 9 nicht erfüllen, bewilligen, wenn:
 a.
-
 11
+12
 
 die Einfuhr der Forschung, Zucht, Vermehrung oder Diagnosedienst; und
-
+Fassung gemäss Anhang Ziff. II 4 der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 3215).
 Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6385).
 
@@ -545,22 +540,22 @@ Kontrollpflicht und Kontrollstelle
 1 Waren aus Drittstaaten, die im Ursprungs- oder Absenderland einer phytosanitären
 
 Kontrolle zu unterziehen sind (Anhang 5 Teil B), müssen vor der Einfuhr vom
-EPSD kontrolliert und freigegeben werden, wenn sie:12
+EPSD kontrolliert und freigegeben werden, wenn sie:13
 a.
 
 keinen «Sichtvermerk» auf dem Pflanzenschutzzeugnis oder einem alternativen Dokument wie Frachtbrief oder Transitschein aufweisen; oder
 
-b.13 von einem Transportdokument nach Artikel 1 Absatz 3 Buchstabe c der
-Richtlinie 2004/103/EG14 begleitet sind, in dessen Rubriken 7, 8 und 9 nicht
+b.14 von einem Transportdokument nach Artikel 1 Absatz 3 Buchstabe c der
+Richtlinie 2004/103/EG15 begleitet sind, in dessen Rubriken 7, 8 und 9 nicht
 mit je einem Sichtvermerk bestätigt wird, dass die Waren einer vollständigen
 phytosanitären Kontrolle in einem EU-Mitgliedstaat unterzogen worden
 sind.
 2 Das zuständige Bundesamt kann vorsehen, dass für zu kontrollierende Waren die
 
 phytosanitäre Kontrolle mit verminderter Häufigkeit durchgeführt wird, wenn aufgrund der Erfahrung mit früheren Einfuhren von Material desselben Ursprungs
-12
 13
 14
+15
 
 8
 
@@ -577,15 +572,12 @@ Pflanzenschutzverordnung
 davon ausgegangen werden kann, dass sie nicht durch besonders gefährliche Schadorganismen nach den Anhängen 1 Teil A und 2 Teil A befallen sind. Dabei können
 auch Erfahrungen der EU mit Einfuhren aus Drittstaaten in EU-Mitgliedstaaten
 berücksichtigt werden.
-3 Das BLW kann für Waren nach Anhang 5 Teil A aus EU-Mitgliedstaaten, ausge-
+3 Das
 
-nommen Holz, Waldbäume und -sträucher, die Kontrollpflicht festlegen, sofern die
-phytosanitäre Lage dies erfordert.
-4 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommuni-
+zuständige Bundesamt kann für Waren nach Anhang 5 Teil A aus EUMitgliedstaaten die Kontrollpflicht festlegen, sofern die phytosanitäre Lage dies
+erfordert.16
 
-kation (UVEK) kann für Holz, Waldbäume und -sträucher nach Anhang 5 Teil A
-aus EU-Mitgliedstaaten die Kontrollpflicht festlegen, sofern die phytosanitäre Lage
-dies erfordert.
+4 …17
 5 Das BLW veröffentlicht im Schweizerischen Handelsamtsblatt die Pflanzenschutz-
 
 Kontrollstellen und deren Öffnungszeiten.
@@ -598,7 +590,7 @@ Anmeldung zu kontrollierender Waren
 
 1 Die anmeldepflichtige Person nach Artikel 26 des Zollgesetzes vom 18. März
 
-200515 muss zu kontrollierende Waren mindestens einen Werktag vor der Einfuhr
+200518 muss zu kontrollierende Waren mindestens einen Werktag vor der Einfuhr
 beim EPSD anmelden.
 2 Die Post sowie andere Kurierdienste haben Sendungen, die der phytosanitären
 
@@ -628,9 +620,14 @@ Weiterführende Untersuchungen
 1 Der EPSD kann bei Verdacht auf Befall durch einen besonders gefährlichen Scha-
 
 dorganismus Proben entnehmen. Die Proben kann er selber untersuchen oder untersuchen lassen.
+16
+17
+18
 
-15
-
+Fassung gemäss Anhang Ziff. II 4 der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 3215).
+Aufgehoben durch Anhang Ziff. II 4 der V vom 17. Aug. 2016, mit Wirkung seit
+1. Jan. 2017 (AS 2016 3215).
 SR 631.0
 
 9
@@ -785,8 +782,7 @@ dorganismen sind (Anhang 5 Teil A Abschnitt II), dürfen in einem Schutzgebiet i
 Verkehr gebracht werden, oder ihr Standort darf in ein Schutzgebiet verlagert werden, wenn sie:
 a.
 
-von einem Pflanzenpass mit dem Vermerk «ZP» entsprechend Anhang 9
-begleitet sind;
+von einem Pflanzenpass mit dem Vermerk «ZP» entsprechend Anhang 9 begleitet sind;
 
 b.
 
@@ -814,7 +810,7 @@ c.
 durch Betriebe im Sinne von Artikel 29 Absatz 2 Buchstabe a in Verkehr
 gebracht werden.
 
-Art. 2616
+Art. 2619
 
 Eigenverantwortung
 
@@ -828,7 +824,7 @@ Kann die Ausbreitung besonders gefährlicher Schadorganismen ausgeschlossen
 werden, so kann das zuständige Bundesamt das Inverkehrbringen und den Standortwechsel besonders gefährlicher Schadorganismen nach den Anhängen 1 und 2 sowie
 von Waren, welche die Voraussetzungen nach Artikel 25 nicht erfüllen, bewilligen:
 
-16
+19
 
 12
 
@@ -885,8 +881,7 @@ sie keine zusätzliche Ausbreitung eines besonders gefährlichen Schadorganismus
 
 f.
 
-die Waren unter amtlicher Kontrolle zur Verarbeitung verbringen lassen,
-sofern die Ausbreitung besonders gefährlicher Schadorganismen ausgeschlossen ist;
+die Waren unter amtlicher Kontrolle zur Verarbeitung verbringen lassen, sofern die Ausbreitung besonders gefährlicher Schadorganismen ausgeschlossen ist;
 
 g.
 
@@ -910,8 +905,7 @@ oder in Verkehr bringen.
 a.
 
 Betriebe, deren Gesamtproduktion für den Verkauf auf dem Lokalmarkt
-an Endverbraucherinnen und die Endverbraucher bestimmt ist, die nicht
-gewerblich in der Pflanzenproduktion tätig sind;
+an Endverbraucherinnen und die Endverbraucher bestimmt ist, die nicht gewerblich in der Pflanzenproduktion tätig sind;
 
 b.
 
@@ -990,8 +984,7 @@ der Betrieb Anordnungen nach den Artikeln 28 oder 42 nicht befolgt; oder
 
 c.
 
-die Voraussetzungen für die Ausstellung des Pflanzenpasses nicht mehr
-gegeben sind.
+die Voraussetzungen für die Ausstellung des Pflanzenpasses nicht mehr gegeben sind.
 
 2. Abschnitt: Pflanzenpass
 Art. 34
@@ -1030,9 +1023,7 @@ Anforderungen nach Anhang 4 Teil A Abschnitt II erfüllen.
 prüft der EPSD zusätzlich, ob sie:
 a.
 
-nicht von besonders gefährlichen Schadorganismen befallen sind, deren
-Einschleppung und Ausbreitung im betreffenden Schutzgebiet verboten ist
-(Anhänge 1 Teil B und 2 Teil B); und
+nicht von besonders gefährlichen Schadorganismen befallen sind, deren Einschleppung und Ausbreitung im betreffenden Schutzgebiet verboten ist (Anhänge 1 Teil B und 2 Teil B); und
 
 b.
 
@@ -1212,14 +1203,11 @@ auszuschliessen;
 
 d.
 
-den Anbau oder das Anpflanzen von Wirtspflanzen in einer von einem
-besonders gefährlichen Schadorganismus oder seinem Vektor befallenen
-Parzelle so lange verbieten, bis das Befallsrisiko nicht mehr besteht;
+den Anbau oder das Anpflanzen von Wirtspflanzen in einer von einem besonders gefährlichen Schadorganismus oder seinem Vektor befallenen Parzelle so lange verbieten, bis das Befallsrisiko nicht mehr besteht;
 
 e.
 
-den Anbau oder das Anpflanzen von Pflanzen verbieten, die für einen
-besonders gefährlichen Schadorganismus stark anfällig sind;
+den Anbau oder das Anpflanzen von Pflanzen verbieten, die für einen besonders gefährlichen Schadorganismus stark anfällig sind;
 
 f.
 
@@ -1234,8 +1222,7 @@ Landwirtschaftliche Produktion
 
 g.
 
-Massnahmen gegen Vektoren besonders gefährlicher Schadorganismen
-anordnen, die deren Ausbreitung verhindern;
+Massnahmen gegen Vektoren besonders gefährlicher Schadorganismen anordnen, die deren Ausbreitung verhindern;
 
 h.
 
@@ -1256,10 +1243,10 @@ Samen verunreinigt ist.
 6 Die Verwertung und die Vernichtung nach den Absätzen 4 Buchstaben c und h
 
 und 5 Buchstabe b müssen amtlich kontrolliert werden.
-7 Das
+7 Das zuständige Bundesamt kann nach Anhörung der betroffenen kantonalen Diens-
 
-zuständige Bundesamt kann nach Anhörung der betroffenen kantonalen
-Dienste Richtlinien erlassen die gewährleisten, dass die Massnahmen zur Bekämpfung besonders gefährlicher Schadorganismen und besonders gefährlicher Unkräuter
+te Richtlinien erlassen die gewährleisten, dass die Massnahmen zur Bekämpfung
+besonders gefährlicher Schadorganismen und besonders gefährlicher Unkräuter
 einheitlich und sachgerecht durchgeführt werden.
 Art. 43
 
@@ -1293,8 +1280,7 @@ Befallszonen
 1 Das
 
 zuständige Bundesamt kann nach Anhörung der zuständigen Dienste der
-betroffenen Kantone für einen besonders gefährlichen Schadorganismus nach
-Anhang 1 oder Anhang 2 Befallszonen ausscheiden.
+betroffenen Kantone für einen besonders gefährlichen Schadorganismus nach Anhang 1 oder Anhang 2 Befallszonen ausscheiden.
 
 2 Es hat die Befallszonen im Schweizerischen Handelsamtsblatt oder auf eine andere
 
@@ -1316,12 +1302,12 @@ Ausscheidung von Schutzobjekten
 1 Die Kantone können in der Befallszone Schutzobjekte ausscheiden; sie legen das
 
 Verfahren für die Ausscheidung im Einvernehmen mit dem zuständigen Bundesamt
-fest.17
+fest.20
 2 Für
 
 Schutzobjekte wird die Gebietsüberwachung sichergestellt, und es werden
 geeignete Bekämpfungsmassnahmen durchgeführt.
-Art. 46a18
+Art. 46a21
 
 Sicherheitszonen
 
@@ -1341,10 +1327,9 @@ Schäden
 
 der Massnahmen entstehen, die der EPSD im Rahmen dieser Verordnung getroffen
 hat, wird in Härtefällen eine Entschädigung geleistet.
-2 Keine
+2 Keine Entschädigung wird gewährt, wenn sich die Gesuchstellerin oder der Ge-
 
-Entschädigung wird gewährt, wenn sich die Gesuchstellerin oder der
-Gesuchsteller nicht an die Bestimmungen dieser Verordnung gehalten hat; die Vorschriften des Verantwortlichkeitsgesetzes vom 14. März 195819 bleiben vorbehalten.
+suchsteller nicht an die Bestimmungen dieser Verordnung gehalten hat; die Vorschriften des Verantwortlichkeitsgesetzes vom 14. März 195822 bleiben vorbehalten.
 3 Begehren um Entschädigung sind sofort nach Feststellung des Schadens, spätes-
 
 tens aber ein Jahr nach der Durchführung der schädigenden Massnahmen, dem BLW
@@ -1361,9 +1346,9 @@ besonders gefährlicher Unkräuter entstanden sind, einschliesslich der Vorbeuge
 
 besonders gefährlicher Schadorganismen oder besonders gefährlicher Unkräuter,
 
-17
-18
-19
+20
+21
+22
 
 Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6385).
@@ -1403,10 +1388,8 @@ e.
 an die Kosten der von den Kantonen getroffenen Bekämpfungsmassnahmen
 in Befallszonen, wie die Vernichtung und Entsorgung befallener Pflanzen
 und Pflanzenteile; ausgenommen davon sind:
-1. Kosten der Eindämmungsmassnahmen, die das Bundesamt wegen
-besonders hoher Ausbreitungsgefahr anordnet,
-2.20 Kosten für Bekämpfungsmassnahmen in Sicherheitszonen nach
-Anhang 4 Teil B Ziffer 21 Buchstabe a,
+1. Kosten der Eindämmungsmassnahmen, die das Bundesamt wegen besonders hoher Ausbreitungsgefahr anordnet,
+2.23 Kosten für Bekämpfungsmassnahmen in Sicherheitszonen nach Anhang 4 Teil B Ziffer 21 Buchstabe a,
 3. Kosten für Bekämpfungsmassnahmen in Schutzobjekten;
 
 f.
@@ -1432,10 +1415,10 @@ Anerkannte Kosten
 
 men, die sich auf die Artikel 41 und 42 stützen, inklusive der Aufwendungen für
 Massnahmen gegen neue besonders gefährliche Schadorganismen nach Artikel 52
-Absatz 6:21
+Absatz 6:24
 
-20
-21
+23
+24
 
 20
 
@@ -1448,7 +1431,7 @@ Pflanzenschutzverordnung
 
 916.20
 
-a.22 Entschädigungen, Taggelder, Honorare und Reisekosten der Hilfskräfte,
+a.25 Entschädigungen, Taggelder, Honorare und Reisekosten der Hilfskräfte,
 welche die Kantone mit der Durchführung von Bekämpfungsmassnahmen
 beauftragen;
 b.
@@ -1458,35 +1441,36 @@ weitere Kosten der Durchführung von Vorbeuge- und Bekämpfungsmassnahmen;
 c.
 
 Abfindungen an Eigentümerinnen und Eigentümer, sofern diese gewährt
-wurden für:23
+wurden für:26
 1. wirtschaftliche Schäden aus der Vernichtung von Pflanzen und keine
 weniger schädigende Massnahmen möglich waren,
 2. finanzielle Einbussen infolge einer Sperre des Verkaufs von Wirtspflanzen.
 
 2 Für die Entschädigung der Hilfskräfte und Spezialistinnen und Spezialisten gelten
 
-als anerkannte Kosten pro Stunde 38 Franken.24
+als anerkannte Kosten pro Stunde 38 Franken.27
 2bis Ist die Berechnung der Entschädigung von Hilfskräften und Spezialistinnen und
-Spezialisten mit grossem Aufwand verbunden, so kann das BLW für eine Massnahme anstelle der Entschädigung nach Zeitaufwand einen Pauschalbetrag ausrichten.25
+Spezialisten mit grossem Aufwand verbunden, so kann das BLW für eine Massnahme anstelle der Entschädigung nach Zeitaufwand einen Pauschalbetrag ausrichten.28
 3 Für Abfindungen nach Absatz 1 Buchstabe c werden für Obstbäume höchstens die
 
 Abfindungsansätze berücksichtigt, die sich aufgrund der Berechnungsmethoden
 nach der Flugschrift Nr. 61 der Forschungsanstalt Agroscope Changins-Wädenswil
-«Bewertung der Obstkultur», 5. Auflage 201226, ergeben.27
+«Bewertung der Obstkultur», 5. Auflage 201229, ergeben.30
 
 2. Abschnitt: Bestimmung für den Wald
-Art. 50
-Die Förderung forstlicher Pflanzenschutzmassnahmen richtet sich nach Artikel 40
-der Waldverordnung vom 30. November 199228.
+Art. 5031
+Die Förderung von Waldschutzmassnahmen richtet sich nach den Artikeln 40−40b
+der Waldverordnung vom 30. November 199232.
 
-22
-23
-24
 25
 26
-
 27
 28
+29
+
+30
+31
+32
 
 Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6385).
@@ -1500,6 +1484,8 @@ Dieser Text kann im Internet bei Agroscope abgerufen werden unter
 www.obstbau.agroscope.ch > Publikationen > Betriebswirtschaft > Bewertung der Obstkulturen (Flugschrift 61), 5. Auflage.
 Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6385).
+Fassung gemäss Anhang Ziff. II 4 der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 3215).
 SR 921.01
 
 21
@@ -1513,12 +1499,20 @@ Art. 51
 
 Zuständigkeit der Eidgenössischen Departemente
 
-1 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)29
+1 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)33
 
 ist für die Bereiche landwirtschaftliche Kulturpflanzen und produzierender Gartenbau zuständig.
-2 Das UVEK ist für die Bereiche Waldbäume und -sträucher inner- und ausserhalb
+2 Das UVEK ist für folgende Bereiche zuständig:
 
-des Waldareals sowie für gefährdete, wildlebende Pflanzen zuständig.
+a.
+
+Waldbäume und -sträucher inner- und ausserhalb des Waldareals sowie gefährdete, wildlebende Pflanzen;
+
+b.
+
+andere Pflanzen und Pflanzenteile, von denen eine erhebliche Gefährdung
+des Waldes in seinen Funktionen ausgehen kann.34
+
 3 Das WBF und das UVEK passen je nach Zuständigkeit gemäss den Absätzen 1
 
 und 2 die Anhänge 1–12 an, um:
@@ -1561,7 +1555,32 @@ Zuständigkeit der Bundesämter
 Vorschriften in den Bereichen landwirtschaftliche Kulturpflanzen und produzierender Gartenbau zuständig.
 2 Das Bundesamt für Umwelt (BAFU) ist für den Vollzug dieser Verordnung und
 
-der gestützt darauf erlassenen Vorschriften für Waldbäume und -sträucher innerund ausserhalb des Waldareals sowie für gefährdete, wildlebende Pflanzen zuständig.
+der gestützt darauf erlassenen Vorschriften für folgende Bereiche zuständig:
+a.
+
+33
+
+34
+
+22
+
+Waldbäume und -sträucher inner- und ausserhalb des Waldareals sowie
+gefährdete, wildlebende Pflanzen;
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+Fassung gemäss Anhang Ziff. II 4 der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 3215).
+
+Pflanzenschutzverordnung
+
+b.
+
+916.20
+
+andere Pflanzen und Pflanzenteile, von denen eine erhebliche Gefährdung
+des Waldes in seinen Funktionen ausgehen kann.35
+
 3 Das BLW entscheidet mit Zustimmung des BAFU, wenn:
 
 a.
@@ -1570,49 +1589,48 @@ die Zuständigkeitsbereiche nach den Absätzen 1 und 2 betroffen sind;
 
 b.
 
-in den Bereichen nach Absatz 1 ein Gesuch für die Einfuhr besonders
-gefährlicher Schadorganismen nach Artikel 13 vorliegt.
+in den Bereichen nach Absatz 1 ein Gesuch für die Einfuhr besonders gefährlicher Schadorganismen nach Artikel 13 vorliegt.
 
 4 Es gewährleistet die Koordination und die Kontakte im Pflanzenschutzbereich auf
 internationaler Ebene.
-
-29
-
-22
-
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-
-Pflanzenschutzverordnung
-
-916.20
-
 5 Das BLW und das BAFU arbeiten zusammen, um eine einheitliche und kohärente
 
 Umsetzung der vorliegenden Verordnung zu gewährleisten.
 6 Taucht
 
 ein neuer, potenziell besonders gefährlicher Schadorganismus auf, der
-weder in in Anhang 1 noch in Anhang 2 aufgeführt ist, oder verschlechtert sich die
-phytosanitäre Situation in einem Land wegen eines besonders gefährlichen Schadorganismus und birgt die Einfuhr bestimmter Waren aus diesem Land für einen Teil
-der Schweiz oder für die ganze Schweiz deshalb ein phytosanitäres Risiko, so kann
-das zuständige Bundesamt, bis der mögliche Schaden durch den betreffenden Schadorganismus endgültig abgeklärt ist, für diesen Organismus und für die entsprechenden Waren folgende Massnahmen anordnen:
+weder in Anhang 1 noch in Anhang 2 aufgeführt ist, so kann das zuständige Bundesamt, bis der mögliche Schaden durch den betreffenden Schadorganismus endgültig
+abgeklärt ist, für diesen Organismus und für die entsprechenden Waren folgende
+Massnahmen festlegen:
 a.
 
-Verbote nach den Artikeln 5 und 7;
+Verbote, Meldepflichten und Einfuhrvoraussetzungen nach den Artikeln 6–
+9;
 
 b.
 
-Einfuhrvoraussetzungen nach den Artikeln 8 und 9;
+Massnahmen nach den Artikeln 19, 24, 25, 28, 29 und 41–43;
 
 c.
 
-Massnahmen nach den Artikeln 19, 28, 41 und 42;
+Ausscheidungen von Befallszonen nach Artikel 45.36
 
-d.
+7 Verschlechtert sich die phytosanitäre Situation in einem Land wegen eines beson-
 
-Ausscheidungen von Befallszonen nach Artikel 45 und Standortwechsel
-innerhalb von Befallszonen nach Artikel 27 Buchstabe d.30
+ders gefährlichen Schadorganismus und erhöht sich deswegen das phytosanitäre
+Risiko für einen Teil der Schweiz oder für die ganze Schweiz, so kann das zuständige Bundesamt im Einklang mit internationalen Vereinbarungen besondere Massnahmen festlegen. Es kann insbesondere:
+a.
+
+die Durchfuhr von Waren verbieten;
+
+b.
+
+bestimmte Anforderungen an Waren sowie an den Umgang mit diesen festlegen und für die Einfuhr entsprechende Bestätigungen der zuständigen
+Behörde des Ausfuhrlandes oder einer akkreditierten Stelle verlangen;
+
+c.
+
+zusätzliche Überwachungs- und Bekämpfungsmassnahmen gegen den besonders gefährlichen Schadorganismus anordnen.37
 
 Art. 53
 
@@ -1620,11 +1638,27 @@ Aufgaben der Bundesämter
 
 1 Die zuständigen Bundesämter erfüllen folgende Aufgaben:
 
+35
+36
+37
+
+Fassung gemäss Anhang Ziff. II 4 der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 3215).
+Fassung gemäss Anhang Ziff. II 4 der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 3215).
+Eingefügt durch Anhang Ziff. II 4 der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 3215).
+
+23
+
+916.20
+
+Landwirtschaftliche Produktion
+
 a.
 
-Sie bestimmen die gegen das Auftreten und die Verbreitung besonders
-gefährlicher Schadorganismen und besonders gefährlicher Unkräuter im
-Inland zu treffenden Schutzmassnahmen und beaufsichtigen ihre Ausführung.
+Sie bestimmen die gegen das Auftreten und die Verbreitung besonders gefährlicher Schadorganismen und besonders gefährlicher Unkräuter im Inland
+zu treffenden Schutzmassnahmen und beaufsichtigen ihre Ausführung.
 
 b.
 
@@ -1655,18 +1689,7 @@ im Bereich Landwirtschaft und produzierender Gartenbau zuständig.
 3 Produziert ein Betrieb gleichzeitig landwirtschaftliche Pflanzen und Zier- oder
 
 Waldpflanzen, so vermeiden die Bundesämter Doppelkontrollen.
-
-30
-
-Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6385).
-
-23
-
-916.20
 Art. 54
-
-Landwirtschaftliche Produktion
 
 Eidgenössischer Pflanzenschutzdienst
 
@@ -1684,12 +1707,12 @@ Verordnung festgelegt sind.
 2 Der EPSD setzt sich aus Mitarbeiterinnen und Mitarbeitern des BLW und des
 
 BAFU zusammen.
-Art. 55
+Art. 5538
 
 Eidgenössische Forschungsanstalt für Wald, Schnee und Landschaft
 
 Die Eidgenössische Forschungsanstalt für Wald, Schnee und Landschaft ist für die
-wissenschaftlich-technischen Belange des forstlichen Pflanzenschutzes zuständig.
+wissenschaftlich-technischen Belange von Waldschutzfragen zuständig.
 Art. 56
 
 Kantone
@@ -1700,6 +1723,17 @@ benen Bekämpfungsmassnahmen gegen besonders gefährliche Schadorganismen
 und besonders gefährliche Unkräuter im Landesinnern zuständig, soweit diese
 Massnahmen nicht den zuständigen Bundesämtern obliegen. Sie koordinieren ihre
 Tätigkeit mit den anderen betroffenen Kantonen.
+38
+
+24
+
+Fassung gemäss Anhang Ziff. II 4 der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 3215).
+
+Pflanzenschutzverordnung
+
+916.20
+
 2 Daneben haben die kantonalen Dienste folgende Aufgaben:
 
 a.
@@ -1708,8 +1742,7 @@ Sie informieren die zuständigen Bundesämter über die erhaltenen Meldungen nac
 
 b.
 
-Sie beteiligen sich an den Massnahmen zur Erhebung der phytosanitären
-Situation eines bestimmten Organismus.
+Sie beteiligen sich an den Massnahmen zur Erhebung der phytosanitären Situation eines bestimmten Organismus.
 
 c.
 
@@ -1727,28 +1760,21 @@ auf.
 
 f.
 
-Sie sorgen mittels Auskünften, Vorführungen und Kursen dafür, dass in
-Frage kommende Bekämpfungsmassnahmen fach- und zeitgerecht durchgeführt werden. Dabei sind die Anweisungen des zuständigen Bundesamtes zu
-befolgen.
+Sie sorgen mittels Auskünften, Vorführungen und Kursen dafür, dass in Frage kommende Bekämpfungsmassnahmen fach- und zeitgerecht durchgeführt
+werden. Dabei sind die Anweisungen des zuständigen Bundesamtes zu befolgen.
 
 3 Für Schadorganismen, die landwirtschaftliche Kulturen oder Kulturen des produ-
 
 zierenden Gartenbaus bedrohen und die weder als besonders gefährliche Schadorganismen in den Anhängen 1 und 2 aufgeführt sind, noch nach Artikel 52 Absatz 6
 geregelt sind, können die Kantone Vorschriften zur Überwachung, Information und
 Bekämpfung erlassen.
-24
-
-Pflanzenschutzverordnung
-
 Art. 57
-
-916.20
 
 Andere Stellen
 
-1 Die zuständigen Bundesämter können folgende Aufgaben, für die sie zuständig
+1 Die zuständigen Bundesämter können folgende Aufgaben den folgenden Dienst-
 
-sind, folgenden Dienststellen oder unabhängigen Organisationen übertragen:
+stellen oder unabhängigen Organisationen übertragen:39
 a.
 
 der Eidgenössische Zollverwaltung im gegenseitigen Einvernehmen: die
@@ -1758,16 +1784,25 @@ b.
 
 den zuständigen kantonalen Diensten: das Ausstellen von Pflanzenschutzzeugnissen nach Artikel 20;
 
-c.
+c.40 den unabhängigen Kontrollorganisationen nach Artikel 180 des Landwirtschaftsgesetzes vom 29. April 1998 beziehungsweise Artikel 32 und 50a des
+Waldgesetzes vom 4. Oktober 1991: die Kontrollen der Produktionsparzellen, das Ausstellen von Pflanzenpässen nach Artikel 34, die Kontrollen der
+Betriebe nach Artikel 37 sowie spezifische Kontrollen bei der Einfuhr.
+2 Die Kontrollorganisationen dürfen für ihre Kontrolltätigkeit kostendeckende Ge-
 
-den unabhängigen Kontrollorganisationen nach Artikel 180 des Landwirtschaftsgesetzes vom 29. April 1998 beziehungsweise Artikel 32 des Waldgesetzes vom 4. Oktober 1991: die Kontrollen der Produktionsparzellen, das
-Ausstellen von Pflanzenpässen nach Artikel 34 und die Kontrollen der
-Betriebe nach Artikel 37.
+bühren verfügen.
+39
+40
 
-2 Die
+Fassung gemäss Anhang Ziff. II 4 der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 3215).
+Fassung gemäss Anhang Ziff. II 4 der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 3215).
 
-Kontrollorganisationen dürfen für ihre Kontrolltätigkeit kostendeckende
-Gebühren verfügen.
+25
+
+916.20
+
+Landwirtschaftliche Produktion
 
 3 Die nach kantonalem Recht zuständigen Polizeiorgane sowie das Personal der
 
@@ -1784,8 +1819,7 @@ schutzmassnahmen betrauten Organe befugt, Erhebungen und Kontrollmassnahmen
 anzuordnen, die für den Vollzug dieser Verordnung notwendig sind.
 2 Zu diesem Zweck sind die genannten Organe oder ihre Beauftragten ermächtigt,
 
-die erforderlichen Auskünfte einzuholen. Es ist ihnen Zutritt zu den Kulturen,
-Betrieben, Grundstücken, Geschäfts- und Lagerräumen und nötigenfalls Einsicht in
+die erforderlichen Auskünfte einzuholen. Es ist ihnen Zutritt zu den Kulturen, Betrieben, Grundstücken, Geschäfts- und Lagerräumen und nötigenfalls Einsicht in
 Bücher und Korrespondenzen zu gewähren.
 3 Die genannten Organe oder ihre Beauftragten sind auch berechtigt zu prüfen, ob
 
@@ -1805,16 +1839,14 @@ c.
 in irgendeiner Weise mit besonders gefährlichen Unkräutern zu tun haben,
 die in Anhang 6 aufgeführt sind.
 
-25
-
-916.20
-
-Landwirtschaftliche Produktion
-
 8. Kapitel: Einspracheverfahren
 Art. 59
-Gegen Verfügungen, die gestützt auf Artikel 52 Absätze 1 oder 3 erlassen werden,
+1 Gegen Verfügungen, die gestützt auf Artikel 52 Absätze 1 oder 3 erlassen werden,
+
 kann innert zehn Tagen beim BLW Einsprache erhoben werden.
+2 Gegen Verfügungen, die gestützt auf Artikel 52 Absatz 2 erlassen werden, kann
+
+innert zehn Tagen beim BAFU Einsprache erhoben werden.41
 
 9. Kapitel: Schlussbestimmungen
 Art. 60
@@ -1822,13 +1854,25 @@ Art. 60
 Aufhebung bisherigen Rechts
 
 Folgende Erlasse werden aufgehoben:
+
+41
+
+26
+
+Eingefügt durch Anhang Ziff. II 4 der V vom 17. Aug. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 3215).
+
+Pflanzenschutzverordnung
+
+916.20
+
 1.
 
-die Pflanzenschutzverordnung vom 28. Februar 200131;
+die Pflanzenschutzverordnung vom 28. Februar 200142;
 
 2.
 
-die Verordnung des EVD vom 12. November 200832 über Bundesbeiträge an
+die Verordnung des EVD vom 12. November 200843 über Bundesbeiträge an
 Kantone für Abfindungen infolge behördlich angeordneter Pflanzenschutzmassnahmen im Landesinnern.
 
 Art. 61
@@ -1836,19 +1880,17 @@ Art. 61
 Änderung bisherigen Rechts
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…33
+…44
 Art. 62
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2011 in Kraft.
 
-31
+42
 
-32
-33
-
-26
+43
+44
 
 [AS 2001 1191, 2002 945, 2003 548 1858 4925, 2004 1435 2201, 2005 1103 1443 2603
 Art. 8 Ziff. 2, 2006 2531, 2007 1469 Anhang 4 Ziff. 55 2369 4477 Ziff. IV 69 4723 5823
@@ -1856,11 +1898,13 @@ Ziff. I 20, 2008 4377 Anhang 5 Ziff. 13 5865, 2009 2593 5435, 2010 1057]
 [AS 2008 5869]
 Die Änderungen können unter AS 2010 6167 konsultiert werden.
 
+27
+
 916.20
 
-Pflanzenschutzverordnung
+Landwirtschaftliche Produktion
 
-Anhang 134
+Anhang 145
 (Art. 3, 5–7, 14, 17, 25, 27, 32, 34, 36, 42, 45, 52, 56 und 58)
 
 Teil A
@@ -1870,7 +1914,8 @@ Abschnitt I
 Besonders gefährliche Schadorganismen, deren Auftreten nirgends
 in der Schweiz festgestellt wurde und die für die ganze Schweiz
 von Belang sind
-a. Insekten, Milben und Nematoden in allen Entwicklungsstadien
+a.
+Insekten, Milben und Nematoden in allen Entwicklungsstadien
 1.
 
 Acleris spp. (aussereuropäische Arten)
@@ -1909,22 +1954,15 @@ Arrhenodes minutus Drury
 
 7.
 
-Bemisia tabaci Genn. (aussereuropäische Populationen),
-als Vektor folgender Viren:
-a.
-Bean golden mosaic virus
-b.
-Cowpea mild mottle virus
-c.
-Lettuce infectious yellows virus
-d.
-Pepper mild tigré virus
-e.
-Squash leaf curl virus
-f.
-Euphorbia mosaic virus
-g.
-Florida tomato virus
+Bemisia tabaci Genn. (aussereuropäische Populationen), als Vektor
+folgender Viren:
+a. Bean golden mosaic virus
+b. Cowpea mild mottle virus
+c. Lettuce infectious yellows virus
+d. Pepper mild tigré virus
+e. Squash leaf curl virus
+f. Euphorbia mosaic virus
+g. Florida tomato virus
 
 7.1
 
@@ -1934,12 +1972,9 @@ Bursaphelenchus xylophilus (Steiner and Bührer) Nickle et al.
 
 Cicadellidae (aussereuropäische Arten), bekanntlich Vektor für Pierce’s
 disease (verursacht durch Xylella fastidiosa [Well & Raju]), wie:
-a.
-Carneocephala fulgida Nottingham
-b.
-Draeculacephala minerva Ball
-c.
-Graphocephala atropunctata (Signoret)
+a. Carneocephala fulgida Nottingham
+b. Draeculacephala minerva Ball
+c. Graphocephala atropunctata (Signoret)
 
 9.
 
@@ -1949,20 +1984,20 @@ Choristoneura spp. (aussereuropäische Arten)
 
 Conotrachelus nenuphar (Herbst)
 
-34
+10.0
+
+Dendrolimus sibiricus Tschetverikov
+
+45
+
+28
 
 Bereinigt gemäss Ziff. II der V vom 31. Okt. 2012 (AS 2012 6385) und Ziff. I der V des
 WBF vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4009).
 
-27
+Pflanzenschutzverordnung
 
 916.20
-
-Landwirtschaftliche Produktion
-
-10.0
-
-Dendrolimus sibiricus Tschetverikov
 
 10.1
 
@@ -2063,34 +2098,25 @@ Thrips palmi Karny
 25.
 
 Tephritidae (aussereuropäische Arten) wie:
-Anastrepha fraterculus (Wiedemann)
-a.
-b.
-Anastrepha ludens (Loew)
-c.
-Anastrepha obliqua Macquart
-d.
-Anastrepha suspensa (Loew)
-e.
-Dacus ciliatus Loew
-f.
-Dacus cucurbitae Coquillet
-g.
-Dacus dorsalis Hendel
-h.
-Dacus tryoni (Froggatt)
-i.
-Dacus tsuneonis Miyake
-j.
-Dacus zonatus Saund
-k.
-Epochra canadensis (Loew)
+a. Anastrepha fraterculus (Wiedemann)
+b. Anastrepha ludens (Loew)
+c. Anastrepha obliqua Macquart
+d. Anastrepha suspensa (Loew)
+e. Dacus ciliatus Loew
+f. Dacus cucurbitae Coquillet
+g. Dacus dorsalis Hendel
+h. Dacus tryoni (Froggatt)
+i. Dacus tsuneonis Miyake
+j. Dacus zonatus Saund
+k. Epochra canadensis (Loew)
+l. Pardalaspis cyanescens Bezzi
 
-28
+29
 
-Pflanzenschutzverordnung
+916.20
 
-l.
+Landwirtschaftliche Produktion
+
 m.
 n.
 o.
@@ -2103,9 +2129,6 @@ u.
 v.
 w.
 
-916.20
-
-Pardalaspis cyanescens Bezzi
 Pardalaspis quinaria Bezzi
 Pterandrus rosa (Karsch)
 Rhacochlaena japonica Ito
@@ -2130,11 +2153,14 @@ Xiphinema americanum Cobb sensu lato (aussereuropäische Populationen)
 
 Xiphinema californicum Lamberti & Bleve-Zacheo
 
-b. Bakterien
+b.
+
+Bakterien
+
 0.1
 
-Candidatus Liberibacter spp., Erreger der Huanglongbing-Krankheit
-(Citrus greening)
+Candidatus Liberibacter spp., Erreger der Huanglongbing-Krankheit(Citrus
+greening)
 
 1.
 
@@ -2148,7 +2174,10 @@ Clavibacter michiganensis (Smith) Davis et al. ssp. sepedonicus (Spieckermann & 
 
 Ralstonia solanacearum (Smith) Yabuuchi et al.
 
-c. Pilze
+c.
+
+Pilze
+
 1.
 
 Ceratocystis fagacearum (Bretz) Hunt
@@ -2204,15 +2233,16 @@ Mycosphaerella populorum G.E. Thompson
 12.
 
 Phoma andina Turkensteen
-29
-
-916.20
-
-Landwirtschaftliche Produktion
 
 13.
 
 Phyllosticta solitaria Ell. & Ev.
+
+30
+
+Pflanzenschutzverordnung
+
+916.20
 
 14.
 
@@ -2230,7 +2260,10 @@ Tilletia indica Mitra
 
 Trechispora brinkmannii (Bresad.) Rogers
 
-d. Viren und virusähnliche Krankheitserreger
+d.
+
+Viren und virusähnliche Krankheitserreger
+
 1.
 
 Elm phloem necrosis mycoplasm
@@ -2238,21 +2271,13 @@ Elm phloem necrosis mycoplasm
 2.
 
 Viren und virusähnliche Krankheitserreger der Kartoffel wie:
-a.
-Andean potato latent virus
-b.
-Andean potato mottle virus
-c.
-Arracacha virus B, oca strain
-d.
-Potato black ringspot virus
-e.
-Potato spindle tuber viroid
-f.
-Potato virus T
-g.
-aussereuropäische Isolate der Kartoffelviren A, M, S, V, X und Y
-(einschliesslich Yo, Yn und Yc) und Potato leaf roll virus
+a. Andean potato latent virus
+b. Andean potato mottle virus
+c. Arracacha virus B, oca strain
+d. Potato black ringspot virus
+e. Potato spindle tuber viroid
+f. Potato virus T
+g. aussereuropäische Isolate der Kartoffelviren A, M, S, V, X und Y (einschliesslich Yo, Yn und Yc) und Potato leaf roll virus
 
 3.
 
@@ -2266,72 +2291,50 @@ Tomato ringspot virus
 
 Viren und virusähnliche Krankheitserreger von Cydonia Mill., Fragaria L.,
 Malus Mill., Prunus L., Pyrus L., Ribes L., Rubus L. und Vitis L. wie:
-a.
-Blueberry leaf mottle virus
-b.
-Cherry rasp leaf virus (amerikanischer Erreger)
-c.
-Peach mosaic virus (amerikanischer Erreger)
-d.
-Peach phony rickettsia
-e.
-Peach rosette mosaic virus
-f.
-Peach rosette mycoplasm
-g.
-Peach X-disease mycoplasm
-h.
-Peach yellows mycoplasm
-i.
-Plum line pattern virus (amerikanischer Erreger)
-j.
-Raspberry leaf curl virus (amerikanischer Erreger)
-k.
-Strawberry latent «C» virus
-l.
-Strawberry vein banding virus
+a. Blueberry leaf mottle virus
+b. Cherry rasp leaf virus (amerikanischer Erreger)
+c. Peach mosaic virus (amerikanischer Erreger)
+d. Peach phony rickettsia
+e. Peach rosette mosaic virus
+f. Peach rosette mycoplasm
+g. Peach X-disease mycoplasm
+h. Peach yellows mycoplasm
+i. Plum line pattern virus (amerikanischer Erreger)
+j. Raspberry leaf curl virus (amerikanischer Erreger)
+k. Strawberry latent «C» virus
+l. Strawberry vein banding virus
 m. Strawberry witches’ broom mycoplasm
-n.
-aussereuropäische Viren und virusähnliche Krankheitserreger von
-Cydonia Mill., Fragaria L., Malus Mill., Prunus L., Pyrus L., Ribes
-L., Rubus L. und Vitis L.
+n. aussereuropäische Viren und virusähnliche Krankheitserreger von Cydonia Mill., Fragaria L., Malus Mill., Prunus L., Pyrus L., Ribes L.,
+Rubus L. und Vitis L.
 
 6.
 
 Durch Bemisia tabaci Genn. übertragene Viren, wie:
-a.
-Bean golden mosaic virus
-b.
-Cowpea mild mottle virus
-c.
-Lettuce infectious yellows virus
-d.
-Pepper mild tigré virus
-e.
-Squash leaf curl virus
-
-30
-
-Pflanzenschutzverordnung
-
-f.
-g.
+a. Bean golden mosaic virus
+b. Cowpea mild mottle virus
+c. Lettuce infectious yellows virus
+d. Pepper mild tigré virus
+e. Squash leaf curl virus
+f. Euphorbia mosaic virus
+g. Florida tomato virus
+31
 
 916.20
 
-Euphorbia mosaic virus
-Florida tomato virus
+e.
 
-e. Parasitäre Pflanzen
-1.
+Landwirtschaftliche Produktion
 
-Arceuthobium spp. (aussereuropäische Arten)
+Parasitäre Pflanzen
+
+1. Arceuthobium spp. (aussereuropäische Arten)
 
 Abschnitt II
 Besonders gefährliche Schadorganismen, deren Auftreten in der
 Schweiz festgestellt wurde und die für die ganze Schweiz von Belang
 sind
-a. Insekten, Milben und Nematoden in allen Entwicklungsstadien
+a.
+Insekten, Milben und Nematoden in allen Entwicklungsstadien
 0.1
 
 Diabrotica virgifera virgifera Le Conte
@@ -2372,9 +2375,16 @@ Rhizoecus hibisci Kawai & Tagaki
 
 Spodoptera littoralis (Boisduval)
 
-b. Bakterien
+b.
+
+Bakterien
+
 …
-c. Pilze
+
+c.
+
+Pilze
+
 1.1
 
 Monilinia fructicola (Winter) Honey
@@ -2383,7 +2393,10 @@ Monilinia fructicola (Winter) Honey
 
 Synchytrium endobioticum (Schilbersky) Percival
 
-d. Viren und virusähnliche Krankheitserreger
+d.
+
+Viren und virusähnliche Krankheitserreger
+
 1.
 
 Apple proliferation mycoplasm
@@ -2395,12 +2408,6 @@ Apricot chlorotic leafroll mycoplasm
 3.
 
 Pear decline mycoplasm
-
-31
-
-916.20
-
-Landwirtschaftliche Produktion
 
 Teil B
 Besonders gefährliche Schadorganismen, deren Einschleppung und
@@ -2417,7 +2424,7 @@ Schutzgebiete
 
 Pflanzenschutzverordnung
 
-Anhang 235
+Anhang 246
 (Art. 3, 5–7, 14, 17, 25, 27, 32, 34, 36, 42, 45, 52, 56 und 58)
 
 Teil A
@@ -2428,7 +2435,8 @@ Abschnitt I
 Besonders gefährliche Schadorganismen, deren Auftreten nirgends
 in der Schweiz festgestellt wurde und die für die ganze Schweiz
 von Belang sind
-a. Insekten, Milben und Nematoden in allen Entwicklungsstadien
+a.
+Insekten, Milben und Nematoden in allen Entwicklungsstadien
 Art
 
 Befallsgegenstand
@@ -2436,6 +2444,18 @@ Befallsgegenstand
 1.
 
 Aculops fuchsiae Keifer
+
+Pflanzen von Fuchsia L.,
+zum Anpflanzen bestimmt, ausser Samen
+Pflanzen von Citrus L., Fortunella Swingle, Poncirus Raf. oder ihren Hybriden, ausser Samen und
+Früchten
+Pflanzen von Fragaria L.,
+zum Anpflanzen bestimmt, ausser Samen
+Pflanzen von Fragaria L.,
+zum Anpflanzen bestimmt, ausser Samen
+Pflanzen von Citrus L., Fortunella Swingle, Poncirus Raf., oder ihren Hybriden, ausser Samen und
+Früchten
+Samen von Oryza spp.
 
 2.
 
@@ -2454,18 +2474,6 @@ Aonidiella citrina Coquillet
 6.
 
 Aphelenchoïdes besseyi Christie(*)
-
-Pflanzen von Fuchsia L.,
-zum Anpflanzen bestimmt, ausser Samen
-Pflanzen von Citrus L., Fortunella Swingle, Poncirus Raf. oder ihren Hybriden, ausser Samen und
-Früchten
-Pflanzen von Fragaria L.,
-zum Anpflanzen bestimmt, ausser Samen
-Pflanzen von Fragaria L.,
-zum Anpflanzen bestimmt, ausser Samen
-Pflanzen von Citrus L., Fortunella Swingle, Poncirus Raf., oder ihren Hybriden, ausser Samen und
-Früchten
-Samen von Oryza spp.
 
 7.
 
@@ -2496,7 +2504,10 @@ Enarmonia packardi (Zeller)
 
 Enarmonia prunivora Walsh
 
-35
+46
+
+Bereinigt gemäss Ziff. II der V vom 31. Okt. 2012 (AS 2012 6385) und Ziff. I der V des
+WBF vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4009).
 
 Pflanzen von Juniperus L., ausser Samen und Früchte, mit Ursprung in aussereuropäischen Ländern
 Pflanzen von Cydonia Mill., Malus Mill., Prunus L.
@@ -2513,14 +2524,13 @@ Pflanzen von Crataegus L., Malus Mill., Photinia
 Ldl., Prunus L. und Rosa L., zum Anpflanzen
 bestimmt, ausser Samen, und Früchte von Malus
 
-Bereinigt gemäss Ziff. II der V vom 31. Okt. 2012 (AS 2012 6385) und Ziff. I der V des
-WBF vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4009).
-
 33
 
 916.20
 
 Art
+
+Befallsgegenstand
 
 13.
 
@@ -2556,26 +2566,26 @@ b. Margarodes vredendalensis
 de Klerk
 c. Margarodes prieskaensis
 Jakubski
-Numonia pyrivorella
+20. Numonia pyrivorella
 (Matsumura)
-Oligonychus perditus
+21. Oligonychus perditus
 Pritchard & Baker
-Parasaissetia nigra (Nietner)
-
-20.
-21.
-21.0
-21.1
+21.0 Parasaissetia nigra (Nietner)
+21.1 Paysandisia archon (Burmeister)
 
 22.
 
+Pissodes spp.
+(aussereuropäische Arten)
+
 23.
+
+Radopholus citrophilus Huettel
+Dickson et Kaplan
 
 34
 
 Landwirtschaftliche Produktion
-
-Befallsgegenstand
 
 Mill. und Prunus L., mit Ursprung in aussereuropäischen Ländern
 Pflanzen von Citrus L., Fortunella Swingle, Poncirus Raf. oder ihren Hybriden, ausser Samen und
@@ -2598,19 +2608,14 @@ in aussereuropäischen Ländern
 Pflanzen von Juniperus L., ausser Samen und Früchte, mit Ursprung in aussereuropäischen Ländern
 Pflanzen von Citrus L., Fortunella Swingle, Poncirus Raf., und deren Hybriden, ausser Früchte und
 Samen
-Paysandisia archon (Burmeister) Pflanzen von Palmae, zum Anpflanzen bestimmt,
+Pflanzen von Palmae, zum Anpflanzen bestimmt,
 deren Stamm an der Basis einen Durchmesser von
 über 5 cm aufweist und die zu den folgenden Gattungen gehören: Brahea Mart., Butia Becc., Chamaerops L., Jubaea Kunth, Livistona R. Br., Phoenix L., Sabal Adans., Syagrus Mart., Trachycarpus
 H. Wendl., Trithrinax Mart., Washingtonia Raf.
-Pissodes spp.
 Pflanzen von Nadelbäumen (Coniferales), ausser
-(aussereuropäische Arten)
 Samen und Früchte, Holz von Nadelbäumen (Coniferales) mit Rinde und lose Rinde von Nadelbäumen
 (Coniferales), mit Ursprung in aussereuropäischen
 Ländern
-Radopholus citrophilus Huettel
-Dickson et Kaplan
-
 Pflanzen von Citrus L., Fortunella Swingle, Poncirus Raf. oder ihren Hybriden, ausser Samen und
 Früchten, und Pflanzen von Araceae, Marantaceae,
 Musaceae, Persea spp., Strelitziaceae, bewurzelt
@@ -2624,10 +2629,22 @@ Art
 
 Befallsgegenstand
 
-23.1
-
-Radopholus similis (Cobb)
+23.1 Radopholus similis (Cobb)
 Thorne
+
+Pflanzen von Araceae, Marantaceae, Musaceae,
+Persea spp., Strelitziaceae, bewurzelt oder mit
+anhaftendem oder beigefügtem Kultursubstrat
+Pflanzen von Citrus L., Fortunella Swingle, Poncirus Raf. oder ihren Hybriden, ausser Samen
+Pflanzen von Citrus L., Fortunella Swingle, Poncirus Raf. oder ihren Hybriden, ausser Samen und
+Früchten
+Pflanzen von Citrus L., Fortunella Swingle, Poncirus Raf. und ihren Hybriden, ausser Samen
+Pflanzen von Nadelbäumen (Coniferales) von mehr
+als 3 m Höhe, ausser Samen und Früchte, Holz von
+Nadelbäumen (Coniferales) mit Rinde und lose
+Rinde von Nadelbäumen (Coniferales),
+mit Ursprung in aussereuropäischen Ländern
+Knollen von Solanum tuberosum L.
 
 25.
 
@@ -2646,28 +2663,10 @@ Scirtothrips citri (Moultex)
 Scolytidae spp.
 (aussereuropäische Arten)
 
-28.1
-
-Scrobipalpopsis solanivora
+28.1 Scrobipalpopsis solanivora
 Povolny
-Tachypterellus quadrigibbus
+29. Tachypterellus quadrigibbus
 Say
-
-Pflanzen von Araceae, Marantaceae, Musaceae,
-Persea spp., Strelitziaceae, bewurzelt oder mit
-anhaftendem oder beigefügtem Kultursubstrat
-Pflanzen von Citrus L., Fortunella Swingle, Poncirus Raf. oder ihren Hybriden, ausser Samen
-Pflanzen von Citrus L., Fortunella Swingle, Poncirus Raf. oder ihren Hybriden, ausser Samen und
-Früchten
-Pflanzen von Citrus L., Fortunella Swingle, Poncirus Raf. und ihren Hybriden, ausser Samen
-Pflanzen von Nadelbäumen (Coniferales) von mehr
-als 3 m Höhe, ausser Samen und Früchte, Holz von
-Nadelbäumen (Coniferales) mit Rinde und lose
-Rinde von Nadelbäumen (Coniferales),
-mit Ursprung in aussereuropäischen Ländern
-Knollen von Solanum tuberosum L.
-
-29.
 30.
 
 Toxoptera citricida Kirk.
@@ -2688,7 +2687,10 @@ Früchten
 
 (*) Aphelenchoïdes besseyi Christie tritt in der Schweiz bei Oryza spp. nicht auf
 
-b. Bakterien
+b.
+
+Bakterien
+
 Art
 
 1.
@@ -2706,65 +2708,53 @@ Citrus variegated chlorosis
 
 Pflanzen von Citrus L., Fortunella Swingle, Poncirus Raf. oder ihren Hybriden, ausser Samen und
 Früchten
-Erwinia stewartii (Smith) Dye
 Samen von Zea mays L.
-Pflanzen von Prunus persica (L.) Batsch und Prunus
+Erwinia stewartii (Smith) Dye
 Pseudomonas syringae pv.
+Pflanzen von Prunus persica (L.) Batsch und Prunus
 persicae (Prunier et al.) Young
 persica var. nectarina (Ait.) Maxim, zum Anpflanet al.
 zen bestimmt, ausser Samen
-Xanthomonas campestris (alle für Pflanzen von Citrus L., Fortunella Swingle, PonciCitrus pathogenen Stämme)
-rus Raf. oder ihren Hybriden, ausser Samen
+Xanthomonas campestris (alle für Pflanzen von Citrus L., Fortunella Swingle, Poncirus Raf. oder ihren Hybriden, ausser Samen
+Citrus pathogenen Stämme)
 Samen von Oryza spp.
 Xanthomonas campestris pv.
-oryzae (Ishiyama) Dye und pv.
-oryzicola (Fang. et al.) Dye
-Xylophilus ampelinus
+oryzae (Ishiyama) Dye und pv. oryzicola (Fang. et al.) Dye
 Pflanzen von Vitis L., ausser Samen und Früchte
+Xylophilus ampelinus
 (Panagopoulos) Willems et al.
 
 35
 
 916.20
 
+c.
+
 Landwirtschaftliche Produktion
 
-c. Pilze
+Pilze
+
 Art
-
-1.
-1.1
-2.
-3.
-4.
-
-5.
-6.
-8.
-9.
-
-10.
-11.
-12.
-12.1
-14.1
-15.
 
 Befallsgegenstand
 
 Pflanzen von Cydonia Mill., Malus Mill. und Pyrus
 L., zum Anpflanzen bestimmt, ausser Samen,
 mit Ursprung in aussereuropäischen Ländern
+1.1
 Pflanzen von Corylus L., zum Anpflanzen
 bestimmt, ausser Samen, mit Ursprung in Kanada
 und den USA.
 Pflanzen von Prunus L.,
+2.
 Apiosporina morbosa
 (Schwein.) v. Arx
 zum Anpflanzen bestimmt, ausser Samen
+3.
 Atropellis spp.
 Pflanzen von Pinus L., ausser Samen und Früchte,
 lose Rinde und Holz von Pinus L.
+4.
 Ceratocystis virescens
 Pflanzen von Acer saccharum Marsh., ausser Samen
 (Davidson) Moreau
@@ -2773,15 +2763,19 @@ Kanada, Holz von Acer saccharum Marsh., auch
 ohne seine natürliche Oberflächenrundung, mit
 Ursprung in den USA und Kanada
 Pflanzen von Pinus L., ausser Samen und Früchte,
+5.
 Cercoseptoria pini-densiflorae
 (Hori & Nambu) Deighton
 und Holz von Pinus L.
+6.
 Cercospora angolensis Carv. et
 Pflanzen von Citrus L., Fortunella Swingle, PonciMendes
 rus Raf. oder ihren Hybriden, ausser Samen
+8.
 Diaporthe vaccinii Shaer
 Pflanzen von Vaccinium spp.,
 zum Anpflanzen bestimmt, ausser Samen
+9.
 Elsinoe spp. Bitanc. et Jenk.
 Pflanzen von Fortunella Swingle, Poncirus Raf und
 Mendes
@@ -2790,39 +2784,44 @@ Pflanzen von Citrus L. und ihren Hybriden, ausser
 Samen und Früchten, ausgenommen Früchte von
 Citrus reticulata Blanco und Citrus sinensis (L.)
 Osbeck mit Ursprung in Südamerika
-Fusarium oxysporum f. sp. albedi- Pflanzen von Phoenix spp., ausser Samen und
+10. Fusarium oxysporum f. sp. albedi- Pflanzen von Phoenix spp., ausser Samen und
 Früchten
 nis (Kilian et Maire) Gordon
-Guignardia citricarpa Kiely (alle Pflanzen von Citrus L., Fortunella Swingle, Poncifür Citrus pathogenen Stämme)
+11. Guignardia citricarpa Kiely (alle Pflanzen von Citrus L., Fortunella Swingle, Poncifür Citrus pathogenen Stämme)
 rus Raf. oder ihren Hybriden, ausser Samen
-Guignardia piricola (Nosa)
+12. Guignardia piricola (Nosa)
 Pflanzen von Cydonia Mill., Malus Mill., Prunus L.
 Yamamoto
 und Pyrus L., ausser Samen, mit Ursprung in
 aussereuropäischen Ländern
-Phoma tracheiphila (Petri) Kan- Pflanzen von Citrus L., Fortunella Swingle, Poncichaveli et Gikashvili
+12.1 Phoma tracheiphila (Petri) Kan- Pflanzen von Citrus L., Fortunella Swingle, Poncichaveli et Gikashvili
 rus Raf. oder ihren Hybriden, ausser Samen
-Pflanzen von Ulmus L. und Zelkova L., zum AnStegophora ulmea (Schweinitz:
+Pflanzen von Ulmus L. und Zelkova L., zum An14.1 Stegophora ulmea (Schweinitz:
 pflanzen bestimmt, ausser Samen
 Fries) Sydow & Sydow
-Venturia nashicola Tanaka &
+15. Venturia nashicola Tanaka &
 Pflanzen von Pyrus L., zum Anpflanzen bestimmt,
 Yamamoto
 ausser Samen, mit Ursprung in aussereuropäischen
 Ländern
+1.
+
+d.
+
 Alternaria alternata (Fr.)
 Keissler (aussereuropäische
 pathogene Isolate)
 Anisogramma anomala (Peck)
 E. Müller
 
-d. Viren und virusähnliche Krankheitserreger
+Viren und virusähnliche Krankheitserreger
+
+Art
+
 1.
 2.
 
 36
-
-Art
 
 Befallsgegenstand
 
@@ -2839,48 +2838,36 @@ Pflanzenschutzverordnung
 
 Art
 
-3.
-4.
-5.
-5.1
-6.
-7.
-8.
-9.
-
-10.
-11.
-12.
-13.
-13.1
-14.
-15.
-
-(*)
-(**)
-
 Befallsgegenstand
+
+3.
 
 Brand und brandähnliche Erreger Pflanzen von Citrus L., Fortunella Swingle, Poncirus Raf. oder ihren Hybriden, ausser Samen und
 Früchten
+4.
 Cadang-Cadang viroid
 Pflanzen von Palmae, zum Anpflanzen bestimmt,
 ausser Samen, mit Ursprung in aussereuropäischen
 Ländern
 Pflanzen von Rubus L., zum Anpflanzen bestimmt
+5.
 Cherry leaf roll virus (*)
-Chrysanthemum stem necrosis
+5.1 Chrysanthemum stem necrosis
 Pflanzen von Dendranthema (DC.) Des Moul. und
 virus
 Solanum lycopersicum L., zum Anpflanzen bestimmt, ausser Samen
+6.
 Citrus mosaic virus
 Pflanzen von Citrus L., Fortunella Swingle, Poncirus Raf. oder ihren Hybriden, ausser Samen und
 Früchten
+7.
 Citrus tristeza virus (alle Isolate) Pflanzen von Citrus L., Fortunella Swingle, Poncirus Raf. oder ihren Hybriden, ausser Samen und
 Früchten
+8.
 Leprosis
 Pflanzen von Citrus L., Fortunella Swingle, Poncirus Raf. oder ihren Hybriden, ausser Samen und
 Früchten
+9.
 Little cherry pathogen (ausserPflanzen von Prunus cerasus L., Prunus avium L.,
 Prunus incisa Thunb., Prunus sargentii Rehd.,
 europäische Isolate)
@@ -2889,27 +2876,30 @@ Prunus speciosa (Koidz.) Ingram, Prunus
 subhirtella Miq., Prunus yedoensis Matsum sowie
 ihre Hybriden und Zuchtsorten, zum Anpflanzen
 bestimmt, ausser Samen
-Naturally spreading psorosis
+10. Naturally spreading psorosis
 Pflanzen von Citrus L., Fortunella Swingle, Poncirus Raf. oder ihren Hybriden, ausser Samen und
 Früchten
-Palm lethal yellowing
+11. Palm lethal yellowing
 Pflanzen von Palmae, zum Anpflanzen bestimmt,
 mycoplasm
 ausser Samen, mit Ursprung in aussereuropäischen
 Ländern
-Prunus necrotic ringspot virus (**) Pflanzen von Rubus L., zum Anpflanzen bestimmt
-Satsuma dwarf virus
+12. Prunus necrotic ringspot virus (**) Pflanzen von Rubus L., zum Anpflanzen bestimmt
+13. Satsuma dwarf virus
 Pflanzen von Citrus L., Fortunella Swingle, Poncirus Raf. oder ihren Hybriden, ausser Samen und
 Früchten
-Spiroplasma citri Saglio et al.
+13.1 Spiroplasma citri Saglio et al.
 Pflanzen von Citrus L., Fortunella Swingle, Poncirus Raf. oder ihren Hybriden, ausser Samen und
 Früchten
-Tatter leaf virus
+14. Tatter leaf virus
 Pflanzen von Citrus L., Fortunella Swingle, Poncirus Raf. oder ihren Hybriden, ausser Samen und
 Früchten
-Witches' broom (MLO)
+15. Witches' broom (MLO)
 Pflanzen von Citrus L., Fortunella Swingle, Poncirus Raf. oder ihren Hybriden, ausser Samen und
 Früchten
+(*)
+(**)
+
 Cherry leaf roll virus tritt in der Schweiz auf Rubus L. nicht auf.
 Prunus necrotic ringspot virus tritt in der Schweiz auf Rubus L. nicht auf
 
@@ -2923,7 +2913,8 @@ Abschnitt II
 Besonders gefährliche Schadorganismen, deren Auftreten
 in der Schweiz festgestellt wurde und die für die ganze Schweiz
 von Belang sind
-a. Insekten, Milben und Nematoden in allen Entwicklungsstadien
+a.
+Insekten, Milben und Nematoden in allen Entwicklungsstadien
 Art
 
 Befallsgegenstand
@@ -2955,6 +2946,8 @@ Liriomyza huidobrensis
 9.
 
 Liriomyza trifolii (Burgess)
+
+38
 
 Pflanzen von Fragaria L.,
 zum Anpflanzen bestimmt, ausser Samen
@@ -2997,57 +2990,54 @@ Anpflanzen bestimmt, ausser
 – Rhizomen,
 – Samen.
 
-38
-
 916.20
 
 Pflanzenschutzverordnung
 
-b. Bakterien
+b.
+
+Bakterien
+
 Art
 
 1.
 2.
 3.
 
-4.
-
-5.
-6.
-7.
-8.
-9.
-10.
-
 Befallsgegenstand
 
-Clavibacter michiganensis ssp. in- Samen von Medicago sativa L.
-sidiosus (McCulloch) Davis et al.
+Clavibacter michiganensis ssp. insidiosus (McCulloch) Davis et al.
 Clavibacter michiganensis ssp.
-Pflanzen von Solanum lycopersicum L., zum Anmichiganensis (Smith) Davis et al. pflanzen bestimmt
+michiganensis (Smith) Davis et al.
 Erwinia amylovora (Burr.)
-Pflanzen von Amelanchier Med., Chaenomeles
 Winsl. et al.
+
+4.
+
+Erwinia chrysanthemi pv.
+dianthicola (Hellmers) Dickey
+5. Pseudomonas caryophylli
+(Burkholder) Starr & Burkholder
+6. …
+7. Xanthomonas campestris pv.
+phaseoli (Smith) Dye
+8. Xanthomonas campestris pv.
+pruni (Smith) Dye
+9. Xanthomonas campestris pv.
+vesicatoria (Doidge) Dye
+10. Xanthomonas fragariae
+Kennedy & King
+
+c.
+
+Pflanzen von Solanum lycopersicum L., zum Anpflanzen bestimmt
+Pflanzen von Amelanchier Med., Chaenomeles
 Lindl., Crataegus L., Cydonia Mill., Eriobotrya
 Lindl., Malus Mill., Mespilus L., Pyracantha Roem.,
 Pyrus L. und Sorbus L., zum Anpflanzen bestimmt,
 ausser Samen
-Erwinia chrysanthemi pv.
 Pflanzen von Dianthus L.,
-dianthicola (Hellmers) Dickey
 zum Anpflanzen bestimmt, ausser Samen
-Pseudomonas caryophylli
-(Burkholder) Starr & Burkholder
-…
-Xanthomonas campestris pv.
-phaseoli (Smith) Dye
-Xanthomonas campestris pv.
-pruni (Smith) Dye
-Xanthomonas campestris pv.
-vesicatoria (Doidge) Dye
-Xanthomonas fragariae
-Kennedy & King
-
 Pflanzen von Dianthus L.,
 zum Anpflanzen bestimmt, ausser Samen
 Samen von Phaseolus L.
@@ -3058,57 +3048,55 @@ zum Anpflanzen bestimmt
 Pflanzen von Fragaria L.,
 zum Anpflanzen bestimmt, ausser Samen
 
-c. Pilze
+Pilze
+
 Art
 
 1.
-3.
-4.
-5.
-7.
-8.
-9.
-9.1
-10.
+
+Samen von Medicago sativa L.
 
 Befallsgegenstand
+
+Ceratocystis fimbriata f. sp.
+platani Walter
 
 Pflanzen von Platanus L., zum Anpflanzen
 bestimmt, ausser Samen und Holz von Platanus L.,
 auch ohne seine natürliche Oberflächenrundung
-Cryphonectria parasitica
+3. Cryphonectria parasitica
 Pflanzen von Castanea Mill. und Quercus L.,
 (Murrill) Barr
 zum Anpflanzen bestimmt, ausser Samen
-Didymella ligulicola
+4. Didymella ligulicola
 Pflanzen von Dendranthema (DC.) Des Moul.,
-(Baker, Dimock & Davis) v. Arx zum Anpflanzen bestimmt, ausser Samen
-Phialophora cinerescens
+(Baker, Dimock & Davis) v. Arx
+zum Anpflanzen bestimmt, ausser Samen
 Pflanzen von Dianthus L.,
+5. Phialophora cinerescens
 (Wollenweber) van Beyma
 zum Anpflanzen bestimmt, ausser Samen
-Phytophthora fragariae Hickman Pflanzen von Fragaria L.,
+7. Phytophthora fragariae Hickman var.Pflanzen von Fragaria L.,
+fragariae
 zum Anpflanzen bestimmt, ausser Samen
-var. fragariae
-Plasmopara halstedii (Farlow)
-Samen von Helianthus annuus L.
-Berl. & de Toni
-Puccinia horiana Hennings
+8. Plasmopara halstedii (Farlow) Berl. Samen von Helianthus annuus L.
+& de Toni
+9. Puccinia horiana Hennings
 Pflanzen von Dendranthema (DC.) Des Moul.,
 zum Anpflanzen bestimmt, ausser Samen
-Scirrhia acicola (Dearn.) Siggers Pflanzen von Pinus L., ausser Früchte und Samen
-Scirrhia pini Funk & Parker
+9.1 Scirrhia acicola (Dearn.) Siggers
+Pflanzen von Pinus L., ausser Früchte und Samen
+10. Scirrhia pini Funk & Parker
 Pflanzen von Pinus L.,
 zum Anpflanzen bestimmt, ausser Samen
-Ceratocystis fimbriata f. sp.
-platani Walter
+11. Verticillium albo-atrum
+Pflanzen von Humulus lupulus L.,
+Reinke & Berthold
+zum Anpflanzen bestimmt, ausser Samen
 
 39
 
 916.20
-
-11.
-12.
 
 Landwirtschaftliche Produktion
 
@@ -3116,16 +3104,15 @@ Art
 
 Befallsgegenstand
 
-Verticillium albo-atrum
-Reinke & Berthold
-Verticillium dahliae Klebahn
+12. Verticillium dahliae Klebahn
 
 Pflanzen von Humulus lupulus L.,
 zum Anpflanzen bestimmt, ausser Samen
-Pflanzen von Humulus lupulus L.,
-zum Anpflanzen bestimmt, ausser Samen
 
-d. Viren und virusähnliche Krankheitserreger
+d.
+
+Viren und virusähnliche Krankheitserreger
+
 Art
 
 Befallsgegenstand
@@ -3149,14 +3136,6 @@ Grapevine flavescence dorée
 MLO
 Plum pox virus (Sharka)
 
-Pflanzen von Fragaria L. und Rubus L.,
-zum Anpflanzen bestimmt, ausser Samen
-Pflanzen von Beta vulgaris L.,
-zum Anpflanzen bestimmt, ausser Samen
-Pflanzen von Dendranthema (DC.) Des Moul.,
-zum Anpflanzen bestimmt, ausser Samen
-Pflanzen von Vitis L., ausser Samen und Früchte
-
 8.
 
 Potato stolbur mycoplasm
@@ -3165,31 +3144,24 @@ Potato stolbur mycoplasm
 
 Raspberry ringspot virus
 
-11.
-
-Strawberry crinkle virus
-
-12.
-
-Strawberry latent ringspot virus
-
-13.
-14.
-
-Strawberry mild yellow edge
+11. Strawberry crinkle virus
+12. Strawberry latent ringspot virus
+13. Strawberry mild yellow edge
 virus
-Tomato black ring virus
+14. Tomato black ring virus
+15. Tomato spotted wilt virus
 
-15.
-
-Tomato spotted wilt virus
-
-16.
-
-Tomato yellow leaf curl virus
+16. Tomato yellow leaf curl virus
 
 40
 
+Pflanzen von Fragaria L. und Rubus L.,
+zum Anpflanzen bestimmt, ausser Samen
+Pflanzen von Beta vulgaris L.,
+zum Anpflanzen bestimmt, ausser Samen
+Pflanzen von Dendranthema (DC.) Des Moul.,
+zum Anpflanzen bestimmt, ausser Samen
+Pflanzen von Vitis L., ausser Samen und Früchte
 Pflanzen von Prunus L., zum Anpflanzen bestimmt,
 ausser Samen
 Pflanzen von Solanaceae,
@@ -3207,10 +3179,7 @@ zum Anpflanzen bestimmt, ausser Samen
 Pflanzen von Apium graveolens L. Capsicum
 annuum L., Cucumis melo L., Dendranthema (DC.)
 Des Moul., alle Sorten neuguineischer Hybriden von
-Impatiens L., Lactuca sativa L., Solanum lycopersicum L., Nicotiana tabacum L., sofern sie offenkundig zur Abgabe an gewerbliche Tabakpflanzer
-bestimmt sind, Solanum melongena L., Solanum
-tuberosum L., zum Anpflanzen bestimmt, ausser
-Samen
+Impatiens L., Lactuca sativa L., Solanum lycopersicum L., Nicotiana tabacum L., sofern sie offenkundig zur Abgabe an gewerbliche Tabakpflanzer bestimmt sind, Solanum melongena L., Solanum tuberosum L., zum Anpflanzen bestimmt, ausser Samen
 Pflanzen von Solanum lycopersicum L., zum Anpflanzen bestimmt, ausser Samen
 
 916.20
@@ -3221,23 +3190,32 @@ Teil B
 Besonders gefährliche Schadorganismen, deren Einschleppung und
 Ausbreitung in bestimmten Schutzgebieten
 bei Befall bestimmter Waren verboten ist
-a. Insekten, Milben und Nematoden in allen Entwicklungsstadien
+a.
+Insekten, Milben und Nematoden in allen Entwicklungsstadien
 Art
 
 Befallsgegenstand
 
 Schutzgebiet(e)
 
-Art
-
 Befallsgegenstand
 
 Schutzgebiet(e)
 
-Erwinia amylovora
-(Burr.) Winsl. et al.
+…
 
-Pflanzenteile, ausser Früchte, Samen und
+b.
+
+Bakterien
+
+Art
+
+2.
+
+d.
+
+Erwinia amylovora (Burr.) Pflanzenteile, ausser Früchte, Samen und Kanton VS
+Winsl. et al.
 Pflanzen, zum Anpflanzen bestimmt,
 jedoch einschliesslich lebendem Blütenstaub zur Bestäubung von Amelanchier
 Med., Chaenomeles Lindl., Crataegus L.,
@@ -3245,24 +3223,18 @@ Cydonia Mill., Eriobotrya Lindl., Malus
 Mill., Mespilus L., Pyracantha Roem.,
 Pyrus L. und Sorbus L.
 
-Kanton VS
-
-…
-
-b. Bakterien
-2.
-
-d. Viren und virusähnliche Krankheitserreger
-2.
+Viren und virusähnliche Krankheitserreger
 
 Art
+
+2.
+
+Grapevine flavescence
+dorée MLO
 
 Befallsgegenstand
 
 Schutzgebiet(e)
-
-Grapevine flavescence
-dorée MLO
 
 Pflanzen von Vitis L., ausser Samen und
 Früchte
@@ -3278,88 +3250,73 @@ das Misox Tal
 
 Landwirtschaftliche Produktion
 
-Anhang 336
+Anhang 347
 (Art. 7, 12 und 13 )
 
 Teil A
 Waren, deren Einfuhr verboten ist
 Bezeichnung
 
-1.
-
-2.
-3.
-5.
-6.
-7.
-8.
-9.
-
-9.1
-
-9.2
-10.
-11.
-
-12.
-
-36
-
-42
-
 Ursprungsland
 
-Pflanzen von Abies Mill., Cedrus Trew, Chamaecypa- Aussereuropäische Länder
-ris Spach, Juniperus L., Larix Mill., Picea A. Dietr.,
-Pinus L., Pseudotsuga Carr. und Tsuga Carr., ausser
-Samen und Früchte
-Pflanzen von Castanea Mill. und Quercus L., mit
+1.
+
+Pflanzen von Abies Mill., Cedrus Trew, Chamae- Aussereuropäische Länder
+cyparis Spach, Juniperus L., Larix Mill., Picea A.
+Dietr., Pinus L., Pseudotsuga Carr. und Tsuga Carr.,
+ausser Samen und Früchte
+2. Pflanzen von Castanea Mill. und Quercus L.,
 Aussereuropäische Länder
-Blättern, ausser Samen und Früchte
-Pflanzen von Populus L., mit Blättern,
+mit Blättern, ausser Samen und Früchte
+3. Pflanzen von Populus L., mit Blättern,
 Länder Nordamerikas
 ausser Samen und Früchte
-Lose Rinde von Castanea Mill.
+5. Lose Rinde von Castanea Mill.
 Alle Länder
-Lose Rinde von Quercus L., ausser Quercus
+6. Lose Rinde von Quercus L.,
 Länder Nordamerikas
-suber L.
+ausser Quercus suber L.
 Länder Nordamerikas
-Lose Rinde von Acer saccharum Marsh.
-Lose Rinde von Populus L.
+7. Lose Rinde von Acer saccharum Marsh.
+8. Lose Rinde von Populus L.
 Länder des amerikanischen
 Kontinents
-Pflanzen von Chaenomeles Lindl., Cydonia Mill.,
-Aussereuropäische Länder
+9. Pflanzen von Chaenomeles Lindl., Cydonia Mill., Aussereuropäische Länder
 Crataegus L., Malus Mill., Prunus L., Pyrus L. und
-Rosa L., zum Anpflanzen bestimmt, ausser Pflanzen in
-Keimruhe
-ohne Blätter, Blüten und Früchte
-Pflanzen von Photinia Lindl., ausgenommen Photinia Vereinigte Staaten von Amerika,
-davidiana (Dcne.) Cardot, zum Anpflanzen bestimmt, China, Japan, Republik Korea
-ausser Pflanzen in Keimruhe, ohne Blätter, Blüten und und Demokratische VolksrepubFrüchte
-lik Korea
-Pflanzen von Cotoneaster Ehrh. und Photinia davidia- Alle Länder
-na (Dcne.) Cardot
-Knollen von Solanum tuberosum L., PflanzDrittstaaten
+Rosa L., zum Anpflanzen bestimmt, ausser Pflanzen
+in Keimruhe ohne Blätter, Blüten und Früchte
+9.1 Pflanzen von Photinia Lindl., ausgenommen Photi- Vereinigte Staaten von Amerika,
+nia davidiana (Dcne.) Cardot, zum Anpflanzen be- China, Japan, Republik Korea und
+stimmt, ausser Pflanzen in Keimruhe, ohne Blätter, Demokratische Volksrepublik Korea
+Blüten und Früchte
+Alle Länder
+9.2 Pflanzen von Cotoneaster Ehrh. und Photinia
+davidiana (Dcne.) Cardot
+10. Knollen von Solanum tuberosum L., PflanzDrittstaaten
 kartoffeln
-Pflanzen von ausläufer- oder knollenbildenden
 Drittstaaten
+11. Pflanzen von ausläufer- oder knollenbildenden
 Arten der Gattung Solanum L. oder ihren Hybriden,
 zum Anpflanzen bestimmt, ausser den in Anhang 3
 Teil A Ziffer 10 genannten Knollen von Solanum
 tuberosum L.
-Knollen von Arten von Solanum L. und
-Unbeschadet der besonderen
-ihren Hybriden, ausser den in Anhang 3 Teil A Ziffern Anforderungen, die für die
-10 und 11 genannten Knollen
-Kartoffelknollen gemäss Anhang
-4 Teil A Abschnitt I gelten, alle
-Drittländer, mit Ausnahme
-– von Algerien, Israel, Marokko, Tunesien und der Türkei,
+12. Knollen von Arten von Solanum L. und ihren
+Unbeschadet der besonderen AnforHybriden, ausser den in Anhang 3 Teil A
+derungen, die für die KartoffelknolZiffern 10 und 11 genannten Knollen
+len gemäss Anhang 4 Teil A Abschnitt I gelten, alle Drittländer, mit
+Ausnahme
+– von Algerien, Israel, Marokko,
+Tunesien und der Türkei,
 – der europäischen Länder, die
-entweder vom BLW als frei
-von Clavibacter michiganensis ssp. sepedonicus (SpieBereinigt gemäss Ziff. II der V vom 31. Okt. 2012 (AS 2012 6385) und Ziff. I der V des
+entweder vom BLW als frei von
+Clavibacter michiganensis ssp.
+sepedonicus (Spiekermann &
+Kotthoff) Davis et al. anerkannt
+47
+
+42
+
+Bereinigt gemäss Ziff. II der V vom 31. Okt. 2012 (AS 2012 6385) und Ziff. I der V des
 WBF vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4009).
 
 916.20
@@ -3368,64 +3325,55 @@ Pflanzenschutzverordnung
 
 Bezeichnung
 
-13.
-
-14.
-
-15.
-16.
-17.
-18.
-
-19.
+13. Pflanzen von Solanaceae, zum Anpflanzen
+bestimmt, ausser Samen und den unter
+Anhang 3 Teil A Nummern 10, 11 oder 12
+fallenden Waren
+14. Erde und Kultursubstrat als solches, das ganz oder
+teilweise aus Erde oder festen organischen Stoffen
+wie Teilen von Pflanzen, Humus, einschliesslich
+Torf oder Rinden, aber nicht nur aus Torf besteht
 
 Ursprungsland
 
-kermann & Kotthoff) Davis
-et al. anerkannt worden sind,
-oder in denen Bestimmungen
-zur Bekämpfung von Clavibacter michiganensis ssp.
+worden sind, oder in denen Bestimmungen zur Bekämpfung von
+Clavibacter michiganensis ssp.
 sepedonicus (Spiekermann &
-Kotthoff) Davis et al. eingehalten worden sind, die vom
-BLW anerkannt sind.
-Pflanzen von Solanaceae, zum Anpflanzen
-Alle Länder, ausgenommen
-bestimmt, ausser Samen und den unter
-europäische Länder und Länder
-Anhang 3 Teil A Nummern 10, 11 oder 12 fallenden des
-Waren
+Kotthoff) Davis et al. eingehalten
+worden sind, die vom BLW anerkannt sind.
+Alle Länder, ausgenommen europäische Länder und Länder des
 Mittelmeerraums
-Erde und Kultursubstrat als solches, das ganz oder
-Türkei, Belarus, Georgien,
-teilweise aus Erde oder festen organischen Stoffen wie Moldau, Russland, Ukraine und
-Teilen von Pflanzen, Humus, einschliesslich Torf oder Länder ausserhalb KontinentalRinden,
-europas, mit Ausnahme von
-aber nicht nur aus Torf besteht
-Ägypten, Israel, Libyen, Marokko und Tunesien
-Pflanzen von Vitis L., ausser Früchten
+
+Türkei, Belarus, Georgien, Moldau,
+Russland, Ukraine und Länder
+ausserhalb Kontinentaleuropas, mit
+Ausnahme von Ägypten, Israel,
+Libyen, Marokko und Tunesien
+15. Pflanzen von Vitis L., ausser Früchten
 Drittstaaten
-Pflanzen von Citrus L., Fortunella Swingle, Poncirus Drittstaaten
-Raf. und ihren Hybriden, ausser Samen und Früchte
-Pflanzen von Phoenix spp. ausser Samen und Früchte Algerien, Marokko
-Unbeschadet des Verbots bezügPflanzen von Cydonia Mill., Malus Mill.,
+16. Pflanzen von Citrus L., Fortunella Swingle, Ponci- Drittstaaten
+rus Raf. und ihren Hybriden, ausser Samen und
+Früchte
+17. Pflanzen von Phoenix spp. ausser Samen und Früch- Algerien, Marokko
+te
+18. Pflanzen von Cydonia Mill., Malus Mill.,
+Unbeschadet des Verbots bezüglich
 Prunus L., Pyrus L. und ihre Hybriden und
-lich der Pflanzen des Anhangs 3,
-Fragaria L., zum Anpflanzen bestimmt, ausser Samen Teil A, Nummer 9, gegebenenfalls aussereuropäische Länder,
-ausgenommen Länder des
-Mittelmeerraums,
-Australien, Neuseeland, Kanada
-und die festländischen Bundesstaaten der Vereinigten Staaten
-von Amerika
-Alle Länder, ausgenommen
-Pflanzen der Familie Gramineae, ausser Pflanzen
-europäische Länder und Länder
-mehrjähriger Ziergräser der Unterfamilien Bambusoideae, Panicoideae und der Gattungen Buchloe, des
+der Pflanzen des Anhangs 3, Teil A,
+Nummer 9, gegebenenfalls ausserFragaria L., zum Anpflanzen bestimmt,
+europäische Länder, ausgenommen
+ausser Samen
+Länder des Mittelmeerraums,
+Australien, Neuseeland, Kanada und
+die festländischen Bundesstaaten der
+Vereinigten Staaten von Amerika
+19. Pflanzen der Familie Gramineae, ausser Pflanzen Alle Länder, ausgenommen euromehrjähriger Ziergräser der Unterfamilien Bampäische Länder und Länder des
+busoideae, Panicoideae und der Gattungen Buchloe, Mittelmeerraums
 Bouteloua Lag., Calamagrostis, Cortaderia Stapf.,
-Mittelmeerraums
-Glyceria R. Br., Hakonechloa Mak. ex Honda, Hystrix,
-Molinia, Phalaris L., Shibataea, Spartina Schreb.,
-Stipa L. und Uniola L., zum
-Anpflanzen bestimmt, ausser Samen
+Glyceria R. Br., Hakonechloa Mak. ex Honda,
+Hystrix, Molinia, Phalaris L., Shibataea, Spartina
+Schreb., Stipa L. und Uniola L., zum Anpflanzen
+bestimmt, ausser Samen
 
 Teil B
 Waren, deren Einfuhr in Schutzgebiete verboten ist
@@ -3435,11 +3383,11 @@ Bezeichnung
 
 Schutzgebiete
 
-Unbeschadet der Verbote, die für Pflanzen in Anhang 3 Kanton VS
-Teil A Nummern 9, 9.1, 9.2 und 18
-gelten, Pflanzen und lebender Blütenstaub zur Bestäubung von Amelanchier Med., Chaenomeles Lindl.,
-Crataegus L., Cydonia Mill., Eriobotrya Lindl., Malus
-Mill., Mespilus L., Pyracantha
+Unbeschadet der Verbote, die für Pflanzen in Anhang Kanton VS
+3 Teil A Nummern 9, 9.1, 9.2 und 18 gelten, Pflanzen
+und lebender Blütenstaub zur Bestäubung von Amelanchier Med., Chaenomeles Lindl., Crataegus L., Cydonia Mill., Eriobotrya Lindl., Malus Mill., Mespilus
+L., Pyracantha Roem., Pyrus L.
+und Sorbus L., ausser Samen und Früchte, mit Ursprung
 
 43
 
@@ -3447,28 +3395,22 @@ Mill., Mespilus L., Pyracantha
 
 Bezeichnung
 
-Roem., Pyrus L.
-und Sorbus L., ausser Samen und Früchte, mit Ursprung
-– in anderen Ländern als solchen, die als frei von
-Erwinia amylovora (Burr.) Winsl. et al. vom BLW
-anerkannt worden sind,
+– in anderen Ländern als solchen, die als frei von Erwinia amylovora (Burr.) Winsl. et al. vom BLW anerkannt worden sind,
 oder
-– in anderen Gebieten als solchen, die nach dem
-einschlägigen Internationalen Standard für Pflanzenschutzmassnahmen als frei von
-Erwinia amylovora (Burr.) Winsl. et al. ausgewiesen und vom BLW entsprechend anerkannt worden
-sind,
+– in anderen Gebieten als solchen, die nach dem einschlägigen Internationalen Standard für Pflanzenschutzmassnahmen als frei von Erwinia amylovora
+(Burr.) Winsl. et al. ausgewiesen und vom BLW
+entsprechend anerkannt worden sind,
 oder
 – in anderen Gebieten als jene, die in den Mitgliedstaaten der Europäischen Union:
 – als Schutzgebiet in Bezug auf Erwinia amylovora (Burr.) Winsl. et al.,
 oder
 – als «Pufferzone» erklärt wurde, in der die
-Wirtspflanzen seit einem geeigneten Zeitpunkt
-einem amtlich zugelassenen und überwachten
-Bekämpfungssystem unterliegen, das mit dem
-Ziel eingerichtet wurde, das Risiko der Ausbreitung von Erwinia amylovora (Burr.) Winsl. et
-al. von den dort angebauten Pflanzen zu minimieren, aus welcher die betreffenden Pflanzen
-zur Einfuhr in Schutzgebiete in Bezug auf Erwinia amylovora (Burr.) Winsl. et al. der Mitgliedstaaten der Europäischen Union
-zugelassen sind.
+Wirtspflanzen seit einem geeigneten Zeitpunkt einem amtlich zugelassenen und überwachten Bekämpfungssystem unterliegen, das
+mit dem Ziel eingerichtet wurde, das Risiko
+der Ausbreitung von Erwinia amylovora
+(Burr.) Winsl. et al. von den dort angebauten
+Pflanzen zu minimieren, aus welcher die betreffenden Pflanzen zur Einfuhr in Schutzgebiete in Bezug auf Erwinia amylovora (Burr.)
+Winsl. et al. der Mitgliedstaaten der Europäischen Union zugelassen sind.
 
 44
 
@@ -3480,7 +3422,7 @@ Schutzgebiete
 
 Pflanzenschutzverordnung
 
-Anhang 437
+Anhang 448
 (Art. 8, 9, 11, 14, 25, 34, 35 und 48)
 
 Teil A
@@ -3494,66 +3436,70 @@ Besondere Anforderungen
 
 1.1
 
-Gegebenenfalls in den HS-Codes von
-Anhang 5 Teil B aufgeführtes Holz
-von Nadelbäumen (Coniferales),
-ausser Thuja L. und Taxus L., ausser
-Holz in Form von:
-– Plättchen, Schnitzeln, Sägespänen,
-Holzabfällen oder Holzausschuss
-(ganz oder teilweise von diesen
-Nadelbäumen gewonnen),
-– Verpackungsmaterial aus Holz in
-Form von Kisten, Kistchen, Verschlägen, Trommeln und ähnlichen
-Verpackungsmitteln, Flachpaletten, Boxpaletten und anderen Ladungsträgern, Palettenaufsatzwänden sowie Staumaterial, ob
-tatsächlich beim Transport von
-Gegenständen aller Art eingesetzt
-oder nicht, ausgenommen Staumaterial zur Stützung von Holzsendungen, das aus Holz besteht, das
-in Art und Qualität sowie in seinem phytosanitären Zustand dem
-Holz in der Sendung entspricht,
-– Holz von Libocedrus decurrens
-Torr., wenn nachgewiesen werden
-kann, dass das Holz unter Anwendung einer Erhitzung auf eine
-Mindesttemperatur von 82 °C für
-einen Zeitraum von 7 bis 8 Tagen
-bearbeitet oder zu Bleistiften verarbeitet worden ist,
-auch Holz ohne seine natürliche
-Oberflächenrundung mit Ursprung in
-Kanada, China, Japan, der Republik
-Korea, Mexiko, Taiwan und den USA,
-wo das Auftreten von Bursaphelenchus xylophilus (Steiner et Bührer)
-Nickle et al. bekannt ist
-
-Amtliche Feststellung, dass das Holz folgenden
-sachgerechten Verfahren unterzogen wurde:
+Gegebenenfalls in den HS-Codes von Amtliche Feststellung, dass das Holz folgenden
+Anhang 5 Teil B aufgeführtes Holz von sachgerechten Verfahren unterzogen wurde:
+Nadelbäumen (Coniferales), ausser
 a. Erhitzung auf eine Mindesttemperatur von
-56 °C für mindestens 30 Minuten ohne Unterbrechung im gesamten Holzquerschnitt
+Thuja L. und Taxus L., ausser Holz in
+56 °C für mindestens 30 Minuten ohne UnForm von:
+terbrechung im gesamten Holzquerschnitt
+– Plättchen, Schnitzeln, Sägespänen,
 (einschliesslich des Holzkerns); dies muss
+Holzabfällen oder Holzausschuss
 dadurch nachgewiesen werden, dass die
-Markierung «HT» nach üblichem Handelsbrauch auf dem Holz oder jeglicher Umhüllung und in dem Pflanzenschutzzeugnis
-nach Artikel 11 dieser Verordnung angegeben wird,
+(ganz oder teilweise von diesen
+Markierung «HT» nach üblichem HandelsNadelbäumen gewonnen),
+brauch auf dem Holz oder jeglicher Umhül– Verpackungsmaterial aus Holz in
+lung und in dem Pflanzenschutzzeugnis
+Form von Kisten, Kistchen,
+nach Artikel 11 dieser Verordnung angegeVerschlägen, Trommeln und
+ben wird,
+ähnlichen Verpackungsmitteln,
 oder
-b. Begasung gemäss einer vom BAFU zugelassenen Spezifikation; dies muss dadurch
-nachgewiesen werden, dass in dem Pflanzenschutzzeugnis nach Artikel 11 dieser
-Verordnung der Wirkstoff, die Mindesttemperatur des Holzes, die Dosierung
+Flachpaletten, Boxpaletten und
+b. Begasung gemäss einer vom BAFU zugeanderen Ladungsträgern,
+lassenen Spezifikation; dies muss dadurch
+Palettenaufsatzwänden sowie
+nachgewiesen werden, dass in dem PflanStaumaterial, ob tatsächlich beim
+zenschutzzeugnis nach Artikel 11 dieser
+Transport von Gegenständen aller
+Verordnung der Wirkstoff, die MindestArt eingesetzt oder nicht,
+temperatur des Holzes, die Dosierung
+ausgenommen Staumaterial zur
 (g/m3) und die Expositionsdauer (h) angegeben werden,
+Stützung von Holzsendungen, das
 oder
+aus Holz besteht, das in Art und
 c. Kesseldruckimprägnierung mit einem vom
+Qualität sowie in seinem
 BAFU zugelassenen Produkt; dies muss
+phytosanitären Zustand dem Holz in
 dadurch nachgewiesen werden, dass in dem
-Pflanzenschutzzeugnis nach Artikel 11 dieser Verordnung der Wirkstoff, der Druck
+der Sendung entspricht,
+Pflanzenschutzzeugnis nach Artikel 11 die– Holz von Libocedrus decurrens
+ser Verordnung der Wirkstoff, der Druck
+Torr., wenn nachgewiesen werden
 (psi oder kPa) und die Konzentration (%)
+kann, dass das Holz unter
 angegeben werden,
-und
-amtliche Feststellung, dass das Holz nach seiner Behandlung bis zum Verlassen des Landes,
+Anwendung einer Erhitzung auf
+eine Mindesttemperatur von 82 °C und
+für einen Zeitraum von 7 bis 8
+amtliche Feststellung, dass das Holz nach seiTagen bearbeitet oder zu Bleistiften ner Behandlung bis zum Verlassen des Landes,
+verarbeitet worden ist,
 das diese Feststellung vornimmt, ausserhalb
-der Flugzeit des Vektors Monochamus befördert wurde, unter Berücksichtigung einer Sicherheitsspanne von weiteren vier Wochen zu
-Beginn und am Ende der voraussichtlichen
+der Flugzeit des Vektors Monochamus beförauch Holz ohne seine natürliche
+dert wurde, unter Berücksichtigung einer SiOberflächenrundung mit Ursprung in
+cherheitsspanne von weiteren vier Wochen zu
+Kanada, China, Japan, der Republik
+Korea, Mexiko, Taiwan und den USA, Beginn und am Ende der voraussichtlichen
 Flugzeit, oder aber mit einer Schutzabdeckung
-(ausser im Fall von rindenfreiem Holz), die gewährleistet, dass ein Befall mit Bursaphelenchus xylophilus (Steiner et Bührer) Nickle et al.
+wo das Auftreten von Bursaphelen(ausser im Fall von rindenfreiem Holz), die gechus xylophilus (Steiner et Bührer)
+währleistet, dass ein Befall mit BursaphelenNickle et al. bekannt ist
+chus xylophilus (Steiner et Bührer) Nickle et al.
 oder seinem Vektor ausgeschlossen ist.
 
-37
+48
 
 Bereinigt gemäss Ziff. II der V vom 31. Okt. 2012 (AS 2012 6385) und Ziff. I der V des
 WBF vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4009).
@@ -3562,56 +3508,37 @@ WBF vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4009).
 
 916.20
 
-Landwirtschaftliche Produktion
-
 Waren
-
-Besondere Anforderungen
 
 1.2
 
-Gegebenenfalls in den SH-Codes von
-Anhang 5 Teil B aufgeführtes Holz
-von Nadelbäumen (Coniferales), in
-Form von Plättchen, Schnitzeln,
-Sägespänen, Holzabfällen oder Holzausschuss (ganz oder teilweise von
-diesen Nadelbäumen gewonnen), mit
-Ursprung in Kanada, China, Japan, der
-Republik Korea, Mexiko, Taiwan und
-den USA, wo das Auftreten von
-Bursaphelenchus xylophilus (Steiner
-et Bührer) Nickle et al. bekannt ist
-
 1.3
 
-Gegebenenfalls in den HS-Codes von
-Anhang 5 Teil B aufgeführtes Holz
-von Thuja L. und Taxus L., ausser
-Holz in Form von:
-– Plättchen, Schnitzeln, Sägespänen,
-Holzabfällen oder Holzausschuss
-(ganz oder teilweise von diesen
-Nadelbäumen gewonnen),
-– Verpackungsmaterial aus Holz in
-Form von Kisten, Kistchen, Verschlägen, Trommeln und ähnlichen
-Verpackungsmitteln, Flachpaletten, Boxpaletten und anderen Ladungsträgern, Palettenaufsatzwänden sowie Staumaterial, ob
-tatsächlich beim Transport von
-Gegenständen aller Art eingesetzt
-oder nicht, ausgenommen Staumaterial zur Stützung von Holzsendungen, das aus Holz besteht, das
-in Art und Qualität sowie in seinem phytosanitären Zustand dem
-Holz in der Sendung entspricht,
-auch Holz ohne seine natürliche
-Oberflächenrundung, mit Ursprung in
+46
 
-Amtliche Feststellung, dass das Holz folgenden
-sachgerechten Verfahren unterzogen wurde:
+Landwirtschaftliche Produktion
+
+Besondere Anforderungen
+
+Gegebenenfalls in den SH-Codes von Amtliche Feststellung, dass das Holz folgenden
+Anhang 5 Teil B aufgeführtes Holz von sachgerechten Verfahren unterzogen wurde:
+Nadelbäumen (Coniferales), in Form
 a. Erhitzung auf eine Mindesttemperatur von
-56 °C für mindestens 30 Minuten ohne Unterbrechung im gesamten Holzquerschnitt
+von Plättchen, Schnitzeln, Sägespänen,
+56 °C für mindestens 30 Minuten ohne UnHolzabfällen oder Holzausschuss (ganz
+terbrechung im gesamten Holzquerschnitt
+oder teilweise von diesen Nadelbäumen
 (einschliesslich des Holzkerns); Letzteres
+gewonnen), mit Ursprung in Kanada,
 ist in dem Pflanzenschutzzeugnis nach
+China, Japan, der Republik Korea,
 Artikel 11 dieser Verordnung anzugeben,
+Mexiko, Taiwan und den USA, wo das
 oder
-b. Begasung gemäss einer vom BAFU zugelassenen Spezifikation; dies muss dadurch
+Auftreten von Bursaphelenchus
+b. Begasung gemäss einer vom BAFU zugexylophilus (Steiner et Bührer) Nickle et
+lassenen Spezifikation; dies muss dadurch
+al. bekannt ist
 nachgewiesen werden, dass in dem Pflanzenschutzzeugnis nach Artikel 11 dieser
 Verordnung der Wirkstoff, die Mindesttemperatur des Holzes, die Dosierung
 (g/m3) und die Expositionsdauer (h) angegeben werden,
@@ -3625,46 +3552,56 @@ Schutzabdeckung (ausser im Fall von rindenfreiem Holz), die gewährleistet, dass
 mit Bursaphelenchus xylophilus (Steiner et
 Bührer) Nickle et al. oder seinem Vektor
 ausgeschlossen ist.
-Amtliche Feststellung, dass das Holz
-a. frei von Rinde ist,
+Gegebenenfalls in den HS-Codes von Amtliche Feststellung, dass das Holz
+Anhang 5 Teil B aufgeführtes Holz von a. frei von Rinde ist,
 oder
+Thuja L. und Taxus L., ausser Holz in
 b. bei geeigneter Temperatur/Zeit-Relation bis
+Form von:
 auf einen Feuchtigkeitsgehalt von weniger
+– Plättchen, Schnitzeln, Sägespänen,
 als 20 % TS kammergetrocknet worden ist
-(Kiln-drying); dies muss dadurch nachgewiesen werden, dass die Markierung «Kilndried», «KD» oder eine andere international
-anerkannte Markierung nach üblichem
+Holzabfällen oder Holzausschuss
+(Kiln-drying); dies muss dadurch nachge(ganz oder teilweise von diesen Nawiesen werden, dass die Markierung «Kilndelbäumen gewonnen),
+– Verpackungsmaterial aus Holz in
+dried», «KD» oder eine andere international
+Form von Kisten, Kistchen, Veranerkannte Markierung nach üblichem
+schlägen, Trommeln und ähnlichen
 Handelsbrauch auf dem Holz oder jeglicher
+Verpackungsmitteln, Flachpaletten,
 Umhüllung angebracht wird,
 oder
-c. sachgerecht auf eine Mindesttemperatur
+Boxpaletten und anderen Ladungsc. sachgerecht auf eine Mindesttemperatur
+trägern, Palettenaufsatzwänden
 von 56 °C für mindestens 30 Minuten ohne
-Unterbrechung im gesamten Holzquerschnitt (einschliesslich des Holzkerns)
-erhitzt worden ist; dies muss dadurch nachgewiesen werden, dass die Markierung
-«HT» nach üblichem Handelsbrauch auf
+sowie Staumaterial, ob tatsächlich
+Unterbrechung im gesamten Holzbeim Transport von Gegenständen
+querschnitt (einschliesslich des Holzkerns)
+aller Art eingesetzt oder nicht, auserhitzt worden ist; dies muss dadurch nachgenommen Staumaterial zur Stütgewiesen werden, dass die Markierung
+zung von Holzsendungen, das aus
+Holz besteht, das in Art und Qualität «HT» nach üblichem Handelsbrauch auf
 dem Holz oder jeglicher Umhüllung und in
-dem Pflanzenschutzzeugnis nach Artikel 11
-dieser Verordnung angegeben wird,
+sowie in seinem phytosanitären Zudem Pflanzenschutzzeugnis nach Artikel 11
+stand dem Holz in der Sendung entdieser Verordnung angegeben wird,
+spricht,
 oder
-d. sachgerecht gemäss einer vom BAFU
-zugelassenen Spezifikation begast worden
-
-46
+auch Holz ohne seine natürliche Oberflächenrundung, mit Ursprung in Kana- d. sachgerecht gemäss einer vom BAFU
 
 916.20
 
 Pflanzenschutzverordnung
 
-1.5
-
 Waren
 
 Besondere Anforderungen
 
-Kanada, China, Japan, der Republik
-Korea, Mexiko, Taiwan und den USA,
-wo das Auftreten von Bursaphelenchus xylophilus (Steiner et Bührer)
-Nickle et al. bekannt ist
+da, China, Japan, der Republik Korea,
+Mexiko, Taiwan und den USA, wo das
+Auftreten von Bursaphelenchus xylophilus (Steiner et Bührer) Nickle et al. bekannt ist
 
+1.5
+
+zugelassenen Spezifikation begast worden
 ist; dies muss dadurch nachgewiesen werden, dass in dem Pflanzenschutzzeugnis
 nach Artikel 11 dieser Verordnung der
 Wirkstoff, die Mindesttemperatur des Holzes, die Dosierung (g/m3) und die Expositionsdauer (h) angegeben werden,
@@ -3674,28 +3611,42 @@ werden, dass in dem Pflanzenschutzzeugnis
 nach Artikel 11 dieser Verordnung der
 Wirkstoff, der Druck (psi oder kPa) und die
 Konzentration (%) angegeben werden.
-Amtliche Erklärung, dass das Holz
-a. aus Gebieten stammt, die bekanntermassen
+Gegebenenfalls in den HS-Codes von Amtliche Erklärung, dass das Holz
+Anhang 5 Teil B aufgeführtes Holz von a. aus Gebieten stammt, die bekanntermassen
+Nadelbäumen (Coniferales), ausser Holz
 frei sind von
+in Form von:
 – Monochamus spp. (aussereuropäische
+– Plättchen, Schnitzeln, Sägespänen,
 Populationen),
+Holzabfällen oder Holzausschuss
 – Pissodes spp. (aussereuropäische
-Populationen),
+(ganz oder teilweise von diesen NaPopulationen),
+delbäumen gewonnen),
 – Scolytidae (aussereuropäische
+– Verpackungsmaterial aus Holz in
 Populationen);
-der Name des Gebiets wird unter der
-Rubrik «Ursprungsort» in dem Pflanzenschutzzeugnis nach Artikel 11 dieser Verordnung vermerkt,
+Form von Kisten, Kistchen, Verder Name des Gebiets wird unter der
+schlägen, Trommeln und ähnlichen
+Rubrik «Ursprungsort» in dem PflanzenVerpackungsmitteln, Flachpaletten,
+schutzzeugnis nach Artikel 11 dieser VerBoxpaletten und anderen Ladungsordnung vermerkt,
+trägern, Palettenaufsatzwänden
 oder
-b. rindenfrei und frei von Wurmlöchern ist,
+so_wie Staumaterial, ob tatsächlich b. rindenfrei und frei von Wurmlöchern ist,
+beim Transport von Gegenständen
 die von der Gattung Monochamus spp.
-(aussereuropäische Populationen) verursacht werden und zu diesem Zweck als
+aller Art eingesetzt oder nicht, aus(aussereuropäische Populationen) verurgenommen Staumaterial zur Stütsacht werden und zu diesem Zweck als
+zung von Holzsendungen, das aus
 Wurmlöcher mit einem Durchmesser von
-mehr als 3 mm definiert werden,
+Holz besteht, das in Art und Qualität mehr als 3 mm definiert werden,
+so_wie in seinem phytosanitären
 oder
-c. bei geeigneter Temperatur/Zeit-Relation bis
+Zustand dem Holz in der Sendung c. bei geeigneter Temperatur/Zeit-Relation bis
+entspricht,
 auf einen Feuchtigkeitsgehalt von weniger
 als 20 % TS kammergetrocknet worden ist
-(Kiln-drying); dies muss dadurch nachgewiesen werden, dass die Markierung «Kilndried», «K.D.» oder eine andere international anerkannte Markierung nach üblichem
+auch Holz ohne seine natürliche Ober(Kiln-drying); dies muss dadurch nachgeflächenrundung mit Ursprung in Russwiesen werden, dass die Markierung «Kilnland, Kasachstan und der Türkei
+dried», «K.D.» oder eine andere international anerkannte Markierung nach üblichem
 Handelsbrauch auf dem Holz oder jeglicher
 Umhüllung angebracht wird,
 oder
@@ -3707,27 +3658,6 @@ dem Holz oder jeglicher Umhüllung und in
 dem Pflanzenschutzzeugnis nach Artikel 11
 dieser Verordnung angegeben wird,
 oder
-e. sachgerecht gemäss einer vom BAFU
-
-Gegebenenfalls in den HS-Codes von
-Anhang 5 Teil B aufgeführtes Holz
-von Nadelbäumen (Coniferales),
-ausser Holz in Form von:
-– Plättchen, Schnitzeln, Sägespänen,
-Holzabfällen oder Holzausschuss
-(ganz oder teilweise von diesen
-Nadelbäumen gewonnen),
-– Verpackungsmaterial aus Holz in
-Form von Kisten, Kistchen, Verschlägen, Trommeln und ähnlichen
-Verpackungsmitteln, Flachpaletten, Boxpaletten und anderen Ladungsträgern, Palettenaufsatzwänden sowie Staumaterial, ob
-tatsächlich beim Transport von
-Gegenständen aller Art eingesetzt
-oder nicht, ausgenommen Staumaterial zur Stützung von Holzsendungen, das aus Holz besteht, das
-in Art und Qualität sowie in seinem phytosanitären Zustand dem
-Holz in der Sendung entspricht,
-auch Holz ohne seine natürliche
-Oberflächenrundung mit Ursprung in
-Russland, Kasachstan und der Türkei
 
 47
 
@@ -3739,36 +3669,11 @@ Waren
 
 48
 
-Gegebenenfalls in den HS-Codes von
-Anhang 5 Teil B aufgeführtes Holz
-von Nadelbäumen (Coniferales),
-ausser Holz in Form von:
-– Plättchen, Schnitzeln, Sägespänen,
-Holzabfällen oder Holzausschuss
-(ganz oder teilweise von diesen
-Nadelbäumen gewonnen),
-– Verpackungsmaterial aus Holz in
-Form von Kisten, Kistchen, Verschlägen, Trommeln und ähnlichen
-Verpackungsmitteln, Flachpaletten, Boxpaletten und anderen Ladungsträgern, Palettenaufsatzwänden sowie Staumaterial, ob
-tatsächlich beim Transport von
-Gegenständen aller Art eingesetzt
-oder nicht, ausgenommen Staumaterial zur Stützung von Holzsendungen, das aus Holz besteht, das
-in Art und Qualität sowie in seinem phytosanitären Zustand dem
-Holz in der Sendung entspricht,
-auch Holz ohne seine natürliche
-Oberflächenrundung, mit Ursprung in
-anderen Drittstaaten als
-– Russland, Kasachstan und der
-Türkei,
-– europäischen Drittstaaten,
-– Kanada, China, Japan, der Republik Korea, Mexiko, Taiwan und
-den USA, wo das Auftreten von
-Bursaphelenchus xylophilus (Steiner et Bührer) Nickle et al. bekannt ist
-
 Landwirtschaftliche Produktion
 
 Besondere Anforderungen
 
+e. sachgerecht gemäss einer vom BAFU
 zugelassenen Spezifikation begast worden
 ist; dies muss dadurch nachgewiesen werden, dass in dem Pflanzenschutzzeugnis
 nach Artikel 11 dieser Verordnung der
@@ -3779,36 +3684,52 @@ werden, dass in dem Pflanzenschutzzeugnis
 nach Artikel 11 dieser Verordnung der
 Wirkstoff, der Druck (psi oder kPa) und die
 Konzentration (%) angegeben werden.
-Amtliche Erklärung, dass das Holz
-a. rindenfrei und frei von Wurmlöchern ist,
+Gegebenenfalls in den HS-Codes von Amtliche Erklärung, dass das Holz
+Anhang 5 Teil B aufgeführtes Holz von a. rindenfrei und frei von Wurmlöchern ist,
+Nadelbäumen (Coniferales), ausser Holz
 die von der Gattung Monochamus spp.
-(aussereuropäische Populationen) verursacht werden und zu diesem Zweck als
+in Form von:
+(aussereuropäische Populationen) verur– Plättchen, Schnitzeln, Sägespänen,
+sacht werden und zu diesem Zweck als
+Holzabfällen oder Holzausschuss
 Wurmlöcher mit einem Durchmesser von
-mehr als 3 mm definiert werden,
+(ganz oder teilweise von diesen Namehr als 3 mm definiert werden,
+delbäumen gewonnen),
 oder
-b. bei geeigneter Temperatur/Zeit-Relation bis
-auf einen Feuchtigkeitsgehalt von weniger
+– Verpackungsmaterial aus Holz in b. bei geeigneter Temperatur/Zeit-Relation bis
+Form von Kisten, Kistchen, Verauf einen Feuchtigkeitsgehalt von weniger
+schlägen, Trommeln und ähnlichen
 als 20 % TS kammergetrocknet worden ist
-(Kiln-drying); dies muss dadurch nachgewiesen werden, dass die Markierung «Kilndried», «K.D.» oder eine andere international anerkannte Markierung nach üblichem
+Verpackungsmitteln, Flachpaletten,
+(Kiln-drying); dies muss dadurch nachgeBoxpaletten und anderen Ladungswiesen werden, dass die Markierung «Kilnträgern, Palettenaufsatzwänden sodried», «K.D.» oder eine andere internatiowie Staumaterial, ob tatsächlich
+nal anerkannte Markierung nach üblichem
+beim Transport von Gegenständen
 Handelsbrauch auf dem Holz oder jeglicher
-Umhüllung angebracht wird,
-oder
-c. sachgerecht gemäss einer vom BAFU
-zugelassenen Spezifikation begast worden
-ist; dies muss dadurch nachgewiesen werden, dass in dem Pflanzenschutzzeugnis
+aller Art eingesetzt oder nicht, ausUmhüllung angebracht wird,
+genommen Staumaterial zur Stütoder
+zung von Holzsendungen, das aus c. sachgerecht gemäss einer vom BAFU
+Holz besteht, das in Art und Qualität zugelassenen Spezifikation begast worden
+sowie in seinem phytosanitären Zuist; dies muss dadurch nachgewiesen werstand dem Holz in der Sendung entden, dass in dem Pflanzenschutzzeugnis
+spricht,
 nach Artikel 11 dieser Verordnung der
-Wirkstoff, die Mindesttemperatur des Holzes, die Dosierung (g/m3) und die Expositionsdauer (h) angegeben werden,
+Wirkstoff, die Mindesttemperatur des Holauch Holz ohne seine natürliche Oberzes, die Dosierung (g/m3) und die Expositiflächenrundung, mit Ursprung in andeonsdauer (h) angegeben werden,
+ren Drittstaaten als
 oder
-d. sachgerecht mit einem vom BAFU zugelassenen Produkt kesseldruckimprägniert worden ist; dies muss dadurch nachgewiesen
+– Russland, Kasachstan und der Türd. sachgerecht mit einem vom BAFU zugelaskei,
+senen Produkt kesseldruckimprägniert wor– europäischen Drittstaaten,
+den ist; dies muss dadurch nachgewiesen
+– Kanada, China, Japan, der Republik
 werden, dass in dem Pflanzenschutzzeugnis
+Korea, Mexiko, Taiwan und den
 nach Artikel 11 dieser Verordnung der
-Wirkstoff, der Druck (psi oder kPa) und die
+USA, wo das Auftreten von BursaWirkstoff, der Druck (psi oder kPa) und die
+phelenchus xylophilus (Steiner et
 Konzentration (%) angegeben werden,
+Bührer) Nickle et al. bekannt ist
 oder
 e. sachgerecht auf eine Mindesttemperatur
 von 56 °C für mindestens 30 Minuten ohne
 Unterbrechung im gesamten Holzquerschnitt (einschliesslich des Holzkerns) erhitzt worden ist; dies muss dadurch nachgewiesen werden, dass die Markierung
-«HT» nach üblichem Handelsbrauch auf
 
 916.20
 
@@ -3816,26 +3737,41 @@ Pflanzenschutzverordnung
 
 Waren
 
+1.7
+
+2.
+
+49
+
 Besondere Anforderungen
 
+«HT» nach üblichem Handelsbrauch auf
 dem Holz oder jeglicher Umhüllung und in
 dem Pflanzenschutzzeugnis nach Artikel 11
 dieser Verordnung angegeben wird.
-Amtliche Feststellung, dass das Holz
-a. aus Gebieten stammt, die als frei von
-– Monochamus spp. (aussereuropäische
-Populationen),
+Gegebenenfalls in den HS-Codes von Amtliche Feststellung, dass das Holz
+Anhang 5 Teil B aufgeführtes Holz in a. aus Gebieten stammt, die als frei von
+Form von Plättchen, Schnitzeln, Säge– Monochamus spp. (aussereuropäische
+spänen, Holzabfällen oder HolzPopulationen),
+ausschuss, das ganz oder teilweise von
 – Pissodes spp. (aussereuropäische
+Nadelbäumen (Coniferales) gewonnen
 Populationen),
+wurde, mit Ursprung in:
 – Scolytidae (aussereuropäische
-Populationen);
+– Russland, Kasachstan und der TürPopulationen);
+kei,
 bekannt sind. Der Name des Gebiets wird
-unter der Rubrik «Ursprungsort» in dem
+– anderen aussereuropäischen Länunter der Rubrik «Ursprungsort» in dem
+dern als Kanada, China, Japan, der
 Pflanzenschutzzeugnis nach Artikel 11
+Republik Korea, Mexiko, Taiwan
 dieser Verordnung vermerkt,
+und den USA, Ländern, in denen
 oder
-b. aus entrindetem Rundholz hergestellt
-worden ist,
+das Auftreten von Bursaphelenchus b. aus entrindetem Rundholz hergestellt
+xylophilus (Steiner & Bührer) Nickworden ist,
+le et al. bekannt ist
 oder
 c. einer künstlichen Trocknung bei geeigneter
 Temperatur/Zeit-Relation bis auf einen
@@ -3854,44 +3790,19 @@ e. sachgerecht auf eine Mindesttemperatur
 von 56 °C für mindestens 30 Minuten ohne
 Unterbrechung im gesamten Holzquerschnitt (einschliesslich des Holzkerns) erhitzt worden ist; Letzteres ist in dem Pflanzenschutzzeugnis nach Artikel 11 dieser
 Verordnung anzugeben.
-Das Verpackungsmaterial aus Holz muss
+Verpackungsmaterial aus Holz in Form Das Verpackungsmaterial aus Holz muss
 – einer der zugelassenen Behandlungen
-gemäss Anhang I des Internationalen Standards für phytosanitäre Massnahmen Nr. 15
-der FAO38 «Regelungen für Holzverpackungsmaterial im internationalen Handel»
-unterzogen worden sein
-und
+von Kisten, Kistchen, Verschlägen,
+gemäss Anhang I des Internationalen StanTrommeln und ähnlichen Verpackungsdards für phytosanitäre Massnahmen Nr. 15
+mitteln, Flachpaletten, Boxpaletten und
+der FAO49 «Regelungen für Holzverpaanderen Ladungsträgern, Palettenaufckungsmaterial im internationalen Handel»
+satzwänden sowie Staumaterial, ob tatunterzogen worden sein
+sächlich beim Transport von Gegenstänund
+den aller Art eingesetzt oder nicht,
 – eine Markierung gemäss Anhang II dieses
+ausgenommen Rohholz von 6 mm
 Internationalen Standards aufweisen, aus
-der hervorgeht, dass das Verpackungs-
-
-1.7
-
-Gegebenenfalls in den HS-Codes von
-Anhang 5 Teil B aufgeführtes Holz in
-Form von Plättchen, Schnitzeln,
-Sägespänen, Holzabfällen oder Holzausschuss, das ganz oder teilweise von
-Nadelbäumen (Coniferales) gewonnen
-wurde, mit Ursprung in:
-– Russland, Kasachstan und der
-Türkei,
-– anderen aussereuropäischen
-Ländern als Kanada, China, Japan,
-der Republik Korea, Mexiko, Taiwan und den USA, Ländern, in
-denen das Auftreten von Bursaphelenchus xylophilus (Steiner &
-Bührer) Nickle et al. bekannt ist
-
-2.
-
-Verpackungsmaterial aus Holz in
-Form von Kisten, Kistchen, Verschlägen, Trommeln und ähnlichen Verpackungsmitteln, Flachpaletten, Boxpaletten und anderen Ladungsträgern,
-Palettenaufsatzwänden sowie Staumaterial, ob tatsächlich beim Transport
-von Gegenständen aller Art eingesetzt
-oder nicht, ausgenommen Rohholz
-von 6 mm Stärke oder weniger,
-verarbeitetes Holz, das unter Verwen-
-
-38
-
+Stär_ke oder weniger, verarbeitetes
 Guidelines for regulating wood packaging material in international trade. Dieses Dokument kann unter folgender Adresse eingesehen werden:
 www.fao.org/docrep/010/a0785e/a0785e00.HTM
 
@@ -3909,59 +3820,36 @@ Waren
 
 50
 
-dung von Leim, Hitze und Druck oder
-einer Kombination davon hergestellt
-wurde, sowie Staumaterial zur Stützung von Holzsendungen, das aus
-Holz besteht, das in Art und Qualität
-sowie in seinem phytosanitären
-Zustand dem Holz in der Sendung
-entspricht, mit Ursprung in Drittstaaten
-Holz von Acer saccharum Marsh.,
-auch ohne seine natürliche Oberflächenrundung, ausser Holz in Form
-von
-– Holz zur Furnierherstellung,
-– Plättchen, Schnitzeln, Sägespänen,
-Holzabfällen oder Holzausschuss,
-– Verpackungsmaterial aus Holz in
-Form von Kisten, Kistchen, Verschlägen, Trommeln und ähnlichen
-Verpackungsmitteln, Flachpaletten, Boxpaletten und anderen Ladungsträgern, Palettenaufsatzwänden sowie Staumaterial, ob
-tatsächlich beim Transport von
-Gegenständen aller Art eingesetzt
-oder nicht, ausgenommen Staumaterial zur Stützung von Holzsendungen, das aus Holz besteht, das
-in Art und Qualität sowie in seinem phytosanitären Zustand dem
-Holz in der Sendung entspricht
-mit Ursprung in den USA und Kanada
-Holz von Acer saccharum Marsh., zur
-Furnierherstellung, mit Ursprung in
-den USA und Kanada
-
-Gegebenenfalls in den HS-Codes von
-Anhang 5 Teil B aufgeführtes Holz
-von Fraxinus L., Juglans ailantifolia
-Carr., Juglans mandshurica Maxim.,
-Ulmus davidiana Planch. und Pterocarya rhoifolia Siebold & Zucc.,
-ausser Holz in Form von
-– Plättchen, Schnitzeln, Sägespänen,
-Holzabfällen oder Holzausschuss
-
 Landwirtschaftliche Produktion
 
 Besondere Anforderungen
 
-material aus Holz einer zugelassenen phytosanitären Behandlung im Einklang mit
+Holz, das unter Verwendung von Leim,
+der hervorgeht, dass das VerpackungsHitze und Druck oder einer Kombination material aus Holz einer zugelassenen phydavon hergestellt wurde, sowie Staumatosanitären Behandlung im Einklang mit
+terial zur Stützung von Holzsendungen,
 diesem Standard unterzogen wurde.
-
-Amtliche Feststellung, dass das Holz einer
-künstlichen Trocknung bei geeigneter Temperatur/Zeit-Relation bis auf einen Feuchtigkeitsgehalt von weniger als 20 % TS unterzogen
-worden ist; dies muss dadurch nachgewiesen
-werden, dass die Markierung «Kiln-dried»,
-«KD» oder eine andere international anerkannte Markierung nach üblichem Handelsbrauch
-auf dem Holz oder jeglicher Umhüllung
-angebracht wird.
-
-Amtliche Feststellung, dass das Holz aus
-Gebieten stammt, die als frei von Ceratocystis
+das aus Holz besteht, das in Art und
+Qualität sowie in seinem phytosanitären
+Zustand dem Holz in der Sendung entspricht, mit Ursprung in Drittstaaten
+Holz von Acer saccharum Marsh., auch Amtliche Feststellung, dass das Holz einer
+ohne seine natürliche Oberflächenrun- künstlichen Trocknung bei geeigneter Temperatur/Zeit-Relation bis auf einen Feuchtigkeitsdung, ausser Holz in Form von
+gehalt von weniger als 20 % TS unterzogen
+– Holz zur Furnierherstellung,
+– Plättchen, Schnitzeln, Sägespänen, worden ist; dies muss dadurch nachgewiesen
+Holzabfällen oder Holzausschuss, werden, dass die Markierung «Kiln-dried»,
+– Verpackungsmaterial aus Holz in «KD» oder eine andere international anerkannte Markierung nach üblichem Handelsbrauch
+Form von Kisten, Kistchen, Verschlägen, Trommeln und ähnlichen auf dem Holz oder jeglicher Umhüllung
+Verpackungsmitteln, Flachpaletten, angebracht wird.
+Boxpaletten und anderen Ladungsträgern, Palettenaufsatzwänden sowie Staumaterial, ob tatsächlich
+beim Transport von Gegenständen
+aller Art eingesetzt oder nicht, ausgenommen Staumaterial zur Stützung von Holzsendungen, das aus
+Holz besteht, das in Art und Qualität
+sowie in seinem phytosanitären Zustand dem Holz in der Sendung entspricht
+mit Ursprung in den USA und Kanada
+Holz von Acer saccharum Marsh., zur Amtliche Feststellung, dass das Holz aus
+Furnierherstellung, mit Ursprung in den Gebieten stammt, die als frei von Ceratocystis
 virescens (Davidson) Moreau bekannt sind,
+USA und Kanada
 und es dazu bestimmt ist, zur Furnierherstellung verwendet zu werden.
 Amtliche Feststellung, dass das Holz
 a. seinen Ursprung in einem Gebiet hat, das
@@ -3970,17 +3858,82 @@ planipennis Fairmaire anerkannt wurde;
 oder
 b. bis zur völligen Beseitigung der Rundungen
 abgeviert wurde.
-Amtliche Feststellung, dass
-a. das Holz seinen Ursprung in einem Gebiet
+Gegebenenfalls in den HS-Codes von Amtliche Feststellung, dass
+Anhang 5 Teil B aufgeführtes Holz von a. das Holz seinen Ursprung in einem Gebiet
+Fraxinus L., Juglans ailantifolia Carr.,
 hat, das vom BAFU als frei von Agrilus
+Juglans mandshurica Maxim., Ulmus
 planipennis Fairmaire anerkannt ist; der
-Name des Gebiets ist in dem Pflanzenschutzzeugnis nach Artikel 11 dieser Verordnung aufzuführen
+davidiana Planch. und Pterocarya
+Name des Gebiets ist in dem Pflanzenrhoifolia Siebold & Zucc., ausser Holz
+schutzzeugnis nach Artikel 11 dieser Verin Form von
+ordnung aufzuführen
+– Plättchen, Schnitzeln, Sägespänen,
 oder
-b. die Rinde und mindestens 2,5 cm des
+Holzabfällen oder Holzausschuss b. die Rinde und mindestens 2,5 cm des
+(ganz oder teilweise von diesen
+äusseren Splintholzes in einer von der nati-
 
 916.20
 
 Pflanzenschutzverordnung
+
+Waren
+
+Besondere Anforderungen
+
+Bäumen gewonnen),
+onalen Pflanzenschutzorganisation zugelasVerpackungsmaterial aus Holz in
+senen und überwachten Einrichtung entfernt
+Form von Kisten, Kistchen, Verwurden,
+schlägen, Trommeln und ähnlichen
+oder
+Verpackungsmitteln, Flachpaletten, c. das Holz mit ionisierenden Strahlen behanBoxpaletten und anderen Ladungsdelt wurde, bis im gesamten Holz eine
+trägern, Palettenaufsatzwänden soMindestdosis von 1 kGy absorbiert war.
+wie Staumaterial, ob tatsächlich
+beim Transport von Gegenständen
+aller Art eingesetzt oder nicht, ausgenommen Staumaterial zur Stützung von Holzsendungen, das aus
+Holz besteht, das in Art und Qualität
+sowie in seinem phytosanitären Zustand dem Holz in der Sendung entspricht,
+auch Holz ohne seine natürliche Oberflächenrundung sowie aus unbehandeltem Holz gefertigte Möbel und sonstige
+Gegenstände mit Ursprung in Kanada,
+China, der Demokratischen Volksrepublik Korea, Japan, der Mongolei, der Republik Korea, Russland, Taiwan und den
+USA
+Gegebenenfalls in den HS-Codes von Amtliche Feststellung, dass das Holz seinen
+Anhang 5 Teil B aufgeführtes Holz in Ursprung in einem Gebiet hat, das vom BAFU
+Form von Plättchen, Schnitzeln, Säge- als frei von Agrilus planipennis Fairmaire
+anerkannt ist. Der Name des Gebiets ist in dem
+spänen, Holzabfällen oder HolzausPflanzenschutzzeugnis nach Artikel 11 dieser
+schuss, das ganz oder teilweise aus
+Fraxinus L., Juglans ailantifolia Carr., Verordnung aufzuführen.
+Juglans mandshurica Maxim., Ulmus
+davidiana Planch. und Pterocarya
+rhoifolia Siebold & Zucc. mit Ursprung
+in Kanada, China, der Demokratischen
+Volksrepublik Korea, Japan, der Mongolei, der Republik Korea, Russland, Taiwan und den USA gewonnen wurde
+Gegebenenfalls in den HS-Codes von Amtliche Feststellung, dass die Rinde ihren
+Anhang 5 Teil B aufgeführte lose Rinde Ursprung in einem Gebiet hat, das vom BAFU
+und Gegenstände aus Rinde von Fraxi- als frei von Agrilus planipennis Fairmaire
+nus L., Juglans ailantifolia Carr., Jug- anerkannt ist. Der Name des Gebiets ist in dem
+lans mandshurica Maxim., Ulmus davi- Pflanzenschutzzeugnis nach Artikel 11 dieser
+diana Planch. und Pterocarya rhoifolia Verordnung aufzuführen.
+Siebold & Zucc. mit Ursprung in Kanada, China, der Demokratischen Volksrepublik Korea, Japan, der Mongolei, der
+Republik Korea, Russland, Taiwan und
+den USA
+Amtliche Feststellung, dass das Holz
+Holz von Quercus L., ausser Holz in
+a. bis zur völligen Beseitigung der Rundungen
+Form von:
+abgeviert wurde
+– Plättchen, Schnitzeln, Sägespänen,
+oder
+Holzabfällen oder Holzausschuss,
+– Fässern, Trögen, Bottichen, Kübeln b. rindenfrei ist und der Feuchtigkeitsgehalt
+und anderen Böttcherwaren und Tei- des Holzes 20 %, ausgedrückt in Prozent
+der Trockenmasse, nicht übersteigt,
+len davon, einschliesslich Fassstäben, wenn nachgewiesen werden
+oder
+–
 
 2.4
 
@@ -3988,85 +3941,11 @@ Pflanzenschutzverordnung
 
 3.
 
-Waren
-
-Besondere Anforderungen
-
-(ganz oder teilweise von diesen
-Bäumen gewonnen),
-– Verpackungsmaterial aus Holz in
-Form von Kisten, Kistchen, Verschlägen, Trommeln und ähnlichen
-Verpackungsmitteln, Flachpaletten, Boxpaletten und anderen Ladungsträgern, Palettenaufsatzwänden sowie Staumaterial, ob
-tatsächlich beim Transport von
-Gegenständen aller Art eingesetzt
-oder nicht, ausgenommen Staumaterial zur Stützung von Holzsendungen, das aus Holz besteht, das
-in Art und Qualität sowie in seinem phytosanitären Zustand dem
-Holz in der Sendung entspricht,
-auch Holz ohne seine natürliche
-Oberflächenrundung sowie aus unbehandeltem Holz gefertigte Möbel und
-sonstige Gegenstände mit Ursprung in
-Kanada, China, der Demokratischen
-Volksrepublik Korea, Japan, der
-Mongolei, der Republik Korea,
-Russland, Taiwan und den USA
-Gegebenenfalls in den HS-Codes von
-Anhang 5 Teil B aufgeführtes Holz in
-Form von Plättchen, Schnitzeln,
-Sägespänen, Holzabfällen oder Holzausschuss, das ganz oder teilweise aus
-Fraxinus L., Juglans ailantifolia Carr.,
-Juglans mandshurica Maxim., Ulmus
-davidiana Planch. und Pterocarya
-rhoifolia Siebold & Zucc. mit Ursprung in Kanada, China, der Demokratischen Volksrepublik Korea,
-Japan, der Mongolei, der Republik
-Korea, Russland, Taiwan und den
-USA gewonnen wurde
-Gegebenenfalls in den HS-Codes von
-Anhang 5 Teil B aufgeführte lose
-Rinde und Gegenstände aus Rinde von
-Fraxinus L., Juglans ailantifolia Carr.,
-Juglans mandshurica Maxim., Ulmus
-davidiana Planch. und Pterocarya
-rhoifolia Siebold & Zucc. mit Ursprung in Kanada, China, der Demokratischen Volksrepublik Korea,
-Japan, der Mongolei, der Republik
-Korea, Russland, Taiwan und den
-USA
-Holz von Quercus L., ausser Holz in
-Form von:
-– Plättchen, Schnitzeln, Sägespänen,
-Holzabfällen oder Holzausschuss,
-– Fässern, Trögen, Bottichen,
-Kübeln und anderen Böttcherwa-
-
-äusseren Splintholzes in einer von der nationalen Pflanzenschutzorganisation zugelassenen und überwachten Einrichtung entfernt
-wurden,
-oder
-c. das Holz mit ionisierenden Strahlen behandelt wurde, bis im gesamten Holz eine
-Mindestdosis von 1 kGy absorbiert war.
-
-Amtliche Feststellung, dass das Holz seinen
-Ursprung in einem Gebiet hat, das vom BAFU
-als frei von Agrilus planipennis Fairmaire
-anerkannt ist. Der Name des Gebiets ist in dem
-Pflanzenschutzzeugnis nach Artikel 11 dieser
-Verordnung aufzuführen.
-
-Amtliche Feststellung, dass die Rinde ihren
-Ursprung in einem Gebiet hat, das vom BAFU
-als frei von Agrilus planipennis Fairmaire
-anerkannt ist. Der Name des Gebiets ist in dem
-Pflanzenschutzzeugnis nach Artikel 11 dieser
-Verordnung aufzuführen.
-
-Amtliche Feststellung, dass das Holz
-a. bis zur völligen Beseitigung der Rundungen
-abgeviert wurde
-oder
-b. rindenfrei ist und der Feuchtigkeitsgehalt
-des Holzes 20 %, ausgedrückt in Prozent
-
 51
 
 916.20
+
+Waren
 
 4.1
 
@@ -4076,73 +3955,61 @@ des Holzes 20 %, ausgedrückt in Prozent
 
 Landwirtschaftliche Produktion
 
-Waren
-
 Besondere Anforderungen
 
-ren und Teilen davon, einschliesslich Fassstäben, wenn nachgewiesen werden kann, dass das Holz
-unter Anwendung einer Erhitzung
-auf eine Mindesttemperatur von
-176 °C für 20 Minuten verarbeitet
-oder hergestellt worden ist,
-– Verpackungsmaterial aus Holz in
-Form von Kisten, Kistchen, Verschlägen, Trommeln und ähnlichen
-Verpackungsmitteln, Flachpaletten, Boxpaletten und anderen Ladungsträgern, Palettenaufsatzwänden sowie Staumaterial, ob
-tatsächlich beim Transport von
-Gegenständen aller Art eingesetzt
-oder nicht, ausgenommen Staumaterial zur Stützung von Holzsendungen, das aus Holz besteht, das
-in Art und Qualität sowie in seinem phytosanitären Zustand dem
-Holz in der Sendung entspricht,
-auch Holz ohne seine natürliche
-Oberflächenrundung, mit Ursprung in
-den USA
-Gegebenenfalls in den HS-Codes von
-Anhang 5 Teil B aufgeführtes Holz
-von Betula L., ausser Holz in Form
-von:
-– Plättchen, Schnitzeln, Sägespänen,
-Holzabfällen oder Holzausschuss
-(ganz oder teilweise von diesen
-Bäumen gewonnen),
-– Verpackungsmaterial aus Holz in
-Form von Kisten, Kistchen, Verschlägen, Trommeln und ähnlichen
-Verpackungsmitteln, Flachpaletten, Boxpaletten und anderen Ladungsträgern, Palettenaufsatzwänden sowie Staumaterial, ob tatsächlich beim Transport von Gegenständen aller Art eingesetzt
-oder nicht, ausgenommen Staumaterial zur Stützung von Holzsendungen, das aus Holz besteht, das
-in Art und Qualität sowie in seinem phytosanitären Zustand dem
-Holz in der Sendung entspricht,
-auch Holz ohne seine natürliche Oberflächenrundung sowie aus unbehandeltem Holz gefertigte Möbel und sonstige Gegenstände, mit Ursprung in Kanada und den USA, wo das Auftreten
-von Agrilus anxius Gory bekannt ist
-Gegebenenfalls in den HS-Codes von
-Anhang 5 Teil B aufgeführtes Holz in
-Form von Plättchen, Schnitzeln,
-
-der Trockenmasse, nicht übersteigt,
+kann, dass das Holz unter Anwen- c. rindenfrei ist und mit Hilfe einer geeigneten
+dung einer Erhitzung auf eine MinHeissluft- oder Heisswasserbehandlung dedesttemperatur von 176 °C für 20
+sinfiziertworden ist,
+Minuten verarbeitet oder hergestellt
 oder
-c. rindenfrei ist und mit Hilfe einer geeigneten
-Heissluft- oder Heisswasserbehandlung desinfiziertworden ist,
-oder
+worden ist,
 d. bei Schnittholz mit oder ohne Rindenreste
+– Verpackungsmaterial aus Holz in
 einer künstlichen Trocknung bei geeigneter
-Temperatur/Zeit-Relation bis auf einen
+Form von Kisten, Kistchen, VerTemperatur/Zeit-Relation bis auf einen
+schlägen, Trommeln und ähnlichen
 Feuchtigkeitsgehalt von weniger als 20 %
+Verpackungsmitteln, Flachpaletten,
 TS unterzogen worden ist; dies muss
-dadurch nachgewiesen werden, dass die
-Markierung «Kiln-dried», «KD» oder eine
+Boxpaletten und anderen Ladungsdadurch nachgewiesen werden, dass die
+trägern, Palettenaufsatzwänden soMarkierung «Kiln-dried», «KD» oder eine
+wie Staumaterial, ob tatsächlich
 andere international anerkannte Markierung
+beim Transport von Gegenständen
 nach üblichem Handelsbrauch auf dem
-Holz oder jeglicher Umhüllung angebracht
-wird.
-
-Amtliche Feststellung, dass
-a. die Rinde und mindestens 2,5 cm des
-äusseren Splintholzes in einer von der nationalen Pflanzenschutzorganisation zugelassenen und überwachten Einrichtung entfernt
+aller Art eingesetzt oder nicht, ausHolz oder jeglicher Umhüllung angebracht
+genommen Staumaterial zur Stütwird.
+zung von Holzsendungen, das aus
+Holz besteht, das in Art und Qualität
+sowie in seinem phytosanitären Zustand dem Holz in der Sendung entspricht,
+auch Holz ohne seine natürliche Oberflächenrundung, mit Ursprung in den
+USA
+Gegebenenfalls in den HS-Codes von Amtliche Feststellung, dass
+Anhang 5 Teil B aufgeführtes Holz von a. die Rinde und mindestens 2,5 cm des
+äusseren Splintholzes in einer von der natiBetula L., ausser Holz in Form von:
+onalen Pflanzenschutzorganisation zugelas– Plättchen, Schnitzeln, Sägespänen,
+senen und überwachten Einrichtung entfernt
+Holzabfällen oder Holzausschuss
 wurden,
+(ganz oder teilweise von diesen
 oder
-b. das Holz mit ionisierenden Strahlen behandelt wurde, bis im gesamten Holz eine
+Bäumen gewonnen),
+– Verpackungsmaterial aus Holz in b. das Holz mit ionisierenden Strahlen behanForm von Kisten, Kistchen, Verdelt wurde, bis im gesamten Holz eine
+schlägen, Trommeln und ähnlichen
 Mindestdosis von 1 kGy absorbiert war.
-
-Amtliche Feststellung, dass das Holz seinen
-Ursprung in einem Land hat, das bekanntermassen frei von Agrilus anxius Gory ist.
+Verpackungsmitteln, Flachpaletten,
+Boxpaletten und anderen Ladungsträgern, Palettenaufsatzwänden sowie Staumaterial, ob tatsächlich
+beim Transport von Gegenständen
+aller Art eingesetzt oder nicht, ausgenommen Staumaterial zur Stützung von Holzsendungen, das aus
+Holz besteht, das in Art und Qualität
+sowie in seinem phytosanitären Zustand dem Holz in der Sendung entspricht,
+auch Holz ohne seine natürliche Oberflächenrundung sowie aus unbehandeltem
+Holz gefertigte Möbel und sonstige Gegenstände, mit Ursprung in Kanada und
+den USA, wo das Auftreten von Agrilus
+anxius Gory bekannt ist
+Gegebenenfalls in den HS-Codes von Amtliche Feststellung, dass das Holz seinen
+Anhang 5 Teil B aufgeführtes Holz in Ursprung in einem Land hat, das bekannterForm von Plättchen, Schnitzeln, Säge- massen frei von Agrilus anxius Gory ist.
+spänen, Holzabfällen oder Holzausschuss, das ganz oder teilweise von Be-
 
 916.20
 
@@ -4158,76 +4025,59 @@ Waren
 
 7.1
 
-Sägespänen, Holzabfällen oder Holzausschuss, das ganz oder teilweise von
-Betula L. gewonnen wurde
-Gegebenenfalls in den HS-Codes von
-Anhang 5 Teil B aufgeführte Rinde
-und Gegenstände aus Rinde von
-Betula L., mit Ursprung in Kanada
-und den USA, wo das Auftreten von
-Agrilus anxius Gory bekannt ist
-Holz von Platanus L., ausgenommen
-in Form von:
-– Plättchen, Schnitzeln, Sägespänen,
-Holzabfällen oder Holzausschuss,
-– Verpackungsmaterial aus Holz in
-Form von Kisten, Kistchen, Verschlägen, Trommeln und ähnlichen
-Verpackungsmitteln, Flachpaletten, Boxpaletten und anderen Ladungsträgern, Palettenaufsatzwänden sowie Staumaterial, ob
-tatsächlich beim Transport von
-Gegenständen aller Art eingesetzt
-oder nicht, ausgenommen Staumaterial zur Stützung von Holzsendungen, das aus Holz besteht, das
-in Art und Qualität sowie in seinem phytosanitären Zustand dem
-Holz in der Sendung entspricht,
-auch Holz ohne seine natürliche
-Oberflächenrundung, mit Ursprung in
-den USA oder Armenien
-Holz von Populus L., ausgenommen
-in Form von:
-– Plättchen, Schnitzeln, Sägespänen,
-Holzabfällen oder Holzausschuss,
-– Verpackungsmaterial aus Holz in
-Form von Kisten, Kistchen, Verschlägen, Trommeln und ähnlichen
-Verpackungsmitteln, Flachpaletten, Boxpaletten und anderen
-Ladungsträgern, Palettenaufsatzwänden sowie Staumaterial, ob
-tatsächlich beim Transport von
-Gegenständen aller Art eingesetzt
-oder nicht, ausgenommen Staumaterial zur Stützung von Holzsendungen, das aus Holz besteht, das
-in Art und Qualität sowie in seinem phytosanitären Zustand dem
-Holz in der Sendung entspricht,
-auch Holz ohne seine natürliche Oberflächenrundung, mit Ursprung in Ländern des amerikanischen Kontinents
-Gegebenenfalls in den HS-Codes von
-Anhang 5 Teil B aufgeführtes Holz in
-Form von Plättchen, Schnitzeln, Säge-
-
 Besondere Anforderungen
 
-Amtliche Feststellung, dass die Rinde frei von
-Holz ist.
-
-Amtliche Feststellung, dass das Holz einer
-künstlichen Trocknung bei geeigneter Temperatur/Zeit-Relation bis auf einen Feuchtigkeitsgehalt von weniger als 20 % TS unterzogen
-worden ist; dies muss dadurch nachgewiesen
-werden, dass die Markierung «Kiln-dried»,
-«KD» oder eine andere international anerkannte Markierung nach üblichem Handelsbrauch auf dem Holz oder jeglicher Umhüllung
-angebracht wird.
-
-Amtliche Feststellung, dass das Holz
+tula L. gewonnen wurde
+Gegebenenfalls in den HS-Codes von Amtliche Feststellung, dass die Rinde frei von
+Anhang 5 Teil B aufgeführte Rinde und Holz ist.
+Gegenstände aus Rinde von Betula L.,
+mit Ursprung in Kanada und den USA,
+wo das Auftreten von Agrilus anxius Gory bekannt ist
+Holz von Platanus L., ausgenommen in Amtliche Feststellung, dass das Holz einer
+Form von:
+künstlichen Trocknung bei geeigneter Tempe– Plättchen, Schnitzeln, Sägespänen, ratur/Zeit-Relation bis auf einen FeuchtigkeitsHolzabfällen oder Holzausschuss, gehalt von weniger als 20 % TS unterzogen
+– Verpackungsmaterial aus Holz in worden ist; dies muss dadurch nachgewiesen
+Form von Kisten, Kistchen, Verwerden, dass die Markierung «Kiln-dried»,
+schlägen, Trommeln und ähnlichen «KD» oder eine andere international anerVerpackungsmitteln, Flachpaletten, kannte Markierung nach üblichem HandelsBoxpaletten und anderen Ladungs- brauch auf dem Holz oder jeglicher Umhüllung
+trägern, Palettenaufsatzwänden so- angebracht wird.
+wie Staumaterial, ob tatsächlich
+beim Transport von Gegenständen
+aller Art eingesetzt oder nicht, ausgenommen Staumaterial zur Stützung von Holzsendungen, das aus
+Holz besteht, das in Art und Qualität
+sowie in seinem phytosanitären Zustand dem Holz in der Sendung entspricht,
+auch Holz ohne seine natürliche Oberflächenrundung, mit Ursprung in den
+USA oder Armenien
+Holz von Populus L., ausgenommen in Amtliche Feststellung, dass das Holz
 – rindenfrei ist
+Form von:
 oder
-– einer künstlichen Trocknung bei geeigneter
+– Plättchen, Schnitzeln, Sägespänen,
+Holzabfällen oder Holzausschuss, – einer künstlichen Trocknung bei geeigneter
 Temperatur/Zeit-Relation bis auf einen
+– Verpackungsmaterial aus Holz in
 Feuchtigkeitsgehalt von weniger als 20 %
-TS unterzogen worden ist; dies muss
+Form von Kisten, Kistchen, VerTS unterzogen worden ist; dies muss
+schlägen, Trommeln und ähnlichen
 dadurch nachgewiesen werden, dass die
+Verpackungsmitteln, Flachpaletten,
 Markierung «Kiln-dried», «KD» oder eine
+Boxpaletten und anderen
 andere international anerkannte Markierung
-nach üblichem Handelsbrauch auf dem
-Holz oder jeglicher Umhüllung angebracht
-wird.
-
+Ladungsträgern, Palettenaufsatznach üblichem Handelsbrauch auf dem
+wänden sowie Staumaterial, ob tatHolz oder jeglicher Umhüllung angebracht
+sächlich beim Transport von Gegenwird.
+ständen aller Art eingesetzt oder
+nicht, ausgenommen Staumaterial
+zur Stützung von Holzsendungen,
+das aus Holz besteht, das in Art und
+Qualität sowie in seinem phytosanitären Zustand dem Holz in der Sendung entspricht,
+auch Holz ohne seine natürliche Oberflächenrundung, mit Ursprung in Ländern des amerikanischen Kontinents
 Amtliche Feststellung, dass das Holz
-a. aus entrindetem Rundholz hergestellt
-worden ist,
+Gegebenenfalls in den HS-Codes von
+a. aus entrindetem Rundholz hergeAnhang 5 Teil B aufgeführtes Holz in
+stellt worden ist,
+Form von Plättchen, Schnitzeln, Sägeoder
+spänen, Holzabfällen oder Holzaus-
 
 53
 
@@ -4237,31 +4087,48 @@ Waren
 
 Besondere Anforderungen
 
-spänen, Holzabfällen oder Holzausschuss, das ganz oder teilweise von
-– Acer saccharum Marsh., mit
-Ursprung in den USA und Kanada,
+schuss, das ganz oder teilweise von
+– Acer saccharum Marsh., mit Ursprung in den USA und Kanada,
 – Platanus L., mit Ursprung in den
 USA oder Armenien,
 – Populus L., mit Ursprung auf dem
 amerikanischen Kontinent gewonnen wurde
 
+7.2
+
+Gegebenenfalls in den HS-Codes von
+Anhang 5 Teil B aufgeführtes Holz in
+Form von Plättchen, Schnitzeln, Sägespänen, Holzabfällen oder Holzausschuss, das ganz oder teilweise von
+Quercus L. gewonnen wurde, mit Ursprung in den USA
+
+7.3
+
+Lose Rinde von Nadelbäumen
+(Coniferales) mit Ursprung in aussereuropäischen Ländern
+
+54
+
+Landwirtschaftliche Produktion
+
+b.
+
+einer künstlichen Trocknung bei geeigneter Temperatur/Zeit-Relation
+bis auf einen Feuchtigkeitsgehalt
+von weniger als 20 % TS unterzogen worden ist
 oder
-b. einer künstlichen Trocknung bei geeigneter
-Temperatur/Zeit-Relation bis auf einen
-Feuchtigkeitsgehalt von weniger als 20 %
-TS unterzogen worden ist
+c. einer sachgerechten Begasung gemäss einer vom BAFU zugelassenen Spezifikation unterzogen worden ist; dies muss dadurch
+nachgewiesen werden, dass in dem
+Pflanzenschutzzeugnis nach Artikel
+11 dieser Verordnung der Wirkstoff,
+die Mindesttemperatur des Holzes,
+die Dosierung (g/m3) und die Expositionsdauer (Std.) angegeben werden,
 oder
-c. einer sachgerechten Begasung gemäss einer
-vom BAFU zugelassenen Spezifikation unterzogen worden ist; dies muss dadurch
-nachgewiesen werden, dass in dem Pflanzenschutzzeugnis nach Artikel 11 dieser
-Verordnung der Wirkstoff, die Mindesttemperatur des Holzes, die Dosierung
-(g/m3) und die Expositionsdauer (Std.) angegeben werden,
-oder
-d. sachgerecht auf eine Mindesttemperatur
-von 56 °C für mindestens 30 Minuten ohne
-Unterbrechung im gesamten Holzquerschnitt (einschliesslich des Holzkerns)
-erhitzt worden ist; Letzteres ist in dem
-Pflanzenschutzzeugnis nach Artikel 11 dieser Verordnung anzugeben.
+d. sachgerecht auf eine Mindesttemperatur von 56 °C für mindestens
+30 Minuten ohne Unterbrechung im
+gesamten Holzquerschnitt (einschliesslich des Holzkerns) erhitzt
+worden ist; Letzteres ist in dem
+Pflanzenschutzzeugnis nach Artikel
+11 dieser Verordnung anzugeben.
 Amtliche Feststellung, dass das Holz
 a. einer künstlichen Trocknung bei geeigneter
 Temperatur/Zeit-Relation bis auf einen
@@ -4285,26 +4152,6 @@ Amtliche Feststellung, dass die lose Rinde
 a. sachgerecht mit einem vom BAFU zugelassenen Produkt begast worden ist; dies muss
 dadurch nachgewiesen werden, dass in dem
 Pflanzenschutzzeugnis nach Artikel 11 dieser Verordnung der Wirkstoff, die Mindesttemperatur der Rinde, die Dosierung (g/m3)
-und die Expositionsdauer (h) angegeben
-werden,
-oder
-b. sachgerecht auf eine Mindesttemperatur
-
-7.2
-
-Gegebenenfalls in den HS-Codes von
-Anhang 5 Teil B aufgeführtes Holz in
-Form von Plättchen, Schnitzeln, Sägespänen, Holzabfällen oder Holzausschuss, das ganz oder teilweise von
-Quercus L. gewonnen wurde, mit
-Ursprung in den USA
-
-7.3
-
-Lose Rinde von Nadelbäumen (Coniferales) mit Ursprung in aussereuropäischen Ländern
-
-54
-
-Landwirtschaftliche Produktion
 
 916.20
 
@@ -4314,6 +4161,10 @@ Waren
 
 Besondere Anforderungen
 
+und die Expositionsdauer (h) angegeben
+werden,
+oder
+b. sachgerecht auf eine Mindesttemperatur
 von 56 °C für mindestens 30 Minuten ohne
 Unterbrechung im gesamten Rindenquerschnitt (einschliesslich des Rindenkerns)
 erhitzt worden ist; Letzteres ist in dem
@@ -4353,13 +4204,9 @@ Samen
 10.
 
 Pflanzen von Abies Mill., Larix Mill.,
-Picea A. Dietr., Pinus L., Pseudotsuga
-Carr. und Tsuga Carr., zum
+Picea A. Dietr., Pinus L., Pseudo
+tsuga Carr. und Tsuga Carr., zum
 Anpflanzen bestimmt, ausser Samen
-
-11.01 Pflanzen von Quercus L., ausser
-Früchten und Samen, mit Ursprung in
-den USA
 
 Unbeschadet der Verbote, die für die Pflanzen
 in Anhang 3 Teil A Nummer 1 gelten, gegebenenfalls amtliche Feststellung, dass die
@@ -4389,10 +4236,6 @@ deren unmittelbarer Umgebung seit Beginn der
 letzten abgeschlossenen Vegetationsperiode
 keine Anzeichen von Melampsora medusae
 Thümen festgestellt wurden.
-Unbeschadet der Bestimmungen, die für die
-Pflanzen in Anhang 3 Teil A Punkt 2 gelten,
-amtliche Feststellung, dass die Pflanzen ihren
-Ursprung in Gebieten haben, die als frei von
 
 55
 
@@ -4400,41 +4243,33 @@ Ursprung in Gebieten haben, die als frei von
 
 Waren
 
-11.1 Pflanzen von Castanea Mill. und
-Quercus L., ausser Früchten und
-Samen, mit Ursprung in aussereuropäischen Ländern
-
-11.2 Pflanzen von Castanea Mill. und
-Quercus L., zum Anpflanzen
-bestimmt, ausser Samen
-
-11.3 Pflanzen von Corylus L., zum
-Anpflanzen bestimmt, ausser
-Samen, mit Ursprung in Kanada
-und den USA
-
-11.4 Pflanzen von Fraxinus L., Juglans
-ailantifolia Carr., Juglans mandshurica Maxim., Ulmus davidiana Planch.
-und Pterocarya rhoifolia Siebold &
-Zucc., ausgenommen Früchte und
-
-56
-
 Landwirtschaftliche Produktion
 
 Besondere Anforderungen
 
+11.01 Pflanzen von Quercus L., ausser Früch- Unbeschadet der Bestimmungen, die für die
+ten und Samen, mit Ursprung in den
+Pflanzen in Anhang 3 Teil A Punkt 2 gelten,
+USA
+amtliche Feststellung, dass die Pflanzen ihren
+Ursprung in Gebieten haben, die als frei von
 Ceratocystis fagacearum (Bretz) Hunt bekannt
 sind.
 Unbeschadet der Verbote, die für die Pflanzen
+11.1 Pflanzen von Castanea Mill. und
 in Anhang 3 Teil A Punkt 2 und Anhang 4
+Quercus L., ausser Früchten und
 Teil A Abschnitt I Punkt 11.01 gelten, amtliche
-Feststellung, dass am Ort der Erzeugung oder
+Samen, mit Ursprung in ausserFeststellung, dass am Ort der Erzeugung oder
+europäischen Ländern
 in dessen unmittelbarer Umgebung seit Beginn
 der letzten abgeschlossenen Vegetationsperiode
 keine Anzeichen von Cronartium spp. (aussereuropäische Erreger) festgestellt wurden.
+11.2 Pflanzen von Castanea Mill. und
 Unbeschadet der Bestimmungen, die für die
+Quercus L., zum Anpflanzen
 Pflanzen in Anhang 3 Teil A Nummer 2 und
+bestimmt, ausser Samen
 Anhang 4 Teil A Abschnitt I Nummer 11.1
 gelten, amtliche Feststellung, dass
 a. die Pflanzen ihren Ursprung in Gebieten
@@ -4445,9 +4280,13 @@ b. auf der Anbaufläche oder in deren unmittelbarer Umgebung seit Beginn der let
 abgeschlossenen Vegetationsperiode keine
 Anzeichen von Cryphonectria parasitica
 (Murrill) Barr festgestellt wurden.
+11.3 Pflanzen von Corylus L., zum
 Amtliche Feststellung, dass die Pflanzen in
+Anpflanzen bestimmt, ausser
 Baumschulen angezogen wurden und
+Samen, mit Ursprung in Kanada
 a. ihren Ursprung in einem Gebiet haben, das
+und den USA
 im Ausfuhrland vom nationalen Pflanzenschutzdienst dieses Landes gemäss den einschlägigen internationalen Normen für
 Pflanzenschutzmassnahmen als frei von
 Anisogramma anomala (Peck) E. Müller
@@ -4467,11 +4306,8 @@ Artikel 8 dieser Verordnung in der Rubrik
 «Zusätzliche Erklärung» aufgeführt ist und
 als frei von Anisogramma anomala (Peck)
 E. Müller befunden wurde.
-Amtliche Feststellung, dass die Pflanzen ihren
-Ursprung in einem Gebiet haben, das vom
-BAFU als frei von Agrilus planipennis
-Fairmaire anerkannt ist.
-Der Name des Gebiets ist in dem Pflanzen-
+
+56
 
 916.20
 
@@ -4479,83 +4315,74 @@ Pflanzenschutzverordnung
 
 Waren
 
-Samen, aber einschliesslich abgeschnittener Äste mit oder ohne Blattwerk, mit Ursprung in Kanada, China,
-der Demokratischen Volksrepublik
-Korea, Japan, der Mongolei, der
-Republik Korea, Russland, Taiwan
-und den USA
-11.5 Pflanzen von Betula L., ausgenommen
-Früchte und Samen, aber einschliesslich abgeschnittener Äste von
-Betula L. mit oder ohne Blattwerk
-12. Pflanzen von Platanus L., zum
-Anpflanzen bestimmt, ausser
-Samen, mit Ursprung in den
-USA oder Armenien
-13.1 Pflanzen von Populus L.,
-zum Anpflanzen bestimmt,
-ausser Samen
-
-13.2 Pflanzen von Populus L.,
-ausser Samen und Früchte, mit
-Ursprung in Ländern des
-amerikanischen Kontinents
-
-14.
-
-Pflanzen von Ulmus L.,
-zum Anpflanzen bestimmt,
-ausser Samen, mit Ursprung
-in Ländern Nordamerikas
-
-15. …
-16. …
-16.1 Früchte von Citrus L., Fortunella
-Swingle, Poncirus Raf. und ihren
-Hybriden
-16.2 Früchte von Citrus L., Fortunella
-Swingle, Poncirus Raf. und ihren
-Hybriden
-
 Besondere Anforderungen
 
-schutzzeugnis nach Artikel 11 dieser Verordnung aufzuführen.
-
+11.4 Pflanzen von Fraxinus L., Juglans
 Amtliche Feststellung, dass die Pflanzen ihren
-Ursprung in einem Land haben, das bekanntermassen frei von Agrilus anxius Gory ist.
-Amtliche Feststellung, dass auf der Anbaufläche oder in deren unmittelbarer Umgebung
+ailantifolia Carr., Juglans mandshuUrsprung in einem Gebiet haben, das vom
+rica Maxim., Ulmus davidiana Planch. BAFU als frei von Agrilus planipennis
+und Pterocarya rhoifolia Siebold &
+Fairmaire anerkannt ist.
+Zucc., ausgenommen Früchte und Sa- Der Name des Gebiets ist in dem Pflanzenmen, aber einschliesslich abgeschutzzeugnis nach Artikel 11 dieser Verordschnittener Äste mit oder ohne Blattnung aufzuführen.
+werk, mit Ursprung in Kanada, China,
+der Demokratischen Volksrepublik Korea, Japan, der Mongolei, der Republik
+Korea, Russland, Taiwan und den USA
+11.5 Pflanzen von Betula L., ausgenommen Amtliche Feststellung, dass die Pflanzen ihren
+Früchte und Samen, aber einschliessUrsprung in einem Land haben, das bekannterlich abgeschnittener Äste von Betula L. massen frei von Agrilus anxius Gory ist.
+mit oder ohne Blattwerk
+12. Pflanzen von Platanus L., zum
+Amtliche Feststellung, dass auf der AnbauAnpflanzen bestimmt, ausser Samen,
+fläche oder in deren unmittelbarer Umgebung
+mit Ursprung in den USA oder
 seit Beginn der letzten abgeschlossenen
+Armenien
 Vegetationsperiode keine Anzeichen von
 Ceratocystis fimbriata f.sp. platani Walter
 festgestellt wurden.
+13.1 Pflanzen von Populus L.,
 Unbeschadet der Verbote, die für die Pflanzen
+zum Anpflanzen bestimmt,
 in Anhang 3 Teil A Nummer 3 gelten, amtliche
+ausser Samen
 Feststellung, dass auf der Anbaufläche oder in
 deren unmittelbarer Umgebung seit Beginn der
 letzten abgeschlossenen Vegetationsperiode
 keine Anzeichen von Melampsora medusae
 Thümen festgestellt wurden.
+13.2 Pflanzen von Populus L.,
 Unbeschadet der Bestimmungen, die für die
+ausser Samen und Früchte, mit
 Pflanzen gemäss Anhang 3 Teil A Nummer 3
+Ursprung in Ländern des
 und Anhang 4 Teil A Abschnitt I Nummer 13.1
+amerikanischen Kontinents
 gelten, amtliche Feststellung, dass auf der Anbaufläche oder in deren unmittelbarer Umgebung seit Beginn der letzten abgeschlossenen
 Vegetationsperiode keine Anzeichen von
 Mycosphaerella populorum G. E. Thompson
 festgestellt wurden.
+14. Pflanzen von Ulmus L.,
 Unbeschadet der Bestimmungen, die für die
+zum Anpflanzen bestimmt,
 Pflanzen in Anhang 4 Teil A Abschnitt I
 Nummer 11.4 gelten, amtliche Feststellung,
+ausser Samen, mit Ursprung
 dass weder am Ort der Erzeugung noch in
+in Ländern Nordamerikas
 dessen unmittelbarer Umgebung seit Beginn
 der letzten abgeschlossenen Vegetationsperiode
 Anzeichen von Elm phloem necrosis mycoplasm festgestellt wurden.
-
+15. …
+16. …
 Die Früchte müssen frei von Stielen und Laub
+16.1 Früchte von Citrus L., Fortunella
 sein und auf ihrer Verpackung eine geeignete
+Swingle, Poncirus Raf. und ihren
 Ursprungskennzeichnung tragen.
+Hybriden
 Unbeschadet der Bestimmungen, die für die
-Früchte in Anhang 4 Teil A Abschnitt I Nummern 16.1, 16.3, 16.4 und 16.5 gelten, Amtliche Feststellung, dass
-a. die Früchte ihren Ursprung in einem Land
-haben, das bekanntermassen frei von Xanthomonas campestris (alle für Citrus pathogenen Stämme) ist, oder
+16.2 Früchte von Citrus L., Fortunella
+Früchte in Anhang 4 Teil A Abschnitt I NumSwingle, Poncirus Raf. und ihren
+mern 16.1, 16.3, 16.4 und 16.5 gelten, AmtliHybriden
 
 57
 
@@ -4573,6 +4400,9 @@ Landwirtschaftliche Produktion
 
 Besondere Anforderungen
 
+che Feststellung, dass
+a. die Früchte ihren Ursprung in einem Land
+haben, das bekanntermassen frei von Xanthomonas campestris (alle für Citrus pathogenen Stämme) ist, oder
 b. die Früchte ihren Ursprung in einem Gebiet
 haben, das bekanntermassen frei von Xanthomonas campestris (alle für Citrus pathogenen Stämme) ist, und das Gebiet in den
 Zeugnissen gemäss Artikel 9 dieser Verordnung aufgeführt ist, oder
@@ -4608,10 +4438,6 @@ Artikel 9 dieser Verordnung aufgeführt ist,
 oder
 c. weder am Ort der Erzeugung noch in
 dessen unmittelbarer Umgebung seit Beginn der letzten abgeschlossenen Vegetationsperiode Anzeichen für das Auftreten
-von Cercospora angolensis Carv. & Mendes festgestellt wurden
-und
-keine der auf der Anbaufläche geernteten
-Früchte bei einer geeigneten amtlichen Un-
 
 916.20
 
@@ -4619,24 +4445,19 @@ Pflanzenschutzverordnung
 
 Waren
 
-16.4 Früchte von Citrus L., Fortunella
-Swingle, Poncirus Raf. und ihren
-Hybriden, ausser Früchte von Citrus
-aurantium L.
-
-16.5 Früchte von Citrus L., Fortunella
-Swingle, Poncirus Raf. und ihren
-Hybriden, mit Ursprung in aussereuropäischen Ländern, in denen bei
-diesen Früchten bekanntermassen
-(aussereuropäische) Tephritidae
-auftreten
-
 Besondere Anforderungen
 
-tersuchung Anzeichen für das Auftreten
+von Cercospora angolensis Carv. & Mendes festgestellt wurden
+und
+keine der auf der Anbaufläche geernteten
+Früchte bei einer geeigneten amtlichen Untersuchung Anzeichen für das Auftreten
 dieses Schadorganismus erbracht haben.
+16.4 Früchte von Citrus L., Fortunella
 Unbeschadet der Bestimmungen, die für die
-Früchte in Anhang 4 Teil A Abschnitt I Nummern 16.1, 16.2, 16.3 und 16.5 gelten, amtliche
+Swingle, Poncirus Raf. und ihren
+Früchte in Anhang 4 Teil A Abschnitt I NumHybriden, ausser Früchte von Citrus
+mern 16.1, 16.2, 16.3 und 16.5 gelten, amtliche
+aurantium L.
 Feststellung, dass
 a. die Früchte ihren Ursprung in einem Land
 haben, das bekanntermassen frei von Guignardia citricarpa Kiely (alle für Citrus pathogenen Stämme) ist, oder
@@ -4659,21 +4480,22 @@ Anbaufläche haben, die geeigneten Behandlungen gegen Guignardia citricarpa Kiel
 keine der auf der Anbaufläche geernteten
 Früchte bei einer geeigneten amtlichen Untersuchung Anzeichen für das Auftreten
 dieses Schadorganismus erbracht haben.
+16.5 Früchte von Citrus L., Fortunella
 Unbeschadet der Bestimmungen, die für die
-Früchte in Anhang 4 Teil A Abschnitt I Nummern 16.1, 16.2 und 16.3 gelten, amtliche
-Bescheinigung darüber, dass
+Swingle, Poncirus Raf. und ihren
+Früchte in Anhang 4 Teil A Abschnitt I NumHybriden, mit Ursprung in aussereumern 16.1, 16.2 und 16.3 gelten, amtliche
+ropäischen Ländern, in denen bei diesen Bescheinigung darüber, dass
+Früchten bekanntermassen
 a. die Früchte ihren Ursprung in Gebieten
+(aussereuropäische) Tephritidae
 haben, die bekanntermassen frei von den
+auftreten
 betreffenden Schadorganismen sind, oder,
 sofern diese Bedingung nicht erfüllt werden
 kann,
 b. weder am Ort der Erzeugung noch in
 dessen unmittelbarer Umgebung seit Beginn der letzten abgeschlossenen Vegetationsperiode bei den in den drei Monaten vor
-der Ernte wenigstens monatlich durchgeführten amtlichen Untersuchungen Anzeichen für das Auftreten der betreffenden
-Schadorganismen festgestellt wurden und
-keine der am Ort der Erzeugung geernteten
-Früchte bei einer geeigneten amtlichen Untersuchung Anzeichen für das Auftreten der
-betreffenden Schadorganismen erbracht ha-
+der Ernte wenigstens monatlich durchgeführten amtlichen Untersuchungen Anzei-
 
 59
 
@@ -4683,22 +4505,7 @@ Waren
 
 17.
 
-Pflanzen von Amelanchier Med.,
-Chaenomeles Lindl., Crataegus L.,
-Cydonia Mill., Eriobotrya Lindl.,
-Malus Mill., Mespilus L., Pyracantha
-Roem., Pyrus L.
-und Sorbus L., zum Anpflanzen
-bestimmt, ausser Samen
-
 18.
-
-Pflanzen von Citrus L., Fortunella
-Swingle, Poncirus Raf. und ihren
-Hybriden, ausser Samen und Früchten,
-und Pflanzen von Araceae, Marantaceae, Musaceae, Persea spp. und
-Strelitziaceae, bewurzelt oder mit
-anhaftendem oder beigefügtem Kultursubstrat
 
 60
 
@@ -4706,7 +4513,11 @@ Landwirtschaftliche Produktion
 
 Besondere Anforderungen
 
-ben oder, sofern auch diese Bedingung
+chen für das Auftreten der betreffenden
+Schadorganismen festgestellt wurden und
+keine der am Ort der Erzeugung geernteten
+Früchte bei einer geeigneten amtlichen Untersuchung Anzeichen für das Auftreten der
+betreffenden Schadorganismen erbracht haben oder, sofern auch diese Bedingung
 nicht erfüllt werden kann,
 c. die Früchte bei einer geeigneten amtlichen
 Untersuchung repräsentativer Proben sich
@@ -4717,12 +4528,17 @@ wirksam erwiesen hat und die Frucht nicht
 schädigt, oder, sofern diese nicht zur Verfügung steht, einer chemischen Behandlung,
 sofern sie nach dem Schweizerischen Recht
 zulässig ist.
+Pflanzen von Amelanchier Med.,
 Unbeschadet der Bestimmungen, die für die
+Chaenomeles Lindl., Crataegus L.,
 Pflanzen in Anhang 3 Teil A Nummern 9, 9.1,
-9.2 und 18, Anhang 3 Teil B Nummer 1 oder
-Anhang 4 Teil A Abschnitt I Nummer 15
+Cydonia Mill., Eriobotrya Lindl., Malus 9.2 und 18, Anhang 3 Teil B Nummer 1 oder
+Mill., Mespilus L., Pyracantha Roem., Anhang 4 Teil A Abschnitt I Nummer 15
+Pyrus L.
 gelten, gegebenenfalls amtliche Feststellung,
+und Sorbus L., zum Anpflanzen
 dass
+bestimmt, ausser Samen
 a. die Pflanzen ihren Ursprung in Ländern
 haben, die vom BLW als frei von Erwinia
 amylovora (Burr.) Winsl. et al. anerkannt
@@ -4740,19 +4556,20 @@ in ihrer unmittelbaren Umgebung, die
 Anzeichen von Erwinia amylovora (Burr.)
 Winsl. et al. aufgewiesen haben, entfernt
 wurden.
+Pflanzen von Citrus L., Fortunella
 Unbeschadet der Verbote, die für die Pflanzen
+Swingle, Poncirus Raf. und ihren
 in Anhang 3 Teil A Nummer 16 gegebenenfalls
-gelten, amtliche Feststellung, dass:
-a. die Pflanzen ihren Ursprung in Ländern
-haben, die als frei von Radopholus citrophilus Huettel et al. und Radopholus similis
-(Cobb) Thorne bekannt sind, oder
+Hybriden, ausser Samen und Früchten, gelten, amtliche Feststellung, dass:
+und Pflanzen von Araceae, Marantaa. die Pflanzen ihren Ursprung in Ländern
+ceae, Musaceae, Persea spp. und
+haben, die als frei von Radopholus citrophiStrelitziaceae, bewurzelt oder mit
+lus Huettel et al. und Radopholus similis
+anhaftendem oder beigefügtem Kul(Cobb) Thorne bekannt sind, oder
+tursubstrat
 b. repräsentative Boden- und Wurzelproben
 vom Ort der Erzeugung seit Beginn der
 letzten abgeschlossenen Vegetationsperiode
-einem amtlichen nematologischen Test, zumindest auf Radopholus citrophilus Huettel
-et al. und Radopholus similis (Cobb) Thorne, unterzogen wurden und sich dabei als
-frei von diesen Schadorganismen erwiesen
-haben.
 
 916.20
 
@@ -4760,57 +4577,46 @@ Pflanzenschutzverordnung
 
 Waren
 
-18.1 Pflanzen von Aegle Corrêa, Aeglopsis
-Swingle, Afraegle Engl, Atalantia
-Corrêa, Balsamocitrus Stapf, Burkillanthus Swingle, Calodendrum
-Thunb., Choisya Kunth, Clausena
-Burm. f., Limonia L., Microcitrus
-Swingle, Murraya J. Koenig ex L.,
-Pamburus Swingle, Severinia Ten.,
-Swinglea Merr., Triphasia Lour. und
-Vepris Comm., ausgenommen Früchte
-(aber mit Samen); sowie Samen von
-Citrus L., Fortunella Swingle, Poncirus Raf. und ihren Hybriden, mit
-Ursprung in Drittstaaten
-18.2 Pflanzen von Casimiroa La Llave,
-Clausena Burm. f., Vepris Comm,
-Zanthoxylum L., ausgenommen
-Früchte und Samen, mit Ursprung in
-Drittstaaten
+18.1
 
-18.3 Pflanzen von Aegle Corrêa, Aeglopsis
-Swingle, Afraegle Engl., Amyris P.
-Browne, Atalantia Corrêa, Balsamocitrus Stapf, Choisya Kunth, Citropsis
-Swingle & Kellerman, Clausena
-Burm. f., Eremocitrus Swingle,
-Esenbeckia Kunth., Glycosmis Corrêa,
-Limonia L., Merrillia Swingle, Microcitrus Swingle, Murraya J. Koenig ex
-L., Naringi Adans., Pamburus
-Swingle, Severinia Ten., Swinglea
-Merr., Tetradium Lour., Toddalia
-Juss., Triphasia Lour., Vepris Comm.,
-Zanthoxylum L., ausgenommen
-Früchte und Samen, mit Ursprung in
-Drittstaaten
-19.1 Pflanzen von Crataegus L.,
-zum Anpflanzen bestimmt,
-ausser Samen, mit Ursprung in
-Ländern, in denen das Auftreten
-von Phyllosticta solitaria
-Ell. & Ev. bekannt ist
+18.2
+
+18.3
+
+19.1
 
 Besondere Anforderungen
 
-Unbeschadet der Bestimmungen, die für die
+einem amtlichen nematologischen Test, zumindest auf Radopholus citrophilus Huettel
+et al. und Radopholus similis (Cobb) Thorne, unterzogen wurden und sich dabei als
+frei von diesen Schadorganismen erwiesen
+haben.
+Pflanzen von Aegle Corrêa, Aeglopsis Unbeschadet der Bestimmungen, die für die
+Swingle, Afraegle Engl, Atalantia
 Pflanzen in Anhang 4 Teil A Abschnitt I
-Ziffern 18.2 und 18.3 gelten, amtliche Feststellung, dass die Pflanzen ihren Ursprung in
-einem Land haben, das vom BLW als frei von
+Corrêa, Balsamocitrus Stapf,
+Ziffern 18.2 und 18.3 gelten, amtliche FeststelBurkillanthus Swingle, Calodendrum
+lung, dass die Pflanzen ihren Ursprung in
+Thunb., Choisya Kunth, Clausena Burm. einem Land haben, das vom BLW als frei von
+f., Limonia L., Microcitrus Swingle,
 Candidatus Liberibacter spp., dem Auslöser
-der Huanglongbing-Krankheit (Citrus Greening), anerkannt ist.
-
+Murraya J. Koenig ex L., Pamburus
+der Huanglongbing-Krankheit (Citrus GreeSwingle, Severinia Ten., Swinglea
+ning), anerkannt ist.
+Merr., Triphasia Lour. und Vepris
+Comm., ausgenommen Früchte (aber mit
+Samen); sowie Samen von Citrus L.,
+Fortunella Swingle, Poncirus Raf. und
+ihren Hybriden, mit Ursprung in
+Drittstaaten
+Pflanzen von Casimiroa La Llave,
 Unbeschadet der Bestimmungen, die für die
+Clausena Burm. f., Vepris Comm,
 Pflanzen in Anhang 4 Teil A Abschnitt I
-Ziffern 18.1 und 18.3 gelten, amtliche Feststellung, dass
+Zanthoxylum L., ausgenommen
+Ziffern 18.1 und 18.3 gelten, amtliche FeststelFrüchte und Samen, mit Ursprung in
+lung, dass
+Drittstaaten
 a. die Pflanzen ihren Ursprung in einem Land
 haben, in dem ein Auftreten von Trioza erytreae Del Guercio nicht bekannt ist,
 oder
@@ -4821,26 +4627,33 @@ Internationalen Standards für phytosanitäre
 Massnahmen anerkannt wurde und das in
 dem Pflanzenschutzzeugnis nach Artikel 11
 dieser Verordnung unter der Rubrik «Zusätzliche Erklärung» eingetragen ist.
-Unbeschadet der Bestimmungen, die für die
+Pflanzen von Aegle Corrêa, Aeglopsis Unbeschadet der Bestimmungen, die für die
+Swingle, Afraegle Engl., Amyris P.
 Pflanzen in Anhang 4 Teil A Abschnitt I
-Ziffern 18.1 und 18.2 gelten, amtliche Feststellung, dass:
-a. die Pflanzen ihren Ursprung in einem Land
-haben, in dem ein Auftreten von Diaphorina citri Kuway nicht bekannt ist,
+Browne, Atalantia Corrêa, BalsamoZiffern 18.1 und 18.2 gelten, amtliche Feststelcitrus Stapf, Choisya Kunth, Citropsis lung, dass:
+Swingle & Kellerman, Clausena Burm. a. die Pflanzen ihren Ursprung in einem Land
+f., Eremocitrus Swingle, Esenbeckia
+haben, in dem ein Auftreten von DiaphoriKunth., Glycosmis Corrêa, Limonia L.,
+na citri Kuway nicht bekannt ist,
+Merrillia Swingle, Microcitrus Swingle,
 oder
+Murraya J. Koenig ex L., Naringi
 b. die Pflanzen ihren Ursprung in einem von
-Diaphorina citri Kuway freien Gebiet haben, das von der nationalen Pflanzenschutzorganisation nach den einschlägigen
+Adans., Pamburus Swingle, Severinia
+Diaphorina citri Kuway freien Gebiet haTen., Swinglea Merr., Tetradium Lour.,
+ben, das von der nationalen PflanzenToddalia Juss., Triphasia Lour., Vepris
+schutzorganisation nach den einschlägigen
+Comm., Zanthoxylum L., ausgenommen
 Internationalen Standards für phytosanitäre
 Massnahmen anerkannt wurde das und in
+Früchte und Samen, mit Ursprung in
 dem Pflanzenschutzzeugnis nach Artikel 11
+Drittstaaten
 dieser Verordnung unter der Rubrik «Zusätzliche Erklärung» eingetragen ist.
 Unbeschadet der Bestimmungen, die für die
+Pflanzen von Crataegus L.,
 Pflanzen gemäss Anhang 3 Teil A Nummer 9
-und Anhang 4 Teil A Abschnitt I Nummern 15
-und 17 gelten, amtliche Feststellung, dass an
-Pflanzen auf der Anbaufläche seit Beginn der
-letzten abgeschlossenen Vegetationsperiode
-keine Anzeichen von Phyllossticta solitaria
-Ell. & Ev. festgestellt wurden.
+zum Anpflanzen bestimmt,
 
 61
 
@@ -4848,15 +4661,36 @@ Ell. & Ev. festgestellt wurden.
 
 Waren
 
-19.2 Pflanzen von Cydonia Mill., Fragaria
-L., Malus Mill.,
+Landwirtschaftliche Produktion
+
+Besondere Anforderungen
+
+ausser Samen, mit Ursprung in
+Ländern, in denen das Auftreten
+von Phyllosticta solitaria
+Ell. & Ev. bekannt ist
+
+und Anhang 4 Teil A Abschnitt I Nummern 15
+und 17 gelten, amtliche Feststellung, dass an
+Pflanzen auf der Anbaufläche seit Beginn der
+letzten abgeschlossenen Vegetationsperiode
+keine Anzeichen von Phyllossticta solitaria
+Ell. & Ev. festgestellt wurden.
+Unbeschadet der Bestimmungen, die für die
+19.2 Pflanzen von Cydonia Mill.,
+Pflanzen gemäss Anhang 3 Teil A Nummern 9
+Fragaria L., Malus Mill.,
+und 18 oder Anhang 4 Teil A Abschnitt I
 Prunus L., Pyrus L., Ribes L.,
-Rubus L., zum Anpflanzen
-bestimmt, ausser Samen, mit Ursprung
-in Ländern, in denen das Auftreten der
+Nummern 15 und 17 gelten, amtliche FestRubus L., zum Anpflanzen
+bestimmt, ausser Samen, mit Ursprung stellung, dass auf der Anbaufläche seit Beginn
+in Ländern, in denen das Auftreten der der letzten abgeschlossenen Vegetationsperiode
+keine Anzeichen von Krankheiten festgestellt
 betreffenden besonders gefährlichen
-Schadorganismen bei den diesbezüglichen Gattungen bekannt ist. Die
-betreffenden besonders gefährlichen
+Schadorganismen bei den diesbezügli- wurden, die durch die betreffenden besonders
+gefährlichen Schadorganismen verursacht
+chen Gattungen bekannt ist.
+Die betreffenden besonders gefährlichen wurden.
 Schadorganismen sind:
 – bei Fragaria L.:
 – Phytophthora fragariae Hickman var. Fragariae,
@@ -4880,8 +4714,7 @@ pruni (Smith) Dye;
 persicae (Prunier et al.) Young
 et al.;
 – bei Pyrus L.:
-– Phyllosticta solitaria Ell. &
-Ev.;
+– Phyllosticta solitaria Ell. & Ev.;
 – bei Rubus L.:
 – Arabis mosaic virus
 – Raspberry ring spot virus
@@ -4889,35 +4722,14 @@ Ev.;
 – Tomato black ring virus;
 – bei allen Arten:
 aussereuropäische Viren und virusähnliche Krankheitserreger
+Unbeschadet der Bestimmungen, die für die
 20. Pflanzen von Cydonia Mill.
+Pflanzen gemäss Anhang 3 Teil A Nummern 9
 und Pyrus L., zum Anpflanzen
-bestimmt, ausser Samen,
-mit Ursprung in Ländern,
-in denen das Auftreten von
-Pear decline mycoplasm bekannt ist
+und 18 und Anhang 4 Teil A Abschnitt I Numbestimmt, ausser Samen,
+mern 15, 17 und 19.2 gelten, amtliche Feststelmit Ursprung in Ländern,
 
 62
-
-Landwirtschaftliche Produktion
-
-Besondere Anforderungen
-
-Unbeschadet der Bestimmungen, die für die
-Pflanzen gemäss Anhang 3 Teil A Nummern 9
-und 18 oder Anhang 4 Teil A Abschnitt I
-Nummern 15 und 17 gelten, amtliche Feststellung, dass auf der Anbaufläche seit Beginn
-der letzten abgeschlossenen Vegetationsperiode
-keine Anzeichen von Krankheiten festgestellt
-wurden, die durch die betreffenden besonders
-gefährlichen Schadorganismen verursacht
-wurden.
-
-Unbeschadet der Bestimmungen, die für die
-Pflanzen gemäss Anhang 3 Teil A Nummern 9
-und 18 und Anhang 4 Teil A Abschnitt I Nummern 15, 17 und 19.2 gelten, amtliche Feststellung, dass Pflanzen auf der Anbaufläche und in
-deren unmittelbarer Umgebung, die im Verdacht standen, mit Pear decline mycoplasm
-befallen zu sein, während der drei letzten
-abgeschlossenen Vegetationsperioden an
 
 916.20
 
@@ -4925,38 +4737,36 @@ Pflanzenschutzverordnung
 
 Waren
 
-21.1 Pflanzen von Fragaria L., zum
-Anpflanzen bestimmt, ausser
-Samen, mit Ursprung in Ländern, in
-denen das Auftreten der betreffenden
-besonders gefährlichen Schadorganismen bekannt ist.
-Die betreffenden besonders
-gefährlichen Schadorganismen
-sind:
-– Strawberry latent «C» virus
-– Strawberry vein banding
-virus
-– Strawberry witches’ broom
-mycoplasm
-
-21.2 Pflanzen von Fragaria L., zum
-Anpflanzen bestimmt, ausser
-Samen, mit Ursprung in Ländern, in
-denen das Auftreten von Aphelenchoides besseyi Christie bekannt ist
-
 Besondere Anforderungen
 
+in denen das Auftreten von
+Pear decline mycoplasm bekannt ist
+
+lung, dass Pflanzen auf der Anbaufläche und in
+deren unmittelbarer Umgebung, die im Verdacht standen, mit Pear decline mycoplasm
+befallen zu sein, während der drei letzten
+abgeschlossenen Vegetationsperioden an
 diesem Ort gerodet wurden.
+21.1 Pflanzen von Fragaria L., zum
 Unbeschadet der Bestimmungen, die für die
+Anpflanzen bestimmt, ausser
 Pflanzen gemäss Anhang 3 Teil A Nummer 18
-und Anhang 4 Teil A Abschnitt I Nummer 19.2
-gelten, amtliche Feststellung, dass
-a. die Pflanzen, ausser aus Samen erwachsenes Pflanzgut,
-– entweder im Rahmen eines Zertifizierungssystems amtlich anerkannt wurden, das voraussetzt, dass sie in direkter
+Samen, mit Ursprung in Ländern, in de- und Anhang 4 Teil A Abschnitt I Nummer 19.2
+nen das Auftreten der betreffenden be- gelten, amtliche Feststellung, dass
+sonders gefährlichen Schadorganis-men a. die Pflanzen, ausser aus Samen erwachsebekannt ist.
+nes Pflanzgut,
+– entweder im Rahmen eines ZertifizieDie betreffenden besonders gefährlichen
+rungssystems amtlich anerkannt wurSchadorganismen sind:
+den, das voraussetzt, dass sie in direkter
+– Strawberry latent «C» virus
 Linie von Material stammen, das unter
+– Strawberry vein banding
 geeigneten Bedingungen gehalten wurde
+virus
 und einem amtlichen Test auf zumindest
+– Strawberry witches’ broom
 die betreffenden besonders gefährlichen
+mycoplasm
 Schadorganismen unter Verwendung
 von geeigneten Indikatorpflanzen oder
 gleichwertigen Verfahren unterzogen
@@ -4975,17 +4785,18 @@ anfälligen Pflanzen in der unmittelbaren
 Umgebung seit Beginn der letzten abgeschlossenen Vegetationsperiode keine Anzeichen von Krankheiten festgestellt wurden, die durch die betreffenden besonders
 gefährlichen Schadorganismen verursacht
 werden.
+21.2 Pflanzen von Fragaria L., zum
 Unbeschadet der Bestimmungen, die für die
+Anpflanzen bestimmt, ausser
 Pflanzen gemäss Anhang 3 Teil A Nummer 18
-und Anhang 4 Teil A Abschnitt I Nummern
+Samen, mit Ursprung in Ländern, in de- und Anhang 4 Teil A Abschnitt I Nummern
+nen das Auftreten von
 19.2 und 21.1 gelten, amtliche Feststellung,
+Aphelenchoides besseyi Christie
 dass
+bekannt ist
 a. entweder an den Pflanzen auf der Anbaufläche seit Beginn der letzten abgeschlossenen Vegetationsperiode keine Anzeichen
 von Aphelenchoides besseyi Christie festgestellt wurden
-oder
-b. bei Gewebekulturen die Pflanzen von
-Material stammen, das den Bedingungen
-unter Buchstabe a) dieser Nummer entspricht, oder mit Hilfe geeigneter nematologischer Methoden amtlich getestet wurden
 
 63
 
@@ -4993,48 +4804,43 @@ unter Buchstabe a) dieser Nummer entspricht, oder mit Hilfe geeigneter nematolog
 
 Waren
 
-21.3 Pflanzen von Fragaria L., zum
-Anpflanzen bestimmt, ausser Samen
-
-22.1 Pflanzen von Malus Mill., zum
-Anpflanzen bestimmt, ausser Samen,
-mit Ursprung in Ländern, in denen
-das Auftreten der betreffenden besonders gefährlichen Schadorganismen
-an Malus Mill. bekannt ist.
-Die betreffenden besonders gefährlichen Schadorganismen sind:
-– Cherry rasp leaf virus
-(amerikanische Erreger)
-– Tomato ringspot virus
-
-22.2 Pflanzen von Malus Mill., zum
-Anpflanzen bestimmt, ausser
-Samen, mit Ursprung in Ländern, in
-denen das Auftreten von
-Apple proliferation mycoplasm
-
-64
-
 Landwirtschaftliche Produktion
 
 Besondere Anforderungen
 
+oder
+b. bei Gewebekulturen die Pflanzen von
+Material stammen, das den Bedingungen
+unter Buchstabe a) dieser Nummer entspricht, oder mit Hilfe geeigneter nematologischer Methoden amtlich getestet wurden
 und sich dabei als frei von Aphelenchoides
 besseyi Christie erwiesen haben.
+21.3 Pflanzen von Fragaria L., zum
 Unbeschadet der Bestimmungen, die für die
+Anpflanzen bestimmt, ausser Samen
 Pflanzen gemäss Anhang 3 Teil A Nummer 18
 und Anhang 4 Teil A Abschnitt I Nummern
 19.2, 21.1 und 21.2 gelten, amtliche Feststellung, dass die Pflanzen ihren Ursprung in
 einem Gebiet haben, das als frei von Anthonomus signatus Say und Anthonomus bisignifer
 (Schenkling) bekannt ist.
+22.1 Pflanzen von Malus Mill., zum
 Unbeschadet der Bestimmungen, die für die
+Anpflanzen bestimmt, ausser Samen,
 Pflanzen gemäss Anhang 3 Teil A Nummern 9
+mit Ursprung in Ländern, in denen
 und 18, Anhang 3 Teil B Nummer 1 und
+das Auftreten der betreffenden
 Anhang 4 Teil A Abschnitt I Nummern 15, 17
-und 19.2 gelten, amtliche Feststellung, dass
+besonders gefährlichen Schadorganis- und 19.2 gelten, amtliche Feststellung, dass
+men an Malus Mill. bekannt ist.
 a. die Pflanzen
-– entweder im Rahmen eines Zertifizierungssystems amtlich anerkannt wurden, das voraussetzt, dass sie in direkter
+– entweder im Rahmen eines ZertifizieDie betreffenden besonders gefährlichen
+rungssystems amtlich anerkannt wurSchadorganismen sind:
+den, das voraussetzt, dass sie in direkter
+– Cherry rasp leaf virus
 Linie von Material stammen, das unter
+(amerikanische Erreger)
 geeigneten Bedingungen gehalten wurde
+– Tomato ringspot virus
 und einem amtlichen Test auf zumindest
 die betreffenden besonders gefährlichen
 Schadorganismen unter Verwendung
@@ -5056,13 +4862,9 @@ anfälligen Pflanzen in der unmittelbaren
 Umgebung seit Beginn der letzten drei
 abgeschlossenen Vegetationsperioden keine
 Anzeichen von Krankheiten festgestellt
-wurden, die durch die betreffenden besonders gefährlichen Schadorganismen
-verursacht werden.
-Unbeschadet der Bestimmungen, die für die
-Pflanzen gemäss Anhang 3 Teil A Nummer 9
-und 18, Anhang 3 Teil B Nummer 1 und
-Anhang 4 Teil A Abschnitt I Nummern 15, 17,
-19.2 und 22.1 gelten, amtliche Feststellung,
+wurden, die durch die betreffenden beson-
+
+64
 
 916.20
 
@@ -5072,8 +4874,17 @@ Waren
 
 Besondere Anforderungen
 
-bekannt ist
-
+ders gefährlichen Schadorganismen
+verursacht werden.
+22.2 Pflanzen von Malus Mill., zum
+Unbeschadet der Bestimmungen, die für die
+Anpflanzen bestimmt, ausser
+Pflanzen gemäss Anhang 3 Teil A Nummer 9
+Samen, mit Ursprung in Ländern, in de- und 18, Anhang 3 Teil B Nummer 1 und
+nen das Auftreten von
+Anhang 4 Teil A Abschnitt I Nummern 15, 17,
+Apple proliferation mycoplasm bekannt 19.2 und 22.1 gelten, amtliche Feststellung,
+ist
 dass
 a. die Pflanzen ihren Ursprung in einem
 Gebiet
@@ -5110,123 +4921,106 @@ Umgebung seit Beginn der letzten drei
 abgeschlossenen Vegetationsperioden
 keine Anzeichen von Krankheiten festgestellt wurden, die durch Apple proliferation mycoplasm verursacht werden.
 Unbeschadet der Bestimmungen, die für die
-Pflanzen gemäss Anhang 3 Teil A Nummern 9
-und 18 und Anhang 4 Teil A Abschnitt I
-Nummern 15 oder 19.2 gelten, amtliche Feststellung, dass
-a. die Pflanzen, ausser aus Samen erwachsenes Pflanzgut,
-– entweder im Rahmen eines Zertifizierungssystems amtlich anerkannt wurden, das voraussetzt, dass sie in direkter
-Linie von Material stammen, das unter
-Verwendung von geeigneten Indikator-
-
 23.1 Pflanzen der folgenden Prunus-Arten,
-zum Anpflanzen bestimmt, ausser
-Samen, mit Ursprung in Ländern, in
-denen das Auftreten des Plum pox virus
-bekannt ist:
-– Prunus amygdalus Batsch,
-– Prunus armeniaca L.,
-– Prunus blireiana André,
-– Prunus brigantina Vill.,
-– Prunus cerasifera Ehrh.,
-– Prunus cistena Hansen,
-– Prunus curdica Fenzl. & Fritsch.,
+zum Anpflanzen bestimmt, ausser Samen, Pflanzen gemäss Anhang 3 Teil A Nummern 9
+mit Ursprung in Ländern, in denen das und 18 und Anhang 4 Teil A Abschnitt I
+Auftreten des Plum pox virus bekannt ist: Nummern 15 oder 19.2 gelten, amtliche Fest-
 
 65
 
 916.20
 
-Landwirtschaftliche Produktion
-
 Waren
+
+Landwirtschaftliche Produktion
 
 Besondere Anforderungen
 
-– Prunus domestica ssp. domestica
-L.,
-– Prunus domestica ssp. insititia (L.)
-C.K. Schneid.,
-– Prunus domestica ssp. italica
-(Borkh.) Hegi,
-– Prunus glandulosa Thunb.,
-– Prunus holoserica Batal.,
-– Prunus hortulana Bailey,
-– Prunus japonica Thunb.,
-– Prunus mandshurica (Maxim.)
-Koehne,
-– Prunus maritima Marsh.,
-– Prunus mume Sieb. et Zucc.,
-– Prunus nigra Ait.,
-– Prunus persica (L.) Batsch,
-– Prunus salicina L.,
-– Prunus sibirica L.,
-– Prunus simonii Carr.,
-– Prunus spinosa L.,
-– Prunus tomentosa Thunb.,
-– Prunus triloba Lindl.,
-– andere für Plum pox virus anfällige Arten von Prunus L.
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
+Prunus amygdalus Batsch,
+stellung, dass
+Prunus armeniaca L.,
+a. die Pflanzen, ausser aus Samen erwachsePrunus blireiana André,
+nes Pflanzgut,
+Prunus brigantina Vill.,
+– entweder im Rahmen eines ZertifiziePrunus cerasifera Ehrh.,
+rungssystems amtlich anerkannt wurden, das voraussetzt, dass sie in direkter
+Prunus cistena Hansen,
+Linie von Material stammen, das unter
+Prunus curdica Fenzl. & Fritsch.,
+Verwendung von geeigneten IndikatorPrunus domestica ssp. domestica L.,
 pflanzen oder gleichwertigem Verfahren
+Prunus domestica ssp. insititia (L.)
 amtlichen Tests, zumindest auf Plum
+C.K. Schneid.,
 pox virus, unterzogen wurde und sich
-dabei als frei von diesem besonders gefährlichen Schadorganismus erwiesen
+– Prunus domestica ssp. italica
+dabei als frei von diesem besonders ge(Borkh.) Hegi,
+fährlichen Schadorganismus erwiesen
+– Prunus glandulosa Thunb.,
 hat,
+– Prunus holoserica Batal.,
 oder
+– Prunus hortulana Bailey,
 – in direkter Linie von Material stammen,
-das unter geeigneten Bedingungen
-erhalten wurde und mit geeigneten
-Indikatorpflanzen oder gleichwertigen
-Verfahren während der letzten drei
-abgeschlossenen Vegetationsperioden
-mindestens einmal einem amtlichen
-Test, auf zumindest Plum pox virus, unterzogen wurde und sich dabei als frei
-von diesem besonders gefährlichen
-Schadorganismus erwiesen hat;
+– Prunus japonica Thunb.,
+das unter geeigneten Bedingungen er– Prunus mandshurica (Maxim.)
+halten wurde und mit geeigneten IndikaKoehne,
+torpflanzen oder gleichwertigen Verfah– Prunus maritima Marsh.,
+ren während der letzten drei abgeschlos– Prunus mume Sieb. et Zucc.,
+senen Vegetationsperioden mindestens
+– Prunus nigra Ait.,
+einmal einem amtlichen Test, auf zu– Prunus persica (L.) Batsch,
+mindest Plum pox virus, unterzogen
+– Prunus salicina L.,
+wurde und sich dabei als frei von die– Prunus sibirica L.,
+sem besonders gefährlichen Schador– Prunus simonii Carr.,
+ganismus erwiesen hat;
+– Prunus spinosa L.,
 b. an Pflanzen auf der Anbaufläche oder an
+– Prunus tomentosa Thunb.,
 an-fälligen Pflanzen in der unmittelbaren
-mgebung seit Beginn der letzten drei abgeschlossenen Vegetationsperioden keine Anzeichen von Krankheiten festgestellt worden sind, die durch Plum pox virus
+– Prunus triloba Lindl.,
+mgebung seit Beginn der letzten drei abge– andere für Plum pox virus anfällige
+schlossenen Vegetationsperioden keine AnArten von Prunus L.
+zeichen von Krankheiten festgestellt worden sind, die durch Plum pox virus
 verursacht werden,
 c. Pflanzen auf der Anbaufläche, die
 Anzeichen von Krankheiten aufgewiesen
 haben, die durch andere Viren oder virusähnliche Krankheitserreger verursacht
 wurden, gerodet worden sind.
-Unbeschadet der Bestimmungen, die gegebenenfalls für die Pflanzen gemäss Anhang 3
-Teil A, Nummern 9 und 18 oder Anhang 4
-Teil A Abschnitt I Nummern 15, 19.2 und 23.1
-gelten, amtliche Feststellung, dass
-a. die Pflanzen
-– entweder im Rahmen eines Zertifizierungssystems amtlich anerkannt wurden, das voraussetzt, dass sie in direkter
-Linie von Material stammen, das unter
-geeigneten Bedingungen erhalten wurde
-und mit geeigneten Indikatorpflanzen oder gleichwertigen Verfahren amtlichen Tests, zumindest auf die betreffenden besonders gefährlichen Schadorganismen, unterzogen wurde und sich
-dabei als frei von diesen besonders gefährlichen Schadorganismen erwiesen
-hat,
-oder
-– in direkter Linie von Material stammen,
-das unter geeigneten Bedingungen gehalten wird und während der letzten drei
-abgeschlossenen Vegetationsperioden
-unter Verwendung von geeigneten Indikatorpflanzen oder gleichwertigen Verfahren amtlichen Tests, zumindest auf
-
 23.2 Pflanzen von Prunus L., zum
-Anpflanzen bestimmt,
-a. mit Ursprung in Ländern, in denen
+Unbeschadet der Bestimmungen, die gegebeAnpflanzen bestimmt,
+nenfalls für die Pflanzen gemäss Anhang 3
+a. mit Ursprung in Ländern, in denen Teil A, Nummern 9 und 18 oder Anhang 4
 das Auftreten der betreffenden
-besonders gefährlichen Schadorganismen an Prunus L. bekannt ist
-b. ausser Samen, mit Ursprung in
-Ländern, in denen das Auftreten
-der betreffenden besonders gefährlichen Schadorganismen bekannt
-ist,
-c. ausser Samen, mit Ursprung in
-aussereuropäischen Ländern, in
-denen das Auftreten der
-massgeblichen besonders gefährlichen Schadorganismen bekannt
-ist.
-
-Die betreffenden besonders gefährlichen Schadorganismen sind:
-– für den unter Buchstabe a.
+Teil A Abschnitt I Nummern 15, 19.2 und 23.1
+besonders gefährlichen Schadorga- gelten, amtliche Feststellung, dass
+nismen an Prunus L. bekannt ist
+a. die Pflanzen
+b. ausser Samen, mit Ursprung in Län– entweder im Rahmen eines Zertifiziedern, in denen das Auftreten der berungssystems amtlich anerkannt wurtreffenden besonders gefährlichen
+den, das voraussetzt, dass sie in direkter
+Schadorganismen bekannt ist,
+Linie von Material stammen, das unter
+c. ausser Samen, mit Ursprung in ausgeeigneten Bedingungen erhalten wurde
+sereuropäischen Ländern, in
+und mit geeigneten Indikatorpflanzen denen das Auftreten der
+oder gleichwertigen Verfahren amtlimassgeblichen besonders gefährchen Tests, zumindest auf die betreffenlichen Schadorganismen bekannt ist.
+den besonders gefährlichen SchadorgaDie betreffenden besonders gefährnismen, unterzogen wurde und sich
+lichen Schadorganismen sind:
+dabei als frei von diesen besonders ge– für den unter Buchstabe a.
+fährlichen Schadorganismen erwiesen
 genannten Fall:
-– Tomato ringspot virus;
-– für den unter Buchstabe b.
-genannten Fall:
+hat,
 
 66
 
@@ -5234,12 +5028,13 @@ genannten Fall:
 
 Pflanzenschutzverordnung
 
-24.
-
 Waren
 
 Besondere Anforderungen
 
+– Tomato ringspot virus;
+– für den unter Buchstabe b.
+genannten Fall:
 – Cherry rasp leaf virus
 (amerikanische Erreger),
 – Peach mosaic virus
@@ -5256,31 +5051,13 @@ mycoplasm;
 – für den unter Buchstabe c.
 genannten Fall:
 – Little cherry pathogen
-Pflanzen von Rubus L., zum Anpflanzen bestimmt,
-a. mit Ursprung in Ländern, in denen
-das Auftreten der betreffenden
-besonders gefährlichen Schadorganismen an Rubus L. bekannt ist
-b. ausser Samen, mit Ursprung in
-Ländern, in denen das Auftreten
-der betreffenden besonders gefährlichen Schadorganismen bekannt
-ist
-Die betreffenden besonders
-gefährlichen Schadorganismen
-sind:
-– für den unter Buchstabe a)
-genannten Fall:
-– Tomato ringspot virus
-– Black raspberry latent virus
-– Cherry leafroll virus
-– Prunus necrotic ringspot
-virus
-– für den unter Buchstabe b)
-genannten Fall:
-– Raspberry leaf curl virus
-(amerikanische Erreger)
-– Cherry rasp leaf virus
-(amerikanische Erreger)
+24.
 
+oder
+– in direkter Linie von Material stammen,
+das unter geeigneten Bedingungen gehalten wird und während der letzten drei
+abgeschlossenen Vegetationsperioden
+unter Verwendung von geeigneten Indikatorpflanzen oder gleichwertigen Verfahren amtlichen Tests, zumindest auf
 den betreffenden besonders gefährlichen
 Schadorganismus, unterzogen wurde
 und sich dabei als frei von diesem besonders gefährlichen Schadorganismus
@@ -5293,33 +5070,49 @@ Anzeichen von Krankheiten festgestellt
 wurden, die durch die betreffenden
 besonders gefährlichen Schadorganismen
 verursacht werden.
-
-Unbeschadet der Anforderungen, die für die
+Pflanzen von Rubus L., zum Anpflanzen Unbeschadet der Anforderungen, die für die
+bestimmt,
 Pflanzen gemäss Anhang 4 Teil A Abschnitt I
-Nummer 19.2 gelten,
+a. mit Ursprung in Ländern, in denen Nummer 19.2 gelten,
 a. sind die Pflanzen frei von Blattläusen
+das Auftreten der betreffenden
 einschliesslich ihrer Eier
-b. amtliche Feststellung, dass
+besonders gefährlichen Schadorgab. amtliche Feststellung, dass
+nismen an Rubus L. bekannt ist
 aa. die Pflanzen
-– entweder im Rahmen eines Zertifizierungssystems amtlich anerkannt
+b. ausser Samen, mit Ursprung in Län– entweder im Rahmen eines Zertifidern, in denen das Auftreten der bezierungssystems amtlich anerkannt
+treffenden besonders gefährlichen
 wurden, das voraussetzt, dass sie in
-direkter Linie von Material stammen, das unter geeigneten Bedingungen erhalten wurde und mit geeigneten Indikatorpflanzen oder
+Schadorganismen bekannt ist
+direkter Linie von Material stamDie betreffenden besonders
+men, das unter geeigneten Bedingefährlichen Schadorganismen
+gungen erhalten wurde und mit gesind:
+eigneten Indikatorpflanzen oder
+– für den unter Buchstabe a)
 gleichwertigen Verfahren amtlichen
-Tests, zumindest auf die betreffenden besonders gefährlichen Schadorganismen, unterzogen wurde und
-sich dabei als frei von diesen besonders gefährlichen Schadorganismen
+genannten Fall:
+Tests, zumindest auf die betreffen– Tomato ringspot virus
+den besonders gefährlichen Schad– Black raspberry latent virus
+organismen, unterzogen wurde und
+– Cherry leafroll virus
+sich dabei als frei von diesen beson– Prunus necrotic ringspot
+ders gefährlichen Schadorganismen
+virus
 erwiesen hat
+– für den unter Buchstabe b)
 oder
-– in direkter Linie von Material stammen, das unter geeigneten Bedingungen erhalten wurde und während
-der letzten drei abgeschlossenen Vegetationsperioden mit geeigneten Indikatorpflanzen oder gleichwertigen
+genannten Fall:
+– in direkter Linie von Material stam– Raspberry leaf curl virus
+men, das unter geeigneten Bedin(amerikanische Erreger)
+gungen erhalten wurde und während
+– Cherry rasp leaf virus
+der letzten drei abgeschlossenen Ve(amerikanische Erreger)
+getationsperioden mit geeigneten Indikatorpflanzen oder gleichwertigen
 Verfahren amtlichen Tests, zumindest auf die betreffenden besonders
 gefährlichen Schadorganismen, unterzogen wurde und sich dabei als
 frei von diesen besonders gefährlichen Schadorganismen erwiesen hat;
 bb. an Pflanzen auf der Anbaufläche oder
 an
-anfälligen Pflanzen in der unmittelbaren
-Umgebung seit Beginn der letzten drei
-abgeschlossenen Vegetationsperioden
-keine Anzeichen von Krankheiten festgestellt wurden, die durch die betreffen-
 
 67
 
@@ -5331,8 +5124,7 @@ Waren
 mit Ursprung in Ländern, in
 denen das Auftreten von
 Synchytrium endobioticum
-(Schilbersky) Percival bekannt
-ist
+(Schilbersky) Percival bekannt ist
 
 25.2 Knollen von Solanum tuberosum L.
 
@@ -5350,7 +5142,10 @@ Landwirtschaftliche Produktion
 
 Besondere Anforderungen
 
-den besonders gefährlichen Schadorganismen verursacht werden.
+anfälligen Pflanzen in der unmittelbaren
+Umgebung seit Beginn der letzten drei
+abgeschlossenen Vegetationsperioden
+keine Anzeichen von Krankheiten festgestellt wurden, die durch die betreffenden besonders gefährlichen Schadorganismen verursacht werden.
 Unbeschadet der Verbote, die für die Knollen
 gemäss Anhang 3 Teil A Nummern 10, 11 und
 12 gelten, amtliche Feststellung, dass
@@ -5390,11 +5185,6 @@ a. die Knollen entweder ihren Ursprung in
 Gebieten haben, in denen das Auftreten von
 Ralstonia solanacearum (Smith) Yabuuchi
 et al. nicht bekannt ist,
-oder
-die Knollen in Gebieten, in denen das
-Auftreten von Ralstonia solanacearum
-(Smith) Yabuuchi et al. bekannt ist, von
-einer Anbaufläche stammen, die infolge der
 
 916.20
 
@@ -5405,10 +5195,13 @@ Waren
 25.4.1 Knollen von Solanum tuberosum L.,
 nicht zum Anpflanzen bestimmt
 
-25.4.2 Knollen von Solanum tuberosum L.
-
 Besondere Anforderungen
 
+oder
+die Knollen in Gebieten, in denen das
+Auftreten von Ralstonia solanacearum
+(Smith) Yabuuchi et al. bekannt ist, von
+einer Anbaufläche stammen, die infolge der
 Anwendung eines vom BLW anerkannten
 Verfahrens zur Tilgung von Ralstonia solanacearum (Smith) Yabuuchi et al. sich als
 frei von Ralstonia solanacearum (Smith)
@@ -5450,11 +5243,6 @@ Knollen in Anhang 3 Teil A Nummer 12 sowie
 Anhang 4 Teil A Abschnitt I Nummern 25.1,
 25.2 und 25.3 gelten, amtliche Feststellung,
 dass die Knollen ihren Ursprung in Gebieten
-haben, in denen das Auftreten von Ralstonia
-solanacearum (Smith) Yabuuchi et al. nicht
-bekannt ist.
-Unbeschadet der Bestimmungen, die für die
-Knollen in Anhang 3 Teil A Nummern 10, 11
 
 69
 
@@ -5462,45 +5250,16 @@ Knollen in Anhang 3 Teil A Nummern 10, 11
 
 Waren
 
-25.5 Pflanzen von Solanaceae, zum
-Anpflanzen bestimmt, ausser Samen,
-mit Ursprung in Ländern, in denen das
-Auftreten von Potato stolbur
-mycoplasm bekannt ist
-
-25.6 Pflanzen von Solanaceae, zum
-Anpflanzen bestimmt, ausser Knollen
-von Solanum tuberosum L. und Samen
-von Solanum lycopersicum L., mit
-Ursprung in Ländern, in denen das
-Auftreten von
-Potato spindle tuber viroid
-bekannt ist
-25.7 Pflanzen von Capsicum annuum L.,
-Solanum lycopersicum L., Musa L.,
-Nicotiana L. und Solanum melongena
-L., zum Anpflanzen bestimmt, ausser
-Samen, mit Ursprung in Ländern, in
-denen das Auftreten von Ralstonia
-solanacearum (Smith) Yabuuchi et al.
-bekannt ist
-
-26.
-
-Pflanzen von Humulus lupulus
-L., zum Anpflanzen bestimmt,
-ausser Samen
-
-27.1 Pflanzen von Dendranthema (DC.)
-Des Moul., Dianthus L. und Pelargonium l'Hérit. ex Ait., zum Anpflanzen
-bestimmt, ausser Samen
-
-70
-
 Landwirtschaftliche Produktion
 
 Besondere Anforderungen
 
+haben, in denen das Auftreten von Ralstonia
+solanacearum (Smith) Yabuuchi et al. nicht
+bekannt ist.
+25.4.2 Knollen von Solanum tuberosum L.
+Unbeschadet der Bestimmungen, die für die
+Knollen in Anhang 3 Teil A Nummern 10, 11
 und 12 sowie Anhang 4 Teil A Abschnitt I
 Nummern 25.1, 25.2, 25.3, 25.4 und 25.4.1
 gelten, amtliche Feststellung, dass
@@ -5512,40 +5271,44 @@ haben, das von der nationalen Pflanzenschutzorganisation nach den einschlägigen
 Internationalen Standards für phytosanitäre
 Massnahmen als frei von Scrobipalpopsis
 solanivora Povolny anerkannt wurde.
+25.5 Pflanzen von Solanaceae, zum
 Unbeschadet der Bestimmungen, die für die
+Anpflanzen bestimmt, ausser Samen,
 Knollen gemäss Anhang 3 Teil A Nummern
-10, 11, 12 und 13 und Anhang 4 Teil A Abschnitt I Nummern 25.1, 25.2, 25.3 und 25.4
+mit Ursprung in Ländern, in denen das 10, 11, 12 und 13 und Anhang 4 Teil A AbAuftreten von Potato stolbur
+schnitt I Nummern 25.1, 25.2, 25.3 und 25.4
+mycoplasm bekannt ist
 gelten, amtliche Feststellung, dass an den
 Pflanzen auf der Anbaufläche seit Beginn der
 letzten abgeschlossenen Vegetationsperiode
 keine Anzeichen von Potato stolbur mycoplasm
 festgestellt wurden.
+25.6 Pflanzen von Solanaceae, zum
 Unbeschadet der Bestimmungen, die für die
-Pflanzen gemäss Anhang 3 Teil A Nummern
-11 und 13 und Anhang 4 Teil A Abschnitt I
-Nummer 25.5 gelten, gegebenenfalls amtliche
-Feststellung, dass an den Pflanzen auf der
-Anbaufläche seit Beginn der letzten abgeschlossenen Vegetationsperiode keine Anzeichen von Potato spindle tuber viroid festgestellt wurden.
+Anpflanzen bestimmt, ausser Knollen Pflanzen gemäss Anhang 3 Teil A Nummern
+von Solanum tuberosum L. und Samen 11 und 13 und Anhang 4 Teil A Abschnitt I
+von Solanum lycopersicum L., mit Ur- Nummer 25.5 gelten, gegebenenfalls amtliche
+sprung in Ländern, in denen das Auftre- Feststellung, dass an den Pflanzen auf der
+Anbaufläche seit Beginn der letzten abgeten von
+schlossenen Vegetationsperiode keine AnzeiPotato spindle tuber viroid
+chen von Potato spindle tuber viroid festgebekannt ist
+stellt wurden.
+25.7 Pflanzen von Capsicum annuum L.,
 Unbeschadet der Bestimmungen, die für die
+Solanum lycopersicum L., Musa L.,
 Pflanzen gemäss Anhang 3 Teil A Nummern
-11 und 13 und Anhang 4 Teil A Abschnitt I
-Nummern 25.5 und 25.6 gelten, gegebenenfalls
-amtliche Feststellung, dass
+Nicotiana L. und Solanum melongena 11 und 13 und Anhang 4 Teil A Abschnitt I
+L., zum Anpflanzen bestimmt, ausser Nummern 25.5 und 25.6 gelten, gegebenenfalls
+Samen, mit Ursprung in Ländern, in de- amtliche Feststellung, dass
 a. die Pflanzen ihren Ursprung in Gebieten
-haben, die sich als frei von Ralstonia solanacearum (Smith) Yabuuchi et al. erwiesen
+nen das Auftreten von Ralstonia sohaben, die sich als frei von Ralstonia solanacearum (Smith) Yabuuchi et al. belanacearum (Smith) Yabuuchi et al. erwiekannt ist
+sen
 haben, oder
 b. an den Pflanzen auf der Anbaufläche seit
 Beginn der letzten abgeschlossenen Vegetationsperiode keine Anzeichen von Ralstonia
 solanacearum (Smith) Yabuuchi et al. festgestellt wurden.
-Amtliche Feststellung, dass an Hopfen auf der
-Anbaufläche seit Beginn der letzten
-abgeschlossenen Vegetationsperiode keine
-Anzeichen von Verticillium albo-atrum Reinke
-und Berthold und Verticillium dahliae Klebahn
-festgestellt wurden.
-Amtliche Feststellung, dass
-a. die Pflanzen ihren Ursprung in einem von
-Helicoverpa armigera (Hübner) und Spodoptera littoralis (Boisd.) freien Gebiet ha-
+
+70
 
 916.20
 
@@ -5553,18 +5316,25 @@ Pflanzenschutzverordnung
 
 Waren
 
-27.2 Pflanzen von Dendranthema (DC.)
-Des Moul., Dianthus L. und Pelargonium l'Hérit. ex Ait., ausser Samen
-
-28.
-
-Pflanzen von Dendranthema (DC.)
-Des Moul., zum Anpflanzen bestimmt,
-ausser Samen
+26.
 
 Besondere Anforderungen
 
-ben, das von der nationalen Pflanzenschutzorganisation nach den einschlägigen
+Pflanzen von Humulus lupulus
+L., zum Anpflanzen bestimmt,
+ausser Samen
+
+Amtliche Feststellung, dass an Hopfen auf der
+Anbaufläche seit Beginn der letzten
+abgeschlossenen Vegetationsperiode keine
+Anzeichen von Verticillium albo-atrum Reinke
+und Berthold und Verticillium dahliae Klebahn
+festgestellt wurden.
+27.1 Pflanzen von Dendranthema (DC.) Des Amtliche Feststellung, dass
+Moul., Dianthus L. und Pelargonium
+a. die Pflanzen ihren Ursprung in einem von
+l'Hérit. ex Ait., zum Anpflanzen beHelicoverpa armigera (Hübner) und Spostimmt, ausser Samen
+doptera littoralis (Boisd.) freien Gebiet haben, das von der nationalen Pflanzenschutzorganisation nach den einschlägigen
 Internationalen Standards für phytosanitäre
 Massnahmen anerkannt wurde,
 oder
@@ -5576,8 +5346,10 @@ Anzeichen von Helicoverpa armigera
 oder
 c. die Pflanzen einer geeigneten Behandlung
 zum Schutz vor diesen Organismen unterzogen wurden.
-Unbeschadet der Bestimmungen, die für die
+27.2 Pflanzen von Dendranthema (DC.) Des Unbeschadet der Bestimmungen, die für die
+Moul., Dianthus L. und Pelargonium
 Pflanzen in Anhang 4 Teil A Abschnitt I
+l'Hérit. ex Ait., ausser Samen
 Ziffer 27.1 gelten, amtliche Feststellung, dass
 a. die Pflanzen ihren Ursprung in einem von
 Spodoptera eridania (Cramer), Spodoptera
@@ -5596,15 +5368,28 @@ wurden,
 oder
 c. die Pflanzen einer geeigneten Behandlung
 zum Schutz vor diesen Organismen unterzogen wurden.
+28. Pflanzen von Dendranthema (DC.)
 Unbeschadet der Anforderungen, die für die
-Pflanzen gemäss Anhang 4 Teil A Abschnitt I
-Nummern 27.1 und 27.2 gelten, amtliche Feststellung, dass
+Des Moul., zum Anpflanzen bestimmt, Pflanzen gemäss Anhang 4 Teil A Abschnitt I
+Nummern 27.1 und 27.2 gelten, amtliche Festausser Samen
+stellung, dass
 a. die Pflanzen höchstens die F3-Generation
 von Material sind, das sich in virologischen
 Tests als frei von Chrysanthemum stunt
 viroid erwiesen hat, oder in direkter Linie
 von Material stammen, von dem sich eine
 repräsentative Probe von mindestens 10 %
+
+71
+
+916.20
+
+Waren
+
+Landwirtschaftliche Produktion
+
+Besondere Anforderungen
+
 bei einer amtlichen Untersuchung im Zeitpunkt der Blüte als frei von Chrysanthemum stunt viroid erwiesen hat;
 b. die Pflanzen oder Stecklinge
 – aus Betrieben stammen, die in den drei
@@ -5614,34 +5399,6 @@ wurden und bei denen in dieser Zeit
 keine Anzeichen von Puccinia horiana
 Hennings festgestellt wurden und in
 deren unmittelbarer Umgebung in den
-
-71
-
-916.20
-
-Waren
-
-28.1 Pflanzen von Dendranthema (DC.)
-Des Moul. und Solanum lycopersicum
-L., zum Anpflanzen bestimmt, ausser
-Samen
-
-29.
-
-Pflanzen von Dianthus L., zum
-Anpflanzen bestimmt, ausser Samen
-
-30.
-
-Zwiebeln von Tulipa L. und
-Narcissus L., ausser denjenigen, bei
-
-72
-
-Landwirtschaftliche Produktion
-
-Besondere Anforderungen
-
 drei Monaten vor der Ausfuhr keine
 Anzeichen von Puccinia horiana
 Hennings festgestellt wurden,
@@ -5654,9 +5411,11 @@ ihnen noch an den Pflanzen, von denen sie
 stammen, Anzeichen von Didymella ligulicola (Baker, Dimock & Davis) v. Arx festgestellt wurden oder bei bewurzelten Stecklingen weder an ihnen noch an dem
 Wurzelbett Anzeichen von Didymella ligulicola (Baker, Dimock & Davis) v. Arx
 festgestellt wurden.
-Unbeschadet der Bestimmungen, die für die
+28.1 Pflanzen von Dendranthema (DC.) Des Unbeschadet der Bestimmungen, die für die
+Moul. und Solanum lycopersicum L.,
 Pflanzen in Anhang 3 Teil A Nummer 13,
-Anhang 4 Teil A Abschnitt I Nummern 25.5,
+zum Anpflanzen bestimmt, ausser Sa- Anhang 4 Teil A Abschnitt I Nummern 25.5,
+men
 25.6, 25.7, 27.1, 27.2 und 28 gelten, amtliche
 Feststellung, dass
 a. die Pflanzen ununterbrochen in einem Land
@@ -5673,10 +5432,23 @@ Freiheit von Chrysanthemum stem necrosis
 virus festgestellt und dies durch amtliche
 Kontrollen und gegebenenfalls Testungen
 überprüft wurde.
+29. Pflanzen von Dianthus L., zum
 Unbeschadet der Anforderungen, die für die
+Anpflanzen bestimmt, ausser Samen
 Pflanzen in Anhang 4 Teil A Abschnitt I
 Nummer 27.1 und 27.2 gelten, amtliche Feststellung, dass
 – die Pflanzen in direkter Linie von Mutterpflanzen abstammen, die sich bei den in den
+
+72
+
+916.20
+
+Pflanzenschutzverordnung
+
+Waren
+
+Besondere Anforderungen
+
 letzten zwei Jahren mindestens einmal
 durchgeführten amtlich anerkannten Tests
 als frei von Erwinia chrysanthemi pv.
@@ -5685,96 +5457,65 @@ dianthicola (Hellmers) Dickey, Pseudomonas caryophylli (Burkholder) Starr & Burk
 – keine Anzeichen der vorgenannten
 besonders gefährlichen Schadorganismen
 an den Pflanzen festgestellt wurden.
+30. Zwiebeln von Tulipa L. und
 Amtliche Feststellung, dass an den Pflanzen
-seit Beginn der letzten abgeschlossenen
-
-916.20
-
-Pflanzenschutzverordnung
-
-31.
-
-Waren
-
-Besondere Anforderungen
-
-denen aus der Verpackung oder
-anderweitig hervorgeht, dass sie zum
-Direktverkauf an den Endverbraucher
-bestimmt sind, der keine gewerbliche
-Schnittblumenerzeugung betreibt
-Pflanzen von Pelargonium
-L’Hérit. ex Ait., zum Anpflanzen
-bestimmt, ausser Samen, mit Ursprung
-in Ländern, in denen das Auftreten
-von Tomato ringspot
-virus bekannt ist
-a. in denen das Auftreten von Xiphinema americanum Cobb sensu lato
-(aussereuropäische Populationen)
-oder anderer Vektoren von Tomato
-ringspot virus nicht bekannt ist;
-
-Vegetationsperiode keine Anzeichen von
-Ditylenchus dipsaci (Kühn) Filipjev festgestellt
-wurden.
-
-b. in denen das Auftreten von Xiphinema americanum Cobb sensu lato
-(aussereuropäische Populationen)
-oder anderer Träger von Tomato
-ringspot virus bekannt ist
-
-32.1 Pflanzen von krautigen Arten, zum
-Anpflanzen bestimmt, ausser
-– Zwiebeln,
-– Kormi,
-– Pflanzen der Familie
-Gramineae,
-– Rhizomen,
-– Samen,
-– Knollen,
-mit Ursprung in Ländern, in
-denen das Auftreten von
-Liriomyza sativae (Blanchard)
-und Amauromyza maculosa
-(Malloch) bekannt ist
-
+Narcissus L., ausser denjenigen, bei de- seit Beginn der letzten abgeschlossenen
+nen aus der Verpackung oder anderwei- Vegetationsperiode keine Anzeichen von
+tig hervorgeht, dass sie zum Direktver- Ditylenchus dipsaci (Kühn) Filipjev festgestellt
+kauf an den Endverbraucher bestimmt wurden.
+sind, der keine gewerbliche Schnittblumenerzeugung betreibt
+31. Pflanzen von Pelargonium
 Unbeschadet der Anforderungen, die für die
-Pflanzen gemäss Anhang 4 Teil A Abschnitt I
-Nummern 27.1 und 27.2 gelten,
-
+L’Hérit. ex Ait., zum Anpflanzen bePflanzen gemäss Anhang 4 Teil A Abschnitt I
+stimmt, ausser Samen, mit Ursprung in Nummern 27.1 und 27.2 gelten,
 amtliche Feststellung, dass die Pflanzen
+Ländern, in denen das Auftreten von
 a. unmittelbar von Anbauflächen stammen,
-die als frei von Tomato ringspot virus bekannt sind,
-oder
-b. höchstens die F4-Generation von Mutterpflanzen sind, die sich bei amtlich anerkannten Virustests als frei von Tomato
+Tomato ringspot
+die als frei von Tomato ringspot virus bevirus bekannt ist
+kannt sind,
+a. in denen das Auftreten von Xiphioder
+nema americanum Cobb sensu lato
+(aussereuropäische Populationen) b. höchstens die F4-Generation von Mutterpflanzen sind, die sich bei amtlich aneroder anderer Vektoren von Tomato
+kannten Virustests als frei von Tomato
+ringspot virus nicht bekannt ist;
 ringspot virus erwiesen haben;
-amtliche Feststellung, dass die Pflanzen
-a. unmittelbar von Anbauflächen stammen,
+b. in denen das Auftreten von Xiphinema americanum Cobb sensu lato amtliche Feststellung, dass die Pflanzen
+(aussereuropäische Populationen) a. unmittelbar von Anbauflächen stammen,
 bei denen Boden und Pflanzen als frei von
+oder anderer Träger von Tomato
 Tomato ringspot virus bekannt sind,
+ringspot virus bekannt ist
 oder
 b. höchstens die F2-Generation von Mutterpflanzen sind, die sich bei amtlich anerkannten Virustests als frei von Tomato
 ringspot virus erwiesen haben.
+32.1 Pflanzen von krautigen Arten, zum
 Unbeschadet der Bestimmungen, die für die
+Anpflanzen bestimmt, ausser
 Pflanzen in Anhang 4 Teil A Abschnitt I
-Ziffern 27.1, 27.2, 28 und 29 gelten, gegebenenfalls amtliche Feststellung, dass die Pflanzen in Baumschulen angezogen wurden und
+– Zwiebeln,
+Ziffern 27.1, 27.2, 28 und 29 gelten, gegebe– Kormi,
+nenfalls amtliche Feststellung, dass die Pflan– Pflanzen der Familie
+zen in Baumschulen angezogen wurden und
+Gramineae,
 a. ihren Ursprung in einem Gebiet haben, das
+– Rhizomen,
 im Ausfuhrland vom nationalen
+– Samen,
 Pflanzenschutzdienst dieses Landes gemäss
+– Knollen,
 den einschlägigen internationalen Normen
 für Pflanzenschutzmassnahmen als frei von
-Liriomyza sativae (Blanchard) und Amauromyza maculosa (Malloch) befunden wurde und in den Zeugnissen gemäss Artikel 11 dieser Verordnung unter der Rubrik
+mit Ursprung in Ländern, in
+Liriomyza sativae (Blanchard) und Amaudenen das Auftreten von
+romyza maculosa (Malloch) befunden wurLiriomyza sativae (Blanchard)
+de und in den Zeugnissen gemäss Artiund Amauromyza maculosa
+kel 11 dieser Verordnung unter der Rubrik
+(Malloch) bekannt ist
 «Zusätzliche Erklärung» aufgeführt ist,
 oder
 b. ihren Ursprung an einem Erzeugungsort
 haben, der im Ausfuhrland vom nationalen
-Pflanzenschutzdienst dieses Landes gemäss
-den einschlägigen internationalen Normen
-für Pflanzenschutzmassnahmen als frei von
-Liriomyza sativae (Blanchard) und Amauromyza maculosa (Malloch) befunden wurde und in den Zeugnissen gemäss Artikel 11 dieser Verordnung unter der Rubrik
-«Zusätzliche Erklärung» aufgeführt ist und
-bei amtlichen Kontrollen, die in den drei
-Monaten vor der Ausfuhr mindestens ein-
 
 73
 
@@ -5782,30 +5523,17 @@ Monaten vor der Ausfuhr mindestens ein-
 
 Waren
 
-32.2 Schnittblumen von
-Dendranthema (DC) Des. Moul.,
-Dianthus L., Gypsophila L. und
-Solidago L., und Blattgemüse
-von Apium graveolens L. und
-Ocimum L.
-
-32.3 Pflanzen von krautigen Arten, zum
-Anpflanzen bestimmt, ausser
-– Zwiebeln,
-– Kormi,
-– Pflanzen der Familie
-Gramineae,
-– Rhizomen,
-– Samen,
-– Knollen
-
-74
-
 Landwirtschaftliche Produktion
 
 Besondere Anforderungen
 
-mal monatlich durchgeführt wurden, als frei
+Pflanzenschutzdienst dieses Landes gemäss
+den einschlägigen internationalen Normen
+für Pflanzenschutzmassnahmen als frei von
+Liriomyza sativae (Blanchard) und Amauromyza maculosa (Malloch) befunden wurde und in den Zeugnissen gemäss Artikel 11 dieser Verordnung unter der Rubrik
+«Zusätzliche Erklärung» aufgeführt ist und
+bei amtlichen Kontrollen, die in den drei
+Monaten vor der Ausfuhr mindestens einmal monatlich durchgeführt wurden, als frei
 von Liriomyza sativae (Blanchard) und
 Amauromyza maculosa (Malloch) befunden
 wurde,
@@ -5825,32 +5553,40 @@ das frei ist von Liriomyza sativae
 (Malloch), in einem sterilen Medium in vitro unter sterilen Bedingungen gezüchtet
 werden, die einen Befall mit Liriomyza sativae (Blanchard) und Amauromyza maculosa (Malloch) ausschliessen und in durchsichtigen Behältern unter sterilen
 Bedingungen verschickt werden.
+32.2 Schnittblumen von
 Amtliche Feststellung, dass die Schnittblumen
-und das Blattgemüse
-– ihren Ursprung in einem Gebiet haben, das
+Dendranthema (DC) Des. Moul., Dian- und das Blattgemüse
+thus L., Gypsophila L. und Solidago L., – ihren Ursprung in einem Gebiet haben, das
 frei von Liriomyza sativae (Blanchard) und
+und Blattgemüse
 Amauromyza maculosa (Malloch) ist,
+von Apium graveolens L. und
 oder
+Ocimum L.
 – unmittelbar vor der Ausfuhr amtlich untersucht und als frei von Liriomyza sativae
 (Blanchard) und Amauromyza maculosa
 (Malloch) befunden worden sind.
+32.3 Pflanzen von krautigen Arten, zum
 Unbeschadet der Bestimmungen, die für die
+Anpflanzen bestimmt, ausser
 Pflanzen in Anhang 4 Teil A Abschnitt I
+– Zwiebeln,
 Ziffern 27.1, 27.2, 28, 29 und 32.1 gelten,
+– Kormi,
 amtliche Feststellung, dass die Pflanzen
+– Pflanzen der Familie
 a. ihren Ursprung in einem Gebiet haben,
+Gramineae,
 das als frei von Liriomyza huidobrensis
+– Rhizomen,
 (Blanchard) und Liriomyza trifolii
+– Samen,
 (Burgess) bekannt ist,
+– Knollen
 oder
 b. bei amtlichen Kontrollen, die in den drei
-Monaten vor der Ernte mindestens einmal
-monatlich durchgeführt wurden, keine Anzeichen von Liriomyza huidobrensis
-(Blanchard) oder Liriomyza trifolii (Burgess) am Erzeugungsort festgestellt wurden,
-oder
-c. die Pflanzen unmittelbar vor der Ausfuhr
-amtlich untersucht und als frei von Liriomyza huidobrensis (Blanchard) und Liriomyza
-trifolii (Burgess) befunden und einer geeigneten Behandlung gegen Liriomyza
+
+74
 
 916.20
 
@@ -5860,29 +5596,17 @@ Waren
 
 33.
 
-Im Freiland gezogene, bewurzelte
-Pflanzen, eingepflanzt oder zum
-Anpflanzen bestimmt
-
 34.
-
-Erde und Nährsubstrat, das Pflanzen
-anhaftet oder beigefügt ist und ganz
-oder teilweise aus Erde oder festen
-organischen Stoffen wie Teilen von
-Pflanzen, Humus, einschliesslich Torf
-oder Rinden, oder einem festen
-anorganischen Stoff zur Erhaltung der
-Lebensfähigkeit der Pflanzen besteht,
-mit Ursprung in:
-– der Türkei,
-– Belarus, Georgien, Moldau, Russland, der Ukraine,
-– anderen aussereuropäischen
-Ländern als Algerien, Ägypten,
-Israel, Libyen, Marokko, Tunesien
 
 Besondere Anforderungen
 
+Monaten vor der Ernte mindestens einmal
+monatlich durchgeführt wurden, keine Anzeichen von Liriomyza huidobrensis
+(Blanchard) oder Liriomyza trifolii (Burgess) am Erzeugungsort festgestellt wurden,
+oder
+c. die Pflanzen unmittelbar vor der Ausfuhr
+amtlich untersucht und als frei von Liriomyza huidobrensis (Blanchard) und Liriomyza
+trifolii (Burgess) befunden und einer geeigneten Behandlung gegen Liriomyza
 huidobrensis (Blanchard) und Liriomyza
 trifolii (Burgess) unterzogen worden sind,
 oder
@@ -5894,8 +5618,10 @@ huidobrensis (Blanchard) und Liriomyza
 trifolii (Burgess) ausschliessen und in
 durchsichtigen Behältern unter sterilen
 Bedingungen verschickt werden.
+Im Freiland gezogene, bewurzelte
 Amtliche Feststellung, dass
-a. der Erzeugungsort bekanntermassen frei
+Pflanzen, eingepflanzt oder zum Ana. der Erzeugungsort bekanntermassen frei
+pflanzen bestimmt
 von Clavibacter michiganensis ssp. sepedonicus (Spieckermann et Kotthoff) Davis
 et al. und Synchytrium endobioticum
 (Schilbersky) Percival ist
@@ -5904,23 +5630,43 @@ b. die Pflanzen ihren Ursprung auf einer
 Anbaufläche haben, die bekanntermassen
 frei von Globodera pallida (Stone) Behrens
 und Globodera rostochiensis (Wollenweber) Behrens ist.
+Erde und Nährsubstrat, das Pflanzen
 Amtliche Feststellung, dass
-a. das Kultursubstrat bei der Einpflanzung
-– entweder als frei von Erde und
+anhaftet oder beigefügt ist und ganz oder a. das Kultursubstrat bei der Einpflanzung
+teilweise aus Erde oder festen organi– entweder als frei von Erde und
+schen Stoffen wie Teilen von Pflanzen,
 organischen Stoffen befunden
-oder
+Humus, einschliesslich Torf oder Rinoder
+den, oder einem festen anorganischen
 – als frei von Schadinsekten und
+Stoff zur Erhaltung der Lebensfähigkeit
 -nematoden befunden und einer
-geeigneten Prüfung oder Hitzebehandlung oder Begasung unterzogen wurde,
-damit gewährleistet ist, dass es frei von
+der Pflanzen besteht, mit Ursprung in:
+geeigneten Prüfung oder Hitzebehand– der Türkei,
+lung oder Begasung unterzogen wurde,
+– Belarus, Georgien, Moldau, Russdamit gewährleistet ist, dass es frei von
+land, der Ukraine,
 anderen Schadorganismen ist,
+– anderen aussereuropäischen
 oder
-– einer geeigneten Behandlung unterzogen
+Ländern als Algerien, Ägypten, Is– einer geeigneten Behandlung unterzorael, Libyen, Marokko, Tunesien
+gen
 wurde, um die Freiheit von Schadorganismen zu gewährleisten
 und
 b. seit der Einpflanzung
 – entweder geeignete Massnahmen
 getroffen wurden, um zu gewährleisten,
+
+75
+
+916.20
+
+Waren
+
+Landwirtschaftliche Produktion
+
+Besondere Anforderungen
+
 dass das Kultursubstrat frei von Schadorganismen ist
 oder
 – die Pflanzen in den zwei Wochen vor
@@ -5931,58 +5677,40 @@ während der Beförderung erforderliche
 Mindestmenge verblieben ist, und dass,
 wenn die Pflanzen umgepflanzt wurden,
 das dafür verwendete Kultursubstrat den
-Anforderungen unter Buchstabe a ent-
-
-75
-
-916.20
-
-Waren
-
+Anforderungen unter Buchstabe a entspricht.
 35.1 Pflanzen von Beta vulgaris L.,
-zum Anpflanzen bestimmt,
+Amtliche Feststellung, dass auf der Anbauzum Anpflanzen bestimmt,
+fläche seit Beginn der letzten abgeschlossenen
 ausser Samen
-35.2 Pflanzen von Beta vulgaris L., zum
-Anpflanzen bestimmt, ausser Samen,
-mit Ursprung in Ländern, in denen
-das Auftreten von Beet leaf curl virus
-bekannt ist
-
-36.1 Pflanzen, zum Anpflanzen
-bestimmt, ausser
-– Zwiebeln,
-– Kormi,
-– Rhizomen,
-– Samen,
-– Knollen
-
-76
-
-Landwirtschaftliche Produktion
-
-Besondere Anforderungen
-
-spricht.
-Amtliche Feststellung, dass auf der Anbaufläche seit Beginn der letzten abgeschlossenen
 Vegetationsperiode keine Anzeichen von Beet
 curly top virus (aussereuropäische Isolate)
 festgestellt worden sind.
+35.2 Pflanzen von Beta vulgaris L., zum
 Unbeschadet der Anforderungen, die für die
-Pflanzen gemäss Anhang 4 Teil A Abschnitt I
+Anpflanzen bestimmt, ausser Samen, mitPflanzen gemäss Anhang 4 Teil A Abschnitt I
 Nummer 35.1 gelten, amtliche Feststellung,
-dass
+Ursprung in Ländern, in denen
+das Auftreten von Beet leaf curl virus dass
 a. das Auftreten von Beet leaf curl virus im
+bekannt ist
 Anbaugebiet nicht bekannt ist,
 und
 b. auf der Anbaufläche oder in deren unmittelbarer Umgebung seit Beginn der letzten
 abgeschlossenen Vegetationsperiode keine
 Anzeichen von Beet leaf curl virus festgestellt wurden.
+36.1 Pflanzen, zum Anpflanzen
 Unbeschadet der Bestimmungen, die für die
+bestimmt, ausser
 Pflanzen in Anhang 4 Teil A Abschnitt I
+– Zwiebeln,
 Ziffern 27.1, 27.2, 28, 29, 31, 32.1 und 32.3
+– Kormi,
 gelten, gegebenenfalls amtliche Feststellung,
+– Rhizomen,
 dass die Pflanzen in Baumschulen angezogen
+– Samen,
 worden sind und
+– Knollen
 a. ihren Ursprung in einem Gebiet haben, das
 im Ausfuhrland vom nationalen Pflanzenschutzdienst dieses Landes gemäss den einschlägigen internationalen Normen für
 Pflanzenschutzmassnahmen als frei von
@@ -6001,6 +5729,17 @@ den Zeugnissen gemäss Artikel 11 dieser
 Verordnung unter der Rubrik «Zusätzliche
 Erklärung» aufgeführt ist und bei amtlichen
 Kontrollen, die in den drei Monaten vor der
+
+76
+
+916.20
+
+Pflanzenschutzverordnung
+
+Waren
+
+Besondere Anforderungen
+
 Ausfuhr mindestens einmal monatlich
 durchgeführt wurden, als frei von Thrips
 palmi Karny befunden wurde,
@@ -6014,66 +5753,58 @@ in den Zeugnissen gemäss Artikel 11 dieser
 Verordnung aufzuführen,
 oder
 d. von Pflanzenmaterial (Explantat) stammen,
-
-916.20
-
-Pflanzenschutzverordnung
-
-Waren
-
-36.2 Schnittblumen von Orchidaceae und
-Früchte von Momordica L. und
-Solanum melongena L.
-
-36.3 Früchte von Capsicum L. mit Ursprung in Belize, Costa Rica, der
-Dominikanischen Republik, El Salvador, Guatemala, Honduras, Jamaika,
-Mexiko, Nicaragua, Panama, Puerto
-Rico, den Vereinigten Staaten und
-Französisch-Polynesien, wo das
-Auftreten von Anthonomus eugenii
-Cano bekannt ist
-
-37.
-
-Pflanzen von Palmae, zum Anpflanzen bestimmt, ausser Samen, mit
-Ursprung in aussereuropäischen
-Ländern
-
-Besondere Anforderungen
-
 das frei ist von Thrips palmi Karny, in einem sterilen Medium in vitro unter sterilen
 Bedingungen gezüchtet werden, die einen
 Befall mit Thrips palmi Karny ausschliessen und in durchsichtigen Behältern unter
 sterilen Bedingungen verschickt werden.
+36.2 Schnittblumen von Orchidaceae und
 Amtliche Feststellung, dass die Schnittblumen
+Früchte von Momordica L. und
 und Früchte
 – ihren Ursprung in einem Land haben, das
+Solanum melongena L.
 frei von Thrips palmi Karny ist,
 oder
 – unmittelbar vor der Ausfuhr amtlich untersucht und als frei von Thrips palmi Karny
 befunden worden sind.
-Amtliche Feststellung, dass die Früchte
-a. ihren Ursprung in einem von Anthonomus
-eugenii Cano freien Gebiet haben, das von
+36.3 Früchte von Capsicum L. mit Ursprung Amtliche Feststellung, dass die Früchte
+in Belize, Costa Rica, der Dominikani- a. ihren Ursprung in einem von Anthonomus
+schen Republik, El Salvador, Guatemala, eugenii Cano freien Gebiet haben, das von
+Honduras, Jamaika, Mexiko, Nicaragua,
 der nationalen Pflanzenschutzorganisation
+Panama, Puerto Rico, den Vereinigten
 nach den einschlägigen Internationalen
+Staaten und Französisch-Polynesien, wo
 Standards für phytosanitäre Massnahmen
-anerkannt wurde und in dem Pflanzenschutzzeugnis nach Artikel 11 dieser Verordnung unter der Rubrik «Zusätzliche
+das Auftreten von Anthonomus eugenii
+anerkannt wurde und in dem PflanzenCano bekannt ist
+schutzzeugnis nach Artikel 11 dieser Verordnung unter der Rubrik «Zusätzliche
 Erklärung» eingetragen ist,
 oder
-b. ihren Ursprung an einem Erzeugungsort
-haben, der im Ausfuhrland von der nationalen Pflanzenschutzorganisation dieses Landes nach den einschlägigen Internationalen
+b. ihren Ursprung an einem Erzeugungsort haben, der im Ausfuhrland von der nationalen
+Pflanzenschutzorganisation dieses Landes
+nach den einschlägigen Internationalen
 Standards für phytosanitäre Massnahmen
 als frei von Anthonomus eugenii Cano befunden wurde und in dem Pflanzenschutzzeugnis nach Artikel 11 dieser Verordnung
 unter der Rubrik «Zusätzliche Erklärung»
 aufgeführt ist und bei amtlichen Kontrollen,
 die in den zwei Monaten vor der Ausfuhr
-mindestens einmal monatlich am Erzeugungsort und in dessen unmittelbarer
-Nachbarschaft durchgeführt wurden, als frei
-von Anthonomus eugenii Cano befunden
-wurde.
-Unbeschadet der Verbote, die für die Pflanzen
-in Anhang 3 Teil A Nummer 17 gelten, amtliche Feststellung, dass
+mindestens einmal monatlich am Erzeugungsort und in dessen unmittelbarer Nachbarschaft durchgeführt wurden, als frei von
+Anthonomus eugenii Cano befunden wurde.
+37. Pflanzen von Palmae, zum Anpflanzen Unbeschadet der Verbote, die für die Pflanzen
+bestimmt, ausser Samen, mit Ursprung in Anhang 3 Teil A Nummer 17 gelten, amtliche Feststellung, dass
+in aussereuropäischen Ländern
+
+77
+
+916.20
+
+Waren
+
+Landwirtschaftliche Produktion
+
+Besondere Anforderungen
+
 a. die Pflanzen entweder aus einem Gebiet
 stammen, das als frei von Palm lethal yellowing mycoplasm und Cadang-Cadang
 viroid bekannt ist, und weder am Ort der
@@ -6083,40 +5814,6 @@ dafür festgestellt wurden oder
 b. an den Pflanzen seit Beginn der letzten
 abgeschlossenen Vegetationsperiode keine
 Anzeichen für Palm lethal yellowing mycoplasm und Cadang-Cadang viroid festgestellt wurden, und dass Pflanzen am Ort der
-
-77
-
-916.20
-
-Waren
-
-37.1 Pflanzen von Palmae, zum Anpflanzen bestimmt, die an der Basis des
-Stammes einen Durchmesser von über
-5 cm aufweisen und zu den folgenden
-Gattungen gehören:
-Brahea Mart., Butia Becc., Chamaerops L., Jubaea Kunth, Livistona R.
-Br., Phoenix L., Sabal Adans., Syagrus Mart., Trachycarpus H. Wendl.,
-Trithrinax Mart., Washingtonia Raf.
-
-38.1 …
-38.2 Pflanzen von Fuchsia L., zum
-Anpflanzen bestimmt, ausser
-Samen, mit Ursprung in den
-USA oder Brasilien
-39.
-
-78
-
-Bäume und Sträucher, zum
-Anpflanzen bestimmt, ausser Samen
-und Pflanzen in Gewebekultur, mit
-Ursprung in Ländern ausserhalb
-Europas und des Mittelmeerraums
-
-Landwirtschaftliche Produktion
-
-Besondere Anforderungen
-
 Erzeugung, die den Verdacht begründen,
 dass diese Krankheitserreger eingeschleppt
 sein könnten, an diesem Ort gerodet wurden
@@ -6125,15 +5822,23 @@ Duzee unterzogen wurden,
 c. Gewebekulturen von Material stammen, das
 die Bedingungen gemäss den Buchstaben a
 und b erfüllt.
-Unbeschadet der Verbote, die für die Pflanzen
-in Anhang 3 Teil A Nummer 17 gelten, und
-unbeschadet der Anforderungen in Anhang 4
+37.1 Pflanzen von Palmae, zum Anpflanzen Unbeschadet der Verbote, die für die Pflanzen
+bestimmt, die an der Basis des Stammes in Anhang 3 Teil A Nummer 17 gelten, und
+einen Durchmesser von über 5 cm auf- unbeschadet der Anforderungen in Anhang 4
+weisen und zu den folgenden
 Teil A Abschnitt I Nummer 37, amtliche
+Gattungen gehören:
 Feststellung, dass die Pflanzen
+Brahea Mart., Butia Becc.,
 a. ununterbrochen in einem Land gestanden
-haben, in dem das Auftreten von Paysandisia archon (Burmeister) nicht bekannt ist;
+Chamaerops L., Jubaea Kunth,
+haben, in dem das Auftreten von PaysanLivistona R. Br., Phoenix L., Sabal
+disia archon (Burmeister) nicht bekannt ist;
+Adans., Syagrus Mart.,
 oder
+Trachycarpus H. Wendl., Trithrinax
 b. ununterbrochen in einem Gebiet gestanden
+Mart., Washingtonia Raf.
 haben, das von der nationalen Pflanzenschutzorganisation nach den einschlägigen
 Internationalen Standards für phytosanitäre
 Massnahmen als frei von Paysandisia archon (Burmeister) anerkannt wurde;
@@ -6149,16 +5854,8 @@ gestanden haben, die einen vollständigen physischen Schutz gegen die Einschlepp
 pro Jahr, die zu geeigneter Zeit – auch
 unmittelbar vor der Ausfuhr – durchgeführt wurden, keine Anzeichen von
 Paysandisia archon (Burmeister) festgestellt wurden.
-Amtliche Feststellung, dass auf der Anbaufläche keine Anzeichen für das Auftreten von
-Aculops fuchsiae Keifer festgestellt wurden
-und dass die Pflanzen unmittelbar vor der
-Ausfuhr untersucht wurden und sich als frei
-von Aculops fuchsiae Keifer erwiesen haben.
-Unbeschadet der Bestimmungen, die für die
-Pflanzen gemäss Anhang 3 Teil A Nummern 1,
-2, 3, 9, 9.1, 13, 15 und 18, Anhang 3 Teil B
-Nummer 1 und Anhang 4 Teil A Abschnitt I
-Nummern 8.1, 8.2, 9, 10, 11.1, 11.2, 12, 13.1,
+
+78
 
 916.20
 
@@ -6166,35 +5863,34 @@ Pflanzenschutzverordnung
 
 Waren
 
-40.
+Besondere Anforderungen
 
-Laubbäume und -sträucher,
+38.1 …
+38.2 Pflanzen von Fuchsia L.,
 zum Anpflanzen bestimmt,
-ausser Samen und Pflanzen in
-Gewebekultur, mit Ursprung
-in Ländern ausserhalb Europas
-und des Mittelmeerraums
+ausser Samen, mit Ursprung in den
+USA oder Brasilien
+39.
+
+40.
 
 41.
 
-Ein- und zweijährige Pflanzen,
-ausser Gramineae, zum Anpflanzen
-bestimmt, ausser Samen, mit Ursprung
-in Ländern ausserhalb Europas und
-des Mittelmeerraums
-
-42.
-
-Pflanzen von Gramineae mehrjähriger Ziergräser der Unterfamilien Bambusoideae, Panicoideae
-und der Gattungen Buchloe, Bouteloua
-Lag., Calamagrostis, Cortaderia
-Stapf., Glyceria R. Bz., Hakonechloa
-Mak. ex Honda, Hystrix, Molinia,
-Phalaris L., Shibataea, Spartina
-Schreb., Stipa L., Uniola L., zum
-
-Besondere Anforderungen
-
+Amtliche Feststellung, dass auf der Anbaufläche keine Anzeichen für das Auftreten von
+Aculops fuchsiae Keifer festgestellt wurden
+und dass die Pflanzen unmittelbar vor der
+Ausfuhr untersucht wurden und sich als frei
+von Aculops fuchsiae Keifer erwiesen haben.
+Bäume und Sträucher, zum
+Unbeschadet der Bestimmungen, die für die
+Anpflanzen bestimmt, ausser Samen
+Pflanzen gemäss Anhang 3 Teil A Nummern 1,
+und Pflanzen in Gewebekultur, mit
+2, 3, 9, 9.1, 13, 15 und 18, Anhang 3 Teil B
+Nummer 1 und Anhang 4 Teil A Abschnitt I
+Ursprung in Ländern ausserhalb
+Nummern 8.1, 8.2, 9, 10, 11.1, 11.2, 12, 13.1,
+Europas und des Mittelmeerraums
 13.2, 14, 15, 17, 18, 19.1, 19.2, 20, 22.1, 22.2,
 23.1, 23.2, 24, 25.5, 25.6, 26, 27.1, 27.2, 28,
 29, 32.1, 32.2, 33, 34, 36.1, 36.2, 38.1 und 38.2
@@ -6213,18 +5909,27 @@ Nematoden, Insekten, Milben und Pilze
 erwiesen haben oder einer angemessenen
 Behandlung zur Tilgung solcher
 Organismen unterzogen wurden.
+Laubbäume und -sträucher,
 Unbeschadet der Bestimmungen, die für die
+zum Anpflanzen bestimmt,
 Pflanzen in Anhang 3 Teil A Nummern 2, 3, 9,
 15, 16, 17 und 18, Anhang 3 Teil B Nummer 1
+ausser Samen und Pflanzen in
+Gewebekultur, mit Ursprung
 und Anhang 4 Teil A Abschnitt I Nummern
 11.1, 11.2, 11.3, 12, 13.1, 13.2, 14, 15, 17, 18,
+in Ländern ausserhalb Europas
+und des Mittelmeerraums
 19.1, 19.2, 20, 22.1, 22.2, 23.1, 23.2, 24, 33,
 36.1, 38.1, 38.2, 39 und 45.1 gelten, gegebenenfalls amtliche Feststellung, dass sich die
 Pflanzen in Vegetationsruhe befinden und frei
 von Blättern sind.
-Unbeschadet der Bestimmungen, die gegebenenfalls für die Pflanzen gemäss Anhang 3
+Ein- und zweijährige Pflanzen,
+Unbeschadet der Bestimmungen, die gegebeausser Gramineae, zum Anpflanzen be- nenfalls für die Pflanzen gemäss Anhang 3
+stimmt, ausser Samen, mit Ursprung
 Teil A Nummern 11 und 13 und Anhang 4
-Teil A Abschnitt I Nummern 25.5, 25.6, 32.1,
+in Ländern ausserhalb Europas und des Teil A Abschnitt I Nummern 25.5, 25.6, 32.1,
+Mittelmeerraums
 32.2, 32.3, 33, 34, 35.1 und 35.2 gelten, amtliche Feststellung, dass die Pflanzen
 – in Baumschulen angezogen wurden
 – frei von Pflanzenresten, Blüten und
@@ -6233,22 +5938,14 @@ Früchten sind
 untersucht wurden
 und
 – sich dabei als frei von Anzeichen schädlicher Bakterien, Viren und virusähnlicher Organismen erwiesen haben
-– sich entweder als frei von Anzeichen
-schädlicher Nematoden, Insekten, Milben und Pilze erwiesen haben oder einer
-geeigneten Behandlung zur Tilgung
-solcher Organismen unterzogen wurden.
-Unbeschadet der Anforderungen, die gegebenenfalls für die Pflanzen gemäss Anhang 4
-Teil A Abschnitt I Nummern 33 und 34 gelten,
-amtliche Feststellung, dass die Pflanzen
-– in Baumschulen angezogen wurden
-– frei von Pflanzenresten, Blüten und
-Früchten sind
-– vor der Ausfuhr zu geeigneten Zeitpunkten
-untersucht wurden
 
 79
 
 916.20
+
+Waren
+
+42.
 
 43.
 
@@ -6256,25 +5953,39 @@ untersucht wurden
 
 Landwirtschaftliche Produktion
 
-Waren
-
 Besondere Anforderungen
 
-Anpflanzen bestimmt, ausser
-Samen, mit Ursprung in Ländern
-ausserhalb Europas und des
-Mittelmeerraums
-
+– sich entweder als frei von Anzeichen
+schädlicher Nematoden, Insekten, Milben und Pilze erwiesen haben oder einer
+geeigneten Behandlung zur Tilgung
+solcher Organismen unterzogen wurden.
+Pflanzen von Gramineae mehrUnbeschadet der Anforderungen, die gegebejähriger Ziergräser der Unternenfalls für die Pflanzen gemäss Anhang 4
+familien Bambusoideae, Panicoideae Teil A Abschnitt I Nummern 33 und 34 gelten,
+und der Gattungen Buchloe, Bouteloua amtliche Feststellung, dass die Pflanzen
+Lag., Calamagrostis, Cortaderia Stapf., – in Baumschulen angezogen wurden
+Glyceria R. Bz., Hakonechloa Mak. ex – frei von Pflanzenresten, Blüten und
+Früchten sind
+Honda, Hystrix, Molinia, Phalaris L.,
+Shibataea, Spartina Schreb., Stipa L., – vor der Ausfuhr zu geeigneten Zeitpunkten
+untersucht wurden
+Uniola L., zum Anpflanzen bestimmt,
 und
-– sich dabei als frei von Anzeichen schädlicher Bakterien, Viren und virusähnlicher Organismen erwiesen haben
+ausser
+– sich dabei als frei von Anzeichen schädSamen, mit Ursprung in Ländern auslicher Bakterien, Viren und virusserhalb Europas und des
+ähnlicher Organismen erwiesen haben
+Mittelmeerraums
 – entweder sich als frei von Anzeichen
 schädlicher Nematoden, Insekten, Milben und Pilze erwiesen haben oder einer
 geeigneten Behandlung zur Tilgung
 solcher Organismen unterzogen wurden.
-Unbeschadet der Anforderungen, die gegebenenfalls für die Pflanzen in Anhang 3 Teil A
+Auf natürliche oder künstliche Weise
+Unbeschadet der Anforderungen, die gegebekleinwüchsig gehaltene Pflanzen, zum nenfalls für die Pflanzen in Anhang 3 Teil A
 Nummern 1, 2, 3, 9, 9.1, 13, 15, und 18, in
+Anpflanzen bestimmt, ausser Samen,
 Anhang 3 Teil B Nummer 1 sowie in Anhang 4
+mit Ursprung in aussereuropäischen
 Teil A Abschnitt I Nummern 8.1, 9, 10, 11.1,
+Ländern
 11.2, 12, 13.1, 13.2, 14, 15, 17, 18, 19.1, 19.2,
 20, 22.1, 22.2, 23.1, 23.2, 24, 25.5, 25.6, 26,
 27.1, 27.2, 28, 32.1, 32.2, 33, 34, 36.1, 36.2,
@@ -6298,20 +6009,7 @@ wurden, um sicherzustellen, dass sie
 frei von aussereuropäischen Rostarten sind; Wirkstoff, Konzentration
 und Datum der Anwendung dieser
 Behandlungen sind unter der Rubrik
-«Entseuchung und/oder Desinfizierung» in dem in Artikel 8 dieser
-Verordnung genannten Pflanzenschutzzeugnis anzugeben,
-– mindestens sechsmal jährlich in geeigneten Zeitabständen amtlich auf
-die in den Anhängen 1 und 2 genannten besonders gefährlichen
-Schadorganis-men untersucht wurden. Diese Untersuchungen, die auch
-an Pflanzen in unmittelbarer Nachbarschaft der unter Buchstabe a. genannten Baumschulen vorzunehmen
-sind, umfassen mindestens eine visuelle Inspektion jeder Rei-he des
-Feldes der Baumschule sowie eine
-
-Auf natürliche oder künstliche Weise
-kleinwüchsig gehaltene Pflanzen, zum
-Anpflanzen bestimmt, ausser Samen,
-mit Ursprung in aussereuropäischen
-Ländern
+«Entseuchung und/oder Desinfizie-
 
 916.20
 
@@ -6321,6 +6019,24 @@ Waren
 
 Besondere Anforderungen
 
+–
+
+–
+
+–
+
+–
+
+–
+
+rung» in dem in Artikel 8 dieser
+Verordnung genannten Pflanzenschutzzeugnis anzugeben,
+mindestens sechsmal jährlich in geeigneten Zeitabständen amtlich auf
+die in den Anhängen 1 und 2 genannten besonders gefährlichen
+Schadorganis-men untersucht wurden. Diese Untersuchungen, die auch
+an Pflanzen in unmittelbarer Nachbarschaft der unter Buchstabe a. genannten Baumschulen vorzunehmen
+sind, umfassen mindestens eine visuelle Inspektion jeder Rei-he des
+Feldes der Baumschule sowie eine
 visuelle Inspektion aller oberhalb
 des Kultursubstrates wachsenden
 Pflanzenteile von Stichprobe von
@@ -6329,37 +6045,23 @@ der Pflanzen dieser Gattung 3000
 Pflanzen nicht übersteigt, oder 10 %
 der Pflanzen, wenn es mehr als 3000
 Pflanzen dieser Gattung gibt,
-– bei diesen Inspektionen als frei von
+bei diesen Inspektionen als frei von
 den unter dem vorstehenden Gedankenstrich genannten relevanten besonders gefährlichen Schadorganismen befunden wurden. Befallene
 Pflanzen sind zu beseitigen. Die übrigen Pflanzen sind gegebenenfalls
 wirksam zu behandeln und ausserdem für einen angemessenen Zeitraum zu halten und zu untersuchen,
 um sicherzustellen, dass sie von diesen besonders gefährlichen Schadorganismen frei sind,
-– entweder in unbenutztem künstlichem
-Kultursubstrat oder in einem natürlichen Kultursubstrat angepflanzt
-wurden, das begast oder einer geeigneten Hitzebehandlung unterzogen
-und bei einer anschliessenden Untersuchung als frei von Schadorganismen befunden wurde;
-– unter Bedingungen gehalten wurden,
+entweder in unbenutztem künstlichem Kultursubstrat oder in einem
+natürlichen Kultursubstrat angepflanzt wurden, das begast oder einer geeigneten Hitzebehandlung unterzogen und bei einer
+anschliessenden Untersuchung als
+frei von Schadorganismen befunden
+wurde;
+unter Bedingungen gehalten wurden,
 die gewährleisten, dass das Kultursubstrat weiterhin von Schadorganismen frei bleibt; ausserdem
 wurden sie innerhalb von zwei
 Wochen vor dem Versand
-– geschüttelt und mit sauberem
-Wasser gewaschen, um das
-ursprüngliche Kultursubstrat zu
-entfernen, und dann wurzelnackt
-gehalten
+geschüttelt und mit sauberem Wasser gewaschen, um das ursprüngliche Kultursubstrat zu entfernen, und
+dann wurzelnackt gehalten
 oder
-– geschüttelt und mit sauberem
-Wasser gewaschen, um das
-ursprüngliche Kultursubstrat zu
-entfernen, und dann in Kultursubstrat wieder angepflanzt, das den
-Bedingungen unter Buchstabe aa.
-fünfter Gedankenstrich entspricht,
-oder
-– geeigneten Behandlungen unterzogen, um sicherzustellen, dass das
-Kultursubstrat frei von Schadorganismen ist; Wirkstoff,
-Konzentration und Datum der
-Anwendung dieser Behandlungen
-sind in dem in Artikel 8 dieser
 
 81
 
@@ -6369,31 +6071,20 @@ Waren
 
 44.
 
-Krautige mehrjährige Pflanzen, zum
-Anpflanzen bestimmt, ausser Samen,
-der Familien Caryophyllaceae
-(ausser Dianthus L.), Compositae
-(ausser Dendranthema [DC.]
-Des Moul.), Cruciferae,
-Leguminosae und Rosaceae
-(ausser Fragaria L.), mit Ursprung
-in Ländern ausserhalb Europas und
-des Mittelmeerraums
-
-45.1 Pflanzen von krautigen Arten und
-Pflanzen von Ficus L. und Hibiscus
-L., zum Anpflanzen bestimmt, ausser
-Zwiebeln, Kormi, Rhizomen, Samen
-und Knollen, mit Ursprung in aussereuropäischen Ländern
-
-82
-
 Landwirtschaftliche Produktion
 
 Besondere Anforderungen
 
-Verordnung genannten Pflanzenschutzzeugnis unter der Rubrik
-«Entseuchung und/oder Desinfizierung»
+– geschüttelt und mit sauberem Wasser gewaschen, um das
+ursprüngliche Kultursubstrat zu entfernen, und dann in Kultursubstrat
+wieder angepflanzt, das den Bedingungen unter Buchstabe aa. fünfter
+Gedankenstrich entspricht,
+oder
+– geeigneten Behandlungen unterzogen, um sicherzustellen, dass das
+Kultursubstrat frei von Schadorganismen ist; Wirkstoff,
+Konzentration und Datum der
+Anwendung dieser Behandlungen
+sind in dem in Artikel 8 dieser Verordnung genannten Pflanzenschutzzeugnis unter der Rubrik «Entseuchung und/oder Desinfizierung»
 anzugeben,
 bb. in verschlossenen Behältern verpackt
 werden, die amtlich verplombt und mit
@@ -6410,7 +6101,18 @@ die Pflanzen
 – in Baumschulen angezogen wurden,
 – frei von Pflanzenresten, Blüten und
 Früchten sind,
+
+Krautige mehrjährige Pflanzen, zum
+Anpflanzen bestimmt, ausser Samen,
+der Familien Caryophyllaceae
+(ausser Dianthus L.), Compositae
+(ausser Dendranthema [DC.]
+Des Moul.), Cruciferae,
+Leguminosae und Rosaceae
+(ausser Fragaria L.), mit Ursprung
+in Ländern ausserhalb Europas und des
 – vor der Ausfuhr zu geeigneten Zeitpunkten
+Mittelmeerraums
 untersucht wurden
 und
 – sich dabei als frei von Anzeichen besonders gefährlicher Bakterien, Viren und
@@ -6419,14 +6121,30 @@ haben
 – sich entweder als frei von Anzeichen
 besonders gefährlichen Nematoden,
 Insekten, Milben und Pilze erwiesen
-haben oder einer angemessenen Behandlung zur Tilgung solcher Organismen
-unterzogen wurden.
+haben oder einer angemessenen Behandlung zur Tilgung solcher Organismen unterzogen wurden.
+45.1 Pflanzen von krautigen Arten und
 Unbeschadet der Bestimmungen, die für die
-Pflanzen in Anhang 4 Teil A Abschnitt I
-Ziffern 27.1, 27.2, 28, 29, 32.1, 32.3 und 36.1
+Pflanzen von Ficus L. und Hibiscus L., Pflanzen in Anhang 4 Teil A Abschnitt I
+zum Anpflanzen bestimmt, ausser Zwie- Ziffern 27.1, 27.2, 28, 29, 32.1, 32.3 und 36.1
+beln, Kormi, Rhizomen, Samen
 gelten, amtliche Feststellung, dass die Pflanzen
-a. ihren Ursprung in einem Gebiet haben, das
-im Ausfuhrland vom nationalen Pflanzenschutzdienst dieses Landes gemäss den einschlägigen internationalen Normen für
+und Knollen, mit Ursprung in aussereu- a. ihren Ursprung in einem Gebiet haben, das
+ropäischen Ländern
+im Ausfuhrland vom nationalen Pflanzen-
+
+82
+
+916.20
+
+Pflanzenschutzverordnung
+
+Waren
+
+Besondere Anforderungen
+
+45.2 Schnittblumen von Aster spp.,
+
+schutzdienst dieses Landes gemäss den einschlägigen internationalen Normen für
 Pflanzenschutzmassnahmen als frei von
 Bemisia tabaci Genn. (aussereuropäische
 Populationen) befunden wurde und in den
@@ -6437,29 +6155,6 @@ haben, der im Ausfuhrland vom nationalen
 Pflanzenschutzdienst dieses Landes gemäss
 den einschlägigen internationalen Normen
 für Pflanzenschutzmassnahmen als frei von
-
-916.20
-
-Pflanzenschutzverordnung
-
-Waren
-
-45.2 Schnittblumen von Aster spp.,
-Eryngium L., Gypsophila L.,
-Hypericum L., Lisianthus L.,
-Rosa L., Solidago L.,
-Trachelium L. und Blattgemüse von
-Ocimum L., mit Ursprung
-in aussereuropäischen Ländern
-
-45.3 Pflanzen von Solanum lycopersicum
-L., zum Anpflanzen bestimmt, ausser
-Samen, mit Ursprung in Ländern, in
-denen das Auftreten des Tomato Leaf
-Curl Virus bekannt ist
-
-Besondere Anforderungen
-
 Bemisia tabaci Genn. (aussereuropäische
 Populationen) befunden wurde und in den
 Zeugnissen gemäss Artikel 11 dieser Verordnung unter der Rubrik «Zusätzliche Erklärung» aufgeführt ist und bei amtlichen
@@ -6491,6 +6186,24 @@ das frei ist von Bemisia tabaci Genn. (aussereuropäische Populationen), in eine
 mit Bemisia tabaci Genn. (aussereuropäische Populationen) ausschliessen und in
 durchsichtigen Behältern unter sterilen Bedingungen verschickt werden.
 Amtliche Feststellung, dass die Schnittblumen
+
+83
+
+916.20
+
+Waren
+
+Landwirtschaftliche Produktion
+
+Besondere Anforderungen
+
+Eryngium L., Gypsophila L.,
+Hypericum L., Lisianthus L.,
+Rosa L., Solidago L.,
+Trachelium L. und Blattgemüse von
+Ocimum L., mit Ursprung
+in aussereuropäischen Ländern
+
 und das Blattgemüse
 – ihren Ursprung in einem Land haben, das
 frei von Bemisia tabaci Genn. (ausser
@@ -6498,38 +6211,23 @@ europäische Populationen) ist,
 oder
 – unmittelbar vor der Ausfuhr amtlich untersucht und als frei von Bemisia tabaci Genn.
 (ausser-europäische Populationen) befunden worden sind.
-Unbeschadet der Anforderungen, die gegebenenfalls für Pflanzen in Anhang 3 Teil A
-Nummer 13 und Anhang 4 Teil A Abschnitt I
-Nummer 25.5, 25.6 und 25.7 gelten,
-
-83
-
-916.20
-
-46.
-
-84
-
-Landwirtschaftliche Produktion
-
-Waren
-
-Besondere Anforderungen
-
-a. wo das Auftreten von
-Bemisia tabaci Genn.
-nicht bekannt ist
-b. wo das Auftreten von
-Bemisia tabaci Genn.
-bekannt ist
-
+45.3 Pflanzen von Solanum lycopersicum L., Unbeschadet der Anforderungen, die gegebezum Anpflanzen bestimmt, ausser Sa- nenfalls für Pflanzen in Anhang 3 Teil A
+men, mit Ursprung in Ländern, in denen Nummer 13 und Anhang 4 Teil A Abschnitt I
+das Auftreten des Tomato Leaf Curl Vi- Nummer 25.5, 25.6 und 25.7 gelten,
 amtliche Feststellung, dass an den Pflanzen
+rus bekannt ist
 keine Anzeichen von Tomato Yellow Leaf Curl
+a. wo das Auftreten von
 Virus beobachtet wurden;
+Bemisia tabaci Genn.
 amtliche Feststellung, dass
+nicht bekannt ist
 a. keine Anzeichen von Tomato Yellow Leaf
+b. wo das Auftreten von
 Curl Virus an den Pflanzen beobachtet
+Bemisia tabaci Genn.
 wurden
+bekannt ist
 und
 aa. die Pflanzen ihren Ursprung in Gebieten
 haben, die als frei von Bemisia tabaci
@@ -6546,16 +6244,12 @@ und einer geeigneten Behandlung und
 Überwachung unterzogen wurde, die die
 Freiheit von Bemisia tabaci Genn. gewährleistet.
 Unbeschadet der Bestimmungen, die für die
-Pflanzen gemäss Anhang 3 Teil A Nummer 13
-und Anhang 4 Teil A Abschnitt I Nummern
-25.5, 25.6, 32.1, 32.2, 32.3, 35.1, 35.2, 44, 45,
+46. Pflanzen, zum Anpflanzen bestimmt,
+ausser Samen, Zwiebeln, Knollen, Kor- Pflanzen gemäss Anhang 3 Teil A Nummer 13
+mi und Rhizome, mit Ursprung in Län- und Anhang 4 Teil A Abschnitt I Nummern
+dern, in denen das Auftreten der betref- 25.5, 25.6, 32.1, 32.2, 32.3, 35.1, 35.2, 44, 45,
 45.1, 45.2 und 45.3 gegebenenfalls gelten,
-
-Pflanzen, zum Anpflanzen bestimmt,
-ausser Samen, Zwiebeln, Knollen,
-Kormi und Rhizome, mit Ursprung in
-Ländern, in denen das Auftreten der
-betreffenden besonders gefährlichen
+fenden besonders gefährlichen
 Schadorganismen bekannt ist;
 Die betreffenden besonders
 gefährlichen Schadorganismen sind:
@@ -6567,29 +6261,12 @@ virus,
 – Squash leaf curl virus,
 – andere durch Bemisia tabaci Genn.
 übertragene Viren;
-a. Länder, in denen das Aufreten von
-Bemisia tabaci Genn.
-(aussereuropäische Populationen)
-oder anderer Vektoren der betreffenden Erreger nicht bekannt ist
-b. Länder, in denen das Auftreten von
-Bemisia tabaci Genn. (aussereuropäische Populationen) oder anderer
-Vektoren der betreffenden
-Erreger bekannt ist
-
-amtliche Feststellung, dass an den Pflanzen
+a. Länder, in denen das Aufreten von amtliche Feststellung, dass an den Pflanzen
 während der gesamten Vegetationsperiode
-keine Anzeichen der betreffenden besonders
-gefährlichen Schadorganismen festgestellt
-wurden;
-amtliche Feststellung, dass an den Pflanzen
-während eines angemessenen Zeitraumes keine
-Anzeichen der betreffenden besonders gefährlichen Schadorganismen festgestellt wurden
-und
-a. die Pflanzen von Anbauflächen stammen,
-die bekanntermassen als frei von Bemisia
-tabaci Genn. und anderen Vektoren der betreffenden besonders gefährlichen Schadorganismen sind,
-oder
-b. die Anbaufläche bei den zu geeigneter Zeit
+Bemisia tabaci Genn.
+(aussereuropäische Populationen) keine Anzeichen der betreffenden besonders
+
+84
 
 916.20
 
@@ -6599,17 +6276,24 @@ Waren
 
 47.
 
-Samen von Helianthus
-annuus L.
-
 48.
-
-Samen von Solanum lycopersicum L.
-
-49.1 Samen von Medicago sativa L.
 
 Besondere Anforderungen
 
+oder anderer Vektoren der betref- gefährlichen Schadorganismen festgestellt
+fenden Erreger nicht bekannt ist
+wurden;
+b. Länder, in denen das Auftreten von amtliche Feststellung, dass an den Pflanzen
+Bemisia tabaci Genn. (aussereuro- während eines angemessenen Zeitraumes keine
+päische Populationen) oder anderer Anzeichen der betreffenden besonders gefährVektoren der betreffenden
+lichen Schadorganismen festgestellt wurden
+Erreger bekannt ist
+und
+a. die Pflanzen von Anbauflächen stammen,
+die bekanntermassen als frei von Bemisia
+tabaci Genn. und anderen Vektoren der betreffenden besonders gefährlichen Schadorganismen sind,
+oder
+b. die Anbaufläche bei den zu geeigneter Zeit
 durchgeführten amtlichen Kontrollen frei
 von Bemisia tabaci Genn. und anderen
 Vektoren war,
@@ -6617,7 +6301,9 @@ oder
 c. die Pflanzen einer geeigneten Behandlung
 zur Tilgung von Bemisia tabaci Genn.
 unterzogen wurden.
+Samen von Helianthus
 Amtliche Feststellung, dass
+annuus L.
 a. die Samen ihren Ursprung in Gebieten
 haben, die als frei von Plasmopara halstedii
 (Farlow) Berl. & de Toni bekannt sind,
@@ -6627,6 +6313,7 @@ erzeugt wurden, die gegen alle im Anbaugebiet anwesenden Rassen von Plasmopara
 halstedii (Farlow) Berl. & de Toni resistent
 sind, einer angemessenen Behandlung gegen Plasmopara halstedii (Farlow) Berl. &
 de Toni unterzogen wurden.
+Samen von Solanum lycopersicum L.
 Amtliche Feststellung dass die Samen durch
 eine geeignete Säureextraktionsmethode oder
 eine gleichwertige Methode, die vom BLW
@@ -6644,8 +6331,20 @@ oder
 c. die Samen einem amtlichen Test zumindest
 auf diese besonders gefährlichen Schadorganismen an einer repräsentativen Probe
 und unter Verwendung geeigneter Methoden un-terzogen wurden und sich dabei als
+
+85
+
+916.20
+
+Waren
+
+Landwirtschaftliche Produktion
+
+Besondere Anforderungen
+
 frei von den betreffenden Schadorganismen
 erwiesen hat.
+49.1 Samen von Medicago sativa L.
 Amtliche Feststellung, dass
 a. auf der Anbaufläche seit Beginn der letzten
 abgeschlossenen Vegetationsperiode keine
@@ -6656,41 +6355,18 @@ oder
 b. vor der Ausfuhr eine Entseuchung erfolgte,
 oder
 c. die Samen mit einem geeigneten physikalischen Verfahren gegen Ditylenchus dipsaci
-
-85
-
-916.20
-
-Waren
-
-49.2 Samen von Medicago sativa L., mit
-Ursprung in Ländern, in
-denen das Auftreten von Clavibacter
-michiganensis ssp. insidiosus Davis
-et al. bekannt ist
-
-51.
-
-52.
-
-86
-
-Samen von Phaseolus L.
-
-Samen von Zea mays L.
-
-Landwirtschaftliche Produktion
-
-Besondere Anforderungen
-
 (Kühn) Filipjev behandelt worden sind und
 dieser Schadorganismus bei Laboruntersuchungen anhand einer repräsentativen Probe
 nicht festgestellt wurde.
+49.2 Samen von Medicago sativa L., mit
 Unbeschadet der Anforderungen, die für die
+Ursprung in Ländern, in
 Pflanzen gemäss Anhang 4 Teil A Abschnitt I
-Nummer 49.1 gelten, amtliche Feststellung,
+denen das Auftreten von Clavibacter mi- Nummer 49.1 gelten, amtliche Feststellung,
 dass
-a. das Auftreten von Clavibacter michiganensis ssp. insidiosus Davis et al. seit Beginn
+chiganensis ssp. insidiosus Davis
+a. das Auftreten von Clavibacter michiganenet al. bekannt ist
+sis ssp. insidiosus Davis et al. seit Beginn
 der letzten zehn Jahre weder im Betrieb
 noch in seiner unmittelbaren Umgebung
 bekannt wurde
@@ -6714,15 +6390,36 @@ ssp. insidiosus Davis et al. festgestellt wurden;
 d. auf der Anbaufläche der Kultur während
 der letzten drei Jahre vor der Aussaat keine
 Medicago sativa L. angebaut wurde.
+51. Samen von Phaseolus L.
 Amtliche Feststellung, dass
 a. die Samen ihren Ursprung in einem Gebiet
-haben, das als frei von Xanthomonas campestris pv. phaseoli (Smith) Dye bekannt
+haben, das als frei von Xanthomonas cam-
+
+86
+
+916.20
+
+Pflanzenschutzverordnung
+
+Waren
+
+Besondere Anforderungen
+
+pestris pv. phaseoli (Smith) Dye bekannt
 ist,
 oder
+
+52.
+
+53.
+
+54.
+
 b. eine repräsentative Probe der Samen
 getestet wurde und sich dabei als frei von
 Xanthomonas campestris pv. phaseoli
 (Smith) Dye erwiesen hat.
+Samen von Zea mays L.
 Amtliche Feststellung, dass
 a. die Samen ihren Ursprung in Gebieten
 haben, die als frei von Erwinia stewartii
@@ -6731,42 +6428,19 @@ oder
 b. eine repräsentative Probe der Samen
 getestet wurde und sich dabei als frei von
 Erwinia
-
-916.20
-
-Pflanzenschutzverordnung
-
-Waren
-
-53.
-
-54.
-
-Samen der Gattungen Triticum, Secale
-und X Triticosecale aus Afghanistan,
-Indien, Irak, Iran, Mexiko, Nepal,
-Pakistan, Südafrika und den USA, wo
-das Auftreten von Tilletia indica Mitra
-bekannt ist.
-Körner der Gattungen Triticum, Secale
-und X Triticosecale aus Afghanistan,
-Indien, Irak, Iran, Mexiko, Nepal,
-Pakistan, Südafrika und den USA, wo
-das Auftreten von Tilletia indica Mitra
-bekannt ist.
-
-Besondere Anforderungen
-
 stewartii (Smith) Dye erwiesen hat.
-Amtliche Feststellung, dass die Samen aus
-einem Gebiet stammen, von dem bekannt ist,
-dass Tilletia indica Mitra nicht auftritt.
-
-Amtliche Feststellung, dass
-a. die Körner aus einem Gebiet stammen, von
-dem bekannt ist, dass Tilletia indica Mitra
+Samen der Gattungen Triticum, Secale Amtliche Feststellung, dass die Samen aus
+und X Triticosecale aus Afghanistan, In- einem Gebiet stammen, von dem bekannt ist,
+dien, Irak, Iran, Mexiko, Nepal, Pakis- dass Tilletia indica Mitra nicht auftritt.
+tan, Südafrika und den USA, wo das
+Auftreten von Tilletia indica Mitra bekannt ist.
+Körner der Gattungen Triticum, Secale Amtliche Feststellung, dass
+und X Triticosecale aus Afghanistan, In- a. die Körner aus einem Gebiet stammen, von
+dien, Irak, Iran, Mexiko, Nepal, Pakisdem bekannt ist, dass Tilletia indica Mitra
+tan, Südafrika und den USA, wo das
 nicht auftritt
-oder
+Auftreten von Tilletia indica Mitra beoder
+kannt ist.
 b. an den Pflanzen auf ihrer Anbaufläche
 während ihrer letzten abgeschlossenen Vegetationsperiode keine Anzeichen für Tilletia indica Mitra beobachtet wurden und
 repräsentative Körnerproben, die sowohl
@@ -6774,14 +6448,30 @@ bei der Ernte als auch vor dem Versand entnommen und untersucht wurden, sich bei
 diesen Untersuchungen als frei von Tilletia
 indica Mitra erwiesen haben.
 
+87
+
+916.20
+
+Landwirtschaftliche Produktion
+
 Abschnitt II
 Waren schweizerischen Ursprungs oder aus Mitgliedstaaten
 der Europäischen Union
 Waren
 
-Besondere Anforderungen
-
 2.
+
+4.
+
+5.
+
+6.
+
+7.
+
+88
+
+Besondere Anforderungen
 
 Holz von Platanus L., auch ohne seine
 natürliche Oberflächenrundung
@@ -6798,86 +6488,59 @@ Verpackung angebracht ist, wird nachgewiesen, dass das Holz einer künstlichen
 Trocknung bei geeignetem Temperatur/Zeit-Verhältnis bis auf einen Feuchtigkeitsgehalt von weniger als 20 % TS zur
 Zeit der
 Behandlung unterzogen wurde.
-
-3.1
-3.2
-3.3
-3.4
-
-…
-…
-…
-…
-
-87
-
-916.20
-
-Landwirtschaftliche Produktion
-
-Waren
-
-Besondere Anforderungen
-
-4.
-
 Pflanzen von Pinus L., zum
-Anpflanzen bestimmt, ausser
+Amtliche Feststellung, dass auf der AnbauAnpflanzen bestimmt, ausser
+fläche oder in deren unmittelbarer Umgebung
 Samen
-
-5.
-
-Pflanzen von Abies Mill., Cedrus
-Trew, Larix Mill., Picea A. Dietr.,
-Pinus L., Pseudotsuga Carr. und
-Tsuga Carr., ausser Samen
-
-6.
-
-Pflanzen von Populus L.,
-zum Anpflanzen bestimmt,
-ausser Samen
-
-7.
-
-Pflanzen von Castanea Mill.
-und Quercus L.,
-zum Anpflanzen bestimmt,
-ausser Samen
-
-8.
-
-Pflanzen von Platanus L.,
-zum Anpflanzen bestimmt,
-ausser Samen
-
-9.1.
-
-Pflanzen von Chaenomeles Lindl.,
-Crataegus L., Cydonia Mill., Eriobotrya Lindl., Malus Mill., Prunus
-L., Pyrus L., zum Anpflanzen bestimmt, ausser Samen
-
-Amtliche Feststellung, dass auf der Anbaufläche oder in deren unmittelbarer Umgebung
 seit Beginn der letzten abgeschlossenen Vegetationsperiode keine Anzeichen von Scirrhia
 acicola (Dearn.) Siggers oder Scirrhia pini
 Funk & Parker festgestellt wurden.
-Unbeschadet der Anforderungen, die gegebenenfalls für die Pflanzen in Anhang 4 Teil A
-Abschnitt II Nummer 4 gelten, amtliche Feststellung, dass weder am Ort der Erzeugung
+Pflanzen von Abies Mill., Cedrus Trew, Unbeschadet der Anforderungen, die gegebeLarix Mill., Picea A. Dietr., Pinus L., nenfalls für die Pflanzen in Anhang 4 Teil A
+Pseudotsuga Carr. und Tsuga Carr., aus- Abschnitt II Nummer 4 gelten, amtliche Festser Samen
+stellung, dass weder am Ort der Erzeugung
 noch in dessen unmittelbarer Umgebung seit
 Beginn der letzten abgeschlossenen Vegetationsperiode Anzeichen von Melampsora medusae Thümen festgestellt wurden.
-Amtliche Feststellung, dass auf der Anbaufläche oder in ihrer unmittelbaren Umgebung
+Pflanzen von Populus L.,
+Amtliche Feststellung, dass auf der Anbauzum Anpflanzen bestimmt,
+fläche oder in ihrer unmittelbaren Umgebung
+ausser Samen
 seit Beginn der letzten abgeschlossenen Vegetationsperiode keine Anzeichen von
 Melampsora medusae Thümen festgestellt
 wurden.
+Pflanzen von Castanea Mill.
 Amtliche Feststellung, dass
+und Quercus L.,
 a. die Pflanzen ihren Ursprung in Gebieten
-haben, die als frei von Cryphonectria parasitica (Murrill) Barr bekannt sind,
+zum Anpflanzen bestimmt,
+haben, die als frei von Cryphonectria paraausser Samen
+sitica (Murrill) Barr bekannt sind,
 oder
 b. auf der Anbaufläche oder in deren unmittelbarer Umgebung seit Beginn der letzten
 ab
 geschlossenen Vegetationsperiode keine
 Anzeichen von Cryphonectria parasitica
 (Murrill) Barr festgestellt wurden.
+
+916.20
+
+Pflanzenschutzverordnung
+
+Waren
+
+8.
+
+9.1.
+
+9.
+
+10.
+
+Besondere Anforderungen
+
+Pflanzen von Platanus L.,
+zum Anpflanzen bestimmt,
+ausser Samen
+
 Amtliche Feststellung, dass
 a. die Pflanzen ihren Ursprung in einem
 Gebiet
@@ -6888,52 +6551,38 @@ b. auf der Anbaufläche oder in deren unmittelbarer Umgebung seit Beginn der let
 abgeschlossenen Vegetationsperiode keine
 Anzeichen von Ceratocystis fimbriata f.sp.
 platani Walter festgestellt wurden.
+Pflanzen von Chaenomeles Lindl.,
 Amtliche Feststellung, dass die Pflanzen ihren
+Crataegus L., Cydonia Mill.,
 Ursprung in einem Gebiet haben, das als frei
+Eriobotrya Lindl., Malus Mill.,
 von Monilinia fructicola (Winter) Honey gilt,
-und auf der Anbaufläche seit Beginn der letzten
+Prunus L., Pyrus L., zum Anpflanzen und auf der Anbaufläche seit Beginn der letzten
+bestimmt, ausser Samen
 abgeschlossenen Vegetationsperiode keine
 Anzeichen von Monilinia fructicola (Winter)
 Honey festgestellt wurden.
-
-88
-
-916.20
-
-Pflanzenschutzverordnung
-
-Waren
-
-Besondere Anforderungen
-
-9.
-
 Pflanzen von Amelanchier Med.,
-Chaenomeles Lindl., Crataegus L.,
-Cydonia Mill., Eriobotrya Lindl.,
-Malus Mill., Mespilus L., Pyracantha
-Roem., Pyrus L. und Sorbus L., zum
-Anpflanzen bestimmt, ausser Samen
-
-10.
-
-Pflanzen von Citrus L., Fortunella
-Swingle, Poncirus Raf. und ihren
-Hybriden, ausser Samen und Früchten
-
 Amtliche Feststellung, dass
-a. die Pflanzen aus Gebieten stammen, die
+Chaenomeles Lindl., Crataegus L., Cy- a. die Pflanzen aus Gebieten stammen, die
+donia Mill., Eriobotrya Lindl.,
 nach den Bestimmungen gemäss Anhang 4
+Malus Mill., Mespilus L., Pyracantha
 Teil B Nummer 21 als frei von Erwinia
+Roem., Pyrus L. und Sorbus L., zum
 amylovora (Burr.) Winsl. et al. anerkannt
+Anpflanzen bestimmt, ausser Samen
 sind,
 oder
 b. die Pflanzen auf ihrer Anbaufläche und in
 ihrer unmittelbaren Umgebung, die Anzeichen von Erwinia amylovora (Burr.) Winsl.
 et al. aufgewiesen haben, entfernt wurden.
+Pflanzen von Citrus L., Fortunella
 Amtliche Feststellung, dass
 a. die Pflanzen aus Gebieten stammen, die
+Swingle, Poncirus Raf. und ihren
 bekanntermassen frei sind von Spiroplasma
+Hybriden, ausser Samen und Früchten
 citri Saglio et al., Phoma tracheiphila (Petri) Kanchaveli et Gikashvili und Citrus
 tristeza virus (europäische Stämme),
 oder
@@ -6950,6 +6599,17 @@ oder
 c. die Pflanzen
 – im Rahmen eines Zertifizierungssystems
 anerkannt wurden, das voraussetzt, dass
+
+89
+
+916.20
+
+Waren
+
+Landwirtschaftliche Produktion
+
+Besondere Anforderungen
+
 sie in direkter Linie von Material stammen, das unter geeigneten Bedingungen
 erhalten worden ist und unter Verwendung von geeigneten Tests oder Methoden gemäss internationalen Standards
 zumindest auf Citrus tristeza virus (europäische Stämme) amtlich untersucht
@@ -6961,45 +6621,82 @@ diesem Gedankenstrich genannten Methoden mindestens frei waren von Citrus
 tristeza virus (europäische Stämme),
 und
 – untersucht wurden und dass seit Beginn
-der letzten abgeschlossenen Vegetationsperiode keine Anzeichen von Spiro-
-
-89
-
-916.20
-
-Waren
-
+der letzten abgeschlossenen Vegetationsperiode keine Anzeichen von Spiroplasma citri Saglio et al., Phoma tracheiphila (Petri) Kanchaveli et Gikashvili
+und Citrus tristeza virus festgestellt
+wurden.
 10.1 Pflanzen von Citrus L., Fortunella
+Amtliche Feststellung, dass die Pflanzen ihren
 Swingle, Poncirus Raf. und ihren
+Ursprung in einem von Trioza erytreae Del
 Hybriden sowie Casimiroa La Llave,
+Guercio freien Gebiet haben, das von der
 Clausena Burm f., Vepris Comm.,
+nationalen Pflanzenschutzorganisation nach
 Zanthoxylum L., ausser Samen und
+den einschlägigen Internationalen Standards für
+phytosanitäre Massnahmen anerkannt wurde.
 Früchten
 11. Pflanzen von Araceae,
+Amtliche Feststellung, dass
 Marantaceae, Musaceae,
+a. auf der Anbaufläche seit Beginn der letzten
 Persea spp. und Strelitziaceae,
+abgeschlossenen Vegetationsperiode kein
 bewurzelt oder mit anhaftendem oder
+Befall mit Radopholus similis (Cobb)
 beigefügtem Nährsubstrat
-
-12.
+Thorne festgestellt wurde
+oder
+b. Boden und Wurzeln verdächtiger Pflanzen
+seit Beginn der letzten abgeschlossenen
+Vegetationsperiode einem amtlichen nematologischen Test, zumindest auf Radopholus similis (Cobb) Thorne, unterzogen wurden und sich dabei als frei von diesem
+Schadorganismus erwiesen haben.
+12. Pflanzen von Fragaria L.,
+Amtliche Feststellung, dass
+Prunus L. und Rubus L., zum
+a. die Pflanzen ihren Ursprung in Gebieten
+Anpflanzen bestimmt, ausser Samen
+haben, die als frei von den betreffenden
+besonders gefährlichen Schadorganismen
+Die betreffenden besonders
+bekannt sind,
+gefährlichen Schadorganismen sind:
+oder
+– bei Fragaria L.:
+– Phytophthora fragariae Hickman var. b. auf der Anbaufläche seit Beginn der letzten
+abgeschlossenen Vegetationsperiode keine
+fragariae,
+Anzeichen von Krankheiten festgestellt
+– Arabis mosaic virus,
+worden sind, die durch die betreffenden
+– Raspberry ringspot virus,
+besonders gefährlichen Schadorganismen
+– Strawberry crinkle virus,
+– Strawberry latent ringspot virus, verursacht wurden.
+– Strawberry mild yellow edge
+virus,
 
 90
 
-Pflanzen von Fragaria L.,
-Prunus L. und Rubus L., zum
-Anpflanzen bestimmt, ausser Samen
-Die betreffenden besonders
-gefährlichen Schadorganismen sind:
-– bei Fragaria L.:
-– Phytophthora fragariae Hickman var. fragariae,
-– Arabis mosaic virus,
-– Raspberry ringspot virus,
-– Strawberry crinkle virus,
-– Strawberry latent ringspot virus,
-– Strawberry mild yellow edge
-virus,
-– Tomato black ring virus,
-– Xanthomonas fragariae
+916.20
+
+Pflanzenschutzverordnung
+
+Waren
+
+Besondere Anforderungen
+
+–
+–
+
+13.
+
+14.
+
+15.
+
+Tomato black ring virus,
+Xanthomonas fragariae
 Kennedy & King;
 – bei Prunus L.:
 – Apricot chlorotic leafroll
@@ -7016,71 +6713,11 @@ Young et al.;
 – Strawberry latent ringspot
 virus,
 – Tomato black ring virus
-
-Landwirtschaftliche Produktion
-
-Besondere Anforderungen
-
-plasma citri Saglio et al., Phoma tracheiphila (Petri) Kanchaveli et Gikashvili
-und Citrus tristeza virus festgestellt
-wurden.
-Amtliche Feststellung, dass die Pflanzen ihren
-Ursprung in einem von Trioza erytreae Del
-Guercio freien Gebiet haben, das von der
-nationalen Pflanzenschutzorganisation nach
-den einschlägigen Internationalen Standards für
-phytosanitäre Massnahmen anerkannt wurde.
-Amtliche Feststellung, dass
-a. auf der Anbaufläche seit Beginn der letzten
-abgeschlossenen Vegetationsperiode kein
-Befall mit Radopholus similis (Cobb)
-Thorne festgestellt wurde
-oder
-b. Boden und Wurzeln verdächtiger Pflanzen
-seit Beginn der letzten abgeschlossenen
-Vegetationsperiode einem amtlichen nematologischen Test, zumindest auf Radopholus similis (Cobb) Thorne, unterzogen wurden und sich dabei als frei von diesem
-Schadorganismus erwiesen haben.
-Amtliche Feststellung, dass
-a. die Pflanzen ihren Ursprung in Gebieten
-haben, die als frei von den betreffenden
-besonders gefährlichen Schadorganismen
-bekannt sind,
-oder
-b. auf der Anbaufläche seit Beginn der letzten
-abgeschlossenen Vegetationsperiode keine
-Anzeichen von Krankheiten festgestellt
-worden sind, die durch die betreffenden
-besonders gefährlichen Schadorganismen
-verursacht wurden.
-
-916.20
-
-Pflanzenschutzverordnung
-
-Waren
-
-Besondere Anforderungen
-
-13.
-
-Pflanzen von Cydonia Mill. und Pyrus
+Pflanzen von Cydonia Mill. und Pyrus Unbeschadet der Anforderungen, die für die
 L., zum Anpflanzen bestimmt, ausser
-Samen
-
-14.
-
-Pflanzen von Fragaria L., zum
-Anpflanzen bestimmt, ausser Samen
-
-15.
-
-Pflanzen von Malus Mill.,
-zum Anpflanzen bestimmt,
-ausser Samen
-
-Unbeschadet der Anforderungen, die für die
 Pflanzen in Anhang 4 Teil A Abschnitt II
 Nummer 9 gelten, amtliche Feststellung, dass
+Samen
 a. die Pflanzen ihren Ursprung in Gebieten
 haben, die als frei von Pear decline
 mycoplasm bekannt sind,
@@ -7091,7 +6728,9 @@ des Befalls mit Pear decline mycoplasm
 verdächtig sind, während der letzten drei
 abgeschlossenen Vegetationsperioden an
 diesem Ort gerodet wurden.
+Pflanzen von Fragaria L., zum
 Unbeschadet der Anforderungen, die für die
+Anpflanzen bestimmt, ausser Samen
 Pflanzen gemäss Anhang 4 Teil A Abschnitt II
 Nummer 12 gelten, amtliche Feststellung, dass
 a. die Pflanzen ihren Ursprung in Gebieten
@@ -7106,11 +6745,29 @@ Pflanzen stammen, die den Bedingungen
 unter Buchstabe b) dieser Nummer entsprechen oder anhand geeigneter nematologischer Methoden amtlich getestet wurden
 und sich dabei als frei von Aphelenchoides
 besseyi Christie erwiesen haben.
+Pflanzen von Malus Mill.,
 Unbeschadet der Anforderungen, die für die
+zum Anpflanzen bestimmt,
 Pflanzen gemäss Anhang 4 Teil A Abschnitt II
 Nummer 9 gelten, amtliche Feststellung, dass
+ausser Samen
 a. die Pflanzen ihren Ursprung in Gebieten
 haben, die als frei von Apple proliferation
+
+91
+
+916.20
+
+Waren
+
+16.
+
+92
+
+Landwirtschaftliche Produktion
+
+Besondere Anforderungen
+
 mycoplasm bekannt sind,
 oder
 b. aa. die Pflanzen, ausser aus Samen erwachsenem Pflanzgut,
@@ -7124,56 +6781,6 @@ geeigneten Indikatorpflanzen oder
 gleichwertigen Verfahren unterzogen wurde und sich dabei als frei
 von diesem Schadorganismus erwiesen hat,
 oder
-
-91
-
-916.20
-
-Waren
-
-16.
-
-Pflanzen der folgenden Prunus-Arten,
-zum Anpflanzen bestimmt, ausser
-Samen:
-– Prunus amygdalus Batsch
-– Prunus armeniaca L.
-– Prunus blireiana André
-– Prunus brigantina Vill.
-– Prunus cerasifera Ehrh.
-– Prunus cistena Hansen
-– Prunus curdica Fenzl. und Fritsch
-– Prunus domestica ssp. Domestica
-L.
-– Prunus domestica ssp.
-insititia (L.) C.K. Schneid.
-– Prunus domestica ssp. italica
-(Borkh.) Hegi.
-– Prunus glandulosa Thunb.
-– Prunus holoserica Batal.
-– Prunus hortulana Bailey
-
-– Prunus japonica Thunb.
-– Prunus mandshurica
-(Maxim.) Koehne
-– Prunus maritima Marsh.
-– Prunus mume Sieb. et Zucc.
-– Prunus nigra Ait.
-– Prunus persica (L.) Batsch
-– Prunus salicina L.
-– Prunus sibirica L.
-– Prunus simonii Carr.
-– Prunus spinosa L.
-– Prunus tomentosa Thunb.
-– Prunus triloba Lindl.
-– andere Arten von Prunus L., die
-
-92
-
-Landwirtschaftliche Produktion
-
-Besondere Anforderungen
-
 – in direkter Linie von Material stammen, das unter geeigneten Bedingungen erhalten und während der
 letzten sechs abgeschlossenen Vegetationsperioden mindestens einem
 amtlichen Test, zumindest auf Apple
@@ -7185,20 +6792,84 @@ drei abgeschlossenen Vegetationsperioden keine Anzeichen von Krankheiten
 festgestellt wurden, die durch Apple
 proliferation mycoplasm verursacht
 werden.
-Unbeschadet der Anforderungen, die für die
-Pflanzen in Anhang 4 Teil A Abschnitt II
+Pflanzen der folgenden Prunus-Arten, Unbeschadet der Anforderungen, die für die
+zum Anpflanzen bestimmt, ausser Sa- Pflanzen in Anhang 4 Teil A Abschnitt II
 Nummer 12 gelten, amtliche Feststellung, dass
+men:
 a. die Pflanzen ihren Ursprung in Gebieten
+– Prunus amygdalus Batsch
 haben, die als frei von Plum pox virus
+– Prunus armeniaca L.
 bekannt sind,
+– Prunus blireiana André
 oder
-b. aa. die Pflanzen, ausser aus Samen erwachsenes Pflanzgut,
-– entweder im Rahmen eines Zertifizierungssystems amtlich anerkannt
+– Prunus brigantina Vill.
+b. aa. die Pflanzen, ausser aus Samen erwach– Prunus cerasifera Ehrh.
+senes Pflanzgut,
+– Prunus cistena Hansen
+– entweder im Rahmen eines Zertifi– Prunus curdica Fenzl. und Fritsch
+zierungssystems amtlich anerkannt
+– Prunus domestica ssp. Domestica L.
 wurden, das voraussetzt, dass sie in
-direkter Linie von Material stammen, das unter geeigneten Bedingungen gehalten wurde und einem
+– Prunus domestica ssp.
+direkter Linie von Material staminsititia (L.) C.K. Schneid.
+men, das unter geeigneten Bedin– Prunus domestica ssp. italica
+gungen gehalten wurde und einem
+(Borkh.) Hegi.
 amtlichen Test auf zumindest Plum
+– Prunus glandulosa Thunb.
 Pox virus unter Verwendung von
+– Prunus holoserica Batal.
+– Prunus hortulana Bailey
 geeigneten Indikatorpflanzen oder
+
+916.20
+
+Pflanzenschutzverordnung
+
+Waren
+
+Besondere Anforderungen
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+17.
+
+Prunus japonica Thunb.
+Prunus mandshurica
+(Maxim.) Koehne
+Prunus maritima Marsh.
+Prunus mume Sieb. et Zucc.
+Prunus nigra Ait.
+Prunus persica (L.) Batsch
+Prunus salicina L.
+Prunus sibirica L.
+Prunus simonii Carr.
+Prunus spinosa L.
+Prunus tomentosa Thunb.
+Prunus triloba Lindl.
+andere Arten von Prunus L., die für
+Plum pox virus
+anfällig sind
+
+Pflanzen von Vitis L.,
+ausser Samen und Früchten
+
+18.1. Knollen von Solanum tuberosum L.,
+zum Anpflanzen bestimmt
+
 gleichwertigen Verfahren unterzogen wurde und sich
 dabei als frei von diesem Schadorganismus erwiesen hat,
 oder
@@ -7211,26 +6882,6 @@ geeigneten Indikatorpflanzen oder
 gleichwertigen Verfahren unterzogen wurde und sich dabei als frei
 von diesem Schadorganismus erwiesen hat;
 bb. an Pflanzen auf der Anbaufläche oder
-
-916.20
-
-Pflanzenschutzverordnung
-
-Waren
-
-für Plum pox virus
-anfällig sind
-
-17.
-
-Pflanzen von Vitis L.,
-ausser Samen und Früchten
-
-18.1. Knollen von Solanum tuberosum L.,
-zum Anpflanzen bestimmt
-
-Besondere Anforderungen
-
 an anfälligen Pflanzen in der unmittelbaren Umgebung seit Beginn der letzten
 drei abgeschlossenen Vegetationsperioden keine Anzeichen von Krankheiten
 festgestellt wurden, die durch Plum pox
@@ -7257,6 +6908,17 @@ und
 c. die Bestimmungen des BLW oder gegebenensfalls die Bestimmungen der EU zur
 Bekämpfung von Globodera rostochiensis
 (Wollenweber) Behrens et Globodera pallida (Stone) Behrens, eingehalten wurden,
+
+93
+
+916.20
+
+Waren
+
+Landwirtschaftliche Produktion
+
+Besondere Anforderungen
+
 und
 d. aa. die Knollen entweder ihren Ursprung in
 Gebieten haben, in denen das Auftreten
@@ -7273,28 +6935,6 @@ und
 e. die Knollen entweder ihren Ursprung in
 Gebieten haben, von denen bekannt ist, dass
 Meloidogyne chitwoodi Golden et al. (alle
-
-93
-
-916.20
-
-Waren
-
-18.2 Knollen von Solanum tuberosum L.,
-zum Anpflanzen bestimmt,
-ausser Knollen der Sorten, die amtlich
-zugelassen wurden
-
-39
-
-94
-
-SR 916.151.1
-
-Landwirtschaftliche Produktion
-
-Besondere Anforderungen
-
 Populationen) und Meloidogyne fallax
 Karssen dort nicht auftreten, oder in Gebieten, in denen das Auftreten von Meloidogyne chitwoodi Golden et al. (alle Populationen) und Meloidogyne fallax Karssen
 bekannt ist,
@@ -7317,13 +6957,30 @@ durch Aufschneiden der Knollen zu geeigneten Zeitpunkten und auf jeden Fall
 bei der Verschliessung der Verpackungen oder Behälter vor dem Inverkehrbringen gemäss den Bestimmungen über
 das Verschliessen in der Saat- und
 Pflanzgut-Verordnung des WBF vom
-7. Dezember 199839 unterzogen wurden
+7. Dezember 199850 unterzogen wurden
 und keine Anzeichen von Meloidogyne
-chitwoodi Golden et al. (alle Populationen) und Meloidogyne fallax Karssen
+chitwoodi Golden et al. (alle Populatio50
+
+94
+
+SR 916.151.1
+
+916.20
+
+Pflanzenschutzverordnung
+
+Waren
+
+Besondere Anforderungen
+
+nen) und Meloidogyne fallax Karssen
 festgestellt wurden.
+18.2 Knollen von Solanum tuberosum L.,
 Unbeschadet der besonderen Anforderungen,
+zum Anpflanzen bestimmt,
 die für die Knollen gemäss Anhang 4 Teil A
-Abschnitt II Nummer 18.1 gelten, amtliche
+ausser Knollen der Sorten, die amtlich Abschnitt II Nummer 18.1 gelten, amtliche
+zugelassen wurden
 Feststellung, dass die Knollen
 – aus fortgeschrittenen Züchtungen stammen,
 wobei diese Feststellung in geeigneter Weise
@@ -7337,30 +6994,20 @@ wurde und nach geeigneten Methoden einem amtlichen Quarantänetest unterzogen
 wurde und sich dabei als frei von besonders
 gefährlichen Schadorganismen erwiesen
 hat.
-
-916.20
-
-Pflanzenschutzverordnung
-
-Waren
-
 18.3 Pflanzen von Ausläufer oder Knollen
-bildenden Arten der Gattung Solanum
-L. oder ihren Hybriden, zum Anpflanzen bestimmt, ausser den in Anhang 4
-Teil A Abschnitt II Nummern 18.1
-oder 18.2 genannten Knollen von
-Solanum tuberosum L. sowie Erhaltungszüchtungsmaterial in Genbanken
-oder Genmaterialsammlungen
-
-Besondere Anforderungen
-
-a. Die Pflanzen wurden unter Quarantänebedingungen gehalten und haben sich bei
+a. Die Pflanzen wurden unter Quarantänebildenden Arten der Gattung
+bedingungen gehalten und haben sich bei
+Solanum L. oder ihren Hybriden,
 Quarantänetests als frei von jeglichen
+zum Anpflanzen bestimmt, ausser den in
 besonders gefährlichen Schadorganismen
+Anhang 4 Teil A Abschnitt II Nummern
 erwiesen.
-b. Die Quarantänetests gemäss Buchstabe a.
-werden
+18.1 oder 18.2 genannten Knollen von b. Die Quarantänetests gemäss Buchstabe a.
+Solanum tuberosum L. sowie Erhalwerden
+tungszüchtungsmaterial in Genbanken
 aa. überwacht vom BLW und durchgeführt
+oder Genmaterialsammlungen
 von wissenschaftlich ausgebildetem
 Personal dieser Stelle oder einer amtlich
 anerkannten Stelle;
@@ -7379,26 +7026,11 @@ Rahmen des Testprogramms, auf
 Anzeichen für den Befall mit besonders gefährlichen Schadorganismen,
 – Tests nach geeigneten, vom BLW
 anerkannten Methoden
-– bei allem Kartoffelzuchtmaterial
-auf zumindest
+– bei allem Kartoffelzuchtmaterial auf
+zumindest
 – Andean potato latent virus
 – Arracacha virus B (oca strain)
 – Potato black ringspot virus
-– Potato spindle tuber viroid
-– Potato virus T
-– Andean potato mottle virus
-– Viren A, M, S, V, X und Y (einschliesslich Yo, Yn und Yc) und
-Potato leaf roll virus
-– Clavibacter michiganensis ssp.
-Sepedonicus (Spieckermann et
-Kotthoff) Davis et al.,
-– Ralstonia solanacearum (Smith)
-Yabuuchi et al.
-– bei echtem Kartoffelsamen zumindest
-auf Viren und Viroide gemäss Buchstaben aa. bis cc.;
-dd. geeignete Tests auf alle anderen bei der
-Beschau festgestellten Anzeichen zur
-Identifizierung der besonders gefährlichen Schadorganismen, die sie verursacht haben.
 
 95
 
@@ -7406,29 +7038,29 @@ Identifizierung der besonders gefährlichen Schadorganismen, die sie verursacht 
 
 Waren
 
-18.4 Pflanzen von Ausläufer oder Knollen
-bildenden Arten von Solanum L. oder
-ihren Hybriden, zum Anpflanzen bestimmt, die in Genbanken oder Genmaterialsammlungen gehalten werden
-18.5 Knollen von Solanum tuberosum L.,
-ausser den in Anhang 4 Teil A Abschnitt II Ziffern 18.1, 18.1.1, 18.2,
-18.3 oder 18.4 genannten Knollen
-
-18.6 Pflanzen von Solanaceae,
-zum Anpflanzen bestimmt,
-ausser Samen und den in
-Anhang 4 Teil A Abschnitt II
-Nummern 18.4 und 18.5
-genannten Pflanzen
-
-18.6.1 Zum Anpflanzen bestimmte bewurzelte Pflanzen von Capsicum spp., Solanum lycopersicum L. und Solanum
-melongena L.
-
-96
-
 Landwirtschaftliche Produktion
 
 Besondere Anforderungen
 
+–
+–
+–
+–
+
+Potato spindle tuber viroid
+Potato virus T
+Andean potato mottle virus
+Viren A, M, S, V, X und Y (einschliesslich Yo, Yn und Yc) und
+Potato leaf roll virus
+– Clavibacter michiganensis ssp.
+Sepedonicus (Spieckermann et Kotthoff) Davis et al.,
+– Ralstonia solanacearum (Smith)
+Yabuuchi et al.
+– bei echtem Kartoffelsamen zumindest
+auf Viren und Viroide gemäss Buchstaben aa. bis cc.;
+dd. geeignete Tests auf alle anderen bei der
+Beschau festgestellten Anzeichen zur
+Identifizierung der besonders gefährlichen Schadorganismen, die sie verursacht haben.
 c. Material, das sich bei der Untersuchung
 nicht als frei von den besonders gefährlichen Schadorganismen gemäss Buchstabe
 b. erwiesen hat, wird unverzüglich vernichtet oder Verfahren zur Tilgung des bzw. der
@@ -7439,10 +7071,14 @@ die
 solches Material besitzt, unterrichtet das
 BLW darüber.
 Jede Organisation oder Forschungsstelle, die
-solches Material besitzt, unterrichtet das BLW
+18.4 Pflanzen von Ausläufer oder Knollen
+bildenden Arten von Solanum L. oder ih- solches Material besitzt, unterrichtet das BLW
 darüber.
+ren Hybriden, zum Anpflanzen bestimmt, die in Genbanken oder Genmaterialsammlungen gehalten werden
+18.5 Knollen von Solanum tuberosum L.,
 Anhand einer Zulassungsnummer auf der
-Verpackung oder bei in loser Schüttung beförderten Kartoffeln auf dem Beförderungsmittel
+ausser den in Anhang 4 Teil A AbVerpackung oder bei in loser Schüttung beförschnitt II Ziffern 18.1, 18.1.1, 18.2, 18.3 derten Kartoffeln auf dem Beförderungsmittel
+oder 18.4 genannten Knollen
 ist nachzuweisen, dass die Kartoffeln von
 einem amtlich registrierten Erzeuger angebaut
 wurden oder aus amtlich registrierten gemeinsamen Lager- oder Versandzentren im Anbaugebiet stammen. Ferner ist anzugeben, dass die
@@ -7458,6 +7094,24 @@ c. Globodera pallida (Stone) Behrens und
 Globodera rostochiensis (Wollenweber)
 Behrens
 eingehalten wurden.
+
+96
+
+916.20
+
+Pflanzenschutzverordnung
+
+Waren
+
+Besondere Anforderungen
+
+18.6 Pflanzen von Solanaceae,
+zum Anpflanzen bestimmt,
+ausser Samen und den in
+Anhang 4 Teil A Abschnitt II
+Nummern 18.4 und 18.5
+genannten Pflanzen
+
 Unbeschadet der Anforderungen, die gegebenenfalls für die Pflanzen in Anhang 4 Teil A
 Abschnitt II Nummern 18.1, 18.2 oder 18.3
 gelten, amtliche Feststellung, dass
@@ -7468,90 +7122,73 @@ oder
 b. auf den Pflanzen der Anbaufläche seit
 Beginn der letzten abgeschlossenen Vegetationsperiode keine Anzeichen von Potato
 stolbur mycoplasm festgestellt wurden.
-Unbeschadet der Bestimmungen, die für die
+18.6.1 Zum Anpflanzen bestimmte bewurzelte Unbeschadet der Bestimmungen, die für die
 Pflanzen in Anhang 4 Teil A Abschnitt II
-Ziffer 18.6 gelten, amtliche Feststellung, dass
-die Bestimmungen des BLW oder gegebenenfalls die Bestimmungen der EU zur Bekämpfung von Globodera pallida (Stone) Behrens
-und Globodera rostochiensis (Wollenweber)
-Behrens eingehalten wurden.
-
-916.20
-
-Pflanzenschutzverordnung
-
-Waren
-
+Pflanzen von Capsicum spp.,
+Ziffer 18.6 gelten, amtliche Feststellung,
+Solanum lycopersicum L. und
+dass die Bestimmungen des BLW oder geSolanum melongena L.
+gebenenfalls die Bestimmungen der EU zur
+Bekämpfung von Globodera pallida (Stone) Behrens und Globodera rostochiensis
+(Wollenweber) Behrens eingehalten wurden.
 18.7 Pflanzen von Capsicum annuum L.,
-Solanum lycopersicum L., Musa L.,
-Nicotiana L. und Solanum melongena
-L., zum Anpflanzen bestimmt, ausser
-Samen
-
-19.
-
-Pflanzen von Humulus
-lupulus L., zum Anpflanzen
-bestimmt, ausser Samen
-
-19.1 Pflanzen von Palmae, zum Anpflanzen bestimmt, die an der Basis des
-Stammes einen Durchmesser von über
-5 cm aufweisen und zu den folgenden
-Gattungen gehören: Brahea Mart.,
-Butia Becc., Chamaerops L., Jubaea
-Kunth, Livistona R. Br., Phoenix L.,
-Sabal Adans., Syagrus Mart., Trachycarpus H. Wendl., Trithrinax Mart.,
-Washingtonia Raf.
-
-Besondere Anforderungen
-
-Unbeschadet der Bestimmungen, die gegebenenfalls für die Pflanzen in Anhang 4 Teil A
-Abschnitt II Ziffer 18.6 gelten, amtliche
+Unbeschadet der Bestimmungen, die gegebeSolanum lycopersicum L., Musa L.,
+nenfalls für die Pflanzen in Anhang 4 Teil A
+Nicotiana L. und Solanum melongena Abschnitt II Ziffer 18.6 gelten, amtliche
+L., zum Anpflanzen bestimmt,
 Feststellung, dass
+ausser Samen
 a. die Pflanzen ihren Ursprung in Gebieten
 haben, die sich als frei von Ralstonia solanacearum (Smith) Yabuuchi et al. erwiesen haben
 oder
 b. auf den Pflanzen am Erzeugungsort seit
 Beginn der letzten abgeschlossenen Vegetationsperiode keine Anzeichen von Ralstonia
 solanacearum (Smith) Yabuuchi et al. festgestellt wurden.
+19. Pflanzen von Humulus
 Amtliche Feststellung, dass auf dem Hopfen
-der Anbaufläche seit Beginn der letzten abgeschlossenen Vegetationsperiode keine Anzeichen von Verticillium albo-atrum Reinke &
+lupulus L., zum Anpflanzen
+der Anbaufläche seit Beginn der letzten abgebestimmt, ausser Samen
+schlossenen Vegetationsperiode keine Anzeichen von Verticillium albo-atrum Reinke &
 Berthold und Verticillium dahliae Klebahn
 festgestellt wurden.
-Amtliche Feststellung, dass die Pflanzen
-a. ununterbrochen in einem Gebiet gestanden
-haben, das von der nationalen Pflanzenschutzorganisation nach den einschlägigen
+19.1 Pflanzen von Palmae, zum Anpflanzen Amtliche Feststellung, dass die Pflanzen
+bestimmt, die an der Basis des Stammes a. ununterbrochen in einem Gebiet gestanden
+einen Durchmesser von über 5 cm aufhaben, das von der nationalen Pflanzenweisen und zu den folgenden Gattungen
+schutzorganisation nach den einschlägigen
+gehören: Brahea Mart., Butia Becc.,
 Internationalen Standards für phytosanitäre
-Massnahmen als frei von Paysandisia
+Chamaerops L., Jubaea Kunth, LivisMassnahmen als frei von Paysandisia
+tona R. Br., Phoenix L., Sabal Adans.,
 archon (Burmeister) anerkannt wurde;
+Syagrus Mart., Trachycarpus H. Wendl.,
 oder
+Trithrinax Mart., Washingtonia Raf.
 b. während eines Zeitraums von mindestens
 zwei Jahren vor der Verbringung an einem
 Ort der Erzeugung gestanden haben,
 – der eingetragen ist und von der zuständigen amtlichen Stelle im UrsprungsMitgliedstaat überwacht wird, und
 – an dem die Pflanzen auf einer Fläche
-gestanden haben, die einen vollständigen physischen Schutz gegen die Einschleppung von Paysandisia archon
-(Burmeister) aufwies oder auf der geeignete Präventivbehandlungen durchgeführt wurden, und
-– an dem bei drei amtlichen Kontrollen
-pro Jahr, die zu geeigneter Zeit durchgeführt wurden, keine Anzeichen von
-Paysandisia archon (Burmeister) festgestellt wurden.
 
 97
 
 916.20
 
-20.
-
 Waren
+
+Landwirtschaftliche Produktion
 
 Besondere Anforderungen
 
-Pflanzen von Dendranthema (DC.)
-Des Moul., Dianthus L. und Pelargonium l'Hérit. ex Ait., zum Anpflanzen
-bestimmt, ausser Samen
-
-Amtliche Feststellung, dass
+gestanden haben, die einen vollständigen physischen Schutz gegen die Einschleppung von Paysandisia archon
+(Burmeister) aufwies oder auf der geeignete Präventivbehandlungen durchgeführt wurden, und
+– an dem bei drei amtlichen Kontrollen
+pro Jahr, die zu geeigneter Zeit durchgeführt wurden, keine Anzeichen von
+Paysandisia archon (Burmeister) festgestellt wurden.
+20. Pflanzen von Dendranthema (DC.) Des Amtliche Feststellung, dass
+Moul., Dianthus L. und Pelargonium
 a. die Pflanzen ihren Ursprung in einem von
-Helicoverpa armigera (Hübner) und Spodoptera littoralis (Boisd.) freien Gebiet haben, das von der nationalen Pflanzenschutzorganisation nach den einschlägigen
+l'Hérit. ex Ait., zum Anpflanzen beHelicoverpa armigera (Hübner) und Spostimmt, ausser Samen
+doptera littoralis (Boisd.) freien Gebiet haben, das von der nationalen Pflanzenschutzorganisation nach den einschlägigen
 Internationalen Standards für phytosanitäre
 Massnahmen anerkannt wurde,
 oder
@@ -7563,8 +7200,12 @@ Anzeichen von Helicoverpa armigera
 oder
 c. die Pflanzen einer geeigneten Behandlung
 zum Schutz vor diesen Organismen unterzogen wurden.
-Unbeschadet der Bestimmungen, die gegebenenfalls für die Pflanzen in Anhang 4 Teil A
+21.1 Pflanzen von Dendranthema
+Unbeschadet der Bestimmungen, die gegebe(DC) Des Moul., zum
+nenfalls für die Pflanzen in Anhang 4 Teil A
+Anpflanzen bestimmt,
 Abschnitt II Nummer 20 gelten, amtliche
+ausser Samen
 Feststellung, dass
 a. die Pflanzen höchstens die F3-Generation
 von Material sind, das sich bei Tests auf
@@ -7586,21 +7227,8 @@ oder
 – einer geeigneten Behandlung gegen
 Puccinia horiana Hennings unterzogen
 wurden;
-c. bei nicht bewurzelten Stecklingen weder
-auf
-ihnen noch auf den Pflanzen, von denen sie
-stammen, Anzeichen von Didymella ligulicola (Baker, Dimock & Davis) v. Arx festgestellt wurden oder bei bewurzelten Stecklingen weder auf ihnen noch auf dem
-Wurzelbett Anzeichen von Didymella ligulicola (Baker, Dimock & Davis) v. Arx
-festgestellt wurden.
-
-21.1 Pflanzen von Dendranthema
-(DC) Des Moul., zum
-Anpflanzen bestimmt,
-ausser Samen
 
 98
-
-Landwirtschaftliche Produktion
 
 916.20
 
@@ -7608,36 +7236,21 @@ Pflanzenschutzverordnung
 
 Waren
 
-21.2 Pflanzen von Dianthus L.,
-zum Anpflanzen bestimmt,
-ausser Samen
-
-22.
-
-23.
-
-Zwiebeln von Tulipa L. und
-Narcissus L., ausser solchen, bei
-denen aus der Verpackung oder
-anderweitig hervorgeht, dass sie zum
-Direktverkauf an den Endverbraucher
-bestimmt sind, der keine gewerbliche
-Schnittblumenerzeugung betreibt
-Pflanzen von krautigen Arten, zum
-Anpflanzen bestimmt,
-ausser
-– Zwiebeln,
-– Kormi,
-– Pflanzen der Familie Gramineae,
-– Rhizomen,
-– Samen,
-– Knollen
-
 Besondere Anforderungen
 
+c. bei nicht bewurzelten Stecklingen weder
+auf ihnen noch auf den Pflanzen, von denen
+sie stammen, Anzeichen von Didymella ligulicola (Baker, Dimock & Davis) v. Arx
+festgestellt wurden oder bei bewurzelten
+Stecklingen weder auf ihnen noch auf dem
+Wurzelbett Anzeichen von Didymella ligulicola (Baker, Dimock & Davis) v. Arx
+festgestellt wurden.
+21.2 Pflanzen von Dianthus L.,
 Unbeschadet der Anforderungen, die für die
+zum Anpflanzen bestimmt,
 Pflanzen in Anhang 4 Teil A Abschnitt II
 Nummer 20 gelten, amtliche Feststellung, dass
+ausser Samen
 – die Pflanzen in direkter Linie von Mutterpflanzen abstammen, die sich bei den in den
 letzten zwei Jahren mindestens einmal
 durchgeführten amtlich anerkannten Tests
@@ -7647,15 +7260,27 @@ dianthicola (Hellmers) Dickey, Pseudomonas caryophylli (Burkholder) Starr & Burk
 – keine Anzeichen der vorgenannten Schadorganismen auf den Pflanzen festgestellt
 wurden.
 Amtliche Feststellung, dass auf den Pflanzen
-seit Beginn der letzten abgeschlossenen Vegetationsperiode keine Anzeichen von Ditylenchus dipsaci (Kühn) Filipjev festgestellt
-wurden.
+22. Zwiebeln von Tulipa L. und
+Narcissus L., ausser solchen, bei denen seit Beginn der letzten abgeschlossenen Vegetationsperiode keine Anzeichen von Ditylenaus der Verpackung oder anderweitig
+hervorgeht, dass sie zum Direktverkauf chus dipsaci (Kühn) Filipjev festgestellt
+an den Endverbraucher bestimmt sind, wurden.
+der keine gewerbliche Schnittblumenerzeugung betreibt
+23. Pflanzen von krautigen Arten, zum
 Unbeschadet der Bestimmungen, die für die
+Anpflanzen bestimmt,
 Pflanzen in Anhang 4 Teil A Abschnitt II
+ausser
 Ziffern 20, 21.1 oder 21.2 gelten, amtliche
+– Zwiebeln,
 Feststellung, dass die Pflanzen
+– Kormi,
 a. ihren Ursprung in einem Gebiet haben, das
-als frei von Liriomyza huidobrensis (Blanchard) und Liriomyza trifolii (Burgess)
+– Pflanzen der Familie Gramineae,
+als frei von Liriomyza huidobrensis (Blan– Rhizomen,
+chard) und Liriomyza trifolii (Burgess)
+– Samen,
 bekannt ist,
+– Knollen
 oder
 b. bei amtlichen Kontrollen, die in den drei
 Monaten vor der Ernte mindestens einmal
@@ -7669,6 +7294,22 @@ Liriomyza trifolii (Burgess) befunden und
 einer geeigneten Behandlung gegen Liriomyza huidobrensis (Blanchard) und Liriomyza trifolii (Burgess) unterzogen worden
 sind,
 oder
+
+99
+
+916.20
+
+Waren
+
+24.
+
+Landwirtschaftliche Produktion
+
+Besondere Anforderungen
+
+Im Freiland gezogene, bewurzelte
+Pflanzen, eingepflanzt oder zum Anpflanzen bestimmt
+
 d. von Pflanzenmaterial (Explantat) stammen,
 das frei ist von Liriomyza huidobrensis
 (Blanchard) und Liriomyza trifolii (Burgess), in einem sterilen Medium in vitro
@@ -7676,21 +7317,6 @@ unter sterilen Bedingungen gezüchtet werden, die einen Befall mit Liriomyza
 huidobrensis (Blanchard) und Liriomyza
 trifolii (Burgess) ausschliessen und in
 durchsichtigen Behältern unter sterilen Bedingungen verschickt werden.
-
-99
-
-916.20
-
-24.
-
-Waren
-
-Besondere Anforderungen
-
-Im Freiland gezogene, bewurzelte
-Pflanzen, eingepflanzt oder zum
-Anpflanzen bestimmt
-
 Der Erzeugungsort muss nachweislich als frei
 von Clavibacter michiganensis ssp. sepedonicus (Spieckermann et Kotthoff) Davis et al.
 und Synchytrium endobioticum (Schilbersky)
@@ -7709,29 +7335,13 @@ L., Brassica spp. und Fragaria L.,
 zum Anpflanzen bestimmt, sowie im
 Freiland gezogene Zwiebeln, Knollen
 und Rhizome von Allium ascalonicum
-L., Allium cepa L., Dahlia spp.,
-Gladiolus Tourn. ex L., Hyacinthus
-spp., Iris spp., Lilium spp., Narcissus
-L. und Tulipa L.
+L., Allium cepa L., Dahlia spp., Gladiolus Tourn. ex L., Hyacinthus spp., Iris
+spp., Lilium spp., Narcissus L. und Tulipa L.
 25. Pflanzen von Beta vulgaris L., zum
-Anpflanzen bestimmt,
-ausser Samen
-
-26.
-
-Samen von Helianthus annuus L.
-
-26.1 Pflanzen von Lycopersicon
-lycopersicum (L.) Karsten ex
-Farw., zum Anpflanzen
-bestimmt, ausser Samen
-
-100
-
-Landwirtschaftliche Produktion
-
 Amtliche Feststellung, dass
+Anpflanzen bestimmt,
 a. die Pflanzen ihren Ursprung in Gebieten
+ausser Samen
 haben, die als frei von Beet leaf curl virus
 bekannt sind,
 oder
@@ -7740,6 +7350,7 @@ der Anbaufläche nicht bekannt ist und auf
 der Anbaufläche oder in ihrer unmittelbaren
 Umgebung seit Beginn der letzten abgeschlossenen Vegetationsperiode keine
 Anzeichen von Beet leaf curl virus festgestellt wurden.
+26. Samen von Helianthus annuus L.
 Amtliche Feststellung, dass
 a. die Samen ihren Ursprung in Gebieten
 haben, die als frei von Plasmopara halstedii
@@ -7750,21 +7361,25 @@ erzeugt wurden, die gegen alle im Anbaugebiet anwesenden Rassen von Plasmopara
 halstedii (Farlow) Berl. & de Toni resistent
 sind, einer angemessenen Behandlung gegen Plasmopara halstedii (Farlow) Berl. &
 de Toni unterzogen wurden.
-Unbeschadet der Anforderungen, die gegebenenfalls für die Pflanzen in Anhang 4 Teil A
+26.1 Pflanzen von Lycopersicon
+Unbeschadet der Anforderungen, die gegebelycopersicum (L.) Karsten ex
+nenfalls für die Pflanzen in Anhang 4 Teil A
+Farw., zum Anpflanzen
 Abschnitt II Nummern 18.6 und 23 gelten,
+bestimmt, ausser Samen
 amtliche Feststellung, dass
 a. die Pflanzen ihren Ursprung in Gebieten
 haben, die als frei von Tomato Yellow Leaf
-Curl Virus bekannt sind,
-oder
+
+100
 
 916.20
 
 Pflanzenschutzverordnung
 
-27.
-
 Waren
+
+27.
 
 Besondere Anforderungen
 
@@ -7772,6 +7387,10 @@ Samen von Lycopersicon
 lycopersicum (L.) Karsten
 ex Farw.
 
+28.1 Samen von Medicago sativa L.
+
+Curl Virus bekannt sind,
+oder
 b. an den Pflanzen keine Anzeichen von
 Tomato Yellow Leaf Curl Virus beobachtet
 wurden und
@@ -7808,23 +7427,6 @@ c. die Samen einem amtlichen Test zumindest
 auf diese Schadorganismen an einer repräsentativen Probe und unter Verwendung
 geeigneter Methoden unterzogen wurden
 und sich dabei als frei von diesen Schadorganismen erwiesen haben.
-
-101
-
-916.20
-
-Waren
-
-28.1 Samen von Medicago sativa L.
-
-28.2 Samen von Medicago sativa L.
-
-102
-
-Landwirtschaftliche Produktion
-
-Besondere Anforderungen
-
 Amtliche Feststellung, dass
 a. auf der Anbaufläche seit Beginn der letzten
 abgeschlossenen Vegetationsperiode keine
@@ -7836,7 +7438,23 @@ Filipjev festgestellt wurde,
 oder
 b. dass vor der Vermarktung eine Entseuchung vorgenommen wurde,
 oder
-c. die Samen mit einem geeigneten physikalischen Verfahren gegen Ditylenchus dipsaci
+c. die Samen mit einem geeigneten physikali-
+
+101
+
+916.20
+
+Waren
+
+28.2 Samen von Medicago sativa L.
+
+102
+
+Landwirtschaftliche Produktion
+
+Besondere Anforderungen
+
+schen Verfahren gegen Ditylenchus dipsaci
 (Kühn) Filipjev behandelt worden sind und
 dieser Schadorganismus bei Laboruntersuchungen anhand einer repräsentativen Probe
 nicht festgestellt wurde.
@@ -7869,17 +7487,6 @@ unschädlichem Besatz, der nach den
 Regeln bestimmt wurde, die für die
 Zertifizierung von Saatgut gelten,
 0,1 % nicht übersteigt,
-
-916.20
-
-Pflanzenschutzverordnung
-
-Waren
-
-29.
-
-Besondere Anforderungen
-
 bb. während der letzten abgeschlossenen
 Vegetationsperiode oder gegebenenfalls
 den letzten beiden dieser Perioden weder
@@ -7891,23 +7498,30 @@ al. festgestellt wurden,
 cc. auf der betreffenden Anbaufläche
 während der letzten drei Jahre vor der
 Aussaat keine Medicago sativa L. angebaut wurde.
+
+916.20
+
+Pflanzenschutzverordnung
+
+Waren
+
+29.
+
+Besondere Anforderungen
+
+Samen von Phaseolus L.
+
 Amtliche Feststellung, dass
-a. die Samen ihren Ursprung in Gebieten
-haben, die als frei von Xanthomonas campestris pv. phaseoli (Smith) Dye bekannt
-sind,
+a. die Samen ihren Ursprung in Gebieten haben, die als frei von Xanthomonas campestris pv. phaseoli (Smith) Dye bekannt sind,
 oder
 b. eine repräsentative Probe der Samen
 getestet wurde und sich dabei als frei von
 Xanthomonas campestris pv. phaseoli
 (Smith) Dye erwiesen hat.
 
-Samen von Phaseolus L.
-
 30.1 Früchte von Citrus L., Fortunella
-Swingle, Poncirus Raf. und ihren
-Hybriden
-
-Die Verpackung muss eine geeignete Ursprungskennzeichnung tragen.
+Die Verpackung muss eine geeignete UrSwingle, Poncirus Raf. und ihren Hybri- sprungskennzeichnung tragen.
+den
 
 Teil B
 Besondere Anforderungen für das Inverkehrbringen von Waren in und
@@ -7925,13 +7539,14 @@ Kanton VS
 Blütenstaub zur Bestäubung
 von Amelanchier Med.,
 Chaenomeles Lindl.,
-Crataegus L., Cydonia Mill.,
-Eriobotrya Lindl., Malus
-Mill., Mespilus L., Pyracantha Roem., Pyrus L.
+Crataegus L., Cydonia
+Mill., Eriobotrya Lindl.,
+Malus Mill., Mespilus L.,
+Pyracantha Roem., Pyrus L.
 und Sorbus L., ausser
 Früchte und Samen
-a. mit Ursprung in der
 Unbeschadet des Verbotes, das für die
+a. mit Ursprung in der
 Schweiz
 Pflanzen gemäss Anhang 3 Teil B Nummer 1 gegebenenfalls gilt, amtliche Feststellung, dass
 a. die Pflanzen aus den in der rechten
@@ -7941,6 +7556,14 @@ Winsl. et al. stammen
 oder
 b. die Pflanzen auf einer Fläche erzeugt
 wurden bzw. bei Verbringung in eine
+Sicherheitszone während eines Zeitraums von mindestens sieben Monaten, einschliesslich des Zeitraums
+vom 1. April bis 31. Oktober der letzten abgeschlossenen Vegetationsperiode, auf einer Fläche erhalten wurden,
+aa. die mindestens 1 km innerhalb der
+Grenze einer amtlich bezeichneten
+Sicherheitszone von mindestens
+50 km2 liegt, in der die Wirtspflanzen einem amtlich zugelassenen
+und überwachten Bekämpfungssystem unterliegen, das spätestens
+vor Beginn der vollständigen Ve-
 
 103
 
@@ -7952,14 +7575,7 @@ Landwirtschaftliche Produktion
 
 Besondere Anforderungen
 
-Sicherheitszone während eines Zeitraums von mindestens sieben Monaten, einschliesslich des Zeitraums
-vom 1. April bis 31. Oktober der letzten abgeschlossenen Vegetationsperiode, auf einer Fläche erhalten wurden,
-aa. die mindestens 1 km innerhalb der
-Grenze einer amtlich bezeichneten
-Sicherheitszone von mindestens
-50 km2 liegt, in der die Wirtspflanzen einem amtlich zugelassenen
-und überwachten Bekämpfungssystem unterliegen, das spätestens
-vor Beginn der vollständigen Vegetationsperiode, die der letzten
+getationsperiode, die der letzten
 abgeschlossenen Vegetationsperioder
 vorausgeht, mit dem Ziel eingerichtet wurde, das Risiko der Ausbreitung von Erwinia amylovora
 (Burr.) Winsl. et al. von den dort
@@ -7983,6 +7599,18 @@ cc. die ebenso wie der Umkreis von
 mindestens 500 m Breite seit Beginn der letzten vollständigen Vegetationsperiode bei amtlichen Inspektionen, die wie folgt durchgeführt wurden, als frei von Erwinia
 amylovora (Burr) Winsl. et al. befunden wurde:
 – zweimal zum geeignetsten
+Zeitpunkt auf der Fläche
+selbst, d.h. einmal in der Zeit
+von Juni bis
+August und einmal in der Zeit
+von August bis Oktober,
+und
+– einmal zum geeignetsten Zeitpunkt im genannten Umkreis,
+d.h. in der Zeit von August bis
+Oktober,
+und
+dd. von der Pflanzen anhand von
+amtlichen Proben, die zu den geeignetsten Zeitpunkten genommen
 
 104
 
@@ -7998,28 +7626,14 @@ Besondere Anforderungen
 
 Schutzgebiete
 
-Zeitpunkt auf der Fläche
-selbst, d.h. einmal in der Zeit
-von Juni bis
-August und einmal in der Zeit
-von August bis Oktober,
-und
-– einmal zum geeignetsten Zeitpunkt im genannten Umkreis,
-d.h. in der Zeit von August bis
-Oktober,
-und
-dd. von der Pflanzen anhand von
-amtlichen Proben, die zu den geeignetsten Zeitpunkten genommen
 wurden, nach einer geeigneten Labormethode amtlich auf latente Infektionen untersucht wurden.
-b. mit ausländischem
-Unbeschadet der Verbote, die für die
-Ursprung
-Pflanzen gemäss Anhang 3 Teil A
-Nummern 9, 9.1, 9.2 und 18 und Anhang
-3
+b. mit ausländischem UrUnbeschadet der Verbote, die für die
+sprung
+Pflanzen gemäss Anhang 3 Teil A Nummern 9, 9.1, 9.2 und 18 und Anhang 3
 Teil B Nummer 1 gegebenenfalls gelten,
-– Mitgliedstaaten der Amtliche Feststellung, dass
-europäischen Union – in Gebieten, die in den Mitgliedstaaten der Europäischen Union als
+– Mitgliedstaaten der europä- Amtliche Feststellung, dass
+– in Gebieten, die in den Mitgliedstaaischen Union
+ten der Europäischen Union als
 Schutzgebiet in Bezug auf Erwinia
 amylovora (Burr.) Winsl. et al amtlich
 erklärt sind.,
@@ -8027,38 +7641,24 @@ oder
 – die Pflanzen auf einer Fläche erzeugt
 wurden bzw. bei Verbringung in eine
 Sicherheitszone während eines Zeitraums von mindestens sieben Monaten, einschliesslich des Zeitraums
-vom 1. April bis 31. Oktober der letzten
-abgeschlossenen Vegetationsperiode,
-auf einer Fläche erhalten wurden, die
-als «Pufferzone» von mindestens
+vom 1. April bis 31. Oktober der letzten abgeschlossenen Vegetationsperiode, auf einer Fläche erhalten wurden,
+die als «Pufferzone» von mindestens
 50 km2 erklärt wurde, in der die
 Wirtspflanzen seit einem geeigneten
 Zeitpunkt einem amtlich zugelassenen
-und überwachten Bekämpfungssystem
-unterliegen, das mit dem Ziel eingerichtet wurde, das Risiko der Ausbreitung von Erwinia amylovora (Burr.)
-Winsl. et al. von den dort angebauten
-Pflanzen zu minimieren, aus welcher
-die betreffenden Pflanzen zur Einfuhr
-in Schutzgebiete in Bezug auf Erwinia amylovora (Burr.) Winsl. et al.
-der Mitgliedstaaten der Europäischen
+und überwachten Bekämpfungssystem unterliegen, das mit dem Ziel
+eingerichtet wurde, das Risiko der
+Ausbreitung von Erwinia amylovora
+(Burr.) Winsl. et al. von den dort angebauten Pflanzen zu minimieren, aus
+welcher die betreffenden Pflanzen zur
+Einfuhr in Schutzgebiete in Bezug auf
+Erwinia amylovora (Burr.) Winsl. et
+al. der Mitgliedstaaten der Europäischen
 Union zugelassen sind;
 – andere Länder
 Amtliche Feststellung, dass
 a. die Pflanzen ihren Ursprung in
 Ländern haben, die vom BLW als frei
-
-105
-
-916.20
-
-Waren
-
-Landwirtschaftliche Produktion
-
-Besondere Anforderungen
-
-Schutzgebiete
-
 von Erwinia amylovora (Burr.) Winsl.
 et al.
 anerkannt sind,
@@ -8075,6 +7675,23 @@ dass die Bienenstöcke
 a. aus Ländern stammen, die vom BLW
 als frei von Erwinia amylovora
 (Burr.) Winsl. et al. anerkannt sind,
+
+105
+
+916.20
+
+Waren
+
+32.
+
+106
+
+Landwirtschaftliche Produktion
+
+Besondere Anforderungen
+
+Schutzgebiete
+
 oder
 b. aus einem Gebiet stammen, das in
 einem Mitgliedstaat der Europäischen
@@ -8087,7 +7704,7 @@ oder
 d. vor der Verbringung einer geeigneten
 Quarantänemassnahme unterzogen
 wurden.
-32. Pflanzen von Vitis L., ausser Unbeschadet der Bestimmungen, die für Alle Kantone
+Pflanzen von Vitis L., ausser Unbeschadet der Bestimmungen, die für Alle Kantone
 Früchten und Samen
 die in Anhang 3 Teil A Ziffer 15, Anausser TI und das
 hang 4 Teil A Abschnitt II Ziffer 17 und Misox-Tal
@@ -8103,8 +7720,19 @@ aufgezogen wurden, das frei ist von
 Grapevine flavescence dorée MLO
 und von der nationalen Pflanzenschutzorganisation nach den einschlägigen internationalen Standards anerkannt wurde,
 oder
-
-106
+c. die Pflanzen entweder aus den in der
+rechten Spalte aufgeführten Schutzgebieten oder aus den in der Europäischen Union anerkannten Schutzgebieten der Tschechischen Republik,
+Frankreich (Elsass, Champagne-Ardenne, Picardie (Département Aisne),
+Ile-de-France (Gemeinden Citry,
+Nanteuil-sur-Marne und Saâcy-surMarne) und Lothringen) oder Italien
+(Apulien, Basilicata und Sardinien)
+stammen und dort aufgezogen wurden,
+oder
+d. die Pflanzen von einem Erzeugungsort stammen und dort aufgezogen
+wurden, an dem
+aa. seit Beginn der letzten beiden abgeschlossenen Vegetationsperioden keine Symptome von
+Grapevine flavescence dorée
+MLO an den Mutterpflanzen beobachtet wurden und
 
 916.20
 
@@ -8116,18 +7744,6 @@ Besondere Anforderungen
 
 Schutzgebiete
 
-c. die Pflanzen entweder aus den in der
-rechten Spalte aufgeführten Schutzgebieten oder aus den in der Europäischen Union anerkannten Schutzgebieten der Tschechischen Republik,
-Frankreich (Elsass, ChampagneArdenne, Picardie (Département Aisne), Ile-de-France (Gemeinden Citry,
-Nanteuil-sur-Marne und Saâcy-surMarne) und Lothringen) oder Italien
-(Apulien, Basilicata und Sardinien)
-stammen und dort aufgezogen wurden,
-oder
-d. die Pflanzen von einem Erzeugungsort stammen und dort aufgezogen
-wurden, an dem
-aa. seit Beginn der letzten beiden abgeschlossenen Vegetationsperioden keine Symptome von
-Grapevine flavescence dorée
-MLO an den Mutterpflanzen beobachtet wurden und
 bb. entweder
 i. keine Symptome von Grapevine flavescence dorée MLO
 an den Pflanzen am Erzeugungsort festgestellt wurden
@@ -8143,7 +7759,7 @@ wurden, um das Vorhandensein von Grapevine flavescence dorée MLO auszuschliesse
 
 Landwirtschaftliche Produktion
 
-Anhang 540
+Anhang 551
 (Art. 2, 8–10, 15, 25, 29 und 32)
 
 Teil A
@@ -8155,40 +7771,52 @@ Waren, die potenzielle Träger von für die ganze Schweiz besonders
 gefährlichen Schadorganismen sind und mit einem
 Pflanzenpass versehen sein müssen
 1.
-1.1
-
-1.2
-1.3
-1.4
-1.5
-1.6
-1.7
 
 Pflanzen und Pflanzenerzeugnisse.
+
+1.1
+
 Pflanzen, zum Anpflanzen bestimmt, ausser Samen, von Amelanchier Med.,
 Chaenomeles Lindl., Crataegus L., Cydonia Mill., Eriobotrya Lindl., Malus
-Mill., Mespilus L., Prunus L., ausser Prunus laurocerasus L. und Prunus
-lusitanica L., Pyracantha Roem., Pyrus L. und Sorbus L.
+Mill., Mespilus L., Prunus L., ausser Prunus laurocerasus L. und Prunus lusitanica L., Pyracantha Roem., Pyrus L. und Sorbus L.
+
+1.2
+
 Pflanzen von Beta vulgaris L. und Humulus lupulus L., zum Anpflanzen
 bestimmt, ausgenommen Samen.
+
+1.3
+
 Pflanzen von Ausläufer oder Knollen bildenden Arten von Solanum L. oder
 deren Hybriden, zum Anpflanzen bestimmt.
-Pflanzen von Fortunella Swingle, Poncirus Raf. und ihren Hybriden, Casimiroa La Llave, Clausena Burm. f., Vepris Comm., Zanthoxylum L. und
-Vitis L., ausgenommen Früchte und Samen
+
+1.4
+
+Pflanzen von Fortunella Swingle, Poncirus Raf. und ihren Hybriden, Casimiroa La Llave, Clausena Burm. f., Vepris Comm., Zanthoxylum L. und Vitis L., ausgenommen Früchte und Samen
+
+1.5
+
 Unbeschadet der Nummer 1.6, Pflanzen von Citrus L. und deren Hybriden,
 ausgenommen Früchte und Samen
+
+1.6
+
 Früchte von Citrus L., Fortunella Swingle, Poncirus Raf. und ihren Hybriden, mit Stielen und Blättern.
+
+1.7
+
 Holz, das
 a. ganz oder teilweise aus Platanus L. gewonnen wurde, auch ohne seine
 natürliche Oberflächenrundung, und
 b. einer der folgenden Warenbezeichnungen entspricht:
-HS-Code
+HS-Code/
+Zolltarifnummer
 
-4401.10 00
-4401.22 00
-ex 4401.39 00
-4403.10 00
-40
+4401.12
+4401.22
+ex 4401.40
+
+51
 
 108
 
@@ -8200,48 +7828,49 @@ Holz von anderen als Nadelbäumen, in Form von Plättchen
 oder Schnitzeln
 Holzabfälle und Holzausschuss (ausser Sägespänen), nicht zu
 Pellets, Briketts, Scheiten oder ähnlichen Formen zusammengepresst
-Rohholz, mit Farbe, Beize, Kreosot oder anderen Konservie-
 
 Bereinigt gemäss Ziff. Anhang 3 Ziff. 17 der V vom 22. Juni 2011 über die Änderung des
-Zolltarifs (AS 2011 3331), Ziff. II der V vom 31. Okt. 2012 (AS 2012 6385) und Ziff. I
-der V des WBF vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4009).
+Zolltarifs (AS 2011 3331), Ziff. II der V vom 31. Okt. 2012 (AS 2012 6385), Ziff. I der V
+des WBF vom 29. Okt. 2014 (AS 2014 4009) und Anhang 3 Ziff. 13 der V vom 10. Juni
+2016 über die Änderung des Zolltarifs, in Kraft seit 1. Jan. 2017 (AS 2016 2445).
 
 916.20
 
 Pflanzenschutzverordnung
 
-HS-Code
+HS-Code/
+Zolltarifnummer
 
+4403.1290
 ex 4403.99
 
-ex 4404.20 00
+ex 4404.20
 ex 4407.99
-
-2.
 
 Warenbezeichnung
 
-rungsmitteln behandelt, auch entrindet, vom Splint befreit
+Rohholz, mit Farbe, Beize, Kreosot oder anderen Konservierungsmitteln behandelt, auch entrindet, vom Splint befreit
 oder zwei- oder vierseitig grob zugerichtet
-Holz von anderen als Nadelbäumen ausser von den in der
-Unterpositions-Anmerkung 1 zu Kapitel 44 des Zolltarifs41
-genannten tropischen Hölzern und anderen tropischen Hölzern, Eiche (Quercus spp.) und Buche (Fagus spp.), roh, auch
-entrindet, vom Splint befreit oder zwei- oder vierseitig grob
-zugerichtet, nicht mit Farbe, Beize, Kreosot oder anderen
-Konservierungsmitteln behandelt
+Platanenholz (Platanus spp.), roh, auch entrindet, vom Splint
+befreit oder zwei- oder vierseitig grob zugerichtet, nicht mit
+Farbe, Beize, Kreosot oder anderen Konservierungsmitteln
+behandelt
 Von anderen als Nadelbäumen stammende Holzpfähle,
 gespalten; Pfähle und Pflöcke aus Holz, gespitzt, nicht in der
 Längsrichtung gesägt
-Holz von anderen als Nadelbäumen ausser von den in der
-Unterpositions-Anmerkung 1 zu Kapitel 44 des Zolltarifs
-genannten tropischen Hölzern und anderen tropischen Hölzern, Eiche (Quercus spp.) und Buche (Fagus spp.), in der
-Längsrichtung gesägt oder gesäumt, gemessert oder geschält,
-auch gehobelt, geschliffen oder an den Enden verbunden, mit
-einer Dicke von mehr als 6 mm
+Platanenholz (Platanus spp.), in der Längsrichtung gesägt
+oder gesäumt, gemessert oder geschält, auch gehobelt,
+geschliffen oder an den Enden verbunden, mit einer Dicke
+von mehr als 6 mm
+
+2.
 
 Pflanzen von Erzeugern mit Genehmigung für die Erzeugung für und den
 Verkauf an Personen, die sich mit gewerblicher Pflanzenerzeugung befassen, ausser für den Endverbraucher vorbereitete und verkaufsfertige Pflanzen und Pflanzenerzeugnisse, sofern sicher gestellt ist, dass ihre Erzeugung
 deutlich von derjenigen anderer Erzeugnisse getrennt ist.
+
+2.1
+
 Zum Anpflanzen bestimmte Pflanzen, ausgenommen Samen, der Gattungen
 Abies Mill., Apium graveolens L., Argyranthemum spp., Asparagus officinalis L., Aster spp., Brassica spp., Castanea Mill., Cucumis spp., Dendranthema (DC.) Des Moul., Dianthus L. und Hybriden, Exacum spp., Fragaria L.,
 Gerbera Cass., Gypsophila L., alle Sorten von Neuguinea-Hybriden von Impatiens L., Lactuca spp., Larix Mill., Leucanthemum L., Lupinus L., Pelargonium l'Hérit. ex Ait., Picea A. Dietr., Pinus L., Platanus L., Populus L.,
@@ -8249,8 +7878,6 @@ Prunus laurocerasus L., Prunus lusitanica L., Pseudotsuga Carr., Quercus
 L., Rubus L., Spinacia L., Tanacetum L., Tsuga Carr., Verbena L. und andere Pflanzen von krautigen Arten, ausser Pflanzen der Familie Gramineae,
 zum Anpflanzen bestimmt, und ausser Zwiebeln, Kormi, Rhizomen, Samen
 und Knollen
-
-2.1
 
 2.2
 
@@ -8266,11 +7893,12 @@ Pflanzen von Araceae, Marantaceae, Musaceae, Persea spp. und Strelitziaceae, bew
 Pflanzen von Palmae, zum Anpflanzen bestimmt, die an der Basis des
 Stammes einen Durchmesser von über 5 cm aufweisen und zu den folgenden
 Gattungen gehören: Brahea Mart., Butia Becc., Chamaerops L., Jubaea
-Kunth, Livistona R. Br., Phoenix L., Sabal Adans., Syagrus Mart., Trachy-
+Kunth, Livistona R. Br., Phoenix L., Sabal Adans., Syagrus Mart., Trachycarpus H. Wendl., Trithrinax Mart., Washingtonia Raf.
 
-41
+2.4
 
-SR 632.10 Anhang
+– Samen und Zwiebeln von Allium ascalonicum L., Allium cepa L. und
+Allium schoenoprasum L., zum Anpflanzen bestimmt, und Pflanzen von Allium porrum L., zum Anpflanzen bestimmt.
 
 109
 
@@ -8278,16 +7906,12 @@ SR 632.10 Anhang
 
 Landwirtschaftliche Produktion
 
-carpus H. Wendl., Trithrinax Mart., Washingtonia Raf.
-2.4
-
+–
 3.
 
-– Samen und Zwiebeln von Allium ascalonicum L., Allium cepa L. und
-Allium schoenoprasum L., zum Anpflanzen bestimmt, und Pflanzen von
-Allium porrum L., zum Anpflanzen bestimmt.
-– Samen von Helianthus annuus L., Lycopersicon lycopersicum (L.)
+Samen von Helianthus annuus L., Lycopersicon lycopersicum (L.)
 Karsten ex Farw., Medicago sativa L. und Phaseolus L.
+
 Zum Anpflanzen bestimmte Zwiebeln, Kormi, Knollen und Rhizome, die
 von Erzeugern mit Genehmigung für Erzeugung und Verkauf an Personen,
 die sich mit gewerbsmässiger Pflanzenerzeugung befassen, erzeugt werden,
@@ -8306,13 +7930,16 @@ solche oder innerhalb solcher Gebiete mit einem dafür gültigen
 Pflanzenpass versehen sein müssen
 Unbeschadet der in Abschnitt I dieses Teils und in Anhang 3 Teile A und B genannten Waren:
 1.
-1.3
-1.4
 
 Pflanzen und Pflanzenerzeugnisse
+
+1.3
+
 Pflanzen von Amelanchier Med., Chaenomeles Lindl., Crataegus L.,
-Cydonia Mill., Eriobotrya Lindl., Malus Mill., Mespilus L., Pyracantha
-Roem., Pyrus L., Sorbus L. und Vitis L. ausser Samen und Früchte.
+Cydonia Mill., Eriobotrya Lindl., Malus Mill., Mespilus L., Pyracantha Roem., Pyrus L., Sorbus L. und Vitis L. ausser Samen und Früchte.
+
+1.4
+
 Befruchtungsfähiger Pollen zur Bestäubung von Amelanchier Med.,
 Chaenomeles Lindl., Crataegus L., Cydonia Mill., Eriobotrya Lindl., Malus
 Mill., Mespilus L., Pyracantha Roem., Pyrus L. und Sorbus L.
@@ -8320,65 +7947,64 @@ Mill., Mespilus L., Pyracantha Roem., Pyrus L. und Sorbus L.
 Teil B
 Waren aus Drittstaaten, die im Ursprungs- oder Absenderland einer
 phytosanitären Kontrolle zu unterziehen sind
-
-110
-
-Pflanzenschutzverordnung
-
-916.20
-
 Abschnitt I
 Waren, die potenzielle Träger von besonders gefährlichen
 Schadorganismen sind, die für die ganze Schweiz von Belang sind
 1.
 
-2.
+110
 
-2.1
+Pflanzen, zum Anpflanzen bestimmt, ausgenommen Samen, jedoch einschliesslich Samen von Cruciferae, Gramineae, Trifolium spp., mit Ursprung
+in Argentinien, Australien, Bolivien, Chile, Neuseeland und Uruguay, den
+Gattungen Triticum, Secale und X Triticosecale aus Afghanistan, Indien,
 
-3.
+Pflanzenschutzverordnung
 
-Pflanzen, zum Anpflanzen bestimmt, ausgenommen Samen, jedoch
-einschliesslich Samen von Cruciferae, Gramineae, Trifolium spp., mit Ursprung in Argentinien, Australien, Bolivien, Chile, Neuseeland und Uruguay,
-den Gattungen Triticum, Secale und X Triticosecale aus Afghanistan, Indien,
+916.20
+
 Iran, Irak, Mexiko, Nepal, Pakistan, Südafrika und den USA, von Citrus L.,
 Fortunella Swingle und Poncirus Raf. und deren Hybriden, Capsicum spp.,
-Helianthus annuus L., Solanum lycopersicum L., Medicago sativa L., Prunus L., Rubus L., Oryza spp., Zea mais L., Allium ascalonicum L., Allium
-cepa L., Allium porrum L., Allium schoenoprasum L. und Phaseolus L.
+Helianthus annuus L., Solanum lycopersicum L., Medicago sativa L.,
+Prunus L., Rubus L., Oryza spp., Zea mais L., Allium ascalonicum L., Allium cepa L., Allium porrum L., Allium schoenoprasum L. und Phaseolus L.
+2.
+
 Pflanzenteile, ausgenommen Früchte und Samen, von:
-– Castanea Mill., Dendranthema (DC.) Des Moul., Dianthus L., Gypsophila L., Pelargonium l'Hérit. ex Ait, Phoenix spp., Populus L., Quercus L.,
-Solidago L. und Schnittblumen von Orchidaceae
+– Castanea Mill., Dendranthema (DC.) Des Moul., Dianthus L., Gypsophila L., Pelargonium l'Hérit. ex Ait, Phoenix spp., Populus L., Quercus L., Solidago L. und Schnittblumen von Orchidaceae
 – Nadelbäumen (Coniferales)
 – Acer saccharum Marsh., mit Ursprung in den USA und Kanada
 – Prunus L., mit Ursprung in aussereuropäischen Ländern
-– Schnittblumen von Aster spp., Eryngium L., Hypericum L., Lisianthus L.,
-Rosa L. und Trachelium L., mit Ursprung in aussereuropäischen Ländern,
+– Schnittblumen von Aster spp., Eryngium L., Hypericum L., Lisianthus
+L., Rosa L. und Trachelium L., mit Ursprung in aussereuropäischen
+Ländern,
 – Blattgemüse von Apium graveolens L., Ocimum L., Limnophila L. und
 Eryngium L.
 – Blättern von Manihot esculenta Crantz
 – abgeschnittenen Ästen von Betula L., mit oder ohne Blattwerk
 – abgeschnittenen Ästen von Fraxinus L., Juglans ailantifolia Carr., Juglans mandshurica Maxim., Ulmus davidiana Planch. und Pterocarya
-rhoifolia Siebold & Zucc., mit oder ohne Blattwerk, mit Ursprung in Kanada, China, der Demokratischen Volksrepublik Korea, Japan, der Mongolei, der Republik Korea, Russland, Taiwan und den USA
-– Amiris P. Browne, Casimiroa La Llave, Citropsis Swingle & Kellerman,
-Eremocitrus Swingle, Esenbeckia Kunth., Glycosmis Corrêa, Merrillia
-Swingle, Naringi Adans., Tetradium Lour., Toddalia Juss. und Zanthoxylum L.
-Pflanzenteile, ausser Früchten, aber einschliesslich Samen, von Aegle Corrêa, Aeglopsis Swingle, Afraegle Engl., Atalantia Corrêa, Balsamocitrus
+rhoifolia Siebold & Zucc., mit oder ohne Blattwerk, mit Ursprung in
+Kanada, China, der Demokratischen Volksrepublik Korea, Japan, der
+Mongolei, der Republik Korea, Russland, Taiwan und den USA
+– Amiris P. Browne, Casimiroa La Llave, Citropsis Swingle & Kellerman, Eremocitrus Swingle, Esenbeckia Kunth., Glycosmis Corrêa,
+Merrillia Swingle, Naringi Adans., Tetradium Lour., Toddalia Juss.
+und Zanthoxylum L.
+
+2.1
+
+Pflanzenteile, ausser Früchten, aber einschliesslich Samen, von Aegle
+Corrêa, Aeglopsis Swingle, Afraegle Engl., Atalantia Corrêa, Balsamocitrus
 Stapf, Burkillanthus Swingle, Calodendrum Thunb., Choisya Kunth, Clausena Burm. f., Limonia L., Microcitrus Swingle, Murraya J. Koenig ex L.,
-Pamburus Swingle, Severinia Ten., Swinglea Merr., Triphasia Lour und
-Vepris Comm.
+Pamburus Swingle, Severinia Ten., Swinglea Merr., Triphasia Lour und Vepris Comm.
+
+3.
+
 Früchte von:
 – Citrus L., Fortunella Swingle, Poncirus Raf. und deren Hybriden,
 Momordica L. und Solanum melongena L.
 – Annona L., Cydonia Mill., Diospyros L., Malus Mill., Mangifera L.,
 Passiflora L., Prunus L., Psidium L., Pyrus L., Ribes L., Syzygium
-111
-
-916.20
-
-Landwirtschaftliche Produktion
-
 Gaertn. und Vaccinium L., mit Ursprung in aussereuropäischen Ländern
 – Capsicum L.
+
 4.
 
 Knollen von Solanum tuberosum L.
@@ -8386,27 +8012,41 @@ Knollen von Solanum tuberosum L.
 5.
 
 Lose Rinde von:
-– Nadelbäumen (Coniferales) mit Ursprung in aussereuropäischen Ländern
-– Acer saccharum Marsh, Populus L. und Quercus L., ausgenommen
-Quercus suber L.
-– Fraxinus L., Juglans ailantifolia Carr., Juglans mandshurica Maxim.,
-Ulmus davidiana Planch. und Pterocarya rhoifolia Siebold & Zucc., mit
-Ursprung in Kanada, China, der Demokratischen Volksrepublik Korea,
-Japan, der Mongolei, der Republik Korea, Russland, Taiwan und den USA
-– Betula L. mit Ursprung in Kanada und den USA
+111
 
+916.20
+
+Landwirtschaftliche Produktion
+
+–
+–
+–
+
+Nadelbäumen (Coniferales) mit Ursprung in aussereuropäischen Ländern
+Acer saccharum Marsh, Populus L. und Quercus L., ausgenommen
+Quercus suber L.
+Fraxinus L., Juglans ailantifolia Carr., Juglans mandshurica Maxim.,
+Ulmus davidiana Planch. und Pterocarya rhoifolia Siebold & Zucc.,
+mit Ursprung in Kanada, China, der Demokratischen Volksrepublik
+Korea, Japan, der Mongolei, der Republik Korea, Russland, Taiwan und
+den USA
+
+–
 6.
 
+Betula L. mit Ursprung in Kanada und den USA
+
 Holz
-a. ganz oder teilweise aus einer der folgenden Gattungen und Arten gewonnen wurde, ausgenommen Verpackungsmaterial aus Holz gemäss der
-Begriffsbestimmung von Anhang 4 Teil A Kapitel I Ziffer 2:
+a. ganz oder teilweise aus einer der folgenden Gattungen und Arten gewonnen wurde, ausgenommen Verpackungsmaterial aus Holz gemäss
+der Begriffsbestimmung von Anhang 4 Teil A Kapitel I Ziffer 2:
 – Quercus L., auch Holz ohne seine natürliche Oberflächenrundung, mit
 Ursprung in den USA, ausgenommen Holz, das der unter Buchstabe b
 aufgeführten Warenbezeichnung im HS-Code 4416.00 00 entspricht
-und wenn nachgewiesen werden kann, dass das Holz unter Anwendung einer Erhitzung auf eine Mindesttemperatur von 176 °C für 20
-Minuten verarbeitet oder hergestellt worden ist,
-– Platanus L., auch Holz ohne seine natürliche Oberflächenrundung,
-mit Ursprung in den USA und Armenien,
+und wenn nachgewiesen werden kann, dass das Holz unter Anwendung
+einer Erhitzung auf eine Mindesttemperatur von 176 °C für 20 Minuten
+verarbeitet oder hergestellt worden ist,
+– Platanus L., auch Holz ohne seine natürliche Oberflächenrundung, mit
+Ursprung in den USA und Armenien,
 – Populus L., auch Holz ohne seine natürliche Oberflächenrundung, mit
 Ursprung in Ländern des amerikanischen Kontinents,
 – Acer saccharum Marsh., auch Holz ohne seine natürliche Oberflächenrundung, mit Ursprung in den USA und Kanada,
@@ -8416,13 +8056,15 @@ Ulmus davidiana Planch. und Pterocarya rhoifolia Siebold & Zucc.,
 auch Holz ohne seine natürliche Oberflächenrundung, mit Ursprung in
 Kanada, China, der Demokratischen Volksrepublik Korea, Japan, der
 Mongolei, der Republik Korea, Russland, Taiwan und den USA,
-– Betula L., auch Holz ohne seine natürliche Oberflächenrundung mit
-Ursprung in Kanada und den USA und
+– Betula L., auch Holz ohne seine natürliche Oberflächenrundung mit Ursprung in Kanada und den USA und
 b. einer der folgenden Warenbezeichnungen entspricht:
-HS-Code
+HS-Code/
+Zolltarifnummer
 
-4401.10
+4401.11
+4401.12
 4401.21
+4401.22
 
 112
 
@@ -8431,50 +8073,19 @@ Warenbezeichnung
 Brennholz in Form von Rundlingen, Scheiten, Zweigen,
 Reisigbündeln oder ähnlichen Formen
 Nadelholz in Form von Plättchen oder Schnitzeln
+Anderes Holz in Form von Plättchen oder Schnitzeln
 
 916.20
 
 Pflanzenschutzverordnung
 
-HS-Code
-
-ex
-
-4401.22
-4401.39
-4403.10
-
-ex
-
-4403.20
-
-4403.91
-
-ex
-
-4403.99
-
-ex
-
-4404
-4406
-4407.10
-
-4407.91
-
-ex
-
-4407.93
-
-4407.95
-
-ex
-
-4407.99
+HS-Code/
+Zolltarifnummer
 
 Warenbezeichnung
 
-Anderes Holz in Form von Plättchen oder Schnitzeln
+ex
+
 Sägespäne, Holzabfälle und anderer Holzausschuss, nicht
 zu Briketts, Pellets, Scheiten oder ähnlichen Formen
 zusammengepresst
@@ -8484,14 +8095,55 @@ Nadelholz, roh, auch entrindet, vom Splint befreit oder
 zwei- oder vierseitig grob zugerichtet, nicht mit Farbe,
 Beize, Kreosot oder anderen Konservierungsmitteln
 behandelt
+
+4401.40
+4403.11
+4403.1290
+4403.21
+4403.22
+4403.23
+4403.24
+4403.25
+4403.26
+4403.91
+
+4403.95
+4403.96
+4403.97
+
+ex
+
+4403.99
+
+ex
+
+4404
+4406
+4407.11
+4407.12
+4407.19
+4407.91
+
+ex
+
+4407.93
+
+4407.95
+
 Eichenholz (Quercus spp.), roh, auch entrindet, vom Splint
 befreit oder zwei- oder vierseitig grob zugerichtet, nicht
 mit Farbe, Beize, Kreosot oder anderen Konservierungsmitteln behandelt
-Rohholz, anderes als Nadelholz, [ausgenommen die in der
-Unterpositions-Anmerkung 1 zum Kapitel 44 genannten
-tropischen Hölzer und andere tropische Hölzer sowie
-Eichenholz (Quercus spp.), Buchenholz (Fagus spp.)],
-auch entrindet, vom Splint befreit oder zwei- oder vierseitig zugerichtet, nicht mit Farbe, Beize, Kreosot oder
+Birkenrohholz (Betula spp.), auch entrindet, vom Splint
+befreit oder zwei- oder vierseitig zugerichtet, nicht mit
+Farbe, Beize, Kreosot oder anderen Konservierungsmitteln
+behandelt
+Pappelrohholz (Populus spp.), auch entrindet, vom Splint
+befreit oder zwei- oder vierseitig zugerichtet, nicht mit
+Farbe, Beize, Kreosot oder anderen Konservierungsmitteln
+behandelt
+Platanenholz (Platanus spp.), Eschenholz (Fraxinus spp.),
+sowie Hölzer von Acer saccharum Marsh, Juglans ailantifolia Carr., Juglans mandshurica Maxim., Ulmus davidiana Planch. und Pterocarya rhoifolia Siebold & Zucc., roh,
+auch entrindet, vom Splint befreit oder zwei- oder vierseitig grob zugerichtet, nicht mit Farbe, Beize, Kreosot oder
 anderen Konservierungsmitteln behandelt
 Holzpfähle, gespalten; Pfähle, Pflöcke und Pfosten aus
 Holz, gespitzt, nicht in der Längsrichtung gesägt
@@ -8512,15 +8164,6 @@ Eschenholz (Fraxinus spp.), in der Längsrichtung gesägt
 oder gesäumt, gemessert oder geschält, auch gehobelt,
 geschliffen oder an den Enden verbunden, mit einer Dicke
 von mehr als 6 mm
-Holz, anderes als Nadelholz, [ausgenommen die in der
-Unterpositions-Anmerkung 1 zum Kapitel 44 genannten
-tropischen Hölzer und andere tropische Hölzer sowie
-Eichenholz (Quercus spp.), Buchenholz (Fagus spp.),
-Ahornholz (Acer spp.), Kirschbaumholz (Prunus spp.)
-oder Eschenholz (Fraxinus spp.)], in der Längsrichtung
-gesägt oder gesäumt, gemessert oder geschält, auch
-gehobelt, geschliffen oder an den Enden verbunden, mit
-einer Dicke von mehr als 6 mm
 
 113
 
@@ -8528,19 +8171,37 @@ einer Dicke von mehr als 6 mm
 
 Landwirtschaftliche Produktion
 
-HS-Code
+HS-Code/
+Zolltarifnummer
+
+4407.96
+
+4407.97
+
+ex
+
+4407.99
 
 4408.10
 
 4416.00
-9406.0010
-
-7.
-
-8.
+9406.10
 
 Warenbezeichnung
 
+Birkenrohholz (Betula spp.), in der Längsrichtung gesägt
+oder gesäumt, gemessert oder geschält, auch gehobelt,
+geschliffen oder an den Enden verbunden, mit einer Dicke
+von mehr als 6 mm
+Pappelrohholz (Populus spp.), in der Längsrichtung gesägt
+oder gesäumt, gemessert oder geschält, auch gehobelt,
+geschliffen oder an den Enden verbunden, mit einer Dicke
+von mehr als 6 mm
+Platanenholz (Platanus spp.), sowie Hölzer von Juglans
+ailantifolia Carr., Juglans mandshurica Maxim., Ulmus
+davidiana Planch. und Pterocarya rhoifolia Siebold &
+Zucc., in der Längsrichtung gesägt oder gesäumt, gemessert oder geschält, auch gehobelt, geschliffen oder an den
+Enden verbunden, mit einer Dicke von mehr als 6 mm
 Furnierblätter aus Nadelholz (einschliesslich der durch
 Messern von Lagenholz gewonnenen Blätter), Blätter für
 Sperrholz oder ähnliches Lagenholz und anderes Holz, in
@@ -8551,54 +8212,68 @@ Fässer, Tröge, Bottiche, Kübel und andere Böttcherwaren
 und Teile davon, aus Holz, einschliesslich Fassstäbe
 Vorgefertigte Gebäude aus Holz
 
-a.
+7. a.
 
-Erde und Kultursubstrat als solches, das ganz oder teilweise aus Erde
-oder festen organischen Stoffen, wie Teilen von Pflanzen, Humus,
-einschliesslich Torf oder Rinden, aber nicht nur aus Torf besteht.
-b. Erde und Nährsubstrat, das Pflanzen anhaftet oder beigefügt ist und
-ganz oder teilweise aus dem unter Buchstabe a) beschriebenen Material
-oder einem festen anorganischen Stoff zur Erhaltung der Lebensfähigkeit der Pflanzen besteht, mit Ursprung in
+Erde und Kultursubstrat als solches, das ganz oder teilweise aus Erde oder
+festen organischen Stoffen, wie Teilen von Pflanzen, Humus, einschliesslich
+Torf oder Rinden, aber nicht nur aus Torf besteht.
+
+b.
+
+Erde und Nährsubstrat, das Pflanzen anhaftet oder beigefügt ist und ganz
+oder teilweise aus dem unter Buchstabe a) beschriebenen Material oder einem festen anorganischen Stoff zur Erhaltung der Lebensfähigkeit der
+Pflanzen besteht, mit Ursprung in
 – der Türkei,
 – Belarus, Georgien, Moldau, Russland, der Ukraine,
-– anderen aussereuropäischen Ländern als Algerien, Ägypten, Israel,
-Libyen, Marokko, Tunesien.
-Körner der Gattungen Triticum, Secale und X Triticosecale mit Ursprung in
-Afghanistan, Indien, Irak, Iran, Mexiko, Nepal, Pakistan, Südafrika und den
-USA.
+– anderen aussereuropäischen Ländern als Algerien, Ägypten, Israel, Libyen, Marokko, Tunesien.
+
+8.
+
+Körner der Gattungen Triticum, Secale und X Triticosecale mit Ursprung
+in Afghanistan, Indien, Irak, Iran, Mexiko, Nepal, Pakistan, Südafrika und
+den USA.
 
 Abschnitt II
 Waren, die die potenzielle Träger von besonders gefährlichen
 Schadorganismen sind, die für Schutzgebiete von Belang sind
 Unbeschadet der in Abschnitt I genannten Waren:
-3.
-4.
 
 114
-
-Befruchtungsfähiger Pollen zur Bestäubung von Amelanchier Med.,
-Chaenomeles Lindl., Crataegus L., Cydonia Mill., Eriobotrya Lindl., Malus
-Mill., Mespilus L., Pyracantha Roem., Pyrus L. und Sorbus L.
-Teile von Pflanzen, ausser Samen und Früchte, von Amelanchier Med.,
-Chaenomeles Lindl., Crataegus L., Cydonia Mill., Eriobotrya Lindl., Malus
-Mill., Mespilus L., Pyracantha Roem., Pyrus L. und Sorbus L.
 
 Pflanzenschutzverordnung
 
 916.20
-Anhang 6
-(Art. 3, 5, 42 und 58)
 
-Besonders gefährliche Unkräuter
-1.
+3.
 
-Ambrosia artemisiifolia L.
+Befruchtungsfähiger Pollen zur Bestäubung von Amelanchier Med., Chaenomeles Lindl., Crataegus L., Cydonia Mill., Eriobotrya Lindl., Malus Mill.,
+Mespilus L., Pyracantha Roem., Pyrus L. und Sorbus L.
+
+4.
+
+Teile von Pflanzen, ausser Samen und Früchte, von Amelanchier Med.,
+Chaenomeles Lindl., Crataegus L., Cydonia Mill., Eriobotrya Lindl., Malus
+Mill., Mespilus L., Pyracantha Roem., Pyrus L. und Sorbus L.
 
 115
 
 916.20
 
 Landwirtschaftliche Produktion
+
+Anhang 6
+(Art. 3, 5, 42 und 58)
+
+Besonders gefährliche Unkräuter
+1.
+
+116
+
+Ambrosia artemisiifolia L.
+
+916.20
+
+Pflanzenschutzverordnung
 
 Anhang 7
 (Art. 9)
@@ -8655,11 +8330,11 @@ Name des Kontrollorgans
 Mit dem gegenständigen Zeugnis wird seitens des Eidgenössischen Pflanzenschutzdienstes und seitens der
 diesem angegliederten Organe keine finanzielle Haftung übernommen.
 
-116
+117
 
 916.20
 
-Pflanzenschutzverordnung
+Landwirtschaftliche Produktion
 
 Anhang 8
 (Art. 10)
@@ -8720,11 +8395,11 @@ Name des Kontrollorgans
 Mit dem gegenständigen Zeugnis wird seitens des Eidgenössischen Pflanzenschutzdienstes und seitens der
 diesem angegliederten Organe keine finanzielle Haftung übernommen.
 
-117
+118
 
 916.20
 
-Landwirtschaftliche Produktion
+Pflanzenschutzverordnung
 
 Anhang 9
 (Art. 8, 25 und 36)
@@ -8732,40 +8407,55 @@ Anhang 9
 Pflanzenpass
 Erforderliche Angaben:
 1.
-«Schweizerischer Pflanzenpass» oder «EG-Pflanzenpass»
-2.
-«CH» oder Code eines Mitgliedstaates der Europäischen Union
-3.
-Name oder Code der zuständigen amtlichen Stelle
-4.
-Zulassungsnummer des Betriebes
-5.
-Serie-, Wochen- oder Lot-Nummer
-6.
-Botanischer Name
-7.
-Menge
-8.
-Das Kennzeichen «ZP» für das Geltungsgebiet des Pflanzenpasses und
-gegebenenfalls der Name des oder der Schutzgebiete, in die die Ware
-verbracht werden darf
-9.
-Bei Austausch eines Pflanzenpasses die Kennzeichnung «RP» und gegebenenfalls die Registriernummer des ursprünglich zugelassenen Betriebes
-10. Bei ausländischen Waren mit Herkunft aus Nichtmitgliedstaaten der
-Europäischen Union, Name des Ursprungs- oder des Absenderlandes
 
-118
+«Schweizerischer Pflanzenpass» oder «EG-Pflanzenpass»
+
+2.
+
+«CH» oder Code eines Mitgliedstaates der Europäischen Union
+
+3.
+
+Name oder Code der zuständigen amtlichen Stelle
+
+4.
+
+Zulassungsnummer des Betriebes
+
+5.
+
+Serie-, Wochen- oder Lot-Nummer
+
+6.
+
+Botanischer Name
+
+7.
+
+Menge
+
+8.
+
+Das Kennzeichen «ZP» für das Geltungsgebiet des Pflanzenpasses und gegebenenfalls der Name des oder der Schutzgebiete, in die die Ware verbracht werden darf
+
+9.
+
+Bei Austausch eines Pflanzenpasses die Kennzeichnung «RP» und gegebenenfalls die Registriernummer des ursprünglich zugelassenen Betriebes
+
+10. Bei ausländischen Waren mit Herkunft aus Nichtmitgliedstaaten der Europäischen Union, Name des Ursprungs- oder des Absenderlandes
+
+119
 
 916.20
 
-Pflanzenschutzverordnung
+Landwirtschaftliche Produktion
 
 Anhang 10
 (Art. 9, 21 und 37-39)
 
 Anforderungen an die Behandlung und Kennzeichnung
 von Verpackungsmaterialien aus unverarbeitetem Holz
-(gemäss Internationalem Standard für Phytosanitäre Massnahmen Nr. 15 der FAO42)
+(gemäss Internationalem Standard für Phytosanitäre Massnahmen Nr. 15 der FAO52)
 
 1
 
@@ -8785,8 +8475,8 @@ Die Hitzebehandlung muss sicherstellen, dass das Holz auf eine Kerntemperatur vo
 Die zur Hitzebehandlung verwendete Behandlungskammer muss:
 a. die minimale Behandlungstemperatur von 65 °C erreichen und während
 der Behandlungsdauer halten können;
-b. ein Messgerät enthalten, mit dem die Behandlungstemperatur der
-Behandlungskammer oder die Behandlungstemperatur im Holz gemessen und elektronisch aufgezeichnet wird.
+b. ein Messgerät enthalten, mit dem die Behandlungstemperatur der Behandlungskammer oder die Behandlungstemperatur im Holz gemessen
+und elektronisch aufgezeichnet wird.
 
 2
 
@@ -8814,16 +8504,16 @@ Gestaltungen der Kennzeichnung:
 
 Die gebräuchlichste Kennzeichnung in der Schweiz:
 
-42
+52
+
+120
 
 Guidelines for regulating wood packaging material in international trade. Dieses Dokument kann unter folgender Adresse eingesehen werden:
 www.fao.org/docrep/010/a0785e/a0785e00.HTM
 
-119
-
 916.20
 
-Landwirtschaftliche Produktion
+Pflanzenschutzverordnung
 
 CH - 000
 HT
@@ -8839,11 +8529,11 @@ Option 2:
 XX 000
 YY
 
-120
+121
 
 916.20
 
-Pflanzenschutzverordnung
+Landwirtschaftliche Produktion
 
 Option 3:
 
@@ -8863,11 +8553,11 @@ Option 6:
 
 XX – 000 - YY
 
-121
+122
 
 916.20
 
-Landwirtschaftliche Produktion
+Pflanzenschutzverordnung
 
 Anhang 11
 (Art. 2)
@@ -8932,9 +8622,6 @@ Ulmus
 
 Zu den Waldbäumen und Waldsträuchern werden folgende Gattungen und Arten
 gezählt, sofern sie im Wald gepflanzt werden:
-
-122
-
 Botanischer Name
 
 Deutsche Bezeichnung
@@ -8947,9 +8634,11 @@ Walnuss
 Schwarznuss
 Kirschbäume
 
+123
+
 916.20
 
-Pflanzenschutzverordnung
+Landwirtschaftliche Produktion
 
 Anhang 12
 (Art. 3)
@@ -8962,27 +8651,18 @@ Schadorganismus
 
 Schutzgebiet
 
-Erwinia amylovora (Burr.) Winsl. et al.
-
-Kanton VS
-
-Grapevine flavescence dorée MLO
-
-Alle Kantone
-ausser TI und
-das Misox Tal
-(Kanton GR)
-
 …
 2. b. Bakterien
 …
 4. d. Viren und virusähnliche
 Organismen
 
-123
-
-916.20
-
 124
 
-Landwirtschaftliche Produktion
+Erwinia amylovora (Burr.) Winsl. et al. Kanton VS
+Grapevine flavescence dorée MLO
+
+Alle Kantone
+ausser TI und
+das Misox Tal
+(Kanton GR)
