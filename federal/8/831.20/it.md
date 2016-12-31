@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/827_857_845"
 title: "Legge federale del 19 giugno 1959 sull’assicurazione per l’invalidità (LAI)"
 short: "LAI"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/827_857_845/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1959-827_857_845-20140101-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/827_857_845/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1959-827_857_845-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ su l’assicurazione per l’invalidità
 831.20
 
 (LAI)1
-del 19 giugno 1959 (Stato 1° gennaio 2014)
+del 19 giugno 1959 (Stato 1° gennaio 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 112 capoverso 1 e 112b capoverso 1 della Costituzione federale2;3
@@ -33,6 +33,13 @@ l’invalidità (art. 1a–26bis e 28–70) sempre che la presente legge non pre
 2 Gli articoli 32 e 33 LPGA sono pure applicabili al promovimento dell’aiuto agli
 
 invalidi (art. 71–76).
+
+Capo primo a:8 Scopo
+Art. 1a
+Le prestazioni della presente legge si prefiggono di:
+a.
+
+prevenire, ridurre o eliminare l’invalidità mediante provvedimenti d’integrazione adeguati, semplici e appropriati;
 
 RU 1959 845
 1
@@ -54,19 +61,15 @@ RS 830.1
 7
 Nuovo testo giusta il n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal
 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
+8
+Introdotto dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal
+1° gen. 2004 (RU 2003 3837; FF 2001 2851).
 
 1
 
 831.20
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-Capo primo a:8 Scopo
-Art. 1a
-Le prestazioni della presente legge si prefiggono di:
-a.
-
-prevenire, ridurre o eliminare l’invalidità mediante provvedimenti d’integrazione adeguati, semplici e appropriati;
 
 b.
 
@@ -98,7 +101,12 @@ Calcolo e riscossione dei contributi
 
 per l’invalidità. Il contributo sul reddito di un’attività lucrativa è dell’1,4 per cento. I
 contributi delle persone assicurate obbligatoriamente, calcolati secondo la tavola
-8
+scalare, sono graduati nello stesso modo dei contributi dell’assicurazione vecchiaia e
+superstiti. In tale ambito, è mantenuto il rapporto tra la percentuale summenzionata e
+il tasso non ridotto di contribuzione secondo l’articolo 8 capoverso 1 della LAVS.
+L’articolo 9bis della LAVS è applicabile per analogia.16
+1bis Le persone senza attività lucrativa pagano un contributo secondo le loro condizioni sociali. Il contributo minimo è di 65 franchi all’anno se sono assicurate obbligatoriamente e di 130 franchi all’anno se sono assicurate facoltativamente in virtù
+
 9
 
 10
@@ -108,11 +116,10 @@ contributi delle persone assicurate obbligatoriamente, calcolati secondo la tavo
 13
 14
 15
+16
 
 2
 
-Introdotto dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal
-1° gen. 2004 (RU 2003 3837; FF 2001 2851).
 Originario Capo primo a. Introdotto dal n. 8 dell’all. alla LF del 6 ott. 2000 sulla parte
 generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371;
 FF 1991 II 178 766, 1994 V 897, 1999 3896).
@@ -125,16 +132,13 @@ RS 831.10
 Nuovo testo giusta il n. I della LF del 5 ott. 1967, in vigore dal 1° gen. 1968
 (RU 1968 29 42; FF 1967 I 513).
 RS 831.10
+Nuovo testo giusta il n. 1 dell’all. della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
+(RU 2000 2677; FF 1999 4303).
+
+Assicurazione per l’invalidità. LF
 
 831.20
 
-LAI
-
-scalare, sono graduati nello stesso modo dei contributi dell’assicurazione vecchiaia e
-superstiti. In tale ambito, è mantenuto il rapporto tra la percentuale summenzionata e
-il tasso non ridotto di contribuzione secondo l’articolo 8 capoverso 1 della LAVS.
-L’articolo 9bis della LAVS è applicabile per analogia.16
-1bis Le persone senza attività lucrativa pagano un contributo secondo le loro condizioni sociali. Il contributo minimo è di 65 franchi all’anno se sono assicurate obbligatoriamente e di 130 franchi all’anno se sono assicurate facoltativamente in virtù
 dell’articolo 2 LAVS. Il contributo massimo corrisponde a 50 volte il contributo
 minimo dell’assicurazione obbligatoria.17
 2 I contributi sono riscossi come supplemento ai contributi dell’AVS. Gli articoli 11
@@ -163,8 +167,6 @@ Comunicazione
 competente ufficio AI le generalità e i dati dell’assicurato e della persona o istituzione che effettua la comunicazione. Alla comunicazione può essere allegato un certificato medico di incapacità al lavoro.
 2 Sono legittimati a effettuare tale comunicazione:
 
-a.
-16
 17
 
 18
@@ -174,28 +176,11 @@ a.
 21
 22
 23
+24
+
+a.
 
 l’assicurato o il suo rappresentante legale;
-Nuovo testo giusta il n. 1 dell’all. della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2677; FF 1999 4303).
-Introdotto dal n. 1 dell’all. della LF del 23 giu. 2000 (RU 2000 2677; FF 1999 4303).
-Nuovo testo giusta il n. 2 dell’all. alla LF del 17 giu. 2011 (Miglioramento
-dell'esecuzione), in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
-RS 831.10
-RS 830.1
-Nuovo testo giusta il n. 8 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
-delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178
-766, 1994 V 897, 1999 3896).
-Introdotto dal n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
-1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-RS 830.1
-RS 961.01
-
-3
-
-831.20
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 b.
 
@@ -214,6 +199,26 @@ e.
 l’assicuratore di indennità giornaliera in caso di malattia, ai sensi
 dell’articolo 12 della legge federale del 18 marzo 199424 sull’assicurazione
 malattie (LAMal);
+
+Introdotto dal n. 1 dell’all. della LF del 23 giu. 2000 (RU 2000 2677; FF 1999 4303).
+Nuovo testo giusta il n. 2 dell’all. alla LF del 17 giu. 2011 (Miglioramento
+dell’esecuzione), in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
+RS 831.10
+RS 830.1
+Nuovo testo giusta il n. 8 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
+delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178
+766, 1994 V 897, 1999 3896).
+Introdotto dal n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
+1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+RS 830.1
+RS 961.01
+RS 832.10
+
+3
+
+831.20
+
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 f.
 
@@ -264,7 +269,13 @@ intervento tempestivo ai sensi dell’articolo 7d. Può invitare l’assicurato 
 3 L’ufficio AI invita l’assicurato ad autorizzare, in generale, il suo datore di lavoro, i
 
 fornitori di prestazioni secondo gli articoli 36–40 LAMal30, le assicurazioni, nonché
-24
+i servizi ufficiali a fornire tutte le informazioni e i documenti necessari per l’accertamento effettuato nell’ambito del rilevamento tempestivo.
+4 Se l’assicurato non dà questa autorizzazione, un medico del servizio medico regio-
+
+nale (art. 59 cpv. 2) può chiedere ai medici curanti dell’assicurato di fornirgli le
+informazioni necessarie. Questi sono svincolati dall’obbligo del segreto. Il medico
+valuta se sono indicati provvedimenti di intervento tempestivo ai sensi dell’articolo 7d e ne informa l’ufficio AI, senza trasmettere informazioni di natura medica e
+documenti.
 25
 26
 27
@@ -274,7 +285,6 @@ fornitori di prestazioni secondo gli articoli 36–40 LAMal30, le assicurazioni,
 
 4
 
-RS 832.10
 RS 961.01
 RS 832.20
 RS 831.42
@@ -284,17 +294,10 @@ Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pac
 misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
 RS 832.10
 
+Assicurazione per l’invalidità. LF
+
 831.20
 
-LAI
-
-i servizi ufficiali a fornire tutte le informazioni e i documenti necessari per l’accertamento effettuato nell’ambito del rilevamento tempestivo.
-4 Se l’assicurato non dà questa autorizzazione, un medico del servizio medico regio-
-
-nale (art. 59 cpv. 2) può chiedere ai medici curanti dell’assicurato di fornirgli le
-informazioni necessarie. Questi sono svincolati dall’obbligo del segreto. Il medico
-valuta se sono indicati provvedimenti di intervento tempestivo ai sensi dell’articolo 7d e ne informa l’ufficio AI, senza trasmettere informazioni di natura medica e
-documenti.
 5 L’ufficio AI informa l’assicurato o il suo rappresentante legale, l’assicuratore di
 
 indennità giornaliera in caso di malattia, l’assicuratore malattie, l’istituto d’assicurazione privato secondo l’articolo 3b capoverso 2 lettera f o l’assicuratore infortuni,
@@ -325,6 +328,10 @@ Casi speciali
 1 L’invalidità degli assicurati di 20 anni compiuti che prima di subire un danno alla
 
 salute fisica, psichica o mentale non esercitavano un’attività lucrativa e dai quali non
+si può ragionevolmente esigere l’esercizio di un’attività lucrativa si determina secondo l’articolo 8 capoverso 3 LPGA37.38
+2 Le persone di età inferiore a 20 anni, che non esercitano un’attività lucrativa, sono
+
+considerate invalide sulla base dell’articolo 8 capoverso 2 LPGA.
 
 31
 32
@@ -333,6 +340,9 @@ salute fisica, psichica o mentale non esercitavano un’attività lucrativa e da
 
 35
 36
+
+37
+38
 
 Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di
 misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
@@ -346,18 +356,16 @@ FF 1967 I 513).
 Nuovo testo giusta il n. 8 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
 delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178
 766, 1994 V 897, 1999 3896).
+RS 830.1
+Nuovo testo giusta il n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal
+1° gen. 2004 (RU 2003 3837; FF 2001 2851).
 
 5
 
 831.20
+Art. 639
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-si può ragionevolmente esigere l’esercizio di un’attività lucrativa si determina secondo l’articolo 8 capoverso 3 LPGA37.38
-2 Le persone di età inferiore a 20 anni, che non esercitano un’attività lucrativa, sono
-
-considerate invalide sulla base dell’articolo 8 capoverso 2 LPGA.
-Art. 639
 
 Condizioni assicurative
 
@@ -387,8 +395,11 @@ Autorizzazione a fornire informazioni agli organi dell’AI
 autorizza le persone e i servizi menzionati nella comunicazione a fornire agli organi
 dell’assicurazione per l’invalidità tutte le informazioni necessarie e a mettere a loro
 disposizione tutti i documenti necessari per accertare il diritto alle prestazioni e il
-37
-38
+diritto al regresso. Queste persone e questi servizi sono tenuti a fornire le informazioni richieste.
+2 I datori di lavoro, i fornitori di prestazioni secondo gli articoli 36–40 LAMal48, le
+
+assicurazioni e i servizi ufficiali non menzionati nominativamente nella comunicazione sono autorizzati a fornire, su richiesta, agli organi dell’assicurazione per l’invalidità tutte le informazioni necessarie e a mettere a loro disposizione tutti i docu-
+
 39
 40
 41
@@ -400,12 +411,10 @@ disposizione tutti i documenti necessari per accertare il diritto alle prestazio
 45
 46
 47
+48
 
 6
 
-RS 830.1
-Nuovo testo giusta il n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal
-1° gen. 2004 (RU 2003 3837; FF 2001 2851).
 Nuovo testo giusta il n. I della LF del 5 ott. 1967, in vigore dal 1° gen. 1968
 (RU 1968 29; FF 1967 I 513).
 Nuovo testo giusta il n. 1 dell’all. della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
@@ -418,20 +427,18 @@ RS 830.1
 Nuovo testo giusta il n. 8 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
 delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178
 766, 1994 V 897, 1999 3896).
-Introdotto dal n. 2 dell’all. alla LF del 17 giu. 2011 (Miglioramento dell'esecuzione), in
+Introdotto dal n. 2 dell’all. alla LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in
 vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
 Introdotto dal n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
 RS 830.1
+RS 832.10
+
+Assicurazione per l’invalidità. LF
 
 831.20
 
-LAI
-
-diritto al regresso. Queste persone e questi servizi sono tenuti a fornire le informazioni richieste.
-2 I datori di lavoro, i fornitori di prestazioni secondo gli articoli 36–40 LAMal48, le
-
-assicurazioni e i servizi ufficiali non menzionati nominativamente nella comunicazione sono autorizzati a fornire, su richiesta, agli organi dell’assicurazione per l’invalidità tutte le informazioni necessarie e a mettere a loro disposizione tutti i documenti necessari per accertare il diritto alle prestazioni e il diritto al regresso. L’assicurato dev’essere informato dei contatti presi con queste persone e questi servizi.
+menti necessari per accertare il diritto alle prestazioni e il diritto al regresso. L’assicurato dev’essere informato dei contatti presi con queste persone e questi servizi.
 Art. 749
 
 Obblighi dell’assicurato
@@ -469,30 +476,6 @@ Provvedimenti ragionevolmente esigibili
 È considerato ragionevolmente esigibile ogni provvedimento che serve
 all’integrazione dell’assicurato; fanno eccezione i provvedimenti che non sono adatti
 allo stato di salute dell’assicurato.
-
-48
-49
-50
-51
-52
-53
-
-RS 832.10
-Nuovo testo giusta il n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
-1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-RS 830.1
-RS 832.10
-Introdotta dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure),
-in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-Introdotto dal n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
-1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-
-7
-
-831.20
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
 Art. 7b54
 
 Sanzioni
@@ -505,11 +488,36 @@ capoverso 4 LPGA55 se l’assicurato non ha adempiuto gli obblighi di cui all’
 rifiutate senza diffida e termine di riflessione se l’assicurato:
 a.
 
+49
+50
+51
+52
+53
+54
+55
+
 non si è annunciato immediatamente all’AI nonostante un’ingiunzione
 dell’ufficio AI conformemente all’articolo 3c capoverso 6 e ciò si ripercuote
+Nuovo testo giusta il n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
+1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+RS 830.1
+RS 832.10
+Introdotta dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure),
+in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+Introdotto dal n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
+1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+Introdotto dal n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
+1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+RS 830.1
+
+7
+
+831.20
+
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
+
 negativamente sulla durata o sull’entità dell’incapacità al lavoro o
 dell’invalidità;
-
 b.
 
 non ha adempiuto l’obbligo di notificazione ai sensi dell’articolo 31 capoverso 1 LPGA;
@@ -540,8 +548,10 @@ Art. 7d
 1 I provvedimenti d’intervento tempestivo hanno lo scopo di permettere agli assicu-
 
 rati che presentano un’incapacità al lavoro (art. 6 LPGA60) di mantenere il posto di
-54
-55
+lavoro attuale o di essere integrati in un nuovo posto all’interno della stessa azienda
+o altrove.
+2 Gli uffici AI possono ordinare i seguenti provvedimenti:
+
 56
 57
 58
@@ -549,27 +559,6 @@ rati che presentano un’incapacità al lavoro (art. 6 LPGA60) di mantenere il p
 60
 
 8
-
-Introdotto dal n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
-1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-RS 830.1
-Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di
-misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di
-misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-Introdotto dal n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
-1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-Introdotto dal n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
-1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-RS 830.1
-
-831.20
-
-LAI
-
-lavoro attuale o di essere integrati in un nuovo posto all’interno della stessa azienda
-o altrove.
-2 Gli uffici AI possono ordinare i seguenti provvedimenti:
 
 a.
 
@@ -594,6 +583,19 @@ riabilitazione socioprofessionale;
 f.
 
 provvedimenti di occupazione.
+Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di
+misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di
+misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+Introdotto dal n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
+1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+Introdotto dal n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
+1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+RS 830.1
+
+Assicurazione per l’invalidità. LF
+
+831.20
 
 3 Non sussiste alcun diritto ai provvedimenti d’intervento tempestivo.
 4 Il Consiglio federale può ampliare l’elenco dei provvedimenti. Disciplina la durata
@@ -620,17 +622,30 @@ b.
 le condizioni per il diritto ai diversi provvedimenti siano adempiute.64
 
 1bis Il diritto ai provvedimenti d’integrazione non dipende dall’esercizio di un’attività
+
 lucrativa prima dell’invalidità. Per determinare questi provvedimenti occorre tener
 conto della durata probabile della vita professionale rimanente.65
 2 Il diritto alle prestazioni previste negli articoli 13 e 21 esiste indipendentemente
 
 dalla possibilità d’integrazione nella vita professionale o di svolgimento delle mansioni consuete.66
+2bis Il diritto alle prestazioni previste nell’articolo 16 capoverso 2 lettera c esiste
+indipendentemente dal fatto che i provvedimenti d’integrazione siano necessari o
+meno per conservare o migliorare la capacità al guadagno o la capacità di svolgere le
+mansioni consuete.67
+3 I provvedimenti d’integrazione sono:
+
+a.
+
 61
 62
 63
 64
 65
 66
+
+67
+
+i provvedimenti sanitari;
 
 Nuovo testo giusta il n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
@@ -644,6 +659,8 @@ Introdotto dal n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore
 Nuovo testo giusta il n. II 25 della LF del 6 ott. 2006 (Nuova impostazione della
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
 in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+Introdotto dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal
+1° gen. 2004 (RU 2003 3837; FF 2001 2851).
 
 9
 
@@ -651,33 +668,14 @@ in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
-2bis Il diritto alle prestazioni previste nell’articolo 16 capoverso 2 lettera c esiste
-indipendentemente dal fatto che i provvedimenti d’integrazione siano necessari o
-meno per conservare o migliorare la capacità al guadagno o la capacità di svolgere le
-mansioni consuete.67
-3 I provvedimenti d’integrazione sono:
-
-a.
-
-i provvedimenti sanitari;
-
 abis.68 i provvedimenti di reinserimento per preparare all’integrazione professionale;
-b.69
-
-i provvedimenti professionali (orientamento, prima formazione professionale, riformazione professionale, collocamento, aiuto in capitale);
-
-c.
-
-…70
-
+b.69 i provvedimenti professionali (orientamento, prima formazione professionale, riformazione professionale, collocamento, aiuto in capitale);
+c. 70 …
 d.
 
 la consegna71 di mezzi ausiliari;
 
-e.
-
-…72
-
+e. 72 …
 4 …73
 
 Art. 8a74
@@ -696,19 +694,6 @@ i provvedimenti siano idonei a migliorare la capacità al guadagno.
 
 2 I provvedimenti di reintegrazione comprendono:
 
-67
-68
-69
-70
-
-71
-72
-73
-
-74
-
-10
-
 a.
 
 provvedimenti di reinserimento per preparare all’integrazione professionale
@@ -721,8 +706,30 @@ provvedimenti professionali secondo gli articoli 15–18c;
 c.
 
 la consegna di mezzi ausiliari secondo gli articoli 21–21quater;
-Introdotto dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal
-1° gen. 2004 (RU 2003 3837; FF 2001 2851).
+
+d.
+
+la consulenza e l’accompagnamento dei beneficiari di una rendita e dei loro
+datori di lavoro.
+
+3 I provvedimenti di reinserimento possono essere assegnati più volte e avere una
+
+durata complessiva superiore a un anno.
+4 Gli assicurati la cui rendita è soppressa una volta conclusi i provvedimenti di cui al
+
+capoverso 2 e il loro datore di lavoro hanno diritto alla consulenza e all’accompagnamento ancora per tre anni al massimo dalla decisione dell’ufficio AI.
+68
+69
+70
+
+71
+72
+73
+
+74
+
+10
+
 Introdotta dal n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
 Nuovo testo giusta il n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore
@@ -742,21 +749,10 @@ Introdotto dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto 
 in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603). Vedi anche la disp. fin. di
 detta mod. alla fine del presente testo.
 
-LAI
+Assicurazione per l’invalidità. LF
 
 831.20
 
-d.
-
-la consulenza e l’accompagnamento dei beneficiari di una rendita e dei loro
-datori di lavoro.
-
-3 I provvedimenti di reinserimento possono essere assegnati più volte e avere una
-
-durata complessiva superiore a un anno.
-4 Gli assicurati la cui rendita è soppressa una volta conclusi i provvedimenti di cui al
-
-capoverso 2 e il loro datore di lavoro hanno diritto alla consulenza e all’accompagnamento ancora per tre anni al massimo dalla decisione dell’ufficio AI.
 5 Il Consiglio federale può stabilire gli importi massimi a disposizione degli uffici AI
 
 per i provvedimenti di cui ai capoversi 2 e 4.
@@ -765,6 +761,7 @@ Art. 975
 Condizioni assicurative76
 
 1 I provvedimenti d’integrazione sono applicati in Svizzera e solo eccezionalmente
+
 anche all’estero.
 1bis Il diritto ai provvedimenti d’integrazione nasce al più presto con l’assoggettamento all’assicurazione obbligatoria o facoltativa e si estingue al più tardi allo scadere dell’assicurazione.77
 2 Le persone che non sono o non sono più assoggettate all’assicurazione hanno
@@ -792,6 +789,7 @@ dimora abituale (art. 13 LPGA80) in Svizzera hanno diritto ai provvedimenti d’
 78
 79
 80
+81
 
 a.
 
@@ -800,7 +798,10 @@ conta almeno un anno intero di contribuzione o dieci anni di dimora ininterrotta
 
 b.
 
-essi stessi sono nati invalidi in Svizzera oppure, al manifestarsi dell’invalidità, risiedono in Svizzera ininterrottamente da almeno un anno o dalla na-
+essi stessi sono nati invalidi in Svizzera oppure, al manifestarsi dell’invalidità, risiedono in Svizzera ininterrottamente da almeno un anno o dalla nascita. Sono parificati ai figli nati invalidi in Svizzera quelli con domicilio e
+dimora abituale in Svizzera, ma nati invalidi all’estero, la cui madre, immediatamente prima della loro nascita, ha risieduto all’estero per due mesi al
+massimo. Il Consiglio federale determina in che misura l’assicurazione per
+l’invalidità debba assumere le spese causate dall’invalidità all’estero.81
 
 Nuovo testo giusta il n. I della LF del 5 ott. 1967, in vigore dal 1° gen. 1968
 (RU 1968 29; FF 1967 I 513).
@@ -812,6 +813,8 @@ RS 831.10
 Nuovo testo giusta il n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore
 dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
 RS 830.1
+Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3453; FF 2002 715).
 
 11
 
@@ -819,10 +822,6 @@ RS 830.1
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
-scita. Sono parificati ai figli nati invalidi in Svizzera quelli con domicilio e
-dimora abituale in Svizzera, ma nati invalidi all’estero, la cui madre, immediatamente prima della loro nascita, ha risieduto all’estero per due mesi al
-massimo. Il Consiglio federale determina in che misura l’assicurazione per
-l’invalidità debba assumere le spese causate dall’invalidità all’estero.81
 Art. 1082
 
 Inizio ed estinzione del diritto
@@ -858,16 +857,6 @@ i provvedimenti d’integrazione si protraggono per almeno due giorni consecutiv
 
 2 Danno diritto all’indennità per spese di custodia e d’assistenza:
 
-81
-82
-83
-84
-85
-86
-87
-
-12
-
 a.
 
 i figli degli assicurati;
@@ -877,8 +866,23 @@ b.
 gli affiliati di cui gli assicurati si sono assunti gratuitamente e durevolmente
 il mantenimento e l’educazione;
 
-Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3453; FF 2002 715).
+c.
+
+i familiari per i quali gli assicurati hanno diritto a un accredito per compiti
+assistenziali secondo l’articolo 29septies LAVS88.
+
+3 Il Consiglio federale stabilisce l’importo massimo dell’indennità.
+
+82
+83
+84
+85
+86
+87
+88
+
+12
+
 Nuovo testo giusta il n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore
 dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
 RS 830.1
@@ -889,17 +893,11 @@ Abrogato dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di
 con effetto dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
 Introdotto dal n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+RS 831.10
 
-LAI
+Assicurazione per l’invalidità. LF
 
 831.20
-
-c.
-
-i familiari per i quali gli assicurati hanno diritto a un accredito per compiti
-assistenziali secondo l’articolo 29septies LAVS88.
-
-3 Il Consiglio federale stabilisce l’importo massimo dell’indennità.
 
 II. I provvedimenti sanitari
 Art. 12
@@ -933,8 +931,15 @@ Estensione
 
 a.94 la cura eseguita dal medico stesso o, su sua prescrizione, dal personale sanitario ausiliario, in uno stabilimento o a domicilio, ad eccezione delle terapie
 logopediche e psicomotorie;
+b.
 
-88
+i medicamenti prescritti dal medico.
+
+2 Se la cura sanitaria è eseguita in uno stabilimento, l’assicurato ha, inoltre, diritto al
+
+vitto e all’alloggio nella sezione comune. L’assicurato che entra in un’altra sezione,
+benché la cura possa essere effettuata nella sezione comune, ha diritto alla rifusione
+
 89
 90
 91
@@ -943,7 +948,6 @@ logopediche e psicomotorie;
 
 94
 
-RS 831.10
 Nuovo testo giusta il n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore
 dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
 Nuovo testo giusta il n. I della LF del 5 ott. 1967, in vigore dal 1° gen. 1968
@@ -961,16 +965,9 @@ in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 13
 
 831.20
-b.
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
-i medicamenti prescritti dal medico.
-
-2 Se la cura sanitaria è eseguita in uno stabilimento, l’assicurato ha, inoltre, diritto al
-
-vitto e all’alloggio nella sezione comune. L’assicurato che entra in un’altra sezione,
-benché la cura possa essere effettuata nella sezione comune, ha diritto alla rifusione
 delle spese che l’assicurazione dovrebbe assumere se la cura fosse eseguita nella
 sezione comune.95
 3 La decisione se la cura sanitaria sia da eseguire in uno stabilimento o a domicilio
@@ -995,9 +992,6 @@ per preparare all’integrazione professionale (provvedimenti di reinserimento),
 2 Sono considerati provvedimenti di reinserimento i seguenti provvedimenti mirati
 
 per favorire l’integrazione professionale:
-
-95
-
 a.
 
 provvedimenti di riabilitazione socioprofessionale;
@@ -1005,6 +999,14 @@ provvedimenti di riabilitazione socioprofessionale;
 b.
 
 provvedimenti d’occupazione.
+
+3 I provvedimenti di reinserimento possono essere assegnati più volte, ma non devono superare la durata complessiva di un anno. In casi eccezionali questa durata può
+essere prolungata di un anno al massimo.
+4 L’ufficio AI segue gli assicurati durante i provvedimenti di reinserimento e ne
+
+verifica il successo.
+
+95
 
 Nuovo testo giusta il n. I della LF del 5 ott. 1967, in vigore dal 1° gen. 1968
 (RU 1968 29; FF 1967 I 513).
@@ -1024,15 +1026,10 @@ RS 832.10
 
 14
 
+Assicurazione per l’invalidità. LF
+
 831.20
 
-LAI
-
-3 I provvedimenti di reinserimento possono essere assegnati più volte, ma non devono superare la durata complessiva di un anno. In casi eccezionali questa durata può
-essere prolungata di un anno al massimo.
-4 L’ufficio AI segue gli assicurati durante i provvedimenti di reinserimento e ne
-
-verifica il successo.
 5 I provvedimenti da attuare nell’azienda sono presi e realizzati in stretta collabora-
 
 zione con il datore di lavoro. Se l’assicurato rimane occupato nell’azienda, l’assicurazione può versare un contributo al datore di lavoro. Il Consiglio federale ne
@@ -1069,21 +1066,6 @@ c.102 il perfezionamento nel settore professionale dell’assicurato o in un alt
 conservare la capacità al guadagno. Il perfezionamento offerto dalle organizzazioni di cui all’articolo 74 è escluso.103 In casi fondati, definiti dall’Ufficio
 federale delle assicurazioni sociali (Ufficio federale), è possibile derogare a
 tale principio.104
-
-102
-
-Nuovo testo giusta il n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal
-1° gen. 2004 (RU 2003 3837; FF 2001 2851).
-103 Nuovo testo del per. giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo
-pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-104 Introdotto dal n. I della LF del 5 ott. 1967 (RU 1968 29; FF 1967 I 513).
-
-15
-
-831.20
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
 Art. 17
 
 Riformazione professionale
@@ -1091,6 +1073,23 @@ Riformazione professionale
 1 L’assicurato ha diritto alla formazione in una nuova attività lucrativa se la sua
 
 invalidità esige una riconversione professionale e grazie ad essa la capacità al guadagno può essere presumibilmente conservata o migliorata.105
+102
+
+Nuovo testo giusta il n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal
+1° gen. 2004 (RU 2003 3837; FF 2001 2851).
+103 Nuovo testo del per. giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo
+pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+104 Introdotto dal n. I della LF del 5 ott. 1967, in vigore dal 1° gen. 1968 (RU 1968 29;
+FF 1967 I 513).
+105 Nuovo testo giusta il n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal
+1° gen. 2004 (RU 2003 3837; FF 2001 2851).
+
+15
+
+831.20
+
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
+
 2 La nuova formazione nella professione esercitata anteriormente è parificata alla
 
 formazione in una nuova attività lucrativa.
@@ -1129,7 +1128,6 @@ i beneficiari di una rendita continuano a percepire la rendita.
 obbligazioni (CO)110. Tuttavia, le seguenti disposizioni del diritto del contratto di
 lavoro sono applicabili per analogia:
 
-105
 106
 107
 108
@@ -1158,21 +1156,6 @@ osservanza di direttive e di istruzioni (art. 321d CO);
 e.
 
 responsabilità del lavoratore (art. 321e CO);
-Nuovo testo giusta il n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal
-1° gen. 2004 (RU 2003 3837; FF 2001 2851).
-Nuovo testo giusta il n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
-1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-RS 830.1
-Abrogati dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure),
-con effetto dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-Introdotto dal n. I della LF del 6 ott. 2006 (5a revisione dell’AI) (RU 2007 5129; FF 2005
-3989). Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo
-pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-RS 220
-
-831.20
-
-LAI
 
 f.
 
@@ -1190,6 +1173,19 @@ i.
 
 altri obblighi: cauzione (art. 330 CO), attestato (art. 330a CO), obbligo di
 informare (art. 330b CO);
+Nuovo testo giusta il n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
+1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+RS 830.1
+Abrogati dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure),
+con effetto dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+Introdotto dal n. I della LF del 6 ott. 2006 (5a revisione dell’AI) (RU 2007 5129;
+FF 2005 3989). Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI,
+primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+RS 220
+
+Assicurazione per l’invalidità. LF
+
+831.20
 
 j.
 
@@ -1241,25 +1237,27 @@ più di tre mesi.
 
 Consiglio federale stabilisce l’importo dell’indennità e può subordinarne il
 versamento ad altre condizioni.
-
-Introdotto dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure),
-in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-112 Introdotto dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure),
-in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-111
-
-17
-
-831.20
 Art. 18d113
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 Aiuto in capitale
 
 Un aiuto in capitale può essere accordato agli assicurati invalidi idonei all’integrazione, affinché possano intraprendere o sviluppare un’attività lucrativa come lavoratori indipendenti e allo scopo di finanziare gli adeguamenti necessari nell’azienda in
 seguito all’invalidità. Il Consiglio federale stabilisce le condizioni ulteriori e precisa
 le forme di questo aiuto.
+
+Introdotto dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure),
+in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+112 Introdotto dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure),
+in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+113 Originario art. 18b. Introdotto dal n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in
+vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+111
+
+17
+
+831.20
+
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 IV. …114
 Art. 19115
@@ -1274,16 +1272,20 @@ Diritto
 
 glio federale, dei quali ha bisogno per esercitare un’attività lucrativa o adempiere le
 sue mansioni consuete, per conservare o migliorare la sua capacità al guadagno, per
-studiare, per imparare una professione o perfezionarsi oppure a scopo di assuefazione funzionale.118 L’assicurazione sopperisce alle spese per protesi dentarie, occhiali
-e sostegni plantari solo per quanto costituiscono un complemento essenziale ai
-provvedimenti sanitari d’integrazione.
+studiare, per imparare una professione o seguire una formazione continua oppure a
+scopo di assuefazione funzionale.118 L’assicurazione sopperisce alle spese per protesi dentarie, occhiali e sostegni plantari solo per quanto costituiscono un complemento essenziale ai provvedimenti sanitari d’integrazione.
 2 L’assicurato, che, a causa della sua invalidità, ha bisogno di apparecchi costosi per
 
 spostarsi, stabilire contatti nel proprio ambiente o attendere alla propria persona, ha
 diritto, indipendentemente dalla sua capacità al guadagno, a tali mezzi ausiliari,
 compresi in un elenco allestito dal Consiglio federale.
+3 L’assicurazione fornisce i mezzi ausiliari in proprietà o a prestito in un tipo sem-
 
-113
+plice e adeguato. Se un mezzo ausiliario sostituisce oggetti che l’assicurato dovrebbe
+acquistare anche senza l’invalidità, l’assicurato è tenuto a partecipare alla spesa.119
+4 Il Consiglio federale può prevedere che l’assicurato possa continuare a utilizzare il
+mezzo ausiliario fornito a prestito anche quando non sono più adempiute le condizioni poste all’assegnazione.120
+
 114
 
 115
@@ -1291,11 +1293,11 @@ compresi in un elenco allestito dal Consiglio federale.
 116
 117
 118
+119
+120
 
 18
 
-Originario art. 18b. Introdotto dal n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in
-vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
 Abrogato dal n. II 25 della LF del 6 ott. 2006 (Nuova impostazione della perequazione
 finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal
 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
@@ -1306,21 +1308,19 @@ Abrogato dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), con effett
 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
 Nuovo testo giusta il n. I della LF del 5 ott. 1967, in vigore dal 1° gen. 1968
 (RU 1968 29; FF 1967 I 513).
-Nuovo testo giusta il n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal
-1° gen. 2004 (RU 2003 3837; FF 2001 2851).
+Nuovo testo giusta il n. 37 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in
+vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
+Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di
+misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+Introdotto dal n. II della LF del 30 giu. 1972 (RU 1972 2314; FF 1971 II 729).
+Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di
+misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
 
-831.20
-
-LAI
-
-3 L’assicurazione fornisce i mezzi ausiliari in proprietà o a prestito in un tipo sem-
-
-plice e adeguato. Se un mezzo ausiliario sostituisce oggetti che l’assicurato dovrebbe
-acquistare anche senza l’invalidità, l’assicurato è tenuto a partecipare alla spesa.119
-4 Il Consiglio federale può prevedere che l’assicurato possa continuare a utilizzare il
-mezzo ausiliario fornito a prestito anche quando non sono più adempiute le condizioni poste all’assegnazione.120
+Assicurazione per l’invalidità. LF
 
 Art. 21bis121
+
+831.20
 
 Diritto di sostituzione della prestazione
 
@@ -1358,33 +1358,6 @@ Art. 21quater123 Acquisizione e rimborso dei mezzi ausiliari
 1 Ai fini della consegna di mezzi ausiliari finanziati in tutto o in parte dall’assicura-
 
 zione e per la fornitura di servizi connessi con tali mezzi il Consiglio federale dispone degli strumenti seguenti:
-119
-120
-
-121
-
-122
-123
-
-Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di
-misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-Introdotto dal n. II della LF del 30 giu. 1972 (RU 1972 2314; FF 1971 II 729).
-Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di
-misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-Introdotto dal n. I della LF del 5 ott. 1967, in vigore dal 1° gen. 1968 (RU 1968 29;
-FF 1967 I 513). Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI,
-primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-Introdotto dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure),
-in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-Introdotto dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure),
-in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-
-19
-
-831.20
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
 a.
 
 fissazione di importi forfetari;
@@ -1405,6 +1378,23 @@ procedure di aggiudicazione secondo la legge federale del 16 dicembre
 2 Il Consiglio federale applica procedure di aggiudicazione ai sensi del capoverso 1
 
 lettera d dopo aver esaminato gli strumenti di cui alle lettere a–c.
+
+121
+
+Introdotto dal n. I della LF del 5 ott. 1967, in vigore dal 1° gen. 1968 (RU 1968 29;
+FF 1967 I 513). Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI,
+primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+122 Introdotto dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure),
+in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+123 Introdotto dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure),
+in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+124 RS 172.056.1
+
+19
+
+831.20
+
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 VI. Indennità giornaliere
 Art. 22125
@@ -1433,17 +1423,25 @@ per i figli per i quali sono già versati assegni legali per i figli o per la fo
 
 quello in cui l’assicurato ha compiuto 18 anni. Il diritto si estingue al più tardi alla
 fine del mese in cui l’assicurato ha fatto uso del diritto al godimento anticipato della
+rendita secondo l’articolo 40 capoverso 1 LAVS130 o in cui raggiunge l’età di pensionamento.
+5 Il perfezionamento professionale secondo l’articolo 16 capoverso 2 lettera c non dà
 
-124
+diritto a un’indennità giornaliera.
+5bis Se un assicurato riceve una rendita, questa continua a essergli versata al posto
+
+delle indennità giornaliere durante l’esecuzione dei provvedimenti di reinserimento
+secondo l’articolo 14a e dei provvedimenti di reintegrazione di cui all’articolo 8a.131
+
 125
 126
 127
 128
 129
+130
+131
 
 20
 
-RS 172.056.1
 Nuovo testo giusta il n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal
 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
 RS 830.1
@@ -1453,19 +1451,15 @@ Introdotto dal n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore
 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
 Nuovo testo giusta il n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+RS 831.10
+Introdotto dal n. I della LF del 6 ott. 2006 (5a revisione dell’AI) RU 2007 5129; FF 2005
+3989). Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo
+pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+
+Assicurazione per l’invalidità. LF
 
 831.20
 
-LAI
-
-rendita secondo l’articolo 40 capoverso 1 LAVS130 o in cui raggiunge l’età di pensionamento.
-5 Il perfezionamento professionale secondo l’articolo 16 capoverso 2 lettera c non dà
-
-diritto a un’indennità giornaliera.
-5bis Se un assicurato riceve una rendita, questa continua a essergli versata al posto
-
-delle indennità giornaliere durante l’esecuzione dei provvedimenti di reinserimento
-secondo l’articolo 14a e dei provvedimenti di reintegrazione di cui all’articolo 8a.131
 5ter Se a causa dell’esecuzione di un provvedimento l’assicurato subisce una perdita
 
 di guadagno o la soppressione dell’indennità giornaliera di un’altra assicurazione,
@@ -1496,8 +1490,13 @@ giornaliera secondo l’articolo 24 capoverso 1 per gli assicurati che hanno com
 fossero stati invalidi.137
 2bis L’indennità di base ammonta al massimo al 30 per cento dell’importo massimo
 dell’indennità giornaliera secondo l’articolo 24 capoverso 1 per gli assicurati che
-130
-131
+seguono una prima formazione professionale e per gli assicurati che non hanno
+ancora compiuto i 20 anni e non hanno ancora esercitato un’attività lucrativa. Il
+Consiglio federale fissa l’importo dell’indennità di base.138
+3 Per il calcolo del reddito lavorativo di cui ai capoversi 1 e 1bis è determinante il
+
+reddito medio sul quale sono riscossi i contributi secondo la LAVS139 (reddito
+determinante).140
 
 132
 133
@@ -1505,11 +1504,10 @@ dell’indennità giornaliera secondo l’articolo 24 capoverso 1 per gli assicu
 135
 136
 137
+138
+139
+140
 
-RS 831.10
-Introdotto dal n. I della LF del 6 ott. 2006 (5a revisione dell’AI) RU 2007 5129; FF 2005
-3989). Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo
-pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
 Introdotto dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure),
 in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
 Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di
@@ -1522,21 +1520,18 @@ Introdotto dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto 
 in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
 Nuovo testo giusta il n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+Introdotto dal n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
+1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+RS 831.10
+Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di
+misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
 
 21
 
 831.20
+Art. 23bis 141
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-seguono una prima formazione professionale e per gli assicurati che non hanno
-ancora compiuto i 20 anni e non hanno ancora esercitato un’attività lucrativa. Il
-Consiglio federale fissa l’importo dell’indennità di base.138
-3 Per il calcolo del reddito lavorativo di cui ai capoversi 1 e 1bis è determinante il
-
-reddito medio sul quale sono riscossi i contributi secondo la LAVS139 (reddito
-determinante).140
-Art. 23bis 141
 
 Prestazione per i figli
 
@@ -1566,10 +1561,14 @@ dall’assicurazione contro gli infortuni.
 5 Il Consiglio federale disciplina il computo di un eventuale reddito da attività lucra-
 
 tiva e per certi casi può prevedere riduzioni. Per il calcolo delle indennità giornaliere, l’Ufficio federale allestisce tavole vincolanti con importi arrotondati per eccesso.
+Art. 24bis 147
 
-138
-139
-140
+Deduzione in caso di assunzione delle spese di vitto e alloggio da
+parte dell’assicurazione per l’invalidità
+
+Se l’assicurazione per l’invalidità si assume completamente le spese di vitto e alloggio, l’indennità giornaliera subisce una deduzione. Il Consiglio federale determina
+l’importo della deduzione. In tal ambito differenzia tra assicurati che hanno e assicurati che non hanno un obbligo di mantenimento.
+
 141
 
 142
@@ -1578,14 +1577,10 @@ tiva e per certi casi può prevedere riduzioni. Per il calcolo delle indennità 
 144
 145
 146
+147
 
 22
 
-Introdotto dal n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
-1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-RS 831.10
-Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di
-misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
 Introdotto dal n. II della LF del 18 dic. 1998 (RU 1999 1571; FF 1998 2695). Nuovo
 testo giusta il n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal 1° gen.
 2008 (RU 2007 5129; FF 2005 3989).
@@ -1599,18 +1594,14 @@ Nuovo testo giusta il n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in
 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
 Abrogato dal n. I della LF del 6 ott. 2006 (5a revisione dell’AI), con effetto dal
 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+Introdotto dal n. II cpv. 3 della LF del 3 ott. 1975 (RU 1976 57; FF 1975 I 1185).
+Nuovo testo giusta il n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore
+dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+
+Assicurazione per l’invalidità. LF
 
 831.20
 
-LAI
-
-Art. 24bis 147
-
-Deduzione in caso di assunzione delle spese di vitto e alloggio
-da parte dell’assicurazione per l’invalidità
-
-Se l’assicurazione per l’invalidità si assume completamente le spese di vitto e alloggio, l’indennità giornaliera subisce una deduzione. Il Consiglio federale determina
-l’importo della deduzione. In tal ambito differenzia tra assicurati che hanno e assicurati che non hanno un obbligo di mantenimento.
 Art. 24ter–quinquies 148
 Art. 25149
 
@@ -1643,7 +1634,13 @@ per brevi periodi.
 Art. 25bis 152
 Art. 25ter 153
 
-147
+VII. Diritto d’opzione dell’assicurato, collaborazione, tariffe e tribunali
+arbitrali154
+Art. 26155
+
+Scelta tra medici, dentisti e farmacisti
+
+1 L’assicurato ha libera scelta tra i medici, dentisti e farmacisti con diploma federale.
 
 148
 
@@ -1654,16 +1651,16 @@ Art. 25ter 153
 
 153
 
-Introdotto dal n. II cpv. 3 della LF del 3 ott. 1975 (RU 1976 57; FF 1975 I 1185).
-Nuovo testo giusta il n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore
-dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+154
+155
+
 Introdotti dal n. II della LF del 18 dic. 1998 (RU 1999 1571; FF 1998 2695).
 Abrogati dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), con effetto dal
 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
 Nuovo testo giusta il n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal
 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
 Nuovo testo giusta il n. 2 dell’all. alla LF del 17 giu. 2011 (Miglioramento
-dell'esecuzione), in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
+dell’esecuzione), in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
 RS 836.1
 Introdotto dal n. 4 dell’all. alla LF del 20 mar. 1981 sull’assicurazione contro gli
 infortuni (RU 1982 1676; FF 1976 III 155). Abrogato dal n. 1 della LF del 21 mar. 2003
@@ -1671,6 +1668,10 @@ infortuni (RU 1982 1676; FF 1976 III 155). Abrogato dal n. 1 della LF del 21 mar
 Introdotto dal n. I della LF del 9 ott. 1986 (RU 1987 447; FF 1986 I 17). Abrogato
 dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), con effetto dal 1° gen. 2004
 (RU 2003 3837; FF 2001 2851).
+Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di
+misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+Nuovo testo giusta il n. I della LF del 5 ott. 1967, in vigore dal 1° gen. 1968 (RU 1968 29;
+FF 1967 I 513).
 
 23
 
@@ -1678,13 +1679,6 @@ dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), con effetto dal 1°
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
-VII. Diritto d’opzione dell’assicurato, collaborazione, tariffe e tribunali
-arbitrali154
-Art. 26155
-
-Scelta tra medici, dentisti e farmacisti
-
-1 L’assicurato ha libera scelta tra i medici, dentisti e farmacisti con diploma federale.
 2 Le persone, autorizzate da un Cantone in virtù di un attestato di capacità scientifica
 a esercitare la medicina o l’odontoiatria, sono parificate alle persone designate nel
 capoverso 1.
@@ -1699,8 +1693,8 @@ tribunale arbitrale cantonale secondo l’articolo 27bis per una durata da esso 
 
 Art. 26bis 157
 
-Scelta tra personale sanitario ausiliario, stabilimenti e fornitori
-di mezzi ausiliari
+Scelta tra personale sanitario ausiliario, stabilimenti e fornitori di
+mezzi ausiliari
 
 1 L’assicurato ha libera scelta tra il personale sanitario ausiliario, gli stabilimenti e i
 
@@ -1714,22 +1708,23 @@ Art. 27
 Collaborazione e tariffe159
 
 1 Il Consiglio federale ha la facoltà di stipulare convenzioni con il corpo medico, le
+
 associazioni professionali del settore sanitario, nonché gli stabilimenti e i laboratori
 che eseguono provvedimenti d’integrazione, al fine di disciplinare la loro collaborazione con gli organi dell’assicurazione e stabilire le tariffe.160
-154
-155
+2 …161
+3 Per i casi non retti da alcuna convenzione, il Consiglio federale può stabilire gli
+
+importi massimi delle spese d’integrazione rimborsati agli assicurati.
+
 156
 157
 158
 159
 160
+161
 
 24
 
-Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di
-misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-Nuovo testo giusta il n. I della LF del 5 ott. 1967, in vigore dal 1° gen. 1968 (RU 1968 29;
-FF 1967 I 513).
 Nuovo testo giusta il n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal
 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
 Introdotto dal n. I della LF del 5 ott. 1967, in vigore dal 1° gen. 1968 (RU 1968 29;
@@ -1740,16 +1735,14 @@ Nuovo testo giusta il n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), c
 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
 Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di
 misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+Abrogato dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), con effetto dal
+1° gen. 2004 (RU 2003 3837; FF 2001 2851).
+
+Assicurazione per l’invalidità. LF
+
+Art. 27bis 162
 
 831.20
-
-LAI
-
-2 …161
-3 Per i casi non retti da alcuna convenzione, il Consiglio federale può stabilire gli
-
-importi massimi delle spese d’integrazione rimborsati agli assicurati.
-Art. 27bis 162
 
 Tribunale arbitrale cantonale
 
@@ -1783,32 +1776,16 @@ Principio
 
 1 L’assicurato ha diritto a una rendita se:
 
-a.
-
-161
 162
 163
 164
 165
+166
+
+a.
 
 la sua capacità al guadagno o la sua capacità di svolgere le mansioni consuete non può essere ristabilita, mantenuta o migliorata mediante provvedimenti
 d’integrazione ragionevolmente esigibili;
-
-Abrogato dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), con effetto dal
-1° gen. 2004 (RU 2003 3837; FF 2001 2851).
-Introdotto dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal
-1° gen. 2004 (RU 2003 3837; FF 2001 2851).
-Originaria lett. C.
-Nuovo testo giusta il n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
-1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-Nuovo testo giusta il n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
-1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-
-25
-
-831.20
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 b.
 
@@ -1818,6 +1795,21 @@ media durante un anno senza notevole interruzione; e
 c.
 
 al termine di questo anno è invalido (art. 8 LPGA) almeno al 40 per cento.
+
+Introdotto dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal
+1° gen. 2004 (RU 2003 3837; FF 2001 2851).
+Originaria lett. C.
+Nuovo testo giusta il n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
+1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+Nuovo testo giusta il n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
+1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+RS 830.1
+
+25
+
+831.20
+
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 2 La rendita è graduata come segue, secondo il grado di invalidità:
 Grado d’invalidità
@@ -1864,11 +1856,14 @@ LPGA170, ma al più presto a partire dal mese seguente il compimento dei 18 anni
 
 sensi dell’articolo 22.
 3 La rendita è versata dall’inizio del mese in cui nasce il diritto.
+4 Le rendite corrispondenti a un grado d’invalidità inferiore al 50 per cento sono ver-
 
-166
+sate solo agli assicurati che sono domiciliati e dimorano abitualmente (art. 13
+LPGA) in Svizzera. Questo presupposto deve essere adempiuto anche dai congiunti
+per i quali è chiesta una prestazione.
+
 167
 
-RS 830.1
 Introdotto dal n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
 168 RS 830.1
@@ -1878,16 +1873,11 @@ Introdotto dal n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore
 
 26
 
-831.20
+Assicurazione per l’invalidità. LF
 
-LAI
-
-4 Le rendite corrispondenti a un grado d’invalidità inferiore al 50 per cento sono ver-
-
-sate solo agli assicurati che sono domiciliati e dimorano abitualmente (art. 13
-LPGA) in Svizzera. Questo presupposto deve essere adempiuto anche dai congiunti
-per i quali è chiesta una prestazione.
 Art. 30171
+
+831.20
 
 Estinzione del diritto
 
@@ -1901,7 +1891,7 @@ Riduzione o soppressione della rendita
 
 o se il suo reddito lavorativo attuale aumenta, la sua rendita è riveduta conformemente all’articolo 17 capoverso 1 LPGA173 soltanto se il miglioramento del reddito
 supera 1500 franchi all’anno.
-2 ...174
+2 …174
 
 Art. 32175
 
@@ -1930,6 +1920,11 @@ cui al capoverso 1 sono soddisfatte.
 3 Il diritto si estingue al più tardi alla fine del mese in cui l’ufficio AI decide in
 
 merito al grado d’invalidità (art. 34).
+Art. 33176
+
+Importo della prestazione transitoria
+
+1 La prestazione transitoria di cui all’articolo 32 corrisponde:
 
 171
 
@@ -1938,29 +1933,7 @@ merito al grado d’invalidità (art. 34).
 174
 175
 
-Nuovo testo giusta il n. 8 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
-delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178
-766, 1994 V 897, 1999 3896).
-Nuovo testo giusta il n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal 1°
-gen. 2008 (RU 2007 5129; FF 2005 3989).
-RS 830.1
-Abrogato dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure),
-con effetto dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di
-misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603). Vedi anche la disp.
-fin. di detta mod. alla fine del presente testo.
-
-27
-
-831.20
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-Art. 33176
-
-Importo della prestazione transitoria
-
-1 La prestazione transitoria di cui all’articolo 32 corrisponde:
+176
 
 a.
 
@@ -1970,6 +1943,26 @@ se non fosse stata ridotta;
 b.
 
 alla rendita che l’assicurato riceverebbe se non fosse stata soppressa.
+
+Nuovo testo giusta il n. 8 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
+delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178
+766, 1994 V 897, 1999 3896).
+Nuovo testo giusta il n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
+1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+RS 830.1
+Abrogato dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure),
+con effetto dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di
+misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603). Vedi anche la disp.
+fin. di detta mod. alla fine del presente testo.
+Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di
+misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+
+27
+
+831.20
+
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 2 Se l’assicurato ha diritto a una rendita completiva per i figli, questa è inclusa nel
 
@@ -2010,18 +2003,18 @@ rendita completiva salvo qualora si tratti di figli dell’altro coniuge.180
 
 salve le disposizioni per un impiego appropriato della rendita (art. 20 LPGA181) e le
 disposizioni contrarie del giudice civile. In deroga all’articolo 20 LPGA, il Consiglio
+federale può disciplinare il pagamento in casi speciali, segnatamente per i figli di
+coppie separate o divorziate.182
 
-176
 177
 178
 179
 180
 181
+182
 
 28
 
-Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di
-misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
 Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di
 misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
 Nuovo testo giusta il n. II della LF del 30 giu. 1972, in vigore dal 1° gen. 1973
@@ -2031,13 +2024,13 @@ Abrogato dal n. 3 dell’all. della LF del 7 ott. 1994 (10a revisione dell’AVS
 Nuovo testo giusta il n. 3 dell’all. della LF del 7 ott. 1994 (10a revisione dell’AVS),
 in vigore dal 1° gen. 1997 (RU 1996 2466; FF 1990 II 1).
 RS 830.1
+Nuovo testo giusta il n. 8 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
+delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178
+766, 1994 V 897, 1999 3896).
+
+Assicurazione per l’invalidità. LF
 
 831.20
-
-LAI
-
-federale può disciplinare il pagamento in casi speciali, segnatamente per i figli di
-coppie separate o divorziate.182
 
 II. Le rendite ordinarie
 Art. 36
@@ -2048,7 +2041,6 @@ Beneficiari e calcolo
 
 hanno pagato i contributi per almeno tre anni.183
 2 Le disposizioni della LAVS184 si applicano per analogia al calcolo delle rendite
-
 ordinarie. Il Consiglio federale può emanare prescrizioni completive.185
 3 …186
 4 Le quote pagate all’AVS prima dell’entrata in vigore della presente legge sono
@@ -2062,15 +2054,21 @@ Importo delle rendite d’invalidità
 
 dell’AVS.187
 1bis Se entrambi i coniugi hanno diritto a una rendita, per la riduzione delle due
+
 rendite l’articolo 35 della LAVS188 si applica per analogia.189
 2 Se un assicurato con una durata intera di contribuzione non ha ancora compiuto i
 
 25 anni al momento dell’insorgenza dell’invalidità, la sua rendita d’invalidità e le
 eventuali rendite completive ammontano ad almeno il 1331/3 per cento dell’importo
 minimo della corrispondente rendita completa.190
+Art. 38191
 
-182
+Importo delle rendite per i figli192
 
+1 La rendita per i figli ammonta al 40 per cento della rendita d’invalidità che corri-
+
+sponde al reddito medio annuo determinante.193 Se entrambi i genitori hanno diritto
+a una rendita per figli, le due rendite per figli vanno ridotte qualora la loro somma
 183
 184
 185
@@ -2080,9 +2078,10 @@ minimo della corrispondente rendita completa.190
 189
 190
 
-Nuovo testo giusta il n. 8 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
-delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178
-766, 1994 V 897, 1999 3896).
+191
+192
+193
+
 Nuovo testo giusta il n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
 RS 831.10
@@ -2098,20 +2097,19 @@ Introdotto dal n. 3 dell’all. della LF del 7 ott. 1994 (10a revisione dell’A
 Introdotto dal n. II della LF del 30 giu. 1972 (RU 1972 2314; FF 1971 II 729).
 Nuovo testo giusta il n. II 1 della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore
 dal 1° gen. 1980 (RU 1978 391, 1979 1365 art. 1; FF 1976 III 1).
+Nuovo testo giusta il n. II 1 della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore
+dal 1° gen. 1980 (RU 1978 391, 1979 1365 art. 1; FF 1976 III 1).
+Nuovo testo giusta il n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal
+1° gen. 2004 (RU 2003 3837; FF 2001 2851).
+Nuovo testo giusta il n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal
+1° gen. 2004 (RU 2003 3837; FF 2001 2851).
 
 29
 
 831.20
-Art. 38191
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
-Importo delle rendite per i figli192
-
-1 La rendita per i figli ammonta al 40 per cento della rendita d’invalidità che corri-
-
-sponde al reddito medio annuo determinante.193 Se entrambi i genitori hanno diritto
-a una rendita per figli, le due rendite per figli vanno ridotte qualora la loro somma
 superi il 60 per cento della rendita massima d’invalidità. L’articolo 35 della
 LAVS194 si applica per analogia al calcolo della riduzione.195
 2 Sono applicabili le regole valide per il calcolo delle corrispondenti rendite d’inva-
@@ -2140,9 +2138,11 @@ Beneficiari
 diritto dei cittadini svizzeri alle rendite straordinarie è disciplinato dalla
 LAVS201.202
 
-191
-192
-193
+2 …203
+3 Anche gli stranieri e gli apolidi invalidi, che da bambini hanno adempiuto le condi-
+
+zioni stabilite nell’articolo 9 capoverso 3, hanno diritto a una rendita straordinaria.204
+
 194
 195
 196
@@ -2152,15 +2152,11 @@ LAVS201.202
 200
 201
 202
+203
+204
 
 30
 
-Nuovo testo giusta il n. II 1 della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore
-dal 1° gen. 1980 (RU 1978 391, 1979 1365 art. 1; FF 1976 III 1).
-Nuovo testo giusta il n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal
-1° gen. 2004 (RU 2003 3837; FF 2001 2851).
-Nuovo testo giusta il n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal
-1° gen. 2004 (RU 2003 3837; FF 2001 2851).
 RS 831.10
 Nuovo testo giusta il n. 3 dell’all. della LF del 7 ott. 1994 (10a revisione dell’AVS),
 in vigore dal 1° gen. 1997 (RU 1996 2466; FF 1990 II 1).
@@ -2176,16 +2172,16 @@ Nuovo testo giusta il n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in
 RS 831.10
 Nuovo testo giusta il n. 3 dell’all. della LF del 7 ott. 1994 (10a revisione dell’AVS),
 in vigore dal 1° gen. 1997 (RU 1996 2466; FF 1990 II 1).
+Abrogato dal n. 3 dell’all. della LF del 7 ott. 1994 (10a revisione dell’AVS)
+(RU 1996 2466; FF 1990 II 1).
+Introdotto dal n. I della LF del 5 ott. 1967, in vigore dal 1° gen. 1968 (RU 1968 29;
+FF 1967 I 513).
+
+Assicurazione per l’invalidità. LF
+
+Art. 40205
 
 831.20
-
-LAI
-
-2 …203
-3 Anche gli stranieri e gli apolidi invalidi, che da bambini hanno adempiuto le condi-
-
-zioni stabilite nell’articolo 9 capoverso 3, hanno diritto a una rendita straordinaria.204
-Art. 40205
 
 Importo delle rendite
 
@@ -2205,39 +2201,6 @@ complete.209
 IV. …
 Art. 41210
 
-203
-204
-205
-206
-207
-208
-
-209
-210
-
-Abrogato dal n. 3 dell’all. della LF del 7 ott. 1994 (10a revisione dell’AVS)
-(RU 1996 2466; FF 1990 II 1).
-Introdotto dal n. I della LF del 5 ott. 1967, in vigore dal 1° gen. 1968 (RU 1968 29;
-FF 1967 I 513).
-Nuovo testo giusta il n. II della LF del 30 giu. 1972, in vigore dal 1° gen. 1973
-(RU 1972 2314; FF 1971 II 729).
-Nuovo testo giusta il n. II 1 della LF del 24 giu. 1977 (9a revisione dell’AVS),
-in vigore dal 1° gen. 1979 (RU 1978 391; FF 1976 III 1).
-RS 830.1
-Nuovo testo giusta il n. 8 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
-delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178
-766, 1994 V 897, 1999 3896).
-Nuovo testo giusta il n. 3 dell’all. della LF del 7 ott. 1994 (10a revisione dell’AVS),
-in vigore dal 1° gen. 1997 (RU 1996 2466; FF 1990 II 1).
-Abrogato dal n. 8 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
-assicurazioni sociali (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-
-31
-
-831.20
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
 E.211 L’assegno per grandi invalidi212
 Art. 42213
 
@@ -2253,6 +2216,43 @@ l’articolo 42bis.
 e necessita in modo permanente di essere accompagnato nell’organizzazione della
 realtà quotidiana. Chi soffre unicamente di un danno alla salute psichica ha diritto
 almeno a un quarto di rendita. Chi ha bisogno unicamente di essere accompagnato in
+205
+206
+207
+208
+
+209
+210
+211
+212
+213
+214
+
+Nuovo testo giusta il n. II della LF del 30 giu. 1972, in vigore dal 1° gen. 1973
+(RU 1972 2314; FF 1971 II 729).
+Nuovo testo giusta il n. II 1 della LF del 24 giu. 1977 (9a revisione dell’AVS),
+in vigore dal 1° gen. 1979 (RU 1978 391; FF 1976 III 1).
+RS 830.1
+Nuovo testo giusta il n. 8 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
+delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178
+766, 1994 V 897, 1999 3896).
+Nuovo testo giusta il n. 3 dell’all. della LF del 7 ott. 1994 (10a revisione dell’AVS),
+in vigore dal 1° gen. 1997 (RU 1996 2466; FF 1990 II 1).
+Abrogato dal n. 8 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
+assicurazioni sociali (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+Originaria lett. D.
+Nuovo testo giusta il n. I della LF del 5 ott. 1967, in vigore dal 1° gen. 1968
+(RU 1968 29 ; FF 1967 I 513).
+Nuovo testo giusta il n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore
+dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
+RS 830.1
+
+31
+
+831.20
+
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
+
 modo permanente nell’organizzazione della realtà quotidiana è considerato grande
 invalido di grado lieve. Rimane salvo l’articolo 42bis capoverso 5.
 4 L’assegno per grandi invalidi è accordato al più presto dalla nascita e al più tardi
@@ -2272,32 +2272,6 @@ grazie a servizi regolari e considerevoli di terzi.
 
 buto all’assegno per grandi invalidi dell’assicurazione contro gli infortuni nel caso in
 cui la grande invalidità sia imputabile solo parzialmente a un infortunio.217
-
-211
-212
-213
-214
-215
-216
-217
-
-32
-
-Originaria lett. D.
-Nuovo testo giusta il n. I della LF del 5 ott. 1967, in vigore dal 1° gen. 1968
-(RU 1968 29 ; FF 1967 I 513).
-Nuovo testo giusta il n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore
-dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
-RS 830.1
-RS 831.10
-Ora: dall’art. 28 cpv. 1 lett. b.
-Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di
-misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-
-831.20
-
-LAI
-
 Art. 42bis 218
 
 Condizioni particolari per i minorenni
@@ -2318,7 +2292,28 @@ giorni in cui non soggiornano in uno stabilimento ospedaliero a spese dell’ass
 5 I minorenni non hanno diritto a un assegno per grandi invalidi se necessitano
 
 soltanto di essere accompagnati nell’organizzazione della realtà quotidiana.
+
+215
+216
+217
+
+RS 831.10
+Ora: dall’art. 28 cpv. 1 lett. b.
+Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di
+misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+218 Introdotto dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal
+1° gen. 2004 (RU 2003 3837; FF 2001 2851).
+219 RS 830.1
+220 Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di
+misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+
+32
+
+Assicurazione per l’invalidità. LF
+
 Art. 42ter 221
+
+831.20
 
 Importo
 
@@ -2338,30 +2333,6 @@ accordato in caso di soggiorno in un istituto. Il supplemento ammonta, se il bis
 di assistenza dovuto all’invalidità è di almeno 8 ore al giorno, al 60 per cento, in
 caso di un bisogno di almeno 6 ore al giorno, al 40 per cento e, in caso di un bisogno
 di almeno 4 ore al giorno, al 20 per cento dell’importo massimo della rendita di
-218
-219
-220
-221
-222
-223
-
-Introdotto dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal
-1° gen. 2004 (RU 2003 3837; FF 2001 2851).
-RS 830.1
-Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di
-misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-Introdotto dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal
-1° gen. 2004 (RU 2003 3837; FF 2001 2851).
-RS 830.1
-Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di
-misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-
-33
-
-831.20
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
 vecchiaia secondo l’articolo 34 capoversi 3 e 5 LAVS. Il supplemento è calcolato
 sotto forma di importo giornaliero. Il Consiglio federale disciplina i dettagli.
 
@@ -2393,6 +2364,24 @@ limitata di esercitare i diritti civili non hanno diritto al contributo per l’
 le condizioni alle quali i minorenni hanno diritto al contributo per
 
 l’assistenza.
+
+221
+
+Introdotto dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal
+1° gen. 2004 (RU 2003 3837; FF 2001 2851).
+222 RS 830.1
+223 Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di
+misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+224 Introdotta dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure),
+in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603). Vedi anche la disp. fin. di
+detta mod. alla fine del presente testo.
+
+33
+
+831.20
+
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
+
 Art. 42quinquies
 
 Prestazioni d’aiuto coperte
@@ -2429,18 +2418,6 @@ c.
 
 il contributo alle cure versato dall’assicurazione obbligatoria delle cure medico-sanitarie nell’ambito delle cure di base secondo l’articolo 25a LAMal225.
 
-Introdotta dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure),
-in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603). Vedi anche la disp. fin. di
-detta mod. alla fine del presente testo.
-225 RS 832.10
-224
-
-34
-
-831.20
-
-LAI
-
 2 Nel calcolo del contributo per l’assistenza il tempo trascorso in uno stabilimento
 
 ospedaliero o semiospedaliero è dedotto dal tempo necessario per fornire le prestazioni d’aiuto.
@@ -2471,6 +2448,22 @@ Inizio ed estinzione del diritto
 1 In deroga all’articolo 24 LPGA228 il diritto al contributo per l’assistenza nasce al
 
 più presto nel momento in cui l’assicurato rivendica tale diritto.
+225
+226
+227
+228
+
+34
+
+RS 832.10
+RS 830.1
+RS 220
+RS 830.1
+
+Assicurazione per l’invalidità. LF
+
+831.20
+
 2 L’assicurato ha diritto al contributo per l’assistenza per le prestazioni d’aiuto di cui
 
 dà comunicazione entro 12 mesi dalla fornitura.
@@ -2498,27 +2491,10 @@ adempie i propri obblighi legali nei confronti dell’assistente o dell’assicu
 Prima di ridurre o rifiutare il contributo, l’assicurazione deve inviare all’assicurato
 una diffida scritta e avvertirlo delle conseguenze giuridiche.
 
-226
-227
-228
-229
-
-RS 830.1
-RS 220
-RS 830.1
-RS 831.10
-
-35
-
-831.20
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
 F.230 Il concorso di prestazioni
 Art. 43231
 
-Prestazioni dell’assicurazione per la vecchiaia, i superstiti e
-l’invalidità232
+Prestazioni dell’assicurazione per la vecchiaia, i superstiti e l’invalidità232
 
 1 Le persone vedove e gli orfani che adempiono contemporaneamente le condizioni
 
@@ -2532,6 +2508,28 @@ completamente, le spese di vitto e alloggio durante l’esecuzione dei provvedim
 d’integrazione, l’assicurato non ha nessun diritto a una rendita dell’assicurazione per
 l’invalidità. Il Consiglio federale può prevedere deroghe e emanare disposizioni per
 la sostituzione dell’indennità giornaliera con una rendita.234
+
+229
+230
+231
+
+RS 831.10
+Originaria lett. E.
+Nuovo testo giusta il n. I della LF del 5 ott. 1967, in vigore dal 1° gen. 1968
+(RU 1968 29; FF 1967 I 513).
+232 Nuovo testo giusta il n. II 1 della LF del 24 giu. 1977 (9a revisione dell’AVS),
+in vigore dal 1° gen. 1979 (RU 1978 391; FF 1976 III 1).
+233 Nuovo testo giusta il n. 3 dell’all. della LF del 7 ott. 1994 (10a revisione dell’AVS),
+in vigore dal 1° gen. 1997 (RU 1996 2466; FF 1990 II 1).
+234 Introdotto dal n. II 1 della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore dal
+1° gen. 1979 (RU 1978 391; FF 1976 III 1).
+
+35
+
+831.20
+
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
+
 3 Il Consiglio federale emana disposizioni al fine di evitare che un cumulo di presta-
 
 zioni dell’assicurazione per l’invalidità con altre prestazioni di questa assicurazione
@@ -2544,35 +2542,6 @@ militare
 Il Consiglio federale stabilisce se e in quale misura gli assicurati aventi diritto a una
 rendita dell’assicurazione contro gli infortuni, all’indennità giornaliera oppure a una
 rendita dell’assicurazione militare hanno diritto a un’indennità giornaliera dell’assicurazione per l’invalidità.
-
-230
-231
-232
-233
-234
-235
-236
-
-36
-
-Originaria lett. E.
-Nuovo testo giusta il n. I della LF del 5 ott. 1967, in vigore dal 1° gen. 1968
-(RU 1968 29; FF 1967 I 513).
-Nuovo testo giusta il n. II 1 della LF del 24 giu. 1977 (9a revisione dell’AVS),
-in vigore dal 1° gen. 1979 (RU 1978 391; FF 1976 III 1).
-Nuovo testo giusta il n. 3 dell’all. della LF del 7 ott. 1994 (10a revisione dell’AVS),
-in vigore dal 1° gen. 1997 (RU 1996 2466; FF 1990 II 1).
-Introdotto dal n. II 1 della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore dal
-1° gen. 1979 (RU 1978 391; FF 1976 III 1).
-Introdotto dal n. II 1 della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore dal
-1° gen. 1979 (RU 1978 391; FF 1976 III 1).
-Nuovo testo giusta il n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal
-1° gen. 2004 (RU 2003 3837; FF 2001 2851).
-
-831.20
-
-LAI
-
 Art. 45237
 Art. 45bis 238
 
@@ -2589,9 +2558,46 @@ essere concesse durante l’esecuzione di provvedimenti di accertamento e d’in
 
 a.
 
+235
+236
+237
+238
+
+239
+240
+241
+
+242
+243
+
+36
+
 fino alla decisione dell’ufficio AI secondo l’articolo 17 LPGA, se l’assicurato partecipa a provvedimenti di reintegrazione secondo l’articolo 8a;
 
+Introdotto dal n. II 1 della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore dal
+1° gen. 1979 (RU 1978 391; FF 1976 III 1).
+Nuovo testo giusta il n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal
+1° gen. 2004 (RU 2003 3837; FF 2001 2851).
+Abrogato dal n. 4 dell’all. alla LF del 20 mar. 1981 sull’assicurazione contro gli infortuni
+(RU 1982 1676, 1982 1724; FF 1976 III 155).
+Introdotto dal n. I della LF del 5 ott. 1967 (RU 1968 29; FF 1967 I 513). Abrogato dal
+n. 8 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni
+sociali (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+Originaria lett. F.
+Abrogato dal n. 8 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
+assicurazioni sociali (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+Nuovo testo giusta il n. 8 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
+delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178
+766, 1994 V 897, 1999 3896).
+RS 830.1
+Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di
+misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+
+Assicurazione per l’invalidità. LF
+
 b.
+
+831.20
 
 al massimo fino alla fine del terzo mese civile completo che segue l’inizio
 dei provvedimenti, nel caso di altri provvedimenti d’integrazione.244
@@ -2609,43 +2615,6 @@ ridotta di un trentesimo dell’importo della rendita.
 3 Le rendite parziali, il cui importo non supera il 10 per cento della rendita minima
 
 completa, sono versate, in deroga all’articolo 19 capoversi 1 e 3 LPGA, in un’unica
-237
-238
-
-239
-240
-241
-
-242
-243
-244
-245
-
-Abrogato dal n. 4 dell’all. alla LF del 20 mar. 1981 sull’assicurazione contro gli infortuni
-(RU 1982 1676, 1982 1724; FF 1976 III 155).
-Introdotto dal n. I della LF del 5 ott. 1967 (RU 1968 29; FF 1967 I 513). Abrogato dal
-n. 8 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni
-sociali (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-Originaria lett. F.
-Abrogato dal n. 8 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
-assicurazioni sociali (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-Nuovo testo giusta il n. 8 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
-delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178
-766, 1994 V 897, 1999 3896).
-RS 830.1
-Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di
-misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-Introdotto dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure),
-in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-Introdotto dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure),
-in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-
-37
-
-831.20
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
 volta annualmente e posticipatamente nel mese di dicembre. L’avente diritto può
 esigere il versamento mensile.
 Art. 47a246
@@ -2664,6 +2633,13 @@ sanitari o a mezzi ausiliari più di 12 mesi dopo la nascita di tale diritto, la
 mesi precedenti la richiesta.
 2 La prestazione arretrata è corrisposta per un periodo più lungo se l’assicurato:
 
+244
+245
+246
+247
+248
+249
+
 a.
 
 non poteva conoscere i fatti determinanti il suo diritto alle prestazioni; e
@@ -2672,7 +2648,23 @@ b.
 
 fa valere il suo diritto entro 12 mesi dal momento in cui è venuto a conoscenza di tali fatti.
 
+Introdotto dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure),
+in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+Introdotto dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure),
+in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+Introdotto dal n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
+1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+RS 830.1
+Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di
+misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+RS 830.1
+
+37
+
+831.20
 Art. 49250
+
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 Esecuzione dei provvedimenti d’integrazione
 
@@ -2688,36 +2680,6 @@ Esecuzione forzata e compensazione
 
 la compensazione è applicabile per analogia l’articolo 20 capoverso 2
 LAVS253.
-
-246
-247
-248
-249
-250
-251
-252
-
-253
-
-38
-
-Introdotto dal n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
-1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-RS 830.1
-Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di
-misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-RS 830.1
-Nuovo testo giusta il n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal 1°
-gen. 2008 (RU 2007 5129; FF 2005 3989).
-RS 830.1
-Nuovo testo giusta il n. 8 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
-delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178
-766, 1994 V 897, 1999 3896).
-RS 831.10
-
-831.20
-
-LAI
 
 Art. 51
 
@@ -2743,6 +2705,42 @@ sicurazione per la vecchiaia e per i superstiti e sotto la vigilanza della Confe
 
 settori:
 a.258 della consegna di mezzi ausiliari secondo l’articolo 21quater;
+250
+251
+252
+
+253
+254
+
+255
+256
+257
+258
+
+38
+
+Nuovo testo giusta il n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal 1°
+gen. 2008 (RU 2007 5129; FF 2005 3989).
+RS 830.1
+Nuovo testo giusta il n. 8 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
+delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178
+766, 1994 V 897, 1999 3896).
+RS 831.10
+Nuovo testo giusta il n. 8 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
+delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178
+766, 1994 V 897, 1999 3896).
+Abrogato dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), con effetto dal
+1° gen. 2004 (RU 2003 3837; FF 2001 2851).
+Nuovo testo giusta il n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
+1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+RS 830.1
+Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di
+misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+
+Assicurazione per l’invalidità. LF
+
+831.20
+
 abis.259 della collaborazione e delle tariffe secondo l’articolo 27;
 b.
 
@@ -2758,36 +2756,6 @@ d.
 dei progetti pilota secondo l’articolo 68quater;
 
 e.260 del promovimento dell’aiuto agli invalidi secondo gli articoli 74 e 75.
-
-254
-
-255
-256
-257
-258
-259
-260
-
-Nuovo testo giusta il n. 8 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
-delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178
-766, 1994 V 897, 1999 3896).
-Abrogato dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), con effetto dal
-1° gen. 2004 (RU 2003 3837; FF 2001 2851).
-Nuovo testo giusta il n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
-1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-RS 830.1
-Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di
-misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-Introdotto dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure),
-in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di
-misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-
-39
-
-831.20
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 A. Gli uffici AI261
 Art. 54262
@@ -2821,6 +2789,29 @@ principio, l’ufficio AI competente è quello del Cantone di domicilio
 dell’assicurato al momento della richiesta delle prestazioni. Il Consiglio federale
 stabilisce la competenza nei casi speciali.
 
+259
+260
+261
+262
+263
+
+Introdotto dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure),
+in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di
+misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+Nuovo testo giusta il n. I della LF del 22 mar. 1991 (3a revisione dell’AI), in vigore dal
+1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
+Nuovo testo giusta il n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
+1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+Nuovo testo giusta il n. I della LF del 22 mar. 1991 (3a revisione dell’AI), in vigore dal
+1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
+
+39
+
+831.20
+
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
+
 2 Il Consiglio federale può emanare prescrizioni nell’ambito della composizione
 
 delle controversie riguardo alla competenza territoriale e derogare in tale contesto
@@ -2830,34 +2821,6 @@ Art. 56266
 Ufficio AI della Confederazione
 
 Il Consiglio federale istituisce un ufficio AI per gli assicurati residenti all’estero.
-
-261
-262
-263
-264
-265
-
-266
-
-40
-
-Nuovo testo giusta il n. I della LF del 22 mar. 1991 (3a revisione dell’AI), in vigore dal
-1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
-Nuovo testo giusta il n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
-1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-Nuovo testo giusta il n. I della LF del 22 mar. 1991 (3a revisione dell’AI), in vigore dal
-1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
-RS 830.1
-Introdotto dal n. 8 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
-assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766,
-1994 V 897, 1999 3896).
-Nuovo testo giusta il n. I della LF del 22 mar. 1991 (3a revisione dell’AI), in vigore dal
-1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
-
-831.20
-
-LAI
-
 Art. 57267
 
 Compiti
@@ -2900,7 +2863,40 @@ i.269 coordinare i provvedimenti sanitari con l’assicuratore malattia e l’as
 3 Fino all’emanazione di una decisione, gli uffici AI stabiliscono quali accertamenti
 
 sono determinanti e necessari.271
+264
+265
+
+266
+267
+268
+269
+270
+271
+
+40
+
+RS 830.1
+Introdotto dal n. 8 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
+assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766,
+1994 V 897, 1999 3896).
+Nuovo testo giusta il n. I della LF del 22 mar. 1991 (3a revisione dell’AI), in vigore dal
+1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
+Nuovo testo giusta il n. I della LF del 22 mar. 1991 (3a revisione dell’AI), in vigore dal
+1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
+Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di
+misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+Introdotta dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure),
+in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+Nuovo testo giusta il n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
+1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+Introdotto dal n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
+1° gen. 2008 (RU 2007 5129 548; FF 2005 3989).
+
+Assicurazione per l’invalidità. LF
+
 Art. 57a272
+
+831.20
 
 Preavviso
 
@@ -2912,35 +2908,7 @@ all’articolo 42 LPGA273.
 2 Se la decisione prevista concerne l’obbligo di prestazione di un altro assicuratore,
 
 l’ufficio AI sente quest’altro assicuratore prima di emanare la decisione.
-
-267
-268
-269
-270
-271
-272
-273
-
-Nuovo testo giusta il n. I della LF del 22 mar. 1991 (3a revisione dell’AI), in vigore dal
-1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
-Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di
-misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-Introdotta dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure),
-in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-Nuovo testo giusta il n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
-1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-Introdotto dal n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
-1° gen. 2008 (RU 2007 5129 548; FF 2005 3989).
-Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2003;
-FF 2005 2751).
-RS 830.1
-
-41
-
-831.20
 Art. 58274
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 Assegnazione di prestazioni senza decisione
 
@@ -2960,18 +2928,9 @@ federale stabilisce le regioni dopo aver consultato i Cantoni.279
 2bis I servizi medici regionali sono a disposizione degli uffici AI per valutare le condizioni mediche del diritto alle prestazioni. Essi stabiliscono la capacità funzionale
 dell’assicurato, determinante per l’AI secondo l’articolo 6 LPGA280, di esercitare
 un’attività lucrativa o di svolgere le mansioni consuete in una misura ragionevolmente esigibile. Sono indipendenti per quanto concerne le decisioni in ambito medico nei singoli casi.281
-3 Gli uffici AI possono far capo a specialisti dell’aiuto privato agli invalidi, ad esper-
 
-ti, a centri d’osservazione medica e professionale, nonché a servizi di altre istituzioni
-preposte alle assicurazioni sociali.282
-4 Gli uffici AI possono concludere con altri assicuratori e con gli organi dell’aiuto
-
-sociale pubblico convenzioni relative alla possibilità di far capo ai servizi medici
-regionali.283
-5 Per lottare contro la riscossione indebita delle prestazioni gli uffici AI possono far
-
-capo a specialisti.284
-
+272
+273
 274
 
 275
@@ -2981,12 +2940,10 @@ capo a specialisti.284
 279
 280
 281
-282
-283
-284
 
-42
-
+Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2003;
+FF 2005 2751).
+RS 830.1
 Nuovo testo giusta il n. 8 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
 delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178
 766, 1994 V 897, 1999 3896).
@@ -3002,17 +2959,24 @@ Nuovo testo giusta il n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in
 RS 830.1
 Introdotto dal n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-Introdotto dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal
-1° gen. 2004 (RU 2003 3837; FF 2001 2851).
-Introdotto dal n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
-1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-Introdotto dal n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
-1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+
+41
 
 831.20
 
-LAI
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
+3 Gli uffici AI possono far capo a specialisti dell’aiuto privato agli invalidi, ad esper-
+
+ti, a centri d’osservazione medica e professionale, nonché a servizi di altre istituzioni
+preposte alle assicurazioni sociali.282
+4 Gli uffici AI possono concludere con altri assicuratori e con gli organi dell’aiuto
+
+sociale pubblico convenzioni relative alla possibilità di far capo ai servizi medici
+regionali.283
+5 Per lottare contro la riscossione indebita delle prestazioni gli uffici AI possono far
+
+capo a specialisti.284
 Art. 59a285
 
 Responsabilità
@@ -3037,14 +3001,9 @@ Compiti
 
 a.
 
-collaborare all’accertamento dei presupposti assicurativi;
-
-b.291 calcolare l’importo delle rendite, delle indennità giornaliere, degli assegni
-per il periodo d’introduzione e degli assegni per spese di custodia e
-d’assistenza;
-c.292 versare le rendite, le indennità giornaliere, gli assegni per il periodo d’introduzione, gli assegni per spese di custodia e d’assistenza e, per quanto riguarda gli assicurati maggiorenni, gli assegni per grandi invalidi.
-2 Per altro, l’articolo 63 della LAVS293 si applica per analogia.
-
+282
+283
+284
 285
 
 286
@@ -3052,10 +3011,17 @@ c.292 versare le rendite, le indennità giornaliere, gli assegni per il periodo 
 288
 289
 290
-291
-292
-293
 
+42
+
+collaborare all’accertamento dei presupposti assicurativi;
+
+Introdotto dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal
+1° gen. 2004 (RU 2003 3837; FF 2001 2851).
+Introdotto dal n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
+1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+Introdotto dal n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
+1° gen. 2008 (RU 2007 5129; FF 2005 3989).
 Introdotto dal n. 8 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
 assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766,
 1994 V 897, 1999 3896).
@@ -3067,18 +3033,16 @@ Precedeva l’art. 55. Nuovo testo giusta il n. I della LF del 22 mar. 1991 (3a 
 dell’AI), in vigore dal 1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
 Nuovo testo giusta il n. I della LF del 22 mar. 1991 (3a revisione dell’AI), in vigore dal
 1° gen. 1992 (RU 1991 2377; FF 1988 II 1149).
-Nuovo testo giusta il n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
-1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-Nuovo testo giusta il n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
-1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-RS 831.10
 
-43
+Assicurazione per l’invalidità. LF
 
 831.20
 
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
+b.291 calcolare l’importo delle rendite, delle indennità giornaliere, degli assegni
+per il periodo d’introduzione e degli assegni per spese di custodia e
+d’assistenza;
+c.292 versare le rendite, le indennità giornaliere, gli assegni per il periodo d’introduzione, gli assegni per spese di custodia e d’assistenza e, per quanto riguarda gli assicurati maggiorenni, gli assegni per grandi invalidi.
+2 Per altro, l’articolo 63 della LAVS293 si applica per analogia.
 3 Il Consiglio federale può emanare prescrizioni sulla composizione delle controver-
 
 sie in materia di competenza territoriale e derogare all’articolo 35 LPGA294.295
@@ -3103,14 +3067,10 @@ analogia.
 2 Per la vigilanza sugli organi dell’AVS nell’esecuzione della presente legge, le
 
 prescrizioni della LAVS si applicano per analogia.
-Art. 64a302
 
-Vigilanza da parte dell’Ufficio federale
-
-1 L’Ufficio federale esercita la vigilanza materiale sugli uffici AI e sui servizi medici
-
-regionali. Esso adempie in particolare i seguenti compiti:
-
+291
+292
+293
 294
 295
 
@@ -3120,20 +3080,12 @@ regionali. Esso adempie in particolare i seguenti compiti:
 299
 300
 301
-302
 
-44
-
-a.
-
-controllare ogni anno l’adempimento da parte degli uffici AI dei compiti di
-cui all’articolo 57 e l’adempimento da parte dei servizi medici regionali dei
-compiti secondo l’articolo 59 capoverso 2bis;
-
-b.
-
-impartire agli uffici AI istruzioni generali e istruzioni riguardanti singoli casi;
-
+Nuovo testo giusta il n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
+1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+Nuovo testo giusta il n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
+1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+RS 831.10
 RS 830.1
 Introdotto dal n. 8 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
 assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766,
@@ -3148,12 +3100,29 @@ Originaria lett. D.
 Nuovo testo giusta il n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
 RS 831.10
-Introdotto dal n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
-1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+
+43
 
 831.20
 
-LAI
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
+
+Art. 64a302
+
+Vigilanza da parte dell’Ufficio federale
+
+1 L’Ufficio federale esercita la vigilanza materiale sugli uffici AI e sui servizi medici
+
+regionali. Esso adempie in particolare i seguenti compiti:
+a.
+
+controllare ogni anno l’adempimento da parte degli uffici AI dei compiti di
+cui all’articolo 57 e l’adempimento da parte dei servizi medici regionali dei
+compiti secondo l’articolo 59 capoverso 2bis;
+
+b.
+
+impartire agli uffici AI istruzioni generali e istruzioni riguardanti singoli casi;
 
 c.
 
@@ -3182,29 +3151,19 @@ revisione delle casse e il controllo dei datori di lavoro, la copertura delle sp
 amministrative, l’assunzione di costi e le tasse postali, l’Ufficio centrale di compensazione, il numero d’assicurato e l’effetto sospensivo. La responsabilità per danni è
 disciplinata secondo l’articolo 78 LPGA308 e per analogia secondo gli articoli 52, 70
 e 71a LAVS.
-Art. 66a309
 
-Comunicazione di dati
-
-1 Purché nessun interesse privato preponderante vi si opponga, gli organi incaricati
-
-di applicare la presente legge, nonché di controllarne o sorvegliarne l’esecuzione
-possono comunicare i dati, in deroga all’articolo 33 LPGA310:
-a.
-
+302
 303
 304
 305
 306
 307
 308
-309
 
-310
+44
 
-alle autorità fiscali, qualora si riferiscano al versamento di rendite AI e tali
-autorità ne necessitino per l’applicazione delle leggi in materia fiscale;
-
+Introdotto dal n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
+1° gen. 2008 (RU 2007 5129; FF 2005 3989).
 Nuovo testo giusta il n. I della LF del 9 ott. 1986, in vigore dal 1° gen. 1988
 (RU 1987 447; FF 1985 I 17).
 RS 831.10
@@ -3214,30 +3173,41 @@ Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1�
 (RU 2002 3453; FF 2002 715).
 RS 831.10
 RS 830.1
-Introdotto dal n. I della LF del 23 giu. 2000 (RU 2000 2685; FF 2000 205).
-Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3453; FF 2002 715).
-RS 830.1
 
-45
+Assicurazione per l’invalidità. LF
+
+Art. 66a309
 
 831.20
-b.
 
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+Comunicazione di dati
+
+1 Purché nessun interesse privato preponderante vi si opponga, gli organi incaricati
+
+di applicare la presente legge, nonché di controllarne o sorvegliarne l’esecuzione
+possono comunicare i dati, in deroga all’articolo 33 LPGA310:
+a.
+
+alle autorità fiscali, qualora si riferiscano al versamento di rendite AI e tali
+autorità ne necessitino per l’applicazione delle leggi in materia fiscale;
+
+b.
 
 alle autorità preposte all’esecuzione della legge federale del 12 giugno
 1959311 sulla tassa d’esenzione dall’obbligo militare, secondo l’articolo 24
-di detta legge.
+di detta legge;
 
-2 Per il resto è applicabile per analogia l’articolo 50a LAVS312, incluse le deroghe
-
+c.312 al Servizio delle attività informative della Confederazione (SIC) o agli organi di sicurezza dei Cantoni, a destinazione del SIC, qualora i presupposti di
+cui all’articolo 13a della legge federale del 21 marzo 1997313 sulle misure
+per la salvaguardia della sicurezza interna siano adempiuti.
+2 Per il resto è applicabile per analogia l’articolo 50a LAVS314, incluse le deroghe
 alla LPGA.
-Art. 66b313
+
+Art. 66b315
 
 Procedura di richiamo
 
-1 L’Ufficio centrale di compensazione (art. 71 LAVS314) tiene un registro dei bene-
+1 L’Ufficio centrale di compensazione (art. 71 LAVS316) tiene un registro dei bene-
 
 ficiari di prestazioni in natura nonché un elenco dei conti relativi a tali prestazioni. Il
 registro e l’elenco servono a indennizzare i costi di tali prestazioni.
@@ -3250,19 +3220,49 @@ dalla legge sull’assicurazione per la vecchiaia e per i superstiti.
 
 raccogliere e i termini di conservazione, l’accesso ai dati, la collaborazione fra utenti
 nonché la sicurezza dei dati.
-Art. 66c315
+
+309
+
+310
+311
+312
+313
+314
+315
+316
+
+Introdotto dal n. I della LF del 23 giu. 2000 (RU 2000 2685; FF 2000 205).
+Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3453; FF 2002 715).
+RS 830.1
+RS 661
+Introdotta dal n. 9 dell’all. alla LF del 23 dic. 2011, in vigore dal 16 lug. 2012
+(RU 2012 3745; FF 2007 4613, 2010 6923).
+RS 120
+RS 831.10
+Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2685;
+FF 2000 205).
+RS 831.10
+
+45
+
+831.20
+
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
+
+Art. 66c317
 
 Capacità di condurre un veicolo a motore
 
 1 Se ha dubbi quanto alla capacità fisica o psichica dell’assicurato di condurre in
 
 modo sicuro un veicolo a motore, l’ufficio AI può comunicare all’autorità cantonale
-competente l’identità dell’assicurato (art. 22 LCStr316).
+competente l’identità dell’assicurato (art. 22 LCStr318).
 2 L’ufficio AI informa l’assicurato di tale comunicazione.
 3 In singoli casi, l’ufficio AI consegna su richiesta all’autorità cantonale la documen-
 
 tazione pertinente.
-Art. 67317
+Art. 67319
 
 Rimborso delle spese
 
@@ -3270,35 +3270,10 @@ Rimborso delle spese
 
 a.
 
-311
-312
-313
-314
-315
-316
-317
-
-46
-
 le spese d’esercizio causate agli uffici AI, inclusi i servizi medici regionali,
 dall’esecuzione della presente legge, nell’ambito di una gestione razionale;
 le spese possono essere rimborsate in funzione delle prestazioni fornite e dei
 risultati ottenuti;
-
-RS 661
-RS 831.10
-Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2685;
-FF 2000 205).
-RS 831.10
-Introdotto dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure),
-in vigore dal 1° gen. 2012 (RU 2011 5659, 2012 3129; FF 2010 1603).
-RS 741.01
-Nuovo testo giusta il n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
-1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-
-LAI
-
-831.20
 
 b.
 
@@ -3308,7 +3283,7 @@ dal Consiglio federale secondo l’articolo 53 e per i compiti di vigilanza.
 2 Il Dipartimento federale dell’interno determina le spese computabili dell’Ufficio
 
 federale.
-Art. 68318
+Art. 68320
 
 Analisi scientifiche e informazione, rimborso delle spese
 
@@ -3334,7 +3309,23 @@ proporre adeguamenti legislativi.
 2 L’assicurazione rimborsa alla Confederazione le spese derivanti dall’adempimento
 
 dei compiti di cui al capoverso 1.
-Art. 68bis 319
+
+Introdotto dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure),
+in vigore dal 1° gen. 2012 (RU 2011 5659, 2012 3129; FF 2010 1603).
+318 RS 741.01
+319 Nuovo testo giusta il n. I della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
+1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+320 Nuovo testo giusta il n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal
+1° gen. 2004 (RU 2003 3837; FF 2001 2851).
+317
+
+46
+
+Assicurazione per l’invalidità. LF
+
+Art. 68bis 321
+
+831.20
 
 Collaborazione interistituzionale
 
@@ -3350,12 +3341,12 @@ gli assicuratori e gli organi d’esecuzione delle assicurazioni sociali;
 b.
 
 gli istituti d’assicurazione privati che sottostanno alla legge del 17 dicembre
-2004320 sulla sorveglianza degli assicuratori;
+2004322 sulla sorveglianza degli assicuratori;
 
 c.
 
 gli istituti della previdenza professionale che sottostanno alla legge del
-17 dicembre 1993321 sul libero passaggio;
+17 dicembre 1993323 sul libero passaggio;
 
 d.
 
@@ -3369,25 +3360,9 @@ f.
 
 altre istituzioni pubbliche e private importanti per l’integrazione degli assicurati.
 
-318
-
-Nuovo testo giusta il n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal
-1° gen. 2004 (RU 2003 3837; FF 2001 2851).
-319 Introdotto dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI) (RU 2003 3852;
-FF 2001 2851). Nuovo testo giusta il n. I della LF del 6 ott. 2006 (5a revisione dell’AI),
-in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-320 RS 961.01
-321 RS 831.42
-
-47
-
-831.20
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
 2 Gli uffici AI, gli assicuratori e gli organi d’esecuzione delle assicurazioni sociali
 
-sono svincolati reciprocamente dall’obbligo del segreto (art. 33 LPGA322), a condizione che:
+sono svincolati reciprocamente dall’obbligo del segreto (art. 33 LPGA324), a condizione che:
 a.
 
 una base legale formale svincoli da questo obbligo gli assicuratori e gli organi d’esecuzione delle assicurazioni sociali;
@@ -3405,14 +3380,36 @@ le informazioni e la documentazione servano per:
 3 L’obbligo del segreto per gli uffici AI decade, alle condizioni di cui al capoverso 2
 
 lettere b e c, anche nei confronti delle istituzioni e degli organi d’esecuzione cantonali menzionati nel capoverso 1 lettere b–f, purché una base legale formale li svincoli da questo obbligo ed essi accordino la reciprocità agli uffici AI.
-4 In deroga all’articolo 32 LPGA e all’articolo 50a capoverso 1 LAVS323, lo scambio di dati secondo i capoversi 2 e 3 può avvenire anche oralmente secondo i casi.
+4 In deroga all’articolo 32 LPGA e all’articolo 50a capoverso 1 LAVS325, lo scambio di dati secondo i capoversi 2 e 3 può avvenire anche oralmente secondo i casi.
+
+321
+
+322
+323
+324
+325
+
+Introdotto dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI) (RU 2003 3852;
+FF 2001 2851). Nuovo testo giusta il n. I della LF del 6 ott. 2006 (5a revisione dell’AI),
+in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+RS 961.01
+RS 831.42
+RS 830.1
+RS 831.10
+
+47
+
+831.20
+
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
+
 La persona interessata dev’essere successivamente informata dello scambio di dati e
 del loro contenuto.
 5 Se emana una decisione che rientra nel settore di prestazioni di un’istituzione o di
 
 un organo d’esecuzione cantonale di cui al capoverso 1 lettera b–f, l’ufficio AI è
 tenuto a fornirne loro una copia.
-Art. 68ter 324
+Art. 68ter 326
 
 Informazione nazionale sulle prestazioni dell’assicurazione
 
@@ -3423,43 +3420,23 @@ sulle modalità dell’informazione.
 2 L’assicurazione rimborsa alla Confederazione le spese derivanti dall’adempimento
 
 dei compiti di cui al capoverso 1.
-Art. 68quater 325
+Art. 68quater 327
 
 Progetti pilota
 
 1 Ai fini dell’integrazione, l’Ufficio federale può autorizzare progetti pilota di durata
 
-limitata che possono derogare326 alle disposizioni della presente legge. Sente dapprima la Commissione federale dell’AVS/AI.
-
-322
-323
-324
-
-RS 830.1
-RS 831.10
-Introdotto dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal
-1° gen. 2004 (RU 2003 3837; FF 2001 2851).
-325 Introdotto dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI (RU 2003 3852;
-FF 2001 2851). Nuovo testo giusta il n. I della LF del 6 ott. 2006 (5a revisione dell’AI),
-in vigore dal 1° lug. 2007 (RU 2007 5129; FF 2005 3989).
-326 Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
-
-48
-
-831.20
-
-LAI
-
+limitata che possono derogare328 alle disposizioni della presente legge. Sente dapprima la Commissione federale dell’AVS/AI.
 2 L’Ufficio federale può protrarre per quattro anni al massimo l’autorizzazione per
 
 progetti pilota che hanno dato buoni risultati.
 3 Il finanziamento può avvenire mediante fondi dell’assicurazione.
 
-Art. 68quinquies 327 Responsabilità per danni durante il lavoro a titolo di prova
+Art. 68quinquies 329 Responsabilità per danni durante il lavoro a titolo di prova
 1 Se l’assicurato cagiona un danno all’impresa durante il lavoro a titolo di prova
 
 secondo l’articolo 18a e l’impresa può far valere il diritto al risarcimento del danno
-in applicazione, per analogia, dell’articolo 321e CO328, l’assicurazione per l’invalidità risponde del danno.
+in applicazione, per analogia, dell’articolo 321e CO330, l’assicurazione per l’invalidità risponde del danno.
 2 Se l’assicurato cagiona un danno a terzi durante il lavoro a titolo di prova, l’impre-
 
 sa risponde del danno così come risponde del comportamento dei suoi lavoratori.
@@ -3469,6 +3446,29 @@ l’assicurato sia tenuto a risarcire il danno in applicazione, per analogia, de
 
 indennizzi versati secondo i capoversi 1 e 2, se l’assicurato ha cagionato il danno
 intenzionalmente o per grave negligenza.
+326
+327
+
+328
+329
+330
+
+48
+
+Introdotto dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal
+1° gen. 2004 (RU 2003 3837; FF 2001 2851).
+Introdotto dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI (RU 2003 3852;
+FF 2001 2851). Nuovo testo giusta il n. I della LF del 6 ott. 2006 (5a revisione dell’AI),
+in vigore dal 1° lug. 2007 (RU 2007 5129; FF 2005 3989).
+Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
+Introdotto dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure),
+in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+RS 220
+
+Assicurazione per l’invalidità. LF
+
+831.20
+
 4 L’assicurato non può essere convenuto direttamente in giudizio dalla persona lesa.
 5 L’ufficio AI competente si pronuncia mediante decisione:
 
@@ -3481,30 +3481,40 @@ b.
 sul regresso dell’assicurazione contro l’assicurato.
 
 Capo quinto: Il contenzioso e le disposizioni penali
-Art. 69329
+Art. 69331
 
 Rimedi giuridici: disposizioni particolari
 
-1 In deroga agli articoli 52 e 58 LPGA330:
+1 In deroga agli articoli 52 e 58 LPGA332:
 
 a.
 
 le decisioni degli uffici AI cantonali sono impugnabili direttamente dinanzi
 al tribunale delle assicurazioni del luogo dell’ufficio AI;
 
-b.331 le decisioni dell’Ufficio AI per gli assicurati residenti all’estero sono impugnabili direttamente dinanzi al Tribunale amministrativo federale.332
+b.333 le decisioni dell’Ufficio AI per gli assicurati residenti all’estero sono impugnabili direttamente dinanzi al Tribunale amministrativo federale.334
+1bis In deroga all’articolo 61 lettera a LPGA, la procedura di ricorso in caso di controversie relative all’assegnazione o al rifiuto di prestazioni AI dinanzi al tribunale
+cantonale delle assicurazioni è soggetta a spese. L’entità delle spese è determinata
+fra 200 e 1000 franchi in funzione delle spese di procedura e senza riguardo al
+valore litigioso.335
+2 Il capoverso 1bis e l’articolo 85bis capoverso 3 LAVS336 si applicano per analogia ai
 
-327
-328
-329
+procedimenti dinanzi al Tribunale amministrativo federale.337
+3 Le decisioni dei tribunali arbitrali cantonali secondo l’articolo 27bis possono essere
+impugnate con ricorso al Tribunale federale conformemente alla legge federale del
+17 giugno 2005338 sul Tribunale federale.339
 
-330
 331
-332
 
-Introdotto dal n. I della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure),
-in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-RS 220
+332
+333
+334
+335
+336
+337
+338
+339
+
 Nuovo testo giusta il n. 8 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
 delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178
 766, 1994 V 897, 1999 3896).
@@ -3513,45 +3523,6 @@ Nuovo testo giusta il n. IV 2 della LF del 16 dic. 2005, in vigore dal 1° gen. 
 (RU 2006 2003; FF 2005 2751).
 Nuovo testo giusta il n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006
 (RU 2006 2003; FF 2005 2751).
-
-49
-
-831.20
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-1bis In deroga all’articolo 61 lettera a LPGA, la procedura di ricorso in caso di controversie relative all’assegnazione o al rifiuto di prestazioni AI dinanzi al tribunale
-cantonale delle assicurazioni è soggetta a spese. L’entità delle spese è determinata
-fra 200 e 1000 franchi in funzione delle spese di procedura e senza riguardo al
-valore litigioso.333
-2 Il capoverso 1bis e l’articolo 85bis capoverso 3 LAVS334 si applicano per analogia ai
-
-procedimenti dinanzi al Tribunale amministrativo federale.335
-3 Le decisioni dei tribunali arbitrali cantonali secondo l’articolo 27bis possono essere
-impugnate con ricorso al Tribunale federale conformemente alla legge federale del
-17 giugno 2005336 sul Tribunale federale.337
-
-Art. 70
-
-Disposizioni penali
-
-Gli articoli 87 a 91 della LAVS338 sono applicabili alle persone che violano le disposizioni della presente legge in uno dei modi indicati in detti articoli.
-
-Parte seconda: Il promovimento dell’aiuto agli invalidi
-I. La collaborazione dei servizi specializzati dell’aiuto agli invalidi
-Art. 71339
-
-333
-334
-335
-336
-337
-
-338
-339
-
-50
-
 Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2003;
 FF 2005 2751).
 RS 831.10
@@ -3562,25 +3533,34 @@ Introdotto dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI) (RU 2003 
 FF 2001 2851). Nuovo testo giusta il n. II 40 della LF del 20 mar. 2008 concernente
 l’aggiornamento formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437;
 FF 2007 5575).
-RS 831.10
-Abrogato dal n. I della LF del 22 mar. 1991 (3a revisione dell’AI) (RU 1991 2377;
-FF 1988 II 1149).
+
+49
 
 831.20
 
-LAI
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
+
+Art. 70
+
+Disposizioni penali
+
+Gli articoli 87 a 91 della LAVS340 sono applicabili alle persone che violano le disposizioni della presente legge in uno dei modi indicati in detti articoli.
+
+Parte seconda: Il promovimento dell’aiuto agli invalidi
+I. La collaborazione dei servizi specializzati dell’aiuto agli invalidi
+Art. 71341
 
 II. I sussidi alle istituzioni
-Art. 72340
-Art. 73341
+Art. 72342
+Art. 73343
 Art. 74
 
-Organizzazioni private d’aiuto agli invalidi342
+Organizzazioni private d’aiuto agli invalidi344
 
 1 L’assicurazione assegna sussidi alle associazioni centrali, attive a livello di regione
 
 linguistica o a livello nazionale, delle organizzazioni private dell’aiuto specializzato
-agli invalidi o di mutua assistenza, in particolare per le spese causate dall’adempimento dei compiti seguenti:343
+agli invalidi o di mutua assistenza, in particolare per le spese causate dall’adempimento dei compiti seguenti:345
 a.
 
 consulenza e assistenza per gli invalidi;
@@ -3593,36 +3573,24 @@ c.
 
 organizzazione di corsi destinati a sviluppare le attitudini degli invalidi;
 
-d.
-
-…344
-
-2 I sussidi continuano ad essere versati se gli invalidi interessati raggiungono l’età
-
-che dà diritto alla rendita AVS.345
-Art. 75
-
-Disposizioni comuni
-
-1 Il Consiglio federale stabilisce i limiti massimi dei sussidi previsti dall’articolo
-
-74.346 Può subordinare il versamento dei sussidi ad altre condizioni o a oneri.
-L’Ufficio federale disciplina il calcolo dei sussidi e i dettagli concernenti le condizioni del diritto al sussidio.347
+d.346 …
 
 340
 341
-
 342
-
 343
 
 344
 
 345
+
 346
 
-347
+50
 
+RS 831.10
+Abrogato dal n. I della LF del 22 mar. 1991 (3a revisione dell’AI) (RU 1991 2377;
+FF 1988 II 1149).
 Abrogato dal n. I della LF del 9 ott. 1986 (RU 1987 447; FF 1985 I 17).
 Abrogato dal n. II 25 della LF del 6 ott. 2006 (Nuova impostazione della perequazione
 finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal
@@ -3637,6 +3605,52 @@ in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 Abrogata dal n. II 25 della LF del 6 ott. 2006 (Nuova impostazione della perequazione
 finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal
 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+
+Assicurazione per l’invalidità. LF
+
+831.20
+
+2 I sussidi continuano ad essere versati se gli invalidi interessati raggiungono l’età
+
+che dà diritto alla rendita AVS.347
+Art. 75
+
+Disposizioni comuni
+
+1 Il Consiglio federale stabilisce i limiti massimi dei sussidi previsti dall’articolo
+
+74.348 Può subordinare il versamento dei sussidi ad altre condizioni o a oneri.
+L’Ufficio federale disciplina il calcolo dei sussidi e i dettagli concernenti le condizioni del diritto al sussidio.349
+2 Il Il diritto ai sussidi dell’assicurazione decade per quanto le spese che li giustifica-
+
+no, conformemente all’articolo 74, siano già sussidiate in virtù di altre leggi federali.350
+Art. 75bis 351
+
+III. …
+Art. 76352
+
+Parte terza: Il finanziamento
+Sezione 1: Cespiti353
+Art. 77
+
+Principio354
+
+1 I mezzi finanziari occorrenti per le prestazioni a norma della presente legge sono
+
+forniti:
+
+347
+348
+
+349
+350
+
+351
+
+352
+353
+354
+
 Introdotto dal n. I della LF del 9 ott. 1986, in vigore dal 1° lug. 1987 (RU 1987 447;
 FF 1985 I 17). Vedi anche il cpv. 2 delle disp. fin. mod. 21 gen. 1987 OAI (RS 831.201).
 Nuovo testo giusta il n. II 25 della LF del 6 ott. 2006 (Nuova impostazione della
@@ -3644,51 +3658,6 @@ perequazione finanziaria e della ripartizione dei compiti tra Confederazione e C
 in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 Nuovo testo giusta il n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal
 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
-
-51
-
-831.20
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-2 Il Il diritto ai sussidi dell’assicurazione decade per quanto le spese che li giustifica-
-
-no, conformemente all’articolo 74, siano già sussidiate in virtù di altre leggi federali.348
-Art. 75bis 349
-
-III. …
-Art. 76350
-
-Parte terza: Il finanziamento
-Sezione 1: Cespiti351
-Art. 77
-
-Principio352
-
-1 I mezzi finanziari occorrenti per le prestazioni a norma della presente legge sono
-
-forniti:
-a.
-
-dai contributi degli assicurati e dei datori di lavoro conformemente agli articoli 2 e 3;
-
-b.353 dai contributi della Confederazione;
-bbis.354 dalle entrate che risultano per l’assicurazione dall’aumento, a suo favore,
-dell’aliquota dell’imposta sul valore aggiunto;
-
-348
-
-349
-
-350
-351
-352
-353
-
-354
-
-52
-
 Nuovo testo giusta il n. II 25 della LF del 6 ott. 2006 (Nuova impostazione della
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
 in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
@@ -3697,25 +3666,29 @@ assicurazioni sociali (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
 Abrogato dal n. 108 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
 federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 Abrogato dal n. 1 dell’all. della LF del 23 giu. 2000 (RU 2000 2677; FF 1999 4303).
-Introdotto dal n. 1 dell'all. alla. LF del 13 giu. 2008 sul risanamento dell'assicurazione
+Introdotto dal n. 1 dell’all. alla LF del 13 giu. 2008 sul risanamento dell’assicurazione
 invalidità, in vigore dal 1° gen. 2011 (RU 2010 3835; FF 2005 3989).
-Nuovo testo giusta il n. 1 dell'all. alla. LF del 13 giu. 2008 sul risanamento dell'assicurazione invalidità, in vigore dal 1° gen. 2011 (RU 2010 3835; FF 2005 3989).
-Nuovo testo giusta il n. II 25 della LF del 6 ott. 2006 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-Introdotta dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal
-1° gen. 2004 (RU 2003 3837; FF 2001 2851).
+Nuovo testo giusta il n. 1 dell’all. alla LF del 13 giu. 2008 sul risanamento
+dell’assicurazione invalidità, in vigore dal 1° gen. 2011 (RU 2010 3835; FF 2005 3989).
+
+51
 
 831.20
+a.
 
-LAI
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
-c.355 dagli interessi del Fondo di compensazione dell’assicurazione invalidità secondo la legge federale del 13 giugno 2008356 sul risanamento dell’assicurazione invalidità;
-d.357 dalle entrate del regresso contro i terzi responsabili.
+dai contributi degli assicurati e dei datori di lavoro conformemente agli articoli 2 e 3;
+
+b.355 dai contributi della Confederazione;
+bbis.356 dalle entrate che risultano per l’assicurazione dall’aumento, a suo favore,
+dell’aliquota dell’imposta sul valore aggiunto;
+c.357 dagli interessi del Fondo di compensazione dell’assicurazione invalidità secondo la legge federale del 13 giugno 2008358 sul risanamento dell’assicurazione invalidità;
+d.359 dalle entrate del regresso contro i terzi responsabili.
 2 L’assegno per grandi invalidi e le rendite straordinarie sono finanziati esclusiva-
 
-mente dalla Confederazione.358
-Art. 78359
+mente dalla Confederazione.360
+Art. 78361
 
 Contributo della Confederazione
 
@@ -3729,31 +3702,36 @@ valore degli introiti dell’imposta è rettificato in funzione di eventuali mod
 dell’aliquota d’imposta e della base di calcolo.
 3 Il fattore di sconto corrisponde all’andamento del quoziente tra l’indice ai sensi
 
-dell’articolo 33ter capoverso 2 LAVS360, da calcolare ogni anno, e l’indice dei salari
+dell’articolo 33ter capoverso 2 LAVS362, da calcolare ogni anno, e l’indice dei salari
 calcolato dall’Ufficio federale di statistica a partire dal 2011.
 4 Il contributo della Confederazione è calcolato secondo i capoversi 2 e 3; da questo
 
 importo sono dedotti i contributi all’assegno per grandi invalidi e alle rendite straordinarie secondo l’articolo 77 capoverso 2.
 5 Il contributo della Confederazione ammonta al massimo alla metà delle uscite
-dell’assicurazione, ma almeno al 37,7 per cento delle uscite annuali dell’assicurazione; da questo importo è dedotto il contributo all’assegno per grandi invalidi
-secondo l’articolo 77 capoverso 2.
-6 L’articolo 104 LAVS è applicabile per analogia.
-
-Art. 78bis 361
+dell’assicurazione, ma almeno al 37,7 per cento delle uscite annuali dell’assicura-
 
 355
 
 356
 357
+
 358
 359
-
 360
 361
 
+362
+
+52
+
+Nuovo testo giusta il n. II 25 della LF del 6 ott. 2006 (Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+Introdotta dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal
+1° gen. 2004 (RU 2003 3837; FF 2001 2851).
 Introdotta dal n. II 1 della LF del 24 giu. 1977 (9a revisione dell’AVS) (RU 1978 391;
-FF 1976 III 1). Nuovo testo giusta il n. 1 dell'all. alla. LF del 13 giu. 2008 sul
-risanamento dell'assicurazione invalidità, in vigore dal 1° gen. 2011 (RU 2010 3835;
+FF 1976 III 1). Nuovo testo giusta il n. 1 dell’all. alla LF del 13 giu. 2008 sul
+risanamento dell’assicurazione invalidità, in vigore dal 1° gen. 2011 (RU 2010 3835;
 FF 2005 3989).
 RS 831.27
 Introdotta dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1986 (RU 1985 2002;
@@ -3764,25 +3742,25 @@ Nuovo testo giusta il n. I della LF del 18 mar. 2011 (6a revisione AI, primo pac
 misure), in vigore dal 1° gen. 2014 (RU 2011 5659; FF 2010 1603). Il cpv. 4 è entrato in
 vigore il 1° gen. 2012.
 RS 831.10
-Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1986 (RU 1985 2002;
-FF 1981 III 677). Abrogato dal n. II 25 della LF del 6 ott. 2006 (Nuova impostazione
-della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e
-Cantoni),con effetto dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 
-53
+Assicurazione per l’invalidità. LF
 
 831.20
 
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+zione; da questo importo è dedotto il contributo all’assegno per grandi invalidi
+secondo l’articolo 77 capoverso 2.
+6 L’articolo 104 LAVS è applicabile per analogia.
 
-Sezione 2: Fondo di compensazione dell’assicurazione invalidità362
-Art. 79363
+Art. 78bis 363
+
+Sezione 2: Fondo di compensazione dell’assicurazione invalidità364
+Art. 79365
 
 Contabilità
 
 1 Tutte le entrate di cui all’articolo 77 e tutte le uscite di cui agli articoli 4–51, 66–
 
-68quater e 73–75, nonché tutte le uscite di cui agli articoli 72–75 LPGA364 sono
+68quater e 73–75, nonché tutte le uscite di cui agli articoli 72–75 LPGA366 sono
 rispettivamente accreditate e addebitate al Fondo di compensazione dell’assicurazione invalidità.
 2 Le entrate e le uscite dell’assicurazione invalidità sono registrate in un conto sepa-
 
@@ -3790,71 +3768,63 @@ rato e presentate in un bilancio separato.
 3 Le liquidità e gli investimenti del Fondo di compensazione non devono, di regola,
 
 scendere sotto un importo pari al 50 per cento delle uscite di un anno.
-Art. 79a365
+Art. 79a367
 
 Amministrazione
 
 Il Fondo di compensazione dell’assicurazione invalidità è amministrato dagli stessi
-organi che amministrano il Fondo di compensazione dell’assicurazione per la vecchiaia e per i superstiti. L’articolo 110 LAVS366 si applica per analogia.
+organi che amministrano il Fondo di compensazione dell’assicurazione per la vecchiaia e per i superstiti. L’articolo 110 LAVS368 si applica per analogia.
 
-Sezione 3: Vigilanza sull’equilibrio finanziario367
-Art. 80368
-
-...369
-
-Le disposizioni della LAVS370 concernenti la vigilanza sull’equilibrio finanziario
-sono applicabili per analogia.
-
-362
 363
+
 364
 365
 366
 367
 368
-369
-370
 
-54
-
-Introdotto dal n. 1 dell'all. alla. LF del 13 giu. 2008 sul risanamento dell'assicurazione
+Introdotto dal n. I 2 della LF del 5 ott. 1984, in vigore dal 1° gen. 1986 (RU 1985 2002;
+FF 1981 III 677). Abrogato dal n. II 25 della LF del 6 ott. 2006 (Nuova impostazione
+della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e
+Cantoni),con effetto dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+Introdotto dal n. 1 dell’all. alla LF del 13 giu. 2008 sul risanamento dell’assicurazione
 invalidità, in vigore dal 1° gen. 2011 (RU 2010 3835; FF 2005 3989).
-Nuovo testo giusta il n. 1 dell'all. alla. LF del 13 giu. 2008 sul risanamento dell'assicurazione invalidità, in vigore dal 1° gen. 2011 (RU 2010 3835; FF 2005 3989).
+Nuovo testo giusta il n. 1 dell’all. alla LF del 13 giu. 2008 sul risanamento
+dell’assicurazione invalidità, in vigore dal 1° gen. 2011 (RU 2010 3835; FF 2005 3989).
 RS 830.1
-Introdotto dal n. 1 dell'all. alla. LF del 13 giu. 2008 sul risanamento dell'assicurazione
+Introdotto dal n. 1 dell’all. alla LF del 13 giu. 2008 sul risanamento dell’assicurazione
 invalidità, in vigore dal 1° gen. 2011 (RU 2010 3835; FF 2005 3989).
 RS 831.10
-Introdotto dal n. 1 dell'all. alla. LF del 13 giu. 2008 sul risanamento dell'assicurazione
-invalidità, in vigore dal 1° gen. 2011 (RU 2010 3835; FF 2005 3989).
-Nuovo testo giusta il n. I della LF del 9 ott. 1986, in vigore dal 1° gen. 1988
-(RU 1987 447; FF 1985 I 17).
-Abrogata dal n. 1 dell'all. alla. LF del 13 giu. 2008 sul risanamento dell'assicurazione
-invalidità, con effetto dal 1° gen. 2011 (RU 2010 3835; FF 2005 3989).
-RS 831.10
+
+53
 
 831.20
 
-LAI
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
-Parte quarta:371 Relazione con il diritto europeo
-Art. 80a372
-1 Per le persone designate nell’articolo 2 del regolamento n. 1408/71373 e in relazione con le prestazioni previste nell’articolo 4 di questo regolamento, purché siano
-comprese nel campo d’applicazione della presente legge, sono applicabili anche:
+Sezione 3: Vigilanza sull’equilibrio finanziario369
+Art. 80370
 
-a.374 l’Accordo del 21 giugno 1999375 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone, nella versione dei Protocolli del 26 ottobre 2004376
-e del 27 maggio 2008377 relativi all’estensione dell’Accordo ai nuovi Stati
-membri della Comunità europea, il suo allegato II e i regolamenti n. 1408/71
-e n. 574/72378 nella loro versione aggiornata;
-b.379 la Convenzione del 4 gennaio 1960380 istitutiva dell’Associazione europea
-di libero scambio nella versione dell’Accordo del 21 giugno 2001 che emenda la Convenzione, il suo allegato K, l’appendice 2 dell’allegato K e i regolamenti n. 1408/71 e n. 574/72 nella loro versione aggiornata.
-2 Laddove le disposizioni della presente legge fanno uso dell’espressione «Stati
+…371
 
-membri della Comunità europea», questa espressione è riferita agli Stati cui è applicabile l’Accordo di cui al capoverso 1 lettera a.
+Le disposizioni della LAVS372 concernenti la vigilanza sull’equilibrio finanziario
+sono applicabili per analogia.
 
+Parte quarta:373 Relazione con il diritto europeo
+Art. 80a374
+1 Ai cittadini svizzeri o di uno Stato membro dell’Unione europea che sono o sono
+
+stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera o di uno
+o più Stati membri dell’Unione europea, ai rifugiati o agli apolidi residenti in Svizzera o in uno Stato membro dell’Unione europea, nonché ai familiari e ai superstiti
+di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione
+della presente legge, si applicano i seguenti atti normativi nella versione vincolante
+per la Svizzera dell’allegato II sezione A dell’Accordo del 21 giugno 1999375 tra la
+Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (Accordo sulla libera circolazione delle persone):
+
+369
+370
 371
-
 372
-
 373
 
 374
@@ -3862,34 +3832,95 @@ membri della Comunità europea», questa espressione è riferita agli Stati cui 
 375
 376
 377
+
 378
 
-379
-380
+54
 
+a.
+
+regolamento (CE) n. 883/2004376;
+
+b.
+
+regolamento (CE) n. 987/2009377;
+
+c.
+
+regolamento (CEE) n. 1408/71378;
+
+Introdotto dal n. 1 dell’all. alla LF del 13 giu. 2008 sul risanamento dell’assicurazione
+invalidità, in vigore dal 1° gen. 2011 (RU 2010 3835; FF 2005 3989).
+Nuovo testo giusta il n. I della LF del 9 ott. 1986, in vigore dal 1° gen. 1988
+(RU 1987 447; FF 1985 I 17).
+Abrogata dal n. 1 dell’all. alla LF del 13 giu. 2008 sul risanamento dell’assicurazione
+invalidità, con effetto dal 1° gen. 2011 (RU 2010 3835; FF 2005 3989).
+RS 831.10
 Introdotta dal n. I 5 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione
 Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione
 delle persone, in vigore dal 1° giu. 2002 (RU 2002 701; FF 1999 5092).
-Nuovo testo giusta l’art. 2 n. 7 del DF del 17 dic. 2004 (estensione dell’Acc. sulla libera
-circolazione delle persone ai nuovi Stati membri della CE e misure collaterali), in vigore
-dal 1° apr. 2006 (RU 2006 979; FF 2004 5203 5863).
-Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giu. 1971, relativo all’applicazione dei
-regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera
-circolazione delle persone (RS 0.831.109.268.1), risp. dell’Accordo AELS riveduto.
-Nuovo testo giusta l'art. 3 n. 2 del DF del 13 giu. 2008 (rinnovo dell'Acc. sulla libera
-circolazione delle persone ed estensione alla Bulgaria e alla Romania), in vigore dal 1°
-giu. 2009 (RU 2009 2411; FF 2008 1823).
+Nuovo testo giusta il n. 2 dell’all. al DF del 17 giu. 2016 (estensione alla Croazia
+dell’Accordo sulla libera circolazione delle persone), in vigore dal 1° gen. 2017
+(RU 2016 5233; FF 2016 1899).
 RS 0.142.112.681
-RU 2006 995
-RS 0.142.112.681.1
-Regolamento (CEE) n. 574/72 del Consiglio, del 21 mar. 1972, che stabilisce le modalità
-di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di
-sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si
-spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera
-circolazione delle persone (RS 0.831.109.268.11), risp. dell’Accordo AELS riveduto.
-Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
-RS 0.632.31
+Regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio, del 29 aprile
+2004, relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.1).
+Regolamento (CE) n. 987/2009 del Parlamento europeo e del Consiglio, del 16 settembre
+2009, che stabilisce le modalità di applicazione del regolamento (CE) n. 883/2004 relativo
+al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.11).
+Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giugno 1971, relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro
+familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo
+sulla libera circolazione delle persone (RU 2004 121, 2008 4219 4273, 2009 4831) e della
+Convenzione AELS riveduta.
+
+Assicurazione per l’invalidità. LF
+
+d.
+
+831.20
+
+regolamento (CEE) n. 574/72379.
+
+2 Ai cittadini svizzeri, islandesi, norvegesi o del Principato del Liechtenstein che
+
+sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della
+Svizzera, dell’Islanda, della Norvegia o del Principato del Liechtenstein, agli apolidi
+o ai rifugiati residenti in Svizzera o nel territorio dell’Islanda, della Norvegia o del
+Principato del Liechtenstein, nonché ai familiari e ai superstiti di queste persone, in
+merito alle prestazioni che rientrano nel campo d’applicazione della presente legge,
+si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato K appendice 2 della Convenzione del 4 gennaio 1960380 istitutiva dell’Associazione europea di libero scambio (Convenzione AELS):
+a.
+
+regolamento (CE) n. 883/2004;
+
+b.
+
+regolamento (CE) n. 987/2009;
+
+c.
+
+regolamento (CEE) n. 1408/71;
+
+d.
+
+regolamento (CEE) n. 574/72.
+
+3 Il Consiglio federale adegua i rimandi agli atti normativi dell’Unione europea di
+
+cui ai capoversi 1 e 2 ogniqualvolta è adottata una modifica dell’allegato II dell’Accordo sulla libera circolazione delle persone e dell’allegato K appendice 2 della
+Convenzione AELS.
+4 Nella presente legge le espressioni «Stati membri dell’Unione europea», «Stati
+
+membri della Comunità europea», «Stati dell’Unione europea» e «Stati della Comunità europea» designano gli Stati cui si applica l’Accordo sulla libera circolazione
+delle persone.
+
+379
+
+Regolamento (CEE) n. 574/72 del Consiglio, del 21 marzo 1972, che stabilisce le modalità di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi
+di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che
+si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera
+circolazione delle persone (RU 2005 3909, 2008 4273, 2009 621 4845) e della Convenzione AELS riveduta.
+380 RS 0.632.31
 
 55
 
@@ -3958,22 +3989,21 @@ Per. introdotto dal n. 1 della LF del 21 mar. 2003 (4a revisione dell’AI), in 
 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
 DCF del 28 set. 1959
 
-831.20
+Assicurazione per l’invalidità. LF
 
-LAI
+831.20
 
 Disposizioni finali della modifica del 24 giugno 1977390
 (9a revisione dell’AVS)
 a. …
-b. …391
+b.391…
 c. …
-d. …392
-e. Responsabilità dell’assicurazione e regresso nei confronti
-dei terzi responsabili
+d.392 …
+e. Responsabilità dell’assicurazione e regresso nei confronti dei terzi responsabili
 L’articolo 11 LAI e gli articoli 72–75 LPGA393 si applicano ai casi in cui l’evento
 che motiva il risarcimento si è verificato dopo l’entrata in vigore delle presenti
 disposizioni.394
-f. …395
+f.395…
 
 Disposizioni finali della modifica del 9 ottobre 1986396
 (2a revisione dell’AI)
@@ -4057,6 +4087,7 @@ spettasse loro una rendita conformemente all’articolo 6 capoverso 1bis.
 4 Le persone che non avevano diritto alla rendita poiché non erano assicurate al
 
 momento dell’insorgenza dell’invalidità possono sollecitare un riesame del loro
+
 398
 399
 400
@@ -4073,9 +4104,9 @@ RU 2000 2677 all. n.1; FF 1999 4303
 In vigore dal 1° apr. 2000.
 In vigore dal 1° apr. 2000.
 
-831.20
+Assicurazione per l’invalidità. LF
 
-LAI
+831.20
 
 diritto in base alle nuove disposizioni. Il diritto alla rendita sorge tuttavia al più
 presto con l’entrata in vigore della presente disposizione.
@@ -4116,6 +4147,7 @@ dall’entrata in vigore della presente modifica di legge. È fatto salvo il cap
 
 assistenza per minorenni grandi invalidi vengono sostituiti dall’assegno per grandi
 invalidi secondo il nuovo diritto. Sono fatti salvi i capoversi 4 e 6.
+
 404
 405
 406
@@ -4178,9 +4210,9 @@ annua nel corso del mese precedente l’entrata in vigore della presente modific
 
 60
 
-831.20
+Assicurazione per l’invalidità. LF
 
-LAI
+831.20
 
 legge, la mezza rendita dell’assicurazione per l’invalidità continua ad essere versata
 fino a quando le seguenti condizioni sono adempiute:
@@ -4227,17 +4259,12 @@ dell’AI a tutti i beneficiari che in quel momento hanno già compiuto 50 anni.
 le altre rendite intere per un grado di invalidità inferiore al 70 per cento devono
 essere rivedute entro un anno dall’entrata in vigore della 4a revisione dell’AI.
 
-Disposizioni finali della modifica del 16 dicembre 2005
-(misure per la semplificazione della procedura)409
-Il diritto previgente si applica:
-
 407
 408
 
 RS 830.1
 Abrogata dal n. I della LF del 6 ott. 2006 (5a revisione dell’AI), con effetto dal
 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-409 RU 2006 2003 n. II; FF 2005 2751
 
 61
 
@@ -4245,6 +4272,9 @@ Abrogata dal n. I della LF del 6 ott. 2006 (5a revisione dell’AI), con effetto
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
+Disposizioni finali della modifica del 16 dicembre 2005
+(misure per la semplificazione della procedura)409
+Il diritto previgente si applica:
 a.
 
 alle decisioni emanate dall’Ufficio AI non ancora passate in giudicato al
@@ -4262,8 +4292,8 @@ dell’entrata in vigore della modifica del 16 dicembre 2005.
 
 Disposizione transitoria della modifica del 6 ottobre 2006
 (5a revisione dell’AI)410
-Garanzia dei diritti acquisiti per le indennità giornaliere versate
-per i provvedimenti d’integrazione in corso
+Garanzia dei diritti acquisiti per le indennità giornaliere versate per i provvedimenti
+d’integrazione in corso
 Le indennità giornaliere versate secondo il diritto anteriore per i provvedimenti d’integrazione accordati secondo il diritto anteriore continueranno a essere versate sino
 alla conclusione di tali provvedimenti. Se altri provvedimenti d’integrazione sono
 accordati immediatamente dopo la conclusione dei provvedimenti d’integrazione
@@ -4287,23 +4317,27 @@ cambiamento di destinazione.
 
 zione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni
 (NPC), devono essere effettuati posticipatamente in virtù del diritto anteriore a
-carico del conto separato di cui all’articolo 79 capoverso 2 sono finanziati durante il
-primo anno a contare dall’entrata in vigore della presente legge come segue:
-a.
+409
 410
 411
 412
 
 62
 
-dalla Confederazione con un contributo a fondo perso di 981 milioni di franchi sul conto separato;
+RU 2006 2003 n. II; FF 2005 2751
 RU 2007 5129; FF 2005 3989
 RU 2007 5779; FF 2005 5349
 RS 831.10
 
-LAI
+Assicurazione per l’invalidità. LF
 
 831.20
+
+carico del conto separato di cui all’articolo 79 capoverso 2 sono finanziati durante il
+primo anno a contare dall’entrata in vigore della presente legge come segue:
+a.
+
+dalla Confederazione con un contributo a fondo perso di 981 milioni di franchi sul conto separato;
 
 b.
 
@@ -4316,8 +4350,8 @@ buto della Confederazione di cui all’articolo 78 capoverso 1. Nell’allegato 
 
 Disposizioni finali della modifica del 18 marzo 2011
 (6a revisione AI, primo pacchetto di misure)415
-a. Riesame delle rendite assegnate sulla base di una sindrome senza patogenesi
-o eziologia chiare e senza causa organica comprovata
+a. Riesame delle rendite assegnate sulla base di una sindrome senza patogenesi o
+eziologia chiare e senza causa organica comprovata
 1 Le rendite assegnate sulla base di una sindrome senza patogenesi o eziologia chiare
 
 e senza causa organica comprovata sono riesaminate entro tre anni dall’entrata in
@@ -4385,7 +4419,7 @@ dall’entrata in vigore della presente modifica.
 
 831.20
 
-LAI
+Assicurazione per l’invalidità. LF
 
 Allegato419
 
