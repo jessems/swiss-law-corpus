@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "150.200"
 title: "Verordnung über die politischen Rechte im Kanton Graubünden"
 lang: "rm"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/50343/rm"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/50347/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9514"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun davart ils dretgs politics en il chantun Grischun
 (ODPC)
-dals 20-09-2005 (versiun dals 01-01-2016)
+dals 20-09-2005 (versiun dals 01-01-2017)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala 1) e sin l'art. 104 da la lescha
 davart ils dretgs politics en il chantun Grischun2)
@@ -40,7 +40,7 @@ Il register electoral è la basa exclusiva da la votaziun. Il dretg da votar po 
 exequì mo da las persunas ch'èn inscrittas en il register.
 2
 Il register electoral cumpiglia tut las persunas cun dretg da votar en chaussas
-federalas, chantunalas, regiunalas, districtualas e communalas. *
+federalas, chantunalas, regiunalas e communalas. *
 
 1)
 2)
@@ -134,10 +134,9 @@ a las persunas cun dretg da votar.
 Art. 10
 Cedels da votar, bul da controlla
 1
-Las vischnancas, en lur chaussas er las regiuns ed ils districts, pon prescriver ch'ils
-cedels da votar vegnian munids cun in bul, avant che consegnar quels a las persunas
-cun dretg da votar, e che cedels da votar che na portan betg quest bul na sajan betg
-valaivels. *
+Las vischnancas, en lur chaussas er las regiuns, pon prescriver ch'ils cedels da votar
+vegnian munids cun in bul, avant che consegnar quels a las persunas cun dretg da
+votar, e che cedels da votar che na portan betg quest bul na sajan betg valaivels. *
 2
 Las vischnancas pon prescriver ch'ils cedels da votar stoppian vegnir bullads il
 mument da la votaziun sin la vart davos e che cedels da votar che na portan betg
@@ -306,6 +305,8 @@ Conclus
 23-06-2015
 23-06-2015
 23-06-2015
+24-05-2016
+24-05-2016
 
 Entrada en vigur
 01-01-2006
@@ -323,6 +324,8 @@ Entrada en vigur
 01-01-2016
 01-01-2016
 01-01-2016
+01-01-2017
+01-01-2017
 
 Element
 relasch
@@ -340,6 +343,8 @@ Titel 6.
 Art. 3 al. 2
 Art. 10 al. 1
 Art. 20 al. 2
+Art. 3 al. 2
+Art. 10 al. 1
 
 Modificaziun
 emprima versiun
@@ -357,11 +362,15 @@ integraziun
 midada
 midada
 midada
+midada
+midada
 
 Publicaziun en la CUL
 2015-019
 2015-019
 2015-019
+2016-010
+2016-010
 
 7
 
@@ -375,10 +384,12 @@ Art. 2 al. 1
 Art. 2 al. 2
 Art. 3 al. 2
 Art. 3 al. 2
+Art. 3 al. 2
 Art. 3a
 Art. 4
 Art. 9
 Art. 9a
+Art. 10 al. 1
 Art. 10 al. 1
 Art. 20 al. 2
 Titel 5.
@@ -394,11 +405,13 @@ Conclus
 02-06-2009
 02-06-2009
 23-06-2015
+24-05-2016
 02-06-2009
 02-06-2009
 02-06-2009
 02-06-2009
 23-06-2015
+24-05-2016
 23-06-2015
 01-07-2014
 01-07-2014
@@ -411,11 +424,13 @@ Entrada en vigur
 01-07-2009
 01-07-2009
 01-01-2016
+01-01-2017
 01-07-2009
 01-07-2009
 01-07-2009
 01-07-2009
 01-01-2016
+01-01-2017
 01-01-2016
 01-01-2015
 01-01-2015
@@ -428,10 +443,12 @@ midada
 aboliziun
 midada
 midada
+midada
 integraziun
 revisiun totala
 midada dal titel
 integraziun
+midada
 midada
 midada
 midada
@@ -440,6 +457,8 @@ integraziun
 
 Publicaziun en la CUL
 2015-019
+2016-010
 2015-019
+2016-010
 2015-019
 -

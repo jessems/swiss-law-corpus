@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "150.200"
 title: "Verordnung über die politischen Rechte im Kanton Graubünden"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/50343/it"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/50347/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9514"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza sui diritti politici nel Cantone dei Grigioni
 (ODPC)
-del 20 settembre 2005 (stato 1 gennaio 2016)
+del 20 settembre 2005 (stato 1 gennaio 2017)
 
 emanata dal Governo il 20 settembre 2005
 visti l'art. 45 cpv. 1 della Costituzione cantonale1) e l'art. 104 della legge sui diritti
@@ -38,7 +38,7 @@ Funzione, contenuto
 Il catalogo elettorale costituisce l'unica base della votazione. Il diritto di voto può
 essere esercitato esclusivamente dalle persone iscritte nel catalogo.
 2
-Nel catalogo elettorale figurano tutti gli aventi diritto di voto in affari federali, cantonali, regionali, distrettuali e comunali. *
+Nel catalogo elettorale figurano tutti gli aventi diritto di voto in affari federali, cantonali, regionali e comunali. *
 
 1)
 2)
@@ -119,9 +119,8 @@ Le carte di legittimazione vengono trasmesse ai comuni per l'invio agli aventi d
 Art. 10
 Schede di voto, timbro di controllo
 1
-I comuni, e con riferimento ai propri affari anche le regioni e i distretti, possono di sporre che le schede di voto vengano munite di un timbro prima della consegna agli
-aventi diritto di voto e che le schede di voto prive del timbro siano da considerare
-nulle. *
+I comuni, e con riferimento ai propri affari anche le regioni, possono disporre che
+le schede di voto vengano munite di un timbro prima della consegna agli aventi diritto di voto e che le schede di voto prive del timbro siano da considerare nulle. *
 2
 I comuni possono disporre che le schede di voto vengano timbrate sul retro al mo mento dell'esercizio del diritto di voto e che le schede di voto prive di questo timbro
 siano da considerare nulle.
@@ -270,6 +269,8 @@ Decisione
 23.06.2015
 23.06.2015
 23.06.2015
+24.05.2016
+24.05.2016
 
 Entrata in vigore
 01.01.2006
@@ -287,6 +288,8 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2017
+01.01.2017
 
 Elemento
 atto normativo
@@ -304,6 +307,8 @@ Titolo 6.
 Art. 3 cpv. 2
 Art. 10 cpv. 1
 Art. 20 cpv. 2
+Art. 3 cpv. 2
+Art. 10 cpv. 1
 
 Cambiamento
 prima versione
@@ -321,11 +326,15 @@ introduzione
 modifica
 modifica
 modifica
+modifica
+modifica
 
 Rimando AGS
 2015-019
 2015-019
 2015-019
+2016-010
+2016-010
 
 7
 
@@ -339,10 +348,12 @@ Art. 2 cpv. 1
 Art. 2 cpv. 2
 Art. 3 cpv. 2
 Art. 3 cpv. 2
+Art. 3 cpv. 2
 Art. 3a
 Art. 4
 Art. 9
 Art. 9a
+Art. 10 cpv. 1
 Art. 10 cpv. 1
 Art. 20 cpv. 2
 Titolo 5.
@@ -358,11 +369,13 @@ Decisione
 02.06.2009
 02.06.2009
 23.06.2015
+24.05.2016
 02.06.2009
 02.06.2009
 02.06.2009
 02.06.2009
 23.06.2015
+24.05.2016
 23.06.2015
 01.07.2014
 01.07.2014
@@ -375,11 +388,13 @@ Entrata in vigore
 01.07.2009
 01.07.2009
 01.01.2016
+01.01.2017
 01.07.2009
 01.07.2009
 01.07.2009
 01.07.2009
 01.01.2016
+01.01.2017
 01.01.2016
 01.01.2015
 01.01.2015
@@ -392,10 +407,12 @@ modifica
 abrogazione
 modifica
 modifica
+modifica
 introduzione
 revisione totale
 modifica titolo
 introduzione
+modifica
 modifica
 modifica
 modifica
@@ -404,6 +421,8 @@ introduzione
 
 Rimando AGS
 2015-019
+2016-010
 2015-019
+2016-010
 2015-019
 -
