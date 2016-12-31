@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "600a"
 title: "Verordnung zum Gesetz über die Steuerung der Finanzen und Leistungen"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/62357/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/62358/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11784"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 zum Gesetz über die Steuerung der Finanzen und
 Leistungen
 (FLV)
-vom 17. Dezember 2010 (Stand 1. Januar 2016)
+vom 17. Dezember 2010 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 9 Absatz 1, 20f Absatz 2, 20h Absatz 3, 20i Absatz 5, 23 Absatz 2, 33
@@ -706,8 +706,7 @@ c.
 gebundene Ausgaben ab 3 000 000 Franken, sofern sie gestützt auf eine der in Anhang 2 aufgeführten Bestimmungen bewilligt werden.
 2
 Die Dienststellen beschliessen über
-a.
-freibestimmbare Ausgaben bis 100 000 Franken,
+a. * freibestimmbare Ausgaben bis 150 000 Franken,
 b.
 gebundene Ausgaben bis 1 000 000 Franken.
 3
@@ -1176,6 +1175,7 @@ Titel 2.6
 § 27g
 § 27h
 § 31 Abs. 1
+§ 32 Abs. 2, a.
 § 33 Abs. 2
 § 48 Abs. 1
 § 52 Abs. 2, b.
@@ -1204,6 +1204,7 @@ Beschlussdatum
 06.12.2012
 06.12.2012
 30.04.2013
+27.09.2016
 30.04.2013
 30.04.2013
 15.12.2015
@@ -1232,6 +1233,7 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.06.2013
+01.01.2017
 01.06.2013
 01.06.2013
 31.12.2015
@@ -1263,6 +1265,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -1288,6 +1291,7 @@ G 2012 389
 G 2012 389
 G 2012 389
 G 2013 187
+G 2016-46
 G 2013 187
 G 2013 187
 G 2015 369
@@ -1329,6 +1333,7 @@ Beschlussdatum
 15.12.2015
 15.12.2015
 15.12.2015
+27.09.2016
 
 Inkrafttreten
 01.01.2011
@@ -1357,6 +1362,7 @@ Inkrafttreten
 31.12.2015
 31.12.2015
 31.12.2015
+01.01.2017
 
 Element
 Erlass
@@ -1385,6 +1391,7 @@ Anhang 2
 § 52 Abs. 2, b.
 § 52 Abs. 2, bbis.
 § 52 Abs. 3
+§ 32 Abs. 2, a.
 
 Änderung
 Erstfassung
@@ -1413,6 +1420,7 @@ Inhalt geändert
 geändert
 eingefügt
 eingefügt
+geändert
 
 Fundstelle G
 G 2010 371
@@ -1441,6 +1449,7 @@ G 2015 348
 G 2015 369
 G 2015 369
 G 2015 369
+G 2016-46
 
 Nr. 600a-A1
 
