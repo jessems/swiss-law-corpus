@@ -3,15 +3,16 @@ jurisdiction: "TI"
 number: "853.100"
 title: "Legge di applicazione della Legge federale sull’assicurazione malattie"
 lang: "it"
-version: "2016-03-15"
-source: "https://www.lexfind.ch/tolv/118007/it"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/118010/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21434"
 format: "pdf"
 ---
 
 6.4.6.1
-Legge di applicazione
-della Legge federale sull’assicurazione malattie (LCAMal)
+Legge
+di applicazione della Legge federale sull’assicurazione malattie
+(LCAMal)
 (del 26 giugno 1997)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
@@ -55,9 +56,8 @@ E. Obblighi degli assicuratori e degli
 4
 organi di revisione
 5
-1
+1Gli assicuratori e i loro organi di revisione svolgono a titolo gratuito i compiti loro
 Art. 5
-Gli assicuratori e i loro organi di revisione svolgono a titolo gratuito i compiti loro
 assegnati dalla legislazione cantonale e federale in materia di assicurazione obbligatoria LAMal.
 2Essi forniscono gratuitamente tutte le informazioni e le attestazioni necessarie all’autorità
 cantonale competente.
@@ -1685,12 +1685,11 @@ Art. abrogato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301; preceden
 applicabile la Legge di procedura per le cause davanti al Tribunale cantonale delle
 assicurazioni.
 B. Assicurazioni complementari (private)
-1Le contestazioni degli assicuratori tra loro, con i loro membri o con terzi concernenti le
+166
 Art. 75
-assicurazioni complementari all’assicurazione sociale contro le malattie o altri rami
-d’assicurazione, praticati da assicuratori autorizzati all’esercizio ai sensi della LAMal e delle
-relative Ordinanze, sono decise dal Tribunale cantonale delle assicurazioni.
-2…166
+Le contestazioni degli assicuratori tra loro, con i loro membri o con terzi concernenti le
+assicurazioni complementari all’assicurazione sociale contro le malattie o altri rami d’assicurazione
+sono decise dal Tribunale cantonale delle assicurazioni.
 C. Altre contestazioni
 167 1
 Art. 76
@@ -1738,7 +1737,9 @@ Sentenze dei Tribunali
 
 166
 
-Cpv. abrogato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 326.
+Art. modificato dalla L 20.9.2016; in vigore dal 1.1.2017 - BU 2016, 511; precedente modifica: BU
+2010, 326.
+167
 Art. modificato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301; precedenti modifiche: BU
 1999, 41; BU 2006, 201.
 168
@@ -1754,7 +1755,6 @@ Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
 Cpv. modificato dalla L 30.11.2010; in vigore dal 1.1.2011 - BU 2011, 42.
 173
 Cpv. modificato dalla L 10.5.2006; in vigore dal 4.7.2006 - BU 2006, 201.
-167
 
 Trasmissione
 Art. 78
@@ -1811,7 +1811,7 @@ d. le altre famiglie il cui reddito (di cui all’art. 46 cpv. 1 e 48) è compre
 70'000.–.
 2In deroga all’art. 28 cpv. 2, l’istanza di sussidio per l’anno 2011 degli assicurati di cui al cpv. 1 è
 presentata entro il 30 aprile 2011.
-B.
+B. …
 Art. 82
 
 174
@@ -1851,12 +1851,17 @@ Consiglio di Stato presenta al Gran Consiglio una valutazione dell’efficacia, 
 economiche e dell’impatto sui Comuni delle misure introdotte.
 La valutazione riguarda anche il ruolo svolto del Cantone, dai Comuni, dalle CTR e dagli
 assicuratori malattia, per prevenire, gestire e risolvere il problema degli assicurati morosi.
+G. Disposizione transitoria relativa alla competenza
+per le assicurazioni complementari (private)
+180
+Art. 83d Le procedure pendenti inoltrate dopo il 31 dicembre 2010 sono trasmesse d’ufficio al
+Tribunale cantonale delle assicurazioni.
 TITOLO XI
 Disposizioni finali
 A. Valutazione della riduzione dei premi
-180
+181
 e del premio medio di riferimento
-181 1
+182 1
 Art. 84
 Dopo due anni di applicazione della riforma delle riduzioni dei premi (art. 23 e segg.)
 proposta con il messaggio 6264, il Consiglio di Stato presenterà al Gran Consiglio un rapporto di
@@ -1864,11 +1869,11 @@ valutazione dei suoi effetti, se del caso corredato dai correttivi legislativi n
 2Entro fine giugno 2015, con riferimento al messaggio n. 6982, il Consiglio di Stato presenterà al
 Gran Consiglio la valutazione degli effetti dovuti alla determinazione del premio medio di
 riferimento sulla sola base del modello assicurativo medico di famiglia (principi, formula e importo),
-182
+183
 corredata dalle modifiche legislative per una sua entrata in vigore dopo il 1° gennaio 2016.
 B. Disposizione transitoria della modifica
 del 15.12.2015
-183
+184
 Art. 84a 1Se non concordato diversamente tra le parti, per due anni dall’entrata in vigore della
 presente modifica di legge, i reparti acuti di minore intensità fatturano:
 a) le prestazioni di cura e assistenza in base ai criteri di cui agli art. 7 e segg. OPre;
@@ -1876,11 +1881,6 @@ b) le prestazioni mediche, diagnostiche e terapeutiche all’atto;
 c) i medicamenti e i mezzi ausiliari per singola fornitura.
 2Alla fine dei due anni i partner tariffali valuteranno i dati a disposizione per stabilire la
 remunerazione a forfait a contare dal terzo anno, sulla base della fatturazione analitica.
-C. Abrogazione
-Art. 85
-Con l’entrata in vigore della presente legge sono abrogati:
-a) il Decreto legislativo di applicazione della LAMal, del 18 dicembre 1995;
-b) il Decreto legislativo concernente le vie di diritto in caso di ospedalizzazioni fuori Cantone.
 
 177
 
@@ -1889,16 +1889,23 @@ Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
 179
 Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
 180
+Art. introdotto dalla L 20.9.2016; in vigore dal 1.1.2017 - BU 2016, 511.
+181
 Nota marginale modificata dalla L 3.11.2014; in vigore dal 1.1.2015 - BU 2014, 587; precedente
 modifica: BU 2010, 297.
-181
-Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
 182
-Cpv. introdotto dalla L 3.11.2014; in vigore dal 1.1.2015 - BU 2014, 587.
+Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
 183
+Cpv. introdotto dalla L 3.11.2014; in vigore dal 1.1.2015 - BU 2014, 587.
+184
 Art. introdotto dalla L 15.12.2015; in vigore dal 15.3.2016 - BU 2016, 146.
 178
 
+C. Abrogazione
+Art. 85
+Con l’entrata in vigore della presente legge sono abrogati:
+a) il Decreto legislativo di applicazione della LAMal, del 18 dicembre 1995;
+b) il Decreto legislativo concernente le vie di diritto in caso di ospedalizzazioni fuori Cantone.
 D. Entrata in vigore
 Art. 86
 Trascorsi i termini per l’esercizio del referendum, la presente legge, unitamente al suo
