@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.211"
 title: "Verordnung über die Organisation und die Aufgaben der Staatskanzlei"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/127759/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/127763/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22778"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Organisation und die Aufgaben der Staatskanzlei
 (Organisationsverordnung STA, OrV STA)
-vom 18.10.1995 (Stand 01.08.2016)
+vom 18.10.1995 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 21, 25, 34 und 50 Buchstabe b des Gesetzes vom 20. Juni
@@ -75,10 +75,12 @@ sie behandelt Fragen der Gleichstellung von Frauen und Männern; 3)
 l * sie ist zuständig für zentrale Beschaffungen von Büromaterial, Drucksachen, Presseerzeugnissen sowie Kurier- und Postdienstleistungen;
 m * sie trifft gemeinsam mit den Parlamentsdiensten die erforderlichen organisatorischen Massnahmen, damit der Grosse Rat und seine Organe ihre
 Aufgaben erfüllen können (Art. 95 Abs. 1 des Gesetzes vom 4. Juni 2013
-über den Grossen Rat [GRG4)]), und erfüllt die Aufgaben gemäss Artikel
+über den Grossen Rat [GRG]4)), und erfüllt die Aufgaben gemäss Artikel
 95 Absatz 2 und 3 GRG sowie Artikel 95 Absatz 4 GRG in Verbindung mit
 Artikel 133 der Geschäftsordnung des Grossen Rates vom 4. Juni 2013
-(GO5)).
+(GO)5);
+n * sie erfüllt Aufgaben im Bereich des Wappenwesens und ist für den Vollzug
+der eidgenössischen Wappenschutzgesetzgebung zuständig.
 
 2 Gliederung
 Art. 2
@@ -103,18 +105,13 @@ unterstellt. *
 Die Stabsabteilung und die Ämter gliedern sich nach Bedarf in weitere Organisationseinheiten. *
 Art. 3 *
 
-…
-
-Art. 4
-Stiftung Archiv des ehemaligen Fürstbistums Basel
-1
-Im Aufgabengebiet der Staatskanzlei ist die Stiftung Archiv des ehemaligen
-Fürstbistums Basel tätig.
 3)
 2)
 3)
 4)
 5)
+
+…
 
 Die Buchstaben h bis k entsprechen den bisherigen Buchstaben g bis i
 Die Buchstaben h bis k entsprechen den bisherigen Buchstaben g bis i
@@ -126,6 +123,11 @@ BSG 151.211
 
 152.211
 
+Art. 4
+Stiftung Archiv des ehemaligen Fürstbistums Basel
+1
+Im Aufgabengebiet der Staatskanzlei ist die Stiftung Archiv des ehemaligen
+Fürstbistums Basel tätig.
 2
 
 Die Staatskanzlei vertritt den Kanton gegenüber dieser Stiftung in allen Belangen. Sie sorgt für die rechtzeitige Information des Regierungsrates über we sentliche Fragen und stellt die notwendigen Anträge.
@@ -168,20 +170,19 @@ Art. 6a *
 Der Regierungsrat ernennt die sieben bis dreizehn Mitglieder des Gleichstellungsnetzwerks "Réseau égalité Berne francophone" (Gleichstellungsnetzwerk)
 auf Antrag der Staatskanzlei. Der Bernjurassische Rat und der Rat für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel werden
 vorgängig angehört.
-2
-
-a
-
-Dem Gleichstellungsnetzwerk gehören an:
-Vertreterinnen und Vertreter von Organisationen und Institutionen sowie
-Einzelpersonen, die sich mit Gleichstellungsfragen befassen, sowie
 
 152.211
+2
 
 4
 
-b
+Dem Gleichstellungsnetzwerk gehören an:
 
+a
+
+Vertreterinnen und Vertreter von Organisationen und Institutionen sowie
+Einzelpersonen, die sich mit Gleichstellungsfragen befassen, sowie
+b
 Vertreterinnen und Vertreter von Unternehmen und Sozialpartner, die im
 Berner Jura und im Verwaltungskreis Biel/Bienne tätig sind.
 3
@@ -223,10 +224,6 @@ g* …
 3
 Sie oder er führt die ihr oder ihm direkt unterstellten Organisationseinheiten
 grundsätzlich mit Leistungsvereinbarungen gemäss Artikel 22 OrG 1). *
-4
-
-Sie oder er erlässt die Stellenbeschreibungen aller ihr oder ihm direkt unterstellten Mitarbeiterinnen und Mitarbeiter und genehmigt die Reglemente der ihr
-oder ihm direkt unterstellten Organisationseinheiten. *
 1)
 
 BSG 152.01
@@ -235,6 +232,10 @@ BSG 152.01
 
 152.211
 
+4
+
+Sie oder er erlässt die Stellenbeschreibungen aller ihr oder ihm direkt unterstellten Mitarbeiterinnen und Mitarbeiter und genehmigt die Reglemente der ihr
+oder ihm direkt unterstellten Organisationseinheiten. *
 Art. 8
 2. Aufgaben
 1
@@ -283,14 +284,6 @@ bei der Erfüllung ihrer bzw. seiner Aufgaben. *
 
 Sie stehen je einem Amt vor.1)
 
-Art. 10
-
-Leiterin oder Leiter der Stabsabteilung, Amtsvorsteherinnen und
-Amtsvorsteher *
-1
-Die Leiterin oder der Leiter der Stabsabteilung und die Amtsvorsteherinnen
-und Amtsvorsteher sorgen für die Erfüllung der Aufgaben ihrer Organisationseinheit. Sie arbeiten dabei, soweit erforderlich, mit den übrigen Organisationseinheiten der Staatskanzlei und der Verwaltung sowie mit verwaltungsexternen
-Stellen zusammen. *
 1)
 
 Entspricht dem bisherigen Absatz 2
@@ -299,6 +292,14 @@ Entspricht dem bisherigen Absatz 2
 
 6
 
+Art. 10
+
+Leiterin oder Leiter der Stabsabteilung, Amtsvorsteherinnen und
+Amtsvorsteher *
+1
+Die Leiterin oder der Leiter der Stabsabteilung und die Amtsvorsteherinnen
+und Amtsvorsteher sorgen für die Erfüllung der Aufgaben ihrer Organisationseinheit. Sie arbeiten dabei, soweit erforderlich, mit den übrigen Organisationseinheiten der Staatskanzlei und der Verwaltung sowie mit verwaltungsexternen
+Stellen zusammen. *
 2
 
 Sie legen Aufgaben, Kompetenzen und Verantwortung der Mitarbeiterinnen
@@ -319,13 +320,9 @@ e*
 f*
 g*
 h*
-i
-k
 
 1)
 2)
-3)
-4)
 
 unterstützt die Staatsschreiberin oder den Staatsschreiber bei der rechtlichen Beurteilung der Regierungsgeschäfte;
 unterstützt die Staatsschreiberin oder den Staatsschreiber im Bereich der
@@ -339,13 +336,7 @@ koordiniert die Tätigkeit der Ämter und legt für alle Geschäfte, die mehrere
 Ämter betreffen, die Federführung nach Rücksprache mit der Staatsschreiberin oder dem Staatsschreiber fest;1)
 behandelt alle Geschäfte, für die kein Amt innerhalb der Staatskanzlei zuständig ist, oder weist sie nach Rücksprache mit der Staatsschreiberin
 oder dem Staatsschreiber einem Amt zu;2)
-sorgt zusammen mit den zuständigen Ämtern für die Bearbeitung aller
-Fragen, die für die Staatskanzlei von grundsätzlicher Bedeutung sind; 3)
-sorgt unter Beizug der Ämter dafür, dass die Antworten auf parlamentarische Vorstösse fristgerecht vorbereitet werden, und überwacht den
-Vollzug überwiesener Motionen und Postulate;4)
 
-Die Buchstaben f bis l entsprechen den bisherigen Buchstaben d bis i
-Die Buchstaben f bis l entsprechen den bisherigen Buchstaben d bis i
 Die Buchstaben f bis l entsprechen den bisherigen Buchstaben d bis i
 Die Buchstaben f bis l entsprechen den bisherigen Buchstaben d bis i
 
@@ -353,9 +344,16 @@ Die Buchstaben f bis l entsprechen den bisherigen Buchstaben d bis i
 
 152.211
 
-l*
+i
 
-betreut unter Beizug der Ämter das Mitberichts- und Vernehmlassungsverfahren.1)
+sorgt zusammen mit den zuständigen Ämtern für die Bearbeitung aller
+Fragen, die für die Staatskanzlei von grundsätzlicher Bedeutung sind; 2)
+sorgt unter Beizug der Ämter dafür, dass die Antworten auf parlamentarische Vorstösse fristgerecht vorbereitet werden, und überwacht den
+Vollzug überwiesener Motionen und Postulate;3)
+betreut unter Beizug der Ämter das Mitberichts- und Vernehmlassungsverfahren.4)
+
+k
+l*
 
 Art. 11 *
 Amt für Ressourcen und politische Rechte (ARP) *
@@ -393,11 +391,13 @@ Amt für Sprachen- und Rechtsdienste (ASR)
 1
 Das Amt für Sprachen- und Rechtsdienste
 a
-
-1)
+2)
+3)
+4)
 
 ist zuständig für Fragen der Zweisprachigkeit des Kantons;
-
+Die Buchstaben f bis l entsprechen den bisherigen Buchstaben d bis i
+Die Buchstaben f bis l entsprechen den bisherigen Buchstaben d bis i
 Die Buchstaben f bis l entsprechen den bisherigen Buchstaben d bis i
 
 152.211
@@ -407,7 +407,7 @@ b
 
 betreut die Zusammenarbeit der Kantonsverwaltung mit den durch das
 Gesetz vom 13. September 2004 über das Sonderstatut des Berner Juras
-und über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel (Sonderstatutsgesetz, SStG1)) eingesetzten Organen und
+und über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel (Sonderstatutsgesetz, SStG4)) eingesetzten Organen und
 führt die Generalsekretariate des Bernjurassischen Rats und des Rats für
 französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks
 Biel;
@@ -441,7 +441,7 @@ Der Dienst für begleitende Rechtsetzung, jurassische Angelegenheiten und
 Zweisprachigkeit erfüllt seine Aufgaben fachlich selbständig und unabhängig,
 soweit diese den Bereich der begleitenden Rechtsetzung betreffen. *
 
-1)
+4)
 
 BSG 102.1
 
@@ -1172,6 +1172,8 @@ Beschluss
 08.06.2016
 08.06.2016
 08.06.2016
+09.11.2016
+09.11.2016
 
 16
 Inkrafttreten
@@ -1209,6 +1211,8 @@ Inkrafttreten
 01.08.2016
 01.08.2016
 01.08.2016
+01.01.2017
+01.01.2017
 
 Element
 Art. 16 Abs. 1, b
@@ -1245,6 +1249,8 @@ Art. 6 Abs. 1
 Art. 6a
 Art. 10a
 Art. 15 Abs. 4
+Art. 1 Abs. 2, m
+Art. 1 Abs. 2, n
 
 Änderung
 geändert
@@ -1281,6 +1287,8 @@ geändert
 eingefügt
 Titel geändert
 geändert
+geändert
+eingefügt
 
 BAG-Fundstelle
 14-28
@@ -1317,6 +1325,8 @@ BAG-Fundstelle
 16-041
 16-041
 16-041
+16-074
+16-074
 
 17
 
@@ -1331,6 +1341,8 @@ Art. 1 Abs. 2, e
 Art. 1 Abs. 2, g
 Art. 1 Abs. 2, l
 Art. 1 Abs. 2, m
+Art. 1 Abs. 2, m
+Art. 1 Abs. 2, n
 Art. 2
 Art. 2
 Art. 2 Abs. 1
@@ -1364,8 +1376,6 @@ Art. 7 Abs. 2, g
 Art. 7 Abs. 3
 Art. 7 Abs. 4
 Art. 8 Abs. 1, g
-Art. 8 Abs. 1, i
-Art. 8 Abs. 1, k
 
 Beschluss
 18.10.1995
@@ -1375,6 +1385,8 @@ Beschluss
 19.02.2014
 05.11.2014
 19.02.2014
+09.11.2016
+09.11.2016
 19.02.2014
 20.01.2016
 19.02.2014
@@ -1408,8 +1420,6 @@ Beschluss
 19.02.2014
 19.02.2014
 19.02.2014
-19.02.2014
-19.02.2014
 
 Inkrafttreten
 01.01.1996
@@ -1419,6 +1429,8 @@ Inkrafttreten
 01.03.2014
 01.01.2015
 01.06.2014
+01.01.2017
+01.01.2017
 01.03.2014
 01.03.2016
 01.03.2014
@@ -1452,8 +1464,6 @@ Inkrafttreten
 01.03.2014
 01.03.2014
 01.06.2014
-01.06.2014
-01.06.2014
 
 Änderung
 Erstfassung
@@ -1463,6 +1473,8 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+eingefügt
 Titel geändert
 Titel geändert
 geändert
@@ -1495,8 +1507,6 @@ geändert
 aufgehoben
 geändert
 geändert
-aufgehoben
-aufgehoben
 aufgehoben
 
 BAG-Fundstelle
@@ -1507,6 +1517,8 @@ BAG-Fundstelle
 14-28
 14-109
 14-28
+16-074
+16-074
 14-28
 16-007
 14-28
@@ -1540,11 +1552,11 @@ BAG-Fundstelle
 14-28
 14-28
 14-28
-14-28
-14-28
 
 152.211
 Element
+Art. 8 Abs. 1, i
+Art. 8 Abs. 1, k
 Art. 8 Abs. 1, n
 Art. 9 Abs. 2
 Art. 10
@@ -1588,11 +1600,11 @@ Art. 12 Abs. 1, e
 Art. 12 Abs. 1, l
 Art. 12 Abs. 1, m
 Art. 12 Abs. 1, n
-Art. 12 Abs. 1, o
-Art. 12 Abs. 1, p
 
 18
 Beschluss
+19.02.2014
+19.02.2014
 19.02.2014
 15.11.2006
 19.02.2014
@@ -1636,10 +1648,10 @@ Beschluss
 19.02.2014
 19.02.2014
 19.02.2014
-19.02.2014
-19.02.2014
 
 Inkrafttreten
+01.06.2014
+01.06.2014
 01.06.2014
 01.01.2007
 01.03.2014
@@ -1683,10 +1695,10 @@ Inkrafttreten
 01.03.2014
 01.03.2014
 01.03.2014
-01.03.2014
-01.03.2014
 
 Änderung
+aufgehoben
+aufgehoben
 eingefügt
 geändert
 Titel geändert
@@ -1730,10 +1742,10 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
 
 BAG-Fundstelle
+14-28
+14-28
 14-28
 07-10
 14-28
@@ -1777,11 +1789,11 @@ BAG-Fundstelle
 14-28
 14-28
 14-28
-14-28
-14-28
 
 19
 Element
+Art. 12 Abs. 1, o
+Art. 12 Abs. 1, p
 Art. 12 Abs. 2
 Art. 13
 Art. 13 Abs. 1
@@ -1820,6 +1832,8 @@ Anhang 1
 152.211
 Beschluss
 19.02.2014
+19.02.2014
+19.02.2014
 02.07.2008
 02.07.2008
 03.11.2004
@@ -1856,6 +1870,8 @@ Beschluss
 
 Inkrafttreten
 01.03.2014
+01.03.2014
+01.03.2014
 01.08.2008
 01.08.2008
 01.01.2005
@@ -1891,6 +1907,8 @@ Inkrafttreten
 01.03.2016
 
 Änderung
+eingefügt
+eingefügt
 geändert
 Titel geändert
 geändert
@@ -1927,6 +1945,8 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+14-28
+14-28
 14-28
 08-73
 08-73
