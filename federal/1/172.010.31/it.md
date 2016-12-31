@@ -5,442 +5,203 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/5050_5050_5050"
 title: "Legge federale del 24 marzo 1995 sullo statuto e sui compiti dell'Istituto federale della proprietà intellettuale (LIPI)"
 short: "LIPI"
 lang: "it"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/5050_5050_5050/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-5050_5050_5050-20080801-it-pdf-a.pdf"
-format: "pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/5050_5050_5050/20170101/it/xml/fedlex-data-admin-ch-eli-cc-1995-5050_5050_5050-20170101-it-xml-5.xml"
+format: "akn"
 ---
 
-Legge federale
-sullo statuto e sui compiti dell’Istituto federale
-della proprietà intellettuale
-
 172.010.31
+
+Legge federale<br>sullo statuto e sui compiti dell’Istituto federale<br>della proprietà intellettuale
 
 (LIPI)
-del 24 marzo 1995 (Stato 1° agosto 2008)
+
+del 24 marzo 1995 (Stato 1° gennaio 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
-visti gli articoli 64 e 85 numero 1 della Costituzione federale1,2
-visto il messaggio del Consiglio federale del 30 maggio 19943,
+
+visto l’articolo 122 della Costituzione federale[^1];[^2]<br>visto il messaggio del Consiglio federale del 30 maggio 1994[^3],
+
 decreta:
 
-Sezione 1: Organizzazione e compiti
-Art. 1
+# Sezione 1: Organizzazione e compiti
 
-Organizzazione
+###### Art. 1 Organizzazione
 
-1 L’Istituto federale della proprietà intellettuale (Istituto) è uno stabilimento di diritto
+<sup>1</sup> L’Istituto federale della proprietà intellettuale (IPI)[^4] è uno stabilimento di diritto pubblico della Confederazione con personalità giuridica.
 
-pubblico della Confederazione con personalità giuridica.
-2 L’Istituto è autonomo a livello di organizzazione e gestione; esso tiene una conta-
+<sup>2</sup> L’IPI è autonomo a livello di organizzazione e gestione; esso tiene una contabilità propria.
 
-bilità propria.
-3 L’Istituto è gestito in base a principi economico-aziendali.
+<sup>3</sup> L’IPI è gestito in base a principi economico-aziendali.
 
-Art. 2
+###### Art. 2 Compiti
 
-Compiti
+<sup>1</sup>
 
-1 L’Istituto adempie i seguenti compiti:
+L’IPI adempie i seguenti compiti:
 
-a.4 cura la preparazione e l’esecuzione di atti legislativi concernenti i brevetti
-d’invenzione, la protezione di design, i diritti d’autore e diritti affini, le
-topografie di semi-conduttori, i marchi e le indicazioni di provenienza, gli
-stemmi e altri segni pubblici nonché di altri atti legislativi in materia di proprietà intellettuale sempre che non siano di competenza di altre unità amministrative della Confederazione;
+- a.[^5] cura la preparazione e l’esecuzione di atti legislativi concernenti i brevetti d’invenzione, la protezione di design, i diritti d’autore e diritti affini, le topografie di semi-conduttori, i marchi e le indicazioni di provenienza, gli stemmi e altri segni pubblici nonché di altri atti legislativi in materia di proprietà intellettuale sempre che non siano di competenza di altre unità amministrative della Confederazione;
+- b. esegue, in base alla legislazione speciale, gli atti di cui alla lettera a nonché i trattati internazionali in materia di proprietà intellettuale;
+- c. offre la sua consulenza al Consiglio federale e alle altre autorità federali su questioni economiche generali per quanto riguarda la proprietà intellettuale;
+- d. rappresenta la Svizzera, se necessario d’intesa con altre unità amministrative della Confederazione, nell’ambito di organizzazioni o accordi internazionali nel settore della proprietà intellettuale;
+- e. collabora nell’ambito della rappresentanza della Svizzera presso altre organizzazioni o altri accordi internazionali, sempre che questi riguardino la proprietà intellettuale;
+- f. partecipa alla cooperazione tecnica nell’ambito della proprietà intellettuale;
+- g. fornisce, nel suo settore di competenze, prestazioni di servizi sulla base del diritto privato; in particolare diffonde informazioni sui sistemi di protezione dei beni immateriali e sullo stato della tecnica.
 
-RU 1995 5050
-1
-[CS 1 3]. A queste disposizioni corrispondono ora gli art. 122 e 164 cpv. 1 lett. g della
-Costituzione federale del 18 aprile 1999 (RS 101).
-2
-Nuovo testo giusta il n. II 2 dell’all. alla L del 5 ott. 2001 sul design, in vigore dal
-1° lug. 2002 (RS 232.12).
-3
-FF 1994 III 873
-4
-Nuovo testo giusta il n. II 2 dell’all. alla L del 5 ott. 2001 sul design, in vigore dal
-1° lug. 2002 (RS 232.12).
+<sup>2</sup> Il Consiglio federale può assegnare altri compiti all’IPI; gli articoli 13 e 14 sono applicabili.[^6]
 
-1
+<sup>3</sup> L’IPI collabora con l’Organizzazione europea dei brevetti, con altre organizzazioni internazionali nonché con organizzazioni svizzere ed estere.
 
-172.010.31
+<sup>3bis</sup> Nell’adempimento dei compiti di cui al capoverso 1 lettera f, l’IPI può concludere trattati internazionali di portata limitata. Coordina detti trattati con le altre autorità federali attive nel settore della cooperazione internazionale.[^7]
 
-Organizzazione dell'Amministrazione federale
+<sup>4</sup> Esso può avvalersi, dietro compenso, di prestazioni di servizi di altre unità amministrative della Confederazione.
 
-b.
+# Sezione 2: Organi e personale
 
-esegue, in base alla legislazione speciale, gli atti di cui alla lettera a nonché i
-trattati internazionali in materia di proprietà intellettuale;
+###### Art. 3 Organi
 
-c.
+<sup>1</sup>
 
-offre la sua consulenza al Consiglio federale e alle altre autorità federali su
-questioni economiche generali per quanto riguarda la proprietà intellettuale;
+Gli organi dell’IPI sono:
 
-d.
+- a. il Consiglio d’Istituto;
+- b. il direttore;
+- c. l’organo di revisione.
 
-rappresenta la Svizzera, se necessario d’intesa con altre unità amministrative
-della Confederazione, nell’ambito di organizzazioni o accordi internazionali
-nel settore della proprietà intellettuale;
+<sup>2</sup> Essi vengono designati dal Consiglio federale.
 
-e.
+###### Art. 4 Consiglio d’Istituto
 
-collabora nell’ambito della rappresentanza della Svizzera presso altre organizzazioni o altri accordi internazionali, sempre che questi riguardino la proprietà intellettuale;
+<sup>1</sup> Il Consiglio d’Istituto si compone del presidente e di otto altri membri.
 
-f.
+<sup>2</sup> Approva il rapporto di gestione, il conto d’esercizio e il preventivo dell’IPI.
 
-partecipa alla cooperazione tecnica nell’ambito della proprietà intellettuale;
+<sup>3</sup> Presenta al Consiglio federale una domanda d’approvazione riguardante il regolamento delle tasse.[^8]
 
-g.
+<sup>4</sup> Determina la composizione della direzione.
 
-fornisce, nel suo settore di competenze, prestazioni di servizi sulla base del
-diritto privato; in particolare diffonde informazioni sui sistemi di protezione
-dei beni immateriali e sullo stato della tecnica.
+<sup>5</sup> L’articolo 6*a* capoversi 1–5 della legge del 24 marzo 2000[^9] sul personale federale si applica per analogia all’onorario dei membri del Consiglio d’Istituto e alle altre condizioni contrattuali convenute con queste persone.[^10]
 
-2 Il Consiglio federale può assegnare altri compiti all’Istituto; gli articoli 13 e 14
-sono applicabili.5
-3 L’Istituto collabora con l’Organizzazione europea dei brevetti, con altre organiz-
+###### Art. 5 Direttore
 
-zazioni internazionali nonché con organizzazioni svizzere ed estere.
-4 Esso può avvalersi, dietro compenso, di prestazioni di servizi di altre unità ammi-
+<sup>1</sup> Nell’esecuzione dei compiti derivanti dalla sovranità, il direttore è vincolato alle direttive del Consiglio federale o del Dipartimento competente; sono salvi l’articolo 1 capoverso 2 e la legislazione speciale.
 
-nistrative della Confederazione.
+<sup>2</sup> Il direttore, a capo della direzione, fornisce all’autorità di vigilanza un rapporto annuale sull’attività dell’IPI.
 
-Sezione 2: Organi e personale
-Art. 3
+###### Art. 6 Organo di revisione
 
-Organi
+L’organo di revisione verifica la contabilità e redige un rapporto all’attenzione del Consiglio d’Istituto.
 
-1 Gli organi dell’Istituto sono:
+###### Art. 7 Gestione
 
-a.
+<sup>1</sup> La direzione è responsabile della gestione dell’IPI sempre che, conformemente agli articoli 4 o 8 capoverso 3, ciò non sia espressamente di competenza del Consiglio d’Istituto.
 
-il consiglio d’istituto;
+<sup>2</sup> Essa allestisce ogni anno il rapporto di gestione, il conto d’esercizio e il preventivo.
 
-b.
+###### Art. 8 Personale
 
-il direttore;
+<sup>1</sup> L’IPI assume il suo personale in base a norme di diritto pubblico; il Consiglio federale emana le necessarie prescrizioni.
 
-c.
+<sup>2</sup> Nell’assunzione del personale l’IPI gode di ampie competenze.
 
-l’organo di revisione.
+<sup>3</sup> Le condizioni d’assunzione dei membri della direzione sono fissate dal Consiglio d’Istituto. L’articolo 6*a*capoversi 1–5 della legge del 24 marzo 2000[^11] sul personale federale si applica per analogia.[^12]
 
-2 Essi vengono designati dal Consiglio federale.
-3 Presenta al Consiglio federale una domanda d’approvazione riguardante il regola-
+# Sezione 3: Vigilanza
 
-mento delle tasse.6
-Art. 4
+###### Art. 9
 
-Consiglio d’istituto
+<sup>1</sup> L’IPI è sottoposto alla vigilanza del Consiglio federale.
 
-1 Il consiglio d’istituto si compone del presidente e di otto altri membri.
-2 Approva il rapporto di gestione, il conto d’esercizio e il preventivo dell’Istituto.
-5
-6
+<sup>2</sup> Sono salve le attribuzioni legali del Controllo federale delle finanze, nonché l’alta vigilanza del Parlamento sull’amministrazione.
 
-2
+# Sezione 4: Pianificazione e finanziamento
 
-Nuovo testo giusta il n. I 1 della LF del 17 giu. 2005 sul programma di sgravio 2004,
-in vigore dal 1° gen. 2006 (RU 2005 5427 5431; FF 2005 659).
-Intrototto dal n. I 1 della LF del 17 giu. 2005 sul programma di sgravio 2004, in vigore
-dal 1° gen. 2006 (RU 2005 5427 5431; FF 2005 659).
+###### Art. 10 Pianificazione
 
-Statuto e compiti dell'Istituto federale della proprietà intellettuale
+La pianificazione dell’IPI per quanto riguarda l’esercizio e l’evoluzione ha luogo segnatamente con i seguenti strumenti:
 
-172.010.31
+- a. il piano direttivo;
+- b. una pianificazione quadriennale permanente;
+- c. il preventivo annuale.
 
-3 Presenta al Consiglio federale una domanda d’approvazione riguardante il regola-
+###### Art. 11 Tesoreria
 
-mento delle tasse.7
-4 Determina la composizione della direzione.
-5 L’articolo 6a capoversi 1–5 della legge del 24 marzo 20008 sul personale federale
+<sup>1</sup> L’IPI dispone di un conto corrente presso la Confederazione.
 
-si applica per analogia all’onorario dei membri del consiglio d’istituto e alle altre
-condizioni contrattuali convenute con queste persone.9
-Art. 5
+<sup>2</sup> La Confederazione accorda all’IPI prestiti a tassi d’interesse di mercato per assicurargli la liquidità.
 
-Direttore
+<sup>3</sup> L’IPI investe il denaro eccedente presso la Confederazione a tassi d’interesse di mercato.
 
-1 Nell’esecuzione dei compiti derivanti dalla sovranità, il direttore è vincolato alle
+###### Art. 12[^13] Mezzi d’esercizio
 
-direttive del Consiglio federale o del Dipartimento competente; sono salvi l’articolo
-1 capoverso 2 e la legislazione speciale.
-2 Il direttore, a capo della direzione, fornisce all’autorità di vigilanza un rapporto
-annuale sull’attività dell’Istituto.
+I mezzi d’esercizio dell’IPI sono composti dalle tasse riscosse per l’esecuzione dei suoi compiti derivanti dalla sovranità dello Stato, nonché dalle rimunerazioni per prestazioni di servizi.
 
-Art. 6
+###### Art. 13 Tasse per attività in virtù della sovranità
 
-Organo di revisione
+<sup>1</sup> L’IPI riscuote tasse in relazione al rilascio e al mantenimento di titoli di protezione nell’ambito del diritto dei beni immateriali, alla tenuta e all’edizione di registri, al rilascio di autorizzazioni e alla sorveglianza sulle società di gestione nonché alle pubblicazioni prescritte legalmente.
 
-L’organo di revisione verifica la contabilità e redige un rapporto all’attenzione del
-consiglio d’istituto.
-Art. 7
+<sup>2</sup> …[^14]
 
-Gestione
+<sup>3</sup> Il regolamento delle tasse dell’IPI sottostà all’approvazione del Consiglio federale.
 
-1 La direzione è responsabile della gestione dell’Istituto sempre che, conformemente
+###### Art. 14 Rimunerazioni per prestazioni di servizi
 
-agli articoli 4 o 8 capoverso 3, ciò non sia espressamente di competenza del consiglio d’istituto.
-2 Essa allestisce ogni anno il rapporto di gestione, il conto d’esercizio e il preven-
+Le rimunerazioni per prestazioni di servizi dell’IPI sono fissate secondo il mercato; l’IPI rende note, di volta in volta, le tariffe valide.
 
-tivo.
-Art. 8
+###### Art. 15[^15]
 
-Personale
+###### Art. 16 Riserve
 
-1 L’Istituto assume il suo personale in base a norme di diritto pubblico; il Consiglio
+<sup>1</sup> L’utile dell’IPI viene utilizzato per costituire le riserve.
 
-federale emana le necessarie prescrizioni.
-2 Nell’assunzione del personale l’Istituto gode di ampie competenze.
+<sup>2</sup> Le riserve servono all’IPI per finanziare investimenti futuri; esse non devono superare un importo adeguato alle esigenze dell’IPI.
 
-7
-8
-9
+###### Art. 17 Esenzione fiscale
 
-Nuovo testo giusta il n. I 1 della LF del 17 giu. 2005 sul programma di sgravio 2004,
-in vigore dal 1° gen. 2006 (RU 2005 5427 5431; FF 2005 659).
-RS 172.220.1
-Introdotto dal n. I 1 della LF del 20 giu. 2003 sulla rimunerazione e su altre
-condizioni contrattuali convenute con i quadri di grado più elevato e i membri
-degli organi dirigenti di aziende e di stabilimenti della Confederazione, in vigore
-dal 1° feb. 2004 (RU 2004 297 300; FF 2002 6688 6705).
+<sup>1</sup> L’IPI gode dell’esenzione fiscale a livello federale, cantonale e comunale.
 
-3
+<sup>2</sup>
 
-172.010.31
+È salvo il diritto federale in materia di:
 
-Organizzazione dell'Amministrazione federale
+- a. imposta sul valore aggiunto su rimunerazioni di cui all’articolo 14;
+- b. imposta preventiva e tasse di bollo.
 
-3 Le condizioni d’assunzione dei membri della direzione sono fissate dal consiglio
+# Sezione 5: Referendum ed entrata in vigore[^16]
 
-d’istituto. L’articolo 6a capoversi 1–5 della legge del 24 marzo 200010 sul personale
-federale si applica per analogia.11
+###### Art. 18[^17]
 
-Sezione 3: Vigilanza
-Art. 9
-1 L’Istituto è sottoposto alla vigilanza del Consiglio federale.
-2 Sono salve le attribuzioni legali del Controllo federale delle finanze, nonché l’alta
+###### Art. 19 …[^18]
 
-vigilanza del Parlamento sull’amministrazione.
+<sup>1</sup> La presente legge sottostà al referendum facoltativo.
 
-Sezione 4: Pianificazione e finanziamento
-Art. 10
+<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Pianificazione
+Data dell’entrata in vigore:[^19] 1° gennaio 1996<br>art. 3 e 4 cpv. 1, 2 e 4: 15 novembre 1995<br>art. 4 cpv. 3 e 13 cpv. 3: 1° gennaio 1997
 
-La pianificazione dell’Istituto per quanto riguarda l’esercizio e l’evoluzione ha luogo
-segnatamente con i seguenti strumenti:
-a.
-
-il piano direttivo;
-
-b.
-
-una pianificazione quadriennale permanente;
-
-c.
-
-il preventivo annuale.
-
-Art. 11
-
-Tesoreria
-
-1 L’Istituto dispone di un conto corrente presso la Confederazione.
-2 La Confederazione accorda all’Istituto prestiti a tassi d’interesse di mercato per
-
-assicurargli la liquidità.
-3 L’Istituto investe il denaro eccedente presso la Confederazione a tassi d’interesse
-
-di mercato.
-Art. 1212
-
-Mezzi d’esercizio
-
-I mezzi d’esercizio dell’Istituto sono composti dalle tasse riscosse per l’esecuzione
-dei suoi compiti derivanti dalla sovranità dello Stato, nonché dalle rimunerazioni per
-prestazioni di servizi.
-
-10
-11
-
-12
-
-4
-
-RS 172.220.1
-Per. introdotto dal n. I 1 della LF del 20 giu. 2003 sulla rimunerazione e su altre
-condizioni contrattuali convenute con i quadri di grado più elevato e i membri degli
-organi dirigenti di aziende e di stabilimenti della Confederazione, in vigore dal
-1° feb. 2004 (RU 2004 297 300; FF 2002 6688 6705).
-Nuovo testo giusta il n. I 1 della LF del 17 giu. 2005 sul programma di sgravio 2004,
-in vigore dal 1° gen. 2006 (RU 2005 5427 5431; FF 2005 659).
-
-Statuto e compiti dell'Istituto federale della proprietà intellettuale
-
-Art. 13
-
-172.010.31
-
-Tasse per attività in virtù della sovranità
-
-1 L’Istituto riscuote tasse in relazione al rilascio e al mantenimento di titoli di prote-
-
-zione nell’ambito del diritto dei beni immateriali, alla tenuta e all’edizione di registri, al rilascio di autorizzazioni e alla sorveglianza sulle società di gestione nonché
-alle pubblicazioni prescritte legalmente.
-2 …13
-3 Il regolamento delle tasse dell’Istituto sottostà all’approvazione del Consiglio federale.
-
-Art. 14
-
-Rimunerazioni per prestazioni di servizi
-
-Le rimunerazioni per prestazioni di servizi dell’Istituto sono fissate secondo il mercato; l’Istituto rende note, di volta in volta, le tariffe valide.
-Art. 1514
-Art. 16
-
-Riserve
-
-1 L’utile dell’Istituto viene utilizzato per costituire le riserve.
-2 Le riserve servono all’Istituto per finanziare investimenti futuri; esse non devono
-
-superare un importo adeguato alle esigenze dell’Istituto.
-Art. 17
-
-Esenzione fiscale
-
-1 L’Istituto gode dell’esenzione fiscale a livello federale, cantonale e comunale.
-2 È salvo il diritto federale in materia di:
-
-a.
-
-imposta sul valore aggiunto su rimunerazioni di cui all’articolo 14;
-
-b.
-
-imposta preventiva e tasse di bollo.
-
-Sezione 5: Referendum ed entrata in vigore15
-Art. 1816
-
-13
-14
-15
-
-16
-
-Abrogato dal n. I 1 della LF del 17 giu. 2005 sul programma di sgravio 2004, con effetto
-dal 1° gen. 2006 (RU 2005 5427 5431; FF 2005 659).
-Abrogato dal n. I 1 della LF del 17 giu. 2005 sul programma di sgravio 2004, con effetto
-dal 1° gen. 2006 (RU 2005 5427 5431; FF 2005 659).
-Nuovo testo giusta il n. II 6 della LF del 20 mar. 2008 concernente l’aggiornamento
-formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437 3453;
-FF 2007 5575).
-Abrogato dal n. II 6 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
-
-5
-
-172.010.31
-Art. 19
-
-Organizzazione dell'Amministrazione federale
-
-…17
-
-1 La presente legge sottostà al referendum facoltativo.
-2 Il Consiglio federale ne determina l’entrata in vigore.
-
-Data dell’entrata in vigore:18 1° gennaio 1996
-art. 3 e 4 cpv. 1, 2 e 4: 15 novembre 1995
-art. 4 cpv. 3 e 13 cpv. 3: 1° gennaio 1997
-
-17
-18
-
-6
-
-Abrogato dal n. II 6 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
-DCF del 25 ott. 1995 (RU 1995 5054).
-
-Statuto e compiti dell'Istituto federale della proprietà intellettuale
-
-172.010.31
 Appendice
 
-Modificazione di altri atti legislativi
-1. La legge sull’organizzazione dell’amministrazione
-del 19 settembre 197819 è modificata come segue:
-Art. 58 cpv. 1 lett. c
-…
-Art. 58 cpv. 1 lett. e
-…
+# Modificazione di altri atti legislativi
 
-2. La legge federale del 28 agosto 199220 sulla protezione dei marchi e
-delle indicazioni di provenienza è modificata come segue:
-Art. 10 cpv. 2 e 4
-2…
-4 Abrogato
+…[^20]
 
-Art. 28 cpv. 3 e 4
-3…
-4 Abrogato
-
-Art. 40
-Abrogato
-Art. 41 cpv. 2
-…
-Art. 43 cpv. 2
-Abrogato
-
-19
-
-20
-
-[RU 1979 114, 1983 170 931 art. 59 n. 2, 1985 699, 1987 226 n. II 2 808, 1989 2116,
-1990 3 art. 1 1530 n. II 1 1587 art. 1, 1991 362 n. I, 1992 2 art. 1 288 allegato n. 2 510
-581 allegato n. 2, 1993 1770, 1995 978 4093 allegato n. 2 4362 art. 1, 1996 546 allegato
-n. 1 1486 1498 allegato n. 1. RU 1997 2022 art. 63]
-RS 232.11. Le modificazioni qui appresso sono state inserite nella LF menzionata.
-
-7
-
-172.010.31
-
-Organizzazione dell'Amministrazione federale
-
-Art. 45 cpv. 2
-…
-
-3. La legge federale del 30 marzo 190021 sui disegni e modelli industriali
-è modificata come segue:
-Art. 10 cpv. 1 e 2
-1…
-2 Abrogato
-
-Art. 15 cpv. 2 n. 2
-…
-Art. 22 cpv. 2
-Abrogato
-
-4. La legge federale del 25 giugno 195422 sui brevetti d’invenzione
-è modificata come segue:
-Art. 41
-…
-Art. 42–44
-Abrogati
-Art. 48 cpv. 1 lett. a
-…
-Art. 49 cpv. 3 e 4, art. 55a, art. 59a cpv. 2, art. 96 cpv. 1bis, art. 97 lett. c, art. 98
-cpv. 2, art. 105 cpv. 2 e art. 119
-Abrogati
-
-21
-22
-
-8
-
-[CS 2 873; RU 1956 805, 1962 459, 1988 1776 allegato n. I lett. f, 1992 288 allegato
-n. 9, 1995 1784. RU 2002 1456 allegato n. I]
-RS 232.14. Le modificazioni qui appresso sono state inserite nella LF menzionata
+[^1]: RS 101
+[^2]: Nuovo testo giusta il n. 1 dell’all. alla LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^3]: FF 1994 III 873
+[^4]: Nuova espr. giusta il n. 1 dell’all. alla LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425). Di detta mod. è tenuto conto in tutto il presente testo.
+[^5]: Nuovo testo giusta il n. II 2 dell’all. alla L del 5 ott. 2001 sul design, in vigore dal 1° lug. 2002 (RU 2002 1456; FF 2000 2432).
+[^6]: Nuovo testo giusta il n. I 1 della LF del 17 giu. 2005 sul programma di sgravio 2004, in vigore dal 1° gen. 2006 (RU 2005 5427; FF 2005 659).
+[^7]: Introdotto dal n. 1 dell’all. alla LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^8]: Nuovo testo giusta il n. I 1 della LF del 17 giu. 2005 sul programma di sgravio 2004, in vigore dal 1° gen. 2006 (RU 2005 5427; FF 2005 659).
+[^9]: RS 172.220.1
+[^10]: Introdotto dal n. I 1 della LF del 20 giu. 2003 sulla rimunerazione e su altre condizioni contrattuali convenute con i quadri di grado più elevato e i membri degli organi dirigenti di aziende e di stabilimenti della Confederazione, in vigore dal 1° feb. 2004 (RU 2004 297; FF 2002 6688 6705).
+[^11]: RS 172.220.1
+[^12]: Per. introdotto dal n. I 1 della LF del 20 giu. 2003 sulla rimunerazione e su altre condizioni contrattuali convenute con i quadri di grado più elevato e i membri degli organi dirigenti di aziende e di stabilimenti della Confederazione, in vigore dal 1° feb. 2004 (RU 2004 297; FF 2002 6688 6705).
+[^13]: Nuovo testo giusta il n. I 1 della LF del 17 giu. 2005 sul programma di sgravio 2004, in vigore dal 1° gen. 2006 (RU 2005 5427; FF 2005 659).
+[^14]: Abrogato dal n. I 1 della LF del 17 giu. 2005 sul programma di sgravio 2004, con effetto dal 1° gen. 2006 (RU 2005 5427; FF 2005 659).
+[^15]: Abrogato dal n. I 1 della LF del 17 giu. 2005 sul programma di sgravio 2004, con effetto dal 1° gen. 2006 (RU 2005 5427; FF 2005 659).
+[^16]: Nuovo testo giusta il n. II 6 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
+[^17]: Abrogato dal n. II 6 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
+[^18]: Abrogato dal n. II 6 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
+[^19]: DCF del 25 ott. 1995.
+[^20]: Le mod. possono essere consultate alla RU 1995 5050.
