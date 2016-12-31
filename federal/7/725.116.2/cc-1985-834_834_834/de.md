@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1985/834_834_834"
 title: "Bundesgesetz vom 22. März 1985 über die Verwendung der zweckgebundenen Mineralölsteuer und weiterer für den Strassen- und Luftverkehr zweckgebundener Mittel (MinVG)"
 short: "MinVG"
 lang: "de"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/834_834_834/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-834_834_834-20160701-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/834_834_834/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-834_834_834-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Mineralölsteuer und der Nationalstrassenabgabe 1
 725.116.2
 
 (MinVG)2
-vom 22. März 1985 (Stand am 1. Juli 2016)
+vom 22. März 1985 (Stand am 1. Januar 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 823, 834 und 865 der Bundesverfassung6,7
@@ -1071,10 +1071,7 @@ e.
 Beobachtung und Ermittlung der Auswirkungen des Luftverkehrs auf die
 Umwelt;
 
-f.
-
-Entwicklung umweltschonender Flugverfahren sowie Aus- und Weiterbildung zu deren Anwendung;
-
+f.66 Entwicklung umweltschonender Flugverfahren sowie Aus- und Weiterbildung zu deren Anwendung;
 g.
 
 Massnahmen für den ökologischen Ausgleich auf Flugplätzen.
@@ -1086,6 +1083,8 @@ Abwehr widerrechtlicher Handlungen
 Der Bund kann Beiträge an die folgenden Massnahmen zur Abwehr widerrechtlicher
 Handlungen gegen den Luftverkehr gewähren:
 
+66
+
 16
 
 a.
@@ -1096,6 +1095,13 @@ b.
 
 Massnahmen zum Schutz von Infrastrukturanlagen oder Luftfahrzeugen gegen physische oder elektronische Einwirkungen;
 
+Die Änd. gemäss BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit
+1. Jan. 2017, betrifft nur den französischen und den italienischen Text (AS 2016 689;
+BBl 2013 3729).
+
+Verwendung der zweckgebundenen Mineralölsteuer
+und der Nationalstrassenabgabe. BG
+
 c.
 
 Ausbildung von Sicherheitspersonal auf Flugplätzen;
@@ -1103,9 +1109,6 @@ Ausbildung von Sicherheitspersonal auf Flugplätzen;
 d.
 
 Forschung, Entwicklung und Qualitätssicherung.
-
-Verwendung der zweckgebundenen Mineralölsteuer
-und der Nationalstrassenabgabe. BG
 
 Art. 37f
 
@@ -1136,7 +1139,7 @@ e.
 
 die Aus- und Weiterbildung.
 
-4. Titel: Schlussbestimmungen66
+4. Titel: Schlussbestimmungen67
 Art. 38
 
 Vollzug
@@ -1149,28 +1152,27 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 1.
 
-der Bundesbeschluss vom 23. Dezember 195967 über die Verwendung des
+der Bundesbeschluss vom 23. Dezember 195968 über die Verwendung des
 für den Strassenbau bestimmten Anteils am Treibstoffzollertrag;
 
 2.
 
-der Bundesbeschluss vom 17. März 197268, über die Finanzierung der Nationalstrassen;
+der Bundesbeschluss vom 17. März 197269, über die Finanzierung der Nationalstrassen;
 
 3.
 
-der Bundesbeschluss vom 21. Februar 196469 über Beiträge an die Aufhebung oder Sicherung von Niveauübergängen.
+der Bundesbeschluss vom 21. Februar 196470 über Beiträge an die Aufhebung oder Sicherung von Niveauübergängen.
 
 Art. 40
 
 Änderung bisherigen Rechts
 
-…70
-
-66
+…71
 67
 68
 69
 70
+71
 
 Ursprünglich 8. Kap.
 [AS 1960 368, 1962 5 Art. 4, 1972 596, 1977 2249 Ziff. I 822, 1984 1122 Art. 66 Ziff. 2]
@@ -1189,7 +1191,7 @@ Verkehrswege
 
 1 Dieses Gesetz ist rückwirkend anzuwenden auf den Zeitpunkt des Inkrafttretens
 
-der Artikel 36bis Absatz 4 und 36ter der Bundesverfassung71 für folgende Beiträge an
+der Artikel 36bis Absatz 4 und 36ter der Bundesverfassung72 für folgende Beiträge an
 die Kantone:
 a.
 
@@ -1209,18 +1211,18 @@ BV).
 2 Auf die Verzinsung der seit dem Inkrafttreten der Artikel 36bis und 36ter der Bundesverfassung den Kantonen zur Wahrung des Besitzstandes vorgeschossenen
 Beträge wird verzichtet; die Vorschüsse werden mit der Rückstellung verrechnet.
 
-Art. 41a72
+Art. 41a73
 
 Übergangsbestimmung zur Änderung vom 19. März 1999
 
 Das neue Recht gilt für alle Beitragsverpflichtungen (Grund-, Teil- und Folgezusicherungen), die nach seinem Inkrafttreten eingegangen werden.
-Art. 41b73
+Art. 41b74
 
 Übergangsbestimmungen zur Änderung vom 6. Oktober 2006
 
 1 Überlagert
 
-die Realisierung von Ausbau- und Unterhaltsvorhaben an Nationalstrassen den Zeitpunkt des Inkrafttretens der Änderung vom 6. Oktober 200674,
+die Realisierung von Ausbau- und Unterhaltsvorhaben an Nationalstrassen den Zeitpunkt des Inkrafttretens der Änderung vom 6. Oktober 200675,
 so gilt für die bis dahin aufgelaufenen Aufwendungen das bisherige Recht.
 
 2 Die Kosten des Ausbaus von Infrastrukturen, die dem Management und der Kon-
@@ -1237,11 +1239,11 @@ ihnen zustehenden Globalbeitrag liegt.
 5 Der Bund kann sich an den Kosten der Sozialpläne der Kantone beteiligen, die sich
 
 als Folge der veränderten Zuständigkeiten im Bereich der Nationalstrassen ergeben.
-71
 72
 73
-
 74
+
+75
 
 18
 

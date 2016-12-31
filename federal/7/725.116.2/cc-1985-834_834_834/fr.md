@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1985/834_834_834"
 title: "Loi fédérale du 22 mars 1985 concernant l'utilisation de l'impôt sur les huiles minérales à affectation obligatoire et des autres moyens affectés à la circulation routière et au trafic aérien (LUMin)"
 short: "LUMin"
 lang: "fr"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/834_834_834/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-834_834_834-20160701-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/834_834_834/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-834_834_834-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ de la redevance autoroutière1
 725.116.2
 
 (LUMin)2
-du 22 mars 1985 (Etat le 1er juillet 2016)
+du 22 mars 1985 (Etat le 1er janvier 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 823, 834 et 865 de la Constitution6,7
@@ -58,17 +58,17 @@ Nouvelle teneur selon le ch. I de la LF du 18 mars 2011, en vigueur depuis le
 Abréviation introduite par le ch. I de la LF du 19 mars 1999, en vigueur depuis le
 1er janv. 2000 (RO 1999 2202; FF 1998 4689).
 3
-Cette disp. correspond à l’art. 37 de la Cst. du 29 mai 1874 (RO 1958 800).
+Cette disp. correspond à l’art. 37 de la Cst. du 29 mai 1874 (RO 1958 800)
 4
-Cette disp. correspond à l’art. 36bis de la Cst. du 29 mai 1874 (RO 1958 800, 1983 444).
+Cette disp. correspond à l’art. 36bis de la Cst. du 29 mai 1874 (RO 1958 800, 1983 444)
 5
-Cette disp. correspond à l’art. 36ter de la Cst. du 29 mai 1874 (RO 1983 444, 1996 1491).
+Cette disp. correspond à l’art. 36ter de la Cst. du 29 mai 1874 (RO 1983 444, 1996 1491)
 6
 RS 101
 7
 Nouvelle teneur selon le ch. II 17 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641)
 8
 FF 1984 I 993
 9
@@ -1150,10 +1150,10 @@ e.
 
 observation et appréciation des effets du trafic aérien sur l’environnement;
 
-f.
+f.66
 
 développement de procédures de vol respectueuses de l’environnement, ainsi
-que formation et perfectionnement en vue de leur application;
+que formation et formation continue en vue de leur application;
 
 g.
 
@@ -1207,9 +1207,15 @@ d.
 
 aux frais de développement de systèmes techniques;
 
-e.
+e.67 aux frais de formation et de formation continue.
 
-aux frais de formation et de perfectionnement.
+66
+67
+
+Nouvelle teneur selon le ch. 25 de l’annexe à la LF du 20 juin 2014 sur la formation
+continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689; FF 2013 3265).
+Nouvelle teneur selon le ch. 25 de l’annexe à la LF du 20 juin 2014 sur la formation
+continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689; FF 2013 3265).
 
 17
 
@@ -1219,7 +1225,7 @@ Routes et autres voies de transport et communication
 
 Titre 4
 
-Dispositions finales66
+Dispositions finales68
 
 Art. 38
 
@@ -1235,29 +1241,29 @@ Abrogation de dispositions en vigueur
 Sont abrogés:
 1.
 
-l’arrêté fédéral du 23 décembre 1959 concernant l’emploi de la part du produit des droits d’entrée sur les carburants destinée aux constructions routières67;
+l’arrêté fédéral du 23 décembre 1959 concernant l’emploi de la part du produit des droits d’entrée sur les carburants destinée aux constructions routières69;
 
 2.
 
-l’arrêté fédéral du 17 mars 1972 concernant le financement des routes nationales68;
+l’arrêté fédéral du 17 mars 1972 concernant le financement des routes nationales70;
 
 3.
 
 l’arrêté fédéral du 21 février 1964 concernant des contributions aux frais de
-suppression de passages à niveau ou l’adoption de mesures de sécurité69.
+suppression de passages à niveau ou l’adoption de mesures de sécurité71.
 
 Art. 40
 
 Modification de dispositions en vigueur
 
-…70
+…72
 Art. 41
 
 Dispositions transitoires
 
 1 La présente loi doit être appliquée, avec effet rétroactif, lors de l’entrée en vigueur
 
-des art. 36bis, al. 4, et 36ter de la constitution71 concernant les contributions suivantes
+des art. 36bis, al. 4, et 36ter de la constitution73 concernant les contributions suivantes
 aux cantons:
 a.
 
@@ -1276,12 +1282,12 @@ let. f, cst.).
 2 La Confédération renonce à exiger le service des intérêts sur les montants qui ont
 
 été avancés aux cantons depuis l’entrée en vigueur des art. 36bis et 36ter pour sauvegarder leurs droits acquis; les avances sont imputées sur la provision.
-66
-67
 68
 69
 70
 71
+72
+73
 
 18
 
@@ -1296,7 +1302,7 @@ et 131, al. 1, let. e, et al. 2 de la Constitution du 18 avr. 1999 (RS 101).
 Utilisation de l’impôt sur les huiles minérales à affectation obligatoire et
 de la redevance autoroutière. LF
 
-Art. 41a72
+Art. 41a74
 
 725.116.2
 
@@ -1304,13 +1310,13 @@ Disposition transitoire de la modification du 19 mars 1999
 
 Le nouveau droit s’applique à tous les engagements pour le versement de contributions (subventions de base, partielles et complémentaires) pris après son entrée en
 vigueur.
-Art. 41b73
+Art. 41b75
 
 Disposition transitoire de la modification du 6 octobre 2006
 
 1 Si la réalisation de projets d’aménagement et d’entretien sur les routes nationales
 
-se prolonge au-delà de l’entrée en vigueur de la modification du 6 octobre 200674,
+se prolonge au-delà de l’entrée en vigueur de la modification du 6 octobre 200676,
 l’ancien droit s’applique aux dépenses accumulées jusqu’au moment de l’entrée en
 vigueur.
 2 Les frais d’aménagement d’infrastructures servant à gérer et à contrôler le trafic
@@ -1338,10 +1344,10 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Elle prend effet le 1er janvier 1985.
 
-72
-73
-
 74
+75
+
+76
 
 Introduit par le ch. I 7 de la LF du 19 mars 1999 sur le programme de stabilisation 1998,
 en vigueur depuis le 1er sept. 1999 (RO 1999 2374 2385; FF 1999 3).
