@@ -4,193 +4,146 @@ sr: "916.131.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/722"
 title: "Verordnung vom 23. Oktober 2013 über Massnahmen zur Verwertung von Obst (Obstverordnung)"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/722/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-722-20140101-de-pdf-a.pdf"
-format: "pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/722/20170101/de/xml/fedlex-data-admin-ch-eli-cc-2013-722-20170101-de-xml-2.xml"
+format: "akn"
 ---
 
-Verordnung
-über Massnahmen zur Verwertung von Obst
-
 916.131.11
+
+Verordnung<br>über Massnahmen zur Verwertung von Obst
 
 (Obstverordnung)
-vom 23. Oktober 2013 (Stand am 1. Januar 2014)
+
+vom 23. Oktober 2013 (Stand am 1. Januar 2017)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 177 Absatz 1 und 185 Absatz 3 des Landwirtschaftsgesetzes
-vom 29. April 19981,
+
+gestützt auf die Artikel 177 Absatz 1 und 185 Absatz 3 des Landwirtschaftsgesetzes vom 29. April 1998[^1],
+
 verordnet:
-Art. 1
 
-Beiträge für die Lagerung der betriebsbezogenen Marktreserve
+###### Art. 1 Beiträge für die Lagerung der betriebsbezogenen Marktreserve
 
-1 Beiträge können gewährt werden an die Lager- und Kapitalzinskosten für die
+<sup>1</sup> Beiträge können gewährt werden an die Lager- und Kapitalzinskosten für die Lagerung der betriebsbezogenen Marktreserve in Form von Apfel- und Birnensaftkonzentrat (Konzentrat).
 
-Lagerung der betriebsbezogenen Marktreserve in Form von Apfel- und Birnensaftkonzentrat (Konzentrat).
-2 Die Beiträge für die Lagerkosten je Einheit Konzentrat werden vom Bundesamt für
+<sup>2</sup> Die Beiträge für die Lagerkosten je Einheit Konzentrat werden vom Bundesamt für Landwirtschaft (BLW) aufgrund der Lagerkosten für Konzentrat bestimmt.
 
-Landwirtschaft (BLW) aufgrund der Lagerkosten für Konzentrat bestimmt.
-3 Die Beiträge für die Kapitalzinskosten je Einheit Konzentrat werden vom BLW
+<sup>3</sup>
 
-bestimmt aufgrund:
-a.
+Die Beiträge für die Kapitalzinskosten je Einheit Konzentrat werden vom BLW bestimmt aufgrund:
 
-des Einstandspreises für Konzentrat; und
+- a. des Einstandspreises für Konzentrat; und
+- b. des jährlich vom BLW bestimmten Zinssatzes; der Zinssatz basiert auf dem von den Banken für die Finanzierung von Krediten für entsprechende Geschäfte verlangten Zinssatz.
 
-b.
+<sup>4</sup> Die Lagerkosten und der Einstandspreis werden unter betriebswirtschaftlichen Gesichtspunkten von einer neutralen externen Stelle berechnet.
 
-des jährlich vom BLW bestimmten Zinssatzes; der Zinssatz basiert auf dem
-von den Banken für die Finanzierung von Krediten für entsprechende
-Geschäfte verlangten Zinssatz.
+<sup>5</sup> Als betriebsbezogene Marktreserve gilt bei Mostäpfeln und Mostbirnen eine die Normalversorgung übersteigende Verarbeitungsmenge, höchstens aber 40 Prozent der Normalversorgung.
 
-4 Die
+<sup>6</sup> Die Normalversorgung einer Mosterei entspricht 110 Prozent des durchschnittlichen Ausstosses von Apfel- und Birnenprodukten der letzten zwei Jahre.
 
-Lagerkosten und der Einstandspreis werden unter betriebswirtschaftlichen
-Gesichtspunkten von einer neutralen externen Stelle berechnet.
+###### Art. 2 Beiträge für die Herstellung von Beeren-, Kern- und<br>Steinobstprodukten
 
-5 Als betriebsbezogene Marktreserve gilt bei Mostäpfeln und Mostbirnen eine die
+<sup>1</sup> Beiträge werden gewährt für die Herstellung von Produkten aus dem im Anhang aufgeführten, frischen, ganzen und dem Obstproduzenten bezahlten Beeren-, Kern- und Steinobst sowie für die Herstellung von Essig aus Mostäpfel- und Mostbirnenprodukten. Die Höhe der Beiträge ist im Anhang festgelegt.[^2]
 
-Normalversorgung übersteigende Verarbeitungsmenge, höchstens aber 40 Prozent
-der Normalversorgung.
-6 Die Normalversorgung einer Mosterei entspricht 110 Prozent des durchschnitt-
+<sup>2</sup>
 
-lichen Ausstosses von Apfel- und Birnenprodukten der letzten zwei Jahre.
-Art. 2
+Die Beiträge werden nur für die Herstellung von Produkten gewährt:
 
-Beiträge für die Herstellung von Beeren-, Kern- und
-Steinobstprodukten
+- a. die als Lebensmittel verwertet werden;
+- b. die keiner Alkoholsteuer unterliegen; und
+- c. deren Zollansatz höchstens 10 Prozent ihres Preises franko Schweizergrenze, nicht veranlagt, beträgt.[^3]
 
-1 Beiträge können für die Herstellung von Beeren-, Kern- und Steinobstprodukten
+<sup>3</sup> Als Preis franko Schweizergrenze, nicht veranlagt, gilt der Preis des Produkts des Landes, aus dem in den vier dem laufenden Kalenderjahr vorangehenden Jahren die grösste Menge des Produkts eingeführt worden ist.
 
-gewährt werden. Sie betragen 50 Prozent der Differenz zwischen dem ausländischen
-und dem inländischen Produzentenpreis des Rohstoffs.
+<sup>4</sup> Als Preis des Produkts gilt der Durchschnitt der Preise der vier dem laufenden Kalenderjahr vorangehenden Jahre. In Ausnahmefällen kann als Preis des Produkts der Durchschnitt der Preise einer kürzeren Zeitspanne gelten.
 
-AS 2013 3961
-1
-SR 910.1
+###### Art. 3[^4] Beitragsberechtigte Personen
 
-1
+<sup>1</sup> Beiträge nach Artikel 1 erhalten gewerbliche Mostereien mit Sitz in der Schweiz.
 
-916.131.11
+<sup>2</sup> Beiträge nach Artikel 2 erhalten Personen mit Sitz oder Wohnsitz in der Schweiz.
 
-Landwirtschaftliche Produktion
+###### Art. 4[^5] Gewährung der Beiträge
 
-2 Sie können nur für die Herstellung von Beeren-, Kern- und Steinobstprodukten
+<sup>1</sup> Beiträge nach Artikel 1 werden nur gewährt, wenn die entsprechende Organisation vor Beginn der Ernte des laufenden Kalenderjahres die Gewährung der Beiträge für Konzentrat aus Äpfeln und Birnen der Ernte des laufenden Kalenderjahres beim BLW verlangt hat. Sie werden für die Zeit der Lagerung gewährt für Konzentrat aus Äpfeln und Birnen, die im Kalenderjahr der Gesuchseinreichung oder in den vorangehenden zwei Kalenderjahren geerntet wurden.
 
-gewährt werden, die keiner Alkoholsteuer unterliegen und deren Zollansatz höchstens 10 Prozent ihres Preises franko Schweizergrenze, nicht veranlagt, beträgt.
-3 Als Preis franko Schweizergrenze, nicht veranlagt, gilt der Preis des Produkts des
+<sup>2</sup> Beiträge nach Artikel 2 werden für Beeren-, Kern- und Steinobst gewährt, das im Kalenderjahr der Gesuchseinreichung oder in den vorangehenden zwei Kalenderjahren geerntet wurde. Für die Herstellung von Essig werden sie gewährt für Produkte aus Mostäpfeln und Mostbirnen, die im Kalenderjahr der Gesuchseinreichung oder in den vorangehenden zwei Kalenderjahren geerntet wurden. Sie werden nach der Reihenfolge des Eingangs der Gesuche gewährt.
 
-Landes, aus dem in den vier dem laufenden Kalenderjahr vorangehenden Jahren die
-grösste Menge des Produkts eingeführt worden ist.
-4 Als Preis des Produkts gilt der Durchschnitt der Preise der vier dem laufenden
+<sup>3</sup> Beträge unter 500 Franken werden nicht ausbezahlt.
 
-Kalenderjahr vorangehenden Jahre. In Ausnahmefällen kann als Preis des Produkts
-der Durchschnitt der Preise einer kürzeren Zeitspanne gelten.
-Art. 3
+###### Art. 5 Gesuche
 
-Beitragsberechtigte Betriebe
+<sup>1</sup> Gesuche sind in Papierform oder elektronisch einzureichen.
 
-1 Beiträge für die Lagerung der betriebsbezogenen Marktreserve erhalten gewerb-
+<sup>2</sup> Als Zeitpunkt der Einreichung gilt der Aufdruck der Übermittlungszeit auf dem Fax beziehungsweise die Eingangszeit der Interneteingabe.
 
-liche Mostereien.
-2 Beiträge für die Herstellung von Beeren-, Kern- und Steinobstprodukten erhalten
+<sup>3</sup> …[^6]
 
-Verarbeitungsbetriebe.
-Art. 4
+###### Art. 6[^7] Meldepflicht
 
-Gewährung der Beiträge
+Wer ein Gesuch um Beiträge stellt, ist verpflichtet, die vom BLW benötigten Daten über den Eingang und die Verarbeitung von Obst und Obstprodukten sowie über die Verwendung und die Vorratshaltung von Produkten innert der vom BLW festgelegten Frist zu melden.
 
-1 Beiträge nach den Artikeln 1 und 2 können nur gewährt werden, wenn die entspre-
+###### Art. 7 Qualitätsanforderungen
 
-chende Organisation vor Beginn der Ernte des laufenden Kalenderjahres die Gewährung der entsprechenden Beiträge für Beeren-, Kern- und Steinobst der Ernte des
-laufenden Kalenderjahres beim BLW verlangt hat.
-2 Beiträge nach den Artikeln 1 und 2 werden für Beeren-, Kern- und Steinobst
+Das BLW kann für Beeren-, Stein- und Kernobst und daraus hergestellte Produkte, für die Beiträge gewährt werden, Auflagen betreffend die Mindestqualität machen. Dabei stützt es sich auf die schweizerischen Handelsusanzen oder die internationalen Qualitätsnormen.
 
-gewährt, das im Kalenderjahr der Gesuchseinreichung oder in den vorangehenden
-zwei Kalenderjahren geerntet wurde. Für die Herstellung von Beerenobstprodukten
-werden Beiträge gewährt für Beerenobst, das ab 2014 geerntet wurde.
-3 Beiträge unter 500 Franken werden nicht gewährt.
-4 Die Beiträge für die Lagerung der betriebsbezogenen Marktreserve werden pro
-rata temporis gewährt.
-
-Art. 5
-
-Gesuche
-
-1 Gesuche sind in Papierform oder elektronisch einzureichen.
-2 Als Zeitpunkt der Einreichung gilt der Aufdruck der Übermittlungszeit auf dem
-
-Fax beziehungsweise die Eingangszeit der Interneteingabe.
-3 Ist ein Gesuch nicht korrekt ausgefüllt oder unvollständig eingereicht worden, so
-
-räumt das BLW eine Nachfrist von drei Arbeitstagen zur Verbesserung ein.
-Art. 6
-
-Meldepflicht
-
-Gewerbliche Mostereien und Verarbeitungsbetriebe, die Beiträge beantragen, sind
-verpflichtet, die vom BLW benötigten Daten über den Eingang und die Verarbeitung
-von Obst sowie die Verwendung und die Vorratshaltung von Obstprodukten innert
-der vom BLW festgelegten Frist zu melden.
-2
-
-916.131.11
-
-Obstverordnung
-
-Art. 7
-
-Qualitätsanforderungen
-
-Das BLW kann für Beeren-, Stein- und Kernobst und daraus hergestellte Produkte,
-für die Beiträge gewährt werden, Auflagen betreffend die Mindestqualität machen.
-Dabei stützt es sich auf die schweizerischen Handelsusanzen oder die internationalen Qualitätsnormen.
-Art. 8
-
-Datenerhebung
+###### Art. 8 Datenerhebung
 
 Das BLW kann für die Gewährung der Beiträge nach den Artikeln 1 und 2 betriebsspezifische Daten erheben und auswerten.
-Art. 9
 
-Beiträge an statistische Erhebungen im Obstbereich
+###### Art. 9 Beiträge an statistische Erhebungen im Obstbereich
 
-Das BLW leistet Beiträge an statistische Erhebungen im Obstbereich nach der
-Statistikerhebungsverordnung vom 30. Juni 19932.
-Art. 10
+Das BLW leistet Beiträge an statistische Erhebungen im Obstbereich nach der Statistikerhebungsverordnung vom 30. Juni 1993[^8].
 
-Vollzug
+###### Art. 10 Vollzug
 
 Das BLW vollzieht diese Verordnung.
-Art. 11
 
-Aufhebung eines anderen Erlasses
+###### Art. 10a[^9] Übergangsbestimmung zur Änderung vom 16. September 2016
 
-Die Obst- und Gemüseverordnung vom 7. Dezember 19983 wird aufgehoben.
-Art. 12
+Für Obst der Ernten 2015 und 2016 gilt das bisherige Recht.
 
-Änderung eines anderen Erlasses
+###### Art. 11 Aufhebung eines anderen Erlasses
 
-…4
-Art. 13
+Die Obst- und Gemüseverordnung vom 7. Dezember 1998[^10] wird aufgehoben.
 
-Inkrafttreten
+###### Art. 12 Änderung eines anderen Erlasses
+
+…[^11]
+
+###### Art. 13 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2014 in Kraft.
 
-2
-3
-4
+Anhang
 
-SR 431.012.1
-[AS 1999 415, 2003 4909, 2004 4909, 2005 5267, 2007 4477 Ziff. IV 66, 2008 3575,
-2009 6363]
-Die Änd. kann unter AS 2013 3961 konsultiert werden.
+(Art. 2 Abs. 1)
 
-3
+# Höhe der Beiträge für die Herstellung von Produkten aus Beeren-, Kern- und Steinobst
 
-916.131.11
+Die Beiträge für folgendes Beeren-, Kern- und Steinobst betragen pro 100 kg:
 
-4
+| Beeren-, Kern- und Steinobst | Beitrag<br>Fr./100 kg |
+|---|---|
+| Äpfel | 17.00 |
+| Birnen und Quitten | 8.50 |
+| Mostäpfel und Mostbirnen | 6.00 |
+| Aprikosen | 21.50 |
+| Kirschen | 45.80 |
+| Pflaumen, einschliesslich Zwetschgen | 51.50 |
+| Erdbeeren | 141.80 |
+| Brombeeren und Himbeeren | 241.00 |
+| Anderes Beerenobst | 91.30 |
 
-Landwirtschaftliche Produktion
+[^1]: SR 910.1
+[^2]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3341).
+[^3]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3341).
+[^4]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3341).
+[^5]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3341).
+[^6]: Aufgehoben durch Ziff. I der V vom 16. Sept. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 3341).
+[^7]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3341).
+[^8]: SR 431.012.1
+[^9]: Eingefügt durch Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3341).
+[^10]: [AS 1999 415, 2003 4909, 2004 4909, 2005 5267, 2007 4477 Ziff. IV 66, 2008 3575, 2009 6363]
+[^11]: Die Änd. kann unter AS 2013 3961 konsultiert werden.
