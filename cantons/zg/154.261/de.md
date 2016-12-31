@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.261"
 title: "Regierungsratsbeschluss über die Ausrichtung einer Teuerungszulage an das Staatspersonal"
 lang: "de"
-version: "2016-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/154.261/versions/1499/show_as_json"
+version: "2017-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/154.261/versions/1574/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21235"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Regierungsratsbeschluss über die Ausrichtung einer Teuerungszulage an das Staatspersonal
 
-Vom 22. Oktober 2013 (Stand 1. Januar 2016)
+Vom 22. Oktober 2013 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -23,7 +23,7 @@ beschliesst:
 
 ###### § 1
 
-<sup>1</sup> Im 2016 wird auf die Jahresgehälter gemäss Gesetz über das Arbeitsverhältnis des Staatspersonals vom 1. September 1994[^4] keine Teuerungszulage ausgerichtet. \*
+<sup>1</sup> Im 2017 wird auf die Jahresgehälter gemäss Gesetz über das Arbeitsverhältnis des Staatspersonals vom 1. September 1994[^4] eine gegenüber dem Vorjahr unveränderte Teuerungszulage ausgerichtet. \*
 
 GS 2013/060
 
@@ -34,6 +34,7 @@ GS 2013/060
 | 22.10.2013 | 01.01.2014 | Erlass | Erstfassung | GS 2013/060 |
 | 28.10.2014 | 01.01.2015 | § 1 Abs. 1 | geändert | GS 2014/056 |
 | 01.12.2015 | 01.01.2016 | § 1 Abs. 1 | geändert | GS 2015/059 |
+| 08.11.2016 | 01.01.2017 | § 1 Abs. 1 | geändert | GS 2016/042 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -42,6 +43,7 @@ GS 2013/060
 | Erlass | 22.10.2013 | 01.01.2014 | Erstfassung | GS 2013/060 |
 | § 1 Abs. 1 | 28.10.2014 | 01.01.2015 | geändert | GS 2014/056 |
 | § 1 Abs. 1 | 01.12.2015 | 01.01.2016 | geändert | GS 2015/059 |
+| § 1 Abs. 1 | 08.11.2016 | 01.01.2017 | geändert | GS 2016/042 |
 
 [^1]: BGS 151.2
 [^2]: BGS 154.21
