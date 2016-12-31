@@ -4,15 +4,15 @@ sr: "414.123"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/770"
 title: "Verordnung vom 5. Dezember 2014 über das Finanz- und Rechnungswesen des ETH-Bereichs"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/770/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-770-20150101-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/770/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-770-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 414.123
 Verordnung
 über das Finanz- und Rechnungswesen des ETH-Bereichs
-vom 5. Dezember 2014 (Stand am 1. Januar 2015)
+vom 5. Dezember 2014 (Stand am 1. Januar 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 35a Absatz 5 und 39 Absatz 2 des Bundesgesetzes
@@ -66,8 +66,16 @@ SR 414.110
 1
 
 414.123
+Art. 2a2
 
 Hochschule
+
+Zuwendungen mit Auflagen
+
+Lässt sich bei Erbschaften, Vermächtnissen und Schenkungen (Zuwendungen), die
+mit Auflagen verbunden sind, die Zweckbestimmung nicht mehr verwirklichen, so
+entscheidet die für die Verwaltung zuständige Stelle über die Verwendung der
+Mittel.
 
 2. Kapitel: Rechnungslegung
 1. Abschnitt: Grundsätze und Rechnungslegungsstandards
@@ -107,10 +115,23 @@ Rechnungslegungsstandards
 
 1 Die Rechnungslegung richtet sich nach den International Public Sector Accounting
 
-Standards (IPSAS)2.
+Standards (IPSAS)3.
 2 Abweichungen von den IPSAS sind in Anhang 1 geregelt. Konkretisierungen der
 
 IPSAS sind in Anhang 2 festgehalten.
+
+2
+3
+
+2
+
+Eingefügt durch Ziff. I der V vom 7. Sept. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 3227).
+www.ifac.org/public-sector
+
+Finanz- und Rechnungswesen des ETH-Bereichs. V
+
+414.123
 
 2. Abschnitt: Jahresrechnungen
 Art. 5
@@ -125,18 +146,7 @@ Art. 6
 Kontenrahmen
 
 Der ETH-Rat legt in Weisungen den Kontenrahmen der Jahresrechnungen in Abstimmung mit dem Kontenrahmen der konsolidierten Rechnung des Bundes fest.
-
-2
-
-2
-
-www.ifac.org/public-sector
-
-Finanz- und Rechnungswesen des ETH-Bereichs. V
-
 Art. 7
-
-414.123
 
 Bilanz
 
@@ -184,6 +194,13 @@ Art. 9
 Bewertungsgrundsätze und Abschreibungen
 
 1 Die Bewertungsgrundsätze richten sich nach den Vorgaben der IPSAS.
+
+3
+
+414.123
+
+Hochschule
+
 2 Kulturobjekte
 
 wie Kunst- und Lehrsammlungen, historische Sammlungen und
@@ -212,12 +229,7 @@ a.
 
 Immobilien: ab 100 000 Franken;
 
-3
-
-414.123
 b.
-
-Hochschule
 
 nutzerspezifische Ausbauten in bundeseigenen und in gemieteten Liegenschaften: ab 100 000 Franken;
 
@@ -265,14 +277,19 @@ Erfolgsrechnung
 Die Erfolgsrechnung enthält den Aufwand und den Ertrag sowie das Jahresergebnis
 der laufenden Geschäftsperiode.
 Art. 13
+1 Die
 
 Geldflussrechnung
-
-1 Die
 
 Geldflussrechnung informiert über die Herkunft und die Verwendung der
 flüssigen Mittel und der kurzfristigen Geldanlagen und weist deren Veränderungen
 nach.
+
+4
+
+Finanz- und Rechnungswesen des ETH-Bereichs. V
+
+414.123
 
 2 Sie zeigt den Mittelfluss auf aus:
 
@@ -296,14 +313,7 @@ Eigenkapitalnachweis
 
 Der Eigenkapitalnachweis zeigt die Ursachen der Veränderung des Eigenkapitals
 auf.
-
-4
-
-Finanz- und Rechnungswesen des ETH-Bereichs. V
-
 Art. 15
-
-414.123
 
 Anhang
 
@@ -350,7 +360,13 @@ Jahresrechnung des ETH-Bereichs.
 5 Der ETH-Rat legt die Einzelheiten zur Konsolidierung in Weisungen fest; dabei
 
 sind die Konkretisierungen der IPSAS nach Anhang 2 zu berücksichtigen.
+
+5
+
+414.123
 Art. 17
+
+Hochschule
 
 Unterzeichnung und Bestätigung der Jahresrechnung
 
@@ -363,12 +379,6 @@ nen der Forschungsanstalten unterzeichnen zusammen mit ihren Finanzverantwortlic
 3 Die Unterzeichnenden bestätigen mit ihrer Unterschrift, dass der Jahresabschluss
 
 nach den rechtlichen Vorschriften erfolgt ist und dass er die Vermögens-, die Finanz- und die Ertragslage den tatsächlichen Verhältnissen entsprechend darstellt.
-
-5
-
-414.123
-
-Hochschule
 
 3. Abschnitt: Berichterstattung
 Art. 18
@@ -402,6 +412,12 @@ Weitere Berichte
 
 Die ETH und die Forschungsanstalten liefern dem ETH-Rat die notwendigen Angaben für die Erstellung der weiteren vom Bund verlangten Berichte des ETHBereichs.
 
+6
+
+Finanz- und Rechnungswesen des ETH-Bereichs. V
+
+414.123
+
 4. Abschnitt: Revision
 Art. 21
 1 Der Revision unterliegen:
@@ -416,8 +432,6 @@ auf Stufe des ETH-Rates: die Jahresrechnung.
 
 2 Die Lageberichte sind zu prüfen auf:
 
-6
-
 a.
 
 allfällige Widersprüche zu den Jahresrechnungen;
@@ -429,10 +443,6 @@ die Durchführung eines adäquaten Risikomanagements;
 c.
 
 allfällige Widersprüche im Bereich der Personalberichterstattung.
-
-Finanz- und Rechnungswesen des ETH-Bereichs. V
-
-414.123
 
 3. Kapitel:
 Rechnungsführung, interne Kontrolle und Risikomanagement
@@ -486,8 +496,12 @@ auf ihrer Grundlage Statistiken erstellt werden können;
 d.
 
 mit ihr die Kostentransparenz im Interesse einer wirtschaftlichen Verwaltungstätigkeit sichergestellt ist.
+7
 
+414.123
 Art. 24
+
+Hochschule
 
 Aufbewahrung der Belege
 
@@ -509,12 +523,6 @@ Sachanlagen, deren Restbuchwert zum Zeitpunkt der jährlichen Kontrolle unter
 3 Der ETH-Rat, die ETH und die Forschungsanstalten führen für die Kulturobjekte
 
 Sachinventare.
-7
-
-414.123
-
-Hochschule
-
 4 Sie regeln für die anderen nicht aktivierungspflichtigen Sachanlagen und Lagerbe-
 
 stände die Führung von Sachinventaren risikogerecht.
@@ -561,7 +569,13 @@ Ausgestaltung des IKS
 
 sind insbesondere die Risikoanalyse und die sich daraus ergebenden Kontrollen
 sowie die Nachweise für die durchgeführten Kontrollen.
+8
+
+Finanz- und Rechnungswesen des ETH-Bereichs. V
+
 Art. 28
+
+414.123
 
 Unterschriftenregelung
 
@@ -578,12 +592,6 @@ benbereich ein Risikomanagement.
 2 Der ETH-Rat regelt die Grundzüge des Risikomanagements im ETH-Bereich in
 
 Weisungen. Er legt darin insbesondere fest:
-8
-
-Finanz- und Rechnungswesen des ETH-Bereichs. V
-
-414.123
-
 a.
 
 die Ziele der Risikopolitik und die Verantwortlichkeiten bei deren Umsetzung;
@@ -633,6 +641,12 @@ Informationspflicht
 Der ETH-Rat informiert das Generalsekretariat des WBF und die EFV über wesentliche Entwicklungen der Risikosituation und der Versicherungsdeckungen beim
 ETH-Rat, bei den ETH und bei den Forschungsanstalten.
 
+9
+
+414.123
+
+Hochschule
+
 4. Kapitel: Finanzplan und Budget
 Art. 32
 
@@ -655,13 +669,6 @@ geltenden Vorgaben jährlich das Budget des ETH-Bereichs.
 2 Er erstellt das Budget nach den in den Artikeln 3 und 4 festgelegten Grundsätzen
 
 und Standards.
-
-9
-
-414.123
-
-Hochschule
-
 3 Er erlässt für die Erstellung des Budgets Weisungen zuhanden der ETH und der
 
 Forschungsanstalten.
@@ -702,14 +709,18 @@ Sicherstellungen
 zugunsten der ETH und der Forschungsanstalten müssen der
 Höhe des Risikos entsprechen.
 
+10
+
+Finanz- und Rechnungswesen des ETH-Bereichs. V
+
+414.123
+
 2 Die Stelle, in deren Aufgabenbereich das Geschäft fällt, verlangt die Sicherstel-
 
 lung.
 3 Sicherstellungen sind zu leisten durch:
 
 a.
-
-10
 
 Barhinterlagen;
 
@@ -733,22 +744,18 @@ f.
 
 kotierte Frankenobligationen von inländischen Schuldnern sowie Kassenobligationen von schweizerischen Banken.
 
-Finanz- und Rechnungswesen des ETH-Bereichs. V
-
-414.123
-
 6. Kapitel: Schlussbestimmungen
 Art. 38
 
 Aufhebung eines anderen Erlasses
 
-Die Verordnung des ETH-Rates vom 5. Februar 20043 über das Rechnungswesen
+Die Verordnung des ETH-Rates vom 5. Februar 20044 über das Rechnungswesen
 des ETH-Bereichs wird aufgehoben.
 Art. 39
 
 Änderung anderer Erlasse
 
-…4
+…5
 Art. 40
 
 Übergangsbestimmung
@@ -761,8 +768,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2015 in Kraft.
 
-3
 4
+5
 
 [AS 2004 3309]
 Die Änderungen können unter AS 2014 4579 konsultiert werden.
@@ -789,10 +796,11 @@ Weisungen etwas anderes festlegen.
 
 12
 
+414.123
+
 Finanz- und Rechnungswesen des ETH-Bereichs. V
 
-414.123
-Anhang 2
+Anhang 26
 (Art. 4 Abs. 2 und 16 Abs. 5)
 
 Konkretisierungen der IPSAS betreffend die Konsolidierung
@@ -802,13 +810,16 @@ Nr. IPSAS
 
 Konkretisierungen
 
-IPSAS 6, 7, 8
+35, 36, 37, 38
 
-1. Beteiligungen an juristischen Personen werden ab einer Bilanzsumme von 5,0 Mio. CHF (für beherrschte Einheiten: IPSAS 6)
-oder einem anteiligen Eigenkapital von 2,0 Mio. CHF (für Einheiten, bei denen ein massgeblicher Einfluss besteht: IPSAS
-7, 8) in die konsolidierten Jahresrechnungen des ETH-Bereichs,
-des ETH-Rates, der ETH und der Forschungsanstalten einbezogen und offengelegt. Bei denjenigen juristischen Personen,
-welche die erwähnten Kriterien nicht erfüllen, ist die Gesamtzahl und das Total der Bilanzsummen im Anhang offenzulegen.
+1. Beteiligungen an juristischen Personen werden ab einer
+Bilanzsumme von 5,0 Mio. CHF (für beherrschte Einheiten:
+IPSAS 35) oder einem anteiligen Eigenkapital von 2,0 Mio.
+CHF (für Einheiten, bei denen ein massgeblicher Einfluss
+besteht: IPSAS 36 bzw. bei gemeinschaftlich geführten Einheiten: IPSAS 37) in die konsolidierten Jahresrechnungen des
+ETH-Bereichs, des ETH-Rates, der ETH und der Forschungsanstalten einbezogen und offengelegt. Bei denjenigen juristischen Personen, welche die erwähnten Kriterien nicht erfüllen,
+ist die Gesamtzahl und das Total der Bilanzsummen im Anhang
+offenzulegen.
 2. Beteiligungen an einfachen Gesellschaften werden bei einem
 Jahresumsatz ab 0,5 Mio. CHF oder ab einer Bilanzsumme ab
 5 Mio. CHF in die konsolidierten Jahresrechnungen des ETHBereichs, des ETH-Rates, der ETH und der Forschungsanstalten
@@ -816,34 +827,22 @@ einbezogen und offengelegt. Bei den übrigen einfachen Gesellschaften, mit Ausna
 Durchführung von gemeinsamen Forschungsaufgaben
 (Forschungskooperationen), ist die Gesamtzahl und das Total
 der Bilanzsummen im Anhang offenzulegen.
-3. Bei Beteiligungen an Stiftungen, Vereinen und Genossenschaften, bei denen der direkte oder indirekte Nutzen und die Risiken
-dem ETH-Rat, der ETH oder der Forschungsanstalt zufallen,
-gilt Folgendes als Beherrschung bzw. als wesentlicher Einfluss:
-a. Eine Beherrschung liegt vor, wenn der ETH-Rat, die ETH
-oder die Forschungsanstalt wesentliche Beschlüsse genehmigen oder gegen solche Beschlüsse Einspruch erheben
-kann oder einen Stimmrechtsanteil von über 50 % hält.
-b. Ein wesentlicher Einfluss liegt vor, wenn der ETH-Rat, die
-ETH oder die Forschungsanstalt einen Stimmrechtsanteil
-von 20–50 % hält.
-4. Kann der Beteiligungsanteil nach Ziffer 3 aufgrund der Statuten
-oder von anderen Urkunden oder Verträgen nicht bestimmt
-werden, so wird er anhand des Stimmrechtsanteils im Leitungsgremium ermittelt.
+3. Beteiligungen, welche die in den Ziffern 1 und 2 erwähnten
+Schwellenwerte in zwei aufeinanderfolgenden Jahren überschreiten, sind im Folgejahr in die konsolidierten Jahresrechnungen des ETH-Bereichs, des ETH-Rates, der ETH und der
+Forschungsanstalten einzubeziehen und offenzulegen.
+4. Einmal in die konsolidierten Jahresrechnungen des ETHBereichs, des ETH-Rates, der ETH und der Forschungsanstalten
+einbezogene und offengelegte Beteiligungen sind bei einer
+Unterschreitung der Schwellenwerte weiterhin in die Jahresrechnungen einzubeziehen und offenzulegen.
+
+6
+
+Fassung gemäss Ziff. II der V vom 7. Sept. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 3227).
 
 13
 
 414.123
 
-Nr. IPSAS
+14
 
 Hochschule
-
-Konkretisierungen
-
-5. Beteiligungen, welche die in den Ziffern 1 und 2 erwähnten
-Schwellenwerte in zwei aufeinanderfolgenden Jahren überschreiten, sind im Folgejahr in die konsolidierten Jahresrechnungen des ETH-Bereichs, des ETH-Rates, der ETH und der
-Forschungsanstalten einzubeziehen und offenzulegen.
-6. Einmal in die konsolidierten Jahresrechnungen des ETHBereichs, des ETH-Rates, der ETH und der Forschungsanstalten
-einbezogene und offengelegte Beteiligungen sind bei einer
-Unterschreitung der Schwellenwerte weiterhin in die Jahresrechnungen einzubeziehen und offenzulegen.
-
-14
