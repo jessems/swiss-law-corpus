@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "213.7"
 title: "Gesetz über die amtliche Schätzung der Grundstücke und das Grundpfandrecht"
 lang: "de"
-version: "2007-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/213.7/versions/190/show_as_json"
+version: "2017-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/213.7/versions/981/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12852"
 format: "lexwork"
 ---
@@ -15,13 +15,13 @@ Gesetz<br>über die amtliche Schätzung der Grundstücke und das Grundpfandrecht
 
 (Schätzungs- und Grundpfandgesetz)
 
-vom 26.10.2006 (Stand 01.01.2007)
+vom 26.10.2006 (Stand 01.01.2017)
 
 Der Kantonsrat des Kantons Obwalden,
 
-in Ausführung von Artikel 5, 6, 828, 843 und 848 sowie Schlusstitel Artikel 52 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^1],
+in Ausführung von Artikel 793 ff. sowie Schlusstitel Artikel 52 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^1],
 
-gestützt auf Artikel 60 der Kantonsverfassung vom 19. Mai 1968[^2],
+gestützt auf Artikel 60 der Kantonsverfassung vom 19. Mai 1968[^2], \*
 
 beschliesst:
 
@@ -53,17 +53,23 @@ beschliesst:
 - d. für die Feststellung des Anrechnungswertes in einer Erbteilung;
 - e. im Auftragsverhältnis für Dritte.
 
-###### Art. 5 Auskunftspflicht und Amtsgeheimnis
+###### Art. 5 Mitwirkungs- und Geheimhaltungspflicht \*
 
-<sup>1</sup> Die Parteien sowie Dritte, die ein berechtigtes Interesse nachzuweisen vermögen, können bei der kantonalen Steuerverwaltung die Schätzungsakten einsehen oder eine Kopie des Schätzungsprotokolls verlangen.
+<sup>1</sup> Die Grundeigentümer oder Grundeigentümerinnen sind zur Mitwirkung bei der Grundstückschätzung verpflichtet. Sie haben auf Verlangen der kantonalen Steuerverwaltung insbesondere mündlich oder schriftlich Auskunft zu erteilen, Geschäftsbücher, Belege und weitere Bescheinigungen sowie Urkunden über den Geschäftsverkehr vorzulegen. \*
 
-<sup>2</sup> Die mit der Schätzung beauftragten Personen haben über die bei ihrer Tätigkeit erhaltenen Kenntnisse gegenüber unberechtigten Drittpersonen Verschwiegenheit zu bewahren.
+<sup>2</sup> Sie können bei der kantonalen Steuerverwaltung die Schätzungsakten einsehen oder eine kostenlose Kopie des Schätzungsprotokolls verlangen. \*
+
+<sup>3</sup> Die mit der Schätzung beauftragten Personen haben über die bei ihrer Tätigkeit erhaltenen Kenntnisse gegenüber unberechtigten Drittpersonen Verschwiegenheit zu bewahren. \*
 
 ###### Art. 6 Amtshilfe
 
-<sup>1</sup> Die Amtsstellen des Kantons und der Gemeinden haben der kantonalen Steuerverwaltung auf Verlangen die für die Schätzungen zweckdienlichen Unterlagen zur Verfügung zu stellen.
+<sup>1</sup> Die Amtsstellen des Kantons und der Gemeinden erteilen der kantonalen Steuerverwaltung kostenlos sämtliche für die Vornahme der Schätzung erforderlichen Auskünfte. \*
 
-<sup>2</sup> Insbesondere melden die Baubewilligungsbehörden den Abschluss von Um-, Neu- und Erweiterungsbauten.
+<sup>2</sup> Die Daten können einzeln, auf Listen oder auf elektronischen Datenträgern übermittelt werden. \*
+
+<sup>3</sup> Sie können auch durch ein Abrufverfahren zugänglich gemacht werden. Der Datenzugriff ist in diesem Fall durch ein Rollen- und Berechtigungskonzept genau zu regeln. \*
+
+<sup>4</sup> Die Baubewilligungsbehörden melden den Abschluss von Um-, Neu- und Erweiterungsbauten. \*
 
 # 1.2. Schätzungsgrundlagen
 
@@ -97,7 +103,7 @@ beschliesst:
 
 ###### Art. 11 Einsprache
 
-<sup>1</sup> Gegen die Schätzung kann innert 30 Tagen nach der Zustellung oder während der Auflage des Protokolls bei der kantonalen Steuerverwaltung schriftlich Einsprache erhoben werden. Die Einsprache muss eine Begründung und einen Antrag enthalten.
+<sup>1</sup> Gegen die Schätzung kann innert 30 Tagen nach der Zustellung bei der kantonalen Steuerverwaltung schriftlich Einsprache erhoben werden. Die Einsprache muss eine Begründung und einen Antrag enthalten. \*
 
 <sup>2</sup> Einspracheberechtigt sind der Grundeigentümer oder die Grundeigentümerin, der Nutzniesser oder die Nutzniesserin sowie die weiteren Auftraggebenden.
 
@@ -121,27 +127,29 @@ beschliesst:
 
 ###### Art. 15 Kostentragung
 
-<sup>1</sup> Die Kosten von Grundpfandschätzungen sind vom Grundeigentümer oder von der Grundeigentümerin zu tragen. Der Kantonsrat regelt den Gebührenbezug durch Verordnung[^4].
+<sup>1</sup> Die Kosten von Grundpfandschätzungen, von Schätzungen für die Feststellung des Anrechnungswertes in einer Erbteilung sowie von Schätzungen im Auftragsverhältnis für Dritte sind vom Grundeigentümer oder von der Grundeigentümerin zu tragen, soweit sie nicht von der auftraggebenden Person zu tragen sind. \*
 
-<sup>2</sup> Die Kosten von Schätzungen für Perimeter werden der zuständigen Genossenschaft oder, wenn eine solche nicht besteht, dem Werkerbauer oder der Werkerbauerin überbunden.
+<sup>2</sup> Beantragt der Grundeigentümer oder die Grundeigentümerin eine Grundstückschätzung, so sind die Kosten durch den Grundeigentümer oder die Grundeigentümerin zu tragen. \*
 
 <sup>3</sup> Die Kosten der von Amtes wegen vorgenommenen Steuerschätzungen werden vom Kanton getragen.
 
 <sup>4</sup> Bei Schätzungen anderer Art, bei denen kein besonderer Verteiler vorgesehen ist, haftet die auftraggebende Person für die Kosten.
 
-<sup>5</sup> Die Gebühren für das Rechtsmittelverfahren werden nach der Verwaltungsverfahrensverordnung[^5] erhoben.
+<sup>5</sup> Die Gebühren für das Rechtsmittelverfahren werden nach der Verwaltungsverfahrensverordnung[^4] erhoben.
+
+<sup>6</sup> Der Kantonsrat regelt den Gebührenbezug durch Verordnung[^5]. \*
 
 # 2. Grundpfandrecht
 
 ###### Art. 16 Schätzung
 
-<sup>1</sup> Für die Errichtung von Schuldbriefen ist bei nichtlandwirtschaftlichen Grundstücken keine amtliche Schätzung erforderlich.
+<sup>1</sup> … \*
 
 <sup>2</sup> Für landwirtschaftliche Grundstücke gelten die Vorschriften gemäss dem Bundesgesetz über das bäuerliche Bodenrecht[^6].
 
 ###### Art. 17 Belastungsgrenze
 
-<sup>1</sup> Die Belastungsgrenze für die Errichtung von Gülten richtet sich nach den Vorschriften von Art. 848 ZGB[^7].
+<sup>1</sup> Die Belastungsgrenze für die Errichtung des Grundpfandrechts richtet sich nach den Vorschriften von Art. 793 ff. ZGB[^7]. \*
 
 <sup>2</sup> Für die Grundpfandbelastung landwirtschaftlicher Grundstücke gelten die Vorschriften gemäss dem Bundesgesetz über das bäuerliche Bodenrecht[^8].
 
@@ -178,6 +186,8 @@ beschliesst:
 
 <sup>1</sup> Die Aufhebung der Belastungsgrenze für nichtlandwirtschaftliche Schuldbriefe gilt für jene, die nach dem Inkrafttreten dieses Gesetzes dem Grundbuch angemeldet werden.
 
+<sup>2</sup> Die Bestimmungen über die Ermittlung und Festsetzung der Vermögenssteuerwerte und Eigenmietwerte, insbesondere die Pflichten der Grundeigentümer und der Grundeigentümerinnen sowie die Aufgaben der kantonalen Steuerverwaltung gemäss den Bestimmungen des Gesetzes über die Neuregelung der Grundstückschätzung werden ein Jahr vor dessen Inkrafttreten angewendet. \*
+
 ###### Art. 24 Änderung bisherigen Rechts[^13]
 
 ###### Art. 25 Aufhebung bisherigen Rechts
@@ -188,6 +198,18 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.[^15] Es unterliegt dem fakultativen Referendum.
 
+**Informationen zum Erlass**
+
+Botschaft und Vorlage des Regierungsrats vom 4. Juli 2006
+
+Kantonsratsprotokolle vom 21. September und 26. Oktober 2006 (22.06.01)
+
+Ursprüngliche Fundstelle: OGS 2006, 69
+
+geändert durch:
+
+- Gesetz über die Neuregelung der Grundstückschätzungen vom 16. April 2014 (Abstimmungserläuterungen zur Volksabstimmung vom 30. November 2014, OGS 2014, 50), Botschaft und Antrag des Regierungsratsvom 3. Dezember 2013, Kantonsratsprotokolle vom 20. März und 16. April 2014 (22.13.03), Abstimmungsergebnis der Volksabstimmung vom 30. November 2014 (OGS 2014, 51), in Kraft seit 1. Januar 2017 (OGS 2015, 36)
+
 OGS 2006, 69
 
 # Änderungstabelle - Nach Beschluss
@@ -195,18 +217,50 @@ OGS 2006, 69
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 26.10.2006 | 01.01.2007 | Erlass | Erstfassung | OGS 2006, 69 |
+| 16.04.2014 | 01.01.2017 | Ingress | geändert | OGS 2014, 50 |
+| 16.04.2014 | 01.01.2017 | Art. 5 | Titel geändert | OGS 2014, 50 |
+| 16.04.2014 | 01.01.2017 | Art. 5 Abs. 1 | geändert | OGS 2014, 50 |
+| 16.04.2014 | 01.01.2017 | Art. 5 Abs. 2 | geändert | OGS 2014, 50 |
+| 16.04.2014 | 01.01.2017 | Art. 5 Abs. 3 | eingefügt | OGS 2014, 50 |
+| 16.04.2014 | 01.01.2017 | Art. 6 Abs. 1 | geändert | OGS 2014, 50 |
+| 16.04.2014 | 01.01.2017 | Art. 6 Abs. 2 | geändert | OGS 2014, 50 |
+| 16.04.2014 | 01.01.2017 | Art. 6 Abs. 3 | eingefügt | OGS 2014, 50 |
+| 16.04.2014 | 01.01.2017 | Art. 6 Abs. 4 | eingefügt | OGS 2014, 50 |
+| 16.04.2014 | 01.01.2017 | Art. 11 Abs. 1 | geändert | OGS 2014, 50 |
+| 16.04.2014 | 01.01.2017 | Art. 15 Abs. 1 | geändert | OGS 2014, 50 |
+| 16.04.2014 | 01.01.2017 | Art. 15 Abs. 2 | geändert | OGS 2014, 50 |
+| 16.04.2014 | 01.01.2017 | Art. 15 Abs. 6 | eingefügt | OGS 2014, 50 |
+| 16.04.2014 | 01.01.2017 | Art. 16 Abs. 1 | aufgehoben | OGS 2014, 50 |
+| 16.04.2014 | 01.01.2017 | Art. 17 Abs. 1 | geändert | OGS 2014, 50 |
+| 16.04.2014 | 01.01.2017 | Art. 23 Abs. 2 | eingefügt | OGS 2014, 50 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 26.10.2006 | 01.01.2007 | Erstfassung | OGS 2006, 69 |
+| Ingress | 16.04.2014 | 01.01.2017 | geändert | OGS 2014, 50 |
+| Art. 5 | 16.04.2014 | 01.01.2017 | Titel geändert | OGS 2014, 50 |
+| Art. 5 Abs. 1 | 16.04.2014 | 01.01.2017 | geändert | OGS 2014, 50 |
+| Art. 5 Abs. 2 | 16.04.2014 | 01.01.2017 | geändert | OGS 2014, 50 |
+| Art. 5 Abs. 3 | 16.04.2014 | 01.01.2017 | eingefügt | OGS 2014, 50 |
+| Art. 6 Abs. 1 | 16.04.2014 | 01.01.2017 | geändert | OGS 2014, 50 |
+| Art. 6 Abs. 2 | 16.04.2014 | 01.01.2017 | geändert | OGS 2014, 50 |
+| Art. 6 Abs. 3 | 16.04.2014 | 01.01.2017 | eingefügt | OGS 2014, 50 |
+| Art. 6 Abs. 4 | 16.04.2014 | 01.01.2017 | eingefügt | OGS 2014, 50 |
+| Art. 11 Abs. 1 | 16.04.2014 | 01.01.2017 | geändert | OGS 2014, 50 |
+| Art. 15 Abs. 1 | 16.04.2014 | 01.01.2017 | geändert | OGS 2014, 50 |
+| Art. 15 Abs. 2 | 16.04.2014 | 01.01.2017 | geändert | OGS 2014, 50 |
+| Art. 15 Abs. 6 | 16.04.2014 | 01.01.2017 | eingefügt | OGS 2014, 50 |
+| Art. 16 Abs. 1 | 16.04.2014 | 01.01.2017 | aufgehoben | OGS 2014, 50 |
+| Art. 17 Abs. 1 | 16.04.2014 | 01.01.2017 | geändert | OGS 2014, 50 |
+| Art. 23 Abs. 2 | 16.04.2014 | 01.01.2017 | eingefügt | OGS 2014, 50 |
 
 [^1]: SR 210
 [^2]: GDB 101.0
 [^3]: Art. 45 ff. StG (GDB 641.4)
-[^4]: Verordnung über die Beurkundungs-, Grundbuch- und Schätzungsgebühren (GDB 213.61)
-[^5]: Art. 23a ff. VwVV (GDB 133.21)
+[^4]: Art. 23a ff. VwVV (GDB 133.21)
+[^5]: Verordnung über die Beurkundungs-, Grundbuch- und Schätzungsgebühren (GDB 213.61)
 [^6]: SR 211.412.11
 [^7]: SR 210
 [^8]: SR 211.412.11
