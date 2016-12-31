@@ -3,19 +3,19 @@ jurisdiction: "BS"
 number: "162.200"
 title: "Verordnung zur Arbeitszeit der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
 lang: "de"
-version: "2012-06-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.200/versions/3905/show_as_json"
+version: "2017-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.200/versions/4765/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3323"
 format: "lexwork"
 ---
 
 162.200
 
-Verordnung zur Arbeitszeit der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt
+Verordnung zur Arbeitszeit der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt \*
 
-(Arbeitszeitverordnung)
+(Arbeitszeitverordnung, AZV)
 
-Vom 6. Juli 2004 (Stand 1. Juni 2012)
+Vom 6. Juli 2004 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Basel-Stadt
 
@@ -62,6 +62,7 @@ beschliesst:
 - a) nach dem Fixzeitenmodell
 - b) nach dem Gleitzeitmodell
 - c) nach einem Jahresarbeitszeitmodell
+- d) \* nach dem Vertrauensarbeitszeitmodell
 
 <sup>2</sup> Die Organisationseinheit legt unter Mitsprache der Mitarbeiterinnen und Mitarbeiter und mit der Genehmigung des Departements bzw. des Betriebs oder der Direktion die Arbeitszeitmodelle, die für sie Geltung haben, fest. Die Zuständigkeiten werden von den Departementen bzw. den Betrieben oder Direktionen geregelt.
 
@@ -101,7 +102,7 @@ beschliesst:
 
 ###### § 10
 
-<sup>1</sup> Mitarbeiterinnen und Mitarbeiter, die ihre Sollarbeitszeit nach dem Gleitzeitmodell absolvieren, müssen ihre tägliche Arbeitszeit erfassen. Ausnahmen werden von den Departementen bzw. den Betrieben oder Direktionen bewilligt.
+<sup>1</sup> Mitarbeiterinnen und Mitarbeiter, die ihre Sollarbeitszeit nach dem Gleitzeitmodell absolvieren, müssen ihre tägliche Arbeitszeit erfassen. \*
 
 <sup>2</sup> Bei der Zeiterfassung sind festzuhalten:
 
@@ -135,13 +136,33 @@ beschliesst:
 
 <sup>3</sup> Der über 80 Stunden hinausgehende Teil eines positiven Arbeitszeitsaldos verfällt per Stichtag ohne Vergütung. Der über 80 Stunden hinausgehende negative Teil eines Arbeitszeitsaldos wird per Stichtag verrechnet.
 
+###### § 14<sup>bis</sup> \* Vertrauensarbeitszeitmodell
+
+<sup>1</sup> Für Mitarbeitende ab Lohnklasse 21 gilt Vertrauensarbeitszeit.
+
+<sup>2</sup> Die Anstellungsbehörde kann Vertrauensarbeitszeit mit Mitarbeitenden ab Lohnklasse 18 individuell vereinbaren. Die Vereinbarung kann von beiden Seiten jederzeit auf Ende eines Monats widerrufen werden.
+
+###### § 14<sup>ter</sup> \*
+
+<sup>1</sup> Mitarbeitende mit Vertrauensarbeitszeit sind von der Erfassung der Arbeitszeit befreit.
+
+<sup>2</sup> Zu erfassen sind insbesondere der Bezug von Ferien, Ausgleichstagen und Urlaub sowie Absenzen aufgrund von Weiterbildungen, Krankheit und Unfall.
+
+<sup>3</sup> Mitarbeitenden mit Vertrauensarbeitszeit werden jährlich fünf Ausgleichstage gutgeschrieben.
+
+<sup>4</sup> Die Departementsvorstehenden sind befugt, den Mitarbeitenden mit Vertrauensarbeitszeit zusätzlich maximal fünf Ausgleichstage zu gewähren, sofern die betroffenen Mitarbeitenden regelmässig effektive Pikettdiensteinsätze gemäss § 32 dieser Verordnung leisten.
+
+<sup>5</sup> Die Ausgleichstage sind im laufenden Kalenderjahr unter Berücksichtigung der betrieblichen Bedürfnisse zu beziehen und verfallen bei Nichtbezug entschädigungslos.
+
+<sup>6</sup> Die Bestimmungen dieser Verordnung betreffend Überstunden sowie Geld und Zeitzulagen für Nacht-, Sonn- und Feiertagsarbeit sind nicht anwendbar.
+
 ###### § 14a \* Telearbeit
 
 <sup>1</sup> Telearbeit ermöglicht den Mitarbeiterinnen und Mitarbeitern unter Berücksichtigung der betrieblichen Verhältnisse einen Teil ihrer Arbeitszeit an einem Telearbeitsplatz zu erbringen (alternierende Telearbeit).
 
-<sup>2</sup> Basis der Telearbeit bilden entweder das Gleitzeitarbeitszeitmodell oder das Jahresarbeitszeitmodell.
+<sup>2</sup> Basis der Telearbeit bilden entweder das Gleitzeitarbeitszeitmodell, das Jahresarbeitszeitmodell oder das Vertrauensarbeitszeitmodell. \*
 
-<sup>3</sup> Der Zentrale Personaldienst regelt die Einzelheiten sowie allfällige Abweichungen von den Bestimmungen des Gleitzeitarbeitszeit-bzw. Jahresarbeitszeitmodells in einer Richtlinie.
+<sup>3</sup> HR Basel-Stadt[^2] regelt die Einzelheiten sowie allfällige Abweichungen von den Bestimmungen des Gleitzeitarbeitszeit-bzw. Jahresarbeitszeitmodells in einer Richtlinie.
 
 # IV. Pausen
 
@@ -387,9 +408,15 @@ beschliesst:
 
 ###### § 49 Abweichende Regelungen
 
-<sup>1</sup> Betriebe bzw. einzelne Bereiche der kantonalen Verwaltung, welche Mitarbeiterinnen und Mitarbeiter mit von der Norm stark abweichenden Arbeitszeiten beschäftigen, können nach Mitsprache der Mitarbeitenden und nach Rücksprache mit den Personalverbänden von dieser Verordnung abweichende oder ergänzende Regelungen erlassen. Diese unterliegen der Genehmigung der Departementsleitung und sind dem Regierungsrat zur Kenntnis zu bringen.
+<sup>1</sup> Betriebe bzw. einzelne Bereiche der kantonalen Verwaltung, welche Mitarbeiterinnen und Mitarbeiter mit von der Norm stark abweichenden Arbeitszeiten beschäftigen, können nach Mitsprache der Mitarbeitenden und nach Rücksprache mit den Personalverbänden von dieser Verordnung abweichende oder ergänzende Regelungen erlassen. Diese unterliegen der Genehmigung der durch den Regierungsrat. \*
 
-# IX. Schlussbestimmungen
+# IX. Übergangs- und Schlussbestimmungen \*
+
+###### § 49a \*
+
+<sup>1</sup> Mitarbeitenden, die ab 1. Januar 2017 obligatorisch der Vertrauensarbeitszeit unterstellt sind, werden die bis dahin nicht kompensierten Überstunden in Form zusätzlicher Ausgleichstage für die Jahresperiode 2017 gewährt. Diese sind bis 31. Dezember 2017 zu beziehen und verfallen bei Nichtbezug entschädigungslos.
+
+<sup>2</sup> Gleitzeitguthaben sind bis zum 1. Januar 2017 vollständig abzubauen und verfallen ansonsten entschädigungslos.
 
 ###### § 50
 
@@ -430,14 +457,29 @@ KB 10.07.2004
 | 22.05.2012 | 01.01.2012 | Titel 4. | eingefügt | - |
 | 22.05.2012 | 01.01.2012 | § 39a | eingefügt | - |
 | 22.05.2012 | 01.06.2012 | § 48 Abs. 2 | geändert | - |
+| 20.12.2016 | 01.01.2017 | Erlasstitel | geändert | KB 14.01.2017 |
+| 20.12.2016 | 01.01.2017 | § 6 Abs. 1, lit. d) | eingefügt | KB 14.01.2017 |
+| 20.12.2016 | 01.01.2017 | § 10 Abs. 1 | geändert | KB 14.01.2017 |
+| 20.12.2016 | 01.01.2017 | § 14<sup>bis</sup> | eingefügt | KB 14.01.2017 |
+| 20.12.2016 | 01.01.2017 | § 14<sup>ter</sup> | eingefügt | KB 14.01.2017 |
+| 20.12.2016 | 01.01.2017 | § 14a Abs. 2 | geändert | KB 14.01.2017 |
+| 20.12.2016 | 01.01.2017 | § 49 Abs. 1 | geändert | KB 14.01.2017 |
+| 20.12.2016 | 01.01.2017 | Titel IX. | geändert | KB 14.01.2017 |
+| 20.12.2016 | 01.01.2017 | § 49a | eingefügt | KB 14.01.2017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.07.2004 | 01.01.2005 | Erstfassung | KB 10.07.2004 |
+| Erlasstitel | 20.12.2016 | 01.01.2017 | geändert | KB 14.01.2017 |
+| § 6 Abs. 1, lit. d) | 20.12.2016 | 01.01.2017 | eingefügt | KB 14.01.2017 |
+| § 10 Abs. 1 | 20.12.2016 | 01.01.2017 | geändert | KB 14.01.2017 |
 | § 14 | 22.05.2012 | 01.01.2012 | totalrevidiert | - |
+| § 14<sup>bis</sup> | 20.12.2016 | 01.01.2017 | eingefügt | KB 14.01.2017 |
+| § 14<sup>ter</sup> | 20.12.2016 | 01.01.2017 | eingefügt | KB 14.01.2017 |
 | § 14a | 11.05.2010 | 20.05.2010 | eingefügt | - |
+| § 14a Abs. 2 | 20.12.2016 | 01.01.2017 | geändert | KB 14.01.2017 |
 | § 18 Abs. 3 | 11.05.2010 | 20.05.2010 | geändert | - |
 | § 20 | 24.06.2008 | 01.01.2012 | aufgehoben | - |
 | § 24 Abs. 1 | 08.01.2008 | 01.01.2008 | geändert | - |
@@ -454,5 +496,9 @@ KB 10.07.2004
 | § 45 | 11.05.2010 | 20.05.2010 | Titel geändert | - |
 | § 45a | 11.05.2010 | 20.05.2010 | eingefügt | - |
 | § 48 Abs. 2 | 22.05.2012 | 01.06.2012 | geändert | - |
+| § 49 Abs. 1 | 20.12.2016 | 01.01.2017 | geändert | KB 14.01.2017 |
+| Titel IX. | 20.12.2016 | 01.01.2017 | geändert | KB 14.01.2017 |
+| § 49a | 20.12.2016 | 01.01.2017 | eingefügt | KB 14.01.2017 |
 
-[^1]: § 1 Abs. 1: Vgl. hiezu 1. RRB vom 24. 8. 2004 i.S. Lenkzeitgutschrift für BVB-Tramführerinnen und -führer sowie Bus- und Trolleybuschchauffeusen und -chauffeure; 2. RRB vom 20. 3. 2012 i.S. Arbeitszeitreglement Schichtdienst Berufsfeuerwehr (mit Änderung gemäss RRB vom 28. 6. 2016).
+[^1]: § 1 Abs. 1: Vgl. hiezu 1. RRB vom 24. 8. 2004 i.S. Lenkzeitgutschrift für BVB-Tramführerinnen und -führer sowie Bus- und Trolleybuschchauffeusen und -chauffeure; 2. RRB vom 20. 3. 2012 i.S. Arbeitszeitreglement Schichtdienst Berufsfeuerwehr (mit Änderungen gemäss RRB vom 28. 6. 2016 und 10. 12. 2019); 3. RBB vom 10. 9. 2019 i.S. Arbeitszeitreglement Schichtdienst Justiz- und Sicherheitsdepartement.
+[^2]: Die Bezeichnung der Verwaltungseinheit wurde gemäss § 7 Abs. 3 des Publikationsgesetzes vom 19. Oktober 2016 angepasst; RRB vom 16. 10. 2018.
