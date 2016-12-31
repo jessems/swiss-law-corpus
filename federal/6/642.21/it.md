@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/371_385_384"
 title: "Legge federale del 13 ottobre 1965 sull'imposta preventiva (LIP)"
 short: "LIP"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/371_385_384/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1966-371_385_384-20160101-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/371_385_384/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1966-371_385_384-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’imposta preventiva
 642.21
 
 (LIP)1
-del 13 ottobre 1965 (Stato 1° gennaio 2016)
+del 13 ottobre 1965 (Stato 1° gennaio 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 41bis capoverso 1 lettere a e b e capoversi 2 e 3 della Costituzione
@@ -232,13 +232,11 @@ g.24 gli interessi dei prestiti obbligatoriamente convertibili e dei
 prestiti con rinuncia al credito di cui agli articoli 11–13 della
 legge dell’8 novembre 193425 sulle banche, sempre che:
 1. l’Autorità federale di vigilanza sui mercati finanziari
-abbia approvato, secondo l’articolo 11 capoverso 4 della
-legge dell’8 novembre 1934 sulle banche, il computo nei
-fondi propri richiesti del prestito obbligatoriamente convertibile o del prestito con rinuncia al credito, e
-2. il prestito obbligatoriamente convertibile o il prestito con
-rinuncia al credito sia stato emesso entro quattro anni
-dall’entrata in vigore della modifica del 15 giugno 2012
-della presente legge;
+(FINMA) abbia approvato, secondo l’articolo 11 capoverso 4 della legge sulle banche, il computo del prestito
+nei fondi propri richiesti, e
+2. il prestito sia stato emesso tra il 1° gennaio 2013 e il
+31 dicembre 2021;
+
 18
 19
 20
@@ -246,6 +244,7 @@ della presente legge;
 22
 23
 24
+
 25
 
 4
@@ -260,27 +259,68 @@ beneficianti di sgravi fiscali, in vigore dal 1° ott. 1988 (RU 1988 1420; FF 19
 RS 823.33
 Introdotta dal n. 5 dell’all. alla LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal
 1° gen. 2006 (RU 2005 4545 4549; FF 2003 7053 7093).
-Introdotta dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 5981;
-FF 2011 5885).
+Introdotta dal n. I della LF del 15 giu. 2012 (RU 2012 5981; FF 2011 5885). Nuovo testo
+giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 3451;
+FF 2015 5795).
 RS 952.0
 
 Imposta preventiva. LF
 
 642.21
 
-h.26 i pagamenti di interessi dei partecipanti a una controparte centrale ai sensi della legge del 19 giugno 201527 sull’infrastruttura finanziaria, nonché quelli di una controparte centrale ai suoi partecipanti.
+h.26 i pagamenti di interessi dei partecipanti a una controparte centrale ai sensi della legge del 19 giugno 201527 sull’infrastruttura finanziaria, nonché quelli di una controparte centrale ai suoi partecipanti;
+i.28 gli interessi dei prestiti obbligazionari di banche o società di
+gruppi finanziari per le quali possono essere ordinate misure ai
+sensi degli articoli 28–32 della legge sulle banche, sempre che:
+1. il prestito obbligazionario possa essere ridotto o convertito in capitale proprio nell’ambito di un piano di risanamento ai sensi dell’articolo 31 capoverso 3 della legge
+sulle banche,
+2. ai fini dell’adempimento di esigenze prudenziali la
+FINMA abbia approvato il prestito obbligazionario:
+– per le banche senza rilevanza sistemica o le società
+di gruppi finanziari: al momento dell’emissione
+– per le banche di rilevanza sistemica ai sensi degli
+articoli 7–10a della legge sulle banche: al momento
+dell’emissione o del cambiamento da un emittente
+estero a uno svizzero, e
+3. il prestito obbligazionario sia emesso tra l’entrata in
+vigore della modifica del 18 marzo 2016 della presente
+legge e il 31 dicembre 2021 oppure durante questo periodo si verifichi un cambiamento di emittente secondo il
+numero 2.
 1bis Il rimborso degli apporti, dell’aggio e dei pagamenti suppletivi
 forniti dai titolari dei diritti di partecipazione dopo il 31 dicembre
 1996 è trattato in modo identico a quello del capitale azionario o
 sociale se la società di capitali o la società cooperativa li allibra su un
 conto separato del bilancio commerciale e comunica ogni modifica di
-questo conto all’Amministrazione federale delle contribuzioni.28
+questo conto all’Amministrazione federale delle contribuzioni.29
 2 L’ordinanza può prescrivere che siano addizionati gli interessi di
 
 diversi averi di clienti che un medesimo creditore o una medesima
 persona avente diritto di disporne possiede presso la stessa banca o
 cassa di risparmio; l’Amministrazione federale delle contribuzioni può
-ordinare che si proceda, nel caso singolo, a tale cumulo, se vi è manifesto abuso.29
+ordinare che si proceda, nel caso singolo, a tale cumulo, se vi è manifesto abuso.30
+
+26
+27
+28
+29
+30
+
+Introdotta dal n. 7 dell’all. alla L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore
+dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+RS 958.1
+Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 3451;
+FF 2015 5795).
+Introdotto dal n. II 4 della LF del 23 mar. 2007 sulla riforma II dell’imposizione delle
+imprese, in vigore dal 1° gen. 2011 (RU 2008 2893 2902; FF 2005 4241).
+Nuovo testo giusta il n. II 4 della LF del 23 mar. 2007 sulla riforma II dell’imposizione
+delle imprese, in vigore dal 1° gen. 2010 (RU 2008 2893 2902; FF 2005 4241).
+
+5
+
+642.21
+
+Imposte
+
 Art. 6
 II. Vincite
 alle lotterie
@@ -288,7 +328,7 @@ alle lotterie
 1 L’imposta preventiva sulle vincite alle lotterie ha per oggetto i premi
 
 in denaro di più di 1000 franchi effettivamente versati da lotterie
-organizzate in Svizzera.30
+organizzate in Svizzera.31
 2 Sono equiparate alle lotterie le scommesse professionalmente orga-
 
 nizzate e le altre operazioni affini (sport-toto, ecc.).
@@ -307,29 +347,6 @@ o un avente diritto è domiciliato in Svizzera.
 portafoglio estero o la cessione di diritti provenienti da un’assicurazione da parte di una persona domiciliata in Svizzera ad una persona
 domiciliata all’estero sono fiscalmente equiparati al versamento della
 prestazione assicurata.
-26
-27
-28
-29
-30
-
-Introdotta dal n. 7 dell’all. alla L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore
-dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-RS 958.1
-Introdotto dal n. II 4 della LF del 23 mar. 2007 sulla riforma II dell’imposizione delle
-imprese, in vigore dal 1° gen. 2011 (RU 2008 2893 2902; FF 2005 4241).
-Nuovo testo giusta il n. II 4 della LF del 23 mar. 2007 sulla riforma II dell’imposizione
-delle imprese, in vigore dal 1° gen. 2010 (RU 2008 2893 2902; FF 2005 4241).
-Nuovo testo giusta il n. I 3 della LF del 15 giu. 2012 concernente le semplificazioni
-nell’imposizione delle vincite alle lotterie, in vigore dal 1° gen. 2013 (RU 2012 5977;
-FF 2011 5819 5845).
-
-5
-
-642.21
-
-Imposte
-
 3 È pure considerato prestazione in capitale da assicurazioni sulla vita
 
 ogni versamento di averi, nel senso dell’articolo 5 capoverso 1 lettera d, qualunque sia il motivo del versamento.
@@ -350,14 +367,32 @@ indennità supplementari, non supera 500 franchi l’anno;
 c.
 
 le prestazioni previste dalle leggi federali del 20 dicembre
-194631 su l’assicurazione per la vecchiaia e per i superstiti e
-del 19 giugno 195932 su l’assicurazione per l’invalidità.
+194632 su l’assicurazione per la vecchiaia e per i superstiti e
+del 19 giugno 195933 su l’assicurazione per l’invalidità.
 
 2 L’ordinanza d’esecuzione può prescrivere, a titolo generale, che ven-
 
 gano cumulate le prestazioni in capitale o le rendite e le pensioni di un
 medesimo assicuratore su una medesima persona; l’Amministrazione
 federale delle contribuzioni può disporre che si proceda, nel caso singolo, a tale cumulo, se vi è manifesto abuso.
+
+31
+
+32
+33
+
+6
+
+Nuovo testo giusta il n. I 3 della LF del 15 giu. 2012 concernente le semplificazioni
+nell’imposizione delle vincite alle lotterie, in vigore dal 1° gen. 2013 (RU 2012 5977;
+FF 2011 5819 5845).
+RS 831.10
+RS 831.20
+
+Imposta preventiva. LF
+
+642.21
+
 Art. 9
 IV. Definizioni
 
@@ -380,25 +415,9 @@ depositi esclusivamente all’acquisto di valori il cui reddito è soggetto
 all’imposta preventiva.
 3 Le disposizioni della presente legge, quando trattano di investimenti
 
-collettivi di capitale ai sensi della LICol33, si applicano a tutte le
-persone che esercitano le funzioni corrispondenti. Le società di inve-
-
-31
-32
-33
-
-6
-
-RS 831.10
-RS 831.20
-RS 951.31
-
-Imposta preventiva. LF
-
-642.21
-
-stimento a capitale fisso ai sensi dell’articolo 110 LICol sono, nella
-presente legge, assimilate alle società di capitali.34
+collettivi di capitale ai sensi della LICol34, si applicano a tutte le
+persone che esercitano le funzioni corrispondenti. Le società di investimento a capitale fisso ai sensi dell’articolo 110 LICol sono, nella
+presente legge, assimilate alle società di capitali.35
 Art. 10
 B. Obbligazione
 fiscale
@@ -410,12 +429,31 @@ bile.
 2 Nel
 
 caso degli investimenti collettivi di capitale ai sensi della
-LICol35, soggetto fiscale sono la direzione del fondo, la società di
+LICol36, soggetto fiscale sono la direzione del fondo, la società di
 investimento a capitale variabile, la società di investimento a capitale
 fisso e la società in accomandita. Se una maggioranza di soci illimitatamente responsabili di una società in accomandita per investimenti
 collettivi di capitale ha il domicilio all’estero o se i soci illimitatamente responsabili sono persone giuridiche cui partecipano in maggioranza persone con domicilio o sede all’estero, la banca depositaria della
 società in accomandita risponde in solido per l’imposta sui redditi che
-riversa.36
+riversa.37
+
+34
+35
+36
+37
+
+RS 951.31
+Nuovo testo giusta il n. II 8 dell’all. alla L del 23 giu. 2006 sugli investimenti collettivi,
+in vigore dal 1° gen. 2007 (RU 2006 5379; FF 2005 5701).
+RS 951.31
+Nuovo testo giusta il n. II 8 dell’all. alla L del 23 giu. 2006 sugli investimenti collettivi,
+in vigore dal 1° gen. 2007 (RU 2006 5379; FF 2005 5701).
+
+7
+
+642.21
+
+Imposte
+
 Art. 11
 II. Modo di
 esecuzione
@@ -426,8 +464,8 @@ ni che seguono, sia col pagamento dell’imposta (art. 12 e segg.), sia
 con la notifica della prestazione imponibile (art. 19 e 20).
 2 L’ordinanza d’esecuzione stabilisce a quali condizioni l’imposta pre-
 
-ventiva non è riscossa sui redditi fruttati da quote di investimenti collettivi di capitale ai sensi della LICol37 qualora venga presentata una
-dichiarazione bancaria (affidavit).38
+ventiva non è riscossa sui redditi fruttati da quote di investimenti collettivi di capitale ai sensi della LICol38 qualora venga presentata una
+dichiarazione bancaria (affidavit).39
 Art. 12
 III. Pagamento
 dell’imposta
@@ -439,36 +477,11 @@ credito fiscale
 le sorge alla scadenza della prestazione imponibile. La capitalizzazione d’interessi o la decisione di trasferire la sede all’estero (art. 4
 cpv. 2), implica il sorgere del credito fiscale.
 1bis Se una società acquista ai sensi dell’articolo 4a capoverso 2 i propri diritti di partecipazione, il credito fiscale sorge allo scadere del
-termine stabilito da detta disposizione.39
-
-34
-35
-36
-37
-38
-39
-
-Nuovo testo giusta il n. II 8 dell’all. alla L del 23 giu. 2006 sugli investimenti collettivi,
-in vigore dal 1° gen. 2007 (RU 2006 5379; FF 2005 5701).
-RS 951.31
-Nuovo testo giusta il n. II 8 dell’all. alla L del 23 giu. 2006 sugli investimenti collettivi,
-in vigore dal 1° gen. 2007 (RU 2006 5379; FF 2005 5701).
-RS 951.31
-Nuovo testo giusta il n. II 8 dell’all. alla L del 23 giu. 2006 sugli investimenti collettivi,
-in vigore dal 1° gen. 2007 (RU 2006 5379; FF 2005 5701).
-Introdotto dal n. I 4 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione delle
-imprese, in vigore dal 1° gen. 1998 (RU 1998 669; FF 1997 II 963).
-
-7
-
-642.21
-
-Imposte
-
+termine stabilito da detta disposizione.40
 1ter Nel
 
 caso di fondi di tesaurizzazione il credito fiscale sorge al
-momento dell’accredito del reddito imponibile (art. 4 cpv. 1 lett. c).40
+momento dell’accredito del reddito imponibile (art. 4 cpv. 1 lett. c).41
 
 2 Per le prestazioni d’assicurazione, il credito fiscale sorge all’atto del
 
@@ -483,8 +496,17 @@ Art. 13
 
 1 L’imposta preventiva è:
 
-a.41 il 35 per cento della prestazione imponibile, per i redditi di
+a.42 il 35 per cento della prestazione imponibile, per i redditi di
 capitali mobili e le vincite alle lotterie;
+
+38
+39
+40
+41
+42
+
+8
+
 b.
 
 il 15 per cento per le rendite vitalizie e le pensioni;
@@ -493,9 +515,23 @@ c.
 
 l’8 per cento per le altre prestazioni d’assicurazione.
 
+RS 951.31
+Nuovo testo giusta il n. II 8 dell’all. alla L del 23 giu. 2006 sugli investimenti collettivi,
+in vigore dal 1° gen. 2007 (RU 2006 5379; FF 2005 5701).
+Introdotto dal n. I 4 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione delle
+imprese, in vigore dal 1° gen. 1998 (RU 1998 669; FF 1997 II 963).
+Introdotto dal n. II 8 dell’all. alla L del 23 giu. 2006 sugli investimenti collettivi, in vigore
+dal 1° gen. 2007 (RU 2006 5379; FF 2005 5701).
+Nuovo testo giusta il n. I della LF del 15 dic. 1978, in vigore dal 1° gen. 1980
+(RU 1979 499; FF 1978 I 833).
+
+642.21
+
+Imposta preventiva. LF
+
 2 Il Consiglio federale può, per la fine di un anno, ridurre al 30 per
 
-cento il saggio d’imposta stabilito nel capoverso 1 lettera a, se lo sviluppo della situazione monetaria o del mercato dei capitali lo esige.42
+cento il saggio d’imposta stabilito nel capoverso 1 lettera a, se lo sviluppo della situazione monetaria o del mercato dei capitali lo esige.43
 Art. 14
 3. Traslazione
 
@@ -514,29 +550,10 @@ solidale
 
 a.
 
-40
-41
-42
-
-8
-
 per l’imposta preventiva dovuta da una persona giuridica, da
 una società commerciale senza personalità giuridica o da un
-investimento collettivo di capitale che vengono sciolti: le per-
+investimento collettivo di capitale che vengono sciolti: le persone incaricate della liquidazione, sino a concorrenza del ricavato della liquidazione;
 
-Introdotto dal n. II 8 dell’all. alla L del 23 giu. 2006 sugli investimenti collettivi, in vigore
-dal 1° gen. 2007 (RU 2006 5379; FF 2005 5701).
-Nuovo testo giusta il n. I della LF del 15 dic. 1978, in vigore dal 1° gen. 1980
-(RU 1979 499; FF 1978 I 833).
-Introdotto dal n. I della LF del 31 gen. 1975 (RU 1975 932; FF 1975 I 323). Nuovo testo
-giusta il n. I della LF del 15 dic. 1978, in vigore dal 1° gen. 1980 (RU 1979 499;
-FF 1978 I 833).
-
-642.21
-
-Imposta preventiva. LF
-
-sone incaricate della liquidazione, sino a concorrenza del ricavato della liquidazione;
 b.
 
 per l’imposta preventiva dovuta da una persona giuridica o da
@@ -544,7 +561,7 @@ un investimento collettivo di capitale che trasferisce la sede
 all’estero: gli organi e, nel caso della società in accomandita
 per investimenti collettivi di capitale, la banca depositaria,
 sino a concorrenza del patrimonio netto della persona giuridica
-e dell’investimento collettivo di capitale.43
+e dell’investimento collettivo di capitale.44
 
 2 Le persone designate al capoverso 1 rispondono soltanto dei crediti
 
@@ -555,6 +572,23 @@ fiscale.
 3 La persona solidalmente responsabile ha i medesimi diritti e doveri
 
 procedurali del contribuente.
+
+43
+
+44
+
+Introdotto dal n. I della LF del 31 gen. 1975 (RU 1975 932; FF 1975 I 323). Nuovo testo
+giusta il n. I della LF del 15 dic. 1978, in vigore dal 1° gen. 1980 (RU 1979 499;
+FF 1978 I 833).
+Nuovo testo giutsa il n. II 8 dell’all. alla L del 23 giu. 2006 sugli investimenti collettivi,
+in vigore dal 1° gen. 2007 (RU 2006 5379; FF 2005 5701).
+
+9
+
+642.21
+
+Imposte
+
 Art. 16
 5. Scadenza;
 interessi di mora
@@ -567,7 +601,7 @@ sugli interessi delle obbligazioni di cassa e degli averi di clienti presso banc
 la fine di ogni trimestre commerciale, per gli interessi maturati
 nel corso dello stesso;
 
-b.44 …
+b.45 …
 c.
 
 sugli altri redditi di capitali mobili e sulle vincite alle lotterie:
@@ -580,28 +614,10 @@ ogni mese, per le prestazioni eseguite nel corso dello stesso.
 
 2 Un interesse di mora è dovuto, senza diffida, sugli importi di imposta
 
-non ancora pagati alle scadenze stabilite dal capoverso 1. Il Dipartimento federale delle finanze stabilisce il tasso di interesse.45
+non ancora pagati alle scadenze stabilite dal capoverso 1. Il Dipartimento federale delle finanze stabilisce il tasso di interesse.46
 3 Se il debitore è dichiarato fallito, o se trasferisce il domicilio o il
 
 luogo di soggiorno all’estero, l’imposta scade all’atto di tale dichiarazione o trasferimento.
-
-43
-44
-45
-
-Nuovo testo giutsa il n. II 8 dell’all. alla L del 23 giu. 2006 sugli investimenti collettivi,
-in vigore dal 1° gen. 2007 (RU 2006 5379; FF 2005 5701).
-Abrogata dal n. II 4 della LF del 23 mar. 2007 sulla riforma II dell’imposizione delle
-imprese, con effetto dal 1° gen. 2009 (RU 2008 2893; FF 2005 4241).
-Nuovo testo giusta il n. I 4 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione
-delle imprese, in vigore dal 1° gen. 1998 (RU 1998 669; FF 1997 II 963).
-
-9
-
-642.21
-
-Imposte
-
 Art. 17
 6. Estinzione del
 credito fiscale
@@ -623,11 +639,27 @@ persone tenute al pagamento.
 Art. 18
 b. Condono
 
+45
+46
+
+10
+
 Il credito fiscale, sorto in seguito ad avvaloramento di diritti di partecipazione ammortati a scopo di risanamento o in seguito a riscatto di
 buoni di godimento emessi in occasione di un risanamento, può essere
-condonato, in quanto il pagamento dell’imposta abbia delle conseguenze particolarmente gravose per il beneficiario della prestazione
-imponibile.
+condonato, in quanto il pagamento dell’imposta abbia delle conse-
 
+Abrogata dal n. II 4 della LF del 23 mar. 2007 sulla riforma II dell’imposizione delle
+imprese, con effetto dal 1° gen. 2009 (RU 2008 2893; FF 2005 4241).
+Nuovo testo giusta il n. I 4 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione
+delle imprese, in vigore dal 1° gen. 1998 (RU 1998 669; FF 1997 II 963).
+
+642.21
+
+Imposta preventiva. LF
+
+guenze particolarmente gravose per il beneficiario della prestazione
+imponibile.
+Art. 19
 IV. Notifica
 sostitutiva
 del pagamento
@@ -638,7 +670,6 @@ d’assicurazione
 
 1 L’assicuratore deve soddisfare all’obbligazione fiscale con la notifi-
 
-Art. 19
 ca della prestazione d’assicurazione imponibile, a meno che, prima del
 versamento, lo stipulante o un avente diritto non gli comunichi, per
 iscritto, di opporsi alla notifica.
@@ -655,17 +686,11 @@ Art. 20
 2. Per i redditi
 di capitali mobili
 
-10
-
 Qualora il pagamento dell’imposta sul reddito di capitali mobili causi
 complicazioni inutili o rigori manifesti, il contribuente può essere
 autorizzato a soddisfare alla sua obbligazione fiscale mediante la
 notifica della prestazione imponibile; l’ordinanza determina i casi nei
 quali tale procedura è ammessa.
-
-642.21
-
-Imposta preventiva. LF
 
 Capo secondo: Rimborso dell’imposta preventiva
 Art. 21
@@ -701,6 +726,13 @@ d’eludere un’imposta.
 
 l’ordinanza d’esecuzione può disciplinare il diritto al rimborso in
 deroga al capoverso 1.
+
+11
+
+642.21
+
+Imposte
+
 Art. 22
 II. Aventi diritto
 1. Persone
@@ -740,13 +772,6 @@ che hanno fruttato il reddito imponibile figurano nei conti.
 2 Le persone giuridiche e le società commerciali senza personalità giu-
 
 ridica hanno diritto al rimborso dell’imposta preventiva, se alla scadenza della prestazione imponibile avevano la sede in Svizzera.
-
-11
-
-642.21
-
-Imposte
-
 3 Le imprese straniere tenute a pagare imposte cantonali o comunali
 
 sul reddito o sul patrimonio di una loro stabile organizzazione in Svizzera, hanno diritto al rimborso dell’imposta preventiva dedotta dal
@@ -761,7 +786,21 @@ altri scopi di pubblica utilità, a favore degli Svizzeri all’estero.
 alle comunità di proprietari per piani nonché ad altre unioni di persone
 e masse patrimoniali che non hanno la personalità giuridica, ma che
 dispongono di un’organizzazione propria e svolgono la loro attività in
-Svizzera o vi sono amministrate.46
+Svizzera o vi sono amministrate.47
+
+47
+
+12
+
+Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
+(RU 2000 2741; FF 2000 547 4271). Questa mod. si applica per la prima volta al rimborso
+dell’imposta preventiva sulle prestazioni imponibili che diventano esigibili dopo il 31 dic.
+2000 (n. II della detta mod.).
+
+Imposta preventiva. LF
+
+642.21
+
 Art. 25
 b. Perdita
 del diritto
@@ -777,37 +816,18 @@ questi proventi.
 tuite e simili), l’ordinanza d’esecuzione può consentire eccezioni
 all’esigenza posta dal capoverso 1 relativamente alla registrazione
 come reddito dei proventi gravati dell’imposta preventiva.
-Art. 2647
+Art. 2648
 3. Investimenti
 collettivi di
 capitale
 
-46
-
-47
-48
-
-12
-
 L’investimento collettivo di capitale che paga l’imposta preventiva sui
 redditi fruttati da quote di investimenti collettivi di capitale ai sensi
-della LICol48 (art. 10 cpv. 2) ha diritto, per conto dell’investimento
+della LICol49 (art. 10 cpv. 2) ha diritto, per conto dell’investimento
 collettivo di capitale, al rimborso dell’imposta preventiva ritenuta a
 suo carico; l’articolo 25 è applicabile per analogia.
+Art. 2750
 
-Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2741; FF 2000 547 4271). Questa mod. si applica per la prima volta al rimborso
-dell’imposta preventiva sulle prestazioni imponibili che diventano esigibili dopo il 31 dic.
-2000 (n. II della detta mod.).
-Nuovo testo giusta il n. II 8 dell’all. alla L del 23 giu. 2006 sugli investimenti collettivi,
-in vigore dal 1° gen. 2007 (RU 2006 5379; FF 2005 5701).
-RS 951.31
-
-Imposta preventiva. LF
-
-642.21
-
-Art. 2749
 4. Portatori
 stranieri di quote
 di investimenti
@@ -815,7 +835,7 @@ collettivi di
 capitale
 
 I portatori, domiciliati all’estero, di quote di investimenti collettivi di
-capitale ai sensi della LICol50 hanno diritto al rimborso dell’imposta
+capitale ai sensi della LICol51 hanno diritto al rimborso dell’imposta
 preventiva dedotta dal reddito fruttato dalle quote, a condizione che
 almeno l’80 per cento del reddito provenga da fonte estera.
 Art. 28
@@ -834,8 +854,31 @@ consolari.
 
 2 I beneficiari di esenzioni fiscali in virtù della legge del 22 giugno
 
-200751 sullo Stato ospite hanno diritto al rimborso dell’imposta preventiva se, alla scadenza della prestazione imponibile, le disposizioni
-di legge, le convenzioni o l’uso li esentano dal pagare imposte cantonali su titoli e averi in banca, e sul reddito fruttato da questi valori.52
+200752 sullo Stato ospite hanno diritto al rimborso dell’imposta preventiva se, alla scadenza della prestazione imponibile, le disposizioni
+di legge, le convenzioni o l’uso li esentano dal pagare imposte cantonali su titoli e averi in banca, e sul reddito fruttato da questi valori.53
+48
+49
+50
+51
+52
+53
+
+Nuovo testo giusta il n. II 8 dell’all. alla L del 23 giu. 2006 sugli investimenti collettivi,
+in vigore dal 1° gen. 2007 (RU 2006 5379; FF 2005 5701).
+RS 951.31
+Nuovo testo giusta il n. II 8 dell’all. alla L del 23 giu. 2006 sugli investimenti collettivi,
+in vigore dal 1° gen. 2007 (RU 2006 5379; FF 2005 5701).
+RS 951.31
+RS 192.12
+Nuovo testo giusta il n. II 9 dell’all. alla LF del 22 giu. 2007 sullo Stato ospite, in vigore
+dal 1° gen. 2008 (RU 2007 6637; FF 2006 7359).
+
+13
+
+642.21
+
+Imposte
+
 3 L’imposta preventiva non è rimborsata allo Stato estero che non con-
 
 cede la reciprocità, né alle persone appartenenti alle sue rappresentanze diplomatiche e consolari.
@@ -853,35 +896,8 @@ istanza scritta all’autorità competente.
 civile in cui è venuta a scadere la prestazione imponibile.
 3 L’istanza può essere presentata prima quando si diano motivi im-
 
-portanti (cessazione dell’assoggettamento, scioglimento di una persona giuridica, fallimento, ecc.) o conseguenze particolarmente rigorose.53
-4 ...54
-
-49
-50
-51
-52
-53
-
-54
-
-Nuovo testo giusta il n. II 8 dell’all. alla L del 23 giu. 2006 sugli investimenti collettivi,
-in vigore dal 1° gen. 2007 (RU 2006 5379; FF 2005 5701).
-RS 951.31
-RS 192.12
-Nuovo testo giusta il n. II 9 dell’all. alla LF del 22 giu. 2007 sullo Stato ospite, in vigore
-dal 1° gen. 2008 (RU 2007 6637; FF 2006 7359).
-Nuovo testo giusta il n. I 3 della LF del 22 mar. 2013 sull’adeguamento formale delle basi
-temporali per l’imposizione diretta delle persone fisiche, in vigore dal 1° gen. 2014
-(RU 2013 2397; FF 2011 3279).
-Abrogato dal n. I 3 della LF del 22 mar. 2013 sull’adeguamento formale delle basi
-temporali per l’imposizione diretta delle persone fisiche, con effetto dal 1° gen. 2014
-(RU 2013 2397; FF 2011 3279).
-
-13
-
-642.21
-
-Imposte
+portanti (cessazione dell’assoggettamento, scioglimento di una persona giuridica, fallimento, ecc.) o conseguenze particolarmente rigorose.54
+4 ...55
 
 Art. 30
 2. Autorità
@@ -890,7 +906,7 @@ competenti
 1 Le persone fisiche devono presentare l’istanza di rimborso alle auto-
 
 rità fiscali del Cantone in cui erano domiciliate alla fine dell’anno
-civile nel corso del quale è venuta a scadere la prestazione imponibile.55
+civile nel corso del quale è venuta a scadere la prestazione imponibile.56
 2 Le persone giuridiche, le società commerciali senza personalità giu-
 
 ridica e tutti gli altri aventi diritto che non sono menzionati nel capoverso 1 devono presentare l’istanza di rimborso all’Amministrazione
@@ -902,9 +918,32 @@ Art. 31
 IV. Modo del
 rimborso
 
+54
+
+55
+
+56
+
+14
+
 1 I Cantoni rimborsano di regola l’imposta preventiva mediante com-
 
 puto sulle imposte cantonali e comunali dovute dall’istante, il soprappiù in contanti; essi possono prevedere nelle loro disposizioni d’esecuzione il rimborso integrale in contanti.
+
+Nuovo testo giusta il n. I 3 della LF del 22 mar. 2013 sull’adeguamento formale delle basi
+temporali per l’imposizione diretta delle persone fisiche, in vigore dal 1° gen. 2014
+(RU 2013 2397; FF 2011 3279).
+Abrogato dal n. I 3 della LF del 22 mar. 2013 sull’adeguamento formale delle basi
+temporali per l’imposizione diretta delle persone fisiche, con effetto dal 1° gen. 2014
+(RU 2013 2397; FF 2011 3279).
+Nuovo testo giusta il n. I 3 della LF del 15 dic. 2000 sul coordinamento e la
+semplificazione delle procedure di imposizione delle imposte dirette nei rapporti
+intercantonali, in vigore dal 1° gen. 2001 (RU 2001 1050; FF 2000 3390).
+
+Imposta preventiva. LF
+
+642.21
+
 2 Le imposte cantonali e comunali sulle quali l’imposta preventiva è
 
 computata, conformemente al capoverso l, sono designate nelle disposizioni d’esecuzione cantonali.
@@ -929,19 +968,6 @@ contestazione fatta dall’Amministrazione federale delle contribuzioni
 e se il termine stabilito dal capoverso 1 è trascorso, o se non rimangono almeno 60 giorni da quello del pagamento sino alla decorrenza
 del termine, un nuovo termine di 60 giorni per presentare l’istanza
 decorre dal pagamento dell’imposta.
-
-55
-
-14
-
-Nuovo testo giusta il n. I 3 della LF del 15 dic. 2000 sul coordinamento e la
-semplificazione delle procedure di imposizione delle imposte dirette nei rapporti
-intercantonali, in vigore dal 1° gen. 2001 (RU 2001 1050; FF 2000 3390).
-
-Imposta preventiva. LF
-
-642.21
-
 Art. 33
 B. Rimborso
 dell’imposta
@@ -971,6 +997,13 @@ delle contribuzioni
 zioni e prende tutte le decisioni in materia di riscossione e di rimborso
 dell’imposta preventiva, che non sono espressamente riservate ad
 un’altra autorità.
+
+15
+
+642.21
+
+Imposte
+
 2 In quanto il rimborso dell’imposta preventiva sia di competenza dei
 
 Cantoni, l’Amministrazione federale delle contribuzioni vigila che le
@@ -992,20 +1025,7 @@ ai quali spetta di rimborsare l’imposta preventiva (uffici cantonali
 dell’imposta preventiva).
 4 Le disposizioni cantonali d’esecuzione della presente legge devono
 
-essere sottoposte per approvazione alla Confederazione56.
-
-56
-
-Espr. mod. dal n. III della LF del 15 dic. 1989 conc. l’approvazione di atti legislativi dei
-Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362;
-FF 1988 II 1149).
-
-15
-
-642.21
-
-Imposte
-
+essere sottoposte per approvazione alla Confederazione57.
 Art. 36
 II. Assistenza
 fra le autorità
@@ -1026,46 +1046,32 @@ Il segreto postale, telefonico o telegrafico deve essere rispettato.
 
 fornire informazioni sono giudicate dal Consiglio federale; quelle sul
 medesimo obbligo delle autorità dei Cantoni, distretti, circoli e Comuni sono giudicate dal Tribunale federale, se il governo cantonale ha
-respinto la domanda d’informazioni (art. 110 e segg. LF 16 dic. 194357
+
+57
+
+16
+
+Espr. mod. dal n. III della LF del 15 dic. 1989 conc. l’approvazione di atti legislativi dei
+Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362;
+FF 1988 II 1149).
+
+Imposta preventiva. LF
+
+642.21
+
+respinto la domanda d’informazioni (art. 110 e segg. LF 16 dic. 194358
 sull’organizzazione giudiziaria).
 4 Le organizzazioni alle quali sono affidati compiti disciplinati dal
 
 diritto pubblico sono, nei limiti di questi compiti, tenute come le autorità a fornire informazioni. Il capoverso 3 è applicabile per analogia.
-Art. 36a58
+Art. 36a59
 IIa. Trattamento
 dei dati
-
-57
-
-58
-
-16
 
 1 L’Amministrazione federale delle contribuzioni gestisce, per l’adem-
 
 pimento dei compiti in virtù della presente legge, un sistema d’informazione. Quest’ultimo può contenere dati personali degni di particolare protezione riguardanti sanzioni amministrative e penali rilevanti
 in materia fiscale.
-
-[CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784,
-1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42, 1980 31
-n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art. 36 n. 1,
-1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1988 1776 all. II 1, 1989 504 art. 33 let.
-a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945 all. n. 1, 1995 1227 all. n. 3
-4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498 all. n. 2, 1997 1155 all. n. 6
-2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 1 3071 n. I 2, 2000 273
-all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3 1029 art.
-11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133 all. n. 7
-3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1, 2005 5685
-all. n. 7. RU 2006 1205 art. 131 cpv. 1]. Vedi ora la L del 17 giu. 2005 sul Tribunale
-federale (RS 173.110).
-Introdotto dal n. VI 2 della LF del 24 mar. 2000 concernente l’istituzione e l’adeguamento
-di basi legali per il trattamento di dati personali, in vigore dal
-1° set. 2000 (RU 2000 1891; FF 1999 7979).
-
-642.21
-
-Imposta preventiva. LF
-
 2 L’Amministrazione federale delle contribuzioni e le autorità di cui
 
 all’articolo 36 capoverso 1 si trasmettono i dati che possono essere
@@ -1086,6 +1092,33 @@ devono essere protetti da qualsiasi manipolazione, modifica e distruzione non au
 cernenti in particolare l’organizzazione e la gestione del sistema d’informazione, le categorie di dati da rilevare, il diritto d’accesso e di
 trattamento, la durata di conservazione, l’archiviazione e la distruzione
 dei dati.
+
+58
+
+59
+
+[CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784,
+1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42, 1980 31
+n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art. 36 n. 1,
+1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1988 1776 all. II 1, 1989 504 art. 33 let.
+a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945 all. n. 1, 1995 1227 all. n. 3
+4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498 all. n. 2, 1997 1155 all. n. 6
+2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 1 3071 n. I 2, 2000 273
+all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3 1029 art.
+11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133 all. n. 7
+3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1, 2005 5685
+all. n. 7. RU 2006 1205 art. 131 cpv. 1]. Vedi ora la L del 17 giu. 2005 sul Tribunale
+federale (RS 173.110).
+Introdotto dal n. VI 2 della LF del 24 mar. 2000 concernente l’istituzione e l’adeguamento
+di basi legali per il trattamento di dati personali, in vigore dal
+1° set. 2000 (RU 2000 1891; FF 1999 7979).
+
+17
+
+642.21
+
+Imposte
+
 Art. 37
 III. Obbligo
 del segreto
@@ -1123,21 +1156,18 @@ l’Amministrazione federale delle contribuzioni, senza esservi sollecitato.
 2 Il contribuente, alla scadenza dell’imposta (art. 16), è tenuto a pre-
 
 sentare spontaneamente all’Amministrazione federale delle contribuzioni il rendiconto prescritto, corredato dei giustificativi, e a pagare in
-
-17
-
-642.21
-
-Imposte
-
 pari tempo l’imposta o a fare la notifica sostitutiva del pagamento
 (art. 19 e 20).
-3 …59
+3 …60
 
 Art. 39
 2. Obbligo
 di fornire
 informazioni
+
+60
+
+18
 
 1 Il contribuente deve indicare coscienziosamente all’Amministrazione
 
@@ -1154,13 +1184,20 @@ tenere regolarmente i libri di commercio e, su richiesta
 dell’autorità, presentarli corredati dei giustificativi e di altri
 documenti.
 
+Abrogato dal n. II 4 della LF del 23 mar. 2007 sulla riforma II dell’imposizione delle
+imprese, con effetto dal 1° gen. 2009 (RU 2008 2893; FF 2005 4241).
+
+642.21
+
+Imposta preventiva. LF
+
 2 La contestazione dell’obbligo di pagare l’imposta preventiva o di
 
 presentare la notifica sostitutiva del pagamento non dispensa
 dall’obbligo di fornire informazioni.
 3 Se l’obbligo di fornire informazioni è contestato, l’Amministrazione
 
-federale delle contribuzioni emana una decisione formale.60
+federale delle contribuzioni emana una decisione formale.61
 Art. 40
 3. Verifica
 
@@ -1184,24 +1221,8 @@ federale delle contribuzioni prende una decisione.
 5 Le costatazioni fatte in occasione d’un controllo secondo il capo-
 
 verso 1 o 2 presso una banca o una cassa di risparmio ai sensi della
-legge federale dell’8 novembre 193461 su le banche e le casse di
+legge federale dell’8 novembre 193462 su le banche e le casse di
 risparmio, o presso la Banca nazionale svizzera oppure presso una
-59
-60
-61
-
-18
-
-Abrogato dal n. II 4 della LF del 23 mar. 2007 sulla riforma II dell’imposizione delle
-imprese, con effetto dal 1° gen. 2009 (RU 2008 2893; FF 2005 4241).
-Nuovo testo giusta il n. 60 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-RS 952.0
-
-642.21
-
-Imposta preventiva. LF
-
 centrale d’emissione di obbligazioni fondiarie non possono essere
 utilizzate che per l’applicazione dell’imposta preventiva. Il segreto
 bancario va rispettato.
@@ -1210,6 +1231,9 @@ Art. 41
 dell’Amministrazione
 federale delle
 contribuzioni
+
+61
+62
 
 L’Amministrazione federale delle contribuzioni prende tutte le decisioni necessarie per la riscossione dell’imposta preventiva, in particolare quando:
 a.
@@ -1228,8 +1252,18 @@ c.
 il contribuente o la persona responsabile in solido non paga
 l’imposta dovuta secondo il rendiconto.
 
+Nuovo testo giusta il n. 60 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+RS 952.0
+
+19
+
+642.21
+
+Imposte
+
 Art. 42
-5. Reclamo62
+5. Reclamo63
 
 1 Le decisioni dell’Amministrazione federale delle contribuzioni pos-
 
@@ -1249,20 +1283,8 @@ non è conforme alla legge.
 5 La decisione sul reclamo deve essere motivata e indicare i rimedi
 
 giuridici.
-
-62
-
-Nuovo testo giusta il n. 60 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-
-19
-
-642.21
-
-Imposte
-
-Art. 42a63
-Art. 4364
+Art. 42a64
+Art. 4365
 Art. 44
 6. Spese
 
@@ -1283,10 +1305,30 @@ fallimento.
 
 in giudicato, ed è contestato, la sua collocazione definitiva non si
 opera sino a quando non esista una decisione passata in giudicato.
+
+63
+64
+
+65
+
+20
+
+Nuovo testo giusta il n. 60 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+Introdotto dal n. 28 dell’all. alla LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413).
+Abrogato dal n. 60 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+Abrogato dal n. 60 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+
+642.21
+
+Imposta preventiva. LF
+
 Art. 46
 b. Trasferimento
 dei diritti
-di regresso65
+di regresso66
 
 1 Se il contribuente non ha ancora provveduto a soddisfare all’obbligo
 
@@ -1294,7 +1336,7 @@ di addossare l’imposta al beneficiario, ed è dichiarato fallito, o se, in
 una esecuzione promossa nei suoi confronti, è chiesto il pignoramento,
 i diritti di regresso che gli competono passano alla Confederazione,
 sino a concorrenza dell’imposta non ancora pagata.
-2 …66
+2 …67
 
 Art. 47
 c. Garanzie
@@ -1305,29 +1347,7 @@ per le imposte, gli interessi e le spese, anche se non siano ancora
 determinati con decisione passata in giudicato, né scaduti:
 a.
 
-63
-
-64
-65
-66
-
-20
-
 quando l’esazione appare in pericolo;
-
-Introdotto dal n. 28 dell’all. alla LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413).
-Abrogato dal n. 60 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-Abrogato dal n. 60 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-Nuovo testo giusta il n. 12 dell’all. alla LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227; FF 1991 III 1).
-Abrogato dal n. 12 dell’all. alla LF del 16 dic. 1994, con effetto dal 1° gen. 1997
-(RU 1995 1227 ; FF 1991 III 1).
-
-Imposta preventiva. LF
-
-642.21
 
 b.
 
@@ -1345,14 +1365,45 @@ lo è stato a più riprese.
 tare da garantire e l’ufficio incaricato di riceverle. Se la richiesta di
 garanzie si fonda sul capoverso 1 lettere a o b, essa vale come decreto
 di sequestro, di cui all’articolo 274 della legge federale dell’11 aprile
-188967 sulla esecuzione e sul fallimento. L’opposizione al decreto di
-sequestro non è ammessa.68
+188968 sulla esecuzione e sul fallimento. L’opposizione al decreto di
+sequestro non è ammessa.69
 3 Le richieste di garanzie dell’Amministrazione federale delle contri-
 
 buzioni possono essere impugnate mediante ricorso al Tribunale
-amministrativo federale.69
-4 Il ricorso contro richieste di garanzie non ha effetto sospensivo.70
-5 …71
+amministrativo federale.70
+4 Il ricorso contro richieste di garanzie non ha effetto sospensivo.71
+5 …72
+
+66
+67
+68
+69
+70
+71
+
+72
+
+Nuovo testo giusta il n. 12 dell’all. alla LF del 16 dic. 1994, in vigore dal 1° gen. 1997
+(RU 1995 1227; FF 1991 III 1).
+Abrogato dal n. 12 dell’all. alla LF del 16 dic. 1994, con effetto dal 1° gen. 1997
+(RU 1995 1227 ; FF 1991 III 1).
+RS 281.1
+Nuovo testo giusta il n. 12 dell’all. alla LF del 16 dic. 1994, in vigore dal 1° gen. 1997
+(RU 1995 1227; FF 1991 III 1).
+Nuovo testo giusta il n. 60 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+Introdotto dal n. 28 dell’all. alla LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413). Nuovo
+testo giusta il n. 60 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+Introdotto dal n. 28 dell’all. alla LF del 4 ott. 1991(RU 1992 288; FF 1991 II 413).
+Abrogato dal n. 60 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+
+21
+
+642.21
+
+Imposte
 
 Art. 48
 II. Rimborso
@@ -1382,32 +1433,6 @@ commercio, i giustificativi e altri documenti.
 
 diritto al rimborso non può essere accertato senza le informazioni
 chieste dall’autorità, l’istanza è respinta.
-
-67
-68
-69
-70
-
-71
-
-RS 281.1
-Nuovo testo giusta il n. 12 dell’all. alla LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227; FF 1991 III 1).
-Nuovo testo giusta il n. 60 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-Introdotto dal n. 28 dell’all. alla LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413). Nuovo
-testo giusta il n. 60 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-Introdotto dal n. 28 dell’all. alla LF del 4 ott. 1991(RU 1992 288; FF 1991 II 413).
-Abrogato dal n. 60 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-
-21
-
-642.21
-
-Imposte
-
 Art. 49
 b. Obblighi
 di terzi
@@ -1443,10 +1468,17 @@ Art. 51
 da parte della
 Confederazione
 
+22
+
 1 L’Amministrazione federale delle contribuzioni deve prendere una
 
 decisione se respinge l’istanza, in tutto o in parte, e la controversia non
 possa essere composta in altro modo.
+
+Imposta preventiva. LF
+
+642.21
+
 2 Ogni rimborso non fondato su una decisione secondo il capoverso 1,
 
 è operato con la riserva del controllo successivo del diritto al rimborso; trascorsi tre anni dal rimborso, il controllo può essere operato soltanto in relazione a un procedimento penale.
@@ -1458,13 +1490,6 @@ restituirne l’ammontare, l’Amministrazione federale delle contribuzioni pren
 
 reclamo e di ricorso e sulle spese di procedura, nonché, nel caso del
 capoverso 3, gli articoli 45 e 47 su l’esecuzione e le garanzie.
-
-22
-
-Imposta preventiva. LF
-
-642.21
-
 Art. 52
 3. Rimborso
 da parte del
@@ -1518,6 +1543,11 @@ fatti sui quali è fondato. L’articolo 55 è riservato.
 
 commissione di ricorso prende i provvedimenti di istruzione
 necessari; gli articoli 48 a 50 sono applicabili per analogia.
+23
+
+642.21
+
+Imposte
 
 3 All’Amministrazione federale delle contribuzioni deve essere data la
 
@@ -1530,13 +1560,6 @@ o cantonale delle contribuzioni ha presentato e mantiene le sue conclusioni.
 5 La commissione di ricorso decide, fondandosi sui suoi accertamenti
 
 e senza essere vincolata alle conclusioni presentate.
-
-23
-
-642.21
-
-Imposte
-
 6 La decisione sul ricorso deve essere motivata e indicare i rimedi giu-
 
 ridici; essa è notificata per iscritto alle persone direttamente interessate
@@ -1551,7 +1574,7 @@ che la procedura di reclamo e la procedura dinanzi alla commissione
 cantonale di ricorso debbano svolgersi secondo le prescrizioni della
 procedura cantonale in materia di impugnazione e di controllo delle
 tassazioni fiscali (anche per quanto riguarda i termini), quando la decisione in merito al diritto al rimborso è collegata a quella di tassazione.
-Art. 5672
+Art. 5673
 
 e. Ricorso
 al Tribunale
@@ -1581,6 +1604,18 @@ ufficio cantonale dell’imposta preventiva.
 
 tiva ha concesso a torto un rimborso, l’Amministrazione federale delle
 contribuzioni dispone, a titolo provvisionale, una riduzione corrispondente dell’ammontare che il Cantone esige in uno dei prossimi rendiconti.
+
+73
+
+24
+
+Nuovo testo giusta il n. 60 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+
+Imposta preventiva. LF
+
+642.21
+
 4 Trascorsi tre anni dalla fine dell’anno civile in cui la decisione di
 
 rimborso dell’ufficio cantonale dell’imposta preventiva è passata in
@@ -1590,21 +1625,9 @@ Art. 58
 II. Conseguenze
 delle riduzione
 
-72
-
-24
-
 1 Se, conformemente all’articolo 57 capoverso 3, è stata disposta una
 
 riduzione a titolo provvisionale, l’ufficio cantonale dell’imposta preventiva può chiedere a colui che ha beneficiato del rimborso contestato di restituire l’imposta. Il diritto del Cantone alla restituzione si
-
-Nuovo testo giusta il n. 60 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-
-Imposta preventiva. LF
-
-642.21
-
 estingue se non è esercitato, mediante decisione, nei sei mesi successivi alla notificazione della riduzione provvisionale.
 2 La decisione del Cantone in merito all’obbligo di restituire l’imposta
 
@@ -1620,33 +1643,26 @@ tutto o in parte, la riduzione diviene definitiva nella stessa proporzione.
 senza il consenso dell’Amministrazione federale delle
 contribuzioni, l’ufficio cantonale dell’imposta preventiva non provvede a chiedere la restituzione o se, nella sua decisione passata in giudicato, non ha provveduto a chiederla per tutto l’ammontare, la riduzione provvisionale diviene definitiva, a meno che il Cantone, nei
 nove mesi dalla notificazione, non la impugni dinanzi al Tribunale
-federale (art. 120 della L del 17 giu. 200573 sul Tribunale federale).74
+federale (art. 120 della L del 17 giu. 200574 sul Tribunale federale).75
 
 5 La decisione di restituzione presa dall’ufficio cantonale dell’imposta
 
 preventiva o dalla commissione cantonale di ricorso è equiparata a una
 sentenza esecutiva nel senso dell’articolo 80 della legge federale
-dell’11 aprile 188975 sulla esecuzione e sul fallimento.
+dell’11 aprile 188976 sulla esecuzione e sul fallimento.
 Art. 59
 D. Revisione
 e interpretazione
-delle decisioni76
+delle decisioni77
 
-1 Gli articoli 66 a 69 della legge federale del 20 dicembre 196877 sulla
-procedura amministrativa s’applicano analogamente alla revisione e
-all’interpretazione delle decisioni dell’Amministrazione federale delle
-contribuzioni e delle autorità cantonali.78
-2 …79
-3 …80
-
-73
 74
 75
 76
 77
 78
-79
-80
+
+1 Gli articoli 66 a 69 della legge federale del 20 dicembre 196878 sulla
+procedura amministrativa s’applicano analogamente alla revisione e
 
 RS 173.110
 Nuovo testo giusta il n. 60 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
@@ -1655,18 +1671,17 @@ RS 281.1
 Nuovo testo giusta l’art. 52 della LF del 27 giu. 1973 sulle tasse di bollo, in vigore dal
 1° lug. 1974 (RU 1974 11; FF 1972 II 1068).
 RS 172.021
-Nuovo testo giusta l’art. 52 della LF del 27 giu. 1973 sulle tasse di bollo, in vigore dal
-1° lug. 1974 (RU 1974 11; FF 1972 II 1068).
-Abrogato dall’art. 52 della LF del 27 giu. 1973 sulle tasse di bollo, con effetto dal 1° lug.
-1974 (RU 1974 11; FF 1972 II 1068).
-Abrogato dal n. 60 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 
 25
 
 642.21
 
 Imposte
+
+all’interpretazione delle decisioni dell’Amministrazione federale delle
+contribuzioni e delle autorità cantonali.79
+2 …80
+3 …81
 
 Art. 60
 E. Rettificazione
@@ -1675,13 +1690,13 @@ cantonali
 
 1 Gli errori di calcolo e di scrittura nei rendiconti dei Cantoni di cui
 
-all’articolo 57 possono essere rettificati nei tre anni successivi alla presentazione del rendiconto.81
+all’articolo 57 possono essere rettificati nei tre anni successivi alla presentazione del rendiconto.82
 2 L’autorità competente prende una decisione suscettiva di reclamo e
 
 di ricorso, qualora la controversia non possa essere composta.
 
 Capo quarto: Disposizioni penali
-Art. 6182
+Art. 6183
 A. Infrazioni
 I. Sottrazione
 
@@ -1701,7 +1716,7 @@ ottiene a torto un rimborso dell’imposta preventiva, o un altro
 profitto fiscale illecito,
 
 è, in quanto non si applichi l’articolo 14 della legge federale del
-22 marzo 197483 sul diritto penale amministrativo, punito a titolo di
+22 marzo 197484 sul diritto penale amministrativo, punito a titolo di
 sottrazione d’imposta con una multa fino a 30 000 franchi o fino al
 triplo dell’imposta sottratta o dell’illecito profitto, se tale triplo supera
 30 000 franchi.
@@ -1709,16 +1724,35 @@ Art. 62
 II. Messa
 in pericolo
 dell’imposta
-
+79
+80
 81
 82
 83
+84
 
 26
 
 1 Chiunque, intenzionalmente o per negligenza, compromette l’appli-
 
 cazione legale dell’imposta preventiva:
+
+Nuovo testo giusta l’art. 52 della LF del 27 giu. 1973 sulle tasse di bollo, in vigore dal
+1° lug. 1974 (RU 1974 11; FF 1972 II 1068).
+Abrogato dall’art. 52 della LF del 27 giu. 1973 sulle tasse di bollo, con effetto dal 1° lug.
+1974 (RU 1974 11; FF 1972 II 1068).
+Abrogato dal n. 60 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+Nuovo testo giusta l’art. 52 della LF del 27 giu. 1973 sulle tasse di bollo, in vigore dal
+1° lug. 1974 (RU 1974 11; FF 1972 II 1068).
+Nuovo testo giusta il n. 10 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857;
+FF 1971 I 727).
+RS 313.0
+
+Imposta preventiva. LF
+
+642.21
+
 a.
 
 non assolvendo, nella procedura di riscossione dell’imposta,
@@ -1735,20 +1769,10 @@ c.
 fornendo dati falsi o tacendo fatti rilevanti in una distinta o in
 un rendiconto, in una notifica o in un affidavit (art. 11), in
 un’istanza di rimborso, di condono dell’imposta o di esenzione
-
-Nuovo testo giusta l’art. 52 della LF del 27 giu. 1973 sulle tasse di bollo, in vigore dal
-1° lug. 1974 (RU 1974 11; FF 1972 II 1068).
-Nuovo testo giusta il n. 10 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857;
-FF 1971 I 727).
-RS 313.0
-
-642.21
-
-Imposta preventiva. LF
-
 dalla stessa, o presentando a tale occasione documenti inesatti
 per giustificare fatti rilevanti:
-d.84 fornendo informazioni inesatte come contribuente, istante o
+
+d.85 fornendo informazioni inesatte come contribuente, istante o
 terza persona tenuta a dare informazioni;
 e.
 
@@ -1765,13 +1789,13 @@ g.
 rendendo difficile, impedendo o rendendo impossibile la esecuzione normale di una verifica contabile o di altri controlli
 ufficiali,
 è punito, in quanto non si applichi una disposizione penale
-degli articoli 14 a 16 della legge federale del 22 marzo 197485
+degli articoli 14 a 16 della legge federale del 22 marzo 197486
 sul diritto penale amministrativo, con la multa fino a 20 000
-franchi.86
+franchi.87
 
 2 È riservata l’azione penale conformemente all’articolo 285 del Codi-
 
-ce penale svizzero87 quando trattasi di un’infrazione nel senso del
+ce penale svizzero88 quando trattasi di un’infrazione nel senso del
 capoverso 1 lettera g.
 Art. 63
 III. Violazione
@@ -1779,28 +1803,14 @@ dell’obbligo
 di trasferire
 l’imposta
 
-Chiunque, intenzionalmente o per negligenza, omette o si obbliga ad
-omettere il trasferimento dell’imposta preventiva è punito con una
-multa fino a 10 000 franchi.
-
-IV. Inosservanza
-di prescrizioni
-d’ordine
-
-1 Chiunque non adempie una condizione dalla quale dipende un’auto-
-
-Art. 64
-rizzazione speciale,
-chiunque contravviene a una prescrizione della presente legge o di
-un’ordinanza d’esecuzione, alle istruzioni di carattere generale emanate in base a tali prescrizioni o non osserva un decreto notificatogli
-individualmente con la comminatoria della pena contemplata nel presente articolo,
-è punito con una multa fino a 5000 franchi.
-2 È punito anche chiunque agisce per negligenza.
-
-84
 85
 86
 87
+88
+
+Chiunque, intenzionalmente o per negligenza, omette o si obbliga ad
+omettere il trasferimento dell’imposta preventiva è punito con una
+multa fino a 10 000 franchi.
 
 Nuovo testo giusta il n. 10 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857;
 FF 1971 I 727).
@@ -1815,7 +1825,21 @@ RS 311.0
 
 Imposte
 
-Art. 65 e 6688
+Art. 64
+IV. Inosservanza
+di prescrizioni
+d’ordine
+
+1 Chiunque non adempie una condizione dalla quale dipende un’auto-
+
+rizzazione speciale,
+chiunque contravviene a una prescrizione della presente legge o di
+un’ordinanza d’esecuzione, alle istruzioni di carattere generale emanate in base a tali prescrizioni o non osserva un decreto notificatogli
+individualmente con la comminatoria della pena contemplata nel presente articolo,
+è punito con una multa fino a 5000 franchi.
+2 È punito anche chiunque agisce per negligenza.
+
+Art. 65 e 6689
 Art. 67
 B. Rapporto con
 la legge federale
@@ -1823,12 +1847,12 @@ sul diritto penale
 amministrativo;
 infrazioni nella
 procedura
-cantonale89
+cantonale90
 
-1 La legge federale del 22 marzo 197490 sul diritto penale amministra-
+1 La legge federale del 22 marzo 197491 sul diritto penale amministra-
 
 tivo è applicabile; l’autorità amministrativa incaricata del procedimento e del giudizio a tenore di quella legge è l’Amministrazione federale
-delle contribuzioni.91
+delle contribuzioni.92
 2 È fatto obbligo all’autorità cantonale di denunciare all’Amministrazione federale delle contribuzioni le infrazioni commesse in una procedura dinanzi a questa autorità.
 3 Per l’inosservanza di prescrizioni d’ordine (art. 64), l’autorità canto-
 
@@ -1840,7 +1864,28 @@ A. Modificazioni
 di diritto
 anteriore
 
-…92
+89
+90
+91
+92
+93
+
+28
+
+…93
+
+Abrogati dal n. 10 dell’all. al DPA, con effetto dal 1° gen. 1975 (RU 1974 1857;
+FF 1971 I 727).
+Nuovo testo giusta il n. 10 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857;
+FF 1971 I 727).
+RS 313.0
+Nuovo testo giusta il n. 10 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857;
+FF 1971 I 727).
+Le mod. possono essere consultate alla RU 1966 371.
+
+Imposta preventiva. LF
+
+642.21
 
 Art. 69
 B. Diritto
@@ -1854,46 +1899,22 @@ di diritto pubblico svizzero prima del 10 ottobre 1921 con il promesso
 che gli interessi saranno versati senza alcuna deduzione d’imposta,
 hanno diritto al rimborso dell’imposta preventiva dedotta da questi
 interessi.
-2 …93
+2 …94
 
-88
-89
-90
-91
-92
-93
-
-28
-
-Abrogati dal n. 10 dell’all. al DPA, con effetto dal 1° gen. 1975 (RU 1974 1857;
-FF 1971 I 727).
-Nuovo testo giusta il n. 10 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857;
-FF 1971 I 727).
-RS 313.0
-Nuovo testo giusta il n. 10 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857;
-FF 1971 I 727).
-Le mod. possono essere consultate alla RU 1966 371.
-Abrogato dal n. II 8 dell’all. alla L del 23 giu. 2006 sugli investimenti collettivi, con
-effetto dal 1° gen. 2007 (RU 2006 5379; FF 2005 5701).
-
-Imposta preventiva. LF
-
-642.21
-
-Art. 7094
+Art. 7095
 II. …
 
-Art. 70a95
+Art. 70a96
 III. Disposizione
 transitoria della
 modifica del
 10 ottobre
-199796
+199797
 
 Gli articoli 4a, 12, capoverso 1bis e 16 capoverso 2 si applicano anche
 agli eventi anteriori alla loro entrata in vigore, a meno che la pretesa
 fiscale sia prescritta o stabilita in modo definitivo.
-Art. 70b97
+Art. 70b98
 
 IV. Disposizione
 transitoria della
@@ -1920,19 +1941,14 @@ che sono sorti, ai fatti che sono avvenuti e ai rapporti giuridici che si
 sono formati avanti tale data.
 3 Se la tassa sulle cedole di carte-valori estere è stata pagata con un
 
-solo versamento in blocco non sarà rimborsato nessun importo proporzionale per le cedole scadute dopo l’entrata in vigore della presente
-legge.
-4 Le cedole ai sensi della legge federale del 25 giugno 192198 concernente le tasse di bollo sulle cedole e i documenti loro equiparati
-secondo la legislazione federale sulle tasse di bollo non possono essere
-colpite dai Cantoni da una tassa di bollo o di registro.
-
-94
+solo versamento in blocco non sarà rimborsato nessun importo propor94
 95
 96
 97
-
 98
 
+Abrogato dal n. II 8 dell’all. alla L del 23 giu. 2006 sugli investimenti collettivi, con
+effetto dal 1° gen. 2007 (RU 2006 5379; FF 2005 5701).
 Abrogato dal n. II 8 dell’all. alla L del 23 giu. 2006 sugli investimenti collettivi, con
 effetto dal 1° gen. 2007 (RU 2006 5379; FF 2005 5701).
 Introdotto dal n. I 4 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione delle
@@ -1941,7 +1957,6 @@ RU 1998 669
 Introdotto dal n. I 3 della LF del 15 dic. 2000 sul coordinamento e la semplificazione delle
 procedure di imposizione delle imposte dirette nei rapporti intercantonali, in vigore dal 1°
 gen. 2001 (RU 2001 1050; FF 2000 3390).
-[CS 6 131]
 
 29
 
@@ -1949,6 +1964,13 @@ gen. 2001 (RU 2001 1050; FF 2000 3390).
 
 Imposte
 
+zionale per le cedole scadute dopo l’entrata in vigore della presente
+legge.
+4 Le cedole ai sensi della legge federale del 25 giugno 192199 concer-
+
+nente le tasse di bollo sulle cedole e i documenti loro equiparati
+secondo la legislazione federale sulle tasse di bollo non possono essere
+colpite dai Cantoni da una tassa di bollo o di registro.
 Art. 72
 D. Abrogazione
 di diritto
@@ -1958,20 +1980,20 @@ anteriore
 
 a.
 
-il decreto del Consiglio federale 1° settembre 194399 concernente la riscossione di un’imposta a titolo di precauzione
+il decreto del Consiglio federale 1° settembre 1943100 concernente la riscossione di un’imposta a titolo di precauzione
 (Imposta preventiva);
 
 b.
 
-il decreto del Consiglio federale 13 febbraio 1945100 per garantire i diritti fiscali in materia di assicurazioni;
+il decreto del Consiglio federale 13 febbraio 1945101 per garantire i diritti fiscali in materia di assicurazioni;
 
 c.
 
 gli articoli 34 a 40 e 48 del decreto federale 22 dicembre
-1938101 concernente l’attuazione dell’ordinamento transitorio
+1938102 concernente l’attuazione dell’ordinamento transitorio
 delle finanze federali.
 
-2 Gli articoli 35 a 40 e 48 del decreto federale 22 dicembre 1938102
+2 Gli articoli 35 a 40 e 48 del decreto federale 22 dicembre 1938103
 
 concernente l’attuazione dell’ordinamento transitorio delle finanze
 federali restano applicabili a tutti i fatti accaduti durante il periodo di
@@ -1985,28 +2007,41 @@ zione necessarie.
 2 Se un Cantone non può emanare tempestivamente le disposizioni
 
 d’esecuzione, il Consiglio federale prende a titolo provvisorio i provvedimenti necessari.
+
+99
+100
+
+[CS 6 131]
+[CS 6 334; RU 1949 II 1841 art. 1 lett. B n. 1 lett. d, 1950 II 1473 art. 2 ad art. 2,
+1954 1374 art. 2; CS 1 3 disp. trans. art. 8 cpv. 1 lett. b, nel testo dell’11 mag. 1958 –
+RU 1958 375]
+101 [CS 6 353; RU 1949 II 1841 art. 1 lett. B n. 1 lett. e, 1950 II 1473 art. 2 ad art. 2,
+1954 1374 art. 2]
+102 [CS 6 39 50; RU 1949 II 1841 art. 1 lett. A, 1950 II 1473 art. 2 ad art. 1, 1954 1374 art. 2]
+103 [CS 6 39 50; RU 1949 II 1841 art. 1 lett. A, 1950 II 1473 art. 2 ad art. 1, 1954 1374 art. 2]
+
+30
+
+Imposta preventiva. LF
+
+642.21
+
 Art. 74
 F. Entrata in
 vigore
 
 Il Consiglio federale fissa la data d’entrata in vigore della presente
 legge.
-Data dell’entrata in vigore: 1° gennaio 1967103
+Data dell’entrata in vigore: 1° gennaio 1967104
 
-99
+104
 
-100
-101
-102
-103
-
-30
-
-[CS 6 334; RU 1949 II 1841 art. 1 lett. B n. 1 lett. d, 1950 II 1473 art. 2 ad art. 2,
-1954 1374 art. 2; CS 1 3 disp. trans. art. 8 cpv. 1 lett. b, nel testo dell’11 mag. 1958 –
-RU 1958 375]
-[CS 6 353; RU 1949 II 1841 art. 1 lett. B n. 1 lett. e, 1950 II 1473 art. 2 ad art. 2,
-1954 1374 art. 2]
-[CS 6 39 50; RU 1949 II 1841 art. 1 lett. A, 1950 II 1473 art. 2 ad art. 1, 1954 1374 art. 2]
-[CS 6 39 50; RU 1949 II 1841 art. 1 lett. A, 1950 II 1473 art. 2 ad art. 1, 1954 1374 art. 2]
 DCF del 28 gen. 1966.
+
+31
+
+642.21
+
+32
+
+Imposte
