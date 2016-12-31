@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.3"
 title: "Gesetz über eGovernment und Informatik"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/9582/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/9584/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2673"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über eGovernment und Informatik
 (eGovG)
-vom 4. Juni 2012 (Stand 1. Januar 2013)
+vom 4. Juni 2012 (Stand 1. Januar 2017)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 103 Abs.1 der Verfassung des Kantons Appenzell A.Rh.
@@ -49,7 +49,7 @@ Das Gesetz gilt für den Kanton mit seinen Verwaltungseinheiten und selbständig
 
 KV (bGS 111.1)
 * vgl. Änderungstabelle am Schluss des Erlasses
-1223 / 2012, S. 724
+Lf. Nr. / Abl. 1223 / 2012, S. 724
 
 1
 
@@ -62,9 +62,7 @@ Grundsatz
 
 1
 
-Kanton und Gemeinden nutzen Informations- und Kommunikationstechnologien zur dauernden Verbesserung ihrer Aufgabenerfüllung und zur
-Vereinfachung des Geschäftsverkehrs. Sie orientieren sich am Stand der
-Technik.
+Kanton und Gemeinden nutzen Informations- und Kommunikationstechnologien zur dauernden Verbesserung ihrer Aufgabenerfüllung und zur Vereinfachung des Geschäftsverkehrs. Sie orientieren sich am Stand der Technik.
 2
 
 Kanton und Gemeinden legen periodisch eine gemeinsame eGovernmentund Informatik-Strategie fest.
@@ -199,8 +197,9 @@ AR Informatik AG
 
 1
 
-Unter der Firma "AR Informatik AG" (nachfolgend ARI) besteht eine spezialgesetzliche Aktiengesellschaft mit eigener Rechtspersönlichkeit und Sitz in
-Herisau.
+Unter der Firma "AR Informatik AG" (nachfolgend ARI) besteht eine
+spezialgesetzliche Aktiengesellschaft mit eigener Rechtspersönlichkeit und
+Sitz in Herisau.
 2
 
 Die ARI übernimmt die AR-NET Informatik AG nach Art. 751 OR1).
@@ -237,7 +236,8 @@ Aktienkapital, Darlehen und Reserven
 Das Aktienkapital beträgt 1'500'000 Franken und ist eingeteilt in 1'200 Namenaktien zu einem Nennwert von je 1'250 Franken.
 2
 
-Kanton und Gemeinden bringen die Vermögenswerte aus der AR-NET Informatik AG im Wert von 1'000'000 Franken ein. Der Kanton erbringt darüber hinaus eine Einlage im Wert von 500'000 Franken.
+Kanton und Gemeinden bringen die Vermögenswerte aus der AR-NET Informatik AG im Wert von 1'000'000 Franken ein. Der Kanton erbringt darüber
+hinaus eine Einlage im Wert von 500'000 Franken.
 1)
 
 4
@@ -342,8 +342,8 @@ f)
 g)
 
 den Erlass und die Änderung der Statuten;
-die Wahl des Verwaltungsrates sowie des Präsidiums aus der Mitte
-der drei unabhängigen Mitglieder des Verwaltungsrates;
+die Wahl des Verwaltungsrates sowie des Präsidiums aus der Mitte der
+drei unabhängigen Mitglieder des Verwaltungsrates;
 die Wahl der Revisionsstelle;
 die Genehmigung des Lageberichtes und der Jahresrechnung;
 den Beschluss über die Gewinnverwendung;
@@ -412,6 +412,17 @@ einem Direktor oder einer Direktorin geführt.
 2
 
 Die Geschäftsleitung ist Ansprech- und Koordinationsstelle für die Bedürfnisse von Kanton und Gemeinden sowie der Kunden.
+Art. 18a * Massgebliches Personalrecht
+1
+
+Die Arbeitsverhältnisse in der ARI bestimmen sich nach dem Personalgesetz und der Besoldungsverordnung.
+2
+
+Der Verwaltungsrat erlässt die Ausführungsbestimmungen zum Personalgesetz und zur Besoldungsverordnung für die Anstellungsverhältnisse der
+ARI.
+3
+
+Der Verwaltungsrat regelt die personalrechtlichen Zuständigkeiten und Aufgaben.
 Art. 19
 
 Rechnungslegung
@@ -428,6 +439,12 @@ Haftung
 
 Die ARI haftet für ihre Verbindlichkeiten und das Handeln ihrer Angestellten. Der Kanton haftet subsidiär.
 
+7
+
+142.3
+
+Ausserrhodische Gesetzessammlung
+
 IV. Schlussbestimmungen
 Art. 21
 1
@@ -440,17 +457,7 @@ Das Personalgesetz1) wird in Art. 2 Abs. 1 wie folgt geändert:
 
 Dieses Gesetz gilt für alle Angestellten des Kantons einschliesslich seiner
 Anstalten und Betriebe sowie der AR Informatik AG, soweit nicht übergeordnetes Recht etwas anderes vorsieht.
-
-1)
-
-PG (bGS 142.21)
-
-7
-
-142.3
 Art. 22
-
-Ausserrhodische Gesetzessammlung
 
 Übergangsbestimmungen
 
@@ -464,18 +471,63 @@ Referendum und Inkrafttreten
 
 1
 
-Dieses Gesetz untersteht dem fakultativen Referendum 1).
+Dieses Gesetz untersteht dem fakultativen Referendum 2).
 
 2
 
-Der Regierungsrat bestimmt das Inkrafttreten 2) .
+Der Regierungsrat bestimmt das Inkrafttreten 3) .
 
 1)
 
+PG (bGS 142.21)
 Die Referendumsfrist ist am 7. August 2012 unbenützt abgelaufen (vgl. RRB vom
 21. August 2012)
+3)
 1. Januar 2013 (vgl. RRB vom 21. August 2012)
-
 2)
 
 8
+
+Ausserrhodische Gesetzessammlung
+
+142.3
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+26.09.2016
+
+Inkrafttreten
+01.01.2017
+
+Element
+Art. 18a
+
+Änderung
+eingefügt
+
+Lf. Nr. / Abl.
+1317 / 2016, S. 1304
+
+9
+
+142.3
+
+Ausserrhodische Gesetzessammlung
+
+Änderungstabelle - Nach Artikel
+Element
+Art. 18a
+
+10
+
+Beschluss
+26.09.2016
+
+Inkrafttreten
+01.01.2017
+
+Änderung
+eingefügt
+
+Lf. Nr. / Abl.
+1317 / 2016, S. 1304
