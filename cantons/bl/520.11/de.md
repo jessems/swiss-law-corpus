@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "520.11"
 title: "Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 lang: "de"
-version: "2014-05-01"
-source: "https://www.lexfind.ch/tolv/8227/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/8228/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2261"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Jagd und den Schutz wildlebender Säugetiere
 und Vögel (Jagdverordnung)
-Vom 30. Oktober 2007 (Stand 1. Mai 2014)
+Vom 30. Oktober 2007 (Stand 1. Januar 2017)
 Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
 1 Allgemeine Bestimmungen
@@ -134,7 +134,11 @@ GS 36.0358
 § 4
 Anerkennung ausländischer Jagdprüfungen
 1
-Anerkannt werden ausländische Jagdprüfungen, wenn die Prüfungsanforderungen mit jenen des Kantons Basel-Landschaft vergleichbar sind.
+Anerkannt werden ausländische Jagdprüfungen, wenn die Prüfungsanforderungen mit jenen des Kantons Basel-Landschaft vergleichbar sind und wenn: *
+a. * ein geeigneter Nachweis eines mindestens 2-jährigen Wohnsitzes im entsprechenden Prüfungsland vor und während der Zeit des Absolvierens
+der ausländischen Jagdprüfung erbracht wird oder
+b. * ein geeigneter Nachweis des Hegejahres gemäss § 4 der Verordnung
+über die Jagdprüfung1) erbracht wird.
 2
 Die Fachstelle führt eine Liste der Länder mit anerkannten Jagdprüfungen.
 3
@@ -169,6 +173,17 @@ Faustfeuerwaffen, Einsteckläufe und Fangschussgeber für den Fangschuss auf kur
 Alle Jagdwaffen müssen mit einer Sicherungsmöglichkeit oder Handspannsystem ausgerüstet sein.
 3
 Die Verwendung von Schrotläufen mit grösserem Kaliber als 12 ist verboten.
+
+1) GS 36.0645, SGS 521.11
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0358
+
+4
+
+520.11
+
 § 7
 Munition
 1
@@ -181,14 +196,6 @@ c.
 1000 Joule bei Rehwild;
 d.
 430 Joule bei Dachs, Fuchs, Feldhase, Wildkaninchen, Waschbär, Marderhund und verwilderte Hauskatze;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0358
-
-4
-
-520.11
-
 e.
 100 Joule bei den übrigen jagdbaren Tieren.
 2
@@ -215,44 +222,39 @@ Schrot- und Kugelpatronen eingesetzt werden, wenn sichergestellt ist, dass damit
 Für die Jagd auf Schwarzwild sind erlaubt: *
 a.
 Kugel- und Flintenlaufgeschosse für alle Altersklassen;
-b.
-Schrot für Schwarzwild bis 30 kg Körpergewicht aufgebrochen auf der
-lauten Jagd und bei Drückjagden.
+b. * Schrot für gestreifte Frischlinge auf der lauten Jagd und bei Drückjagden.
 § 9*
 Schussdistanzen
 1
 Die maximalen Schussdistanzen betragen:
-a.
-25 m für den Schrotschuss auf das Schwarzwild;
-b.
-35 m für den Schrotschuss auf anderes Wild als Schwarzwild und für Flintenlaufgeschosse;
+a. * …
+b. * 35 m für den Schrotschuss und für Flintenlaufgeschosse;
 c.
 200 m für den Kugelschuss.
 § 10 *
 Verwendung von Motorfahrzeugen
 1
 Die Jagd aus dem stehenden oder fahrenden Motorfahrzeug ist verboten.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0358
+
+520.11
+
+5
+
 § 11
 Ausnahmen vom Verbot der Sonntags- und Nachtjagd
 1
 Die Einzeljagd ist am 1. Mai, am 1. August, am Oster- und Pfingstmontag sowie am Stephanstag erlaubt.
 2
 Das Verfolgen und Erlegen kranker oder verletzter Tiere ist auch an öffentlichen Ruhetagen gemäss Gesetz vom 10. Juni 20101) über die öffentlichen Ruhetage und den Sonntagsverkauf gestattet. *
-
-1) GS 37.198, SGS 547
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0358
-
-5
-
-520.11
-
-Schwarzwild, Fuchs und Dachs dürfen auch nachts bejagt werden. Schwarzwild darüber hinaus in der Nacht von Samstag auf Sonntag bis zum Anbruch
-der Dämmerung.
 3
-
+Schwarzwild, Fuchs und Dachs dürfen auch nachts bejagt werden. *
+4
+Schwarzwild darf darüber hinaus in der Nacht von Samstag auf Sonntag bis
+vor Anbruch der Dämmerung und in der Nacht von Sonntag auf Montag ab An bruch der Dämmerung bejagt werden. *
 § 12 *
 Laute Jagd
 1
@@ -263,23 +265,18 @@ Die laute Jagd darf in der Zeit vom 1. Oktober bis 15. Dezember ausgeübt
 werden.
 § 12a * Drückjagd
 1
-Die Drückjagd ist eine Gesellschaftsjagd mit 3 oder mehr Jagdberechtigten,
-bei der das Wild durch möglichst wenig Beunruhigung durch die Treiber vor die
-Schützen gebracht wird. *
+Die Drückjagd ist eine Gesellschaftsjagd, bei der das Wild durch Treiber mit
+möglichst wenig Beunruhigung vor die Schützen gebracht wird. *
 2
-Drückjagden dürfen im vorgesehenen Revierteil nicht durchgeführt werden,
-wenn in diesem die geschlossene Schneedecke eine Höhe von mehr als 20 cm
-aufweist.
+…*
 3
 Drückjagden dürfen durchgeführt werden:
-a.
-ausschliesslich auf Schwarzwild aller Altersklassen, wenn Schwarzwild
-vorher im entsprechenden Revierteil bestätigt worden ist;
+a. * ausschliesslich auf Schwarzwild aller Altersklassen, wenn Schwarzwild im
+entsprechenden Revierteil regelmässig vorkommt oder unmittelbar bestätigt wurde;
 b.
 bei Bedarf in landwirtschaftlichen Kulturen, vom 1. Juli bis 30. September;
-c.
-höchstens 1-mal pro Kalenderwoche auf dem Feld und im Wald, vom 16.
-Dezember bis 31. Januar.
+c. * höchstens 1-mal pro Kalenderwoche auf dem Feld und im Wald, vom 16.
+Dezember bis Ende Februar;
 4
 In begründeten Fällen kann die Fachstelle mehr als 1 Drückjagd pro Kalenderwoche bewilligen.
 5
@@ -290,19 +287,16 @@ Schonzeiten
 Für das Rehwild gelten die Schonzeiten wie folgt:
 a.
 Rehbock: 1. Januar bis 30. April;
-b. * Rehgeiss: 1. Januar bis 15. September;
+*
+b.
+Rehgeiss: 1. Januar bis 15. September;
 c. * Rehkitz: 1. Januar bis 31. August;
 d.
 Schmalreh: 1. Januar bis 30. April und 16. Juni bis 14. August;
 e.
 Galtgeissen: 1. Januar bis 14. August.
-2
-Für Rotwild und Fasanen gilt eine ganzjährige Schonzeit.
-3
-Für das Gamswild gilt unter Berücksichtigung der Schonzeit nach Bundesgesetzgebung der besondere Abschussplan der Fachstelle. *
-4
-Mit Ausnahme der zusätzlich geschützten Tiere gemäss § 22 gelten für die
-übrigen jagdbaren Tiere die Schonzeiten gemäss der Bundesgesetzgebung.
+1) GS 37.198, SGS 547
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0358
@@ -310,6 +304,14 @@ GS 36.0358
 6
 
 520.11
+
+Für Rotwild und Fasanen gilt eine ganzjährige Schonzeit.
+Für das Gamswild gilt unter Berücksichtigung der Schonzeit nach Bundesgesetzgebung der besondere Abschussplan der Fachstelle. *
+4
+Mit Ausnahme der zusätzlich geschützten Tiere gemäss § 22 gelten für die
+übrigen jagdbaren Tiere die Schonzeiten gemäss der Bundesgesetzgebung.
+2
+3
 
 § 14
 Aufjagen, Anlocken und Verfolgen von Wild, Hochsitze
@@ -326,7 +328,7 @@ Einsatz verbotener Hilfsmittel
 1
 Die Fachstelle kann den Einsatz verbotener Hilfsmittel erlauben.
 § 16
-Verbot bestimmter Hunde
+Einsatz von Hunden auf der Jagd *
 1
 Auf der Jagd dürfen keine Hunde verwendet werden, die das Wild anhaltend
 verfolgen oder hetzen.
@@ -350,13 +352,8 @@ werden.
 2
 An den Kirrungen dürfen ausschliesslich einheimische Futtermittel, wie beispielsweise Mais, als Lockfutter ausgebracht werden.
 3
-Die ausgebrachte Futtermenge darf, bezogen auf deren Trockengehalt und
-die Grösse der Kirrung, höchstens 1 kg pro Tag betragen.
-4
-Die Fachstelle kann die Anzahl, Lage und den Betrieb von Kirrungen beschränken.
-5
-Kirrungen dürfen nur betrieben werden, wenn an diesen im Verlauf des Jagdjahres aktiv auf Schwarzwild gejagt wird. *
-
+Die ausgebrachte Futtermenge darf, bezogen auf deren Trockengewicht,
+höchstens 1 kg pro Tag betragen. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0358
@@ -364,6 +361,11 @@ GS 36.0358
 7
 
 520.11
+
+Die Fachstelle kann die Anzahl, Lage und den Betrieb von Kirrungen beschränken.
+5
+Kirrungen dürfen nur betrieben werden, wenn an diesen im Verlauf des Jagdjahres aktiv auf Schwarzwild gejagt wird. *
+4
 
 3 Jagdaufsicht
 § 18
@@ -408,11 +410,6 @@ Befugnisse der Jagdaufsicht
 Die Jagdaufsicht darf:
 a.
 das ganze Jahr das Revier mit der Waffe begehen und, wenn nötig, kranke oder verletzte Tiere erlegen;
-b.
-zivile Transportfahrzeuge, Rucksäcke, Waidtaschen oder andere Behältnisse bei Verdacht auf eine strafbare Handlung untersuchen sowie verwendete Jagdgeräte sicherstellen;
-c.
-getroffene Wildschadenverhütungsmassnahmen überprüfen.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0358
@@ -421,12 +418,16 @@ GS 36.0358
 
 520.11
 
+b.
+
+zivile Transportfahrzeuge, Rucksäcke, Waidtaschen oder andere Behältnisse bei Verdacht auf eine strafbare Handlung untersuchen sowie verwendete Jagdgeräte sicherstellen;
+c.
+getroffene Wildschadenverhütungsmassnahmen überprüfen.
+2
 Im Interesse der Hege, der Tierseuchenbekämpfung oder der Wildschadenverhütung ist die Jagdaufsicht berechtigt, Haarraubwild, Rabenkrähen, Elstern,
 Eichelhäher und verwilderte Haustauben und verwilderte Katzen im von ihr
 überwachten Revier zu erlegen. Vorbehalten bleiben besondere Weisungen
 der Fachstelle.
-2
-
 § 21
 Aus- und Weiterbildung der Jagdaufsicht
 1
@@ -468,11 +469,6 @@ solche Veranstaltung durch ein Wildruhegebiet führen.
 In Wildruhegebieten dürfen die Wege nicht verlassen werden. Davon ausgenommen sind forstliche, landwirtschaftliche, hegerische und jagdliche Tätigkeiten.
 2bis
 ... *
-3
-In Wildruhegebieten dürfen keine jagdlichen Einrichtungen erstellt werden.
-Davon ausgenommen sind Salzlecken. *
-4
-... *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0358
@@ -481,6 +477,11 @@ GS 36.0358
 
 520.11
 
+In Wildruhegebieten dürfen keine jagdlichen Einrichtungen erstellt werden.
+Davon ausgenommen sind Salzlecken. *
+4
+... *
+5
 In Wildruhegebieten darf in der Regel pro Jahr höchstens 1 Treibjagd stattfinden. Dabei dürfen die Jagdhunde unangeleint geführt werden. *
 6
 Die Fachstelle kann zum Beispiel aus seuchenpolizeilichen Gründen oder bei
@@ -488,7 +489,7 @@ zu grossen Tierbeständen eine intensivere Bejagung in Wildruhegebieten anordnen
 7
 Die Fachstelle gibt den Gemeinden die Schilder für die Kennzeichnung der
 Wildruhegebiete zum Selbstkostenpreis ab.
-5
+3
 
 § 24
 Schutz des Wildes vor Hunden
@@ -522,9 +523,6 @@ Massgebend für die Beitragsleistungen sind die Zaunlänge bei Einzäunungen
 und die Stückzahl beim Einzelschutz.
 2
 Der Beitrag pro Laufmeter Zaun oder pro Einzelschutz beträgt CHF 12.
-3
-Die Beitragshöhe darf den Betrag von CHF 30 je Pachtjahr und Hektare besitzende Waldfläche nicht überschreiten.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0358
@@ -533,11 +531,13 @@ GS 36.0358
 
 520.11
 
+Die Beitragshöhe darf den Betrag von CHF 30 je Pachtjahr und Hektare besitzende Waldfläche nicht überschreiten.
+4
 Der diesen Betrag übersteigende Aufwand geht zulasten der Waldeigentümerin oder des Waldeigentümers. Er darf nicht auf das folgende Pachtjahr übertragen werden.
 5
 Für Zäune, die innerhalb von 10 Jahren auf gleicher Fläche ein 2. Mal erstellt
 werden, reduzieren sich die Ansätze um die Hälfte.
-4
+3
 
 § 26
 Pflichten der Waldeigentümerin oder des Waldeigentümers
@@ -712,8 +712,7 @@ Ein Fehlabschuss liegt vor, wenn von jagdbaren Tieren:
 a.
 führende Muttertiere versehentlich erlegt worden sind, deren Jungtiere
 noch nicht selbständig sind und auf den Schutz des Muttertieres angewiesen sind (Laktation, Schutz);
-b.
-solche in deren Schonzeit versehentlich erlegt worden sind.
+b. * solche in deren Schonzeit, unter Einhaltung der üblichen jagdlichen Vorsichtsmassnahmen, versehentlich erlegt worden sind.
 2
 Der Abschuss von geschützten Tieren gilt nicht als Fehlabschuss und muss
 zur Anzeige gebracht werden.
@@ -721,15 +720,15 @@ zur Anzeige gebracht werden.
 Gebühren
 1
 Die Fachstelle verfügt bei einem Fehlabschuss eine Gebühr von:
-a.
-100% des Verwertungserlöses, wenn innerhalb der letzten 12 Monate keine weiteren Fehlabschüsse des Jagdberechtigten verzeichnet sind;
+a. * 100% des Verwertungserlöses, wenn innerhalb der letzten 12 Monate
+maximal 1 Fehlabschuss des Jagdberechtigten verzeichnet ist;
 b.
 50% des Verwertungserlöses, wenn innerhalb der letzten 18 Monate keine weiteren Fehlabschüsse des Jagdberechtigten verzeichnet sind;
 c.
 20% des Verwertungserlöses, wenn innerhalb der letzten 24 Monate keine weiteren Fehlabschüsse des Jagdberechtigten verzeichnet sind.
 2
-2 und mehr Fehlabschüsse innerhalb von 12 Monaten werden zur Anzeige
-gebracht.
+3 und mehr Fehlabschüsse innerhalb von 12 Monaten werden zur Anzeige
+gebracht. *
 3
 Keine Gebühr wird erhoben, wenn glaubhaft dargelegt werden kann, dass die
 allgemein üblichen jagdlichen Vorsichtsmassnahmen getroffen worden sind. *
@@ -1202,6 +1201,16 @@ geändert
 
 GS 2014.028
 
+06.12.2016
+
+01.01.2017
+
+§ 4 Abs. 1
+
+geändert
+
+GS 2016.069
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0358
@@ -1209,6 +1218,183 @@ GS 36.0358
 520.11
 
 17
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+06.12.2016
+
+01.01.2017
+
+§ 4 Abs. 1, lit. a.
+
+eingefügt
+
+GS 2016.069
+
+06.12.2016
+
+01.01.2017
+
+§ 4 Abs. 1, lit. b.
+
+eingefügt
+
+GS 2016.069
+
+06.12.2016
+
+01.01.2017
+
+§ 8 Abs. 5, lit. b.
+
+geändert
+
+GS 2016.069
+
+06.12.2016
+
+01.01.2017
+
+§ 9 Abs. 1, lit. a.
+
+aufgehoben
+
+GS 2016.069
+
+06.12.2016
+
+01.01.2017
+
+§ 9 Abs. 1, lit. b.
+
+geändert
+
+GS 2016.069
+
+06.12.2016
+
+01.01.2017
+
+§ 11 Abs. 3
+
+geändert
+
+GS 2016.069
+
+06.12.2016
+
+01.01.2017
+
+§ 11 Abs. 4
+
+eingefügt
+
+GS 2016.069
+
+06.12.2016
+
+01.01.2017
+
+§ 12a Abs. 1
+
+geändert
+
+GS 2016.069
+
+06.12.2016
+
+01.01.2017
+
+§ 12a Abs. 2
+
+aufgehoben
+
+GS 2016.069
+
+06.12.2016
+
+01.01.2017
+
+§ 12a Abs. 3, lit. a.
+
+geändert
+
+GS 2016.069
+
+06.12.2016
+
+01.01.2017
+
+§ 12a Abs. 3, lit. c.
+
+geändert
+
+GS 2016.069
+
+06.12.2016
+
+01.01.2017
+
+§ 16
+
+Titel geändert
+
+GS 2016.069
+
+06.12.2016
+
+01.01.2017
+
+§ 17 Abs. 3
+
+geändert
+
+GS 2016.069
+
+06.12.2016
+
+01.01.2017
+
+§ 35 Abs. 1, lit. b.
+
+geändert
+
+GS 2016.069
+
+06.12.2016
+
+01.01.2017
+
+§ 36 Abs. 1, lit. a.
+
+geändert
+
+GS 2016.069
+
+06.12.2016
+
+01.01.2017
+
+§ 36 Abs. 2
+
+geändert
+
+GS 2016.069
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0358
+
+520.11
+
+18
 
 Änderungstabelle - Nach Artikel
 Element
@@ -1271,6 +1457,36 @@ eingefügt
 
 GS 2014.028
 
+§ 4 Abs. 1
+
+06.12.2016
+
+01.01.2017
+
+geändert
+
+GS 2016.069
+
+§ 4 Abs. 1, lit. a.
+
+06.12.2016
+
+01.01.2017
+
+eingefügt
+
+GS 2016.069
+
+§ 4 Abs. 1, lit. b.
+
+06.12.2016
+
+01.01.2017
+
+eingefügt
+
+GS 2016.069
+
 §5
 
 26.02.2013
@@ -1311,6 +1527,16 @@ geändert
 
 GS 36.793
 
+§ 8 Abs. 5, lit. b.
+
+06.12.2016
+
+01.01.2017
+
+geändert
+
+GS 2016.069
+
 §9
 
 21.10.2008
@@ -1320,6 +1546,26 @@ GS 36.793
 totalrevidiert
 
 GS 36.793
+
+§ 9 Abs. 1, lit. a.
+
+06.12.2016
+
+01.01.2017
+
+aufgehoben
+
+GS 2016.069
+
+§ 9 Abs. 1, lit. b.
+
+06.12.2016
+
+01.01.2017
+
+geändert
+
+GS 2016.069
 
 § 10
 
@@ -1340,6 +1586,26 @@ GS 38.64
 geändert
 
 GS 37.316
+
+§ 11 Abs. 3
+
+06.12.2016
+
+01.01.2017
+
+geändert
+
+GS 2016.069
+
+§ 11 Abs. 4
+
+06.12.2016
+
+01.01.2017
+
+eingefügt
+
+GS 2016.069
 
 § 12
 
@@ -1371,6 +1637,46 @@ geändert
 
 GS 38.64
 
+§ 12a Abs. 1
+
+06.12.2016
+
+01.01.2017
+
+geändert
+
+GS 2016.069
+
+§ 12a Abs. 2
+
+06.12.2016
+
+01.01.2017
+
+aufgehoben
+
+GS 2016.069
+
+§ 12a Abs. 3, lit. a.
+
+06.12.2016
+
+01.01.2017
+
+geändert
+
+GS 2016.069
+
+§ 12a Abs. 3, lit. c.
+
+06.12.2016
+
+01.01.2017
+
+geändert
+
+GS 2016.069
+
 § 13 Abs. 1, lit. b.
 
 25.01.2011
@@ -1401,6 +1707,16 @@ geändert
 
 GS 38.64
 
+§ 16
+
+06.12.2016
+
+01.01.2017
+
+Titel geändert
+
+GS 2016.069
+
 § 16 Abs. 3
 
 26.02.2013
@@ -1410,6 +1726,16 @@ GS 38.64
 geändert
 
 GS 38.64
+
+§ 17 Abs. 3
+
+06.12.2016
+
+01.01.2017
+
+geändert
+
+GS 2016.069
 
 § 17 Abs. 5
 
@@ -1460,6 +1786,23 @@ GS 38.64
 aufgehoben
 
 GS 38.64
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0358
+
+520.11
+
+19
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 23 Abs. 5
 
@@ -1560,6 +1903,36 @@ GS 38.64
 geändert
 
 GS 38.64
+
+§ 35 Abs. 1, lit. b.
+
+06.12.2016
+
+01.01.2017
+
+geändert
+
+GS 2016.069
+
+§ 36 Abs. 1, lit. a.
+
+06.12.2016
+
+01.01.2017
+
+geändert
+
+GS 2016.069
+
+§ 36 Abs. 2
+
+06.12.2016
+
+01.01.2017
+
+geändert
+
+GS 2016.069
 
 § 36 Abs. 3
 
