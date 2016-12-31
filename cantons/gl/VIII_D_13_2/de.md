@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII D/13/2"
 title: "Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2016-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/13/2/versions/1852/show_as_json"
+version: "2017-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/13/2/versions/1911/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7365"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über Erg
 
 (Ergänzungsleistungsverordnung, ELV)
 
-Vom 27.11.2007 (Stand 01.01.2016)
+Vom 27.11.2007 (Stand 01.01.2017)
 
 Der Regierungsrat,
 
@@ -27,7 +27,7 @@ verordnet:
 
 ###### Art. 1 \* Begrenzung der Kosten stationärer Betreuung \*
 
-<sup>1</sup> Bei Aufenthalt in einem Alters- oder Pflegeheim gelangen höchstens die Ansätze gemäss Anhang 1 zur Anrechnung. \*
+<sup>1</sup> Bei Aufenthalt in einem Alters- und Pflegeheim gelangen höchstens die Ansätze gemäss Anhang 1 zur Anrechnung. \*
 
 <sup>2</sup> Bei Aufenthalt von Kindern und Jugendlichen in Pflegefamilien oder Pflegeplätzen gelangen inner- sowie ausserkantonal höchstens die Tagestaxen gemäss Anhang 1 zur Anrechnung. \*
 
@@ -225,6 +225,12 @@ verordnet:
 
 <sup>1</sup> Die Ausgleichskasse Glarus erlässt die erforderlichen administrativen Weisungen. \*
 
+###### Art. 21a \* Bekanntgabe von Daten und Amtshilfe
+
+<sup>1</sup> Die Einwohnerkontrollen der Gemeinden des Kantons Glarus teilen der Ausgleichskasse Glarus zur Erfüllung ihrer Aufgaben die notwendigen Mutationen von Personendaten mit. Die Mitteilungen erfolgen kostenlos, wöchentlich und in Listenform.
+
+<sup>2</sup> Die Ausgleichskasse Glarus übermittelt den Gemeinden des Kantons Glarus auf schriftliche Anfrage jeweils kostenlos eine Abschrift der EL-Verfügungen von Personen mit ungedeckten Heimkosten.
+
 # 4. Schlussbestimmungen
 
 ###### Art. 22 Aufhebung bisherigen Rechts
@@ -382,6 +388,8 @@ SBE X/6 414
 | 01.12.2015 | 01.01.2016 | Art. A1-1 Abs. 2, 1. | geändert | SBE 2015 58 |
 | 01.12.2015 | 01.01.2016 | Art. A1-1 Abs. 2, 2. | geändert | SBE 2015 58 |
 | 01.12.2015 | 01.01.2016 | Art. A1-2 | eingefügt | SBE 2015 58 |
+| 22.11.2016 | 01.01.2017 | Art. 1 Abs. 1 | geändert | SBE 2016 28 |
+| 22.11.2016 | 01.01.2017 | Art. 21a | eingefügt | SBE 2016 28 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -395,6 +403,7 @@ SBE X/6 414
 | Art. 1 | 27.05.2008 | 01.07.2008 | totalrevidiert | SBE X/7 524 |
 | Art. 1 | 01.12.2015 | 01.01.2016 | Sachüberschrift geänd. | SBE 2015 58 |
 | Art. 1 Abs. 1 | 01.12.2015 | 01.01.2016 | geändert | SBE 2015 58 |
+| Art. 1 Abs. 1 | 22.11.2016 | 01.01.2017 | geändert | SBE 2016 28 |
 | Art. 1 Abs. 2 | 01.12.2015 | 01.01.2016 | eingefügt | SBE 2015 58 |
 | Art. 1 Abs. 3 | 01.12.2015 | 01.01.2016 | eingefügt | SBE 2015 58 |
 | Art. 2 Abs. 1 | 23.10.2012 | 01.01.2013 | geändert | SBE XII/5 |
@@ -440,6 +449,7 @@ SBE X/6 414
 | Art. 17 Abs. 4 | 07.12.2010 | 01.01.2011 | eingefügt | SBE XI/8 523 |
 | Art. 18 | 07.12.2010 | 01.01.2011 | totalrevidiert | SBE XI/8 523 |
 | Art. 21 Abs. 1 | 07.12.2010 | 01.01.2011 | geändert | SBE XI/8 523 |
+| Art. 21a | 22.11.2016 | 01.01.2017 | eingefügt | SBE 2016 28 |
 | Titel A1. | 01.12.2015 | 01.01.2016 | geändert | SBE 2015 58 |
 | Art. A1-1 | 27.05.2008 | 01.07.2008 | totalrevidiert | SBE X/7 524 |
 | Art. A1-1 | 16.12.2008 | 01.01.2009 | totalrevidiert | SBE XI/1 63 |
