@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/759"
 title: "Ordinanza del 24 ottobre 2007 sull'ammissione, il soggiorno e l'attività lucrativa (OASA)"
 short: "OASA"
 lang: "it"
-version: "2016-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20160801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20160801-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’ammissione, il soggiorno e l’attività lucrativa
 142.201
 
 (OASA)
-del 24 ottobre 2007 (Stato 1° agosto 2016)
+del 24 ottobre 2007 (Stato 1° gennaio 2017)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 16 dicembre 20051 sugli stranieri (LStr);
@@ -3237,29 +3237,10 @@ n. 12 4705 n. II 87 4739 n. I 4 4869 n. I 6, 2007 4967]
 45
 
 142.201
-Art. 91a126
 
 Migrazione
 
-Disposizione transitoria concernente i contingenti autonomi per i
-cittadini della Croazia
-
-1 Fino all’entrata in vigore del protocollo relativo all’estensione dell’accordo sulla
-
-libera circolazione delle persone alla Croazia, la Confederazione dispone di contingenti annuali supplementari per il rilascio di permessi di soggiorno di breve durata ai
-sensi dell’articolo 19 e di permessi di dimora ai sensi dell’articolo 20 ai cittadini
-della Croazia.
-2 Per le persone di cui al capoverso 1, la Confederazione dispone pro rata temporis
-
-dei contingenti annuali seguenti:
-a.
-
-permessi di dimora (art. 20): 50,
-
-b.
-
-permessi di soggiorno di breve durata (art. 19): 450.
-
+Art. 91a126
 Art. 92
 
 Entrata in vigore
@@ -3270,8 +3251,8 @@ La presente ordinanza entra in vigore il 1° gennaio 2008.
 
 46
 
-Introdotto dal n. I dell’O del 18 giu. 2008 (RU 2008 2737). Nuovo testo giusta n. I dell’O
-del 29 nov. 2013, in vigore dal 1° lug. 2014 (RU 2013 4371, 2014 997).
+Introdotto dal n. I dell’O del 18 giu. 2008 (RU 2008 2737). Abrogato dal n. 1 dell’all.
+all’O del 21 dic. 2016, con effetto dal 1° gen. 2017 (RU 2016 5113).
 
 142.201
 
@@ -3282,7 +3263,7 @@ Allegato 1127
 
 Contingenti dei permessi di soggiorno di breve durata
 1. I contingenti dei permessi di soggiorno di breve durata per le persone di cui
-all’articolo 19 sono stabiliti complessivamente a 4000:
+all’articolo 19 sono stabiliti complessivamente a 4500:
 a.
 
 b.
@@ -3342,10 +3323,11 @@ Giura
 133
 17
 
-Contingente a disposizione della Confederazione: 2000
+Contingente a disposizione della Confederazione: 2500
 
-2. I contingenti sono validi dal 1°gennaio 2016 al 31 dicembre 2016.
-3. I contingenti liberati in virtù della modifica del 28 novembre 2014128 della presente ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono
+2. I contingenti sono validi dal 1°gennaio 2017 al 31 dicembre 2017.
+3. I contingenti liberati in virtù della modifica dell’11 novembre 2015128 della
+presente ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono
 computati sul contingente della Confederazione (n. 1 lett. b).
 4. I contingenti dei permessi di soggiorno di breve durata per le persone di cui
 all’articolo 19a sono stabiliti complessivamente a 2000:
@@ -3365,17 +3347,17 @@ all’articolo 19a sono stabiliti complessivamente a 2000:
 
 500
 
-5. I contingenti sono validi dal 1° gennaio 2016 al 31 dicembre 2016 e sono liberati
+5. I contingenti sono validi dal 1° gennaio 2017 al 31 dicembre 2017 e sono liberati
 trimestralmente.
-6. I contingenti liberati in virtù della modifica del 28 novembre 2014 della presente
+6. I contingenti liberati in virtù della modifica dell’11 novembre 2015 della presente
 ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono riportati
 sul primo trimestre dell’anno successivo.
 
 127
 
-Nuovo testo giusta il n. I dell’O dell’11 nov. 2015, in vigore dal 1° gen. 2016
-(RU 2015 4737).
-128 RU 2014 4441
+Nuovo testo giusta il n. I dell’O del 23 nov. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4495).
+128 RU 2015 4737
 
 47
 
@@ -3388,7 +3370,7 @@ Allegato 2129
 
 Contingenti dei permessi di dimora
 1. I contingenti dei permessi di dimora per le persone di cui all’articolo 20 sono
-stabiliti complessivamente a 2500:
+stabiliti complessivamente a 3000:
 a.
 
 b.
@@ -3448,10 +3430,11 @@ Giura
 83
 11
 
-Contingente a disposizione della Confederazione: 1250
+Contingente a disposizione della Confederazione: 1750
 
-2. I contingenti sono validi dal 1°gennaio 2016 al 31 dicembre 2016.
-3. I contingenti liberati in virtù della modifica del 28 novembre 2014130 della presente ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono
+2. I contingenti sono validi dal 1°gennaio 2017 al 31 dicembre 2017.
+3. I contingenti liberati in virtù della modifica dell’11 novembre 2015130 della
+presente ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono
 computati sul contingente della Confederazione (n. 1 lett. b).
 4. I contingenti dei permessi di dimora per le persone di cui all’articolo 20a sono
 stabiliti complessivamente a 250:
@@ -3471,17 +3454,17 @@ stabiliti complessivamente a 250:
 
 63
 
-5. I contingenti sono validi dal 1° gennaio 2016 al 31 dicembre 2016 e sono liberati
+5. I contingenti sono validi dal 1° gennaio 2017 al 31 dicembre 2017 e sono liberati
 trimestralmente.
-6. I contingenti liberati in virtù della modifica del 28 novembre 2014 della presente
+6. I contingenti liberati in virtù della modifica dell’11 novembre 2015 della presente
 ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono riportati
 sul primo trimestre dell’anno successivo.
 
 129
 
-Nuovo testo giusta il n. I dell’O dell’11 nov. 2015, in vigore dal 1° gen. 2016
-(RU 2015 4737).
-130 RU 2014 4441
+Nuovo testo giusta il n. I dell’O del 23 nov. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4495).
+130 RU 2015 4737
 
 48
 

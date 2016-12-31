@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/759"
 title: "Verordnung vom 24. Oktober 2007 über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE)"
 short: "VZAE"
 lang: "de"
-version: "2016-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20160801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20160801-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Erwerbstätigkeit
 142.201
 
 (VZAE)
-vom 24. Oktober 2007 (Stand am 1. August 2016)
+vom 24. Oktober 2007 (Stand am 1. Januar 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 16. Dezember 20051 über die Ausländerinnen
@@ -119,8 +119,7 @@ Art. 510
 Einreiseerlaubnis
 
 Wird ein Gesuch um eine Kurzaufenthalts- oder Aufenthaltsbewilligung mit Erwerbstätigkeit von der zuständigen Behörde gutgeheissen und befindet sich die betroffene
-Person noch im Ausland, so ermächtigt die zuständige Behörde die Auslandvertretung zur Visumausstellung. Besteht keine Visumpflicht, so stellt die zuständige
-
+Person noch im Ausland, so ermächtigt die zuständige Behörde die Auslandvertretung zur Visumausstellung. Besteht keine Visumpflicht, so stellt die zuständige Behörde der betroffenen Person auf Gesuch hin eine Zusicherung der Bewilligung aus.
 8
 9
 
@@ -137,11 +136,9 @@ Fassung gemäss Ziff. I 3 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraf
 
 Zulassung, Aufenthalt und Erwerbstätigkeit. V
 
-142.201
-
-Behörde der betroffenen Person auf Gesuch hin eine Zusicherung der Bewilligung
-aus.
 Art. 6
+
+142.201
 
 Bewilligungsverfahren
 
@@ -199,6 +196,7 @@ b.
 von den betroffenen Personen nicht verlangt werden kann, dass sie sich bei
 den zuständigen Behörden ihres Heimat- oder Herkunftsstaates um die Ausstellung oder Verlängerung eines Ausweispapiers bemühen (Art. 89 und 90
 Bst. c AuG);
+
 3
 
 142.201
@@ -2227,9 +2225,7 @@ das für bestimmte Flüge oder Abflugsorte beobachtete Risiko illegaler Migratio
 
 b.
 
-die Anzahl Personen, die bei ihrer Ankunft in der Schweiz nach einem
-vorherigen Flug nicht über die erforderlichen Reisedokumente, Visa oder
-Ausländerausweise verfügten;
+die Anzahl Personen, die bei ihrer Ankunft in der Schweiz nach einem vorherigen Flug nicht über die erforderlichen Reisedokumente, Visa oder Ausländerausweise verfügten;
 
 c.
 
@@ -3281,29 +3277,10 @@ Ziff. 12 4225 4705 Ziff. II 87 4739 Ziff. I 4 4869 Ziff. I 6, 2007 4967]
 47
 
 142.201
-Art. 91a126
 
 Migration
 
-Übergangsbestimmung zu den autonomen Vorauskontingenten
-für Staatsangehörige von Kroatien
-
-1 Bis zum Inkrafttreten des Protokolls zur Ausdehnung des Freizügigkeitsabkom-
-
-mens auf Kroatien werden für die Erteilung von Kurzaufenthaltsbewilligungen nach
-Artikel 19 und Aufenthaltsbewilligungen nach Artikel 20 an Staatsangehörige von
-Kroatien zusätzliche jährliche Kontingente für den Bund reserviert.
-2 Für die in Absatz 1 genannten Staatsangehörigen gelten pro rata temporis folgende
-
-jährliche Höchstzahlen für den Bund:
-a.
-
-Aufenthaltsbewilligungen (Art. 20): 50;
-
-b.
-
-Kurzaufenthaltsbewilligungen (Art. 19): 450.
-
+Art. 91a126
 Art. 92
 
 Inkrafttreten
@@ -3314,8 +3291,8 @@ Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
 48
 
-Eingefügt durch Ziff. I der V vom 18. Juni 2008 (AS 2008 2737). Fassung gemäss Ziff. I
-der V vom 29. Nov. 2013, in Kraft seit 1. Juli 2014 (AS 2013 4371, 2014 997).
+Eingefügt durch Ziff. I der V vom 18. Juni 2008 (AS 2008 2737). Aufgehoben durch
+Anhang Ziff. 1 der V vom 21. Dez. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 5113).
 
 142.201
 
@@ -3326,7 +3303,7 @@ Anhang 1127
 
 Höchstzahlen für Kurzaufenthaltsbewilligungen
 1. Die Höchstzahlen für Kurzaufenthaltsbewilligungen für Personen nach Artikel 19
-werden insgesamt auf 4000 festgesetzt:
+werden insgesamt auf 4500 festgesetzt:
 a.
 
 b.
@@ -3387,11 +3364,10 @@ Jura
 133
 17
 
-Höchstzahl für den Bund: 2000
+Höchstzahl für den Bund: 2500
 
-2. Die Höchstzahlen gelten für die Zeit vom 1. Januar 2016 bis zum 31. Dezember
-2016.
-3. Die durch die Änderung vom 28. November 2014128 dieser Verordnung freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht
+2. Die Höchstzahlen gelten für die Zeit vom 1. Januar 2017 bis zum 31. Dezember 2017.
+3. Die durch die Änderung vom 11. November 2015128 dieser Verordnung freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht
 werden. Sie werden der Höchstzahl des Bundes (Ziff. 1 Bst. b) angerechnet.
 4. Die Höchstzahlen für Kurzaufenthaltsbewilligungen für Personen nach Artikel 19a werden insgesamt auf 2000 festgesetzt:
 1. Januar–31. März
@@ -3410,15 +3386,14 @@ werden. Sie werden der Höchstzahl des Bundes (Ziff. 1 Bst. b) angerechnet.
 
 500
 
-5. Die Höchstzahlen gelten für die Zeit vom 1. Januar 2016 bis zum 31. Dezember
-2016 und werden quartalsweise freigegeben.
-6. Die durch die Änderung vom 28. November 2014 dieser Verordnung freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht
+5. Die Höchstzahlen gelten für die Zeit vom 1. Januar 2017 bis zum 31. Dezember 2017 und werden quartalsweise freigegeben.
+6. Die durch die Änderung vom 11. November 2015 dieser Verordnung freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht
 werden. Sie werden auf das erste Quartal des Folgejahres übertragen.
 127
 
-Fassung gemäss Ziff. I der V vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4737).
-128 AS 2014 4441
+Fassung gemäss Ziff. I der V vom 23. Nov. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4495).
+128 AS 2015 4737
 
 49
 
@@ -3431,7 +3406,7 @@ Anhang 2129
 
 Höchstzahlen für Aufenthaltsbewilligungen
 1. Die Höchstzahlen für Aufenthaltsbewilligungen für Personen nach Artikel 20
-werden insgesamt auf 2500 festgesetzt:
+werden insgesamt auf 3000 festgesetzt:
 a.
 
 b.
@@ -3492,11 +3467,10 @@ Jura
 83
 11
 
-Höchstzahl für den Bund: 1250
+Höchstzahl für den Bund: 1750
 
-2. Die Höchstzahlen gelten für die Zeit vom 1. Januar 2016 bis zum 31. Dezember
-2016.
-3. Die durch die Änderung vom 28. November 2014130 dieser Verordnung freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht
+2. Die Höchstzahlen gelten für die Zeit vom 1. Januar 2017 bis zum 31. Dezember 2017.
+3. Die durch die Änderung vom 11. November 2015130 dieser Verordnung freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht
 werden. Sie werden der Höchstzahl des Bundes (Ziff. 1 Bst. b) angerechnet.
 4. Die Höchstzahlen für Aufenthaltsbewilligungen für Personen nach Artikel 20a
 werden insgesamt auf 250 festgesetzt:
@@ -3516,15 +3490,14 @@ werden insgesamt auf 250 festgesetzt:
 
 63
 
-5. Die Höchstzahlen gelten für die Zeit vom 1. Januar 2016 bis zum 31. Dezember
-2016 und werden quartalsweise freigegeben.
-6. Die durch die Änderung vom 28. November 2014 dieser Verordnung freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht
+5. Die Höchstzahlen gelten für die Zeit vom 1. Januar 2017 bis zum 31. Dezember 2017 und werden quartalsweise freigegeben.
+6. Die durch die Änderung vom 11. November 2015 dieser Verordnung freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht
 werden. Sie werden auf das erste Quartal des Folgejahres übertragen.
 129
 
-Fassung gemäss Ziff. I der V vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4737).
-130 AS 2014 4441
+Fassung gemäss Ziff. I der V vom 23. Nov. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4495).
+130 AS 2015 4737
 
 50
 
