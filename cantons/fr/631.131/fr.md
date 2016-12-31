@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "631.131"
 title: "Verordnung FIND über den Bezug der Steuerforderungen"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/27278/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/27282/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5892"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ Intérêt rémunératoire sur les acomptes
 1
 
 Le taux de l’intérêt rémunératoire bonifié sur les acomptes payés de
-manière anticipée est fixé à 0,2 %.
+manière anticipée est fixé à 0,1 %.
 2 Pour les acomptes, les taux sont appliqués à partir des dates des échéances
 moyennes.
 3 Lorsque l’échéance moyenne des acomptes se situe au-delà de l’année
