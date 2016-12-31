@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/28"
 title: "Energieverordnung vom 7. Dezember 1998 (EnV)"
 short: "EnV"
 lang: "de"
-version: "2016-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/28/20160801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-28-20160801-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/28/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-28-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Energieverordnung
 730.01
 
 (EnV)
-vom 7. Dezember 1998 (Stand am 1. August 2016)
+vom 7. Dezember 1998 (Stand am 1. Januar 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 16 Absatz 1 des Energiegesetzes vom 26. Juni 19981
@@ -147,14 +147,11 @@ Endverbraucher anwenden.
 3 Es muss die Daten für die Informationen nach Absatz 1 Buchstaben a–c in einer
 
 Elektrizitätsbuchhaltung erfassen.
-4 Jedes
+4 Jedes kennzeichnungspflichtige Unternehmen, unabhängig davon, ob es den Pro-
 
-kennzeichnungspflichtige Unternehmen, unabhängig davon, ob es den
-Produktemix oder den Lieferantenmix gewählt hat, veröffentlicht seinen Lieferantenmix und die gesamthaft an seine Endverbraucher gelieferte Elektrizitätsmenge bis
-spätestens zum Ende des folgenden Kalenderjahres. Die Veröffentlichung hat insbesondere über die von den kennzeichnungspflichtigen Unternehmen gemeinsam
-betriebene, frei zugängliche Adresse www.stromkennzeichnung.ch im Internet zu
+duktemix oder den Lieferantenmix gewählt hat, veröffentlicht seinen Lieferantenmix
+und die gesamthaft an seine Endverbraucher gelieferte Elektrizitätsmenge bis spätestens zum Ende des folgenden Kalenderjahres. Die Veröffentlichung hat insbesondere über die von den kennzeichnungspflichtigen Unternehmen gemeinsam betriebene, frei zugängliche Adresse www.stromkennzeichnung.ch im Internet zu
 erfolgen.11
-
 Art. 1b
 
 Informationspflicht
@@ -394,8 +391,8 @@ der Anlage produziert wird (Bruttoproduktion), abzüglich der im Rahmen der Prod
 6
 
 Eingefügt durch Anhang Ziff. 2 der Stromversorgungsverordnung vom 14. März 2008,
-in Kraft seit 1. Jan. 2009 (AS 2008 1223).Fassung gemäss Ziff. I der V vom 17. Aug.
-2011, in Kraft seit 1. Okt. 2011 (AS 2011 4067).
+in Kraft seit 1. Jan. 2009 (AS 2008 1223).Fassung gemäss Ziff. I der V vom
+17. Aug. 2011, in Kraft seit 1. Okt. 2011 (AS 2011 4067).
 Fassung gemäss Anhang Ziff. 2 der Stromversorgungsverordnung vom 14. März 2008,
 in Kraft seit 1. Jan. 2009 (AS 2008 1223).
 Fassung gemäss Ziff. I der V vom 7. März 2014, in Kraft seit 1. April 2014
@@ -809,12 +806,12 @@ b.
 
 die Projekte auf der Warteliste für die übrigen Erzeugungstechnologien in
 folgender Reihenfolge:
-1. Projekte, für die bis zum vorangegangenen 31. Oktober die Inbetriebnahmemeldung oder die Projektfortschrittsmeldung oder, bei Kleinwasserkraftanlagen und Windenergie, die zweite Projektfortschrittsmeldung
-bei der nationalen Netzgesellschaft eingereicht wurde: entsprechend
-dem Anmeldedatum,
+1.51 Projekte, für die bis zum vorangegangenen 31. Oktober die Inbetriebnahmemeldung oder die Projektfortschrittsmeldung beziehungsweise,
+bei Kleinwasserkraftanlagen und Windenergieanlagen, die zweite Projektfortschrittsmeldung vollständig bei der nationalen Netzgesellschaft
+eingereicht wurde: entsprechend dem Einreichedatum dieser Meldung,
 2. die übrigen Projekte: entsprechend dem Anmeldedatum.
 
-Art. 3gter 51
+Art. 3gter 52
 
 Wirkung der Anmeldung für Photovoltaikanlagen
 
@@ -827,7 +824,7 @@ und für die Einmalvergütung. Ausbezahlt wird nur eine der beiden Vergütungen.
 
 vergütung wählen können, müssen dieses Wahlrecht (Art. 6b Abs. 3) nicht vor der
 Inbetriebnahme der Anlage ausüben.
-Art. 3h52
+Art. 3h53
 
 Meldepflichten, Inbetriebnahme
 
@@ -836,23 +833,25 @@ Meldepflichten, Inbetriebnahme
 nalen Netzgesellschaft den Projektfortschritt zu melden.
 2 Er hat die Anlage innerhalb der Fristen nach den Anhängen 1.1–1.5 in Betrieb zu
 
-nehmen und der nationalen Netzgesellschaft zu melden, dass er die Anlage in Betrieb genommen und die Ausstellerin die Anlage erfasst hat.53
+nehmen und der nationalen Netzgesellschaft zu melden, dass er die Anlage in Betrieb genommen und die Ausstellerin die Anlage erfasst hat.54
 3 Die nationale Netzgesellschaft teilt dem Antragsteller den Vergütungssatz (Art. 3b
 
 Abs. 1bis) mit.
 3bis Der Antragsteller muss die Meldung nach Absatz 2 spätestens einen Monat nach
 
-der Inbetriebnahme einreichen. Hält er diese Frist nicht ein, so hat er bis zum Nachreichen der Meldung nur Anspruch auf Vergütung des Marktpreises.54
+der Inbetriebnahme einreichen. Hält er diese Frist nicht ein, so hat er bis zum Nachreichen der Meldung nur Anspruch auf Vergütung des Marktpreises.55
 4 Überträgt der Antragsteller die Anlage auf einen neuen Inhaber, so hat er die
 
 Übertragung umgehend der nationalen Netzgesellschaft zu melden. Ohne Meldung
 wird die Vergütung an den bisherigen Inhaber ausbezahlt.
-
 51
 52
 53
 54
+55
 
+Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4617).
 Ursprünglich Art. 3gbis. Eingefügt durch Ziff. I der V vom 7. März 2014, in Kraft seit
 1. April 2014 (AS 2014 611).
 Fassung gemäss Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Okt. 2011
@@ -868,14 +867,14 @@ Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 
 Energie im Allgemeinen
 
-Art. 3hbis 55
+Art. 3hbis 56
 
 Nichteinhalten der Meldepflichten und Abweichen
 von den Angaben in der Anmeldung
 
 1 Die Verbindlichkeit des Bescheids fällt dahin, wenn:
 
-a.56 der Antragsteller die in den Anhängen 1.1–1.5 festgelegten Fristen für die
+a.57 der Antragsteller die in den Anhängen 1.1–1.5 festgelegten Fristen für die
 Meldung des Projektfortschritts oder der Inbetriebnahme nicht einhält;
 b.
 
@@ -898,7 +897,7 @@ die maximal zulässige Abweichung nach Absatz 4 überschritten wird.
 von Buchstabe a, c oder d liegen Gründe vor, für die der Antragsteller nicht einzustehen hat. Kann aus einem solchen Grund eine Frist (Abs. 1 Bst. a) nicht eingehalten werden, so kann die nationale Netzgesellschaft sie auf Gesuch hin verlängern.
 2bis Ist die Inbetriebnahme fristgerecht erfolgt und nur deren Meldung unterblieben,
 so kann die Netzgesellschaft auf den Widerruf verzichten oder auf einen bereits
-erfolgten Widerruf zurückkommen.57
+erfolgten Widerruf zurückkommen.58
 3 Das UVEK beobachtet, ob und in welchem Masse die Anlagen bei der Inbetrieb-
 
 nahme von den Angaben bei der Anmeldung abweichen.
@@ -914,17 +913,19 @@ Die Antragsteller von Neuanlagen nach Artikel 7a des Gesetzes haben ihren Netzbe
 melden. Die Netzbetreiber teilen den Antragstellern innert 30 Tagen mit, ob und
 voraussichtlich bis wann die technischen Voraussetzungen gegeben sind, um die mit
 der Neuanlage produzierte Elektrizität einspeisen zu können.
-Art. 3ibis 58
+Art. 3ibis 59
 
 Auszahlung der Vergütung
 
-1 Der Verantwortliche der Bilanzgruppe für erneuerbare Energien bezahlt den Pro-
+1 Die
 
-duzenten unabhängig von ihrer Anschlussleistung vierteljährlich die Vergütung.
-55
+nationale Netzgesellschaft bezahlt den Produzenten unabhängig von ihrer
+Anschlussleistung vierteljährlich die Vergütung. Reichen die finanziellen Mittel des
+
 56
 57
 58
+59
 
 14
 
@@ -941,21 +942,21 @@ Energieverordnung
 
 730.01
 
-Reichen die finanziellen Mittel des Fonds nach Artikel 3k und aus der Vergütung
-des Marktpreises durch die Bilanzgruppen für die Zahlung der Vergütungen nicht
-aus, so wird die Vergütung im laufenden Jahr anteilmässig ausbezahlt. Der Differenzbetrag wird im folgenden Jahr ausbezahlt.
+Fonds nach Artikel 3k und aus der Vergütung des Marktpreises durch die Bilanzgruppen und die Netzbetreiber für die Zahlung der Vergütungen nicht aus, so wird
+die Vergütung im laufenden Jahr anteilmässig ausbezahlt. Der Differenzbetrag wird
+im folgenden Jahr ausbezahlt.60
 2 Stimmt die Höhe der Vergütung nicht mit der effektiven Produktion überein, wird
 
 der entsprechende Betrag vom Produzenten zurückgefordert oder in der folgenden
 Zahlungsperiode verrechnet.
-Art. 3iter 59
+Art. 3iter 61
 
 Einhalten von Mindestanforderungen
 
 1 Die Mindestanforderungen richten sich nach den Anhängen 1.1–1.5.
 2 Wer sie nicht einhält, bekommt einstweilen keine Vergütung mehr. Die Anlage
 
-wird für die betreffende Beurteilungsperiode rückwirkend auf den jeweiligen Marktpreis (Art. 3bbis Abs. 2) gesetzt. Die zu viel erhaltene Vergütung ist zurückzuerstatten.60
+wird für die betreffende Beurteilungsperiode rückwirkend auf den jeweiligen Marktpreis (Art. 3bbis Abs. 2) gesetzt. Die zu viel erhaltene Vergütung ist zurückzuerstatten.62
 3 Werden die Mindestanforderungen wieder eingehalten, so wird die Vergütung am
 
 Ende des Kalenderjahres ohne Zins nachbezahlt.
@@ -969,7 +970,7 @@ allenfalls Auflagen machen. Bis zum Ablauf dieser Frist besteht, sofern die Aufl
 einer ganzen Beurteilungsperiode eingehalten worden, so wird die Anlage für die
 Zeit nach Ablauf der Frist rückwirkend auf den jeweiligen Marktpreis gesetzt. Die
 zu viel erhaltene Vergütung ist zurückzuerstatten.
-Art. 3iquater 61 Anforderungen an die erhebliche Erweiterung oder Erneuerung
+Art. 3iquater 63 Anforderungen an die erhebliche Erweiterung oder Erneuerung
 1 Werden die Anforderungen an die erhebliche Erweiterung oder Erneuerung nach
 
 Artikel 3a Absatz 1 Buchstabe b oder Absatz 2 während einem Kalenderjahr nicht
@@ -978,12 +979,14 @@ eingehalten, so gilt Artikel 3iter Absätze 2 und 3 sinngemäss.
 
 nahmen möglich, damit die Anforderungen wieder eingehalten werden, so gilt
 Artikel 3iter Absätze 4 und 5 sinngemäss.
-3 Liegen solche Gründe vor und sind keine Massnahmen zur Behebung möglich, so
 
-kann die nationale Netzgesellschaft die Vergütung für eine angemessene Zeit weiterhin leisten; diese Zeit darf höchstens einen Fünftel der Vergütungsdauer betra59
 60
 61
+62
+63
 
+Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4617).
 Eingefügt durch Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Okt. 2011
 (AS 2011 4067).
 Fassung gemäss Ziff. I der V vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016
@@ -997,8 +1000,10 @@ Eingefügt durch Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Okt. 2011
 
 Energie im Allgemeinen
 
-gen. Danach wird die Anlage für die Zeit, während der die Anforderungen nicht eingehalten werden, auf den Marktpreis gesetzt.
-Art. 3iquinquies 62
+3 Liegen solche Gründe vor und sind keine Massnahmen zur Behebung möglich, so
+
+kann die nationale Netzgesellschaft die Vergütung für eine angemessene Zeit weiterhin leisten; diese Zeit darf höchstens einen Fünftel der Vergütungsdauer betragen. Danach wird die Anlage für die Zeit, während der die Anforderungen nicht eingehalten werden, auf den Marktpreis gesetzt.
+Art. 3iquinquies 64
 
 Vorzeitiges Erlöschen des Vergütungsanspruchs
 
@@ -1013,7 +1018,7 @@ b.
 
 die Mindestanforderungen ein Jahr nach Ablauf der nach Artikel 3iter Absatz 4 eingeräumten Frist nicht eingehalten werden;
 
-c.63 die Anforderungen an die erhebliche Erweiterung oder Erneuerung nach Artikel 3a Absatz 1 Buchstabe b oder Absatz 2 ab der Inbetriebnahme oder,
+c.65 die Anforderungen an die erhebliche Erweiterung oder Erneuerung nach Artikel 3a Absatz 1 Buchstabe b oder Absatz 2 ab der Inbetriebnahme oder,
 wenn die Inbetriebnahme vor Erteilung des Bescheids erfolgt, ab Erteilung
 des Bescheids während mindestens zwei der ersten vier Kalenderjahre nicht
 eingehalten werden.
@@ -1022,7 +1027,7 @@ eingehalten werden.
 
 erneut anmelden, so muss er bei der Anmeldung nachweisen, dass die Mindestanforderungen und die Anforderungen an die erhebliche Erweiterung oder Erneuerung
 dauerhaft eingehalten werden können.
-Art. 3isexies 64 Änderungen nach der Inbetriebnahme
+Art. 3isexies 66 Änderungen nach der Inbetriebnahme
 1 Ein Produzent, der seine Anlage gemäss Artikel 3h in Betrieb genommen hat und
 
 der eine Vergütung erhält oder in die Warteliste aufgenommen worden ist, muss der
@@ -1034,18 +1039,15 @@ der bisherigen Anlage vorgenommen werden sollen.
 die neue Gesamtleistung angepasst. Sie berechnet sich:
 a.
 
+64
+65
+66
+
+16
+
 bei der Photovoltaik: nach dem nach Leistungen gewichteten Mittelwert der
 bei der ersten Inbetriebnahme und der Inbetriebnahme der Erweiterung oder
 Erneuerung massgeblichen Vergütungssätze;
-
-b.65 bei den übrigen Erzeugungstechnologien: nach dem bei der ersten Inbetriebnahme massgeblichen Vergütungssatz gemäss Artikel 3b Absatz 1bis.
-3 Die Vergütungsdauer wird nicht verlängert.
-62
-63
-64
-65
-
-16
 
 Eingefügt durch Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Okt. 2011
 (AS 2011 4067).
@@ -1053,13 +1055,13 @@ Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
 (AS 2014 3683).
 Eingefügt durch Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Okt. 2011
 (AS 2011 4067).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3631).
 
 Energieverordnung
 
 730.01
 
+b.67 bei den übrigen Erzeugungstechnologien: nach dem bei der ersten Inbetriebnahme massgeblichen Vergütungssatz gemäss Artikel 3b Absatz 1bis.
+3 Die Vergütungsdauer wird nicht verlängert.
 4 Wird eine Anlage durch Neuinvestitionen erweitert oder erneuert und übersteigen
 
 diese die Schwelle gemäss Artikel 3a Absatz 1 Buchstabe a und die Nutzungsdauer
@@ -1072,7 +1074,7 @@ b.
 
 das Projekt neu anmeldet.
 
-Art. 3isepties 66 Neuanmeldung
+Art. 3isepties 68 Neuanmeldung
 1 Meldet der Produzent das Projekt neu an und erhält er einen positiven Bescheid, so
 
 wird die Vergütung an die neue Gesamtleistung angepasst. Massgebend ist der
@@ -1084,14 +1086,14 @@ zu laufen.
 Vorrangsrecht in die Warteliste aufgenommen. Während der Zeit auf der Warteliste
 wird die Vergütung nach Artikel 3isexies Absatz 2 berechnet.
 
-3. Abschnitt: Zuschlag nach Artikel 15b des Gesetzes67
-Art. 3j68
+3. Abschnitt: Zuschlag nach Artikel 15b des Gesetzes69
+Art. 3j70
 
 Höhe, Neufestlegung und Erhebung
 
-1 Der Zuschlag nach Artikel 15b Absatz 1 des Gesetzes beträgt insgesamt 1,3 Rap-
+1 Der Zuschlag nach Artikel 15b Absatz 1 des Gesetzes beträgt insgesamt 1,5 Rap-
 
-pen pro kWh.69
+pen pro kWh.71
 2 Das UVEK stellt dem Bundesrat Antrag, den Zuschlag neu festzulegen, wenn die
 
 Berechnungen für die einzelnen Verwendungsarten einen Anpassungsbedarf von
@@ -1100,26 +1102,23 @@ Zuschlag voraussichtlich auf die einzelnen Verwendungsarten verteilt.
 3 Für die Berechnung der ungedeckten Kosten nach Artikel 15b Absatz 1 Buchstabe a des Gesetzes sind der voraussichtlich nicht durch Marktpreise gedeckte
 Anteil der Vergütungen, die den Produzenten nach Artikel 7a und 28a des Gesetzes
 zu bezahlen sind, sowie die Vollzugskosten zu berücksichtigen.
-3bis Für die Berechnung der Kosten nach Artikel 15b Absatz 1 Buchstabe bbis des
 
-Gesetzes sind die Vergütungen, die den Produzenten nach den Artikeln 7abis und
-28d Absatz 4 des Gesetzes zu bezahlen sind, sowie die Vollzugskosten zu berücksichtigen.70
-66
 67
 68
 69
 70
+71
 
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3631).
 Eingefügt durch Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Okt. 2011
 (AS 2011 4067).
 Fassung gemäss Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Okt. 2011
 (AS 2011 4067).
 Fassung gemäss Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Okt. 2011
 (AS 2011 4067).
-Fassung gemäss Ziff. I der V vom 24. Juni 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 2279).
-Eingefügt durch Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 2229).
+Fassung gemäss Ziff. I der V vom 29. Juni 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 2729).
 
 17
 
@@ -1127,6 +1126,10 @@ Eingefügt durch Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015
 
 Energie im Allgemeinen
 
+3bis Für die Berechnung der Kosten nach Artikel 15b Absatz 1 Buchstabe bbis des
+
+Gesetzes sind die Vergütungen, die den Produzenten nach den Artikeln 7abis und
+28d Absatz 4 des Gesetzes zu bezahlen sind, sowie die Vollzugskosten zu berücksichtigen.72
 4 Für die Berechnung der Kosten für wettbewerbliche Ausschreibungen und die
 
 Verluste aus Bürgschaften sind die Artikel 5 und 17c zu beachten. Der Anteil am
@@ -1141,12 +1144,12 @@ Fonds zur Äufnung aus den Zuschlägen
 
 1 Die nationale Netzgesellschaft führt für jede Verwendungsart des Zuschlags ein
 
-separates Konto.71
+separates Konto.73
 2 Die darin vorhandenen finanziellen Mittel sind zu einem marktüblichen Zins für
 
 risikofreie Anlagen zu verzinsen.
 
-4. Abschnitt:72 Anspruch auf Rückerstattung des Zuschlags
+4. Abschnitt:74 Anspruch auf Rückerstattung des Zuschlags
 Art. 3l
 
 Massgeblicher Zeitraum und Gegenstand des Anspruchs
@@ -1169,16 +1172,14 @@ das eine Rückerstattung beantragt wird, vollständig umfassen.
 3 Die Zielvereinbarung legt für jedes umfasste Kalenderjahr ein Energieeffizienzziel
 
 fest. Sie ist eingehalten, wenn:
-a.
-
-71
 72
+73
+74
 
 18
 
-die Energieeffizienz des Endverbrauchers während der Laufzeit der Zielvereinbarung nicht in mehr als zwei aufeinanderfolgenden Jahren und insgesamt in nicht mehr als der Hälfte der Jahre unter dem für das betreffende
-Jahr festgelegten Energieeffizienzziel liegt;
-
+Eingefügt durch Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 2229).
 Fassung gemäss Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Okt. 2011
 (AS 2011 4067).
 Fassung gemäss Ziff. I der V vom 7. März 2014, in Kraft seit 1. April 2014
@@ -1186,9 +1187,14 @@ Fassung gemäss Ziff. I der V vom 7. März 2014, in Kraft seit 1. April 2014
 
 Energieverordnung
 
+a.
+
 730.01
 
-b.73 der Endverbraucher jeweils mindestens 20 Prozent des Rückerstattungsbetrags innert drei Jahren nach der Gutheissung des Gesuchs um Rückerstattung nach Massgabe der Zielvereinbarung für zusätzliche Massnahmen zur
+die Energieeffizienz des Endverbrauchers während der Laufzeit der Zielvereinbarung nicht in mehr als zwei aufeinanderfolgenden Jahren und insgesamt in nicht mehr als der Hälfte der Jahre unter dem für das betreffende
+Jahr festgelegten Energieeffizienzziel liegt;
+
+b.75 der Endverbraucher jeweils mindestens 20 Prozent des Rückerstattungsbetrags innert drei Jahren nach der Gutheissung des Gesuchs um Rückerstattung nach Massgabe der Zielvereinbarung für zusätzliche Massnahmen zur
 Steigerung der Energieeffizienz einsetzt, deren Umsetzung ohne Einbezug
 der 20 Prozent des Rückerstattungsbetrags nicht wirtschaftlich wäre; und
 c.
@@ -1244,30 +1250,28 @@ Anpassung der Zielvereinbarung
 Amtes wegen.
 2 Es prüft die Anpassung in jedem Fall, wenn:
 
-73
-
 a.
+
+75
 
 die Energieeffizienz des Endverbrauchers um mindestens 30 Prozent unter
 oder über dem für das betreffende Jahr festgelegten Energieeffizienzziel
 liegt; und
-
-b.
-
-die Abweichung vom Energieeffizienzziel darauf zurückzuführen ist, dass
-sich Tatsachen, auf deren Basis die Zielvereinbarung erstellt wurde, wesentlich geändert haben und die Änderung nicht bloss vorübergehender Natur ist,
-
 Fassung gemäss Ziff. I der V vom 13. Mai 2015, in Kraft seit 1. Juni 2015
 (AS 2015 1415).
 
 19
 
 730.01
+b.
 
 Energie im Allgemeinen
 
+die Abweichung vom Energieeffizienzziel darauf zurückzuführen ist, dass
+sich Tatsachen, auf deren Basis die Zielvereinbarung erstellt wurde, wesentlich geändert haben und die Änderung nicht bloss vorübergehender Natur ist,
 namentlich bei einer wesentlichen und dauerhaften Änderung der Struktur
 oder Geschäftstätigkeit des Endverbrauchers.
+
 3 Der Endverbraucher hat das BFE umgehend zu informieren, wenn sich Tatsachen
 
 ändern, auf deren Basis die Zielvereinbarung erstellt wurde.
@@ -1305,8 +1309,8 @@ zent des bezahlten Zuschlags zurückerstattet.
 
 von Artikel 3osexies Absatz 1 zweiter Satz.
 
-4a. Abschnitt:74 Verfahren zur Rückerstattung des Zuschlags
-Art. 3oter75
+4a. Abschnitt:76 Verfahren zur Rückerstattung des Zuschlags
+Art. 3oter77
 
 Gesuch um Rückerstattung
 
@@ -1316,10 +1320,19 @@ Abschluss des Geschäftsjahres, für das die Rückerstattung beantragt wird, bei
 einzureichen.
 2 Es hat mindestens folgende Angaben und Unterlagen zu enthalten:
 
-74
-75
+76
+77
 
 20
+
+Eingefügt durch Ziff. I der V vom 7. März 2014, in Kraft seit 1. April 2014
+(AS 2014 611).
+Fassung gemäss Ziff. I der V vom 13. Mai 2015, in Kraft seit 1. Juni 2015
+(AS 2015 1415).
+
+Energieverordnung
+
+730.01
 
 a.
 
@@ -1328,18 +1341,9 @@ den Nachweis der Bruttowertschöpfung des letzten abgeschlossenen Geschäftsjahr
 b.
 
 die Bestätigung durch eine zugelassene Revisionsexpertin oder einen zugelassenen Revisionsexperten nach Artikel 4 des Revisionsaufsichtsgesetzes
-
-Eingefügt durch Ziff. I der V vom 7. März 2014, in Kraft seit 1. April 2014
-(AS 2014 611).
-Fassung gemäss Ziff. I der V vom 13. Mai 2015, in Kraft seit 1. Juni 2015
-(AS 2015 1415).
-
-730.01
-
-Energieverordnung
-
-vom 16. Dezember 200576, dass die Bruttowertschöpfung richtig ermittelt
+vom 16. Dezember 200578, dass die Bruttowertschöpfung richtig ermittelt
 wurde;
+
 c.
 
 den Nachweis der Elektrizitätskosten des letzten abgeschlossenen Geschäftsjahres;
@@ -1349,7 +1353,7 @@ d.
 den Nachweis der im letzten abgeschlossenen Geschäftsjahr bezogenen
 Strommenge und des dafür entrichteten Zuschlags.
 
-Art. 3oquater 77 Bruttowertschöpfung und Elektrizitätskosten
+Art. 3oquater 79 Bruttowertschöpfung und Elektrizitätskosten
 1 Als Bruttowertschöpfung gilt der Gesamtwert der im Produktions- und Dienstleis-
 
 tungsprozess erzeugten Güter und Dienstleistungen abzüglich sämtlicher Vorleistungen. Abschreibungen und Finanzierungskosten gehören nicht zu den Vorleistungen.
@@ -1362,31 +1366,22 @@ Kosten für Netznutzung, Stromlieferung sowie Abgaben und Leistungen an Gemeinwe
 
 der Grundlage des ordentlich geprüften Einzelabschlusses des abgeschlossenen
 Geschäftsjahres zu ermitteln.
-4 Soweit nach Artikel 962 des Obligationenrechts78 (OR) eine Pflicht zur Erstellung
+4 Soweit nach Artikel 962 des Obligationenrechts80 (OR) eine Pflicht zur Erstellung
 eines Abschlusses nach einem anerkannten Standard zur Rechnungslegung besteht,
 ist die Bruttowertschöpfung nach den «Fachempfehlungen zur Rechnungslegung»
-(Swiss GAAP FER) der Stiftung für Fachempfehlungen zur Rechnungslegung79
-oder nach einem anderen anerkannten Standard zur Rechnungslegung gemäss Artikel 1 Absatz 1 der Verordnung vom 21. November 201280 über die anerkannten
+(Swiss GAAP FER) der Stiftung für Fachempfehlungen zur Rechnungslegung81
+oder nach einem anderen anerkannten Standard zur Rechnungslegung gemäss Artikel 1 Absatz 1 der Verordnung vom 21. November 201282 über die anerkannten
 Standards zur Rechnungslegung zu ermitteln.
 5 Unternehmen, die der ordentlichen Revision nach Artikel 727 Absatz 1 OR nicht
 
 unterliegen, können die Bruttowertschöpfung in Abweichung von den Absätzen 3
 und 4 aufgrund der Mehrwertsteuerdeklarationen des vollen Geschäftsjahres berechnen. Eine Bestätigung durch eine zugelassene Revisionsexpertin oder einen zugelassenen Revisionsexperten ist in diesem Fall nicht notwendig.
-Art. 3oquinquies
 
-Prüfung des Gesuchs
-
-1 Das BFE entscheidet über den Anspruch eines Endverbrauchers auf Rückerstattung
-
-gestützt auf das Gesuch um Rückerstattung und den Bericht, der über die Einhaltung
-der Zielvereinbarung Auskunft gibt.81
-
-76
-77
 78
 79
 80
 81
+82
 
 SR 221.302
 Fassung gemäss Ziff. I der V vom 13. Mai 2015, in Kraft seit 1. Juni 2015
@@ -1394,8 +1389,6 @@ Fassung gemäss Ziff. I der V vom 13. Mai 2015, in Kraft seit 1. Juni 2015
 SR 220
 www.fer.ch
 SR 221.432
-Fassung gemäss Ziff. I der V vom 13. Mai 2015, in Kraft seit 1. Juni 2015
-(AS 2015 1415).
 
 21
 
@@ -1403,19 +1396,27 @@ Fassung gemäss Ziff. I der V vom 13. Mai 2015, in Kraft seit 1. Juni 2015
 
 Energie im Allgemeinen
 
+Art. 3oquinquies
+
+Prüfung des Gesuchs
+
+1 Das BFE entscheidet über den Anspruch eines Endverbrauchers auf Rückerstattung
+
+gestützt auf das Gesuch um Rückerstattung und den Bericht, der über die Einhaltung
+der Zielvereinbarung Auskunft gibt.83
 2 Liegt dem BFE noch kein Bericht vor, der über das volle Geschäftsjahr hinrei-
 
 chend Auskunft gibt, und zeichnet sich ab, dass die Einhaltung der Zielvereinbarung
 gefährdet ist, so kann das BFE mit dem Entscheid zuwarten, bis der nächste Bericht
 eingereicht und ausgewertet ist.
-Art. 3osexies 82 Jährliche Auszahlung
+Art. 3osexies 84 Jährliche Auszahlung
 1 Heisst das BFE das Gesuch um Rückerstattung gut, so wird dem Endverbraucher
 
 der Rückerstattungsbetrag unter Anrechnung allfälliger gestützt auf Artikel 3osepties
 ausbezahlter Beträge innert zweier Monate nach Gutheissung ausbezahlt. Die Berechnung des Betrags bei teilweiser Rückerstattung richtet sich nach Anhang 5.1.
 2 Die Rückerstattungsbeträge werden nicht verzinst.
 
-Art. 3osepties 83 Monatliche Auszahlung
+Art. 3osepties 85 Monatliche Auszahlung
 1 Der Endverbraucher kann beim BFE ein Gesuch um monatliche Auszahlung für
 
 das laufende Geschäftsjahr stellen. Dieses Gesuch gilt auch für die folgenden Geschäftsjahre. Es muss die Angaben und Unterlagen nach Artikel 3oter Absatz 2
@@ -1438,6 +1439,12 @@ der nach Absatz 2 berechnete Betrag für die Monate des laufenden Geschäftsjahr
 
 4 Das BFE kann die monatlichen Auszahlungen jederzeit anpassen, wenn:
 
+83
+84
+85
+
+22
+
 a.
 
 sich die für deren Berechnung relevanten Parameter ändern;
@@ -1447,18 +1454,8 @@ b.
 der Stromverbrauch des Endverbrauchers im laufenden Geschäftsjahr erheblich von dessen Stromverbrauch im letzten abgeschlossenen Geschäftsjahr
 abweicht.
 
-5 Ändern sich die Parameter nach Absatz 4, insbesondere die bezogene Strommenge,
-
-so meldet dies der Endverbraucher dem BFE umgehend.
-6 Die Beträge nach den Absätzen 2 und 3 werden an den jeweiligen definitiven
-
-Rückerstattungsbetrag angerechnet. Ergibt die Prüfung des Gesuchs um Rückerstattung eine Differenz zwischen dem tatsächlichen Anspruch des Endverbrauchers auf
-Rückerstattung und den für das betreffende Geschäftsjahr insgesamt ausbezahlten
-82
-83
-
-22
-
+Fassung gemäss Ziff. I der V vom 13. Mai 2015, in Kraft seit 1. Juni 2015
+(AS 2015 1415).
 Fassung gemäss Ziff. I der V vom 13. Mai 2015, in Kraft seit 1. Juni 2015
 (AS 2015 1415).
 Fassung gemäss Ziff. I der V vom 13. Mai 2015, in Kraft seit 1. Juni 2015
@@ -1468,17 +1465,24 @@ Energieverordnung
 
 730.01
 
+5 Ändern sich die Parameter nach Absatz 4, insbesondere die bezogene Strommenge,
+
+so meldet dies der Endverbraucher dem BFE umgehend.
+6 Die Beträge nach den Absätzen 2 und 3 werden an den jeweiligen definitiven
+
+Rückerstattungsbetrag angerechnet. Ergibt die Prüfung des Gesuchs um Rückerstattung eine Differenz zwischen dem tatsächlichen Anspruch des Endverbrauchers auf
+Rückerstattung und den für das betreffende Geschäftsjahr insgesamt ausbezahlten
 Beträgen, so wird die Differenz ausbezahlt respektive der zu viel bezahlte Betrag
 zuhanden des Fonds nach Artikel 3k zurückgefordert. Wird der Mindestbetrag nach
 Artikel 15bbis Absatz 2 Buchstabe c des Gesetzes nicht erreicht, so fordert das BFE
 sämtliche für das betreffende Geschäftsjahr ausbezahlten Rückerstattungsbeträge
 zuhanden des Fonds nach Artikel 3k zurück. Es verlangt keinen Zins.
-Art. 3oocties 84 Rückforderung unberechtigterweise erhaltener
+Art. 3oocties 86 Rückforderung unberechtigterweise erhaltener
 Rückerstattungsbeträge
 Hält der Endverbraucher die Zielvereinbarung nicht vollständig ein, so fordert das
 BFE sämtliche während der Laufzeit der Zielvereinbarung ausbezahlten Rückerstattungsbeträge zuhanden des Fonds nach Artikel 3k zurück. Es verlangt keinen
 Zins.
-Art. 3onovies 85 Private Organisationen
+Art. 3onovies 87 Private Organisationen
 1 Das BFE beauftragt geeignete private Organisationen namentlich mit:
 
 a.
@@ -1505,31 +1509,12 @@ Organisationen verpflichtet und haben ihnen insbesondere sämtliche erforderlich
 Unterlagen zur Verfügung zu stellen und während der üblichen Arbeitszeit Zutritt zu
 den Anlagen zu gewähren.
 
-5. Abschnitt: Meldepflichten, Berichterstattung, Auswertung86
-Art. 3p
-
-Meldepflichten
-
-1 Der Verantwortliche der Bilanzgruppe für erneuerbare Energien hat der nationalen
-
-Netzgesellschaft vierteljährlich insbesondere die Elektrizitätsmenge und die den
-Produzenten zu bezahlenden Vergütungen nach Erzeugungstechnologie, Kategorie
-und Leistungsklasse zu melden.
-2 Die nationale Netzgesellschaft meldet den Netzbetreibern die Umstände, die für
-
-die Abnahme der Elektrizität und deren Vergütung massgebend sind.87
-84
-85
 86
 87
 
 Eingefügt durch Ziff. I der V vom 13. Mai 2015, in Kraft seit 1. Juni 2015
 (AS 2015 1415).
 Bisheriger Art. 3oocties
-Fassung gemäss Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Okt. 2011
-(AS 2011 4067).
-Eingefügt durch Ziff. I der V vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4781).
 
 23
 
@@ -1537,6 +1522,17 @@ Eingefügt durch Ziff. I der V vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016
 
 Energie im Allgemeinen
 
+5. Abschnitt: Meldepflichten, Berichterstattung, Auswertung88
+Art. 3p
+
+Meldepflichten
+
+1 Der Verantwortliche der Bilanzgruppe für erneuerbare Energien hat der nationalen
+
+Netzgesellschaft vierteljährlich insbesondere die Elektrizitätsmenge nach Erzeugungstechnologie, Kategorie und Leistungsklasse zu melden.89
+2 Die nationale Netzgesellschaft meldet den Netzbetreibern die Umstände, die für
+
+die Abnahme der Elektrizität und deren Vergütung massgebend sind.90
 Art. 3q
 
 Berichterstattung
@@ -1546,18 +1542,21 @@ a.
 
 die Verwaltung des Fonds nach Artikel 3k;
 
-b.88 die Daten nach Artikel 3p Absatz 1;
+b.91
+
+die Daten nach Artikel 3p Absatz 1;
+
 c.
 
 die Vollzugskosten.
 
-Art. 3r89
+Art. 3r92
 
-Auswertung und Publikation90
+Auswertung und Publikation93
 
 1 Das BFE wertet die aufgrund der Artikel 1g und 3p Absatz 1 gemeldeten Daten
-und diejenigen aus der Anmeldung aus, insbesondere in Bezug auf:91
 
+und diejenigen aus der Anmeldung aus, insbesondere in Bezug auf:94
 a.
 
 Anzahl der Anlagen pro Technologie und pro Kanton;
@@ -1575,25 +1574,49 @@ d.
 Kategorien von Produzenten und ihr Anteil an den gesamthaft ausbezahlten
 Vergütungen;
 
-e. 92 den Standort der Anlagen, die Produktion und die den Produzenten bezahlte
+e. 95 den Standort der Anlagen, die Produktion und die den Produzenten bezahlte
 Vergütung;
 f.
 
 Kosten des Vollzugs.
 
 2 Es kann in die Auswertungen auch Projekte auf der Warteliste einbeziehen.
-3 Es publiziert regelmässig die Ergebnisse. Projekte auf der Warteliste sind davon
-
-ausgenommen.
-4 Es publiziert folgende Angaben zu den Anlagen, die eine Vergütung erhalten:
-
 88
 89
 90
 91
 92
+93
+94
+95
 
 24
+
+Fassung gemäss Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Okt. 2011
+(AS 2011 4067).
+Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4617).
+Eingefügt durch Ziff. I der V vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4781).
+Fassung gemäss Ziff. I der V vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4781).
+Eingefügt durch Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Okt. 2011
+(AS 2011 4067).
+Fassung gemäss Ziff. I der V vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4781).
+Fassung gemäss Ziff. I der V vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4781).
+Fassung gemäss Ziff. I der V vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4781).
+
+Energieverordnung
+
+730.01
+
+3 Es publiziert regelmässig die Ergebnisse. Projekte auf der Warteliste sind davon
+
+ausgenommen.
+4 Es publiziert folgende Angaben zu den Anlagen, die eine Vergütung erhalten:
 
 a.
 
@@ -1627,29 +1650,14 @@ h.
 
 Inbetriebnahmedatum;
 
-Fassung gemäss Ziff. I der V vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4781).
-Eingefügt durch Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Okt. 2011
-(AS 2011 4067).
-Fassung gemäss Ziff. I der V vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4781).
-Fassung gemäss Ziff. I der V vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4781).
-Fassung gemäss Ziff. I der V vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4781).
-
-Energieverordnung
-
 i.
 
-730.01
-
-Vergütungsdauer.93
+Vergütungsdauer.96
 
 5 Bei Anlagen mit einer Leistung von weniger als 30 kW erfolgt die Publikation
 
-anonymisiert.94
-Art. 3s95
+anonymisiert.97
+Art. 3s98
 
 Auskünfte
 
@@ -1671,6 +1679,11 @@ der Warteliste befinden.
 Kantone und Gemeinden behandeln die erhaltenen Daten vertraulich. Sie
 dürfen sie insbesondere nicht verwenden zur Planung von Anlagen, die realisiert
 werden sollen von:
+
+96
+97
+98
+
 a.
 
 ihnen selber;
@@ -1679,14 +1692,26 @@ b.
 
 einer ihrer Anstalten; oder
 
+Eingefügt durch Ziff. I der V vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4781).
+Eingefügt durch Ziff. I der V vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4781).
+Eingefügt durch Ziff. I der V vom 17. Aug. 2011 (AS 2011 4067). Fassung gemäss Ziff. I
+der V vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4781).
+
+25
+
+730.01
 c.
+
+Energie im Allgemeinen
 
 einer Gesellschaft, an der sie beteiligt sind.
 
 6 Für Auskünfte kann eine Gebühr erhoben werden.
 
 6. Abschnitt: Wettbewerbliche Ausschreibungen
-Art. 496
+Art. 499
 
 Ausschreibungen
 
@@ -1696,27 +1721,7 @@ BFE führt jährlich wettbewerbliche Ausschreibungen für befristete verbrauchss
 
 2 Die Effizienzmassnahmen müssen zum Ziel haben, mit möglichst gutem Kosten-
 
-Nutzen-Verhältnis Reduktionen insbesondere des Elektrizitätsverbrauchs von Ge93
-94
-95
-96
-
-Eingefügt durch Ziff. I der V vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4781).
-Eingefügt durch Ziff. I der V vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4781).
-Eingefügt durch Ziff. I der V vom 17. Aug. 2011 (AS 2011 4067). Fassung gemäss Ziff. I
-der V vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4781).
-Fassung gemäss Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Okt. 2011
-(AS 2011 4067).
-
-25
-
-730.01
-
-Energie im Allgemeinen
-
-bäuden, Fahrzeugen, Geräten oder Wirtschafts- und Dienstleistungsunternehmen
+Nutzen-Verhältnis Reduktionen insbesondere des Elektrizitätsverbrauchs von Gebäuden, Fahrzeugen, Geräten oder Wirtschafts- und Dienstleistungsunternehmen
 und eine möglichst rasche Marktreife von neuen Technologien zu erreichen.
 3 Private und öffentliche Trägerschaften können Projekte oder Programme einrei-
 
@@ -1724,7 +1729,7 @@ chen.
 4 Es werden nur Projekte oder Programme berücksichtigt, die ohne Förderbeitrag
 
 nicht realisiert würden. Der Förderbeitrag ist einmalig.
-Art. 4bis 97
+Art. 4bis 100
 
 Steuerung und Verfahren
 
@@ -1736,7 +1741,7 @@ Einzelprojekt oder -programm begrenzen und Vorhaben des Bundes von der Teilnahme
 2 Es kann die Kantone und private Stellen zum Vollzug beiziehen.
 3 Für das Bescheidverfahren gilt Artikel 3g Absatz 3 sinngemäss.
 
-Art. 4ter 98
+Art. 4ter 101
 
 Umsetzen der Massnahmen und Auszahlung
 
@@ -1748,21 +1753,27 @@ sind. Sind sie dies bis zum in Aussicht gestellten Zeitpunkt nicht, wird der Fö
 schon Zahlungen geleistet werden, bevor die Massnahmen voll umgesetzt sind.
 Voraussetzung ist, dass im Voraus festgelegte Zwischenziele erreicht werden. Wird
 ein Zwischenziel nicht erreicht, können weitere Förderbeiträge verweigert werden.
+99
+
+Fassung gemäss Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Okt. 2011
+(AS 2011 4067).
+100 Eingefügt durch Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Okt. 2011
+(AS 2011 4067).
+101 Eingefügt durch Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Okt. 2011
+(AS 2011 4067).
+
+26
+
+Energieverordnung
+
+730.01
+
 3 Wer einen Förderbeitrag zugesprochen erhalten hat, muss dem BFE und den mit
 
 dem Vollzug betrauten Stellen die zur Überprüfung des Effizienzgewinns nötigen
 Daten zur Verfügung stellen und Zugang zu den jeweiligen Anlagen gewähren.
-Art. 4quater 99
-
-Auswertung
-
+Art. 4quater 102 Auswertung
 1 Das BFE nimmt Auswertungen vor, insbesondere in Bezug auf:
-
-97
-98
-99
-
-26
 
 a.
 
@@ -1776,44 +1787,52 @@ c.
 
 erwartete und realisierte Stromeinsparung;
 
-Eingefügt durch Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Okt. 2011
-(AS 2011 4067).
-Eingefügt durch Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Okt. 2011
-(AS 2011 4067).
-Eingefügt durch Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Okt. 2011
-(AS 2011 4067).
-
-Energieverordnung
-
 d.
-
-730.01
 
 Kosteneffizienz (Fördermittel pro eingesparte kWh);
 
 2 Es publiziert die Ergebnisse jährlich.
 
-Art. 5100
+Art. 5103
 
 Zuschlag
 
 Für die Berechnung des Zuschlags nach Artikel 15b Absatz 1 Buchstabe b des
 Gesetzes sind die voraussichtlichen Kosten für Förderbeiträge und die Vollzugskosten zu berücksichtigen.
 
-2b. Kapitel:101
+2b. Kapitel:104
 Austritt aus dem Modell nach Artikel 7a des Gesetzes und
 Wiedereintritt
 Art. 6
 1 Produzenten nach Artikel 7a des Gesetzes können unter Einhaltung einer Kündigungsfrist von einem Monat auf Ende eines Kalenderjahres aus dem Einspeisemodell austreten.
 2 Sie können später wieder in das Modell eintreten. Die Bilanzgruppe für erneuer-
 
-bare Energien ist verpflichtet, die Elektrizität ab Beginn eines Kalenderjahres abzunehmen und zu vergüten.
+bare Energien ist verpflichtet, die Elektrizität ab Beginn eines Kalenderjahres abzunehmen und zu vergüten. Die Bilanzgruppe für erneuerbare Energien ist zur Abnahme und die nationale Netzgesellschaft zur Vergütung der Elektrizität ab Beginn
+des Kalenderjahres verpflichtet.105
 3 Produzenten, die wieder eintreten wollen, haben sich spätestens drei Monate vor
 
 Ende eines Kalenderjahres bei der nationalen Netzgesellschaft neu anzumelden.
 Diese stellt den Produzenten den Bescheid spätestens zwei Monate vor Ende des
+102
+
+Eingefügt durch Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Okt. 2011
+(AS 2011 4067).
+103 Fassung gemäss Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Okt. 2011
+(AS 2011 4067).
+104 Eingefügt durch Anhang Ziff. 2 der Stromversorgungsverordnung vom 14. März 2008
+(AS 2008 1223). Fassung gemäss Ziff. I der V vom 17. Aug. 2011, in Kraft seit
+1. Okt. 2011 (AS 2011 4067).
+105 Zweiter Satz eingefügt durch Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4617).
+
+27
+
+730.01
+
+Energie im Allgemeinen
+
 Kalenderjahres zu. Im Übrigen richtet sich das Verfahren sinngemäss nach den
-Artikeln 3g, 3gbis und 3h Absatz 3.102
+Artikeln 3g, 3gbis und 3h Absatz 3.106
 4 Sie
 
 teilen den Wiedereintritt den betroffenen Bilanzgruppen mindestens einen
@@ -1823,26 +1842,10 @@ Monat vor Ende des Kalenderjahres mit.
 
 im Erstellungsjahr geltenden Gestehungskosten.
 
-100
-
-Fassung gemäss Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Okt. 2011
-(AS 2011 4067).
-101 Eingefügt durch Anhang Ziff. 2 der Stromversorgungsverordnung vom 14. März 2008
-(AS 2008 1223). Fassung gemäss Ziff. I der V vom 17. Aug. 2011, in Kraft seit
-1. Okt. 2011 (AS 2011 4067).
-102 Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 3683).
-
-27
-
-730.01
-
-Energie im Allgemeinen
-
 2c. Kapitel: …
-Art. 6a103
+Art. 6a107
 
-2d. Kapitel:104 Einmalvergütung für neue kleine Photovoltaikanlagen
+2d. Kapitel:108 Einmalvergütung für neue kleine Photovoltaikanlagen
 Art. 6b
 
 Anspruchsberechtigung und Wahlrecht
@@ -1877,22 +1880,15 @@ die Unterlagen nach Anhang 1.8 ein.
 2 Die Betreiber mit einem Wahlrecht (Art. 6b Abs. 3) üben dieses mit der Inbetrieb-
 
 nahmemeldung endgültig aus.
-3 Die Netzgesellschaft teilt den Betreibern, die eine Einmalvergütung in Anspruch
+106
 
-nehmen wollen und die Voraussetzungen dafür erfüllen, mit einem Bescheid die
-Höhe der Einmalvergütung mit.
-4 Sie zahlt die Einmalvergütung rasch aus; die Warteliste (Art. 3gbis Abs. 2 und 3) ist
-dabei nicht zu berücksichtigen.105
-
-103
-
-Eingefügt durch Anhang Ziff. 2 der Stromversorgungsverordnung vom 14. März 2008
+Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 3683).
+107 Eingefügt durch Anhang Ziff. 2 der Stromversorgungsverordnung vom 14. März 2008
 (AS 2008 1223). Aufgehoben durch Ziff. I der V vom 17. Aug. 2011, mit Wirkung seit
 1. Jan. 2012 (AS 2011 4067).
-104 Eingefügt durch Ziff. I der V vom 7. März 2014, in Kraft seit 1. April 2014
+108 Eingefügt durch Ziff. I der V vom 7. März 2014, in Kraft seit 1. April 2014
 (AS 2014 611).
-105 Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 3683).
 
 28
 
@@ -1900,7 +1896,13 @@ Energieverordnung
 
 730.01
 
-4bis Der Einmalvergütungsbetrag wird nicht verzinst.106
+3 Die Netzgesellschaft teilt den Betreibern, die eine Einmalvergütung in Anspruch
+
+nehmen wollen und die Voraussetzungen dafür erfüllen, mit einem Bescheid die
+Höhe der Einmalvergütung mit.
+4 Sie zahlt die Einmalvergütung rasch aus; die Warteliste (Art. 3gbis Abs. 2 und 3) ist
+dabei nicht zu berücksichtigen.109
+4bis Der Einmalvergütungsbetrag wird nicht verzinst.110
 5 Allfällige Rückforderungen richten sich nach Anhang 1.8.
 
 Art. 6d
@@ -1920,7 +1922,7 @@ b.
 sich der Mittelbedarf für die Einmalvergütungen oder für die Verpflichtungen nach den Artikeln 7a, 15a und 15abis des Gesetzes, gemessen an den gesamthaft zur Verfügung stehenden Mitteln (Art. 15b Abs. 4 des Gesetzes),
 so verändert hat, dass für die Einmalvergütungen wesentlich mehr oder wesentlich weniger Mittel vorhanden sind.
 
-Art. 6e107
+Art. 6e111
 
 Auswertung und Auskünfte
 
@@ -1935,10 +1937,32 @@ Energietechnisches Prüfverfahren
 1 Die in den Anhängen aufgeführten, serienmässig hergestellten Anlagen, Fahrzeuge
 
 und Geräte, die in erheblichem Ausmass Energie verbrauchen, unterliegen dem
-energietechnischen Prüfverfahren.108
+energietechnischen Prüfverfahren.112
 2 Das UVEK kann unter Berücksichtigung international harmonisierter, gegebenen-
 
-falls nationaler Normen und nach Anhörung anerkannter Fachorganisationen festlegen:109
+falls nationaler Normen und nach Anhörung anerkannter Fachorganisationen festlegen:113
+109
+110
+111
+112
+113
+
+Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 3683).
+Eingefügt durch Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 3683).
+Eingefügt durch Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 3683).
+Fassung gemäss Ziff. I der V vom 7. Dez. 2001, in Kraft seit 1. Jan. 2002 (AS 2002 181).
+Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4709).
+
+29
+
+730.01
+
+Energie im Allgemeinen
+
 a.
 
 die zu ermittelnden Verbrauchswerte bei den massgebenden Betriebsarten;
@@ -1959,41 +1983,26 @@ e.
 
 den Inhalt des Prüfberichtes;
 
-106
-
-Eingefügt durch Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 3683).
-107 Eingefügt durch Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 3683).
-108 Fassung gemäss Ziff. I der V vom 7. Dez. 2001, in Kraft seit 1. Jan. 2002 (AS 2002 181).
-109 Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4709).
-
-29
-
-730.01
 f.
-
-Energie im Allgemeinen
 
 die Kontrollaufgaben eidgenössischer und kantonaler Behörden.
 
 3 Die Prüfstellen verfassen über jede Prüfung einen Bericht (Abs. 2 Bst. e) zuhanden
 
 des Gesuchstellers.
-Art. 8110
-Art. 9111
+Art. 8114
+Art. 9115
 Art. 10
 
 Anforderungen an die Energieeffizienz
-sowie an das Inverkehrbringen und Abgeben 112
+sowie an das Inverkehrbringen und Abgeben 116
 
 1 Die Anforderungen an die Energieeffizienz sowie an das Inverkehrbringen und
 
-Abgeben von Anlagen und Geräten sind in den Anhängen 2.1–2.27 festgelegt.113
+Abgeben von Anlagen und Geräten sind in den Anhängen 2.1–2.27 festgelegt.117
 2 Wer Anlagen und Geräte nach den in Absatz 1 genannten Anhängen in Verkehr
 
-bringt oder abgibt, muss:114
+bringt oder abgibt, muss:118
 a.
 
 eine Konformitätserklärung vorlegen können, aus welcher hervorgeht, dass
@@ -2010,21 +2019,12 @@ schen Amtssprache oder in Englisch abgefasst sein. Die technischen Unterlagen
 können in einer anderen Sprache abgefasst sein, sofern die zu ihrer Beurteilung
 erforderlichen Auskünfte in einer schweizerischen Amtssprache oder in Englisch
 erteilt werden.
-4 Die Konformitätserklärung und die technischen Unterlagen müssen während zehn
 
-Jahren seit der Herstellung der Anlage oder des Gerätes vorgelegt werden können.
-Bei Serienanfertigungen beginnt die Frist mit der Herstellung des letzten Exemplars
-zu laufen.
-5 Die Anforderungen an die Energieeffizienz sowie an das Inverkehrbringen und
-
-Abgeben gemäss den in Absatz 1 genannten Anhängen gelten auch für Personen, die
-die entsprechenden Anlagen und Geräte für den gewerblichen Eigengebrauch beschaffen.115
-110
-111
-112
-113
 114
 115
+116
+117
+118
 
 30
 
@@ -2038,21 +2038,28 @@ Fassung gemäss Ziff. I der V vom 22. Juni 2016, in Kraft seit 1. Aug. 2016
 (AS 2016 2479).
 Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Aug. 2014
 (AS 2014 2193).
-Eingefügt durch Ziff. I der V vom 23. Okt. 2013 (AS 2013 3631). Fassung gemäss Ziff. I
-der V vom 25. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2193).
 
 Energieverordnung
 
-Art. 11116
-
 730.01
+
+4 Die Konformitätserklärung und die technischen Unterlagen müssen während zehn
+
+Jahren seit der Herstellung der Anlage oder des Gerätes vorgelegt werden können.
+Bei Serienanfertigungen beginnt die Frist mit der Herstellung des letzten Exemplars
+zu laufen.
+5 Die Anforderungen an die Energieeffizienz sowie an das Inverkehrbringen und
+
+Abgeben gemäss den in Absatz 1 genannten Anhängen gelten auch für Personen, die
+die entsprechenden Anlagen und Geräte für den gewerblichen Eigengebrauch beschaffen.119
+Art. 11120
 
 Angabe des spezifischen Energieverbrauchs und Kennzeichnung
 
 1 Wer Anlagen, Fahrzeuge und Geräte, die nach Artikel 7 Absatz 1 dem energie-
 
 technischen Prüfverfahren unterliegen, in Verkehr bringt oder abgibt, muss deren
-spezifischen Energieverbrauch sowie weitere Eigenschaften gemäss den Anhängen 2.1–3.10 angeben.117
+spezifischen Energieverbrauch sowie weitere Eigenschaften gemäss den Anhängen 2.1–3.10 angeben.121
 2 Die Angabe muss in einheitlicher und vergleichbarer Form Auskunft geben über
 
 den Verbrauch an Energie, an anderen Ressourcen sowie über den Nutzen bei den
@@ -2062,7 +2069,7 @@ der Angaben (Kennzeichnung) sind in den Anhängen festgelegt.
 
 gleichbar sind (Art. 21a Abs. 2).
 
-3a. Kapitel:118 Gebäude
+3a. Kapitel:122 Gebäude
 Art. 11a
 1 Die Kantone orientieren sich beim Erlass der Vorschriften nach Artikel 9 Absatz 3
 
@@ -2075,6 +2082,24 @@ tonen bzw. mit dem Bund nach Möglichkeit zu harmonisieren.
 linie über freiwillige Massnahmen zur Reduktion von Energieverbrauch und CO2Emissionen vom 2. Juli 2007 entsprechen oder sich ein Grossverbraucher gegenüber
 dem Bund gemäss CO2-Gesetz zur Reduktion der CO2-Emissionen verpflichtet,
 führt das BFE die Audits und das Monitoring durch.
+
+119
+
+Eingefügt durch Ziff. I der V vom 23. Okt. 2013 (AS 2013 3631). Fassung gemäss Ziff. I
+der V vom 25. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2193).
+120 Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3631).
+121 Fassung gemäss Ziff. I der V vom 22. Juni 2016, in Kraft seit 1. Aug. 2016
+(AS 2016 2479).
+122 Eingefügt durch Anhang Ziff. 2 der Stromversorgungsverordnung vom 14. März 2008,
+in Kraft seit 1. Jan. 2009 (AS 2008 1223).
+
+31
+
+730.01
+
+Energie im Allgemeinen
+
 4 Als wesentliche Erneuerungen nach Artikel 9 Absatz 3 Buchstabe d des Gesetzes
 
 gelten insbesondere:
@@ -2087,24 +2112,9 @@ b.
 energetische Gebäudesanierungen bei Nahwärmenetzen, in denen die Abrechnung pro Gebäude erfolgt und an einem oder mehreren Gebäuden die
 Gebäudehülle zu über 75 Prozent saniert wird.
 
-116
-
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3631).
-117 Fassung gemäss Ziff. I der V vom 22. Juni 2016, in Kraft seit 1. Aug. 2016
-(AS 2016 2479).
-118 Eingefügt durch Anhang Ziff. 2 der Stromversorgungsverordnung vom 14. März 2008,
-in Kraft seit 1. Jan. 2009 (AS 2008 1223).
-
-31
-
-730.01
-
-Energie im Allgemeinen
-
 4. Kapitel:
 Förderung, Risikoabsicherung und Entschädigung
-für Sanierungsmassnahmen bei Wasserkraftwerken119
+für Sanierungsmassnahmen bei Wasserkraftwerken123
 1. Abschnitt: Massnahmen
 Art. 12
 
@@ -2126,7 +2136,7 @@ Energie (Art. 7 Abs. 1 und 2, 7a Abs. 2 und Art. 28a Abs. 1 EnG);
 b.
 
 zu den Anschlussbedingungen für Produzenten von Energie nach Artikel 7,
-7a und 28a des Gesetzes.120
+7a und 28a des Gesetzes.124
 
 Art. 13
 
@@ -2150,6 +2160,17 @@ BFE durchführt.
 
 dungsinstitutionen auf allen Stufen die berufliche Aus- und Weiterbildung von
 Energiefachleuten namentlich durch:
+123
+
+Fassung gemäss Anhang Ziff. 2 der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011
+(AS 2011 1955).
+124 Fassung gemäss Anhang Ziff. 2 der Stromversorgungsverordnung vom 14. März 2008,
+in Kraft seit 1. Jan. 2009 (AS 2008 1223).
+
+32
+
+Energieverordnung
+
 a.
 
 Erarbeitung von Aus- und Weiterbildungsangeboten;
@@ -2166,35 +2187,23 @@ d.
 
 Entwicklung und Unterhalt eines Informationssystems.
 
+730.01
+
 3 Die Förderung der individuellen Aus- und Weiterbildung (z. B. durch Stipendien)
 
 ist ausgeschlossen.
-
-119
-
-Fassung gemäss Anhang Ziff. 2 der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011
-(AS 2011 1955).
-120 Fassung gemäss Anhang Ziff. 2 der Stromversorgungsverordnung vom 14. März 2008,
-in Kraft seit 1. Jan. 2009 (AS 2008 1223).
-
-32
-
-Energieverordnung
-
 Art. 14
-
-730.01
 
 Forschung, Entwicklung und Demonstration
 
 1 Die
 
 Förderung der Grundlagenforschung, angewandten Forschung und forschungsnahen Entwicklung neuer Energietechnologien im Rahmen von Mehrjahresprogrammen richtet sich nach den Artikeln 23–25 des Forschungsgesetzes vom
-7. Oktober 1983121.
+7. Oktober 1983125.
 
 2 Pilot- und Demonstrationsanlagen sowie -projekte im Energiebereich können nach
 
-Anhörung des Standortkantons unterstützt werden, sofern:122
+Anhörung des Standortkantons unterstützt werden, sofern:126
 a.
 
 sie der sparsamen und rationellen Energieverwendung oder der Nutzung erneuerbarer Energien dienen;
@@ -2221,7 +2230,7 @@ Energie- und Abwärmenutzung
 1 Massnahmen zur sparsamen und rationellen Energienutzung sowie zur Nutzung
 
 von Abwärme und erneuerbaren Energien können unterstützt werden, sofern die
-Massnahmen:123
+Massnahmen:127
 a.
 
 im Rahmen eines Förderprogramms des Bundes durchgeführt werden;
@@ -2241,6 +2250,21 @@ a.
 
 der Energiepolitik des Bundes und dem Stand der Technik entspricht;
 
+125
+126
+
+SR 420.1
+Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 3683).
+127 Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 3683).
+
+33
+
+730.01
+
+Energie im Allgemeinen
+
 b.
 
 die energiebedingte Umweltbelastung mindert oder die sparsame und rationelle Energieverwendung fördert;
@@ -2253,26 +2277,11 @@ d.
 
 ohne Unterstützung nicht wirtschaftlich ist.
 
-121
-122
-
-SR 420.1
-Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 3683).
-123 Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 3683).
-
-33
-
-730.01
-
-Energie im Allgemeinen
-
 3 Die
 
 Unterstützung von Massnahmen zur Nutzung der Wasserkraft beschränkt
 sich auf Wasserkraftwerke mit einer mittleren mechanischen Bruttoleistung bis
-10 MW.124
+10 MW.128
 
 4 Bei der Nutzung von Energieholz werden die Aufbereitung, Lagerung und ener-
 
@@ -2288,7 +2297,7 @@ Art. 16
 Objektgebundene Finanzhilfen
 
 Objektgebundene Finanzhilfen können an Massnahmen nach Artikel 13 des Gesetzes geleistet werden, wenn das Projekt den Anforderungen von Artikel 15 entspricht
-und:125
+und:129
 a.
 
 dessen Realisierung von nationalem Interesse und für die Energiepolitik des
@@ -2298,36 +2307,27 @@ b.
 
 das Projekt auf dem Gebiet mehrerer Kantone liegt.
 
-Art. 16a126
+Art. 16a130
 
 Globalbeiträge für Information und Beratung sowie
 Aus- und Weiterbildung
 
 1 Globalbeiträge an kantonale Programme zur Förderung von Massnahmen nach
 
-Artikel 11 Absatz 1 des Gesetzes werden gewährt, wenn der betreffende Kanton:127
-a.128 Rechtsgrundlagen zur Förderung mindestens einer Massnahme nach Artikel 11 Absatz 1 des Gesetzes besitzt;
+Artikel 11 Absatz 1 des Gesetzes werden gewährt, wenn der betreffende Kanton:131
+a.132 Rechtsgrundlagen zur Förderung mindestens einer Massnahme nach Artikel 11 Absatz 1 des Gesetzes besitzt;
 b.
+
+128
+129
+130
+131
+132
+
+34
 
 über ein eigenes Programm verfügt und einen entsprechenden finanziellen
 Kredit bereitstellt; und
-
-c.
-
-für Programme für derartige Massnahmen nicht bereits Globalbeiträge nach
-Artikel 15 des Gesetzes erhält.
-
-1bis Globalbeiträge an kantonale Programme zur Förderung von Massnahmen nach
-den Artikeln 10 und 11 Absatz 2 des Gesetzes können gewährt werden, wenn der
-betreffende Kanton:
-
-124
-125
-126
-127
-128
-
-34
 
 Fassung gemäss Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Okt. 2011
 (AS 2011 4067).
@@ -2342,7 +2342,16 @@ Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
 
 Energieverordnung
 
+c.
+
 730.01
+
+für Programme für derartige Massnahmen nicht bereits Globalbeiträge nach
+Artikel 15 des Gesetzes erhält.
+
+1bis Globalbeiträge an kantonale Programme zur Förderung von Massnahmen nach
+den Artikeln 10 und 11 Absatz 2 des Gesetzes können gewährt werden, wenn der
+betreffende Kanton:
 
 a.
 
@@ -2356,7 +2365,7 @@ Kredit bereitstellt; und
 c.
 
 für Programme für derartige Massnahmen nicht bereits Globalbeiträge nach
-Artikel 15 des Gesetzes erhält.129
+Artikel 15 des Gesetzes erhält.133
 
 2 Globalbeiträge können insbesondere gewährt werden für:
 
@@ -2382,7 +2391,7 @@ Objekt- und Prozessberatung, Analysen.
 sammen durchführen.
 5 Die Globalbeiträge dürfen den vom Kanton bewilligten Kredit nicht übersteigen.
 
-Art. 16b 130
+Art. 16b 134
 
 Rückerstattung von Globalbeitragssaldi und Berichterstattung
 
@@ -2405,31 +2414,27 @@ verbleibenden Bundesanteils auf das Folgejahr.
 3 Dem BFE sind auf Verlangen die notwendigen Unterlagen zum Bericht zur Verfü-
 
 gung zu stellen.
-Art. 17
 
-Globalbeiträge für Energie- und Abwärmenutzung131
-
-1 Globalbeiträge an kantonale Programme zur Förderung von Massnahmen nach
-
-Artikel 13 des Gesetzes, insbesondere an Investitions- und Marketingprogramme,
-können gewährt werden, wenn der betreffende Kanton:132
-129
+133
 
 Eingefügt durch Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
 (AS 2014 3683).
-130 Eingefügt durch Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Okt. 2011
+134 Eingefügt durch Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Okt. 2011
 (AS 2011 4067).
-131 Fassung gemäss Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Okt. 2011
-(AS 2011 4067).
-132 Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 3683).
 
 35
 
 730.01
+Art. 17
 
 Energie im Allgemeinen
 
+Globalbeiträge für Energie- und Abwärmenutzung135
+
+1 Globalbeiträge an kantonale Programme zur Förderung von Massnahmen nach
+
+Artikel 13 des Gesetzes, insbesondere an Investitions- und Marketingprogramme,
+können gewährt werden, wenn der betreffende Kanton:136
 a.
 
 Rechtsgrundlagen zur Förderung mindestens einer Massnahme nach Artikel 13 des Gesetzes besitzt;
@@ -2442,13 +2447,13 @@ c.
 
 die Bewilligung von Massnahmen nach Artikel 13 des Gesetzes nicht unverhältnismässig erschwert.
 
-2 …133
+2 …137
 3 Globalbeiträge können auch an Programme geleistet werden, die mehrere Kantone
 
-zusammen durchführen.134
+zusammen durchführen.138
 4 Die Kantone erstatten dem BFE bis zum 31. März des Nachfolgejahres Bericht
 
-über das durchgeführte Programm.135 Der Bericht hat angemessene Auskunft zu
+über das durchgeführte Programm.139 Der Bericht hat angemessene Auskunft zu
 geben über:
 a.
 
@@ -2472,8 +2477,38 @@ verbleibenden Bundesanteils auf das Folgejahr.
 5 Dem BFE sind auf Verlangen die notwendigen Unterlagen zum Bericht zur Verfü-
 
 gung zu stellen.
+6 Aus den Mitteln, die für die Förderung der erneuerbaren Energien, der Abwärme-
 
-2a. Abschnitt:136 Risikoabsicherung
+nutzung und der Gebäudetechnik nach Artikel 34 Absatz 2 Buchstabe b des CO2Gesetzes vom 23. Dezember 2011140 zur Verfügung stehen und in Form von Globalbeiträgen an die Kantone ausgerichtet werden, wird der Kanton für den Vollzug
+
+135
+136
+137
+138
+139
+140
+
+36
+
+Fassung gemäss Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Okt. 2011
+(AS 2011 4067).
+Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 3683).
+Aufgehoben durch Ziff. I der V vom 7. Dez. 2001, mit Wirkung seit 1. Jan. 2002
+(AS 2002 181).
+Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 3683).
+Fassung gemäss Ziff. I der V vom 7. Dez. 2001, in Kraft seit 1. Okt. 2002 (AS 2002 181).
+SR 641.71
+
+Energieverordnung
+
+730.01
+
+pauschal entschädigt. Die Pauschale beträgt 5 Prozent der von ihm gesprochenen
+und als Bundesanteil anrechenbaren Förderbeiträge.141
+
+2a. Abschnitt:142 Risikoabsicherung
 Art. 17a
 
 Grundsatz
@@ -2488,25 +2523,7 @@ Testarbeiten gemäss Anhang 1.6 als Teil- oder als Misserfolg beurteilt werden.
 
 BFE wird beauftragt, spezifische Mindestanforderungen in Richtlinien zu
 regeln.
-
-133
-
-Aufgehoben durch Ziff. I der V vom 7. Dez. 2001, mit Wirkung seit 1. Jan. 2002
-(AS 2002 181).
-134 Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 3683).
-135 Fassung gemäss Ziff. I der V vom 7. Dez. 2001, in Kraft seit 1. Okt. 2002 (AS 2002 181).
-136 Eingefügt durch Anhang Ziff. 2 der Stromversorgungsverordnung vom 14. März 2008,
-in Kraft seit 1. Jan. 2009, mit Ausnahme von Art. 17c Abs. 1, in Kraft seit 1. Mai 2008
-(AS 2008 1223).
-
-36
-
-Energieverordnung
-
 Art. 17b
-
-730.01
 
 Verfahren, Meldepflichten
 
@@ -2519,53 +2536,28 @@ nalen Netzgesellschaft begutachtet und das Projekt begleitet. Das Expertengremiu
 kann zur Erfüllung seiner Aufgaben weitere Fachleute beiziehen.
 3 Die Anforderungen an das Gesuch, das Verfahren, die Aufgaben des Experten-
 
-gremiums und eine allfällige Rückforderung richten sich nach Anhang 1.6.137
+gremiums und eine allfällige Rückforderung richten sich nach Anhang 1.6.143
 4 Die nationale Netzgesellschaft hat die Gesuche um Gewährung einer Bürgschaft
 
 zur Risikoabsicherung, die Bürgschaftsverpflichtungen und -verluste und die realisierten Anlagen umgehend dem BFE zu melden.
-Art. 17c138
+Art. 17c144
 
 Zuschlag für Verluste aus Bürgschaften
 
 Für die Berechnung des Zuschlags nach Artikel 15b Absatz 1 Buchstabe c des
 Gesetzes sind die vorgesehenen und realisierten Anlagen zur Nutzung von Geothermie und die Vollzugskosten zu berücksichtigen.
 
-2b. Abschnitt:139
-Entschädigung für Sanierungsmassnahmen bei Wasserkraftwerken
-Art. 17d140
-
-Gesuch
-
-1 Der Inhaber eines Wasserkraftwerks kann für Massnahmen nach Artikel 83a des
-
-Gewässerschutzgesetzes vom 24. Januar 1991141 (GSchG) oder nach Artikel 10 des
-Bundesgesetzes vom 21. Juni 1991142 über die Fischerei (BGF) bei der zuständigen
-kantonalen Behörde ein Gesuch um Erstattung der Kosten einreichen.
-2 Dieses ist einzureichen, bevor mit dem Bau begonnen wird oder grössere Anschaf-
-
-fungen getätigt werden (Art. 26 Abs. 1 Subventionsgesetz vom 5. Okt. 1990143,
-SuG).
-3 Die Anforderungen an das Gesuch richten sich nach Anhang 1.7 Ziffer 1.
-
-137
-138
-139
-140
 141
-142
-143
 
-Fassung gemäss Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Okt. 2011
+Eingefügt durch Ziff. I der V vom 22. Juni 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 2479).
+142 Eingefügt durch Anhang Ziff. 2 der Stromversorgungsverordnung vom 14. März 2008,
+in Kraft seit 1. Jan. 2009, mit Ausnahme von Art. 17c Abs. 1, in Kraft seit 1. Mai 2008
+(AS 2008 1223).
+143 Fassung gemäss Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Okt. 2011
 (AS 2011 4067).
-Fassung gemäss Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Okt. 2011
+144 Fassung gemäss Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Okt. 2011
 (AS 2011 4067).
-Eingefügt durch Anhang Ziff. 2 der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011
-(AS 2011 1955).
-Fassung gemäss Ziff. I der V vom 13. Mai 2015, in Kraft seit 1. Juni 2015
-(AS 2015 1415).
-SR 814.20
-SR 923.0
-SR 616.1
 
 37
 
@@ -2573,10 +2565,27 @@ SR 616.1
 
 Energie im Allgemeinen
 
-Art. 17dbis144 Meldung und Prüfung des Gesuchs durch die kantonalen Behörden
-1 Nach Eingang des Gesuchs meldet die kantonale Behörde dem Bundesamt für
-Umwelt (BAFU) und der nationalen Netzgesellschaft umgehend:
+2b. Abschnitt:145
+Entschädigung für Sanierungsmassnahmen bei Wasserkraftwerken
+Art. 17d146
 
+Gesuch
+
+1 Der Inhaber eines Wasserkraftwerks kann für Massnahmen nach Artikel 83a des
+
+Gewässerschutzgesetzes vom 24. Januar 1991147 (GSchG) oder nach Artikel 10 des
+Bundesgesetzes vom 21. Juni 1991148 über die Fischerei (BGF) bei der zuständigen
+kantonalen Behörde ein Gesuch um Erstattung der Kosten einreichen.
+2 Dieses ist einzureichen, bevor mit dem Bau begonnen wird oder grössere Anschaf-
+
+fungen getätigt werden (Art. 26 Abs. 1 Subventionsgesetz vom 5. Okt. 1990149,
+SuG).
+3 Die Anforderungen an das Gesuch richten sich nach Anhang 1.7 Ziffer 1.
+
+Art. 17dbis150 Meldung und Prüfung des Gesuchs durch die kantonalen Behörden
+1 Nach Eingang des Gesuchs meldet die kantonale Behörde dem Bundesamt für
+
+Umwelt (BAFU) und der nationalen Netzgesellschaft umgehend:
 a.
 
 das Datum der Gesuchseinreichung;
@@ -2585,7 +2594,7 @@ b.
 
 den Namen des Antragsstellers;
 
-c.145 die Art der Massnahmen;
+c.151 die Art der Massnahmen;
 d.
 
 die voraussichtlichen anrechenbaren Kosten;
@@ -2594,18 +2603,43 @@ e.
 
 den voraussichtlichen Termin für das Ende der Umsetzung der Massnahmen;
 
-f.146 Angaben
-
-über allenfalls vorgesehene Gesuche um Teilzahlungen an die
+f.152 Angaben über allenfalls vorgesehene Gesuche um Teilzahlungen an die
 Massnahmen.
-
 2 Die kantonale Behörde prüft das Gesuch auf Vollständigkeit hin.
 3 Ist das Gesuch vollständig, so beurteilt sie es gemäss den Kriterien nach Anhang 1.7 Ziffern 2 und 3 und leitet es mit ihrer Stellungnahme an das BAFU weiter.
 4 Ist das Gesuch nicht vollständig, so informiert sie das BAFU und die nationale
 Netzgesellschaft umgehend darüber. Sie informiert das BAFU und die nationale
 Netzgesellschaft, sobald die zur Vollständigkeit des Gesuchs notwendigen Unterlagen nachgereicht wurden.
+145
+146
+147
+148
+149
+150
+151
+152
 
-Art. 17dter147 Gewährung und voraussichtliche Höhe der Entschädigung
+38
+
+Eingefügt durch Anhang Ziff. 2 der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011
+(AS 2011 1955).
+Fassung gemäss Ziff. I der V vom 13. Mai 2015, in Kraft seit 1. Juni 2015
+(AS 2015 1415).
+SR 814.20
+SR 923.0
+SR 616.1
+Eingefügt durch Ziff. I der V vom 13. Mai 2015, in Kraft seit 1. Juni 2015
+(AS 2015 1415).
+Fassung gemäss Ziff. I der V vom 22. Juni 2016, in Kraft seit 1. Aug. 2016
+(AS 2016 2479).
+Fassung gemäss Ziff. I der V vom 22. Juni 2016, in Kraft seit 1. Aug. 2016
+(AS 2016 2479).
+
+730.01
+
+Energieverordnung
+
+Art. 17dter153 Gewährung und voraussichtliche Höhe der Entschädigung
 1 Das BAFU beurteilt das Gesuch gemäss den Kriterien nach Anhang 1.7 Ziffern 2
 
 und 3 und erstellt zuhanden der nationalen Netzgesellschaft einen mit der kantonalen
@@ -2616,37 +2650,12 @@ der Entschädigung.
 Bescheid mit, ob und in welcher voraussichtlichen Höhe eine Entschädigung gewährt wird.
 3 Stellt der Inhaber fest, dass Mehrkosten anfallen, so meldet er dies unverzüglich
 
-der kantonalen Behörde, dem BAFU und der nationalen Netzgesellschaft.148
+der kantonalen Behörde, dem BAFU und der nationalen Netzgesellschaft.154
 4 Kommt das BAFU bei der Prüfung der Meldung zum Schluss, dass die Mehrkos-
 
 ten wesentlich sind, so erstellt es zuhanden der nationalen Netzgesellschaft einen mit
-der kantonalen Behörde abgestimmten Antrag über die Gewährung und die voraus-
-
-144
-145
-146
-147
-148
-
-38
-
-Eingefügt durch Ziff. I der V vom 13. Mai 2015, in Kraft seit 1. Juni 2015
-(AS 2015 1415).
-Fassung gemäss Ziff. I der V vom 22. Juni 2016, in Kraft seit 1. Aug. 2016
-(AS 2016 2479).
-Fassung gemäss Ziff. I der V vom 22. Juni 2016, in Kraft seit 1. Aug. 2016
-(AS 2016 2479).
-Eingefügt durch Ziff. I der V vom 13. Mai 2015, in Kraft seit 1. Juni 2015
-(AS 2015 1415).
-Eingefügt durch Ziff. I der V vom 22. Juni 2016, in Kraft seit 1. Aug. 2016
-(AS 2016 2479).
-
-730.01
-
-Energieverordnung
-
-sichtliche Höhe der zusätzlichen Entschädigung. Absatz 2 ist sinngemäss anwendbar.149
-Art. 17dquater150
+der kantonalen Behörde abgestimmten Antrag über die Gewährung und die voraussichtliche Höhe der zusätzlichen Entschädigung. Absatz 2 ist sinngemäss anwendbar.155
+Art. 17dquater156
 
 Auszahlungsplanung
 
@@ -2658,13 +2667,44 @@ nationale Netzgesellschaft eine Auszahlungsplanung.
 2 Für die Reihenfolge der Auszahlungen ist der Zeitpunkt der Einreichung des voll-
 
 ständigen Gesuchs bei der kantonalen Behörde massgebend.
-Art. 17dquinquies151 Zusammenstellung der Kosten und Teilzahlungen152
+Art. 17dquinquies157 Zusammenstellung der Kosten und Teilzahlungen158
 1 Der Inhaber eines Wasserkraftwerks hat nach Umsetzung der Massnahmen bei der
 
 zuständigen kantonalen Behörde eine Zusammenstellung der gesamten tatsächlich
-entstandenen anrechenbaren Kosten einzureichen.153
+entstandenen anrechenbaren Kosten einzureichen.159
 1bis Sind die Massnahmen aufwendig, so kann der Inhaber ein Gesuch um höchstens
-zwei Teilzahlungen pro Jahr stellen, soweit dies im Bescheid über die voraussichtliche Höhe der Entschädigung vorgesehen ist und das Projekt entsprechend fortgeschritten ist.154
+zwei Teilzahlungen pro Jahr stellen, soweit dies im Bescheid über die voraussicht-
+
+153
+154
+155
+156
+157
+158
+159
+
+Eingefügt durch Ziff. I der V vom 13. Mai 2015, in Kraft seit 1. Juni 2015
+(AS 2015 1415).
+Eingefügt durch Ziff. I der V vom 22. Juni 2016, in Kraft seit 1. Aug. 2016
+(AS 2016 2479).
+Eingefügt durch Ziff. I der V vom 22. Juni 2016, in Kraft seit 1. Aug. 2016
+(AS 2016 2479).
+Eingefügt durch Ziff. I der V vom 13. Mai 2015, in Kraft seit 1. Juni 2015
+(AS 2015 1415).
+Eingefügt durch Ziff. I der V vom 13. Mai 2015, in Kraft seit 1. Juni 2015
+(AS 2015 1415).
+Fassung gemäss Ziff. I der V vom 22. Juni 2016, in Kraft seit 1. Aug. 2016
+(AS 2016 2479).
+Fassung gemäss Ziff. I der V vom 22. Juni 2016, in Kraft seit 1. Aug. 2016
+(AS 2016 2479).
+
+39
+
+730.01
+
+Energie im Allgemeinen
+
+liche Höhe der Entschädigung vorgesehen ist und das Projekt entsprechend fortgeschritten ist.160
 2 Die anrechenbaren Kosten richten sich nach Anhang 1.7 Ziffer 3.
 3 Die kantonale Behörde beurteilt die Zusammenstellung der entstandenen Kosten
 
@@ -2676,44 +2716,12 @@ nationalen Netzgesellschaft einen mit der kantonalen Behörde abgestimmten Antra
 über die Höhe der Entschädigung.
 5 Die kantonale Behörde beurteilt die Gesuche um Teilzahlungen nach Absatz 1bis
 
-und leitet sie mit ihrer Stellungnahme an das BAFU weiter.155
+und leitet sie mit ihrer Stellungnahme an das BAFU weiter.161
 6 Das BAFU überprüft die Gesuche um Teilzahlungen und stellt Antrag an die
 
 nationale Netzgesellschaft. Diese führt die Zahlung gemäss dem Antrag des BAFU
-aus.156
-149
-150
-151
-152
-153
-154
-155
-156
-
-Eingefügt durch Ziff. I der V vom 22. Juni 2016, in Kraft seit 1. Aug. 2016
-(AS 2016 2479).
-Eingefügt durch Ziff. I der V vom 13. Mai 2015, in Kraft seit 1. Juni 2015
-(AS 2015 1415).
-Eingefügt durch Ziff. I der V vom 13. Mai 2015, in Kraft seit 1. Juni 2015
-(AS 2015 1415).
-Fassung gemäss Ziff. I der V vom 22. Juni 2016, in Kraft seit 1. Aug. 2016
-(AS 2016 2479).
-Fassung gemäss Ziff. I der V vom 22. Juni 2016, in Kraft seit 1. Aug. 2016
-(AS 2016 2479).
-Eingefügt durch Ziff. I der V vom 22. Juni 2016, in Kraft seit 1. Aug. 2016
-(AS 2016 2479).
-Eingefügt durch Ziff. I der V vom 22. Juni 2016, in Kraft seit 1. Aug. 2016
-(AS 2016 2479).
-Eingefügt durch Ziff. I der V vom 22. Juni 2016, in Kraft seit 1. Aug. 2016
-(AS 2016 2479).
-
-39
-
-730.01
-
-Energie im Allgemeinen
-
-Art. 17dsexies157 Bescheid über die tatsächliche Höhe der Entschädigung und
+aus.162
+Art. 17dsexies163 Bescheid über die tatsächliche Höhe der Entschädigung und
 Rückforderung
 1 Nach Abschluss der Massnahmen teilt die nationale Netzgesellschaft dem Inhaber
 
@@ -2721,12 +2729,12 @@ des Wasserkraftwerks in einem Bescheid mit, wie hoch die Entschädigung ist, die
 ihm aufgrund der anrechenbaren Kosten ausbezahlt wird.
 2 Sie fordert allenfalls zu viel bezahlte Entschädigungen zurück.
 
-Art. 17dsepties158
+Art. 17dsepties164
 
 Anwendbarkeit des SuG
 
 Im Übrigen ist das 3. Kapitel des SuG anwendbar.
-Art. 17e159
+Art. 17e165
 
 Zuschlag für die Entschädigung des Inhabers
 eines Wasserkraftwerks
@@ -2734,6 +2742,32 @@ eines Wasserkraftwerks
 Der Zuschlag nach Artikel 15b Absatz 1 Buchstabe d des Gesetzes beträgt
 0,1 Rp./kWh. Der Ertrag des Zuschlags dient nach Abzug der Vollzugskosten der
 Entschädigung des Inhabers eines Wasserkraftwerks.
+
+160
+161
+162
+163
+164
+165
+
+40
+
+Eingefügt durch Ziff. I der V vom 22. Juni 2016, in Kraft seit 1. Aug. 2016
+(AS 2016 2479).
+Eingefügt durch Ziff. I der V vom 22. Juni 2016, in Kraft seit 1. Aug. 2016
+(AS 2016 2479).
+Eingefügt durch Ziff. I der V vom 22. Juni 2016, in Kraft seit 1. Aug. 2016
+(AS 2016 2479).
+Eingefügt durch Ziff. I der V vom 13. Mai 2015 (AS 2015 1415). Fassung gemäss Ziff. I
+der V vom 22. Juni 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2479).
+Eingefügt durch Ziff. I der V vom 13. Mai 2015, in Kraft seit 1. Juni 2015
+(AS 2015 1415).
+Fassung gemäss Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Okt. 2011
+(AS 2011 4067).
+
+Energieverordnung
+
+730.01
 
 3. Abschnitt: Verfahren
 Art. 18
@@ -2767,33 +2801,20 @@ Unterlagen enthalten, die für die Überprüfung der gesetzlichen Voraussetzunge
 erforderlich sind, insbesondere:
 a.
 
-157
-
 eine Beschreibung des kantonalen Förderprogramms unter Angabe der entsprechenden Rechtsgrundlagen;
 
-Eingefügt durch Ziff. I der V vom 13. Mai 2015 (AS 2015 1415). Fassung gemäss Ziff. I
-der V vom 22. Juni 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2479).
-158 Eingefügt durch Ziff. I der V vom 13. Mai 2015, in Kraft seit 1. Juni 2015
-(AS 2015 1415).
-159 Fassung gemäss Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Okt. 2011
-(AS 2011 4067).
-
-40
-
-Energieverordnung
-
 b.
+
+die Höhe des bewilligten oder beantragten kantonalen Kredits.166
+
 Art. 19
 
-730.01
-
-die Höhe des bewilligten oder beantragten kantonalen Kredits.160
 Einreichung der Gesuche und Stellungnahme der Kantone
 
 1 Die Gesuche um objektgebundene Finanzhilfen des Bundes sind dem BFE mindes-
 
 tens drei Monate vor Baubeginn beziehungsweise vor Beginn der Projektausführung
-einzureichen.161
+einzureichen.167
 2 Die
 
 Gesuche um Globalbeiträge des Bundes sind dem BFE bis spätestens
@@ -2806,44 +2827,20 @@ Kantone energiepolitisch bzw. -technisch von Bedeutung sind, dem betroffenen
 Standortkanton zur Stellungnahme.
 Art. 20
 
-Beurteilung der Gesuche162
+Beurteilung der Gesuche168
 
 1 Über Gesuche um objektgebundene Finanzhilfen entscheidet das BFE innert drei,
 
 über Gesuche um Globalbeiträge des Bundes innert zwei Monaten nach Eingang der
 vollständigen Gesuchsunterlagen. Ausnahmsweise können diese Fristen um einen
-oder maximal zwei Monate verlängert werden. Es besteht kein Rechtsanspruch auf
-objektgebundene Finanzhilfen und Globalbeiträge.163
-2 Das BFE kann für die Beurteilung von Gesuchen um objektgebundene Finanzhil-
 
-fen und Globalbeiträge Sachverständige beiziehen.164
-3 …165
-4 Das BFE orientiert bei Gesuchen um objektgebundene Finanzhilfen die Kantone
-
-über den Entscheid.166
-5 Es erstellt eine Übersicht über die zugesicherten Beiträge und Zahlungen.
-
-160
-161
-162
-163
-164
-165
 166
 
 Fassung gemäss Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Okt. 2011
 (AS 2011 4067).
-Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
+167 Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
 (AS 2014 3683).
-Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 3683).
-Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 3683).
-Fassung gemäss Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 4067).
-Aufgehoben durch Ziff. I der V vom 5. Nov. 2014, mit Wirkung seit 1. Jan. 2015
-(AS 2014 3683).
-Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
+168 Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
 (AS 2014 3683).
 
 41
@@ -2852,12 +2849,23 @@ Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
 
 Energie im Allgemeinen
 
-4a. Kapitel:167 Internationale Zusammenarbeit
+oder maximal zwei Monate verlängert werden. Es besteht kein Rechtsanspruch auf
+objektgebundene Finanzhilfen und Globalbeiträge.169
+2 Das BFE kann für die Beurteilung von Gesuchen um objektgebundene Finanzhil-
+
+fen und Globalbeiträge Sachverständige beiziehen.170
+3 …171
+4 Das BFE orientiert bei Gesuchen um objektgebundene Finanzhilfen die Kantone
+
+über den Entscheid.172
+5 Es erstellt eine Übersicht über die zugesicherten Beiträge und Zahlungen.
+
+4a. Kapitel:173 Internationale Zusammenarbeit
 Art. 20a
 1 Das UVEK ist befugt, im Rahmen der Internationalen Energie-Agentur (IEA) und
 
 der Nuklearenergie-Agentur (NEA) der Organisation für Wirtschaftliche Zusammenarbeit und Entwicklung (OECD) völkerrechtliche Verträge von beschränkter
-Tragweite im Sinne von Artikel 7a Absatz 2 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997168 zur Zusammenarbeit in der Energieforschung abzuschliessen.
+Tragweite im Sinne von Artikel 7a Absatz 2 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997174 zur Zusammenarbeit in der Energieforschung abzuschliessen.
 2 Es kann diese Kompetenz dem Bundesamt für Energie und dem Eidgenössischen
 
 Nuklearsicherheitsinspektorat übertragen.
@@ -2867,15 +2875,44 @@ Art. 21
 
 Vollzug
 
-1 Die Kantone vollziehen mit Unterstützung des BFE Artikel 11a.169
+1 Die Kantone vollziehen mit Unterstützung des BFE Artikel 11a.175
 2 Das BFE vollzieht die übrigen Bestimmungen dieser Verordnung. Soweit möglich
 
 erfolgt der Vollzug der Artikel 7–11 zusammen mit sachverwandten Prüfverfahren
-und Anforderungen für das Inverkehrbringen von Anlagen, Fahrzeugen und Geräten.
-Dazu gehören insbesondere die Bestimmungen über Abgasemmissionen von Anlagen und Fahrzeugen.
+und Anforderungen für das Inverkehrbringen von Anlagen, Fahrzeugen und Gerä-
+
+169
+170
+171
+172
+173
+174
+175
+
+42
+
+Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 3683).
+Fassung gemäss Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4067).
+Aufgehoben durch Ziff. I der V vom 5. Nov. 2014, mit Wirkung seit 1. Jan. 2015
+(AS 2014 3683).
+Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 3683).
+Eingefügt durch Art. 62 Abs. 2 Ziff. 2 der Forschungs- und Innovationsförderungsverordnung vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4593).
+SR 172.010
+Fassung gemäss Anhang Ziff. 2 der Stromversorgungsverordnung vom 14. März 2008,
+in Kraft seit 1. Jan. 2009 (AS 2008 1223).
+
+Energieverordnung
+
+730.01
+
+ten. Dazu gehören insbesondere die Bestimmungen über Abgasemmissionen von
+Anlagen und Fahrzeugen.
 3 Die Kantone und das BFE koordinieren den Vollzug.
 
-Art. 21a170
+Art. 21a176
 
 Prüf- und Konformitätsbewertungsstellen
 
@@ -2886,7 +2923,7 @@ ausstellen, müssen:
 a.
 
 nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni
-1996171 akkreditiert sein;
+1996177 akkreditiert sein;
 
 b.
 
@@ -2899,29 +2936,9 @@ durch das Bundesrecht anderweitig ermächtigt sein.
 
 2 Wer sich auf die Unterlagen einer anderen als der in Absatz 1 erwähnten Stellen
 
-beruft, muss glaubhaft darlegen, dass die angewandten Verfahren und die Qualifi167
-168
-169
-170
-171
-
-42
-
-Eingefügt durch Art. 62 Abs. 2 Ziff. 2 der Forschungs- und Innovationsförderungsverordnung vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4593).
-SR 172.010
-Fassung gemäss Anhang Ziff. 2 der Stromversorgungsverordnung vom 14. März 2008,
-in Kraft seit 1. Jan. 2009 (AS 2008 1223).
-Eingefügt durch Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4709).
-SR 946.512
-
-Energieverordnung
-
-730.01
-
-kation dieser Stelle den schweizerischen Anforderungen genügen (Art. 18 Abs. 2
+beruft, muss glaubhaft darlegen, dass die angewandten Verfahren und die Qualifikation dieser Stelle den schweizerischen Anforderungen genügen (Art. 18 Abs. 2
 THG).
-Art. 22172
+Art. 22178
 
 Nachträgliche Kontrolle und Massnahmen
 
@@ -2946,12 +2963,26 @@ Person, die das Erzeugnis in Verkehr gebracht oder abgegeben hat, trägt die Kos
 verletzt sind, so verfügt das BFE die geeigneten Massnahmen. Es kann insbesondere
 das Inverkehrbringen und das Abgeben verbieten, den Rückruf, die Beschlagnahme
 und die Einziehung verfügen sowie die von ihm getroffenen Massnahmen veröffentlichen.
-Art. 22a173
+176
+
+Eingefügt durch Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4709).
+177 SR 946.512
+178 Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4799).
+
+43
+
+730.01
+
+Energie im Allgemeinen
+
+Art. 22a179
 
 Weitergabe von Daten an die Oberzolldirektion
 
 Das BFE gibt für den Vollzug der Mineralölsteuerverordnung vom 20. November
-1996174 die nachstehenden Daten von Stromproduzenten, welche Strom aus Biomasse herstellen, an die Oberzolldirektion weiter:
+1996180 die nachstehenden Daten von Stromproduzenten, welche Strom aus Biomasse herstellen, an die Oberzolldirektion weiter:
 a.
 
 Personalien und Adressen von natürlichen oder juristischen Personen und
@@ -2973,20 +3004,25 @@ e.
 
 Angaben zur Anlage, insbesondere Herstellungsverfahren, Kapazität, Leistung, Wirkungsgrad und Datum der Inbetriebnahme.
 
-172
+Art. 22b181
 
-Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 4799).
-173 Eingefügt durch Anhang Ziff. 2 der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 4479).
-174 SR 641.611
+Information der Öffentlichkeit in Bezug auf Anhang 3.6
 
-43
+1 Das BFE wertet jährlich die Daten über den Energieverbrauch und über die CO2-
 
-730.01
+Emissionen aller im Vorjahr immatrikulierten Neuwagen aus und informiert die
+Öffentlichkeit darüber. Es kann Dritte mit diesen Aufgaben beauftragen.
 
-Energie im Allgemeinen
+2 Das Bundesamt für Strassen stellt die dafür notwendigen Daten zur Verfügung.
+3 Das BFE erstellt Datenbanken und Listen, die die Angaben nach Anhang 3.6
 
+Ziffer 3.8.1 Buchstaben f–i aller in Verkehr gebrachten oder abgegebenen neuen
+Personenwagen enthalten. Insbesondere erstellt es Ranglisten nach dem Kriterium
+des Energieverbrauchs und der CO2-Emissionen. Es orientiert sich dabei an Anhang
+II der Richtlinie 1999/94/EG182. Es kann Dritte mit diesen Aufgaben beauftragen.
+4 Es stellt Informationen aus den Datenbanken und die Listen nach Absatz 3 auf dem
+
+Internet zur Verfügung und aktualisiert sie regelmässig.
 Art. 23
 
 Private Organisationen
@@ -2994,8 +3030,26 @@ Private Organisationen
 1 Soweit diese Verordnung nichts anderes bestimmt, müssen sich die nach dem
 
 Gesetz und dieser Verordnung beigezogenen privaten Organisationen selbst finanzieren. Das BFE kann im Rahmen seiner Vollzugskompetenzen die Aufwendungen
-für einzelne, vereinbarte Aufgaben ganz oder teilweise entschädigen. Zur Anwendung gelangen die jeweils gültigen Ansätze der Bundesverwaltung für den Beizug
-von Experten und Beauftragten.175
+für einzelne, vereinbarte Aufgaben ganz oder teilweise entschädigen. Zur Anwen179
+
+Eingefügt durch Anhang Ziff. 2 der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4479).
+180 SR 641.611
+181 Eingefügt durch Ziff. I der V vom 22. Juni 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 2479).
+182 Richtlinie 1999/94/EG des Europäischen Parlaments und des Rates vom 13. Dezember 1999 über die Bereitstellung von Verbraucherinformationen über den Kraftstoffverbrauch und CO2-Emissionen beim Marketing für neue Personenkraftwagen, ABl. L 12
+vom 18.1.2000, S. 16; zuletzt geändert durch die Verordnung (EG) Nr. 1137/2008 des
+Europäischen Parlaments und des Rates vom 22. Oktober 2008, ABl. L 311 vom
+21.11.2008, S. 1.
+
+44
+
+Energieverordnung
+
+730.01
+
+dung gelangen die jeweils gültigen Ansätze der Bundesverwaltung für den Beizug
+von Experten und Beauftragten.183
 2 Der Beizug privater Organisationen muss dem Bund und den Kantonen insbeson-
 
 dere fachliche, zeitliche und finanzielle Vorteile gegenüber dem herkömmlichen
@@ -3059,18 +3113,6 @@ Lage, Preisentwicklung und Wirkung anderer Massnahmen.
 3 Ergeben sich in Bezug auf die Rahmenbedingungen nach Absatz 2 erhebliche
 
 Änderungen ausserhalb des Verantwortungsbereiches der Vereinbarungspartner,
-
-175
-
-44
-
-Fassung gemäss Anhang Ziff. 2 der Stromversorgungsverordnung vom 14. März 2008,
-in Kraft seit 1. Jan. 2009 (AS 2008 1223).
-
-Energieverordnung
-
-730.01
-
 können beide eine Anpassung des Leistungsauftrages, insbesondere der Ziele und
 Fristen, verlangen.
 4 Stellt das UVEK fest, dass die Ziele des Leistungsauftrages aus Gründen, die im
@@ -3078,11 +3120,21 @@ Fristen, verlangen.
 Verantwortungsbereich der beauftragten privaten Organisation liegen, nicht innert
 der festgelegten Frist erreicht werden können, kann es die Leistungsvereinbarung
 nach erfolgloser schriftlicher Mahnung fristlos kündigen.
+183
+
+Fassung gemäss Anhang Ziff. 2 der Stromversorgungsverordnung vom 14. März 2008,
+in Kraft seit 1. Jan. 2009 (AS 2008 1223).
+
+45
+
+730.01
 Art. 26
+
+Energie im Allgemeinen
 
 Untersuchung der Auswirkungen
 
-1 …176
+1 …184
 2 Das BFE kann im Rahmen der Untersuchung der Auswirkungen der Massnahmen
 
 des Gesetzes und seiner Ausführungserlasse Aufträge an Dritte erteilen.
@@ -3090,28 +3142,32 @@ des Gesetzes und seiner Ausführungserlasse Aufträge an Dritte erteilen.
 
 erforderlichen Daten und Unterlagen zur Verfügung.
 
-6. Kapitel: Strafbestimmungen177
-Art. 27178
-Art. 28179
+6. Kapitel: Strafbestimmungen185
+Art. 27186
+Art. 28187
 
-…180
+…188
 
 Nach Artikel 28 des Gesetzes wird bestraft, wer vorsätzlich oder fahrlässig:
-a.181 Anlagen und Geräte unrechtmässig in Verkehr bringt oder abgibt (Art. 10);
-b.182 beim Inverkehrbringen oder Abgeben von Fahrzeugen, Anlagen oder Geräten den spezifischen Energieverbrauch oder die weiteren Eigenschaften
-gemäss den Anhängen 2.1–3.10 nicht, falsch oder unvollständig angibt
+a.189 Anlagen und Geräte unrechtmässig in Verkehr bringt oder abgibt (Art. 10);
+b.190 beim Inverkehrbringen oder Abgeben von Fahrzeugen, Anlagen oder Geräten den spezifischen Energieverbrauch oder die weiteren Eigenschaften gemäss den Anhängen 2.1–3.10 nicht, falsch oder unvollständig angibt
 (Art. 11);
-c.183 die Kennzeichnungspflicht nicht erfüllt (Art. 1a);
-d.184 die Informationspflicht nicht erfüllt (Art. 1b);
-176
-177
-178
-179
-180
-181
-182
-183
+c.191 die Kennzeichnungspflicht nicht erfüllt (Art. 1a);
+d.192 die Informationspflicht nicht erfüllt (Art. 1b);
+e.193 Vorschriften über den Herkunftsnachweis verletzt (Art. 1d);
+
 184
+185
+186
+187
+188
+189
+190
+191
+192
+193
+
+46
 
 Aufgehoben durch Anhang Ziff. 2 der Stromversorgungsverordnung vom 14. März 2008,
 mit Wirkung seit 1. Jan. 2009 (AS 2008 1223).
@@ -3130,58 +3186,58 @@ Eingefügt durch Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 4709).
 Eingefügt durch Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 4709).
+Eingefügt durch Anhang Ziff. 2 der Stromversorgungsverordnung vom 14. März 2008,
+in Kraft seit 1. Jan. 2009 (AS 2008 1223).
 
-45
+Energieverordnung
 
 730.01
 
-Energie im Allgemeinen
-
-e.185 Vorschriften über den Herkunftsnachweis verletzt (Art. 1d);
-f.186 im Anmelde- oder Bescheidverfahren Angaben, die für die Beurteilung des
+f.194 im Anmelde- oder Bescheidverfahren Angaben, die für die Beurteilung des
 Projekts wesentlich sind, unrichtig oder unvollständig macht (Art. 3g und
 17b);
-g.187 Meldepflichten verletzt (Art. 1f, 3p und 17b Abs. 4);
-h.188 Etiketten, Zeichen, Symbole oder Beschriftungen verwendet, die zu einer
+g.195 Meldepflichten verletzt (Art. 1f, 3p und 17b Abs. 4);
+h.196 Etiketten, Zeichen, Symbole oder Beschriftungen verwendet, die zu einer
 Verwechslung mit der Kennzeichnung gemäss den Anhängen 2.1–3.10 führen können (Art. 11).
 
-7. Kapitel: Schlussbestimmungen189
-Art. 28a190
+7. Kapitel: Schlussbestimmungen197
+Art. 28a198
 
-Änderung der Anhänge 1.1–1.6
+Änderung von und Ausführungsbestimmungen zu Anhängen
 
-Das UVEK kann die Anhänge 1.1–1.6 der technischen und wirtschaftlichen Entwicklung anpassen.
-Art. 29191
+1 Das UVEK kann die Anhänge 1.1–1.6 der technischen und wirtschaftlichen Ent-
 
-Übergangsbestimmungen zur Änderung vom 14. März 2008
+wicklung anpassen.
+2 Es erlässt zudem folgende Bestimmungen zu Anhang 3.6:
 
-1 Für bestehende Verträge nach Artikel 28a Absatz 1 des Gesetzes gelten die Arti-
+a.
 
-kel 1 Buchstaben a–f und h, 2–5 und 5a Absatz 1 der Energieverordnung in der
-Fassung vom 7. Dezember 1998192 und Artikel 1d Absätze 1, 5 und 6, 1g, 3b Absatz 2, 3k, 3q und 22 dieser Verordnung sinngemäss.193
-2 Die nationale Netzgesellschaft bezahlt den Netzbetreibern für Anlagen nach Arti-
+Es legt aufgrund der aktuellen Fahrzeugtypen die Energieeffizienz-Kategorien A–G der Energieetikette fest.
 
-kel 28a Absatz 1 des Gesetzes vierteljährlich die Mehrkosten nach Artikel 5a Absatz 1 der Energieverordnung in der Fassung vom 7. Dezember 1998 gemäss den
-Empfehlungen des BFE nach Artikel 12 Absatz 2 dieser Verordnung. Reichen die
-finanziellen Mittel des Fonds nach Artikel 3k dieser Verordnung für die Zahlung der
-Mehrkosten nicht aus, so erfolgt im laufenden Jahr eine anteilmässige Auszahlung.
-Der Differenzbetrag wird im folgenden Jahr ausbezahlt.
+b.
 
-185
-186
-187
-188
-189
-190
-191
+Es legt den Durchschnittswert der CO2-Emissionen aufgrund der immatrikulierten Neuwagen und den biogenen Treibstoffanteil fest.
 
-192
-193
+c.
 
-46
+Es legt die Faktoren zur Berechnung der Benzinäquivalente und der Primärenergie-Benzinäquivalente sowie der CO2-Emissionen aus der Treibstoffund/oder der Strombereitstellung fest. Es berücksichtigt dabei die neuen Erkenntnisse der Wissenschaft und der Technik und die internationale Entwicklung.
 
-Eingefügt durch Anhang Ziff. 2 der Stromversorgungsverordnung vom 14. März 2008,
-in Kraft seit 1. Jan. 2009 (AS 2008 1223).
+d.
+
+Es legt die Parameter fest, welche für die Berechnung der Bewertungszahl
+nach Anhang 3.6 Ziffer 7 benötigt werden.
+
+3 Es passt die Festlegungen nach Absatz 2 jährlich an. Die Anpassungen werden
+
+jeweils bis zum 31. Juli des laufenden Jahres bekannt gegeben und auf den 1. Januar
+des Folgejahres in Kraft gesetzt.
+
+194
+195
+196
+197
+198
+
 Eingefügt durch Anhang Ziff. 2 der Stromversorgungsverordnung vom 14. März 2008,
 in Kraft seit 1. Jan. 2009 (AS 2008 1223).
 Eingefügt durch Anhang Ziff. 2 der Stromversorgungsverordnung vom 14. März 2008,
@@ -3189,19 +3245,31 @@ in Kraft seit 1. Jan. 2009 (AS 2008 1223).
 Eingefügt durch Ziff. I der V vom 23. Okt. 2013 (AS 2013 3631). Fassung gemäss Ziff. I
 der V vom 22. Juni 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2479).
 Ursprünglich vor Art. 29.
-Eingefügt durch Anhang Ziff. 2 der Stromversorgungsverordnung vom 14. März 2008,
-in Kraft seit 1. Jan. 2009 (AS 2008 1223).
-Fassung gemäss Anhang Ziff. 2 der Stromversorgungsverordnung vom 14. März 2008,
-in Kraft seit 1. Jan. 2009, mit Ausnahme von Abs. 4 und 5, in Kraft seit 1. Mai 2008
-(AS 2008 1223).
-AS 1999 207
-Fassung gemäss Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Okt. 2011
-(AS 2011 4067).
+Eingefügt durch Anhang Ziff. 2 der Stromversorgungsverordnung vom 14. März 2008
+(AS 2008 1223). Fassung gemäss Ziff. I der V vom 22. Juni 2016, in Kraft seit
+1. Jan. 2017 (AS 2016 2479).
 
-Energieverordnung
+47
 
 730.01
 
+Energie im Allgemeinen
+
+Art. 29199
+
+Übergangsbestimmungen zur Änderung vom 14. März 2008
+
+1 Für bestehende Verträge nach Artikel 28a Absatz 1 des Gesetzes gelten die Arti-
+
+kel 1 Buchstaben a–f und h, 2–5 und 5a Absatz 1 der Energieverordnung in der
+Fassung vom 7. Dezember 1998200 und Artikel 1d Absätze 1, 5 und 6, 1g, 3b Absatz 2, 3k, 3q und 22 dieser Verordnung sinngemäss.201
+2 Die nationale Netzgesellschaft bezahlt den Netzbetreibern für Anlagen nach Arti-
+
+kel 28a Absatz 1 des Gesetzes vierteljährlich die Mehrkosten nach Artikel 5a Absatz 1 der Energieverordnung in der Fassung vom 7. Dezember 1998 gemäss den
+Empfehlungen des BFE nach Artikel 12 Absatz 2 dieser Verordnung. Reichen die
+finanziellen Mittel des Fonds nach Artikel 3k dieser Verordnung für die Zahlung der
+Mehrkosten nicht aus, so erfolgt im laufenden Jahr eine anteilmässige Auszahlung.
+Der Differenzbetrag wird im folgenden Jahr ausbezahlt.
 3 Für Anlagen mit bestehenden Verträgen nach Artikel 2 Absatz 1 der Energiever-
 
 ordnung in der Fassung vom 7. Dezember 1998, die nach dem 31. Dezember 2005 in
@@ -3225,16 +3293,39 @@ nach Artikel 3j Absatz 1, Artikel 5 Absatz 1 und Artikel 17c Absatz 1 erstmals i
 der ersten Hälfte September 2008 fest.
 6 Die Elektrizitätskommission nach Artikel 21 des Stromversorgungsgesetzes vom
 
-23. März 2007194 beurteilt Streitigkeiten im Zusammenhang mit den Anschlussbedingungen für Energieerzeugungsanlagen und den Zuschlägen auf die Übertragungskosten nach Artikel 7 des Gesetzes in der Fassung vom 26. Juni 1998, zu
+23. März 2007202 beurteilt Streitigkeiten im Zusammenhang mit den Anschlussbedingungen für Energieerzeugungsanlagen und den Zuschlägen auf die Übertragungskosten nach Artikel 7 des Gesetzes in der Fassung vom 26. Juni 1998, zu
 welchen am 1. Januar 2009 noch kein erstinstanzlicher Entscheid einer kantonalen
 Behörde ergangen ist.
-Art. 29a195
+Art. 29a203
 
 Übergangsbestimmung zur Änderung vom 4. Mai 2011
 
 Der Zuschlag auf die Übertragungskosten der Hochspannungsnetze nach Artikel 17e
 wird ab dem Jahr 2012 erhoben.
-Art. 29b196
+199
+
+200
+201
+202
+203
+
+48
+
+Fassung gemäss Anhang Ziff. 2 der Stromversorgungsverordnung vom 14. März 2008,
+in Kraft seit 1. Jan. 2009, mit Ausnahme von Abs. 4 und 5, in Kraft seit 1. Mai 2008
+(AS 2008 1223).
+AS 1999 207
+Fassung gemäss Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Okt. 2011
+(AS 2011 4067).
+SR 734.7
+Eingefügt durch Anhang Ziff. 2 der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011
+(AS 2011 1955).
+
+Energieverordnung
+
+Art. 29b204
+
+730.01
 
 Übergangsbestimmungen zur Änderung vom 17. August 2011
 
@@ -3242,7 +3333,7 @@ Für Elektrizität, die nicht nach Artikel 7a des Gesetzes oder gestützt auf Ve
 zwischen Produzenten und Netzbetreibern im Rahmen der Zubaumengen nach
 Artikel 7b des Gesetzes eingespeist wurde, gilt die Pflicht nach Artikel 1d Absatz 2
 zur Erfassung und für den Herkunftsnachweis erst ab dem 1. Januar 2013.
-Art. 29c197
+Art. 29c205
 
 Übergangsbestimmungen zur Änderung vom 7. März 2014
 
@@ -3252,23 +3343,6 @@ Messung oder Berechnung der zu vergütenden Energie nach den Vorgaben von
 Artikel 2 Absätze 2–2ter vorzunehmen, dürfen die zu vergütende Energie nach
 bisherigem Recht ermitteln, bis ihnen die Umsetzung der neuen Vorgaben möglich
 ist, längstens jedoch bis zum 31. Dezember 2014.
-194
-195
-
-SR 734.7
-Eingefügt durch Anhang Ziff. 2 der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011
-(AS 2011 1955).
-196 Eingefügt durch Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Okt. 2011
-(AS 2011 4067).
-197 Eingefügt durch Ziff. I der V vom 7. März 2014, in Kraft seit 1. April 2014
-(AS 2014 611).
-
-47
-
-730.01
-
-Energie im Allgemeinen
-
 2 Bei Geschäftsjahren, die im Jahr 2013 beginnen und im Jahr 2014 enden, beurteilt
 
 sich der Anspruch auf Rückerstattung, jeweils pro rata temporis, bis zum
@@ -3297,50 +3371,20 @@ c.
 
 die Zielvereinbarung bis spätestens am 31. März 2015 abschliesst.
 
-Art. 29d198
+Art. 29d206
 
 Übergangsbestimmung zur Änderung vom 5. November 2014
 
 Stehen nach Artikel 3gbis Absatz 3 für das Jahr 2015 wieder Mittel zur Verfügung,
 so ist Absatz 4 Buchstabe b Ziffer 1 auf Projekte, für die bis zum 31. Januar 2015
-die Inbetriebnahmemeldung oder die Projektfortschrittsmeldung oder, bei Kleinwasserkraftanlagen und Windenergie, die zweite Projektfortschrittsmeldung bei der
-nationalen Netzgesellschaft eingereicht wurde, sinngemäss anwendbar.
-Art. 30
+die Inbetriebnahmemeldung oder die Projektfortschrittsmeldung oder, bei Klein204
 
-Aufhebung bisherigen Rechts
-
-Es werden aufgehoben:
-a.
-
-die Energienutzungsverordnung vom 22. Januar 1992199;
-
-b.
-
-die Verordnung vom 18. Dezember 1995200 über die Absenkung des spezifischen Treibstoffverbrauchs von Personenwagen;
-
-c.201 Anhang 3.3 auf den 31. Dezember 2008.
-
-198
-
-Eingefügt durch Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
+Eingefügt durch Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Okt. 2011
+(AS 2011 4067).
+205 Eingefügt durch Ziff. I der V vom 7. März 2014, in Kraft seit 1. April 2014
+(AS 2014 611).
+206 Eingefügt durch Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
 (AS 2014 3683).
-199 [AS 1992 397, 1993 2366, 1994 1168 1839, 1995 2760, 1996 2243 Ziff. I 64]
-200 [AS 1996 108, 1998 1796 Art. 1 Ziff. 10]
-201 Eingefügt durch Anhang Ziff. 2 der Stromversorgungsverordnung vom 14. März 2008,
-in Kraft seit 1. Jan. 2009 (AS 2008 1223).
-
-48
-
-Energieverordnung
-
-Art. 31
-
-730.01
-
-Inkrafttreten
-
-1 Diese Verordnung tritt mit Ausnahme des Artikels 17 am 1. Januar 1999 in Kraft.
-2 Artikel 17 tritt am 1. Januar 2000 in Kraft.
 
 49
 
@@ -3348,7 +3392,62 @@ Inkrafttreten
 
 Energie im Allgemeinen
 
-Anhang 1.1202
+wasserkraftanlagen und Windenergie, die zweite Projektfortschrittsmeldung bei der
+nationalen Netzgesellschaft eingereicht wurde, sinngemäss anwendbar.
+Art. 29e207
+
+Übergangsbestimmung zur Änderung vom 2. Dezember 2016
+
+Projekte, die bis zum 31. Oktober 2016 nach Artikel 3gbis Absatz 4 Buchstabe b
+Ziffer 1 aufgrund der vollständigen Inbetriebnahmemeldung oder der Projektfortschrittsmeldung beziehungsweise, bei Kleinwasserkraftanlagen und Windenergieanlagen, der zweiten Projektfortschrittsmeldung auf der Warteliste vorgerückt sind,
+gilt folgende Berücksichtigungsreihenfolge:
+1.
+
+Projekte, die bis zum 31. Oktober 2015 vorgerückt sind: entsprechend dem
+Anmeldedatum nach Artikel 3g Absatz 2;
+
+2.
+
+Projekte, die bis zum 31. Oktober 2016 vorgerückt sind: entsprechend dem
+Anmeldedatum nach Artikel 3g Absatz 2.
+
+Art. 30
+
+Aufhebung bisherigen Rechts
+
+Es werden aufgehoben:
+a.
+
+die Energienutzungsverordnung vom 22. Januar 1992208;
+
+b.
+
+die Verordnung vom 18. Dezember 1995209 über die Absenkung des spezifischen Treibstoffverbrauchs von Personenwagen;
+
+c.210 Anhang 3.3 auf den 31. Dezember 2008.
+Art. 31
+
+Inkrafttreten
+
+1 Diese Verordnung tritt mit Ausnahme des Artikels 17 am 1. Januar 1999 in Kraft.
+2 Artikel 17 tritt am 1. Januar 2000 in Kraft.
+
+207
+
+Eingefügt durch Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4617).
+208 [AS 1992 397, 1993 2366, 1994 1168 1839, 1995 2760, 1996 2243 Ziff. I 64]
+209 [AS 1996 108, 1998 1796 Art. 1 Ziff. 10]
+210 Eingefügt durch Anhang Ziff. 2 der Stromversorgungsverordnung vom 14. März 2008,
+in Kraft seit 1. Jan. 2009 (AS 2008 1223).
+
+50
+
+730.01
+
+Energieverordnung
+
+Anhang 1.1211
 (Art. 3, 3a, 3b, 3d, 3g, 3h und 22 Abs. 2)
 
 Anschlussbedingungen für Kleinwasserkraftanlagen
@@ -3375,7 +3474,7 @@ mindestens 20 Prozent betragen.
 
 1.2.2
 
-Massnahmen nach Artikel 83a GSchG203 oder nach Artikel 10 BGF204
+Massnahmen nach Artikel 83a GSchG212 oder nach Artikel 10 BGF213
 gelten nicht als Neuinvestitionen im Sinne von Artikel 3a Absatz 1 Buchstabe a.
 
 1.3
@@ -3383,6 +3482,25 @@ gelten nicht als Neuinvestitionen im Sinne von Artikel 3a Absatz 1 Buchstabe a.
 Mindestanforderungen
 Das BFE kann in Richtlinien ökologische und energetische Mindestanforderungen regeln. Die Beurteilungsperiode beträgt für Erstere drei Monate und
 für Letztere ein Kalenderjahr.
+
+211
+
+Eingefügt durch Anhang Ziff. 2 der Stromversorgungsverordnung vom 14. März 2008,
+(AS 2008 1223). Fassung gemäss Ziff. I der V des UVEK vom 2. Febr. 2010
+(AS 2010 809). Bereinigt gemäss Anhang Ziff. 2 der V vom 4. Mai 2011
+(AS 2011 1955), Ziff. II der V vom 17. Aug. 2011 (AS 2011 4067), Ziff. I der V des
+UVEK vom 27. Jan. 2012 (AS 2012 607), Ziff. II Abs. 1 der V vom 23. Okt. 2013
+(AS 2013 3631), Ziff. II Abs. 1 der V vom 7. März 2014 (AS 2014 611), Ziff. II der V
+vom 11. Nov. 2015 (AS 2015 4781) und vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4617).
+212 SR 814.20
+213 SR 923.0
+
+51
+
+730.01
+
+Energie im Allgemeinen
 
 2
 
@@ -3398,25 +3516,6 @@ Anlagen, die an natürlichen Gewässern erstellt werden.
 Kategorie 2
 Anlagen an bereits genutzten Gewässerstrecken (Dotierkraftwerke und
 Kraftwerke an Unterwasserkanälen) sowie Nebennutzungsanlagen, wie
-
-202
-
-Eingefügt durch Anhang Ziff. 2 der Stromversorgungsverordnung vom 14. März 2008,
-(AS 2008 1223). Fassung gemäss Ziff. I der V des UVEK vom 2. Febr. 2010
-(AS 2010 809). Bereinigt gemäss Anhang Ziff. 2 der V vom 4. Mai 2011
-(AS 2011 1955), Ziff. II der V vom 17. Aug. 2011 (AS 2011 4067), Ziff. I der V des
-UVEK vom 27. Jan. 2012 (AS 2012 607), Ziff. II Abs. 1 der V vom 23. Okt. 2013
-(AS 2013 3631), Ziff. II Abs. 1 der V vom 7. März 2014 (AS 2014 611) und Ziff. II der V
-vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4781).
-203 SR 814.20
-204 SR 923.0
-
-50
-
-730.01
-
-Energieverordnung
-
 Trinkwasserversorgungs- und Abwasseranlagen, Wässerwasserkraftwerke
 und Kraftwerke im Zusammenhang mit Beschneiungsanlagen oder der Nutzung von Tunnelwasser.
 
@@ -3445,8 +3544,6 @@ Die Grundvergütung wird nach der äquivalenten Leistung der Anlage anteilsmäss
 
 3.2.3
 
-3.3
-
 Grundvergütung bei einer Inbetriebnahme bis 31. Dezember 2013
 Leistungsklasse
 
@@ -3469,20 +3566,38 @@ Anlagekategorie
 
 Leistungsklasse
 
-Grundvergütung
-(Rp./kWh)
+Grundvergütung (Rp./kWh)
+Inbetriebnahme
 
 Kategorie 1
+
+52
 
 ≤300 kW
 ≤1 MW
 ≤10 MW
 
+1.1.2014–
+31.12.2016
+
+ab
+1.1.2017
+
 16.1
 10.9
 6.9
 
+13.9
+8.9
+6.6
+
+730.01
+
+Energieverordnung
+
 Kategorie 2
+
+3.3
 
 ≤10 kW
 ≤50 kW
@@ -3496,16 +3611,15 @@ Kategorie 2
 10.9
 6.9
 
+27.9
+21.1
+12.2
+8.9
+6.6
+
 Druckstufen-Bonus
 Der Druckstufen-Bonus bestimmt sich nach der Brutto-Fallhöhe der Anlage
 anteilsmässig nach folgenden Fallhöhenklassen:
-
-51
-
-730.01
-
-Energie im Allgemeinen
-
 Fallhöhenklasse (m)
 
 Bonus (Rp./kWh)
@@ -3547,6 +3661,13 @@ für den Bonus nicht anrechenbar.
 Dotierwasserkraftwerke haben keinen Anspruch auf den Wasserbau-Bonus.
 Nebennutzungsanlagen mit einer Leistung von mehr als 50 kW haben nur
 bis zur äquivalenten Leistung von 50 kW Anspruch auf den WasserbauBonus.
+
+53
+
+730.01
+
+Energie im Allgemeinen
+
 100
 
 Anspruch auf WB-Bonus [%]
@@ -3587,19 +3708,10 @@ Anteil Wasserbau an Gesamtinvestition [%]
 
 3.4.2
 
-52
+3.4.3
 
 Wasserbau-Bonus nach Leistungsklassen bei einer Inbetriebnahme bis
 31. Dezember 2013
-
-730.01
-
-Energieverordnung
-
-3.4.3
-
-3.5
-
 Leistungsklasse (kW)
 
 Wasserbau-Bonus (Rp./kWh)
@@ -3620,8 +3732,16 @@ Anlagekategorie
 
 Leistungsklasse
 
-Wasserbau-Bonus
-(Rp./kWh)
+Wasserbau-Bonus (Rp./kWh)
+Inbetriebnahme
+
+3.5
+
+1.1.2014–
+31.12.2016
+
+ab
+1.1.2017
 
 Kategorie 1
 
@@ -3630,6 +3750,9 @@ Kategorie 1
 
 3.6
 2.8
+
+3.1
+1.4
 
 Kategorie 2
 
@@ -3643,11 +3766,23 @@ Kategorie 2
 3.4
 2.8
 
+6.2
+4.5
+2.8
+1.4
+
 Der Vergütungssatz wird pro Kalenderjahr aufgrund der äquivalenten Leistung nach den Ziffern 3.1–3.4 und 3.6 festgelegt.
 Die Abrechnung für die Vergütung erfolgt per Ende des Kalenderjahres
 aufgrund des Vergütungssatzes für das betreffende Jahr und der erfassten
-Elektrizität. Vorherige Teilzahlungen werden aufgrund des Vergütungssatzes des Vorjahres geleistet, bei Anlagen, die noch nicht ein volles Kalenderjahr in Betrieb sind, aufgrund der Planungswerte nach Ziffer 5.1.
+Elektrizität. Vorherige Teilzahlungen werden aufgrund des Vergütungssat-
 
+54
+
+Energieverordnung
+
+730.01
+
+zes des Vorjahres geleistet, bei Anlagen, die noch nicht ein volles Kalenderjahr in Betrieb sind, aufgrund der Planungswerte nach Ziffer 5.1.
 3.6
 
 Der maximale Vergütungssatz inklusive Boni beträgt:
@@ -3679,32 +3814,17 @@ Die Anmeldung hat mindestens folgende Angaben zu enthalten:
 a. Zustimmung der Grundeigentümerinnen und Grundeigentümer;
 b. mittlere mechanische Bruttoleistung;
 c. erwartete Stromproduktion in kWh pro Kalenderjahr;
-53
-
-730.01
-
-Energie im Allgemeinen
-
-d.
-e.
-f.
-g.
-h.
-i.
-j.
-k.
-
-Brutto-Fallhöhe in m;
-Art des genutzten Gewässers (Fliessgewässer/übrige Gewässer) und
+d. Brutto-Fallhöhe in m;
+e. Art des genutzten Gewässers (Fliessgewässer/übrige Gewässer) und
 Kraftwerkstyp;
-geplantes Inbetriebnahmedatum;
-für Erneuerungen und Erweiterungen: Unterlagen, die aufzeigen, dass
+f. geplantes Inbetriebnahmedatum;
+g. für Erneuerungen und Erweiterungen: Unterlagen, die aufzeigen, dass
 die Anforderungen nach Artikel 3a und Ziffer 1.2 erfüllt werden;
-…
-Gesamtinvestitionskosten des Projektes mit Aufteilung auf die Hauptkomponenten; separat aufzuführen sind insbesondere die Investitionskosten für den Wasserbau (inkl. Druckleitungen);
-Standort der Zentrale, der Wasserfassungen, der Reservoire und der
+h. …
+i. Gesamtinvestitionskosten des Projektes mit Aufteilung auf die Hauptkomponenten; separat aufzuführen sind insbesondere die Investitionskosten für den Wasserbau (inkl. Druckleitungen);
+j. Standort der Zentrale, der Wasserfassungen, der Reservoire und der
 Wasserrückgabe;
-Produzentenkategorie.
+k. Produzentenkategorie.
 
 5.2
 
@@ -3722,15 +3842,35 @@ Projektfortschrittsmeldung einzureichen, die mindestens folgende Angaben
 zu enthalten hat:
 a. Baubewilligung, Konzession;
 b. die Stellungnahme des Netzbetreibers zur Meldung nach Artikel 3i;
-c. Änderungen gegenüber Ziffer 5.1;
-d. geplantes Inbetriebnahmedatum.
+55
+
+730.01
+
+Energie im Allgemeinen
+
+c.
+d.
+
+Änderungen gegenüber Ziffer 5.1;
+geplantes Inbetriebnahmedatum.
 
 5.3
 
 Inbetriebnahmemeldung
-Die Inbetriebnahmemeldung ist spätestens sechs Jahre nach der Mitteilung
-des positiven Bescheids einzureichen und hat mindestens folgende Angaben
-zu enthalten:
+
+5.3.1
+
+Für alle Anlagen ausser für diejenigen nach Ziffer 5.3.2 ist die Inbetriebnahmemeldung spätestens sechs Jahre nach der Mitteilung des positiven Bescheids einzureichen.
+
+5.3.2
+
+Für Anlagen, die nach Artikel 3gbis Absatz 4 Buchstabe b Ziffer 1 aufgrund
+der vollständigen zweiten Projektfortschrittsmeldung auf der Warteliste vorgerückt sind, ist die Inbetriebnahmemeldung spätestens drei Jahre nach der
+Mitteilung des positiven Bescheids einzureichen.
+
+5.3.3
+
+Die Inbetriebnahmemeldung hat mindestens folgende Angaben zu enthalten:
 a. Inbetriebnahmedatum;
 b. allfällige Änderungen gegenüber Ziffer 5.1 und 5.2.
 
@@ -3750,13 +3890,7 @@ schon vor diesem Datum einen positiven Bescheid erhalten haben, gelten sowohl f�
 die Vergütungsdauer wie auch für die Berechnung der Vergütung die Vorgaben, die
 vor dieser Änderung massgeblich waren.
 
-54
-
-Energieverordnung
-
 8
-
-730.01
 
 Übergangsbestimmung zur Änderung vom 11. November 2015
 
@@ -3765,13 +3899,44 @@ Betrieb nehmen, jedoch schon vor diesem Datum einen positiven Bescheid erhalten
 haben, gelten für die Beurteilung des Anspruchs auf einen Wasserbau-Bonus die
 Vorgaben, die vor dieser Änderung massgeblich waren.
 
-55
+9
+
+Übergangsbestimmungen zur Änderung vom 2. Dezember 2016
+
+9.1
+
+Für Betreiber, die ihre Anlage ab dem 1. Januar 2017 in Betrieb nehmen,
+jedoch schon vor diesem Datum einen positiven Bescheid erhalten und die
+vollständige erste Projektfortschrittsmeldung eingereicht haben, gelten sowohl für die Vergütungsdauer wie auch für die Berechnung der Vergütung
+die Vorgaben, die vor dieser Änderung massgeblich waren.
+
+9.2
+
+Für Anlagen, die nach Artikel 3gbis Absatz 4 Buchstabe b Ziffer 1 aufgrund
+der vollständigen zweiten Projektfortschrittsmeldung auf der Warteliste vorgerückt sind, ist die Inbetriebnahmemeldung innerhalb folgender Fristen
+einzureichen:
+
+56
+
+Energieverordnung
+
+a.
+b.
+
+730.01
+
+spätestens sechs Jahre nach der Mitteilung des positiven Bescheids, sofern der Betreiber diesen bis zum 31. Dezember 2015 erhalten hat;
+spätestens bis zum 31. Dezember 2019, sofern der Betreiber zwischen
+dem 1. Januar 2016 und dem 1. Januar 2017 einen positiven Bescheid
+erhalten hat.
+
+57
 
 730.01
 
 Energie im Allgemeinen
 
-Anhang 1.2205
+Anhang 1.2214
 (Art. 3a, 3b, 3d, 3g, 3h und 22 Abs. 2)
 
 Anschlussbedingungen für Photovoltaik
@@ -3815,6 +3980,23 @@ Anlagen, welche in Bauten integriert sind und neben der Stromproduktion
 zusätzlich dem Wetterschutz, dem Wärmeschutz oder der Absturzsicherung
 dienen.
 
+214
+
+58
+
+Eingefügt durch Anhang Ziff. 2 der Stromversorgungsverordnung vom 14. März 2008,
+(AS 2008 1223). Fassung gemäss Ziff. I der V des UVEK vom 2. Febr. 2010
+(AS 2010 809). Bereinigt gemäss Ziff. II der V vom 10. Dez. 2010 (AS 2010 6125),
+Ziff. II der V vom 17. Aug. 2011 (AS 2011 4067), Ziff. I der V des UVEK vom
+27. Jan. 2012 (AS 2012 607), vom 17. Aug. 2012 (AS 2012 4555), Ziff. II Abs. 1 der V
+vom 23. Okt. 2013 (AS 2013 3631), vom 7. März 2014 (AS 2014 611), Ziff. II der V vom
+5. Nov. 2014 (AS 2014 3683), vom 11. Nov. 2015 (AS 2015 4781) und vom
+2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4617).
+
+730.01
+
+Energieverordnung
+
 3
 
 Berechnung der Vergütung
@@ -3822,22 +4004,6 @@ Berechnung der Vergütung
 3.1
 
 Vergütung für Neuanlagen
-
-205
-
-56
-
-Eingefügt durch Anhang Ziff. 2 der Stromversorgungsverordnung vom 14. März 2008,
-(AS 2008 1223). Fassung gemäss Ziff. I der V des UVEK vom 2. Febr. 2010 (AS 2010
-809). Bereinigt gemäss Ziff. II der V vom 10. Dez. 2010 (AS 2010 6125), Ziff. II der V
-vom 17. Aug. 2011 (AS 2011 4067), Ziff. I der V des UVEK vom 27. Jan. 2012 (AS
-2012 607), vom 17. Aug. 2012 (AS 2012 4555), Ziff. II Abs. 1 der V vom 23. Okt. 2013
-(AS 2013 3631), vom 7. März 2014 (AS 2014 611), Ziff. II der V vom 5. Nov. 2014
-(AS 2014 3683) und vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4781).
-
-730.01
-
-Energieverordnung
 
 3.1.1
 
@@ -4013,16 +4179,24 @@ Angebaut
 Integriert
 
 ≤30 kW
-≤100 kW
 
 30,4
-25,3
-
-57
+59
 
 730.01
 
 Energie im Allgemeinen
+
+Anlagekategorie
+
+Leistungsklasse
+
+Vergütungssatz
+(Rp./kWh)
+
+≤100 kW
+
+25,3
 
 Integrierte Anlagen mit einer Nennleistung >100 kW gelten als angebaute
 Anlagen; für die Berechnung der Vergütung gilt Ziffer 3.2.
@@ -4035,26 +4209,12 @@ Leistungsklasse
 
 Vergütungssatz (Rp./kWh)
 Inbetriebnahme
-
-Angebaut/
-Freistehend
-Integriert
-
-1.4.2015–
-30.9.2015
-
-1.10.2015–
-31.3.2016
-
-1.4.2016–
-30.9.2016
-
-ab
-1.10.2016
+1.4.2015– 1.10.2015– 1.4.2016– 1.10.2016– 1.4.2017– ab
+30.9.2015 31.3.2016 30.9.2016 31.03.2017 30.9.2017 1.10.2017
 
 ≤30 kW
-≤100 kW
-≤1000 kW
+Angebaut/ ≤100 kW
+Freistehend ≤1000 kW
 >1000 kW
 
 23,4
@@ -4077,8 +4237,17 @@ ab
 15,2
 15,3
 
-≤30 kW
-≤100 kW
+16,3
+14,6
+14,4
+14,5
+
+13,7
+13,7
+13,7
+13,7
+
+Integriert
 
 27,4
 21,1
@@ -4091,6 +4260,15 @@ ab
 
 21,9
 17,9
+
+18,7
+16,8
+
+15,8
+15,8
+
+≤30 kW
+≤100 kW
 
 Integrierte Anlagen mit einer Nennleistung >100 kW gelten als angebaute
 Anlagen; für die Berechnung der Vergütung gilt Ziffer 3.2.
@@ -4127,6 +4305,12 @@ Für Anlagen, für die der Betreiber schon vor dem 1. Februar 2010 einen
 positiven Bescheid erhalten hat, gelten die Vergütungsansätze für das Jahr
 2010. Ausserdem gilt die Absenkrate nach Ziffer 4.1.
 
+60
+
+Energieverordnung
+
+730.01
+
 3.7
 
 Für Anlagen, für die der Betreiber schon vor dem 1. Oktober 2012 einen
@@ -4139,18 +4323,8 @@ Jährliche Absenkung, Dauer der Vergütung
 4.1
 
 Die jährliche Absenkung der Vergütungssätze nach Ziffer 3 beträgt:
-
-58
-
-Energieverordnung
-
-a.
-b.
-
-730.01
-
-von 2010 bis 2013: 8 Prozent;
-ab 2014: 0 Prozent.
+a. von 2010 bis 2013: 8 Prozent;
+b. ab 2014: 0 Prozent.
 
 4.2
 
@@ -4179,7 +4353,7 @@ g. Produzentenkategorie.
 
 …
 Inbetriebnahmemeldung
-Die Inbetriebnahmemeldung ist spätestens 15 Monate nach der Mitteilung
+Die Inbetriebnahmemeldung ist spätestens 12 Monate nach der Mitteilung
 des positiven Bescheids einzureichen und hat mindestens folgende Angaben
 zu enthalten:
 a. Inbetriebnahmedatum;
@@ -4187,7 +4361,8 @@ b. Abnahmeprotokoll mit detaillierter technischer Beschreibung;
 c. allfällige Änderungen gegenüber Ziffer 5.1;
 d. für integrierte Anlagen: Fotos, die den Solarstromgenerator während
 des Baus und nach der Fertigstellung zeigen und aus denen ersichtlich
-wird, dass eine integrierte Anlage nach Ziffer 2.3 vorliegt.
+wird, dass eine integrierte Anlage nach Ziffer 2.3 vorliegt;
+e. Beglaubigung der Anlagedaten.
 
 6
 
@@ -4196,7 +4371,13 @@ Betriebsdaten
 Der Anlagenbetreiber hat dem BFE auf Verlangen Einsicht in die Betriebsdaten der
 Anlage zu gewähren.
 
+61
+
+730.01
+
 7
+
+Energie im Allgemeinen
 
 Übergangsbestimmung zur Änderung vom 23. Oktober 2013
 
@@ -4205,16 +4386,24 @@ schon vor diesem Datum einen positiven Bescheid erhalten haben, gelten sowohl f�
 die Vergütungsdauer wie auch für die Berechnung der Vergütung die Vorgaben, die
 vor dieser Änderung massgeblich waren.
 
-59
+8
+
+Übergangsbestimmung zur Änderung vom 2. Dezember 2016
+
+Betreiber, die vor dem 1. Januar 2017 einen positiven Bescheid erhalten haben,
+haben die Inbetriebnahmemeldung spätestens 15 Monate nach der Mitteilung des
+positiven Bescheids einzureichen.
+
+62
 
 730.01
 
-Energie im Allgemeinen
+Energieverordnung
 
-Anhang 1.3206
+Anhang 1.3215
 (Art. 3a, 3b, 3d, 3g, 3h und 22 Abs. 2)
 
-Anschlussbedingungen für Windenergie
+Anschlussbedingungen für Windenergieanlagen
 1
 
 Anlagendefinition
@@ -4277,20 +4466,20 @@ Grosswindanlagen
 Der Vergütungssatz für Strom aus Grosswindanlagen beträgt während fünf
 Jahren ab dem Zeitpunkt der ordentlichen Inbetriebnahme:
 
-206
-
-60
+215
 
 Eingefügt durch Anhang Ziff. 2 der Stromversorgungsverordnung vom 14. März 2008,
-(AS 2008 1223). Fassung gemäss Ziff. I der V des UVEK vom 2. Febr. 2010 (AS 2010
-809). Bereinigt gemäss Ziff. II der V vom 17. Aug. 2011 (AS 2011 4067) und Ziff. I der
-V des UVEK vom 27. Jan. 2012 (AS 2012 607), Ziff. II Abs. 1 der V vom 23. Okt. 2013
-(AS 2013 3631) und Ziff. II Abs. 1 der V vom 7. März 2014, in Kraft seit 1. April 2014
-(AS 2014 611).
+(AS 2008 1223). Fassung gemäss Ziff. I der V des UVEK vom 2. Febr. 2010
+(AS 2010 809). Bereinigt gemäss Ziff. II der V vom 17. Aug. 2011 (AS 2011 4067) und
+Ziff. I der V des UVEK vom 27. Jan. 2012 (AS 2012 607), Ziff. II Abs. 1 der V vom
+23. Okt. 2013 (AS 2013 3631) Ziff. II Abs. 1 der V vom 7. März 2014 (AS 2014 611) und
+Ziff. II der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4617).
+
+63
 
 730.01
 
-Energieverordnung
+Energie im Allgemeinen
 
 Inbetriebnahme
 
@@ -4349,6 +4538,8 @@ vier Merkmale auf:
 
 3.2.5
 
+64
+
 Inbetriebnahme
 
 bis 29.2.2012
@@ -4374,11 +4565,9 @@ l = 0,1 m
 Der Referenzstandort für Standorte auf 1700 m über Meer und höher weist
 folgende vier Merkmale auf:
 
-61
-
 730.01
 
-Energie im Allgemeinen
+Energieverordnung
 
 Inbetriebnahme
 
@@ -4449,19 +4638,30 @@ a. Baubewilligung;
 b. Stellungnahme des Netzbetreibers zur Meldung nach Artikel 3i;
 c. allfällige Änderungen gegenüber Ziffer 5.1.
 
+65
+
+730.01
+
+Energie im Allgemeinen
+
 5.3
 
 Inbetriebnahmemeldung
 
-62
+5.3.1
 
-Energieverordnung
+Für alle Anlagen ausser für diejenigen nach Ziffer 5.3.2 ist die Inbetriebnahmemeldung spätestens sieben Jahre nach der Mitteilung des positiven
+Bescheids einzureichen.
 
-730.01
+5.3.2
 
-Die Inbetriebnahmemeldung ist spätestens sieben Jahre nach der Mitteilung
-des positiven Bescheids einzureichen und hat mindestens folgende Angaben
-zu enthalten:
+Für Anlagen, die nach Artikel 3gbis Absatz 4 Buchstabe b Ziffer 1 aufgrund
+der vollständigen zweiten Projektfortschrittsmeldung auf der Warteliste vorgerückt sind, ist die Inbetriebnahmemeldung spätestens drei Jahre nach der
+Mitteilung des positiven Bescheids einzureichen.
+
+5.3.3
+
+Die Inbetriebnahmemeldung hat mindestens folgende Angaben zu enthalten:
 a. Typenbezeichnung der Anlage;
 b. elektrische Nennleistung;
 c. Nabenhöhe;
@@ -4483,13 +4683,32 @@ Anlage zu gewähren.
 Der Betreiber, der für seine Anlage schon vor dem 1. Januar 2010 eine Vergütung
 nach diesem Anhang oder einen positiven Bescheid erhalten hat, muss die Nettoproduktion erst ab dem 1. Januar 2011 nach Ziffer 3.5 erfassen.
 
-63
+8
+
+Übergangsbestimmung zur Änderung vom 2. Dezember 2016
+
+Für Anlagen, die nach Artikel 3gbis Absatz 4 Buchstabe b Ziffer 1 aufgrund der
+vollständigen zweiten Projektfortschrittsmeldung auf der Warteliste vorgerückt sind,
+ist die Inbetriebnahmemeldung innerhalb folgender Fristen einzureichen:
+
+66
+
+a.
+
+spätestens sieben Jahre nach der Mitteilung des positiven Bescheids, sofern
+der Betreiber diesen bis zum 31. Dezember 2015 erhalten hat;
+
+b.
+
+spätestens bis zum 31. Dezember 2019, sofern der Betreiber zwischen dem
+1. Januar 2016 und dem 1. Januar 2017 einen positiven Bescheid erhalten
+hat.
 
 730.01
 
-Energie im Allgemeinen
+Energieverordnung
 
-Anhang 1.4207
+Anhang 1.4216
 (Art. 3a, 3b, 3d, 3g, 3h und 22 Abs. 2)
 
 Anschlussbedingungen für Geothermieanlagen
@@ -4546,19 +4765,20 @@ Erheblich erweiterte oder erneuerte Anlagen
 Die Steigerung der Elektrizitätsproduktion nach Artikel 3a Absatz 2 muss
 bei mindestens gleich hohem Wärmenutzugsgrad mindestens 25 Prozent betragen.
 
-207
-
-64
+216
 
 Eingefügt durch Anhang Ziff. 2 der Stromversorgungsverordnung vom 14. März 2008,
-(AS 2008 1223). Fassung gemäss Ziff. I der V des UVEK vom 2. Febr. 2010 (AS 2010
-809). Bereinigt gemäss Ziff. II der V vom 17. Aug. 2011 (AS 2011 4067),
-Ziff. II Abs. 1 der V vom 23. Okt. 2013 (AS 2013 3631) und Ziff. II Abs. 1 der V vom
-7. März 2014, in Kraft seit 1. April 2014 (AS 2014 611).
+(AS 2008 1223). Fassung gemäss Ziff. I der V des UVEK vom 2. Febr. 2010
+(AS 2010 809). Bereinigt gemäss Ziff. II der V vom 17. Aug. 2011 (AS 2011 4067),
+Ziff. II Abs. 1 der V vom 23. Okt. 2013 (AS 2013 3631), Ziff. II Abs. 1 der V vom
+7. März 2014 (AS 2014 611) und Ziff. II der V vom 2. Dez. 2016, in Kraft seit
+1. Jan. 2017 (AS 2016 4617).
+
+67
 
 730.01
 
-Energieverordnung
+Energie im Allgemeinen
 
 2
 
@@ -4633,22 +4853,34 @@ b. die Stellungnahme des Netzbetreibers zur Meldung nach Artikel 3i;
 c. Anschlussmöglichkeiten für thermische Energie;
 d. allfällige Änderungen gegenüber Ziffer 4.1.
 
-65
+68
+
+Energieverordnung
 
 730.01
+
 4.3
 
-Energie im Allgemeinen
-
 Inbetriebnahmemeldung
-Die Inbetriebnahmemeldung ist spätestens sechs Jahre nach der Mitteilung
-des positiven Bescheids einzureichen und hat mindestens folgende Angaben
-zu enthalten:
+
+4.3.1
+
+Für alle Anlagen ausser für diejenigen nach Ziffer 4.3.2 ist die Inbetriebnahmemeldung spätestens sechs Jahre nach der Mitteilung des positiven Bescheids einzureichen.
+
+4.3.2
+
+Für Anlagen, die nach Artikel 3gbis Absatz 4 Buchstabe b Ziffer 1 aufgrund
+der vollständigen Projektfortschrittsmeldung auf der Warteliste vorgerückt
+sind, ist die Inbetriebnahmemeldung spätestens drei Jahre nach der Mitteilung des positiven Bescheids einzureichen.
+
+4.3.3
+
+Die Inbetriebnahmemeldung hat mindestens folgende Angaben zu enthalten:
 a. Inbetriebnahmedatum;
 b. Änderungen gegenüber den Ziffern 4.1 und 4.2;
 c. Bestätigung von Swisstopo, dass ihr der Projektant sämtliche Geodaten
 zur Bearbeitung gemäss dem Geoinformationsgesetz vom 5. Oktober
-2007208 zur Verfügung gestellt hat.
+2007217 zur Verfügung gestellt hat.
 
 5
 
@@ -4664,17 +4896,36 @@ Anlage zu gewähren.
 Der Betreiber, der für seine Anlage schon vor dem 1. Januar 2010 eine Vergütung
 nach diesem Anhang oder einen positiven Bescheid erhalten hat, muss die Nettoproduktion erst ab dem 1. Januar 2011 nach Ziffer 2.2 erfassen.
 
-208
+7
 
-66
+Übergangsbestimmung zur Änderung vom 2. Dezember 2016
+
+Für Anlagen, die nach Artikel 3gbis Absatz 4 Buchstabe b Ziffer 1 aufgrund der
+vollständigen Projektfortschrittsmeldung auf der Warteliste vorgerückt sind, ist die
+Inbetriebnahmemeldung innerhalb folgender Fristen einzureichen:
+
+217
+
+a.
+
+spätestens sechs Jahre nach der Mitteilung des positiven Bescheids, sofern
+der Betreiber diesen bis zum 31. Dezember 2015 erhalten hat;
+
+b.
+
+spätestens bis zum 31. Dezember 2019 sofern der Betreiber zwischen dem
+1. Januar 2016 und dem 1. Januar 2017 einen positiven Bescheid erhalten
+hat.
 
 SR 510.62
 
+69
+
 730.01
 
-Energieverordnung
+Energie im Allgemeinen
 
-Anhang 1.5209
+Anhang 1.5218
 (Art. 3a, 3b, 3d, 3g, 3h und 22 Abs. 2)
 
 Anschlussbedingungen für Biomasseanlagen
@@ -4706,7 +4957,7 @@ Kategorien
 Kehrichtverbrennungsanlagen (KVA)
 Anlagen zur thermischen Verwertung von Siedlungsabfällen aus Haushalten,
 Gewerbe und Industrie nach Artikel 3 Absatz 1 der Technischen Verordnung
-über Abfälle vom 10. Dezember 1990210.
+über Abfälle vom 10. Dezember 1990219.
 
 2.2
 
@@ -4729,21 +4980,22 @@ a. Brennstoff- bzw. Substrat-Annahme und -Vorbehandlung;
 b. erste Konversionsstufe (Umwandlung der Biomasse mittels thermochemischer, physikalisch-chemischer oder biologischer Verfahren zu
 einem Zwischenprodukt);
 
-209
+218
 
 Eingefügt durch Anhang Ziff. 2 der Stromversorgungsverordnung vom 14. März 2008,
-(AS 2008 1223). Fassung gemäss Ziff. I der V des UVEK vom 2. Febr. 2010 (AS 2010
-809). Bereinigt gemäss Ziff. II der V vom 17. Aug. 2011 (AS 2011 4067), Ziff. I der V
-des UVEK vom 27. Jan. 2012 (AS 2012 607), Ziff. II Abs. 1 der V vom 23. Okt. 2013
-(AS 2013 3631), vom 7. März 2014 (AS 2014 611), Ziff. II der V vom 5. Nov. 2014, in
-Kraft seit 1. Jan. 2015 (AS 2014 3683).
-210 SR 814.600
+(AS 2008 1223). Fassung gemäss Ziff. I der V des UVEK vom 2. Febr. 2010
+(AS 2010 809). Bereinigt gemäss Ziff. II der V vom 17. Aug. 2011 (AS 2011 4067),
+Ziff. I der V des UVEK vom 27. Jan. 2012 (AS 2012 607), Ziff. II Abs. 1 der V vom
+23. Okt. 2013 (AS 2013 3631), vom 7. März 2014 (AS 2014 611), Ziff. II der V vom
+5. Nov. 2014 (AS 2014 3683) und vom 2. Dez. 2016, in Kraft seit
+1. Jan. 2017 (AS 2016 4617).
+219 SR 814.600
 
-67
+70
 
 730.01
 
-Energie im Allgemeinen
+Energieverordnung
 
 c.
 d.
@@ -4765,23 +5017,21 @@ KVA
 
 Erheblich erweiterte oder erneuerte Anlagen
 Die Steigerung des Stromnutzungsgrads nach Artikel 3a Absatz 2 muss bei
-mindestens gleich hohem Wärmenutzungsgrad mindestens 25 Prozent betragen.
+mindestens gleich hohem Wärmeabsatz mindestens 25 Prozent betragen.
 
 3.2
 
 Erneuerbarer Anteil
-
-3.3
-
-Energetische Mindestanforderungen
-
 50 Prozent der produzierten Energiemenge wird als erneuerbar angerechnet.
-
-Wärmenutzungsgrad in %
-
+Energetische Mindestanforderungen
 Der Gesamtenergienutzungsgrad muss spätestens ab Anfang des dritten
 vollen Kalenderjahrs nach der Inbetriebnahme einen Minimalwert gemäss
 folgendem Diagramm erfüllen:
+
+Wärmenutzungsgrad in %
+
+3.3
+
 70.0
 65.0
 60.0
@@ -4820,16 +5070,14 @@ Berechnung Stromnutzungsgrad: Die gesamte Stromproduktion (ab Generator) wird du
 des Kehrichts wird aus der Dampfmenge und den Dampfparametern berechnet.
 Berechnung Wärmenutzungsgrad: Die gesamte genutzte Wärmemenge
 (Bestimmung durch Messung) wird durch den Energieinput in den Kessel
-
-68
-
-730.01
-
-Energieverordnung
-
 dividiert. Der Energieinhalt des Kehrichts wird aus der Dampfmenge und
 den Dampfparametern berechnet.
+71
+
+730.01
 3.4
+
+Energie im Allgemeinen
 
 Ökologische Mindestanforderungen
 Das BFE kann ökologische Mindestanforderungen in Richtlinien regeln. Die
@@ -4888,12 +5136,13 @@ f. Standort der Anlage;
 g. Zustimmung der Grundeigentümerinnen und Grundeigentümer;
 h. Produzentenkategorie.
 
-69
+72
 
-730.01
+Energieverordnung
+
 3.7.2
 
-Energie im Allgemeinen
+730.01
 
 Projektfortschrittsmeldung
 Die Projektfortschrittsmeldung ist spätestens drei Jahre nach der Mitteilung
@@ -4907,12 +5156,14 @@ d. Inbetriebnahmedatum.
 3.7.3
 
 Inbetriebnahmemeldung
-Die Inbetriebnahmemeldung ist spätestens sechs Jahre nach der Mitteilung
-des positiven Bescheids einzureichen und hat mindestens folgende Angaben
-zu enthalten:
+
+3.7.3.1 Für alle Anlagen ausser für diejenigen nach Ziffer 3.7.3.2 ist die Inbetriebnahmemeldung spätestens sechs Jahre nach der Mitteilung des positiven Bescheids einzureichen.
+3.7.3.2 Für Anlagen, die nach Artikel 3gbis Absatz 4 Buchstabe b Ziffer 1 aufgrund
+der vollständigen Projektfortschrittsmeldung auf der Warteliste vorgerückt
+sind, ist die Inbetriebnahmemeldung spätestens drei Jahre nach der Mitteilung des positiven Bescheids einzureichen.
+3.7.3.3 Die Inbetriebnahmemeldung hat mindestens folgende Angaben zu enthalten:
 a. allfällige Änderungen gegenüber Ziffer 3.7.1;
 b. Inbetriebnahmedatum.
-
 3.8
 
 Betriebsdaten
@@ -4926,7 +5177,7 @@ Schlammverbrennungsanlagen
 
 Erheblich erweiterte oder erneuerte Anlagen
 Die Steigerung des Stromnutzungsgrads nach Artikel 3a Absatz 2 muss bei
-mindestens gleich hohem Wärmenutzungsgrad mindestens 25 Prozent betragen.
+mindestens gleich hohem Wärmeabsatz mindestens 25 Prozent betragen.
 
 4.2
 
@@ -4946,18 +5197,16 @@ Es gelten die Anforderungen nach Ziffer 3.3.
 Das BFE kann ökologische Mindestanforderungen in Richtlinien regeln. Die
 Beurteilungsperiode beträgt drei Monate.
 
+73
+
+730.01
 4.5
+
+Energie im Allgemeinen
 
 Vergütung
 Der Vergütungssatz wird pro Kalenderjahr anhand der Jahresmittelwerte des
 Wärmenutzungsgrads festgelegt.
-
-70
-
-730.01
-
-Energieverordnung
-
 Wärmenutzungsgrad
 
 Vergütungssatz
@@ -5016,11 +5265,11 @@ Der Faulturm muss mit Abwärme geheizt werden.
 Das WKK-Modul muss einen minimalen elektrischen Wirkungsgrad gemäss
 folgendem Diagramm erreichen:
 
-71
+74
 
 730.01
 
-Energie im Allgemeinen
+Energieverordnung
 
 40
 
@@ -5116,16 +5365,15 @@ Die jährliche Absenkung beträgt 0 Prozent.
 
 Die Vergütungsdauer beträgt:
 a. bei einer Inbetriebnahme bis 31. Dezember 2013: 20 Jahre;
+75
 
-72
+730.01
 
-Energieverordnung
+Energie im Allgemeinen
 
 b.
 5.9
 5.9.1
-
-730.01
 
 bei einer Inbetriebnahme ab 1. Januar 2014: 10 Jahre.
 
@@ -5158,37 +5406,39 @@ d. geplantes Inbetriebnahmedatum.
 5.9.3
 
 Inbetriebnahmemeldung
-Die Inbetriebnahmemeldung ist spätestens sechs Jahre nach der Mitteilung
-des positiven Bescheids einzureichen und hat mindestens folgende Angaben
-zu enthalten:
+
+5.9.3.1 Für alle Anlagen ausser für diejenigen nach Ziffer 5.3.9.2 ist die Inbetriebnahmemeldung spätestens sechs Jahre nach der Mitteilung des positiven Bescheids einzureichen
+5.9.3.2 Für Anlagen, die nach Artikel 3gbis Absatz 4 Buchstabe b Ziffer 1 aufgrund
+der vollständigen Projektfortschrittsmeldung auf der Warteliste vorgerückt
+sind, ist die Inbetriebnahmemeldung spätestens drei Jahre nach der Mitteilung des positiven Bescheids einzureichen.
+5.9.3.3 Die Inbetriebnahmemeldung hat mindestens folgende Angaben zu enthalten:
 a. allfällige Änderungen gegenüber Ziffer 5.9.1;
 b. Inbetriebnahmedatum.
-
 5.10
 
 Betriebsdaten
 Der Anlagenbetreiber hat dem BFE auf Verlangen Einsicht in die Betriebsdaten der Anlage zu gewähren.
 
+76
+
+Energieverordnung
+
 6
-6.1
 
 Übrige Biomasseanlagen
+
+6.1
+
 Erheblich erweiterte oder erneuerte Anlagen
+
+730.01
+
 Die Steigerungen nach Artikel 3a Absatz 2 müssen betragen:
 a. bei Dampfprozessen:
 mindestens 25 Prozent des Stromnutzungsgrads bei mindestens gleich
 hohem Wärmenutzungsgrad;
-73
-
-730.01
-
-Energie im Allgemeinen
-
-b.
-
-bei übrigen Wärme-Kraft-Kopplungsanlagen:
+b. bei übrigen Wärme-Kraft-Kopplungsanlagen:
 mindestens 25 Prozent der Elektrizitätsproduktion.
-
 6.2
 
 Allgemeine Mindestanforderungen
@@ -5202,7 +5452,9 @@ und Industrie sowie ähnliche Abfälle, die in KVA verwertet werden;
 4. Gewässerschlämme und -sedimente;
 5. Textilien;
 6. Deponiegas;
-7. Klärgas, Rohschlamm aus ARA.
+7. Klärgas, Rohschlamm aus ARAL;
+8. biogene Treib- und Brennstoffe, für die bereits der ökologische
+Mehrwert mit Bescheinigungen nach der CO2-Gesetzgebung abgegolten wurde, mit Ausnahme von in Blockheizkraftwerken verwendetem biogenem Zündöl.
 c. Die Beurteilungsperiode beträgt drei Monate.
 
 6.3
@@ -5213,6 +5465,13 @@ dritten vollen Kalenderjahrs nach der Inbetriebnahme einzuhalten.
 Die Beurteilungsperiode ist das ganze Kalenderjahr.
 a. Dampfprozesse:
 1. Dampfprozesse, insbesondere Organic-Rankine-Cycle, Dampfturbinen und Dampfmotoren, müssen einen minimalen Gesamtenergienutzungsgrad gemäss folgendem Diagramm erreichen:
+
+77
+
+730.01
+
+Energie im Allgemeinen
+
 Mindestanforderung an den Jahresnutzungsgrad
 80
 
@@ -5248,21 +5507,14 @@ Stromnutzungsgrad [%]
 
 2.
 
-74
+b.
+
+6.4
 
 Für die Berechnung des Gesamtenergienutzungsgrades wird der
 untere Heizwert Hu des eingesetzten Brennstoffs verwendet.
 Berechnung Stromnutzungsgrad: Die gesamte Stromproduktion,
 gemessen am Stromerzeuger, wird durch den Energieinput dividiert.
-
-730.01
-
-Energieverordnung
-
-b.
-
-6.4
-
 Berechnung Wärmenutzungsgrad: Die genutzte Wärmemenge
 wird durch den Energieinput dividiert.
 Übrige Wärme-Kraft-Kopplungsanlagen (WKK-Anlagen), insbesondere Blockheizkraftwerke, (Micro-)Gasturbinen, Brennstoffzellen und
@@ -5281,14 +5533,33 @@ Beurteilungsperiode beträgt drei Monate.
 
 6.5
 
+78
+
 Berechnung der Vergütung
 a. Der Vergütungssatz setzt sich aus einer Grundvergütung und aus Boni
 zusammen. Es können mehrere Boni zur Anwendung kommen.
 abis. Der Vergütungssatz wird pro Kalenderjahr aufgrund der äquivalenten
-Leistung festgelegt. Diese entspricht dem Quotienten aus der Nettoproduktion im entsprechenden Kalenderjahr in kWh und der Stundensumme des jeweiligen Kalenderjahres, abzüglich der vollen Stunden
+Leistung festgelegt. Diese entspricht dem Quotienten aus der Nettopro-
+
+730.01
+
+Energieverordnung
+
+b.
+c.
+
+d.
+
+e.
+
+f.
+
+g.
+
+duktion im entsprechenden Kalenderjahr in kWh und der Stundensumme des jeweiligen Kalenderjahres, abzüglich der vollen Stunden
 vor Inbetriebnahme oder nach Stilllegung der Anlage.
-b. Die Nettoproduktion ist massgebend für die Berechnung der äquivalenten Leistung; diese wiederum dient der Berechnung der Grundvergütung.
-c. Die Höhe der Grundvergütung wird nach der äquivalenten Leistung der
+Die Nettoproduktion ist massgebend für die Berechnung der äquivalenten Leistung; diese wiederum dient der Berechnung der Grundvergütung.
+Die Höhe der Grundvergütung wird nach der äquivalenten Leistung der
 Anlage anteilmässig nach folgenden Leistungsklassen berechnet:
 Leistungsklasse
 
@@ -5305,21 +5576,6 @@ Grundvergütung (Rp./kWh)
 22
 18.5
 17.5
-
-75
-
-730.01
-
-Energie im Allgemeinen
-
-d.
-
-e.
-
-f.
-
-g.
-h.
 
 Die Höhe des Bonus für Holzwärmekraftwerke wird nach der äquivalenten Leistung der Anlage anteilsmässig nach folgenden Leistungsklassen berechnet:
 Leistungsklasse
@@ -5363,6 +5619,14 @@ Landwirtschaftsbonus
 0
 
 Die Boni nach den Buchstaben d und e können nicht kumuliert werden.
+79
+
+730.01
+
+Energie im Allgemeinen
+
+h.
+
 Für übrige WKK-Anlagen gemäss Ziffer 6.3 Buchstabe b wird ein Bonus für externe Wärmenutzung (WKK-Bonus) von 2.5 Rp./kWh gewährt, wenn die externe Wärmenutzung die Mindestanforderungen wenigstens um 20 Prozent (bezogen auf die Bruttowärmeproduktion)
 übersteigt.
 
@@ -5381,28 +5645,16 @@ Der Vergütungssatz beträgt maximal 26,5 Rp./kWh.
 
 Mindestanforderungen
 Die folgenden Mindestanforderungen sind einzuhalten:
-
-76
-
-Energieverordnung
-
-a.
-
-b.
-
-c.
-6.6.3
-
-730.01
-
-Anforderung an den elektrischen Wirkungsgrad:
+a. Anforderung an den elektrischen Wirkungsgrad:
 Für den elektrischen Wirkungsgrad gelten die Mindestanforderungen
 nach Ziffer 5.2.
-Anforderung an die Wärmenutzung:
+b. Anforderung an die Wärmenutzung:
 Der Anteil der extern genutzten Wärme muss mindestens 60 Prozent
 der Brutto-Wärmeproduktion betragen
-Ökologische Mindestanforderungen:
+c. Ökologische Mindestanforderungen:
 Für die ökologischen Mindestanforderungen gilt Ziffer 6.4.
+
+6.6.3
 
 Weitere Anforderungen
 Es muss sichergestellt sein, dass eine private Organisation über die Herkunft
@@ -5433,25 +5685,32 @@ Die Anmeldung hat mindestens folgende Angaben zu enthalten:
 a. Projekt, welches aufzeigt, ob die Bedingungen nach Artikel 3a und den
 Ziffern 6.2–6.4 erfüllt werden;
 b. Nennleistung elektrisch und thermisch;
-c. erwartete Brutto-Strom- und Wärmeproduktion (kWh), erwartete NettoStromproduktion sowie erwartete extern genutzte Wärme (kWh) pro
-Kalenderjahr;
-d. Art und Menge der energetisch eingesetzten Biomassen;
-e. Art, Menge und durchschnittlicher unterer Heizwert des Zwischenproduktes;
-f. geplantes Inbetriebnahmedatum;
-g. Standort der Anlage;
-h. Zustimmung der Grundeigentümerinnen und Grundeigentümer;
-i. Produzentenkategorie.
 
+80
+
+Energieverordnung
+
+c.
+d.
+e.
+f.
+g.
+h.
+i.
 6.9.2
-
-Projektfortschrittsmeldung
-
-77
 
 730.01
 
-Energie im Allgemeinen
+erwartete Brutto-Strom- und Wärmeproduktion (kWh), erwartete NettoStromproduktion sowie erwartete extern genutzte Wärme (kWh) pro
+Kalenderjahr;
+Art und Menge der energetisch eingesetzten Biomassen;
+Art, Menge und durchschnittlicher unterer Heizwert des Zwischenproduktes;
+geplantes Inbetriebnahmedatum;
+Standort der Anlage;
+Zustimmung der Grundeigentümerinnen und Grundeigentümer;
+Produzentenkategorie.
 
+Projektfortschrittsmeldung
 Die Projektfortschrittsmeldung ist spätestens drei Jahre nach der Mitteilung
 des positiven Bescheids einzureichen und hat mindestens folgende Angaben
 zu enthalten:
@@ -5459,15 +5718,18 @@ a. Baubewilligung;
 b. Stellungnahme des Netzbetreibers zur Meldung nach Artikel 3i;
 c. allfällige Änderungen gegenüber Ziffer 6.9.1;
 d. geplantes Inbetriebnahmedatum.
+
 6.9.3
 
 Inbetriebnahmemeldung
-Die Inbetriebnahmemeldung ist spätestens sechs Jahre nach der Mitteilung
-des positiven Bescheids einzureichen und hat mindestens folgende Angaben
-zu enthalten:
+
+6.9.3.1 Für alle Anlagen ausser für diejenigen nach Ziffer 6.9.3.2 ist die Inbetriebnahmemeldung spätestens sechs Jahre nach der Mitteilung des positiven Bescheids einzureichen.
+6.9.3.2 Für Anlagen, die nach Artikel 3gbis Absatz 4 Buchstabe b Ziffer 1 aufgrund
+der vollständigen Projektfortschrittsmeldung auf der Warteliste vorgerückt
+sind, ist die Inbetriebnahmemeldung spätestens drei Jahre nach der Mitteilung des positiven Bescheids einzureichen.
+6.9.3.3 Die Inbetriebnahmemeldung hat mindestens folgende Angaben zu enthalten:
 a. allfällige Änderungen gegenüber Ziffer 6.9.1;
 b. Inbetriebnahmedatum.
-
 6.10
 
 Betriebsdaten
@@ -5484,15 +5746,34 @@ Vergütung die Vorgaben, die vor dieser Änderung massgeblich waren.
 7.2
 
 Für Anlagen der Kategorie nach Ziffer 6.3 Buchstabe b, die bis zum
-31. Dezember 2013 in Betrieb genommen worden sind, gelten die energetischen Mindestanforderungen nach bisherigem Recht, wenn die Einhaltung
+31. Dezember 2013 in Betrieb genommen worden sind, gelten die energeti81
+
+730.01
+
+Energie im Allgemeinen
+
+schen Mindestanforderungen nach bisherigem Recht, wenn die Einhaltung
 der neuen energetischen Mindestanforderungen aus Standortgründen wirtschaftlich nicht zumutbar ist.
 
-78
+8 Übergangsbestimmung zur Änderung vom 2. Dezember 2016
+
+82
+
+a.
+
+spätestens sechs Jahre nach der Mitteilung des positiven Bescheids, sofern
+der Betreiber diesen bis zum 31. Dezember 2015 erhalten hat;
+
+b.
+
+spätestens bis zum 31. Dezember 2019 sofern der Betreiber zwischen dem
+1. Januar 2016 und dem 1. Januar 2017 einen positiven Bescheid erhalten
+hat.
 
 Energieverordnung
 
 730.01
-Anhang 1.6211
+Anhang 1.6220
 (Art. 17a und 17b)
 
 Risikoabsicherung für Geothermieanlagen
@@ -5549,14 +5830,14 @@ a. den Anlagenstandort und die lokalen geologischen und hydrogeologischen Verhä
 b. die prognostizierten Aquifer- oder Reservoireigenschaften und die zu
 Grunde liegenden Untersuchungen;
 
-211
+220
 
 Eingefügt durch Anhang Ziff. 2 der Stromversorgungsverordnung vom 14. März 2008
 (AS 2008 1223). Bereinigt gemäss Ziff. II der V vom 17. Aug. 2011 (AS 2011 4067),
 Ziff. II Abs. 1 der V vom 23. Okt. 2013 (AS 2013 3631) und vom 13. Mai 2015, in Kraft
 seit 1. Juni 2015 (AS 2015 1415).
 
-79
+83
 
 730.01
 
@@ -5573,7 +5854,7 @@ j.
 k.
 3.2
 
-80
+84
 
 die prognostizierte Förderrate, Fluidtemperatur und –mineralisation und
 die zu Grunde liegenden Untersuchungen;
@@ -5618,7 +5899,7 @@ Projektdurchführung und Bürgschaftsentscheid
 a. Das BFE bestimmt eine unabhängige Fachperson als Projektbegleiter
 für das Projekt.
 abis. Der Projektant stellt Swisstopo sämtliche Geodaten zur Bearbeitung
-gemäss dem Geoinformationsgesetz vom 5. Oktober 2007212 zur Verfügung.
+gemäss dem Geoinformationsgesetz vom 5. Oktober 2007221 zur Verfügung.
 b. Der Projektant führt die geplanten Bohr- und Testarbeiten durch. Der
 Projektbegleiter begleitet das Projekt in der Bohr- und Testphase. Er
 überwacht die Bohr-, Stimulations- und Testarbeiten, evaluiert die
@@ -5654,21 +5935,21 @@ c. ob und in welchem Umfang Gewinne erzielt werden.
 
 Rückforderungen des gestützt auf die Bürgschaft ausbezahlten Betrags
 richten sich nach Artikel 29 des Subventionsgesetzes vom 5. Oktober
-1990213.
+1990222.
 
-212
-213
+221
+222
 
 SR 510.62
 SR 616.1
 
-81
+85
 
 730.01
 
 Energie im Allgemeinen
 
-Anhang 1.7214
+Anhang 1.7223
 (Art. 17d, 17dbis, 17dter und 17dquinquies)
 
 Entschädigung des Inhabers eines Wasserkraftwerks
@@ -5708,22 +5989,22 @@ Kriterien zur Beurteilung des Gesuchs
 
 Die zuständige kantonale Behörde und das BAFU beurteilen das Gesuch hinsichtlich:
 
-214
+223
 
 a.
 
-der Erfüllung der Anforderungen nach den Artikeln 39a und 43a GSchG215
-sowie nach Artikel 10 BGF216;
+der Erfüllung der Anforderungen nach den Artikeln 39a und 43a GSchG224
+sowie nach Artikel 10 BGF225;
 
 b.
 
 der Wirtschaftlichkeit der Massnahmen.
 
 Eingefügt durch Anhang Ziff. 2 der V vom 4. Mai 2011 (AS 2011 1955). Bereinigt gemäss Ziff. II Abs. 1 der V vom 22. Juni 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2479).
-215 SR 814.20
-216 SR 923.0
+224 SR 814.20
+225 SR 923.0
 
-82
+86
 
 Energieverordnung
 
@@ -5760,13 +6041,13 @@ d. wiederkehrende Kosten, soweit diese später als 40 Jahre nach der Umsetzung d
 Das UVEK regelt die Einzelheiten für die Berechnung der anrechenbaren
 Kosten von betrieblichen Massnahmen.
 
-83
+87
 
 730.01
 
 Energie im Allgemeinen
 
-Anhang 1.8217
+Anhang 1.8226
 (Art. 6b–6d)
 
 Einmalvergütung für kleine Photovoltaikanlagen
@@ -5816,42 +6097,29 @@ ein Leistungsbeitrag entrichtet.
 Es gelten die folgenden Ansätze:
 Kategorie
 
-Angebaut/
-Freistehend
-
-Integriert
-
-217
-
-84
-
 Inbetriebnahme
+1.1.2013– 1.1.2014– 1.4.2015– 1.10.2015 1.4.2017 ab
+31.12.2013 31.3.2015 30.9.2015 31.3.2017 31.3.2018 1.4.2018
 
-Grundbeitrag [CHF]
-Leistungsbeitrag
-[CHF/KilowattSpitzenleistung (kW)]
-Grundbeitrag [CHF]
-Leistungsbeitrag
+226
+
+88
+
+Angebaut/ Grundbeitrag [CHF] 1500
+Freiste- Leistungsbeitrag
+hend
 [CHF/kW]
-
-1.1.2013– 1.1.2014–
-31.12.2013 31.3.2015
-
-1.4.2015–
-30.9.2015
-
-ab
-1.10.2015
-
-1500
-
-1400
-
-1400
-
-1400
-
 1000
+
+1400
+
+1400
+
+1400
+
+1400
+
+1400
 
 850
 
@@ -5859,15 +6127,24 @@ ab
 
 500
 
-2000
+450
 
-1800
+400
 
-1800
-
-1800
-
+Grundbeitrag [CHF] 2000
+Integriert Leistungsbeitrag
+[CHF/kW]
 1200
+
+1800
+
+1800
+
+1800
+
+1600
+
+1600
 
 1050
 
@@ -5875,8 +6152,13 @@ ab
 
 610
 
+520
+
+460
+
 Eingefügt durch Ziff. II Abs. 2 der V vom 7. März 2014 (AS 2014 611). Bereinigt gemäss
-Ziff. II der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3683).
+Ziff. II der V vom 5. Nov. 2014 (AS 2014 3683) und vom 2. Dez. 2016, in Kraft seit
+1. Jan. 2017 (AS 2016 4617).
 
 730.01
 
@@ -5982,7 +6264,7 @@ Betriebs
 6.1
 
 Betriebstüchtigkeit
-85
+89
 
 730.01
 
@@ -6022,13 +6304,13 @@ ihnen ein solches zusteht.
 Bei Betreibern, die innert 60 Tagen keine Rückmeldung machen, wird
 vermutet, dass sie sich für die Einspeisevergütung und gegen die Einmalvergütung entschieden haben.
 
-86
+90
 
 Energieverordnung
 
 730.01
 
-Anhang 2.1218
+Anhang 2.1227
 (Art. 7 Abs. 1, 10 Abs. 1–4, 11 Abs. 1 und 3 sowie 21a Abs. 1 Bst. c)
 
 Anforderungen an die Energieeffizienz und an das
@@ -6046,7 +6328,7 @@ von ≤ 400 kW und für Warmwasser- und Wärmespeicher mit einem Speichervolumen
 1.2
 
 Ausgenommen sind Geräte gemäss Artikel 1 Absatz 2 der Verordnung (EU)
-Nr. 814/2013219.
+Nr. 814/2013228.
 
 2
 
@@ -6056,21 +6338,21 @@ Anforderungen an das Inverkehrbringen
 
 Warmwasserbereiter gemäss Ziffer 1.1 dürfen in Verkehr gebracht werden,
 wenn sie die Anforderungen gemäss Anhang II Ziffern 1.1 Buchstabe a und
-1.2–1.4 der Verordnung (EU) Nr. 814/2013220 erfüllen.
+1.2–1.4 der Verordnung (EU) Nr. 814/2013229 erfüllen.
 
 2.2
 
 Ab dem 26. September 2017 dürfen Warmwasserbereiter gemäss Ziffer 1.1
 nur noch in Verkehr gebracht werden, wenn sie die Anforderungen gemäss
 Anhang II Ziffern 1.1 Buchstabe b und 1.2–1.4 der Verordnung (EU)
-Nr. 814/2013221 erfüllen.
+Nr. 814/2013230 erfüllen.
 
 2.3
 
 Ab dem 26. September 2018 dürfen Warmwasserbereiter gemäss Ziffer 1.1
 nur noch in Verkehr gebracht werden, wenn sie die Anforderungen gemäss
 Anhang II Ziffern 1.1 Buchstabe c, 1.2–1.4 und 1.5 der Verordnung (EU)
-Nr. 814/2013222 erfüllen
+Nr. 814/2013231 erfüllen
 
 2.4
 
@@ -6083,12 +6365,12 @@ Ab dem 26. September 2017 dürfen Warmwasser- und Wärmespeicher
 gemäss Ziffer 1.1 mit einem Speichervolumen von ≤ 500 Litern nur noch in
 Verkehr gebracht werden, wenn sie die Anforderungen an den maximalen
 
-218
-219
+227
+228
 
-220
-221
-222
+229
+230
+231
 
 Ursprünglich Anhang 1.1. Fassung gemäss Ziff. II Abs. 1 der V vom 22. Juni 2016, in
 Kraft seit 1. Aug. 2016 (AS 2016 2479).
@@ -6099,25 +6381,25 @@ Siehe Fussnote zu Ziff. 1.2.
 Siehe Fussnote zu Ziff. 1.2.
 Siehe Fussnote zu Ziff. 1.2.
 
-87
+91
 
 730.01
 
 Energie im Allgemeinen
 
 Warmhalteverlusten der Klasse B gemäss Anhang II Ziffer 2 der Delegierten
-Verordnung (EU) Nr. 812/2013223 erfüllen.
+Verordnung (EU) Nr. 812/2013232 erfüllen.
 2.6
 
 Ab dem 26. September 2017 dürfen Warmwasser- und Wärmespeicher gemäss Ziffer 1.1 mit einem Speichervolumen > 500 bis ≤ 2 000 Litern nur
-noch in Verkehr gebracht werden, wenn sie die Anforderungen an den maximalen Warmhalteverlust der Klasse C gemäss Anhang II Ziffern 2 der Delegierten Verordnung (EU) Nr. 812/2013224 erfüllen.
+noch in Verkehr gebracht werden, wenn sie die Anforderungen an den maximalen Warmhalteverlust der Klasse C gemäss Anhang II Ziffern 2 der Delegierten Verordnung (EU) Nr. 812/2013233 erfüllen.
 
 3
 
 Energietechnisches Prüfverfahren
 
 Der Energieverbrauch und weitere Eigenschaften der Geräte nach Ziffer 1.1 werden
-nach den Anhängen III und IV der Verordnung (EU) Nr. 814/2013225 gemessen.
+nach den Anhängen III und IV der Verordnung (EU) Nr. 814/2013234 gemessen.
 
 4
 
@@ -6125,7 +6407,7 @@ Konformitätserklärung
 
 4.1
 
-Zur Konformitätsbewertung wird das Verfahren nach Artikel 8 der Richtlinie 2009/125/EG226 angewendet. Das in deren Anhang IV beschriebene
+Zur Konformitätsbewertung wird das Verfahren nach Artikel 8 der Richtlinie 2009/125/EG235 angewendet. Das in deren Anhang IV beschriebene
 System der internen Entwurfskontrolle oder das in deren Anhang V beschriebene Managementsystem steht zur Auswahl.
 
 4.2
@@ -6145,7 +6427,7 @@ Technische Unterlagen
 Die technischen Unterlagen müssen folgende Angaben enthalten:
 a.
 
-223
+232
 
 alle Angaben, die für die eindeutige Identifizierung des Geräts erforderlich
 sind;
@@ -6155,15 +6437,15 @@ Ergänzung der Richtlinie 2010/30/EU des Europäischen Parlaments und des Rates 
 Hinblick auf die Energieeffizienzkennzeichnung von Warmwasserbereitern, Warmwasserspeichern und Verbundanlagen aus Warmwasserbereitern und Solareinrichtungen,
 ABl. L 239 vom 6.9.2013, S. 83; zuletzt geändert durch die Delegierte Verordnung (EU)
 Nr. 518/2014, ABl. L 147 vom 17.5.2014, S. 1.
-224 Siehe Fussnote zu Ziff. 2.5.
-225 Siehe Fussnote zu Ziff. 1.2.
-226 Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates vom
+233 Siehe Fussnote zu Ziff. 2.5.
+234 Siehe Fussnote zu Ziff. 1.2.
+235 Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates vom
 21. Oktober 2009 zur Schaffung eines Rahmens für die Festlegung von Anforderungen an
 die umweltgerechte Gestaltung energieverbrauchsrelevanter Produkte, ABl. L 285 vom
 31.10.2009, S. 10; zuletzt geändert durch Richtlinie 2012/27/EU, ABl. L 315 vom
 14.11.2012, S. 1.
 
-88
+92
 
 Energieverordnung
 
@@ -6173,9 +6455,8 @@ b.
 
 Angaben und gegebenenfalls Zeichnungen über die wichtigsten Merkmale
 des Modells, insbesondere über Aspekte, die für den Energieverbrauch des
-Modells von besonderer Bedeutung sind wie Abmessungen, Inhalte und
-Besonderheiten sowie Informationen gemäss Anhang II Ziffern 1.6 und 2.2
-der Verordnung (EU) Nr. 814/2013227;
+Modells von besonderer Bedeutung sind wie Abmessungen, Inhalte und Besonderheiten sowie Informationen gemäss Anhang II Ziffern 1.6 und 2.2 der
+Verordnung (EU) Nr. 814/2013236;
 
 c.
 
@@ -6194,7 +6475,7 @@ die Prüfberichte der Hersteller oder die durch Dritte erstellten Prüfberichte.
 
 Angabe des Energieverbrauchs und Kennzeichnung
 
-Bei Geräten gemäss Artikel 1 der Delegierten Verordnung (EU) Nr. 812/2013228
+Bei Geräten gemäss Artikel 1 der Delegierten Verordnung (EU) Nr. 812/2013237
 gilt:
 a.
 
@@ -6230,13 +6511,13 @@ Verkehr gebracht werden. Sie dürfen längstens bis zum 31. März 2018 abgegeben
 Geräte, die die ab dem 26. September 2018 neu geltenden Anforderungen an
 das Inverkehrbringen nicht erfüllen, dürfen ab diesem Datum nicht mehr in
 
-227
-228
+236
+237
 
 Siehe Fussnote zu Ziff. 1.2.
 Siehe Fussnote zu Ziff. 2.4.
 
-89
+93
 
 730.01
 
@@ -6244,13 +6525,13 @@ Energie im Allgemeinen
 
 Verkehr gebracht werden. Sie dürfen längstens bis zum 31. März 2019 abgegeben werden.
 
-90
+94
 
 Energieverordnung
 
 730.01
 
-Anhang 2.2229
+Anhang 2.2238
 (Art. 7 Abs. 1 und 2, 10 Abs. 1–4, 11 Abs. 1 sowie 21a Abs. 1 Bst. c)
 
 Anforderungen an die Energieeffizienz und
@@ -6284,7 +6565,7 @@ Anforderungen an das Inverkehrbringen
 
 2.1
 
-Geräte nach Ziffer 1.1 dürfen in Verkehr gebracht werden, wenn ihr Energieeffizienzindex (EEI) gemäss den Anhängen I, VI, VIII und IX der Delegierten Verordnung (EU) Nr. 1060/2010230 unter 42 und ab dem 1. Januar
+Geräte nach Ziffer 1.1 dürfen in Verkehr gebracht werden, wenn ihr Energieeffizienzindex (EEI) gemäss den Anhängen I, VI, VIII und IX der Delegierten Verordnung (EU) Nr. 1060/2010239 unter 42 und ab dem 1. Januar
 2013 unter 33 liegt.
 
 2.2
@@ -6295,17 +6576,17 @@ ist und wenn ihr Energieeffizienzindex EEI gemäss den Anhängen I, VI,
 VIII und IX der delegierten Verordnung (EU) Nr. 1060/2010 unter 125 und
 ab dem 1. Juli 2015 unter 110 liegt.
 
-229
+238
 
 Ursprünglich Anhang 1.2. Eingefügt durch Ziff. I der V vom 7. Dez. 2001 (AS 2002 181).
 Fassung gemäss Ziff. II der V vom 19. Okt. 2011 (AS 2011 4799). Bereinigt gemäss
 Ziff. II Abs. 1 der V vom 22. Juni 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2479).
-230 Delegierte Verordnung (EU) Nr. 1060/2010 der Kommission vom 28. September 2010
+239 Delegierte Verordnung (EU) Nr. 1060/2010 der Kommission vom 28. September 2010
 zur Ergänzung der Richtlinie 2010/30/EU des Europäischen Parlaments und des Rates im
 Hinblick auf die Kennzeichnung von Haushaltskühlgeräten in Bezug auf den Energieverbrauch, ABl. L 314 vom 30.11.2010, S. 17; zuletzt geändert durch Verordnung (EU)
 Nr. 518/2014, ABl. L 147 vom 17.5.2014, S. 1.
 
-91
+95
 
 730.01
 
@@ -6313,7 +6594,7 @@ Energie im Allgemeinen
 
 2.3
 
-Weinlagerschränke, die gemäss der Verordnung (EG) Nr. 643/2009231 als
+Weinlagerschränke, die gemäss der Verordnung (EG) Nr. 643/2009240 als
 solche gelten, dürfen zudem in Verkehr gebracht werden, wenn ihr Energieeffizienzindex EEI gemäss den Anhängen I, VI, VIII und IX der delegierten
 Verordnung (EU) Nr. 1060/2010 ab dem 1. Januar 2013 unter 55 liegt.
 
@@ -6322,7 +6603,7 @@ Verordnung (EU) Nr. 1060/2010 ab dem 1. Januar 2013 unter 55 liegt.
 Energietechnisches Prüfverfahren
 
 Der Energieverbrauch und weitere Eigenschaften der in Ziffer 1 genannten Geräte
-werden nach der europäischen Norm EN 153232 gemessen.
+werden nach der europäischen Norm EN 153241 gemessen.
 
 4
 
@@ -6353,7 +6634,7 @@ Technische Unterlagen
 
 Die technischen Unterlagen müssen folgende Angaben enthalten:
 
-231
+240
 
 a.
 
@@ -6373,19 +6654,19 @@ die Gebrauchsanleitung;
 d.
 
 die Ergebnisse der Energieverbrauchsmessungen gemäss der europäischen
-Norm EN 153233 und deren Klassierung aufgrund der Anhänge I, II, III, IV,
-VI, VIII und IX der delegierten Verordnung (EU) Nr. 1060/2010234;
+Norm EN 153242 und deren Klassierung aufgrund der Anhänge I, II, III, IV,
+VI, VIII und IX der delegierten Verordnung (EU) Nr. 1060/2010243;
 
 Verordnung (EG) Nr. 643/2009 der Kommission vom 22. Juli 2009 zur Durchführung der
 Richtlinie 2005/32/EG des Europäischen Parlaments und des Rates im Hinblick auf die
 Festlegung von Anforderungen an die umweltgerechte Gestaltung von Haushaltskühlgeräten, ABl. L 191 vom 23.7.2009, S. 53.
-232 Der Text der EN-Norm kann bezogen werden beim Verband für Elektro-, Energie- und
+241 Der Text der EN-Norm kann bezogen werden beim Verband für Elektro-, Energie- und
 Informationstechnik (Electrosuisse), Luppmenstr. 1, 8320 Fehraltorf;
 www.electrosuisse.ch
-233 Siehe Fussnote zu Ziffer 3.
-234 Siehe Fussnote zu Ziffer 2.1.
+242 Siehe Fussnote zu Ziffer 3.
+243 Siehe Fussnote zu Ziffer 2.1.
 
-92
+96
 
 Energieverordnung
 
@@ -6428,7 +6709,7 @@ Angabe des Energieverbrauchs und Kennzeichnung
 7.1
 
 Die Angabe des Energieverbrauchs und die Kennzeichnung sind mit Ausnahme der EU-Hoheitszeichen gemäss den Anhängen I, II, III, IV, VI, VIII
-und IX der delegierten Verordnung (EU) Nr. 1060/2010235 vorzunehmen.
+und IX der delegierten Verordnung (EU) Nr. 1060/2010244 vorzunehmen.
 Soweit EU-Hoheitszeichen in Übereinstimmung mit den Vorschriften der
 EU bereits angebracht sind, können sie belassen werden.
 
@@ -6439,7 +6720,7 @@ sorgen, dass die Energieetikette an den Ausstellungsexemplaren und in den
 Unterlagen, die mit dem Produkt mitgeliefert werden, erscheint. In den Verkaufsunterlagen (Prospekt, Werbematerial, usw.) und in der Werbung muss
 die Energieeffizienzklasse in weisser Schrift auf einem Pfeil dargestellt werden, der die gleiche Form und Farbe hat wie die entsprechende Energieeffizienzklasse auf der Etikette; es ist die gleiche Zeichengrösse wie für die
 Preisangabe zu verwenden. Die Angaben für den Internetverkauf richten
-sich nach Anhang X der Delegierten Verordnung (EU) Nr. 1060/2010236.
+sich nach Anhang X der Delegierten Verordnung (EU) Nr. 1060/2010245.
 
 8
 
@@ -6448,7 +6729,7 @@ sich nach Anhang X der Delegierten Verordnung (EU) Nr. 1060/2010236.
 8.1
 
 Geräte, die die am 31. Dezember 2011 geltenden Anforderungen dieses
-Anhangs237 nicht erfüllen, dürfen nicht mehr in Verkehr gebracht oder abgegeben werden.
+Anhangs246 nicht erfüllen, dürfen nicht mehr in Verkehr gebracht oder abgegeben werden.
 
 8.2
 
@@ -6456,15 +6737,15 @@ Geräte, die die ab dem 1. Januar 2012 neu geltenden Anforderungen dieses
 Anhangs nicht erfüllen, dürfen längstens bis zum 30. Juni 2012 nach den bis
 zum 31. Dezember 2011 geltenden Anforderungen dieses Anhangs in Verkehr gebracht und längstens bis zum 31. Dezember 2013 abgegeben werden.
 
-235
-236
-237
+244
+245
+246
 
 Siehe Fussnote zu Ziffer 2.1.
 Siehe Fussnote zu Ziff. 2.1.
 AS 2002 181, 2009 3473 6837, 2010 6125.
 
-93
+97
 
 730.01
 
@@ -6481,13 +6762,13 @@ Geräte, die die ab dem 1. Juli 2015 neu geltenden Anforderungen dieses
 Anhangs nicht erfüllen, dürfen längstens bis zum 30. Juni 2017 abgegeben
 werden.
 
-94
+98
 
 Energieverordnung
 
 730.01
 
-Anhang 2.3238
+Anhang 2.3247
 (Art. 7 Abs. 1 und 2, 10 Abs. 1–4, 11 Abs. 1 sowie 21a Abs. 1 Bst. c)
 
 Anforderungen an die Energieeffizienz und
@@ -6511,20 +6792,20 @@ Haushalt bestimmt sind.
 1.3
 
 Er gilt nicht für Lampen gemäss Artikel 1 Buchstaben a–g der Verordnung
-(EG) Nr. 244/2009239.
+(EG) Nr. 244/2009248.
 
 2
 
 Anforderungen an das Inverkehrbringen
 
 Lampen nach Ziffer 1.1 dürfen in Verkehr gebracht werden, wenn sie die Anforderungen gemäss Artikel 3 und Anhänge I und II der Verordnung (EG) Nr.
-244/2009240 erfüllen.
+244/2009249 erfüllen.
 
 3
 
 Energietechnisches Prüfverfahren
 
-Der Energieverbrauch und weitere Eigenschaften der in Ziffer 1.1 genannten Lampen werden entsprechend den einschlägigen EN-Normen241 gemessen.
+Der Energieverbrauch und weitere Eigenschaften der in Ziffer 1.1 genannten Lampen werden entsprechend den einschlägigen EN-Normen250 gemessen.
 
 4
 
@@ -6539,20 +6820,20 @@ b.
 
 eine Beschreibung der Lampe;
 
-238
+247
 
 Fassung gemäss Ziff. II der V vom 19. Okt. 2011 (AS 2011 4799). Bereinigt gemäss
 Ziff. II Abs. 1 der V vom 23. Okt. 2013 (AS 2013 3631) und Ziff. II Abs. 1 der V vom
 22. Juni 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2479).
-239 Verordnung (EG) Nr. 244/2009 der Kommission vom 18. März 2009 zur Durchführung
+248 Verordnung (EG) Nr. 244/2009 der Kommission vom 18. März 2009 zur Durchführung
 der Richtlinie 2005/32/EG des Europäischen Parlaments und des Rates im Hinblick auf
 die Festlegung von Anforderungen an die umweltgerechte Gestaltung von Haushaltslampen mit ungebündeltem Licht, ABl. L 76 vom 24.3.2009, S. 3; zuletzt geändert durch
 Verordnung (EU) Nr. 2015/1428, ABl. L 224 vom 27.8.2015, S. 1.
-240 Siehe Fussnote zu Ziffer 1.3.
-241 Der Text der EN-Norm kann bezogen werden beim Verband für Elektro-, Energie- und
+249 Siehe Fussnote zu Ziffer 1.3.
+250 Der Text der EN-Norm kann bezogen werden beim Verband für Elektro-, Energie- und
 Informationstechnik, Luppmenstr. 1, 8320 Fehraltorf; www.electrosuisse.ch
 
-95
+99
 
 730.01
 
@@ -6636,12 +6917,12 @@ Die Angabe des Energieverbrauchs erfolgt gemäss Anhang 3.3bis.
 7.2
 
 Die weitere Kennzeichnung erfolgt mit Ausnahme der EU-Hoheitszeichen
-gemäss Anhang II Ziffer 3 der Verordnung (EG) Nr. 244/2009242. Soweit
+gemäss Anhang II Ziffer 3 der Verordnung (EG) Nr. 244/2009251. Soweit
 EU-Hoheitszeichen in Übereinstimmung mit den Vorschriften der EU bereits angebracht sind, können sie belassen werden.
 
-242
+251
 
-96
+100
 
 Siehe Fussnote zu Ziffer 1.3.
 
@@ -6662,7 +6943,7 @@ sind auch die Informationen gemäss Ziffer 7.2 anzugeben.
 8.1
 
 Lampen, die die am 31. Dezember 2011 geltenden Anforderungen dieses
-Anhangs243 nicht erfüllen, dürfen nicht mehr in Verkehr gebracht oder abgegeben werden.
+Anhangs252 nicht erfüllen, dürfen nicht mehr in Verkehr gebracht oder abgegeben werden.
 
 8.2
 
@@ -6682,17 +6963,17 @@ Lampen, die die ab dem 1. September 2018 neu geltenden Anforderungen
 dieses Anhangs nicht erfüllen, dürfen längstens bis zum 31. August 2019
 abgegeben werden.
 
-243
+252
 
 AS 2009 3473 6837, 2010 6125.
 
-97
+101
 
 730.01
 
 Energie im Allgemeinen
 
-Anhang 2.4244
+Anhang 2.4253
 (Art. 7 Abs. 1 und 2, 10 Abs. 1–4, 11 Abs. 1 sowie 21a Abs. 1 Bst. c)
 
 Anforderungen an die Energieeffizienz und
@@ -6715,7 +6996,7 @@ werden können.
 
 Anforderungen an das Inverkehrbringen
 
-Geräte nach Ziffer 1.1 dürfen in Verkehr gebracht werden, wenn sie die Anforderungen gemäss Anhang I der Verordnung (EU) Nr. 1015/2010245 erfüllen.
+Geräte nach Ziffer 1.1 dürfen in Verkehr gebracht werden, wenn sie die Anforderungen gemäss Anhang I der Verordnung (EU) Nr. 1015/2010254 erfüllen.
 
 3
 
@@ -6723,16 +7004,13 @@ Energietechnisches Prüfverfahren
 
 Der Energieverbrauch und weitere Eigenschaften der in Ziffer 1 genannten Geräte
 werden nach Artikel 2 und den Anhängen II und III der Verordnung (EU)
-Nr. 1015/2010246 und der europäischen Norm EN 60456247 gemessen.
+Nr. 1015/2010255 und der europäischen Norm EN 60456256 gemessen.
 
 4
 
 Konformitätserklärung
 
 Die Konformitätserklärung muss folgende Angaben enthalten:
-
-244
-
 a.
 
 Namen und Adresse des Herstellers oder seines in der Schweiz niedergelassenen Vertreters;
@@ -6751,16 +7029,18 @@ d.
 Namen und Adresse der Person, welche die Konformitätserklärung für den
 Hersteller oder seinen in der Schweiz niedergelassenen Vertreter unterzeichnet.
 
+253
+
 Ursprünglich: Anhang 3.1. Eingefügt durch Ziff. I der V vom 7. Dez. 2001 (AS 2002
 181). Fassung gemäss Ziff. II der V vom 19. Okt. 2011 (AS 2011 4799). Bereinigt gemäss Ziff. II Abs. 1 der V vom 22. Juni 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2479).
-245 Verordnung (EU) Nr. 1015/2010 der Kommission vom 10. Nov. 2010 zur Durchführung
+254 Verordnung (EU) Nr. 1015/2010 der Kommission vom 10. Nov. 2010 zur Durchführung
 der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates im Hinblick auf
 die Festlegung von Anforderungen an die umweltgerechte Gestaltung von Haushaltswaschmaschinen, ABl. L 293 vom 11.11.2010, S. 21.
-246 Siehe Fussnote zu Ziffer 2.
-247 Der Text der EN-Norm kann bezogen werden beim Verband für Elektro-, Energie- und
+255 Siehe Fussnote zu Ziffer 2.
+256 Der Text der EN-Norm kann bezogen werden beim Verband für Elektro-, Energie- und
 Informationstechnik, Luppmenstr. 1, 8320 Fehraltorf; www.electrosuisse.ch
 
-98
+102
 
 Energieverordnung
 
@@ -6790,9 +7070,9 @@ d.
 
 die Ergebnisse der Messungen des Energieverbrauchs und der Messungen
 weiterer Eigenschaften der Geräte gemäss der europäischen Norm EN
-60456248, gemäss Artikel 2 und den Anhängen II und III der Verordnung
-(EU) Nr. 1015/2010249 und Artikel 2 sowie gemäss den Anhängen I–VII der
-Delegierten Verordnung (EU) Nr. 1061/2010250 sowie die Klassierung dieser Geräte aufgrund der letztgenannten Verordnung;
+60456257, gemäss Artikel 2 und den Anhängen II und III der Verordnung
+(EU) Nr. 1015/2010258 und Artikel 2 sowie gemäss den Anhängen I–VII der
+Delegierten Verordnung (EU) Nr. 1061/2010259 sowie die Klassierung dieser Geräte aufgrund der letztgenannten Verordnung;
 
 e.
 
@@ -6832,11 +7112,11 @@ Angaben und Kennzeichnung
 
 Die Angabe der Energieeffizienz und weiterer Geräteeigenschaften sowie
 die Kennzeichnung sind mit Ausnahme der EU-Hoheitszeichen gemäss Artikel 2 und der Anhänge I bis VII der delegierten Verordnung (EU)
-Nr. 1061/2010251 auszuführen. Soweit EU-Hoheitszeichen in Übereinstim-
+Nr. 1061/2010260 auszuführen. Soweit EU-Hoheitszeichen in Übereinstim-
 
-248
-249
-250
+257
+258
+259
 
 Siehe Fussnote zu Ziff. 3.
 Siehe Fussnote zu Ziff. 2.
@@ -6844,9 +7124,9 @@ Delegierte Verordnung (EU) Nr. 1061/2010 der Kommission vom 28. September 2010
 zur Ergänzung der Richtlinie 2010/30/EU des Europäischen Parlaments und des Rates im
 Hinblick auf die Kennzeichnung von Haushaltswaschmaschinen in Bezug auf den Energieverbrauch, ABl. L 314 vom 30.11.2010, S. 47; zuletzt geändert durch Verordnung
 (EU) Nr. 518/2014, ABl. L 147 vom 17.5.2014, S. 1.
-251 Siehe Fussnote zu Ziffer 5 Bst. d.
+260 Siehe Fussnote zu Ziffer 5 Bst. d.
 
-99
+103
 
 730.01
 
@@ -6860,7 +7140,7 @@ sorgen, dass die Energieetikette an den Ausstellungsexemplaren und in den
 Unterlagen, die mit dem Produkt mitgeliefert werden, erscheint. In den Verkaufsunterlagen (Prospekt, Werbematerial, usw.) und in der Werbung muss
 die Energieeffizienzklasse in Weiss auf einem Pfeil dargestellt werden, der
 die gleiche Form und Farbe hat wie die entsprechende Energieeffizienzklasse auf der Etikette; es ist die gleiche Zeichengrösse wie für die Preisangabe zu verwenden. Die Angaben für den Internetverkauf richten sich nach
-Anhang VIII der Delegierten Verordnung (EU) Nr. 1061/2010252.
+Anhang VIII der Delegierten Verordnung (EU) Nr. 1061/2010261.
 
 8
 
@@ -6869,7 +7149,7 @@ Anhang VIII der Delegierten Verordnung (EU) Nr. 1061/2010252.
 8.1
 
 Geräte, die die am 31. Dezember 2011 geltenden Anforderungen dieses
-Anhangs253 nicht erfüllen, dürfen nicht mehr in Verkehr gebracht oder abgegeben werden.
+Anhangs262 nicht erfüllen, dürfen nicht mehr in Verkehr gebracht oder abgegeben werden.
 
 8.2
 
@@ -6883,10 +7163,10 @@ Geräte, die die ab dem 1. Dezember 2013 neu geltenden Anforderungen
 dieses Anhangs nicht erfüllen, dürfen längstens bis zum 30. November 2015
 abgegeben werden.
 
-252
-253
+261
+262
 
-100
+104
 
 Siehe Fussnote zu Ziff. 5 Bst. d.
 AS 2009 3473 6837, 2010 6125
@@ -6895,7 +7175,7 @@ Energieverordnung
 
 730.01
 
-Anhang 2.5254
+Anhang 2.5263
 (Art. 7 Abs. 1 und 2, 10 Abs. 1–4, 11 Abs. 1 sowie 21a Abs. 1 Bst. c)
 
 Anforderungen an die Energieeffizienz und
@@ -6919,15 +7199,15 @@ vom Anwendungsbereich ausgenommen.
 Anforderungen an das Inverkehrbringen
 
 Geräte nach Ziffer 1.1 dürfen in Verkehr gebracht werden, wenn sie für das Trockenprogramm «Baumwolle schranktrocken» nach den Prüfverfahren gemäss der
-europäischen Norm EN 61121255 und dem Anhang VII der Delegierten Verordnung
-(EU) Nr. 392/2012256 einen Energieeffizienzindex von kleiner als 42 aufweisen.
+europäischen Norm EN 61121264 und dem Anhang VII der Delegierten Verordnung
+(EU) Nr. 392/2012265 einen Energieeffizienzindex von kleiner als 42 aufweisen.
 
 3
 
 Energietechnisches Prüfverfahren
 
 Der Energieverbrauch und weitere Eigenschaften der in Ziffer 1 genannten Geräte
-werden nach der europäischen Norm EN 61121257 oder durch ein anderes zuverlässiges, genaues und reproduzierbares Messverfahren gemessen, das dem anerkannten
+werden nach der europäischen Norm EN 61121266 oder durch ein anderes zuverlässiges, genaues und reproduzierbares Messverfahren gemessen, das dem anerkannten
 Stand der Messtechnik Rechnung trägt. Die gemessenen Werte dürfen höchstens
 10 Prozent von den vorgeschriebenen Werten abweichen.
 
@@ -6944,23 +7224,23 @@ b.
 
 eine Beschreibung des Gerätes;
 
-254
+263
 
 Ursprünglich: Anhang 3.2. Eingefügt durch Ziff. II Abs. 1 der V vom 7. Dez. 2001
 (AS 2002 181). Fassung gemäss Ziff. II der V vom 19. Okt. 2011 (AS 2011 4799).
 Bereinigt gemäss Ziff. II Abs. 1 der V vom 23. Okt. 2013 (AS 2013 3631), vom
 25. Juni 2014 (AS 2014 2193) und vom 22. Juni 2016, in Kraft seit 1. Aug. 2016
 (AS 2016 2479).
-255 Der Text der EN-Norm kann bezogen werden beim Verband für Elektro-, Energie und
+264 Der Text der EN-Norm kann bezogen werden beim Verband für Elektro-, Energie und
 Informationstechnik (Electrosuisse), Luppmenstr. 1, 8320 Fehraltorf;
 www.electrosuisse.ch
-256 Delegierte Verordnung (EU) Nr. 392/2012 der Kommission vom 1. März 2012 zur
+265 Delegierte Verordnung (EU) Nr. 392/2012 der Kommission vom 1. März 2012 zur
 Ergänzung der Richtlinie 2010/30/EU des Europäischen Parlaments und des Rates im
 Hinblick auf die Kennzeichnung von Haushaltswäschetrocknern in Bezug auf den Energieverbrauch, ABl. L 123 vom 9.5.2012, S. 1; zuletzt geändert durch Verordnung (EU)
 Nr. 518/2014, ABl. L 147 vom 17.5.2014, S. 1.
-257 Siehe Fussnote zu Ziffer 2.
+266 Siehe Fussnote zu Ziffer 2.
 
-101
+105
 
 730.01
 
@@ -6999,7 +7279,7 @@ die Gebrauchsanleitung;
 d.
 
 die Ergebnisse der Energieverbrauchsmessung gemäss der europäischen
-Norm EN 61121258 und deren Klassierung aufgrund der delegierten Verordnung (EU) Nr. 392/2012259.
+Norm EN 61121267 und deren Klassierung aufgrund der delegierten Verordnung (EU) Nr. 392/2012268.
 
 e.
 
@@ -7039,12 +7319,12 @@ Angabe des Energieverbrauchs und Kennzeichnung
 
 Die Angabe des Energieverbrauchs und die Kennzeichnung erfolgen mit
 Ausnahme der EU-Hoheitszeichen gemäss:
-a. der Richtlinie 2010/30/EU260; und
+a. der Richtlinie 2010/30/EU269; und
 
-258
-259
+267
+268
 
-102
+106
 
 Siehe Fussnote zu Ziffer 3.
 Delegierte Verordnung (EU) Nr. 392/2012 der Kommission vom 1. März 2012 zur
@@ -7057,7 +7337,7 @@ b.
 
 730.01
 
-der delegierten Verordnung (EU) Nr. 392/2012261.
+der delegierten Verordnung (EU) Nr. 392/2012270.
 
 Soweit EU-Hoheitszeichen in Übereinstimmung mit den Vorschriften der
 EU bereits angebracht sind, können sie belassen werden.
@@ -7069,7 +7349,7 @@ und in den Unterlagen, die mit dem Produkt mitgeliefert werden, erscheint.
 In den Verkaufsunterlagen (Prospekt, Werbematerial, usw.) und in der Werbung muss die Energieeffizienzklasse in Weiss auf einem Pfeil dargestellt
 werden, der die gleiche Form und Farbe hat wie die entsprechende Energieeffizienzklasse auf der Etikette; es ist die gleiche Zeichengrösse wie für die
 Preisangabe zu verwenden. Die Angaben für den Internetverkauf richten
-sich nach Anhang VIII der Delegierten Verordnung (EU) Nr. 392/2012262.
+sich nach Anhang VIII der Delegierten Verordnung (EU) Nr. 392/2012271.
 
 8
 
@@ -7087,21 +7367,21 @@ Geräte, die die Anforderungen an das Inverkehrbringen gemäss den bis zum 31. J
 2014 geltenden Vorschriften erfüllen, dürfen längstens bis zum 31. Dezember 2014
 in Verkehr gebracht und längstens bis zum 31. Juli 2016 abgegeben werden.
 
-260
+269
 
 Richtlinie 2010/30/EU des Europäischen Parlaments und des Rates vom 19. Mai 2010
 über die Angabe des Verbrauchs an Energie und anderen Ressourcen durch energieverbrauchsrelevante Produkte mittels einheitlicher Etiketten und Produkteinformationen,
 ABl. L 153 vom 18.6.2010, S. 1.
-261 Siehe Fussnote zu Ziffer 5.
-262 Siehe Fussnote zu Ziff. 2.
+270 Siehe Fussnote zu Ziffer 5.
+271 Siehe Fussnote zu Ziff. 2.
 
-103
+107
 
 730.01
 
 Energie im Allgemeinen
 
-Anhang 2.6263
+Anhang 2.6272
 (Art. 7 Abs. 1 und 2, 10 Abs. 1–4, 11 Abs. 1 und 21a Abs. 1 Bst. c)
 
 Anforderungen an die Energieeffizienz und
@@ -7126,14 +7406,14 @@ Anforderungen an das Inverkehrbringen
 
 Geräte nach Ziffer 1.1 dürfen in Verkehr gebracht werden, wenn sie höchstens
 0.93 kWh elektrische Energie pro kg Wäsche für einen vollständigen Betriebszyklus, Waschen, Schleudern und Trocknen, bei Verwendung des Standardprogramms «Baumwolle 60°C» und des Trockenprogramms «Baumwolle schranktrocken», ermittelt nach den Definitionen und Prüfverfahren der Richtlinie
-96/60/EG264 und der Norm EN 50229265, verbrauchen.
+96/60/EG273 und der Norm EN 50229274, verbrauchen.
 
 3
 
 Energietechnisches Prüfverfahren
 
 Der Energieverbrauch und weitere Eigenschaften der in Ziffer 1 genannten Geräte
-werden nach der europäischen Norm EN 50229266 gemessen.
+werden nach der europäischen Norm EN 50229275 gemessen.
 
 4
 
@@ -7153,18 +7433,18 @@ c.
 eine Erklärung, dass das betreffende Gerät die Anforderungen nach Ziffer 2
 erfüllt;
 
-263
+272
 
 Ursprünglich: Anhang 3.5. Eingefügt durch Ziff. I der V vom 7. Dez. 2001
-(AS 2002 181). Fassung gemäss Ziff. II der V vom 19. Okt. 2011, in Kraft seit 1. Jan.
-2012 (AS 2011 4799).
-264 Richtlinie 96/60/EG der Kommission vom 19. Sept. 1996 zur Durchführung der Richtlinie 92/75/EWG des Rates betreffend die Energieetikettierung für kombinierte Haushalts-Wasch-Trockenautomaten, ABl. L 266 vom 18.10.1996, S. 1; zuletzt geändert durch
+(AS 2002 181). Fassung gemäss Ziff. II der V vom 19. Okt. 2011, in Kraft seit
+1. Jan. 2012 (AS 2011 4799).
+273 Richtlinie 96/60/EG der Kommission vom 19. Sept. 1996 zur Durchführung der Richtlinie 92/75/EWG des Rates betreffend die Energieetikettierung für kombinierte Haushalts-Wasch-Trockenautomaten, ABl. L 266 vom 18.10.1996, S. 1; zuletzt geändert durch
 Richtlinie 2006/80/EG, ABl. L 362 vom 20.12.2006, S. 67.
-265 Der Text der EN-Norm kann bezogen werden beim Verband für Elektro-, Energie- und
+274 Der Text der EN-Norm kann bezogen werden beim Verband für Elektro-, Energie- und
 Informationstechnik, Luppmenstr. 1, 8320 Fehraltorf; www.electrosuisse.ch
-266 Siehe Fussnote zu Ziffer 2.
+275 Siehe Fussnote zu Ziffer 2.
 
-104
+108
 
 Energieverordnung
 
@@ -7198,8 +7478,8 @@ die Gebrauchsanleitung;
 d.
 
 die Ergebnisse der Energieverbrauchsmessungen gemäss der europäischen
-Norm EN 50229267 und deren Klassierung aufgrund der Richtlinie
-96/60/EG268;
+Norm EN 50229276 und deren Klassierung aufgrund der Richtlinie
+96/60/EG277;
 
 e.
 
@@ -7238,19 +7518,19 @@ Angaben und Kennzeichnung
 7.1
 
 Die Angabe des Energieverbrauchs und der Waschwirkung sowie die Kennzeichnung erfolgen mit Ausnahme der EU-Hoheitszeichen gemäss:
-a. der Richtlinie 2010/30/EU269; und
-b. der Richtlinie 96/60/EG270.
+a. der Richtlinie 2010/30/EU278; und
+b. der Richtlinie 96/60/EG279.
 
-267
+276
 
 Der Text der EN-Norm kann bezogen werden beim Verband für Elektro-, Energie- und
 Informationstechnik, Luppmenstr. 1, 8320 Fehraltorf; www.electrosuisse.ch
-268 Siehe Fussnote zu Ziffer 2.
-269 Richtlinie 2010/30/EU des Europäischen Parlaments und des Rates vom 19. Mai 2010
+277 Siehe Fussnote zu Ziffer 2.
+278 Richtlinie 2010/30/EU des Europäischen Parlaments und des Rates vom 19. Mai 2010
 über die Angabe des Verbrauchs an Energie und anderen Ressourcen durch energieverbrauchsrelevante Produkte mittels einheitlicher Etiketten und Produkteinformationen,
 ABl. L 153 vom 18.6.2010, S. 1.
 
-105
+109
 
 730.01
 
@@ -7270,9 +7550,9 @@ Schlussbestimmung
 Geräte, die die Anforderungen gemäss Ziffer 2 dieses Anhangs nicht erfüllen, dürfen
 nicht mehr in Verkehr gebracht oder abgegeben werden.
 
-270
+279
 
-106
+110
 
 Siehe Fussnote zu Ziffer 2.
 
@@ -7280,7 +7560,7 @@ Energieverordnung
 
 730.01
 
-Anhang 2.7271
+Anhang 2.7280
 (Art. 7 Abs. 1 und 2, 10 Abs. 1–4, 11 Abs. 1 sowie 21a Abs. 1 Bst. c)
 
 Anforderungen an die Energieeffizienz und
@@ -7309,14 +7589,14 @@ weniger als 120 mm hoch sind).
 
 Anforderungen an das Inverkehrbringen
 
-Geräte nach Ziffer 1.1 dürfen in Verkehr gebracht werden, sofern ihr Energieeffizienzindex kleiner als 107 ist, gemäss Anhang II Ziffer 1 der Delegierten Verordnung (EU) Nr. 65/2014272.
+Geräte nach Ziffer 1.1 dürfen in Verkehr gebracht werden, sofern ihr Energieeffizienzindex kleiner als 107 ist, gemäss Anhang II Ziffer 1 der Delegierten Verordnung (EU) Nr. 65/2014281.
 
 3
 
 Energietechnisches Prüfverfahren
 
 Der Energieverbrauch und weitere Eigenschaften der in Ziffer 1 genannten Geräte
-werden nach der europäischen Norm EN 60350273 gemessen.
+werden nach der europäischen Norm EN 60350282 gemessen.
 
 4
 
@@ -7327,20 +7607,20 @@ a.
 
 Namen und Adresse des Herstellers oder seines in der Schweiz niedergelassenen Vertreters;
 
-271
+280
 
 Ursprünglich: Anhang 3.7. Eingefügt durch Ziff. I Abs. 2 der V vom 19. Nov. 2003
 (AS 2003 4747). Fassung gemäss Ziff. II der V vom 19. Okt. 2011 (AS 2011 4799). Bereinigt gemäss Ziff. II Abs. 1 der V vom 25. Juni 2014 (AS 2014 2193) und vom
 22. Juni 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2479).
-272 Delegierte Verordnung (EU) Nr. 65/2014 der Kommission vom 1. Oktober 2013 zur
+281 Delegierte Verordnung (EU) Nr. 65/2014 der Kommission vom 1. Oktober 2013 zur
 Ergänzung der Richtlinie 2010/30/EU des Europäischen Parlaments und des Rates im
 Hinblick auf die Energieverbrauchskennzeichnung von Haushaltsbacköfen und –
 dunstabzugshauben, Fassung gemäss ABl. L 29 vom 31.1.2014, S. 1.
-273 Der Text der EN-Norm kann bezogen werden beim Verband für Elektro-, Energie und
+282 Der Text der EN-Norm kann bezogen werden beim Verband für Elektro-, Energie und
 Informationstechnik (Electrosuisse), Luppmenstr. 1, 8320 Fehraltorf;
 www.electrosuisse.ch
 
-107
+111
 
 730.01
 
@@ -7383,8 +7663,8 @@ die Gebrauchsanleitung;
 d.
 
 die Ergebnisse der Energieverbrauchsmessungen Gemäss der europäischen
-Norm EN 50304274 und deren Klassierung aufgrund von Artikel 2 und den
-Anhängen I bis IV der Richtlinie 2002/40/EG275;
+Norm EN 50304283 und deren Klassierung aufgrund von Artikel 2 und den
+Anhängen I bis IV der Richtlinie 2002/40/EG284;
 
 e.
 
@@ -7423,16 +7703,16 @@ Angabe des Energieverbrauchs und Kennzeichnung
 7.1
 
 Die Angabe des Energieverbrauchs und die Kennzeichnung sind mit Ausnahme der EU-Hoheitszeichen gemäss der Delegierten Verordnung (EU)
-Nr. 65/2014276 auszuführen.
+Nr. 65/2014285 auszuführen.
 
-274
+283
 
 Der Text der EN-Norm kann bezogen werden beim Verband für Elektro-, Energie- und
 Informationstechnik, Luppmenstr. 1, 8320 Fehraltorf; www.electrosuisse.ch
-275 Siehe Fussnote zu Ziffer 2.
-276 Siehe Fussnote zu Ziff. 2.
+284 Siehe Fussnote zu Ziffer 2.
+285 Siehe Fussnote zu Ziff. 2.
 
-108
+112
 
 Energieverordnung
 
@@ -7466,13 +7746,13 @@ Geräte, die die Anforderungen an das Inverkehrbringen gemäss den bis zum 31. J
 2016 geltenden Vorschriften erfüllen, dürfen längstens bis zum 31. Dezember 2016
 in Verkehr gebracht und längstens bis zum 31. Dezember 2017 abgegeben werden.
 
-109
+113
 
 730.01
 
 Energie im Allgemeinen
 
-Anhang 2.8277
+Anhang 2.8286
 (Art. 7 Abs. 1 und 2, 10 Abs. 1–4, 11 Abs. 1 sowie 21a Abs. 1 Bst. c)
 
 Anforderungen an die Energieeffizienz und an das Inverkehrbringen von netzbetriebenen elektrischen und elektronischen
@@ -7484,7 +7764,7 @@ Geltungsbereich
 1.1
 
 Dieser Anhang gilt in Übereinstimmung mit Artikel 1 der Verordnung (EG)
-Nr. 1275/2008278 für serienmässig hergestellte elektrische und elektronische
+Nr. 1275/2008287 für serienmässig hergestellte elektrische und elektronische
 Haushalts- und Bürogeräte, die Strom aus dem öffentlichen Netz benötigen,
 um bestimmungsgemäss zu funktionieren.
 
@@ -7492,17 +7772,17 @@ um bestimmungsgemäss zu funktionieren.
 
 Ausgenommen sind:
 a. Informationstechnische Geräte, die nicht der Klasse B nach der Norm
-EN 55022:2006279 entsprechen;
+EN 55022:2006288 entsprechen;
 b. informationstechnische Geräte, die für den Betrieb mit einer Nennspannung von mehr als 300 Volt ausgelegt sind;
 c. Einzelanfertigungen, die nicht breit vermarktet werden;
 d. elektrische und elektronische Haushalts- und Bürogeräte, die mit einem
 externen Niederspannungsnetzteil, mit einer Ausgangsspannung von
 weniger als 6 Volt und einer Ausgangsstromstärke von mindestens
 550 Milliampère, in Verkehr gebracht werden;
-e. Desktop-Computer, integrierte Desktop-Computer und Notebook-Computer gemäss Artikel 4 der Verordnung (EU) Nr. 617/2013280;
-f. Fernsehgeräte nach Artikel 7 der Verordnung (EG) Nr. 642/2009281.
+e. Desktop-Computer, integrierte Desktop-Computer und Notebook-Computer gemäss Artikel 4 der Verordnung (EU) Nr. 617/2013289;
+f. Fernsehgeräte nach Artikel 7 der Verordnung (EG) Nr. 642/2009290.
 
-277
+286
 
 Eingefügt durch Ziff. II Abs. 3 der V vom 24. Juni 2009 (AS 2009 3473). Fassung gemäss Ziff. II der V vom 19. Okt. 2011 (AS 2011 4799). Bereinigt gemäss Ziff. II Abs. 1
 der V vom 25. Juni 2014 (AS 2014 2193) und vom 22. Juni 2016, in Kraft seit
@@ -7522,14 +7802,14 @@ Festlegung von Anforderungen an die umweltgerechte Gestaltung von Fernsehgeräte
 ABl. L 191 vom 23.7.2009, S. 42; zuletzt geändert durch die Verordnung (EU)
 Nr. 801/2013, ABl. L 225 vom 23.8.2013, S. 1.
 
-278
+287
 
-279
-280
+288
+289
 
-281
+290
 
-110
+114
 
 Energieverordnung
 
@@ -7543,7 +7823,7 @@ Anforderungen an das Inverkehrbringen
 
 Geräte nach Ziffer 1.1 dürfen in Verkehr gebracht werden, wenn sie die
 Anforderungen von Artikel 2 und den Anhängen I und II der Verordnung
-(EG) Nr. 1275/2008282 erfüllen.
+(EG) Nr. 1275/2008291 erfüllen.
 
 2.2
 
@@ -7562,7 +7842,7 @@ Verordnung erfüllen.
 Energietechnisches Prüfverfahren
 
 Die Leistungsaufnahme und weitere Eigenschaften der in Ziffer 1 genannten Geräte
-werden entsprechend Ziffer 5 der Norm IEC 62087283 der internationalen elektrotechnischen Kommission, der Norm EN 62301 oder der Norm EN 50564284 gemessen.
+werden entsprechend Ziffer 5 der Norm IEC 62087292 der internationalen elektrotechnischen Kommission, der Norm EN 62301 oder der Norm EN 50564293 gemessen.
 
 4
 
@@ -7601,16 +7881,16 @@ b.
 
 Angaben – und gegebenenfalls Zeichnungen – über die wichtigsten Merkmale des Modells, insbesondere im Hinblick auf Aspekte, die für den Ener-
 
-282
-283
+291
+292
 
 Siehe Fussnote zu Ziffer 1.1.
 Der Text der EN-Norm kann bezogen werden beim Verband für Elektro-, Energie- und
 Informationstechnik, Luppmenstr. 1, 8320 Fehraltorf; www.electrosuisse.ch
-284 Der Text der EN-Norm kann bezogen werden beim Verband für Elektro-, Energie- und
+293 Der Text der EN-Norm kann bezogen werden beim Verband für Elektro-, Energie- und
 Informationstechnik, Luppmenstr. 1, 8320 Fehraltorf; www.electrosuisse.ch
 
-111
+115
 
 730.01
 
@@ -7661,7 +7941,7 @@ Angaben des Energieverbrauchs
 
 Vernetzte Geräte, das heisst Geräte, die mit einem Netzwerk verbunden werden
 können oder einen oder mehrere Netzwerk-Ports aufweisen, müssen die Anforderungen an die Produktinformationen gemäss Anhang II Ziffer 7 der Verordnung
-(EG) Nr. 1275/2008285 erfüllen.
+(EG) Nr. 1275/2008294 erfüllen.
 
 8
 
@@ -7686,9 +7966,9 @@ Geräte, die die Anforderungen an das Inverkehrbringen gemäss den bis zum
 Geräte, die die ab dem 1. Januar 2017 neu geltenden Anforderungen an das
 Inverkehrbringen nicht erfüllen, dürfen ab diesem Datum nicht mehr in Verkehr gebracht werden. Sie dürfen längstens bis zum 31. Dezember 2017 abgegeben werden.
 
-285
+294
 
-112
+116
 
 Siehe Fussnote zu Ziff. 1.1.
 
@@ -7701,13 +7981,13 @@ Energieverordnung
 Geräte, die die ab dem 1. Januar 2019 neu geltenden Anforderungen an das
 Inverkehrbringen nicht erfüllen, dürfen ab diesem Datum nicht mehr in Verkehr gebracht werden. Sie dürfen längstens bis zum 31. Dezember 2019 abgegeben werden.
 
-113
+117
 
 730.01
 
 Energie im Allgemeinen
 
-Anhang 2.9286
+Anhang 2.9295
 (Art. 7 Abs. 1 und 2, 10 Abs. 1–4, 11 Abs. 1 sowie 21a Abs. 1 Bst. c)
 
 Anforderungen an die Energieeffizienz und
@@ -7722,12 +8002,12 @@ interaktive Prozesse oder ähnliche Dienste. Es sind dies:
 a.
 
 komplexe Set-Top-Boxen nach den Anhängen B und F des Voluntary Industry Agreement to improve the energy consumption of Complex Set Top
-Boxes within the EU (version 3.1) vom 19. Juni 2013287;
+Boxes within the EU (version 3.1) vom 19. Juni 2013296;
 
 b.
 
 einfache Set-Top-Boxen gemäss den Artikeln 1 und 2 der Verordnung (EG)
-Nr. 107/2009288.
+Nr. 107/2009297.
 
 2
 
@@ -7749,29 +8029,29 @@ Energieeffizienz im Bereitschafts- und Aus-Zustand gemäss Anhang 2.8 dieser Ver
 
 Geräte nach Ziffer 1 Buchstabe b dürfen in Verkehr gebracht werden, wenn
 sie die Anforderungen gemäss Anhang I Ziffern 2–4 und 7 der Verordnung
-(EG) Nr. 107/2009289 erfüllen.
+(EG) Nr. 107/2009298 erfüllen.
 
 3
 
 Energietechnisches Prüfverfahren
 
 Die Leistungsaufnahme und weitere Eigenschaften der in Ziffer 1 genannten Geräte
-werden nach der Norm IEC 62301, der Norm IEC 62087290 der internationalen
-elektrotechnischen Kommission oder der Norm EN 50564291 gemessen.
-286
+werden nach der Norm IEC 62301, der Norm IEC 62087299 der internationalen
+elektrotechnischen Kommission oder der Norm EN 50564300 gemessen.
+295
 
 Eingefügt durch Ziff. II Abs. 3 der V vom 24. Juni 2009 (AS 2009 3473). Fassung gemäss Ziff. II der V vom 19. Okt. 2011 (AS 2011 4799). Bereinigt gemäss Ziff. II Abs. 1
 der V vom 25. Juni 2014 (AS 2014 2193) und vom 22. Juni 2016, in Kraft seit
 1. Aug. 2016 (AS 2016 2479).
-287 Das Voluntary Industry Agreement kann im Internet beim BFE kostenlos abgerufen
+296 Das Voluntary Industry Agreement kann im Internet beim BFE kostenlos abgerufen
 werden unter www.bfe.admin.ch > home > Themen > Energieeffizienz > Elektrogeräte >
 Elektronische Geräte > Unterhaltungselektronik.
-288 Verordnung (EG) Nr. 107/2009 der Kommission vom 4. Februar 2009 zur Durchführung
+297 Verordnung (EG) Nr. 107/2009 der Kommission vom 4. Februar 2009 zur Durchführung
 der Richtlinie 2005/32/EG des Europäischen Parlaments und des Rates im Hinblick auf
 die Festlegung von Anforderungen an die umweltgerechte Gestaltung von Set-TopBoxen, Fassung gemäss ABl. L 36 vom 5.2.2009, S. 8.
-289 Siehe Fussnote zu Ziff. 1 Bst. b.
+298 Siehe Fussnote zu Ziff. 1 Bst. b.
 
-114
+118
 
 Energieverordnung
 
@@ -7854,14 +8134,14 @@ e.
 
 sicherstellt, dass Daten, an deren Geheimhaltung ein schützenswertes Interesse besteht, geheimgehalten werden.
 
-290
+299
 
 Der Text der EN-Norm kann bezogen werden beim Verband für Elektro-, Energie- und
 Informationstechnik, Luppmenstr. 1, 8320 Fehraltorf; www.electrosuisse.ch
-291 Der Text der EN-Norm kann bezogen werden beim Verband für Elektro-, Energie- und
+300 Der Text der EN-Norm kann bezogen werden beim Verband für Elektro-, Energie- und
 Informationstechnik, Luppmenstr. 1, 8320 Fehraltorf; www.electrosuisse.ch
 
-115
+119
 
 730.01
 
@@ -7901,13 +8181,13 @@ gemäss den bis zum 31. Juli 2016 geltenden Vorschriften erfüllen, dürfen län
 bis zum 31. Dezember 2016 in Verkehr gebracht und längstens bis zum 31. Juli
 2017 abgegeben werden.
 
-116
+120
 
 730.01
 
 Energieverordnung
 
-Anhang 2.10292
+Anhang 2.10301
 (Art. 7 Abs. 1 und 2, 10 Abs. 1–4, 11 Abs. 1 und 21a Abs. 1 Bst. c)
 
 Anforderungen an die Energieeffizienz und
@@ -7927,7 +8207,7 @@ d. über 2, 4 oder 6 Pole verfügen.
 1.2
 
 Ausgenommen sind Elektromotoren nach Artikel 1 Absatz 2 der Verordnung
-(EG) Nr. 640/2009293.
+(EG) Nr. 640/2009302.
 
 2
 
@@ -7935,34 +8215,34 @@ Anforderungen an das Inverkehrbringen
 
 2.1
 
-Motoren nach Ziffer 1.1 dürfen in Verkehr gebracht werden, wenn sie mindestens die Anforderungen gemäss Artikel 3 Ziffer 1 und Anhang I der Verordnung (EG) Nr. 640/2009294 erfüllen.
+Motoren nach Ziffer 1.1 dürfen in Verkehr gebracht werden, wenn sie mindestens die Anforderungen gemäss Artikel 3 Ziffer 1 und Anhang I der Verordnung (EG) Nr. 640/2009303 erfüllen.
 
 2.2
 
 Ab dem 1. Januar 2015 gilt Artikel 3 Ziffer 2 der Verordnung (EG)
-Nr. 640/2009295.
+Nr. 640/2009304.
 
 2.3
 
 Ab dem 1. Januar 2017 gilt Artikel 3 Ziffer 3 der Verordnung (EG)
-Nr. 640/2009296.
+Nr. 640/2009305.
 
 3
 
 Energietechnisches Prüfverfahren
 
 Der Wirkungsgrad und weitere Eigenschaften der in Ziffer 1.1 genannten Motoren
-werden nach der Norm IEC 60034-30297 der internationalen elektrotechnischen
+werden nach der Norm IEC 60034-30306 der internationalen elektrotechnischen
 Kommission gemessen.
 
-292
+301
 
-293
+302
 
-294
-295
-296
-297
+303
+304
+305
+306
 
 Eingefügt durch Ziff. II Abs. 3 der V vom 24. Juni 2009 (AS 2009 3473). Fassung gemäss Ziff. II der V vom 19. Okt. 2011 (AS 2011 4799). Bereinigt gemäss Ziff. II Abs. 1
 der V vom 25. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2193).
@@ -7977,7 +8257,7 @@ Siehe Fussnote zu Ziffer 1.2.
 Der Text der EN-Norm kann bezogen werden beim Verband für Elektro-, Energie- und
 Informationstechnik, Luppmenstr. 1, 8320 Fehraltorf; www.electrosuisse.ch
 
-117
+121
 
 730.01
 
@@ -8060,7 +8340,7 @@ e.
 
 sicherstellt, dass Daten, an deren Geheimhaltung ein schützenswertes Interesse besteht, geheimgehalten werden.
 
-118
+122
 
 Energieverordnung
 
@@ -8070,7 +8350,7 @@ Energieverordnung
 
 Angaben und Kennzeichnung
 
-Die Angaben des Wirkungsgrades, der Energieeffizienzklasse und weiterer Produktinformationen haben nach Anhang I, Ziffer 2 der Verordnung (EG) Nr. 640/2009298
+Die Angaben des Wirkungsgrades, der Energieeffizienzklasse und weiterer Produktinformationen haben nach Anhang I, Ziffer 2 der Verordnung (EG) Nr. 640/2009307
 zu erfolgen.
 
 8
@@ -8090,17 +8370,17 @@ Geräte, die die Anforderungen an das Inverkehrbringen gemäss den bis zum
 31. Dezember 2016 geltenden Vorschriften erfüllen, dürfen längstens bis
 zum 31. Dezember 2018 abgegeben werden.
 
-298
+307
 
 Siehe Fussnote zu Ziffer 1.2.
 
-119
+123
 
 730.01
 
 Energie im Allgemeinen
 
-Anhang 2.11299
+Anhang 2.11308
 (Art. 7 Abs. 1 und 2, 10 Abs. 1–4, 11 Abs. 1 sowie 21a Abs. 1 Bst. c)
 
 Anforderungen an die Energieeffizienz und
@@ -8123,7 +8403,7 @@ d. fest oder temporär mit dem Gerät verbunden sind, für welches sie den
 Strom für den Betrieb liefern; und
 e. über eine nominelle Ausgangsleistung von maximal 250 W verfügen;
 f. für die Anwendung mit Haushalts- und Bürogeräten gemäss Artikel 2
-Absatz 1 der Verordnung (EG) Nr. 1275/2008300 bestimmt sind.
+Absatz 1 der Verordnung (EG) Nr. 1275/2008309 bestimmt sind.
 
 1.2
 
@@ -8137,24 +8417,24 @@ Anforderungen an das Inverkehrbringen
 
 Geräte nach Ziffer 1.1 dürfen in Verkehr gebracht werden, wenn sie die
 Anforderungen von Artikel 2 und Anhang I der Verordnung (EG)
-Nr. 278/2009301 erfüllen.
+Nr. 278/2009310 erfüllen.
 
 2.2
 
 Die Geräte müssen ab dem 1. Januar 2010 die Anforderungen gemäss Anhang I Ziffer 1 Buchstabe a der Verordnung (EG) Nr. 278/2009 und ab dem
 
-299
+308
 
 Eingefügt durch Ziff. II Abs. 3 der V vom 24. Juni 2009 (AS 2009 3473). Fassung gemäss Ziff. II der V vom 19. Okt. 2011 (AS 2011 4799) und vom 22. Juni 2016, in Kraft
 seit 1. Aug. 2016 (AS 2016 2479).
-300 Verordnung (EG) Nr. 1275/2008 der Kommission vom 17. Dezember 2008 zur Durchführung der Richtlinie 2005/32/EG des Europäischen Parlaments und des Rates im Hinblick auf die Festlegung von Ökodesign-Anforderungen an den Stromverbrauch elektrischer und elektronischer Haushalts- und Bürogeräte im Bereitschafts- und im AusZustand, ABl. L 339 vom 18.12.2008, S. 45; zuletzt geändert durch Verordnung (EU)
+309 Verordnung (EG) Nr. 1275/2008 der Kommission vom 17. Dezember 2008 zur Durchführung der Richtlinie 2005/32/EG des Europäischen Parlaments und des Rates im Hinblick auf die Festlegung von Ökodesign-Anforderungen an den Stromverbrauch elektrischer und elektronischer Haushalts- und Bürogeräte im Bereitschafts- und im AusZustand, ABl. L 339 vom 18.12.2008, S. 45; zuletzt geändert durch Verordnung (EU)
 Nr. 801/2013, ABl. L 225 vom 23.8.2013, S. 1.
-301 Verordnung (EG) Nr. 278/2009 der Kommission vom 6. April 2009 zur Durchführung
+310 Verordnung (EG) Nr. 278/2009 der Kommission vom 6. April 2009 zur Durchführung
 der Richtlinie 2005/32/EG des Europäischen Parlaments und des Rates im Hinblick auf
 die Festlegung von Ökodesign-Anforderungen an die Leistungsaufnahme externer Netzteile bei Nulllast sowie ihre durchschnittliche Effizienz im Betrieb, ABl. L 93 vom
 7.4.2009, S. 3.
 
-120
+124
 
 Energieverordnung
 
@@ -8167,7 +8447,7 @@ Energieverordnung
 Energietechnisches Prüfverfahren
 
 Die Leistungsaufnahme und weitere Eigenschaften der in Ziffer 1.1 genannten
-Geräte werden nach der Norm EN 50563302 gemessen.
+Geräte werden nach der Norm EN 50563311 gemessen.
 
 4
 
@@ -8226,7 +8506,7 @@ Prüfstelle
 
 Das BFE anerkennt eine Stelle als Prüfstelle (Art. 21a Abs. 1 Bst. c), wenn diese:
 
-302
+311
 
 a.
 
@@ -8241,7 +8521,7 @@ Der Text der EN-Norm kann bezogen werden beim Verband für Elektro-, Energie und
 Informationstechnik (Electrosuisse), Luppmenstr. 1, 8320 Fehraltorf;
 www.electrosuisse.ch
 
-121
+125
 
 730.01
 
@@ -8266,13 +8546,13 @@ Schlussbestimmung
 Geräte, die die Anforderungen gemäss Ziffer 2 dieses Anhangs nicht erfüllen, dürfen
 nicht mehr in Verkehr gebracht oder abgegeben werden.
 
-122
+126
 
 Energieverordnung
 
 730.01
 
-Anhang 2.12303
+Anhang 2.12312
 (Art. 7 Abs. 1 und 2, 10 Abs. 1–4, 11 Abs. 1 sowie 21a Abs. 1 Bst. c)
 
 Anforderungen an die Energieeffizienz und
@@ -8282,7 +8562,7 @@ an das Inverkehrbringen von elektrischen Fernsehgeräten
 Geltungsbereich
 
 Dieser Anhang gilt für elektrische Fernsehgeräte. Videomonitore gelten im Sinne
-dieser Verordnung ebenfalls als Fernsehgeräte. Für Abgrenzungsfragen zum Geltungsbereich wird auf die Artikel 1 und 2 der Verordnung (EG) Nr. 642/2009304
+dieser Verordnung ebenfalls als Fernsehgeräte. Für Abgrenzungsfragen zum Geltungsbereich wird auf die Artikel 1 und 2 der Verordnung (EG) Nr. 642/2009313
 verwiesen.
 
 2
@@ -8292,7 +8572,7 @@ Anforderungen an das Inverkehrbringen
 2.1
 
 Geräte nach Ziffer 1 dürfen in Verkehr gebracht werden, wenn sie die Energieeffizienzanforderungen nach Anhang I der Verordnung (EG)
-Nr. 642/2009305 erfüllen.
+Nr. 642/2009314 erfüllen.
 
 2.2
 
@@ -8306,7 +8586,7 @@ Energietechnisches Prüfverfahren
 
 Der Energieverbrauch und weitere, damit zusammenhängende, Eigenschaften der in
 Ziffer 1 genannten Geräte werden nach den Anhängen II und III der Verordnung
-(EG) Nr. 642/2009306, ermittelt.
+(EG) Nr. 642/2009315, ermittelt.
 
 4
 
@@ -8326,19 +8606,19 @@ c.
 eine Erklärung, dass das betreffende Gerät die Anforderungen nach Ziffer 2
 erfüllt;
 
-303
+312
 
 Eingefügt durch Ziff. III der V vom 19. Okt. 2011 (AS 2011 4799). Bereinigt gemäss
 Ziff. II Abs. 1 der V vom 22. Juni 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2479).
-304 Verordnung (EG) Nr. 642/2009 der Kommission vom 22. Juli 2009 zur Durchführung der
+313 Verordnung (EG) Nr. 642/2009 der Kommission vom 22. Juli 2009 zur Durchführung der
 Richtlinie 2005/32/EG des Europäischen Parlaments und des Rates im Hinblick auf die
 Festlegung von Anforderungen an die umweltgerechte Gestaltung von Fernsehgeräten,
 ABl. L 191 vom 23.7.2009, S. 42; zuletzt geändert durch Verordnung (EU) Nr. 801/2013,
 ABl. L 225 vom 23.8.2013, S. 1.
-305 Siehe Fussnote zu Ziff. 1.
-306 Siehe Fussnote zu Ziffer 1.
+314 Siehe Fussnote zu Ziff. 1.
+315 Siehe Fussnote zu Ziffer 1.
 
-123
+127
 
 730.01
 d.
@@ -8372,8 +8652,7 @@ die Gebrauchsanleitung;
 d.
 
 die Ergebnisse der Messungen des Energieverbrauchs der Geräte gemäss der
-Verordnung (EG) Nr. 642/2009307 und deren Klassierung aufgrund der
-Anhänge I–VII der Delegierten Verordnung (EU) Nr. 1062/2010308;
+Verordnung (EG) Nr. 642/2009316 und deren Klassierung aufgrund der Anhänge I–VII der Delegierten Verordnung (EU) Nr. 1062/2010317;
 
 e.
 
@@ -8411,12 +8690,12 @@ Angabe des Energieverbrauchs und Kennzeichnung
 
 7.1
 
-Die Angabe des Energieverbrauchs und die Kennzeichnung sind mit Ausnahme der EU-Hoheitszeichen gemäss den Anhängen I bis VII der Verordnung (EU) Nr. 1062/2010309 auszuführen. Soweit EU-Hoheitszeichen in
+Die Angabe des Energieverbrauchs und die Kennzeichnung sind mit Ausnahme der EU-Hoheitszeichen gemäss den Anhängen I bis VII der Verordnung (EU) Nr. 1062/2010318 auszuführen. Soweit EU-Hoheitszeichen in
 Übereinstimmung mit den Vorschriften der EU bereits angebracht sind,
 können sie belassen werden.
 
-307
-308
+316
+317
 
 Siehe Fussnote zu Ziff. 1.
 Delegierte Verordnung (EU) Nr. 1062/2010 der Kommission vom 28. Sept. 2010 zur
@@ -8424,9 +8703,9 @@ Ergänzung der Richtlinie 2010/30/EU des Europäischen Parlaments und des Rates 
 Hinblick auf die Kennzeichnung von Fernsehgeräten in Bezug auf den Energieverbrauch,
 ABl. L 314 vom 30.11.2010, S. 64; zuletzt geändert durch Verordnung (EU)
 Nr. 518/2014, ABl. L 147 vom 17.5.2014, S. 1.
-309 Siehe Fussnote zu Ziffer 5 Bst. d.
+318 Siehe Fussnote zu Ziffer 5 Bst. d.
 
-124
+128
 
 Energieverordnung
 
@@ -8439,7 +8718,7 @@ die Energieetikette an den Ausstellungsexemplaren und in den Unterlagen,
 die mit dem Produkt mitgeliefert werden, erscheint. In den Verkaufsunterlagen (Prospekt, Werbematerial, usw.) und in der Werbung muss die Energieeffizienzklasse in Weiss auf einem Pfeil dargestellt werden, der die gleiche Form und Farbe hat wie die entsprechende Energieeffizienzklasse auf
 der Etikette; es ist die gleiche Zeichengrösse wie für die Preisangabe zu
 verwenden. Die Angaben für den Internetverkauf richten sich nach Anhang
-IX der Delegierten Verordnung (EU) Nr. 1062/2010310.
+IX der Delegierten Verordnung (EU) Nr. 1062/2010319.
 
 8
 
@@ -8461,17 +8740,17 @@ Inverkehrbringen nicht erfüllen, dürfen ab diesem Datum nicht mehr in Verkehr 
 Geräte, die die ab dem 1. Januar 2019 neu geltenden Anforderungen an das
 Inverkehrbringen nicht erfüllen, dürfen ab diesem Datum nicht mehr in Verkehr gebracht werden. Sie dürfen längstens bis zum 31. Dezember 2019 abgegeben werden.
 
-310
+319
 
 Siehe Fussnote zu Ziff. 5 Bst. d.
 
-125
+129
 
 730.01
 
 Energie im Allgemeinen
 
-Anhang 2.13311
+Anhang 2.13320
 (Art. 7 Abs. 1 und 2, 10 Abs. 1–4, 11 Abs. 1 und 21a Abs. 1 Bst. c)
 
 Anforderungen an die Energieeffizienz und
@@ -8482,7 +8761,7 @@ netzbetriebenen Nassläufer-Umwälzpumpen
 Geltungsbereich
 
 Dieser Anhang gilt für elektrische Nassläufer-Umwälzpumpen. Für Abgrenzungsfragen zum Geltungsbereich wird auf die Artikel 1 und 2 der Verordnung (EG)
-Nr. 641/2009312 verwiesen.
+Nr. 641/2009321 verwiesen.
 
 2
 
@@ -8491,7 +8770,7 @@ Anforderungen an das Inverkehrbringen
 2.1
 
 Geräte nach Ziffer 1 dürfen in Verkehr gebracht werden, wenn sie die Energieeffizienzanforderungen gemäss den Anhängen I und II der Verordnung
-(EG) Nr. 641/2009313 erfüllen.
+(EG) Nr. 641/2009322 erfüllen.
 
 2.2
 
@@ -8509,7 +8788,7 @@ Energietechnisches Prüfverfahren
 
 Der Energieverbrauch und weitere, damit zusammenhängende, Eigenschaften der in
 Ziffer 1 genannten Geräte werden nach dem Anhang II der Verordnung (EG)
-Nr. 641/2009314 ermittelt.
+Nr. 641/2009323 ermittelt.
 
 4
 
@@ -8518,21 +8797,21 @@ Konformitätserklärung
 Die Konformitätserklärung muss folgende Angaben enthalten:
 a.
 
-311
+320
 
 Namen und Adresse des Herstellers oder seines in der Schweiz niedergelassenen Vertreters;
 
 Eingefügt durch Ziff. III der V vom 19. Okt. 2011 (AS 2011 4799). Bereinigt gemäss
 Ziff. II Abs. 1 der V vom 25. Juni 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2193).
-312 Verordnung (EG) Nr. 641/2009 der Kommission vom 22. Juli 2009 zur Durchführung der
+321 Verordnung (EG) Nr. 641/2009 der Kommission vom 22. Juli 2009 zur Durchführung der
 Richtlinie 2005/32/EG des Europäischen Parlaments und des Rates im Hinblick auf die
 Festlegung von Anforderungen an die umweltgerechte Gestaltung von externen Nassläufer-Umwälzpumpen und in Produkte integrierten Nassläufer-Umwälzpumpen, ABl. L 191
 vom 27.3.2009, S. 35; geändert durch Verordnung (EU) Nr. 622/2012, ABl. L 180 vom
 12.7.2012, S. 4.
-313 Siehe Fussnote zu Ziffer 1.
-314 Siehe Fussnote zu Ziffer 1.
+322 Siehe Fussnote zu Ziffer 1.
+323 Siehe Fussnote zu Ziffer 1.
 
-126
+130
 
 Energieverordnung
 
@@ -8575,7 +8854,7 @@ die Gebrauchsanleitung;
 d.
 
 die Ergebnisse der Energieverbrauchsmessungen gemäss den Anhängen I
-und II der europäischen Verordnung (EG) Nr. 641/2009315;
+und II der europäischen Verordnung (EG) Nr. 641/2009324;
 
 e.
 
@@ -8613,15 +8892,15 @@ sicherstellt, dass Daten, an deren Geheimhaltung ein schützenswertes Interesse 
 Angabe von Energieeffizienz und Produktinformationen
 
 Die Angabe der Energieeffizienz und von weiteren Produktinformationen sind
-gemäss Anhang I, Ziff. 2 der Verordnung (EG) Nr. 641/2009316 auszuführen.
+gemäss Anhang I, Ziff. 2 der Verordnung (EG) Nr. 641/2009325 auszuführen.
 
-315
-316
+324
+325
 
 Siehe Fussnote zu Ziffer 1.
 Siehe Fussnote zu Ziffer 1.
 
-127
+131
 
 730.01
 
@@ -8642,13 +8921,13 @@ Geräte, die die ab dem 1. August 2015 neu geltenden Anforderungen dieses
 Anhangs nicht erfüllen, dürfen längstens bis zum 31. Juli 2017 abgegeben
 werden.
 
-128
+132
 
 Energieverordnung
 
 730.01
 
-Anhang 2.14317
+Anhang 2.14326
 (Art. 7 Abs. 1 und 2, 10 Abs. 1–4, 11 Abs. 1 sowie 21a Abs. 1 Bst. c)
 
 Anforderungen an die Energieeffizienz und
@@ -8667,9 +8946,9 @@ wenn diese in andere energiebetriebene Produkte eingebaut sind.
 
 1.2
 
-Es gelten die Begriffsbestimmungen gemäss der Richtlinie 2009/125/EG318,
+Es gelten die Begriffsbestimmungen gemäss der Richtlinie 2009/125/EG327,
 ergänzt mit den Begriffsbestimmungen in Artikel 2 der Verordnung (EG)
-Nr. 245/2009319.
+Nr. 245/2009328.
 
 1.3
 
@@ -8684,7 +8963,7 @@ Anforderungen an das Inverkehrbringen
 
 Geräte nach Ziffer 1.1 dürfen in Verkehr gebracht werden, wenn sie die
 Anforderungen von Artikel 2 und der Anhänge I bis III der Verordnung
-(EG) Nr. 245/2009320 erfüllen.
+(EG) Nr. 245/2009329 erfüllen.
 
 2.2
 
@@ -8698,21 +8977,21 @@ Energietechnisches Prüfverfahren
 
 Der Energieverbrauch und weitere Eigenschaften der in Ziffer 1.1 genannten Lampen werden entsprechend den einschlägigen europäischen Normen gemessen.
 
-317
+326
 
 Eingefügt durch Ziff. III der V vom 19. Okt. 2011 (AS 2011 4799). Bereinigt gemäss
 Ziff. II Abs. 1 der V vom 23. Okt. 2013 (AS 2013 3631) und vom 22. Juni 2016, in Kraft
 seit 1. Aug. 2016 (AS 2016 2479).
-318 Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates vom 21. Oktober
-2009 zur Schaffung eines Rahmens für die Festlegung von Anforderungen an die umweltgerechte Gestaltung energieverbrauchsrelevanter Produkte, Fassung gemäss ABl. L 285
-vom 31.10.2009, S. 10.
-319 Verordnung (EG) Nr. 245/2009 der Kommission vom 18. März 2009 zur Durchführung
+327 Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates vom 21. Oktober 2009 zur Schaffung eines Rahmens für die Festlegung von Anforderungen an die
+umweltgerechte Gestaltung energieverbrauchsrelevanter Produkte, Fassung gemäss
+ABl. L 285 vom 31.10.2009, S. 10.
+328 Verordnung (EG) Nr. 245/2009 der Kommission vom 18. März 2009 zur Durchführung
 der Richtlinie 2005/32/EG des Europäischen Parlaments und des Rates im Hinblick auf
 die Festlegung von Anforderungen an die umweltgerechte Gestaltung von Leuchtstofflampen ohne eingebautes Vorschaltgerät, Hochdruckentladungslampen sowie Vorschaltgeräte und Leuchten zu ihrem Betrieb und zur Aufhebung der Richtlinie 2000/55/EG des
 Europäischen Parlaments und des Rates, ABl. L 76 vom 24.3.2009, S. 17; zuletzt geändert durch Verordnung (EU) Nr. 2015/1428, ABl. L 221 vom 27.8.2015, S. 1.
-320 Siehe Fussnote zu Ziffer 1.2.
+329 Siehe Fussnote zu Ziffer 1.2.
 
-129
+133
 
 730.01
 
@@ -8806,7 +9085,7 @@ Angabe des Energieverbrauchs und Kennzeichnung
 
 Die Angabe des Energieverbrauchs erfolgt gemäss Anhang 3.3bis.
 
-130
+134
 
 Energieverordnung
 
@@ -8815,7 +9094,7 @@ Energieverordnung
 7.2
 
 Die weitere Kennzeichnung erfolgt mit Ausnahme der EU-Hoheitszeichen
-gemäss Anhang III der Verordnung (EG) Nr. 245/2009321. Soweit EU-Hoheitszeichen in Übereinstimmung mit den Vorschriften der EU bereits angebracht sind, können sie belassen werden.
+gemäss Anhang III der Verordnung (EG) Nr. 245/2009330. Soweit EU-Hoheitszeichen in Übereinstimmung mit den Vorschriften der EU bereits angebracht sind, können sie belassen werden.
 
 7.3
 
@@ -8844,17 +9123,17 @@ Geräte, die die ab dem 13. April 2017 neu geltenden Anforderungen dieses
 Anhangs nicht erfüllen, dürfen längstens bis zum 12. April 2019 abgegeben
 werden.
 
-321
+330
 
 Siehe Fussnote zu Ziffer 1.2.
 
-131
+135
 
 730.01
 
 Energie im Allgemeinen
 
-Anhang 2.15322
+Anhang 2.15331
 (Art. 7 Abs. 1 und 2, 10 Abs. 1–4, 11 Abs. 1 sowie 21a Abs. 1 Bst. c)
 
 Anforderungen an die Energieeffizienz und
@@ -8888,7 +9167,7 @@ von denen weniger als 10 Einheiten pro Jahr in Verkehr gebracht werden.
 1.4
 
 Es gelten die Begriffsbestimmungen gemäss Artikel 2 und Anhang II der
-Verordnung (EU) Nr. 1194/2012323.
+Verordnung (EU) Nr. 1194/2012332.
 
 2
 
@@ -8898,7 +9177,7 @@ Anforderungen an das Inverkehrbringen
 
 Lampen und Geräte nach Ziffer 1.1 dürfen in Verkehr gebracht werden,
 wenn sie die Anforderungen des Anhangs III der Verordnung (EU) Nr.
-1194/2012324 erfüllen.
+1194/2012333 erfüllen.
 
 2.2
 
@@ -8908,17 +9187,17 @@ Ab dem 1. September 2014 gelten die Vorschriften der Stufen 1 und 2.
 
 Ab dem 1. September 2016 gelten zusätzlich die Vorschriften der Stufe 3.
 
-322
+331
 
 Eingefügt durch Ziff. II Abs. 2 der V vom 25. Juni 2014 (AS 2014 2193). Bereinigt
 gemäss Ziff. II Abs. 1 der V vom 22. Juni 2016, in Kraft seit 1. Aug. 2016
 (AS 2016 2479).
-323 Verordnung (EU) Nr. 1194/2012 der Kommission vom 12. Dezember 2012 zur Durchführung der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates im Hinblick
+332 Verordnung (EU) Nr. 1194/2012 der Kommission vom 12. Dezember 2012 zur Durchführung der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates im Hinblick
 auf die Anforderungen an die umweltgerechte Gestaltung von Lampen mit gebündeltem
 Licht, LED-Lampen und dazugehörigen Geräten, ABl. L 342 vom 14.12.2012, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 2015/1428, ABl. L 224 vom 27.8.2015, S. 1.
-324 Siehe Fussnote zu Ziffer 1.4.
+333 Siehe Fussnote zu Ziffer 1.4.
 
-132
+136
 
 Energieverordnung
 
@@ -8928,7 +9207,7 @@ Energieverordnung
 
 Energietechnisches Prüfverfahren
 
-Der Energieverbrauch und weitere Eigenschaften der in Ziffer 1.1 genannten Lampen und Geräte werden entsprechend der europäischen Norm EN 62560325 und den
+Der Energieverbrauch und weitere Eigenschaften der in Ziffer 1.1 genannten Lampen und Geräte werden entsprechend der europäischen Norm EN 62560334 und den
 weiteren für die einzelnen Lampen und Geräte massgebenden EN-Normen gemessen.
 
 4
@@ -8995,15 +9274,15 @@ Die Angabe des Energieverbrauchs erfolgt gemäss Anhang 3.3bis.
 6.2
 
 Die weitere Kennzeichnung erfolgt mit Ausnahme der EU-Hoheitszeichen
-gemäss Anhang III Ziffer 3 der Verordnung (EU) Nr. 1194/2012326. Soweit
+gemäss Anhang III Ziffer 3 der Verordnung (EU) Nr. 1194/2012335. Soweit
 
-325
+334
 
 Der Text der EN-Norm kann bezogen werden beim Verband für Elektro-, Energie- und
 Informationstechnik, Luppmenstr. 1, 8320 Fehraltorf, www.electrosuisse.ch
-326 Siehe Fussnote zu Ziffer 1.4.
+335 Siehe Fussnote zu Ziffer 1.4.
 
-133
+137
 
 730.01
 
@@ -9028,13 +9307,13 @@ dürfen längstens bis zum 31. Dezember 2014 in Verkehr gebracht und längstens 
 Lampen und Geräte, die die ab dem 1. September 2016 neu geltenden Anforderungen der Stufe 3 gemäss Ziffer 2 nicht erfüllen, dürfen längstens bis
 zum 31. August 2018 abgegeben werden.
 
-134
+138
 
 730.01
 
 Energieverordnung
 
-Anhang 2.16327
+Anhang 2.16336
 (Art. 7 Abs. 1, 10 Abs. 1–4, 11 Abs. 1 und 3, 21a Abs. 1 Bst. c)
 
 Anforderungen an die Energieeffizienz von Computern und
@@ -9046,7 +9325,7 @@ Geltungsbereich
 1.1
 
 Dieser Anhang gilt für Computer und Computerserver gemäss Artikel 1
-Absatz 2 der Verordnung (EU) Nr. 617/2013328.
+Absatz 2 der Verordnung (EU) Nr. 617/2013337.
 
 1.2
 
@@ -9065,7 +9344,7 @@ Anforderungen für das Inverkehrbringen
 2.1
 
 Geräte nach Ziffer 1 dürfen in Verkehr gebracht werden, wenn sie die Anforderungen gemäss Anhang II Kapitel 1.1, 1.3, 2–7 der Verordnung (EU)
-Nr. 617/2013329 für den entsprechenden Gerätetyp erfüllen.
+Nr. 617/2013338 für den entsprechenden Gerätetyp erfüllen.
 
 2.2
 
@@ -9076,7 +9355,7 @@ Ab dem 1. Januar 2016 ist zusätzlich Anhang II Ziffer 1.2 und 1.4 der Verordnun
 Energietechnisches Prüfverfahren
 
 Der Energieverbrauch und weitere Eigenschaften der in Ziffer 1 genannten Geräte
-werden gemäss Artikel 3 der Verordnung (EU) Nr. 617/2013330 gemessen und
+werden gemäss Artikel 3 der Verordnung (EU) Nr. 617/2013339 gemessen und
 berechnet.
 
 4
@@ -9096,18 +9375,18 @@ c.
 
 eine Erklärung, dass das Gerät die Anforderungen nach Ziffer 2 erfüllt;
 
-327
+336
 
 Eingefügt durch Ziff. II Abs. 2 der V vom 25. Juni 2014, in Kraft seit 1. Aug. 2014
 (AS 2014 2193).
-328 Verordnung (EU) Nr. 617/2013 der Kommission vom 26. Juni 2013 zur Durchführung
+337 Verordnung (EU) Nr. 617/2013 der Kommission vom 26. Juni 2013 zur Durchführung
 der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates im Hinblick auf
 die Festlegung von Anforderungen an die umweltgerechte Gestaltung von Computern und
 Computerservern, Fassung gemäss ABl. L 175 vom 27.6.2013, S. 13.
-329 Siehe Fussnote zu Ziffer 1.
-330 Siehe Fussnote zu Ziffer 1.
+338 Siehe Fussnote zu Ziffer 1.
+339 Siehe Fussnote zu Ziffer 1.
 
-135
+139
 
 730.01
 d.
@@ -9140,7 +9419,7 @@ die Gebrauchsanleitung;
 d.
 
 die Ergebnisse der Berechnungen und Messungen gemäss Anhang II der
-Verordnung (EU) Nr. 617/2013331;
+Verordnung (EU) Nr. 617/2013340;
 
 e.
 
@@ -9161,9 +9440,9 @@ Geräte, die die ab dem 1. Januar 2016 neu geltenden Anforderungen gemäss
 Ziffer 2.2 nicht erfüllen, dürfen längstens bis zum 31. Juli 2017 abgegeben
 werden.
 
-331
+340
 
-136
+140
 
 Siehe Fussnote zu Ziffer 1.
 
@@ -9171,7 +9450,7 @@ Siehe Fussnote zu Ziffer 1.
 
 Energieverordnung
 
-Anhang 2.17332
+Anhang 2.17341
 (Art. 7 Abs. 1 und 2, 10 Abs. 1–4, 11 Abs. 1 und 21a Abs. 1 Bst. c)
 
 Anforderungen an die Energieeffizienz und
@@ -9188,14 +9467,14 @@ Dieser Anhang gilt für netzbetriebene elektrische Wasserpumpen.
 1.2
 
 Es gelten die Begriffsbestimmungen gemäss Artikel 2 der Verordnung (EU)
-Nr. 547/2012333.
+Nr. 547/2012342.
 
 2
 
 Anforderungen an das Inverkehrbringen
 
 Geräte nach Ziffer 1 dürfen in Verkehr gebracht werden, wenn sie die Anforderungen gemäss den Anhängen II Ziffer 1 Buchstabe b und III der Verordnung (EU)
-Nr. 547/2012334 erfüllen.
+Nr. 547/2012343 erfüllen.
 
 3
 
@@ -9203,7 +9482,7 @@ Energietechnisches Prüfverfahren
 
 Der Energieverbrauch und weitere damit zusammenhängende Eigenschaften der in
 Ziffer 1 genannten Geräte werden nach dem Anhang III der Verordnung (EU)
-Nr. 547/2012335 gemessen.
+Nr. 547/2012344 gemessen.
 
 4
 
@@ -9228,17 +9507,17 @@ d.
 Namen und Adresse der Person, welche die Konformitätserklärung für den
 Hersteller oder seinen in der Schweiz niedergelassenen Vertreter unterzeichnet.
 
-332
+341
 
 Eingefügt durch Ziff. II Abs. 2 der V vom 25. Juni 2014, in Kraft seit 1. Aug. 2014
 (AS 2014 2193).
-333 Verordnung (EU) Nr. 547/2012 der Kommission vom 25. Juni 2012 zur Durchführung
+342 Verordnung (EU) Nr. 547/2012 der Kommission vom 25. Juni 2012 zur Durchführung
 der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates im Hinblick auf
 die Festlegung von Anforderungen an die umweltgerechte Gestaltung von Wasserpumpen, Fassung gemäss ABl. L 165 vom 26.6.2012, S. 28.
-334 Siehe Fussnote zu Ziffer 1.
-335 Siehe Fussnote zu Ziffer 1.
+343 Siehe Fussnote zu Ziffer 1.
+344 Siehe Fussnote zu Ziffer 1.
 
-137
+141
 
 730.01
 
@@ -9267,7 +9546,7 @@ die Gebrauchsanleitung;
 d.
 
 die Ergebnisse der Energieverbrauchsmessungen gemäss den Anhängen II
-und III der Verordnung (EU) Nr. 547/2012336;
+und III der Verordnung (EU) Nr. 547/2012345;
 
 e.
 
@@ -9280,7 +9559,7 @@ Angabe des Energieverbrauchs und Kennzeichnung
 6.1
 
 Die Angabe des Energieverbrauchs und die Kennzeichnung sind gemäss
-Anhang II Ziffer 3 der Verordnung (EU) Nr. 547/2012337 auszuführen.
+Anhang II Ziffer 3 der Verordnung (EU) Nr. 547/2012346 auszuführen.
 
 6.2
 
@@ -9295,10 +9574,10 @@ Geräte, die die Anforderungen dieses Anhangs nicht erfüllen, dürfen längsten
 zum 31. Dezember 2014 in Verkehr gebracht und längstens bis zum 31. Juli 2016
 abgegeben werden.
 
-336
-337
+345
+346
 
-138
+142
 
 Siehe Fussnote zu Ziffer 1.
 Siehe Fussnote zu Ziffer 1.
@@ -9307,7 +9586,7 @@ Energieverordnung
 
 730.01
 
-Anhang 2.18338
+Anhang 2.18347
 (Art. 7 Abs. 1 und 2, 10 Abs. 1–4, 11 Abs. 1 sowie 21a Abs. 1 Bst. c)
 
 Anforderungen an die Energieeffizienz und
@@ -9333,7 +9612,7 @@ b. Raumklimageräte, bei denen auf der Verflüssiger- oder der Verdampferseite k
 Anforderungen an das Inverkehrbringen
 
 Geräte nach Ziffer 1.1 dürfen in Verkehr gebracht werden, wenn sie die Anforderungen an den Schallleistungspegel und die Energieeffizienzanforderungen gemäss
-den Anhängen I und II der delegierten Verordnung (EU) Nr. 206/2012339 erfüllen:
+den Anhängen I und II der delegierten Verordnung (EU) Nr. 206/2012348 erfüllen:
 
 3
 
@@ -9348,7 +9627,7 @@ Einkanal- und Zweikanal-Raumklimageräte gemäss Anhang I Ziffer 2 Buchstaben a 
 Energietechnisches Prüfverfahren
 
 Der Energieverbrauch und weitere Eigenschaften der in Ziffer 1 genannten Geräte
-werden nach den europäischen Normen EN 14511 und EN 14825340 gemessen.
+werden nach den europäischen Normen EN 14511 und EN 14825349 gemessen.
 
 4
 
@@ -9356,18 +9635,18 @@ Konformitätserklärung
 
 Die Konformitätserklärung muss folgende Angaben enthalten:
 
-338
+347
 
 Eingefügt durch Ziff. II Abs. 2 der V vom 25. Juni 2014 (AS 2014 2193). Bereinigt
 gemäss Ziff. II Abs. 1 der V vom 22. Juni 2016, in Kraft seit 1. Aug. 2016
 (AS 2016 2479).
-339 Verordnung (EU) Nr. 206/2012 der Kommission vom 6. März 2012 zur Durchführung
+348 Verordnung (EU) Nr. 206/2012 der Kommission vom 6. März 2012 zur Durchführung
 der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates im Hinblick auf
 die Festlegung von Anforderungen an die umweltgerechte Gestaltung von Raumklimageräten und Komfortventilatoren, Fassung gemäss ABl. L 72 vom 10.3.2012, S. 7.
-340 Der Text der EN-Normen kann bezogen werden beim Verband für Elektro-, Energie- und
+349 Der Text der EN-Normen kann bezogen werden beim Verband für Elektro-, Energie- und
 Informationstechnik, Luppmenstr. 1, 8320 Fehraltorf, www.electrosuisse.ch
 
-139
+143
 
 730.01
 
@@ -9414,13 +9693,13 @@ die Gebrauchsanleitung;
 d.
 
 die Ergebnisse der Energieverbrauchsmessungen für die Komfortventilatoren gemäss Anhang I Ziffer 3 Buchstaben a, b und e der Verordnung (EU)
-Nr. 206/2012341;
+Nr. 206/2012350;
 
 e.
 
 die Ergebnisse der Energieverbrauchsmessungen für Raumklimageräte, Einkanal- und Zweikanal-Raumklimageräte gemäss den europäischen Normen
-EN 14511 und EN 14825342 und deren Klassierung aufgrund der Anhänge I–
-VII der Delegierten Verordnung (EU) Nr. 626/2011343;
+EN 14511 und EN 14825351 und deren Klassierung aufgrund der Anhänge I–
+VII der Delegierten Verordnung (EU) Nr. 626/2011352;
 
 f.
 
@@ -9433,13 +9712,13 @@ Angabe des Energieverbrauchs und Kennzeichnung
 6.1
 
 Die Angabe des Energieverbrauchs und die Kennzeichnung sind mit Ausnahme der EU-Hoheitszeichen gemäss den Anhängen I–VII der delegierten
-Verordnung (EU) Nr. 626/2011344 vorzunehmen. Soweit EU-Hoheitszeichen
+Verordnung (EU) Nr. 626/2011353 vorzunehmen. Soweit EU-Hoheitszeichen
 in Übereinstimmung mit den Vorschriften der EU bereits angebracht sind,
 können sie belassen werden.
 
-341
-342
-343
+350
+351
+352
 
 Siehe Fussnote zu Ziffer 2.
 Siehe Fussnote zu Ziff. 3.
@@ -9447,9 +9726,9 @@ Delegierte Verordnung (EU) Nr. 626/2011 der Kommission vom 4. Mai 2011 zur Ergä
 auf die Kennzeichnung von Luftkonditionierern in Bezug auf den Energieverbrauch,
 ABl. L 178 vom 6.7.2011, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 518/2014,
 ABl. L 147 vom 17.5.2014, S. 1.
-344 Siehe Fussnote zu Ziffer 5 Bst. e.
+353 Siehe Fussnote zu Ziffer 5 Bst. e.
 
-140
+144
 
 Energieverordnung
 
@@ -9464,7 +9743,7 @@ mitgeliefert werden, erscheint. In den Verkaufsunterlagen (Prospekt, Werbemateri
 Weiss auf einem Pfeil dargestellt werden, der die gleiche Form und Farbe
 hat wie die entsprechende Energieeffizienzklasse auf der Etikette; es ist die
 gleiche Zeichengrösse wie für die Preisangabe zu verwenden. Die Angaben
-für den Internetverkauf richten sich nach Anhang IX der Delegierten Verordnung (EU) Nr. 626/2011345.
+für den Internetverkauf richten sich nach Anhang IX der Delegierten Verordnung (EU) Nr. 626/2011354.
 
 7
 
@@ -9481,17 +9760,17 @@ Geräte, bei denen die Angabe des Energieverbrauchs und die Kennzeichnung den bi
 längstens bis zum 31. Dezember 2014 in Verkehr gebracht und längstens bis
 zum 31. Juli 2016 abgegeben werden.
 
-345
+354
 
 Siehe Fussnote zu Ziff. 5 Bst. e.
 
-141
+145
 
 730.01
 
 Energie im Allgemeinen
 
-Anhang 2.19346
+Anhang 2.19355
 (Art. 7 Abs. 1 und 2, 10 Abs. 1–4, 11 Abs. 1 und 21a Abs. 1 Bst. c)
 
 Anforderungen an die Energieeffizienz und
@@ -9508,21 +9787,21 @@ Eingangsleistung der Antriebmotoren zwischen 0.125 und 500 kW.
 
 1.2
 
-Es gelten die Begriffsbestimmungen gemäss den Artikeln 1 und 2 der Verordnung (EU) Nr. 327/2011347.
+Es gelten die Begriffsbestimmungen gemäss den Artikeln 1 und 2 der Verordnung (EU) Nr. 327/2011356.
 
 2
 
 Anforderungen an das Inverkehrbringen
 
 Geräte nach Ziffer 1 dürfen in Verkehr gebracht werden, wenn sie die Anforderungen gemäss den Anhängen I Ziffer 2 Tabelle 2 und II der Verordnung (EU)
-Nr. 327/2011348 erfüllen.
+Nr. 327/2011357 erfüllen.
 
 3
 
 Energietechnisches Prüfverfahren
 
 Der Energieverbrauch und weitere Eigenschaften der in Ziffer 1 genannten Geräte
-werden nach Anhang II der Verordnung (EU) Nr. 327/2011349 gemessen.
+werden nach Anhang II der Verordnung (EU) Nr. 327/2011358 gemessen.
 
 4
 
@@ -9541,20 +9820,20 @@ c.
 
 eine Erklärung, dass das betreffende Gerät die Anforderungen nach Ziffer 2 erfüllt;
 
-346
+355
 
 Eingefügt durch Ziff. II Abs. 2 der V vom 25. Juni 2014, in Kraft seit 1. Aug. 2014
 (AS 2014 2193).
-347 Verordnung (EU) Nr. 327/2011 der Kommission vom 30. März 2011 zur Durchführung
+356 Verordnung (EU) Nr. 327/2011 der Kommission vom 30. März 2011 zur Durchführung
 der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates im Hinblick auf
 die Festlegung von Anforderungen an die umweltgerechte Gestaltung von Ventilatoren,
 die durch Motoren mit einer elektrischen Eingangsleistung zwischen 125 W und 500 kW
 angetrieben werden, ABl. L 90 vom 6.4.2011, S. 8; geändert durch Verordnung (EU)
 Nr. 666/2013, ABl. L 192 vom 13.7.2013, S. 24.
-348 Siehe Fussnote zu Ziffer 1.
-349 Siehe Fussnote zu Ziffer 1.
+357 Siehe Fussnote zu Ziffer 1.
+358 Siehe Fussnote zu Ziffer 1.
 
-142
+146
 
 Energieverordnung
 
@@ -9588,7 +9867,7 @@ die Gebrauchsanleitung;
 d.
 
 die Ergebnisse der Energieverbrauchsmessungen gemäss den Anhängen I
-und II der Verordnung (EU) Nr. 327/2011350;
+und II der Verordnung (EU) Nr. 327/2011359;
 
 e.
 
@@ -9601,7 +9880,7 @@ Angabe des Energieverbrauchs und Kennzeichnung
 6.1
 
 Die Angabe des Energieverbrauchs und die Kennzeichnung sind gemäss
-Anhang I Ziffer 3 der Verordnung (EU) Nr. 327/2011351 auszuführen.
+Anhang I Ziffer 3 der Verordnung (EU) Nr. 327/2011360 auszuführen.
 
 6.2
 
@@ -9616,19 +9895,19 @@ Geräte, die die Anforderungen dieses Anhangs nicht erfüllen, dürfen längsten
 zum 31. Dezember 2014 in Verkehr gebracht und längstens bis zum 31. Juli 2016
 abgegeben werden.
 
-350
-351
+359
+360
 
 Siehe Fussnote zu Ziffer 1.
 Siehe Fussnote zu Ziffer 1.
 
-143
+147
 
 730.01
 
 Energie im Allgemeinen
 
-Anhang 2.20352
+Anhang 2.20361
 (Art. 7 Abs. 1 und 2, 10 Abs. 1–4, 11 Abs. 1 sowie 21a Abs. 1 Bst. c)
 
 Anforderungen an die Energieeffizienz und
@@ -9660,7 +9939,7 @@ Anforderungen an das Inverkehrbringen
 
 Geräte nach Ziffer 1.1 dürfen in Verkehr gebracht werden, wenn sie die
 Anforderungen gemäss Anhang I Ziffern 1, 2.1 und 2.2 der Verordnung
-(EU) Nr. 1016/2010353 erfüllen.
+(EU) Nr. 1016/2010362 erfüllen.
 
 2.2
 
@@ -9674,7 +9953,7 @@ Energietechnisches Prüfverfahren
 
 Der Energieverbrauch und weitere Eigenschaften der in Ziffer 1 genannten
 Geräte werden nach Artikel 2 und Anhang II der Verordnung (EU)
-Nr. 1016/2010354 und der europäischen Norm EN 50242355 gemessen.
+Nr. 1016/2010363 und der europäischen Norm EN 50242364 gemessen.
 
 3.2
 
@@ -9687,18 +9966,18 @@ Konformitätserklärung
 
 Die Konformitätserklärung muss folgende Angaben enthalten:
 
-352
+361
 
 Eingefügt durch Ziff. II Abs. 2 der V vom 25. Juni 2014 (AS 2014 2193). Bereinigt
 gemäss Ziff. II Abs. 1 der V vom 22. Juni 2016, in Kraft seit 1. Aug. 2016
 (AS 2016 2479).
-353 Verordnung (EU) Nr. 1016/2010 der Kommission vom 10. November 2010 zur Durchführung der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates im Hinblick auf die Festlegung von Anforderungen an die umweltgerechte Gestaltung von
+362 Verordnung (EU) Nr. 1016/2010 der Kommission vom 10. November 2010 zur Durchführung der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates im Hinblick auf die Festlegung von Anforderungen an die umweltgerechte Gestaltung von
 Haushaltsgeschirrspüler, Fassung gemäss ABl. L 293 vom 11.11.2010, S. 31.
-354 Siehe Fussnote zu Ziffer 2.
-355 Der Text der EN-Norm kann bezogen werden beim Verband für Elektro-, Energie- und
+363 Siehe Fussnote zu Ziffer 2.
+364 Der Text der EN-Norm kann bezogen werden beim Verband für Elektro-, Energie- und
 Informationstechnik, Luppmenstr. 1, 8320 Fehraltorf; www.electrosuisse.ch
 
-144
+148
 
 Energieverordnung
 
@@ -9744,9 +10023,9 @@ die Gebrauchsanleitung;
 
 d.
 
-die Ergebnisse der Messungen des Energieverbrauchs und weiterer Eigenschaften der Geräte gemäss der europäischen Norm EN 50242356, Artikel 2
-und Anhang II der Verordnung (EU) Nr. 1016/2010357 sowie Artikel 2 und
-den Anhängen I–VII der Delegierten Verordnung (EU) Nr. 1059/2010358;
+die Ergebnisse der Messungen des Energieverbrauchs und weiterer Eigenschaften der Geräte gemäss der europäischen Norm EN 50242365, Artikel 2
+und Anhang II der Verordnung (EU) Nr. 1016/2010366 sowie Artikel 2 und
+den Anhängen I–VII der Delegierten Verordnung (EU) Nr. 1059/2010367;
 
 e.
 
@@ -9764,12 +10043,12 @@ Angabe des Energieverbrauchs und Kennzeichnung
 6.1
 
 Die Angabe des Energieverbrauchs und die Kennzeichnung sind mit Ausnahme der EU-Hoheitszeichen gemäss Artikel 2 und den Anhängen I–VII
-der delegierten Verordnung (EU) Nr. 1059/2010359 auszuführen. Soweit EUHoheitszeichen in Übereinstimmung mit den Vorschriften der EU bereits
+der delegierten Verordnung (EU) Nr. 1059/2010368 auszuführen. Soweit EUHoheitszeichen in Übereinstimmung mit den Vorschriften der EU bereits
 angebracht sind, können sie belassen werden.
 
-356
-357
-358
+365
+366
+367
 
 Siehe Fussnote zu Ziff. 3.
 Siehe Fussnote zu Ziff. 2.
@@ -9777,9 +10056,9 @@ Delegierte Verordnung (EU) Nr. 1059/2010 der Kommission vom 28. September 2010
 zur Ergänzung der Richtlinie 2010/30/EU des Europäischen Parlaments und des Rates im
 Hinblick auf die Kennzeichnung von Haushaltsgeschirrspülern in Bezug auf den Energieverbrauch, ABl. L 314 vom 30.11.2010, S. 1; zuletzt geändert durch Verordnung (EU)
 Nr. 518/2014, ABl. L 147 vom 17.5.2014, S. 1.
-359 Siehe Fussnote zu Ziffer 5 Bst. d.
+368 Siehe Fussnote zu Ziffer 5 Bst. d.
 
-145
+149
 
 730.01
 
@@ -9792,7 +10071,7 @@ sorgen, dass die Energieetikette an den Ausstellungsexemplaren und in den
 Unterlagen, die mit dem Produkt mitgeliefert werden, erscheint. In den Verkaufsunterlagen (Prospekt, Werbematerial, usw.) und in der Werbung muss
 die Energieeffizienzklasse in Weiss auf einem Pfeil dargestellt werden, der
 die gleiche Form und Farbe hat wie die entsprechende Energieeffizienzklasse auf der Etikette; es ist die gleiche Zeichengrösse wie für die Preisangabe
-zu verwenden. Die Angaben für den Internetverkauf richten sich nach Anhang VIII der Delegierten Verordnung (EU) Nr. 1059/2010360.
+zu verwenden. Die Angaben für den Internetverkauf richten sich nach Anhang VIII der Delegierten Verordnung (EU) Nr. 1059/2010369.
 
 7
 
@@ -9810,9 +10089,9 @@ gemäss den bis am 31. Juli 2014 geltenden Vorschriften vornehmen, dürfen
 längstens bis zum 31. Dezember 2014 in Verkehr gebracht und längstens bis
 zum 31. Juli 2016 abgegeben werden.
 
-360
+369
 
-146
+150
 
 Siehe Fussnote zu Ziff. 5 Bst. d.
 
@@ -9820,7 +10099,7 @@ Energieverordnung
 
 730.01
 
-Anhang 2.21361
+Anhang 2.21370
 (Art. 7 Abs. 1, 10 Abs. 1–4, 11 Abs. 1 und 3 sowie 21a Abs. 1 Bst. c)
 
 Anforderungen an die Energieeffizienz und
@@ -9845,7 +10124,7 @@ c. Staubsauger für den Aussenbereich.
 1.3
 
 Es gelten die Begriffsbestimmungen gemäss Artikel 2 der Verordnung (EU)
-Nr. 666/2013362.
+Nr. 666/2013371.
 
 2
 
@@ -9855,7 +10134,7 @@ Anforderungen an das Inverkehrbringen
 
 Geräte nach Ziffer 1.1 dürfen in Verkehr gebracht werden, wenn sie die
 Anforderungen gemäss Anhang I Ziffer 1 Buchstabe a der Verordnung (EU)
-Nr. 666/2013363 erfüllen.
+Nr. 666/2013372 erfüllen.
 
 2.2
 
@@ -9868,20 +10147,20 @@ Energietechnisches Prüfverfahren
 
 Der Energieverbrauch und weitere Eigenschaften der in Ziffer 1 genannten Geräte
 werden nach Artikel 4 und den Anhängen II und III der Verordnung (EU)
-Nr. 666/2013364 gemessen.
+Nr. 666/2013373 gemessen.
 
-361
+370
 
 Eingefügt durch Ziff. II Abs. 2 der V vom 25. Juni 2014 (AS 2014 2193). Bereinigt
 gemäss Ziff. II Abs. 1 der V vom 22. Juni 2016, in Kraft seit 1. Aug. 2016
 (AS 2016 2479).
-362 Verordnung (EU) Nr. 666/2013 der Kommission vom 8. Juli 2013 zur Durchführung der
+371 Verordnung (EU) Nr. 666/2013 der Kommission vom 8. Juli 2013 zur Durchführung der
 Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates im Hinblick auf die
 Festlegung von Anforderungen an die umweltgerechte Gestaltung von Staubsaugern, Fassung gemäss ABl. L192 vom 13.7.2013, S. 24.
-363 Siehe Fussnote zu Ziffer 1.
-364 Siehe Fussnote zu Ziffer 1.
+372 Siehe Fussnote zu Ziffer 1.
+373 Siehe Fussnote zu Ziffer 1.
 
-147
+151
 
 730.01
 
@@ -9924,7 +10203,7 @@ b.
 Angaben und gegebenenfalls Zeichnungen über die wichtigsten Merkmale
 des Modells, insbesondere über Aspekte, die für den Energieverbrauch des
 Modells von besonderer Bedeutung sind wie Abmessungen, Inhalte und Besonderheiten sowie Informationen gemäss Anhang I Ziffer 2 der Verordnung
-(EU) Nr. 666/2013365;
+(EU) Nr. 666/2013374;
 
 c.
 
@@ -9945,8 +10224,7 @@ Angabe des Energieverbrauchs und Kennzeichnung
 
 6.1
 
-Die Angabe des Energieverbrauchs und die Kennzeichnung sind mit Ausnahme der EU-Hoheitszeichen gemäss den Anhängen I–IV und VI der
-Delegierten Verordnung (EU) Nr. 665/2013366 vorzunehmen. Soweit EUHoheitszeichen in Übereinstimmung mit den Vorschriften der EU bereits
+Die Angabe des Energieverbrauchs und die Kennzeichnung sind mit Ausnahme der EU-Hoheitszeichen gemäss den Anhängen I–IV und VI der Delegierten Verordnung (EU) Nr. 665/2013375 vorzunehmen. Soweit EUHoheitszeichen in Übereinstimmung mit den Vorschriften der EU bereits
 angebracht sind, können sie belassen werden.
 
 6.2
@@ -9956,8 +10234,8 @@ dafür sorgen, dass die Energieetikette an den Ausstellungsexemplaren und in
 den Unterlagen, die mit dem Produkt mitgeliefert werden, erscheint. In den
 Verkaufsunterlagen (Prospekt, Werbematerial, usw.) und in der Werbung
 
-365
-366
+374
+375
 
 Siehe Fussnote zu Ziffer 1.
 Delegierte Verordnung (EU) Nr. 665/2013 der Kommission vom 3. Mai 2013 zur Ergänzung der Richtlinie 2010/30/EU des Europäischen Parlaments und des Rates im Hinblick
@@ -9965,7 +10243,7 @@ auf die Energieverbrauchskennzeichnung von Staubsaugern, ABl. L 192 vom 13.7.201
 S. 1; zuletzt geändert durch Verordnung (EU) Nr. 518/2014, ABl. L 147 vom 17.5.2014,
 S. 1.
 
-148
+152
 
 Energieverordnung
 
@@ -9990,13 +10268,13 @@ Geräte, die die ab dem 1. September 2017 neu geltenden Anforderungen
 gemäss Ziffer 2.2 nicht erfüllen, dürfen längstens bis zum 31. August 2017
 in Verkehr gebracht und längstens bis zum 31. August 2019 abgegeben werden.
 
-149
+153
 
 730.01
 
 Energie im Allgemeinen
 
-Anhang 2.22367
+Anhang 2.22376
 (Art. 7 Abs. 1 und 2, 10 Abs. 1–4, 11 Abs. 1 und 21a Abs. 1 Bst. c)
 
 Anforderungen an die Energieeffizienz und an das
@@ -10011,7 +10289,7 @@ Dieser Anhang gilt für Leistungstransformatoren mit einer Mindestnennleistung v
 
 1.2
 
-Ausgenommen sind Transformatoren nach Artikel 1 Absatz 2 der Verordnung (EU) Nr. 548/2014368.
+Ausgenommen sind Transformatoren nach Artikel 1 Absatz 2 der Verordnung (EU) Nr. 548/2014377.
 
 2
 
@@ -10052,16 +10330,16 @@ c.
 eine Erklärung, dass das betreffende Gerät die Anforderungen nach Ziffer 2
 erfüllt;
 
-367
+376
 
 Eingefügt durch Ziff. II Abs. 2 der V vom 13. Mai 2015, in Kraft seit 1. Juni 2015
 (AS 2015 1415).
-368 Verordnung (EU) Nr. 548/2014 der Kommission vom 21. Mai 2014 zur Umsetzung
+377 Verordnung (EU) Nr. 548/2014 der Kommission vom 21. Mai 2014 zur Umsetzung
 der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates hinsichtlich
 Kleinleistungs-, Mittelleistungs- und Grossleistungstransformatoren, Fassung gemäss
 ABl. L 152 vom 22.05.2014, S. 1.
 
-150
+154
 
 Energieverordnung
 
@@ -10127,13 +10405,13 @@ der Verordnung (EU) Nr. 548/2014.
 Geräte, die die Anforderungen gemäss Ziffer 2.2 nicht erfüllen, dürfen
 längstens bis zum 30. Juni 2021 in Verkehr gebracht und abgegeben werden.
 
-151
+155
 
 730.01
 
 Energie im Allgemeinen
 
-Anhang 2.23369
+Anhang 2.23378
 (Art. 7 Abs. 1, 10 Abs. 1–4, 11 Abs. 1 und 3 sowie 21a Abs. 1 Bst. c)
 
 Anforderungen an die Energieeffizienz und
@@ -10157,7 +10435,7 @@ c. Prozesskühler für den Betrieb bei niedriger oder mittlerer Temperatur.
 
 Vom Geltungsbereich dieses Anhangs ausgenommen sind:
 a. die Kühllagerschränke gemäss Artikel 1 Absatz 1 Buchstaben a–o der
-Verordnung (EU) Nr. 2015/1095370;
+Verordnung (EU) Nr. 2015/1095379;
 b. die Verflüssigungssätze gemäss Artikel 1 Absatz 2 Buchstaben a–c der
 Verordnung (EU) Nr. 2015/1095;
 c. die Prozesskühler gemäss Artikel 1 Absatz 3 Buchstaben a–d der Verordnung (EU) Nr. 2015/1095.
@@ -10175,25 +10453,25 @@ Anforderungen an das Inverkehrbringen
 
 Geräte nach Ziffer 1.1 dürfen in Verkehr gebracht werden, wenn sie die
 Anforderungen von Artikel 3 Absatz 4 Buchstabe a der Verordnung (EU)
-Nr. 2015/1095371 erfüllen.
+Nr. 2015/1095380 erfüllen.
 
 2.2
 
 Ab dem 1. Januar 2018 müssen die Geräte nach Ziffer 1.1 Buchstabe a
 zusätzlich die Anforderungen von Artikel 3 Absatz 4 Buchstabe b der Verordnung (EU) Nr. 2015/1095 erfüllen.
 
-369
+378
 
 Eingefügt durch Ziff. II Abs. 2 der V vom 22. Juni 2016, in Kraft seit 1. Aug. 2016
 (AS 2016 2479).
-370 Verordnung (EU) Nr. 2015/1095 der Kommission vom 5. Mai 2015 zur Durchführung
+379 Verordnung (EU) Nr. 2015/1095 der Kommission vom 5. Mai 2015 zur Durchführung
 der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates im Hinblick auf
 die Festlegung von Anforderungen an die umweltgerechte Gestaltung von gewerblichen
 Kühllagerschränken, Schnellkühlern/-frostern, Verflüssigungssätzen und Prozesskühlern,
 Fassung gemäss ABl. L 177 vom 8.7.2015, S. 19.
-371 Siehe Fussnote zu Ziff. 1.2.
+380 Siehe Fussnote zu Ziff. 1.2.
 
-152
+156
 
 Energieverordnung
 
@@ -10215,7 +10493,7 @@ Energietechnisches Prüfverfahren
 
 Der Energieverbrauch und weitere Eigenschaften der in Ziffer 1 genannten Geräte
 werden nach Artikel 4 und den Anhängen IV, VI, VIII–XI der Verordnung (EU)
-Nr. 2015/1095372 gemessen.
+Nr. 2015/1095381 gemessen.
 
 4
 
@@ -10246,8 +10524,8 @@ Technische Unterlagen
 
 Die technischen Unterlagen müssen folgende Angaben enthalten:
 
-372
-373
+381
+382
 
 a.
 
@@ -10259,7 +10537,7 @@ b.
 Angaben über die wichtigsten Merkmale des Modells, insbesondere über
 Aspekte, die für den Energieverbrauch des Modells von besonderer Bedeutung sind wie Abmessungen, Inhalte und Besonderheiten, und gegebenenfalls Zeichnungen des Modells sowie Angaben gemäss Anhang II Ziffer 2,
 Anhang V Ziffer 2 und Anhang VII Ziffer 2 der Verordnung (EU)
-Nr. 2015/1095373
+Nr. 2015/1095382
 
 c.
 
@@ -10273,7 +10551,7 @@ IV, VI und VIII der Verordnung (EU) Nr. 2015/1095;
 Siehe Fussnote zu Ziff. 1.2.
 Siehe Fussnote zu Ziff. 1.2.
 
-153
+157
 
 730.01
 e.
@@ -10288,7 +10566,7 @@ Angabe des Energieverbrauchs und Kennzeichnung
 
 6.1
 
-Die Angabe des Energieverbrauchs und die Kennzeichnung sind mit Ausnahme der EU-Hoheitszeichen gemäss Anhang III der Delegierten Verordnung (EU) Nr. 2015/1094374 vorzunehmen. Soweit EU-Hoheitszeichen in
+Die Angabe des Energieverbrauchs und die Kennzeichnung sind mit Ausnahme der EU-Hoheitszeichen gemäss Anhang III der Delegierten Verordnung (EU) Nr. 2015/1094383 vorzunehmen. Soweit EU-Hoheitszeichen in
 Übereinstimmung mit den Vorschriften der EU bereits angebracht sind,
 können sie belassen werden.
 
@@ -10328,9 +10606,9 @@ werden.
 Geräte, die die ab dem 1. Januar 2019 neu geltenden Anforderungen gemäss
 Ziffer 2.4 nicht erfüllen, dürfen ab diesem Datum nicht mehr in Verkehr gebracht werden. Sie dürfen längstens bis zum 30. Juni 2019 abgegeben werden.
 
-374
+383
 
-154
+158
 
 Delegierte Verordnung (EU) Nr. 2015/1094 der Kommission vom 5. Mai 2015 zur
 Ergänzung der Richtlinie 2010/30/EU des Europäischen Parlaments und des Rates im
@@ -10340,7 +10618,7 @@ Energieverordnung
 
 730.01
 
-Anhang 2.24375
+Anhang 2.24384
 (Art. 7 Abs. 1, 10 Abs. 1–4, 11 Abs. 1 und 3 sowie 21a Abs. 1 Bst. c)
 
 Anforderungen an die Energieeffizienz und
@@ -10359,9 +10637,8 @@ Anforderungen an das Inverkehrbringen
 
 2.1
 
-Geräte nach Ziffer 1 dürfen in Verkehr gebracht werden, wenn sie die
-Anforderungen gemäss Anhang 1 Ziffer 1.3 der Verordnung (EU)
-Nr. 66/2014376 erfüllen.
+Geräte nach Ziffer 1 dürfen in Verkehr gebracht werden, wenn sie die Anforderungen gemäss Anhang 1 Ziffer 1.3 der Verordnung (EU)
+Nr. 66/2014385 erfüllen.
 
 2.2
 
@@ -10380,25 +10657,25 @@ Stufe gemäss Anhang I Ziffer 1.3.1 der Verordnung (EU) Nr. 66/2014.
 Energietechnisches Prüfverfahren
 
 Der Energieverbrauch und weitere Eigenschaften der in Ziffer 1 genannten Geräte
-werden nach dem Prüfverfahren gemäss der europäischen Norm EN 61591377 oder
+werden nach dem Prüfverfahren gemäss der europäischen Norm EN 61591386 oder
 einem anderen zuverlässigen, genauen und reproduzierbaren Messverfahren ermittelt, das dem anerkannten Stand der Messtechnik Rechnung trägt. Die festgelegten
-Prüftoleranzen sind im Anhang III Tabelle 7 der Verordnung (EU) Nr. 66/2014378
+Prüftoleranzen sind im Anhang III Tabelle 7 der Verordnung (EU) Nr. 66/2014387
 ersichtlich.
 
-375
+384
 
 Eingefügt durch Ziff. II Abs. 2 der V vom 22. Juni 2016, in Kraft seit 1. Aug. 2016
 (AS 2016 2479).
-376 Verordnung (EU) Nr. 66/2014 der Kommission vom 14. Januar 2014 zur Durchführung
+385 Verordnung (EU) Nr. 66/2014 der Kommission vom 14. Januar 2014 zur Durchführung
 der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates im Hinblick auf
 die Festlegung von Anforderungen an die umweltgerechte Gestaltung von Haushaltsbacköfen, -kochmulden und -dunstabzugshauben, Fassung gemäss ABl. L 29 vom
 31.1.2014, S. 33.
-377 Der Text der EN-Norm kann bezogen werden beim Verband für Elektro-, Energie- und
+386 Der Text der EN-Norm kann bezogen werden beim Verband für Elektro-, Energie- und
 Informationstechnik (Electrosuisse), Luppmenstr. 1, 8320 Fehraltorf;
 www.electrosuisse.ch
-378 Siehe Fussnote zu Ziff. 2.
+387 Siehe Fussnote zu Ziff. 2.
 
-155
+159
 
 730.01
 
@@ -10448,8 +10725,8 @@ die Gebrauchsanleitung;
 
 d.
 
-die Ergebnisse der Messungen des Energieverbrauchs und weiterer Eigenschaften gemäss der europäischen Norm EN 61591379 und Anhang V Teil B
-der Delegierten Verordnung (EU) Nr. 65/2014380 sowie deren Klassierung
+die Ergebnisse der Messungen des Energieverbrauchs und weiterer Eigenschaften gemäss der europäischen Norm EN 61591388 und Anhang V Teil B
+der Delegierten Verordnung (EU) Nr. 65/2014389 sowie deren Klassierung
 aufgrund der letztgenannten Verordnung;
 
 e.
@@ -10463,21 +10740,21 @@ Angabe des Energieverbrauchs und Kennzeichnung
 6.1
 
 Die Angabe des Energieverbrauchs und die Kennzeichnung sind mit Ausnahme der EU-Hoheitszeichen gemäss den Anhängen I–III der Delegierten
-Verordnung (EU) Nr. 65/2014381 vorzunehmen. Soweit EU-Hoheitszeichen
+Verordnung (EU) Nr. 65/2014390 vorzunehmen. Soweit EU-Hoheitszeichen
 in Übereinstimmung mit den Vorschriften der EU bereits angebracht sind,
 können sie belassen werden.
 
-379
-380
+388
+389
 
 Siehe Fussnote zu Ziff. 3.
 Delegierte Verordnung (EU) Nr. 65/2014 der Kommission vom 1. Oktober 2013 zur
 Ergänzung der Richtlinie 2010/30/EU des Europäischen Parlaments und des Rates im
 Hinblick auf die Energieverbrauchskennzeichnung von Haushaltsbacköfen und
 -dunstabzugshauben, Fassung gemäss ABl. L 29 vom 31.1.2014, S. 1.
-381 Siehe Fussnote zu Ziff. 5.
+390 Siehe Fussnote zu Ziff. 5.
 
-156
+160
 
 Energieverordnung
 
@@ -10486,7 +10763,7 @@ Energieverordnung
 6.2
 
 Es dürfen nur Geräte in Verkehr gebracht werden, die mit der Etikette 2, 3
-oder 4 gemäss Anhang I Ziffer 2 Buchstabe a Tabelle 2 der Delegierten Verordnung (EU) Nr. 65/2014382 gekennzeichnet sind.
+oder 4 gemäss Anhang I Ziffer 2 Buchstabe a Tabelle 2 der Delegierten Verordnung (EU) Nr. 65/2014391 gekennzeichnet sind.
 
 6.3
 
@@ -10545,16 +10822,16 @@ Geräte, die die Anforderungen nach den Ziffern 6.1 und 6.3 nicht erfüllen,
 dürfen ab dem 1. Januar 2018 nicht mehr in Verkehr gebracht werden. Geräte mit der Etikette 2 dürfen noch bis zum 31. Dezember 2019 abgegeben
 werden.
 
-382
+391
 
 Siehe Fussnote zu Ziff. 5.
 
-157
+161
 
 730.01
 7.7
 
-158
+162
 
 Energie im Allgemeinen
 
@@ -10566,7 +10843,7 @@ werden.
 
 Energieverordnung
 
-Anhang 2.25383
+Anhang 2.25392
 (Art. 7 Abs. 1 und 2, 11 Abs. 1 und 2)
 
 Anforderungen an die Energieeffizienz und an das
@@ -10583,7 +10860,7 @@ Warmwasser) mit einer Wärmenennleistung von ≤ 400 kW.
 1.2
 
 Ausgenommen sind Geräte gemäss Artikel 1 Absatz 2 der Verordnung (EU)
-Nr. 813/2013384.
+Nr. 813/2013393.
 
 2
 
@@ -10593,7 +10870,7 @@ Anforderungen an das Inverkehrbringen
 
 Raumheizgeräte und Kombiheizgeräte gemäss Ziffer 1.1 dürfen in Verkehr
 gebracht werden, wenn sie die Anforderungen gemäss Anhang II Ziffern 1
-Buchstabe a, 2 Buchstabe a und 3 der Verordnung (EU) Nr. 813/2013385 erfüllen.
+Buchstabe a, 2 Buchstabe a und 3 der Verordnung (EU) Nr. 813/2013394 erfüllen.
 
 2.2
 
@@ -10611,20 +10888,20 @@ gemäss Ziffer 1.1 nur noch in Verkehr gebracht werden, wenn sie die Anforderung
 
 Energietechnisches Prüfverfahren
 
-Die Messungen und Berechnungen zur Überprüfung der Einhaltung der Anforderungen werden anhand der in Anhang III der Verordnung (EU) Nr. 813/2013386
+Die Messungen und Berechnungen zur Überprüfung der Einhaltung der Anforderungen werden anhand der in Anhang III der Verordnung (EU) Nr. 813/2013395
 aufgeführten Vorgaben durchgeführt.
 
-383
+392
 
 Eingefügt durch Ziff. II Abs. 2 der V vom 22. Juni 2016, in Kraft seit 1. Aug. 2016
 (AS 2016 2479).
-384 Verordnung (EU) Nr. 813/2013 der Kommission vom 2. August 2013 zur Durchführung
+393 Verordnung (EU) Nr. 813/2013 der Kommission vom 2. August 2013 zur Durchführung
 der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates im Hinblick auf
 die Festlegung von Anforderungen an die umweltgerechte Gestaltung von Raumheizgeräten und Kombiheizgeräten, Fassung gemäss ABl. L 239 vom 6.9.2013, S. 136.
-385 Siehe Fussnote zu Ziff. 1.2.
-386 Siehe Fussnote zu Ziff. 1.2.
+394 Siehe Fussnote zu Ziff. 1.2.
+395 Siehe Fussnote zu Ziff. 1.2.
 
-159
+163
 
 730.01
 
@@ -10636,7 +10913,7 @@ Konformitätserklärung
 
 4.1
 
-Zur Konformitätsbewertung wird das Verfahren nach Artikel 8 der Richtlinie 2009/125/EG387 angewendet. Das in Anhang IV der Richtlinie beschriebene System der internen Entwurfskontrolle oder das in Anhang V der
+Zur Konformitätsbewertung wird das Verfahren nach Artikel 8 der Richtlinie 2009/125/EG396 angewendet. Das in Anhang IV der Richtlinie beschriebene System der internen Entwurfskontrolle oder das in Anhang V der
 Richtlinie beschriebene Managementsystem steht zur Auswahl.
 
 4.2
@@ -10662,9 +10939,9 @@ sind;
 b.
 
 Angaben über die wichtigsten Merkmale des Modells, insbesondere über
-Aspekte, die für den Energieverbrauch des Modells von besonderer
-Bedeutung sind wie Abmessungen, Inhalte und Besonderheiten; Informationen gemäss Anhang II Ziffer 5 Buchstabe b der Verordnung (EU)
-Nr. 813/2013388 sowie gegebenenfalls Zeichnungen des Modells;
+Aspekte, die für den Energieverbrauch des Modells von besonderer Bedeutung sind wie Abmessungen, Inhalte und Besonderheiten; Informationen
+gemäss Anhang II Ziffer 5 Buchstabe b der Verordnung (EU)
+Nr. 813/2013397 sowie gegebenenfalls Zeichnungen des Modells;
 
 c.
 
@@ -10679,14 +10956,14 @@ e.
 
 die Prüfberichte der Hersteller oder die durch Dritte erstellten Prüfberichte.
 
-387
+396
 
-Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates vom 21. Oktober
-2009 zur Schaffung eines Rahmens für die Festlegung von Anforderungen an die umweltgerechte Gestaltung energieverbrauchsrelevanter Produkte, Fassung gemäss ABl. L
-285 vom 31.10.2009, S. 10.
-388 Siehe Fussnote zu Ziff. 1.2.
+Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates vom 21. Oktober 2009 zur Schaffung eines Rahmens für die Festlegung von Anforderungen an die
+umweltgerechte Gestaltung energieverbrauchsrelevanter Produkte, Fassung gemäss
+ABl. L 285 vom 31.10.2009, S. 10.
+397 Siehe Fussnote zu Ziff. 1.2.
 
-160
+164
 
 Energieverordnung
 
@@ -10696,7 +10973,7 @@ Energieverordnung
 
 Angabe des Energieverbrauchs und Kennzeichnung
 
-Bei Geräten gemäss Artikel 1 der Delegierten Verordnung (EU) Nr. 811/2013389
+Bei Geräten gemäss Artikel 1 der Delegierten Verordnung (EU) Nr. 811/2013398
 gilt:
 a.
 
@@ -10717,7 +10994,7 @@ Delegierten Verordnung (EU) Nr. 811/2013.
 c.
 
 Die Angaben nach Anhang II Ziffer 5 Buchstabe c der Verordnung (EU)
-Nr. 813/2013390 sind dauerhaft auf dem Heizgerät anzubringen.
+Nr. 813/2013399 sind dauerhaft auf dem Heizgerät anzubringen.
 
 7
 
@@ -10741,7 +11018,7 @@ Geräte, die die ab dem 26. September 2018 neu geltenden Anforderungen an
 das Inverkehrbringen nicht erfüllen, dürfen ab diesem Datum nicht mehr in
 Verkehr gebracht werden. Sie dürfen längstens bis zum 31. März 2019 abgegeben werden.
 
-389
+398
 
 Delegierte Verordnung (EU) Nr. 811/2013 der Kommission vom 18. Februar 2013 zur
 Ergänzung der Richtlinie 2010/30/EU des Europäischen Parlaments und des Rates im
@@ -10749,15 +11026,15 @@ Hinblick auf die Energiekennzeichnung von Raumheizgeräten, Kombiheizgeräten, V
 Verbundanlagen aus Kombiheizgeräten, Temperaturreglern und Solareinrichtungen,
 ABl. L 239 vom 6.9.2013, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 518/2014,
 ABl. L 147 vom 17.5.2014, S. 1.
-390 Siehe Fussnote zu Ziff. 1.2.
+399 Siehe Fussnote zu Ziff. 1.2.
 
-161
+165
 
 730.01
 
 Energie im Allgemeinen
 
-Anhang 2.26391
+Anhang 2.26400
 (Art. 7 Abs. 1 und 2, 11 Abs. 1 und 2)
 
 Anforderungen an die Energieeffizienz und
@@ -10773,7 +11050,7 @@ Dieser Anhang gilt für Lüftungsanlagen.
 1.2
 
 Es gelten die Begriffsbestimmungen nach Artikel 2 der Verordnung (EU)
-Nr. 1253/2014392.
+Nr. 1253/2014401.
 
 1.3
 
@@ -10786,7 +11063,7 @@ Anforderungen an das Inverkehrbringen
 2.1
 
 Wohnraumlüftungsanlagen gemäss Ziffer 1.1 dürfen in Verkehr gebracht
-werden, wenn sie die Anforderungen gemäss Anhang II Ziffer 1 der Verordnung (EU) Nr. 1253/2014393 erfüllen.
+werden, wenn sie die Anforderungen gemäss Anhang II Ziffer 1 der Verordnung (EU) Nr. 1253/2014402 erfüllen.
 
 2.2
 
@@ -10812,19 +11089,19 @@ Energietechnisches Prüfverfahren
 
 Für Wohnraumlüftungsanlagen werden die Messungen und Berechnungen
 zur Überprüfung der Einhaltung der Anforderungen anhand der Vorgaben
-nach Anhang VIII der Verordnung (EU) Nr. 1253/2014394 durchgeführt.
+nach Anhang VIII der Verordnung (EU) Nr. 1253/2014403 durchgeführt.
 
-391
+400
 
 Eingefügt durch Ziff. II Abs. 2 der V vom 22. Juni 2016, in Kraft seit 1. Aug. 2016
 (AS 2016 2479).
-392 Verordnung (EU) Nr. 1253/2014 der Kommission vom 7. Juli 2014 zur Durchführung der
+401 Verordnung (EU) Nr. 1253/2014 der Kommission vom 7. Juli 2014 zur Durchführung der
 Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates hinsichtlich der Anforderungen an die umweltgerechte Gestaltung von Lüftungsanlagen, ABl. L 337 vom
 25.11.2014, S. 8.
-393 Siehe Fussnote zu Ziff. 1.1.
-394 Siehe Fussnote zu Ziff. 1.1.
+402 Siehe Fussnote zu Ziff. 1.1.
+403 Siehe Fussnote zu Ziff. 1.1.
 
-162
+166
 
 Energieverordnung
 
@@ -10840,7 +11117,7 @@ Konformitätserklärung
 
 4.1
 
-Zur Konformitätsbewertung wird das Verfahren nach Artikel 8 der Richtlinie 2009/125/EG395 angewendet. Das in Anhang IV der Richtlinie beschriebene System der internen Entwurfskontrolle oder das in Anhang V der
+Zur Konformitätsbewertung wird das Verfahren nach Artikel 8 der Richtlinie 2009/125/EG404 angewendet. Das in Anhang IV der Richtlinie beschriebene System der internen Entwurfskontrolle oder das in Anhang V der
 Richtlinie beschriebene Managementsystem steht zur Auswahl.
 
 4.2
@@ -10868,7 +11145,7 @@ b.
 Angaben über die wichtigsten Merkmale des Modells, insbesondere über
 Aspekte, die für den Energieverbrauch des Modells von besonderer Bedeutung sind wie Abmessungen, Inhalte und Besonderheiten, gegebenenfalls
 Zeichnungen des Modells sowie Informationen nach den Anhängen IV und
-V der Verordnung (EU) Nr. 1253/2014396;
+V der Verordnung (EU) Nr. 1253/2014405;
 
 c.
 
@@ -10883,14 +11160,14 @@ e.
 
 die Prüfberichte der Hersteller oder die durch Dritte erstellten Prüfberichte.
 
-395
+404
 
-Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates vom 21. Oktober
-2009 zur Schaffung eines Rahmens für die Festlegung von Anforderungen an die umweltgerechte Gestaltung energieverbrauchsrelevanter Produkte, ABl. L 285 vom
+Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates vom 21. Oktober 2009 zur Schaffung eines Rahmens für die Festlegung von Anforderungen an die
+umweltgerechte Gestaltung energieverbrauchsrelevanter Produkte, ABl. L 285 vom
 31.10.2009, S. 10.
-396 Siehe Fussnote zu Ziff. 1.1.
+405 Siehe Fussnote zu Ziff. 1.1.
 
-163
+167
 
 730.01
 
@@ -10903,7 +11180,7 @@ Angabe des Energieverbrauchs und Kennzeichnung
 6.1
 
 Die Angabe des Energieverbrauchs und die Kennzeichnung sind mit Ausnahme der EU-Hoheitszeichen gemäss den Anforderungen der Anhänge II–
-VIII der Delegierten Verordnung (EU) Nr. 1254/2014397 auszuführen. Soweit EU-Hoheitszeichen in Übereinstimmung mit den Vorschriften der EU
+VIII der Delegierten Verordnung (EU) Nr. 1254/2014406 auszuführen. Soweit EU-Hoheitszeichen in Übereinstimmung mit den Vorschriften der EU
 bereits angebracht sind, können sie belassen werden.
 
 6.2
@@ -10935,9 +11212,9 @@ Nichtwohnraumlüftungsanlagen, die die ab dem 1. Januar 2018 neu geltenden Anfor
 Datum nicht mehr in Verkehr gebracht werden. Sie dürfen längstens bis zum
 30. Juni 2018 abgegeben werden.
 
-397
+406
 
-164
+168
 
 Delegierte Verordnung (EU) Nr. 1254/2014 der Kommission vom 11. Juli 2014 zur
 Ergänzung der Richtlinie 2010/30/EU des Europäischen Parlaments und des Rates im
@@ -10947,7 +11224,7 @@ Energieverordnung
 
 730.01
 
-Anhang 2.27398
+Anhang 2.27407
 (Art. 7 Abs. 1, 10 Abs. 1–4, 11 Abs. 1 und 3 sowie 21a Abs. 1 Bst. c)
 
 Anforderungen an die Energieeffizienz und an das
@@ -10966,7 +11243,7 @@ Anforderungen an das Inverkehrbringen
 2.1
 
 Geräte nach Ziffer 1 dürfen in Verkehr gebracht werden, wenn sie die Anforderungen gemäss Anhang I Ziffer 1.2 der Verordnung (EU) Nr.
-66/2014399 erfüllen.
+66/2014408 erfüllen.
 
 2.2
 
@@ -10983,9 +11260,9 @@ Stufe gemäss Anhang I Ziffer 1.2 der Verordnung (EU) Nr. 66/2014.
 Energietechnisches Prüfverfahren
 
 Der Energieverbrauch und weitere Eigenschaften der in Ziffer 1 genannten Geräte
-werden nach dem Prüfverfahren gemäss der europäischen Norm EN 60350400 oder
+werden nach dem Prüfverfahren gemäss der europäischen Norm EN 60350409 oder
 einem anderen zuverlässigen, genauen und reproduzierbaren Messverfahren ermittelt, das dem anerkannten Stand der Messtechnik Rechnung trägt. Die festgelegten
-Prüftoleranzen sind im Anhang III Tabelle 7 der Verordnung (EU) Nr. 66/2014401
+Prüftoleranzen sind im Anhang III Tabelle 7 der Verordnung (EU) Nr. 66/2014410
 ersichtlich.
 
 4
@@ -10994,20 +11271,20 @@ Konformitätserklärung
 
 Die Konformitätserklärung muss folgende Angaben enthalten:
 
-398
+407
 
 Eingefügt durch Ziff. II Abs. 2 der V vom 22. Juni 2016, in Kraft seit 1. Aug. 2016
 (AS 2016 2479).
-399 Verordnung (EU) Nr. 66/2014 der Kommission vom 14. Januar 2014 zur Durchführung
+408 Verordnung (EU) Nr. 66/2014 der Kommission vom 14. Januar 2014 zur Durchführung
 der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates im Hinblick auf
 die Festlegung von Anforderungen an die umweltgerechte Gestaltung von Haushaltsbacköfen, -kochmulden und -dunstabzugshauben, Fassung gemäss ABl. L 29 vom
 31.1.2014, S. 33.
-400 Der Text der EN-Norm kann bezogen werden beim Verband für Elektro-, Energie- und
+409 Der Text der EN-Norm kann bezogen werden beim Verband für Elektro-, Energie- und
 Informationstechnik (Electrosuisse), Luppmenstr. 1, 8320 Fehraltorf;
 www.electrosuisse.ch
-401 Siehe Fussnote zu Ziff. 2.1.
+410 Siehe Fussnote zu Ziff. 2.1.
 
-165
+169
 
 730.01
 
@@ -11052,7 +11329,7 @@ die Gebrauchsanleitung;
 
 d.
 
-die Ergebnisse der Messungen des Energieverbrauchs und weiterer Eigenschaften gemäss der europäischen Norm EN 60350402;
+die Ergebnisse der Messungen des Energieverbrauchs und weiterer Eigenschaften gemäss der europäischen Norm EN 60350411;
 
 e.
 
@@ -11079,32 +11356,32 @@ Verkehr gebracht werden. Sie dürfen längstens bis zum 31. Januar 2018 abgegebe
 Geräte, die die ab 1. Februar 2019 neu geltenden Anforderungen an das
 Inverkehrbringen nicht erfüllen, dürfen ab diesem Datum nicht mehr in Verkehr gebracht werden. Sie dürfen längstens bis zum 31. Januar 2020 abgegeben werden.
 
-402
+411
 
-166
+170
 
 Siehe Fussnote zu Ziff. 3.
 
 Energieverordnung
 
 730.01
-Anhang 3.1 und 3.2403
+Anhang 3.1 und 3.2412
 
-403
+412
 
 Heute: Anhänge 2.4 und 2.5
 
-167
+171
 
 730.01
 
 Energie im Allgemeinen
 
-Anhang 3.3404
+Anhang 3.3413
 
-404
+413
 
-168
+172
 
 Eingefügt durch Ziff. II Abs. 1 der V vom 7. Dez. 2001 (AS 2002 181). Aufgehoben
 durch Art. 30 Bst. c hiervor.
@@ -11112,7 +11389,7 @@ durch Art. 30 Bst. c hiervor.
 Energieverordnung
 
 730.01
-Anhang 3.3bis405
+Anhang 3.3bis414
 (Art. 7 Abs. 1 und 2, 11 Abs. 1 und 2)
 
 Angabe des spezifischen Energieverbrauchs und weiterer
@@ -11133,7 +11410,7 @@ Endbenutzerinnen und Endbenutzer vermarktet werden.
 
 1.2
 
-Er gilt nicht für Geräte gemäss Artikel 1 Absatz 2 der Delegierten Verordnung (EU) Nr. 874/2012406.
+Er gilt nicht für Geräte gemäss Artikel 1 Absatz 2 der Delegierten Verordnung (EU) Nr. 874/2012415.
 
 2
 
@@ -11144,7 +11421,7 @@ Angaben und Kennzeichnung
 Die Angabe des Energieverbrauchs und weiterer Geräteeigenschaften sowie
 die Kennzeichnung sind mit Ausnahme der EU-Hoheitszeichen gemäss den
 Anhängen I–IV, VI und VII der delegierten Verordnung (EU)
-Nr. 874/2012407 auszuführen. Soweit EU-Hoheitszeichen in Übereinstimmung mit den Vorschriften der EU bereits angebracht sind, können sie belassen werden.
+Nr. 874/2012416 auszuführen. Soweit EU-Hoheitszeichen in Übereinstimmung mit den Vorschriften der EU bereits angebracht sind, können sie belassen werden.
 
 2.2
 
@@ -11156,22 +11433,20 @@ Energieetikette abgebildet werden.
 
 Alternativ zu Ziffer 2.2 kann auch die Energieeffizienzklasse in Weiss auf
 einem Pfeil dargestellt werden, der die gleiche Form und Farbe hat wie die
-entsprechende Energieeffizienzklasse auf der Etikette; es ist die gleiche
-Zeichengrösse wie für die Preisangabe zu verwenden. Bei Leuchten gelten
-folgende Besonderheiten:
+entsprechende Energieeffizienzklasse auf der Etikette; es ist die gleiche Zeichengrösse wie für die Preisangabe zu verwenden. Bei Leuchten gelten folgende Besonderheiten:
 
-405
+414
 
 Eingefügt durch Ziff. II Abs. 2 der V vom 23. Okt. 2013 (AS 2013 3631). Bereinigt
 gemäss Ziff. II Abs. 1 der V vom 22. Juni 2016, in Kraft seit 1. Aug. 2016
 (AS 2016 2479).
-406 Delegierte Verordnung (EU) Nr. 874/2012 der Kommission vom 12. Juli 2012 zur Ergänzung der Richtlinie 2010/30/EU des Europäischen Parlaments und des Rates im Hinblick
+415 Delegierte Verordnung (EU) Nr. 874/2012 der Kommission vom 12. Juli 2012 zur Ergänzung der Richtlinie 2010/30/EU des Europäischen Parlaments und des Rates im Hinblick
 auf die Energieverbrauchskennzeichnung von elektrischen Lampen und Leuchten,
 ABl. L 258 vom 26.9.2012, S. 1; zuletzt geändert durch die Delegierte Verordnung (EU)
 Nr. 518/2014, ABl. L 147 vom 17.5.2014, S. 1.
-407 Siehe Fussnote zu Ziffer 1.2.
+416 Siehe Fussnote zu Ziffer 1.2.
 
-169
+173
 
 730.01
 
@@ -11191,14 +11466,14 @@ die tiefste Effizienzklasse, getrennt durch einen Bindestrich, abzubilden.
 2.4
 
 Die Angaben für den Internetverkauf richten sich nach Anhang VIII der
-Delegierten Verordnung (EU) Nr. 874/2012408.
+Delegierten Verordnung (EU) Nr. 874/2012417.
 
 3
 
 Energietechnisches Prüfverfahren
 
 Der Energieverbrauch und die weiteren Eigenschaften der in Ziffer 1 genannten
-Geräte werden gemäss der delegierten Verordnung (EU) Nr. 874/2012409 gemessen.
+Geräte werden gemäss der delegierten Verordnung (EU) Nr. 874/2012418 gemessen.
 
 4
 
@@ -11214,10 +11489,10 @@ zum 31. Dezember 2015 abgegeben werden.
 Geräte nach Ziffer 1, welche bis zum 31. Dezember 2013 keine Anforderungen an die Angabe des Energieverbrauchs und die Kennzeichnung erfüllen mussten, dürfen bis zum 31. Dezember 2014 in Verkehr gebracht
 und bis zum 31. Dezember 2015 abgegeben werden.
 
-408
-409
+417
+418
 
-170
+174
 
 Siehe Fussnote zu Ziff. 1.2.
 Siehe Fussnote zu Ziffer 1.2.
@@ -11225,261 +11500,13 @@ Siehe Fussnote zu Ziffer 1.2.
 Energieverordnung
 
 730.01
-Anhang 3.4410
+Anhang 3.4419
 
-410
+419
 
 Eingefügt durch Ziff. II Abs. 1 der V vom 7. Dez. 2001 (AS 2002 181). Aufgehoben
 durch Ziff. II Abs. 3 der V vom 25. Juni 2014, mit Wirkung seit 1. Aug. 2014
 (AS 2014 2193).
-
-171
-
-730.01
-
-Energie im Allgemeinen
-
-Anhang 3.5411
-
-411
-
-172
-
-Heute: Anhang 2.6
-
-730.01
-
-Energieverordnung
-
-Anhang 3.6412
-(Art. 7 Abs. 1 und 2, 11 Abs. 1 und 2)
-
-Angaben des Energieverbrauchs und der CO2-Emissionen
-von neuen Personenwagen
-1
-
-Geltungsbereich
-
-Dieser Anhang gilt für serienmässig hergestellte neue Personenwagen im Sinne von
-Artikel 11 Absatz 2 Buchstabe a der Verordnung vom 19. Juni 1995413 über die
-technischen Anforderungen an Strassenfahrzeuge (VTS), die nicht mehr als 2000
-Kilometer Fahrleistung aufweisen.
-
-2
-2.1
-
-Energieetikette
-Kennzeichnungspflicht
-
-2.1.1
-
-Wer einen neuen Personenwagen anbietet, muss ihn mit der Energieetikette
-kennzeichnen.
-
-2.1.2
-
-Die Energieetikette muss im Zeitpunkt des Anbietens gut sichtbar und lesbar
-am Personenwagen oder in dessen unmittelbarer Nähe angebracht werden.
-Sie ist in den Amtssprachen des Ortes abzufassen, an dem der Personenwagen angeboten wird.
-
-2.2
-
-Inhalt der Energieetikette
-
-2.2.1
-
-Die Energieetikette muss folgende Angaben enthalten:
-a. Marke und Typ des Personenwagens;
-b. Art des benötigten Energieträgers;
-c. Getriebeart, Anzahl Gänge oder Stufen und Schaltmodus;
-d. Leergewicht nach Artikel 7 Absatz 1 VTS;
-e. Klassierung nach Euro-Abgasstufe gemäss der Richtlinie 70/220/EWG
-des Rates vom 20. März 1970414 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Massnahmen gegen die Verunreinigung
-der Luft durch Emissionen von Kraftfahrzeugen und nach der Verordnung (EG) Nr. 715/2007 des Europäischen Parlaments und des Rates
-vom 20. Juni 2007415 über die Typgenehmigung von Kraftfahrzeugen
-hinsichtlich der Emissionen von leichten Personenkraftwagen und
-
-412
-
-Eingefügt durch Ziff. II Abs. 2 der V vom 4. Sept. 2002 (AS 2002 3005). Fassung gemäss
-Ziff. II der V vom 10. Juni 2011 (AS 2011 3477). Bereinigt gemäss Ziff. II Abs. 1 der V
-vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3631).
-413 SR 741.41
-414 ABl. L 76 vom 6.4.1970, S. 1; zuletzt geändert durch Richtlinie 2006/96/EG, ABl. L 363
-vom 20.12.2006, S. 81.
-415 ABl. L 171 vom 29.6.2007, S. 1; zuletzt geändert durch die Verordnung (EG)
-Nr. 595/2009, ABl. L 188 vom 18.07.2009, S. 1.
-
-173
-
-730.01
-
-Energie im Allgemeinen
-
-f.
-g.
-h.
-i.
-j.
-
-Nutzfahrzeugen (Euro 5 und Euro 6) und über den Zugang zu Reparatur- und Wartungsinformationen für Fahrzeuge;
-Energieverbrauch nach Ziffer 2.5;
-CO2-Emissionen nach Ziffer 2.6;
-Einteilung des Personenwagens in die Energieeffizienz-Kategorien
-A–G nach Ziffer 2.9;
-Gültigkeitsdauer der Energieetikette.
-Typengenehmigungsnummer;
-
-2.2.2
-
-Die Angaben auf der Energieetikette richten sich nach den in der Typengenehmigung erhobenen Daten. Bei den erhobenen Daten sind insbesondere
-Differenzierungen nach Getriebeart, nach Gang- oder Stufenzahl und nach
-Schaltmodus vorzunehmen.
-
-2.2.3
-
-Liegt keine Typengenehmigung vor oder liegen bei Mehrstoff-Motoren nicht
-zu allen Treibstoffen Daten vor, so sind die für die Angaben auf der Energieetikette benötigten Daten von der zuständigen Prüfstelle gemäss Anhang
-2 der Verordnung vom 19. Juni 1995416 über die Typengenehmigung von
-Strassenfahrzeugen (TGV) zu beziehen.
-
-2.2.4
-
-Sind die Angaben nach den Buchstaben b und d der Ziffer 2.2.1 bereits
-anderweitig gut sichtbar dargestellt, so kann in einer vereinfachten Variante
-der Energieetikette auf die Darstellung der Buchstaben a–e dieser Ziffer verzichtet werden.
-
-2.3
-
-Angaben aus der Energieetikette in der Werbung und
-in Listen
-
-Angaben nach den Ziffern 2.5–2.7 und 2.9 müssen auch in der Werbung sowie in
-Preislisten und Listen mit technischen Informationen aufgeführt sein. Sie müssen
-klar abgegrenzt und gut lesbar dargestellt sein.
-
-2.4
-
-Messverfahren
-
-Der Energieverbrauch und die CO2-Emissionen der Personenwagen müssen nach
-Artikel 97 Absatz 5 VTS gemessen werden.
-
-2.5
-
-Energieverbrauch
-
-2.5.1
-
-Der Energieverbrauch von Personenwagen ist in der gebräuchlichen Einheit
-(Liter, Kubikmeter oder Kilowattstunden) pro 100 Kilometer anzugeben.
-
-2.5.2
-
-Bei Personenwagen, die nicht mit Benzin betrieben werden, ist zusätzlich
-das Benzinäquivalent pro 100 Kilometer aufzuführen.
-
-416
-
-174
-
-SR 741.511
-
-730.01
-
-Energieverordnung
-
-2.6
-
-CO2-Emissionen
-
-2.6.1
-
-Die CO2-Emissionen sind in Gramm pro Kilometer anzugeben. Als Vergleichswert ist der Durchschnittswert der CO2-Emissionen aller immatrikulierten Neuwagen anzugeben.
-
-2.6.2
-
-Immatrikulierte Neuwagen sind typengenehmigte Personenwagen, die ihren
-Energieverbrauch ausweisen müssen, die ab 1. Juni des Vorjahres erstmals
-in Verkehr gesetzt wurden und die zu diesem Zeitpunkt nicht mehr als 2000
-Kilometer Fahrleistung aufwiesen.
-
-2.6.3
-
-Bei Personenwagen, die für die Verwendung von in der Schweiz flächendeckend angebotenen Gemischen aus fossilen und biogenen Treibstoffen typengenehmigt sind, sind die gesamten CO2-Emissionen und, als klimarelevant, der fossile Anteil anzugeben.
-
-2.6.4
-
-Bei elektrisch angetriebenen Personenwagen, deren Batterien über das
-Stromnetz aufgeladen werden können, müssen zusätzlich zu den Emissionsdaten der Typengenehmigung die bei der Stromproduktion entstehenden
-CO2-Emissionen berücksichtigt werden.
-
-2.7
-
-Energieeffizienz
-
-2.7.1
-
-Die Energieeffizienz eines Personenwagens ist mit Hilfe der Bewertungszahl
-zu bestimmen.
-
-2.7.2
-
-Die Bewertungszahl errechnet sich zu 70 Prozent aus dem absoluten Energieverbrauch und zu 30 Prozent aus der relativen Energieeffizienz. Der absolute Energieverbrauch bezieht sich auf die Primärenergie und wird in Primärenergie-Benzinäquivalenten angegeben. Die relative Energieeffizienz ist
-der Quotient aus absolutem Energieverbrauch und Leergewicht.
-
-2.7.3
-
-Die Bewertungszahl (BWZ) wird nach der folgenden Formel berechnet:
-
-BWZi  (1  r )  Ei 'r  EEi '  5 100
-Wobei:
-
-r:
-
-Relativierungsparameter 0.30
-
-E i ' : normierter absoluter Energieverbrauch des Fahrzeugs i in
-
-Liter Primärenergie-Benzinäquivalent pro 100 Kilometer;
-
-EE i : normierte relative Energieeffizienz des Fahrzeugs i.
-
-Ei ' 
-
-Ei  E
-
-EEi ' 
-
-E
-
-, wobei
-
-EEi  E E
-
- EE
-
-E
-
-, wobei
-
-1 n
-1 n
-2
-Ei und  E   ( Ei  E ) 2
-
-n i 1
-n i 1
-EE i 
-
-Ei
-mi
-
-, EE 
-
-1 n
- EEi
-n i 1
 
 175
 
@@ -11487,89 +11514,186 @@ n i 1
 
 Energie im Allgemeinen
 
-2
-und  EE 
+Anhang 3.5420
 
-1 n
- ( EEi  E E )2
-n i 1
-
-Wobei: Ei:
-
-absoluter Energieverbrauch des Fahrzeugs i in Liter
-Primärenergie-Benzinäquivalent pro 100 Kilometer;
-Ē:
-Mittelwert des absoluten Energieverbrauchs;
-σ:
-Standardabweichung (Streuungsmass);
-n:
-Anzahl angebotene Fahrzeugtypen;
-EEi: relative Energieeffizienz des Fahrzeugs i;
-EE
-¯¯ : Mittelwert der relativen Energieeffizienz;
-mi: Fahrzeugleergewicht in kg nach Artikel 7 Absatz 1 VTS.
-
-2.7.4
-
-Die Bewertungszahl wird auf die zweite Stelle nach dem Komma gerundet.
-
-2.7.5
-
-Sind unter derselben Typengenehmigungsnummer und Getriebeart mehrere
-Modellversionen eines Personenwagens aufgeführt, so wird die Energieeffizienz auf der Grundlage des Fahrzeugmodells mit dem höchsten Leergewicht ermittelt.
-
-2.8
-
-Personenwagen mit mehreren Energieträgern
-
-2.8.1
-
-Bei Personenwagen mit Mehrstoff-Motoren, die gemäss Typengenehmigung
-mit verschiedenen Energieträgern betrieben werden können, die in der
-Schweiz flächendeckend angeboten werden, erfolgt die Angabe zur CO2Emission und die Berechnung des Benzinäquivalents sowie der Energieeffizienz anhand des Energieträgers mit dem tiefsten PrimärenergieBenzinäquivalent.
-
-2.8.2
-
-Bei Personenwagen, die gemäss Typengenehmigung teilweise elektrisch
-angetrieben werden und deren Batterien über das Stromnetz aufgeladen werden können, erfolgt die Berechnung des Benzinäquivalents sowie der Energieeffizienz anhand der Summe aus Strom- und Treibstoffverbrauch.
-
-2.9
-
-Einteilung der Personenwagen
-in die Energieeffizienz-Kategorien
-
-2.9.1
-
-Die Personenwagen sind entsprechend ihrer Energieeffizienz in die Energieeffizienz-Kategorien A–G einzuteilen.
-
-2.9.2
-
-Für die Festlegung der Grenzen der Energieeffizienz-Kategorien A–G werden sämtliche angebotenen Fahrzeugtypen entsprechend ihrer Bewertungszahl in aufsteigender Reihe geordnet und gleichmässig in sieben Sektoren
-aufgeteilt. Die oberen Kategoriengrenzen der Energieeffizienz-Kategorien A–F bestimmen sich nach der Bewertungszahl des letzten im entsprechenden Sektor aufgeführten Fahrzeugtyps.
+420
 
 176
+
+Heute: Anhang 2.6
+
+730.01
+
+Energieverordnung
+
+Anhang 3.6421
+(Art. 7 Abs. 1 und 2, 11 Abs. 1 und 2)
+
+Angaben des Energieverbrauchs und Kennzeichnung
+von Fahrzeugen
+1
+
+Geltungsbereich
+
+Dieser Anhang gilt für serienmässig hergestellte Personenwagen im Sinne von
+Artikel 11 Absatz 2 Buchstabe a der Verordnung vom 19. Juni 1995422 über die
+technischen Anforderungen an Strassenfahrzeuge (VTS).
+
+2
+
+Kennzeichnungspflicht und freiwillige Kennzeichnung
+
+2.1
+
+Wer einen serienmässig hergestellten Personenwagen, der nicht mehr als
+2000 Kilometer Fahrleistung aufweist (neuer Personenwagen), gemäss Artikel 1 Buchstabe p oder q EnV in Verkehr bringt oder abgibt, muss ihn mit
+der Energieetikette oder mit Angaben aus der Energieetikette kennzeichnen.
+
+2.2
+
+Wer einen Personenwagen mit mehr als 2000 Kilometern Fahrleistung in
+Verkehr bringt oder abgibt und diesen mit der Energieetikette oder mit Angaben aus der Energieetikette kennzeichnet, muss die zum Zeitpunkt der
+Kennzeichnung gültigen Angaben verwenden.
+
+3
+
+Kennzeichnung in Verkaufsstellen und an Ausstellungen
+
+3.1
+
+Wer neue Personenwagen in Verkaufsstellen oder an Ausstellungen ausstellt, muss sie mit der Energieetikette kennzeichnen.
+
+3.2
+
+Die Energieetikette muss gut sichtbar und lesbar am Personenwagen oder in
+dessen unmittelbarer Nähe angebracht werden. Sie muss mindestens gleich
+gut sicht- und lesbar platziert sein wie allfällige Informationen zu Preis und
+Ausstattung des Personenwagens.
+
+3.3
+
+Sie ist in einer schweizerischen Amtssprache abzufassen.
+
+3.4
+
+Wird die Energieetikette in elektronischer Form dargestellt, so gelten zusätzlich die folgenden Vorgaben:
+a. Die Energieetikette erscheint als Grundeinstellung. Sie darf nicht durch
+einen Stand-by-Modus, einen Bildschirmschoner oder auf eine andere
+Art ausgeblendet werden.
+b. Sind noch andere Informationen zum Personenwagen elektronisch abrufbar, so wechselt die Einstellung nach 20 Sekunden automatisch auf
+die Grundeinstellung zurück.
+
+421
+
+Eingefügt durch Ziff. II Abs. 2 der V vom 4. Sept. 2002 (AS 2002 3005). Fassung gemäss
+Ziff. II der V vom 22. Juni 2016, in Kraft seit 1. Jan. 2017 (AS 2016 2479).
+422 SR 741.41
+
+177
+
+730.01
+
+Energie im Allgemeinen
+
+c.
+
+Die Energieetikette muss von jeder Einstellung auf dem Bildschirm direkt aufrufbar sein.
+
+3.5
+
+An nicht öffentlich zugänglichen Ausstellungstagen gilt die Kennzeichnungspflicht nicht.
+
+3.6
+
+In Verkaufsstellen muss ein Hinweis auf die Internetplattform des Bundesamts für Energie (BFE) für den Bereich der Energieeffizienz von Fahrzeugen gut sichtbar platziert werden. Das BFE stellt diese Hinweise kostenlos
+zur Verfügung.
+
+3.7
+
+Die Listen nach Artikel 22b Absatz 3 müssen in der Verkaufsstelle eingesehen werden können. Werden sie in gedruckter Form aufgelegt, müssen sie
+mindestens halbjährlich aktualisiert werden. Eine Liste in gedruckter Form
+kann beim BFE kostenlos bestellt werden.
+
+3.8
+
+Inhalt der Energieetikette
+
+3.8.1
+
+Die Energieetikette enthält folgende Angaben:
+a. Marke und Typ des Personenwagens;
+b. Art des benötigten Energieträgers;
+c. Getriebeart, Anzahl Gänge oder Stufen und Schaltmodus;
+d. Leergewicht nach Artikel 7 Absatz 1 VTS;
+e. Klassierung nach Euro-Abgasstufe gemäss der Richtlinie
+70/220/EWG423 oder nach der Verordnung (EG) Nr. 715/2007424;
+f. Energieverbrauch nach Ziffer 8.1;
+g. CO2-Emissionen nach Ziffer 8.2;
+h. Einteilung des Personenwagens in die Energieeffizienz-Kategorie nach
+Ziffer 8.3;
+i. CO2-Emissionen aus der Treibstoff- und/oder der Strombereitstellung;
+j. Gültigkeitsdauer der Energieetikette;
+k. Typengenehmigungsnummer sofern vorhanden.
+
+3.8.2
+
+Sind die Angaben nach den Buchstaben b und d der Ziffer 3.8.1 bereits
+anderweitig gut sichtbar dargestellt, so kann die vereinfachte Variante der
+Energieetikette nach Ziffer 10.2 verwendet werden.
+
+423
+
+Richtlinie 70/220/EWG des Rates vom 20. März 1970 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Massnahmen gegen die Verunreinigung der Luft durch
+Emissionen von Kraftfahrzeugen, ABl. L 76 vom 6.4.1970, S. 1; zuletzt geändert durch
+die Richtlinie 2006/96/EG, ABl. L 363 vom 20.12.2006, S. 81.
+424 Verordnung (EG) Nr. 715/2007 des Europäischen Parlaments und des Rates vom 20. Juni
+2007 über die Typgenehmigung von Kraftfahrzeugen hinsichtlich der Emissionen von
+leichten Personenkraftwagen und Nutzfahrzeugen (Euro 5 und Euro 6) und über den Zugang zu Reparatur- und Wartungsinformationen für Fahrzeuge, ABl. L 171 vom
+29.6.2007, S. 1; zuletzt geändert durch die Verordnung (EG) Nr. 595/2009, ABl. L 188
+vom 18.07.2009, S. 1.
+
+178
 
 Energieverordnung
 
 730.01
 
-2.9.3
+3.8.3
 
-Angebotene Fahrzeugtypen sind typengenehmigte Personenwagen, die
-innerhalb der zwei Jahre vor dem 31. Mai des laufenden Jahres erstmals hätten zugelassen werden können. Fahrzeuge, die ihren Energieverbrauch nach
-Artikel 97 Absatz 4 VTS nicht ausweisen müssen, gelten nicht als angebotene Fahrzeugtypen.
+Liegt eine schweizerische Typengenehmigung oder ein schweizerisches
+Datenblatt nach Artikel 2 der Verordnung vom 19. Juni 1995425 über die
+Typengenehmigung von Strassenfahrzeugen (TGV) vor, so sind die in der
+Typengenehmigung oder auf dem Datenblatt enthaltenen Daten zum Erstellen der Energieetikette zu verwenden.
 
-3
-3.1
+3.8.4
 
-Anforderungen an die Darstellung
-Grundvariante (Figuren 1–6)
+Liegt keine schweizerische Typengenehmigung und kein schweizerisches
+Datenblatt vor oder liegen bei Mehrstoff-Motoren nicht zu allen Treibstoffen
+Daten vor, so sind die für die Angaben auf der Energieetikette benötigten
+Daten der Übereinstimmungsbescheinigung nach Artikel 18 der Richtlinie
+2007/46/EG426 zu entnehmen.
 
-3.1.1
+3.8.5
 
-Die Darstellung erfolgt im Format DIN A4.
+Liegt auch keine Übereinstimmungsbescheinigung vor, so sind die Daten
+von der zuständigen Prüfstelle gemäss Anhang 2 der TGV zu beziehen.
 
-3.1.2
+3.8.6
+
+Liegt für einen Personenwagen noch keine schweizerische Typengenehmigung, kein schweizerisches Datenblatt und keine Übereinstimmungsbescheinigung vor, können provisorische Werte verwendet werden. Die provisorischen Werte sind als solche zu kennzeichnen und umgehend durch die
+definitiven Werte zu ersetzen, sobald diese vorliegen.
+
+3.9
+
+Form der Energieetikette
+
+3.9.1
+
+In gedruckter Form muss die Energieetikette in folgenden Grössen dargestellt werden:
+a. Grundvariante im Format 297 mm × 210 mm (DIN-A4-Hochformat);
+b. vereinfachte Variante im Format 140 mm × 180 mm.
+
+3.9.2
 
 Der Schrifttyp ist Arial und die minimalen Schriftgrössen (SG) betragen:
 a. Haupttitel: SG 30;
@@ -11578,7 +11702,29 @@ c. Marke, Typ: SG 14;
 d. Text und weitere Angaben: SG 12;
 e. Hinweise: SG 10.
 
-3.1.3
+3.9.3
+
+Bildschirme, auf denen die Energieetikette in elektronischer Form dargestellt
+wird, müssen mindestens folgende Diagonale aufweisen:
+a. 9,7 Zoll (Hochformat): für die Grundvariante;
+b. 7 Zoll (Querformat) oder 9.7 Zoll (Hochformat): für die vereinfachte
+Variante.
+
+425
+426
+
+SR 741.511
+Richtlinie 2007/46/EG des europäischen Parlaments und des Rates vom
+5. September 2007 zur Schaffung eines Rahmens für die Genehmigung von Kraftfahrzeugen und Fahrzeuganhängern sowie von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge, ABl. L 263, S. 1 vom 9.10.2007; zuletzt geändert
+durch die Verordnung (EU) Nr. 2015/758, ABl. L 123 vom 19.5.2015, S. 77.
+
+179
+
+730.01
+
+Energie im Allgemeinen
+
+3.9.4
 
 Für die Darstellung der Angaben auf der Energieetikette sind folgende
 Farben vorgegeben:
@@ -11588,57 +11734,259 @@ X0X0); B hellgrün (CMYK-Code 70X0); C gelbgrün (CMYK-Code
 30X0); D gelb (CMYK-Code 00X0); E gelborange (CMYK-Code
 03X0); F orange (CMYK-Code 07X0); G rot (CMYK-Code 0XX0).
 
-3.1.4
+3.10
 
-Die übrigen Angaben werden je nach Fahrzeugtyp gemäss Figuren 1–6
-dargestellt.
+Online-Tool
+Das BFE stellt ein Online-Tool zum Erstellen der Energieetikette zur Verfügung.
 
-177
+4
 
-730.01
+Kennzeichnung im Internet
 
-Energie im Allgemeinen
+4.1
 
-Figur 1
-Benzinfahrzeuge
+Neue Personenwagen, die über das Internet in Verkehr gebracht oder abgegeben werden, müssen mit den Angaben aus der Energieetikette gemäss Ziffer 3.8.1 Buchstaben f–i gekennzeichnet werden.
 
-178
+4.2
 
-Energieverordnung
+Für die Angaben aus der Energieetikette ist mindestens dieselbe Schriftgrösse zu verwenden wie für technische Informationen und Angaben zur Ausstattung.
 
-730.01
+5
 
-Figur 2
-Dieselfahrzeuge oder Fahrzeuge, die mit Autogas (LPG)
-betrieben werden können
+Kennzeichnung in Preislisten
 
-179
+5.1
 
-730.01
+Wer für neue Personenwagen Preislisten zur Verfügung stellt, muss darin die
+einzelnen Personenwagen mit den Angaben aus der Energieetikette gemäss
+Ziffer 3.8.1 Buchstaben f–i kennzeichnen.
 
-Energie im Allgemeinen
+5.2
 
-Figur 3
-Gasfahrzeuge
+Für die Angaben aus der Energieetikette ist mindestens dieselbe Schriftgrösse zu verwenden wie für technische Informationen und Angaben zur Ausstattung.
+
+5.3
+
+Gelten Preise oder weitere Angaben für verschiedene Versionen eines Personenwagens, so können die Angaben gemäss Ziffer 3.8.1 Buchstaben f–i
+als Bandbreite für sämtliche Versionen angegeben werden.
+
+6
+
+Kennzeichnung in der Werbung
+
+6.1
+
+Wer neue Personenwagen in Druckerzeugnissen und in visuell-elektronischen Medien unter Angabe einer Motorisierungsvariante, weiterer technischer Merkmale oder eines Preises bewirbt, muss die beworbenen Modellvarianten mit den Angaben aus der Energieetikette gemäss Ziffer 3.8.1
+Buchstaben f–i kennzeichnen.
+
+6.2
+
+Die Angaben müssen gut lesbar dargestellt werden.
 
 180
 
-Energieverordnung
-
 730.01
 
-Figur 4
-Fahrzeuge, die mit dem Treibstoffgemisch E85 betrieben
-werden können
+Energieverordnung
 
+7
+
+Bestimmung der Energieeffizienz
+
+7.1
+
+Die Energieeffizienz eines Personenwagens ist mit Hilfe der Bewertungszahl
+(BWZ) zu bestimmen.
+
+7.2
+
+Die BWZ errechnet sich zu 70 Prozent aus dem absoluten Energieverbrauch
+und zu 30 Prozent aus dem relativen Energieverbrauch. Der absolute Energieverbrauch bezieht sich auf die Primärenergie und wird in PrimärenergieBenzinäquivalenten angegeben. Der relative Energieverbrauch ist der Quotient aus absolutem Energieverbrauch und Leergewicht.
+
+7.3
+
+Die BWZ eines Personenwagens wird nach der folgenden Formel berechnet:
+′
+
+= { (1 − ) ∙ ′ + ∙
+Wobei: r:
+
++ 5} ∙ 100
+
+Relativierungsparameter 0.30
+
+E':
+
+normierter absoluter Energieverbrauch des Personenwagens
+in Liter Primärenergie-Benzinäquivalent pro 100 Kilometer;
+
+EE': normierter relativer Energieverbrauch des Personenwagens.
+′
+
+−
+
+=
+
+=
+
+, wobei
+
+1
+
+2
+
+und
+
+−
+
+=
+
+=
+
+, wobei
+
+1
+
+(
+
+− )2
+
+=1
+
+=1
+
+′
+
+=
+
+,
+
+=
+
+1
+=1
+
+2
+
+und
+
+=
+
+1
+
+(
+
+−
+
+)2
+
+=1
+
+Wobei: E:
+
+absoluter Energieverbrauch des Personenwagens in Liter
+Primärenergie-Benzinäquivalent pro 100 Kilometer;
+
+Ē:
+
+Mittelwert des absoluten Energieverbrauchs der aktuellen
+Fahrzeugtypen;
+
+σE :
+
+Standardabweichung (Streuungsmass) des absoluten Energieverbrauchs der aktuellen Fahrzeugtypen;
+
+EE:
+
+relativer Energieverbrauch des Personenwagens;
+
+EE
+¯¯ :
+
+Mittelwert des relativen Energieverbrauchs der aktuellen
+Fahrzeugtypen;
+
+σEE: Standardabweichung (Streuungsmass) des relativen Energieverbrauchs der aktuellen Fahrzeugtypen;
+m:
+
+Leergewicht des Personenwagens nach Artikel 7 Absatz 1
+VTS in kg.
 181
 
 730.01
 
 Energie im Allgemeinen
 
-Figur 5
-Fahrzeuge, die ausschliesslich elektrisch angetrieben werden
+n:
+
+Anzahl aktuelle Fahrzeugtypen;
+
+7.4
+
+Die Bewertungszahl wird auf die zweite Stelle nach dem Komma gerundet.
+
+7.5
+
+Sind unter derselben Typengenehmigungsnummer und Getriebeart mehrere
+Modellversionen eines Personenwagens aufgeführt, so wird die Energieeffizienz auf der Grundlage der Modellversion mit dem höchsten Leergewicht ermittelt.
+
+8
+
+Anforderungen an die Angaben zum Energieverbrauch, zu den
+CO2-Emissionen und zur Energieeffizienz-Kategorie
+
+8.1
+
+Energieverbrauch
+
+8.1.1
+
+Der Energieverbrauch von Personenwagen bemisst sich nach Artikel 97
+Absatz 5 VTS. Er ist in der gebräuchlichen Einheit (Liter, Kubikmeter, Kilowattstunden oder Kilogramm) pro 100 Kilometer (l/100 km, m3/100 km,
+kWh/100 km, kg/100 km) anzugeben.
+
+8.1.2
+
+Bei Personenwagen, die nicht mit Benzin betrieben werden, ist zusätzlich
+das Benzinäquivalent pro 100 Kilometer aufzuführen.
+
+8.2
+
+CO2-Emissionen
+
+8.2.1
+
+Die CO2-Emissionen bemessen sich nach Artikel 97 Absatz 5 VTS. Sie sind
+in Gramm pro Kilometer anzugeben. Als Vergleichswert ist der Durchschnittswert der CO2-Emissionen aller immatrikulierten Neuwagen anzugeben (Durchschnitt aller immatrikulierten Neuwagen x g/km).
+
+8.2.2
+
+Als immatrikulierte Neuwagen gelten typengenehmigte Personenwagen, die
+ihren Energieverbrauch ausweisen müssen (vgl. Art. 97 Abs. 4 VTS) und die
+innerhalb eines Jahres vor dem 31. Mai des Vorjahres zugelassen wurden.
+
+8.2.3
+
+Bei Personenwagen, die für die Verwendung von in der Schweiz flächendeckend angebotenen Gemischen aus fossilen und biogenen Treibstoffen typengenehmigt sind, sind die gesamten CO2-Emissionen und, als klimarelevant, der fossile Anteil anzugeben.
+
+8.3
+
+Einteilung der Personenwagen in die Energieeffizienz-Kategorien
+
+8.3.1
+
+Die Personenwagen sind entsprechend ihrer Energieeffizienz in die Energieeffizienz-Kategorien A–G einzuteilen.
+
+8.3.2
+
+Für die Festlegung der Grenzen der Energieeffizienz-Kategorien A–G werden die aktuellen Fahrzeugtypen entsprechend ihrer Bewertungszahl in aufsteigender Reihe geordnet und gleichmässig in sieben Sektoren aufgeteilt.
+Die oberen Kategoriengrenzen der Energieeffizienz-Kategorien A–F bestimmen sich nach der Bewertungszahl des letzten im entsprechenden Sektor
+aufgeführten Fahrzeugtyps.
+
+8.3.3
+
+Als aktuelle Fahrzeugtypen gelten typengenehmigte Personenwagen, die
+ihren Energieverbrauch ausweisen müssen (vgl. Art. 97 Abs. 4 VTS) und die
 
 182
 
@@ -11646,9 +11994,22 @@ Energieverordnung
 
 730.01
 
-Figur 6
-Fahrzeuge, die teilweise elektrisch angetrieben werden und
-deren Batterien über das Stromnetz aufgeladen werden können
+innerhalb der zwei Jahre vor dem 31. Mai des Vorjahres erstmals hätten zugelassen werden können.
+
+9
+
+Personenwagen mit mehreren Energieträgern
+
+9.1
+
+Bei Personenwagen mit Mehrstoff-Motoren, die gemäss Typengenehmigung
+mit verschiedenen Energieträgern betrieben werden können, die in der
+Schweiz flächendeckend angeboten werden, erfolgen die Angabe zur CO2Emission und die Berechnung des Benzinäquivalents sowie der Energieeffizienz anhand des Energieträgers mit dem tiefsten PrimärenergieBenzinäquivalent.
+
+9.2
+
+Bei Personenwagen, die gemäss Typengenehmigung teilweise elektrisch
+angetrieben werden und deren Batterien über das Stromnetz aufgeladen werden können, erfolgt die Berechnung des Benzinäquivalents sowie der Energieeffizienz anhand der Summe aus Strom- und Treibstoffverbrauch.
 
 183
 
@@ -11656,30 +12017,23 @@ deren Batterien über das Stromnetz aufgeladen werden können
 
 Energie im Allgemeinen
 
-3.2
+10
 
-Vereinfachte Variante (Figuren 7–12)
+Beispiele zu den Anforderungen an die Darstellung
 
-3.2.1
+10.1
 
-Die Darstellung erfolgt im Format 140 mm × 180 mm.
-
-3.2.2
-
-Im Übrigen ist die vereinfachte Variante wie die Grundvariante darzustellen.
-Figur 7
-
-Benzinfahrzeuge
+Grundvariante
 
 184
 
 Energieverordnung
 
-730.01
-Figur 8
+10.2
 
-Dieselfahrzeuge oder Fahrzeuge, die mit Autogas (LPG)
-betrieben werden können
+730.01
+
+Vereinfachte Variante
 
 185
 
@@ -11687,18 +12041,24 @@ betrieben werden können
 
 Energie im Allgemeinen
 
-Figur 9
-Gasfahrzeuge
+Anhang 3.7427
+
+427
 
 186
+
+Heute: Anhang 2.7
 
 Energieverordnung
 
 730.01
+Anhang 3.8428
 
-Figur 10
-Fahrzeuge, die mit dem Treibstoffgemisch E85 betrieben
-werden können
+428
+
+Eingefügt durch Ziff. II Abs. 3 der V vom 9. Juni 2006 (AS 2006 2411). Aufgehoben
+durch Ziff. II Abs. 3 der V vom 25. Juni 2014, mit Wirkung seit 1. Aug. 2014
+(AS 2014 2193).
 
 187
 
@@ -11706,203 +12066,7 @@ werden können
 
 Energie im Allgemeinen
 
-Figur 11
-Fahrzeuge, die ausschliesslich elektrisch angetrieben werden
-
-188
-
-Energieverordnung
-
-730.01
-
-Figur 12
-Fahrzeuge, die teilweise elektrisch angetrieben werden und
-deren Batterien über das Stromnetz aufgeladen werden können
-
-189
-
-730.01
-
-3.3
-
-Energie im Allgemeinen
-
-Elektronische Form
-
-Wird die Energieetikette in der Grundvariante oder der vereinfachten Variante beim
-Anbieten von Personenwagen in elektronischer Form dargestellt, so gelten zusätzlich die folgenden Vorgaben:
-a.
-
-Die Energieetikette erscheint als Grundeinstellung. Sie darf nicht durch einen Stand-by-Modus, einen Bildschirmschoner oder auf eine andere Art
-ausgeblendet werden.
-
-b.
-
-Sind noch andere Informationen zum Personenwagen elektronisch abrufbar,
-so wechselt die Einstellung nach 20 Sekunden automatisch auf die Grundeinstellung zurück.
-
-3.4
-
-Darstellung für Werbung in Druckerzeugnissen und
-für Listen
-
-Die Darstellung der Angaben gemäss den Ziffern 2.5–2.7 und 2.9 für Werbung in
-Druckerzeugnissen und in Listen muss folgende Vorgaben erfüllen:
-a.
-
-Minimale Schriftgrösse: Die Angaben nach Ziffer 2.2.1 Buchstaben a und b
-müssen mindestens in der Schriftgrösse des Fliesstextes erfolgen.
-
-b.
-
-Für den Energieverbrauch ist folgender Text zu verwenden: «x l/100km»,
-bzw. «x m3/100km», bzw. «x kWh/100km».
-
-c.
-
-Für die CO2-Emissionen ist folgender Text zu verwenden: «x g CO2/km
-(Durchschnitt aller verkauften Neuwagen y g/km)».
-
-d.
-
-Für die Energieeffizienz-Kategorien A–G ist folgender Text zu verwenden:
-«Energieeffizienz-Kategorie X».
-
-3.5
-
-Darstellung für Werbung in
-visuell-elektronischen Medien
-
-Bei der Werbung in visuell-elektronischen Medien müssen mindestens die Angaben
-zum Energieverbrauch, zu den CO2-Emissionen und zur Energieeffizienz-Kategorie
-des Personenwagens so lange eingeblendet werden, dass sie gut lesbar sind.
-
-4
-4.1
-
-Anpassung und Information
-Anpassung
-
-4.1.1
-
-Das UVEK passt aufgrund der angebotenen Fahrzeugtypen die Energieeffizienz-Kategorien A–G der Energieetikette jährlich an.
-
-4.1.2
-
-Es passt jährlich den Durchschnittswert der CO2-Emissionen aufgrund der
-immatrikulierten Neuwagen an und legt den biogenen Treibstoffanteil fest.
-
-4.1.3
-
-Es legt bei elektrisch angetriebenen Personenwagen, deren Batterien über
-das Stromnetz aufgeladen werden können, die CO2-Emissionen aufgrund der
-Stromproduktion fest und überprüft diese regelmässig.
-
-190
-
-Energieverordnung
-
-730.01
-
-4.1.4
-
-Es überprüft jährlich die Faktoren zur Berechnung der Benzinäquivalente
-und der Primärenergie-Benzinäquivalente und passt sie an die neuen Erkenntnisse der Wissenschaft und der Technik sowie an die internationale
-Entwicklung an.
-
-4.1.5
-
-Es berechnet jährlich die Parameter, welche für die Berechnung der Bewertungszahl in Ziffer 2.7.3 benötigt werden.
-
-4.1.6
-
-Die Anpassungen werden jeweils bis zum 31. Juli des laufenden Jahres
-bekannt gegeben und auf den 1. Januar des Folgejahres in Kraft gesetzt.
-
-4.2
-
-Information der Öffentlichkeit
-
-4.2.1
-
-Das BFE erhebt jährlich die Daten über den Energieverbrauch und über die
-CO2-Emissionen aller im Vorjahr immatrikulierten Neuwagen und informiert die Öffentlichkeit darüber. Es kann Dritte mit diesen Aufgaben beauftragen.
-
-4.2.2
-
-Die Anbieter von Personenwagen und die übrigen Betroffenen stellen die für
-die Untersuchung erforderlichen Daten und Unterlagen zur Verfügung.
-
-4.3
-
-Erstellen und Abgeben von Listen
-
-4.3.1
-
-Das BFE erstellt Datenbanken und Listen, die Angaben nach Ziffer 2.2.1
-Buchstaben f–h aller angebotenen neuen Personenwagen enthalten. Insbesondere erstellt es Ranglisten nach dem Kriterium des Energieverbrauchs
-und der CO2-Emissionen. Die Listen werden sinngemäss nach Anhang II der
-Richtlinie 1999/94/EG des Europäischen Parlaments und des Rates vom 13.
-Dezember 1999417 über die Bereitstellung von Verbraucherinformationen
-über den Kraftstoffverbrauch und CO2-Emissionen beim Marketing für neue
-Personenkraftwagen erstellt.
-
-4.3.2
-
-Das BFE beliefert die Anbieter von neuen Personenwagen mit Listen nach
-Ziffer 4.3.1. Diese müssen am Verkaufsort aufgelegt und auf Verlangen kostenlos abgegeben werden.
-
-4.3.3
-
-Das BFE kann Dritte mit diesen Aufgaben beauftragen.
-
-5
-
-Übergangsbestimmung
-
-Die Anbieter müssen die neuen Personenwagen spätestens ab 1. Januar 2012 mit der
-Energieetikette gemäss diesem Anhang kennzeichnen. Bis zu diesem Zeitpunkt kann
-die Energieetikette sowohl gemäss dem Anhang 3.6 in der Fassung der Verordnung
-vom 9. Juni 2006418 als auch gemäss diesem Anhang ausgestaltet werden.
-
-417
-418
-
-ABl. L 12 vom 18.1.2000, S. 16.
-AS 2006 2411
-
-191
-
-730.01
-
-Energie im Allgemeinen
-
-Anhang 3.7419
-
-419
-
-192
-
-Heute: Anhang 2.7
-
-Energieverordnung
-
-730.01
-Anhang 3.8420
-
-420
-
-Eingefügt durch Ziff. II Abs. 3 der V vom 9. Juni 2006 (AS 2006 2411). Aufgehoben
-durch Ziff. II Abs. 3 der V vom 25. Juni 2014, mit Wirkung seit 1. Aug. 2014
-(AS 2014 2193).
-
-193
-
-730.01
-
-Energie im Allgemeinen
-
-Anhang 3.9421
+Anhang 3.9429
 (Art. 7 Abs. 1 und 2 sowie 11 Abs. 1)
 
 Angabe des Energieverbrauchs und weiterer Eigenschaften
@@ -11931,9 +12095,9 @@ Wird die Energieetikette in einem grösseren Format gedruckt, so müssen die
 Proportionen der Spezifikationen gewahrt bleiben. Die grafischen Elemente
 werden proportional skaliert. Der Hintergrund ist weiss.
 
-421
+429
 
-194
+188
 
 Eingefügt durch Ziff. II Abs. 2 der V vom 25. Juni 2014 (AS 2014 2193). Bereinigt
 gemäss Ziff. II Abs. 1 der V vom 22. Juni 2016, in Kraft seit 1. Aug. 2016
@@ -11958,7 +12122,7 @@ Zweite Effizienzklasse 70-00-X-00
 Dritte Effizienzklasse 30-00-X-00
 Vierte Effizienzklasse 00-00-X-00
 Fünfte Effizienzklasse 00-30-X-00
-195
+189
 
 730.01
 
@@ -11980,7 +12144,7 @@ Ecken: 2 mm – Frutiger LT Std Black Condensed – 15/12 pt –
 I) Norm: Frutiger LT Std light – 6 / 7 pt – 00-00-00-X
 2.2
 
-Die Einteilung der Effizienzklasse erfolgt nach folgendem Raster entsprechend der europäischen Norm EN 60661422.
+Die Einteilung der Effizienzklasse erfolgt nach folgendem Raster entsprechend der europäischen Norm EN 60661430.
 A+++: < 37 %
 A++: 37 % ≤ x < 46 %
 A+: 46 % ≤ x < 58 %
@@ -12003,15 +12167,15 @@ Produktebild oder den Pfeil mit der Energieeffizienzklasse die ganze Energieetik
 Energietechnisches Prüfverfahren
 
 Der Energieverbrauch und weitere Eigenschaften der in Ziffer 1 genannten Geräte
-werden entsprechend der europäischen Norm EN 60661423 gemessen.
-422
+werden entsprechend der europäischen Norm EN 60661431 gemessen.
+430
 
 Der Text der EN-Norm kann bezogen werden beim Verband für Elektro-, Energie- und
 Informationstechnik (Electrosuisse), Luppmenstr. 1, 8320 Fehraltorf,
 www.electrosuisse.ch
-423 Siehe Fussnote zu Ziff. 2.2.
+431 Siehe Fussnote zu Ziff. 2.2.
 
-196
+190
 
 Energieverordnung
 
@@ -12031,13 +12195,13 @@ Geräte, die die Anforderungen an die Angabe des Energieverbrauchs und der Kennz
 Geräte, welche die bis zum 31. Juli 2016 geltenden Anforderungen an den Energieverbrauch und die Kennzeichnung erfüllen, dürfen längstens bis zum 31. Dezember
 2016 in Verkehr gebracht und längstens bis zum 31. Juli 2018 abgegeben werden.
 
-197
+191
 
 730.01
 
 Energie im Allgemeinen
 
-Anhang 3.10424
+Anhang 3.10432
 (Art. 7 Abs. 1 und 11 Abs. 1)
 
 Angabe der Treibstoffeffizienzklasse und weiterer Eigenschaften
@@ -12048,7 +12212,7 @@ Geltungsbereich
 
 1.1
 
-Dieser Anhang gilt in Übereinstimmung mit Artikel 2 Absatz 1 der Verordnung (EG) Nr. 1222/2009425 für Reifen der Klassen C1, C2 und C3.
+Dieser Anhang gilt in Übereinstimmung mit Artikel 2 Absatz 1 der Verordnung (EG) Nr. 1222/2009433 für Reifen der Klassen C1, C2 und C3.
 
 1.2
 
@@ -12058,7 +12222,7 @@ Nr. 1222/2009.
 1.3
 
 Es gelten die Begriffsbestimmungen gemäss Artikel 3 Ziffer 2 der Verordnung (EG) Nr. 1222/2009 und Artikel 8 der Verordnung (EG)
-Nr. 661/2009426.
+Nr. 661/2009434.
 
 2
 
@@ -12067,7 +12231,7 @@ Angaben und Kennzeichnung
 2.1
 
 Wer Reifen der Klassen C1 oder C2 in Verkehr bringt oder abgibt, muss
-dafür sorgen, dass diese mit einer Reifenetikette mit Angabe der Treibstoffeffizienzklasse, der Klasse des externen Rollgeräuschs und des entsprechenden Messwerts sowie der Nasshaftungsklasse gemäss Anhang I der Verordnung (EG) Nr. 1222/2009427 gekennzeichnet sind.
+dafür sorgen, dass diese mit einer Reifenetikette mit Angabe der Treibstoffeffizienzklasse, der Klasse des externen Rollgeräuschs und des entsprechenden Messwerts sowie der Nasshaftungsklasse gemäss Anhang I der Verordnung (EG) Nr. 1222/2009435 gekennzeichnet sind.
 
 2.2
 
@@ -12086,21 +12250,21 @@ Wer für die Bereifung eines neuen Personenwagens die Wahl zwischen
 verschiedenen Reifen gemäss Ziffer 1.1 anbietet, hat dem Abnehmer die
 Treibstoffeffizienzklasse und die weiteren Reifeneigenschaften gemäss Anhang I der Verordnung (EG) Nr. 1222/2009 der verschiedenen Reifen anzu-
 
-424
+432
 
 Eingefügt durch Ziff. II Abs. 2 der V vom 25. Juni 2014, in Kraft seit 1. Aug. 2014
 (AS 2014 2193).
-425 Verordnung (EG) Nr. 1222/2009 des Europäischen Parlaments und des Rates
+433 Verordnung (EG) Nr. 1222/2009 des Europäischen Parlaments und des Rates
 vom 25. November 2009 über die Kennzeichnung von Reifen in Bezug auf die Kraftstoffeffizienz und andere wesentliche Parameter, ABl. L 342 vom 22.12.2009, S. 46; zuletzt
 geändert durch Verordnung (EU) Nr. 1235/2011, ABl. L 317 vom 30.11.2011, S. 17.
-426 Verordnung (EG) Nr. 661/2009 des Europäischen Parlaments und des Rates vom 13. Juli
+434 Verordnung (EG) Nr. 661/2009 des Europäischen Parlaments und des Rates vom 13. Juli
 2009 über die Typengenehmigung von Kraftfahrzeugen, Kraftfahrzeuganhängern und von
 Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge hinsichtlich ihrer allgemeinen Sicherheit, ABl. L 200 vom 31.7.2009, S. 1; zuletzt geändert
 durch Verordnung (EU) Nr. 523/2012 der Kommission vom 20. Juni 2012, ABl. L 160
 vom 21.6.2012, S. 8.
-427 Siehe Fussnote zu Ziffer 1.1.
+435 Siehe Fussnote zu Ziffer 1.1.
 
-198
+192
 
 Energieverordnung
 
@@ -12127,7 +12291,7 @@ Energietechnisches Prüfverfahren
 
 Die Treibstoffeffizienzklasse und die weiteren Eigenschaften von Reifen gemäss
 Ziffer 1.1 werden nach den Prüfverfahren gemäss Anhang I der Verordnung (EG)
-Nr. 1222/2009428 und dem UNECE-Reglement Nr. 117429 ermittelt.
+Nr. 1222/2009436 und dem UNECE-Reglement Nr. 117437 ermittelt.
 
 4
 
@@ -12137,25 +12301,25 @@ Reifen, die die Anforderungen dieses Anhangs nicht erfüllen, dürfen längstens
 zum 31. Dezember 2014 in Verkehr gebracht und längstens bis zum 31. Juli 2017
 abgegeben werden.
 
-428
-429
+436
+437
 
 Siehe Fussnote zu Ziffer 1.1.
 UNECE-Reglement Nr. 117 vom 6. April 2005 über einheitliche Vorschriften für die
 Genehmigung von Reifen hinsichtlich der Rollgeräuschemissionen und/oder der Haftung
 auf nassen Oberflächen und/oder des Rollwiderstandes; zuletzt geändert durch Änderungsserie 02 Ergänzung 4, in Kraft seit 13.2.2014 (Add.116 Rev.3).
 
-199
+193
 
 730.01
 
 Energie im Allgemeinen
 
-Anhang 3.11430
+Anhang 3.11438
 
-430
+438
 
-200
+194
 
 Eingefügt durch Ziff. II Abs. 3 der V vom 25. Juni 2014 (AS 2014 2193). Aufgehoben
 durch Ziff. II Abs. 3 der V vom 22. Juni 2016, mit Wirkung seit 1. Aug. 2016
@@ -12165,7 +12329,7 @@ durch Ziff. II Abs. 3 der V vom 22. Juni 2016, mit Wirkung seit 1. Aug. 2016
 
 Energieverordnung
 
-Anhang 4431
+Anhang 4439
 (Art. 1c)
 
 Anforderungen an die Elektrizitätsbuchhaltung
@@ -12210,7 +12374,7 @@ a
 b
 c
 
-431
+439
 
 Feste und flüssige Biomasse sowie Biogas
 nach Artikel 7a des Gesetzes (kostendeckende Einspeisevergütung)
@@ -12221,7 +12385,7 @@ Anhang Ziff. 2 der Stromversorgungsverordnung vom 14. März 2008 (AS 2008 1223).
 Bereinigt gemäss Ziff. II der V vom 17. Aug. 2011, in Kraft seit 1. Okt. 2011
 (AS 2011 4067).
 
-201
+195
 
 730.01
 
@@ -12237,7 +12401,7 @@ Unterkategorien aufgeführt werden, bei denen der Wert grösser als Null ist.
 
 Als Basis für die Zuteilung zu einer Kategorie dient der entsprechende
 Nachweis, insbesondere der Herkunftsnachweis nach Artikel 1d, ein international anerkannter Herkunftsnachweis, wie derjenige nach Artikel 15 der
-Richtlinie 2009/28/EG432, das Zertifikat, der Zählerstand der Produktionsanlage oder der Vertrag. Der Nachweis muss bei nachträglichen Kontrollen
+Richtlinie 2009/28/EG440, das Zertifikat, der Zählerstand der Produktionsanlage oder der Vertrag. Der Nachweis muss bei nachträglichen Kontrollen
 vorgelegt werden können.
 Alle vorhandenen Nachweise müssen in der Elektrizitätsbuchhaltung erfasst
 werden. Sie müssen auch für die Erfüllung der Kennzeichnungs- und Informationspflicht verwendet werden, zuerst diejenigen nach Artikel 1d und die
@@ -12279,9 +12443,9 @@ vereinbarte Elektrizitätslieferungen einer oder mehrerer Energieträger-Kategor
 
 Das BFE erarbeitet in Zusammenarbeit mit den Unternehmen der Elektrizitätswirtschaft eine Vollzugshilfe zur Elektrizitätsbuchhaltung.
 
-432
+440
 
-202
+196
 
 Richtlinie 2009/28/EG des Europäischen Parlaments und des Rates vom 23. April 2009
 zur Förderung der Nutzung von Energie aus erneuerbaren Quellen und zur Änderung und
@@ -12383,7 +12547,7 @@ Total
 
 Geförderter Strom: 45 % Wasserkraft, 7 % Sonnenenergie, 20 % Windenergie, 25 % Biomasse und Abfälle aus Biomasse, 3 % Geothermie
 
-203
+197
 
 730.01
 
@@ -12459,7 +12623,7 @@ Nicht überprüfbare Energieträger
 Total
 1
 
-204
+198
 
 100,0 %
 
@@ -12470,21 +12634,21 @@ Geförderter Strom: 45 % Wasserkraft, 7 % Sonnenenergie, 20 % Windenergie, 25 % 
 Energieverordnung
 
 730.01
-Anhang 5433
+Anhang 5441
 
-433
+441
 
 Eingefügt durch Ziff. II Abs. 2 der V vom 7. März 2014 (AS 2014 611). Aufgehoben
 durch Ziff. II Abs. 3 der V vom 13. Mai 2015, mit Wirkung seit 1. Juni 2015
 (AS 2015 1415).
 
-205
+199
 
 730.01
 
 Energie im Allgemeinen
 
-Anhang 5.1434
+Anhang 5.1442
 (Art. 3osexies Abs. 1)
 
 Berechnung des Rückerstattungsbetrags bei teilweiser
@@ -12507,9 +12671,9 @@ M: 30 Prozent (Mindestsatz)
 [(S – 5 %) · a + M]:
 Z:
 
-434
+442
 
-206
+200
 
 Rückerstattungssatz in Prozent (RS)
 
@@ -12522,7 +12686,7 @@ Eingefügt durch Ziff. II Abs. 2 der V vom 13. Mai 2015, in Kraft seit 1. Juni 2
 
 Energieverordnung
 
-Anhang 5.2435
+Anhang 5.2443
 (Art. 3osepties Abs. 2)
 
 Berechnung der Beträge bei monatlicher Auszahlung
@@ -12539,15 +12703,242 @@ erster Satz des Gesetzes beträgt der Rückerstattungssatz 100 Prozent.
 Bei teilweiser Rückerstattung gemäss Artikel 15bbis Absatz 1 zweiter
 Satz des Gesetzes ist der Rückerstattungssatz gemäss Anhang 5.1 massgebend.
 
-435
+443
 
 Eingefügt durch Ziff. II Abs. 2 der V vom 13. Mai 2015, in Kraft seit 1. Juni 2015
 (AS 2015 1415).
 
-207
+201
 
 730.01
 
-208
+Energie im Allgemeinen
+
+Inhaltsverzeichnis
+
+1. Kapitel: Begriffe
+....................................................................................................... Art. 1
+
+1a. Kapitel: Kennzeichnung sowie Nachweis der
+Produktionsart und Herkunft von Elektrizität
+1. Abschnitt: Kennzeichnung von Elektrizität
+Kennzeichnungspflicht ................................................................ Art. 1a
+Informationspflicht ...................................................................... Art. 1b
+Anforderungen an die Elektrizitätsbuchhaltung und an die
+Elektrizitätskennzeichnung ...........................................................Art. 1c
+
+2. Abschnitt: Nachweis der Produktionsart und der
+Herkunft von Elektrizität
+Herkunftsnachweis ...................................................................... Art. 1d
+Prüfverfahren ................................................................................Art. 1e
+Meldepflicht .................................................................................. Art. 1f
+Berichterstattung und Auswertung .............................................. Art. 1g
+
+2. Kapitel: Anschlussbedingungen für fossile und
+erneuerbare Energien nach Artikel 7 des Gesetzes
+Allgemeine Anforderungen ........................................................... Art. 2
+Regelmässig produzierte Elektrizität und Nutzung der
+erzeugten Wärme ......................................................................... Art. 2a
+Marktorientierte Bezugspreise ..................................................... Art. 2b
+Wasserkraftwerke .........................................................................Art. 2c
+
+2a. Kapitel: Anschlussbedingungen für Elektrizität aus
+erneuerbaren Energien nach Artikel 7a des Gesetzes
+1. Abschnitt: Allgemeine Bestimmungen, erheblich
+erweiterte oder erneuerte Anlagen
+Allgemeine Bestimmungen ........................................................... Art. 3
+Erheblich erweiterte oder erneuerte Anlagen .............................. Art. 3a
+Standorteignung ........................................................................ Art. 3abis
+
+2. Abschnitt: Vergütung, ökologischer Mehrwert,
+Zubaumengen, Verfahren
+Gestehungskosten von Referenzanlagen und Vergütung ............ Art. 3b
+
+202
+
+Energieverordnung
+
+730.01
+
+Ungedeckte Kosten und Marktpreis ......................................... Art. 3bbis
+Übertragung des Herkunftsnachweises, Abgeltung des
+ökologischen Mehrwerts .............................................................. Art. 3c
+Jährliche Absenkung und Vergütungsdauer .................................Art. 3d
+Anpassung der Vergütung ............................................................ Art. 3e
+Periodische Zubaumengen für Photovoltaikanlagen .................... Art. 3f
+Anmelde- und Bescheidverfahren bei der nationalen
+Netzgesellschaft ............................................................................Art. 3g
+Reihenfolge der Berücksichtigung ........................................... Art. 3gbis
+Wirkung der Anmeldung für Photovoltaikanlagen ...................Art. 3gter
+Meldepflichten, Inbetriebnahme...................................................Art. 3h
+Nichteinhalten der Meldepflichten und Abweichen von
+den Angaben in der Anmeldung ............................................... Art. 3hbis
+Meldung des Projektes an den Netzbetreiber ............................... Art. 3i
+Auszahlung der Vergütung ........................................................ Art. 3ibis
+Einhalten von Mindestanforderungen ....................................... Art. 3iter
+Anforderungen an die erhebliche Erweiterung oder
+Erneuerung ............................................................................ Art. 3iquater
+Vorzeitiges Erlöschen des Vergütungsanspruchs .......... Art. 3iquinquies
+Änderungen nach der Inbetriebnahme................................... Art. 3isexies
+Neuanmeldung .......................................................................Art. 3isepties
+
+3. Abschnitt: Zuschlag nach Artikel 15b des Gesetzes
+Höhe, Neufestlegung und Erhebung............................................. Art. 3j
+Fonds zur Äufnung aus den Zuschlägen ...................................... Art. 3k
+
+4. Abschnitt: Anspruch auf Rückerstattung des
+Zuschlags
+Massgeblicher Zeitraum und Gegenstand des Anspruchs ............ Art. 3l
+Zielvereinbarung.......................................................................... Art. 3m
+Berichterstattung im Rahmen der Zielvereinbarung ....................Art. 3n
+Anpassung der Zielvereinbarung ..................................................Art. 3o
+Härtefall .................................................................................... Art. 3obis
+
+4a. Abschnitt: Verfahren zur Rückerstattung des
+Zuschlags
+Gesuch um Rückerstattung ........................................................Art. 3oter
+Bruttowertschöpfung und Elektrizitätskosten ...................... Art. 3oquater
+Prüfung des Gesuchs .................................................... Art. 3oquinquies
+Jährliche Auszahlung.............................................................Art. 3osexies
+Monatliche Auszahlung ........................................................ Art. 3osepties
+203
+
+730.01
 
 Energie im Allgemeinen
+
+Rückforderung unberechtigterweise erhaltener
+Rückerstattungsbeträge .......................................................... Art. 3oocties
+Private Organisationen.......................................................... Art. 3onovies
+
+5. Abschnitt: Meldepflichten, Berichterstattung,
+Auswertung
+Meldepflichten ............................................................................. Art. 3p
+Berichterstattung .......................................................................... Art. 3q
+Auswertung und Publikation ........................................................ Art. 3r
+Auskünfte ...................................................................................... Art. 3s
+
+6. Abschnitt: Wettbewerbliche Ausschreibungen
+Ausschreibungen............................................................................ Art. 4
+Steuerung und Verfahren ............................................................ Art. 4bis
+Umsetzen der Massnahmen und Auszahlung ............................. Art. 4ter
+Auswertung ............................................................................. Art. 4quater
+Zuschlag ......................................................................................... Art. 5
+
+2b. Kapitel: Austritt aus dem Modell nach Artikel 7a
+des Gesetzes und Wiedereintritt
+....................................................................................................... Art. 6
+
+2c. Kapitel: …
+..................................................................................................... Art. 6a
+
+2d. Kapitel: Einmalvergütung für neue kleine
+Photovoltaikanlagen
+Anspruchsberechtigung und Wahlrecht ....................................... Art. 6b
+Verfahren bei der nationalen Netzgesellschaft .............................Art. 6c
+Ansätze für die Einmalvergütung und ihre Anpassung ............... Art. 6d
+Auswertung und Auskünfte ..........................................................Art. 6e
+
+3. Kapitel: Anlagen, Fahrzeuge und Geräte
+Energietechnisches Prüfverfahren ................................................. Art. 7
+....................................................................................................... Art. 8
+....................................................................................................... Art. 9
+Anforderungen an die Energieeffizienz sowie an das
+Inverkehrbringen und Abgeben ................................................... Art. 10
+Angabe des spezifischen Energieverbrauchs und
+Kennzeichnung ............................................................................ Art. 11
+
+204
+
+Energieverordnung
+
+730.01
+
+3a. Kapitel: Gebäude
+....................................................................................................Art. 11a
+
+4. Kapitel: Förderung, Risikoabsicherung und
+Entschädigung für Sanierungsmassnahmen bei
+Wasserkraftwerken
+1. Abschnitt: Massnahmen
+Information und Beratung ............................................................Art. 12
+Aus- und Weiterbildung ...............................................................Art. 13
+Forschung, Entwicklung und Demonstration ...............................Art. 14
+Energie- und Abwärmenutzung ....................................................Art. 15
+
+2. Abschnitt: Finanzielle Beiträge
+Objektgebundene Finanzhilfen .....................................................Art. 16
+Globalbeiträge für Information und Beratung sowie Ausund Weiterbildung ......................................................................Art. 16a
+Rückerstattung von Globalbeitragssaldi und
+Berichterstattung.........................................................................Art. 16b
+Globalbeiträge für Energie- und Abwärmenutzung .....................Art. 17
+
+2a. Abschnitt: Risikoabsicherung
+Grundsatz ....................................................................................Art. 17a
+Verfahren, Meldepflichten .........................................................Art. 17b
+Zuschlag für Verluste aus Bürgschaften..................................... Art. 17c
+
+2b. Abschnitt: Entschädigung für
+Sanierungsmassnahmen bei Wasserkraftwerken
+Gesuch ........................................................................................Art. 17d
+Meldung und Prüfung des Gesuchs durch die kantonalen
+Behörden................................................................................. Art. 17dbis
+Gewährung und voraussichtliche Höhe der Entschädigung ....Art. 17dter
+Auszahlungsplanung........................................................... Art. 17dquater
+Zusammenstellung der Kosten und Teilzahlungen .... Art. 17dquinquies
+Bescheid über die tatsächliche Höhe der Entschädigung
+und Rückforderung ............................................................. Art. 17dsexies
+Anwendbarkeit des SuG ..................................................... Art. 17dsepties
+Zuschlag für die Entschädigung des Inhabers eines
+Wasserkraftwerks ....................................................................... Art. 17e
+
+3. Abschnitt: Verfahren
+Inhalt der Gesuche ........................................................................Art. 18
+205
+
+730.01
+
+Energie im Allgemeinen
+
+Einreichung der Gesuche und Stellungnahme der Kantone ........ Art. 19
+Beurteilung der Gesuche.............................................................. Art. 20
+
+4a. Kapitel: Internationale Zusammenarbeit
+................................................................................................... Art. 20a
+
+5. Kapitel: Vollzug und Untersuchung der
+Auswirkungen
+Vollzug ........................................................................................ Art. 21
+Prüf- und Konformitätsbewertungsstellen ................................. Art. 21a
+Nachträgliche Kontrolle und Massnahmen ................................. Art. 22
+Weitergabe von Daten an die Oberzolldirektion ....................... Art. 22a
+Information der Öffentlichkeit in Bezug auf Anhang 3.6.......... Art. 22b
+Private Organisationen................................................................. Art. 23
+Inhalt des Leistungsauftrages ...................................................... Art. 24
+Überprüfung, Änderung und Sanktionen bei
+Nichterfüllung des Leistungsauftrages ........................................ Art. 25
+Untersuchung der Auswirkungen ................................................ Art. 26
+
+6. Kapitel: Strafbestimmungen
+..................................................................................................... Art. 27
+… ................................................................................................. Art. 28
+
+7. Kapitel: Schlussbestimmungen
+Änderung von und Ausführungsbestimmungen zu
+Anhängen ................................................................................... Art. 28a
+Übergangsbestimmungen zur Änderung vom
+14. März 2008 .............................................................................. Art. 29
+Übergangsbestimmung zur Änderung vom 4. Mai 2011........... Art. 29a
+Übergangsbestimmungen zur Änderung vom
+17. August 2011 ......................................................................... Art. 29b
+Übergangsbestimmungen zur Änderung vom
+7. März 2014 ...............................................................................Art. 29c
+Übergangsbestimmung zur Änderung vom
+5. November 2014 ..................................................................... Art. 29d
+Übergangsbestimmung zur Änderung vom
+2. Dezember 2016 .......................................................................Art. 29e
+Aufhebung bisherigen Rechts ...................................................... Art. 30
+Inkrafttreten ................................................................................. Art. 31
+
+Anhänge
+206
