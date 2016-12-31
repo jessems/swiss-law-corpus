@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "362.12"
 title: "Verordnung über die Prämienverbilligung in der Krankenpflegeversicherung"
 lang: "de"
-version: "2016-07-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/362.12/versions/1548/show_as_json"
+version: "2017-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/362.12/versions/1889/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2669"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Prämienverbilligung in der Krankenpflegeversicherung
 
 (Prämienverbilligungsverordnung, PVV)
 
-Vom 12.11.2002 (Stand 01.07.2016)
+Vom 12.11.2002 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -155,21 +155,13 @@ beschliesst:
 
 <sup>4</sup> Zu einer Berechnungseinheit gehören die Eltern der gesuchstellenden Person, falls diese miteinander in ungetrennter Ehe leben, oder in den übrigen Fällen jeder Elternteil einzeln sowie diejenigen Personen, die mit ihnen oder ihm zusammen durch die Steuerveranlagung als Steuersubjekte erfasst sind.
 
-###### § 14c \* Einkommensuntergrenzen für günstige, wirtschaftliche Verhältnisse
+###### § 14c \* Einkommensuntergrenzen für günstige wirtschaftliche Verhältnisse
 
 <sup>1</sup> Personen, die ein Gesuch nach § 14a stellen, haben Anspruch auf Prämienverbilligung, wenn das massgebende Jahreseinkommen ihrer Eltern höchstens um den Faktor 2,75 grösser ist als die anspruchsabschliessende Obergrenze des massgebenden Jahreseinkommens der jeweiligen Berechnungseinheit gemäss Dekret über die Einkommensobergrenzen und über den Prozentanteil in der Prämienverbilligung[^3].
 
 <sup>2</sup> Leben die Eltern der gesuchstellenden Person nicht miteinander in ungetrennter Ehe, besteht Anspruch auf Prämienverbilligung, wenn das massgebende Jahreseinkommen beider Elternteile je einzeln die Grenze nach Absatz 1 nicht überschreitet.
 
-###### § 15 \* Quellenbesteuerte Personen
-
-<sup>1</sup> Personen, die quellenbesteuert werden und im Kanton wohnen oder sich aufhalten, können der Ausgleichskasse bis zum 31. Dezember des Anspruchsjahres schriftlich ein Gesuch um Prämienverbilligung stellen.
-
-<sup>2</sup> Sie haben im dem Zuzugsjahr folgenden Kalenderjahr erstmals Anspruch auf Prämienverbilligung.
-
-<sup>3</sup> Das massgebende Jahreseinkommen für das Anspruchsjahr entspricht 70% des Bruttoeinkommens des Vor-Vorjahres. Im 1. Anspruchsjahr wird das im Zuzugsjahr erzielte Bruttoeinkommen auf 1 Jahr umgerechnet.
-
-<sup>4</sup> Die Berechnungseinheit wird analog zu § 9 Absatz 4 EG KVG bestimmt.
+###### § 15 \* …
 
 ###### § 16 Personen in einem Mitgliedstaat der Europäischen Gemeinschaft
 
@@ -213,6 +205,20 @@ beschliesst:
 
 ###### § 18b \* …
 
+# 4<sup>bis</sup> Verfahren für quellenbesteuerte Personen \*
+
+###### § 18c \* Quellenbesteuerte Personen
+
+<sup>1</sup> Personen, die im Quellensteuerregister erfasst sind, stellt die Ausgleichskasse von Amtes wegen ein Gesuchs- oder ein Antragsformular zu.
+
+<sup>2</sup> Personen, die nicht im Quellensteuerregister erfasst sind oder nach Absatz 1 kein Gesuchs- oder Antragsformular erhalten haben und im Kanton wohnen oder sich aufhalten, können der Ausgleichskasse bis zum 31. Dezember des Anspruchsjahres schriftlich ein Gesuch um Prämienverbilligung stellen.
+
+<sup>3</sup> Sie haben im dem Zuzugsjahr folgenden Kalenderjahr erstmals Anspruch auf Prämienverbilligung.
+
+<sup>4</sup> Das massgebende Jahreseinkommen für das Anspruchsjahr entspricht 70% des Bruttoeinkommens des Vor-Vorjahres. Im 1. Anspruchsjahr wird das im Zuzugsjahr erzielte Bruttoeinkommen auf 1 Jahr umgerechnet.
+
+<sup>5</sup> Die Berechnungseinheit wird analog zu § 9 Absatz 4 EG KVG[^4] bestimmt.
+
 # 5 Schlussbestimmungen
 
 ###### § 19 Einspracheverfahren (§ 15 Abs. 1 EG KVG)
@@ -227,18 +233,18 @@ beschliesst:
 
 <sup>2</sup> Die Einsprache ist innert 30 Tagen seit Zustellung des Antragsformulars oder der Verfügung schriftlich und begründet der Ausgleichskasse einzureichen.
 
-<sup>3</sup> Das Einspracheverfahren ist parteientschädigungs- und kostenlos. Für das Verfahren gilt im Weiteren das Verwaltungsverfahrensgesetz[^4].
+<sup>3</sup> Das Einspracheverfahren ist parteientschädigungs- und kostenlos. Für das Verfahren gilt im Weiteren das Verwaltungsverfahrensgesetz[^5].
 
 ###### § 20 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Es werden aufgehoben:
 
-- a. die Verordnung vom 3. Oktober 1995[^5] über den Vollzug der Prämienverbilligung in der Krankenversicherung (Verordnung I zur Prämienverbilligung),
-- b. die Verordnung vom 3. Oktober 1995[^6] über die Zuständigkeiten beim Vollzug der Prämienverbilligung in der Krankenversicherung (Verordnung II zur Prämienverbilligung),
-- c. die Verordnung vom 24. September 1996[^7] über den Zahlungsverzug von Krankenversicherten,
-- d. die Verordnung vom 7. November 2000[^8] über die Richtprämie für die Prämienverbilligung in der Krankenpflegeversicherung,
-- e. die Verordnung vom 17. Oktober 2000[^9] über die Prämienverbilligung in der Krankenversicherung im Jahre 2002,
-- f. der Regierungsratsbeschluss Nr. 1634 vom 16. Oktober 2001[^10] über die Anpassung der Krankenversicherungsprämienverbilligung für 2002.
+- a. die Verordnung vom 3. Oktober 1995[^6] über den Vollzug der Prämienverbilligung in der Krankenversicherung (Verordnung I zur Prämienverbilligung),
+- b. die Verordnung vom 3. Oktober 1995[^7] über die Zuständigkeiten beim Vollzug der Prämienverbilligung in der Krankenversicherung (Verordnung II zur Prämienverbilligung),
+- c. die Verordnung vom 24. September 1996[^8] über den Zahlungsverzug von Krankenversicherten,
+- d. die Verordnung vom 7. November 2000[^9] über die Richtprämie für die Prämienverbilligung in der Krankenpflegeversicherung,
+- e. die Verordnung vom 17. Oktober 2000[^10] über die Prämienverbilligung in der Krankenversicherung im Jahre 2002,
+- f. der Regierungsratsbeschluss Nr. 1634 vom 16. Oktober 2001[^11] über die Anpassung der Krankenversicherungsprämienverbilligung für 2002.
 
 ###### § 21 Inkrafttreten
 
@@ -300,6 +306,9 @@ GS 34.0694
 | 28.06.2016 | 01.07.2016 | § 4 Abs. 2 | eingefügt | GS 2016.024 |
 | 28.06.2016 | 01.07.2016 | § 4 Abs. 3 | eingefügt | GS 2016.024 |
 | 28.06.2016 | 01.07.2016 | § 4 Abs. 4 | eingefügt | GS 2016.024 |
+| 05.07.2016 | 01.01.2017 | § 15 | aufgehoben | GS 2016.030 |
+| 05.07.2016 | 01.01.2017 | Titel 4<sup>bis</sup> | eingefügt | GS 2016.030 |
+| 05.07.2016 | 01.01.2017 | § 18c | eingefügt | GS 2016.030 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -345,6 +354,7 @@ GS 34.0694
 | § 14b | 30.09.2014 | 01.01.2015 | eingefügt | GS 2014.101 |
 | § 14c | 30.09.2014 | 01.01.2015 | eingefügt | GS 2014.101 |
 | § 15 | 20.12.2011 | 01.01.2012 | totalrevidiert | GS 37.775 |
+| § 15 | 05.07.2016 | 01.01.2017 | aufgehoben | GS 2016.030 |
 | § 16 Abs. 1 | 20.12.2011 | 01.01.2012 | geändert | GS 37.775 |
 | § 17 Abs. 1 | 21.12.2004 | 01.01.2004 | geändert | GS 35.436 |
 | § 18 Abs. 1<sup>bis</sup> | 30.09.2014 | 01.01.2015 | eingefügt | GS 2014.101 |
@@ -354,15 +364,18 @@ GS 34.0694
 | Titel 4 | 20.12.2011 | 01.01.2012 | aufgehoben | GS 37.775 |
 | § 18a | 20.12.2011 | 01.01.2012 | aufgehoben | GS 37.775 |
 | § 18b | 20.12.2011 | 01.01.2012 | aufgehoben | GS 37.775 |
+| Titel 4<sup>bis</sup> | 05.07.2016 | 01.01.2017 | eingefügt | GS 2016.030 |
+| § 18c | 05.07.2016 | 01.01.2017 | eingefügt | GS 2016.030 |
 | § 19 Abs. 1, Bst. e. | 28.11.2006 | 01.01.2007 | eingefügt | GS 35.1040 |
 
-[^1]: SGS 362, GS 32.474
+[^1]: GS 32.474, SGS 362
 [^2]: Aufgehoben am 21. Dezember 2004 (GS 35.436),rückwirkend ab 1. Januar 2004.
-[^3]: SGS 362.1, GS 35.1060
-[^4]: SGS 175, GS 29.677
-[^5]: GS 32.257, SGS 362.12
-[^6]: GS 32.263, SGS 362.13
-[^7]: GS 32.564, SGS 362.14
-[^8]: GS 33.1405, SGS 362.15
-[^9]: GS 33.1361, SGS 362.16
-[^10]: Nicht publiziert.
+[^3]: GS 35.1060, SGS 362.1
+[^4]: GS 32.474, SGS 362
+[^5]: GS 29.677, SGS 175
+[^6]: GS 32.257, SGS 362.12
+[^7]: GS 32.263, SGS 362.13
+[^8]: GS 32.564, SGS 362.14
+[^9]: GS 33.1405, SGS 362.15
+[^10]: GS 33.1361, SGS 362.16
+[^11]: Nicht publiziert.
