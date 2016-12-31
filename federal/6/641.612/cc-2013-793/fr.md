@@ -4,8 +4,8 @@ sr: "641.612"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/793"
 title: "Ordonnance du DFF du 22 novembre 2013 sur les allégements fiscaux pour l'impôt sur les huiles minérales"
 lang: "fr"
-version: "2016-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/793/20160801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-793-20160801-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/793/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-793-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur les huiles minérales
 
 641.612
 
-du 22 novembre 2013 (Etat le 1er août 2016)
+du 22 novembre 2013 (Etat le 1er janvier 2017)
 
 Le Département fédéral des finances (DFF),
 vu la loi du 21 juin 1996 sur l’imposition des huiles minérales1,
@@ -104,12 +104,20 @@ prescriptions relatives aux gaz d’échappement telle qu’elle est définie da
 instructions de l’Office fédéral des routes du 17 septembre 2010 sur la dispense de la
 réception par type6.
 
+Section 3
+
+…
+
+Art. 4 et 57
+
 3
 4
 
 5
 
 6
+
+7
 
 2
 
@@ -132,16 +140,12 @@ la Commission du 23 janvier 2012, JO L 28 du 31.1.2012, p. 1.
 Les instructions peuvent être consultées et téléchargées sur le site de l’Office fédéral des
 routes à l’adresse www.astra.admin.ch > Documentation > Législation > Documents à
 télécharger > Documents à télécharger concernant la circulation routière > Instructions .
+Abrogés par le ch. I de l’O du DFF du 25 mai 2016, avec effet au 1er août 2016
+(RO 2016 2683).
 
 Allégements fiscaux pour l’impôt sur les huiles minérales. O du DFF
 
-Section 3
-
 641.612
-
-…
-
-Art. 4 et 57
 
 Section 4
 Remboursement de l’impôt pour les vapeurs d’hydrocarbures
@@ -181,7 +185,6 @@ Détermination et calcul du chiffre de superficie
 
 tures principales suivantes:
 
-7
 8
 
 a.
@@ -197,19 +200,9 @@ aérodromes, places d’exercice et allmends qui, durant la période de rembours
 c.
 
 surfaces sur lesquelles ont été plantés des céréales, du maïs, des betteraves à
-sucre et des betteraves fourragères, des pommes de terre, des fruits oléagineux, des pois à battre, du tabac, du houblon, des plantes textiles ou médiciAbrogés par le ch. I de l’O du DFF du 25 mai 2016, avec effet au 1er août 2016
-(RO 2016 2683).
-Nouvelle teneur selon le ch. I de l’O du DFF du 25 mai 2016, en vigueur depuis le
-1er août 2016 (RO 2016 2683).
-
-3
-
-641.612
-
-Impôts
-
-nales et dont les sols ont été travaillés au moyen d’un engin à moteur au
+sucre et des betteraves fourragères, des pommes de terre, des fruits oléagineux, des pois à battre, du tabac, du houblon, des plantes textiles ou médicinales et dont les sols ont été travaillés au moyen d’un engin à moteur au
 moins une fois durant la période de remboursement (champs labourés);
+
 d.
 
 vignes cultivées et pépinières de vignes;
@@ -225,6 +218,15 @@ pépinières d’arbres fruitiers et forestiers;
 g.
 
 cultures de légumes et de fines herbes (surfaces de légumes);
+
+Nouvelle teneur selon le ch. I de l’O du DFF du 25 mai 2016, en vigueur depuis le
+1er août 2016 (RO 2016 2683).
+
+3
+
+641.612
+
+Impôts
 
 h.
 
@@ -328,10 +330,6 @@ normes qui y est mentionnée.
 
 4
 
-Allégements fiscaux pour l’impôt sur les huiles minérales. O du DFF
-
-641.612
-
 a.
 
 pour les transports visés à l’annexe 3, ch. 1, la consommation selon les
@@ -342,9 +340,13 @@ b.
 
 pour les travaux visés à l’annexe 3, ch. 2 à 4, le requérant doit fournir des
 données séparées sur les quantités et les surfaces pour les véhicules et les
+
+Allégements fiscaux pour l’impôt sur les huiles minérales. O du DFF
+
+641.612
+
 machines munis respectivement de moteurs à essence et de moteurs à huile
 diesel.
-
 3 Sont réputées exploitants forestiers au sens de l’art. 61, al. 2, Oimpmin les per-
 
 sonnes qui exploitent la forêt pour leur compte et à leurs risques.
@@ -391,12 +393,6 @@ créance fiscale doivent être imposées au taux supérieur.
 droit à l’allégement fiscal, la différence entre le taux supérieur et le taux inférieur est
 remboursée.
 
-5
-
-641.612
-
-Impôts
-
 Section 9
 
 Dispositions finales
@@ -407,7 +403,18 @@ Abrogation d’un autre acte
 
 L’ordonnance du DFF du 28 novembre 1996 sur les allégements fiscaux et l’intérêt
 de retard pour l’impôt sur les huiles minérales9 est abrogée.
+
+9
+
+[RO 1997 48, 2001 3383, 2002 3647, 2006 3929, 2007 1819 2697, 2008 693, 2010 3211,
+2011 5639]
+
+5
+
+641.612
 Art. 13
+
+Impôts
 
 Modification d’un autre acte
 
@@ -415,13 +422,10 @@ Modification d’un autre acte
 Art. 14
 La présente ordonnance entre en vigueur le 1er janvier 2014.
 
-9
 10
 
 6
 
-[RO 1997 48, 2001 3383, 2002 3647, 2006 3929, 2007 1819 2697, 2008 693, 2010 3211,
-2011 5639]
 La mod. peut être consultée au RO 2013 4489.
 
 641.612
@@ -582,8 +586,8 @@ exempt
 exempt
 exempt
 
-Mise à jour selon le ch. II al. 1 de l’O du DFF du 25 mai 2016, en vigueur depuis le
-1er août 2016 (RO 2016 2683).
+Mise à jour selon le ch. II al. 1 de l’O du DFF du 25 mai 2016 (RO 2016 2683) et le ch. I
+de l’O du DFF du 28 oct. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4157).
 Voir RS 632.10, annexe
 
 7
@@ -734,7 +738,6 @@ ferroviaires ou des bateaux
 
 Groupe 2: agriculture, sylviculture, extraction de pierre de taille naturelle,
 pêche professionnelle
-t
 Pour l’agriculture, la
 sylviculture, l’extraction
 de pierre de taille
@@ -945,7 +948,7 @@ Impôt
 3817.
 0010
 3824.
-9030
+9920
 
 3826.
 0010

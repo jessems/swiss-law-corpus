@@ -4,15 +4,15 @@ sr: "641.612"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/793"
 title: "Verordnung des EFD vom 22. November 2013 über die Steuerbegünstigungen bei der Mineralölsteuer"
 lang: "de"
-version: "2016-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/793/20160801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-793-20160801-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/793/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-793-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 641.612
 Verordnung des EFD
 über die Steuerbegünstigungen bei der Mineralölsteuer
-vom 22. November 2013 (Stand am 1. August 2016)
+vom 22. November 2013 (Stand am 1. Januar 2017)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf das Mineralölsteuergesetz vom 21. Juni 19961
@@ -491,6 +491,8 @@ verbraucht
 172.80
 – – nach Artikel 2
 458.70
+– in schienengebundenen Fahrzeugen oder Schiffen verbraucht
+172.80
 
 frei
 
@@ -528,16 +530,17 @@ frei
 
 frei
 frei
+frei
 
-Bereinigt gemäss Ziff. II Abs. 1 der V des EFD vom 25. Mai 2016, in Kraft seit
-1. Aug. 2016 (AS 2016 2683).
+Bereinigt gemäss Ziff. II Abs. 1 der V des EFD vom 25. Mai 2016 (AS 2016 2683) und
+Ziff. I der V des EFD vom 28. Okt. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4157).
 Siehe SR 632.10 Anhang
 
 641.612
 
 Steuerbegünstigungen bei der Mineralölsteuer. V des EFD
 
-Zolltarifnummer
+Zolltarifnummer12
 
 Warenbezeichnung
 
@@ -554,8 +557,6 @@ Steuer
 1410
 1910
 
-– in schienengebundenen Fahrzeugen oder Schiffen verbraucht
-172.80
 Mineralölanteil in Mischungen
 dieser Nummer sowie Biodieselanteil ohne Steuererleichterung
 – in Strassenfahrzeugen verbraucht:
@@ -585,8 +586,6 @@ und Butadien
 Verwendung
 
 Steuerzuschlag
-
-frei
 
 frei
 frei
@@ -673,11 +672,28 @@ frei
 frei
 frei
 
+Gruppe 2:
+Landwirtschaft, Forstwirtschaft, Naturwerkstein-Abbau, Berufsfischerei
+2710.
+
+1211
+
+Benzin und seine Fraktionen
+
+154.–
+
+frei
+
+Verwendung für die
+Tarifnummern
+
 7
 
 641.612
 
-Zolltarifnummer
+Zolltarifnummer12
+
+3826.
 
 Steuern
 
@@ -687,26 +703,14 @@ Ermässigter
 Steuersatz
 Steuer
 
-Verwendung
-
 Steuerzuschlag
 
-Gruppe 2:
-Landwirtschaft, Forstwirtschaft, Naturwerkstein-Abbau, Berufsfischerei
-2710.
-
-3826.
-
-1211
 1912
 
-Benzin und seine Fraktionen
 Dieselöl
 
-154.–
 172.80
 
-frei
 frei
 
 2010
@@ -725,8 +729,8 @@ dieser Nummer sowie Biodieselanteil ohne Steuererleichterung
 
 frei
 
-Verwendung für die
-Tarifnummern
+Verwendung
+
 2710.1211–3826.0010:
 Für die Land- und
 Forstwirtschaft, den
@@ -735,20 +739,6 @@ sowie die Berufsfischerei
 
 Gruppe 3: Treibstoffe für bestimmte stationäre Verwendungen
 2707.
-
-1010
-2010
-3010
-4010
-5010
-9110
-9910
-
-2709.
-
-8
-
-0010
 
 Benzol
 Toluol
@@ -777,12 +767,48 @@ frei
 frei
 frei
 
+0010
+
 Erdöle oder Öle aus bituminösen
 Mineralien, roh
 
 8.80
 
 frei
+
+1211
+1212
+1219
+1911
+
+Benzin und seine Fraktionen
+White Spirit
+Öle dieser Nummer
+Petroleum
+
+8.80
+9.20
+3.—
+9.50
+
+frei
+frei
+frei
+frei
+
+1010
+2010
+3010
+4010
+5010
+9110
+9910
+
+2709.
+
+2710.
+
+8
 
 – Verwendung für die
 Tarifnummern
@@ -809,15 +835,13 @@ Kälte)
 
 Steuerbegünstigungen bei der Mineralölsteuer. V des EFD
 
-Zolltarifnummer
+Zolltarifnummer12
 
 Warenbezeichnung
 
 Ermässigter
 Steuersatz
 Steuer
-
-2710.
 
 2901.
 
@@ -829,27 +853,9 @@ Steuer
 
 3811.
 
+3814.
+
 Steuerzuschlag
-
-1211
-1212
-1219
-1911
-
-Benzin und seine Fraktionen
-White Spirit
-Öle dieser Nummer
-Petroleum
-
-8.80
-9.20
-3.—
-9.50
-
-frei
-frei
-frei
-frei
 
 1912
 1919
@@ -944,6 +950,10 @@ frei
 
 frei
 
+8.80
+
+frei
+
 1091
 2421
 2991
@@ -975,6 +985,8 @@ frei
 6010
 9010
 
+0010
+
 Kohlenwasserstoffe, cyclische
 
 Acyclische Alkohole und ihre
@@ -992,6 +1004,11 @@ Mineralöle oder für andere zu
 gleichen Zwecken wie Mineralöle
 verwendete Flüssigkeiten, andere als
 Additive für Schmieröle
+Zusammengesetzte organische
+Lösungs- und Verdünnungsmittel,
+anderweit weder genannt noch
+inbegriffen; Zubereitungen zum
+Entfernen von Farben oder Lacken
 
 Verwendung
 
@@ -999,7 +1016,7 @@ Verwendung
 
 641.612
 
-Zolltarifnummer
+Zolltarifnummer12
 
 Steuern
 
@@ -1009,23 +1026,12 @@ Ermässigter
 Steuersatz
 Steuer
 
-3814.
-
 3817.
 3824.
 
-0010
+3826.
 
 0010
-
-Zusammengesetzte organische
-Lösungs- und Verdünnungsmittel,
-anderweit weder genannt noch
-inbegriffen; Zubereitungen zum
-Entfernen von Farben oder Lacken
-Alkylbenzol- und AlkylnaphthalinGemische
-
-Verwendung
 
 Steuerzuschlag
 
@@ -1033,11 +1039,7 @@ Steuerzuschlag
 
 frei
 
-8.80
-
-frei
-
-9030
+9920
 
 Chemische Erzeugnisse und
 Zubereitungen der chemischen
@@ -1070,10 +1072,10 @@ frei
 
 frei
 
-3826.
-
 …
 2710.
+
+Alkylbenzol- und AlkylnaphthalinGemische
 
 1992
 
@@ -1083,6 +1085,8 @@ Fr.
 – mittel und schwer
 
 3.60
+
+Verwendung
 
 frei
 
@@ -1110,8 +1114,7 @@ Fr.
 1210
 1310
 1410
-
-10
+1910
 
 Erdgas und andere gasförmige
 Kohlenwasserstoffe:
@@ -1120,6 +1123,11 @@ Kohlenwasserstoffe:
 – – Propan
 – – Butane
 – – Ethylen, Propylen,
+Butylen und Butadien
+– – andere
+– in gasförmigem Zustand:
+
+10
 
 –.90
 1.10
@@ -1129,47 +1137,8 @@ frei
 frei
 frei
 
-– Antrieb von
-Gasturbinen zur
-Kompression des
-Erdgases in Transitleitungen usw.
-– Antrieb von
-Gasturbinen und
-
-641.612
-
-Steuerbegünstigungen bei der Mineralölsteuer. V des EFD
-
-Zolltarifnummer
-
-Warenbezeichnung
-
-Ermässigter
-Steuersatz
-Steuer
-
-1910
-
-Butylen und Butadien
-– – andere
-
-2110
-2910
-
-– in gasförmigem Zustand:
-– – Erdgas
-– – andere
-
-Steuerzuschlag
-
 1.10
 1.10
-
-frei
-frei
-
-2.10
-2.10
 
 frei
 frei
@@ -1177,10 +1146,43 @@ frei
 je 1000 kg
 Fr.
 
-Verwendung
-
+– Antrieb von
+Gasturbinen zur
+Kompression des
+Erdgases in Transitleitungen usw.
+– Antrieb von
+Gasturbinen und
 -motoren stationärer
 Stromerzeugungsanlagen und WärmeKraft-Kopplungsanlagen
+
+641.612
+
+Steuerbegünstigungen bei der Mineralölsteuer. V des EFD
+
+Zolltarifnummer12
+
+Warenbezeichnung
+
+Ermässigter
+Steuersatz
+Steuer
+
+2110
+2910
+
+– – Erdgas
+– – andere
+
+2.10
+2.10
+
+Verwendung
+
+Steuerzuschlag
+
+frei
+frei
+
 – Ausprobieren von
 neuen Motoren und
 Gasturbinen eigener
