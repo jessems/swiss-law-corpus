@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "673.100"
 title: "Gesetz über die Gebäudeversicherung"
 lang: "de"
-version: "2016-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/673.100/versions/2159/show_as_json"
+version: "2017-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/673.100/versions/2302/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/860"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Gebäudeversicherung
 
 (Gebäudeversicherungsgesetz, GebVG)
 
-Vom 19.09.2006 (Stand 01.01.2016)
+Vom 19.09.2006 (Stand 01.01.2017)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -414,6 +414,10 @@ beschliesst:
 
 <sup>1</sup> Die verschiedenen Versicherungssparten, namentlich obligatorische und freiwillige Sparten sowie durch Dekret übertragene Zusatzaufgaben, sind selbsttragend zu führen.
 
+###### § 44a \* Überschuss
+
+<sup>1</sup> Bleibt bei der freiwilligen Gebäudewasserversicherung und den durch Dekret übertragenen Zusatzaufgaben insgesamt ein Jahresüberschuss, sind davon 18 % dem Kanton abzuliefern. Vom Jahresüberschuss können Verluste aus sieben vorangegangenen Geschäftsjahren abgezogen werden, soweit sie bei der Berechnung der Überschüsse dieser Jahre nicht berücksichtigt werden konnten. Bestehen während mehrerer Jahre Überschüsse, sind die Prämien oder Leistungen anzupassen.
+
 ## 4.2. Organisation
 
 ###### § 45 Verwaltungsrat
@@ -510,6 +514,10 @@ beschliesst:
 
 <sup>5</sup> Rechtsmittel und zivilrechtliche Streitigkeiten, die im Zeitpunkt des Inkrafttretens dieses Gesetzes hängig sind, werden nach bisherigem Recht beurteilt. Anstelle der Oberschätzungsbehörde entscheidet das Spezialverwaltungsgericht. \*
 
+###### § 55a \* Übergangsrecht zur Änderung vom 13. September 2016
+
+<sup>1</sup> Vom Jahresüberschuss gemäss § 44a können Verluste erstmals aus dem Geschäftsjahr 2017 und den Folgejahren abgezogen werden.
+
 Aarau, 19. September 2006
 
 Präsidentin des Grossen Rats
@@ -564,6 +572,8 @@ Schmid
 | 06.12.2011 | 01.01.2013 | § 55 Abs. 5 | geändert | 2012/5-02 |
 | 30.06.2015 | 01.01.2016 | § 45 Abs. 1 | geändert | 2015/6-10 |
 | 30.06.2015 | 01.01.2016 | § 45 Abs. 1<sup>bis</sup> | eingefügt | 2015/6-10 |
+| 13.09.2016 | 01.01.2017 | § 44a | eingefügt | 2016/7-10 |
+| 13.09.2016 | 01.01.2017 | § 55a | eingefügt | 2016/7-10 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -593,6 +603,7 @@ Schmid
 | § 36 Abs. 3 | 15.11.2011 | 01.07.2012 | geändert | 2012/3-06 |
 | § 37 Abs. 2 | 15.11.2011 | 01.07.2012 | geändert | 2012/3-06 |
 | § 40 Abs. 2 | 15.11.2011 | 01.07.2012 | eingefügt | 2012/3-06 |
+| § 44a | 13.09.2016 | 01.01.2017 | eingefügt | 2016/7-10 |
 | § 45 Abs. 1 | 15.11.2011 | 01.07.2012 | geändert | 2012/3-06 |
 | § 45 Abs. 1 | 30.06.2015 | 01.01.2016 | geändert | 2015/6-10 |
 | § 45 Abs. 1<sup>bis</sup> | 30.06.2015 | 01.01.2016 | eingefügt | 2015/6-10 |
@@ -601,6 +612,7 @@ Schmid
 | § 51 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 51 Abs. 4 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
 | § 55 Abs. 5 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 55a | 13.09.2016 | 01.01.2017 | eingefügt | 2016/7-10 |
 
 [^1]: AGS Bd. 2 S. 509; Bd. 13 S. 251, 437; 1996 S. 327; 1998 S. 202; 2000 S. 246; 2006 S. 330
 [^2]: RRB vom 2. Mai 2007
