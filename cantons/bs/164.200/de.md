@@ -3,171 +3,116 @@ jurisdiction: "BS"
 number: "164.200"
 title: "Verordnung über die Ausrichtung von Anerkennungsprämien an die Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/10603/de"
+version: "2017-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/164.200/versions/3913/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2850"
-format: "pdf"
+format: "lexwork"
 ---
 
-Anerkennungsprämien: Verordnung
-
 164.200
 
-Verordnung über die Ausrichtung von Anerkennungsprämien
-an die Mitarbeiterinnen und Mitarbeiter des Kantons BaselStadt (Anerkennungsprämien-Verordnung)
-Vom 9. Dezember 1997 (Stand 1. Juli 2007)
+Verordnung über die Ausrichtung von Anerkennungsprämien an die Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt
+
+(Anerkennungsprämien-Verordnung)
+
+Vom 9. Dezember 1997 (Stand 1. Januar 2017)
+
 Der Regierungsrat des Kantons Basel-Stadt
+
 beschliesst:
 
-§ 1.
+###### § 1 Grundsatz
 
-Grundsatz
+<sup>1</sup> Bei der Kantonalen Verwaltung Basel-Stadt wird für hervorragende Leistungen eine Anerkennungsprämie ausgerichtet.
 
-Bei der Kantonalen Verwaltung Basel-Stadt wird für hervorragende
-Leistungen eine Anerkennungsprämie ausgerichtet.
-1
+###### § 2 Anspruch
 
-§ 2.
+<sup>1</sup> Es gibt keinen rechtlich durchsetzbaren Anspruch auf eine Anerkennungsprämie.
 
-Anspruch
+###### § 3 Geltungsbereich
 
-Es gibt keinen rechtlich durchsetzbaren Anspruch auf eine Anerkennungsprämie.
-1
+<sup>1</sup> Anerkennungsprämien können allen Mitarbeiterinnen und Mitarbeitern der Kantonalen Verwaltung Basel-Stadt – unabhängig von Anstellungsverhältnis oder Beschäftigungsgrad – zugesprochen werden. Massgebend sind ausschliesslich die nachfolgend definierten Leistungskriterien.
 
-§ 3.
+###### § 4 Kriterien für hervorragende Leistungen
 
-Geltungsbereich
+<sup>1</sup> Als qualitativ hervorragende Leistungen gelten solche, die offensichtlich und erheblich über das in der massgebenden Funktionsbeschreibung festgelegte Anforderungsprofil der Stelleninhaberin bzw. des Stelleninhabers hinausgehen.
 
-Anerkennungsprämien können allen Mitarbeiterinnen und Mitarbeitern der Kantonalen Verwaltung Basel-Stadt – unabhängig von Anstellungsverhältnis oder Beschäftigungsgrad – zugesprochen werden.
-Massgebend sind ausschliesslich die nachfolgend definierten Leistungskriterien.
-1
+<sup>2</sup> Als quantitativ hervorragende Leistung gilt der überdurchschnittliche Einsatz Einzelner oder von Gruppen, der wesentlich zu einer Zielerfüllung beiträgt, die unter normalen Voraussetzungen nicht erreicht werden könnte oder zu einer messbaren und wünschenswerten Übererfüllung vereinbarter Ziele führt.
 
-§ 4.
+<sup>3</sup> Für Gruppen sind messbar höhere Gruppenleistungen, die durch leistungsorientierten Teamgeist und beispielhafte Beiträge zur Erreichung von Gruppenzielen führen, massgebend.
 
-Kriterien für hervorragende Leistungen
+###### § 5 \* Formen der Anerkennungsprämie, Zeitpunkt der Abgabe
 
-Als qualitativ hervorragende Leistungen gelten solche, die offensichtlich und erheblich über das in der massgebenden Funktionsbeschreibung festgelegte Anforderungsprofil der Stelleninhaberin bzw.
-des Stelleninhabers hinausgehen.
-2
-Als quantitativ hervorragende Leistung gilt der überdurchschnittliche Einsatz Einzelner oder von Gruppen, der wesentlich zu einer Zielerfüllung beiträgt, die unter normalen Voraussetzungen nicht erreicht
-werden könnte oder zu einer messbaren und wünschenswerten Übererfüllung vereinbarter Ziele führt.
-3
-Für Gruppen sind messbar höhere Gruppenleistungen, die durch
-leistungsorientierten Teamgeist und beispielhafte Beiträge zur Erreichung von Gruppenzielen führen, massgebend.
-1
+<sup>1</sup> Anerkennungsprämien werden als Natural-, Zeit- oder Geldleistungen zugesprochen.
 
-§ 5. 1)
+<sup>2</sup> Anerkennungsprämien in Form von Naturalleistungen (Gegenstände, Gutscheine oder Dienstleistungen) bis zum Wert von 300 Franken sind Spontanprämien. Sie werden unmittelbar nach der erbrachten ausserordentlichen Leistung zugesprochen.
 
-Formen der Anerkennungsprämie, Zeitpunkt der Abgabe
+<sup>3</sup> Anerkennungsprämien in Form von bezahltem Urlaub umfassen mindestens einen, höchstens drei Arbeitstage. Sie können spontan zugesprochen werden.
 
-Anerkennungsprämien werden als Natural-, Zeit- oder Geldleistungen zugesprochen.
-1
+<sup>4</sup> Anerkennungsprämien in Form von Geld betragen mindestens 400, höchstens 3'000 Franken pro Jahr. Grundlage für die Festsetzung von Geldprämien ist die Mitarbeiterbeurteilung im Rahmen der jährlich stattfindenden Mitarbeiterinnen- und Mitarbeitergespräche (MAG).
 
-1)
+###### § 6 Kompetenzdelegation
 
-§ 5 in der Fassung des RRB vom 20. 3. 2007 (wirk sam seit 1. 7. 2007).
+<sup>1</sup> Die Departementsvorsteherinnen und Departementsvorsteher bezeichnen die ihnen unterstellten Leitungsfunktionen, die Anerkennungsprämien ausrichten können.
 
-1
+###### § 7 Wahrnehmung der Kompetenz
 
-164.200
+<sup>1</sup> Die dazu ermächtigten Leitungsfunktionen können einmalige oder über längere Zeit erbrachte hervorragende persönliche Leistungen von Mitarbeiterinnen, Mitarbeitern oder Gruppen ihres Leitungsbereichs mit Anerkennungsprämien auszeichnen.
 
-Staatspersonal: Lohn und Entschädigungen
+###### § 8 \* Kreis der Bezügerinnen und Bezüger \*
 
-Anerkennungsprämien in Form von Naturalleistungen (Gegenstände, Gutscheine oder Dienstleistungen) bis zum Wert von 300 Franken
-sind Spontanprämien. Sie werden unmittelbar nach der erbrachten
-ausserordentlichen Leistung zugesprochen.
-3
-Anerkennungsprämien in Form von bezahltem Urlaub umfassen
-mindestens einen, höchstens drei Arbeitstage. Sie können spontan zugesprochen werden.
-4
-Anerkennungsprämien in Form von Geld betragen mindestens 400,
-höchstens 3'000 Franken pro Jahr. Grundlage für die Festsetzung von
-Geldprämien ist die Mitarbeiterbeurteilung im Rahmen der jährlich
-stattfindenden Mitarbeiterinnen- und Mitarbeitergespräche (MAG).
-2
+<sup>1</sup> Die Anerkennungsprämien werden innerhalb der Leitungsbereiche auf einen engen Kreis von Bezügerinnen und Bezügern beschränkt.
 
-§ 6.
+<sup>2</sup> Beim Zuspruch der Anerkennungsprämie ist auf die Gleichbehandlung von Frauen und Männern sowie Mitarbeitenden in tiefen und hohen Lohnklassen zu achten.
 
-Kompetenzdelegation
+###### § 9 \* Verhältnis zu anderen lohnrelevanten Massnahmen
 
-Die Departementsvorsteherinnen und Departementsvorsteher bezeichnen die ihnen unterstellten Leitungsfunktionen, die Anerkennungsprämien ausrichten können.
-1
+<sup>1</sup> Beim Zuspruch von Anerkennungsprämien können andere Lohn- und Personalentwicklungsmassnahmen wie Beschleunigung des Stufenanstiegs, ad personam Einreihung, Aus- und Weiterbildungsurlaub usw. mitberücksichtigt werden.
 
-§ 7.
+###### § 10 \* Verfügbare Mittel
 
-Wahrnehmung der Kompetenz
+<sup>1</sup> Für die Anerkennungsprämie wird jährlich ein Betrag von 1 Promille der Lohnsumme inkl. Arbeitgeber-Sozialbeiträge für die Departemente und Direktionen im Budget eingestellt. \*
 
-Die dazu ermächtigten Leitungsfunktionen können einmalige oder
-über längere Zeit erbrachte hervorragende persönliche Leistungen
-von Mitarbeiterinnen, Mitarbeitern oder Gruppen ihres Leitungsbereichs mit Anerkennungsprämien auszeichnen.
-1
+<sup>2</sup> Der zur Verfügung gestellte Betrag darf nur für Anerkennungsprämien verwendet werden.
 
-§ 8. 2)
+###### § 11 \* Informationspflicht, Aufsichtspflicht
 
-Kreis der Bezügerinnen und Bezüger 3)
+<sup>1</sup> Die zuständigen Leitungsfunktionen informieren die vorgesetzte Stelle und den zuständigen dezentralen Personaldienst über die Ausrichtung von Anerkennungsprämien.
 
-Die Anerkennungsprämien werden innerhalb der Leitungsbereiche
-auf einen engen Kreis von Bezügerinnen und Bezügern beschränkt.
-2
-Beim Zuspruch der Anerkennungsprämie ist auf die Gleichbehandlung von Frauen und Männern sowie Mitarbeitenden in tiefen und hohen Lohnklassen zu achten.
-1
+<sup>2</sup> Der zuständige dezentrale Personaldienst überprüft die Einhaltung der Vorgaben und der Gleichbehandlung und interveniert bei deren Nichtbeachtung.
 
-§ 9. 4)
+###### § 12 \* Schlussbestimmungen
 
-Verhältnis zu anderen lohnrelevanten Massnahmen
+###### § 13
 
-Beim Zuspruch von Anerkennungsprämien können andere Lohnund Personalentwicklungsmassnahmen wie Beschleunigung des Stufenanstiegs, ad personam Einreihung, Aus- und Weiterbildungsurlaub
-usw. mitberücksichtigt werden.
-1
+<sup>1</sup> Diese Verordnung ist zu publizieren; sie wird am 1. Januar 1998 wirksam.
 
-§ 10. 5)
+KB 17.12.1997
 
-Verfügbare Mittel
+# Änderungstabelle - Nach Beschluss
 
-Für die Anerkennungsprämie wird jährlich ein Betrag von 1,2 Promille der Lohnsumme inkl. Arbeitgeber-Sozialbeiträge für die Departemente und Direktionen im Budget eingestellt.
-2
-Der zur Verfügung gestellte Betrag darf nur für Anerkennungsprämien verwendet werden.
-1
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 09.12.1997 | 01.01.1998 | Erlass | Erstfassung | KB 17.12.1997 |
+| 30.11.1999 | 09.12.1999 | § 8 | Titel geändert | - |
+| 20.03.2007 | 01.07.2007 | § 5 | totalrevidiert | - |
+| 20.03.2007 | 01.07.2007 | § 8 | totalrevidiert | - |
+| 20.03.2007 | 01.07.2007 | § 9 | totalrevidiert | - |
+| 20.03.2007 | 01.07.2007 | § 10 | totalrevidiert | - |
+| 20.03.2007 | 01.07.2007 | § 11 | totalrevidiert | - |
+| 20.03.2007 | 01.07.2007 | § 12 | aufgehoben | - |
+| 23.08.2016 | 01.01.2017 | § 10 Abs. 1 | geändert | KB 27.08.2016 |
 
-§ 8 in der Fassung des RRB vom 20. 3. 2007 (wirksam seit 1. 7. 2007).
-§ 8 Titel in der Fassung des RRB vom 30. 11. 1999 (wirksam seit 9. 12. 1999).
-§ 9 in der Fassung des RRB vom 20. 3. 2007 (wirksam seit 1. 7. 2007).
-5)
-§ 10 in der Fassung des RRB vom 20. 3. 2007 (wirksam seit 1. 7. 2007).
-2)
-3)
-4)
+# Änderungstabelle - Nach Artikel
 
-2
-
-Anerkennungsprämien: Verordnung
-
-§ 11. 6)
-
-164.200
-
-Informationspflicht, Aufsichtspflicht
-
-Die zuständigen Leitungsfunktionen informieren die vorgesetzte
-Stelle und den zuständigen dezentralen Personaldienst über die Ausrichtung von Anerkennungsprämien.
-2
-Der zuständige dezentrale Personaldienst überprüft die Einhaltung
-der Vorgaben und der Gleichbehandlung und interveniert bei deren
-Nichtbeachtung.
-1
-
-§ 12. 7)
-
-Schlussbestimmungen
-
-§ 13.
-Diese Verordnung ist zu publizieren; sie wird am 1. Januar 1998 wirksam.
-1
-
-§ 11 samt Titel in der Fassung des RRB vom 20. 3. 2007 (wirksam seit 1. 7.
-2007).
-7)
-§ 12 aufgehoben durch RRB vom 20. 3. 2007 (wirksam seit 1. 7. 2007).
-6)
-
-3
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 09.12.1997 | 01.01.1998 | Erstfassung | KB 17.12.1997 |
+| § 5 | 20.03.2007 | 01.07.2007 | totalrevidiert | - |
+| § 8 | 30.11.1999 | 09.12.1999 | Titel geändert | - |
+| § 8 | 20.03.2007 | 01.07.2007 | totalrevidiert | - |
+| § 9 | 20.03.2007 | 01.07.2007 | totalrevidiert | - |
+| § 10 | 20.03.2007 | 01.07.2007 | totalrevidiert | - |
+| § 10 Abs. 1 | 23.08.2016 | 01.01.2017 | geändert | KB 27.08.2016 |
+| § 11 | 20.03.2007 | 01.07.2007 | totalrevidiert | - |
+| § 12 | 20.03.2007 | 01.07.2007 | aufgehoben | - |
