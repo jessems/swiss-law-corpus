@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "416.100"
 title: "Legge sull’orientamento scolastico e professionale e sulla formazione professionale e continua"
 lang: "it"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/119109/it"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/119114/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21581"
 format: "pdf"
 ---
@@ -743,9 +743,13 @@ Pubblicata nel BU 1998, 327.
 La denominazione dei titoli è stata modificata in capitoli dalla L 17.10.2006; in vigore dal 1.1.2007 BU 2006, 554.
 79
 
-Norma transitoria
+Norma transitoria: BU 2015, 35 (17 dicembre 2014)
 Il fondo cantonale per la formazione professionale versa per l’anno 2015 un contributo
 straordinario al Cantone Ticino pari a 1’600’000.– franchi.
+80
+
+Norma transitoria: BU 2016, 448 (20 settembre 2016)
+L’applicazione dell’art. 34 cpv. 4 è sospesa per gli anni 2017, 2018 e 2019.
 
 73
 
@@ -762,4 +766,6 @@ Numero dell’articolo modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - B
 Entrata in vigore: 1° settembre 1998 - BU 1998, 333.
 79
 Norma transitoria introdotta dalla L 17.12.2014; in vigore dal 1.1.2015 - BU 2015, 35.
+80
+Norma transitoria introdotta dalla L 20.9.2016; in vigore dal 1.1.2017 - BU 2016, 448.
 74
