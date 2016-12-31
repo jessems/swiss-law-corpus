@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "811.01"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/105926/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/105933/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20182"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 811.01
 
 Gesundheitsgesetz * (GesG)
-vom 02.12.1984 (Stand 01.01.2014)
+vom 02.12.1984 (Stand 01.01.2017)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -89,8 +89,7 @@ Behandlung, besondere Behandlungsmodelle und vernetzte Versorgung,
 Aus-, Weiter- und Fortbildung,
 Erhebung und Auswertung von Grundlagen betreffend den Gesundheitszustand und die Versorgung der Bevölkerung.
 2
-Er kann mit Anbieterinnen und Anbietern von Leistungen nach Absatz 1 Leistungsverträge abschliessen, in denen Art, Menge und Qualität der Leistungen,
-deren Abgeltung und die Qualitätssicherung geregelt werden.
+Er kann mit Anbieterinnen und Anbietern von Leistungen nach Absatz 1 Leistungsverträge abschliessen. *
 Art. 4a *
 2.3 Übertragbare Krankheiten
 1
@@ -108,20 +107,20 @@ gesundheitspolizeiliche Vorschriften erlassen und Massnahmen getroffen.
 
 Dieses Gesetz und die Verordnungen des Regierungsrates regeln insbesondere die Aufsicht über *
 a
+b
 
 die Berufe des Gesundheitswesens,
+den Verkehr mit Heilmitteln,
 
 3
 
 811.01
 
-b
 c*
 d*
 e*
 f*
 
-den Verkehr mit Heilmitteln,
 den Verkehr mit Chemikalien,
 den Verkehr mit Lebensmitteln,
 die Schwimmbäder und
@@ -1544,6 +1543,7 @@ Beschluss
 01.02.2012
 13.06.2013
 13.06.2013
+09.09.2015
 
 24
 Inkrafttreten
@@ -1578,6 +1578,7 @@ Inkrafttreten
 01.01.2013
 01.01.2014
 01.01.2014
+01.01.2017
 
 Element
 Art. 15b Abs. 1, f
@@ -1611,6 +1612,7 @@ Art. 41d
 Art. 41e
 Art. 17c
 Art. 18
+Art. 4 Abs. 2
 
 Änderung
 aufgehoben
@@ -1644,6 +1646,7 @@ aufgehoben
 aufgehoben
 eingefügt
 Titel geändert
+geändert
 
 BAG-Fundstelle
 10-86
@@ -1677,6 +1680,7 @@ BAG-Fundstelle
 12-47
 13-89
 13-89
+16-079
 
 25
 
@@ -1689,6 +1693,7 @@ Erlasstitel
 Art. 1 Abs. 3
 Art. 3 Abs. 2
 Art. 4
+Art. 4 Abs. 2
 Art. 4a
 Art. 5 Abs. 2
 Art. 5 Abs. 2, c
@@ -1725,7 +1730,6 @@ Art. 17b
 Art. 17c
 Art. 18
 Art. 18
-Art. 19
 
 Beschluss
 02.12.1984
@@ -1733,6 +1737,7 @@ Beschluss
 16.03.1993
 06.02.2001
 19.01.2010
+09.09.2015
 16.03.1993
 19.01.2010
 19.01.2010
@@ -1769,7 +1774,6 @@ Beschluss
 13.06.2013
 19.01.2010
 13.06.2013
-06.02.2001
 
 Inkrafttreten
 01.01.1985
@@ -1777,6 +1781,7 @@ Inkrafttreten
 01.01.1994
 01.01.2002
 01.01.2011
+01.01.2017
 01.01.1994
 01.01.2011
 01.01.2011
@@ -1813,10 +1818,10 @@ Inkrafttreten
 01.01.2014
 01.01.2011
 01.01.2014
-01.01.2002
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -1857,7 +1862,6 @@ eingefügt
 eingefügt
 geändert
 Titel geändert
-geändert
 
 BAG-Fundstelle
 1984 d 191 | f 197
@@ -1865,6 +1869,7 @@ BAG-Fundstelle
 1993 d 233 | f 245
 01-83
 10-86
+16-079
 1993 d 233 | f 245
 10-86
 10-86
@@ -1901,10 +1906,10 @@ BAG-Fundstelle
 13-89
 10-86
 13-89
-01-83
 
 811.01
 Element
+Art. 19
 Art. 19a
 Art. 20
 Art. 20 Abs. 3
@@ -1949,10 +1954,10 @@ Art. 39a
 Art. 39a Abs. 2
 Art. 40
 Art. 40a
-Art. 40b
 
 26
 Beschluss
+06.02.2001
 06.02.2001
 06.02.2001
 19.01.2010
@@ -1997,9 +2002,9 @@ Beschluss
 31.03.2008
 06.02.2001
 01.02.2012
-01.02.2012
 
 Inkrafttreten
+01.01.2002
 01.01.2002
 01.01.2002
 01.01.2011
@@ -2044,9 +2049,9 @@ Inkrafttreten
 01.12.2008
 01.01.2002
 01.01.2013
-01.01.2013
 
 Änderung
+geändert
 eingefügt
 geändert
 geändert
@@ -2091,9 +2096,9 @@ eingefügt
 geändert
 geändert
 aufgehoben
-aufgehoben
 
 BAG-Fundstelle
+01-83
 01-83
 01-83
 10-86
@@ -2138,10 +2143,10 @@ BAG-Fundstelle
 08-102
 01-83
 12-47
-12-47
 
 27
 Element
+Art. 40b
 Art. 40c
 Titel 3.2
 Art. 41
@@ -2176,6 +2181,7 @@ Art. T2-1
 
 811.01
 Beschluss
+01.02.2012
 06.02.2001
 01.02.2012
 01.02.2012
@@ -2209,6 +2215,7 @@ Beschluss
 06.02.2001
 
 Inkrafttreten
+01.01.2013
 01.01.2002
 01.01.2013
 01.01.2013
@@ -2242,6 +2249,7 @@ Inkrafttreten
 01.01.2002
 
 Änderung
+aufgehoben
 eingefügt
 aufgehoben
 aufgehoben
@@ -2275,6 +2283,7 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
+12-47
 01-83
 12-47
 12-47
