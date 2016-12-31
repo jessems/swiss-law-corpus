@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "894c"
 title: "Beschluss über die Beitragsansätze in sozialen Einrichtungen gemäss § 2 des Gesetzes über soziale Einrichtungen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/180954/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/180955/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32112"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Beschluss
 über die Beitragsansätze in sozialen Einrichtungen
 gemäss § 2 des Gesetzes über soziale Einrichtungen
 (Beitragsbeschluss)
-vom 11. Dezember 2007 (Stand 1. Januar 2013)
+vom 11. Dezember 2007 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 5 Absatz 2b des Gesetzes über soziale Einrichtungen vom 19. März 2007 1,
@@ -84,18 +84,14 @@ Das Kostgeld wird in den Monaten, in welchen der Ein- oder der Austritt liegt, t
 
 Sonderschulinternate
 Das Kostgeld in anerkannten Sonderschulinternaten beträgt pro Person und Monat.
-a.
-bei 4 oder 5 Übernachtungen in der Woche
-Fr. 120.–
-b.
-bei 3 Übernachtungen in der Woche
-Fr. 90.–
-c.
-bei 2 Übernachtungen in der Woche
-Fr. 60.–
-d.
-bei 1 Übernachtung in der Woche
-Fr. 30.–
+a. * bei 4 oder 5 Übernachtungen in der Woche
+Fr. 300.–
+b. * bei 3 Übernachtungen in der Woche
+Fr. 225.–
+c. * bei 2 Übernachtungen in der Woche
+Fr. 150.–
+d. * bei 1 Übernachtung in der Woche
+Fr. 75.–
 2
 Treten Kinder und Jugendliche während des Schuljahres in ein anerkanntes Sonderschulinternat ein oder aus einem solchen aus, wird der Ein- oder Austrittsmonat anteilsmässig in Rechnung gestellt.
 1
@@ -138,18 +134,14 @@ und Kalendertag.
 
 Kostenbeteiligung
 Die Höhe der Kostenbeteiligung von erwachsenen Personen mit Behinderungen in anerkannten stationären Einrichtungen sowie in Werk-, Beschäftigungs- und Tagesstätten,
-die keinen Lohn ausrichten, beträgt pro Person und Tag
-a.
-ohne besonderen Pflegebedarf (keine Hilflosenentschädigung)
-Fr. 113.–
-b.
-mit geringem Pflegebedarf (Entschädigung für Hilflosigkeit leichten Grades)
-Fr. 125.–
-c.
-mit mittlerem Pflegebedarf (Entschädigung für Hilflosigkeit mittleren Grades)
-Fr. 142.–
-d.
-mit hohem Pflegebedarf (Entschädigung für Hilflosigkeit schweren Grades)
+die keinen Lohn ausrichten, beträgt pro Person und Tag bei einer *
+a. * Person ohne Hilflosenentschädigung
+Fr. 145.–
+b. * Person mit einer Entschädigung für Hilflosigkeit leichten Grades
+Fr. 150.–
+c. * Person mit einer Entschädigung für Hilflosigkeit mittleren Grades
+Fr. 155.–
+d. * Person mit einer Entschädigung für Hilflosigkeit schweren Grades
 Fr. 160.–
 1
 
@@ -208,8 +200,17 @@ Erlass
 §3
 § 3a
 § 3b
+§ 3b Abs. 1, a.
+§ 3b Abs. 1, b.
+§ 3b Abs. 1, c.
+§ 3b Abs. 1, d.
 § 3c
 §5
+§ 5 Abs. 1
+§ 5 Abs. 1, a.
+§ 5 Abs. 1, b.
+§ 5 Abs. 1, c.
+§ 5 Abs. 1, d.
 § 6 Abs. 1
 
 Beschlussdatum
@@ -217,8 +218,17 @@ Beschlussdatum
 02.03.2010
 02.03.2010
 02.03.2010
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
 02.03.2010
 27.11.2012
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
 25.11.2008
 
 Inkrafttreten
@@ -226,8 +236,17 @@ Inkrafttreten
 01.01.2010
 01.01.2010
 01.01.2010
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2010
 01.01.2013
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2009
 
 Änderung
@@ -235,7 +254,16 @@ Erstfassung
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 
@@ -244,8 +272,17 @@ G 2007 558
 G 2010 41
 G 2010 41
 G 2010 41
+G 2016-74
+G 2016-74
+G 2016-74
+G 2016-74
 G 2010 41
 G 2012 326
+G 2016-74
+G 2016-74
+G 2016-74
+G 2016-74
+G 2016-74
 G 2008 423
 
 6
@@ -261,6 +298,15 @@ Beschlussdatum
 02.03.2010
 02.03.2010
 27.11.2012
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
 
 Inkrafttreten
 01.01.2008
@@ -270,6 +316,15 @@ Inkrafttreten
 01.01.2010
 01.01.2010
 01.01.2013
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Element
 Erlass
@@ -279,6 +334,15 @@ Erlass
 § 3b
 § 3c
 §5
+§ 3b Abs. 1, a.
+§ 3b Abs. 1, b.
+§ 3b Abs. 1, c.
+§ 3b Abs. 1, d.
+§ 5 Abs. 1
+§ 5 Abs. 1, a.
+§ 5 Abs. 1, b.
+§ 5 Abs. 1, c.
+§ 5 Abs. 1, d.
 
 Änderung
 Erstfassung
@@ -287,6 +351,15 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 
 Fundstelle G
@@ -297,3 +370,12 @@ G 2010 41
 G 2010 41
 G 2010 41
 G 2012 326
+G 2016-74
+G 2016-74
+G 2016-74
+G 2016-74
+G 2016-74
+G 2016-74
+G 2016-74
+G 2016-74
+G 2016-74
