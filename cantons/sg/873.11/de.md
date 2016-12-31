@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "873.11"
 title: "Verordnung zum Gesetz über die Gebäudeversicherung"
 lang: "de"
-version: "2016-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/873.11/versions/1991/show_as_json"
+version: "2017-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/873.11/versions/2153/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15054"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Gesetz über die Gebäudeversicherung
 
-vom 18.09.2001 (Stand 01.06.2016)
+vom 18.09.2001 (Stand 01.01.2017)
 
 Die Regierung des Kantons St.Gallen
 
@@ -414,6 +414,17 @@ als Verordnung:[^2]
 
 <sup>2</sup> Teilschäden an Abbruchbauten entsprechen dem Abbruchwert vor Eintritt des Schadenereignisses, abzüglich des Verkaufswertes der Überreste.
 
+###### Art. 53<sup>bis</sup>\* Kürzung bei Verletzung der Pflicht zur Verhütung von Elementarschäden
+
+<sup>1</sup> Das Ausmass der Kürzung der Versicherungsleistung nach Art. 33 Abs. 2 Ziff.1bis des Gesetzes über die Gebäudeversicherung vom 26. Dezember 1960[^9] ist abhängig vom Schweregrad der Verletzung der Pflicht zur Verhütung von Elementarschäden.
+
+<sup>2</sup> Eine Kürzung erfolgt nur, wenn zugleich:
+
+- a) die Pflichtverletzung den eingetretenen Gebäudeschaden zumindest begünstigt hat;
+- b) die den Schaden verursachende Gefährdung für den Versicherten nach allgemeiner Erfahrung erkennbar sein musste;
+- c) der Unterhalt des Gebäudes offenkundig stark vernachlässigt und dessen Verletzlichkeit dadurch spürbar erhöht worden ist;
+- d) die Ertüchtigung des Gebäudes oder eine besondere Schutzmassnahme nach allgemeiner Erfahrung geboten sowie verhältnismässig und zumutbar gewesen wäre.
+
 ## (4.3.) 3. Selbstbehalt
 
 ###### Art. 54 Pflichtselbstbehalt
@@ -436,6 +447,21 @@ als Verordnung:[^2]
 
 <sup>4</sup> Für Bauzeitversicherungen ist kein Wahlselbstbehalt zulässig.\*
 
+###### Art. 55<sup>bis</sup>\* Gefährdungsabhängiger Selbstbehalt a) Anwendung
+
+<sup>1</sup> Der gefährdungsabhängige Selbstbehalt kommt im Fall eines Elementarschadens zur Anwendung, wenn:
+
+- a) eine konstruktive Unzulänglichkeit des Gebäudes den Schaden begünstigt hat oder
+- b) eine besondere Schutzmassnahme zwar nach allgemeiner Erfahrung geboten wäre, aber nicht verhältnismässig und zumutbar ist.
+
+<sup>2</sup> Eine konstruktive Unzulänglichkeit ist gegeben, wenn ein Gebäude oder Gebäudeteil die Schutzziele nach Art. 32quater Bst. a bis c dieses Erlasses nicht erfüllt.
+
+<sup>3</sup> Der gefährdungsabhängige Selbstbehalt wird auch auf die Nebenleistungen nach Art. 41 des Gesetzes über die Gebäudeversicherung vom 26. Dezember 1960[^10] angewendet.
+
+###### Art. 55<sup>ter</sup>\* b) Bemessung
+
+<sup>1</sup> Der gefährdungsabhängige Selbstbehalt beträgt zusätzlich zum Pflicht- oder Wahlselbstbehalt 8 Prozent der Versicherungsleistung. Im Übrigen gelten die absoluten Höchstbeträge nach Art. 36quater Abs. 2 des Gesetzes über die Gebäudeversicherung vom 26. Dezember 1960[^11].
+
 ## (4.4.) 4. Auszahlungsvoraussetzungen
 
 ###### Art. 56 Wiederherstellung
@@ -447,13 +473,13 @@ als Verordnung:[^2]
 - a) mit der Wiederherstellung begonnen wurde;
 - b) sein Volumen 90 Prozent des ursprünglichen Ausmasses nicht erreicht.
 
-<sup>3</sup> Wird das Gebäude innert dreier Jahre wiederhergestellt, haben Grundpfandberechtigte die Versicherungssumme der Eigentümerschaft zu überlassen.[^9] Die Versicherungssumme wird nach dem Baufortschritt ausbezahlt.
+<sup>3</sup> Wird das Gebäude innert dreier Jahre wiederhergestellt, haben Grundpfandberechtigte die Versicherungssumme der Eigentümerschaft zu überlassen.[^12] Die Versicherungssumme wird nach dem Baufortschritt ausbezahlt.
 
 ###### Art. 57 Nichtwiederherstellung
 
 <sup>1</sup> Wird ein Gebäudeschaden nicht behoben, beschränkt sich die Versicherungsleistung auf den Verkehrswert.
 
-<sup>2</sup> Wird ein Gebäudeschaden nur teilweise behoben, wird die Versicherungsleistung für das nicht wiederhergestellte Volumen nach Art. 37 Abs. 3 des Gesetzes über die Gebäudeversicherung vom 26. Dezember 1960[^10] bemessen.
+<sup>2</sup> Wird ein Gebäudeschaden nur teilweise behoben, wird die Versicherungsleistung für das nicht wiederhergestellte Volumen nach Art. 37 Abs. 3 des Gesetzes über die Gebäudeversicherung vom 26. Dezember 1960[^13] bemessen.
 
 ###### Art. 58\* …
 
@@ -461,7 +487,7 @@ als Verordnung:[^2]
 
 <sup>1</sup> Ein Gebäude ist für einen anderen Zweck wiederhergestellt, wenn es in einem wesentlichen Umfang auf eine andere Nutzung ausgerichtet ist oder das Gebäudevolumen wesentlich verändert wurde. Die Versicherungsleistung beschränkt sich auf den Verkehrswert.\*
 
-<sup>2</sup> Die Versicherungsleistung für ein teilweise zweckentfremdetes Gebäudevolumen wird nach Art. 37 Abs. 3 des Gesetzes über die Gebäudeversicherung vom 26. Dezember 1960[^11] bemessen.\*
+<sup>2</sup> Die Versicherungsleistung für ein teilweise zweckentfremdetes Gebäudevolumen wird nach Art. 37 Abs. 3 des Gesetzes über die Gebäudeversicherung vom 26. Dezember 1960[^14] bemessen.\*
 
 ###### Art. 60 Vorteilsanrechnung
 
@@ -500,7 +526,7 @@ als Verordnung:[^2]
 
 ###### Art. 64 Ausstand
 
-<sup>1</sup> Die Ausstandspflicht richtet sich nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965.[^12]
+<sup>1</sup> Die Ausstandspflicht richtet sich nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965.[^15]
 
 <sup>2</sup> …\*
 
@@ -524,7 +550,7 @@ als Verordnung:[^2]
 
 <sup>1</sup> Das Ergebnis der Schadenermittlung ist Grundlage für die Ausrichtung von Versicherungsleistungen. Die Verwaltung erlässt eine Anerkennungsverfügung.
 
-<sup>2</sup> Besteht in Brandfällen oder bei Explosionen begründeter Verdacht, Versicherte hätten den Schaden vorsätzlich oder grobfahrlässig herbeigeführt[^13], wird die Anerkennungsverfügung bis zum Abschluss der Untersuchung nach Art. 45 des Gesetzes über die Gebäudeversicherung vom 26. Dezember 1960[^14] nicht oder unter Vorbehalt erlassen.\*
+<sup>2</sup> Besteht in Brandfällen oder bei Explosionen begründeter Verdacht, Versicherte hätten den Schaden vorsätzlich oder grobfahrlässig herbeigeführt[^16], wird die Anerkennungsverfügung bis zum Abschluss der Untersuchung nach Art. 45 des Gesetzes über die Gebäudeversicherung vom 26. Dezember 1960[^17] nicht oder unter Vorbehalt erlassen.\*
 
 ###### Art. 68 Auszahlung a) allgemein
 
@@ -558,7 +584,7 @@ als Verordnung:[^2]
 
 ###### Art. 73 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Vollzugsverordnung zum Gesetz über die Gebäudeversicherung vom 28. Dezember 1960[^15] wird aufgehoben.
+<sup>1</sup> Die Vollzugsverordnung zum Gesetz über die Gebäudeversicherung vom 28. Dezember 1960[^18] wird aufgehoben.
 
 ###### Art. 74\* …
 
@@ -570,9 +596,9 @@ als Verordnung:[^2]
 
 ###### Art. 77\* …
 
-###### Art. 78\* Übergangsbestimmungen des III. Nachtrags vom 10. November 2015[^16] a) vor Vollzugsbeginn eingetretene Schäden
+###### Art. 78\* Übergangsbestimmungen des III. Nachtrags vom 10. November 2015[^19] a) vor Vollzugsbeginn eingetretene Schäden
 
-<sup>1</sup> Für versicherte Schäden, die vor Vollzugsbeginn dieses Erlasses eingetreten sind, werden die Bestimmungen der Verordnung zum Gesetz über die Gebäudeversicherung vom 18. September 2001[^17] über die Voraussetzungen und die Bemessung der Versicherungsleistungen sowie das Verfahren im Versicherungsfall in der Fassung vor der Änderung durch diesen Erlass angewendet.
+<sup>1</sup> Für versicherte Schäden, die vor Vollzugsbeginn dieses Erlasses eingetreten sind, werden die Bestimmungen der Verordnung zum Gesetz über die Gebäudeversicherung vom 18. September 2001[^20] über die Voraussetzungen und die Bemessung der Versicherungsleistungen sowie das Verfahren im Versicherungsfall in der Fassung vor der Änderung durch diesen Erlass angewendet.
 
 ###### Art. 79\* b) Gebäudebegriff
 
@@ -697,6 +723,7 @@ nGS 36–94
 | Art. 52, Abs. 2, a) | eingefügt | 2016-021 | 10.11.2015 | 01.01.2016 |
 | Art. 52, Abs. 2, b) | eingefügt | 2016-021 | 10.11.2015 | 01.01.2016 |
 | Art. 52, Abs. 3 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 53<sup>bis</sup> | eingefügt | 2016-021 | 10.11.2015 | 01.01.2017 |
 | Art. 54, Abs. 1 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
 | Art. 54, Abs. 2 | aufgehoben | 2016-021 | 10.11.2015 | 01.01.2016 |
 | Art. 55 | Artikeltitel geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
@@ -704,6 +731,8 @@ nGS 36–94
 | Art. 55, Abs. 2 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
 | Art. 55, Abs. 3 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
 | Art. 55, Abs. 4 | eingefügt | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 55<sup>bis</sup> | eingefügt | 2016-021 | 10.11.2015 | 01.01.2017 |
+| Art. 55<sup>ter</sup> | eingefügt | 2016-021 | 10.11.2015 | 01.01.2017 |
 | Art. 58 | aufgehoben | 2016-021 | 10.11.2015 | 01.01.2016 |
 | Art. 59, Abs. 1 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
 | Art. 59, Abs. 2 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
@@ -837,6 +866,7 @@ nGS 36–94
 | 10.11.2015 | 01.01.2016 | Art. 52, Abs. 2, a) | eingefügt | 2016-021 |
 | 10.11.2015 | 01.01.2016 | Art. 52, Abs. 2, b) | eingefügt | 2016-021 |
 | 10.11.2015 | 01.01.2016 | Art. 52, Abs. 3 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2017 | Art. 53<sup>bis</sup> | eingefügt | 2016-021 |
 | 10.11.2015 | 01.01.2016 | Art. 54, Abs. 1 | geändert | 2016-021 |
 | 10.11.2015 | 01.01.2016 | Art. 54, Abs. 2 | aufgehoben | 2016-021 |
 | 10.11.2015 | 01.01.2016 | Art. 55 | Artikeltitel geändert | 2016-021 |
@@ -844,6 +874,8 @@ nGS 36–94
 | 10.11.2015 | 01.01.2016 | Art. 55, Abs. 2 | geändert | 2016-021 |
 | 10.11.2015 | 01.01.2016 | Art. 55, Abs. 3 | geändert | 2016-021 |
 | 10.11.2015 | 01.01.2016 | Art. 55, Abs. 4 | eingefügt | 2016-021 |
+| 10.11.2015 | 01.01.2017 | Art. 55<sup>bis</sup> | eingefügt | 2016-021 |
+| 10.11.2015 | 01.01.2017 | Art. 55<sup>ter</sup> | eingefügt | 2016-021 |
 | 10.11.2015 | 01.01.2016 | Art. 58 | aufgehoben | 2016-021 |
 | 10.11.2015 | 01.01.2016 | Art. 59, Abs. 1 | geändert | 2016-021 |
 | 10.11.2015 | 01.01.2016 | Art. 59, Abs. 2 | geändert | 2016-021 |
@@ -878,18 +910,21 @@ nGS 36–94
 
 [^1]: sGS 873.1.
 [^2]: In Vollzug ab 1. Januar 2002.
-[^3]: sGS 143.1
-[^4]: V über die Finanzkontrolle, sGS 831.3
-[^5]: Art. 14Abs. 6 GVG, sGS. 873.1.
+[^3]: sGS 143.1.
+[^4]: V über die Finanzkontrolle, sGS 831.3.
+[^5]: Art. 14 Abs. 6 GVG, sGS 873.1.
 [^6]: sGS 814.1 und 814.11.
 [^7]: Art. 6 Abs. 2 lit. d VGS, sGS 814.11.
 [^8]: Art. 18a RPG, SR 700.
-[^9]: Vgl. Art. 822 Abs. 2 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
+[^9]: sGS 873.1.
 [^10]: sGS 873.1.
 [^11]: sGS 873.1.
-[^12]: sGS 951.1.
-[^13]: Art. 33 GVG, sGS 873.1.
+[^12]: Vgl. Art. 822 Abs. 2 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
+[^13]: sGS 873.1.
 [^14]: sGS 873.1.
-[^15]: nGS 22–65 (sGS 873.11).
-[^16]: nGS 2016-021.
-[^17]: sGS 873.11.
+[^15]: sGS 951.1.
+[^16]: Art. 33 GVG, sGS 873.1.
+[^17]: sGS 873.1.
+[^18]: nGS 22–65 (sGS 873.11).
+[^19]: nGS 2016-021.
+[^20]: sGS 873.11.
