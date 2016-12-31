@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "663.1"
 title: "Gesetz über das Elektrizitätswerk Obwalden"
 lang: "de"
-version: "2011-09-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/663.1/versions/137/show_as_json"
+version: "2017-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/663.1/versions/1115/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13133"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über das Elektrizitätswerk Obwalden
 
-vom 22.09.2004 (Stand 01.09.2011)
+vom 22.09.2004 (Stand 01.01.2017)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -196,7 +196,7 @@ beschliesst:
 
 ###### Art. 21 Verteilung des auszuschüttenden Reingewinns
 
-<sup>1</sup> Der auszuschüttende Teil des Reingewinns fällt zur Hälfte dem Kanton und zur Hälfte den Einwohnergemeinden zu. Die Verteilung der den Einwohnergemeinden zufallenden Hälfte des Reingewinns erfolgt nach der Höhe des Dotationskapitals.
+<sup>1</sup> Der auszuschüttende Teil des Reingewinns erfolgt nach der Höhe des Dotationskapitals. \*
 
 ###### Art. 22 Steuerfreiheit
 
@@ -234,7 +234,8 @@ Ursprüngliche Fundstelle: OGS 2004, 96 und 79
 
 geändert durch
 
-- das Geoinformationsgesetz vom 1. Juli 2011, in Kraft seit 1. September 2011 (OGS 2011, 36, Anhang Ziff. I., OGS 2011, 46)
+- das Geoinformationsgesetz vom 1. Juli 2011, in Kraft seit 1. September 2011 (OGS 2011, 36, Anhang Ziff. I., OGS 2011, 46),
+- das Gesetz über das Konsolidierungs- und Aufgabenüberprüfungspaket vom 19. Mai 2016 (OGS 2016, 35), Botschaft und Vorlage des Regierungsrats vom 15. Dezember 2015, Kantonsratssitzungen vom 14. April und 19. Mai 2016 (22.15.07), in Kraft seit 1. Januar 2017 (OGS 2016, 35 und 44)
 
 OGS 2004, 96
 
@@ -244,6 +245,7 @@ OGS 2004, 96
 |---|---|---|---|---|
 | 22.09.2004 | 01.01.2005 | Erlass | Erstfassung | OGS 2004, 96 |
 | 01.07.2011 | 01.09.2011 | Art. 18 Abs. 3 | eingefügt | OGS 2011, 36 |
+| 19.05.2016 | 01.01.2017 | Art. 21 Abs. 1 | geändert | OGS 2016, 35 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -251,6 +253,7 @@ OGS 2004, 96
 |---|---|---|---|---|
 | Erlass | 22.09.2004 | 01.01.2005 | Erstfassung | OGS 2004, 96 |
 | Art. 18 Abs. 3 | 01.07.2011 | 01.09.2011 | eingefügt | OGS 2011, 36 |
+| Art. 21 Abs. 1 | 19.05.2016 | 01.01.2017 | geändert | OGS 2016, 35 |
 
 [^1]: GDB 101.0
 [^2]: SR 220
