@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.21"
 title: "Beschluss über die Einreihung der Funktionen des Staatspersonals"
 lang: "fr"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/21000/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/21002/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4794"
 format: "pdf"
 ---
@@ -787,6 +787,9 @@ m
 
 Personnel de l'Etat, classification des fonctions – A
 
+010
+020
+030
 050
 070
 090
@@ -795,7 +798,9 @@ Personnel de l'Etat, classification des fonctions – A
 290
 410
 430
+440
 450
+460
 470
 490
 510
@@ -811,17 +816,15 @@ Personnel de l'Etat, classification des fonctions – A
 490
 510
 2 35
-010
-020
-030
 070
-210
-230
 
 Fonctions :
 
 CL
 
+Convoyeur/euse
+Chef/fe convoyeur/euse
+Hôtesse de police
 Policier/ière
 Agent/e spécialisé/e
 Chef/fe de poste
@@ -830,7 +833,9 @@ Sous-officier/ière spécialisé/e
 Chef/fe de section adjoint/e
 Chef/fe de section
 Officier/ière spécialisé/e
+Sous-chef/fe de la circulation
 Chef/fe de la police de la circulation
+Sous-chef/fe de région
 Chef/fe de région
 Chef/fe de corps adjoint/e
 Chef/fe de corps
@@ -846,58 +851,51 @@ Chef/fe de secteur
 Chef/fe de corps adjoint/e
 Chef/fe de corps
 Services généraux
-Convoyeur/euse
-Chef/fe convoyeur/euse
-Hôtesse de police
 Agent/e spécialisé/e
-Chef/fe de groupe
-Sous-officier/ière spécialisé/e
-
-14–16
-16–18
-15–16
-16–18
-18–20
-19
-21–22
-22–24
-24–26
-24–26
-27
-29–31
-
-m
-
-15–17
-16–18
-16–18
-18–20
-19
-21–22
-22–24
-24–26
-27
-29–31
-
-m
 
 10–12
 15
 10–12
-16–18
-16–18
+16
+17
+16
 18–20
+20–22
+21
+23–24
+24–26
+24–25
+26–28
+24–25
+26–28
+29
+30–32
+
+m
+
+17
+17
+18–20
+20–22
+21
+23–24
+24–26
+26–28
+29
+30–32
 
 m
 
 m
 m
-
+m
 m
 
 m
 
 m
+
+17
 
 11
 
@@ -907,6 +905,8 @@ Personnel de l'Etat, classification des fonctions – A
 
 Fonctions :
 
+210
+230
 290
 410
 430
@@ -934,22 +934,25 @@ Fonctions :
 060
 070
 110
-150
 
 CL
 
+Chef/fe de groupe
+18–20
+Sous-officier/ière spécialisé/e
+20–22
 Chef/fe de section adjoint/e
-19
+21
 Chef/fe de section
-20–21
+22–23
 Officier/ière spécialisé/e
-22–24
+24–26
 Chef/fe de secteur
-22–24
+24–26
 Chef/fe des services généraux adjoint/e
-25
+27
 Chef/fe des services généraux
-27–29
+29–31
 Prisons
 Agent/e de détention
 15
@@ -990,8 +993,6 @@ Enseignant/e de classe de soutien CO
 22
 Enseignant/e du CO
 22
-Adjoint/e du/de la directeur/trice école du 24
-CO
 
 m
 
@@ -1007,13 +1008,13 @@ c
 m
 c
 c
-
 12
 
 122.72.21
 
 Personnel de l'Etat, classification des fonctions – A
 
+150
 160
 3 30
 010
@@ -1034,11 +1035,17 @@ Personnel de l'Etat, classification des fonctions – A
 080
 090
 3 47
+080
+120
+160
+170
 
 Fonctions :
 
 CL
 
+Adjoint/e du/de la directeur/trice école du
+CO
 Directeur/trice école du CO
 Enseignement professionnel (selon OFFT)
 …
@@ -1060,18 +1067,7 @@ Enseignant/e de musique instrumentale
 HEP
 Formateur/trice praticien/ne HEP
 
-28
-
-m
-
-22–25
-
-c
-
-080
-120
-160
-170
+24
 
 Doyen/ne HEP
 Recteur/trice HEP
@@ -1082,9 +1078,13 @@ Professeur/e HE
 Professeur/e spécialisé/e HE
 Praticien/ne formateur/trice HE
 
-3 50
+28
 
-Ecoles du degré secondaire supérieur
+m
+
+22–25
+
+c
 
 24
 25–27
@@ -1112,8 +1112,6 @@ m
 m
 Rémunératio
 n
-par indemnité
-
 13
 
 122.72.21
@@ -1122,6 +1120,10 @@ Personnel de l'Etat, classification des fonctions – A
 
 Fonctions :
 
+CL
+
+par indemnité
+3 50
 090
 110
 120
@@ -1145,8 +1147,8 @@ Fonctions :
 010
 030
 040
-050
 
+Ecoles du degré secondaire supérieur
 (DSS)
 Enseignant/e DSS
 Proviseur/e de collège
@@ -1181,10 +1183,6 @@ Université (Uni)
 Maître/sse de sport Uni
 Maître/sse assistant/e Uni
 Maître/sse d’enseignement et de recherche
-Uni
-Lecteur/trice
-
-CL
 
 25
 26
@@ -1219,7 +1217,6 @@ m
 23–25
 25
 28
-23–27
 
 14
 
@@ -1227,6 +1224,9 @@ m
 
 Personnel de l'Etat, classification des fonctions – A
 
+Fonctions :
+
+050
 070
 080
 090
@@ -1255,13 +1255,9 @@ Personnel de l'Etat, classification des fonctions – A
 010
 030
 050
-070
-4 30
 
-Fonctions :
-
-CL
-
+Uni
+Lecteur/trice
 Collaborateur/trice d’institut Uni
 Administrateur/trice de faculté
 Adjoint/e du directeur/trice d’institut Uni
@@ -1290,9 +1286,10 @@ Entretien des immeubles
 Personnel de nettoyage
 Aide-concierge
 Concierge
-Chef concierge
-Entretien des routes
 
+CL
+
+23–27
 19–23
 22–24
 25–26
@@ -1320,7 +1317,6 @@ m
 03–05
 04–06
 11
-12–13
 
 m
 m
@@ -1334,6 +1330,8 @@ m
 
 Personnel de l'Etat, classification des fonctions – A
 
+070
+4 30
 010
 030
 050
@@ -1362,13 +1360,13 @@ Personnel de l'Etat, classification des fonctions – A
 4 60
 010
 030
-050
-070
 
 Fonctions :
 
 CL
 
+Chef concierge
+Entretien des routes
 Cantonnier/ière
 ...
 Chauffeur/e cantonnier/ière
@@ -1398,9 +1396,8 @@ Chef cuisinier/ière
 Arsenal (ARS)
 Employé/e d’exploitation ARS
 Employé/e d’exploitation spécialisé/e ARS
-Ouvrier/ière qualifié/e ARS
-Contremaître remplaçant/e d’exploitation
 
+12–13
 06–08
 
 m
@@ -1447,16 +1444,14 @@ m
 
 04–05
 06–09
-08–12
-11–13
 16
 
 122.72.21
 
 Personnel de l'Etat, classification des fonctions – A
 
-Fonctions :
-
+050
+070
 090
 5 00
 5 10
@@ -1482,9 +1477,13 @@ Fonctions :
 5 15
 010
 030
-050
-5 20
 
+Fonctions :
+
+CL
+
+Ouvrier/ière qualifié/e ARS
+Contremaître remplaçant/e d’exploitation
 ARS
 Contremaître d’exploitation ARS
 Technique et scientifique
@@ -1515,11 +1514,9 @@ Expertise de véhicules et examen de
 conduite
 Expert/e de la circulation
 Expert/e principal/e de la circulation
-Chef/fe expert/e de la circulation
-Musée – monuments historiques
 
-CL
-
+08–12
+11–13
 12–15
 
 06–08
@@ -1551,7 +1548,6 @@ m
 
 12–13
 14–15
-16–18
 
 c
 c
@@ -1564,6 +1560,8 @@ Personnel de l'Etat, classification des fonctions – A
 
 Fonctions :
 
+050
+5 20
 010
 030
 050
@@ -1590,11 +1588,12 @@ Fonctions :
 5 37
 020
 030
-050
-5 40
 
 CL
 
+Chef/fe expert/e de la circulation
+16–18
+Musée – monuments historiques
 Rédacteur/trice d’inventaire
 20
 Rédacteur/trice responsable d’inventaire
@@ -1643,9 +1642,6 @@ Assistant/e officiel/le au contrôle des 12–14
 viandes
 Vétérinaire officiel/le
 22–24
-Vétérinaire officiel/le chef/fe de site
-26–27
-Protection civile (PC)
 
 m
 m
@@ -1664,6 +1660,8 @@ m
 
 Personnel de l'Etat, classification des fonctions – A
 
+050
+5 40
 010
 030
 050
@@ -1692,13 +1690,13 @@ Personnel de l'Etat, classification des fonctions – A
 390
 410
 430
-440
-450
 
 Fonctions :
 
 CL
 
+Vétérinaire officiel/le chef/fe de site
+Protection civile (PC)
 Instructeur/trice PC
 …
 …
@@ -1727,9 +1725,8 @@ Conseiller/ère en informatique
 Chef de groupe analyse
 Chef d’un centre de calcul de l’Uni
 …
-Chef/fe de secteur SITel
-...
 
+26–27
 14–16
 
 04
@@ -1756,7 +1753,6 @@ c
 
 25
 25–27
-18–24
 
 19
 
@@ -1766,6 +1762,8 @@ Personnel de l'Etat, classification des fonctions – A
 
 Fonctions :
 
+440
+450
 470
 490
 510
@@ -1792,10 +1790,12 @@ Fonctions :
 050
 070
 090
-110
 
 CL
 
+Chef/fe de secteur SITel
+18–24
+...
 ...
 Adjoint/e du chef de section SITel
 24–26
@@ -1846,9 +1846,6 @@ Adjoint/e à l’inspecteur cantonal ECAB
 Inspecteur/trice des taxes et sinistres
 22–24
 Inspecteur/trice technique des sapeurs- 22–24
-pompiers
-Inspecteur/trice cantonal/e des IEI
-23–25
 
 m
 
@@ -1858,6 +1855,9 @@ m
 
 Personnel de l'Etat, classification des fonctions – A
 
+Fonctions :
+
+110
 130
 6 00
 6 10
@@ -1886,13 +1886,9 @@ Personnel de l'Etat, classification des fonctions – A
 030
 040
 050
-6 30
-6 31
 
-Fonctions :
-
-CL
-
+pompiers
+Inspecteur/trice cantonal/e des IEI
 Inspecteur/trice cantonal/e du feu
 Médical – paramédical – social
 Personnel extrahospitalier
@@ -1922,9 +1918,10 @@ Educateur/trice en hygiène dentaire
 Médecin dentiste
 Médecin orthodontiste
 Hygiéniste dentaire
-Personnel hospitalier
-Médecins
 
+CL
+
+23–25
 24–26
 
 10
@@ -1971,6 +1968,10 @@ m
 
 Personnel de l'Etat, classification des fonctions – A
 
+Fonctions :
+
+6 30
+6 31
 010
 040
 6 32
@@ -1996,12 +1997,9 @@ Personnel de l'Etat, classification des fonctions – A
 260
 270
 290
-310
 
-Fonctions :
-
-CL
-
+Personnel hospitalier
+Médecins
 Médecin permanent
 Médecin-sous-directeur/trice
 Pharmaciens – chimistes
@@ -2041,8 +2039,8 @@ responsable
 de
 l’enseignement
 Infirmier/ière responsable de l’hygiène
-hospitalière
-Infirmier/ière-chef/fe adjoint/e
+
+CL
 
 27–31
 34–35
@@ -2088,9 +2086,6 @@ m
 m
 
 17–18
-21–22
-
-m
 22
 
 122.72.21
@@ -2099,6 +2094,7 @@ Personnel de l'Etat, classification des fonctions – A
 
 Fonctions :
 
+310
 330
 380
 390
@@ -2125,11 +2121,12 @@ Fonctions :
 350
 370
 6 35
-010
-030
 
 CL
 
+hospitalière
+Infirmier/ière-chef/fe adjoint/e
+21–22
 de clinique/service
 Infirmier/ière-chef/fe de clinique/service
 23–25
@@ -2183,11 +2180,8 @@ Chef/fe d’un secteur médico-technique
 20–23
 …
 Personnel d’exploitation et d’intendance
-Vendeur/euse
-06–08
-Postier/ière
-08–12
 
+m
 m
 m
 
@@ -2207,6 +2201,8 @@ m
 
 Personnel de l'Etat, classification des fonctions – A
 
+010
+030
 050
 070
 090
@@ -2217,12 +2213,16 @@ Fonctions :
 
 CL
 
+Vendeur/euse
+Postier/ière
 Portier de nuit
 Intendante adjointe
 Intendante
 Chef d’exploitation
 Sous-directeur/trice technique
 
+06–08
+08–12
 08–12
 14–15
 19–20
@@ -2230,9 +2230,3 @@ Sous-directeur/trice technique
 27–29
 
 24
-
-Personnel de l'Etat, classification des fonctions – A
-
-122.72.21
-
-25
