@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "410.4"
 title: "Gesetz über den Beitritt des Kantons Zürich zur Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen"
 lang: "de"
-version: "2008-01-01"
-source: "https://zh.odat.ch/cc/410.4-061.html"
+version: "2017-01-01"
+source: "https://zh.odat.ch/cc/410.4-118.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22959"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -22,21 +22,29 @@ Der Kanton Zürich tritt der Interkantonalen Vereinbarung über die Anerkennung 
 
 Die Vereinbarung hat folgenden Wortlaut:
 
-###### Art. 18Zweck
+###### Art. 1[^2]
+
+Zweck
 
 <sup>1</sup> Die Vereinbarung regelt die Anerkennung kantonaler Ausbildungsabschlüsse, die Führung einer Liste über Lehrpersonen ohne Unterrichtsberechtigung sowie eines Registers über Gesundheitsfachpersonen.
 
-<sup>2</sup> Sie regelt in Anwendung nationalen und internationalen Rechts die Anerkennung ausländischer Ausbildungsabschlüsse.
+<sup>2</sup> Sie regelt in Anwendung nationalen und internationalen Rechts die Anerkennung ausländischer Ausbildungsabschlüsse sowie die Umsetzung der Meldepflicht von Dienstleistungserbringerinnen und -erbringern.[^3]
 
 <sup>3</sup> Sie fördert den freien Zugang zu weiterführenden Schulen und zur Berufsausübung. Sie hilft mit, die Qualität der Ausbildungen für die gesamte Schweiz sicherzustellen.
 
-<sup>4</sup> Sie bildet die Grundlage für Vereinbarungen zwischen Bund und Kantonen gemäss Art. 16 Abs. 2 des Fachhochschulgesetzes[^2] des Bundes. Art. 2 Geltungsbereich
+<sup>4</sup> Sie bildet die Grundlage für Vereinbarungen zwischen Bund und Kantonen gemäss Art. 16 Abs. 2 des Fachhochschulgesetzes[^4] des Bundes.
+
+###### Art. 2
+
+Geltungsbereich
 
 <sup>1</sup> Die Vereinbarung gilt für alle Ausbildungen und Berufe, deren Regelung in die Zuständigkeit der Kantone fällt.
 
-<sup>2</sup> ...[^3]
+<sup>2</sup> ...[^5]
 
-Art. 38 Zusammenarbeit mit dem Bund
+###### Art. 3[^2]
+
+Zusammenarbeit mit dem Bund
 
 <sup>1</sup> In den Bereichen, in denen sowohl der Bund wie die Kantone zuständig sind, sind gemeinsame Lösungen anzustreben.
 
@@ -48,15 +56,13 @@ Art. 38 Zusammenarbeit mit dem Bund
 - d. Festlegung der Grundsätze für das Angebot an Diplomstudiengängen im Fachhochschulbereich und
 - e. Mitsprache und Mitwirkung der Kantone in internationalen Angelegenheiten.
 
-<sup>3</sup> Die Zuständigkeit für den Abschluss von Vereinbarungen gemäss Art. 1 Abs. 4 liegt bei der Plenarversammlung der Erziehungsdirektorenkonferenz (EDK). Im Bereich der Gesundheitsberufe ist die Gesundheitsdirektorenkonferenz (GDK) in die Verhandlungen zum Abschluss einer Vereinbarung einzubeziehen.
-
-Art. 48 Anerkennungsbehörde
+<sup>3</sup> Die Zuständigkeit für den Abschluss von Vereinbarungen gemäss Art. 1 Abs. 4 liegt bei der Plenarversammlung der Erziehungsdirektorenkonferenz (EDK). Im Bereich der Gesundheitsberufe ist die Gesundheitsdirektorenkonferenz (GDK) in die Verhandlungen zum Abschluss einer Vereinbarung einzubeziehen. Art. 49 Anerkennungsbehörde
 
 <sup>1</sup> Anerkennungsbehörde ist die EDK. Die GDK anerkennt Ausbildungsabschlüsse in ihrem Zuständigkeitsbereich, sofern nicht der Bund zuständig ist.
 
 <sup>2</sup> Jeder Kanton, der der Vereinbarung beitritt, hat eine Stimme. Die übrigen Kantone haben beratende Stimmen.
 
-Art. 58 Vollzug der Vereinbarung
+Art. 59 Vollzug der Vereinbarung
 
 <sup>1</sup> Die Erziehungsdirektorenkonferenz vollzieht die Vereinbarung.
 
@@ -68,11 +74,12 @@ Art. 58 Vollzug der Vereinbarung
 
 Anerkennungsreglemente
 
-<sup>1</sup> Anerkennungsreglemente legen für einzelne Ausbildungsabschlüsse oder für Gruppen verwandter Ausbildungsabschlüsse insbesondere fest:
+<sup>1</sup> Anerkennungsreglemente legen für einzelne Ausbildungsabschlüsse oder für Gruppen verwandter Ausbildungsabschlüsse insbesondere fest:[^3]
 
 - a. die Voraussetzungen der Anerkennung (Art. 7),
 - b. das Anerkennungsverfahren,
-- c. die Voraussetzungen für die Anerkennung ausländischer Ausbildungsabschlüsse.
+- c. die Voraussetzungen für die Anerkennung ausländischer Ausbildungsabschlüsse und
+- d. das Verfahren betreffend die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern.
 
 <sup>2</sup> Die Anerkennungsbehörde erlässt nach Anhören der unmittelbar beteiligten Berufsorganisationen und Berufsverbände das Anerkennungsreglement. Im Fall einer Delegation des Vollzugs gemäss Art. 5 Abs. 3 obliegt ihr die Genehmigung des Anerkennungsreglements.
 
@@ -116,13 +123,13 @@ Dokumentation, Publikation
 
 <sup>2</sup> Die Vereinbarungskantone verpflichten sich, die Anerkennungsreglemente in den amtlichen Publikationsorganen zu veröffentlichen.
 
-###### Art. 10[^4]
+###### Art. 10[^2]
 
 Rechtsschutz
 
-<sup>1</sup> Über die Anfechtung von Reglementen und Entscheiden der Anerkennungsbehörden durch einen Kanton und über andere Streitigkeiten zwischen den Kantonen entscheidet auf staatsrechtliche Klagen hin das Bundesgericht gemäss Art. 83 lit. b des Bundesgesetzes über die Bundesrechtspflege vom 16. Dezember 1943[^5].
+<sup>1</sup> Über die Anfechtung von Reglementen und Entscheiden der Anerkennungsbehörden durch einen Kanton und über andere Streitigkeiten zwischen den Kantonen entscheidet auf staatsrechtliche Klagen hin das Bundesgericht gemäss Art. 83 lit. b des Bundesgesetzes über die Bundesrechtspflege vom 16. Dezember 1943[^6].
 
-<sup>2</sup> Gegen Entscheide der Anerkennungsbehörden kann von betroffenen Privaten binnen 30 Tagen seit Eröffnung bei einer vom Vorstand der jeweiligen Konferenz eingesetzten Rekurskommission schriftlich und begründet Beschwerde erhoben werden. Die allgemeinen Verfahrensgrundsätze des Bundesgesetzes über das Verwaltungsverfahren vom 20. Dezember 1968[^6] finden sinngemäss Anwendung. Entscheide der Rekurskommissionen können gemäss Art. 84 Abs. 1 lit. a und b des Bundesgesetzes über die Bundesrechtspflege vom 16. Dezember 1943[^5] beim Bundesgericht mit staatsrechtlicher Beschwerde angefochten werden.
+<sup>2</sup> Gegen Entscheide der Anerkennungsbehörden sowie gegen Entscheide betreffend die Gebühren gemäss Art. 12<sup>ter</sup> Abs. 8 kann von betroffenen Privaten binnen 30 Tagen seit Eröffnung bei einer vom Vorstand der jeweiligen Konferenz eingesetzten Rekurskommission schriftlich und begründet Beschwerde erhoben werden. Die Vorschriften des Verwaltungsgerichtsgesetzes finden sinngemäss Anwendung. Entscheide der Rekurskommission können von den Anerkennungsbehörden wie auch von den betroffenen Privaten gestützt auf die Art. 82 ff. des Bundesgerichtsgesetzes[^6] beim Bundesgericht mit Beschwerde angefochten werden.[^3]
 
 <sup>3</sup> Der Vorstand der jeweiligen Konferenz regelt die Zusammensetzung und die Organisation der Rekurskommission in einem Reglement.
 
@@ -134,19 +141,26 @@ Wer einen im Sinne von Art. 8 Abs. 4 geschützten Titel führt, ohne über einen
 
 oder Busse bestraft. Fahrlässigkeit ist strafbar. Die Strafverfolgung obliegt den Kantonen.
 
-###### Art. 12[^4]
+###### Art. 12[^3]
 
-Kosten
+Kosten und Gebühren
 
-<sup>1</sup> Die Kosten, die sich aus dieser Vereinbarung ergeben, werden unter Vorbehalt von Abs. 2 und 3 von den Vereinbarungskantonen nach Massgabe der Einwohnerzahl getragen.
+<sup>1</sup> Die Kosten, die sich aus dieser Vereinbarung ergeben, werden unter Vorbehalt von Abs. 2, 3 und 4 von den Vereinbarungskantonen nach Massgabe der Einwohnerzahl getragen. \* Gemäss Ziff. X des Gesetzes über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 wird Haft als Strafe gestrichen ( OS 61, 391).
 
-<sup>2</sup> Für Entscheide und Beschwerdeentscheide betreffend die nachträgliche gesamtschweizerische Anerkennung eines kantonalen Diploms oder die Anerkennung ausländischer Berufsdiplome können Entscheidgebühren in der Höhe von mindestens Fr. 100 bis höchstens Fr. 2000 erhoben werden. Die Entscheidgebühr bemisst sich nach dem Zeit- und Arbeitsaufwand für die Bearbeitung des Anerkennungsgesuchs. \* Gemäss Ziff. X des Gesetzes über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 wird Haft als Strafe gestrichen ( OS 61, 391).
+<sup>2</sup> Für das Ausstellen von Bescheinigungen über die nachträgliche gesamtschweizerische Anerkennung eines kantonalen Diploms und von Bescheinigungen im Zusammenhang mit der Meldepflicht der Dienstleistungserbringerinnen und -erbringer sowie für die Erfassung der gemäss Art. 12<sup>ter</sup> Abs. 5 notwendigen Daten und für die Erteilung von Auskünften aus dem Register der Gesundheitsfachpersonen gemäss Art. 12<sup>ter</sup> Abs. 8 können Gebühren in der Höhe von mindestens Fr. 100 bis höchstens Fr. 1000 erhoben werden.
 
-<sup>3</sup> Der Vorstand der jeweiligen Konferenz legt die einzelnen Entscheidgebühren in einem Gebührenreglement fest.
+<sup>3</sup> Für Entscheide und Beschwerdeentscheide betreffend
+
+- a. die nachträgliche gesamtschweizerische Anerkennung eines kantonalen Diploms,
+- b. die Anerkennung ausländischer Ausbildungsabschlüsse,
+- c. die Meldepflicht für Dienstleistungserbringerinnen und -erbringer und
+- d. die Nachprüfung der beruflichen Qualifikationen der Dienstleistungserbringerinnen und -erbringer können Gebühren in der Höhe von mindestens Fr. 100 bis höchstens Fr. 3000 erhoben werden.
+
+<sup>4</sup> Der Vorstand der jeweiligen Konferenz legt die einzelnen Gebühren in einem Gebührenreglement fest. Sie bemisst sich nach dem jeweiligen Zeit- und Arbeitsaufwand sowie nach dem öffentlichen Interesse an der jeweiligen Tätigkeit.
 
 ###### Art. 12bis
 
-7 Liste über Lehrpersonen ohne Unterrichtsberechtigung
+8 Liste über Lehrpersonen ohne Unterrichtsberechtigung
 
 <sup>1</sup> Die EDK führt eine Liste über Lehrpersonen, denen im Rahmen eines kantonalen Entscheides die Unterrichtsberechtigung oder die Berufsausübungsbewilligung entzogen wurde. Die Kantone sind verpflichtet, die Personendaten gemäss Abs. 2 dem Generalsekretariat der EDK nach Rechtskraft des entsprechenden Entscheides mitzuteilen.
 
@@ -162,29 +176,31 @@ Kosten
 
 ###### Art. 12
 
-# <sup>ter</sup>[^7]
+# <sup>ter</sup>[^3]
 
 Register über Gesundheitsfachpersonen
 
-<sup>1</sup> Die GDK führt ein Register über die Inhaberinnen und Inhaber von in- und ausländischen Ausbildungsabschlüssen in den im Anhang zu dieser Vereinbarung aufgeführten Gesundheitsberufen. Sie kann diese Aufgabe an Dritte delegieren.
+<sup>1</sup> Die GDK führt ein Register über die Inhaberinnen und Inhaber von inländischen, im Anhang zu dieser Vereinbarung aufgeführten nichtuniversitären Ausbildungsabschlüssen in Gesundheitsberufen sowie die Inhaberinnen und Inhaber entsprechender als gleichwertig anerkannter ausländischer Ausbildungsabschlüsse. Das Register erfasst ausserdem Personen, die sich nach dem BGMD[^7] gemeldet haben und über den Abschluss in einem Beruf gemäss Anhang verfügen.
 
-<sup>2</sup> Das Zentralsekretariat der GDK passt den Anhang jeweils dem neuesten Stand an.
+<sup>2</sup> Die GDK kann die Führung des Registers an Dritte delegieren.
 
-<sup>3</sup> Das Register dient dem Schutz und der Information von Patientinnen und Patienten, der Information von in- und ausländischen Stellen, der Qualitätssicherung sowie zu statistischen Zwecken.
+<sup>3</sup> Der Vorstand der GDK passt den Anhang jeweils dem neuesten Stand an.
 
-<sup>4</sup> Das Register enthält die Personendaten (Name, Mädchenname, Geburtsdatum und Geburtsort, Nationalität) der Diplominhaberinnen und -inhaber. Es enthält ausserdem die Diplomart, das Datum und den Ort der Diplomausstellung sowie Angaben zu allfälligen von den zuständigen Behörden erteilten Berufsausübungsbewilligungen einschliesslich deren Erlöschen. Entzug, Verweigerung und Änderungen der Bewilligungen sowie andere rechtskräftige aufsichtsrechtliche Massnahmen werden unter Nennung der verfügenden Behörde und Angabe des Verfügungsdatums im Register eingetragen.
+<sup>4</sup> Das Register dient dem Schutz und der Information von Patientinnen und Patienten, der Information von in- und ausländischen Stellen, der Qualitätssicherung sowie zu statistischen Zwecken. Es dient ausserdem der Vereinfachung der für die Erteilung der Berufsausübungsbewilligungen notwendigen Abläufe.
 
-<sup>5</sup> Die für die Diplomerteilung zuständigen und die in den Kantonen mit der Aufsicht über die Berufe des Gesundheitswesens betrauten Stellen sorgen für die unverzügliche Übermittlung der Daten.
+<sup>5</sup> Das Register enthält die Daten, die zur Erreichung des Zwecks nach Abs. 4 benötigt werden. Dazu gehören auch die in Abs. 7 Satz 2 genannten besonders schützenswerten Personendaten. Im Register wird ebenfalls die Versichertennummer gemäss Art. 50 e Abs. 3 des Bundesgesetzes vom 20. Dezember 1946 über die Alters- und Hinterlassenenversicherung[^8] zur eindeutigen Identifizierung der im Register aufgeführten Personen sowie der Aktualisierung der Personendaten systematisch verwendet. Der Vorstand der GDK erlässt nähere Bestimmungen.
 
-<sup>6</sup> Bei Nachweis eines berechtigten Interesses werden auf schriftliche Anfrage Auskünfte über konkrete Einträge gemäss Abs. 4 Sätze 1 und 2 insbesondere an kantonale und ausländische Behörden, Krankenversicherer und Arbeitgeber erteilt. Auskünfte über Einträge betreffend aufsichtsrechtliche Massnahmen werden nur den für die Erteilung von Berufsausübungsbewilligungen zuständigen Behörden erteilt.
+<sup>6</sup> Die für die Erteilung von inländischen und die für die Anerkennung von ausländischen Ausbildungsabschlüssen zuständigen Stellen teilen der registerführenden Stelle unverzüglich jeden erteilten bzw. anerkannten Ausbildungsabschluss mit. Die zuständigen kantonalen Behörden teilen der registerführenden Stelle unverzüglich die Erteilung, die Verweigerung, den Entzug und jede Änderung der Bewilligung zur Berufsausübung, namentlich jede Einschränkung der Berufsausübung, jede andere aufsichtsrechtliche Massnahme sowie die Personen mit, die sich nach dem BGMD gemeldet haben und ihre Tätigkeit ausüben dürfen. Die in Abs. 1 genannten Personen liefern der registerführenden Stelle alle im Sinne des Abs. 5 erforderlichen Daten, soweit sie über diese verfügen und nicht andere Stellen zur Datenlieferung verpflichtet sind.
 
-<sup>7</sup> Für die Erteilung von Auskünften an Private und ausserkantonale Stellen wird eine Kanzleigebühr erhoben.
+<sup>7</sup> Die im Register enthaltenen Daten werden durch ein Abrufverfahren bekannt gegeben. Gründe für den Entzug beziehungsweise die Verweigerung der Berufsausübungsbewilligungen sowie Daten zu aufgehobenen Einschränkungen und zu anderen aufsichtsrechtlichen Massnahmen stehen nur den für die Erteilung von Berufsausübungsbewilligungen sowie den für die Aufsicht zuständigen Behörden zur Verfügung. Die Versichertennummer steht nur der registerführenden Stelle sowie den für die Erteilung von Berufsausübungsbewilligungen zuständigen Behörden zur Verfügung. Alle anderen Daten sind öffentlich zugänglich.
 
-<sup>8</sup> Alle Eintragungen zu einer Person werden mit Vollendung des 70. Lebensjahres oder wenn eine Behörde deren Ableben meldet aus dem Register entfernt. Verwarnungen, Verweise und Bussen werden fünf Jahre nach deren Anordnung, der Eintrag von Einschränkungen der Berufsausübung fünf Jahre nach deren Aufhebung im Register mit dem Vermerk «gelöscht» versehen. Beim Eintrag eines befristeten Berufsausübungsverbotes wird zehn Jahre nach dessen Aufhebung der Vermerk «gelöscht» angebracht.
+<sup>8</sup> Für die Erfassung der nach Abs. 5 notwendigen Daten werden bei den in Abs. 1 genannten Personen, für die Erteilung von Auskünften an Private und ausserkantonale Stellen von den Auskunftsersuchenden Gebühren gemäss Art. 12 erhoben.
 
-<sup>9</sup> Das Einsichtsrecht der betroffenen Gesundheitsfachperson ist jederzeit gewährleistet.
+<sup>9</sup> Alle Einträge zu einer Person werden aus dem Register entfernt, sobald eine Behörde deren Ableben meldet. Die Daten können danach in anonymisierter Form für statistische Zwecke verwendet werden. Der Eintrag von Verwarnungen, Verweisen und Bussen wird fünf Jahre nach ihrer Anordnung, der Eintrag von Einschränkungen der Bewilligung fünf Jahre nach deren Aufhebung entfernt. Beim Eintrag eines befristeten Berufsausübungsverbotes wird zehn Jahre nach seiner Aufhebung im Register der Vermerk «gelöscht» angebracht.
 
-<sup>10</sup> Im Übrigen finden die Grundsätze des Datenschutzrechtes des Kantons Bern sinngemäss Anwendung.
+<sup>10</sup> Das Einsichtsrecht der betroffenen Gesundheitsfachperson ist jederzeit gewährleistet.
+
+<sup>11</sup> Im Übrigen finden die Grundsätze des Datenschutzrechtes des Kantons Bern sinngemäss Anwendung.
 
 ###### Art. 13
 
@@ -210,11 +226,11 @@ Der Regierungsrat kann die Vereinbarung kündigen oder Änderungen der Vereinbar
 
 ###### § 4
 
-Die nachstehenden Gesetze werden wie folgt geändert: . . .[^8]
+Die nachstehenden Gesetze werden wie folgt geändert: . . .[^9]
 
 ###### § 5
 
-Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^9] und erlässt die notwendigen Übergangsbestimmungen.
+Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^10] und erlässt die notwendigen Übergangsbestimmungen.
 
 # Anhang gemäss Art. 12 <sup>ter</sup> Abs. 1[^7]
 
@@ -265,11 +281,13 @@ Dentalhygienikerinnen und Dentalhygieniker
 Fachangestellte Gesundheit
 
 [^1]: OS 53, 475.
-[^2]: SR 414.71.
-[^3]: Aufgehoben durch B der EDK vom 16. Juni 2005 (OS 63, 159; ABl 2008, 540). In Kraft seit 1. Januar 2008.
-[^4]: Fassung gemäss B der EDK vom 16. Juni 2005 (OS 63, 159; ABl 2008, 540). In Kraft seit 1. Januar 2008.
-[^5]: Heute: Bundesgesetz über das Bundesgericht vom 17. Juni 2005 (SR 173.110).
-[^6]: Heute: Bundesgesetz über das Bundesverwaltungsgericht vom 17. Juni 2005 (SR 173.32).
-[^7]: Eingefügt durch B der EDK vom 16. Juni 2005 (OS 63, 159; ABl 2008, 540). In Kraft seit 1. Januar 2008.
-[^8]: Text siehe OS 53, 475.
-[^9]: §§ 1–3, 4 lit. c und d in Kraft seit 1. April 1997 (OS 54, 100).
+[^2]: Fassung gemäss B der EDK vom 16. Juni 2005 (OS 63, 159; ABl 2008, 540). In Kraft seit 1. Januar 2008.
+[^3]: Fassung gemäss B der EDK vom 24. Oktober 2013 / 21. November 2013 (OS 77, 336; ABl 2014-05-30). In Kraft seit 1. Januar 2017.
+[^4]: SR 414.71.
+[^5]: Aufgehoben durch B der EDK vom 16. Juni 2005 (OS 63, 159; ABl 2008, 540). In Kraft seit 1. Januar 2008.
+[^6]: Heute: Bundesgesetz über das Bundesgericht vom 17. Juni 2005 (SR 173.110).
+[^7]: SR 935.01.
+[^8]: SR 831.10.
+[^9]: Text siehe OS 53, 475.
+[^10]: §§ 1–3, 4 lit. c und d in Kraft seit 1. April 1997 (OS 54, 100).
+[^11]: Eingefügt durch B der EDK vom 16. Juni 2005 (OS 63, 159; ABl 2008, 540). In Kraft seit 1. Januar 2008.
