@@ -4,24 +4,24 @@ sr: "414.715"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/611"
 title: "Ordonnance du DEFR du 2 septembre 2005 concernant l'admission aux études dans les hautes écoles spécialisées"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/611/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-611-20150101-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/611/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-611-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordonnance du DEFR
-concernant l’admission aux études
-dans les hautes écoles spécialisées
+concernant l’admission aux études dans les
+hautes écoles spécialisées
 
 414.715
 
-du 2 septembre 2005 (Etat le 1er janvier 2015)
+du 2 septembre 2005 (Etat le 1er janvier 2017)
 
 Le Département fédéral de l’économie de la formation et de la recherche (DEFR)1,
 vu l’art. 73, al. 4, de la loi du 30 septembre 2011 sur l’encouragement et
 la coordination des hautes écoles2,
-vu l’art. 3 de l’ordonnance du 12 novembre 2014 relative à la loi sur
-l’encouragement et la coordination des hautes écoles3,4
+vu l’art. 58, al. 1, de l’ordonnance du 23 novembre 2016 relative à la loi
+sur l’encouragement et la coordination des hautes écoles3,4
 arrête:
 
 Art. 15
@@ -51,15 +51,15 @@ du monde du travail d’une année au moins.
 RO 2005 4665
 1
 La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
 été tenu compte de cette mod. dans tout le texte.
 2
 RS 414.20
 3
 RS 414.201
 4
-Nouvelle teneur selon le ch. I de l’O du DEFR du 12 nov. 2014, en vigueur depuis le
-1er janv. 2015 (RO 2014 4157).
+Nouvelle teneur selon le ch. I de l’O du DEFR du 23 nov. 2016, en vigueur depuis le
+1er janv. 2017 (RO 2016 4613).
 5
 Nouvelle teneur selon le ch. I de l’O du DEFR du 12 nov. 2014, en vigueur depuis le
 1er janv. 2015 (RO 2014 4157).
@@ -105,18 +105,18 @@ travail et les définissent dans des plans des objectifs pédagogiques. Ces exig
 basent sur les objectifs pédagogiques des formations initiales se rapportant aux
 domaines d’études. Les objectifs pédagogiques sont contenus dans les règlements et
 les programmes d’enseignement ainsi que les ordonnances sur la formation édictés
-par le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI)8.
+par le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI)8 9.
 3 Les plans des objectifs pédagogiques doivent être portés à la connaissance du
 
-SEFRI9.
+SEFRI.
 4 L’expérience du monde du travail peut être acquise dans une entreprise ou dans un
 
 autre lieu de formation approprié.
 Art. 5a10
 
-Expériences pilotes d’admission à des filières d’études bachelor
-de quatre ans dans le domaine MINT sans expérience préalable
-du monde du travail
+Expériences pilotes d’admission à des filières d’études bachelor de
+quatre ans dans le domaine MINT sans expérience préalable du
+monde du travail
 
 1 A titre d’expérience pilote, et pour combattre la pénurie de personnel qualifié en
 
@@ -132,11 +132,11 @@ l’art. 2, ou d’un certificat fédéral de maturité ou d’un certificat rec
 
 2
 
-Ces textes ne sont publiés ni au RO ni au RS. Ils peuvent être obtenus auprès du
-Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI), Effingerstrasse
-27, 3003 Berne et peuvent être consultés sur le site www.sbfi.admin.ch.
+Ces textes ne sont pas publiés au RO. Commande: Secrétariat d’Etat à la formation, à la
+recherche et à l’innovation (SEFRI), Effingerstrasse 27, 3003 Berne; téléchargement:
+www.sefri.admin.ch.
 La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
 été tenu compte de cette mod. dans tout le texte.
 Introduit par le ch. I de l’O du DEFR du 12 nov. 2014, en vigueur du 1er janv. 2015 au
 31 déc. 2019 (RO 2014 4157).
