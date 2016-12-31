@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110"
 title: "Règlement d'application de la loi sur la formation professionnelle"
 lang: "fr"
-version: "2015-08-17"
-source: "https://www.lexfind.ch/tolv/53629/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/53633/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10091"
 format: "pdf"
 ---
@@ -17,8 +17,9 @@ août
 Règlement
 d’application de la loi sur la formation professionnelle
 
-Etat en
-août 2015
+Etat au
+er
+1 janvier 2017
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
@@ -950,7 +951,7 @@ suisse de pédagogie pour la formation professionnelle14)15).
 salariales
 
 Art. 4916) 1L'enseignant-e qui n'a pas acquis les qualifications pédagogiques
-lors de son engagement subit une réduction de 15% au plan salarial (art. 12
+lors de son engagement subit une réduction de 15% au plan salarial (art. 26a
 RTFP) (art. 45 LFP).
 2
 
@@ -1008,6 +1009,8 @@ er
 dès le 1 janvier 2007, Institut fédéral des hautes études en formation professionnelle (IFFP)
 16)
 Teneur selon A du 20 mai 2015 (FO 2015 N° 20) avec effet à la rentrée scolaire 2015-2016
+er
+et A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
 17)
 Introduit par A du 20 mai 2015 (FO 2015 N° 20) avec effet à la rentrée scolaire 2015-2016
 18)
