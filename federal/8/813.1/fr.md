@@ -5,1423 +5,625 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/724"
 title: "Loi fédérale du 15 décembre 2000 sur la protection contre les substances et les préparations dangereuses (Loi sur les produits chimiques, LChim)"
 short: "LChim"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/724/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-724-20070101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/724/20170101/fr/xml/fedlex-data-admin-ch-eli-cc-2004-724-20170101-fr-xml-2.xml"
+format: "akn"
 ---
 
-Loi fédérale
-sur la protection contre les substances et
-les préparations dangereuses
-
 813.1
+
+Loi fédérale<br>sur la protection contre les substances et<br>les préparations dangereuses
 
 (Loi sur les produits chimiques, LChim)
-du 15 décembre 2000 (Etat le 13 juin 2006)
+
+du 15 décembre 2000 (Etat le 1<sup>er</sup> janvier 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 95, al. 1, 110, al. 1, let. a, et 118, al. 2, let. a, de la Constitution1,
-vu le message du Conseil fédéral du 24 novembre 19992,
+
+vu les art. 95, al. 1, 110, al. 1, let. a, et 118, al. 2, let. a, de la Constitution[^1], <br>vu le message du Conseil fédéral du 24 novembre 1999[^2],
+
 arrête:
 
-Chapitre 1
-Section 1
+# Chapitre 1 Dispositions générales et principes
 
-Dispositions générales et principes
-Dispositions générales
+## Section 1 Dispositions générales
 
-Art. 1
+###### Art. 1 But
 
-But
+La présente loi a pour but de protéger la vie et la santé de l’être humain des effets nocifs de substances ou de préparations.
 
-La présente loi a pour but de protéger la vie et la santé de l’être humain des effets
-nocifs de substances ou de préparations.
-Art. 2
+###### Art. 2 Champ d’application
 
-Champ d’application
+<sup>1</sup> La présente loi s’applique à toute utilisation de substances et de préparations.
 
-1 La présente loi s’applique à toute utilisation de substances et de préparations.
-2 L’utilisation de micro-organismes à usage biocide ou phytosanitaire est assimilée à
+<sup>2</sup> L’utilisation de micro-organismes à usage biocide ou phytosanitaire est assimilée à l’utilisation de substances ou de préparations.
 
-l’utilisation de substances ou de préparations.
-3 L’Assemblée fédérale peut, par voie d’ordonnance, étendre le champ d’application
+<sup>3</sup>
 
-de la présente loi ou de certaines de ses dispositions:
-a.
+L’Assemblée fédérale peut, par voie d’ordonnance, étendre le champ d’application de la présente loi ou de certaines de ses dispositions:
 
-aux organismes qui ont ou peuvent avoir des propriétés dangereuses au sens
-de la présente loi;
+- a. aux organismes qui ont ou peuvent avoir des propriétés dangereuses au sens de la présente loi;
+- b. à la protection de la vie et de la santé des animaux de rente et des animaux domestiques.
 
-b.
+<sup>4</sup>
 
-à la protection de la vie et de la santé des animaux de rente et des animaux
-domestiques.
+Le Conseil fédéral prévoit des dérogations au champ d’application de la présente loi ou à certaines de ses dispositions si:
 
-4 Le Conseil fédéral prévoit des dérogations au champ d’application de la présente
+- a. d’autres actes législatifs de la Confédération assurent une protection suffisante de la vie et de la santé contre les effets nocifs de substances ou de préparations;
+- b. les substances et les préparations sont destinées exclusivement au transit ou à l’exportation;
+- c. la défense générale et les tâches des autorités de police et des douanes l’exigent.
 
-loi ou à certaines de ses dispositions si:
-a.
+###### Art. 3 Substances et préparations dangereuses
 
-d’autres actes législatifs de la Confédération assurent une protection suffisante de la vie et de la santé contre les effets nocifs de substances ou de préparations;
+<sup>1</sup> Sont réputées dangereuses les substances et les préparations qui peuvent mettre la vie ou la santé en danger par une action physico-chimique ou toxique.
 
-RO 2004 4763
-1
-RS 101
-2
-FF 2000 623
+<sup>2</sup> Le Conseil fédéral détermine les propriétés réputées dangereuses et fixe les paramètres de dangerosité.
 
-1
+###### Art. 4 Définitions
 
-813.1
+<sup>1</sup>
 
-Produits chimiques
+On entend par:
 
-b.
+- a.
+  *substances*: les éléments chimiques et leurs combinaisons, naturels ou issus de procédés de production; on distingue les substances existantes et les nouvelles substances:
+  - 1. sont réputées existantes les substances désignées comme telles par le Conseil fédéral,
+  - 2. sont réputées nouvelles toutes les autres substances;
+- b. *principes actifs*: les substances et les micro-organismes, y compris les virus, ayant une action destinée à un usage biocide ou phytosanitaire;
+- c. *préparations*: les compositions, les mélanges et les solutions constitués de deux ou plusieurs substances;
+- d.
+  *produits biocides*: les principes actifs et les préparations qui ne sont pas des produits phytosanitaires et qui sont destinés:
+  - 1. à repousser, à rendre inoffensifs ou à détruire des organismes nuisibles, ou à les combattre d’une autre manière, ou
+  - 2. à empêcher ces organismes nuisibles de causer des dommages;
+- e.
+  *produits phytosanitaires*: les principes actifs et les préparations destinés à:
+  - 1. protéger les végétaux et les produits à base de végétaux des organismes nuisibles ou de leur action,
+  - 2. influer sur les processus vitaux des végétaux d’une autre manière qu’un nutriment,
+  - 3. conserver les produits à base de végétaux,
+  - 4. détruire les plantes ou les parties de plantes indésirables, ou à
+  - 5. influer sur une croissance indésirable de celles-ci;
+- f. *fabricant*: toute personne physique ou morale qui, à titre professionnel ou commercial, fabrique ou produit des substances et des préparations ou encore les importe à titre professionnel ou commercial;
+- g. *notifiant*: toute personne physique ou morale qui notifie de nouvelles substances à l’organe de réception des notifications ou lui soumet des dossiers concernant des substances existantes réexaminées ou des demandes d’autorisation de mise sur le marché de principes actifs ou de préparations;
+- h. *organe de réception des notifications*: le service fédéral qui reçoit notamment les notifications de nouvelles substances, les dossiers de substances existantes réexaminées, les demandes d’autorisation de mise sur le marché de principes actifs et de préparations ainsi que toute autre communication et qui coordonne les procédures et rend les décisions nécessaires;
+- i. *mise sur le marché*: la mise à la disposition de tiers et la remise à des tiers de même que l’importation à titre professionnel ou commercial;
+- j. *utilisation*: toute opération impliquant des substances ou des préparations, notamment leur production, leur importation, leur exportation, leur mise sur le marché, leur stockage, leur entreposage, leur transport, leur emploi et leur élimination.
 
-les substances et les préparations sont destinées exclusivement au transit ou
-à l’exportation;
+<sup>2</sup> Le Conseil fédéral peut préciser les définitions énoncées à l’al. 1 et tout autre terme utilisé dans la présente loi; il peut les délimiter les uns par rapport aux autres et prévoir des adaptations et des dérogations en tenant compte des nouvelles connaissances scientifiques et techniques et des développements sur le plan international.
 
-c.
+## Section 2 Principes régissant l’utilisation des substances et des préparations
 
-la défense générale et les tâches des autorités de police et des douanes
-l’exigent.
+###### Art. 5 Contrôle autonome
 
-Art. 3
+<sup>1</sup>
 
-Substances et préparations dangereuses
+Quiconque, en qualité de fabricant, met des substances ou des préparations sur le marché doit veiller à ce que celles-ci ne mettent pas la vie ou la santé en danger. Il doit notamment:
 
-1 Sont réputées dangereuses les substances et les préparations qui peuvent mettre la
+- a. les évaluer et les classer en fonction de leurs propriétés;
+- b. les emballer et les étiqueter en fonction de leur dangerosité.
 
-vie ou la santé en danger par une action physico-chimique ou toxique.
-2 Le Conseil fédéral détermine les propriétés réputées dangereuses et fixe les para-
+<sup>2</sup>
 
-mètres de dangerosité.
-Art. 4
+Le Conseil fédéral édicte des dispositions sur la nature et l’étendue du contrôle autonome ainsi que sur sa vérification. Il fixe notamment:
 
-Définitions
+- a. les méthodes d’essais, les règles des bonnes pratiques de laboratoire (BPL) ainsi que les critères d’évaluation et de classification;
+- b. les prescriptions en matière d’emballage et d’étiquetage.
 
-1 On entend par:
+###### Art. 6 Mise sur le marché
 
-2
+Le fabricant peut mettre des substances ou des préparations sur le marché sans l’accord des autorités une fois le contrôle autonome effectué. Les exceptions suivantes sont applicables:
 
-a.
+- a. la mise sur le marché d’une substance nouvelle, comme telle ou comme partie d’une préparation, est soumise à notification (art. 9);
+- b. la mise sur le marché d’un biocide ou d’un produit phytosanitaire est soumise à autorisation (art. 10 et 11).
 
-substances: les éléments chimiques et leurs combinaisons, naturels ou issus
-de procédés de production; on distingue les substances existantes et les nouvelles substances:
-1. sont réputées existantes les substances désignées comme telles par le
-Conseil fédéral,
-2. sont réputées nouvelles toutes les autres substances;
+###### Art. 7 Information des acquéreurs
 
-b.
+<sup>1</sup> Quiconque met une substance ou une préparation sur le marché doit informer les acquéreurs de ses propriétés et des dangers qu’elle présente pour la santé ainsi que des mesures de précaution et de protection à prendre.
 
-principes actifs: les substances et les micro-organismes, y compris les virus,
-ayant une action destinée à un usage biocide ou phytosanitaire;
+<sup>2</sup> Le Conseil fédéral édicte des dispositions sur le mode d’information ainsi que sur la teneur et l’étendue de celle-ci, notamment sur la remise d’une fiche technique de sécurité et la teneur de cette dernière.
 
-c.
+###### Art. 8 Devoir de diligence
 
-préparations: les compositions, les mélanges et les solutions constitués de
-deux ou plusieurs substances;
+Quiconque utilise des substances ou des préparations doit tenir compte de leurs propriétés dangereuses et prendre les mesures nécessaires à la protection de la vie et de la santé. Il doit notamment tenir compte des informations fournies à ce sujet par le fabricant.
 
-d.
+# Chapitre 2 Notification et autorisation de mise sur le marché de substances et de préparations déterminées
 
-produits biocides: les principes actifs et les préparations qui ne sont pas des
-produits phytosanitaires et qui sont destinés:
-1. à repousser, à rendre inoffensifs ou à détruire des organismes nuisibles,
-ou à les combattre d’une autre manière, ou
-2. à empêcher ces organismes nuisibles de causer des dommages;
+###### Art. 9 Notification de nouvelles substances
 
-e.
+<sup>1</sup> L’organe de réception des notifications vérifie et évalue le dossier, en collaboration avec les services fédéraux compétents pour les aspects techniques (organes d’évaluation), et communique le résultat au notifiant dans le délai fixé par le Conseil fédéral.
 
-produits phytosanitaires: les principes actifs et les préparations destinés à:
-1. protéger les végétaux et les produits à base de végétaux des organismes
-nuisibles ou de leur action,
-2. influer sur les processus vitaux des végétaux d’une autre manière qu’un
-nutriment,
-3. conserver les produits à base de végétaux,
-4. détruire les plantes ou les parties de plantes indésirables, ou à
-5. influer sur une croissance indésirable de celles-ci;
+<sup>2</sup> Une substance notifiée peut être mise sur le marché si l’organe de réception des notifications a accepté la notification ou s’il n’a pas exigé, dans le délai fixé, d’autres pièces ou renseignements relatifs à la notification.
 
-f.
+<sup>3</sup> Le Conseil fédéral édicte des dispositions sur les exigences à remplir et la procédure à suivre pour la notification de nouvelles substances. Il fixe les dérogations à l’obligation de notifier. Ce faisant, il tient compte notamment de la destination et de la nature de la substance ou de la préparation et des quantités qui seront fabriquées ou mises sur le marché.
 
-fabricant: toute personne physique ou morale qui, à titre professionnel ou
-commercial, fabrique ou produit des substances et des préparations ou
-encore les importe à titre professionnel ou commercial;
+###### Art. 10 Autorisation de mise sur le marché de produits biocides
 
-813.1
+<sup>1</sup> L’organe de réception des notifications vérifie et évalue les documents qui lui ont été remis en collaboration avec les organes d’évaluation et rend une décision en tenant compte de l’estimation des risques (art. 16), dans le délai fixé par le Conseil fédéral.
 
-Loi
+<sup>2</sup>
 
-g.
+L’autorisation de mise sur le marché est octroyée si, pour l’usage prévu, le produit biocide, notamment:
 
-notifiant: toute personne physique ou morale qui notifie de nouvelles substances à l’organe de réception des notifications ou lui soumet des dossiers
-concernant des substances existantes réexaminées ou des demandes d’autorisation de mise sur le marché de principes actifs ou de préparations;
+- a. est suffisamment efficace;
+- b. n’a pas d’effets secondaires inacceptables sur la santé de l’être humain ou celle des animaux de rente et des animaux domestiques.
 
-h.
+<sup>3</sup> L’autorisation de mise sur le marché peut être refusée ou révoquée si les risques pour la santé suscitent des craintes et s’il existe un autre principe actif, autorisé pour le même type de produit biocide, qui présente un risque considérablement plus faible pour la santé et ne présente pas de désavantages importants pour l’usager sur les plans économique et pratique.
 
-organe de réception des notifications: le service fédéral qui reçoit notamment les notifications de nouvelles substances, les dossiers de substances
-existantes réexaminées, les demandes d’autorisation de mise sur le marché
-de principes actifs et de préparations ainsi que toute autre communication et
-qui coordonne les procédures et rend les décisions nécessaires;
+<sup>4</sup> Le Conseil fédéral détermine les types et les procédures d’autorisation, ainsi que les dérogations au régime de l’autorisation applicables aux produits biocides. L’autorisation de mise sur le marché a une durée limitée.
 
-i.
+###### Art. 11 Autorisation de mise sur le marché de produits phytosanitaires
 
-mise sur le marché: la mise à la disposition de tiers et la remise à des tiers de
-même que l’importation à titre professionnel ou commercial;
+<sup>1</sup> L’autorisation de mise sur le marché est octroyée si, pour l’usage prévu, le produit phytosanitaire n’a notamment pas d’effets secondaires inacceptables sur la santé de l’être humain ou celle des animaux de rente et des animaux domestiques.
 
-j.
+<sup>2</sup> Au demeurant, la législation sur l’agriculture détermine les types et les procédures d’autorisation, ainsi que les dérogations au régime de l’autorisation applicables aux produits phytosanitaires. Le Conseil fédéral tient compte, dans les dispositions d’exécution, de la protection de la santé au sens de la présente loi.
 
-utilisation: toute opération impliquant des substances ou des préparations,
-notamment leur production, leur importation, leur exportation, leur mise sur
-le marché, leur stockage, leur entreposage, leur transport, leur emploi et leur
-élimination.
+###### Art. 12 Obligation de déposer une demande préalable
 
-2 Le Conseil fédéral peut préciser les définitions énoncées à l’al. 1 et tout autre terme
+Avant de procéder sur des animaux à des essais nécessaires à la notification ou à l’autorisation de mise sur le marché, le notifiant potentiel demande à l’organe de réception des notifications si la substance ou la préparation en question a déjà fait l’objet d’une notification ou d’une autorisation.
 
-utilisé dans la présente loi; il peut les délimiter les uns par rapport aux autres et prévoir des adaptations et des dérogations en tenant compte des nouvelles connaissances scientifiques et techniques et des développements sur le plan international.
+###### Art. 13 Notifications et autorisations subséquentes
 
-Section 2
-Principes régissant l’utilisation des substances et des préparations
-Art. 5
+<sup>1</sup> Les substances et les préparations soumises à notification ou à autorisation doivent être notifiées ou autorisées conformément aux art. 9 à 11 même si elles ont déjà été notifiées par un autre notifiant ou autorisées à être mises sur le marché.
 
-Contrôle autonome
+<sup>2</sup>
 
-1 Quiconque, en qualité de fabricant, met des substances ou des préparations sur le
+Le Conseil fédéral fixe une procédure spéciale pour les notifications et autorisations subséquentes et détermine, en tenant compte des intérêts du premier notifiant, notamment les conditions auxquelles:
 
-marché doit veiller à ce que celles-ci ne mettent pas la vie ou la santé en danger. Il
-doit notamment:
-a.
+- a. les notifiants suivants peuvent se référer aux dossiers de notification déjà présentés;
+- b. le premier notifiant est tenu d’accepter que son dossier de notification soit utilisé pour garantir la protection des animaux.
 
-les évaluer et les classer en fonction de leurs propriétés;
+###### Art. 14 Utilisation des dossiers
 
-b.
+Sous réserve de l’art. 13, al. 2, les services fédéraux participant à la procédure de notification ou d’autorisation de mise sur le marché ne peuvent utiliser les informations et les pièces soumises par un notifiant dans l’intérêt d’un autre notifiant qu’avec le consentement du premier. Le Conseil fédéral fixe la durée de la protection et les dérogations, en tenant compte de la confidentialité des informations.
 
-les emballer et les étiqueter en fonction de leur dangerosité.
+###### Art. 15 Réexamen des substances existantes
 
-2 Le Conseil fédéral édicte des dispositions sur la nature et l’étendue du contrôle
+<sup>1</sup> Le Conseil fédéral édicte des dispositions sur la vérification et l’évaluation de certaines substances existantes.
 
-autonome ainsi que sur sa vérification. Il fixe notamment:
-a.
+<sup>2</sup>
 
-les méthodes d’essais, les règles des bonnes pratiques de laboratoire (BPL)
-ainsi que les critères d’évaluation et de classification;
+L’organe de réception des notifications peut exiger du fabricant qu’il procède à des vérifications et à des études complémentaires et qu’il lui soumette des documents concernant les substances existantes:
 
-b.
+- a. qui peuvent présenter un risque particulier pour la vie et la santé du fait des quantités fabriquées ou mises sur le marché ou de leur dangerosité;
+- b. qui sont réexaminées dans le cadre de travaux et de programmes internationaux d’évaluation.
 
-les prescriptions en matière d’emballage et d’étiquetage.
+###### Art. 16 Estimation des risques
 
-Art. 6
+<sup>1</sup> L’organe de réception des notifications effectue une estimation des risques, en collaboration avec les organes d’évaluation, afin de déterminer les dangers que présentent les substances ou les préparations. A cet effet, ces organes peuvent exiger du notifiant qu’il fournisse des informations supplémentaires et procède au besoin à des études complémentaires.
 
-Mise sur le marché
+<sup>2</sup>
 
-Le fabricant peut mettre des substances ou des préparations sur le marché sans
-l’accord des autorités une fois le contrôle autonome effectué. Les exceptions suivantes sont applicables:
+Doivent être soumises à une estimation des risques:
 
-3
+- a. les nouvelles substances (art. 9);
+- b. les substances et les préparations soumises à une autorisation de mise sur le marché (art. 10 et 11);
+- c. les substances existantes qui sont réexaminées en vertu de l’art. 15, al. 2, let. b.
 
-813.1
+<sup>3</sup> Se fondant sur l’estimation des risques, l’organe de réception des notifications peut recommander ou ordonner au notifiant, après l’avoir entendu, des mesures visant à réduire les risques liés à l’utilisation de la substance ou de la préparation.
 
-Produits chimiques
+<sup>4</sup> S’il n’existe pas de mesures propres à réduire les risques ou si les mesures existantes ne permettent pas de les réduire suffisamment, les organes compétents entament la procédure nécessaire afin d’adapter les dispositions légales.
 
-a.
+<sup>5</sup> L’estimation des risques est revue et, le cas échéant, corrigée lorsque de nouvelles connaissances sont disponibles. Pour les produits biocides et les produits phytosanitaires, cette révision a lieu de surcroît périodiquement.
 
-la mise sur le marché d’une substance nouvelle, comme telle ou comme partie d’une préparation, est soumise à notification (art. 9);
+###### Art. 17 Informations complémentaires
 
-b.
+Le notifiant est tenu d’informer sans délai l’organe de réception des notifications et, le cas échéant, de lui soumettre de nouveaux documents si de nouvelles connaissances ont été acquises sur une substance ou une préparation ou si des éléments déterminants tels que les propriétés, la destination ou les quantités fabriquées ou mises sur le marché se sont modifiés de façon notable.
 
-la mise sur le marché d’un biocide ou d’un produit phytosanitaire est soumise à autorisation (art. 10 et 11).
+# Chapitre 3 Dispositions spéciales régissant l’utilisation des substances et des préparations
 
-Art. 7
+###### Art. 18 Communications concernant les substances et les préparations
 
-Information des acquéreurs
+<sup>1</sup>
 
-1 Quiconque met une substance ou une préparation sur le marché doit informer les
+En ce qui concerne les substances et les préparations dangereuses mises sur le marché qui ne sont pas soumises à la procédure de notification ou d’autorisation, le fabricant doit communiquer à l’organe de réception des notifications:
 
-acquéreurs de ses propriétés et des dangers qu’elle présente pour la santé ainsi que
-des mesures de précaution et de protection à prendre.
-2 Le Conseil fédéral édicte des dispositions sur le mode d’information ainsi que sur
+- a. son nom et son adresse;
+- b. les informations essentielles relatives à l’identité du produit;
+- c. la classification et l’étiquetage;
+- d. les substances déterminantes pour la classification.
 
-la teneur et l’étendue de celle-ci, notamment sur la remise d’une fiche technique de
-sécurité et la teneur de cette dernière.
-Art. 8
+<sup>2</sup>
 
-Devoir de diligence
+Le Conseil fédéral peut exempter, en tout ou en partie, les fabricants de certaines substances et préparations de l’obligation de communiquer, notamment:
 
-Quiconque utilise des substances ou des préparations doit tenir compte de leurs propriétés dangereuses et prendre les mesures nécessaires à la protection de la vie et de
-la santé. Il doit notamment tenir compte des informations fournies à ce sujet par le
-fabricant.
+- a. si, eu égard aux propriétés de ces substances ou préparations ou à l’utilisation qui en est prévue, il n’est pas nécessaire de fournir des informations pour en estimer les risques et les prévenir;
+- b. si ces substances ou préparations sont destinées à être remises exclusivement à des personnes qui les utilisent à titre professionnel ou commercial;
+- c. si elles sont remises en faibles quantités à un cercle limité d’utilisateurs.
 
-Chapitre 2
-Notification et autorisation de mise sur le marché de substances et
-de préparations déterminées
-Art. 9
+<sup>3</sup>
 
-Notification de nouvelles substances
+Le Conseil fédéral peut, lorsque des informations sont importantes pour déterminer les risques et les mesures de prévention à prendre:
 
-1 L’organe de réception des notifications vérifie et évalue le dossier, en collaboration
+- a. prescrire, pour certaines substances et préparations, l’obligation de communiquer des informations supplémentaires, notamment sur leur composition;
+- b. étendre l’obligation de communiquer aux préparations inoffensives qui contiennent des substances dangereuses.
 
-avec les services fédéraux compétents pour les aspects techniques (organes
-d’évaluation), et communique le résultat au notifiant dans le délai fixé par le Conseil
-fédéral.
-2 Une substance notifiée peut être mise sur le marché si l’organe de réception des
+###### Art. 19 Dispositions applicables aux substances et préparations
 
-notifications a accepté la notification ou s’il n’a pas exigé, dans le délai fixé,
-d’autres pièces ou renseignements relatifs à la notification.
-3 Le Conseil fédéral édicte des dispositions sur les exigences à remplir et la procé-
+<sup>1</sup>
 
-dure à suivre pour la notification de nouvelles substances. Il fixe les dérogations à
-l’obligation de notifier. Ce faisant, il tient compte notamment de la destination et de
-la nature de la substance ou de la préparation et des quantités qui seront fabriquées
-ou mises sur le marché.
+Le Conseil fédéral peut édicter des dispositions spéciales applicables:
 
-4
+- a. à certaines substances et préparations qui peuvent mettre la vie ou la santé en danger;
+- b. aux objets contenant des substances ou des préparations au sens de la let. a qui peuvent mettre la vie ou la santé en danger lorsque ces objets sont utilisés selon leur destination ou l’usage prévu.
 
-813.1
+<sup>2</sup>
 
-Loi
+Il peut:
 
-Art. 10
+- a. restreindre leur utilisation, notamment en ce qui concerne leur production, leur mise sur le marché et leur usage;
+- b. prescrire des restrictions à la mise sur le marché de substances ou de préparations, notamment quant à leurs propriétés, leur forme et l’usage prévu;
+- c. interdire toute utilisation si la vie et la santé ne peuvent pas être protégées d’une autre façon;
+- d. subordonner les exportations à des conditions spéciales;
+- e. prescrire la déclaration de certaines substances contenues dans des objets ou susceptibles de s’en dégager;
+- f. prescrire que certains animaux venimeux ou plantes toxiques soient identifiés comme tels lorsqu’ils sont mis sur le marché;
+- g. régler la classification et l’étiquetage de certaines substances dangereuses et fixer les concentrations limites déterminant la classification et l’étiquetage des préparations qui contiennent de telles substances.
 
-Autorisation de mise sur le marché de produits biocides
+###### Art. 20 Publicité
 
-1 L’organe de réception des notifications vérifie et évalue les documents qui lui ont
+<sup>1</sup> La publicité pour des substances et des préparations dangereuses et pour des préparations qui contiennent des substances dangereuses ainsi que leur présentation à la vente ne doivent pas induire en erreur ni inciter à une utilisation inappropriée. Toute information trompeuse sur l’efficacité des produits biocides est interdite.
 
-été remis en collaboration avec les organes d’évaluation et rend une décision en
-tenant compte de l’estimation des risques (art. 16), dans le délai fixé par le Conseil
-fédéral.
-2 L’autorisation de mise sur le marché est octroyée si, pour l’usage prévu, le produit
-biocide, notamment:
+<sup>2</sup> Le Conseil fédéral édicte des dispositions sur la manière de signaler les dangers de ces substances et préparations dans la publicité et la présentation à la vente.
 
-a.
+###### Art. 21 Entreposage, stockage
 
-est suffisamment efficace;
+Les substances et les préparations dangereuses doivent être entreposées et stockées de manière sûre en fonction de leur dangerosité. Elles doivent notamment:
 
-b.
+- a. être protégées contre les atteintes extérieures dangereuses;
+- b. être inaccessibles aux personnes non autorisées;
+- c. être entreposées ou stockées de manière à empêcher toute confusion, notamment avec des denrées alimentaires, et tout usage inapproprié.
 
-n’a pas d’effets secondaires inacceptables sur la santé de l’être humain ou
-celle des animaux de rente et des animaux domestiques.
+###### Art. 22 Obligation de reprendre et de rapporter
 
-3 L’autorisation de mise sur le marché peut être refusée ou révoquée si les risques
+<sup>1</sup> L’établissement de vente est tenu de reprendre des utilisateurs non professionnels, en vue de leur élimination correcte, les substances et les préparations dangereuses. Les petites quantités sont reprises gratuitement.
 
-pour la santé suscitent des craintes et s’il existe un autre principe actif, autorisé pour
-le même type de produit biocide, qui présente un risque considérablement plus faible
-pour la santé et ne présente pas de désavantages importants pour l’usager sur les
-plans économique et pratique.
-4 Le Conseil fédéral détermine les types et les procédures d’autorisation, ainsi que
+<sup>2</sup> Le Conseil fédéral peut obliger les détenteurs de substances ou de préparations particulièrement dangereuses qui entendent s’en débarrasser à les rapporter à l’établissement de vente.
 
-les dérogations au régime de l’autorisation applicables aux produits biocides.
-L’autorisation de mise sur le marché a une durée limitée.
-Art. 11
+###### Art. 23 Vol, perte, mise sur le marché par erreur
 
-Autorisation de mise sur le marché de produits phytosanitaires
+Le Conseil fédéral édicte des dispositions réglant la procédure à suivre en cas de vol, de perte ou de mise sur le marché par erreur de substances ou de préparations dangereuses.
 
-1 L’autorisation de mise sur le marché est octroyée si, pour l’usage prévu, le produit
+###### Art. 24 Dispositions applicables aux utilisateurs
 
-phytosanitaire n’a notamment pas d’effets secondaires inacceptables sur la santé de
-l’être humain ou celle des animaux de rente et des animaux domestiques.
-2 Au demeurant, la législation sur l’agriculture détermine les types et les procédures
+<sup>1</sup> Le Conseil fédéral fixe les exigences personnelles et professionnelles requises pour l’utilisation des substances et des préparations qui ont des propriétés particulièrement dangereuses, se caractérisent par des facteurs de dangerosité déterminés ou présentent des risques particuliers. Si la protection de la vie et de la santé l’exige, il prescrit l’obligation d’obtenir une autorisation.
 
-d’autorisation, ainsi que les dérogations au régime de l’autorisation applicables aux
-produits phytosanitaires. Le Conseil fédéral tient compte, dans les dispositions
-d’exécution, de la protection de la santé au sens de la présente loi.
-Art. 12
+<sup>2</sup> Il règle l’acquisition des connaissances techniques nécessaires.
 
-Obligation de déposer une demande préalable
+###### Art. 25 Mesures dans les entreprises et les établissements d’enseignement
 
-Avant de procéder sur des animaux à des essais nécessaires à la notification ou à
-l’autorisation de mise sur le marché, le notifiant potentiel demande à l’organe de
-réception des notifications si la substance ou la préparation en question a déjà fait
-l’objet d’une notification ou d’une autorisation.
-Art. 13
+<sup>1</sup> Quiconque utilise des substances ou des préparations à titre professionnel ou commercial est tenu de prendre toutes mesures utiles à la protection de la vie et de la santé du personnel et dont la nécessité a été démontrée par l’expérience, que l’état de la technique permet d’appliquer et qui sont adaptées aux conditions de l’entreprise. Sous réserve des art. 42 et 45, l’exécution de la présente disposition est régie par la loi du 13 mars 1964 sur le travail[^3] et par la loi du 20 mars 1981 sur l’assurance-accidents[^4].
 
-Notifications et autorisations subséquentes
+<sup>2</sup> Les entreprises et les établissements d’enseignement dans lesquels des substances ou des préparations dangereuses sont utilisées, à titre professionnel ou commercial, doivent désigner une personne qui réponde d’une utilisation réglementaire et soit capable de fournir aux autorités d’exécution tous les renseignements nécessaires (art. 42, al. 2). Cette personne doit posséder les qualifications nécessaires tant sur le plan technique qu’en matière d’exploitation. Son nom doit être communiqué à l’autorité cantonale compétente.
 
-1 Les substances et les préparations soumises à notification ou à autorisation doivent
+# Chapitre 4 Documentation et information
 
-être notifiées ou autorisées conformément aux art. 9 à 11 même si elles ont déjà été
-notifiées par un autre notifiant ou autorisées à être mises sur le marché.
-2 Le Conseil fédéral fixe une procédure spéciale pour les notifications et autorisa-
+###### Art. 26 Documentation
 
-tions subséquentes et détermine, en tenant compte des intérêts du premier notifiant,
-notamment les conditions auxquelles:
+<sup>1</sup> L’organe de réception des notifications veille à établir une documentation complète sur les substances et les préparations. A cet effet, il tient un registre des produits.
 
-5
+<sup>2</sup> Les organes d’évaluation se procurent la documentation nécessaire à l’exécution de leurs tâches.
 
-813.1
+###### Art. 27 Registre des produits
 
-Produits chimiques
+<sup>1</sup>
 
-a.
+Le registre des produits contient des informations sur les substances et les préparations notamment:
 
-les notifiants suivants peuvent se référer aux dossiers de notification déjà
-présentés;
+- a. les informations collectées ou traitées par l’organe de réception des notifications et par les organes d’évaluation dans le cadre des procédures de notification ou d’autorisation de mise sur le marché décrites au chapitre 2;
+- b. les informations communiquées par le fabricant en vertu de l’art. 18.
 
-b.
+<sup>2</sup> Le Conseil fédéral règle le traitement des données contenues dans le registre des produits, notamment leur utilisation et leur transmission, en tenant compte des intérêts des fabricants; il détermine les données qui peuvent être transmises aux autorités qui exécutent les dispositions d’autres actes législatifs relatives aux substances ou aux préparations.
 
-le premier notifiant est tenu d’accepter que son dossier de notification soit
-utilisé pour garantir la protection des animaux.
+###### Art. 28 Information
 
-Art. 14
+<sup>1</sup> La Confédération informe le public et les autorités des risques et des dangers liés à l’utilisation des substances et des préparations et recommande les mesures à prendre pour réduire les risques.
 
-Utilisation des dossiers
+<sup>2</sup> Elle publie des directives techniques et les listes de substances et de préparations nécessaires à l’exécution de la présente loi.
 
-Sous réserve de l’art. 13, al. 2, les services fédéraux participant à la procédure de
-notification ou d’autorisation de mise sur le marché ne peuvent utiliser les informations et les pièces soumises par un notifiant dans l’intérêt d’un autre notifiant
-qu’avec le consentement du premier. Le Conseil fédéral fixe la durée de la protection et les dérogations, en tenant compte de la confidentialité des informations.
-Art. 15
+<sup>3</sup> Les cantons informent le public et les autorités dans leur domaine de compétence.
 
-Réexamen des substances existantes
+###### Art. 29 Information sur l’air ambiant à l’intérieur des locaux
 
-1 Le Conseil fédéral édicte des dispositions sur la vérification et l’évaluation de cer-
+La Confédération informe des dangers inhérents aux polluants à l’intérieur des locaux. Elle peut notamment émettre des recommandations en vue de limiter ou d’empêcher les expositions dangereuses pour la santé et d’améliorer la qualité de l’air ambiant à l’intérieur des locaux.
 
-taines substances existantes.
-2 L’organe de réception des notifications peut exiger du fabricant qu’il procède à des
+###### Art. 30 Centre d’information toxicologique
 
-vérifications et à des études complémentaires et qu’il lui soumette des documents
-concernant les substances existantes:
-a.
+<sup>1</sup> Le Conseil fédéral désigne un centre d’information toxicologique et pourvoit à l’indemnisation des tâches qui lui sont confiées.
 
-qui peuvent présenter un risque particulier pour la vie et la santé du fait des
-quantités fabriquées ou mises sur le marché ou de leur dangerosité;
+<sup>2</sup> Le centre d’information toxicologique fournit des renseignements sur la prévention et le traitement des intoxications et recommande les mesures à prendre; à cet effet, il collecte et traite les informations nécessaires, y compris celles sur les cas d’intoxication.
 
-b.
+<sup>3</sup> Il a un accès illimité aux données contenues dans le registre des produits (art. 27) et il est habilité à exiger du fabricant des substances et préparations les autres informations nécessaires à l’accomplissement de sa tâche.
 
-qui sont réexaminées dans le cadre de travaux et de programmes internationaux d’évaluation.
+<sup>4</sup> Le Conseil fédéral prend toutes mesures nécessaires au traitement confidentiel des données fournies en vertu de l’al. 3 et à la sauvegarde des secrets commerciaux et de fabrication. Il détermine notamment à quelles conditions et dans quelle mesure le centre d’information peut, à des fins préventives ou thérapeutiques, fournir des informations sur la composition et les propriétés de substances et de préparations.
 
-Art. 16
+# Chapitre 5 Exécution
 
-Estimation des risques
+## Section 1 Cantons
 
-1 L’organe de réception des notifications effectue une estimation des risques, en
+###### Art. 31 Exécution
 
-collaboration avec les organes d’évaluation, afin de déterminer les dangers que présentent les substances ou les préparations. A cet effet, ces organes peuvent exiger du
-notifiant qu’il fournisse des informations supplémentaires et procède au besoin à des
-études complémentaires.
-2 Doivent être soumises à une estimation des risques:
+<sup>1</sup> Les cantons sont chargés de l’exécution de la présente loi pour autant qu’elle n’incombe pas à la Confédération. Ils veillent à ce que les organes d’exécution coordonnent leur activité avec les organes responsables de la protection des travailleurs et de la protection de l’environnement.
 
-a.
+<sup>2</sup> Ils exécutent les décisions prises par les autorités fédérales lorsque celles-ci leur en donnent le mandat.
 
-les nouvelles substances (art. 9);
-
-b.
-
-les substances et les préparations soumises à une autorisation de mise sur le
-marché (art. 10 et 11);
-
-c.
-
-les substances existantes qui sont réexaminées en vertu de l’art. 15, al. 2,
-let. b.
-
-3 Se fondant sur l’estimation des risques, l’organe de réception des notifications peut
-
-recommander ou ordonner au notifiant, après l’avoir entendu, des mesures visant à
-réduire les risques liés à l’utilisation de la substance ou de la préparation.
-4 S’il n’existe pas de mesures propres à réduire les risques ou si les mesures exis-
-
-tantes ne permettent pas de les réduire suffisamment, les organes compétents entament la procédure nécessaire afin d’adapter les dispositions légales.
-6
-
-813.1
-
-Loi
-
-5 L’estimation des risques est revue et, le cas échéant, corrigée lorsque de nouvelles
-
-connaissances sont disponibles. Pour les produits biocides et les produits phytosanitaires, cette révision a lieu de surcroît périodiquement.
-Art. 17
-
-Informations complémentaires
-
-Le notifiant est tenu d’informer sans délai l’organe de réception des notifications et,
-le cas échéant, de lui soumettre de nouveaux documents si de nouvelles connaissances ont été acquises sur une substance ou une préparation ou si des éléments déterminants tels que les propriétés, la destination ou les quantités fabriquées ou mises
-sur le marché se sont modifiés de façon notable.
-
-Chapitre 3
-Dispositions spéciales régissant l’utilisation des substances et
-des préparations
-Art. 18
-
-Communications concernant les substances et les préparations
-
-1 En ce qui concerne les substances et les préparations dangereuses mises sur le mar-
-
-ché qui ne sont pas soumises à la procédure de notification ou d’autorisation, le
-fabricant doit communiquer à l’organe de réception des notifications:
-a.
-
-son nom et son adresse;
-
-b.
-
-les informations essentielles relatives à l’identité du produit;
-
-c.
-
-la classification et l’étiquetage;
-
-d.
-
-les substances déterminantes pour la classification.
-
-2 Le Conseil fédéral peut exempter, en tout ou en partie, les fabricants de certaines
-
-substances et préparations de l’obligation de communiquer, notamment:
-a.
-
-si, eu égard aux propriétés de ces substances ou préparations ou à l’utilisation qui en est prévue, il n’est pas nécessaire de fournir des informations
-pour en estimer les risques et les prévenir;
-
-b.
-
-si ces substances ou préparations sont destinées à être remises exclusivement
-à des personnes qui les utilisent à titre professionnel ou commercial;
-
-c.
-
-si elles sont remises en faibles quantités à un cercle limité d’utilisateurs.
-
-3 Le Conseil fédéral peut, lorsque des informations sont importantes pour déterminer
-
-les risques et les mesures de prévention à prendre:
-a.
-
-prescrire, pour certaines substances et préparations, l’obligation de communiquer des informations supplémentaires, notamment sur leur composition;
-
-b.
-
-étendre l’obligation de communiquer aux préparations inoffensives qui
-contiennent des substances dangereuses.
-
-7
-
-813.1
-
-Produits chimiques
-
-Art. 19
-
-Dispositions applicables aux substances et préparations
-
-1 Le Conseil fédéral peut édicter des dispositions spéciales applicables:
-
-a.
-
-à certaines substances et préparations qui peuvent mettre la vie ou la santé en
-danger;
-
-b.
-
-aux objets contenant des substances ou des préparations au sens de la let. a
-qui peuvent mettre la vie ou la santé en danger lorsque ces objets sont utilisés selon leur destination ou l’usage prévu.
-
-2 Il peut:
-
-a.
-
-restreindre leur utilisation, notamment en ce qui concerne leur production,
-leur mise sur le marché et leur usage;
-
-b.
-
-prescrire des restrictions à la mise sur le marché de substances ou de préparations, notamment quant à leurs propriétés, leur forme et l’usage prévu;
-
-c.
-
-interdire toute utilisation si la vie et la santé ne peuvent pas être protégées
-d’une autre façon;
-
-d.
-
-subordonner les exportations à des conditions spéciales;
-
-e.
-
-prescrire la déclaration de certaines substances contenues dans des objets ou
-susceptibles de s’en dégager;
-
-f.
-
-prescrire que certains animaux venimeux ou plantes toxiques soient identifiés comme tels lorsqu’ils sont mis sur le marché;
-
-g.
-
-régler la classification et l’étiquetage de certaines substances dangereuses et
-fixer les concentrations limites déterminant la classification et l’étiquetage
-des préparations qui contiennent de telles substances.
-
-Art. 20
-
-Publicité
-
-1 La publicité pour des substances et des préparations dangereuses et pour des prépa-
-
-rations qui contiennent des substances dangereuses ainsi que leur présentation à la
-vente ne doivent pas induire en erreur ni inciter à une utilisation inappropriée. Toute
-information trompeuse sur l’efficacité des produits biocides est interdite.
-2 Le Conseil fédéral édicte des dispositions sur la manière de signaler les dangers de
-
-ces substances et préparations dans la publicité et la présentation à la vente.
-Art. 21
-
-Entreposage, stockage
-
-Les substances et les préparations dangereuses doivent être entreposées et stockées
-de manière sûre en fonction de leur dangerosité. Elles doivent notamment:
-
-8
-
-a.
-
-être protégées contre les atteintes extérieures dangereuses;
-
-b.
-
-être inaccessibles aux personnes non autorisées;
-
-c.
-
-être entreposées ou stockées de manière à empêcher toute confusion,
-notamment avec des denrées alimentaires, et tout usage inapproprié.
-
-813.1
-
-Loi
-
-Art. 22
-
-Obligation de reprendre et de rapporter
-
-1 L’établissement de vente est tenu de reprendre des utilisateurs non professionnels,
-
-en vue de leur élimination correcte, les substances et les préparations dangereuses.
-Les petites quantités sont reprises gratuitement.
-2 Le Conseil fédéral peut obliger les détenteurs de substances ou de préparations
-
-particulièrement dangereuses qui entendent s’en débarrasser à les rapporter à
-l’établissement de vente.
-Art. 23
-
-Vol, perte, mise sur le marché par erreur
-
-Le Conseil fédéral édicte des dispositions réglant la procédure à suivre en cas de vol,
-de perte ou de mise sur le marché par erreur de substances ou de préparations dangereuses.
-Art. 24
-
-Dispositions applicables aux utilisateurs
-
-1 Le Conseil fédéral fixe les exigences personnelles et professionnelles requises pour
-
-l’utilisation des substances et des préparations qui ont des propriétés particulièrement dangereuses, se caractérisent par des facteurs de dangerosité déterminés ou
-présentent des risques particuliers. Si la protection de la vie et de la santé l’exige, il
-prescrit l’obligation d’obtenir une autorisation.
-2 Il règle l’acquisition des connaissances techniques nécessaires.
-
-Art. 25
-
-Mesures dans les entreprises et les établissements d’enseignement
-
-1 Quiconque utilise des substances ou des préparations à titre professionnel ou com-
-
-mercial est tenu de prendre toutes mesures utiles à la protection de la vie et de la
-santé du personnel et dont la nécessité a été démontrée par l’expérience, que l’état de
-la technique permet d’appliquer et qui sont adaptées aux conditions de l’entreprise.
-Sous réserve des art. 42 et 45, l’exécution de la présente disposition est régie par la
-loi du 13 mars 1964 sur le travail3 et par la loi du 20 mars 1981 sur l’assurance-accidents4.
-2 Les entreprises et les établissements d’enseignement dans lesquels des substances
-
-ou des préparations dangereuses sont utilisées, à titre professionnel ou commercial,
-doivent désigner une personne qui réponde d’une utilisation réglementaire et soit
-capable de fournir aux autorités d’exécution tous les renseignements nécessaires
-(art. 42, al. 2). Cette personne doit posséder les qualifications nécessaires tant sur le
-plan technique qu’en matière d’exploitation. Son nom doit être communiqué à
-l’autorité cantonale compétente.
-
-3
-4
-
-RS 822.11
-RS 832.20
-
-9
-
-813.1
-
-Produits chimiques
-
-Chapitre 4
-
-Documentation et information
-
-Art. 26
-
-Documentation
-
-1 L’organe de réception des notifications veille à établir une documentation com-
-
-plète sur les substances et les préparations. A cet effet, il tient un registre des produits.
-2 Les organes d’évaluation se procurent la documentation nécessaire à l’exécution de
-
-leurs tâches.
-Art. 27
-
-Registre des produits
-
-1 Le registre des produits contient des informations sur les substances et les prépara-
-
-tions notamment:
-a.
-
-les informations collectées ou traitées par l’organe de réception des notifications et par les organes d’évaluation dans le cadre des procédures de notification ou d’autorisation de mise sur le marché décrites au chapitre 2;
-
-b.
-
-les informations communiquées par le fabricant en vertu de l’art. 18.
-
-2 Le Conseil fédéral règle le traitement des données contenues dans le registre des
-
-produits, notamment leur utilisation et leur transmission, en tenant compte des intérêts des fabricants; il détermine les données qui peuvent être transmises aux autorités
-qui exécutent les dispositions d’autres actes législatifs relatives aux substances ou
-aux préparations.
-Art. 28
-
-Information
-
-1 La Confédération informe le public et les autorités des risques et des dangers liés à
-
-l’utilisation des substances et des préparations et recommande les mesures à prendre
-pour réduire les risques.
-2 Elle publie des directives techniques et les listes de substances et de préparations
-
-nécessaires à l’exécution de la présente loi.
-3 Les cantons informent le public et les autorités dans leur domaine de compétence.
-
-Art. 29
-
-Information sur l’air ambiant à l’intérieur des locaux
-
-La Confédération informe des dangers inhérents aux polluants à l’intérieur des
-locaux. Elle peut notamment émettre des recommandations en vue de limiter ou
-d’empêcher les expositions dangereuses pour la santé et d’améliorer la qualité de
-l’air ambiant à l’intérieur des locaux.
-Art. 30
-
-Centre d’information toxicologique
-
-1 Le Conseil fédéral désigne un centre d’information toxicologique et pourvoit à
-
-l’indemnisation des tâches qui lui sont confiées.
-
-10
-
-813.1
-
-Loi
-
-2 Le centre d’information toxicologique fournit des renseignements sur la prévention
-
-et le traitement des intoxications et recommande les mesures à prendre; à cet effet, il
-collecte et traite les informations nécessaires, y compris celles sur les cas d’intoxication.
-3 Il a un accès illimité aux données contenues dans le registre des produits (art. 27)
-
-et il est habilité à exiger du fabricant des substances et préparations les autres informations nécessaires à l’accomplissement de sa tâche.
-4 Le Conseil fédéral prend toutes mesures nécessaires au traitement confidentiel des
-données fournies en vertu de l’al. 3 et à la sauvegarde des secrets commerciaux et de
-fabrication. Il détermine notamment à quelles conditions et dans quelle mesure le
-centre d’information peut, à des fins préventives ou thérapeutiques, fournir des
-informations sur la composition et les propriétés de substances et de préparations.
-
-Chapitre 5
-Section 1
-
-Exécution
-Cantons
-
-Art. 31
-
-Exécution
-
-1 Les cantons sont chargés de l’exécution de la présente loi pour autant qu’elle
-
-n’incombe pas à la Confédération. Ils veillent à ce que les organes d’exécution coordonnent leur activité avec les organes responsables de la protection des travailleurs
-et de la protection de l’environnement.
-2 Ils exécutent les décisions prises par les autorités fédérales lorsque celles-ci leur en
-
-donnent le mandat.
-Art. 32
-
-Dispositions cantonales
+###### Art. 32 Dispositions cantonales
 
 Les cantons édictent les dispositions sur l’organisation de l’exécution et les communiquent à la Confédération.
 
-Section 2
+## Section 2 Confédération
 
-Confédération
+###### Art. 33 Surveillance
 
-Art. 33
+<sup>1</sup> La Confédération surveille l’exécution de la présente loi.
 
-Surveillance
+<sup>2</sup>
 
-1 La Confédération surveille l’exécution de la présente loi.
-2 Elle coordonne les mesures d’exécution des cantons lorsqu’une exécution uniforme
+Elle coordonne les mesures d’exécution des cantons lorsqu’une exécution uniforme est nécessaire. A cette fin, elle peut notamment:
 
-est nécessaire. A cette fin, elle peut notamment:
-a.
+- a. obliger les cantons à l’informer des mesures d’exécution qu’ils ont prises;
+- b. prescrire aux cantons des mesures visant à unifier l’exécution;
+- c. ordonner aux cantons de prendre des mesures d’exécution spéciales lors de circonstances extraordinaires;
+- d.[^5] promouvoir la formation et la formation continue des autorités d’exécution.
 
-obliger les cantons à l’informer des mesures d’exécution qu’ils ont prises;
+###### Art. 34 Mise en œuvre
 
-b.
+<sup>1</sup>
 
-prescrire aux cantons des mesures visant à unifier l’exécution;
+La Confédération met en œuvre:
 
-c.
+- a. l’art. 5, al. 1, let. a (évaluation et classification des substances et des préparations) et les dispositions fondées sur l’art. 5, al. 2, let. a;
+- b. l’art. 7 (devoir d’information du fabricant);
+- c. les art. 9 à 17 (notification et autorisation de mise sur le marché de certaines substances et préparations);
+- d. l’art. 18 (communication concernant les substances et les préparations);
+- e. l’art. 19, al. 2, let. d (exportation);
+- f. les art. 26 à 30 (documentation et information), à l’exception de l’art. 28, al. 3.
 
-ordonner aux cantons de prendre des mesures d’exécution spéciales lors de
-circonstances extraordinaires;
+<sup>2</sup> Elle peut déléguer aux cantons l’exécution de certaines parties des tâches visées à l’al. 1 ou les appeler à coopérer à l’exécution de certaines d’entre elles.
 
-d.
+<sup>3</sup>
 
-promouvoir la formation et le perfectionnement des autorités d’exécution.
-11
+L’exécution de la présente loi incombe à la Confédération lorsque sont visés:
 
-813.1
-Art. 34
+- a. des installations, des activités, des substances ou des préparations servant à la défense nationale;
+- b. l’importation, le transit et l’exportation.
 
-Produits chimiques
+###### Art. 35 Coordination
 
-Mise en œuvre
+<sup>1</sup> Le Conseil fédéral désigne les organes d’évaluation appelés à participer aux procédures et aux vérifications décrites au chapitre 2.
 
-1 La Confédération met en œuvre:
+<sup>2</sup> Il désigne un service commun de réception des notifications lorsqu’en vertu de plusieurs actes législatifs, des substances ou des préparations doivent être notifiées à plusieurs services fédéraux ou autorisées par plusieurs de ces services.
 
-a.
+<sup>3</sup> Il règle la collaboration entre les services fédéraux concernés.
 
-l’art. 5, al. 1, let. a (évaluation et classification des substances et des préparations) et les dispositions fondées sur l’art. 5, al. 2, let. a;
+###### Art. 36 Délégation de tâches d’exécution
 
-b.
+Le Conseil fédéral peut confier certaines tâches d’exécution à des personnes ou à des organisations de droit public ou de droit privé.
 
-l’art. 7 (devoir d’information du fabricant);
+###### Art. 37 Bases scientifiques et recherches
 
-c.
+<sup>1</sup> La Confédération met à disposition les bases scientifiques nécessaires à l’application de la présente loi.
 
-les art. 9 à 17 (notification et autorisation de mise sur le marché de certaines
-substances et préparations);
+<sup>2</sup> Elle peut effectuer elle-même des recherches ou les réaliser avec la collaboration des cantons, d’institutions spécialisées ou d’experts.
 
-d.
+<sup>3</sup> Elle peut, dans le cadre de la coopération internationale, financer en tout ou en partie des recherches sur des substances ou des préparations.
 
-l’art. 18 (communication concernant les substances et les préparations);
+<sup>4</sup> Elle encourage l’enseignement et la recherche scientifique sur les propriétés dangereuses des substances et préparations.
 
-e.
+###### Art. 38 Dispositions d’exécution
 
-l’art. 19, al. 2, let. d (exportation);
+Le Conseil fédéral édicte les dispositions d’exécution. Il les réunit dans la mesure du possible avec les dispositions d’exécution des autres actes législatifs qui contiennent des dispositions relatives à des substances et à des préparations.
 
-f.
+###### Art. 39 Reprise de dispositions et de normes internationales harmonisées
 
-les art. 26 à 30 (documentation et information), à l’exception de l’art. 28,
-al. 3.
+<sup>1</sup> Lorsqu’il édicte des dispositions, le Conseil fédéral tient compte des directives et des recommandations reconnues au niveau international ainsi que des dispositions et des normes techniques harmonisées sur le plan international.
 
-2 Elle peut déléguer aux cantons l’exécution de certaines parties des tâches visées à
+<sup>2</sup> Il peut, dans les limites de la présente loi, déclarer applicables des dispositions et des normes techniques harmonisées sur le plan international. Il peut habiliter l’office compétent à déclarer applicables des modifications mineures d’ordre technique apportées à ces dispositions et à ces normes.
 
-l’al. 1 ou les appeler à coopérer à l’exécution de certaines d’entre elles.
-3 L’exécution de la présente loi incombe à la Confédération lorsque sont visés:
+<sup>3</sup> Il peut, exceptionnellement, fixer un mode de publication particulier des dispositions et des normes déclarées applicables et décider de renoncer à une traduction dans les langues officielles.
 
-a.
+###### Art. 40 Coopération internationale
 
-des installations, des activités, des substances ou des préparations servant à
-la défense nationale;
+<sup>1</sup> Le Conseil fédéral peut, en complément de l’art. 18 de la loi du 6 octobre 1995 sur les entraves techniques au commerce (LETC)[^6], prévoir notamment la reconnaissance d’essais, d’inspections et d’évaluations effectués à l’étranger ou de rapports et de certificats établis à l’étranger.
 
-b.
+<sup>2</sup> Il peut, dans les limites des attributions que lui confère la présente loi, conclure des accords internationaux allant au-delà de ceux prévus à l’art. 14, al. 1, LETC.
 
-l’importation, le transit et l’exportation.
+<sup>3</sup> Les services fédéraux coopèrent avec les autorités et les institutions étrangères et avec les organisations internationales.
 
-Art. 35
+###### Art. 41 Clause de sauvegarde
 
-Coordination
+Si l’organe de réception des notifications a des raisons valables de supposer qu’une substance ou une préparation, bien que conforme à la présente loi, présente un danger pour la santé du fait que sa classification, son emballage ou son étiquetage ne sont plus appropriés, il peut provisoirement, après avoir entendu le fabricant, la ranger dans une autre classe, interdire sa mise sur le marché ou la soumettre à des conditions spéciales. Dans de tels cas, la procédure de révision des dispositions concernées sera immédiatement engagée.
 
-1 Le Conseil fédéral désigne les organes d’évaluation appelés à participer aux procé-
+## Section 3 Dispositions d’exécution spéciales
 
-dures et aux vérifications décrites au chapitre 2.
-2 Il désigne un service commun de réception des notifications lorsqu’en vertu de
+###### Art. 42 Compétences des autorités d’exécution
 
-plusieurs actes législatifs, des substances ou des préparations doivent être notifiées à
-plusieurs services fédéraux ou autorisées par plusieurs de ces services.
-3 Il règle la collaboration entre les services fédéraux concernés.
+<sup>1</sup> Les autorités d’exécution sont habilitées, aux fins de veiller au respect des dispositions de la présente loi, à contrôler des substances, des préparations et des objets au sens de l’art. 19, al. 1, let. b, ainsi que leur utilisation.
 
-Art. 36
+<sup>2</sup>
 
-Délégation de tâches d’exécution
+Les autorités d’exécution peuvent, à cet effet, exiger de toute personne qui utilise ces substances et préparations, qu’à titre gratuit:
 
-Le Conseil fédéral peut confier certaines tâches d’exécution à des personnes ou à des
-organisations de droit public ou de droit privé.
-Art. 37
+- a. elle fournisse les renseignements nécessaires;
+- b. elle procède à des investigations ou les tolère;
+- c. elle autorise l’accès aux locaux d’exploitation et de stockage;
+- d. elle autorise le prélèvement d’échantillons ou en remette sur demande.
 
-Bases scientifiques et recherches
+<sup>3</sup>
 
-1 La Confédération met à disposition les bases scientifiques nécessaires à l’appli-
+Les autorités d’exécution sont autorisées à prendre, aux frais du responsable, toutes les mesures propres à éliminer une situation illégale en rapport avec ces substances, préparations ou objets. Elles peuvent notamment:
 
-cation de la présente loi.
-2 Elle peut effectuer elle-même des recherches ou les réaliser avec la collaboration
+- a. interdire l’utilisation ultérieure de ces substances et préparations;
+- b. ordonner leur retrait ou leur rappel;
+- c. ordonner leur neutralisation ou leur destruction;
+- d. décréter leur confiscation.
 
-des cantons, d’institutions spécialisées ou d’experts.
-3 Elle peut, dans le cadre de la coopération internationale, financer en tout ou en
+###### Art. 43 Obligation de garder le secret
 
-partie des recherches sur des substances ou des préparations.
-4 Elle encourage l’enseignement et la recherche scientifique sur les propriétés dange-
+Quiconque exécute des tâches en vertu de la présente loi est soumis à l’obligation de garder le secret.
 
-reuses des substances et préparations.
-12
+###### Art. 44 Confidentialité des données
 
-813.1
+<sup>1</sup> Toute donnée dont la divulgation risque de porter atteinte à un intérêt digne de protection doit être traitée de manière confidentielle. Est notamment considéré comme digne de protection l’intérêt du fabricant à la sauvegarde de ses secrets commerciaux et de fabrication.
 
-Loi
+<sup>2</sup> Le Conseil fédéral détermine les données pour lesquelles la sauvegarde du secret ne peut être invoquée comme un intérêt digne de protection.
 
-Art. 38
+###### Art. 45 Echange de données entre autorités d’exécution
 
-Dispositions d’exécution
+<sup>1</sup> Lorsque plusieurs services fédéraux participent à l’exécution, ils veillent à échanger les données nécessaires à l’accomplissement de leurs tâches.
 
-Le Conseil fédéral édicte les dispositions d’exécution. Il les réunit dans la mesure du
-possible avec les dispositions d’exécution des autres actes législatifs qui contiennent
-des dispositions relatives à des substances et à des préparations.
-Art. 39
+<sup>2</sup> Le Conseil fédéral peut prévoir l’échange de données avec d’autres autorités ou avec des personnes ou des organisations de droit public ou de droit privé si cela est nécessaire pour l’exécution de la présente loi.
 
-Reprise de dispositions et de normes internationales harmonisées
+<sup>3</sup> Les services fédéraux transmettent aux autorités cantonales d’exécution compétentes les données nécessaires à l’accomplissement de leurs tâches d’exécution.
 
-1 Lorsqu’il édicte des dispositions, le Conseil fédéral tient compte des directives et
+<sup>4</sup> Les autorités cantonales d’exécution transmettent aux services fédéraux compétents les données qu’elles ont rassemblées en vertu de la présente loi.
 
-des recommandations reconnues au niveau international ainsi que des dispositions et
-des normes techniques harmonisées sur le plan international.
-2 Il peut, dans les limites de la présente loi, déclarer applicables des dispositions et
-des normes techniques harmonisées sur le plan international. Il peut habiliter l’office
-compétent à déclarer applicables des modifications mineures d’ordre technique
-apportées à ces dispositions et à ces normes.
-3 Il peut, exceptionnellement, fixer un mode de publication particulier des disposi-
+<sup>5</sup> Des systèmes automatisés d’appel de données peuvent être mis en place pour l’échange des données. Dans ce cas le Conseil fédéral détermine, en tenant compte des intérêts dignes de protection des personnes concernées, les données qui peuvent être appelées, qui peut les appeler et à quelle fin.
 
-tions et des normes déclarées applicables et décider de renoncer à une traduction
-dans les langues officielles.
-Art. 40
+###### Art. 46 Echange de données avec l’étranger et avec des organisations internationales
 
-Coopération internationale
+<sup>1</sup> Le Conseil fédéral règle les compétences et les procédures régissant les échanges de données avec des autorités ou institutions étrangères et avec des organisations internationales.
 
-1 Le Conseil fédéral peut, en complément de l’art. 18 de la loi du 6 octobre 1995 sur
+<sup>2</sup>
 
-les entraves techniques au commerce (LETC)5, prévoir notamment la reconnaissance
-d’essais, d’inspections et d’évaluations effectués à l’étranger ou de rapports et de
-certificats établis à l’étranger.
-2 Il peut, dans les limites des attributions que lui confère la présente loi, conclure des
+Des données confidentielles ne peuvent être transmises à des autorités et à des institutions étrangères ou à des organisations internationales que si:
 
-accords internationaux allant au-delà de ceux prévus à l’art. 14, al. 1, LETC.
-3 Les services fédéraux coopèrent avec les autorités et les institutions étrangères et
+- a. des accords internationaux ou des décisions d’organisations internationales l’exigent ou que
+- b. cette mesure est absolument indispensable pour parer à un danger immédiat pour la vie et la santé.
 
-avec les organisations internationales.
-Art. 41
+###### Art. 47 Emoluments
 
-Clause de sauvegarde
+Le Conseil fédéral fixe les émoluments perçus par les autorités fédérales pour l’exécution de la présente loi. Il peut prévoir des dérogations à l’obligation d’acquitter des émoluments.
 
-Si l’organe de réception des notifications a des raisons valables de supposer qu’une
-substance ou une préparation, bien que conforme à la présente loi, présente un danger pour la santé du fait que sa classification, son emballage ou son étiquetage ne
-sont plus appropriés, il peut provisoirement, après avoir entendu le fabricant, la ranger dans une autre classe, interdire sa mise sur le marché ou la soumettre à des
-conditions spéciales. Dans de tels cas, la procédure de révision des dispositions
-concernées sera immédiatement engagée.
+# Chapitre 6[^7] …
 
-5
+###### Art. 48
 
-RS 946.51
+# Chapitre 7 Dispositions pénales[^8]
 
-13
+###### Art. 49 Délits
 
-813.1
+<sup>1</sup>
 
-Produits chimiques
+Est passible de l’emprisonnement ou de l’amende jusqu’à 200 000 francs, le fabricant qui intentionnellement:
 
-Section 3
+- a. met sur le marché des substances ou des préparations destinées à un usage dont il sait ou doit savoir qu’il met directement en danger la vie ou la santé (art. 5, al. 1);
+- b. classe, emballe ou étiquette incorrectement des substances ou des préparations (art. 5, al. 1), ou n’établit pas de fiche technique de sécurité ou y inscrit de fausses indications ou des indications incomplètes (art. 7);
+- c.
+  met des substances ou des préparations sur le marché:
+  - 1. sans les notifier (art. 6 et 13, al. 1),
+  - 2. avant que la notification soit acceptée ou que le délai fixé soit écoulé (art. 9, al. 2),
+  - 3. avant que l’autorisation ait été délivrée (art. 6 et 13, al. 1);
+- d. dissimule au service compétent des informations sur des substances ou des préparations ou lui fournit des informations inexactes (art. 9, al. 3, 10, al. 4, 11, al. 2, 15, al. 2, 16, al. 1, 17, 30, al. 3, et 42, al. 2);
+- e. enfreint des dispositions relatives aux substances et préparations (art. 19, al. 2, let. a à c, e et g);
+- f. contrevient à des mesures ordonnées en application de la clause de sauvegarde (art. 41).
 
-Dispositions d’exécution spéciales
+<sup>2</sup> La peine est l’emprisonnement pour cinq ans au plus ou une amende de 500 000 francs au plus si les délits visés à l’al. 1 ont mis des personnes gravement en danger.
 
-Art. 42
+<sup>3</sup>
 
-Compétences des autorités d’exécution
+Est passible de l’emprisonnement ou de l’amende, celui qui intentionnellement:
 
-1 Les autorités d’exécution sont habilitées, aux fins de veiller au respect des disposi-
+- a. met sur le marché des substances ou des préparations dangereuses sans informer l’acquéreur, conformément aux dispositions y relatives, de leurs propriétés et des mesures de précaution et de protection à prendre ou sans lui remettre la fiche technique de sécurité (art. 7);
+- b. enfreint son devoir de diligence lors de l’utilisation de substances ou de préparations dangereuses et met ainsi sciemment en danger la vie ou la santé d’autres personnes (art. 8, 21, 23 et 25, al. 1);
+- c. ne se conforme pas à l’obligation de déposer une demande préalable (art. 12);
+- d. enfreint les dispositions régissant les substances et préparations (art. 19, al. 2, let. a et c);
+- e. enfreint les dispositions régissant l’exportation (art. 19, al. 2, let. d);
+- f. utilise sans autorisation des substances ou des préparations dangereuses (art. 24, al. 1);
+- g. remet des substances ou des préparations dangereuses à des personnes non autorisées (art. 19, al. 2, let. a, et 24, al. 1);
+- h. enfreint l’obligation de garder le secret (art. 30, al. 4, 43 et 44);
+- i. contrevient à des mesures ordonnées en application de la clause de sauvegarde (art. 41).
 
-tions de la présente loi, à contrôler des substances, des préparations et des objets au
-sens de l’art. 19, al. 1, let. b, ainsi que leur utilisation.
-2 Les autorités d’exécution peuvent, à cet effet, exiger de toute personne qui utilise
+<sup>4</sup> La peine est l’emprisonnement pour cinq ans au plus ou une amende de 100 000 francs au plus si les délits visés à l’al. 3 ont mis des personnes gravement en danger.
 
-ces substances et préparations, qu’à titre gratuit:
-a.
+<sup>5</sup> Si l’auteur a agi par négligence, la peine est l’emprisonnement pour un an au plus ou une amende de 100 000 francs au plus pour les délits visés à l’al. 1, ou l’emprisonnement pour six mois au plus ou l’amende pour les délits visés à l’al. 3.
 
-elle fournisse les renseignements nécessaires;
+###### Art. 50 Contraventions
 
-b.
+<sup>1</sup>
 
-elle procède à des investigations ou les tolère;
+Est passible des arrêts ou d’une amende de 20 000 francs au plus, celui qui intentionnellement:
 
-c.
+- a. enfreint les dispositions relatives au contrôle autonome (art. 5);
+- b. enfreint son devoir de diligence lors de l’utilisation de substances ou de préparations (art. 8, 21, 23 et 25, al. 1);
+- c. omet de faire les communications sur les substances et les préparations ou fournit des données inexactes (art. 18);
+- d. enfreint l’obligation d’identifier comme tels les animaux venimeux ou plantes toxiques (art. 19, al. 2, let. f);
+- e enfreint les dispositions relatives à la publicité (art. 20);
+- f. refuse de reprendre des substances ou des préparations dangereuses (art. 22, al. 1);
+- g. enfreint l’obligation de renseigner les autorités cantonales d’exécution (art. 25, al. 2);
+- h. enfreint l’obligation de renseigner les autorités d’exécution ou leur fournit des indications inexactes (art. 42, al. 2);
+- i. contrevient à une décision à lui signifiée sous menace de la peine prévue au présent article.
 
-elle autorise l’accès aux locaux d’exploitation et de stockage;
+<sup>2</sup> Si l’auteur agit par négligence, la peine est l’amende.
 
-d.
+<sup>3</sup> S’agissant d’un acte qui n’est pas punissable en vertu de l’al. 1 ou de l’art. 49, le Conseil fédéral peut réprimer les infractions aux dispositions d’exécution par les arrêts ou une amende de 20 000 francs au plus si l’auteur agit intentionnellement et par l’amende s’il agit par négligence.
 
-elle autorise le prélèvement d’échantillons ou en remette sur demande.
+<sup>4</sup> La tentative et la complicité sont punissables.
 
-3 Les autorités d’exécution sont autorisées à prendre, aux frais du responsable, toutes
+<sup>5</sup> Dans les cas de très peu de gravité, l’autorité peut renoncer à engager une poursuite pénale et à infliger une peine.
 
-les mesures propres à éliminer une situation illégale en rapport avec ces substances,
-préparations ou objets. Elles peuvent notamment:
-a.
+<sup>6</sup> La contravention se prescrit par deux ans, la peine pour une contravention, par cinq ans.
 
-interdire l’utilisation ultérieure de ces substances et préparations;
+###### Art. 51 Infractions commises dans les entreprises
 
-b.
+Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^9] s’appliquent aux infractions à la présente loi.
 
-ordonner leur retrait ou leur rappel;
+###### Art. 52 Poursuite et dénonciation
 
-c.
+<sup>1</sup> La poursuite et le jugement des actes punissables incombent aux cantons.
 
-ordonner leur neutralisation ou leur destruction;
+<sup>2</sup> Si des soupçons fondés font présumer qu’un acte punissable a été commis dans le domaine d’exécution de la Confédération, l’office compétent le dénonce à l’autorité cantonale. Dans les cas de très peu de gravité, il peut y renoncer.
 
-d.
+# Chapitre 8 Dispositions finales
 
-décréter leur confiscation.
-
-Art. 43
-
-Obligation de garder le secret
-
-Quiconque exécute des tâches en vertu de la présente loi est soumis à l’obligation de
-garder le secret.
-Art. 44
-
-Confidentialité des données
-
-1 Toute donnée dont la divulgation risque de porter atteinte à un intérêt digne de
-
-protection doit être traitée de manière confidentielle. Est notamment considéré
-comme digne de protection l’intérêt du fabricant à la sauvegarde de ses secrets
-commerciaux et de fabrication.
-2 Le Conseil fédéral détermine les données pour lesquelles la sauvegarde du secret
-
-ne peut être invoquée comme un intérêt digne de protection.
-Art. 45
-
-Echange de données entre autorités d’exécution
-
-1 Lorsque plusieurs services fédéraux participent à l’exécution, ils veillent à échan-
-
-ger les données nécessaires à l’accomplissement de leurs tâches.
-2 Le Conseil fédéral peut prévoir l’échange de données avec d’autres autorités ou
-
-avec des personnes ou des organisations de droit public ou de droit privé si cela est
-nécessaire pour l’exécution de la présente loi.
-
-14
-
-813.1
-
-Loi
-
-3 Les services fédéraux transmettent aux autorités cantonales d’exécution compé-
-
-tentes les données nécessaires à l’accomplissement de leurs tâches d’exécution.
-4 Les autorités cantonales d’exécution transmettent aux services fédéraux compé-
-
-tents les données qu’elles ont rassemblées en vertu de la présente loi.
-5 Des systèmes automatisés d’appel de données peuvent être mis en place pour
-
-l’échange des données. Dans ce cas le Conseil fédéral détermine, en tenant compte
-des intérêts dignes de protection des personnes concernées, les données qui peuvent
-être appelées, qui peut les appeler et à quelle fin.
-Art. 46
-
-Echange de données avec l’étranger et avec des organisations
-internationales
-
-1 Le Conseil fédéral règle les compétences et les procédures régissant les échanges
-
-de données avec des autorités ou institutions étrangères et avec des organisations
-internationales.
-2 Des données confidentielles ne peuvent être transmises à des autorités et à des ins-
-
-titutions étrangères ou à des organisations internationales que si:
-a.
-
-des accords internationaux ou des décisions d’organisations internationales
-l’exigent ou que
-
-b.
-
-cette mesure est absolument indispensable pour parer à un danger immédiat
-pour la vie et la santé.
-
-Art. 47
-
-Emoluments
-
-Le Conseil fédéral fixe les émoluments perçus par les autorités fédérales pour
-l’exécution de la présente loi. Il peut prévoir des dérogations à l’obligation
-d’acquitter des émoluments.
-
-Chapitre 66 ...
-Art. 48
-
-Chapitre 7
-
-Dispositions pénales7
-
-Art. 49
-
-Délits
-
-1 Est passible de l’emprisonnement ou de l’amende jusqu’à 200 000 francs, le fabri-
-
-cant qui intentionnellement:
-6
-7
-
-Abrogé par le ch. 90 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
-A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
-selon la clé de conversion de l'art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
-de la LF du 13 déc. 2002 (RO 2006 3459).
-
-15
-
-813.1
-
-Produits chimiques
-
-a.
-
-met sur le marché des substances ou des préparations destinées à un usage
-dont il sait ou doit savoir qu’il met directement en danger la vie ou la santé
-(art. 5, al. 1);
-
-b.
-
-classe, emballe ou étiquette incorrectement des substances ou des préparations (art. 5, al. 1), ou n’établit pas de fiche technique de sécurité ou y inscrit
-de fausses indications ou des indications incomplètes (art. 7);
-
-c.
-
-met des substances ou des préparations sur le marché:
-1. sans les notifier (art. 6 et 13, al. 1),
-2. avant que la notification soit acceptée ou que le délai fixé soit écoulé
-(art. 9, al. 2),
-3. avant que l’autorisation ait été délivrée (art. 6 et 13, al. 1);
-
-d.
-
-dissimule au service compétent des informations sur des substances ou des
-préparations ou lui fournit des informations inexactes (art. 9, al. 3, 10, al. 4,
-11, al. 2, 15, al. 2, 16, al. 1, 17, 30, al. 3, et 42, al. 2);
-
-e.
-
-enfreint des dispositions relatives aux substances et préparations (art. 19,
-al. 2, let. a à c, e et g);
-
-f.
-
-contrevient à des mesures ordonnées en application de la clause de sauvegarde (art. 41).
-
-2 La
-
-peine est l’emprisonnement pour cinq ans au plus ou une amende de
-500 000 francs au plus si les délits visés à l’al. 1 ont mis des personnes gravement en
-danger.
-
-3 Est passible de l’emprisonnement ou de l’amende, celui qui intentionnellement:
-
-16
-
-a.
-
-met sur le marché des substances ou des préparations dangereuses sans
-informer l’acquéreur, conformément aux dispositions y relatives, de leurs
-propriétés et des mesures de précaution et de protection à prendre ou sans lui
-remettre la fiche technique de sécurité (art. 7);
-
-b.
-
-enfreint son devoir de diligence lors de l’utilisation de substances ou de préparations dangereuses et met ainsi sciemment en danger la vie ou la santé
-d’autres personnes (art. 8, 21, 23 et 25, al. 1);
-
-c.
-
-ne se conforme pas à l’obligation de déposer une demande préalable
-(art. 12);
-
-d.
-
-enfreint les dispositions régissant les substances et préparations (art. 19,
-al. 2, let. a et c);
-
-e.
-
-enfreint les dispositions régissant l’exportation (art. 19, al. 2, let. d);
-
-f.
-
-utilise sans autorisation des substances ou des préparations dangereuses
-(art. 24, al. 1);
-
-g.
-
-remet des substances ou des préparations dangereuses à des personnes non
-autorisées (art. 19, al. 2, let. a, et 24, al. 1);
-
-h.
-
-enfreint l’obligation de garder le secret (art. 30, al. 4, 43 et 44);
-
-Loi
-
-813.1
-
-i.
-
-contrevient à des mesures ordonnées en application de la clause de sauvegarde (art. 41).
-
-4 La
-
-peine est l’emprisonnement pour cinq ans au plus ou une amende de
-100 000 francs au plus si les délits visés à l’al. 3 ont mis des personnes gravement en
-danger.
-
-5 Si l’auteur a agi par négligence, la peine est l’emprisonnement pour un an au plus
-
-ou une amende de 100 000 francs au plus pour les délits visés à l’al. 1, ou l’emprisonnement pour six mois au plus ou l’amende pour les délits visés à l’al. 3.
-Art. 50
-
-Contraventions
-
-1 Est passible des arrêts ou d’une amende de 20 000 francs au plus, celui qui inten-
-
-tionnellement:
-a.
-
-enfreint les dispositions relatives au contrôle autonome (art. 5);
-
-b.
-
-enfreint son devoir de diligence lors de l’utilisation de substances ou de préparations (art. 8, 21, 23 et 25, al. 1);
-
-c.
-
-omet de faire les communications sur les substances et les préparations ou
-fournit des données inexactes (art. 18);
-
-d.
-
-enfreint l’obligation d’identifier comme tels les animaux venimeux ou plantes toxiques (art. 19, al. 2, let. f);
-
-e
-
-enfreint les dispositions relatives à la publicité (art. 20);
-
-f.
-
-refuse de reprendre des substances ou des préparations dangereuses (art. 22,
-al. 1);
-
-g.
-
-enfreint l’obligation de renseigner les autorités cantonales d’exécution
-(art. 25, al. 2);
-
-h.
-
-enfreint l’obligation de renseigner les autorités d’exécution ou leur fournit
-des indications inexactes (art. 42, al. 2);
-
-i.
-
-contrevient à une décision à lui signifiée sous menace de la peine prévue au
-présent article.
-
-2 Si l’auteur agit par négligence, la peine est l’amende.
-3 S’agissant d’un acte qui n’est pas punissable en vertu de l’al. 1 ou de l’art. 49, le
-
-Conseil fédéral peut réprimer les infractions aux dispositions d’exécution par les
-arrêts ou une amende de 20 000 francs au plus si l’auteur agit intentionnellement et
-par l’amende s’il agit par négligence.
-4 La tentative et la complicité sont punissables.
-5 Dans les cas de très peu de gravité, l’autorité peut renoncer à engager une poursuite
-
-pénale et à infliger une peine.
-6 La contravention se prescrit par deux ans, la peine pour une contravention, par cinq
-
-ans.
-
-17
-
-813.1
-Art. 51
-
-Produits chimiques
-
-Infractions commises dans les entreprises
-
-Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif8
-s’appliquent aux infractions à la présente loi.
-Art. 52
-
-Poursuite et dénonciation
-
-1 La poursuite et le jugement des actes punissables incombent aux cantons.
-2 Si des soupçons fondés font présumer qu’un acte punissable a été commis dans le
-
-domaine d’exécution de la Confédération, l’office compétent le dénonce à l’autorité
-cantonale. Dans les cas de très peu de gravité, il peut y renoncer.
-
-Chapitre 8
-
-Dispositions finales
-
-Art. 53
-
-Abrogation et modification du droit en vigueur
+###### Art. 53 Abrogation et modification du droit en vigueur
 
 L’abrogation et la modification du droit en vigueur sont réglées en annexe.
-Art. 54
 
-Dispositions transitoires
+###### Art. 54 Dispositions transitoires
 
-1 Les données collectées par le centre de documentation selon l’ancien droit (art. 18
+<sup>1</sup> Les données collectées par le centre de documentation selon l’ancien droit (art. 18 de la loi du 21 mars 1969 sur les toxiques[^10]), notamment celles de la liste des toxiques (art. 4 de la loi sur les toxiques) peuvent être reprises dans le registre des produits (art. 27) et utilisées pour autant qu’elles soient nécessaires à l’exécution de la présente loi.
 
-de la loi du 21 mars 1969 sur les toxiques9), notamment celles de la liste des toxiques (art. 4 de la loi sur les toxiques) peuvent être reprises dans le registre des produits (art. 27) et utilisées pour autant qu’elles soient nécessaires à l’exécution de la
-présente loi.
-2 A compter de l’entrée en vigueur de la présente loi, le fabricant peut continuer à
+<sup>2</sup> A compter de l’entrée en vigueur de la présente loi, le fabricant peut continuer à mettre sur le marché intérieur, pendant une année, des substances et des préparations emballées et étiquetées selon l’ancien droit et à les livrer à l’utilisateur final pendant deux ans. L’élaboration des fiches techniques de sécurité de ces substances et préparations et leur remise sont régies par l’ancien droit.
 
-mettre sur le marché intérieur, pendant une année, des substances et des préparations
-emballées et étiquetées selon l’ancien droit et à les livrer à l’utilisateur final pendant
-deux ans. L’élaboration des fiches techniques de sécurité de ces substances et préparations et leur remise sont régies par l’ancien droit.
-3 Pour les substances et les préparations soumises à notification ou à autorisation qui
+<sup>3</sup> Pour les substances et les préparations soumises à notification ou à autorisation qui sont déjà sur le marché à la date de l’entrée en vigueur de la présente loi, le Conseil fédéral prévoit une procédure de notification ou d’autorisation simplifiée. Simultanément, il prolonge de manière appropriée les délais fixés à l’al. 2.
 
-sont déjà sur le marché à la date de l’entrée en vigueur de la présente loi, le Conseil
-fédéral prévoit une procédure de notification ou d’autorisation simplifiée. Simultanément, il prolonge de manière appropriée les délais fixés à l’al. 2.
-4 Les procédures d’autorisation de mise sur le marché de substances ou de prépara-
+<sup>4</sup> Les procédures d’autorisation de mise sur le marché de substances ou de préparations qui sont pendantes lors de la date de l’entrée en vigueur de la présente loi sont menées à terme par le service compétent conformément aux dispositions de la présente loi.
 
-tions qui sont pendantes lors de la date de l’entrée en vigueur de la présente loi sont
-menées à terme par le service compétent conformément aux dispositions de la présente loi.
-5 Le Conseil fédéral détermine dans quelle mesure et pendant combien de temps les
+<sup>5</sup> Le Conseil fédéral détermine dans quelle mesure et pendant combien de temps les autorisations de faire le commerce des toxiques délivrées d’après l’ancien droit donnent le droit à leur titulaire d’utiliser des substances et des préparations dangereuses.
 
-autorisations de faire le commerce des toxiques délivrées d’après l’ancien droit donnent le droit à leur titulaire d’utiliser des substances et des préparations dangereuses.
-8
-9
+###### Art. 55 Référendum et entrée en vigueur
 
-18
+<sup>1</sup> La présente loi est sujette au référendum.
 
-RS 313.0
-[RO 1972 435, 1977 2249 ch. I 541, 1982 1676 annexe ch. 10, 1984 1122 art. 66 ch. 4,
-1985 660 ch. I 41, 1991 362 ch. II 403, 1997 1155 annexe ch. 4, 1998 3033 annexe ch. 7.
-RO 2004 4763 annexe ch. I]
+<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-813.1
+Date de l’entrée en vigueur: 1<sup>er</sup> août 2005[^11]
 
-Loi
-
-Art. 55
-
-Référendum et entrée en vigueur
-
-1 La présente loi est sujette au référendum.
-2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
-
-Date de l’entrée en vigueur: 1er août 200510
-Art. 19, al. 2, let. a et d, 34, al. 1, let. e, 38, 49, al. 3, let. e, annexe ch. II 2 (art. 39, al. 1bis, de la
-loi sur la protection de l’environnement): 1er janvier 200511
-
-10
-11
-
-O du 18 mai 2005 (RO 2005 2293).
-ACF du 10 nov. 2004 (RO 2004 4781).
-
-19
-
-813.1
-
-Produits chimiques
+Art. 19, al. 2, let. a et d, 34, al. 1, let. e, 38, 49, al. 3, let. e, annexe ch. II 2 (art. 39, al. 1<sup>bis</sup>, de la loi sur la protection de l’environnement): 1<sup>er</sup> janvier 2005[^12]
 
 Annexe
 
-Abrogation et modification du droit en vigueur
+# Abrogation et modification du droit en vigueur
+
 I
-La loi du 21 mars 1969 sur les toxiques12 est abrogée.
+
+La loi du 21 mars 1969 sur les toxiques[^13] est abrogée.
+
 II
+
 Les textes législatifs suivants sont modifiés comme suit:
 
-1. Loi fédérale du 1er octobre 1925 sur les douanes13
-Préambule
-...
-Art. 109, al. 1, let. f
-1 ...
+…[^14]
 
-2. Loi du 7 octobre 1983 sur la protection de l’environnement14
-Préambule
-...
-Art. 7, al. 5 et 6ter
-...
-Art. 27, al. 2
-...
-
-12
-13
-14
-
-20
-
-[RO 1972 435, 1977 2249 ch. I 541, 1982 1676 annexe ch. 10, 1984 1122 art. 66 ch. 4,
-1985 660 ch. I 41, 1991 362 ch. II 403, 1997 1155 annexe ch. 4, 1998 3033 annexe ch. 7]
-RS 631.0. L’art. 109, al. 1, let. f est inséré dans ladite loi.
-RS 814.01. Les articles mentionnés ci-dessous sont insérés dans ladite loi.
-
-813.1
-
-Loi
-
-Art. 39, al. 1bis, 2, let. abis, et 3
-...
-Art. 44, al. 3
-...
-Art. 47, al. 4, 1re phrase
-...
-Art. 54, al. 2 et 3
-...
-
-3. Loi du 18 décembre 1970 sur les épidémies15
-Préambule
-...
-Art. 31
-Abrogé
-
-4. Loi du 29 avril 1998 sur l’agriculture16
-Préambule
-...
-Art. 166, al. 2bis
-...
-
-15
-16
-
-RS 818.101
-RS 910.1. L’art. 166, al. 2bis est inséré dans ladite loi.
-
-21
-
-813.1
-
-Produits chimiques
-
-5. Loi du 25 mars 1977 sur les explosifs17
-Préambule
-...
-Art. 1, al. 3
-...
-Art. 40, al. 4
-...
-
-17
-
-22
-
-RS 941.41. Les articles mentionnés ci-dessous sont insérés dans ladite loi.
+[^1]: RS 101
+[^2]: FF 2000 623
+[^3]: RS 822.11
+[^4]: RS 832.20
+[^5]: Nouvelle teneur selon le ch. 30 de l’annexe à la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF2013 3265).
+[^6]: RS 946.51
+[^7]: Abrogé par le ch. 90 de l’annexe à la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^8]: A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon la clé de conversion de l'art. 333 al. 2 à 6 du CP (RS 311.0), dans la teneur de la LF du 13 déc. 2002 (RO 2006 3459).
+[^9]: RS 313.0
+[^10]: [RO 1972 435, 1977 2249 ch. I 541, 1982 1676 annexe ch. 10, 1984 1122 art. 66 ch. 4, 1985 660 ch. I 41, 1991 362 ch. II 403, 1997 1155 annexe ch. 4, 1998 3033 annexe ch. 7. RO 2004 4763 annexe ch. I]
+[^11]: O du 18 mai 2005 (RO 2005 2293).
+[^12]: ACF du 10 nov. 2004.
+[^13]: [RO 1972 435, 1977 2249 ch. I 541, 1982 1676 annexe ch. 10, 1984 1122 art. 66 ch. 4, 1985 660 ch. I 41, 1991 362 ch. II 403, 1997 1155 annexe ch. 4, 1998 3033 annexe ch. 7]
+[^14]: Les mod. peuvent être consultées au RO 2004 4763.
