@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "110.100"
 title: "Verfassung des Kantons Graubünden"
 lang: "rm"
-version: "2016-11-01"
-source: "https://www.lexfind.ch/tolv/50700/rm"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/50704/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9576"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 110.100
 
 Constituziun dal chantun Grischun
-dals 14-09-2003 (versiun dals 01-11-2016)
+dals 14-09-2003 (versiun dals 01-01-2017)
 
 Nus, il pievel dal chantun Grischun,
 conscients da nossa responsabladad avant Dieu sco er envers ils conumans e la
@@ -680,8 +680,7 @@ Giurisdicziun civila e penala
 La giurisdicziun civila e penala vegn exequida da:
 1.
 la dretgira chantunala;
-2.
-las dretgiras districtualas;
+2. * las dretgiras regiunalas sco dretgiras chantunalas inferiuras.
 3. * …
 Art. 55
 Giurisdicziun constituziunala ed administrativa
@@ -1383,6 +1382,7 @@ Conclus
 29-01-2012
 11-03-2012
 23-09-2012
+23-09-2012
 03-03-2013
 13-01-2015
 13-01-2015
@@ -1430,6 +1430,7 @@ Entrada en vigur
 01-01-2011
 29-01-2012
 01-01-2013
+01-01-2017
 01-03-2014
 01-05-2013
 01-01-2016
@@ -1478,6 +1479,7 @@ Art. 55 al. 2
 Art. 54 al. 1, 3.
 Art. 84 al. 4
 Art. 9 al. 2
+Art. 54 al. 1, 2.
 Art. 108 al. 1
 Art. 16 al. 1, 6.
 Art. 3 al. 3
@@ -1526,6 +1528,7 @@ midada
 aboliziun
 integraziun
 midada
+midada
 integraziun
 aboliziun
 midada
@@ -1564,6 +1567,7 @@ integraziun
 integraziun
 
 Publicaziun en la CUL
+2015-001
 2015-001
 2015-001
 2015-001
@@ -1619,6 +1623,7 @@ Art. 27 al. 3
 Art. 35 al. 1
 Art. 50 al. 3
 Art. 51a
+Art. 54 al. 1, 2.
 Art. 54 al. 1, 3.
 Art. 55 al. 2
 Titel 5.2.
@@ -1669,6 +1674,7 @@ Conclus
 26-09-2004
 24-09-2006
 26-11-2006
+23-09-2012
 17-05-2009
 26-11-2006
 13-01-2015
@@ -1717,6 +1723,7 @@ Entrada en vigur
 01-01-2005
 01-01-2007
 01-01-2007
+01-01-2017
 01-01-2011
 01-01-2007
 01-01-2016
@@ -1765,6 +1772,7 @@ midada
 midada
 integraziun
 integraziun
+midada
 aboliziun
 midada
 midada
@@ -1799,6 +1807,7 @@ integraziun
 integraziun
 
 Publicaziun en la CUL
+2015-001
 2015-001
 2015-001
 2015-001

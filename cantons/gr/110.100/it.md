@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "110.100"
 title: "Verfassung des Kantons Graubünden"
 lang: "it"
-version: "2016-11-01"
-source: "https://www.lexfind.ch/tolv/50700/it"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/50704/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9576"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 110.100
 
 Costituzione del Cantone dei Grigioni
-del 14 settembre 2003 (stato 1 novembre 2016)
+del 14 settembre 2003 (stato 1 gennaio 2017)
 
 Noi, Popolo del Cantone dei Grigioni,
 coscienti della nostra responsabilità dinanzi a Dio e nei confronti del prossimo e del
@@ -610,8 +610,7 @@ Giurisdizione civile e penale
 La giurisdizione civile e penale è esercitata:
 1.
 dal Tribunale cantonale;
-2.
-dai tribunali distrettuali;
+2. * dai tribunali regionali quali tribunali cantonali inferiori;
 
 12
 
@@ -1232,6 +1231,7 @@ Decisione
 29.01.2012
 11.03.2012
 23.09.2012
+23.09.2012
 03.03.2013
 13.01.2015
 13.01.2015
@@ -1281,6 +1281,7 @@ Entrata in vigore
 01.01.2011
 29.01.2012
 01.01.2013
+01.01.2017
 01.03.2014
 01.05.2013
 01.01.2016
@@ -1329,6 +1330,7 @@ Art. 55 cpv. 2
 Art. 54 cpv. 1, 3.
 Art. 84 cpv. 4
 Art. 9 cpv. 2
+Art. 54 cpv. 1, 2.
 Art. 108 cpv. 1
 Art. 16 cpv. 1, 6.
 Art. 3 cpv. 3
@@ -1377,6 +1379,7 @@ modifica
 abrogazione
 introduzione
 modifica
+modifica
 introduzione
 abrogazione
 modifica
@@ -1415,6 +1418,7 @@ introduzione
 introduzione
 
 Rimando AGS
+2015-001
 2015-001
 2015-001
 2015-001
@@ -1468,6 +1472,7 @@ Art. 27 cpv. 3
 Art. 35 cpv. 1
 Art. 50 cpv. 3
 Art. 51a
+Art. 54 cpv. 1, 2.
 Art. 54 cpv. 1, 3.
 Art. 55 cpv. 2
 Titolo 5.2.
@@ -1516,6 +1521,7 @@ Decisione
 26.09.2004
 24.09.2006
 26.11.2006
+23.09.2012
 17.05.2009
 26.11.2006
 13.01.2015
@@ -1564,6 +1570,7 @@ Entrata in vigore
 01.01.2005
 01.01.2007
 01.01.2007
+01.01.2017
 01.01.2011
 01.01.2007
 01.01.2016
@@ -1612,6 +1619,7 @@ modifica
 modifica
 introduzione
 introduzione
+modifica
 abrogazione
 modifica
 modifica
@@ -1646,6 +1654,7 @@ introduzione
 introduzione
 
 Rimando AGS
+2015-001
 2015-001
 2015-001
 2015-001

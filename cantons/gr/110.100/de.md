@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "110.100"
 title: "Verfassung des Kantons Graubünden"
 lang: "de"
-version: "2016-11-01"
-source: "https://www.lexfind.ch/tolv/50700/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/50704/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9576"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 110.100
 
 Verfassung des Kantons Graubünden
-Vom 14. September 2003 (Stand 1. November 2016)
+Vom 14. September 2003 (Stand 1. Januar 2017)
 
 Wir, das Volk des Kantons Graubünden,
 im Bewusstsein unserer Verantwortung vor Gott sowie gegenüber den Mitmenschen
@@ -611,8 +611,7 @@ Zivil- und Strafgerichtsbarkeit
 Die Zivil- und die Strafgerichtsbarkeit werden ausgeübt durch:
 1.
 das Kantonsgericht;
-2.
-die Bezirksgerichte.
+2. * die Regionalgerichte als untere kantonale Gerichte.
 3. * …
 Art. 55
 Verfassungs- und Verwaltungsgerichtsbarkeit
@@ -662,7 +661,7 @@ Die Einreichung einer Standesinitiative kann auch mit einer Volksinitiative verl
 werden.
 
 5. Gliederung des Kantons
-5.1. GEMEINDEN UND INTERKANTONALE
+5.1. GEMEINDEN UND INTERKOMMUNALE
 ZUSAMMENARBEIT
 5.1.1. Gemeindearten
 Art. 60
@@ -1229,6 +1228,7 @@ Beschluss
 29.01.2012
 11.03.2012
 23.09.2012
+23.09.2012
 03.03.2013
 13.01.2015
 13.01.2015
@@ -1278,6 +1278,7 @@ Inkrafttreten
 01.01.2011
 29.01.2012
 01.01.2013
+01.01.2017
 01.03.2014
 01.05.2013
 01.01.2016
@@ -1326,6 +1327,7 @@ Art. 55 Abs. 2
 Art. 54 Abs. 1, 3.
 Art. 84 Abs. 4
 Art. 9 Abs. 2
+Art. 54 Abs. 1, 2.
 Art. 108 Abs. 1
 Art. 16 Abs. 1, 6.
 Art. 3 Abs. 3
@@ -1374,6 +1376,7 @@ geändert
 aufgehoben
 eingefügt
 geändert
+geändert
 eingefügt
 aufgehoben
 geändert
@@ -1412,6 +1415,7 @@ eingefügt
 eingefügt
 
 AGS Fundstelle
+2015-001
 2015-001
 2015-001
 2015-001
@@ -1465,6 +1469,7 @@ Art. 27 Abs. 3
 Art. 35 Abs. 1
 Art. 50 Abs. 3
 Art. 51a
+Art. 54 Abs. 1, 2.
 Art. 54 Abs. 1, 3.
 Art. 55 Abs. 2
 Titel 5.2.
@@ -1513,6 +1518,7 @@ Beschluss
 26.09.2004
 24.09.2006
 26.11.2006
+23.09.2012
 17.05.2009
 26.11.2006
 13.01.2015
@@ -1561,6 +1567,7 @@ Inkrafttreten
 01.01.2005
 01.01.2007
 01.01.2007
+01.01.2017
 01.01.2011
 01.01.2007
 01.01.2016
@@ -1609,6 +1616,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
 aufgehoben
 geändert
 geändert
@@ -1643,6 +1651,7 @@ eingefügt
 eingefügt
 
 AGS Fundstelle
+2015-001
 2015-001
 2015-001
 2015-001
