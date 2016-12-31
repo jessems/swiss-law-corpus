@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "411.250"
 title: "Dekret über die Beteiligung der Gemeinden am Personalaufwand der Volksschulen und Kindergärten"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/63/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/64/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Dekret
 über die Beteiligung der Gemeinden am Personalaufwand
 der Volksschulen und Kindergärten *
 (Gemeindebeteiligungsdekret, GbD)
-Vom 22. Februar 2005 (Stand 1. Januar 2014)
+Vom 22. Februar 2005 (Stand 1. Januar 2017)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 66 Abs. 2 und 3 des Schulgesetzes vom 17. März 1981 1),
@@ -27,8 +27,7 @@ a) * die Bruttolohnsumme der Lehr- und Schulleitungspersonen einschliesslich
 Stellvertretungen an Kindergärten und an der Volksschule;
 b)
 die Weiterbildungskosten;
-c)
-die Kosten für das Inspektorat und Mentorat;
+c) * die Kosten für die Schulaufsicht und das Mentorat;
 d) * die Sozialversicherungsbeiträge der Arbeitgeberin beziehungsweise des Arbeitgebers einschliesslich der Teuerungszulagen auf Renten und Leistungen
 auf Grund vorzeitiger Pensionierungen.
 2
@@ -77,12 +76,13 @@ verteilt.
 
 § 3
 Ressourcen für die Schulleitungen
-1
 …*
 2
 Der Regierungsrat legt nach Massgabe der Anzahl Schülerinnen und Schüler die
 Verteilung der Ressourcen auf die Gemeinden fest. Der weitergehende Personalaufwand wird den Gemeinden und Gemeindeverbänden vollumfänglich in Rechnung
 gestellt.
+1
+
 § 4*
 Gemeindeanteil
 1
@@ -154,6 +154,7 @@ Beschluss
 08.11.2011
 06.12.2011
 12.11.2013
+13.09.2016
 
 4
 
@@ -176,6 +177,7 @@ Inkrafttreten
 01.08.2013
 01.01.2013
 01.01.2014
+01.01.2017
 
 Element
 §4
@@ -196,6 +198,7 @@ Erlasstitel
 § 2 Abs. 1, lit. f)
 § 4 Abs. 2
 § 4 Abs. 2
+§ 1 Abs. 1, lit. c)
 
 Änderung
 totalrevidiert
@@ -216,6 +219,7 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
 
 AGS Fundstelle
 AGS 2007 S. 540
@@ -236,6 +240,7 @@ AGS 2011/3-24
 AGS 2013/1-6
 AGS 2012/6-4
 AGS 2013/7-30
+AGS 2016/7-14
 
 411.250
 
@@ -243,6 +248,7 @@ AGS 2013/7-30
 Element
 Erlasstitel
 § 1 Abs. 1, lit. a)
+§ 1 Abs. 1, lit. c)
 § 1 Abs. 1, lit. d)
 § 2 Abs. 1
 § 2 Abs. 1
@@ -263,6 +269,7 @@ Erlasstitel
 Beschluss
 12.01.2010
 12.01.2010
+13.09.2016
 01.06.2010
 12.01.2010
 03.05.2011
@@ -283,6 +290,7 @@ Beschluss
 Inkrafttreten
 01.01.2010
 01.01.2010
+01.01.2017
 01.01.2011
 01.01.2010
 01.08.2011
@@ -307,6 +315,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 eingefügt
@@ -323,6 +332,7 @@ aufgehoben
 AGS Fundstelle
 AGS 2010 S.26
 AGS 2010 S.26
+AGS 2016/7-14
 AGS 2010/5-10
 AGS 2010 S.26
 AGS 2011/3-24
