@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "641.41"
 title: "Vollziehungsverordnung zum Steuergesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/641.41/versions/990/show_as_json"
+version: "2017-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/641.41/versions/1162/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12910"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollziehungsverordnung<br>zum Steuergesetz
 
-vom 18.11.1994 (Stand 01.01.2016)
+vom 18.11.1994 (Stand 01.01.2017)
 
 Der Kantonsrat des Kantons Obwalden erlässt,
 
@@ -88,13 +88,13 @@ als Verordnung:
 
 ###### Art. 10 Mietwert selbstbenutzter Grundstücke (Eigenmietwert) (Art. 23 StG) a. ordentliche Bemessung
 
-<sup>1</sup> Der Mietwert selbstbenutzter nichtlandwirtschaftlicher Grundstücke, selbstbenutzter landwirtschaftlicher Grundstücke gemäss Art. 47 Abs. 3 StG oder selbstbenutzter Anteile an solchen Grundstücken beträgt 4 Prozent des Netto-Steuerwerts. \*
+<sup>1</sup> Der Mietwert selbstbenutzter nichtlandwirtschaftlicher Grundstücke, selbstbenutzter landwirtschaftlicher Grundstücke gemäss Art. 47 Abs. 3 StG oder selbstbenutzter Anteile an solchen Grundstücken beträgt 3,8 Prozent des Netto-Steuerwerts. \*
 
-<sup>2</sup> Der Mietwert selbstbenutzter landwirtschaftlicher Grundstücke wird in Prozenten des Ertragswertes berechnet, wobei der Regierungsrat zu Beginn jeder Steuerperiode den Prozentsatz festlegt. Für Gebäude des landwirtschaftlichen Betriebsvermögens, die weder landwirtschaftlich noch sonstwie genutzt werden können, entfällt der Mietwert.
+<sup>2</sup> Der Mietwert selbstbenutzter landwirtschaftlicher Grundstücke wird in Prozenten des Ertragswerts berechnet, wobei der Regierungsrat zu Beginn jeder Steuerperiode den Prozentsatz festlegt. \*
 
-<sup>3</sup> Bei Wohnhäusern, die nicht vollständig selbstbenutzt werden, wird der Steuerwert der selbstbenutzten Räume in Prozenten des Steuerwertes des ganzen Gebäudes mit Hilfe der Protokollmietwerte ermittelt.
+<sup>3</sup> Bei Liegenschaften, die nicht vollständig selbstbenutzt werden, wird der Steuerwert der selbstbenutzten Räume anteilsmässig ermittelt. \*
 
-<sup>4</sup> Bei gemischter Wohn- und Geschäftsnutzung basiert der Mietwert der selbstbenutzten Wohnung auf dem durch die amtliche Schätzung festgestellten anteiligen Steuerwert. \*
+<sup>4</sup> … \*
 
 ###### Art. 11 b. ausserordentliche Bemessung
 
@@ -167,9 +167,9 @@ Der anwendbare Eigenmietwert beträgt 70 Prozent des durch Marktvergleich bestim
 
 ## 1.3. Vermögenssteuer
 
-###### Art. 21 Ertragswert von Grundstücken (Art. 44 StG)
+###### Art. 21 Ertragswert von Grundstücken (Art. 44 und 45 StG) \*
 
-<sup>1</sup> Der Ertragswert eines Grundstücks entspricht dem kapitalisierten Miet- bzw. Pachtwert des Grundstückes zu einem Satze, der ausser einer angemessenen Verzinsung des investierten Kapitals die bei der Bewirtschaftung des Grundstückes entstehenden Unkosten berücksichtigt.
+<sup>1</sup> Der Ertragswert eines Grundstücks entspricht dem kapitalisierten Miet- bzw. Pachtwert des Grundstücks zu einem Satz, der nebst einer angemessenen Verzinsung des investierten Kapitals die bei der Bewirtschaftung des Grundstücks entstehenden Unkosten berücksichtigt. \*
 
 <sup>2</sup> Zum Ertrag gehören auch die dem Eigenbedarf der Eigentümer dienenden Nutzungen des Grundstückes.
 
@@ -177,19 +177,19 @@ Der anwendbare Eigenmietwert beträgt 70 Prozent des durch Marktvergleich bestim
 
 ###### Art. 22 Realwert von Grundstücken (Art. 45 StG)
 
-<sup>1</sup> Der Realwert eines Grundstücks setzt sich zusammen aus der Summe des Bodenwertes und dem Zeitwert der Bauten mit den Umgebungsanlagen (Zeitbauwert).
+<sup>1</sup> Der Realwert eines Grundstücks setzt sich zusammen aus der Summe des Landwerts und dem Zeitwert der Bauten. \*
 
-<sup>2</sup> Als Bodenwert gilt der Wert, den Land im Baugebiet in ähnlicher Lage erreicht hat und der voraussichtlich während einer längeren Zeitspanne erreicht werden kann.
+<sup>2</sup> Als Landwert gilt der Wert, den Land im Baugebiet in ähnlicher Lage erreicht hat und der voraussichtlich während einer längeren Zeitspanne erreicht werden kann. \*
 
-<sup>3</sup> Der Bodenwert soll in einem angemessenen Verhältnis zur Nutzung und zum Gesamtanlagewert des Grundstückes stehen (Lageklassen).
+<sup>3</sup> Der Landwert soll in einem angemessenen Verhältnis zur Nutzung und zum Gesamtanlagewert des Grundstücks stehen (Lageklassen). \*
 
-<sup>4</sup> Der Zeitbauwert entspricht dem Neubauwert, abzüglich der dem Alter des Gebäudes entsprechenden Altersentwertung.
+<sup>4</sup> Der Zeitwert der Bauten entspricht dem Neuwert, abzüglich der dem Alter der Bauten entsprechenden Altersentwertung. \*
 
 ###### Art. 23 Schätzung von Grundstücken (Art. 45, 46 und 47 StG)
 
 <sup>1</sup> Die Schätzungswerte (Ertragswert, Realwert, Verkehrswert, Steuerwert) werden nach den Bestimmungen des Schätzungs- und Grundpfandgesetzes[^2] und der zugehörigen Verordnung[^3] festgelegt. \*
 
-<sup>2</sup> Der Netto-Steuerwert für die nichtlandwirtschaftlichen Grundstücke beträgt 100 Prozent des Steuerwerts. \*
+<sup>2</sup> Der Netto-Steuerwert für die nichtlandwirtschaftlichen Grundstücke beträgt 65 Prozent des Steuerwerts. \*
 
 ###### Art. 24 Hausrat (Art. 43 Abs. 4 StG)
 
@@ -255,11 +255,9 @@ Der anwendbare Eigenmietwert beträgt 70 Prozent des durch Marktvergleich bestim
 
 <sup>1</sup> Der Regierungsrat bestimmt den Quellensteuertarif gemäss Art. 108 bis 110 StG.
 
-# 4. Erbschafts- und Schenkungssteuern
+# 4. … \*
 
-###### Art. 34 Bewertung (Art. 135 StG)
-
-<sup>1</sup> Der Netto-Steuerwert gemäss Art. 46 StG bildet nicht Bemessungsgrundlage für die Berechnung der Erbschafts- und Schenkungssteuern auf nichtlandwirtschaftlichen Grundstücken und landwirtschaftlichen Grundstücken gemäss Art. 47 Abs. 3 StG.
+###### Art. 34 \* …
 
 # 5. Grundstückgewinn- und Handänderungssteuer
 
@@ -403,7 +401,7 @@ Gesuche für diese Fristerstreckungen können online beantragt werden und sind k
 
 ###### Art. 55 Bezugsprovision bei Quellensteuern (Art. 209 StG)
 
-<sup>1</sup> Bei Quellensteuern beträgt die Bezugsprovision an die Schuldner der steuerbaren Leistung zwei Prozent der geschuldeten Quellensteuer. \*
+<sup>1</sup> Bei Quellensteuern beträgt die Bezugsprovision an die Schuldner der steuerbaren Leistung ein Prozent der geschuldeten Quellensteuer. \*
 
 <sup>2</sup> Der Regierungsrat regelt die Abrechnungsfristen.
 
@@ -437,7 +435,9 @@ Gesuche für diese Fristerstreckungen können online beantragt werden und sind k
 
 ###### Art. 60 Mahngebühren (Art. 249 StG) \*
 
-<sup>1</sup> Die erste Mahnung erfolgt kostenlos. Für weitere Mahnungen sind den Steuerpflichtigen je Fr. 30.– als Mahngebühr in Rechnung zu stellen. \*
+<sup>1</sup> Die erste Mahnung erfolgt kostenlos. Für weitere Mahnungen sind den Steuerpflichtigen je Fr. 40.– als Mahngebühr in Rechnung zu stellen. \*
+
+<sup>2</sup> Für die Einleitung eines Betreibungsverfahren ist eine Gebühr bis Fr. 150.– zu bezahlen. \*
 
 ###### Art. 61 Pfandrechtsverfügung (Art. 262 StG)
 
@@ -548,7 +548,10 @@ geändert durch
 - Nachtrag vom 28. Oktober 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 65 und 79),
 - den Nachtrag zum Steuergesetz vom 1. Juli 2011, in Kraft seit 1. Januar 2012 (OGS 2011, 86 und 59)
 - Nachtrag vom 1. Juli 2011, in Kraft seit 1. Januar 2012 (OGS 2011, 37 und 47),
-- Nachtrag vom 27. Mai 2015, Botschaft und Vorlage des Regierungsrats vom 3. Februar 2015, Kantonsratssitzungen vom 23. April und 27. Mai 2015 (22.14.06), in Kraft seit 1. Januar 2016 (OGS 2015, 30 und 41)
+- Nachtrag vom 27. Mai 2015, Botschaft und Vorlage des Regierungsrats vom 3. Februar 2015, Kantonsratssitzungen vom 23. April und 27. Mai 2015 (22.14.06), in Kraft seit 1. Januar 2016 (OGS 2015, 30 und 41),
+- Gesetz über die Neuregelung der Grundstückschätzungen vom 16. April 2014 (Abstimmungserläuterungen zur Volksabstimmung vom 30. November 2014, OGS 2014, 50), Botschaft und Antrag des Regierungsratsvom 3. Dezember 2013, Kantonsratsprotokolle vom 20. März und 16. April 2014 (22.13.03), Abstimmungsergebnis der Volksabstimmung vom 30. November 2014 (OGS 2014, 51), in Kraft seit 1. Januar 2017 (OGS 2015, 36),
+- das Gesetz über das Konsolidierungs- und Aufgabenüberprüfungspaket vom 19. Mai 2016 (OGS 2016, 35), Botschaft und Vorlage des Regierungsrats vom 15. Dezember 2015, Kantonsratssitzungen vom 14. April und 19. Mai 2016 (22.15.07), in Kraft seit 1. Januar 2017 (OGS 2016, 35 und 44),
+- Nachtrag zum Steuergesetz vom 14. April 2016 (Abstimmungserläuterungen zur kantonalen Volksabstimmung vom 27. November 2016, OGS 2016, 68), Botschaft und Vorlage des Regierungsrats vom 15. Dezember 2015, Kantonsratsprotokolle vom 10. März und 14. April 2016 (22.15.09), Abstimmungsergebnis der Volksabstimmung vom 27. November 2016 (OGS 2016, 70 und 76), in Kraft seit 1. Januar 2017 (OGS 2016, 68 und 76)
 
 OGS 1995, 42
 
@@ -637,6 +640,17 @@ OGS 1995, 42
 | 28.10.2010 | 01.01.2011 | Art. 35 | totalrevidiert | OGS 2010, 65 |
 | 01.07.2011 | 01.01.2012 | Art. 32 | aufgehoben | OGS 2011, 37 |
 | 01.07.2011 | 01.01.2012 | Art. 35a | eingefügt | OGS 2011, 86 |
+| 16.04.2014 | 01.01.2017 | Art. 10 Abs. 1 | geändert | OGS 2014, 50 |
+| 16.04.2014 | 01.01.2017 | Art. 10 Abs. 2 | geändert | OGS 2014, 50 |
+| 16.04.2014 | 01.01.2017 | Art. 10 Abs. 3 | geändert | OGS 2014, 50 |
+| 16.04.2014 | 01.01.2017 | Art. 10 Abs. 4 | aufgehoben | OGS 2014, 50 |
+| 16.04.2014 | 01.01.2017 | Art. 21 | Titel geändert | OGS 2014, 50 |
+| 16.04.2014 | 01.01.2017 | Art. 21 Abs. 1 | geändert | OGS 2014, 50 |
+| 16.04.2014 | 01.01.2017 | Art. 22 Abs. 1 | geändert | OGS 2014, 50 |
+| 16.04.2014 | 01.01.2017 | Art. 22 Abs. 2 | geändert | OGS 2014, 50 |
+| 16.04.2014 | 01.01.2017 | Art. 22 Abs. 3 | geändert | OGS 2014, 50 |
+| 16.04.2014 | 01.01.2017 | Art. 22 Abs. 4 | geändert | OGS 2014, 50 |
+| 16.04.2014 | 01.01.2017 | Art. 23 Abs. 2 | geändert | OGS 2014, 50 |
 | 27.05.2015 | 01.01.2016 | Art. 5 | Titel geändert | OGS 2015, 30 |
 | 27.05.2015 | 01.01.2016 | Art. 5 Abs. 1 | geändert | OGS 2015, 30 |
 | 27.05.2015 | 01.01.2016 | Art. 5 Abs. 1, a. | geändert | OGS 2015, 30 |
@@ -650,6 +664,11 @@ OGS 1995, 42
 | 27.05.2015 | 01.01.2016 | Art. 47 Abs. 4 | eingefügt | OGS 2015, 30 |
 | 27.05.2015 | 01.01.2016 | Art. 52 Abs. 2, d. | geändert | OGS 2015, 30 |
 | 27.05.2015 | 01.01.2016 | Art. 63 Abs. 2 | eingefügt | OGS 2015, 30 |
+| 14.04.2016 | 01.01.2017 | Titel 4. | aufgehoben | OGS 2016, 68 |
+| 14.04.2016 | 01.01.2017 | Art. 34 | aufgehoben | OGS 2016, 68 |
+| 19.05.2016 | 01.01.2017 | Art. 55 Abs. 1 | geändert | OGS 2016, 35 |
+| 19.05.2016 | 01.01.2017 | Art. 60 Abs. 1 | geändert | OGS 2016, 35 |
+| 19.05.2016 | 01.01.2017 | Art. 60 Abs. 2 | eingefügt | OGS 2016, 35 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -668,14 +687,25 @@ OGS 1995, 42
 | Art. 5 Abs. 3 | 27.05.2015 | 01.01.2016 | eingefügt | OGS 2015, 30 |
 | Art. 9 | 14.10.2005 | 01.01.2006 | aufgehoben | OGS 2005, 92 |
 | Art. 10 Abs. 1 | 14.10.2005 | 01.01.2006 | geändert | OGS 2005, 92 |
+| Art. 10 Abs. 1 | 16.04.2014 | 01.01.2017 | geändert | OGS 2014, 50 |
+| Art. 10 Abs. 2 | 16.04.2014 | 01.01.2017 | geändert | OGS 2014, 50 |
+| Art. 10 Abs. 3 | 16.04.2014 | 01.01.2017 | geändert | OGS 2014, 50 |
 | Art. 10 Abs. 4 | 26.10.2006 | 01.01.2007 | geändert | OGS 2006, 69 |
+| Art. 10 Abs. 4 | 16.04.2014 | 01.01.2017 | aufgehoben | OGS 2014, 50 |
 | Art. 13 | 28.10.2010 | 01.01.2011 | totalrevidiert | OGS 2010, 65 |
 | Art. 15 Abs. 4 | 21.09.2000 | 01.01.2001 | geändert | OGS 2000, 59 |
 | Art. 15 Abs. 5 | 04.12.2008 | 01.01.2009 | geändert | OGS 2008, 105 |
 | Art. 19 | 14.10.2005 | 01.01.2006 | totalrevidiert | OGS 2005, 92 |
 | Art. 20 | 14.10.2005 | 01.01.2006 | aufgehoben | OGS 2005, 92 |
+| Art. 21 | 16.04.2014 | 01.01.2017 | Titel geändert | OGS 2014, 50 |
+| Art. 21 Abs. 1 | 16.04.2014 | 01.01.2017 | geändert | OGS 2014, 50 |
+| Art. 22 Abs. 1 | 16.04.2014 | 01.01.2017 | geändert | OGS 2014, 50 |
+| Art. 22 Abs. 2 | 16.04.2014 | 01.01.2017 | geändert | OGS 2014, 50 |
+| Art. 22 Abs. 3 | 16.04.2014 | 01.01.2017 | geändert | OGS 2014, 50 |
+| Art. 22 Abs. 4 | 16.04.2014 | 01.01.2017 | geändert | OGS 2014, 50 |
 | Art. 23 Abs. 1 | 26.10.2006 | 01.01.2007 | geändert | OGS 2006, 69 |
 | Art. 23 Abs. 2 | 14.10.2005 | 01.01.2006 | geändert | OGS 2005, 92 |
+| Art. 23 Abs. 2 | 16.04.2014 | 01.01.2017 | geändert | OGS 2014, 50 |
 | Titel 1.4. | 25.06.1999 | 01.01.2001 | geändert | OGS 1999, 88 |
 | Art. 25 | 25.06.1999 | 01.01.2001 | totalrevidiert | OGS 1999, 88 |
 | Art. 28 | 25.06.1999 | 01.01.2001 | totalrevidiert | OGS 1999, 88 |
@@ -686,6 +716,8 @@ OGS 1995, 42
 | Art. 30 Abs. 4 | 21.09.2000 | 01.01.2001 | aufgehoben | OGS 2000, 59 |
 | Art. 31 | 21.09.2000 | 01.01.2001 | aufgehoben | OGS 2000, 59 |
 | Art. 32 | 01.07.2011 | 01.01.2012 | aufgehoben | OGS 2011, 37 |
+| Titel 4. | 14.04.2016 | 01.01.2017 | aufgehoben | OGS 2016, 68 |
+| Art. 34 | 14.04.2016 | 01.01.2017 | aufgehoben | OGS 2016, 68 |
 | Art. 35 | 28.10.2010 | 01.01.2011 | totalrevidiert | OGS 2010, 65 |
 | Art. 35a | 01.07.2011 | 01.01.2012 | eingefügt | OGS 2011, 86 |
 | Art. 37 | 25.06.1999 | 01.01.2001 | Titel geändert | OGS 1999, 88 |
@@ -723,11 +755,14 @@ OGS 1995, 42
 | Art. 52 Abs. 2, d. | 04.12.2008 | 01.01.2009 | eingefügt | OGS 2008, 105 |
 | Art. 52 Abs. 2, d. | 27.05.2015 | 01.01.2016 | geändert | OGS 2015, 30 |
 | Art. 55 Abs. 1 | 02.12.2004 | 01.03.2005 | geändert | OGS 2004, 73 |
+| Art. 55 Abs. 1 | 19.05.2016 | 01.01.2017 | geändert | OGS 2016, 35 |
 | Art. 58 Abs. 1 | 25.06.1999 | 01.01.2001 | geändert | OGS 1999, 88 |
 | Art. 58 Abs. 1 | 21.09.2000 | 01.01.2001 | geändert | OGS 2000, 59 |
 | Art. 59 | 25.06.1999 | 01.01.2001 | aufgehoben | OGS 1999, 88 |
 | Art. 60 | 25.06.1999 | 01.01.2001 | Titel geändert | OGS 1999, 88 |
 | Art. 60 Abs. 1 | 02.12.2004 | 01.03.2005 | geändert | OGS 2004, 73 |
+| Art. 60 Abs. 1 | 19.05.2016 | 01.01.2017 | geändert | OGS 2016, 35 |
+| Art. 60 Abs. 2 | 19.05.2016 | 01.01.2017 | eingefügt | OGS 2016, 35 |
 | Art. 62 | 25.06.1999 | 01.01.2001 | totalrevidiert | OGS 1999, 88 |
 | Art. 63 Abs. 2 | 27.05.2015 | 01.01.2016 | eingefügt | OGS 2015, 30 |
 | Titel 8.1. | 25.06.1999 | 01.01.2001 | geändert | OGS 1999, 88 |
