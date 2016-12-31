@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.12"
 title: "Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2016-03-01"
-source: "https://www.lexfind.ch/tolv/18760/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/18762/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4371"
 format: "pdf"
 ---
@@ -294,7 +294,8 @@ h) die Wahlen und Abstimmungen;
 i) die Beglaubigungen;
 j) das Protokoll und die Organisation von offiziellen Veranstaltungen;
 k) den Weibeldienst und den internen Postdienst;
-l) die allgemeine Gesetzgebung,
+l) die allgemeine Gesetzgebung;
+m) die Mediation für Verwaltungsangelegenheiten,
 und die weiteren Aufgaben, die ihr zugewiesen werden.
 Art. 9a
 Instruktion der Beschwerden an den Staatsrat
