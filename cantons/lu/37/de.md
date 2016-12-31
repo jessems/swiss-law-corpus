@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "37"
 title: "Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/54352/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/54353/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10210"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 über die Aufgaben der Departemente und der
 Staatskanzlei sowie die Gliederung der
 Departemente in Dienststellen
-vom 6. Mai 2003 (Stand 1. Januar 2016)
+vom 6. Mai 2003 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 24 Absatz 1, 27 und 33 Absatz 2 des Organisationsgesetzes vom
@@ -250,8 +250,7 @@ a.
 Sekretariat des Regierungsrates,
 b.
 Sekretariat des Kantonsrates3,
-bis
-b . * Koordination allgemeine Aussenbeziehungen des Kantons,
+bbis. * Koordination allgemeine Aussenbeziehungen des Kantons,
 c.
 Rechtsdienst für den Regierungsrat und den Kantonsrat,
 d.
@@ -327,6 +326,7 @@ Departementssekretariat
 3bis. * Veterinärdienst
 4.
 Dienststelle Soziales und Gesellschaft
+4bis. * Dienststelle Asyl- und Flüchtlingswesen
 5. * Dienststelle Wirtschaft und Arbeit
 e.
 Justiz- und Sicherheitsdepartement
@@ -340,11 +340,11 @@ Amt für Migration
 7.
 Strassenverkehrsamt
 8. * Dienststelle Militär, Zivilschutz und Justizvollzug
-9. * …
 
 6
 
 Nr. 37
+9. * …
 10. * …
 11. * …
 12. * …
@@ -410,6 +410,7 @@ Erlass
 § 8 Abs. 1, d., 2.
 § 8 Abs. 1, d., 3.
 § 8 Abs. 1, d., 3bis.
+§ 8 Abs. 1, d., 4bis.
 § 8 Abs. 1, d., 5.
 § 8 Abs. 1, e., 1.
 § 8 Abs. 1, e., 2.
@@ -457,6 +458,7 @@ Beschlussdatum
 28.10.2014
 22.10.2013
 22.10.2013
+30.08.2016
 18.01.2011
 13.11.2007
 25.06.2013
@@ -504,6 +506,7 @@ Inkrafttreten
 01.01.2015
 01.01.2014
 01.01.2014
+01.01.2017
 01.02.2011
 01.01.2008
 01.01.2014
@@ -550,6 +553,7 @@ geändert
 aufgehoben
 geändert
 geändert
+eingefügt
 eingefügt
 geändert
 geändert
@@ -598,6 +602,7 @@ G 2007 208
 G 2014 369
 G 2013 563
 G 2013 563
+G 2016-38
 G 2011 34
 G 2007 324
 G 2013 286
@@ -665,6 +670,7 @@ Beschlussdatum
 01.09.2015
 24.11.2015
 24.11.2015
+30.08.2016
 
 Inkrafttreten
 01.07.2003
@@ -712,6 +718,7 @@ Inkrafttreten
 01.10.2015
 01.01.2016
 01.01.2016
+01.01.2017
 
 Element
 Erlass
@@ -759,6 +766,7 @@ Erlass
 § 7 Abs. 1, bbis.
 § 4 Abs. 1, cbis.
 § 6 Abs. 1, e.
+§ 8 Abs. 1, d., 4bis.
 
 Änderung
 Erstfassung
@@ -806,6 +814,7 @@ aufgehoben
 eingefügt
 eingefügt
 aufgehoben
+eingefügt
 
 Fundstelle G
 G 2003 127
@@ -853,3 +862,4 @@ G 2015 224
 G 2015 224
 G 2015 341
 G 2015 341
+G 2016-38
