@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371"
 title: "Mineralölsteuergesetz vom 21. Juni 1996 (MinöStG)"
 short: "MinöStG"
 lang: "de"
-version: "2016-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20161001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20161001-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Mineralölsteuergesetz
 641.61
 
 (MinöStG)
-vom 21. Juni 1996 (Stand am 1. Oktober 2016)
+vom 21. Juni 1996 (Stand am 1. Januar 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 86 sowie 131 Absatz 1 Buchstabe e und 2 der
@@ -1309,9 +1309,9 @@ denen die aromatischen Bestandteile im Gewicht gegenüber den nichtaromatischen 
 – – zur Verwendung als Treibstoff
 – – andere
 – andere aromatische Kohlenwasserstoffmischungen, bei
-deren Destillation, nach der Methode ASTM D 86,
-65 % Vol oder mehr (einschliesslich Verluste) bis
-250 °C übergehen:
+deren Destillation, nach der Methode ISO 3405
+(gleichwertig mit der Methode ASTM D 86), 65 % Vol
+oder mehr (einschliesslich Verluste) bis 250 C übergehen:
 – – zur Verwendung als Treibstoff
 – – andere
 – andere:
@@ -1350,8 +1350,9 @@ denen diese Öle den wesentlichen Bestandteil bilden;
 8.80
 
 Bereinigt gemäss Anhang Ziff. 1 der V vom 3. Juli 2001 (AS 2001 2091), Anhang 4 Ziff. I
-der V vom 28. Juni 2006 (AS 2006 2995) und Anhang 3 Ziff. 1 der V vom 22. Juni 2011
-über die Änderung des Zolltarifs, in Kraft seit 1. Jan. 2012 (AS 2011 3331).
+der V vom 28. Juni 2006 (AS 2006 2995), Anhang 3 Ziff. 1 der V vom 22. Juni 2011 über
+die Änderung des Zolltarifs (AS 2011 3331) und Anhang 3 Ziff. 2 der V vom 10. Juni 2016
+über die Änderung des Zolltarifs, in Kraft seit 1. Jan. 2017 (AS 2016 2445).
 SR 632.10 Anhang
 
 641.61
@@ -1779,6 +1780,8 @@ bei 15 °C
 0010
 3824.
 
+9920
+
 22
 
 Antiklopfmittel, Antioxidantien, Antigums, Viskositätsverbesserer, Antikorrosivadditive und andere zubereitete
@@ -1799,10 +1802,14 @@ Industrie oder verwandter Industrien (einschliesslich
 Mischungen von Naturprodukten), anderweit weder genannt
 noch inbegriffen:
 – andere:
+– – andere:
+– – – Erzeugnisse zur Verwendung als Treibstoff
 
 420.60
 
 420.60
+420.60
+
 420.60
 
 641.61
@@ -1811,28 +1818,23 @@ Mineralölsteuergesetz
 
 Zolltarifnummer
 
-3826.
-
-…
-
-9030
-
-0010
-0090
-
 Warenbezeichnung
 
-– – Erzeugnisse zur Verwendung als Treibstoffe
+3826.
+
 Biodiesel und seine Mischungen, keine Erdöle oder Öle aus
 bituminösen Mineralien enthaltend oder mit einem Gewichtsanteil an Erdölen oder Ölen aus bituminösen Mineralien von weniger als 70 %:
 – zur Verwendung als Treibstoff
 – zu anderen Zwecken (nur fossiler Anteil)
 Treibstoffe aus anderen Ausgangsstoffen
 
+…
+
+0010
+0090
+
 Steuersatz
 Fr.
-
-420.60
 
 458.70
 3.00
@@ -1976,8 +1978,13 @@ Treibstoff
 Treibstoff
 je 1000 kg
 
-2110
-2910
+– in gasförmigem Zustand:
+– – Erdgas:
+2110 – – – zur Verwendung als 809.20
+Treibstoff
+– – andere:
+2910 – – – zur Verwendung als 809.20
+Treibstoff
 
 41
 42
@@ -1988,14 +1995,6 @@ je 1000 kg
 
 Mineralöl- Mineralölsteuer
 steuerzuschlag
-
-– in gasförmigem Zustand:
-– – Erdgas:
-– – – zur Verwendung als 809.20
-Treibstoff
-– – andere:
-– – – zur Verwendung als 809.20
-Treibstoff
 
 Eingefügt durch Ziff. II des BG vom 23. März 2007, in Kraft vom 1. Juli 2008 bis längstens
 30. Juni 2020 (AS 2008 579; BBl 2006 4259).
