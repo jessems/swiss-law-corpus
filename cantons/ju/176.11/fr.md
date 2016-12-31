@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "176.11"
 title: "Loi sur les émoluments"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/50189/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/50190/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9481"
 format: "pdf"
 ---
@@ -317,9 +317,10 @@ indexation
 
 Art. 23a5) 1 Le tarif indique le montant des émoluments en points.
 2 Le Parlement fixe, par voie de décret, la valeur initiale du point.
-3 Le Gouvernement indexe annuellement, par voie d'arrêté, la valeur du
+3 Le Gouvernement examine annuellement la valeur du point. Il l'adapte,
 
-point en fonction de l'indice suisse des prix à la consommation.
+par voie d'arrêté, lorsque l'indice suisse des prix à la consommation a
+varié de plus de cinq points par rapport à la dernière indexation.9)
 Tarif des taxes
 d'utilisation
 
@@ -355,11 +356,12 @@ Art. 27 1 Lorsque la décision est prise par une instance judiciaire autre
 qu'administrative, elle peut être attaquée selon la voie de droit prévue
 pour recourir contre le jugement ayant donné lieu aux émoluments et
 débours.
-2 Les dispositions spéciales des codes de procédure sont réservées.
 
 6
 
 176.11
+
+2 Les dispositions spéciales des codes de procédure sont réservées.
 
 Jugement
 exécutoire
@@ -382,7 +384,7 @@ francs par la législation cantonale.
 Entrée en
 vigueur
 
-Art. 29 Le Gouvernement fixe la date de l'entrée en vigueur4) de la
+Art. 29 Le Gouvernement fixe la date de l'entrée en vigueur 4) de la
 présente loi.
 Delémont, le 9 novembre 1978
 
@@ -418,9 +420,12 @@ liés à la révision de la législation sur les émoluments, en vigueur depuis 
 7)
 
 8)
+9)
 
 Abrogé par le ch. I de la loi du 24 mars 2010 modifiant des actes législatifs liés à la
 révision de la législation sur les émoluments, en vigueur depuis le 1 er janvier 2011
 RS 281.1
+Nouvelle teneur selon le ch. I de la loi du 22 juin 2016, en vigueur depuis le
+1er janvier 2017
 
 8
