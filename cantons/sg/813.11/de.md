@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "813.11"
 title: "Vollzugsverordnung zum Finanzausgleichsgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/71716/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/71719/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14189"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Vollzugsverordnung
 zum Finanzausgleichsgesetz
-vom 30. Oktober 2007 (Stand 1. Januar 2014)
+vom 30. Oktober 2007 (Stand 1. Januar 2017)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -70,12 +70,12 @@ Art. 4*
 
 Ausrichtung von Beiträgen
 
-Beiträge aus dem Ressourcenausgleich und dem allgemeinen Sonderlastenausgleich werden den Gemeinden während des Ausgleichsjahres in vier Teilzahlungen
-ausgerichtet.*
+Beiträge aus dem Ressourcenausgleich und dem allgemeinen Sonderlastenausgleich werden den Gemeinden während des Ausgleichsjahres in höchstens vier
+Teilzahlungen ausgerichtet.*
 1
 
-Beiträge aus dem individuellen Sonderlastenausgleich und dem partiellen Steuerfussausgleich sowie dem Übergangsausgleich werden den Gemeinden während des
-Ausgleichsjahres in drei Teilzahlungen ausgerichtet.*
+Beiträge aus dem partiellen Steuerfussausgleich sowie dem Übergangsausgleich
+werden den Gemeinden während des Ausgleichsjahres in höchstens drei Teilzahlungen ausgerichtet.*
 2
 
 II. Ressourcenausgleich
@@ -103,15 +103,16 @@ Art. 6
 Standardisierter Ertrag der Gemeindesteuern
 
 Der standardisierte Ertrag der Einkommens- und Vermögenssteuer entspricht
-der einfachen Steuer.
+der mit dem durchschnittlichen Steuerfuss multiplizierten einfachen Steuer. Der
+durchschnittliche Steuerfuss entspricht dem Steuerertrag aller Gemeinden nach
+Abzug der endgültigen Steuerverluste und -erlasse, dividiert durch die einfache
+Steuer aller Gemeinden.*
 1
 
 Der standardisierte Ertrag der Grundsteuer entspricht:
-a) für Grundstücke von natürlichen und juristischen Personen dem Steuerertrag,
-dividiert durch den Steuersatz der Gemeinde und multipliziert mit zwei Dritteln des gewogenen durchschnittlichen Steuersatzes aller Gemeinden;
-b) für Grundstücke juristischer Personen, die von der Steuerpflicht befreit sind
-und deren Grundstücke unmittelbar öffentlichen oder gemeinnützigen
-Zwecken dienen, zwei Dritteln des Steuerertrags.
+a)* für Grundstücke von natürlichen und juristischen Personen dem Steuerertrag
+nach Abzug der endgültigen Steuerverluste und -erlasse, dividiert durch den
+Steuersatz der Gemeinde und multipliziert mit dem gewogenen durchschnittlichen Steuersatz aller Gemeinden;
 2
 
 4
@@ -125,28 +126,33 @@ sGS 813.1.
 sGS 813.1.
 
 813.11
-Der standardisierte Ertrag der Handänderungssteuer entspricht zwei Dritteln des
-Steuerertrags.
+b)* für Grundstücke juristischer Personen, die von der Steuerpflicht befreit sind
+und deren Grundstücke unmittelbar öffentlichen oder gemeinnützigen
+Zwecken dienen, dem Steuerertrag nach Abzug der endgültigen Steuerverluste
+und -erlasse.
+Der standardisierte Ertrag der Handänderungssteuer entspricht dem Steuerertrag
+nach Abzug der endgültigen Steuerverluste und -erlasse.*
 3
 
 Art. 7
 
 Standardisierter Ertrag der Gemeindeanteile an kantonalen Steuern
 
-Der standardisierte Ertrag der Gewinn- und Kapitalsteuer sowie der Grundstückgewinnsteuer entspricht zwei Dritteln des Gemeindeanteils.
+Der standardisierte Ertrag der Gewinn- und Kapitalsteuer sowie der Grundstückgewinnsteuer entspricht dem Gemeindeanteil nach Abzug der endgültigen Steuerverluste und -erlasse.*
 1
 
-Der standardisierte Ertrag der Quellensteuer entspricht zwei Dritteln des um den
-Anteil für die Feuerwehrabgabe verringerten Gemeindeanteils.
+Der standardisierte Ertrag der Quellensteuer entspricht dem um den Anteil für
+die Feuerwehrabgabe verringerten Gemeindeanteil nach Abzug der endgültigen
+Steuerverluste und -erlasse.*
 2
 
 Art. 8
 
-Steuerverluste und -erlasse
+Prüfung der Steuerverluste und -erlasse*
 
-Endgültige Steuerverluste und -erlasse werden vom standardisierten Ertrag im
-Verhältnis zwischen standardisiertem und tatsächlichem Steuerertrag der betreffenden Steuerart abgezogen.
 1
+
+…*
 
 2
 
@@ -164,13 +170,24 @@ Bemessungsjahr und -zeitpunkt
 Bemessungsjahr für die Bestimmungsfaktoren ist das vorletzte Jahr vor dem Ausgleichsjahr.
 1
 
-Massgebliche Einwohnerzahl ist die Zahl gemäss Statistik der Bevölkerung und
-der Haushalte (Statpop) des Bundesamtes für Statistik am Ende des Bemessungsjahres.
+Für folgende Bestimmungsfaktoren ist jeweils der Wert am Ende des Bemessungsjahres massgebend:*
+a)* Einwohnerzahl gemäss Statistik der Bevölkerung und der Haushalte (Statpop)
+des Bundesamtes für Statistik;
+b)* gewichtete Strassenlänge;
+c)* Zahl der Einwohnerinnen und Einwohner mit Wohnsitz über 800 Meter über
+Meer;
+d)* Gemeindefläche gemäss amtlicher Vermessung;
+e)* Streuung bedeutender Siedlungen auf dem Gemeindegebiet, die nicht in der
+Nähe anderer bedeutender Siedlungen liegen.
 2
 
-Massgebliche gewichtete Strassenlänge ist die Länge am Ende des Bemessungsjahres.
 3
 
+…*
+
+3
+
+813.11
 Art. 10
 
 Gewichtete Strassenlänge
@@ -185,21 +202,34 @@ e) Gehwege: 11
 f) Kantonsstrassen zweiter Klasse innerhalb der Bauzonen: 11
 1
 
-3
-
-813.11
 Für Anteile, die oberhalb von 600 Meter über Meer liegen, werden die in
 Abs. 1 Bst. a bis e dieser Bestimmung genannten Faktoren um 20 Prozent erhöht.
 2
 
-Art. 11
+Art. 10a*
 
-Anpassung des pauschalen Ausgleichsbeitrags
+Streuung bedeutender Siedlungen
 
-Der pauschale Ausgleichsbeitrag wird jährlich dem Indexstand vom Juni des dem
-Ausgleichsjahr vorangehenden Jahres angepasst, erstmals für das Ausgleichsjahr
-2009.
+Eine Siedlung entspricht einer abgeschlossenen Bauzone gemäss kommunalem
+Zonenplan.
 1
+
+Bedeutende Siedlungen werden in folgenden Schritten ermittelt:
+a) Schritt 1: Selektion der Siedlungen, die wenigstens zehn Prozent der
+Einwohnerinnen und Einwohner einer Gemeinde oder wenigstens 400
+Einwohnerinnen und Einwohner umfassen;
+b) Schritt 2: Zusammenfassen zu einer Siedlung von in Schritt 1 ermittelten Siedlungen innerhalb einer Gemeinde, deren geometrische Mittelpunkte weniger
+als 2'500 Meter Strassendistanz auseinanderliegen;
+c) Schritt 3: Selektion der in Schritt 1 und 2 ermittelten Siedlungen, deren geometrische Mittelpunkte in wenigstens 2'500 Meter Strassendistanz zu den geometrischen Mittelpunkten von in Schritt 1 und 2 ermittelten Siedlungen in
+anderen Gemeinden liegen.
+2
+
+Die Streuung entspricht dem Durchmesser des kleinsten Kreises, der die geometrischen Mittelpunkte sämtlicher bedeutenden Siedlungen auf einem Gemeindegebiet umfasst.
+3
+
+Art. 11*
+
+…
 
 1bis. Soziodemographischer Sonderlastenausgleich*
 Art. 11a*
@@ -211,6 +241,9 @@ Bemessungsjahr und -zeitpunkt
 Bemessungsjahr für die Bestimmungsfaktoren ist das vorletzte Jahr vor dem Ausgleichsjahr.
 1
 
+4
+
+813.11
 Massgebliche Einwohnerzahl ist die Zahl gemäss Statistik der Bevölkerung und
 der Haushalte (Statpop) des Bundesamtes für Statistik am Ende des Bemessungsjahres.
 2
@@ -221,37 +254,22 @@ Meldung über die entstandenen Kosten
 
 Die politische Gemeinde meldet der zuständigen Stelle des Kantons bis Ende Mai
 des dem Ausgleichsjahr vorangehenden Jahres:
-a) die ihr entstandenen Nettokosten für die Unterbringung bei Pflegeeltern nach
-Art. 17b Bst. b des Finanzausgleichsgesetzes vom 23. September 20077;
-b) die ihr entstandenen Nettokosten für die sozialpädagogische Familienbegleitung nach Art. 17b Bst. c des Finanzausgleichsgesetzes vom 23. September
-20078;
-c) die ihr entstandenen Nettokosten für die finanzielle Sozialhilfe nach Art. 17d
-Bst. a des Finanzausgleichsgesetzes vom 23. September 20079;
-d) die ihr entstandenen Nettokosten für die arbeitsmarktlichen Projekte nach
-Art. 17d Bst. b des Finanzausgleichsgesetzes vom 23. September 200710;
-e) die ihr entstandenen Nettokosten für Mutterschaftsbeiträge nach Art. 17d
-Bst. c des Finanzausgleichsgesetzes vom 23. September 200711;
-f) die ihr entstandenen Nettokosten für Vorschüsse für Unterhaltsbeiträge nach
-Art. 17d Bst. d des Finanzausgleichsgesetzes vom 23. September 200712.
+a)* den ihr entstandenen Nettoaufwand für die Unterbringung bei Pflegeeltern
+nach Art. 17c Abs. 1 Bst. a Ziff. 2 des Finanzausgleichsgesetzes vom 23. September 20077;
+b)* den ihr entstandenen Nettoaufwand für die sozialpädagogische Familienbegleitung nach Art. 17c Abs. 1 Bst. a Ziff. 3 des Finanzausgleichsgesetzes vom
+23. September 20078;
+c)* den ihr entstandenen Nettoaufwand für die finanzielle Sozialhilfe nach
+Art. 17e Abs. 1 Bst. a Ziff. 1 des Finanzausgleichsgesetzes vom 23. September
+20079;
+d)* den ihr entstandenen Nettoaufwand für die arbeitsmarktlichen Projekte nach
+Art. 17e Abs. 1 Bst. a Ziff. 4 des Finanzausgleichsgesetzes vom 23. September
+200710;
+e)* den ihr entstandenen Nettoaufwand für Mutterschaftsbeiträge nach Art. 17e
+Abs. 1 Bst. a Ziff. 2 des Finanzausgleichsgesetzes vom 23. September 200711;
+f)* den ihr entstandenen Nettoaufwand für Vorschüsse für Unterhaltsbeiträge
+nach Art. 17e Abs. 1 Bst. a Ziff. 3 des Finanzausgleichsgesetzes vom 23. September 200712.
 1
 
-7
-8
-9
-10
-11
-12
-
-4
-
-sGS 813.1.
-sGS 813.1.
-sGS 813.1.
-sGS 813.1.
-sGS 813.1.
-sGS 813.1.
-
-813.11
 2. Sonderlastenausgleich Schule
 Art. 12*
 
@@ -266,6 +284,23 @@ Massgebliche Einwohnerzahl ist die Zahl gemäss Statistik der Bevölkerung und
 der Haushalte (Statpop) des Bundesamtes für Statistik am Ende des Bemessungsjahres.
 2
 
+7
+8
+9
+10
+11
+12
+
+sGS 813.1.
+sGS 813.1.
+sGS 813.1.
+sGS 813.1.
+sGS 813.1.
+sGS 813.1.
+
+5
+
+813.11
 Massgebliche Zahl der Schülerinnen und Schüler in der Volksschule ist die Zahl
 am Ende des Bemessungsjahres.*
 3
@@ -273,6 +308,10 @@ am Ende des Bemessungsjahres.*
 Massgebliche Zahl der Schülerinnen und Schüler in der Sonderschule ist die Zahl
 am Ende des Bemessungsjahres.*
 4
+
+Der BLD-Sozialindex wird alle zwei Jahre neu berechnet. Massgeblich ist der am
+Ende des Bemessungsjahres aktuelle Index.*
+5
 
 Art. 13
 
@@ -309,18 +348,19 @@ Die Schulgemeinde wirkt bei der Erhebung der Zahl der Schülerinnen und Schüler
 Vorgaben der zuständigen Stelle des Kantons führen.
 2
 
-5
-
-813.11
 Art. 15
 
-Ermittlung des pauschalen Ausgleichsbeitrags
+Ermittlung des kantonalen Durchschnitts der Kosten je Schülerin und
+Schüler in der Volksschule*
 
 Für die Berechnung des kantonalen Durchschnitts der Kosten je Schülerin und
 Schüler der Volksschule wird der Finanzbedarf aller Schulgemeinden sowie der
 Nettoaufwand für die öffentliche Volksschule aller politischen Gemeinden, die zugleich Trägerinnen der Volksschule sind, addiert und durch die Zahl der Schülerinnen und Schüler der Volksschule im Kanton dividiert.*
 1
 
+6
+
+813.11
 3. Sonderlastenausgleich Stadt St.Gallen
 Art. 16
 
@@ -356,220 +396,80 @@ Art. 20*
 
 …
 
-Art. 21
+Art. 21*
 
-Antrag
-
-(4.)
-(4.1.)
-
-Die beitragsberechtigte politische Gemeinde teilt der zuständigen Stelle des
-Kantons bis 31. August des dem Ausgleichsjahr vorangehenden Jahres mit, wenn
-sie einen Beitrag aus dem individuellen Sonderlastenausgleich beanspruchen will.
-1
-
-6
-
-813.11
-Hat eine Gemeinde einen Beitrag aus dem individuellen Sonderlastenausgleich
-beantragt, kann sie nach dem Entscheid der Regierung nach Art. 43 des Finanzausgleichsgesetzes vom 23. September 200713 wieder darauf verzichten. Diesfalls
-hat sie der zuständigen Stelle des Kantons innert 30 Tagen mitzuteilen, ob sie stattdessen einen Beitrag aus dem partiellen Steuerfussausgleich beanspruchen will.
-2
+…
 
 2. Partieller Steuerfussausgleich
 Art. 22*
-1
 
-(4.2.)
-
-Bemessungsjahr und -zeitpunkt
-
-Bemessungsjahr für die Bestimmungsfaktoren ist das Ausgleichsjahr.
-
-Massgebliche Einwohnerzahl ist die Einwohnerzahl gemäss Statistik der Bevölkerung und der Haushalte (Statpop) des Bundesamtes für Statistik am Ende des Bemessungsjahres.
-2
-
-Zur Ermittlung des Anteils der Stimmberechtigten nach Art. 38 Abs. 3 des Finanzausgleichsgesetzes vom 23. September 200714 ist die Zahl der Stimmberechtigten im Zeitpunkt der letzten Gesamterneuerungswahlen des Schulrates massgebend.
-3
+…
 
 Art. 23*
 
-Provisorischer Beitrag und nachträgliche Abrechnung
-
-Die zuständige Stelle des Kantons ermittelt vor der ersten Teilzahlung nach Art. 4
-dieses Erlasses den provisorischen Beitrag jeder Gemeinde aufgrund der verfügbaren Mittel gemäss Voranschlag des Kantons. Sie berücksichtigt die Angaben gemäss Voranschlag der Gemeinde sowie die Ausgleichsgrenze nach Art. 35 Abs. 2
-des Finanzausgleichsgesetzes vom 23. September 2007
-Sie legt den definitiven Beitrag nach Ablauf des Ausgleichsjahres fest. Massgebend sind die Jahresrechnung der politischen Gemeinde sowie die Ausgleichsgrenze. Beitragsrückzahlungen und -nachzahlungen erfolgen innert sechs Wochen
-nach Bekanntgabe des definitiven Beitrags.
-2
+…
 
 Art. 24*
 
-Steuerfuss vor Steuerfussausgleich
-
-Der Steuerfuss vor Steuerfussausgleich entspricht dem Nettoaufwand in Steuerprozenten, abzüglich der Beiträge aus dem Ressourcenausgleich und dem allgemeinen Sonderlastenausgleich sowie abzüglich des allfälligen Aufwandüberschusses.
-1
-
-13
-14
-
-sGS 813.1.
-sGS 813.1.
-
-7
-
-813.11
-Aufwand- oder Ertragsüberschüsse der Schulgemeinden sind beim Nettoaufwand
-der politischen Gemeinde zu berücksichtigen. Art. 120 des Gemeindegesetzes vom
-21. April 200915 wird sachgemäss angewendet.
-2
+…
 
 Art. 25*
 
 …
 
-Art. 26
+Art. 26*
 
-Voraussetzungen
-a) Eigenkapital
+…
 
-Bei der Ermittlung des einzubringenden Eigenkapitals ist der Bestand bei Rechnungsabschluss des dem Ausgleichsjahr vorangehenden Jahres massgebend.
-1
+Art. 27*
 
-Das einzubringende Eigenkapital nach Art. 38 Abs. 2 des Finanzausgleichsgesetzes vom 23. September 200716 wird vom Beitrag aus dem partiellen Steuerfussausgleich abgezogen.
-2
+…
 
-Art. 27
+(4.)
+(4.1.)
 
-b) Einnahmequellen
+(4.2.)
 
-Die Voraussetzung einer angemessenen Ausschöpfung der Einnahmequellen ist
-erfüllt, wenn die Gemeinde:
-a) die Grundsteuer nach Art. 240 Abs. 1 Bst. a des Steuergesetzes vom 9. April
-199817 zum Höchstsatz erhebt;
-b)* keine Mittel aus dem Gemeindehaushalt wie für Aufgaben nach der Feuerschutzgesetzgebung und der Umweltschutzgesetzgebung beansprucht. Vorbehalten bleiben Vorschriften der Spezialgesetzgebung und im Rahmen der Bestimmungen über die Feuerwehrabgabe die Erhebung eines Höchstansatzes
-von 20 Prozent der einfachen Steuer;
-c) weitere Einnahmequellen angemessen ausschöpft, insbesondere Verwaltungsgebühren, Benützungsgebühren, Beiträge, Ablieferungen des Reingewinns der
-unselbstständigen öffentlich-rechtlichen Unternehmen und Buchgewinne auf
-Liegenschaften des Finanzvermögens. Der Betrieb von Betagten- und Pflegeheimen ist in der Regel kostendeckend zu führen.
-1
-
-Art. 28*
-
-c) Abschreibungen auf dem Verwaltungsvermögen
-
-Die Voraussetzung ist erfüllt, wenn Abschreibungen von höchstens 15 Prozent
-des Buchwerts des Verwaltungsvermögens vorgenommen werden. Massgebend ist
-der Bestand bei Rechnungsabschluss des dem Ausgleichsjahr vorangehenden
-Jahres.
-1
-
-15
-16
-17
-
-8
-
-sGS 151.2.
-sGS 813.1.
-sGS 811.1.
+7
 
 813.11
-Höhere Abschreibungen sind vorzunehmen:
-a) soweit Vorschriften des Gemeindegesetzes einzuhalten sind;
-b) wenn Vorfinanzierungen aufgehoben werden.
-2
+Art. 28*
 
-Der Abschreibungssatz nach Abs. 1 dieser Bestimmung kann höchstens im Umfang realisierter Buchgewinne auf dem Finanzvermögen überschritten werden,
-wenn diese im Voranschlag aufgeführt sind. Vorbehalten bleibt die Verwendung
-der Buchgewinne für notwendige Wertberichtigungen des Finanzvermögens.
-3
+…
 
-Art. 29
+Art. 29*
 
-d) Abschreibungen auf dem Finanzvermögen
+…
 
-Die Voraussetzung ist erfüllt, wenn Abschreibungen höchstens im Umfang vorgenommen werden, in dem dauernde Wertverminderungen und Verluste eingetreten
-sind.
-1
+Art. 30*
 
-Art. 30
-
-e) Zuweisungen an Sondervermögen
-
-Die Voraussetzung ist erfüllt, wenn keine Zuweisungen an Sondervermögen aus
-Mitteln des allgemeinen Haushalts vorgenommen werden.
-1
+…
 
 3. Individueller Sonderlastenausgleich
 Art. 31*
 
-(4.3.)
+…
 
-Höhe
+Art. 32*
 
-Der Beitrag ist auf die Höhe der Differenz zwischen dem Steuerfuss der
-Gemeinde vor Steuerfussausgleich und der Ausgleichsgrenze begrenzt.
-1
-
-Art. 32
-
-Einzureichende Unterlagen
-
-Die politische Gemeinde reicht der zuständigen Stelle des Kantons insbesondere
-detaillierte Begründungen der beantragten individuellen Sonderlasten und eine
-Liste wesentlicher Minderlasten ein.
-1
+…
 
 Art. 32a*
 
-Provisorischer Beitrag und nachträgliche Abrechnung
+…
 
-Die zuständige Stelle des Kantons ermittelt vor der ersten Teilzahlung nach Art. 4
-dieses Erlasses den provisorischen Beitrag jeder Gemeinde aufgrund der verfügbaren Mittel gemäss Voranschlag des Kantons sowie des Entscheids der Regierung,
-ob eine Gemeinde einen Ausgleichsbeitrag erhält. Sie berücksichtigt die Angaben
-der Gemeinde im Antrag nach Art. 21 Abs. 1 dieses Erlasses sowie die Ausgleichsgrenze nach Art. 35 Abs. 2 des Finanzausgleichsgesetzes vom 23. September 200718.
-1
+Art. 33*
 
-18
+…
 
-sGS 813.1.
+Art. 34*
 
-9
-
-813.11
-Die Regierung legt den definitiven Beitrag nach Ablauf des Ausgleichsjahres fest.
-Massgebend sind die Jahresrechnung der politischen Gemeinde und die Ausgleichsgrenze. Beitragsrückzahlungen und -nachzahlungen erfolgen innert sechs
-Wochen nach Bekanntgabe des definitiven Beitrags.
-2
-
-Art. 33
-
-Geltendmachung ausserordentlicher Sonderlasten
-
-Tritt während des Ausgleichsjahres ein einmaliges Ereignis von grosser finanzieller Tragweite ein, kann die Gemeinde bis spätestens 15. Januar des dem Ausgleichsjahr folgenden Jahres einen Beitrag aus dem individuellen Sonderlastenausgleich beantragen.
-1
-
-Zusammen mit dem Antrag nach Abs. 1 dieser Bestimmung können weitere
-Sonderlasten für dasselbe Ausgleichsjahr geltend gemacht werden.
-2
-
-Stimmt die Regierung dem Antrag zu, entfällt der Anspruch auf einen Beitrag aus
-dem partiellen Steuerfussausgleich im entsprechenden Ausgleichsjahr. Vorbehalten
-bleibt Art. 21 Abs. 2 dieses Erlasses.
-3
-
-Art. 34
-
-Revision
-
-Stellt sich nachträglich heraus, dass die ursprünglichen Beurteilungsgrundlagen
-in wesentlichen Teilen nicht den Tatsachen entsprechen, kann die Regierung ihren
-Entscheid ändern.
-1
+…
 
 V. Schlussbestimmungen
 Art. 35
+
+(4.3.)
 
 (5.)
 
@@ -594,12 +494,12 @@ bleibt die vorgängige Zustimmung des zuständigen Departementes.
 Die Aufgaben sind nach wirtschaftlichen Grundsätzen und nach ihrer Dringlichkeit zu erfüllen.
 2
 
-10
-
-813.11
 Für die Beurteilung der finanziellen Tragbarkeit und der zeitlichen Angemessenheit einer Ausgabe wird die Finanzplanung der Gemeinde beigezogen.
 3
 
+8
+
+813.11
 Art. 37
 
 c) Abschreibungen auf dem Verwaltungsvermögen
@@ -641,7 +541,7 @@ von
 f) Reserve zur Entwicklung der Infrastruktur
 
 Einlagen in eine Reserve zur Entwicklung der Infrastruktur sind zulässig, soweit
-sie die Zinsvergünstigungen nicht übersteigen, die der Bund nach dem Bundesgesetz über die Investitionshilfe für Berggebiete vom 21. März 199719 gewährt hat.
+sie die Zinsvergünstigungen nicht übersteigen, die der Bund nach dem Bundesgesetz über die Investitionshilfe für Berggebiete vom 21. März 199713 gewährt hat.
 1
 
 Der Bestand der Reserve ist auf die fünffache Jahreszinsvergünstigung des Bundes begrenzt.
@@ -662,24 +562,25 @@ Er entspricht dem Saldo aus Kosten und Erlösen einer Dienststelle oder einer
 Produktegruppe. Er ist mit einem Leistungsauftrag verknüpft.
 2
 
-19
-
-AS 1997 2995 (SR 901.1), aufgehoben.
-
-11
-
-813.11
 3
 
 Das zuständige Departement regelt das Verfahren bei Globalkreditabweichungen.
 
+13
+
+AS 1997 2995 (SR 901.1), aufgehoben.
+
+9
+
+813.11
 Art. 42
 
 h) Einnahmequellen
 
 Die Gemeinde, die einen Beitrag aus dem Übergangsausgleich beansprucht, hat
 die gemeindeeigenen Einnahmequellen angemessen auszuschöpfen. Art. 27 dieses
-Erlasses wird sachgemäss angewendet.
+Erlasses in der Fassung vor Vollzugsbeginn des V. Nachtrags vom 7. Februar 2017
+wird sachgemäss angewendet.*
 1
 
 Art. 43
@@ -711,17 +612,17 @@ Art. 45*
 
 Art. 46
 
-20
+14
 
 Art. 47
 
-21
+15
 
 Art. 48
 
 Aufhebung bisherigen Rechts
 
-Die Vollzugsverordnung zum Finanzausgleichsgesetz vom 8. Oktober 198522 wird
+Die Vollzugsverordnung zum Finanzausgleichsgesetz vom 8. Oktober 198516 wird
 aufgehoben.
 1
 
@@ -732,15 +633,33 @@ Vollzugsbeginn
 
 Dieser Erlass wird ab 1. Januar 2008 angewendet.
 
-20
-21
-22
+14
+15
+16
 
-12
+10
 
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 nGS 41–34 (sGS 813.11).
+
+813.11
+Art. 50*
+
+Übergangsbestimmung des V. Nachtrags vom 7. Februar 2017
+
+Solange den Gemeinden nach Art. 64a des Finanzausgleichsgesetzes vom 23. September 200717 der partielle Steuerfussausgleich zur Verfügung steht, richtet sich
+der Vollzug nach Art. 22 bis 24 sowie 26 bis 30 der Vollzugsverordnung zum Finanzausgleichsgesetz vom 30. Oktober 200718 in der Fassung vor Vollzugsbeginn
+dieses Nachtrags.
+1
+
+17
+18
+
+sGS 813.1.
+sGS 813.11.
+
+11
 
 813.11
 
@@ -750,197 +669,413 @@ Erlass
 Art. 2
 Art. 4
 Art. 4, Abs. 1
+Art. 4, Abs. 1
+Art. 4, Abs. 2
 Art. 4, Abs. 2
 Art. 5
+Art. 6, Abs. 1
+Art. 6, Abs. 2, a)
+Art. 6, Abs. 2, b)
+Art. 6, Abs. 3
+Art. 7, Abs. 1
+Art. 7, Abs. 2
+Art. 8
+Art. 8, Abs. 1
 Art. 9
+Art. 9, Abs. 2
+Art. 9, Abs. 2, a)
+Art. 9, Abs. 2, b)
+Art. 9, Abs. 2, c)
+Art. 9, Abs. 2, d)
+Art. 9, Abs. 2, e)
+Art. 9, Abs. 3
+Art. 10a
+Art. 11
 Gliederungstitel 3.1bis.
 Art. 11a
 Art. 11b
+Art. 11b, Abs. 1, a)
+Art. 11b, Abs. 1, b)
+Art. 11b, Abs. 1, c)
+Art. 11b, Abs. 1, d)
+Art. 11b, Abs. 1, e)
+Art. 11b, Abs. 1, f)
 Art. 12
 Art. 12, Abs. 3
 Art. 12, Abs. 4
-Art. 13
-Art. 13, Abs. 1
-Art. 13, Abs. 1, b)
-Art. 13a
-Art. 15, Abs. 1
-Art. 18
-Art. 19
-Art. 20
-Art. 22
-Art. 23
-Art. 24
-Art. 25
-Art. 27, Abs. 1, b)
-Art. 28
-Art. 31
-Art. 32a
-Art. 40
-Art. 45
-Art. 45
+
+12
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
 geändert
+geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
+aufgehoben
 geändert
 geändert
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+
+nGS-Fundstelle
+43–39
+48–76
+48–76
+2014-044
+2017-021
+2014-044
+2017-021
+48–76
+2017-021
+2017-021
+2017-021
+2017-021
+2017-021
+2017-021
+2017-021
+
+Erlassdatum
+30.10.2007
+11.02.2013
+11.02.2013
+11.02.2014
+07.02.2017
+11.02.2014
+07.02.2017
+11.02.2013
+07.02.2017
+07.02.2017
+07.02.2017
+07.02.2017
+07.02.2017
+07.02.2017
+07.02.2017
+
+Vollzugsbeginn
+01.01.2008
+01.01.2013
+01.01.2013
+01.01.2014
+01.01.2017
+01.01.2014
+01.01.2017
+01.01.2013
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+2017-021
+48–76
+2017-021
+2017-021
+2017-021
+2017-021
+2017-021
+2017-021
+2017-021
+2017-021
+2017-021
+2014-044
+2014-044
+2014-044
+2017-021
+2017-021
+2017-021
+2017-021
+2017-021
+2017-021
+48–76
+2014-044
+2014-044
+
+07.02.2017
+11.02.2013
+07.02.2017
+07.02.2017
+07.02.2017
+07.02.2017
+07.02.2017
+07.02.2017
+07.02.2017
+07.02.2017
+07.02.2017
+11.02.2014
+11.02.2014
+11.02.2014
+07.02.2017
+07.02.2017
+07.02.2017
+07.02.2017
+07.02.2017
+07.02.2017
+11.02.2013
+11.02.2014
+11.02.2014
+
+01.01.2017
+01.01.2013
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2013
+01.01.2014
+01.01.2014
+
+813.11
+Bestimmung
+Art. 12, Abs. 5
+Art. 13
+Art. 13, Abs. 1
+Art. 13, Abs. 1, b)
+Art. 13a
+Art. 15
+Art. 15, Abs. 1
+Art. 18
+Art. 19
+Art. 20
+Art. 21
+Art. 22
+Art. 22
+Art. 23
+Art. 23
+Art. 24
+Art. 24
+Art. 25
+Art. 26
+Art. 27
+Art. 27, Abs. 1, b)
+Art. 28
+Art. 28
+Art. 29
+Art. 30
+Art. 31
+Art. 31
+Art. 32
+Art. 32a
+Art. 32a
+Art. 33
+Art. 34
+Art. 40
+Art. 42, Abs. 1
+Art. 45
+Art. 45
+Art. 50
+
+Änderungstyp
 eingefügt
 Artikeltitel geändert
 geändert
 geändert
 eingefügt
+Artikeltitel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
 geändert
 aufgehoben
 aufgehoben
 aufgehoben
 geändert
-geändert
-geändert
 aufgehoben
-geändert
-geändert
-geändert
+aufgehoben
 eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
 geändert
 geändert
 aufgehoben
+eingefügt
 
 nGS-Fundstelle
-43–39
-48–76
-48–76
-2014-044
-2014-044
-48–76
-48–76
-2014-044
-2014-044
-2014-044
-48–76
-2014-044
-2014-044
+2017-021
 2014-044
 
-Erlassdatum
-30.10.2007
-11.02.2013
-11.02.2013
+Erlassdatum Vollzugsbeginn
+07.02.2017
+01.01.2017
 11.02.2014
-11.02.2014
-11.02.2013
-11.02.2013
-11.02.2014
-11.02.2014
-11.02.2014
-11.02.2013
-11.02.2014
-11.02.2014
-11.02.2014
-
-Vollzugsbeginn
-01.01.2008
-01.01.2013
-01.01.2013
-01.01.2014
-01.01.2014
-01.01.2013
-01.01.2013
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2013
-01.01.2014
-01.01.2014
 01.01.2014
 
 2014-044
 2014-044
 2014-044
+2017-021
+
+11.02.2014
+11.02.2014
+11.02.2014
+07.02.2017
+
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2017
+
 2014-044
 2014-044
 2014-044
 48–76
+2017-021
 48–76
+2017-021
 48–76
+2017-021
 48–76
+2017-021
 48–76
+2017-021
+2017-021
 2014-044
 44–122
+2017-021
+2017-021
+2017-021
 48–76
+2017-021
+2017-021
 48–76
+2017-021
+2017-021
+2017-021
 48–76
+2017-021
 47–109
 2014-044
+2017-021
 
 11.02.2014
 11.02.2014
 11.02.2014
-11.02.2014
-11.02.2014
-11.02.2014
 11.02.2013
+07.02.2017
 11.02.2013
+07.02.2017
 11.02.2013
+07.02.2017
 11.02.2013
+07.02.2017
 11.02.2013
+07.02.2017
+07.02.2017
 11.02.2014
 06.10.2009
+07.02.2017
+07.02.2017
+07.02.2017
 11.02.2013
+07.02.2017
+07.02.2017
 11.02.2013
+07.02.2017
+07.02.2017
+07.02.2017
 11.02.2013
+07.02.2017
 03.07.2012
 11.02.2014
+07.02.2017
 
 01.01.2014
 01.01.2014
 01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
 01.01.2013
+01.01.2017
 01.01.2013
+01.01.2017
 01.01.2013
+01.01.2017
 01.01.2013
+01.01.2017
 01.01.2013
+01.01.2017
+01.01.2017
 01.01.2014
 01.01.2010
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2013
+01.01.2017
+01.01.2017
 01.01.2013
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2013
+01.01.2017
 01.07.2012
 01.01.2014
-
-Änderungstyp
-Grunderlass
-geändert
-
-nGS-Fundstelle
-43–39
-44–122
-
-* Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn
-30.10.2007
-01.01.2008
-06.10.2009
-01.01.2010
-
-Bestimmung
-Erlass
-Art. 28
+01.01.2017
 
 13
 
 813.11
+* Änderungstabelle - Nach Erlassdatum
 Erlassdatum
+30.10.2007
+06.10.2009
 03.07.2012
 11.02.2013
 11.02.2013
@@ -965,6 +1100,8 @@ Erlassdatum
 11.02.2014
 
 Vollzugsbeginn
+01.01.2008
+01.01.2010
 01.07.2012
 01.01.2013
 01.01.2013
@@ -989,6 +1126,8 @@ Vollzugsbeginn
 01.01.2014
 
 Bestimmung
+Erlass
+Art. 28
 Art. 45
 Art. 2
 Art. 4
@@ -1020,6 +1159,14 @@ Art. 13
 11.02.2014
 11.02.2014
 11.02.2014
+07.02.2017
+07.02.2017
+07.02.2017
+07.02.2017
+07.02.2017
+07.02.2017
+07.02.2017
+07.02.2017
 
 01.01.2014
 01.01.2014
@@ -1029,6 +1176,14 @@ Art. 13
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Art. 13, Abs. 1
 Art. 13, Abs. 1, b)
@@ -1038,10 +1193,20 @@ Art. 18
 Art. 19
 Art. 27, Abs. 1, b)
 Art. 45
+Art. 4, Abs. 1
+Art. 4, Abs. 2
+Art. 6, Abs. 1
+Art. 6, Abs. 2, a)
+Art. 6, Abs. 2, b)
+Art. 6, Abs. 3
+Art. 7, Abs. 1
+Art. 7, Abs. 2
 
 14
 
 Änderungstyp
+Grunderlass
+geändert
 geändert
 geändert
 geändert
@@ -1072,8 +1237,18 @@ aufgehoben
 aufgehoben
 geändert
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 nGS-Fundstelle
+43–39
+44–122
 47–109
 48–76
 48–76
@@ -1104,3 +1279,203 @@ nGS-Fundstelle
 2014-044
 2014-044
 2014-044
+2017-021
+2017-021
+2017-021
+2017-021
+2017-021
+2017-021
+2017-021
+2017-021
+
+813.11
+Erlassdatum Vollzugsbeginn
+07.02.2017
+01.01.2017
+
+Bestimmung
+Art. 8
+
+07.02.2017
+07.02.2017
+07.02.2017
+07.02.2017
+07.02.2017
+07.02.2017
+07.02.2017
+07.02.2017
+07.02.2017
+07.02.2017
+07.02.2017
+07.02.2017
+07.02.2017
+07.02.2017
+07.02.2017
+07.02.2017
+07.02.2017
+07.02.2017
+
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+Art. 8, Abs. 1
+Art. 9, Abs. 2
+Art. 9, Abs. 2, a)
+Art. 9, Abs. 2, b)
+Art. 9, Abs. 2, c)
+Art. 9, Abs. 2, d)
+Art. 9, Abs. 2, e)
+Art. 9, Abs. 3
+Art. 10a
+Art. 11
+Art. 11b, Abs. 1, a)
+Art. 11b, Abs. 1, b)
+Art. 11b, Abs. 1, c)
+Art. 11b, Abs. 1, d)
+Art. 11b, Abs. 1, e)
+Art. 11b, Abs. 1, f)
+Art. 12, Abs. 5
+Art. 15
+
+07.02.2017
+07.02.2017
+07.02.2017
+07.02.2017
+07.02.2017
+07.02.2017
+07.02.2017
+07.02.2017
+07.02.2017
+07.02.2017
+07.02.2017
+07.02.2017
+07.02.2017
+07.02.2017
+07.02.2017
+07.02.2017
+
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+Art. 21
+Art. 22
+Art. 23
+Art. 24
+Art. 26
+Art. 27
+Art. 28
+Art. 29
+Art. 30
+Art. 31
+Art. 32
+Art. 32a
+Art. 33
+Art. 34
+Art. 42, Abs. 1
+Art. 50
+
+Änderungstyp
+Artikeltitel geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Artikeltitel geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+
+nGS-Fundstelle
+2017-021
+2017-021
+2017-021
+2017-021
+2017-021
+2017-021
+2017-021
+2017-021
+2017-021
+2017-021
+2017-021
+2017-021
+2017-021
+2017-021
+2017-021
+2017-021
+2017-021
+2017-021
+2017-021
+2017-021
+2017-021
+2017-021
+2017-021
+2017-021
+2017-021
+2017-021
+2017-021
+2017-021
+2017-021
+2017-021
+2017-021
+2017-021
+2017-021
+2017-021
+2017-021
+
+15
