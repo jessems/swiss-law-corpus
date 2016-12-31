@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/829"
 title: "Ordonnance du DFF du 11 décembre 2009 concernant les données et informations électroniques (OelDI)"
 short: "OelDI"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/829/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-829-20100101-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/829/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-829-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,12 +14,13 @@ format: "pdf"
 Ordonnance du DFF
 concernant les données et informations électroniques
 (OelDI)
-du 11 décembre 2009 (Etat le 1er janvier 2010)
+du 11 décembre 2009 (Etat le 1er janvier 2017)
 
 Le Département fédéral des finances (DFF),
 vu l’art. 125 de l’ordonnance du 27 novembre 2009 régissant la taxe sur la valeur
 ajoutée (OTVA)1,
 arrête:
+
 Art. 1
 
 Objet et but
@@ -44,65 +45,42 @@ b.
 
 les contrôles effectués au siège de l’Administration fédérale des contributions (AFC) des données qui doivent lui être rendues accessibles par l’assujetti conformément au droit en vigueur.
 
-2 Au sens de la présente ordonnance, vaut signature électronique une signature
-avancée au sens de l’art. 2, let. b, de la loi du 19 décembre 2003 sur la signature
-électronique (SCSE)2, satisfaisant en outre aux conditions suivantes:
-
-a.
-
-elle fait l’objet d’un certificat délivré par un fournisseur reconnu au sens de
-l’art. 3 SCSE et agissant conformément aux devoirs prévus à la section 5
-SCSE, et contenant les informations suivantes:
-1. le numéro de série,
-2. le nom de la personne physique ou morale titulaire de la clé de vérification de signature,
-3. la clé de vérification de signature,
-4. la durée de validité,
-5. le nom, le pays d’établissement et la signature électronique avancée du
-fournisseur de services qui a délivré le certificat;
+2 Au sens de la présente ordonnance, vaut signature électronique une signature au
+sens de l’art. 2, let. c à e, de la loi du 18 mars 2016 sur la signature électronique2
+dans la mesure où elle ne contient pas de limitations qui en excluent l’utilisation aux
+fins de la présente ordonnance.3
+3 et 4 …4
 
 RO 2009 6803
 1
 RS 641.201
 2
 RS 943.03
+3
+Nouvelle teneur selon le ch. I de l’O du DFF du 23 nov. 2016, en vigueur depuis le
+1er janv. 2017 (RO 2016 4615).
+4
+Abrogés par le ch. I de l’O du DFF du 23 nov. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4615).
 
 1
 
 641.201.511
-b.
+Art. 3
 
 Impôts
 
-les exigences prévues à l’art. 6, al. 1, SCSE pour l’élaboration des clés de
-signature et de vérification de signature, et à l’art. 6, al. 2, let. b et c, SCSE
-pour les dispositifs de création de signatures, sont remplies.
-
-3 Les signatures électroniques qui satisfont aux dispositions de l’art. 14, al. 2bis, du
-
-code des obligations3 sont assimilées à celles de l’al. 2 si elles ne comportent aucune
-restriction excluant leur utilisation aux fins de la présente ordonnance.
-4 L’AFC
-
-peut édicter des prescriptions techniques et administratives en ce qui
-concerne les signatures avancées et les certificats visés à l’al. 2, notamment leur
-élaboration, leur délivrance et leur utilisation.
-Art. 3
-
 Force probante
 
-1 Les conditions applicables à la force probante des données électroniques en vertu
+1 Si des données électroniques sont transmises et conservées à l’aide de la signature,
 
-de l’art. 122, al. 1, OTVA sont remplies:
+les conditions de la force probante sont remplies:5
 a.
 
 si la sûreté de la transmission et de la conservation des données est garantie
 par une signature électronique;
 
-b.
-
-si le certificat délivré par le fournisseur de services de certification conformément aux prescriptions de l’art. 2, al. 2, était valable au moment de
-l’établissement de la signature;
-
+b.6 si le certificat était valable au moment de l’établissement de la signature;
 c.
 
 si pendant toute la durée du délai de conservation prévu à l’art. 11, les données électroniques ont fait l’objet d’une vérification adéquate, au moyen de
@@ -112,13 +90,8 @@ données électroniques s’effectue systématiquement une fois la transmission
 terminée, mais au plus tard avant leur utilisation, et que les résultats de cette
 vérification sont consignés par écrit;
 
-d.
-
-si la clé publique servant à vérifier la signature électronique est conservée
-avec les données sécurisées; ceci est également valable pour les certificats au
-sens de la let. b délivrés par un fournisseur de services de certification
-reconnu, pour autant que le certificat ne soit pas publié;
-
+d.7 si la clé publique nécessaire à la vérification de la signature électronique est
+conservée avec les données sécurisées, sauf si le certificat a été publié;
 e.
 
 si, en cas d’utilisation de techniques cryptographiques, la clé servant à
@@ -138,17 +111,6 @@ la prestation (par ex. une note de crédit) ou qu’il émet au nom et pour le c
 fournisseur (autofacturation) doivent faire l’objet d’un accusé de réception de la part
 du fournisseur. Cet accusé de réception doit répondre aux conditions énoncées à
 l’al. 1 et se référer de manière univoque aux données reçues.
-
-3
-
-2
-
-RS 220
-
-Données et informations électroniques
-
-641.201.511
-
 3 Un accusé de réception au sens de l’al. 2 est également nécessaire lorsque le four-
 
 nisseur de la prestation veut apporter la preuve, uniquement au moyen de données
@@ -163,6 +125,24 @@ Sécurité des données
 nées à traiter qui peuvent être déterminantes pour la perception de l’impôt seront
 saisies et que ces données ne pourront être modifiées ni supprimées sans que cela
 soit décelable.
+
+5
+6
+7
+
+2
+
+Nouvelle teneur selon le ch. I de l’O du DFF du 23 nov. 2016, en vigueur depuis le
+1er janv. 2017 (RO 2016 4615).
+Nouvelle teneur selon le ch. I de l’O du DFF du 23 nov. 2016, en vigueur depuis le
+1er janv. 2017 (RO 2016 4615).
+Nouvelle teneur selon le ch. I de l’O du DFF du 23 nov. 2016, en vigueur depuis le
+1er janv. 2017 (RO 2016 4615).
+
+Données et informations électroniques. O du DFF
+
+641.201.511
+
 2 Tous les registres de données et systèmes de traitement de données qui peuvent
 être déterminants pour la perception de l’impôt et pour les contrôles par l’AFC qui
 s’y rapportent, doivent être protégés de manière appropriée par un enregistrement
@@ -179,7 +159,7 @@ Possibilité de vérification
 système de comptabilité) doit être consigné dans une documentation.
 2 L’art. 4, al. 1, de l’ordonnance du 24 avril 2002 concernant la tenue et la conserva-
 
-tion des livres de comptes4 s’applique par analogie à la présentation et à l’étendue de
+tion des livres de comptes8 s’applique par analogie à la présentation et à l’étendue de
 la documentation.
 3 Les données fixes et les tableaux directeurs doivent être consignés par écrit.
 4 La durée de vie des données saisies ainsi que toutes leurs modifications ultérieures
@@ -202,16 +182,6 @@ documents organisationnels nécessaires à leur compréhension, tels que ceux co
 
 des données et des documents organisationnels et, si nécessaire, de fournir des
 reproductions pouvant être consultées sans moyens auxiliaires.
-4
-
-RS 221.431
-
-3
-
-641.201.511
-
-Impôts
-
 3 La reproduction des données enregistrées déterminantes pour la perception de
 
 l’impôt doit avoir le même contenu que les données originales, être intégrale et
@@ -226,6 +196,16 @@ déterminantes pour l’imposition et à utiliser le système de traitement des 
 l’assujetti pour effectuer ses travaux de vérification. Le contrôle de ces données peut
 aussi être effectué au lieu indiqué par l’assujetti sur le territoire suisse ou, avec son
 accord, dans les locaux de l’AFC.
+8
+
+RS 221.431
+
+3
+
+641.201.511
+
+Impôts
+
 2 Dans la mesure où le contrôle des données le requiert, l’AFC peut exiger que les
 
 données déterminantes pour la perception de l’impôt soient exploitées numériquement conformément à ses instructions ou que les données électroniques enregistrées
@@ -246,9 +226,11 @@ inversement.
 2 Lorsque les chiffres sont globaux, les postes qui les composent doivent pouvoir
 
 être détaillés, preuves à l’appui.
-3 Une concordance doit être établie entre les données de l’archive et celles du comp-
+3 Une
 
-te de l’impôt préalable.
+concordance doit être établie entre les données de l’archive et celles du
+compte de l’impôt préalable.
+
 4 Les transactions doivent être consignées dans un journal contenant l’intégralité des
 
 mouvements (entrée/sortie) des données électroniques déterminantes pour la perception de l’impôt.
@@ -265,10 +247,6 @@ destinataire de la prestation est autorisée pour les données nécessaires à l
 soient remplies:
 
 4
-
-Données et informations électroniques
-
-641.201.511
 
 a.
 
@@ -288,6 +266,10 @@ c.
 toute opération effectuée sur les données reçues avant leur retransmission
 reste contrôlable et peut être rendue lisible sans délai déraisonnable.
 
+Données et informations électroniques. O du DFF
+
+641.201.511
+
 2 En cas de facturation globale des prestations de plusieurs fournisseurs à un destina-
 
 taire, cette facturation doit être effectuée fournisseur par fournisseur.
@@ -298,7 +280,7 @@ c’est toujours le mandant (fournisseur ou destinataire de la prestation) qui e
 4 Le tiers ayant accès aux données est tenu à la même obligation de renseigner que le
 
 tiers astreint à fournir des renseignements au sens de l’art. 73 de la loi fédérale du
-12 juin 2009 régissant la taxe sur la valeur ajoutée (LTVA)5.
+12 juin 2009 régissant la taxe sur la valeur ajoutée (LTVA)9.
 5 Le tiers ayant accès aux données doit être inscrit au registre du commerce suisse.
 
 Art. 10
@@ -322,20 +304,11 @@ l’art. 11. Il doit veiller à ce que ces données soient lisibles et exploitab
 
 l’accès, la lisibilité et l’exploitation des données déterminantes pour la perception de
 l’impôt sont garantis à tout moment.
-5
-
-RS 641.20
-
-5
-
-641.201.511
 Art. 11
-
-Impôts
 
 Délai de conservation
 
-Les art. 70, al. 2 et 3, LTVA6 et 41 de la loi du 18 mars 2005 sur les douanes7
+Les art. 70, al. 2 et 3, LTVA10 et 41 de la loi du 18 mars 2005 sur les douanes11
 s’appliquent par analogie au délai de conservation et à la suppression des données
 électroniques déterminantes pour la perception de la taxe sur la valeur ajoutée.
 Art. 12
@@ -345,6 +318,21 @@ Suivi de l’évolution des technologies de l’information
 1 L’AFC suit en permanence l’évolution technique des technologies de l’information
 
 déterminantes pour la perception de l’impôt.
+
+9
+10
+11
+
+RS 641.20
+RS 641.20
+RS 631.0
+
+5
+
+641.201.511
+
+Impôts
+
 2 À cet effet, elle veille à garder les contacts nécessaires avec les principaux utilisa-
 
 teurs actifs dans ce domaine.
@@ -352,35 +340,26 @@ Art. 13
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 30 janvier 2002 concernant les données et les informations électroniques8 est abrogée.
-Art. 14
+L’ordonnance du 30 janvier 2002 concernant les données et les informations électroniques12 est abrogée.
+Art. 1413
 
-Dispositions transitoires
+Dispositions transitoires relatives à la modification du
+23 novembre 2016
 
-1 Tant que l’assujetti n’est pas en mesure d’obtenir des certificats selon l’art. 2, al. 2,
-
-délivrés par un fournisseur de services de certification reconnu au sens de la SCSE9,
-l’AFC accepte également des certificats délivrés par un fournisseur de services de
-certification qui remplit sans équivoque et preuve à l’appui les conditions nécessaires pour pouvoir se faire reconnaître le moment venu par l’organisme de reconnaissance au sens de l’art. 4 SCSE.
-2 Les certificats acceptés par l’AFC en vertu de l’al. 1 restent valables durant une
-
-année au plus à partir du moment où l’assujetti peut obtenir des certificats au sens de
-l’art. 2, al. 2, auprès d’un fournisseur de services de certification reconnu au sens de
-l’art. 3 SCSE.
+Les certificats délivrés en vertu de l’ancien droit conservent leur validité jusqu’à leur
+échéance. Si la durée de validité est supérieure à trois ans, le certificat doit être
+déclaré nul à la fin de ces trois ans.
 Art. 15
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2010.
 
-6
-7
-8
-9
+12
+13
 
 6
 
-RS 641.20
-RS 631.0
 [RO 2002 259, 2007 4689]
-RS 943.03
+Nouvelle teneur selon le ch. I de l’O du DFF du 23 nov. 2016, en vigueur depuis le
+1er janv. 2017 (RO 2016 4615).
