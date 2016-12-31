@@ -4,25 +4,25 @@ sr: "412.101.220.39"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/68"
 title: "Verordnung des SBFI vom 12. Dezember 2006 über die berufliche Grundbildung Kosmetikerin/Kosmetiker mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/68/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2007-68-20130101-de-xml.xml"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/68/20170101/de/xml/fedlex-data-admin-ch-eli-cc-2007-68-20170101-de-xml-2.xml"
 format: "akn"
 ---
 
 412.101.220.39
 
-Verordnung des SBFI**<sup>[^1]</sup>** <br>über die berufliche Grundbildung <br>Kosmetikerin EFZ/Kosmetiker mit <br>eidgenössischem Fähigkeitszeugnis (EFZ)
+Verordnung des SBFI**<sup>[^1]</sup>** <br>über die berufliche Grundbildung <br>Kosmetikerin/Kosmetiker mit <br>eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 12. Dezember 2006 (Stand am 1. Januar 2013)
+vom 12. Dezember 2006 (Stand am 1. Januar 2017)
 
 | 82112 | Kosmetikerin EFZ/Kosmetiker EFZ |
 |---|---|
 |  | Esthéticienne CFC/Esthéticien CFC |
 |  | Estetista AFC |
 
-Das Bundesamt für Berufsbildung und Technologie (BBT),
+Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),*[^2]*
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^2] (BBG)<br>und auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^3] (BBV),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^3] (BBG) <br>und auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^4] (BBV),
 
 verordnet:
 
@@ -113,33 +113,24 @@ Die Sozial- und Selbstkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden
 
 # 5. Abschnitt: Bildungsplan und Allgemeinbildung
 
-###### Art. 10 Bildungsplan
+###### Art. 10[^5] Bildungsplan
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan vor, der von den verantwortlichen Organisationen der Arbeitswelt erarbeitet und vom BBT genehmigt ist.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan vor, der von den verantwortlichen Organisationen der Arbeitswelt erarbeitet und vom SBFI genehmigt ist.
 
 <sup>2</sup>
 
-Der Bildungsplan führt die Handlungskompetenzen nach den Artikeln 4–6 wie folgt näher aus:
+Der Bildungsplan hat folgenden Inhalt:
 
-- a. Er begründet sie in ihrer Wichtigkeit für die berufliche Grundbildung.
-- b. Er bestimmt, welches Verhalten in bestimmten Handlungssituationen am Arbeitsplatz erwartet wird.
-- c. Er differenziert sie in konkrete Leistungsziele aus.
-- d. Er bezieht sie konsistent auf die Qualifikationsverfahren und beschreibt deren System.
+- a. Er führt die Inhalte der Grundbildung sowie die Bestimmungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz aus und bestimmt, an welchen Lernorten welche Handlungskompetenzen vermittelt und gelernt werden.
+- b. Er beinhaltet die Lektionentafel der Berufsfachschule.
+- c. Er bezeichnet die Trägerschaft der überbetrieblichen Kurse und legt deren Organisation und Aufteilung über die Dauer der beruflichen Grundbildung fest.
+- d. Er bezieht die Handlungskompetenzen konsistent auf das Qualifikationsverfahren und beschreibt dessen System.
 
-<sup>3</sup>
-
-Der Bildungsplan legt überdies fest:
-
-- a. die curriculare Gliederung der beruflichen Grundbildung;
-- b. die Aufteilung der überbetrieblichen Kurse über die Dauer der Grundbildung und ihre Organisation;
-- c. die Qualifikationsbereiche, die im Notenausweis nach Artikel 21 Absatz 3 genannt werden und für die Wiederholungen nach Artikel 19 zählen;
-- d. die Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz.
-
-<sup>4</sup> Dem Bildungsplan angefügt ist die Liste der Unterlagen zur Umsetzung der beruflichen Grundbildung für Kosmetikerin EFZ/Kosmetiker EFZ mit Titel, Datum und Bezugsquelle.
+<sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle.
 
 ###### Art. 11 Allgemeinbildung
 
-Für den allgemein bildenden Unterricht gilt die Verordnung des BBT vom 27. April 2006[^4] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Für den allgemein bildenden Unterricht gilt die Verordnung des BBT vom 27. April 2006[^6] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 # 6. Abschnitt: Anforderungen an die Anbieter der Bildung im Lehrbetrieb
 
@@ -153,30 +144,33 @@ Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben 
 
 ###### Art. 13 Höchstzahl der Lernenden
 
-<sup>1</sup>
+<sup>1</sup> Betriebe, die eine Berufsbildnerin oder einen Berufsbildner zu 100 Prozent oder zwei Berufsbildnerinnen oder Berufsbildner zu je mindestens 60 Prozent beschäftigen, dürfen eine lernende Person ausbilden.[^7]
 
-In einem Betrieb darf eine lernende Person ausgebildet werden, wenn:
+<sup>2</sup> Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von zwei Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im Betrieb ausgebildet werden.[^8]
 
-- a. eine entsprechend qualifizierte Berufsbildnerin oder ein entsprechend qualifizierter Berufsbildner zu 100 Prozent beschäftigt wird; oder
-- b. zwei entsprechend qualifizierte Berufsbildnerinnen oder Berufsbildner zu je mindestens 60 Prozent beschäftigt werden.
+<sup>3</sup> Als Fachkraft gilt, wer im Fachbereich der lernenden Person über ein eidgenössisches Fähigkeitszeugnis oder über eine gleichwertige Qualifikation verfügt.[^9]
 
-<sup>2</sup> Tritt eine lernende Person in das letzte Jahr der beruflichen Grundbildung ein, so kann eine weitere lernende Person ihre Bildung beginnen.
-
-<sup>3</sup> Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von 2 Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im Betrieb ausgebildet werden.
-
-<sup>4</sup> Als Fachkraft gilt, wer über ein Fähigkeitszeugnis im Fachbereich der lernenden Person oder über eine gleichwertige Qualifikation verfügt.
+<sup>4</sup> In Betrieben, die nur eine lernende Person ausbilden dürfen, kann eine zweite lernende Person ihre Bildung beginnen, wenn die erste in das letzte Jahr der beruflichen Grundbildung eintritt.[^10]
 
 <sup>5</sup> In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
 
-# 7. Abschnitt: Lern- und Leistungsdokumentation
+# 7. Abschnitt: Lerndokumentation, Bildungsbericht und Leistungsdokumentation[^11]
 
-###### Art. 14 Lerndokumentation im Betrieb
+###### Art. 14[^12] Lerndokumentation
 
-<sup>1</sup> Die lernende Person führt eine Lerndokumentation, in der sie laufend alle wesentlichen Arbeiten, die erworbenen Fähigkeiten und ihre Erfahrungen im Betrieb festhält.
+<sup>1</sup> Die lernende Person führt während der Bildung in beruflicher Praxis eine Lerndokumentation, in der sie laufend alle wesentlichen Arbeiten im Zusammenhang mit den zu erwerbenden Handlungskompetenzen festhält.
 
-<sup>2</sup> Die Berufsbildnerin oder der Berufsbildner kontrolliert und unterzeichnet die Lerndokumentation einmal pro Quartal. Sie oder er bespricht sie mindestens einmal pro Semester mit der lernenden Person.
+<sup>2</sup> Die Berufsbildnerin oder der Berufsbildner kontrolliert und unterzeichnet die Lerndokumentation mindestens einmal pro Semester. Sie oder er bespricht sie mindestens einmal pro Semester mit der lernenden Person.
 
-<sup>3</sup> Sie oder er hält am Ende jedes Semesters den Bildungsstand der lernenden Person in einem Bildungsbericht fest.
+###### Art. 14a[^13] Bildungsbericht
+
+<sup>1</sup> Die Berufsbildnerin oder der Berufsbildner hält am Ende jedes Semesters den Bildungsstand der lernenden Person in einem Bildungsbericht fest. Sie oder er stützt sich dabei auf die Leistungen in der beruflichen Praxis und auf Rückmeldungen über die Leistungen in der Berufsfachschule und in den überbetrieblichen Kursen. Sie oder er bespricht den Bildungsbericht mit der lernenden Person.
+
+<sup>2</sup> Die Berufsbildnerin oder der Berufsbildner und die lernende Person vereinbaren wenn nötig Massnahmen zum Erreichen der Bildungsziele und setzen dafür Fristen. Sie halten die getroffenen Entscheide und Massnahmen schriftlich fest.
+
+<sup>3</sup> Die Berufsbildnerin oder der Berufsbildner überprüft die Wirkung der vereinbarten Massnahmen nach der gesetzten Frist und hält den Befund im nächsten Bildungsbericht fest.
+
+<sup>4</sup> Werden die Ziele der vereinbarten Massnahmen nicht erreicht oder ist der Ausbildungserfolg gefährdet, so teilt die Berufsbildnerin oder der Berufsbildner dies den Vertragsparteien und der kantonalen Behörde schriftlich mit.
 
 ###### Art. 15 Dokumentation der Leistungen in der schulischen Bildung und in der schulisch organisierten Grundbildung
 
@@ -192,9 +186,13 @@ Zum Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung erw
 
 - a. nach den Bestimmungen dieser Verordnung;
 - b. in einer vom Kanton dafür zugelassenen Bildungsinstitution; oder
-- c. ausserhalb eines geregelten Bildungsganges und glaubhaft macht, den Anforderungen der Abschlussprüfung gewachsen zu sein.
+- c.[^14]
+  ausserhalb eines geregelten Bildungsganges und:
+  - 1. die nach Artikel 32 BBV erforderliche Erfahrung erworben hat,
+  - 2. von dieser beruflichen Erfahrung mindestens drei Jahre im Bereich der Kosmetikerin EFZ oder Kosmetiker EFZ erworben hat, und
+  - 3. glaubhaft macht, den Anforderungen der Abschlussprüfung (Art. 17 Abs. 1) gewachsen zu sein.
 
-<sup>2</sup> Von der für die Zulassung zu einem Qualifikationsverfahren nach Artikel 32 BBV geforderten beruflichen Praxis müssen mindestens 3 Jahre im Tätigkeitsbereich der Kosmetikerin EFZ oder des Kosmetikers EFZ erworben worden sein.
+<sup>2</sup> …[^15]
 
 ###### Art. 17 Gegenstand, Umfang und Durchführung <br>des Qualifikationsverfahrens
 
@@ -206,7 +204,7 @@ In der Abschlussprüfung werden die nachstehenden Qualifikationsbereiche wie fol
 
 - a. Praktische Arbeit im Umfang von 7–8 Stunden. Die lernende Person muss im Rahmen einer vorgegebenen Arbeit oder in gestellten Situationen zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
 - b. Berufskenntnisse im Umfang von 3–4 Stunden. Die lernende Person wird mündlich oder schriftlich oder in beiden Formen befragt. Wird eine mündliche Prüfung durchgeführt, so dauert diese höchstens 1 Stunde.
-- c. Allgemeinbildung. Die Abschlussprüfung im Qualifikationsbereich Allgemeinbildung richtet sich nach der Verordnung des BBT vom 27. April 2006[^5] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung. Die Abschlussprüfung im Qualifikationsbereich Allgemeinbildung richtet sich nach der Verordnung des BBT vom 27. April 2006[^16] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 ###### Art. 18 Bestehen
 
@@ -214,8 +212,8 @@ In der Abschlussprüfung werden die nachstehenden Qualifikationsbereiche wie fol
 
 Die Abschlussprüfung ist bestanden, wenn:
 
-- a. der Qualifikationsbereich «praktische Arbeit» mit der Note 4 oder höher bewertet wird;
-- b. das Mittel aus der Summe der Note des Qualifikationsbereichs «Berufskenntnisse» und der Erfahrungsnote des berufskundlichen Unterrichts mindestens die Note 4 beträgt; und
+- a. der Qualifikationsbereich «praktische Arbeit» mit der Note 4 oder höher bewertet wird; und
+- b.[^17] …
 - c. die Gesamtnote 4 oder höher erreicht wird.
 
 <sup>2</sup>
@@ -227,7 +225,7 @@ Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel aus folgenden Not
 - c. Erfahrungsnote des berufskundlichen Unterrichts: einfach;
 - d. Allgemeinbildung: einfach.
 
-<sup>3</sup> Die Erfahrungsnote des berufskundlichen Unterrichts ist das Mittel aus der Summe aller Semesterzeugnisnoten des berufskundlichen Unterrichts.
+<sup>3</sup> Die Erfahrungsnote des berufskundlichen Unterrichts ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der sechs Semesterzeugnisnoten des berufskundlichen Unterrichts.[^18]
 
 ###### Art. 19 Wiederholungen
 
@@ -245,7 +243,7 @@ Hat eine lernende Person die Vorbildung ausserhalb der geregelten beruflichen Gr
 
 <sup>1</sup> Wer das Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenössische Fähigkeitszeugnis (EFZ).
 
-<sup>2</sup> Das Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Kosmetikerin EFZ/Kosmetiker EFZ» zu führen.
+<sup>2</sup> Das Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Kosmetikerin EFZ» oder «Kosmetiker EFZ» zu führen.[^19]
 
 <sup>3</sup>
 
@@ -254,31 +252,33 @@ Im Notenausweis werden aufgeführt:
 - a. die Gesamtnote;
 - b. die Noten jedes Qualifikationsbereichs sowie die Erfahrungsnote im berufskundlichen Unterricht.
 
-# 10. Abschnitt: Schweizerische Kommission für Berufsentwicklung und Qualität <br>für Kosmetikerin EFZ/Kosmetiker EFZ
+# 10. Abschnitt:[^20] Schweizerische Kommission für Berufsentwicklung und Qualität für Kosmetikerinnen EFZ / Kosmetiker EFZ
 
 ###### Art. 22
 
 <sup>1</sup>
 
-Die Schweizerische Kommission für Berufsentwicklung und Qualität für Kosmetikerinnen EFZ/Kosmetiker EFZ setzt sich zusammen aus:
+Die Schweizerische Kommission für Berufsentwicklung und Qualität für Kosmetikerinnen EFZ / Kosmetiker EFZ setzt sich zusammen aus:
 
-- a. 4 Vertreterinnen oder 4 Vertretern des Schweizer Fachverbandes für Kosmetik SFK;
-- b. 1 Vertreterin oder 1 Vertreter der Association Suisse des Esthéticiennes Certificat Fédéral de Capacité ASECFC;
-- c. 1 Vertreterin oder 1 Vertreter der Association Genevoise d'Estéticiennes AGE;
-- d. 1 Vertreterin oder 1 Vertreter der Associazione Estetiste della Svizzera Italiana AESI;
-- e. 2 Vertreterinnen oder 2 Vertretern der Fachlehrerschaft;
-- f. je mindestens 1 Vertreterin oder 1 Vertreter des Bundes und der Kantone.
+- a. vier Vertreterinnen oder Vertretern des Schweizer Fachverbandes für Kosmetik SFK;
+- b. einer Vertreterin oder einem Vertreter der Association Suisse des Esthéticiennes avec Certificat Fédéral de Capacité ASE CFC;
+- c. einer Vertreterin oder einem Vertreter der Associazione Estetiste della Svizzera Italiana AESI;
+- d. zwei bis drei Vertreterinnen oder Vertretern der Lehrkräfte;
+- e. je mindestens einer Vertreterin oder einem Vertreter des Bundes und der Kantone.
 
 <sup>2</sup> Die Sprachregionen müssen gebührend vertreten sein.
 
-<sup>3</sup> Die Kommission fällt nicht in den Geltungsbereich der Kommissionenverordnung vom 3. Juni 1996[^6]. Sie konstituiert sich selbst.
+<sup>3</sup> Die Kommission konstituiert sich selbst.
 
 <sup>4</sup>
 
-Die Kommission hat folgende Aufgaben:
+Sie hat insbesondere folgende Aufgaben:
 
-- a. Sie passt den Bildungsplan nach Artikel 10 den wirtschaftlichen, technologischen und didaktischen Entwicklungen laufend, mindestens aber alle 5 Jahre an. Dabei trägt sie allfälligen neuen organisatorischen Aspekten der beruflichen Grundbildung Rechnung. Die Anpassungen bedürfen der Zustimmung der Vertreterinnen und Vertreter des Bundes und der Kantone (nach Absatz 1 Buchstabe f).
-- b. Sie beantragt dem BBT Änderungen dieser Verordnung, sofern die beobachteten Entwicklungen Regelungen dieser Verordnung, namentlich die Kompetenzen nach den Artikeln 4–6, betreffen.
+- a. Sie überprüft die Bildungsverordnung und den Bildungsplan laufend, mindestens aber alle fünf Jahre, auf wirtschaftliche, technologische, ökologische und didaktische Entwicklungen; dabei berücksichtigt sie allfällige neue organisatorische Aspekte der beruflichen Grundbildung.
+- b. Sie ersucht die zuständige Organisation der Arbeitswelt, dem SBFI Änderungen der Verordnung zu beantragen, sofern die beobachteten Entwicklungen eine Änderung der Verordnung erfordern.
+- c. Sie stellt der zuständigen Organisation der Arbeitswelt Antrag auf Anpassung des Bildungsplans, sofern die beobachteten Entwicklungen eine Anpassung des Bildungsplans erfordern.
+- d. Sie nimmt Stellung zu den Instrumenten für die Validierung von Bildungsleistungen.
+- e. Sie nimmt Stellung zu Instrumenten zur Förderung der Qualität der beruflichen Grundbildung, insbesondere zu den Ausführungsbestimmungen über die Qualifikationsverfahren.
 
 # 11. Abschnitt: Schlussbestimmungen
 
@@ -288,8 +288,8 @@ Die Kommission hat folgende Aufgaben:
 
 Es werden aufgehoben:
 
-- a. das Reglement vom 12. Juni 1992[^7] (Änderung vom 3. September 1996) über die Ausbildung und die Lehrabschlussprüfung der Kosmetikerinnen und Kosmetiker;
-- b. der Lehrplan vom 12. Juni 1992[^8] für den beruflichen Unterricht der Kosmetikerinnen und Kosmetiker.
+- a. das Reglement vom 12. Juni 1992[^21] (Änderung vom 3. September 1996) über die Ausbildung und die Lehrabschlussprüfung der Kosmetikerinnen und Kosmetiker;
+- b. der Lehrplan vom 12. Juni 1992[^22] für den beruflichen Unterricht der Kosmetikerinnen und Kosmetiker.
 
 <sup>2</sup> Die Genehmigung des Reglements vom 1. Oktober 1987 über die Einführungskurse für Kosmetikerinnen und Kosmetiker wird widerrufen.
 
@@ -299,17 +299,38 @@ Es werden aufgehoben:
 
 <sup>2</sup> Wer die Lehrabschlussprüfung für Kosmetikerin oder Kosmetiker bis zum 31. Dezember 2011 wiederholt, kann verlangen, nach bisherigem Recht beurteilt zu werden.
 
+###### Art. 24a[^23] Übergangsbestimmungen zur Änderung vom 18. Oktober 2016
+
+<sup>1</sup> Lernende, die ihre Bildung als Kosmetikerin oder Kosmetiker vor dem Inkrafttreten der Änderung vom 18. Oktober 2016 begonnen haben, schliessen sie nach bisherigem Recht ab.
+
+<sup>2</sup> Wer die Abschlussprüfung für Kosmetikerin oder Kosmetiker bis zum 31. Dezember 2021 wiederholt, kann verlangen, nach bisherigem Recht beurteilt zu werden.
+
 ###### Art. 25 Inkrafttreten
 
 <sup>1</sup> Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
 <sup>2</sup> Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 16–21) treten am 1. Januar 2010 in Kraft.
 
-[^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
-[^2]: SR 412.10
-[^3]: SR 412.101
-[^4]: SR 412.101.241
-[^5]: SR 412.101.241
-[^6]: SR 172.31
-[^7]: BBl 1996 V 147
-[^8]: BBl 1992 V 879
+[^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
+[^2]: Fassung gemäss Ziff. I der V des SBFI vom 18. Okt. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3647).
+[^3]: SR 412.10
+[^4]: SR 412.101
+[^5]: Fassung gemäss Ziff. I der V des SBFI vom 18. Okt. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3647).
+[^6]: SR 412.101.241
+[^7]: Fassung gemäss Ziff. I der V des SBFI vom 18. Okt. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3647).
+[^8]: Fassung gemäss Ziff. I der V des SBFI vom 18. Okt. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3647).
+[^9]: Fassung gemäss Ziff. I der V des SBFI vom 18. Okt. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3647).
+[^10]: Fassung gemäss Ziff. I der V des SBFI vom 18. Okt. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3647).
+[^11]: Fassung gemäss Ziff. I der V des SBFI vom 18. Okt. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3647).
+[^12]: Fassung gemäss Ziff. I der V des SBFI vom 18. Okt. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3647).
+[^13]: Eingefügt durch Ziff. I der V des SBFI vom 18. Okt. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3647).
+[^14]: Fassung gemäss Ziff. I der V des SBFI vom 18. Okt. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3647).
+[^15]: Aufgehoben durch Ziff. I der V des SBFI vom 18. Okt. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 3647).
+[^16]: SR 412.101.241
+[^17]: Aufgehoben durch Ziff. I der V des SBFI vom 18. Okt. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 3647).
+[^18]: Fassung gemäss Ziff. I der V des SBFI vom 18. Okt. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3647).
+[^19]: Fassung gemäss Ziff. I der V des SBFI vom 18. Okt. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3647).
+[^20]: Fassung gemäss Ziff. I der V des SBFI vom 18. Okt. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3647).
+[^21]: BBl 1996 V 147
+[^22]: BBl 1992 V 879
+[^23]: Eingefügt durch Ziff. I der V des SBFI vom 18. Okt. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3647).
