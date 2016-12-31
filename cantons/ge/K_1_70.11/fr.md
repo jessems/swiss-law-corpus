@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.11"
 title: "Règlement instituant une commission cantonale de protection contre le bruit"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/174265/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/174266/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31314"
 format: "pdf"
 ---
@@ -50,9 +50,9 @@ f) d'un représentant d'une association de quartier;
 g) du directeur du service spécialisé chargé de la protection contre le bruit;
 h) du médecin cantonal;
 i) du chef des opérations de la police cantonale. (4)
-2 La commission requiert l'avis d'experts selon les sujets traités, en particulier issus de la direction générale des transports (5), de la direction générale du génie civil, du service du
-commerce, de la Société des cafetiers, restaurateurs et hôteliers de Genève, du Grand Conseil de la nuit, de la Fédération des artisans, commerçants et entrepreneurs de Genève et
-de la Fondation genevoise pour l'animation socioculturelle. (4)
+2 La commission requiert l'avis d'experts selon les sujets traités, en particulier issus de la direction générale des transports (5), de la direction générale du génie civil, du service de
+police du commerce et de lutte contre le travail au noir (6), de la Société des cafetiers, restaurateurs et hôteliers de Genève, du Grand Conseil de la nuit, de la Fédération des artisans,
+commerçants et entrepreneurs de Genève et de la Fondation genevoise pour l'animation socioculturelle.(4)
 3 La commission est présidée par le conseiller d'Etat chargé du département, ou par son remplaçant. (4)
 4 Le secrétariat de la commission est assuré par le département.
 Art. 4 (4) Nomination et durée du mandat
@@ -87,12 +87,14 @@ Entrée en vigueur
 18.05.2010
 11.09.2013
 15.05.2014
+01.01.2017
 
 28.02.2006
 01.06.2010
 18.05.2010
 18.09.2013
 15.05.2014
+01.01.2017
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1)
@@ -100,3 +102,4 @@ Modifications :
 3. n.t. : rectification selon 7C/1, B 2 05 (1)
 4. n. : cons.; n.t. : 2, 3/1, 3/2, 3/3, 4
 5. n.t. : rectification selon 7C/1, B 2 05 (3/2)
+6. n.t. : rectification selon 7C/1, B 2 05 (3/2)
