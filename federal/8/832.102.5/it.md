@@ -4,215 +4,119 @@ sr: "832.102.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/337"
 title: "Ordinanza del 20 giugno 2014 sulla definizione e l'adeguamento delle strutture tariffali nell'assicurazione malattie"
 lang: "it"
-version: "2016-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/337/20161001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-337-20161001-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/337/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-337-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordinanza
-sull’adeguamento delle strutture tariffali
-nell’assicurazione malattie
+sulla definizione e l’adeguamento
+delle strutture tariffali nell’assicurazione malattie1
 
 832.102.5
 
-del 20 giugno 2014 (Stato 1° ottobre 2016)
+del 20 giugno 2014 (Stato 1° gennaio 2017)
 
 Il Consiglio federale svizzero,
-visto l’articolo 43 capoverso 5bis della legge federale del 18 marzo 19941
-sull’assicurazione malattie (LAMal),
+visto l’articolo 43 capoversi 5 e 5bis della legge federale del 18 marzo 19942
+sull’assicurazione malattie (LAMal),3
 ordina:
 
-Art. 1
+Art. 14
 
 Oggetto
 
-La presente ordinanza disciplina l’adeguamento delle strutture tariffali di cui all’articolo 43 capoverso 5 primo periodo LAMal, che sono state approvate secondo l’articolo 46 capoverso 4 LAMal.
-Art. 2
-
-Struttura tariffale per prestazioni mediche
-
-Nella struttura tariffale per prestazioni mediche (TARMED), versione 1.08, approvata dal Consiglio federale il 15 giugno 20122, gli adeguamenti sono effettuati
-secondo l’allegato.
-Art. 2a3
+La presente ordinanza disciplina la definizione delle strutture tariffali secondo l’articolo 43 capoverso 5 secondo periodo LAMal e l’adeguamento delle strutture tariffali
+secondo l’articolo 43 capoverso 5 primo periodo LAMal che sono state approvate
+secondo l’articolo 46 capoverso 4 LAMal.
+Art. 25
+Art. 2a6
 
 Struttura tariffale per le prestazioni di fisioterapia
 
 La struttura tariffale per le prestazioni di fisioterapia è definita nell’allegato 2.
-Art. 3
+Art. 37
 
 Informazioni e dati
 
-Su richiesta, i partner tariffali devono trasmettere gratuitamente al Dipartimento
+1 Su richiesta, i partner tariffali devono trasmettere gratuitamente al Dipartimento
+
 federale dell’interno tutte le informazioni e tutti i dati necessari per valutare gli
-effetti degli adeguamenti delle strutture tariffali.
+effetti della definizione o degli adeguamenti delle strutture tariffali.
+2 Le informazioni e i dati trasmessi mostrano in particolare:
+
+RU 2014 1883
+1
+Nuovo testo giusta il n. I dell’O del 23 nov. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4635).
+2
+RS 832.10
+3
+Nuovo testo giusta il n. I dell’O del 23 nov. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4635).
+4
+Nuovo testo giusta il n. I dell’O del 23 nov. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4635).
+5
+Abrogato dal n. I dell’O del 23 nov. 2016, con effetto dal 1° gen. 2017 sino al 31 dic.
+2017 (RU 2016 4635).
+6
+Introdotto dal n. I dell’O del 23 nov. 2016, in vigore dal 1° ott. 2016 con effetto sino al
+31 dic. 2017 (RU 2016 4635).
+7
+Nuovo testo giusta il n. I dell’O del 23 nov. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4635).
+
+1
+
+832.102.5
+
+Assicurazione contro le malattie e gli infortuni
+
+a.
+
+l’evoluzione globale del volume del punto di tariffa della struttura tariffale
+corrispondente;
+
+b.
+
+l’evoluzione del volume del punto di tariffa di tutte le posizioni di prestazioni nella struttura tariffale;
+
+c.
+
+gli spostamenti del volume del punto di tariffa conteggiato nella struttura
+tariffale;
+
+d.
+
+l’interpretazione delle evoluzioni riscontrate dal punto di vista del partner
+tariffale;
+
+e.
+
+i dati concernenti i costi delle posizioni di prestazioni che si trovano in possesso dei partner tariffali o dell’organizzazione che hanno istituito per la
+manutenzione delle struttura tariffale.
+
 Art. 4
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 2014.
 
-RU 2014 1883
-1
-RS 832.10
 2
-La struttura tariffale TARMED, versione 1.08, è disponibile come versione 1.08.0000 su
-www.tarmedsuisse.ch.
-3
-Introdotto dal n. I dell’O del 23 nov. 2016, in vigore dal 1° ott. 2016 con effetto sino al
-31 dic. 2017 (RU 2016 4635)
-
-1
-
-832.102.5
-
-Assicurazione contro le malattie e gli infortuni
-
-Allegato 14
-(art. 2)
-
-Adeguamenti in TARMED
-1. Nuove posizioni tariffali
-La seguente posizione tariffale è inserita in TARMED, versione 1.08:
-Posizione tariffale 00.0015:
-+ supplemento per prestazioni di medicina di famiglia nello studio medico
-Valore intrinseco quantitativo
-Valore intrinseco qualitativo
-
-FMH 5
-Medici con uno dei seguenti titoli federali di
-perfezionamento: «medicina interna generale»,
-«pediatria», «medico generico» (incl. titolari
-di un doppio titolo)
-Sala visita
-–
-10 punti
-
-Unità funzionale
-Classe di rischio anestesiologico
-Prestazioni mediche (PM)
-(assistenza compresa)
-Assistenza
-–
-Numero di assistenti
-–
-Prestazione in senso più stretto
-–
-Preparazione e ripristino
-–
-Rapporto
-–
-Tempo medico supplementare legato –
-alla prestazione
-Prestazioni tecniche (PT)
-–
-Tempo di occupazione del locale
-–
-Tempo di attesa
-–
-Sesso
-–
-Tipo di prestazione
-Prestazione supplementare alla prestazione
-00.0010
-Genere trattamento
-–
-Fattore di supplemento, di riduzione 1.00
-PM
-Fattore di supplemento, di riduzione –
-PT
-
-4
-
-2
-
-Originario all.
 
 Adeguamento delle strutture tariffali nell’assicurazione malattie. O
 
-Interpretazione medica
-
-Interpretazione tecnica
-Età
-Quantità
-Lato
-Legge
-
 832.102.5
+Allegato 18
+(art. 2)
 
-Può essere fatturata solamente se in relazione
-con la fornitura di prestazioni di medicina di
-famiglia.
-Non può essere fatturata dai servizi ambulatoriali degli ospedali
-–
-–
-Max. 1 volta al giorno
-–
-Ordinanza sull’adeguamento delle strutture
-tariffali nell’assicurazione malattie
-
-2. Posizioni tariffali adeguate
-Per le posizioni tariffali dei capitoli sottostanti della struttura tariffale TARMED,
-versione 1.08, i punti per le prestazioni tecniche fornite (PT) sono ridotti del 8,5 per
-cento (arrotondamento commerciale a due cifre dopo la virgola):
-–
-
-4
-
-Pelle, parti molli
-
-–
-
-5
-
-Sistema nervoso centrale e periferico
-
-–
+Adeguamenti in TARMED
 
 8
 
-Occhio
-
-–
-
-15 Diagnostica e terapia non chirurgica delle vie respiratorie inferiori
-inclusa la diagnostica del sonno
-
-–
-
-17 Diagnostica e terapia non chirurgica di cuore e vasi
-
-–
-
-19 Diagnostica e terapia non chirurgica del tratto gastrointestinale
-
-–
-
-21 Diagnostica e terapia dei reni e delle vie urinarie così come degli organi
-genitali maschili
-
-–
-
-24 Diagnostica e terapia dell’apparato locomotore
-
-–
-
-31 Medicina nucleare
-
-–
-
-32 Radiooncologia, radioterapia
-
-–
-
-35 Sala operatoria (SO), sala risveglio, clinica di giorno
-
-–
-
-37 Patologia clinica (autopsia, istologia, citologia) e medicina legale
-
-–
-
-39 Procedimento di formazione d’immagini
+Originario all. Abrogato dal n. II cpv. 2 dell’O del 23 nov. 2016, con effetto dal 1° gen.
+2017 sino al 31 dic. 2017 (RU 2016 4635).
 
 3
 
@@ -220,12 +124,13 @@ genitali maschili
 
 Assicurazione contro le malattie e gli infortuni
 
-Allegato 25
+Allegato 29
 (art. 2a)
 
-Struttura tariffale per le prestazioni di fisioterapia
+Struttura tariffale per le prestazioni di fisioterapia10
 
-5
+9
+10
 
 4
 
