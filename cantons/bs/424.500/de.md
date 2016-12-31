@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "424.500"
 title: "Verordnung betreffend den Passerelle-Lehrgang und die Ergänzungsprüfungen für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses zu den universitären Hochschulen"
 lang: "de"
-version: "2014-01-12"
-source: "https://www.lexfind.ch/tolv/14002/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/14004/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3381"
 format: "pdf"
 ---
@@ -18,9 +18,10 @@ Ergänzungsprüfungen für die Zulassung von Inhaberinnen
 und Inhabern eines eidgenössischen
 Berufsmaturitätszeugnisses zu den universitären Hochschulen
 (Passerelleverordnung)
-Vom 21. Juni 2011 (Stand 12. Januar 2014)
+Vom 21. Juni 2011 (Stand 1. Januar 2017)
 Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf das Reglement über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses zu den universitären Hochschulen der
+gestützt auf das Reglement über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen
+Berufsmaturitätszeugnisses zu den universitären Hochschulen der
 Schweizerischen Konferenz der kantonalen Erziehungsdirektoren
 (EDK) vom 17. März 2011 1) und auf § 74 des Schulgesetzes vom 4.
 April 1929 2), auf Antrag des Erziehungsrats,
@@ -89,7 +90,8 @@ Die Fachlehrpersonen nehmen als Examinierende die Ergänzungsprüfungen ab und l
 Die Fachlehrpersonen sind Lehrkräfte, die an baselstädtischen oder
 basellandschaftlichen Gymnasien unterrichten.
 3
-Expertinnen und Experten sind die von der Kantonalen Maturitätskommission Basel-Stadt (KMK) zugelassenen Personen.
+Die Expertinnen und Experten werden durch die Prüfungsleitung
+bestimmt. 3)
 4
 Die Expertinnen und Experten begutachten die im Rahmen der
 schriftlichen Prüfungen abgelegten Prüfungsarbeiten und überwachen
@@ -115,14 +117,18 @@ Die Schulleiterin oder der Schulleiter und eine Vertretung der Lehrerschaft des 
 des Passerelle-Lehrgangs behandelt werden.
 1
 
-§ 7.
-1
+§ 7. 4)
+
+3)
+4)
+
+2
 
 Maturitätskommission
 
-Die KMK koordiniert und beaufsichtigt die Ergänzungsprüfungen.
-
-2
+Fassung vom 18. Oktober 2016, wirksam seit 1. Januar 2017 (KB 22.10.2016)
+Aufgehoben am 18. Oktober 2016, wirksam seit 1. Januar 2017 (KB
+22.10.2016)
 
 Passarelleverordnung
 
@@ -171,8 +177,9 @@ für den Besuch des Passerelle-Lehrgangs obligatorisch.
 Ergänzungsprüfungen
 
 Prüfungsfächer und -inhalte, Prüfungsart und Bestehensnormen richten sich nach dem Reglement über die Ergänzungsprüfungen für die
-Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses zu den universitären Hochschulen der EDK
-vom 17. März 2011.
+Zulassung von Inhaberinnen und Inhabern eines eidgenössischen
+Berufsmaturitätszeugnisses zu den universitären Hochschulen der
+EDK vom 17. März 2011.
 1
 
 § 13.
@@ -183,7 +190,7 @@ Zu den Ergänzungsprüfungen am GKG werden Studierende zugelassen, welche den ga
 und den Unterricht regelmässig besucht haben.
 1
 
-§ 14. 3)
+§ 14. 5)
 
 Wiederholung der Ergänzungsprüfungen
 
@@ -191,7 +198,7 @@ Ergänzungsprüfungen können einmal wiederholt werden. Prüfungen
 in Fächern, in denen beim ersten Versuch mindestens die Note 5 erreicht wurde, müssen nicht wiederholt werden.
 1
 
-3)
+5)
 
 § 14 in der Fassung des RRB vom 7. 1. 2014 (wirksam seit 12. 1. 2014).
 
