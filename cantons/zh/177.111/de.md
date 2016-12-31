@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.111"
 title: "Vollzugsverordnung zum Personalgesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://zh.odat.ch/cc/177.111-091.html"
+version: "2017-01-01"
+source: "https://zh.odat.ch/cc/177.111-095.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21707"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -434,15 +434,15 @@ Wo diese Verordnung auf Lohnklassen abstellt, ist die persönliche Lohnklasse de
 
 <sup>2</sup> Der Regierungsrat und die obersten kantonalen Gerichte können nach übereinstimmenden Grundsätzen Richtlinien zur Festlegung des Anfangslohnes erlassen.
 
-###### § 37 Termine für Individuelle Lohnerhöhungen, Rückstufungen und Zulagen
+###### § 37[^15] Termine für Individuelle Lohnerhöhungen, Rückstufungen und Zulagen
 
-<sup>1</sup> Ordentliche Termine für Individuelle Lohnerhöhungen[^6] sind der 1. Januar und der 1. Juli.
+<sup>1</sup> Ordentlicher Termin für Individuelle Lohnerhöhungen ist der 1. April.
 
-<sup>2</sup> Individuelle Lohnerhöhungen[^6] als Anerkennung für den Erwerb eines besondern Fachausweises oder den Abschluss einer beruflichen Weiterbildung, an der ein hohes dienstliches Interesse besteht, können ausnahmsweise auch ausserhalb der ordentlichen Termine auf Beginn eines Monats vorgenommen werden.[^5]
+<sup>2</sup> Individuelle Lohnerhöhungen als Anerkennung für den Erwerb eines besonderen Fachausweises oder den Abschluss einer beruflichen Weiterbildung, an der ein hohes dienstliches Interesse besteht, können ausnahmsweise auch ausserhalb des ordentlichen Termins auf Beginn eines Monats vorgenommen werden.
 
 <sup>3</sup> Rückstufungen im Sinne der Personalverordnung[^4] sind unter Berücksichtigung der Kündigungsfrist jederzeit zulässig.[^5]
 
-<sup>4</sup> Zulagen für besondere Dienstleistungen, Funktionszulagen, Einmalzulagen und Anreize gemäss der Personalverordnung[^4] sind nicht an die Termine für Individuelle Lohnerhöhungen[^6] gebunden.
+<sup>4</sup> Zulagen für besondere Dienstleistungen, Funktionszulagen, Einmalzulagen und Anreize gemäss der Personalverordnung[^4] sind nicht an den Termin für Individuelle Lohnerhöhungen gebunden.
 
 ###### § 38[^6] Ergänzende Bestimmungen
 
@@ -492,13 +492,13 @@ Die Finanzdirektion setzt im Rahmen ortsüblicher Mietzinse die Entschädigung f
 
 <sup>3</sup> Anstelle einer Einmalzulage gemäss § 26 Abs. 3 der Personalverordnung[^4] kann bezahlter Urlaub bis zu zehn Tagen gewährt oder ein Naturalgeschenk bis zu einem Wert von Fr. 500 ausgerichtet werden. Urlaub ist zu gewähren, sofern die oder der Angestellte dies wünscht und der Betrieb es zulässt.
 
-<sup>4</sup> Für Einmalzulagen werden 0,2 bis 0,4% der Lohnsumme budgetiert.
+<sup>4</sup> Für Einmalzulagen können bis 0,4% der Lohnsumme budgetiert werden. Budgetiert der Regierungsrat keinen prozentualen Anteil für Einmalzulagen, kann der Anteil für Individuelle Lohnerhöhungen auch für Einmalzulagen verwendet werden.[^15]
 
 ###### § 45 Dienstaltersgeschenk – a. Bemessung
 
 <sup>1</sup> Das Dienstaltersgeschenk wird nach dem Grundlohn zuzüglich Teuerungszulage und ständige Zulagen mit Lohncharakter, jedoch ohne Familienzulage[^14], berechnet.
 
-<sup>2</sup> Das Dienstaltersgeschenk entspricht einem Achtzehntel, für 25 Dienstjahre einem Zwölftel und für 40 Dienstjahre einem Neuntel des Jahresgrundlohnes.[^15]
+<sup>2</sup> Das Dienstaltersgeschenk entspricht einem Achtzehntel, für 25 Dienstjahre einem Zwölftel und für 40 Dienstjahre einem Neuntel des Jahresgrundlohnes.[^16]
 
 ###### § 46 b. Unterschiedlicher Beschäftigungsgrad, Sonderfälle
 
@@ -519,11 +519,11 @@ Die Finanzdirektion setzt im Rahmen ortsüblicher Mietzinse die Entschädigung f
 - c. 45%, wenn mehr als zwei, aber höchstens drei,
 - d. 30%, wenn mehr als drei, aber höchstens vier Dienstjahre fehlen.
 
-<sup>2</sup> ...[^16]
+<sup>2</sup> ...[^17]
 
 ###### § 48 d. Bezug als Urlaub
 
-1 ... 18
+<sup>1</sup> . . .[^17]
 
 <sup>2</sup> Der Urlaub kann in Abschnitte unterteilt oder tageweise oder in anderer geeigneter Form bezogen werden. Er kann bis zwei Jahre nach Fälligkeit bezogen werden. Das Amt, Gericht oder Notariat kann einen Aufschub bis zu einem weiteren Jahr gewähren.
 
@@ -563,9 +563,9 @@ Kein Anspruch auf den 13. Monatslohn besteht auf:
 
 Sonderfälle werden für das Personal der Verwaltung von der vorgesetzten Direktion des Regierungsrates im Einvernehmen mit dem Personalamt, für das Personal der Rechtspflege durch das zuständige oberste kantonale Gericht oder dessen Verwaltungskommission geregelt.
 
-## D. Kommissionen und Nebenämter[^17]
+## D. Kommissionen und Nebenämter[^18]
 
-###### § 54[^18]
+###### § 54[^19]
 
 ###### § 55 Taggelder, Sitzungsgelder, Spesen
 
@@ -595,7 +595,7 @@ Die Teuerungszulage wird ausgerichtet auf
 
 ###### § 57 Periodische Anpassung, besondere Vereinbarung, Zweifelsfälle
 
-<sup>1</sup> Der Regierungsrat passt periodisch der Teuerung an a.[^17] die Vergütungen für die Tätigkeit in Kommissionen und Nebenämtern,
+<sup>1</sup> Der Regierungsrat passt periodisch der Teuerung an a.[^18] die Vergütungen für die Tätigkeit in Kommissionen und Nebenämtern,
 
 - b. den Ersatz von Barauslagen,
 - c. Vergütungen für Nacht-, Sonntags-, Schicht- und Pikettdienst.
@@ -610,7 +610,7 @@ Die Teuerungszulage wird ausgerichtet auf
 
 Die Zulage wird bei Dienstaussetzung wegen Krankheit oder Unfall auch dann ausgerichtet, wenn das jährliche Erwerbseinkommen durch Lohnkürzung oder durch Anrechnung der Taggelder unter die Mindesthöhe gemäss dem massgebenden Bundesrecht und dem kantonalen Einführungsrecht fällt.
 
-§§ 59–62.[^19]
+§§ 59–62.[^20]
 
 ###### § 63 Zuständigkeit, Zweifelsfälle
 
@@ -618,9 +618,9 @@ Die Zulage wird bei Dienstaussetzung wegen Krankheit oder Unfall auch dann ausge
 
 <sup>2</sup> Zweifelsfälle über den Anspruch auf die Zulage, über deren Berechnung oder Ausrichtung werden im Einvernehmen mit dem Personalamt entschieden.[^14]
 
-<sup>3</sup> ...[^19]
+<sup>3</sup> ...[^20]
 
-<sup>4</sup> ...[^19]
+<sup>4</sup> ...[^20]
 
 # V. Ersatz der dienstlichen Auslagen, Sachschaden
 
@@ -658,7 +658,7 @@ Die Zulage wird bei Dienstaussetzung wegen Krankheit oder Unfall auch dann ausge
 
 <sup>2</sup> Die Kosten für den Gebrauch eines privaten Fahrzeuges werden nur vergütet, wenn durch dessen Benützung eine wesentliche Zeit- oder Kostenersparnis erzielt wird oder die Verwendung der öffentlichen Verkehrsmittel unzumutbar ist oder solche nicht zur Verfügung stehen.
 
-<sup>3</sup> Die Kilometerentschädigung beträgt für die Benützung eines[^20]
+<sup>3</sup> Die Kilometerentschädigung beträgt für die Benützung eines[^21]
 
 | Autos: | 70 Rp. |
 |---|---|
@@ -744,14 +744,14 @@ Als Lohn im Sinne der Bestimmungen des VI. Abschnitts gelten der Grundlohn zuzü
 
 ## A. Ferien
 
-###### § 79[^5] Ferienanspruch
+*Ferienanspruch*
 
-<sup>1</sup> Den voll- und teilzeitbeschäftigten Angestellten steht im Kalenderjahr folgender Ferienanspruch zu:
-
-| Bis und mit dem Kalenderjahr, in dem sie das 20. Altersjahr vollenden, sowie als Lehrling | 5 Wochen |
+| § 79.<sup>[^5]</sup> <sup>1</sup>Den voll- und teilzeitbeschäftigten Angestellten steht Kalenderjahr folgender Ferienanspruch zu: Bis und mit dem Kalenderjahr, in dem sie das 20. Altersjahr vollenden, sowie als Lehrling | im 5 Wochen |
 |---|---|
 | Vom Beginn des Kalenderjahres an, in dem sie das 21. Altersjahr vollenden | 4 Wochen |
+
 | Vom Beginn des Kalenderjahres an, in dem sie das 50. Altersjahr vollenden | 5 Wochen |
+|---|---|
 | Vom Beginn des Kalenderjahres an, in dem sie das 60. Altersjahr vollenden | 6 Wochen |
 
 <sup>2</sup> Im Eintritts- und Austrittsjahr werden die Ferien im Verhältnis zur Dauer des Arbeitsverhältnisses im betreffenden Kalenderjahr gewährt. Der Anspruch wird auf halbe Tage aufgerundet. Für zu viel bezogene Ferientage im Austrittsjahr bleibt eine Lohnrückforderung vorbehalten.
@@ -805,24 +805,24 @@ Als Lohn im Sinne der Bestimmungen des VI. Abschnitts gelten der Grundlohn zuzü
 
 ###### § 85 Bezahlter Urlaub – a. Familiäre Ereignisse
 
-<sup>1</sup> Die Bestimmungen für Ereignisse im Zusammenhang mit Eltern, Kindern oder Geschwistern gelten auch für Stief- und Pflegeverhältnisse und für die Kinder der eingetragenen Partnerin oder des eingetragenen Partners, solche im Zusammenhang mit der Ehegattin bzw. dem Ehegatten auch für die Lebenspartnerin oder den Lebenspartner und die eingetragene Partnerin oder den eingetragenen Partner.[^21]
+<sup>1</sup> Die Bestimmungen für Ereignisse im Zusammenhang mit Eltern, Kindern oder Geschwistern gelten auch für Stief- und Pflegeverhältnisse und für die Kinder der eingetragenen Partnerin oder des eingetragenen Partners, solche im Zusammenhang mit der Ehegattin bzw. dem Ehegatten auch für die Lebenspartnerin oder den Lebenspartner und die eingetragene Partnerin oder den eingetragenen Partner.[^22]
 
 <sup>2</sup> Zur Familie gemäss Abs. 3 werden diejenigen Personen gezählt, die zueinander in einem Verhältnis nach Abs. 1 stehen.
 
-<sup>3</sup> Für familiäre Ereignisse wird wie folgt Urlaub gewährt: Ereignis Urlaub
-
-- a. Eigene Hochzeit oder Eintragung 3 Arbeitstage der eigenen Partnerschaft
-
-| Ereignis | Urlaub |
+| <sup>3</sup>Für familiäre Ereignisse Ereignis | wird wie folgt Urlaub gewährt: Urlaub |
 |---|---|
-| b. Hochzeit oder Eintragung der 1 Arbeitstag Partnerschaft eines eigenen Kindes, von Geschwistern, Vater oder Mutter |  |
-| c.<sup>[^22]</sup> Geburt eines eigenen Kindes | 5 Arbeitstage für den Vater im 1. Lebensjahr des Kindes |
-| d.<sup>[^22]</sup> Aufnahme eines Kindes in ein unentgeltliches dauerhaftes Pflegeverhältnis | 5 Arbeitstage für den Vater und die Mutter in den ersten zwei Monaten seit Aufnahme des Kindes |
+| a. Eigene Hochzeit oder Eintragung der eigenen Partnerschaft | 3 Arbeitstage |
+| b. Hochzeit oder Eintragung der Partnerschaft eines eigenen Kindes, von Geschwistern, Vater oder Mutter | 1 Arbeitstag |
+| c.<sup>[^23]</sup> Geburt eines eigenen Kindes | 5 Arbeitstage für den Vater im 1. Lebensjahr des Kindes |
+| d.<sup>[^23]</sup> Aufnahme eines Kindes in ein unentgeltliches dauerhaftes Pflegeverhältnis | 5 Arbeitstage für den Vater und die Mutter in den ersten zwei Monaten seit Aufnahme des Kindes |
 | e. Krankheit oder Unfall in der Familie – wenn andere Hilfe fehlt | die notwendige Zeit, höchstens 2 Arbeitstage pro Ereignis |
 | – bei Familien mit eigenen Kleinkindern oder Kindern höchstens im schulpflichtigen Alter – wenn ein Familienmitglied im Sterben liegt | die notwendige Zeit, 5 Arbeitstage pro Ereignis 2 Arbeitstage |
 | f. Tod der Ehegattin oder des Ehegatten, der eingetragenen Partnerin oder des eingetragenen Partners, eines Kindes oder der Eltern | 3 Arbeitstage |
 | g. Tod der Schwiegereltern, von Schwiegertöchtern, Schwiegersöhnen und Geschwistern | 2 Arbeitstage |
 | h. Tod von Grosseltern, Ehegatten oder eingetragenen Partnerinnen und Partnern von Geschwistern, Geschwistern der Ehegattin, des Ehegatten, der eingetragenen Partnerin oder des eingetragenen Partners, Enkeln, Tanten oder Onkeln | 1 Arbeitstag, im Falle der Erledigung von Formali-täten im Zusammenhang mit dem Todesfall 2 Arbeitstage |
+
+| Ereignis | Urlaub |
+|---|---|
 | i. Tod anderer Verwandter oder von Dritten | die notwendige Zeit zur Teilnahme an der Beerdigung, höchstens 1 Arbeitstag |
 
 ###### § 86 b. Persönliche Angelegenheiten
@@ -876,7 +876,7 @@ Für Einsätze im Rahmen friedenserhaltender Aktionen und Guter Dienste des Bund
 
 <sup>2</sup> Die Direktionen, das zuständige oberste kantonale Gericht und das Notariatsinspektorat können im Einzelfall für weitere Ereignisse, wie zur Erholung im Anschluss an eine schwere Krankheit oder einen Unfall, sowie in Zweifelsfällen bezahlten Urlaub gewähren.[^5]
 
-<sup>3</sup> ...[^23]
+<sup>3</sup> ...[^24]
 
 ###### § 92 Unbezahlter Urlaub
 
@@ -884,7 +884,7 @@ Für Einsätze im Rahmen friedenserhaltender Aktionen und Guter Dienste des Bund
 
 <sup>2</sup> Die Direktionen, das zuständige oberste kantonale Gericht oder die von ihnen ermächtigten Amtsstellen sind zuständig für die Gewährung von unbezahltem Urlaub.
 
-<sup>3</sup> ...[^23]
+<sup>3</sup> ...[^24]
 
 ###### § 93 Abordnung
 
@@ -942,7 +942,7 @@ Bei der Begründung eines Pflegekind-Verhältnisses im Hinblick auf eine später
 
 ###### § 99 Lohnfortzahlung
 
-<sup>1</sup> Dienstaussetzungen wegen Krankheit und Unfalls im Sinne des Bundesgesetzes über die Unfallversicherung[^24] werden hinsichtlich der Lohnzahlung gleich behandelt.
+<sup>1</sup> Dienstaussetzungen wegen Krankheit und Unfalls im Sinne des Bundesgesetzes über die Unfallversicherung[^25] werden hinsichtlich der Lohnzahlung gleich behandelt.
 
 <sup>2</sup> Bei ganzer oder teilweiser Arbeitsunfähigkeit wird der Lohn wie folgt ausgerichtet:[^5]
 
@@ -967,7 +967,7 @@ Bei der Begründung eines Pflegekind-Verhältnisses im Hinblick auf eine später
 
 <sup>4</sup> Die Direktionen, die obersten kantonalen Gerichte oder die von ihnen ermächtigten Amtsstellen können jederzeit eine dienstrechtliche vertrauensärztliche Untersuchung anordnen.
 
-###### § 100a[^25] Fallbegleitung
+###### § 100a[^26] Fallbegleitung
 
 <sup>1</sup> Die Vorgesetzten oder die Personaldienste halten Kontakt mit den kranken oder verunfallten Angestellten.
 
@@ -1057,7 +1057,7 @@ Bei der Begründung eines Pflegekind-Verhältnisses im Hinblick auf eine später
 
 ###### § 108 Grundsätze
 
-<sup>1</sup> Bei Arbeitsunfähigkeit wegen Berufsunfalls und Berufskrankheit im Sinne des Bundesgesetzes über die Unfallversicherung[^24] wird den Angestellten während zwölf Monaten der volle Lohn ausgerichtet. Wiederholte Dienstaussetzungen wegen Berufsunfalls werden für die Lohnzahlung nicht zusammengezählt.
+<sup>1</sup> Bei Arbeitsunfähigkeit wegen Berufsunfalls und Berufskrankheit im Sinne des Bundesgesetzes über die Unfallversicherung[^25] wird den Angestellten während zwölf Monaten der volle Lohn ausgerichtet. Wiederholte Dienstaussetzungen wegen Berufsunfalls werden für die Lohnzahlung nicht zusammengezählt.
 
 <sup>2</sup> Vom dreizehnten Monat an wird der Lohn bis zur Wiederaufnahme der Arbeit oder bis zur Auflösung des Arbeitsverhältnisses wegen Invalidität auf 80% reduziert.
 
@@ -1071,7 +1071,7 @@ Bei der Begründung eines Pflegekind-Verhältnisses im Hinblick auf eine später
 
 ###### § 110 Nicht obligatorisch versicherte Personen
 
-Bei Berufsunfällen von Angestellten und Mitgliedern von Behörden im Nebenamt, die nicht nach dem Bundesgesetz über die Unfallversicherung[^24] versichert sind, erbringt der Staat die dort vorgesehenen Leistungen, wenn der Nebenerwerb beim Staat nicht durch die Unfallversicherung aufgrund des Haupterwerbs versichert ist.
+Bei Berufsunfällen von Angestellten und Mitgliedern von Behörden im Nebenamt, die nicht nach dem Bundesgesetz über die Unfallversicherung[^25] versichert sind, erbringt der Staat die dort vorgesehenen Leistungen, wenn der Nebenerwerb beim Staat nicht durch die Unfallversicherung aufgrund des Haupterwerbs versichert ist.
 
 ## E. Leistungen im Todesfall
 
@@ -1205,7 +1205,7 @@ Bei bezahlter privater Abwesenheit wird höchstens die vereinbarte Regelarbeitsz
 
 <sup>2</sup> Ist ein Zeitausgleich aus betrieblichen Gründen nicht möglich, wird die Überzeit ausnahmsweise vergütet.
 
-<sup>3</sup> ...[^23]
+<sup>3</sup> ...[^24]
 
 ###### § 127 c. Zeitzuschlag und Vergütung
 
@@ -1246,7 +1246,7 @@ Die Direktionen oder die von ihnen hiezu ermächtigten Ämter können, soweit be
 
 ###### § 132 Vergütung für Nacht-, Sonntags- und Schichtdienst, Zeitgutschrift
 
-<sup>1</sup> Für sich aus dem Arbeitsverhältnis ergebende Arbeitsleistungen in der Nacht zwischen 20.00 und 06.00 Uhr sowie an Samstagen und Sonntagen zwischen 06.00 und 20.00 Uhr wird eine Vergütung von Fr. 5.75 pro Stunde ausgerichtet.[^26]
+<sup>1</sup> Für sich aus dem Arbeitsverhältnis ergebende Arbeitsleistungen in der Nacht zwischen 20.00 und 06.00 Uhr sowie an Samstagen und Sonntagen zwischen 06.00 und 20.00 Uhr wird eine Vergütung von Fr. 5.75 pro Stunde ausgerichtet.[^27]
 
 <sup>2</sup> Die Angestellten erhalten für einen Nachtdienst von mindestens acht Stunden zwischen 20.00 und 06.00 Uhr pro geleistete Stunde eine Zeitgutschrift von 20% zur Kompensation.
 
@@ -1260,7 +1260,7 @@ Die Direktionen oder die von ihnen hiezu ermächtigten Ämter können, soweit be
 
 <sup>2</sup> Pikettdienst ist entweder Präsenzzeit am Arbeitsort oder Bereitschaft ausserhalb desselben.
 
-<sup>3</sup> Pikettdienst gilt nicht als Arbeitszeit, wird jedoch mit Fr. 3.00 pro Stunde Präsenzdienst und mit Fr. 1.75 pro Stunde Bereitschaftsdienst vergütet. Dienstleistungen während der Pikettstellung gelten als angeordnete Überzeit, die auszugleichen oder zu vergüten ist.[^26]
+<sup>3</sup> Pikettdienst gilt nicht als Arbeitszeit, wird jedoch mit Fr. 3.00 pro Stunde Präsenzdienst und mit Fr. 1.75 pro Stunde Bereitschaftsdienst vergütet. Dienstleistungen während der Pikettstellung gelten als angeordnete Überzeit, die auszugleichen oder zu vergüten ist.[^27]
 
 ###### § 134 Besondere Verhältnisse
 
@@ -1438,13 +1438,13 @@ Das Personalamt
 
 # X. Besondere Bestimmungen für einzelne Personalgruppen
 
-## A. Klinisch tätige Assistenz-, Ober- sowie Spitalärztinnen und -ärzte[^27]
+## A. Klinisch tätige Assistenz-, Ober- sowie Spitalärztinnen und -ärzte[^28]
 
 ###### § 153 Arbeitszeit, Präsenzzeit
 
 Der Regierungsrat regelt die Höchstarbeitszeit, die maximale Präsenzzeit sowie die Kompensationsansprüche.
 
-###### § 154[^27] Versicherungen
+###### § 154[^28] Versicherungen
 
 Für die klinisch tätigen Assistenz-, Ober- sowie Spitalärztinnen und -ärzte bleiben besondere Regelungen der Finanzdirektion im Einvernehmen mit den vorgesetzten Direktionen hinsichtlich des Verhältnisses zur Versicherungskasse für das Staatspersonal[^7] vorbehalten.
 
@@ -1546,7 +1546,7 @@ Die Anpassung der bestehenden Personaldossiers an die Bestimmungen gemäss § 22
 
 <sup>1</sup> Diese Verordnung tritt am 1. Juli 1999 in Kraft.
 
-<sup>2</sup> Die nachstehenden Verordnungen, Vollziehungsbestimmungen und Beschlüsse werden auf diesen Zeitpunkt aufgehoben: . . .[^28]
+<sup>2</sup> Die nachstehenden Verordnungen, Vollziehungsbestimmungen und Beschlüsse werden auf diesen Zeitpunkt aufgehoben: . . .[^29]
 
 <sup>3</sup> Frühere Weisungen und Richtlinien der Personalkommission gelten bis zum Erlass sie ersetzender Bestimmungen weiter, sofern sie dem Personalgesetz[^10], der Personalverordnung[^4] und dieser Verordnung nicht widersprechen.
 
@@ -1570,7 +1570,7 @@ Betriebsmitarbeiter/in
 
 Tierpflegergehilfe/-gehilfin
 
-# Klasse 5[^29]
+# Klasse 5[^30]
 
 Betriebsangestellte/r
 
@@ -1592,7 +1592,7 @@ Technische/r Angestellte/r
 
 Tierpflegergehilfe/-gehilfin
 
-# Klasse 6[^29]
+# Klasse 6[^30]
 
 Betriebsangestellte/r
 
@@ -1620,7 +1620,7 @@ Tierpflegergehilfe/-gehilfin
 
 Waldarbeiter/in
 
-# Klasse 7[^29]
+# Klasse 7[^30]
 
 Betriebsangestellte/r
 
@@ -1656,7 +1656,7 @@ Waldarbeiter/in
 
 Weibel/in
 
-# Klasse 8[^29][^3]
+# Klasse 8[^30][^3]
 
 Betriebsangestellte/r
 
@@ -1696,7 +1696,7 @@ Waldarbeiter/in
 
 Weibel/in
 
-# Klasse 9[^29]
+# Klasse 9[^30]
 
 Chauffeur/Chauffeuse
 
@@ -1748,7 +1748,7 @@ Wasserbauarbeiter/in
 
 Weibel/in
 
-# Klasse 10[^29]
+# Klasse 10[^30]
 
 Bibliothekar/in
 
@@ -1806,7 +1806,7 @@ Wasserbauarbeiter/in
 
 Weibel/in
 
-# Klasse 11[^29]
+# Klasse 11[^30]
 
 Bibliothekar/in
 
@@ -1860,7 +1860,7 @@ Verwaltungssekretär/in
 
 Weibel/in
 
-# Klasse 12[^29]
+# Klasse 12[^30]
 
 Aufseher/in
 
@@ -1924,7 +1924,7 @@ Vorarbeiter/in
 
 Weibel/in
 
-# Klasse 13[^29]
+# Klasse 13[^30]
 
 Aspirant des Polizeikorps
 
@@ -1992,7 +1992,7 @@ Verwaltungssekretär/in mbA
 
 Vorarbeiter/in
 
-# Klasse 14[^29]
+# Klasse 14[^30]
 
 Aktivierungsfachfrau/-mann HF
 
@@ -2078,7 +2078,7 @@ Verwaltungssekretär/in mbA
 
 Vorarbeiter/in
 
-# Klasse 15[^29][^3]
+# Klasse 15[^30][^3]
 
 Aktivierungsfachfrau/-mann HF
 
@@ -2172,7 +2172,7 @@ Verwaltungsassistent/in
 
 Verwaltungssekretär/in mbA
 
-# Klasse 16[^29][^30][^31]
+# Klasse 16[^30][^31][^32]
 
 Adjunkt/in
 
@@ -2294,7 +2294,7 @@ Werkstattchef/in
 
 Wissenschaftliche/r Mitarbeiter/in
 
-# Klasse 17[^29][^3][^31]
+# Klasse 17[^30][^3][^32]
 
 Adjunkt/in
 
@@ -2400,7 +2400,7 @@ Wissenschaftliche/r Bibliothekar/in
 
 Wissenschaftliche/r Mitarbeiter/in
 
-# Klasse 18[^29][^3][^31]
+# Klasse 18[^30][^3][^32]
 
 Abteilungschef/in
 
@@ -2498,7 +2498,7 @@ Wissenschaftliche/r Bibliothekar/in
 
 Wissenschaftliche/r Mitarbeiter/in
 
-# Klasse 19[^29][^3][^31]
+# Klasse 19[^30][^3][^32]
 
 Abteilungschef/in
 
@@ -2586,7 +2586,7 @@ Wissenschaftliche/r Bibliothekar/in
 
 Wissenschaftliche/r Mitarbeiter/in
 
-# Klasse 20[^29][^3][^31]
+# Klasse 20[^30][^3][^32]
 
 Abteilungschef/in
 
@@ -2670,7 +2670,7 @@ Wissenschaftliche/r Bibliothekar/in
 
 Wissenschaftliche/r Mitarbeiter/in
 
-# Klasse 21[^29][^3]
+# Klasse 21[^30][^3]
 
 Abteilungschef/in
 
@@ -2742,7 +2742,7 @@ Wissenschaftliche/r Bibliothekar/in mbA
 
 Wissenschaftliche/r Mitarbeiter/in mbA
 
-# Klasse 22[^29][^3]
+# Klasse 22[^30][^3]
 
 Abteilungschef/in
 
@@ -2804,7 +2804,7 @@ Wissenschaftliche/r Bibliothekar/in mbA
 
 Wissenschaftliche/r Mitarbeiter/in mbA
 
-# Klasse 23[^29][^3][^31]
+# Klasse 23[^30][^3][^32]
 
 Abteilungschef/in
 
@@ -2852,7 +2852,7 @@ Wissenschaftliche/r Abteilungsleiter/in
 
 Wissenschaftliche/r Mitarbeiter/in mbA
 
-# Klasse 24[^29][^3]
+# Klasse 24[^30][^3]
 
 Amtschef/in
 
@@ -2890,7 +2890,7 @@ Statthalter/in
 
 Stellvertretende/r Kanzleichef/in des Baurekursgerichts
 
-# Klasse 25[^29][^3][^31]
+# Klasse 25[^30][^3][^32]
 
 Amtschef/in
 
@@ -2924,7 +2924,7 @@ Stellvertreter/in des/der Generalsekretärs/-sekretärin
 
 Verwaltungsdirektor/in
 
-# Klasse 26[^32][^3][^31]
+# Klasse 26[^33][^3][^32]
 
 Abteilungspräsident/in des Steuerrekursgerichts
 
@@ -2952,7 +2952,7 @@ Stellvertreter/in des/der Generalsekretärs/-sekretärin
 
 Verwaltungsdirektor/in
 
-# Klasse 27[^32][^3][^31]
+# Klasse 27[^33][^3][^32]
 
 Amtschef/in
 
@@ -2986,7 +2986,7 @@ Präsident/in des Bezirksgerichts Zürich
 
 Verwaltungsdirektor/in
 
-# Klasse 29[^29]
+# Klasse 29[^30]
 
 Chef/in des Steueramtes
 
@@ -2996,7 +2996,7 @@ Leitende/r Oberstaatsanwalt/-anwältin
 
 Staatsschreiber/in
 
-# Anhang 2:[^33]
+# Anhang 2:[^34]
 
 # Beträge der Lohnklassen
 
@@ -3084,28 +3084,29 @@ Staatsschreiber/in
 [^12]: LS 432.11; heute: LS 170.6.
 [^13]: LS 432.111; heute: LS 170.61.
 [^14]: Fassung gemäss RRB vom 11. Februar 2009 (OS 64, 109; ABl 2009, 347). In Kraft seit 1. Januar 2009.
-[^15]: Fassung gemäss RRB vom 5. Mai 2004 (OS 59, 138). In Kraft seit 1. Januar 2005.
-[^16]: Aufgehoben durch RRB vom 5. Mai 2004 (OS 59, 138). In Kraft seit 1. Januar 2005.
-[^17]: Fassung gemäss RRB vom 3. Dezember 2003 (OS 58, 269). In Kraft seit 1. Januar 2004.
-[^18]: Aufgehoben durch RRB vom 3. Dezember 2003 (OS 58, 269). In Kraft seit 1. Januar 2004.
-[^19]: Aufgehoben durch RRB vom 11. Februar 2009 (OS 64, 109; ABl 2009, 347). In Kraft seit 1. Januar 2009.
-[^20]: Fassung gemäss RRB vom 26. November 2008 (OS 63, 618; ABl 2008, 2192). In Kraft seit 1. Januar 2009.
-[^21]: Fassung gemäss RRB vom 29. November 2006 (OS 61, 483; ABl 2006, 1696). In Kraft seit 1. Januar 2007.
-[^22]: Fassung gemäss RRB vom 4. Juni 2008 (OS 63, 344; ABl 2008, 913). In Kraft seit 1. Juli 2008.
-[^23]: Aufgehoben durch RRB vom 6. Dezember 2005 (OS 60, 520; ABl 2005, 1550). In Kraft seit 1. Januar 2006.
-[^24]: SR 832.20.
-[^25]: Eingefügt durch RRB vom 24. Oktober 2007 (OS 62, 455; ABl 2007, 1984). In Kraft seit 1. April 2008.
-[^26]: Fassung gemäss RRB vom 10. Dezember 2014 (OS 69, 618; ABl 2014-12-19). In Kraft seit 1. Januar 2015.
-[^27]: Fassung gemäss RRB vom 11. Dezember 2002 (OS 57, 352). In Kraft seit 1. Januar 2003.
-[^28]: Text siehe OS 55, 296.
-[^29]: Fassung gemäss RRB vom 2. Dezember 2009 (OS 65, 1; ABl 2009, 2421). In Kraft seit 1. Juli 2010.
-[^30]: Fassung gemäss Berichtigung vom 12. März 2010 (OS 65, 155). In Kraft seit 1. Juli 2010.
-[^31]: Fassung gemäss RRB vom 19. August 2015 (OS 70, 357; ABl 2015-08-28). In Kraft seit 1. Januar 2016.
-[^32]: Fassung gemäss RRB vom 8. Dezember 2004 (OS 59, 451). In Kraft seit 1. Januar 2005.
-[^33]: Fassung gemäss RRB vom 2. November 2011 (OS 66, 978; ABl 2011, 3236). In Kraft seit 1. Januar 2012.
-[^34]: Aufgehoben; OS 48, 389.
-[^35]: Fassung gemäss RRB vom 16. Mai 2001 (OS 56, 607). In Kraft seit 1. Juli 2001.
-[^36]: Fassung gemäss RRB vom 24. Juli 2002 (OS 57, 271). In Kraft seit 1. September 2002.
-[^37]: Fassung gemäss RRB vom 4. Juni 2008 (OS 63, 341; ABl 2008, 905). In Kraft seit 1. Juli 2008.
-[^38]: Fassung gemäss RRB vom 3. Dezember 2008 (OS 63, 665; ABl 2008, 2285). In Kraft seit 1. Januar 2009.
-[^39]: Fassung gemäss RRB vom 17. November 2010 (OS 65, 997; ABl 2010, 2610). In Kraft seit 1. Januar 2011.
+[^15]: Fassung gemäss RRB vom 7. Juni 2016 (OS 71, 369; ABl 2016-06-24). In Kraft seit 1. Januar 2017.
+[^16]: Fassung gemäss RRB vom 5. Mai 2004 (OS 59, 138). In Kraft seit 1. Januar 2005.
+[^17]: Aufgehoben durch RRB vom 5. Mai 2004 (OS 59, 138). In Kraft seit 1. Januar 2005.
+[^18]: Fassung gemäss RRB vom 3. Dezember 2003 (OS 58, 269). In Kraft seit 1. Januar 2004.
+[^19]: Aufgehoben durch RRB vom 3. Dezember 2003 (OS 58, 269). In Kraft seit 1. Januar 2004.
+[^20]: Aufgehoben durch RRB vom 11. Februar 2009 (OS 64, 109; ABl 2009, 347). In Kraft seit 1. Januar 2009.
+[^21]: Fassung gemäss RRB vom 26. November 2008 (OS 63, 618; ABl 2008, 2192). In Kraft seit 1. Januar 2009.
+[^22]: Fassung gemäss RRB vom 29. November 2006 (OS 61, 483; ABl 2006, 1696). In Kraft seit 1. Januar 2007.
+[^23]: Fassung gemäss RRB vom 4. Juni 2008 (OS 63, 344; ABl 2008, 913). In Kraft seit 1. Juli 2008.
+[^24]: Aufgehoben durch RRB vom 6. Dezember 2005 (OS 60, 520; ABl 2005, 1550). In Kraft seit 1. Januar 2006.
+[^25]: SR 832.20.
+[^26]: Eingefügt durch RRB vom 24. Oktober 2007 (OS 62, 455; ABl 2007, 1984). In Kraft seit 1. April 2008.
+[^27]: Fassung gemäss RRB vom 10. Dezember 2014 (OS 69, 618; ABl 2014-12-19). In Kraft seit 1. Januar 2015.
+[^28]: Fassung gemäss RRB vom 11. Dezember 2002 (OS 57, 352). In Kraft seit 1. Januar 2003.
+[^29]: Text siehe OS 55, 296.
+[^30]: Fassung gemäss RRB vom 2. Dezember 2009 (OS 65, 1; ABl 2009, 2421). In Kraft seit 1. Juli 2010.
+[^31]: Fassung gemäss Berichtigung vom 12. März 2010 (OS 65, 155). In Kraft seit 1. Juli 2010.
+[^32]: Fassung gemäss RRB vom 19. August 2015 (OS 70, 357; ABl 2015-08-28). In Kraft seit 1. Januar 2016.
+[^33]: Fassung gemäss RRB vom 8. Dezember 2004 (OS 59, 451). In Kraft seit 1. Januar 2005.
+[^34]: Fassung gemäss RRB vom 2. November 2011 (OS 66, 978; ABl 2011, 3236). In Kraft seit 1. Januar 2012.
+[^35]: Aufgehoben; OS 48, 389.
+[^36]: Fassung gemäss RRB vom 16. Mai 2001 (OS 56, 607). In Kraft seit 1. Juli 2001.
+[^37]: Fassung gemäss RRB vom 24. Juli 2002 (OS 57, 271). In Kraft seit 1. September 2002.
+[^38]: Fassung gemäss RRB vom 4. Juni 2008 (OS 63, 341; ABl 2008, 905). In Kraft seit 1. Juli 2008.
+[^39]: Fassung gemäss RRB vom 3. Dezember 2008 (OS 63, 665; ABl 2008, 2285). In Kraft seit 1. Januar 2009.
+[^40]: Fassung gemäss RRB vom 17. November 2010 (OS 65, 997; ABl 2010, 2610). In Kraft seit 1. Januar 2011.
