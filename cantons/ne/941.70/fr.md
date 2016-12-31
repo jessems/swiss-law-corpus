@@ -3,234 +3,449 @@ jurisdiction: "NE"
 number: "941.70"
 title: "Loi sur la prostitution et la pornographie"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/63000/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/251398/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11980"
 format: "pdf"
 ---
 
 941.70
-29
-juin
-2005
+30
+août
+2016
 
 Loi
 sur la prostitution et la pornographie (LProst)
 
-Etat au
-er
-1 janvier 2011
+État au
+1er janvier 2017
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 7, 10, 26 et 55 de la Constitution de la République et Canton de
-Neuchâtel, du 24 septembre 20001);
-sur la proposition du Conseil d'Etat, du 15 décembre 2004,
-décrète:
+Neuchâtel (Cst. NE), du 24 septembre 20001) ;
+sur la proposition du Conseil d'État, du 21 mars 2016,
+décrète :
 
 CHAPITRE PREMIER
 But et champ d'application
-Buts et champ
-d'application
+Buts
 
-Article premier La présente loi a pour buts et champ d'application:
-a) de garantir, dans le milieu de la prostitution, que les conditions d'exercice
-de cette activité sont conformes à la législation, soit notamment qu'il n'est
-pas porté atteinte à la liberté d'action des personnes qui se prostituent, que
-celles-ci ne sont pas victimes de menaces, de violences ou de pressions ou
-que l'on ne profite pas de leur détresse ou de leur dépendance pour les
-déterminer à se livrer à un acte sexuel ou d'ordre sexuel;
-b) d'assurer la mise en œuvre des mesures de prévention sanitaire et sociale
-et la réorientation professionnelle;
+Article premier La présente loi a pour buts :
+a) de garantir, dans le milieu de la prostitution, que les conditions d'exercice de
+cette activité sont conformes à la législation ;
+b) d'assurer la mise en œuvre des mesures de prévention sanitaire et sociale ;
 c) de réglementer les lieux, heures et modalités de l'exercice de la prostitution,
-ainsi que de lutter contre les manifestations secondaires fâcheuses de
-celle-ci;
+en vue du maintien de l’ordre public ;
 d) de réglementer le commerce et la publicité de la pornographie.
 
-Réserves
+Champ
+d'application
 
-Art. 2 Sont réservées les autres dispositions de droit fédéral et cantonal dont
-le champ d'application est en connexité avec celui de la présente loi, en
-particulier celles concernant l'aide aux victimes et la santé publique.
+Art. 2 La présente loi s'applique à :
+1. toute forme de prostitution, en particulier à :
+a) la prostitution sur le domaine public ;
+b) la prostitution de salon ;
+c) la prostitution d'escorte.
+2. toute forme de commerce et de publicité de la pornographie.
 
 CHAPITRE 2
-Obligation d'annonce
-Définition
+Définitions, conditions d'exercice de la prostitution et obligation
+d'annonce
+Définitions
+1. prostitution
 
-Art. 3 La prostitution est l'activité d'une personne qui se livre habituellement à
-des actes sexuels ou d'ordre sexuel, avec un nombre déterminé ou
-indéterminé de clients, moyennant rémunération.
+Art. 3 La prostitution est l'activité d'une personne qui se livre à des actes
+sexuels ou d'ordre sexuel moyennant rémunération.
 
-Obligation
-d'informer
+2. prostitution sur
+le domaine
+public
 
-o
+Art. 4 L'exercice de la prostitution sur le domaine public, sur des lieux
+accessibles au public ou exposés à la vue du public, est le fait de s'y tenir avec
+l'intention reconnaissable de pratiquer la prostitution.
 
-FO 2005 N 50
-1)
-RSN 101
+FO 2016 No 37
+1) RSN 101
 
 1
 
 941.70
-Art. 42) 1Toute personne s'adonnant à la prostitution, désireuse de s'y
-adonner, ou qui cesse toute activité liée à celle-ci, est tenue d'informer
-l'autorité compétente.
-2
+3. prostitution de
+salon
 
-Le Conseil d'Etat fixe les modalités de cette procédure qui est gratuite.
-
-3
-
-La législation en matière de protection des données est applicable.
-
-4
-
-La personne se prostituant peut obtenir des informations circonstanciées
-auprès des structures d'accueil et de soutien.
-
-CHAPITRE 3
-Exercice de la prostitution sur le domaine public et nuisances sur
-le domaine public provoquées par l'exercice de la prostitution en
-général
-Définition
-
-Art. 5 L'exercice de la prostitution sur le domaine public, sur des lieux
-accessibles au public ou exposés à la vue du public, est le fait de s'y tenir avec
-intention reconnaissable de pratiquer la prostitution.
-
-Restrictions
-
-Art. 6 1L'exercice de la prostitution, quelles qu'en soient les modalités, peut
-être interdit aux moments ou dans les endroits où il est de nature à troubler
-l'ordre et la tranquillité publics, à entraver la circulation, à engendrer des
-manifestations secondaires fâcheuses ou à blesser la décence.
-2
-
-Les communes sont compétentes pour édicter ces restrictions.
-
-CHAPITRE 4
-Prostitution de salon
-Définition
-
-Art. 7 1La prostitution de salon est celle qui s'exerce dans des lieux de
+Art. 5 1La prostitution de salon est celle qui s'exerce dans des lieux de
 rencontres soustraits à la vue du public.
+
+a.
+
 2
 
-Ces lieux, quels qu'ils soient, sont qualifiés de salons par la présente loi.
+en général
 
-Obligation
-d'annoncer
-
-Art. 8 1Toute personne physique qui met à disposition de tiers des locaux
-destinés à l'exploitation d'un salon, qu'elle soit locataire, sous-locataire,
-usufruitière, le cas échéant propriétaire ou copropriétaire, est tenue de
-s'annoncer, préalablement et par écrit, à l'autorité compétente, en indiquant le
-nombre et l'identité des personnes qui y exercent la prostitution.
-2
-
-Lorsque les locaux destinés à l'exploitation d'un salon sont mis à la disposition
-de tiers par une personne morale, celle-ci communiquera préalablement et par
-écrit à l'autorité compétente les coordonnées de la personne physique qu'elle
-aura désignée pour assumer les obligations découlant de la présente loi,
-notamment pour effectuer l'annonce prévue par l'alinéa 1.
+Ces lieux, quels qu'ils soient, sous réserve des exceptions visées à l'alinéa
+3, sont qualifiés de salons de prostitution (ci-après : salon) par la présente loi.
 3
 
-La personne qui effectue l'annonce est considérée comme personne
-responsable au sens de la présente loi.
-Conditions
-personnelles
+Ne constitue pas un salon un lieu affecté à l'exercice de la prostitution si celleci est exercée exclusivement et de manière indépendante par la personne qui
+en est propriétaire ou qui est au bénéfice d'un contrat de bail écrit conclu avec
+le ou la propriétaire. Le Conseil d'État précise l'étendue de cette exception en
+arrêtant un nombre maximal de colocataires et une durée minimale du contrat
+de bail.
+b.
 
-Art. 9 La personne responsable doit remplir les conditions personnelles
-suivantes:
+dans un
+établissement
+public
+spécialisé
+
+Art. 6 1La prostitution dans un établissement public spécialisé s'exerce dans
+les établissements publics au sens de la loi sur la police du commerce
+(LPCom), du 18 février 20142), dont l'autorisation comprend le droit d'y
+accueillir l'exercice de la prostitution.
+2
+
+Seules les personnes ayant annoncé, conformément à l'article 12, travailler
+dans un établissement public spécialisé peuvent y exercer leur activité.
+3
+
+L'exercice de la prostitution d'escorte dans un établissement public dédié
+à l'hôtellerie ou à la parahôtellerie n'est pas considéré comme prostitution
+dans un établissement public spécialisé.
+4.
+
+prostitution
+d'escorte
+
+Art. 7 1La prostitution d'escorte s'exerce en déplacement, sur requête du
+client ou de la cliente, de façon directe ou par l'intermédiaire d'une agence.
+2
+
+Est réputée agence d'escorte au sens de la présente loi toute personne ou
+entreprise qui, contre rémunération régulière, met en contact des client-e-s
+potentiel-le-s avec des personnes qui exercent la prostitution.
+Restrictions
+1. âge
+
+Art. 8 1L'exercice de la prostitution est interdit à toute personne n'ayant pas
+18 ans révolus.
+2
+
+Il est interdit de fournir des prestations de prostitution à des personnes
+mineures.
+2. établissements
+publics
+
+Art. 9 L'exercice de la prostitution est interdit dans les établissements publics
+au sens de la loi sur la police du commerce (LPCom), du 18 février 2014, sous
+réserve de la prostitution dans un établissement public spécialisé au sens de
+l'article 6 et de la prostitution d'escorte exercée dans un établissement dédié
+à l'hôtellerie et à la parahôtellerie.
+
+3. lieux et heures
+
+Art. 10 1L'exercice de la prostitution, quelles qu'en soient les modalités, est
+interdit aux moments ou dans les endroits où il est de nature à troubler l'ordre
+et la tranquillité publics.
+2
+
+Les communes sont compétentes pour décider des restrictions.
+
+4. prostitution sur
+le domaine
+public
+
+Art. 11 L'exercice de la prostitution sur le domaine public est interdit.
 
 2)
 
 2
 
-Teneur selon L du 30 septembre 2008 (RSN 150.30; FO 2008 N° 48)
+RSN 941.01
 
 941.70
-a) être de nationalité suisse ou titulaire de l'autorisation nécessaire pour
-exercer une activité indépendante en Suisse;
-b) avoir l'exercice des droits civils;
-c) ne pas avoir été condamnée pénalement pour une infraction liée,
-directement ou indirectement, au commerce, ou, en cas de condamnation
-pénale, que son inscription au casier judiciaire ait été radiée;
-d) être au bénéfice de l'accord écrit du propriétaire ou des copropriétaires de
-l'immeuble pour y exploiter un salon;
-e) ne pas avoir été responsable d'un salon ayant fait l'objet d'une fermeture au
-sens de l'article 13 dans les dix ans.
-Communications à Art. 10 La personne responsable est tenue de communiquer immédiatement
-l'autorité
-à l'autorité compétente tout changement des personnes exerçant la prostitution
+Obligation
+d'annonce
 
-et toute modification des conditions personnelles intervenues depuis l'annonce
-initiale.
-Obligations du
+Art. 12 1Toute personne exerçant la prostitution est tenue d'en informer
+préalablement le service au sens de l'article 29, alinéa 2 (ci-après : service). Elle
+informe également ce dernier en cas de cessation de l'activité.
+2
+
+L'annonce porte sur les éléments énumérés à l'article 13, alinéa 1.
+
+3
+
+Tout changement intervenu après l'annonce et concernant les éléments
+annoncés, notamment s'agissant du lieu ou des modalités d'exercice de cette
+activité, doit être annoncé.
+4
+
+L'annonce de début d'activité doit être effectuée en personne auprès du
+service. À cette occasion, la personne est informée que les données recueillies
+peuvent être transmises à d'autres autorités.
+5
+
+La procédure d'annonce est gratuite.
+
+6
+
+Le Conseil d'État fixe les modalités de la procédure d'annonce.
+
+Informations
+enregistrées
+
+Art. 13 1Le service enregistre les informations suivantes relatives à la
+personne exerçant l'activité de prostitution : noms, prénoms et pseudonyme,
+date et lieu de naissance, noms et prénoms des parents, état civil, pays
+d'origine, type d'autorisation de séjour et dates de validité, numéros de
+téléphone privé et professionnel, adresse privée, dates du début et de fin de
+l'activité et nom et adresses physique et postale du salon ou de l'agence
+d'escorte où elle exerce son activité.
+2
+
+Il enregistre également les informations recueillies lors des contrôles et
+nécessaires pour atteindre les buts de l'article premier et les sanctions pénales
+en lien avec l'exercice de la prostitution.
+
+CHAPITRE 3
+Autorisation
+Activités soumises
+à autorisation
+
+Art. 14
+
+1
+
+Une autorisation est nécessaire pour les activités suivantes :
+
+a) exploiter un salon au sens de l'article 5 ;
+b) exploiter une agence d'escorte au sens de l'article 7.
+2
+
+L'autorisation de tenir un établissement public spécialisé est délivrée par
+l'autorité compétente en vertu de la loi sur la police du commerce (LPCom), du
+18 février 2014. Le service lui adresse un préavis portant sur le respect des
+conditions fixées par la présente loi.
+Autorisation
+
+Art. 15 1L'autorisation est délivrée pour une activité déterminée, un lieu
+déterminé et des locaux déterminés.
+2
+
+Elle peut être assortie de charges et limitée dans le temps.
+
+3
+
+Est titulaire de l'autorisation la personne, physique ou morale, qui exerce
+l'activité.
+4
+
+L'autorisation est personnelle et intransmissible.
+
+5
+
+Si une personne morale entend exercer une activité soumise à autorisation,
+elle communiquera préalablement et par écrit au service les coordonnées de
+la personne physique qu'elle aura désignée pour assumer les obligations
+découlant de la présente loi.
+6
+
+Le Conseil d'État fixe les modalités et la procédure d'octroi de l'autorisation.
+3
+
+941.70
+Personne
 responsable
 
-Art. 11 La personne responsable a notamment pour obligations:
-a) de connaître les personnes y exerçant la prostitution;
-b) de s'assurer qu'elles ne contreviennent pas à la législation et qu'aucun
-mineur ne se trouve dans le salon;
-c) d'y empêcher toute atteinte à l'ordre, à la tranquillité et à la salubrité
-publique;
-d) de contrôler que les conditions d'exercice de la prostitution y sont
-conformes à la législation, en particulier qu'il n'est pas porté atteinte à la
-liberté d'action des personnes qui se prostituent, que celles-ci ne sont pas
-victimes de menaces, de violences ou de pressions ou que l'on ne profite
-pas de leur détresse ou de leur dépendance pour les déterminer à se livrer
-à un acte sexuel ou d'ordre sexuel;
-e) d'intervenir et d'alerter les autorités compétentes si elle constate des
-infractions dans le cadre des obligations qui lui incombent en vertu des
-lettres b à d ci-devant;
-f) de prendre toutes mesures utiles pour être facilement atteignable par les
-autorités.
-
-Contrôles
-
-Art. 123) 1Les autorités compétentes peuvent en tout temps, dans le cadre de
-leurs attributions respectives et au besoin par la contrainte, procéder au
-contrôle des salons et de l'identité des personnes qui s'y trouvent.
+Art. 16 1La personne physique titulaire d'une autorisation est considérée
+comme personne responsable au sens de la présente loi.
 2
 
-L'accès aux appartements ou aux locaux particuliers des personnes qui
-desservent ces salons ou qui y logent, lorsque ceux-ci sont attenants au salon,
-est soumis aux dispositions du code de procédure pénale suisse (CPP), du 5
-octobre 20074), relatives à la visite domiciliaire.
+Si une personne morale est titulaire d'une autorisation la personne physique
+désignée au sens de l'article 15, alinéa 5 est considérée comme personne
+responsable au sens de la présente loi.
 3
 
-Dans l'exercice de leurs fonctions, les collaborateurs de l'autorité compétente
-chargés de ces contrôles ont qualité d'agents de la police judiciaire.
+La personne responsable doit remplir les conditions personnelles d'octroi de
+l'autorisation et assumer les obligations découlant de la présente loi.
+Émoluments
 
-3)
-4)
+Art. 17 1Le service perçoit un émolument pour l'octroi, le refus ou le retrait
+d'une autorisation.
+2
 
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
-RS 312.0
-
+Un émolument forfaitaire annuel est dû par la personne titulaire d'une
+autorisation pour les activités liées au suivi du dossier.
 3
+
+Les frais liés aux contrôles ayant donné lieu à des contestations sont facturés
+à la personne titulaire de l'autorisation.
+Conditions
+1. personne
+responsable
+
+Art. 18 1L'autorisation est délivrée à la personne, physique ou morale, qui en
+fait la demande si la personne responsable :
+a) est de nationalité suisse ou titulaire de l'autorisation nécessaire pour exercer
+une activité indépendante en Suisse ;
+b) a l'exercice des droits civils ;
+c) exerce à titre individuel ou dans une fonction dirigeante l'exploitation d'un
+salon ou d'une agence d'escorte ;
+d) n'a pas d'antécédents incompatibles avec l'exercice de l'activité.
+2
+
+La condition de l'alinéa 1, lettre d n'est notamment pas remplie si la personne
+a été condamnée pour une infraction contre la liberté ou l'intégrité sexuelle ou
+pour une infraction liée au commerce, tant que l'inscription au casier judiciaire
+n'est pas radiée, ou si elle a enfreint de façon grave ou répétée la législation en
+matière de prostitution dans son activité précédente de responsable de salon ou
+d'agence d'escorte.
+2. personne
+morale
+
+Art. 19 Une autorisation ne peut être délivrée à une personne morale que si :
+a) son siège est situé en Suisse ;
+b) ses ayants droit économiques sont clairement identifiés ;
+c) ses antécédents ne sont pas incompatibles avec l'exercice de l'activité.
+
+Obligations de la
+personne
+responsable
+1. tenue du
+registre et
+communication
+
+Art. 20 1La personne responsable tient à jour un registre des personnes
+exerçant la prostitution dans le salon ou par l'intermédiaire de l'agence
+d'escorte.
+2
+
+Le registre mentionne l'identité complète, le domicile, le type d'autorisation de
+séjour et de travail et sa validité, les dates d'arrivée et de départ des personnes
+exerçant la prostitution ainsi que les prestations qui leur sont fournies et
+celles exigées en contrepartie.
+3
+
+Les inscriptions portées au registre sont périodiquement communiquées au
+service.
+
+4
 
 941.70
-Fermeture du
-salon
+4
 
-Art. 13 1Les autorités compétentes peuvent procéder à la fermeture d'un
-salon lorsque la personne responsable:
-a) n'a pas rempli son obligation d'annoncer en vertu de l'article 8;
-b) ne remplit pas ou plus les conditions personnelles de l'article 9;
-c) n'a pas procédé aux communications qui lui incombent en vertu de l'article
-10;
-d) n'a pas respecté les obligations que lui impose l'article 11.
+Le Conseil d'État fixe les modalités de la tenue du registre et des
+communications.
+2. autres
+obligations
+
+Art. 21 1La personne responsable d'un salon ou d'une agence d'escorte
+a notamment pour obligation :
+a) de connaître les personnes y exerçant la prostitution ;
+b) de s'assurer qu'elles ne contreviennent pas à la législation, notamment celle
+relative au séjour et au travail des étrangers ;
+c) de s'assurer qu'aucun mineur n'accède aux lieux ;
+d) de s'assurer du respect des limites d'âge prévues à l'article 8 ;
+e) de prendre les mesures adéquates et proportionnées visant à prévenir ou
+à faire cesser toute atteinte à l'ordre, à la tranquillité, à la santé et à la
+salubrité publics ;
+f) de contrôler que les conditions d'exercice de la prostitution y sont conformes
+à la législation, en particulier qu'il n'est pas porté atteinte à la liberté d'action
+des personnes qui se prostituent, que celles-ci ne sont pas victimes de
+menaces, de violences ou de pressions ou que l'on ne profite pas de leur
+détresse ou de leur dépendance pour les déterminer à se livrer à un acte
+sexuel ou d'ordre sexuel ;
+g) d'éviter tout rapport de subordination avec les personnes exerçant la
+prostitution et, hors des cas visés à la lettre d, de s'abstenir de leur donner
+des instructions relatives à leur activité ;
+h) d'intervenir et d'alerter les autorités compétentes si elle constate des
+infractions dans le cadre des obligations qui lui incombent en vertu des
+lettres b à f ci-devant ;
+i) d'exploiter de manière personnelle et effective son salon ou son agence
+et d'être facilement atteignable par les autorités et de signaler au service
+une absence de plus d'un mois.
 2
 
-Sauf cas grave, la décision de fermeture est précédée d'un avertissement.
+La personne responsable d'un salon a en outre l'obligation :
+
+a) de s'assurer que les locaux répondent aux exigences de sécurité, de
+salubrité et d'hygiène prévues par la législation ;
+b) d'autoriser en tout temps l'accès aux locaux par les collaborateurs et
+collaboratrices des services en charge de la santé publique et de
+l'intégration et de la cohésion multiculturelle, ainsi que des collaborateurs
+et collaboratrices des personnes morales visées par l'article 30, alinéa 3,
+afin de leur permettre d'exécuter les tâches relevant de leur compétence,
+notamment en matière de prévention.
+Sanctions
+administratives
+
+Art. 22 1Le service prononce une sanction administrative lorsque la personne
+titulaire de l'autorisation ou la personne responsable d'un salon ou d'une agence
+d'escorte :
+a) ne respecte pas les obligations imposées par la présente loi ou ses
+dispositions d'exécution ;
+b) ne remplit plus toutes les conditions personnelles de son octroi.
+2
+
+Selon la gravité de l'infraction et les antécédents de son auteur-e, les
+sanctions administratives sont les suivantes :
+
+5
+
+941.70
+a) l'avertissement ;
+b) le retrait temporaire de l'autorisation, pour une durée de un à six mois ;
+c) le retrait définitif de l'autorisation.
+3
+
+Le retrait peut être assorti d'une interdiction faite à la personne titulaire de
+l'autorisation ou à la personne responsable d'exercer la même activité,
+directement ou par l'entremise d'un tiers.
+
+CHAPITRE 4
+Mesures de prévention sanitaires et sociales
+Tâches de l'État
+
+Art. 23
+
+1
+
+L'État peut prendre des mesures en matière de :
+
+a) prévention et d'encadrement social en faveur de toutes les personnes
+exerçant la prostitution dans le canton ;
+b) prévention des dangers sanitaires liés à la prostitution, en particulier
+concernant les maladies sexuellement transmissibles.
+2
+
+Il favorise la réorientation professionnelle des personnes exerçant la
+prostitution qui demandent à changer d'activité.
+3
+
+Il s'assure que les personnes exerçant la prostitution soient renseignées sur
+leurs droits et leurs devoirs et puissent avoir accès aux mesures d'encadrement
+socio-sanitaires.
+Cellule de
+coordination
+
+Art. 24 1Le Conseil d'État institue une cellule de coordination composée de
+représentant-e-s des services concernés et d'institutions privées intéressées
+ainsi que d'expert-e-s.
+2
+
+Elle a pour but l'échange d'informations et peut être chargée de missions
+particulières par le Conseil d'État.
+3
+
+Sa composition, son fonctionnement et ses missions sont arrêtés par le Conseil
+d'État.
 
 CHAPITRE 5
 Pornographie
 Définition
 
-Art. 14 Sont considérées comme objets pornographiques les publications ou
+Art. 25 Sont considérées comme objets pornographiques les publications ou
 les représentations à teneur sexuelle, sous quelque forme que ce soit, au sens
 du code pénal suisse.
 
@@ -238,158 +453,228 @@ Commerce
 d'objets
 pornographiques
 
-Art. 15 1Les commerces qui proposent des objets pornographiques,
-notamment des cassettes, des DVD, des livres ou des revues, doivent
-disposer d'un emplacement spécialement aménagé à cet effet ou d'un
-rayonnage séparé des autres marchandises.
+Art. 26 1Les commerces qui proposent des objets pornographiques, quel qu'en
+soit le support, doivent disposer d'un emplacement spécialement aménagé à cet
+effet ou d'un rayonnage séparé des autres marchandises.
 2
 
 L'accès aux emplacements visés par l'alinéa 1 doit être en permanence sous
 le contrôle visuel du personnel, pour que celui-ci puisse assurer que les
 mineurs âgés de moins de 16 ans n'aient pas accès à des objets
 pornographiques.
-3
-
-Le responsable doit veiller à ce que le personnel de vente observe cette limite
-d'âge.
 Publicité
 
-Art. 16 1Les objets pornographiques ne peuvent être proposés ni en vitrine, ni
+6
+
+Art. 27 1Les objets pornographiques ne peuvent être proposés ni en vitrine, ni
 par le biais d'un distributeur automatique.
+
+941.70
 2
 
-Font exception les distributeurs de cassettes ou de DVD dont l'accès est
-réservé aux seules personnes majeures en possession d'un code.
+Font exception les distributeurs de supports pornographiques dont l'accès est
+réservé aux seules personnes âgées de plus de 16 ans en possession d'un droit
+d'accès personnel.
+Prévention
+
+Art. 28 L'État peut prendre des mesures en matière de prévention des risques
+liés à la pornographie.
 
 CHAPITRE 6
-Exécution
+Exécution et protection des données
 Compétences du
-Conseil d'Etat
+Conseil d'État
 
-Art. 17
-loi.
+Art. 29
 
 1
 
-Le Conseil d'Etat arrête les dispositions d'exécution de la présente
+Le Conseil d'État arrête les dispositions d'exécution de la présente loi.
 
 2
 
-Il désigne les autorités compétentes et le département chargé de veiller à
-l'application de la présente loi et de ses dispositions d'exécution.
+Il désigne le département et le service chargés de veiller à l'application de
+la présente loi et de ses dispositions d'exécution.
 3
 
-Il fixe les émoluments perçus pour tout acte ou décision de l'autorité pris en
-application de la présente loi.
+Il fixe le montant des émoluments perçus en application de la présente loi.
+
 Collaboration
 
-Art. 18 1Les autorités cantonales et communales collaborent entre elles et se
+Art. 30 1Les autorités cantonales et communales collaborent entre elles et se
 concertent pour assurer une application cohérente de la présente loi.
 2
 
-A cette fin, elles se transmettent leurs informations, se donnent connaissance
-des infractions qu'elles constatent et se communiquent les décisions qu'elles
+À cette fin, elles se transmettent leurs informations nécessaires à
+l'accomplissement de leurs tâches légales, se donnent connaissance des
+infractions qu'elles constatent et se communiquent les décisions qu'elles
 rendent.
+3
+
+Elles collaborent également avec des personnes morales à but non lucratif
+ayant pour but de venir en aide aux personnes exerçant la prostitution et
+renseignent ces dernières sur leur existence.
 4
 
+Des données sans référence aux personnes concernées peuvent être
+communiquées à ces personnes morales dans la mesure nécessaire à la mise
+en œuvre d'un programme d'aide et de prévention.
+Communications à Art. 31
+d'autres autorités
+
+1
+
+Les informations recueillies en application de la présente loi sont
+transmises d'office aux communes, aux services en charge des contributions,
+des migrations, de l'action sociale et de la police du commerce dans la mesure
+où ces informations sont nécessaires à l'accomplissement de leurs tâches.
+2
+
+Ces données peuvent être transmises, sur demande écrite et motivée, à
+d'autres autorités, dans la mesure où ces informations sont nécessaires à
+l'accomplissement de leurs tâches, en particulier en relation avec l'application
+sur les assurances sociales et sur la protection des mineurs.
+Protection des
+données
+
+Art. 32 Au surplus, les données recueillies dans le cadre de l'application de
+la présente loi sont traitées conformément à la législation sur la protection
+des données.
+
+Organes de
+contrôle
+
+Art. 33 1Dans l'exercice de leurs fonctions, les personnes chargées du contrôle
+de l'application de la présente loi ont la qualité d'agent-e-s de la police judiciaire.
+2
+
+Elles sont assermentées.
+
+3
+
+Sont organes de contrôle au sens de la présente loi :
+
+a) le service ;
+
+7
+
 941.70
-Mesures
-administratives
-a) visite des lieux
+b) la police neuchâteloise ;
+c) d'autres services en charge de tâches spéciales, désignés par le Conseil
+d'État.
+Contrôles
 
-Art. 195) 1Dans la mesure nécessaire à l'exécution de la présente loi, les
-représentants de l'autorité compétente ont accès aux lieux et locaux où
-s'exerce la prostitution ou le commerce d'objets pornographiques et sont
-autorisés:
-a) à inspecter les locaux, ainsi que, pour ceux où s'exerce la prostitution, les
-objets, registres, livres comptables et pièces justificatives qui s'y trouvent;
-b) à saisir et à emporter le matériel pouvant servir de pièce à conviction.
+Art. 34 1Les organes de contrôle peuvent en tout temps, dans le cadre de
+leurs attributions respectives et au besoin par la contrainte :
+a) procéder à des contrôles sur les biens-fonds et dans les locaux affectés ou
+liés à l'exercice de la prostitution ;
+b) contrôler l'identité des personnes qui se trouvent en ces lieux ;
+c) inspecter les locaux, ainsi que, pour ceux où s'exerce la prostitution ou qui
+sont liés à l'exercice de la prostitution, les objets, registres, notamment
+le registre prévu par l'article 20, alinéa 1, livres comptables et pièces
+justificatives qui s'y trouvent ;
+d) saisir et emporter le matériel pouvant servir de pièce à conviction.
 2
 
-Abrogé
+L'accès aux appartements ou aux locaux particuliers des personnes qui
+desservent ces salons ou qui y logent, lorsque ceux-ci sont attenants au salon,
+est soumis aux dispositions du code de procédure pénale suisse (CPP), du
+5 octobre 20073), relatives à la visite domiciliaire.
+Autres mesures
 
-b) autres mesures
-
-Art. 206) 1Indépendamment des autres mesures prévues par la législation
+Art. 35 1Indépendamment des autres mesures prévues par la législation
 fédérale ou cantonale, ou par la présente loi et ses dispositions d'exécution,
-l'autorité compétente prend toute mesure propre à faire cesser un état de fait
-contraire au droit.
+le service prend toute mesure propre à faire cesser un état de fait contraire
+au droit.
 2
 
-Elle peut notamment ordonner la fermeture de locaux ou l'enlèvement
-d'installations.
-Séquestre
+Il peut notamment ordonner la fermeture de locaux ou l'enlèvement
+d'installations, si nécessaire avec l'appui de la police neuchâteloise.
+3
 
-Art. 217) Les collaborateurs de l'autorité compétente qui ont la qualité
-d'agents de la police judiciaire peuvent séquestrer des objets ou des valeurs
+Les collaborateurs et les collaboratrices du service qui ont la qualité d'agente-s de la police judiciaire peuvent séquestrer des objets ou des valeurs
 patrimoniales, conformément aux articles 263 et suivants CPP.
 
-Procédure et voies Art. 228) 1La procédure et les voies de droit sont régies par la loi sur la
-de droit
-procédure et la juridiction administratives (LPJA), du 27 juin 19799).
+CHAPITRE 7
+Voies de droit et dispositions pénales
+Voies de droit
+
+Art. 36 1La procédure et les voies de droit sont régies par la loi sur la
+procédure et la juridiction administratives (LPJA), du 27 juin 19794).
 2
 
 Les décisions prises en application de la présente loi peuvent faire l'objet d'un
-recours au département désigné par le Conseil d'Etat, puis au Tribunal
+recours au département désigné par le Conseil d'État, puis au Tribunal
 cantonal.
-
-CHAPITRE 7
-Dispositions pénales
 Contraventions
 
-Art. 2310) 1Celui qui, intentionnellement ou par négligence, aura contrevenu à
-la présente loi ou à ses dispositions d'exécution, sera puni de l'amende jusqu'à
-40.000 francs.
+Art. 37 1Quiconque, intentionnellement ou par négligence, aura contrevenu à
+la présente loi ou à ses dispositions d'exécution, sera puni de l'amende
+jusqu'à 40'000 francs.
 2
 
 La tentative et la complicité sont punissables.
 
 Communications
 des décisions
+3)
+4)
 
-Art. 24 1Toute décision prise par une autorité pénale du canton en vertu de la
-présente loi ou de ses dispositions d'exécution doit être communiquée:
-a) au département compétent, lorsqu'elle concerne l'application du droit
-cantonal;
-b) au Conseil communal intéressé, lorsqu'elle concerne l'application du droit
-communal.
+8
 
-5)
-
-er
-
-Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1 septembre 2007 et L du 2
-novembre 2010 (FO 2010 N° 45)
-6)
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
-7)
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
-8)
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
-9)
+RSN 322.0
 RSN 152.130
-10)
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
-
-5
 
 941.70
+Art. 38 1Toute décision prise par une autorité pénale du canton en vertu de la
+présente loi ou de ses dispositions d'exécution doit être communiquée :
+a) au département compétent, lorsqu'elle concerne l'application du droit
+cantonal ;
+b) au conseil communal intéressé, lorsqu'elle concerne l'application du droit
+communal.
 2
 
-Si l'administration cantonale ou le Conseil communal en fait la demande, le
+Si l'administration cantonale ou le conseil communal en fait la demande, le
 dossier doit lui être soumis.
 
 CHAPITRE 8
-Dispositions transitoires et finales
-Délai de mise en
-conformité
+Dispositions finales
+Modification du
+droit en vigueur
+1. LPCom
 
-Art. 25 Les personnes concernées par la présente loi ont un délai de trois
-mois, dès son entrée en vigueur, pour s'y conformer.
+Art. 39 La loi sur la police du commerce (LPCom), du 18 février 2014, est
+modifiée comme suit :
+Art. 45, al. 1
+1
 
-Promulgation
+Dans l’accomplissement de leur tâche, les agents du service et de la
+police ont accès (suite inchangée).
+2. LEP
 
-Art. 26
+Art. 40 La loi sur les établissements publics (LEP), du 18 février 20145),
+est modifiée comme suit :
+Art. 42, al. 1
+1
+
+Dans l’accomplissement de leur tâche, les agents du service et de
+la police ont accès (suite inchangée).
+Disposition
+transitoire
+
+Art. 41 Les personnes qui exercent une activité nouvellement soumise à
+autorisation doivent déposer leur demande dans les trois mois qui suivent
+l’entrée en vigueur de la présente loi.
+
+Abrogation
+
+Art. 42 La loi sur la prostitution et la pornographie (LProst), du 29 juin 20056),
+est abrogée.
+
+Promulgation et
+entrée en vigueur
+
+Art. 43
 
 1
 
@@ -397,13 +682,19 @@ La présente loi est soumise au référendum facultatif.
 
 2
 
-Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à l'exécution de la
-présente loi.
+Le Conseil d'État pourvoit, s'il y a lieu, à la promulgation et à l'exécution de
+la présente loi.
 3
 
 Il fixe la date de son entrée en vigueur.
 
-Loi promulguée par le Conseil d’Etat le 26 juin 2006.
-L’entrée en vigueur est fixée avec effet au 1er juillet 2006.
+Loi promulguée par le Conseil d'État le 19 octobre 2016.
+L'entrée en vigueur est fixée avec effet au 1er janvier 2017.
 
-6
+5)
+6)
+
+RSN 933.10
+FO 2005 N° 50
+
+9
