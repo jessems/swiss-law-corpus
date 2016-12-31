@@ -4,21 +4,19 @@ sr: "784.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/150"
 title: "Bundesgesetz vom 24. März 2006 über Radio und Fernsehen (RTVG)"
 lang: "rm"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/150/20160701/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2007-150-20160701-rm-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/150/20170101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2007-150-20170101-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
 784.40
 Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun, numnadamain en la correspundenza cun persunas da lingua rumantscha.
-La translaziun d’in relasch federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
+La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
 
 Lescha federala
 davart radio e televisiun
 (LRTV)
-dals 24 da mars 2006 (versiun dal 1. da fanadur 2016)
-
-Attenziun: Las midadas per il 01-01-2017 n’èn betg anc integradas.
+dals 24 da mars 2006 (versiun dal 1. da schaner 2017)
 
 L’Assamblea federala da la Confederaziun svizra,
 sa basond sin ils artitgels 71, 92 e 93 da la Constituziun federala (Cst.)1,
@@ -60,13 +58,13 @@ c.
 
 emissiun redacziunala: mintga emissiun che n’è betg reclama;
 
-CULF 2007 737
+AS 2007 737
 1
-CS 101
+SR 101
 2
-Fegl uffizial federal 2003 1569
+BBl 2003 1569
 3
-CS 784.10
+SR 784.10
 
 1
 
@@ -147,12 +145,12 @@ p.7 taxa da radio e televisiun: la taxa tenor l’artitgel 68 alinea 1.
 
 2
 
-Integrà tras la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
-CS 0.784.405
-CS 784.10
-Integrà tras la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
+Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
+SR 0.784.405
+SR 784.10
+Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
 
 Radio e televisiun. LF
 
@@ -194,6 +192,7 @@ glorifitgar u minimalisar violenza.
 
 ments en moda objectiva, uschia ch’il public po sa furmar in’atgna opiniun. Vistas
 persunalas e commentaris ston esser renconuschibels sco tals.
+
 3 Las emissiuns na dastgan betg periclitar la segirezza interna ed externa da la Con-
 
 federaziun u dals chantuns, lur urden constituziunal u l’adempliment d’obligaziuns da
@@ -207,10 +206,10 @@ diversitad.
 8
 9
 
-Versiun tenor la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
-Integrà tras la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
+Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
 
 3
 
@@ -240,6 +239,7 @@ Autonomia11
 1 Uschenavant ch’il dretg federal na dispona betg autramain, n’èn ils emetturs da
 
 programs betg suttamess a las directivas d’autoritads federalas, chantunalas u communalas.
+
 2 Tar la concepziun, en spezial tar la tscherna dals temas, tar l’elavuraziun dal cuntegn
 
 sco er tar la preschentaziun da lur publicaziuns redacziunalas e da la reclama èn ils
@@ -275,14 +275,14 @@ Questa obligaziun vala er per emetturs che porschan ina fanestra da programs naz
 
 4
 
-Integrà tras la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
-Versiun tenor la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
-Versiun tenor la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
-Versiun tenor la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
+Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
 
 Radio e televisiun. LF
 
@@ -300,6 +300,7 @@ moda ch’è adattada per persunas cun impediments da l’udida e da la vesida.
 siuns d’infurmaziun principalas. Il Cussegl federal fixescha la dimensiun da questa
 obligaziun. Ils custs che resultan per preparar las emissiuns per persunas cun impediments d’udida vegnan finanziads cumplainamain tras la taxa da radio e televisiun
 (art. 68a).15
+
 Art. 8
 
 Obligaziuns da diffusiun
@@ -312,13 +313,14 @@ a.
 integrar immediatamain en lur program communicaziuns urgentas da la polizia ch’èn indispensablas per mantegnair l’urden public e la segirezza publica
 ubain per garantir la segirezza da persunas sco er annunzias d’alarm ed instrucziuns da cumportament da las autoritads;
 
-b.17 infurmar la publicitad davart relaschs da la Confederaziun che vegnan publitgads urgentamain tenor l’artitgel 7 alinea 3 da la Lescha dals 18 da zercladur
+b.17 infurmar la publicitad davart decrets da la Confederaziun che vegnan publitgads urgentamain tenor l’artitgel 7 alinea 3 da la Lescha dals 18 da zercladur
 200418 davart las publicaziuns uffizialas (LPubl) u extraordinariamain tenor
 l’artitgel 7 alinea 4 LPubl.
 2 Per emissiuns tenor l’alinea 1 è responsabla l’autoritad che las ha ordinà.
 3 Il Cussegl federal extenda las obligaziuns tenor l’alinea 1 litera a sche necessari sin
 
 purschiders da servetschs da telecommunicaziun che derasan programs.
+
 4 El procura che l’infurmaziun da la populaziun tras il radio saja garantida en situa-
 
 ziuns da crisa. Las autoritads da concessiun reglan ils detagls en las concessiuns da la
@@ -330,15 +332,15 @@ SSR e dals emetturs da radio tenor ils artitgels 38–43.
 17
 18
 
-Versiun da la frasa tenor la cifra I da la LF dals 26 da settember 2014, en vigur dapi il
-1. da fanadur 2016 (CULF 2016 2131; Fegl uffizial federal 2013 4975)
-Integrà tras la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
-Versiun tenor la cifra 6 da l’agiunta da la LF dals 26 da settember 2014, en vigur dapi il
-1. da schaner 2016 (CULF 2015 3977; Fegl uffizial federal 2013 7057)
-Versiun tenor la cifra 6 da l’agiunta da la LF dals 26 da settember 2014, en vigur dapi il
-1. da schaner 2016 (CULF 2015 3977; Fegl uffizial federal 2013 7057)
-CS 170.512
+Versiun da la frasa tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il
+1. da fan. 2016 (AS 2016 2131; BBl 2013 4975).
+Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
+Versiun tenor la cifra 6 da l’agiunta da la LF dals 26 da sett. 2014, en vigur dapi il
+1. da schan. 2016 (AS 2015 3977; BBl 2013 7057).
+Versiun tenor la cifra 6 da l’agiunta da la LF dals 26 da sett. 2014, en vigur dapi il
+1. da schan. 2016 (AS 2015 3977; BBl 2013 7057).
+SR 170.512
 
 5
 
@@ -346,7 +348,10 @@ CS 170.512
 
 Traffic da telecommunicaziun
 
-3. secziun: Reclama e sponsuradi
+3. secziun
+
+Reclama e sponsuradi
+
 Art. 9
 
 Reconuschibilitad da la reclama
@@ -356,6 +361,7 @@ Reconuschibilitad da la reclama
 esser reconuschibla cleramain sco tala. Il Cussegl federal po scumandar u suttametter
 a disposiziuns spezialas quellas furmas da reclama che pericliteschan la separaziun u
 la reconuschibilitad.
+
 2 Collavuraturs permanents dal program da l’emettur na dastgan betg cooperar en las
 
 emissiuns da reclama. Ils emetturs locals e regiunals che han meds finanzials limitads
@@ -372,10 +378,9 @@ products da tubac;
 
 b.19
 
-bavrondas alcoholicas che suttastattan a la Lescha d’alcohol dals 21 da zercladur 193220; per proteger la sanadad e la giuventetgna relascha il Cussegl
-federal ulteriuras restricziuns;
+bavrondas alcoholicas che suttastattan a la Lescha d’alcohol dals 21 da zercladur 193220; per proteger la sanadad e la giuventetgna decretescha il Cussegl federal ulteriuras restricziuns;
 
-c.21 …
+c.21 ...
 d.
 
 partidas politicas, persunas che occupan uffizis politics u che candideschan
@@ -423,12 +428,12 @@ admessas ulteriuras emissiuns da reclama.
 
 6
 
-Versiun tenor la cifra I da la LF dals 25 da settember 2009, en vigur dapi il 1. da favrer 2010
-(CULF 2010 371; Fegl uffizial federal 2008 9105)
-CS 680
-Abolì tras la cifra I da la LF dals 25 da settember 2009, en vigur dapi il 1. da favrer 2010
-(CULF 2010 371; Fegl uffizial federal 2008 9105)
-CS 812.21
+Versiun tenor la cifra I da la LF dals 25 da sett. 2009, en vigur dapi il 1. da favr. 2010
+(AS 2010 371; BBl 2008 9105).
+SR 680
+Abolì tras la cifra I da la LF dals 25 da sett. 2009, en vigur dapi il 1. da favr. 2010
+(AS 2010 371; BBl 2008 9105).
+SR 812.21
 
 Radio e televisiun. LF
 
@@ -441,6 +446,7 @@ Inserziun e durada da la reclama
 1 La reclama sto da princip vegnir inserida tranter las singulas emissiuns ed emessa en
 
 blocs. Il Cussegl federal decida cura ch’i po vegnir devià da quest princip. Las deviaziuns na dastgan betg pregiuditgar il connex total e la valur da l’emissiun pertutgada.
+
 2 La reclama na dastga da princip betg surpassar 20 pertschient dal temp d’emissiun
 
 dad 1 ura. Il Cussegl federal regla las excepziuns.23
@@ -478,10 +484,12 @@ l’emissiun en ina moda che pregiuditgescha l’independenza redacziunala.
 2 Sche emissiuns u serias d’emissiuns èn sponsuradas per part u dal tuttafatg, ston ils
 
 sponsurs vegnir numnads al cumenzament u a la fin da mintga emissiun.
+
 3 Emissiuns sponsuradas na dastgan ni animar a concluder acts giuridics pertutgant
 
 rauba u prestaziuns dals sponsurs u da terzas persunas ni cuntegnair deposiziuns cun
 caracter da reclama per rauba e prestaziuns.
+
 4 Emissiuns na dastgan betg vegnir finanziadas da sponsurs che produceschan u ven-
 
 dan en emprima lingia products u porschan prestaziuns, per las qualas igl è scumandà
@@ -502,8 +510,8 @@ minorennas, na dastga ni profitar da lur mancanza d’experientscha da vita ni l
 
 23
 
-Versiun tenor la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
 
 7
 
@@ -511,8 +519,7 @@ Versiun tenor la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1.
 
 Traffic da telecommunicaziun
 
-giuditgar en lur svilup corporal e psichic. Il Cussegl federal relascha las prescripziuns
-correspundentas per concepir la reclama.
+giuditgar en lur svilup corporal e psichic. Il Cussegl federal decretescha las prescripziuns correspundentas per concepir la reclama.
 2 Emissiuns per uffants na dastgan betg vegnir interruttas da reclama.
 3 Offertas da vendita na dastgan betg sa drizzar a persunas minorennas.
 4 Per proteger ils giavischs menziunads en l’alinea 1 excluda il Cussegl federal tscher-
@@ -525,7 +532,7 @@ Disposiziuns spezialas per la SSR
 1 Igl è scumandà da far reclama en ils programs da radio da la SSR. Il Cussegl federal
 
 po prevair excepziuns per l’autoreclama.
-2 …24
+2 ...24
 3 Il Cussegl federal po restrenscher dal tuttafatg u per part la reclama ed il sponsuradi
 en ils programs da radio e televisiun da la SSR ed en l’ulteriura purschida publicistica
 ch’è necessaria per ademplir sia incumbensa da program e che vegn finanziada cun las
@@ -556,19 +563,16 @@ glianza gratuitamain las infurmaziuns e las actas che quellas dovran en il rom d
 
 24
 25
-
 26
 
 8
 
-Abolì tras la cifra I da la LF dals 25 da settember 2009, en vigur dapi il 1. da favrer 2010
-(CULF 2010 371; Fegl uffizial federal 2008 9105)
-Expressiun tenor la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur
-2016 (CULF 2016 2131; Fegl uffizial federal 2013 4975). Questa midada è vegnida
-resguardada en l’entir decret
-Expressiun tenor la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur
-2016 (CULF 2016 2131; Fegl uffizial federal 2013 4975). Questa midada è vegnida
-resguardada en l’entir decret
+Abolì tras la cifra I da la LF dals 25 da sett. 2009, en vigur dapi il 1. da favr. 2010
+(AS 2010 371; BBl 2008 9105).
+Expressiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975). Questa midada è vegnida resguardada en l’entir decret.
+Expressiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975). Questa midada è vegnida resguardada en l’entir decret.
 
 Radio e televisiun. LF
 
@@ -643,11 +647,11 @@ ziuns necessarias.
 28
 29
 
-Versiun tenor la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
-Integrà tras la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
-CS 172.021
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
+Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
+SR 172.021
 
 9
 
@@ -668,6 +672,7 @@ contribuziuns en l’ulteriura purschida publicistica da la SSR
 
 registraziuns sco er il material ed ils documents respectivs durant almain 4 mais. Il
 Cussegl federal po dispensar tschertas categorias d’emetturs da questa obligaziun.
+
 2 Las contribuziuns en l’ulteriura purschida publicistica da la SSR ston medemamain
 vegnir registradas, ed ellas ston vegnir conservadas ensemen cun il material ed ils
 documents respectivs. Il Cussegl federal regla la durada e la dimensiun da l’obligaziun da registraziun e da conservaziun resguardond las pussaivladads tecnicas e la
@@ -685,6 +690,7 @@ Mantegniment da programs
 registraziuns da lur programs, per che quels restian mantegnids permanentamain a la
 populaziun. Ils emetturs da programs pon vegnir indemnisads finanzialmain per ils
 custs che als resultan da quai.
+
 2 Il Cussegl federal fixescha, tge programs che ston vegnir mantegnids, e regla l’in-
 
 demnisaziun dals emetturs da programs sco er la consegna, l’archivaziun e la disponibladad da las registraziuns. En spezial po el far prescripziuns tecnicas davart il gener
@@ -704,10 +710,10 @@ mesiras da sustegn per mantegnair ils apparats da reproducziun correspundents.
 
 10
 
-Versiun tenor la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
-Versiun tenor la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
 
 Radio e televisiun. LF
 
@@ -723,6 +729,7 @@ Art. 22
 da concessiun. Il retgav da la taxa da concessiun vegn duvrà en emprima lingia per
 promover projects da perscrutaziun en il sectur da radio e televisiun (art. 77) ed en
 segunda lingia per novas tecnologias da diffusiun (art. 58).32
+
 2 La taxa importa maximalmain 1 pertschient da las entradas bruttas da reclama e da
 
 sponsuradi. Il Cussegl federal fixescha l’autezza da la taxa ed in import liber.
@@ -768,6 +775,7 @@ giavischs a l’exteriur.
 
 scha il Cussegl federal ils princips, tenor ils quals ils basegns da radio e televisiun da
 quest territori linguistic ston vegnir resguardads supplementarmain.
+
 3 Il Cussegl federal fixescha ils princips, tenor ils quals ils basegns dals umans cun
 
 impediments dals senns ston vegnir resguardads. El determinescha en spezial, en tge
@@ -777,8 +785,8 @@ persunas surdas.
 
 32
 
-Versiun tenor la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
 
 11
 
@@ -843,6 +851,7 @@ federal per ambient, traffic, energia e communicaziun (DATEC).33
 
 sche las relaziuns effectivas u giuridicas èn sa midadas e sche la midada è necessaria
 per mantegnair interess impurtants. A la SSR vegn pajada ina indemnisaziun commensurada.
+
 6 Il DATEC po restrenscher u suspender per part la concessiun da la SSR, sche:
 
 33
@@ -859,11 +868,10 @@ b.
 la SSR ha violà repetidamain u grevamain sias obligaziuns concernent las
 finanzas e concernent il rendaquint (art. 35 e 36).
 
-Versiun tenor la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
-Expressiun tenor la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur
-2016 (CULF 2016 2131; Fegl uffizial federal 2013 4975). Questa midada è vegnida
-resguardada en l’entir decret
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
+Expressiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975). Questa midada è vegnida resguardada en l’entir decret.
 
 Radio e televisiun. LF
 
@@ -917,8 +925,8 @@ finanziaziun, davart la separaziun da la contabilitad e davart la separaziun da 
 
 35
 
-Integrà la frasa tras la cifra I da la LF dals 26 da settember 2014, en vigur dapi il
-1. da fanadur 2016 (CULF 2016 2131; Fegl uffizial federal 2013 4975)
+Integrà la frasa tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
 
 13
 
@@ -938,6 +946,7 @@ SSR vegnan derasads en l’entira Svizra en tudestg, en franzos ed en talian. Il
 federal po prevair excepziuns. Ultra da quai resguarda el ils basegns dals Rumantschs
 tenor l’artitgel 24 alinea 2. En quest connex garantescha el che frequenzas e chanals
 stattan a disposiziun als auters emetturs da programs per mintga gener da diffusiun.
+
 2 Il Cussegl federal fixescha per mintga program la zona da provediment ed il gener da
 
 diffusiun.
@@ -1048,21 +1057,21 @@ Surveglianza da las finanzas
 1 La SSR e las interpresas controlladas d’ella mainan lur cudeschs tenor las prescrip-
 
 ziuns che valan per societads anonimas e tenor ils standards da rendaquint reconuschids da las bursas svizras.
+
 2 Ellas mainan quints separads per quellas activitads, che servan ad ademplir l’inca-
 
 rica da prestaziun dal dretg da concessiun, e per lur ulteriuras activitads.
 3 Il cussegl d’administraziun da la SSR preschenta mintga onn al DATEC:
-36
 
+36
 37
 38
 
-Expressiun tenor la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur
-2016 (CULF 2016 2131; Fegl uffizial federal 2013 4975). Questa midada è vegnida
-resguardada en l’entir decret
-Versiun tenor la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
-CS 172.220.1
+Expressiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975). Questa midada è vegnida resguardada en l’entir decret.
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
+SR 172.220.1
 
 15
 
@@ -1085,6 +1094,7 @@ las finanzas da la SSR. El po dumandar infurmaziuns supplementaras. Dal cussegl
 d’administraziun da la SSR u dals organs incumbensads cun la direcziun suprema da
 las interpresas controlladas da la SSR po il DATEC pretender en spezial indicaziuns
 davart la moda e maniera, co ch’els han ademplì lur responsabladad.
+
 5 Il DATEC po far verificaziuns al lieu tar la SSR e tar las interpresas controlladas
 
 d’ella, sche:
@@ -1114,8 +1124,8 @@ DATEC.
 
 3. chapitel Auters emetturs cun ina incarica da prestaziun
 1. secziun
-Concessiuns cun ina incarica da prestaziun e cun dretg d’ina part da la
-taxa
+Concessiuns cun ina incarica da prestaziun e cun dretg d’ina part
+da la taxa
 Art. 38
 
 Princip
@@ -1136,7 +1146,7 @@ localas u regiunalas cun infurmar en moda cumplessiva en spezial davart
 connexs politics, economics e socials e contribueschan al svilup da la vita
 culturala en la zona da provediment;
 
-CS 614.0
+SR 614.0
 
 Radio e televisiun. LF
 
@@ -1154,6 +1164,7 @@ part dal retgav da las taxas da radio e televisiun.
 3 Per mintga zona da provediment vegn dada ina concessiun cun dretg d’ina part da la
 
 taxa.
+
 4 La concessiun fixescha almain:
 
 a.
@@ -1168,7 +1179,7 @@ c.
 
 ulteriuras exigenzas e cundiziuns ch’il concessiunari sto ademplir.
 
-5 …40
+5 ...40
 
 Art. 39
 
@@ -1196,10 +1207,12 @@ che lur pussaivladads da finanziaziun ch’èn avant maun permettan a l’emettu
 3 Excepziuns pon vegnir previsas per programs regiunals che vegnan emess en in
 
 territori al cunfin linguistic en almain duas linguas naziunalas.
+
 4 Il dumber e l’extensiun da las zonas da provediment vegnan controllads periodica-
 
 main dal Cussegl federal, il pli tard però suenter 10 onns. Adattaziuns minimalas da
 l’extensiun po far il DATEC.
+
 5 Avant che determinar las zonas da provediment ed avant che far midadas essenzialas
 
 vegnan tadlads cunzunt ils chantuns ed ils emetturs concessiunads ch’èn pertutgads
@@ -1207,8 +1220,8 @@ directamain.
 
 40
 
-Abolì tras la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
+Abolì tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
 
 17
 
@@ -1275,11 +1288,11 @@ Cas cuntrari po el reducir u pretender enavos las parts da la taxa d’in conces
 
 18
 
-Versiun tenor la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
-CS 616.1
-Versiun tenor la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
+SR 616.1
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
 
 Radio e televisiun. LF
 
@@ -1360,16 +1373,18 @@ en Svizra;
 
 Traffic da telecommunicaziun
 
-g.44 …
+g.44 ...
 2 Uschenavant ch’i na s’opponan naginas obligaziuns internaziunalas, po la conces-
 
 siun vegnir refusada ad ina persuna giuridica che vegn controllada da l’exteriur, ad ina
 persuna giuridica svizra cun participaziun da l’exteriur u ad ina persuna natirala senza
 dretg da burgais svizzer, sch’il stadi ester correspundent na conceda betg la reciprocitad en ina dimensiun sumeglianta.
+
 3 In emettur respectivamain l’interpresa, a la quala l’emettur appartegna, po survegnir
 
 maximalmain duas concessiuns da televisiun e duas concessiuns da radio. Il Cussegl
 federal po prevair excepziuns per l’introducziun da novas tecnologias da diffusiun.45
+
 Art. 45
 
 Procedura da concessiunament
@@ -1384,11 +1399,13 @@ l’adempliment da l’incarica da prestaziun fin ussa.46
 2 Per dar concessiuns da curta durada po il Cussegl federal prevair ina procedura
 
 speziala.
+
 3 Sch’i vegnan inoltradas pliras annunzias per ina concessiun publitgada, vegn favu-
 
 risà quel petent ch’è il meglier en cas d’ademplir l’incarica da prestaziun. Sche pliras
 annunzias èn per gronda part equivalentas sut quest aspect, vegn favurisà quel petent
 che enritgescha il pli fitg la diversitad da las opiniuns e da las purschidas.
+
 4 Concessiuns per programs che vegnan derasads sin via terrestra e senza fil vegnan
 
 per regla dadas avant la publicaziun uffiziala da las concessiuns correspundentas da
@@ -1400,6 +1417,7 @@ Durada e scadenza da la concessiun
 1 Mintga concessiun vegn dada per in tschert temp. Concessiuns cumparegliablas han
 
 per regla il medem termin da scadenza.
+
 2 Ina concessiun extingua en cas d’ina renunzia da vart da l’emettur da programs, en
 
 cas d’ina privaziun e sche sia durada è scadida.
@@ -1411,13 +1429,13 @@ cas d’ina privaziun e sche sia durada è scadida.
 
 20
 
-Abolì tras la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
-Versiun tenor la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
-Integrà tras la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
-CS 784.10
+Abolì tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
+Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
+SR 784.10
 
 Radio e televisiun. LF
 
@@ -1430,6 +1448,7 @@ Adempliment da l’incarica da prestaziun
 1 Il UFCOM examinescha, sch’il program concessiunà ademplescha l’incarica da
 
 prestaziun. Per sclerir quai po el engaschar posts spezialisads externs u experts.
+
 2 Sch’el constatescha mancanzas considerablas, prenda el mesiras. El po scursanir en
 
 spezial il dretg da parts da la taxa per maximalmain la mesadad, fin che las mancanzas
@@ -1559,7 +1578,18 @@ la disposiziun dal UFCOM pon far recurs tant l’emettur dal program
 respectiv sco er il purschider da servetschs da telecommunicaziun che derasa u che fa
 derasar il program.
 
-3 …49
+3 ...49
+
+48
+49
+
+22
+
+SR 784.10
+Abolì tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
+
+Radio e televisiun. LF
 
 2. chapitel
 
@@ -1569,20 +1599,9 @@ Art. 53
 
 Programs cun dretg d’access
 
-Il dretg d’access a la diffusiun terrestra senza fil han en il rom da la concessiun:
-48
-49
-
-22
-
-CS 784.10
-Abolì tras la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
-
-Radio e televisiun. LF
-
 784.40
 
+Il dretg d’access a la diffusiun terrestra senza fil han en il rom da la concessiun:
 a.
 
 ils programs da la SSR;
@@ -1629,6 +1648,7 @@ Obligaziun e cundiziuns da diffusiun
 ch’è destinada per derasar in program cun dretg d’access, sto derasar quel en qualitad
 suffizienta ed a norma da la concessiun dal program sco er a norma da la concessiun
 da radiocommunicaziun dal dretg da telecommunicaziun.
+
 2 Ils emetturs da programs pajan al titular d’ina concessiun da radiocommunicaziun
 
 ina indemnisaziun ch’è orientada als custs per derasar programs cun dretg d’access. Il
@@ -1638,7 +1658,21 @@ l’artitgel 39 alinea 4 LTC52 betg agiuntà als custs imputabels.
 3 Il Cussegl federal po extender l’obligaziun da diffusiun a servetschs ch’èn cumbi-
 
 nads cun programs cun dretg d’access.
+50
+51
+52
+
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
+SR 784.10
+SR 784.10
+
+23
+
+784.40
 Art. 56
+
+Traffic da telecommunicaziun
 
 Procedura da reconciliaziun e da decisiun
 
@@ -1646,27 +1680,14 @@ Procedura da reconciliaziun e da decisiun
 
 cundiziuns da diffusiun, decida il UFCOM.
 
-50
-51
-52
-
-Versiun tenor la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
-CS 784.10
-CS 784.10
-
-23
-
-784.40
-
-Traffic da telecommunicaziun
-
 2 El sa basa per sia decisiun sin valurs da cumparegliaziun svizras u estras, nun che las
 
 partidas fetschian valair meds da cumprova che giustifitgeschan da divergiar da quai.
+
 3 Per il temp tranter l’inoltraziun da la dumonda e la decisiun legalmain valaivla po el
 
 disponer provisoricamain la diffusiun e fixar las cundiziuns finanzialas.
+
 4 La procedura e l’obligaziun da dar infurmaziuns sa drizzan confurm al senn tenor las
 
 disposiziuns da la LTC53 davart la concessiun da l’access tras purschiders che domineschan il martgà (art. 11, 11a ed 11b LTC).54
@@ -1690,6 +1711,7 @@ Promoziun da novas tecnologias da diffusiun
 
 durant in temp limità l’introducziun da novas tecnologias per la diffusiun da programs, uschenavant ch’i n’èn avant maun naginas pussaivladads da finanziaziun
 suffizientas en la zona da provediment correspundenta.
+
 2 El po infurmar la publicitad davart novas tecnologias, en spezial davart las premissas tecnicas e davart las pussaivladads d’applicaziun, e collavurar per quest intent
 cun terzas persunas.
 3 Las prestaziuns da promoziun tenor ils alineas 1 e 2 vegnan finanziadas tras il retgav
@@ -1703,6 +1725,19 @@ importa maximalmain 1 pertschient da l’entir retgav da la taxa.
 
 fixescha las premissas per survegnir talas.
 
+53
+54
+55
+
+24
+
+SR 784.10
+Vesair l’art. 106 cifra 1 qua sutvart
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
+
+Radio e televisiun. LF
+
 3. chapitel
 
 Diffusiun sur lingias
@@ -1711,21 +1746,9 @@ Art. 59
 
 Programs cun dretg d’access e programs esters
 
-1 En lur zona da provediment ston vegnir derasads sur lingias:
-53
-54
-55
-
-24
-
-CS 784.10
-Vesair l’art. 106 cifra 1 qua sutvart
-Versiun tenor la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
-
-Radio e televisiun. LF
-
 784.40
+
+1 En lur zona da provediment ston vegnir derasads sur lingias:
 
 a.
 
@@ -1739,6 +1762,7 @@ ils programs, per ils quals exista ina concessiun cun incarica da prestaziun.
 
 vegnir derasads sur lingias pervia da lur contribuziun speziala a favur da la furmaziun,
 dal svilup cultural u da la libra furmaziun da l’opiniun.
+
 3 Il Cussegl federal fixescha il dumber maximal dals programs cun dretg d’access
 
 tenor ils alineas 1 e 2 en il rom da las pussaivladads tecnicas dals purschiders da servetschs da telecommunicaziun. Ils programs ston vegnir derasads gratuitamain ed en
@@ -1750,6 +1774,7 @@ uschia las bleras chasadas. Il UFCOM po obligar pli ch’in purschider da servet
 telecommunicaziun per zona da provediment, sche quai è necessari per garantir ch’in
 program possia vegnir recepì da la generalitad. En cas d’ina refusaziun po il UFCOM
 disponer preventivamain la furniziun immediata.
+
 5 Sche l’adempliment da questa obligaziun chaschuna ina grevezza economica in-
 
 supportabla per ils purschiders da servetschs da telecommunicaziun obligads, oblighescha il UFCOM ils emetturs da programs autorisads da pajar ina indemnisaziun
@@ -1778,22 +1803,24 @@ capacitad economica.
 3 Il UFCOM po abolir il dretg avant la fin da la durada disponida, sche l’emettur da
 
 programs na furnescha betg pli las prestaziuns ch’èn vegnidas fixadas en la disposiziun.
+
 4 Il Cussegl federal po extender l’obligaziun da diffusiun a servetschs ch’èn cumbi-
 
 nads cun programs cun dretg d’access.
+
+25
+
+784.40
+
+Traffic da telecommunicaziun
+
 Art. 61
 
 Diffusiun d’auters programs sur lingias
 
 En cas da programs che na vegnan betg derasads tenor ils artitgels 59 e 60, decida il
 purschider da servetschs da telecommunicaziun a norma da las capacitads che al
-stattan a disposiziun per la diffusiun da programs. Per indemnisar ils custs da la dif25
-
-784.40
-
-Traffic da telecommunicaziun
-
-fusiun po en spezial er vegnir resguardà il niz economic ch’il servetsch da diffusiun ha
+stattan a disposiziun per la diffusiun da programs. Per indemnisar ils custs da la diffusiun po en spezial er vegnir resguardà il niz economic ch’il servetsch da diffusiun ha
 per l’emettur da programs.
 Art. 62
 
@@ -1815,10 +1842,12 @@ Princips
 adequatas, betg discriminantas e che resguardan l’egualitad da las schanzas. Sche la
 preparaziun tras ils indrizs dal purschider da servetschs da telecommunicaziun correspunda per gronda part al stadi da la tecnica, n’ha l’emettur da programs nagin dretg
 d’avair agens indrizs per la preparaziun.
+
 2 Tgi che porscha servetschs che controlleschan sco surfatscha d’utilisaziun surordi-
 
 nada la selecziun da programs, sto procurar – tenor il stadi da la tecnica – ch’i vegnia
 renvià en l’emprim pass d’utilisaziun cleramain als programs cun dretg d’access.
+
 3 Ils gestiunaris ed ils purschiders da servetschs u d’indrizs da preparaziun ston:
 
 a.
@@ -1848,16 +1877,15 @@ Uschenavant che quai è necessari per garantir la diversitad da las opiniuns, po
 Cussegl federal – suenter avair tadlà ils circuls pertutgads – prescriver interfatschas
 avertas u decretar autras disposiziuns davart la concepziun tecnica per indrizs u
 servetschs che servan a preparar programs. El resguarda en quest connex en moda
-adequata ils indrizs u ils servetschs ch’èn gia avant maun sin il martgà e conceda
-termins transitorics adequats.
-
 26
 
 Radio e televisiun. LF
 
-Art. 65
-
 784.40
+
+adequata ils indrizs u ils servetschs ch’èn gia avant maun sin il martgà e conceda
+termins transitorics adequats.
+Art. 65
 
 Detretschament
 
@@ -1913,20 +1941,22 @@ Princip
 1 La Confederaziun incassescha ina taxa per finanziar l’adempliment da l’incarica da
 
 prestaziun constituziunala da radio e televisiun (art. 93 al. 2 Cst.).
+
 2 La taxa vegn incassada per chasada e per interpresa.
-3 Il retgav e l’utilisaziun da la taxa na figureschan betg en il quint da la Confederaziun,
-cun excepziun da las indemnisaziuns ch’èn da pajar a la Confederaziun.
 
 56
 
-Versiun tenor la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
 
 27
 
 784.40
 
 Traffic da telecommunicaziun
+
+3 Il retgav e l’utilisaziun da la taxa na figureschan betg en il quint da la Confederaziun,
+cun excepziun da las indemnisaziuns ch’èn da pajar a la Confederaziun.
 
 Art. 68a
 
@@ -1992,24 +2022,25 @@ Disposiziuns generalas
 
 dal mais che suonda la fundaziun da la chasada e finescha l’ultim di dal mais che la
 chasada vegn schliada.
+
 2 Decisiva per incassar la taxa è la fundaziun da la chasada, sco quai ch’ella è inscritta
 
 en il register chantunal u communal d’abitants.
 3 Il Cussegl federal regla la periodicitad da la taxa, il mument che la taxa sto vegnir
 
 pajada sco er sia surannaziun.
-Art. 69a
-
-Chasadas privatas: obligaziun da pajar la taxa
-
-1 Per mintga chasada privata sto vegnir pajada ina taxa da la medema autezza.
 
 28
 
 Radio e televisiun. LF
 
+Art. 69a
+
 784.40
 
+Chasadas privatas: obligaziun da pajar la taxa
+
+1 Per mintga chasada privata sto vegnir pajada ina taxa da la medema autezza.
 2 La definiziun da la chasada privata sa drizza tenor la legislaziun davart l’armonisa-
 
 ziun dals registers.
@@ -2061,19 +2092,14 @@ premess ch’ellas na sajan betg burgaisas svizras.
 
 ziun tenor l’alinea 1, scroda l’obligaziun da pajar la taxa per tut ils commembers da la
 chasada respectiva.
-Art. 69c
-
-Chasadas collectivas
-
-1 Per mintga chasada collectiva sto vegnir pajada ina taxa da la medema autezza.
 
 57
 58
 59
 
-CS 431.02
-CS 831.30
-CS 192.12
+SR 431.02
+SR 831.30
+SR 192.12
 
 29
 
@@ -2081,6 +2107,11 @@ CS 192.12
 
 Traffic da telecommunicaziun
 
+Art. 69c
+
+Chasadas collectivas
+
+1 Per mintga chasada collectiva sto vegnir pajada ina taxa da la medema autezza.
 2 La definiziun da la chasada collectiva sa drizza tenor la legislaziun davart l’armo-
 
 nisaziun dals registers.
@@ -2118,6 +2149,7 @@ l’artitgel 1 alinea 2 litera e LFPA60. El po eliminar l’opposiziun en proced
 scussiun tenor l’artitgel 79 da la Lescha federala dals 11 d’avrigl 188961 davart la
 scussiun ed il concurs (LSC), ed el vala sco autoritad administrativa en il senn da
 l’artitgel 80 alinea 2 cifra 2 LSC.
+
 3 El
 
 na dastga pratitgar naginas autras activitads economicas che quellas ch’èn
@@ -2139,25 +2171,26 @@ da datas che valan per ils organs federals.
 2 L’organ d’incassament prenda las mesiras organisatoricas e tecnicas, per che las
 
 datas sajan segiradas cunter elavuraziuns nunautorisadas. Las datas ch’el obtegna en
-connex cun sia activitad tenor questa lescha dastga el elavurar mo per incassar la taxa,
-ed el dastga surdar questas datas a terzas persunas mo per quests intents.
-3 Datas che permettan da trair conclusiuns davart la sanadad d’ina persuna sco er
 
-davart mesiras da l’agid social che concernan questa persuna, na dastgan betg vegnir
 60
 61
 62
 
 30
 
-CS 172.021
-CS 281.1
-CS 235.1
+SR 172.021
+SR 281.1
+SR 235.1
 
 Radio e televisiun. LF
 
 784.40
 
+connex cun sia activitad tenor questa lescha dastga el elavurar mo per incassar la taxa,
+ed el dastga surdar questas datas a terzas persunas mo per quests intents.
+3 Datas che permettan da trair conclusiuns davart la sanadad d’ina persuna sco er
+
+davart mesiras da l’agid social che concernan questa persuna, na dastgan betg vegnir
 communitgadas a terzas persunas. Questas datas dastgan vegnir arcunadas tar terzas
 persunas en furma codada (codaziun dal cuntegn). Las datas dastgan vegnir decodadas mo tras l’organ d’incassament. Las persunas ch’èn incaricadas cun lavurs da tgira,
 da mantegniment u da programmaziun dastgan elavurar talas datas en ils sistems
@@ -2193,6 +2226,7 @@ periodicitad che vala per la furniziun a la plattafurma d’informatica e da com
 
 derivan dal retgav da la taxa per lur investiziuns specificas ch’èn necessarias per
 pudair transmetter las datas a quest organ.
+
 5 L’organ d’incassament po duvrar sistematicamain il numer d’assicuranza tenor
 
 l’artitgel 50c da la Lescha federala dals 20 da december 194664 davart l’assicuranza
@@ -2211,12 +2245,11 @@ davart las datas furnidas.
 tenor l’alinea 1. El regla ils detagls davart la dimensiun e l’elavuraziun da las datas,
 davart la periodicitad da las furniziuns da datas sco er davart las contribuziuns als
 chantuns ed a las vischnancas tenor l’alinea 4.
-
 63
 64
 
-CS 431.02
-CS 831.10
+SR 431.02
+SR 831.10
 
 31
 
@@ -2236,6 +2269,7 @@ Obligaziun da las interpresas da pajar la taxa
 
 fiscala terminada l’onn chalendar precedent tenor l’artitgel 34 da la Lescha federala
 dals 12 da zercladur 200965 davart la taglia sin la plivalur (LTPV), la svieuta minimala fixada dal Cussegl federal.
+
 2 Sco interpresa vala, tgi ch’è inscrit tar la AFT en il register da las persunas obligadas
 
 da pajar la taglia sin la plivalur.
@@ -2274,6 +2308,7 @@ Pajament da la taxa ed execuziun
 
 a quint, ed ella surannescha 5 onns suenter ch’ella avess stuì vegnir pajada. Per pajaments retardads vegn debità senza admoniziun in tschains da retard da 5 pertschient
 per onn.
+
 2 Sche la persuna ch’è obligada da pajar la taxa fa opposiziun, decretescha la AFT ina
 disposiziun davart l’autezza da la taxa debitada ed eliminescha a medem temp l’opposiziun tenor l’artitgel 79 LSC66.
 
@@ -2282,8 +2317,8 @@ disposiziun davart l’autezza da la taxa debitada ed eliminescha a medem temp l
 
 32
 
-CS 641.20
-CS 281.1
+SR 641.20
+SR 281.1
 
 Radio e televisiun. LF
 
@@ -2307,6 +2342,7 @@ Rapport da la AFT
 1 En sia contabilitad sto la AFT separar l’activitad per incassar la taxa da las ulteriuras
 
 activitads.
+
 2 Ella publitgescha mintga onn il quint annual ed in rapport davart sia activitad en
 
 connex cun l’incassament da la taxa.
@@ -2328,7 +2364,7 @@ Taxas d’utilisaziun per la recepziun terrestra senza fil70
 
 Art. 71
 
-…71
+...71
 
 Ils chantuns pon prevair taxas per la recepziun da programs da radio e televisiun che
 vegnan derasads sin via terrestra e senza fil, e quai sin basa d’in mandat da distribuziun public.
@@ -2339,13 +2375,13 @@ vegnan derasads sin via terrestra e senza fil, e quai sin basa d’in mandat da 
 70
 71
 
-CS 641.20
-CS 172.021
-CS 641.20
-Integrà tras la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
-Abolì tras la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
+SR 641.20
+SR 172.021
+SR 641.20
+Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
+Abolì tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
 
 33
 
@@ -2354,8 +2390,8 @@ Abolì tras la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. d
 Traffic da telecommunicaziun
 
 5. titel
-Mesiras per proteger la diversitad e per promover la qualitad dals
-programs
+Mesiras per proteger la diversitad e per promover la qualitad
+dals programs
 1. chapitel Garanzia da l’access als eveniments publics
 Art. 72
 
@@ -2391,17 +2427,19 @@ societad
 1 Il rapportar davart eveniments d’ina impurtanza considerabla per la societad sto
 
 vegnir rendì libramain accessibel per ina part essenziala da la generalitad.
+
 2 Il DATEC maina ed actualisescha regularmain ina glista d’eveniments naziunals ed
 
 internaziunals d’ina impurtanza considerabla per la societad.
+
 3 Las glistas che vegnan manadas dals stadis contractants da la Convenziun europeica
 
 dals 5 da matg 198972 davart la televisiun transcunfinala èn impegnativas per ils
 emetturs da programs da televisiun svizzers en il stadi respectiv.
 
 2. chapitel
-Mesiras cunter la periclitaziun da la diversitad da las opiniuns e da las
-purschidas73
+Mesiras cunter la periclitaziun da la diversitad da las opiniuns e da
+las purschidas73
 Art. 74
 
 Periclitaziun da la diversitad d’opiniun e da purschida
@@ -2413,9 +2451,9 @@ Periclitaziun da la diversitad d’opiniun e da purschida
 
 34
 
-CS 0.784.405
-Versiun tenor la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
+SR 0.784.405
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
 
 Radio e televisiun. LF
 
@@ -2462,8 +2500,8 @@ c.
 adatteschia, sche las mesiras èn evidentamain nunsuffizientas, las structuras
 da l’interpresa pertutgant sia gestiun e sia organisaziun.
 
-3. chapitel:
-Scolaziun e furmaziun supplementara dal persunal da program
+3. chapitel
+Scolaziun e furmaziun supplementara dal persunal da program76
 Art. 76
 La Confederaziun po promover la scolaziun e la furmaziun supplementara dal persunal da program, particularmain tras contribuziuns ad instituziuns da scolaziun e
 furmaziun supplementara. Il UFCOM regla ils criteris da surdada da las contribuziuns
@@ -2471,10 +2509,13 @@ e decida davart lur pajament.
 
 74
 75
+76
 
-CS 251
-Versiun da la frasa tenor la cifra I da la LF dals 26 da settember 2014, en vigur dapi il
-1. da fanadur 2016 (CULF 2016 2131; Fegl uffizial federal 2013 4975)
+SR 251
+Versiun da la frasa tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il
+1. da fan. 2016 (AS 2016 2131; BBl 2013 4975).
+Questa midada tenor la LF dals 20 da zer. 2014 davart il perfecziunament, en vigur dapi il
+1. da schan. 2017, concerna mo il text talian (AS 2016 689; BBl 2013 3729).
 
 35
 
@@ -2493,7 +2534,7 @@ Il Cussegl federal regla las premissas ed ils criteris da calculaziun ch’èn a
 per ils projects da perscrutaziun en il sectur da radio e televisiun cun agid da las taxas
 da concessiun (art. 22).
 
-2. secziun:
+2. secziun
 Fundaziun per la retschertga davart l’utilisaziun da radio e televisiun
 Art. 78
 
@@ -2517,6 +2558,7 @@ Rapport e consegna da datas
 1 La fundaziun publitgescha almain ina giada per onn ils resultats ils pli impurtants da
 
 sias retschertgas.
+
 2 Ella metta a disposiziun las datas fundamentalas d’utilisaziun a terzas persunas per
 
 pretschs che cuvran ils custs. Ella furnescha gratuitamain las datas a la perscrutaziun
@@ -2532,14 +2574,14 @@ approvà dal DATEC.
 
 tants dals ulteriurs emetturs svizzers. Ultra da quai vegnan elegidas autras persunas en
 il cussegl da fundaziun. I vegn guardà che las regiuns linguisticas e las schlattainas
-sajan represchentadas adequatamain en il cussegl da fundaziun.76
+sajan represchentadas adequatamain en il cussegl da fundaziun.77
 
-76
+77
 
 36
 
-Versiun tenor la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
 
 Radio e televisiun. LF
 
@@ -2558,7 +2600,7 @@ e televisiun per sviluppar e per sa procurar metodas e sistems da retschertga.
 2 Il Cussegl federal fixescha l’import il mument ch’el determinescha l’autezza da las
 
 taxas da radio e televisiun.
-3 La Lescha da subvenziuns dals 5 d’october 199077 è applitgabla. Las activitads
+3 La Lescha da subvenziuns dals 5 d’october 199078 è applitgabla. Las activitads
 
 tenor ils artitgels 78 e 79 ston vegnir separadas d’eventualas autras activitads en la
 contabilitad da la fundaziun e d’eventualas filialas.
@@ -2602,7 +2644,7 @@ Incumbensas
 
 1 L’autoritad da recurs è cumpetenta per:
 
-a.78 tractar recurs concernent il cuntegn da publicaziuns redacziunalas sco er
+a.79 tractar recurs concernent il cuntegn da publicaziuns redacziunalas sco er
 concernent la refusa da l’access al program u a l’ulteriura purschida publicistica da la SSR (art. 94–98);
 b.
 
@@ -2610,12 +2652,12 @@ eleger e survegliar ils posts da mediaziun (art. 91).
 
 2 Ella fa mintga onn in rapport da lavur per mauns dal Cussegl federal.
 
-77
 78
+79
 
-CS 616.1
-Versiun tenor la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
+SR 616.1
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
 
 37
 
@@ -2634,7 +2676,7 @@ Organisaziun
 
 1 Sch’il Cussegl federal na prevesa betg reglas divergentas, è applitgabla l’Ordinaziun
 
-dals 3 da zercladur 199679 davart las cumissiuns.
+dals 3 da zercladur 199680 davart las cumissiuns.
 2 L’autoritad da recurs s’organisescha sezza. Ella decretescha in reglament davart sia
 
 organisaziun e sia gestiun. Quest reglament sto vegnir approvà dal Cussegl federal.
@@ -2660,36 +2702,36 @@ Princips
 er las convenziuns internaziunalas respectivas vegnian observadas. Per tractar recurs
 concernent il cuntegn da publicaziuns redacziunalas sco er concernent la refusa da
 l’access al program u a l’ulteriura purschida publicistica da la SSR (art. 83 al. 1 lit. a
-ed art. 94–98) è cumpetenta l’autoritad da recurs.80
+ed art. 94–98) è cumpetenta l’autoritad da recurs.81
 2 Mesiras da surveglianza che sa refereschan a la producziun ed a la preparaziun dals
 
 programs e da l’ulteriura purschida publicistica da la SSR sco er puras controllas da
-l’opportunitad n’èn betg admessas.81
-3 Las disposiziuns da la LFPA82 vegnan applitgadas per la procedura da surveglianza,
+l’opportunitad n’èn betg admessas.82
+3 Las disposiziuns da la LFPA83 vegnan applitgadas per la procedura da surveglianza,
 sche la lescha qua avant maun na divergescha betg da quai.
 4 En la procedura da surveglianza da l’autoritad da recurs (art. 91–98) n’èn admessas
 
-naginas mesiras preventivas.83
-
-79
+naginas mesiras preventivas.84
 
 80
+
 81
 82
 83
+84
 
 38
 
-[CULF 1996 1651, 2000 1157, 2008 5949 cifra II. CULF 2009 6137 cifra II 1]. Vesair ussa:
-ils art. 8a ss. da l’Ordinaziun dals 25 da november 1998 davart l’organisaziun da la regenza
-e da l’administraziun (CS 172.010.1)
-Versiun tenor la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
-Versiun tenor la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
-CS 172.021
-Versiun tenor la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
+[AS 1996 1651, 2000 1157, 2008 5949 cifra II. AS 2009 6137 cifra II 1]. Vesair ussa:
+ils art. 8a ss. da l’O dals 25 da nov. 1998 davart l’organisaziun da la regenza e da
+l’administraziun (SR 172.010.1).
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
+SR 172.021
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
 
 Radio e televisiun. LF
 
@@ -2698,7 +2740,7 @@ Radio e televisiun. LF
 5 L’autoritad da recurs giuditgescha mo recurs concernent publicaziuns redacziunalas
 
 cumparidas e concernent la refusa da l’access al program u a l’ulteriura purschida
-publicistica da la SSR. Ella n’intervegn betg d’uffizi.84
+publicistica da la SSR. Ella n’intervegn betg d’uffizi.85
 Art. 87
 
 Publicitad
@@ -2718,7 +2760,7 @@ vegnir protegidas, sche quai è necessari per ademplir las incumbensas surdadas 
 questa lescha.
 2 L’elavuraziun da datas tras las autoritads da surveglianza e la surveglianza respec-
 
-tiva sa drizzan tenor las disposiziuns da la Lescha federala dals 19 da zercladur 199285
+tiva sa drizzan tenor las disposiziuns da la Lescha federala dals 19 da zercladur 199286
 davart la protecziun da datas, che valan per ils organs federals.
 
 2. secziun
@@ -2747,17 +2789,17 @@ restrenscher, da la suspender u da la retrair.
 
 2 Sin dumonda da l’autoritad da recurs (art. 97 al. 4) po il DATEC scumandar il pro-
 
-gram u decretar cundiziuns per l’activitad da diffusiun.86
+gram u decretar cundiziuns per l’activitad da diffusiun.87
 
-84
 85
 86
+87
 
-Versiun tenor la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
-CS 235.1
-Versiun tenor la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
+SR 235.1
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
 
 39
 
@@ -2804,16 +2846,16 @@ g.
 
 cuntrafa a mesiras en il senn da l’artitgel 75 (concentraziun da las medias);
 
-h.87
+h.88
 
-…
+...
 
 2 Cun in import fin 10 000 francs po vegnir engrevgià, tgi che n’ademplescha betg, tgi
 
 che ademplescha cun retard u en moda incumpletta ina da las suandantas obligaziuns
 u fa faussas indicaziuns:
 
-87
+88
 
 40
 
@@ -2868,8 +2910,8 @@ l.
 obligaziun da respectar il territori da concessiun fixada dal Cussegl federal per
 derasar u per laschar derasar programs (art. 52 al. 3);
 
-Abolì tras la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
+Abolì tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
 
 Radio e televisiun. LF
 
@@ -2888,7 +2930,7 @@ l’import da la sancziun.
 2. chapitel
 1. secziun
 
-Surveglianza tras l’autoritad da recurs88
+Surveglianza tras l’autoritad da recurs89
 Procedura da reclamaziun tar il post da mediaziun
 
 Art. 91
@@ -2907,13 +2949,13 @@ emissiuns redacziunalas emessas pervia da violaziun dals artitgels 4 e 5 da
 questa lescha u dal dretg internaziunal ch’è impegnativ per ils emetturs da
 programs svizzers;
 
-abis.89 contribuziuns concepidas da la redacziun e cumparidas en l’ulteriura purschida publicistica da la SSR pervia da violaziun da l’artitgel 5a;
-b.90 la refusa da l’access al program d’emetturs svizzers u a la part da l’ulteriura
+abis.90 contribuziuns concepidas da la redacziun e cumparidas en l’ulteriura purschida publicistica da la SSR pervia da violaziun da l’artitgel 5a;
+b.91 la refusa da l’access al program d’emetturs svizzers u a la part da l’ulteriura
 purschida publicistica da la SSR concepida da la redacziun.
 4 Ils posts da mediaziun da las regiuns linguisticas èn suttamess a la surveglianza da
 
 l’autoritad da recurs.
-Art. 9291
+Art. 9292
 
 Reclamaziun
 
@@ -2928,23 +2970,23 @@ b.
 
 cunter la refusa da l’access (art. 91 al. 3 lit. b).
 
-2 Las reclamaziuns ston vegnir inoltradas entaifer 20 dis suenter la cumpariziun da
+2 Las reclamaziuns ston vegnir inoltradas entaifer 20 dis suenter la cumpariziun da la
 
-la publicaziun contestada u suenter la refusa da la dumonda d’access en il senn da
+publicaziun contestada u suenter la refusa da la dumonda d’access en il senn da
 l’artitgel 91 alinea 3 litera b.
-88
 89
 90
 91
+92
 
-Versiun tenor la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
-Integrà tras la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
-Versiun tenor la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
-Versiun tenor la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
+Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
 
 41
 
@@ -2959,6 +3001,7 @@ contestada. L’emprima publicaziun contestada na dastga dentant betg esser cump
 
 ziun en l’ulteriura purschida publicistica da la SSR, sche questas contribuziuns èn
 cumparidas en il medem dossier d’elecziuns u da votaziuns.
+
 5 La reclamaziun sto vegnir inoltrada en scrit, ed ella sto vegnir documentada, sch’ella
 
 pertutga l’ulteriura purschida publicistica da la SSR. En ina curta motivaziun stoi
@@ -3010,7 +3053,7 @@ Radio e televisiun. LF
 
 2. secziun
 
-Procedura da recurs tar l’autoritad da recurs92
+Procedura da recurs tar l’autoritad da recurs93
 
 Art. 94
 
@@ -3020,12 +3063,12 @@ Dretg da far recurs
 
 1 Recurs cunter ina publicaziun redacziunala cumparida u cunter ina refusa da l’access
 
-pon vegnir inoltrads:93
+pon vegnir inoltrads:94
 a.
 
 è stà participà a la procedura da reclamaziun davant il post da mediaziun; e
 
-b.94
+b.95
 
 da persunas che cumprovan ina stretga relaziun tar l’object da las publicaziuns
 redacziunalas contestadas u da persunas, da las qualas la dumonda d’access
@@ -3034,10 +3077,11 @@ redacziunalas contestadas u da persunas, da las qualas la dumonda d’access
 2 Er persunas natiralas che na cumprovan betg ina stretga relaziun tar l’object da las
 
 publicaziuns redacziunalas contestadas pon far recurs, sch’ellas preschentan almain
-20 suttascripziuns.95
+20 suttascripziuns.96
+
 3 Persunas natiralas che fan in recurs tenor l’alinea 2, ston avair almain 18 onns ed
 
-avair il dretg da burgais svizzer ubain ina permissiun da domicil u da dimora.96
+avair il dretg da burgais svizzer ubain ina permissiun da domicil u da dimora.97
 4 Recurs po far er il DATEC; en quest cas na valan betg las premissas tenor l’alinea 1.
 
 Art. 95
@@ -3053,12 +3097,12 @@ agiuntà al recurs.
 suenter la diffusiun da l’emissiun respectiva.
 3 Il recurs sto inditgar curtamain:
 
-92
 93
 94
 95
 96
 97
+98
 
 a.
 
@@ -3067,20 +3111,20 @@ per ils emetturs da programs svizzers; u
 
 b.
 
-quant enavant che la refusa da l’access (art. 91 al. 3 lit. b) cuntrafa al dretg.97
+quant enavant che la refusa da l’access (art. 91 al. 3 lit. b) cuntrafa al dretg.98
 
-Versiun tenor la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
-Versiun tenor la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
-Versiun tenor la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
-Versiun tenor la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
-Versiun tenor la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
-Versiun tenor la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
 
 43
 
@@ -3095,6 +3139,7 @@ Entrada en chaussa e correspundenza
 
 recurs fatgs sin il termin, che n’adempleschan betg tut las premissas formalas. En
 quest cas n’han ils recurrents nagins dretgs da partida.
+
 2 Sch’il recurs n’è betg evidentamain inadmissibel u nunmotivà, envida l’autoritad da
 
 recurs l’emettur da programs a prender posiziun.
@@ -3118,17 +3163,19 @@ cuntegn tenor ils artitgels 4, 5 e 5a u tenor il dretg internaziunal respectiv; 
 
 b.
 
-la refusa da l’access (art. 91 al. 3 lit. b) cuntrafa al dretg.98
+la refusa da l’access (art. 91 al. 3 lit. b) cuntrafa al dretg.99
 
 3 Sche l’autoritad da recurs constatescha ina violaziun, po ella prender u proponer las
 
 mesiras previsas en l’artitgel 89.
+
 4 En cas da grevas cuntravenziuns repetidas cunter las obligaziuns tenor l’artitgel 4
 
 alineas 1 e 3 sco er tenor l’artitgel 5 concernent il program u cunter las obligaziuns
 correspundentas concernent l’ulteriura purschida publicistica da la SSR (art. 5a) po
 l’autoritad da recurs inoltrar al DATEC ina dumonda per in scumond d’emissiun
-(art. 89 al. 2).99
+(art. 89 al. 2).100
+
 Art. 98
 
 Custs
@@ -3136,16 +3183,15 @@ Custs
 1 La procedura da recurs davant l’autoritad da recurs è gratuita.
 2 Per recurs da levsenn pon vegnir adossads ils custs da procedura a la persuna re-
 
-currenta. La LFPA100 è applitgabla.
+currenta. La LFPA101 è applitgabla.
 
-98
-
-Versiun tenor la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
 99
-Versiun tenor la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
-100 CS 172.021
+
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
+100 Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
+101 SR 172.021
 
 44
 
@@ -3157,15 +3203,17 @@ Radio e televisiun. LF
 
 Protecziun giuridica
 
-Art. 99101
+Art. 99102
 1 La protecziun giuridica sa drizza tenor las disposiziuns generalas da la giurisdicziun
 
 federala.
+
 2 Cunter
+
+UFCOM.
 
 las disposiziuns da l’organ d’incassament poi vegnir fatg recurs tar il
 
-UFCOM.
 3 Cunter las decisiuns da l’autoritad da recurs poi vegnir fatg recurs directamain tar il
 
 Tribunal federal.
@@ -3197,6 +3245,7 @@ tractar dumondas.
 
 ziun e po tegnair quint da la capacitad economica limitada da la persuna natirala u
 giuridica, da la quala vegn incassada la taxa.
+
 3 L’autoritad cumpetenta po pretender ina garanzia adequata da la persuna obligada da
 
 pajar la taxa.
@@ -3209,19 +3258,17 @@ Art. 101
 
 Cuntravenziuns
 
-1 …102
+1 ...103
 2 Cun ina multa da fin 100 000 francs vegn chastià tgi che cuntrafa intenziunadamain
 
 ad ina disposiziun en vigur da l’autoritad da surveglianza cumpetenta u ad ina decisiun en vigur da las instanzas da meds legals.
-3 Cun ina multa da fin 100 000 francs vegn chastià tgi che influenzescha tras faussas
 
-indicaziuns a sia favur ina procedura da concessiun u ina procedura per midar ina concessiun.
-101
+102
 
-Versiun tenor la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
-102 Abolì tras la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
+103 Abolì tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
 
 45
 
@@ -3229,6 +3276,9 @@ Versiun tenor la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1.
 
 Traffic da telecommunicaziun
 
+3 Cun ina multa da fin 100 000 francs vegn chastià tgi che influenzescha tras faussas
+
+indicaziuns a sia favur ina procedura da concessiun u ina procedura per midar ina concessiun.
 4 En cas levs poi vegnir desistì d’in chasti.
 
 Art. 102
@@ -3237,8 +3287,8 @@ Cumpetenza e procedura
 
 1 La persecuziun ed il giudicament d’acts chastiabels èn chaussa dal UFCOM. La
 
-Lescha federala dals 22 da mars 1974103 davart il dretg penal administrativ è applitgabla.
-2 …104
+Lescha federala dals 22 da mars 1974104 davart il dretg penal administrativ è applitgabla.
+2 ...105
 
 10. titel
 1. chapitel
@@ -3255,57 +3305,55 @@ surdadas ad in’autra autoritad. El decretescha las disposiziuns executivas. El
 delegar al DATEC da decretar las prescripziuns administrativas e tecnicas.
 Art. 104
 
-Cunvegnas internaziunalas105
+Cunvegnas internaziunalas106
 
 1 Il Cussegl federal po concluder contracts internaziunals d’ina impurtanza limitada
 
 che pertutgan il champ d’applicaziun da questa lescha.
+
 2 Il Cussegl federal po delegar al DATEC u al UFCOM la cumpetenza da concluder
 
-contracts internaziunals che reglan dumondas tecnicas u administrativas.106
+contracts internaziunals che reglan dumondas tecnicas u administrativas.107
+
 Art. 105
 
 Aboliziun e midada dal dretg vertent
 
 L’aboliziun e la midada dal dretg vertent vegnan regladas en l’agiunta.
+
+104
+105
+
+SR 313.0
+Abolì tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
+106 Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
+107 Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
+
+46
+
+Radio e televisiun. LF
+
 Art. 106
 
-Coordinaziun cun la midada dals 24 da mars 2006107 da la Lescha
-da telecommunicaziun dals 30 d’avrigl 1997 e cun la midada dals
+784.40
+
+Coordinaziun cun la midada dals 24 da mars 2006108 da la Lescha da
+telecommunicaziun dals 30 d’avrigl 1997 e cun la midada dals
 24 da mars 2006 da la Lescha davart il Tribunal federal dals
 17 da zercladur 2005
 
 1. Independentamain dal fatg, sche la lescha qua avant maun (LRTV) u sche la
 midada dals 24 da mars 2006 da la Lescha da telecommunicaziun dals 30 d’avrigl
-1997108 entra en vigur sco emprim, sa cloma – cun l’entrada en vigur da la lescha
-103
-104
-105
-106
-107
-108
-
-46
-
-CS 313.0
-Abolì tras la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
-Versiun tenor la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
-Versiun tenor la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
-CULF 2007 921
-CS 784.10
-
-Radio e televisiun. LF
-
-784.40
-
+1997109 entra en vigur sco emprim, sa cloma – cun l’entrada en vigur da la lescha
 che entra pli tard en vigur sco er sche omaduas leschas entran en vigur a medem temp
-– l’artitgel 56 alinea 4 LRTV109 sco suonda: …
-2. e 3.
-
-…110
+– l’artitgel 56 alinea 4 LRTV110 sco suonda: ...
+Art. 56 al. 4
+...
+2. e 3.111
+...
 
 2. chapitel
 
@@ -3317,8 +3365,9 @@ Concessiuns da radio e televisiun
 
 1 Las concessiuns per ils programs da radio e televisiun ch’èn vegnidas dadas sin
 
-fundament da la Lescha federala dals 21 da zercladur 1991111 davart radio e televisiun (LRTV 1991), valan vinavant – cun resalva da l’alinea 2 – fin a lur scadenza,
+fundament da la Lescha federala dals 21 da zercladur 1991112 davart radio e televisiun (LRTV 1991), valan vinavant – cun resalva da l’alinea 2 – fin a lur scadenza,
 sch’ils emetturs na desistan betg expressivamain da talas.
+
 2 Suenter l’entrada en vigur da questa lescha po il Cussegl federal desdir las conces-
 
 siuns da la SSR, da swissinfo/SRI, da la Teletext SA sco er da quels emetturs che
@@ -3332,30 +3381,22 @@ l’entrada en vigur da questa lescha.
 4 Il DATEC po prolungar autras concessiuns dadas sin fundament da la LRTV 1991
 
 per maximalmain 5 onns a partir da l’entrada en vigur da questa lescha. En las concessiuns prolungadas po vegnir previs in dretg da desditga.
+
 5 Sche las concessiuns da la SSR u da swissinfo/SRI valan vinavant u sch’ellas ve-
 
 gnan prolungadas, èn applitgabels tenor il senn ils artitgels 22 sco er 25 alineas 5 e 6.
-6 Per las autras concessiuns che valan vinavant u ch’èn vegnidas prolungadas èn
 
-applitgablas tenor il senn las disposiziuns pertutgant concessiuns cun incarica da
-prestaziun tenor l’artitgel 22 sco er tenor ils artitgels 44–50.
-Art. 108
-
-Plan da rait d’emetturs
-
-Il Cussegl federal po prolungar u – suenter avair tadlà la Cumissiun federala da communicaziun – midar las directivas per la planisaziun da rait d’emetturs tenor l’artitgel 8 alinea 1 LRTV 1991112 fin maximalmain 5 onns suenter l’entrada en vigur da
-questa lescha.
-
+108
 109
 110
 111
+112
 
-Integrà text qua survart
-Las midadas pon vegnir consultadas en la CULF 2007 737
-[CULF 1992 601, 1993 3354, 1997 2187 agiunta cifra 4, 2000 1891 cifra VIII 2, 2001 2790
-agiunta cifra 2, 2002 1904 art. 36 cifra 2, 2004 297 cifra I 3 1633 cifra I 9 4929 art. 21
-cifra 3, 2006 1039 art. 2]
-112 [CULF 1992 601, 1993 3354, 1997 2187 agiunta cifra 4, 2000 1891 cifra VIII 2, 2001 2790
+AS 2007 921
+SR 784.10
+Integrà text qua survart.
+Las midadas pon vegnir consultadas en la AS 2007 737.
+[AS 1992 601, 1993 3354, 1997 2187 agiunta cifra 4, 2000 1891 cifra VIII 2, 2001 2790
 agiunta cifra 2, 2002 1904 art. 36 cifra 2, 2004 297 cifra I 3 1633 cifra I 9 4929 art. 21
 cifra 3, 2006 1039 art. 2]
 
@@ -3365,6 +3406,16 @@ cifra 3, 2006 1039 art. 2]
 
 Traffic da telecommunicaziun
 
+6 Per las autras concessiuns che valan vinavant u ch’èn vegnidas prolungadas èn
+
+applitgablas tenor il senn las disposiziuns pertutgant concessiuns cun incarica da
+prestaziun tenor l’artitgel 22 sco er tenor ils artitgels 44–50.
+Art. 108
+
+Plan da rait d’emetturs
+
+Il Cussegl federal po prolungar u – suenter avair tadlà la Cumissiun federala da communicaziun – midar las directivas per la planisaziun da rait d’emetturs tenor l’artitgel 8 alinea 1 LRTV 1991113 fin maximalmain 5 onns suenter l’entrada en vigur da
+questa lescha.
 Art. 109
 
 Contribuziuns or da las taxas da radio e televisiun
@@ -3372,15 +3423,16 @@ Contribuziuns or da las taxas da radio e televisiun
 1 Ils emetturs da programs da radio e televisiun che survegnan il mument da l’entrada
 
 en vigur da questa lescha ina part dal retgav da las taxas da radio e televisiun tenor
-l’artitgel 17 alinea 2 LRTV 1991113, pon far valair vinavant in dretg d’ina part da la
+l’artitgel 17 alinea 2 LRTV 1991114, pon far valair vinavant in dretg d’ina part da la
 taxa fin a la scadenza da lur concessiun tenor l’artitgel 107. L’autorisaziun per ina part
 da la taxa e la calculaziun da la part sa drizzan tenor l’artitgel 17 alinea 2 da la LRTV
-1991 sco er tenor l’artitgel 10 da l’Ordinaziun dals 6 d’october 1997114 davart radio e
+1991 sco er tenor l’artitgel 10 da l’Ordinaziun dals 6 d’october 1997115 davart radio e
 televisiun.
 2 Il UFCOM po – en il rom da las premissas tenor l’alinea 1 – pajar parts da la taxa ad
 
 emetturs che han ina concessiun tenor la LRTV 1991 e che han cumenzà ad emetter
 suenter l’entrada en vigur da questa lescha.
+
 3 Il Cussegl federal resguarda il basegn finanzial cun fixar la taxa da radio e televisiun
 
 (art. 70).
@@ -3388,7 +3440,7 @@ suenter l’entrada en vigur da questa lescha.
 
 las concessiuns cun dretg d’ina part da la taxa tenor ils artitgels 38–42, il pli tard
 dentant 5 onns suenter l’entrada en vigur da questa lescha.
-Art. 109a115
+Art. 109a116
 
 Surplis da las parts da la taxa
 
@@ -3396,6 +3448,9 @@ Surplis da las parts da la taxa
 
 (art. 38) ch’existan il mument da l’entrada en vigur da questa disposiziun vegnan
 utilisads a favur dals emetturs cun dretg d’ina part da la taxa:
+
+113
+
 a.
 
 per in quart per la scolaziun e la furmaziun supplementara da lur emploiads;
@@ -3404,6 +3459,22 @@ b.
 
 per trais quarts per la promoziun da novas tecnologias da diffusiun tenor
 l’artitgel 58 sco er per proceduras digitalas da producziun televisiva.
+
+[AS 1992 601, 1993 3354, 1997 2187 agiunta cifra 4, 2000 1891 cifra VIII 2, 2001 2790
+agiunta cifra 2, 2002 1904 art. 36 cifra 2, 2004 297 cifra I 3 1633 cifra I 9 4929 art. 21
+cifra 3, 2006 1039 art. 2]
+114 [AS 1992 601, 1993 3354, 1997 2187 agiunta cifra 4, 2000 1891 cifra VIII 2, 2001 2790
+agiunta cifra 2, 2002 1904 art. 36 cifra 2, 2004 297 cifra I 3 1633 cifra I 9 4929 art. 21
+cifra 3, 2006 1039 art. 2]
+115 [AS 1997 2903, 2004 4531, 2006 4395]
+116 Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
+
+48
+
+Radio e televisiun. LF
+
+784.40
 
 2 Fin 10 pertschient dals surplis pon vegnir duvrads per l’infurmaziun generala da la
 
@@ -3416,33 +3487,19 @@ retegnida sco reserva da liquiditad.
 
 Cussegl federal regla las premissas ed ils criteris da calculaziun, tenor ils quals il
 UFCOM paja las contribuziuns.
-
-113
-
-[CULF 1992 601, 1993 3354, 1997 2187 agiunta cifra 4, 2000 1891 cifra VIII 2, 2001 2790
-agiunta cifra 2, 2002 1904 art. 36 cifra 2, 2004 297 cifra I 3 1633 cifra I 9 4929 art. 21
-cifra 3, 2006 1039 art. 2]
-114 [CULF 1997 2903, 2004 4531, 2006 4395]
-115 Integrà tras la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
-
-48
-
-Radio e televisiun. LF
-
-Art. 109b116
-
-784.40
+Art. 109b117
 
 Introducziun da la taxa da radio e televisiun
 
 1 Il Cussegl federal determinescha la data, a partir da la quala vegn incassada la nova
 
 taxa da radio e televisiun.
+
 2 Fin lura vegn la taxa da recepziun per la recepziun privata e commerziala da pro-
 
 grams incassada tenor il dretg vertent (art. 68–70 ed art. 101 al. 1 da la Lescha federala
-dals 24 da mars 2006117 davart radio e televisiun).
+dals 24 da mars 2006118 davart radio e televisiun).
+
 3 L’utilisaziun dal retgav da la taxa da recepziun sa drizza tenor las disposiziuns dal
 
 nov dretg davart la taxa da radio e televisiun.
@@ -3454,7 +3511,7 @@ instanza.
 5 Per l’emprima perioda da la taxa d’interpresas po el fixar ina perioda da calculaziun
 
 che divergescha da l’artitgel 70 alinea 1.
-Art. 109c118
+Art. 109c119
 
 Chasadas privatas senza pussaivladads da recepziun
 
@@ -3462,6 +3519,7 @@ Chasadas privatas senza pussaivladads da recepziun
 
 parats adattads per recepir programs da radio u televisiun n’èn pronts per il diever u en
 funcziun, dispensads da la taxa per ina perioda da taxaziun.
+
 2 Il Cussegl federal fixescha las categorias d’apparats che valan sco adattadas per
 
 recepir programs.
@@ -3472,6 +3530,21 @@ controllar, sche las premissas da deliberaziun èn ademplidas.
 
 funcziun en la chasada in apparat adattà per recepir programs avant la scadenza da la
 perioda da taxaziun, sto annunziar quai ordavant a l’organ d’incassament.
+
+117
+
+Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
+118 AS 2007 737
+119 Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016
+(AS 2016 2131; BBl 2013 4975).
+
+49
+
+784.40
+
+Traffic da telecommunicaziun
+
 5 Cun ina multa fin 5000 francs vegn chastià, tgi che appartegna ad ina chasada ch’è
 
 dispensada da la taxa tenor l’alinea 1, en la quala in apparat adattà per recepir programs è pront per il diever u en funcziun, senza avair annunzià quai ordavant a l’organ
@@ -3482,33 +3555,21 @@ UFCOM las datas persunalas che vegnan duvradas per ina persecuziun penala tenor
 l’alinea 5. Il Cussegl federal po decretar disposiziuns davart la dimensiun da questas
 datas, davart l’access a las datas, davart il dretg d’elavurar las datas sco er davart la
 conservaziun e la segirezza da las datas.
+
 7 La dispensaziun da l’obligaziun da pajar la taxa finescha 5 onns suenter la data, a
 
 partir da la quala la taxa è vegnida incassada tenor l’artitgel 109b alinea 1.
-116
-
-Integrà tras la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
-117 CULF 2007 737
-118 Integrà tras la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur 2016
-(CULF 2016 2131; Fegl uffizial federal 2013 4975)
-
-49
-
-784.40
-
-Traffic da telecommunicaziun
-
 Art. 110
 
 Concessiuns da lingias
 
 1 Las concessiuns existentas per l’ulteriura diffusiun da programs da radio e televisiun
 
-sur lingias tenor l’artitgel 39 LRTV 1991119 (concessiuns da lingias) restan valaivlas
+sur lingias tenor l’artitgel 39 LRTV 1991120 (concessiuns da lingias) restan valaivlas
 fin che lur possessurs survegnan ina concessiun da servetsch da telecommunicaziun
-tenor ils artitgels 4 ss. LTC120, il pli ditg dentant fin 2 onns suenter l’entrada en vigur
+tenor ils artitgels 4 ss. LTC121, il pli ditg dentant fin 2 onns suenter l’entrada en vigur
 da questa lescha.
+
 2 Ils concessiunaris da lingias èn suttamess vinavant a:
 
 a.
@@ -3530,11 +3591,29 @@ Art. 111
 Concessiuns da rediffusiun
 
 Las concessiuns existentas per la diffusiun senza fil da programs da radio e televisiun
-tenor l’artitgel 43 LRTV 1991121 (concessiuns da rediffusiun) restan valaivlas fin che
+tenor l’artitgel 43 LRTV 1991122 (concessiuns da rediffusiun) restan valaivlas fin che
 lur possessur survegn ina concessiun da radiocommunicaziun e da servetschs da
 telecommunicaziun tenor ils artitgels 4 ss. respectivamain tenor ils artitgels 22 ss.
-LTC122, il pli ditg dentant fin 2 onns suenter l’entrada en vigur da la lescha.
+LTC123, il pli ditg dentant fin 2 onns suenter l’entrada en vigur da la lescha.
+
+120
+
+[AS 1992 601, 1993 3354, 1997 2187 agiunta cifra 4, 2000 1891 cifra VIII 2, 2001 2790
+agiunta cifra 2, 2002 1904 art. 36 cifra 2, 2004 297 cifra I 3 1633 cifra I 9 4929 art. 21
+cifra 3, 2006 1039 art. 2]
+121 SR 784.10
+122 [AS 1992 601, 1993 3354, 1997 2187 agiunta cifra 4, 2000 1891 cifra VIII 2, 2001 2790
+agiunta cifra 2, 2002 1904 art. 36 cifra 2, 2004 297 cifra I 3 1633 cifra I 9 4929 art. 21
+cifra 3, 2006 1039 art. 2]
+123 SR 784.10
+
+50
+
+Radio e televisiun. LF
+
 Art. 112
+
+784.40
 
 Structura organisatorica da la SSR
 
@@ -3545,40 +3624,15 @@ Proceduras da surveglianza pendentas
 
 1 Las proceduras ch’èn pendentas il mument da l’entrada en vigur da questa lescha
 
-tenor ils artitgels 56 ss. e 70 ss. da la LRTV 1991123 vegnan giuditgadas tras l’autoritad ch’è cumpetenta tenor il dretg nov. Il nov dretg processual sto vegnir applitgà.
+tenor ils artitgels 56 ss. e 70 ss. da la LRTV 1991124 vegnan giuditgadas tras l’autoritad ch’è cumpetenta tenor il dretg nov. Il nov dretg processual sto vegnir applitgà.
+
 2 Sche fatgs tenor il dretg da surveglianza èn capitads avant l’entrada en vigur da
 
 questa lescha e sch’ina procedura è pendenta, è applitgabla la LRTV 1991. Sche fatgs
 duran suenter l’entrada en vigur e sch’ina procedura è pendenta, vegnan giuditgadas
-119
-
-120
-121
-
-122
-123
-
-50
-
-[CULF 1992 601, 1993 3354, 1997 2187 agiunta cifra 4, 2000 1891 cifra VIII 2, 2001 2790
-agiunta cifra 2, 2002 1904 art. 36 cifra 2, 2004 297 cifra I 3 1633 cifra I 9 4929 art. 21
-cifra 3, 2006 1039 art. 2]
-CS 784.10
-[CULF 1992 601, 1993 3354, 1997 2187 agiunta cifra 4, 2000 1891 cifra VIII 2, 2001 2790
-agiunta cifra 2, 2002 1904 art. 36 cifra 2, 2004 297 cifra I 3 1633 cifra I 9 4929 art. 21
-cifra 3, 2006 1039 art. 2]
-CS 784.10
-[CULF 1992 601, 1993 3354, 1997 2187 agiunta cifra 4, 2000 1891 cifra VIII 2, 2001 2790
-agiunta cifra 2, 2002 1904 art. 36 cifra 2, 2004 297 cifra I 3 1633 cifra I 9 4929 art. 21
-cifra 3, 2006 1039 art. 2]
-
-Radio e televisiun. LF
-
-784.40
-
 quellas cuntravenziuns ch’èn capitadas avant l’entrada en vigur da questa lescha tenor
 la LRTV 1991. Resalvada resta l’applicaziun da l’artitgel 2 alinea 2 dal Cudesch
-penal124.
+penal125.
 Art. 114
 
 Referendum ed entrada en vigur
@@ -3586,13 +3640,15 @@ Referendum ed entrada en vigur
 1 Questa lescha è suttamessa al referendum facultativ.
 2 Il Cussegl federal fixescha l’entrada en vigur.
 
-Data da l’entrada en vigur: 1. d’avrigl 2007125
+Data da l’entrada en vigur: 1. d’avrigl 2007126
 
 124
-125
 
-CS 311.0
-COCF dals 9 da mars 2007
+[AS 1992 601, 1993 3354, 1997 2187 agiunta cifra 4, 2000 1891 cifra VIII 2, 2001 2790
+agiunta cifra 2, 2002 1904 art. 36 cifra 2, 2004 297 cifra I 3 1633 cifra I 9 4929 art. 21
+cifra 3, 2006 1039 art. 2]
+125 SR 311.0
+126 COCF dals 9 da mars 2007.
 
 51
 
@@ -3605,17 +3661,17 @@ Agiunta
 
 Aboliziun e midada dal dretg vertent
 I
-La Lescha federala dals 21 da zercladur 1991126 davart radio e televisiun (LRTV)
+La Lescha federala dals 21 da zercladur 1991127 davart radio e televisiun (LRTV)
 vegn abolida.
 II
 Las leschas federalas qua sutvart vegnan midadas sco suonda:
-…127
+...128
 
-126
+127
 
-[CULF 1992 601, 1993 3354, 1997 2187 agiunta cifra 4, 2000 1891 cifra VIII 2, 2001 2790
+[AS 1992 601, 1993 3354, 1997 2187 agiunta cifra 4, 2000 1891 cifra VIII 2, 2001 2790
 agiunta cifra 2, 2002 1904 art. 36 cifra 2, 2004 297 cifra I 3 1633 cifra I 9 4929 art. 21
 cifra 3, 2006 1039 art. 2]
-127 Las midadas pon vegnir consultadas en la CULF 2007 737
+128 Las midadas pon vegnir consultadas en la AS 2007 737..
 
 52
