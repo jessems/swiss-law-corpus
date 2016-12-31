@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.11"
 title: "Gesetz über die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2016-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/614.11/versions/4444/show_as_json"
+version: "2017-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/614.11/versions/4562/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14917"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Staats- und Gemeindesteuern
 
 (Steuergesetz)
 
-Vom 01.12.1985 (Stand 01.01.2016)
+Vom 01.12.1985 (Stand 01.01.2017)
 
 Der Kantonsrat von Solothurn
 
@@ -2219,10 +2219,10 @@ wird mit Busse bestraft.\*
 
 <sup>1</sup> Die Strafverfolgung verjährt
 
-- a) bei Verletzung von Verfahrenspflichten 2 Jahre und bei versuchter Steuerhinterziehung 4 Jahre nach dem rechtskräftigen Abschluss des Verfahrens, in dem die Verfahrenspflichten verletzt oder die versuchte Steuerhinterziehung begangen wurden;
+- a)\* bei Verletzung von Verfahrenspflichten 3 Jahre und bei versuchter Steuerhinterziehung 6 Jahre nach dem rechtskräftigen Abschluss des Verfahrens, in dem die Verfahrenspflichten verletzt oder die versuchte Steuerhinterziehung begangen wurden;
 - b) bei vollendeter Steuerhinterziehung 10 Jahre nach dem Ablauf der Steuerperiode, für die der Steuerpflichtige nicht oder unvollständig veranlagt wurde oder der Steuerabzug an der Quelle nicht gesetzmässig erfolgte oder 10 Jahre nach Ablauf des Kalenderjahres, in dem eine unrechtmässige Rückerstattung oder ein ungerechtfertigter Erlass erwirkt wurde oder Vermögenswerte im Inventarverfahren verheimlicht oder beiseitegeschafft wurden.
 
-<sup>2</sup> Die Verjährung wird durch jede Strafverfolgungshandlung gegenüber dem Steuerpflichtigen oder gegenüber einer in § 191 genannten Personen unterbrochen. Die Unterbrechung wirkt sowohl gegenüber dem Steuerpflichtigen wie gegenüber diesen anderen Personen. Mit jeder Unterbrechung beginnt die Verjährungsfrist neu zu laufen; sie kann aber insgesamt nicht um mehr als die Hälfte ihrer ursprünglichen Dauer verlängert werden.\*
+<sup>2</sup> Die Verjährung tritt nicht mehr ein, wenn das Kantonale Steueramt vor Ablauf der Verjährungsfrist eine Verfügung erlassen hat.\*
 
 ###### § 199\* 7. Bezug und Verjährung der Bussen und Kosten
 
@@ -2230,7 +2230,7 @@ wird mit Busse bestraft.\*
 
 ###### § 200 II. Steuervergehen 1. Steuerbetrug
 
-<sup>1</sup> Wer zum Zwecke einer Steuerhinterziehung gefälschte, verfälschte oder inhaltlich unwahre Urkunden wie Geschäftsbücher, Bilanzen, Erfolgsrechnungen oder Lohnausweise und andere Bescheinigungen Dritter zur Täuschung gebraucht, wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft.\*
+<sup>1</sup> Wer zum Zwecke einer Steuerhinterziehung gefälschte, verfälschte oder inhaltlich unwahre Urkunden wie Geschäftsbücher, Bilanzen, Erfolgsrechnungen oder Lohnausweise und andere Bescheinigungen Dritter zur Täuschung gebraucht, wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft. Eine bedingte Strafe kann mit Busse bis zu 10‘000 Franken verbunden werden.\*
 
 <sup>2</sup> Die Bestrafung wegen Steuerhinterziehung bleibt vorbehalten.
 
@@ -2238,7 +2238,7 @@ wird mit Busse bestraft.\*
 
 ###### § 201 2. Veruntreuung an der Quelle bezogener Steuern
 
-<sup>1</sup> Wer zum Steuerabzug an der Quelle verpflichtet ist und abgezogene Steuern zu seinem oder eines andern Nutzen verwendet, wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft.\*
+<sup>1</sup> Wer zum Steuerabzug an der Quelle verpflichtet ist und abgezogene Steuern zu seinem oder eines andern Nutzen verwendet, wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft. Eine bedingte Strafe kann mit Busse bis zu 10‘000 Franken verbunden werden.\*
 
 <sup>2</sup> Werden Quellensteuern im Geschäftsbereich einer juristischen Person, einer Personenunternehmung, einer Körperschaft oder Anstalt des öffentlichen Rechts veruntreut, ist Absatz 1 auf die Personen anwendbar, die für sie gehandelt haben oder hätten handeln sollen.\*
 
@@ -2252,9 +2252,9 @@ wird mit Busse bestraft.\*
 
 ###### § 203 4. Verjährung der Strafverfolgung
 
-<sup>1</sup> Die Strafverfolgung der Steuervergehen verjährt nach Ablauf von 10 Jahren, seitdem der Täter die letzte strafbare Tätigkeit ausgeführt hat.
+<sup>1</sup> Die Strafverfolgung der Steuervergehen verjährt 15 Jahre, nachdem der Täter die letzte strafbare Tätigkeit ausgeführt hat.\*
 
-<sup>2</sup> Die Verjährung wird durch jede Strafverfolgungshandlung gegenüber dem Täter, dem Anstifter oder dem Gehilfen unterbrochen. Die Unterbrechung wirkt gegenüber jeder dieser Personen. Mit jeder Unterbrechung beginnt die Verjährungsfrist neu zu laufen; sie kann aber insgesamt nicht um mehr als 5 Jahre hinausgeschoben werden.\*
+<sup>2</sup> Die Verjährung tritt nicht mehr ein, wenn vor Ablauf der Verjährungsfrist ein erstinstanzliches Urteil ergangen ist.\*
 
 ###### § 204 III. Anwendung des Schweizerischen Strafgesetzbuches
 
@@ -3458,6 +3458,12 @@ GS 90, 185
 | 23.06.2015 | 01.01.2016 | § 124 Abs. 2 | geändert | GS 2015, 27 |
 | 23.06.2015 | 01.01.2016 | § 133 Abs. 1 | geändert | GS 2015, 27 |
 | 23.06.2015 | 01.01.2016 | § 164<sup>bis</sup> Abs. 1<sup>bis</sup> | eingefügt | GS 2015, 27 |
+| 23.06.2015 | 01.01.2017 | § 198 Abs. 1, a) | geändert | GS 2015, 27 |
+| 23.06.2015 | 01.01.2017 | § 198 Abs. 2 | geändert | GS 2015, 27 |
+| 23.06.2015 | 01.01.2017 | § 200 Abs. 1 | geändert | GS 2015, 27 |
+| 23.06.2015 | 01.01.2017 | § 201 Abs. 1 | geändert | GS 2015, 27 |
+| 23.06.2015 | 01.01.2017 | § 203 Abs. 1 | geändert | GS 2015, 27 |
+| 23.06.2015 | 01.01.2017 | § 203 Abs. 2 | geändert | GS 2015, 27 |
 | 23.06.2015 | 01.01.2016 | § 218 Abs. 1 | geändert | GS 2015, 27 |
 | 23.06.2015 | 01.01.2016 | Titel 10. | eingefügt | GS 2015, 27 |
 | 23.06.2015 | 01.01.2016 | § 287 | eingefügt | GS 2015, 27 |
@@ -3884,18 +3890,24 @@ GS 90, 185
 | § 196 Abs. 1 | 17.03.2010 | 01.01.2011 | geändert | - |
 | § 196 Abs. 2 | 17.03.2010 | 01.01.2011 | geändert | - |
 | § 197 | 02.11.1999 | 01.01.2000 | aufgehoben | - |
+| § 198 Abs. 1, a) | 23.06.2015 | 01.01.2017 | geändert | GS 2015, 27 |
 | § 198 Abs. 2 | 30.06.1999 | 01.01.2001 | geändert | - |
+| § 198 Abs. 2 | 23.06.2015 | 01.01.2017 | geändert | GS 2015, 27 |
 | § 199 | 30.06.1999 | 01.01.2001 | totalrevidiert | - |
 | § 200 Abs. 1 | 21.10.2007 | 01.01.2008 | geändert | - |
+| § 200 Abs. 1 | 23.06.2015 | 01.01.2017 | geändert | GS 2015, 27 |
 | § 200 Abs. 3 | 17.03.2010 | 01.01.2011 | eingefügt | - |
 | § 201 Abs. 1 | 21.10.2007 | 01.01.2008 | geändert | - |
+| § 201 Abs. 1 | 23.06.2015 | 01.01.2017 | geändert | GS 2015, 27 |
 | § 201 Abs. 2 | 22.05.2002 | 01.01.2004 | eingefügt | - |
 | § 201 Abs. 3 | 17.03.2010 | 01.01.2011 | eingefügt | - |
 | § 202 | 30.06.1999 | 01.01.2001 | Sachüberschrift geändert | - |
 | § 202 Abs. 1 | 22.05.2002 | 01.01.2004 | geändert | - |
 | § 202 Abs. 1 | 10.03.2010 | 01.01.2011 | geändert | - |
 | § 202 Abs. 2 | 21.10.2007 | 01.01.2008 | geändert | - |
+| § 203 Abs. 1 | 23.06.2015 | 01.01.2017 | geändert | GS 2015, 27 |
 | § 203 Abs. 2 | 30.06.1999 | 01.01.2001 | geändert | - |
+| § 203 Abs. 2 | 23.06.2015 | 01.01.2017 | geändert | GS 2015, 27 |
 | § 204 Abs. 2 | 16.05.2006 | 01.01.2007 | geändert | - |
 | § 207 Abs. 1, b) | 28.06.2006 | 01.01.2007 | geändert | - |
 | § 207 Abs. 1, d) | 04.05.2005 | 01.01.2006 | geändert | - |
