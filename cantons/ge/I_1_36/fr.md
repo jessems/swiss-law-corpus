@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 36"
 title: "Loi en faveur du développement de l’économie et de l’emploi"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/173260/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/173261/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31223"
 format: "pdf"
 ---
@@ -95,8 +95,8 @@ a) 4 représentants des partenaires sociaux dont un de l’Union des association
 de la Communauté genevoise d’action syndicale (CGAS);
 b) 4 représentants issus de l’université de Genève, de la Ville de Genève, des autres communes genevoises et de la Genève internationale;
 c) 7 experts concernés par la problématique du développement économique dont des spécialistes dans les domaines du développement durable et de la recherche.
-3 Le directeur du service de la promotion économique (6) et les représentants des divers départements intéressés assistent aux séances avec voix consultative. Le conseil peut en sus
-se faire assister d’autres personnes en fonction des objets qu’il aborde.(8)
+3 Le directeur de la direction générale du développement économique, de la recherche et de l’innovation (11) et les représentants des divers départements intéressés assistent aux
+séances avec voix consultative. Le conseil peut en sus se faire assister d’autres personnes en fonction des objets qu’il aborde.(8)
 Périodicité
 
 4 Le conseil se réunit au moins une fois par trimestre sur convocation et sous la présidence du conseiller d’Etat chargé du département de la sécurité et de l’économie (10) ou du
@@ -185,9 +185,11 @@ Entrée en vigueur
 
 29.06.2012
 15.05.2014
+01.01.2017
 
 01.01.2013
 15.05.2014
+01.01.2017
 
 Modifications :
 1. n.t. : 9
@@ -203,3 +205,4 @@ a. : 4/3 (d. : 4/4-5 >> 4/3-4), chap. III, 8
 6/3-4)
 9. n.t. : 5/1
 10. n.t. : rectification selon 7C/1, B 2 05 (6/4)
+11. n.t. : rectification selon 7C/1, B 2 05 (6/3)
