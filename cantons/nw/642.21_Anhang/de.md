@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "642.21_Anhang"
 title: "Konditionen für die Kunden des EWN (Konditionen EWN) (Anhang)"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/181385/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/181386/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32148"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Konditionen EWN
 
 ANHANG1
 PREISKONDITIONEN - EINSPEISUNG
-Vergütungstarif - Tarif R 2016
+Vergütungstarif - Tarif R 2017
 
 Vergütungshöhe Wirkenergie
 exkl. MWST
@@ -33,7 +33,7 @@ Einfachtarif (Rp./kWh)
 16.0
 BFE
 
-PREISKONDITIONEN 2016 - ENERGIE
+PREISKONDITIONEN 2017 - ENERGIE
 Energie
 
 Tarif N
@@ -86,7 +86,7 @@ Niedertarif (Rp./kWh)
 8.00
 8.00
 
-KONDITIONEN 2016 - NETZNUTZUNG
+KONDITIONEN 2017 - NETZNUTZUNG
 Netznutzung
 Abgabe in Niederspannung 0.4 kV
 Einfach- /Doppeltarif und Leistung
@@ -109,26 +109,27 @@ exkl. MWST
 
 exkl. MWST
 
-10.00
-7.50
-5.60
+8.90
+6.90
+5.00
 
-7.50
-5.60
+6.90
+5.00
 
-3.80
-3.10
+3.60
+3.00
 4.80
 
 8.00
 10.50
 
+8.00
 10.50
 
 *69.00
 
 *Telefonleitung vorausgesetzt
-Stand: 1. Januar 2016
+Stand: 1. Januar 2017
 
 9
 
@@ -143,8 +144,8 @@ Arbeitspreis Niedertarif (Rp./kWh)
 Leistungspreis (CHF/kW/Monat)
 Grundpreis*(CHF 48.10 Lastgangmessung) (CHF/Monat)
 
-3.00
-2.50
+2.70
+2.20
 4.80
 *126.00
 
@@ -158,7 +159,7 @@ Grundpreis*(CHF 48.10 Lastgangmessung) (CHF/Monat)
 
 3.00
 3.00
-3.20
+3.30
 *882.00
 
 *Telefonleitung vorausgesetzt
@@ -173,16 +174,16 @@ und Fische (Rp./kWh)
 Blindenergie (Rp./kVarh)
 
 1.00
-0.45
-1.20
+0.40
+1.40
 
 1.00
-0.45
-1.20
+0.40
+1.40
 
 1.00
-0.45
-1.20
+0.40
+1.40
 
 0.10
 
@@ -199,8 +200,8 @@ Blindenergie (Rp./kVarh)
 ________________________
 1
 
-Fassung gemäss Verwaltungsratsbeschluss vom 24. August 2015, A 2015, 2062, in Kraft seit
-1. Januar 2016 bzw. ab der Dezemberablesung 2015
+Fassung gemäss Verwaltungsratsbeschluss vom 18. August 2016, A 201615, 2013, in Kraft seit
+1. Januar 2017 bzw. ab der Dezemberablesung 2016
 2
 BFE, Bundesamt für Energie, quartalsweise Veröffentlichung der Marktpreise
 3
