@@ -3,354 +3,375 @@ jurisdiction: "FR"
 number: "822.0.21"
 title: "Verordnung über die Liste der Spitäler und Geburtshäuser"
 lang: "de"
-version: "2015-04-01"
-source: "https://www.lexfind.ch/tolv/19177/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/220325/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4451"
 format: "pdf"
 ---
 
 822.0.21
-Verordnung
-vom 31. März 2015
-
-über die Liste der Spitäler und Geburtshäuser
+Verordnung über die Liste der Spitäler und Geburtshäuser
+vom 31.03.2015 (Fassung in Kraft getreten am 01.01.2017)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf das Bundesgesetz vom 18. März 1994 über die
-Krankenversicherung, namentlich die Artikel 39 und 41;
+gestützt auf das Bundesgesetz vom 18. März 1994 über die Krankenversicherung, namentlich die Artikel 39 und 41;
 gestützt auf die eidgenössische Verordnung vom 27. Juni 1995 über die
 Krankenversicherung, namentlich Abschnitt 11 über die Planungskriterien;
-gestützt auf das Gesundheitsgesetz vom 16. November 1999, namentlich
-die Artikel 6 und 20;
+gestützt auf das Gesundheitsgesetz vom 16. November 1999, namentlich die
+Artikel 6 und 20;
 gestützt auf die Spitalplanung vom 31. März 2015;
 auf Antrag der Direktion für Gesundheit und Soziales,
 
 beschliesst:
 Art. 1
 Zweck und Geltungsbereich
-1 Diese Verordnung legt die Liste der Spitäler und Geburtshäuser fest, die
-zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung
-zugelassen werden.
-2
-Die Interkantonale Vereinbarung vom 14. März 2008 zur
-hochspezialisierten Medizin (IVHSM) bleibt vorbehalten.
-Art. 2
-
-Akutpflege
-
-1 Folgende Einrichtungen werden für die Erbringung von Leistungen in der
-Akutpflege zugelassen:
-– freiburger spital (HFR), Standorte Freiburg, Tafers, Riaz, Meyriez–
-Murten und Billens;
-– Dalerspital, Freiburg;
-– Clinique Générale, Freiburg;
-– Interkantonales Spital der Broye (HIB), Standort Payerne;
-– Geburtshaus Le Petit Prince, Villars-sur-Glâne;
-– Hôpital neuchâtelois (HNE);
-
 1
-
-Liste der Spitäler und Geburtshäuser – V
+Diese Verordnung legt die Liste der Spitäler und Geburtshäuser fest, die zur
+Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung zugelassen
+werden.
+2
+Die Interkantonale Vereinbarung vom 14. März 2008 zur hochspezialisierten Medizin (IVHSM) bleibt vorbehalten.
+Art. 2
+Akutpflege
+1
+Folgende Einrichtungen werden für die Erbringung von Leistungen in der
+Akutpflege zugelassen:
+a) freiburger spital (HFR), Standorte Freiburg, Tafers, Riaz, Meyriez–
+Murten und Billens;
+b) Dalerspital, Freiburg;
+c) Clinique Générale, Freiburg;
+d) Interkantonales Spital der Broye (HIB), Standort Payerne;
+e) Geburtshaus Le Petit Prince, Villars-sur-Glâne;
+f)
+Hôpital neuchâtelois (HNE);
+g) Klinik Bethesda, Tschugg;
+1
 
 822.0.21
 
-–
-–
-–
-–
+Liste der Spitäler und Geburtshäuser – V
 
-Klinik Bethesda, Tschugg;
-Centre hospitalier universitaire vaudois (CHUV), Lausanne;
+h) Centre hospitalier universitaire vaudois (CHUV), Lausanne;
+i)
 Inselspital, Bern;
+j)
 Hôpitaux universitaires de Genève (HUG), Genf.
-2 Der Umfang der Leistungsaufträge wird in Anhang 1 definiert.
+2
+Der Umfang der Leistungsaufträge wird in Anhang 1 definiert.
 Art. 3
 Spezialisierte Palliative Care
+1
 Das freiburger Spital (HFR), Standorte Freiburg, Tafers, Riaz, Meyriez–
-Murten und Billens, wird für die Erbringung von Leistungen der
-spezialisierten Palliative Care zugelassen.
+Murten und Billens, wird für die Erbringung von Leistungen der spezialisierten Palliative Care zugelassen.
 Art. 4
-
 Rehabilitation
-
-1 Folgende Einrichtungen werden für die Erbringung von Leistungen in der
-
+1
+Folgende Einrichtungen werden für die Erbringung von Leistungen in der
 Rehabilitation zugelassen:
-– freiburger spital (HFR), Standorte Freiburg, Tafers, Riaz, Meyriez–
+a) freiburger spital (HFR), Standorte Freiburg, Tafers, Riaz, Meyriez–
 Murten und Billens;
-– Interkantonales Spital der Broye (HIB), Standort Estavayer-le-Lac;
-– Berner Klinik, Montana;
-– Klinik Bethesda, Tschugg;
-– Institution de Lavigny, Lavigny;
-– Schweizer Paraplegiker-Zentrum, Nottwil;
-– REHAB Basel, Basel;
-– Clinique romande de réadaptation, Sitten.
-2 Der Umfang der Leistungsaufträge wird in Anhang 2 definiert.
+b) Interkantonales Spital der Broye (HIB), Standort Estavayer-le-Lac;
+c) Berner Klinik, Montana;
+d) Klinik Bethesda, Tschugg;
+e) Institution de Lavigny, Lavigny;
+f)
+Schweizer Paraplegiker-Zentrum, Nottwil;
+g) REHAB Basel, Basel;
+h) Clinique romande de réadaptation, Sitten.
+2
+Der Umfang der Leistungsaufträge wird in Anhang 2 definiert.
 Art. 5
-
 Psychiatrie
-
-1 Folgende Einrichtungen werden für die Erbringung von Leistungen in der
-
+1
+Folgende Einrichtungen werden für die Erbringung von Leistungen in der
 Psychiatrie zugelassen:
-– Freiburger Netzwerk für psychische Gesundheit (FNPG);
-– freiburger Spital (HFR), Standorte Freiburg, Tafers, Riaz, Meyriez–
+a) Freiburger Netzwerk für psychische Gesundheit (FNPG);
+b) freiburger Spital (HFR), Standorte Freiburg, Tafers, Riaz, Meyriez–
 Murten und Billens;
-– Privatklinik Meiringen, Meiringen;
-– Etablissements Hospitaliers du Nord Vaudois (eHnv), Saint-Loup.
-2 Der Umfang der Leistungsaufträge wird in Anhang 3 definiert.
+c) Privatklinik Meiringen, Meiringen;
+d) Etablissements Hospitaliers du Nord Vaudois (eHnv), Saint-Loup.
+2
+Der Umfang der Leistungsaufträge wird in Anhang 3 definiert.
 
 2
+
+822.0.21
 
 Liste der Spitäler und Geburtshäuser – V
 
 Art. 6
-
-822.0.21
-
 Aufhebung bisherigen Rechts
-
-Die Verordnung vom 31. Januar 2012 über die Liste der Spitäler und
-Geburtshäuser (SGF 822.0.21) wird aufgehoben.
+1
+Die Verordnung vom 31. Januar 2012 über die Liste der Spitäler und Geburtshäuser (SGF 822.0.21) wird aufgehoben.
 Art. 7
-
 Inkrafttreten
-
+1
 Diese Verordnung tritt am 1. April 2015 in Kraft.
+
+ANHÄNGE IN DER FORM SEPARATER DOKUMENTE
+Anhang 1:
+Anhang 2:
+Anhang 3:
+
+Liste der Leistungsaufträge für die Akutpflege (Art. 2 Abs. 2)
+Liste der Leistungsaufträge für die Rehabilitation (Art. 4 Abs.
+2)
+Liste der Leistungsaufträge für die Psychiatrie (Art. 5 Abs. 2)
 
 3
 
-Hals-Nasen-Ohren
+822.0.21
+
+Liste der Spitäler und Geburtshäuser – V
+Änderungstabelle – Nach Beschlussdatum
+Beschluss
+31.03.2015
+05.12.2016
+
+Berührtes Element
+Erlass
+Anhang 1
+
+Änderungstyp
+Grunderlass
+Inhalt geändert
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.04.2015
+2015_033
+01.01.2017
+2016_156
+
+Änderungstabelle – Nach Artikel
+Berührtes Element
+Erlass
+Anhang 1
+
+Änderungstyp
+Grunderlass
+Inhalt geändert
+
+Beschluss
+31.03.2015
+05.12.2016
+
+4
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.04.2015
+2015_033
+01.01.2017
+2016_156
+
+822.0.21
+
+Liste der Spitäler und Geburtshäuser – V
+
+ANHANG 1
 
 Dermatologie (inkl. Geschlechtskrankheiten)
 
-DER1
+DER1.1
 
-Dermatologie
-
-Basispaket Chirurgie und Innere Medizin
-
-Wundpatienten
-
-DER2
-
-HNO1.2
-
-HNO1.2.1
-
-Duraeröffnung
-
-Erweiterte Nasenchirurgie mit Nebenhöhlen
-Erweiterte Nasenchirurgie, Nebenhöhlen
-(interdisziplinäre Schädelbasischirurgie)
-
-HNO1.1.1
-
-mit
-
-Hals- und Gesichtschirurgie
-Komplexe Halseingriffe (Interdisziplinäre Tumorchirurgie)
-
-HNO1.1
-
-Hals-Nasen-Ohren (HNO-Chirurgie)
+Dermatologische Onkologie
 
 DER1.2
 
-HNO1
-
-Dermatologische Onkologie
 Schwere Hauterkrankungen
 
-DER1.1
+DER2
+
+Wundpatienten
+
+HNO1
+
+Hals-Nasen-Ohren (HNO-Chirurgie)
+
+HNO1.1
+
+Hals- und Gesichtschirurgie
+
+HNO1.1.1
+
+Komplexe Halseingriffe (Interdisziplinäre Tumorchirurgie)
+
+HNO1.2
+
+Erweiterte Nasenchirurgie mit Nebenhöhlen
+
+HNO1.2.1
+
+Erweiterte Nasenchirurgie, Nebenhöhlen
+(interdisziplinäre Schädelbasischirurgie)
+
+Hals-Nasen-Ohren
+
+1
+
+mit
+
+Duraeröffnung
+
+HUG
+
+DER1
+
+Inselspital
+
+Dermatologie
+
+CHUV
 
 Basispaket für elektive Leistungserbringer
 
+Klinik Bethesda
+
 BPE
+
+HNE
+
+Basispaket Chirurgie und Innere Medizin
 
 Programmiertes
 Basispaket
+
+Petit Prince
 
 Bezeichnung
 
 BP
 
+HIB
+
 Kürzel
+Basispaket
+
+Daler
 
 Leistungsgruppen
-
-Basispaket
+HFR
 
 Leistungsbereiche
 
-Liste der Leistungsaufträge für die Akutpflege
-
-ANHANG 1
-
-822.0.21
-
-Inselspital
-CHUV
-
-Klinik Bethesda
-
-Liste der Spitäler und Geburtshäuser – V
-
-4
-
-HUG
-HNE
-
-Petit Prince
-HIB
-
 Clinique Générale
-Daler
-HFR
 
-Ophthalmologie
-
-Neurologie
+Liste der Leistungsaufträge für die Akutpflege (Art. 2 Abs. 2)
 
 Neurochirurgie
 
-Leistungsbereiche
+Neurologie
 
-Epileptologie: Komplex-Diagnostik
-Epileptologie: Komplex-Behandlung
+Ophthalmologie
 
-NEU4
+Schild- und Nebenschilddrüsenchirurgie
 
-NEU4.1
-Ophtalmologie
+KIE1
 
-Zerebrovaskuläre Störungen im Stroke Center (IVHSM)
+Kieferchirurgie
 
-NEU3.1
+NCH1
 
-AUG1
+Kraniale Neurochirurgie
 
-Primäre Neubildung des ZNS (ohne Palliativpatienten)
-Zerebrovaskuläre Störungen
+NCH1.1
 
-NEU3
+Spezialisierte Neurochirurgie
+
+NCH2
+
+Spinale Neurochirurgie
+
+NCH3
+
+Periphere Neurochirurgie
+
+NEU1
+
+Neurologie
+
+NEU2
 
 Sekundäre bösartige Neubildung des Nervensystems
 
 NEU2.1
 
-NEU2
+Primäre Neubildung des ZNS (ohne Palliativpatienten)
 
-Periphere Neurochirurgie
+NEU3
 
-NCH3
-Neurologie
+Zerebrovaskuläre Störungen
 
-Spinale Neurochirurgie
+NEU3.1
 
-NCH2
+Zerebrovaskuläre Störungen im Stroke Center (IVHSM)
 
-NEU1
+NEU4
 
-Kraniale Neurochirurgie
-Spezialisierte Neurochirurgie
+Epileptologie: Komplex-Diagnostik
 
-KIE1
+NEU4.1
 
-NCH1
+Epileptologie: Komplex-Behandlung
 
-Schild- und Nebenschilddrüsenchirurgie
-Kieferchirurgie
+AUG1
+
+Ophtalmologie
+
+2
+
+HUG
+
+Cochlea-Implantate (IVHSM)
 
 HNO2
 
-NCH1.1
+Inselspital
 
 Erweiterte Ohrchirurgie mit Innenohr und/oder Duraeröffnung
-Cochlea-Implantate (IVHSM)
 
 HNO1.3.2
+
+CHUV
+
+HNO1.3.1
+
+HNE
 
 Mittelohrchirurgie (Tympanoplastik, Mastoidchirurgie, Osikuloplastik
 inkl. Stapesoperationen)
 
+Petit Prince
+
 HNO1.3
 
-HNO1.3.1
+HIB
 
 Bezeichnung
 
+Clinique Générale
+
 Kürzel
 
-Leistungsgruppen
+Daler
 
-CHUV
+Leistungsgruppen
+HFR
+
+Leistungsbereiche
 
 Klinik Bethesda
 
 822.0.21
 
-Inselspital
-
 Liste der Spitäler und Geburtshäuser – V
 
-5
+Glaskörper/Netzhautprobleme
 
-HUG
-HNE
+Endokrinologie
 
-Petit Prince
+END1
 
-HIB
-
-Clinique Générale
-
-Daler
-
-HFR
-
-Hämatologie
-
-Aggressive Lymphome und akute Leukämien
-Hoch-aggressive Lymphome u. akute Leukämien
-Lymphome niedriger Malignität und chronische Leukämie
-
-HAE1.1
-
-HAE2
-
-Tiefe Rektumeingriffe (IVHSM)
-
-VIS1.5
-
-HAE1
-
-Bariatrische Chirurgie
-Spezialisierte Bariatrische Chirurgie (IVHSM)
-
-VIS1.4.1
-
-VIS1.3
-
-VIS1.4
-
-Grosse Lebereingriffe (IVHSM)
-Oesophaguschirurgie (IVHSM)
-
-VIS1.2
-
-Grosse Pankreaseingriffe (IVHSM)
-
-VIS1.1
-
-Spezialisierte Gastroenterologie
-Viszeralchirurgie
-
-VIS1
-
-GAE1.1
-
-Viszeralchirurgie
+Endokrinologie
 
 Gastroenterologie
 
@@ -358,593 +379,659 @@ GAE1
 
 Gastroenterologie
 
-Glaskörper/Netzhautprobleme
+GAE1.1
+
+Spezialisierte Gastroenterologie
+
+VIS1
+
+Viszeralchirurgie
+
+VIS1.1
+
+Grosse Pankreaseingriffe (IVHSM)
+
+VIS1.2
+
+Grosse Lebereingriffe (IVHSM)
+
+VIS1.3
+
+Oesophaguschirurgie (IVHSM)
+
+VIS1.4
+
+Bariatrische Chirurgie
+
+VIS1.4.1
+
+Spezialisierte Bariatrische Chirurgie (IVHSM)
+
+VIS1.5
+
+Tiefe Rektumeingriffe (IVHSM)
+
+HAE1
+
+Aggressive Lymphome und akute Leukämien
+
+HAE1.1
+
+Hoch-aggressive Lymphome u. akute Leukämien
+
+HAE2
+
+Lymphome niedriger Malignität und chronische Leukämie
+
+Viszeralchirurgie
+
+Hämatologie
+
+3
+
+HUG
+
+Katarakt
 
 AUG1.5
-Endokrinologie
+
+Inselspital
+
+Spezialisierte Vordersegmentchirurgie
 
 AUG1.4
 
-END1
+CHUV
 
-Spezialisierte Vordersegmentchirurgie
-Katarakt
+Orbita, Lider, Tränenwege
 
 AUG1.3
 
+HNE
+
 Strabologie
-Orbita, Lider, Tränenwege
 
 AUG1.2
 
-Bezeichnung
+Petit Prince
 
 AUG1.1
 
+HIB
+
+Bezeichnung
+
+Clinique Générale
+
 Kürzel
 
-Leistungsgruppen
+Daler
 
-Endokrinologie
+Leistungsgruppen
+HFR
 
 Leistungsbereiche
-
-CHUV
 
 Klinik Bethesda
 
 822.0.21
 
+Liste der Spitäler und Geburtshäuser – V
+
+Gefässe
+
+Herz
+
+Interventionen periphere Gefässe (arteriell)
+
+GEF2
+
+Gefässchirurgie intraabdominale Gefässe
+
+ANG2
+
+Interventionen intraabdominale Gefässe
+
+GEF3
+
+Gefässchirurgie Carotis
+
+ANG3
+
+Interventionen Carotis und extrakranielle Gefässe
+
+GEF4
+
+Gefässchirurgie intrakranielle Gefässe (elektive Eingriffe, exkl. Stroke)
+
+ANG4
+
+Interventionen intrakranielle Gefässe (elektive Eingriffe, exkl. Stroke)
+
+RAD1
+
+Interventionelle Radiologie (bei Gefässen nur Diagnostik)
+
+HER1
+
+Einfache Herzchirurgie
+
+HER1.1
+
+Herzchirurgie und Gefässeingriffe mit Herzlungenmaschine
+
+HER1.1.1
+
+Koronarchirurgie (CABG)
+
+HER1.1.2
+
+Komplexe kongenitale Herzchirurgie
+
+HER1.1.3
+
+Chirurgie und Interventionen an der thorakalen Aorta
+
+HER1.1.4
+
+Offene Eingriffe an der Aortenklappe
+
+4
+
+HUG
+
+Gefässchirurgie periphere Gefässe (arteriell)
+
+ANG1
+
 Inselspital
 
+Allogene Blutstammzelltransplantation (IVHSM)
+
+GEF1
+
+CHUV
+
+Autologe Blutstammzelltransplantation
+
+HAE5
+
+HNE
+
+Myeloproliferative Erkrankungen / Myelodysplastische Syndrome
+
+HAE4
+
+Petit Prince
+
+HAE3
+
+HIB
+
+Bezeichnung
+
+Clinique Générale
+
+Kürzel
+
+Daler
+
+Leistungsgruppen
+HFR
+
+Leistungsbereiche
+
+Klinik Bethesda
+
+822.0.21
+
 Liste der Spitäler und Geburtshäuser – V
+
+Elektrophysiologie (Ablationen)
+
+KAR1.3
+
+Implantierbarer Cardioverter Defibrillator / CRT
+
+Nephrologie
+
+NEP1
+
+Nephrologie (Nierenversagen)
+
+Urologie
+
+URO1
+
+Urologie ohne Schwerpunktstitel «Operative Urologie»
+
+URO1.1
+
+Urologie mit Schwerpunktstitel «Operative Urologie»
+
+URO1.1.1
+
+Radikale Prostatektomie
+
+URO1.1.2
+
+Radikale Zystektomie
+
+URO1.1.3
+
+Komplexe Chirurgie der Niere
+
+URO1.1.4
+
+Isolierte Adrenalektomie
+
+URO1.1.5
+
+Plastische Rekonstruktion am pyeloureteralen Übergang
+
+URO1.1.6
+
+Plastische Rekonstruktion der Urethra
+
+URO1.1.7
+
+Implantation eines künstlichen Harnblasensphinkters
+
+URO1.1.8
+
+Perkut. Nephrostomie mit Desintegration von Steinmaterial
+
+PNE1
+
+Pneumologie
+
+Pneumologie
+
+5
+
+HUG
+
+Interventionelle Kardiologie (Spezialeingriffe)
+
+KAR1.2
+
+Inselspital
+
+Interventionelle Kardiologie (Koronareingriffe)
+
+KAR1.1.1
+
+CHUV
+
+Kardiologie (inkl. Schrittmacher)
+
+KAR1.1
+
+HNE
+
+Offene Eingriffe an der Mitralklappe
+
+KAR1
+
+Petit Prince
+
+HER1.1.5
+
+HIB
+
+Bezeichnung
+
+Clinique Générale
+
+Kürzel
+
+Daler
+
+Leistungsgruppen
+HFR
+
+Leistungsbereiche
+
+Klinik Bethesda
+
+822.0.21
+
+Liste der Spitäler und Geburtshäuser – V
+
+Thoraxchirurgie
+
+Transplantationen
+
+Orthopädie
+
+Thoraxchirurgie
+
+THO1.1
+
+Maligne Neoplasien des Atmungssystems (kurative Resektion)
+
+THO1.2
+
+Mediastinaleingriffe
+
+TPL1
+
+Herztransplantation (IVHSM)
+
+TPL2
+
+Lungentransplantation (IVHSM)
+
+TPL3
+
+Lebertransplantation (IVHSM)
+
+TPL4
+
+Pankreastransplantation (IVHSM)
+
+TPL5
+
+Nierentransplantation (IVHSM)
+
+TPL6
+
+Darmtransplantation
+
+TPL7
+
+Milztransplantation
+
+BEW1
+
+Chirurgie Bewegungsapparat
+
+BEW2
+
+Orthopädie
+
+BEW3
+
+Handchirurgie
+
+BEW4
+
+Arthroskopie der Schulter und des Ellbogens
 
 6
 
 HUG
-HNE
-
-Petit Prince
-
-HIB
-
-Clinique Générale
-
-Daler
-
-HFR
-
-Herz
-
-Gefässe
-
-Leistungsbereiche
-
-Komplexe kongenitale Herzchirurgie
-Chirurgie und Interventionen an der thorakalen Aorta
-Offene Eingriffe an der Aortenklappe
-
-HER1.1.3
-
-HER1.1.4
-
-Koronarchirurgie (CABG)
-
-HER1.1.1
-
-HER1.1.2
-
-Einfache Herzchirurgie
-Herzchirurgie und Gefässeingriffe mit Herzlungenmaschine
-
-RAD1
-
-HER1
-
-Interventionen intrakranielle Gefässe (elektive Eingriffe, exkl. Stroke)
-Interventionelle Radiologie (bei Gefässen nur Diagnostik)
-
-ANG4
-
-HER1.1
-
-Interventionen Carotis und extrakranielle Gefässe
-Gefässchirurgie intrakranielle Gefässe (elektive Eingriffe, exkl. Stroke)
-
-GEF3
-
-GEF4
-
-Gefässchirurgie Carotis
-
-ANG2
-
-ANG3
-
-Gefässchirurgie intraabdominale Gefässe
-Interventionen intraabdominale Gefässe
-
-GEF2
-
-Interventionen periphere Gefässe (arteriell)
-
-Allogene Blutstammzelltransplantation (IVHSM)
-
-HAE5
-
-ANG1
-
-Autologe Blutstammzelltransplantation
-
-HAE4
-Gefässchirurgie periphere Gefässe (arteriell)
-
-Myeloproliferative Erkrankungen / Myelodysplastische Syndrome
-
-HAE3
-
-GEF1
-
-Bezeichnung
-
-Kürzel
-
-Leistungsgruppen
-
-CHUV
-
-Klinik Bethesda
-
-822.0.21
-
-Inselspital
-
-Liste der Spitäler und Geburtshäuser – V
-
-7
-
-HUG
-HNE
-
-Petit Prince
-
-HIB
-
-Clinique Générale
-
-Daler
-
-HFR
-
-Pneumologie
-
-URO1.1.8
-Pneumologie
-
-Implantation eines künstlichen Harnblasensphinkters
-Perkut. Nephrostomie mit Desintegration von Steinmaterial
-
-URO1.1.7
-
-PNE1
-
-Plastische Rekonstruktion am pyeloureteralen Übergang
-Plastische Rekonstruktion der Urethra
-
-URO1.1.6
-
-Isolierte Adrenalektomie
-
-URO1.1.4
-
-URO1.1.5
-
-Radikale Zystektomie
-Komplexe Chirurgie der Niere
-
-URO1.1.3
-
-Radikale Prostatektomie
-
-URO1.1.1
-
-URO1.1.2
-
-Urologie mit Schwerpunktstitel «Operative Urologie»
-
-URO1.1
-
-Nephrologie (Nierenversagen)
-Urologie ohne Schwerpunktstitel «Operative Urologie»
-
-KAR1.3
-
-NEP1
-
-KAR1.2
-
-URO1
-
-Elektrophysiologie (Ablationen)
-Implantierbarer Cardioverter Defibrillator / CRT
-
-KAR1.1.1
-
-Urologie
-
-Interventionelle Kardiologie (Koronareingriffe)
-Interventionelle Kardiologie (Spezialeingriffe)
-
-KAR1.1
-
-Offene Eingriffe an der Mitralklappe
-Kardiologie (inkl. Schrittmacher)
-
-KAR1
-
-Bezeichnung
-
-HER1.1.5
-
-Kürzel
-
-Leistungsgruppen
-
-Nephrologie
-
-Leistungsbereiche
-
-CHUV
-
-Klinik Bethesda
-
-822.0.21
-
-Inselspital
-
-Liste der Spitäler und Geburtshäuser – V
-
-8
-
-HUG
-HNE
-
-Petit Prince
-
-HIB
-
-Clinique Générale
-
-Daler
-
-HFR
-
-Orthopädie
-
-Transplantationen
-
-Thoraxchirurgie
-
-Leistungsbereiche
-
-Mediastinaleingriffe
-
-Milztransplantation
-
-TPL7
-Orthopädie
-Handchirurgie
-
-Arthroskopie der Schulter und des Ellbogens
-
-BEW2
-
-BEW3
-
-BEW4
-
-Chirurgie Bewegungsapparat
-
-Darmtransplantation
-
-TPL6
-
-BEW1
-
-Pankreastransplantation (IVHSM)
-Nierentransplantation (IVHSM)
-
-TPL5
-
-TPL3
-
-TPL4
-
-Lungentransplantation (IVHSM)
-Lebertransplantation (IVHSM)
-
-TPL2
-
-Herztransplantation (IVHSM)
-
-THO1.2
-
-TPL1
-
-Maligne Neoplasien des Atmungssystems (kurative Resektion)
-
-THO1.1
 
 Polysomnographie
 
-PNE2
-Thoraxchirurgie
+THO1
+
+Inselspital
 
 Cystische Fibrose u. Primäre Pulmonale Hypertonie (kompl. Diagn.)
 
+PNE2
+
+CHUV
+
+Abklärung zur oder Status nach Lungentransplantation
+
 PNE1.3
 
-THO1
+HNE
 
 Pneumologie mit spez. Beatmungstherapie
-Abklärung zur oder Status nach Lungentransplantation
 
 PNE1.2
 
-Bezeichnung
+Petit Prince
 
 PNE1.1
 
+HIB
+
+Bezeichnung
+
+Clinique Générale
+
 Kürzel
 
-Leistungsgruppen
+Daler
 
-CHUV
+Leistungsgruppen
+HFR
+
+Leistungsbereiche
 
 Klinik Bethesda
 
 822.0.21
 
-Inselspital
-
 Liste der Spitäler und Geburtshäuser – V
 
-9
-
-HUG
-HNE
-
-Petit Prince
-
-HIB
-
-Clinique Générale
-
-Daler
-
-HFR
+Rheumatologie
+Gynäkologie
 
 Geburtshilfe
 
-Gynäkologie
+Spezialisierte Wirbelsäulenchirurgie
+
+BEW9
+
+Knochentumore
+
+BEW10
+
+Plexuschirurgie
+
+BEW11
+
+Replantationen
+
+RHE1
 
 Rheumatologie
 
-Leistungsbereiche
+RHE2
 
-Eingriffe im Zusammenhang mit Transsexualität
+Interdisziplinäre Rheumatologie
 
-GYN2
-
-PLC1
-
-Geburtshäuser (ab 37. SSW)
-
-Maligne Neoplasien der Mamma
-
-GYN1.4
-
-GEBH
-
-Maligne Neoplasien des Corpus uteri
-Maligne Neoplasien des Ovars
-
-GYN1.3
-
-Maligne Neoplasien der Vulva und Vagina
-Maligne Neoplasien der Zervix
-
-GYN1.2
+GYN1
 
 Gynäkologie
 
 GYN1.1
 
-GYN1
+Maligne Neoplasien der Vulva und Vagina
 
-Rheumatologie
-Interdisziplinäre Rheumatologie
+GYN1.2
 
-Replantationen
+Maligne Neoplasien der Zervix
 
-BEW11
+GYN1.3
 
-RHE2
+Maligne Neoplasien des Corpus uteri
 
-Plexuschirurgie
+GYN1.4
 
-BEW10
+Maligne Neoplasien des Ovars
 
-RHE1
+GYN2
 
-Spezialisierte Wirbelsäulenchirurgie
-Knochentumore
+Maligne Neoplasien der Mamma
+
+PLC1
+
+Eingriffe im Zusammenhang mit Transsexualität
+
+GEBH
+
+Geburtshäuser (ab 37. SSW)
+
+7
+
+HUG
 
 Wirbelsäulenchirurgie
 
-BEW8
+BEW8.1
 
-BEW9
+Inselspital
 
 Rekonstruktion untere Extremität
 
+BEW8
+
+CHUV
+
+Rekonstruktion obere Extremität
+
 BEW7
 
-BEW8.1
+HNE
 
 Arthroskopie des Knies
-Rekonstruktion obere Extremität
 
 BEW6
 
-Bezeichnung
+Petit Prince
 
 BEW5
 
-Kürzel
-
-Leistungsgruppen
-
-CHUV
-
-Klinik Bethesda
-
-822.0.21
-
-Inselspital
-
-Liste der Spitäler und Geburtshäuser – V
-
-10
-
-HUG
-HNE
-
-Petit Prince
-
 HIB
+
+Bezeichnung
 
 Clinique Générale
 
-Daler
-
-HFR
-
-Spezialisierte Neonatologie (ab GA 28 0/7 SSW und GG 1000 g)
-
-NEO1.1.1
-
-Nuklearmedizin
-
-NUK1
-
-Querschnittsbereiche
-
-Ausgedehnte Verbrennungen (IVHSM)
-
-Akutgeriatrie Kompetenzzentrum
-
-KINB
-
-GER
-Krisenstation
-
-Kinderchirurgie
-Basis-Kinderchirurgie
-
-KINC
-
-Kindermedizin
-
-UNF2
-
-KINM
-
-Spezialisierte Unfallchirurgie (Schädel-Hirn-Trauma)
-
-UNF1.1
-
-Unfallchirurgie (Polytrauma)
-
-Onkologie
-Radio-Onkologie
-
-ONK1
-
-RAO1
-
-NEO1.1.1.1 Hochspezialisierte Neonatologie (GA < 28 0/7 SSW und GG < 1000 g)
-
-Grundversorgung Neugeborene (ab GA 34 0/7 SSW und GG 2000 g)
-
-GEB1.1.1
-Neonatologie (ab GA 32 0/7 SSW und GG 1250 g)
-
-Spezialisierte Geburtshilfe
-
-GEB1.1
-
-NEO1.1
-
-Geburtshilfe (ab 32. SSW und ≥ 1250 g)
-
-GEB1
-
-NEO1
-
-Bezeichnung
-Grundversorgung Geburtshilfe (ab 34. SSW und ≥ 2000 g)
-
 Kürzel
 
+Daler
+
 Leistungsgruppen
-
-Schwere Verletzungen UNF1
-
-(Radio-)Onkologie
-
-Neugeborene
+HFR
 
 Leistungsbereiche
 
+Klinik Bethesda
+
+822.0.21
+
+Liste der Spitäler und Geburtshäuser – V
+
+Neugeborene
+
+Neonatologie (ab GA 32 0/7 SSW und GG 1250 g)
+
+NEO1.1.1
+
+Spezialisierte Neonatologie (ab GA 28 0/7 SSW und GG 1000 g)
+
+NEO1.1.1.1 Hochspezialisierte Neonatologie (GA < 28 0/7 SSW und GG < 1000 g)
+(Radio-)Onkologie
+
+Schwere Verletzungen
+
+Querschnittsbereiche
+
+ONK1
+
+Onkologie
+
+RAO1
+
+Radio-Onkologie
+
+NUK1
+
+Nuklearmedizin
+
+UNF1
+
+Unfallchirurgie (Polytrauma)
+
+UNF1.1
+
+Spezialisierte Unfallchirurgie (Schädel-Hirn-Trauma)
+
+UNF2
+
+Ausgedehnte Verbrennungen (IVHSM)
+
+KINM
+
+Kindermedizin
+
+KINC
+
+Kinderchirurgie
+
+KINB
+
+Basis-Kinderchirurgie
+
+GER
+
+Akutgeriatrie Kompetenzzentrum
+Krisenstation
+
+8
+
+HUG
+
+Grundversorgung Neugeborene (ab GA 34 0/7 SSW und GG 2000 g)
+
+NEO1.1
+
+Inselspital
+
+Spezialisierte Geburtshilfe
+
+NEO1
+
 CHUV
+
+Geburtshilfe (ab 32. SSW und ≥ 1250 g)
+
+GEB1.1.1
+
+HNE
+
+Grundversorgung Geburtshilfe (ab 34. SSW und ≥ 2000 g)
+
+GEB1.1
+
+Petit Prince
+
+GEB1
+
+HIB
+
+Bezeichnung
+
+Clinique Générale
+
+Kürzel
+
+Daler
+
+Leistungsgruppen
+HFR
+
+Leistungsbereiche
 
 Klinik Bethesda
 
 822.0.21
 
-Inselspital
+Liste der Spitäler und Geburtshäuser – V
+
+822.0.21
 
 Liste der Spitäler und Geburtshäuser – V
 
-11
-
-HUG
-HNE
-
-Petit Prince
-
-HIB
-
-Clinique Générale
-
-Daler
-
-HFR
-
-Paraplegiologisch
-
-Pulmonal
-
-Neurologisch
-
-Kardiovaskulär
-
-Internistisch-onkologisch
-
-Muskuloskelettal
-
-Polyvalent geriatrisch
+ANHANG 2
+Liste der Leistungsaufträge für die Rehabilitation (Art. 4 Abs. 2)
 
 Rehabilitation
 
@@ -955,14 +1042,18 @@ HIB
 Berner
 Klinik
 
-Liste der Leistungsaufträge für die Rehabilitation
-
-ANHANG 2
-
-Liste der Spitäler und Geburtshäuser – V
-
 Klinik
 Bethesda
+
+Polyvalent geriatrisch
+Muskuloskelettal
+Internistisch-onkologisch
+Kardiovaskulär
+Neurologisch
+Pulmonal
+Paraplegiologisch
+
+1
 
 Institution
 de Lavigny
@@ -972,45 +1063,40 @@ ParaplegikerZentrum
 REHAB
 Basel
 
-12
-
 Clinique
 romande de
 réadaptation
 
 822.0.21
 
+Liste der Spitäler und Geburtshäuser – V
+
+ANHANG 3
+Liste der Leistungsaufträge für die Psychiatrie (Art. 5 Abs. 2)
+FNPG
+
+HFR
+
+Privatklinik Meiringen
+
+eHnv
+
+Kinder- und Jugendpsychiatrie
+(0–17 Jahre)
+
 Anorexie-Bulimie
 Versorgung
+
+Erwachsenenpsychiatrie
+(18–64 Jahre)
+
 Anorexie-Bulimie
 Versorgung
 
 Alterspsychiatrie
 (ab 65 Jahre)
 
-eHnv
-
-Erwachsenenpsychiatrie
-(18–64 Jahre)
-
-Privatklinik Meiringen
-
 Anorexie-Bulimie
 Versorgung
 
-HFR
-
-13
-
-822.0.21
-
-Kinder- und Jugendpsychiatrie
-(0–17 Jahre)
-
-FNPG
-
-Liste der Leistungsaufträge für die Psychiatrie
-
-ANHANG 3
-
-Liste der Spitäler und Geburtshäuser – V
+1
