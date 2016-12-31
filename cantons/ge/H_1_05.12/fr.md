@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 05.12"
 title: "Règlement sur le service cantonal de la fourrière des véhicules"
 lang: "fr"
-version: "2014-04-23"
-source: "https://www.lexfind.ch/tolv/169711/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/169712/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30878"
 format: "pdf"
 ---
@@ -26,10 +26,10 @@ Art. 1 Cas de mise en fourrière ou de saisie
 1 L’enlèvement des véhicules est ordonné par la police. Sont mis en fourrière :
 a) les véhicules sans moteur qui sont dépourvus de plaques de contrôle, signes distinctifs ou marques officielles, stationnés sur la voie publique;
 b) les véhicules automobiles dépourvus de plaques de contrôle, stationnés sur la voie publique;
-c) les véhicules parqués en lieu interdit ou gênant la circulation, dont les détenteurs n’ont pas repris possession auprès du garage qui a procédé à l’enlèvement, dans les 48
-heures suivant celui-ci;
+c) les véhicules parqués en un lieu interdit ou gênant la circulation, dont les détenteurs n’ont pas repris possession auprès du garage qui a procédé à l’enlèvement, dans les 10
+jours suivant celui-ci; (5)
 d) suite à une plainte pénale, les véhicules parqués sans droit sur terrains privés, dont les détenteurs n'ont pas repris possession auprès du garage qui a procédé à l'enlèvement
-dans les 48 heures suivant celui-ci.(2)
+dans les 10 jours suivant celui-ci.(5)
 2 Les véhicules saisis par décision de la police, des autorités pénales ou de la direction générale des véhicules sont conservés par cette dernière, au sein du service cantonal de la
 fourrière des véhicules.(4)
 Art. 2 (4) Enregistrement des véhicules
@@ -95,14 +95,17 @@ Entrée en vigueur
 13.05.2009
 04.03.2013
 16.04.2014
+29.06.2016
 
 11.11.2008
 21.05.2009
 04.03.2013
 23.04.2014
+01.01.2017
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1/2, 2, 3, 4/1, 5/1, 6/1, 6/2, 7 (note), 7/1, 7/2, 7/3)
 2. n.t. : 1/1d, 9/2
 3. n.t. : rectification selon 7C/1, B 2 05 (1/2, 2, 3, 4/1, 5/1, 6/1, 6/2, 7 (note), 7/1, 7/2, 7/3)
 4. n.t. : intitulé du règlement, 1/2, 2, 3, 4/1, 5/1, 6, 7
+5. n.t. : 1/1c, 1/1d
