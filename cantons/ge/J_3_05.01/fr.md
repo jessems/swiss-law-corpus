@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 05.01"
 title: "Règlement d’exécution de la loi d’application de la loi fédérale sur l’assurance-maladie"
 lang: "fr"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/176775/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/176776/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31537"
 format: "pdf"
 ---
@@ -83,8 +83,9 @@ Art. 8E(22) Echange de données
 2 Les fichiers électroniques des assureurs sont compatibles avec ceux du service.
 
 Chapitre III Subsides
-Art. 9 (31) Unité économique de référence pour le calcul du revenu déterminant
-En application de l'article 21, alinéas 2 et 3, de la loi, les revenus déterminants des conjoints, respectivement des partenaires enregistrés, sont cumulés.
+Art. 9 (34) Unité économique de référence pour le calcul du revenu déterminant
+En application de l'article 21, alinéas 2 et 3, de la loi, les revenus déterminants des conjoints, respectivement des partenaires enregistrés, ainsi que ceux des concubins faisant ménage
+commun avec un ou plusieurs enfants issus de leur union, sont cumulés.
 Art. 9A (31) Revenu déterminant dont le montant est négatif
 1 Le revenu déterminant des personnes seules, dont le montant est négatif, est considéré comme équivalent à zéro.
 
@@ -130,8 +131,8 @@ d) lorsque les parents de l'assuré visé par la lettre b sont domiciliés à l'
 lettre a.(26)
 8 Pour l'application de l'alinéa 7, est déterminant l'âge de l'assuré le 1 er janvier de l'année d'ouverture du droit aux subsides.
 9 Lorsque le revenu calculé selon l'alinéa 7 est inférieur à la limite fixée par les alinéas 4 et 5, le subside est calculé en application de l'alinéa 6.
-Art. 10A(16) Délai pour les demandes de subsides présentées par les assurés visés par l'article 10
-Des subsides ne peuvent être octroyés que pour les demandes adressées au service avant le 31 décembre de l'année d'ouverture du droit aux subsides. Le service n'entre pas en
+Art. 10A(34) Délai pour les demandes de subsides présentées par les assurés visés par l'article 10
+Des subsides ne peuvent être octroyés que pour les demandes adressées au service avant le 30 novembre de l'année d'ouverture du droit aux subsides. Le service n'entre pas en
 matière sur des demandes présentées hors délai.
 Art. 10B(16) Limites de revenu
 1 En application de l'article 21, alinéa 1, de la loi, le revenu annuel déterminant ne doit pas dépasser les montants suivants :
@@ -245,10 +246,8 @@ l'année en cours. En cas de justes motifs, le service peut, à la demande de l'
 4 L'Hospice général et le service se communiquent par fichier électronique les données nécessaires à l'application des alinéas 1 à 3.
 5 Ont droit à un subside égal au montant de leur prime d’assurance obligatoire des soins, mais au maximum au montant correspondant à la prime moyenne cantonale fixée par le
 Département fédéral de l’intérieur :
-a) les personnes qui exercent un emploi de solidarité, en application des articles 45D et suivants de la loi en matière de chômage, du 11 novembre 1983, lorsque leurs revenus et
-leur fortune sont inférieurs aux barèmes de l’aide sociale;
-b) les personnes visées à l’article 11, alinéa 4, lettres c et e, de la loi sur l’insertion et l’aide sociale individuelle, du 22 mars 2007;
-c) les enfants pris en charge par le service de protection des mineurs dont les parents sont bénéficiaires de prestations d’aide sociale. (22)
+a) les personnes visées à l’article 11, alinéa 4, lettres c et e, de la loi sur l’insertion et l’aide sociale individuelle, du 22 mars 2007;
+b) les enfants pris en charge par le service de protection des mineurs dont les parents sont bénéficiaires de prestations d’aide sociale. (33)
 6 Lorsqu’un subside est octroyé en cours d’année à un bénéficiaire en vertu de l’alinéa 5, il peut exceptionnellement couvrir la prime effective facturée par l’assureur jusqu’au prochain
 terme de résiliation du contrat d’assurance. Passé ce délai, le subside est limité au montant correspondant à la prime moyenne cantonale fixée par le Département fédéral de l’intérieur.
 Art. 11D(32) Attribution des subsides
@@ -257,16 +256,16 @@ situations visées par les articles 13B à 13E du présent règlement sont rése
 2 Lorsque la taxation est notifiée après le 30 novembre de l'année d'ouverture du droit aux subsides, ceux-ci sont accordés, en application de l'article 4, alinéa 2, du règlement
 d'exécution de la loi sur le revenu déterminant unifié, du 27 août 2014, sur demande adressée au service avant le 31 décembre de cette même année. La demande est accompagnée
 des pièces justificatives nécessaires pour établir le droit. Le service n'entre pas en matière sur les demandes présentées hors délai.(27)
-3 Des subsides ne peuvent être octroyés que pour les demandes adressées au service avant le 31 décembre de l'année d'ouverture du droit aux subsides. Le service n'entre pas en
-matière sur les demandes présentées hors délai.
+3 En cas d'établissement d'un duplicata de l'attestation de subside envoyée, un émolument de 20 F est perçu par attestation. Le montant total de l'émolument ne peut dépasser 50 F
+par unité économique de référence et par année.(34)
 Art. 12(15) Assurés imposés à la source domiciliés en Suisse : revenu déterminant et attribution des subsides (26)
-1 La demande prévue par l'article 24, alinéa 1, de la loi doit être adressée au service avant le 31 décembre de l'année d'ouverture du droit aux subsides. Ce droit porte sur toute
-l'année, avec effet rétroactif au 1er janvier au plus tôt. Le service n'entre pas en matière sur les demandes présentées hors délai.
+1 La demande prévue par l'article 24, alinéa 1, de la loi doit être adressée au service avant le 30 novembre de l'année d'ouverture du droit aux subsides. Ce droit porte sur toute
+l'année, avec effet rétroactif au 1er janvier au plus tôt. Le service n'entre pas en matière sur les demandes présentées hors délai. (34)
 2 Le revenu déterminant au sens de l'article 24, alinéa 2, de la loi se calcule conformément à l'article 4, alinéa 2, du règlement d'exécution de la loi sur le revenu déterminant unifié, du
 27 août 2014. Les situations visées par les articles 13B à 13E du présent règlement sont réservées.(27)
 Art. 13(31) Assurés domiciliés à l’étranger : revenu déterminant et attribution des subsides
-1 La demande prévue par l'article 24A, alinéa 1, de la loi doit être adressée au service avant le 31 décembre de l'année d'ouverture du droit aux subsides. Ce droit porte sur toute
-l'année, avec effet rétroactif au 1er janvier au plus tôt. Le service n'entre pas en matière sur les demandes présentées hors délai.
+1 La demande prévue par l'article 24A, alinéa 1, de la loi doit être adressée au service avant le 30 novembre de l'année d'ouverture du droit aux subsides. Ce droit porte sur toute
+l'année, avec effet rétroactif au 1er janvier au plus tôt. Le service n'entre pas en matière sur les demandes présentées hors délai. (34)
 2 Pour les assurés domiciliés à l'étranger, à l'exception des situations visées par les alinéas 3 et 4,le revenu déterminant au sens de l’article 24A, alinéa 2, de la loi se calcule
 conformément à l’article 4, alinéa 2, du règlement d’exécution de la loi sur le revenu déterminant unifié, du 27 août 2014.
 3 Pour les assurés domiciliés à l'étranger, qui sont taxés selon le barème de l'impôt ordinaire ou qui disposent d’une taxation fiscale genevoise au sens de l'article 23, alinéa 1, 2 e
@@ -280,8 +279,8 @@ de l'Union européenne ainsi que pour l’Islande et la Norvège, en vertu de l�
 faveur des rentiers qui résident dans un Etat membre de la Communauté européenne, en Islande ou en Norvège, du 3 juillet 2001.
 6 Les situations visées par les articles 13B à 13E du présent règlement sont réservées.
 Art. 13A(26) Nouveaux assurés : revenu déterminant et droit aux subsides
-
 1 Les personnes nouvellement assujetties à l'assurance obligatoire des soins dans le canton de Genève, domiciliées à l'étranger ou arrivant dans le canton, peuvent solliciter l'octroi de
+
 subsides par une demande écrite adressée au service.
 2 Le droit au subside est calculé sur la base du revenu brut du groupe familial de l’année d’ouverture du droit aux subsides, multiplié par le coefficient figurant à l’article 4, alinéa 2, du
 règlement d’exécution de la loi sur le revenu déterminant unifié, du 27 août 2014. L'alinéa 3 ci-après est réservé.(31)
@@ -292,7 +291,7 @@ règlement n'est pas pris en compte.(31)
 4 Pour les assurés domiciliés à l'étranger, au revenu ainsi calculé est appliqué le facteur de correction tel que défini chaque année par le Département fédéral de l’intérieur pour chaque
 Etat membre de l'Union européenne ainsi que pour l’Islande et la Norvège, en vertu de l’article 6, alinéa 2, de l’ordonnance fédérale concernant la réduction des primes dans
 l’assurance-maladie en faveur des rentiers qui résident dans un Etat membre de la Communauté européenne, en Islande ou en Norvège, du 3 juillet 2001. (31)
-5 Les demandes doivent être adressées au service avant le 31 décembre de l'année d'ouverture du droit aux subsides. (31)
+5 Les demandes doivent être adressées au service avant le 30 novembre de l'année d'ouverture du droit aux subsides. (34)
 Art. 13B(26) Aggravation de la situation
 1 Les assurés non bénéficiaires de subsides et les assurés bénéficiant de subsides en application de l'article 10B, alinéa 3, du présent règlement dont la situation économique s’est
 durablement et notablement aggravée entre l’année de référence pour l’octroi des subsides et l’année d’ouverture du droit aux subsides peuvent solliciter l’octroi de ces derniers par une
@@ -302,8 +301,8 @@ demande écrite adressée au service.
 déterminant calculé en application de la loi sur le revenu déterminant unifié, du 19 mai 2005. (27)
 4 Dans ce cas, le droit aux subsides est calculé sur la base du revenu déterminant actualisé du groupe familial, établi conformément à la loi sur le revenu déterminant unifié, du 19 mai
 2005. Il naît le 1er janvier de l'année d'ouverture du droit aux prestations. Les limites de revenus fixées à l'article 10B du présent règlement s'appliquent. (31)
-5 Les demandes doivent être adressées au service avant le 31 décembre de l’année d’ouverture du droit aux subsides. Toutefois, si l’aggravation de la situation financière se produit
-durant le deuxième semestre de l’année, le délai pour le dépôt d’une demande selon l’alinéa 1 court jusqu’au 30 juin de l’année suivante.(22)
+5 Les demandes doivent être adressées au service avant le 30 novembre de l'année d'ouverture du droit aux subsides. Toutefois, si l'aggravation de la situation financière se produit
+durant le deuxième semestre de l'année, le délai pour le dépôt d'une demande selon l'alinéa 1 court jusqu'au 30 juin de l'année suivante.(34)
 Art. 13C(26) Enfant mineur supplémentaire à charge
 1 Les assurés bénéficiaires de subsides dont le groupe familial s'agrandit en cours d'année d'un ou de plusieurs enfants mineurs à charge peuvent solliciter l'octroi de subsides par une
 demande écrite adressée au service.
@@ -337,9 +336,11 @@ Art. 14(6) Versement des subsides aux assureurs
 1 Les subsides sont versés par le service directement aux assureurs pour être intégralement déduits des primes des ayants droit. (22)
 2 Les subsides sont versés aux assureurs en 3 tranches durant l’année en cours, la dernière en septembre. (22)
 3 Le total de ces 3 tranches équivaut en principe aux 100% des subsides estimés à fin septembre. Le service revoit ce taux selon les résultats des exercices précédents. (22)
-4 L’assureur présente, avant le 31 mars de l’année suivante, le décompte annuel comprenant tous les subsides annoncés par le service jusqu’au 15 janvier de l’année suivante. (22)
-5 Le versement du solde des subsides aux assureurs n'est effectué par le service que si les subsides dont le remboursement est requis correspondent à ceux effectivement octroyés
-par le service. Dans le cas contraire, l'assureur restitue les subsides versés en trop.(22)
+4 L'assureur présente, le 31 mars de l'année suivante au plus tard, le décompte annuel des subsides qui ont été accordés durant l'année précédente. (34)
+5 Le versement du solde des subsides aux assureurs n'est effectué que si les conditions cumulatives suivantes sont réalisées :
+a) le décompte annuel est conforme au « Concept Echange de données sur la réduction des primes » mentionné à l'article 6, alinéa 1, en lien avec l'article 5, alinéa 1, lettre d, de
+l'ordonnance du DFI sur l'échange de données relatif à la réduction des primes, du 13 novembre 2012;
+b) les subsides dont le versement est requis correspondent à ceux effectivement octroyés par le service. Dans le cas contraire, l'assureur restitue les subsides versés en trop. (34)
 Art. 14A(22) Données communiquées aux assureurs (24)
 1 Le service communique aux assureurs les informations concernant les bénéficiaires de subsides au moins une fois par mois.
 2 Dans le délai d’un mois à partir de cette annonce, l’assureur confirme au service l'enregistrement du subside ou les raisons pour lesquelles cet enregistrement n’est pas possible.
@@ -498,8 +499,12 @@ Entrée en vigueur
 27.05.2015
 
 01.06.2016
+02.11.2016
+14.12.2016
 
 01.07.2016
+01.01.2017
+01.01.2017
 
 Modifications :
 1. n.t. : 11/2
@@ -546,3 +551,5 @@ n.t. : 10/7, 11C/1, 12 (note), 12/2, 13, 13C/3, 13D, 13E
 31. n. : 9, 9A, (d.: 13A/3-4 >> 13A/4-5) 13A/3;
 n.t. : 10/7b, 13, 13A/2, 13B/4, 13E/1, 13E/3
 32. n. : (d.: 11A-11C >> 11B-11D) 11A
+33. n.t. : 11C/5
+34. n.t. : 9, 10A, 11D/3, 12/1, 13/1, 13A/5, 13B/5, 14/4, 14/5
