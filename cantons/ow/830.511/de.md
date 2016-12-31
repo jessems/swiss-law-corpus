@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "830.511"
 title: "Regierungsratsbeschluss über den Erlass der Spitalliste"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/65509/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/65511/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12686"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 830.511
 Regierungsratsbeschluss
 über den Erlass der Spitalliste
-vom 12. April 2011 (Stand 1. September 2014)
+vom 12. April 2011 (Stand 1. Januar 2017)
 Der Regierungsrat des Kantons Obwalden,
 in Ausführung von Artikel 39 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 19941),
 gestützt auf Artikel 1 Absatz 1 Buchstabe b der Verordnung zum Einführungsgesetz zum Krankenversicherungsgesetz vom 28. Januar 1999 2),
@@ -27,6 +27,7 @@ Kantonsspital Obwalden
 
 Kantonsspital Nidwalden
 Luzerner Kantonsspital
+Luzerner Psychiatrie *
 Universitätsspital Basel
 Kantonsspital Aarau
 Psychiatrische Klinik Zugersee
@@ -46,13 +47,12 @@ GDB 810.1
 OGS 2011, 21
 
 Leistungsauftrag:
-Gemäss Art. 16 des Gesundheitsgesetzes3): Innere Medizin, Chirurgie,
-Gynäkologie/Geburtshilfe, Anästhesie
-und Psychiatrie
+Gemäss Art. 22 des Gesundheitsgesetzes3): Innere Medizin, Chirurgie,
+Gynäkologie/Geburtshilfe und Anästhesie *
 Grundversorgung für Engelberger
 Patientinnen und Patienten
-Zentrumsversorgung (ausser
-Psychiatrie)
+Zentrumsversorgung *
+Psychiatrie gesamtes Leistungsspektrum
 Herzchirurgie
 Neurochirurgie
 Psychiatrie
@@ -85,20 +85,25 @@ November 19974) wird aufgehoben.
 Ziff. 4
 1
 
+4)
+
+2
+
 Dieser Beschluss tritt am 1. Januar 2012 in Kraft.
 
+ABl 1997, 1435, OGS 2003, 27, OGS 2004, 46
+
+830.511
 Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 2011, 21
 Ursprüngliches Inkrafttreten: 1. Januar 2011
 Geändert durch:
 - Nachtrag vom 19. August 2014, in Kraft seit 1. September 2014 (OGS
-2014, 32)
+2014, 32),
+- Nachtrag vom 18. Oktober 2016, in Kraft seit 1. Januar 2017 (OGS
+2016, 59)
 
-4)
-
-2
-
-ABl 1997, 1435, OGS 2003, 27, OGS 2004, 46
+3
 
 830.511
 
@@ -109,25 +114,57 @@ Inkrafttreten
 
 Element
 
+Änderung
+
+Fundstelle
+
 12.04.2011
 19.08.2014
 
 01.01.2012
 01.09.2014
 
-Erlass
 Erstfassung
-Ziff. 1 Abs. 1,
 eingefügt
-Tabelle, "Schulthess Klinik Zürich"
 
-Änderung
-
-Fundstelle
 OGS 2011, 21
 OGS 2014, 32
 
-3
+18.10.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 59
+
+18.10.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 59
+
+18.10.2016
+
+01.01.2017
+
+Erlass
+Ziff. 1 Abs. 1,
+Tabelle, "Schulthess Klinik Zürich"
+Ziff. 1 Abs. 1,
+Tabelle, "Kantonsspital Obwalden" / "Leistungsauftrag:"
+Ziff. 1 Abs. 1,
+Tabelle, "Luzerner Kantonsspital" / "Leistungsauftrag:"
+Ziff. 1 Abs. 1,
+Tabelle, "Luzerner Psychiatrie"
+
+eingefügt
+
+OGS 2016, 59
+
+4
 
 830.511
 
@@ -136,25 +173,56 @@ Element
 
 Beschluss
 
-Erlass
-12.04.2011
-Ziff. 1 Abs. 1,
-19.08.2014
-Tabelle, "Schulthess Klinik Zürich"
-
-4
-
 Inkrafttreten
 
 Änderung
 
 Fundstelle
 
+Erlass
+Ziff. 1 Abs. 1,
+Tabelle, "Kantonsspital Obwalden" / "Leistungsauftrag:"
+Ziff. 1 Abs. 1,
+Tabelle, "Luzerner Kantonsspital" / "Leistungsauftrag:"
+Ziff. 1 Abs. 1,
+Tabelle, "Luzerner Psychiatrie"
+Ziff. 1 Abs. 1,
+Tabelle, "Schulthess Klinik Zürich"
+
+12.04.2011
+18.10.2016
+
 01.01.2012
-01.09.2014
+01.01.2017
 
 Erstfassung
-eingefügt
+geändert
 
 OGS 2011, 21
+OGS 2016, 59
+
+18.10.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 59
+
+18.10.2016
+
+01.01.2017
+
+eingefügt
+
+OGS 2016, 59
+
+19.08.2014
+
+01.09.2014
+
+eingefügt
+
 OGS 2014, 32
+
+5
