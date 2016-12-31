@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.110"
 title: "Verordnung zum Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "rm"
-version: "2016-10-01"
-source: "https://www.lexfind.ch/tolv/52245/rm"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/52249/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9840"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun tar la lescha introductiva tar il cudesch da
 procedura penala svizzer (ORtLItCPP)
-dals 21-12-2010 (versiun dals 01-10-2016)
+dals 21-12-2010 (versiun dals 01-01-2017)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala 1) sco er sin ils art. 7 al. 4, 11
 al. 2, 29 al. 2, 34 al. 1 lit. c e d, 34 al. 2, 37 al. 4 lit. a e 41 al. 2 da la lescha
@@ -380,12 +380,12 @@ vegnir assegnadas immediatamain a l'administraziun da finanzas. Suenter che las
 inquisiziuns èn terminadas, communitgescha la procura publica a l'administraziun da
 finanzas l'ulteriura utilisaziun.
 Art. 15
-Dretgiras districtualas
+Dretgiras regiunalas *
 1
-La dretgira districtuala procura per l'incassament dals custs ch'èn vegnids adossads
-a las persunas ch'èn participadas a la procedura. Ella quinta giu periodicamain ils
-custs d'inquisiziun cun l'administraziun da finanzas ed assegna immediatamain
-quests custs.
+La dretgira regiunala procura per l'incassament dals custs ch'èn vegnids adossads a
+las persunas ch'èn participadas a la procedura. Ella quinta giu periodicamain ils custs
+d'inquisiziun cun l'administraziun da finanzas ed assegna immediatamain quests
+custs. *
 
 2)
 
@@ -408,14 +408,14 @@ Sch'ils custs vegnan adossads en la sentenzia mo parzialmain a las persunas
 participadas u sch'ils custs na pon betg vegnir incassads cumplainamain, sto la
 summa entrada vegnir duvrada l'emprim per pajar la multa.
 3
-La dretgira districtuala sto inoltrar a l'administraziun da finanzas in avis da perdita
+La dretgira regiunala sto inoltrar a l'administraziun da finanzas in avis da perdita
 davart la part dals custs da procedura che n'è betg incassabla – quai cun agiuntar ils
 documents d'incassament u ina decisiun da stritgada motivada. La stritgada dastga
 vegnir fatga pir, cur che la debitura u il debitur è vegnì stumà senza success u sch'igl
-è invan d'iniziar la procedura da scussiun.
+è invan d'iniziar la procedura da scussiun. *
 4
 L'indemnisaziun per la defensiun uffiziala sto vegnir pajada or da la cassa da la
-dretgira districtuala.
+dretgira regiunala. *
 
 5. Disposiziuns finalas
 Art. 16
@@ -485,28 +485,48 @@ Conclus
 21-12-2010
 26-11-2013
 23-06-2015
+24-05-2016
+24-05-2016
+24-05-2016
+24-05-2016
 20-09-2016
 
 Entrada en vigur
 01-01-2011
 01-01-2014
 01-01-2016
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
 01-10-2016
 
 Element
 relasch
 Art. 2 al. 2
 Art. 10 al. 1, a)
+Art. 15
+Art. 15 al. 1
+Art. 15 al. 3
+Art. 15 al. 4
 Art. 6 al. 5
 
 Modificaziun
 emprima versiun
 midada
 midada
+midada dal titel
+midada
+midada
+midada
 integraziun
 
 Publicaziun en la CUL
 2015-019
+2016-010
+2016-010
+2016-010
+2016-010
 2016-021
 
 9
@@ -519,6 +539,10 @@ relasch
 Art. 2 al. 2
 Art. 6 al. 5
 Art. 10 al. 1, a)
+Art. 15
+Art. 15 al. 1
+Art. 15 al. 3
+Art. 15 al. 4
 
 10
 
@@ -527,19 +551,35 @@ Conclus
 26-11-2013
 20-09-2016
 23-06-2015
+24-05-2016
+24-05-2016
+24-05-2016
+24-05-2016
 
 Entrada en vigur
 01-01-2011
 01-01-2014
 01-10-2016
 01-01-2016
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
 
 Modificaziun
 emprima versiun
 midada
 integraziun
 midada
+midada dal titel
+midada
+midada
+midada
 
 Publicaziun en la CUL
 2016-021
 2015-019
+2016-010
+2016-010
+2016-010
+2016-010

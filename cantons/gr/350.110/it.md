@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.110"
 title: "Verordnung zum Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "it"
-version: "2016-10-01"
-source: "https://www.lexfind.ch/tolv/52245/it"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/52249/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9840"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza della legge d'applicazione del Codice di diritto
 processuale penale svizzero (OLACPP)
-del 21 dicembre 2010 (stato 1 ottobre 2016)
+del 21 dicembre 2010 (stato 1 gennaio 2017)
 
 emanata dal Governo il 21 dicembre 2010
 visti l'art. 45 cpv. 1 della Costituzione cantonale1), nonché l'art. 7 cpv. 4,
@@ -347,21 +347,20 @@ Le spese dell'istruttoria vengono anticipate dalla Procura pubblica.
 2
 Le prestazioni di garanzia e i sequestri a copertura delle spese vanno versati immediatamente all'Amministrazione delle finanze. Conclusa l'istruttoria, la Procura pubblica le comunica l'ulteriore utilizzazione.
 Art. 15
-Tribunali distrettuali
+Tribunali regionali *
 1
-Il Tribunale distrettuale provvede a incassare le spese di procedura addebitate ai
-partecipanti. Esso conteggia regolarmente con l'Amministrazione delle finanze le
-spese di istruttoria e le inoltra immediatamente.
+Il Tribunale regionale provvede a incassare le spese di procedura addebitate ai par tecipanti. Esso conteggia regolarmente con l'Amministrazione delle finanze le spese
+di istruttoria e le inoltra immediatamente. *
 2
 Se nella sentenza le spese vengono solo parzialmente addebitate ai partecipanti o se
 esse non possono essere incassate interamente, la somma incassata deve essere in
 primo luogo impiegata a saldo della multa.
 3
-In merito alla parte non recuperabile delle spese procedurali, il tribunale distrettuale deve inviare all'Amministrazione delle finanze un avviso di perdita, allegando i
-documenti di riscossione o un'ordinanza di stralcio motivata. Lo stralcio è ammesso
-solo dopo che il debitore sia stato escusso inutilmente o se è evidente che con l'ese cuzione non si raggiungerebbe lo scopo.
+In merito alla parte non recuperabile delle spese procedurali, il Tribunale regionale
+deve inviare all'Amministrazione delle finanze un avviso di perdita, allegando i documenti di riscossione o un'ordinanza di stralcio motivata. Lo stralcio è ammesso
+solo dopo che il debitore sia stato escusso inutilmente o se è evidente che con l'ese cuzione non si raggiungerebbe lo scopo. *
 4
-L'indennità per la difesa d'ufficio deve essere versata dalla cassa del Tribunale distrettuale.
+L'indennità per la difesa d'ufficio deve essere versata dalla cassa del Tribunale regionale. *
 
 3)
 
@@ -433,6 +432,10 @@ Decisione
 21.12.2010
 26.11.2013
 23.06.2015
+24.05.2016
+24.05.2016
+24.05.2016
+24.05.2016
 20.09.2016
 
 8
@@ -441,22 +444,38 @@ Entrata in vigore
 01.01.2011
 01.01.2014
 01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.10.2016
 
 Elemento
 atto normativo
 Art. 2 cpv. 2
 Art. 10 cpv. 1, a)
+Art. 15
+Art. 15 cpv. 1
+Art. 15 cpv. 3
+Art. 15 cpv. 4
 Art. 6 cpv. 5
 
 Cambiamento
 prima versione
 modifica
 modifica
+modifica titolo
+modifica
+modifica
+modifica
 introduzione
 
 Rimando AGS
 2015-019
+2016-010
+2016-010
+2016-010
+2016-010
 2016-021
 
 350.110
@@ -467,27 +486,47 @@ atto normativo
 Art. 2 cpv. 2
 Art. 6 cpv. 5
 Art. 10 cpv. 1, a)
+Art. 15
+Art. 15 cpv. 1
+Art. 15 cpv. 3
+Art. 15 cpv. 4
 
 Decisione
 21.12.2010
 26.11.2013
 20.09.2016
 23.06.2015
+24.05.2016
+24.05.2016
+24.05.2016
+24.05.2016
 
 Entrata in vigore
 01.01.2011
 01.01.2014
 01.10.2016
 01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Cambiamento
 prima versione
 modifica
 introduzione
 modifica
+modifica titolo
+modifica
+modifica
+modifica
 
 Rimando AGS
 2016-021
 2015-019
+2016-010
+2016-010
+2016-010
+2016-010
 
 9
