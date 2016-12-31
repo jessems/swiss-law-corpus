@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/804"
 title: "Legge federale del 6 ottobre 2006 sulle prestazioni complementari all'assicurazione per la vecchiaia, i superstiti e l'invalidità (LPC)"
 short: "LPC"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/804/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-804-20150101-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/804/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-804-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ per la vecchiaia, i superstiti e l’invalidità
 831.30
 
 (LPC)
-del 6 ottobre 20061 (Stato 1° gennaio 2015)
+del 6 ottobre 20061 (Stato 1° gennaio 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 112a e 112c capoverso 2 della Costituzione federale2;
@@ -280,14 +280,17 @@ vecchiaia, i superstiti e l’invalidità. LF
 1.
 2.
 3.
+
 b.
 
 831.30
 
-19 290 franchi per le persone sole;
-28 935 franchi per i coniugi;
+19 290 franchi per le persone sole,
+28 935 franchi per i coniugi,
 10 080 franchi per gli orfani che hanno diritto a una rendita e per i figli
-che danno diritto a una rendita per i figli dell’AVS o dell’AI.
+che danno diritto a una rendita per figli dell’AVS o dell’AI; per i due
+primi figli si prende in considerazione la totalità dell’importo determinante, per altri due figli due terzi ciascuno e per ogni altro figlio un
+terzo;
 
 la pigione di un appartamento e le relative spese accessorie; in caso di conguaglio per le spese accessorie, non si tiene conto né del saldo attivo né di
 quello passivo; l’importo massimo annuo riconosciuto è il seguente:
@@ -944,26 +947,100 @@ RS 831.10
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 Capitolo 5: Rapporto con il diritto europeo
-Art. 32
-1 Per le persone designate nell’articolo 2 del regolamento n. 1408/7143 e in relazione
+Art. 3243
+1 Ai cittadini svizzeri o di uno Stato membro dell’Unione europea che sono o sono
 
-con le prestazioni previste nell’articolo 4 di questo regolamento, purché siano comprese nel campo d’applicazione della presente legge, sono applicabili anche:
-a.44 l’Accordo del 21 giugno 199945 tra la Confederazione Svizzera, da una
-parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera
-circolazione delle persone, nella versione dei Protocolli del 26 ottobre
-200446 e del 27 maggio 200847 relativi all’estensione dell’Accordo ai nuovi
-Stati membri della Comunità europea, il suo allegato II e i regolamenti
-n. 1408/71 e n. 574/7248 nella loro versione aggiornata;
+stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera o di uno
+o più Stati membri dell’Unione europea, ai rifugiati o agli apolidi residenti in Svizzera o in uno Stato membro dell’Unione europea, nonché ai familiari e ai superstiti
+di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione
+della presente legge, si applicano i seguenti atti normativi nella versione vincolante
+per la Svizzera dell’allegato II sezione A dell’Accordo del 21 giugno 199944 tra la
+Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (Accordo sulla libera circolazione delle persone):
+a.
+
+regolamento (CE) n. 883/200445;
+
 b.
 
-la Convenzione del 4 gennaio 196049 istitutiva dell’Associazione europea di
-libero scambio, nella versione dell’Accordo di emendamento del 21 giugno
-2001, il suo allegato K, l’appendice 2 dell’allegato K e i regolamenti
-n. 1408/71 e n. 574/72 nella loro versione aggiornata.
+regolamento (CE) n. 987/200946;
 
-2 L’espressione «Stati membri dell’Unione europea» indica, nella presente legge, gli
+c.
 
-Stati parte dell’Accordo di cui al capoverso 1 lettera a.
+regolamento (CEE) n. 1408/7147;
+
+d.
+
+regolamento (CEE) n. 574/7248.
+
+2 Ai cittadini svizzeri, islandesi, norvegesi o del Principato del Liechtenstein che
+
+sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della
+Svizzera, dell’Islanda, della Norvegia o del Principato del Liechtenstein, agli apolidi
+o ai rifugiati residenti in Svizzera o nel territorio dell’Islanda, della Norvegia o del
+Principato del Liechtenstein, nonché ai familiari e ai superstiti di queste persone, in
+merito alle prestazioni che rientrano nel campo d’applicazione della presente legge,
+si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato K appendice 2 della Convenzione del 4 gennaio 196049 istitutiva dell’Associazione europea di libero scambio (Convenzione AELS):
+43
+
+44
+45
+46
+
+47
+
+48
+
+49
+
+14
+
+Nuovo testo giusta il n. 3 dell’all. al DF del 17 giu. 2016 (estensione alla Croazia
+dell’Accordo sulla libera circolazione delle persone), in vigore dal 1° gen. 2017
+(RU 2016 5233; FF 2016 1899).
+RS 0.142.112.681
+Regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio, del 29 aprile
+2004, relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.1).
+Regolamento (CE) n. 987/2009 del Parlamento europeo e del Consiglio, del 16 settembre
+2009, che stabilisce le modalità di applicazione del regolamento (CE) n. 883/2004
+relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.11).
+Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giugno 1971, relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro
+familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo
+sulla libera circolazione delle persone (RU 2004 121, 2008 4219 4273, 2009 4831) e della
+Convenzione AELS riveduta.
+Regolamento (CEE) n. 574/72 del Consiglio, del 21 marzo 1972, che stabilisce le modalità di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi
+di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che
+si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera
+circolazione delle persone (RU 2005 3909, 2008 4273, 2009 621 4845) e della Convenzione AELS riveduta.
+RS 0.632.31
+
+Prestazioni complementari all’assicurazione per la
+vecchiaia, i superstiti e l’invalidità. LF
+
+a.
+
+regolamento (CE) n. 883/2004;
+
+b.
+
+regolamento (CE) n. 987/2009;
+
+c.
+
+regolamento (CEE) n. 1408/71;
+
+d.
+
+regolamento (CEE) n. 574/72.
+
+831.30
+
+3 Il Consiglio federale adegua i rimandi agli atti normativi dell’Unione europea di
+cui ai capoversi 1 e 2 ogniqualvolta è adottata una modifica dell’allegato II dell’Accordo sulla libera circolazione delle persone e dell’allegato K appendice 2 della
+Convenzione AELS.
+4 Nella presente legge le espressioni «Stati membri dell’Unione europea», «Stati
+
+membri della Comunità europea», «Stati dell’Unione europea» e «Stati della Comunità europea» designano gli Stati cui si applica l’Accordo sulla libera circolazione
+delle persone.
 
 Capitolo 6: Disposizioni finali
 Art. 33
@@ -977,43 +1054,6 @@ Disposizione transitoria
 
 Finché i Cantoni non hanno designato le spese che possono essere rimborsate secondo l’articolo 14 capoverso 1, gli articoli 3–18 dell’ordinanza del 29 dicembre 199750
 sul rimborso delle spese di malattia e delle spese dovute all’invalidità in materia di
-43
-
-44
-
-45
-46
-47
-48
-
-49
-50
-
-14
-
-R (CEE) n. 1408/71 del Consiglio, del 14 giu. 1971, relativo all’applicazione dei regimi
-di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che
-si spostano all’interno della Comunità; nella versione dell’Acc. sulla libera circolazione
-delle persone (RS 0.831.109.268.1), rispettivamente della Conv. AELS riveduta.
-Nuovo testo giusta l’art. 3 n. 3 del DF del 13 giu. 2008 (rinnovo dell’Acc. sulla libera
-circolazione delle persone ed estensione alla Bulgaria e alla Romania), in vigore dal
-1° giu. 2009 (RU 2009 2411; FF 2008 1823).
-RS 0.142.112.681
-RU 2006 995
-RS 0.142.112.681.1
-R (CEE) n. 574/72 del Consiglio, del 21 mar. 1972, che stabilisce le modalità di
-applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di
-sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si
-spostano all’interno della Comunità; nella versione in vigore dell’Acc. sulla libera
-circolazione delle persone (RS 0.831.109.268.11), risp. dell’Acc. AELS riveduto.
-RS 0.632.31
-[RU 1998 239, 2000 81, 2002 3728, 2003 4299, 2004 5399. RU 2007 5823 n. II 9]
-
-Prestazioni complementari all’assicurazione per la
-vecchiaia, i superstiti e l’invalidità. LF
-
-831.30
-
 prestazioni complementarinella versione in vigore il 31 dicembre dell’anno precedente l’entrata in vigore della legge federale del 6 ottobre 200651 che emana e modifica atti legislativi per la nuova impostazione della perequazione finanziaria e della
 ripartizione dei compiti tra Confederazione e Cantoni si applicano per analogia, ma
 per una durata massima di tre anni a contare dall’entrata in vigore della presente
@@ -1024,30 +1064,33 @@ Diritto previgente: abrogazione
 
 La legge federale del 19 marzo 196552 sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità è abrogata.
 Data dell’entrata in vigore: 1° gennaio 200853
-
-Disposizione transitoria della modifica del 19 marzo 201054
-I Cantoni sono autorizzati ad applicare l’articolo 21a soltanto a partire dall’entrata in
-vigore della modifica del sistema di riduzione dei premi di cui all’articolo 65 capoverso 1 LAMal55.
-
+50
 51
 52
 
 53
-54
-55
 
+[RU 1998 239, 2000 81, 2002 3728, 2003 4299, 2004 5399. RU 2007 5823 n. II 9]
 RU 2007 5779
 [RU 1965 535, 1972 2314 n. III, 1974 1589, 1978 391 n. II 2, 1985 2017, 1986 699,
 1996 2466 all. n. 4, 1997 2952, 2000 2687, 2002 701 n. I 6 3371 all. n. 9 3453,
 2003 3837 all. n. 4, 2006 979 art. 2 n. 8, 2007 5259 n. IV].
 DCF del 7 nov. 2007.
-RU 2011 3523; FF 2009 5757 5771
-RS 832.10
 
 15
 
 831.30
 
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
+
+Disposizione transitoria della modifica del 19 marzo 201054
+I Cantoni sono autorizzati ad applicare l’articolo 21a soltanto a partire dall’entrata in
+vigore della modifica del sistema di riduzione dei premi di cui all’articolo 65 capoverso 1 LAMal55.
+
+54
+55
+
 16
 
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+RU 2011 3523; FF 2009 5757 5771
+RS 832.10
