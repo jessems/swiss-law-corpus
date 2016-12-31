@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/140"
 title: "Regolamento di previdenza del 12 dicembre 2008 per gli impiegati e i beneficiari di rendite della Cassa di previdenza dell'Autorità federale di vigilanza sui mercati finanziari FINMA (RP-FINMA)"
 short: "RP-FINMA"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/140/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-140-20150101-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/140/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-140-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,17 +16,17 @@ per gli impiegati e i beneficiari di rendite della
 Cassa di previdenza dell’Autorità federale di vigilanza
 sui mercati finanziari (FINMA)1
 (RP-FINMA)
-del 12 dicembre 2008 (Stato 1° gennaio 2015)
+del 12 dicembre 2008 (Stato 1° gennaio 2017)
 
 Entrata in vigore: 1° luglio 2012
 
 1
 
 Questo R di previdenza fa parte del contratto d’affiliazione del 12 dic. 2008 alla Cassa di
-previdenza della FINMA (FF 2009 509, 2010 8105, 2012 1261, 2013 2265).
-Non è pubblicato né nella RU né nella RS (RU 2012 887, 2013 1013, 2014 3457). Può
-essere richiesto presso PUBLICA. Il testo è pure disponibile in Internet all’indirizzo
-www.publica.ch > Casse di previdenza
+previdenza della FINMA (FF 2009 509, 2010 8105).
+Non pubblicato nella RU (RU 2012 887, 2013 1013, 2014 3457 e 2017 3319). Può essere
+richiesto presso PUBLICA. Il testo è disponibile anche in Internet all’indirizzo
+www.publica.ch > Casse di previdenza.
 
 1
 
