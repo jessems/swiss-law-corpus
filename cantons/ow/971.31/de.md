@@ -3,280 +3,139 @@ jurisdiction: "OW"
 number: "971.31"
 title: "Tourismusverordnung"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/64957/de"
+version: "2017-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/971.31/versions/1680/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12559"
-format: "pdf"
+format: "lexwork"
 ---
 
 971.31
+
 Tourismusverordnung
-vom 3. Mai 2012 (Stand 1. Juli 2012)
+
+(TV)
+
+vom 03.05.2012 (Stand 01.01.2017)
+
 Der Kantonsrat des Kantons Obwalden,
-gestützt auf Artikel 14, Artikel 15 Absatz 5, Artikel 16 Absatz 2 und
-Artikel 26 des Tourismusgesetzes vom 3. Mai 20121),
+
+gestützt auf Artikel 14, Artikel 15 Absatz 5, Artikel 16 Absatz 2 und Artikel 26 des Tourismusgesetzes vom 3. Mai 2012[^1],
+
 beschliesst:
-1. Tourismusabgaben
-Art. 1
 
-Grundsatz
+# 1. Tourismusabgaben
 
-1
+###### Art. 1 Grundsatz
 
-Die Pauschale für die Beherbergung wird erhoben:
-a.
-bei Hotels, Beherbergungsbetrieben, Zweitwohnungen
-Ferienunterkünften je Zimmer;
-b.
-bei Jugendherbergen je Bett;
-c.
-bei Gruppenunterkünften je Schlafplatz;
-d.
-bei Campingplätzen je Standplatz.
-Art. 2
+<sup>1</sup> Die Pauschale für die Beherbergung wird erhoben:
 
-und
+- a. bei Hotels, Beherbergungsbetrieben, Zweitwohnungen und Ferienunterkünften je Zimmer;
+- b. bei Jugendherbergen je Bett;
+- c. bei Gruppenunterkünften je Schlafplatz;
+- d. bei Campingplätzen je Standplatz.
 
-Ausnahmen
+###### Art. 2 Ausnahmen
 
-1
+<sup>1</sup> Von der Abgabepflicht ausgenommen sind Schulen, Internate, Spitäler, Heilstätten oder Alters- und Pflegeheime, die den Restaurationsbetrieb ausschliesslich für eigene Bedürfnisse führen.
 
-Von der Abgabepflicht ausgenommen sind Schulen, Internate, Spitäler,
-Heilstätten oder Alters- und Pflegeheime, die den Restaurationsbetrieb
-ausschliesslich für eigene Bedürfnisse führen.
-Art. 3
-1
+###### Art. 3 Höhe der Tourismusabgaben
 
-Höhe der Tourismusabgaben
+<sup>1</sup> Die jährliche Pauschale beträgt (Beträge in Fr.): \*
 
-Die
-jährliche
-Pauschale
-für
-regelmässig
-angebotene
-Unterkunftsmöglichkeiten, Zweitwohnungen und Ferienunterkünfte beträgt
-(Beträge in Fr.):
-a.
-in Hotelbetrieben je Zimmer
-400.–
-b.
-auf Campingplätzen für Dauermieter je Standplatz
-150.–
-c.
-auf Campingplätzen für Passantenplätze je Standplatz
-170.–
-1
+- a. in Hotelbetrieben je Zimmer
+- b. auf Campingplätzen für Dauermieter je Standplatz
+- c. auf Campingplätzen für Passantenplätze je Standplatz
+- d. \* in Parahotelleriebetrieben je Zimmer
+- e. \* bei Eigentümern von Zweit- und Ferienwohnungen je Zimmer
+- f. in entgeltlichen Übernachtungsmöglichkeiten je Schlafplatz
+- g. in Jugendherbergen je Bett
 
-GDB 971.3
+<sup>2</sup> Werden Zweitwohnungen auch als Ferienwohnungen vermietet, wird vom Eigentümer bzw. von der Eigentümerin insgesamt nur eine Abgabe erhoben. \*
 
-OGS 2012, 32
+<sup>3</sup> Bei Zweitwohnungen und Parahotelleriebetrieben werden Küchen, Badezimmer, Duschen, Toiletten, Reduits, Korridore, halbe Zimmer, Veranden sowie zusätzliche separate Wohnräume ausserhalb der Wohnung nicht gezählt. \*
 
-971.31
-d.
-e.
-f.
-g.
+<sup>4</sup> Bei Hotel-, Restaurations- und Cafébetrieben sowie Pubs und Bars beträgt die Tourismusabgabe pro Jahr (ohne Anrechnung von Sälen und Aussensitzplätzen):
 
-in Parahotelleriebetrieben je Zimmer
-in Zweitwohnungen je Zimmer
-in entgeltlichen Übernachtungsmöglichkeiten je Schlafplatz
-in Jugendherbergen je Bett
+| Anzahl Sitzplätze | Fr. |
+|---|---|
+| 1 bis 100 | 300.– |
+| mehr als 100 | 500.– |
 
-200.–
-200.–
-10.–
-10.–
+Bei Hotelbetrieben, welche eine Tourismusabgabe je Zimmer leisten, halbiert sich die Abgabe für den Restaurationsbetrieb. Bei Transportunternehmen, die auch Übernachtungsmöglichkeiten anbieten, entfällt diese Abgabe für den Restaurationsbetrieb.
 
-2
+<sup>5</sup> Bei Lokalen wie Dancings, Cabarets, Discos und dergleichen beträgt die Tourismusabgabe pro Jahr (ohne Anrechnung von Sälen und Aussensitzplätzen):
 
-Werden Zweitwohnungen auch als Ferienwohnungen an Dritte
-vermietet, wird vom Eigentümer oder Dauermieter bzw. Eigentümerin
-oder Dauermieterin insgesamt nur eine Abgabe erhoben.
-3
+| Anzahl Sitzplätze | Fr. |
+|---|---|
+| 1 bis 100 | 500.– |
+| mehr als 100 | 800.– |
 
-Bei Zweitwohnungen und Parahotelleriebetrieben werden halbe Zimmer
-nicht berechnet; Küchen, Badezimmer, Toiletten, Veranden, Galerien und
-dergleichen gelten nicht als Zimmer.
-4
+<sup>6</sup> Bei Paragastronomiebetrieben (Kioske, Imbisse, Besenbeizen und dergleichen) und bei Betrieben mit gewinnorientierten touristischen Aktivitäten (Beträge in Fr.):
 
-Bei Hotel-, Restaurations- und Cafébetrieben sowie Pubs und Bars
-beträgt die Tourismusabgabe pro Jahr (ohne Anrechnung von Sälen und
-Aussensitzplätzen):
-Anzahl Sitzplätze
-1 bis 100
-mehr als 100
+- a. Paragastronomiebetriebe je nach Betriebsgrösse
+- b. Betriebe mit gewinnorientierten touristischen Aktivitäten
 
-Fr.
-300.–
-500.–
+Der Regierungsrat legt die Kriterien und die Ansätze in Ausführungsbestimmungen fest.
 
-Bei Hotelbetrieben, welche eine Tourismusabgabe je Zimmer leisten,
-halbiert sich die Abgabe für den Restaurationsbetrieb. Bei
-Transportunternehmen, die auch Übernachtungsmöglichkeiten anbieten,
-entfällt diese Abgabe für den Restaurationsbetrieb.
-5
+<sup>7</sup> Ausnahmen für Saisonbetriebe und Kleinhotels regelt der Regierungsrat in Ausführungsbestimmungen.
 
-Bei Lokalen wie Dancings, Cabarets, Discos und dergleichen beträgt die
-Tourismusabgabe pro Jahr (ohne Anrechnung von Sälen und
-Aussensitzplätzen):
-Anzahl Sitzplätze
-1 bis 100
-mehr als 100
+###### Art. 4 Transportunternehmen
 
-Fr.
-500.–
-800.–
+<sup>1</sup> Die Abgaben setzen sich zusammen aus:
 
-6
+- a. einem Grundbeitrag von Fr. 200.–;
+- b. zuzüglich zwei Promille des Ertrags aus touristischer Verkehrsleistung bis eine Million Franken;
+- c. zuzüglich ein Promill des Ertrags aus touristischer Verkehrsleistung über eine Million Franken.
 
-Bei Paragastronomiebetrieben (Kioske, Imbisse, Besenbeizen und
-dergleichen) und bei Betrieben mit gewinnorientierten touristischen
-Aktivitäten (Beträge in Fr.):
-a.
-Paragastronomiebetriebe je nach Betriebsgrösse
-100.– bis 500.–
-b.
-Betriebe mit gewinnorientierten touristischen Aktivitäten100.– bis
-1 000.–
-Der Regierungsrat legt die
-Ausführungsbestimmungen fest.
-7
+# 2. Schlussbestimmungen
 
-Kriterien
+###### Art. 5 Buchführung
 
-und
+<sup>1</sup> Die juristischen Personen, denen die Veranlagung und der Bezug oder die Verwendung der Abgaben übertragen wurden, haben darüber gesondert Buch zu führen.
 
-die
+<sup>2</sup> Sie haben jeweils bis zum 15. Februar dem Volkswirtschaftsdepartement eine Abrechnung des vorangegangenen Jahres vorzulegen.
 
-Ansätze
+###### Art. 6 Rechtsschutz
 
-in
+<sup>1</sup> Gegen Verfügungen oder Entscheide der mit der Erhebung der Tourismusabgaben beauftragten juristischen Personen kann innert 20 Tagen schriftlich und begründet beim Volkswirtschaftsdepartement Beschwerde erhoben werden.
 
-Ausnahmen für Saisonbetriebe und Kleinhotels regelt der Regierungsrat
-in Ausführungsbestimmungen.
+<sup>2</sup> Im Falle einer Ermächtigung gemäss Art. 4 Abs. 2 des Tourismusgesetzes kann gegen Verfügungen oder Entscheide der mit der Erhebung der Abgaben beauftragten juristischen Personen innert 20 Tagen schriftlich und begründet beim Einwohnergemeinderat Beschwerde erhoben werden.
 
-2
+###### Art. 7 Inkrafttreten
 
-971.31
-Art. 4
+<sup>1</sup> Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.[^2]
 
-Transportunternehmen
+**Informationen zum Erlass**
 
-1
-
-Die Abgaben setzen sich zusammen aus:
-a.
-einem Grundbeitrag von Fr. 200.–;
-b.
-zuzüglich zwei Promille des Ertrags aus touristischer
-Verkehrsleistung bis eine Million Franken;
-c.
-zuzüglich ein Promill des Ertrags aus touristischer Verkehrsleistung
-über eine Million Franken.
-2. Schlussbestimmungen
-Art. 5
-
-Buchführung
-
-1
-
-Die juristischen Personen, denen die Veranlagung und der Bezug oder
-die Verwendung der Abgaben übertragen wurden, haben darüber
-gesondert Buch zu führen.
-2
-
-Sie
-haben
-jeweils
-bis
-zum
-15.
-Februar
-dem
-Volkswirtschaftsdepartement eine Abrechnung des vorangegangenen
-Jahres vorzulegen.
-Art. 6
-
-Rechtsschutz
-
-1
-
-Gegen Verfügungen oder Entscheide der mit der Erhebung der
-Tourismusabgaben beauftragten juristischen Personen kann innert 20
-Tagen schriftlich und begründet beim Volkswirtschaftsdepartement
-Beschwerde erhoben werden.
-2
-
-Im Falle einer Ermächtigung gemäss Art. 4 Abs. 2 des
-Tourismusgesetzes kann gegen Verfügungen oder Entscheide der mit der
-Erhebung der Abgaben beauftragten juristischen Personen innert
-20 Tagen schriftlich und begründet beim Einwohnergemeinderat
-Beschwerde erhoben werden.
-Art. 7
-1
-
-2
-
-Inkrafttreten
-
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt. 2)
-
-Vom Regierungsrat auf den 1. Juli 2012 in Kraft gesetzt
-3
-
-971.31
-Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 2012, 32 und 41
 
-4
+Geändert durch:
 
-971.31
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-03.05.2012
-
-01.07.2012
-
-Erlass
-
-Erstfassung
+Nachtrag zum Tourismusgesetz vom 1. Dezember 2016 (OGS 2016, 77), Botschaft und Vorlage des Regierungsrats vom 29. August 2016, Kantonsratssitzungen vom 26. Oktober und 1. Dezember 2016 (22.16.03), in Kraft rückwirkend seit 1. Januar 2017 (OGS 2017, 2)
 
 OGS 2012, 32
 
-5
+# Änderungstabelle - Nach Beschluss
 
-971.31
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 03.05.2012 | 01.07.2012 | Erlass | Erstfassung | OGS 2012, 32 |
+| 01.12.2016 | 01.01.2017 | Art. 3 Abs. 1 | geändert | OGS 2016, 77 |
+| 01.12.2016 | 01.01.2017 | Art. 3 Abs. 1, d. | geändert | OGS 2016, 77 |
+| 01.12.2016 | 01.01.2017 | Art. 3 Abs. 1, e. | geändert | OGS 2016, 77 |
+| 01.12.2016 | 01.01.2017 | Art. 3 Abs. 2 | geändert | OGS 2016, 77 |
+| 01.12.2016 | 01.01.2017 | Art. 3 Abs. 3 | geändert | OGS 2016, 77 |
 
-Änderungstabelle - Nach Artikel
-Element
+# Änderungstabelle - Nach Artikel
 
-Beschluss
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 03.05.2012 | 01.07.2012 | Erstfassung | OGS 2012, 32 |
+| Art. 3 Abs. 1 | 01.12.2016 | 01.01.2017 | geändert | OGS 2016, 77 |
+| Art. 3 Abs. 1, d. | 01.12.2016 | 01.01.2017 | geändert | OGS 2016, 77 |
+| Art. 3 Abs. 1, e. | 01.12.2016 | 01.01.2017 | geändert | OGS 2016, 77 |
+| Art. 3 Abs. 2 | 01.12.2016 | 01.01.2017 | geändert | OGS 2016, 77 |
+| Art. 3 Abs. 3 | 01.12.2016 | 01.01.2017 | geändert | OGS 2016, 77 |
 
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-03.05.2012
-
-01.07.2012
-
-Erstfassung
-
-OGS 2012, 32
-
-6
+[^1]: GDB 971.3
+[^2]: Vom Regierungsrat auf den 1. Juli 2012 in Kraft gesetzt
