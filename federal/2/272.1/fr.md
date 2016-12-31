@@ -5,27 +5,24 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/413"
 title: "Ordonnance du 18 juin 2010 sur la communication électronique dans le cadre de procédures civiles et pénales et de procédures en matière de poursuite pour dettes et de faillite (OCEl-PCPP)"
 short: "OCEl-PCPP"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/413/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-413-20160101-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/413/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-413-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordonnance
-sur la communication électronique dans le cadre
-de procédures civiles et pénales et de procédures
-en matière de poursuite pour dettes et de faillite
-
 272.1
-
+Ordonnance
+sur la communication électronique dans le cadre de
+procédures civiles et pénales et de procédures en matière de
+poursuite pour dettes et de faillite
 (OCEl-PCPP)1
-du 18 juin 2010 (Etat le 1er janvier 2016)
+du 18 juin 2010 (Etat le 1er janvier 2017)
 
 Le Conseil fédéral suisse,
-vu les art. 130, al. 2, 139, al. 2, et 400, al. 1, du code de procédure civile
-du 19 décembre 2008 (CPC)2,
-vu les art. 15, al. 2, 33a, al. 2, et 34, al. 2, de la loi fédérale du 11 avril 1889
-sur la poursuite pour dettes et la faillite (LP)3,
-vu les art. 110, al. 2, et 445 du code de procédure pénale du 5 octobre 2007 (CPP)4,
+vu les art. 130, al. 2, 139, al. 2, et 400, al. 1, du code de procédure civile (CPC)2,
+vu les art. 15, al. 2, 33a, al. 2 et 4, et 34, al. 2, de la loi fédérale du 11 avril 1889 sur
+la poursuite pour dettes et la faillite (LP)3,
+vu les art. 86, al. 2, 110, al. 2, et 445 du code de procédure pénale (CPP)4,5
 arrête:
 
 Section 1
@@ -47,18 +44,10 @@ Art. 2
 Plateforme reconnue de messagerie sécurisée
 
 Peut être reconnue toute plateforme de messagerie sécurisée qui:
-a.
-
-utilise pour la signature et le chiffrement des clés basées sur des certificats
-délivrés par un fournisseur de services de certification reconnu conformément à la loi du 19 décembre 2003 sur la signature électronique5 (fournisseur
-reconnu);
-
-b.
-
-délivre sans délai une quittance lors du dépôt d’écrits sur la plateforme et
-lors de leur remise au destinataire avec indication du moment de la réception
-des écrits ou de leur remise par la plateforme; cette quittance et le moment
-de la réception des écrits ou de leur remise, attestée par un horodateur syn-
+a.6 utilise pour la signature et le chiffrement des clés cryptographiques basées
+sur des certificats délivrés par un fournisseur de services de certification
+reconnu (fournisseur reconnu) conformément à la loi du 18 mars 2016 sur la
+signature électronique (SCSE)7;
 
 RO 2010 3105
 1
@@ -71,6 +60,12 @@ RS 281.1
 4
 RS 312.0
 5
+Nouvelle teneur selon le ch. II 6 de l’annexe à l’O du 23 nov. 2016 sur la signature
+électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
+6
+Nouvelle teneur selon le ch. II 6 de l’annexe à l’O du 23 nov. 2016 sur la signature
+électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
+7
 RS 943.03
 
 1
@@ -79,7 +74,12 @@ RS 943.03
 
 Procédure civile
 
-chronisé doivent être munies d’une signature électronique basée sur un certificat émanant d’un fournisseur reconnu;
+b.8 délivre sans délai une quittance lors du dépôt d’écrits sur la plateforme ou
+lors de leur remise au destinataire avec indication du moment de la réception
+des écrits ou de leur remise par la plateforme; cette quittance et le moment
+de la réception des écrits ou de leur remise, attesté par un horodateur
+synchronisé, doivent être munis d’un cachet électronique réglementé (art. 2,
+let. d, SCSE);
 c.
 
 établit quels documents ont été transmis;
@@ -113,7 +113,7 @@ Procédure de reconnaissance
 1 Le Département fédéral de justice et police (DFJP) statue sur les demandes de
 
 reconnaissance. Il peut régler les modalités de la procédure de reconnaissance et
-notamment définir:6
+notamment définir:9
 a.
 
 les exigences à remplir sous l’angle fonctionnel et opérationnel;
@@ -132,7 +132,22 @@ les informations à joindre à la demande.
 conditions énumérées à l’art. 2 ne sont plus remplies.
 3 L’émolument dû pour la décision est calculé en fonction du temps consacré; le tarif
 
-horaire s’élève à 250 francs. Au demeurant, les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments7 sont applicables.
+horaire s’élève à 250 francs. Au demeurant, les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments10 sont applicables.
+
+8
+9
+10
+
+2
+
+Nouvelle teneur selon le ch. II 6 de l’annexe à l’O du 23 nov. 2016 sur la signature
+électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
+Nouvelle teneur selon le ch. I de l’O du 15 mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1535).
+RS 172.041.1
+
+Communication électronique dans le cadre de procédures civiles et pénales
+et de procédures en matière de poursuite pour dettes et de faillite. O
 
 Section 2
 
@@ -142,24 +157,11 @@ Art. 4
 
 Ecrits
 
+272.1
+
 Les écrits peuvent être communiqués à une autorité à l’adresse de cette dernière sur
 la plateforme reconnue qu’elle utilise.
-
-6
-7
-
-2
-
-Nouvelle teneur selon le ch. I de l’O du 15 mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1535).
-RS 172.041.1
-
-Communication électronique dans le cadre de procédures civiles et pénales
-et de procédures en matière de poursuite pour dettes et de faillite. O
-
 Art. 5
-
-272.1
 
 Répertoire
 
@@ -192,14 +194,8 @@ Format
 2 Le DFJP peut, par voie d’ordonnance, autoriser les parties à communiquer les
 
 données afférentes à la procédure et l’écrit s’y rapportant, sous une forme structurée.
-Il fixe les spécifications techniques et le format des données.8
-Art. 7
-
-Signature
-
-Une signature électronique reconnue au sens de l’art. 130, al. 2, CPC, de l’art. 33a,
-al. 2, LP et de l’art. 110, al. 2, CPP est une signature électronique qualifiée basée sur
-un certificat qualifié qui émane d’un fournisseur reconnu.
+Il fixe les spécifications techniques et le format des données.11
+Art. 712
 Art. 8
 
 Certificat
@@ -207,6 +203,51 @@ Certificat
 Le certificat qualifié contenant la clé de vérification de signature est joint à l’envoi
 s’il n’est pas accessible sur la plateforme de messagerie utilisée par l’autorité ni
 mentionné dans l’annuaire du fournisseur reconnu.
+Art. 8a13
+
+Envoi ultérieur de documents sur papier
+
+1 Une autorité peut exiger que des écrits et des annexes lui soient adressés ultérieu-
+
+rement sur papier si, en raison de problèmes techniques:
+
+11
+12
+13
+
+Nouvelle teneur selon le ch. I de l’O du 15 mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1535).
+Abrogé par le ch. II 6 de l’annexe à l’O du 23 nov. 2016 sur la signature électronique,
+avec effet au 1er janv. 2017 (RO 2016 4667).
+Introduit par le ch. II 6 de l’annexe à l’O du 23 nov. 2016 sur la signature électronique, en
+vigueur depuis le 1er janv. 2017 (RO 2016 4667).
+
+3
+
+272.1
+
+Procédure civile
+
+a.
+
+elle ne peut pas les ouvrir, ou
+
+b.
+
+elle ne peut pas les afficher à l’écran ou les imprimer sous une forme lisible.
+
+2 Elle invite les parties à la procédure concernées à lui adresser les documents sur
+
+papier dans un délai raisonnable en leur indiquant les motifs de sa demande.
+Art. 8b14
+
+Observation des délais
+
+1 Le moment déterminant pour l’observation d’un délai est celui où la plateforme de
+
+messagerie utilisée par les parties à la procédure délivre la quittance qui établit
+qu’elle a reçu l’écrit à l’attention de l’autorité (quittance de dépôt).
+2 Le DFJP règle la manière de consigner dans la quittance le moment du dépôt.
 
 Section 3
 
@@ -223,18 +264,6 @@ faire enregistrer sur une plateforme reconnue.
 2 Les parties qui se sont fait enregistrer sur la plateforme peuvent recevoir les com-
 
 munications par voie électronique, à condition qu’elles aient accepté cette forme de
-
-8
-
-Nouvelle teneur selon le ch. I de l’O du 15 mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1535).
-
-3
-
-272.1
-
-Procédure civile
-
 notification dans la procédure en cause ou, de manière générale, dans le cadre de
 l’ensemble des procédures se déroulant devant une autorité déterminée.
 3 Toute personne qui est régulièrement partie à une procédure devant une autorité
@@ -252,9 +281,28 @@ Modalités
 
 1 La notification passe par une plateforme reconnue.
 2 Les communications sont en format PDF/A, les pièces annexées en format PDF.
-3 Les communications sont munies d’une signature électronique qualifiée basée sur
+3 Les communications sont munies d’une signature électronique qualifiée (art. 2,
+let. e, SCSE15).16
+14
+15
+16
 
-un certificat qualifié qui émane d’un fournisseur reconnu.
+4
+
+Introduit par le ch. II 6 de l’annexe à l’O du 23 nov. 2016 sur la signature électronique, en
+vigueur depuis le 1er janv. 2017 (RO 2016 4667).
+RS 943.03
+Nouvelle teneur selon le ch. II 6 de l’annexe à l’O du 23 nov. 2016 sur la signature
+électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
+
+Communication électronique dans le cadre de procédures civiles et pénales
+et de procédures en matière de poursuite pour dettes et de faillite. O
+
+272.1
+
+4 L’autorité peut munir les copies électroniques de ses communications d’un cachet
+
+électronique réglementé (art. 2, let. d, SCSE).17
 Art. 11
 
 Moment de la notification
@@ -273,8 +321,8 @@ Utilisation de plusieurs supports de données
 
 Art. 12
 
-Notification additionnelle d’ordonnances et décisions
-par voie électronique
+Notification additionnelle d’ordonnances et décisions par
+voie électronique
 
 1 Les parties peuvent exiger que l’autorité leur notifie également par voie électro-
 
@@ -288,8 +336,6 @@ Impression d’un écrit communiqué par voie électronique
 
 1 L’autorité vérifie la signature électronique quant à:
 
-4
-
 a.
 
 l’intégrité du document;
@@ -297,11 +343,6 @@ l’intégrité du document;
 b.
 
 l’identité du signataire;
-
-Communication électronique dans le cadre de procédures civiles et pénales
-et de procédures en matière de poursuite pour dettes et de faillite. O
-
-272.1
 
 c.
 
@@ -319,6 +360,17 @@ l’attestation selon laquelle ce document est conforme à l’écrit communiqu�
 3 L’attestation est datée et signée, avec indication de l’identité de la personne qui l’a
 
 signée.
+
+17
+
+Introduit par le ch. II 6 de l’annexe à l’O du 23 nov. 2016 sur la signature électronique, en
+vigueur depuis le 1er janv. 2017 (RO 2016 4667).
+
+5
+
+272.1
+
+Procédure civile
 
 Section 5
 Procédure régissant les échanges en masse de documents en matière
@@ -339,7 +391,7 @@ Section 6
 
 Dispositions finales
 
-Art. 159
+Art. 1518
 
 Disposition transitoire
 
@@ -348,24 +400,30 @@ Disposition transitoire
 examen sommaire, il ressort de la demande qu’elle remplit probablement les conditions énoncées à l’art. 2.
 2 Les reconnaissances provisoires au sens de l’al. 1 et de l’ancien droit sont valables
 
-jusqu’à la décision définitive, mais jusqu’au 31 décembre 2016 au plus tard.10
+jusqu’à la décision définitive, mais jusqu’au 31 décembre 2016 au plus tard.19
+Art. 15a20
+
+Disposition transitoire relative à la modification du
+23 novembre 2016
+
+Pour les quittances au sens de l’art. 2, let. b, l’apposition d’une signature électronique avancée (art. 2, let. b, SCSE21), basée sur un certificat émanant d’un fournisseur reconnu, est suffisante jusqu’au 31 décembre 2018.
 Art. 16
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2011.
-9
-10
+
+18
+19
+20
+21
+
+6
 
 Nouvelle teneur selon le ch. I de l’O du 15 mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1535).
 Nouvelle teneur selon le ch. I de l’O du 4 déc. 2015, en vigueur depuis le 1er janv. 2016
 (RO 2015 5565).
-
-5
-
-272.1
-
-6
-
-Procédure civile
+Introduit par le ch. II 6 de l’annexe à l’O du 23 nov. 2016 sur la signature électronique, en
+vigueur depuis le 1er janv. 2017 (RO 2016 4667).
+RS 943.03
