@@ -4,196 +4,146 @@ sr: "916.131.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/722"
 title: "Ordonnance du 23 octobre 2013 sur les mesures visant à transformer des fruits (Ordonnance sur les fruits)"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/722/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-722-20140101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/722/20170101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-722-20170101-fr-xml-2.xml"
+format: "akn"
 ---
 
-Ordonnance
-sur les mesures visant à transformer des fruits
-
 916.131.11
+
+Ordonnance<br>sur les mesures visant à transformer des fruits
 
 (Ordonnance sur les fruits)
-du 23 octobre 2013 (Etat le 1er janvier 2014)
+
+du 23 octobre 2013 (Etat le 1<sup>er</sup> janvier 2017)
 
 Le Conseil fédéral suisse,
-vu les art. 177, al. 1, et 185, al. 3, de la loi du 29 avril 1998 sur l’agriculture1,
+
+vu les art. 177, al. 1, et 185, al. 3, de la loi du 29 avril 1998 sur l’agriculture[^1],
+
 arrête:
-Art. 1
 
-Contributions pour le stockage de la réserve du marché liée
-à l’exploitation
+###### Art. 1 Contributions pour le stockage de la réserve du marché liée à l’exploitation
 
-1 Des contributions peuvent être octroyées pour les coûts de stockage et d’intérêt du
+<sup>1</sup> Des contributions peuvent être octroyées pour les coûts de stockage et d’intérêt du capital résultant de l’entreposage de la réserve du marché liée à l’exploitation, sous forme de concentré de jus de pomme et de poire (concentré).
 
-capital résultant de l’entreposage de la réserve du marché liée à l’exploitation, sous
-forme de concentré de jus de pomme et de poire (concentré).
-2 Les contributions pour les coûts de stockage par unité de concentré sont fixées par
+<sup>2</sup> Les contributions pour les coûts de stockage par unité de concentré sont fixées par l’Office fédéral de l’agriculture (OFAG) sur la base des coûts de stockage du concentré.
 
-l’Office fédéral de l’agriculture (OFAG) sur la base des coûts de stockage du
-concentré.
-3 Les contributions pour les coûts d’intérêt du capital par unité de concentré sont
+<sup>3</sup>
 
-fixées par l’OFAG sur la base:
-a.
+Les contributions pour les coûts d’intérêt du capital par unité de concentré sont fixées par l’OFAG sur la base:
 
-du prix de revient du concentré; et
+- a. du prix de revient du concentré; et
+- b. du taux d’intérêt calculé chaque année par l’OFAG; ce taux se fonde sur le taux d’intérêt demandé par les banques pour le financement des crédits destinés à ces affaires.
 
-b.
+<sup>4</sup> Les coûts de stockage et le prix de revient sont calculés selon les principes de l’économie d’entreprise par un service externe neutre.
 
-du taux d’intérêt calculé chaque année par l’OFAG; ce taux se fonde sur le
-taux d’intérêt demandé par les banques pour le financement des crédits destinés à ces affaires.
+<sup>5</sup> S’agissant des pommes et des poires à cidre, on entend par réserve du marché liée à l’exploitation une quantité de transformation dépassant l’approvisionnement ordinaire, mais équivalant à 40 % au plus de cet approvisionnement.
 
-4 Les coûts de stockage et le prix de revient sont calculés selon les principes de
+<sup>6</sup> L’approvisionnement ordinaire d’une cidrerie équivaut à 110 % de l’écoulement moyen de produits de pommes et de poires des deux dernières années.
 
-l’économie d’entreprise par un service externe neutre.
-5 S’agissant des pommes et des poires à cidre, on entend par réserve du marché liée
+###### Art. 2 Contributions pour la fabrication de produits de petits fruits, de fruits à pépins et de fruits à noyau
 
-à l’exploitation une quantité de transformation dépassant l’approvisionnement
-ordinaire, mais équivalant à 40 % au plus de cet approvisionnement.
-6 L’approvisionnement ordinaire d’une cidrerie équivaut à 110 % de l’écoulement
+<sup>1</sup> Des contributions sont octroyées pour la fabrication de produits des petits fruits, des fruits à pépins et des fruits à noyau, frais et entiers, figurant dans l’annexe et payés aux producteurs de fruits, ainsi que pour la fabrication de vinaigre issu de produits de pommes à cidre et de poires à cidre. Le montant des contributions est fixé en annexe.[^2]
 
-moyen de produits de pommes et de poires des deux dernières années.
-Art. 2
+<sup>2</sup>
 
-Contributions pour la fabrication de produits de petits fruits,
-de fruits à pépins et de fruits à noyau
+Les contributions ne sont octroyées que pour la fabrication de produits:
 
-1 Des contributions peuvent être octroyées pour la fabrication de produits de petits
+- a. qui sont transformés en denrées alimentaires;
+- b. qui ne sont pas assujettis à l’impôt sur l’alcool, et
+- c. dont le droit de douane représente 10 % au plus de leur prix franco frontière suisse, non taxé.[^3]
 
-fruits, de fruits à pépins et de fruits à noyau. Elles représentent 50 % de la différence
-entre le prix étranger à la production de la matière première et le prix suisse.
+<sup>3</sup> Par prix franco frontière suisse non taxé, on entend le prix du produit provenant du pays d’où il a été importé en plus grande quantité au cours des quatre années précédant l’année civile en cours.
 
-RO 2013 3961
-1
-RS 910.1
+<sup>4</sup> Par prix du produit, on entend la moyenne des prix des quatre années précédant l’année civile en cours. Exceptionnellement, le prix du produit peut également être déterminé sur la base d’une période plus courte.
 
-1
+###### Art. 3[^4] Personnes ayant droit aux contributions
 
-916.131.11
+<sup>1</sup> Les cidreries professionnelles ayant leur siège social en Suisse ont droit aux contributions visées à l’art. 1.
 
-Production agricole
+<sup>2</sup> Les personnes ayant leur domicile ou leur siège social en Suisse ont droit aux contributions visées à l’art. 2.
 
-2 Elles ne peuvent être octroyées que pour la fabrication de produits de petits fruits,
+###### Art. 4[^5] Octroi des contributions
 
-de fruits à pépins et de fruits à noyau non assujettis à l’impôt sur l’alcool et dont le
-droit de douane représente 10 % au plus de leur prix franco frontière suisse, non
-taxé.
-3 Par prix franco frontière suisse non taxé, on entend le prix du produit provenant du
+<sup>1</sup> Les contributions visées à l’art. 1 ne sont octroyées que si l’organisation concernée a demandé l’allocation des contributions pour le concentré de pommes et de poires récoltées durant l’année civile en cours auprès de l’OFAG avant le début de la récolte de cette même année. Elles sont octroyées pour la durée du stockage pour le concentré de pommes et de poires qui ont été récoltées durant l’année civile du dépôt de la requête ou durant les deux années civiles précédentes.
 
-pays d’où il a été importé en plus grande quantité au cours des quatre années précédant l’année civile en cours.
-4 Par prix du produit, on entend la moyenne des prix des quatre années précédant
+<sup>2</sup> Les contributions visées à l’art. 2 sont octroyées pour les petits fruits, les fruits à pépins et les fruits à noyau récoltés durant l’année civile du dépôt de la requête ou durant les deux années civiles précédentes. Pour la fabrication de vinaigre, elles sont octroyées pour les produits issus de pommes à cidre et de poires à cidre récoltées durant l’année civile du dépôt de la requête ou durant les deux années civiles précédentes. Elles sont octroyées dans l’ordre de réception des requêtes.
 
-l’année civile en cours. Exceptionnellement, le prix du produit peut également être
-déterminé sur la base d’une période plus courte.
-Art. 3
+<sup>3</sup> Aucun montant inférieur à 500 francs n’est versé.
 
-Entreprises ayant droit aux contributions
+###### Art. 5 Requêtes
 
-1 Les cidreries professionnelles ont droit à des contributions pour le stockage de la
+<sup>1</sup> Les requêtes doivent être déposées sur support papier ou électroniquement.
 
-réserve du marché liée à l’exploitation.
-2 Les contributions pour la fabrication de produits de petits fruits, de fruits à pépins
+<sup>2</sup> Par date de réception, on entend la date et l’heure de transmission imprimée sur la télécopie ou la date et l’heure de réception du message Internet.
 
-et de fruits à noyau sont versées aux entreprises de transformation.
-Art. 4
+<sup>3</sup> …[^6]
 
-Octroi des contributions
+###### Art. 6[^7] Obligation d’annoncer
 
-1 Les contributions visées aux art. 1 et 2 ne peuvent être octroyées que si l’organisa-
+Toute personne sollicitant des contributions est tenue de fournir à l’OFAG, dans le délai que celui-ci lui impartit, les données nécessaires sur l’entrée et la transformation de fruits et produits de fruits ainsi que sur l’utilisation de produits et l’entretien de stocks de produits.
 
-tion concernée a demandé l’allocation des contributions correspondantes pour petits
-fruits, fruits à pépins et fruits à noyau récoltés durant l’année civile en cours auprès
-de l’OFAG avant le début de la récolte de cette année.
-2 Les contributions visées aux art. 1 et 2 sont octroyées pour les petits fruits, les
+###### Art. 7 Exigences en matière de qualité
 
-fruits à pépins et les fruits à noyau récoltés durant l’année civile du dépôt de la
-requête ou durant les deux années civiles précédant le dépôt de la requête. Des
-contributions pour la fabrication de produits de petits fruits sont octroyées pour les
-petits fruits qui ont été récoltés à partir de 2014.
-3 Il n’est pas octroyé de contribution d’un montant inférieur à 500 francs.
-4 Les contributions pour le stockage de la réserve du marché liée à l’exploitation
+S’agissant des petits fruits, des fruits à noyau et des fruits à pépins, ainsi que des produits qui en sont issus, pour lesquels des contributions sont octroyées, l’OFAG peut fixer des charges en matière de qualité minimale. Dans ce cas, il s’appuie sur l’Usage suisse pour le commerce ou sur les normes de qualité internationales.
 
-sont octroyées au prorata temporis.
-Art. 5
+###### Art. 8 Relevé de données
 
-Requêtes
+L’OFAG peut relever et évaluer des données spécifiques aux exploitations en vue de l’octroi des contributions visées aux art. 1 et 2.
 
-1 Les requêtes doivent être déposées sur support papier ou électroniquement.
-2 Par date de réception, on entend la date et l’heure de transmission imprimée sur la
-télécopie ou la date et l’heure de réception du message Internet.
-3 Si une requête n’est pas remplie correctement ou qu’elle est incomplète, l’OFAG
+###### Art. 9 Contributions pour les relevés statistiques dans le domaine des fruits
 
-accorde au requérant un délai supplémentaire de trois jours ouvrables pour la corriger ou la compléter.
+L’OFAG alloue des contributions pour les relevés statistiques réalisés dans le domaine des fruits au sens de l’ordonnance du 30 juin 1993 sur les relevés statistiques[^8].
 
-2
-
-916.131.11
-
-O sur les fruits
-
-Art. 6
-
-Obligation d’annoncer
-
-Les cidreries professionnelles et les entreprises de transformation qui sollicitent les
-contributions sont tenues de fournir à l’OFAG, dans le délai que celui-ci leur impartit, les données nécessaires sur l’entrée et la transformation de fruits ainsi que sur
-l’utilisation et l’entretien de stocks de produits de fruits.
-Art. 7
-
-Exigences en matière de qualité
-
-S’agissant des petits fruits, des fruits à noyau et des fruits à pépins, ainsi que des
-produits qui en sont issus, pour lesquels des contributions sont octroyées, l’OFAG
-peut fixer des charges en matière de qualité minimale. Dans ce cas, il s’appuie sur
-l’Usage suisse pour le commerce ou sur les normes de qualité internationales.
-Art. 8
-
-Relevé de données
-
-L’OFAG peut relever et évaluer des données spécifiques aux exploitations en vue de
-l’octroi des contributions visées aux art. 1 et 2.
-Art. 9
-
-Contributions pour les relevés statistiques dans le domaine des fruits
-
-L’OFAG alloue des contributions pour les relevés statistiques réalisés dans le
-domaine des fruits au sens de l’ordonnance du 30 juin 1993 sur les relevés statistiques2.
-Art. 10
-
-Exécution
+###### Art. 10 Exécution
 
 L’OFAG exécute la présente ordonnance.
-Art. 11
 
-Abrogation d’un autre acte
+###### Art. 10a[^9] Disposition transitoire relative à la modification du 16 septembre 2016
 
-L’ordonnance du 7 décembre 1998 sur les fruits et les légumes3 est abrogée.
-Art. 12
+Les fruits des récoltes 2015 et 2016 sont régis par l’ancien droit.
 
-Modification d’un autre acte
+###### Art. 11 Abrogation d’un autre acte
 
-…4
-Art. 13
+L’ordonnance du 7 décembre 1998 sur les fruits et les légumes[^10] est abrogée.
 
-Entrée en vigueur
+###### Art. 12 Modification d’un autre acte
 
-La présente ordonnance entre en vigueur le 1er janvier 2014.
+…[^11]
 
-2
-3
-4
+###### Art. 13 Entrée en vigueur
 
-RS 431.012.1
-[RO 1999 415, 2003 4909, 2004 4909, 2005 5267, 2007 4477 ch IV 66, 2008 3575,
-2009 6363]
-La mod. peut être consultée au RO 2013 3961.
+La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2014.
 
-3
+Annexe
 
-916.131.11
+(art. 2, al. 1)
 
-4
+# Montant des contributions pour la fabrication de produits de petits fruits, de fruits à pépins et de fruits à noyau
 
-Production agricole
+Pour les petits fruits, fruits à pépins et fruits à noyau ci-après, les contributions par 100 kg sont les suivantes:
+
+| Petits fruits, fruits à pépins et fruits à noyau | Contribution fr./100 kg |
+|---|---|
+| Pommes | 17.00 |
+| Poires et coings | 8.50 |
+| Pommes à cidre et poires à cidre | 6.00 |
+| Abricots | 21.50 |
+| Cerises | 45.80 |
+| Prunes, y compris les quetsches | 51.50 |
+| Fraises | 141.80 |
+| Mûres et framboises | 241.00 |
+| Autres petits fruits | 91.30 |
+
+[^1]: RS 910.1
+[^2]: Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3341).
+[^3]: Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3341).
+[^4]: Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3341).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3407).
+[^6]: Abrogé par le ch. I de l’O du 16 sept. 2016, avec effet au 1er janv. 2017 (RO 2016 3407).
+[^7]: Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3407).
+[^8]: RS 431.012.1
+[^9]: Introduit par le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3407).
+[^10]: [RO 1999 415, 2003 4909, 2004 4909, 2005 5267, 2007 4477 ch IV 66, 2008 3575, 2009 6363]
+[^11]: La mod. peut être consultée au RO 2013 3961.
