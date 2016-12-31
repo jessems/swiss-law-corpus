@@ -5,685 +5,364 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/283"
 title: "Legge federale del 14 dicembre 2001 sulla produzione e la cultura cinematografiche (Legge sul cinema, LCin)"
 short: "LCin"
 lang: "it"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/283/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-283-20160701-it-pdf-a.pdf"
-format: "pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/283/20170101/it/xml/fedlex-data-admin-ch-eli-cc-2002-283-20170101-it-xml-1.xml"
+format: "akn"
 ---
 
-Legge federale
-sulla produzione e la cultura cinematografiche
-
 443.1
+
+Legge federale<br>sulla produzione e la cultura cinematografiche
 
 (Legge sul cinema, LCin)
-del 14 dicembre 2001 (Stato 1° luglio 2016)
+
+del 14 dicembre 2001 (Stato 1° gennaio 2017) (Stato 1° gennaio 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
-visti gli articoli 71 e 93 della Costituzione federale1;
-visto il messaggio del Consiglio federale del 18 settembre 20002,
+
+visti gli articoli 71 e 93 della Costituzione federale[^1];<br>visto il messaggio del Consiglio federale del 18 settembre 2000[^2],
+
 decreta:
 
-Capitolo 1: Disposizioni generali
-Art. 1
+# Capitolo 1: Disposizioni generali
 
-Scopo
+###### Art. 1 Scopo
 
 La presente legge intende favorire la pluralità e la qualità dell’offerta cinematografica, promuovere la creazione e rafforzare la cultura cinematografica.
-Art. 2
 
-Definizioni
+###### Art. 2 Definizioni
 
-1 Per film si intende una sequenza di immagini registrate e strutturate, sonorizzate o
+<sup>1</sup> Per film si intende una sequenza di immagini registrate e strutturate, sonorizzate o non sonorizzate, che sono destinate ad essere riprodotte e che, se proiettate, suscitano un’impressione di movimento, indipendentemente dal procedimento tecnico di ripresa, registrazione o riproduzione utilizzato.
 
-non sonorizzate, che sono destinate ad essere riprodotte e che, se proiettate, suscitano un’impressione di movimento, indipendentemente dal procedimento tecnico di
-ripresa, registrazione o riproduzione utilizzato.
-2 Per film svizzero si intende un film:
+<sup>2</sup>
 
-a.
+Per film svizzero si intende un film:
 
-realizzato in parte determinante da un autore svizzero o domiciliato in Svizzera;
+- a. realizzato in parte determinante da un autore svizzero o domiciliato in Svizzera;
+- b. prodotto da una persona fisica domiciliata in Svizzera o da un’impresa con sede in Svizzera, al cui capitale, proprio e di terzi, nonché alla cui direzione partecipano in maggioranza persone domiciliate in Svizzera; e
+- c. realizzato per quanto possibile con interpreti e tecnici svizzeri o domiciliati in Svizzera e da industrie tecniche con sede in Svizzera.
 
-b.
+# Capitolo 2: Promozione della cinematografia
 
-prodotto da una persona fisica domiciliata in Svizzera o da un’impresa con
-sede in Svizzera, al cui capitale, proprio e di terzi, nonché alla cui direzione
-partecipano in maggioranza persone domiciliate in Svizzera; e
+## Sezione 1: Settori di promozione
 
-c.
+###### Art. 3 Creazione cinematografica svizzera
 
-realizzato per quanto possibile con interpreti e tecnici svizzeri o domiciliati
-in Svizzera e da industrie tecniche con sede in Svizzera.
+La Confederazione sostiene l’irradiamento culturale, l’efficienza economica, la continuità e le possibilità di espansione della produzione cinematografica svizzera indipendente. A tal fine può accordare aiuti finanziari o fornire un sostegno sotto altre forme all’elaborazione di progetti, alla realizzazione e alla commercializzazione di:
 
-RU 2002 1904
-1
-RS 101
-2
-FF 2000 4725
+- a. film svizzeri;
+- b. film coprodotti con l’estero.
 
-1
+###### Art. 4 Pluralità e qualità dell’offerta cinematografica
 
-443.1
+Per promuovere la pluralità culturale e linguistica nonché la qualità dell’offerta cinematografica la Confederazione può accordare aiuti finanziari o fornire un sostegno sotto altre forme, segnatamente in favore della distribuzione, della proiezione pubblica e della diffusione.
 
-Cinematografia
+###### Art. 5 Cultura cinematografica
 
-Capitolo 2: Promozione della cinematografia
-Sezione 1: Settori di promozione
-Art. 3
+La Confederazione può accordare aiuti finanziari o fornire un sostegno sotto altre forme per favorire:
 
-Creazione cinematografica svizzera
+- a. la diffusione della cultura cinematografica e la sensibilizzazione nei confronti del cinema;
+- b. i festival cinematografici che forniscono un contributo importante alla cultura cinematografica nazionale o internazionale;
+- c. l’archiviazione e il restauro di film;
+- d. la collaborazione fra i vari settori della cinematografia;
+- e. altre istituzioni e iniziative che contribuiscono in modo importante a mantenere e a sviluppare la produzione, la cultura e l’innovazione cinematografiche in Svizzera;
+- f. la cooperazione internazionale nel settore cinematografico.
 
-La Confederazione sostiene l’irradiamento culturale, l’efficienza economica, la continuità e le possibilità di espansione della produzione cinematografica svizzera indipendente. A tal fine può accordare aiuti finanziari o fornire un sostegno sotto altre
-forme all’elaborazione di progetti, alla realizzazione e alla commercializzazione di:
-a.
+###### Art. 6[^3] Formazione continua
 
-film svizzeri;
+La Confederazione può accordare aiuti finanziari o fornire un sostegno sotto altre forme alla formazione continua delle persone occupate nella cinematografia.
 
-b.
+## Sezione 2: Strumenti di promozione
 
-film coprodotti con l’estero.
+###### Art. 7 Riconoscimenti
 
-Art. 4
+La Confederazione può assegnare premi o altre distinzioni per contributi eccezionali alla produzione e alla cultura cinematografiche.
 
-Pluralità e qualità dell’offerta cinematografica
+###### Art. 8[^4] Promozione cinematografica legata alla qualità, al successo e alla sede
 
-Per promuovere la pluralità culturale e linguistica nonché la qualità dell’offerta
-cinematografica la Confederazione può accordare aiuti finanziari o fornire un sostegno sotto altre forme, segnatamente in favore della distribuzione, della proiezione
-pubblica e della diffusione.
-Art. 5
+<sup>1</sup> Gli aiuti finanziari sono accordati sulla base di criteri legati alla qualità (promozione selettiva), al successo (promozione legata al successo) o alla sede (promozione legata alla sede di produzione).
 
-Cultura cinematografica
+<sup>2</sup> Il Dipartimento federale dell’interno (DFI) definisce le condizioni, segnatamente quelle relative all’obbligo di reinvestire, e la procedura.
 
-La Confederazione può accordare aiuti finanziari o fornire un sostegno sotto altre
-forme per favorire:
-a.
+###### Art. 9 Delega della promozione della cinematografia
 
-la diffusione della cultura cinematografica e la sensibilizzazione nei confronti del cinema;
+<sup>1</sup> La Confederazione può delegare a un’istituzione di diritto privato un settore della promozione della cinematografia se terzi forniscono a tale promozione un contributo importante.
 
-b.
+<sup>2</sup> Il Consiglio federale decide nel singolo caso sul principio della delega. Il DFI[^5] stabilisce le condizioni quadro e designa i rappresentanti della Confederazione.
 
-i festival cinematografici che forniscono un contributo importante alla cultura cinematografica nazionale o internazionale;
+<sup>3</sup> La Confederazione conclude con l’istituzione un contratto di prestazioni che disciplina gli obblighi delle parti. Il contratto di prestazioni prevede un tribunale arbitrale che decide in via definitiva le controversie fra l’organizzazione e gli aventi diritto.
 
-c.
-
-l’archiviazione e il restauro di film;
-
-d.
-
-la collaborazione fra i vari settori della cinematografia;
-
-e.
-
-altre istituzioni e iniziative che contribuiscono in modo importante a mantenere e a sviluppare la produzione, la cultura e l’innovazione cinematografiche in Svizzera;
-
-f.
-
-la cooperazione internazionale nel settore cinematografico.
-
-Art. 6
-
-Formazione professionale e formazione permanente
-
-La Confederazione può accordare aiuti finanziari o fornire un sostegno sotto altre
-forme alla formazione professionale e alla formazione permanente delle persone
-occupate nella cinematografia.
-
-2
-
-443.1
-
-L sul cinema
-
-Sezione 2: Strumenti di promozione
-Art. 7
-
-Riconoscimenti
-
-La Confederazione può assegnare premi o altre distinzioni per contributi eccezionali
-alla produzione e alla cultura cinematografiche.
-Art. 83
-
-Promozione cinematografica legata alla qualità, al successo e alla
-sede
-
-1 Gli aiuti finanziari sono accordati sulla base di criteri legati alla qualità (promo-
-
-zione selettiva), al successo (promozione legata al successo) o alla sede (promozione
-legata alla sede di produzione).
-2 Il Dipartimento federale dell’interno (DFI) definisce le condizioni, segnatamente
-
-quelle relative all’obbligo di reinvestire, e la procedura.
-Art. 9
-
-Delega della promozione della cinematografia
-
-1 La Confederazione può delegare a un’istituzione di diritto privato un settore della
-
-promozione della cinematografia se terzi forniscono a tale promozione un contributo
-importante.
-2 Il Consiglio federale decide nel singolo caso sul principio della delega. Il DFI4
-
-stabilisce le condizioni quadro e designa i rappresentanti della Confederazione.
-3 La Confederazione conclude con l’istituzione un contratto di prestazioni che disci-
-
-plina gli obblighi delle parti. Il contratto di prestazioni prevede un tribunale arbitrale
-che decide in via definitiva le controversie fra l’organizzazione e gli aventi diritto.
-Art. 10
-
-Contratti di prestazioni
+###### Art. 10 Contratti di prestazioni
 
 La Confederazione può concludere un contratto di prestazioni con persone giuridiche che ricevono regolarmente aiuti finanziari.
 
-Sezione 3: Principi della promozione e valutazione
-Art. 11
+## Sezione 3: Principi della promozione e valutazione
 
-Principi della promozione
+###### Art. 11 Principi della promozione
 
-1 Il DFI disciplina la promozione della cinematografia definendone i principi.
-2 I principi sono definiti per ogni singolo settore della promozione conformemente
+<sup>1</sup> Il DFI disciplina la promozione della cinematografia definendone i principi.
 
-agli articoli 3–6 e, per i riconoscimenti, conformemente all’articolo 7. Essi indicano
-gli obiettivi prefissati, gli strumenti di promozione e i criteri determinanti.
-3 I principi della promozione sono stabiliti per un periodo tra i tre e i cinque anni.
-3
-4
+<sup>2</sup> I principi sono definiti per ogni singolo settore della promozione conformemente agli articoli 3–6 e, per i riconoscimenti, conformemente all’articolo 7. Essi indicano gli obiettivi prefissati, gli strumenti di promozione e i criteri determinanti.
 
-Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 1° lug. 2016
-(RU 2015 5637; FF 2015 447).
-Nuova espr. giusta il n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016
-(RU 2015 5637; FF 2015 447). Di detta mod. é tenuto conto in tutto il presente testo.
+<sup>3</sup> I principi della promozione sono stabiliti per un periodo tra i tre e i cinque anni.
 
-3
+###### Art. 12 Valutazione
 
-443.1
-Art. 12
+<sup>1</sup> L’adeguatezza e l’efficacia dei principi e degli strumenti della promozione sono verificate regolarmente.
 
-Cinematografia
+<sup>2</sup> I risultati della valutazione sono pubblicati.
 
-Valutazione
+<sup>3</sup> Il DFI disciplina la procedura di valutazione.
 
-1 L’adeguatezza e l’efficacia dei principi e degli strumenti della promozione sono
+## Sezione 4: Aiuti finanziari e altre forme di sostegno
 
-verificate regolarmente.
-2 I risultati della valutazione sono pubblicati.
-3 Il DFI disciplina la procedura di valutazione.
+###### Art. 13[^6] Forma degli aiuti finanziari
 
-Sezione 4: Aiuti finanziari e altre forme di sostegno
-Art. 135
+<sup>1</sup> Gli aiuti finanziari sono versati, nei limiti dei crediti stanziati, in forma di contributi a fondo perso, garanzie di deficit, contributi in conto interessi, fideiussioni, prestazioni in natura o mutui rimborsabili condizionatamente.
 
-Forma degli aiuti finanziari
+<sup>2</sup> Un sostegno può essere accordato anche in forma di consulenza o di raccomandazioni, nonché mediante l’assunzione di patronati o mediante altre prestazioni non finanziarie.
 
-1 Gli aiuti finanziari sono versati, nei limiti dei crediti stanziati, in forma di contri-
+###### Art. 14 Decisioni sugli aiuti finanziari e sulle altre forme di sostegno
 
-buti a fondo perso, garanzie di deficit, contributi in conto interessi, fideiussioni,
-prestazioni in natura o mutui rimborsabili condizionatamente.
-2 Un sostegno può essere accordato anche in forma di consulenza o di raccomanda-
+<sup>1</sup> Le decisioni in merito all’assegnazione di aiuti finanziari e di altre forme di sostegno sono prese dall’Ufficio federale competente<sup>[^7]</sup> (Ufficio).
 
-zioni, nonché mediante l’assunzione di patronati o mediante altre prestazioni non
-finanziarie.
+<sup>2</sup> Nei settori in cui non dispone delle necessarie conoscenze tecniche, l’Ufficio fa esaminare le domande da commissioni d’esperti o da esperti incaricati.
 
-Art. 14
+<sup>3</sup> ...[^8]
 
-Decisioni sugli aiuti finanziari e sulle altre forme di sostegno
+###### Art. 15 Concessione e ripartizione dei mezzi
 
-1 Le decisioni in merito all’assegnazione di aiuti finanziari e di altre forme di soste-
+<sup>1</sup> Il finanziamento della promozione della cinematografia è retto dall’articolo 27 della legge dell’11 dicembre 2009<sup>[^9]</sup> sulla promozione della cultura.[^10]
 
-gno sono prese dall’Ufficio federale competente6 (Ufficio).
-2 Nei settori in cui non dispone delle necessarie conoscenze tecniche, l’Ufficio fa
+<sup>2</sup> Gli introiti risultanti dalla tassa destinata alla promozione della pluralità dell’offerta, i contributi degli enti televisivi ed eventuali contributi e donazioni di terzi sono iscritti nel conto finanziario e impiegati a destinazione vincolata per la promozione della cinematografia.
 
-esaminare le domande da commissioni d’esperti o da esperti incaricati.
-3 ...7
+<sup>3</sup> L’Ufficio ripartisce ogni anno i mezzi a disposizione tra i settori di promozione conformemente agli articoli 3–6. Nel fare ciò tiene conto dei principi della promozione e fissa per ogni settore gli importi massimi che possono essere assegnati per i singoli progetti.
 
-Art. 15
+## Sezione 5: Esclusione dalla promozione cinematografica
 
-Concessione e ripartizione dei mezzi
+###### Art. 16
 
-1 Il finanziamento della promozione della cinematografia è retto dall’articolo 27
+<sup>1</sup>
 
-della legge dell’11 dicembre 20098 sulla promozione della cultura.9
-2 Gli introiti risultanti dalla tassa destinata alla promozione della pluralità dell’of-
+Non ricevono alcun aiuto finanziario i film realizzati:
 
-ferta, i contributi degli enti televisivi ed eventuali contributi e donazioni di terzi sono
-iscritti nel conto finanziario e impiegati a destinazione vincolata per la promozione
-della cinematografia.
-3 L’Ufficio ripartisce ogni anno i mezzi a disposizione tra i settori di promozione
+- a. a scopo pubblicitario;
+- b. con una finalità essenzialmente didattica;
+- c. su ordinazione.
 
-conformemente agli articoli 3–6. Nel fare ciò tiene conto dei principi della promo5
-6
-7
-8
-9
+<sup>2</sup>
 
-4
+Sono esclusi da qualsiasi forma di promozione segnatamente i film che:
 
-Nuovo testo giusta n. II 3 dell’all. alla LF dell’11 dic. 2009 sulla promozione della
-cultura, in vigore dal 1° gen. 2012 (RU 2011 6127; FF 2007 4421 4459).
-Attualmente l’Ufficio federale della cultura.
-Abrogato dal n. 43 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-RS 442.1
-Nuovo testo giusta n. II 3 dell’all. alla LF dell’11 dic. 2009 sulla promozione della
-cultura, in vigore dal 1° gen. 2012 (RU 2011 6127; FF 2007 4421 4459).
+- a. ledono la dignità umana;
+- b. propongono un’immagine avvilente dell’uomo o della donna o di persone appartenenti a un gruppo determinato;
+- c. esaltano o minimizzano la violenza;
+- d. hanno un carattere pornografico.
 
-443.1
+# Capitolo 3: Prescrizioni sulla promozione della pluralità dei film proiettati<br>in pubblico
 
-L sul cinema
+## Sezione 1: Provvedimenti a favore della pluralità dell’offerta
 
-zione e fissa per ogni settore gli importi massimi che possono essere assegnati per i
-singoli progetti.
+###### Art. 17 Principio
 
-Sezione 5: Esclusione dalla promozione cinematografica
-Art. 16
-1 Non ricevono alcun aiuto finanziario i film realizzati:
+<sup>1</sup>
 
-a.
+Le imprese di distribuzione e di proiezione sono tenute a dare il proprio contributo alla pluralità dell’offerta nell’ambito della loro attività per mezzo:
 
-a scopo pubblicitario;
+- a. della loro politica aziendale;
+- b. dei provvedimenti del settore.
 
-b.
+<sup>2</sup> Tra i provvedimenti concertati dal settore figurano segnatamente gli accordi con i quali le imprese di distribuzione e di proiezione, rispettivamente le loro associazioni, si impegnano a strutturare la programmazione in una determinata regione, curando per quanto possibile la pluralità e la qualità dell’offerta cinematografica.
 
-con una finalità essenzialmente didattica;
+<sup>3</sup> Prima di concordare un provvedimento volto a migliorare la pluralità dell’offerta o il pluralismo linguistico le associazioni coinvolte danno al DFI la possibilità di esprimere un parere.
 
-c.
+###### Art. 18 Pluralità dell’offerta
 
-su ordinazione.
+La pluralità dell’offerta in una regione è garantita se, tenendo conto del numero delle sale di proiezione e della grandezza della regione, i film proiettati provengono in quantità sufficiente da Paesi diversi e appartengono a generi e stili diversi.
 
-2 Sono esclusi da qualsiasi forma di promozione segnatamente i film che:
+###### Art. 19 Pluralismo linguistico
 
-a.
+<sup>1</sup> I film sostenuti dalla Confederazione devono essere disponibili in più di una lingua nazionale.
 
-ledono la dignità umana;
+<sup>2</sup> Un’impresa può commercializzare un film in prima visione nelle sale o ad altri fini soltanto se possiede per tutto il territorio svizzero i diritti per tutte le versioni linguistiche commercializzate in Svizzera.[^11]
 
-b.
+<sup>3</sup> È esclusa la commercializzazione da parte di emittenti televisive in programmi di cui all’articolo 2 lettera a della legge federale del 24 marzo 2006[^12] sulla radiotelevisione.[^13]
 
-propongono un’immagine avvilente dell’uomo o della donna o di persone
-appartenenti a un gruppo determinato;
+###### Art. 20 Valutazione e miglioramenti
 
-c.
+<sup>1</sup> Periodicamente, sulla scorta dei dati forniti conformemente all’articolo 24, l’Ufficio valuta l’efficacia delle attività e dei provvedimenti di cui all’articolo 17. Pubblica i risultati della valutazione e dà al settore, in particolare alle associazioni che hanno concertato accordi secondo l’articolo 17 capoverso 3, la possibilità di esprimere un parere.
 
-esaltano o minimizzano la violenza;
+<sup>2</sup> Se nell’ambito della valutazione constata che in una determinata regione non vi è pluralità d’offerta, l’Ufficio invita le imprese di distribuzione e di proiezione interessate a prendere i provvedimenti necessari per ripristinare la pluralità dell’offerta, impartendo loro un termine adeguato.
 
-d.
+<sup>3</sup> L’attuazione dei mandati di cui all’articolo 17 capoverso 3 affidati alle imprese di distribuzione e di proiezione compete all’associazione responsabile. Quest’ultima prende di propria iniziativa i provvedimenti necessari per ripristinare la pluralità dell’offerta entro un termine adeguato.
 
-hanno un carattere pornografico.
+## Sezione 2: Tassa volta a promuovere la pluralità dell’offerta
 
-Capitolo 3:
-Prescrizioni sulla promozione della pluralità dei film proiettati
-in pubblico
-Sezione 1: Provvedimenti a favore della pluralità dell’offerta
-Art. 17
+###### Art. 21 Tassa
 
-Principio
+<sup>1</sup> Se entro un termine adeguato non viene ripristinata una situazione conforme alla legge, la Confederazione può riscuotere una tassa. Il DFI decide in merito alla sua riscossione dopo aver consultato le cerchie interessate e la Commissione del cinema (art. 25).
 
-1 Le imprese di distribuzione e di proiezione sono tenute a dare il proprio contributo
+<sup>2</sup> L’importo della tassa ammonta al massimo a 2 franchi per ingresso; essa è riferita agli ingressi realizzati in una determinata regione dalle imprese di distribuzione e di proiezione interessate. Fatto salvo l’articolo 22, quest’ultime si assumono la tassa ciascuna per metà.
 
-alla pluralità dell’offerta nell’ambito della loro attività per mezzo:
-a.
+<sup>3</sup> I proventi della tassa, dopo deduzione dei costi d’esecuzione, sono destinati alla promozione della pluralità dell’offerta nella distribuzione e nella proiezione pubblica nella regione in cui la tassa è stata percepita.
 
-della loro politica aziendale;
+<sup>4</sup> La tassa può essere percepita fino a che sarà ripristinata una situazione conforme alla legge.
 
-b.
+###### Art. 22 Esenzione dalla tassa
 
-dei provvedimenti del settore.
+<sup>1</sup> Le imprese di distribuzione e di proiezione possono farsi esentare dal versamento della tassa impegnandosi formalmente nei confronti della Confederazione a fornire un contributo speciale a favore della pluralità e della qualità dell’offerta cinematografica in una determinata regione.
 
-2 Tra i provvedimenti concertati dal settore figurano segnatamente gli accordi con i
+<sup>2</sup> In caso di inadempimento colpevole dell’obbligo di cui al capoverso 1 la tassa è sempre dovuta.
 
-quali le imprese di distribuzione e di proiezione, rispettivamente le loro associazioni,
-si impegnano a strutturare la programmazione in una determinata regione, curando
-per quanto possibile la pluralità e la qualità dell’offerta cinematografica.
-3 Prima di concordare un provvedimento volto a migliorare la pluralità dell’offerta o
+## Sezione 3: Obbligo di registrazione e di notifica
 
-il pluralismo linguistico le associazioni coinvolte danno al DFI la possibilità di
-esprimere un parere.
+###### Art. 23 Obbligo di registrazione
 
-5
+<sup>1</sup> Chiunque, a titolo professionale, proietta in pubblico o distribuisce film per la proiezione in pubblico, deve, prima di intraprendere l’attività, iscriversi in un registro pubblico della Confederazione.
 
-443.1
-Art. 18
+<sup>2</sup> Può figurare nel registro soltanto chi ha il domicilio o la sede in Svizzera.
 
-Cinematografia
+<sup>3</sup> Se l’impresa è una persona giuridica, i membri della sua direzione devono essere domiciliati in Svizzera. I cambiamenti del personale direttivo devono essere comunicati all’Ufficio.
 
-Pluralità dell’offerta
+###### Art. 24 Obbligo di notifica
 
-La pluralità dell’offerta in una regione è garantita se, tenendo conto del numero delle
-sale di proiezione e della grandezza della regione, i film proiettati provengono in
-quantità sufficiente da Paesi diversi e appartengono a generi e stili diversi.
-Art. 19
+<sup>1</sup> Le imprese di produzione sostenute notificano ogni anno i titoli e i dati tecnici dei film da esse prodotti, nonché i risultati ottenuti in Svizzera e all’estero con la loro commercializzazione.
 
-Pluralismo linguistico
+<sup>2</sup> Le imprese di distribuzione notificano mensilmente i titoli dei film distribuiti, i luoghi di proiezione, gli schermi sui quali vengono proiettati, nonché, per ogni film e per ogni schermo, il numero di ingressi realizzati.
 
-1 I film sostenuti dalla Confederazione devono essere disponibili in più di una lingua
+<sup>3</sup> Le imprese di proiezione delle città chiave notificano settimanalmente – le altre imprese di proiezione, mensilmente – i titoli dei film proiettati, gli schermi sui quali vengono proiettati, nonché, per ogni film e per ogni schermo, il numero di ingressi realizzati.
 
-nazionale.
-2 Un’impresa può commercializzare un film in prima visione nelle sale o ad altri fini
+<sup>3bis</sup> Le imprese che commercializzano film ad altri fini al di fuori delle sale notificano annualmente i risultati della commercializzazione dei film suddivisi per versione linguistica.[^14]
 
-soltanto se possiede per tutto il territorio svizzero i diritti per tutte le versioni linguistiche commercializzate in Svizzera.10
-3 È esclusa la commercializzazione da parte di emittenti televisive in programmi di
+<sup>4</sup> Le comunicazioni sono rivolte alla Confederazione o ad un’organizzazione da lei riconosciuta.
 
-cui all’articolo 2 lettera a della legge federale del 24 marzo 200611 sulla radiotelevisione.12
-Art. 20
+<sup>5</sup> I dati di cui ai capoversi 2, 3 e 3<sup>bis</sup> sono pubblicati periodicamente.[^15]
 
-Valutazione e miglioramenti
+# Capitolo 4: Commissioni
 
-1 Periodicamente, sulla scorta dei dati forniti conformemente all’articolo 24, l’Uffi-
+###### Art. 25 Commissione federale della cinematografia
 
-cio valuta l’efficacia delle attività e dei provvedimenti di cui all’articolo 17. Pubblica i risultati della valutazione e dà al settore, in particolare alle associazioni che
-hanno concertato accordi secondo l’articolo 17 capoverso 3, la possibilità di esprimere un parere.
-2 Se nell’ambito della valutazione constata che in una determinata regione non vi è
+<sup>1</sup> Il Consiglio federale istituisce una Commissione federale della cinematografia (Commissione del cinema) che offre consulenza alle autorità in tutte le questioni importanti riguardanti la cultura e la politica cinematografiche nonché l’esecuzione della presente legge.
 
-pluralità d’offerta, l’Ufficio invita le imprese di distribuzione e di proiezione interessate a prendere i provvedimenti necessari per ripristinare la pluralità dell’offerta,
-impartendo loro un termine adeguato.
-3 L’attuazione dei mandati di cui all’articolo 17 capoverso 3 affidati alle imprese di
+<sup>2</sup>
 
-distribuzione e di proiezione compete all’associazione responsabile. Quest’ultima
-prende di propria iniziativa i provvedimenti necessari per ripristinare la pluralità
-dell’offerta entro un termine adeguato.
+La Commissione del cinema dev’essere consultata segnatamente in merito:
 
-Sezione 2: Tassa volta a promuovere la pluralità dell’offerta
-Art. 21
+- a. alle disposizioni d’esecuzione della presente legge, ai principi della promozione e ai piani di ripartizione;
+- b. alla valutazione dei principi e degli strumenti di promozione;
+- c. ai risultati delle valutazioni sulla pluralità dell’offerta e la pluralità linguistica.
 
-Tassa
+<sup>3</sup> Il Consiglio federale determina la composizione della Commissione del cinema. Ne nomina il presidente e i membri.
 
-1 Se entro un termine adeguato non viene ripristinata una situazione conforme alla
+<sup>4</sup> Il DFI disciplina l’organizzazione e la procedura. Può istituire comitati, composti da membri della Commissione del cinema, e affidare loro compiti particolari.
 
-legge, la Confederazione può riscuotere una tassa. Il DFI decide in merito alla sua
-riscossione dopo aver consultato le cerchie interessate e la Commissione del cinema
-(art. 25).
-10
-11
-12
+###### Art. 26[^16] Commissioni di esperti
 
-6
+<sup>1</sup> Sono istituite commissioni di esperti incaricate di esaminare le domande di aiuti finanziari.
 
-Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016
-(RU 2015 5637; FF 2015 447).
-RS 784.40
-Introdotto dal n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5637;
-FF 2015 447).
+<sup>2</sup> Il DFI ne disciplina l’organizzazione e la procedura.
 
-443.1
+# Capitolo 5: Disposizioni penali
 
-L sul cinema
+###### Art. 27 Infrazioni all’obbligo di registrazione
 
-2 L’importo della tassa ammonta al massimo a 2 franchi per ingresso; essa è riferita
+<sup>1</sup> Chiunque, intenzionalmente, non adempie l’obbligo di registrazione di cui all’articolo 23, è punito con la multa.
 
-agli ingressi realizzati in una determinata regione dalle imprese di distribuzione e di
-proiezione interessate. Fatto salvo l’articolo 22, quest’ultime si assumono la tassa
-ciascuna per metà.
-3 I proventi della tassa, dopo deduzione dei costi d’esecuzione, sono destinati alla
+<sup>2</sup> In caso di infrazione continuata, la pena è la multa fino a 20 000 franchi.
 
-promozione della pluralità dell’offerta nella distribuzione e nella proiezione pubblica
-nella regione in cui la tassa è stata percepita.
-4 La tassa può essere percepita fino a che sarà ripristinata una situazione conforme
-alla legge.
+###### Art. 28 Infrazione all’obbligo di notifica
 
-Art. 22
+<sup>1</sup> Chiunque, come membro della direzione di un’impresa soggetta all’obbligo di notifica, omette di notificare i dati che egli ha l’obbligo di notificare conformemente all’articolo 24 oppure fornisce intenzionalmente false informazioni in proposito, nonostante sia stato diffidato, è punito con la multa.
 
-Esenzione dalla tassa
+<sup>2</sup> In caso di infrazione continuata, la pena è la multa fino a 20 000 franchi.
 
-1 Le imprese di distribuzione e di proiezione possono farsi esentare dal versamento
+###### Art. 29 Infrazioni alla prescrizione sul pluralismo linguistico
 
-della tassa impegnandosi formalmente nei confronti della Confederazione a fornire
-un contributo speciale a favore della pluralità e della qualità dell’offerta cinematografica in una determinata regione.
-2 In caso di inadempimento colpevole dell’obbligo di cui al capoverso 1 la tassa è
+<sup>1</sup> Chiunque, intenzionalmente, distribuisce in prima visione commerciale un film per il quale un’impresa registrata ha già acquisito i diritti nello stesso settore di commercializzazione (art. 19 cpv. 2), è punito con la multa.
 
-sempre dovuta.
+<sup>2</sup> In caso di infrazione continuata, la pena è la multa fino a 100 000 franchi.
 
-Sezione 3: Obbligo di registrazione e di notifica
-Art. 23
+###### Art. 30 Infrazioni alle prescrizioni sulle tasse
 
-Obbligo di registrazione
+<sup>1</sup> Chiunque, intenzionalmente, sottrae una tassa secondo l’articolo 21 o procura a sé o a un terzo un vantaggio fiscale illecito, è punito con la multa fino al triplo dell’importo in questione.
 
-1 Chiunque, a titolo professionale, proietta in pubblico o distribuisce film per la
+<sup>2</sup> Se l’infrazione è commessa per negligenza, la pena è la multa fino all’importo in questione.
 
-proiezione in pubblico, deve, prima di intraprendere l’attività, iscriversi in un registro pubblico della Confederazione.
-2 Può figurare nel registro soltanto chi ha il domicilio o la sede in Svizzera.
-3 Se l’impresa è una persona giuridica, i membri della sua direzione devono essere
+<sup>3</sup> Se non è possibile stabilirlo precisamente, l’importo della tassa viene stimato.
 
-domiciliati in Svizzera. I cambiamenti del personale direttivo devono essere comunicati all’Ufficio.
-Art. 24
+<sup>4</sup> Il tentativo di procacciare a sé o a un terzo un vantaggio fiscale illecito relativo al pagamento della tassa è punibile.
 
-Obbligo di notifica
+###### Art. 31 Competenza in materia penale
 
-1 Le imprese di produzione sostenute notificano ogni anno i titoli e i dati tecnici dei
+<sup>1</sup> Il perseguimento e il giudizio dei reati sono disciplinati dalla legge federale del 22 marzo 1974<sup>[^17]</sup> sul diritto penale amministrativo.
 
-film da esse prodotti, nonché i risultati ottenuti in Svizzera e all’estero con la loro
-commercializzazione.
-2 Le imprese di distribuzione notificano mensilmente i titoli dei film distribuiti, i
-luoghi di proiezione, gli schermi sui quali vengono proiettati, nonché, per ogni film
-e per ogni schermo, il numero di ingressi realizzati.
-3 Le imprese di proiezione delle città chiave notificano settimanalmente – le altre
+<sup>2</sup> L’autorità amministrativa incaricata del perseguimento e del giudizio è il DFI.
 
-imprese di proiezione, mensilmente – i titoli dei film proiettati, gli schermi sui quali
-vengono proiettati, nonché, per ogni film e per ogni schermo, il numero di ingressi
-realizzati.
+# Capitolo 6: Procedura e cooperazione internazionale
 
-7
+###### Art. 32[^18] Procedura e protezione giuridica
 
-443.1
+<sup>1</sup> Le procedure e i rimedi giuridici sono retti dalle disposizioni generali sull’amministrazione della giustizia federale.
 
-Cinematografia
+<sup>2</sup> ...[^19]
 
-3bis Le imprese che commercializzano film ad altri fini al di fuori delle sale notificano annualmente i risultati della commercializzazione dei film suddivisi per versione linguistica.13
-4 Le comunicazioni sono rivolte alla Confederazione o ad un’organizzazione da lei
+<sup>3</sup> Nelle procedure di ricorso contro le decisioni in materia di aiuti finanziari non può essere invocata l’inadeguatezza.
 
-riconosciuta.
-5 I dati di cui ai capoversi 2, 3 e 3bis sono pubblicati periodicamente.14
+###### Art. 33 Cooperazione internazionale
 
-Capitolo 4: Commissioni
-Art. 25
+Per promuovere le relazioni internazionali nel settore cinematografico, il Consiglio federale può stipulare accordi di diritto internazionale o contratti di diritto privato riguardanti in particolare:
 
-Commissione federale della cinematografia
+- a. le coproduzioni;
+- b. la partecipazione finanziaria a produzioni internazionali;
+- c. la promozione di film;
+- d. iniziative culturali nel settore cinematografico;
+- e. la partecipazione finanziaria a provvedimenti di promozione internazionali.
 
-1 Il Consiglio federale istituisce una Commissione federale della cinematografia
+# Capitolo 7: Disposizioni finali
 
-(Commissione del cinema) che offre consulenza alle autorità in tutte le questioni
-importanti riguardanti la cultura e la politica cinematografiche nonché l’esecuzione
-della presente legge.
-2 La Commissione del cinema dev’essere consultata segnatamente in merito:
+###### Art. 34 Esecuzione
 
-a.
+<sup>1</sup> Il Consiglio federale emana le prescrizioni d’esecuzione, sempre che la presente legge non indichi un’altra istanza.
 
-alle disposizioni d’esecuzione della presente legge, ai principi della promozione e ai piani di ripartizione;
+<sup>2</sup> Può delegare taluni compiti a organizzazioni private.
 
-b.
+###### Art. 35 Diritto previgente: abrogazione
 
-alla valutazione dei principi e degli strumenti di promozione;
+La legge federale del 28 settembre 1962<sup>[^20]</sup> sulla cinematografia è abrogata.
 
-c.
+###### Art. 36 Modifica del diritto vigente
 
-ai risultati delle valutazioni sulla pluralità dell’offerta e la pluralità linguistica.
+I seguenti testi di legge sono modificati come segue:
 
-3 Il Consiglio federale determina la composizione della Commissione del cinema.
+…[^21]
 
-Ne nomina il presidente e i membri.
-4 Il DFI disciplina l’organizzazione e la procedura. Può istituire comitati, composti da
+###### Art. 37 Referendum ed entrata in vigore
 
-membri della Commissione del cinema, e affidare loro compiti particolari.
-Art. 2615
+<sup>1</sup> La presente legge sottostà al referendum facoltativo.
 
-Commissioni di esperti
+<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-1 Sono istituite commissioni di esperti incaricate di esaminare le domande di aiuti
+Data dell’entrata in vigore: 1° agosto 2002[^22]
 
-finanziari.
-2 Il DFI ne disciplina l’organizzazione e la procedura.
-
-13
-14
-15
-
-8
-
-Introdotto dal n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5637;
-FF 2015 447).
-Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016
-(RU 2015 5637; FF 2015 447).
-Nuovo testo giusta il n. I 2.3 dell’O del 9 nov. 2011 (verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
-
-443.1
-
-L sul cinema
-
-Capitolo 5: Disposizioni penali
-Art. 27
-
-Infrazioni all’obbligo di registrazione
-
-1 Chiunque, intenzionalmente, non adempie l’obbligo di registrazione di cui all’arti-
-
-colo 23, è punito con la multa.
-2 In caso di infrazione continuata, la pena è la multa fino a 20 000 franchi.
-
-Art. 28
-
-Infrazione all’obbligo di notifica
-
-1 Chiunque, come membro della direzione di un’impresa soggetta all’obbligo di
-
-notifica, omette di notificare i dati che egli ha l’obbligo di notificare conformemente
-all’articolo 24 oppure fornisce intenzionalmente false informazioni in proposito,
-nonostante sia stato diffidato, è punito con la multa.
-2 In caso di infrazione continuata, la pena è la multa fino a 20 000 franchi.
-
-Art. 29
-
-Infrazioni alla prescrizione sul pluralismo linguistico
-
-1 Chiunque, intenzionalmente, distribuisce in prima visione commerciale un film per
-
-il quale un’impresa registrata ha già acquisito i diritti nello stesso settore di commercializzazione (art. 19 cpv. 2), è punito con la multa.
-2 In caso di infrazione continuata, la pena è la multa fino a 100 000 franchi.
-
-Art. 30
-
-Infrazioni alle prescrizioni sulle tasse
-
-1 Chiunque, intenzionalmente, sottrae una tassa secondo l’articolo 21 o procura a sé
-
-o a un terzo un vantaggio fiscale illecito, è punito con la multa fino al triplo
-dell’importo in questione.
-2 Se l’infrazione è commessa per negligenza, la pena è la multa fino all’importo in
-
-questione.
-3 Se non è possibile stabilirlo precisamente, l’importo della tassa viene stimato.
-4 Il tentativo di procacciare a sé o a un terzo un vantaggio fiscale illecito relativo al
-
-pagamento della tassa è punibile.
-Art. 31
-
-Competenza in materia penale
-
-1 Il perseguimento e il giudizio dei reati sono disciplinati dalla legge federale del
-
-22 marzo 197416 sul diritto penale amministrativo.
-2 L’autorità amministrativa incaricata del perseguimento e del giudizio è il DFI.
-
-16
-
-RS 313.0
-
-9
-
-443.1
-
-Cinematografia
-
-Capitolo 6: Procedura e cooperazione internazionale
-Art. 3217
-
-Procedura e protezione giuridica
-
-1 Le procedure e i rimedi giuridici sono retti dalle disposizioni generali sull’am-
-
-ministrazione della giustizia federale.
-2 ...18
-3 Nelle procedure di ricorso contro le decisioni in materia di aiuti finanziari non può
-
-essere invocata l’inadeguatezza.
-Art. 33
-
-Cooperazione internazionale
-
-Per promuovere le relazioni internazionali nel settore cinematografico, il Consiglio
-federale può stipulare accordi di diritto internazionale o contratti di diritto privato
-riguardanti in particolare:
-a.
-
-le coproduzioni;
-
-b.
-
-la partecipazione finanziaria a produzioni internazionali;
-
-c.
-
-la promozione di film;
-
-d.
-
-iniziative culturali nel settore cinematografico;
-
-e.
-
-la partecipazione finanziaria a provvedimenti di promozione internazionali.
-
-Capitolo 7: Disposizioni finali
-Art. 34
-
-Esecuzione
-
-1 Il Consiglio federale emana le prescrizioni d’esecuzione, sempre che la presente
-
-legge non indichi un’altra istanza.
-2 Può delegare taluni compiti a organizzazioni private.
-
-Art. 35
-
-Diritto previgente: abrogazione
-
-La legge federale del 28 settembre 196219 sulla cinematografia è abrogata.
-Art. 36
-
-Modifica del diritto vigente
-
-…20
-
-17
-18
-19
-20
-
-10
-
-Nuovo testo giusta il n. 43 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-Abrogata dal n. II 3 dell’all. alla LF dell’11 dic. 2009 sulla promozione della cultura,
-con effetto dal 1° gen. 2012 (RU 2011 6127; FF 2007 4421 4459).
-[RU 1962 1789, 1969 784 II cpv. 1 n. 6, 1970 509, 1974 1857 all. n. 4, 1975 1801,
-1987 1579, 1991 857 all. n. 7, 1992 288 all. n. 18]
-Le mod. possono essere consultate alla RU 2002 1904.
-
-443.1
-
-L sul cinema
-
-Art. 37
-
-Referendum ed entrata in vigore
-
-1 La presente legge sottostà al referendum facoltativo.
-2 Il Consiglio federale ne determina l’entrata in vigore.
-
-Data dell’entrata in vigore: 1° agosto 200221
-
-21
-
-DCF del 3 lug. 2002.
-
-11
-
-443.1
-
-12
-
-Cinematografia
+[^1]: RS 101
+[^2]: FF 2000 4725
+[^3]: Nuovo testo giusta il n. 17 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
+[^4]: Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 1° lug. 2016 (RU 2015 5637; FF 2015 447).
+[^5]: Nuova espr. giusta il n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5637; FF 2015 447). Di detta mod. é tenuto conto in tutto il presente testo.
+[^6]: Nuovo testo giusta n. II 3 dell’all. alla LF dell’11 dic. 2009 sulla promozione della cultura, in vigore dal 1° gen. 2012 (RU 2011 6127; FF 2007 4421 4459).
+[^7]: Attualmente l’Ufficio federale della cultura.
+[^8]: Abrogato dal n. 43 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^9]: RS 442.1
+[^10]: Nuovo testo giusta n. II 3 dell’all. alla LF dell’11 dic. 2009 sulla promozione della cultura, in vigore dal 1° gen. 2012 (RU 2011 6127; FF 2007 4421 4459).
+[^11]: Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5637; FF 2015 447).
+[^12]: RS 784.40
+[^13]: Introdotto dal n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5637; FF 2015 447).
+[^14]: Introdotto dal n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5637; FF 2015 447).
+[^15]: Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5637; FF 2015 447).
+[^16]: Nuovo testo giusta il n. I 2.3 dell’O del 9 nov. 2011 (verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
+[^17]: RS 313.0
+[^18]: Nuovo testo giusta il n. 43 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^19]: Abrogata dal n. II 3 dell’all. alla LF dell’11 dic. 2009 sulla promozione della cultura, con effetto dal 1° gen. 2012 (RU 2011 6127; FF 2007 4421 4459).
+[^20]: [RU 1962 1789, 1969 784 II cpv. 1 n. 6, 1970 509, 1974 1857 all. n. 4, 1975 1801, 1987 1579, 1991 857 all. n. 7, 1992 288 all. n. 18]
+[^21]: Le mod. possono essere consultate alla RU 2002 1904.
+[^22]: DCF del 3 lug. 2002.

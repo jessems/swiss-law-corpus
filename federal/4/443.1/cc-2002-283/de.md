@@ -5,692 +5,364 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/283"
 title: "Bundesgesetz vom 14. Dezember 2001 über Filmproduktion und Filmkultur (Filmgesetz, FiG)"
 short: "FiG"
 lang: "de"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/283/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-283-20160701-de-pdf-a.pdf"
-format: "pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/283/20170101/de/xml/fedlex-data-admin-ch-eli-cc-2002-283-20170101-de-xml-1.xml"
+format: "akn"
 ---
 
-Bundesgesetz
-über Filmproduktion und Filmkultur
-
 443.1
+
+Bundesgesetz <br>über Filmproduktion und Filmkultur
 
 (Filmgesetz, FiG)
-vom 14. Dezember 2001 (Stand am 1. Juli 2016)
+
+vom 14. Dezember 2001 (Stand am 1. Januar 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 71 und 93 der Bundesverfassung1,
-nach Einsicht in die Botschaft des Bundesrates vom 18. September 20002,
+
+gestützt auf die Artikel 71 und 93 der Bundesverfassung[^1], <br>nach Einsicht in die Botschaft des Bundesrates vom 18. September 2000[^2],
+
 beschliesst:
 
-1. Kapitel: Allgemeine Bestimmungen
-Art. 1
+# 1. Kapitel: Allgemeine Bestimmungen
 
-Zweck
+###### Art. 1 Zweck
 
 Dieses Gesetz soll die Vielfalt und Qualität des Filmangebots sowie das Filmschaffen fördern und die Filmkultur stärken.
-Art. 2
 
-Begriffe
+###### Art. 2 Begriffe
 
-1 Als Film gilt jede für die Wiedergabe festgehaltene gestaltete Folge von Bildern
+<sup>1</sup> Als Film gilt jede für die Wiedergabe festgehaltene gestaltete Folge von Bildern mit oder ohne Ton, die bei der Betrachtung den Eindruck einer Bewegung hervorruft, unabhängig vom gewählten technischen Aufnahme‑, Speicher- oder Wiedergabeverfahren.
 
-mit oder ohne Ton, die bei der Betrachtung den Eindruck einer Bewegung hervorruft, unabhängig vom gewählten technischen Aufnahme-, Speicher- oder Wiedergabeverfahren.
-2 Als Schweizer Film gilt ein Film, der:
+<sup>2</sup>
 
-a.
+Als Schweizer Film gilt ein Film, der:
 
-zu einem wesentlichen Teil von einem Autor oder einer Autorin mit schweizerischer Nationalität oder mit Wohnsitz in der Schweiz realisiert wurde;
+- a. zu einem wesentlichen Teil von einem Autor oder einer Autorin mit schweizerischer Nationalität oder mit Wohnsitz in der Schweiz realisiert wurde;
+- b. von einer natürlichen Person mit Wohnsitz oder von einer Unternehmung mit Sitz in der Schweiz produziert wurde, an deren Eigen- und Fremdkapital sowie deren Geschäftsleitung mehrheitlich Personen mit Wohnsitz in der Schweiz beteiligt sind; und
+- c. soweit als möglich mit künstlerischen und technischen Mitarbeitern und Mitarbeiterinnen schweizerischer Nationalität oder mit Wohnsitz in der Schweiz und durch filmtechnische Betriebe in der Schweiz hergestellt wurde.
 
-b.
+# 2. Kapitel: Filmförderung
 
-von einer natürlichen Person mit Wohnsitz oder von einer Unternehmung
-mit Sitz in der Schweiz produziert wurde, an deren Eigen- und Fremdkapital
-sowie deren Geschäftsleitung mehrheitlich Personen mit Wohnsitz in der
-Schweiz beteiligt sind; und
+## 1. Abschnitt: Förderungsbereiche
 
-c.
+###### Art. 3 Schweizerisches Filmschaffen
 
-soweit als möglich mit künstlerischen und technischen Mitarbeitern und
-Mitarbeiterinnen schweizerischer Nationalität oder mit Wohnsitz in der
-Schweiz und durch filmtechnische Betriebe in der Schweiz hergestellt wurde.
+Der Bund unterstützt die kulturelle Ausstrahlung, die wirtschaftliche Leistungsfähigkeit, die Kontinuität und die Entwicklungsfähigkeit der unabhängigen schweizerischen Filmproduktion. Er kann zu diesem Zweck Finanzhilfen und andere Formen der Unterstützung leisten für die Entwicklung von Projekten sowie die Herstellung und die Verwertung von:
 
-AS 2002 1904
-1
-SR 101
-2
-BBl 2000 5429
+- a. Schweizer Filmen;
+- b. zwischen der Schweiz und dem Ausland koproduzierten Filmen.
 
-1
+###### Art. 4 Vielfalt und Qualität des Filmangebots
 
-443.1
+Der Bund kann zur Förderung der kulturellen und sprachlichen Vielfalt und der Qualität des Filmangebots Finanzhilfen und andere Formen der Unterstützung leisten, insbesondere an den Verleih, die öffentliche Vorführung und den Vertrieb.
 
-Filmwesen
-
-2. Kapitel: Filmförderung
-1. Abschnitt: Förderungsbereiche
-Art. 3
-
-Schweizerisches Filmschaffen
-
-Der Bund unterstützt die kulturelle Ausstrahlung, die wirtschaftliche Leistungsfähigkeit, die Kontinuität und die Entwicklungsfähigkeit der unabhängigen schweizerischen Filmproduktion. Er kann zu diesem Zweck Finanzhilfen und andere Formen der Unterstützung leisten für die Entwicklung von Projekten sowie die
-Herstellung und die Verwertung von:
-a.
-
-Schweizer Filmen;
-
-b.
-
-zwischen der Schweiz und dem Ausland koproduzierten Filmen.
-
-Art. 4
-
-Vielfalt und Qualität des Filmangebots
-
-Der Bund kann zur Förderung der kulturellen und sprachlichen Vielfalt und der
-Qualität des Filmangebots Finanzhilfen und andere Formen der Unterstützung leisten, insbesondere an den Verleih, die öffentliche Vorführung und den Vertrieb.
-Art. 5
-
-Filmkultur
+###### Art. 5 Filmkultur
 
 Der Bund kann Finanzhilfen und andere Formen der Unterstützung leisten für:
-a.
 
-die Verbreitung der Filmkultur und die Vertiefung des Filmverständnisses;
+- a. die Verbreitung der Filmkultur und die Vertiefung des Filmverständnisses;
+- b. Filmfestivals, die einen wichtigen Beitrag für die nationale oder internationale Filmkultur leisten;
+- c. die Archivierung und Restaurierung von Filmen;
+- d. die Zusammenarbeit der verschiedenen Sektoren der Filmbranche;
+- e. weitere Institutionen und Bestrebungen, die einen wichtigen Beitrag für die Erhaltung, Entwicklung und Innovation der Filmproduktion und der Filmkultur in der Schweiz leisten;
+- f. die internationale Zusammenarbeit auf dem Gebiet des Films.
 
-b.
+###### Art. 6[^3] Weiterbildung
 
-Filmfestivals, die einen wichtigen Beitrag für die nationale oder internationale Filmkultur leisten;
+Der Bund kann Finanzhilfen und andere Formen der Unterstützung leisten für die Weiterbildung der in der Filmbranche Beschäftigten.
 
-c.
+## 2. Abschnitt: Förderungsinstrumente
 
-die Archivierung und Restaurierung von Filmen;
+###### Art. 7 Auszeichnungen
 
-d.
+Der Bund kann herausragende Leistungen in der Filmproduktion und Filmkultur mit Preisen und auf andere Weise auszeichnen.
 
-die Zusammenarbeit der verschiedenen Sektoren der Filmbranche;
+###### Art. 8[^4] Selektive, erfolgsabhängige und standortbezogene Filmförderung
 
-e.
+<sup>1</sup> Die Finanzhilfen werden nach Qualitätskriterien (selektive Förderung), nach Erfolgskriterien (erfolgsabhängige Filmförderung) oder nach standortbezogenen Kriterien (Standortförderung) zugesprochen.
 
-weitere Institutionen und Bestrebungen, die einen wichtigen Beitrag für die
-Erhaltung, Entwicklung und Innovation der Filmproduktion und der Filmkultur in der Schweiz leisten;
+<sup>2</sup> Das Eidgenössische Departement des Innern (EDI) legt die Voraussetzungen, insbesondere die Reinvestitionsverpflichtungen, und das Verfahren fest.
 
-f.
+###### Art. 9 Übertragung der Filmförderung an Institutionen
 
-die internationale Zusammenarbeit auf dem Gebiet des Films.
+<sup>1</sup> Der Bund kann einen Bereich der Filmförderung einer privatrechtlichen Organisation übertragen, wenn Dritte einen wichtigen Beitrag an die entsprechende Förderung leisten.
 
-Art. 6
+<sup>2</sup> Der Bundesrat beschliesst im Einzelfall über den Grundsatz der Übertragung. Das EDI[^5] legt die Rahmenbedingungen fest und ernennt die Vertreter oder Vertreterinnen des Bundes.
 
-Aus- und Weiterbildung
+<sup>3</sup> Der Bund schliesst mit der Organisation einen Leistungsvertrag ab, der die gegenseitigen Verpflichtungen regelt. Der Leistungsvertrag sieht ein Schiedsgericht vor, das über Streitigkeiten zwischen der Organisation und den Berechtigten endgültig entscheidet.
 
-Der Bund kann Finanzhilfen und andere Formen der Unterstützung leisten für die
-Aus- und Weiterbildung der in der Filmbranche Beschäftigten.
+###### Art. 10 Leistungsvereinbarungen
 
-2. Abschnitt: Förderungsinstrumente
-Art. 7
+Der Bund kann mit juristischen Personen, die regelmässig Finanzhilfen beziehen, Leistungsvereinbarungen abschliessen.
 
-Auszeichnungen
+## 3. Abschnitt: Förderungskonzepte und Evaluation
 
-Der Bund kann herausragende Leistungen in der Filmproduktion und Filmkultur mit
-Preisen und auf andere Weise auszeichnen.
+###### Art. 11 Förderungskonzepte
 
-2
+<sup>1</sup> Das EDI regelt die Ausgestaltung der Filmförderung durch Förderungskonzepte.
 
-443.1
+<sup>2</sup> Die Förderungskonzepte werden für die einzelnen Förderungsbereiche nach den Artikeln 3–6 sowie für die Auszeichnungen nach Artikel 7 erlassen. Sie umschreiben die Ziele, die erreicht werden sollen, bezeichnen die Förderungsinstrumente und legen die massgeblichen Kriterien fest.
 
-Filmgesetz
+<sup>3</sup> Die Förderungskonzepte werden für eine Gültigkeitsdauer von drei bis fünf Jahren erstellt.
 
-Art. 83
+###### Art. 12 Evaluation
 
-Selektive, erfolgsabhängige und standortbezogene Filmförderung
+<sup>1</sup> Die Zweckmässigkeit und Wirksamkeit der Förderungskonzepte und der Förderungsinstrumente wird regelmässig überprüft.
 
-1 Die Finanzhilfen werden nach Qualitätskriterien (selektive Förderung), nach Er-
+<sup>2</sup> Die Ergebnisse der Überprüfung werden veröffentlicht.
 
-folgskriterien (erfolgsabhängige Filmförderung) oder nach standortbezogenen Kriterien (Standortförderung) zugesprochen.
-2 Das
+<sup>3</sup> Das EDI regelt das Evaluationsverfahren.
 
-Eidgenössische Departement des Innern (EDI) legt die Voraussetzungen,
-insbesondere die Reinvestitionsverpflichtungen, und das Verfahren fest.
-Art. 9
+## 4. Abschnitt: Finanzhilfen und andere Formen der Unterstützung
 
-Übertragung der Filmförderung an Institutionen
+###### Art. 13[^6] Formen der Finanzhilfen
 
-1 Der Bund kann einen Bereich der Filmförderung einer privatrechtlichen Organisa-
+<sup>1</sup> Finanzhilfen werden im Rahmen der bewilligten Kredite als nicht rückzahlbare Geldleistungen, Defizitgarantien, Zinszuschüsse, Bürgschaften, Sachleistungen oder bedingt rückzahlbare Darlehen ausgerichtet.
 
-tion übertragen, wenn Dritte einen wichtigen Beitrag an die entsprechende Förderung leisten.
-2 Der Bundesrat beschliesst im Einzelfall über den Grundsatz der Übertragung. Das
+<sup>2</sup> Eine Unterstützung kann auch durch Beratung oder Abgabe von Empfehlungen sowie durch die Übernahme von Patronaten oder durch andere nicht geldwerte Leistungen erfolgen.
 
-EDI4 legt die Rahmenbedingungen fest und ernennt die Vertreter oder Vertreterinnen des Bundes.
-3 Der Bund schliesst mit der Organisation einen Leistungsvertrag ab, der die gegen-
+###### Art. 14 Entscheide über Finanzhilfen und andere Formen der Unterstützung
 
-seitigen Verpflichtungen regelt. Der Leistungsvertrag sieht ein Schiedsgericht vor,
-das über Streitigkeiten zwischen der Organisation und den Berechtigten endgültig
-entscheidet.
-Art. 10
+<sup>1</sup> Finanzhilfen und andere Formen der Unterstützung werden vom zuständigen Bundesamt[^7] (Bundesamt) zugesprochen.
 
-Leistungsvereinbarungen
+<sup>2</sup> Wenn es dem Bundesamt an Sachkenntnis mangelt, lässt es die Gesuche durch Fachkommissionen oder beauftragte Experten oder Expertinnen begutachten.
 
-Der Bund kann mit juristischen Personen, die regelmässig Finanzhilfen beziehen,
-Leistungsvereinbarungen abschliessen.
+<sup>3</sup> …[^8]
 
-3. Abschnitt: Förderungskonzepte und Evaluation
-Art. 11
+###### Art. 15 Bereitstellung und Verteilung der Mittel
 
-Förderungskonzepte
+<sup>1</sup> Die Finanzierung der Filmförderung richtet sich nach Artikel 27 des Kulturförderungsgesetzes vom 11. Dezember 2009<sup>[^9]</sup>.[^10]
 
-1 Das EDI regelt die Ausgestaltung der Filmförderung durch Förderungskonzepte.
-2 Die Förderungskonzepte werden für die einzelnen Förderungsbereiche nach den
+<sup>2</sup> Einnahmen aus der Abgabe zur Förderung der Angebotsvielfalt, Beiträge von Fernsehveranstaltern sowie allfällige Leistungen und Zuwendungen Dritter werden in der Finanzrechnung vereinnahmt und zweckgebunden für die Filmförderung verwendet.
 
-Artikeln 3–6 sowie für die Auszeichnungen nach Artikel 7 erlassen. Sie umschreiben die Ziele, die erreicht werden sollen, bezeichnen die Förderungsinstrumente und
-legen die massgeblichen Kriterien fest.
-3 Die Förderungskonzepte werden für eine Gültigkeitsdauer von drei bis fünf Jahren
+<sup>3</sup> Das Bundesamt teilt die zur Verfügung stehenden Mittel jährlich den Förderungsbereichen nach den Artikeln 3–6 zu. Dabei berücksichtigt sie die Förderungskonzepte und legt in den jeweiligen Förderungsbereichen die Höchstbeiträge fest, die den einzelnen Projekten zugesprochen werden können.
 
-erstellt.
+## 5. Abschnitt: Ausschluss von der Filmförderung
 
-3
-4
+###### Art. 16
 
-Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Juli 2016
-(AS 2015 5637; BBl 2015 497).
-Ausdruck gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 5637; BBl 2015 497). Die Änd. wurde im ganzen Erlass berücksichtigt.
+<sup>1</sup>
 
-3
+Keine Finanzhilfen erhalten:
 
-443.1
-Art. 12
+- a. Werbefilme;
+- b. Filme mit vorwiegend didaktischer Zielsetzung;
+- c. Auftragsproduktionen.
 
-Filmwesen
+<sup>2</sup>
 
-Evaluation
+Von der Filmförderung gänzlich ausgeschlossen sind insbesondere Filme, die:
 
-1 Die Zweckmässigkeit und Wirksamkeit der Förderungskonzepte und der Förde-
+- a. die Menschenwürde verletzen;
+- b. Angehörige eines Geschlechts oder einer Gruppierung in erniedrigender Weise darstellen;
+- c. die Gewalt verherrlichen oder verharmlosen;
+- d. einen pornografischen Charakter haben.
 
-rungsinstrumente wird regelmässig überprüft.
-2 Die Ergebnisse der Überprüfung werden veröffentlicht.
-3 Das EDI regelt das Evaluationsverfahren.
+# 3. Kapitel: Vorschriften zur Förderung der Vielfalt öffentlich vorgeführter Filme
 
-4. Abschnitt: Finanzhilfen und andere Formen der Unterstützung
-Art. 135
+## 1. Abschnitt: Massnahmen zu Gunsten der Vielfalt des Filmangebots
 
-Formen der Finanzhilfen
+###### Art. 17 Grundsatz
 
-1 Finanzhilfen werden im Rahmen der bewilligten Kredite als nicht rückzahlbare
+<sup>1</sup>
 
-Geldleistungen, Defizitgarantien, Zinszuschüsse, Bürgschaften, Sachleistungen oder
-bedingt rückzahlbare Darlehen ausgerichtet.
-2 Eine Unterstützung kann auch durch Beratung oder Abgabe von Empfehlungen
+Verleih- und Vorführunternehmen haben in ihrer Tätigkeit zur Angebotsvielfalt beizutragen durch:
 
-sowie durch die Übernahme von Patronaten oder durch andere nicht geldwerte
-Leistungen erfolgen.
-Art. 14
+- a. ihre Geschäftspolitik;
+- b. von der Branche vereinbarte Massnahmen.
 
-Entscheide über Finanzhilfen und andere Formen der Unterstützung
+<sup>2</sup> Zu den Massnahmen gehören Vereinbarungen, in denen sich Verleih- und Vorführunternehmen respektive deren Verbände verpflichten, die Programmation einer Kinoregion soweit als möglich vielfältig zu gestalten und auf Qualität auszurichten.
 
-1 Finanzhilfen
+<sup>3</sup> Vor dem Abschluss einer Branchenvereinbarung geben die beteiligten Verbände in Bezug auf die vorgesehenen Massnahmen zur Förderung der Angebots- und Sprachenvielfalt dem EDI Gelegenheit zur Stellungnahme.
 
-und andere Formen der Unterstützung werden vom zuständigen
-Bundesamt6 (Bundesamt) zugesprochen.
+###### Art. 18 Angebotsvielfalt
 
-2 Wenn es dem Bundesamt an Sachkenntnis mangelt, lässt es die Gesuche durch
+Die Angebotsvielfalt in einer Kinoregion ist gewährleistet, wenn die angebotenen Filme, der Anzahl der bespielten Leinwände und der Grösse der Kinoregion entsprechend, in genügender Anzahl aus verschiedenen Ländern stammen, unterschiedlichen Genres angehören und verschiedene Filmstile repräsentieren.
 
-Fachkommissionen oder beauftragte Experten oder Expertinnen begutachten.
-3 …7
+###### Art. 19 Sprachenvielfalt
 
-Art. 15
+<sup>1</sup> Die vom Bund unterstützten Filme müssen in mehr als einer Landessprache zur Verfügung stehen.
 
-Bereitstellung und Verteilung der Mittel
+<sup>2</sup> Ein Unternehmen darf einen Filmtitel nur dann für die öffentliche Erstaufführung im Kino oder für die weitere Werknutzung verwerten, wenn es für das ganze Gebiet der Schweiz die Rechte für alle in der Schweiz zur Verwertung gelangenden Sprachversionen besitzt.[^11]
 
-1 Die Finanzierung der Filmförderung richtet sich nach Artikel 27 des Kulturför-
+<sup>3</sup> Ausgenommen ist die Verwertung durch Fernsehveranstalter in Programmen nach Artikel 2 Buchstabe a des Bundesgesetzes vom 24. März 2006<sup>[^12]</sup> über Radio und Fernsehen.[^13]
 
-derungsgesetzes vom 11. Dezember 20098.9
-2 Einnahmen
+###### Art. 20 Evaluation und Nachbesserung
 
-aus der Abgabe zur Förderung der Angebotsvielfalt, Beiträge von
-Fernsehveranstaltern sowie allfällige Leistungen und Zuwendungen Dritter werden
-in der Finanzrechnung vereinnahmt und zweckgebunden für die Filmförderung
-verwendet.
+<sup>1</sup> Das Bundesamt evaluiert auf Grund der Angaben von Artikel 24 periodisch die Wirkung der Tätigkeiten und Massnahmen nach Artikel 17. Es veröffentlicht die Ergebnisse der Evaluation und gibt der Branche, insbesondere den Trägerorganisationen von Vereinbarungen nach Artikel 17 Absatz 3, Gelegenheit zur Stellungnahme.
 
-5
-6
-7
-8
-9
+<sup>2</sup> Stellt das Bundesamt bei der Evaluation fest, dass die Angebotsvielfalt in einer Kinoregion fehlt, fordert es die beteiligten Verleih- und Vorführunternehmen auf, innert angemessener Frist Massnahmen zur Wiederherstellung der Angebotsvielfalt zu treffen.
 
-4
+<sup>3</sup> In Bezug auf Verleih- und Vorführunternehmen, die eine Vereinbarung nach Artikel 17 Absatz 3 unterzeichnet haben, ergeht der Auftrag an die Trägerorganisation. Diese trifft selbstständig die notwendigen Massnahmen, um innert angemessener Frist die Angebotsvielfalt wiederherzustellen.
 
-Fassung gemäss Anhang Ziff. II 3 des Kulturförderungsgesetzes vom 11. Dez. 2009, in
-Kraft seit 1. Jan. 2012 (AS 2011 6127; BBl 2007 4819 4857).
-Zurzeit das Bundesamt für Kultur.
-Aufgehoben durch Anhang Ziff. 41 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-SR 442.1
-Fassung gemäss Anhang Ziff. II 3 des Kulturförderungsgesetzes vom 11. Dez. 2009, in
-Kraft seit 1. Jan. 2012 (AS 2011 6127; BBl 2007 4819 4857).
+## 2. Abschnitt: Abgabe zur Förderung der Angebotsvielfalt
 
-443.1
+###### Art. 21 Abgabe
 
-Filmgesetz
+<sup>1</sup> Wird der gesetzmässige Zustand nicht innert angemessener Frist wiederhergestellt, so kann der Bund eine Abgabe erheben. Das EDI entscheidet über die Erhebung nach Anhörung der betroffenen Kreise und der Filmkommission (Art. 25).
 
-3 Das Bundesamt teilt die zur Verfügung stehenden Mittel jährlich den Förderungs-
+<sup>2</sup> Der Abgabesatz beträgt höchstens 2 Franken pro Eintritt, bezogen auf die Eintritte, die von den betroffenen Verleih- und Vorführunternehmen in einer Kinoregion erzielt werden. Diese tragen, vorbehältlich Artikel 22, die Abgabe je zur Hälfte.
 
-bereichen nach den Artikeln 3–6 zu. Dabei berücksichtigt sie die Förderungskonzepte und legt in den jeweiligen Förderungsbereichen die Höchstbeiträge fest,
-die den einzelnen Projekten zugesprochen werden können.
+<sup>3</sup> Nach Abzug der Vollzugskosten wird der Ertrag der Abgabe für die Förderung der Angebotsvielfalt in Verleih und öffentlicher Vorführung in der entsprechenden Kinoregion verwendet.
 
-5. Abschnitt: Ausschluss von der Filmförderung
-Art. 16
-1 Keine Finanzhilfen erhalten:
+<sup>4</sup> Die Abgabe kann so lange erhoben werden, bis der gesetzmässige Zustand wiederhergestellt ist.
 
-a.
+###### Art. 22 Befreiung von der Abgabe
 
-Werbefilme;
+<sup>1</sup> Verleih- und Vorführunternehmen können sich von der Errichtung der Abgabe dadurch befreien, dass sie sich dem Bund gegenüber förmlich verpflichten, einen besonderen Beitrag zur Vielfalt und Qualität des Filmangebots in einer Kinoregion zu leisten.
 
-b.
+<sup>2</sup> Bei verschuldeter Nichteinhaltung der Verpflichtung nach Absatz 1 ist die Abgabe voraussetzungslos geschuldet.
 
-Filme mit vorwiegend didaktischer Zielsetzung;
+## 3. Abschnitt: Registrierungs- und Meldepflicht
 
-c.
+###### Art. 23 Registrierungspflicht
 
-Auftragsproduktionen.
+<sup>1</sup> Wer berufsmässig Filme öffentlich vorführt oder Filme zur öffentlichen Vorführung verleiht, muss sich vor Betriebsaufnahme in ein öffentliches Register des Bundes eintragen.
 
-2 Von der Filmförderung gänzlich ausgeschlossen sind insbesondere Filme, die:
+<sup>2</sup> Registriert werden kann nur, wer Wohnsitz oder Sitz in der Schweiz hat.
 
-a.
+<sup>3</sup> Ist das Unternehmen eine juristische Person, so müssen die Mitglieder der Geschäftsleitung Wohnsitz in der Schweiz haben. Wechsel des leitenden Personals sind dem Bundesamt zu melden.
 
-die Menschenwürde verletzen;
+###### Art. 24 Meldepflichten
 
-b.
+<sup>1</sup> Die geförderten Produktionsunternehmen melden jährlich die Titel und die technischen Angaben sowie die Auswertungsergebnisse im In- und Ausland der von ihnen hergestellten Filme.
 
-Angehörige eines Geschlechts oder einer Gruppierung in erniedrigender
-Weise darstellen;
+<sup>2</sup> Die Verleihunternehmen melden monatlich die verliehenen Filmtitel, die Vorführorte, die bespielten Leinwände und die pro Filmtitel und Leinwand erreichten Eintritte.
 
-c.
+<sup>3</sup> Die Vorführunternehmen in den Schlüsselstädten melden wöchentlich, die übrigen Vorführunternehmen monatlich, die vorgeführten Filmtitel, die bespielten Leinwände und die pro Filmtitel und Leinwand erreichten Eintritte.
 
-die Gewalt verherrlichen oder verharmlosen;
+<sup>3bis</sup> Unternehmen, die Filme für die Werknutzung ausserhalb der Kinos verwerten, melden jährlich die Verwertungsergebnisse der Filme nach Sprachversionen.[^14]
 
-d.
+<sup>4</sup> Die Meldungen erfolgen an den Bund oder an eine von ihm anerkannte Organisation.
 
-einen pornografischen Charakter haben.
+<sup>5</sup> Die Daten nach den Absätzen 2, 3 und 3<sup>bis</sup> werden periodisch veröffentlicht.[^15]
 
-3. Kapitel:
-Vorschriften zur Förderung der Vielfalt öffentlich vorgeführter Filme
-1. Abschnitt: Massnahmen zu Gunsten der Vielfalt des Filmangebots
-Art. 17
+# 4. Kapitel: Kommissionen
 
-Grundsatz
+###### Art. 25 Eidgenössische Filmkommission
 
-1 Verleih- und Vorführunternehmen haben in ihrer Tätigkeit zur Angebotsvielfalt
+<sup>1</sup> Der Bundesrat setzt eine Eidgenössische Filmkommission (Filmkommission) ein, welche die Behörden in allen wichtigen Fragen der Filmkultur, der Filmpolitik und des Vollzugs dieses Gesetzes berät.
 
-beizutragen durch:
-a.
+<sup>2</sup>
 
-ihre Geschäftspolitik;
+Die Filmkommission ist insbesondere anzuhören:
 
-b.
+- a. zu den Ausführungsbestimmungen dieses Gesetzes, den Förderungskonzepten und den Verteilplänen;
+- b. zur Evaluation der Förderungskonzepte und Förderungsinstrumente;
+- c. zu den Ergebnissen der Evaluation der Angebots- und Sprachenvielfalt.
 
-von der Branche vereinbarte Massnahmen.
+<sup>3</sup> Der Bundesrat bestimmt die Zusammensetzung der Filmkommission. Er ernennt den Präsidenten oder die Präsidentin und die Mitglieder.
 
-2 Zu den Massnahmen gehören Vereinbarungen, in denen sich Verleih- und Vor-
+<sup>4</sup> Das EDI regelt Organisation und Verfahren. Es kann Ausschüsse der Filmkommission vorsehen und mit bestimmten Aufgaben betrauen.
 
-führunternehmen respektive deren Verbände verpflichten, die Programmation einer
-Kinoregion soweit als möglich vielfältig zu gestalten und auf Qualität auszurichten.
-3 Vor dem Abschluss einer Branchenvereinbarung geben die beteiligten Verbände in
+###### Art. 26[^16] Fachkommissionen
 
-Bezug auf die vorgesehenen Massnahmen zur Förderung der Angebots- und Sprachenvielfalt dem EDI Gelegenheit zur Stellungnahme.
+<sup>1</sup> Zur Begutachtung von Förderungsgesuchen werden Fachkommissionen eingesetzt.
 
-5
+<sup>2</sup> Das EDI regelt Organisation und Verfahren.
 
-443.1
-Art. 18
+# 5. Kapitel: Strafbestimmungen
 
-Filmwesen
+###### Art. 27 Widerhandlung gegen die Registrierungspflicht
 
-Angebotsvielfalt
+<sup>1</sup> Wer vorsätzlich der Registrierungspflicht nach Artikel 23 nicht nachkommt, wird mit Busse bestraft.
 
-Die Angebotsvielfalt in einer Kinoregion ist gewährleistet, wenn die angebotenen
-Filme, der Anzahl der bespielten Leinwände und der Grösse der Kinoregion entsprechend, in genügender Anzahl aus verschiedenen Ländern stammen, unterschiedlichen Genres angehören und verschiedene Filmstile repräsentieren.
-Art. 19
+<sup>2</sup> Wird die Widerhandlung wiederholt begangen, so ist die Strafe Busse bis zu 20 000 Franken.
 
-Sprachenvielfalt
+###### Art. 28 Widerhandlung gegen die Meldepflicht
 
-1 Die vom Bund unterstützten Filme müssen in mehr als einer Landessprache zur
+<sup>1</sup> Wer es als Mitglied der Geschäftsleitung eines meldepflichtigen Unternehmens trotz Mahnung unterlässt, die geschuldeten Angaben nach Artikel 24 zu liefern oder vorsätzlich falsche Angaben macht, wird mit Busse bestraft.
 
-Verfügung stehen.
-2 Ein Unternehmen darf einen Filmtitel nur dann für die öffentliche Erstaufführung
+<sup>2</sup> Wird die Widerhandlung wiederholt begangen, so ist die Strafe Busse bis zu 20 000 Franken.
 
-im Kino oder für die weitere Werknutzung verwerten, wenn es für das ganze Gebiet
-der Schweiz die Rechte für alle in der Schweiz zur Verwertung gelangenden
-Sprachversionen besitzt.10
-3 Ausgenommen ist die Verwertung durch Fernsehveranstalter in Programmen nach
+###### Art. 29 Widerhandlung gegen die Vorschrift über die Sprachenvielfalt
 
-Artikel 2 Buchstabe a des Bundesgesetzes vom 24. März 200611 über Radio und
-Fernsehen.12
-Art. 20
+<sup>1</sup> Wer vorsätzlich einen Filmtitel zur Erstauswertung verleiht, an welchem ein registriertes Unternehmen bereits die Rechte für den gleichen Auswertungsbereich erworben hat (Art. 19 Abs. 2), wird mit Busse bestraft.
 
-Evaluation und Nachbesserung
+<sup>2</sup> Wird die Widerhandlung wiederholt begangen, so ist die Strafe Busse bis zu 100 000 Franken.
 
-1 Das Bundesamt evaluiert auf Grund der Angaben von Artikel 24 periodisch die
+###### Art. 30 Widerhandlung gegen die Vorschriften über die Abgaben
 
-Wirkung der Tätigkeiten und Massnahmen nach Artikel 17. Es veröffentlicht die
-Ergebnisse der Evaluation und gibt der Branche, insbesondere den Trägerorganisationen von Vereinbarungen nach Artikel 17 Absatz 3, Gelegenheit zur Stellungnahme.
-2 Stellt das Bundesamt bei der Evaluation fest, dass die Angebotsvielfalt in einer
-Kinoregion fehlt, fordert es die beteiligten Verleih- und Vorführunternehmen auf,
-innert angemessener Frist Massnahmen zur Wiederherstellung der Angebotsvielfalt
-zu treffen.
-3 In
+<sup>1</sup> Wer vorsätzlich eine Abgabe nach Artikel 21 hinterzieht oder sich oder einem anderen einen unrechtmässigen Abgabevorteil verschafft, wird mit Busse bis zum Dreifachen der hinterzogenen Abgabe oder des Vorteils bestraft.
 
-Bezug auf Verleih- und Vorführunternehmen, die eine Vereinbarung nach
-Artikel 17 Absatz 3 unterzeichnet haben, ergeht der Auftrag an die Trägerorganisation. Diese trifft selbstständig die notwendigen Massnahmen, um innert angemessener Frist die Angebotsvielfalt wiederherzustellen.
+<sup>2</sup> Die fahrlässige Begehung wird mit Busse bis zum Betrag der hinterzogenen Abgabe oder des Vorteils bestraft.
 
-10
-11
-12
+<sup>3</sup> Kann der Abgabebetrag zahlenmässig nicht genau ermittelt werden, so wird er geschätzt.
 
-6
+<sup>4</sup> Der Versuch, sich oder einem anderen einen unrechtmässigen Abgabevorteil zu verschaffen, ist strafbar.
 
-Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 5637; BBl 2015 497).
-SR 784.40
-Eingefügt durch Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 5637; BBl 2015 497).
+###### Art. 31 Zuständigkeit für die Strafverfolgung
 
-443.1
+<sup>1</sup> Für die Verfolgung und die Beurteilung der strafbaren Handlung gilt das Bundesgesetz vom 22. März 1974[^17] über das Verwaltungsstrafrecht.
 
-Filmgesetz
+<sup>2</sup> Verfolgende und urteilende Verwaltungsbehörde des Bundes ist das EDI.
 
-2. Abschnitt: Abgabe zur Förderung der Angebotsvielfalt
-Art. 21
+# 6. Kapitel: Verfahren und internationale Zusammenarbeit
 
-Abgabe
+###### Art. 32[^18] Verfahren und Rechtsmittel
 
-1 Wird der gesetzmässige Zustand nicht innert angemessener Frist wiederhergestellt,
+<sup>1</sup> Das Verfahren und die Rechtsmittel richten sich nach den allgemeinen Bestimmungen über die Bundesrechtspflege.
 
-so kann der Bund eine Abgabe erheben. Das EDI entscheidet über die Erhebung
-nach Anhörung der betroffenen Kreise und der Filmkommission (Art. 25).
-2 Der Abgabesatz beträgt höchstens 2 Franken pro Eintritt, bezogen auf die Eintritte,
+<sup>2</sup> …[^19]
 
-die von den betroffenen Verleih- und Vorführunternehmen in einer Kinoregion
-erzielt werden. Diese tragen, vorbehältlich Artikel 22, die Abgabe je zur Hälfte.
-3 Nach Abzug der Vollzugskosten wird der Ertrag der Abgabe für die Förderung der
+<sup>3</sup> In Beschwerdeverfahren gegen Verfügungen über Finanzhilfen ist die Rüge der Unangemessenheit unzulässig.
 
-Angebotsvielfalt in Verleih und öffentlicher Vorführung in der entsprechenden
-Kinoregion verwendet.
-4 Die Abgabe kann so lange erhoben werden, bis der gesetzmässige Zustand wieder-
+###### Art. 33 Internationale Zusammenarbeit
 
-hergestellt ist.
-Art. 22
+Zur Förderung der internationalen Beziehungen auf dem Gebiet des Films kann der Bundesrat völkerrechtliche und privatrechtliche Verträge abschliessen, namentlich über:
 
-Befreiung von der Abgabe
+- a. Koproduktionen;
+- b. die finanzielle Beteiligung an internationalen Produktionen;
+- c. die Promotion von Filmen;
+- d. kulturelle Bestrebungen im Bereich des Films;
+- e. die finanzielle Beteiligung an internationalen Förderungsmassnahmen.
 
-1 Verleih- und Vorführunternehmen können sich von der Errichtung der Abgabe
+# 7. Kapitel: Schlussbestimmungen
 
-dadurch befreien, dass sie sich dem Bund gegenüber förmlich verpflichten, einen
-besonderen Beitrag zur Vielfalt und Qualität des Filmangebots in einer Kinoregion
-zu leisten.
-2 Bei verschuldeter Nichteinhaltung der Verpflichtung nach Absatz 1 ist die Abgabe
+###### Art. 34 Vollzug
 
-voraussetzungslos geschuldet.
+<sup>1</sup> Der Bundesrat erlässt die Ausführungsvorschriften, soweit dieses Gesetz keine andere Instanz bezeichnet.
 
-3. Abschnitt: Registrierungs- und Meldepflicht
-Art. 23
+<sup>2</sup> Der Bundesrat kann einzelne Vollzugsaufgaben privaten Organisationen übertragen.
 
-Registrierungspflicht
+###### Art. 35 Aufhebung bisherigen Rechts
 
-1 Wer berufsmässig Filme öffentlich vorführt oder Filme zur öffentlichen Vorfüh-
+Das Bundesgesetz vom 28. September 1962[^20] über das Filmwesen wird aufgehoben.
 
-rung verleiht, muss sich vor Betriebsaufnahme in ein öffentliches Register des
-Bundes eintragen.
-2 Registriert werden kann nur, wer Wohnsitz oder Sitz in der Schweiz hat.
-3 Ist das Unternehmen eine juristische Person, so müssen die Mitglieder der Ge-
-
-schäftsleitung Wohnsitz in der Schweiz haben. Wechsel des leitenden Personals sind
-dem Bundesamt zu melden.
-
-7
-
-443.1
-Art. 24
-
-Filmwesen
-
-Meldepflichten
-
-1 Die geförderten Produktionsunternehmen melden jährlich die Titel und die techni-
-
-schen Angaben sowie die Auswertungsergebnisse im In- und Ausland der von ihnen
-hergestellten Filme.
-2 Die Verleihunternehmen melden monatlich die verliehenen Filmtitel, die Vorführorte, die bespielten Leinwände und die pro Filmtitel und Leinwand erreichten Eintritte.
-3 Die Vorführunternehmen in den Schlüsselstädten melden wöchentlich, die übrigen
-
-Vorführunternehmen monatlich, die vorgeführten Filmtitel, die bespielten Leinwände und die pro Filmtitel und Leinwand erreichten Eintritte.
-3bis Unternehmen, die Filme für die Werknutzung ausserhalb der Kinos verwerten,
-melden jährlich die Verwertungsergebnisse der Filme nach Sprachversionen.13
-4 Die Meldungen erfolgen an den Bund oder an eine von ihm anerkannte Organisation.
-5 Die Daten nach den Absätzen 2, 3 und 3bis werden periodisch veröffentlicht.14
-
-4. Kapitel: Kommissionen
-Art. 25
-
-Eidgenössische Filmkommission
-
-1 Der Bundesrat setzt eine Eidgenössische Filmkommission (Filmkommission) ein,
-
-welche die Behörden in allen wichtigen Fragen der Filmkultur, der Filmpolitik und
-des Vollzugs dieses Gesetzes berät.
-2 Die Filmkommission ist insbesondere anzuhören:
-
-a.
-
-zu den Ausführungsbestimmungen dieses Gesetzes, den Förderungskonzepten und den Verteilplänen;
-
-b.
-
-zur Evaluation der Förderungskonzepte und Förderungsinstrumente;
-
-c.
-
-zu den Ergebnissen der Evaluation der Angebots- und Sprachenvielfalt.
-
-3 Der Bundesrat bestimmt die Zusammensetzung der Filmkommission. Er ernennt
-
-den Präsidenten oder die Präsidentin und die Mitglieder.
-4 Das EDI regelt Organisation und Verfahren. Es kann Ausschüsse der Filmkommis-
-
-sion vorsehen und mit bestimmten Aufgaben betrauen.
-
-13
-14
-
-8
-
-Eingefügt durch Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 5637; BBl 2015 497).
-Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 5637; BBl 2015 497).
-
-443.1
-
-Filmgesetz
-
-Art. 2615
-
-Fachkommissionen
-
-1 Zur Begutachtung von Förderungsgesuchen werden Fachkommissionen eingesetzt.
-2 Das EDI regelt Organisation und Verfahren.
-
-5. Kapitel: Strafbestimmungen
-Art. 27
-
-Widerhandlung gegen die Registrierungspflicht
-
-1 Wer vorsätzlich der Registrierungspflicht nach Artikel 23 nicht nachkommt, wird
-
-mit Busse bestraft.
-2 Wird
-
-die Widerhandlung wiederholt begangen, so ist die Strafe Busse bis zu
-20 000 Franken.
-Art. 28
-
-Widerhandlung gegen die Meldepflicht
-
-1 Wer es als Mitglied der Geschäftsleitung eines meldepflichtigen Unternehmens
-
-trotz Mahnung unterlässt, die geschuldeten Angaben nach Artikel 24 zu liefern oder
-vorsätzlich falsche Angaben macht, wird mit Busse bestraft.
-2 Wird
-
-die Widerhandlung wiederholt begangen, so ist die Strafe Busse bis zu
-20 000 Franken.
-Art. 29
-
-Widerhandlung gegen die Vorschrift über die Sprachenvielfalt
-
-1 Wer vorsätzlich einen Filmtitel zur Erstauswertung verleiht, an welchem ein regis-
-
-triertes Unternehmen bereits die Rechte für den gleichen Auswertungsbereich erworben hat (Art. 19 Abs. 2), wird mit Busse bestraft.
-2 Wird
-
-die Widerhandlung wiederholt begangen, so ist die Strafe Busse bis zu
-100 000 Franken.
-Art. 30
-
-Widerhandlung gegen die Vorschriften über die Abgaben
-
-1 Wer vorsätzlich eine Abgabe nach Artikel 21 hinterzieht oder sich oder einem
-
-anderen einen unrechtmässigen Abgabevorteil verschafft, wird mit Busse bis zum
-Dreifachen der hinterzogenen Abgabe oder des Vorteils bestraft.
-2 Die fahrlässige Begehung wird mit Busse bis zum Betrag der hinterzogenen Abga-
-
-be oder des Vorteils bestraft.
-3 Kann der Abgabebetrag zahlenmässig nicht genau ermittelt werden, so wird er
-
-geschätzt.
-4 Der Versuch, sich oder einem anderen einen unrechtmässigen Abgabevorteil zu
-
-verschaffen, ist strafbar.
-
-15
-
-Fassung gemäss Ziff. I 2.3 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
-
-9
-
-443.1
-
-Filmwesen
-
-Art. 31
-
-Zuständigkeit für die Strafverfolgung
-
-1 Für die Verfolgung und die Beurteilung der strafbaren Handlung gilt das Bundes-
-
-gesetz vom 22. März 197416 über das Verwaltungsstrafrecht.
-2 Verfolgende und urteilende Verwaltungsbehörde des Bundes ist das EDI.
-
-6. Kapitel: Verfahren und internationale Zusammenarbeit
-Art. 3217
-
-Verfahren und Rechtsmittel
-
-1 Das Verfahren und die Rechtsmittel richten sich nach den allgemeinen Bestim-
-
-mungen über die Bundesrechtspflege.
-2 …18
-3 In Beschwerdeverfahren gegen Verfügungen über Finanzhilfen ist die Rüge der
-
-Unangemessenheit unzulässig.
-Art. 33
-
-Internationale Zusammenarbeit
-
-Zur Förderung der internationalen Beziehungen auf dem Gebiet des Films kann der
-Bundesrat völkerrechtliche und privatrechtliche Verträge abschliessen, namentlich
-über:
-a.
-
-Koproduktionen;
-
-b.
-
-die finanzielle Beteiligung an internationalen Produktionen;
-
-c.
-
-die Promotion von Filmen;
-
-d.
-
-kulturelle Bestrebungen im Bereich des Films;
-
-e.
-
-die finanzielle Beteiligung an internationalen Förderungsmassnahmen.
-
-7. Kapitel: Schlussbestimmungen
-Art. 34
-
-Vollzug
-
-1 Der Bundesrat erlässt die Ausführungsvorschriften, soweit dieses Gesetz keine
-
-andere Instanz bezeichnet.
-2 Der Bundesrat kann einzelne Vollzugsaufgaben privaten Organisationen übertra-
-
-gen.
-
-16
-17
-18
-
-10
-
-SR 313.0
-Fassung gemäss Anhang Ziff. 41 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Aufgehoben durch Anhang Ziff. II 3 des Kulturförderungsgesetzes vom 11. Dez. 2009,
-mit Wirkung seit 1. Jan. 2012 (AS 2011 6127; BBl 2007 4819 4857).
-
-443.1
-
-Filmgesetz
-
-Art. 35
-
-Aufhebung bisherigen Rechts
-
-Das Bundesgesetz vom 28. September 196219 über das Filmwesen wird aufgehoben.
-Art. 36
-
-Änderung bisherigen Rechts
+###### Art. 36 Änderung bisherigen Rechts
 
 Die nachstehenden Erlasse werden wie folgt geändert:
-…20
-Art. 37
 
-Referendum und Inkrafttreten
+…[^21]
 
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten.
+###### Art. 37 Referendum und Inkrafttreten
 
-Datum des Inkrafttretens: 1. August 200221
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-19
-20
-21
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-[AS 1962 1706, 1969 767 Ziff. II Abs. 1 Ziff. 6, 1970 509, 1974 1857 Anhang Ziff. 4,
-1975 1801, 1987 1579, 1991 857 Anhang Ziff. 7, 1992 288 Anhang Ziff. 18]
-Die Änderungen können unter AS 2002 1904 konsultiert werden.
-BRB vom 3. Juli 2002
+Datum des Inkrafttretens: 1. August 2002[^22]
 
-11
-
-443.1
-
-12
-
-Filmwesen
+[^1]: SR 101
+[^2]: BBl 2000 5429
+[^3]: Fassung gemäss Anhang Ziff. 17 des BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017 (AS 2016 689; BBl 2013 3729).
+[^4]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Juli 2016 (AS 2015 5637; BBl 2015 497).
+[^5]: Ausdruck gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5637; BBl 2015 497). Die Änd. wurde im ganzen Erlass berücksichtigt.
+[^6]: Fassung gemäss Anhang Ziff. II 3 des Kulturförderungsgesetzes vom 11. Dez. 2009, in Kraft seit 1. Jan. 2012 (AS 2011 6127; BBl 2007 4819 4857).
+[^7]: Zurzeit das Bundesamt für Kultur.
+[^8]: Aufgehoben durch Anhang Ziff. 41 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^9]: SR 442.1
+[^10]: Fassung gemäss Anhang Ziff. II 3 des Kulturförderungsgesetzes vom 11. Dez. 2009, in Kraft seit 1. Jan. 2012 (AS 2011 6127; BBl 2007 4819 4857).
+[^11]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5637; BBl 2015 497).
+[^12]: SR 784.40
+[^13]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5637; BBl 2015 497).
+[^14]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5637; BBl 2015 497).
+[^15]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5637; BBl 2015 497).
+[^16]: Fassung gemäss Ziff. I 2.3 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
+[^17]: SR 313.0
+[^18]: Fassung gemäss Anhang Ziff. 41 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^19]: Aufgehoben durch Anhang Ziff. II 3 des Kulturförderungsgesetzes vom 11. Dez. 2009, mit Wirkung seit 1. Jan. 2012 (AS 2011 6127; BBl 2007 4819 4857).
+[^20]: [AS 1962 1706, 1969 767 Ziff. II Abs. 1 Ziff. 6, 1970 509, 1974 1857 Anhang Ziff. 4, 1975 1801, 1987 1579, 1991 857 Anhang Ziff. 7, 1992 288 Anhang Ziff. 18]
+[^21]: Die Änderungen können unter AS 2002 1904 konsultiert werden.
+[^22]: BRB vom 3. Juli 2002
