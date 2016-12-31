@@ -3,1544 +3,380 @@ jurisdiction: "VD"
 number: "832.01"
 title: "LOI d'application vaudoise de la loi fédérale sur l'assurance-maladie"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/131590/fr"
+version: "2017-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/6eeca25d-9ae7-4073-9dff-4f6ac4fbc81e/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23389"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 25.06.1996, entrée en vigueur le 01.01.1997 - Etat au 01.01.2016 (en vigueur)
-
 LOI
-d'application vaudoise de la loi fédérale sur l'assurance-maladie
-(LVLAMal)
 
-832.01
+d'application vaudoise de la loi fédérale sur l'assurance-maladie
+
+(LVLAMal)
 
 du 25 juin 1996
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
-vu la loi fédérale sur l'assurance-maladie du 18 mars 1994 (LAMal)A
+vu la loi fédérale sur l'assurance-maladie du 18 mars 1994 (LAMal)[^1]
+
 vu le projet de loi présenté par le Conseil d'Etat
 
 décrète
 
-TITRE I
-
-ASSURANCE-MALADIE SOCIALE
-
-Chapitre I
-
-Dispositions générales
-
-Art. 1
-But
-1
-La présente loi régit l'application de la loi fédérale sur l'assurance-maladie (LAMal) A. Elle a en particulier pour but de
-soutenir l'assurance obligatoire des soins pour les assurés de condition économique modeste, en couvrant par des subsides
-tout ou partie de leurs primes dues aux assureurs reconnus au sens de la LAMal (ci-après: les assureurs).
-Art. 2
-Champ d'application
-1
-En conformité à la LAMal A, sont soumis à la présente loi les personnes domiciliées dans le canton et les ressortissants
-étrangers assujettis à l'assurance obligatoire des soins ainsi que les assureurs et les fournisseurs de prestations.
-
-Office vaudois de l'assurance-maladie (OVAM) 10
-
-Chapitre II
-
-Art. 3
-Tâches 10, 11
-1
-L'OVAM est chargé du contrôle de l'obligation de s'assurer, en collaboration avec les agences d'assurances sociales, les
-assureurs, les employeurs, les assurés, les services administratifs cantonaux et communaux, en conformité aux dispositions
-légales, fédérales et cantonales.
-2
-L'OVAM procède à l'octroi et au paiement des subsides prévus par la présente loi ainsi qu'à la mise en oeuvre de la
-procédure en cas de non-paiement des primes et des participations aux coûts arriérées dues par des assurés insolvables. A
-cet effet, les données nécessaires à l'OVAM sont fournies par :
-a. les assureurs, selon les modalités fixées par le règlement ;
-b. les autorités compétentes pour l'octroi de prestations complémentaires à l'AVS et à l'AI et du revenu d'insertion au
-sens de la loi sur l'action sociale vaudoise (LASV)A.
-3
-L'OVAM peut procéder aux investigations utiles aux fins d'établir la soumission à l'obligation d'assurance et le bien-fondé
-de l'octroi des subsides, ainsi qu'aux vérifications nécessaires en cas de non-paiement des primes et participations aux coûts
-arriérées. La caisse cantonale de compensation, les services de l'administration cantonale, les services communaux, les
-employeurs, les assureurs et les assurés sont tenus de collaborer avec l'OVAM, notamment en lui fournissant gratuitement
-tous les renseignements utiles à l'exécution de ses tâches.
-Art. 4 5, 10
-1
-
-L'OVAM est rattaché au département en charge de l'assurance-maladie (ci-après : le département) A. Le règlement Bfixe
-l'organisation et énumère les tâches de l'OVAM.
-2
-…
-Art. 5 5
-
-…
-
-Chapitre III
-
-Affiliation et données statistiques
-
-Art. 6
-Affiliation 1, 10
-1
-L'assureur auquel l'assuré est affilié doit spontanément fournir à l'OVAM la preuve de cette affiliation.
-
-832.01
-
-L. d'applic. LAMal
-
-2
-
-Lorsqu'une personne soumise à l'obligation de s'assurer ne s'affilie pas dans le délai fixé par la LAMal A, l'OVAM y
-procède d'office selon une répartition équitable entre les assureurs tenant compte, le cas échéant, de l'affiliation des autres
-membres du ménage ainsi que du montant de la prime. L'affiliation d'office est annulée si elle se révèle injustifiée.
-3
-Conformément à la législation fédérale sur l'assurance-maladie, il ne peut y avoir ni double affiliation ni interruption de
-l'affiliation.
-Art. 6a
-Communication des données 10, 11
-1
-Sur demande de l'OVAM, les assurances communiquent gratuitement à celui-ci pour l'année en cours les données
-personnelles au sens de l'article 105 g) de l'Ordonnance fédérale du 27 juin 1995 sur l'assurance-maladie (OAMal) Aet
-celles relatives à la couverture d'assurance LAMal Bde leurs assurés vaudois.
-2
-Les assureurs annoncent d'office à l'OVAM toute modification des données mentionnées à l'alinéa 1 des assurés qui
-bénéficient d'un subside.
-3
-L'OVAM règle les modalités administratives de cette communication par voie de directive.
-4
-L'OVAM peut transmettre aux autorités d'application de la LASV des données relatives aux personnes bénéficiaires du RI
-lorsqu'elles sont nécessaires à la vérification de l'évolution de la situation financière et familiale du bénéficiaire au sens de
-l'article 18, alinéa 1, lettre g LASVC.
-Art. 6b
-Echange de données11
-1
-L'OVAM met en place un dispositif d’échange de données avec les assureurs en matière de subsides aux primes de
-l'assurance obligatoire des soins et du non-paiement des primes et des participations aux coûts, conformément aux
-articles 64a, alinéa 8 et 65, alinéa 2 LAMalA.
-Art. 7
-Dissolution d'un assureur
-1
-En cas de dissolution d'un assureur sans reprise par un autre assureur, si les assurés ne se réaffilient pas dans un délai fixé
-par le règlement A, le département procédera à leur attribution aux autres assureurs.
-Art. 8
-Données statistiques
-1
-Les assureurs fournissent les données statistiques nécessaires au département selon les modalités fixées par le règlement A.
-
-TITRE II
-
-SUBSIDES ET10NON-PAIEMENT DES ARRIÉRÉS DE PRIMES ET DE PARTICIPATIONS
-AUX COÛTS
-
-Chapitre I
-
-Principes généraux
-
-Art. 9
-Bénéficiaires 10
-1
-Les assurés de condition économique modeste assujettis à la présente loi au sens de l'article 2 peuvent bénéficier d'un
-subside pour le paiement de tout ou partie de leurs primes de l'assurance obligatoire des soins.
-2
-Sont considérés comme assurés de condition économique modeste, les personnes dont le revenu est égal ou inférieur au
-revenu déterminant calculé conformément aux articles 11 et 12.
-3
-N'est notamment pas considérée comme étant de condition économique modeste, toute personne disposant de ressources
-financières insuffisantes en raison d'un choix délibéré de sa part.
-4
-Le règlement Aprécise les cas dans lesquels les assurés ne peuvent manifestement pas être considérés comme étant de
-condition économique modeste.
-Art. 10
-Information périodique 10
-1
-Le Conseil d'Etat, en collaboration avec l'Administration cantonale des impôts, veille à informer périodiquement les
-personnes susceptibles de bénéficier d'un subside.
-Art. 11
-Revenu déterminant 1, 4, 9, 10
-1
-La loi sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement
-cantonales vaudoises Aest applicable en ce qui concerne le calcul du revenu déterminant, la composition de l'unité
-économique de référence et la hiérarchisation des prestations sociales.
-2
-Le Conseil d'Etat fixe, par voie d'arrêté, le montant à déduire du revenu net pour chaque enfant à charge du requérant,
-jusqu'à la fin de l'année des 18 ans de l'enfant ou, si celui-ci est en apprentissage ou aux études, au plus tard jusqu'à la fin de
-l'année de ses 25 ans. Il règle de même la déduction prise en compte en cas de garde partagée.
-3
-…
-4
-Le Conseil d'Etat fixe, par voie d'arrêté, la période fiscale de référence prise en compte dans le calcul du revenu
-déterminant.
-
-832.01
-
-Assurance-maladie
-
-Art. 12
-Situation économique réelle du requérant 1, 9, 10
-1
-Lorsque le calcul fondé sur la situation économique réelle du requérant aboutit à un revenu déterminant qui diffère
-de 20% ou plus du revenu déterminant au sens de l'article 11, l'OVAM se fonde, pour des motifs d'équité, sur le revenu
-déterminant fondé sur la situation économique réelle du requérant. Pour l'établir, l'OVAM se base sur une déclaration du
-requérant sur sa situation économique réelle. A la demande de l'OVAM, l'agence d'assurances sociales vérifie et vise ladite
-déclaration.
-1bis
-Les déductions que l'OVAM peut opérer en vue d'établir le revenu déterminant basé sur la situation économique réelle
-du requérant sont définies dans le règlement.
-2
-Les apprentis et étudiants, dès le début de leur 19ème année, lorsque leurs parents n'ont pas droit au subside, bénéficient
-par analogie de la même procédure, qui prend en compte leur situation financière ainsi que celle de leurs parents (art. 277,
-al. 2 CC A).
-3
-Les étudiants étrangers qui vivent seuls en Suisse, devant disposer des moyens financiers nécessaires au sens de la loi
-fédérale du 16 décembre 2005 sur les étrangers (LEtr) B, n'ont en principe pas droit au subside, sous réserve du cas de
-rigueur prévu à l'article 13.
-4
-…
-Art. 13
-Cas de rigueur 10
-1
-Indépendamment du revenu déterminant, l'OVAM peut accorder un subside pour cas de rigueur, de durée limitée, dans
-des situations particulièrement pénibles.
-2
-La requête doit être motivée et adressée par écrit à l'OVAM, qui communique sa décision à l'assuré ou à son représentant
-légal ainsi qu'à l'assureur.
-Art. 14
-Exclusion du subside par d'autres régimes sociaux 1, 10
-1
-Le subside pour le paiement de tout ou partie des primes de l'assurance obligatoire des soins ainsi que la prise en charge
-d'arriérés de primes et de participation aux coûts ne sont octroyés qu'au titre de la présente loi, à l'exclusion de tout autre
-régime d'assurances ou de prestations sociales.
-2
-Demeure réservée la prise en charge des participations aux coûts par les régimes des prestations complémentaires à
-l'assurance-vieillesse et survivants (AVS) et à l'assurance-invalidité (AI) et du revenu d'insertion au sens de la législation
-sur l'action sociale vaudoise (RI).
-
-Chapitre II
-
-Subsides
-
-Art. 15
-Demande de subside 10, 11
-1
-Le requérant présente sa demande de subside à l'agence d'assurances sociales de sa région de domicile, qui en vérifie
-l'exactitude, l'atteste et l'envoie pour décision de l'OVAM. L'alinéa 2 est réservé.
-2
-Dès leur entrée en force, les décisions d'octroi du RI, respectivement d'octroi de prestations complémentaires à l'AVS et à
-l'AI, valent demande de subside au sens de l'alinéa 1.
-Art. 16
-Primes subsidiables 1
-1
-Seules les primes de l'assurance obligatoire des soins donnent droit à un subside.
-Art. 17
-Prime cantonale de référence et part de prime restant à la charge de l'ayant droit 1
-1
-Le subside est progressif en fonction inverse du revenu déterminant au sens des articles 11 et 12.
-2
-Il est calculé à l'aide d'une formule mathématique dont les paramètres sont fixés par le Conseil d'Etat.
-3
-Le Conseil d'Etat limite le subside à un montant maximum correspondant à une prime cantonale de référence,
-indépendante de la prime exigée par l'assureur. Il fixe le montant de la prime de référence par voie d'arrêté, notamment
-après comparaison des primes facturées dans le canton et de celles présumées pour l'année suivante.
-4
-La différence entre le subside déterminé et la prime effective facturée par l'assureur est à la charge de l'assuré.
-Art. 18
-Catégories particulières de subsides 10
-1
-Les primes des personnes suivantes sont subsidiées jusqu'à concurrence de la prime cantonale de référence prévue à
-l'article 17 :
-a. les bénéficiaires du RI, sous réserve des cas limités au remboursement d'aides ponctuelles ;
-b. les bénéficiaires d'une décision d'octroi d'un subside selon l'article 13, dans la mesure où les circonstances le
-justifient et sur appréciation de l'OVAM ;
-c. les bénéficiaires d'une prise en charge des primes et des participations aux coûts arriérées, dans la mesure où les
-circonstances le justifient et sur appréciation de l'OVAM ;
-d. les bénéficiaires d'un programme cantonal ou de mesures socioprofessionnelles dans la mesure où ils appartiennent
-aux catégories désignées à cet effet annuellement, par voie d'arrêté du Conseil d'Etat.
-
-832.01
-
-L. d'applic. LAMal
-
-2
-
-Les primes des bénéficiaires des prestations complémentaires à l'AVS et à l'AI sont subsidiées jusqu'à concurrence de la
-prime moyenne cantonale fixée par ordonnance du Département fédéral de l'intérieur pour le calcul des prestations
-complémentaires.
-3
-Le règlement Afixe les modalités relatives au subside intégral des primes des personnes visées par les alinéas premier et
-deuxième qui en deviennent bénéficiaires en cours d'année.
-Art. 19
-Primes des assurés bénéficiant d'une part de l'employeur 1
-1
-Pour les assurés dont l'employeur participe au paiement de la prime de l'assurance obligatoire des soins, le subside est
-calculé conformément à l'article 17, sur la part de prime effectivement à la charge de l'assuré.
-Art. 20
-Paiement du subside 1
-1
-Le subside octroyé en faveur des ayants droit est intégralement déduit du montant de la prime personnelle de l'assuré.
-2
-Le subside est payé par l'Etat à l'assureur de l'ayant droit.
-3
-Les assureurs accomplissent gratuitement les tâches qui leur sont dévolues au sens de la présente loi et de son règlement A.
-Art. 21
-Décision et opposition 1, 7, 10
-1
-L'OVAM calcule le revenu déterminant, se prononce sur le principe du droit à un subside et en fixe le montant.
-2
-L'OVAM notifie sa décision à l'assureur, à l'agence d'assurances sociales et à l'assuré.
-2bis
-L'assuré peut former opposition contre la décision auprès de l'OVAM.
-3
-…
-4
-L'opposition n'a pas d'effet suspensif.
-5
-La loi sur la procédure administrative Aest applicable.
-Art. 21a
-Obligation de renseigner 10
-1
-Les bénéficiaires sont tenus de porter immédiatement à la connaissance de l'OVAM toute modification de leur situation
-familiale et/ou de revenu et de fortune susceptible d'influencer leur droit au subside.
-2
-L'OVAM informe les bénéficiaires de cette obligation et des conséquences de son inobservation.
-
-Chapitre III
-
-Recouvrement des primes, franchises et quotes-parts
-
-Art. 22
-Renouvellement périodique
-1
-La décision d'octroi du subside est renouvelée périodiquement selon les modalités fixées par le règlement A.
-Art. 23
-Non-paiement des primes et des participations aux coûts arriérées 1, 10
-1
-L'OVAM peut exiger des assureurs qu'ils lui annoncent sans retard les assurés en demeure pour le paiement de primes ou
-de participations aux coûts échues et à l'encontre desquels la procédure de poursuite va être engagée.
-2
-L'OVAM vérifie l'exactitude des informations relatives aux poursuites et aux actes de défaut de biens qui lui sont
-communiquées par les assureurs, selon les modalités prévues dans le règlement A. Il peut demander à chaque assureur un
-rapport trimestriel sur la situation des assurés débiteurs concernés, dont la teneur est précisée dans le règlement.
-3
-Dans les limites fixées par la législation fédérale, le canton peut reconnaître d'autres titres comme équivalents à un acte de
-défaut de biens, notamment pour les personnes au bénéfice du RI ou des prestations complémentaires AVS/AI. Le
-règlement en donne la liste.
-4
-Sur demande de l'OVAM et lorsque la prise en charge des créances selon l'article 23a, alinéas 1 et 1bis est garantie,
-l'assureur retire les poursuites entreprises à l'encontre des bénéficiaires du RI ou des prestations complémentaires AVS/AI.
-Il en informe l'OVAM sans retard.
-5
-Afin d'éviter tout retard dans le traitement des dossiers, l'assureur veille à transmettre les informations nécessaires à
-l'OVAM dans les meilleurs délais, dans le respect des dispositions de droit fédéral. L'OVAM peut émettre des directives en
-ce sens à l'intention des assureurs.
-Art. 23a
-Prise en charge des créances par le canton 1, 10
-1
-Conformément à la législation fédérale sur l'assurance-maladie, le canton prend forfaitairement en charge les créances
-ayant fait l'objet des annonces requises en matière de poursuites et d'actes de défaut de biens. Les modalités administratives
-des versements du canton aux assureurs sont réglées par voie de directive de l'OVAM.
-1bis
-Demeure réservée la prise en charge complète par le canton des créances des bénéficiaires du RI ou des prestations
-complémentaires AVS/AI. Les modalités administratives de cette prise en charge sont réglées par voie de directive de
-l'OVAM.
-2
-Les créances irrécouvrables remboursées aux assureurs sont imputées sur les subsides au sens de l'article 66 LAMal.
-3
-...
-
-832.01
-
-Assurance-maladie
-
-Art. 23b
-Rétrocession de l'assureur au canton 10
-1
-Conformément à la législation fédérale sur l'assurance-maladie, l'assureur rétrocède au canton 50% du montant recouvré
-de la dette de l'assuré dès le paiement de tout ou partie de celle-ci à l'assureur.
-2
-La sous-traitance du recouvrement des créances est interdite.
-3
-L'OVAM est habilité à conclure avec les assureurs des conventions réglant les rétrocessions, rachats et radiations des
-actes de défaut de biens et des titres équivalents.
-
-TITRE III
-
-FINANCEMENT
-
-Art. 24
-Couverture financière
-1
-Les charges financières qui incombent à l'Etat en vertu de la présente loi sont inscrites à son budget.
-Art. 25
-Participation des communes 2, 3, 8
-1
-La répartition entre l'Etat et les communes des dépenses et des revenus engagés en vertu de la présente loi, à l'exception
-des subsides aux primes de l'assurance obligatoire des soins pour les bénéficiaires des prestations complémentaires de
-l'AVS et de l'AI, s'effectue selon les principes établis dans la loi sur l'organisation et le financement de la politique sociale.
-2
-…
-3
-…
-4
-…
-Art. 26 3
-
-…
-
-Art. 27 3
-
-…
-
-TITRE IV
-
-VOIES DE DROIT ET RESTITUTION
-
-Art. 28
-Recours 1, 6, 10
-1
-Les décisions de l'OVAM peuvent faire l'objet d'un recours au Tribunal cantonal.
-2
-Le recours n'a pas d'effet suspensif.
-Art. 29
-Tribunal cantonal 6
-1
-Le Tribunal cantonal statue sur les recours contre les décisions rendues sur opposition par les assureurs en application de
-l'article 86 LAMal A.
-Art. 30
-Tribunal arbitral des assurances 6
-1
-Le Tribunal arbitral des assurances statue sur les litiges entre assureurs et fournisseurs de prestations en application de
-l'article 89 LAMal A.
-Art. 31
-Restitution des subsides indûment perçus 10
-1
-Les subsides indûment perçus, sur la base d'indications sciemment inexactes de l'assuré ou en violation de la présente loi
-et de son règlement, doivent être restitués à l'Etat.
-2
-Le droit de demander la restitution se prescrit par cinq ans après le paiement. Si le droit de demander restitution naît d'un
-acte punissable, pour lequel la loi pénale prévoit un délai de prescription plus long, ce délai est déterminant.
-3
-Les subsides indûment perçus sont restitués à l'OVAM par l'assuré fautif ou l'assureur fautif.
-Art. 31a
-Prise en compte des réductions des primes déjà versées 10
-1
-Lorsqu'un versement des prestations complémentaires AVS/AI a lieu avec effet rétroactif, l'OVAM tient compte de la
-réduction des primes déjà versée durant cette période.
-Art. 32
-Remise de l'obligation de restituer 1, 10
-1
-Lorsqu'une personne tenue à restituer, ou son représentant légal, a cru de bonne foi avoir le droit de toucher le subside, il
-peut lui être fait remise de l'obligation de restituer tout ou partie de celui-ci, si cette restitution est de nature à la mettre dans
-une situation financière difficile.
-2
-La demande de remise doit être motivée et adressée par écrit à l'OVAM dans les trente jours dès la notification de la
-décision de restituer. La décision de remise est prise par l'OVAM et notifiée à la personne ayant présenté la demande ainsi
-qu'à son assureur.
-Art. 33
-Abrogation
-1
-La loi du 3 mars 1992 sur l'assurance-maladie dans le Canton de Vaud est abrogée.
-Art. 34
-Exécution et entrée en vigueur
-1
-Sous réserve des dispositions constitutionnelles, la présente loi entre en vigueur le 1er janvier 1997.
-
-832.01
-
-L. d'applic. LAMal
-
-Art. 35
-1
-
-Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 27, chiffre 2,
-de la Constitution cantonale et la mettra en vigueur, par voie d'arrêté, conformément à l'article 34 ci-dessus.
-
-TITRE V
-
-DISPOSITIONS TRANSITOIRES DE LA LOI DU 13 DÉCEMBRE 2011
-
-Art. 2
-1
-
-S'agissant des créances arriérées échues lors de l'entrée en vigueur de la présente modification qui entraînent une
-suspension du droit aux prestations, le canton peut prendre en charge les primeset participations aux coûts pour lesquelles
-un acte de défaut de biens ou un titre équivalent a été délivré, ainsi que les intérêts moratoires et frais de poursuite. Les
-modalités relatives à la prise en charge desdites créances sont réglées conventionnellement entre l'OVAM et les assureurs.
-2
-Dans un délai de trois mois à compter de l'entrée en vigueur de la présente modification, les assureurs communiquent à
-l'OVAM, par assuré débiteur concerné par des arriérés de créances relatives à l'assurance obligatoire des soins échues lors
-de l'entrée en vigueur de la présente modification, les données personnelles au sens de la législation fédérale sur
-l'assurance-maladie, ainsi que le montant total des créances.
-
-en vigueur
-Etat au 01.01.2016
-
-Tableau des modifications ( LVLAMal )
-
-832.01
-
-Loi d'application vaudoise de la loi fédérale sur l'assurancemaladie (LVLAMal)
-du 25.06.1996
-
-(RA/FAO 1996 206)
-
-EMPL :
-12.06.1996 pm 1320
-
-1er débat :
-12.06.1996 pm 1450,
-18.06.1996 am 1547, 1555
-
-2ème débat :
-25.06.1996 am 1950, 1954
-
-832.01-01
-
-modif. en
-bloc le 29.05.2001
-
-(RA/FAO 2001 249)
-
-EMPL :
-01.05.2001 pm 161
-
-1er débat :
-01.05.2001 pm 248, 252
-
-2ème débat :
-29.05.2001 pm 874, 875
-
-Art.
-3
-
-Alinéa(s)
-
-En vigueur le
-
-Etat
-Modification
-
-historique
-
-6
-
-2
-
-Modification
-
-historique
-
-6
-
-3
-
-Introduction
-
-historique
-
-11
-
-2,4
-
-Modification
-
-historique
-
-12
-
-1,2
-
-Modification
-
-historique
-
-14
-
-2
-
-Modification
-
-historique
-
-Modification
-
-historique
-
-16
-
-ev le 01.01.1997
-
-(RA/FAO 1996 206)
-
-ev le 01.01.2002
-
-(RA/FAO 2001 249)
-
-17
-
-1-3
-
-Modification
-
-historique
-
-17
-
-4
-
-Introduction
-
-historique
-
-18
-
-1
-
-Modification
-
-historique
-
-18
-
-2,3
-
-Introduction
-
-historique
-
-Modification
-
-historique
-
-19
-20
-
-3
-
-Introduction
-
-historique
-
-21
-
-1
-
-Modification
-
-historique
-
-23
+# Titre I Assurance-maladie sociale
 
-Modification
+## Chapitre I Dispositions générales
 
-historique
+###### Art. 1 But
 
-23a
+<sup>1</sup> La présente loi régit l'application de la loi fédérale sur l'assurance-maladie (LAMal)[^1] . Elle a en particulier pour but de soutenir l'assurance obligatoire des soins pour les assurés de condition économique modeste, en couvrant par des subsides tout ou partie de leurs primes dues aux assureurs reconnus au sens de la LAMal (ci-après: les assureurs).
 
-Introduction
+###### Art. 2 Champ d'application
 
-historique
+<sup>1</sup> En conformité à la LAMal[^1] , sont soumis à la présente loi les personnes domiciliées dans le canton et les ressortissants étrangers assujettis à l'assurance obligatoire des soins ainsi que les assureurs et les fournisseurs de prestations.
 
-28
+###### Art. 2a Autorité compétente[^2]
 
-1
+<sup>1</sup> Le département en charge de la santé et de l'action sociale (ci-après : le département) est l'autorité compétente pour exécuter la loi.
 
-Modification
+<sup>2</sup> Il exerce ses missions par l'intermédiaire du service en charge des assurances sociales auquel est rattaché administrativement l'Office vaudois de l'assurance-maladie (OVAM).
 
-historique
+<sup>3</sup> Le règlement précise les modalités et fixe l'organisation.
 
-32
+## Chapitre II Office vaudois de l'assurance-maladie (OVAM)[^3]
 
-2
+###### Art. 3 Tâches[^4]
 
-Modification
+<sup>1</sup> L'OVAM est chargé du contrôle de l'obligation de s'assurer, en collaboration avec les agences d'assurances sociales, les assureurs, les employeurs, les assurés, les services administratifs cantonaux et communaux, en conformité aux dispositions légales, fédérales et cantonales.
 
-historique
+<sup>2</sup> L'OVAM procède à l'octroi et au paiement des subsides prévus par la présente loi ainsi qu'à la mise en oeuvre de la procédure en cas de non-paiement des primes et des participations aux coûts arriérées dues par des assurés insolvables. A cet effet, les données nécessaires à l'OVAM sont fournies par :
 
-832.01-02
+- a. les assureurs, selon les modalités fixées par le règlement ;
+- b. les autorités compétentes pour l'octroi de prestations complémentaires à l'AVS et à l'AI et du revenu d'insertion au sens de la loi sur l'action sociale vaudoise (LASV)[^5] .
 
-modif. en
-bloc le 05.12.2001
+<sup>3</sup> L'OVAM peut procéder aux investigations utiles aux fins d'établir la soumission à l'obligation d'assurance et le bien-fondé de l'octroi des subsides, ainsi qu'aux vérifications nécessaires en cas de non-paiement des primes et participations aux coûts arriérées. La caisse cantonale de compensation, les services de l'administration cantonale, les services communaux, les employeurs, les assureurs et les assurés sont tenus de collaborer avec l'OVAM, notamment en lui fournissant gratuitement tous les renseignements utiles à l'exécution de ses tâches.
 
-(RA/FAO 2001 789)
+###### Art. 4 …[^6]
 
-ev le 01.01.2002
+###### Art. 5 …[^7]
 
-EMPL :
-27.11.2001 pm 5562
+## Chapitre III Affiliation et données statistiques
 
-1er débat :
-27.11.2001 pm 5690
+###### Art. 6 Affiliation[^8]
 
-2ème débat :
-04.12.2001 pm 5834, 5835
+<sup>1</sup> L'assureur auquel l'assuré est affilié doit spontanément fournir à l'OVAM la preuve de cette affiliation.
 
-3ème débat :
-05.12.2001 pm 6352, 6370,
-6381
+<sup>2</sup> Lorsqu'une personne soumise à l'obligation de s'assurer ne s'affilie pas dans le délai fixé par la LAMal[^1] , l'OVAM y procède d'office selon une répartition équitable entre les assureurs tenant compte, le cas échéant, de l'affiliation des autres membres du ménage ainsi que du montant de la prime. L'affiliation d'office est annulée si elle se révèle injustifiée.
 
-(RA/FAO 2001 789)
+<sup>3</sup> Conformément à la législation fédérale sur l'assurance-maladie, il ne peut y avoir ni double affiliation ni interruption de l'affiliation.
 
-L'art. 2 de cette loi prévoit la disposition transitoire suivante: "En dérogation à l¿article 25, alinéa 1er, les dépenses relatives à l¿application de la
-présente loi, sous déduction des subsides de la Confédération, sont à la charge des communes à raison de quarante pour cent en 2002 et quanrantecinq pour cent en 2003. Par ailleurs, l¿article 25 nouveau n¿entrera en vigueur qu¿après l¿adoption par le Grand Conseil du troisième train de
-mesures EtaCom (transfert de compétences aux communes), d¿ici la ﬁn de l¿année 2003, faute de quoi le solde des dépenses précité restera ﬁxé à
-la quotité prévue pour 2003."
-Art.
-25
+###### Art. 6a Communication des données[^9]
 
-Alinéa(s)
+<sup>1</sup> Sur demande de l'OVAM, les assurances communiquent gratuitement à celui-ci pour l'année en cours les données personnelles au sens de l'article 105 g) de l'Ordonnance fédérale du 27 juin 1995 sur l'assurance-maladie (OAMal)[^10] et celles relatives à la couverture d'assurance LAMal[^1] de leurs assurés vaudois.
 
-En vigueur le
+<sup>2</sup> Les assureurs annoncent d'office à l'OVAM toute modification des données mentionnées à l'alinéa 1 des assurés qui bénéficient d'un subside.
 
-Etat
-Modification
+<sup>3</sup> L'OVAM règle les modalités administratives de cette communication par voie de directive.
 
-historique
+<sup>4</sup> L'OVAM peut transmettre aux autorités d'application de la LASV des données relatives aux personnes bénéficiaires du RI lorsqu'elles sont nécessaires à la vérification de l'évolution de la situation financière et familiale du bénéficiaire au sens de l'article 18, alinéa 1, lettre g LASV[^5] .
 
-832.01-03
+###### Art. 6b Echange de données[^11]
 
-modif. en
-bloc le 24.11.2003
+<sup>1</sup> L'OVAM met en place un dispositif d'échange de données avec les assureurs en matière de subsides aux primes de l'assurance obligatoire des soins et du non-paiement des primes et des participations aux coûts, conformément aux articles 64a, alinéa 8 et 65, alinéa 2 LAMal .
 
-(RA/FAO 2003 776)
+###### Art. 7 Dissolution d'un assureur
 
-ev le 01.01.2005
+<sup>1</sup> En cas de dissolution d'un assureur sans reprise par un autre assureur, si les assurés ne se réaffilient pas dans un délai fixé par le règlement[^12] , le département procédera à leur attribution aux autres assureurs.
 
-EMPL :
-03.11.2003 am 3938
+###### Art. 8 Données statistiques
 
-1er débat :
-11.11.2003 am 4433
+<sup>1</sup> Les assureurs fournissent les données statistiques nécessaires au département selon les modalités fixées par le règlement[^12] .
 
-2ème débat :
-24.11.2003 am 4986
+# Titre II Subsides et non-paiement des arriérés de primes et de participations aux coûts[^13]
 
-Art.
-25
+## Chapitre I Principes généraux
 
-Alinéa(s)
-1
+###### Art. 9 Bénéficiaires[^14]
 
-En vigueur le
+<sup>1</sup> Les assurés de condition économique modeste assujettis à la présente loi au sens de l'article 2 peuvent bénéficier d'un subside pour le paiement de tout ou partie de leurs primes de l'assurance obligatoire des soins.
 
-Etat
-Modification
+<sup>2</sup> Sont considérés comme assurés de condition économique modeste, les personnes dont le revenu est égal ou inférieur au revenu déterminant calculé conformément aux articles 11 et 12.
 
-historique
+<sup>3</sup> N'est notamment pas considérée comme étant de condition économique modeste, toute personne disposant de ressources financières insuffisantes en raison d'un choix délibéré de sa part.
 
-25
+<sup>4</sup> Le règlement[^12] précise les cas dans lesquels les assurés ne peuvent manifestement pas être considérés comme étant de condition économique modeste.
 
-2-4
+###### Art. 10 Information périodique[^15]
 
-Abrogation
+<sup>1</sup> Le Conseil d'Etat, en collaboration avec l'Administration cantonale des impôts, veille à informer périodiquement les personnes susceptibles de bénéficier d'un subside.
 
-historique
+###### Art. 11 Revenu déterminant[^16]
 
-26
+<sup>1</sup> La loi sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises[^17] est applicable en ce qui concerne le calcul du revenu déterminant, la composition de l'unité économique de référence et la hiérarchisation des prestations sociales.
 
-Abrogation
+<sup>2</sup> Le Conseil d'Etat fixe, par voie d'arrêté, le montant à déduire du revenu déterminant pour chaque enfant à charge du requérant, jusqu'à la fin de l'année des 18 ans de l'enfant ou, si celui-ci est en apprentissage ou aux études, au plus tard jusqu'à la fin de l'année de ses 25 ans. Il règle de même la déduction prise en compte en cas de garde partagée.
 
-historique
+<sup>3</sup> …
 
-27
+<sup>4</sup> Le Conseil d'Etat fixe, par voie d'arrêté, la période fiscale de référence prise en compte dans le calcul du revenu déterminant.
 
-Abrogation
+###### Art. 12 Situation économique réelle du requérant[^18]
 
-historique
+<sup>1</sup> Lorsque le calcul fondé sur la situation économique réelle du requérant aboutit à un revenu déterminant qui diffère de 20% ou plus du revenu déterminant au sens de l'article 11, l'OVAM se fonde, pour des motifs d'équité, sur le revenu déterminant fondé sur la situation économique réelle du requérant. Pour l'établir, l'OVAM se base sur une déclaration du requérant sur sa situation économique réelle. A la demande de l'OVAM, l'agence d'assurances sociales vérifie et vise ladite déclaration.
 
-(RA/FAO 2004 852)
+<sup>1bis</sup> Les déductions que l'OVAM peut opérer en vue d'établir le revenu déterminant basé sur la situation économique réelle du requérant sont définies dans le règlement.
 
-832.01-04
+<sup>2</sup> Les apprentis et étudiants, dès le début de leur 19ème année, lorsque leurs parents n'ont pas droit au subside, bénéficient par analogie de la même procédure, qui prend en compte leur situation financière ainsi que celle de leurs parents (art. 277, al. 2 CC ).
 
-modif. en
-bloc le 30.08.2005
+<sup>3</sup> Les étudiants étrangers qui vivent seuls en Suisse, devant disposer des moyens financiers nécessaires au sens de la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr) , n'ont en principe pas droit au subside, sous réserve du cas de rigueur prévu à l'article 13.
 
-(RA/FAO 16.09.2005)
+<sup>4</sup> …
 
-EMPL :
-23.08.2005 pm 2370
+###### Art. 13 Cas de rigueur[^19]
 
-1er débat :
-23.08.2005 pm 2382
+<sup>1</sup> Indépendamment du revenu déterminant, l'OVAM peut accorder un subside pour cas de rigueur, de durée limitée, dans des situations particulièrement pénibles.
 
-2ème débat :
-30.08.2005 am 2600
+<sup>2</sup> La requête doit être motivée et adressée par écrit à l'OVAM, qui communique sa décision à l'assuré ou à son représentant légal ainsi qu'à l'assureur.
 
-Art.
-11
+###### Art. 14 Exclusion du subside par d'autres régimes sociaux[^20]
 
-En vigueur le
+<sup>1</sup> Le subside pour le paiement de tout ou partie des primes de l'assurance obligatoire des soins ainsi que la prise en charge d'arriérés de primes et de participation aux coûts ne sont octroyés qu'au titre de la présente loi, à l'exclusion de tout autre régime d'assurances ou de prestations sociales.
 
-Etat
-Modification
+<sup>2</sup> Demeure réservée la prise en charge des participations aux coûts par les régimes des prestations complémentaires à l'assurance-vieillesse et survivants (AVS) et à l'assurance-invalidité (AI) et du revenu d'insertion au sens de la législation sur l'action sociale vaudoise (RI).
 
-Alinéa(s)
-4
+## Chapitre II Subsides
 
-ev le 01.01.2006
+###### Art. 15 Demande de subside[^21]
 
-(RA/FAO 11.11.2005)
+<sup>1</sup> Le requérant présente sa demande de subside à l'agence d'assurances sociales de sa région de domicile, qui en vérifie l'exactitude, l'atteste et l'envoie pour décision de l'OVAM. L'alinéa 2 est réservé.
 
-historique
+<sup>2</sup> Dès leur entrée en force, les décisions d'octroi du RI, respectivement d'octroi de prestations complémentaires à l'AVS et à l'AI, valent demande de subside au sens de l'alinéa 1.
 
-832.01-05
+###### Art. 16 Primes subsidiables[^22]
 
-modif. en
-bloc le 03.10.2006
+<sup>1</sup> Seules les primes de l'assurance obligatoire des soins donnent droit à un subside.
 
-(RA/FAO 10.11.2006)
+###### Art. 17 Prime cantonale de référence et part de prime restant à la charge de l'ayant droit[^23]
 
-EMPL :
-27.09.2006 am 4185
+<sup>1</sup> Le subside est progressif en fonction inverse du revenu déterminant au sens des articles 11 et 12.
 
-1er débat :
-27.09.2006 am 4302
+<sup>2</sup> Il est calculé à l'aide d'une formule mathématique dont les paramètres sont fixés par le Conseil d'Etat.
 
-2ème débat :
-03.10.2006 am 4424
+<sup>3</sup> Le Conseil d'Etat limite le subside à un montant maximum correspondant à une prime cantonale de référence, indépendante de la prime exigée par l'assureur. Il fixe le montant de la prime de référence par voie d'arrêté, notamment après comparaison des primes facturées dans le canton et de celles présumées pour l'année suivante.
 
-Art.
-4
+<sup>4</sup> La différence entre le subside déterminé et la prime effective facturée par l'assureur est à la charge de l'assuré.
 
-Alinéa(s)
-1
+###### Art. 18 Catégories particulières de subsides[^24]
 
-En vigueur le
+<sup>1</sup> Les primes des personnes suivantes sont subsidiées jusqu'à concurrence de la prime cantonale de référence prévue à l'article 17 :
 
-Etat
-Modification
+- a. les bénéficiaires du RI, sous réserve des cas limités au remboursement d'aides ponctuelles ;
+- b. les bénéficiaires d'une décision d'octroi d'un subside selon l'article 13, dans la mesure où les circonstances le justifient et sur appréciation de l'OVAM ;
+- c. les bénéficiaires d'une prise en charge des primes et des participations aux coûts arriérées, dans la mesure où les circonstances le justifient et sur appréciation de l'OVAM ;
+- d. les bénéficiaires d'un programme cantonal ou de mesures socioprofessionnelles dans la mesure où ils appartiennent aux catégories désignées à cet effet annuellement, par voie d'arrêté du Conseil d'Etat.
 
-historique
+<sup>2</sup> Les primes des bénéficiaires des prestations complémentaires à l'AVS et à l'AI sont subsidiées jusqu'à concurrence de la prime moyenne cantonale fixée par ordonnance du Département fédéral de l'intérieur pour le calcul des prestations complémentaires.
 
-4
+<sup>3</sup> Le règlement[^12] fixe les modalités relatives au subside intégral des primes des personnes visées par les alinéas premier et deuxième qui en deviennent bénéficiaires en cours d'année.
 
-2
+###### Art. 19 Primes des assurés bénéficiant d'une part de l'employeur[^25]
 
-Abrogation
+<sup>1</sup> Pour les assurés dont l'employeur participe au paiement de la prime de l'assurance obligatoire des soins, le subside est calculé conformément à l'article 17, sur la part de prime effectivement à la charge de l'assuré.
 
-historique
+###### Art. 20 Paiement du subside[^26]
 
-Abrogation
+<sup>1</sup> Le subside octroyé en faveur des ayants droit est intégralement déduit du montant de la prime personnelle de l'assuré.
 
-historique
+<sup>2</sup> Le subside est payé par l'Etat à l'assureur de l'ayant droit.
 
-5
+<sup>3</sup> Les assureurs accomplissent gratuitement les tâches qui leur sont dévolues au sens de la présente loi et de son règlement[^12] .
 
-ev le 01.01.2007
+###### Art. 21 Décision et opposition[^27]
 
-832.01-06
+<sup>1</sup> L'OVAM calcule le revenu déterminant, se prononce sur le principe du droit à un subside et en fixe le montant.
 
-modif. en
-bloc le 06.05.2008
+<sup>2</sup> L'OVAM notifie sa décision à l'assureur, à l'agence d'assurances sociales et à l'assuré.
 
-(RA/FAO 20.05.2008)
+<sup>2bis</sup> L'assuré peut former opposition contre la décision auprès de l'OVAM.
 
-EMPL :
-Législature 2007-2012,
-TOME 4 Conseil d'Etat 217
+<sup>3</sup> …
 
-1er débat :
-TOME 4 Grand Conseil 497
+<sup>4</sup> L'opposition n'a pas d'effet suspensif.
 
-2ème débat :
-TOME 5 Grand Conseil 17
+<sup>5</sup> La loi sur la procédure administrative[^28] est applicable.
 
-Art.
-28
+###### Art. 21a Obligation de renseigner[^29]
 
-En vigueur le
-01.01.2009
+<sup>1</sup> Les bénéficiaires sont tenus de porter immédiatement à la connaissance de l'OVAM toute modification de leur situation familiale et/ou de revenu et de fortune susceptible d'influencer leur droit au subside.
 
-Etat
-Modification
+<sup>2</sup> L'OVAM informe les bénéficiaires de cette obligation et des conséquences de son inobservation.
 
-historique
+## Chapitre III Recouvrement des primes, franchises et quotes-parts
 
-29
+###### Art. 22 Renouvellement périodique
 
-01.01.2009
+<sup>1</sup> La décision d'octroi du subside est renouvelée périodiquement selon les modalités fixées par le règlement[^12] .
 
-Modification
+###### Art. 23 Non-paiement des primes et des participations aux coûts arriérées[^30]
 
-historique
+<sup>1</sup> L'OVAM peut exiger des assureurs qu'ils lui annoncent sans retard les assurés en demeure pour le paiement de primes ou de participations aux coûts échues et à l'encontre desquels la procédure de poursuite va être engagée.
 
-30
+<sup>2</sup> L'OVAM vérifie l'exactitude des informations relatives aux poursuites et aux actes de défaut de biens qui lui sont communiquées par les assureurs, selon les modalités prévues dans le règlement[^12] . Il peut demander à chaque assureur un rapport trimestriel sur la situation des assurés débiteurs concernés, dont la teneur est précisée dans le règlement.
 
-01.01.2009
+<sup>3</sup> Dans les limites fixées par la législation fédérale, le canton peut reconnaître d'autres titres comme équivalents à un acte de défaut de biens, notamment pour les personnes au bénéfice du RI ou des prestations complémentaires AVS/AI. Le règlement en donne la liste.
 
-Modification
+<sup>4</sup> Sur demande de l'OVAM et lorsque la prise en charge des créances selon l'article 23a, alinéas 1 et 1bis est garantie, l'assureur retire les poursuites entreprises à l'encontre des bénéficiaires du RI ou des prestations complémentaires AVS/AI. Il en informe l'OVAM sans retard.
 
-historique
+<sup>5</sup> Afin d'éviter tout retard dans le traitement des dossiers, l'assureur veille à transmettre les informations nécessaires à l'OVAM dans les meilleurs délais, dans le respect des dispositions de droit fédéral. L'OVAM peut émettre des directives en ce sens à l'intention des assureurs.
 
-832.01-07
+###### Art. 23a Prise en charge des créances par le canton[^31]
 
-modif. en
-bloc le 28.10.2008
+<sup>1</sup> Conformément à la législation fédérale sur l'assurance-maladie, le canton prend forfaitairement en charge les créances ayant fait l'objet des annonces requises en matière de poursuites et d'actes de défaut de biens. Les modalités administratives des versements du canton aux assureurs sont réglées par voie de directive de l'OVAM.
 
-(RA/FAO 11.11.2008)
+<sup>1bis</sup> Demeure réservée la prise en charge complète par le canton des créances des bénéficiaires du RI ou des prestations complémentaires AVS/AI.
 
-EMPL :
-Législature 2007-2012,
-TOME 6 Conseil d'Etat 368
+<sup>1ter</sup> Les autorités d'application de la loi du 2 décembre 2003 sur l'action sociale vaudoise[^5] prennent en charge les créances en cas de non-paiement des primes et des participations aux coûts arriérées dues par des bénéficiaires du RI, selon les modalités fixées dans le règlement[^12] .
 
-1er débat :
-TOME 6 Grand Conseil 356
+<sup>1quater</sup> Les modalités administratives de la prise en charge des créances au sens des alinéas 1 bis et 1 ter sont réglées par voie de directive de l'OVAM.
 
-2ème débat :
-TOME 6 Grand Conseil 499
+<sup>2</sup> Les créances irrécouvrables remboursées aux assureurs sont imputées sur les subsides au sens de l'article 66 LAMal.
 
-Alinéa(s)
-1
+<sup>3</sup> ...
 
-ev le 31.12.2008
+###### Art. 23b Rétrocession de l'assureur au canton[^32]
 
-(RA/FAO 16.01.2007)
+<sup>1</sup> Conformément à la législation fédérale sur l'assurance-maladie, l'assureur rétrocède au canton 50% du montant recouvré de la dette de l'assuré dès le paiement de tout ou partie de celle-ci à l'assureur.
 
-(RA/FAO 12.09.2008)
-Actes liés
+<sup>2</sup> La sous-traitance du recouvrement des créances est interdite.
 
-ev le 01.01.2009
+<sup>3</sup> L'OVAM est habilité à conclure avec les assureurs des conventions réglant les rétrocessions, rachats et radiations des actes de défaut de biens et des titres équivalents.
 
-(RA/FAO 30.12.2008)
-Actes liés
+# Titre III Financement
 
-Les modiﬁcations 6 et 7 entrent en vigueur au 1er janvier 2009. Cependant, en raison d'un bug informatique, des dates d'entrée en vigueur diﬀérentes
-sont mentionnées.
-Art.
-21
+###### Art. 24 Couverture financière
 
-Alinéa(s)
-2
+<sup>1</sup> Les charges financières qui incombent à l'Etat en vertu de la présente loi sont inscrites à son budget.
 
-21
-21
+###### Art. 25 Participation des communes[^33]
 
-Etat
-Modification
+<sup>1</sup> La répartition entre l'Etat et les communes des dépenses et des revenus engagés en vertu de la présente loi, à l'exception des subsides aux primes de l'assurance obligatoire des soins pour les bénéficiaires des prestations complémentaires de l'AVS et de l'AI, s'effectue selon les principes établis dans la loi sur l'organisation et le financement de la politique sociale.
 
-historique
+<sup>2</sup> …
 
-2bis,5
+<sup>3</sup> …
 
-Introduction
+<sup>4</sup> …
 
-historique
+###### Art. 26 …[^34]
 
-3
+###### Art. 27 …[^35]
 
-Abrogation
+# Titre IV Voies de droit et restitution
 
-historique
+###### Art. 28 Recours[^36]
 
-832.01-08
+<sup>1</sup> Les décisions de l'OVAM peuvent faire l'objet d'un recours au Tribunal cantonal.
 
-En vigueur le
+<sup>2</sup> Le recours n'a pas d'effet suspensif.
 
-modif. en
-bloc le 15.06.2010
+###### Art. 29 Tribunal cantonal[^37]
 
-(RA/FAO 22.06.2010)
+<sup>1</sup> Le Tribunal cantonal statue sur les recours contre les décisions rendues sur opposition par les assureurs en application de l'article 86 LAMal[^1] .
 
-ev le 01.01.2011
+###### Art. 30 Tribunal arbitral des assurances[^38]
 
-(RA/FAO 17.08.2010)
-Actes liés
+<sup>1</sup> Le Tribunal arbitral des assurances statue sur les litiges entre assureurs et fournisseurs de prestations en application de l'article 89 LAMal[^1] .
 
-Art.
-25
+###### Art. 31 Restitution des subsides indûment perçus[^39]
 
-Alinéa(s)
-1
+<sup>1</sup> Les subsides indûment perçus, sur la base d'indications sciemment inexactes de l'assuré ou en violation de la présente loi et de son règlement, doivent être restitués à l'Etat.
 
-832.01-09
+<sup>2</sup> Le droit de demander la restitution se prescrit par cinq ans après le paiement. Si le droit de demander restitution naît d'un acte punissable, pour lequel la loi pénale prévoit un délai de prescription plus long, ce délai est déterminant.
 
-En vigueur le
+<sup>3</sup> Les subsides indûment perçus sont restitués à l'OVAM par l'assuré fautif ou l'assureur fautif.
 
-modif. en
-bloc le 09.11.2010
+###### Art. 31a Prise en compte des réductions des primes déjà versées[^40]
 
-Etat
-Modification
+<sup>1</sup> Lorsqu'un versement des prestations complémentaires AVS/AI a lieu avec effet rétroactif, l'OVAM tient compte de la réduction des primes déjà versée durant cette période.
 
-(RA/FAO 23.11.2010)
+###### Art. 32 Remise de l'obligation de restituer[^41]
 
-historique
+<sup>1</sup> Lorsqu'une personne tenue à restituer, ou son représentant légal, a cru de bonne foi avoir le droit de toucher le subside, il peut lui être fait remise de l'obligation de restituer tout ou partie de celui-ci, si cette restitution est de nature à la mettre dans une situation financière difficile.
 
-ev le 01.01.2013
+<sup>2</sup> La demande de remise doit être motivée et adressée par écrit à l'OVAM dans les trente jours dès la notification de la décision de restituer. La décision de remise est prise par l'OVAM et notifiée à la personne ayant présenté la demande ainsi qu'à son assureur.
 
-(RA/FAO 19.06.2012)
-Actes liés
+###### Art. 32a Dispositions transitoires de la loi du 13.12.2011
 
-Art.
-11
+<sup>1</sup> S'agissant des créances arriérées échues lors de l'entrée en vigueur de la présente modification qui entraînent une suspension du droit aux prestations, le canton peut prendre en charge les primeset participations aux coûts pour lesquelles un acte de défaut de biens ou un titre équivalent a été délivré, ainsi que les intérêts moratoires et frais de poursuite. Les modalités relatives à la prise en charge desdites créances sont réglées conventionnellement entre l'OVAM et les assureurs.
 
-Alinéa(s)
-1,4
+<sup>2</sup> Dans un délai de trois mois à compter de l'entrée en vigueur de la présente modification, les assureurs communiquent à l'OVAM, par assuré débiteur concerné par des arriérés de créances relatives à l'assurance obligatoire des soins échues lors de l'entrée en vigueur de la présente modification, les données personnelles au sens de la législation fédérale sur l'assurance-maladie, ainsi que le montant total des créances.
 
-11
-12
+###### Art. 32b Dispositions transitoires de la loi du 14.12.2016
 
-832.01-10
+<sup>1</sup> Les paramètres d'octroi pour le calcul des subsides aux primes de l'assurance-maladie obligatoire, fixés par le Conseil d'Etat en application de l'article 17, alinéa 2 de la loi, applicables au 1er janvier 2017, restent en vigueur jusqu'au 31 décembre 2018. L'alinéa 2 est réservé.
 
-En vigueur le
+<sup>2</sup> Le Conseil d'Etat peut modifier les paramètres d'octroi au sens de l'alinéa précédent par voie d'arrêté prenant effet au 1er janvier 2018 en vue d'une augmentation du subside applicable aux personnes suivantes :
 
-Etat
-Modification
+- 1. Les bénéficiaires de l'une des catégories particulières de subside de l'article 18, alinéas 1 et 2 de la loi ;
+- 2. Les membres d'une unité économique de référence pour laquelle le montant des primes de l'assurance obligatoire des soins, après déduction des subsides octroyés au titre des articles 11 à 13 de la loi, représente un pourcentage de leur revenu déterminant unifié au sens de l'article 6 LHPS (taux d'effort) supérieur à une quotité fixée par le Conseil d'Etat. Cette dernière ne peut être inférieure à 10%.
 
-historique
+###### Art. 33 Abrogation
 
-3
+<sup>1</sup> La loi du 3 mars 1992 sur l'assurance-maladie dans le Canton de Vaud est abrogée.
 
-Abrogation
+###### Art. 34 Exécution et entrée en vigueur
 
-historique
+<sup>1</sup> Sous réserve des dispositions constitutionnelles, la présente loi entre en vigueur le 1er janvier 1997.
 
-4
+###### Art. 35
 
-Abrogation
+<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 27, chiffre 2, de la Constitution cantonale et la mettra en vigueur, par voie d'arrêté, conformément à l'article 34 ci-dessus.
 
-historique
-
-modif. en
-bloc le 13.12.2011
-
-(RA/FAO 23.12.2011)
-
-ev le 01.01.2012
-
-(RA/FAO 14.02.2012)
-Actes liés
-
-Art.
-T1, C2
-
-Alinéa(s)
-
-En vigueur le
-
-Etat
-Modification
-
-historique
-
-T2
-
-Modification
-
-historique
-
-3
-
-Modification
-
-historique
-
-4
-
-Modification
-
-historique
-
-6
-
-Modification
-
-historique
-
-6a
-
-Introduction
-
-historique
-
-9
-
-4
-
-Introduction
-
-historique
-
-10
-
-1
-
-Modification
-
-historique
-
-11
-
-2,4
-
-Modification
-
-historique
-
-12
-
-t,1,3,4
-
-Modification
-
-historique
-
-12
-
-1bis
-
-Introduction
-
-historique
-
-Modification
-
-historique
-
-13
-14
-
-2
-
-Modification
-
-historique
-
-15
-
-1
-
-Modification
-
-historique
-
-18
-
-t,1,2
-
-Modification
-
-historique
-
-21
-
-1-2bis
-
-Modification
-
-historique
-
-Introduction
-
-historique
-
-21a
-23
-
-1-2
-
-Modification
-
-historique
-
-23
-
-3-5
-
-Introduction
-
-historique
-
-23a
-
-t,1,2
-
-Modification
-
-historique
-
-23a
-
-1bis
-
-Introduction
-
-historique
-
-23a
-
-3
-
-Abrogation
-
-historique
-
-Introduction
-
-historique
-
-23b
-28
-
-1
-
-Modification
-
-historique
-
-31
-
-1,3
-
-Modification
-
-historique
-
-Introduction
-
-historique
-
-Modification
-
-historique
-
-31a
-32
-
-2
-
-832.01-11
-
-modif. en
-bloc le 08.12.2015
-
-(RA/FAO 15.12.2015)
-
-ev le 01.01.2016
-
-(RA/FAO 08.03.2016)
-Actes liés
-
-Art.
-3
-
-Alinéa(s)
-2
-
-6a
-
-4
-
-En vigueur le
-
-6b
-
-Etat
-Modification
-
-historique
-
-Introduction
-
-historique
-
-Introduction
-
-historique
-
-15
-
-1
-
-Modification
-
-historique
-
-15
-
-2
-
-Introduction
-
-historique
-
-832.01-12
-
-modif. en
-bloc le 07.06.2016
-
-(RA/FAO 14.06.2016)
-
-ev le 01.01.2017
-
-(RA/FAO 06.09.2016)
-Actes liés
-
-Art.
-2a
-
-Alinéa(s)
-
-4
-
-En vigueur le
-
-Etat
-Introduction
-
-historique
-
-Abrogation
-
-historique
-
-23a
-
-1bis
-
-Modification
-
-historique
-
-23a
-
-1ter, 1quater
-
-Introduction
-
-historique
-
-Tableau des commentaires (LVLAMal)
-
-832.01
-
-en vigueur
-
-lien vers acte en vigueur
-
-Loi d'application vaudoise de la loi fédérale sur l'assurance-maladie (LVLAMal)
-du 25.06.1996
-
-Préambule
-Comm. A : Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
-
-Art. 1
-
-lien vers article
-
-Comm. A : Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
-
-Art. 2
-
-lien vers article
-
-Comm. A : Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
-
-Art. 3
-
-lien vers article
-
-Comm. A : Loi du 02.12.2003 sur l'action sociale vaudoise (RSV 850.051)
-Comm. A : Règlement du 18.09.1996 concernant la loi du 25.06.1996 d'application vaudoise de la loi
-fédérale sur l'assurance-maladie (RSV 832.01.1)
-
-Art. 3
-
-lien vers article
-
-Comm. A : Loi du 02.12.2003 sur l'action sociale vaudoise (RSV 850.051)
-Comm. A : Règlement du 18.09.1996 concernant la loi du 25.06.1996 d'application vaudoise de la loi
-fédérale sur l'assurance-maladie (RSV 832.01.1)
-
-Art. 4
-
-lien vers article
-
-Comm. A : Département de la santé et de l'action sociale
-Comm. B : Règlement du 18.09.1996 concernant la loi du 25.06.1996 d'application vaudoise de la loi
-fédérale sur l'assurance-maladie (RSV 832.01.1)
-
-Art. 4
-
-lien vers article
-
-Comm. A : Département de la santé et de l'action sociale
-Comm. B : Règlement du 18.09.1996 concernant la loi du 25.06.1996 d'application vaudoise de la loi
-fédérale sur l'assurance-maladie (RSV 832.01.1)
-
-Art. 5
-
-lien vers article
-
-Comm. A : Règlement du 18.09.1996 concernant la loi du 25.06.1996 d'application vaudoise de la loi
-fédérale sur l'assurance-maladie (RSV 832.01.1)
-
-Art. 5
-
-lien vers article
-
-Comm. A : Règlement du 18.09.1996 concernant la loi du 25.06.1996 d'application vaudoise de la loi
-fédérale sur l'assurance-maladie (RSV 832.01.1)
-
-Art. 6
-
-lien vers article
-
-Comm. A : Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
-
-Art. 6a
-
-lien vers article
-
-Comm. A : Ordonnance du 27.06.1995 sur l'assurance-maladie (RS 832.102)
-Comm. B : Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
-Comm. C : Loi du 02.12.2003 sur l'action sociale vaudoise (RSV 850.051)
-
-Art. 6b
-
-lien vers article
-
-Comm. A : Actuellement loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
-
-Art. 7
-
-lien vers article
-
-Comm. A : Règlement du 18.09.1996 concernant la loi du 25.06.1996 d'application vaudoise de la loi
-fédérale sur l'assurance-maladie (RSV 832.01.1)
-
-Art. 8
-
-lien vers article
-
-Comm. A : Règlement du 18.09.1996 concernant la loi du 25.06.1996 d'application vaudoise de la loi
-fédérale sur l'assurance-maladie (RSV 832.01.1)
-
-Art. 9
-
-lien vers article
-
-Comm. A : Règlement du 18.09.1996 concernant la loi du 25.06.1996 d'application vaudoise de la loi
-fédérale sur l'assurance-maladie (RSV 832.01.1)
-
-Art. 11
-
-lien vers article
-
-Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux (RSV 642.11)
-Comm. A : Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et
-d'aide à la formation et au logement cantonales vaudoises (RSV 850.03)
-
-Art. 11
-
-lien vers article
-
-Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux (RSV 642.11)
-Comm. A : Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et
-d'aide à la formation et au logement cantonales vaudoises (RSV 850.03)
-
-Art. 12
-
-lien vers article
-
-Comm. A : Code civil suisse du 10.12.1907 (RS 210)
-Comm. B : Loi fédérale du 16.12.2005 sur les étrangers (RS 142.20)
-Comm. C : Loi du 04.07.2000 sur les impôts directs cantonaux (RSV 642.11)
-
-Art. 12
-
-lien vers article
-
-Comm. A : Code civil suisse du 10.12.1907 (RS 210)
-Comm. B : Loi fédérale du 16.12.2005 sur les étrangers (RS 142.20)
-Comm. C : Loi du 04.07.2000 sur les impôts directs cantonaux (RSV 642.11)
-
-Art. 18
-
-lien vers article
-
-Comm. A : Règlement du 18.09.1996 concernant la loi du 25.06.1996 d'application vaudoise de la loi
-fédérale sur l'assurance-maladie (RSV 832.01.1)
-
-Art. 18
-
-lien vers article
-
-Comm. A : Règlement du 18.09.1996 concernant la loi du 25.06.1996 d'application vaudoise de la loi
-fédérale sur l'assurance-maladie (RSV 832.01.1)
-
-Art. 20
-
-lien vers article
-
-Comm. A : Règlement du 18.09.1996 concernant la loi du 25.06.1996 d'application vaudoise de la loi
-fédérale sur l'assurance-maladie (RSV 832.01.1)
-
-Art. 20
-
-lien vers article
-
-Comm. A : Règlement du 18.09.1996 concernant la loi du 25.06.1996 d'application vaudoise de la loi
-fédérale sur l'assurance-maladie (RSV 832.01.1)
-
-Art. 21
-
-lien vers article
-
-Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
-
-Art. 21
-
-lien vers article
-
-Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
-
-Art. 22
-
-lien vers article
-
-Comm. A : Règlement du 18.09.1996 concernant la loi du 25.06.1996 d'application vaudoise de la loi
-fédérale sur l'assurance-maladie (RSV 832.01.1)
-
-Art. 22
-
-lien vers article
-
-Comm. A : Règlement du 18.09.1996 concernant la loi du 25.06.1996 d'application vaudoise de la loi
-fédérale sur l'assurance-maladie (RSV 832.01.1)
-
-Art. 23
-
-lien vers article
-
-Comm. A : Règlement du 18.09.1996 concernant la loi du 25.06.1996 d'application vaudoise de la loi
-fédérale sur l'assurance-maladie (RSV 832.01.1)
-
-Art. 23
-
-lien vers article
-
-Comm. A : Règlement du 18.09.1996 concernant la loi du 25.06.1996 d'application vaudoise de la loi
-fédérale sur l'assurance-maladie (RSV 832.01.1)
-
-Art. 25
-
-lien vers article
-
-Comm. A : Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale ( RSV 850.01)
-
-Art. 29
-
-lien vers article
-
-Comm. A : Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
-
-Art. 30
-
-lien vers article
-
-Comm. A : Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+[^1]: Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+[^2]: Historique: Modif. 13 du 07.06.2016 (Introduction Art. 2a; entrée en vigueur au 01.01.2017) / Modif. 15 du 11.12.2019 (Introduction Al. 2bis,2ter; entrée en vigueur au 01.03.2020) / Modif. 18 du 29.09.2026 (Modification Al. 2,2bis,2ter; entrée en vigueur au 01.01.2027; Introduction Art. 4b; entrée en vigueur au 01.01.2027; Introduction Art. 5a; entrée en vigueur au 01.01.2027; Introduction Art. 5b; entrée en vigueur au 01.01.2027; Introduction Art. 5c; entrée en vigueur au 01.01.2027; Introduction Art. 9, Al. 5; entrée en vigueur au 01.01.2027; Introduction Art. 11, Al. 5; entrée en vigueur au 01.01.2027; Introduction Art. 12a; entrée en vigueur au 01.01.2027; Introduction Art. 17, Al. 5; entrée en vigueur au 01.01.2027; Introduction Art. 21b, Al. 2, a-b; entrée en vigueur au 01.01.2027; Introduction Art. 23a, Al. 4; entrée en vigueur au 01.01.2027)
+[^3]: Historique: Modif. 10 du 13.12.2011 (Modification ; entrée en vigueur au 01.01.2012)
+[^4]: Historique: Modif. 1 du 29.05.2001 (Modification Art. 3; entrée en vigueur au 01.01.2002) / Modif. 10 du 13.12.2011 (Modification Art. 3; entrée en vigueur au 01.01.2012) / Modif. 12 du 08.12.2015 (Modification Al. 2; entrée en vigueur au 01.01.2016) / Modif. 18 du 29.09.2026 (Modification Al. 1; entrée en vigueur au 01.01.2027; Abrogation Al. 2-3; entrée en vigueur au 01.01.2027; Introduction Art. 4b; entrée en vigueur au 01.01.2027; Introduction Art. 5a; entrée en vigueur au 01.01.2027; Introduction Art. 5b; entrée en vigueur au 01.01.2027; Introduction Art. 5c; entrée en vigueur au 01.01.2027; Introduction Art. 9, Al. 5; entrée en vigueur au 01.01.2027; Introduction Art. 11, Al. 5; entrée en vigueur au 01.01.2027; Introduction Art. 12a; entrée en vigueur au 01.01.2027; Introduction Art. 17, Al. 5; entrée en vigueur au 01.01.2027; Introduction Art. 21b, Al. 2, a-b; entrée en vigueur au 01.01.2027; Introduction Art. 23a, Al. 4; entrée en vigueur au 01.01.2027)
+[^5]: Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
+[^6]: Historique: Modif. 5 du 03.10.2006 (Modification Al. 1; entrée en vigueur au 01.01.2007; Abrogation Al. 2; entrée en vigueur au 01.01.2007) / Modif. 10 du 13.12.2011 (Modification Art. 4; entrée en vigueur au 01.01.2012) / Modif. 13 du 07.06.2016 (Abrogation Art. 4; entrée en vigueur au 01.01.2017)
+[^7]: Historique: Modif. 5 du 03.10.2006 (Abrogation Art. 5; entrée en vigueur au 01.01.2007)
+[^8]: Historique: Modif. 1 du 29.05.2001 (Modification Al. 2; entrée en vigueur au 01.01.2002; Introduction Al. 3; entrée en vigueur au 01.01.2002) / Modif. 10 du 13.12.2011 (Modification Art. 6; entrée en vigueur au 01.01.2012)
+[^9]: Historique: Modif. 10 du 13.12.2011 (Introduction Art. 6a; entrée en vigueur au 01.01.2012) / Modif. 12 du 08.12.2015 (Introduction Al. 4; entrée en vigueur au 01.01.2016)
+[^10]: Ordonnance du 27.06.1995 sur l'assurance-maladie (RS 832.102)
+[^11]: Historique: Modif. 12 du 08.12.2015 (Introduction Art. 6b; entrée en vigueur au 01.01.2016)
+[^12]: Règlement du 18.09.1996 concernant la loi du 25.06.1996 d'application vaudoise de la loi fédérale sur l'assurance-maladie (BLV 832.01.1)
+[^13]: Historique: Modif. 10 du 13.12.2011 (Modification ; entrée en vigueur au 01.01.2012)
+[^14]: Historique: Modif. 10 du 13.12.2011 (Introduction Al. 4; entrée en vigueur au 01.01.2012) / Modif. 11 du 29.09.2015 (Introduction Art. 4a; entrée en vigueur au 01.01.2019; Modification Al. 2; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 1quater,1ter; entrée en vigueur au 01.01.2019; Introduction Art. 14a; entrée en vigueur au 01.01.2019; Introduction Art. 14b; entrée en vigueur au 01.01.2019; Introduction Art. 15, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 16, Al. 2; entrée en vigueur au 01.01.2019; Introduction Art. 17a; entrée en vigueur au 01.01.2019; Introduction Art. 17b; entrée en vigueur au 01.01.2019; Introduction Art. 17c; entrée en vigueur au 01.01.2019; Introduction Art. 18, Al. 1, e; entrée en vigueur au 01.01.2019; Introduction Art. 18a; entrée en vigueur au 01.01.2019; Introduction Art. 23c; entrée en vigueur au 01.01.2019; Introduction Art. 28, Al. 1bis,3; entrée en vigueur au 01.01.2019) / Modif. 18 du 29.09.2026 (Introduction Art. 4b; entrée en vigueur au 01.01.2027; Introduction Art. 5a; entrée en vigueur au 01.01.2027; Introduction Art. 5b; entrée en vigueur au 01.01.2027; Introduction Art. 5c; entrée en vigueur au 01.01.2027; Modification Al. 2; entrée en vigueur au 01.01.2027; Introduction Al. 5; entrée en vigueur au 01.01.2027; Introduction Art. 11, Al. 5; entrée en vigueur au 01.01.2027; Introduction Art. 12a; entrée en vigueur au 01.01.2027; Introduction Art. 17, Al. 5; entrée en vigueur au 01.01.2027; Introduction Art. 21b, Al. 2, a-b; entrée en vigueur au 01.01.2027; Introduction Art. 23a, Al. 4; entrée en vigueur au 01.01.2027)
+[^15]: Historique: Modif. 10 du 13.12.2011 (Modification Al. 1; entrée en vigueur au 01.01.2012)
+[^16]: Historique: Modif. 1 du 29.05.2001 (Modification Al. 2,4; entrée en vigueur au 01.01.2002) / Modif. 4 du 30.08.2005 (Modification Al. 4; entrée en vigueur au 01.01.2006) / Modif. 9 du 09.11.2010 (Modification Al. 1,4; entrée en vigueur au 01.01.2013; Abrogation Al. 3; entrée en vigueur au 01.01.2013) / Modif. 10 du 13.12.2011 (Modification Al. 2,4; entrée en vigueur au 01.01.2012) / Modif. 14 du 14.12.2016 (Modification Al. 2; entrée en vigueur au 01.01.2017) / Modif. 18 du 29.09.2026 (Introduction Art. 4b; entrée en vigueur au 01.01.2027; Introduction Art. 5a; entrée en vigueur au 01.01.2027; Introduction Art. 5b; entrée en vigueur au 01.01.2027; Introduction Art. 5c; entrée en vigueur au 01.01.2027; Introduction Art. 9, Al. 5; entrée en vigueur au 01.01.2027; Modification Al. 1; entrée en vigueur au 01.01.2027; Abrogation Al. 4; entrée en vigueur au 01.01.2027; Introduction Al. 5; entrée en vigueur au 01.01.2027; Introduction Art. 12a; entrée en vigueur au 01.01.2027; Introduction Art. 17, Al. 5; entrée en vigueur au 01.01.2027; Introduction Art. 21b, Al. 2, a-b; entrée en vigueur au 01.01.2027; Introduction Art. 23a, Al. 4; entrée en vigueur au 01.01.2027)
+[^17]: Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
+[^18]: Historique: Modif. 1 du 29.05.2001 (Modification Al. 1,2; entrée en vigueur au 01.01.2002) / Modif. 9 du 09.11.2010 (Abrogation Al. 4; entrée en vigueur au 01.01.2013) / Modif. 10 du 13.12.2011 (Modification Al. t,1,3,4; entrée en vigueur au 01.01.2012; Introduction Al. 1bis; entrée en vigueur au 01.01.2012) / Modif. 11 du 29.09.2015 (Introduction Art. 4a; entrée en vigueur au 01.01.2019; Introduction Al. 1quater,1ter; entrée en vigueur au 01.01.2019; Modification Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 14a; entrée en vigueur au 01.01.2019; Introduction Art. 14b; entrée en vigueur au 01.01.2019; Introduction Art. 15, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 16, Al. 2; entrée en vigueur au 01.01.2019; Introduction Art. 17a; entrée en vigueur au 01.01.2019; Introduction Art. 17b; entrée en vigueur au 01.01.2019; Introduction Art. 17c; entrée en vigueur au 01.01.2019; Introduction Art. 18, Al. 1, e; entrée en vigueur au 01.01.2019; Introduction Art. 18a; entrée en vigueur au 01.01.2019; Introduction Art. 23c; entrée en vigueur au 01.01.2019; Introduction Art. 28, Al. 1bis,3; entrée en vigueur au 01.01.2019) / Modif. 18 du 29.09.2026 (Introduction Art. 4b; entrée en vigueur au 01.01.2027; Introduction Art. 5a; entrée en vigueur au 01.01.2027; Introduction Art. 5b; entrée en vigueur au 01.01.2027; Introduction Art. 5c; entrée en vigueur au 01.01.2027; Introduction Art. 9, Al. 5; entrée en vigueur au 01.01.2027; Introduction Art. 11, Al. 5; entrée en vigueur au 01.01.2027; Abrogation tArt; entrée en vigueur au 01.01.2027; Abrogation Al. 1,1bis,1quater,1ter,2,3; entrée en vigueur au 01.01.2027; Introduction Art. 12a; entrée en vigueur au 01.01.2027; Introduction Art. 17, Al. 5; entrée en vigueur au 01.01.2027; Introduction Art. 21b, Al. 2, a-b; entrée en vigueur au 01.01.2027; Introduction Art. 23a, Al. 4; entrée en vigueur au 01.01.2027)
+[^19]: Historique: Modif. 10 du 13.12.2011 (Modification Art. 13; entrée en vigueur au 01.01.2012)
+[^20]: Historique: Modif. 1 du 29.05.2001 (Modification Al. 2; entrée en vigueur au 01.01.2002) / Modif. 10 du 13.12.2011 (Modification Al. 2; entrée en vigueur au 01.01.2012) / Modif. 18 du 29.09.2026 (Introduction Art. 4b; entrée en vigueur au 01.01.2027; Introduction Art. 5a; entrée en vigueur au 01.01.2027; Introduction Art. 5b; entrée en vigueur au 01.01.2027; Introduction Art. 5c; entrée en vigueur au 01.01.2027; Introduction Art. 9, Al. 5; entrée en vigueur au 01.01.2027; Introduction Art. 11, Al. 5; entrée en vigueur au 01.01.2027; Introduction Art. 12a; entrée en vigueur au 01.01.2027; Modification Al. 2; entrée en vigueur au 01.01.2027; Introduction Art. 17, Al. 5; entrée en vigueur au 01.01.2027; Introduction Art. 21b, Al. 2, a-b; entrée en vigueur au 01.01.2027; Introduction Art. 23a, Al. 4; entrée en vigueur au 01.01.2027)
+[^21]: Historique: Modif. 10 du 13.12.2011 (Modification Al. 1; entrée en vigueur au 01.01.2012) / Modif. 12 du 08.12.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016; Introduction Al. 2; entrée en vigueur au 01.01.2016) / Modif. 11 du 29.09.2015 (Introduction Art. 4a; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 1quater,1ter; entrée en vigueur au 01.01.2019; Introduction Art. 14a; entrée en vigueur au 01.01.2019; Introduction Art. 14b; entrée en vigueur au 01.01.2019; Modification Al. 1-2; entrée en vigueur au 01.01.2019; Introduction Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 16, Al. 2; entrée en vigueur au 01.01.2019; Introduction Art. 17a; entrée en vigueur au 01.01.2019; Introduction Art. 17b; entrée en vigueur au 01.01.2019; Introduction Art. 17c; entrée en vigueur au 01.01.2019; Introduction Art. 18, Al. 1, e; entrée en vigueur au 01.01.2019; Introduction Art. 18a; entrée en vigueur au 01.01.2019; Introduction Art. 23c; entrée en vigueur au 01.01.2019; Introduction Art. 28, Al. 1bis,3; entrée en vigueur au 01.01.2019) / Modif. 18 du 29.09.2026 (Introduction Art. 4b; entrée en vigueur au 01.01.2027; Introduction Art. 5a; entrée en vigueur au 01.01.2027; Introduction Art. 5b; entrée en vigueur au 01.01.2027; Introduction Art. 5c; entrée en vigueur au 01.01.2027; Introduction Art. 9, Al. 5; entrée en vigueur au 01.01.2027; Introduction Art. 11, Al. 5; entrée en vigueur au 01.01.2027; Introduction Art. 12a; entrée en vigueur au 01.01.2027; Modification Al. 1-3; entrée en vigueur au 01.01.2027; Introduction Art. 17, Al. 5; entrée en vigueur au 01.01.2027; Introduction Art. 21b, Al. 2, a-b; entrée en vigueur au 01.01.2027; Introduction Art. 23a, Al. 4; entrée en vigueur au 01.01.2027)
+[^22]: Historique: Modif. 1 du 29.05.2001 (Modification Art. 16; entrée en vigueur au 01.01.2002) / Modif. 11 du 29.09.2015 (Introduction Art. 4a; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 1quater,1ter; entrée en vigueur au 01.01.2019; Introduction Art. 14a; entrée en vigueur au 01.01.2019; Introduction Art. 14b; entrée en vigueur au 01.01.2019; Introduction Art. 15, Al. 3; entrée en vigueur au 01.01.2019; Introduction Al. 2; entrée en vigueur au 01.01.2019; Introduction Art. 17a; entrée en vigueur au 01.01.2019; Introduction Art. 17b; entrée en vigueur au 01.01.2019; Introduction Art. 17c; entrée en vigueur au 01.01.2019; Introduction Art. 18, Al. 1, e; entrée en vigueur au 01.01.2019; Introduction Art. 18a; entrée en vigueur au 01.01.2019; Introduction Art. 23c; entrée en vigueur au 01.01.2019; Introduction Art. 28, Al. 1bis,3; entrée en vigueur au 01.01.2019) / Modif. 17 du 17.12.2025 (Introduction Al. 1bis; entrée en vigueur au 01.03.2026; Modification Al. 2; entrée en vigueur au 01.03.2026) / Modif. 18 du 29.09.2026 (Introduction Art. 4b; entrée en vigueur au 01.01.2027; Introduction Art. 5a; entrée en vigueur au 01.01.2027; Introduction Art. 5b; entrée en vigueur au 01.01.2027; Introduction Art. 5c; entrée en vigueur au 01.01.2027; Introduction Art. 9, Al. 5; entrée en vigueur au 01.01.2027; Introduction Art. 11, Al. 5; entrée en vigueur au 01.01.2027; Introduction Art. 12a; entrée en vigueur au 01.01.2027; Modification Al. 1bis; entrée en vigueur au 01.01.2027; Introduction Art. 17, Al. 5; entrée en vigueur au 01.01.2027; Introduction Art. 21b, Al. 2, a-b; entrée en vigueur au 01.01.2027; Introduction Art. 23a, Al. 4; entrée en vigueur au 01.01.2027)
+[^23]: Historique: Modif. 1 du 29.05.2001 (Modification Al. 1-3; entrée en vigueur au 01.01.2002; Introduction Al. 4; entrée en vigueur au 01.01.2002) / Modif. 11 du 29.09.2015 (Introduction Art. 4a; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 1quater,1ter; entrée en vigueur au 01.01.2019; Introduction Art. 14a; entrée en vigueur au 01.01.2019; Introduction Art. 14b; entrée en vigueur au 01.01.2019; Introduction Art. 15, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 16, Al. 2; entrée en vigueur au 01.01.2019; Modification tArt; entrée en vigueur au 01.01.2019; Abrogation Al. 3-4; entrée en vigueur au 01.01.2019; Introduction Art. 17a; entrée en vigueur au 01.01.2019; Introduction Art. 17b; entrée en vigueur au 01.01.2019; Introduction Art. 17c; entrée en vigueur au 01.01.2019; Introduction Art. 18, Al. 1, e; entrée en vigueur au 01.01.2019; Introduction Art. 18a; entrée en vigueur au 01.01.2019; Introduction Art. 23c; entrée en vigueur au 01.01.2019; Introduction Art. 28, Al. 1bis,3; entrée en vigueur au 01.01.2019) / Modif. 18 du 29.09.2026 (Introduction Art. 4b; entrée en vigueur au 01.01.2027; Introduction Art. 5a; entrée en vigueur au 01.01.2027; Introduction Art. 5b; entrée en vigueur au 01.01.2027; Introduction Art. 5c; entrée en vigueur au 01.01.2027; Introduction Art. 9, Al. 5; entrée en vigueur au 01.01.2027; Introduction Art. 11, Al. 5; entrée en vigueur au 01.01.2027; Introduction Art. 12a; entrée en vigueur au 01.01.2027; Modification Al. 1; entrée en vigueur au 01.01.2027; Introduction Al. 5; entrée en vigueur au 01.01.2027; Introduction Art. 21b, Al. 2, a-b; entrée en vigueur au 01.01.2027; Introduction Art. 23a, Al. 4; entrée en vigueur au 01.01.2027)
+[^24]: Historique: Modif. 1 du 29.05.2001 (Modification Al. 1; entrée en vigueur au 01.01.2002; Introduction Al. 2,3; entrée en vigueur au 01.01.2002) / Modif. 10 du 13.12.2011 (Modification Al. t,1,2; entrée en vigueur au 01.01.2012) / Modif. 11 du 29.09.2015 (Introduction Art. 4a; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 1quater,1ter; entrée en vigueur au 01.01.2019; Introduction Art. 14a; entrée en vigueur au 01.01.2019; Introduction Art. 14b; entrée en vigueur au 01.01.2019; Introduction Art. 15, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 16, Al. 2; entrée en vigueur au 01.01.2019; Introduction Art. 17a; entrée en vigueur au 01.01.2019; Introduction Art. 17b; entrée en vigueur au 01.01.2019; Introduction Art. 17c; entrée en vigueur au 01.01.2019; Modification Al. 1; entrée en vigueur au 01.01.2019; Introduction Al. 1, e; entrée en vigueur au 01.01.2019; Introduction Art. 18a; entrée en vigueur au 01.01.2019; Introduction Art. 23c; entrée en vigueur au 01.01.2019; Introduction Art. 28, Al. 1bis,3; entrée en vigueur au 01.01.2019)
+[^25]: Historique: Modif. 1 du 29.05.2001 (Modification Art. 19; entrée en vigueur au 01.01.2002) / Modif. 11 du 29.09.2015 (Introduction Art. 4a; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 1quater,1ter; entrée en vigueur au 01.01.2019; Introduction Art. 14a; entrée en vigueur au 01.01.2019; Introduction Art. 14b; entrée en vigueur au 01.01.2019; Introduction Art. 15, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 16, Al. 2; entrée en vigueur au 01.01.2019; Introduction Art. 17a; entrée en vigueur au 01.01.2019; Introduction Art. 17b; entrée en vigueur au 01.01.2019; Introduction Art. 17c; entrée en vigueur au 01.01.2019; Introduction Art. 18, Al. 1, e; entrée en vigueur au 01.01.2019; Introduction Art. 18a; entrée en vigueur au 01.01.2019; Modification Al. 1; entrée en vigueur au 01.01.2019; Introduction Art. 23c; entrée en vigueur au 01.01.2019; Introduction Art. 28, Al. 1bis,3; entrée en vigueur au 01.01.2019)
+[^26]: Historique: Modif. 1 du 29.05.2001 (Introduction Al. 3; entrée en vigueur au 01.01.2002) / Modif. 11 du 29.09.2015 (Introduction Art. 4a; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 1quater,1ter; entrée en vigueur au 01.01.2019; Introduction Art. 14a; entrée en vigueur au 01.01.2019; Introduction Art. 14b; entrée en vigueur au 01.01.2019; Introduction Art. 15, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 16, Al. 2; entrée en vigueur au 01.01.2019; Introduction Art. 17a; entrée en vigueur au 01.01.2019; Introduction Art. 17b; entrée en vigueur au 01.01.2019; Introduction Art. 17c; entrée en vigueur au 01.01.2019; Introduction Art. 18, Al. 1, e; entrée en vigueur au 01.01.2019; Introduction Art. 18a; entrée en vigueur au 01.01.2019; Modification tArt; entrée en vigueur au 01.01.2019; Abrogation Al. 1-3; entrée en vigueur au 01.01.2019; Introduction Art. 23c; entrée en vigueur au 01.01.2019; Introduction Art. 28, Al. 1bis,3; entrée en vigueur au 01.01.2019)
+[^27]: Historique: Modif. 1 du 29.05.2001 (Modification Al. 1; entrée en vigueur au 01.01.2002) / Modif. 7 du 28.10.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009; Introduction Al. 2bis,5; entrée en vigueur au 01.01.2009; Abrogation Al. 3; entrée en vigueur au 01.01.2009) / Modif. 10 du 13.12.2011 (Modification Al. 1-2bis; entrée en vigueur au 01.01.2012) / Modif. 11 du 29.09.2015 (Introduction Art. 4a; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 1quater,1ter; entrée en vigueur au 01.01.2019; Introduction Art. 14a; entrée en vigueur au 01.01.2019; Introduction Art. 14b; entrée en vigueur au 01.01.2019; Introduction Art. 15, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 16, Al. 2; entrée en vigueur au 01.01.2019; Introduction Art. 17a; entrée en vigueur au 01.01.2019; Introduction Art. 17b; entrée en vigueur au 01.01.2019; Introduction Art. 17c; entrée en vigueur au 01.01.2019; Introduction Art. 18, Al. 1, e; entrée en vigueur au 01.01.2019; Introduction Art. 18a; entrée en vigueur au 01.01.2019; Modification tArt; entrée en vigueur au 01.01.2019; Abrogation Al. 1,2,2bis,4,5; entrée en vigueur au 01.01.2019; Introduction Art. 23c; entrée en vigueur au 01.01.2019; Introduction Art. 28, Al. 1bis,3; entrée en vigueur au 01.01.2019)
+[^28]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^29]: Historique: Modif. 10 du 13.12.2011 (Introduction Art. 21a; entrée en vigueur au 01.01.2012) / Modif. 18 du 29.09.2026 (Introduction Art. 4b; entrée en vigueur au 01.01.2027; Introduction Art. 5a; entrée en vigueur au 01.01.2027; Introduction Art. 5b; entrée en vigueur au 01.01.2027; Introduction Art. 5c; entrée en vigueur au 01.01.2027; Introduction Art. 9, Al. 5; entrée en vigueur au 01.01.2027; Introduction Art. 11, Al. 5; entrée en vigueur au 01.01.2027; Introduction Art. 12a; entrée en vigueur au 01.01.2027; Introduction Art. 17, Al. 5; entrée en vigueur au 01.01.2027; Abrogation tArt; entrée en vigueur au 01.01.2027; Abrogation Al. 1-2; entrée en vigueur au 01.01.2027; Introduction Art. 21b, Al. 2, a-b; entrée en vigueur au 01.01.2027; Introduction Art. 23a, Al. 4; entrée en vigueur au 01.01.2027)
+[^30]: Historique: Modif. 1 du 29.05.2001 (Modification Art. 23; entrée en vigueur au 01.01.2002) / Modif. 10 du 13.12.2011 (Modification Al. 1-2; entrée en vigueur au 01.01.2012; Introduction Al. 3-5; entrée en vigueur au 01.01.2012) / Modif. 11 du 29.09.2015 (Introduction Art. 4a; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 1quater,1ter; entrée en vigueur au 01.01.2019; Introduction Art. 14a; entrée en vigueur au 01.01.2019; Introduction Art. 14b; entrée en vigueur au 01.01.2019; Introduction Art. 15, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 16, Al. 2; entrée en vigueur au 01.01.2019; Introduction Art. 17a; entrée en vigueur au 01.01.2019; Introduction Art. 17b; entrée en vigueur au 01.01.2019; Introduction Art. 17c; entrée en vigueur au 01.01.2019; Introduction Art. 18, Al. 1, e; entrée en vigueur au 01.01.2019; Introduction Art. 18a; entrée en vigueur au 01.01.2019; Modification Al. 4; entrée en vigueur au 01.01.2019; Introduction Art. 23c; entrée en vigueur au 01.01.2019; Introduction Art. 28, Al. 1bis,3; entrée en vigueur au 01.01.2019) / Modif. 18 du 29.09.2026 (Introduction Art. 4b; entrée en vigueur au 01.01.2027; Introduction Art. 5a; entrée en vigueur au 01.01.2027; Introduction Art. 5b; entrée en vigueur au 01.01.2027; Introduction Art. 5c; entrée en vigueur au 01.01.2027; Introduction Art. 9, Al. 5; entrée en vigueur au 01.01.2027; Introduction Art. 11, Al. 5; entrée en vigueur au 01.01.2027; Introduction Art. 12a; entrée en vigueur au 01.01.2027; Introduction Art. 17, Al. 5; entrée en vigueur au 01.01.2027; Introduction Art. 21b, Al. 2, a-b; entrée en vigueur au 01.01.2027; Modification Al. 4; entrée en vigueur au 01.01.2027; Introduction Art. 23a, Al. 4; entrée en vigueur au 01.01.2027)
+[^31]: Historique: Modif. 1 du 29.05.2001 (Introduction Art. 23a; entrée en vigueur au 01.01.2002) / Modif. 10 du 13.12.2011 (Modification Al. t,1,2; entrée en vigueur au 01.01.2012; Introduction Al. 1bis; entrée en vigueur au 01.01.2012; Abrogation Al. 3; entrée en vigueur au 01.01.2012) / Modif. 13 du 07.06.2016 (Modification Al. 1bis; entrée en vigueur au 01.01.2017; Introduction Al. 1ter, 1quater; entrée en vigueur au 01.01.2017) / Modif. 18 du 29.09.2026 (Introduction Art. 4b; entrée en vigueur au 01.01.2027; Introduction Art. 5a; entrée en vigueur au 01.01.2027; Introduction Art. 5b; entrée en vigueur au 01.01.2027; Introduction Art. 5c; entrée en vigueur au 01.01.2027; Introduction Art. 9, Al. 5; entrée en vigueur au 01.01.2027; Introduction Art. 11, Al. 5; entrée en vigueur au 01.01.2027; Introduction Art. 12a; entrée en vigueur au 01.01.2027; Introduction Art. 17, Al. 5; entrée en vigueur au 01.01.2027; Introduction Art. 21b, Al. 2, a-b; entrée en vigueur au 01.01.2027; Modification Al. 1,1bis,1ter; entrée en vigueur au 01.01.2027; Introduction Al. 4; entrée en vigueur au 01.01.2027)
+[^32]: Historique: Modif. 10 du 13.12.2011 (Introduction Art. 23b; entrée en vigueur au 01.01.2012) / Modif. 18 du 29.09.2026 (Introduction Art. 4b; entrée en vigueur au 01.01.2027; Introduction Art. 5a; entrée en vigueur au 01.01.2027; Introduction Art. 5b; entrée en vigueur au 01.01.2027; Introduction Art. 5c; entrée en vigueur au 01.01.2027; Introduction Art. 9, Al. 5; entrée en vigueur au 01.01.2027; Introduction Art. 11, Al. 5; entrée en vigueur au 01.01.2027; Introduction Art. 12a; entrée en vigueur au 01.01.2027; Introduction Art. 17, Al. 5; entrée en vigueur au 01.01.2027; Introduction Art. 21b, Al. 2, a-b; entrée en vigueur au 01.01.2027; Introduction Art. 23a, Al. 4; entrée en vigueur au 01.01.2027; Modification Al. 1; entrée en vigueur au 01.01.2027)
+[^33]: Historique: Modif. 2 du 05.12.2001 (Modification Art. 25; entrée en vigueur au 01.01.2002) / Modif. 3 du 24.11.2003 (Modification Al. 1; entrée en vigueur au 01.01.2005; Abrogation Al. 2-4; entrée en vigueur au 01.01.2005) / Modif. 8 du 15.06.2010 (Modification Al. 1; entrée en vigueur au 01.01.2011) / Modif. 18 du 29.09.2026 (Introduction Art. 4b; entrée en vigueur au 01.01.2027; Introduction Art. 5a; entrée en vigueur au 01.01.2027; Introduction Art. 5b; entrée en vigueur au 01.01.2027; Introduction Art. 5c; entrée en vigueur au 01.01.2027; Introduction Art. 9, Al. 5; entrée en vigueur au 01.01.2027; Introduction Art. 11, Al. 5; entrée en vigueur au 01.01.2027; Introduction Art. 12a; entrée en vigueur au 01.01.2027; Introduction Art. 17, Al. 5; entrée en vigueur au 01.01.2027; Introduction Art. 21b, Al. 2, a-b; entrée en vigueur au 01.01.2027; Introduction Art. 23a, Al. 4; entrée en vigueur au 01.01.2027; Modification Al. 1; entrée en vigueur au 01.01.2027)
+[^34]: Historique: Modif. 3 du 24.11.2003 (Abrogation Art. 26; entrée en vigueur au 01.01.2005)
+[^35]: Historique: Modif. 3 du 24.11.2003 (Abrogation Art. 27; entrée en vigueur au 01.01.2005)
+[^36]: Historique: Modif. 1 du 29.05.2001 (Modification Al. 1; entrée en vigueur au 01.01.2002) / Modif. 6 du 06.05.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009) / Modif. 10 du 13.12.2011 (Modification Al. 1; entrée en vigueur au 01.01.2012) / Modif. 11 du 29.09.2015 (Introduction Art. 4a; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 1quater,1ter; entrée en vigueur au 01.01.2019; Introduction Art. 14a; entrée en vigueur au 01.01.2019; Introduction Art. 14b; entrée en vigueur au 01.01.2019; Introduction Art. 15, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 16, Al. 2; entrée en vigueur au 01.01.2019; Introduction Art. 17a; entrée en vigueur au 01.01.2019; Introduction Art. 17b; entrée en vigueur au 01.01.2019; Introduction Art. 17c; entrée en vigueur au 01.01.2019; Introduction Art. 18, Al. 1, e; entrée en vigueur au 01.01.2019; Introduction Art. 18a; entrée en vigueur au 01.01.2019; Introduction Art. 23c; entrée en vigueur au 01.01.2019; Modification Al. 1; entrée en vigueur au 01.01.2019; Introduction Al. 1bis; entrée en vigueur au 01.01.2019; Modification Al. 2; entrée en vigueur au 01.01.2019; Introduction Al. 3; entrée en vigueur au 01.01.2019)
+[^37]: Historique: Modif. 6 du 06.05.2008 (Modification Art. 29; entrée en vigueur au 01.01.2009)
+[^38]: Historique: Modif. 6 du 06.05.2008 (Modification Art. 30; entrée en vigueur au 01.01.2009)
+[^39]: Historique: Modif. 10 du 13.12.2011 (Modification Al. 1,3; entrée en vigueur au 01.01.2012) / Modif. 18 du 29.09.2026 (Introduction Art. 4b; entrée en vigueur au 01.01.2027; Introduction Art. 5a; entrée en vigueur au 01.01.2027; Introduction Art. 5b; entrée en vigueur au 01.01.2027; Introduction Art. 5c; entrée en vigueur au 01.01.2027; Introduction Art. 9, Al. 5; entrée en vigueur au 01.01.2027; Introduction Art. 11, Al. 5; entrée en vigueur au 01.01.2027; Introduction Art. 12a; entrée en vigueur au 01.01.2027; Introduction Art. 17, Al. 5; entrée en vigueur au 01.01.2027; Introduction Art. 21b, Al. 2, a-b; entrée en vigueur au 01.01.2027; Introduction Art. 23a, Al. 4; entrée en vigueur au 01.01.2027; Modification Al. 1; entrée en vigueur au 01.01.2027; Abrogation Al. 3; entrée en vigueur au 01.01.2027)
+[^40]: Historique: Modif. 10 du 13.12.2011 (Introduction Art. 31a; entrée en vigueur au 01.01.2012)
+[^41]: Historique: Modif. 1 du 29.05.2001 (Modification Al. 2; entrée en vigueur au 01.01.2002) / Modif. 10 du 13.12.2011 (Modification Al. 2; entrée en vigueur au 01.01.2012) / Modif. 18 du 29.09.2026 (Introduction Art. 4b; entrée en vigueur au 01.01.2027; Introduction Art. 5a; entrée en vigueur au 01.01.2027; Introduction Art. 5b; entrée en vigueur au 01.01.2027; Introduction Art. 5c; entrée en vigueur au 01.01.2027; Introduction Art. 9, Al. 5; entrée en vigueur au 01.01.2027; Introduction Art. 11, Al. 5; entrée en vigueur au 01.01.2027; Introduction Art. 12a; entrée en vigueur au 01.01.2027; Introduction Art. 17, Al. 5; entrée en vigueur au 01.01.2027; Introduction Art. 21b, Al. 2, a-b; entrée en vigueur au 01.01.2027; Introduction Art. 23a, Al. 4; entrée en vigueur au 01.01.2027; Modification Al. 2; entrée en vigueur au 01.01.2027)
+[^42]: Correspond à l'article 2 de la loi modifiante du 14.12.2016
+[^43]: Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
+[^44]: Correspond à l'article 2 de la loi modifiante du 13.11.2011
+[^45]: Code civil suisse du 10 décembre 1907, RS 210
+[^46]: Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
