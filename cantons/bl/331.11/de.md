@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "331.11"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2016-05-01"
-source: "https://www.lexfind.ch/tolv/9953/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/9959/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2748"
 format: "pdf"
 ---
@@ -15,14 +15,13 @@ format: "pdf"
 
 Verordnung
 zum Steuergesetz
-Vom 13. Dezember 2005 (Stand 1. Mai 2016)
-
+Vom 13. Dezember 2005 (Stand 1. Januar 2017)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 197 des Gesetzes vom 7. Februar 19741) über die Staats- und
 Gemeindesteuern (Steuergesetz),
 beschliesst:
 § 1*
-Mietwert selbstgenutzter Liegenschaften (§ 27 ter Abs. 2 StG)
+Mietwert selbstgenutzter Liegenschaften (§ 27ter Abs. 2 StG)
 1
 Für die Berechnung der steuerbaren Eigenmietwerte gelten die nachfolgend
 aufgeführten, gemeindespezifischen Korrekturfaktoren:
@@ -224,7 +223,7 @@ Korrekturfaktor
 0.925
 
 § 2
-Unternutzungsabzug (§ 27 ter StG)
+Unternutzungsabzug (§ 27ter StG)
 1
 Ein Unternutzungsabzug kann nur für das am Wohnsitz dauernd selbst bewohnte Wohneigentum geltend gemacht werden, nicht jedoch für Zweitliegenschaften und Ferienheime.
 2
@@ -282,9 +281,9 @@ Bei Benützung eines Motorrades oder eines Privatautos: die Auslagen, die bei Be
 würden. Steht kein solches zur Verfügung oder kann dessen Benützung dem Steuerpflichtigen nicht zugemutet werden (z.B. bei Gebrechlichkeit, bei mehr als 1,5 km Entfernung von der nächsten Haltestelle, bei einem täglichen Zeitaufwand von mehr als 21/2 Stunden), so ist pro Fahrkilometer ein Abzug bis zu CHF 0.40 für Motorräder mit weissem Kontrollschild und bis zu CHF 0.70 für Autos zulässig. Der Nachweis höherer Kosten bleibt vorbehalten. Für die
 Hin- und Rückfahrt über Mittag können aber höchstens die Kosten
 für auswärtige Verpflegung gemäss Buchstabe b (CHF 15 pro Tag,
-jedoch höchstens CHF 3200 pro Jahr) geltend gemacht werden.
+jedoch höchstens CHF 3'200 pro Jahr) geltend gemacht werden.
 Die Mehrkosten für auswärtige Verpflegung: CHF 15 für jede auswärtige
-Hauptmahlzeit (in der Regel nur für das Mittagessen), bei ständiger auswärtiger Verpflegung CHF 3200 pro Jahr. Wird die Hauptmahlzeit durch
+Hauptmahlzeit (in der Regel nur für das Mittagessen), bei ständiger auswärtiger Verpflegung CHF 3'200 pro Jahr. Wird die Hauptmahlzeit durch
 den Arbeitgeber verbilligt (Kantine, Personalrestaurant, Kostenbeitrag in
 bar, Abgabe von Mahlzeitengutscheinen), so wird für diese Mahlzeit der
 halbe Abzug gewährt. Wer wegen kurzer Essenspausen gezwungen ist,
@@ -298,9 +297,9 @@ CHF 21.50 pro Tag für Morgen-, Mittag- und Abendessen.
 Die Mehrkosten bei auswärtigem Wochenaufenthalt: Steuerpflichtige, die
 sich während der Woche am Arbeitsort aufhalten, jedoch regelmässig
 über das Wochenende nach Hause zurückkehren und daher steuerpflichtig bleiben:
-1. * Für Mehrkosten der auswärtigen Verpflegung: CHF 15 pro Hauptmahlzeit, somit CHF 30 pro Tag, bei ganzjährigem Wochenaufenthalt CHF 6400 im Jahr. Wenn das Mittagessen durch den Arbeitgeber verbilligt wird (Kantine, Kostenbeitrag, Naturalleistung des
+1. * Für Mehrkosten der auswärtigen Verpflegung: CHF 15 pro Hauptmahlzeit, somit CHF 30 pro Tag, bei ganzjährigem Wochenaufenthalt CHF 6'400 im Jahr. Wenn das Mittagessen durch den Arbeitgeber verbilligt wird (Kantine, Kostenbeitrag, Naturalleistung des
 Arbeitgebers), so wird für diese Mahlzeit nur der halbe Abzug (CHF
-7.50) gewährt, somit gesamthaft CHF 22.50 und CHF 4800 pro
+7.50) gewährt, somit gesamthaft CHF 22.50 und CHF 4'800 pro
 Jahr. Kein Abzug ist mangels Mehrkosten zulässig, wenn die Hauptmahlzeiten den Steuerpflichtigen auf weniger als CHF 10 zu stehen
 kommen.
 
@@ -316,9 +315,7 @@ GS 35.0784
 d. *
 
 e.
-
 f.
-
 g.
 
 h.
@@ -328,7 +325,7 @@ Für die Mehrkosten der auswärtigen Unterkunft: ortsübliche Auslagen für ein 
 Für die Kosten der wöchentlichen Heimkehr: die notwendigen Fahrkosten, in der Regel die Kosten des öffentlichen Verkehrsmittels.
 Die Mehrkosten bei Schicht- oder Nachtarbeit: Für jeden ausgewiesenen
 Tag mit durchgehender, mindestens 8-stündiger Schicht- oder Nachtarbeit für die Mehrkosten gegenüber der normalen Verpflegung zu Hause
-CHF 15, bei ganzjähriger Schicht- oder Nachtarbeit CHF 3200 pro Jahr.
+CHF 15, bei ganzjähriger Schicht- oder Nachtarbeit CHF 3'200 pro Jahr.
 Der Schichtarbeit wird die gestaffelte (unregelmässige) Arbeitszeit gleichgestellt, sofern beide Hauptmahlzeiten nicht zur üblichen Zeit zu Hause
 eingenommen werden können. Der Abzug für Schicht- oder Nachtarbeit
 kann nicht zusätzlich zum Abzug für auswärtige Verpflegung (Buchstabe b) beansprucht werden.
@@ -374,8 +371,8 @@ Nebenberuf ausgeübt wird. Kein Abzug ist zulässig für Kosten, die der Arbeitg
 3
 Für die mit einer Nebenerwerbstätigkeit verbundenen Berufskosten wird ein
 Pauschalabzug von 20% der Nettoeinkünfte aus dieser Tätigkeit, mindestens
-CHF 800, gesamthaft aber höchstens CHF 2400 pro Jahr gewährt. Belaufen
-sich die Einkünfte auf weniger als CHF 800 pro Jahr, so kann nur dieser niedrigere Betrag abgezogen werden. Der Nachweis höherer Kosten bleibt vorbehalten. Handelt es sich um eine selbständige Tätigkeit, so können nur die tatsächlichen Kosten abgezogen werden. Der Pauschalabzug für einen Nebenerwerb
+CHF 800, gesamthaft aber höchstens CHF 2'400 pro Jahr gewährt. Belaufen
+sich die Einkünfte auf weniger als CHF 800 pro Jahr, so kann nur dieser niedrigere Betrag abgezogen werden. Der Nachweis höherer Kosten bleibt vorbehalten. Handelt es sich um eine selbständige Tätigkeit, so können nur die tatsäch lichen Kosten abgezogen werden. Der Pauschalabzug für einen Nebenerwerb
 gilt auch nicht für Einkommen aus der Tätigkeit im Verwaltungsrat einer Kapitalgesellschaft oder Genossenschaft, da die damit verbundenen Auslagen in
 der Regel gesondert vergütet werden. *
 4
@@ -392,7 +389,7 @@ GS 35.0784
 § 4
 
 Steuerfreie Rücklagen für Forschung, Betriebsumstellungen
-und Betriebs-umstrukturierungen (§§ 31 bis und 55 StG)
+und Betriebs-umstrukturierungen (§§ 31bis und 55 StG)
 1
 Selbständigerwerbende sowie Kapitalgesellschaften und Genossenschaften
 können steuerfreie Rücklagen für Zwecke der wissenschaftlichen oder technischen Forschung sowie für die mutmasslichen Kosten wirtschaftlich erforderlicher Betriebsumstellungen und Betriebsumstrukturierungen bilden.
@@ -420,7 +417,7 @@ In begründeten Fällen können höhere oder zeitlich länger dauernde als die i
 den Absätzen 3, 4 und 5 begrenzten Rücklagen gewährt werden.
 § 5*
 
-Privilegierte Besteuerung des Liquidations- bzw. Grundstückgewinnes (§§ 36 bis und 80 bis StG)
+Privilegierte Besteuerung des Liquidations- bzw. Grundstückgewinnes (§§ 36bis und 80bis StG)
 1
 Für die privilegierte Besteuerung des Liquidations- resp. Grundstückgewinnes
 gemäss den §§ 36bis und 80bis des Steuergesetzes kommen die Bestimmungen
@@ -477,25 +474,27 @@ Ertragswert landwirtschaftlicher Gebäude (§ 43 StG)
 1
 Die Ertragswertlimiten der landwirtschaftlichen und forstwirtschaftlichen Gebäude mit Einschluss der Ökonomiegebäude werden in Prozenten des Brandlagers (100%) wie folgt festgesetzt:
 a.
-Altersgruppe 1 (bis 40 Jahre): 110–135%
+Altersgruppe 1 (bis 40 Jahre)
+110–135%;
 b.
-Altersgruppe 2 (40–80 Jahre): 95–120%
+Altersgruppe 2 (40–80 Jahre)
+95–120%;
 c.
-Altersgruppe 3 (über 80 Jahre): 80–95%
+Altersgruppe 3 (über 80 Jahre)
+80–95%.
 2
 Für die nach dem 1. Januar 1983 erstellten Neubauten gelten in allen
 Gemeinden die Höchstsätze.
 § 10
-
-Zusätzliche Beilagen zur Steuererklärung (§ 103 Absatz 2
-StG)
+Zusätzliche Beilagen zur Steuererklärung (§ 103 Absatz 2 StG)
 1
 Der Steuererklärung haben ferner beizufügen und wahrheitsgetreu zu beantworten:
 a.
 Steuerpflichtige, die ausserhalb ihres Wohnsitzkantons Grundstücke
 besitzen oder Inhaber bzw. Teilhaber auswärtiger Geschäftsbetriebe (Einzelunternehmungen, Kollektiv- oder Kommanditgesellschaften) sind, das
 amtliche Ausscheidungsformular oder eine vergleichbare Aufstellung;
-
+b.
+Steuerpflichtige, die an einer Personengemeinschaft oder Vermögensmasse ohne juristische Persönlichkeit im Sinne von § 7 des Steuergesetzes beteiligt sind, das amtliche Formular oder eine vergleichbare Aufstellung;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0784
@@ -504,10 +503,8 @@ GS 35.0784
 
 331.11
 
-b.
-
-Steuerpflichtige, die an einer Personengemeinschaft oder Vermögensmasse ohne juristische Persönlichkeit im Sinne von § 7 des Steuergesetzes beteiligt sind, das amtliche Formular oder eine vergleichbare Aufstellung;
 c.
+
 Selbständigerwerbende mit kaufmännischer Buchhaltung den amtlichen
 Fragebogen (Formular 15);
 d.
@@ -542,15 +539,6 @@ CHF 50 erhoben.
 3
 Für jede Erstreckung der Zahlungsfrist oder Bewilligung einer Ratenzahlung
 wird eine Gebühr von CHF 40 erhoben. *
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0784
-
-9
-
-331.11
-
 § 12
 
 Mitwirkung der Gemeinden bei der Steuerveranlagung
@@ -559,7 +547,14 @@ Mitwirkung der Gemeinden bei der Steuerveranlagung
 Die Veranlagung der unselbständig erwerbenden Steuerpflichtigen durch die
 Gemeinden gemäss § 107 Absatz 3 des Steuergesetzes umfasst die in § 23
 des Dekretes aufgeführten Aufgaben.
-2
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0784
+
+9
+
+331.11
+
 Von der kantonalen Steuerverwaltung werden unselbständig erwerbende oder
 nicht erwerbstätige Steuerpflichtige veranlagt,
 a.
@@ -577,16 +572,12 @@ Haupt- oder Mehrheitsbeteiligte von Gesellschaften mit beschränkter Haftung reg
 e.
 die aufgrund eines begründeten Gesuches einer selbstveranlagenden
 Gemeinde der kantonalen Steuerverwaltung zugewiesen werden;
-*
-f.
-die mit den Steuerveranlagungsarbeiten beauftragt sind oder dem
+f. * die mit den Steuerveranlagungsarbeiten beauftragt sind oder dem
 Gemeinderat angehören;
-*
-g.
-die über erhebliches Einkommen oder Vermögen verfügen (gemäss Weisung der Steuerverwaltung).
+g. * die über erhebliches Einkommen oder Vermögen verfügen (gemäss Weisung der Steuerverwaltung).
 3
-Die Nichterwerbstätigen sind als Unselbständigerwerbende und die Unselbständigerwerbenden mit einem selbständigen Nebenerwerb von CHF 5000 und
-mehr als Selbständigerwerbende einzuschätzen.
+Die Nichterwerbstätigen sind als Unselbständigerwerbende und die Unselbständigerwerbenden mit einem selbständigen Nebenerwerb von CHF 5'000
+und mehr als Selbständigerwerbende einzuschätzen.
 4
 Die gesamthaft zu besteuernden Personengemeinschaften und Vermögensmassen ohne juristische Persönlichkeit sind gemäss § 7 Absatz 3 des Steuergesetzes von der kantonalen Steuerverwaltung zu veranlagen.
 5
@@ -598,6 +589,15 @@ in Verbindung mit den eidgenössischen Instanzen durch die kantonale Steuerverwa
 Gesuche um Verlängerung der Frist für die Abgabe der Steuererklärung sind
 von derjenigen Behörde zu bearbeiten, welche die Veranlagung vornimmt. Fristerstreckungen über den 31. Dezember hinaus sollen nur in Ausnahmefällen
 bei Vorliegen triftiger Gründe gewährt werden.
+7
+Gemeinden, die die Veranlagung der Unselbständigerwerbenden vornehmen
+bzw. der kantonalen Steuerverwaltung wieder überlassen wollen, haben dies 6
+Monate vor Beginn der Veranlagungsperiode der kantonalen Steuerverwaltung
+mitzuteilen.
+8
+Die Steuererklärungen und Wertschriftenverzeichnisse werden dort archiviert,
+wo die Veranlagung vorgenommen wird.
+2
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -607,15 +607,6 @@ GS 35.0784
 
 331.11
 
-7
-
-Gemeinden, die die Veranlagung der Unselbständigerwerbenden vornehmen
-bzw. der kantonalen Steuerverwaltung wieder überlassen wollen, haben dies 6
-Monate vor Beginn der Veranlagungsperiode der kantonalen Steuerverwaltung
-mitzuteilen.
-8
-Die Steuererklärungen und Wertschriftenverzeichnisse werden dort archiviert,
-wo die Veranlagung vorgenommen wird.
 § 13
 Selbstveranlagende Gemeinden (§ 107 Absatz 3 StG)
 1
@@ -643,14 +634,6 @@ Vergütung für Veranlagung (§ 107a StG)
 1
 Die Vergütung gemäss § 107a des Steuergesetzes für die Einschätzung der
 Unselbständigerwerbenden und Nichterwerbstätigen beträgt CHF 30 pro veranlagten Steuerpflichtigen und Veranlagungsperiode und gilt für die Bearbeitung der Steuererklärungen der Steuerperioden 2015 und 2016. *
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0784
-
-331.11
-
-11
 § 15
 
 Katasterschätzung, Zonenkategorien, Ertragswertlimiten
@@ -666,7 +649,15 @@ Schönenbuch, Sissach und Therwil;
 b.
 Zone 2 (Übergangszone); umfassend die Gemeinden Bubendorf, Buckten, Buus, Diegten, Diepflingen, Giebenach, Hersberg, Hölstein, Läufelfingen, Maisprach, Niederdorf, Nusshof, Oberdorf, Ormalingen, Rickenbach,
 Rümlingen, Seltisberg, Tecknau, Tenniken, Thürnen, Waldenburg, Wintersingen, Ziefen und Zunzgen;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0784
+
+331.11
+
+11
 c.
+
 Zone 3 (Landzone); umfassend die Gemeinden Anwil, Arboldswil, Bennwil, Bretzwil, Eptingen, Häfelfingen, Hemmiken, Känerkinden, Kilchberg,
 Lampenberg, Langenbruck, Lauwil, Liedertswil, Lupsingen, Oltingen,
 Ramlinsburg, Reigoldswil, Rothenfluh, Rünenberg, Titterten, Wenslingen,
@@ -674,31 +665,26 @@ Wittinsburg und Zeglingen.
 2
 In den genannten Zonen gelten folgende Ertragswertlimiten:
 Zone
-
-Land im Dorfgebiet
-
 1
 2
 3
 
+Land im Dorfgebiet
 60–75 Rp.
 55 Rp.
 50 Rp.
 
-Parzellierter entfernter
-Besitz
+Parzellierter entfernter Besitz
 40–50 Rp.
 30–40 Rp.
 20–25 Rp.
 
 Hofgebiet
-
-Weiden
-
 45–55 Rp.
 40 Rp.
 30–35 Rp.
 
+Weiden
 –
 10–15 Rp.
 5–10 Rp.
@@ -721,25 +707,22 @@ gewerblicher oder industrieller Bauten.
 d.
 3/7 Verkehrswert und 4/7 Ertragswert: Unerschlossenes Land im Baugebiet, schlechte Ertragsintensität bei Vorhandensein gewerblicher oder industrieller Bauten (Fabrikation sperriger Güter, grosse Deponieflächen
 und dergleichen).
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0784
-
-12
-
-331.11
-
 e.
-
 2/7 Verkehrswert und 5/7 Ertragswert: Unerschlossenes Land ausserhalb
 des engeren Baugebietes, aber innerhalb des generellen Kanalisationsprojektes, gewerblichen oder industriellen Zwecken dienendes Land mit
 sehr schlechter Ertragsintensität wie z. B. Reserveland.
+f.
 1/7 Verkehrswert und 6/7 Ertragswert: Unerschlossenes Land ausserhalb
 des generellen Kanalisationsprojektes, mit Bauverbot belegtes Land,
 Sonderfälle gewerblich oder industriell genutzten Landes mit extrem niedriger Ertragsintensität.
 
-f.
+* Änderungstabellen am Schluss des Erlasses
 
+GS 35.0784
+
+331.11
+
+12
 § 17
 
 Katasterschätzung; Limiten der gewerblich oder industriell genutzten Gebäude (§ 121 Absatz 4 StG)
@@ -750,7 +733,7 @@ oder Abzüge von höchstens je 15% Rechnung zu tragen:
 a.
 Bauzustand;
 b.
-Betriebsbedingter Abnützungsgrad;
+betriebsbedingter Abnützungsgrad;
 c.
 Verwertungsmöglichkeit;
 d.
@@ -770,85 +753,75 @@ Mittelwert nichtgewerblicher oder nichtindustrieller Gebäude
 Für die Berechnung des Mittelwertes der nichtgewerblich oder nichtindustriell
 genutzten Gebäude gelten folgende Limiten in Prozenten des Brandlagers
 (100%):
-Gebäudearten Altersklasse 1 (bis 20 Jahre)
-aWeekendhäuser, 270–345%
-. Einfamilienhäuser, Mehrfamilienhäuser bis 5
-Wohnungen, freistehende Privatgaragen,
-Eigentumswohnungen
-bWohnblöcke mit 315–450%
-. mindestens 6
-Wohnungen
-cHochhäuser
+Bst. Gebäudearten
+a.
+
+b.
+c.
+d.
+e.
+f.
+g.
+
+Altersklasse 1 (bis 20
+Jahre)
+Weekendhäuser, Einfamilienhäuser, Mehrfa- 270–345%
+milienhäuser bis 5 Wohnungen, freistehende
+Privatgaragen, Eigentumswohnungen
+Wohnblöcke mit mindestens 6 Wohnungen 315–450%
+Hochhäuser
 375–450%
-.
+Bankgebäude
+285–345%
+Wirtschaften
+240–300%
+Nebengebäude
+240–300%
+Transformatorenhäuschen und Kraftstatio- 225%
+nen, öffentlichen Zwecken dienende Gebäude
 
-Altersklasse 2 (20–50 Jahre)
+Altersklasse 2 (20–50 Altersklasse 3 (über 50
+Jahre)
+Jahre)
 225–300%
-
-Altersklasse 3 (über 50 Jahre)
 180–255%
 
 270–405%
+360–420%
+240–300%
+195–270%
+195–270%
+225%
 
 –
-
-360–420%
-
 330–375%
+225–285%
+150–225%
+150–225%
+225%
+
+Für die nach dem 1. Januar 1983 erstellten Neubauten gelten in allen
+Gemeinden die Höchstsätze.
+2
+
+§ 19 *
+Vergütungs- und Verzugszins (§§ 135a und 135b StG)
+1
+Der Vergütungszins für das Kalenderjahr 2017 beträgt 0,2%. *
+2
+Der Verzugszins für das Kalenderjahr 2017 beträgt 6,0%. *
+3
+Die Berechnung der Zinsen gemäss den Absätzen 1 und 2 wird auf der Basis
+eines Kalenderjahres mit 365 bzw. 366 Tagen vorgenommen. *
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0784
 
+13
+
 331.11
 
-13
-Gebäudearten Altersklasse 1 (bis 20 Jahre)
-dBankgebäude
-285–345%
-.
-eWirtschaften
-240–300%
-.
-f Nebengebäude 240–300%
-.
-gTransformatoren- 225%
-. häuschen und
-Kraftstationen,
-öffentlichen
-Zwecken dienende Gebäude
-
-Altersklasse 2 (20–50 Jahre)
-240–300%
-
-Altersklasse 3 (über 50 Jahre)
-225–285%
-
-195–270%
-
-150–225%
-
-195–270%
-
-150–225%
-
-225%
-
-225%
-
-2
-
-Für die nach dem 1. Januar 1983 erstellten Neubauten gelten in allen
-Gemeinden die Höchstsätze.
-§ 19 *
-Vergütungs- und Verzugszins (§§ 135a und 135b StG)
-1
-Der Vergütungszins für das Kalenderjahr 2016 wird bei 0,2% belassen. *
-2
-Der Verzugszins für das Kalenderjahr 2016 wird bei 6,0% belassen. *
-3
-Die Berechnung der Zinsen gemäss den Absätzen 1 und 2 wird auf der Basis
-eines Kalenderjahres mit 365 bzw. 366 Tagen vorgenommen. *
 § 20 *
 
 Aufteilung von Steuerzahlungen bei Trennung, Scheidung und
@@ -870,15 +843,6 @@ veranlagtem Steuerpflichtigen und Steuerjahr.
 Weisungen (§ 197 StG)
 1
 Die Finanzdirektion bzw. mit deren Einverständnis die kantonale Steuerverwaltung erlässt die näheren mit dem Vollzug und der Anwendung des Steuergesetzes erforderlichen materiellen und organisatorischen Weisungen.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0784
-
-14
-
-331.11
-
 § 23
 Aufhebung bisherigen Rechts
 1
@@ -896,7 +860,7 @@ GS 35.0784
 
 331.11
 
-15
+14
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -1159,13 +1123,33 @@ eingefügt
 
 GS 2016.010
 
+08.11.2016
+
+01.01.2017
+
+§ 19 Abs. 1
+
+geändert
+
+GS 2016.059
+
+08.11.2016
+
+01.01.2017
+
+§ 19 Abs. 2
+
+geändert
+
+GS 2016.059
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0784
 
 331.11
 
-16
+15
 
 Änderungstabelle - Nach Artikel
 Element
@@ -1388,6 +1372,16 @@ geändert
 
 GS 2015.069
 
+§ 19 Abs. 1
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+GS 2016.059
+
 § 19 Abs. 2
 
 18.11.2014
@@ -1407,6 +1401,16 @@ GS 2014.108
 geändert
 
 GS 2015.069
+
+§ 19 Abs. 2
+
+08.11.2016
+
+01.01.2017
+
+geändert
+
+GS 2016.059
 
 § 19 Abs. 3
 
