@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 35"
 title: "Loi générale sur les zones de développement"
 lang: "fr"
-version: "2016-11-19"
-source: "https://www.lexfind.ch/tolv/176553/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/176554/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31521"
 format: "pdf"
 ---
@@ -29,8 +29,8 @@ Art. 2 (19) Conditions de l’autorisation
 1 La délivrance d’autorisations de construire selon les normes d’une zone de développement est subordonnée, sous réserve des demandes portant sur des objets de peu d’importance
 ou provisoires, à l’approbation préalable par le Conseil d’Etat :
 a) d’un plan localisé de quartier au sens de l’article 3, assorti d’un règlement;
-b) des conditions particulières applicables au projet, conformément aux articles 4 et 5, sauf pour des demandes portant sur des objets à édifier dans les périmètres de
-développement de la 5e zone résidentielle. (30)
+b) des conditions particulières applicables au projet, conformément aux articles 3A, 4 et 5, sauf pour des demandes portant sur des objets à édifier dans les périmètres de
+développement de la 5e zone résidentielle. (43)
 2 En dérogation à l'alinéa 1, lettre a, le Conseil d'Etat peut, après consultation du Conseil administratif ou du maire de la commune, renoncer à l'établissement d'un plan localisé de
 quartier :
 a) dans les périmètres de développement de la 5 e zone résidentielle;
@@ -76,12 +76,11 @@ parcage et aux garages souterrains;(40)
 f) un concept énergétique territorial au sens de l'article 6, alinéa 12, de la loi sur l'énergie, du 18 septembre 1986; (28)
 g) un tableau et schéma de répartition et localisation des droits à bâtir, auquel seul peut se substituer celui résultant d’un éventuel accord ultérieur de tous les propriétaires
 concernés et du département de l’aménagement, du logement et de l’énergie, l’indice d’utilisation du sol et l’indice de densité.(40)
-2 Dans les grands périmètres, les plans localisés de quartier peuvent en outre prévoir un ou plusieurs sous-périmètres où seuls sont fixés la surface brute de plancher, les droits à bâtir
-des terrains concernés ainsi que, sauf convention particulière couvrant l'ensemble du périmètre, la participation aux frais d'équipements communs couverts par la taxe d'équipement
-prévue à l'article 4. Ce ou ces sous-périmètres sont réservés à l’adoption ultérieure de plans localisés de quartier couvrant un ou plusieurs de ces sous-périmètres et respectant la
-surface brute de plancher, les droits à bâtir ainsi que la participation aux frais d'équipements communs qui leur sont ainsi assignés. Dans cette hypothèse afin de mieux garantir le
-principe de l’équivalence des droits à bâtir, le tableau et schéma de répartition et localisation des droits à bâtir peut prévoir des reports, d’un sous-périmètre à un autre, respectivement à
-un autre secteur du même plan localisé de quartier, de droits à bâtir attachés à des terrains compris dans une même catégorie de zone. L’article 2, alinéa 2, reste applicable à ces souspérimètres.(40)
+2 Dans les grands périmètres, les plans localisés de quartier peuvent en outre prévoir un ou plusieurs sous-périmètres où seuls sont fixés la surface brute de plancher et les droits à
+bâtir des terrains concernés. Ce ou ces sous-périmètres sont réservés à l’adoption ultérieure de plans localisés de quartier couvrant un ou plusieurs de ces sous-périmètres et
+respectant la surface brute de plancher et les droits à bâtir qui leur sont ainsi assignés. Dans cette hypothèse, afin de mieux garantir le principe de l’équivalence des droits à bâtir, le
+tableau et schéma de répartition et localisation des droits à bâtir peut prévoir des reports, d’un sous-périmètre à un autre, respectivement à un autre secteur du même plan localisé de
+quartier, de droits à bâtir attachés à des terrains compris dans une même catégorie de zone. L’article 2, alinéa 2, reste applicable à ces sous-périmètres.(43)
 3 En outre, ils prévoient les éléments de base du programme d’équipement, soit :
 a) le tracé des voies de communication projetées et les modifications à apporter aux voies existantes, ainsi que les alignements le long ou en retrait de ces voies, en distinguant
 les voies publiques cantonales, communales ou privées; dans tous les cas, il est tenu compte de la protection du cadre de vie;
@@ -102,9 +101,9 @@ peut admettre, ou même prescrire s'agissant du nombre de places de parcage pour
 l’indice d’utilisation du sol et l’indice de densité soient respectés et, dans la mesure où la mise au point technique du dossier ou un autre motif d’intérêt général, notamment la
 construction de logements supplémentaires, le justifie. Il en va de même pour la réalisation des éléments d’équipement de base visés à l’alinéa 3, lettre c. (40)
 6 Sont réputés conformes au plan localisé de quartier au sens de l’alinéa précédent les projets de construction prévoyant des implantations différentes de bâtiments, places extérieures
-
 ou garages souterrains à construire, mais respectant les aires d’implantation visées à l’alinéa 1, lettres a et e, ou prévoyant des accès aux places de parcage et aux garages souterrains
 différents de ceux pouvant figurer sur le plan mais situées dans les secteurs d’accès aux places de parcage et aux garages souterrains. Il en va de même des modifications des
+
 espaces libres jouxtant l’implantation des bâtiments et compris à l’intérieur de l’aire d’implantation. (40)
 7 Est réputée de peu d’importance et constitutive d'un motif d'intérêt général ou technique au sens de l'alinéa 5, justifiant que le projet de construction s'écarte d'un plan localisé de
 quartier, la diminution du nombre de places de parcage pour tenir compte d’écarts des projets de construction par rapport au plan ou d’éventuelles modifications du règlement relatif
@@ -115,46 +114,62 @@ Déclaration d’utilité publique
 8 L’aliénation des droits et immeubles nécessaires à la réalisation des éléments de base du programme d’équipement visés à l’alinéa 3 est déclarée d’utilité publique au sens de l’article
 3, alinéa 1, lettre b, de la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933. Les propriétaires peuvent, si nécessaire, demander au Conseil d’Etat de décréter
 l’expropriation à leur profit, selon les modalités prévues par les articles 30 et suivants de cette loi. (40)
-Délais pour équiper
-
-9 Dans un délai de 2 ans à compter du dépôt d’une demande définitive d’autorisation de construire fondée sur un plan localisé de quartier entré définitivement en force, la commune
-intéressée est tenue d’adopter les crédits destinés au financement des travaux nécessaires à la réalisation des équipements prévus par ce plan. Le département de l’aménagement, du
-logement et de l’énergie(38) informe immédiatement la commune du dépôt d’une telle demande d’autorisation. Ce délai est toutefois suspendu en cas de référendum municipal ou de
-recours dirigé contre le crédit municipal destiné à financer les travaux d’équipement. (40)
-10 A l’issue du délai visé à l’alinéa précédent, si l’instruction de la demande d’autorisation est terminée et s’il se déclare prêt à délivrer l’autorisation sollicitée, le département de
-l’aménagement, du logement et de l’énergie(38), d’office ou sur requête des propriétaires, demande à la commune de s’engager à commencer les travaux nécessaires à la réalisation
-des équipements prévus par le plan localisé de quartier au plus tard à l’ouverture du chantier. Ceux-ci, une fois commencés, doivent être poursuivis sans interruption.(40)
-11 La commune dispose d’un délai d’un mois pour produire l’engagement visé à l’alinéa précédent. (40)
-12 A défaut, les propriétaires peuvent demander au département de l’aménagement, du logement et de l’énergie (38) de mettre la commune défaillante en demeure de les réaliser. Si la
-sommation demeure sans suite, les propriétaires peuvent demander au département, soit de procéder d’office aux travaux prévus par la loi sur les routes, du 28 avril 1967, ou la loi sur
-les eaux, du 5 juillet 1961, soit de leur permettre d’équiper eux-mêmes leurs terrains selon les plans approuvés par ledit département. (40)
-13 Dans les deux cas prévus à l’alinéa 12, les propriétaires peuvent faire l’avance des frais nécessaires; ces frais sont répartis en proportion des surfaces brutes de plancher
-constructibles dont chaque parcelle dispose selon le plan. Dans un délai d’un an à compter de l’achèvement des travaux d’équipement à charge de la commune, celle-ci rembourse aux
-propriétaires la totalité de leurs avances de frais, y compris les intérêts. Dans ce cas, la taxe d’équipement prévue à l’article 4 est exigible sitôt le remboursement effectué.(40)
-14 Le délai de 2 ans visé à l’alinéa 9 s’applique également aux Services industriels de Genève pour la réalisation des éléments de base du programme d’équipement visés à l’alinéa 3,
-lettre c. (40)
+Art. 3A (43) Taxe d’équipement
+1 La taxe d’équipement constitue une contribution des propriétaires, cas échéant des superficiaires, aux coûts de réalisation, de modification ou d’adaptation des voies de
+communication publiques, en particulier celles prévues par le programme d’équipement tel que défini à l’article 3, alinéa 3, lettre a, de la présente loi.
+2 La taxe d’équipement est due par le propriétaire ou le superficiaire du terrain sur lequel doit être érigé le projet qui fait l’objet d’une autorisation définitive de construire. Elle est
+fonction de l’importance des constructions projetées. Elle n’excède en aucun cas 2,5% du coût de la construction autorisée.
+3 La taxe d’équipement consiste en un montant par mètre carré de surface brute de plancher autorisée. Celui-ci est arrêté par le Conseil d’Etat dans le règlement d’application de la
+présente loi. Il doit équivaloir au 75% des coûts moyens d’équipement des projets de développement, à l’échelle du canton. Le Conseil d’Etat revoit au moins tous les 5 ans le montant
+de la taxe d’équipement en tenant compte des dépenses réelles du Fonds intercommunal d’équipement.
+4 Lorsque le débiteur est une entité internationale visée par l’article 2, alinéa 1, de la loi fédérale sur les privilèges, les immunités et les facilités, ainsi que sur les aides financières
+accordés par la Suisse en tant qu’Etat hôte, du 22 juin 2007, la taxe d’équipement est calculée sur la base des frais effectifs d’équipement du périmètre concerné.
+5 Le canton, les communes, les établissements ou fondations de droit public sont exonérés des taxes d’équipement liées à la réalisation d’équipements publics du patrimoine
+administratif.
+6 Sont réservées les contributions prévues par la loi sur les eaux, du 5 juillet 1961, ainsi que d’éventuelles conventions spécifiques entre le propriétaire ou le superficiaire du terrain et
+la commune concernée conclues avec l’accord du Fonds intercommunal d’équipement.
+Art. 3B (43) Fonds intercommunal d’équipement
+1 Sous la forme d’une fondation de droit public dotée de la personnalité juridique, il est institué un Fonds intercommunal d’équipement (ci-après : Fonds).
+2 Le Fonds est déclaré d’utilité publique et exonéré de tous impôts directs cantonaux ou communaux.
+3 L’organisation, les modalités de fonctionnement et la surveillance du Fonds sont définies par les statuts annexés à la présente loi.
+4 Le Fonds rend les décisions de taxation, conformément à l’article 3A, les notifie aux débiteurs, et en gère le suivi.
+5 Le Fonds octroie aux communes qui lui en présentent la demande un financement jusqu’à concurrence de 75% des coûts du projet d’équipement, approuvés selon des standards de
+référence.
+6 Si les circonstances le justifient, le canton peut octroyer un prêt au Fonds en cas d’insuffisance temporaire de trésorerie.
+Art. 3C (43) Equipement
+1 La commune intéressée est tenue d’effectuer les travaux de réalisation, de modification ou d’adaptation des voies de communication publiques et des systèmes publics
+d’assainissement des eaux usées et pluviales nécessaires à l’équipement des parcelles concernées par l’autorisation de construire délivrée, cas échéant prévus par le plan localisé de
+quartier, au plus tard à l’ouverture du chantier. Ceux-ci doivent être terminés au plus tard à l’achèvement de l’ouvrage. La commune veille à adopter les crédits nécessaires à cette fin en
+temps utiles.
+2 Si la commune n’a pas entrepris les travaux précités à l’ouverture du chantier, les propriétaires ou superficiaires informent le département de l’aménagement, du logement et de
+l’énergie afin qu’il enjoigne la commune de les entamer dans un délai de 6 mois. Si, à l’échéance de ce délai, les travaux n’ont pas débuté, les propriétaires peuvent demander au
+département, soit de procéder d’office aux travaux prévus par la loi sur les routes, du 28 avril 1967, ou la loi sur les eaux, du 5 juillet 1961, soit de leur permettre d’équiper eux-mêmes
+leurs terrains, cas échéant selon les plans approuvés par ledit département.
+3 Dans les deux cas prévus à l’alinéa 2, les propriétaires ou superficiaires peuvent faire l’avance des frais nécessaires; ces frais sont répartis en proportion des surfaces brutes de
+plancher constructibles dont chaque parcelle dispose, cas échéant selon le plan. Dans un délai de 3 mois à compter de l’achèvement des travaux d’équipement à charge de la
+commune, celle-ci rembourse aux propriétaires ou superficiaires la totalité de leurs avances de frais, y compris les intérêts.
+4 Dans le même délai que celui visé à l’alinéa 1, les Services industriels de Genève sont tenus de réaliser, de modifier ou de maintenir les conduites d’eau et d’énergie visées à l’article
+3, alinéa 3, lettre c, de la présente loi.
+5 En cas d’avance des frais nécessaires par les propriétaires ou superficiaires conformément à l’alinéa 3, le délai de paiement de la taxe d’équipement est différé jusqu’au
+remboursement desdits frais par la commune.
 Art. 4 (10) Règlement de quartier
 1 Les plans localisés de quartier sont accompagnés d’un règlement de quartier qui détermine notamment :
-a) la répartition des frais de construction des voies de communication et de leur équipement, selon accord préalable avec l’autorité municipale;
-b) les modalités selon lesquelles les espaces libres prévus par le plan sont, soit incorporés aux parcelles sur lesquelles les immeubles sont construits, soit cédés gratuitement à la
-commune si elle en fait la demande;
-c) la répartition du coût des terrains destinés à des installations d’intérêt public;
-d) les garanties (notamment servitudes, engagements financiers, cessions fiduciaires de droits à bâtir) fixées dans chaque cas particulier pour assurer la réalisation de l’ensemble
-et, le cas échéant, les remaniements parcellaires nécessaires.(40)
+a) les modalités selon lesquelles les espaces libres prévus par le plan sont, soit incorporés aux parcelles sur lesquelles les immeubles sont construits, soit cédés gratuitement à la
+commune si elle en fait la demande;(43)
+b) les garanties (notamment servitudes, engagements financiers, cessions fiduciaires de droits à bâtir) fixées dans chaque cas particulier pour assurer la réalisation de l’ensemble
+et, le cas échéant, les remaniements parcellaires nécessaires.(43)
 2 A défaut de règlement de quartier adopté spécialement ou de conventions particulières, les dispositions du règlement type annexé au règlement d’exécution de la présente loi sont
-applicables et le Conseil d’Etat fixe de cas en cas les participations aux frais d’équipement et les conditions relatives à la limitation des loyers ou des prix.
-3 En règle générale, les prestations prévues à l’alinéa 1, lettres a et c, sont assurées par le paiement d’une taxe d’équipement calculée en fonction des frais d’équipement public du
-quartier considéré, de l’importance et de la destination des constructions et installations projetées.
-4 En exécution de l’alinéa 1, lettre d, et de l’article 3, alinéa 4, lettre b, le Conseil d’Etat peut exiger, soit par règlement de quartier, soit par décision particulière, que soit réalisé un
+applicables et le Conseil d’Etat fixe de cas en cas les conditions relatives à la limitation des loyers ou des prix.(43)
+3 En exécution de l’alinéa 1, lettre d, et de l’article 3, alinéa 4, lettre b, le Conseil d’Etat peut exiger, soit par règlement de quartier, soit par décision particulière, que soit réalisé un
 remaniement parcellaire, à l’intérieur de tout ou partie du périmètre du plan pour permettre la réalisation de constructions conformes au plan, dès le stade de la procédure d’autorisation
 de construire. Le règlement annexé au plan localisé de quartier peut imposer un remaniement parcellaire dans la mesure où les droits à bâtir sont répartis équitablement entre les
-propriétaires concernés ou sur la base d’un accord conclu entre eux.(40)
+propriétaires concernés ou sur la base d’un accord conclu entre eux.(43)
 Cessions fiduciaires de droits à bâtir
 
-5 Afin de favoriser la réalisation du plan localisé de quartier, les droits à bâtir ne pouvant s’exercer dans un sous-périmètre peuvent être soumis à l’obligation d’une cession fiduciaire à
+4 Afin de favoriser la réalisation du plan localisé de quartier, les droits à bâtir ne pouvant s’exercer dans un sous-périmètre peuvent être soumis à l’obligation d’une cession fiduciaire à
 l’Etat de Genève, à charge pour celui-ci de les rétrocéder aux mêmes conditions au cédant initial si celui-ci, ou son successeur, démontre être en mesure de poursuivre lui-même ou
 par l’intermédiaire d’un tiers leur réalisation ou, à défaut, de les céder à des tiers au prix maximal admis par l’Etat dans les plans financiers, le prix de vente étant rétrocédé au cédant
-initial ou à ses successeurs ou à toute autre personne qu'il aurait désigné.(40)
+initial ou à ses successeurs ou à toute autre personne qu'il aurait désigné.(43)
 Art. 4A (26) Catégories de logements
 1 Dans les périmètres sis en zone de développement et dont la zone primaire est la zone villa, celui qui réalise des logements a le choix entre :
 a) la construction de logements soumis au régime HM, au sens de l'article 16, alinéa 1, lettre d, de la loi générale sur le logement et la protection des locataires, du 4 décembre
@@ -179,6 +194,7 @@ plan de zone, voire de la région considérée. Dans des cas de peu d'importance
 Art. 4B (31) Catégories de logements dans le quartier « Praille-Acacias-Vernets »
 1 Les logements construits dans le périmètre du quartier « Praille-Acacias-Vernets » sur toutes les parcelles propriété d’une collectivité publique, au sens de l’article 98 de la
 constitution de la République et canton de Genève, du 14 octobre 2012, sont des appartements à louer.(41)
+
 2 A l'échelle de l'ensemble du périmètre, deux tiers des logements réalisés sur des parcelles propriété d'une collectivité publique sont des logements d'utilité publique au sens de la loi
 pour la construction de logements d'utilité publique, du 24 mai 2007.
 3 A l'échelle de l'ensemble du périmètre, la moitié des logements réalisés sur des parcelles propriété d'une collectivité publique sont soumis au régime de l'article 16 de la loi générale
@@ -198,10 +214,9 @@ parts sociales) répondent, par le nombre, le type et le prix des logements pré
 occupés par leur propriétaire, sauf justes motifs agréés par le département. Sont notamment considérés comme des justes motifs :
 1° des circonstances imprévisibles au moment de l’acquisition du logement, soit, notamment, le divorce des acquéreurs, le décès, la mutation temporaire dans un autre lieu
 de travail ou un état de santé ne permettant plus le maintien dans le logement,
-
 2° le fait que le propriétaire du bien-fonds ait reçu le ou les appartements concernés en paiement du prix du terrain pour permettre la construction de logements prévus sur
 son bien-fonds ou une circonstance d’échange analogue,
-3° une situation sur le marché du logement ne permettant pas de trouver un acquéreur au prix contrôlé et admis par l’Etat; (43)
+3° une situation sur le marché du logement ne permettant pas de trouver un acquéreur au prix contrôlé et admis par l’Etat; (44)
 Bâtiments commerciaux et artisanaux
 
 c) les bâtiments destinés aux commerces, aux autres activités du secteur tertiaire et à l’artisanat répondent, par leur nombre, leur situation et leur type à un besoin d’intérêt
@@ -244,36 +259,36 @@ b) pour les sociétés et personnes morales, à l’adresse du siège social;
 c) pour les propriétaires collectifs, à l’adresse de l’un d’entre eux ou de leur représentant, ou encore du régisseur.
 Les propriétaires domiciliés à l’étranger, ceux dont l’adresse est inconnue, ainsi que les destinataires non atteints par l’avis sont réputés valablement prévenus par la publication faite
 dans la Feuille d’avis officielle. L’avis aux propriétaires n’indique que le numéro de la parcelle du fonds principal. Le numéro d’une parcelle ayant le caractère de dépendance de ce
-fonds n’est pas mentionné (dessertes, chemins privés).(44)
+fonds n’est pas mentionné (dessertes, chemins privés).(45)
 Observations
 
 3 Pendant la durée de l’enquête publique, chacun peut prendre connaissance du projet à la mairie ou au département de l’aménagement, du logement et de l’énergie (38) et adresser à
-ce dernier ses observations.(44)
+ce dernier ses observations.(45)
 Préavis communal
 
 4 Simultanément à l’ouverture de l’enquête publique, le département de l’aménagement, du logement et de l’énergie transmet à la commune le projet de plan pour qu’il soit porté à
 l’ordre du jour du Conseil municipal. A l’issue de l’enquête, le département de l’aménagement, du logement et de l’énergie transmet en principe dans un délai de 60 jours, à la
 commune les observations reçues. L’autorité municipale doit communiquer son préavis dans un délai de 45 jours à compter de la réception des observations. Son silence vaut
-approbation sans réserve.(44)
+approbation sans réserve.(45)
 5 L'enquête publique et l’avis aux propriétaires visés aux alinéas 1 et 2 sont toutefois facultatifs en cas d'accord des propriétaires concernés et lorsque le périmètre du projet de plan
 localisé de quartier est compris dans celui d'un plan directeur de quartier en force depuis moins de 10 ans. En l'absence d'enquête publique, le département de l’aménagement, du
 logement et de l’énergie transmet à la commune le projet de plan pour qu’il soit porté à l’ordre du jour du Conseil municipal. L’autorité municipale doit alors communiquer son préavis
-dans un délai de 45 jours à compter de la réception du projet de plan. Son silence vaut approbation sans réserve.(44)
+dans un délai de 45 jours à compter de la réception du projet de plan. Son silence vaut approbation sans réserve.(45)
 Projet de décision
 
 6 Au terme de la procédure fixée aux alinéas 1 à 5, le département de l’aménagement, du logement et de l’énergie examine, en principe dans un délai de 90 jours, si des modifications
-doivent être apportées au projet de plan localisé de quartier pour tenir compte des observations recueillies et du préavis communal.(44)
+doivent être apportées au projet de plan localisé de quartier pour tenir compte des observations recueillies et du préavis communal.(45)
 Modification d'un projet de plan localisé de quartier en cours de procédure
 
 7 Seules les modifications essentielles du projet de plan localisé de quartier, soit celles qui ont pour conséquence un changement fondamental de ses caractéristiques, nécessitent
-l'engagement d'une nouvelle procédure.(44)
+l'engagement d'une nouvelle procédure.(45)
 Publication
 
-8 A l’issue du délai référendaire, le projet de plan localisé de quartier fait l’objet d’une publication dans la Feuille d’avis officielle et d’affichage dans la commune. (44)
+8 A l’issue du délai référendaire, le projet de plan localisé de quartier fait l’objet d’une publication dans la Feuille d’avis officielle et d’affichage dans la commune. (45)
 Opposition
 
 9 Pendant un délai de 30 jours à compter de la première publication, toute personne, organisation ou autorité qui dispose de la qualité pour recourir contre le plan localisé de quartier
-peut déclarer son opposition, par acte écrit et motivé, au Conseil d’Etat. (44)
+peut déclarer son opposition, par acte écrit et motivé, au Conseil d’Etat. (45)
 Décision sur opposition et adoption du plan
 
 10 Le Conseil d’Etat statue sur les oppositions en principe dans un délai de 60 jours après la fin de la procédure d’opposition, le cas échéant modifie le projet et adopte ensuite le plan
@@ -282,42 +297,41 @@ L’alinéa 6 est applicable en cas de modifications essentielles. Le délai pr�
 a) application de l'alinéa 10;
 b) ouverture d’une nouvelle procédure d’opposition, ou
 c) procédure menée simultanément avec celle relative à un projet de modification du régime des zones, dans l’hypothèse visée à l’alinéa 12, dernière phrase.
-L’adoption du plan fait l’objet d’une publication dans la Feuille d’avis officielle. (44)
+L’adoption du plan fait l’objet d’une publication dans la Feuille d’avis officielle. (45)
 11 Toutefois, dans l’hypothèse où une commune a formé une opposition au projet et que le Conseil d’Etat entend la rejeter, il en saisit préalablement le Grand Conseil qui statue sur
 celle-ci en principe dans un délai de 90 jours à compter de sa réception, sous forme de résolution. Si l’opposition est acceptée, le Conseil d’Etat doit modifier le plan en conséquence. Il
-est ensuite procédé conformément à l’alinéa 10.(44)
+est ensuite procédé conformément à l’alinéa 10.(45)
 Recours
 
-12 Le recours contre l’adoption du plan est régi par l’article 35 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987. (44)
+12 Le recours contre l’adoption du plan est régi par l’article 35 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987. (45)
 Concours avec une modification du régime des zones
 
 13 Lorsqu’une modification des limites de zones est mise à l’enquête publique en vertu de l’article 16 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin
 1987, le département de l’aménagement, du logement et de l’énergie(38) peut mettre simultanément, ou sitôt après, à l’enquête publique un projet de plan localisé de quartier portant
 sur un périmètre situé à l’intérieur de la nouvelle zone à créer; il peut procéder de même pour solliciter le préavis de la commune et ouvrir la procédure d’opposition. Dans cette
-hypothèse, le Conseil d’Etat ne peut toutefois pas approuver le plan localisé de quartier tant que la modification des limites des zones n’a pas été adoptée par le Grand Conseil.(44)
+hypothèse, le Conseil d’Etat ne peut toutefois pas approuver le plan localisé de quartier tant que la modification des limites des zones n’a pas été adoptée par le Grand Conseil.(45)
 Adoption
 
 14 Le plan fait règle tant qu’il n’a pas été abrogé ou modifié par une décision subséquente du Conseil d’Etat. L’article 13B de la loi d’application de la loi fédérale sur l’aménagement du
-territoire, du 4 juin 1987, est toutefois réservé.(44)
+territoire, du 4 juin 1987, est toutefois réservé.(45)
 Effets généraux
 
-15 Le plan localisé de quartier ne comporte pour l’Etat et les communes aucune obligation d’exécuter les travaux prévus. (44)
-16 Le plan fait règle tant qu’il n’a pas été abrogé ou modifié par une décision subséquente du Conseil d’Etat. (44)
+15 Le plan localisé de quartier ne comporte pour l’Etat et les communes aucune obligation d’exécuter les travaux prévus. (45)
+16 Le plan fait règle tant qu’il n’a pas été abrogé ou modifié par une décision subséquente du Conseil d’Etat. (45)
 Art. 6A (14) Déclaration d’utilité publique
 Afin d’éviter les effets de servitudes de restriction à bâtir, le Grand Conseil peut déclarer d’utilité publique la réalisation d’un plan localisé de quartier pour autant qu’au moins 60% des
 surfaces de plancher, réalisables selon ce plan, soient destinées à l’édification de logements d’utilité publique au sens des articles 15 et suivants de la loi générale sur le logement et la
 protection des locataires, du 4 décembre 1977. La déclaration d’utilité publique s’applique uniquement à la levée des servitudes de restriction à bâtir.
-
-Art. 7 (11) Recours
+Art. 7 (43) Recours
 Les modalités de recours prévues par les articles 145, 146 et 149 de la loi sur les constructions et les installations diverses, du 14 avril 1988, sont applicables aux décisions du
-département de l’aménagement, du logement et de l’énergie(38) prises sur la base de la présente loi.
+département de l’aménagement, du logement et de l’énergie, prises sur la base de la présente loi, ainsi qu’à celles du Fonds, prises sur la base de l’article 3A de la présente loi.
 Art. 8 (2) Restrictions de droit public
 Les immeubles soumis aux dispositions de la présente loi sont grevés, conformément aux prescriptions réglementaires, des restrictions de droit public y relatives et des hypothèques
 légales garantissant le paiement des prestations dues et des amendes encourues; mention et inscriptions en sont faites au registre foncier.
-Art. 8A (43) Aliénation des logements destinés à la vente
+Art. 8A (44) Aliénation des logements destinés à la vente
 Si un logement destiné à la vente selon l’article 5, alinéa 1, lettre b, est loué pendant la période de contrôle instituée par l’article 5, alinéa 3, son aliénation ne peut en principe pas être
 autorisée en application de l’article 39, alinéa 4, lettre a, de la loi sur les démolitions, transformations et rénovations de maisons d’habitation, du 25 janvier 1996.
-Art. 9 (43) Mesures et sanctions
+Art. 9 (44) Mesures et sanctions
 1 Tout contrevenant aux dispositions légales et réglementaires ou aux conditions fixées pour le déclassement est passible d’une amende administrative n’excédant pas 20% du prix de
 revient total de l’immeuble tel qu’il a été prévu par le plan financier.
 2 Au surplus, les mesures et sanctions prévues aux titres V et VI de la loi sur les constructions et les installations diverses, du 14 avril 1988, sont applicables par analogie.
@@ -338,6 +352,12 @@ Modifications du 23 janvier 2015
 
 5 La teneur de l’article 3, alinéa 1, qui prévalait avant le 21 mars 2015 reste applicable aux plans localisés de quartier adoptés ou aux projets de plans localisés de quartier mis à
 l’enquête publique avant cette date.(40)
+Modifications du 1 er septembre 2016
+6 Les modifications apportées par la loi 11783 modifiant la loi générale sur les zones de développement, du 1 er septembre 2016, s’appliquent à toutes les autorisations de construire
+délivrées après leur entrée en vigueur, ainsi qu’aux autorisations déjà délivrées et dont la taxe demeure due, sous réserve du montant de ladite taxe. (43)
+7 Les montants perçus au titre de la taxe d’équipement avant l’entrée en vigueur de la modification du 1 er septembre 2016 sont versés au Fonds s’ils n’ont pas fait l’objet d’une
+demande d’allocation dans un délai de 5 ans à compter de leur perception. Sont déterminantes à cet effet les demandes de rétrocession assorties de toutes les pièces justificatives
+requises. (43)
 
 RSG
 
@@ -451,11 +471,15 @@ Entrée en vigueur
 
 23.01.2015
 23.12.2015
-22.09.2016
-23.09.2016
+01.09.2016
 
 21.03.2015
 23.12.2015
+01.01.2017
+
+22.09.2016
+23.09.2016
+
 19.11.2016
 19.11.2016
 
@@ -514,6 +538,9 @@ n.t. : 2/3, 3/1a, 3/1c, 3/1e, 3/3b, 3/5, 3/6, 3/8, 3/13, 3/14, 4/1d, 4/4, 5A/1, 
 a. : 12/1
 41. n.t. : 4B/1
 42. n.t. : rectification selon 7C/1, B 2 05 (3/7)
-43. n. : 8A; n.t. : 5/1b, 9
-44. n. : (d. : 6/2-15 >> 6/3-16) 6/2;
+43. n. : 3A, 3B, 3C, 12/6, 12/7;
+n.t. : 2/1b, 3/2, 4/2, 7;
+a. : 3/9, 3/10, 3/11, 3/12, 3/13, 3/14, 4/1a, 4/1c ( d. : 4/1b, 4/1d >> 4/1a-b), 4/3 ( d. : 4/4-5 >> 4/3-4)
+44. n. : 8A; n.t. : 5/1b, 9
+45. n. : (d. : 6/2-15 >> 6/3-16) 6/2;
 n.t. : 6/4, 6/5, 6/6, 6/11
