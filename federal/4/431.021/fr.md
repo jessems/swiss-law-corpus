@@ -5,687 +5,311 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/868"
 title: "Ordonnance du 21 novembre 2007 sur l'harmonisation de registres (OHR)"
 short: "OHR"
 lang: "fr"
-version: "2009-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/868/20090201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-868-20090201-fr-pdf-a.pdf"
-format: "pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/868/20170101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-868-20170101-fr-xml-1.xml"
+format: "akn"
 ---
 
-Ordonnance
-sur l’harmonisation de registres
-
 431.021
+
+Ordonnance <br>sur l’harmonisation de registres
 
 (OHR)
-du 21 novembre 2007 (Etat le 1er février 2009)
+
+du 21 novembre 2007 (Etat le 1<sup>er</sup> janvier 2017)
 
 Le Conseil fédéral suisse,
-vu les art. 10, al. 2, 14, al. 1 et 2, 15, al. 2, 19 et 20 de la loi du 23 juin 2006 sur
-l’harmonisation de registres (LHR)1,
+
+vu les art. 10, al. 2, 14, al. 1 et 2, 15, al. 2, 19 et 20 de la loi du 23 juin 2006 sur l’harmonisation de registres (LHR)[^1],
+
 arrête:
 
-Section 1
+# Section 1 Dispositions générales
 
-Dispositions générales
+###### Art. 1 Objet
 
-Art. 1
+<sup>1</sup> Dans le cadre de l’harmonisation de registres, la présente ordonnance règle
 
-Objet
+- a. la tenue des registres officiels de personnes (registres);
+- b. l’échange de données entre les registres;
+- c. la livraison à l’Office fédéral de la statistique (OFS) de données en provenance de ces registres.
 
-1 Dans le cadre de l’harmonisation de registres, la présente ordonnance règle
+<sup>2</sup> Elle règle par ailleurs la plateforme centrale informatique de communication de la Confédération (sedex).
 
-a.
+<sup>3</sup> Elle contient des dispositions complémentaires sur le numéro d’assuré AVS.
 
-la tenue des registres officiels de personnes (registres);
-
-b.
-
-l’échange de données entre les registres;
-
-c.
-
-la livraison à l’Office fédéral de la statistique (OFS) de données en provenance de ces registres.
-
-2 Elle règle par ailleurs la plateforme centrale informatique de communication de la
-
-Confédération (sedex).
-3 Elle contient des dispositions complémentaires sur le numéro d’assuré AVS.
-
-Art. 2
-
-Définitions
+###### Art. 2 Définitions
 
 Au sens de la présente ordonnance, on entend par:
-a.2 ménage privé: l’ensemble des personnes qui occupent le même logement
-dans le même bâtiment;
-abis.3 ménages collectifs:
-1. les homes pour personnes âgées et les établissements médico-sociaux,
-2. les foyers et les maisons d’éducation pour enfants et adolescents,
-3. les internats et les foyers d’étudiants,
-4. les établissements pour handicapés,
 
-RO 2007 6719
-1
-RS 431.02
-2
-Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 19 déc. 2008 sur le recensement,
-en vigueur depuis le 1er fév. 2009 (RS 431.112.1).
-3
-Introduit par le ch. 3 de l’annexe à l’O du 19 déc. 2008 sur le recensement, en vigueur
-depuis le 1er fév. 2009 (RS 431.112.1).
+- a.[^2] *ménage privé:*l’ensemble des personnes qui occupent le même logement dans le même bâtiment;
+- a<sup>bis</sup>.[^3]
+  *ménages collectifs:*
+  - 1. les homes pour personnes âgées et les établissements médico-sociaux,
+  - 2. les foyers et les maisons d’éducation pour enfants et adolescents,
+  - 3. les internats et les foyers d’étudiants,
+  - 4. les établissements pour handicapés,
+  - 5. les hôpitaux, les établissements de soins et autres institutions dans le domaine de la santé,
+  - 6. les établissements d’exécution des peines et mesures,
+  - 7. les centres d’hébergement de requérants d’asile,
+  - 8. les monastères et les établissements d’hébergement de congrégations et autres associations religieuses;
+- b. *sedex:*plateforme centrale informatique de communication que la Confédération met à la disposition des services autorisés pour la transmission sécurisée de données (secure data exchange);
+- c. *jeton («token»):*élément unique, non falsifiable, qui sert à identifier un participant ou une participante au sein d’un réseau informatique (p. ex. au sein d’Internet).
 
-1
+# Section 2 Tenue des registres
 
-431.021
-5.
-6.
-7.
-8.
+###### Art. 3 Modifications
 
-Statistique
+<sup>1</sup> L’OFS doit être préalablement informé de toute modification substantielle ou suppression de registre au sens de l’art. 2 LHR.
 
-les hôpitaux, les établissements de soins et autres institutions dans le
-domaine de la santé,
-les établissements d’exécution des peines et mesures,
-les centres d’hébergement de requérants d’asile,
-les monastères et les établissements d’hébergement de congrégations et
-autres associations religieuses;
+<sup>2</sup> Est substantielle toute modification qui affecte les objectifs de la statistique fédérale, en particulier lorsque les identificateurs, les caractères requis ou le rythme d’actualisation sont touchés.
 
-b.
+###### Art. 4 Protection des données
 
-sedex: plateforme centrale informatique de communication que la Confédération met à la disposition des services autorisés pour la transmission sécurisée de données (secure data exchange);
+Les services qui tiennent les registres visés à l’art. 2 LHR sont personnellement responsables de la protection des données dans le cadre de la tenue de ces registres.
 
-c.
+# Section 3 Transmission de données
 
-jeton («token»): élément unique, non falsifiable, qui sert à identifier un participant ou une participante au sein d’un réseau informatique (p. ex. au sein
-d’Internet).
+###### Art. 5 Principes
 
-Section 2
+<sup>1</sup> L’échange de données entre les registres visés à l’art. 2 LHR et la livraison de données à l’OFS se font via sedex ou au moyen de supports électroniques de données selon les directives de l’OFS.
 
-Tenue des registres
+<sup>2</sup> L’échange de données au sein d’un canton peut avoir lieu par l’intermédiaire de systèmes mis en place à cet effet par ledit canton et ses communes.
 
-Art. 3
+<sup>3</sup> La Confédération met sedex gratuitement à la disposition des services qui tiennent des registres. Elle prend à sa charge les coûts de développement, d’exploitation et d’entretien de cette plateforme.
 
-Modifications
+<sup>4</sup> L’OFS est l’unité responsable de sedex à la Confédération. Il peut en confier l’exploitation à des tiers.
 
-1 L’OFS
+###### Art. 6 Echange de données entre les registres des habitants
 
-doit être préalablement informé de toute modification substantielle ou
-suppression de registre au sens de l’art. 2 LHR.
+<sup>1</sup> L’échange de données entre les registres des habitants lors d’arrivées et de départs se fait de manière continue.
 
-2 Est substantielle toute modification qui affecte les objectifs de la statistique fédérale, en particulier lorsque les identificateurs, les caractères requis ou le rythme
-d’actualisation sont touchés.
+<sup>2</sup> L’échange intercantonal de données se fait sous forme cryptée.
 
-Art. 4
+<sup>3</sup> L’OFS coordonne la préparation de la mise en œuvre de l’échange de données via sedex, d’entente avec les cantons et l’Association eCH.
 
-Protection des données
+###### Art. 7 Livraison de données des registres fédéraux à l’OFS
 
-Les services qui tiennent les registres visés à l’art. 2 LHR sont personnellement
-responsables de la protection des données dans le cadre de la tenue de ces registres.
+<sup>1</sup> Les données des registres visés à l’art. 2, al. 1, LHR sont livrées gratuitement à l’OFS.
 
-Section 3
+<sup>2</sup> L’OFS peut contrôler la qualité des données livrées. S’il constate que celles-ci sont incomplètes ou erronées, il peut ordonner une nouvelle livraison pour le même jour de référence; il précise alors quelles données doivent lui être livrées encore une fois et la date de leur livraison.
 
-Transmission de données
+<sup>3</sup> Le contenu et la périodicité des livraisons de données sont réglés par l’ordonnance du 30 juin 1993 concernant l’exécution des relevés statistiques fédéraux[^4].
 
-Art. 5
+###### Art. 8 Livraison de données des registres cantonaux à l’OFS
 
-Principes
+<sup>1</sup> Les services qui tiennent les registres visés à l’art. 2, al. 2, LHR livrent quatre fois par an à l’OFS les données au sens de l’art. 6 LHR. Le canton désigne le service responsable de la livraison de ces données.
 
-1 L’échange de données entre les registres visés à l’art. 2 LHR et la livraison de
+<sup>2</sup> Les données livrées se rapportent successivement au 31 mars, au 30 juin, au 30 septembre et au 31 décembre. Les données doivent parvenir à l’OFS au plus tard le dernier jour du mois suivant le jour de référence. Le premier jour de référence est le 31 mars 2010.
 
-données à l’OFS se font via sedex ou au moyen de supports électroniques de données selon les directives de l’OFS.
-2 L’échange de données au sein d’un canton peut avoir lieu par l’intermédiaire de
+<sup>3</sup>
 
-systèmes mis en place à cet effet par ledit canton et ses communes.
-3 La Confédération met sedex gratuitement à la disposition des services qui tiennent
+Les données livrées à l’OFS doivent chaque fois être complètes. Elles doivent contenir au minimum les informations suivantes:
 
-des registres. Elle prend à sa charge les coûts de développement, d’exploitation et
-d’entretien de cette plateforme.
-4 L’OFS est l’unité responsable de sedex à la Confédération. Il peut en confier
+- a. les personnes annoncées dans la commune le jour de référence, indépendamment de la relation d’annonce conformément au catalogue des caractères;
+- b. les personnes décédées au cours des douze mois précédant le jour de référence;
+- c. les personnes ayant quitté la commune au cours des douze mois précédant le jour de référence.
 
-l’exploitation à des tiers.
+<sup>4</sup> Si les données sont livrées régulièrement au moyen d’un support électronique, l’OFS doit en être avisé au plus tard trois mois avant le premier jour de référence.
 
-2
+###### Art. 9 Ménages collectifs
 
-Harmonisation de registres - O
+Les cantons s’assurent que les personnes vivant dans des ménages collectifs sont inscrites dans les registres visés à l’art. 2, al. 2, LHR.
 
-Art. 6
+###### Art. 10 Validation des données pour la statistique
 
-431.021
+<sup>1</sup> L’OFS exploite un service de validation afin de garantir que les données livrées par les registres visés à l’art. 2, al. 2, LHR remplissent les critères de qualité requis.
 
-Echange de données entre les registres des habitants
+<sup>2</sup>
 
-1 L’échange de données entre les registres des habitants lors d’arrivées et de départs
+Ce service de validation contrôle que:
 
-se fait de manière continue.
-2 L’échange intercantonal de données se fait sous forme cryptée.
-3 L’OFS coordonne la préparation de la mise en œuvre de l’échange de données via
+- a. les données livrées sont complètes;
+- b. le contenu du registre au sens de l’art. 6 LHR y figure;
+- c. les identificateurs sont appliqués correctement et que les exigences du catalogue des caractères sont respectées;
+- d. l’identificateur fédéral de bâtiment (EGID) est correct et que l’identificateur fédéral de logement (EWID) est plausible, après comparaison avec le registre fédéral des bâtiments et des logements (RegBL);
+- e. les informations relatives à une personne donnée sont plausibles compte tenu des règles de plausibilité.
 
-sedex, d’entente avec les cantons et l’Association eCH.
-Art. 7
+<sup>3</sup> L’OFS fixe les règles de plausibilité dans une directive et publie cette dernière sur Internet.
 
-Livraison de données des registres fédéraux à l’OFS
+<sup>4</sup> Il communique les erreurs constatées au service chargé de la livraison des données selon l’art. 8, al. 1. Ce service fait le nécessaire pour que les erreurs soient corrigées.
 
-1 Les données des registres visés à l’art. 2, al. 1, LHR sont livrées gratuitement à
+<sup>5</sup> Si les données livrées sont incomplètes ou erronées, l’OFS peut ordonner une nouvelle livraison pour le même jour de référence. Il précise alors quelles données doivent lui être livrées encore une fois et fixe la date de livraison.
 
-l’OFS.
-2 L’OFS peut contrôler la qualité des données livrées. S’il constate que celles-ci sont
+<sup>6</sup> Le service de validation répertorie dans un protocole le nombre et le type des erreurs constatées de telle manière qu’il ne soit pas possible de faire des recoupements avec des données personnelles.
 
-incomplètes ou erronées, il peut ordonner une nouvelle livraison pour le même jour
-de référence; il précise alors quelles données doivent lui être livrées encore une fois
-et la date de leur livraison.
-3 Le contenu et la périodicité des livraisons de données sont réglés par l’ordonnance
+# Section 4 Utilisation de sedex
 
-du 30 juin 1993 concernant l’exécution des relevés statistiques fédéraux4.
-Art. 8
+###### Art. 11 Raccordement des registres cantonaux
 
-Livraison de données des registres cantonaux à l’OFS
+<sup>1</sup> Le service compétent au sens de l’art. 9 LHR indique à l’OFS quels sont, sur le territoire cantonal, les services tenant des registres visés à l’art. 2, al. 2, LHR qui sont raccordés à sedex.
 
-1 Les services qui tiennent les registres visés à l’art. 2, al. 2, LHR livrent quatre fois
+<sup>2</sup> Ces derniers sont eux-mêmes responsables de leur raccordement à sedex.
 
-par an à l’OFS les données au sens de l’art. 6 LHR. Le canton désigne le service
-responsable de la livraison de ces données.
-2 Les données livrées se rapportent successivement au 31 mars, au 30 juin, au
+###### Art. 12 Adaptateur de raccordement
 
-30 septembre et au 31 décembre. Les données doivent parvenir à l’OFS au plus tard
-le dernier jour du mois suivant le jour de référence. Le premier jour de référence est
-le 31 mars 2010.
-3 Les données livrées à l’OFS doivent chaque fois être complètes. Elles doivent
+<sup>1</sup> La transmission de données via sedex se fait exclusivement par l’intermédiaire d’un adaptateur de raccordement à sedex.
 
-contenir au minimum les informations suivantes:
-a.
+<sup>2</sup> La Confédération développe cet adaptateur et le met gratuitement à la disposition des services qui tiennent les registres. Elle prend à sa charge les coûts d’optimisation de cet adaptateur.
 
-les personnes annoncées dans la commune le jour de référence, indépendamment de la relation d’annonce conformément au catalogue des caractères;
+<sup>3</sup> Les services qui tiennent les registres visés à l’art. 2, al. 2, LHR prennent à leur charge les frais d’installation et d’exploitation de l’adaptateur, ainsi que les coûts d’adaptation de leur logiciel et de leur matériel.
 
-b.
+###### Art. 13 Certification
 
-les personnes décédées au cours des douze mois précédant le jour de référence;
+<sup>1</sup> Le logiciel du registre doit être certifié pour l’utilisation de sedex.
 
-c.
+<sup>2</sup> La certification se fait par déclaration spontanée du donneur de licence au service de certification. Par cette déclaration, le donneur de licence confirme que son logiciel peut communiquer avec sedex par l’intermédiaire de l’adaptateur de raccordement conformément aux prescriptions de la Confédération.
 
-les personnes ayant quitté la commune au cours des douze mois précédant le
-jour de référence.
+<sup>3</sup> L’OFS fait office de service de certification. Il tient une liste des logiciels de registre autorisés par déclaration spontanée.
 
-4 Si les données sont livrées régulièrement au moyen d’un support électronique,
+###### Art. 14 Transmission de données
 
-l’OFS doit en être avisé au plus tard trois mois avant le premier jour de référence.
+<sup>1</sup> Les données sont transmises via sedex sous forme cryptée dans une enveloppe électronique.
 
-4
+<sup>2</sup> Chaque transmission fait l’objet d’un protocole. Les données transmises ne peuvent être lues que par le destinataire qui y est autorisé.
 
-RS 431.012.1
+<sup>3</sup> Pour chaque transmission effectuée avec succès, sedex envoie une confirmation à l’émetteur.
 
-3
+<sup>4</sup> Si le service autorisé ne prend pas livraison de l’enveloppe dans un délai d’un mois, celle-ci est effacée avec son contenu.
 
-431.021
-Art. 9
+###### Art. 15 Utilisation de sedex à d’autres fins officielles
 
-Statistique
+<sup>1</sup> Toute transmission de données via sedex effectuée à d’autres fins officielles doit se faire conformément aux directives de l’OFS.
 
-Ménages collectifs
+<sup>2</sup> La perception d’émoluments par l’OFS est réglée par l’ordonnance du 25 juin 2003 sur les émoluments et indemnités perçus pour les prestations de services statistiques des unités administratives de la Confédération[^5].
 
-Les cantons s’assurent que les personnes vivant dans des ménages collectifs sont
-inscrites dans les registres visés à l’art. 2, al. 2, LHR.
-Art. 10
+###### Art. 16 Protection des données
 
-Validation des données pour la statistique
+Les autres utilisateurs qui ont recours à sedex doivent prendre les mêmes mesures de protection des données que les services qui tiennent les registres.
 
-1 L’OFS exploite un service de validation afin de garantir que les données livrées par
+###### Art. 17 Identité numérique
 
-les registres visés à l’art. 2, al. 2, LHR remplissent les critères de qualité requis.
-2 Ce service de validation contrôle que:
+<sup>1</sup> Une identité numérique est attribuée gratuitement aux services qui tiennent les registres et qui sont raccordés à sedex.
 
-a.
+<sup>2</sup> L’OFS tient une liste de ces services et de leur identité numérique.
 
-les données livrées sont complètes;
+<sup>3</sup>
 
-b.
+L’Office fédéral de l’informatique et de la télécommunication délivre à chacun de ces services ainsi qu’à chacun des autres utilisateurs de sedex un certificat servant:
 
-le contenu du registre au sens de l’art. 6 LHR y figure;
+- a. à vérifier leur signature électronique;
+- b. à les authentifier;
+- c. à crypter les données électroniques qui leur sont destinées.[^6]
 
-c.
+<sup>4</sup> …[^7]
 
-les identificateurs sont appliqués correctement et que les exigences du catalogue des caractères sont respectées;
+# Section 5 Numéro d’assuré AVS
 
-d.
+###### Art. 18 Annonce d’utilisation systématique du numéro d’assuré AVS à la Centrale de compensation (CdC)
 
-l’identificateur fédéral de bâtiment (EGID) est correct et que l’identificateur
-fédéral de logement (EWID) est plausible, après comparaison avec le registre fédéral des bâtiments et des logements (RegBL);
+Le service compétent au sens de l’art. 9 LHR annonce collectivement, pour tous les services du canton qui tiennent les registres visés à l’art. 2, al. 2, LHR, l’utilisation systématique du numéro d’assuré, conformément à l’art. 134<sup>ter</sup> du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants (RAVS)[^8], à la Centrale de compensation (CdC).
 
-e.
+###### Art. 19 Première mise à jour complète des registres au sein du canton
 
-les informations relatives à une personne donnée sont plausibles compte tenu
-des règles de plausibilité.
+<sup>1</sup> Le service compétent au sens de l’art. 9 LHR s’assure que tous les services au sein du canton qui tiennent les registres visés à l’art. 2, al. 2, LHR demandent la première attribution globale et la communication du numéro d’assuré AVS.
 
-3 L’OFS fixe les règles de plausibilité dans une directive et publie cette dernière sur
+<sup>2</sup> La procédure pour l’attribution et la communication du numéro est faite selon les art. 133<sup>bis</sup> et 134<sup>quater</sup> du RAVS[^9].
 
-Internet.
-4 Il communique les erreurs constatées au service chargé de la livraison des données
+<sup>3</sup> L’OFS coordonne l’attribution et la communication d’entente avec la CdC et les services compétents au sens de l’art. 9 LHR.
 
-selon l’art. 8, al. 1. Ce service fait le nécessaire pour que les erreurs soient corrigées.
-5 Si les données livrées sont incomplètes ou erronées, l’OFS peut ordonner une
+<sup>4</sup> D’entente avec les services compétents au sens de l’art. 9 LHR, l’OFS fixe comment, à partir de quelle date et par rapport à quel jour de référence les données cantonales nécessaires à l’attribution et à la communication peuvent être livrées à la CdC.
 
-nouvelle livraison pour le même jour de référence. Il précise alors quelles données
-doivent lui être livrées encore une fois et fixe la date de livraison.
-6 Le service de validation répertorie dans un protocole le nombre et le type des
-erreurs constatées de telle manière qu’il ne soit pas possible de faire des recoupements avec des données personnelles.
+<sup>5</sup> La CdC transmet le numéro d’assuré aux services qui tiennent les registres et leur redonne les informations qu’ils avaient livrées en vue de l’attribution ou de la communication. Elle fournit de plus les données personnelles officielles provenant des systèmes d’information Infostar et SYMIC.
 
-Section 4
+###### Art. 20 Communication au sein du canton
 
-Utilisation de sedex
+<sup>1</sup> Les services qui tiennent les registres visés à l’art. 2, al. 2, LHR peuvent communiquer le numéro d’assuré aux services et institutions qui sont autorisés en vertu de lois fédérales ou cantonales à utiliser systématiquement le numéro d’assuré pour accomplir leurs tâches légales.
 
-Art. 11
+<sup>2</sup> Dans ce cas, la perception d’émoluments relève du droit cantonal.
 
-Raccordement des registres cantonaux
+###### Art. 21 Mise à jour des registres fédéraux
 
-1 Le service compétent au sens de l’art. 9 LHR indique à l’OFS quels sont, sur le
+<sup>1</sup> La première attribution globale et la communication du numéro d’assuré aux registres visés à l’art. 2, al. 1, LHR sont réglées par les art. 133<sup>bis</sup> et 134<sup>quater</sup> du RAVS[^10].
 
-territoire cantonal, les services tenant des registres visés à l’art. 2, al. 2, LHR qui
-sont raccordés à sedex.
-2 Ces derniers sont eux-mêmes responsables de leur raccordement à sedex.
+<sup>2</sup> L’OFS coordonne la communication d’entente avec la CdC et les services chargés de tenir ces registres.
 
-Art. 12
+<sup>3</sup> L’OFS fixe comment, à partir de quelle date et par rapport à quel jour de référence les données nécessaires à l’attribution et à la communication peuvent être livrées à la CdC.
 
-Adaptateur de raccordement
-
-1 La transmission de données via sedex se fait exclusivement par l’intermédiaire
-
-d’un adaptateur de raccordement à sedex.
-4
-
-Harmonisation de registres - O
-
-431.021
-
-2 La Confédération développe cet adaptateur et le met gratuitement à la disposition
-des services qui tiennent les registres. Elle prend à sa charge les coûts d’optimisation
-de cet adaptateur.
-3 Les services qui tiennent les registres visés à l’art. 2, al. 2, LHR prennent à leur
-
-charge les frais d’installation et d’exploitation de l’adaptateur, ainsi que les coûts
-d’adaptation de leur logiciel et de leur matériel.
-Art. 13
-
-Certification
-
-1 Le logiciel du registre doit être certifié pour l’utilisation de sedex.
-2 La certification se fait par déclaration spontanée du donneur de licence au service
-
-de certification. Par cette déclaration, le donneur de licence confirme que son logiciel peut communiquer avec sedex par l’intermédiaire de l’adaptateur de raccordement conformément aux prescriptions de la Confédération.
-3 L’OFS fait office de service de certification. Il tient une liste des logiciels de
-
-registre autorisés par déclaration spontanée.
-Art. 14
-
-Transmission de données
-
-1 Les données sont transmises via sedex sous forme cryptée dans une enveloppe
-
-électronique.
-2 Chaque transmission fait l’objet d’un protocole. Les données transmises ne peu-
-
-vent être lues que par le destinataire qui y est autorisé.
-3 Pour chaque transmission effectuée avec succès, sedex envoie une confirmation à
-
-l’émetteur.
-4 Si le service autorisé ne prend pas livraison de l’enveloppe dans un délai d’un
-
-mois, celle-ci est effacée avec son contenu.
-Art. 15
-
-Utilisation de sedex à d’autres fins officielles
-
-1 Toute transmission de données via sedex effectuée à d’autres fins officielles doit se
-
-faire conformément aux directives de l’OFS.
-2 La perception d’émoluments par l’OFS est réglée par l’ordonnance du 25 juin 2003
-
-sur les émoluments et indemnités perçus pour les prestations de services statistiques
-des unités administratives de la Confédération5.
-
-5
-
-RS 431.09
-
-5
-
-431.021
-
-Statistique
-
-Art. 16
-Protection des données
-Les autres utilisateurs qui ont recours à sedex doivent prendre les mêmes mesures de
-protection des données que les services qui tiennent les registres.
-Art. 17
-
-Identité numérique
-
-1 Une identité numérique est attribuée gratuitement aux services qui tiennent les
-
-registres et qui sont raccordés à sedex.
-2 L’OFS tient une liste de ces services et de leur identité numérique.
-3 L’Office fédéral de l’informatique et de la télécommunication (OFIT) délivre un
-
-certificat à chacun de ces services. Ce certificat comprend:
-a.
-
-la clé de décryptage,
-
-b.
-
-le jeton d’authentification,
-
-c.
-
-la signature électronique.
-
-4 Les autres utilisateurs de sedex doivent se faire certifier par un fournisseur de
-
-services de certification au sens de la loi fédérale du 19 décembre 2003 sur la signature électronique6.
-
-Section 5
-
-Numéro d’assuré AVS
-
-Art. 18
-
-Annonce d’utilisation systématique du numéro d’assuré AVS à la
-Centrale de compensation (CdC)
-
-Le service compétent au sens de l’art. 9 LHR annonce collectivement, pour tous les
-services du canton qui tiennent les registres visés à l’art. 2, al. 2, LHR, l’utilisation
-systématique du numéro d’assuré, conformément à l’art. 134ter du règlement du
-31 octobre 1947 sur l’assurance-vieillesse et survivants (RAVS)7, à la Centrale de
-compensation (CdC).
-Art. 19
-
-Première mise à jour complète des registres au sein du canton
-
-1 Le service compétent au sens de l’art. 9 LHR s’assure que tous les services au sein
-
-du canton qui tiennent les registres visés à l’art. 2, al. 2, LHR demandent la première
-attribution globale et la communication du numéro d’assuré AVS.
-2 La procédure pour l’attribution et la communication du numéro est faite selon les
-
-art. 133bis et 134quater du RAVS8.
-3 L’OFS coordonne l’attribution et la communication d’entente avec la CdC et les
-
-services compétents au sens de l’art. 9 LHR.
-
-6
-7
-8
-
-6
-
-RS 943.03
-RS 831.101
-RS 831.101
-
-Harmonisation de registres - O
-
-431.021
-
-4 D’entente avec les services compétents au sens de l’art. 9 LHR, l’OFS fixe com-
-
-ment, à partir de quelle date et par rapport à quel jour de référence les données
-cantonales nécessaires à l’attribution et à la communication peuvent être livrées à la
-CdC.
-5 La CdC transmet le numéro d’assuré aux services qui tiennent les registres et leur
-
-redonne les informations qu’ils avaient livrées en vue de l’attribution ou de la communication. Elle fournit de plus les données personnelles officielles provenant des
-systèmes d’information Infostar et SYMIC.
-Art. 20
-
-Communication au sein du canton
-
-1 Les services qui tiennent les registres visés à l’art. 2, al. 2, LHR peuvent commu-
-
-niquer le numéro d’assuré aux services et institutions qui sont autorisés en vertu de
-lois fédérales ou cantonales à utiliser systématiquement le numéro d’assuré pour
-accomplir leurs tâches légales.
-2 Dans ce cas, la perception d’émoluments relève du droit cantonal.
-
-Art. 21
-
-Mise à jour des registres fédéraux
-
-1 La
-
-première attribution globale et la communication du numéro d’assuré aux
-registres visés à l’art. 2, al. 1, LHR sont réglées par les art. 133bis et 134quater du
-RAVS9.
-2 L’OFS coordonne la communication d’entente avec la CdC et les services chargés
-
-de tenir ces registres.
-3 L’OFS fixe comment, à partir de quelle date et par rapport à quel jour de référence
-
-les données nécessaires à l’attribution et à la communication peuvent être livrées à la
-CdC.
-Art. 22
-
-Mise à jour du numéro d’assuré AVS
+###### Art. 22 Mise à jour du numéro d’assuré AVS
 
 Les registres tiennent le numéro d’assuré AVS à jour.
 
-Section 6
+# Section 6 Services cantonaux
 
-Services cantonaux
+###### Art. 23
 
-Art. 23
-1 Le service compétent au sens de l’art. 9 LHR coordonne la procédure et veille au
+<sup>1</sup> Le service compétent au sens de l’art. 9 LHR coordonne la procédure et veille au respect des délais d’exécution de l’harmonisation des registres, d’entente avec l’OFS.
 
-respect des délais d’exécution de l’harmonisation des registres, d’entente avec
-l’OFS.
-2 Il peut, pour contrôler l’exécution et la qualité de l’harmonisation dans son canton,
+<sup>2</sup> Il peut, pour contrôler l’exécution et la qualité de l’harmonisation dans son canton, demander le protocole établi par le service de validation conformément à l’art. 10, al. 6.
 
-demander le protocole établi par le service de validation conformément à l’art. 10,
-al. 6.
+# Section 7 Répertoire d’adresses
 
-9
+###### Art. 24 Banque de données
 
-RS 831.101
+<sup>1</sup> L’OFS exploite le répertoire d’adresses au sens de l’art. 16, al. 3, LHR comme banque de données.
 
-7
+<sup>2</sup> Il met cette banque de données à jour une fois par trimestre.
 
-431.021
-
-Statistique
-
-Section 7
-
-Répertoire d’adresses
-
-Art. 24
-
-Banque de données
-
-1 L’OFS exploite le répertoire d’adresses au sens de l’art. 16, al. 3, LHR comme
-
-banque de données.
-2 Il met cette banque de données à jour une fois par trimestre.
-
-Art. 25
-
-Utilisation
+###### Art. 25 Utilisation
 
 L’OFS utilise le répertoire d’adresses uniquement à des fins statistiques, de recherche et de planification.
-Art. 26
 
-Utilisation statistique par les cantons et les communes
+###### Art. 26 Utilisation statistique par les cantons et les communes
 
-1 Les services cantonaux et communaux compétents en matière statistique peuvent
+<sup>1</sup> Les services cantonaux et communaux compétents en matière statistique peuvent demander à l’OFS de leur communiquer les données relatives à leur territoire conformément à l’art. 17, al. 2, LHR. Ils doivent lui adresser leur demande par écrit.
 
-demander à l’OFS de leur communiquer les données relatives à leur territoire conformément à l’art. 17, al. 2, LHR. Ils doivent lui adresser leur demande par écrit.
-2 L’OFS livre ces données au maximum une fois par trimestre et au plus tôt un mois
+<sup>2</sup> L’OFS livre ces données au maximum une fois par trimestre et au plus tôt un mois après avoir reçu la dernière livraison de données du canton. Les données sont livrées sous forme cryptée.
 
-après avoir reçu la dernière livraison de données du canton. Les données sont livrées
-sous forme cryptée.
-3 Ces données peuvent uniquement être utilisées comme base d’échantillonnage en
+<sup>3</sup> Ces données peuvent uniquement être utilisées comme base d’échantillonnage en vue de la réalisation par les cantons et les communes de leurs propres relevés statistiques.
 
-vue de la réalisation par les cantons et les communes de leurs propres relevés statistiques.
-Art. 27
+###### Art. 27 Règlement d’utilisation
 
-Règlement d’utilisation
+<sup>1</sup> L’OFS définit les conditions d’utilisation du répertoire d’adresses dans un règlement.
 
-1 L’OFS définit les conditions d’utilisation du répertoire d’adresses dans un règle-
+<sup>2</sup> Le répertoire d’adresses ne peut pas être transmis à des tiers.
 
-ment.
-2 Le répertoire d’adresses ne peut pas être transmis à des tiers.
+# Section 8 Dispositions finales
 
-Section 8
+###### Art. 28 Délais
 
-Dispositions finales
+<sup>1</sup> L’harmonisation des registres et l’inscription du numéro d’assuré AVS dans les registres visés à l’art. 2 LHR sont achevées au plus tard le 15 janvier 2010.
 
-Art. 28
+<sup>2</sup> L’EGID est géré dans tous les registres des habitants au plus tard à partir du 15 janvier 2010, l’EWID au plus tard à partir du 31 décembre 2012.
 
-Délais
+<sup>3</sup> La Confédération met sedex et l’adaptateur de raccordement à la disposition des exploitants de registres à partir du 15 janvier 2008.
 
-1 L’harmonisation des registres et l’inscription du numéro d’assuré AVS dans les
+<sup>4</sup> Elle met sedex à la disposition des services chargés de transmettre les données sur les arrivées et les départs d’habitants à partir du 15 janvier 2010.
 
-registres visés à l’art. 2 LHR sont achevées au plus tard le 15 janvier 2010.
-2 L’EGID est géré dans tous les registres des habitants au plus tard à partir du
+<sup>5</sup> L’OFS met le service de validation à disposition à partir du 15 janvier 2008.
 
-15 janvier 2010, l’EWID au plus tard à partir du 31 décembre 2012.
-3 La Confédération met sedex et l’adaptateur de raccordement à la disposition des
-
-exploitants de registres à partir du 15 janvier 2008.
-4 Elle met sedex à la disposition des services chargés de transmettre les données sur
-
-les arrivées et les départs d’habitants à partir du 15 janvier 2010.
-5 L’OFS met le service de validation à disposition à partir du 15 janvier 2008.
-
-8
-
-Harmonisation de registres - O
-
-Art. 29
-
-431.021
-
-Exécution
+###### Art. 29 Exécution
 
 L’OFS exécute la présente ordonnance.
-Art. 30
 
-Modification du droit en vigueur
+###### Art. 30 Modification du droit en vigueur
 
 La modification du droit en vigueur est réglée dans l’annexe.
-Art. 31
 
-Entrée en vigueur
+###### Art. 31 Entrée en vigueur
 
-La présente ordonnance entre en vigueur le 1er janvier 2008.
-
-9
-
-431.021
-
-Statistique
+La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2008.
 
 Annexe
+
 (Art. 30)
 
-Modification du droit en vigueur
-Les ordonnances mentionnées ci-après sont modifiées comme suit:
+# Modification du droit en vigueur
 
-1. Ordonnance SYMIC du 12 avril 200610
-Art. 4, al. 2, let. c
-…
-Art. 9, let. m
-…
-Art. 10, let. j
-…
-Art. 13, al. 3
-…
-Art. 24a
-…
-Art. 25a
-…
+…[^11]
 
-2. Ordonnance du 28 avril 2004 sur l’état civil11
-Art. 8, let. bbis
-…
-Art. 8a
-…
-10
-11
-
-10
-
-RS 142.513. Les modifications mentionnées ci-dessous sont insérées dans ladite ordonnance.
-RS 211.112.2. Les modifications mentionnées ci-dessous sont insérées dans ladite ordonnance.
-
-Harmonisation de registres - O
-
-431.021
-
-Art. 49, al. 1 et 1bis
-…
-Art. 52, al. 2
-…
-Art. 99a
-…
-
-3. Ordonnance Ordipro du 7 juin 200412
-Art. 3, let. v et w
-…
-Art. 3a
-…
-Art. 7, let. h et i
-…
-Tit. avant l’art. 17a
-…
-Art. 17a
-…
-
-4. Ordonnance VERA du 7 juin 200413
-Art. 3, al. 1, let. v
-…
-Art. 3a
-…
-12
-13
-
-RS 235.21. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-RS 235.22. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-
-11
-
-431.021
-
-Statistique
-
-Tit. avant l’art. 14a
-…
-Art. 14a
-…
-
-5. Ordonnance du 30 juin 1993
-concernant l’exécution des relevés statistiques fédéraux14
-Préambule, deuxième paragraphe
-…
-
-6. Ordonnance du 25 juin 2003 sur les émoluments et indemnités perçus
-pour les prestations de services statistiques des unités administratives
-de la Confédération15
-Art. 1, let. g
-…
-
-7. Ordonnance du 31 mai 2000 sur le Registre fédéral des bâtiments
-et des logements16
-Art. 7, al. 1 et 2
-…
-Art. 19
-…
-
-14
-15
-16
-
-12
-
-RS 431.012.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 431.09. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 431.841.
+[^1]: RS 431.02
+[^2]: Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 19 déc. 2008 sur le recensement, en vigueur depuis le 1er fév. 2009 (RO 2009 241).
+[^3]: Introduit par le ch. 3 de l’annexe à l’O du 19 déc. 2008 sur le recensement, en vigueur depuis le 1er fév. 2009 (RO 2009 241).
+[^4]: RS 431.012.1
+[^5]: RS 431.09
+[^6]: Nouvelle teneur selon le ch. II 7 de l’annexe à l’O du 23 nov. 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
+[^7]: Abrogé par le ch. II 7 de l’annexe à l’O du 23 nov. 2016 sur la signature électronique, avec effet au 1er janv. 2017 (RO 2016 4667).
+[^8]: RS 831.101
+[^9]: RS 831.101
+[^10]: RS 831.101
+[^11]: Les mod. peuvent être consultées au RO 2007 6719.

@@ -5,670 +5,315 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/868"
 title: "Registerharmonisierungsverordnung vom 21. November 2007 (RHV)"
 short: "RHV"
 lang: "de"
-version: "2009-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/868/20090201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-868-20090201-de-pdf-a.pdf"
-format: "pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/868/20170101/de/xml/fedlex-data-admin-ch-eli-cc-2007-868-20170101-de-xml-1.xml"
+format: "akn"
 ---
 
-Registerharmonisierungsverordnung
-
 431.021
+
+Registerharmonisierungsverordnung
 
 (RHV)
-vom 21. November 2007 (Stand am 1. Februar 2009)
+
+vom 21. November 2007 (Stand am 1. Januar 2017)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 10 Absatz 2, 14 Absätze 1 und 2, 15 Absatz 2,
-19 und 20 des Registerharmonisierungsgesetzes vom 23. Juni 20061 (RHG),
+
+gestützt auf die Artikel 10 Absatz 2, 14 Absätze 1 und 2, 15 Absatz 2, <br>19 und 20 des Registerharmonisierungsgesetzes vom 23. Juni 2006[^1] (RHG),
+
 verordnet:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Gegenstand
+###### Art. 1 Gegenstand
 
-1 Diese Verordnung regelt im Rahmen der Registerharmonisierung:
+<sup>1</sup>
 
-a.
+Diese Verordnung regelt im Rahmen der Registerharmonisierung:
 
-die Führung der amtlichen Personenregister (Register);
+- a. die Führung der amtlichen Personenregister (Register);
+- b. den Datenaustausch zwischen den Registern;
+- c. die Datenlieferung der Register an das Bundesamt für Statistik (BFS).
 
-b.
+<sup>2</sup> Sie regelt überdies die zentrale Informatik- und Kommunikationsplattform des Bundes (Sedex).
 
-den Datenaustausch zwischen den Registern;
+<sup>3</sup> Sie enthält ergänzende Bestimmungen über die AHV-Versichertennummer.
 
-c.
-
-die Datenlieferung der Register an das Bundesamt für Statistik (BFS).
-
-2 Sie regelt überdies die zentrale Informatik- und Kommunikationsplattform des
-
-Bundes (Sedex).
-3 Sie enthält ergänzende Bestimmungen über die AHV-Versichertennummer.
-
-Art. 2
-
-Begriffe
+###### Art. 2 Begriffe
 
 In dieser Verordnung bedeuten:
-a.2 Privathaushalt: Gesamtheit der Personen, die in derselben Wohnung in
-demselben Gebäude wohnen;
-abis.3 Kollektivhaushalte:
-1. Alters- und Pflegeheime,
-2. Wohn- und Erziehungsheime für Kinder und Jugendliche,
-3. Internate und Studentenwohnheime,
-4. Institutionen für Behinderte,
-5. Spitäler, Heilstätten und ähnliche Institutionen im Gesundheitsbereich,
-6. Institutionen des Straf- und Massnahmenvollzugs,
 
-AS 2007 6719
-1
-SR 431.02
-2
-Fassung gemäss Anhang Ziff. 3 der Volkszählungsverordnung vom 19. Dez. 2008,
-in Kraft seit 1. Febr. 2009 (SR 431.112.1).
-3
-Eingefügt durch Anhang Ziff. 3 der Volkszählungsverordnung vom 19. Dez. 2008,
-in Kraft seit 1. Febr. 2009 (SR 431.112.1).
+- a.[^2] *Privathaushalt:*Gesamtheit der Personen, die in derselben Wohnung in demselben Gebäude wohnen;
+- a<sup>bis</sup>.[^3]
+  *Kollektivhaushalte:*
+  - 1. Alters- und Pflegeheime,
+  - 2. Wohn- und Erziehungsheime für Kinder und Jugendliche,
+  - 3. Internate und Studentenwohnheime,
+  - 4. Institutionen für Behinderte,
+  - 5. Spitäler, Heilstätten und ähnliche Institutionen im Gesundheitsbereich,
+  - 6. Institutionen des Straf- und Massnahmenvollzugs,
+  - 7. Gemeinschaftsunterkünfte für Asylsuchende,
+  - 8. Klöster und andere Unterkünfte religiöser Vereinigungen;
+- b. *Sedex:*zentrale Informatik- und Kommunikationsplattform, die der Bund den zuständigen Amtsstellen für die sichere Datenübermittlung zur Verfügung stellt (secure data exchange);
+- c*.* *Token:*einmaliges und fälschungssicheres Merkmal zur Identifikation eines Teilnehmers oder einer Teilnehmerin in einem elektronischen Netzwerk (z.B. im Internet).
 
-431.021
-7.
-8.
+# 2. Abschnitt: Registerführung
 
-Statistik
+###### Art. 3 Änderungen
 
-Gemeinschaftsunterkünfte für Asylsuchende,
-Klöster und andere Unterkünfte religiöser Vereinigungen;
+<sup>1</sup> Soll ein Register nach Artikel 2 RHG grundlegend geändert oder aufgehoben werden, so muss das BFS vorgängig informiert werden.
 
-b.
+<sup>2</sup> Eine grundlegende Änderung liegt vor, wenn die Zwecke der Bundesstatistik betroffen sind, insbesondere wenn die geforderten Identifikatoren oder Merkmale oder der Aktualisierungsrhythmus geändert werden.
 
-Sedex: zentrale Informatik- und Kommunikationsplattform, die der Bund
-den zuständigen Amtsstellen für die sichere Datenübermittlung zur Verfügung stellt (secure data exchange);
+###### Art. 4 Datenschutz
 
-c.
+Die für die Register nach Artikel 2 RHG zuständigen Stellen (registerführende Stellen) sind für die Einhaltung des Datenschutzes im Rahmen der Registerführung selber verantwortlich.
 
-Token: einmaliges und fälschungssicheres Merkmal zur Identifikation eines
-Teilnehmers oder einer Teilnehmerin in einem elektronischen Netzwerk
-(z.B. im Internet).
+# 3. Abschnitt: Datenübermittlung
 
-2. Abschnitt: Registerführung
-Art. 3
+###### Art. 5 Grundsätze
 
-Änderungen
+<sup>1</sup> Der Datenaustausch zwischen den Registern nach Artikel 2 RHG und die Datenlieferung an das BFS erfolgen über Sedex oder mittels elektronischen Datenträgers nach den Richtlinien des BFS.
 
-1 Soll ein Register nach Artikel 2 RHG grundlegend geändert oder aufgehoben
+<sup>2</sup> Der Datenaustausch innerhalb eines Kantons kann über dafür eingerichtete Systeme der Kantone und Gemeinden erfolgen.
 
-werden, so muss das BFS vorgängig informiert werden.
-2 Eine
+<sup>3</sup> Der Bund stellt Sedex den registerführenden Stellen unentgeltlich zur Verfügung. Er trägt die Kosten für dessen Aufbau, Betrieb und Unterhalt.
 
-grundlegende Änderung liegt vor, wenn die Zwecke der Bundesstatistik
-betroffen sind, insbesondere wenn die geforderten Identifikatoren oder Merkmale
-oder der Aktualisierungsrhythmus geändert werden.
-Art. 4
+<sup>4</sup> Das BFS ist die beim Bund verantwortliche Stelle für Sedex. Es kann den Betrieb Dritten übertragen.
 
-Datenschutz
+###### Art. 6 Datenaustausch zwischen den Einwohnerregistern
 
-Die für die Register nach Artikel 2 RHG zuständigen Stellen (registerführende
-Stellen) sind für die Einhaltung des Datenschutzes im Rahmen der Registerführung
-selber verantwortlich.
+<sup>1</sup> Der Datenaustausch zwischen den Einwohnerregistern bei Weg- und Zuzug erfolgt laufend.
 
-3. Abschnitt: Datenübermittlung
-Art. 5
+<sup>2</sup> Der interkantonale Datenaustausch erfolgt verschlüsselt.
 
-Grundsätze
+<sup>3</sup> Das BFS koordiniert die Vorbereitungsarbeiten zur Einführung des Datenaustauschs über Sedex in Absprache mit den Kantonen und dem Verein eCH.
 
-1 Der Datenaustausch zwischen den Registern nach Artikel 2 RHG und die Datenlie-
+###### Art. 7 Datenlieferung der eidgenössischen Register an das BFS
 
-ferung an das BFS erfolgen über Sedex oder mittels elektronischen Datenträgers
-nach den Richtlinien des BFS.
-2 Der
+<sup>1</sup> Die Daten aus den Registern nach Artikel 2 Absatz 1 RHG werden dem BFS unentgeltlich geliefert.
 
-Datenaustausch innerhalb eines Kantons kann über dafür eingerichtete
-Systeme der Kantone und Gemeinden erfolgen.
+<sup>2</sup> Das BFS kann die Qualität der gelieferten Daten kontrollieren. Bei unvollständiger oder fehlerhafter Datenlieferung kann es eine erneute Lieferung auf den gleichen Stichtag verlangen; es bestimmt die erneut zu liefernden Daten und den Liefertermin.
 
-3 Der Bund stellt Sedex den registerführenden Stellen unentgeltlich zur Verfügung.
+<sup>3</sup> Inhalt und Periodizität der Datenlieferungen richten sich nach der Verordnung vom 30. Juni 1993[^4] über die Durchführung von statistischen Erhebungen des Bundes.
 
-Er trägt die Kosten für dessen Aufbau, Betrieb und Unterhalt.
-4 Das BFS ist die beim Bund verantwortliche Stelle für Sedex. Es kann den Betrieb
+###### Art. 8 Datenlieferung der kantonalen Register an das BFS
 
-Dritten übertragen.
+<sup>1</sup> Die registerführenden Stellen nach Artikel 2 Absatz 2 RHG liefern dem BFS vierteljährlich die Daten nach Artikel 6 RHG. Der Kanton bestimmt die für die Datenlieferung zuständige Stelle.
 
-2
+<sup>2</sup> Stichtage für die Datenlieferungen sind der 31. März, der 30. Juni, der 30. September und der 31. Dezember. Die Daten müssen spätestens am letzten Tag des Folgemonats beim BFS eintreffen. Erster Stichtag ist der 31. März 2010.
 
-Registerharmonisierungsverordnung
+<sup>3</sup>
 
-Art. 6
+Zu liefern sind jeweils die vollständigen Daten. Sie müssen mindestens die folgenden Informationen enthalten:
 
-431.021
+- a. die am Stichtag in der Gemeinde angemeldeten Personen, unabhängig vom Meldeverhältnis gemäss Merkmalskatalog;
+- b. die während den 12 Monaten vor dem Stichtag verstorbenen Personen;
+- c. die während den 12 Monaten vor dem Stichtag weggezogenen Personen.
 
-Datenaustausch zwischen den Einwohnerregistern
+<sup>4</sup> Eine regelmässige Datenlieferung mittels elektronischen Datenträgers muss mindestens drei Monate vor dem ersten Stichtag dem BFS angekündigt werden.
 
-1 Der Datenaustausch zwischen den Einwohnerregistern bei Weg- und Zuzug erfolgt
-
-laufend.
-2 Der interkantonale Datenaustausch erfolgt verschlüsselt.
-3 Das
-
-BFS koordiniert die Vorbereitungsarbeiten zur Einführung des Datenaustauschs über Sedex in Absprache mit den Kantonen und dem Verein eCH.
-Art. 7
-
-Datenlieferung der eidgenössischen Register an das BFS
-
-1 Die Daten aus den Registern nach Artikel 2 Absatz 1 RHG werden dem BFS
-
-unentgeltlich geliefert.
-2 Das BFS kann die Qualität der gelieferten Daten kontrollieren. Bei unvollständiger
-
-oder fehlerhafter Datenlieferung kann es eine erneute Lieferung auf den gleichen
-Stichtag verlangen; es bestimmt die erneut zu liefernden Daten und den Liefertermin.
-3 Inhalt und Periodizität der Datenlieferungen richten sich nach der Verordnung vom
-
-30. Juni 19934 über die Durchführung von statistischen Erhebungen des Bundes.
-Art. 8
-
-Datenlieferung der kantonalen Register an das BFS
-
-1 Die registerführenden Stellen nach Artikel 2 Absatz 2 RHG liefern dem BFS
-
-vierteljährlich die Daten nach Artikel 6 RHG. Der Kanton bestimmt die für die
-Datenlieferung zuständige Stelle.
-2 Stichtage
-
-für die Datenlieferungen sind der 31. März, der 30. Juni, der
-30. September und der 31. Dezember. Die Daten müssen spätestens am letzten Tag
-des Folgemonats beim BFS eintreffen. Erster Stichtag ist der 31. März 2010.
-
-3 Zu liefern sind jeweils die vollständigen Daten. Sie müssen mindestens die folgen-
-
-den Informationen enthalten:
-a.
-
-die am Stichtag in der Gemeinde angemeldeten Personen, unabhängig vom
-Meldeverhältnis gemäss Merkmalskatalog;
-
-b.
-
-die während den 12 Monaten vor dem Stichtag verstorbenen Personen;
-
-c.
-
-die während den 12 Monaten vor dem Stichtag weggezogenen Personen.
-
-4 Eine regelmässige Datenlieferung mittels elektronischen Datenträgers muss min-
-
-destens drei Monate vor dem ersten Stichtag dem BFS angekündigt werden.
-Art. 9
-
-Kollektivhaushalte
+###### Art. 9 Kollektivhaushalte
 
 Die Kantone stellen sicher, dass die Bewohnerinnen und Bewohner von Kollektivhaushalten in den Registern nach Artikel 2 Absatz 2 RHG geführt werden.
 
-4
+###### Art. 10 Validierung der Daten für die Statistik
 
-SR 431.012.1
+<sup>1</sup> Damit die Anforderungen an die Qualität der von den registerführenden Stellen nach Artikel 2 Absatz 2 RHG gelieferten Daten erfüllt werden, betreibt das BFS einen Validierungsservice.
 
-3
+<sup>2</sup>
 
-431.021
-Art. 10
+Der Validierungsservice kontrolliert:
 
-Statistik
+- a. die Vollständigkeit der Datenlieferung;
+- b. das Vorhandensein des Registerinhalts nach Artikel 6 RHG;
+- c. die korrekte Anwendung der Identifikatoren und die Einhaltung der Anforderungen des Merkmalskatalogs;
+- d. die Korrektheit des eidgenössischen Gebäudeidentifikators (EGID) und die Plausibilität des eidgenössischen Wohnungsidentifikators (EWID) gemäss Abgleich mit dem eidgenössischen Gebäude- und Wohnungsregister (GWR);
+- e. die Plausibilität der Informationen über eine einzelne Person gemäss den Plausibilisierungsregeln.
 
-Validierung der Daten für die Statistik
+<sup>3</sup> Das BFS legt die Plausibilisierungsregeln in einer Richtlinie fest und veröffentlicht sie im Internet.
 
-1 Damit die Anforderungen an die Qualität der von den registerführenden Stellen
+<sup>4</sup> Es meldet festgestellte Mängel der für die Datenlieferung zuständigen Stelle nach Artikel 8 Absatz 1. Diese stellt sicher, dass die Mängel behoben werden.
 
-nach Artikel 2 Absatz 2 RHG gelieferten Daten erfüllt werden, betreibt das BFS
-einen Validierungsservice.
-2 Der Validierungsservice kontrolliert:
+<sup>5</sup> Bei unvollständiger oder fehlerhafter Datenlieferung kann das BFS eine erneute Lieferung auf den gleichen Stichtag verlangen; es bestimmt die erneut zu liefernden Daten und den Liefertermin.
 
-a.
+<sup>6</sup> Der Validierungsservice protokolliert zusätzlich in einer Datei die Anzahl und Art der Fehler, ohne Rückschlüsse auf Personendaten zuzulassen.
 
-die Vollständigkeit der Datenlieferung;
+# 4. Abschnitt: Verwendung von Sedex
 
-b.
+###### Art. 11 Anschluss der kantonalen Register
 
-das Vorhandensein des Registerinhalts nach Artikel 6 RHG;
+<sup>1</sup> Die Amtsstelle nach Artikel 9 RHG meldet dem BFS, welche im Kanton registerführenden Stellen nach Artikel 2 Absatz 2 RHG an Sedex angeschlossen werden.
 
-c.
+<sup>2</sup> Die registerführenden Stellen sind für den Anschluss an Sedex selber verantwortlich.
 
-die korrekte Anwendung der Identifikatoren und die Einhaltung der Anforderungen des Merkmalskatalogs;
+###### Art. 12 Anschlussadapter
 
-d.
+<sup>1</sup> Die Datenübermittlung über Sedex erfolgt ausschliesslich über einen Sedex-Anschlussadapter.
 
-die Korrektheit des eidgenössischen Gebäudeidentifikators (EGID) und die
-Plausibilität des eidgenössischen Wohnungsidentifikators (EWID) gemäss
-Abgleich mit dem eidgenössischen Gebäude- und Wohnungsregister
-(GWR);
+<sup>2</sup> Der Bund ist für die Entwicklung und Weiterentwicklung des Anschlussadapters zuständig und trägt dafür die Kosten. Er stellt den Adapter den registerführenden Stellen unentgeltlich zur Verfügung.
 
-e.
+<sup>3</sup> Die registerführenden Stellen nach Artikel 2 Absatz 2 RHG tragen die Kosten für die Installation und den Betrieb des Anschlussadapters sowie für die Anpassung ihrer Registersoftware und -hardware selber.
 
-die Plausibilität der Informationen über eine einzelne Person gemäss den
-Plausibilisierungsregeln.
+###### Art. 13 Zertifizierung
 
-3 Das BFS legt die Plausibilisierungsregeln in einer Richtlinie fest und veröffentlicht
+<sup>1</sup> Die Registersoftware muss für die Verwendung von Sedex zertifiziert werden.
 
-sie im Internet.
-4 Es meldet festgestellte Mängel der für die Datenlieferung zuständigen Stelle nach
+<sup>2</sup> Die Zertifizierung erfolgt mittels Selbstdeklaration des Lizenzgebers bei der Zertifizierungsstelle. Mit der Selbstdeklaration bestätigt der Lizenzgeber, dass seine Registersoftware nach den Vorschriften des Bundes über den Sedex-Anschlussadapter mit Sedex kommunizieren kann.
 
-Artikel 8 Absatz 1. Diese stellt sicher, dass die Mängel behoben werden.
-5 Bei unvollständiger oder fehlerhafter Datenlieferung kann das BFS eine erneute
+<sup>3</sup> Zertifizierungsstelle ist das BFS. Es führt eine Liste der durch Selbstdeklaration zugelassenen Registersoftware.
 
-Lieferung auf den gleichen Stichtag verlangen; es bestimmt die erneut zu liefernden
-Daten und den Liefertermin.
-6 Der Validierungsservice protokolliert zusätzlich in einer Datei die Anzahl und Art
+###### Art. 14 Datenübermittlung
 
-der Fehler, ohne Rückschlüsse auf Personendaten zuzulassen.
+<sup>1</sup> Die Datenübermittlung über Sedex erfolgt verschlüsselt und in einem elektronischen Umschlag.
 
-4. Abschnitt: Verwendung von Sedex
-Art. 11
+<sup>2</sup> Jede Übermittlung wird protokolliert. Die übermittelten Daten können einzig von der berechtigten empfangenden Stelle gelesen werden.
 
-Anschluss der kantonalen Register
+<sup>3</sup> Jede erfolgreiche Übermittlung wird von Sedex an den Absender quittiert.
 
-1 Die Amtsstelle nach Artikel 9 RHG meldet dem BFS, welche im Kanton register-
+<sup>4</sup> Wird der Umschlag nicht innert eines Monats von den berechtigten Stellen in Empfang genommen, so wird er samt Inhalt gelöscht.
 
-führenden Stellen nach Artikel 2 Absatz 2 RHG an Sedex angeschlossen werden.
-2 Die registerführenden Stellen sind für den Anschluss an Sedex selber verantwort-
+###### Art. 15 Nutzung zu weiteren behördlichen Zwecken
 
-lich.
-Art. 12
+<sup>1</sup> Werden Daten zu weiteren behördlichen Zwecken über Sedex übermittelt, so erfolgt die Datenübermittlung nach den Richtlinien des BFS.
 
-Anschlussadapter
+<sup>2</sup> Die Gebührenerhebung durch das BFS richtet sich nach der Verordnung vom 25. Juni 2003[^5] über die Gebühren und Entschädigungen für statistische Dienstleistungen von Verwaltungseinheiten des Bundes.
 
-1 Die
+###### Art. 16 Datenschutz
 
-Datenübermittlung über Sedex erfolgt ausschliesslich über einen SedexAnschlussadapter.
+Wird Sedex von weiteren Benutzerinnen und Benutzern verwendet, so müssen diese dieselben Massnahmen des Datenschutzes ergreifen wie die registerführenden Stellen.
 
-2 Der Bund ist für die Entwicklung und Weiterentwicklung des Anschlussadapters
+###### Art. 17 Digitale Identität
 
-zuständig und trägt dafür die Kosten. Er stellt den Adapter den registerführenden
-Stellen unentgeltlich zur Verfügung.
-4
+<sup>1</sup> Die registerführenden Stellen, die an Sedex angeschlossen sind, erhalten unentgeltlich eine digitale Identität.
 
-Registerharmonisierungsverordnung
+<sup>2</sup> Das BFS führt ein Verzeichnis dieser Stellen und ihrer digitalen Identität.
 
-431.021
+<sup>3</sup>
 
-3 Die registerführenden Stellen nach Artikel 2 Absatz 2 RHG tragen die Kosten für
+Das Bundesamt für Informatik und Telekommunikation erteilt für jede dieser Stellen sowie für jede weitere Benutzerin oder jeden weiteren Benutzer von Sedex ein Zertifikat:
 
-die Installation und den Betrieb des Anschlussadapters sowie für die Anpassung
-ihrer Registersoftware und -hardware selber.
-Art. 13
+- a. zur Überprüfung ihrer elektronischen Signatur;
+- b. zu ihrer Authentifizierung;
+- c. zur Verschlüsselung von für sie bestimmten elektronischen Daten.[^6]
 
-Zertifizierung
+<sup>4</sup> …[^7]
 
-1 Die Registersoftware muss für die Verwendung von Sedex zertifiziert werden.
-2 Die Zertifizierung erfolgt mittels Selbstdeklaration des Lizenzgebers bei der Zerti-
+# 5. Abschnitt: AHV-Versichertennummer
 
-fizierungsstelle. Mit der Selbstdeklaration bestätigt der Lizenzgeber, dass seine
-Registersoftware nach den Vorschriften des Bundes über den Sedex-Anschlussadapter mit Sedex kommunizieren kann.
-3 Zertifizierungsstelle ist das BFS. Es führt eine Liste der durch Selbstdeklaration
-zugelassenen Registersoftware.
+###### Art. 18 Meldung der systematischen Verwendung <br>der AHV-Versichertennummer an die ZAS
 
-Art. 14
+Die Amtsstelle nach Artikel 9 RHG meldet der Zentralen Ausgleichsstelle der AHV (ZAS) die systematische Verwendung der AHV-Versichertennummer nach Artikel 134<sup>ter</sup> der Verordnung vom 31. Oktober 1947[^8] über die Alters- und Hinterlassenenversicherung (AHVV) für alle im Kanton registerführenden Stellen nach Artikel 2 Absatz 2 RHG als Sammelmeldung.
 
-Datenübermittlung
+###### Art. 19 Aufdatierung der Register im Kanton
 
-1 Die Datenübermittlung über Sedex erfolgt verschlüsselt und in einem elektroni-
+<sup>1</sup> Die Amtsstelle nach Artikel 9 RHG stellt sicher, dass alle im Kanton registerführenden Stellen nach Artikel 2 Absatz 2 RHG die erstmalige und umfassende Zuweisung und Bekanntgabe der AHV-Versichertennummer verlangen.
 
-schen Umschlag.
-2 Jede Übermittlung wird protokolliert. Die übermittelten Daten können einzig von
+<sup>2</sup> Das Verfahren für die Zuweisung und Bekanntgabe der Nummer richtet sich nach den Artikeln 133<sup>bis</sup> und 134<sup>quater</sup>AHVV[^9].
 
-der berechtigten empfangenden Stelle gelesen werden.
-3 Jede erfolgreiche Übermittlung wird von Sedex an den Absender quittiert.
-4 Wird der Umschlag nicht innert eines Monats von den berechtigten Stellen in
+<sup>3</sup> Das BFS koordiniert die Zuweisung und Bekanntgabe in Absprache mit der ZAS und den Amtsstellen nach Artikel 9 RHG.
 
-Empfang genommen, so wird er samt Inhalt gelöscht.
-Art. 15
+<sup>4</sup> Es legt in Absprache mit den Amtsstellen nach Artikel 9 RHG fest, auf welche Weise, ab welchem Zeitpunkt und auf welchen Stichtag die für die Zuweisung und Bekanntgabe notwendigen kantonalen Datenlieferungen an die ZAS erfolgen können.
 
-Nutzung zu weiteren behördlichen Zwecken
+<sup>5</sup> Die ZAS gibt die Nummer den registerführenden Stellen bekannt und liefert ihnen gleichzeitig die für die Zuweisung und Bekanntgabe gelieferten Daten zurück. Sie gibt den registerführenden Stellen zusätzlich die entsprechenden Daten aus den Informationssystemen Infostar und ZEMIS bekannt.
 
-1 Werden
+###### Art. 20 Bekanntgabe innerhalb eines Kantons
 
-Daten zu weiteren behördlichen Zwecken über Sedex übermittelt, so
-erfolgt die Datenübermittlung nach den Richtlinien des BFS.
+<sup>1</sup> Die registerführenden Stellen nach Artikel 2 Absatz 2 RHG können die AHV-Versichertennummer denjenigen Stellen und Institutionen bekannt geben, die aufgrund eidgenössischer oder kantonaler Gesetze berechtigt sind, die Nummer zur Erfüllung ihrer gesetzlichen Aufgaben systematisch zu verwenden.
 
-2 Die Gebührenerhebung durch das BFS richtet sich nach der Verordnung vom
+<sup>2</sup> Die Erhebung von Gebühren richtet sich nach kantonalem Recht.
 
-25. Juni 20035 über die Gebühren und Entschädigungen für statistische Dienstleistungen von Verwaltungseinheiten des Bundes.
-Art. 16
+###### Art. 21 Aufdatierung der eidgenössischen Register
 
-Datenschutz
+<sup>1</sup> Die erstmalige und umfassende Zuweisung und Bekanntgabe der AHV-Versichertennummer an die Register nach Artikel 2 Absatz 1 RHG richtet sich nach den Artikeln 133<sup>bis</sup> und 134<sup>quater</sup> AHVV[^10].
 
-Wird Sedex von weiteren Benutzerinnen und Benutzern verwendet, so müssen diese
-dieselben Massnahmen des Datenschutzes ergreifen wie die registerführenden
-Stellen.
-Art. 17
+<sup>2</sup> Das BFS koordiniert die Bekanntgabe in Absprache mit der ZAS und den registerführenden Stellen.
 
-Digitale Identität
+<sup>3</sup> Es legt fest, auf welche Weise, ab welchem Zeitpunkt und auf welchen Stichtag die für die Zuweisung und Bekanntgabe notwendigen Datenlieferungen an die ZAS erfolgen können.
 
-1 Die registerführenden Stellen, die an Sedex angeschlossen sind, erhalten unentgelt-
-
-lich eine digitale Identität.
-2 Das BFS führt ein Verzeichnis dieser Stellen und ihrer digitalen Identität.
-
-5
-
-SR 431.09
-
-5
-
-431.021
-
-Statistik
-
-3 Das Bundesamt für Informatik und Telekommunikation erteilt für jede dieser
-Stellen ein Zertifikat. Dieses umfasst:
-
-a.
-
-den Schlüssel für die Entschlüsselung;
-
-b.
-
-den Token für die Authentifizierung;
-
-c.
-
-die elektronische Signatur.
-
-4 Alle weiteren Benutzerinnen und Benutzer von Sedex müssen das elektronische
-
-Zertifikat bei einer Anbieterin von Zertifikatsdiensten beziehen, die nach dem Bundesgesetz vom 19. Dezember 20036 über die elektronische Signatur anerkannt ist.
-
-5. Abschnitt: AHV-Versichertennummer
-Art. 18
-
-Meldung der systematischen Verwendung
-der AHV-Versichertennummer an die ZAS
-
-Die Amtsstelle nach Artikel 9 RHG meldet der Zentralen Ausgleichsstelle der AHV
-(ZAS) die systematische Verwendung der AHV-Versichertennummer nach Artikel
-134ter der Verordnung vom 31. Oktober 19477 über die Alters- und Hinterlassenenversicherung (AHVV) für alle im Kanton registerführenden Stellen nach Artikel 2
-Absatz 2 RHG als Sammelmeldung.
-Art. 19
-
-Aufdatierung der Register im Kanton
-
-1 Die Amtsstelle nach Artikel 9 RHG stellt sicher, dass alle im Kanton registerfüh-
-
-renden Stellen nach Artikel 2 Absatz 2 RHG die erstmalige und umfassende Zuweisung und Bekanntgabe der AHV-Versichertennummer verlangen.
-2 Das Verfahren für die Zuweisung und Bekanntgabe der Nummer richtet sich nach
-
-den Artikeln 133bis und 134quater AHVV8.
-3 Das BFS koordiniert die Zuweisung und Bekanntgabe in Absprache mit der ZAS
-
-und den Amtsstellen nach Artikel 9 RHG.
-4 Es legt in Absprache mit den Amtsstellen nach Artikel 9 RHG fest, auf welche
-
-Weise, ab welchem Zeitpunkt und auf welchen Stichtag die für die Zuweisung und
-Bekanntgabe notwendigen kantonalen Datenlieferungen an die ZAS erfolgen können.
-5 Die ZAS gibt die Nummer den registerführenden Stellen bekannt und liefert ihnen
-
-gleichzeitig die für die Zuweisung und Bekanntgabe gelieferten Daten zurück. Sie
-gibt den registerführenden Stellen zusätzlich die entsprechenden Daten aus den
-Informationssystemen Infostar und ZEMIS bekannt.
-
-6
-7
-8
-
-6
-
-SR 943.03
-SR 831.101
-SR 831.101
-
-Registerharmonisierungsverordnung
-
-Art. 20
-
-431.021
-
-Bekanntgabe innerhalb eines Kantons
-
-1 Die registerführenden Stellen nach Artikel 2 Absatz 2 RHG können die AHV-
-
-Versichertennummer denjenigen Stellen und Institutionen bekannt geben, die aufgrund eidgenössischer oder kantonaler Gesetze berechtigt sind, die Nummer zur
-Erfüllung ihrer gesetzlichen Aufgaben systematisch zu verwenden.
-2 Die Erhebung von Gebühren richtet sich nach kantonalem Recht.
-
-Art. 21
-
-Aufdatierung der eidgenössischen Register
-
-1 Die
-
-erstmalige und umfassende Zuweisung und Bekanntgabe der AHVVersichertennummer an die Register nach Artikel 2 Absatz 1 RHG richtet sich nach
-den Artikeln 133bis und 134quater AHVV9.
-
-2 Das BFS koordiniert die Bekanntgabe in Absprache mit der ZAS und den register-
-
-führenden Stellen.
-3 Es legt fest, auf welche Weise, ab welchem Zeitpunkt und auf welchen Stichtag die
-
-für die Zuweisung und Bekanntgabe notwendigen Datenlieferungen an die ZAS
-erfolgen können.
-Art. 22
-
-Nachführung der AHV-Versichertennummer
+###### Art. 22 Nachführung der AHV-Versichertennummer
 
 Die registerführenden Stellen führen die AHV-Versichertennummer laufend nach.
 
-6. Abschnitt: Kantonale Amtsstelle
-Art. 23
-1 Die Amtsstelle nach Artikel 9 RHG koordiniert das Vorgehen und stellt die Einhal-
+# 6. Abschnitt: Kantonale Amtsstelle
 
-tung der Fristen für die Durchführung der Registerharmonisierung in Absprache mit
-dem BFS fest.
-2 Sie kann für die Kontrolle von Durchführung und Qualität der Harmonisierung im
+###### Art. 23
 
-Kanton die Protokollierungsdatei des Validierungsservice nach Artikel 10 Absatz 6
-anfordern.
+<sup>1</sup> Die Amtsstelle nach Artikel 9 RHG koordiniert das Vorgehen und stellt die Einhaltung der Fristen für die Durchführung der Registerharmonisierung in Absprache mit dem BFS fest.
 
-7. Abschnitt: Adressverzeichnis
-Art. 24
+<sup>2</sup> Sie kann für die Kontrolle von Durchführung und Qualität der Harmonisierung im Kanton die Protokollierungsdatei des Validierungsservice nach Artikel 10 Absatz 6 anfordern.
 
-Datenbank
+# 7. Abschnitt: Adressverzeichnis
 
-1 Das BFS betreibt das Adressverzeichnis nach Artikel 16 Absatz 3 RHG als Daten-
+###### Art. 24 Datenbank
 
-bank.
-2 Es aktualisiert die Datenbank vierteljährlich.
+<sup>1</sup> Das BFS betreibt das Adressverzeichnis nach Artikel 16 Absatz 3 RHG als Datenbank.
 
-9
+<sup>2</sup> Es aktualisiert die Datenbank vierteljährlich.
 
-SR 831.101
+###### Art. 25 Verwendungszweck
 
-7
+Das BFS verwendet das Adressverzeichnis ausschliesslich für Zwecke der Statistik, der Forschung und der Planung.
 
-431.021
-Art. 25
+###### Art. 26 Statistische Nutzung durch Kantone und Gemeinden
 
-Statistik
+<sup>1</sup> Die für die Statistik zuständigen Amtsstellen der Kantone und Gemeinden können vom BFS die Lieferung der Daten über ihr Hoheitsgebiet nach Artikel 17 Absatz 2 RHG verlangen. Das Begehren ist schriftlich zu stellen.
 
-Verwendungszweck
+<sup>2</sup> Das BFS liefert die Daten höchstens vierteljährlich und frühestens einen Monat nach Erhalt der letzten Datenlieferung aus dem Kanton. Die Daten werden verschlüsselt geliefert.
 
-Das BFS verwendet das Adressverzeichnis ausschliesslich für Zwecke der Statistik,
-der Forschung und der Planung.
-Art. 26
+<sup>3</sup> Die Daten dürfen ausschliesslich als Stichprobenbasis für eigene statistische Erhebungen der Kantone und Gemeinden genutzt werden.
 
-Statistische Nutzung durch Kantone und Gemeinden
+###### Art. 27 Bearbeitungsreglement
 
-1 Die für die Statistik zuständigen Amtsstellen der Kantone und Gemeinden können
+<sup>1</sup> Das BFS erlässt ein Bearbeitungsreglement über die Nutzung des Adressverzeichnisses.
 
-vom BFS die Lieferung der Daten über ihr Hoheitsgebiet nach Artikel 17 Absatz 2
-RHG verlangen. Das Begehren ist schriftlich zu stellen.
-2 Das BFS liefert die Daten höchstens vierteljährlich und frühestens einen Monat
+<sup>2</sup> Das Adressverzeichnis darf nicht an Dritte weitergegeben werden.
 
-nach Erhalt der letzten Datenlieferung aus dem Kanton. Die Daten werden verschlüsselt geliefert.
-3 Die Daten dürfen ausschliesslich als Stichprobenbasis für eigene statistische Erhe-
+# 8. Abschnitt: Schlussbestimmungen
 
-bungen der Kantone und Gemeinden genutzt werden.
-Art. 27
+###### Art. 28 Fristen
 
-Bearbeitungsreglement
+<sup>1</sup> Die Harmonisierung der Register und die Aufnahme der AHV-Versichertennummer in die Register nach Artikel 2 RHG ist spätestens am 15. Januar 2010 abgeschlossen.
 
-1 Das BFS erlässt ein Bearbeitungsreglement über die Nutzung des Adressverzeich-
+<sup>2</sup> Der EGID wird spätestens ab 15. Januar 2010, der EWID spätestens ab 31. Dezember 2012 in allen Einwohnerregistern geführt.
 
-nisses.
-2 Das Adressverzeichnis darf nicht an Dritte weitergegeben werden.
+<sup>3</sup> Der Bund stellt den Registerbetreibern Sedex und den Sedex-Anschlussadapter ab 15. Januar 2008 zur Verfügung.
 
-8. Abschnitt: Schlussbestimmungen
-Art. 28
+<sup>4</sup> Für die Datenübermittlung zwischen den Einwohnerregistern bei Weg- und Zuzug stellt der Bund den zuständigen Amtsstellen Sedex ab 15. Januar 2010 zur Verfügung.
 
-Fristen
+<sup>5</sup> Das BFS stellt den Validierungsservice ab 15. Januar 2008 zur Verfügung.
 
-1 Die
-
-Harmonisierung der Register und die Aufnahme der AHV-Versichertennummer in die Register nach Artikel 2 RHG ist spätestens am 15. Januar 2010
-abgeschlossen.
-
-2 Der
-
-EGID wird spätestens ab 15. Januar 2010, der EWID spätestens ab
-31. Dezember 2012 in allen Einwohnerregistern geführt.
-
-3 Der Bund stellt den Registerbetreibern Sedex und den Sedex-Anschlussadapter ab
-
-15. Januar 2008 zur Verfügung.
-4 Für die Datenübermittlung zwischen den Einwohnerregistern bei Weg- und Zuzug
-
-stellt der Bund den zuständigen Amtsstellen Sedex ab 15. Januar 2010 zur Verfügung.
-5 Das BFS stellt den Validierungsservice ab 15. Januar 2008 zur Verfügung.
-
-Art. 29
-
-Vollzug
+###### Art. 29 Vollzug
 
 Das BFS vollzieht diese Verordnung.
 
-8
-
-Registerharmonisierungsverordnung
-
-Art. 30
-
-431.021
-
-Änderung bisherigen Rechts
+###### Art. 30 Änderung bisherigen Rechts
 
 Die Änderung bisherigen Rechts wird im Anhang geregelt.
-Art. 31
 
-Inkrafttreten
+###### Art. 31 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
-9
-
-431.021
-
-Statistik
-
 Anhang
+
 (Art. 30)
 
-Änderung bisherigen Rechts
+# Änderung bisherigen Rechts
+
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-1. ZEMIS-Verordnung vom 12. April 200610
-Art. 4 Abs. 2 Bst. c
-…
-Art. 9 Bst. m
-…
-Art. 10 Bst. j
-…
-Art. 13 Abs. 3
-…
-Art. 24a
-…
-Art. 25a
-…
+…[^11]
 
-2. Zivilstandsverordnung vom 28. April 200411
-Art. 8 Bst. bbis
-…
-Art. 8a
-…
-
-10
-11
-
-10
-
-SR 142.513. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 211.112.2. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-Registerharmonisierungsverordnung
-
-431.021
-
-Art. 49 Abs. 1 und 1bis
-…
-Art. 52 Abs. 2
-…
-Art. 99a
-…
-
-3. Ordipro-Verordnung vom 7. Juni 200412
-Art. 3 Bst. v und w
-…
-Art. 3a
-…
-Art. 7 Bst. h und i
-…
-Gliederungstitel vor Art. 17a
-…
-Art. 17a
-…
-
-4. VERA-Verordnung vom 7. Juni 200413
-Art. 3 Abs. 1 Bst. v
-…
-Art. 3a
-…
-
-12
-13
-
-SR 235.21. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 235.22. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-11
-
-431.021
-Gliederungstitel vor Art. 14a
-…
-Art. 14a
-…
-
-5. Verordnung vom 30. Juni 199314 über die Durchführung von
-statistischen Erhebungen des Bundes
-Ingress zweites Lemma
-…
-
-6. Verordnung vom 25. Juni 200315 über die Gebühren und
-Entschädigungen für statistische Dienstleistungen von
-Verwaltungseinheiten des Bundes
-Art. 1 Bst. g
-…
-
-7. Verordnung vom 31. Mai 200016 über das eidgenössische
-Gebäude- und Wohnungsregister
-Art. 7 Abs. 1 und 2
-…
-Art. 19
-…
-
-14
-15
-16
-
-12
-
-SR 431.012.1. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 431.09. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 431.841. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-Statistik
+[^1]: SR 431.02
+[^2]: Fassung gemäss Anhang Ziff. 3 der Volkszählungsverordnung vom 19. Dez. 2008, in Kraft seit 1. Febr. 2009 (AS 2009 241).
+[^3]: Eingefügt durch Anhang Ziff. 3 der Volkszählungsverordnung vom 19. Dez. 2008, in Kraft seit 1. Febr. 2009 (AS 2009 241).
+[^4]: SR 431.012.1
+[^5]: SR 431.09
+[^6]: Fassung gemäss Anhang Ziff. II 7 der V vom 23. Nov. 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4667).
+[^7]: Aufgehoben durch Anhang Ziff. II 7 der V vom 23. Nov. 2016 über die elektronische Signatur, mit Wirkung seit 1. Jan. 2017 (AS 2016 4667).
+[^8]: SR 831.101
+[^9]: SR 831.101
+[^10]: SR 831.101
+[^11]: Die Änd. können unter AS 2007 6719 konsultiert werden.
