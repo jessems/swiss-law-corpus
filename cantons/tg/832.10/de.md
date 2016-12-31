@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "832.10"
 title: "Verordnung des Regierungsrates zum Gesetz über die Krankenversicherung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/86815/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/86822/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17636"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates zum Gesetz über die
 Krankenversicherung
-vom 20. Dezember 2011 (Stand 1. Januar 2016)
+vom 20. Dezember 2011 (Stand 1. Januar 2017)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -25,7 +25,8 @@ Zuständigkeit
 2 Soweit nichts anderes bestimmt ist, obliegt der Vollzug dem Amt für Gesundheit.
 Dieses erteilt den beauftragten Stellen die erforderlichen Weisungen. *
 3 Für den Vollzug der Bestimmungen über die Versicherungspflicht sind die Krankenkassen-Kontrollstellen der Gemeinden zuständig.
-4 Die kantonale Ausgleichskasse führt Mandate aufgrund individueller Leistungsvereinbarungen in der Durchführung der Prämienverbilligung und in der Pflegefinanzierung aus. *
+4 Das Departement beauftragt die kantonale Ausgleichskasse auf der Grundlage von
+Leistungsvereinbarungen mit Vollzugsaufgaben in den Bereichen Prämienverbilligung, Pflegefinanzierung und Versicherungspflicht. *
 
 2. Versicherungspflicht
 § 3
@@ -34,7 +35,8 @@ Zuweisung
 ist auf eine angemessene Verteilung auf die Versicherer zu achten.
 § 4
 Zuständige kantonale Behörde
-1 Das Departement bestimmt die zuständige kantonale Behörde sowie die Revisionsstelle gemäss Artikel 64a KVG. Es kann als kantonale Behörde eine Gemeinde beauftragen.
+1 Das Departement bestimmt die zuständige kantonale Behörde sowie die Revisionsstelle gemäss Artikel 64a KVG. *
+
 1)
 2)
 
@@ -75,14 +77,14 @@ Beiträge an Verlustscheine und gleichwertige Rechtstitel
 die Forderungen gemäss Absatz 1 übernommen haben.
 3 Die Wohnsitz- oder Aufenthaltsgemeinde, die Forderungen gemäss Absatz 1 übernommen hat, hat gegenüber früheren Wohnsitz- und Aufenthaltsgemeinden im
 Kanton das Rückgriffsrecht anteilmässig für dort entstandene Forderungen, die in
-den Verlustscheinen und gleichwertigen Rechtstiteln zusammengefasst wurden. *
+den Verlustscheinen und gleichwertigen Rechtstiteln zusammengefasst wurden.
+Rückvergütungen gemäss Absatz 2 sind anteilmässig zurückzuerstatten. *
 § 7
-Aufhebung von Leistungsaufschüben
+Rückgriffsrecht, Rückerstattung von übernommenen Ausständen *
 1 Übernimmt die Wohnsitz- oder Aufenthaltsgemeinde die gesamten ausstehenden
 Prämienrückstände, Kostenbeteiligungen, Verzugszinsen und Betreibungskosten, hat
 sie gegenüber früheren Wohnsitz- und Aufenthaltsgemeinden im Kanton das Rückgriffsrecht für dort entstandene Prämienrückstände und Kostenbeteiligungen, abzüglich die bezogenen Entschädigungen gemäss § 8 Absatz 2.
-2 Von der Gemeinde übernommene Ausstände gemäss Absatz 1 sind vom Versicherten zurückzuerstatten.
-
+2 Von der Gemeinde übernommene Ausstände sind vom Versicherten zurückzuerstatten. *
 1)
 2)
 
@@ -103,30 +105,26 @@ Verlustscheine und gleichwertige Rechtstitel erfolgt keine Mitfinanzierung.
 2 Liegen die Aufwendungen der Gemeinden über dem Betrag gemäss Absatz 1, werden die Gemeinden für ihre Aufwendungen anteilmässig entschädigt. *
 3 Die Gemeinden reichen dem Kanton die Abrechnungen der von ihnen im Kalenderjahr übernommenen Aufwendungen bis zum 15. Januar des Folgejahres ein.
 § 9
-Datenpool
+Liste der säumigen Prämienzahler *
 1 Der Kanton führt eine Liste gemäss Artikel 64a Absatz 7 KVG1) von Personen, die
-ihrer Prämienpflicht nicht nachkommen. Er betreibt dafür eine elektronische Applikation (Datenpool).
-2 Zum Zugriff auf den Datenpool berechtigt sind die kantonale Behörde gemäss § 4,
-die Politischen Gemeinden des Kantons, die im Kanton selbständig praktizierenden
-Ärzte und Ärztinnen, Chiropraktoren und Chiropraktorinnen, die auf den Spitallisten
-Akutsomatik, Rehabilitation und Psychiatrie 2012 aufgeführten Listenspitäler sowie
-das Amt für Gesundheit und der Datenschutzbeauftragte. *
-3 Das Departement regelt den Zugriff für die im Kanton praktizierenden Zahnärzte
-und Zahnärztinnen.
+ihrer Prämienpflicht nicht nachkommen. Er betreibt dafür eine elektronische Applikation und macht die Liste den Berechtigten zugänglich. *
+2 Zum Zugriff auf die elektronische Applikation berechtigt sind die kantonale Behörde gemäss § 4, die Politischen Gemeinden des Kantons sowie das Amt für Gesundheit und der Datenschutzbeauftragte. *
+3 Zur Einsicht in die Liste der säumigen Prämienzahler berechtigt sind die Stellen
+gemäss Absatz 2 und die zur obligatorischen Krankenpflegeversicherung zugelassenen Leistungserbringer, sofern sie über eine Zahlstellennummer der Versicherer verfügen. *
 § 10
 Datenerfassung
 1 Der Versicherer meldet der kantonalen Behörde Schuldner und Schuldnerinnen von
 Forderungen aus der obligatorischen Krankenpflegeversicherung spätestens bei Anhebung der Betreibung.
-2 Die kantonale Behörde erfasst die Betroffenen im Datenpool und erstattet dem Versicherer Meldung. Sie setzt die zuständige Gemeinde über die Erfassung sowie den
-Leistungsaufschub des Versicherers in Kenntnis.
+2 Die kantonale Behörde erfasst die Betroffenen in der elektronischen Applikation
+und erstattet dem Versicherer Meldung. Sie setzt die zuständige Gemeinde über die
+Erfassung sowie den Leistungsaufschub des Versicherers in Kenntnis. *
 3 Die kantonale Behörde übermittelt der Gemeinde elektronisch die Meldung des
-Versicherers über die Aufhebung des Leistungsaufschubs.
+Versicherers über die Aufhebung des Leistungsaufschubs und löscht den Listeneintrag auf Meldung der Gemeinde. *
 4 Die Wohn- oder Aufenthaltsgemeinde ist für die vollständige Erfassung und die
 Bereinigung der Daten verantwortlich.
-§ 11
-Case Management
-1 Die Gemeinden setzen Versicherte mit Leistungsaufschub über die Eintragung im
-Datenpool und die damit verbundenen Folgen in Kenntnis.
+5 Die kantonale Behörde entscheidet auf Antrag der betroffenen Person über die
+Rechtmässigkeit des Listeneintrages. *
+
 1)
 
 SR 832.10
@@ -137,15 +135,19 @@ SR 832.10
 
 RRV Krankenversicherung (TG KVV)
 
-Sie betreiben ein Case Management mit dem Ziel, den Versicherungsschutz wiederherzustellen und die Entstehung von Verlustscheinen zu vermeiden.
+§ 11
+Case Management
+1 Die Gemeinden setzen Versicherte mit Leistungsaufschub über die Eintragung auf
+der Liste der säumigen Prämienzahler und die damit verbundenen Folgen in Kenntnis. *
+2 Sie betreiben ein Case Management mit dem Ziel, den Versicherungsschutz wiederherzustellen und die Entstehung von Verlustscheinen zu vermeiden.
 3 Versicherte mit Leistungsaufschub sind zur Mitwirkung im Case Management verpflichtet.
-2
-
 § 12
 Verlustscheine
-1 Die kantonale Behörde erfasst die Verlustscheinmeldungen der Versicherer im Datenpool.
-2 Sie übermittelt dem Amt für Gesundheit jeweils bis zum 10. April die Schlussabrechnung über die im Vorjahr angefallenen Verlustscheine und gleichwertigen
-Rechtstitel zur Weiterverrechnung an die Gemeinden. *
+1 Die kantonale Behörde erfasst die Verlustscheinmeldungen der Versicherer in der
+elektronischen Applikation. *
+2 Sie erstellt die Schlussabrechnung über die im Vorjahr angefallenen Verlustscheine
+und gleichwertigen Rechtstitel zur Weiterverrechnung an die Gemeinden jeweils bis
+zum 31. August. *
 § 13
 Ausstand
 1 Leistungserbringer, die es im Sinne von Artikel 44 Absatz 2 KVG1) ablehnen, gesetzliche Leistungen zu erbringen, haben dies dem Amt für Gesundheit zu melden. *
@@ -154,19 +156,18 @@ Ausstand
 § 14
 Ansätze
 1 Die Prämienverbilligungen betragen:
-1. * Fr. 1 800.– bis zum Steuerbetrag von Fr. 400.– einfache Steuer zu 100 %;
-2. * Fr. 1 356.– bis zum Steuerbetrag von Fr. 600.– einfache Steuer zu 100 %;
-3. * Fr. 900.– bis zum Steuerbetrag von Fr. 800.– einfache Steuer zu 100 %;
-4. * Fr. 864.– für Kinder bis zum Steuerbetrag von Fr. 800.– einfache Steuer zu
+1. * Fr. 1 980.– bis zum Steuerbetrag von Fr. 400.– einfache Steuer zu 100 %;
+2. * Fr. 1 488.– bis zum Steuerbetrag von Fr. 600.– einfache Steuer zu 100 %;
+3. * Fr. 990.– bis zum Steuerbetrag von Fr. 800.– einfache Steuer zu 100 %;
+4. * Fr. 924.– für Kinder bis zum Steuerbetrag von Fr. 800.– einfache Steuer zu
 100 % und ohne steuerbares Vermögen der Eltern;
-5. * Fr. 540.– für Kinder bis zum Steuerbetrag von Fr. 1 600.– einfache Steuer zu
+5. * Fr. 576.– für Kinder bis zum Steuerbetrag von Fr. 1 600.– einfache Steuer zu
 100 % und ohne steuerbares Vermögen der Eltern;
-6. * Fr. 3 240.– für erwachsene Sozialhilfeempfänger;
-7. * Fr. 864.– für Sozialhilfeempfänger bis zum 18. Altersjahr.
+6. * Fr. 3 564.– für erwachsene Sozialhilfeempfänger;
+7. * Fr. 924.– für Sozialhilfeempfänger bis zum 18. Altersjahr.
 § 15
 Bemessung für Niedergelassene und Jahresaufenthalter
 1 Solange keine definitive Einschätzung vorliegt, wird die Prämienverbilligung aufgrund der vorjährigen provisorischen Steuerrechnung bemessen.
-
 1)
 
 4
@@ -187,14 +188,14 @@ des Gesetzes verfallen ist. *
 
 § 16
 Bemessung für Kurzaufenthalter und Grenzgänger
-1 Bemessungsgrundlage für Kurzaufenthalter und Grenzgänger mit Wohnsitz in einem Mitgliedstaat der EG oder EFTA und Kurzaufenthalter mit Wohnsitz in einem
+1 Bemessungsgrundlage für Kurzaufenthalter und Grenzgänger mit Wohnsitz in einem Mitgliedstaat der EU oder EFTA und Kurzaufenthalter mit Wohnsitz in einem
 Drittstaat, welche für sich allein eine Prämienverbilligung beanspruchen, ist das in
-der Schweiz erzielte und nach der Kaufkraft bereinigte quellensteuerpflichtige Einkommen.
-2 Wird die Prämienverbilligung von EG- oder EFTA-Bürgern und -Bürgerinnen mit
-Aufenthalt in der Schweiz auch für die in einem EG- oder EFTA-Staat wohnhaften
+der Schweiz erzielte und nach der Kaufkraft bereinigte quellensteuerpflichtige Einkommen. *
+2 Wird die Prämienverbilligung von EU- oder EFTA-Bürgern und -Bürgerinnen mit
+Aufenthalt in der Schweiz auch für die in einem EU- oder EFTA-Staat wohnhaften
 nicht erwerbstätigen Familienangehörigen beantragt, ist auf das gesamte im In- und
 Ausland erzielte und nach der Kaufkraft bereinigte Einkommen und Vermögen
-abzustellen.
+abzustellen. *
 3 Für das erzielte Einkommen und Vermögen sind die neuesten Daten wie Steuerveranlagung, Liegenschaftenbewertung, Bankbelege usw. heranzuziehen.
 4 Die antragstellende Person trägt für die Feststellung des erzielten Einkommens und
 Vermögens die volle Mitwirkungs- und Beweispflicht.
@@ -225,14 +226,14 @@ zu 100 %, welche das 18., aber noch nicht das 25. Altersjahr vollendet und sich 
 Ende des Jahres, für das die Prämienverbilligung geltend gemacht wird, in einer
 Ausbildung im Sinne des kantonalen Steuerrechts befunden haben, haben Anspruch
 auf eine Verbilligung von 50 % der effektiven Prämie, maximal von 50 % der vom
-Eidgenössischen Departement des Innern errechneten kantonalen Durchschnittsprämie von Fr. 4 224.– für junge Erwachsene. Für die Geltendmachung dieser Prämienverbilligung gilt § 15 Absatz 2. *
+Eidgenössischen Departement des Innern errechneten kantonalen Durchschnittsprämie von Fr. 4 416.– für junge Erwachsene. Für die Geltendmachung dieser Prämienverbilligung gilt § 15 Absatz 2. *
 2
 
 § 19
 Sozialhilfeempfänger
 1 Die Prämien der obligatorischen Krankenversicherung für Sozialhilfeempfänger
-werden von der Gemeindefürsorge respektive von einem Hilfswerk übernommen.
-Die Prämienverbilligung ist anzurechnen. *
+werden von der Sozialhilfe der zuständigen Gemeinde oder von einem Hilfswerk
+übernommen. Die Prämienverbilligung ist anzurechnen. *
 § 20
 Empfänger von Ergänzungsleistungen
 1 Die kantonale Ausgleichskasse stellt den Gemeinden zu Beginn des Jahres die Da ten der Empfänger und Empfängerinnen von Ergänzungsleistungen zur AHV und IV
@@ -263,11 +264,11 @@ RRV Krankenversicherung (TG KVV)
 
 § 22
 Anspruch von Kurzaufenthaltern und Grenzgängern
-1 Für EG- oder EFTA-Bürger und -Bürgerinnen, die aufgrund der Bilateralen Abkommen bei einem Schweizer Krankenversicherer gemäss KVG obligatorisch
-grundversichert sind und Leistungen aus der schweizerischen Sozialhilfe oder Ergänzungsleistungen zur AHV/IV erhalten, verfällt der Anspruch auf Prämienverbilligung nach erfolgter Abreise aus der Schweiz.
-2 Für EG- oder EFTA-Bürger und -Bürgerinnen, die aufgrund der Bilateralen Abkommen bei einem Schweizer Krankenversicherer gemäss KVG obligatorisch
+1 Für EU- oder EFTA-Bürger und -Bürgerinnen, die aufgrund der Bilateralen Abkommen bei einem Schweizer Krankenversicherer gemäss KVG obligatorisch
+grundversichert sind und Leistungen aus der schweizerischen Sozialhilfe oder Ergänzungsleistungen zur AHV/IV erhalten, verfällt der Anspruch auf Prämienverbilligung nach erfolgter Abreise aus der Schweiz. *
+2 Für EU- oder EFTA-Bürger und -Bürgerinnen, die aufgrund der Bilateralen Abkommen bei einem Schweizer Krankenversicherer gemäss KVG obligatorisch
 grundversichert sind und Leistungen aus der schweizerischen Arbeitslosenversicherung erhalten, verfällt der Anspruch auf Prämienverbilligung mit dem Erlöschen der
-Versicherungspflicht.
+Versicherungspflicht. *
 3 Kurzaufenthalter haben den Antrag auf die Prämienverbilligung bis spätestens 30
 Tage vor Ablauf der Aufenthaltsbewilligung beziehungsweise bis spätestens 30 Tage
 vor ihrer Abreise ins Ausland zu stellen, ansonsten der Anspruch auf die Prämienverbilligung verfällt.
@@ -673,7 +674,7 @@ Leistungsfinanzierung, Projektfinanzierung sowie für gemeinwirtschaftliche Leis
 
 SR 832.10
 aufgehoben; jetzt Artikel 59a KVG.
-1. Januar 2016 auf 53%, ABl 2015, Seite 355.
+1. Januar 2017 auf 55 %, ABl 2016, Seite 666.
 
 17
 
@@ -796,7 +797,8 @@ RRV Krankenversicherung (TG KVV)
 4.
 5.
 6.
-7.
+7. *
+8. *
 
 832.10
 
@@ -804,7 +806,8 @@ intensivierte ambulante Angebote der Psychiatrie;
 Notfall- und Rettungswesen;
 koordinierter Sanitätsdienst;
 Gesundheitsförderung, Prävention und Sucht gemäss gültigen kantonalen
-Konzepten.
+Konzepten;
+Kindesschutz.
 
 § 67
 Verfahren
@@ -895,46 +898,46 @@ Element
 Erlass
 § 2 Abs. 2
 § 2 Abs. 4
+§ 2 Abs. 4
+§ 4 Abs. 1
 § 6 Abs. 3
+§ 6 Abs. 3
+§7
+§ 7 Abs. 2
 § 8 Abs. 2
+§9
+§ 9 Abs. 1
 § 9 Abs. 2
+§ 9 Abs. 2
+§ 9 Abs. 3
+§ 10 Abs. 2
+§ 10 Abs. 3
+§ 10 Abs. 5
+§ 11 Abs. 1
+§ 12 Abs. 1
+§ 12 Abs. 2
 § 12 Abs. 2
 § 13 Abs. 1
 § 14 Abs. 1, 1.
 § 14 Abs. 1, 1.
+§ 14 Abs. 1, 1.
+§ 14 Abs. 1, 2.
 § 14 Abs. 1, 2.
 § 14 Abs. 1, 2.
 § 14 Abs. 1, 3.
 § 14 Abs. 1, 3.
+§ 14 Abs. 1, 3.
+§ 14 Abs. 1, 4.
 § 14 Abs. 1, 4.
 § 14 Abs. 1, 4.
 § 14 Abs. 1, 5.
 § 14 Abs. 1, 5.
+§ 14 Abs. 1, 5.
+§ 14 Abs. 1, 6.
 § 14 Abs. 1, 6.
 § 14 Abs. 1, 6.
 § 14 Abs. 1, 6.
 § 14 Abs. 1, 7.
-§ 14 Abs. 1, 7.
-§ 15 Abs. 2
-§ 15 Abs. 3
-§ 17 Abs. 1
-§ 17 Abs. 2
-§ 18 Abs. 1
-§ 18 Abs. 3
-§ 18 Abs. 3
-§ 18 Abs. 3
-§ 18 Abs. 3
-§ 19 Abs. 1
-§ 19 Abs. 1
-§ 20 Abs. 1
-§ 20 Abs. 2
-§ 20 Abs. 2
-§ 24
-§ 24 Abs. 1
-§ 24 Abs. 2
-§ 24 Abs. 3
-§ 25a
-§ 28 Abs. 2
 
 24
 
@@ -942,28 +945,240 @@ Beschluss
 20.12.2011
 18.11.2014
 10.12.2013
+29.11.2016
+29.11.2016
 10.12.2013
+29.11.2016
+29.11.2016
+29.11.2016
 10.12.2013
+29.11.2016
+29.11.2016
 18.11.2014
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
 18.11.2014
+29.11.2016
 18.11.2014
 18.11.2014
 24.11.2015
+29.11.2016
 18.11.2014
 24.11.2015
+29.11.2016
 18.11.2014
 24.11.2015
+29.11.2016
 10.12.2013
 18.11.2014
+29.11.2016
 10.12.2013
 18.11.2014
+29.11.2016
 10.12.2013
 18.11.2014
 24.11.2015
+29.11.2016
 10.12.2013
+
+Inkrafttreten
+01.01.2012
+01.01.2015
+01.01.2014
+01.01.2017
+01.01.2017
+01.01.2014
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2014
+01.01.2017
+01.01.2017
+01.01.2015
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2015
+01.01.2017
+01.01.2015
+01.01.2015
+01.01.2016
+01.01.2017
+01.01.2015
+01.01.2016
+01.01.2017
+01.01.2015
+01.01.2016
+01.01.2017
+01.01.2014
+01.01.2015
+01.01.2017
+01.01.2014
+01.01.2015
+01.01.2017
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2017
+01.01.2014
+
+Änderung
+Erstfassung
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+
+Amtsblatt
+ABl. 51/2011
+47/2014
+50/2013
+48/2016
+48/2016
+50/2013
+48/2016
+48/2016
+48/2016
+50/2013
+48/2016
+48/2016
+47/2014
+48/2016
+48/2016
+48/2016
+48/2016
+48/2016
+48/2016
+48/2016
+47/2014
+48/2016
+47/2014
+47/2014
+48/2015
+48/2016
+47/2014
+48/2015
+48/2016
+47/2014
+48/2015
+48/2016
+50/2013
+47/2014
+48/2016
+50/2013
+47/2014
+48/2016
+50/2013
+47/2014
+48/2015
+48/2016
+50/2013
+
+832.10
+
+RRV Krankenversicherung (TG KVV)
+
+Element
+§ 14 Abs. 1, 7.
+§ 14 Abs. 1, 7.
+§ 15 Abs. 2
+§ 15 Abs. 3
+§ 16 Abs. 1
+§ 16 Abs. 2
+§ 17 Abs. 1
+§ 17 Abs. 2
+§ 18 Abs. 1
+§ 18 Abs. 3
+§ 18 Abs. 3
+§ 18 Abs. 3
+§ 18 Abs. 3
+§ 18 Abs. 3
+§ 19 Abs. 1
+§ 19 Abs. 1
+§ 19 Abs. 1
+§ 20 Abs. 1
+§ 20 Abs. 2
+§ 20 Abs. 2
+§ 22 Abs. 1
+§ 22 Abs. 2
+§ 24
+§ 24 Abs. 1
+§ 24 Abs. 2
+§ 24 Abs. 3
+§ 25a
+§ 28 Abs. 2
+§ 28 Abs. 2
+§ 28 Abs. 3
+§ 39
+§ 39
+§ 39 Abs. 1
+§ 41 Abs. 1
+§ 44
+§ 44 Abs. 1
+§ 44a
+§ 54 Abs. 3
+§ 56 Abs. 3
+§ 57 Abs. 1
+§ 60 Abs. 2
+§ 63 Abs. 4
+§ 66 Abs. 1, 7.
+§ 66 Abs. 1, 8.
+§ 67 Abs. 1
+
+Beschluss
+18.11.2014
+29.11.2016
 18.11.2014
 18.11.2014
-18.11.2014
+29.11.2016
+29.11.2016
 10.12.2013
 10.12.2013
 24.11.2015
@@ -971,44 +1186,46 @@ Beschluss
 10.12.2013
 18.11.2014
 24.11.2015
+29.11.2016
 10.12.2013
 24.11.2015
+29.11.2016
 10.12.2013
 10.12.2013
 18.11.2014
+29.11.2016
+29.11.2016
 10.12.2013
 10.12.2013
 10.12.2013
 10.12.2013
 30.06.2015
 02.10.2012
+18.11.2014
+18.11.2014
+02.10.2012
+30.06.2015
+30.06.2015
+30.06.2015
+02.10.2012
+30.06.2015
+30.06.2015
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+13.09.2016
+13.09.2016
+18.11.2014
 
 Inkrafttreten
-01.01.2012
 01.01.2015
-01.01.2014
-01.01.2014
-01.01.2014
+01.01.2017
 01.01.2015
 01.01.2015
-01.01.2015
-01.01.2015
-01.01.2016
-01.01.2015
-01.01.2016
-01.01.2015
-01.01.2016
-01.01.2014
-01.01.2015
-01.01.2014
-01.01.2015
-01.01.2014
-01.01.2015
-01.01.2016
-01.01.2014
-01.01.2015
-01.01.2015
-01.01.2015
+01.01.2017
+01.01.2017
 01.01.2014
 01.01.2014
 01.01.2016
@@ -1016,44 +1233,50 @@ Inkrafttreten
 01.01.2014
 01.01.2015
 01.01.2016
+01.01.2017
 01.01.2014
 01.01.2016
+01.01.2017
 01.01.2014
 01.01.2014
 01.01.2015
+01.01.2017
+01.01.2017
 01.01.2014
 01.01.2014
 01.01.2014
 01.01.2014
 01.07.2015
 01.01.2013
+01.01.2015
+01.01.2015
+01.01.2013
+01.07.2015
+01.07.2015
+01.07.2015
+01.01.2013
+01.07.2015
+01.07.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2017
+01.01.2017
+01.01.2015
 
 Änderung
-Erstfassung
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
 eingefügt
 geändert
 geändert
-eingefügt
 geändert
 geändert
-eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1072,33 +1295,31 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
 
 Amtsblatt
-ABl. 51/2011
 47/2014
-50/2013
-50/2013
-50/2013
+48/2016
 47/2014
 47/2014
-47/2014
-47/2014
-48/2015
-47/2014
-48/2015
-47/2014
-48/2015
-50/2013
-47/2014
-50/2013
-47/2014
-50/2013
-47/2014
-48/2015
-50/2013
-47/2014
-47/2014
-47/2014
+48/2016
+48/2016
 50/2013
 50/2013
 48/2015
@@ -1106,38 +1327,46 @@ ABl. 51/2011
 50/2013
 47/2014
 48/2015
+48/2016
 50/2013
 48/2015
+48/2016
 50/2013
 50/2013
 47/2014
+48/2016
+48/2016
 50/2013
 50/2013
 50/2013
 50/2013
 27/2015
 40/2012
+47/2014
+47/2014
+40/2012
+27/2015
+27/2015
+27/2015
+40/2012
+27/2015
+27/2015
+47/2014
+47/2014
+47/2014
+47/2014
+47/2014
+37/2016
+37/2016
+47/2014
+
+25
 
 832.10
 
 RRV Krankenversicherung (TG KVV)
 
 Element
-§ 28 Abs. 2
-§ 28 Abs. 3
-§ 39
-§ 39
-§ 39 Abs. 1
-§ 41 Abs. 1
-§ 44
-§ 44 Abs. 1
-§ 44a
-§ 54 Abs. 3
-§ 56 Abs. 3
-§ 57 Abs. 1
-§ 60 Abs. 2
-§ 63 Abs. 4
-§ 67 Abs. 1
 § 68 Abs. 2
 § 69 Abs. 1
 § 69 Abs. 2
@@ -1146,40 +1375,10 @@ Anhang 1
 Beschluss
 18.11.2014
 18.11.2014
-02.10.2012
-30.06.2015
-30.06.2015
-30.06.2015
-02.10.2012
-30.06.2015
-30.06.2015
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
 18.11.2014
 27.11.2012
 
 Inkrafttreten
-01.01.2015
-01.01.2015
-01.01.2013
-01.07.2015
-01.07.2015
-01.07.2015
-01.01.2013
-01.07.2015
-01.07.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
@@ -1198,27 +1397,17 @@ Anhang 1
 01.01.2015
 
 Anhang 1
+Anhang 1
 
 18.08.2015
+13.09.2016
 
 01.01.2016
+01.01.2017
+
+26
 
 Änderung
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-Titel geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -1229,23 +1418,9 @@ geändert
 Name und Inhalt
 geändert
 Inhalt geändert
+Inhalt geändert
 
 Amtsblatt
-47/2014
-47/2014
-40/2012
-27/2015
-27/2015
-27/2015
-40/2012
-27/2015
-27/2015
-47/2014
-47/2014
-47/2014
-47/2014
-47/2014
-47/2014
 47/2014
 47/2014
 47/2014
@@ -1253,8 +1428,7 @@ Amtsblatt
 39/2013
 39/2014
 34/2015
-
-25
+37/2016
 
 832.10
 
@@ -1280,52 +1454,52 @@ Anhang1)
 201 bis 220
 mehr als 220
 
-16.00
-41.10
-53.00
-75.90
+16.30
+41.90
+54.00
+77.30
 
-9.00 7.00
+9.00 7.30
 18.00 21.60
 27.00 21.60
 36.00 21.60
 
 0.00
-1.50
-4.40
-18.30
+2.30
+5.40
+19.70
 
-105.60
+107.50
 
 45.00 21.60
 
-39.00
+40.90
 
-124.80
-147.80
-161.90
+127.10
+150.50
+164.90
 
 54.00 21.60
 63.00 21.60
 72.00 21.60
 
-49.20
-63.20
-68.30
+51.50
+65.90
+71.30
 
-189.60
+193.10
 
 81.00 21.60
 
-87.00
+90.50
 
-197.50 90.00 21.60
-222.70 99.00 21.60
-299.30 108.00 21.60
+201.20 90.00 21.60
+226.80 99.00 21.60
+304.80 108.00 21.60
 
-85.90
-102.10
-169.70
+89.60
+106.20
+175.20
 
 Normkostenbeitrag
 
@@ -1378,7 +1552,7 @@ Stufe2)
 
 Normkostenbeiträge in Pflegeheimen gemäss § 30
 
-1) Fassung gemäss RRB vom 18. August 2015, in Kraft gesetzt auf den 1. Januar 2016.
-2) entspricht der Einteilung a bis 1 gemäss Art. 7a Abs. 3 KLV.
+1) Fassung gemäss RRB vom 13. September 2016, in Kraft gesetzt auf den 1. Januar 2017.
+2) Entspricht der Einteilung a bis 1 gemäss Art. 7a Abs. 3 KLV.
 
 1
