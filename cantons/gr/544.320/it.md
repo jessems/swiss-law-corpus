@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "544.320"
 title: "Ausführungsbestimmungen zum kantonalen Gesetz über Ergänzungsleistungen"
 lang: "it"
-version: "2009-03-01"
-source: "https://www.lexfind.ch/tolv/44725/it"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/44732/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8308"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Disposizioni esecutive della legge cantonale sulle prestazioni
 complementari (DELCPC)
-del 27 novembre 2007 (stato 1 marzo 2009)
+del 27 novembre 2007 (stato 1 gennaio 2017)
 
 emanate dal Governo il 27 novembre 2007
 visto l'art. 20 della legge cantonale sulle prestazioni complementari 1)
@@ -244,10 +244,7 @@ non possono essere rimborsate forfettarie mensili.
 2
 Non vengono rimborsate spese in caso di soggiorno in istituto con calcolo delle
 prestazioni complementari secondo l'articolo 10 capoverso 2 LPC3).
-Art. 17
-Spese di trasporto
-1
-Le spese di trasporto comprovate vengono rimborsate se dovute a seguito di un trasporto d'urgenza o di un altro trasferimento necessario in Svizzera.
+
 1)
 2)
 3)
@@ -259,8 +256,21 @@ RS 831.30
 5
 
 544.320
+Art. 16a *
+Spese per appartamenti protetti
+1
+Le rette giornaliere per le spese dell'assistenza di base conformemente all'artico lo 46 della legge sulla cura degli ammalati e per le spese supplementari risultanti
+dall'appartamento adatto agli anziani conformemente all'articolo 47 della legge sulla
+cura degli ammalati vengono rimborsate, fino a un importo massimo di dieci franchi
+ciascuna, ai beneficiari di prestazioni complementari che vivono in una struttura con
+appartamenti protetti riconosciuta conformemente all'articolo 48 della legge sulla
+cura degli ammalati e che ricevono prestazioni di cura, di assistenza o di economia
+domestica da parte di un servizio di cura e assistenza a domicilio o da parte di un infermiere diplomato riconosciuto.
+Art. 17
+Spese di trasporto
+1
+Le spese di trasporto comprovate vengono rimborsate se dovute a seguito di un trasporto d'urgenza o di un altro trasferimento necessario in Svizzera.
 2
-
 Vengono rimborsate anche le spese comprovate per trasporti verso il più vicino
 luogo dove vengono prestate cure mediche. Vengono rimborsate le spese che corrispondono ai prezzi dei mezzi di trasporto pubblici (2a classe) per viaggi per la via
 più diretta. Se a causa del suo handicap l'assicurato dipende dall'utilizzo di un altro
@@ -274,7 +284,7 @@ Non vengono rimborsate spese per accompagnatori.
 Art. 18
 Mezzi e apparecchi ausiliari
 1
-Nel quadro dell'articolo 14 capoverso 1 lettera f LPC1), i beneficiari di prestazioni
+Nel quadro dell'articolo 14 capoverso 1 lettera f LPC2), i beneficiari di prestazioni
 complementari hanno diritto al rimborso:
 a)
 delle spese d'acquisto per:
@@ -298,28 +308,25 @@ alzamalati.
 A prescindere da modifiche / rifiniture ortopediche costose di scarpe confezionate,
 i mezzi ausiliari e gli apparecchi di cura vengono consegnati soltanto per la cura a
 domicilio.
-3
-I beneficiari di prestazioni complementari hanno inoltre diritto a un rimborso pari a
-un terzo della partecipazione alle spese dell'AVS per mezzi ausiliari:
-a)
-elencati nell'allegato all'ordinanza del 28 agosto 1978 sulla consegna di mezzi
-ausiliari da parte dell'assicurazione per l'invalidità 2) e
-b)
-per i quali l'AVS ha versato una partecipazione alle spese.
-4
-Per il rimborso delle spese per la riparazione, l'adeguamento, il rinnovo e la preparazione all'uso fanno stato per analogia le prescrizioni dell'assicurazione per l'invali dità3).
-
-1)
 2)
-3)
 
 6
 
 RS 831.30
-RS 831.135.1
-RS 831.20
 
 544.320
+3
+
+I beneficiari di prestazioni complementari hanno inoltre diritto a un rimborso pari a
+un terzo della partecipazione alle spese dell'AVS per mezzi ausiliari:
+a)
+elencati nell'allegato all'ordinanza del 28 agosto 1978 sulla consegna di mezzi
+ausiliari da parte dell'assicurazione per l'invalidità 1) e
+b)
+per i quali l'AVS ha versato una partecipazione alle spese.
+4
+Per il rimborso delle spese per la riparazione, l'adeguamento, il rinnovo e la preparazione all'uso fanno stato per analogia le prescrizioni dell'assicurazione per l'invali dità2).
+
 3. Organizzazione
 Art. 19
 Compiti delle agenzie AVS
@@ -350,10 +357,13 @@ presenti disposizioni esecutive se il trattamento è stato seguito o l'acquisto 
 Art. 21
 Entrata in vigore
 1
-Le presenti disposizioni esecutive entrano in vigore il 1° gennaio 2008. Contemporaneamente vengono abrogate le disposizioni di attuazione della legge cantonale sulle prestazioni complementari del 15 marzo 19712).
-
+Le presenti disposizioni esecutive entrano in vigore il 1° gennaio 2008. Contemporaneamente vengono abrogate le disposizioni di attuazione della legge cantonale sulle prestazioni complementari del 15 marzo 19713).
+1)
 2)
+3)
 
+RS 831.135.1
+RS 831.20
 AGS 1971, 16; AGS 1996, 1733 e AGS 1998, 4398
 
 7
@@ -365,6 +375,7 @@ Decisione
 27.11.2007
 03.03.2009
 03.03.2009
+13.06.2016
 
 8
 
@@ -372,19 +383,22 @@ Entrata in vigore
 01.01.2008
 01.03.2009
 01.03.2009
+01.01.2017
 
 Elemento
 atto normativo
 Art. 2 cpv. 1, a)
 Art. 2 cpv. 1, b)
+Art. 16a
 
 Cambiamento
 prima versione
 modifica
 modifica
+introduzione
 
 Rimando AGS
--
+2016-012
 
 544.320
 
@@ -393,23 +407,27 @@ Elemento
 atto normativo
 Art. 2 cpv. 1, a)
 Art. 2 cpv. 1, b)
+Art. 16a
 
 Decisione
 27.11.2007
 03.03.2009
 03.03.2009
+13.06.2016
 
 Entrata in vigore
 01.01.2008
 01.03.2009
 01.03.2009
+01.01.2017
 
 Cambiamento
 prima versione
 modifica
 modifica
+introduzione
 
 Rimando AGS
--
+2016-012
 
 9
