@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.110"
 title: "Verordnung zum Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "de"
-version: "2016-10-01"
-source: "https://www.lexfind.ch/tolv/52245/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/52249/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9840"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung zum Einführungsgesetz zur Schweizerischen
 Strafprozessordnung (RVzEGzStPO)
-Vom 21. Dezember 2010 (Stand 1. Oktober 2016)
+Vom 21. Dezember 2010 (Stand 1. Januar 2017)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung 1) sowie Art. 7 Abs. 4,
 Art. 11 Abs. 2, Art. 29 Abs. 2, Art. 34 Abs. 1 lit. c und d, Art. 34 Abs. 2,
@@ -370,21 +370,20 @@ Art. 26 ff. PV, BR 170.410
 
 350.110
 Art. 15
-Bezirksgerichte
+Regionalgerichte *
 1
-Das Bezirksgericht sorgt für den Einzug der den am Verfahren Beteiligten überbundenen Kosten. Es rechnet periodisch mit der Finanzverwaltung über die Untersuchungskosten ab und überweist diese umgehend.
+Das Regionalgericht sorgt für den Einzug der den am Verfahren Beteiligten überbundenen Kosten. Es rechnet periodisch mit der Finanzverwaltung über die Untersuchungskosten ab und überweist diese umgehend. *
 2
 Werden die Kosten im Urteil nur teilweise den Beteiligten überbunden oder sind
 sie nicht in vollem Umfang einzutreiben, so ist der eingegangene Betrag vorerst zur
 Begleichung der Busse zu verwenden.
 3
-Das Bezirksgericht hat über den nicht erhältlichen Teil der Verfahrenskosten der Finanzverwaltung eine Verlustanzeige unter Beilage der Eintreibungsdokumente oder
-einer begründeten Abschreibungsverfügung einzureichen. Die Abschreibung darf
-erst erfolgen, wenn der Schuldner erfolglos betrieben worden oder die Einleitung
-des Betreibungsverfahrens aussichtslos ist.
+Das Regionalgericht hat über den nicht erhältlichen Teil der Verfahrenskosten der
+Finanzverwaltung eine Verlustanzeige unter Beilage der Eintreibungsdokumente
+oder einer begründeten Abschreibungsverfügung einzureichen. Die Abschreibung
+darf erst erfolgen, wenn der Schuldner erfolglos betrieben worden oder die Einleitung des Betreibungsverfahrens aussichtslos ist. *
 4
-Die Entschädigung für die amtliche Verteidigung ist durch die Bezirksgerichtskasse
-auszuzahlen.
+Die Entschädigung für die amtliche Verteidigung ist durch die Regionalgerichtskasse auszuzahlen. *
 
 5. Schlussbestimmungen
 Art. 16
@@ -446,28 +445,48 @@ Beschluss
 21.12.2010
 26.11.2013
 23.06.2015
+24.05.2016
+24.05.2016
+24.05.2016
+24.05.2016
 20.09.2016
 
 Inkrafttreten
 01.01.2011
 01.01.2014
 01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.10.2016
 
 Element
 Erlass
 Art. 2 Abs. 2
 Art. 10 Abs. 1, a)
+Art. 15
+Art. 15 Abs. 1
+Art. 15 Abs. 3
+Art. 15 Abs. 4
 Art. 6 Abs. 5
 
 Änderung
 Erstfassung
 geändert
 geändert
+Titel geändert
+geändert
+geändert
+geändert
 eingefügt
 
 AGS Fundstelle
 2015-019
+2016-010
+2016-010
+2016-010
+2016-010
 2016-021
 
 9
@@ -480,6 +499,10 @@ Erlass
 Art. 2 Abs. 2
 Art. 6 Abs. 5
 Art. 10 Abs. 1, a)
+Art. 15
+Art. 15 Abs. 1
+Art. 15 Abs. 3
+Art. 15 Abs. 4
 
 10
 
@@ -488,19 +511,35 @@ Beschluss
 26.11.2013
 20.09.2016
 23.06.2015
+24.05.2016
+24.05.2016
+24.05.2016
+24.05.2016
 
 Inkrafttreten
 01.01.2011
 01.01.2014
 01.10.2016
 01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Änderung
 Erstfassung
 geändert
 eingefügt
 geändert
+Titel geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 2016-021
 2015-019
+2016-010
+2016-010
+2016-010
+2016-010
