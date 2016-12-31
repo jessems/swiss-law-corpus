@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III F/7"
 title: "Verordnung über den Vollzug in den Bereichen Strafprozess, Straf- und Massnahmenvollzug und Opferhilfe"
 lang: "de"
-version: "2014-09-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20F/7/versions/1577/show_as_json"
+version: "2017-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20F/7/versions/1915/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6879"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ III F/7
 
 Verordnung über den Vollzug in den Bereichen Strafprozess, Straf- und Massnahmenvollzug und Opferhilfe \*
 
-Vom 21.03.2006 (Stand 01.09.2014)
+Vom 21.03.2006 (Stand 01.01.2017)
 
 Der Regierungsrat,
 
@@ -68,6 +68,10 @@ verordnet:
 ###### Art. 4b \* Staats- und Jugendanwaltschaft
 
 <sup>1</sup> Die Staats- und Jugendanwaltschaft vollzieht die rechtskräftigen Urteile von strafrechtlichen Fahrverboten und trägt diese im Fahrberechtigungsregister ein (Art. 67b StGB).
+
+###### Art. 4c \* Abteilung Migration
+
+<sup>1</sup> Die Abteilung Migration vollzieht die rechtskräftigen Urteile von Landesverweisungen (Art. 66c StGB) und entscheidet über einen Aufschub des Vollzugs von Landesverweisungen (Art. 66d StGB).
 
 ###### Art. 5 Departement Volkswirtschaft und Inneres
 
@@ -365,6 +369,7 @@ SBE IX/7 346
 | 22.04.2014 | 01.09.2014 | Art. 21 Abs. 2, a. | aufgehoben | SBE 2014 27 |
 | 22.04.2014 | 01.09.2014 | Art. 21 Abs. 2, b. | aufgehoben | SBE 2014 27 |
 | 22.04.2014 | 01.09.2014 | Art. 21 Abs. 2, c. | aufgehoben | SBE 2014 27 |
+| 13.12.2016 | 01.01.2017 | Art. 4c | eingefügt | SBE 2016 30 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -387,6 +392,7 @@ SBE IX/7 346
 | Art. 4a | 06.02.2007 | 01.01.2007 | eingefügt | SBE X/4 175 |
 | Art. 4b | 06.02.2007 | 01.01.2007 | eingefügt | SBE X/4 175 |
 | Art. 4b | 30.11.2010 | 01.01.2011 | totalrevidiert | SBE XI/8 519 |
+| Art. 4c | 13.12.2016 | 01.01.2017 | eingefügt | SBE 2016 30 |
 | Art. 6 | 22.04.2014 | 01.09.2014 | Sachüberschrift geänd. | SBE 2014 27 |
 | Art. 6 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 27 |
 | Art. 7 | 06.02.2007 | 01.01.2007 | totalrevidiert | SBE X/4 175 |
