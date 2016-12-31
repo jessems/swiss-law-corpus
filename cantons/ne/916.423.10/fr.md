@@ -3,58 +3,61 @@ jurisdiction: "NE"
 number: "916.423.10"
 title: "Arrêté fixant les indemnités, vacations et frais versés aux inspecteurs des ruchers"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/54709/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/54711/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10293"
 format: "pdf"
 ---
 
 916.423.10
-3
-novembre
-2004
+22
+décembre
+2016
 
 Arrêté
-fixant les indemnités, vacations et frais versés
-aux inspecteurs des ruchers
+fixant les indemnités, vacations et frais versés aux
+inspecteurs des ruchers
 
-Le conseiller d'Etat, chef du Département de l'économie publique de la
-République et Canton de Neuchâtel,
-vu l'article 24 du règlement concernant la police sanitaire des abeilles, du 13
-novembre 19701);
-sur la proposition du vétérinaire cantonal, du 2 novembre 2004,
-arrête:
+vu l’article 19 du règlement concernant la police sanitaire des abeilles, du 5
+décembre 20161) ;
+sur la proposition du conseiller d'État, chef du Département du développement
+territorial et de l’environnement,
+arrête :
 
 Article premier Les inspecteurs des ruchers sont indemnisés selon le tarif
-suivant:
+suivant :
 Indemnité horaire
 Fr.
-Inspecteur cantonal .........................................................................
+Inspecteur cantonal ........................................................................
 
-35.–
+50.–
 
-Adjoint de l'inspecteur cantonal et inspecteur des ruchers de districts
+Adjoint de l'inspecteur cantonal .......................................................
 
-27.–
-
-Inspecteurs des ruchers ..................................................................
-
-23.–
-
-Aide (sans certificat de capacité) .....................................................
-
-20.–
+40.–
 
 Indemnité de déplacement
 Les indemnités de repas et de déplacement sont celles qui sont allouées au
-personnel de l'Etat.
-Art. 2 Le présent arrêté entrera en vigueur avec effet au 1er janvier 2005, il
-annule et remplace le tarif du 2 octobre 19952).
+personnel de l’État.
+Art. 2 L’arrêté fixant les indemnités, vacations et frais versés aux inspecteurs
+des ruchers, du 3 novembre 20042), est abrogé.
+Art. 3
 
-FO 2004 No 87
+1
+
+Le présent arrêté entre en vigueur le 1er janvier 2017.
+
+2
+
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
+
+o
+
+FO 2017 N 1
 1)
 RSN 916.423
 2)
-FO 1995 N° 76
+FO 2004 N° 87
 
 1
