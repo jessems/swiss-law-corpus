@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Verordnung vom 21. Mai 2008 über Geoinformation (Geoinformationsverordnung, GeoIV)"
 short: "GeoIV"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20160101-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 510.620
 
 (Geoinformationsverordnung, GeoIV)
-vom 21. Mai 2008 (Stand am 1. Januar 2016)
+vom 21. Mai 2008 (Stand am 1. Januar 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 Absatz 2, 5, 6, 9 Absatz 2, 12 Absatz 2, 13 Absätze 1–4,
@@ -1435,12 +1435,6 @@ Art. 949a Abs. 3,
 SR 211.432.1
 Art. 26 Abs. 1
 Bst. a, 27
-SR 210 Art. 949a
-Abs. 3, 970
-SR 211.432.1
-Art. 26 Abs. 1
-Bst. b und c, 98,
-101 ff.
 
 ARE
 swisstopo
@@ -1467,19 +1461,10 @@ A
 
 7
 
-Kantone
-[BJ]
-
-B
-
-8
-
 Luftfahrtdaten
 
 Grundbuch: Grundstücksbezeichnung, Grundstücksbeschreibung,
 Eigentümer, Eigentumsform, Erwerbsdatum
-Grundbuch: übrige Daten
-gemäss eGRISDM
 
 25
 
@@ -1499,41 +1484,20 @@ Fassung gemäss Ziff. II der V vom 28. März 2012 (AS 2012 1791). Bereinigt gem�
 Ziff. II 2 der V vom 27. Juni 2012 (AS 2012 3683 4169), Art. 30 Ziff. 2 der V vom
 23. Okt. 2013 über Informationssysteme im Bereich der Landwirtschaft (AS 2013 4009),
 Anhang Ziff. II 2 der V vom 29. Okt. 2014 über den Schutz der Kulturgüter bei bewaffneten Konfikten, bei Katastrophen und in Notlagen (AS 2014 3555), Ziff. III der V
-vom 28. Okt. 2015 (AS 2015 4581) und Anhang 6 Ziff. 1 der Abfallverordnung vom
-4. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5699).
+vom 28. Okt. 2015 (AS 2015 4581), Anhang 6 Ziff. 1 der Abfallverordnung vom
+4. Dez. 2015 (AS 2015 5699) und Anhang Ziffer II 1 der V vom 17. Aug. 2016, in Kraft
+seit 1. Jan. 2017 (AS 2016 3215).
 
 19
 
 510.620
 
-Zuständige
-Stelle
-(SR 510.62
-Art. 8 Abs. 1)
-[Fachstelle des
-Bundes]
+Militärische Organisation und Verwaltung
 
-Download-Dienst
+Kantone
+[BJ]
 
-Identifikator
-
-Eidg. Gebäude- und
-Wohnungsregister
-
-SR 431.01 Art. 10
-SR 431.841
-Art. 1 ff.
-SR 431.01 Art. 10
-SR 431.903
-Art. 1 ff.
-SR 431.012.1
-Anhang
-SR 431.012.1
-Anhang
-SR 431.012.1
-Anhang
-SR 431.012.1
-Anhang
+B
 
 BFS
 
@@ -1639,9 +1603,6 @@ Art. 1 ff.
 SR 451 Art. 18a
 SR 451.32
 Art. 1 ff.
-SR 451 Art. 18a
-SR 451.33
-Art. 1 ff.
 
 BAFU
 
@@ -1659,14 +1620,8 @@ X
 
 20
 
-BAFU
-
-A
-
-X
-
-21
-
+Eidg. Gebäude- und
+Wohnungsregister
 Betriebs- und Unternehmensregister
 Eidg. Betriebszählungen
 Arealstatistik der Schweiz
@@ -1691,11 +1646,45 @@ Bundesinventar der
 Auengebiete von nationaler Bedeutung
 Bundesinventar der Hochund Übergangsmoore von
 nationaler Bedeutung
-Bundesinventar der
-Flachmoore von nationaler
-Bedeutung
 
 20
+
+Identifikator
+
+SR 210 Art. 949a
+Abs. 3, 970
+SR 211.432.1
+Art. 26 Abs. 1
+Bst. b und c, 98,
+101 ff.
+SR 431.01 Art. 10
+SR 431.841
+Art. 1 ff.
+SR 431.01 Art. 10
+SR 431.903
+Art. 1 ff.
+SR 431.012.1
+Anhang
+SR 431.012.1
+Anhang
+SR 431.012.1
+Anhang
+SR 431.012.1
+Anhang
+
+Download-Dienst
+
+Grundbuch: übrige Daten
+gemäss eGRISDM
+
+Zugangsberechtigungsstufe
+
+Zuständige
+Stelle
+(SR 510.62
+Art. 8 Abs. 1)
+[Fachstelle des
+Bundes]
 
 ÖREB Kataster
 
@@ -1705,9 +1694,7 @@ Georeferenzdaten
 
 Bezeichnung
 
-Zugangsberechtigungsstufe
-
-Militärische Organisation und Verwaltung
+8
 
 510.620
 
@@ -1723,13 +1710,24 @@ Download-Dienst
 Identifikator
 
 Bundesinventar der
-Amphibienlaichgebiete
-von nationaler Bedeutung
+Flachmoore von nationaler
+Bedeutung
 
+SR 451 Art. 18a
+SR 451.33
+Art. 1 ff.
 SR 451 Art. 18a
 SR 451.34
 Art. 1 ff.
 SR 451 Art. 18b
+
+BAFU
+
+A
+
+X
+
+21
 
 BAFU
 
@@ -1854,6 +1852,9 @@ X
 
 33
 
+Bundesinventar der
+Amphibienlaichgebiete
+von nationaler Bedeutung
 Übrige Biotope von
 regionaler und lokaler
 Bedeutung
@@ -3657,10 +3658,10 @@ SR 916.20
 Art. 41
 SR 916.401
 Art. 65
-SR 921.0 Art. 10
-SR 921.01 Art. 12
 SR 921.0
-Art. 13
+Art. 10 Abs. 2, 13
+SR 921.01
+Art. 12a
 SR 921.0
 Art. 17
 SR 921.0 Art. 20
@@ -3705,9 +3706,8 @@ Gebietsüberwachung
 Schadorganismen
 Meldepflichtige
 Tierseuchen
-Waldfeststellungen
-Waldgrenzen
-(in Bauzonen)
+statische Waldgrenze
+
 Waldabstandslinien
 Waldreservate
 
@@ -3735,22 +3735,12 @@ Zugangsberechtigungsstufe
 
 Geoinformationsverordnung
 
-Kantone
-[BAFU]
-Kantone
-[BAFU]
-Kantone
-[BAFU]
-Kantone
-[BAFU]
-
 A
 
 155
 
-A
-
-156
+Kantone
+[BAFU]
 
 X
 
@@ -3759,6 +3749,11 @@ A
 X
 
 157
+
+Kantone
+[BAFU]
+Kantone
+[BAFU]
 
 X
 
@@ -3805,7 +3800,7 @@ B
 165
 
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2014 angepasst.
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 angepasst.
 
 31
 
