@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "401.100"
 title: "Schulgesetz"
 lang: "de"
-version: "2016-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/401.100/versions/2276/show_as_json"
+version: "2017-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/401.100/versions/2299/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/45"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Schulgesetz
 
-Vom 17.03.1981 (Stand 01.08.2016)
+Vom 17.03.1981 (Stand 01.01.2017)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -90,7 +90,7 @@ beschliesst:
 
 <sup>1</sup> Das Schuljahr beginnt am zweiten Montag im August. Das erste Schulhalbjahr endet frühestens am dritten und spätestens am fünften Samstag nach Neujahr. Das zweite Schulhalbjahr endet mit den Sommerferien. Je zwei Wochen Frühlings-, Herbst- und Weihnachtsferien sowie drei Wochen Sommerferien werden für den Kanton einheitlich durch den Erziehungsrat festgelegt.[^1] \*
 
-<sup>2</sup> Den Rahmen für vier weitere Ferienwochen setzt der Schulrat des Bezirks nach Anhören der Schulpflegen fest.
+<sup>2</sup> Den Rahmen für vier weitere Ferienwochen setzt das zuständige Departement nach Anhören der Schulpflegen fest. \*
 
 <sup>3</sup> In der Volksschule dauert der Unterricht von Montag bis Freitag. An den kantonalen Schulen werden die Unterrichtstage vom Regierungsrat festgelegt. \*
 
@@ -376,7 +376,7 @@ beschliesst:
 
 ###### § 34 \* …
 
-# 3. Eltern, Schüler, Lehrer und Inspektoren
+# 3. Eltern, Schülerinnen und Schüler, Lehrpersonen \*
 
 ###### § 35 Grundsatz
 
@@ -544,11 +544,11 @@ beschliesst:
 
 ###### § 50b \* …
 
-###### § 51 Aufsicht und Beratung \*
+###### § 51 Aufsicht \*
 
-<sup>1</sup> Die Inspektoren üben die pädagogische und fachliche Aufsicht über den Unterricht an den öffentlichen und privaten Schulen aus; sie beraten die Lehrer.
+<sup>1</sup> Das zuständige Departement übt die Aufsicht über die öffentlichen und privaten Schulen aus. \*
 
-<sup>2</sup> Sie stehen den Schulbehörden als Berater zur Verfügung.
+<sup>2</sup> Es legt Qualitätsansprüche an die Schulen fest, stellt diesen ein Instrumentarium für die Qualitätssicherung zur Verfügung und kann den Schulen im Rahmen seines Budgets zusätzliche finanzielle Mittel für qualitätssichernde Massnahmen gewähren. \*
 
 ###### § 51a \* Meldung an Schulleitung
 
@@ -616,7 +616,7 @@ beschliesst:
 
 <sup>1</sup> Die Gemeinden einer Region arbeiten zusammen, wenn die organisatorischen Rahmenbedingungen dieses Gesetzes einer Gemeinde die eigenständige Errichtung und Führung eines Oberstufenzentrums und einer Bezirksschule nicht zulassen oder wenn eine Zusammenarbeit im Hinblick auf einen lehrplangerechten und wirtschaftlichen Schulbetrieb als erforderlich erscheint. \*
 
-<sup>2</sup> Die Gemeinden, Regionalplanungsverbände und Schulräte der Bezirke planen gemeinsam unter Mithilfe des Kantons die Bildung von Schulkreisen für Oberstufenzentren und Bezirksschulen. \*
+<sup>2</sup> Die Gemeinden und Regionalplanungsverbände planen gemeinsam unter Mithilfe des Kantons die Bildung von Schulkreisen für Oberstufenzentren und Bezirksschulen. \*
 
 <sup>3</sup> Kommt es dabei zu keiner Einigung, legt der Regierungsrat die Schulkreise, die Standorte und die Art der Zusammenarbeit, namentlich die Zusammenlegung von Abteilungen, welche die Mindestschülerzahl unterschreiten, fest. \*
 
@@ -810,11 +810,13 @@ beschliesst:
 
 ###### § 77 Aufgaben
 
-<sup>1</sup> Der Schulrat des Bezirks überwacht die Volksschule; er begutachtet die Errichtung neuer Schulen, nimmt Stellung zur Schulplanung und fördert die Zusammenarbeit der Gemeinden. \*
+<sup>1</sup> … \*
 
-<sup>2</sup> Er behebt Anstände zwischen Schulbehörden und Lehrern und überwacht den Vollzug der Weisungen höherer Instanzen.
+<sup>2</sup> … \*
 
-<sup>3</sup> Er entscheidet über Beschwerden gegen Entscheide der Schulpflegen des Bezirks, wenn es sich nicht um solche des Strafverfahrens gemäss § 37a handelt. \*
+<sup>3</sup> Der Schulrat des Bezirks entscheidet über Beschwerden gegen Entscheide der Schulpflegen des Bezirks, wenn es sich nicht um solche des Strafverfahrens gemäss § 37a handelt. \*
+
+<sup>4</sup> Er führt nach Bedarf Orientierungs- und Weiterbildungsveranstaltungen für die Schulpflegen des Bezirks durch und kann dazu die Unterstützung des zuständigen Departements anfordern. \*
 
 ###### § 78 \* Beschwerderecht
 
@@ -852,15 +854,15 @@ beschliesst:
 
 <sup>1</sup> Gegen Entscheide des Erziehungsrats kann innert 30 Tagen von der Zustellung an Beschwerde beim Regierungsrat geführt werden.
 
-## 7.4. Erziehungsdepartement[^12]
+## 7.4. Departement Bildung, Kultur und Sport \*
 
 ###### § 86 Aufgaben
 
-<sup>1</sup> Das Schul- und Bildungswesen des Kantons untersteht der Leitung des Erziehungsdepartementes[^13]. Es ist in allen Fragen zuständig, deren Behandlung nicht dem Regierungsrat, dem Erziehungsrat oder einer anderen Instanz durch Gesetz übertragen ist.
+<sup>1</sup> Das Schul- und Bildungswesen des Kantons untersteht der Leitung des Departements Bildung, Kultur und Sport. Dieses nimmt seine Aufgaben im Rahmen der ihm vom Regierungsrat zugewiesenen Aufgabenbereiche wahr. \*
 
 ###### § 86a \* Berichterstattung
 
-<sup>1</sup> Der Regierungsrat erstattet dem Grossen Rat jährlich Bericht über die Anzahl besetzter Stellen des dem Gesetz über die Anstellung von Lehrpersonen (GAL) vom 17. Dezember 2002[^14] unterstellten Personals per Stichtag 1. November.
+<sup>1</sup> Der Regierungsrat erstattet dem Grossen Rat jährlich Bericht über die Anzahl besetzter Stellen des dem Gesetz über die Anstellung von Lehrpersonen (GAL) vom 17. Dezember 2002[^12] unterstellten Personals per Stichtag 1. November.
 
 ###### § 87 \* …
 
@@ -868,7 +870,7 @@ beschliesst:
 
 ###### § 88 Zuständigkeit
 
-<sup>1</sup> Der Regierungsrat übt die Schulaufsicht aus, soweit sie nicht vom Inspektorat wahrgenommen wird. \*
+<sup>1</sup> … \*
 
 <sup>2</sup> Der Regierungsrat kann einzelnen Gemeinden Ausnahmen von den Vorschriften über die Schulorganisation bewilligen, sofern es im eindeutigen Interesse der Schüler liegt.
 
@@ -890,7 +892,7 @@ beschliesst:
 
 ###### § 90 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Durch dieses Gesetz werden alle ihm widersprechenden Vorschriften aufgehoben, insbesondere das Schulgesetz vom 20. November 1940[^15] und das Gesetz über den Ausschluss der Jesuitenzöglinge von der Maturitäts- und Staatsprüfung vom 18. Dezember 1845[^16].
+<sup>1</sup> Durch dieses Gesetz werden alle ihm widersprechenden Vorschriften aufgehoben, insbesondere das Schulgesetz vom 20. November 1940[^13] und das Gesetz über den Ausschluss der Jesuitenzöglinge von der Maturitäts- und Staatsprüfung vom 18. Dezember 1845[^14].
 
 ###### § 90a \* …
 
@@ -926,7 +928,7 @@ Sieber
 
 *Angenommen in der Volksabstimmung vom 27. September 1981.*
 
-*Inkrafttreten: 1. April 1982*[^17]*; §§ 42 und 43: 1. August 1984*[^18]
+*Inkrafttreten: 1. April 1982*[^15]*; §§ 42 und 43: 1. August 1984*[^16]
 
 Bd. 10 S. 529
 
@@ -1172,6 +1174,19 @@ Bd. 10 S. 529
 | 12.01.2016 | 01.08.2016 | § 7 Abs. 4 | aufgehoben | 2016/4-01 |
 | 12.01.2016 | 01.08.2016 | § 12a | eingefügt | 2016/3-17 |
 | 12.01.2016 | 01.08.2016 | § 68a | aufgehoben | 2016/4-01 |
+| 13.09.2016 | 01.01.2017 | § 7 Abs. 2 | geändert | 2016/7-07 |
+| 13.09.2016 | 01.01.2017 | Titel 3. | geändert | 2016/7-07 |
+| 13.09.2016 | 01.01.2017 | § 51 | Titel geändert | 2016/7-07 |
+| 13.09.2016 | 01.01.2017 | § 51 Abs. 1 | geändert | 2016/7-07 |
+| 13.09.2016 | 01.01.2017 | § 51 Abs. 2 | geändert | 2016/7-07 |
+| 13.09.2016 | 01.01.2017 | § 57 Abs. 2 | geändert | 2016/7-07 |
+| 13.09.2016 | 01.01.2017 | § 77 Abs. 1 | aufgehoben | 2016/7-07 |
+| 13.09.2016 | 01.01.2017 | § 77 Abs. 2 | aufgehoben | 2016/7-07 |
+| 13.09.2016 | 01.01.2017 | § 77 Abs. 3 | geändert | 2016/7-07 |
+| 13.09.2016 | 01.01.2017 | § 77 Abs. 4 | eingefügt | 2016/7-07 |
+| 13.09.2016 | 01.01.2017 | Titel 7.4. | geändert | 2016/7-07 |
+| 13.09.2016 | 01.01.2017 | § 86 Abs. 1 | geändert | 2016/7-07 |
+| 13.09.2016 | 01.01.2017 | § 88 Abs. 1 | aufgehoben | 2016/7-07 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1198,6 +1213,7 @@ Bd. 10 S. 529
 | § 6 | 17.03.1998 | 01.08.1998 | Titel geändert | 1998 S. 175 |
 | § 6 Abs. 2 | 17.03.1998 | 01.08.1998 | geändert | 1998 S. 175 |
 | § 7 Abs. 1 | 17.12.2002 | 01.01.2005 | geändert | 2004 S. 155 |
+| § 7 Abs. 2 | 13.09.2016 | 01.01.2017 | geändert | 2016/7-07 |
 | § 7 Abs. 3 | 17.03.1998 | 01.08.1998 | geändert | 1998 S. 175 |
 | § 7 Abs. 3 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
 | § 7 Abs. 4 | 17.03.1998 | 01.08.1998 | eingefügt | 1998 S. 175 |
@@ -1280,6 +1296,7 @@ Bd. 10 S. 529
 | § 29a | 02.05.2006 | 01.01.2007 | eingefügt | 2006 S. 132 |
 | Titel 2.5. | 03.07.2007 | 01.01.2008 | aufgehoben | 2007 S. 361 |
 | § 34 | 03.07.2007 | 01.01.2008 | aufgehoben | 2007 S. 361 |
+| Titel 3. | 13.09.2016 | 01.01.2017 | geändert | 2016/7-07 |
 | § 36a | 01.03.2005 | 01.08.2005 | eingefügt | 2005 S. 254 |
 | § 36a Abs. 3 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-3, AGS 2010/5-4 |
 | § 37 | 01.03.2005 | 01.08.2005 | totalrevidiert | 2005 S. 254 |
@@ -1318,6 +1335,9 @@ Bd. 10 S. 529
 | § 50a | 16.03.2010 | 01.01.2011 | Titel geändert | 2010/5-3, AGS 2010/5-4 |
 | § 50b | 04.12.2007 | 01.08.2008 | aufgehoben | 2008 S. 92 |
 | § 51 | 17.12.2002 | 01.01.2005 | Titel geändert | 2004 S. 156 |
+| § 51 | 13.09.2016 | 01.01.2017 | Titel geändert | 2016/7-07 |
+| § 51 Abs. 1 | 13.09.2016 | 01.01.2017 | geändert | 2016/7-07 |
+| § 51 Abs. 2 | 13.09.2016 | 01.01.2017 | geändert | 2016/7-07 |
 | § 51a | 16.03.2010 | 01.01.2011 | eingefügt | 2010/5-3, AGS 2010/5-4 |
 | § 52 Abs. 1 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
 | § 52 Abs. 2 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
@@ -1336,6 +1356,7 @@ Bd. 10 S. 529
 | § 57 | 08.11.2011 | 01.08.2014 | Titel geändert | 2012/7-04 |
 | § 57 Abs. 1 | 08.11.2011 | 01.08.2014 | geändert | 2012/7-04 |
 | § 57 Abs. 2 | 08.11.2011 | 01.08.2014 | geändert | 2012/7-04 |
+| § 57 Abs. 2 | 13.09.2016 | 01.01.2017 | geändert | 2016/7-07 |
 | § 57 Abs. 3 | 08.11.2011 | 01.08.2014 | geändert | 2012/7-04 |
 | § 57 Abs. 4 | 01.03.2005 | 01.08.2005 | geändert | 2005 S. 254 |
 | § 57 Abs. 5 | 01.03.2005 | 01.08.2005 | eingefügt | 2005 S. 254 |
@@ -1392,17 +1413,24 @@ Bd. 10 S. 529
 | § 76 Abs. 2 | 07.03.2000 | 01.07.2000 | aufgehoben | 2000 S. 89 |
 | § 76 Abs. 3 | 01.03.2005 | 01.08.2005 | geändert | 2005 S. 254 |
 | § 77 Abs. 1 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
+| § 77 Abs. 1 | 13.09.2016 | 01.01.2017 | aufgehoben | 2016/7-07 |
+| § 77 Abs. 2 | 13.09.2016 | 01.01.2017 | aufgehoben | 2016/7-07 |
 | § 77 Abs. 3 | 18.03.2008 | 01.01.2009 | geändert | 2008 S. 416 |
 | § 77 Abs. 3 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-3, AGS 2010/5-4 |
+| § 77 Abs. 3 | 13.09.2016 | 01.01.2017 | geändert | 2016/7-07 |
+| § 77 Abs. 4 | 13.09.2016 | 01.01.2017 | eingefügt | 2016/7-07 |
 | § 78 | 04.12.2007 | 01.01.2009 | totalrevidiert | 2008 S. 363 |
 | § 80 Abs. 1 | 01.03.2005 | 01.08.2005 | geändert | 2005 S. 254 |
 | § 80 Abs. 2, lit. c) | 01.03.2005 | 01.08.2005 | eingefügt | 2005 S. 254 |
 | § 82 | 17.12.2002 | 01.01.2005 | aufgehoben | 2004 S. 157 |
 | § 83 | 01.03.2005 | 01.08.2005 | aufgehoben | 2005 S. 254 |
 | § 85 | 04.12.2007 | 01.01.2009 | totalrevidiert | 2008 S. 363 |
+| Titel 7.4. | 13.09.2016 | 01.01.2017 | geändert | 2016/7-07 |
+| § 86 Abs. 1 | 13.09.2016 | 01.01.2017 | geändert | 2016/7-07 |
 | § 86a | 11.01.2005 | 01.08.2005 | totalrevidiert | 2005 S. 230 |
 | § 87 | 04.12.2007 | 01.01.2009 | aufgehoben | 2008 S. 363 |
 | § 88 Abs. 1 | 01.03.2005 | 01.08.2005 | geändert | 2005 S. 254 |
+| § 88 Abs. 1 | 13.09.2016 | 01.01.2017 | aufgehoben | 2016/7-07 |
 | § 89 Abs. 1 | 08.11.2011 | 01.08.2013 | aufgehoben | 2012/7-04 |
 | § 89 Abs. 2 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
 | § 89 Abs. 4 | 09.03.1999 | 01.08.1999 | geändert | 1999 S. 119 |
@@ -1427,10 +1455,8 @@ Bd. 10 S. 529
 [^9]: SAR 428.500
 [^10]: AGS 2004 S. 352; aufgehoben (AGS 2004 S. 354)
 [^11]: Heute: Departement Bildung, Kultur und Sport
-[^12]: Heute: Departement Bildung, Kultur und Sport
-[^13]: Heute: Departement Bildung, Kultur und Sport
-[^14]: SAR 411.200
-[^15]: AGS Bd. 3 S. 47; Bd. 7 S. 122; Bd. 8 S. 366; Bd. 10 S. 65
-[^16]: AGS Bd. 1 S. 87
-[^17]: RRB vom 7. Dezember 1981 (AGS Bd. 10 S. 553).
-[^18]: RRB vom 25. Juni 1984 (AGS Bd. 11 S. 335).
+[^12]: SAR 411.200
+[^13]: AGS Bd. 3 S. 47; Bd. 7 S. 122; Bd. 8 S. 366; Bd. 10 S. 65
+[^14]: AGS Bd. 1 S. 87
+[^15]: RRB vom 7. Dezember 1981 (AGS Bd. 10 S. 553).
+[^16]: RRB vom 25. Juni 1984 (AGS Bd. 11 S. 335).
