@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/468"
 title: "Verordnung vom 31. Oktober 2001 über die Überwachung des Post- und Fernmeldeverkehrs (VÜPF)"
 short: "VÜPF"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/468/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-468-20120101-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/468/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-468-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des Post- und Fernmeldeverkehrs
 780.11
 
 (VÜPF)
-vom 31. Oktober 2001 (Stand am 1. Januar 2012)
+vom 31. Oktober 2001 (Stand am 1. Januar 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 17 des Bundesgesetzes vom 6. Oktober 20001 betreffend die
@@ -139,9 +139,10 @@ zusätzlichen Vorkehren zum Schutz der Persönlichkeit umgehend schriftlich mit.
 
 2
 
-Fassung gemäss Ziff. I der V vom 22. Aug. 2007 (AS 2007 4029).
+Fassung gemäss Ziff. I der V vom 22. Aug. 2007, in Kraft seit 1. Sept. 2007
+(AS 2007 4029).
 
-Post- und Fernmeldeverkehr. V
+Überwachung des Post- und Fernmeldeverkehrs. V
 
 780.11
 
@@ -283,6 +284,7 @@ Art. 12
 Überwachungstypen
 
 Folgende Überwachungstypen können angeordnet werden:
+a.
 
 9
 10
@@ -290,32 +292,24 @@ Folgende Überwachungstypen können angeordnet werden:
 
 4
 
-a.
-
 das Abfangen der Postsendungen (Echtzeit-Überwachung);
-
-b.
-
-die Lieferung folgender Daten über den Postverkehr (Echtzeit-Überwachung), soweit diese Daten verfügbar sind:
 
 SR 220
 Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5955).
 SR 312.0
 
-Post- und Fernmeldeverkehr. V
-
-1.
-2.
-3.
-4.
+Überwachung des Post- und Fernmeldeverkehrs. V
 
 780.11
 
-die Identität der Empfängerinnen und Empfänger der Postsendungen,
-die Identität der Absenderinnen und Absender der Postsendungen,
-die Art der Postsendungen,
-den Zustellungsstand der Postsendungen;
+b.
+
+die Lieferung folgender Daten über den Postverkehr (Echtzeit-Überwachung), soweit diese Daten verfügbar sind:
+1. die Identität der Empfängerinnen und Empfänger der Postsendungen,
+2. die Identität der Absenderinnen und Absender der Postsendungen,
+3. die Art der Postsendungen,
+4. den Zustellungsstand der Postsendungen;
 
 c.
 
@@ -448,7 +442,7 @@ SR 312.0
 Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5955).
 
-Post- und Fernmeldeverkehr. V
+Überwachung des Post- und Fernmeldeverkehrs. V
 
 Art. 1616
 
@@ -502,9 +496,7 @@ die Hauptstrahlungsrichtung der Antenne, mit der das Endgerät der
 e.
 
 der Antennensuchlauf: rückwirkende Eruierung aller an einem bestimmten
-Standort angefallenen mobilen Kommunikationsvorgänge während eines
-bestimmten Zeitraumes, sofern es zum Aufbau einer Kommunikation
-gekommen ist.
+Standort angefallenen mobilen Kommunikationsvorgänge während eines bestimmten Zeitraumes, sofern es zum Aufbau einer Kommunikation gekommen ist.
 Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5955).
 
@@ -555,8 +547,7 @@ den Behörde, die technischen und organisatorischen Massnahmen für die Durchfü
 
 Trägerinnen und Trägern von Berufsgeheimnissen betrifft, ohne dass Vorkehren
 nach Artikel 271 Absatz 1 der Strafprozessordnung19 (StPO) angeordnet worden
-sind, so zeichnet der Dienst den Fernmeldeverkehr auf und benachrichtigt die
-Genehmigungsbehörde.20
+sind, so zeichnet der Dienst den Fernmeldeverkehr auf und benachrichtigt die Genehmigungsbehörde.20
 3 Jede Anbieterin von Fernmeldediensten meldet dem Dienst die Ausführung der
 
 angeordneten Massnahmen.
@@ -578,7 +569,7 @@ SR 312.0
 Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5955).
 
-Post- und Fernmeldeverkehr. V
+Überwachung des Post- und Fernmeldeverkehrs. V
 
 780.11
 
@@ -718,7 +709,7 @@ Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
 Eingefügt durch Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5955).
 
-Post- und Fernmeldeverkehr. V
+Überwachung des Post- und Fernmeldeverkehrs. V
 
 780.11
 
@@ -828,8 +819,7 @@ Postfach-, Rechner- und IP-Adresse, Benutzername, MAC-Adresse,
 E.164-Nummer, IMSI-Nummer, IMEI-Nummer ),
 2. der bekannten Anmeldungsdaten (Log-in),
 3. der Bewilligung einer Direktschaltung,
-4. der Anträge auf zusätzliche Vorkehren zum Schutz nicht beteiligter
-Benützerinnen und Benützer;
+4. der Anträge auf zusätzliche Vorkehren zum Schutz nicht beteiligter Benützerinnen und Benützer;
 
 30
 31
@@ -858,7 +848,7 @@ Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
 Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5955).
 
-Post- und Fernmeldeverkehr. V
+Überwachung des Post- und Fernmeldeverkehrs. V
 
 Art. 2435
 
@@ -916,8 +906,7 @@ Als Echtzeitüberwachung können folgende Überwachungstypen angeordnet werden:
 
 a.
 
-die Übermittlung sämtlicher Daten, die über den überwachten Zugang
-gesendet oder empfangen werden;
+die Übermittlung sämtlicher Daten, die über den überwachten Zugang gesendet oder empfangen werden;
 
 b.
 
@@ -964,8 +953,7 @@ Ursprungs und des Ziels der Kommunikation,
 4. bei der Überwachung von E-Mail-Verkehr: die Umschlaginformationen
 gemäss dem benutzten Protokoll,
 5. die anderen verfügbaren Kommunikationsparameter,
-6. die technischen Änderungen während der Kommunikation und ihre
-Ursachen, falls bekannt.
+6. die technischen Änderungen während der Kommunikation und ihre Ursachen, falls bekannt.
 
 Art. 24b37
 
@@ -1005,7 +993,7 @@ gemäss benutztem Protokoll,
 Eingefügt durch Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5955).
 
-Post- und Fernmeldeverkehr. V
+Überwachung des Post- und Fernmeldeverkehrs. V
 
 3.
 4.
@@ -1031,8 +1019,7 @@ Durchführung der Überwachung
 a.
 
 die technischen und organisatorischen Massnahmen für die Durchführung
-der Überwachung, wenn nötig im Einvernehmen mit der anordnenden
-Behörde;
+der Überwachung, wenn nötig im Einvernehmen mit der anordnenden Behörde;
 
 b.
 
@@ -1140,14 +1127,13 @@ bekannt sind;
 Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5955).
 
-Post- und Fernmeldeverkehr. V
+Überwachung des Post- und Fernmeldeverkehrs. V
 
 c.
 
 780.11
 
-bei elektronischen Postdiensten, sofern sie von den Internetzugangsanbieterin zur Nutzung durch Kunden eingerichtet sind: soweit bekannt, den
-Namen, die Adresse und den Beruf der Teilnehmerin oder des Teilnehmers.42
+bei elektronischen Postdiensten, sofern sie von den Internetzugangsanbieterin zur Nutzung durch Kunden eingerichtet sind: soweit bekannt, den Namen, die Adresse und den Beruf der Teilnehmerin oder des Teilnehmers.42
 
 2 Der Dienst sucht über die öffentlich zugänglichen Datenbanken die zuständige
 
@@ -1185,7 +1171,7 @@ Art. 30
 
 Gebühren und Entschädigungen
 
-1–2 ...44
+1 und 2 …44
 3 Die anordnende Behörde kann vom Dienst verlangen, dass er ihr die zu erwarten-
 
 den Kosten für eine bestimmte Überwachung mitteilt.
@@ -1198,7 +1184,8 @@ Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5955).
 Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5955).
-Aufgehoben durch Art. 7 der V vom 7. April 2004 über die Gebühren und Entschädigungen für die Überwachung des Post- und Fernmeldeverkehrs (AS 2004 2021).
+Aufgehoben durch Art. 7 der V vom 7. April 2004 über die Gebühren und Entschädigungen für die Überwachung des Post- und Fernmeldeverkehrs, mit Wirkung seit
+1. Mai 2004 (AS 2004 2021).
 
 17
 
@@ -1206,17 +1193,14 @@ Aufgehoben durch Art. 7 der V vom 7. April 2004 über die Gebühren und Entschä
 
 Überwachung
 
-Art. 31
+Art. 3145
 
 Rechnungsstellung
 
-1 Der Dienst stellt den anordnenden Behörden nach Abschluss der Überwachung
-
-Rechnung für die gesamten erbrachten Dienstleistungen.
-2 Die Anbieterinnen von Post- oder Fernmeldediensten übermitteln dem Dienst ihre
-
-Abrechnungen spätestens zwei Monate nach Abschluss der Überwachung.
-Art. 3245
+Die Rechnungsstellung für Dienstleistungen des Dienstes sowie der Post- und Fernmeldedienstanbieterinnen richtet sich nach Artikel 5 der Verordnung vom 7. April
+200446 über die Gebühren und Entschädigungen für die Überwachung des Post- und
+Fernmeldeverkehrs.
+Art. 3247
 
 Rechtsschutz
 
@@ -1247,17 +1231,16 @@ d.
 
 wenn nötig, die technischen ergänzenden Angaben, die in Artikel 15 Absatz 2 erwähnt sind;
 
-e.
-
-...46
-
-1bis Der Dienst regelt durch Richtlinien die technischen und administrativen Einzelheiten der einzelnen Überwachungstypen.47
+e.48 …
+1bis Der Dienst regelt durch Richtlinien die technischen und administrativen Einzelheiten der einzelnen Überwachungstypen.49
 2 Er legt Form und Inhalt folgender Formulare fest:
 
 45
-
 46
 47
+
+48
+49
 
 18
 
@@ -1271,19 +1254,24 @@ b.
 die durch den Dienst zu verwendenden Formulare, um die Anbieterinnen
 von Post- oder Fernmeldediensten mit der Durchführung der Überwachungsanordnung zu beauftragen;
 
+Fassung gemäss Ziff. II der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4337).
+SR 780.115.1
+Fassung gemäss Ziff. II 77 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4705).
+Aufgehoben durch Ziff. I der V vom 12. März 2004, mit Wirkung seit 1. April 2004
+(AS 2004 1431).
+Eingefügt durch Ziff. I der V vom 12. März 2004, in Kraft seit 1. April 2004
+(AS 2004 1431).
+
+Überwachung des Post- und Fernmeldeverkehrs. V
+
 c.
+
+780.11
 
 die durch die Behörden nach Artikel 14 Absatz 2 BÜPF zu verwendenden
 Formulare, um vom Dienst die Auskünfte nach den Artikeln 22 und 27 einzuholen.
-
-Fassung gemäss Ziff. II 77 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
-(AS 2006 4705).
-Aufgehoben durch Ziff. I der V vom 12. März 2004 (AS 2004 1431).
-Eingefügt durch Ziff. I der V vom 12. März 2004 (AS 2004 1431).
-
-Post- und Fernmeldeverkehr. V
-
-780.11
 
 3 Das Departement räumt den Anbieterinnen von Post- und Fernmeldediensten beim
 
@@ -1292,13 +1280,13 @@ Art. 34
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 1. Dezember 199748 über den Dienst für die Überwachung des
+Die Verordnung vom 1. Dezember 199750 über den Dienst für die Überwachung des
 Post- und Fernmeldeverkehrs wird aufgehoben.
 Art. 35
 
 Änderung bisherigen Rechts
 
-...49
+…51
 Art. 36
 
 Übergangsbestimmungen
@@ -1326,15 +1314,16 @@ von Anbieterinnen, die diese Daten schon zwischen dem 1. April 2003 und dem
 Mehrkosten werden nicht auf die anordnenden Behörden überwälzt. Es kann mit
 einer Anbieterin einen späteren Beginn der Datenübertragung vereinbaren. Dieser
 richtet sich nach den technischen Möglichkeiten der Anbieterin und kann spätestens
-auf den Zeitpunkt der Aufhebung der regionalen Dienststellen festgelegt werden.50
+auf den Zeitpunkt der Aufhebung der regionalen Dienststellen festgelegt werden.52
 
-48
-49
 50
+51
+52
 
 [AS 1997 3022]
 Die Änderung kann unter AS 2001 3111 konsultiert werden.
-Fassung gemäss Ziff. I der V vom 12. März 2004 (AS 2004 1431).
+Fassung gemäss Ziff. I der V vom 12. März 2004, in Kraft seit 1. April 2004
+(AS 2004 1431).
 
 19
 
@@ -1346,9 +1335,9 @@ Fassung gemäss Ziff. I der V vom 12. März 2004 (AS 2004 1431).
 
 Überwachung dem Dienst. Vorher müssen sie die Auskünfte nach Artikel 14 BÜPF
 erteilen und vorhandene Verkehrsdaten des E-Mail-Verkehrs übermitteln.
-6 ...51
+6 …53
 
-Art. 36a52
+Art. 36a54
 
 Übergangsbestimmung zur Änderung vom 23. Juni 2004
 
@@ -1356,7 +1345,7 @@ Anbieterinnen von Fernmeldediensten müssen von ihren Kundinnen und Kunden,
 deren Prepaid-SIM-Karte nach dem 1. November 2002 in Betrieb genommen worden ist, bis zum 31. Oktober 2004 die Daten nach Artikel 19a erfassen. Nach Ablauf
 dieser Frist sind die Nummern der nicht registrierten Kundinnen und Kunden ausser
 Betrieb zu nehmen.
-Art. 36b53
+Art. 36b55
 
 Übergangsbestimmung zur Änderung vom 23. November 2011
 
@@ -1370,22 +1359,24 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
-51
-52
 53
+
+54
+55
 
 20
 
-Aufgehoben durch Art. 7 der V vom 7. April 2004 über die Gebühren und Entschädigungen für die Überwachung des Post- und Fernmeldeverkehrs (AS 2004 2012).
+Aufgehoben durch Art. 7 der V vom 7. April 2004 über die Gebühren und Entschädigungen für die Überwachung des Post- und Fernmeldeverkehrs, mit Wirkung seit
+1. Mai 2004 (AS 2004 2021).
 Eingefügt durch Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Aug. 2004
 (AS 2004 3383).
 Eingefügt durch Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5955).
 
-Post- und Fernmeldeverkehr. V
+Überwachung des Post- und Fernmeldeverkehrs. V
 
 780.11
-Anhang54
+Anhang56
 (Art. 2)
 
 Begriffe und Abkürzungen
@@ -1397,9 +1388,7 @@ Fernmeldedienstanbieterin, die der Öffentlichkeit fernmeldetechnische
 
 2.
 
-Betreiberinnen von internen Fernmeldenetzen oder Hauszentralen: die
-Personen, die über die Beschaffung, die Erstellung und den Betrieb dieser
-Einrichtungen entscheiden;
+Betreiberinnen von internen Fernmeldenetzen oder Hauszentralen: die Personen, die über die Beschaffung, die Erstellung und den Betrieb dieser Einrichtungen entscheiden;
 
 3.
 
@@ -1428,25 +1417,22 @@ Kommunikation und die Rechnungsstellung zu belegen;
 8.
 
 Adressierungselemente: Kommunikationsparameter sowie Nummerierungselemente, wie Kennzahlen, Rufnummern und Kurznummern (Art. 3 Bst. f
-des Fernmeldegesetzes vom 30. April 199755; FMG);
+des Fernmeldegesetzes vom 30. April 199757; FMG);
 
 9.
 
 Kommunikationsparameter: die Elemente zur Identifikation von Personen,
-Computerprozessen, Maschinen, Geräten oder Fernmeldeanlagen, die an
-einem fernmeldetechnischen Kommunikationsvorgang beteiligt sind (Art. 3
+Computerprozessen, Maschinen, Geräten oder Fernmeldeanlagen, die an einem fernmeldetechnischen Kommunikationsvorgang beteiligt sind (Art. 3
 Bst. g FMG);
 
 10. E.164-Nummer: Adressierungselement des Nummerierungsplans E.164 (vgl.
-das 2. Kapitel der Verordnung vom 6. Oktober 199756 über die Adressierungselemente im Fernmeldebereich);
-54
-55
+das 2. Kapitel der Verordnung vom 6. Oktober 199758 über die Adressierungselemente im Fernmeldebereich);
 56
+57
 
 Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5955).
 SR 784.10
-SR 784.104
 
 21
 
@@ -1457,39 +1443,39 @@ SR 784.104
 11. IMEI-Nummer (IMEI: International Mobile Equipment Identity): internationale Nummer zur Identifizierung von Mobiltelefonie-Geräten;
 12. IMSI-Nummer (IMSI: International Mobile Subscribers Identity): internationale Nummer, die zur Identifikation der Teilnehmerin oder des Teilnehmers
 in einem Mobilfunknetz dient;
-13. IP-Adresse (Internet-Protokoll-Adresse): Adresse, die alle verbundenen
-Geräte in einem Informatiknetzwerk identifiziert, die das Internet-Protokoll
-benutzen;
+13. IP-Adresse (Internet-Protokoll-Adresse): Adresse, die alle verbundenen Geräte in einem Informatiknetzwerk identifiziert, die das Internet-Protokoll benutzen;
 14. MAC-Adresse (Media Access Control Address): Hardware-Adresse, die in
 einer Netzwerkkarte- oder einem Netzwerkadapter hinterlegt ist und als eindeutige Adresse auf der Ebene der OSI-Schicht 2 gebraucht wird;
 15. SIM-Nummer (SIM: Subscriber Identity Module): Serien-Nummer der SIM
 Karte, die die Karte eindeutig identifiziert;
 16. Cell ID: unveränderter Zell-Identifikator (Cell Global Identification) der
 Mobiltelefonie;
-17. Umschlaginformationen: Adressierungselemente, die den Datagrammen
-eines E-Mail angehängt werden;
+17. Umschlaginformationen: Adressierungselemente, die den Datagrammen eines E-Mail angehängt werden;
 18. DSL (Digital Subscriber Line): Breitband-Internetzugang mittels Bitübertragungsschicht auf einer Teilnehmeranschlussleitung, der einen hohen Datenfluss erlaubt;
 19. xDSL: Gruppe von Techniken, die mit der DSL-Technologie verwandt sind.
 Der Buchstabe «x» steht für diverse Abkürzungen, mit denen die verschiedenen DSL-Technologien bezeichnet werden;
 20. FTTH (Fiber To The Home): Glasfaserleitung bis zur Wohnung des Teilnehmers;
-21. Kabelmodem: Modemtyp, der es erlaubt, sich mit dem Internet über ein
-Kabelfernsehnetz zu verbinden;
+21. Kabelmodem: Modemtyp, der es erlaubt, sich mit dem Internet über ein Kabelfernsehnetz zu verbinden;
 22. SIM-Karte (SIM Subscriber Identity Module): Chipkarte, die zur Identifikation der Teilnehmerin oder des Teilnehmers in einem Mobilfunknetz dient;
-23. Prepaid SIM-Karte: SIM-Karte, bei welcher die Kundenbeziehung für
-Mobiltelefone nicht über ein Abonnementsverhältnis aufgenommen wird;
+23. Prepaid SIM-Karte: SIM-Karte, bei welcher die Kundenbeziehung für Mobiltelefone nicht über ein Abonnementsverhältnis aufgenommen wird;
 24. GPRS (General Packet Radio Service): Mobiltelefoniedienst, der die paketvermittelte Datenübertragung über GSM erlaubt;
 25. GSM (Global System for Mobile Communications): Standard der zweiten
 Mobilfunk-Generation;
 26. UMTS (Universal Mobile Telecommunications System): Standard der dritten
 Mobilfunk-Generation;
 27. LTE (Long Term Evolution): Standard der vierten Mobilfunk-Generation;
-28. OSI-Referenzmodell (Open Systems Interconnection): Modell nach ISONorm 7498, welches zur Beschreibung offener Kommunikationsarchitekturen in Computernetzen dient;
+
+58
+
 22
 
-Post- und Fernmeldeverkehr. V
+SR 784.104
+
+Überwachung des Post- und Fernmeldeverkehrs. V
 
 780.11
 
+28. OSI-Referenzmodell (Open Systems Interconnection): Modell nach ISONorm 7498, welches zur Beschreibung offener Kommunikationsarchitekturen in Computernetzen dient;
 29. OSI-Schicht 2: (engl. Data Link Layer) nach dem OSI-Referenzmodell;
 30. OSI-Schicht 3: (engl. Network Layer) nach dem OSI-Referenzmodell;
 31. Ethernet: Familie von Netzwerktechnologien der OSI-Schichten 1 und 2 auf
@@ -1503,8 +1489,7 @@ die es erlaubt, über das IP Protokoll zu telefonieren;
 36. Wimax (Worldwide Interoperability for Microwave Access): Standard für
 kabellose Netzwerke nach der IEEE-Norm 802.16;
 37. WLL (Wireless Local Loop): drahtloser Teilnehmeranschluss, der eine Alternative zum leitungsgebundenen Anschlussnetz darstellt;
-38. IEEE (Institute of Electrical and Electronics Engineers): gemeinnützige
-Organisation, die die Veröffentlichung der Normen, die von den Mitgliedern
+38. IEEE (Institute of Electrical and Electronics Engineers): gemeinnützige Organisation, die die Veröffentlichung der Normen, die von den Mitgliedern
 der Organisation verfasst werden, sicherstellt;
 39. IETF (Internet Engineering Task Force): internationale, informelle Organisation, die die meisten Internetstandards erarbeitet;
 40. ISO (International Organization for Standardization): weltweite Organisation für die Erarbeitung und Veröffentlichung internationaler Normen;
