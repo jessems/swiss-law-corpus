@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "806.15"
 title: "Arrêté fixant les émoluments perçus par le service de la consommation et des affaires vétérinaires (SCAV)"
 lang: "fr"
-version: "2015-05-01"
-source: "https://www.lexfind.ch/tolv/55397/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/55398/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10426"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ consommation et des affaires vétérinaires (SCAV)
 
 Etat au
 er
-1 mai 2015
+1 janvier 2017
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les denrées alimentaires (LDAl), du 9 octobre 19921);
@@ -30,10 +30,10 @@ vu l’ordonnance du DFI sur l'exécution de la législation sur les denrées
 alimentaires, du 23 novembre 20053);
 vu la loi d'application de la loi fédérale sur les denrées alimentaires et les
 objets usuels, du 28 juin 19954);
-vu l'ordonnance sur les émoluments de vérification, du 23 novembre 20055);
+vu l'ordonnance sur les émoluments de vérification, du 16 décembre 20055);
 vu la loi fédérale sur la protection des animaux (LPA), du 9 mars 19786);
 vu la loi d'introduction sur la législation fédérale sur la protection des animaux,
-du 26 mars 19847);
+du 24 janvier 20127);
 vu le règlement concernant la police sanitaire des animaux, du 31 mars 19998);
 vu la loi sur la taxe et la police des chiens, du 11 février 19979);
 vu l'ordonnance sur les émoluments de vérification et de contrôle en
@@ -41,15 +41,10 @@ métrologie (Ordonnance sur les émoluments de vérification, OEmV), du 23
 novembre 200510);
 vu la loi fédérale sur la concurrence déloyale (LCD), du 19 décembre 198611);
 vu l'ordonnance sur l'indication des prix (OIP), du 11 décembre 197812);
-vu la loi sur la police du commerce (LPCom), du 30 septembre 199113);
-sur la proposition du conseiller d'Etat, chef du Département de l'économie,
-arrête:
-
-Tarif horaire
-
-Article premier14) Les prestations des collaborateurs sont fixées selon le tarif
-suivant:
-
+vu la loi sur la police du commerce (LPCom), du 18 février 201413);
+vu la loi sur les établissements publics (LEP), du 18 février 201414);
+vu la loi sur les heures d’ouverture des commerces (LHOCom), du 19 février
+201315);
 o
 
 FO 2007 N 8
@@ -62,11 +57,13 @@ RS 817.025.21
 4)
 RSN 806.0
 5)
-RS 941.298.1
+RS 941.298.1; teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1er
+janvier 2017
 6)
 RS 455
 7)
-RSN 465.0
+RSN 465.0; teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1er
+janvier 2017
 8)
 RSN 916.421
 9)
@@ -78,23 +75,39 @@ RS 241
 12)
 RS 942.211
 13)
-RSN 941.01
+RSN 941.01; teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1er
+janvier 2017
 14)
-Teneur selon A du 22 avril 2009 (FO 2009 N° 16) et A du 18 décembre 2013 (FO 2013
-er
-N° 51) avec effet au 1 janvier 2014
+RSN 933.10; teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1er
+janvier 2017
+15)
+RSN 941.01; teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1er
+janvier 20171
 
 1
 
 806.15
-– chimiste cantonal, vétérinaire cantonal et leurs
-adjoints, chef de la police du commerce
+sur la proposition du conseiller d'Etat, chef du Département du développement
+territorial et de l'environnement,
+arrête:
+
+Tarif horaire
+
+Article premier16) Les prestations des collaborateurs sont fixées selon le tarif
+suivant:
+– chef de service, chimiste cantonal, vétérinaire cantonal
+et leurs adjoints
 – vétérinaire officiel et collaborateurs scientifiques
 – inspecteurs et contrôleurs
 – autres collaborateurs
 – vérificateurs en métrologie
 
-Emoluments
+Émoluments
+
+Fr.
+Fr.
+Fr.
+Fr.
 
 180.– / heure
 170.– / heure
@@ -106,7 +119,7 @@ sur les émoluments
 de vérification, du
 23 novembre 2005
 
-Art. 215) Le service de la consommation et des affaires vétérinaires (SCAV)
+Art. 217) Le service de la consommation et des affaires vétérinaires (SCAV)
 perçoit les émoluments suivants:
 1.
 
@@ -130,6 +143,8 @@ selon les tarifs pour le contrôle officiel
 
 1.3
 1.4
+
+16)
 
 selon arrêté spécial
 
@@ -168,6 +183,23 @@ Fr.
 
 30.–
 
+Teneur selon A du 22 avril 2009 (FO 2009 N° 16), A du 18 décembre 2013 (FO 2013 N° 51)
+er
+avec effet au 1 janvier 2014 et A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au
+er
+1 janvier 2017
+17)
+er
+Teneur selon A du 17 décembre 2014 (FO 2015 N° 4) avec effet au 1 janvier 2015, A du 13
+er
+mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1 mai 2015 et A du 15 février 2017 (FO
+er
+2017 N° 7) avec effet rétroactif au 1 janvier 2017
+
+2
+
+806.15
+
 2.
 
 Santé animale
@@ -187,33 +219,11 @@ selon le tarif horaire (art. 1)
 – frais administratifs
 Fr.
 30.–
-
-15)
-
-2
-
+– frais de déplacement
 Fr.
-Fr.
-Fr.
-Fr.
-
-er
-
-Teneur selon A du 21 décembre 2011 (FO 2011 N° 51) avec effet au 1 janvier 2011, A du
-er
-17 décembre 2014 (FO 2015 N° 4) avec effet au 1 janvier 2015 et A du 13 mai 2015 (FO
-er
-2015 N° 20) avec effet rétroactif au 1 mai 2015
-
-806.15
+1.– / km
 
 2.2.
-
-2.3.
-
-– frais de déplacement
-
-Fr.
 
 Autorisations:
 – autorisation de pratiquer l'insémination
@@ -227,10 +237,12 @@ marché de bétail, frais de traitement
 collecteur de sous-produits animaux
 – autres autorisations
 
+2.3.
+
 Fr.
 100.–
 Fr.
-60.–
+150.–
 Fr.
 20.–
 selon le tarif horaire
@@ -245,7 +257,7 @@ Fr.
 
 Fr.
 
-400.– / tonne
+300.– / tonne
 
 – autorisation d'exploiter une animalerie
 
@@ -283,10 +295,6 @@ SCAV VD
 
 3.3.
 
-3.4
-
-1.– / km
-
 Contrôle ayant donné lieu à contestation:
 – frais d'enquête et de traitement
 – frais administratifs
@@ -309,15 +317,6 @@ zoologique
 d'animaux
 – autorisation de faire de la publicité au moyen
 d'animaux
-– autorisations diverses
-Contrôles:
-– contrôle et renouvellement de l'autorisation de
-détention d'animaux sauvages
-– contrôle d'un commerce d'animaux sans vente
-de médicaments vétérinaires
-– contrôle d'un commerce d'animaux avec vente
-de médicaments vétérinaires
-– frais administratifs
 
 Fr.
 
@@ -334,9 +333,32 @@ Fr.
 100.–
 
 Fr.
-Fr.
 
 100.–
+3
+
+806.15
+– autorisations diverses
+3.4
+
+3.5.
+
+Contrôles:
+– contrôle et renouvellement de l'autorisation de
+détention d'animaux sauvages
+– contrôle d'un commerce d'animaux sans vente
+de médicaments vétérinaires
+– contrôle d'un commerce d'animaux avec vente
+de médicaments vétérinaires
+– frais administratifs
+– frais de déplacement
+– contrôles divers
+Animaux trouvés:
+– frais d'enquête et de traitement
+– frais administratifs
+– frais de déplacement
+– émolument téléphonique
+
 100.– à 300.–
 
 Fr.
@@ -349,25 +371,11 @@ Fr.
 
 Fr.
 Fr.
+Fr.
+Fr.
 
 120.–
 30.–
-3
-
-806.15
-– frais de déplacement
-– contrôles divers
-3.5.
-
-Animaux trouvés:
-– frais d'enquête et de traitement
-– frais administratifs
-– frais de déplacement
-– émolument téléphonique
-
-Fr.
-Fr.
-
 1.– / km
 50.– à 300.–
 
@@ -447,6 +455,10 @@ et pour chaque balance supplémentaire:
 – jusqu'à 100 kg
 – plus de 100 kg jusqu'à 200 kg
 
+4
+
+Fr.
+
 selon l'ordonnance sur les
 émoluments de vérification,
 du 23 novembre 2005
@@ -491,6 +503,7 @@ Fr. 250.- par
 client et par
 jour
 
+806.15
 – plus de 3.000 kg
 4.2.2.
 
@@ -508,14 +521,6 @@ client et par
 jour
 
 – pour une colonne 2 temps (seule)
-
-4
-
-Fr.
-
-20.-
-
-806.15
 4.2.3
 
 4.2.4.
@@ -523,6 +528,8 @@ Fr.
 4.2.5.
 
 4.2.6.
+
+Fr.
 
 Pour le déplacement, le transport du matériel
 et l'emploi des gaz de référence et
@@ -538,6 +545,8 @@ filtres gris
 Fr.
 Fr.
 Fr.
+
+20.-
 
 55.25.45.-
 
@@ -602,9 +611,10 @@ Rédaction d'une décision administrative:
 6.
 6.1.
 
-6.2.
-
-6.3.
+Eaux de baignade
+Contrôle ayant donné lieu à contestation
+– selon tarif horaire (art. 1)
+– frais administratifs
 
 selon le tarif horaire (art. 1)
 Fr.
@@ -612,41 +622,32 @@ Fr.
 Fr.
 1.– / km
 
-Eaux de baignade
-Contrôle ayant donné lieu à contestation
-– selon tarif horaire (art. 1)
-– frais administratifs
+Fr.
+
+30.–
+
+5
+
+806.15
 – frais de déplacement
 (les contrôles de routine sont exemptés)
+6.2.
+
+6.3.
+
 Autorisation
 – autorisation d'exploiter une piscine publique
 neuve
 – autorisation d'exploiter une piscine publique
 après transformation
-
-Fr.
-
-30.–
-1.- Fr./km
-
-Fr.
-
-500.–
-
-Fr.
-
-300.–
-
 Prestations spéciales et autres contrôles qui ne
 sont pas effectués d'office et qui occasionnent un
 surcroît de travail dépassant le cadre des
 contrôles ordinaires:
-5
-
-806.15
 – selon le tarif horaire (art. 1)
 – frais administratifs
 – frais de déplacement
+
 7.
 
 Affaires vétérinaires
@@ -657,6 +658,16 @@ Contrôles:
 – contrôle d'une pharmacie privée de vétérinaire
 – contrôle de la remise de médicaments
 vétérinaires à des apiculteurs
+
+Fr.
+
+500.–
+
+Fr.
+
+300.–
+
+Fr.
 
 30.–
 1.- Fr./km
@@ -720,15 +731,12 @@ Importation
 
 Importation d'animaux nécessitant des mesures
 de surveillance, mise en quarantaine:
-
-8.2.
-
-8.3.
-8.4.
+a. frais de traitement
+b. frais administratifs
 
 6
 
-Fr.
+1.- Fr./km
 
 Fr.
 
@@ -764,11 +772,14 @@ Fr.
 
 15.– la pièce
 
-a. frais de traitement
 selon le tarif horaire (art. 1)
-b. frais administratifs
 Fr.
-30.Contrôle vétérinaire officiel en cas d'importation:
+30.-
+
+806.15
+8.2.
+
+Contrôle vétérinaire officiel en cas d'importation:
 a. frais de traitement
 selon le tarif horaire (art. 1)
 b. frais administratifs
@@ -781,12 +792,13 @@ Fr.
 50.–
 e. frais d'analyse
 selon tarif spécial
-Abrogé
-Abrogé
 
-806.15
+8.3.
+8.4.
 9.
 
+Abrogé
+Abrogé
 Exportation:
 
 9.1
@@ -853,6 +865,8 @@ Divers mandats pour tiers
 – frais administratifs
 – frais de déplacement
 
+16.–
+
 selon les tarifs pour le contrôle officiel des
 denrées alimentaires de l’Association des
 chimistes cantonaux de Suisse et selon le
@@ -882,23 +896,6 @@ selon tarif horaire (art. 1), mais au maximum
 – frais de déplacement (les contrôles de routine
 sont exemptés):
 
-11.2.
-
-11.3
-
-16.–
-
-Rappel en cas de non-réponse dans les délais
-fixés par une décision ou de non-paiement de
-facture
-Etablissement d’autorisations:
-– Tenir un établissement public permanent, taille
-D
-– Tenir un établissement public permanent,
-tailles supérieures
-– Tenir un établissement public temporaire
-– Tenir une manifestation publique taille A ou B
-
 Fr.
 Fr.
 
@@ -910,34 +907,29 @@ Fr.
 
 1.– / km
 
-Fr.
-
-30.–
-
-Fr.
-
-300.–
-
-Fr.
-Fr.
-Fr.
-
-700.–
-50.–
-50.–
 7
 
 806.15
+11.2.
 
-11.4
-
-11.5
-
-11.6
-11.7
+11.3
 
 8
 
+Rappel en cas de non-réponse dans les délais
+fixés par une décision ou de non-paiement de
+facture
+Etablissement d’autorisations:
+– Tenir un établissement public, taille D, à
+l’exception des structures d’accueil de la petite
+enfance, pour lesquelles il n’est pas perçu
+d’émolument
+– Tenir un établissement d’hôtellerie ou de
+parahôtellerie d’une capacité inférieure ou
+égale à 6 personnes
+– Tenir un établissement public, tailles
+supérieures
+– Tenir une manifestation publique taille A ou B
 – Tenir une manifestation publique taille C
 – Tenir une manifestation publique taille D et
 supérieure
@@ -966,12 +958,125 @@ renouvellement
 de manière permanente
 – Vendre des engins pyrotechniques au public
 de manière temporaire
-– Permis d’exploitation (art. 11 LEP)
+– Permis d’exploitation (art. 11 LEP) à
+l’exception des structures d’accueil de la petite
+enfance, pour lesquelles il n’est pas perçu
+d’émolument
+
+Fr.
+
+30.–
+
+Fr.
+
+300.–
+
+Fr.
+
+150.–
+
+Fr.
+Fr.
+Fr.
+
+700.–
+50.–
+100.–
+
+Fr.
+
+300.–
+
+Fr.
+Fr.
+Fr.
+
+100.–
+300.–
+50.–
+
+Fr.
+
+300.–
+
+Fr.
+
+100.–
+
+Fr.
+
+300.–
+
+Fr.
+
+100.–
+
+Fr.
+
+500.–
+
+Fr.
+
+100.–
+
+Fr.
+Fr.
+
+200.–
+100.–
+
+Fr.
+
+50.–
+
+Fr.
+
+500.–
+
+Fr.
+
+100.–
+
+Fr.
+
+300.–
+
+806.15
+
+11.4
+
+11.5
+
+11.6
+11.7
+
+11.8
+
+11.9
+
+11.10
+
+– Permis d’exploitation (art. 11 LEP) pour
+établissement d’hôtellerie ou de parahôtellerie
+d’une capacité inférieure ou égale à 6
+personnes
+– Etablissement d'un duplicata en cas de perte
+de l'autorisation
 – Autres autorisations
 Modification d’autorisations:
-– Selon tarif horaire fixé à l'article 1 mais au
-maximum le montant prévu pour une nouvelle
-autorisation.
+– Nom de l’enseigne, personne responsable,
+réduction du domaine d’activité, ajout de
+domaine d’activité sans impact sur la sécurité
+alimentaire, cessation d’activité sans demande
+de chiffre d’affaires
+– Cessation d’activité avec demande de chiffre
+d’affaires
+– Ajout de domaine d’activité avec impact sur la
+sécurité alimentaire, ajout de la sonorisation
+dans le domaine d’activité
+– Nombre de places intérieures ou extérieures,
+validité, heures de fermeture
+– Autres modifications
 Etablissement d'une autorisation demandée hors
 délai (dans la mesure où les disponibilités du
 service le permettent): entre 50 et 200 francs en
@@ -984,97 +1089,12 @@ Examen et validation du concept d'autocontrôle:
 acquises de tiers
 - Préparation et remise de denrées alimentaires
 - Tatouage, maquillage permanent et perçage
-
-Fr.
-
-100.–
-
-Fr.
-
-300.–
-
-Fr.
-Fr.
-Fr.
-
-100.–
-300.–
-50.–
-
-Fr.
-
-300.–
-
-Fr.
-
-100.–
-
-Fr.
-
-300.–
-
-Fr.
-
-100.–
-
-Fr.
-
-500.–
-
-Fr.
-
-100.–
-
-Fr.
-Fr.
-
-200.–
-100.–
-
-Fr.
-
-50.–
-
-Fr.
-
-500.–
-
-Fr.
-Fr.
-Fr.
-
-100.–
-300.–
-100.–
-
-Fr.
-
-200.–
-
-Fr.
-
-100.–
-
-Fr.
-Fr.
-Fr.
-
-250.–
-500.–
-250.–
-
-806.15
-
-11.8
-
-11.9
-
-Exceptions
-
+- Etablissement d’hôtellerie ou de parahôtellerie
+d’une capacité inférieure ou égale à 6
+personnes
 - Nouvel examen suite à demandes de
 correction:
 selon tarif horaire fixé à l’article premier
-Retrait d’autorisations
 Encaissement de redevances redistribuées à des
 tiers:
 - Par entité taxée et par année, à charge du
@@ -1082,6 +1102,57 @@ tiers bénéficiaire
 Dérogations
 - Dérogation d'horaire pour expositions
 commerciales, pour une année
+Encaissement des taxes de séjour:
+- Par entité taxée et par année, à charge du
+tiers bénéficiaire
+
+Fr.
+
+150.–
+
+Fr.
+Fr.
+
+50.–
+100.–
+
+Fr.
+
+50.–
+
+Fr.
+
+80.–
+
+Fr.
+
+100.–
+
+Fr.
+Fr.
+
+150.–
+100.–
+
+Fr.
+
+200.–
+
+Fr.
+
+100.–
+
+Fr.
+Fr.
+Fr.
+
+250.–
+500.–
+250.–
+
+Fr.
+
+50.–
 
 Fr.
 
@@ -1091,7 +1162,16 @@ Fr.
 
 100.–
 
-Art. 316) 1Les émoluments fixés aux articles 1 et 2 peuvent être réduits selon
+Fr.
+
+50.–
+
+9
+
+806.15
+Exceptions
+
+Art. 318) 1Les émoluments fixés aux articles 1 et 2 peuvent être réduits selon
 les règles suivantes:
 – Lorsqu'un consommateur présente à l'analyse une marchandise dont il
 doute sérieusement de la qualité, le service décide des analyses à effectuer
@@ -1112,10 +1192,24 @@ transitoire relative
 du 17 décembre
 2014
 
-Art. 3a17) Les structures d'accueil des enfants qui disposent au 31 décembre
+Art. 3a19) Les structures d'accueil des enfants qui disposent au 31 décembre
 2014 d'une autorisation au sens de la loi sur l'accueil des enfants (LAE), du 28
-septembre 201018), sont exonérées des émoluments prévus à l'article 2,
+septembre 201020), sont exonérées des émoluments prévus à l'article 2,
 chiffres 11.3 et 11.7, pour l'établissement de leur première autorisation.
+
+Disposition
+transitoire relative
+à la modification
+du 15.02.2017
+
+Art. 3b21) Les établissements publics qui disposaient au 31 décembre 2014
+d’une patente au sens de la loi sur les établissements publics (LEP), du 1er
+février 1993, sont exonérés des émoluments prévus à l’article 2, chiffre 11.3 et,
+si le concept d’autocontrôle est accepté suite à son premier examen, des
+émoluments prévus à l’article 2, chiffre 11.7. Si des compléments doivent être
+demandés ou si le concept d’autocontrôle est refusé parce que jugé
+notoirement insuffisant, des émoluments fixés en fonction de l’article premier
+sont facturés pour le travail supplémentaire induit.
 
 Abrogation du droit Art. 4
 en vigueur
@@ -1123,11 +1217,11 @@ en vigueur
 Sont abrogées les dispositions légales suivantes:
 
 - l'arrêté fixant les émoluments et les contributions perçus par le laboratoire
-cantonal, du 22 janvier 200319);
+cantonal, du 22 janvier 200322);
 - l'arrêté concernant les émoluments perçus par le service vétérinaire
-cantonal, du 12 novembre 200320);
+cantonal, du 12 novembre 200323);
 - le règlement concernant l'office de vérification en métrologie, du 23
-décembre 199821).
+décembre 199824).
 Entrée en vigueur
 
 Art. 5
@@ -1141,21 +1235,24 @@ Le présent arrêté entre en vigueur le 1er janvier 2007.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-16)
+18)
 
 er
 
 Teneur selon A du 21 décembre 2011 (FO 2011 N° 51) avec effet au 1 janvier 2012
 er
 Introduit par A du 17 décembre 2014 (FO 2015 N° 4) avec effet au 1 janvier 2015
-18)
-RSN 400.1
-19)
-FO 2003 N° 8
 20)
-FO 2003 N° 88
+RSN 400.1
 21)
+er
+Introduit par A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 janvier 2017
+22)
+FO 2003 N° 8
+23)
+FO 2003 N° 88
+24)
 FO 1999 N° 1
-17)
+19)
 
-9
+10
