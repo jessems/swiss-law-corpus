@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "546.270"
 title: "Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/44461/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/44463/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8252"
 format: "pdf"
 ---
@@ -13,10 +13,12 @@ format: "pdf"
 
 Ausführungsbestimmungen zum kantonalen
 Unterstützungsgesetz * (ABzUG)
-Vom 8. November 2005 (Stand 1. Januar 2016)
+Vom 8. November 2005 (Stand 1. Januar 2017)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung 1) und Art. 18 des kantonalen Unterstützungsgesetzes2)
 von der Regierung erlassen am 8. November 2005
+
+1. Unterstützungsleistungen der Gemeinde *
 Art. 1
 Grundsatz
 1
@@ -48,10 +50,6 @@ Kursen, Aus-, Fort- und Weiterbildungen zuzüglich Kosten für Unterkunft und
 Verpflegung bei notwendigem auswärtigem Aufenthalt;
 h)
 Kosten für die Teilnahme an Integrationsmassnahmen.
-Art. 3 *
-Grundbedarf
-1
-Der Grundbedarf für den Lebensunterhalt beträgt bei
 1)
 2)
 
@@ -63,6 +61,10 @@ BR 546.250
 1
 
 546.270
+Art. 3 *
+Grundbedarf
+1
+Der Grundbedarf für den Lebensunterhalt beträgt bei
 Haushaltsgrösse
 
 Pauschale pro Monat
@@ -140,7 +142,6 @@ Maximal pro Familie:
 Fr. 10 000.–
 2
 Hausrat und persönliche Effekten sind nicht in die Berechnung des Vermögens einzubeziehen.
-
 2
 
 546.270
@@ -226,7 +227,8 @@ die Unterstützung bei der Rückkehr in den Wohnsitz-, Aufenthalts- oder Heimat 
 3
 
 Diese Bestimmung gilt auch für Arbeitssuchende nach Artikel 2 Absatz 1 Anhang I
-zum Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit 1) und Artikel 2 Absatz 1 Anhang K Anlage 1 zum
+zum Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten
+andererseits über die Freizügigkeit 1) und Artikel 2 Absatz 1 Anhang K Anlage 1 zum
 Übereinkommen vom 4. Januar 1960 zur Errichtung der Europäischen Freihandelsassoziation2).
 Art. 11
 Kürzung von Unterstützungsleistungen
@@ -245,6 +247,95 @@ Meldepflicht der Sozialdienste
 1
 Die Sozialdienste sind verpflichtet, Informationen, die zu einer Kürzung des Unterstützungsbeitrages von unterstützten Personen führen können, der zuständigen
 Gemeinde umgehend zu melden.
+
+2. Globalpauschalen des Bundes für anerkannte und vorläufig
+aufgenommene Flüchtlinge *
+Art. 12a *
+Verwendung der Globalpauschalen
+1
+Die vom Bund dem Kanton ausgerichteten Globalpauschalen für anerkannte und
+vorläufig aufgenommene Flüchtlinge gemäss Asylverordnung 2 über Finanzierungsfragen3) werden verwendet für:
+a)
+die Sozialhilfekosten der Gemeinden für anerkannte und vorläufig aufgenommene Flüchtlinge;
+b)
+übergeordnete Aufgaben der Gemeinden im Flüchtlingsbereich, welche durch
+den Kanton vollzogen werden.
+Art. 12b *
+Verwendung für die Sozialhilfekosten der Gemeinden
+1
+Der Kanton richtet den Gemeinden aus den Globalpauschalen Beiträge an die Sozialhilfekosten für anerkannte und vorläufig aufgenommene Flüchtlinge aus.
+
+1)
+2)
+3)
+
+SR 0.142.112.681
+SR 0.632.31
+SR 142.312
+
+5
+
+546.270
+2
+
+Die Beiträge werden pauschaliert und nach Dossiergrösse abgestuft ausgerichtet.
+Grundlage für die Dossiergrösse bildet das Zentrale Migrationsinformationssystem
+(ZEMIS).
+3
+Für die Abstufung nach Dossiergrösse gelten die folgenden Gewichtungsfaktoren,
+welche sich nach dem Grundbedarf für den Lebensunterhalt und nach den Normwerten für Mietzinse richten:
+Dossiergrösse
+
+Gewichtungsfaktor pro Person
+
+1 Person
+
+1.00
+
+2 Personen
+
+0.71
+
+3 Personen
+
+0.58
+
+4 Personen
+
+0.51
+
+5 Personen
+
+0.46
+
+6 Personen
+
+0.41
+
+ab 7 Personen
+
+0.38
+
+Art. 12c *
+
+Verwendung für übergeordnete Aufgaben der Gemeinden im Flüchtlingsbereich
+1
+Der Kanton deckt aus den Globalpauschalen die Kosten für übergeordnete Aufgaben der Gemeinden im Flüchtlingsbereich. Übergeordnete Aufgaben sind:
+a)
+vorübergehende Betreuung und Unterbringung von anerkannten und vorläufig
+aufgenommenen Flüchtlingen, die in den Strukturen des Amts für Migration
+und Zivilrecht leben;
+b)
+vorübergehende Betreuung und Unterbringung von anerkannten Flüchtlingen
+im Rahmen des Resettlements des Bundes;
+c)
+Wohnungsvermittlung für anerkannte und vorläufig aufgenommene Flüchtlinge.
+Art. 12d *
+Periodische Prüfung
+1
+Das kantonale Sozialamt prüft periodisch den Kostendeckungsgrad der den
+Gemeinden ausgerichteten Beiträge sowie die übergeordneten Aufgaben und deren
+Kosten.
 Art. 13
 Schluss- und Übergangsbestimmung *
 1
@@ -252,13 +343,7 @@ Diese Ausführungsbestimmungen treten am 1. Januar 2006 in Kraft.
 2
 Laufende Unterstützungsfälle sind ab 1. April 2016 nach den ab 1. Januar 2016 geltenden Bestimmungen abzuwickeln. *
 
-1)
-2)
-
-SR 0.142.112.681
-SR 0.632.31
-
-5
+6
 
 546.270
 
@@ -322,6 +407,12 @@ Inkrafttreten
 15.12.2015
 15.12.2015
 15.12.2015
+24.01.2017
+24.01.2017
+24.01.2017
+24.01.2017
+24.01.2017
+24.01.2017
 
 01.01.2016
 01.01.2016
@@ -334,8 +425,12 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
-
-6
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Element
 Erlass
@@ -373,6 +468,12 @@ Art. 11 Abs. 1, b)
 Art. 11 Abs. 2
 Art. 13
 Art. 13 Abs. 2
+Titel 1.
+Titel 2.
+Art. 12a
+Art. 12b
+Art. 12c
+Art. 12d
 
 Änderung
 Erstfassung
@@ -418,6 +519,12 @@ geändert
 eingefügt
 Titel geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 2015-048
 2015-048
@@ -430,6 +537,14 @@ geändert
 2015-048
 2015-048
 2015-048
+2017-001
+2017-001
+2017-001
+2017-001
+2017-001
+2017-001
+
+7
 
 546.270
 
@@ -437,6 +552,7 @@ geändert
 Element
 Erlass
 Erlasstitel
+Titel 1.
 Art. 3
 Art. 3 Abs. 1, Tabelle, "5
 Personen"
@@ -468,29 +584,40 @@ Art. 11 Abs. 1, a)
 Art. 11 Abs. 1, a)
 Art. 11 Abs. 1, b)
 Art. 11 Abs. 2
+Titel 2.
+Art. 12a
+Art. 12b
+Art. 12c
+Art. 12d
 Art. 13
 Art. 13 Abs. 2
+
+8
 
 Beschluss
 08.11.2005
 14.04.2015
+24.01.2017
 06.11.2012
 15.12.2015
 
 Inkrafttreten
 01.01.2006
 01.05.2015
+01.01.2017
 01.01.2013
 01.01.2016
 
 Änderung
 Erstfassung
 geändert
+eingefügt
 totalrevidiert
 umbenannt
 
 AGS Fundstelle
 2015-016
+2017-001
 2015-048
 
 15.12.2015
@@ -532,6 +659,11 @@ eingefügt
 15.12.2015
 15.12.2015
 15.12.2015
+24.01.2017
+24.01.2017
+24.01.2017
+24.01.2017
+24.01.2017
 15.12.2015
 15.12.2015
 
@@ -558,6 +690,11 @@ eingefügt
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2016
 01.01.2016
 
@@ -584,6 +721,11 @@ geändert
 geändert
 geändert
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 Titel geändert
 geändert
 
@@ -597,7 +739,10 @@ geändert
 2015-048
 2015-048
 2015-048
+2017-001
+2017-001
+2017-001
+2017-001
+2017-001
 2015-048
 2015-048
-
-7
