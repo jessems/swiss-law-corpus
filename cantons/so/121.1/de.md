@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "121.1"
 title: "Kantonsratsgesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/121.1/versions/4344/show_as_json"
+version: "2017-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/121.1/versions/4560/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15058"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kantonsratsgesetz
 
-Vom 24.09.1989 (Stand 01.01.2015)
+Vom 24.09.1989 (Stand 01.01.2017)
 
 Der Kantonsrat von Solothurn
 
@@ -363,6 +363,8 @@ beschliesst:
 
 <sup>1</sup> Der Kantonsrat kann beschliessen, einen Gesetzesentwurf zweimal zu beraten.
 
+<sup>2</sup> Er sorgt, soweit möglich, für eine geringe Regelungsdichte der Erlasse und eine geringe administrative Belastung von Privatpersonen und Organisationen.\*
+
 ###### § 40<sup>bis</sup>\* Beschlüsse über nicht gebundene Ausgaben
 
 <sup>1</sup> Beschlüssen über nicht gebundene Ausgaben (Verpflichtungs- und Voranschlagskredite) muss die Mehrheit der Mitglieder des Kantonsrates zustimmen. Wird beim Ausgabenbeschluss das nötige Quorum nicht erreicht, gilt das Geschäft ohne formelle Schlussabstimmung als abgelehnt.
@@ -698,6 +700,7 @@ GS 91, 464
 | 12.12.2012 | 07.05.2013 | § 45<sup>septies</sup> | eingefügt | GS 2012, 83 |
 | 12.12.2012 | 07.05.2013 | § 45<sup>octies</sup> | eingefügt | GS 2012, 83 |
 | 03.09.2014 | 01.01.2015 | § 28 Abs. 3 | geändert | GS 2014, 40 |
+| 11.05.2016 | 01.01.2017 | § 40 Abs. 2 | eingefügt | GS 2016, 17 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -749,6 +752,7 @@ GS 91, 464
 | § 38<sup>quater</sup> | 03.09.2003 | 01.01.2005 | eingefügt | - |
 | § 39 | 03.09.2003 | 01.01.2005 | aufgehoben | - |
 | § 40 | 03.09.2003 | 01.01.2005 | Sachüberschrift geändert | - |
+| § 40 Abs. 2 | 11.05.2016 | 01.01.2017 | eingefügt | GS 2016, 17 |
 | § 40<sup>bis</sup> | 29.10.2008 | 01.01.2009 | eingefügt | - |
 | § 43 | 03.09.2003 | 01.01.2005 | totalrevidiert | - |
 | § 44 Abs. 2 | 12.12.2012 | 07.05.2013 | geändert | GS 2012, 83 |
