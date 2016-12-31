@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "837.11"
 title: "Verordnung des Regierungsrates zum Gesetz über Massnahmen gegen die Arbeitslosigkeit und zur Standortförderung"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/92179/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/92185/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18450"
 format: "pdf"
 ---
@@ -14,12 +14,13 @@ format: "pdf"
 Verordnung des Regierungsrates zum Gesetz über
 Massnahmen gegen die Arbeitslosigkeit und zur
 Standortförderung *
-vom 3. Dezember 1996 (Stand 1. Januar 2006)
+vom 3. Dezember 1996 (Stand 1. Januar 2017)
 
 1. Allgemeines
 § 1
 Departement
-1 Das Departement für Inneres und Volkswirtschaft leitet und beaufsichtigt den Vollzug.
+1 Das Departement für Inneres und Volkswirtschaft leitet und beaufsichtigt den
+Vollzug.
 2 Es erlässt Weisungen für die tripartite Kommission.
 § 2*
 Vollzug
@@ -33,8 +34,9 @@ und setzt die Entschädigungen und Kautionen fest.
 § 3*
 Kantonale Amtsstelle
 1 Das AWA erfüllt die Aufgaben einer kantonalen Amtsstelle gemäss Artikel 85 des
-Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (AVIG)1).
-2 Es überträgt im Rahmen von Artikel 85b AVIG einzelne Aufgaben an das regionale Arbeitsvermittlungszentrum.
+Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (AVIG) 1).
+2 Es überträgt im Rahmen von Artikel 85b AVIG einzelne Aufgaben an das regionale
+Arbeitsvermittlungszentrum.
 
 1)
 
@@ -55,12 +57,13 @@ Regionales Arbeitsvermittlungszentrum
 3 Das Departement legt die Einzugsgebiete der Zweigstellen fest.
 § 5*
 Aufgabenbereich
-1 Das regionale Arbeitsvermittlungszentrum vermittelt, berät und betreut Stellensuchende im Rahmen des Leistungsauftrages des Bundes.
+1 Das regionale Arbeitsvermittlungszentrum nimmt die Anmeldungen der in den
+Gemeinden seiner Region wohnhaften Stellensuchenden entgegen. *
+2 Es vermittelt, berät und betreut die Stellensuchenden im Rahmen des Leistungsauftrages des Bundes. *
 § 6*
-Gemeinden
-1 Die Gemeinden nehmen die Anmeldungen der in ihrer Gemeinde wohnhaften Arbeitslosen entgegen, verweisen diese an das regionale Arbeitsvermittlungszentrum
-und sind beim Einreichen des Entschädigungsantrages behilflich.
-2 Die Gemeinden können diese Aufgaben mittels Vereinbarung dem regionalen Arbeitsvermittlungszentrum übertragen.
+
+…
+
 § 7*
 Zusammenarbeit mit privater Arbeitsvermittlung
 1 Das AWA und das regionale Arbeitsvermittlungszentrum können mit anerkannten
@@ -75,6 +78,7 @@ Gesetzes richten sich in der Regel nach den in der Berufsbildung geltenden Ansä
 Vertrauensärztliche Untersuchungen
 1 Das AWA ordnet vertrauensärztliche Untersuchungen zur Feststellung der Arbeitsfähigkeit an.
 2 Diese werden in der Regel durch die Bezirksärzte und Bezirksärztinnen vorgenommen.
+
 1)
 
 2
@@ -130,7 +134,8 @@ zur besseren Ausschöpfung der lokalen oder regionalen Potenziale beitragen.
 3 Bauvorhaben oder Infrastrukturinvestitionen werden nicht unterstützt.
 § 12c *
 Beschränkungen
-1 Die Beteiligung des Kantons ist beschränkt auf den Betrag, mit dem sich die Gemeinden im Projektgebiet insgesamt beteiligen.
+1 Die Beteiligung des Kantons ist beschränkt auf den Betrag, mit dem sich die
+Gemeinden im Projektgebiet insgesamt beteiligen.
 2 Ein Vorhaben wird längstens während fünf Jahren unterstützt.
 § 12d * Auflagen, Beitragskürzungen
 1 Die Beteiligung des Kantons an Projekten von regionaler Bedeutung kann mit Auflagen verbunden werden.
@@ -184,7 +189,7 @@ bis zu einem Drittel der Gesamtkosten eines Vorhabens gewährt werden. *
 2 Zinskostenbeiträge werden auf höchstens sechs Jahre zugesichert.
 § 16
 Überwachung
-1 Die kreditgebende Bank sowie Bürgschaftsgenossenschaften haben die Zahlungsfähigkeit des Empfängers oder der Empfängerin von Bürgschaften und Zinskostenbeiträgen während deren Dauer in geeigneter Weise zu überwachen.
+1 Die kreditgebende Bank sowie Bürgschaftsgenossenschaften haben die Zahlungsfähigkeit des Empfängers oder der Empfängerin von Bürgschaften und Zinskosten beiträgen während deren Dauer in geeigneter Weise zu überwachen.
 2 Sie erstatten dem Amt auf Abschluss des Geschäftsjahres oder bei Verschlechterung des Geschäftsganges Bericht.
 § 17
 Fachstellen, Experten, Expertinnen
@@ -235,7 +240,8 @@ im Rahmen des Leistungsauftrages des Bundes fest. *
 
 § 24
 Aufhebung bisherigen Rechtes
-1 Die Verordnung des Regierungsrates zum Gesetz über Massnahmen gegen die Arbeitslosigkeit vom 19. Juni 1990 wird aufgehoben.
+1 Die Verordnung des Regierungsrates zum Gesetz über Massnahmen gegen die
+Arbeitslosigkeit vom 19. Juni 1990 wird aufgehoben.
 § 25
 Inkraftsetzung
 1 Das Gesetz über die Änderung des Gesetzes über Massnahmen gegen die Arbeitslosigkeit vom 30. September 1996 und diese Verordnung treten auf den 1. Januar 1997 in Kraft1).
@@ -252,11 +258,15 @@ RRV Massnahmen gegen die Arbeitslosigkeit
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 Erlasstitel
 §2
 §3
 §4
 §5
+§ 5 Abs. 1
+§ 5 Abs. 2
+§6
 §6
 §7
 §9
@@ -277,12 +287,16 @@ Titel 3.
 § 23
 
 Beschluss
+03.12.1996
 20.12.2005
 27.03.2001
 27.03.2001
 27.03.2001
 27.03.2001
+29.11.2016
+29.11.2016
 27.03.2001
+29.11.2016
 27.03.2001
 27.03.2001
 20.12.2005
@@ -302,12 +316,16 @@ Beschluss
 27.03.2001
 
 Inkrafttreten
+01.01.1997
 01.01.2006
 28.04.2001
 28.04.2001
 28.04.2001
 28.04.2001
+01.01.2017
+01.01.2017
 28.04.2001
+01.01.2017
 28.04.2001
 28.04.2001
 01.01.2006
@@ -327,12 +345,16 @@ Inkrafttreten
 28.04.2001
 
 Änderung
+Erstfassung
 geändert
 geändert
 geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -352,12 +374,16 @@ aufgehoben
 aufgehoben
 
 Amtsblatt
+ABl. 51/1996
 51/2005
 17/2001
 17/2001
 17/2001
 17/2001
+48/2016
+48/2016
 17/2001
+48/2016
 17/2001
 17/2001
 51/2005
