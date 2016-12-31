@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "131.3"
 title: "Verzeichnis der solothurnischen Gemeinden"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/76510/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/76515/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15308"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 131.3
 Verzeichnis der solothurnischen
 Gemeinden
-Vom 28. Oktober 1997 (Stand 1. Januar 2014)
+Vom 28. Oktober 1997 (Stand 1. Januar 2017)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 47, 49, 51, 54 und 55 der Kantonsverfassung vom
@@ -676,7 +676,7 @@ Zullwil
 4.1. Römisch-katholische Kirchgemeinden
 § 4
 1
-Im Kanton Solothurn bestehen folgende römisch-katholischen Kirchgemeinden:
+Im Kanton Solothurn bestehen folgende römisch-katholische Kirchgemeinden:
 a)
 Bezirke Solothurn und Lebern
 1.
@@ -736,8 +736,8 @@ Bezirk Thal
 Aedermannsdorf (Aedermannsdorf)
 2.
 Balsthal (Balsthal)
-3.
-Gänsbrunnen (Gänsbrunnen)
+3.*
+…
 4.
 Herbetswil (Herbetswil)
 5.
@@ -750,8 +750,7 @@ Matzendorf (Matzendorf)
 Mümliswil (Ortsteil Mümliswil)
 9.
 Ramiswil (Ortsteil Ramiswil)
-10.
-Welschenrohr (Welschenrohr)
+10.* Welschenrohr-Gänsbrunnen (Welschenrohr-Gänsbrunnen)
 Bezirk Gäu
 1.
 Egerkingen (Egerkingen)
@@ -872,7 +871,7 @@ Oberkirch (Nunningen, Zullwil)
 
 § 5
 1
-Im Kanton Solothurn bestehen folgende christkatholischen Kirchgemeinden:
+Im Kanton Solothurn bestehen folgende christkatholische Kirchgemeinden:
 a)
 Bezirke Solothurn, Lebern, Bucheggberg und Kriegstetten
 1.
@@ -894,8 +893,7 @@ Matzendorf, Mümliswil-Ramiswil, Welschenrohr)
 3.
 Schönenwerd-Niedergösgen
 (Schönenwerd,
-Eppenberg-Wöschnau, Gretzenbach, Däniken, Walterswil-Rothacker,
-Niedergösgen, Obergösgen, Lostorf, Stüsslingen, Rohr, Obererlinsbach, Niedererlinsbach)
+EppenbergWöschnau, Gretzenbach, Däniken, Walterswil-Rothacker, Niedergösgen, Obergösgen, Lostorf, Stüsslingen, Rohr, Obererlinsbach, Niedererlinsbach)
 4.*
 …
 5.*
@@ -904,7 +902,7 @@ Niedergösgen, Obergösgen, Lostorf, Stüsslingen, Rohr, Obererlinsbach, Niedere
 4.3. Evangelisch-reformierte Kirchgemeinden
 § 6
 1
-Im Kanton Solothurn bestehen folgende evangelisch-reformierten Kirchgemeinden:
+Im Kanton Solothurn bestehen folgende evangelisch-reformierte Kirchgemeinden:
 a)
 Bezirke Solothurn und Lebern
 1.
@@ -940,7 +938,9 @@ Lüsslingen (Lüsslingen, Nennigkofen, Lüterkofen-Ichertswil)
 Messen (Bernische Gemeinden Etzelkofen, Mülchi, Ruppoldsried, Messen-Scheunen; solothurnische Gemeinden Balm,
 Brunnenthal, Ortsteil Gächliwil, Messen, Oberramsern)
 4.
-Oberwil (Bernische Gemeinde Oberwil; solothurnische Gemeinden Bibern, Biezwil, Gossliwil, Ortsteil Lüterswil, Schnottwil)
+Oberwil (Bernische Gemeinde Oberwil; solothurnische
+Gemeinden Bibern, Biezwil, Gossliwil, Ortsteil Lüterswil,
+Schnottwil)
 Bezirk Wasseramt
 1.
 Biberist-Gerlafingen (Biberist, Ammannsegg, Lohn, Gerlafingen, Obergerlafingen)
@@ -1832,6 +1832,12 @@ Inkrafttreten
 
 01.01.2014
 
+09.11.2016
+09.11.2016
+
+01.01.2017
+01.01.2017
+
 Element
 § 1 Abs. 1, g),
 3.
@@ -1860,6 +1866,9 @@ Element
 19.
 § 3 Abs. 1, c),
 21.
+§ 4 Abs. 1, c), 3.
+§ 4 Abs. 1, c),
+10.
 
 Änderung
 aufgehoben
@@ -1916,6 +1925,12 @@ GS 2013, 27
 eingefügt
 
 GS 2013, 27
+
+aufgehoben
+geändert
+
+GS 2016, 37
+GS 2016, 37
 
 17
 
@@ -2712,6 +2727,9 @@ Element
 10.
 § 3 Abs. 1, k),
 2.
+§ 4 Abs. 1, c), 3.
+§ 4 Abs. 1, c),
+10.
 § 5 Abs. 1, b),
 1.
 § 5 Abs. 1, b),
@@ -2772,6 +2790,18 @@ aufgehoben
 aufgehoben
 
 -
+
+09.11.2016
+09.11.2016
+
+01.01.2017
+01.01.2017
+
+aufgehoben
+geändert
+
+GS 2016, 37
+GS 2016, 37
 
 24.06.2009
 
