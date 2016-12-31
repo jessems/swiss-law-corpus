@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/667"
 title: "Legge federale del 13 dicembre 2002 sull'eliminazione di svantaggi nei confronti dei disabili (Legge sui disabili, LDis)"
 short: "LDis"
 lang: "it"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/667/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-667-20160701-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/667/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-667-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’eliminazione di svantaggi nei confronti dei disabili
 151.3
 
 (Legge sui disabili, LDis)
-del 13 dicembre 2002 (Stato 1° luglio 2016)
+del 13 dicembre 2002 (Stato 1° gennaio 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 8 capoverso 4, 87, 92 capoverso 1 e 112 capoverso 6
@@ -35,17 +35,15 @@ fronti dei disabili.
 2 La legge crea le condizioni quadro affinché i disabili, a seconda delle loro possibi-
 
 lità, possano partecipare più facilmente alla vita della società e, in particolare, affinché possano in modo autonomo coltivare contatti sociali, seguire una formazione e
-un perfezionamento ed esercitare un’attività lucrativa.
+una formazione continua ed esercitare un’attività lucrativa.3
 Art. 2
 
 Definizioni
 
-1 Ai sensi della presente legge per disabile s’intende una persona affetta da una defi-
+1 Ai sensi della presente legge per disabile s’intende una persona affetta da una
 
-cienza fisica, mentale o psichica prevedibilmente persistente che le rende difficile o
-le impedisce di compiere le attività della vita quotidiana, d’intrattenere contatti
-sociali, di spostarsi, di seguire una formazione e un perfezionamento o di esercitare
-un’attività lucrativa.
+deficienza fisica, mentale o psichica prevedibilmente persistente che le rende difficile o le impedisce di compiere le attività della vita quotidiana, d’intrattenere contatti
+sociali, di spostarsi, di seguire una formazione o una formazione continua o di esercitare un’attività lucrativa.4
 2 Vi è svantaggio quando i disabili, nei confronti dei non disabili, sono trattati diver-
 
 samente di diritto o di fatto e, senza giustificazione oggettiva, ne subiscono un pregiudizio oppure quando non è prevista una diversità di trattamento necessaria a
@@ -54,15 +52,17 @@ ristabilire un’uguaglianza di fatto fra i disabili e i non disabili.
 
 un’infrastruttura o a un veicolo dei trasporti pubblici, quando questi sono concepiti
 in modo tale che l’accesso da parte dei disabili risulti impossibile o difficile.
-4 Vi è svantaggio nel fruire di una prestazione quando l’accesso a quest’ultima è
-
-impossibile o difficile per i disabili.
-
 RU 2003 4487
 1
 RS 101
 2
 FF 2001 1477
+3
+Nuovo testo giusta il n. 3 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in
+vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
+4
+Nuovo testo giusta il n. 3 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in
+vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
 
 1
 
@@ -70,9 +70,12 @@ FF 2001 1477
 
 Diritti fondamentali
 
-5 Vi è svantaggio nell’accesso a una formazione o a un perfezionamento in partico-
+4 Vi è svantaggio nel fruire di una prestazione quando l’accesso a quest’ultima è
 
-lare quando:
+impossibile o difficile per i disabili.
+5 Vi è svantaggio nell’accesso a una formazione o a una formazione continua in
+
+particolare quando:5
 a.
 
 l’utilizzazione dei mezzi ausiliari adatti alle esigenze dei disabili nonché
@@ -88,6 +91,18 @@ Art. 3
 Campo d’applicazione
 
 La presente legge si applica:
+
+5
+6
+7
+8
+
+9
+10
+11
+
+2
+
 a.
 
 alle costruzioni e agli impianti accessibili al pubblico per i quali l’autorizzazione di costruzione o di effettuare lavori di rinnovo delle parti accessibili
@@ -98,13 +113,13 @@ b.
 alle infrastrutture (costruzioni, impianti, sistemi di comunicazione, sistemi
 d’emissione di biglietti) e ai veicoli accessibili al pubblico che sono gestiti
 dai trasporti pubblici e che sottostanno a una delle seguenti leggi:
-1. legge federale del 20 dicembre 19573 sulle ferrovie,
-2. legge federale del 20 marzo 19984 sulle Ferrovie federali svizzere,
-3. legge federale del 18 giugno 19935 sul trasporto viaggiatori ad eccezione delle sciovie, seggiovie e cabinovie con meno di nove posti per
+1. legge federale del 20 dicembre 19576 sulle ferrovie,
+2. legge federale del 20 marzo 19987 sulle Ferrovie federali svizzere,
+3. legge federale del 18 giugno 19938 sul trasporto viaggiatori ad eccezione delle sciovie, seggiovie e cabinovie con meno di nove posti per
 elemento di trasporto,
-4. legge federale del 29 marzo 19506 sulle imprese filoviarie,
-5. legge federale del 3 ottobre 19757 sulla navigazione interna, o
-6. legge federale del 21 dicembre 19488 sulla navigazione aerea;
+4. legge federale del 29 marzo 19509 sulle imprese filoviarie,
+5. legge federale del 3 ottobre 197510 sulla navigazione interna, o
+6. legge federale del 21 dicembre 194811 sulla navigazione aerea;
 
 c.
 
@@ -117,49 +132,32 @@ agli edifici con più di 50 posti di lavoro, per i quali l’autorizzazione di
 costruzione o di rinnovo è accordata dopo l’entrata in vigore della presente
 legge;
 
-e.9 alle prestazioni accessibili in linea di massima al pubblico fornite da privati,
-da imprese che dispongono di una concessione d’infrastruttura secondo
-l’articolo 5 della legge federale del 20 dicembre 195710 sulle ferrovie o di
-una concessione per il trasporto di viaggiatori secondo l’articolo 6 della
-3
-4
-5
-
-6
-7
-8
-9
-10
-
-2
-
+Nuovo testo giusta il n. 3 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in
+vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
 RS 742.101
 RS 742.31
-[RU 1993 3128, 1997 2452 all. n. 6, 1998 2859, 2000 2877 n. I 2, 2006 5753 all. n. 2 .
+[RU 1993 3128, 1997 2452 all. n. 6, 1998 2859, 2000 2877 n. I 2, 2006 5753 all. n. 2,
 RU 2009 5631 art. 64]. Vedi ora la LF del 20 mar. 2009 sul trasporto di viaggiatori
 (RS 745.1).
 RS 744.21
 RS 747.201
 RS 748.0
-Nuovo testo giusta il n. 1 dell’all. alla LF del 26 set. 2016, in vigore dal 1° lug. 2016
-(RU 2016 2131; FF 2013 2131).
-RS 742.101
 
 151.3
 
 L sui disabili
 
-legge del 20 marzo 200911 sul trasporto di viaggiatori, da altre imprese concessionarie e dagli enti pubblici;
-f.
-
-alla formazione e al perfezionamento;
-
+e.12 alle prestazioni accessibili in linea di massima al pubblico fornite da privati,
+da imprese che dispongono di una concessione d’infrastruttura secondo
+l’articolo 5 della legge federale del 20 dicembre 195713 sulle ferrovie o di
+una concessione per il trasporto di viaggiatori secondo l’articolo 6 della
+legge del 20 marzo 200914 sul trasporto di viaggiatori, da altre imprese concessionarie e dagli enti pubblici;
+f.15 alla formazione e alla formazione continua;
 g.
-
-ai rapporti di lavoro secondo la legge del 24 marzo 200012 sul personale federale.
 
 Art. 4
 
+ai rapporti di lavoro secondo la legge del 24 marzo 200016 sul personale federale.
 Rapporto con il diritto cantonale
 
 La presente legge non preclude ai Cantoni l’adozione di disposizioni più favorevoli
@@ -192,21 +190,20 @@ veicoli
 secondo l’articolo 3 lettere a, c e d, chi è svantaggiato ai sensi dell’articolo 2 capoverso 3 può:
 a.
 
+12
+13
+14
+15
+16
+
 nella procedura di autorizzazione di costruzione, chiedere all’autorità competente che si rinunci allo svantaggio;
 
-b.
-
-al termine della procedura di autorizzazione di costruzione, far valere eccezionalmente nella giurisdizione civile un diritto all’eliminazione, se l’assenza dei provvedimenti stabiliti per legge non era ravvisabile nella procedura
-di autorizzazione di costruzione.
-
-2 In caso di infrastruttura o di veicolo dei trasporti pubblici secondo l’articolo 3 let-
-
-tera b, chi è svantaggiato ai sensi dell’articolo 2 capoverso 3 può chiedere all’au-
-
-11
-12
-
+Nuovo testo giusta il n. 1 dell’all. alla LF del 26 set. 2016, in vigore dal 1° lug. 2016
+(RU 2016 2131; FF 2013 2131).
+RS 742.101
 RS 745.1
+Nuovo testo giusta il n. 3 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in
+vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
 RS 172.220.1
 
 3
@@ -215,15 +212,22 @@ RS 172.220.1
 
 Diritti fondamentali
 
-torità competente di ordinare che l’impresa concessionaria elimini lo svantaggio o vi
-rinunci.13
+b.
+
+al termine della procedura di autorizzazione di costruzione, far valere eccezionalmente nella giurisdizione civile un diritto all’eliminazione, se l’assenza dei provvedimenti stabiliti per legge non era ravvisabile nella procedura
+di autorizzazione di costruzione.
+
+2 In caso di infrastruttura o di veicolo dei trasporti pubblici secondo l’articolo 3 let-
+
+tera b, chi è svantaggiato ai sensi dell’articolo 2 capoverso 3 può chiedere all’autorità competente di ordinare che l’impresa concessionaria elimini lo svantaggio o vi
+rinunci.17
 Art. 8
 
 Diritti soggettivi in materia di prestazioni
 
 1 Chi è svantaggiato ai sensi dell’articolo 2 capoverso 4 a causa di un’impresa con-
 
-cessionaria o di un ente pubblico può chiedere al giudice o all’autorità amministrativa di ordinare che il fornitore della prestazione elimini lo svantaggio o vi rinunci.14
+cessionaria o di un ente pubblico può chiedere al giudice o all’autorità amministrativa di ordinare che il fornitore della prestazione elimini lo svantaggio o vi rinunci.18
 2 Chi è svantaggiato ai sensi dell’articolo 2 capoverso 5 a causa di un ente pubblico
 
 può chiedere al giudice o all’autorità amministrativa di ordinare che l’ente pubblico
@@ -244,12 +248,10 @@ un gran numero di disabili.
 2 Il Consiglio federale designa le organizzazioni autorizzate a ricorrere.
 3 Il diritto di ricorso comprende:
 
-13
-14
-15
-16
 17
 18
+19
+20
 
 4
 
@@ -266,31 +268,28 @@ c.
 
 la facoltà di ricorrere contro le decisioni di approvazione dei piani, come
 pure di ammissione o di omologazione dei veicoli, prese dalle autorità federali in virtù:
-1. dell’articolo 13 capoverso 1 della legge del 19 dicembre 195815 sulla
+1. dell’articolo 13 capoverso 1 della legge del 19 dicembre 195819 sulla
 circolazione stradale,
-2. degli articoli 18 e 18w della legge federale del 20 dicembre 195716 sulle
+2. degli articoli 18 e 18w della legge federale del 20 dicembre 195720 sulle
 ferrovie,
-3. degli articoli 11 e 13 della legge federale del 29 marzo 195017 sulle
-imprese filoviarie,
-4. dell’articolo 8 della legge federale del 3 ottobre 197518 sulla navigazione interna,
-
 Nuovo testo giusta il n. I 1 della LF del 16 mar. 2012 sulla seconda fase della Riforma
 delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
 Nuovo testo giusta il n. I 1 della LF del 16 mar. 2012 sulla seconda fase della Riforma
 delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
 RS 741.01
 RS 742.101
-RS 744.21
-RS 747.201
 
 151.3
 
 L sui disabili
 
-5.
+3.
 
-dell’articolo 37 della legge federale del 21 dicembre 194819 sulla navigazione aerea;
-6.20 dell’articolo 9 della legge del 23 giugno 200621 sugli impianti a fune;
+degli articoli 11 e 13 della legge federale del 29 marzo 195021 sulle
+imprese filoviarie,
+4. dell’articolo 8 della legge federale del 3 ottobre 197522 sulla navigazione interna,
+5. dell’articolo 37 della legge federale del 21 dicembre 194823 sulla navigazione aerea;
+6.24 dell’articolo 9 della legge del 23 giugno 200625 sugli impianti a fune;
 
 d.
 
@@ -298,8 +297,8 @@ la facoltà di ricorrere contro le decisioni delle autorità federali sul rilasc
 concessioni in virtù:
 1. degli articoli 28 e 30 della legge federale del 21 dicembre 1948 sulla
 navigazione aerea,
-2. dell’articolo 14 della legge federale del 30 aprile 199722 sulle telecomunicazioni,
-3. dell’articolo 10 della legge federale del 21 giugno 199123 sulla radiotelevisione.
+2. dell’articolo 14 della legge federale del 30 aprile 199726 sulle telecomunicazioni,
+3. dell’articolo 10 della legge federale del 21 giugno 199127 sulla radiotelevisione.
 
 4 L’autorità comunica le decisioni ai sensi del capoverso 3 lettere c e d che possono
 
@@ -321,28 +320,32 @@ Gratuità della procedura
 modo temerario o con leggerezza.
 3 Le spese di procedura dinanzi al Tribunale federale sono disciplinate dalla legge
 
-federale del 17 giugno 200524 sul Tribunale federale.25
+federale del 17 giugno 200528 sul Tribunale federale.29
 
-19
-20
 21
 22
 23
-
 24
 25
+26
+27
 
+28
+29
+
+RS 744.21
+RS 747.201
 RS 748.0
 Nuovo testo giusta il n. I 1 della LF del 16 mar. 2012 sulla seconda fase della Riforma
 delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
 RS 743.01
 RS 784.10
 [RU 1992 601, 1993 3354, 1997 2187 all. n. 4, 2000 1891 n. VIII 2, 2001 2790 all. n. 2,
-2002 1904 art. 36 n. 2, 2004 297 n. I 3 1633 n. I 9 4929 art. 21 n. 3, 2006 1039 art. 2. RU
-2007 737 art. 107. cpv. 1]. Vedi ora la LF del 24 mar. 2006 sulla radiotelevisione (RS
-784.40).
+2002 1904 art. 36 n. 2, 2004 297 n. I 3 1633 n. I 9 4929 art. 21 n. 3, 2006 1039 art. 2.
+RU 2007 737 art. 107. cpv. 1]. Vedi ora la LF del 24 mar. 2006 sulla radiotelevisione
+(RS 784.40).
 RS 173.110
-Nuovo testo giusta il n. 5 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+Nuovo testo giusta il n. 5 dell’all. alla legge del 17 giu. 2005 sul Tribunale amministrativo
 federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 
 5
@@ -392,7 +395,7 @@ trasporti pubblici (art. 22); tiene pure conto delle modalità d’esecuzione de
 dalla Confederazione per il versamento di aiuti finanziari (art. 23 cpv. 3) e dei conseguenti piani d’esercizio e d’investimento elaborati dalle imprese di trasporti pubblici.
 3 Se non ordina l’eliminazione dello svantaggio giusta l’articolo 11 capoverso 1, il
 
-giudice o l’autorità amministrativa obbliga l’impresa concessionaria o l’ente pubblico a offrire un’adeguata soluzione alternativa.26
+giudice o l’autorità amministrativa obbliga l’impresa concessionaria o l’ente pubblico a offrire un’adeguata soluzione alternativa.30
 
 Sezione 4: Disposizioni speciali concernenti la Confederazione
 Art. 13
@@ -403,7 +406,7 @@ Provvedimenti nel settore del personale
 
 disposizione per garantire ai disabili pari opportunità. Adotta i provvedimenti necessari all’attuazione della legge in tutti i rapporti di lavoro e a tutti i livelli, in particolare in occasione dell’assunzione di personale.
 
-26
+30
 
 6
 
@@ -415,7 +418,7 @@ delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 
 L sui disabili
 
 2 Il capoverso 1 si applica ai datori di lavoro ai sensi dell’articolo 3 della legge del
-24 marzo 200027 sul personale federale.
+24 marzo 200031 sul personale federale.
 
 Art. 14
 
@@ -455,7 +458,7 @@ Prescrizioni sulle norme tecniche
 1 Al fine di assicurare ai disabili una rete di trasporti pubblici adeguata alle loro
 
 esigenze, il Consiglio federale emana per le imprese concessionarie prescrizioni
-relative alla concezione:28
+relative alla concezione:32
 a.
 
 delle stazioni ferroviarie, delle fermate e degli aeroporti;
@@ -476,8 +479,8 @@ dei disabili nelle costruzioni e negli impianti costruiti o sussidiati dalla Con
 zione della tecnica. Il Consiglio federale può dichiarare vincolanti norme tecniche o
 altre regole stabilite da organizzazioni private.
 
-27
-28
+31
+32
 
 RS 172.220.1
 Nuovo testo giusta il n. I 1 della LF del 16 mar. 2012 sulla seconda fase della Riforma
@@ -643,10 +646,10 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2004
-Le cifre 2 e 3 dell’allegato entrano in vigore il 1° gennaio 200529
+Data dell’entrata in vigore:33 1° gennaio 2004
+Le cifre 2 e 3 dell’allegato entrano in vigore il 1° gennaio 2005
 
-29
+33
 
 10
 
@@ -659,9 +662,10 @@ Allegato
 (art. 21)
 
 Modifica del diritto vigente
-…30
+Le seguenti leggi sono modificate come segue:
+…34
 
-30
+34
 
 Le mod. possono essere consultate alla RU 2003 4487.
 
