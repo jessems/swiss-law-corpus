@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.31"
 title: "Lehrpersonalgesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/130377/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/130382/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23168"
 format: "pdf"
 ---
@@ -28,6 +28,9 @@ und 4, 8 Abs. 3, 11 b, 18, 19, 21 Abs. 1, 23 Abs. 3, 25–27.20
 3 §§ 24, 24 a und 24 b gelten auch für weitere Lehrpersonen, die
 eine Lehrtätigkeit im Rahmen der Volksschulgesetzgebung ausüben.18
 4 §§ 24 a und 24 b gelten für alle Lehrpersonen mit einem Lehrdiplom, das zu einer Lehrtätigkeit im Rahmen der Volksschulgesetzgebung berechtigt.18
+§ 1 a.27 Die Gemeinden und die für das Bildungswesen zuständige Bearbeitung
+Direktion bearbeiten Personendaten, einschliesslich besonderer Per- von Personensonendaten, soweit es für die Begründung, Durchführung und Beendi- daten
+gung eines Arbeitsverhältnisses gemäss §§ 1 und 25 notwendig ist.
 § 2. Enthält dieses Gesetz keine ausdrückliche Regelung, richtet Verhältnis zum
 sich das Arbeitsverhältnis der Lehrpersonen, einschliesslich der beruf- Personalgesetz
 lichen Vorsorge, nach den für das übrige Staatspersonal anwendbaren
@@ -37,10 +40,7 @@ Schulpflegen aufgrund der Schülerzahlen, eines pro Schulstufe festgelegten Basi
 in Vollzeiteinheiten zu. Die Verteilung ist so vorzunehmen, dass der
 kantonale Schülerdurchschnitt pro Vollzeiteinheit auf der Kindergartenstufe höchstens 17,5 Schülerinnen und Schüler beträgt, auf der Primarstufe höchstens 15,9 Schülerinnen und Schüler und auf der Sekundarstufe höchstens 14,9 Schülerinnen und Schüler. Änderungen der
 Strukturen der Volksschule und der Lektionentafel werden bei der
-Festlegung der Zahl der Vollzeiteinheiten berücksichtigt. Die Direktion kann besondere Verhältnisse einer Schulgemeinde berücksichtigen.
-Die Verordnung regelt die Zuteilungsberechnung.26
-
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 1
 
@@ -48,6 +48,8 @@ Die Verordnung regelt die Zuteilungsberechnung.26
 
 Lehrpersonalgesetz (LPG)
 
+Festlegung der Zahl der Vollzeiteinheiten berücksichtigt. Die Direktion kann besondere Verhältnisse einer Schulgemeinde berücksichtigen.
+Die Verordnung regelt die Zuteilungsberechnung.26
 2 Die Schulpflegen legen in einem Stellenplan die Aufteilung der
 Vollzeiteinheiten auf die Abteilungen und Klassen fest.
 3 Bei geänderten Verhältnissen kann die Anzahl der Vollzeiteinheiten während des Jahres auf Antrag oder nach Anhören der Schulpflege
@@ -55,7 +57,6 @@ angepasst werden.
 4 Die Direktion teilt den Schulpflegen aufgrund der Anzahl der
 Lehrerstellen die zusätzlichen Vollzeiteinheiten für die Schulleitungen
 zu.20
-
 § 4.16
 Anstellungsverhältnis
 
@@ -86,7 +87,6 @@ Unterrichtsbefähigung erwirbt.
 4 Stellt die für das Bildungswesen zuständige Direktion fest, dass
 der Bedarf an Lehrpersonen nicht gedeckt werden kann, kann sie die
 Schulpflegen ermächtigen, für längstens ein Jahr Lehrpersonen anzustellen, die nicht über die Zulassung zum Schuldienst verfügen.
-
 2
 
 Lehrpersonalgesetz (LPG)
@@ -123,7 +123,7 @@ Einschreiten
 person aufheben. Vorbehalten bleibt § 10 Abs. 1.
 2 Sie ist befugt, an Stelle der Schulpflegen11 zu handeln, wenn diese
 ihre Pflichten beim Vollzug dieses Gesetzes nicht erfüllen.
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 3
 
@@ -220,7 +220,7 @@ der Schulleitung
 1. Allgemeines
 Weiterbildungsveranstaltungen der ganzen Gemeinde, die Schulleitung
 die Teilnahme an schulinternen Anlässen, Konventen und Weiterbildungsveranstaltungen für obligatorisch erklären.
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 5
 
@@ -303,7 +303,7 @@ Direktion die Vikarinnen und Vikare ab.
 3 Es werden nach Möglichkeit Vikarinnen und Vikare eingesetzt,
 die gemäss den gesetzlichen Bestimmungen über die Lehrerbildung
 zum Schuldienst zugelassen sind.
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 7
 
@@ -406,7 +406,7 @@ an der Volksschule vom 6. Februar 2012 (OS 68, 517; ABl 2011, 665). In Kraft
 seit 1. Januar 2014.
 2
 
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 9
 
@@ -432,5 +432,8 @@ an der Volksschule vom 6. Februar 2012 (OS 68, 517; ABl 2011, 665). In Kraft
 seit 1. August 2015.
 26 Fassung gemäss G vom 30. Juni 2014 (OS 70, 314; ABl 2013-06-07). In Kraft
 seit 1. Januar 2016.
+27 Eingefügt durch G über die Anpassung der Gesetzgebung im Bereich der Bildungsdirektion an das Gesetz über die Information und den Datenschutz vom
+24. August 2015 (OS 71, 9; ABl 2014-11-14). In Kraft seit 1. Januar 2017 (OS
+71, 463; ABl 2016-10-14).
 
 10
