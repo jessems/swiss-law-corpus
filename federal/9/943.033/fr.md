@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/680"
 title: "Ordonnance du 23 septembre 2011 sur l'acte authentique électronique (OAAE)"
 short: "OAAE"
 lang: "fr"
-version: "2012-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/680/20121101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-680-20121101-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/680/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-680-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,12 @@ sur l’acte authentique électronique
 943.033
 
 (OAAE)
-du 23 septembre 2011 (Etat le 1er novembre 2012)
+du 23 septembre 2011 (Etat le 1er janvier 2017)
 
 Le Conseil fédéral suisse,
 vu l’art. 55a, al. 4, du titre final du code civil1,
-vu les art. 7, al. 3, et 8, al. 2, de la loi du 19 décembre 2003 sur la signature
-électronique (SCSE)2,
+vu les art. 7, al. 4, et 9, al. 4, de la loi du 18 mars 2016 sur la signature électronique
+(SCSE)2,3
 arrête:
 
 Section 1
@@ -71,15 +71,14 @@ a.
 elle établit le document électronique dans les cas prévus aux art. 10, 11 et
 13;
 
-b.
-
-elle enregistre le document dans un format électronique reconnu;
-
 RO 2011 4779
 1
 RS 210
 2
 RS 943.03
+3
+Nouvelle teneur selon le ch. II 11 de l’O du 23 nov. 2016, en vigueur depuis le
+1er janv. 2017 (RO 2016 4667).
 
 1
 
@@ -87,16 +86,18 @@ RS 943.03
 
 Exercice du commerce
 
+b.
+
+elle enregistre le document dans un format électronique reconnu;
+
 c.
 
 elle munit le document enregistré de la confirmation exigée pour l’acte en
 question (formule de confirmation);
 
-d.
-
-elle signe le document au moyen d’une signature électronique qualifiée reposant sur un certificat qualifié d’un fournisseur reconnu de services de certification au sens de la SCSE, en l’accompagnant de la preuve qu’elle a le
-droit de dresser des actes authentiques ainsi que d’un timbre horodateur reconnu.
-
+d.4 elle signe le document au moyen d’une signature électronique qualifiée avec
+horodatage électronique qualifié au sens de l’art. 2, let. e et j, SCSE, en
+l’accompagnant de la preuve qu’elle a le droit de dresser des actes authentiques.
 2 La preuve du droit de dresser des actes authentiques est apportée au moyen d’une
 
 confirmation d’admission séparée obtenue en ligne pour chaque acte authentique
@@ -113,16 +114,16 @@ ainsi que l’abréviation du canton d’admission à l’exercice de cette char
 
 c.
 
-la référence à l’inscription au registre.3
+la référence à l’inscription au registre.5
 
 3 Le Département fédéral de justice et police (DFJP) fixe les formats électroniques
 
 reconnus dans une ordonnance et règle les exigences techniques et en matière
-d’organisation.4
+d’organisation.6
 Art. 4
 
-Devoir de diligence des personnes habilitées à dresser
-des actes authentiques
+Devoir de diligence des personnes habilitées à dresser des
+actes authentiques
 
 1 La personne habilitée à dresser des actes authentiques prend toutes les mesures
 
@@ -142,17 +143,20 @@ valents à ceux dressés sur un support papier.
 
 duit la possibilité de communiquer et de conduire des transactions par voie électronique.
 
-3
 4
+5
+6
 
 2
 
+Nouvelle teneur selon le ch. II 11 de l’O du 23 nov. 2016, en vigueur depuis le
+1er janv. 2017 (RO 2016 4667).
 Nouvelle teneur selon le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1er nov. 2012
 (RO 2012 5433).
 Nouvelle teneur selon le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1er nov. 2012
 (RO 2012 5433).
 
-Acte authentique électronique
+Acte authentique électronique. O
 
 Art. 6
 
@@ -197,7 +201,7 @@ Contenu du registre
 
 registre avec les données suivantes:
 
-5
+7
 
 a.
 
@@ -215,8 +219,9 @@ ainsi que l’abréviation du canton d’admission à l’exercice de cette char
 
 d.
 
-le numéro d’identification des entreprises (IDE) en application de la loi fédérale du 18 juin 2010 sur le numéro d’identification des entreprises5 et, le cas
-échéant, le numéro cantonal utilisé par la personne habilitée à dresser des actes authentiques;
+le numéro d’identification des entreprises (IDE) en application de la loi fédérale du 18 juin 2010 sur le numéro d’identification des entreprises7 et, le cas
+échéant, le numéro cantonal utilisé par la personne habilitée à dresser des
+actes authentiques;
 
 e.
 
@@ -298,7 +303,7 @@ ment ou dans son intégralité sur un support papier.
 
 4
 
-Acte authentique électronique
+Acte authentique électronique. O
 
 943.033
 
@@ -323,11 +328,7 @@ c.
 la validité et la qualité de la signature, y compris, le cas échéant, les qualités
 spécifiques ayant une portée juridique;
 
-d.
-
-le moment de la signature en indiquant si le document est muni d’un timbre
-horodateur reconnu.
-
+d.8 le moment de la signature en indiquant si le document est muni d’un horodatage électronique qualifié au sens de l’art. 2, let. j, SCSE.
 4 Elle date et signe le tirage imprimé muni de la formule de confirmation prévue par
 
 le droit cantonal.
@@ -337,8 +338,8 @@ produits dans un format non reconnu. Dans ce cas, elle atteste exclusivement ce
 qu’elle est en mesure de percevoir comme étant fiable.
 Art. 13
 
-Légalisation électronique d’une signature autographe
-sur un document sur papier
+Légalisation électronique d’une signature autographe sur un
+document sur papier
 
 1 En cas de légalisation électronique d’une signature autographe sur un document sur
 
@@ -366,6 +367,9 @@ Légalisation électronique d’une signature électronique
 
 litée à dresser des actes authentiques joint au document électronique la formule de
 confirmation que la signature électronique:
+
+8
+
 a.
 
 a été apposée en sa présence par le signataire, ou
@@ -375,9 +379,8 @@ b.
 a été reconnue par le signataire comme étant une signature électronique qu’il
 a lui-même apposée.
 
-2 Elle date et signe le document muni de cette formule de confirmation conformé-
-
-ment à l’art. 3, al. 1.
+Nouvelle teneur selon le ch. II 11 de l’O du 23 nov. 2016, en vigueur depuis le
+1er janv. 2017 (RO 2016 4667).
 
 5
 
@@ -385,14 +388,18 @@ ment à l’art. 3, al. 1.
 
 Exercice du commerce
 
+2 Elle date et signe le document muni de cette formule de confirmation conformé-
+
+ment à l’art. 3, al. 1.
+
 Section 4
 
-Dispositions finales6
+Dispositions finales9
 
-Art. 14a7
+Art. 14a10
 
-Disposition transitoire relative à la modification
-du 21 septembre 2012
+Disposition transitoire relative à la modification du
+21 septembre 2012
 
 Jusqu’à la mise à disposition du registre prévue à l’art. 7, le DFJP peut édicter des
 dispositions sur les moyens permettant d’apporter la preuve du droit de dresser des
@@ -400,13 +407,13 @@ actes authentiques sans obtention en ligne de la confirmation d’admission pré
 l’art. 3, al. 2. Ces dispositions sont valables jusqu’au 31 décembre 2013 au plus tard.
 Art. 15
 
-Entrée en vigueur8
+Entrée en vigueur11
 
 La présente ordonnance entre en vigueur le 1er janvier 2012.
 
-6
-7
-8
+9
+10
+11
 
 6
 
@@ -414,5 +421,5 @@ Nouvelle teneur selon le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1
 (RO 2012 5433).
 Introduit par le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1er nov. 2012
 (RO 2012 5433).
-Introduit par le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012
-5433).
+Introduit par le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1er nov. 2012
+(RO 2012 5433).
