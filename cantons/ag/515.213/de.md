@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "515.213"
 title: "Verordnung über die Schutzdienstleistung und Kontrollführung des Zivilschutzes im Kanton Aargau"
 lang: "de"
-version: "2007-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/515.213/versions/734/show_as_json"
+version: "2017-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/515.213/versions/2315/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1265"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>über die Schutzdienstleistung und Kontrollführung des Zivilschut
 
 (KV-ZS AG)
 
-Vom 22.11.2006 (Stand 01.01.2007)
+Vom 22.11.2006 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf § 22 Abs. 2 des Gesetzes über den Bevölkerungsschutz und den Zivilschutz im Kanton Aargau (Bevölkerungs- und Zivilschutzgesetz Aargau, BZG-AG) vom 4. Juli 2006[^1] und § 2 des Dekrets über die durch den Staat zu beziehenden Gebühren[^2],
+gestützt auf die §§ 22 Abs. 2, 23 Abs. 4 und 24 Abs. 6 des Gesetzes über den Bevölkerungsschutz und den Zivilschutz im Kanton Aargau (Bevölkerungsschutz- und Zivilschutzgesetz Aargau, BZG-AG) vom 4. Juli 2006[^1] und § 2 des Dekrets über die durch den Staat zu beziehenden Gebühren[^2], \*
 
 beschliesst:
 
@@ -29,21 +29,21 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung regelt die Erhebung und die Verwaltung der Daten im Kontrollwesen des Zivilschutzes und legt das Verfahren und die Einsichtsberechtigung fest.
 
-<sup>2</sup> In der Erstkontrolle werden die Daten der in der Gemeinde wohnhaften Schutzdienstpflichtigen verwaltet.
+<sup>2</sup> … \*
 
-<sup>3</sup> In der Zweitkontrolle werden die weiteren Daten von überörtlich zugeteilten Schutzdienstpflichtigen verwaltet.
+<sup>3</sup> … \*
 
-###### § 2 Zuständigkeit
-
-<sup>1</sup> Die Erstkontrolle obliegt der Zivilschutzstelle (ZSSt) des in der Region für den Zivilschutz zuständigen Organ.
-
-<sup>2</sup> Die Zweitkontrolle obliegt der ZSSt jener Zivilschutzorganisation (ZSO), der ein Schutzdienstpflichtiger zugeteilt ist.
+###### § 2 \* …
 
 ###### § 3 Datenverwaltung
 
-<sup>1</sup> Die Bestandteile der Kontrollführung über die Schutzdienstpflichtigen umfassen die Zivilschutzkontrolle, inklusive Zweitkontrolle, das Dienstbüchlein sowie die Meldung der Daten der Schutzdienstpflichtigen an die Abteilung Militär und Bevölkerungsschutz (AMB).
+<sup>1</sup> Die Bestandteile der Kontrollführung über die Schutzdienstpflichtigen umfassen die Zivilschutzkontrolle, das Dienstbüchlein sowie die Meldung der Daten der Schutzdienstpflichtigen an die Abteilung Militär und Bevölkerungsschutz (AMB). \*
 
-<sup>2</sup> Die Kontrollen werden mit elektronischer Datenverarbeitung geführt. Die Zivilschutzstellen können in das Zentrale-Zivilschutz-Informationssystem des Zivilschutzes eingebunden werden. Die Kostenanteile für den Betrieb, die Wartung und den Unterhalt werden in speziellen Nutzungsverträgen geregelt.
+<sup>2</sup> Die Kontrollführung sowie weitere Zivilschutzaufgaben werden in der Zentralen Datenbank Zivilschutz sowie im PISA-ZS erfasst. Die Kostenanteile für Lizenz- und Wartungskosten, Erweiterungen, Softwareanpassungen, den Betrieb und den Unterhalt werden durch die AMB und die ZSO im Verhältnis der Nutzung getragen und in Nutzungsverträgen geregelt. \*
+
+<sup>3</sup> Für die Belange der Zentralen Datenbank Zivilschutz wird eine paritätische Arbeitsgruppe aus je drei Vertretenden der ZSO und der AMB gebildet. Der Aargauische Zivilschutzverband bestimmt die Mitglieder der ZSO in der Arbeitsgruppe. Der Vorsitz liegt bei der AMB. \*
+
+<sup>4</sup> Die Arbeitsgruppe erarbeitet eine Vereinbarung mit allen Rechten und Pflichten. \*
 
 # 2. Kontrollführung
 
@@ -53,22 +53,22 @@ beschliesst:
 
 <sup>2</sup> Als Kriterien für die Bewilligung der freiwilligen Schutzdienstleistung gelten:
 
-- a) die Antragstellenden reichen via die ZSO, in welcher der freiwillige Schutzdienst geleistet werden soll, und mit Einverständnis des Arbeitgebers ein schriftliches Gesuch ein,
-- b) nach Feststellung der Tauglichkeit und der Einteilung in eine der drei Grundfunktionen haben die Schutzdienstpflichtigen die ordentliche Grundausbildung zu absolvieren. Über Ausnahmen entscheidet die AMB,
+- a) \* die Antragstellenden reichen das Antragsformular bei derjenigen ZSO ein, in welcher der freiwillige Schutzdienst geleistet werden soll. Das Einverständnis der Arbeitgebenden ist schriftlich zu bestätigen,
+- b) \* nach Feststellung der Tauglichkeit und der Einteilung in eine der Grundfunktionen haben die Schutzdienstpflichtigen die ordentliche Grundausbildung zu absolvieren. Über Ausnahmen entscheidet die AMB,
 - c) die minimale Schutzdienstleistung ist auf drei Jahre festgesetzt. Eine kürzere Schutzdienstleistung kann nur auf begründetes Gesuch hin von der AMB bewilligt werden,
-- d) aus wichtigen Gründen und auf Gesuch hin können die freiwillig Schutzdienstleistenden vorzeitig aus dem Schutzdienst entlassen werden. Ausnahmen, welche eine vorzeitige Entlassung begründen sind:
+- d) \* aus wichtigen Gründen und auf schriftliches Gesuch hin, können die freiwillig Schutzdienstleistenden vorzeitig aus dem Schutzdienst entlassen werden. Ausnahmen, welche eine vorzeitige Entlassung begründen sind:
   -  Betreuungsaufgaben wie namentlich Geburt,
   -  gesundheitliche Probleme wie namentlich Unfall, Krankheit,
   -  strafrechtliches Verfahren oder Verurteilung,
   -  nicht zivilschutzkonformes Verhalten.
-- e) die freiwillige Schutzdienstleistung kann bis zum Ende des 65. Altersjahres geleistet werden,
-- f) die freiwillig Schutzdienstleistenden werden mit der persönlichen Zivilschutz-Bekleidung ausgerüstet. Dies erfolgt in der Regel aus den Reservebeständen der ZSO oder werden gegen Verrechnung von der AMB abgegeben.
+- e) \* …
+- f) \* die freiwillig Schutzdienstleistenden werden mit der persönlichen Zivilschutz-Bekleidung ausgerüstet. Diese wird gegen Verrechnung von der AMB abgegeben. Über Ausnahmen von der Kostenpflicht entscheidet, auf Gesuch der ZSO, die AMB.
 
 <sup>3</sup> Als Kriterien für die Bewilligung der vorzeitigen Entlassung gelten:
 
-- a) für die vorzeitige Entlassung von Angehörigen der Partnerorganisationen
-  -  die Person übt eine Tätigkeit aus, die für die Erfüllung der Leistungsaufträge bei Katastrophen und Notlagen unentbehrlich ist und nicht anderweitig erfüllt werden kann,
-  -  die ZSO ist mit einer vorzeitigen Entlassung einverstanden ist,
+- a) \* für die vorzeitige Entlassung von Angehörigen der Partnerorganisationen:
+  -  die Person übt eine Tätigkeit aus, die für die Erfüllung der Leistungsaufträge bei Grossereignissen, Katastrophen und Notlagen unentbehrlich ist und nicht anderweitig erfüllt werden kann,
+  -  die ZSO ist mit einer vorzeitigen Entlassung einverstanden,
   -  die Lehre, die Probezeit oder eine funktionsbezogene Ausbildung ist abgeschlossen.
 - b) eine Wiedereinteilung in den Zivilschutz ist der AMB zu beantragen. Es besteht jedoch kein Anspruch auf Schutzdienstleistung,
 - c) bei einem Wohnortwechsel in einen anderen Kanton entfällt die Bewilligung automatisch,
@@ -87,9 +87,22 @@ beschliesst:
 <sup>5</sup> Als Kriterien für die Bewilligung der Zuteilung in die Personalreserve gelten:
 
 - a) vor dem 30. Altersjahr dürfen Schutzdienstpflichtige grundsätzlich nicht der Personalreserve zugeteilt werden. Über Ausnahmen entscheidet die AMB,
-- b) in die Personalreserve zugeteilte Schutzdienstpflichtige ohne Ausbildung dürfen in der Regel nicht für Einsätze bei Katastrophen und Notlagen, bei Instandstellungsarbeiten und zu Gunsten der Gemeindschaft aufgeboten werden. Über Ausnahmen entscheidet die AMB,
-- c) Schutzdienstpflichtige, welche vor dem 1. Januar 2004 in den Zivilschutz eingeteilt wurden und keinen Einführungskurs nach altem Recht absolviert, jedoch bereits Wiederholungskurse von mindestens einer Woche geleistet haben, können zu Einsätzen bei Katastrophen und Notlagen, bei Instandstellungsarbeiten und zu Gunsten der Gemeinschaft aufgeboten werden,
+- b) \* in die Personalreserve zugeteilte Schutzdienstpflichtige ohne Ausbildung dürfen nicht für Einsätze bei Grossereignissen, Katastrophen und Notlagen, bei Instandstellungsarbeiten und zu Einsätzen zu Gunsten der Gemeinschaft aufgeboten werden. Über Ausnahmen entscheidet die AMB,
+- c) \* …
 - d) vor der Zuteilung in die Personalreserve ist abzuklären, ob eine regionale oder ausserkantonale Zuteilung möglich ist oder ob eine vorzeitige Entlassung aus der Schutzdienstpflicht möglich ist.
+
+<sup>6</sup> Die Zuteilung in eine ZSO erfolgt nach folgenden Kriterien: \*
+
+- a) die vom Rekrutierungszentrum ausgehobenen Schutzdienstpflichtigen werden der AMB gemeldet,
+- b) die AMB teilt die Schutzdienstpflichtigen der Wohnsitz-ZSO zu, sofern der Bedarf ausgewiesen ist,
+- c) die überzähligen Schutzdienstpflichtigen werden der Personalreserve zugeteilt. Die AMB entscheidet auf Gesuch der ZSO über eine überörtliche Zuteilung,
+- d) in einer Funktion nicht benötigte Schutzdienstpflichtige können auf Antrag der ZSO einer anderen Funktion zugeteilt werden. Ist kein Bedarf vorhanden, teilt die AMB Schutzdienstpflichtige in die Personalreserve ein.
+
+<sup>7</sup> Der Ausschluss oder dessen Aufhebung erfolgt nach folgenden Kriterien: \*
+
+- a) die ZSO reicht den Antrag für den Ausschluss eines Schutzdienstpflichtigen aus dem Schutzdienst der AMB zur Prüfung und zum Entscheid ein,
+- b) mit dem Antragsformular sind die entsprechenden Dokumente gemäss Vorgaben der AMB einzureichen,
+- c) erfüllt ein Schutzdienstpflichtiger die Kriterien gemäss Art. 3 Abs. 3 der Verordnung über den Zivilschutz (Zivilschutzverordnung, ZSV)[^3] und besteht ein Bedarf bei der ZSO, kann er auf Antrag der ZSO wieder in den Schutzdienst eingeteilt werden. Die AMB entscheidet über die Wiedereinteilung.
 
 ###### § 5 Ärztliche Beurteilungen
 
@@ -97,19 +110,7 @@ beschliesst:
 
 <sup>2</sup> Die Kosten der Beurteilung der Dienstfähigkeit im Zusammenhang mit einem Dienstanlass durch Vertrauensärztinnen und Vertrauensärzte sowie der von diesen veranlassten fachärztlichen Untersuchungen trägt je nach Antrag die ZSO am Wohnort des Schutzdienstpflichtigen oder der Schutzdienstpflichtige selber.
 
-###### § 6 Auskunftspflicht der Einwohnerkontrollen
-
-<sup>1</sup> Die Einwohnerkontrollen stellen der ZSSt die folgenden Personendaten zur Verfügung:
-
-- a) die notwendigen Daten aller Schutzdienstpflichtigen ab Anfang Jahr, in dem das 20. Altersjahr vollendet wird und bis Ende Jahr, in dem das 40. Altersjahr vollendet wird,
-- b) die Änderung der Wohnadresse innerhalb der Gemeinde,
-- c) der Zu- und Wegzug,
-- d) die Änderung der Personalien,
-- e) die Abmeldung ins Ausland,
-- f) die Rückmeldung aus dem Ausland,
-- g) den Todesfall,
-- h) die von Strafgericht wegen Verbrechen oder Vergehen verurteilten Personen zwischen dem 20. und 40. Altersjahr,
-- i) die eingebürgerten Personen, welche das 31. Altersjahr noch nicht erreicht haben.
+###### § 6 \* …
 
 ###### § 7 Bekanntgabe von Daten
 
@@ -117,9 +118,9 @@ beschliesst:
 
 - a) Zivilschutzkommando,
 - b) Regionales Führungsorgan,
-- c) Militärsektion.
+- c) \* Kreiskommando der AMB.
 
-<sup>2</sup> Die ZSSt melden der AMB jährlich bis spätestens 31. März die im Vorjahr geleisteten Zivilschutzdiensttage der im Kanton Aargau wohnhaften, schutzdienstpflichtigen Personen vom 20. bis und mit dem Jahr, in dem das 30. Altersjahr vollendet wird.
+<sup>2</sup> … \*
 
 ###### § 8 Dienstbüchlein
 
@@ -127,14 +128,14 @@ beschliesst:
 
 <sup>2</sup> Für Schutzdienstpflichtige, die militärisch meldepflichtig sind, erstellt das Kreiskommando bei einem Verlust oder Beschädigung des Dienstbüchleins ein allfälliges Duplikat. Für nicht militärisch Meldepflichtige erstellt die ZSSt ein Duplikat.
 
-<sup>3</sup> Der Inhaber des Dienstbüchleins hat bei einem Verlust oder einer Beschädigung dies spätestens 14 Tage nach deren Feststellung der Militärsektion beziehungsweise der ZSSt zu melden.
+<sup>3</sup> Die Inhaber eines Dienstbüchleins haben dessen Verlust oder Beschädigung spätestens 14 Tage nach der Feststellung dem Kreiskommando der AMB oder der ZSSt zu melden. \*
 
 <sup>4</sup> Für die Erstellung eines Duplikates wird eine Gebühr von Fr. 200.– erhoben.
 
-<sup>5</sup> Zur Erfüllung ihrer Aufgaben dürfen das Dienstbüchlein einverlangen, darin Einsicht nehmen oder sich daraus Daten bekannt geben lassen
+<sup>5</sup> Zur Erfüllung ihrer Aufgaben dürfen das Dienstbüchlein einverlangen, darin Einsicht nehmen oder sich daraus Daten bekannt geben lassen: \*
 
 - a) die ZSSt,
-- b) die Militärsektionen,
+- b) \* das Kreiskommando der AMB,
 - c) die AMB,
 - d) das Zivilschutzkommando,
 - e) die Behörden und Dritte, die gestützt auf die Zivilschutzgesetzgebung Einträge vornehmen, Meldungen erstatten oder Eingaben machen müssen.
@@ -147,22 +148,9 @@ beschliesst:
 
 <sup>9</sup> Sind bei Verstorbenen keine Angehörigen bekannt, wird das Dienstbüchlein von der für den letzten Wohnort zuständigen ZSSt während eines Jahres vom Todestag an gerechnet aufbewahrt und anschliessend vernichtet.
 
-###### § 9 Daten der Zivilschutzkontrolle
+###### § 9 \* …
 
-<sup>1</sup> Die ZSSt der bisherigen Wohngemeinde meldet der ZSSt der neuen Wohngemeinde den Wegzug von Schutzdienstpflichtigen. Bei überörtlich eingeteilten Schutzdienstpflichtigen erfolgt die Meldung auch an die für die Zweitkontrolle zuständige ZSSt.
-
-<sup>2</sup> Die für die Zweitkontrolle zuständigen ZSSt melden der ZSSt der Wohngemeinde die
-
-- a) Entscheide der Vertrauensärztinnen und –ärzte über die Dienstfähigkeit,
-- b) Entscheide der Untersuchungskommission (UCR) beziehungsweise des Militärärztlichen Dienstes,
-- c) Funktion und deren Änderungen,
-- d) soldberechtigten Diensttage.
-
-###### § 10 Informationssystem
-
-<sup>1</sup> Das Zentrale-Zivilschutz-Informationssystem (ZEZIS) wird von der AMB betrieben. Das ZEZIS kann auch den ZSSt zur Verfügung gestellt werden.
-
-<sup>2</sup> Die Nutzung und die Kostentragung werden in einer Vereinbarung zwischen dem Kanton und den ZSO festgelegt.
+###### § 10 \* …
 
 # 3. Schlussbestimmungen
 
@@ -189,12 +177,69 @@ Dr. Grünenfelder
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 22.11.2006 | 01.01.2007 | Erlass | Erstfassung | 2006 S. 288 |
+| 19.10.2016 | 01.01.2017 | Ingress | geändert | 2016/7-21 |
+| 19.10.2016 | 01.01.2017 | § 1 Abs. 2 | aufgehoben | 2016/7-21 |
+| 19.10.2016 | 01.01.2017 | § 1 Abs. 3 | aufgehoben | 2016/7-21 |
+| 19.10.2016 | 01.01.2017 | § 2 | aufgehoben | 2016/7-21 |
+| 19.10.2016 | 01.01.2017 | § 3 Abs. 1 | geändert | 2016/7-21 |
+| 19.10.2016 | 01.01.2017 | § 3 Abs. 2 | geändert | 2016/7-21 |
+| 19.10.2016 | 01.01.2017 | § 3 Abs. 3 | eingefügt | 2016/7-21 |
+| 19.10.2016 | 01.01.2017 | § 3 Abs. 4 | eingefügt | 2016/7-21 |
+| 19.10.2016 | 01.01.2017 | § 4 Abs. 2, lit. a) | geändert | 2016/7-21 |
+| 19.10.2016 | 01.01.2017 | § 4 Abs. 2, lit. b) | geändert | 2016/7-21 |
+| 19.10.2016 | 01.01.2017 | § 4 Abs. 2, lit. d) | geändert | 2016/7-21 |
+| 19.10.2016 | 01.01.2017 | § 4 Abs. 2, lit. e) | aufgehoben | 2016/7-21 |
+| 19.10.2016 | 01.01.2017 | § 4 Abs. 2, lit. f) | geändert | 2016/7-21 |
+| 19.10.2016 | 01.01.2017 | § 4 Abs. 3, lit. a) | geändert | 2016/7-21 |
+| 19.10.2016 | 01.01.2017 | § 4 Abs. 3, lit. a), 1. | geändert | 2016/7-21 |
+| 19.10.2016 | 01.01.2017 | § 4 Abs. 3, lit. a), 2. | geändert | 2016/7-21 |
+| 19.10.2016 | 01.01.2017 | § 4 Abs. 5, lit. b) | geändert | 2016/7-21 |
+| 19.10.2016 | 01.01.2017 | § 4 Abs. 5, lit. c) | aufgehoben | 2016/7-21 |
+| 19.10.2016 | 01.01.2017 | § 4 Abs. 6 | eingefügt | 2016/7-21 |
+| 19.10.2016 | 01.01.2017 | § 4 Abs. 7 | eingefügt | 2016/7-21 |
+| 19.10.2016 | 01.01.2017 | § 6 | aufgehoben | 2016/7-21 |
+| 19.10.2016 | 01.01.2017 | § 7 Abs. 1, lit. c) | geändert | 2016/7-21 |
+| 19.10.2016 | 01.01.2017 | § 7 Abs. 2 | aufgehoben | 2016/7-21 |
+| 19.10.2016 | 01.01.2017 | § 8 Abs. 3 | geändert | 2016/7-21 |
+| 19.10.2016 | 01.01.2017 | § 8 Abs. 5 | geändert | 2016/7-21 |
+| 19.10.2016 | 01.01.2017 | § 8 Abs. 5, lit. b) | geändert | 2016/7-21 |
+| 19.10.2016 | 01.01.2017 | § 9 | aufgehoben | 2016/7-21 |
+| 19.10.2016 | 01.01.2017 | § 10 | aufgehoben | 2016/7-21 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 22.11.2006 | 01.01.2007 | Erstfassung | 2006 S. 288 |
+| Ingress | 19.10.2016 | 01.01.2017 | geändert | 2016/7-21 |
+| § 1 Abs. 2 | 19.10.2016 | 01.01.2017 | aufgehoben | 2016/7-21 |
+| § 1 Abs. 3 | 19.10.2016 | 01.01.2017 | aufgehoben | 2016/7-21 |
+| § 2 | 19.10.2016 | 01.01.2017 | aufgehoben | 2016/7-21 |
+| § 3 Abs. 1 | 19.10.2016 | 01.01.2017 | geändert | 2016/7-21 |
+| § 3 Abs. 2 | 19.10.2016 | 01.01.2017 | geändert | 2016/7-21 |
+| § 3 Abs. 3 | 19.10.2016 | 01.01.2017 | eingefügt | 2016/7-21 |
+| § 3 Abs. 4 | 19.10.2016 | 01.01.2017 | eingefügt | 2016/7-21 |
+| § 4 Abs. 2, lit. a) | 19.10.2016 | 01.01.2017 | geändert | 2016/7-21 |
+| § 4 Abs. 2, lit. b) | 19.10.2016 | 01.01.2017 | geändert | 2016/7-21 |
+| § 4 Abs. 2, lit. d) | 19.10.2016 | 01.01.2017 | geändert | 2016/7-21 |
+| § 4 Abs. 2, lit. e) | 19.10.2016 | 01.01.2017 | aufgehoben | 2016/7-21 |
+| § 4 Abs. 2, lit. f) | 19.10.2016 | 01.01.2017 | geändert | 2016/7-21 |
+| § 4 Abs. 3, lit. a) | 19.10.2016 | 01.01.2017 | geändert | 2016/7-21 |
+| § 4 Abs. 3, lit. a), 1. | 19.10.2016 | 01.01.2017 | geändert | 2016/7-21 |
+| § 4 Abs. 3, lit. a), 2. | 19.10.2016 | 01.01.2017 | geändert | 2016/7-21 |
+| § 4 Abs. 5, lit. b) | 19.10.2016 | 01.01.2017 | geändert | 2016/7-21 |
+| § 4 Abs. 5, lit. c) | 19.10.2016 | 01.01.2017 | aufgehoben | 2016/7-21 |
+| § 4 Abs. 6 | 19.10.2016 | 01.01.2017 | eingefügt | 2016/7-21 |
+| § 4 Abs. 7 | 19.10.2016 | 01.01.2017 | eingefügt | 2016/7-21 |
+| § 6 | 19.10.2016 | 01.01.2017 | aufgehoben | 2016/7-21 |
+| § 7 Abs. 1, lit. c) | 19.10.2016 | 01.01.2017 | geändert | 2016/7-21 |
+| § 7 Abs. 2 | 19.10.2016 | 01.01.2017 | aufgehoben | 2016/7-21 |
+| § 8 Abs. 3 | 19.10.2016 | 01.01.2017 | geändert | 2016/7-21 |
+| § 8 Abs. 5 | 19.10.2016 | 01.01.2017 | geändert | 2016/7-21 |
+| § 8 Abs. 5, lit. b) | 19.10.2016 | 01.01.2017 | geändert | 2016/7-21 |
+| § 9 | 19.10.2016 | 01.01.2017 | aufgehoben | 2016/7-21 |
+| § 10 | 19.10.2016 | 01.01.2017 | aufgehoben | 2016/7-21 |
 
 [^1]: SAR 515.200
 [^2]: SAR 661.110
+[^3]: SR 520.11
