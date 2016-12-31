@@ -4,8 +4,8 @@ sr: "818.101.126"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/892"
 title: "Verordnung des EDI vom 1. Dezember 2015 über die Meldung von Beobachtungen übertragbarer Krankheiten des Menschen (VMüK)"
 lang: "de"
-version: "2016-03-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/892/20160305/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-892-20160305-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/892/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-892-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des EDI
 über die Meldung von Beobachtungen übertragbarer
 Krankheiten des Menschen
-vom 1. Dezember 2015 (Stand am 5. März 2016)
+vom 1. Dezember 2015 (Stand am 1. Januar 2017)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf Artikel 19 der Epidemienverordnung vom 29. April 20151 (EpV),
@@ -392,9 +392,6 @@ Angaben zur meldepflichtigen Beobachtung
 –
 –
 
-Angaben zur betroffenen
-Person
-
 Diagnose und Manifestation
 Anzahl betroffener Personen
 veranlasste Labordiagnostik
@@ -404,7 +401,8 @@ Massnahmen
 Name und Adresse der Institution, falls eine solche betroffen
 ist.
 
-Bereinigt gemäss Ziff. I der V des EDI vom 1. März 2016, in Kraft seit 5. März 2016 (AS 2016 667).
+Angaben zur betroffenen
+Person
 
 Meldung
 zusätzlich
@@ -419,6 +417,9 @@ Nein
 die im Einzelfall nicht
 oder nicht innert
 24 Stunden meldepflichtig sind.
+
+Bereinigt gemäss Ziff. I der V des EDI vom 1. März 2016 (AS 2016 667) und Ziff. II der V des EDI vom 19. Okt. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 3841).
 
 818.101.126
 
@@ -1111,8 +1112,7 @@ Geschlecht, Staatsangehörigkeit
 
 Nein
 
-18 Haemophilus influenzaeErkrankung,
-invasive
+18 Haemophilus influenzaeErkrankung, invasive
 
 Positiver laboranalytischer
 Befund*
@@ -1124,15 +1124,12 @@ Befund*
 –
 –
 –
-–
 
 Diagnose und Manifestation
 veranlasste Labordiagnostik
 Verlauf
-Exposition
 Impfstatus
 Risikoverhalten oder Risikofaktoren
-– Massnahmen
 
 – Initialen des Vorund Nachnamens,
 Wohnort
@@ -2448,6 +2445,10 @@ Nein
 
 Bemerkungen
 
+Proben von Schwangeren
+sind an das vom BAG
+bezeichnete Referenzzentrum zu senden.
+
 818.101.126
 
 Meldung von Beobachtungen übertragbarer Krankheiten des Menschen. V des EDI
@@ -2603,8 +2604,6 @@ Angaben zur betroffenen Person
 Weiterleitung von
 Proben
 
-Bemerkungen
-
 1 Häufung eines laboranalytischen Befundes
 
 Befunde, die das zu
@@ -2627,15 +2626,13 @@ Material, Methode
 – Geburtsdatum, Geschlecht
 
 Proben sind nach
-Rücksprache mit
-dem BAG an ein
-Referenzzentrum
-weiterzuleiten.
-
-* gilt auch für
+* Gilt auch für
+Aufforderung
 Befunde, die im
+durch das BAG an
 Einzelfall nicht
-oder nicht innert 24 Stunden
+das Referenzzentoder nicht inrum weiterzuleiten.
+nert 24 Stunden
 zu melden sind.
 
 2 Aussergewöhnlicher
@@ -2648,19 +2645,17 @@ der Massnahmen
 – Untersuchung:
 zum Schutz der
 Material, Methoöffentlichen Gesundde
-heit erfordern könnte*.
+heit erfordern könnte.*
 
 – Vorname, Name und Adresse; gegebenenfalls Aufenthaltsort
 – Geburtsdatum, Geschlecht
 
 Proben sind nach
-Rücksprache mit
-dem BAG an ein
-Referenzzentrum
-weiterzuleiten.
-
-* Je nach Krankheitserreger
-sind die erforderlichen Verpackungs- und
+* Je nach KrankAufforderung
+heitserreger
+durch das BAG an
+sind die erfordas Referenzzentderlichen Verrum weiterzuleiten.
+packungs- und
 Versandbestimmungen zu
 beachten.
 
@@ -2668,7 +2663,10 @@ beachten.
 
 29
 
-Bereinigt gemäss Ziff. I der V des EDI vom 1. März 2016, in Kraft seit 5. März 2016 (AS 2016 667).
+Bemerkungen
+
+Bereinigt gemäss Ziff. I der V des EDI vom 1. März 2016 (AS 2016 667) und Ziff. II der V des EDI vom 19. Okt. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 3841).
 
 818.101.126
 
@@ -2717,9 +2715,14 @@ Spezies
 – Untersuchung:
 Material, Methode
 
-– Initialen des Vor–und
+– Initialen des Vor- und
 Nachnamens, Wohnort
 – Geburtsdatum, Geschlecht
+
+Proben sind nach
+Aufforderung
+durch das BAG an
+das Referenzzentrum weiterzuleiten.
 
 5 Campylobacter spp.
 
@@ -2736,6 +2739,11 @@ Material, Methode
 – Initialen des Vor- und
 Nachnamens, Wohnort
 – Geburtsdatum, Geschlecht
+
+Isolate sind nach
+Aufforderung
+durch das BAG an
+das Referenzzentrum weiterzuleiten.
 
 30
 
@@ -2845,10 +2853,9 @@ Proben
 Bemerkungen
 
 Proben sind nach
-Rücksprache mit
-dem BAG an ein
-Referenzzentrum
-weiterzuleiten.
+Aufforderung
+durch das BAG an
+das Referenzzentrum weiterzuleiten.
 * Zu melden sind
 lediglich Resultate aus Proben
 des Genitaltrakts.
@@ -2913,6 +2920,14 @@ Material, Methode
 Nachnamens, Wohnort
 – Geburtsdatum, Geschlecht
 
+Proben sind nach
+* Zu melden sind
+Aufforderung
+lediglich akute
+durch das BAG an
+Infektionen.
+das Referenzzentrum weiterzuleiten.
+
 12 Dengue-Virus
 
 Positiver Befund
@@ -2924,10 +2939,13 @@ Interpretation
 – Untersuchung:
 Material, Methode
 
-– Vorname, Name, und
-Adresse; gegebenenfalls
-Aufenthaltsort
+– Vorname, Name und Adresse; gegebenenfalls Aufenthaltsort
 – Geburtsdatum, Geschlecht
+
+Proben sind nach
+Aufforderung
+durch das BAG an
+das Referenzzentrum weiterzuleiten.
 
 13 Ebola-Virus
 
@@ -2939,6 +2957,9 @@ Interpretation
 – Untersuchung:
 Material, Methode
 
+– Vorname, Name und Adresse; gegebenenfalls Aufenthaltsort
+– Geburtsdatum, Geschlecht
+
 10 Corynebacterium
 Positiver Befund*
 diphtheriae und andere
@@ -2947,9 +2968,6 @@ toxinbildende Corynebakterien
 C. pseudotuberculosis)
 
 32
-
-– Vorname, Name und Adresse; gegebenenfalls Aufenthaltsort
-– Geburtsdatum, Geschlecht
 
 Weiterleitung von
 Proben
@@ -2960,15 +2978,6 @@ Bemerkungen
 Abklärungen
 zum Immunstatus.
 
-* Zu melden sind
-lediglich akute
-Infektionen.
-
-Proben sind nach
-Rücksprache mit
-dem BAG an ein
-Referenzzentrum
-weiterzuleiten.
 * Proben sind
 ausschliesslich
 durch das vom
@@ -3009,6 +3018,12 @@ haltsort
 – Geburtsdatum, Geschlecht
 Material, Methode
 
+Ausgewählte
+Proben sind nach
+Aufforderung
+durch das BAG an
+das Referenzzentrum weiterzuleiten.
+
 15 Francisella tularensis
 
 Positiver Befund
@@ -3024,6 +3039,11 @@ Material, Methode
 Nachnamens, Wohnort
 – Geburtsdatum, Geschlecht
 
+Proben sind nach
+Aufforderung
+durch das BAG an
+das Referenzzentrum weiterzuleiten.
+
 16 Gelbfieber-Virus
 
 Positiver Befund
@@ -3037,6 +3057,10 @@ Material, Methode
 
 – Vorname, Name und Adresse; gegebenenfalls Aufenthaltsort
 – Geburtsdatum, Geschlecht
+
+Proben sind an das
+vom BAG bezeichnete Referenzzentrum
+weiterzuleiten.
 
 Negativer Befund
 
@@ -3066,13 +3090,6 @@ analysieren.
 
 – Vorname, Name und Adresse; gegebenenfalls Aufenthaltsort
 – Geburtsdatum, Geschlecht
-Proben sind an das
-vom BAG bezeichnete Referenzzentrum
-weiterzuleiten.
-
-Proben sind an das
-vom BAG bezeichnete Referenzzentrum
-weiterzuleiten.
 
 818.101.126
 
@@ -3360,10 +3377,8 @@ Material, Methode
 – Vorname, Name und Adresse; gegebenenfalls Aufenthaltsort
 – Geburtsdatum, Geschlecht
 
-Sofern Kulturen
-angesetzt wurden,
-sind Isolate davon
-an das vom BAG
+Isolate sind an
+das vom BAG
 bezeichnete Referenzzentrum
 weiterzuleiten.
 
@@ -3444,22 +3459,12 @@ Material, Methode
 – Vorname, Name und Adresse; gegebenenfalls Aufenthaltsort
 – Geburtsdatum, Geschlecht
 
-Negativer Befund
+Negativer Befund*
+bei PCR-Analyse
 
 24 Stunden
 
 – Resultat mit
-Interpretation:
-– Untersuchung:
-Material, Methode
-
-– Vorname, Name und Adresse; gegebenenfalls Aufenthaltsort
-– Geburtsdatum, Geschlecht
-
-Positiver Befund
-
-2 Stunden, – Resultat mit
-telefonisch
 Interpretation
 – Untersuchung:
 Material, Methode
@@ -3468,8 +3473,6 @@ Material, Methode
 – Geburtsdatum, Geschlecht
 
 30 Masernvirus
-
-31 MERS-Coronavirus
 
 37
 
@@ -3502,33 +3505,27 @@ an ein vom BAG
 bezeichnetes Labor
 gesendet werden.
 
-Proben sind an das
-vom BAG bezeichnete Referenzzentrum
-weiterzuleiten.
-
 818.101.126
 
 Krankheitsbekämpfung
 
 Beobachtung
 
+Meldekriterien
+
+Meldefrist
+
+Angaben zum laboranalytischen Befund
+
 Angaben zur betroffenen Person
 
 Weiterleitung von
 Proben
 
-2 Stunden, – Resultat mit
-telefonisch
-Interpretation
-– Untersuchung:
-Material, Methode
+Bemerkungen
 
-– Vorname, Name und Adresse; gegebenenfalls Aufenthaltsort
-– Geburtsdatum, Geschlecht
-
-Proben sind an das
-vom BAG bezeichnete Referenzzentrum
-weiterzuleiten.
+32 Mycobacterium
+tuberculosis-Komplex
 
 Positiver Befund*
 
@@ -3549,34 +3546,6 @@ sind Proben an das
 vom BAG bezeichnete Referenzzentrum
 weiterzuleiten.
 
-33 Neisseria gonorrhoeae Positiver Befund
-
-1 Woche
-
-– Resultat mit
-Interpretation
-– Untersuchung:
-Material, Methode
-
-– Initialen des Vor- und
-Nachnamens, Wohnort
-– Geburtsdatum, Geschlecht
-
-32 Mycobacterium
-tuberculosis-Komplex
-
-38
-
-Meldekriterien
-
-Meldefrist
-
-Negativer Befund
-
-Angaben zum laboranalytischen Befund
-
-Bemerkungen
-
 * Mikroskopie
 oder molekularbiologischer
 Direktnachweis
@@ -3593,6 +3562,21 @@ der erweiterten
 Resistenzprüfung
 ebenfalls zu
 melden.
+
+33 Neisseria gonorrhoeae Positiver Befund
+
+1 Woche
+
+– Resultat mit
+Interpretation
+– Untersuchung:
+Material, Methode
+
+– Initialen des Vor- und
+Nachnamens, Wohnort
+– Geburtsdatum, Geschlecht
+
+38
 
 818.101.126
 
@@ -3840,6 +3824,10 @@ angehörenden
 Isolate sind an das
 vom BAG bezeichnete Referenzzentrum
 weiterzuleiten.
+Isolate des Serotyps Entertidis sind
+nach Aufforderung
+durch das BAG an
+das Referenzzentrum weiterzuleiten.
 
 42 Streptococcus pneumoniae
 
@@ -3887,22 +3875,7 @@ Proben sind an das
 vom BAG bezeichnete Referenzzentrum
 weiterzuleiten.
 
-Positiver Befund
-
-24 Stunden
-
-– Vorname, Name und Adresse; gegebenenfalls Aufenthaltsort
-– Geburtsdatum, Geschlecht
-
-44 Shigella spp.
-
 41
-
-– Resultat mit
-Interpretation:
-Spezies
-– Untersuchung:
-Material, Methode
 
 Isolate sind an das
 vom BAG bezeichnete Referenzzentrum
@@ -3927,6 +3900,29 @@ Meldefrist
 Angaben zum laboranalytischen Befund
 
 Angaben zur betroffenen Person
+
+Weiterleitung von
+Proben
+
+44 Shigella spp.
+
+Positiver Befund
+
+24 Stunden
+
+– Resultat mit
+Interpretation:
+Spezies
+– Untersuchung:
+Material, Methode
+
+– Vorname, Name und Adresse; gegebenenfalls Aufenthaltsort
+– Geburtsdatum, Geschlecht
+
+Isolate sind nach
+Aufforderung
+durch das BAG an
+das Referenzzentrum weiterzuleiten.
 
 45 Treponema pallidum
 
@@ -3995,33 +3991,12 @@ Material, Methode
 Nachnamens, Wohnort
 – Geburtsdatum, Geschlecht
 
-Proben sind nach
-Rücksprache mit
-dem BAG an ein
-Referenzzentrum
-weiterzuleiten.
-
-49 Yersinia pestis
-
-Positiver Befund
-
-2 Stunden, – Resultat mit
-telefonisch
-Interpretation
-– Untersuchung:
-Material, Methode
-
-– Vorname, Name und Adresse; gegebenenfalls Aufenthaltsort
-– Geburtsdatum, Geschlecht
-
-Proben sind an das
-vom BAG bezeichnete Referenzzentrum
+Proben sind an
+das vom BAG
+bezeichnete Referenzzentrum
 weiterzuleiten.
 
 42
-
-Weiterleitung von
-Proben
 
 Bemerkungen
 
@@ -4040,15 +4015,9 @@ Meldekriterien
 
 Meldefrist
 
-Negativer Befund
+49 Yersinia pestis
 
-50 Zeckenenzephalitisvirus
-
-51 Zika-Virus
-
-43
-
-Angaben zum laboranalytischen Befund
+Positiver Befund
 
 Angaben zur betroffenen Person
 
@@ -4068,6 +4037,23 @@ Proben sind an das
 vom BAG bezeichnete Referenzzentrum
 weiterzuleiten.
 
+Negativer Befund
+
+2 Stunden, – Resultat mit
+telefonisch
+Interpretation
+– Untersuchung:
+Material, Methode
+
+– Vorname, Name und Adresse; gegebenenfalls Aufenthaltsort
+– Geburtsdatum, Geschlecht
+
+Proben sind an das
+vom BAG bezeichnete Referenzzentrum
+weiterzuleiten.
+
+50 Zeckenenzephalitisvirus
+
 Positiver Befund*
 
 1 Woche
@@ -4081,7 +4067,9 @@ Material, Methode
 Nachnamens, Wohnort
 – Geburtsdatum, Geschlecht
 
-Positiver Befund*
+51 Zika-Virus
+
+Positiver Befund
 
 24 Stunden
 
@@ -4093,6 +4081,10 @@ Material, Methode
 – Vorname, Name und Adresse; gegebenenfalls Aufenthaltsort
 – Geburtsdatum, Geschlecht
 
+43
+
+Angaben zum laboranalytischen Befund
+
 Bemerkungen
 
 * Nicht melden:
@@ -4100,13 +4092,12 @@ Abklärungen
 zum Immunstatus.
 Proben von
 Schwangeren sind
-nach Rücksprache
-mit dem BAG an
-ein Referenzzentrum weiterzuleiten.
-
-* Nicht melden:
-offensichtliche
-Kreuzreaktionen.
+an das Referenzzentrum weiterzuleiten.
+Proben anderer
+Verdachtsfälle sind
+nach Aufforderung
+durch das BAG an
+das Referenzzentrum weiterzuleiten.
 
 818.101.126
 
@@ -4142,11 +4133,9 @@ davon die Anzahl der positiven und negativen Befunde.
 
 HI-Virus
 
-Gesamttotal der Befunde eines Kalenderjahrs (nach Monat und
-unter Ausweisung der Anzahl reaktiver Tests), davon die Anzahl
-der bestätigten positiven Befunde.
-Statistik über diagnostische Tests (ohne Blutspende) und Tests im
-Rahmen der Blutspende getrennt aufführen.
+Gesamttotal aller durchgeführten Tests eines Kalenderjahrs,
+davon die Anzahl reaktiver Tests, davon die Anzahl der bestätigten positiven Befunde.
+Statistik nur über diagnostische Tests (ohne Blutspende) aufführen.
 
 Legionella spp.
 
@@ -4172,5 +4161,5 @@ Methode und Monat), davon die Anzahl der positiven Befunde.
 
 44
 
-Bereinigt gemäss Ziff. I der V des EDI vom 1. März 2016, in Kraft seit 5. März 2016 (AS
-2016 667).
+Bereinigt gemäss Ziff. I der V des EDI vom 1. März 2016 (AS 2016 667) und Ziff. II der
+V des EDI vom 19. Okt. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3841).
