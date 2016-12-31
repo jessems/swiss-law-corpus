@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "710.11"
 title: "Verordnung zum Baugesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/710.11/versions/1006/show_as_json"
+version: "2017-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/710.11/versions/1117/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12985"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Baugesetz
 
-vom 07.07.1994 (Stand 01.01.2016)
+vom 07.07.1994 (Stand 01.01.2017)
 
 Der Kantonsrat des Kantons Obwalden erlässt,
 
@@ -131,7 +131,7 @@ als Verordnung:
 
 ###### Art. 15 Änderungen
 
-<sup>1</sup> Für Änderungen des Quartierplanes gelten sinngemäss die Verfahrensvorschriften gemäss Art. 11 und folgende dieser Verordnung.
+<sup>1</sup> Die Genehmigung von Änderungen an vom Regierungsrat bereits genehmigten Quartierplänen, gegen welche keine Beschwerden erhoben wurden und durch den Regierungsrat zu entscheiden sind, erfolgt durch das zuständige Departement. Ansonsten gelten für Änderungen des Quartierplans sinngemäss die Verfahrensvorschriften gemäss Art. 11 und folgende dieser Verordnung. \*
 
 <sup>2</sup> Wird nur ein Teilbereich des ursprünglichen Quartierplanareals von einer Änderung erfasst, so können die davon betroffenen Grundeigentümer die Planänderung dem Gemeinderat einreichen.
 
@@ -418,7 +418,8 @@ geändert durch:
 
 - Nachtrag vom 14. April 2011 (OGS 2011, 27), in Kraft seit 1. Juni 2011 (OGS 2011, 32)
 - Geoinformationsgesetz vom 1. Juli 2011 (OGS 2011, 36) in Kraft seit 1. September 2011 (OGS 2011, 46)
-- Nachtrag zum Baugesetz (Umsetzung IVHB) vom 29. Januar 2015, Botschaft und Entwurf des Regierungsrats vom 11. Februar 2014, Kantonsratssitzungen vom 16. April 2014 und 29. Januar 2015 (22.14.02), Abstimmungserläuterungen zur Volksabstimmung vom 18. Oktober 2015 (OGS 2015, 49), Volksabstimmung vom 18. Oktober 2015 (OGS 2015, 51 und 55), in Kraft seit 1. Januar 2016 (OGS 2015, 55)
+- Nachtrag zum Baugesetz (Umsetzung IVHB) vom 29. Januar 2015, Botschaft und Entwurf des Regierungsrats vom 11. Februar 2014, Kantonsratssitzungen vom 16. April 2014 und 29. Januar 2015 (22.14.02), Abstimmungserläuterungen zur Volksabstimmung vom 18. Oktober 2015 (OGS 2015, 49), Volksabstimmung vom 18. Oktober 2015 (OGS 2015, 51 und 55), in Kraft seit 1. Januar 2016 (OGS 2015, 55),
+- das Gesetz über das Konsolidierungs- und Aufgabenüberprüfungspaket vom 19. Mai 2016 (OGS 2016, 35), Botschaft und Vorlage des Regierungsrats vom 15. Dezember 2015, Kantonsratssitzungen vom 14. April und 19. Mai 2016 (22.15.07), in Kraft seit 1. Januar 2017 (OGS 2016, 35 und 44)
 
 OGS 1995, 23
 
@@ -435,12 +436,14 @@ OGS 1995, 23
 | 01.07.2011 | 01.09.2011 | Art. 28 Abs. 1, a. | geändert | OGS 2011, 36 |
 | 29.01.2015 | 01.01.2016 | Art. 28 Abs. 1, b. | geändert | OGS 2015, 7 |
 | 29.01.2015 | 01.01.2016 | Art. 28 Abs. 1, d. | aufgehoben | OGS 2015, 7 |
+| 19.05.2016 | 01.01.2017 | Art. 15 Abs. 1 | geändert | OGS 2016, 35 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 07.07.1994 | 01.09.1994 | Erstfassung | OGS 1995, 23 |
+| Art. 15 Abs. 1 | 19.05.2016 | 01.01.2017 | geändert | OGS 2016, 35 |
 | Art. 25 Abs. 1, f. | 14.04.2011 | 01.06.2011 | geändert | OGS 2011, 27 |
 | Art. 25 Abs. 1, g. | 14.04.2011 | 01.06.2011 | eingefügt | OGS 2011, 27 |
 | Art. 25 Abs. 1, h. | 14.04.2011 | 01.06.2011 | geändert | OGS 2011, 27 |
