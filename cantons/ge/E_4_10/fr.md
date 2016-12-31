@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 10"
 title: "Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale"
 lang: "fr"
-version: "2016-05-01"
-source: "https://www.lexfind.ch/tolv/170226/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/170227/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30922"
 format: "pdf"
 ---
@@ -47,13 +47,19 @@ d) requérir l’internement lors de la levée d’une mesure thérapeutique ins
 e) requérir la prolongation du traitement ambulatoire (art. 63, al. 4, phr. 2, CP);
 f) requérir la prolongation du délai d’épreuve fixé lors de la libération conditionnelle de l’exécution de l’internement (art. 64a, al. 2, et 64c, al. 4, phr. 2, CP);
 g) requérir la réintégration de la personne libérée conditionnellement de l’exécution de l’internement (art. 64a, al. 3, et 64c, al. 4, phr. 2, CP);
-h) requérir la prolongation de l’assistance de probation, la prolongation des règles de conduite et le prononcé de nouvelles règles de conduite (art. 87, al. 3, CP).
-2 Le Ministère public est compétent pour présenter le rapport constatant l’inobservation, l’impossibilité d’exécuter ou la contingence de l’assistance de probation ou des règles de
-conduite (art. 95, al. 3, CP).
+h) requérir la prolongation de l’interdiction d’exercer une activité (art. 67, al. 6, phr. 2, CP); (11)
+i) requérir la prolongation de l’interdiction de contact et de l’interdiction géographique (art. 67b, al. 5, CP); (11)
+j) requérir l’extension, l’ajout ou le prononcé subséquent d’une interdiction d’exercer une activité, d’une interdiction de contact ou d’une interdiction géographique (art. 67d
+CP);(11)
+k) requérir la prolongation de l’assistance de probation, la prolongation des règles de conduite et le prononcé de nouvelles règles de conduite (art. 87, al. 3, CP). (11)
+2 Le Ministère public est compétent pour présenter le rapport constatant :
+a) l’inobservation d’une interdiction d’exercer une activité, d’une interdiction de contact ou d’une interdiction géographique, ainsi que l’inobservation, l’impossibilité d’exécuter ou
+l'absence de nécessité de maintenir l’assistance de probation dont ces interdictions sont assorties (art. 67c, al. 7, phr. 1, CP);
+b) l’inobservation de l’assistance de probation ou des règles de conduite, l’impossibilité d’exécuter ou l'absence de nécessité de maintenir l’assistance de probation ou les règles
+de conduite (art. 95, al. 3, CP).(11)
 Art. 3 Tribunal d’application des peines et des mesures
 Le Tribunal d’application des peines et des mesures est compétent pour statuer dans toutes les procédures postérieures au jugement, notamment pour :
-a) statuer sur la peine privative de liberté de substitution lorsque la peine pécuniaire ou l’amende ont été prononcées par une autorité administrative (art. 36, al. 2, et 106, al. 5,
-CP);
+a) (11)
 b) suspendre l’exécution de la peine privative de liberté de substitution et prolonger le délai de paiement, réduire le montant du jour-amende ou de l’amende ou ordonner un
 travail d’intérêt général (art. 36, al. 3 et 4, et 106, al. 5, CP);
 c) convertir le travail d’intérêt général en une peine pécuniaire ou en une peine privative de liberté (art. 39, al. 1, CP);
@@ -85,7 +91,13 @@ mesure thérapeutique institutionnelle (art. 64c, al. 1 à 3 et 5, CP);
 u) ordonner la libération conditionnelle de l’exécution de l’internement à vie (art. 64c, al. 4 et 5, CP);
 v) ordonner une mesure thérapeutique institutionnelle dont les conditions se réalisent avant ou pendant l’exécution de la peine privative de liberté ou de l’internement et prononcer
 la suspension de l’exécution du solde de la peine (art. 64b, al. 1, lettre b, et al. 2, et 65, al. 1, CP);
-w) lever l’interdiction d’exercer une profession et en limiter la durée ou le contenu (art. 67a, al. 3 à 5, CP);
+w) prolonger l’interdiction d’exercer une activité (art. 67, al. 6, phr. 2, CP); (11)
+wa) prolonger l’interdiction de contact et l’interdiction géographique (art. 67b, al. 5, CP); (11)
+wb) lever l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, ainsi qu’en limiter la durée ou le contenu (art. 67c, al. 4 à 6, CP); (11)
+wc) recevoir le rapport constatant l’inobservation d’une interdiction d’exercer une activité, d’une interdiction de contact ou d’une interdiction géographique, ainsi que
+l’inobservation, l’impossibilité d’exécuter ou l'absence de nécessité de maintenir l’assistance de probation dont ces interdictions sont assorties, puis lever l’assistance de probation
+ou en ordonner une nouvelle (art. 67c, al. 7, CP);(11)
+wd) étendre, ajouter ou prononcer subséquemment une interdiction d’exercer une activité, une interdiction de contact ou une interdiction géographique (art. 67d CP); (11)
 x) restituer au lésé et remettre au tiers les objets et les valeurs patrimoniales confisqués lorsque ces mesures n’ont pas été ordonnées dans le jugement, l’ordonnance pénale ou
 l’ordonnance de confiscation (art. 70, al. 4, phr. 2, CP);
 y) allouer au lésé le montant de la peine pécuniaire et de l’amende, les objets et les valeurs patrimoniales confisqués ou le produit de leur réalisation, les créances
@@ -93,6 +105,7 @@ compensatrices et le montant du cautionnement préventif lorsque ces mesures n�
 (art. 73, al. 3, CP);
 z) renoncer à faire exécuter la peine privative de liberté (art. 75, al. 6, CP);
 za) ordonner la libération conditionnelle de l’exécution de la peine privative de liberté, fixer le délai d’épreuve, ordonner une assistance de probation et imposer des règles de
+
 conduite (art. 86 et 87, al. 1 et 2, CP);
 zb) prolonger l’assistance de probation, prolonger les règles de conduite et en ordonner de nouvelles (art. 87, al. 3, CP);
 zc) ordonner l’interruption puis la reprise de l’exécution de la peine privative de liberté ou de la mesure entraînant une privation de liberté (art. 92 CP);
@@ -106,9 +119,10 @@ Art. 4 Commission d’évaluation de la dangerosité
 a) exprimer son point de vue sur la libération conditionnelle de l’exécution d’une mesure thérapeutique institutionnelle et sur la levée d’une telle mesure (art. 62d, al. 2, CP);
 b) exprimer son point de vue sur la libération conditionnelle de l’exécution d’un internement et sur la réalisation des conditions d’un traitement thérapeutique institutionnel (art.
 64b, al. 2, lettre c, CP);
-c) apprécier le caractère dangereux pour la collectivité du détenu qui a commis un crime visé à l’article 64, alinéa 1, CP, lorsque l’autorité d’exécution ne peut se prononcer d’une
-
-manière catégorique sur cette question (art. 75a, al. 1, et 90, al. 4bis, CP).
+c) s’agissant du placement dans un établissement ouvert ou de l’octroi d’allégements dans l’exécution, apprécier le caractère dangereux pour la collectivité du détenu qui a
+commis un crime visé à l’article 64, alinéa 1, CP, lorsque :
+1° l’autorité d’exécution ne peut se prononcer de manière catégorique sur cette question (art. 75a, al. 1, et art. 90, al. 4bis, CP), ou
+2° le Tribunal d’application des peines et des mesures le requiert (art. 75a, al. 1, lettre a, et art. 90, al. 4bis, CP). (11)
 2 La commission entend le condamné. Elle peut toutefois renoncer à son audition en motivant ce choix.
 3 La commission est composée :
 a) de 3 magistrats du Ministère public, désignés par le procureur général;
@@ -117,35 +131,42 @@ c) de 3 psychiatres, nommés par le Conseil d’Etat.
 4 Elle siège dans la composition d’un magistrat du Ministère public, d’un fonctionnaire rattaché à l’office cantonal de la détention (5) et d’un psychiatre.
 5 En cas d’empêchement ou de récusation de l’ensemble des commissaires titulaires issus du même corps, leur autorité de nomination désigne un suppléant.
 6 Siégeant en séance plénière, la commission adopte un règlement de fonctionnement. Ce dernier est publié au recueil systématique de la législation genevoise. (1)
-Art. 5 Département de la sécurité et de l’économie (8)
-1 Le département de la sécurité et de l’économie (8) est l’autorité d’exécution compétente pour :
+Art. 5 Département compétent (11)
+1 Le département compétent (ci-après : département) est l’autorité d’exécution compétente pour : (11)
 a) fixer au condamné un délai pour le paiement de la peine pécuniaire ou de l’amende, autoriser le paiement par acomptes, prolonger les délais octroyés, exiger le paiement
 immédiat, demander des sûretés et intenter la poursuite pour dettes (art. 35 et 106, al. 5, CP);
 b) fixer au condamné un délai pour l’accomplissement du travail d’intérêt général (art. 38 et 107, al. 2, CP);
 c) exprimer son point de vue en cas d’échec de la mise à l’épreuve consécutive à la libération conditionnelle de l’exécution d’une mesure thérapeutique institutionnelle (art. 62a,
 al. 1, CP);
-d) apprécier le caractère dangereux pour la collectivité du détenu qui a commis un crime visé à l’article 64, alinéa 1, CP, et, lorsqu’il ne peut se prononcer d’une manière
-catégorique sur cette question, saisir la commission visée à l’article 4 (art. 75a, al. 1, et 90, al. 4bis, CP).
-2 Le département de la sécurité et de l’économie (8) est compétent pour :
+d) s’agissant du placement dans un établissement ouvert ou de l’octroi d’allégements dans l’exécution, apprécier le caractère dangereux pour la collectivité du détenu qui a
+commis un crime visé à l’article 64, alinéa 1, CP, et, lorsqu’il ne peut se prononcer de manière catégorique sur cette question, saisir la commission visée à l’article 4 (art. 75a, al.
+1, et art. 90, al. 4bis, CP);(11)
+e) statuer sur la demande de la victime, de ses proches ou d'un tiers à être informés en matière d'exécution d'une peine ou d'une mesure (art. 92a CP). (11)
+2 Le département est compétent pour : (11)
 a) ordonner l’exécution de la peine privative de liberté de substitution (art. 36, al. 1 et 5, et 106, al. 5, CP);
 b) déterminer la nature et la forme du travail d’intérêt général, en fixer les conditions d’exécution et en arrêter les charges (art. 39, al. 1, et 375, al. 2, CP);
 c) prononcer l’avertissement à l’endroit du condamné qui n’exécute pas le travail d’intérêt général (art. 36, al. 5, 39, al. 1, et 107, al. 3, CP);
-d) prendre toutes les décisions relatives à l’exécution des peines privatives de liberté et des mesures entraînant une privation de liberté (art. 74 à 91 CP), à l’exclusion des
-décisions visées aux articles 75, alinéas 2 et 6, 75a, alinéa 1, et 86 à 89 CP;
-e) fournir l’assistance de probation et présenter les rapports y relatifs (art. 93 et 95, al. 1, CP);
-f) contrôler l’observation des règles de conduite et présenter les rapports y relatifs (art. 94 et 95, al. 1, CP), sous réserve de la désignation d’une autre autorité ou d’un tiers dans
-le jugement ou l’ordonnance pénale;
-g) faire exécuter les peines et les mesures (art. 372 CP);
-h) surveiller les associations privées chargées de l’assistance de probation (art. 376, al. 1, phr. 2, CP);
-i) exploiter les établissements publics d’exécution des peines et des mesures (art. 377, al. 1 et 3, CP);
-j) surveiller les établissements privés d’exécution des peines et des mesures (art. 379, al. 2, CP);
-k) fixer la participation du condamné aux frais d’exécution de la peine ou de la mesure qu’il subit (art. 380, al. 2, CP).
-3 Le département de la sécurité et de l’économie (8) assure le suivi administratif du dossier de toutes les personnes exécutant sous son autorité une peine privative de liberté ou une
-mesure.
+d) ordonner l’utilisation d’un appareil technique fixé à l’auteur pour exécuter l’interdiction de contact ou l’interdiction géographique (art. 67b, al. 3, CP); (11)
+e) prendre toutes les décisions relatives à l’exécution des peines privatives de liberté et des mesures entraînant une privation de liberté (art. 74 à 91 CP), à l’exclusion des
+décisions visées aux articles 75, alinéa 6, et 86 à 89 CP; (11)
+f) fournir l’assistance de probation et rédiger les rapports y relatifs (art. 93 et 95, al. 1, phr. 1, CP); (11)
+g) contrôler l’observation des règles de conduite et rédiger les rapports y relatifs (art. 94 et 95, al. 1, phr. 1, CP), sous réserve de la désignation d’une autre autorité ou d’un tiers
+dans le jugement ou l’ordonnance pénale;(11)
+h) contrôler l’exécution de l’interdiction d’exercer une activité, de l’interdiction de contact et de l’interdiction géographique, ainsi que rédiger les rapports y relatifs (art. 95, al. 1, phr.
+1, CP), sous réserve de la désignation d’une autre autorité ou d’un tiers dans le jugement ou l’ordonnance pénale;(11)
+i) faire exécuter les peines et les mesures (art. 372 CP); (11)
+j) surveiller les associations privées chargées de l’assistance de probation (art. 376, al. 1, phr. 2, CP); (11)
+k) exploiter les établissements publics d’exécution des peines et des mesures (art. 377, al. 1 et 3, CP); (11)
+l) surveiller les établissements privés d’exécution des peines et des mesures (art. 379, al. 2, CP); (11)
+m) fixer la participation du condamné aux frais d’exécution de la peine ou de la mesure qu’il subit (art. 380, al. 2, CP). (11)
+3 Le département assure le suivi administratif du dossier de toutes les personnes exécutant sous son autorité une peine privative de liberté ou une mesure. (11)
 4 D’office et par écrit, il transmet au Ministère public toutes les informations et pièces qui sont nécessaires à ce dernier pour requérir une décision du Tribunal d’application des peines et
 des mesures.
-5 Par voie de règlement, le Conseil d’Etat peut déléguer les compétences du département de la sécurité et de l’économie (8) à ses offices ou services, à l’exception de celles prévues à
-l’alinéa 1, lettre d.
+5 Par voie de règlement, le Conseil d’Etat peut déléguer les compétences du département à ses offices ou services. S’agissant de détenus ayant commis un crime visé à l’article 64,
+alinéa 1, CP, la délégation :
+a) de la compétence prévue à l’alinéa 1, lettre d;
+b) de la compétence pour statuer sur le placement dans un établissement d’exécution ouvert ou sur l’octroi d’allégements dans l’exécution,
+impose à l’autorité désignée d’obtenir l’approbation de l’entité administrative immédiatement supérieure. (11)
 6 Les dispositions concordataires en matière d’exécution des peines et des mesures demeurent réservées.
 Art. 5A (10) Devoir d’information
 Coopération
@@ -181,6 +202,7 @@ h) désigner les établissements privés d’exécution des peines et des mesure
 i) édicter par voie de règlement les dispositions précisant les modalités de participation des condamnés aux frais d’exécution des peines et des mesures (art. 380, al. 3, CP).
 2 Les dispositions concordataires en matière d’exécution des peines et des mesures demeurent réservées.
 Art. 7 Grand Conseil
+
 1 Le Grand Conseil exerce le droit de grâce (art. 381, lettre b, CP).
 2 Il peut déléguer ce droit à une commission formée dans son sein.
 
@@ -202,8 +224,9 @@ l'autorisation préalable du Grand Conseil (art. 7, al. 2, lettre b, CPP).
 2 Le Ministère public demande l'autorisation de poursuivre.
 3 La décision du Grand Conseil est prise à la majorité absolue et sur présentation d'un rapport de la commission législative, qui aura notamment entendu celui qui fait l'objet de la
 demande d'autorisation de poursuivre.
-
 4 Le Grand Conseil délibère à huis clos.
+
+Chapitre II Dispositions générales de procédure
 Art. 10A(4) Activités de la police, des agents de la police municipale et des membres du Corps des gardes-frontière
 En matière de procédure pénale, sont régies par le code de procédure pénale les activités (art. 15 CPP) :
 a) de la police, au sens de la loi sur la police, du 26 octobre 1957;
@@ -211,8 +234,6 @@ b) des agents de la police municipale, au sens et dans les limites de la loi sur
 auxiliaires des communes, du 20 février 2009;
 c) des membres du Corps des gardes-frontière, dans les limites posées par un accord liant à cet effet le Conseil d'Etat, le Ministère public et l'administration fédérale des
 douanes.
-
-Chapitre II Dispositions générales de procédure
 Art. 11 Autorités administratives compétentes en matière de contraventions
 1 Le service des contraventions est compétent pour poursuivre et juger les contraventions (art. 17, al. 1, CPP).
 2 Lorsque la loi désigne une autre autorité administrative (art. 17, al. 1, CPP), cette dernière est seule habilitée à poursuivre et juger les contraventions spécialement placées dans sa
@@ -224,6 +245,14 @@ CPP) ou d'ordonnance de classement (art. 357, al. 3, CPP).
 Art. 12 Jonction de procédures
 La jonction de plusieurs procédures pénales (art. 29 et 30 CPP) a pour effet de proroger la compétence en faveur de la juridiction de jugement habilitée à prononcer la sanction la plus
 grave.
+Art. 12A(11) Peine d’ensemble
+1 Le Tribunal pénal est compétent pour fixer une peine d’ensemble lorsque le condamné aurait dû faire l’objet d’une peine complémentaire (art. 34, al. 3, CPP).
+2 L’alinéa 1 s'applique par analogie lorsque des ordonnances pénales ou des jugements rendus dans le seul canton de Genève sont concernés.
+3 Le Tribunal pénal statue en tant que :
+a) Tribunal criminel lorsque la peine d’ensemble est une peine privative de liberté susceptible d’excéder 10 ans;
+b) Tribunal correctionnel lorsque la peine d’ensemble est une peine privative de liberté susceptible d’excéder 2 ans, mais sans dépasser 10 ans;
+c) Tribunal de police dans les autres cas.
+4 Le condamné saisit le Tribunal pénal au moyen d’une requête écrite.
 Art. 13 Langue de la procédure
 La langue de la procédure est le français (art. 67, al. 1, CPP).
 Art. 14 Chronique judiciaire
@@ -245,7 +274,7 @@ L’assistance de la partie plaignante et des autres participants à la procédu
 2000, sont habilités à représenter les parties devant les tribunaux (art. 127, al. 4, phr. 2, CPP).
 Art. 19 Assistance judiciaire pour les autres participants à la procédure
 1 La direction de la procédure est compétente pour accorder l’assistance judiciaire aux autres participants à la procédure.
-2 Les articles 136 à 138 et 379 à 397 CPP s’appliquent par analogie.
+2 Les articles 136 à 138 et 379 à 397 CPP s’appliquent à titre de droit cantonal supplétif. (11)
 Art. 20 Etablissement de la situation financière
 1 Sur délégation de la direction de la procédure, le service de l’assistance juridique établit la situation financière du prévenu (art. 132, al. 1, lettre b, CPP), de la partie plaignante (art.
 136, al. 1, lettre a, CPP) ou d’un autre participant à la procédure (art. 136, al. 1, lettre a, CPP, en relation avec l’art. 19) qui a demandé à bénéficier d’un défenseur d’office ou de
@@ -254,9 +283,9 @@ l’assistance judiciaire.
 
 Chapitre IV Moyens de preuve
 Art. 21 Auditions par le Ministère public
-1 A moins que le prévenu ou la partie plaignante ne s’y oppose, les collaborateurs scientifiques du Ministère public peuvent procéder à des auditions (art. 142, al. 1, phr. 2, CPP).
-2 Si le prévenu ou la partie plaignante manifestent leur opposition en cours d’audition, les déclarations recueillies antérieurement demeurent exploitables.
-3 Les collaborateurs scientifiques du Ministère public peuvent assister et participer aux auditions exécutées par les magistrats du Ministère public.
+
+1 Les collaborateurs scientifiques du Ministère public peuvent procéder à des auditions (art. 142, al. 1, phr. 2, CPP). (11)
+2 Les collaborateurs scientifiques du Ministère public peuvent assister et participer aux auditions exécutées par les magistrats du Ministère public. (11)
 Art. 22 Auditions par les autorités pénales compétentes en matière de contraventions
 A condition d'y avoir été habilités par leur département, les fonctionnaires du service des contraventions et des autres autorités administratives désignées par la loi pour poursuivre et
 juger les contraventions peuvent procéder à des auditions (art. 142, al. 1, phr. 2, CPP).
@@ -265,6 +294,7 @@ Tout fonctionnaire de police est habilité à entendre des témoins sur mandat d
 Art. 24 Protection de personnes en dehors de la procédure
 1 Lorsque des personnes doivent être protégées en dehors de la procédure pénale, le Ministère public prend les mesures rendues nécessaires par les circonstances (art. 156 CPP).
 2 A cet effet, il peut requérir l’intervention ou l’assistance d’autres services de l’Etat.
+3 La loi fédérale sur la protection extraprocédurale des témoins, du 23 décembre 2011, est réservée. (11)
 Art. 25 Experts officiels
 Revêtent la qualité d’experts officiels (art. 183, al. 2, CPP) :
 a) les spécialistes rattachés au Centre universitaire romand de médecine légale; (6)
@@ -284,9 +314,8 @@ Art. 26 Compétences de la police
 a) ordonner l’arrestation provisoire et la conduite au poste de police d’une personne soupçonnée, sur la base d’une enquête ou d’autres informations fiables, d’avoir commis un
 crime ou un délit (art. 217, al. 2, CPP);
 b) prolonger au-delà de 3 heures l’arrestation provisoire d’une personne appréhendée en flagrante contravention (art. 219, al. 5, CPP).
-3 Sans préjudice des règles de compétence internes à la police, le Conseil d'Etat peut réserver par règlement la décision ou la prise d'autres mesures de contrainte à des fonctionnaires
-de police titulaires d'un grade ou d'une fonction déterminés.
-
+3 Sans préjudice des règles de compétence internes à la police, le Conseil d’Etat peut réserver par règlement la compétence pour ordonner ou exécuter d’autres mesures de contrainte
+à des fonctionnaires de police titulaires d’un grade ou d’une fonction déterminés (art. 198, al. 2, CPP).(11)
 Art. 27 Récompense
 1 Le Ministère public peut offrir publiquement une récompense aux particuliers qui apportent une contribution déterminante aux recherches (art. 211, al. 2, CPP).
 2 Le montant maximal de la récompense et les modalités de son versement font l'objet d'un règlement du Conseil d'Etat.
@@ -299,7 +328,7 @@ Art. 29 Exécution de la détention
 Art. 30 Recours
 1 Les décisions et les mesures relatives à l’exécution de la détention provisoire ou de la détention pour des motifs de sûreté peuvent faire l’objet d’un recours auprès de la chambre
 pénale de recours de la Cour de justice (art. 235, al. 5, CPP).
-2 Les articles 379 à 397 CPP s’appliquent par analogie.
+2 Les articles 379 à 397 CPP s’appliquent à titre de droit cantonal supplétif. (11)
 Art. 31 Morts suspectes
 Sont soumis à l'obligation d'annoncer sur-le-champ à la police ou au Ministère public les cas de mort suspecte (art. 253, al. 4, CPP) :
 a) les médecins, en particulier le médecin qui a constaté le décès et le médecin traitant;
@@ -311,26 +340,33 @@ phr. 1, et 281, al. 4, CPP).
 
 Chapitre VI Procédure préliminaire
 Art. 33 Obligation de dénoncer
-Toute autorité, tout membre d’une autorité, tout fonctionnaire au sens de l’article 110, alinéa 3, du code pénal, et tout officier public acquérant, dans l’exercice de ses fonctions,
+1 Toute autorité, tout membre d’une autorité, tout fonctionnaire au sens de l’article 110, alinéa 3, du code pénal, et tout officier public acquérant, dans l’exercice de ses fonctions,
 connaissance d’un crime ou d’un délit poursuivi d’office est tenu d’en aviser sur-le-champ la police ou le Ministère public (art. 302, al. 2, CPP).
+2 Sont exceptées les personnes visées aux articles 168, 169 et 171 CPP, dans les limites définies par ces dispositions. L’article 31 est réservé. (11)
 Art. 34 Administration des preuves par le Ministère public
-1 A moins que le prévenu ou la partie plaignante ne s’y oppose, les collaborateurs scientifiques du Ministère public peuvent procéder à des actes d’instruction (art. 311, al. 1, phr. 2,
-CPP).
-2 L’opposition n’est recevable que si elle est manifestée avant le début de l’exécution de l’acte.
-3 Les collaborateurs scientifiques du Ministère public peuvent assister et participer à l’administration des preuves par les magistrats du Ministère public.
-Art. 34A(1) Médiation
-1 En lieu et place d’une conciliation (art. 316, al. 1, phr. 1, et al. 2, CPP), le Ministère public peut inviter le prévenu et le plaignant ou le lésé à engager une médiation au sens des articles
-66 et suivants de la loi sur l’organisation judiciaire, du 26 septembre 2010.
-2 L’article 316, alinéa 3, CPP s’applique par analogie.
-3 Le Ministère public peut également procéder selon l’alinéa 1 lorsqu’une exemption de peine au titre de l’absence d’intérêt à punir selon l’article 52 CP entre en ligne de compte.
+1 Les collaborateurs scientifiques du Ministère public peuvent procéder à des actes d’instruction (art. 311, al. 1, phr. 2, CPP). (11)
+2 Les collaborateurs scientifiques du Ministère public peuvent assister et participer à l’administration des preuves par les magistrats du Ministère public. (11)
+Art. 34A(11) Médiation
+1 En lieu et place d’une conciliation (art. 316, al. 1, phr. 1, et al. 2 CPP), le Ministère public peut inviter le prévenu, d’une part, le plaignant, le lésé ou les proches de la victime, d’autre
+part, à engager une médiation au sens des articles 66 et suivants de la loi sur l’organisation judiciaire, du 26 septembre 2010.
+2 Il peut également procéder selon l’alinéa 1 lorsqu’une exemption de peine au titre de l’absence d’intérêt à punir selon l’article 52 CP entre en ligne de compte.
+3 Si la médiation aboutit, le Ministère public classe la procédure.
+
+Chapitre VIA(11) Procédure de première instance
+Art. 34B(11) Médiation
+1 En lieu et place d’une conciliation (art. 332, al. 2, CPP), la direction de la procédure peut inviter le prévenu et la partie plaignante à engager une médiation au sens des articles 66 et
+suivants de la loi sur l’organisation judiciaire, du 26 septembre 2010.
+2 Elle peut également procéder selon l’alinéa 1 lorsqu’une exemption de peine au titre de l’absence d’intérêt à punir selon l’article 52 CP entre en ligne de compte.
 
 Chapitre VII Procédures spéciales
 Art. 35 Procédure pénale en matière de contraventions
 Dans la procédure pénale en matière de contraventions, le Ministère public a qualité pour :
 a) former opposition à l’ordonnance pénale de l’autorité administrative compétente (art. 354 en relation avec l’art. 357, al. 2, CPP);
 b) recourir contre l'ordonnance de classement de l'autorité administrative compétente (art. 393 CPP en relation avec l'art. 357, al. 3, CPP).
-Art. 36 Procédures postérieures au jugement
-1 Le Tribunal d’application des peines et des mesures connaît des procédures postérieures au jugement visées à l’article 3 (art. 363, al. 1, CPP).
+Art. 36 Procédure en cas de décisions judiciaires ultérieures indépendantes (11)
+
+1 Le Tribunal d’application des peines et des mesures connaît des procédures postérieures au jugement visées à l’article 3, aux fins desquelles le droit fédéral impose l’intervention du
+juge (art. 363, al. 1, CPP).(11)
 2 Il est notamment saisi par :
 a) le Ministère public (art. 364, al. 1, phr. 1, CPP);
 b) le condamné (art. 364, al. 2, CPP);
@@ -338,6 +374,14 @@ c) le lésé qui sollicite la restitution de valeurs patrimoniales confisquées 
 d) le tiers qui sollicite la remise de valeurs patrimoniales confisquées (art. 364, al. 2, CPP);
 e) le lésé qui sollicite l’allocation d’une peine pécuniaire, d’une amende, d’objets ou de valeurs patrimoniales confisqués ou le produit de leur réalisation, de créances
 compensatrices ou du montant du cautionnement préventif (art. 364, al. 2, CPP).
+Art. 36A(11) Privation de liberté en vue d’une décision judiciaire ultérieure indépendante
+1 Lorsque des motifs de détention apparaissent dans le cadre d’une procédure postérieure au jugement pendante devant le Tribunal d’application des peines et des mesures
+conformément à l’article 36, la direction de la procédure exécute la procédure de détention en appliquant par analogie l’article 224 CPP et demande au Tribunal des mesures de
+contrainte d’ordonner la détention pour des motifs de sûreté.
+2 S’il y a péril en la demeure et qu’aucune procédure postérieure au jugement n’est encore pendante, le Ministère public peut décerner un mandat d’amener à l'encontre du condamné
+et proposer au Tribunal des mesures de contrainte, sans retard mais au plus tard dans les 48 heures à compter de l’arrestation, d’ordonner la détention pour des motifs de sûreté ou
+une mesure de substitution. Dans le même délai, il doit saisir le Tribunal d’application des peines et des mesures conformément à l’article 36.
+3 Les articles 196 à 240 CPP s’appliquent à titre de droit cantonal supplétif.
 Art. 37 Prévenus irresponsables
 Lorsqu’un prévenu irresponsable doit faire l’objet d’une mesure, le Ministère public saisit le Tribunal correctionnel (art. 374, al. 1, CPP).
 
@@ -351,52 +395,70 @@ Chapitre IX Exécution des décisions
 Art. 39 Ministère public
 1 Le Ministère public exerce les attributions que lui confère l’article 2 (art. 439, al. 1, CPP).
 2 En outre, il est compétent pour :
-a) édicter l’ordre d’exécution de peine (art. 439, al. 2, CPP);
+a) prendre les mesures d’exécution qui n’incombent à aucune autre autorité (art. 439, al. 1, CPP); (11)
 b) demander l’extradition du condamné (art. 439, al. 4, CPP);
-c) ordonner la détention pour des motifs de sûreté et déférer le cas au tribunal compétent (art. 440, al. 1 et 2, CPP);
-d) examiner si la peine est prescrite (art. 441, al. 2, CPP).
-Art. 40 Département de la sécurité et de l’économie (8)
-1 Le département de la sécurité et de l’économie (8) statue dans les cas visés à l’article 5 (art. 363, al. 3, et 439, al. 1, CPP).
+c) ordonner la détention pour des motifs de sûreté et déférer le cas au tribunal compétent (art. 440, al. 1 et 2, CPP).
+3 Le code de procédure pénale suisse, du 5 octobre 2007, s’applique à titre de droit cantonal supplétif (art. 439, al. 1, CPP). (11)
+Art. 40 Département(11)
+1 Le département statue dans les cas visés à l’article 5 (art. 363, al. 3, et 439, al. 1, CPP). (11)
 2 En outre, il est compétent pour :
-a) arrêter le condamné et lancer un avis de recherche à son encontre (art. 439, al. 4, CPP);
-b) recouvrer les prestations financières (art. 442, al. 3, CPP).
-3 Par voie de règlement, le Conseil d’Etat peut déléguer les compétences du département de la sécurité et de l’économie (8) à ses offices ou services.
+a) édicter l’ordre d’exécution de la peine ou de la mesure (art. 439, al. 2, CPP) :
+1° d’office s’agissant de l’exécution d’une peine privative de liberté de substitution (art. 5, al. 2, lettre a),
+2° sur injonction du Ministère public dans les autres cas;
+b) arrêter le condamné et lancer un avis de recherche à son encontre (art. 439, al. 4, CPP);
+c) examiner si la peine est prescrite (art. 441, al. 2, CPP);
+d) recouvrer les prestations financières (art. 442, al. 3, CPP). (11)
+3 Par voie de règlement, le Conseil d’Etat peut déléguer les compétences du département à ses offices ou services. (11)
 4 La loi sur la procédure administrative, du 12 septembre 1985, s’applique (art. 439, al. 1, CPP).
-Art. 41 Tribunal d’application des peines et des mesures
-Le Tribunal d’application des peines et des mesures statue dans les cas visés à l’article 3 (art. 439, al. 1, CPP).
+Art. 41(11) Tribunal d’application des peines et des mesures
+1 Le Tribunal d’application des peines et des mesures connaît des procédures postérieures au jugement visées à l’article 3, aux fins desquelles le droit fédéral n’impose pas
+l’intervention du juge (art. 363, al. 3, et art. 439, al. 1, CPP).
+2 Le code de procédure pénale suisse, du 5 octobre 2007, s’applique à titre de droit cantonal supplétif (art. 439, al. 1, CPP). La procédure est notamment régie par les articles 363 à 365
+CPP et leurs dispositions cantonales d’application.
+Art. 41A(11) Privation de liberté aux fins d’une procédure d’exécution des décisions
+1 Lorsque des motifs de détention apparaissent dans le cadre d’une procédure postérieure au jugement pendante devant le Tribunal d’application des peines et des mesures
+conformément à l’article 41, la direction de la procédure exécute la procédure de détention en appliquant par analogie l’article 224 CPP et demande au Tribunal des mesures de
+contrainte d’ordonner la détention pour des motifs de sûreté.
+2 S’il y a péril en la demeure et qu’aucune procédure postérieure au jugement n’est encore pendante, le Ministère public peut décerner un mandat d’amener à l’encontre du condamné
+et proposer au Tribunal des mesures de contrainte, sans retard mais au plus tard dans les 48 heures à compter de l'arrestation, d’ordonner la détention pour des motifs de sûreté ou
+une mesure de substitution. Dans le même délai, il doit saisir le Tribunal d’application des peines et des mesures conformément à l’article 41.
+3 Les articles 196 à 240 CPP s’appliquent à titre de droit cantonal supplétif.
 Art. 42(1) Cour de justice
 1 La chambre pénale de recours de la Cour de justice connaît des recours dirigés contre :
-a) les décisions rendues par le département de la sécurité et de l’économie (8), ses offices et ses services conformément à l’article 40 (art. 439, al. 1, CPP), les articles 379 à 397
-
-CPP s’appliquant par analogie;
+a) les décisions rendues par le département, ses offices et ses services conformément à l’article 40 (art. 439, al. 1, CPP); (11)
 b) les ordonnances, les décisions et les actes de procédure du Tribunal d’application des peines et des mesures statuant conformément à l’article 41 (art. 439, al. 1, CPP).
-2 La chambre pénale d’appel et de révision de la Cour de justice connaît des appels dirigés contre les jugements du Tribunal d’application des peines et des mesures statuant
-conformément à l’article 41 (art. 439, al. 1, CPP).
+2 Le code de procédure pénale suisse, du 5 octobre 2007, s’applique à titre de droit cantonal supplétif (art. 439, al. 1, CPP). La procédure est notamment régie par les articles 379 à 397
+CPP.(11)
 Art. 43 Publications officielles
 1 L’autorité en charge de la procédure est compétente pour procéder aux publications officielles nécessaires (art. 444 CPP).
 2 A défaut, la dernière autorité saisie de la procédure est compétente.
+3 Le département, ses offices et ses services appliquent la loi sur la procédure administrative, du 12 septembre 1985 (art. 439, al. 1, CPP). (11)
+4 Les autorités judiciaires appliquent le code de procédure pénale suisse, du 5 octobre 2007, à titre de droit cantonal supplétif (art. 439, al. 1, CPP). (11)
 
 Titre IV Application de la loi fédérale régissant la condition pénale des mineurs (DPMin)
 Art. 44 Juge du Tribunal des mineurs
 1 Le juge du Tribunal des mineurs exerce les attributions de :
-a) l’autorité compétente (art. 4, 5 et 9 DPMin);
+a) l'autorité compétente (art. 4, 5, 9 et 16a, al. 4, DPMin); (11)
 b) l’autorité pénale des mineurs (art. 20 DPMin);
-c) l’autorité de jugement (art. 10 à 14, 18, al. 1, phr. 2, 21, 22, 23, al. 1 à 3 et 6, 24, al. 1, 4 et 5, 25, 26, 31, al. 1 à 3 et 5, 32, al. 4, 34 et 35 DPMin) dans le cadre de la procédure
-de l’ordonnance pénale (art. 32, al. 1, PPMin);
-d) l’autorité d’exécution (art 16, 17, 18, al. 1, phr. 1, 19, 23, al. 4 et 5, 24, al. 2 et 3, 28, 29 et 31, al. 1 et 3, DPMin, en relation avec l’art. 42, al. 1, PPMin).
+c) l’autorité de jugement (art. 10 à 14, 16a, al. 1 et 2, 18, al. 1, phr. 2, 21, 22, 23, al. 1 à 3 et 6, 24, al. 1, 4 et 5, 25, 26, 31, al. 1 à 3 et 5, 32, al. 4, 34 et 35 DPMin) dans le cadre de
+la procédure de l’ordonnance pénale (art. 32, al. 1, PPMin);(11)
+d) l’autorité d’exécution (art. 16, 16a, al. 3, 17, 18, al. 1, phr. 1, 19, 23, al. 4 et 5, 24, al. 2 et 3, 28, 29 et 31, al. 1 et 3, DPMin, en relation avec l’art. 42, al. 1, PPMin). (11)
 2 Le juge du Tribunal des mineurs est compétent pour :
 a) restituer au lésé et remettre au tiers les objets et les valeurs patrimoniales confisqués lorsque ces mesures n’ont pas été ordonnées dans le jugement, l’ordonnance pénale ou
 l’ordonnance de confiscation (art. 70, al. 4, phr. 2, CP, en relation avec l’art. 1, al. 2, lettre d, DPMin);
 b) allouer au lésé le montant de l’amende, les objets et les valeurs patrimoniales confisqués ou le produit de leur réalisation ainsi que les créances compensatrices lorsque ces
 mesures n’ont pas été ordonnées dans le jugement, l’ordonnance pénale ou l’ordonnance de confiscation (art. 73, al. 3, CP, en relation avec l’art. 1, al. 2, lettre d, DPMin);
 c) ordonner l’interruption puis la reprise de l’exécution d’une peine privative de liberté ou d’une mesure entraînant une privation de liberté (art. 92 CP en relation avec l’art. 1, al. 2,
+
 lettre i, DPMin).
-Art. 45 Tribunal des mineurs
-Le Tribunal des mineurs exerce les attributions de l’autorité de jugement (art. 10 à 15, 18, al. 1, phr. 2, 21, 22, 23, al. 1 à 3 et 6, 24, al. 1 et 4, 25, 26, 31, al. 1 à 3 et 5, 32, al. 3 et 4, 34 et
-35 DPMin) dans le cadre des débats (art. 34, al. 1, 2 et 4, PPMin).
-Art. 46 Commission d’évaluation de la dangerosité
-La commission d’évaluation de la dangerosité visée à l’article 4 est compétente pour donner son point de vue sur la libération conditionnelle d’un mineur condamné à une peine privative
-de liberté pour une infraction commise alors qu’il avait 16 ans ou plus (art. 28, al. 3, DPMin).
+Art. 45(11) Tribunal des mineurs
+Le Tribunal des mineurs exerce les attributions de l’autorité de jugement (art. 10 à 15, 16a, al. 1 et 2, 18, al. 1, phr. 2, 21, 22, 23, al. 1 à 3 et 6, 24, al. 1 et 4, 25, 26, 31, al. 1 à 3 et 5, 32,
+al. 3 et 4, 34 et 35 DPMin) dans le cadre des débats (art. 34, al. 1, 2 et 4, PPMin).
+Art. 46(11) Commission d’évaluation de la dangerosité
+La commission d’évaluation de la dangerosité visée à l’article 4 est compétente pour donner son point de vue sur :
+a) la libération conditionnelle d’un mineur condamné à une peine privative de liberté en application de l’article 25, alinéa 2, DPMin (art. 28, al. 3, DPMin);
+b) la levée d’une mesure de placement en établissement fermé (art. 15, al. 2, art. 19, al. 1, DPMin), prononcée à raison d’une infraction visée à l’article 25, alinéa 2, DPMin;
+c) l’octroi d’autres allégements dans l’exécution de la peine ou de la mesure visées aux lettres a et b.
 
 Titre V Application de la loi fédérale sur la procédure pénale applicable aux mineurs (PPMin)
 Art. 47 Infractions de droit cantonal
@@ -451,7 +513,6 @@ Art. 58 Perquisition
 2 Par une délégation écrite, il peut se faire remplacer par un fonctionnaire de police.
 Art. 59 Mandat d’arrêt et mise en liberté provisoire
 Le juge du Tribunal des mineurs est compétent pour :
-
 a) entendre la personne arrêtée provisoirement et décerner le mandat d’arrêt ou ordonner sa mise en liberté (art. 51, al. 3 à 5, DPA);
 b) recevoir l’avis de maintien de la plainte contre la mise en liberté de la personne arrêtée provisoirement (art. 51, al. 6, phr. 2, DPA);
 c) décerner le mandat d’arrêt (art. 53, al. 2, DPA);
@@ -470,6 +531,7 @@ La suspension et la reprise de l’action pénale à l’égard d’une personne
 a) le Ministère public;
 b) le juge du Tribunal des mineurs lorsque la procédure pénale des mineurs s’applique (art. 3, al. 1, DPMin; art. 1 PPMin).
 Art. 62 Suspension et reprise de l’exécution d’une sanction
+
 1 La suspension et la reprise de l’exécution d’une sanction à l’égard d’une personne poursuivie à l’étranger (art. 20 EIMP) sont ordonnées par :
 a) le Tribunal d’application des peines et des mesures;
 b) le juge du Tribunal des mineurs lorsque la procédure pénale des mineurs a été appliquée (art. 3, al. 1, DPMin; art. 1 PPMin).
@@ -506,8 +568,8 @@ e) entendre brièvement la personne poursuivie sur sa situation personnelle, not
 éventuelles au mandat d’arrêt ou à l’extradition.
 Art. 68 Procès-verbal d’extradition simplifiée
 Le Ministère public est compétent pour dresser le procès-verbal d’extradition simplifiée (art. 54, al. 1, EIMP).
-Art. 69 Exécution de l’extradition
-Le département de la sécurité et de l’économie (8) exécute la décision d’extradition (art. 57, al. 1, EIMP).
+Art. 69(11) Exécution de l’extradition
+Le département exécute la décision d’extradition (art. 57, al. 1, EIMP).
 
 Chapitre III Autres actes d’entraide
 Section 1 Entraide en faveur de la Suisse
@@ -538,7 +600,6 @@ g) statuer sur l’application du droit étranger (art. 65 EIMP);
 h) statuer sur la présence de personnes qui participent à la procédure à l’étranger (art. 65a EIMP);
 i) statuer sur la faculté des ayants droit de participer à la procédure d’entraide et de consulter le dossier (art. 80b EIMP);
 j) recevoir le consentement des ayants droit à l’exécution simplifiée de l’entraide et clore la procédure (art. 80c EIMP);
-
 k) statuer sur l’octroi et l’étendue de l’entraide aux termes d’une décision motivée de clôture (art. 80d EIMP).
 
 Chapitre IV Délégation de la poursuite pénale
@@ -570,22 +631,21 @@ Art. 79 Procédure pénale des majeurs
 1 Le Ministère public est compétent pour :
 a) conférer avec l’office fédéral sur l’acceptation d’une demande étrangère d’exécution (art. 104, al. 1, phr. 1, EIMP);
 b) recevoir de l’office fédéral le dossier de la procédure pénale étrangère (art. 104, al. 1, phr. 2, EIMP).
-2 Le Tribunal d’application des peines et des mesures est compétent pour prononcer l’exequatur de la décision pénale étrangère (art. 105 et 106, al. 1, 2 et 3, phr. 1, EIMP). Les articles
-363 à 365 CPP s’appliquent par analogie.
+2 Le Tribunal d’application des peines et des mesures est compétent pour prononcer l’exequatur de la décision pénale étrangère (art. 105 et 106, al. 1, 2 et 3, phr. 1, EIMP). (11)
 3 La chambre pénale de recours de la Cour de justice connaît des recours dirigés contre les ordonnances, les décisions et les actes de procédure du Tribunal d’application des peines
-et des mesures statuant conformément à l’alinéa 2 (art. 106, al. 3, phr. 2, EIMP). Les articles 379 à 397 CPP s’appliquentpar analogie.(1)
-4 La chambre pénale d’appel et de révision de la Cour de justice connaît des appels dirigés contre les jugements du Tribunal d’application des peines et des mesures statuant
-conformément à l’alinéa 2 (art. 106, al. 3, phr. 2, EIMP). Les articles 379 à 392 et 398 à 409 CPP s’appliquent par analogie.(1)
+et des mesures statuant conformément à l’alinéa 2 (art. 106, al. 3, phr. 2, EIMP).(11)
+4 Le code de procédure pénale suisse, du 5 octobre 2007, s'applique à titre de droit cantonal supplétif. La procédure devant le Tribunal d'application des peines et des mesures est
+régie notamment par les articles 363 à 365 CPP et leurs dispositions cantonales d'application, celle devant la chambre pénale de recours de la Cour de justice, notamment par les
+articles 379 à 397 CPP.(11)
 Art. 80 Procédure pénale des mineurs
 1 Lorsque la procédure pénale des mineurs s’applique (art. 3, al. 1, DPMin; art. 1 PPMin), le juge du Tribunal des mineurs est compétent pour :
 a) conférer avec l’office fédéral sur l’acceptation d’une demande étrangère d’exécution (art. 104, al. 1, phr. 1, EIMP);
 b) recevoir de l’office fédéral le dossier de la procédure pénale étrangère (art. 104, al. 1, phr. 2, EIMP).
-2 Le Tribunal des mineurs est compétent pour prononcer l’exequatur de la décision pénale étrangère (art. 105 et 106, al. 1, 2 et 3, phr. 1, EIMP). Les articles 363 à 365 CPP s’appliquent
-par analogie.
+2 Le Tribunal des mineurs est compétent pour prononcer l’exequatur de la décision pénale étrangère (art. 105 et 106, al. 1, 2 et 3, phr. 1, EIMP). (11)
 3 La chambre pénale de recours de la Cour de justice connaît des recours dirigés contre les ordonnances, les décisions et les actes de procédure du Tribunal des mineurs statuant
-conformément à l’alinéa 2 (art. 106, al. 3, phr. 2, EIMP). Les articles 379 à 397 CPP s’appliquent par analogie.(1)
-4 La chambre pénale d’appel et de révision de la Cour de justice connaît des appels dirigés contre les jugements du Tribunal des mineurs statuant conformément à l’alinéa 2 (art. 106,
-al. 3, phr. 2, EIMP). Les articles 379 à 392 et 398 à 409 CPP s’appliquent par analogie.(1)
+conformément à l’alinéa 2 (art. 106, al. 3, phr. 2, EIMP). (11)
+4 Le code de procédure pénale suisse, du 5 octobre 2007, s'applique à titre de droit cantonal supplétif. La procédure devant le Tribunal des mineurs est régie notamment par les articles
+363 à 365 CPP et leurs dispositions cantonales d'application, celle devant la chambre pénale de recours de la Cour de justice, notamment par les articles 379 à 397 CPP.(11)
 
 Titre VIII Application de la loi fédérale relative au traité conclu avec les Etats-Unis d'Amérique sur l'entraide
 judiciaire en matière pénale (LTEJUS)
@@ -616,7 +676,7 @@ Art. 83(1) Recherche de personnes disparues
 1 Le Ministère public est compétent pour ordonner une surveillance de la correspondance par poste et télécommunication en dehors d’une procédure pénale, afin de retrouver une
 personne disparue (art. 3, al. 4, phr. 1, LSCPT).
 2 Le Tribunal des mesures de contrainte est compétent pour autoriser la surveillance (art. 3, al. 4, LSCPT).
-3 La chambre pénale de recours de la Cour de justice connaît des recours (art. 3, al. 4, phr. 1, LSCPT). Les articles 379 à 397 CPP s’appliquent par analogie.
+3 La chambre pénale de recours de la Cour de justice connaît des recours (art. 3, al. 4, phr. 1, LSCPT). Les articles 379 à 397 CPP s’appliquent à titre de droit cantonal supplétif. (11)
 
 Titre X Application de la loi fédérale sur l’utilisation de profils d’ADN dans les procédures pénales et sur
 l’identification de personnes inconnues ou disparues (LPADN)
@@ -624,7 +684,6 @@ Art. 84 Approbation de l’effacement de profils d’ADN
 L’effacement du profil d’ADN d’une personne est approuvé (art. 17, al. 1, LPADN) par :
 a) le Tribunal des mesures de contrainte;
 b) le juge du Tribunal des mineurs lorsque la procédure pénale des mineurs s’applique (art. 3, al. 1, DPMin; art. 1 PPMin).
-
 Art. 85(1) Identification de personnes en dehors d’une procédure pénale
 1 Aux fins de l’identification de personnes en dehors d’une procédure pénale, la police est compétente (art. 7, al. 1 en relation avec al. 5, LPADN) pour ordonner :
 a) l’établissement d’un profil d’ADN à partir d’échantillons provenant de personnes décédées (art. 6, al. 1, lettre a, LPADN);
@@ -640,7 +699,10 @@ LPADN).
 4 Le prélèvement invasif d’échantillons et leur analyse en vue de l’établissement d’un profil d’ADN sur des personnes qui ne peuvent donner d’information sur leur identité (art. 6, al. 1,
 lettre b, LPADN) sont ordonnés par le Ministère public (art. 7, al. 3, lettre b, en relation avec al. 5, LPADN).
 5 Les ordonnances rendues par le Ministère public en application du présent article peuvent faire l’objet d’un recours auprès de la chambre pénale de recours de la Cour de justice. Les
-articles 379 à 397 CPP s’appliquent par analogie.
+articles 379 à 397 CPP s’appliquent à titre de droit cantonal supplétif.(11)
+Art. 85A(11) Service central
+Le Ministère public assume les tâches du service central visé à l’article 12, alinéa 1, phrase 2, de l’ordonnance fédérale sur l’utilisation de profils d’ADN dans les procédures pénales et
+sur l’identification de personnes inconnues ou disparues, du 3 décembre 2004.
 
 Titre XI Dispositions finales et transitoires
 Art. 86 Clause abrogatoire
@@ -651,48 +713,24 @@ c) la loi sur les juridictions pour enfants et adolescents, du 21 septembre 1973
 d) la loi relative au concordat sur l’entraide judiciaire et la coopération intercantonale en matière pénale, du 10 juin 1993. (1)
 Art. 87 Entrée en vigueur
 Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
-Art. 88 Dispositions transitoires
-Les dispositions transitoires des actes normatifs fédéraux mentionnés à l’article 1, alinéa 1, s’appliquent par analogie.
+Art. 88(11) Dispositions transitoires
+Les dispositions transitoires des actes normatifs fédéraux mentionnés à l’article 1, alinéa 1, s’appliquent à titre de droit cantonal supplétif.
 
 RSG
 
 Intitulé
 
+Date
+d'adoption
+
+Entrée en
+vigueur
+
 E 4 10
 
 L d’application du code pénal suisse et d’autres lois fédérales en matière pénale
 
-Date d'adoption
-
-Entrée en vigueur
-
-27.08.2009
-
-01.01.2011
-
-27.05.2011
-
-27.09.2011
-
-03.09.2012
-11.10.2012
-21.02.2013
-04.03.2013
-26.04.2013
-03.06.2013
-15.05.2014
-09.09.2014
-04.02.2016
-
-03.09.2012
-01.01.2013
-01.06.2013
-04.03.2013
-01.10.2013
-03.06.2013
-15.05.2014
-01.05.2016
-09.04.2016
+27.08.2009 01.01.2011
 
 Modifications :
 1. n. : 4/6, 34A, 79/4, 80/4, 86/d;
@@ -707,3 +745,21 @@ a. : 3/ze, 11/5
 8. n.t. : rectification selon 7C/1, B 2 05 (5 (note), 5/1 phr. 1, 5/2 phr. 1, 5/3, 5/5, 40 (note), 40/1, 40/3, 42/1a, 69)
 9. n.t. : 26/2 phr. 1
 10. n. : 5A
+11. n. : (d. : 2/1h >> 2/1k) 2/1h, 2/1i, 2/1j, 3/wa, 3/wb, 3/wc, 3/wd, 5/1e, ( d. : 5/2d-k >> 5/2e-l) 5/2d, ( d. : 5/2h-l >> 5/2i-m) 5/2h, 12A, 24/3, 33/2, chap. VIA du titre III, 34B,
+36A, 39/3, 41A, 43/3, 43/4, 85A;
+n.t. : 2/2, 3/w, 4/1c, 5 (note), 5/1 phr. 1, 5/1d, 5/2 phr. 1, 5/2e, 5/2f, 5/2g, 5/3, 5/5, 19/2, 21/1, 26/3, 30/2, 34/1, 34A, 36 (note), 36/1, 39/2a, 40 (note), 40/1, 40/2, 40/3, 41,
+42/1a, 42/2, 44/1a, 44/1c, 44/1d, 45, 46, 69, 79/4, 80/4, 83/3, 85/5, 88;
+a. : 3/a, 21/2 (d. : 21/3 >> 21/2), 34/2 ( d. : 34/3 >> 34/2), 39/2d, 79/2 phr. 2, 79/3 phr. 2, 80/2 phr. 2, 80/3 phr. 2
+
+27.05.2011 27.09.2011
+
+03.09.2012 03.09.2012
+11.10.2012 01.01.2013
+21.02.2013 01.06.2013
+04.03.2013 04.03.2013
+26.04.2013 01.10.2013
+03.06.2013 03.06.2013
+15.05.2014 15.05.2014
+09.09.2014 01.05.2016
+04.02.2016 09.04.2016
+23.09.2016 01.01.2017
