@@ -4,370 +4,185 @@ sr: "413.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/157"
 title: "Ordonnance du 2 février 2011 relative à l'examen complémentaire permettant aux titulaires d'un certificat fédéral de maturité professionnelle ou d'un certificat de maturité spécialisée reconnu au niveau suisse d'être admis aux hautes écoles universitaires"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/157/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-157-20130101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/157/20170101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-157-20170101-fr-xml-5.xml"
+format: "akn"
 ---
 
-Ordonnance
-
 413.14
 
-relative à l’examen complémentaire permettant aux titulaires
-d’un certificat fédéral de maturité professionnelle
-d’être admis aux hautes écoles universitaires
-du 2 février 2011 (Etat le 1er janvier 2013)
+Ordonnance<br>relative à l’examen complémentaire permettant aux titulaires d’un certificat fédéral de maturité professionnelle ou d’un certificat de maturité spécialisée reconnu au niveau suisse d’être admis aux hautes écoles universitaires[^1]
+
+du 2 février 2011 (État le 1<sup>er</sup> janvier 2017)
 
 Le Conseil fédéral suisse,
-vu l’art. 39, al. 2, de la loi du 4 octobre 1991 sur les EPF1,
-vu l’art. 60 de la loi du 23 juin 2006 sur les professions médicales2,
-vu la convention administrative du 16 janvier/15 février 1995 passée entre le Conseil
-fédéral suisse et la Conférence suisse des directeurs cantonaux de l’instruction
-publique (CDIP) concernant la reconnaissance des certificats de maturité3,
+
+vu l’art. 39, al. 2, de la loi du 4 octobre 1991 sur les EPF[^2], <br>vu l’art. 60 de la loi du 23 juin 2006 sur les professions médicales[^3], <br>vu la convention administrative du 16 janvier/15 février 1995 passée entre le Conseil fédéral suisse et la Conférence suisse des directeurs cantonaux de l’instruction publique (CDIP) concernant la reconnaissance des certificats de maturité[^4],
+
 arrête:
 
-Section 1
+# Section 1 Dispositions générales
 
-Dispositions générales
+###### Art. 1[^5] Objet
 
-Art. 1
+La présente ordonnance règle l’examen complémentaire permettant aux titulaires de l’un des certificats suivants d’être admis aux hautes écoles universitaires:
 
-Objet
+- a. certificat fédéral de maturité professionnelle;
+- b. certificat de maturité spécialisée reconnu au niveau suisse.
 
-La présente ordonnance règle l’examen complémentaire permettant aux titulaires
-d’un certificat fédéral de maturité professionnelle d’être admis aux hautes écoles
-universitaires.
-Art. 2
+###### Art. 2 But de l’examen complémentaire
 
-But de l’examen complémentaire
+<sup>1</sup> L’examen complémentaire a pour but de conférer aux titulaires d’un certificat fédéral de maturité professionnelle ou d’un certificat de maturité spécialisée reconnu au niveau suisse l’aptitude générale aux études supérieures.[^6]
 
-1 L’examen complémentaire a pour but de conférer aux titulaires d’un certificat
+<sup>2</sup>
 
-fédéral de maturité professionnelle l’aptitude générale aux études supérieures.
-2 Le certificat fédéral de maturité professionnelle et le certificat d’examen complé-
+Le certificat fédéral de maturité professionnelle ou le certificat de maturité spécialisée reconnu au niveau suisse et le certificat d’examen complémentaire valent ensemble comme certificat équivalent à une maturité gymnasiale suisse ou reconnue par la Confédération.[^7] En tant que tels, ils donnent droit à l’admission:
 
-mentaire valent ensemble comme certificat équivalent à une maturité gymnasiale
-suisse ou reconnue par la Confédération. En tant que tels, ils donnent droit à
-l’admission:
-a.
+- a. aux écoles polytechniques fédérales selon la loi du 4 octobre 1991 sur les EPF;
+- b. aux examens fédéraux des professions médicales conformément la loi du 23 juin 2006 sur les professions médicales.
 
-aux écoles polytechniques fédérales selon la loi du 4 octobre 1991 sur les
-EPF;
+<sup>3</sup> Le droit cantonal règle l’admission aux universités cantonales.
 
-b.
+# Section 2 Examen complémentaire
 
-aux examens fédéraux des professions médicales conformément la loi du
-23 juin 2006 sur les professions médicales.
+###### Art. 3 Principes
 
-3 Le droit cantonal règle l’admission aux universités cantonales.
+<sup>1</sup> L’examen complémentaire est placé sous la surveillance de la Commission suisse de maturité.
 
-RO 2011 1065
-1
-RS 414.110
-2
-RS 811.11
-3
-FF 1995 II 316, 2004 211
+<sup>2</sup> Il est organisé par la Commission suisse de maturité, sous réserve de l’al. 3.
 
-1
+<sup>3</sup> La Commission suisse de maturité peut, à la demande d’un canton, autoriser une école délivrant des certificats de maturité gymnasiale reconnus par la Confédération à organiser elle-même l’examen complémentaire, pour autant que cette école propose un cours préparatoire d’une année.
 
-413.14
+###### Art. 4 But de l’examen, sessions, inscription, admission, taxes
 
-Ecole moyenne
+<sup>1</sup>
 
-Section 2
+Les ordonnances ci-après régissent par analogie le but de l’examen, les sessions, l’inscription, l’admission et les taxes:
 
-Examen complémentaire
+- a. l’ordonnance du 7 décembre 1998 sur l’examen suisse de maturité[^8];
+- b.[^9] l’ordonnance du 3 novembre 2010 sur les taxes et les indemnités pour l’examen suisse de maturité et les examens complémentaires[^10].
 
-Art. 3
+<sup>2</sup> Les sessions d’examen, l’inscription et les taxes pour l’examen complémentaire organisé par une école cantonale sont régis par les dispositions cantonales pertinentes.
 
-Principes
+<sup>3</sup> Les écoles autorisées à faire passer l’examen complémentaire peuvent uniquement y admettre les candidats qui ont suivi le cours préparatoire d’une année.
 
-1 L’examen complémentaire est placé sous la surveillance de la Commission suisse
+###### Art. 5 Objectifs de l’examen et programmes
 
-de maturité.
-2 Il est organisé par la Commission suisse de maturité, sous réserve de l’al. 3.
-3 La Commission suisse de maturité peut, à la demande d’un canton, autoriser une
+<sup>1</sup> Les objectifs de l’examen et les programmes des diverses disciplines se fondent sur le plan d’étude cadre de la CDIP pour les écoles de maturité de Suisse.
 
-école délivrant des certificats de maturité gymnasiale reconnus par la Confédération
-à organiser elle-même l’examen complémentaire, pour autant que cette école propose un cours préparatoire d’une année.
-Art. 4
+<sup>2</sup> Ils font l’objet de directives.
 
-But de l’examen, sessions, inscription, admission, taxes
+###### Art. 6 Directives
 
-1 Les ordonnances ci-après régissent par analogie le but de l’examen, les sessions,
+<sup>1</sup>
 
-l’inscription, l’admission et les taxes:
-a.
+La présente ordonnance est complétée par des directives édictées par la Commission suisse de maturité. Celles-ci règlent notamment:
 
-l’ordonnance du 7 décembre 1998 sur l’examen suisse de maturité4;
+- a. les conditions d’admission;
+- b. les objectifs de l’examen et les programmes des diverses disciplines;
+- c. les procédures d’examen et les critères d’évaluation;
+- d. les instruments de travail autorisés aux épreuves;
+- e. la répartition des disciplines si l’examen est présenté en deux sessions.
 
-b.5 l’ordonnance du 3 novembre 2010 sur les taxes et les indemnités pour
-l’examen suisse de maturité et les examens complémentaires6.
-2 Les sessions d’examen, l’inscription et les taxes pour l’examen complémentaire
-organisé par une école cantonale sont régis par les dispositions cantonales pertinentes.
-3 Les écoles autorisées à faire passer l’examen complémentaire peuvent uniquement
+<sup>2</sup> La Commission suisse de maturité élabore les directives conjointement avec la Commission fédérale de la maturité professionnelle et la Conférence des recteurs des hautes écoles suisses.[^11]
 
-y admettre les candidats qui ont suivi le cours préparatoire d’une année.
-Art. 5
+<sup>3</sup> Les directives sont soumises à l’approbation du Département fédéral de l’économie, de la formation et de la recherche[^12] et du comité de la CDIP.
 
-Objectifs de l’examen et programmes
-
-1 Les objectifs de l’examen et les programmes des diverses disciplines se fondent sur
-
-le plan d’étude cadre de la CDIP pour les écoles de maturité de Suisse.
-2 Ils font l’objet de directives.
-
-Art. 6
-
-Directives
-
-1 La présente ordonnance est complétée par des directives édictées par la Commis-
-
-sion suisse de maturité. Celles-ci règlent notamment:
-
-4
-5
-6
-
-2
-
-a.
-
-les conditions d’admission;
-
-b.
-
-les objectifs de l’examen et les programmes des diverses disciplines;
-
-c.
-
-les procédures d’examen et les critères d’évaluation;
-
-RS 413.12
-RO 2012 3625
-RS 172.044.13
-
-Examen complémentaire permettant aux titulaires d’un certificat fédéral
-de maturité professionnelle d’être admis aux hautes écoles universitaires
-
-413.14
-
-d.
-
-les instruments de travail autorisés aux épreuves;
-
-e.
-
-la répartition des disciplines si l’examen est présenté en deux sessions.
-
-2 La Commission suisse de maturité élabore les directives conjointement avec la
-
-Commission fédérale de la maturité professionnelle et la Conférence des recteurs des
-universités suisses.
-3 Les directives sont soumises à l’approbation du Département fédéral de
-l’économie, de la formation et de la recherche7 et du comité de la CDIP.
-
-Art. 7
-
-Disciplines faisant l’objet d’un examen
+###### Art. 7 Disciplines faisant l’objet d’un examen
 
 Les candidats doivent passer un examen complémentaire dans les disciplines suivantes:
-a.
 
-la première langue nationale (français, allemand ou italien);
+- a. la première langue nationale (français, allemand ou italien);
+- b. une deuxième langue nationale (français, allemand ou italien) ou l’anglais;
+- c. les mathématiques;
+- d. le domaine des sciences expérimentales (domaines partiels biologie, chimie et physique);
+- e. le domaine des sciences humaines (domaines partiels histoire et géographie).
 
-b.
-
-une deuxième langue nationale (français, allemand ou italien) ou l’anglais;
-
-c.
-
-les mathématiques;
-
-d.
-
-le domaine des sciences expérimentales (domaines partiels biologie, chimie
-et physique);
-
-e.
-
-le domaine des sciences humaines (domaines partiels histoire et géographie).
-
-Art. 8
-
-Forme de l’examen
+###### Art. 8 Forme de l’examen
 
 Les examens prennent les formes suivantes:
-a.
 
-première langue nationale: épreuve écrite et orale;
+- a. première langue nationale: épreuve écrite et orale;
+- b. deuxième langue nationale ou anglais: épreuve écrite et orale;
+- c. mathématiques: épreuve écrite et orale;
+- d. domaine des sciences expérimentales: épreuve écrite;
+- e. domaine des sciences humaines: épreuve écrite.
 
-b.
+###### Art. 9 Examen en deux sessions
 
-deuxième langue nationale ou anglais: épreuve écrite et orale;
+<sup>1</sup> L’examen passé devant la Commission suisse de maturité peut être présenté en une seule session (examen complet) ou réparti sur deux sessions (examens partiels).
 
-c.
+<sup>2</sup> L’examen présenté dans une école de maturité l’est en une seule session (examen complet).
 
-mathématiques: épreuve écrite et orale;
+###### Art. 10 Notes, total des points et pondération des notes
 
-d.
+<sup>1</sup> Les résultats dans chacune des cinq disciplines sont exprimés en notes entières et en demi-notes. La meilleure note est 6, la plus mauvaise est 1; les notes en dessous de 4 sanctionnent des résultats insuffisants.
 
-domaine des sciences expérimentales: épreuve écrite;
+<sup>2</sup> Les notes des épreuves orales sont attribuées conjointement par l’expert et par l’examinateur. Dans les disciplines soumises à deux épreuves, la note finale est la moyenne des deux, arrondie à une demi-note.
 
-e.
+<sup>3</sup> Le total des points est la somme des notes obtenues dans les cinq disciplines.
 
-domaine des sciences humaines: épreuve écrite.
+<sup>4</sup> Les notes ont toutes le même poids.
 
-Art. 9
+###### Art. 11 Critères de réussite
 
-Examen en deux sessions
+<sup>1</sup>
 
-1 L’examen passé devant la Commission suisse de maturité peut être présenté en une
+L’examen est réussi si le candidat:
 
-seule session (examen complet) ou réparti sur deux sessions (examens partiels).
-2 L’examen présenté dans une école de maturité l’est en une seule session (examen
+- a. a obtenu un total de 20 points au moins;
+- b. n’a pas plus de deux notes en dessous de 4; et
+- c. n’a aucune note en dessous de 2.
 
-complet).
+<sup>2</sup>
 
-7
+L’examen n’est pas réussi si le candidat:
 
-La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+- a. ne satisfait pas aux conditions fixées à l’al. 1;
+- b. ne se présente pas aux examens sans donner à temps de motifs valables;
+- c. n’a pas terminé un examen commencé, à moins qu’il en ait obtenu l’autorisation;
+- d. s’est servi d’instruments de travail non autorisés ou a commis une autre fraude.
 
-3
-
-413.14
-
-Ecole moyenne
-
-Art. 10
-
-Notes, total des points et pondération des notes
-
-1 Les résultats dans chacune des cinq disciplines sont exprimés en notes entières et
-
-en demi-notes. La meilleure note est 6, la plus mauvaise est 1; les notes en dessous
-de 4 sanctionnent des résultats insuffisants.
-2 Les notes des épreuves orales sont attribuées conjointement par l’expert et par
-
-l’examinateur. Dans les disciplines soumises à deux épreuves, la note finale est la
-moyenne des deux, arrondie à une demi-note.
-3 Le total des points est la somme des notes obtenues dans les cinq disciplines.
-4 Les notes ont toutes le même poids.
-
-Art. 11
-
-Critères de réussite
-
-1 L’examen est réussi si le candidat:
-
-a.
-
-a obtenu un total de 20 points au moins;
-
-b.
-
-n’a pas plus de deux notes en dessous de 4; et
-
-c.
-
-n’a aucune note en dessous de 2.
-
-2 L’examen n’est pas réussi si le candidat:
-
-a.
-
-ne satisfait pas aux conditions fixées à l’al. 1;
-
-b.
-
-ne se présente pas aux examens sans donner à temps de motifs valables;
-
-c.
-
-n’a pas terminé un examen commencé, à moins qu’il en ait obtenu
-l’autorisation;
-
-d.
-
-s’est servi d’instruments de travail non autorisés ou a commis une autre
-fraude.
-
-Art. 12
-
-Sanctions, décision, certificat, dérogations et recours
+###### Art. 12 Sanctions, décision, certificat, dérogations et recours
 
 Les dispositions ci-après régissent par analogie les sanctions, la décision, le certificat, les dérogations en faveur notamment de personnes handicapées et les recours:
-a.
 
-l’ordonnance du 7 décembre 1998 sur l’examen suisse de maturité8, si
-l’examen complémentaire est présenté devant la Commission suisse de
-maturité;
+- a. l’ordonnance du 7 décembre 1998 sur l’examen suisse de maturité[^13], si l’examen complémentaire est présenté devant la Commission suisse de maturité;
+- b. les dispositions cantonales régissant l’examen de maturité gymnasiale, si l’examen est présenté dans une école de maturité.
 
-b.
+###### Art. 13 Répétition de l’examen en cas d’échec
 
-les dispositions cantonales régissant l’examen de maturité gymnasiale, si
-l’examen est présenté dans une école de maturité.
+<sup>1</sup> Le candidat peut repasser une fois l’examen en cas d’échec. S’il a choisi de passer l’examen en deux sessions, il peut repasser une fois chaque partie de l’examen.
 
-Art. 13
+<sup>2</sup> Les disciplines dans lesquelles il a obtenu au moins la note 5 lors de la première tentative sont considérées comme acquises.
 
-Répétition de l’examen en cas d’échec
+# Section 3 Dispositions finales
 
-1 Le candidat peut repasser une fois l’examen en cas d’échec. S’il a choisi de passer
+###### Art. 14 Abrogation du droit en vigueur
 
-l’examen en deux sessions, il peut repasser une fois chaque partie de l’examen.
-2 Les disciplines dans lesquelles il a obtenu au moins la note 5 lors de la première
+L’ordonnance du 19 décembre 2003 relative à la reconnaissance des certificats de maturité professionnelle pour l’admission aux hautes écoles universitaires[^14] est abrogée.
 
-tentative sont considérées comme acquises.
-8
+###### Art. 15 Dispositions transitoires
 
-4
+<sup>1</sup> Quiconque a commencé l’examen selon l’ancien droit peut le terminer selon l’ancien droit jusqu’à fin 2012 au plus tard.
 
-RS 413.12
+<sup>2</sup> Quiconque a échoué à l’examen selon l’ancien droit ne peut, à partir du 1<sup>er</sup> mai 2012, le repasser que selon le nouveau droit.
 
-Examen complémentaire permettant aux titulaires d’un certificat fédéral
-de maturité professionnelle d’être admis aux hautes écoles universitaires
+###### Art. 16 Entrée en vigueur
 
-Section 3
+La présente ordonnance entre en vigueur le 1<sup>er</sup> avril 2012.
 
-Dispositions finales
-
-Art. 14
-
-Abrogation du droit en vigueur
-
-413.14
-
-L’ordonnance du 19 décembre 2003 relative à la reconnaissance des certificats de
-maturité professionnelle pour l’admission aux hautes écoles universitaires9 est
-abrogée.
-Art. 15
-
-Dispositions transitoires
-
-1 Quiconque
-
-a commencé l’examen selon l’ancien droit peut le terminer selon
-l’ancien droit jusqu’à fin 2012 au plus tard.
-
-2 Quiconque a échoué à l’examen selon l’ancien droit ne peut, à partir du 1er mai
-2012, le repasser que selon le nouveau droit.
-
-Art. 16
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er avril 2012.
-
-9
-
-[RO 2004 629]
-
-5
-
-413.14
-
-6
-
-Ecole moyenne
+[^1]: Nouvelle teneur selon le ch. I de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4153).
+[^2]: RS 414.110
+[^3]: RS 811.11
+[^4]: FF 1995 II 316, 2004 211
+[^5]: Nouvelle teneur selon le ch. I de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4153).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4153).
+[^7]: Nouvelle teneur selon le ch. I de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4153).
+[^8]: RS 413.12
+[^9]: RO 2012 3625
+[^10]: RS 172.044.13
+[^11]: Nouvelle teneur selon le ch. I de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4153).
+[^12]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+[^13]: RS 413.12
+[^14]: [RO 2004 629]
