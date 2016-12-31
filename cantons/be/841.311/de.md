@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "841.311"
 title: "Einführungsverordnung zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/103623/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/103630/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19943"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Einführungsverordnung zum Bundesgesetz über Ergänzungsleistungen
 zur Alters-, Hinterlassenen- und Invalidenversicherung (EV ELG)
-vom 16.09.2009 (Stand 01.01.2016)
+vom 16.09.2009 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 2 Absatz 2, 10 Absatz 2, 14 und 21 des Bundesgesetzes
@@ -98,18 +98,18 @@ Pflegestufe 0:
 SR 832.10
 SR 831.301
 
-CHF 160.80
+CHF 161.55
 
 3
 
 841.311
 
 b * Pflegestufe 1:
-CHF 162.35
+CHF 163.20
 c * Pflegestufe 2:
-CHF 174.45
+CHF 175.50
 d * Pflegestufe 3 bis 12:
-CHF 182.40
+CHF 183.15
 2
 Der Pflegeaufwand ist mit dem Bewohnerbeurteilungssystem BESA (Bewohnerinnen-Einstufungs- und Abrechnungssystem) oder RAI/RUG (Resident Assessment Instrument/Resource Utilization Group) zu erheben.
 3
@@ -325,21 +325,23 @@ a
 b*
 
 eine Hilflosenentschädigung beziehen und
-mit einem detaillierten Arztzeugnis nachweisen, dass sie die Voraussetzungen nach Absatz 1 erfüllen.
+mit einem kleinen Arztbericht bis zehn Zeilen nachweisen, dass sie die
+Voraussetzungen nach Absatz 1 erfüllen.
 3
-Das detaillierte Arztzeugnis (Abs. 2 Bst. b) muss vorgelegt werden, wenn ein
-neuer Bedarf besteht oder der Bedarf sich ändert. *
+Der kleine Arztbericht bis zehn Zeilen (Abs. 2 Bst. b) muss vorgelegt werden,
+wenn ein neuer Bedarf besteht oder der Bedarf sich ändert. *
 4
 
 Anspruch auf die Leistung nach Absatz 1 Buchstabe d haben auch Personen,
 die keine Hilflosenentschädigung beziehen, wenn sie an einer progredienten,
 weit fortgeschrittenen Krankheit leiden und zu der Zeit, in der die Erkrankung
 nicht mehr auf eine kurative Behandlung anspricht, nur noch eine begrenzte
-Lebenserwartung haben. Der Bedarf an dieser Leistung ist mit einem detaillierten Arztzeugnis nachzuweisen, aus dem hervorgeht, inwieweit die Voraussetzungen nach Absatz 1 Buchstabe d erfüllt sind.1)
+Lebenserwartung haben. Der Bedarf an dieser Leistung ist mit einem kleinen Arztbericht bis zehn Zeilen (Abs. 2 Bst. b) nachzuweisen, aus dem hervorgeht, inwieweit die Voraussetzungen nach Absatz 1 Buchstabe d erfüllt sind. 1) *
 5
 
 Die Kosten für Leistungen nach Absatz 1 werden mit höchstens 46 Franken
-pro Stunde und mit einer Wegpauschale von 5 Franken vergütet, wenn der Bedarf mit einem detaillierten Arztzeugnis nach Absatz 2 Buchstabe b nachgewiesen wird. Die Wegpauschale wird höchstens einmal pro Tag vergütet. *
+pro Stunde und mit einer Wegpauschale von 5 Franken vergütet, wenn der Bedarf mit einem kleinen Arztbericht bis zehn Zeilen nach Absatz 2 Buchstabe b
+nachgewiesen wird. Die Wegpauschale wird höchstens einmal pro Tag vergütet. *
 6
 
 Lebt die versicherte Person in einer an ein Heim angegliederten Wohnung
@@ -351,12 +353,10 @@ Die Kosten für Leistungen von Familienangehörigen werden mit 25 Franken
 pro Stunde und höchstens im Umfang der Erwerbseinbusse vergütet, wenn die
 oder der Familienangehörige2)
 a
-b
 1)
 2)
 
 nicht in die EL-Berechnung eingeschlossen ist,
-durch die Hilfe und Betreuung eine länger dauernde, wesentliche Erwerbseinbusse erleidet und
 Entspricht dem bisherigen Absatz 3
 Entspricht dem bisherigen Absatz 6
 
@@ -364,13 +364,15 @@ Entspricht dem bisherigen Absatz 6
 
 8
 
+b
+
+durch die Hilfe und Betreuung eine länger dauernde, wesentliche Erwerbseinbusse erleidet und
 c
-
 das ordentliche AHV-Alter noch nicht erreicht hat.
-Ein Anspruch auf eine Vergütung nach Absatz 7 besteht, wenn die versicherte
-Person mit einem detaillierten Arztzeugnis nachweist, inwieweit sie die Voraussetzungen nach Absatz 1 erfüllt. *
 8
-
+Ein Anspruch auf eine Vergütung nach Absatz 7 besteht, wenn die versicherte
+Person mit einem kleinen Arztbericht bis zehn Zeilen nachweist, inwieweit sie
+die Voraussetzungen nach Absatz 1 erfüllt. *
 Art. 17 *
 3. Hilfe und Betreuung im Haushalt
 1
@@ -379,14 +381,14 @@ werden vergütet.
 2
 
 Die Kosten für Leistungen nach Absatz 1 werden mit höchstens 46 Franken
-pro Stunde und mit einer Wegpauschale von 5 Franken vergütet, wenn mit einer Bedarfsabklärung nach Absatz 3 und einem detaillierten Arztzeugnis belegt
-wird, dass diese Leistungen für die versicherte Person notwendig sind. Die
-Wegpauschale wird höchstens einmal pro Tag vergütet. *
+pro Stunde und mit einer Wegpauschale von 5 Franken vergütet, wenn mit einer Bedarfsabklärung nach Absatz 3 und einem kleinen Arztbericht bis zehn
+Zeilen belegt wird, dass diese Leistungen für die versicherte Person notwendig
+sind. Die Wegpauschale wird höchstens einmal pro Tag vergütet. *
 3
 
 Die Bedarfsabklärung muss mit dem Bedarfsabklärungsformular für hauswirtschaftliche Dienstleistungen des SPITEX Verbands des Kantons Bern oder mit
-RAI-HC (Resident Assessment Instrument–Home-Care) «Hauswirtschaft» vorgenommen werden. Das Bedarfsabklärungsformular und das detaillierte Arztzeugnis (Abs. 2) müssen vorgelegt werden, wenn ein neuer Bedarf besteht
-oder der Bedarf sich ändert. *
+RAI-HC (Resident Assessment Instrument–Home-Care) «Hauswirtschaft» vorgenommen werden. Das Bedarfsabklärungsformular und der kleine Arztbericht
+bis zehn Zeilen (Abs. 2) müssen vorgelegt werden, wenn ein neuer Bedarf besteht oder der Bedarf sich ändert. *
 4
 
 Lebt die versicherte Person in einer an ein Heim angegliederten Wohnung
@@ -404,17 +406,15 @@ Bezieht die versicherte Person keine Hilflosenentschädigung, werden höchstens 
 Die Kosten für Leistungen von Familienangehörigen oder Drittpersonen werden nur vergütet, wenn die oder der Familienangehörige oder die Drittperson
 nicht im gleichen Haushalt wie die versicherte Person lebt. Vergütet werden
 höchstens 25 Franken pro Stunde und höchstens 4800 Franken pro Jahr.
-8
-
-Ein Anspruch auf eine Vergütung nach Absatz 7 1) besteht, wenn die versicherte Person mit einem detaillierten Arztzeugnis nachweist, inwieweit für sie hauswirtschaftliche Leistungen notwendig sind.
-1)
-
-Durch den Regierungsrat am 28. Oktober 2015 in Anwendung von Artikel 27 des Publikations gesetzes berichtigt; RRB Nr.1266
 
 9
 
 841.311
 
+8
+
+Ein Anspruch auf eine Vergütung nach Absatz 7 1) besteht, wenn die versicherte Person mit einem kleinen Arztbericht bis zehn Zeilen nachweist, inwieweit für
+sie hauswirtschaftliche Leistungen notwendig sind. *
 Art. 18
 
 4. Hilfe, Pflege und Betreuung von Personen mit schwerer oder
@@ -451,25 +451,27 @@ Pro Tag, an dem sich die behinderte Person in der Tagesstruktur aufhält, werden
 a
 b
 
+1)
+
+2)
+
 Keine Kosten werden vergütet, wenn die behinderte Person
 für ihre Tätigkeit in der Tagesstruktur mehr als 50 Franken pro Monat in
 Geld erhält oder
 bei Heimaufenthalt mit EL-Berechnung nach Artikel 10 Absatz 2 ELG.
 
-Art. 20
-Ärztlich angeordnete Bade- und Erholungskuren
-1
-Die Kosten für ärztlich angeordnete Badekuren der versicherten Person werden nach Abzug eines angemessenen Betrags für den Lebensunterhalt vergütet, wenn die versicherte Person während des Kuraufenthalts unter ärztlicher
-Kontrolle stand.
-
-2)
-
+Durch den Regierungsrat am 28. Oktober 2015 in Anwendung von Artikel 27 des Publikations gesetzes berichtigt; RRB Nr.1266
 SR 832.102
 
 841.311
 
 10
 
+Art. 20
+Ärztlich angeordnete Bade- und Erholungskuren
+1
+Die Kosten für ärztlich angeordnete Badekuren der versicherten Person werden nach Abzug eines angemessenen Betrags für den Lebensunterhalt vergütet, wenn die versicherte Person während des Kuraufenthalts unter ärztlicher
+Kontrolle stand.
 2
 
 Die Kosten für Erholungskuren der versicherten Person in einem Heim oder
@@ -513,23 +515,22 @@ Hilfsmittel und Pflegehilfsgeräte
 1. Grundsätze der Vergütung
 1
 Für Hilfsmittel und Pflegehilfsgeräte nach Anhang 2 werden die Abgabegebühren oder Mietkosten vergütet.
-2
-
-Anstelle der Abgabegebühren oder Mietkosten werden die Anschaffungskosten vergütet, wenn
-a
-b
-
-es sich um einen in Anhang 2 besonders gekennzeichneten Gegenstand
-handelt oder
-die voraussichtlichen Abgabegebühren oder Mietkosten höher sind als die
-Anschaffungskosten.
 
 11
 
 841.311
 
-3
+2
 
+Anstelle der Abgabegebühren oder Mietkosten werden die Anschaffungskosten vergütet, wenn
+a
+
+es sich um einen in Anhang 2 besonders gekennzeichneten Gegenstand
+handelt oder
+b
+die voraussichtlichen Abgabegebühren oder Mietkosten höher sind als die
+Anschaffungskosten.
+3
 Die Abgabegebühren, Miet- oder Anschaffungskosten von Pflegehilfsgeräten
 nach Ziffer 2 Anhang 2 werden nur für die Hauspflege vergütet.
 Art. 24
@@ -559,22 +560,20 @@ Art. 27
 5. Abgabe aus IV-Depots und Rücknahme
 1
 Ist ein Hilfsmittel oder Pflegehilfsgerät, das leihweise abgegeben wird, in einem IV-Depot vorhanden, so besteht kein Anspruch auf die Abgabe eines neuen Geräts.
-2
-
-Für die Rücknahme, Einlagerung und Weiterverwendung von Hilfsmitteln und
-Pflegehilfsgeräten, die leihweise abgegeben werden, sind die Bestimmungen
-der Verordnung des EDI vom 29. November 1976 über die Abgabe von Hilfsmitteln durch die Invalidenversicherung (HVI)2) sinngemäss anwendbar.
 
 1)
-2)
 
 SR 831.135.1
-SR 831.232.51
 
 841.311
 
 12
 
+2
+
+Für die Rücknahme, Einlagerung und Weiterverwendung von Hilfsmitteln und
+Pflegehilfsgeräten, die leihweise abgegeben werden, sind die Bestimmungen
+der Verordnung des EDI vom 29. November 1976 über die Abgabe von Hilfsmitteln durch die Invalidenversicherung (HVI)2) sinngemäss anwendbar.
 Art. 28
 
 6. Reparatur-, Anpassungs-, Erneuerungs- und Gebrauchstrainingskosten
@@ -615,16 +614,20 @@ Die AHV-Zweigstelle prüft die Angaben auf ihre Vollständigkeit und Richtigkeit
 und klärt den Sachverhalt ab, nimmt in der Regel eine Vorberechnung des
 möglichen Anspruchs vor und leitet die Akten zusammen mit ihrem Antrag an
 die AKB weiter.
-Art. 32
-Entscheid und Auszahlung
-1
-Die AKB prüft den Antrag der AHV-Zweigstelle und eröffnet der Ansprecherin
-oder dem Ansprecher den Entscheid mit Verfügung.
+
+2)
+
+SR 831.232.51
 
 13
 
 841.311
 
+Art. 32
+Entscheid und Auszahlung
+1
+Die AKB prüft den Antrag der AHV-Zweigstelle und eröffnet der Ansprecherin
+oder dem Ansprecher den Entscheid mit Verfügung.
 2
 
 Die AKB überweist die Ergänzungsleistungen grundsätzlich auf ein Bankoder Postkonto. In einzelnen Fällen kann sie
@@ -658,27 +661,26 @@ Mit Abschluss der Rückerstattungsvereinbarung gelten insbesondere folgende Bedi
 a
 b
 c
-d
-
 1)
 
 Die Höhe der Rückerstattung wird pro rata temporis berechnet.
 Der zurückzuerstattende Betrag ist am 31. Januar 2011 fällig.
 Für Rückerstattungen nach dem 1. Februar 2011 wird ein Verzugszins gemäss Absatz 4 geschuldet.
-Die Rückerstattung muss bis spätestens Ende 2020 erfolgen.
-
 BSG 842.111.1
 
 841.311
 
 14
 
-4
+d
 
+Die Rückerstattung muss bis spätestens Ende 2020 erfolgen.
 Die Höhe des Verzugszinses richtet sich im 2011 nach dem hypothekarischen
 Referenzzinssatz gemäss Bundesamt für Wohnungswesen. In den Folgejahren
 richtet sich die Höhe des Verzugszinses nach dem hypothekarischen Referenzzinssatz vom März des jeweiligen Vorjahres und wird um einen Zuschlag erhöht. Der Zuschlag beträgt im 2012 0.25 Prozent und erhöht sich in den Folge jahren um jeweils weitere 0.25 Prozent. Ab 2017 erhöht sich der Zuschlag nicht
 mehr.
+4
+
 Art. 33b * Dahinfallen der bedingten Rückerstattungspflicht
 1
 Eine mit der Gewährung eines Investitionsbeitrags auferlegte Rückerstattungspflicht für den Fall der ganzen oder teilweisen Veräusserung des Heims
@@ -1001,8 +1003,80 @@ BAG-Fundstelle
 15-78
 
 841.311
+Beschluss
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
 
 18
+Inkrafttreten
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+Element
+Art. 3 Abs. 1, a
+Art. 3 Abs. 1, b
+Art. 3 Abs. 1, c
+Art. 3 Abs. 1, d
+Art. 16 Abs. 2, b
+Art. 16 Abs. 3
+Art. 16 Abs. 4
+Art. 16 Abs. 5
+Art. 16 Abs. 8
+Art. 17 Abs. 2
+Art. 17 Abs. 3
+Art. 17 Abs. 8
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+16-064
+16-064
+16-064
+16-064
+16-064
+16-064
+16-064
+16-064
+16-064
+16-064
+16-064
+16-064
+
+19
+
+841.311
 
 Änderungstabelle - nach Artikel
 Element
@@ -1013,8 +1087,12 @@ Art. 3
 Art. 3
 Art. 3 Abs. 1
 Art. 3 Abs. 1, a
+Art. 3 Abs. 1, a
+Art. 3 Abs. 1, b
 Art. 3 Abs. 1, b
 Art. 3 Abs. 1, c
+Art. 3 Abs. 1, c
+Art. 3 Abs. 1, d
 Art. 3 Abs. 1, d
 Art. 3 Abs. 3
 Art. 3a
@@ -1027,27 +1105,23 @@ Art. 14 Abs. 3
 Art. 16
 Art. 16 Abs. 2, b
 Art. 16 Abs. 2, b
+Art. 16 Abs. 2, b
 Art. 16 Abs. 3
 Art. 16 Abs. 3
+Art. 16 Abs. 3
+Art. 16 Abs. 4
+Art. 16 Abs. 5
 Art. 16 Abs. 5
 Art. 16 Abs. 5
 Art. 16 Abs. 6
 Art. 16 Abs. 8
+Art. 16 Abs. 8
 Art. 17
 Art. 17 Abs. 2
+Art. 17 Abs. 2
+Art. 17 Abs. 3
 Art. 17 Abs. 3
 Art. 17 Abs. 4
-Art. 17 Abs. 6
-Titel 3a
-Art. 33a
-Art. 33b
-Art. 34 Abs. 2
-Art. 34 Abs. 2
-Titel T1
-Art. T1-1
-Titel T2
-Art. T2-1
-Anhang 1
 
 Beschluss
 16.09.2009
@@ -1057,9 +1131,13 @@ Beschluss
 26.10.2011
 17.09.2014
 16.09.2015
+19.10.2016
 16.09.2015
+19.10.2016
 16.09.2015
+19.10.2016
 16.09.2015
+19.10.2016
 17.09.2014
 26.10.2011
 11.08.2010
@@ -1071,27 +1149,23 @@ Beschluss
 17.10.2012
 12.03.2014
 16.09.2015
+19.10.2016
 12.03.2014
 16.09.2015
+19.10.2016
+19.10.2016
 12.03.2014
 16.09.2015
+19.10.2016
 12.03.2014
 12.03.2014
+19.10.2016
 12.03.2014
 16.09.2015
+19.10.2016
 16.09.2015
+19.10.2016
 26.03.2014
-16.09.2015
-11.08.2010
-11.08.2010
-11.08.2010
-08.12.2010
-17.10.2012
-17.10.2012
-17.10.2012
-17.09.2014
-17.09.2014
-17.09.2014
 
 Inkrafttreten
 01.01.2010
@@ -1101,9 +1175,13 @@ Inkrafttreten
 01.01.2012
 01.01.2015
 01.01.2016
+01.01.2017
 01.01.2016
+01.01.2017
 01.01.2016
+01.01.2017
 01.01.2016
+01.01.2017
 01.01.2015
 01.01.2012
 01.01.2011
@@ -1115,27 +1193,23 @@ Inkrafttreten
 01.01.2013
 01.04.2014
 01.01.2016
+01.01.2017
 01.04.2014
 01.01.2016
+01.01.2017
+01.01.2017
 01.04.2014
 01.01.2016
+01.01.2017
 01.04.2014
 01.04.2014
+01.01.2017
 01.04.2014
 01.01.2016
+01.01.2017
 01.01.2016
+01.01.2017
 28.04.2014
-01.01.2016
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2015
-01.01.2015
-01.01.2015
 
 Änderung
 Erstfassung
@@ -1149,6 +1223,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -1164,12 +1242,110 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
 geändert
 geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+09-108
+11-127
+12-87
+09-141
+11-127
+14-84
+15-78
+16-064
+15-78
+16-064
+15-78
+16-064
+15-78
+16-064
+14-84
+11-127
+10-63
+11-127
+10-63
+11-127
+14-9
+14-9
+12-87
+14-35
+15-78
+16-064
+14-35
+15-78
+16-064
+16-064
+14-35
+15-78
+16-064
+14-35
+14-35
+16-064
+14-35
+15-78
+16-064
+15-78
+16-064
+14-36
+
+841.311
+Element
+Art. 17 Abs. 6
+Art. 17 Abs. 8
+Titel 3a
+Art. 33a
+Art. 33b
+Art. 34 Abs. 2
+Art. 34 Abs. 2
+Titel T1
+Art. T1-1
+Titel T2
+Art. T2-1
+Anhang 1
+
+20
+Beschluss
+16.09.2015
+19.10.2016
+11.08.2010
+11.08.2010
+11.08.2010
+08.12.2010
+17.10.2012
+17.10.2012
+17.10.2012
+17.09.2014
+17.09.2014
+17.09.2014
+
+Inkrafttreten
+01.01.2016
+01.01.2017
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2015
+01.01.2015
+01.01.2015
+
+Änderung
+eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -1182,38 +1358,8 @@ eingefügt
 Inhalt geändert
 
 BAG-Fundstelle
-09-108
-11-127
-12-87
-09-141
-11-127
-14-84
 15-78
-15-78
-15-78
-15-78
-14-84
-11-127
-10-63
-11-127
-10-63
-11-127
-14-9
-14-9
-12-87
-14-35
-15-78
-14-35
-15-78
-14-35
-15-78
-14-35
-14-35
-14-35
-15-78
-15-78
-14-36
-15-78
+16-064
 10-63
 10-63
 10-63
@@ -1224,10 +1370,6 @@ BAG-Fundstelle
 14-84
 14-84
 14-84
-
-19
-
-841.311
 
 1
 

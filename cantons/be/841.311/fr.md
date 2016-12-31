@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "841.311"
 title: "Einführungsverordnung zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/103623/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/103630/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19943"
 format: "pdf"
 ---
@@ -16,32 +16,24 @@ format: "pdf"
 Ordonnance
 portant introduction de la loi fédérale sur les prestations
 complémentaires à l'AVS et à l'AI (Oi LPC)
-du 16.09.2009 (état au 01.01.2016)
+du 16.09.2009 (état au 01.01.2017)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 2, alinéa 2, 10, alinéa 2, 14 et 21 de la loi fédérale du 6 octobre
-2006 sur les prestations complémentaires à l’AVS et à l’AI (loi sur les
-prestations complémentaires, LPC)1), les articles 5 et 6, alinéa 3 de la loi du 27
-novembre 2008 portant introduction de la loi fédérale sur les prestations
-complémentaires à l’AVS et à l’AI (LiLPC)2),
-sur proposition de la Direction de la justice, des affaires communales et des
-affaires ecclésiastiques,
+2006 sur les prestations complémentaires à l’AVS et à l’AI (loi sur les prestations complémentaires, LPC)1), les articles 5 et 6, alinéa 3 de la loi du 27 novembre 2008 portant introduction de la loi fédérale sur les prestations complémentaires à l’AVS et à l’AI (LiLPC)2),
+sur proposition de la Direction de la justice, des affaires communales et des affaires ecclésiastiques,
 arrête:
 
 1 Prestation complémentaire annuelle
 Art. 1
 Définition du foyer
 1
-Sont considérées comme des foyers les institutions qui disposent d’une
-autorisation cantonale d’exploiter en vertu de l’ordonnance du 18 septembre
-1996 sur les foyers et les ménages privés prenant en charge des personnes
-tributaires de soins (ordonnance sur les foyers, OFoy) 3) ou de l’ordonnance du
-4 juillet 1979 réglant le placement d’enfants4).
+Sont considérées comme des foyers les institutions qui disposent d’une autorisation cantonale d’exploiter en vertu de l’ordonnance du 18 septembre 1996
+sur les foyers et les ménages privés prenant en charge des personnes tributaires de soins (ordonnance sur les foyers, OFoy) 3) ou de l’ordonnance du 4
+juillet 1979 réglant le placement d’enfants4).
 2
 
-Si l’octroi de l’autorisation d’exploiter a été délégué à une autorité
-communale, l’autorisation d’exploiter ainsi octroyée par l’autorité communale
-est assimilée à une autorisation d’exploiter cantonale.
+Si l’octroi de l’autorisation d’exploiter a été délégué à une autorité communale, l’autorisation d’exploiter ainsi octroyée par l’autorité communale est assimilée à une autorisation d’exploiter cantonale.
 
 1)
 
@@ -61,8 +53,7 @@ RSB 213.223
 
 Art. 2 *
 
-Frais de séjour imputables maximaux pour les foyers ou les
-hôpitaux
+Frais de séjour imputables maximaux pour les foyers ou les hôpitaux
 1. Catégorie de foyers et d’hôpitaux
 1
 Les frais de séjour imputables maximaux pour les foyers et les hôpitaux sont
@@ -70,14 +61,12 @@ Les frais de séjour imputables maximaux pour les foyers et les hôpitaux sont
 a
 
 les foyers et les hôpitaux qui figurent sur une liste cantonale des hôpitaux
-et des établissements médico-sociaux au sens de l’article 39 de la loi
-fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)5) et qui, entre
-le 1er janvier 1991 et le 31 décembre 2010,
+et des établissements médico-sociaux au sens de l’article 39 de la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal) 5) et qui, entre le
+1er janvier 1991 et le 31 décembre 2010,
 1. n’ont reçu aucune subvention d’investissement du canton de Berne
 au sens de la législation sur l’aide sociale ou
 2. ont reçu des subventions d’investissement du canton de Berne au
-sens de la législation sur l’aide sociale et les ont remboursées
-jusqu’au 31 janvier 2011 ou
+sens de la législation sur l’aide sociale et les ont remboursées jusqu’au 31 janvier 2011 ou
 3. ont reçu des subventions d’investissement du canton de Berne au
 sens de la législation sur l’aide sociale et ont conclu avec la Direction
 de la santé publique et de la prévoyance sociale une convention au
@@ -95,14 +84,13 @@ les foyers et les hôpitaux qui figurent sur la liste des hôpitaux et des
 entre le 1er janvier 1991 et le 31 décembre 2010 des subventions
 d’investissement du canton de Berne au sens de la législation sur
 l’aide sociale, ne les ont pas remboursées jusqu’au 31 janvier 2011
-et n’ont conclu avec la Direction de la santé publique et de la
-prévoyance sociale aucune convention au sujet de leur
-remboursement ainsi que
+et n’ont conclu avec la Direction de la santé publique et de la prévoyance sociale aucune convention au sujet de leur remboursement
+ainsi que
 2. tous les autres foyers du canton de Berne;
 les foyers situés à l’extérieur du canton de Berne, qui sont considérés
 dans le canton d’implantation comme des homes au sens de l’article 25a
-de l’ordonnance fédérale du 15 janvier 1971 sur les prestations
-complémentaires à l’assurance-vieillesse, survivants et invalidité (OPCAVS/AI) et qui ne sont pas visés à la lettre a.
+de l’ordonnance fédérale du 15 janvier 1971 sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité (OPC-AVS/AI)
+et qui ne sont pas visés à la lettre a.
 
 RS 832.10
 
@@ -117,48 +105,38 @@ des hôpitaux et établissements médico-sociaux
 du canton de Berne
 1
 Pour les personnes séjournant en permanence ou pour une longue durée
-dans un foyer ou dans un hôpital figurant sur la liste des hôpitaux et
-établissements médico-sociaux du canton de Berne (art. 2, lit. a), les montants
-journaliers maximaux reconnus au titre de dépenses sont les suivants: *
+dans un foyer ou dans un hôpital figurant sur la liste des hôpitaux et établissements médico-sociaux du canton de Berne (art. 2, lit. a), les montants journaliers maximaux reconnus au titre de dépenses sont les suivants: *
 a * Degré de soins 0:
-CHF 160.80
+CHF 161.55
 b * Degré de soins 1:
-CHF 162.35
+CHF 163.20
 c * Degré de soins 2:
-CHF 174.45
+CHF 175.50
 d * Degré de soins 3 à 12:
-CHF 182.40
+CHF 183.15
 2
-Les soins requis sont attribués au moyen du système d’évaluation BESA
-(Bewohnerinnen-Einstufungsund Abrechnungssystem
-[Système
-de
-classification en degrés de soins et de décompte des prestations concernant
-les résidants]) ou RAI/RUG (Resident Assessment Instrument/ Resource
-Utilization Group).
+Les soins requis sont attribués au moyen du système d’évaluation BESA (Bewohnerinnen-Einstufungs- und Abrechnungssystem [Système de classification
+en degrés de soins et de décompte des prestations concernant les résidants])
+ou RAI/RUG (Resident Assessment Instrument/ Resource Utilization Group).
 3
 
 Pour les personnes séjournant en permanence ou pour une longue durée
-dans un foyer ou dans un hôpital figurant sur la liste des hôpitaux et
-établissements médico-sociaux du canton de Berne, le degré de soins dans le
-cadre du système BESA est attribué au moyen du catalogue des prestations de
-2010. La version du logiciel doit être au moins la version 4.0. Le degré de soins
-dans le cadre du système RAI/RUG est attribué au moyen de la version
-RAI/RUG 2.0 (indice suisse, Berne 2015). *
+dans un foyer ou dans un hôpital figurant sur la liste des hôpitaux et établissements médico-sociaux du canton de Berne, le degré de soins dans le cadre du
+système BESA est attribué au moyen du catalogue des prestations de 2010. La
+version du logiciel doit être au moins la version 4.0. Le degré de soins dans le
+cadre du système RAI/RUG est attribué au moyen de la version RAI/RUG 2.0
+(indice suisse, Berne 2015). *
 4
 
 Le résultat de l’examen des soins requis permet, au moyen du tableau de
-l’annexe 1, de fixer le degré de soins selon le système central. Celui-ci est
-déterminant pour le calcul des prestations complémentaires.
+l’annexe 1, de fixer le degré de soins selon le système central. Celui-ci est déterminant pour le calcul des prestations complémentaires.
 5
 
 Les informations nécessaires au calcul des prestations complémentaires pour
 les personnes séjournant en permanence ou pour une longue durée dans un
-foyer ou dans un hôpital figurant sur la liste des hôpitaux et établissements
-médico-sociaux du canton de Berne doivent être transcrites sur une attestation
-de tarif reconnue par la Caisse de compensation du canton de Berne (CCB).
-Elles doivent être confirmées sur l’attestation de tarif par un membre du corps
-médical ainsi que par la direction du foyer ou de l’hôpital.
+foyer ou dans un hôpital figurant sur la liste des hôpitaux et établissements médico-sociaux du canton de Berne doivent être transcrites sur une attestation de
+tarif reconnue par la Caisse de compensation du canton de Berne (CCB). Elles
+doivent être confirmées sur l’attestation de tarif par un membre du corps médical ainsi que par la direction du foyer ou de l’hôpital.
 
 841.311
 
@@ -166,27 +144,22 @@ médical ainsi que par la direction du foyer ou de l’hôpital.
 
 Art. 3a *
 
-3. Foyers et hôpitaux figurant sur la liste des hôpitaux et
-établissements médico-sociaux d’un autre canton
+3. Foyers et hôpitaux figurant sur la liste des hôpitaux et établissements médico-sociaux d’un autre canton
 1
 Les frais de séjour imputables maximaux pour les personnes séjournant en
-permanence ou pour une longue durée dans un foyer ou dans un hôpital
-figurant sur la liste des hôpitaux et établissements médico-sociaux d’un autre
-canton (art. 2, lit. a) sont régis par l’article 3, alinéa 1.
+permanence ou pour une longue durée dans un foyer ou dans un hôpital figurant sur la liste des hôpitaux et établissements médico-sociaux d’un autre canton (art. 2, lit. a) sont régis par l’article 3, alinéa 1.
 2
 
 Pour les personnes séjournant en permanence ou pour une longue durée
-dans un foyer ou dans un hôpital figurant sur la liste des hôpitaux et
-établissements médico-sociaux d’un autre canton, les soins requis et le degré
-de soins sont attribués en vertu de l’article 3, alinéas 2 et 4.
+dans un foyer ou dans un hôpital figurant sur la liste des hôpitaux et établissements médico-sociaux d’un autre canton, les soins requis et le degré de soins
+sont attribués en vertu de l’article 3, alinéas 2 et 4.
 3
 
 Les informations nécessaires au calcul des prestations complémentaires pour
 les personnes séjournant en permanence ou pour une longue durée dans un
-foyer ou dans un hôpital figurant sur la liste des hôpitaux et établissements
-médico-sociaux d’un autre canton doivent être transcrites sur une attestation
-de tarif reconnue par ce dernier. Elles doivent être confirmées sur l’attestation
-de tarif par les personnes que le canton en question aura désignées.
+foyer ou dans un hôpital figurant sur la liste des hôpitaux et établissements médico-sociaux d’un autre canton doivent être transcrites sur une attestation de
+tarif reconnue par ce dernier. Elles doivent être confirmées sur l’attestation de
+tarif par les personnes que le canton en question aura désignées.
 Art. 4 *
 4. Foyers et hôpitaux au sens de l’article 2, lettre b
 1
@@ -196,9 +169,7 @@ maximal journalier de 135 francs.
 2
 
 Les informations nécessaires au calcul des prestations complémentaires
-doivent être transcrites sur l’attestation de tarif reconnue par la Caisse de
-compensation du canton de Berne (CCB). Elles doivent être confirmées par la
-direction du foyer ou de l’hôpital.
+doivent être transcrites sur l’attestation de tarif reconnue par la Caisse de compensation du canton de Berne (CCB). Elles doivent être confirmées par la direction du foyer ou de l’hôpital.
 Art. 5 *
 5. Foyers au sens de l’article 2, lettre c *
 1
@@ -222,22 +193,19 @@ Art. 7
 Rapport aux prestations d’autres assurances
 1
 Un droit au remboursement des frais au sens de l’article 6 LiLPC n’existe que
-dans la mesure où ces frais ne sont pas déjà pris en charge par d’autres
-assurances.
+dans la mesure où ces frais ne sont pas déjà pris en charge par d’autres assu rances.
 2
 
-L’octroi d’une allocation pour impotent de l’AVS, de l’AI, de l’assuranceaccidents ou de l’assurance militaire n’est pas assimilé à une prise en charge
-par d’autres assurances.
+L’octroi d’une allocation pour impotent de l’AVS, de l’AI, de l’assurance- accidents ou de l’assurance militaire n’est pas assimilé à une prise en charge par
+d’autres assurances.
 Art. 8
 
 Montant des frais de maladie et d’invalidité à rembourser
 1. Principe
 1
-Les frais de maladie et d’invalidité sont remboursés par année civile au
-maximum à concurrence des montants prévus par l’article 14, alinéas 3 à 5
-LPC et l’article 19b de l’ordonnance du Conseil fédéral du 15 janvier 1971 sur
-les prestations complémentaires à l’assurance-vieillesse, survivants et
-invalidité (OPC AVS/AI)1).
+Les frais de maladie et d’invalidité sont remboursés par année civile au maximum à concurrence des montants prévus par l’article 14, alinéas 3 à 5 LPC et
+l’article 19b de l’ordonnance du Conseil fédéral du 15 janvier 1971 sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité (OPC
+AVS/AI)1).
 Art. 9
 2. Droit pendant une partie de l’année
 1
@@ -247,15 +215,12 @@ peut néanmoins être remboursé.
 Art. 10
 3. Obtention d’une allocation pour impotent
 1
-En cas d’augmentation du montant remboursable au sens de l’article 14,
-alinéa 4 LPC ou de l’article 19b OPC AVS/AI, l’allocation pour impotent de l’AI
-ou de l’assurance-accidents est déduite des frais, dûment établis, au sens des
-articles 15, 16 et 18. Le remboursement ne peut toutefois pas être inférieur au
+En cas d’augmentation du montant remboursable au sens de l’article 14, alinéa 4 LPC ou de l’article 19b OPC AVS/AI, l’allocation pour impotent de l’AI ou
+de l’assurance-accidents est déduite des frais, dûment établis, au sens des articles 15, 16 et 18. Le remboursement ne peut toutefois pas être inférieur au
 montant selon l’article 14, alinéa 3, lettre a LPC.
 2
 
-Dans la mesure où l’assurance-maladie a pris en compte l’allocation pour
-impotent de l’AI ou de l’assurance-accidents pour fixer le montant des frais de
+Dans la mesure où l’assurance-maladie a pris en compte l’allocation pour impotent de l’AI ou de l’assurance-accidents pour fixer le montant des frais de
 soins à domicile qu’elle est tenue de rembourser, l’allocation pour impotent
 n’est pas déduite des frais considérés.
 3
@@ -273,18 +238,15 @@ RS 831.301
 Art. 11
 Lieu de l’origine des frais
 1
-Les frais de maladie et d’invalidité qui sont causés en Suisse sont
-remboursés.
+Les frais de maladie et d’invalidité qui sont causés en Suisse sont remboursés.
 2
 
 a
 b
 
 Les frais causés à l’étranger sont remboursés uniquement
-si les mesures médicales se sont révélées indispensables pendant un
-séjour hors de Suisse ou
-si les mesures indiquées du point de vue médical ne pouvaient être
-appliquées qu’à l’étranger.
+si les mesures médicales se sont révélées indispensables pendant un séjour hors de Suisse ou
+si les mesures indiquées du point de vue médical ne pouvaient être appliquées qu’à l’étranger.
 
 Art. 12
 Période déterminante pour le remboursement
@@ -293,12 +255,9 @@ Les frais de maladie et d’invalidité sont remboursés pour l’année civile 
 cours de laquelle la facturation a été établie.
 Art. 13
 
-Examen du caractère économique et de l’opportunité des
-prestations
+Examen du caractère économique et de l’opportunité des prestations
 1
-La CCB peut demander au cas par cas à des services spécialisés de
-déterminer le caractère économique et l’opportunité de la fourniture des
-prestations.
+La CCB peut demander au cas par cas à des services spécialisés de déterminer le caractère économique et l’opportunité de la fourniture des prestations.
 
 2.2 Les différents types de frais
 Art. 14
@@ -309,19 +268,15 @@ autorisation cantonale de pratiquer à titre indépendant délivrée par le cant
 dans lequel ils exercent leur profession.
 2
 
-Le tarif de l’assurance-accidents, de l’assurance militaire et de l’assuranceinvalidité (tarif AA/AM/AI)1) pour le remboursement des honoraires des
-prestations dentaires et le tarif AA/AM/AI pour le remboursement des travaux
-de technique dentaire sont déterminants.
+Le tarif de l’assurance-accidents, de l’assurance militaire et de l’assuranceinvalidité (tarif AA/AM/AI)1) pour le remboursement des honoraires des prestations dentaires et le tarif AA/AM/AI pour le remboursement des travaux de technique dentaire sont déterminants.
 3
 
 Si le coût du traitement dentaire (frais de laboratoire inclus) risque, selon
-toute vraisemblance, de dépasser 1500 francs, un devis conforme aux
-positions du tarif AA/AM/AI doit être établi. *
+toute vraisemblance, de dépasser 1500 francs, un devis conforme aux positions du tarif AA/AM/AI doit être établi. *
 
 1)
 
-A commander auprès du Service central des tarifs médicaux LAA, case postale 4358, 6002
-Lucerne
+A commander auprès du Service central des tarifs médicaux LAA, case postale 4358, 6002 Lu cerne
 
 7
 
@@ -358,18 +313,15 @@ un foyer ou un hôpital de personnes souffrant de déficits cognitifs ou de
 maladies psychiques, vivant seules et ayant occasionnellement besoin
 d’un contrôle ou d’une surveillance minime;
 b
-l’accompagnement lors de promenades hors du domicile visant à
-préserver la mobilité, à maintenir un contact avec le monde extérieur et à
-prévenir l’immobilité, l’isolement social et la souffrance psychique;
+l’accompagnement lors de promenades hors du domicile visant à préserver la mobilité, à maintenir un contact avec le monde extérieur et à prévenir l’immobilité, l’isolement social et la souffrance psychique;
 c
 l’aide apportée lors d’enchaînement de mouvements, en dehors de toute
 séquence thérapeutique, visant à maintenir ou à rétablir les capacités ou
 l’autonomie de la personne;
 d
 la présence d’une personne permettant de décharger ponctuellement les
-membres de la famille s’occupant d’une personne mourante, en
-complément aux prestations de soins palliatifs ou d’un adulte souffrant de
-déficits cognitifs qui nécessitent une surveillance permanente et
+membres de la famille s’occupant d’une personne mourante, en complément aux prestations de soins palliatifs ou d’un adulte souffrant de déficits
+cognitifs qui nécessitent une surveillance permanente et
 e
 l’installation, la location et la maintenance d’un système d’appel d’urgence
 pour les personnes qui courent des risques de chutes, afin d’éviter leur
@@ -390,26 +342,24 @@ RS 832.112.31
 
 b*
 
-démontrent, en présentant un certificat médical détaillé, qu’elles
-remplissent les conditions énumérées à l’alinéa 1.
+démontrent, en présentant un rapport médical succinct de dix lignes au
+plus, qu’elles remplissent les conditions énumérées à l’alinéa 1.
 3
-Le certificat médical détaillé (al. 2, lit. b) est présenté lorsqu’un nouveau
-besoin se manifeste ou que le besoin se modifie. *
+Le rapport médical succinct de dix lignes au plus (al. 2, lit. b) est présenté
+lorsqu’un nouveau besoin se manifeste ou que le besoin se modifie. *
 4
 
 Ont également droit à la prestation prévue à l’alinéa 1, lettre d les personnes
 qui ne bénéficient pas d’une allocation pour impotent, lorsqu’elles souffrent
-d’une maladie progressive, à un stade très avancé et qui, au moment où la
-maladie ne réagit plus à un traitement curatif, n’ont plus qu’une espérance de
-vie limitée. Il convient de prouver la nécessité de recourir à cette prestation au
-moyen d’un certificat médical détaillé qui précise dans quelle mesure les
-conditions prévues à l’alinéa 1, lettre d sont remplies. 1)
+d’une maladie progressive, à un stade très avancé et qui, au moment où la maladie ne réagit plus à un traitement curatif, n’ont plus qu’une espérance de vie
+limitée. Il convient de prouver la nécessité de recourir à cette prestation au
+moyen d’un rapport médical succinct de dix lignes au plus qui précise dans
+quelle mesure les conditions prévues à l’alinéa 1, lettre d sont remplies. 1) *
 5
 
-Lorsque l’attestation du besoin est démontrée par un certificat médical
-détaillé, au sens de l’alinéa 2, lettre b, les frais pour les prestations au sens de
-l’alinéa 1 sont remboursés à un tarif horaire de 46 francs au maximum, avec un
-forfait de déplacement journalier de 5 francs. *
+Lorsque l’attestation du besoin est démontrée par un rapport médical succinct
+de dix lignes au plus, au sens de l’alinéa 2, lettre b, les frais pour les prestations au sens de l’alinéa 1 sont remboursés à un tarif horaire de 46 francs au
+maximum, avec un forfait de déplacement journalier de 5 francs. *
 6
 
 Si la personne assurée vit dans un appartement protégé rattaché à un foyer
@@ -417,14 +367,12 @@ qui fournit les prestations, aucun forfait de déplacement au sens de l'alinéa 
 n'est remboursé. *
 7
 
-Les frais d’aide ainsi que les frais découlant des tâches d’assistance
-dispensées par des membres de la famille sont remboursés au tarif horaire de
-25 francs et jusqu’à concurrence de la perte de gain au plus si lesdits membres
-de la famille2)
+Les frais d’aide ainsi que les frais découlant des tâches d’assistance dispensées par des membres de la famille sont remboursés au tarif horaire de 25
+francs et jusqu’à concurrence de la perte de gain au plus si lesdits membres de
+la famille2)
 a
 
-ne sont pas pris en compte dans le calcul de la prestation
-complémentaire;
+ne sont pas pris en compte dans le calcul de la prestation complémentaire;
 b
 subissent, en raison des prestations fournies, une perte de gain notable
 pendant une période prolongée et
@@ -432,8 +380,8 @@ c
 n’ont pas encore atteint l’âge ordinaire donnant droit à la rente de l’AVS.
 8
 La personne assurée a droit au remboursement des frais au sens de l'alinéa 7
-sur présentation d'un certificat médical détaillé indiquant dans quelle mesure
-les conditions énumérées à l'alinéa 1 sont remplies. *
+sur présentation d'un rapport médical succinct de dix lignes au plus indiquant
+dans quelle mesure les conditions énumérées à l'alinéa 1 sont remplies. *
 Art. 17 *
 3. Aide et tâches d’assistance au ménage
 1
@@ -451,19 +399,18 @@ Ancien alinéa 6
 
 2
 
-Lorsqu’une attestation du besoin au sens de l’alinéa 3 et un certificat médical
-détaillé démontrent que ces prestations sont nécessaires pour la personne
-assurée, les frais pour les prestations au sens de l’alinéa 1 sont remboursés à
-un tarif horaire de 46 francs au maximum, avec un forfait de déplacement
-journalier de 5 francs. *
+Lorsqu’une attestation du besoin au sens de l’alinéa 3 et un rapport médical
+succinct de dix lignes au plus démontrent que ces prestations sont nécessaires
+pour la personne assurée, les frais pour les prestations au sens de l’alinéa 1
+sont remboursés à un tarif horaire de 46 francs au maximum, avec un forfait de
+déplacement journalier de 5 francs. *
 3
 
 Le besoin est établi au moyen du formulaire d’évaluation des besoins (aide au
 ménage) de l’Association cantonale bernoise d’aide et de soins à domicile ou
 du Resident Assessment Instrument-Home-Care (RAI-HC, Formulaire Module
-Ménage). Le formulaire d’évaluation, accompagné du certificat médical détaillé
-(al. 2), est présenté lorsqu’un nouveau besoin se manifeste ou que le besoin
-se modifie. *
+Ménage). Le formulaire d’évaluation, accompagné du rapport médical succinct
+de dix lignes au plus (al. 2), est présenté lorsqu’un nouveau besoin se manifeste ou que le besoin se modifie. *
 4
 
 Si la personne assurée vit dans un appartement protégé rattaché à un foyer
@@ -471,14 +418,12 @@ qui fournit les prestations, aucun forfait de déplacement au sens de l'alinéa 
 n'est remboursé. *
 5
 
-Si une organisation fournit lors de la même intervention des prestations
-d’assistance et des prestations d’aide ménagère, un seul forfait de
-déplacement est remboursé.
+Si une organisation fournit lors de la même intervention des prestations d’assistance et des prestations d’aide ménagère, un seul forfait de déplacement est
+remboursé.
 6
 
 Si la personne assurée ne touche pas d’allocation pour impotent, un montant
-annuel maximum de 9600 francs sera versé pour des prestations d’aide
-ménagère (al. 2 à 5). *
+annuel maximum de 9600 francs sera versé pour des prestations d’aide ménagère (al. 2 à 5). *
 7
 
 Les frais inhérents à l’aide fournie par les membres de la famille ou par des
@@ -488,8 +433,7 @@ jusqu’à concurrence de 25 francs l’heure et de 4800 francs par année.
 8
 
 La personne assurée a droit au remboursement des frais au sens de l'alinéa
-71) sur présentation d'un certificat médical détaillé indiquant dans quelle
-mesure les prestations d’aide ménagère lui sont nécessaires.
+71) sur présentation d'un rapport médical succinct de dix lignes au plus indiquant dans quelle mesure les prestations d’aide ménagère lui sont nécessaires. *
 
 1)
 
@@ -503,8 +447,7 @@ publications officielles; ACE n° 1266.
 Art. 18
 
 4. Aide, soins et tâches d’assistance à des personnes d’un degré
-d’impotence moyen ou grave par du personnel engagé
-directement
+d’impotence moyen ou grave par du personnel engagé directement
 1
 Les frais pour le personnel engagé directement pour des soins et des tâches
 d’assistance en vertu d’un contrat de travail sont remboursés aux bénéficiaires
@@ -517,12 +460,9 @@ prestations autorisé par l’article 51 de l’ordonnance du Conseil fédéral 
 27 juin 1995 sur l’assurance-maladie (OAMal)2) et que
 b
 le type et le volume des prestations, qui, en l’espèce, ne peuvent pas être
-dispensées par un fournisseur de prestations autorisé par l’article 51
-OAMal, et le profil exigé de la personne à engager aient été déterminés
-préalablement par un ou une spécialiste que la CCB désigne.
+dispensées par un fournisseur de prestations autorisé par l’article 51 OAMal, et le profil exigé de la personne à engager aient été déterminés préalablement par un ou une spécialiste que la CCB désigne.
 2
-Si la personne engagée ne répond pas au profil déterminé, il n’est pas
-remboursé de frais.
+Si la personne engagée ne répond pas au profil déterminé, il n’est pas remboursé de frais.
 Art. 19
 
 Aide, soins et tâches d’assistance à des invalides séjournant dans
@@ -564,9 +504,8 @@ Art. 20
 Cures balnéaires et séjours de convalescence prescrits par un
 médecin
 1
-Les frais afférents à des cures balnéaires prescrites par un médecin à la
-personne assurée sont remboursés, après déduction d’un montant approprié
-pour les frais d’entretien, si, durant la cure, celle-ci était sous contrôlemédical.
+Les frais afférents à des cures balnéaires prescrites par un médecin à la personne assurée sont remboursés, après déduction d’un montant approprié pour
+les frais d’entretien, si, durant la cure, celle-ci était sous contrôlemédical.
 2
 
 Les frais afférents à un séjour de convalescence de la personne assurée
@@ -576,8 +515,7 @@ après déduction d’un montant approprié pour les frais d’entretien, s’il
 prescrits par un médecin.
 3
 
-Les montants maximaux prévus aux articles 3, 4 ou 5 s’appliquent par
-analogie.
+Les montants maximaux prévus aux articles 3, 4 ou 5 s’appliquent par analogie.
 4
 
 Il n’est pas remboursé de frais, en dérogation à l’article 11, alinéa 2, pour les
@@ -585,11 +523,10 @@ cures balnéaires et les séjours de convalescence effectués à l’étranger.
 Art. 21
 Régime alimentaire
 1
-Les frais supplémentaires, dûment établis, occasionnés par un régime
-alimentaire médicalement nécessaire et prescrit par un médecin, sont
-considérés comme frais de maladie pour autant que la personne assurée ne
-vive pas dans un foyer ou dans un hôpital. Un montant annuel forfaitaire de
-2100 francs est remboursé.
+Les frais supplémentaires, dûment établis, occasionnés par un régime alimentaire médicalement nécessaire et prescrit par un médecin, sont considérés
+comme frais de maladie pour autant que la personne assurée ne vive pas dans
+un foyer ou dans un hôpital. Un montant annuel forfaitaire de 2100 francs est
+remboursé.
 Art. 22
 Transports
 1
@@ -605,9 +542,8 @@ les transports vers le centre de soins médicaux le plus proche,
 les transports vers des structures de jour (art. 19).
 2
 Les frais d’utilisation d’un moyen de transport public en deuxième classe sont
-remboursés pour les transports au sens de l’alinéa 1, lettres c et d. Si la
-maladie ou le handicap de la personne assurée l’oblige à recourir à un autre
-moyen de transport, les frais occasionnés sont remboursés.
+remboursés pour les transports au sens de l’alinéa 1, lettres c et d. Si la maladie ou le handicap de la personne assurée l’oblige à recourir à un autre moyen
+de transport, les frais occasionnés sont remboursés.
 Art. 23
 
 Moyens auxiliaires et appareils de soins
@@ -622,8 +558,7 @@ appareils de soins au sens de l’annexe 2 sont remboursés.
 
 2
 
-Les frais d’achat, et non les taxes de remise ou les frais de location sont
-remboursés lorsque
+Les frais d’achat, et non les taxes de remise ou les frais de location sont remboursés lorsque
 a
 b
 
@@ -638,14 +573,12 @@ Art. 24
 2. Attestation
 1
 Lorsqu’il apparaît douteux qu’un moyen auxiliaire ou un appareil de soins soit
-nécessaire, économique ou adéquat, la personne assurée doit produire une
-attestation délivrée par un médecin, un service social de l’aide aux invalides ou
+nécessaire, économique ou adéquat, la personne assurée doit produire une attestation délivrée par un médecin, un service social de l’aide aux invalides ou
 un service d’ergothérapie.
 2
 
 Pour ce qui est des appareils acoustiques, l’attestation au sens de l’alinéa 1
-doit être délivrée par un expert reconnu ou une experte reconnue par
-l’assurance-invalidité pour effectuer des expertises de tels appareils.
+doit être délivrée par un expert reconnu ou une experte reconnue par l’assurance-invalidité pour effectuer des expertises de tels appareils.
 3
 
 Les frais des examens sont remboursés.
@@ -655,11 +588,9 @@ Art. 25
 3. Remboursement en cas de remise de moyens auxiliaires par
 l’AVS
 1
-Les bénéficiaires d’une rente de vieillesse de l’AVS ont droit à un
-remboursement équivalant au tiers de la contribution fournie par l’AVS en
-faveur des moyens auxiliaires qui figurent dans l’annexe de l’ordonnance du
-DFI du 28 août 1978 concernant la remise de moyens auxiliaires par
-l’assurance-vieillesse (OMAV)1).
+Les bénéficiaires d’une rente de vieillesse de l’AVS ont droit à un remboursement équivalant au tiers de la contribution fournie par l’AVS en faveur des
+moyens auxiliaires qui figurent dans l’annexe de l’ordonnance du DFI du 28
+août 1978 concernant la remise de moyens auxiliaires par l’assurancevieillesse (OMAV)1).
 Art. 26
 4. Moyens auxiliaires et appareils de soins achetés à l’étranger
 1
@@ -670,8 +601,7 @@ Art. 27
 5. Remise et reprise d’appareils provenant de dépôts de l’AI
 1
 Si un moyen auxiliaire ou un appareil de soins remis en prêt est disponible
-dans un dépôt de l’AI, il n’est pas possible de prétendre à l’obtention d’un
-appareil neuf.
+dans un dépôt de l’AI, il n’est pas possible de prétendre à l’obtention d’un ap pareil neuf.
 1)
 
 RS 831.135.1
@@ -682,31 +612,24 @@ RS 831.135.1
 
 2
 
-La reprise, l’entreposage et la réutilisation de moyens auxiliaires et
-d’appareils de soins remis en prêt sont régis par les prescriptions de
-l’ordonnance du 29 novembre 1976 du DFI concernant la remise de moyens
-auxiliaires par l’assurance-invalidité (OMAI)2).
+La reprise, l’entreposage et la réutilisation de moyens auxiliaires et d’appareils de soins remis en prêt sont régis par les prescriptions de l’ordonnance du
+29 novembre 1976 du DFI concernant la remise de moyens auxiliaires par l’assurance-invalidité (OMAI)2).
 Art. 28
 
-6. Frais de réparation, d’adaptation, de renouvellement et
-dépenses résultant d’un entraînement particulier
+6. Frais de réparation, d’adaptation, de renouvellement et dépenses résultant d’un entraînement particulier
 1
 Les dispositions de l’ordonnance concernant la remise de moyens auxiliaires
 par l’assurance-invalidité s’appliquent par analogie au remboursement des frais
 de réparation, d’adaptation et de renouvellement ainsi qu’à celui des dépenses
-résultant d’un entraînement particulier à l’emploi de moyens auxiliaires ou
-d’appareils de soins.
+résultant d’un entraînement particulier à l’emploi de moyens auxiliaires ou d’ap pareils de soins.
 Art. 29
 Participation aux coûts au sens de l’article 64 LAMal
 1
-La participation prévue par l’article 64 LAMal aux coûts des prestations
-remboursées par l’assurance obligatoire des soins en vertu de l’article 24
-LAMal est remboursée.
+La participation prévue par l’article 64 LAMal aux coûts des prestations remboursées par l’assurance obligatoire des soins en vertu de l’article 24 LAMal
+est remboursée.
 2
 
-Si une personne assurée a opté pour une assurance-maladie avec une
-franchise plus élevée que le montant prévu par l’article 103, alinéa1 OAMal, la
-participation aux coûts remboursée s’élève à 1000 francs par année au plus.
+Si une personne assurée a opté pour une assurance-maladie avec une franchise plus élevée que le montant prévu par l’article 103, alinéa1 OAMal, la participation aux coûts remboursée s’élève à 1000 francs par année au plus.
 3
 
 La contribution journalière aux frais de séjour en cas d’hospitalisation prévue
@@ -720,8 +643,7 @@ La Caisse de compensation du canton de Berne (CCB) est compétente pour
 fixer et verser les prestations complémentaires.
 2
 
-Toute personne requérante doit faire valoir son droit aux prestations
-complémentaires par écrit auprès de l’agence AVS de son lieu de domicile.
+Toute personne requérante doit faire valoir son droit aux prestations complémentaires par écrit auprès de l’agence AVS de son lieu de domicile.
 3
 
 La personne requérante est en droit de se faire représenter si elle ne peut
@@ -747,8 +669,7 @@ La CCB examine la proposition de l’agence AVS et notifie sa décision par écr
 à la personne requérante.
 2
 
-La CCB vire en principe les prestations complémentaires sur un compte
-bancaire ou postal. Dans certains cas, elle peut
+La CCB vire en principe les prestations complémentaires sur un compte bancaire ou postal. Dans certains cas, elle peut
 a
 
 charger la poste ou l’agence AVS de les verser en espèces et assortir le
@@ -762,62 +683,52 @@ Si les circonstances le justifient, les prestations complémentaires peuvent
 Art. 33
 Compensation
 1
-Le remboursement de réductions de primes versées sur la base de
-l’ordonnance cantonale du 25 octobre 2000 sur l’assurance-maladie
-(OCAMal)1) peut être compensé par des prestations complémentaires échues.
+Le remboursement de réductions de primes versées sur la base de l’ordonnance cantonale du 25 octobre 2000 sur l’assurance-maladie (OCAMal) 1) peut
+être compensé par des prestations complémentaires échues.
 
 3a Remboursement des subventions d'investissement *
 Art. 33a * Remboursement volontaire
 1
-Les foyers et les hôpitaux qui figurent sur la liste des hôpitaux et des
-établissements médico-sociaux peuvent rembourser les subventions
-d’investissement versées entre le 1er janvier 1991 et le 31 décembre 2010 par
-le canton au sens de la législation sur l’aide sociale. Les subventions
-d’investissement qui sont versées pour des cas particuliers tels que le respect
-du standard Minergie 2010 ou des mesures de confortement parasismique ne
-sont pas concernées.
+Les foyers et les hôpitaux qui figurent sur la liste des hôpitaux et des établissements médico-sociaux peuvent rembourser les subventions d’investissement
+versées entre le 1er janvier 1991 et le 31 décembre 2010 par le canton au sens
+de la législation sur l’aide sociale. Les subventions d’investissement qui sont
+versées pour des cas particuliers tels que le respect du standard Minergie
+2010 ou des mesures de confortement parasismique ne sont pas concernées.
 2
 
-Les foyers et les hôpitaux qui veulent rembourser les subventions
-d’investissement doivent conclure une convention de remboursement avec la
-Direction de la santé publique et de la prévoyance sociale. Cette convention
-entre en vigueur le 1er janvier 2011.
+Les foyers et les hôpitaux qui veulent rembourser les subventions d’investissement doivent conclure une convention de remboursement avec la Direction
+de la santé publique et de la prévoyance sociale. Cette convention entre en vigueur le 1er janvier 2011.
 3
 
-Lors de la conclusion de la convention de remboursement, les conditions
-suivantes s’appliquent en particulier:
+Lors de la conclusion de la convention de remboursement, les conditions suivantes s’appliquent en particulier:
 a
 b
+c
 1)
 
 le montant du remboursement est calculé au pro rata du temps écoulé;
 le montant à rembourser est exigible au 31 janvier 2011;
+un intérêt moratoire au sens de l’alinéa 4 est dû pour les remboursements
+effectués après le 1er février 2011;
 RSB 842.111.1
 
 15
 
 841.311
 
-c
-
-un intérêt moratoire au sens de l’alinéa 4 est dû pour les remboursements
-effectués après le 1er février 2011;
 d
+
 le remboursement doit être effectué jusqu’à la fin 2020 au plus tard.
+Le montant de l’intérêt moratoire est fixé pour 2011 en fonction du taux hypo thécaire de référence fourni par l’Office fédéral du logement. Pour les années
+suivantes, le montant de l’intérêt moratoire est fixé selon le taux hypothécaire
+de référence du mois de mars de l’année précédente, augmenté d’un supplément. En 2012, le supplément s’élève à 0,25 pour cent puis s’accroît pour chacune des années suivantes de 0,25 pour cent. A partir de 2017, le supplément
+n’augmente plus.
 4
-Le montant de l’intérêt moratoire est fixé pour 2011 en fonction du taux
-hypothécaire de référence fourni par l’Office fédéral du logement. Pour les
-années suivantes, le montant de l’intérêt moratoire est fixé selon le taux
-hypothécaire de référence du mois de mars de l’année précédente, augmenté
-d’un supplément. En 2012, le supplément s’élève à 0,25 pour cent puis
-s’accroît pour chacune des années suivantes de 0,25 pour cent. A partir de
-2017, le supplément n’augmente plus.
+
 Art. 33b * Caducité de l’obligation de rembourser sous condition
 1
-L’obligation de rembourser imposée lors de l’octroi d’une subvention
-d’investissement pour les cas où le foyer ou l'hôpital ferait l’objet d’une
-aliénation totale ou partielle, changerait d’affectation ou verrait son exploitation
-suspendue ou restreinte, devient caduque si
+L’obligation de rembourser imposée lors de l’octroi d’une subvention d’investissement pour les cas où le foyer ou l'hôpital ferait l’objet d’une aliénation totale ou partielle, changerait d’affectation ou verrait son exploitation suspendue
+ou restreinte, devient caduque si
 a
 b
 
@@ -831,40 +742,34 @@ Appartements protégés
 Les appartements protégés rattachés à un foyer sont considérés jusqu’au 31
 décembre 2012 au plus tard comme faisant partie d’un foyer reconnu, si
 a
-b
-
-c
-d
-e
 
 le foyer dispose d’une autorisation d’exploiter au sens de l’ordonnance sur
 les foyers;
+b
 un système d’appel d’urgence est disponible et qu’en cas d’appel de ce
 type, une personne à même d’évaluer la situation et de demander l’aide
-nécessaire rejoigne dans les 15 minutes l’habitant ou l’habitante de
-l’appartement;
+nécessaire rejoigne dans les 15 minutes l’habitant ou l’habitante de l’appartement;
+c
 tous les habitants de ces appartements se voient délivrer une attestation
 de tarif prévoyant un degré de soins 0, munie de la mention «Modèle
 d’appartements protégés avec prestations de soins et d’assistance»;
+d
 le transfert vers le service hospitalier du foyer est possible à tout moment
 et que
+e
 tous les repas et le nettoyage de l’appartement sont compris dans la taxe.
+2
+Dans le cas de personnes qui ont vécu avant le 1 er janvier 2013 dans un appartement protégé rattaché à un foyer conformément à l’alinéa 1, ont bénéficié
+de prestations complémentaires annuelles et continuent à vivre dans un tel appartement, celui-ci reste considéré, à partir du 1 er janvier 2013 également,
+comme rattaché à un foyer reconnu. *
 
 841.311
 
 16
 
-2
-
-Dans le cas de personnes qui ont vécu avant le 1 er janvier 2013 dans un
-appartement protégé rattaché à un foyer conformément à l’alinéa 1, ont
-bénéficié de prestations complémentaires annuelles et continuent à vivre dans
-un tel appartement, celui-ci reste considéré, à partir du 1 er janvier 2013
-également, comme rattaché à un foyer reconnu. *
 3
 
-Le montant de 115 francs est reconnu au maximum comme dépense
-imputable.1)
+Le montant de 115 francs est reconnu au maximum comme dépense imputable.1)
 Art. 35
 Modification d’actes législatifs
 1
@@ -896,6 +801,14 @@ remplir les conditions prévues à l'article 16, alinéa 2, lettre a Oi LPC pour
 droit au remboursement de ces prestations si elles sont facturées entre le 1 er
 janvier 2013 et le 31 décembre 2014.
 
+T2 Disposition transitoire de la modification du 17.09.2014 *
+Art. T2-1 *
+1
+Pour toute personne séjournant en permanence ou pour une longue durée
+dans un foyer ou dans un hôpital figurant sur la liste des hôpitaux et établissements médico-sociaux du canton de Berne, le degré de soins fixé avant le 31
+décembre 2014 reste valable au plus tard jusqu'au 30 juin 2015, pour autant
+que les besoins de cette personne en matière de soins ne changent pas.
+
 1)
 2)
 3)
@@ -905,21 +818,9 @@ RSB 213.221
 RSB 215.321.5
 
 17
-
-841.311
-
-T2 Disposition transitoire de la modification du 17.09.2014 *
-Art. T2-1 *
-1
-Pour toute personne séjournant en permanence ou pour une longue durée
-dans un foyer ou dans un hôpital figurant sur la liste des hôpitaux et
-établissements médico-sociaux du canton de Berne, le degré de soins fixé
-avant le 31 décembre 2014 reste valable au plus tard jusqu'au 30 juin 2015,
-pour autant que les besoins de cette personne en matière de soins ne
-changent pas.
-
 Berne, le 16 septembre 2009
 
+841.311
 Au nom du Conseil-exécutif,
 le président: Käser
 le chancelier: Nuspliger
@@ -975,8 +876,7 @@ Décision
 16.09.2015
 16.09.2015
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2010
 01.01.2001
 01.01.2011
@@ -1154,11 +1054,34 @@ modifié
 19
 Décision
 16.09.2015
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
 
 841.311
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Elément
 
@@ -1167,10 +1090,46 @@ Modification
 Référence ROB
 
 Art. 17 al. 6
+Art. 3 al. 1, a
+Art. 3 al. 1, b
+Art. 3 al. 1, c
+Art. 3 al. 1, d
+Art. 16 al. 2, b
+Art. 16 al. 3
+Art. 16 al. 4
+Art. 16 al. 5
+Art. 16 al. 8
+Art. 17 al. 2
+Art. 17 al. 3
+Art. 17 al. 8
 
 introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 15-78
+16-064
+16-064
+16-064
+16-064
+16-064
+16-064
+16-064
+16-064
+16-064
+16-064
+16-064
+16-064
 
 841.311
 
@@ -1188,8 +1147,12 @@ Art. 3
 Art. 3
 Art. 3 al. 1
 Art. 3 al. 1, a
+Art. 3 al. 1, a
+Art. 3 al. 1, b
 Art. 3 al. 1, b
 Art. 3 al. 1, c
+Art. 3 al. 1, c
+Art. 3 al. 1, d
 Art. 3 al. 1, d
 Art. 3 al. 3
 Art. 3a
@@ -1202,26 +1165,22 @@ Art. 14 al. 3
 Art. 16
 Art. 16 al. 2, b
 Art. 16 al. 2, b
+Art. 16 al. 2, b
 Art. 16 al. 3
 Art. 16 al. 3
+Art. 16 al. 3
+Art. 16 al. 4
+Art. 16 al. 5
 Art. 16 al. 5
 Art. 16 al. 5
 Art. 16 al. 6
 Art. 16 al. 8
+Art. 16 al. 8
 Art. 17
 Art. 17 al. 2
+Art. 17 al. 2
 Art. 17 al. 3
-Art. 17 al. 4
-Art. 17 al. 6
-Titre 3a
-Art. 33a
-Art. 33b
-Art. 34 al. 2
-Art. 34 al. 2
-Titre T1
-Art. T1-1
-Titre T2
-Art. T2-1
+Art. 17 al. 3
 
 16.09.2009
 26.10.2011
@@ -1230,9 +1189,13 @@ Art. T2-1
 26.10.2011
 17.09.2014
 16.09.2015
+19.10.2016
 16.09.2015
+19.10.2016
 16.09.2015
+19.10.2016
 16.09.2015
+19.10.2016
 17.09.2014
 26.10.2011
 11.08.2010
@@ -1244,29 +1207,24 @@ Art. T2-1
 17.10.2012
 12.03.2014
 16.09.2015
+19.10.2016
 12.03.2014
 16.09.2015
+19.10.2016
+19.10.2016
 12.03.2014
 16.09.2015
+19.10.2016
 12.03.2014
 12.03.2014
+19.10.2016
 12.03.2014
 16.09.2015
+19.10.2016
 16.09.2015
-26.03.2014
-16.09.2015
-11.08.2010
-11.08.2010
-11.08.2010
-08.12.2010
-17.10.2012
-17.10.2012
-17.10.2012
-17.09.2014
-17.09.2014
+19.10.2016
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2010
 01.01.2012
 01.01.2013
@@ -1274,9 +1232,13 @@ vigueur
 01.01.2012
 01.01.2015
 01.01.2016
+01.01.2017
 01.01.2016
+01.01.2017
 01.01.2016
+01.01.2017
 01.01.2016
+01.01.2017
 01.01.2015
 01.01.2012
 01.01.2011
@@ -1288,26 +1250,22 @@ vigueur
 01.01.2013
 01.04.2014
 01.01.2016
+01.01.2017
 01.04.2014
 01.01.2016
+01.01.2017
+01.01.2017
 01.04.2014
 01.01.2016
+01.01.2017
 01.04.2014
 01.04.2014
+01.01.2017
 01.04.2014
 01.01.2016
+01.01.2017
 01.01.2016
-28.04.2014
-01.01.2016
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2015
-01.01.2015
+01.01.2017
 
 Modification
 
@@ -1324,6 +1282,10 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 modifié
 modifié
@@ -1339,21 +1301,17 @@ modifié
 modifié
 modifié
 modifié
-introduit
 modifié
 modifié
 modifié
 modifié
 introduit
-introduit
-introduit
-introduit
 modifié
 modifié
-introduit
-introduit
-introduit
-introduit
+modifié
+modifié
+modifié
+modifié
 
 09-108
 11-127
@@ -1362,9 +1320,13 @@ introduit
 11-127
 14-84
 15-78
+16-064
 15-78
+16-064
 15-78
+16-064
 15-78
+16-064
 14-84
 11-127
 10-63
@@ -1376,26 +1338,22 @@ introduit
 12-87
 14-35
 15-78
+16-064
 14-35
 15-78
+16-064
+16-064
 14-35
 15-78
+16-064
 14-35
 14-35
+16-064
 14-35
 15-78
+16-064
 15-78
-14-36
-15-78
-10-63
-10-63
-10-63
-11-3
-12-87
-12-87
-12-87
-14-84
-14-84
+16-064
 
 21
 
@@ -1405,20 +1363,79 @@ Elément
 
 Décision
 
+Art. 17 al. 4
+Art. 17 al. 6
+Art. 17 al. 8
+Titre 3a
+Art. 33a
+Art. 33b
+Art. 34 al. 2
+Art. 34 al. 2
+Titre T1
+Art. T1-1
+Titre T2
+Art. T2-1
 Annexe 1
 
+26.03.2014
+16.09.2015
+19.10.2016
+11.08.2010
+11.08.2010
+11.08.2010
+08.12.2010
+17.10.2012
+17.10.2012
+17.10.2012
+17.09.2014
+17.09.2014
 17.09.2014
 
-Entrée en
-vigueur
+Entrée en vigueur
+28.04.2014
+01.01.2016
+01.01.2017
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2015
+01.01.2015
 01.01.2015
 
 Modification
 
 Référence ROB
 
+modifié
+introduit
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
 Contenu modifié
 
+14-36
+15-78
+16-064
+10-63
+10-63
+10-63
+11-3
+12-87
+12-87
+12-87
+14-84
+14-84
 14-84
 
 1
