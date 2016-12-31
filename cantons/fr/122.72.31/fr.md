@@ -1,67 +1,57 @@
 ---
 jurisdiction: "FR"
 number: "122.72.31"
-title: "Verordnung über die Festsetzung der Gehaltsskalen des Staatspersonals für das Jahr 2014 und die Sparmassnahmen 2014–2016 (jährliche Gehaltserhöhung, Solidaritätsbeitrag)"
+title: "Verordnung über die Festsetzung der Gehaltsskalen des Staatspersonals für das Jahr 2017"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/24577/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/24579/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5502"
 format: "pdf"
 ---
 
 122.72.31
 Ordonnance
-du 9 décembre 2013
+du 5 décembre 2016
 
 concernant la fixation des échelles de traitements du
-personnel de l’Etat pour l’année 2014 et les mesures
-d’économies 2014–2016 (augmentation annuelle,
-contribution de solidarité)
+personnel de l’Etat pour l’année 2017
+
 Le Conseil d’Etat du canton de Fribourg
-Vu les articles 138a et 138b de la loi du 17 octobre 2001 sur le personnel de
-l’Etat (LPers) ;
+Vu l’article 81 de la loi du 17 octobre 2001 sur le personnel de l’Etat
+(LPers) ;
 Considérant :
-La loi du 8 octobre 2013 instaurant des mesures structurelles et
-d’économies (personnel de l’Etat) a introduit, dans la loi sur le personnel de
-l’Etat, les nouveaux articles 138a et 138b.
-Selon l’article 138a al. 2 LPers, le Conseil d’Etat n’est pas tenu de procéder
-à l’indexation des salaires tant que l’indice de référence de 112,0 points
-(base mai 2000 = 100 pts) des prix à la consommation n’est pas atteint. Par
-conséquent, les traitements du personnel de l’Etat sont maintenus à l’indice
-de novembre 2010, soit 109,6 points.
-Par ailleurs, en application de l’article 138a al. 3 LPers, le Conseil d’Etat a
-renoncé pour 2014 à l’octroi de l’augmentation annuelle (paliers des
-échelles de traitements).
-Pour 2015 et 2016, cette augmentation est reportée au 1er juillet 2015 et au
-1er juillet 2016.
-Pour le reste, conformément à l’article 138b al. 2 LPers, une contribution
-de solidarité de 1,3 % pour 2014 et de 1% pour 2015 et 2016 est prélevée
-sur la part du traitement de base qui dépasse le montant annuel de 39 000
-francs pour une activité à plein temps.
+L’indice suisse des prix à la consommation, qui sert de référence au calcul
+du renchérissement, a enregistré une baisse de 2,6 points entre le mois de
+novembre 2010 (indice = 109,6 pts) et le mois d’octobre 2016 (indice =
+107,0 pts). L’indice du mois de novembre 2016 sera également en dessous
+de l’indice de novembre 2010. Par conséquent, l’indice retenu pour fixer les
+échelles de traitements pour l’année 2017 est maintenu au niveau de
+l’indice de novembre 2010, soit 109,6 points. En revanche, en application
+de l’article 81 al. 4 LPers, le Conseil d’Etat a décidé d’accorder une
+augmentation réelle de 0,4 % au personnel de l’Etat.
 Sur la proposition de la Direction des finances,
 
 Arrête :
+Art. 1
+Adaptation des échelles de traitements
+1 L’échelle générale des traitements et l’échelle spéciale des traitements du
+personnel de l’Etat (échelles de traitements) sont maintenues au niveau de
+l’indice de novembre 2010, soit 109,6 points (mai 2000 = 100 pts).
+2 Les échelles de traitements font l’objet d’une revalorisation réelle de
+0,4 %.
+Art. 2
+
+Echelle générale au 1er janvier 2017
+
+1 L’échelle générale déterminante pour la fixation du traitement de base du
+personnel de l’Etat au 1er janvier 2017 est consignée dans le tableau
+suivant :
 
 1
 
 122.72.31
 
 Personnel de l'Etat, échelles de traitements – O
-
-Art. 1
-
-Adaptation des échelles de traitements pour 2014
-
-L’échelle générale des traitements et l’échelle spéciale des traitements du
-personnel de l’Etat (échelles de traitements) sont maintenues au niveau de
-l’indice de novembre 2010, soit 109,6 points (mai 2000 = 100 pts).
-Art. 2
-
-Echelle générale au 1er janvier 2014
-
-1 L’échelle générale déterminante pour la fixation du traitement de base du
-personnel de l’Etat au 1er janvier 2014 est consignée dans le tableau
-suivant :
 
 Echelle
 
@@ -77,213 +67,283 @@ Maximum
 
 01
 
-40 668.60
+40 831.80
 
-44 057.65
+44 234.45
 
-58 660.80
+58 902.60
 
-63 549.20
+63 811.15
 
 02
 
-41 506.80
+41 673.60
 
-44 965.70
+45 146.40
 
-60 551.40
+60 796.20
 
-65 597.35
+65 862.55
 
 03
 
-42 445.20
+42 618.00
 
-45 982.30
+46 169.50
 
-62 594.40
+62 845.80
 
-67 810.60
+68 082.95
 
 04
 
-43 503.00
+43 683.00
 
-47 128.25
+47 323.25
 
-64 704.00
+64 963.20
 
-70 096.00
+70 376.80
 
 05
 
-44 682.60
+44 861.40
 
-48 406.15
+48 599.85
 
-66 961.80
+67 246.20
 
-72 541.95
+72 850.05
 
 06
 
-45 968.40
+46 152.60
 
-49 799.10
+49 998.65
 
-69 273.60
+69 562.80
 
-75 046.40
+75 359.70
 
 07
 
-47 360.40
+47 550.60
 
-51 307.10
+51 513.15
 
-71 744.40
+72 039.60
 
-77 723.10
+78 042.90
 
 08
 
-48 860.40
+49 056.60
 
-52 932.10
+53 144.65
 
-74 322.60
+74 623.80
 
-80 516.15
+80 842.45
 
 09
 
-50 477.40
+50 680.80
 
-54 683.85
+54 904.20
 
-76 939.20
+77 247.60
 
-83 350.80
+83 684.90
 
 10
 
-52 213.20
+52 428.00
 
-56 564.30
+56 797.00
 
-79 674.60
+79 994.40
 
-86 314.15
+86 660.60
 
 11
 
-54 070.80
+54 295.80
 
-58 576.70
+58 820.45
 
-82 584.00
+82 914.60
 
-89 466.00
+89 824.15
 
 12
 
-56 037.60
+56 275.20
 
-60 707.40
+60 964.80
 
-85 655.40
+85 999.20
 
-92 793.35
+93 165.80
 
 13
 
-58 114.20
+58 347.00
 
-62 957.05
+63 209.25
 
-88 758.00
+89 122.80
 
-96 154.50
+96 549.70
 
 14
 
-60 318.00
+60 559.80
 
-65 344.50
+65 606.45
 
-91 987.80
+92 361.00
 
-99 653.45
+100 057.75
 
 15
 
-62 639.40
+62 890.80
 
-67 859.35
+68 131.70
 
-95 309.40
+95 692.20
 
-103 251.85
+103 666.55
 
 16
 
-65 088.60
+65 353.20
 
-70 512.65
+70 799.30
 
-98 784.00
+99 180.00
 
-107 016.00
+107 445.00
 
 17
 
-67 661.40
+67 939.80
 
-73 299.85
+73 601.45
 
-102 330.00
+102 740.40
 
-110 857.50
+111 302.10
 
 18
 
-70 354.80
+70 647.00
 
-76 217.70
+76 534.25
 
-106 023.00
+106 447.20
 
-114 858.25
+115 317.80
 
 19
 
-73 161.00
+73 454.40
 
-79 257.75
+79 575.60
 
-109 855.20
+110 306.40
 
-119 009.80
+119 498.60
 
 20
 
-76 103.40
+76 408.80
 
-82 445.35
+82 776.20
 
-113 875.80
+114 339.00
 
-123 365.45
+123 867.25
 
 21
 
-79 171.20
+79 488.00
 
-85 768.80
+86 112.00
 
-118 048.20
+118 523.40
 
-127 885.55
+128 400.35
+
+22
+
+82 705.20
+
+89 597.30
+
+122 897.40
+
+133 138.85
+
+23
+
+86 055.60
+
+93 226.90
+
+127 431.60
+
+138 050.90
+
+24
+
+89 520.60
+
+96 980.65
+
+132 054.00
+
+143 058.50
+
+25
+
+93 117.60
+
+100 877.40
+
+136 861.20
+
+148 266.30
+
+26
+
+96 852.60
+
+104 923.65
+
+141 832.20
+
+153 651.55
+
+27
+
+100 727.40
+
+109 121.35
+
+146 917.20
+
+159 160.30
+
+28
+
+104 739.00
+
+113 467.25
+
+152 191.80
+
+164 874.45
 
 2
 
@@ -303,167 +363,96 @@ Maximum
 Maximum
 (y c. 13e salaire)
 
-22
-
-82 372.20
-
-89 236.55
-
-122 407.20
-
-132 607.80
-
-23
-
-85 705.20
-
-92 847.30
-
-126 923.40
-
-137 500.35
-
-24
-
-89 152.20
-
-96 581.55
-
-131 527.80
-
-142 488.45
-
-25
-
-92 746.20
-
-100 475.05
-
-136 305.60
-
-147 664.40
-
-26
-
-96 466.20
-
-104 505.05
-
-141 261.60
-
-153 033.40
-
-27
-
-100 325.40
-
-108 685.85
-
-146 331.00
-
-158 525.25
-
-28
-
-104 317.20
-
-113 010.30
-
-151 585.20
-
-164 217.30
-
 29
 
-108 430.20
+108 874.20
 
-117 466.05
+117 947.05
 
-156 934.80
+157 563.00
 
-170 012.70
+170 693.25
 
 30
 
-112 695.00
+113 146.20
 
-122 086.25
+122 575.05
 
-162 514.80
+163 176.00
 
-176 057.70
+176 774.00
 
 31
 
-117 094.20
+117 562.80
 
-126 852.05
+127 359.70
 
-168 229.20
+168 908.40
 
-182 248.30
+182 984.10
 
 32
 
-121 643.40
+122 130.60
 
-131 780.35
+132 308.15
 
-174 040.80
+174 738.60
 
-188 544.20
+189 300.15
 
 33
 
-126 327.60
+126 837.60
 
-136 854.90
+137 407.40
 
-180 066.60
+180 787.20
 
-195 072.15
+195 852.80
 
 34
 
-131 140.20
+131 675.40
 
-142 068.55
+142 648.35
 
-186 299.40
+187 045.20
 
-201 824.35
+202 632.30
 
 35
 
-136 108.80
+136 653.60
 
-147 451.20
+148 041.40
 
-192 609.60
+193 391.40
 
-208 660.40
+209 507.35
 
 36
 
-141 216.60
+141 781.80
 
-152 984.65
+153 596.95
 
-199 137.60
+199 939.80
 
-215 732.40
+216 601.45
 
-L’échelle correspond à l’indice des prix à la consommation de 109,6
-points (mai 2000 = 100 pts). Les montants ne tiennent pas compte de la
-contribution de solidarité encore à prélever selon l’article 5 de la présente
-ordonnance.
-
-2
+2 L’échelle correspond à l’indice des prix à la consommation de
+109,6 points (mai 2000 = 100 pts).
 
 Art. 3
-Echelle spéciale au 1er janvier 2014
+
+Echelle spéciale au 1er janvier 2017
+
 1 L’échelle spéciale déterminante pour la fixation du traitement de base de
-certaines catégories de personnel de l’Etat au 1er janvier 2014 est consignée
+
+certaines catégories de personnel de l’Etat au 1er janvier 2017 est consignée
 dans le tableau suivant :
 Echelle
 
@@ -479,113 +468,57 @@ Maximum
 
 H01
 
-146 466.60
+147 054.00
 
-158 672.15
+159 308.50
 
-205 808.40
+206 632.20
 
-222 959.10
+223 851.55
 
 H02
 
-151 883.40
+152 497.20
 
-164 540.35
+165 205.30
 
-212 750.40
+213 601.80
 
-230 479.60
+231 401.95
 
 H03
 
-157 422.60
+158 065.20
 
-170 541.15
+171 237.30
 
-219 711.00
+220 590.00
 
-238 020.25
+238 972.50
 
 H04
 
-163 122.00
+163 775.40
 
-176 715.50
+177 423.35
 
-226 909.20
+227 825.40
 
-245 818.30
-
-3
-
-Personnel de l'Etat, échelles de traitements – O
-
-122.72.31
-
-L’échelle correspond à l’indice des prix à la consommation de 109,6
-points (mai 2000 = 100 pts). Les montants ne tiennent pas compte de la
-contribution de solidarité encore à prélever selon l’article 5 de la présente
-ordonnance.
+246 810.85
 
 2
 
+L’échelle correspond à l’indice des prix à la consommation de
+109,6 points (mai 2000 = 100 pts).
 Art. 4
-
-Octroi de l’augmentation annuelle pour 2014, 2015 et 2016
-
-1 Conformément à l’article 138a al. 3 LPers, le Conseil d’Etat a décidé de
-
-renoncer à l’octroi de l’augmentation annuelle pour 2014.
-2 Pour 2015 et 2016, l’augmentation annuelle est reportée au 1er juillet 2015
-et au 1er juillet 2016.
-3 A l’exception des apprenti-e-s et des stagiaires, l’ensemble du personnel
-de l’Etat est soumis à ces mesures.
-4 Le collaborateur ou la collaboratrice dont l’augmentation annuelle du
-traitement est fixée dans un barème spécial est également soumis-e à ces
-mesures.
-Art. 5
-Contribution de solidarité
-contribution de solidarité consiste en une réduction de 1,3 % des
-traitements en 2014 et de 1 % en 2015 et 2016 sur la part du traitement de
-base qui dépasse le montant de 39 000 francs pour une activité à plein
-temps.
-2 A l’exception des apprenti-e-s et des stagiaires, l’ensemble du personnel
-de l’Etat est soumis à la contribution de solidarité.
-1 La
-
-4
-
-Personnel de l'Etat, échelles de traitements – O
-
-122.72.31
-
-3 Selon l’article 28a de la loi du 15 juin 2004 relative au traitement et à la
-
-prévoyance professionnelle des conseillers d’Etat, des préfets et des juges
-cantonaux, les préfets ainsi que les membres du Conseil d’Etat et du
-Tribunal cantonal sont soumis à la contribution de solidarité.
-Art. 6
-Directives d’application
-Le Service du personnel et d’organisation (SPO) édicte des directives
-d’application relatives à l’augmentation annuelle et à la contribution de
-solidarité. Celles-là sont approuvées par le Conseil d’Etat.
-Art. 7
 Secteurs subventionnés
 Lorsque l’Etat subventionne les charges salariales de certains secteurs, les
 subventions y relatives sont adaptées dans la même proportion que les
 traitements du personnel de l’Etat.
-Art. 8
-
-Abrogation
-
-L’ordonnance du 18 décembre 2012 concernant la fixation des échelles de
-traitement du personnel de l’Etat pour l’année 2013 (RSF 122.72.31) est
-abrogée.
-Art. 9
+Art. 5
 
 Entrée en vigueur
 
-La présente ordonnance entre en vigueur le 1er janvier 2014.
+Cette ordonnance entre en vigueur le 1er janvier 2017.
 
-5
+3
