@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "641.419"
 title: "Ausführungsbestimmungen über den Steuerbezug"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/67357/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/67359/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13129"
 format: "pdf"
 ---
@@ -12,9 +12,9 @@ format: "pdf"
 641.419
 Ausführungsbestimmungen
 über den Steuerbezug
-vom 18. Dezember 2001 (Stand 1. Januar 2014)
+vom 18. Dezember 2001 (Stand 1. Januar 2017)
 Der Regierungsrat des Kantons Obwalden,
-gestützt auf Artikel 64 Absatz 1 und Artikel 65 der Vollziehungsverordnung zum Steuergesetz (VV zum StG) vom 18. November 19941),
+gestützt auf Artikel 60, Artikel 64 Absatz 1 und Artikel 65 der Vollziehungsverordnung zum Steuergesetz (VV zum StG) vom 18. November 19941), *
 beschliesst:
 1. Allgemeine Bestimmungen
 Art. 1
@@ -23,7 +23,8 @@ Abrechnung der Steueranteile
 
 1
 
-Die Abrechnung über die in Rechnung gestellten Steuern und Zahlungen sowie die Gutschriften wird den Einwohnergemeinden monatlich zugestellt. Sie erhalten jährlich eine detaillierte Liste über die ausstehenden
+Die Abrechnung über die in Rechnung gestellten Steuern und Zahlungen
+sowie die Gutschriften wird den Einwohnergemeinden monatlich zugestellt. Sie erhalten jährlich eine detaillierte Liste über die ausstehenden
 Steuerdebitoren sowie bewilligte Steuererlasse ihrer Gemeinde. *
 2
 
@@ -74,6 +75,17 @@ und Gemeinden verteilt.
 4
 
 Verzugszinsen zu Lasten der Steuerpflichtigen unter Fr. 20.– pro Steuerjahr oder Steuerfall (bei nicht periodischen Steuern) werden nicht in Rechnung gestellt und abgeschrieben.
+Art. 3a *
+
+Inkassogebühr
+
+1
+
+Für die Einleitung eines Betreibungsverfahrens ist eine Gebühr von Fr.
+80.– zu bezahlen.
+2
+
+Für besonders umfangreiche oder aufwändige Verfahren kann die Gebühr bis Fr. 150.– erhöht werden.
 Art. 4
 
 Verlustscheine
@@ -93,13 +105,13 @@ Das Finanzdepartement:
 a.
 ist für den Steuerbezug und die Ablieferung an die Gemeinden zuständig;
 b. * …
-c. * entscheidet über das Abschreiben von Steuerforderungen (ausgenommen Zinskosten nach Art. 3 dieser Ausführungsbestimmungen),
-sofern kein Verlustschein vorliegt und sie Fr. 10 000.– übersteigen
-oder bei Vorliegen von Verlustscheinen, wenn die Steuerforderungen aber insgesamt Fr. 50 000.– übersteigen.
 
 2
 
 641.419
+c. * entscheidet über das Abschreiben von Steuerforderungen (ausgenommen Zinskosten nach Art. 3 dieser Ausführungsbestimmungen),
+sofern kein Verlustschein vorliegt und sie Fr. 10 000.– übersteigen
+oder bei Vorliegen von Verlustscheinen, wenn die Steuerforderungen aber insgesamt Fr. 50 000.– übersteigen.
 Art. 6
 
 Finanzverwaltung
@@ -131,7 +143,8 @@ Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 2001, 80
 geändert durch:
 - Nachtrag vom 15. Oktober 2013, in Kraft seit 1. Januar 2014 (OGS
-2013, 45)
+2013, 45),
+- Ausführungsbestimmungen über das Konsolidierung- und Aufgabenüberprüfungspaket vom 8. November 2016 (OGS 2016, 64)
 
 2)
 
@@ -157,6 +170,8 @@ Fundstelle
 15.10.2013
 15.10.2013
 15.10.2013
+08.11.2016
+08.11.2016
 
 01.01.2002
 01.01.2014
@@ -164,6 +179,8 @@ Fundstelle
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2017
+01.01.2017
 
 Erlass
 Art. 1 Abs. 1
@@ -171,6 +188,8 @@ Art. 3 Abs. 1
 Art. 5 Abs. 1, b.
 Art. 5 Abs. 1, c.
 Art. 6 Abs. 1, a.
+Ingress
+Art. 3a
 
 Erstfassung
 geändert
@@ -178,6 +197,8 @@ geändert
 aufgehoben
 geändert
 geändert
+geändert
+eingefügt
 
 OGS 2001, 80
 OGS 2013, 45
@@ -185,6 +206,8 @@ OGS 2013, 45
 OGS 2013, 45
 OGS 2013, 45
 OGS 2013, 45
+OGS 2016, 64
+OGS 2016, 64
 
 4
 
@@ -202,22 +225,28 @@ Inkrafttreten
 Fundstelle
 
 Erlass
+Ingress
 Art. 1 Abs. 1
 Art. 3 Abs. 1
+Art. 3a
 Art. 5 Abs. 1, b.
 Art. 5 Abs. 1, c.
 Art. 6 Abs. 1, a.
 
 18.12.2001
+08.11.2016
 15.10.2013
 15.10.2013
+08.11.2016
 15.10.2013
 15.10.2013
 15.10.2013
 
 01.01.2002
+01.01.2017
 01.01.2014
 01.01.2014
+01.01.2017
 01.01.2014
 01.01.2014
 01.01.2014
@@ -225,13 +254,17 @@ Art. 6 Abs. 1, a.
 Erstfassung
 geändert
 geändert
+geändert
+eingefügt
 aufgehoben
 geändert
 geändert
 
 OGS 2001, 80
+OGS 2016, 64
 OGS 2013, 45
 OGS 2013, 45
+OGS 2016, 64
 OGS 2013, 45
 OGS 2013, 45
 OGS 2013, 45
