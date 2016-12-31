@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "612.311"
 title: "Verordnung über die wirkungsorientierte Steuerung von Aufgaben und Finanzen"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/6211/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/6213/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1641"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die wirkungsorientierte Steuerung von Aufgaben und
 Finanzen (VAF)
-Vom 5. Dezember 2012 (Stand 1. Januar 2016)
+Vom 5. Dezember 2012 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 36 Abs. 2, 42 Abs. 2, 44 und 45 des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 5. Juni 2012 1), die
@@ -186,7 +186,6 @@ Herausgabe von Handbüchern zur Rechnungslegung und zum Rechnungswesen inklusive
 612.311
 e)
 f)
-
 g)
 
 Koordination und Unterstützung der zuständigen Instanzen in den Bereichen
@@ -632,6 +631,11 @@ Anhang 02
 03.08.2015
 03.08.2015
 03.08.2015
+22.06.2016
+22.06.2016
+22.06.2016
+02.11.2016
+17.05.2017
 
 01.01.2015
 01.01.2015
@@ -641,6 +645,11 @@ Anhang 02
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Anhang 03
 Anhang 03
@@ -649,6 +658,11 @@ Anhang 03
 § 13 Abs. 3
 § 13 Abs. 4
 § 13 Abs. 5
+Anhang 03
+Anhang 01
+Anhang 02
+Anhang 03
+Anhang 03
 Anhang 03
 
 14
@@ -665,6 +679,11 @@ geändert
 geändert
 geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2014/1-2
@@ -677,6 +696,11 @@ AGS 2015/6-11
 AGS 2015/6-11
 AGS 2015/6-11
 AGS 2015/6-11
+AGS 2016/6-4
+AGS 2016/6-4
+AGS 2016/6-4
+AGS 2016/7-39
+AGS 2017/5-31
 
 612.311
 
@@ -688,6 +712,7 @@ Element
 § 13 Abs. 4
 § 13 Abs. 5
 § 14 Abs. 5
+Anhang 01
 Anhang 02
 
 Beschluss
@@ -697,6 +722,7 @@ Beschluss
 03.08.2015
 03.08.2015
 03.07.2013
+22.06.2016
 02.07.2014
 
 Inkrafttreten
@@ -706,19 +732,32 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.08.2013
+01.01.2017
 01.01.2015
 
+Anhang 02
+Anhang 03
+Anhang 03
+Anhang 03
 Anhang 03
 Anhang 03
 Anhang 03
 
+22.06.2016
 02.07.2014
 17.12.2014
 03.08.2015
+22.06.2016
+02.11.2016
+17.05.2017
 
+01.01.2017
 01.01.2015
 01.01.2015
 01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
 
 Änderung
 Titel geändert
@@ -727,8 +766,13 @@ geändert
 geändert
 geändert
 geändert
+Inhalt geändert
 Name und Inhalt
 geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -740,27 +784,34 @@ AGS 2015/6-11
 AGS 2015/6-11
 AGS 2015/6-11
 AGS 2014/1-2
+AGS 2016/6-4
 AGS 2014/5-4
+AGS 2016/6-4
 AGS 2014/5-4
 AGS 2015/1-5
 AGS 2015/6-11
+AGS 2016/6-4
+AGS 2016/7-39
+AGS 2017/5-31
 
 15
 
 612.311
-Anhang 1 1 (Stand 1. August 2013) 2
+Anhang 1 1 (Stand 1. Januar 2017)
 Vollzug der Aufgabenbereiche des Regierungsrats
 (§ 16 Abs. 1 VAF)
 Zustän- Aufgabenbereich
 dige
 Instanz
+
+Vollziehende
+Organisationseinheit
+
 SK
 
 100 Zentrale Dienstleistungen und
 kantonale Projekte
 
-Vollziehende
-Organisationseinheit
 Staatskanzlei, Generalsekretariate Departemente
 
 SK
@@ -863,13 +914,16 @@ BKS
 Abteilung Hochschulen und
 Sport
 
-1
+BKS
 
-2
+340 Kultur
+
+Abteilung Kultur
+
+1
 
 Anhang 1 zur Verordnung über die wirkungsorientierte Steuerung von Aufgaben und
 Finanzen (VAF) vom 5. Dezember 2012 (SAR 612.311)
-AGS 2013/1-17
 
 1
 
@@ -880,12 +934,6 @@ Instanz
 
 Vollziehende
 Organisationseinheit
-
-BKS
-
-340 Kultur
-
-Abteilung Kultur
 
 DFR
 
@@ -944,21 +992,15 @@ Kantonaler Sozialdienst
 
 DGS
 
-520 Gesundheitsschutz
-
-Kantonsärztlicher Dienst
-
-DGS
-
 533 Verbraucherschutz
 
 Amt für Verbraucherschutz
 
 DGS
 
-535 Gesundheitsversorgung
+535 Gesundheit
 
-Gesundheitsversorgung
+Gesundheit
 
 DGS
 
@@ -1031,7 +1073,7 @@ Abteilung Wald
 2
 
 612.311
-Anhang 2 1 (Stand 1. Januar 2015) 2
+Anhang 2 1 (Stand 1. Januar 2017)
 Kontenrahmen für Bilanz, Erfolgs- und Investitionsrechnung
 (§ 2 Abs. 1 VAF)
 
@@ -1041,7 +1083,6 @@ Kontenrahmen für Bilanz, Erfolgs- und Investitionsrechnung
 2
 
 1
-2
 
 Aktiven
 10 Finanzvermögen
@@ -1072,7 +1113,6 @@ Fremdkapital
 
 Anhang 2 zur Verordnung über die wirkungsorientierte Steuerung von Aufgaben und
 Finanzen (VAF) vom 5. Dezember 2012 (SAR 612.311)
-AGS 2014/5-4
 
 1
 
@@ -1163,6 +1203,7 @@ Ertrag
 401 Direkte Steuern juristische Personen
 402 Übrige Direkte Steuern
 403 Besitz- und Aufwandsteuern
+
 3
 
 612.311
@@ -1206,6 +1247,7 @@ Finanzertrag
 Verwaltungsvermögens
 446 Finanzertrag von öffentlichen Unternehmungen
 447 Liegenschaftenertrag Verwaltungsvermögen
+449 Übriger Finanzertrag
 Entnahmen aus Spezialfinanzierungen, Rücklagen und
 Reserven
 450 Entnahmen aus Spezialfinanzierungen im Fremdkapital
@@ -1337,7 +1379,7 @@ Rechnung
 7
 
 612.311
-Anhang 3 1 (Stand 1. Januar 2016)
+Anhang 3 1 (Stand 1. Januar 2017)
 Liste der intern verrechneten Leistungen (§ 3 Abs. 2 VAF)
 Leistungsbezüger
 
@@ -1379,12 +1421,12 @@ DVI;
 Generalsekretariat
 
 DGS;
-Gesundheitsversorgung
+Gesundheit
 
 Gemeindebeiträge Massnahmen gegen häusliche Gewalt
 
 DVI;
-AWA
+AWA Amtsleitung
 
 DVI;
 Verrechnung Dienstleistungen
@@ -1392,7 +1434,7 @@ Vollzug Arbeitslosenversicherungsgesetz (AVIG)
 
 DVI;
 DVI;
-AWA
+AWA Amtsleitung
 Vollzug Arbeitslosenversicherungsgesetz (AVIG)
 
 1
@@ -1430,7 +1472,6 @@ Finanzen (VAF) vom 5. Dezember 2012 (SAR 612.311)
 1
 
 612.311
-
 Leistungsbezüger
 
 Leistungserbringer Leistung
@@ -1443,6 +1484,15 @@ DVI;
 AWA Amtsleitung
 
 Verrechnung Dienstleistungen
+
+DVI;
+AWA Industrie- und
+Gewerbeaufsicht
+
+DGS;
+Verbraucherschutz
+
+Verrechnung Lohnleistung
 
 DVI;
 Amt für Migration
@@ -1479,6 +1529,16 @@ Finanzkontrolle
 
 Revisionstätigkeit für
 Swisslos-Sportfonds
+
+BKS;
+Volksschule
+
+DFR;
+Informatik Aargau
+
+IT-Leistungen Applikation
+ALSA (Administration
+Lehrpersonen)
 
 BKS;
 Berufsbildung und
@@ -1520,7 +1580,7 @@ Spezialauswertungen sozialmedizinische Institutionen
 (SOMED)
 
 DFR;
-Immobilien
+Immobilien Aargau
 
 BKS;
 Berufsbildung und
@@ -1529,6 +1589,13 @@ Mittelschulen
 Verrechnung Bewirtschaftung
 Parkanlage Kantonsschule
 Wettingen
+
+2
+
+612.311
+Leistungsbezüger
+
+Leistungserbringer Leistung
 
 DFR;
 Finanzen
@@ -1555,14 +1622,6 @@ Finanzen
 
 Verrechnung Zinsaufwand an
 Sonderlasten
-
-2
-
-612.311
-
-Leistungsbezüger
-
-Leistungserbringer Leistung
 
 DFR;
 Finanzen
@@ -1636,7 +1695,7 @@ Flüchtlinge (Ausweis B)
 DGS;
 Sozialdienst
 
-DGS;
+DVI;
 AWA Amtsleitung
 
 Kostenanteil iiz aargau
@@ -1651,7 +1710,7 @@ Militär und
 Bevölkerungsschutz
 
 DGS;
-Gesundheitsschutz
+Gesundheit
 
 DVI;
 Kantonspolizei
@@ -1660,7 +1719,7 @@ Kantonale Notrufzentrale
 (KNZ)
 
 DGS;
-Gesundheitsschutz
+Gesundheit
 
 DVI;
 Kantonspolizei
@@ -1668,31 +1727,29 @@ Kantonspolizei
 Verrechnung PolycomBetriebskosten/Geräte
 
 DGS;
-Gesundheitsversorgung
+Gesundheit
 
 DGS;
 Generalsekretariat
 
 Verrechnung IT-Kosten
 Clearingstelle
+3
+
+612.311
+Leistungsbezüger
+
+Leistungserbringer Leistung
 
 DGS;
-Gesundheitsversorgung
+Gesundheit
 
 DGS;
-Gesundheitsversorgung
+Gesundheit
 
 Vollzugsaufwand
 Spezialfinanzierung
 Ausbildungsverpflichtung
-
-3
-
-612.311
-
-Leistungsbezüger
-
-Leistungserbringer Leistung
 
 DGS
 Verbraucherschutz
@@ -1712,6 +1769,31 @@ Bevölkerungsschutz
 
 Kantonale Notrufzentrale
 (KNZ)
+
+DGS;
+DVI;
+Kantonspolizei
+Militär und
+Bevölkerungsschutz
+
+Verrechnung PolycomBetriebskosten/Geräte
+
+DGS;
+DFR;
+Finanzen
+Militär und
+Bevölkerungsschutz
+
+Verrechnung Zinsertrag
+Ersatzbeiträge ZivilschutzSchutzraumbauten
+
+DGS;
+DVI;
+Kantonspolizei
+Zivilschutzausbildungszentrum
+Eiken
+
+Verrechnung PolycomBetriebskosten/Geräte
 
 BVU;
 Landschaft und
@@ -1776,6 +1858,13 @@ Finanzen
 Verrechnung
 Versicherungsprämien
 
+4
+
+612.311
+Leistungsbezüger
+
+Leistungserbringer Leistung
+
 BVU;
 Tiefbau
 
@@ -1829,14 +1918,6 @@ Rechtsabteilung
 iur. Beratung/Begleitung
 Rechtsabteilung
 
-4
-
-612.311
-
-Leistungsbezüger
-
-Leistungserbringer Leistung
-
 BVU;
 Tiefbau
 
@@ -1853,6 +1934,14 @@ Finanzkontrolle
 
 Verrechnung
 Revisionstätigkeit
+
+BVU;
+Umwelt
+
+DVI;
+Kantonspolizei
+
+Verrechnung PolycomBetriebskosten/Geräte
 
 GKA;
 Obergericht,
@@ -1879,7 +1968,7 @@ Instanzen gemäss
 § 1 VAF
 
 DFR;
-Informatik
+Informatik Aargau
 
 Annullationsgebühren
 Kursbesuche IT AG
