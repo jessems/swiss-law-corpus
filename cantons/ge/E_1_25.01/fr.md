@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 25.01"
 title: "Règlement d’application de la loi sur l’avance et le recouvrement des pensions alimentaires"
 lang: "fr"
-version: "2014-09-06"
-source: "https://www.lexfind.ch/tolv/175324/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/175325/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31409"
 format: "pdf"
 ---
@@ -42,11 +42,7 @@ Art. 5A (9) Limites de revenu – avances en faveur du conjoint ou du partenaire
 50 000 F.
 Art. 6 (11) Revenu annuel déterminant
 1 Le revenu déterminant est celui résultant de la loi sur le revenu déterminant unifié, du 19 mai 2005. (14)
-2 Pour le calcul des limites de revenu figurant à l'article 5, les pensions ou avances reçues pour l'entretien d'un enfant sont déduites du revenu annuel déterminant, à concurrence du
-montant de 673 F par mois fixé à l'article 4, alinéa 1, soit au maximum 8 076 F par an et par enfant.
-3 Pour le calcul des limites de revenu figurant à l'article 5A, les pensions ou avances reçues pour le conjoint, l'ex-conjoint, le partenaire ou l'ex-partenaire enregistré sont déduites du
-revenu annuel déterminant, à concurrence du montant de 833 F par mois fixé à l'article 4, alinéa 2, soit au maximum 9 996 F par an.
-4 A la demande du service, le bénéficiaire fournit toutes les pièces nécessaires à l'établissement de sa situation financière.
+2 A la demande du service, le bénéficiaire fournit toutes les pièces nécessaires à l'établissement de sa situation financière. (15)
 Art. 7 Récupération
 1 Le service entreprend les démarches en vue de récupérer les pensions dès qu’il a versé la première avance.
 2 Les montants versés par l'Hospice général ou le service des prestations complémentaires en application de l'article 4A, alinéa 4, du règlement d'exécution de la loi sur l'insertion et
@@ -121,6 +117,7 @@ Entrée en vigueur
 25.01.2012
 15.05.2014
 27.08.2014
+05.10.2016
 
 01.01.1988
 01.01.1989
@@ -136,6 +133,7 @@ Entrée en vigueur
 01.02.2012
 15.05.2014
 06.09.2014
+01.01.2017
 
 Modifications :
 1. n.t. : 4/1, 5/1-2
@@ -152,3 +150,4 @@ Modifications :
 12. n. : 7/2
 13. n.t. : rectification selon 7C/1, B 2 05 (1)
 14. n.t. : 3, 6/1
+15. a. : 6/2, 6/3 ( d. : 6/4 >> 6/2)
