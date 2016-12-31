@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.318"
 title: "Verordnung über die Zusammenarbeit der kommunalen Dienste mit den Kindes- und Erwachsenenschutzbehörden und die Abgeltung der den Gemeinden anfallenden Aufwendungen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/133353/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/133356/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23764"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verordnung
 über die Zusammenarbeit der kommunalen Dienste mit den Kindes- und
 Erwachsenenschutzbehörden und die Abgeltung der den Gemeinden
 anfallenden Aufwendungen (ZAV)
-vom 19.09.2012 (Stand 01.01.2013)
+vom 19.09.2012 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf die Artikel 22 Absatz 4, 35 Absatz 4 und Artikel 75 des Gesetzes
@@ -63,32 +63,53 @@ Die kommunalen Dienste erfüllen auf Anordnung der KESB namentlich die
 folgenden Aufgaben:
 a
 
-b
-c
-
-d
-e
-f
-g
-h
-i
-
 Durchführen von Sachverhaltsabklärungen im Kindesschutz nach Artikel
-307 ff. des Schweizerischen Zivilgesetzbuchs (ZGB) 2), im Bereich der gesetzlichen Massnahmen für urteilsunfähige Personen nach Artikel 374 ff.
+307 ff. des Schweizerischen Zivilgesetzbuchs (ZGB) 1), im Bereich der gesetzlichen Massnahmen für urteilsunfähige Personen nach Artikel 374 ff.
 ZGB und im Hinblick auf behördliche Massnahmen für Erwachsene gemäss Artikel 388 ff. ZGB,
+b
 Führen von Beistandschaften und Vormundschaften für Minderjährige sowie von Beistandschaften für Erwachsene,
+c
 Durchführen von Abklärungen im Hinblick auf die Regelung des persönlichen Verkehrs, der Informations- und Auskunftsrechte der Eltern, die Vaterschafts- und Unterhaltsregelung sowie die Regelung der gemeinsamen
 elterlichen Sorge,
+d
 Durchführen von Abklärungen im Hinblick auf die Gültigkeitsprüfung für
 einen Vorsorgeauftrag (Art. 363 Abs. 2 ZGB),
+e
 Erfüllen von Aufgaben nach Artikel 392 ZGB,
+f
 Durchführen von Abklärungen zum Schutz von Personen in Wohn- oder
 Pflegeeinrichtungen, um die sich niemand von ausserhalb der Einrichtung
 kümmert (Art. 386 Abs. 2 ZGB),
+g
 Vollzug von ambulanten Massnahmen im Bereich der Nachbetreuung
 nach Artikel 33 KESG,
+h
 Erfüllen von Aufgaben nach Artikel 307 Absatz 3 ZGB,
-Durchführen von Abklärungen im Hinblick auf die Aufnahme von Pflegekindern und die Ausübung der Pflegekinderaufsicht.
+i * Durchführen von Abklärungen im Hinblick auf die Erteilung einer generellen Bewilligung zur Aufnahme von Pflegekindern gemäss Artikel 3 Absatz
+4 der Pflegekinderverordnung vom 4. Juli 19792),
+k * Durchführen von Abklärungen im Hinblick auf die Aufnahme eines Pflegekindes gemäss Artikel 3 Absatz 3 der Pflegekinderverordnung,
+l * Ausüben der Pflegekinderaufsicht gemäss Artikel 10 der Verordnung des
+Bundesrates vom 19. Oktober 1977 über die Aufnahme von Pflegekindern
+(Pflegekinderverordnung, PAVO)3),
+m * Beaufsichtigen von Tagesfamilienangeboten,
+n * Beraten unverheirateter Eltern im Hinblick auf die Abgabe einer Erklärung
+über die gemeinsame elterliche Sorge (Art. 298a Abs. 3 ZGB),
+
+1)
+2)
+3)
+
+SR 210
+BSG 213.223
+SR 211.222.338
+
+3
+
+213.318
+
+o*
+
+Berechnen des Beitrags der Eltern an die Massnahmenkosten ihrer Kinder sowie Klärung der Vermögens- und Einkommensverhältnisse erwachsener Personen, wenn keine Beistandschaft oder Vormundschaft errichtet oder kein Auftrag gemäss Buchstabe a oder c erteilt wurde.
 
 Art. 4
 Rekrutierung von privaten Beiständinnen und Beiständen
@@ -102,15 +123,6 @@ durch.
 3
 
 Sie können die betroffenen Personen dazu anhalten, Auszüge aus dem Strafregister und dem Betreibungsregister vorzulegen.
-
-2)
-
-SR 210
-
-3
-
-213.318
-
 Art. 5
 Errichtung einer Beistandschaft
 1
@@ -139,157 +151,132 @@ an Private übertragen hat.
 Die privaten Beiständinnen und Beistände können mit den kommunalen
 Diensten vereinbaren, dass diese gewisse Aufgaben wie namentlich die Rechnungsführung in ihrem Auftrag erfüllen.
 
-3 Abgeltung der Aufwendungen der Gemeinden durch den Kanton
-Art. 7
-Pauschalbeträge und effektive Kostenanteile
-1
-Der Kanton bezahlt den Gemeinden
-a
-b
-c
-d
-
-Pauschalen an ihre Aufwendungen für die Besoldung und Weiterbildung
-des zum Vollzug des Kindes- und Erwachsenenschutzrechts benötigten
-Fach- und Administrativpersonals,
-Pauschalen für die Ausbildung, Beratung und Unterstützung der privaten
-Beiständinnen und Beistände,
-den anteilmässig auf die Vollzugsaufgaben im Kindes- und Erwachsenenschutz entfallenden Teil der effektiv ausgerichteten Kinder- und
-Betreuungszulagen,
-den anteilmässig auf die Vollzugsaufgaben im Kindes- und Erwachsenenschutz entfallenden Teil der effektiven Besoldungsaufwendungen für Personen, welche in einer Fachausbildung im Sozialbereich stehen und bei einem kommunalen Dienst ein Praktikum absolvieren.
-
 213.318
 
 4
 
-Art. 8
-Festlegung von Fach- und Administrativpersonalstellen
+3 Abgeltung der Aufwendungen der Gemeinden durch den Kanton
+Art. 7
+Pauschalbeträge *
 1
-Das Sozialamt (SOA) legt jährlich für jeden kommunalen Dienst die Zahl der
-Fach- und Administrativpersonalstellen fest, die für den Vollzug des Kindesund Erwachsenenschutzrechts benötigt werden. Für jede bewilligte und besetzte Stelle wird eine Pauschale ausgerichtet, deren Höhe sich nach den Artikeln
-34 und 40 der Sozialhilfeverordnung vom 24. Oktober 2001 (SHV) 1) bestimmt.
+Der Kanton entschädigt die Aufwendungen der Gemeinden durch Fallpauschalen. Es werden folgende Pauschalen ausgerichtet: *
+a*
+
+2646 Franken pro Person und Jahr für jeden von der KESB erteilten Auftrag im Bereich des Kindesschutzes (Art. 3 Abs. 1 Bst. a, c, g, h und i),
+b * 1053 Franken pro Person und Jahr für jeden von der KESB erteilten Auftrag im Bereich des Erwachsenenschutzes (Art. 3 Abs. 1 Bst. a, d, e, f und
+g),
+c * jährlich 3105 Franken für das Führen einer Beistandschaft oder Vormundschaft für Minderjährige (Art. 3 Abs. 1 Bst. b),
+d * jährlich 2862 Franken für das Führen einer Beistandschaft für Erwachsene (Art. 3 Abs. 1 Bst. b),
+e * jährlich 648 Franken pro Pflegekind im Zuständigkeitsbereich des kommunalen Dienstes, soweit dieser Tätigkeiten gemäss Artikel 3 Absatz 1 Buchstabe k oder l wahrnimmt,
+f * jährlich 432 Franken für jedes beaufsichtigte Tagesfamilienangebot (Art. 3
+Abs. 1 Bst. m),
+g * jährlich 648 Franken für die Zusammenarbeit mit einer Tageselternorganisation, soweit diese die Aufgaben gemäss Artikel 3 Absatz 1 Buchstabe m
+im Auftrag des kommunalen Dienstes wahrnimmt,
+h * 324 Franken für die einmalige Beratung unverheirateter Eltern gemäss Artikel 3 Absatz 1 Buchstabe n,
+i * einmalig 600 Franken für die Ernennung einer privaten Beiständin oder eines privaten Beistands auf Vorschlag des kommunalen Dienstes (Rekrutierungspauschale),
+k * jährlich 600 Franken für jede private Beiständin oder jeden privaten Beistand, soweit der Sozialdienst für diese oder diesen mindestens zweimal
+beratend oder begleitend tätig geworden ist,
+l * 300 Franken, soweit der kommunale Dienst im Auftrag der privaten Beiständin oder des privaten Beistands die Rechnungsführung übernommen
+hat (Art. 6 Abs. 2).
+m * 567 Franken für die Erfüllung von Aufgaben gemäss Artikel 3 Absatz 1
+Buchstabe o.
 2
-
-Die Festlegung der Anzahl Stellen und der Pauschalen erfolgt grundsätzlich
-nach den gleichen Regeln wie die Festlegung der lastenausgleichsberechtigten
-Besoldungs- und Weiterbildungsaufwendungen der Gemeinden für das im Bereich der individuellen Sozialhilfe benötigte Fach- und Administrativpersonal.
-Soweit diese Verordnung keine Regelung enthält, finden die entsprechenden
-Vorschriften der SHV ergänzend und sinngemäss Anwendung.
-Art. 9
-Bewilligungsverfahren
-1
-Die Trägerschaften der kommunalen Dienste weisen im Stellenplan nach Artikel 38 Absatz 2 SHV den Stellenbedarf für die Vollzugsaufgaben im Bereich
-des Kindes- und Erwachsenenschutzrechts aus. Sie machen die zur Überprüfung dieses Bedarfs notwendigen Angaben.
-2
-
-Das SOA stellt ein Doppel des Stellenplans dem Kantonalen Jugendamt
-(KJA) zu. Dieses überprüft anhand seiner aus der Aufsicht über die KESB
-gewonnenen Erkenntnisse (Art. 18 und 21 KESG) den auf die Vollzugsaufgaben im Kindes- und Erwachsenenschutz entfallenden Stellenbedarf und teilt
-das Ergebnis der Überprüfung dem SOA mit.
-3
-
-Gestützt auf das Ergebnis der Überprüfung nach Absatz 2 legt das SOA die
-Zahl der für die Vollzugsaufgaben im Bereich des Kindes- und Erwachsenenschutzrechts benötigten Stellen fest. Die Festlegung erfolgt in derselben Verfügung wie die Festlegung der Zahl der im Bereich der individuellen
-Sozialhilfe benötigten Stellen (Art. 38 Abs. 1 SHV).
-Art. 10
-Bemessungskriterien für den Stellenbedarf
-1
-Bei der Ermittlung des Stellenbedarfs für die Vollzugsaufgaben im Kindesund Erwachsenenschutz berücksichtigen das KJA und das SOA namentlich die
-Zahl der Fälle, welche die kommunalen Dienste im Vorjahr auf Anordnung der
-KESB bearbeitet haben.
-2
-
-Als Richtgrösse für eine angemessene Belastung gilt die Bearbeitung von
-
-a
-
-80 bis 100 Fällen pro Sozialarbeiterin oder Sozialarbeiter und Jahr,
-
-1)
-
-BSG 860.111
+Die Pauschalen gemäss Absatz 1 Buchstaben a und b werden nicht ausgerichtet, wenn für die betroffenen Personen zum Zeitpunkt der Abklärung eine
+Beistandschaft oder Vormundschaft besteht, die gemäss Absatz 1 Buchstabe c
+oder d entschädigt wird. *
 
 5
 
 213.318
 
-b
-
-160 bis 200 Fällen pro Administrativstelle und Jahr.
-Grundsätzlich gilt jede von den kommunalen Diensten auf Anordnung der
-KESB erfüllte Aufgabe im Sinne von Artikel 3 als Fall. Muss ein kommunaler
-Dienst zum Schutz einer bestimmten Person im gleichen Jahr mehrfach auf
-Anordnung der KESB tätig werden, liegt nur ein Fall vor.
 3
 
-Art. 11
-Pauschalbeträge nach Artikel 7 Buchstabe b
-1
-Die kommunalen Dienste erhalten für jedes von einer privaten Beiständin
-oder einem privaten Beistand geführte Mandat jährlich einen Pauschalbetrag
-von 600 Franken, sofern
-a
-
-die Beiständin oder der Beistand auf Vorschlag des kommunalen Dienstes
-ernannt worden ist oder
-b
-der kommunale Dienst für die Beiständin oder den Beistand beratend
-oder begleitend tätig geworden ist.
-2
-Hat der kommunale Dienst im Auftrag der privaten Beiständin oder des privaten Beistands die Rechnungsführung übernommen (Art. 6 Abs. 2), beträgt die
-jährliche Pauschale 900 Franken.
-3
-
-Die kommunalen Dienste melden dem SOA jeweils bis Ende März die Zahl
-der im Vorjahr beitragsberechtigten Mandate. Dabei geben sie an, in wie vielen
-Fällen sie im Auftrag der privaten Beiständin oder des privaten Beistands die
-Rechnungsführung übernommen haben.
+Liegen besondere Verhältnisse vor, können pro Person und Jahr ausnahmsweise zwei Pauschalen gemäss Absatz 1 Buchstaben a oder b ausgerichtet
+werden. Die KESB teilt dem kommunalen Dienst bei Auftragserteilung mit,
+ob der Auftrag durch eine zweite Pauschale abgegolten wird. *
 4
 
-Das SOA leitet die Angaben dem KJA weiter. Dieses überprüft die Zahlen anhand seiner aus der Aufsicht über die Kindes- und Erwachsenenschutzbehörden gewonnenen Erkenntnisse (Art. 18 und 21 KESG) und teilt das Ergebnis der Überprüfung dem SOA mit.
-Art. 12
-Gutschrift der Beträge
+Die Zahl der von den kommunalen Diensten geführten Beistandschaften und
+Vormundschaften (Abs. 1 Bst. c und d) wird durch Zählung der laufenden Mandate an einem Stichtag festgelegt. Legt das Kantonale Jugendamt (KJA) keinen Stichtag fest, wird die Zahl der Beistandschaften und Vormundschaften jeweils per 31. Dezember erhoben. *
+5
+
+Die Justiz-, Gemeinde- und Kirchendirektion passt die Pauschalen gemäss
+Absatz 1 jährlich dem für das Kantonspersonal beschlossenen Lohnsummenwachstum an. *
+Art. 8
+Festlegung der Abgeltung *
 1
-Das SOA schreibt die gestützt auf diese Verordnung geschuldeten Beträge
-den Gemeinden in ihren Lastenausgleichsabrechnungen Sozialhilfe gut.
+Das KJA berechnet das Total der Fallpauschalen gestützt auf die Fallzahlen
+des Vorjahres. *
 2
 
-Die Beträge werden den Gemeinden zusammen mit einem allfälligen Differenzbetrag aus dem Lastenausgleich Sozialhilfe ausbezahlt. Ein Differenzbetrag zulasten einer Gemeinde wird mit dem ihr gestützt auf diese Verordnung
-zu bezahlenden Betrag verrechnet.
+Es bestimmt den zur Auszahlung an die Gemeinden gelangenden Geldbetrag, indem es den Durchschnitt der gemäss Absatz 1 über die letzten zwei
+Jahre berechneten Beträge bestimmt. *
 3
 
-Vorbehalten bleibt eine nachträgliche Rückforderung infolge einer Streichung
-oder Kürzung der Pauschalen im Sinne von Artikel 7 Buchstabe a gestützt auf
-Artikel 40 SHV.
+Es informiert die Gemeinden über die vorgenommenen Berechnungen und
+gibt diesen Gelegenheit zur Stellungnahme. Anschliessend legt es den zur
+Auszahlung gelangenden Geldbetrag mittels Verfügung fest. *
+4
+
+Die Auszahlung erfolgt innert 30 Tagen nach Erlass der Verfügung nach Absatz 3. *
+Art. 9
+Datenlieferung *
+1
+Die KESB und die kommunalen Dienste übermitteln dem KJA die für die Berechnung der Abgeltung der Gemeinden notwendigen Fallzahlen. Das KJA informiert über die Modalitäten der Datenlieferung und legt den für die Zählung
+der Beistandschaften und Vormundschaften ausschlaggebenden Stichtag (Art.
+7 Abs. 4) frühzeitig fest. *
+2
+
+Das KJA prüft die Fallzahlen und bereinigt allfällige Differenzen in Rücksprache mit den KESB und den kommunalen Diensten. Soweit notwendig kann es
+von den kommunalen Diensten Geschäftslisten einfordern, um diese mit den
+Daten der KESB zu vergleichen. *
+3
+
+Reicht ein kommunaler Dienst die notwendigen Angaben trotz Mahnung nicht
+ein, kann das KJA die Abgeltung in angemessener Weise kürzen. *
 
 213.318
 
 6
 
+Art. 10
+Praktikantinnen und Praktikanten *
+1
+Die Entschädigung für die Besoldungsaufwendungen für Praktikantinnen und
+Praktikanten richtet sich nach Artikel 35 der Verordnung vom 24. Oktober 2001
+über die öffentliche Sozialhilfe (Sozialhilfeverordnung, SHV)1). Die dem Kanton
+entstehenden Kosten werden zwischen den beteiligten Direktionen hälftig aufgeteilt. *
+2
+
+…*
+
+3
+
+…*
+
+Art. 11 *
+
+…
+
+Art. 12 *
+
+…
+
 Art. 13
-Personal und Personalregister
+Personal der kommunalen Dienste *
 1
-Die Zugehörigkeit von Personen zum Fach- oder Administrativpersonal des
-kommunalen Dienstes richtet sich nach den Artikeln 3a, 3b und 36a SHV.
+Die kommunalen Dienste verfügen über das für die Ausübung der in dieser
+Verordnung übertragenen Aufgaben notwendige Fachpersonal. *
 2
 
-Für die Anerkennung der Gleichwertigkeit einer anderen Ausbildung auf Tertiärstufe (Art. 3b Abs. 2 und 3 SHV) ist das SOA zuständig.
+Die Zugehörigkeit von Personen zum Fachpersonal des kommunalen Dienstes richtet sich nach den Artikeln 3a und 3b SHV. *
 3
 
-In dem vom SOA nach Artikel 40a SHV geführten Register werden auch die
-im Bereich des Kindes- und Erwachsenenschutzes tätigen Personen aufgeführt.
-Art. 14
-Datenlieferung
-1
-Die kommunalen Dienste übermitteln dem SOA die statistischen Angaben
-über die Kindes- und Erwachsenenschutzfälle des abgelaufenen Jahres, welche zur Überprüfung der Stellenpläne für das Folgejahr erforderlich sind.
-2
+Das KJA kann von den kommunalen Diensten Angaben zu den Besoldungsaufwendungen, zur Anzahl der im Bereich des Kindes- und Erwachsenenschutzes tätigen Personen sowie zu ihrer fachlichen Qualifikation und zu ihrem Beschäftigungsgrad einfordern. *
+Art. 14 *
 
-Das SOA leitet die Angaben an das KJA weiter.
+…
 
-3
-
-Reicht ein kommunaler Dienst seine statistischen Angaben zu den Kindesund Erwachsenenschutzfällen trotz Mahnung nicht ein, kann das SOA die Bewilligung von Stellen für das Folgejahr verweigern.
 Art. 15
 Entschädigung bei Berufsbeistandschaft
 1
@@ -305,6 +292,13 @@ Budgetverantwortung
 1
 Die den Gemeinden gestützt auf diese Verordnung ausgerichteten Beträge
 belasten die Laufende Rechnung der Justiz-, Gemeinde- und Kirchendirektion.
+1)
+
+BSG 860.111
+
+7
+
+213.318
 
 4 Abgeltung der Aufwendungen der Gemeinden durch die
 Burgergemeinden
@@ -313,11 +307,8 @@ Art. 17
 Die Burgergemeinden entschädigen die Gemeinden für deren Aufwendungen,
 die diesen durch die Erfüllung von Aufgaben im Auftrag der burgerlichen KESB
 anfallen.
-
-7
 2
 
-213.318
 Die Entschädigung erfolgt nach Aufwand. Der Stundenansatz beträgt
 
 a
@@ -351,54 +342,548 @@ Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2013 in Kraft.
 
-Bern, 19. September 2012
-
 1)
 2)
 
 BSG 860.111
 BAG 11-132
 
-Im Namen des Regierungsrates
-Der Präsident: Rickenbacher
-Der Staatsschreiber: Nuspliger
-
 213.318
 
 8
 
+T1 Übergangsbestimmungen der Änderungen vom 19.10.2016 *
+Art. T1-1 * Festlegung der Abgeltung für das Jahr 2017
+1
+Für die Berechnung des gemäss Artikel 8 Absatz 2 im Jahre 2017 zur Auszahlung gelangenden Geldbetrags berücksichtigt das KJA die gestützt auf diese Verordnung berechneten Besoldungskostenanteile der JGK aus dem Jahr
+2016.
+
+Bern, 19. September 2012
+
+Im Namen des Regierungsrates
+Der Präsident: Rickenbacher
+Der Staatsschreiber: Nuspliger
+
+9
+
+213.318
+
 Änderungstabelle - nach Beschluss
 Beschluss
 19.09.2012
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
 
 Inkrafttreten
 01.01.2013
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Element
 Erlass
+Art. 3 Abs. 1, i
+Art. 3 Abs. 1, k
+Art. 3 Abs. 1, l
+Art. 3 Abs. 1, m
+Art. 3 Abs. 1, n
+Art. 3 Abs. 1, o
+Art. 7
+Art. 7 Abs. 1
+Art. 7 Abs. 1, a
+Art. 7 Abs. 1, b
+Art. 7 Abs. 1, c
+Art. 7 Abs. 1, d
+Art. 7 Abs. 1, e
+Art. 7 Abs. 1, f
+Art. 7 Abs. 1, g
+Art. 7 Abs. 1, h
+Art. 7 Abs. 1, i
+Art. 7 Abs. 1, k
+Art. 7 Abs. 1, l
+Art. 7 Abs. 1, m
+Art. 7 Abs. 2
+Art. 7 Abs. 3
+Art. 7 Abs. 4
+Art. 7 Abs. 5
+Art. 8
+Art. 8 Abs. 1
+Art. 8 Abs. 2
+Art. 8 Abs. 3
+Art. 8 Abs. 4
+Art. 9
+Art. 9 Abs. 1
+Art. 9 Abs. 2
+Art. 9 Abs. 3
+Art. 10
+Art. 10 Abs. 1
+Art. 10 Abs. 2
+Art. 10 Abs. 3
+Art. 11
+Art. 12
+Art. 13
+Art. 13 Abs. 1
 
 Änderung
 Erstfassung
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
 
 BAG-Fundstelle
 12-78
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
 
-9
+213.318
+Beschluss
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+
+10
+Inkrafttreten
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+Element
+Art. 13 Abs. 2
+Art. 13 Abs. 3
+Art. 14
+Titel T1
+Art. T1-1
+
+Änderung
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+16-062
+16-062
+16-062
+16-062
+16-062
+
+11
 
 213.318
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 3 Abs. 1, i
+Art. 3 Abs. 1, k
+Art. 3 Abs. 1, l
+Art. 3 Abs. 1, m
+Art. 3 Abs. 1, n
+Art. 3 Abs. 1, o
+Art. 7
+Art. 7 Abs. 1
+Art. 7 Abs. 1, a
+Art. 7 Abs. 1, b
+Art. 7 Abs. 1, c
+Art. 7 Abs. 1, d
+Art. 7 Abs. 1, e
+Art. 7 Abs. 1, f
+Art. 7 Abs. 1, g
+Art. 7 Abs. 1, h
+Art. 7 Abs. 1, i
+Art. 7 Abs. 1, k
+Art. 7 Abs. 1, l
+Art. 7 Abs. 1, m
+Art. 7 Abs. 2
+Art. 7 Abs. 3
+Art. 7 Abs. 4
+Art. 7 Abs. 5
+Art. 8
+Art. 8 Abs. 1
+Art. 8 Abs. 2
+Art. 8 Abs. 3
+Art. 8 Abs. 4
+Art. 9
+Art. 9 Abs. 1
+Art. 9 Abs. 2
+Art. 9 Abs. 3
+Art. 10
+Art. 10 Abs. 1
+Art. 10 Abs. 2
+Art. 10 Abs. 3
+Art. 11
+Art. 12
+Art. 13
+Art. 13 Abs. 1
 
 Beschluss
 19.09.2012
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
 
 Inkrafttreten
 01.01.2013
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Änderung
 Erstfassung
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
 
 BAG-Fundstelle
 12-78
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+
+213.318
+Element
+Art. 13 Abs. 2
+Art. 13 Abs. 3
+Art. 14
+Titel T1
+Art. T1-1
+
+12
+Beschluss
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+
+Inkrafttreten
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+Änderung
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+16-062
+16-062
+16-062
+16-062
+16-062

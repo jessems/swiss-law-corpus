@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.318"
 title: "Verordnung über die Zusammenarbeit der kommunalen Dienste mit den Kindes- und Erwachsenenschutzbehörden und die Abgeltung der den Gemeinden anfallenden Aufwendungen"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/133353/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/133356/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23764"
 format: "pdf"
 ---
@@ -17,13 +17,12 @@ Ordonnance
 sur la collaboration des services communaux avec les autorités de
 protection de l'enfant et de l'adulte et l'indemnisation des communes
 (OCInd)
-du 19.09.2012 (état au 01.01.2013)
+du 19.09.2012 (état au 01.01.2017)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 22, alinéa 4, 35, alinéa 4 et 75 de la loi du 1 er février 2012 sur la
 protection de l’enfant et de l’adulte (LPEA)1),
-sur proposition de la Direction de la justice, des affaires communales et des
-affaires ecclésiastiques,
+sur proposition de la Direction de la justice, des affaires communales et des affaires ecclésiastiques,
 arrête:
 
 1 Objet
@@ -44,17 +43,11 @@ président ou sa présidente n’en ait pas convenu autrement avec la direction 
 ce service.
 2
 
-Le service communal désigne les interlocuteurs
-responsables de la collaboration avec l’APEA.
+Le service communal désigne les interlocuteurs et interlocutrices responsables de la collaboration avec l’APEA.
 3
 
-et
-
-interlocutrices
-
-L’APEA peut assortir ses mandats de charges ou de délais. Si le service
-communal n’est pas en mesure de respecter une charge ou un délai, il cherche
-à parvenir à un accord avec l’APEA.
+L’APEA peut assortir ses mandats de charges ou de délais. Si le service communal n’est pas en mesure de respecter une charge ou un délai, il cherche à
+parvenir à un accord avec l’APEA.
 1)
 
 RSB 213.316
@@ -62,51 +55,66 @@ RSB 213.316
 12-78
 
 213.318
+
+2
+
 Art. 3
 Tâches ordonnées par les APEA
 1
-Lorsque les APEA l’ordonnent, les services
-notamment les tâches suivantes:
+Lorsque les APEA l’ordonnent, les services communaux effectuent notamment les tâches suivantes:
 a
 
-b
-c
-
-d
-e
-f
-g
-h
-i
-
-2
-communaux
-
-effectuent
-
-conduite d’enquêtes en vue de l’établissement des faits dans les
-domaines de la protection de l’enfant au sens des articles 307 ss du Code
-civil suisse (CCS)2), des mesures appliquées de plein droit aux personnes
+conduite d’enquêtes en vue de l’établissement des faits dans les domaines de la protection de l’enfant au sens des articles 307 ss du Code
+civil suisse (CCS)1), des mesures appliquées de plein droit aux personnes
 incapables de discernement au sens des articles 374 ss CCS ainsi que
 des mesures prises par l’autorité au sens des articles 388 ss CCS;
-gestion des curatelles et des tutelles sur des mineurs ainsi que des
-curatelles sur des adultes;
-conduite d’enquêtes en vue de la réglementation des relations
-personnelles et du droit des parents à l’information et à l’obtention de
-renseignements, de l’établissement de la paternité et de la réglementation
-de l’entretien ainsi que de la réglementation de l’autorité parentale
-conjointe;
+b
+gestion des curatelles et des tutelles sur des mineurs ainsi que des curatelles sur des adultes;
+c
+conduite d’enquêtes en vue de la réglementation des relations personnelles et du droit des parents à l’information et à l’obtention de renseignements, de l’établissement de la paternité et de la réglementation de l’entretien ainsi que de la réglementation de l’autorité parentale conjointe;
+d
 conduite d’enquêtes en vue de l’examen de la validité de mandats pour
 cause d’inaptitude (art. 363, al. 2 CCS);
+e
 tâches prévues à l’article 392 CCS;
+f
 conduite d’enquêtes requises par la protection des personnes résidant
 dans un établissement médico-social qui sont privées de toute assistance
 extérieure (art. 386, al. 2 CCS);
+g
 surveillance de l’exécution des mesures ambulatoires relevant du suivi
 post-institutionnel au sens de l’article 33 LPEA;
+h
 tâches prévues à l’article 307, alinéa 3 CCS;
-conduite d’enquêtes en vue du placement d’enfants chez des parents
-nourriciers et de l’exercice de la surveillance du placement d’enfants.
+i * conduite d’enquêtes en vue de l'octroi d'une autorisation générale valable
+pour le placement d’enfants auprès de parents nourriciers au sens de l'article 3, alinéa 4 de l'ordonnance du 4 juillet 1979 réglant le placement
+d'enfants)2);
+k * conduite d'enquêtes en vue du placement d'un enfant au sens de l'article
+3, alinéa 3 de l'ordonnance réglant le placement d'enfants;
+l * exercice de la surveillance du placement d'enfants au sens de l'article 10
+de l'ordonnance fédérale du 19 octobre 1977 sur le placement d'enfants
+(OPE)3);
+m * surveillance des offres d’accueil familial à la journée;
+n * conseils aux parents non mariés en vue du dépôt d’une déclaration
+concernant l’autorité parentale conjointe (art. 298a, al. 4 CCS);
+1)
+2)
+3)
+
+RS 210
+RSB 213.223
+RS 211.222.338
+
+3
+
+213.318
+
+o*
+
+calcul de la contribution des parents aux coûts des mesures concernant
+leurs enfants et établissement des conditions de fortune et de revenu de
+personnes adultes si aucune curatelle ou tutelle n'est instituée ou si aucun
+mandat selon les lettres a ou c n'a été attribué.
 
 Art. 4
 Recrutement de curateurs et curatrices privés
@@ -120,228 +128,169 @@ de curatelle sur la base des critères énoncés à l’article 400 CCS.
 
 Ils peuvent enjoindre aux personnes concernées de produire des extraits du
 casier judiciaire et du registre des poursuites.
-
-2)
-
-RS 210
-
-3
-
-213.318
-
 Art. 5
 Institution d’une curatelle
 1
-Si l’APEA envisage l’institution d’une curatelle, le service communal
-compétent lui propose une personne pour assumer le mandat de curateur ou
-de curatrice. Les cas prévus à l’article 401 CCS, dans lesquels la personne
-concernée, les membres de sa famille ou d’autres proches proposent une
-personne qualifiée sur les plans personnel et technique, sont réservés.
+Si l’APEA envisage l’institution d’une curatelle, le service communal compétent lui propose une personne pour assumer le mandat de curateur ou de curatrice. Les cas prévus à l’article 401 CCS, dans lesquels la personne concernée,
+les membres de sa famille ou d’autres proches proposent une personne qualifiée sur les plans personnel et technique, sont réservés.
 2
 
-Si l’APEA ne peut adhérer au choix du service communal, elle cherche à
-parvenir à un accord avec ce dernier.
+Si l’APEA ne peut adhérer au choix du service communal, elle cherche à parvenir à un accord avec ce dernier.
 Art. 6
 
-Formation, conseils et soutien en faveur des curateurs et
-curatrices privés
+Formation, conseils et soutien en faveur des curateurs et curatrices privés
 1
 La formation, les conseils et le soutien en faveur des curateurs et curatrices
 privés ressortissent aux services communaux, pour autant
 a
 
-que l’APEA n’ait pas donné d’autres instructions au curateur ou à la
-curatrice sur la base de l’article 400, alinéa 3 CCS ou
+que l’APEA n’ait pas donné d’autres instructions au curateur ou à la curatrice sur la base de l’article 400, alinéa 3 CCS ou
 b
 qu’elle n’ait pas délégué les tâches en question à des personnes privées
 sur la base de l’article 26, alinéa 2 LPEA.
 2
-Les curateurs et curatrices privés peuvent convenir avec les services
-communaux que ceux-ci assument certaines tâches sur mandat de leur part,
-en particulier la tenue des comptes.
-
-3 Indemnisation des communes par le canton
-Art. 7
-Forfaits et participations aux frais effectifs
-1
-Le canton accorde aux communes
-a
-
-b
-c
-
-des forfaits en compensation des dépenses qu’elles ont consenties pour
-les frais de traitement et de perfectionnement du personnel spécialisé et
-du personnel administratif chargés de la mise en œuvre du droit de la
-protection de l’enfant et de l’adulte;
-des forfaits pour la formation, les conseils et le soutien en faveur des
-curateurs et curatrices privés;
-les montants effectivement versés au personnel au titre d’allocations pour
-enfants et d’allocations d’entretien, proportionnellement au temps
-consacré à la mise en œuvre du droit de la protection de l’enfant et de
-l’adulte;
+Les curateurs et curatrices privés peuvent convenir avec les services communaux que ceux-ci assument certaines tâches sur mandat de leur part, en particulier la tenue des comptes.
 
 213.318
-d
 
 4
 
-le montant des dépenses effectives consenties pour les frais de traitement
-des personnes accomplissant un stage dans un service communal dans
-le cadre d’une formation sociale spécialisée, proportionnellement au
-temps consacré à la mise en œuvre du droit de la protection de l’enfant et
-de l’adulte.
-
-Art. 8
-
-Fixation du nombre de postes de personnel spécialisé et de
-personnel administratif
+3 Indemnisation des communes par le canton
+Art. 7
+Forfaits *
 1
-L’Office des affaires sociales (OAS) fixe annuellement pour chaque service
-communal le nombre de postes de personnel spécialisé et de personnel
-administratif nécessaires à la mise en œuvre du droit de la protection de
-l’enfant et de l’adulte. Il accorde pour chaque poste autorisé et occupé un
-forfait dont le montant est défini en application des articles 34 et 40 de
-l’ordonnance du 24 octobre 2001 sur l’aide sociale (OASoc)1).
-2
+Le canton indemnise les communes au moyen de forfaits par cas. Les forfaits
+suivants sont versés: *
+a*
 
-La fixation du nombre de postes et des forfaits a en principe lieu en
-application des mêmes règles que l’admission à la compensation des charges
-des dépenses des communes pour les frais de traitement et de
-perfectionnement du personnel spécialisé et du personnel administratif
-employés dans le domaine de l’aide sociale individuelle. Dans la mesure où la
-présente ordonnance n’en dispose pas autrement, les dispositions de
-l’ordonnance sur l’aide sociale s’appliquent par analogie à titre
-complémentaire.
-Art. 9
-Procédure d’autorisation
-1
-Les organismes responsables des services communaux indiquent le besoin
-en postes pour la mise en œuvre du droit de la protection de l’enfant et de
-l’adulte dans le plan des postes au sens de l’article 38, alinéa 2 OASoc. Ils
-fournissent les indications nécessaires à l’examen de ce besoin.
-2
-
-L’OAS adresse un double du plan des postes à l’Office des mineurs (OM). Ce
-dernier examine le besoin en postes pour la mise en œuvre du droit de la
-protection de l’enfant et de l’adulte à la lumière des connaissances acquises
-dans le cadre de la surveillance des APEA (art. 18 et 21 LPEA) et communique
-le résultat de son examen à l’OAS.
-
-1)
-
-RSB 860.111
+2646 francs par personne et par année pour chaque mandat attribué par
+l’APEA dans le domaine de la protection de l’enfant (art. 3, al. 1, lit. a, c, g,
+h et i);
+b * 1053 francs par personne et par année pour chaque mandat attribué par
+l’APEA dans le domaine de la protection de l’adulte (art. 3, al. 1, lit. a, d, e,
+f et g);
+c * 3105 francs par année pour la gestion de la curatelle ou de la tutelle d'une
+personne mineure (art. 3, al. 1, lit. b);
+d * 2862 francs par année pour la gestion de la curatelle d’une personne
+adulte (art. 3, al. 1, lit. b);
+e * 648 francs par année par enfant placé relevant de la compétence du service communal, pour autant que celui-ci accomplisse des tâches prévues
+à l’article 3, alinéa 1, lettre k ou l;
+f * 432 francs par année pour chaque offre d’accueil familial à la journée surveillée (art. 3, al. 1, lit. m);
+g * 648 francs par année pour la collaboration avec une organisation d’accueil familial de jour accomplissant sur mandat du service communal la
+tâche prévue à l’article 3, alinéa 1, lettre m;
+h * 324 francs pour des conseils prodigués à des parents non mariés lors
+d'une consultation unique en application de l’article 3, alinéa 1, lettre n;
+i * 600 francs pour la nomination d'un curateur privé ou d'une curatrice privée se voyant attribuer un mandat sur proposition du service communal
+(forfait unique de recrutement);
+k * 600 francs par année pour chaque curateur privé ou curatrice privée, pour
+autant que le service social soit intervenu au moins deux fois pour lui pro diguer des conseils ou lui offrir d’autres prestations de suivi;
+l * 300 francs, si le service communal s’est chargé de la tenue de la comptabilité à la demande du curateur privé ou de la curatrice privée (art. 6, al.
+2);
+m * 567 francs pour l'accomplissement des tâches prévues à l'article 3, alinéa
+1, lettre o.
 
 5
 
 213.318
 
-3
-
-L’OAS fixe le nombre de postes nécessaires à la mise en œuvre du droit de la
-protection de l’enfant et de l’adulte en se fondant sur le résultat de l’examen
-prévu à l’alinéa 2. Ce nombre est arrêté dans la même décision que celui des
-postes nécessaires dans le domaine de l’aide sociale individuelle (art. 38, al. 1
-OASoc).
-Art. 10
-Critères de détermination
-1
-Afin de déterminer les postes nécessaires à la mise en œuvre du droit de la
-protection de l’enfant et de l’adulte, l’OM et l’OAS se fondent notamment sur le
-nombre de cas que les services communaux ont, l’année précédente, traités
-sur mandat des APEA.
 2
 
-Est considéré comme valeur indicative pour une charge de travail raisonnable
-le traitement de
-a
-b
-
-80 à 100 cas par travailleur social ou travailleuse sociale, et par année,
-160 à 200 cas par poste administratif et par année.
+Les forfaits prévus à l'alinéa 1, lettres a et b ne sont pas versés si, au moment
+de l'examen de leur cas, les personnes concernées sont placées sous une tutelle ou une curatelle donnant lieu à une indemnisation conformément à l'alinéa
+1, lettre c ou d. *
 3
-Toute tâche accomplie par un service communal à la demande d’une APEA
-en application de l’article 3 est en principe considérée comme un cas. Les
-interventions répétées d’un service social au cours d’une même année civile
-pour protéger une personne précise sur mandat d’une APEA sont considérées
-comme un seul cas.
-Art. 11
-Forfaits au sens de l’article 7, lettre b
+
+En présence de circonstances particulières et à titre exceptionnel, il est possible de verser par personne et par année deux forfaits conformément à l'alinéa
+1, lettre a ou b. L'APEA indique au service communal, lors de l'attribution du
+mandat, si ce dernier lui donne droit à un second forfait. *
+4
+
+Le recensement des mandats en cours à une date déterminante permet d'établir le nombre de curatelles et de tutelles gérées par les services communaux
+(al. 1, lit. c et d). Si l'Office des mineurs (OM) ne fixe aucune date déterminante, le nombre de curatelles et de tutelles est comptabilisé au 31 décembre. *
+5
+
+La Direction de la justice, des affaires communales et des affaires ecclésiastiques adapte chaque année les forfaits prévus à l’alinéa 1 à la progression des
+traitements décidée pour le personnel cantonal. *
+Art. 8
+Fixation de l'indemnisation *
 1
-Les services communaux reçoivent un forfait annuel de 600 francs pour
-chaque mandat géré par un curateur privé ou une curatrice privée pour autant
-a
-
-que cette personne ait été mandatée sur proposition du service communal
-ou
-b
-que le service communal ait fourni des prestations de conseil ou de
-soutien en sa faveur.
+L’OM calcule le total des forfaits par cas sur la base du nombre de cas enregistrés l’année précédente. *
 2
-Si le service communal s’est chargé de la tenue de la comptabilité à la
-demande du curateur privé ou de la curatrice privée (art. 6, al. 2), le forfait
-annuel est de 900 francs.
+
+Il détermine le montant à verser aux communes, qui correspond à la
+moyenne des montants calculés en application de l’alinéa 1 pour les deux dernières années. *
 3
 
-Les services communaux indiquent à l’OAS, au plus tard à la fin du mois de
-mars, le nombre de mandats gérés l’année précédente et donnant droit à un
-forfait. Ils précisent le nombre de cas dans lesquels ils se sont chargés de la
-tenue de la comptabilité à la demande du curateur privé ou de la curatrice
-privée.
+Il communique le résultat de ses calculs aux communes en leur donnant la
+possibilité de prendre position. Il fixe ensuite le montant à verser par voie de
+décision. *
+4
+
+Le versement intervient dans les 30 jours suivant le prononcé de la décision
+au sens de l’alinéa 3. *
+Art. 9
+Livraison de données *
+1
+Les APEA et les services communaux communiquent à l’OM le nombre de
+cas à prendre en compte dans le calcul du montant de l’indemnisation due aux
+communes. L’OM informe sur les modalités de la livraison des données et fixe
+rapidement le jour déterminant pour le recensement des curatelles et des tutelles (art. 7, al. 4). *
 
 213.318
 
 6
 
-4
-
-L’OAS transmet les données à l’OM. Ce dernier les examine à la lumière des
-connaissances acquises dans le cadre de la surveillance des APEA (art. 18 et
-21 LPEA) et communique le résultat de son examen à l’OAS.
-Art. 12
-Inscription des montants au crédit des communes
-1
-L’OAS porte les montants dus aux communes en vertu de la présente
-ordonnance à leur décompte de compensation des charges de l’aide sociale.
 2
 
-Les montants sont versés aux communes en même temps qu’une éventuelle
-différence provenant de la compensation des charges de l’aide sociale. Une
-différence à la charge de la commune est imputée sur le montant dû à cette
-dernière en vertu de la présente ordonnance.
+L’OM examine le nombre de cas communiqué et élimine les divergences
+éventuelles d’entente avec les APEA et les services communaux. Il peut exiger
+au besoin que ces derniers lui remettent leurs listes d’affaires afin de les comparer avec les données des APEA. *
 3
 
-L’obligation de restitution a posteriori, suite à une réduction ou à une
-suppression au sens de l’article 40 OASoc du forfait prévu à l’article 7, lettre a,
-est réservée.
+Il peut réduire le montant de l’indemnisation de manière appropriée si un service communal, en dépit de rappels, ne lui communique pas les données nécessaires. *
+Art. 10
+Stagiaires *
+1
+L'indemnisation pour les frais de traitement des stagiaires est régie par l'article 35 de l'ordonnance du 24 octobre 2001 sur l’aide sociale (OASoc) 1). Les
+coûts à la charge du canton sont répartis à parts égales entre les Directions
+concernées. *
+2
+
+…*
+
+3
+
+…*
+
+Art. 11 *
+
+…
+
+Art. 12 *
+
+…
+
 Art. 13
-Personnel et registre du personnel
+Personnel des services communaux *
 1
-L’appartenance au personnel spécialisé ou au personnel administratif du
-service communal est régie par les articles 3a, 3b et 36a OASoc.
+Les services communaux disposent du personnel spécialisé nécessaire à
+l'accomplissement des tâches qui leur sont confiées par la présente ordonnance. *
 2
 
-L’OAS est compétent pour reconnaître l’équivalence d’une autre formation de
-niveau tertiaire (art. 3b, al. 2 et 3 OASoc).
+L'appartenance au personnel spécialisé du service communal est régie par
+les articles 3a et 3b OASoc. *
 3
 
-Le registre tenu par l’OAS en application de l’article 40a OASoc mentionne
-également les personnes actives dans le domaine de la protection de l’enfant
-et de l’adulte.
-Art. 14
-Données à fournir
-1
-Les services communaux communiquent à l’OAS les données statistiques
-relatives à la protection de l’enfant et de l’adulte de l’année écoulée qui sont
-nécessaires à l’examen des plans des postes pour l’année suivante.
-2
-3
+L'OM peut demander aux services communaux des informations sur les
+frais de traitement, sur le nombre de personnes actives dans le domaine de la
+protection de l'enfant et de l'adulte ainsi que sur les qualifications professionnelles et le taux d’occupation de chacune d’elles. *
+Art. 14 *
 
-L’OAS transmet les données à l’OM.
+1)
 
-Il peut refuser d’autoriser des postes pour l’année suivante à un service
-communal qui, en dépit de rappels, ne communique pas ses données
-statistiques relatives à la protection de l’enfant et de l’adulte.
+…
+
+RSB 860.111
 
 7
 
@@ -350,20 +299,17 @@ statistiques relatives à la protection de l’enfant et de l’adulte.
 Art. 15
 Rémunération en cas de curatelle professionnelle
 1
-Dans la mesure où la somme destinée à la rémunération d’un curateur
-professionnel ou d’une curatrice professionnelle est prélevée sur les biens de
-la personne concernée, elle échoit au canton qui se substitue à l’employeur
-(art. 404, al. 1, 2e phrase CCS).
+Dans la mesure où la somme destinée à la rémunération d’un curateur professionnel ou d’une curatrice professionnelle est prélevée sur les biens de la
+personne concernée, elle échoit au canton qui se substitue à l’employeur (art.
+404, al. 1, 2e phrase CCS).
 2
 
-Le droit d’exiger un remboursement de la part d’une personne dont la
-situation économique s’est améliorée échoit au canton.
+Le droit d’exiger un remboursement de la part d’une personne dont la situation économique s’est améliorée échoit au canton.
 Art. 16
 Responsabilité budgétaire
 1
-Les montants versés aux communes en application de la présente
-ordonnance grèvent le compte de fonctionnement de la Direction de la justice,
-des affaires communales et des affaires ecclésiastiques.
+Les montants versés aux communes en application de la présente ordonnance grèvent le compte de fonctionnement de la Direction de la justice, des
+affaires communales et des affaires ecclésiastiques.
 
 4 Indemnisation des communes par les communes bourgeoises
 Art. 17
@@ -376,8 +322,7 @@ L’indemnité est calculée selon le travail fourni. Le tarif horaire est de
 
 a
 
-80 francs pour les tâches accomplies par les assistants sociaux et
-assistantes sociales,
+80 francs pour les tâches accomplies par les assistants sociaux et assistantes sociales,
 b
 65 francs pour les tâches accomplies par le personnel administratif.
 3
@@ -387,8 +332,7 @@ Les montants sont facturés à l’APEA bourgeoisiale.
 Art. 18
 Fixation du nombre de postes nécessaires en 2013 et en 2014
 1
-Le nombre de postes nécessaires en 2013 est fixé au cours du premier
-trimestre de 2013 sur la base du plan des postes pour cette même année.
+Le nombre de postes nécessaires en 2013 est fixé au cours du premier trimestre de 2013 sur la base du plan des postes pour cette même année.
 2
 
 Les plans des postes pour 2013 et 2014 se fondent, en matière de gestion
@@ -414,6 +358,12 @@ Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er janvier 2013.
 
+T1 Dispositions transitoires de la modification du 19.10.2016 *
+Art. T1-1 * Fixation du montant de l'indemnisation pour 2017
+1
+Pour calculer le montant à verser en 2017 conformément à l'article 8, alinéa
+2, l'OM se fonde sur les frais de traitement qui, en vertu de la présente ordonnance, étaient à la charge de la JCE en 2016.
+
 Berne, le 19 septembre 2012
 
 1)
@@ -433,10 +383,89 @@ le chancelier: Nuspliger
 Tableau des modifications par date de décision
 Décision
 19.09.2012
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2013
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Elément
 
@@ -445,14 +474,179 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 3 al. 1, i
+Art. 3 al. 1, k
+Art. 3 al. 1, l
+Art. 3 al. 1, m
+Art. 3 al. 1, n
+Art. 3 al. 1, o
+Art. 7
+Art. 7 al. 1
+Art. 7 al. 1, a
+Art. 7 al. 1, b
+Art. 7 al. 1, c
+Art. 7 al. 1, d
+Art. 7 al. 1, e
+Art. 7 al. 1, f
+Art. 7 al. 1, g
+Art. 7 al. 1, h
+Art. 7 al. 1, i
+Art. 7 al. 1, k
+Art. 7 al. 1, l
+Art. 7 al. 1, m
+Art. 7 al. 2
+Art. 7 al. 3
+Art. 7 al. 4
+Art. 7 al. 5
+Art. 8
+Art. 8 al. 1
+Art. 8 al. 2
+Art. 8 al. 3
+Art. 8 al. 4
+Art. 9
+Art. 9 al. 1
+Art. 9 al. 2
+Art. 9 al. 3
+Art. 10
+Art. 10 al. 1
+Art. 10 al. 2
+Art. 10 al. 3
+Art. 11
+Art. 12
+Art. 13
 
 première version
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+titre modifié
+modifié
+modifié
+introduit
+introduit
+titre modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+titre modifié
 
 12-78
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
 
 213.318
+Décision
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
 
 10
+Entrée en vigueur
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 13 al. 1
+Art. 13 al. 2
+Art. 13 al. 3
+Art. 14
+Titre T1
+Art. T1-1
+
+modifié
+modifié
+modifié
+abrogé
+introduit
+introduit
+
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+
+11
+
+213.318
 
 Tableau des modifications par disposition
 Elément
@@ -460,17 +654,264 @@ Elément
 Décision
 
 Texte législatif
+Art. 3 al. 1, i
+Art. 3 al. 1, k
+Art. 3 al. 1, l
+Art. 3 al. 1, m
+Art. 3 al. 1, n
+Art. 3 al. 1, o
+Art. 7
+Art. 7 al. 1
+Art. 7 al. 1, a
+Art. 7 al. 1, b
+Art. 7 al. 1, c
+Art. 7 al. 1, d
+Art. 7 al. 1, e
+Art. 7 al. 1, f
+Art. 7 al. 1, g
+Art. 7 al. 1, h
+Art. 7 al. 1, i
+Art. 7 al. 1, k
+Art. 7 al. 1, l
+Art. 7 al. 1, m
+Art. 7 al. 2
+Art. 7 al. 3
+Art. 7 al. 4
+Art. 7 al. 5
+Art. 8
+Art. 8 al. 1
+Art. 8 al. 2
+Art. 8 al. 3
+Art. 8 al. 4
+Art. 9
+Art. 9 al. 1
+Art. 9 al. 2
+Art. 9 al. 3
+Art. 10
+Art. 10 al. 1
+Art. 10 al. 2
+Art. 10 al. 3
+Art. 11
+Art. 12
+Art. 13
 
 19.09.2012
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2013
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Modification
 
 Référence ROB
 
 première version
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+titre modifié
+modifié
+modifié
+introduit
+introduit
+titre modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+titre modifié
 
 12-78
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+
+213.318
+
+12
+
+Elément
+
+Décision
+
+Art. 13 al. 1
+Art. 13 al. 2
+Art. 13 al. 3
+Art. 14
+Titre T1
+Art. T1-1
+
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+
+Entrée en vigueur
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+modifié
+abrogé
+introduit
+introduit
+
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
