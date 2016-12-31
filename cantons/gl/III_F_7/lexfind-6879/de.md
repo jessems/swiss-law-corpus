@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III F/7"
 title: "Verordnung über den Vollzug in den Bereichen Strafprozess, Straf- und Massnahmenvollzug und Opferhilfe"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/33864/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/33865/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6879"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ III F/7
 Verordnung über den Vollzug in den Bereichen
 Strafprozess, Straf- und Massnahmenvollzug und
 Opferhilfe *
-Vom 21. März 2006 (Stand 1. September 2014)
+Vom 21. März 2006 (Stand 1. Januar 2017)
 
 Der Regierungsrat,
 gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung1), das Einführungsgesetz vom 2. Mai 1965 zum Schweizerischen Strafgesetzbuch (EG
@@ -130,6 +130,14 @@ Staats- und Jugendanwaltschaft
 
 Die Staats- und Jugendanwaltschaft vollzieht die rechtskräftigen Urteile
 von strafrechtlichen Fahrverboten und trägt diese im Fahrberechtigungsregister ein (Art. 67b StGB).
+Art. 4c *
+
+Abteilung Migration
+
+1
+
+Die Abteilung Migration vollzieht die rechtskräftigen Urteile von Landesverweisungen (Art. 66c StGB) und entscheidet über einen Aufschub des
+Vollzugs von Landesverweisungen (Art. 66d StGB).
 Art. 5
 
 Departement Volkswirtschaft und Inneres
@@ -180,7 +188,6 @@ Besprechung, Vollzugsplanung
 
 Die Fachstelle Justizvollzug bespricht mit der verurteilten Person in der
 Regel einen bevorstehenden Straf- und Massnahmenvollzug.
-
 3
 
 III F/7
@@ -1279,6 +1286,16 @@ aufgehoben
 
 SBE 2014 27
 
+13.12.2016
+
+01.01.2017
+
+Art. 4c
+
+eingefügt
+
+SBE 2016 30
+
 13
 
 III F/7
@@ -1453,6 +1470,16 @@ Art. 4b
 totalrevidiert
 
 SBE XI/8 519
+
+Art. 4c
+
+13.12.2016
+
+01.01.2017
+
+eingefügt
+
+SBE 2016 30
 
 Art. 6
 
@@ -1654,16 +1681,6 @@ geändert
 
 SBE XI/8 519
 
-Titel 2.2.
-
-06.02.2007
-
-01.01.2007
-
-eingefügt
-
-SBE X/4 175
-
 14
 
 III F/7
@@ -1676,6 +1693,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Titel 2.2.
+
+06.02.2007
+
+01.01.2007
+
+eingefügt
+
+SBE X/4 175
 
 Art. 14
 
