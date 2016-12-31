@@ -5,14 +5,13 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249"
 title: "Accord du 30 septembre 1957 relatif au transport international des marchandises dangereuses par route (ADR)"
 short: "ADR"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20150101-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Texte original
-
 0.741.621
+Texte original
 
 Accord européen
 relatif au transport international
@@ -24,7 +23,7 @@ Instrument de ratification déposé le 20 juin 1972
 Entré en vigueur pour la Suisse le 20 juillet 1972
 Annexes A et B amendées les 29 janvier 1968, 26 octobre 1970 et le 30 décembre 1971
 
-(Etat le 1er janvier 2015)
+(Etat le 1er janvier 2017)
 
 Les Parties contractantes,
 désireuses d’accroître la sécurité des transports internationaux par route,
@@ -54,12 +53,11 @@ moins deux Parties contractantes par des véhicules définis en a ci-dessus.
 Art. 2
 1. Sous réserve des dispositions du par. 3 de l’art. 4, les marchandises dangereuses
 dont l’annexe A exclut le transport ne doivent pas faire l’objet d’un transport international.
-
 RO 1972 1085; FF 1969 II 1
 1
 RO 1972 1081
 2
-Les annexes A et B ne sont publiées ni RO ni au RS. Des tirés à part peuvent être obtenus
+Les annexes A et B ne sont pas publiées au RO. Des tirés à part peuvent être obtenus
 auprès de l’OFCL, Vente des publications fédérales, 3003 Berne.
 
 1
@@ -104,7 +102,7 @@ Les transports auxquels s’applique le présent Accord restent soumis aux presc
 
 2
 
-Transport international de marchandises dangereuses. Ac. européen
+Transport international des marchandises dangereuses par route. Ac. européen
 
 0.741.621
 
@@ -187,7 +185,7 @@ autres Parties contractantes ne seront pas liées par l’art. 11 envers toute P
 
 4
 
-Transport international de marchandises dangereuses. Ac. européen
+Transport international des marchandises dangereuses par route. Ac. européen
 
 0.741.621
 
@@ -223,7 +221,7 @@ trois mois, sauf dans les cas ci-après:
 
 3
 
-Nouvelle teneur selon le prot. en vigueur depuis le 19 avril 1985 (RO 1985 816).
+Nouvelle teneur selon le prot. en vigueur depuis le 19 avr. 1985 (RO 1985 816).
 
 5
 
@@ -295,7 +293,7 @@ e)
 
 les notifications et dénonciations reçues conformément à l’art. 10;
 
-Transport international de marchandises dangereuses. Ac. européen
+Transport international des marchandises dangereuses par route. Ac. européen
 
 0.741.621
 
@@ -368,19 +366,20 @@ des organisations internationales visées au par. 5 de l’art. 14 de l’Accord
 
 8
 
-Transport international de marchandises dangereuses. Ac. européen
+Transport international des marchandises dangereuses par route. Ac. européen
 
 0.741.621
+
 Annexes A et B4
 
 4
 
-Les annexes A et B et leurs mod. ne sont publiées ni au RO ni au RS. Des tirés à part
-peuvent être obtenus auprès de l’OFCL, Vente des publications fédérales, 3003 Berne
-(voir RO 1972 1093 1382, 1973 1339, 1974 843 1395,
-1975 1607, 1978 1610, 1980 222, 1982 300, 1983 441, 1985 494, 1987 1625,
-1989 2486, 1993 191, 1994 2856, 1997 422, 1999 751, 2002 455 4363, 2004 5201,
-2007 69, 2008 5123, 2011 3553, 2012 6657, 2014 4707).
+Les annexes A et B et leurs mod. ne sont pas publiées au RO (RO 1972 1093 1382,
+1973 1339, 1974 843 1395, 1975 1607, 1978 1610, 1980 222, 1982 300, 1983 441,
+1985 494, 1987 1625, 1989 2486, 1993 191, 1994 2856, 1997 422, 1999 751, 2002 455
+4363, 2004 5201, 2007 69, 2008 5123, 2011 3553, 2012 6657, 2014 4707, 2016 3805).
+Des tirés à part peuvent être obtenus auprès de l’OFCL, Vente des publications fédérales,
+3003 Berne.
 
 9
 
@@ -433,7 +432,6 @@ Pologne
 Portugal
 République tchèque*
 Roumanie
-Royaume-Uni
 
 26 janvier
 1er décembre
@@ -472,7 +470,6 @@ Royaume-Uni
 29 décembre
 2 juin
 8 juin
-29 juin
 
 5
 
@@ -517,7 +514,6 @@ Entrée en vigueur
 1967 A
 1993 S
 1994 A
-1968
 
 26 février
 1er janvier
@@ -556,7 +552,6 @@ Entrée en vigueur
 29 janvier
 1er janvier
 8 juillet
-29 juillet
 
 2005
 1970
@@ -595,15 +590,13 @@ Entrée en vigueur
 1968
 1993
 1994
-1968
 
 RO 1975 1607, 1978 1610, 1980 222, 1982 300, 1987 1144, 2005 1237, 2008 4939 et
-2012 4571. Une version du champ d’application mise à jour est publiée sur le site web du
-DFAE (www.dfae.admin.ch/traites).
+2012 4571.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
-0.741.621
-
-Transport international de marchandises dangereuses. Ac. européen
+Transport international des marchandises dangereuses par route. Ac. européen
 
 Etats parties
 
@@ -612,6 +605,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Royaume-Uni
 Russie
 Serbie
 Slovaquie*
@@ -623,6 +617,7 @@ Tunisie
 Turquie
 Ukraine
 
+29 juin
 28 avril
 12 mars
 28 mai
@@ -634,12 +629,11 @@ Ukraine
 22 février
 1er mai
 
-*
-
-a
+0.741.621
 
 Entrée en vigueur
 
+1968
 1994 A
 2001 S
 1993 S
@@ -651,6 +645,7 @@ Entrée en vigueur
 2010 A
 2000 A
 
+29 juillet
 28 mai
 27 avril
 1er janvier
@@ -662,6 +657,7 @@ Entrée en vigueur
 22 mars
 1er juin
 
+1968
 1994
 1992
 1993
@@ -673,12 +669,11 @@ Entrée en vigueur
 2010
 2000
 
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
-http://treaties.un.org ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
-Pour le Royaume en Europe
+* Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org
+ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+a Pour le Royaume en Europe
 
 11
 
