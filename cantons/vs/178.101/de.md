@@ -3,812 +3,1016 @@ jurisdiction: "VS"
 number: "178.101"
 title: "Reglement betreffend das Notariatsgesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/95858/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/95862/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18940"
 format: "pdf"
 ---
 
 178.101
--1-
 
 Reglement
 betreffend das Notariatsgesetz
-vom 7. September 2005
+(RNG)
+vom 07.09.2005 (Stand 01.01.2017)
+
 Der Staatsrat des Kantons Wallis
 eingesehen die Artikel 57 Absatz 1 der Verfassung des Kantons Wallis und
-Artikel 88 des Gesetzes über die Organisation der Räte und die Beziehungen
-zwischen den Gewalten;
-eingesehen die Artikel 7 Absatz 4, 12 Absatz 7, 13 Absätze 4 und 5, 15
-Absatz 2, 16 Absätze 2 und 3, 19 Absatz 2, 42 Absatz 4, 62 Absatz 4, 81
-Absatz 7, 91 Absatz 3, 98, 101 Absatz 5, 104 Absätze 2 und 3 und 117 Absatz
+Artikel 88 des Gesetzes über die Organisation der Räte und die Beziehungen zwischen den Gewalten;
+eingesehen die Artikel 7 Absatz 4, 12 Absatz 7, 13 Absätze 4 und 5, 15 Absatz 2, 16 Absätze 2 und 3, 19 Absatz 2, 42 Absatz 4, 62 Absatz 4, 81 Ab satz 7, 91 Absatz 3, 98, 101 Absatz 5, 104 Absätze 2 und 3 und 117 Absatz
 2 des Notariatsgesetzes vom 15. Dezember 2004;
 auf Antrag des Departements für Finanzen, Institutionen und Sicherheit,
 beschliesst:
 
-1. Kapitel:
-1. Abschnitt:
+1 Prüfungen der Notariatskandidaten
+1.1 Praktikum
 Art. 1
-
-2
-
-Prüfungen der Notariatskandidaten
-Praktikum
 
 Dauer und Modalitäten des Praktikums
 
+Das Praktikum besteht aus einer ständigen Tätigkeit und dauert mindestens zwölf Monate.
 1
 
-Das Praktikum besteht aus einer ständigen Tätigkeit und dauert mindestens
-zwölf Monate.
 2
+
 Es erfolgt:
-a) während mindestens sechs Monaten in einer Kanzlei eines oder
+
+a)
+b)
+
+während mindestens sechs Monaten in einer Kanzlei eines oder
 nacheinander mehrerer Notare des Kantons;
-b) ohne Entlöhnung während höchstens einem Monat in einem
-Handelsregisteramt, oder während höchstens zwei Monaten in einem
-Grundbuchamt.
-3
+ohne Entlöhnung während höchstens einem Monat in einem Handelsregisteramt, oder während höchstens zwei Monaten in einem Grundbuchamt.
+
+* Änderungstabellen am Schluss des Erlasses
+
+1
+
+178.101
 Das Praktikum hat in der Regel vollzeitlich zu erfolgen. Das Departement,
-dem die Notare unterstellt sind (Departement), kann aus wichtigen Gründen
-eine Verkürzung der Arbeitszeit bewilligen. Die Verkürzung darf jedoch 20
-Prozent nicht überschreiten. Bei Verkürzung der Arbeitszeit verlängert sich
-die Mindestdauer des Praktikums verhältnismässig.
-4
+dem die Notare unterstellt sind (Departement), kann aus wichtigen Gründen eine Verkürzung der Arbeitszeit bewilligen. Die Verkürzung darf jedoch
+20 Prozent nicht überschreiten. Bei Verkürzung der Arbeitszeit verlängert
+sich die Mindestdauer des Praktikums verhältnismässig.
+3
+
 Für die Bewilligung eines freiwilligen Praktikums bei einer kantonalen
 Dienststelle ist das Departement zuständig.
-5
+4
+
 Die vollzeitliche Anstellung bei einem Grundbuchamt im Kanton während
-einer Dauer von mindestens drei Jahren entspricht einem Praktikum von sechs
-Monaten; die Restzeit muss gemäss Absatz 2 Buchstabe a absolviert werden.
+einer Dauer von mindestens drei Jahren entspricht einem Praktikum von
+sechs Monaten; die Restzeit muss gemäss Absatz 2 Buchstabe a absolviert werden. *
+5
+
 Art. 2
-Ausbildung während des Praktikums - a) im Allgemeinen
-1
+
+Ausbildung während des Praktikums
+a) Im Allgemeinen
+
 Damit die Anstellung und die Ausbildung der Praktikanten möglichst gut
-aufeinander abgestimmt werden können, verständigen sich die
-Praktikumsmeister des öffentlichen Dienstes sowie des Notariats
+aufeinander abgestimmt werden können, verständigen sich die Praktikumsmeister des öffentlichen Dienstes sowie des Notariats untereinander.
+1
 
-178.101
--2untereinander.
+Ein Praktikumsmeister darf gleichzeitig höchstens zwei Praktikanten ausbilden.
 2
-Ein Praktikumsmeister darf gleichzeitig höchstens zwei Praktikanten
-ausbilden.
+
 Art. 3
+1
+
 b) Ausbildung des Praktikanten
-1
+
 Der Praktikumsmeister bildet den Praktikanten persönlich aus.
+
+Er widmet der Ausbildung die hiefür notwendige Zeit und achtet darauf,
+dass der Praktikant eine vollständige und möglichst vielseitige praktische
+Ausbildung erhält, insbesondere bezüglich der Vorbereitung und der Stipulation öffentlicher Urkunden. Er lehrt die Berufsstandsregeln.
 2
-Er widmet der Ausbildung die hiefür notwendige Zeit und achtet darauf, dass
-der Praktikant eine vollständige und möglichst vielseitige praktische
-Ausbildung erhält, insbesondere bezüglich der Vorbereitung und der
-Stipulation öffentlicher Urkunden. Er lehrt die Berufsstandsregeln.
+
+Der Praktikumsmeister vergewissert sich, dass der Praktikant den in Artikel 5 vorgesehenen Pflichten nachkommt.
 3
-Der Praktikumsmeister vergewissert sich, dass der Praktikant den in Artikel
-5 vorgesehenen Pflichten nachkommt.
+
+Er gewährt ihm die für den Besuch von Lehrgängen und Seminaren notwendigen Erleichterungen.
 4
-Er gewährt ihm die für den Besuch von Lehrgängen und Seminaren
-notwendigen Erleichterungen.
+
 Art. 4
+
 c) Praktikumsbestätigungen
+
+Der Praktikumsmeister hat alle sechs Monate und in eigener Verantwortung für das zuständige Departement ein von diesem ausgehändigtes Formular betreffend den Fortgang des Praktikums auszufüllen.
 1
-Der Praktikumsmeister hat alle sechs Monate und in eigener Verantwortung
-für das zuständige Departement ein von diesem ausgehändigtes Formular
-betreffend den Fortgang des Praktikums auszufüllen.
+
 2
-Diese Bestätigungen behandeln die Art und den Umfang der Tätigkeit des
-Praktikanten und geben Auskunft über die vom Praktikanten besuchten Kurse.
-Sie erwähnen die Unterbrüche, die mehr als acht Wochen dauern und nicht an
-die vorgeschriebene Praktikumszeit angerechnet werden.
-Art. 5
-Pflichten des Praktikanten
-Der Praktikant hat während seines Praktikums:
-a) regelmässig in den Diensten des Praktikumsmeisters zu arbeiten;
-b) die für seine Ausbildung organisierten Lehrgänge und Seminare zu
-besuchen, besonders jene, die vom Walliser Notarenverband organisiert
-werden;
-c) ein Praktikum bei einem Grundbuchamt oder einem Handelsregister zu
-absolvieren.
-Art. 6
-Ausbildungskurse
-1
-Der Notarenverband legt die Liste der obligatorischen Ausbildungskurse fest.
-Das Departement gewährleistet gegenüber den Praktikanten den
-verwaltungsgerechten Ablauf.
-2
-Der Notarenverband fordert seine Mitglieder auf den einen oder anderen
-Unterricht zu gewährleisten. Er kann an die spezialisierten Dienststellen und
-Ämter der kantonalen Verwaltung appellieren. Der Praktikant kann
-verpflichtet werden, an einem in einem anderen Kanton gehaltenen Kurs
-teilzunehmen.
-3
-Die Einschreibgebühr geht zu Lasten des Praktikanten.
-4
-Die nützlichen Hinweise betreffend das Datum und den Ort der
-obligatorischen Kurse sind auf der Internetseite des Kantons Wallis
-zugänglich.
 
 178.101
--3-
-
-2. Abschnitt:
-
-Prüfungen
-
-Art. 7
-Allgemeine Bestimmungen - a) Sessionen
-1
-Es finden jährlich zwei Prüfungssessionen statt, die eine im Frühling und die
-andere im Herbst.
+Diese Bestätigungen behandeln die Art und den Umfang der Tätigkeit des
+Praktikanten und geben Auskunft über die vom Praktikanten besuchten
+Kurse. Sie erwähnen die Unterbrüche, die mehr als acht Wochen dauern
+und nicht an die vorgeschriebene Praktikumszeit angerechnet werden.
 2
+
+Art. 5
+1
+
+Pflichten des Praktikanten
+
+Der Praktikant hat während seines Praktikums:
+
+a)
+b)
+
+c)
+
+regelmässig in den Diensten des Praktikumsmeisters zu arbeiten;
+die für seine Ausbildung organisierten Lehrgänge und Seminare zu
+besuchen, besonders jene, die vom Walliser Notarenverband organisiert werden;
+ein Praktikum bei einem Grundbuchamt oder einem Handelsregister
+zu absolvieren.
+
+Art. 6
+
+Ausbildungskurse
+
+Der Notarenverband legt die Liste der obligatorischen Ausbildungskurse
+fest. Das Departement gewährleistet gegenüber den Praktikanten den verwaltungsgerechten Ablauf.
+1
+
+Der Notarenverband fordert seine Mitglieder auf den einen oder anderen
+Unterricht zu gewährleisten. Er kann an die spezialisierten Dienststellen
+und Ämter der kantonalen Verwaltung appellieren. Der Praktikant kann verpflichtet werden, an einem in einem anderen Kanton gehaltenen Kurs teilzunehmen.
+2
+
+3
+
+Die Einschreibgebühr geht zu Lasten des Praktikanten.
+
+Die nützlichen Hinweise betreffend das Datum und den Ort der obligatorischen Kurse sind auf der Internetseite des Kantons Wallis zugänglich.
+4
+
+1.2 Prüfungen
+Art. 7
+
+Allgemeine Bestimmungen
+a) Sessionen
+
+Es finden jährlich zwei Prüfungssessionen statt, die eine im Frühling und
+die andere im Herbst.
+1
+
 Die schriftliche Prüfung findet in der ersten Hälfte des Monats Mai und
 November statt.
+2
+
 3
-Das Datum der mündlichen Prüfungen wird durch die Prüfungskommission
-festgelegt. Die Kandidaten werden mindestens eine Woche im Voraus darüber
-unterrichtet.
-Art. 8 4
+
+178.101
+Das Datum der mündlichen Prüfungen wird durch die Prüfungskommission festgelegt. Die Kandidaten werden mindestens eine Woche im Voraus
+darüber unterrichtet.
+3
+
+Art. 8
 
 b) Zulassung zur Prüfung und Gebühr
 
-1
-
 Das Departement entscheidet erstinstanzlich über die Zulassung eines
 Kandidaten zur Prüfung.
-2
-Zulassungsgesuche sind schriftlich an das Departement zu richten. Für die
-Frühjahrssession bis spätestens am 1. April und für die Herbstsession bis
-spätestens am 1. Oktober.
-3
-Sie werden nur bewilligt, wenn mittels Überprüfung festgestellt wurde, dass
-die Bedingungen nach Einsicht in die Praktikumsbestätigungen im Sinne von
-Artikel 4 erfüllt sind und eine Gebühr von 1'800 Franken für die Organisation
-der mündlichen und schriftlichen Prüfungen bezahlt ist. Bei Nichtbestehen der
-schriftlichen Prüfung wird dem Kandidaten die Hälfte der Zulassungsgebühr
-zurückerstattet.4
-Art. 9 4
-
-Notariatsprüfungskommission - a) Zusammensetzung
-
 1
+
+Zulassungsgesuche sind schriftlich an das Departement zu richten. Für
+die Frühjahrssession bis spätestens am 1. April und für die Herbstsession
+bis spätestens am 1. Oktober.
+2
+
+Sie werden nur bewilligt, wenn mittels Überprüfung festgestellt wurde,
+dass die Bedingungen nach Einsicht in die Praktikumsbestätigungen im
+Sinne von Artikel 4 erfüllt sind und eine Gebühr von 1'800 Franken für die
+Organisation der mündlichen und schriftlichen Prüfungen bezahlt ist. Bei
+Nichtbestehen der schriftlichen Prüfung wird dem Kandidaten die Hälfte der
+Zulassungsgebühr zurückerstattet. *
+3
+
+Art. 9
+
+Notariatsprüfungskommission
+a) Zusammensetzung
 
 Die Prüfungskommission wird vom Staatsrat für die Dauer von vier Jahren
 ernannt, die Berufsvertreter auf Vorschlag des Verbandes. Sie besteht aus
-einem Präsidenten und zehn Mitgliedern.
-2
+einem Präsidenten und 14 Mitgliedern. *
+1
+
 Beide Landessprachen sind darin vertreten. Die Kommissionsmitglieder,
-welche die Prüfungen abnehmen und korrigieren, müssen die gleiche
-Landessprache wie der Kandidat sprechen.4
-3
-Als Mitglieder dieser Kommission können nicht amten:
-a) Verwandte und Verschwägerte des Kandidaten bis einschliesslich zum
-vierten Grad;
-b) die Notare, bei denen der Kandidat sein Praktikum gemacht hat.
-Art. 10
-b) Ausstand
-1
-Die Bestimmungen des Gesetzes über das Verwaltungsverfahren und die
-Verwaltungsrechtspflege betreffend den Ausstand sind auf die Mitglieder der
-Kommission anwendbar.
+welche die Prüfungen abnehmen und korrigieren, müssen die gleiche Landessprache wie der Kandidat sprechen. *
 2
-Für den Fall des Ausstandes von Mitgliedern oder deren Stellvertreter
-bezeichnet der Staatsrat die Vertreter. Die Kommission muss wie im
-vorliegenden Reglement vorgesehen zusammengesetzt sein.
-Art. 11
-c) Organisation
+
+3
+
+Als Mitglieder dieser Kommission können nicht amten:
+
+a)
+b)
+
+Verwandte und Verschwägerte des Kandidaten bis einschliesslich
+zum vierten Grad;
+die Notare, bei denen der Kandidat sein Praktikum gemacht hat.
+
+Art. 10
+
+b) Ausstand
+
+Die Bestimmungen des Gesetzes über das Verwaltungsverfahren und die
+Verwaltungsrechtspflege betreffend den Ausstand sind auf die Mitglieder
+der Kommission anwendbar.
 1
+
+4
+
+178.101
+Für den Fall des Ausstandes von Mitgliedern oder deren Stellvertreter bezeichnet der Staatsrat die Vertreter. Die Kommission muss wie im vorliegenden Reglement vorgesehen zusammengesetzt sein.
+2
+
+Art. 11
+1
+
+c) Organisation
+
 Die Kommission organisiert sich selbständig. Sie kann insbesondere:
 
-178.101
--4a) sich in Unterkommissionen von je drei Mitgliedern aufteilen;
-b) eines ihrer Mitglieder mit der Vorbereitung der Prüfungsthemen
-beauftragen;
-c) einen Berichterstatter zur Bewertung der schriftlichen Aufgaben ernennen.
-2
+a)
+b)
+c)
+
+sich in Unterkommissionen von je drei Mitgliedern aufteilen;
+eines ihrer Mitglieder mit der Vorbereitung der Prüfungsthemen beauftragen;
+einen Berichterstatter zur Bewertung der schriftlichen Aufgaben ernennen.
+
 Das Sekretariat der Kommission wird durch das Departement gewährleistet.
-Art. 12
-d) Entschädigung
-1
-Die Mitglieder der Prüfungskommission werden wie folgt entschädigt:
-a) 300 Franken für die Vorbereitung der Themen;
-b) 150 Franken pro Kandidat, für die Korrektur der schriftlichen
-Prüfungsarbeiten;
-c) 300 Franken pro Kandidat, für die mündlichen Prüfungen;
-d) 150 Franken für die Aufsicht anlässlich der schriftlichen Prüfungen.
 2
-Im Übrigen ist der Beschluss über die Kommissionsentschädigungen
-anwendbar.
-Art. 13
-Verlauf der Prüfung - a) Grundsätze
+
+Art. 12
 1
+
+d) Entschädigung
+
+Die Mitglieder der Prüfungskommission werden wie folgt entschädigt:
+
+a)
+b)
+c)
+d)
+
+300 Franken für die Vorbereitung der Themen;
+150 Franken pro Kandidat, für die Korrektur der schriftlichen Prüfungsarbeiten;
+300 Franken pro Kandidat, für die mündlichen Prüfungen;
+150 Franken für die Aufsicht anlässlich der schriftlichen Prüfungen.
+
+Im Übrigen ist der Beschluss über die Kommissionsentschädigungen anwendbar.
+2
+
+Art. 13
+
+Verlauf der Prüfung
+a) Grundsätze
+
 Je nach Wunsch des Kandidaten wird die Prüfung in französischer oder
 deutscher Sprache abgelegt.
-2
-Der Kandidat, der die schriftliche Prüfung bestanden hat, wird zur
-mündlichen Prüfung zugelassen.
-3
-Im Übrigen legt die Kommission die Prüfungsmodalitäten fest und informiert
-darüber die Kandidaten.
-Art. 14
-b) Schriftliche Prüfungsarbeiten
 1
-Für jede schriftliche Prüfungsarbeit stehen dem Kandidaten vier Stunden zur
-Verfügung.
+
+Der Kandidat, der die schriftliche Prüfung bestanden hat, wird zur mündlichen Prüfung zugelassen.
 2
-Jede Prüfung erfolgt ohne Unterbrechung. Die Aufsicht wird durch die
-Kommission organisiert.
+
+Im Übrigen legt die Kommission die Prüfungsmodalitäten fest und informiert darüber die Kandidaten.
 3
-Die Gesetzestexte und die Unterlagen werden dem Kandidaten offiziell zur
-Verfügung gestellt.
-Art. 15
-c) Mündliche Prüfungen
-1
-Die mündliche Prüfung erfolgt vor der Kommission oder der dazu
-bezeichneten Unterkommission. Alle zugelassenen Kandidaten werden
-nacheinander befragt. Die Prüfung dauert zwei Stunden.
-2
-Die mündliche Prüfung ist öffentlich.
-Art. 16
-Bewertung der Prüfungen
-1
-Die schriftlichen und mündlichen Prüfungen werden mit den Noten 1 bis 6
-bewertet. Die Note 4 bedeutet, dass die Prüfung bestanden ist. Die
-Notengebung erfolgt in ganzen oder halben Noten.
-2
-Der Kandidat erhält für die schriftliche Prüfung vier Noten, für jede
-schriftliche Prüfungsarbeit eine Note.
-3
-Für die mündliche Prüfung erhält der Kandidat vier Noten, eine Note für das
-Notariatsrecht, die Standesregeln und die Führung einer Kanzlei, eine Note für
+
+5
 
 178.101
--5das öffentliche Bundes- und Kantonsrecht, eine Note für das Zivilrecht des
-Bundes und des Kantons und letztlich eine Note für das
-Schuldbetreibungs-und Konkursrecht, das internationale Privatrecht, das
-Verwaltungs- und Zivilverfahren sowie die allgemeinen Begriffe der
-kaufmännischen Buchführung.
+Art. 14
+
+b) Schriftliche Prüfungsarbeiten
+
+Für jede schriftliche Prüfungsarbeit stehen dem Kandidaten vier Stunden
+zur Verfügung.
+1
+
+Jede Prüfung erfolgt ohne Unterbrechung. Die Aufsicht wird durch die
+Kommission organisiert.
+2
+
+Die Gesetzestexte und die Unterlagen werden dem Kandidaten offiziell
+zur Verfügung gestellt.
+3
+
+Art. 15
+
+c) Mündliche Prüfungen
+
+Die mündliche Prüfung erfolgt vor der Kommission oder der dazu bezeichneten Unterkommission. Alle zugelassenen Kandidaten werden nacheinander befragt. Die Prüfung dauert zwei Stunden.
+1
+
+2
+
+Die mündliche Prüfung ist öffentlich.
+
+Art. 16
+
+Bewertung der Prüfungen
+
+Die schriftlichen und mündlichen Prüfungen werden mit den Noten 1 bis 6
+bewertet. Die Note 4 bedeutet, dass die Prüfung bestanden ist. Die Notengebung erfolgt in ganzen oder halben Noten.
+1
+
+Der Kandidat erhält für die schriftliche Prüfung vier Noten, für jede schriftliche Prüfungsarbeit eine Note.
+2
+
+Für die mündliche Prüfung erhält der Kandidat vier Noten, eine Note für
+das Notariatsrecht, die Standesregeln und die Führung einer Kanzlei, eine
+Note für das öffentliche Bundes- und Kantonsrecht, eine Note für das Zivilrecht des Bundes und des Kantons und letztlich eine Note für das Schuldbetreibungs-und Konkursrecht, das internationale Privatrecht, das Verwaltungs- und Zivilverfahren sowie die allgemeinen Begriffe der kaufmännischen Buchführung.
+3
+
 Art. 17
-Prüfungsergebnis - a) Schriftliche Prüfung
+
+Prüfungsergebnis
+a) Schriftliche Prüfung
+
 Der Kandidat hat die schriftliche Prüfung bestanden, wenn er in den
 schriftlichen Prüfungsarbeiten einen Notendurchschnitt von 4 erreicht und
 nicht zwei Noten unter 4 erhalten hat.
-Art. 18
-b) Endergebnis
 1
-Die Prüfung gilt als bestanden, wenn sowohl in den schriftlichen als auch in
-den mündlichen Prüfungen ein Notendurchschnitt von 4 erreicht wird. Die
-Prüfung gilt hingegen als nicht bestanden, wenn der Kandidat in den
-schriftlichen und mündlichen Prüfungen zusammen erhalten hat:
-a) dreimal die Note 3.5 oder eine schwächere Note;
-b) zweimal die Note 2.5 oder eine schwächere Note;
-c) einmal die Note 1.
-2
+
+6
+
+178.101
+Art. 18
+
+b) Endergebnis
+
+Die Prüfung gilt als bestanden, wenn sowohl in den schriftlichen als auch
+in den mündlichen Prüfungen ein Notendurchschnitt von 4 erreicht wird. Die
+Prüfung gilt hingegen als nicht bestanden, wenn der Kandidat in den schriftlichen und mündlichen Prüfungen zusammen erhalten hat:
+1
+
+a)
+b)
+c)
+
+dreimal die Note 3.5 oder eine schwächere Note;
+zweimal die Note 2.5 oder eine schwächere Note;
+einmal die Note 1.
+
 Wer ohne triftigen Grund von der Prüfung zurücktritt, nicht antritt oder im
 Verlaufe der Prüfung aufgibt, hat diese nicht bestanden. Über das Vorliegen
 eines triftigen Grundes entscheidet die Kommission.
-3
-Der Kandidat, der beim Betrügen ertappt wird, hat die Prüfung nicht
-bestanden. Er kann frühestens nach einem Jahr erneut zur Prüfung antreten.
-Art. 19
-Mitteilung des Prüfungsergebnisses
-1
-Die Kommission übermittelt innert 15 Tagen nach Ende der Prüfungssession
-dem zuständigen Departement einen Bericht über jeden Kandidaten, der
-folgende Angaben enthält:
-a) das Prüfungsergebnis;
-b) die für jede Prüfung erhaltene Note. Ungenügende Noten sind kurz zu
-begründen.
 2
+
+Der Kandidat, der beim Betrügen ertappt wird, hat die Prüfung nicht bestanden. Er kann frühestens nach einem Jahr erneut zur Prüfung antreten.
+3
+
+Art. 19
+
+Mitteilung des Prüfungsergebnisses
+
+Die Kommission übermittelt innert 15 Tagen nach Ende der Prüfungssession dem zuständigen Departement einen Bericht über jeden Kandidaten,
+der folgende Angaben enthält:
+1
+
+a)
+b)
+
+das Prüfungsergebnis;
+die für jede Prüfung erhaltene Note. Ungenügende Noten sind kurz zu
+begründen.
+
 Das Departement teilt jedem Kandidaten den Entscheid der Kommission
 betreffend die Bewertung der Prüfungen mit.
-3
+2
+
 Der Kandidat, der die mündliche Prüfung nicht bestanden hat, muss die
 schriftliche Prüfung nicht wiederholen, wenn er in sämtlichen Gebieten der
 schriftlichen Prüfung eine genügende Note erreicht hat.
-Art. 20 1
-1
+3
+
+Art. 20
 
 Beschwerde
 
-Gegen Entscheide des Departements kann beim Staatsrat Beschwerde geführt
-werden, gegen diejenigen der Prüfungskommission beim Kantonsgericht.3
+Gegen Entscheide des Departements kann beim Staatsrat Beschwerde
+geführt werden, gegen diejenigen der Prüfungskommission beim Kantonsgericht. *
+1
+
 2
-Aufgehoben
+
+…*
+
+Unter Vorbehalt besonderer Bestimmungen des Notariatsgesetzes oder
+dieses Reglements wird das Verfahren durch das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege geregelt.
 3
-Unter Vorbehalt besonderer Bestimmungen des Notariatsgesetzes oder dieses
-Reglements wird das Verfahren durch das Gesetz über das
-Verwaltungsverfahren und die Verwaltungsrechtspflege geregelt.
-4
-Der Kandidat, der sich auf die Verletzung einer gesetzlichen oder
-reglementarischen Bestimmung berufen will, die sich vor oder während der
+
+7
 
 178.101
--6Prüfung ereignet haben soll, hat dies bei Verwirkungsfolge sofort nach deren
+Der Kandidat, der sich auf die Verletzung einer gesetzlichen oder reglementarischen Bestimmung berufen will, die sich vor oder während der Prüfung ereignet haben soll, hat dies bei Verwirkungsfolge sofort nach deren
 Kenntnis geltend zu machen.
-Art. 21 4 Erteilung des Diploms
+4
+
+Art. 21
+
+Erteilung des Diploms
+
 Die Erteilung des Diploms berechtigt zur Erhebung einer Gebühr von 160
-Franken.
-
-2. Kapitel:
-
-Aufsichtskammer
-
-Art. 22
-Zuständigkeiten
-Die Aufsichtskammer verhindert oder ahndet Verstösse gegen die
-Berufswürde, indem sie darauf achtet dass die Berufsregeln des Verbandes
-eingehalten werden (Statut, Standesregeln).
-Art. 23
-Zusammensetzung und Beratung
+Franken. *
 1
-Die Aufsichtskammer bezeichnet ihren Präsidenten. Sie kann nur gültig
-tagen, wenn mindestens drei Mitglieder anwesend sind.
-2
+
+2 Aufsichtskammer
+Art. 22
+
+Zuständigkeiten
+
+Die Aufsichtskammer verhindert oder ahndet Verstösse gegen die Berufswürde, indem sie darauf achtet dass die Berufsregeln des Verbandes eingehalten werden (Statut, Standesregeln).
+1
+
+Art. 23
+
+Zusammensetzung und Beratung
+
+Die Aufsichtskammer bezeichnet ihren Präsidenten. Sie kann nur gültig tagen, wenn mindestens drei Mitglieder anwesend sind.
+1
+
 Wenn die Aufsichtskammer aufgrund Verhinderung oder Ausstand seiner
-Mitglieder nicht gültig tagen kann, ernennt der Walliser Notarenverband eines
-oder mehrere ausserordentliche Mitglieder.
-3
+Mitglieder nicht gültig tagen kann, ernennt der Walliser Notarenverband eines oder mehrere ausserordentliche Mitglieder.
+2
+
 Der Präsident der Kammer leitet die Untersuchung. In dringenden Fällen
 kann er alleine einen Entscheid erlassen, welcher in der nächsten Sitzung
 bestätigt oder widerrufen wird.
+3
+
+Wenn die Umstände es erlauben oder erforderlich machen, kann ein Entscheid auf dem Zirkulationsweg erfolgen, ausser wenn ein Mitglied die Beratung verlangt.
 4
-Wenn die Umstände es erlauben oder erforderlich machen, kann ein
-Entscheid auf dem Zirkulationsweg erfolgen, ausser wenn ein Mitglied die
-Beratung verlangt.
+
+Jedes Mitglied der Aufsichtskammer, das sich in Bezug auf einen Entscheid in Minderzahl befindet, kann verlangen, dass sein Einspruch im Protokoll festgehalten wird.
 5
-Jedes Mitglied der Aufsichtskammer, das sich in Bezug auf einen Entscheid
-in Minderzahl befindet, kann verlangen, dass sein Einspruch im Protokoll
-festgehalten wird.
+
 6
+
+8
+
 Im Übrigen organisiert sich die Aufsichtskammer selbständig.
 
-3. Kapitel:
-
-Berufsausübungsbewilligung
-
-Art. 24
-Vereidigung
-Die Berufsausübungsbewilligung, welche das Statut einer Amtsperson
-verleiht, wird in einer Staatsratssitzung erteilt. Aufgrund seiner Auswahl
-leistet der Notar folgenden Eid oder feierliches Versprechen, das vom
-Präsidenten des Staatsrates verlesen wird:
-«Ich schöre im Namen Gottes / Ich verspreche bei meiner Ehre den mir
-anvertrauten Beruf des Notar gewissenhaft auszuüben, die Gesetze genau zu
-beachten und die mir übertragenen Pflichten mit aller Würde, Genauigkeit und
-Aufrichtigkeit wahrzunehmen.»
-Diese Verlesung erwidert der Notar mit erhobener Hand mit den Worten: «Ich
-schwöre» oder «Ich verspreche».
-
 178.101
--7Art. 25
-Siegel
+3 Berufsausübungsbewilligung
+Art. 24
+
+Vereidigung
+
+Die Berufsausübungsbewilligung, welche das Statut einer Amtsperson
+verleiht, wird in einer Staatsratssitzung erteilt. Aufgrund seiner Auswahl leistet der Notar folgenden Eid oder feierliches Versprechen, das vom Präsidenten des Staatsrates verlesen wird:
 1
+
+"Ich schöre im Namen Gottes/Ich verspreche bei meiner Ehre den mir anvertrauten Beruf des Notar gewissenhaft auszuüben, die Gesetze genau zu
+beachten und die mir übertragenen Pflichten mit aller Würde, Genauigkeit
+und Aufrichtigkeit wahrzunehmen."
+Diese Verlesung erwidert der Notar mit erhobener Hand mit den Worten:
+"Ich schwöre" oder "Ich verspreche".
+2
+
+Art. 25
+
+Siegel
+
 Jeder Notar, welcher das Statut einer Amtsperson inne hat, erhält von der
 Staatskanzlei auf seine Kosten ein Siegel, das auf allen Urschriften, die den
-Beteiligten ausgehändigt werden und auf allen Ausfertigungen von
-Urschriften, sowie auf allen Anmeldungen, die er auf Grund seines Berufes
-vornehmen muss neben seiner Unterschrift anzubringen ist.
+Beteiligten ausgehändigt werden und auf allen Ausfertigungen von Urschriften, sowie auf allen Anmeldungen, die er auf Grund seines Berufes vornehmen muss neben seiner Unterschrift anzubringen ist.
+1
+
+Das Siegel trägt das Kantonswappen, den Namen und Vornamen des Notars, die Bezeichnung ''Notar'' und den Wohnort.
 2
-Das Siegel trägt das Kantonswappen, den Namen und Vornamen des Notars,
-die Bezeichnung ''Notar'' und den Wohnort.
-3
+
 Es ist dem Notar verboten, das Siegel zu andern Zwecken zu gebrauchen.
+3
+
 Art. 26
+
 Berufshaftpflichtversicherung
-1
+
 Der Notar, der die Berufsausübungsbewilligung beantragt, muss eine
-Berufshaftpflichtversicherung abschliessen deren minimaler Deckungsbetrag
-zwei Millionen Franken beträgt und Schäden ersetzt, die der Notar in
+Berufshaftpflichtversicherung abschliessen deren minimaler Deckungsbetrag zwei Millionen Franken beträgt und Schäden ersetzt, die der Notar in
 Ausübung seines Berufes verursacht.
-2
-Im Vertrag muss im Übrigen festgelegt sein, dass der Versicherer dem
-Departement die Unterbrechung oder die Aufhebung der Versicherung
-spätestens beim Ablauf der Mahnfrist gemäss Artikel 20 des Bundesgesetzes
-über den Versicherungsvertrag mitteilt. Wenn der Versicherer von sich aus
-den Vertrag unterbricht oder aufhebt, muss er den Versicherungsnehmer auf
-die Folgen aufmerksam machen, die sich aus der Mitteilung an das
-Departement ergeben.
-Art. 27
-Sicherheiten
 1
+
+Im Vertrag muss im Übrigen festgelegt sein, dass der Versicherer dem
+Departement die Unterbrechung oder die Aufhebung der Versicherung spätestens beim Ablauf der Mahnfrist gemäss Artikel 20 des Bundesgesetzes
+über den Versicherungsvertrag mitteilt. Wenn der Versicherer von sich aus
+den Vertrag unterbricht oder aufhebt, muss er den Versicherungsnehmer
+auf die Folgen aufmerksam machen, die sich aus der Mitteilung an das Departement ergeben.
+2
+
+9
+
+178.101
+Art. 27
+
+Sicherheiten
+
 Für den durch die Berufshaftpflichtversicherung nicht gedeckten Schaden
 erbringt der Verband im Namen seiner Mitglieder bis zum Betrag von
 höchstens 200'000 Franken pro Schadenfall Sicherheiten in Form einer
-Kautionsversicherung oder einer Bürgschaft im Sinne vom Artikel 492
-folgende des Schweizerischen Obligationenrechts. Zu diesem Zweck erhebt
+Kautionsversicherung oder einer Bürgschaft im Sinne vom Artikel 492 folgende des Schweizerischen Obligationenrechts. Zu diesem Zweck erhebt
 der Verband von seinen Mitgliedern einen jährlichen Beitrag gemäss dem
 Kostendeckungs- und Äquivalenzprinzip.
-2
-Mit seinem Beitritt zum Verband erfüllt der Notar seine Pflicht eine
-Sicherheit im Sinne von Artikel 19 Absatz 1 Buchstabe b des Notariatsgesetz
-zu leisten.
-3
-Wenn der von Mehreren erlittene Schaden den Maximalbetrag übersteigt,
-reduzieren sich die Ansprüche des Einzelnen im Verhältnis ihrer durch Urteil
-oder Konvention vereinbarten Forderungen.
-Art. 28
-Zweitsitz
 1
-Die Eröffnung eines Zweitsitzes unterliegt der Bewilligung durch das
-Departement. Dieses hört vorher die Aufsichtskammer über die Notare an, die
-sich insbesondere zum öffentlichen Interesse des Gesuchs äussert.
+
+Mit seinem Beitritt zum Verband erfüllt der Notar seine Pflicht eine Sicherheit im Sinne von Artikel 19 Absatz 1 Buchstabe b des Notariatsgesetz zu
+leisten.
 2
-Der Zweitsitz muss die Voraussetzungen von Artikel 18 Absatz 1 des
-Notariatsgesetzes erfüllen.
+
+Wenn der von Mehreren erlittene Schaden den Maximalbetrag übersteigt,
+reduzieren sich die Ansprüche des Einzelnen im Verhältnis ihrer durch
+Urteil oder Konvention vereinbarten Forderungen.
 3
+
+Art. 28
+
+Zweitsitz
+
+Die Eröffnung eines Zweitsitzes unterliegt der Bewilligung durch das Departement. Dieses hört vorher die Aufsichtskammer über die Notare an, die
+sich insbesondere zum öffentlichen Interesse des Gesuchs äussert.
+1
+
+Der Zweitsitz muss die Voraussetzungen von Artikel 18 Absatz 1 des Notariatsgesetzes erfüllen.
+2
+
 Die Bewilligung zur Eröffnung eines Zweitsitzes gibt keinen Anspruch auf
 die Aushändigung eines zweiten Siegels. Die Bewilligung wird im Amtsblatt
+publiziert.
+3
 
-178.101
--8publiziert.
-4
 Die erlaubten Anzeigen im Sinne von Artikel 33 Absatz 1 Buchstabe a des
 Notariatsgesetzes sind auch für die Eröffnung eines Zweitsitzes anwendbar.
+4
+
+Die Adresse des Zweitsitzes kann auf dem Briefkopf des Notars aufgeführt werden.
 5
-Die Adresse des Zweitsitzes kann auf dem Briefkopf des Notars aufgeführt
-werden.
+
+Der Inspektor des Bezirks, in welchem sich der Hauptsitz befindet, führt
+die Inspektion des Zweitsitzes durch.
 6
-Der Inspektor des Bezirks, in welchem sich der Hauptsitz befindet, führt die
-Inspektion des Zweitsitzes durch.
+
+Der am Zweitsitz beurkundete Akt muss in den Registern am Hauptsitz
+und gemäss den im Notariatsgesetz und vorliegenden Reglement vorgesehenen Modalitäten eingetragen werden.
 7
-Der am Zweitsitz beurkundete Akt muss in den Registern am Hauptsitz und
-gemäss den im Notariatsgesetz und vorliegenden Reglement vorgesehenen
-Modalitäten eingetragen werden.
 
-4. Kapitel:
-
-Buchführung
-
-Art. 29
-1
-Die Buchhaltung muss laufend aktualisiert werden. Sie muss jederzeit
-Auskunft über den genauen Betrag der Guthaben Dritter, die im Besitz des
-Notars sind, sowie den beruflichen Verpflichtungen gegenüber seinen
-Klienten oder Dritten geben.
-2
-Die Buchhaltung wird in der Kanzlei aufbewahrt und aktualisiert. Sie kann
-mittels EDV erfasst werden.
-3
-Der Notar bewahrt die Buchhaltungsbelege, die Quittungen der Wertpapiere
-sowie die Quittungen oder den Zahlungsbeleg der in Bar überwiesenen
-Beträge geeignet und getrennt klassiert auf.
-
-5. Kapitel:
-
-Verwaltungsaufsicht
-
-Art. 30
-Ordentliche Inspektion
-1
-Der Kanton ist in sechs Inspektionskreise aufgeteilt, die mit den
-Grundbuchkreisen zusammenfallen.
-2
-Der Grundbuchführer oder sein Stellvertreter nimmt die Inspektion der
-Kanzleien sowie der Urschriften der Notare in seinem Bezirk vor. Im
-Verhinderungsfalle bestimmt der Chef der kantonalen Dienststelle für die
-Grundbuchämter einen ad hoc Inspektor.
-3
-Der ordentliche Inspektionsbericht muss dem Departement innert 30 Tagen
-nach der Inspektion zugestellt werden.
-Art. 31
-Ausserordentliche Inspektion
-1
-Die Inspektoren können jederzeit weitere Inspektionen gemäss Artikel 63
-Absatz 2 des Notariatsgesetzes durchführen.
-2
-Der Inspektor stellt dem Departement und dem betroffenen Notar spätestens
-30 Tage nach erfolgter Kontrolle den ausserordentlichen Inspektionsbericht
-zu.
-3
-Die Kosten für die ausserordentliche Inspektion trägt der Notar.
+10
 
 178.101
--9-
+4 Buchführung
+Art. 29
+Die Buchhaltung muss laufend aktualisiert werden. Sie muss jederzeit
+Auskunft über den genauen Betrag der Guthaben Dritter, die im Besitz des
+Notars sind, sowie den beruflichen Verpflichtungen gegenüber seinen Klienten oder Dritten geben.
+1
 
-6. Kapitel:
+Die Buchhaltung wird in der Kanzlei aufbewahrt und aktualisiert. Sie kann
+mittels EDV erfasst werden.
+2
 
-Beurkundung
+Der Notar bewahrt die Buchhaltungsbelege, die Quittungen der Wertpapiere sowie die Quittungen oder den Zahlungsbeleg der in Bar überwiesenen Beträge geeignet und getrennt klassiert auf.
+3
 
+5 Verwaltungsaufsicht
+Art. 30
+
+Ordentliche Inspektion
+
+Der Kanton ist in sechs Inspektionskreise aufgeteilt, die mit den Grundbuchkreisen zusammenfallen.
+1
+
+Der Grundbuchführer oder sein Stellvertreter nimmt die Inspektion der
+Kanzleien sowie der Urschriften der Notare in seinem Bezirk vor. Im Verhinderungsfalle bestimmt der Chef der kantonalen Dienststelle für die Grundbuchämter einen ad hoc Inspektor.
+2
+
+Der ordentliche Inspektionsbericht muss dem Departement innert 30 Tagen nach der Inspektion zugestellt werden.
+3
+
+Art. 31
+
+Ausserordentliche Inspektion
+
+Die Inspektoren können jederzeit weitere Inspektionen gemäss Artikel 63
+Absatz 2 des Notariatsgesetzes durchführen.
+1
+
+Der Inspektor stellt dem Departement und dem betroffenen Notar spätestens 30 Tage nach erfolgter Kontrolle den ausserordentlichen Inspektionsbericht zu.
+2
+
+3
+
+Die Kosten für die ausserordentliche Inspektion trägt der Notar.
+
+11
+
+178.101
+6 Beurkundung
 Art. 32
+
 Herkunftsbezeichnung des Grundstücks
+
 Der Notar bestätigt in der Urkunde durch die Belegsnummer die Herkunft
 jeder Liegenschaft.
-Art. 33
-Gesetzliches Grundpfandrecht
-Der Notar bestätigt in der Urkunde dass er die Parteien über das Bestehen und
-die Auswirkungen möglicher bestehender gesetzlicher Grundpfandrechte
-betreffend der verfassten Urkunde aufmerksam gemacht hat.
-Art. 34
-Verkaufsurkunde in Zusammenhang mit einem Grundstück
 1
+
+Art. 33
+
+Gesetzliches Grundpfandrecht
+
+Der Notar bestätigt in der Urkunde dass er die Parteien über das Bestehen und die Auswirkungen möglicher bestehender gesetzlicher Grundpfandrechte betreffend der verfassten Urkunde aufmerksam gemacht hat.
+1
+
+Art. 34
+
+Verkaufsurkunde in Zusammenhang mit einem Grundstück
+
 Der Notar hält in der Urkunde die Bestätigung der Parteien fest, dass der
 Kaufvertrag des Grundstücks nicht mit einem Werkvertrag zusammenhängt
 oder sich auf einen Kaufvertrag über einen zukünftigen Bau bezieht, der mit
 dem Verkäufer oder einem Dritten abgeschlossen wurde.
-2
+1
+
 In den anderen Fällen werden in der Urkunde die in Verbindung mit dem
 Kaufvertrag subjektiv wichtigen Elemente des Grundstücks und dem Wert
 seiner Bestandteile aufgeführt.
-Art. 35
-Vorkaufsrecht
-Der Notar ist verpflichtet, den Vorkaufsberechtigten den gesetzlichen oder
-vertraglichen und vorgemerkten Vorkaufsfall anzuzeigen, sowie
-diesbezügliche Ausübungs- oder Verzichtserklärungen entgegenzunehmen.
-Art. 36
-Eidesstattliche Erklärung
-Die in Artikel 91 des Notariatsgesetzes vorgesehene eidesstattliche Erklärung
-wird in folgender Form abgegeben:
-Der Notar sagt dem Erklärenden: «Schwören Sie (Versprechen Sie), dass die
-von ihnen unterzeichnete Erklärung vollumfänglich der Wahrheit entspricht,
-und bescheinigen sie hiermit, dass sie auf die zivil- und strafrechtlichen
-Folgen einer Falscherklärung in einer Urkunde aufmerksam gemacht worden
-sind».
-Daraufhin antwortet der Erklärende mit erhobener rechter Hand: «Ich
-schwöre» oder «Ich verspreche».
-Art. 37
-Fernbeurkundung
-Die Fernbeurkundung wird in einem besonderen Reglement des Staatsrates
-geregelt und zur Genehmigung dem eidgenössischen Justiz- und
-Polizeidepartement unterbreitet. In der Zwischenzeit kann der Notar keine
-Fernbeurkundungen vornehmen.
-Art. 38
-Paginierung der Urkunden
-1
-Jede Urschrift wird paginiert und die Seitenanzahl wird angegeben.
 2
+
+Art. 35
+
+Vorkaufsrecht
+
+Der Notar ist verpflichtet, den Vorkaufsberechtigten den gesetzlichen oder
+vertraglichen und vorgemerkten Vorkaufsfall anzuzeigen, sowie diesbezügliche Ausübungs- oder Verzichtserklärungen entgegenzunehmen.
+1
+
+Art. 36
+
+Eidesstattliche Erklärung
+
+Die in Artikel 91 des Notariatsgesetzes vorgesehene eidesstattliche Erklärung wird in folgender Form abgegeben:
+1
+
+Der Notar sagt dem Erklärenden: "Schwören Sie (Versprechen Sie), dass
+die von ihnen unterzeichnete Erklärung vollumfänglich der Wahrheit entspricht, und bescheinigen sie hiermit, dass sie auf die zivil- und strafrechtlichen Folgen einer Falscherklärung in einer Urkunde aufmerksam gemacht
+worden sind."
+Daraufhin antwortet der Erklärende mit erhobener rechter Hand: "Ich
+schwöre" oder "Ich verspreche".
+3
+
+12
+
+178.101
+Art. 37
+
+Fernbeurkundung
+
+Die Fernbeurkundung wird in einem besonderen Reglement des Staatsrates geregelt und zur Genehmigung dem eidgenössischen Justiz- und Polizeidepartement unterbreitet. In der Zwischenzeit kann der Notar keine
+Fernbeurkundungen vornehmen.
+1
+
+Art. 38
+1
+
+Paginierung der Urkunden
+
+Jede Urschrift wird paginiert und die Seitenanzahl wird angegeben.
+
 Dies gilt auch für die Kopie der Urkunden, die im Original ausgehändigt
 wurden.
-
-178.101
-- 10 -
-
-7. Kapitel:
-
-Verzeichnisse
-
-Art. 39
-Form
-1
-Die Beträge der Gebühren werden unter getrennten Rubriken für jede
-Gebührenart eingetragen.
 2
-Im Weiteren legt das Minuteninspektorat der Notare die Form der
-Verzeichnisse fest. Sie ist obligatorisch.
-Art. 40
-Periodizität
+
+7 Verzeichnisse
+Art. 39
+
+Form
+
+Die Beträge der Gebühren werden unter getrennten Rubriken für jede Gebührenart eingetragen.
 1
+
+Im Weiteren legt das Minuteninspektorat der Notare die Form der Verzeichnisse fest. Sie ist obligatorisch.
+2
+
+Art. 40
+
+Periodizität
+
 Das Verzeichnis der Urschriften und jenes der im Original ausgehändigten
 Urkunden werden jährlich chronologisch geordnet.
+1
+
+Das Verzeichnis der letztwilligen Verfügungen wird unabhängig vom Empfangsjahr fortlaufend chronologisch geordnet.
 2
-Das Verzeichnis der letztwilligen Verfügungen wird unabhängig vom
-Empfangsjahr fortlaufend chronologisch geordnet.
+
 Art. 41
+
 Führung in elektronischer Form
+
+Die in elektronischer Form geführten Verzeichnisse müssen jederzeit lesbar gemacht werden können.
 1
-Die in elektronischer Form geführten Verzeichnisse müssen jederzeit lesbar
-gemacht werden können.
+
+Sie müssen so aufbewahrt und geschützt werden, dass ihr Bestehen und
+ihre Qualität sichergestellt sind. Der Datenschutz muss aufgrund der anerkannten Regeln gewährleistet sein. Die verwendeten technischen Methoden müssen die Unversehrtheit der registrierten Informationen gewährleisten.
 2
-Sie müssen so aufbewahrt und geschützt werden, dass ihr Bestehen und ihre
-Qualität sichergestellt sind. Der Datenschutz muss aufgrund der anerkannten
-Regeln gewährleistet sein. Die verwendeten technischen Methoden müssen
-die Unversehrtheit der registrierten Informationen gewährleisten.
-3
-Der Inhalt der elektronisch geführten Register muss auch auf einem vom
-Datenträger getrennten Papier aufbewahrt werden.
 
-8. Kapitel:
-
-Aufbewahrung der Urkunden
-
-Art. 42
-Art der Aufbewahrung der Urkunden
-1
-Unter Vorbehalt von Absatz 2 müssen die Urschriften und die Kopien der im
-Original ausgehändigten Urkunden nicht gebunden, aber in Archivkästen
-chronologisch klassiert werden.
-2
-Die Testamente und die Erbverträge sind gesondert in Archivkästen
-chronologisch zu klassieren.
-3
-Auf jedem Archivkasten werden die darin enthaltenen Nummern der
-Verzeichnisse und der Urkunden angegeben.
-4
-Die Urkunden, handschriftlichen Testamente oder andere anvertrauten
-Dokumente müssen aufbewahrt werden. Die Kopien der im Original
-ausgehändigten Urkunden, alle in diesen Urkunden erwähnten Belege sowie
-die Verzeichnisse werden vom Notar gegen Beschädigungen, Diebstahl und
-Indiskretion geschützt.
-5
-Bei Beendigung der Berufsausübung muss der Notar innert 60 Tagen dem
-Inspektor die Verzeichnisse, die Urkunden und die in Artikel 26 Absatz 2 des
-Notariatsgesetz erwähnten Dokumente aushändigen.
-Art. 43
-Archive
-1
-Bei Beendigung der Berufsausübung des Notars ist der Grundbuchführer für
-die Archivierung der Verzeichnisse, der Urschriften, der handschriftlichen
+13
 
 178.101
-- 11 Testamente, der anderen anvertrauten Dokumente, der Kopien der im Original
-ausgehändigten Urkunden sowie allen in diesen Urkunden erwähnten Belegen
-verantwortlich.
-2
-Er beglaubigt die Kopien.
+Der Inhalt der elektronisch geführten Register muss auch auf einem vom
+Datenträger getrennten Papier aufbewahrt werden.
 3
+
+8 Aufbewahrung der Urkunden
+Art. 42
+
+Art der Aufbewahrung der Urkunden
+
+Unter Vorbehalt von Absatz 2 müssen die Urschriften und die Kopien der
+im Original ausgehändigten Urkunden nicht gebunden, aber in Archivkästen
+chronologisch klassiert werden.
+1
+
+Die Testamente und die Erbverträge sind gesondert in Archivkästen chronologisch zu klassieren.
+2
+
+Auf jedem Archivkasten werden die darin enthaltenen Nummern der Verzeichnisse und der Urkunden angegeben.
+3
+
+Die Urkunden, handschriftlichen Testamente oder andere anvertrauten
+Dokumente müssen aufbewahrt werden. Die Kopien der im Original ausgehändigten Urkunden, alle in diesen Urkunden erwähnten Belege sowie die
+Verzeichnisse werden vom Notar gegen Beschädigungen, Diebstahl und Indiskretion geschützt.
+4
+
+Bei Beendigung der Berufsausübung muss der Notar innert 60 Tagen dem
+Inspektor die Verzeichnisse, die Urkunden und die in Artikel 26 Absatz 2
+des Notariatsgesetz erwähnten Dokumente aushändigen.
+5
+
+Art. 43
+
+Archive
+
+Bei Beendigung der Berufsausübung des Notars ist der Grundbuchführer
+für die Archivierung der Verzeichnisse, der Urschriften, der handschriftlichen Testamente, der anderen anvertrauten Dokumente, der Kopien der im
+Original ausgehändigten Urkunden sowie allen in diesen Urkunden erwähnten Belegen verantwortlich.
+1
+
+2
+
+Er beglaubigt die Kopien.
+
 Wenn eine im Archiv hinterlegte Urschrift bei Gericht hinterlegt werden
 muss, oder wenn ein Testator sein Testament zurückverlangt, ist gemäss
 Artikel 105 des Notariatsgesetzes vorzugehen.
-4
+3
+
 Im Übrigen ist das Reglement betreffend die Archive der Staatsverwaltung
 vom 17. November 1982 vorbehalten.
+4
 
-9. Kapitel:
+14
 
-Verfügungen von Todes wegen
-
+178.101
+9 Verfügungen von Todes wegen
 Art. 44
+
 Pflichten des Notars
-1
+
 Der Notar meldet unter Einhaltung der Gesetzesbestimmungen über den
 Datenschutz alle Verfügungen von Todes wegen die er erhält oder besitzt
 einerseits der Walliser Testamentszentrale und andererseits dem zentralen
 Testamentsregister.
-2
-Der Notar ist verpflichtet, zweckmässig zu überprüfen, ob die Personen,
-deren Verfügungen er von Todes wegen erstellt hat oder die ihm zur
-Aufbewahrung übergeben wurden, noch leben.
-3
-Sobald er Kenntnis vom Tod des Testators oder einer Partei der Urkunde hat,
-informiert er diesbezüglich gemäss den Bestimmungen des Bundesrechts die
-zuständige Behörde.
-Art. 45
-Walliser Testamentszentrale - a) Allgemeines
 1
-Die Dienststelle in deren Aufgabenbereich der Zivilstand fällt, teilt der
-Walliser Testamtenszentrale unmittelbar alle durch die Zivilstandsbeamten
-ausgestellten oder ihr mitgeteilten Sterbeurkunden mit.
+
+Der Notar ist verpflichtet, zweckmässig zu überprüfen, ob die Personen,
+deren Verfügungen er von Todes wegen erstellt hat oder die ihm zur Aufbewahrung übergeben wurden, noch leben.
 2
+
+Sobald er Kenntnis vom Tod des Testators oder einer Partei der Urkunde
+hat, informiert er diesbezüglich gemäss den Bestimmungen des Bundesrechts die zuständige Behörde.
+3
+
+Art. 45
+
+Walliser Testamentszentrale
+a) Allgemeines
+
+Die Dienststelle in deren Aufgabenbereich der Zivilstand fällt, teilt der Walliser Testamtenszentrale unmittelbar alle durch die Zivilstandsbeamten ausgestellten oder ihr mitgeteilten Sterbeurkunden mit.
+1
+
 Die Walliser Testamentszentrale teilt dem Notar und dem betroffenen
 Gemeinderichter mit, dass eine Verfügung von Todes wegen besteht.
+2
+
+Für jede Eintragung oder Auszug der Walliser Testamentszentrale wird
+eine Gebühr von 20 Franken erhoben.
 3
-Für jede Eintragung oder Auszug der Walliser Testamentszentrale wird eine
-Gebühr von 20 Franken erhoben.
+
+Die kantonale Dienststelle für die Grundbuchämter ist für die Walliser Testamentszentrale verantwortlich. Sie kann in diesem Bereich Weisungen erlassen.
 4
-Die kantonale Dienststelle für die Grundbuchämter ist für die Walliser
-Testamentszentrale verantwortlich. Sie kann in diesem Bereich Weisungen
-erlassen.
+
 Art. 46
+1
+
 b) Anmeldung
+
 Die von Notar gemachte Anmeldung enthält:
-a) den Namen, Vornamen, Abstammung, Geburtsdatum, Heimatort und
-Adresse des Testators, und wenn es sich um einen Ausländer handelt den
-Geburtsort;
-b) das Datum der Beurkundung oder der Hinterlegung sowie die Nummer des
-Verzeichnisses;
-c) der Namen und den Wohnsitz des Notars.
+
+a)
+
+b)
+c)
+
+den Namen, Vornamen, Abstammung, Geburtsdatum, Heimatort und
+Adresse des Testators, und wenn es sich um einen Ausländer handelt
+den Geburtsort;
+das Datum der Beurkundung oder der Hinterlegung sowie die Nummer des Verzeichnisses;
+der Namen und den Wohnsitz des Notars.
+
+15
 
 178.101
-- 12 Art. 47
+Art. 47
+
 c) Elektronisches Register
+
+Der Vorsteher der Zentrale führt ein elektronisches Register der Testatoren und klassiert die Anmeldungen chronologisch.
 1
-Der Vorsteher der Zentrale führt ein elektronisches Register der Testatoren
-und klassiert die Anmeldungen chronologisch.
-2
+
 Dieses Register ist nicht öffentlich und der Vorsteher unterliegt der
 Schweigepflicht
-3
-Wird ein Testament zurückverlangt wird der Eintrag gelöscht und die
-Anmeldung vernichtet.
-Art. 48
-d) Auskunftsgesuch
-Die Gemeinderichter, die Notare und alle Personen, die ein berechtigtes
-Interesse geltend machen, können unter Vorweisung einer Sterbeurkunde bei
-der Zentrale anfragen, ob ein Testament angemeldet wurde.
+2
 
-10. Kapitel: Übergangs- und Schlussbestimmungen
+Wird ein Testament zurückverlangt wird der Eintrag gelöscht und die Anmeldung vernichtet.
+3
+
+Art. 48
+
+d) Auskunftsgesuch
+
+Die Gemeinderichter, die Notare und alle Personen, die ein berechtigtes
+Interesse geltend machen, können unter Vorweisung einer Sterbeurkunde
+bei der Zentrale anfragen, ob ein Testament angemeldet wurde.
+1
+
+10 Übergangs- und Schlussbestimmungen
 Art. 49
+
 Übergangsbestimmung
+
+Ohne gegenteilige Bestimmungen ist vorliegendes Regelement nach dessen Inkrafttreten ohne Vorbehalt anwendbar.
 1
-Ohne gegenteilige Bestimmungen ist vorliegendes Regelement nach dessen
-Inkrafttreten ohne Vorbehalt anwendbar.
+
+Die aufgrund des alten Gesetzes geleisteten Sicherheiten werden nach
+Ablauf der Verjährungsfrist für Verantwortlichkeitsklagen zurückgegeben.
 2
-Die aufgrund des alten Gesetzes geleisteten Sicherheiten werden nach Ablauf
-der Verjährungsfrist für Verantwortlichkeitsklagen zurückgegeben.
-3
-Die Führung der Register und die Aufbewahrung der Urkunden, die vor
-Inkrafttreten dieses Reglements eingegangen sind, bleiben dem alten Gesetz
+
+Die Führung der Register und die Aufbewahrung der Urkunden, die vor Inkrafttreten dieses Reglements eingegangen sind, bleiben dem alten Gesetz
 unterstellt.
-4
-In dem Jahr, in welchem das vorliegende Reglement in Kraft tritt, werden
-ohne anders lautenden, auf Gesuch des Interessierten erlassenen
-Departementsentscheid, alle unter altem Recht erteilten Bewilligungen zur
-Eröffnung eines Zweitsitzes hinfällig.
-Art. 50
-Aufhebung und Änderung
-1
-Alle dem vorliegenden Reglement widersprechenden Bestimmungen sind
-aufgehoben, insbesondere das Ausführungsreglement zum Gesetz über das
-Notariat vom 9. Dezember 1942.
-2
-Die Artikel 10 Absatz 3 und 12 des Reglements betreffend das Gesetz über
-den Anwaltsberuf vom 20. Februar 2002 werden wie folgt geändert:
-Art. 10 Abs. 3
 3
-Sie werden nur bewilligt, wenn mittels Überprüfung festgestellt wurde, dass
-die Bedingungen nach Einsicht in die Praktikumsbestätigungen gemäss
-Artikel 6 erfüllt sind und eine Gebühr von 1'200 Franken für die Organisation
-der mündlichen und schriftlichen Prüfungen bezahlt ist; bei Nichtbestehen der
-schriftlichen Prüfung wird dem Kandidaten die Hälfte der Zulassungsgebühr
-zurückerstattet.
-Art. 12
+
+In dem Jahr, in welchem das vorliegende Reglement in Kraft tritt, werden
+ohne anders lautenden, auf Gesuch des Interessierten erlassenen Departementsentscheid, alle unter altem Recht erteilten Bewilligungen zur Eröffnung eines Zweitsitzes hinfällig.
+4
+
+Art. 50
+
+Aufhebung und Änderung
+
+Alle dem vorliegenden Reglement widersprechenden Bestimmungen sind
+aufgehoben, insbesondere das Ausführungsreglement zum Gesetz über
+das Notariat vom 9. Dezember 1942.
 1
-Die Mitglieder der Prüfungskommission werden wie folgt entschädigt:
-a) 300 Franken für die Vorbereitung der Themen;
-b) 150 Franken pro Kandidat, für die Korrektur der schriftlichen
-Prüfungsarbeiten;
-c) 300 Franken pro Kandidat, für die mündlichen Prüfungen;
+
+Die Artikel 10 Absatz 3 und 12 des Reglements betreffend das Gesetz
+über den Anwaltsberuf vom 20. Februar 2002 werden geändert.
+2
+
+16
 
 178.101
-- 13 d) 150 Franken für die Aufsicht anlässlich der schriftlichen Prüfungen.
-2
-Im Übrigen ist der Beschluss über die Kommissionsentschädigungen
-anwendbar.
+Artikel 2 der Verordnung betreffend die Führung des kantonalen Grundbuches vom 17. April 1920 wird geändert.
 3
-Artikel 2 der Verordnung betreffend die Führung des kantonalen
-Grundbuches vom 17. April 1920 wird wie folgt geändert:
-Dementsprechend wird der Kanton in sechs Grundbuchkreise eingeteilt,
-nämlich:
-1. Kreis: umfasst die Bezirke Goms, Östlich-Raron, Brig und Visp, mit
-Sitz in Brig.
-2. Kreis: umfasst die Bezirke Leuk und Westlich-Raron, mit Sitz in Leuk.
-3. Kreis: umfasst den Bezirk Siders, mit Sitz in Siders.
-4. Kreis: umfasst die Bezirke Sitten, Hérens und Conthey, mit Sitz in
-Sitten.
-5. Kreis: umfasst die Bezirke Martinach, Entremont sowie die Gemeinde
-Finhaut, Salvan und Vernayaz, mit Sitz in Martinach.
-6. Kreis: umfasst den Bezirk Monthey und die anderen Gemeinden des
-Bezirk St. Maurice, mit Sitz in Monthey.
+
 Art. 51
+
 Inkrafttreten
-Das vorliegende Reglement tritt am selben Datum wie das Notariatsgesetz in
-Kraft.
-So angenommen im Staatsrat zu Sitten, den 7. September 2005.
-Der Präsident des Staatsrates: Claude Roch
-Der Staatskanzler: Henri v. Roten
-Genehmigt durch das Eidgenössische Justiz- und Polizeidepartement am 28.
-Oktober 2005.
-Titel und Änderungen
-R betreffend das Notariatsgesetz vom 7.
-September 2005
+
+Das vorliegende Reglement tritt am selben Datum wie das Notariatsgesetz in Kraft.
 1
-Änderung vom 10. Dezember 2007: n.W.:
-Art. 20
-2
-Änderung vom 1. Juni 2011: n.W.: Art. 1
-Abs. 5
-a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
-3
-Änderung vom 4. Dezember 2013
-4
-Änderung vom 18. Juni 2014
 
-Powered by TCPDF (www.tcpdf.org)
+17
 
-Veröffentlichung
-GS/VS 2005, 246
+178.101
 
-Inkrafftreten
-1.1.2006
+Änderungstabelle - Nach Beschluss
+Beschluss
+07.09.2005
+10.12.2007
+01.06.2011
+04.12.2013
+18.06.2014
+18.06.2014
+18.06.2014
+22.06.2016
 
-Abl. Nr. 50/2007
+18
 
-1.1.2008
-
-Abl. Nr. 24/2011
-
-17.6.2011
-
-Abl. Nr. 9/2014
-Abl. Nr. 26/2014
-
-01.03.14
+Inkrafttreten
+01.01.2006
+01.01.2008
+17.06.2011
+01.03.2014
 01.01.2015
+01.01.2015
+01.01.2015
+01.01.2017
+
+Element
+Erlass
+Art. 20 Abs. 2
+Art. 1 Abs. 5
+Art. 20 Abs. 1
+Art. 8 Abs. 3
+Art. 9 Abs. 2
+Art. 21 Abs. 1
+Art. 9 Abs. 1
+
+Änderung
+Erstfassung
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Quelle Publikation
+BO/Abl. 46/2005
+BO/Abl. 50/2007
+BO/Abl. 24/2011
+BO/Abl. 9/2014
+BO/Abl. 26/2014
+BO/Abl. 26/2014
+BO/Abl. 26/2014
+BO/Abl. 27/2016
+
+178.101
+
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+Art. 1 Abs. 5
+Art. 8 Abs. 3
+Art. 9 Abs. 1
+Art. 9 Abs. 2
+Art. 20 Abs. 1
+Art. 20 Abs. 2
+Art. 21 Abs. 1
+
+Beschluss
+07.09.2005
+01.06.2011
+18.06.2014
+22.06.2016
+18.06.2014
+04.12.2013
+10.12.2007
+18.06.2014
+
+Inkrafttreten
+01.01.2006
+17.06.2011
+01.01.2015
+01.01.2017
+01.01.2015
+01.03.2014
+01.01.2008
+01.01.2015
+
+Änderung
+Erstfassung
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+
+Quelle Publikation
+BO/Abl. 46/2005
+BO/Abl. 24/2011
+BO/Abl. 26/2014
+BO/Abl. 27/2016
+BO/Abl. 26/2014
+BO/Abl. 9/2014
+BO/Abl. 50/2007
+BO/Abl. 26/2014
+
+19
