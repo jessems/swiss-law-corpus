@@ -4,8 +4,8 @@ sr: "0.412.151.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/16"
 title: "Abkommen vom 30. Oktober 2014 zwischen dem Schweizerischen Bundesrat und der Regierung des Fürstentums Liechtenstein über die gegenseitige Anerkennung von Fähigkeitszeugnissen und Berufsattesten der beruflichen Grundbildung (mit Anhang)"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/16/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-16-20160101-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/16/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-16-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Grundbildung
 Abgeschlossen am 30. Oktober 2014
 In Kraft getreten durch Notenaustausch am 1. Januar 2015
 
-(Stand am 1. Januar 2016)
+(Stand am 1. Januar 2017)
 
 Der Schweizerische Bundesrat
 und
@@ -30,9 +30,9 @@ im Folgenden «Vertragsparteien» genannt,
 im Geiste der freundschaftlichen Beziehung zwischen den beiden Staaten,
 im Bewusstsein der engen Zusammenarbeit und der in beiden Staaten bestehenden
 Gemeinsamkeiten im Bereich der Berufsbildung,
-in der Absicht, Personen mit einem schweizerischen oder liechtensteinischen
-Abschluss die beruflichen Tätigkeiten zu erleichtern und ihnen den Zugang zur
-höheren Berufsbildung in der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein zu ermöglichen,
+in der Absicht, Personen mit einem schweizerischen oder liechtensteinischen Abschluss die beruflichen Tätigkeiten zu erleichtern und ihnen den Zugang zur höheren
+Berufsbildung in der Schweizerischen Eidgenossenschaft und dem Fürstentum
+Liechtenstein zu ermöglichen,
 haben für die gegenseitige Anerkennung von Fähigkeitszeugnissen und Berufsattesten (nachstehend Ausweisen) der beruflichen Grundbildung,
 Folgendes vereinbart:
 
@@ -55,12 +55,6 @@ d.
 
 liechtensteinisches Fähigkeitszeugnis (FZ).
 
-Art. 2
-In diesem Abkommen bedeuten:
-a.
-
-berufliche Grundbildung
-
 AS 2015 53
 
 1
@@ -69,13 +63,18 @@ AS 2015 53
 
 Berufsbildung
 
+Art. 2
+In diesem Abkommen bedeuten:
+a.
+
+berufliche Grundbildung
 Die berufliche Grundbildung ist der Sekundarstufe II zugeordnet und dient
 der Vermittlung und dem Erwerb der Fähigkeiten, Kenntnisse und Fertigkeiten, die zur Ausübung einer Tätigkeit in einem Beruf oder in einem Berufsoder Tätigkeitsfeld erforderlich sind.
+
 b.
 
 eidgenössisches Berufsattest
-Das eidgenössische Berufsattest ist der eidgenössische Ausweis über den
-erfolgreichen Abschluss der Prüfung nach einer zweijährigen Grundbildung
+Das eidgenössische Berufsattest ist der eidgenössische Ausweis über den erfolgreichen Abschluss der Prüfung nach einer zweijährigen Grundbildung
 oder eines gleichwertigen Qualifikationsverfahrens.
 
 c.
@@ -104,6 +103,9 @@ Darunter fallen nach schweizerischem und liechtensteinischem Berufsbildungsgeset
 
 Art. 3
 Ein Ausweis ist einem andern Ausweis gleichwertig, wenn:
+
+2
+
 a.
 
 die den Ausweisen entsprechenden massgebenden Dokumente abgesehen
@@ -113,22 +115,18 @@ b.
 
 die Ausbildung und das Qualifikationsverfahren zur Erlangung der Ausweise gemäss den massgebenden Dokumenten erfolgte.
 
+Gegenseitige Anerkennung von Fähigkeitszeugnissen
+und Berufsattesten der beruflichen Grundbildung. Abk. mit Liechtenstein
+
+0.412.151.4
+
 Art. 4
 1 Die zwischen den Vertragsparteien gegenseitig als gleichwertig anerkannten Aus-
 
 weise sind im Anhang zu diesem Abkommen aufgeführt.
 2 Der Anhang kann im gegenseitigen Einvernehmen zwischen dem Staatssekretariat
 
-für Bildung, Forschung und Innovation (SBFI) der Schweiz und dem Amt für Be-
-
-2
-
-Gegenseitige Anerkennung von Fähigkeitszeugnissen
-und Berufsattesten der beruflichen Grundbildung. Abk. mit Liechtenstein
-
-0.412.151.4
-
-rufsbildung und Berufsberatung (ABB) des Fürstentums Liechtenstein abgeändert
+für Bildung, Forschung und Innovation (SBFI) der Schweiz und dem Amt für Berufsbildung und Berufsberatung (ABB) des Fürstentums Liechtenstein abgeändert
 und ergänzt werden.
 3 Das SBFI und das ABB führen in gegenseitiger Absprache den Anhang jährlich
 
@@ -161,6 +159,13 @@ wird ein Jahr nach Bekanntgabe an die andere Vertragspartei wirksam.
 Art. 8
 Dieses Abkommen tritt am ersten Tag des zweiten Monats nach dem Monat in
 Kraft, in welchem die Vertragsparteien einander notifiziert haben, dass die erforderlichen innerstaatlichen Voraussetzungen für das Inkrafttreten erfüllt sind.
+
+3
+
+0.412.151.4
+
+Berufsbildung
+
 Geschehen zu Bern, am 30. Oktober 2014, in zwei Originalen in deutscher Sprache.
 
 Für den
@@ -173,11 +178,12 @@ Johann N. Schneider-Ammann
 
 Aurelia Frick
 
-3
+4
+
+Gegenseitige Anerkennung von Fähigkeitszeugnissen
+und Berufsattesten der beruflichen Grundbildung. Abk. mit Liechtenstein
 
 0.412.151.4
-
-Berufsbildung
 
 Anhang1
 (Art. 4 Abs. 1)
@@ -190,9 +196,9 @@ weibliche Berufsbezeichnung CH/FL
 
 15008 Agrarpraktiker EBA/
 Agrarpraktiker BA
-15010 Agrarpraktiker EBA/
-Agrarpraktiker BA
 15009 Agrarpraktiker EBA/
+Agrarpraktiker BA
+15010 Agrarpraktiker EBA/
 Agrarpraktiker BA
 15011 Agrarpraktiker EBA/
 Agrarpraktiker BA
@@ -215,8 +221,6 @@ Automobil-Assistent BA
 46314 Automobil-Fachmann EFZ/
 Automobil-Fachmann FZ
 46315 Automobil-Fachmann EFZ/
-Automobil-Fachmann FZ
-46316 Automobil-Fachmann EFZ/
 Automobil-Fachmann FZ
 
 Agrarpraktikerin EBA/
@@ -247,44 +251,42 @@ Automobil-Fachfrau EFZ/
 Automobil-Fachfrau FZ
 Automobil-Fachfrau EFZ/
 Automobil-Fachfrau FZ
-Automobil-Fachfrau
-EFZ/Automobil-Fachfrau FZ
 
 1
 2
 
-4
-
 Fachrichtung
 
-Spezialkulturen
 Landwirtschaft
+Spezialkulturen
 Weinbereitung
 
 Personenwagen
-Nutzfahrzeuge
 
-Bereinigt gemäss der am 1. Jan. 2016 in Kraft getretenen Änd. (AS 2016 47).
+Bereinigt gemäss der am 1. Jan. 2016 (AS 2016 47) und der am 1. Jan. 2017 in Kraft
+getretenen Änd. (AS 2016 3151).
 Für jeden Berufstitel erfolgte bis zum 1. Jan. 2016 in der schweizerischen Amtlichen
-Sammlung des Bundesrechts (AS) jeweils eine Publikation durch Verweis auf die Fundstelle der jeweiligen Verordnungen. Diese für die gegenseitig anerkannten Ausweise massgebenden schweizerischen Verordnungen werden hingegen im vollen Wortlaut in der
-schweizerischen Systematischen Rechtssammlung (SR) veröffentlicht.
+Sammlung des Bundesrechts (AS) jeweils eine Publikation durch Verweis auf die Fundstelle der jeweiligen Verordnungen. Diese für die gegenseitig anerkannten Ausweise
+massgebenden schweizerischen Verordnungen werden hingegen im vollen Wortlaut in
+der schweizerischen Systematischen Rechtssammlung (SR) veröffentlicht.
 Für jeden Berufstitel erfolgt im Liechtensteinischen Landesgesetzblatt je eine Publikation
 mit Verweis auf die Bezugsquelle der jeweiligen Verordnung. Die für die gegenseitig anerkannten Ausweise massgebenden liechtensteinischen Verordnungen werden im Liechtensteinischen Landesgesetzblatt nicht veröffentlicht. Der vollständige Wortlaut dieser
 Verordnungen kann beim liechtensteinischen Amt für Berufsbildung und Berufsberatung,
 Postplatz 2, 9494 Schaan bezogen oder im Internet unter www.abb.llv.li > Bildungsverordnungen abgerufen werden.
 
-Gegenseitige Anerkennung von Fähigkeitszeugnissen
-und Berufsattesten der beruflichen Grundbildung. Abk. mit Liechtenstein
+5
 
 0.412.151.4
+
+Berufsbildung
 
 Berufs- männliche Berufsbezeichnung CH/FL
 nummer
 
 weibliche Berufsbezeichnung CH/FL
 
-Fachrichtung
-
+46316 Automobil-Fachmann EFZ/
+Automobil-Fachmann FZ
 46311 Automobil-Mechatroniker EFZ/
 Automobil-Mechatroniker FZ
 46312 Automobil-Mechatroniker EFZ/
@@ -327,8 +329,10 @@ Carrossier Lackiererei FZ
 EFZ/Carrossier Spenglerei FZ
 82013 Coiffeur EBA/Coiffeur BA
 82012 Coiffeur EFZ/Coiffeur FZ
-82014 Coiffeur EFZ/Coiffeur FZ
 
+Automobil-Fachfrau
+Nutzfahrzeuge
+EFZ/Automobil-Fachfrau FZ
 Automobil-Mechatronikerin EFZ/
 Automobil-Mechatronikerin FZ
 Automobil-Mechatronikerin EFZ/ Personenwagen
@@ -372,19 +376,20 @@ Carrossierin Spenglerei
 EFZ/Carrossierin Spenglerei FZ
 Coiffeuse EBA/Coiffeuse BA
 Coiffeuse EFZ/Coiffeuse FZ
-Coiffeuse EFZ/Coiffeuse FZ
 
-5
+6
 
-0.412.151.4
+Fachrichtung
 
-Berufsbildung
+Gegenseitige Anerkennung von Fähigkeitszeugnissen
+und Berufsattesten der beruflichen Grundbildung. Abk. mit Liechtenstein
 
 Berufs- männliche Berufsbezeichnung CH/FL
 nummer
 
 weibliche Berufsbezeichnung CH/FL
 
+82014 Coiffeur EFZ/Coiffeur FZ
 28503 Dekorationsnäher EBA/
 Dekorationsnäher BA
 86912 Dentalassistent EFZ/
@@ -396,6 +401,7 @@ Detailhandelsassistent BA
 71112 Detailhandelsassistent EBA/
 Detailhandelsassistent BA
 
+Coiffeuse EFZ/Coiffeuse FZ
 Dekorationsnäherin EBA/
 Dekorationsnäherin BA
 Dentalassistentin EFZ/
@@ -475,15 +481,11 @@ Detailhandelsassistentin BA
 
 71122 Detailhandelsassistent EBA/
 Detailhandelsassistent BA
-71119 Detailhandelsassistent EBA/
-Detailhandelsassistent BA
 
 Detailhandelsassistentin EBA/
 Detailhandelsassistentin BA
-Detailhandelsassistentin EBA/
-Detailhandelsassistentin BA
 
-6
+0.412.151.4
 
 Fachrichtung
 
@@ -515,13 +517,12 @@ Nahrungs- und
 Genussmittel
 Branche:
 Papeterie
-Branche:
-Parfümerie
 
-Gegenseitige Anerkennung von Fähigkeitszeugnissen
-und Berufsattesten der beruflichen Grundbildung. Abk. mit Liechtenstein
+7
 
 0.412.151.4
+
+Berufsbildung
 
 Berufs- männliche Berufsbezeichnung CH/FL
 nummer
@@ -530,6 +531,8 @@ weibliche Berufsbezeichnung CH/FL
 
 Fachrichtung
 
+71119 Detailhandelsassistent EBA/
+Detailhandelsassistent BA
 71198 Detailhandelsassistent EBA/
 Detailhandelsassistent BA
 71117 Detailhandelsassistent EBA/
@@ -551,7 +554,11 @@ Detailhandelsassistentin EBA/
 Detailhandelsassistentin BA
 Detailhandelsassistentin EBA/
 Detailhandelsassistentin BA
+Detailhandelsassistentin EBA/
+Detailhandelsassistentin BA
 
+Branche:
+Parfümerie
 Branche: Post
 
 71116 Detailhandelsassistent EBA/
@@ -622,11 +629,7 @@ Detailhandelsfachfrau FZ
 Detailhandelsfachfrau EFZ/
 Detailhandelsfachfrau FZ
 
-71293 Detailhandelsfachmann EFZ/
-Detailhandelsfachmann FZ
-
-Detailhandelsfachfrau EFZ/
-Detailhandelsfachfrau FZ
+8
 
 Branche: Schuhe
 Branche:
@@ -659,14 +662,11 @@ Beratung/ Branche: Elektrofach
 Beratung/ Branche: Farben
 Beratung/ Branche:
 Fleischwirtschaft
-Beratung/
-Branche: Flower
 
-7
+Gegenseitige Anerkennung von Fähigkeitszeugnissen
+und Berufsattesten der beruflichen Grundbildung. Abk. mit Liechtenstein
 
 0.412.151.4
-
-Berufsbildung
 
 Berufs- männliche Berufsbezeichnung CH/FL
 nummer
@@ -675,11 +675,15 @@ weibliche Berufsbezeichnung CH/FL
 
 Fachrichtung
 
+71293 Detailhandelsfachmann EFZ/
+Detailhandelsfachmann FZ
 71220 Detailhandelsfachmann EFZ/
 Detailhandelsfachmann FZ
 71227 Detailhandelsfachmann EFZ/
 Detailhandelsfachmann FZ
 
+Detailhandelsfachfrau EFZ/
+Detailhandelsfachfrau FZ
 Detailhandelsfachfrau EFZ/
 Detailhandelsfachfrau FZ
 Detailhandelsfachfrau EFZ/
@@ -761,12 +765,8 @@ Detailhandelsfachmann FZ
 Detailhandelsfachfrau EFZ/
 Detailhandelsfachfrau FZ
 
-71221 Detailhandelsfachmann EFZ/
-Detailhandelsfachmann FZ
-
-Detailhandelsfachfrau EFZ/
-Detailhandelsfachfrau FZ
-
+Beratung/
+Branche: Flower
 Beratung/
 Branche: Garden
 Beratung/
@@ -797,14 +797,12 @@ Beratung/
 Branche: Textil
 Beratung/Branche: Ton-Bildträger und Musikalien
 Beratung/Branche: UhrenSchmuck-Edelsteine
-Beratung/Branche: Zoofachhandel
 
-8
-
-Gegenseitige Anerkennung von Fähigkeitszeugnissen
-und Berufsattesten der beruflichen Grundbildung. Abk. mit Liechtenstein
+9
 
 0.412.151.4
+
+Berufsbildung
 
 Berufs- männliche Berufsbezeichnung CH/FL
 nummer
@@ -812,6 +810,12 @@ nummer
 weibliche Berufsbezeichnung CH/FL
 
 Fachrichtung
+
+71221 Detailhandelsfachmann EFZ/
+Detailhandelsfachmann FZ
+
+Detailhandelsfachfrau EFZ/
+Detailhandelsfachfrau FZ
 
 71300 Detailhandelsfachmann EFZ/
 Detailhandelsfachmann FZ
@@ -823,6 +827,7 @@ Detailhandelsfachfrau FZ
 Detailhandelsfachfrau EFZ/
 Detailhandelsfachfrau FZ
 
+Beratung/Branche: Zoofachhandel
 Bewirtschaftung
 
 71312 Detailhandelsfachmann EFZ/
@@ -903,6 +908,8 @@ Detailhandelsfachfrau FZ
 Detailhandelsfachfrau EFZ/
 Detailhandelsfachfrau FZ
 
+10
+
 Bewirtschaftung/
 Branche: Autoteile-Logistik
 Bewirtschaftung/
@@ -943,11 +950,10 @@ Branche: Möbel
 Bewirtschaftung/
 Branche: Musikinstrumente
 
-9
+Gegenseitige Anerkennung von Fähigkeitszeugnissen
+und Berufsattesten der beruflichen Grundbildung. Abk. mit Liechtenstein
 
 0.412.151.4
-
-Berufsbildung
 
 Berufs- männliche Berufsbezeichnung CH/FL
 nummer
@@ -1084,49 +1090,58 @@ Drucktechnologin FZ
 Elektroinstallateurin EFZ/
 Elektroinstallateurin FZ
 
-10
-
 Siebdruck
 Reprografie
 Bogendruck
 Rollendruck
 
-Gegenseitige Anerkennung von Fähigkeitszeugnissen
-und Berufsattesten der beruflichen Grundbildung. Abk. mit Liechtenstein
+11
+
+0.412.151.4
 
 Berufs- männliche Berufsbezeichnung CH/FL
 nummer
 
+Berufsbildung
+
 weibliche Berufsbezeichnung CH/FL
 
+47418 Elektroinstallateur EFZ/
+Elektroinstallateurin EFZ/
+Elektroinstallateur FZ
+Elektroinstallateurin FZ
 46505 Elektroniker EFZ/
 Elektronikerin EFZ/
 Elektroniker FZ
 Elektronikerin FZ
-64504 Elektroplaner EFZ/
 Elektroplanerin EFZ/
-Elektroplaner FZ
+64504 Elektroplaner EFZ/
 Elektroplanerin FZ
-Fachfrau Betreuung EFZ/
+Elektroplaner FZ
+Elektroplanerin EFZ/
+64505 Elektroplaner EFZ/
+Elektroplanerin FZ
+Elektroplaner FZ
 94303 Fachmann Betreuung EFZ/
-Fachfrau Betreuung FZ
+Fachfrau Betreuung EFZ/
 Fachmann Betreuung FZ
+Fachfrau Betreuung FZ
 Fachfrau Betreuung EFZ/
 94304 Fachmann Betreuung EFZ/
 Fachfrau Betreuung FZ
 Fachmann Betreuung FZ
-94305 Fachmann Betreuung EFZ/
 Fachfrau Betreuung EFZ/
-Fachmann Betreuung FZ
+94305 Fachmann Betreuung EFZ/
 Fachfrau Betreuung FZ
+Fachmann Betreuung FZ
 94307 Fachmann Betreuung EFZ/
 Fachfrau Betreuung EFZ/
 Fachmann Betreuung FZ
 Fachfrau Betreuung FZ
-Fachfrau Betreuung EFZ/
 94306 Fachmann Betreuung EFZ/
-Fachfrau Betreuung FZ
+Fachfrau Betreuung EFZ/
 Fachmann Betreuung FZ
+Fachfrau Betreuung FZ
 80200 Fachmann Betriebsunterhalt EFZ/ Fachfrau Betriebsunterhalt EFZ/
 Fachmann Betriebsunterhalt FZ Fachfrau Betriebsunterhalt FZ
 Fachfrau Bewegungs- und
@@ -1144,6 +1159,9 @@ Fachfrau Gesundheit FZ
 79613 Fachmann Hauswirtschaft EFZ/ Fachfrau Hauswirtschaft EFZ/
 Fachmann Hauswirtschaft FZ
 Fachfrau Hauswirtschaft FZ
+79615 Fachmann Hauswirtschaft EFZ/ Fachfrau Hauswirtschaft EFZ/
+Fachmann Hauswirtschaft FZ
+Fachfrau Hauswirtschaft FZ
 70507 Fachmann Information und
 Fachfrau Information und
 Dokumentation EFZ/
@@ -1156,10 +1174,10 @@ Dokumentation FZ
 Fahrradmechanikerin EFZ/
 Fahrradmechaniker FZ
 Fahrradmechanikerin FZ
-44903 Fahrzeugschlosser EFZ/
 Fahrzeugschlosserin EFZ/
-Fahrzeugschlosser FZ
+44903 Fahrzeugschlosser EFZ/
 Fahrzeugschlosserin FZ
+Fahrzeugschlosser FZ
 21807 Fleischfachassistent EBA/
 Fleischfachassistentin EBA/
 Fleischfachassistent BA
@@ -1177,19 +1195,8 @@ Forstpraktiker BA
 Forstpraktikerin BA
 19102 Forstwart EFZ/Forstwart FZ
 Forstwartin EFZ/Forstwartin FZ
-35210 Fotofachmann EFZ/
-Fotofachfrau EFZ/
-Fotofachmann FZ
-Fotofachfrau FZ
-35213 Fotofachmann EFZ/
-Fotofachfrau EFZ/FZ
-Fotofachmann FZ
-35212 Fotofachmann EFZ/
-Fotofachfrau EFZ/
-Fotofachmann FZ
-Fotofachfrau FZ
 
-0.412.151.4
+12
 
 Fachrichtung
 
@@ -1199,32 +1206,27 @@ Generalistische
 Ausbildung
 Kinderbetreuung
 
-Beratung und
-Verkauf
-Finishing
-
-11
-
-0.412.151.4
-
-Berufsbildung
+Gegenseitige Anerkennung von Fähigkeitszeugnissen
+und Berufsattesten der beruflichen Grundbildung. Abk. mit Liechtenstein
 
 Berufs- männliche Berufsbezeichnung CH/FL
 nummer
 
 weibliche Berufsbezeichnung CH/FL
 
-Fachrichtung
-
+35210 Fotofachmann EFZ/
+Fotofachmann FZ
+35213 Fotofachmann EFZ/
+Fotofachmann FZ
+35212 Fotofachmann EFZ/
+Fotofachmann FZ
 35211 Fotofachmann EFZ/
 Fotofachmann FZ
 17016 Gärtner EBA/Gärtner BA
 
 Fotofachfrau EFZ/
 Fotofachfrau FZ
-Gärtnerin EBA/Gärtnerin BA
-
-Fotografie
+Fotofachfrau EFZ/FZ
 
 17017 Gärtner EBA/Gärtner BA
 
@@ -1233,6 +1235,12 @@ Gärtnerin EBA/Gärtnerin BA
 17012 Gärtner EFZ/Gärtner FZ
 
 Gärtnerin EFZ/Gärtnerin FZ
+
+Fotofachfrau EFZ/
+Fotofachfrau FZ
+Fotofachfrau EFZ/
+Fotofachfrau FZ
+Gärtnerin EBA/Gärtnerin BA
 
 17013 Gärtner EFZ/Gärtner FZ
 Gärtnerin EFZ/Gärtnerin FZ
@@ -1288,27 +1296,15 @@ Gleisbauerin EFZ (Berufsfeld
 Verkehrswegbau)/Gleisbauer FZ Verkehrsbau)/Gleisbauerin FZ
 (Berufsfeld Verkehrswegbau)
 (Berufsfeld Verkehrsbau)
-51422 Gleisbaupraktiker EBA
-Gleisbaupraktikerin EBA
-(Berufsfeld Verkehrsbau)/
-(Berufsfeld Verkehrsbau)/
-Gleisbaupraktiker BA
-Gleisbaupraktikerin BA
-(Berufsfeld Verkehrsbau)
-(Berufsfeld Verkehrsbau)
-90305 Grafiker EFZ/Grafiker FZ
-Grafikerin EFZ/Grafikerin FZ
-51408 Grundbauer EFZ
-Grundbauerin EFZ
-(Berufsfeld Verkehrswegbau)/
-(Berufsfeld Verkehrswegbau)/
-Grundbauer FZ
-Grundbauerin FZ
-(Berufsfeld Verkehrswegbau)
-(Berufsfeld Verkehrswegbau)
 
-12
+0.412.151.4
 
+Fachrichtung
+
+Beratung und
+Verkauf
+Finishing
+Fotografie
 Garten- und
 Landschaftsbau
 Pflanzenproduktion
@@ -1318,14 +1314,26 @@ Baumschule
 Stauden
 Zierpflanzen
 
-Gegenseitige Anerkennung von Fähigkeitszeugnissen
-und Berufsattesten der beruflichen Grundbildung. Abk. mit Liechtenstein
+13
+
+0.412.151.4
+
+Berufsbildung
 
 Berufs- männliche Berufsbezeichnung CH/FL
 nummer
 
 weibliche Berufsbezeichnung CH/FL
 
+51422 Gleisbaupraktiker EBA
+(Berufsfeld Verkehrsbau)/
+Gleisbaupraktiker BA
+(Berufsfeld Verkehrsbau)
+90305 Grafiker EFZ/Grafiker FZ
+51408 Grundbauer EFZ
+(Berufsfeld Verkehrswegbau)/
+Grundbauer FZ
+(Berufsfeld Verkehrswegbau)
 51417 Grundbauer EFZ
 (Berufsfeld Verkehrswegbau)/
 Grundbauer FZ
@@ -1341,6 +1349,8 @@ Grundbaupraktiker BA
 47705 Haustechnikpraktiker EBA/
 Haustechnikpraktiker BA
 79614 Hauswirtschaftspraktiker EBA/
+Hauswirtschaftspraktiker BA
+79616 Hauswirtschaftspraktiker EBA/
 Hauswirtschaftspraktiker BA
 47604 Heizungsinstallateur EFZ/
 Heizungsinstallateur FZ
@@ -1360,17 +1370,16 @@ Unterlagsbodenbauer FZ
 Verkehrswegbau)/Industrie- und
 Unterlagsbodenbaupraktiker BA
 (Berufsfeld Verkehrswegbau)
-51424 Industrie- und Unterlagsbodenbaupraktiker EBA (Berufsfeld
-Verkehrswegbau)/Industrie- und
-Unterlagsbodenbaupraktiker BA
-(Berufsfeld Verkehrswegbau)
-53303 Industrielackierer EFZ/
-Industrielackierer FZ
-28404 Industriepolsterer
-EFZ/Industriepolsterer FZ
-47110 Informatiker EFZ/
-Informatiker FZ
 
+Gleisbaupraktikerin EBA
+(Berufsfeld Verkehrsbau)/
+Gleisbaupraktikerin BA
+(Berufsfeld Verkehrsbau)
+Grafikerin EFZ/Grafikerin FZ
+Grundbauerin EFZ
+(Berufsfeld Verkehrswegbau)/
+Grundbauerin FZ
+(Berufsfeld Verkehrswegbau)
 Grundbauerin EFZ
 (Berufsfeld Verkehrswegbau)/
 Grundbauerin FZ
@@ -1385,6 +1394,8 @@ Grundbaupraktikerin BA
 (Berufsfeld Verkehrswegbau)
 Haustechnikpraktikerin EBA/
 Haustechnikpraktikerin BA
+Hauswirtschaftspraktikerin EBA/
+Hauswirtschaftspraktikerin BA
 Hauswirtschaftspraktikerin EBA/
 Hauswirtschaftspraktikerin BA
 Heizungsinstallateurin EFZ/
@@ -1405,32 +1416,31 @@ Industrie- und Unterlagsbodenbaupraktikerin EBA (Berufsfeld
 Verkehrswegbau)/Industrie- und
 Unterlagsbodenbaupraktikerin BA
 (Berufsfeld Verkehrswegbau)
-Industrie- und Unterlagsbodenbaupraktikerin EBA (Berufsfeld
-Verkehrswegbau)/Industrie- und
-Unterlagsbodenbaupraktikerin BA
-(Berufsfeld Verkehrswegbau)
-Industrielackiererin EFZ/
-Industrielackiererin FZ
-Industriepolsterin EFZ/
-Industriepolsterin FZ
-Informatikerin EFZ/
-Informatikerin FZ
 
-0.412.151.4
+14
 
 Fachrichtung
 
-13
+Gegenseitige Anerkennung von Fähigkeitszeugnissen
+und Berufsattesten der beruflichen Grundbildung. Abk. mit Liechtenstein
 
 0.412.151.4
-
-Berufsbildung
 
 Berufs- männliche Berufsbezeichnung CH/FL
 nummer
 
 weibliche Berufsbezeichnung CH/FL
 
+51424 Industrie- und Unterlagsbodenbaupraktiker EBA (Berufsfeld
+Verkehrswegbau)/Industrie- und
+Unterlagsbodenbaupraktiker BA
+(Berufsfeld Verkehrswegbau)
+53304 Industrielackierer EFZ/
+Industrielackierer FZ
+28404 Industriepolsterer
+EFZ/Industriepolsterer FZ
+47110 Informatiker EFZ/
+Informatiker FZ
 88600 Informatiker EFZ/
 Informatiker FZ
 47112 Informatiker EFZ/
@@ -1453,47 +1463,77 @@ Informatikpraktiker BA
 Kaminfeger FZ
 68500 Kaufmann EFZ/Kaufmann FZ
 
+Industrie- und Unterlagsbodenbaupraktikerin EBA (Berufsfeld
+Verkehrswegbau)/Industrie- und
+Unterlagsbodenbaupraktikerin BA
+(Berufsfeld Verkehrswegbau)
+Industrielackiererin EFZ/
+Industrielackiererin FZ
+Industriepolsterin EFZ/
+Industriepolsterin FZ
 Informatikerin EFZ/
 Informatikerin FZ
 Informatikerin EFZ/
 Informatikerin FZ
 Informatikerin EFZ/
+Generalistische
+Informatikerin FZ
+Ausrichtung
+Informatikerin EFZ/
+ApplikationsInformatikerin FZ
+entwicklung
+Informatikerin EFZ/
+ApplikationsInformatikerin FZ
+entwicklung
+Informatikerin EFZ/
+Support
 Informatikerin FZ
 Informatikerin EFZ/
+BetriebsinformaInformatikerin FZ
+tik
+Informatikerin EFZ/
+Systemtechnik
 Informatikerin FZ
 Informatikerin EFZ/
-Informatikerin FZ
-Informatikerin EFZ/
-Informatikerin FZ
-Informatikerin EFZ/
-Informatikerin FZ
-Informatikerin EFZ/
+Systemtechnik
 Informatikerin FZ
 Informatikpraktikerin EBA/
 Informatikpraktikerin BA
 Kaminfegerin EFZ/
 Kaminfegerin FZ
 Kauffrau EFZ/Kauffrau FZ
+Basis-Grundbildung
+Kauffrau EFZ/Kauffrau FZ
+Basis-Grundbildung: Automobil-Gewerbe
+Kauffrau EFZ/Kauffrau FZ
+Basis-Grundbildung: Bank
+Kauffrau EFZ/Kauffrau FZ
+Basis-Grundbildung: Bundesverwaltung
+Kauffrau EFZ/Kauffrau FZ
+Basis-Grundbildung: Chemie
+Kauffrau EFZ/Kauffrau FZ
+Basis-Grundbildung: Dienstleistung und Administration
 
 68501 Kaufmann EFZ/Kaufmann FZ
-
-Kauffrau EFZ/Kauffrau FZ
-
 68502 Kaufmann EFZ/Kaufmann FZ
-
-Kauffrau EFZ/Kauffrau FZ
-
 68503 Kaufmann EFZ/Kaufmann FZ
-
-Kauffrau EFZ/Kauffrau FZ
-
 68504 Kaufmann EFZ/Kaufmann FZ
-
-Kauffrau EFZ/Kauffrau FZ
-
 68505 Kaufmann EFZ/Kaufmann FZ
 
-Kauffrau EFZ/Kauffrau FZ
+Fachrichtung
+
+15
+
+0.412.151.4
+
+Berufsbildung
+
+Berufs- männliche Berufsbezeichnung CH/FL
+nummer
+
+weibliche Berufsbezeichnung CH/FL
+
+Fachrichtung
 
 68506 Kaufmann EFZ/Kaufmann FZ
 
@@ -1510,43 +1550,6 @@ Kauffrau EFZ/Kauffrau FZ
 68509 Kaufmann EFZ/Kaufmann FZ
 
 Kauffrau EFZ/Kauffrau FZ
-
-14
-
-Fachrichtung
-
-Generalistische
-Ausrichtung
-Applikationsentwicklung
-Applikationsentwicklung
-Support
-Betriebsinformatik
-Systemtechnik
-Systemtechnik
-
-Basis-Grundbildung
-Basis-Grundbildung: Automobil-Gewerbe
-Basis-Grundbildung: Bank
-Basis-Grundbildung: Bundesverwaltung
-Basis-Grundbildung: Chemie
-Basis-Grundbildung: Dienstleistung und Administration
-Basis-Grundbildung: Handel
-Basis-Grundbildung: Hotel-Gastro-Tourismus
-Basis-Grundbildung: Bauen
-und Wohnen
-Basis-Grundbildung: Internationale Speditionslogik
-
-Gegenseitige Anerkennung von Fähigkeitszeugnissen
-und Berufsattesten der beruflichen Grundbildung. Abk. mit Liechtenstein
-
-0.412.151.4
-
-Berufs- männliche Berufsbezeichnung CH/FL
-nummer
-
-weibliche Berufsbezeichnung CH/FL
-
-Fachrichtung
 
 68510 Kaufmann EFZ/Kaufmann FZ
 
@@ -1596,18 +1599,11 @@ Kauffrau EFZ/Kauffrau FZ
 
 Kauffrau EFZ/Kauffrau FZ
 
-68600 Kaufmann EFZ/Kaufmann FZ
-
-Kauffrau EFZ/Kauffrau FZ
-
-68601 Kaufmann EFZ/Kaufmann FZ
-
-Kauffrau EFZ/Kauffrau FZ
-
-68602 Kaufmann EFZ/Kaufmann FZ
-
-Kauffrau EFZ/Kauffrau FZ
-
+Basis-Grundbildung: Handel
+Basis-Grundbildung: Hotel-Gastro-Tourismus
+Basis-Grundbildung: Bauen
+und Wohnen
+Basis-Grundbildung: Internationale Speditionslogik
 Basis-Grundbildung:
 Kommunikation
 Basis-Grundbildung: Maschinen-, Elektround Metallindustrie
@@ -1625,20 +1621,13 @@ Kliniken/Heime
 Basis-Grundbildung:
 Transport
 Basis-Grundbildung: Treuhand/Immobilien
-Erweiterte
-Grundbildung
-Erweiterte
-Grundbildung:
-AutomobilGewerbe
-Erweiterte
-Grundbildung:
-Bank
 
-15
+16
+
+Gegenseitige Anerkennung von Fähigkeitszeugnissen
+und Berufsattesten der beruflichen Grundbildung. Abk. mit Liechtenstein
 
 0.412.151.4
-
-Berufsbildung
 
 Berufs- männliche Berufsbezeichnung CH/FL
 nummer
@@ -1646,6 +1635,18 @@ nummer
 weibliche Berufsbezeichnung CH/FL
 
 Fachrichtung
+
+68600 Kaufmann EFZ/Kaufmann FZ
+
+Kauffrau EFZ/Kauffrau FZ
+
+68601 Kaufmann EFZ/Kaufmann FZ
+
+Kauffrau EFZ/Kauffrau FZ
+
+68602 Kaufmann EFZ/Kaufmann FZ
+
+Kauffrau EFZ/Kauffrau FZ
 
 68603 Kaufmann EFZ/Kaufmann FZ
 
@@ -1687,18 +1688,14 @@ Kauffrau EFZ/Kauffrau FZ
 
 Kauffrau EFZ/Kauffrau FZ
 
-68613 Kaufmann EFZ/Kaufmann FZ
-
-Kauffrau EFZ/Kauffrau FZ
-
-68614 Kaufmann EFZ/Kaufmann FZ
-
-Kauffrau EFZ/Kauffrau FZ
-
-68615 Kaufmann EFZ/Kaufmann FZ
-
-Kauffrau EFZ/Kauffrau FZ
-
+Erweiterte
+Grundbildung
+Erweiterte
+Grundbildung:
+AutomobilGewerbe
+Erweiterte
+Grundbildung:
+Bank
 Erweiterte
 Grundbildung:
 Bundesverwaltung
@@ -1734,25 +1731,12 @@ Metallindustrie
 Erweiterte
 Grundbildung:
 NahrungsmittelIndustrie
-Erweiterte
-Grundbildung:
-Notariate
-Schweiz
-Erweiterte
-Grundbildung:
-Öffentlicher
-Verkehr
-Erweiterte
-Grundbildung:
-Öffentliche
-Verwaltung
 
-16
-
-Gegenseitige Anerkennung von Fähigkeitszeugnissen
-und Berufsattesten der beruflichen Grundbildung. Abk. mit Liechtenstein
+17
 
 0.412.151.4
+
+Berufsbildung
 
 Berufs- männliche Berufsbezeichnung CH/FL
 nummer
@@ -1760,6 +1744,18 @@ nummer
 weibliche Berufsbezeichnung CH/FL
 
 Fachrichtung
+
+68613 Kaufmann EFZ/Kaufmann FZ
+
+Kauffrau EFZ/Kauffrau FZ
+
+68614 Kaufmann EFZ/Kaufmann FZ
+
+Kauffrau EFZ/Kauffrau FZ
+
+68615 Kaufmann EFZ/Kaufmann FZ
+
+Kauffrau EFZ/Kauffrau FZ
 
 68616 Kaufmann EFZ/Kaufmann FZ
 
@@ -1787,6 +1783,18 @@ Kauffrau EFZ/Kauffrau FZ
 
 Erweiterte
 Grundbildung:
+Notariate
+Schweiz
+Erweiterte
+Grundbildung:
+Öffentlicher
+Verkehr
+Erweiterte
+Grundbildung:
+Öffentliche
+Verwaltung
+Erweiterte
+Grundbildung:
 Privatversicherung
 Erweiterte
 Grundbildung:
@@ -1807,45 +1815,61 @@ Treuhand/
 Immobilien
 
 39506 Keramiker EFZ/Keramiker FZ
-Keramikerin EFZ/Keramikerin FZ
-46106 Kleinmotorrad- und Fahrradme- Kleinmotorrad- und Fahrradmechaniker EFZ/Kleinmotorradchanikerin EFZ/Kleinmotorradund Fahrradmechaniker FZ
-und Fahrradmechanikerin FZ
+46106 Kleinmotorrad- und Fahrradmechaniker EFZ/Kleinmotorradund Fahrradmechaniker FZ
 79007 Koch EFZ/Koch FZ
-Köchin EFZ/Köchin FZ
 64208 Konstrukteur EFZ/
-Konstrukteurin EFZ/
 Konstrukteur FZ
-Konstrukteurin FZ
 82112 Kosmetiker EFZ/
-Kosmetikerin EFZ/
 Kosmetiker FZ
-Kosmetikerin FZ
-Küchenangestellte EBA/
 79022 Küchenangestellter EBA/
-Küchenangestellte BA
 Küchenangestellter BA
 65324 Laborant EFZ/Laborant FZ
+65325 Laborant EFZ/Laborant FZ
+65326 Laborant EFZ/Laborant FZ
+65327 Laborant EFZ/Laborant FZ
+
+Keramikerin EFZ/Keramikerin FZ
+Kleinmotorrad- und Fahrradmechanikerin EFZ/Kleinmotorradund Fahrradmechanikerin FZ
+Köchin EFZ/Köchin FZ
+Konstrukteurin EFZ/
+Konstrukteurin FZ
+Kosmetikerin EFZ/
+Kosmetikerin FZ
+Küchenangestellte EBA/
+Küchenangestellte BA
 Laborantin EFZ/Laborantin FZ
 Biologie
-65325 Laborant EFZ/Laborant FZ
 Laborantin EFZ/Laborantin FZ
 Chemie
-65326 Laborant EFZ/Laborant FZ
 Laborantin EFZ/Laborantin FZ
 Textil
-65327 Laborant EFZ/Laborant FZ
 Laborantin EFZ/Laborantin FZ
 Farbe und Lack
+
+18
+
+Gegenseitige Anerkennung von Fähigkeitszeugnissen
+und Berufsattesten der beruflichen Grundbildung. Abk. mit Liechtenstein
+
+Berufs- männliche Berufsbezeichnung CH/FL
+nummer
+
+weibliche Berufsbezeichnung CH/FL
+
+0.412.151.4
+
+Fachrichtung
+
 45305 Lackierassistent EBA/
 Lackierassistentin EBA/
 Lackierassistent BA
 Lackierassistentin BA
 43905 Landmaschinenmechaniker EFZ/ Landmaschinenmechanikerin EFZ/
 Landmaschinenmechaniker FZ Landmaschinenmechanikerin FZ
-15005 Landwirt EFZ (Berufsfeld
 Landwirtin EFZ (Berufsfeld
-Landwirtschaft)/Landwirt FZ
+15005 Landwirt EFZ (Berufsfeld
 Landwirtschaft)/Landwirtin FZ
+Landwirtschaft)/Landwirt FZ
 (Berufsfeld Landwirtschaft)
 (Berufsfeld Landwirtschaft)
 Lebensmittelpraktikerin
@@ -1855,27 +1879,22 @@ Lebensmitteltechnologin EFZ/
 21416 Lebensmitteltechnologe EFZ/
 Lebensmitteltechnologin FZ
 Lebensmitteltechnologe FZ
-
-17
-
-0.412.151.4
-
-Berufs- männliche Berufsbezeichnung CH/FL
-nummer
-
-Berufsbildung
-
-weibliche Berufsbezeichnung CH/FL
-
-Fachrichtung
-
 95505 Logistiker EBA/Logistiker BA Logistikerin EBA/Logistikerin BA
-95504 Logistiker EFZ/Logistiker FZ
+95511 Logistiker EBA/Logistiker BA Logistikerin EBA/Logistikerin BA
 Logistikerin EFZ/Logistikerin FZ
-47906 Lüftungsanlagenbauer EFZ/
+95504 Logistiker EFZ/Logistiker FZ
+95506 Logistiker EFZ/Logistiker FZ
+Logistikerin EFZ/Logistikerin FZ
+95507 Logistiker EFZ/Logistiker FZ
+Logistikerin EFZ/Logistikerin FZ Distribution
+Logistikerin EFZ/Logistikerin FZ Lager
+95508 Logistiker EFZ/Logistiker FZ
+95509 Logistiker EFZ/Logistiker FZ
+Logistikerin EFZ/Logistikerin FZ Verkehr
 Lüftungsanlagenbauerin EFZ/
-Lüftungsanlagenbauer FZ
+47906 Lüftungsanlagenbauer EFZ/
 Lüftungsanlagenbauerin FZ
+Lüftungsanlagenbauer FZ
 53002 Maler EFZ/Maler FZ
 Malerin EFZ/Malerin FZ
 53003 Malerpraktiker EBA/
@@ -1888,8 +1907,8 @@ Maurerin EFZ/Maurerin FZ
 Mechanikpraktikerin EBA/
 Mechanikpraktiker BA
 Mechanikpraktikerin BA
-86910 Medizinischer
 Medizinische
+86910 Medizinischer
 Praxisassistent EFZ/
 Praxisassistentin EFZ/
 Medizinischer Praxisassistent FZ Medizinische Praxisassistentin FZ
@@ -1912,73 +1931,53 @@ Metallbauerin FZ
 Metallbaukonstrukteurin EFZ/
 Metallbaukonstrukteur FZ
 Metallbaukonstrukteurin FZ
-Metallbaupraktikerin EBA/
 44506 Metallbaupraktiker EBA/
-Metallbaupraktikerin BA
+Metallbaupraktikerin EBA/
 Metallbaupraktiker BA
-21604 Milchpraktiker EBA/
+Metallbaupraktikerin BA
 Milchpraktikerin EBA/
-Milchpraktiker BA
+21604 Milchpraktiker EBA/
 Milchpraktikerin BA
-Milchtechnologin EFZ/
+Milchpraktiker BA
 21605 Milchtechnologe EFZ/
-Milchtechnologin FZ
+Milchtechnologin EFZ/
 Milchtechnologe FZ
+Milchtechnologin FZ
 Montage-Elektrikerin EFZ/
 47414 Montage-Elektriker EFZ/
 Montage-Elektrikerin FZ
 Montage-Elektriker FZ
-43907 Motorgerätemechaniker EFZ/
-Motorgerätemechanikerin EFZ/
-Motorgerätemechaniker FZ
-Motorgerätemechanikerin FZ
-46204 Motorradmechaniker EFZ/
-Motorradmechanikerin EFZ/
-Motorradmechaniker FZ
-Motorradmechanikerin FZ
-47006 Multimediaelektroniker EFZ/
-Multimediaelektronikerin EFZ/
-Multimediaelektroniker FZ
-Multimediaelektronikerin FZ
-47417 Netzelektriker EFZ/
-Netzelektrikerin EFZ/
-Netzelektriker FZ
-Netzelektrikerin FZ
-51204 Ofenbauer EFZ/Ofenbauer FZ
-Ofenbauerin EFZ/Ofenbauerin FZ
-36105 Orthopädieschuhmacher EFZ/
-Orthopädieschuhmacherin EFZ/
-Orthopädieschuhmacher FZ
-Orthopädieschuhmacherin FZ
-18114 Pferdefachmann EFZ/
-Pferdefachfrau EFZ/
-Pferdefachmann FZ
-Pferdefachfrau FZ
-18104 Pferdefachmann EFZ/
-Pferdefachfrau EFZ/
-Pferdepflege
-Pferdefachmann FZ
-Pferdefachfrau FZ
-18115 Pferdefachmann EFZ/
-Pferdefachfrau EFZ/
-Pferdepflege
-Pferdefachmann FZ
-Pferdefachfrau FZ
 
-18
-
-Gegenseitige Anerkennung von Fähigkeitszeugnissen
-und Berufsattesten der beruflichen Grundbildung. Abk. mit Liechtenstein
+19
 
 0.412.151.4
+
+Berufsbildung
 
 Berufs- männliche Berufsbezeichnung CH/FL
 nummer
 
 weibliche Berufsbezeichnung CH/FL
 
-Fachrichtung
-
+47419 Montage-Elektriker EFZ/
+Montage-Elektriker FZ
+43907 Motorgerätemechaniker EFZ/
+Motorgerätemechaniker FZ
+46204 Motorradmechaniker EFZ/
+Motorradmechaniker FZ
+47006 Multimediaelektroniker EFZ/
+Multimediaelektroniker FZ
+47417 Netzelektriker EFZ/
+Netzelektriker FZ
+51204 Ofenbauer EFZ/Ofenbauer FZ
+36105 Orthopädieschuhmacher EFZ/
+Orthopädieschuhmacher FZ
+18114 Pferdefachmann EFZ/
+Pferdefachmann FZ
+18104 Pferdefachmann EFZ/
+Pferdefachmann FZ
+18115 Pferdefachmann EFZ/
+Pferdefachmann FZ
 18105 Pferdefachmann EFZ/
 Pferdefachmann FZ
 18116 Pferdefachmann EFZ/
@@ -2004,11 +2003,81 @@ Pferdewart BA
 51410 Pflästerer EFZ/Pflästerer FZ
 (Berufsfeld Verkehrswegbau)
 
+Montage-Elektrikerin EFZ/
+Montage-Elektrikerin FZ
+Motorgerätemechanikerin EFZ/
+Motorgerätemechanikerin FZ
+Motorradmechanikerin EFZ/
+Motorradmechanikerin FZ
+Multimediaelektronikerin EFZ/
+Multimediaelektronikerin FZ
+Netzelektrikerin EFZ/
+Netzelektrikerin FZ
+Ofenbauerin EFZ/Ofenbauerin FZ
+Orthopädieschuhmacherin EFZ/
+Orthopädieschuhmacherin FZ
+Pferdefachfrau EFZ/
+Pferdefachfrau FZ
+Pferdefachfrau EFZ/
+Pferdepflege
+Pferdefachfrau FZ
+Pferdefachfrau EFZ/
+Pferdepflege
+Pferdefachfrau FZ
+Pferdefachfrau EFZ/
 Klassisches
+Pferdefachfrau FZ
 Reiten
+Pferdefachfrau EFZ/
 Klassisches
+Pferdefachfrau FZ
 Reiten
+Pferdefachfrau EFZ/
 Westernreiten
+Pferdefachfrau FZ
+Pferdefachfrau EFZ/
+Westernreiten
+Pferdefachfrau FZ
+Pferdefachfrau EFZ/
+Gangpferdereiten
+Pferdefachfrau FZ
+Pferdefachfrau EFZ/
+Gangpferdereiten
+Pferdefachfrau FZ
+Pferdefachfrau EFZ/
+Pferderennsport
+Pferdefachfrau FZ
+Pferdefachfrau EFZ/
+Pferderennsport
+Pferdefachfrau FZ
+Pferdefachfrau EFZ/
+Gespannfahren
+Pferdefachfrau FZ
+Pferdewartin EBA/
+Pferdewartin BA
+Pferdewartin EBA/
+Pferdewartin BA
+Pflästerin EFZ (Berufsfeld
+Verkehrswegbau)/Pflästerin FZ
+(Berufsfeld Verkehrswegbau)
+Pflästerin EFZ (Berufsfeld
+Verkehrswegbau)/Pflästerin FZ
+(Berufsfeld Verkehrswegbau)
+
+51419 Pflästerer EFZ/Pflästerer FZ
+(Berufsfeld Verkehrswegbau)
+
+20
+
+Fachrichtung
+
+Gegenseitige Anerkennung von Fähigkeitszeugnissen
+und Berufsattesten der beruflichen Grundbildung. Abk. mit Liechtenstein
+
+Berufs- männliche Berufsbezeichnung CH/FL
+nummer
+
+weibliche Berufsbezeichnung CH/FL
 
 70610 Pharma-Assistent EFZ/
 Pharma-Assistent FZ
@@ -2026,34 +2095,6 @@ Plattenlegerpraktiker BA
 51911 Polybauer EFZ/Polybauer FZ
 51912 Polybauer EFZ/Polybauer FZ
 
-Pferdefachfrau EFZ/
-Pferdefachfrau FZ
-Pferdefachfrau EFZ/
-Pferdefachfrau FZ
-Pferdefachfrau EFZ/
-Pferdefachfrau FZ
-Pferdefachfrau EFZ/
-Pferdefachfrau FZ
-Pferdefachfrau EFZ/
-Pferdefachfrau FZ
-Pferdefachfrau EFZ/
-Pferdefachfrau FZ
-Pferdefachfrau EFZ/
-Pferdefachfrau FZ
-Pferdefachfrau EFZ/
-Pferdefachfrau FZ
-Pferdefachfrau EFZ/
-Pferdefachfrau FZ
-Pferdewartin EBA/
-Pferdewartin BA
-Pferdewartin EBA/
-Pferdewartin BA
-Pflästerin EFZ (Berufsfeld
-Verkehrswegbau)/Pflästerin FZ
-(Berufsfeld Verkehrswegbau)
-Pflästerin EFZ (Berufsfeld
-Verkehrswegbau)/Pflästerin FZ
-(Berufsfeld Verkehrswegbau)
 Pharma-Assistentin EFZ/
 Pharma-Assistentin FZ
 Physiklaborantin EFZ/
@@ -2072,41 +2113,12 @@ Polybauerin EFZ/Polybauerin FZ
 
 51913 Polybaupraktiker EBA/
 Polybaupraktiker BA
-
-Polybaupraktikerin EBA/
-Polybaupraktikerin BA
-
-51419 Pflästerer EFZ/Pflästerer FZ
-(Berufsfeld Verkehrswegbau)
-
-Westernreiten
-Gangpferdereiten
-Gangpferdereiten
-Pferderennsport
-Pferderennsport
-Gespannfahren
-
-Abdichten
-Dachdecken
-Fassadenbau
-Gerüstbau
-SonnenschutzSysteme
-
-19
-
-0.412.151.4
-
-Berufsbildung
-
-Berufs- männliche Berufsbezeichnung CH/FL
-nummer
-
-weibliche Berufsbezeichnung CH/FL
-
 90503 Polydesigner 3D EFZ/
 Polydesigner 3D FZ
 34708 Polygraf EFZ/Polygraf FZ
 
+Polybaupraktikerin EBA/
+Polybaupraktikerin BA
 Polydesignerin 3D EFZ/
 Polydesignerin 3D FZ
 Polygrafin EFZ/Polygrafin FZ
@@ -2155,11 +2167,53 @@ Printmedienverarbeiter FZ
 Printmedienverarbeiterin EFZ/
 Printmedienverarbeiterin FZ
 
+0.412.151.4
+
+Fachrichtung
+
+Abdichten
+Dachdecken
+Fassadenbau
+Gerüstbau
+SonnenschutzSysteme
+
+Mediengestaltung
+Medienproduktion
+
+Profil G
+Profil E
+
+Bindetechnologie
+(Lehrdauer
+4 Jahre)
+Buchbinderei
+(Lehrdauer
+4 Jahre)
+Druckausrüstung
+(Lehrdauer
+3 Jahre)
+
+21
+
+0.412.151.4
+
+Berufsbildung
+
+Berufs- männliche Berufsbezeichnung CH/FL
+nummer
+
+weibliche Berufsbezeichnung CH/FL
+
+Fachrichtung
+
 35314 Printmedienverarbeiter EFZ/
 Printmedienverarbeiter FZ
 
 Printmedienverarbeiterin EFZ/
 Printmedienverarbeiterin FZ
+
+Versandtechnologie (Lehrdauer
+4 Jahre)
 
 45716 Produktionsmechaniker EFZ/
 Produktionsmechaniker FZ
@@ -2190,57 +2244,15 @@ Schreinerin EFZ/Schreinerin FZ
 Schreinerin EFZ/Schreinerin FZ
 
 30515 Schreiner EFZ/Schreiner FZ
+Schreinerin EFZ/Schreinerin FZ
 30516 Schreiner EFZ/Schreiner FZ
-30517 Schreiner EFZ/Schreiner FZ
-
-Schreinerin EFZ/Schreinerin FZ
 Schreienrin EFZ/Schreinerin FZ
+30517 Schreiner EFZ/Schreiner FZ
 Schreinerin EFZ/Schreinerin FZ
-
-20
-
-Fachrichtung
-
-Mediengestaltung
-Medienproduktion
-
-Profil G
-Profil E
-
-Bindetechnologie
-(Lehrdauer
-4 Jahre)
-Buchbinderei
-(Lehrdauer
-4 Jahre)
-Druckausrüstung
-(Lehrdauer
-3 Jahre)
-Versandtechnologie (Lehrdauer
-4 Jahre)
-
-Möbel/
-Innenausbau
-Bau/Fenster
-Wagner
-Skibau
-
-Gegenseitige Anerkennung von Fähigkeitszeugnissen
-und Berufsattesten der beruflichen Grundbildung. Abk. mit Liechtenstein
-
-Berufs- männliche Berufsbezeichnung CH/FL
-nummer
-
-weibliche Berufsbezeichnung CH/FL
-
-0.412.151.4
-
-Fachrichtung
-
-Schreinerpraktikerin EBA/
 30506 Schreinerpraktiker EBA/
-Schreinerpraktikerin BA
+Schreinerpraktikerin EBA/
 Schreinerpraktiker BA
+Schreinerpraktikerin BA
 36104 Schuhmacher EFZ/
 Schuhmacherin EFZ/
 Schuhmacher FZ
@@ -2280,11 +2292,33 @@ FZ (Berufsfeld Verkehrswegbau) FZ (Berufsfeld Verkehrswegbau)
 51420 Strassenbauer EFZ (Berufsfeld Strassenbauerin EFZ (Berufsfeld
 Verkehrswegbau)/Strassenbauer Verkehrswegbau)/Strassenbauerin
 FZ (Berufsfeld Verkehrswegbau) FZ (Berufsfeld Verkehrswegbau)
-Strassenbaupraktikerin
+
+22
+
+Möbel/
+Innenausbau
+Bau/Fenster
+Wagner
+Skibau
+
+Gegenseitige Anerkennung von Fähigkeitszeugnissen
+und Berufsattesten der beruflichen Grundbildung. Abk. mit Liechtenstein
+
+Berufs- männliche Berufsbezeichnung CH/FL
+nummer
+
+weibliche Berufsbezeichnung CH/FL
+
+0.412.151.4
+
+Fachrichtung
+
 51415 Strassenbaupraktiker EBA
-(Berufsfeld VerkehrswegEBA (Berufsfeld Verkehrswegbau)/Strassenbaupraktiker BA
-bau)/Strassenbaupraktikerin BA
+(Berufsfeld Verkehrswegbau)/Strassenbaupraktiker BA
 (Berufsfeld Verkehrswegbau)
+
+Strassenbaupraktikerin
+EBA (Berufsfeld Verkehrswegbau)/Strassenbaupraktikerin BA
 (Berufsfeld
 Verkehrswegbau)
 51426 Strassenbaupraktiker EBA
@@ -2308,12 +2342,67 @@ EFZ/FZ
 Telematikerin EFZ/
 Telematiker FZ
 Telematikerin FZ
+47420 Telematiker EFZ/
+Telematikerin EFZ/
+Telematiker FZ
+Telematikerin FZ
 80606 Textilpfleger EFZ/
 Textilpflegerin EFZ/
 Textilpfleger FZ
 Textilpflegerin FZ
+Tierpflegerin EFZ/
+18110 Tierpfleger EFZ/
+Tierpflegerin FZ
+Tierpfleger FZ
+Tierpflegerin EFZ/
+Heimtiere
+18111 Tierpfleger EFZ/
+Tierpflegerin FZ
+Tierpfleger FZ
+18112 Tierpfleger EFZ/
+Tierpflegerin EFZ/
+Versuchstiere
+Tierpfleger FZ
+Tierpflegerin FZ
+Tierpflegerin EFZ/
+Wildtiere
+18113 Tierpfleger EFZ/
+Tierpflegerin FZ
+Tierpfleger FZ
+Unterhaltspraktikerin EBA/
+80201 Unterhaltspraktiker EBA/
+Unterhaltspraktikerin BA
+Unterhaltspraktiker BA
+66500 Veranstaltungsfachmann
+Veranstaltungsfachfrau EFZ/
+EFZ/FZ
+Tierpflegerin FZ
+Wohntextilgestalterin EFZ/
+28502 Wohntextilgestalter EFZ/
+Wohntextilgestalterin FZ
+Wohntextilgestalter FZ
+54103 Zahntechniker EFZ/
+Zahntechnikerin EFZ/
+Zahntechniker FZ
+Zahntechnikerin FZ
+64008 Zeichner EFZ/Zeichner FZ
+Zeichnerin EFZ/Zeichnerin FZ
+Fachrichtung
+Architektur
+64009 Zeichner EFZ/Zeichner FZ
+Zeichnerin EFZ/Zeichnerin FZ
+Fachrichtung
+Ingenieurbau
+64010 Zeichner EFZ/Zeichner FZ
+Zeichnerin EFZ/Zeichnerin FZ
+Fachrichtung
+Innenarchitektur
+64011 Zeichner EFZ/Zeichner FZ
+Zeichnerin EFZ/Zeichnerin FZ
+Fachrichtung
+Landschaftsarchitektur
 
-21
+23
 
 0.412.151.4
 
@@ -2324,78 +2413,18 @@ nummer
 
 weibliche Berufsbezeichnung CH/FL
 
-18110 Tierpfleger EFZ/
-Tierpfleger FZ
-18111 Tierpfleger EFZ/
-Tierpfleger FZ
-18112 Tierpfleger EFZ/
-Tierpfleger FZ
-18113 Tierpfleger EFZ/
-Tierpfleger FZ
-80201 Unterhaltspraktiker EBA/
-Unterhaltspraktiker BA
-66500 Veranstaltungsfachmann
-EFZ/FZ
-28502 Wohntextilgestalter EFZ/
-Wohntextilgestalter FZ
-54103 Zahntechniker EFZ/
-Zahntechniker FZ
-64008 Zeichner EFZ/Zeichner FZ
-
-Tierpflegerin EFZ/
-Tierpflegerin FZ
-Tierpflegerin EFZ/
-Tierpflegerin FZ
-Tierpflegerin EFZ/
-Tierpflegerin FZ
-Tierpflegerin EFZ/
-Tierpflegerin FZ
-Unterhaltspraktikerin EBA/
-Unterhaltspraktikerin BA
-Veranstaltungsfachfrau EFZ/
-Tierpflegerin FZ
-Wohntextilgestalterin EFZ/
-Wohntextilgestalterin FZ
-Zahntechnikerin EFZ/
-Zahntechnikerin FZ
-Zeichnerin EFZ/Zeichnerin FZ
-
-64009 Zeichner EFZ/Zeichner FZ
-
-Zeichnerin EFZ/Zeichnerin FZ
-
-64010 Zeichner EFZ/Zeichner FZ
-
-Zeichnerin EFZ/Zeichnerin FZ
-
-64011 Zeichner EFZ/Zeichner FZ
-
-Zeichnerin EFZ/Zeichnerin FZ
+Fachrichtung
 
 64012 Zeichner EFZ/Zeichner FZ
 
 Zeichnerin EFZ/Zeichnerin FZ
+
+Fachrichtung
+Raumplanung
 
 30303 Zimmermann EFZ/
 Zimmermann FZ
 
 Zimmerin EFZ/Zimmerin FZ
 
-22
-
-Fachrichtung
-
-Heimtiere
-Versuchstiere
-Wildtiere
-
-Fachrichtung
-Architektur
-Fachrichtung
-Ingenieurbau
-Fachrichtung
-Innenarchitektur
-Fachrichtung
-Landschaftsarchitektur
-Fachrichtung
-Raumplanung
+24
