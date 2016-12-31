@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "253.111"
 title: "Verordnung über den Vollzug von Strafen und Massnahmen"
 lang: "de"
-version: "2016-10-01"
-source: "https://www.lexfind.ch/tolv/1771/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/1772/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/679"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über den Vollzug von Strafen und Massnahmen
 (Strafvollzugsverordnung, SMV)
-Vom 9. Juli 2003 (Stand 1. Oktober 2016)
+Vom 9. Juli 2003 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 9 des Gesetzes über die Organisation des Regierungsrates und der
@@ -281,9 +281,11 @@ Mit der Ankündigung des Vollzugs ist die einzuweisende Person auf die Vorausset
 1
 In der Regel ist der Vollzug innert drei Monaten seit Rechtskraft des Urteils anzutreten. In dringenden Fällen kann die Vollzugsbehörde auf Gesuch hin einen Vollzugsaufschub gewähren.
 2
-Auf ein begründetes Gesuch der einzuweisenden Person hin lässt die Vollzugsbehörde deren Hafterstehungsfähigkeit durch einen Amtsarzt beziehungsweise eine
-Amtsärztin oder, sofern dies erforderlich ist, durch einen Facharzt beziehungsweise
-eine Fachärztin überprüfen und schiebt den Vollzug bis zum Vorliegen des Arztberichts auf. Das Gesuch muss vor dem Vollzugsantritt eingereicht werden.
+Auf ein begründetes Gesuch der einzuweisenden Person hin lässt die Vollzugsbehörde deren Hafterstehungsfähigkeit durch eine Ärztin oder einen Arzt überprüfen
+und schiebt den Vollzug bis zum Vorliegen des Arztberichts auf. Das Gesuch muss
+vor dem Vollzugsantritt eingereicht werden. Die Vollzugsbehörde bestimmt, welche
+im Kanton zur Berufsausübung berechtigten Ärztinnen und Ärzte die Prüfung der
+Hafterstehungsfähigkeit vornehmen dürfen. Die Vollzugsbehörde kann mit der Ärzteschaft Leistungsverträge abschliessen. *
 3
 Der Vollzug der gemeinnützigen Arbeit kann wegen Arbeitsunfähigkeit längstens
 für 12 Monate seit Zustellung der Vollzugsankündigung aufgeschoben werden. *
@@ -294,13 +296,14 @@ möglich. *
 5. Begnadigungen
 1
 Das Begnadigungsgesuch einer verurteilten Person, die sich wegen des vom Gesuch betroffenen Urteils schon im Vollzug befindet, hat keine aufschiebende Wirkung.
-2
-In allen anderen Fällen kann die Vollzugsbehörde von sich aus oder auf begründetes Gesuch hin die aufschiebende Wirkung erteilen, wenn das Begnadigungsgesuch
-innert 30 Tagen seit der Zustellung der ersten Vorladung zum Vollzugantritt eingereicht wird oder die Aufschubsgründe erst danach eintreten. *
 
 6
 
 253.111
+2
+
+In allen anderen Fällen kann die Vollzugsbehörde von sich aus oder auf begründetes Gesuch hin die aufschiebende Wirkung erteilen, wenn das Begnadigungsgesuch
+innert 30 Tagen seit der Zustellung der ersten Vorladung zum Vollzugantritt eingereicht wird oder die Aufschubsgründe erst danach eintreten. *
 § 22 *
 
 …
@@ -342,15 +345,16 @@ leisten. *
 3
 Der tägliche oder wöchentliche Ruhebedarf der verurteilten Person darf durch den
 Vollzug der gemeinnützigen Arbeit nicht gänzlich beseitigt werden.
-§ 27 * 5. Einsatzplanung
-1
-Die Vollzugsbehörde kann die verurteilte Person zur Abklärung der Einsatzmöglichkeiten zu einer persönlichen Besprechung vorladen. *
-2
-Die Vollzugsbehörde legt die Vollzugsmodalitäten fest. *
 
 7
 
 253.111
+§ 27 * 5. Einsatzplanung
+Die Vollzugsbehörde kann die verurteilte Person zur Abklärung der Einsatzmöglichkeiten zu einer persönlichen Besprechung vorladen. *
+2
+Die Vollzugsbehörde legt die Vollzugsmodalitäten fest. *
+1
+
 § 28 * 6. Vereinbarung mit Einsatzbetrieb
 Die Vollzugsbehörde schliesst mit dem Einsatzbetrieb eine Vereinbarung ab, in
 welcher insbesondere die innerhalb des Einsatzbetriebs verantwortliche Person für
@@ -389,13 +393,14 @@ Die Vollzugsbehörde ordnet den Vollzug der sistierten Ersatzfreiheitsstrafe an,
 wenn die gemeinnützige Arbeit erst auf nachträgliches Gesuch der verurteilten Person angeordnet worden ist (Art. 36 Abs. 3 lit. c und Abs. 5 StGB). In diesem Fall ist
 die Abbruchsverfügung mit Verwaltungsgerichtsbeschwerde anfechtbar. In den
 übrigen Fällen ist die Abbruchsverfügung der Vollzugsbehörde endgültig. *
-§ 31 * 9. Beendigung
-1
-Der Vollzug endet mit der vollständigen Verbüssung der unbedingt zu vollziehenden Arbeitsleistung. Der Einsatzbetrieb bescheinigt der Vollzugsbehörde die ordentliche Beendigung der gemeinnützigen Arbeit. *
 
 8
 
 253.111
+§ 31 * 9. Beendigung
+Der Vollzug endet mit der vollständigen Verbüssung der unbedingt zu vollziehenden Arbeitsleistung. Der Einsatzbetrieb bescheinigt der Vollzugsbehörde die ordentliche Beendigung der gemeinnützigen Arbeit. *
+1
+
 5bis. Vollzug von Freiheitsstrafen *
 5bis.1. Tageweiser Vollzug *
 § 32
@@ -430,21 +435,23 @@ Der tageweise Vollzug hat innerhalb einer Zeitspanne von sechs Monaten zu erfolg
 1
 24 Stunden Inhaftierung entsprechen einem Vollzugstag.
 § 36 * 5. Gesuch und Entscheid
+1
 Das Gesuch, die Strafe im tageweisen Vollzug zu verbüssen, ist innerhalb von
 20 Tagen nach der Ankündigung des Strafvollzugs schriftlich bei der Vollzugsbehörde einzureichen.
+
+9
+
+253.111
 2
+
 Die Vollzugsbehörde entscheidet schriftlich über das Gesuch und legt die Vollzugsmodalitäten sowie den zu zahlenden Vollzugskostenvorschuss und die Behandlungsgebühr fest.
 3
 Wird das Gesuch abgelehnt, ordnet die Vollzugsbehörde die Strafverbüssung im
 Normalvollzug an, wenn die Voraussetzungen für die Halbgefangenschaft nicht
 erfüllt sind.
-1
-
-9
-
-253.111
 § 37
 6. Widerruf und Vollzug der Reststrafe
+1
 Die Vollzugsbehörde widerruft die Bewilligung des tageweisen Vollzugs, wenn *
 a)
 die verurteilte Person im Zeitpunkt des Strafantritts den Vorschuss an die
@@ -458,8 +465,6 @@ d)
 die inhaftierte Person sich in der Vollzugsanstalt nicht wohl verhält.
 2
 Im Falle des Widerrufs ordnet die Vollzugsbehörde die Verbüssung der Freiheitsstrafe oder der Restfreiheitsstrafe im Normalvollzug an. *
-1
-
 § 38
 7. Beendigung
 1
@@ -482,20 +487,22 @@ tatsächlich zu vollziehende Strafe beziehungsweise Reststrafe massgeblich. Beim
 gemeinsamen Vollzug mehrerer Strafen wird auf die Gesamtdauer abgestellt. *
 1
 
+10
+
+253.111
 § 40
 2. Voraussetzungen
-1
 Der Vollzug in Form der Halbgefangenschaft ist anzuordnen, wenn
 a) * keine Flucht- oder Fortsetzungsgefahr besteht, und
 b) * die verurteilte Person innert der von der Vollzugsbehörde gesetzten Frist
 nachweist, dass sie für die Dauer der Halbgefangenschaft ihre bisherige Arbeit
 oder Ausbildung mit einem Beschäftigungsgrad von mindestens 50 % fortsetzen kann.
 c) * …
-10
+1
 
-253.111
 § 41
 3. Vollzugsmodalitäten
+1
 Soweit diese Verordnung nichts anderes bestimmt, gelten für den Vollzug der
 Halbgefangenschaft die Vorschriften über den Normalvollzug.
 2
@@ -505,8 +512,6 @@ Die Versicherung gegen Unfälle auf dem Arbeitsweg und am Arbeitsort ist Sache
 der verurteilten Person.
 4
 An den Arbeitstagen ist die Verpflegung in der Regel Sache der verurteilten Person; an den Ruhetagen wird die Verpflegung in der Vollzugsanstalt abgegeben.
-1
-
 § 42
 4. Anrechnung an die Vollzugsdauer
 1
@@ -522,6 +527,10 @@ Halbgefangenschaft und legt die Vollzugsmodalitäten sowie den zu zahlenden Voll
 3
 Wird der Vollzug in der Form der Halbgefangenschaft abgelehnt, ordnet die Vollzugsbehörde die Strafverbüssung im Normalvollzug an.
 1
+
+11
+
+253.111
 
 § 44
 6. Widerruf und Vollzug der Reststrafe
@@ -540,18 +549,15 @@ inhaftierte Person sich in der Vollzugsanstalt nicht wohl verhält.
 Im Falle des Widerrufs ordnet die Vollzugsbehörde die Verbüssung der Freiheitsstrafe oder der Restfreiheitsstrafe im Normalvollzug an.
 1
 
-11
-
-253.111
 § 45
 7. Beendigung
+1
 Der Vollzug ist beendet
 a) * mit der vollständigen Verbüssung der unbedingt zu vollziehenden Strafe, oder
 b)
 nach Ablauf der Probezeit bei einer bedingten Entlassung.
 2
 Die Vollzugsanstalt teilt der Vollzugsbehörde die Entlassung der verurteilten Person schriftlich mit.
-1
 
 5bis.3. Normalvollzug *
 § 46
@@ -573,7 +579,12 @@ Vorbehalten bleibt der Vollzug kurzer Freiheitsstrafen in den Bezirksgefängniss
 Dauert der Vollzug über sechs Monate, hat die Vollzugsanstalt auf Verlangen der
 Vollzugsbehörde über die Eingewiesenen ausführlich Bericht zu erstatten, insbesondere im Zusammenhang mit Entlassungsgesuchen. Unabhängig von der Vollzugsdauer nimmt sie schriftlich Stellung zu anderen Begehren und Beschwerden der
 inhaftierten Personen.
+
+12
+
+253.111
 2
+
 Die Berichterstattung erfolgt auch ohne Gesuch bei Freiheitsstrafen nach Ablauf
 von zwei Dritteln derselben und bei Massnahmen nach Ablauf der gesetzlichen
 Mindestdauer. Bei den übrigen Massnahmen auf unbestimmte Dauer ist jährlich
@@ -584,13 +595,9 @@ zu nehmen. *
 Stellt die Vollzugsbehörde vor oder während des Vollzugs der Freiheitsstrafe fest,
 dass bei der verurteilten Person die Voraussetzungen für eine stationäre therapeutische Massnahme gemäss Art. 59–61 StGB oder Verwahrung gegeben sind, lässt sie
 beim zuständigen Gericht Antrag auf Änderung der Sanktion stellen.
-
-12
-
-253.111
-
 § 48
 3. Beendigung
+1
 Der Normalvollzug ist beendet *
 a)
 mit der vollständigen Verbüssung der unbedingt zu vollziehenden Strafe, oder
@@ -598,7 +605,6 @@ b)
 nach Ablauf der Probezeit bei einer bedingten Entlassung.
 2
 Die Vollzugsanstalt teilt der Vollzugsbehörde die Entlassung und den neuen Aufenthaltsort der entlassenen Person schriftlich mit.
-1
 
 5bis.4. Arbeitsexternat und Wohnexternat *
 § 49 * 1. Anwendungsbereich und Vollzugsanstalt
@@ -622,9 +628,12 @@ d) * anzunehmen ist, dass im weiteren Vollzugsverlauf die Voraussetzungen für
 eine bedingte Entlassung erfüllt werden, und
 e) * die verurteilte Person eine feste Arbeits- oder Ausbildungsstelle in Aussicht
 hat oder die Hausarbeit und Kinderbetreuung übernimmt.
+
+13
+
+253.111
 § 51
 3. Widerruf
-1
 Die Vollzugsbehörde widerruft die Bewilligung der Versetzung in das Arbeits- und
 Wohnexternat, wenn *
 a) * die Voraussetzungen für das Arbeits- und Wohnexternat nicht mehr erfüllt
@@ -637,11 +646,11 @@ Normalvollzug an.
 3
 Die Vollzugsanstalt beziehungsweise das Wohnheim meldet der Vollzugsbehörde,
 wenn Widerrufsgründe vorliegen. *
-13
+1
 
-253.111
 § 52
 4. Beendigung
+1
 Das Arbeits- und Wohnexternat endet *
 a)
 in der Regel mit der bedingten Entlassung, oder
@@ -649,7 +658,6 @@ b) * ausnahmsweise mit der vollständigen Verbüssung der unbedingt zu vollziehe
 2
 Die Vollzugsanstalt beziehungsweise das Wohnheim teilt der Vollzugsbehörde die
 Entlassung und den neuen Aufenthaltsort der entlassenen Person schriftlich mit. *
-1
 
 6. Formen des Vollzugs von Massnahmen
 6.1. Ambulante Massnahmen
@@ -668,7 +676,12 @@ ein.
 Die Vollzugsbehörde kann trotz gewährtem Strafaufschub die vorübergehende
 stationäre Behandlung der verurteilten Person anordnen, wenn das zur Einleitung
 oder Fortführung der ambulanten Massnahme geboten ist. Die stationäre Behandlung darf nicht länger als zwei Monate dauern. *
+
+14
+
+253.111
 5
+
 Die Vollzugsbehörde kann vorsorglich bis zum Entscheid des Gerichts über die
 Anrechnung des mit der ambulanten Massnahme verbundenen Freiheitsentzugs an
 die Freiheitsstrafe den Vollzug der aufgeschobenen Freiheitsstrafe und die Weiterführung der ambulanten Behandlung während des Freiheitsentzugs anordnen, wenn
@@ -682,12 +695,7 @@ Bestimmung der Fachperson mitzuwirken, namentlich indem sie der Vollzugsbehörde
 Die verurteilte Person hat während des Vollzugs erreichbar zu sein. Sie teilt der
 Vollzugsbehörde Wechsel des Wohnsitzes oder des Arbeitsplatzes unaufgefordert
 und ohne Verzug mit.
-
-14
-
-253.111
 3
-
 Wird die ambulante Massnahme während des Freiheitsentzugs vollzogen, ist in der
 Regel das bestehende Angebot der Vollzugsanstalt zu nutzen. Ausnahmen können
 durch die Vollzugsbehörde in Absprache mit der Vollzugsanstalt bewilligt werden.
@@ -712,6 +720,10 @@ Die stationären Massnahmen werden in geeigneten Vollzugsanstalten vollzogen. *
 1
 Die verurteilte Person hat beim Massnahmenvollzug mitzuwirken und die therapeutische Fachperson von der Schweigepflicht gegenüber der Vollzugsbehörde zu
 entbinden.
+
+15
+
+253.111
 § 58 * 3. Aufhebung und Entlassung
 Der Vollzugsbehörde obliegt die jährliche Prüfung der Fortsetzung oder Aufhebung der Massnahme. Auf die Einholung eines Gutachtens gemäss Art. 62d Abs. 2
 StGB kann verzichtet werden, wenn die verurteilte Person sich einer therapeutischen
@@ -728,9 +740,6 @@ Massnahmenvollzug beantragen, wenn aufgrund des Verhaltens der bedingt entlassen
 Die Vollzugsbehörde entlässt die bedingt entlassene Person endgültig aus der Massnahme, wenn sie sich bis zum Ablauf der Probezeit bewährt hat.
 1
 
-15
-
-253.111
 6.3. Verwahrung *
 § 58a * 1. Zuständigkeiten und Vollzugsanstalten
 1
@@ -750,7 +759,12 @@ StGB kann verzichtet werden, wenn die verurteilte Person sich einer therapeutisc
 Behandlung verweigert. Die Vollzugsbehörde entlässt die verurteilte Person bei
 Vorliegen der Voraussetzungen gemäss Strafgesetzbuch bedingt aus der Verwahrung. In den vom Strafgesetzbuch vorgesehenen Fällen lässt sie beim Gericht die
 Verlängerung der Probezeit beantragen.
+
+16
+
+253.111
 4
+
 Stellt die Vollzugsbehörde fest, dass bei der verurteilten Person die Voraussetzungen für eine stationäre therapeutische Massnahme gemäss Art. 59–61 StGB gegeben
 sind, lässt sie beim Gericht einen Antrag auf Änderung der Sanktion stellen.
 5
@@ -768,10 +782,6 @@ Verwahrung, wenn sie sich bis zum Ablauf der Probezeit bewährt hat.
 § 60 *
 
 …
-
-16
-
-253.111
 
 § 61
 3. Vollzugslockerungen
@@ -800,9 +810,12 @@ Massnahmenvollzugsanstalten. *
 Bei kranken, gebrechlichen und betagten Personen sowie bei Schwangeren und
 Müttern mit Kleinkindern kann zugunsten der Gefangenen von den Regeln des
 Vollzugs von Strafen und Massnahmen abgewichen werden. *
+
+17
+
+253.111
 § 63
 2. Grundsätze
-1
 Beim Vollzug der Freiheitsstrafen und Massnahmen sind die geschlechtsspezifischen Anliegen und Bedürfnisse der Gefangenen zu berücksichtigen. *
 2
 Das Vollzugspersonal und die Gefangenen begegnen einander mit Anstand und
@@ -811,17 +824,14 @@ Respekt.
 Die Gefangenen haben die Vorschriften der Anstaltsreglemente zu beachten und
 den Anweisungen des Vollzugspersonals Folge zu leisten. Private oder rechtsgeschäftliche Beziehungen zwischen den Gefangenen und dem Vollzugspersonal sind
 verboten.
+1
+
 § 64
 3. Eintritt
 1
 Die Aufnahme in eine Vollzugsanstalt erfolgt gestützt auf einen schriftlichen Auftrag der Vollzugsbehörde. Vorbehalten bleibt die Zuständigkeit der Verfahrensleitung zur Bewilligung des vorzeitigen Vollzugs. Mündliche Aufträge sind umgehend
 schriftlich zu bestätigen. *
-
-17
-
-253.111
 1bis
-
 Einweisungen im Rahmen des vorzeitigen Strafvollzugs erfolgen in der Regel in
 eine geschlossene Vollzugseinrichtung. Nach Eintritt in die Vollzugseinrichtung
 kann die Verfahrensleitung die Vollzugskompetenz an die Vollzugsbehörde delegieren. Einweisungen zum vorzeitigen Massnahmenvollzug bedürfen der Zustimmung
@@ -852,7 +862,12 @@ c)
 den Ablauf der vollzugsbegleitenden Massnahmen;
 d)
 den Zeitplan für allfällige mit der Vollzugsbehörde abgesprochene Vollzugslockerungen.
+
+18
+
+253.111
 3
+
 Die Vollzugsanstalt überwacht die Einhaltung des Vollzugsplans und passt diesen
 bei Bedarf an. Sie teilt der Vollzugsbehörde die wesentlichen Elemente der Vollzugsplanung mit und meldet, wenn diese nicht eingehalten oder angepasst wurden.
 § 66
@@ -863,12 +878,7 @@ wenn die Vollzugsanstalt über ein entsprechendes Angebot verfügt. Der Arbeitse
 2
 Für die geleistete Arbeit beziehungsweise für an deren Stelle besuchte Aus- beziehungsweise Weiterbildung erhalten die Gefangenen ein angemessenes Entgelt beziehungsweise eine angemessene Vergütung. Die Vollzugsanstalt bestimmt die Höhe des Entgelts oder der Vergütung anhand der erbrachten Leistung und unter Berücksichtigung der Richtlinien des Strafvollzugskonkordats über das Arbeitsentgelt.
 Sie legt die Art der Auszahlung oder Gutschrift fest. *
-
-18
-
-253.111
 3
-
 Die Vollzugsanstalt kann Vorschriften über die Verwendung des Entgelts oder der
 Vergütung erlassen. Insbesondere kann sie vorsehen, dass das Entgelt oder die Vergütung angemessen herangezogen werden kann *
 a)
@@ -884,7 +894,10 @@ zur Bezahlung der Verfahrenskosten in von Gefangenen verursachten Beschwerdeverf
 6. Gesundheit und Betreuung
 1
 Die Gefangenen erhalten während des Vollzugs eine ausreichende medizinische
-Grundversorgung, die in der Regel durch die Amtsärztin oder den Amtsarzt gewährleistet wird. Bei einer Einweisung in ein Spital muss die öffentliche Sicherheit gewahrt bleiben. *
+Grundversorgung. Die Vollzugsbehörde ist für die Sicherstellung der notwendigen
+medizinischen Grundversorgung verantwortlich. Sie kann zu diesem Zweck mit der
+Ärzteschaft Leistungsverträge abschliessen. Bei einer Einweisung in ein Spital muss
+die öffentliche Sicherheit gewahrt bleiben. *
 2
 Die Gefangenen erhalten dreimal täglich eine Mahlzeit. Diätkost und zusätzliche
 Verpflegung werden nur auf Anordnung einer ärztlichen Fachperson abgegeben.
@@ -894,6 +907,10 @@ und die Pflicht zur angemessenen Körperpflege.
 4
 Die Gefangenen werden vom Kanton in genügendem Umfang gegen die Folgen
 von Unfällen und Invalidität versichert, soweit sie nicht bereits über eine ausreichende Versicherung verfügen.
+
+19
+
+253.111
 § 68
 
 7. Kontakt zur Aussenwelt
@@ -906,7 +923,6 @@ Aufsichtsbehörden wird nicht kontrolliert. *
 2
 Die Vollzugsanstalt kann aus Sicherheitsgründen den Umfang der täglichen Post
 und den Adressatenkreis beschränken. Sie regelt den Fernmeldeverkehr.
-
 § 69
 b) Besuche
 1
@@ -917,16 +933,12 @@ Besuchenden vorsehen.
 3
 Die Besuche von Amtspersonen, bevollmächtigten Anwälten und Anwältinnen,
 diplomatischen Vertretungen sowie in der Seelsorge und Sozialarbeit tätigen Personen unterliegen nur den durch die Anstaltssicherheit bedingten Einschränkungen.
-19
-
-253.111
 § 70
 c) Urlaub
+1
 Die Vollzugsbehörde oder, wenn sie die Zuständigkeit delegiert hat, die Vollzugsanstalt können den Gefangenen auf ein rechtzeitiges begründetes Gesuch hin Ausgang, Sach- und Beziehungsurlaub bewilligen. Sie berücksichtigen dabei die Konkordatsrichtlinien über die Urlaubsgewährung. *
 2
 Das Urlaubsgesuch wird abgelehnt, wenn Fluchtgefahr besteht oder eine Gefährdung der öffentlichen Sicherheit zu befürchten ist.
-1
-
 § 71
 d) Sonderregelungen
 1
@@ -944,8 +956,10 @@ Die Vollzugsanstalt kann jederzeit die Durchführung von Tests zur Feststellung
 des Konsums verbotener Suchtmittel und Medikamente anordnen.
 4
 Verbotene Suchtmittel und Medikamente werden eingezogen und vernichtet.
+20
+
+253.111
 § 72a * 9. Kontrollen und Untersuchungen
-1
 Die persönlichen Effekten und die Unterkunft der Gefangenen können zum Schutz
 der Ordnung und Sicherheit in der Vollzugseinrichtung jederzeit durchsucht werden.
 2
@@ -953,6 +967,8 @@ Besteht der Verdacht, dass Gefangene unerlaubte Gegenstände auf sich oder im
 Körper tragen, kann eine Leibesvisitation durchgeführt werden. Diese ist von einer
 Person gleichen Geschlechts vorzunehmen. Ist eine Entkleidung erforderlich, so ist
 die Leibesvisitation in Abwesenheit anderer Gefangener durchzuführen. Untersuchungen im Körperinnern dürfen nur von einer medizinischen Fachperson vorgenommen werden.
+1
+
 § 73
 
 10. Disziplinarwesen
@@ -960,12 +976,7 @@ a) Anwendung *
 1
 Disziplinarische Sanktionen werden zur Ahndung von schuldhaften Verstössen
 gegen die Anstaltsordnung oder gegen den Vollzugsplan verhängt, wenn die ordentlichen Mittel der Erziehung, Führung und Beeinflussung keinen Erfolg versprechen. Die strafrechtliche Verfolgung des Fehlverhaltens bleibt vorbehalten. *
-
-20
-
-253.111
 2
-
 Als Disziplinartatbestände gelten insbesondere:
 a)
 Gewalt, Drohung oder Beschimpfung gegen Vollzugspersonal, Mitgefangene
@@ -983,7 +994,6 @@ f)
 Ungehorsam gegen Anordnungen des Vollzugspersonals.
 § 74
 b) Sanktionen
-1
 Disziplinarische Sanktionen sind:
 a)
 mündlicher oder schriftlicher Verweis;
@@ -998,7 +1008,13 @@ bedingter oder unbedingter Arrest.
 2
 Gefangene können mit Arreststrafen von höchstens 20 Tagen, Insassen des Jugendheims Aarburg und anderer anerkannter Einrichtungen des Jugendstraf- und massnahmenvollzugs mit Arreststrafen von höchstens 7 Tagen bestraft werden. Aus
 Sicherheitsgründen oder bei Verdunklungsgefahr kann bereits vor Erlass der Disziplinarverfügung Sicherheitshaft von höchstens 24 Stunden angeordnet werden. *
+1
+
+21
+
+253.111
 3
+
 Mit der Verhängung einer Arreststrafe können auch der Entzug, die Verweigerung
 oder die Einschränkung von Vergünstigungen für eine bestimmte Zeit sowie die
 Verfügungsbeschränkung über das Arbeitsentgelt oder die Ausbildungsvergütung
@@ -1014,16 +1030,9 @@ Die Disziplinargewalt gegenüber Gefangenen in den Bezirksgefängnissen obliegt
 dem Amt für Justizvollzug. *
 2
 Gefangene in der Justizvollzugsanstalt Lenzburg und Insassen des Jugendheims
-Aarburg sowie anderer anerkannter Einrichtungen des Jugendstraf- und
--massnahmenvollzugs unterliegen der Disziplinargewalt der Direktorin oder des
-Direktors. Sie oder er kann die Disziplinargewalt an Mitarbeitende delegieren. Von
-der Delegation ausgenommen ist die Arreststrafe. *
-
-21
-
-253.111
+Aarburg sowie anderer anerkannter Einrichtungen des Jugendstraf- und massnahmenvollzugs unterliegen der Disziplinargewalt der Direktorin oder des Direktors. Sie oder er kann die Disziplinargewalt an Mitarbeitende delegieren. Von der
+Delegation ausgenommen ist die Arreststrafe. *
 3
-
 Insassen anderer Vollzugsanstalten unterliegen der Disziplinargewalt der jeweiligen Anstaltsleitung.
 4
 Die Disziplinierenden informieren die Vollzugsbehörde über verhängte Arreststrafen.
@@ -1047,7 +1056,12 @@ Gefangene sind am letzten Tag der Strafe zu entlassen.
 2
 Strafunterbruch, bedingte Entlassung und Entlassung aus Massnahmen auf unbestimmte Dauer dürfen nur gestützt auf eine Verfügung der Vollzugsbehörde erfolgen. Vorbehalten bleibt die Zuständigkeit der Verfahrensleitung beim vorzeitigen
 Vollzug. *
+
+22
+
+253.111
 3
+
 Die Vollzugsanstalt teilt der Vollzugsbehörde jeden Austritt sowie in den in dieser
 Verordnung vorgesehenen Fällen den neuen Aufenthaltsort der ausgetretenen Person
 schriftlich mit.
@@ -1060,9 +1074,6 @@ die Jugendanwaltschaft, die Strafvollzugsbehörden oder die Begnadigungsbehörde
 unterstellt werden.
 1
 
-22
-
-253.111
 § 79 * 2. Dauer
 1
 Die Bewährungshilfe dauert grundsätzlich bis zum Ablauf der von der unterstellenden Behörde festgesetzten Frist. Fehlt eine entsprechende Anordnung, endet sie
@@ -1085,14 +1096,20 @@ Die unterstellende Behörde leitet den zuständigen Organen der Bewährungshilfe
 rechtzeitig die erforderlichen Unterlagen weiter.
 2
 Durch ein geeignetes Berichtswesen ist zu gewährleisten, dass die Organe der Bewährungshilfe die unterstellende Behörde hinreichend über den Verlauf der Bewährungshilfe orientieren.
+
+23
+
+253.111
 § 82 * 5. Missachtung der Bewährungshilfe und Weisungen
-1
 Entzieht sich die betroffene Person der Bewährungshilfe oder handelt sie einer ihr
 erteilten Weisung zuwider, ordnet das Departement Volkswirtschaft und Inneres
 eine polizeiliche Aufenthaltsnachforschung an oder spricht eine förmliche Mahnung
 aus. Art. 95 Abs. 4 und 5 StGB bleiben vorbehalten.
 2
 Privaten, welchen der Vollzug der Bewährungshilfe delegiert ist, steht ein entsprechendes Antragsrecht zu.
+
+1
+
 § 83
 6. Amtsgeheimnis, Aktenvernichtung
 Sämtliche in der Bewährungshilfe tätigen Personen unterstehen dem Amtsgeheimnis. Sie sind zur Offenbarung des Amtsgeheimnisses berechtigt, wenn eine Einwilligung der betroffenen Person oder der Leitung des Amts für Justizvollzug vorliegt. *
@@ -1100,9 +1117,6 @@ Sämtliche in der Bewährungshilfe tätigen Personen unterstehen dem Amtsgeheimn
 Die unterstellenden Behörden legen fest, wie lange die Personendaten zu archivieren beziehungsweise wann sie zu vernichten sind.
 1
 
-23
-
-253.111
 § 84 * 7. Pflichten
 1
 Die Betroffenen sind verpflichtet, den ihnen im Urteil oder in einer Verfügung
@@ -1126,7 +1140,11 @@ Unterstützung bei der Regelung der finanziellen Verhältnisse und bei Behörden
 2. Zuständigkeiten
 1
 Die Betreuung kann auf Antrag der inhaftierten Person durch die Verfahrensleitung, die Vollzugsbehörde oder die Vollzugsanstalt angeordnet werden. *
+24
+
+253.111
 2
+
 Die durchgehende soziale Betreuung wird sichergestellt durch die Seelsorge, das
 Vollzugspersonal und die Sozialdienste der Vollzugsanstalten sowie durch Private,
 die durch das Departement Volkswirtschaft und Inneres bezeichnet werden. *
@@ -1143,9 +1161,6 @@ eingezogen. Hierfür sind die rechtskräftigen Strafbefehle weiterzuleiten. *
 3
 Die durch die Gemeinderäte ausgefällten Bussen und Kosten werden durch die
 Gemeindekassen eingezogen.
-24
-
-253.111
 § 89 *
 
 2. Andere Massnahmen
@@ -1166,14 +1181,19 @@ der Vollzugsbehörde mittels Zustellung des rechtskräftigen Urteils.
 2
 Die Vollzugsbehörde entscheidet, ob sie für die Überwachung der Einhaltung des
 Kontakt- und Rayonverbots technische Geräte einsetzt. Sie kann mit anderen Kantonen zusammenarbeiten und diesen die dazu erforderlichen Daten der zu überwachenden und der zu schützenden Personen übermitteln.
+
+25
+
+253.111
 § 90 * c) Fahrverbot *
-1
 Hat die Staatsanwaltschaft oder die strafrichterliche Behörde ein Fahrverbot
 (Art. 67e StGB) angeordnet, teilt sie den Strafbefehl oder das Urteil dem zuständigen Strassenverkehrsamt nach Rechtskraft mit. *
 2
 Das Strassenverkehrsamt bestimmt das Datum, ab welchem das Fahrverbot gilt,
 zieht den Führerausweis ein und bewahrt ihn bis zum Ablauf der Sanktion auf. Es
 trägt das Fahrverbot in das Fahrberechtigungsregister ein.
+1
+
 § 91 *
 
 …
@@ -1186,9 +1206,6 @@ den Vollzug der Landesverweisungen (Art. 66a und 66abis StGB) und für den Entsc
 2
 Das Amt für Justizvollzug teilt dem MIKA den Zeitpunkt der bedingten oder endgültigen Entlassung aus dem Sanktionenvollzug rechtzeitig mit.
 
-25
-
-253.111
 11. Strafregister
 § 92 * 1. Eintragende Behörden
 1
@@ -1207,14 +1224,18 @@ Bundesamt oder bei der kantonalen Koordinationsstelle einen Auszug aus dem Regis
 Dieses Bezugsrecht steht überdies den Familiengerichten sowie dem Ober- und
 Verwaltungsgericht in Belangen des Kindes- und Erwachsenenschutzes und der
 fürsorgerischen Unterbringung zu. *
+
+26
+
+253.111
 § 95
 4. Löschung von Urteilen
-1
 Über Gesuche um Löschung von Urteilen ausländischer Gerichte, welche Personen
 mit aargauischem Heimatort betreffen, entscheidet das Gericht des Heimatorts. Vorbehalten bleibt die Zuständigkeit der Koordinationsstelle für die Löschung bedingt
 vollziehbarer Strafen bei Bewährung innerhalb der Probezeit.
 2
 …*
+1
 
 12. Kosten
 § 96
@@ -1233,11 +1254,7 @@ die Umstände es rechtfertigen, ganz oder teilweise erlassen werden.
 Das Kostgeld für den Vollzug in der Justizvollzugsanstalt Lenzburg und für den
 Vollzug ausserkantonaler Urteile in den Bezirksgefängnissen richtet sich nach den
 Beschlüssen des Strafvollzugskonkordats. *
-26
-
-253.111
 2
-
 Der Tagessatz für den Vollzug der von aargauischen Behörden angeordneten Untersuchungs- und Sicherheitshaft sowie der aargauischen Urteile in den Bezirksgefängnissen beträgt Fr. 80.–. Mit dem Tagessatz sind insbesondere abgegolten:
 a)
 die Verpflegung;
@@ -1256,6 +1273,10 @@ vorbestandenen Leiden sowie die Kosten für Spitalaufenthalte und für Zahnbehan
 4
 Die Kosten des stationären Massnahmenvollzugs richten sich nach den Tagessätzen der Vollzugsanstalten. Die Kosten ambulanter Massnahmen bestimmen sich
 nach den für die therapeutischen Fachpersonen massgebenden Tarifen.
+
+27
+
+253.111
 § 98
 
 3. Kostenverlegungsverfahren
@@ -1271,7 +1292,6 @@ Bei der Ermittlung der finanziellen Verhältnisse zur Festlegung der von den Ver
 Eltern und die Wohngemeinden mitzuwirken.
 4
 Der Kantonale Sozialdienst unterstützt das Departement Volkswirtschaft und Inneres bei der Ermittlung der finanziellen Verhältnisse. *
-
 § 99
 b) Gemeinnützige Arbeit und besondere Vollzugsformen *
 Die verurteilte Person trägt die persönlichen Aufwendungen zur Erbringung der
@@ -1286,14 +1306,10 @@ Die festgelegte Kostenpauschale und die Behandlungsgebühr sind vor Strafantritt
 zu bezahlen.
 1
 
-27
-
-253.111
 § 100 * c) Normalvollzug und Verwahrung
+1
 Kommt eine Kostenbeteiligung gemäss Art. 380 Abs. 2 lit. b oder c StGB in Betracht, prüft die Vollzugsbehörde die Einkommens- und Vermögensverhältnisse der
 Verurteilten. Als Grundlage hierfür dienen die von den urteilenden Behörden zusammen mit dem Vollzugsauftrag sowie die von der Vollzugsanstalt und den Organen der Bewährungshilfe bei der Entlassung übermittelten Unterlagen. *
-1
-
 § 101 d) Behandlungs- und Schutzmassnahmen *
 1
 Die Kosten einer ambulanten Massnahme oder einer Weisung trägt in der Regel
@@ -1302,6 +1318,9 @@ gänzliche oder teilweise Übernahme der Vollzugskosten durch den Staat anordnen
 2
 …*
 
+28
+
+253.111
 13. Rechtsmittel
 § 102 Rechtsschutz
 1
@@ -1332,18 +1351,13 @@ Ablauf der Regelhöchstdauer (Art. 59 Abs. 4 und Art. 60 Abs. 4 StGB);
 d)
 Verweigerung der endgültigen Entlassung aus dem Massnahmenvollzug nach
 Ablauf der Probezeit (Art. 62 Abs. 4 StGB);
-
-28
-
-253.111
 e)
-f)
-g)
-
 Verweigerung der Entlassung aus dem ambulanten Massnahmenvollzug nach
 Ablauf der Regelhöchstdauer (Art. 63 Abs. 4 StGB);
+f)
 Verweigerung der endgültigen Entlassung aus der Verwahrung nach Ablauf
 der Probezeit (Art. 64a Abs. 2 StGB);
+g)
 Vollzug der Ersatzfreiheitsstrafe bei Nichtbezahlung der Busse (Art. 106
 Abs. 5 i.V.m. Art. 36 Abs. 1 StGB).
 
@@ -1355,12 +1369,16 @@ werden bezüglich der hängigen Beschwerden nach bisherigem Recht zu Ende gefüh
 Für vor Inkrafttreten der Verordnungsänderung vom 22. November 2006 ausgesprochene Freiheitsstrafen kann das Departement Volkswirtschaft und Inneres unter
 den altrechtlichen Voraussetzungen den Vollzug in der Form der gemeinnützigen
 Arbeit bewilligen. *
+1
+
+29
+
+253.111
 3
+
 Diejenigen Strafvollzugsverfahren, die beim Inkrafttreten dieser Verordnung hängig sind, werden von den nach altem Recht zuständigen Behörden bis am
 31. Dezember 2012 weitergeführt. Die am 1. Januar 2013 noch hängigen Verfahren
 werden von der nach neuem Recht zuständigen Behörde weitergeführt. *
-1
-
 § 104 Aufhebung bisherigen Rechts
 1
 Mit Inkrafttreten dieser Verordnung sind folgende Erlasse aufgehoben:
@@ -1381,24 +1399,7 @@ gemeinnützigen Arbeit vom 20. Dezember 1995 5);
 f)
 Verordnung über die Schutzaufsicht vom 11. August 1999 6);
 g)
-Verordnung über die Bezirksgefängnisse vom 7. Juli 1961 1).
-1)
-2)
-3)
-4)
-5)
-6)
-
-AGS 1999 S. 377; 2000 S. 55
-AGS Bd. 6 S. 6; 1999 S. 187; 2002 S. 408
-AGS Bd. 10 S. 506; Bd. 11 S. 437; Bd. 12 S. 58; Bd. 13 S. 271; 1996 S. 378; 1998 S. 227
-AGS 2001 S. 137
-AGS 1996 S. 47; 1998 S. 229
-AGS 1999 S. 185
-
-29
-
-253.111
+Verordnung über die Bezirksgefängnisse vom 7. Juli 1961 7).
 § 105 Inkrafttreten und Publikation
 1
 Diese Verordnung tritt am 1. September 2003 in Kraft.
@@ -1417,9 +1418,21 @@ Staatsschreiber
 PFIRTER
 
 1)
+2)
+3)
+4)
+5)
+6)
+7)
 
 30
 
+AGS 1999 S. 377; 2000 S. 55
+AGS Bd. 6 S. 6; 1999 S. 187; 2002 S. 408
+AGS Bd. 10 S. 506; Bd. 11 S. 437; Bd. 12 S. 58; Bd. 13 S. 271; 1996 S. 378; 1998 S. 227
+AGS 2001 S. 137
+AGS 1996 S. 47; 1998 S. 229
+AGS 1999 S. 185
 AGS Bd. 5 S.188; Bd. 6 S. 302; Bd. 7 S. 449; Bd. 8 S. 322; Bd. 9 S. 103; Bd. 10 S. 265,
 503; Bd. 13 S. 325; 1996 S. 379
 
@@ -2482,6 +2495,8 @@ Beschluss
 29.10.2014
 29.10.2014
 09.03.2016
+02.11.2016
+02.11.2016
 
 34
 
@@ -2522,6 +2537,8 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.10.2016
+01.01.2017
+01.01.2017
 
 Element
 § 69 Abs. 1
@@ -2560,6 +2577,8 @@ Element
 § 90
 § 90 Abs. 1
 § 91a
+§ 20 Abs. 2
+§ 67 Abs. 1
 
 Änderung
 geändert
@@ -2598,6 +2617,8 @@ eingefügt
 Titel geändert
 geändert
 eingefügt
+geändert
+geändert
 
 AGS Fundstelle
 AGS 2010/5-12
@@ -2636,6 +2657,8 @@ AGS 2014/6-9
 AGS 2014/6-9
 AGS 2014/6-9
 AGS 2016/5-2
+AGS 2016/7-36
+AGS 2016/7-36
 
 253.111
 
@@ -2694,6 +2717,7 @@ Ingress
 § 18 Abs. 3
 § 19 Abs. 1
 § 19 Abs. 3
+§ 20 Abs. 2
 § 20 Abs. 3
 § 20 Abs. 4
 § 21 Abs. 2
@@ -2702,7 +2726,6 @@ Ingress
 Titel 5.1.
 § 23
 § 23 Abs. 1
-§ 23 Abs. 2
 
 Beschluss
 21.05.2008
@@ -2758,6 +2781,7 @@ Beschluss
 23.06.2010
 23.06.2010
 22.11.2006
+02.11.2016
 22.11.2006
 23.06.2010
 10.08.2005
@@ -2766,7 +2790,6 @@ Beschluss
 22.11.2006
 22.11.2006
 22.11.2006
-10.08.2005
 
 Inkrafttreten
 01.01.2009
@@ -2822,6 +2845,7 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2007
+01.01.2017
 01.01.2007
 01.01.2011
 01.09.2005
@@ -2830,7 +2854,6 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.01.2007
-01.09.2005
 
 Änderung
 geändert
@@ -2890,10 +2913,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 Titel geändert
-geändert
 geändert
 
 AGS Fundstelle
@@ -2950,6 +2973,7 @@ AGS 2010/5-12
 AGS 2010/5-12
 AGS 2010/5-12
 AGS 2006 S. 339
+AGS 2016/7-36
 AGS 2006 S. 339
 AGS 2010/5-12
 AGS 2005 S. 362
@@ -2958,12 +2982,12 @@ AGS 2012/6-7
 AGS 2006 S. 339
 AGS 2006 S. 339
 AGS 2006 S. 339
-AGS 2005 S. 362
 
 35
 
 253.111
 Element
+§ 23 Abs. 2
 § 23 Abs. 2
 § 23 Abs. 3
 § 24 Abs. 1
@@ -3030,11 +3054,11 @@ Titel 5bis.4.
 § 51 Abs. 1, lit. c)
 § 51 Abs. 3
 § 52 Abs. 1
-§ 52 Abs. 1, lit. b)
 
 36
 
 Beschluss
+10.08.2005
 23.06.2010
 22.11.2006
 22.11.2006
@@ -3101,9 +3125,9 @@ Beschluss
 22.11.2006
 22.11.2006
 22.11.2006
-22.11.2006
 
 Inkrafttreten
+01.09.2005
 01.01.2011
 01.01.2007
 01.01.2007
@@ -3170,11 +3194,11 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.01.2007
-01.01.2007
 
 Änderung
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -3237,11 +3261,11 @@ geändert
 geändert
 geändert
 aufgehoben
-geändert
 geändert
 geändert
 
 AGS Fundstelle
+AGS 2005 S. 362
 AGS 2010/5-12
 AGS 2006 S. 339
 AGS 2006 S. 339
@@ -3308,10 +3332,10 @@ AGS 2006 S. 344
 AGS 2006 S. 344
 AGS 2006 S. 344
 AGS 2006 S. 344
-AGS 2006 S. 344
 
 253.111
 Element
+§ 52 Abs. 1, lit. b)
 § 52 Abs. 2
 § 53 Abs. 1
 § 53 Abs. 4
@@ -3339,6 +3363,7 @@ Titel 6.3.
 § 66 Abs. 1
 § 66 Abs. 2
 § 66 Abs. 3
+§ 67 Abs. 1
 § 67 Abs. 1
 § 68 Abs. 1
 § 69 Abs. 1
@@ -3377,10 +3402,9 @@ Titel 10.
 § 88 Abs. 1
 § 88 Abs. 1
 § 88 Abs. 2
-§ 88 Abs. 2
-§ 89
 
 Beschluss
+22.11.2006
 22.11.2006
 10.08.2005
 22.11.2006
@@ -3409,6 +3433,7 @@ Beschluss
 22.11.2006
 22.11.2006
 23.06.2010
+02.11.2016
 22.11.2006
 23.06.2010
 23.06.2010
@@ -3446,10 +3471,9 @@ Beschluss
 22.11.2006
 27.06.2012
 22.11.2006
-23.06.2010
-22.11.2006
 
 Inkrafttreten
+01.01.2007
 01.01.2007
 01.09.2005
 01.01.2007
@@ -3478,6 +3502,7 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.01.2011
+01.01.2017
 01.01.2007
 01.01.2011
 01.01.2011
@@ -3515,12 +3540,11 @@ Inkrafttreten
 01.01.2007
 01.01.2013
 01.01.2007
-01.01.2011
-01.01.2007
 
 Änderung
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 totalrevidiert
@@ -3540,6 +3564,7 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -3584,10 +3609,9 @@ Titel geändert
 geändert
 geändert
 geändert
-geändert
-totalrevidiert
 
 AGS Fundstelle
+AGS 2006 S. 344
 AGS 2006 S. 344
 AGS 2005 S. 363
 AGS 2006 S. 345
@@ -3616,6 +3640,7 @@ AGS 2010/5-12
 AGS 2006 S. 347
 AGS 2006 S. 347
 AGS 2010/5-12
+AGS 2016/7-36
 AGS 2006 S. 348
 AGS 2010/5-12
 AGS 2010/5-12
@@ -3653,13 +3678,13 @@ AGS 2006 S. 350
 AGS 2006 S. 350
 AGS 2012/5-9
 AGS 2006 S. 350
-AGS 2010/5-12
-AGS 2006 S. 351
 
 37
 
 253.111
 Element
+§ 88 Abs. 2
+§ 89
 § 89
 § 89 Abs. 1
 § 89 Abs. 1
@@ -3700,6 +3725,8 @@ Element
 38
 
 Beschluss
+23.06.2010
+22.11.2006
 29.10.2014
 23.06.2010
 29.10.2014
@@ -3738,6 +3765,8 @@ Beschluss
 23.06.2010
 
 Inkrafttreten
+01.01.2011
+01.01.2007
 01.01.2015
 01.01.2011
 01.01.2015
@@ -3776,6 +3805,8 @@ Inkrafttreten
 01.01.2011
 
 Änderung
+geändert
+totalrevidiert
 Titel geändert
 geändert
 geändert
@@ -3814,6 +3845,8 @@ eingefügt
 eingefügt
 
 AGS Fundstelle
+AGS 2010/5-12
+AGS 2006 S. 351
 AGS 2014/6-9
 AGS 2010/5-12
 AGS 2014/6-9
