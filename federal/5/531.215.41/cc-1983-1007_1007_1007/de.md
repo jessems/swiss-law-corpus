@@ -4,8 +4,8 @@ sr: "531.215.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1007_1007_1007"
 title: "Verordnung vom 6. Juli 1983 über die Pflichtlagerhaltung von flüssigen Treib- und Brennstoffen"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1007_1007_1007/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1007_1007_1007-20130101-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1007_1007_1007/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1007_1007_1007-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,14 @@ von flüssigen Treib- und Brennstoffen
 
 531.215.41
 
-vom 6. Juli 1983 (Stand am 1. Januar 2013)
+vom 6. Juli 1983 (Stand am 1. Januar 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 8, 27, 52 und 55 des Landesversorgungsgesetzes1
 sowie auf die Artikel 42 Absatz 3 und 71 Absatz 1 des Zollgesetzes vom
 1. Oktober 19252 (ZG),
 verordnet:
+
 Art. 1
 
 Grundsatz
@@ -38,6 +39,7 @@ Tarifnummer3
 3010
 4010
 5010
+
 9110
 9910
 ex
@@ -51,10 +53,6 @@ ex
 
 9190
 9990
-2709.
-
-0010
-0090
 
 Warenbezeichnung
 
@@ -66,20 +64,19 @@ Bestandteile im Gewicht gegenüber den nichtaromatischen Bestandteilen überwieg
 – – Xylol
 – – Naphthalin
 – – andere aromatische Kohlenwasserstoffmischungen, bei deren
-Destillation nach der Methode ASTM D 86, 65 % Vol oder
-mehr (einschl. Verluste) bis 250° C übergehen
+Destillation nach der Methode ISO 3405 (gleichwertig mit der
+Methode ASTM D 86), 65 % Vol oder mehr (einschliesslich
+Verluste) bis 250 °C übergehen
 – – Kreosotöle
 – – andere
 – zu Feuerungszwecken:
 – – Naphthalin
 – – andere aromatische Kohlenwasserstoffmischungen, bei deren
-Destillation nach der Methode ASTM D 86, 65 % Vol oder
-mehr (einschl. Verluste) bis 250° C übergehen
+Destillation nach der Methode ISO 3405 (gleichwertig mit der
+Methode ASTM D 86), 65 % Vol oder mehr (einschliesslich
+Verluste) bis 250 °C übergehen
 – – Kreosotöle
 – – andere
-Erdöle oder Öle aus bituminösen Mineralien, roh:
-– zur Verwendung als Treibstoff
-– andere
 
 AS 1983 1007
 1
@@ -98,7 +95,11 @@ Siehe SR 632.10 Anhang
 
 Tarifnummer3
 
+2709.
 2710.
+
+0010
+0090
 
 1211
 1212
@@ -118,26 +119,27 @@ ex
 
 2010
 2090
-2901. 2902
+2901.2902
 2901.
 1091
+
+2902.
+
 2421
 2991
-2902.
 1110
 1910
 2010
-3010
-4110
-4210
-4310
 
 2
 
-Wirtschaftliche Verteidigung
+Wirtschaftliche Landesversorgung
 
 Warenbezeichnung
 
+Erdöle oder Öle aus bituminösen Mineralien, roh:
+– zur Verwendung als Treibstoff
+– andere
 Erdöle oder Öle aus bituminösen Mineralien, andere als rohe Öle;
 anderweit weder genannte noch inbegriffene Zubereitungen mit
 einem Gewichtsanteil an Erdölen oder Ölen aus bituminösen
@@ -189,30 +191,33 @@ Cyclische Kohlenwasserstoffe:
 – – Cyclohexan, alicyclisches
 – – andere alicyclische
 – – Benzol
-– – Toluol
-– – o-Xylol
-– – m-Xylol
-– – p–Xylol
 
-Pflichtlagerhaltung von flüssigen Treib- und Brennstoffen
+Pflichtlagerhaltung von flüssigen Treib- und Brennstoffen. V
 
 Tarifnummer3
 
+2905.
+
+3010
+4110
+4210
+4310
 4410
 6010
 7010
 9010
-2905.
 
 1110
 1210
 1410
 1610
 1920
+
+2909.
+
 2110
 2210
 2910
-2909.
 
 1910
 2010
@@ -222,24 +227,30 @@ Tarifnummer3
 4910
 5010
 6010
-ex
-
 3807.
-
-0000
+ex
 
 3811.
 
-9010
 3814.
-0010
+
 3817.
+
+0000
+
+9010
+
+0010
 0010
 
 531.215.41
 
 Warenbezeichnung
 
+– – Toluol
+– – o-Xylol
+– – m-Xylol
+– – p–Xylol
 – – Xylol-Isomerengemische
 – – Ethylbenzol
 – – Cumol
@@ -291,13 +302,14 @@ Tarifnummer3
 
 3824.
 
-9030
 3826.
+
+9920
 
 0010
 0090
 
-Wirtschaftliche Verteidigung
+Wirtschaftliche Landesversorgung
 
 Warenbezeichnung
 
@@ -335,11 +347,7 @@ Bedingungen für die Bewilligungserteilung
 1 Die Erteilung von Einzelbewilligungen oder einer Generallizenz wird vom Ab-
 
 schluss und der Erfüllung eines Vertrages abhängig gemacht, worin sich der Importeur verpflichtet, innerhalb des schweizerischen Zollgebietes während der Vertragsdauer ein Pflichtlager an flüssigen Treib- und Brennstoffen zu halten.
-2 Für Waren, die nicht auf Pflichtlager gelegt werden müssen (Art. 5), können Ein-
 
-zelbewilligungen oder Generallizenzen erteilt werden, wenn sich der Importeur
-durch Unterzeichnung einer Verpflichtung bereit erklärt, die gleichen finanziellen
-Leistungen zu erbringen, wie sie sich aus dem Pflichtlagervertrag ergeben würden.
 4
 
 5
@@ -349,18 +357,25 @@ Leistungen zu erbringen, wie sie sich aus dem Pflichtlagervertrag ergeben würde
 
 Fassung gemäss Ziff. I der V vom 30. Nov. 1987 (AS 1987 2338). Bereinigt gemäss Art. 3
 Ziff. 5 der V vom 25. Okt. 1995 (AS 1995 4932), Anhang Ziff. 6 der V vom 3. Juli 2001
-(AS 2001 2091), Anhang 4 Ziff. II 4 der V vom 28. Juni 2006 (AS 2006 2995) und Anhang 3 Ziff. 5 der V vom 22. Juni 2011 über die Änderung des Zolltarifs, in Kraft seit
-1. Jan. 2012 (AS 2011 975).
+(AS 2001 2091), Anhang 4 Ziff. II 4 der V vom 28. Juni 2006 (AS 2006 2995), Anhang 3
+Ziff. 5 der V vom 22. Juni 2011 über die Änderung des Zolltarifs (AS 2011 3331) und
+Anhang 3 Ziff. 3 der V vom 10. Juni 2016 über die Änderung des Zolltarifs, in Kraft seit
+1. Jan. 2017 (AS 2016 2445).
 Aufgehoben durch Ziff. I der V vom 30. Nov. 1987, mit Wirkung seit 1. Jan. 1988
 (AS 1987 2338).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 
-Pflichtlagerhaltung von flüssigen Treib- und Brennstoffen
-
-Art. 4
+Pflichtlagerhaltung von flüssigen Treib- und Brennstoffen. V
 
 531.215.41
+
+2 Für Waren, die nicht auf Pflichtlager gelegt werden müssen (Art. 5), können Ein-
+
+zelbewilligungen oder Generallizenzen erteilt werden, wenn sich der Importeur
+durch Unterzeichnung einer Verpflichtung bereit erklärt, die gleichen finanziellen
+Leistungen zu erbringen, wie sie sich aus dem Pflichtlagervertrag ergeben würden.
+Art. 4
 
 Entzug und Verweigerung von Einzelbewilligungen oder
 Generallizenzen
@@ -417,7 +432,7 @@ mit Wirkung seit 1. Jan. 1997 (AS 1996 3393).
 531.215.41
 Art. 9
 
-Wirtschaftliche Verteidigung
+Wirtschaftliche Landesversorgung
 
 Schlussbestimmungen
 
