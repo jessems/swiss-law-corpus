@@ -4,8 +4,8 @@ sr: "0.632.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686"
 title: "Internationales Übereinkommen vom 14. Juni 1983 über das Harmonisierte System zur Bezeichnung und Codierung der Waren (mit Anhang)"
 lang: "de"
-version: "2016-01-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686/20160127/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2686_2686_2686-20160127-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2686_2686_2686-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 10. Juni 19862
 Schweizerische Ratifikationsurkunde hinterlegt am 22. September 1987
 In Kraft getreten für die Schweiz am 1. Januar 1988
 
-(Stand am 27. Januar 2016)
+(Stand am 1. Januar 2017)
 
 Präambel
 Die Vertragsparteien dieses unter den Auspizien des Rates für die Zusammenarbeit
@@ -47,8 +47,7 @@ Waren aufgenommen zu werden,
 
 AS 1987 2686; BBl 1985 III 357
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der französischen
-Ausgabe dieser Sammlung.
+Übersetzung des französischen Originaltexts.
 2
 AS 1987 2685
 3
@@ -166,19 +165,20 @@ des Harmonisierten Systems oder, im freien Ermessen der Vertragspartei,
 gemäss weitergehender Gliederung, sofern diese Bekanntgabe nicht wegen
 aussergewöhnlicher Gründe ausgeschlossen ist, wie die Wahrung von Geschäftsgeheimnissen oder die nationale Sicherheit.
 
+c)
+
+Keine Bestimmung dieses Artikels verpflichtet eine Vertragspartei, die Unternummern des Harmonisierten Systems in ihrer Tarifnomenklatur zu verwenden, sofern sie den vorstehend unter a) 1), a) 2) und a) 3) aufgeführten
+
 SR 0.631.121.2
 
 3
 
 0.632.11
-c)
 
 Zolltarife
 
-Keine Bestimmung dieses Artikels verpflichtet eine Vertragspartei, die Unternummern des Harmonisierten Systems in ihrer Tarifnomenklatur zu verwenden, sofern sie den vorstehend unter a) 1), a) 2) und a) 3) aufgeführten
 Verpflichtungen in einer kombinierten Tarif- und Statistiknomenklatur
 nachkommt.
-
 2. Bei Erfüllung der in Absatz 1 Buchstabe a) dieses Artikels genannten Verpflichtungen kann jede Vertragspartei die Textanpassungen vornehmen, die unerlässlich
 sind, um dem Harmonisierten System im Hinblick auf die nationale Gesetzgebung
 Rechtskraft zu geben.
@@ -203,6 +203,9 @@ sechste Ziffer oder die fünfte und sechste Ziffer des nicht angewendeten Teils 
 Codes des Harmonisierten Systems entweder durch «0» oder durch «00» zu ersetzen.
 4. Jedes Entwicklungsland, das sich in Übereinstimmung mit den Bestimmungen
 dieses Artikels für eine teilweise Anwendung des Harmonisierten Systems entscheidet, notifiziert dem Generalsekretär, sobald es Vertragspartei wird, die Unternummern, die es beim Inkrafttreten dieses Übereinkommens für sein Land nicht anwenden wird, und notifiziert ihm auch die Unternummern, die es später anwendet.
+5. Jedes Entwicklungsland, das sich in Übereinstimmung mit den Bestimmungen
+dieses Artikels für eine teilweise Anwendung des Harmonisierten Systems entscheidet, kann, sobald es Vertragspartei wird, dem Generalsekretär notifizieren, dass es
+sich förmlich verpflichtet, innerhalb von drei Jahren nach Inkrafttreten dieses Über-
 
 4
 
@@ -211,9 +214,7 @@ Internationales Übereink.
 
 0.632.11
 
-5. Jedes Entwicklungsland, das sich in Übereinstimmung mit den Bestimmungen
-dieses Artikels für eine teilweise Anwendung des Harmonisierten Systems entscheidet, kann, sobald es Vertragspartei wird, dem Generalsekretär notifizieren, dass es
-sich förmlich verpflichtet, innerhalb von drei Jahren nach Inkrafttreten dieses Übereinkommens für sein Land das vollständige sechsstellige Harmonisierte System
+einkommens für sein Land das vollständige sechsstellige Harmonisierte System
 anzuwenden.
 6. Jedes Entwicklungsland, das Vertragspartei ist und das in Übereinstimmung mit
 den Bestimmungen dieses Artikels das Harmonisierte System teilweise anwendet, ist
@@ -248,6 +249,9 @@ einen oder mehrere Vizepräsidenten.
 6. Er stellt seine Geschäftsordnung durch einen mit Zweidrittelsmehrheit der seinen
 Mitgliedern zustehenden Stimmen gefassten Beschluss auf. Diese Geschäftsordnung
 bedarf der Genehmigung durch den Rat.
+7. Er lädt, sofern er dies für nützlich erachtet, zwischenstaatliche und andere internationale Organisationen ein, als Beobachter an seinen Arbeiten teilzunehmen.
+8. Er setzt bei Bedarf, unter Berücksichtigung insbesondere der Bestimmungen des
+Artikels 7 Absatz 1 Buchstabe a), Unterausschüsse oder Arbeitsgruppen ein und
 
 5
 
@@ -255,9 +259,6 @@ bedarf der Genehmigung durch den Rat.
 
 Zolltarife
 
-7. Er lädt, sofern er dies für nützlich erachtet, zwischenstaatliche und andere internationale Organisationen ein, als Beobachter an seinen Arbeiten teilzunehmen.
-8. Er setzt bei Bedarf, unter Berücksichtigung insbesondere der Bestimmungen des
-Artikels 7 Absatz 1 Buchstabe a), Unterausschüsse oder Arbeitsgruppen ein und
 bestimmt die Zusammensetzung, die Stimmverteilung und die Geschäftsordnung
 dieser Organe.
 Art. 7
@@ -313,7 +314,10 @@ Aufgaben des Rates
 Vorschläge zur Änderung dieses Übereinkommens und empfiehlt sie den Vertragsparteien gemäss dem Verfahren des Artikels 16, falls nicht ein Mitgliedstaat des
 Rates, der Vertragspartei dieses Übereinkommens ist, beantragt, dass alle oder ein
 Teil der betreffenden Vorschläge zur erneuten Prüfung an den Ausschuss zurückgewiesen werden.
-
+2. Die Erläuterungen, die Einreihungsavise, die sonstigen Stellungnahmen über die
+Auslegung des Harmonisierten Systems und die Empfehlungen zur Gewährleistung
+einer einheitlichen Auslegung und Anwendung des Harmonisierten Systems, die
+gemäss Artikel 7 Absatz 1 im Verlauf einer Sitzung des Ausschusses für das Harmonisierte System ausgearbeitet worden sind, gelten als vom Rat genehmigt, wenn
 6
 
 Harmonisiertes System zur Bezeichnung und Codierung der Waren.
@@ -321,10 +325,6 @@ Internationales Übereink.
 
 0.632.11
 
-2. Die Erläuterungen, die Einreihungsavise, die sonstigen Stellungnahmen über die
-Auslegung des Harmonisierten Systems und die Empfehlungen zur Gewährleistung
-einer einheitlichen Auslegung und Anwendung des Harmonisierten Systems, die
-gemäss Artikel 7 Absatz 1 im Verlauf einer Sitzung des Ausschusses für das Harmonisierte System ausgearbeitet worden sind, gelten als vom Rat genehmigt, wenn
 vor Ende des zweiten Monats, der demjenigen folgt, in dem diese Sitzung geschlossen wurde, keine Vertragspartei dieses Übereinkommens dem Generalsekretär
 notifiziert hat, dass sie beantragt, die Frage sei dem Rat zu unterbreiten.
 3. Wenn eine Frage gemäss den Bestimmungen des Absatzes 2 dieses Artikels dem
@@ -371,19 +371,21 @@ c)
 alle anderen Staaten, an welche der Generalsekretär nach den Weisungen des
 Rates zu diesem Zweck eine Einladung richtet.
 
-7
-
-0.632.11
 Art. 12
-
-Zolltarife
 
 Verfahren, um Vertragspartei zu werden
 
-1. Jeder Staat oder jede Zoll- oder Wirtschaftsunion, welcher oder welche die Voraussetzungen erfüllt, kann Vertragspartei zu diesem Übereinkommen werden:
+1. Jeder Staat oder jede Zoll- oder Wirtschaftsunion, welcher oder welche die
+Voraussetzungen erfüllt, kann Vertragspartei zu diesem Übereinkommen werden:
 a)
 
 durch Unterzeichnung ohne Ratifikationsvorbehalt;
+
+7
+
+0.632.11
+
+Zolltarife
 
 b)
 
@@ -423,6 +425,10 @@ Anwendung durch abhängige Gebiete
 erstreckt, für deren internationale Beziehungen er verantwortlich ist. Diese Notifikation wird am 1. Januar wirksam, der innerhalb einer Frist von mindestens zwölf
 Monaten und höchstens vierundzwanzig Monaten auf das Datum folgt, an welchem
 der Generalsekretär sie erhält, sofern nicht ein früheres Datum darin bezeichnet
+ist. Dieses Übereinkommen kann jedoch auf diese Gebiete nicht angewendet werden, bevor es für den betreffenden Staat in Kraft getreten ist.
+2. Dieses Übereinkommen findet auf das bezeichnete Gebiet keine Anwendung
+mehr ab dem Datum, an welchem die internationalen Beziehungen dieses Gebietes
+nicht mehr unter die Verantwortlichkeit der Vertragspartei gestellt sind oder an
 
 5
 
@@ -436,10 +442,6 @@ Internationales Übereink.
 
 0.632.11
 
-ist. Dieses Übereinkommen kann jedoch auf diese Gebiete nicht angewendet werden, bevor es für den betreffenden Staat in Kraft getreten ist.
-2. Dieses Übereinkommen findet auf das bezeichnete Gebiet keine Anwendung
-mehr ab dem Datum, an welchem die internationalen Beziehungen dieses Gebietes
-nicht mehr unter die Verantwortlichkeit der Vertragspartei gestellt sind oder an
 jedem früheren Datum, das dem Generalsekretär nach den in Artikel 15 vorgesehenen Bedingungen notifiziert wurde.
 Art. 15
 
@@ -480,13 +482,6 @@ dieses Übereinkommen ohne Ratifikationsvorbehalt unterzeichnet, es ratifiziert 
 ihm beitritt, gelten die Änderungen als angenommen, die am Datum, an dem dieser
 Staat oder diese Union Vertragspartei geworden ist, in Kraft getreten sind oder nach
 den Bestimmungen des Absatzes 3 dieses Artikels angenommen worden sind.
-
-9
-
-0.632.11
-
-Zolltarife
-
 Art. 17
 
 Rechte der Vertragsparteien in Bezug auf das Harmonisierte System
@@ -496,13 +491,17 @@ a)
 
 in Bezug auf alle Teile des Harmonisierten Systems, die sie gemäss den
 Bestimmungen dieses Übereinkommens anwendet; oder
+9
+
+0.632.11
+
+Zolltarife
 
 b)
 
 in Bezug auf alle Teile des Harmonisierten Systems, die sie gemäss den
 Bestimmungen dieses Übereinkommens bis zum Datum anwenden muss, an
-dem dieses Übereinkommen für sie gemäss den Bestimmungen des Artikels
-13 in Kraft tritt; oder
+dem dieses Übereinkommen für sie gemäss den Bestimmungen des Artikels 13 in Kraft tritt; oder
 
 c)
 
@@ -563,6 +562,8 @@ Registrierung bei den Vereinten Nationen
 
 Dieses Übereinkommen wird gemäss Artikel 102 der Charta der Vereinten Nationen6 auf Antrag des Generalsekretärs des Rates beim Sekretariat der Vereinten
 Nationen registriert.
+Zu Urkund dessen haben die dazu ordnungsgemäss bevollmächtigten Unterzeichner
+dieses Übereinkommen unterzeichnet.
 
 6
 
@@ -575,12 +576,9 @@ Internationales Übereink.
 
 0.632.11
 
-Zu Urkund dessen haben die dazu ordnungsgemäss bevollmächtigten Unterzeichner
-dieses Übereinkommen unterzeichnet.
 Geschehen zu Brüssel am 14. Juni 1983 in englischer und französischer Sprache,
 wobei beide Texte gleichermassen rechtsverbindlich sind, in einem einzigen
-Exemplar, das beim Generalsekretär des Rates hinterlegt wird, der allen in Artikel
-11 genannten Staaten und Zoll- oder Wirtschaftsunionen beglaubigte Abschriften
+Exemplar, das beim Generalsekretär des Rates hinterlegt wird, der allen in Artikel 11 genannten Staaten und Zoll- oder Wirtschaftsunionen beglaubigte Abschriften
 übermittelt.
 (Es folgen die Unterschriften)
 
@@ -590,18 +588,47 @@ Exemplar, das beim Generalsekretär des Rates hinterlegt wird, der allen in Arti
 
 Zolltarife
 
-Anhang
+Anhang7
 (Art. 2)
 
-Nomenklatur des Harmonisierten Systems7
+Nomenklatur des Harmonisierten Systems
+Änderungen des Anhangs wurden vom Generalsekretär der Weltzollorganisation
+(WZO) in Brüssel wie folgt notifiziert:
+19. Juli 1989
+
+Inkraftsetzung 1.1.1992
+
+15. Juli 1993
+
+Inkraftsetzung 1.1.1996
+
+01. Juli 1999
+
+Inkraftsetzung 1.1.2002
+
+12. Juli 2004
+
+Inkraftsetzung 1.1.2007
+
+08. Juli 2009
+
+Inkraftsetzung 1.1.2012
+
+03. Juli 2014
+
+Inkraftsetzung 1.1.2017
+
+22. Juni 2015
+
+Inkraftsetzung 1.1.2018 (Die Vertragsparteien werden aufgefordert, die Änderungen per 1.1.2017 umzusetzen)
 
 7
 
 12
 
-Der Text des Anhangs ist im Schweizerischen Zolltarif (SR 632.10 Anhang) enthalten,
-welcher aber in der SR nicht mehr veröffentlicht wird. Separatabzüge können bei der
-Eidgenössischen Zollverwaltung, 3003 Bern, bezogen werden.
+Dieser Anhang wird in der AS nicht publiziert (AS 2016 3861). Der Text ist im Anhang
+zum Zolltarifgesetz vom 9. Okt. 1986 (SR 632.10), Generaltarif, enthalten (siehe
+www.ezv.admin). Er wird ebenfalls in den gestützt auf Art. 15 Abs. 2 des Zolltarifgesetzes vom 9. Okt. 1986 herausgegebenen Zolltarif übernommen (siehe www.tares.ch).
 
 0.632.11
 
@@ -654,6 +681,7 @@ Ecuador
 Eritrea
 Estland
 Europäische Union
+Fidschi
 
 27. Mai
 1999 B
@@ -716,6 +744,7 @@ Europäische Union
 26. Mai
 1993 B
 22. September 1987
+23. Dezember 1997 B
 
 1. Januar
 2000
@@ -788,6 +817,8 @@ Europäische Union
 1995
 1. Januar
 1988
+1. Januar
+1998
 
 8
 
@@ -809,7 +840,6 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
-Fidschi
 Finnland
 Frankreich
 Französisch Polynesien
@@ -852,8 +882,8 @@ Kuba
 Kuwait
 Lesotho
 Lettland
+Libanon
 
-23. Dezember 1997 B
 22. September 1987
 22. September 1987
 20. April
@@ -924,9 +954,9 @@ Lettland
 12. Dezember 1985 U
 4. Januar
 1996 B
+3. Mai
+1996 B
 
-1. Januar
-1998
 1. Januar
 1988
 1. Januar
@@ -1009,6 +1039,8 @@ Lettland
 1988
 1. Januar
 1998
+3. Mai
+1996
 
 14
 
@@ -1026,7 +1058,6 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
-Libanon
 Liberia
 Libyen
 Litauen
@@ -1068,9 +1099,8 @@ Rumänien
 Russland
 Sambia
 São Tomé und Príncipe
+Saudi-Arabien
 
-3. Mai
-1996 B
 26. Juni
 2010
 17. Mai
@@ -1138,8 +1168,9 @@ São Tomé und Príncipe
 22. Dezember 1986 U
 2. Juli
 2013 B
+10. März
+1988
 
-3. Mai
 1. Januar
 1. Januar
 1. Januar
@@ -1181,8 +1212,8 @@ São Tomé und Príncipe
 1. Januar
 1. Januar
 1. Januar
+1. Januar
 
-1996
 2012
 1995
 1995
@@ -1224,6 +1255,7 @@ São Tomé und Príncipe
 1997
 1988
 2015
+1990
 15
 
 0.632.11
@@ -1239,7 +1271,6 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
-Saudi-Arabien
 Schweden
 Schweiz
 Senegal
@@ -1279,8 +1310,6 @@ Vietnam
 Zentralafrikanische Republik
 Zypern
 
-10. März
-1988
 22. September 1987
 22. September 1987
 21. September 1989 B
@@ -1338,8 +1367,6 @@ Zypern
 21. März
 1994 B
 
-1. Januar
-1990
 1. Januar
 1988
 1. Januar
