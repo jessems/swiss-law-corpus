@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "575.1"
 title: "Tourismusgesetz"
 lang: "de"
-version: "1996-04-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/575.1/versions/269/show_as_json"
+version: "2017-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/575.1/versions/2161/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16255"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Tourismusgesetz
 
-vom 26.11.1995 (Stand 01.04.1996)
+vom 26.11.1995 (Stand 01.01.2017)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -158,7 +158,7 @@ als Gesetz:[^2]
 - d) Bezug;
 - e) Verwendung.
 
-<sup>2</sup> Das Reglement bedarf der Genehmigung des zuständigen Departementes.[^5]
+<sup>2</sup> …\*
 
 ###### Art. 18 Übertragung von Aufgaben
 
@@ -198,11 +198,11 @@ als Gesetz:[^2]
 
 ###### Art. 24 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Fremdenverkehrsgesetz vom 25. April 1971[^6] wird aufgehoben.
+<sup>1</sup> Das Fremdenverkehrsgesetz vom 25. April 1971[^5] wird aufgehoben.
 
 ###### Art. 25 Übergangsbestimmungen a) Fremdenverkehrsfond
 
-<sup>1</sup> Die Mittel des Fremdenverkehrsfondes[^7] werden der Tourismusrechnung gutgeschrieben.
+<sup>1</sup> Die Mittel des Fremdenverkehrsfondes[^6] werden der Tourismusrechnung gutgeschrieben.
 
 <sup>2</sup> Der Grosse Rat kann über die Belastung der Tourismusrechnung für die Unterstützung touristischer Ausbauten beschliessen.
 
@@ -212,7 +212,7 @@ als Gesetz:[^2]
 
 ###### Art. 27 c) Rückforderung von Staatsbeiträgen
 
-<sup>1</sup> Staatsbeiträge an den Bau von Anlagen und Einrichtungen für Sport und Erholung, die gestützt auf das Fremdenverkehrsgesetz vom 25. April 1971[^8] ausbezahlt worden sind, werden bis zehn Jahre seit Vollzugsbeginn dieses Gesetzes zurückgefordert, wenn:
+<sup>1</sup> Staatsbeiträge an den Bau von Anlagen und Einrichtungen für Sport und Erholung, die gestützt auf das Fremdenverkehrsgesetz vom 25. April 1971[^7] ausbezahlt worden sind, werden bis zehn Jahre seit Vollzugsbeginn dieses Gesetzes zurückgefordert, wenn:
 
 - a) Beitragsbedingungen nicht erfüllt oder Auflagen nicht eingehalten werden;
 - b) der Unterhalt vernachlässigt wird;
@@ -222,19 +222,11 @@ als Gesetz:[^2]
 
 ###### Art. 28 Rechtsgültigkeit
 
-<sup>1</sup> Dieses Gesetz wird mit dem Gastwirtschaftsgesetz[^9] rechtsgültig.[^10]
+<sup>1</sup> Dieses Gesetz wird mit dem Gastwirtschaftsgesetz[^8] rechtsgültig.[^9]
 
 ###### Art. 29 Vollzugsbeginn
 
-<sup>1</sup> Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.[^11]
-
-Landammann und Regierung des Kantons St.Gallen
-
-erklären:[^12]
-
-Das Tourismusgesetz wurde am 26. November 1995 rechtsgültig[^13], nachdem innerhalb der Referendumsfrist vom 22. Mai 1995 bis 21. Juni 1995 kein Begehren um Anordnung einer Volksabstimmung gestellt worden und das Gastwirtschaftsgesetz in der Volksabstimmung vom 26. November 1995 angenommen und rechtsgültig geworden ist.[^14]
-
-Das Gesetz wird ab 1. April 1996 angewendet.
+<sup>1</sup> Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.[^10]
 
 nGS 31–15
 
@@ -243,24 +235,22 @@ nGS 31–15
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 31–15 | 26.11.1995 | 01.04.1996 |
+| Art. 17, Abs. 2 | aufgehoben | 2016-094 | 28.06.2016 | 01.01.2017 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 26.11.1995 | 01.04.1996 | Erlass | Grunderlass | 31–15 |
+| 28.06.2016 | 01.01.2017 | Art. 17, Abs. 2 | aufgehoben | 2016-094 |
 
 [^1]: ABl 1994, 2476.
 [^2]: Vom Grossen Rat erlassen am 11. Mai 1995; nach unbenützter Referendumsfrist und nach der Annahme des Gastwirtschaftsgesetzes (sGS 553.1) in der Volksabstimmung rechtsgültig geworden am 26. November 1995; in Vollzug ab 1. April 1996.
 [^3]: Siehe Art. 51StVG, sGS 140.1.
 [^4]: Volkswirtschaftsdepartement, Art. 21 lit. d GeschR, sGS 141.3.
-[^5]: Volkswirtschaftsdepartement, Art. 21 lit. d GeschR, sGS 141.3.
-[^6]: nGS 13–70 (sGS 575.1).
-[^7]: Art. 10 des Fremdenverkehrsgesetzes, nGS 13–70 (sGS 575.1).
-[^8]: nGS 13–70 (sGS 575.1).
-[^9]: nGS 31–14 (sGS 553.1).
-[^10]: 26. November 1995.
-[^11]: 1. April 1996.
-[^12]: ABl 1996, 12.
-[^13]: Vgl. Art. 28 dieses G.
-[^14]: Referendumsvorlage siehe ABl 1995, 1260.
+[^5]: nGS 13–70 (sGS 575.1).
+[^6]: Art. 10 des Fremdenverkehrsgesetzes, nGS 13–70 (sGS 575.1).
+[^7]: nGS 13–70 (sGS 575.1).
+[^8]: nGS 31–14 (sGS 553.1).
+[^9]: 26. November 1995.
+[^10]: 1. April 1996.
