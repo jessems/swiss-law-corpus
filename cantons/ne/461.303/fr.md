@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "461.303"
 title: "Décret concernant la protection des sites naturels du canton"
 lang: "fr"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/59843/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/59844/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11327"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant la protection des sites naturels du canton
 
 Etat au
 er
-1 juillet 2014
+1 janvier 2017
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi sur les constructions, du 12 février 19571);
@@ -98,19 +98,18 @@ zones
 2
 
 Elles sont destinées à la construction des bâtiments (résidences secondaires
-ou logement de vacances) dont la hauteur ne dépasse pas 7,50 mètres au
-faîte.
+ou logement de vacances) dont la hauteur totale ne dépasse pas 7,50 mètres.
 3
 
-Des zones à vocation touristique, dans lesquelles la hauteur des bâtiments
-peut dépasser 7,50 mètres, peuvent être définies conformément à l'article 13,
-alinéa 2, du décret sur la conception directrice cantonale de l'aménagement du
-territoire, du 24 juin 19867).
+Des zones à vocation touristique, dans lesquelles la hauteur totale des
+bâtiments peut dépasser 7,50 mètres, peuvent être définies conformément à la
+conception directrice cantonale de l'aménagement du territoire, au projet de
+territoire ainsi qu'au plan directeur cantonal de l'aménagement du territoire.
 4
 
 Les constructions nécessaires aux exploitations agricoles peuvent être
 autorisées.
-b) Réglementation Art. 48)
+b) Réglementation Art. 47)
 
 1
 
@@ -127,33 +126,32 @@ développement souhaité d'une zone.
 Il peut également imposer l'élaboration de plans de quartier.
 
 c) Principe
-Art. 59)
-d'aménagement
+Art. 58) Les principes suivants servent de base à l'aménagement des zones
+d'aménagement de constructions basses:
 
-Les principes suivants servent de base à l'aménagement des zones
-de constructions basses:
 a) respect de la nature et du paysage;
 b) intégration des constructions aux sites naturels;
 c) hauteur limitée des constructions.
+d) Mesure
+d’utilisation du
+sol
 
-d) Degré
-d'utilisation des
-terrains
-
-Art. 5a10) 1Le degré d'utilisation des terrains est défini par la densité, l'indice
-d'utilisation et le taux d'occupation du sol.
+Art. 5a9) 1La mesure d'utilisation du sol est définie par l'indice de masse,
+l'indice brut d'utilisation du sol et l'indice d'occupation du sol.
 2
 
-Le taux d'occupation du sol varie entre 5 et 20%.
+L'indice d'occupation du sol varie entre 5 et 20%.
 
 e) Regroupement
 des
 constructions
 
-Art. 5b11) 1Les plans et règlements d'aménagement communaux peuvent
-prescrire le regroupement des constructions pour autant que la densité, l'indice
-d'utilisation et le taux d'occupation du sol soient respectés en considérant
-l'ensemble de la zone ou une partie définie de sa surface.
+1
+
+Art. 5b10) Les plans et règlements d'aménagement communaux peuvent
+prescrire le regroupement des constructions pour autant que l'indice de masse,
+l'indice brut d'utilisation du sol et l'indice d'occupation du sol soient respectés
+en considérant l'ensemble de la zone ou une partie définie de sa surface.
 2
 
 Dans ce cas, l'interdiction de construire frappant tout ou partie d'une parcelle
@@ -166,20 +164,23 @@ les surfaces inconstructibles.
 
 6)
 
-Teneur selon L du 27 juin 1988 (RLN XIII 449) et L acceptée en votation populaire du 18 mai
+Teneur selon L du 27 juin 1988 (RLN XIII 449), L acceptée en votation populaire du 18 mai
 2014 (approbation du contre-projet à l'initiative constitutionnelle populaire cantonale "Avenir
 des crêtes: au peuple de décider!"); promulguée le 2 juillet 2014 (FO 2014 N° 27) avec effet
-au 1er juillet 2014
+er
+au 1er juillet 2014 et L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 janvier 2017
 7)
-RSN 701.01
+Teneur selon L du 27 juin 1988 (RLN XIII 449)
 8)
 Teneur selon L du 27 juin 1988 (RLN XIII 449)
 9)
-Teneur selon L du 27 juin 1988 (RLN XIII 449)
+Teneur selon L du 27 juin 1988 (RLN XIII 449) et L du 6 novembre 2012 (FO 2012 N° 46)
+er
+avec effet au 1 janvier 2017
 10)
-Teneur selon L du 27 juin 1988 (RLN XIII 449)
-11)
-Teneur selon L du 27 juin 1988 (RLN XIII 449)
+Teneur selon L du 27 juin 1988 (RLN XIII 449) et L du 6 novembre 2012 (FO 2012 N° 46)
+er
+avec effet au 1 janvier 2017
 
 2
 
@@ -190,7 +191,7 @@ Un permis de construire ne peut être délivré qu'après l'inscription de cette
 mention.
 f) Equipement
 
-Art. 5c12) 1Les communes équipent en temps utile les zones de constructions
+Art. 5c11) 1Les communes équipent en temps utile les zones de constructions
 basses, conformément aux articles 109 et suivants de la loi cantonale sur
 l'aménagement du territoire.
 2
@@ -202,13 +203,13 @@ propriétaires.
 
 La desserte et le parcage des véhicules sont réalisés de façon à préserver les
 sites.
-Art. 613)
+Art. 612)
 4. Secteurs et
 zones de sites
 éoliens
 a) Définition
 
-Art. 6a14) 1Les sites retenus par le plan directeur cantonal pour l'implantation
+Art. 6a13) 1Les sites retenus par le plan directeur cantonal pour l'implantation
 d'éoliennes définissent les limites territoriales dans lesquelles des zones de
 parcs éoliens peuvent être délimitées par le Conseil d'Etat.
 2
@@ -221,12 +222,12 @@ forêts.
 Elles sont destinées à la construction d'éoliennes tout en laissant subsister les
 activités propres à la zone de crêtes et de forêts, comme l'agriculture, le
 tourisme, la détente, le sport et les loisirs.
-Art. 715)
+Art. 714)
 b)
 
 Réglementation
 
-Art. 7a16) 1Les périmètres et les règlementations des zones de parcs éoliens
+Art. 7a15) 1Les périmètres et les règlementations des zones de parcs éoliens
 font l'objet de plans d'affectation cantonaux qui répondent aux objectifs et aux
 principes du plan directeur cantonal.
 2
@@ -239,37 +240,36 @@ d'éoliennes par site est limité, comme suit:
 3. La Joux-du-Plâne, 4 éoliennes;
 4. La Montagne-de-Buttes, 20 éoliennes;
 5. Le Mont-de-Boveresse, 18 éoliennes
-
-12)
-
-er
-
-Teneur selon L du 2 octobre 1991 (RSN 701.0) avec effet au 1 avril 1992
-Abrogé par L du 6 février 1996 (RSN 921.1)
-14)
-Introduit par L acceptée en votation populaire du 18 mai 2014 (approbation du contre-projet à
-l'initiative constitutionnelle populaire cantonale "Avenir des crêtes: au peuple de décider!");
-promulguée le 2 juillet 2014 (FO 2014 N° 27) avec effet au 1er juillet 2014
-15)
-er
-Abrogé par L du 2 octobre 1991 (RSN 701.0) avec effet au 1 avril 1992
-16)
-Introduit par L acceptée en votation populaire du 18 mai 2014 (approbation du contre-projet à
-l'initiative constitutionnelle populaire cantonale "Avenir des crêtes: au peuple de décider!");
-promulguée le 2 juillet 2014 (FO 2014 N° 27) avec effet au 1er juillet 2014
-13)
-
-3
-
-461.303
 c)
 
 Contribution
 de plus-value
 
-Art. 7b17) 1L'augmentation de valeur d'un bien-fonds consécutive à son
+Art. 7b16) 1L'augmentation de valeur d'un bien-fonds consécutive à son
 affectation à la zone de parcs éoliens est réputée avantage majeur constituant
 une plus-value, au sens des articles 33 et suivants LCAT.
+11)
+
+er
+
+Teneur selon L du 2 octobre 1991 (RSN 701.0) avec effet au 1 avril 1992
+Abrogé par L du 6 février 1996 (RSN 921.1)
+13)
+Introduit par L acceptée en votation populaire du 18 mai 2014 (approbation du contre-projet à
+l'initiative constitutionnelle populaire cantonale "Avenir des crêtes: au peuple de décider!");
+promulguée le 2 juillet 2014 (FO 2014 N° 27) avec effet au 1er juillet 2014
+14)
+er
+Abrogé par L du 2 octobre 1991 (RSN 701.0) avec effet au 1 avril 1992
+15)
+Introduit par L acceptée en votation populaire du 18 mai 2014 (approbation du contre-projet à
+l'initiative constitutionnelle populaire cantonale "Avenir des crêtes: au peuple de décider!");
+promulguée le 2 juillet 2014 (FO 2014 N° 27) avec effet au 1er juillet 2014
+12)
+
+3
+
+461.303
 2
 
 Cette plus-value est déterminée en fonction des avantages économiques
@@ -293,7 +293,7 @@ Au surplus, les articles 33 et suivants LCAT sont applicables.
 
 5. Autres règles
 
-Art. 818) 1Le présent décret n'a pour effet de restreindre ni l'application de la
+Art. 817) 1Le présent décret n'a pour effet de restreindre ni l'application de la
 législation relative à l'exploitation des mines et des carrières, ni l'édification de
 bâtiments servant à des fins d'utilité publique.
 2
@@ -306,7 +306,7 @@ modification du
 périmètre des
 zones
 
-Art. 919) 1La procédure prévue pour l'adoption et la modification des plans
+Art. 918) 1La procédure prévue pour l'adoption et la modification des plans
 d'affectation cantonaux aux articles 25 à 30 LCAT est applicable à l'adoption et
 à la modification du périmètre des zones.
 2
@@ -323,18 +323,23 @@ basses à moins de 370 km2 et la surface totale des zones de vignes et de
 grèves à moins de 3,5 km2;
 c) étendre la surface totale des zones de constructions basses à plus de
 4 km2;
+d) augmenter la surface ou le nombre de sites éoliens ainsi que le nombre
+total d’éoliennes.
+3
 
-17)
+Il consulte les communes concernées conformément à l'article 25, alinéa 1,
+LCAT.
+16)
 
 Introduit par L acceptée en votation populaire du 18 mai 2014 (approbation du contre-projet à
 l'initiative constitutionnelle populaire cantonale "Avenir des crêtes: au peuple de décider!");
 promulguée le 2 juillet 2014 (FO 2014 N° 27) avec effet au 1er juillet 2014
-18)
+17)
 Teneur selon L du 27 juin 1988 (RLN XIII 449) et L acceptée en votation populaire du 18 mai
 2014 (approbation du contre-projet à l'initiative constitutionnelle populaire cantonale "Avenir
 des crêtes: au peuple de décider!"); promulguée le 2 juillet 2014 (FO 2014 N° 27) avec effet
 au 1er juillet 2014
-19)
+18)
 o
 Teneur selon L du 12 novembre 1996 (FO 1996 N 87) et L acceptée en votation populaire
 du 18 mai 2014 (approbation du contre-projet à l'initiative constitutionnelle populaire
@@ -344,16 +349,10 @@ N° 27) avec effet au 1er juillet 2014
 4
 
 461.303
-d) augmenter la surface ou le nombre de sites éoliens ainsi que le nombre
-total d’éoliennes.
-3
-
-Il consulte les communes concernées conformément à l'article 25, alinéa 1,
-LCAT.
-Art. 10 20)
-Art. 11 21)
-Art. 11a 22)
-7. Dispositions lé- Art. 1223)
+Art. 10 19)
+Art. 11 20)
+Art. 11a 21)
+7. Dispositions lé- Art. 1222)
 gales abrogées, abrogé.
 complétées ou
 modifiées:
@@ -361,21 +360,20 @@ a) Loi sur les
 constructions
 b) Code pénal
 
-L'article 2 de la loi sur les constructions, du 12 février 195724), est
+L'article 2 de la loi sur les constructions, du 12 février 195723), est
 
-Art. 13 Le code pénal neuchâtelois25) est complété par un article 16a de la
+Art. 13 Le code pénal neuchâtelois24) est complété par un article 16a de la
 teneur suivante:
-Art. 16a26)
+Art. 16a25)
 
 c) Code rural
 
-Art. 14 L'article 269 du code rural27) est abrogé est remplacé par la
+Art. 14 L'article 269 du code rural26) est abrogé est remplacé par la
 disposition suivante:
-Art. 26928)
+Art. 26927)
 Décret promulgué par le Conseil d'Etat le 1er avril 1966, avec effet immédiat.
 
-Dispositions transitoires et finales à la modification du 27 juin
-198829)
+Dispositions transitoires et finales à la modification du 27 juin 198828)
 1. 1Les zones de constructions basses doivent être adaptées à la législation
 sur l'aménagement du territoire dans un délai de cinq ans dès l'entrée en
 vigueur de la présente modification du décret concernant la protection des
@@ -385,36 +383,80 @@ sites naturels du canton, du 14 février 1966.
 Dans l'intervalle, elles constituent des zones réservées au sens de l'article
 41 LCAT.
 2. L'article 16, alinéa 2, de la loi cantonale sur l'aménagement du territoire, du
-24 juin 198630), est abrogé.
+24 juin 198629), est abrogé.
 
-20)
+Disposition transitoire à la modification du 6 novembre 201230)
+Les articles 3, alinéas 2 et 3, 5a, alinéas 1 et 2, et 5b, alinéa 1, du décret
+concernant les sites naturels du canton, du 14 février 1966 reproduits cidessous dans leur teneur du (jour précédant la date d'entrée en vigueur de la
+19)
 
 o
 
 Abrogé par L du 12 novembre 1996 (FO 1996 N 87)
+o
+Abrogé par L du 12 novembre 1996 (FO 1996 N 87)
+21)
 o
 Abrogé par L du 12 novembre 1996 (FO 1996 N 87)
 22)
-o
-Abrogé par L du 12 novembre 1996 (FO 1996 N 87)
-23)
 Teneur selon L acceptée en votation populaire du 18 mai 2014 (approbation du contre-projet
 à l'initiative constitutionnelle populaire cantonale "Avenir des crêtes: au peuple de décider!");
 promulguée le 2 juillet 2014 (FO 2014 N° 27) avec effet au 1er juillet 2014
-24)
+23)
 RLN II 638
-25)
+24)
 RSN 312.0
+25)
+Texte inséré dans ledit code
 26)
-Texte inséré dans ledit code
-27)
 RLN I 87
-28)
+27)
 Texte inséré dans ledit code
-29)
+28)
 Teneur selon L du 27 juin 1988 (RLN XIII 449)
-30)
+29)
 RSN 701.0
-21)
+30)
+FO 2012 N° 46
+20)
 
 5
+
+461.303
+loi adaptant la législation cantonale à l'accord intercantonal harmonisant la
+terminologie dans le domaine des constructions (AIHC)) restent applicables
+jusqu'à l'entrée en vigueur de l'adaptation des plans d'affectation communaux.
+Art. 3
+2
+
+Elles sont destinées à la construction des bâtiments (résidences
+secondaires ou logement de vacances) dont la hauteur ne dépasse pas
+7,50 mètres au faîte.
+3
+
+Des zones à vocation touristique, dans lesquelles la hauteur des
+bâtiments peut dépasser 7,50 mètres, peuvent être définies
+conformément à l'article 13, alinéa 2, du décret sur la conception
+directrice cantonale de l'aménagement du territoire, du 24 juin 1986.
+Art. 5a
+1
+
+Le degré d'utilisation des terrains est défini par la densité, l'indice
+d'utilisation et le taux d'occupation du sol.
+2
+
+Le taux d'occupation du sol varie entre 5 et 20%.
+
+Art. 5b
+1
+
+Les plans et règlements d'aménagement communaux peuvent prescrire
+le regroupement des constructions pour autant que la densité, l'indice
+d'utilisation et le taux d'occupation du sol soient respectés en considérant
+l'ensemble de la zone ou une partie définie de sa surface.
+
+Annexe: un plan
+Ce plan est consultable sur le site Internet de l'Etat exclusivement en
+version PDF.
+
+6
