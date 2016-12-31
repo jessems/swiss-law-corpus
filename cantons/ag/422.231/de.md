@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.231"
 title: "Verordnung über die Berufsfachschule Gesundheit und Soziales Brugg und die Höhere Fachschule Gesundheit und Soziales Aarau"
 lang: "de"
-version: "2015-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/422.231/versions/1998/show_as_json"
+version: "2017-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/422.231/versions/2344/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1331"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Berufsfachschule Gesundheit und Soziales Brugg und die H
 
 (V BFGS und HFGS)
 
-Vom 07.11.2007 (Stand 01.01.2015)
+Vom 07.11.2007 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -169,9 +169,11 @@ beschliesst:
 - c) welche finanziellen Leistungen der Betrieb der Schule erbringen muss,
 - d) wie der Lernbereich Training und Transfer, der integraler Bestandteil der Lernbereiche Schule und berufliche Praxis ist, inhaltlich ausgestaltet werden soll.
 
-###### § 29 Schulgeld
+###### § 29 Studiengebühren \*
 
-<sup>1</sup> Studierende, die ihren Wohnsitz im Sinne des Regionalen Schulabkommens Gesundheitsberufe[^4] ausserhalb des Kantons Aargau haben und für die kein anderer Kanton beziehungsweise Staat auf Grund einer Vereinbarung zu Lastenausgleichszahlungen verpflichtet ist, entrichten ein Schulgeld gemäss dem jeweils geltenden Tarif des vorerwähnten Regionalen Schulabkommens.
+<sup>1</sup> Studierende der Bildungsgänge HF Pflege und HF Operationstechnik entrichten eine Studiengebühr von Fr. 500.– pro Schul- respektive Praktikumssemester, Studierende des Bildungsgangs HF Sozialpädagogik eine Studiengebühr von Fr. 1'000.– pro Schul- respektive Praktikumssemester. \*
+
+<sup>2</sup> Studierende, die ihren Wohnsitz gemäss der Interkantonalen Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen (HFSV) vom 22. März 2012[^4] ausserhalb des Kantons Aargau haben und für die kein anderer Kanton beziehungsweise Staat auf Grund einer Vereinbarung zu Lastenausgleichszahlungen verpflichtet ist, entrichten eine zusätzliche Studiengebühr gemäss dem jeweils geltenden Tarif des vorerwähnten Abkommens. \*
 
 ###### § 30 Mitsprache der Studierenden und der Lehrpersonen
 
@@ -384,6 +386,9 @@ Dr. Grünenfelder
 | 09.05.2012 | 01.08.2012 | § 56 | aufgehoben | 2012/3-16 |
 | 09.05.2012 | 01.08.2012 | § 57 | aufgehoben | 2012/3-16 |
 | 04.06.2014 | 01.01.2015 | § 9a | eingefügt | 2014/4-03 |
+| 09.11.2016 | 01.01.2017 | § 29 | Titel geändert | 2016/7-44 |
+| 09.11.2016 | 01.01.2017 | § 29 Abs. 1 | geändert | 2016/7-44 |
+| 09.11.2016 | 01.01.2017 | § 29 Abs. 2 | eingefügt | 2016/7-44 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -418,6 +423,9 @@ Dr. Grünenfelder
 | § 26 Abs. 1, lit. b) | 03.06.2009 | 01.09.2009 | geändert | 2009 S. 165 |
 | § 26 Abs. 1, lit. c) | 19.05.2010 | 01.08.2010 | eingefügt | 2010 S. 93 |
 | § 27 Abs. 1<sup>bis</sup> | 03.06.2009 | 01.09.2009 | eingefügt | 2009 S. 165 |
+| § 29 | 09.11.2016 | 01.01.2017 | Titel geändert | 2016/7-44 |
+| § 29 Abs. 1 | 09.11.2016 | 01.01.2017 | geändert | 2016/7-44 |
+| § 29 Abs. 2 | 09.11.2016 | 01.01.2017 | eingefügt | 2016/7-44 |
 | Titel 3.2. | 19.05.2010 | 01.08.2010 | geändert | 2010 S. 93 |
 | § 32 | 19.05.2010 | 01.08.2010 | totalrevidiert | 2010 S. 93 |
 | § 35 Abs. 1 | 19.05.2010 | 01.08.2010 | geändert | 2010 S. 93 |
@@ -452,5 +460,5 @@ Dr. Grünenfelder
 [^1]: SAR 422.200
 [^2]: SR 412.101.61
 [^3]: SR 220
-[^4]: Regionales Schulabkommen über die Finanzierung der Aus- und Weiterbildung für Gesundheitsberufe vom 12. Dezember 2002, SAR 420.550
+[^4]: SAR 400.510
 [^5]: SAR 422.211
