@@ -1,0 +1,762 @@
+---
+jurisdiction: "VD"
+number: "900.05.1"
+title: "RÈGLEMENT d'application de la loi du 12 juin 2007 sur l'appui au développement économique pour les subventions aux projets régionaux"
+lang: "fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/219163/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/21264"
+format: "pdf"
+---
+
+Entrée en vigueur dès le 01.01.2017 (Actuelle)
+Document généré le : 09.06.2022
+
+RÈGLEMENT
+900.05.1
+d'application de la loi du 12 juin 2007 sur l'appui au
+développement économique pour les subventions aux projets
+régionaux
+(RLADEPR)
+du 3 février 2016
+LE CONSEIL D'ÉTAT DU CANTON DE VAUD
+vu l'article 58 de la Constitution du Canton de Vaud du 14 avril 2003 [A]
+vu la loi du 12 juin 2007 sur l'appui au développement économique [B]
+vu le préavis du Département de l'économie et du sport
+arrête
+[A] Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
+[B] Loi du 12.06.2007 sur l'appui au développement économique ( BLV 900.05)
+
+Chapitre I
+Art. 1
+
+Dispositions générales
+Champ d'application
+
+1 Le présent règlement régit les modalités d'octroi, de contrôle et de suivi des subventions aux projets
+
+régionaux au sens des articles 20 à 26 de la loi du 12 juin 2007 sur l'appui au développement
+économique (ci-après : LADE)[B] .
+[B] Loi du 12.06.2007 sur l'appui au développement économique ( BLV 900.05)
+
+Art. 2
+
+Mesures (art. 4 et 10 LADE)
+
+1 Les projets régionaux doivent s'inscrire dans la politique d'appui au développement économique.
+
+Art. 3
+
+Application de la loi sur les subventions
+
+1 Les subventions accordées au titre du présent règlement sont soumises aux articles 13 à 35 de la loi
+
+du 22 février 2005 sur les subventions[C] , fixant les dispositions directement applicables aux
+subventions.
+[C] Loi du 22.02.2005 sur les subventions (BLV 610.15)
+
+1
+
+Art. 4
+
+Dépôt de la demande
+
+1 Le demandeur adresse aux organismes régionaux concernés une demande motivée, comprenant
+
+notamment :
+a.
+
+son identité, accompagnée de ses statuts, de ses comptes de pertes et profits et bilan des 3 derniers
+exercices, à l'exception des communes qui en sont dispensées ;
+
+b.
+
+un descriptif du projet ainsi que des objectifs qualitatifs et quantitatifs visés par celui-ci ;
+
+c.
+
+le coût estimatif du projet et le financement prévu, accompagné de la liste des subventions, aides et
+crédits reçus par le demandeur ou en cours d'examen ainsi que l'entité qui les octroie ;
+
+d.
+
+l'engagement écrit de respecter les conventions collectives de travail ou les usages locaux ;
+
+e.
+
+pour les infrastructures, la décision de l'organe du demandeur habilité à décider de la réalisation du
+projet, ou la preuve d'une décision imminente ;
+
+f.
+
+un état d'avancement des procédures ;
+
+g.
+
+lorsque cela s'avère pertinent, un plan d'affaires comprenant le budget d'exploitation et un plan de
+trésorerie pour au moins 3 années ; et
+
+h.
+
+des propositions de garanties en cas de demande de prêts ou de cautionnements.
+
+2 Les organismes régionaux concernés sont habilités à demander tout document et information
+
+complémentaires utiles au traitement de la demande.
+
+3 Ils transmettent le dossier complet au service en charge de la promotion économique (ci-après : le
+
+service) avant le début de la réalisation du projet.
+
+4 Ce dossier complet se compose des documents fournis par le demandeur et des préavis régionaux
+
+requis.
+
+5 Les organismes régionaux informent le demandeur de la date de dépôt de la demande auprès du
+
+service.
+
+Art. 5
+
+Préavis régional (art. 21 LADE)
+
+1 Les préavis régionaux sont des analyses formalisées et justifiées des projets et des demandeurs,
+
+fondées sur les éléments fournis par les demandeurs et, le cas échéant, l'expertise de partenaires
+externes concernés par le projet.
+
+2 Ils sont établis par les organismes régionaux concernés reconnus par le Conseil d'Etat au titre de
+
+l'article 16 LADE[B] .
+
+3 Ils contiennent notamment :
+
+a.
+
+la vérification de la contribution du projet aux but et principes de la LADE au sens des
+articles 1 et 2 de celle-ci, sa cohérence avec la politique d'appui au développement économique et
+avec les stratégies régionales ;
+
+b.
+
+une appréciation qualitative, quantitative et financière du projet et du demandeur ;
+
+2
+
+c.
+
+la définition des résultats attendus pendant et après la réalisation du projet ainsi qu'une proposition
+d'indicateurs qualitatifs et/ou quantitatifs de suivi de l'atteinte des résultats ;
+
+d.
+
+pour les infrastructures, une analyse du projet sous l'angle du développement durable ;
+
+e.
+
+pour les manifestations, une présentation des mesures qui seront prises sous l'angle du
+développement durable ;
+
+f.
+
+la description des risques inhérents au projet et les éventuelles mesures à prendre pour les atténuer ;
+
+g.
+
+la justification d'une éventuelle demande de subvention au titre de la loi fédérale
+du 6 octobre 2006 sur la politique régionale (ci-après : LPR)[D] ; et
+
+h.
+
+une proposition du montant, du taux et les éventuelles conditions pour une subvention au sens de la
+LADE et de la loi fédérale du 6 octobre 2006 sur la politique régionale.
+
+4 Le service peut imposer des modèles pour les préavis régionaux.
+5 Il tient à jour une liste d'exemples d'indicateurs au sens de l'alinéa 3, lettre c qu'il met à disposition
+
+des organismes régionaux et peut imposer les indicateurs nécessaires au reporting cantonal et fédéral.
+[B] Loi du 12.06.2007 sur l'appui au développement économique ( BLV 900.05)
+[D] Loi fédérale du 06.10.2006 sur la politique régionale (RS 901.0)
+
+Art. 6
+
+Mise en oeuvre du principe de subsidiarité
+
+1 L'autorité d'octroi juge du respect du principe de subsidiarité notamment sur la base des critères
+
+suivants :
+a.
+
+b.
+
+Critères liés au bénéficiaire :
+1.
+
+mobilisation adéquate de fonds propres ;
+
+2.
+
+participation appropriée de financements de tiers ;
+
+3.
+
+non-bouclement du plan de financement du projet, sans la participation de l'Etat ;
+
+Critères liés au projet :
+1.
+
+adéquation entre le coût du projet et le niveau de qualité requis pour un projet de ce type ;
+
+2.
+
+conformité du coût du projet par rapport à la réalité du marché de la région concernée ; et
+
+3.
+
+vraisemblable difficulté à reporter partiellement ou intégralement le coût du projet sur des
+tiers, par exemple les futurs clients ou les promoteurs.
+
+2 Dans des cas dûment justifiés, notamment en regard de l'importance économique d'un projet pour la
+
+région concernée, l'autorité d'octroi peut déroger à certains de ces critères.
+
+Art. 7
+
+Examen de la demande
+
+1 Le service est habilité à demander tout document et information complémentaires utiles à l'examen
+
+de la demande.
+
+3
+
+2 Il procède systématiquement à une consultation formelle et en temps opportun des services
+
+particulièrement concernés par le projet. Un préavis négatif du service, confirmé par le département
+particulièrement concerné, exclut l'octroi, par le département ou le service, d'une aide financière fondée
+sur la LADE[B] .
+3 Le résultat de l'examen par le service et de la consultation des services et départements ainsi que les
+
+préavis régionaux sont soumis à l'autorité compétente pour l'octroi de la subvention, accompagné
+d'une proposition de décision.
+[B] Loi du 12.06.2007 sur l'appui au développement économique ( BLV 900.05)
+
+Art. 8
+
+Communication
+
+1 Les organismes régionaux ayant préavisé le projet, ainsi que les services et départements consultés
+
+reçoivent une copie de la décision.
+
+2 Le service peut publier un résumé de la décision sur le site Internet de l'Etat de Vaud et de la
+
+Confédération comprenant le nom du bénéficiaire, un résumé du projet, le coût de celui-ci et la
+subvention accordée. Le résumé peut également être publié sur le site de la Confédération.
+
+Art. 9
+
+Contrôle et suivi (art. 38 LADE)
+
+1 Les subventions sont versées sur la base d'une demande écrite, signée par le bénéficiaire,
+
+accompagnée des pièces justificatives requises par la décision ou la convention d'octroi, après
+vérification de celles-ci.
+2 Pour le versement final, les pièces justificatives portent notamment sur les informations suivantes :
+
+a.
+
+la réalisation du projet, notamment en présentant les résultats atteints ;
+
+b.
+
+les coûts finaux du projet : décompte final, copie des factures, preuves de paiement, extraits de la
+comptabilité analytique ou comptes de pertes et profits et bilan ;
+
+c.
+
+le respect des charges et conditions fixées dans la décision ou la convention.
+
+3 Des acomptes peuvent être versés jusqu'à concurrence de 80 pour cent du montant de la subvention.
+
+Les conditions de versement des acomptes sont fixées dans la décision ou la convention. Les
+demandes d'acomptes sont accompagnées des états financiers liés au projet soutenu.
+
+4 Dès le dépôt de la demande de subvention et tant que dure l'obligation de renseigner, le service est
+
+habilité à effectuer des contrôles y compris sur place.
+
+5 Pour les prêts et les cautionnements, le service procède annuellement et dans le respect du principe
+
+de proportionnalité, à une évaluation du bilan et des comptes d'exploitation des bénéficiaires, ainsi que
+du risque financier encouru par l'Etat dans ce cadre et prend les mesures nécessaires pour limiter ledit
+risque.
+
+Art. 10
+
+Obligation de renseigner (art. 36 LADE)
+
+1 L'obligation de renseigner subsiste tant que l'évaluation des effets et de l'efficacité des mesures n'a
+
+pas été réalisée conformément à l'article 8 LADE[B] pour la période durant laquelle il est prévu que le
+projet subventionné déploie ses effets.
+
+4
+
+2 Les bénéficiaires de prêts ou de cautionnements sont tenus de présenter, annuellement, au service,
+
+leurs comptes de pertes et profits et bilan tant que les prêts ne sont pas remboursés ou que les
+cautionnements n'ont pas pris fin.
+3 L'article 19 LSubv[C] demeure réservé.
+
+[B] Loi du 12.06.2007 sur l'appui au développement économique ( BLV 900.05)
+[C] Loi du 22.02.2005 sur les subventions (BLV 610.15)
+
+Chapitre II
+Art. 11
+
+Subventionnement d'études (art. 22 LADE)
+
+Délimitation
+
+1 Par études, on entend :
+
+a.
+
+des études stratégiques ou prospectives liées notamment au développement économique d'une
+région, à l'efficacité ou à la mise en place de structures d'organisations, ou à l'accueil d'entreprises
+ou d'hôtes ;
+
+b.
+
+des études liées à un projet ; ou
+
+c.
+
+des études liées au développement territorial afin d'améliorer les conditions d'accueil ou de
+développement d'activités génératrices d'emplois.
+
+Art. 12
+
+Coûts pris en considération
+
+1 Les coûts pris en considération pour le calcul du montant de la subvention sont les frais de
+
+mandataires externes, auxquels s'ajoutent, dans certains cas dûment justifiés, les ressources
+humaines internes et les frais de fonctionnement qui y sont directement liés.
+2 Sont exclus de ces coûts les prestations déjà subventionnées des organismes en application de
+
+l'article 13 ou de l'article 17 LADE[B] ainsi que les coûts pris en considération pour le subventionnement
+d'infrastructures.
+[B] Loi du 12.06.2007 sur l'appui au développement économique ( BLV 900.05)
+
+Chapitre III
+Art. 13
+
+Subventionnement de mesures organisationnelles (art. 23
+LADE)
+
+Délimitation
+
+1 Par mesures organisationnelles, on entend la préparation, la réalisation ou l'évaluation :
+
+a.
+
+d'un ensemble de mesures coordonnées pour améliorer l'accueil ou le développement d'activités
+génératrices d'emplois ;
+
+b.
+
+d'un ensemble de mesures liées à un programme d'actions d'une stratégie économique ; ou
+
+c.
+
+de coopérations entre organisations ou entreprises propres à améliorer l'efficience de celles-ci, à
+permettre leur accession à de nouveaux marchés ou à les conforter dans leur positionnement sur un
+marché.
+
+5
+
+Art. 14
+
+Coûts pris en considération
+
+1 Les coûts pris en considération pour le calcul du montant de la subvention sont les frais de
+
+mandataires externes ou de ressources humaines internes, et les frais de fonctionnement qui y sont
+directement liés.
+2 Sont exclus de ces coûts les prestations déjà subventionnées des organismes en application de
+
+l'article 13 ou de l'article 17 LADE[B] .
+
+[B] Loi du 12.06.2007 sur l'appui au développement économique ( BLV 900.05)
+
+Art. 15
+
+Durée
+
+1 La durée maximale pendant laquelle une mesure organisationnelle peut être soutenue ne peut pas
+
+excéder 5 ans.
+
+Chapitre IV
+Art. 16
+
+Subventionnement de manifestations (art. 23 LADE)
+
+Délimitation
+
+1 Par manifestations, on entend des événements, visant à être pérennisés, qui ont pour but de générer
+
+une fréquentation supplémentaire (excursionnistes ou hôtes hébergés) dans une région et de participer
+au rayonnement et à la notoriété de cette région.
+
+Art. 17
+
+Types de manifestations soutenues
+
+1 Les manifestations pouvant être soutenues sont :
+
+-
+
+les nouvelles manifestations événementielles (notamment culturelles, sportives, économiques,…),
+ayant un caractère innovant pour la région, de portée supra-régionale et propres à motiver la venue
+de nouveaux visiteurs ;
+
+-
+
+les manifestations existantes de portée supra-régionale, dans le cadre de leur repositionnement ou
+de leur professionnalisation, en vue de créer une nouvelle impulsion. Ce repositionnement ou cette
+professionnalisation doit permettre non seulement le maintien de l'attrait initial, mais aussi de créer
+à terme un attrait supplémentaire, capable de susciter l'intérêt d'un nouveau public.
+
+2 D'autres secteurs économiques de la région concernée doivent pouvoir attendre des retombées
+
+économiques directes de la tenue de ces manifestations.
+
+Art. 19
+
+Coûts pris en considération
+
+1 Les coûts pris en considération pour le calcul du montant de la subvention sont les coûts nécessaires
+
+à l'organisation et à la promotion de la manifestation, ainsi que les coûts d'équipements liés à la mise
+en valeur des sites.
+2 Sont exclus de ces coûts les prestations déjà subventionnées des organismes en application de
+
+l'article 13 ou de l'article 17 LADE[B] .
+
+[B] Loi du 12.06.2007 sur l'appui au développement économique ( BLV 900.05)
+
+6
+
+Art. 20
+
+Durée
+
+1 La durée maximale pendant laquelle une manifestation peut être soutenue ne peut pas
+
+excéder 5 éditions.
+
+Art. 21
+
+Montant de l'aide à fonds perdu
+
+1 Le montant maximum du soutien financier au titre de la LADE[B] ne dépasse en règle générale pas le
+
+montant du soutien alloué pour la même manifestation par les collectivités publiques et autres entités
+de la région concernée (notamment : communes, organisme de promotion régional ou local,
+organisme régional, entreprises).
+[B] Loi du 12.06.2007 sur l'appui au développement économique ( BLV 900.05)
+
+Chapitre V
+Art. 22
+
+Subventionnement d'infrastructures (art. 24 LADE)
+
+Délimitation
+
+1 Les infrastructures visées sont celles qui :
+
+a.
+
+font partie d'un système de valeur ajoutée qu'elles contribuent à renforcer ;
+
+b.
+
+induisent des investissements complémentaires dans d'autres secteurs économiques d'une région ;
+ou
+
+c.
+
+améliorent les conditions d'accueil ou de développement d'activités génératrices d'emplois.
+
+Art. 23
+
+Coûts pris en considération
+
+1 Les coûts pris en considération pour l'achat, la réalisation, la rénovation et la transformation
+
+d'infrastructures comprennent également les frais administratifs ou techniques qui y sont directement
+liés tels que les frais de procédures de permis de construire, de notaires, d'architectes ou d'ingénieurs.
+
+Art. 24
+
+Durée
+
+1 La durée du prêt est fixée en tenant compte de la longévité de l'infrastructure, dans les limites de
+
+l'article 24, alinéa 1, lettre a LADE[B] [E].
+
+2 Au besoin, une renonciation au remboursement peut être consentie pendant les 5 premières années
+
+du prêt au maximum.
+
+[B] Loi du 12.06.2007 sur l'appui au développement économique ( BLV 900.05)
+[E] Il s'agit de la verson de la LADE du 12 juin 2007
+
+Art. 25
+
+Aides à fonds perdu à titre exceptionnel (art. 24, al. 2 LADE)
+
+1 La reconnaissance du caractère exceptionnel se base sur les éléments suivants :
+
+a.
+
+Conditions liées au projet :
+1.
+
+création particulièrement importante de valeur ajoutée ou d'emplois dans la région ;
+
+7
+
+b.
+
+2.
+
+importance pour le maintien du positionnement du bénéficiaire sur un marché dominant dans
+l'économie de la région, ou son entrée sur un marché assurant une diversification économique
+dans la région ;
+
+3.
+
+localisation dans le périmètre d'impact de la LPR[B] ;
+
+4.
+
+non-distorsion de concurrence avec des projets similaires ;
+
+5.
+
+caractère prioritaire en regard des disponibilités budgétaires
+
+Conditions liées au bénéficiaire :
+1.
+
+capacité financière limitée ;
+
+2.
+
+mobilisation de ses propres ressources et des financements de tiers ;
+
+3.
+
+faible impact de l'exploitation de l'infrastructure sur le cash-flow ;
+
+4.
+
+vraisemblable difficulté à rembourser un prêt.
+
+[B] Loi du 12.06.2007 sur l'appui au développement économique ( BLV 900.05)
+
+Chapitre VI
+Art. 26
+
+Soutien à l'abaissement du prix de vente ou de location de
+terrain en zone industrielle (art. 24a LADE)
+
+Délimitation
+
+1 Par terrains destinés à des entreprises industrielles, on entend des parcelles classées en zone
+
+industrielle ou qui vont l'être de manière imminente.
+
+2 Par entreprise industrielle, on entend toute entreprise dont l'activité consiste en de la production
+
+manufacturière pour laquelle un parc de machines est nécessaire.
+
+3 Par location, on entend la mise à disposition d'un terrain par le biais d'un droit distinct et permanent
+
+de superficie.
+
+Art. 27
+
+Intérêt régional du projet soutenu
+
+1 L'importance du projet pour l'économie régionale s'examine notamment sur la base de :
+
+a.
+
+la cohérence entre la typologie de l'entreprise industrielle concernée et la stratégie régionale ;
+
+b.
+
+l'importance qualitative et quantitative, pour la région, des emplois maintenus ou créés par
+l'entreprise industrielle concernée.
+
+Art. 28
+
+Prix de vente ou de location
+
+1 Le coût pris en considération correspond aux valeurs du marché pour un bien similaire.
+2 Le service peut solliciter l'expertise de la commission foncière cantonale.
+
+8
+
+Art. 29
+
+Effort communal
+
+1 La commune doit consentir à un effort équivalent à l'effort cantonal.
+
+Art. 30
+
+Obligation de réalisation du projet et remboursement de l'aide
+
+1 La commune met en place des mesures adéquates, notamment pour éviter la spéculation foncière et
+
+s'assurer du déploiement du projet de l'entreprise industrielle tel que prévu lors de la vente ou de la
+location, par exemple la constitution d'un droit de réméré.
+
+2 Le canton peut exiger le remboursement de l'aide par la commune ou l'entité bénéficiaire si le projet
+
+de l'entreprise ne se déploie pas dans les trois ans après la vente ou la location.
+
+Chapitre VII
+Art. 31
+
+Modalités de calcul de la subvention (art. 25 LADE)
+
+Appréciation qualitative et quantitative
+
+1 L'appréciation qualitative et quantitative du projet porte notamment sur :
+
+a.
+
+l'adéquation du projet avec les besoins du marché ;
+
+b.
+
+la conformité avec le niveau de qualité requis pour un projet de ce type ;
+
+c.
+
+les effets qualitatifs et quantitatifs attendus par le projet dans la région ;
+
+d.
+
+la mise en place de partenariats ou de coopérations.
+
+Art. 32
+
+Situation financière
+
+1 L'analyse de la situation financière du demandeur porte notamment sur :
+
+a.
+
+la pertinence de sa stratégie d'entreprise ;
+
+b.
+
+la mobilisation adéquate de fonds propres ;
+
+c.
+
+la possibilité de solliciter un financement auprès de tiers ;
+
+d.
+
+les bilans et les comptes de résultats des trois dernières années.
+
+Art. 33
+
+Viabilité économique
+
+1 L'analyse de la viabilité économique se fonde notamment sur :
+
+a.
+
+la plausibilité des chiffres ;
+
+b.
+
+l'existence d'un budget d'exploitation prévisionnel équilibré ;
+
+c.
+
+la capacité à rembourser les éventuels prêts ;
+
+d.
+
+la vraisemblable pérennité du projet après la fin de l'allocation des subventions cantonales et
+fédérales.
+
+9
+
+Art. 34
+
+Intégration du projet dans le développement de la région
+
+1 L'analyse de l'intégration du projet dans le développement de la région porte notamment sur :
+
+a.
+
+la contribution du projet à la réalisation d'un axe stratégique de la stratégie régionale ;
+
+b.
+
+ainsi que sur les retombées économiques directes ou indirectes du projet dans la région.
+
+Art. 35
+
+Effort local
+
+1 L'analyse de l'effort local prend en compte notamment la participation financière ou les prestations en
+
+nature appropriées des communes, organismes de promotion, organismes régionaux ou structures
+jugées équivalentes et entreprises concernés par le projet.
+
+Chapitre VIII
+Art. 36
+
+Dispositions transitoires et finales
+
+Abrogations
+
+1 Les règlements suivants sont abrogés :
+
+a.
+
+règlement du 2 juillet 1986 d'application de la loi du 20 mai 1985 sur le développement économique
+régional (RSV 900.03.1) ;
+
+b.
+
+règlement du 28 octobre 1970 d'exécution de la loi du 11 février 1970 sur le
+tourisme (RSV 935.11.1) ;
+
+c.
+
+règlement du 19 février 1993 fixant le barème de la taxe cantonale de séjour (RSV 935.11.2).
+
+Art. 37
+
+Entrées en vigueur
+
+1 Le Département de l'économie et du sport est chargé de l'exécution du présent règlement qui entre en
+
+vigueur le 1er janvier 2017, à l'exception de l'article 18, dont l'entrée en vigueur sera fixée
+ultérieurement par voie d'arrêté du Conseil d'Etat.
+
+10
