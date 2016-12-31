@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "650.11"
 title: "LOI sur les impôts communaux"
 lang: "fr"
-version: "2013-07-01"
-source: "https://www.lexfind.ch/tolv/109497/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/109502/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20541"
 format: "pdf"
 ---
 
-Adopté le 05.12.1956, entrée en vigueur le 01.01.1957 - Etat au 01.07.2013 (en vigueur)
+Adopté le 05.12.1956, entrée en vigueur le 01.01.1957 - Etat au 01.01.2017 (en vigueur)
 
 LOI
 sur les impôts communaux
@@ -264,9 +264,10 @@ L. impôts communaux
 Est considérée comme établissement stable toute installation permanente dans laquelle s'exerce une partie notable, en
 qualité et en quantité, de l'activité de l'entreprise. Sont réputés tels, en particulier, le siège de la direction, les succursales,
 ateliers, comptoirs d'achat et de vente, ainsi que les représentations permanentes.
+Art. 14
+
 f) séjour saisonnier 1
 
-Art. 14
 1
 
 Le contribuable qui séjourne plus de nonante jours par an dans une autre commune que celle de son domicile, en y
@@ -307,25 +308,14 @@ Abandon d'impôt 17
 Lorsque les éléments imposables revenant à une commune représentent un impôt de base sur le revenu et la fortune ou sur
 le bénéfice et le capital inférieur à vingt francs, ces éléments sont abandonnés au profit de la commune où se paie l'impôt
 cantonal.
-Art. 18a
-Dirigeants de sociétés 1
-1
-Lorsqu'un contribuable de condition dépendante exerce une activité dirigeante dans une autre commune que celle où il
-paie l'impôt cantonal, cette dernière ristourne à la commune du lieu de travail le 50 % de l'impôt afférent au produit de cette
-activité.
-2
-Est considéré comme dirigeant celui qui, par l'étendue de ses pouvoirs de décision et de ses responsabilités, joue à la tête
-d'une société un rôle semblable à celui du contribuable qui exploite sa propre entreprise.
-3
-L'article 17 s'applique par analogie.
+Art. 18a 1, 35 …
 
 Chapitre II
-Art. 19
-1
 
 Impôt foncier sans défalcation des dettes
 
-4, 17, 11, 21, 25, 29
+Art. 19 4, 17, 11, 21, 25, 29
+1
 
 L'impôt foncier sans défalcation des dettes a pour objet les immeubles sis dans la commune.
 Il est proportionnel et ne peut excéder 1,5°/oo de l'estimation fiscale.
@@ -343,18 +333,17 @@ agglomérations vaudoises, et de leurs établissements et fonds sans personnalit
 personnes morales de droit public cantonal qui sont directement affectés à des services publics improductifs.
 c. les immeubles des Eglises reconnues de droit public (art. 170, al. 1 Cst-VD B), des paroisses et des personnes
 juridiques à but non lucratif qui, à des fins désintéressées, aident les Eglises dans l'accomplissement de leurs tâches,
+et des communautés religieuses reconnues d'intérêt public (art. 171Cst-VD).
+6
+Les communes peuvent étendre l'exonération aux immeubles des institutions privées de bienfaisance ou d'utilité publique.
+7
+L'impôt n'est pas perçu lorsque le total de l'estimation fiscale des biens-fonds d'un même propriétaire ou usufruitier
+représente un impôt inférieur à 5 francs.
 2
 
 650.11
 
 Impôts communaux
-
-et des communautés religieuses reconnues d'intérêt public (art. 171Cst-VD).
-Les communes peuvent étendre l'exonération aux immeubles des institutions privées de bienfaisance ou d'utilité publique.
-7
-L'impôt n'est pas perçu lorsque le total de l'estimation fiscale des biens-fonds d'un même propriétaire ou usufruitier
-représente un impôt inférieur à 5 francs.
-6
 
 Art. 20
 1
@@ -440,9 +429,10 @@ Si la commune fait usage de cette possibilité, elle arrête les principes de pr
 2
 
 Art. 26
-1
 
 c) maximum d'imposition
+
+1
 
 Le montant des droits de mutation cantonaux et communaux réunis, y compris les centimes additionnels perçus par l'Etat
 à un titre quelconque, ne peut dépasser les maxima fixés par la législation cantonale.
@@ -451,17 +441,17 @@ S'il y a lieu à réduction, le canton et la commune la supportent proportionnel
 3
 Si le droit de mutation communal intéresse plusieurs communes, la part de réduction leur incombant est répartie
 proportionnellement au montant du droit perçu par chacune d'elles.
-
-650.11
-
-L. impôts communaux
-
 Art. 27
 For d'imposition
 1
 En tant qu'il a pour objet des immeubles, le droit de mutation communal se paie à la commune de situation de ces
 derniers.
+
+650.11
 2
+
+L. impôts communaux
+
 Pour les autres biens, l'impôt se paie:
 a. sur les successions de personnes domiciliées ou en résidence dans le canton, à la commune de domicile ou de
 résidence;
@@ -470,6 +460,7 @@ succession;
 c. sur les biens mobiliers qui dépendent de successions ouvertes hors de Suisse et qui, se trouvant dans le canton, sont
 destinés soit à l'usage, soit à l'ornement des appartements ou habitations, à la commune de situation;
 d. sur les donations, à la commune de domicile ou de résidence du donateur.
+
 Art. 28
 Répartition entre communes
 1
@@ -542,16 +533,16 @@ l'année fiscale.
 2
 Si, à la date du 1er janvier, le chien se trouve toutefois depuis plus de quatre-vingt-dix jours dans une autre commune, il
 est soumis à la taxe dans cette commune.
+3
+Les chiens qui proviennent d'un autre canton, ou dont le propriétaire est domicilié hors du canton, sont soumis à l'entier de
+la taxe s'ils arrivent dans une commune du canton avant le 1er octobre.
 
 650.11
 
 Impôts communaux
 
-3
-
-Les chiens qui proviennent d'un autre canton, ou dont le propriétaire est domicilié hors du canton, sont soumis à l'entier de
-la taxe s'ils arrivent dans une commune du canton avant le 1er octobre.
 4
+
 L'arrêté communal d'imposition peut décréter des exonérations et prévoir des taux d'imposition différents suivant les
 catégories de chiens.
 
@@ -635,17 +626,17 @@ a, d, e, g, k et m.
 3bis
 Lorsque l'Etat perçoit les impôts communaux pour le compte de la commune, il le fait en son propre nom et restitue les
 montants perçus à la commune.
+4
+Pour l'exécution du mandat prévu ci-dessus, les communes versent à l'Etat une indemnité dont le Conseil d'Etat fixera le
+montant par arrêté B.
 
 650.11
+5
 
 L. impôts communaux
 
-4
-
-Pour l'exécution du mandat prévu ci-dessus, les communes versent à l'Etat une indemnité dont le Conseil d'Etat fixera le
-montant par arrêté B.
-5
 Les communes doivent exiger de leur percepteur des garanties suffisantes.
+
 Art. 38a 15, 32
 1
 
@@ -724,6 +715,14 @@ Art. 46
 Formes et délais de recours 4, 12, 29
 1
 Le recours prévu par la présente loi s'exerce conformément à la loi sur la procédure administrative A.
+2
+…
+3
+…
+Art. 47
+Audition du recourant 29
+1
+La commission de recours convoque le recourant et ordonne toutes mesures d'instruction qu'elle juge nécessaires.
 
 650.11
 
@@ -732,16 +731,7 @@ Impôts communaux
 2
 
 …
-…
 
-3
-
-Art. 47
-Audition du recourant 29
-1
-La commission de recours convoque le recourant et ordonne toutes mesures d'instruction qu'elle juge nécessaires.
-2
-…
 Art. 47a
 Actes soumis12, 27, 29, 34
 1
@@ -800,11 +790,15 @@ Art. 55 11
 
 …
 
+Art. 56
+
 9
 
 …
 
-Art. 57 11
+Art. 57
+
+11
 
 …
 
@@ -812,8 +806,11 @@ Art. 58 11
 
 …
 
-Art. 56
-
+Art. 58a
+Dirigeants de sociétés35
+1
+Pour les périodes fiscales 2015 et 2016, la répartition prévue à l'article 18a, dans sa teneur au 31 décembre 2016, peut être
+demandée au plus tard jusqu'au 31 mars 2017.
 Art. 59
 1
 
@@ -825,17 +822,13 @@ Sont abrogés:
 impositions communales.
 5. La loi du 8 septembre 1954 modifiant la loi du 19 mai 1925 sur les impositions communales.
 
-650.11
-
-L. impôts communaux
-
 Art. 60
 1
 
 Le Conseil d'Etat est chargé de la publication et de l'exécution de la présente loi qui entrera en vigueur le 1er janvier 1957.
 
 en vigueur
-Etat au 01.07.2013
+Etat au 01.01.2017
 
 Tableau des modifications ( LICom )
 
@@ -2430,9 +2423,41 @@ historique
 
 47a
 
+650.11-35
+
+modif. en
+bloc le 14.12.2016
+
+(RA/FAO 23.12.2016)
+
 ev le 01.07.2013
 
+ev le 01.01.2017
+
 (RA/FAO 05.03.2013)
+
+(RA/FAO 14.03.2017)
+Actes liés
+
+Art.
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
+
+18a
+
+Abrogation
+
+historique
+
+58a
+
+Introduction
+
+historique
 
 Tableau des commentaires (LICom)
 
