@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "618.150"
 title: "Gebührentarif zur Ausländer- und Asylgesetzgebung"
 lang: "it"
-version: "2011-01-24"
-source: "https://www.lexfind.ch/tolv/43890/it"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/43895/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8165"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Tariffa in relazione alla legislazione federale sugli stranieri
 e sull'asilo *
-del 27 ottobre 1998 (stato 24 gennaio 2011)
+del 27 ottobre 1998 (stato 1 gennaio 2017)
 
 emanata dal Governo il 27 ottobre 1998
 visto l'art. 45 della Costituzione cantonale1) *
@@ -39,8 +39,9 @@ Le tasse di cancelleria ammontano a:
 a) * per l'iscrizione della notifica di arrivo e di partenza nonché di cambiamenti di
 stato civile e d'indirizzo, la spedizione dei documenti a cittadini stranieri partiti senza aver fatto la relativa notifica, il rilascio di dichiarazioni di polizia de gli stranieri su richiesta, l'apposizione del visto su una dichiarazione di garanzia, il ritiro del passaporto fuori del normale orario d'ufficio, l'incasso per
 mancato pagamento di tasse intimategli contro rimborso, le diffide, il rilascio
-di informazioni, il recapito di atti nel quadro della procedura di esame degli
-atti fr. 20.–
+di informazioni: fr. 20.–
+b)
+per operazioni d'ufficio urgenti fr. 30.–
 1)
 
 CSC 110.100
@@ -50,10 +51,6 @@ CSC 110.100
 1
 
 618.150
-b)
-
-per operazioni d'ufficio urgenti fr. 30.–
-
 2. Ripartizione delle tasse
 Art. 3
 1
@@ -86,20 +83,15 @@ comune.
 Art. 8
 1
 L'esonero dalla tassa di cancelleria è lasciato alla discrezione dell'ufficio autorizza to a riscuoterla.
-
-2
-
-618.150
 Art. 9
 1
 La presente tariffa entra in vigore il 1o dicembre 1998. Essa sostituisce la tariffa
 emanata dal Governo il 6 luglio 19871).
-
 1)
 
-AGS 1987, 1816, CSC 618.150
+2
 
-3
+AGS 1987, 1816, CSC 618.150
 
 618.150
 
@@ -117,8 +109,7 @@ Decisione
 11.01.2011
 11.01.2011
 11.01.2011
-
-4
+29.11.2016
 
 Entrata in vigore
 01.12.1998
@@ -133,6 +124,7 @@ Entrata in vigore
 24.01.2011
 24.01.2011
 24.01.2011
+01.01.2017
 
 Elemento
 atto normativo
@@ -147,6 +139,7 @@ Art. 2 cpv. 1, a)
 Art. 4
 Art. 5
 Art. 6 cpv. 1
+Art. 2 cpv. 1, a)
 
 Cambiamento
 prima versione
@@ -161,9 +154,12 @@ modifica
 revisione totale
 abrogazione
 modifica
+modifica
 
 Rimando AGS
--
+2016-027
+
+3
 
 618.150
 
@@ -176,11 +172,14 @@ Art. 1 cpv. 1, c)
 Art. 1 cpv. 1, d)
 Art. 1 cpv. 1, e)
 Art. 2 cpv. 1, a)
+Art. 2 cpv. 1, a)
 Art. 4
 Art. 5
 Art. 6
 Art. 6 cpv. 1
 Art. 7 cpv. 1
+
+4
 
 Decisione
 27.10.1998
@@ -190,6 +189,7 @@ Decisione
 11.01.2011
 04.06.2002
 11.01.2011
+29.11.2016
 11.01.2011
 11.01.2011
 04.06.2002
@@ -204,6 +204,7 @@ Entrata in vigore
 24.01.2011
 01.06.2002
 24.01.2011
+01.01.2017
 24.01.2011
 24.01.2011
 01.06.2002
@@ -218,6 +219,7 @@ abrogazione
 abrogazione
 modifica
 modifica
+modifica
 revisione totale
 abrogazione
 revisione totale
@@ -225,6 +227,5 @@ modifica
 modifica
 
 Rimando AGS
+2016-027
 -
-
-5

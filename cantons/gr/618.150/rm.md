@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "618.150"
 title: "Gebührentarif zur Ausländer- und Asylgesetzgebung"
 lang: "rm"
-version: "2011-01-24"
-source: "https://www.lexfind.ch/tolv/43890/rm"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/43895/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8165"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Tariffa da taxas tar la legislaziun davart las persunas estras
 e davart ils fatgs d'asil *
-dals 27-10-1998 (versiun dals 24-01-2011)
+dals 27-10-1998 (versiun dals 01-01-2017)
 
 sa basond sin l'art. 45 da la constituziun chantunala1), *
 relaschada da la regenza ils 27 d'october 1998
@@ -34,16 +34,6 @@ e) * per il consentiment u per la refusa da transfurmar ina permissiun da dimora
 curta da la CE en ina permissiun da dimora permanenta da la CE, ina
 permissiun da dimora permanenta da la CE en ina permissiun da domicil da la
 CE ed ina permissiun per 1 onn en ina permissiun da domicil: fr. 30.–
-
-1)
-
-DG 110.100
-
-* tabellas da las modificaziuns a la fin dal relasch
-
-1
-
-618.150
 Art. 2
 1
 Las taxas da chanzlia importan:
@@ -53,9 +43,18 @@ senza annunziar la partenza, per emetter attestaziuns da la polizia da persunas
 estras sin dumonda, per visar ina decleraziun d'obligaziun, per retrair il
 passaport ordaifer las uras da biro regularas, per l'incassament en cas da
 mancanza da rembursaments da taxas, per las admoniziuns, per dar
-infurmaziuns, per consegnar actas en il rom d'ina procedura d'invista da las
-actas: fr. 20.–
+infurmaziuns: fr. 20.–
+1)
+
+DG 110.100
+
+* tabellas da las modificaziuns a la fin dal relasch
+
+1
+
+618.150
 b)
+
 per acts uffizials urgents: fr. 30.–
 
 2. Repartiziun da las taxas
@@ -88,10 +87,6 @@ Liechtenstein senza obligaziun d'annunzia en il senn da l'artitgel 2 alinea 2 da
 cunvegna tranter la Svizra ed il principadi da Liechtenstein davart il stadi da la
 polizia da persunas estras da las burgaisas e dals burgais dals dus pajais en l'auter
 pajais dals 6 da november 1963.
-
-2
-
-618.150
 Art. 7
 1
 La direcziun dal post da servetsch è autorisada d'ordinar en cas motivads la
@@ -100,6 +95,10 @@ recumondan quai. *
 2
 En cas che tut la taxa chantunala vegn dispensada, croda la part communala
 medemamain.
+
+2
+
+618.150
 Art. 8
 1
 L'uffizi cun dretg da retrair la taxa è liber da decider davart la dispensaziun da la
@@ -131,6 +130,7 @@ Conclus
 11-01-2011
 11-01-2011
 11-01-2011
+29-11-2016
 
 4
 
@@ -147,6 +147,7 @@ Entrada en vigur
 24-01-2011
 24-01-2011
 24-01-2011
+01-01-2017
 
 Element
 relasch
@@ -161,6 +162,7 @@ Art. 2 al. 1, a)
 Art. 4
 Art. 5
 Art. 6 al. 1
+Art. 2 al. 1, a)
 
 Modificaziun
 emprima versiun
@@ -175,9 +177,10 @@ midada
 revisiun totala
 aboliziun
 midada
+midada
 
 Publicaziun en la CUL
--
+2016-027
 
 618.150
 
@@ -189,6 +192,7 @@ ingress
 Art. 1 al. 1, c)
 Art. 1 al. 1, d)
 Art. 1 al. 1, e)
+Art. 2 al. 1, a)
 Art. 2 al. 1, a)
 Art. 4
 Art. 5
@@ -204,6 +208,7 @@ Conclus
 11-01-2011
 04-06-2002
 11-01-2011
+29-11-2016
 11-01-2011
 11-01-2011
 04-06-2002
@@ -218,6 +223,7 @@ Entrada en vigur
 24-01-2011
 01-06-2002
 24-01-2011
+01-01-2017
 24-01-2011
 24-01-2011
 01-06-2002
@@ -232,6 +238,7 @@ aboliziun
 aboliziun
 midada
 midada
+midada
 revisiun totala
 aboliziun
 revisiun totala
@@ -239,6 +246,7 @@ midada
 midada
 
 Publicaziun en la CUL
+2016-027
 -
 
 5
