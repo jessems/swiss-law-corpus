@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "921.112"
 title: "Ausführungsbestimmungen über die Strukturverbesserungen mit Finanzhilfen"
 lang: "de"
-version: "2016-05-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/921.112/versions/1061/show_as_json"
+version: "2017-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/921.112/versions/1143/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12678"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Strukturverbesserungen mit Finanzhilfen
 
-vom 04.03.2008 (Stand 01.05.2016)
+vom 04.03.2008 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -109,41 +109,9 @@ beschliesst:
 
 <sup>5</sup> Investitionshilfen (Strukturverbesserungsbeiträge an Neu- und Umbauten) für übrige Ökonomiegebäude werden nur ausgerichtet, wenn für den Betrieb ein Arbeitsbedarf von 1,15 SAK ausgewiesen wird. \*
 
-# 3. Ergänzende Bestimmungen für kantonale Beiträge an Wohnbausanierungen
+# 3. … \*
 
-###### Art. 9 Beitragsberechtigung
-
-<sup>1</sup> Beiträge nach Art. 17 Abs. 2 des kantonalen Landwirtschaftsgesetzes an Wohnhäuser werden nur ausgerichtet, wenn auf dem Betrieb ein Arbeitsbedarf für mindestens 1,0 SAK besteht.
-
-###### Art. 10 Beitragsberechtigung Pächterin/Pächter
-
-<sup>1</sup> Pächterinnen und Pächter können Beiträge erhalten, wenn ein selbstständiges und dauerndes Baurecht auf eine Dauer von mindestens 20 Jahren errichtet wird und für die entsprechende Parzelle ein landwirtschaftlicher Pachtvertrag mit gleicher Dauer vorliegt.
-
-###### Art. 11 \* Beiträge a. Höhe
-
-<sup>1</sup> Für den Ersatzbau und die Sanierung von landwirtschaftlichen Betriebsleiterwohnungen wird, sofern die Voraussetzungen gemäss Absatz 2 erfüllt sind, ein Pauschalbeitrag von 30 Prozent der anrechenbaren Kosten, jedoch höchstens Fr. 100 000.– ausgerichtet.
-
-<sup>2</sup> Die Betriebsleiterwohnung oder mindestens die Hälfte der landwirtschaftlichen Nutzfläche muss im Berggebiet (Bergzonen I bis IV) liegen. Diese muss im Sinne von Art. 5 Abs. 3 dieser Ausführungsbestimmungen sichergestellt sein.
-
-###### Art. 12 b. Auszahlung
-
-<sup>1</sup> Mit Teilzahlungen werden höchstens 80 Prozent des zugesicherten Beitrags ausbezahlt.
-
-<sup>2</sup> Die Schlusszahlung erfolgt nach Abnahme des unterstützten Bauobjekts durch das Amt für Landwirtschaft und Umwelt.
-
-###### Art. 13 Weitere Bestimmungen
-
-<sup>1</sup> Bei Zweckentfremdung sind die geleisteten Beiträge ganz oder teilweise zurückzuerstatten. In begründeten Fällen kann das Volkswirtschaftsdepartement ausnahmsweise eine Zweckentfremdung bewilligen.
-
-<sup>2</sup> Folgende Bestimmungen des Bundesrechts gelten sinngemäss:
-
-- a. persönliche Voraussetzungen (Art. 7 und 8 SVV[^6]);
-- b. Baubeginn (Art. 31 Abs. 1 und 2 SVV);
-- c. Unterhalt (Art. 103 Abs. 2 LwG[^7]);
-- d. Handänderung des unterstützten Objekts mit Gewinn (Art. 91 LwG);
-- e. Grundbuchanmerkung (Art. 104 LwG);
-- f. nachträgliche Projektänderungen (Art. 32 Abs. 2 SVV);
-- g. Rückerstattung aus andern Gründen (Art. 39 Abs. 1 SVV).
+###### Art. 9–13 \* …
 
 # 4. Ergänzende Bestimmungen für Finanzhilfen auf Alpen
 
@@ -160,6 +128,8 @@ beschliesst:
 <sup>1</sup> Vor dem Inkrafttreten dieser Ausführungsbestimmungen eingereichte Gesuche werden, soweit mit dem Bundesrecht vereinbar, nach altem Recht beurteilt.
 
 <sup>2</sup> Dies gilt auch in Bezug auf den Nachtrag vom 3. Dezember 2013. \*
+
+<sup>3</sup> Die Ausrichtung von Beiträgen an Wohnbausanierungen gemäss bisherigem Recht[^6] erfolgt längstens bis am 31. Juli 2019 und nur im Rahmen der verfügbaren finanziellen Mittel. Das Verbot der Zweckentfremdung bzw. die Pflicht zur Rückerstattung von Beiträgen gemäss bisherigem Recht[^7] gilt weiterhin für alle ausbezahlten Beiträge. \*
 
 ###### Art. 16 Aufhebung bisherigen Rechts
 
@@ -179,7 +149,8 @@ geändert durch
 
 - Nachtrag vom 27. April 2010, in Kraft seit 1. Mai 2010 (OGS 2010, 25)
 - Nachtrag vom 3. Dezember 2013, in Kraft seit 1. Januar 2014 (OGS 2013, 49 und 50),
-- Nachtrag vom 22. März 2016, in Kraft seit 1. Mai 2016 (OGS 2016, 20)
+- Nachtrag vom 22. März 2016, in Kraft seit 1. Mai 2016 (OGS 2016, 20),
+- Ausführungsbestimmungen über das Konsolidierung- und Aufgabenüberprüfungspaket vom 8. November 2016 (OGS 2016, 64)
 
 OGS 2008, 23
 
@@ -208,6 +179,13 @@ OGS 2008, 23
 | 22.03.2016 | 01.05.2016 | Art. 8 Abs. 2, a. | aufgehoben | OGS 2016, 20 |
 | 22.03.2016 | 01.05.2016 | Art. 8 Abs. 2, b. | aufgehoben | OGS 2016, 20 |
 | 22.03.2016 | 01.05.2016 | Art. 8 Abs. 5 | eingefügt | OGS 2016, 20 |
+| 08.11.2016 | 01.01.2017 | Titel 3. | aufgehoben | OGS 2016, 64 |
+| 08.11.2016 | 01.01.2017 | Art. 9 | aufgehoben | OGS 2016, 64 |
+| 08.11.2016 | 01.01.2017 | Art. 10 | aufgehoben | OGS 2016, 64 |
+| 08.11.2016 | 01.01.2017 | Art. 11 | aufgehoben | OGS 2016, 64 |
+| 08.11.2016 | 01.01.2017 | Art. 12 | aufgehoben | OGS 2016, 64 |
+| 08.11.2016 | 01.01.2017 | Art. 13 | aufgehoben | OGS 2016, 64 |
+| 08.11.2016 | 01.01.2017 | Art. 15 Abs. 3 | eingefügt | OGS 2016, 64 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -232,14 +210,21 @@ OGS 2008, 23
 | Art. 8 Abs. 3 | 03.12.2013 | 01.01.2014 | aufgehoben | OGS 2013, 49 und 50 |
 | Art. 8 Abs. 4 | 03.12.2013 | 01.01.2014 | aufgehoben | OGS 2013, 49 und 50 |
 | Art. 8 Abs. 5 | 22.03.2016 | 01.05.2016 | eingefügt | OGS 2016, 20 |
+| Titel 3. | 08.11.2016 | 01.01.2017 | aufgehoben | OGS 2016, 64 |
+| Art. 9 | 08.11.2016 | 01.01.2017 | aufgehoben | OGS 2016, 64 |
+| Art. 10 | 08.11.2016 | 01.01.2017 | aufgehoben | OGS 2016, 64 |
 | Art. 11 | 27.04.2010 | 01.05.2010 | totalrevidiert | OGS 2010, 25 |
+| Art. 11 | 08.11.2016 | 01.01.2017 | aufgehoben | OGS 2016, 64 |
+| Art. 12 | 08.11.2016 | 01.01.2017 | aufgehoben | OGS 2016, 64 |
+| Art. 13 | 08.11.2016 | 01.01.2017 | aufgehoben | OGS 2016, 64 |
 | Art. 15 Abs. 2 | 03.12.2013 | 01.01.2014 | eingefügt | OGS 2013, 49 und 50 |
+| Art. 15 Abs. 3 | 08.11.2016 | 01.01.2017 | eingefügt | OGS 2016, 64 |
 
 [^1]: GDB 921.1
 [^2]: GDB 710.212
 [^3]: SR 211.412.110
 [^4]: SR 910.91
 [^5]: SR 913.1
-[^6]: SR 913.1
-[^7]: SR 910.1
+[^6]: Art. 9 bis 13 dieser Ausführungsbestimmungen, Fassung in Kraft bis 31. Dezember 2016
+[^7]: Art. 13 dieser Ausführungsbestimmungen, Fassung in Kraft bis 31. Dezember 2016
 [^8]: OGS 2004, 10
