@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "419.11"
 title: "Verordnung über die Ausrichtung von Ausbildungsbeiträgen"
 lang: "de"
-version: "2014-08-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/419.11/versions/858/show_as_json"
+version: "2017-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/419.11/versions/1111/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13546"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Ausrichtung von Ausbildungsbeiträgen
 
 (Stipendienverordnung)
 
-vom 16.04.2014 (Stand 01.08.2014)
+vom 16.04.2014 (Stand 01.01.2017)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -148,7 +148,7 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat legt Höchst- und Mindestansätze für die Ausbildungsbeiträge sowie die Höhe der Ausbildungsbeiträge bei Teilzeitausbildungen in Ausführungsbestimmungen fest.
 
-<sup>2</sup> Er regelt das Verhältnis von Stipendien zu Darlehen für die Erstausbildung auf der Tertiärstufe in Ausführungsbestimmungen. Vom berechneten Ausbildungsbeitrag dürfen höchstens 20 Prozent als Darlehen ausbezahlt werden.
+<sup>2</sup> Er regelt das Verhältnis von Stipendien zu Darlehen für die Erstausbildung auf der Tertiärstufe in Ausführungsbestimmungen. Vom berechneten Ausbildungsbeitrag dürfen höchstens 30 Prozent als Darlehen ausbezahlt werden. \*
 
 ###### Art. 14 Dauer der Beitragsgewährung
 
@@ -213,6 +213,10 @@ Aufgebobene Erlasse:
 
 Verordnung über Ausbildungsbeiträge vom 23. April 1992 (OGS 1993, 22, OGS 1997, 116, OGS 2001, 83, OGS 2004, 73, OGS 2007, 13, OGS 2007, 38, OGS 2012, 29 und 43)
 
+Geändert durch:
+
+- das Gesetz über das Konsolidierungs- und Aufgabenüberprüfungspaket vom 19. Mai 2016 (OGS 2016, 35), Botschaft und Vorlage des Regierungsrats vom 15. Dezember 2015, Kantonsratssitzungen vom 14. April und 19. Mai 2016 (22.15.07), in Kraft seit 1. Januar 2017 (OGS 2016, 35 und 44)
+
 OGS 2014, 18
 
 # Änderungstabelle - Nach Beschluss
@@ -220,12 +224,14 @@ OGS 2014, 18
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 16.04.2014 | 01.08.2014 | Erlass | Erstfassung | OGS 2014, 18 |
+| 19.05.2016 | 01.01.2017 | Art. 13 Abs. 2 | geändert | OGS 2016, 35 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 16.04.2014 | 01.08.2014 | Erstfassung | OGS 2014, 18 |
+| Art. 13 Abs. 2 | 19.05.2016 | 01.01.2017 | geändert | OGS 2016, 35 |
 
 [^1]: GDB 410.1
 [^2]: SR 0.142.112.681
