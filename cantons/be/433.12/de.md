@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.12"
 title: "Mittelschulgesetz"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/131547/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/131552/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23395"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 433.12
 
 Mittelschulgesetz (MiSG)
-vom 27.03.2007 (Stand 01.08.2015)
+vom 27.03.2007 (Stand 01.01.2017)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 43 der Kantonsverfassung1),
@@ -971,19 +971,37 @@ Schulgeldbeiträge abzuschliessen.
 Art. 67
 Datenschutz
 1
-Der Regierungsrat regelt die Bearbeitung und Bekanntgabe nicht besonders
-schützenswerter Personendaten an den Schulen durch Verordnung.
+Die Bearbeitung und die Bekanntgabe von Personendaten von Schülerinnen
+und Schülern richten sich nach der Datenschutzgesetzgebung. *
 2
 
-Zur Qualitätssicherung des Aufnahmeverfahrens dürfen die Zeugnisnoten der
-Schülerinnen und Schüler am Ende des ersten Semesters den Behörden der
-vorher besuchten Schulen mitgeteilt werden.
+Zusätzlich können die mit dem Vollzug dieses Gesetzes betrauten Personen
+einander im Einzelfall Daten von Schülerinnen und Schülern, einschliesslich
+besonders schützenswerter Daten, bekannt geben, wenn diese zur Erfüllung
+der jeweiligen gesetzlichen Aufgabe zwingend erforderlich sind. Besondere Geheimhaltungspflichten bleiben vorbehalten. *
+3
+
+Zusätzlich können die mit dem Vollzug dieses Gesetzes betrauten Personen
+Daten von Schülerinnen und Schülern, einschliesslich besonders schützenswerter Daten, bekannt geben an die Behörden der abgebenden Schulen, wenn
+die Bekanntgabe der Qualitätssicherung der Schullaufbahnentscheide dient. *
+4
+
+Die Datenbearbeitung und -bekanntgabe in der interinstitutionellen Zusammenarbeit (IIZ) richten sich nach der kantonalen Arbeitsmarktgesetzgebung. *
+5
+
+Der Regierungsrat regelt die Bearbeitung nicht besonders schützenswerter
+Personendaten durch Verordnung. *
 Art. 68
 Rechtspflege
 1
 Gegen Verfügungen, die gestützt auf dieses Gesetz erlassen werden, kann
 Beschwerde bei der Erziehungsdirektion geführt werden. Vorbehalten bleibt
 Absatz 4. *
+
+19
+
+433.12
+
 2
 
 Verfügungen und Beschwerdeentscheide der Erziehungsdirektion können
@@ -996,13 +1014,6 @@ Rechtsverletzungen hin überprüft.
 
 Gegen Verfügungen, die gestützt auf dieses Gesetz von kommunalen Behörden erlassen werden, kann Beschwerde gemäss den Bestimmungen der
 Volksschulgesetzgebung geführt werden. *
-1)
-
-BSG 155.21
-
-19
-
-433.12
 
 9 Vollzug
 Art. 69
@@ -1041,6 +1052,15 @@ Art. 71
 Bisherige Bildungsgänge
 1
 Schülerinnen und Schüler, die Bildungsgänge nach bisherigem Recht begonnen haben, schliessen diese auch nach bisherigem Recht ab.
+
+1)
+
+BSG 155.21
+
+433.12
+
+20
+
 Art. 72
 Hängige Verfahren
 1
@@ -1051,11 +1071,6 @@ Kommissionen
 Die nach bisherigem Recht bestellten Kommissionen bleiben bis zum Ablauf
 der Amtsdauer im Amt und erfüllen ab Inkrafttreten dieses Gesetzes die neu
 zugewiesenen Aufgaben.
-
-433.12
-
-20
-
 Art. 74
 Änderung von Erlassen
 1
@@ -1098,8 +1113,10 @@ Inkrafttreten
 1
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
+21
 Bern, 27. März 2007
 
+433.12
 Im Namen des Grossen Rates
 Der Präsident: Lüthi
 Der Staatsschreiber: Nuspliger
@@ -1107,9 +1124,9 @@ Der Staatsschreiber: Nuspliger
 RRB Nr. 1888 vom 7. November 2007:
 Inkraftsetzung auf den 1. August 2008
 
-21
-
 433.12
+
+22
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -1130,6 +1147,11 @@ Beschluss
 21.03.2012
 21.03.2012
 21.01.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
 
 Inkrafttreten
 01.08.2008
@@ -1149,6 +1171,11 @@ Inkrafttreten
 01.08.2012
 01.08.2013
 01.08.2015
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Element
 Erlass
@@ -1168,6 +1195,11 @@ Art. 48 Abs. 4
 Art. 50 Abs. 2
 Art. 68 Abs. 4
 Art. 21 Abs. 1
+Art. 67 Abs. 1
+Art. 67 Abs. 2
+Art. 67 Abs. 3
+Art. 67 Abs. 4
+Art. 67 Abs. 5
 
 Änderung
 Erstfassung
@@ -1187,6 +1219,11 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 08-7
@@ -1206,10 +1243,15 @@ BAG-Fundstelle
 12-61
 12-61
 15-46
+16-068
+16-068
+16-068
+16-068
+16-068
+
+23
 
 433.12
-
-22
 
 Änderungstabelle - nach Artikel
 Element
@@ -1228,6 +1270,11 @@ Art. 48 Abs. 4
 Art. 50 Abs. 2
 Art. 57
 Art. 58
+Art. 67 Abs. 1
+Art. 67 Abs. 2
+Art. 67 Abs. 3
+Art. 67 Abs. 4
+Art. 67 Abs. 5
 Art. 68 Abs. 1
 Art. 68 Abs. 4
 
@@ -1247,6 +1294,11 @@ Beschluss
 21.03.2012
 01.02.2011
 01.02.2011
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
 29.10.2008
 21.03.2012
 
@@ -1266,6 +1318,11 @@ Inkrafttreten
 01.08.2012
 01.08.2012
 01.08.2012
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2009
 01.08.2013
 
@@ -1287,6 +1344,11 @@ Titel geändert
 aufgehoben
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
 
 BAG-Fundstelle
 08-7
@@ -1304,5 +1366,10 @@ BAG-Fundstelle
 12-61
 11-105 | 12-11
 11-105 | 12-11
+16-068
+16-068
+16-068
+16-068
+16-068
 08-123
 12-61
