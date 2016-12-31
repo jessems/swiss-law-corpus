@@ -3,46 +3,42 @@ jurisdiction: "FR"
 number: "831.0.12"
 title: "Verordnung über die Richtsätze für die Bemessung der materiellen Hilfe nach dem Sozialhilfegesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/18895/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/220197/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4398"
 format: "pdf"
 ---
 
 831.0.12
-Verordnung
-vom 2. Mai 2006
+Verordnung über die Richtsätze für die Bemessung der
+materiellen Hilfe nach dem Sozialhilfegesetz
+vom 02.05.2006 (Fassung in Kraft getreten am 01.01.2017)
 
-über die Richtsätze für die Bemessung der materiellen Hilfe
-nach dem Sozialhilfegesetz
 Der Staatsrat des Kantons Freiburg
-gestützt auf den Artikel 22a des Sozialhilfegesetzes vom 14. November
-1991 (SHG);
+gestützt auf den Artikel 22a des Sozialhilfegesetzes vom 14. November 1991
+(SHG);
 gestützt auf die Richtlinien der Schweizerischen Konferenz für Sozialhilfe
 über die Ausgestaltung und Bemessung der Sozialhilfe;
 in Erwägung:
-Die von der Schweizerischen Konferenz für Sozialhilfe (SKOS)
-veröffentlichten Richtsätze für die Bemessung der materiellen Hilfe an
-bedürftige Personen haben Referenzwert (s. Art. 22a SHG). Im Jahr 2005
-hat die SKOS die Richtsätze einer Teilrevision unterzogen. Die Revision
-wurde den Kantonen von der Konferenz der kantonalen Sozialdirektorinnen
-und -direktoren zur Anwendung anempfohlen.
+Die von der Schweizerischen Konferenz für Sozialhilfe (SKOS) veröffentlichten Richtsätze für die Bemessung der materiellen Hilfe an bedürftige Personen haben Referenzwert (s. Art. 22a SHG). Im Jahr 2005 hat die SKOS die
+Richtsätze einer Teilrevision unterzogen. Die Revision wurde den Kantonen
+von der Konferenz der kantonalen Sozialdirektorinnen und -direktoren zur
+Anwendung anempfohlen.
 Die monatliche Pauschale II und der Zuschlag ab der dritten Person über 16
 Jahre sind abgeschafft worden.
 Das Hauptziel der Revision besteht darin, die Sozialhilfe verstärkt auf die
 berufliche und soziale Integration auszurichten. Zu diesem Zweck gilt der
-Vorrang den Integrationsmassnahmen und wird ein Freibetrag auf das
-Erwerbseinkommen anstelle der bisher geltenden Erwerbsunkosten
-eingeführt. Der Betrag für den Grundbedarf wird gesenkt, jedoch erfolgt ein
-Ausgleich in Form einer minimalen Integrationszulage, sofern die
-unterstützte Person sich um ihre Eingliederung bemüht.
-Es wird eine Integrationszulage für Alleinerziehende eingeführt.
-Ausserdem wird das Thema Sanktionen detaillierter behandelt.
-Die Sozialkommissionen und die interessierten Kreise wurden gemäss
-Artikel 22a SHG angehört.
+Vorrang den Integrationsmassnahmen und wird ein Freibetrag auf das Erwerbseinkommen anstelle der bisher geltenden Erwerbsunkosten eingeführt.
+Der Betrag für den Grundbedarf wird gesenkt, jedoch erfolgt ein Ausgleich in
+Form einer minimalen Integrationszulage, sofern die unterstützte Person sich
+um ihre Eingliederung bemüht.
+Es wird eine Integrationszulage für Alleinerziehende eingeführt. Ausserdem
+wird das Thema Sanktionen detaillierter behandelt.
+Die Sozialkommissionen und die interessierten Kreise wurden gemäss Artikel 22a SHG angehört.
 Auf Antrag der Direktion für Gesundheit und Soziales,
 
 beschliesst:
+
 1
 
 831.0.12
@@ -50,202 +46,180 @@ beschliesst:
 Sozialhilfe, Bemessung der materiellen Hilfe – V
 
 Art. 1
-1 Allen Bedürftigen, die zu Hause leben und ihren Haushalt führen, steht
-
-eine Pauschale für ihren Lebensunterhalt zu.
-
-2 Die Ausgabenpositionen, die dieser Unterhaltspauschale zugrunde liegen,
-
+1
+Allen Bedürftigen, die zu Hause leben und ihren Haushalt führen, steht eine
+Pauschale für ihren Lebensunterhalt zu.
+2
+Die Ausgabenpositionen, die dieser Unterhaltspauschale zugrunde liegen,
 sind Gegenstand einer Weisung der Direktion für Gesundheit und Soziales
 (die Direktion).
-3 Die monatliche Unterhaltspauschale bestimmt sich nach der Zahl der
-Personen, die im gleichen Haushalt leben.
+3
+Die monatliche Unterhaltspauschale bestimmt sich nach der Zahl der Personen, die im gleichen Haushalt leben.
 Art. 2
+1
 Die monatlichen Unterhaltspauschalen betragen:
 Haushaltsgrösse
 
-Monatliche
-Pauschale
-
-Äquivalenzskala:
+Monatliche Pauschale Äquivalenzskala:
 Multiplikator
 
-Fr.
-
-Monatliche Pauschale
-je Person (gerundet)
-Fr.
+Monatliche Pauschale je Person (gerundet)
 
 1 Person
 
-977.–
+Fr. 986
 
 1,00
 
-977.–
+Fr. 986
 
 2 Personen
 
-1 495.–
+Fr. 1'509
 
 1,53
 
-748.–
+Fr. 755
 
 3 Personen
 
-1 818.–
+Fr. 1'834
 
 1,86
 
-606.–
+Fr. 611
 
 4 Personen
 
-2 090.–
+Fr. 2'110
 
 2,14
 
-523.–
+Fr. 528
 
 5 Personen
 
-2 364.–
+Fr. 2'386
 
 2,42
 
-473.–
+Fr. 477
 
-6 Personen
-
-2 638.–
-
-2,70
-
-440.–
-
-7 Personen
-
-2 912.–
-
-2,98
-
-416.–
-
-je weitere Person
-
-+ 274.–
-
-+ 0,28
+je weitere Person + Fr. 200
 
 Art. 3
-Eine minimale Integrationszulage von monatlich 100 Franken erhalten
-nicht erwerbstätige Personen über 16 Jahren, die sich um ihre soziale
-und/oder berufliche Integration bemühen und nicht in der Lage oder
-imstande sind, an einer Massnahme zur sozialen Eingliederung
-teilzunehmen.
+1
+Die monatliche Unterhaltspauschale für Personen zwischen dem vollendeten 18. und dem vollendeten 25. Altersjahr, die alleine in ihrem eigenen
+Haushalt leben, keine Ausbildung absolvieren, an keiner Massnahme zur
+sozialen und beruflichen Eingliederung teilnehmen und keiner angemessenen
+Erwerbstätigkeit nachgehen, entspricht der um 20 % gekürzten monatlichen
+Unterhaltspauschale nach Artikel 2. Diese Kürzung gilt nicht für Personen,
+die elterliche Pflichten wahrnehmen.
 Art. 4
-Eine als Anreiz gedachte Integrationszulage von monatlich 250 Franken
-erhalten nicht erwerbstätige Personen über 16 Jahren, die einen Vertrag zur
-
+1
+Nicht erwerbstätige Personen, die das 16. Lebensjahr vollendet haben und
+die spezifische Schritte zur sozialen und/oder beruflichen Eingliederung unternommen haben, erhalten eine monatliche Integrationszulage von 100 Franken.
+2
+Diese Zulage beträgt monatlich 250 Franken, wenn die Personen im Rahmen eines sozialen Eingliederungsvertrags an einer Massnahme zur sozialen
+Eingliederung im Sinne von Artikel 4 Abs. 5 SHG teilnehmen.
 2
 
 Sozialhilfe, Bemessung der materiellen Hilfe – V
 
 831.0.12
 
-sozialen Eingliederung abschliessen, in dem die als Gegenleistung
-anerkannte soziale Eingliederungsmassnahme festgelegt ist.
 Art. 5
-1 Ein Freibetrag von monatlich 400 Franken auf das Erwerbseinkommen
-wird Personen über 16 Jahren gewährt, die während mindestens eines
-ganzen Monats vollzeitlich erwerbstätig sind.
-2 Bei einer teilzeitlichen Erwerbstätigkeit wird der Freibetrag im jeweiligen
+1
+Ein Freibetrag von monatlich 400 Franken auf das Erwerbseinkommen wird
+Personen über 16 Jahren gewährt, die während mindestens eines ganzen Monats vollzeitlich erwerbstätig sind.
+2
+Bei einer teilzeitlichen Erwerbstätigkeit wird der Freibetrag im jeweiligen
 Verhältnis gekürzt; er beträgt jedoch mindestens 200 Franken je Monat.
 Art. 6
-Eine Integrationszulage für Alleinerziehende von monatlich 200 Franken
-erhalten allein stehende Personen mit einem oder mehreren
-unterhaltsberechtigten Kindern unter 16 Jahren.
-Art. 7
-1 Integrationszulagen können mehreren Personen im gleichen Haushalt
-erteilt werden.
-2 Der monatliche Höchstbetrag aller Integrationszulagen und EinkommensFreibeträge zusammen beträgt 850 Franken je Haushalt.
-Art. 8
-Weitere effektive Kosten, die aus einer Erwerbstätigkeit oder einer
-unbezahlten Tätigkeit entstehen, sind in den Ausgaben eines SozialhilfeBudgets zu berücksichtigen, namentlich eine Entschädigung für auswärts
-eingenommene Mahlzeiten (10 Franken je Mahlzeit, jedoch höchstens 200
-Franken im Monat) und für Fahrkosten.
-Art. 9
-Personen, die in einem Pflegeheim für Betagte leben, erhalten statt der
-Unterhaltspauschale einen monatlichen Pauschalbetrag von 300 Franken für
-ihre persönlichen Ausgaben, die nicht im Pensionspreis inbegriffen sind,
-wie etwa für Taschengeld, Kleidung, Schuhe, Coiffeur, Telefonkosten.
-Art. 10
-1 Die minimale materielle Hilfe für den Lebensunterhalt (absolutes
-Existenzminimum) nach Artikel 4a Abs. 2 SHG liegt 15 % unter den
-Pauschalbeträgen nach Artikel 2 dieser Verordnung.
-2 Bei schweren Pflichtversäumnissen werden die Pauschalbeträge nach
-Artikel 2 dieser Verordnung um 15 % gekürzt.
 
+…
+
+Art. 7
+1
+Integrationszulagen können mehreren Personen im gleichen Haushalt erteilt
+werden.
+2
+Der monatliche Höchstbetrag aller Integrationszulagen und EinkommensFreibeträge zusammen beträgt 850 Franken je Haushalt.
+Art. 8
+1
+Weitere effektive Kosten, die aus einer Erwerbstätigkeit oder einer unbezahlten Tätigkeit entstehen, sind in den Ausgaben eines Sozialhilfe-Budgets
+zu berücksichtigen, namentlich eine Entschädigung für auswärts eingenommene Mahlzeiten (10 Franken je Mahlzeit, jedoch höchstens 200 Franken im
+Monat) und für Fahrkosten.
+Art. 9
+1
+Personen, die in einem Pflegeheim für Betagte leben, erhalten statt der Unterhaltspauschale einen monatlichen Pauschalbetrag von 300 Franken für ihre
+persönlichen Ausgaben, die nicht im Pensionspreis inbegriffen sind, wie etwa
+für Taschengeld, Kleidung, Schuhe, Coiffeur, Telefonkosten.
+Art. 10
+1
+Die minimale materielle Hilfe für den Lebensunterhalt (absolutes Existenzminimum) nach Artikel 4a Abs. 2 SHG liegt 15 % unter den Pauschalbeträgen nach Artikel 2.
+2
+Bei Pflichtversäumnissen können die Pauschalbeträge nach Artikel 2 im
+Rahmen von Sanktionen um 5 bis 30 % gekürzt werden.
+3
+Die Kürzungen dürfen höchstens zwölf Monate dauern. Kürzungen von
+20 % und mehr dürfen höchstens sechs Monate dauern und nicht ohne Neubeurteilung verlängert werden.
+4
+Bei den Kürzungen werden die Konsequenzen für die Kinder der Unterstützungseinheit berücksichtigt. Ausserdem entsprechen sie dem Grundsatz der
+Verhältnismässigkeit.
 3
 
 Sozialhilfe, Bemessung der materiellen Hilfe – V
 
 831.0.12
 
-Eine Einstellung von Unterstützungsleistungen für die Deckung des
-Grundbedarfs (Lebensunterhalt, Wohnen, Gesundheit) ist ausnahmsweise
-dann zulässig, wenn die unterstützte Person sich ausdrücklich und
-wiederholt weigert, eine ihr zumutbare und zur Verfügung stehende
-Beschäftigung anzunehmen oder einen ihr zustehenden Anspruch auf
-Ersatzeinkommen geltend zu machen.
-3
+Eine Einstellung von Unterstützungsleistungen für die Deckung des Grundbedarfs (Lebensunterhalt, Wohnen, Gesundheit) ist ausnahmsweise dann zulässig, wenn die unterstützte Person sich ausdrücklich und wiederholt weigert, eine ihr zumutbare und zur Verfügung stehende Beschäftigung anzunehmen oder einen ihr zustehenden Anspruch auf Ersatzeinkommen geltend zu
+machen.
+5
 
 Art. 11
-Die Deckung des Grundbedarfs umfasst ausser der monatlichen
-Unterhaltspauschale die Wohnungskosten (einschliesslich laufende Kosten)
-und die Kosten der medizinischen Grundversorgung (einschliesslich Kosten
-konservierender Zahnbehandlungen).
-2 Bei der Festsetzung der Höchstbeträge für den Mietzins berücksichtigt das
-Kantonale Sozialamt die Situation auf dem regionalen Wohnungsmarkt.
 1
-
+Die Deckung des Grundbedarfs umfasst ausser der monatlichen Unterhaltspauschale die Wohnungskosten (einschliesslich laufende Kosten) und die
+Kosten der medizinischen Grundversorgung (einschliesslich Kosten konservierender Zahnbehandlungen).
+2
+Bei der Festsetzung der Höchstbeträge für den Mietzins berücksichtigt das
+Kantonale Sozialamt die Situation auf dem regionalen Wohnungsmarkt.
 Art. 12
+1
 Die situationsbedingten Leistungen decken bestimmte Bedürfnisse, die auf
 den Gesundheitszustand oder die besondere wirtschaftliche und familiäre
-Lage der unterstützten Person zurückzuführen sind. Sie werden nur
-gewährt, wenn sie sich bei eingehender Prüfung als notwendig erweisen.
+Lage der unterstützten Person zurückzuführen sind. Sie werden nur gewährt,
+wenn sie sich bei eingehender Prüfung als notwendig erweisen.
 Art. 13
+1
 Sämtliche Einkünfte und das Vermögen der unterstützten Person und aller
-Personen, die mit ihr im gleichen Haushalt leben, werden in der
-Berechnung des Budgets für die materielle Hilfe berücksichtigt.
+Personen, die mit ihr im gleichen Haushalt leben, werden in der Berechnung
+des Budgets für die materielle Hilfe berücksichtigt.
 Art. 14
+1
 Nicht als Sozialhilfeleistungen gelten namentlich:
 a) …
 b) Mindestbeiträge an die AHV;
 c) Steuern;
 d) Schulden;
 e) Begräbniskosten;
-f) Aufwendungen für den Vollzug von Freiheitsstrafen und weiteren
-strafrechtlichen Massnahmen.
-Art. 15
-Die Prämien für die obligatorische Krankenversicherung nach Abzug der
-vom Kanton zugestandenen Prämienverbilligung und die von der
-obligatorischen Krankenversicherung nicht gedeckten Kosten, das heisst
+f)
+Aufwendungen für den Vollzug von Freiheitsstrafen und weiteren strafrechtlichen Massnahmen.
+
 4
 
 Sozialhilfe, Bemessung der materiellen Hilfe – V
 
 831.0.12
 
-Kostenbeteiligungen (Selbstbehalt), Franchisen, Verzugszinse und
-Betreibungskosten, gelten als Sozialhilfeleistungen für bedürftige Personen
-nach SHG.
+Art. 15
+1
+Die Prämien für die obligatorische Krankenversicherung nach Abzug der
+vom Kanton zugestandenen Prämienverbilligung und die von der obligatorischen Krankenversicherung nicht gedeckten Kosten, das heisst Kostenbeteiligungen (Selbstbehalt), Franchisen, Verzugszinse und Betreibungskosten, gelten als Sozialhilfeleistungen für bedürftige Personen nach SHG.
 Art. 16
-1 Von den Bemessungsrichtsätzen nach dieser Verordnung nicht betroffen
-
+1
+Von den Bemessungsrichtsätzen nach dieser Verordnung nicht betroffen
 sind:
-
 a) Asylsuchende;
 b) vorläufig aufgenommene Personen;
 c) schutzbedürftige Personen ohne Aufenthaltsbewilligung;
@@ -253,31 +227,24 @@ d) Personen mit einem rechtskräftigen Nichteintretensentscheid (NEE);
 e) Personen, die sich im Kanton aufhalten, vorübergehend anwesend oder
 ohne Aufenthaltsbewilligung im Kanton sind.
 2
-Die Bemessungsrichtsätze für diese Personen sind in der
-Spezialgesetzgebung geregelt.
+Die Bemessungsrichtsätze für diese Personen sind in der Spezialgesetzgebung geregelt.
 Art. 17
-Für alle Bereiche, die in dieser Verordnung nicht speziell geregelt sind,
-gelten die Richtlinien der SKOS für die Ausgestaltung und Bemessung der
-Sozialhilfe. Vorbehalten bleibt die Spezialgesetzgebung.
+1
+Für alle Bereiche, die in dieser Verordnung nicht speziell geregelt sind, gelten die Richtlinien der SKOS für die Ausgestaltung und Bemessung der Sozialhilfe. Vorbehalten bleibt die Spezialgesetzgebung.
 Art. 18
-1 Die Direktion erlässt Weisungen für die Anwendung dieser Verordnung
-
-sowie über die SKOS-Richtlinien.
-Sie erstellt auf Ende Juni 2008 einen Bericht zuhanden des Staatsrats, in
-dem sie die finanziellen Auswirkungen der Anwendung der neuen
-Richtsätze für die Bemessung der materiellen Hilfe beurteilt.
+1
+Die Direktion erlässt Weisungen für die Anwendung dieser Verordnung sowie über die SKOS-Richtlinien.
 2
-
-3 Sie kann bestimmte Aufgaben dem Kantonalen Sozialamt übertragen.
-
+Sie erstellt auf Ende Juni 2008 einen Bericht zuhanden des Staatsrats, in
+dem sie die finanziellen Auswirkungen der Anwendung der neuen Richtsätze
+für die Bemessung der materiellen Hilfe beurteilt.
+3
+Sie kann bestimmte Aufgaben dem Kantonalen Sozialamt übertragen.
 Art. 19
+1
 Das Ausführungsreglement vom 30. November 1999 zum Sozialhilfegesetz
 (ARSHG; SGF 831.0.11) wird wie folgt geändert:
-…
-Art. 20
-Die Verordnung vom 8. September 2003 über die Richtsätze für die
-Bemessung der materiellen Hilfe nach dem Sozialhilfegesetz (SGF
-831.0.12) wird aufgehoben.
+...
 
 5
 
@@ -285,8 +252,139 @@ Sozialhilfe, Bemessung der materiellen Hilfe – V
 
 831.0.12
 
+Art. 20
+1
+Die Verordnung vom 8. September 2003 über die Richtsätze für die Bemessung der materiellen Hilfe nach dem Sozialhilfegesetz (SGF 831.0.12) wird
+aufgehoben.
 Art. 21
-Diese Verordnung tritt am 1. Januar 2007 in Kraft, mit Ausnahme von
-Artikel 15; dieser wird rückwirkend auf den 1. Januar 2006 in Kraft gesetzt.
+1
+Diese Verordnung tritt am 1. Januar 2007 in Kraft, mit Ausnahme von Artikel 15; dieser wird rückwirkend auf den 1. Januar 2006 in Kraft gesetzt.
 
 6
+
+831.0.12
+
+Sozialhilfe, Bemessung der materiellen Hilfe – V
+Änderungstabelle – Nach Beschlussdatum
+Beschluss
+02.05.2006
+02.05.2006
+16.08.2011
+27.08.2013
+27.08.2013
+04.07.2016
+04.07.2016
+04.07.2016
+04.07.2016
+23.08.2016
+
+Berührtes Element
+Erlass
+Art. 15
+Art. 2
+Art. 14
+Art. 15
+Art. 2
+Art. 3
+Art. 4
+Art. 10
+Art. 6
+
+Änderungstyp
+Grunderlass
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+
+Inkrafttreten
+01.01.2007
+01.01.2006
+01.01.2012
+01.01.2014
+01.01.2014
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+Quelle (ASF seit 2002)
+2006_034
+2006_034
+2011_068
+2013_067
+2013_067
+2016_098
+2016_098
+2016_098
+2016_098
+2016_104
+
+Inkrafttreten
+01.01.2007
+01.01.2012
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2014
+01.01.2006
+01.01.2014
+
+Quelle (ASF seit 2002)
+2006_034
+2011_068
+2016_098
+2016_098
+2016_098
+2016_104
+2016_098
+2013_067
+2006_034
+2013_067
+
+Änderungstabelle – Nach Artikel
+Berührtes Element
+Erlass
+Art. 2
+Art. 2
+Art. 3
+Art. 4
+Art. 6
+Art. 10
+Art. 14
+Art. 15
+Art. 15
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+
+Beschluss
+02.05.2006
+16.08.2011
+04.07.2016
+04.07.2016
+04.07.2016
+23.08.2016
+04.07.2016
+27.08.2013
+02.05.2006
+27.08.2013
+
+7
