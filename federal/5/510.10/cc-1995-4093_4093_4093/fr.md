@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4093_4093_4093"
 title: "Loi fédérale du 3 février 1995 sur l'armée et l'administration militaire (Loi sur l'armée, LAAM)"
 short: "LAAM"
 lang: "fr"
-version: "2016-09-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4093_4093_4093/20160913/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4093_4093_4093-20160913-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4093_4093_4093/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4093_4093_4093-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’armée et l’administration militaire
 510.10
 
 (Loi sur l’armée, LAAM)1
-du 3 février 1995 (Etat le 13 septembre 2016)
+du 3 février 1995 (Etat le 1er janvier 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 40, al. 2, 58, al. 2, et 60, al. 1, de la Constitution2,3
@@ -389,7 +389,7 @@ Art. 1325
 Limites d’âge déterminant l’obligation d’accomplir
 du service militaire
 
-1 ...26
+1 …26
 2 Les obligations militaires s'éteignent: 27
 
 a.
@@ -491,8 +491,8 @@ séances des groupes des deux conseils.30
 tir un grade supérieur ou une nouvelle fonction.
 Art. 18
 
-Personnes exerçant des activités indispensables;
-exemption du service
+Personnes exerçant des activités indispensables; exemption
+du service
 
 1 Sont exemptés du service militaire tant qu’ils exercent leur fonction ou leur acti-
 
@@ -586,7 +586,7 @@ encore besoin, est réincorporée lorsque le motif de l’exemption est caduc.
 Nouvelle teneur selon le ch. II 7 de la L du 20 mars 2009 sur la réforme des chemins de
 fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 Nouvelle expression selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 6015; FF 2009 5331). Il a été tenu compte de cette mod.dans
+1er janv. 2011 (RO 2010 6015; FF 2009 5331). Il a été tenu compte de cette mod. dans
 tout le texte.
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
 (RO 2003 3957; FF 2002 816).
@@ -597,8 +597,8 @@ L sur l’armée
 
 Art. 20
 
-Nouvelle appréciation de l’aptitude au service;
-nouvelle incorporation
+Nouvelle appréciation de l’aptitude au service; nouvelle
+incorporation
 
 1 L’aptitude
 
@@ -1298,18 +1298,18 @@ des exercices réalisés avec des troupes étrangères.
 d’instruction dans un contexte international.
 Art. 48b68
 
-Instruction et perfectionnement du personnel médical militaire
+Instruction et formation continue du personnel médical militaire
 
-1 L’instruction et le perfectionnement du personnel médical militaire sont du ressort
+1 L’instruction
 
-de la Confédération, dans la mesure où ils ne s’effectuent pas dans une haute école.
-2 La Confédération garantit et coordonne l’instruction et le perfectionnement des
+et la formation continue du personnel médical militaire sont du
+ressort de la Confédération, dans la mesure où ils ne s’effectuent pas dans une haute
+école.
+
+2 La Confédération garantit et coordonne l’instruction et la formation continue des
 
 médecins militaires et des autres cadres des professions de la santé dans le domaine
 de la médecine militaire et de catastrophe.
-3 La Confédération exploite à cet effet un centre de compétences pour la médecine
-
-militaire et de catastrophe. Ce centre est une unité administrative du DDPS. Il peut
 
 66
 67
@@ -1323,14 +1323,18 @@ Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er
 Introduit par le ch. I de la LF du 6 oct. 2000 (RO 2001 2264; FF 2000 433). Nouvelle
 teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 6015; FF 2009 5331).
-Introduit par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 6015; FF 2009 5331).
+Introduit par le ch. I de la LF du 19 mars 2010 (RO 2010 6015; FF 2009 5331). Nouvelle
+teneur selon le ch. 21 de l’annexe à la LF du 20 juin 2014 sur la formation continue, en
+vigueur depuis le 1er janv. 2017 (RO 2016 689; FF 2013 3265).
 
 510.10
 
 L sur l’armée
 
-confier des mandats à des tiers pour appliquer des mesures de formation et de perfectionnement.
+3 La Confédération exploite à cet effet un centre de compétences pour la médecine
+
+militaire et de catastrophe. Ce centre est une unité administrative du DDPS. Il peut
+confier des mandats à des tiers pour appliquer des mesures de formation et de formation continue.
 
 Chapitre 2
 
@@ -1372,13 +1376,7 @@ En règle générale, ceux-ci doivent être effectués dans la formation d’inc
 égard, elle tient compte notamment des besoins de l’instruction et de l’aptitude à
 l’engagement.71
 Art. 5272
-Art. 53
 
-Travaux de préparation et de licenciement
-
-1 Les militaires peuvent être convoqués pour la préparation de services d’instruction
-
-et pour des travaux de licenciement.
 69
 70
 71
@@ -1396,9 +1394,15 @@ FF 2002 816).
 19
 
 510.10
+Art. 53
 
 Organisation et administration militaires
 
+Travaux de préparation et de licenciement
+
+1 Les militaires peuvent être convoqués pour la préparation de services d’instruction
+
+et pour des travaux de licenciement.
 2 Le Conseil fédéral fixe la durée de ces services.
 
 Art. 54
@@ -1446,15 +1450,6 @@ d’instruction dans une école de recrues. Ils assument, à leur échelon, la r
 
 20
 
-a.
-
-les autres services d’instruction permettant d’obtenir un grade supérieur,
-d’exercer une nouvelle fonction ou de se reconvertir;
-
-b.
-
-les services particuliers que les officiers et les sous-officiers doivent accomplir;
-
 Introduit par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
 (RO 2003 3957; FF 2002 816).
 Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le
@@ -1467,6 +1462,15 @@ Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le
 510.10
 
 L sur l’armée
+
+a.
+
+les autres services d’instruction permettant d’obtenir un grade supérieur,
+d’exercer une nouvelle fonction ou de se reconvertir;
+
+b.
+
+les services particuliers que les officiers et les sous-officiers doivent accomplir;
 
 c.
 
@@ -1510,9 +1514,6 @@ sont à la disposition du DDPS.79 En règle générale, cette situation s’appl
 2 Ils peuvent être convoqués à des services dans des écoles, des cours et dans l’ad-
 
 ministration militaire; les Suisses de l’étranger font exception.
-3 Le Conseil fédéral désigne les militaires qui ne sont pas incorporés dans une for-
-
-mation.
 
 77
 78
@@ -1531,6 +1532,9 @@ Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er
 
 Organisation et administration militaires
 
+3 Le Conseil fédéral désigne les militaires qui ne sont pas incorporés dans une for-
+
+mation.
 Art. 61
 
 Affectation à la protection civile ou dans d’autres domaines de la
@@ -1554,8 +1558,9 @@ Soutien de la Confédération
 
 1 Dans les limites des crédits accordés, la Confédération soutient les activités des
 
-associations et des sociétés militaires qui favorisent la formation et le perfectionnement hors du service, pour autant que ces activités soient dans l’intérêt de la défense
-nationale et respectent les prescriptions applicables en la matière.
+associations et des sociétés militaires qui favorisent la formation et la formation
+continue hors du service, pour autant que ces activités soient dans l’intérêt de la
+défense nationale et respectent les prescriptions applicables en la matière.80
 2 Elle soutient les sociétés de tir reconnues dans l’organisation d’exercices de tir
 
 avec armes et munitions d’ordonnance.
@@ -1589,6 +1594,17 @@ obligatoire avec le pistolet au lieu du fusil d’assaut.
 4 Il peut régler différemment la durée de l’obligation d’effectuer les tirs et prévoir
 
 des exceptions à cette obligation.
+80
+
+22
+
+Nouvelle teneur selon le ch. 21 de l’annexe à la LF du 20 juin 2014 sur la formation
+continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689; FF 2013 3265).
+
+510.10
+
+L sur l’armée
+
 5 Toute personne qui n’accomplit pas le tir obligatoire doit se présenter à un cours de
 
 tir non soldé pour retardataires. Si elle n’obtient pas le résultat minimum requis, elle
@@ -1596,12 +1612,6 @@ doit accomplir un cours de tir soldé.
 6 La Confédération indemnise les associations et sociétés reconnues pour l’organisa-
 
 tion et l’exécution des exercices fédéraux.
-
-22
-
-510.10
-
-L sur l’armée
 
 Chapitre 8
 
@@ -1617,15 +1627,15 @@ organisations de cette tâche. La participation à ces cours est volontaire.
 L’incorporation dans certaines armes ou dans certaines fonctions peut dépendre de la
 réussite d’un tel cours.
 
-Titre cinquième Engagement de l’armée et pouvoirs de police80
-Chapitre 1 Dispositions générales81
+Titre cinquième Engagement de l’armée et pouvoirs de police81
+Chapitre 1 Dispositions générales82
 Art. 65
 
-Genres d’engagements82
+Genres d’engagements83
 
 L’armée est engagée dans le cadre du service de promotion de la paix, du service
 d’appui et du service actif.
-Art. 65a83
+Art. 65a84
 
 Imputation du service de promotion de la paix et du service d’appui
 sur la durée totale des services d’instruction obligatoires
@@ -1641,10 +1651,10 @@ nent pas droit à la solde et ne sont pas imputés.
 le Conseil fédéral peut ordonner que le service d’appui ne soit pas imputé sur la
 durée totale des services d’instruction ou qu’il ne le soit qu’en partie.
 
-80
 81
 82
 83
+84
 
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
 (RO 2003 3957; FF 2002 816).
@@ -1665,7 +1675,7 @@ Chapitre 2
 
 Service de promotion de la paix
 
-Art. 6684
+Art. 6685
 
 Conditions préalables
 
@@ -1678,8 +1688,8 @@ politique extérieure et de sécurité de la Suisse.
 suisses spécialement formées à cet effet.
 3 L’inscription en vue d’une participation à un engagement de promotion de la paix
 
-est volontaire.85
-Art. 66a86
+est volontaire.86
+Art. 66a87
 
 Armement et engagement
 
@@ -1688,7 +1698,7 @@ Armement et engagement
 tion des personnes et des troupes engagées par la Suisse ainsi qu’à l’accomplissement de leur mission.
 2 La participation à des actions de combat destinées à imposer la paix est exclue.
 
-Art. 66b87
+Art. 66b88
 
 Compétences
 
@@ -1698,18 +1708,18 @@ Compétences
 gement.
 3 En cas d’engagement armé, il consulte les Commissions de politique extérieure et
 
-les Commissions de la politique de sécurité des deux conseils avant de l’ordonner. 88
+les Commissions de la politique de sécurité des deux conseils avant de l’ordonner. 89
 4 Lorsque l’effectif d’un engagement armé dépasse 100 militaires ou que celui-ci
 
 dure plus de trois semaines, l’engagement est soumis à l’approbation de l’Assemblée
 fédérale. En cas d’urgence, le Conseil fédéral peut demander l’approbation de
 l’Assemblée fédérale ultérieurement.
 
-84
 85
 86
 87
 88
+89
 
 24
 
@@ -1771,7 +1781,7 @@ Service d’appui en vue de renforcer l’état de préparation de l’armée
 
 Des états-majors militaires de conduite ou des troupes peuvent être mis sur pied en
 vue de renforcer l’état de préparation de l’armée.
-Art. 6989
+Art. 6990
 
 Service d’appui à l’étranger
 
@@ -1802,7 +1812,7 @@ le DDPS en cas de catastrophe en Suisse.
 2 L’Assemblée fédérale doit approuver l’engagement lors de la session suivante,
 
 pour autant que la mise sur pied comprenne plus de 2000 militaires ou qu’elle dure
-89
+90
 
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
 (RO 2003 3957; FF 2002 816).
@@ -1815,6 +1825,13 @@ Organisation et administration militaires
 
 plus de trois semaines. Si l’engagement s’achève avant la session, le Conseil fédéral
 adresse un rapport à l’Assemblée fédérale.
+3 Le
+
+Conseil fédéral n’a pas besoin de demander l’approbation de l’Assemblée
+fédérale pour les engagements d’une durée supérieure à trois semaines si dix militaires au plus sont mis sur pied simultanément. Il remet chaque année un rapport
+concernant ces mises sur pied aux Commissions de politique extérieure et aux
+Commissions de la politique de sécurité.91
+
 Art. 71
 
 Mission et conduite
@@ -1837,7 +1854,7 @@ Statut des militaires et du personnel nécessaire
 1 Durant le service d’appui, les militaires ont en principe les mêmes droits et obliga-
 
 tions qu’en cas de service d’instruction.
-2 …90
+2 …92
 3 La mise à contribution du personnel de la Confédération est réglée par le droit qui
 
 régit les rapports de service; celle du personnel des institutions qui ne font pas partie
@@ -1861,11 +1878,21 @@ ciement.
 3 Le Conseil fédéral définit les mesures nécessaires pour garantir l’état de prépara-
 
 tion.
-4 En vue d’un service d’appui, il peut:
-
-90
+91
+92
 
 26
+
+Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4277; FF 2014 6693).
+Abrogé par le ch. I de la LF du 4 oct. 2002, avec effet au 1er janv. 2004 (RO 2003 3957;
+FF 2002 816).
+
+510.10
+
+L sur l’armée
+
+4 En vue d’un service d’appui, il peut:
 
 a.
 
@@ -1879,12 +1906,6 @@ durée totale des services obligatoires;
 c.
 
 acquérir des équipements et du matériel.
-Abrogé par le ch. I de la LF du 4 oct. 2002, avec effet au 1er janv. 2004 (RO 2003 3957;
-FF 2002 816).
-
-510.10
-
-L sur l’armée
 
 Chapitre 4
 Section 1
@@ -1906,7 +1927,7 @@ b.
 
 soutenir les autorités civiles en cas de menaces graves contre la sécurité intérieure (service d’ordre);
 
-c.91 améliorer le niveau de l’instruction de l’armée en cas d’accroissement de la
+c.93 améliorer le niveau de l’instruction de l’armée en cas d’accroissement de la
 menace.
 2 Des tâches de service d’appui et de service de promotion de la paix peuvent éga-
 
@@ -1917,27 +1938,23 @@ Compétence
 
 1 L’Assemblée fédérale ordonne le service actif et met sur pied l’armée ou des élé-
 
-ments de l’armée.92
+ments de l’armée.94
 2 En outre, dans les limites qu’elle détermine, elle peut autoriser le Conseil fédéral à
 
 mettre sur pied des troupes supplémentaires ou à renouveler des convocations.
 3 Lorsque les Chambres ne sont pas réunies, le Conseil fédéral peut, en cas d’ur-
 
-gence, ordonner le service actif. 93 Si la mise sur pied dépasse 4000 militaires ou que
+gence, ordonner le service actif. 95 Si la mise sur pied dépasse 4000 militaires ou que
 l’engagement est prévu pour une durée de plus de trois semaines, il demande la
 convocation immédiate de l’Assemblée fédérale, qui décide du maintien de la
-mesure.94
+mesure.96
 4 Le Conseil fédéral peut ordonner la mise de piquet de troupes. Dans ce cas, les
-militaires concernés se tiennent prêts à remplir les tâches qui leur sont dévolues.95
-5 Le Conseil fédéral décide du licenciement des troupes.
-6 …96
-
-91
-92
+militaires concernés se tiennent prêts à remplir les tâches qui leur sont dévolues.97
 93
 94
 95
 96
+97
 
 Introduite par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
 (RO 2003 3957; FF 2002 816).
@@ -1949,15 +1966,17 @@ Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er
 (RO 2003 3957; FF 2002 816).
 Nouvelle teneur de la phrase selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le
 1er janv. 2004 (RO 2003 3957; FF 2002 816).
-Abrogé par le ch. I de la LF du 4 oct. 2002, avec effet au 1er janv. 2004 (RO 2003 3957;
-FF 2002 816).
 
 27
 
 510.10
-Art. 78
 
 Organisation et administration militaires
+
+5 Le Conseil fédéral décide du licenciement des troupes.
+6 …98
+
+Art. 78
 
 Assermentation
 
@@ -1994,7 +2013,7 @@ la perte de la propriété.
 
 de réquisition sont définitifs et immédiatement exécutoires. Un recours auprès du
 Groupement Défense du DDPS est possible contre les décisions concernant des
-prétentions de nature patrimoniale. 97
+prétentions de nature patrimoniale. 99
 5 Le Conseil fédéral peut ordonner pendant le service actif la mise hors d’usage
 
 d’exploitations, d’installations et d’entrepôts.
@@ -2006,7 +2025,21 @@ Exploitation militaire
 
 a.
 
+98
+99
+
+28
+
 des entreprises privées chargées de tâches publiques, à l’exception des entreprises de transport titulaires d’une concession fédérale;
+
+Abrogé par le ch. I de la LF du 4 oct. 2002, avec effet au 1er janv. 2004 (RO 2003 3957;
+FF 2002 816).
+Nouvelle teneur de la phrase selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+
+510.10
+
+L sur l’armée
 
 b.
 
@@ -2019,18 +2052,6 @@ pour la sécurité.
 3 Les autorités militaires peuvent décréter la construction de nouvelles installations
 
 ou la destruction d’installations existantes.
-
-97
-
-28
-
-Nouvelle teneur de la phrase selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-
-510.10
-
-L sur l’armée
-
 4 Le personnel astreint aux obligations militaires accomplit son travail sous forme de
 
 service militaire. Le personnel non astreint au service militaire ne peut quitter son
@@ -2039,7 +2060,7 @@ service concernant ce personnel.
 5 La Confédération indemnise équitablement les entreprises pour le préjudice que
 
 leur cause l’exploitation militaire.
-Art. 8298
+Art. 82100
 
 Durée des obligations militaires
 
@@ -2056,11 +2077,11 @@ autorités civiles ne suffisent plus pour faire face à des menaces graves contr
 sécurité intérieure.
 2 Le service d’ordre est ordonné par l’Assemblée fédérale ou, en cas d’urgence, par
 
-le Conseil fédéral, conformément à l’art. 77, al. 3.99
+le Conseil fédéral, conformément à l’art. 77, al. 3.101
 3 L’autorité civile définit la mission de l’engagement en accord avec le DDPS ou
 
-avec le commandant en chef de l’armée.100
-4 …101
+avec le commandant en chef de l’armée.102
+4 …103
 5 Les cantons peuvent demander à la Confédération de mettre sur pied des troupes
 
 pour assurer le service d’ordre.
@@ -2068,6 +2089,23 @@ pour assurer le service d’ordre.
 
 intérieure lorsque des troupes doivent être engagées à cet effet. Le Conseil fédéral
 donne au commandant en chef de l’armée les instructions nécessaires.
+
+100
+
+Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le
+1er mai 2001 (RO 2001 1079; FF 2000 292).
+101 Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
+(RO 2003 3957; FF 2002 816).
+102 Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
+(RO 2003 3957; FF 2002 816).
+103 Abrogé par le ch. I de la LF du 4 oct. 2002, avec effet au 1er janv. 2004 (RO 2003 3957;
+FF 2002 816).
+
+29
+
+510.10
+
+Organisation et administration militaires
 
 Section 2
 
@@ -2078,25 +2116,7 @@ Art. 84
 Général
 
 Le général est le commandant en chef de l’armée.
-
-98
-
-Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le
-1er mai 2001 (RO 2001 1079; FF 2000 292).
-99
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
-(RO 2003 3957; FF 2002 816).
-100 Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
-(RO 2003 3957; FF 2002 816).
-101 Abrogé par le ch. I de la LF du 4 oct. 2002, avec effet au 1er janv. 2004 (RO 2003 3957;
-FF 2002 816).
-
-29
-
-510.10
 Art. 85
-
-Organisation et administration militaires
 
 Election; suppléance
 
@@ -2106,7 +2126,7 @@ prévue ou ordonnée. Elle décide de la fin de son mandat.
 2 Le Conseil fédéral édicte les règles applicables au haut commandement jusqu’à
 
 l’élection du général.
-3 Le Conseil fédéral désigne le suppléant du général sur proposition de ce dernier. 102
+3 Le Conseil fédéral désigne le suppléant du général sur proposition de ce dernier. 104
 
 Art. 86
 
@@ -2145,14 +2165,8 @@ Subordination d’unités administratives
 
 Le Conseil fédéral désigne les unités administratives qui sont subordonnées au
 général après son élection.
-Art. 91
 
-Pouvoir de disposition du général
-
-En cas d’extrême nécessité, le Conseil fédéral peut ordonner que le général dispose
-des autres moyens en personnel et en matériel dont il a besoin pour remplir sa mission, à moins que la loi ne les exclue.
-
-102
+104
 
 30
 
@@ -2162,6 +2176,13 @@ Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le
 510.10
 
 L sur l’armée
+
+Art. 91
+
+Pouvoir de disposition du général
+
+En cas d’extrême nécessité, le Conseil fédéral peut ordonner que le général dispose
+des autres moyens en personnel et en matériel dont il a besoin pour remplir sa mission, à moins que la loi ne les exclue.
 
 Chapitre 5
 
@@ -2199,12 +2220,25 @@ b.
 
 en dernier recours, pour accomplir une mission de protection ou de surveillance, dans la mesure où les intérêts à protéger le justifient.
 
-3bis Lorsque la troupe intervient en Suisse au profit d’autorités civiles de la Confédération en qualité de service d’appui, la loi du 20 mars 2008 sur l’usage de la contrainte103 est applicable.104
+3bis Lorsque la troupe intervient en Suisse au profit d’autorités civiles de la Confédération en qualité de service d’appui, la loi du 20 mars 2008 sur l’usage de la contrainte105 est applicable.106
 4 Le Conseil fédéral règle dans le détail l’exercice des pouvoirs de police et l’utilisation des armes pour le service d’instruction et pour l’engagement de l’armée. A cet
 égard, il tient compte du type de mission et du degré d’instruction de la troupe.
 
+105
+106
+
+RS 364
+Introduit par le ch. 4 de l’annexe à la L du 20 mars 2008 sur l’usage de la contrainte, en
+vigueur depuis le 1er janv. 2009 (RO 2008 5463; FF 2006 2429).
+
+31
+
+510.10
+
+Organisation et administration militaires
+
 Titre sixième Organisation de l’armée
-Chapitre 1105 Compétences
+Chapitre 1107 Compétences
 Art. 93
 
 Eléments
@@ -2218,30 +2252,11 @@ services auxiliaires (art. 149).
 
 subordination d’éléments de l’armée à d’autres départements requiert
 l’approbation de l’Assemblée fédérale (art. 149).
-
-103
-104
-
-RS 364
-Introduit par le ch. 4 de l’annexe à la L du 20 mars 2008 sur l’usage de la contrainte, en
-vigueur depuis le 1er janv. 2009 (RO 2008 5463; FF 2006 2429).
-105 Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
-(RO 2003 3957; FF 2002 816).
-
-31
-
-510.10
-
-Organisation et administration militaires
-
 Art. 94 et 95
 Abrogés
 
-Chapitre 2
-
-…
-
-Art. 96 à 98106
+Chapitre 2 …
+Art. 96 à 98108
 
 Chapitre 3
 
@@ -2255,15 +2270,37 @@ Service de renseignements
 
 de rechercher et d’évaluer des informations sur l’étranger importantes pour l’armée,
 notamment du point de vue de la défense nationale, du service de promotion de la
-paix et du service d’appui à l’étranger. 107
+paix et du service d’appui à l’étranger. 109
 1bis Pour accomplir sa mission, il peut avoir recours aux moyens de l’exploration
 radio au sens de l’art. 4a de la loi fédérale du 3 octobre 2008 sur le renseignement
-civil (LFRC)108. Le Conseil fédéral précise les domaines d’exploration par voie
+civil (LFRC)110. Le Conseil fédéral précise les domaines d’exploration par voie
 d’ordonnance. L’autorité de contrôle indépendante au sens de l’art. 4b LFRC
-s’assure de la légalité de l’exploration radio.109
+s’assure de la légalité de l’exploration radio.111
 1ter Le service de renseignement peut enregistrer et analyser dans les buts suivants
 
 les ondes électromagnétiques émanant de systèmes de télécommunication:
+107
+108
+109
+110
+111
+
+32
+
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
+(RO 2003 3957; FF 2002 816).
+Abrogé par le ch. I de la LF du 4 oct. 2002, avec effet au 1er janv. 2004 (RO 2003 3957;
+FF 2002 816).
+Nouvelle teneur selon le ch. 2 de l'annexe à la LF du 3 oct. 2008 sur le renseignement
+civil, en vigueur depuis le 1er janv. 2010 (RO 2009 6565; FF 2008 3609 3629 ).
+RS 121
+Introduit par le ch. 4 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le
+1er nov. 2012 (RO 2012 3745 5525; FF 2007 4773, 2010 7147).
+
+L sur l’armée
+
+510.10
+
 a.
 
 surveiller les fréquences utilisées par l’armée suisse et garantir cette utilisation;
@@ -2271,7 +2308,7 @@ surveiller les fréquences utilisées par l’armée suisse et garantir cette ut
 b.
 
 recueillir en Suisse et à l’étranger des informations sur la situation du trafic
-aérien.110
+aérien.112
 
 2 Il est habilité à traiter, le cas échéant à l’insu des personnes concernées, des don-
 
@@ -2279,41 +2316,17 @@ nées personnelles, y compris des données sensibles et des profils de la person
 à condition et aussi longtemps que ses tâches l’exigent. Il peut, de cas en cas, communiquer des données personnelles à l’étranger en dérogation aux dispositions de la
 protection des données.
 2bis Il peut communiquer aux autorités de poursuite pénale de la Confédération les
-informations sur des personnes en Suisse qu’il a obtenues dans l’exercice des activi-
-
-106
-107
-108
-109
-110
-
-32
-
-Abrogé par le ch. I de la LF du 4 oct. 2002, avec effet au 1er janv. 2004 (RO 2003 3957;
-FF 2002 816).
-Nouvelle teneur selon le ch. 2 de l'annexe à la LF du 3 oct. 2008 sur le renseignement
-civil, en vigueur depuis le 1er janv. 2010 (RO 2009 6565; FF 2008 3609 3629 ).
-RS 121
-Introduit par le ch. 4 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le 1er nov.
-2012 (RO 2012 3745 5525; FF 2007 4773, 2010 7147).
-Introduit par le ch. 4 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le 1er nov.
-2012 (RO 2012 3745 5525; FF 2007 4773, 2010 7147).
-
-510.10
-
-L sur l’armée
-
-tés mentionnées à l’al. 1, et qui peuvent être importantes pour la poursuite pénale. Le
-Conseil fédéral règle les modalités.111
+informations sur des personnes en Suisse qu’il a obtenues dans l’exercice des activités mentionnées à l’al. 1, et qui peuvent être importantes pour la poursuite pénale. Le
+Conseil fédéral règle les modalités.113
 3 Le Conseil fédéral règle:
 
 a.
 
 le détail des tâches du service de renseignements, son organisation et la protection des données;
 
-b.112 l’activité du service de renseignements en période de service de promotion
+b.114 l’activité du service de renseignements en période de service de promotion
 de la paix, de service d’appui et de service actif;
-c.113 la collaboration du service de renseignements avec les autres services cantonaux et fédéraux ainsi qu’avec les services étrangers; il approuve les accords administratifs internationaux conclus par le service de renseignements
+c.115 la collaboration du service de renseignements avec les autres services cantonaux et fédéraux ainsi qu’avec les services étrangers; il approuve les accords administratifs internationaux conclus par le service de renseignements
 et veille à ce que ces accords ne soient exécutoires qu’après avoir obtenu son
 approbation;
 d.
@@ -2323,11 +2336,37 @@ défaut, la recherche des informations serait compromise.
 
 4 Le Conseil fédéral règle la protection des sources en fonction de leurs besoins de
 
-protection. Les personnes qui sont en danger en raison de leurs activités de renseignement sur l’étranger doivent être protégées dans tous les cas.114
+protection. Les personnes qui sont en danger en raison de leurs activités de renseignement sur l’étranger doivent être protégées dans tous les cas.116
 5 Le Conseil fédéral règle la subordination du service de renseignements. Il veille à
 
-ce que la légalité, l’opportunité et l’efficacité des activités du service de renseignements soient contrôlées. Le département compétent établit un plan de contrôle
-annuel qu’il coordonne avec les contrôles parlementaires.115
+ce que la légalité, l’opportunité et l’efficacité des activités du service de renseigne-
+
+112
+113
+
+114
+115
+116
+
+Introduit par le ch. 4 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le
+1er nov. 2012 (RO 2012 3745 5525; FF 2007 4773, 2010 7147).
+Introduit par le ch. I de la LF du 4 oct. 2002 (RO 2003 3957; FF 2002 816). Nouvelle
+teneur selon le ch. 2 de l'annexe à la LF du 3 oct. 2008 sur le renseignement civil, en vigueur depuis le 1er janv. 2010 (RO 2009 6565; FF 2008 3609 3629).
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
+(RO 2003 3957; FF 2002 816).
+Nouvelle teneur selon le ch. 2 de l'annexe à la LF du 3 oct. 2008 sur le renseignement
+civil, en vigueur depuis le 1er janv. 2010 (RO 2009 6565; FF 2008 3609 3629).
+Introduit par le ch. I de la LF du 4 oct. 2002 (RO 2003 3957; FF 2002 816). Nouvelle
+teneur selon le ch. 2 de l'annexe à la LF du 3 oct. 2008 sur le renseignement civil, en vigueur depuis le 1er janv. 2010 (RO 2009 6565; FF 2008 3609 3629).
+
+33
+
+510.10
+
+Organisation et administration militaires
+
+ments soient contrôlées. Le département compétent établit un plan de contrôle
+annuel qu’il coordonne avec les contrôles parlementaires.117
 Art. 100
 
 Service de sécurité militaire
@@ -2338,41 +2377,13 @@ a.
 
 il apprécie la situation militaire en matière de sécurité;
 
-b.116 il veille à la protection d’informations et d’objets militaires, ainsi qu’à la
+b.118 il veille à la protection d’informations et d’objets militaires, ainsi qu’à la
 sécurité informatique;
 c.
 
-111
-
-112
-113
-114
-
-115
-
-116
-
 il exécute dans le domaine de l’armée des tâches en matière de police criminelle et de police de sûreté;
-Introduit par le ch. I de la LF du 4 oct. 2002 (RO 2003 3957; FF 2002 816). Nouvelle
-teneur selon le ch. 2 de l'annexe à la LF du 3 oct. 2008 sur le renseignement civil, en vigueur depuis le 1er janv. 2010 (RO 2009 6565; FF 2008 3609 3629).
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
-(RO 2003 3957; FF 2002 816).
-Nouvelle teneur selon le ch. 2 de l'annexe à la LF du 3 oct. 2008 sur le renseignement
-civil, en vigueur depuis le 1er janv. 2010 (RO 2009 6565; FF 2008 3609 3629).
-Introduit par le ch. I de la LF du 4 oct. 2002 (RO 2003 3957; FF 2002 816). Nouvelle
-teneur selon le ch. 2 de l'annexe à la LF du 3 oct. 2008 sur le renseignement civil, en vigueur depuis le 1er janv. 2010 (RO 2009 6565; FF 2008 3609 3629).
-Introduit par le ch. I de la LF du 4 oct. 2002 (RO 2003 3957; FF 2002 816). Nouvelle
-teneur selon le ch. 2 de l'annexe à la LF du 3 oct. 2008 sur le renseignement civil, en vigueur depuis le 1er janv. 2010 (RO 2009 6565; FF 2008 3609 3629).
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
-(RO 2003 3957; FF 2002 816).
 
-33
-
-510.10
-
-Organisation et administration militaires
-
-d.117 il prend, lorsque l’armée est mise sur pied pour un service de promotion de
+d.119 il prend, lorsque l’armée est mise sur pied pour un service de promotion de
 la paix, un service d’appui ou un service actif, des mesures préventives pour
 assurer la sécurité de l’armée contre l’espionnage, le sabotage et d’autres
 activités illicites et procède à la recherche de renseignements;
@@ -2387,6 +2398,8 @@ des profils de la personnalité, à condition et aussi longtemps que ses tâches
 des données personnelles à l’étranger en dérogation aux dispositions de la protection
 des données.
 3 Le Conseil fédéral règle:
+
+117
 
 a.
 
@@ -2407,30 +2420,10 @@ d.
 en cas de service d’appui ou de service actif, les exceptions aux dispositions
 sur l’enregistrement des fichiers lorsque, à défaut, la recherche des informations serait compromise;
 
-e.
-
-…118
-
-Chapitre 4
-
-Formations professionnelles de l’armée
-
-Art. 101119
-1 Des formations professionnelles peuvent être créées pour l’exécution des tâches
-
-suivantes, pour autant que la mise sur pied de formations de milice ne permette pas
-de les remplir:
-a.
-
-117
-
-la sauvegarde de la souveraineté sur l’espace aérien ainsi que les transports
-et le sauvetage au moyen d’aéronefs militaires;
-
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
+Introduit par le ch. I de la LF du 4 oct. 2002 (RO 2003 3957; FF 2002 816). Nouvelle
+teneur selon le ch. 2 de l'annexe à la LF du 3 oct. 2008 sur le renseignement civil, en vigueur depuis le 1er janv. 2010 (RO 2009 6565; FF 2008 3609 3629).
+118 Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
 (RO 2003 3957; FF 2002 816).
-118 Abrogée par le ch. I de la LF du 4 oct. 2002, avec effet au 1er janv. 2004 (RO 2003 3957;
-FF 2002 816).
 119 Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
 (RO 2003 3957; FF 2002 816).
 
@@ -2439,6 +2432,24 @@ FF 2002 816).
 510.10
 
 L sur l’armée
+
+e.
+
+…120
+
+Chapitre 4
+
+Formations professionnelles de l’armée
+
+Art. 101121
+1 Des formations professionnelles peuvent être créées pour l’exécution des tâches
+
+suivantes, pour autant que la mise sur pied de formations de milice ne permette pas
+de les remplir:
+a.
+
+la sauvegarde de la souveraineté sur l’espace aérien ainsi que les transports
+et le sauvetage au moyen d’aéronefs militaires;
 
 b.
 
@@ -2463,7 +2474,7 @@ Chapitre 5
 
 Cadres
 
-Art. 102120
+Art. 102122
 
 Grades
 
@@ -2487,16 +2498,32 @@ officiers:
 2. capitaine,
 3. officiers supérieurs: major, lieutenant-colonel, colonel,
 4. officiers généraux: brigadier, divisionnaire, commandant de corps,
-5. commandant en chef de l’armée: général.
 
+120
+
+Abrogée par le ch. I de la LF du 4 oct. 2002, avec effet au 1er janv. 2004 (RO 2003 3957;
+FF 2002 816).
+121 Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
+(RO 2003 3957; FF 2002 816).
+122 Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+
+35
+
+510.10
+
+Organisation et administration militaires
+
+5.
 Art. 103
 
+commandant en chef de l’armée: général.
 Promotions et nominations
 
 1 Les promotions et les nominations dépendent des besoins et des aptitudes. Le Con-
 
 seil fédéral fixe les conditions et les compétences.
-2 …121
+2 …123
 3 Les autorités compétentes peuvent, pour déterminer l’aptitude d’un candidat:
 
 a.
@@ -2508,19 +2535,6 @@ b.
 consulter le casier judiciaire, les dossiers pénaux et les dossiers d’exécution
 des peines;
 
-120
-
-Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-121 Abrogé par le ch. I de la LF du 4 oct. 2002, avec effet au 1er janv. 2004 (RO 2003 3957;
-FF 2002 816).
-
-35
-
-510.10
-
-Organisation et administration militaires
-
 c.
 
 demander des extraits du registre des poursuites et faillites et consulter les
@@ -2528,7 +2542,7 @@ dossiers concernés;
 
 d.
 
-demander l’exécution d’un contrôle de sécurité relatif aux personnes.122
+demander l’exécution d’un contrôle de sécurité relatif aux personnes.124
 
 4 Les promotions et les nominations qui contreviennent à la présente loi ou à ses dis-
 
@@ -2552,9 +2566,22 @@ ditions de nomination.
 
 liste demeure en règle générale acquise. Le Conseil fédéral fixe les exceptions.
 
-Titre septième Matériel de l’armée123
+123
+
+Abrogé par le ch. I de la LF du 4 oct. 2002, avec effet au 1er janv. 2004 (RO 2003 3957;
+FF 2002 816).
+124 Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+
+36
+
+510.10
+
+L sur l’armée
+
+Titre septième Matériel de l’armée125
 Chapitre 1 Dispositions générales
-Art. 105124
+Art. 105126
 
 Matériel de l’armée
 
@@ -2567,33 +2594,12 @@ b.
 
 le reste du matériel de l’armée.
 
-Art. 106125
+Art. 106127
 
 Acquisition du matériel
 
 La Confédération acquiert le matériel de l’armée.
-
-122
-
-Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-123 Nouvelle teneur selon le ch. II 8 de la LF du 6 oct. 2006 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-124 Nouvelle teneur selon le ch. II 8 de la LF du 6 oct. 2006 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-125 Nouvelle teneur selon le ch. II 8 de la LF du 6 oct. 2006 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-
-36
-
-510.10
-
-L sur l’armée
-
-Art. 106a126
+Art. 106a128
 
 Exploitation et entretien
 
@@ -2601,7 +2607,7 @@ Exploitation et entretien
 2 Elle peut charger les cantons de l’exploitation et de l’entretien, contre indemnisa-
 
 tion.
-Art. 107127
+Art. 107129
 Art. 108
 
 Réserve
@@ -2619,7 +2625,39 @@ l’armée, ainsi que l’acquisition privée de véhicules aptes à être mis e
 fédérale fixe dans le budget le montant maximal à concurrence
 duquel le versement d’indemnités peut être garanti durant l’exercice aux détenteurs
 d’animaux et de véhicules.
-Art. 109a128
+
+125
+
+126
+
+127
+
+128
+
+129
+
+Nouvelle teneur selon le ch. II 8 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+Nouvelle teneur selon le ch. II 8 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+Nouvelle teneur selon le ch. II 8 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+Introduit par le ch. II 8 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière
+et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+Abrogé par le ch. II 8 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière
+et de la répartition des tâches entre la Confédération et les cantons (RPT), avec effet au
+1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+
+37
+
+510.10
+
+Organisation et administration militaires
+
+Art. 109a130
 
 Mise hors service
 
@@ -2628,7 +2666,7 @@ Mise hors service
 3 Il met en sûreté les biens culturels de l’armée jugés dignes d’être conservés. Il peut
 
 confier, en tout ou en partie, la conservation et la gestion de ces biens à des tiers.
-Art. 109b129
+Art. 109b131
 
 Coopération en matière d’armement avec des Etats partenaires
 
@@ -2642,24 +2680,7 @@ a.
 
 l’acquisition d’armement;
 
-126
-
-Introduit par le ch. II 8 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière
-et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-127 Abrogé par le ch. II 8 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière
-et de la répartition des tâches entre la Confédération et les cantons (RPT), avec effet au
-1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-128 Introduit par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 6015; FF 2009 5331).
-129 Introduit par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 6015; FF 2009 5331).
-
-37
-
-510.10
 b.
-
-Organisation et administration militaires
 
 la recherche et le développement en matière d’armement, l’assurance de la
 qualité et la maintenance;
@@ -2686,15 +2707,34 @@ Art. 110
 Principes
 
 1 La Confédération équipe gratuitement les militaires.
-2 …130
+2 …132
 3 Le Conseil fédéral règle la remise en état, le remplacement et l’entreposage de
 
 l’équipement personnel. Il définit dans quelle mesure les militaires doivent participer
 aux frais.
 4 Il règle la remise de l’équipement personnel aux membres du Corps des gardes-
 
-frontière. Les art. 112, 114 et 139, al. 2, sont applicables par analogie.131
-Art. 111132
+frontière. Les art. 112, 114 et 139, al. 2, sont applicables par analogie.133
+
+130
+
+Introduit par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 6015; FF 2009 5331).
+131 Introduit par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 6015; FF 2009 5331).
+132 Abrogé par le ch. II 8 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière
+et de la répartition des tâches entre la Confédération et les cantons (RPT), avec effet au
+1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+133 Introduit par le ch. 4 de l’annexe à la L du 18 mars 2005 sur les douanes, en vigueur
+depuis le 1er mai 2007 (RO 2007 1411; FF 2004 517).
+
+38
+
+510.10
+
+L sur l’armée
+
+Art. 111134
 Art. 112
 
 Conservation et entretien
@@ -2705,34 +2745,13 @@ ment personnel; ils remplacent les effets devenus inutilisables.
 2 Si le militaire néglige ces devoirs ou fait un usage abusif de son équipement, celui-
 
 ci peut lui être retiré.
-Art. 113133
+Art. 113135
 
 Arme personnelle
 
 1 Aucune arme personnelle ne peut être remise à un militaire si des signes ou des
 
 indices sérieux laissent présumer:
-
-130
-
-Abrogé par le ch. II 8 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière
-et de la répartition des tâches entre la Confédération et les cantons (RPT), avec effet au
-1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-131 Introduit par le ch. 4 de l’annexe à la L du 18 mars 2005 sur les douanes, en vigueur
-depuis le 1er mai 2007 (RO 2007 1411; FF 2004 517).
-132 Abrogé par le ch. II 8 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière
-et de la répartition des tâches entre la Confédération et les cantons (RPT), avec effet au
-1er janv. 2008 (RO 2007 5779; FF 2005 5641)
-133 Nouvelle teneur selon le ch. I 3 de la LF du 25 sept. 2015 concernant l’amélioration de
-l’échange d’informations entre les autorités au sujet des armes, en vigueur depuis le
-1er juil. 2016 (RO 2016 1831; FF 2014 289).
-
-38
-
-L sur l’armée
-
-510.10
-
 a.
 
 qu’il pourrait utiliser son arme personnelle d’une manière dangereuse pour
@@ -2788,6 +2807,21 @@ a.
 
 consulter les données visées aux al. 3, let. b, 7 et 8;
 
+134
+
+Abrogé par le ch. II 8 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière
+et de la répartition des tâches entre la Confédération et les cantons (RPT), avec effet au
+1er janv. 2008 (RO 2007 5779; FF 2005 5641)
+135 Nouvelle teneur selon le ch. I 3 de la LF du 25 sept. 2015 concernant l’amélioration de
+l’échange d’informations entre les autorités au sujet des armes, en vigueur depuis le
+1er juil. 2016 (RO 2016 1831; FF 2014 289).
+
+39
+
+510.10
+
+Organisation et administration militaires
+
 b.
 
 demander des extraits des registres des poursuites et des faillites et consulter
@@ -2798,7 +2832,7 @@ c.
 consulter le casier judiciaire, le système de traitement des données relatives
 à la protection de l’Etat et l’index national de police;
 
-d.134 demander, aux autorités pénales ou d’exécution des peines, des renseignements, des dossiers concernant des procédures pénales en cours, closes ou
+d.136 demander, aux autorités pénales ou d’exécution des peines, des renseignements, des dossiers concernant des procédures pénales en cours, closes ou
 classées, et des dossiers relatifs à l’exécution des peines;
 e.
 
@@ -2807,21 +2841,8 @@ dangerosité ne peut pas être exclu de manière certaine sur la base des donné
 
 6 La procédure est régie au surplus par les art. 19 à 21 de la loi fédérale du 21 mars
 
-1997 instituant des mesures visant au maintien de la sûreté intérieure135. Si un contrôle de sécurité doit être effectué pour d’autres motifs, les deux procédures peuvent
+1997 instituant des mesures visant au maintien de la sûreté intérieure137. Si un contrôle de sécurité doit être effectué pour d’autres motifs, les deux procédures peuvent
 être jointes.
-
-134
-
-Erratum de la CdR de l’Ass. féd. du 23 août 2016, publié le 13 sept. 2016
-(RO 2016 3167).
-135 RS 120
-
-39
-
-510.10
-
-Organisation et administration militaires
-
 7 Les autorités fédérales, cantonales et communales, de même que les médecins et
 
 les psychologues, sont libérés du secret de fonction ou du secret professionnel lorsqu’il s’agit de communiquer aux services compétents du DDPS tout signe ou indice
@@ -2836,17 +2857,34 @@ Propriété et utilisation
 1 L’équipement personnel reste la propriété de la Confédération. Les militaires ne
 
 peuvent ni l’aliéner ni le mettre en gage.
-2 …136
+2 …138
 3 Le Conseil fédéral désigne les effets de l’équipement personnel qui deviennent
 propriété du militaire.
 4 Les militaires ne peuvent pas utiliser l’équipement personnel à des fins privées; le
 
 DDPS règle les exceptions.
-Art. 115137
+Art. 115139
+
+136
+
+Erratum de la CdR de l’Ass. féd. du 23 août 2016, publié le 13 sept. 2016
+(RO 2016 3167).
+137 RS 120
+138 Abrogé par le ch. I de la LF du 4 oct. 2002, avec effet au 1er janv. 2004 (RO 2003 3957;
+FF 2002 816).
+139 Abrogé par le ch. II 8 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière
+et de la répartition des tâches entre la Confédération et les cantons (RPT), avec effet au
+1er janv. 2008 (RO 2007 5779; FF 2005 5641)
+
+40
+
+510.10
+
+L sur l’armée
 
 Titre huitième Conduite de l’armée et administration militaire
 Chapitre 1 Direction des affaires militaires
-Art. 116138
+Art. 116140
 
 Direction suprême
 
@@ -2856,37 +2894,19 @@ l’assume pas lui-même, elle est exercée par le DDPS.
 2 Le Conseil fédéral désigne le commandement de l’armée et en définit les tâches.
 
 Les art. 84 à 91 sont réservés.
-Art. 117139
-
-136
-
-Abrogé par le ch. I de la LF du 4 oct. 2002, avec effet au 1er janv. 2004 (RO 2003 3957;
-FF 2002 816).
-137 Abrogé par le ch. II 8 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière
-et de la répartition des tâches entre la Confédération et les cantons (RPT), avec effet au
-1er janv. 2008 (RO 2007 5779; FF 2005 5641)
-138 Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
-(RO 2003 3957; FF 2002 816).
-139 Abrogé par le ch. I de la LF du 4 oct. 2002, avec effet au 1er janv. 2004 (RO 2003 3957;
-FF 2002 816).
-
-40
-
-510.10
-
-L sur l’armée
+Art. 117141
 
 Chapitre 2
 
 Confédération et cantons
 
-Art. 118140
+Art. 118142
 
 Haute surveillance
 
 Les affaires militaires sont du ressort de la Confédération et des cantons, pour autant
 qu’elles aient été déléguées à ces derniers. La Confédération exerce la haute surveillance.
-Art. 119141
+Art. 119143
 
 Coopération nationale pour la sécurité
 
@@ -2900,12 +2920,35 @@ des catastrophes et d’autres situations d’urgence de grande ampleur.
 3 Il assure l’instruction et l’information ainsi que la surveillance continue de l’effica-
 
 cité des mesures en collaboration avec les partenaires de la coopération.
-Art. 120142
+Art. 120144
 
 Organisation du recrutement
 
 1 Le Conseil fédéral règle l’organisation du recrutement.
 2 Il consulte les cantons au préalable.
+
+140
+141
+142
+143
+144
+
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
+(RO 2003 3957; FF 2002 816).
+Abrogé par le ch. I de la LF du 4 oct. 2002, avec effet au 1er janv. 2004 (RO 2003 3957;
+FF 2002 816).
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
+(RO 2003 3957; FF 2002 816).
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
+(RO 2003 3957; FF 2002 816).
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
+(RO 2003 3957; FF 2002 816).
+
+41
+
+510.10
+
+Organisation et administration militaires
 
 Art. 121
 
@@ -2917,31 +2960,13 @@ des données du contrôle et des relations avec les personnes astreintes au serv
 2 Selon les besoins, les cantons subdivisent les arrondissements en sections et nom-
 
 ment les chefs de section.
-Art. 122143
+Art. 122145
 
 Libération des obligations militaires
 
 Les cantons sont chargés de la procédure administrative relative à la libération des
 obligations militaires, ainsi que de la restitution de l’équipement personnel en collaboration avec la Confédération.
-
-140
-
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
-(RO 2003 3957; FF 2002 816).
-141 Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
-(RO 2003 3957; FF 2002 816).
-142 Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
-(RO 2003 3957; FF 2002 816).
-143 Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-
-41
-
-510.10
-
-Organisation et administration militaires
-
-Art. 122a144
+Art. 122a146
 
 Activités relevant de la défense nationale
 
@@ -2963,7 +2988,7 @@ les véhicules dans la mesure où ils sont utilisés à des fins militaires.
 
 2 Ils ne peuvent pas prélever des impôts sur:
 
-a.145 les établissements et les ateliers militaires, à l’exception des entreprises
+a.147 les établissements et les ateliers militaires, à l’exception des entreprises
 d’armement de la Confédération qui sont des sociétés anonymes de droit
 privé;
 b.
@@ -2981,6 +3006,23 @@ Places d’armes, places de tir et places d’exercice
 2 Le Conseil fédéral désigne les places d’armes. Il règle l’utilisation et l’administra-
 
 tion des places d’armes, des places de tir et des places d’exercice.
+
+145
+
+Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+146 Introduit par le ch. I 4 de la LF du 18 juin 1999 sur la coordination et la simplification des
+procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071;
+FF 1998 2221).
+147 Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+
+42
+
+510.10
+
+L sur l’armée
+
 Art. 125
 
 Tir hors du service
@@ -2998,25 +3040,9 @@ régionales.
 
 service peuvent faire l’objet d’un recours devant le Tribunal administratif fédéral. Le
 DDPS est également habilité à recourir. Les autorités cantonales de dernière instance
-lui adressent sans retard et gratuitement leurs décisions.146
+lui adressent sans retard et gratuitement leurs décisions.148
 
-144
-
-Introduit par le ch. I 4 de la LF du 18 juin 1999 sur la coordination et la simplification des
-procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071;
-FF 1998 2221).
-145 Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-146 Introduit par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 6015; FF 2009 5331).
-
-42
-
-510.10
-
-L sur l’armée
-
-Chapitre 3147 Constructions et installations militaires
+Chapitre 3149 Constructions et installations militaires
 Section 1
 Dispositions générales
 Art. 126
@@ -3036,13 +3062,28 @@ droit cantonal est pris en compte dans la mesure où il n’entrave pas de mani�
 4 En règle générale, l’approbation des plans des projets ayant des effets considéra-
 
 bles sur l’aménagement du territoire et sur l’environnement présuppose qu’un plan
-sectoriel conforme à la loi du 22 juin 1979 sur l’aménagement du territoire148 ait été
+sectoriel conforme à la loi du 22 juin 1979 sur l’aménagement du territoire150 ait été
 établi.
 Art. 126a
 
 Droit applicable
 
-La procédure d’approbation des plans est régie par la présente loi et, subsidiairement, par la loi fédérale du 20 juin 1930 sur l’expropriation (LEx)149.
+La procédure d’approbation des plans est régie par la présente loi et, subsidiairement, par la loi fédérale du 20 juin 1930 sur l’expropriation (LEx)151.
+
+148
+
+Introduit par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 6015; FF 2009 5331).
+149 Nouvelle teneur selon le ch. I 4 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071;
+FF 1998 2221).
+150 RS 700
+151 RS 711
+
+43
+
+510.10
+
+Organisation et administration militaires
 
 Section 2
 
@@ -3066,20 +3107,6 @@ par la construction ou l’installation projetée.
 2 Si des raisons majeures le justifient, l’autorité chargée de l’approbation des plans
 
 peut accorder une dérogation totale ou partielle à l’obligation prévue à l’al. 1.
-
-147
-
-Nouvelle teneur selon le ch. I 4 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071;
-FF 1998 2221).
-148 RS 700
-149 RS 711
-
-43
-
-510.10
-
-Organisation et administration militaires
-
 3 Les objections émises contre le piquetage ou la pose de gabarits doivent être adres-
 
 sées sans retard à l’autorité chargée de l’approbation des plans, mais au plus tard à
@@ -3096,7 +3123,7 @@ complète dure trois mois. Si la situation le justifie, ce délai peut exception
 2 La demande doit être publiée dans les organes officiels des cantons et des commu-
 
 nes concernés ainsi que dans la Feuille fédérale et mise à l’enquête pendant 30 jours.
-3 La mise à l’enquête institue le ban d’expropriation visé aux art. 42 à 44 LEx150.
+3 La mise à l’enquête institue le ban d’expropriation visé aux art. 42 à 44 LEx152.
 
 Art. 126e
 
@@ -3104,16 +3131,33 @@ Avis personnel
 
 Le requérant adresse aux intéressés, au plus tard lors de la mise à l’enquête de la
 demande, un avis personnel les informant des droits à exproprier, conformément à
-l’art. 31 LEx151.
+l’art. 31 LEx153.
 Art. 126f
 
 Opposition
 
 1 Quiconque a qualité de partie en vertu de la loi fédérale du 20 décembre 1968 sur
 
-la procédure administrative152 ou de la LEx153 peut faire opposition pendant le délai
+la procédure administrative154 ou de la LEx155 peut faire opposition pendant le délai
 de mise à l’enquête. Toute personne qui n’a pas fait opposition est exclue de la suite
 de la procédure.
+
+152
+153
+154
+155
+
+44
+
+RS 711
+RS 711
+RS 172.021
+RS 711
+
+510.10
+
+L sur l’armée
+
 2 Toutes les objections en matière d’expropriation et les demandes d’indemnité ou
 
 de réparation en nature doivent être déposées dans le même délai. Les oppositions et
@@ -3126,32 +3170,15 @@ Art. 126g
 Elimination des divergences au sein de l’administration fédérale
 
 La procédure d’élimination des divergences au sein de l’administration fédérale est
-régie par l’art. 62b de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration154.
+régie par l’art. 62b de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration156.
 Art. 127
-1 Lorsqu’elle
 
 Décision d’approbation des plans; durée de validité
 
+1 Lorsqu’elle
+
 approuve les plans, l’autorité compétente statue également sur les
 oppositions en matière d’expropriation.
-
-150
-151
-152
-153
-154
-
-44
-
-RS 711
-RS 711
-RS 172.021
-RS 711
-RS 172.010
-
-510.10
-
-L sur l’armée
 
 2 L’approbation des plans est caduque si la réalisation du projet de construction n’a
 
@@ -3193,6 +3220,16 @@ de 30 jours, sauf s’ils ont donné auparavant leur accord écrit. Elle peut so
 l’avis des cantons et des communes. Elle leur accorde un délai raisonnable pour se
 prononcer.
 
+156
+
+RS 172.010
+
+45
+
+510.10
+
+Organisation et administration militaires
+
 4 Au surplus, la procédure ordinaire est applicable. En cas de doute, cette dernière
 
 est appliquée.
@@ -3202,21 +3239,11 @@ Protection d’ouvrages militaires
 
 1 Pour les constructions et installations visées par la loi fédérale du 23 juin 1950
 
-concernant la protection des ouvrages militaires155, aucune procédure d’approbation
+concernant la protection des ouvrages militaires157, aucune procédure d’approbation
 des plans n’est requise.
 2 La procédure simplifiée d’approbation des plans est applicable par analogie. Il doit
 
 être tenu compte de l’intérêt au maintien du secret.
-
-155
-
-RS 510.518
-
-45
-
-510.10
-
-Organisation et administration militaires
 
 Section 3
 
@@ -3229,7 +3256,7 @@ Compétence et procédure
 1 Après clôture de la procédure d’approbation des plans, une procédure d’estimation
 
 est ouverte, au besoin, devant la commission d’estimation, conformément à la
-LEx156. Seules les prétentions qui ont été produites sont prises en considération.
+LEx158. Seules les prétentions qui ont été produites sont prises en considération.
 2 L’autorité chargée de l’approbation des plans transmet au président de la commis-
 
 sion d’estimation les plans approuvés, le plan d’expropriation, le tableau des droits
@@ -3246,16 +3273,33 @@ Procédure de recours
 
 Art. 130
 
-…157
+…159
 
 1 La procédure de recours est régie par les dispositions générales de la procédure
 
-fédérale.158
+fédérale.160
 2 Le droit de recours est régi par le droit fédéral applicable au cas d’espèce. Les
 
 cantons et les communes concernés ont qualité pour recourir.
 
-Section 5159 Mise hors service d’immeubles militaires
+157
+158
+159
+
+RS 510.518
+RS 711
+Abrogé par le ch. 46 de l’annexe à la L du 17 juin 2005 sur le TAF, avec effet au
+1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+160 Nouvelle teneur selon le ch. 46 de l’annexe à la L du 17 juin 2005 sur le TAF, en vigueur
+depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+
+46
+
+510.10
+
+L sur l’armée
+
+Section 5161 Mise hors service d’immeubles militaires
 Art. 130a
 
 Compétence
@@ -3273,22 +3317,6 @@ Priorité d’achat
 
 ont une priorité d’achat.
 2 Le Conseil fédéral règle les modalités.
-156
-157
-
-RS 711
-Abrogé par le ch. 46 de l’annexe à la L du 17 juin 2005 sur le TAF, avec effet au
-1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-158 Nouvelle teneur selon le ch. 46 de l’annexe à la L du 17 juin 2005 sur le TAF, en vigueur
-depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-159 Introduite par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 6015; FF 2009 5331).
-
-46
-
-510.10
-
-L sur l’armée
 
 Chapitre 4
 
@@ -3308,7 +3336,7 @@ Art. 132
 Locaux, panneaux
 
 Les communes mettent gratuitement à disposition:
-a.160 les locaux et les installations réservés aux séances d’information;
+a.162 les locaux et les installations réservés aux séances d’information;
 b.
 
 les locaux de garde et d’arrêts;
@@ -3334,8 +3362,22 @@ Installations de tir
 activités correspondantes des sociétés de tir, les communes veillent à l’utilisation
 gratuite des installations. Pour les exercices de tir de la troupe, les installations sont
 mises à disposition contre le versement d’une indemnité.
+
+161
+
+Introduite par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 6015; FF 2009 5331).
+162 Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+
+47
+
+510.10
+
+Organisation et administration militaires
+
 2 Pour la construction d’installations de tir, le DDPS peut accorder aux communes le
-droit d’expropriation selon la LEx161, dans la mesure où cette possibilité n’est pas
+droit d’expropriation selon la LEx163, dans la mesure où cette possibilité n’est pas
 prévue dans la législation cantonale.
 3 Le
 
@@ -3348,21 +3390,7 @@ Utilisation de terrains privés
 1 Les propriétaires fonciers ne peuvent s’opposer à l’utilisation de leurs terrains pour
 
 les exercices militaires.
-2 La Confédération répond des dommages conformément aux art. 135 à 143. …162.
-
-160
-
-Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-161 RS 711
-162 Phrase abrogée par le ch. I de la LF du 4 oct. 2002, avec effet au 1er janv. 2004
-(RO 2003 3957; FF 2002 816).
-
-47
-
-510.10
-
-Organisation et administration militaires
+2 La Confédération répond des dommages conformément aux art. 135 à 143. …164.
 
 Chapitre 5
 
@@ -3407,6 +3435,19 @@ Propriété du militaire
 1 Le militaire supporte lui-même le dommage résultant de la perte ou de la détério-
 
 ration de ses objets personnels. La Confédération lui verse une indemnité équitable
+163
+164
+
+48
+
+RS 711
+Phrase abrogée par le ch. I de la LF du 4 oct. 2002, avec effet au 1er janv. 2004
+(RO 2003 3957; FF 2002 816).
+
+510.10
+
+L sur l’armée
+
 lorsque le dommage est dû à un accident consécutif au service ou qu’il est la conséquence directe de l’exécution d’un ordre.
 2 En cas de faute du militaire, l’indemnité peut être réduite de façon appropriée. A
 
@@ -3430,12 +3471,6 @@ tion en violant leurs devoirs de service intentionnellement ou par négligence g
 été confié au service et répondent des pertes et des détériorations. Ils n’en répondent
 pas s’ils prouvent qu’ils n’ont causé le dommage ni intentionnellement, ni par une
 violation grave de leurs devoirs de service. Sont responsables au même titre les
-48
-
-510.10
-
-L sur l’armée
-
 militaires chargés de l’organisation du service du matériel ou du contrôle du matériel.
 3 Les comptables et les organes qui les contrôlent sont responsables du service du
 
@@ -3450,7 +3485,7 @@ Responsabilité des formations
 
 répondent de toute perte ou détérioration lorsque les responsables ne peuvent être
 identifiés. Elles n’en répondent pas lorsqu’elles prouvent qu’il n’y a pas eu faute de
-la part de leurs militaires.163
+la part de leurs militaires.165
 2 Une retenue de solde peut être opérée pour couvrir le dommage.
 
 Art. 141
@@ -3459,21 +3494,33 @@ Principes qui régissent la responsabilité
 
 1 Les art. 42, 43, al. 1, 44, al. 1, 45 à 47, 49, 50, al. 1, 51 à 53 du code des obliga-
 
-tions164 s’appliquent par analogie.
+tions166 s’appliquent par analogie.
 2 Lors de la fixation de l’indemnité à la charge du militaire, il y a en outre lieu de
-
 tenir compte équitablement de la nature du service, de la conduite militaire, ainsi que
 de la situation financière du responsable.
+
+165
+
+Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+166 RS 220
+
+49
+
+510.10
+
+Organisation et administration militaires
+
 3 Lors de la fixation de l’indemnité à la charge des formations, il faudra en outre
 
 tenir compte équitablement de la nature du service et des circonstances du cas d’espèce.
-Art. 142165
+Art. 142167
 
 Procédure
 
 1 La procédure est régie par la loi fédérale du 20 décembre 1968 sur la procédure
 
-administrative166. La Confédération supporte les frais de procédure de première instance; les débours peuvent toutefois être mis à la charge de la partie qui succombe.
+administrative168. La Confédération supporte les frais de procédure de première instance; les débours peuvent toutefois être mis à la charge de la partie qui succombe.
 2 La responsabilité des formations (art. 140) est établie selon une procédure simpli-
 
 fiée.
@@ -3482,22 +3529,8 @@ fiée.
 traiter, en première instance, les demandes litigieuses d’ordre pécuniaire et administratif, formées par la Confédération ou contre elle.
 4 Les décisions de ces autorités peuvent faire l’objet d’un recours devant le Tribunal
 
-administratif fédéral.167
-163
-
-Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-164 RS 220
-165 Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
-(RO 2003 3957; FF 2002 816).
-166 RS 172.021
-
-49
-
-510.10
+administratif fédéral.169
 Art. 143
-
-Organisation et administration militaires
 
 Prescription
 
@@ -3512,10 +3545,25 @@ l’acte dommageable.
 3 Lorsque les prétentions découlent d’un comportement délictuel pour lequel le droit
 
 pénal prévoit un délai de prescription plus long, celui-ci leur est également applicable.
-4 Les art. 135 à 138 et 142 du code des obligations168 sont applicables par analogie
+4 Les art. 135 à 138 et 142 du code des obligations170 sont applicables par analogie
 
 lorsqu’il s’agit d’interrompre et d’invoquer la prescription. Faire valoir par écrit le
 droit à la réparation auprès du DDPS doit aussi être considéré comme un acte interruptif de la prescription.
+
+167
+
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
+(RO 2003 3957; FF 2002 816).
+168 RS 172.021
+169 Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+170 RS 220
+
+50
+
+510.10
+
+L sur l’armée
 
 Chapitre 6
 
@@ -3531,8 +3579,8 @@ ment de services d’instruction.
 2 Il désigne, après consultation des cantons, les unités administratives de la Confédé-
 
 ration et des cantons qui statuent sur les demandes de déplacement de l’école de
-recrues et des services d’instruction.169
-3 …170
+recrues et des services d’instruction.171
+3 …172
 
 Art. 145
 
@@ -3542,31 +3590,32 @@ Les personnes astreintes au service militaire peuvent être dispensées du servi
 dans les domaines civils de la coopération nationale pour la sécurité. Le Conseil
 fédéral règle les détails.
 
-167
-
-Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-168 RS 220
-169 Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
-(RO 2003 3957; FF 2002 816).
-170 Abrogé par le ch. I de la LF du 4 oct. 2002, avec effet au 1er janv. 2004 (RO 2003 3957;
-FF 2002 816).
-
-50
-
-510.10
-
-L sur l’armée
-
-Chapitre 7171 Traitement des données personnelles
+Chapitre 7173 Traitement des données personnelles
 Art. 146
 Le traitement des données sensibles et des profils de la personnalité dans les systèmes d’information et lors de l’engagement de moyens de surveillance de l’armée
 et de l’administration militaire est réglé par la loi fédérale du 3 octobre 2008 sur les
-systèmes d’information de l’armée172.
+systèmes d’information de l’armée174.
 Art. 147‒148h
 Abrogés
 
-Chapitre 8173
+171
+
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
+(RO 2003 3957; FF 2002 816).
+172 Abrogé par le ch. I de la LF du 4 oct. 2002, avec effet au 1er janv. 2004 (RO 2003 3957;
+FF 2002 816).
+173 Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 3 oct. 2008 sur les systèmes
+d’information de l’armée, en vigueur depuis le 1er janv. 2010 (RO 2009 6617;
+FF 2008 2841).
+174 RS 510.91
+
+51
+
+510.10
+
+Organisation et administration militaires
+
+Chapitre 8175
 
 Prestations commerciales
 
@@ -3593,43 +3642,51 @@ autoriser des dérogations pour certaines prestations tant que ceci n’entraîn
 concurrence avec le secteur privé.
 
 Titre neuvième Dispositions finales
-Art. 149174
+Art. 149176
 
 Ordonnances de l’Assemblée fédérale
 
 L’Assemblée fédérale édicte les dispositions prévues aux art. 13, al. 6, 29, al. 2, 49,
 al. 3, 51, al. 2, et 93, al. 1 et 3, ainsi que les dispositions complémentaires de la procédure administrative militaire sous la forme d’ordonnances de l’Assemblée fédérale.
-171
-
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 3 oct. 2008 sur les systèmes
-d’information de l’armée, en vigueur depuis le 1er janv. 2010 (RO 2009 6617; FF 2008
-2841).
-172 RS 510.91
-173 Introduit par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 6015; FF 2009 5331).
-174 Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
-(RO 2003 3957; FF 2002 816).
-
-51
-
-510.10
-
-Organisation et administration militaires
-
-Art. 149a175
+Art. 149a177
 
 Mesures de promotion de la paix
 
 Le Conseil fédéral peut mettre à disposition des installations et du matériel de
-l’armée pour des mesures de promotion internationale de la paix.176 A de telles fins,
+l’armée pour des mesures de promotion internationale de la paix.178 A de telles fins,
 il peut soutenir ou créer des personnes morales de droit privé, ou encore s’y associer.
-Art. 149b177
+Art. 149b179
 
 Controlling politique
 
 1 Le Conseil fédéral examine périodiquement si les objectifs assignés à l’armée sont
 
 atteints; il adresse un rapport à l’Assemblée fédérale. Les commissions parlementaires compétentes en déterminent la forme et la teneur.
+175
+176
+177
+178
+
+179
+
+52
+
+Introduit par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 6015; FF 2009 5331).
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
+(RO 2003 3957; FF 2002 816).
+Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er mars 1999
+(RO 1999 1153; FF 1998 537).
+Nouvelle teneur selon le ch. II 8 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+Introduit par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
+(RO 2003 3957; FF 2002 816).
+
+510.10
+
+L sur l’armée
+
 2 Le Conseil fédéral consulte les commissions parlementaires compétentes avant
 
 d’introduire des modifications fondamentales dans les domaines de l’instruction, de
@@ -3647,8 +3704,8 @@ devoirs des militaires.
 garde du secret militaire.
 4 Il peut conclure avec des Etats étrangers des conventions visant au maintien du
 
-secret militaire.178
-Art. 150a179
+secret militaire.180
+Art. 150a181
 
 Conventions sur le statut des militaires
 
@@ -3657,15 +3714,6 @@ Conventions sur le statut des militaires
 questions juridiques et administratives découlant de l’envoi temporaire de militaires
 suisses à l’étranger ou le séjour temporaire de militaires étrangers en Suisse.
 2 Il peut ce faisant déroger au droit en vigueur dans les domaines suivants:
-
-175
-176
-
-177
-178
-179
-
-52
 
 a.
 
@@ -3676,28 +3724,12 @@ b.
 
 la compétence en matière de poursuite d’infractions pénales ou disciplinaires;
 
-Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er mars 1999
-(RO 1999 1153; FF 1998 537).
-Nouvelle teneur selon le ch. II 8 de la LF du 6 oct. 2006 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-Introduit par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
-(RO 2003 3957; FF 2002 816).
-Introduit par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
-(RO 2003 3957; FF 2002 816).
-Introduit par le ch. I de la LF du 6 oct. 2000, en vigueur depuis le 1er sept. 2001
-(RO 2001 2264; FF 2000 433).
-
-510.10
-
-L sur l’armée
-
 c.
 
 l’importation et l’exportation de matériel et de biens d’équipement ainsi que
 de combustibles et de carburants de troupes étrangères.
 
-Art. 151180
+Art. 151182
 
 Dispositions transitoires régissant la mise en place de la nouvelle
 organisation de l’armée
@@ -3705,7 +3737,7 @@ organisation de l’armée
 1 Le
 
 Conseil fédéral met en place progressivement la nouvelle organisation de
-l’armée après l’entrée en vigueur de la modification du 4 octobre 2002181. Il règle
+l’armée après l’entrée en vigueur de la modification du 4 octobre 2002183. Il règle
 pour une période transitoire de cinq ans au plus notamment:
 a.
 
@@ -3719,6 +3751,22 @@ après l’accomplissement de la durée totale des services d’instruction;
 c.
 
 les conditions de promotion;
+
+180
+
+Introduit par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
+(RO 2003 3957; FF 2002 816).
+181 Introduit par le ch. I de la LF du 6 oct. 2000, en vigueur depuis le 1er sept. 2001
+(RO 2001 2264; FF 2000 433).
+182 Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
+(RO 2003 3957; FF 2002 816).
+183 RO 2003 3957
+
+53
+
+510.10
+
+Organisation et administration militaires
 
 d.
 
@@ -3744,56 +3792,49 @@ Référendum et entrée en vigueur
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
 Date de l’entrée en vigueur: 1er janvier 1996
-Annexe ch. 3: 1er juillet 1995182
+Annexe ch. 3: 1er juillet 1995184
 
-180
+184
 
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
-(RO 2003 3957; FF 2002 816).
-181 RO 2003 3957
-182 ACF du 19 juin 1995
+54
 
-53
+ACF du 19 juin 1995
+
+L sur l’armée
 
 510.10
-
-Organisation et administration militaires
-
 Annexe
 
 Modification et abrogation du droit en vigueur
-1. à 6., 8. et 13. à 15.
-…183
+1. à 6.
+…185
 
-7. Organisation militaire du 12 avril 1907184
+7. Organisation militaire du 12 avril 1907186
 Abrogée
+
+8.
+…187
 
 9. Arrêté de l’Assemblée fédérale du 12 juin 1946 fixant l’indemnité
 due aux cantons pour l’entretien et la mise en état de l’équipement
-personnel185
+personnel188
 Abrogé
 
 10. Arrêté de l’Assemblée fédérale du 28 juin 1946 concernant la
-remise de chaussures dans l’armée186
+remise de chaussures dans l’armée189
 Abrogé
 
 11. Loi fédérale du 24 juin 1904 sur le contrôle de l’importation et de
-l’emploi des pigeons voyageurs187
+l’emploi des pigeons voyageurs190
 Abrogée
-
-12. Arrêté fédéral du 8 décembre 1961 concernant le service militaire
-des Suisses de l’étranger et des doubles nationaux188
-Abrogé
-
-183
-184
 
 185
 186
+
 187
 188
-
-54
+189
+190
 
 Les mod. peuvent être consultées au RO 1995 4093.
 [RS 5 3; RO 1948 417, 1949 1595 art. 1 à 3, 5 let. a à d, 1952 335 342 art. 2, 1959 2097
@@ -3801,7 +3842,28 @@ art. 48 al. 2 let. d, 1961 237, 1968 73 ch. I, III, 1970 46, 1972 909 art. 15 ch
 1979 114 art. 72 let. e, 1984 1324, 1990 1882, 1991 1412 857 app. ch. 10, 1992 288
 annexe ch. 20 2392 ch. I 2 2521 art. 55 ch. 3, 1993 901 annexe ch. 5 3043 annexe ch. 2,
 1994 1622 art. 22 al. 2. RO 1995 4093 annexe ch. 7].
+Les mod. peuvent être consultées au RO 1995 4093.
 [RS 5 295]
 [RS 5 304]
-[RS 5 383; RO 1949 43 art. 1]
+[RS 5 383; RO 1949 43 art. 1er]
+
+55
+
+510.10
+
+Organisation et administration militaires
+
+12. Arrêté fédéral du 8 décembre 1961 concernant le service militaire
+des Suisses de l’étranger et des doubles nationaux191
+Abrogé
+
+13. à 15.
+…192
+
+191
+192
+
+56
+
 [RO 1961 1173, 1986 696, 1990 1882 app. ch. 6]
+Les mod. peuvent être consultées au RO 1995 4093.
