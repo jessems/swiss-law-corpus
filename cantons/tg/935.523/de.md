@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "935.523"
 title: "Verordnung des Regierungsrates über die Verwendung der Mittel aus dem Lotteriefonds"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/86443/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/184553/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17581"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates über die Verwendung der
 Mittel aus dem Lotteriefonds
-vom 6. August 2002 (Stand 1. Januar 2006)
+vom 6. August 2002 (Stand 1. Januar 2017)
 
 § 1
 Verwendungszweck
@@ -65,12 +65,13 @@ eingetreten. Ausnahmsweise können reduzierte Beiträge zugesprochen werden. *
 1
 
 935.523
+§ 3
 
 RRV Lotteriefonds (LotteriefondsV)
 
-§ 3
 Weitere Voraussetzungen
-1 Leistungen können ausgerichtet werden für Vorhaben,
+
+Leistungen können ausgerichtet werden für Vorhaben,
 1.
 die für den Kanton oder eine grössere Region von Bedeutung sind;
 2.
@@ -84,6 +85,8 @@ Projekt umgesetzt wird, unternommen worden sein. Leistungen können an die Bedin
 wenn für die Anschlussfinanzierung ein genügender Nachweis erbracht ist.
 4 Der Nachweis für die in dieser Bestimmung genannten Voraussetzungen obliegt
 dem Gesuchsteller oder der Gesuchstellerin.
+1
+
 § 4
 Ausnahme
 1 Leistungen für wohltätige Zwecke, namentlich für humanitäre Hilfsaktionen, bedürfen der Voraussetzungen nach § 3 Absatz 1 dieser Verordnung nicht. *
@@ -92,7 +95,7 @@ Voraussetzungen nach § 3 dieser Verordnung ausgerichtet werden.
 § 5
 Leistungen
 1 Leistungen können als Defizitgarantie mit festgelegtem Höchstbetrag, als vorbehaltlos zugesicherte Barleistung oder in einer anderen geeigneten Form ausgestaltet
-sein und mit Auflagen oder Bedingungen versehen werden. Sie können als Gesamt zahlung oder in Raten ausgerichtet werden.
+sein und mit Auflagen oder Bedingungen versehen werden. Sie können als Gesamtzahlung oder in Raten ausgerichtet werden.
 2 Es besteht weder ein Rechtsanspruch auf Ausrichtung von Leistungen noch auf
 eine bestimmte Form der Ausrichtung.
 § 6
@@ -126,19 +129,22 @@ Rückforderung
 ganz zurückgefordert werden.
 § 8*
 Entscheid
-1 Der Regierungsrat entscheidet über Beiträge.
-2 Das Departement entscheidet:
-1.
-über Leistungsvereinbarungen gemäss Kostenzusammenstellung im Kulturkonzept;
-2.
-im übrigen Bereich über Beiträge bis Fr. 20 000.–.
-3 Das Departement kann den Entscheid über Beiträge bis Fr. 10 000.– an das Generalsekretariat oder an das Kulturamt delegieren.
+1 Der Regierungsrat entscheidet über Beiträge gemäss § 3a Absatz 3 des Lotteriegesetzes1). *
+2 Das Departement entscheidet über Beiträge bis zu einer Höhe von Fr. 20 000.– und
+schliesst Leistungsvereinbarungen gemäss Kulturkonzept über beschlossene Beiträge ab. *
+1. * …
+2. * …
+3 Das Kulturamt entscheidet über Beiträge bis zu einer Höhe von Fr. 10 000.–. *
 § 9
 Vollzug
 1 Der Vollzug dieser Verordnung obliegt dem Departement für Erziehung und Kultur.
 § 10
 Inkraftsetzung
 1 Diese Verordnung tritt auf den 1. September 2002 in Kraft.
+
+1)
+
+935.51
 
 3
 
@@ -148,6 +154,7 @@ RRV Lotteriefonds (LotteriefondsV)
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 § 1 Abs. 1, 9.
 § 2 Abs. 3
 § 2 Abs. 4
@@ -155,10 +162,16 @@ Element
 § 3 Abs. 2
 § 4 Abs. 1
 §8
+§ 8 Abs. 1
+§ 8 Abs. 2
+§ 8 Abs. 2, 1.
+§ 8 Abs. 2, 2.
+§ 8 Abs. 3
 
 4
 
 Beschluss
+06.08.2002
 22.12.2003
 20.12.2005
 20.12.2005
@@ -166,8 +179,14 @@ Beschluss
 20.12.2005
 22.12.2003
 20.12.2005
+13.12.2016
+13.12.2016
+13.12.2016
+13.12.2016
+13.12.2016
 
 Inkrafttreten
+01.09.2002
 01.01.2004
 01.01.2006
 01.01.2006
@@ -175,8 +194,14 @@ Inkrafttreten
 01.01.2006
 01.01.2004
 01.01.2006
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Änderung
+Erstfassung
 geändert
 eingefügt
 eingefügt
@@ -184,8 +209,14 @@ aufgehoben
 geändert
 geändert
 geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
 
 Amtsblatt
+keine Angabe
 51/2003
 51/2005
 51/2005
@@ -193,3 +224,8 @@ Amtsblatt
 51/2005
 51/2003
 51/2005
+50/2016
+50/2016
+50/2016
+50/2016
+50/2016
