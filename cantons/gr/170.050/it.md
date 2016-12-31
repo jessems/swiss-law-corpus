@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.050"
 title: "Gesetz über die Staatshaftung"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/50310/it"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/242116/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9506"
 format: "pdf"
 ---
@@ -12,9 +12,9 @@ format: "pdf"
 170.050
 
 Legge sulla responsabilità dello Stato (LRS)
-del 5 dicembre 2006 (stato 1 gennaio 2016)
+del 5 dicembre 2006 (stato 1 gennaio 2017)
 
-Il Gran Consiglio del Cantone dei Grigioni 1),
+Il Gran Consiglio del Cantone dei Grigioni1),
 visti gli art. 26 e 31 della Costituzione cantonale2);
 visto il messaggio del Governo del 22 agosto 20063),
 decide:
@@ -24,7 +24,7 @@ Art. 1
 Campo d'applicazione
 1
 Sono soggetti alla presente legge:
-a) * il Cantone, i distretti, le regioni e i comuni, nonché gli altri enti di diritto pub blico e i loro istituti autonomi (enti pubblici);
+a) * il Cantone, le regioni e i comuni, nonché gli altri enti di diritto pubblico e i loro istituti autonomi (enti pubblici);
 b)
 gli organi di questi enti pubblici;
 c)
@@ -90,20 +90,20 @@ Art. 5
 Riparazione morale
 1
 Gli enti pubblici sono tenuti ad assumersi anche prestazioni a titolo di riparazione
-morale, se sono soddisfatti i relativi presupposti (art. 49 CO)2).
+morale, se sono soddisfatti i relativi presupposti (art. 49 CO)5).
 Art. 6
 Competenza e procedura
 1
 Il Tribunale amministrativo giudica nella procedura d'azione i diritti risultanti dalla
 presente legge.
 2
-Le parti sono tenute ad esporre al Tribunale la fattispecie della vertenza. Il Tribuna le pone alla base della sua procedura soltanto dati di fatto fatti valere tempestiva mente.
+Le parti sono tenute ad esporre al Tribunale la fattispecie della vertenza. Il Tribunale pone alla base della sua procedura soltanto dati di fatto fatti valere tempestivamente.
 Art. 7
 Riduzione ed esclusione del diritto
 1
-Quando il danneggiato ha tralasciato di avvalersi dei rimedi giuridici o di altri ausi li giuridici che avrebbero potuto evitare, ridurre o riparare il danno, il Tribunale decide secondo il suo libero apprezzamento se si debba proteggere l'azione e in quale
+Quando il danneggiato ha tralasciato di avvalersi dei rimedi giuridici o di altri ausili giuridici che avrebbero potuto evitare, ridurre o riparare il danno, il Tribunale decide secondo il suo libero apprezzamento se si debba proteggere l'azione e in quale
 misura.
-2)
+5)
 
 2
 
@@ -137,7 +137,7 @@ ad un terzo, essi rispondono solidalmente.
 Art. 10
 Esclusione del diritto d'azione diretta
 1
-È escluso il diritto d'azione diretta del terzo danneggiato contro gli organi e le persone colpevoli.
+È escluso il diritto d'azione diretta del terzo danneggiato contro gli organi e le per sone colpevoli.
 Art. 11
 Danno causato all'ente pubblico
 1
@@ -168,7 +168,7 @@ Il Tribunale amministrativo giudica nella procedura d'azione le pretese risultan
 dalla presente legge nei confronti degli organi di enti pubblici e di persone al loro
 servizio.
 2
-È ammessa l'azione in via adesiva per fare valere pretese di diritto civile conformemente al Codice di procedura penale1). *
+È ammessa l'azione in via adesiva per fare valere pretese di diritto civile conformemente al Codice di procedura penale6). *
 Art. 15
 Prescrizione
 1
@@ -180,10 +180,10 @@ Abrogazione di atti normativi
 1
 Con l'entrata in vigore della presente legge è abrogata la legge sulla responsabilità
 delle autorità, dei funzionari e delle corporazioni di diritto pubblico del 29 ottobre
-19442).
+19447).
 Art. 17
 
-Modifica del diritto previgente3)
+Modifica del diritto previgente8)
 
 Art. 18
 Diritto transitorio
@@ -193,23 +193,23 @@ stato la procedura secondo il diritto previgente.
 Art. 19
 Referendum ed entrata in vigore
 1
-La presente legge è soggetta a referendum facoltativo 4).
+La presente legge è soggetta a referendum facoltativo9).
 2
-Il Governo stabilisce la data dell'entrata in vigore 5).
+Il Governo stabilisce la data dell'entrata in vigore10).
 
-1)
-2)
-3)
-4)
-5)
-
-4
+6)
 
 RS 312.0
 aRB 57 e AGS 1994, 3001
+8)
 Le modifiche del diritto previgente non vengono indicate.
+9)
 Il termine di referendum è scaduto inutilizzato il 14 mar. 2007
+10)
 Posta in vigore il 1° mag. 2007 con DG del 16 apr. 2007
+7)
+
+4
 
 170.050
 
@@ -221,6 +221,7 @@ Decisione
 16.06.2010
 16.06.2010
 13.01.2015
+02.02.2016
 
 Entrata in vigore
 01.05.2007
@@ -229,6 +230,7 @@ Entrata in vigore
 01.01.2011
 01.01.2011
 01.01.2016
+01.01.2017
 
 Elemento
 atto normativo
@@ -236,6 +238,7 @@ Art. 1 cpv. 3
 Art. 1 cpv. 4
 Art. 11 cpv. 2
 Art. 14 cpv. 2
+Art. 1 cpv. 1, a)
 Art. 1 cpv. 1, a)
 
 Cambiamento
@@ -245,6 +248,7 @@ introduzione
 introduzione
 modifica
 modifica
+modifica
 
 Rimando AGS
 2010, 2402
@@ -252,6 +256,7 @@ Rimando AGS
 2010, 2402
 2010, 2402
 2015-005
+2016-001
 
 5
 
@@ -260,6 +265,7 @@ Rimando AGS
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 1 cpv. 1, a)
 Art. 1 cpv. 1, a)
 Art. 1 cpv. 3
 Art. 1 cpv. 4
@@ -271,6 +277,7 @@ Art. 14 cpv. 2
 Decisione
 05.12.2006
 13.01.2015
+02.02.2016
 16.06.2010
 16.06.2010
 16.06.2010
@@ -279,6 +286,7 @@ Decisione
 Entrata in vigore
 01.05.2007
 01.01.2016
+01.01.2017
 01.01.2011
 01.01.2011
 01.01.2011
@@ -288,12 +296,14 @@ Cambiamento
 prima versione
 modifica
 modifica
+modifica
 introduzione
 introduzione
 modifica
 
 Rimando AGS
 2015-005
+2016-001
 2010, 2402
 2010, 2402
 2010, 2402

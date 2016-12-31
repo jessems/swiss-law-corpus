@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.050"
 title: "Gesetz über die Staatshaftung"
 lang: "rm"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/50310/rm"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/242116/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9506"
 format: "pdf"
 ---
@@ -12,11 +12,11 @@ format: "pdf"
 170.050
 
 Lescha davart la responsabladad dal stadi (LRS)
-dals 05-12-2006 (versiun dals 01-01-2016)
+dals 05-12-2006 (versiun dals 01-01-2017)
 
 Il cussegl grond dal chantun Grischun1),
-sa basond sin ils art. 26 e 31 da la constituziun chantunala 2),
-suenter avair gì invista da la missiva da la regenza dals 22 d'avust 2006 3),
+sa basond sin ils art. 26 e 31 da la constituziun chantunala2),
+suenter avair gì invista da la missiva da la regenza dals 22 d'avust 20063),
 concluda:
 
 1. Disposiziuns generalas
@@ -24,8 +24,8 @@ Art. 1
 Champ d'applicaziun
 1
 A questa lescha èn suttamess:
-a) * il chantun, ils districts, las regiuns e las vischnancas sco er las ulteriuras
-corporaziuns da dretg public e lur instituts autonoms (instituziuns publicas);
+a) * il chantun, las regiuns e las vischnancas sco er las ulteriuras corporaziuns da
+dretg public e lur instituts autonoms (instituziuns publicas);
 b)
 ils organs da questas instituziuns publicas;
 c)
@@ -100,7 +100,7 @@ Nua ch'igl existan regulaziuns da leschas spezialas, han quellas la precedenza.
 Art. 5
 Satisfacziun
 1
-Sche las premissas correspundentas èn dadas (art. 49 DO 1)), han las instituziuns
+Sche las premissas correspundentas èn dadas (art. 49 DO 5)), han las instituziuns
 publicas er da surpigliar prestaziuns da satisfacziun.
 Art. 6
 Cumpetenza e procedura
@@ -111,7 +111,7 @@ administrativa en la procedura da plant.
 Las partidas han da preschentar a la dretgira ils fatgs da la dispita giuridica. Sco
 basa per sia procedura prenda la dretgira mo fatgs ch'èn vegnids fatgs valair a temp.
 
-1)
+5)
 
 2
 
@@ -192,7 +192,7 @@ cunter persunas ch'èn en lur servetsch vegnan giuditgads da la dretgira
 administrativa en la procedura da plant.
 2
 Igl è admissibel da far valair sin via d'adesiun las pretensiuns civilas tenor il
-cudesch da procedura penala1). *
+cudesch da procedura penala6). *
 Art. 15
 Surannaziun
 1
@@ -207,10 +207,10 @@ Aboliziun da relaschs
 1
 Cun l'entrada en vigur da questa lescha vegn abolida la lescha davart la
 responsabladad da las autoritads, dals funcziunaris e da las corporaziuns da dretg
-public dals 29 d'october 19442).
+public dals 29 d'october 19447).
 Art. 17
 
-Midada dal dretg vertent3)
+Midada dal dretg vertent8)
 
 Art. 18
 Dretg transitoric
@@ -218,9 +218,9 @@ Dretg transitoric
 Per las proceduras ch'èn pendentas il mument che questa lescha entra en vigur vala
 la procedura tenor il dretg vertent.
 
-1)
-2)
-3)
+6)
+7)
+8)
 
 4
 
@@ -232,16 +232,15 @@ Las midadas dal dretg vertent na vegnan betg inditgadas.
 Art. 19
 Referendum ed entrada en vigur
 1
-Questa lescha è suttamessa al referendum facultativ 3).
+Questa lescha è suttamessa al referendum facultativ9).
 2
-La regenza fixescha il termin da l'entrada en vigur 4).
+La regenza fixescha il termin da l'entrada en vigur10).
 
-3)
-
-4)
+9)
 
 Il termin da referendum è scadì ils 14 da mars 2007. Entaifer quest termin n'èn vegnids
 inoltrads nagins referendums.
+10)
 messa en vigur cun CR dals 16 d'avrigl 2007 per il 1. da matg 2007
 
 5
@@ -256,6 +255,7 @@ Conclus
 16-06-2010
 16-06-2010
 13-01-2015
+02-02-2016
 
 6
 
@@ -266,6 +266,7 @@ Entrada en vigur
 01-01-2011
 01-01-2011
 01-01-2016
+01-01-2017
 
 Element
 relasch
@@ -273,6 +274,7 @@ Art. 1 al. 3
 Art. 1 al. 4
 Art. 11 al. 2
 Art. 14 al. 2
+Art. 1 al. 1, a)
 Art. 1 al. 1, a)
 
 Modificaziun
@@ -282,6 +284,7 @@ integraziun
 integraziun
 midada
 midada
+midada
 
 Publicaziun en la CUL
 2010, 2402
@@ -289,12 +292,14 @@ Publicaziun en la CUL
 2010, 2402
 2010, 2402
 2015-005
+2016-001
 
 170.050
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 1 al. 1, a)
 Art. 1 al. 1, a)
 Art. 1 al. 3
 Art. 1 al. 4
@@ -304,6 +309,7 @@ Art. 14 al. 2
 Conclus
 05-12-2006
 13-01-2015
+02-02-2016
 16-06-2010
 16-06-2010
 16-06-2010
@@ -312,6 +318,7 @@ Conclus
 Entrada en vigur
 01-05-2007
 01-01-2016
+01-01-2017
 01-01-2011
 01-01-2011
 01-01-2011
@@ -321,12 +328,14 @@ Modificaziun
 emprima versiun
 midada
 midada
+midada
 integraziun
 integraziun
 midada
 
 Publicaziun en la CUL
 2015-005
+2016-001
 2010, 2402
 2010, 2402
 2010, 2402
