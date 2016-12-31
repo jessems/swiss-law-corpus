@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121.2"
 title: "Direktionsverordnung über die Delegation von Befugnissen der Gesundheits- und Fürsorgedirektion"
 lang: "fr"
-version: "2015-12-01"
-source: "https://www.lexfind.ch/tolv/127379/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/127383/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22752"
 format: "pdf"
 ---
@@ -16,20 +16,18 @@ format: "pdf"
 Ordonnance de Direction
 sur la délégation de compétences de la Direction de la santé publique et
 de la prévoyance sociale (ODél SAP)
-du 17.01.2001 (état au 01.12.2015)
+du 17.01.2001 (état au 01.01.2017)
 
 La Direction de la santé publique et de la prévoyance sociale du canton de
 Berne,
 vu l’article 43 de la loi du 20 juin 1995 sur l’organisation du Conseil-exécutif et
-de l’administration (loi d’organisation, LOCA1)), l’article 5, alinéa 2 de
-l’ordonnance du 29 novembre 2000 sur l’organisation et les tâches de la
-Direction de la santé publique et de la prévoyance sociale (ordonnance
-d’organisation SAP, OO SAP)2) l’article 19, alinéa 2 de la loi du 16 septembre
-2004 sur le personnel (LPers3)), les articles 2, alinéa 3, 8, alinéa 2, 12, alinéa 1,
-59, 99, alinéa 1, 113, alinéa 1, 118, 132, 156, 157, alinéa 1 et 175, alinéa 2,
-lettre b de l’ordonnance du 18 mai 2005 sur le personnel (OPers 4)) et l’article
-153, alinéa 1 de l’ordonnance du 3 décembre 2003 sur le pilotage des finances
-et des prestations (OFP5)), *
+de l’administration (loi d’organisation, LOCA 1)), l’article 5, alinéa 2 de l’ordonnance du 29 novembre 2000 sur l’organisation et les tâches de la Direction de
+la santé publique et de la prévoyance sociale (ordonnance d’organisation SAP,
+OO SAP)2) l’article 19, alinéa 2 de la loi du 16 septembre 2004 sur le personnel
+(LPers3)), les articles 2, alinéa 3, 8, alinéa 2, 12, alinéa 1, 59, 99, alinéa 1, 113,
+alinéa 1, 118, 132, 156, 157, alinéa 1 et 175, alinéa 2, lettre b de l’ordonnance
+du 18 mai 2005 sur le personnel (OPers 4)) et l’article 153, alinéa 1 de l’ordonnance du 3 décembre 2003 sur le pilotage des finances et des prestations
+(OFP5)), *
 arrête:
 
 1 Champ d'application
@@ -37,8 +35,7 @@ Art. 1
 1
 La présente ordonnance règle la délégation de compétences de la Direction
 de la santé publique et de la prévoyance sociale en matière de personnel et
-d'autorisation de dépenses aux unités de l'administration qui lui sont
-subordonnées et aux unités administratives assimilées.
+d'autorisation de dépenses aux unités de l'administration qui lui sont subordonnées et aux unités administratives assimilées.
 2
 
 Les règles de compétence selon le droit de rang supérieur ainsi que les droits
@@ -70,8 +67,7 @@ Art. 2
 Création et résiliation des rapports de service
 1. Conseil-exécutif *
 1
-Le Conseil-exécutif est compétent pour créer et résilier les rapports de
-service des titulaires des postes de cadre cités à l'article 20 OO SAP.
+Le Conseil-exécutif est compétent pour créer et résilier les rapports de service des titulaires des postes de cadre cités à l'article 20 OO SAP.
 Art. 3
 
 2. Directeur ou directrice de la santé publique et de la prévoyance
@@ -84,15 +80,11 @@ présente ordonnance.
 Art. 4
 3. Administration centrale *
 1
-Le secrétaire général ou la secrétaire générale et les chefs ou cheffes
-d'offices sont compétents pour créer et résilier les rapports de service de leurs
-collaborateurs et collaboratrices de l'administration centrale jusqu'à la classe
-de traitement 20. *
+Le secrétaire général ou la secrétaire générale et les chefs ou cheffes d'offices sont compétents pour créer et résilier les rapports de service de leurs collaborateurs et collaboratrices de l'administration centrale jusqu'à la classe de
+traitement 20. *
 2
 
-Le secrétaire général ou la secrétaire générale et les chefs ou cheffes
-d’offices sont compétents pour créer et résilier les rapports de service à durée
-déterminée des collaborateurs et collaboratrices respectivement du Secrétariat
+Le secrétaire général ou la secrétaire générale et les chefs ou cheffes d’offices sont compétents pour créer et résilier les rapports de service à durée déterminée des collaborateurs et collaboratrices respectivement du Secrétariat
 général et des offices jusqu’à la classe de traitement 20, à l’exception des
 contrats concernant les postes de cadres au sens de l’article 2 de la présente
 ordonnance. *
@@ -104,25 +96,20 @@ Art. 5 *
 4. Unités administratives assimilées
 1
 Au sein des unités administratives assimilées, la création et la résiliation des
-rapports de service relèvent
+rapports de service relèvent *
 a*
 
+b*
+
 du directeur ou de la directrice du Centre pédagogique de logopédie et
-d’entraînement auditif de Münchenbuchsee, du Foyer scolaire Schloss
-Erlach et du Centre de pédagogie spécialisée Landorf Köniz-Schlössli
+d’entraînement auditif de Münchenbuchsee, du Foyer scolaire du Château
+de Cerlier et du Centre de pédagogie spécialisée Landorf Köniz-Schlössli
 Kehrsatz,
+…
 
 3
 
 152.221.121.2
-
-b
-
-de l’organe compétent, selon leur règlement interne, des Services
-psychiatriques universitaires, des Services psychiatriques Jura bernois–
-Bienne-Seeland et du Centre psychiatrique de Münsingen, à l’exception
-des fonctions dirigeantes de niveau II conformément au règlement interne
-et à la convention de prestations.
 
 Art. 6 *
 Collaboration de la Division Personnel et organisation
@@ -135,25 +122,17 @@ de départ s’écarte des plages de valeurs fixées à l’annexe II de l’OPe
 Art. 7 *
 Gestion de l’état des postes
 1
-La gestion de l’état des postes et le déblocage de mutations de postes à
-l’intention de la Direction des finances incombent
+La gestion de l’état des postes et le déblocage de mutations de postes à l’intention de la Direction des finances incombent *
 a
 b*
-
 c*
 
-à la Division Personnel et organisation du Secrétariat général pour le
-Secrétariat général et les offices de l’administration centrale,
-à l’organe compétent, selon leur règlement interne, des Services
-psychiatriques universitaires, des Services psychiatriques Jura bernois –
-Bienne-Seeland et du Centre psychiatrique de Münsingen pour les
-institutions concernées, après approbation de la Division Personnel et
-organisation du Secrétariat général,
+à la Division Personnel et organisation du Secrétariat général pour le Secrétariat général et les offices de l’administration centrale,
+…
 au directeur ou à la directrice du Centre pédagogique de logopédie et
-d’entraînement auditif de Münchenbuchsee, du Foyer scolaire Schloss
-Erlach et du Centre de pédagogie spécialisée Landorf Köniz-Schlössli
-Kehrsatz, après approbation de l’Office des personnes âgées et
-handicapées.
+d’entraînement auditif de Münchenbuchsee, du Foyer scolaire du Château
+de Cerlier et du Centre de pédagogie spécialisée Landorf Köniz-Schlössli
+Kehrsatz, après approbation de l’Office des personnes âgées et handicapées.
 
 Art. 8 *
 Autorisations relevant du droit du personnel
@@ -165,34 +144,33 @@ pour ce qui est du personnel des offices, et à l’organe compétent des unité
 administratives assimilées selon leur règlement interne pour ce qui est de leur
 personnel:
 a
+b
+c
+d
+e
+f
+g
+h
 
 autorisation de travailler en dehors des locaux de service (art. 8, al. 2
 OPers);
+autorisation de congés payés pour une cure thermale ou une convalescence prescrites par un médecin (art. 59 OPers);
+autorisation de conversion de la prime de fidélité en rémunération (art. 99,
+al. 1 OPers);
+autorisation d’utiliser des véhicules automobiles privés pour raisons de
+service (art. 113, al. 1 OPers);
+décision d’ordonner un service de garde (art. 118 OPers);
+décision d’ordonner des heures supplémentaires (art. 132 OPers);
+autorisation de congés payés de courte durée (art. 156 OPers);
+autorisation de congés non payés n’excédant pas un mois (art. 157, al. 1
+OPers).
 
 152.221.121.2
 
 4
 
-b
-
-autorisation de congés payés pour une cure thermale ou une
-convalescence prescrites par un médecin (art. 59 OPers);
-c
-autorisation de conversion de la prime de fidélité en rémunération (art. 99,
-al. 1 OPers);
-d
-autorisation d’utiliser des véhicules automobiles privés pour raisons de
-service (art. 113, al. 1 OPers);
-e
-décision d’ordonner un service de garde (art. 118 OPers);
-f
-décision d’ordonner des heures supplémentaires (art. 132 OPers);
-g
-autorisation de congés payés de courte durée (art. 156 OPers);
-h
-autorisation de congés non payés n’excédant pas un mois (art. 157, al. 1
-OPers).
 2
+
 L’autorisation de congés pour la participation à un cours de perfectionnement
 externe relève de la compétence
 a
@@ -202,13 +180,11 @@ c
 
 du chef ou de la cheffe d’office pour les congés d’une durée maximale de
 10 jours ouvrés par cours (art. 175, al. 2, lit. a OPers),
-du secrétaire général ou de la secrétaire générale pour ce qui est du
-personnel du Secrétariat général et pour ce qui est du personnel des
-offices pour les congés de plus de 10 jours ouvrés par cours (art. 175, al.
-2, lit. b et c O
-de l’organe compétent des unités administratives assimilées selon leur
-règlement interne pour ce qui est de leur personnel (art. 175, al. 2, lit. b et
-c OPers).
+du secrétaire général ou de la secrétaire générale pour ce qui est du personnel du Secrétariat général et pour ce qui est du personnel des offices
+pour les congés de plus de 10 jours ouvrés par cours (art. 175, al. 2, lit. b
+et c O
+de l’organe compétent des unités administratives assimilées selon leur règlement interne pour ce qui est de leur personnel (art. 175, al. 2, lit. b et c
+OPers).
 
 3 Compétences en matière d'autorisation de dépenses
 Art. 9 *
@@ -217,54 +193,38 @@ Le directeur ou la directrice de la santé publique et de la prévoyance sociale
 autorise toutes les dépenses dont l’autorisation relève de la compétence de la
 Direction en vertu de l’article 152, alinéa 1 OFP ou selon les dispositions de la
 législation spéciale, pour autant que cette compétence n’ait pas été déléguée à
-des unités administratives subordonnées ou à des unités administratives
-assimilées en vertu des articles 10 et 11 de la présente ordonnance. *
+des unités administratives subordonnées ou à des unités administratives assimilées en vertu des articles 10 et 11 de la présente ordonnance. *
 Art. 10 *
 Secrétariat général et offices
 1
 Le secrétaire général ou la secrétaire générale ainsi que les chefs et cheffes
-d’office autorisent, sous réserve de l’alinéa 3, les crédits d’engagement
-suivants relevant de leurs domaines de compétence: *
-a*
+d’office autorisent, sous réserve de l’alinéa 3, les crédits d’engagement suivants relevant de leurs domaines de compétence: *
+a * dépenses nouvelles uniques inférieures ou égales à 200 000 francs,
 b
-
-dépenses nouvelles uniques inférieures ou égales à 200 000 francs,
 dépenses nouvelles périodiques inférieures ou égales à 50 000 francs,
+c
+dépenses liées uniques inférieures ou égales à 500 000 francs,
+d
+dépenses liées périodiques inférieures ou égales à 100 000 francs.
+2
+Le secrétaire général ou la secrétaire générale ainsi que les chefs ou cheffes
+d’office peuvent déléguer, dans le règlement interne de leur unité administrative, tout ou partie de cette compétence à leurs suppléants ou suppléantes ainsi qu’aux responsables des secteurs et services qui leur sont subordonnés.
 
 5
 
 152.221.121.2
 
-c
-d
-
-dépenses liées uniques inférieures ou égales à 500 000 francs,
-dépenses liées périodiques inférieures ou égales à 100 000 francs.
-2
-Le secrétaire général ou la secrétaire générale ainsi que les chefs ou cheffes
-d’office peuvent déléguer, dans le règlement interne de leur unité
-administrative, tout ou partie de cette compétence à leurs suppléants ou
-suppléantes ainsi qu’aux responsables des secteurs et services qui leur sont
-subordonnés.
 3
 
 Les chefs et cheffes de l’Office des personnes âgées et handicapées (OPAH)
-et de l’Office des affaires sociales (OAS) autorisent tous les crédits
-d’engagement relevant de leurs domaines de compétence pour des
-subventions d’exploitation versées à des organismes responsables proposant
-des prestations d’aide sociale institutionnelle, dans la mesure où il leur
-incombe de conclure les contrats ou mandats de prestations avec lesdits
-organismes responsables. *
+et de l’Office des affaires sociales (OAS) autorisent tous les crédits d’engagement relevant de leurs domaines de compétence pour des subventions d’exploitation versées à des organismes responsables proposant des prestations
+d’aide sociale institutionnelle, dans la mesure où il leur incombe de conclure
+les contrats ou mandats de prestations avec lesdits organismes responsables. *
 Art. 11 *
 Unités administratives assimilées
 1
-Le directeur ou la directrice du Centre pédagogique de logopédie et
-d’entraînement auditif de Münchenbuchsee, du Foyer scolaire Schloss Erlach
-et du Centre de pédagogie spécialisée Landorf Köniz–Schlössli Kehrsatz ainsi
-que l’organe compétent des Services psychiatriques universitaires, des
-Services psychiatriques Jura bernois – Bienne-Seeland et du Centre
-psychiatrique de Münsingen selon leur règlement interne autorisent les crédits
-d’engagements suivants relevant de leurs domaines de compétence: *
+Le directeur ou la directrice du Centre pédagogique de logopédie et d’entraînement auditif de Münchenbuchsee, du Foyer scolaire du Château de Cerlier
+et du Centre de pédagogie spécialisée Landorf Köniz-Schlössli Kehrsatz autorisent les crédits d’engagements suivants relevant de leurs domaines de compétence: *
 a * dépenses nouvelles uniques inférieures ou égales à 500 000 francs,
 b
 dépenses nouvelles périodiques inférieures ou égales à 100 000 francs,
@@ -284,10 +244,6 @@ Art. 13 *
 
 …
 
-152.221.121.2
-
-6
-
 4 Compétences en matière de signature
 Art. 14
 1
@@ -295,8 +251,7 @@ La répartition des compétences en matière de signature est analogue à celle
 des compétences en matière de personnel et d'autorisation de dépenses.
 2
 
-En cas d'empêchement, la compétence revient au suppléant ou à la
-suppléante.
+En cas d'empêchement, la compétence revient au suppléant ou à la suppléante.
 
 5 Dispositions transitoires et dispositions finales
 Art. 15
@@ -305,6 +260,11 @@ Disposition transitoire
 La présente ordonnance s'applique à tous les rapports de service existants et
 à toutes les procédures d'engagement en cours au moment de son entrée en
 vigueur.
+
+152.221.121.2
+
+6
+
 Art. 16
 Entrée en vigueur
 1
@@ -365,9 +325,13 @@ Décision
 18.09.2015
 18.09.2015
 18.09.2015
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.02.2001
 01.09.2003
 01.09.2003
@@ -404,6 +368,11 @@ vigueur
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Elément
 
@@ -447,6 +416,11 @@ Art. 10 al. 1
 Art. 10 al. 1, a
 Art. 11 al. 1
 Art. 11 al. 1, a
+Art. 5 al. 1
+Art. 5 al. 1, a
+Art. 5 al. 1, b
+Art. 7 al. 1
+Art. 7 al. 1, b
 
 première version
 modifié
@@ -484,6 +458,11 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+abrogé
+modifié
+abrogé
 
 01-14
 03-67
@@ -521,10 +500,40 @@ modifié
 15-80
 15-80
 15-80
+16-072
+16-072
+16-072
+16-072
+16-072
 
 152.221.121.2
+Décision
+26.10.2016
+26.10.2016
 
 8
+Entrée en vigueur
+01.01.2017
+01.01.2017
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 7 al. 1, c
+Art. 11 al. 1
+
+modifié
+modifié
+
+16-072
+16-072
+
+9
+
+152.221.121.2
 
 Tableau des modifications par disposition
 Elément
@@ -542,14 +551,20 @@ Art. 4 al. 2
 Art. 4 al. 2
 Art. 4 al. 3
 Art. 5
+Art. 5 al. 1
 Art. 5 al. 1, a
+Art. 5 al. 1, a
+Art. 5 al. 1, b
 Art. 6
 Art. 6
 Art. 6
 Art. 6 al. 1
 Titre 2.2
 Art. 7
+Art. 7 al. 1
 Art. 7 al. 1, b
+Art. 7 al. 1, b
+Art. 7 al. 1, c
 Art. 7 al. 1, c
 Art. 7 al. 1, c
 Art. 8
@@ -563,10 +578,9 @@ Art. 10 al. 1, a
 Art. 10 al. 3
 Art. 11
 Art. 11 al. 1
+Art. 11 al. 1
 Art. 11 al. 1, a
 Art. 12
-Art. 12
-Art. 13
 
 17.01.2001
 03.05.2006
@@ -579,16 +593,22 @@ Art. 13
 18.09.2015
 18.09.2015
 03.05.2006
+26.10.2016
 18.09.2015
+26.10.2016
+26.10.2016
 14.02.2005
 14.02.2005
 03.05.2006
 23.06.2003
 03.05.2006
 03.05.2006
+26.10.2016
 18.09.2015
+26.10.2016
 23.06.2003
 18.09.2015
+26.10.2016
 23.06.2003
 03.05.2006
 03.05.2006
@@ -600,13 +620,11 @@ Art. 13
 08.02.2008
 03.05.2006
 18.09.2015
+26.10.2016
 18.09.2015
-14.02.2005
-03.05.2006
 14.02.2005
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.02.2001
 01.05.2006
 01.05.2006
@@ -618,16 +636,22 @@ vigueur
 01.12.2015
 01.12.2015
 01.05.2006
+01.01.2017
 01.12.2015
+01.01.2017
+01.01.2017
 01.02.2005
 01.01.2005
 01.05.2006
 01.09.2003
 01.05.2006
 01.05.2006
+01.01.2017
 01.12.2015
+01.01.2017
 01.09.2003
 01.12.2015
+01.01.2017
 01.09.2003
 01.05.2006
 01.05.2006
@@ -639,9 +663,8 @@ vigueur
 01.03.2001
 01.05.2006
 01.01.2015
+01.01.2017
 01.01.2015
-01.01.2005
-01.05.2006
 01.01.2005
 
 Modification
@@ -662,10 +685,16 @@ modifié
 modifié
 modifié
 modifié
+abrogé
+modifié
+modifié
 modifié
 modifié
 abrogé
 modifié
+modifié
+modifié
+abrogé
 modifié
 modifié
 modifié
@@ -681,9 +710,8 @@ introduit
 modifié
 modifié
 modifié
+modifié
 titre modifié
-abrogé
-abrogé
 
 01-14
 06-60
@@ -696,16 +724,22 @@ abrogé
 15-80
 15-80
 06-60
+16-072
 15-80
+16-072
+16-072
 05-19
 05-19
 06-60
 03-67
 06-60
 06-60
+16-072
 15-80
+16-072
 03-67
 15-80
+16-072
 03-67
 06-60
 06-60
@@ -717,7 +751,34 @@ abrogé
 08-21
 06-60
 15-80
+16-072
 15-80
 05-19
+
+152.221.121.2
+
+10
+
+Elément
+
+Décision
+
+Art. 12
+Art. 13
+
+03.05.2006
+14.02.2005
+
+Entrée en vigueur
+01.05.2006
+01.01.2005
+
+Modification
+
+Référence ROB
+
+abrogé
+abrogé
+
 06-60
 05-19

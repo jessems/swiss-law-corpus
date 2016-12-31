@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121.2"
 title: "Direktionsverordnung über die Delegation von Befugnissen der Gesundheits- und Fürsorgedirektion"
 lang: "de"
-version: "2015-12-01"
-source: "https://www.lexfind.ch/tolv/127379/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/127383/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22752"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Direktionsverordnung
 über die Delegation von Befugnissen der Gesundheits- und
 Fürsorgedirektion (DelDV GEF)
-vom 17.01.2001 (Stand 01.12.2015)
+vom 17.01.2001 (Stand 01.01.2017)
 
 Die Gesundheits- und Fürsorgedirektion des Kantons Bern,
 gestützt auf Artikel 43 des Gesetzes vom 20. Juni 1995 über die Organisation
@@ -100,19 +100,16 @@ BSG 152.221.121
 Art. 5 *
 4. Gleichgestellte Organisationseinheiten
 1
-Die Begründung und Beendigung von Anstellungsverhältnissen in den gleichgestellten Organisationseinheiten erfolgt durch
+Die Begründung und Beendigung von Anstellungsverhältnissen in den gleichgestellten Organisationseinheiten erfolgen durch *
 a*
 
-b
+b*
 
 die Gesamtleiterin oder den Gesamtleiter des Pädagogischen Zentrums
 für Hören und Sprache Münchenbuchsee, des Schulheims Schloss Erlach
 und des Zentrums für Sozial- und Heilpädagogik Landorf Köniz-Schlössli
 Kehrsatz,
-das im Geschäftsreglement der gleichgestellten Organisationseinheit als
-zuständig bezeichnete Organ der Universitären Psychiatrischen Dienste,
-der Psychiatrischen Dienste Biel-Seeland–Berner Jura sowie des
-Psychiatriezentrums Münsingen, für alle Anstellungsverhältnisse, mit Ausnahme der zweiten Führungsebene gemäss den jeweiligen Geschäftsreglementen und Leistungsverträgen.
+…
 
 Art. 6 *
 Mitwirkung der Abteilung Personal und Organisation
@@ -126,29 +123,17 @@ für das Anfangsgehalt abgewichen wird. *
 Art. 7 *
 Führung des Stellenplans
 1
-Die Führung des Stellenplans und die Freigabe von Stellenmutationen zuhanden der Finanzdirektion obliegt
+Die Führung des Stellenplans und die Freigabe von Stellenmutationen zuhanden der Finanzdirektion obliegen *
 a
 b*
-
 c*
 
 für das Generalsekretariat und die Ämter der Zentralverwaltung der Abteilung Personal und Organisation des Generalsekretariats,
-für die Universitären Psychiatrischen Dienste, die Psychiatrischen Dienste
-Biel-Seeland – Berner Jura sowie das Psychiatriezentrum Münsingen
-dem nach ihrem Geschäftsreglement zuständigen Organ nach Zustimmung der Abteilung Personal und Organisation des Generalsekretariats,
-für
-das
-Pädagogische
-Zentrum
-für
-Hören
-und
-Sprache
-Münchenbuchsee,das Schulheim Schloss Erlach und das Zentrum für Sozial- und Heilpädagogik Landorf Köniz-Schlössli Kehrsatz der Gesamtleiterin oder dem Gesamtleiter nach Zustimmung des Alters- und Behindertenamts.
-
-152.221.121.2
-
-4
+…
+für das Pädagogische Zentrum für Hören und Sprache Münchenbuchsee,
+das Schulheim Schloss Erlach und das Zentrum für Sozial- und
+Heilpädagogik Landorf Köniz-Schlössli Kehrsatz der Gesamtleiterin oder
+dem Gesamtleiter nach Zustimmung des Alters- und Behindertenamts.
 
 Art. 8 *
 Personalrechtliche Bewilligungen
@@ -159,13 +144,19 @@ den Generalsekretär, für das Personal der Ämter an die Amtsvorsteherinnen
 oder Amtsvorsteher und für das Personal der gleichgestellten Organisationseinheiten an das in ihrem Organisations- oder Geschäftsreglement bezeichnete
 Organ delegiert:
 a
+b
 
 die Bewilligung der Arbeitsleistung ausserhalb des Arbeitsortes (Art. 8
 Abs. 2 PV),
-b
 die Bewilligung von bezahltem Urlaub für Bade- und Erholungskuren (Art.
 59 PV),
+
+152.221.121.2
+
+4
+
 c
+
 die Bewilligung der Umwandlung der Treueprämie in Entgelt (Art. 99 Abs.
 1 PV),
 d
@@ -183,8 +174,6 @@ Abs. 1 PV).
 2
 Für die Bewilligung von Urlaub für den Besuch externer Weiterbildungsveranstaltungen sind zuständig
 a
-b
-c
 
 die Amtsvorsteherinnen und Amtsvorsteher bis zu zehn Arbeitstagen pro
 Anlass (Art. 175 Abs. 2 Bst. a PV),
@@ -194,9 +183,8 @@ das gemäss Organisations- oder Geschäftsreglement zuständige Organ
 der gleichgestellten Organisationseinheiten (Art. 175 Abs. 2 Bst. b und c
 PV).
 
-5
-
-152.221.121.2
+b
+c
 
 3 Ausgabenbefugnisse
 Art. 9 *
@@ -210,38 +198,41 @@ Art. 10 *
 Generalsekretariat, Ämter
 1
 Die Generalsekretärin oder der Generalsekretär sowie die Amtsvorsteherinnen oder Amtsvorsteher bewilligen, unter Vorbehalt von Absatz 3, in ihrem Zuständigkeitsbereich Verpflichtungskredite als *
-a * neue einmalige Ausgaben bis 200 000 Franken,
+a*
 b
-neue wiederkehrende Ausgaben bis 50 000 Franken,
 c
+1)
+
+neue einmalige Ausgaben bis 200 000 Franken,
+neue wiederkehrende Ausgaben bis 50 000 Franken,
 gebundene einmalige Ausgaben bis 500 000 Franken,
+
+BSG 621.1
+
+5
+
+152.221.121.2
+
 d
+
 gebundene wiederkehrende Ausgaben bis 100 000 Franken.
-2
 Die Generalsekretärin oder der Generalsekretär sowie die Amtsvorsteherinnen oder Amtsvorsteher können ihre Ausgabenbefugnisse im Organisationsreglement ihrer Verwaltungseinheit ganz oder teilweise an ihre Stellvertreterinnen
 oder Stellvertreter sowie an die Leiterinnen oder Leiter der ihnen unterstellten
 Abteilungen und Dienste delegieren.
+2
+
 3
 
 Die Vorsteherinnen oder Vorsteher des Alters- und Behindertenamts und des
 Sozialamts bewilligen in ihrem Zuständigkeitsbereich alle Verpflichtungskredite
 für Betriebsbeiträge an Trägerschaften von Leistungsangeboten der institutionellen Sozialhilfe, soweit ihnen die Kompetenz zum Abschluss von Leistungsverträgen oder Leistungsaufträgen mit diesen Trägerschaften übertragen worden ist. *
-
-1)
-
-BSG 621.1
-
-152.221.121.2
-
-6
-
 Art. 11 *
 Gleichgestellte Organisationseinheiten
 1
 Die Gesamtleiterin oder der Gesamtleiter des Pädagogischen Zentrums für
-Hören und Sprache Münchenbuchsee, des Schulheims Schloss Erlach, des
-Zentrums für Sozial- und Heilpädagogik Landorf Köniz-Schlössli Kehrsatz und
-das im Geschäftsreglement der gleichgestellten Organisationseinheiten als zuständig bezeichnete Organ der Universitären Psychiatrischen Dienste, der Psychiatrischen Dienste Biel-Seeland – Berner Jura sowie des Psychiatriezentrums Münsingen bewilligen in ihrem Zuständigkeitsbereich Verpflichtungskredite als *
+Hören und Sprache Münchenbuchsee, des Schulheims Schloss Erlach
+und des Zentrums für Sozial- und Heilpädagogik Landorf Köniz-Schlössli
+Kehrsatz bewilligen in ihrem Zuständigkeitsbereich Verpflichtungskredite als *
 a * neue einmalige Ausgaben bis 500 000 Franken,
 b
 neue wiederkehrende Ausgaben bis 100 000 Franken,
@@ -270,6 +261,10 @@ Die Unterschriftsbefugnis richtet sich nach den Befugnissen im Personalbereich u
 Im Verhinderungsfall kommt die Unterschriftsbefugnis den Stellvertreterinnen
 und Stellvertretern zu.
 
+152.221.121.2
+
+6
+
 5 Übergangs- und Schlussbestimmungen
 Art. 15
 Übergangsbestimmung
@@ -279,11 +274,6 @@ Art. 16
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Februar 2001 in Kraft.
-
-7
-
-152.221.121.2
-
 2
 
 Sie ist in Anwendung von Artikel 7 und 8 des Publikationsgesetzes vom 18.
@@ -298,9 +288,9 @@ BSG 103.1
 Der Gesundheits- und Fürsorgedirektor:
 Bhend
 
-152.221.121.2
+7
 
-8
+152.221.121.2
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -340,6 +330,12 @@ Beschluss
 18.09.2015
 18.09.2015
 18.09.2015
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
 
 Inkrafttreten
 01.02.2001
@@ -378,6 +374,12 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Element
 Erlass
@@ -416,6 +418,12 @@ Art. 10 Abs. 1
 Art. 10 Abs. 1, a
 Art. 11 Abs. 1
 Art. 11 Abs. 1, a
+Art. 5 Abs. 1
+Art. 5 Abs. 1, a
+Art. 5 Abs. 1, b
+Art. 7 Abs. 1
+Art. 7 Abs. 1, b
+Art. 7 Abs. 1, c
 
 Änderung
 Erstfassung
@@ -453,6 +461,12 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
 geändert
 
 BAG-Fundstelle
@@ -492,6 +506,29 @@ BAG-Fundstelle
 15-80
 15-80
 15-80
+16-072
+16-072
+16-072
+16-072
+16-072
+16-072
+
+152.221.121.2
+Beschluss
+26.10.2016
+
+8
+Inkrafttreten
+01.01.2017
+
+Element
+Art. 11 Abs. 1
+
+Änderung
+geändert
+
+BAG-Fundstelle
+16-072
 
 9
 
@@ -510,14 +547,20 @@ Art. 4 Abs. 2
 Art. 4 Abs. 2
 Art. 4 Abs. 3
 Art. 5
+Art. 5 Abs. 1
 Art. 5 Abs. 1, a
+Art. 5 Abs. 1, a
+Art. 5 Abs. 1, b
 Art. 6
 Art. 6
 Art. 6
 Art. 6 Abs. 1
 Titel 2.2
 Art. 7
+Art. 7 Abs. 1
 Art. 7 Abs. 1, b
+Art. 7 Abs. 1, b
+Art. 7 Abs. 1, c
 Art. 7 Abs. 1, c
 Art. 7 Abs. 1, c
 Art. 8
@@ -531,10 +574,10 @@ Art. 10 Abs. 1, a
 Art. 10 Abs. 3
 Art. 11
 Art. 11 Abs. 1
+Art. 11 Abs. 1
 Art. 11 Abs. 1, a
 Art. 12
 Art. 12
-Art. 13
 
 Beschluss
 17.01.2001
@@ -548,16 +591,22 @@ Beschluss
 18.09.2015
 18.09.2015
 03.05.2006
+26.10.2016
 18.09.2015
+26.10.2016
+26.10.2016
 14.02.2005
 14.02.2005
 03.05.2006
 23.06.2003
 03.05.2006
 03.05.2006
+26.10.2016
 18.09.2015
+26.10.2016
 23.06.2003
 18.09.2015
+26.10.2016
 23.06.2003
 03.05.2006
 03.05.2006
@@ -569,10 +618,10 @@ Beschluss
 08.02.2008
 03.05.2006
 18.09.2015
+26.10.2016
 18.09.2015
 14.02.2005
 03.05.2006
-14.02.2005
 
 Inkrafttreten
 01.02.2001
@@ -586,16 +635,22 @@ Inkrafttreten
 01.12.2015
 01.12.2015
 01.05.2006
+01.01.2017
 01.12.2015
+01.01.2017
+01.01.2017
 01.02.2005
 01.01.2005
 01.05.2006
 01.09.2003
 01.05.2006
 01.05.2006
+01.01.2017
 01.12.2015
+01.01.2017
 01.09.2003
 01.12.2015
+01.01.2017
 01.09.2003
 01.05.2006
 01.05.2006
@@ -607,10 +662,10 @@ Inkrafttreten
 01.03.2001
 01.05.2006
 01.01.2015
+01.01.2017
 01.01.2015
 01.01.2005
 01.05.2006
-01.01.2005
 
 Änderung
 Erstfassung
@@ -627,10 +682,16 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
+geändert
+geändert
 geändert
 geändert
 aufgehoben
 geändert
+geändert
+geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -646,8 +707,8 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
 Titel geändert
-aufgehoben
 aufgehoben
 
 BAG-Fundstelle
@@ -662,16 +723,22 @@ BAG-Fundstelle
 15-80
 15-80
 06-60
+16-072
 15-80
+16-072
+16-072
 05-19
 05-19
 06-60
 03-67
 06-60
 06-60
+16-072
 15-80
+16-072
 03-67
 15-80
+16-072
 03-67
 06-60
 06-60
@@ -683,7 +750,24 @@ BAG-Fundstelle
 08-21
 06-60
 15-80
+16-072
 15-80
 05-19
 06-60
+
+152.221.121.2
+Element
+Art. 13
+
+10
+Beschluss
+14.02.2005
+
+Inkrafttreten
+01.01.2005
+
+Änderung
+aufgehoben
+
+BAG-Fundstelle
 05-19
