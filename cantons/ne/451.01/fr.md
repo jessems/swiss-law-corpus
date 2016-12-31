@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "451.01"
 title: "Loi sur l'encouragement des activités culturelles"
 lang: "fr"
-version: "1996-01-01"
-source: "https://www.lexfind.ch/tolv/54349/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/225951/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10214"
 format: "pdf"
 ---
@@ -17,8 +17,8 @@ juin
 Loi
 sur l'encouragement des activités culturelles
 
-Etat en
-janvier 1996
+Etat au
+1er janvier 2017
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 11 décembre 1989, et d'une
@@ -85,52 +85,8 @@ admis le principe.
 Encouragement du Art. 5 L'Etat s'appuie sur la législation fiscale en vigueur pour encourager le
 mécénat privé
 mécénat privé.
-Fonds pour
-l'encouragement
-des activités
-culturelles et
-artistiques
-a) but
 
-Art. 61) 1Pour contribuer également à l'encouragement des activités
-culturelles et artistiques, ainsi qu'au maintien du patrimoine neuchâtelois dans
-le canton, l'Etat dispose du fonds pour l'encouragement des activités
-culturelles et artistiques.
-2
-
-Ce fonds doit notamment permettre:
-
-a) l'octroi de subventions, de subsides ou de garanties de déficit pour des
-créations, des actions et des manifestations culturelles ponctuelles ou pour
-l'organisation de manifestations ayant un caractère unique ou dont
-l'inscription budgétaire n'a pu être prévue;
-b) l'acquisition de pièces de collection appartenant au patrimoine cantonal,
-ainsi que d'oeuvres créées par des artistes neuchâtelois contemporains;
-c) le soutien à la création d'oeuvres littéraires et l'aide à l'édition;
-d) la participation aux frais de formation et de perfectionnement des
-conservateurs et des responsables des musées neuchâtelois, ainsi qu'aux
-dépenses relatives à la promotion touristique cantonale de ces derniers;
-e) la participation à des institutions culturelles et artistiques d'importance
-nationale ou cantonale.
-b) financement
-
-Art. 6a2) 1Le fonds pour l'encouragement des activités culturelles et
-artistiques est alimenté:
-a) par une annuité budgétaire de l'Etat;
-b) par des versements exceptionnels, des dons et des legs;
-c) par les intérêts du capital.
-2
-
-Il dispose d'un capital inaliénable de 100.000 francs pour l'achat et le
-rapatriement de pièces de collection.
-c) gestion
-
-Art. 6b3) 1Le fonds pour l'encouragement des activités culturelles et
-artistiques est géré par l'Etat.
-2
-
-Le résumé de ses comptes est publié chaque année en annexe au compte
-général de l'Etat.
+Art. 6 à 6b1)
 Autres tâches de
 l'Etat
 
@@ -139,25 +95,6 @@ a) créer des institutions publiques pour développer la vie culturelle dans le
 canton;
 b) prendre des tâches culturelles à sa charge.
 
-1)
-2)
-3)
-
-2
-
-o
-
-er
-
-Teneur selon L du 22 mai 1996 (FO 1996 N 39) avec effet au 1 janvier 1996
-o
-er
-Introduit par L du 22 mai 1996 (FO 1996 N 39) avec effet au 1 janvier 1996
-o
-er
-Introduit par L du 22 mai 1996 (FO 1996 N 39) avec effet au 1 janvier 1996
-
-451.01
 Coordination
 
 Art. 8 1L'Etat veille à une coordination judicieuse des efforts culturels et des
@@ -180,13 +117,10 @@ Art. 10 Le Conseil d'Etat assure l'exécution de la présente loi. Il agit en
 collaboration avec les services et institutions de l'Etat chargés d'activités
 culturelles et artistiques.
 
-Commissions de la Art. 11
+Commissions de la Art. 11 1Une commission cantonale consultative de la culture est nommée au
 culture
-
-1
-
-Une commission cantonale consultative de la culture est nommée au
 début de chaque période administrative par le Conseil d'Etat qui en détermine
+
 la composition et l'organisation.
 2
 
@@ -215,6 +149,14 @@ Demande
 Art. 13 1La demande de subvention ou de garantie de déficit est adressée par
 écrit à l'autorité désignée par le Conseil d'Etat, accompagnée d'un budget et
 d'un plan de financement.
+
+1)
+
+2
+
+Abrogés par L du 15 décembre 2016 (FO 2016 N° 51) avec effet au 1er janvier 2017
+
+451.01
 2
 
 Le requérant est tenu de fournir, sur demande, tous autres renseignements et
@@ -235,24 +177,15 @@ antérieur
 Sont abrogés dès l'entrée en vigueur de la présente loi:
 
 a) le décret concernant l'alimentation du fonds pour l'encouragement des arts
-et des lettres, du 19 novembre 19454);
+et des lettres, du 19 novembre 19452);
 b) le décret concernant l'octroi de subventions en faveur du développement de
-la culture théâtrale, du 11 décembre 19735);
-4)
-5)
-
-Non publié
-RLN V 509
-
-3
-
-451.01
+la culture théâtrale, du 11 décembre 19733);
 c) le décret concernant l'octroi de subventions pour favoriser le
 développement de la culture musicale et soutenir les conservatoires, du 9
-mars 19706);
+mars 19704);
 d) le décret concernant l'octroi de subventions à l'Université populaire
-neuchâteloise, du 23 novembre 19557);
-e) l'article 52 de la loi sur le cinéma, du 7 juin 19668).
+neuchâteloise, du 23 novembre 19555);
+e) l'article 52 de la loi sur le cinéma, du 7 juin 19666).
 Référendum
 
 Art. 17 La présente loi est soumise au vote du peuple.
@@ -274,12 +207,16 @@ contre 5550 non.
 Loi promulguée par le Conseil d'Etat le 23 décembre 1991. L'entrée en vigueur
 est fixée avec effet au 1er janvier 1992.
 
+2)
+3)
+4)
+5)
 6)
-7)
-8)
 
-4
-
+Non publié
+RLN V 509
 RLN XI 357
 RLN II 594
 RLN III 734; actuellement L du 28 janvier 2003 (RSN 933.40)
+
+3
