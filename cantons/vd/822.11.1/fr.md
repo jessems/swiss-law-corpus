@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "822.11.1"
 title: "RÈGLEMENT d'application de la loi du 5 juillet 2005 sur l'emploi"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/100230/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/100243/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19551"
 format: "pdf"
 ---
 
-Adopté le 07.12.2005, entrée en vigueur le 01.01.2006 - Etat au 01.01.2016 (en vigueur)
+Adopté le 07.12.2005, entrée en vigueur le 01.01.2006 - Etat au 01.01.2017 (en vigueur)
 
 RÈGLEMENT
 d'application de la loi du 5 juillet 2005 sur l'emploi
@@ -305,10 +305,10 @@ Rétrocession des cotisations prélevées par les caisses de chômage (Art. 19m,
 Les caisses de chômage rétrocèdent au SDE les montants des cotisations prélevées au plus tard à la fin de chaque trimestre
 de l'année civile.
 Art. 10j
-Taux de cotisation (Art. 19m, al. 2 LEmp) 6, 7, 8
+Taux de cotisation (Art. 19m, al. 2 LEmp) 6, 7, 8, 10
 1
 Le taux de cotisation prélevé sur les indemnités de chômage, ainsi que sur les prestations versées au titre de l'APGM, est
-fixé à 1.9%.
+fixé à 2.5%.
 Art. 10k
 Frais d'administration de l'APGM (Art. 19n, al. 2 LEmp) 6
 1
@@ -481,6 +481,10 @@ disponible au placement. Cette dispense est soumise à la condition qu'il effect
 réalisation de son projet professionnel conformément aux exigences de l'ORP.
 4
 …
+Art. 20 2
+
+…
+
 Art. 21 4
 
 …
@@ -514,15 +518,17 @@ Art. 26
 Conditions de participation (Art. 34 LEmp) 5
 1
 Le bénéficiaire se conforme aux exigences de l'organisateur.
-2
-Il reste disponible au placement pendant la durée du programme d'insertion et soumis aux devoirs prévus par l'article 23a
-de la loi.
 
 Protection des travailleurs
 
-SECTION III
-
 822.11.1
+
+2
+
+Il reste disponible au placement pendant la durée du programme d'insertion et soumis aux devoirs prévus par l'article 23a
+de la loi.
+
+SECTION III
 
 SUPPRESSION DES MESURES CANTONALES D'INSERTION PROFESSIONNELLE
 
@@ -756,12 +762,12 @@ TITRE V
 LUTTE CONTRE LE TRAVAIL AU NOIR 4
 
 Art. 44
-Emoluments (Art. 79 LEmp) 4
+Emoluments (Art. 79 LEmp) 4, 9
 1
 …
 2
 Les personnes contrôlées qui n'ont pas respecté leurs obligations en matière d'annonce et d'autorisation visées à
-l'article 6 LTN s'acquittent d'un émolument d'un montant de CHF 100.- par heure.
+l'article 6 LTNAs'acquittent d'un émolument d'un montant de CHF 150.- par heure.
 
 TITRE VI
 
@@ -785,7 +791,7 @@ Entrée en vigueur
 Le Département de l'économie est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2006.
 
 en vigueur
-Etat au 01.01.2016
+Etat au 01.01.2017
 
 Tableau des modifications ( RLEmp )
 
@@ -1272,6 +1278,31 @@ Art.
 
 Alinéa(s)
 2
+
+822.11.1-10
+
+En vigueur le
+
+modif. en
+bloc le 08.03.2017
+
+Etat
+Modification
+
+(RA/FAO 28.03.2017)
+
+historique
+
+ev le 01.04.2017
+
+(RA/FAO 28.03.2017)
+Actes liés
+
+Art.
+10j
+
+Alinéa(s)
+1
 
 En vigueur le
 
