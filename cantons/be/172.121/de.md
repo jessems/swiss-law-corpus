@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "172.121"
 title: "Beschluss des Regierungsrates betreffend die amtliche Schreibweise der Gemeindenamen"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/122467/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/122475/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22081"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Beschluss des Regierungsrates betreffend die amtliche Schreibweise der
 Gemeindenamen
-vom 07.02.1956 (Stand 01.01.2016)
+vom 07.02.1956 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf den Bundesratsbeschluss vom 5. Februar 1954 über die Orts-,
@@ -109,8 +109,7 @@ Unterseen, Wilderswil.
 m * Amtsbezirk Konolfingen: Allmendingen , Arni (BE) [Arni bei Biglen], Biglen,
 Bowil, Brenzikofen, Freimettigen, Grosshöchstetten, Häutligen, Herbligen,
 Kiesen, Konolfingen, Landiswil, Linden [Linden bei Oberdiessbach], Mirchel, Münsingen, Niederhünigen, Oberdiessbach, Oberthal, Oberhünigen,
-Oppligen, Rubigen, Schlosswil, Tägertschi, Walkringen, Wichtrach, Worb,
-Zäziwil.
+Oppligen, Rubigen, Schlosswil, Walkringen, Wichtrach, Worb, Zäziwil.
 n*
 o
 Amtsbezirk Laupen: Clavaleyres, Ferenbalm, Frauenkappelen, Golaten,
@@ -134,18 +133,17 @@ v
 Amtsbezirk Saanen: Gsteig [Gsteig bei Gstaad], Lauenen [Lauenen bei
 Gstaad], Saanen.
 w * Amtsbezirk Schwarzenburg: Guggisberg, Rüschegg, Schwarzenburg.
+x * Amtsbezirk Seftigen: Belp, Burgistein, Gelterfingen, Gerzensee, Gurzelen,
+Jaberg, Kaufdorf, Kehrsatz, Kirchdorf (BE), Kirchenthurnen, Lohnstorf,
+Mühledorf (BE) [Mühledorf bei Kirchdorf], Mühlethurnen, Niedermuhlern,
+Noflen [Noflen (BE)], Riggisberg, Rüeggisberg, Rümligen, Seftigen, Toffen, Uttigen, Wald (BE), Wattenwil.
 
 172.121
 
 4
 
-x*
-
-Amtsbezirk Seftigen: Belp, Burgistein, Gelterfingen, Gerzensee, Gurzelen,
-Jaberg, Kaufdorf, Kehrsatz, Kirchdorf (BE), Kirchenthurnen, Lohnstorf,
-Mühledorf (BE) [Mühledorf bei Kirchdorf], Mühlethurnen, Niedermuhlern,
-Noflen [Noflen (BE)], Riggisberg, Rüeggisberg, Rümligen, Seftigen, Toffen, Uttigen, Wald (BE), Wattenwil.
 y
+
 Amtsbezirk Signau: Eggiwil, Langnau im Emmental, Lauperswil, Röthenbach im Emmental, Rüderswil, Schangnau, Signau, Trub, Trubschachen.
 z * Amtsbezirk Thun: Amsoldingen, Blumenstein, Buchholterberg, Eriz, Fahrni
 [Fahrni bei Thun], Forst-Längenbühl , Heiligenschwendi, Heimberg, Hilterfingen, Homberg [Homberg bei Thun], Horrenbach-Buchen, Oberhofen
@@ -399,23 +397,28 @@ GS 1993
 Beschluss
 28.10.2015
 28.10.2015
+16.11.2016
 
 6
 Inkrafttreten
 01.01.2016
 01.01.2016
+01.01.2017
 
 Element
 Art. 5 Abs. 1, i
 Art. 5 Abs. 1, ab
+Art. 5 Abs. 1, m
 
 Änderung
+geändert
 geändert
 geändert
 
 BAG-Fundstelle
 15-89
 15-89
+16-082
 
 7
 
@@ -448,6 +451,7 @@ Art. 5 Abs. 1, m
 Art. 5 Abs. 1, m
 Art. 5 Abs. 1, m
 Art. 5 Abs. 1, m
+Art. 5 Abs. 1, m
 Art. 5 Abs. 1, n
 Art. 5 Abs. 1, p
 Art. 5 Abs. 1, p
@@ -463,7 +467,6 @@ Art. 5 Abs. 1, x
 Art. 5 Abs. 1, z
 Art. 5 Abs. 1, z
 Art. 5 Abs. 1, z
-Art. 5 Abs. 1, ab
 Art. 5 Abs. 1, ab
 
 Beschluss
@@ -492,6 +495,7 @@ Beschluss
 15.10.2008
 07.11.2012
 06.11.2013
+16.11.2016
 14.01.2004
 19.02.1997
 12.11.2014
@@ -508,7 +512,6 @@ Beschluss
 01.12.2010
 06.11.2013
 24.10.2007
-15.10.2008
 
 Inkrafttreten
 07.02.1956
@@ -536,6 +539,7 @@ Inkrafttreten
 01.01.2009
 01.01.2013
 01.01.2014
+01.01.2017
 01.01.2004
 01.07.1996
 01.01.2015
@@ -552,7 +556,6 @@ Inkrafttreten
 01.01.2011
 01.01.2014
 01.01.2008
-01.01.2009
 
 Änderung
 Erstfassung
@@ -624,6 +627,7 @@ GS 1993
 08–116
 12-104
 13-98
+16-082
 04-7
 97–27
 14-111
@@ -640,26 +644,30 @@ GS 1993
 10-106
 13-98
 07-132
-08-116
 
 172.121
 Element
 Art. 5 Abs. 1, ab
 Art. 5 Abs. 1, ab
+Art. 5 Abs. 1, ab
 
 8
 Beschluss
+15.10.2008
 01.12.2010
 28.10.2015
 
 Inkrafttreten
+01.01.2009
 01.01.2011
 01.01.2016
 
 Änderung
 geändert
 geändert
+geändert
 
 BAG-Fundstelle
+08-116
 10-106
 15-89

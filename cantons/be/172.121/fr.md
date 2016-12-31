@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "172.121"
 title: "Beschluss des Regierungsrates betreffend die amtliche Schreibweise der Gemeindenamen"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/122467/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/122475/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22081"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Arrêté du Conseil-exécutif
 concernant l'orthographe officielle des noms des communes
-du 07.02.1956 (état au 01.01.2016)
+du 07.02.1956 (état au 01.01.2017)
 
 Le Conseil-exécutif du canton de Berne,
 en application de l'arrêté du Conseil fédéral du 5 février 1954 concernant les
@@ -25,9 +25,8 @@ sur proposition de la Direction des travaux publics,
 arrête:
 Art. 1
 1
-La «liste officielle des communes de la Suisse» est seule valable pour
-l'orthographe des noms des communes dans les relations officielles, ainsi que
-dans toutes les publications.
+La «liste officielle des communes de la Suisse» est seule valable pour l'orthographe des noms des communes dans les relations officielles, ainsi que dans
+toutes les publications.
 Art. 2
 1
 L'orthographe des noms des communes politiques s'applique par analogie à
@@ -42,8 +41,7 @@ Art. 4
 1
 Les noms qui désignent une seule commune politique, mais qui sont en outre
 employés pour la désignation de lieux, ont été pourvus, pour les besoins du
-trafic postal, d’une adjonction qui ne constitue toutefois pas une partie
-intégrante du nom, par exemple: Radelfingen2). *
+trafic postal, d’une adjonction qui ne constitue toutefois pas une partie intégrante du nom, par exemple: Radelfingen2). *
 
 1)
 
@@ -77,27 +75,19 @@ i*
 
 k
 
-District d'Aarberg: Aarberg, Bargen (BE), Grossaffoltern, Kallnach,
-Kappelen, Lyss, Meikirch, Radelfingen [Radelfingen bei Aarberg],
-Rapperswil (BE), Schüpfen, Seedorf (BE).
+District d'Aarberg: Aarberg, Bargen (BE), Grossaffoltern, Kallnach, Kappelen, Lyss, Meikirch, Radelfingen [Radelfingen bei Aarberg], Rapperswil
+(BE), Schüpfen, Seedorf (BE).
 District d'Aarwangen: Aarwangen, Auswil, Bannwil, Bleienbach, Busswil
-bei Melchnau, Gondiswil, Langenthal, Lotzwil, Madiswil, Melchnau,
-Obersteckholz, Oeschenbach, Reisiswil, Roggwil (BE), Rohrbach
-[Rohrbach bei Huttwil], Rohrbachgraben, Rütschelen, Schwarzhäusern,
-Thunstetten, Ursenbach, Wynau.
-District de Berne: Bern, Bolligen, Bremgarten bei Bern, Ittigen,
-Kirchlindach, Köniz, Muri bei Bern, Oberbalm, Ostermundigen, Stettlen,
-Vechigen, Wohlen bei Bern, Zollikofen.
+bei Melchnau, Gondiswil, Langenthal, Lotzwil, Madiswil, Melchnau, Obersteckholz, Oeschenbach, Reisiswil, Roggwil (BE), Rohrbach [Rohrbach bei
+Huttwil], Rohrbachgraben, Rütschelen, Schwarzhäusern, Thunstetten, Ursenbach, Wynau.
+District de Berne: Bern, Bolligen, Bremgarten bei Bern, Ittigen, Kirchlindach, Köniz, Muri bei Bern, Oberbalm, Ostermundigen, Stettlen, Vechigen, Wohlen bei Bern, Zollikofen.
 District de Bienne: Biel/Bienne , Evilard f.
-District de Büren: Arch, Büetigen, Büren an der Aare, Diessbach bei
-Büren, Dotzigen, Lengnau (BE) [Lengnau bei Biel], Leuzigen, Meienried,
+District de Büren: Arch, Büetigen, Büren an der Aare, Diessbach bei Büren, Dotzigen, Lengnau (BE) [Lengnau bei Biel], Leuzigen, Meienried,
 Meinisberg, Oberwil bei Büren, Pieterlen, Rüti bei Büren, Wengi [Wengi
 bei Büren].
 District de Berthoud: Aefligen, Alchenstorf, Bäriswil, Burgdorf, Ersigen,
-Hasle bei Burgdorf, Heimiswil, Hellsau, Hindelbank, Höchstetten,
-Kernenried, Kirchberg (BE), Koppigen, Krauchthal, Lyssach, Mötschwil,
-Oberburg, Rüdtligen-Alchenflüh, Rumendingen, Rüti bei Lyssach,
-Willadingen, Wynigen.
+Hasle bei Burgdorf, Heimiswil, Hellsau, Hindelbank, Höchstetten, Kernenried, Kirchberg (BE), Koppigen, Krauchthal, Lyssach, Mötschwil, Oberburg, Rüdtligen-Alchenflüh, Rumendingen, Rüti bei Lyssach, Willadingen,
+Wynigen.
 District de Courtelary: Corgémont f., Cormoret f., Cortébert f., Courtelary
 f., La Ferrière f., Mont-Tramelan f., Orvin f., Péry-La Heutte,, Renan (BE)
 f., Romont (BE) f., Saint-Imier f., Sauge., Sonceboz-Sombeval f., Sonvilier
@@ -118,20 +108,12 @@ l
 
 District d'Interlaken: Beatenberg, Bönigen [Bönigen bei Interlaken], Brienz
 (BE), Brienzwiler, Därligen, Grindelwald, Gsteigwiler, Gündlischwand,
-Habkern, Hofstetten bei Brienz, Interlaken, Iseltwald, Lauterbrunnen,
-Leissigen, Lütschental, Matten bei Interlaken, Niederried bei Interlaken,
-Oberried am Brienzersee, Ringgenberg (BE), Saxeten, Schwanden bei
-Brienz, Unterseen, Wilderswil.
+Habkern, Hofstetten bei Brienz, Interlaken, Iseltwald, Lauterbrunnen, Leissigen, Lütschental, Matten bei Interlaken, Niederried bei Interlaken, Oberried am Brienzersee, Ringgenberg (BE), Saxeten, Schwanden bei Brienz,
+Unterseen, Wilderswil.
 m * District de Konolfingen: Allmendingen , Arni (BE) [Arni bei Biglen], Biglen,
 Bowil, Brenzikofen, Freimettigen, Grosshöchstetten, Häutligen, Herbligen,
-Kiesen, Konolfingen, Landiswil, Linden [Linden bei Oberdiessbach],
-Mirchel,
-Münsingen,
-Niederhünigen,
-Oberdiessbach,
-Oberthal,
-Oberhünigen, Oppligen, Rubigen, Schlosswil, Tägertschi, Walkringen,
-Wichtrach, Worb, Zäziwil.
+Kiesen, Konolfingen, Landiswil, Linden [Linden bei Oberdiessbach], Mirchel, Münsingen, Niederhünigen, Oberdiessbach, Oberthal, Oberhünigen,
+Oppligen, Rubigen, Schlosswil, Walkringen, Wichtrach, Worb, Zäziwil.
 n * District de Laufon
 o
 District de Laupen: Clavaleyres, Ferenbalm, Frauenkappelen, Golaten,
@@ -143,52 +125,40 @@ Petit-Val,, Rebévelier f., Reconvilier f., Roches (BE) f., Saicourt f., Saules
 (BE) f., Schelten, Seehof, Sorvilier f., Tavannes f., Valbirse.
 q * District de La Neuveville: La Neuveville f., Nods f., Plateau de Diesse.
 r * District de Nidau: Aegerten, Bellmund, Brügg [Brügg bei Biel], Bühl [Bühl
-bei Aarberg], Epsach, Hagneck, Hermrigen, Jens, Ipsach, Ligerz,
-Merzligen, Mörigen, Nidau, Orpund, Port, Safnern, Scheuren,
-Schwadernau, Studen (BE), Sutz-Lattrigen, Täuffelen, Twann-Tüscherz,
-Walperswil, Worben.
-s * District du Bas-Simmental: Därstetten, Diemtigen, Erlenbach im
-Simmental, Oberwil im Simmental, Reutigen, Spiez, Wimmis.
+bei Aarberg], Epsach, Hagneck, Hermrigen, Jens, Ipsach, Ligerz, Merzligen, Mörigen, Nidau, Orpund, Port, Safnern, Scheuren, Schwadernau,
+Studen (BE), Sutz-Lattrigen, Täuffelen, Twann-Tüscherz, Walperswil,
+Worben.
+s * District du Bas-Simmental: Därstetten, Diemtigen, Erlenbach im Simmental, Oberwil im Simmental, Reutigen, Spiez, Wimmis.
 t * District de l'Oberhasli: Guttannen, Hasliberg, Innertkirchen, Meiringen,
 Schattenhalb.
 u
-District du Haut-Simmental: Boltigen, Lenk [Lenk im Simmental], St.
-Stephan, Zweisimmen.
+District du Haut-Simmental: Boltigen, Lenk [Lenk im Simmental], St. Stephan, Zweisimmen.
 v
 District de Gessenay: Gsteig [Gsteig bei Gstaad], Lauenen [Lauenen bei
 Gstaad], Saanen.
 w * District de Schwarzenbourg: Guggisberg, Rüschegg, Schwarzenburg.
+x * District de Seftigen: Belp, Burgistein, Gelterfingen, Gerzensee, Gurzelen,
+Jaberg, Kaufdorf, Kehrsatz, Kirchdorf (BE), Kirchenthurnen, Lohnstorf,
+Mühledorf (BE) [Mühledorf bei Kirchdorf], Mühlethurnen, Niedermuhlern,
+Noflen [Noflen (BE)], Riggisberg, Rüeggisberg, Rümligen, Seftigen, Toffen, Uttigen, Wald (BE), Wattenwil.
 
 172.121
 
 4
 
-x*
-
-District de Seftigen: Belp, Burgistein, Gelterfingen, Gerzensee, Gurzelen,
-Jaberg, Kaufdorf, Kehrsatz, Kirchdorf (BE), Kirchenthurnen, Lohnstorf,
-Mühledorf (BE) [Mühledorf bei Kirchdorf], Mühlethurnen, Niedermuhlern,
-Noflen [Noflen (BE)], Riggisberg, Rüeggisberg, Rümligen, Seftigen,
-Toffen, Uttigen, Wald (BE), Wattenwil.
 y
-District de Signau: Eggiwil, Langnau im Emmental, Lauperswil,
-Röthenbach im Emmental, Rüderswil, Schangnau, Signau, Trub,
-Trubschachen.
+
+District de Signau: Eggiwil, Langnau im Emmental, Lauperswil, Röthenbach im Emmental, Rüderswil, Schangnau, Signau, Trub, Trubschachen.
 z * District de Thoune: Amsoldingen, Blumenstein, Buchholterberg, Eriz,
 Fahrni [Fahrni bei Thun], Forst-Längenbühl , Heiligenschwendi, Heimberg,
-Hilterfingen, Homberg [Homberg bei Thun], Horrenbach-Buchen,
-Oberhofen am Thunersee, Oberlangenegg, Pohlern, Schwendibach,
-Sigriswil, Steffisburg, Stocken-Höfen, Teuffenthal (BE) [Teuffenthal bei
-Thun], Thierachern, Thun, Uebeschi, Uetendorf, Unterlangenegg,
-Wachseldorn, Zwieselberg.
-aa District de Trachselwald: Affoltern im Emmental, Dürrenroth, Eriswil,
-Huttwil, Lützelflüh, Rüegsau, Sumiswald, Trachselwald, Walterswil (BE),
-Wyssachen.
-ab * District de Wangen: Attiswil, Berken, Bettenhausen, Farnern, Graben,
-Heimenhausen, Herzogenbuchsee, Inkwil, Niederbipp, Niederönz,
-Oberbipp, Ochlenberg, Rumisberg, Seeberg, Thörigen, Walliswil bei
-Niederbipp, Walliswil bei Wangen, Wangen an der Aare, Wangenried,
-Wiedlisbach, Wolfisberg.
+Hilterfingen, Homberg [Homberg bei Thun], Horrenbach-Buchen, Oberhofen am Thunersee, Oberlangenegg, Pohlern, Schwendibach, Sigriswil,
+Steffisburg, Stocken-Höfen, Teuffenthal (BE) [Teuffenthal bei Thun], Thierachern, Thun, Uebeschi, Uetendorf, Unterlangenegg, Wachseldorn,
+Zwieselberg.
+aa District de Trachselwald: Affoltern im Emmental, Dürrenroth, Eriswil, Huttwil, Lützelflüh, Rüegsau, Sumiswald, Trachselwald, Walterswil (BE), Wyssachen.
+ab * District de Wangen: Attiswil, Berken, Bettenhausen, Farnern, Graben, Heimenhausen, Herzogenbuchsee, Inkwil, Niederbipp, Niederönz, Oberbipp,
+Ochlenberg, Rumisberg, Seeberg, Thörigen, Walliswil bei Niederbipp,
+Walliswil bei Wangen, Wangen an der Aare, Wangenried, Wiedlisbach,
+Wolfisberg.
 Art. 6
 1
 Les sceaux comportant des noms de communes non conformes à la liste cidessus seront modifiés jusqu'à fin 1956; les entêtes imprimés du papier à
@@ -252,8 +222,7 @@ Décision
 12.11.2014
 28.10.2015
 
-Entrée en
-vigueur
+Entrée en vigueur
 07.02.1956
 01.01.1993
 01.07.1996
@@ -433,13 +402,14 @@ Décision
 28.10.2015
 28.10.2015
 28.10.2015
+16.11.2016
 
 6
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2017
 
 Elément
 
@@ -450,14 +420,17 @@ Référence ROB
 Art. 5 al. 1, f
 Art. 5 al. 1, i
 Art. 5 al. 1, ab
+Art. 5 al. 1, m
 
 modifié
 modifié
 modifié
+modifié
 
 15-89
 15-89
 15-89
+16-082
 
 7
 
@@ -493,6 +466,7 @@ Art. 5 al. 1, m
 Art. 5 al. 1, m
 Art. 5 al. 1, m
 Art. 5 al. 1, m
+Art. 5 al. 1, m
 Art. 5 al. 1, n
 Art. 5 al. 1, p
 Art. 5 al. 1, p
@@ -508,7 +482,6 @@ Art. 5 al. 1, x
 Art. 5 al. 1, z
 Art. 5 al. 1, z
 Art. 5 al. 1, z
-Art. 5 al. 1, ab
 
 07.02.1956
 28.10.2015
@@ -535,6 +508,7 @@ Art. 5 al. 1, ab
 15.10.2008
 07.11.2012
 06.11.2013
+16.11.2016
 14.01.2004
 19.02.1997
 12.11.2014
@@ -550,10 +524,8 @@ Art. 5 al. 1, ab
 01.11.2006
 01.12.2010
 06.11.2013
-24.10.2007
 
-Entrée en
-vigueur
+Entrée en vigueur
 07.02.1956
 01.01.2016
 01.01.2013
@@ -579,6 +551,7 @@ vigueur
 01.01.2009
 01.01.2013
 01.01.2014
+01.01.2017
 01.01.2004
 01.07.1996
 01.01.2015
@@ -594,7 +567,6 @@ vigueur
 01.01.2007
 01.01.2011
 01.01.2014
-01.01.2008
 
 Modification
 
@@ -667,6 +639,7 @@ GS 1993
 08–116
 12-104
 13-98
+16-082
 04-7
 97–27
 14-111
@@ -682,7 +655,6 @@ GS 1993
 06-126
 10-106
 13-98
-07-132
 
 172.121
 
@@ -695,13 +667,15 @@ Décision
 Art. 5 al. 1, ab
 Art. 5 al. 1, ab
 Art. 5 al. 1, ab
+Art. 5 al. 1, ab
 
+24.10.2007
 15.10.2008
 01.12.2010
 28.10.2015
 
-Entrée en
-vigueur
+Entrée en vigueur
+01.01.2008
 01.01.2009
 01.01.2011
 01.01.2016
@@ -713,7 +687,9 @@ Référence ROB
 modifié
 modifié
 modifié
+modifié
 
+07-132
 08-116
 10-106
 15-89
