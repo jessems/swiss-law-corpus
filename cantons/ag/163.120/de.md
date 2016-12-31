@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "163.120"
 title: "Dekret über die Aargauische Pensionskasse"
 lang: "de"
-version: "2014-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/163.120/versions/1926/show_as_json"
+version: "2017-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/163.120/versions/2297/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1314"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>über die Aargauische Pensionskasse
 
 (Pensionskassendekret)
 
-Vom 05.12.2006 (Stand 01.01.2014)
+Vom 05.12.2006 (Stand 01.01.2017)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -35,7 +35,7 @@ beschliesst:
 
 ###### § 2 Zweck
 
-<sup>1</sup> Die APK versichert im Rahmen der bundesrechtlichen Vorschriften die Mitglieder des Obergerichts, die Angestellten und Beamten des Kantons und seiner selbstständigen Anstalten sowie die Angestellten der Gemeinden, deren Lohn direkt durch den Kanton ausgerichtet wird, gegen die wirtschaftlichen Folgen von Alter, Tod und Invalidität.
+<sup>1</sup> Die APK versichert im Rahmen der bundesrechtlichen Vorschriften die Mitglieder des Regierungsrats, die nach dem 31. Dezember 2016 ihr Amt angetreten haben, die Mitglieder des Obergerichts, die Angestellten, die Beamtinnen und Beamten des Kantons und seiner selbstständigen Anstalten sowie die Angestellten der Gemeinden, deren Lohn direkt durch den Kanton ausgerichtet wird, gegen die wirtschaftlichen Folgen von Alter, Tod und Invalidität. \*
 
 <sup>2</sup> Die APK kann in Absprache mit dem Regierungsrat einzelne Personalgruppen von der Beitrittspflicht ausnehmen, wenn diese bei einer anderen Vorsorgeeinrichtung im Rahmen der bundesrechtlichen Vorschriften versichert sind.
 
@@ -49,7 +49,7 @@ beschliesst:
 
 ###### § 4 Vorsorgepläne \*
 
-<sup>1</sup> Die APK legt unter Berücksichtigung der in den §§ 5–11 enthaltenen Eckwerte den Kernplan für die Mitglieder des Obergerichts, die Angestellten und Beamten des Kantons sowie die Angestellten der Gemeinden, deren Lohn direkt durch den Kanton ausgerichtet wird, fest. \*
+<sup>1</sup> Die APK legt unter Berücksichtigung der in den §§ 5–11 enthaltenen Eckwerte den Kernplan fest für die Mitglieder des Regierungsrats, die nach dem 31. Dezember 2016 ihr Amt angetreten haben, die Mitglieder des Obergerichts, die Angestellten, die Beamtinnen und Beamten des Kantons sowie die Angestellten der Gemeinden, deren Lohn direkt durch den Kanton ausgerichtet wird. \*
 
 <sup>2</sup> Für einzelne Personalgruppen kann die APK auf Verlangen Zusatzpläne vorsehen. \*
 
@@ -280,6 +280,8 @@ Schmid
 | 12.11.2013 | 01.01.2014 | § 21 | aufgehoben | 2013/7-29 |
 | 12.11.2013 | 01.01.2014 | § 23 | aufgehoben | 2013/7-29 |
 | 12.11.2013 | 01.01.2014 | § 24 | aufgehoben | 2013/7-29 |
+| 13.09.2016 | 01.01.2017 | § 2 Abs. 1 | geändert | 2016/7-05 |
+| 13.09.2016 | 01.01.2017 | § 4 Abs. 1 | geändert | 2016/7-05 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -287,10 +289,12 @@ Schmid
 |---|---|---|---|---|
 | Erlass | 05.12.2006 | 01.01.2008 | Erstfassung | 2007 S. 273 |
 | § 1 Abs. 3 | 12.11.2013 | 01.01.2014 | eingefügt | 2013/7-29 |
+| § 2 Abs. 1 | 13.09.2016 | 01.01.2017 | geändert | 2016/7-05 |
 | § 3 Abs. 1 | 12.11.2013 | 01.01.2014 | geändert | 2013/7-29 |
 | Titel 2. | 12.11.2013 | 01.01.2014 | geändert | 2013/7-29 |
 | § 4 | 12.11.2013 | 01.01.2014 | Titel geändert | 2013/7-29 |
 | § 4 Abs. 1 | 12.11.2013 | 01.01.2014 | geändert | 2013/7-29 |
+| § 4 Abs. 1 | 13.09.2016 | 01.01.2017 | geändert | 2016/7-05 |
 | § 4 Abs. 2 | 12.11.2013 | 01.01.2014 | geändert | 2013/7-29 |
 | § 4 Abs. 3 | 12.11.2013 | 01.01.2014 | geändert | 2013/7-29 |
 | § 7 Abs. 2, Tabelle, "20–24" | 12.11.2013 | 01.01.2014 | eingefügt | 2013/7-29 |
