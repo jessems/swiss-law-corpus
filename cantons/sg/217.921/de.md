@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "217.921"
 title: "Interkantonale Vereinbarung über den schweizerischen Hochschulbereich"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/84956/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/238292/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17218"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Interkantonale Vereinbarung
 über den schweizerischen Hochschulbereich
 (Hochschulkonkordat)
-vom 20. Juni 2013 (Stand 1. Januar 2015)
+vom 20. Juni 2013 (Stand 1. Januar 2017)
 
 Die Schweizerische Konferenz der kantonalen Erziehungsdirektoren (EDK),
 gestützt auf Art. 63a Abs. 3 und 4 der Schweizerischen Bundesverfassung (BV),
@@ -30,7 +30,8 @@ Art. 1
 Zweck
 
 Die Vereinbarung regelt die Zusammenarbeit der Vereinbarungskantone untereinander und mit dem Bund bei der Koordination im schweizerischen Hochschulbereich. Insbesondere schafft sie die Grundlage, um im Rahmen des Bundesgesetzes über die Förderung der Hochschulen und die Koordination im schweizerischen Hochschulbereich (HFKG)2 gemeinsam mit dem Bund:
-a) für die Koordination, die Qualität und die Wettbewerbsfähigkeit des gesamtschweizerischen Hochschulbereichs zu sorgen, namentlich durch die Einrichtung gemeinsamer Organe;
+a) für die Koordination, die Qualität und die Wettbewerbsfähigkeit des gesamtschweizerischen Hochschulbereichs zu sorgen, namentlich durch die
+Einrichtung gemeinsamer Organe;
 b) die Qualitätssicherung und die Akkreditierung zu regeln;
 c) die Aufgabenteilung in besonders kostenintensiven Bereichen zu gewährleisten;
 d) die in Art.3 HFKG definierten Ziele umzusetzen.
@@ -55,8 +56,8 @@ Bundesgesetz über die Förderung der Hochschulen und die Koordination im schwei
 nGS 2015-009
 
 217.921
-Sie sind Hochschulkantone, sofern sie Träger einer anerkannten Hochschule oder
-einer Institution gemäss Art. 3 Bst. d sind.
+Sie sind Hochschulkantone, sofern sie Träger einer anerkannten Hochschule
+oder einer Institution gemäss Art. 3 Bst. d sind.
 2
 
 Art. 3
@@ -124,12 +125,12 @@ Die Erziehungsdirektorinnen und Erziehungsdirektoren der Vereinbarungskantone si
 2
 
 Die zehn Erziehungsdirektorinnen oder Erziehungsdirektoren der Universitätskantone, welche dem Interkantonalen Konkordat über universitäre Koordination
-vom 9. Dezember 19993 beigetreten sind, haben Einsitz im Hochschulrat. Die Konferenz der Vereinbarungskantone wählt jeweils auf vier Jahre jene vier weiteren
-Trägerkantone, die im Hochschulrat ebenfalls Einsitz nehmen. Welche Hochschulen die Mitglieder des Hochschulrats vertreten und wie viele Punkte ihnen zugeteilt werden, ist im Anhang aufgeführt.
+vom 9. Dezember 19993 beigetreten sind, haben Einsitz im Hochschulrat. Die
+Konferenz der Vereinbarungskantone wählt jeweils auf vier Jahre jene vier weiteren Trägerkantone, die im Hochschulrat ebenfalls Einsitz nehmen. Welche Hochschulen die Mitglieder des Hochschulrats vertreten und wie viele Punkte ihnen zugeteilt werden, ist im Anhang aufgeführt.
 3
 
-Die Erziehungsdirektorinnen und Erziehungsdirektoren üben ihr Amt persönlich
-aus. Im Verhinderungsfall können sie in begründeten Fällen eine Vertretung bestimmen, die das Stimmrecht wahrnimmt.
+Die Erziehungsdirektorinnen und Erziehungsdirektoren üben ihr Amt persönlich aus. Im Verhinderungsfall können sie in begründeten Fällen eine Vertretung
+bestimmen, die das Stimmrecht wahrnimmt.
 4
 
 Art. 7
@@ -145,12 +146,11 @@ Art. 8
 
 Finanzierung der gemeinsamen Organe
 
-Die Vereinbarungskantone beteiligen sich zu höchstens 50 Prozent an den Kosten
-der Schweizerischen Hochschulkonferenz gemäss Art. 9 Abs. 2 HFKG.
+Die Vereinbarungskantone beteiligen sich zu höchstens 50 Prozent an den
+Kosten der Schweizerischen Hochschulkonferenz gemäss Art. 9 Abs. 2 HFKG.
 1
 
-Der Beitrag gemäss Abs. 1 wird von den Vereinbarungskantonen nach folgendem
-Verteilschlüssel getragen:
+Der Beitrag gemäss Abs. 1 wird von den Vereinbarungskantonen nach folgendem Verteilschlüssel getragen:
 a) eine Hälfte entsprechend ihrer Einwohnerzahl;
 b) eine Hälfte von den Hochschulträgern entsprechend der Zahl der von ihnen
 vertretenen Studierenden.
@@ -170,7 +170,8 @@ b) und an den Kosten des Schweizerischen Akkreditierungsrats und dessen Akkredit
 Abs. 1 HFKG gedeckt sind.
 3
 
-Trägerschaften mit mehreren Kantonen regeln selbstständig, wie diese Kosten unter den beteiligten Kantonen aufgeteilt werden.
+Trägerschaften mit mehreren Kantonen regeln selbstständig, wie diese Kosten
+unter den beteiligten Kantonen aufgeteilt werden.
 4
 
 Die Zusammenarbeitsvereinbarung enthält die Grundsätze, nach denen die
@@ -188,7 +189,7 @@ Die Konferenz der Vereinbarungskantone setzt sich aus den Erziehungsdirektoren u
 beigetreten sind. Sie konstituiert sich selbst.
 1
 
-Sie fasst ihre Beschlüsse mit der Mehrheit von zwei Dritteln der anwesenden Mit glieder.
+Sie fasst ihre Beschlüsse mit der Mehrheit von zwei Dritteln der anwesenden Mitglieder.
 2
 
 Art. 10
@@ -196,8 +197,8 @@ Art. 10
 Aufgaben und Kompetenzen
 
 Die Konferenz der Vereinbarungskantone ist verantwortlich für den Vollzug der
-Vereinbarung. Insbesondere ist sie zuständig für den Abschluss von Vereinbarungen gemäss Art. 4 Abs. 1 und 2, für den Entscheid über Massnahmen gemäss Art. 4
-Abs. 3 und alle zwei Jahre für die Festlegung der Punkte für die Stimmengewichtung im Hochschulrat gemäss Art. 7.
+Vereinbarung. Insbesondere ist sie zuständig für den Abschluss von Vereinbarungen gemäss Art. 4 Abs. 1 und 2, für den Entscheid über Massnahmen gemäss
+Art. 4 Abs. 3 und alle zwei Jahre für die Festlegung der Punkte für die Stimmengewichtung im Hochschulrat gemäss Art. 7.
 1
 
 Sie schlägt der Plenarversammlung der Schweizerischen Hochschulkonferenz
@@ -240,10 +241,8 @@ Art. 13
 
 Vollzug
 
-Die Geschäftsführung im Vollzug dieser Vereinbarung obliegt dem Generalsekretariat der EDK. Unter Einbezug der zuständigen Amtschefinnen und Amtschefs
-der Kantone besorgt es die laufenden Arbeiten der Konferenz der Vereinbarungskantone sowie die übrigen hochschulpolitischen Geschäfte der EDK, soweit nicht
-andere Zuständigkeiten bestehen, und arbeitet mit dem zuständigen Bundesamt
-zusammen.
+Die Geschäftsführung im Vollzug dieser Vereinbarung obliegt dem Generalsekretariat der EDK. Unter Einbezug der zuständigen Amtschefinnen und Amtschefs der Kantone besorgt es die laufenden Arbeiten der Konferenz der Vereinbarungskantone sowie die übrigen hochschulpolitischen Geschäfte der EDK, soweit
+nicht andere Zuständigkeiten bestehen, und arbeitet mit dem zuständigen Bundesamt zusammen.
 1
 
 Die Zusammenarbeit mit dem zuständigen Bundesamt bei der Geschäftsführung
@@ -273,7 +272,8 @@ Auf Streitigkeiten, die sich aus dem vorliegenden Hochschulkonkordat ergeben,
 wird das Streitbeilegungsverfahren gemäss der Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich (IRV) vom 24. Juni 20056 angewendet.
 1
 
-Kann die Streitigkeit nicht beigelegt werden, entscheidet auf Klage hin das Bundesgericht gemäss Art. 120 Abs. 1 Bst. b des Bundesgerichtsgesetzes 7.
+Kann die Streitigkeit nicht beigelegt werden, entscheidet auf Klage hin das
+Bundesgericht gemäss Art. 120 Abs. 1 Bst. b des Bundesgerichtsgesetzes7.
 2
 
 Art. 15
@@ -288,8 +288,9 @@ Art. 16
 
 Austritt
 
-Der Austritt aus der Vereinbarung muss dem Vorstand der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren gegenüber erklärt werden. Er tritt auf
-Ende des dritten Kalenderjahres, das der Austrittserklärung folgt, in Kraft.
+Der Austritt aus der Vereinbarung muss dem Vorstand der Schweizerischen
+Konferenz der kantonalen Erziehungsdirektoren gegenüber erklärt werden. Er tritt
+auf Ende des dritten Kalenderjahres, das der Austrittserklärung folgt, in Kraft.
 1
 
 Mit dem Austritt gelten alle Vereinbarungen gemäss Art. 4 auf den Zeitpunkt des
@@ -301,9 +302,8 @@ Art. 17
 Inkrafttreten
 
 Der Vorstand der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren entscheidet über das Inkrafttreten der Vereinbarung, wenn ihr mindestens 14
-Kantone beigetreten sind, davon mindestens acht der Konkordatskantone des Interkantonalen Konkordats über universitäre Koordination vom 9. Dezember 19998.
-Die Inkraftsetzung erfolgt jedoch frühestens zum Zeitpunkt des Inkrafttretens des
-HFKG.
+Kantone beigetreten sind, davon mindestens acht der Konkordatskantone des Interkantonalen Konkordats über universitäre Koordination vom 9. Dezember
+19998. Die Inkraftsetzung erfolgt jedoch frühestens zum Zeitpunkt des Inkrafttretens des HFKG.
 1
 
 2
@@ -325,30 +325,32 @@ sGS 217.91.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Anhang -
 
-Änderungstyp
+Änderungstyp nGS-Fundstelle
 Grunderlass
-
-nGS-Fundstelle
 2015-009
+Inhalt geändert -
 
 Erlassdatum Vollzugsbeginn
 20.06.2013
 01.01.2015
+23.06.2016
+01.01.2017
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn
+Erlassdatum Vollzugsbeginn Bestimmung
 20.06.2013
 01.01.2015
-
-Bestimmung
 Erlass
+23.06.2016
+01.01.2017
+Anhang -
 
-Änderungstyp
+Änderungstyp nGS-Fundstelle
 Grunderlass
-
-nGS-Fundstelle
 2015-009
+Inhalt geändert -
 
 7
 
@@ -360,13 +362,13 @@ Die Berechnung der Punkte erfolgt alle zwei Jahre aufgrund der Durchschnittswert
 der vorangehenden Jahre. Die Konferenz der Vereinbarungskantone veröffentlicht
 die jeweils aktuelle Zuteilung in diesem Anhang zur Vereinbarung. Die nachste­
 hend aufgelisteten Punkte basieren auf dem Durchschnitt der Studierendenzahlen
-2012 / 2013 und 2013 / 2014 (Quelle: Bundesamt für Statistik) sowie auf den Anga­
+2014 / 2015 und 2015 / 2016 (Quelle: Bundesamt für Statistik) sowie auf den Anga­
 ben der Kantone.
 Vertretung im Hochschulrat und Punkteverteilung
 
 1. Vertretung der Universitätskantone im Hochschulrat
 
-Punkte
+Punkte2
 
 Zürich
 
@@ -374,7 +376,7 @@ Universität Zürich, Zürcher Fachhochschule, Pädago­
 gische Hochschule Zürich, Interkantonale Hochschule
 für Heilpädagogik
 
-44
+45
 
 Bern
 
@@ -391,14 +393,14 @@ Universität Lausanne, Haute école pédagogique du
 canton de Vaud, Standorte der Haute école spécialisée
 de Suisse occidentale im Kanton Waadt
 
-21
+22
 
 Genf
 
 Universität Genf, Standorte der Haute école spécialisée
 de Suisse occidentale im Kanton Genf
 
-19
+20
 
 Basel-Stadt Universität Basel, Standorte der Fachhochschule
 Nordwestschweiz im Kanton Basel-Stadt
@@ -407,12 +409,21 @@ Nordwestschweiz im Kanton Basel-Stadt
 
 Freiburg
 
+13
+
 Universität Freiburg, Pädagogische Hochschule
 Freiburg, Standorte der Haute école spécialisée de
 Suisse occidentale im Kanton Freiburg
 
-13
+1	
+Fassung gemäss Beschluss der Konferenz der Vereinbarungskantone vom 26. Februar 2015. Im
+ursprünglichen Erlass vom 20. Juni 2013 (Grunderlass Stand 1. Januar 2015) galt ins beson­
+ders eine andere Punkteverteilung.
+2	Beschluss der Konferenz der Vereinbarungskantone vom 23. Juni 2016; Inkrafttreten am
+1. Januar 2017.
 
+217.921
+Punkte
 St.Gallen
 
 Universität St.Gallen, Pädagogische Hochschule
@@ -420,22 +431,15 @@ St.Gallen, Schweizer Hochschule für Logopädie
 Rorschach, Standorte der Fachhochschule Ostschweiz
 im Kanton St.Gallen
 
-12
+13
 
-1	
-Fassung gemäss Beschluss der Konferenz der Vereinbarungskantone vom 26. Februar 2015. Im
-ursprünglichen Erlass vom 20. Juni 2013 (Grunderlass Stand 1. Januar 2015) galt ins beson­
-ders eine andere Punkteverteilung.
-
-217.921
-Punkte
 Luzern
 
 Universität Luzern, Standorte der Fachhochschule
 Zentralschweiz (Hochschule Luzern) im Kanton
 Luzern, Pädagogische Hochschule Luzern
 
-10
+11
 
 Tessin
 
@@ -469,6 +473,6 @@ Basel-Landschaft, Solothurn
 –	Standorte der Haute école spécialisée de Suisse occidentale in den Kantonen
 Wallis und Jura
 – Standorte der Fachhochschule Ostschweiz im Kanton Graubünden
-Die Zahl der Studierenden sämtlicher Hochschulen entspricht einem Total von 185
-Punkten. Davon entfallen 13 Punkte auf die unter Ziff. 2 des Anhangs aufgeführten
+Die Zahl der Studierenden sämtlicher Hochschulen entspricht einem Total von 193
+Punkten. Davon entfallen 16 Punkte auf die unter Ziff. 2 des Anhangs aufgeführten
 Hochschulen.
