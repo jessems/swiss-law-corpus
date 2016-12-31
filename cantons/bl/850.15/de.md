@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "850.15"
 title: "Verordnung über die Kinder- und Jugendhilfe"
 lang: "de"
-version: "2015-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/850.15/versions/1704/show_as_json"
+version: "2017-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/850.15/versions/1705/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3431"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Kinder- und Jugendhilfe
 
-Vom 03.12.2013 (Stand 01.08.2015)
+Vom 03.12.2013 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -50,7 +50,7 @@ beschliesst:
 
 <sup>1</sup> Das Amt für Kind, Jugend und Behindertenangebote (kurz: Amt) entscheidet über die Anerkennungsgesuche.
 
-<sup>2</sup> Vor einem Anerkennungsentscheid ist zu § 2 Absatz 1 Buchstabe e die Stellungnahme der Kommission «Gemeinsame Planung Jugend- und Behindertenhilfe der Kantone Basel-Stadt und Basel-Landschaft» einzuholen.
+<sup>2</sup> Vor einem Anerkennungsentscheid ist zu § 2 Absatz 1 Buchstabe e die Stellungnahme der Kommission «Ergänzende Hilfen zur Erziehung» Basel-Stadt und Basel-Landschaft einzuholen. \*
 
 <sup>3</sup> Das Amt unterstellt anerkannte Wohnheime, welche die Voraussetzungen der Interkantonalen Vereinbarung vom 13. Dezember 2002[^3] für soziale Einrichtungen (kurz: IVSE) erfüllen, dieser Vereinbarung.
 
@@ -89,9 +89,9 @@ beschliesst:
 
 ###### § 8 Anerkennung im Einzelfall
 
-<sup>1</sup> Der Kanton kann ein inländisches Heim auf Antrag der Kindesschutzbehörde oder der indizierenden Stelle für die Dauer des Aufenthaltes eines bestimmten Kindes oder Jugendlichen anerkennen.
+<sup>1</sup> Der Kanton kann ein inländisches oder benachbartes ausländisches Heim auf Antrag der anordnenden oder indizierenden Stelle für die Dauer des Aufenthaltes eines bestimmten Kindes oder Jugendlichen anerkennen. \*
 
-<sup>2</sup> Eine Anerkennung im Einzelfall kann nur erteilt werden, wenn die Voraussetzungen gemäss § 7 Absatz 1 Buchstabe b und Absatz 2 erfüllt sind.
+<sup>2</sup> Eine Anerkennung im Einzelfall kann nur erteilt werden, wenn die Voraussetzungen gemäss § 7 Absatz 1 Buchstabe b und Absatz 2 erfüllt sind, wobei ausländische Heime im Besitze einer Betriebsbewilligung des Standortlandes und für die Unterbringung die Voraussetzungen gemäss Art. 2a Absatz 1 Buchstaben a und b der Verordnung vom 19. Oktober 1977[^4] über die Aufnahme von Pflegekindern erfüllt sein müssen. \*
 
 <sup>3</sup> Die Kindesschutzbehörde oder die indizierende Stelle muss den Nachweis erbringen, dass kein geeigneter Platz in einem anerkannten kantonalen oder ausserkantonalen Wohnheim zur Verfügung steht bzw. innert angemessener Frist zur Verfügung stehen wird.
 
@@ -101,7 +101,7 @@ beschliesst:
 
 ###### § 9 Anerkennung (§ 30 Abs. 2 SHG)
 
-<sup>1</sup> Pflegefamilien, die Minderjährige im Sinne von Artikel 4 Absatz 1 und 2 der Verordnung vom 19. Oktober 1977[^4] über die Aufnahme von Pflegekindern aufnehmen, können anerkannt werden.
+<sup>1</sup> Pflegefamilien, die Minderjährige im Sinne von Artikel 4 Absatz 1 und 2 der Verordnung vom 19. Oktober 1977[^5] über die Aufnahme von Pflegekindern aufnehmen, können anerkannt werden.
 
 <sup>2</sup> Anerkannt werden können auch Pflegefamilien, die Minderjährige zur regelmässigen Kurzzeit- (Wochenende oder Einzeltage) oder Ferienpflege in ihren Haushalt aufnehmen.
 
@@ -115,7 +115,7 @@ beschliesst:
 
 <sup>1</sup> Eine Pflegefamilie kann als Pflegefamilie für ein bestimmtes Pflegekind anerkannt werden:
 
-- a. wenn sie im Besitze einer Bewilligung zur Aufnahme des Pflegekindes gemäss § 76 Absatz 1 des Gesetzes vom 16. November 2006[^5] über die Einführung des Zivilgesetzbuches (EG ZGB) ist oder
+- a. wenn sie im Besitze einer Bewilligung zur Aufnahme des Pflegekindes gemäss § 76 Absatz 1 des Gesetzes vom 16. November 2006[^6] über die Einführung des Zivilgesetzbuches (EG ZGB) ist oder
 - b. wenn sie einen empfehlenden Bericht einer Fachstelle in Sozial- oder Familienberatung vorlegt, sofern sie in einem Kanton wohnt, der für das fragliche Pflegekinderverhältnis keine Bewilligung vorsieht oder
 - c. wenn sie eine Minderjährige oder einen Minderjährigen, die oder der nicht bereits untergebracht ist, zur regelmässigen Kurzzeit- (Wochenende oder Einzeltage) oder Ferienpflege aufnimmt.
 
@@ -197,7 +197,7 @@ dem vereinbarten Pflegegeld, beträgt jedoch höchstens:
 
 <sup>4</sup> In begründeten, strukturbedingten Fällen kann bei ausserkantonalen Unterbringungen von den Höchstbeträgen gemäss Absätzen 2 und 3 abgewichen werden.
 
-<sup>5</sup> Bei Wochenpflege und Dauerpflege wird der Beitrag unabhängig vom Eintritts- und Austrittsdatum für den ganzen Eintritts- und Austrittsmonat ausgerichtet.
+<sup>5</sup> Bei Wochenpflege und Dauerpflege wird der Beitrag für den Eintritts- und Austrittsmonat abhängig vom Eintritts- und Austrittsdatum anteilsmässig ausgerichtet. \*
 
 <sup>6</sup> Der Beitrag an die Pflege in einer Krisensituation durch eine anerkannte Pflegefamilie für Kriseninterventionen entspricht dem vereinbarten Pflegegeld, beträgt jedoch höchstens CHF 96 für ein Pflegekind pro Tag. Er wird höchstens während 90 Tagen ausgerichtet.
 
@@ -211,7 +211,7 @@ dem vereinbarten Pflegegeld, beträgt jedoch höchstens:
 
 <sup>2</sup> Liegt eine unselbständige Tätigkeit im Sinne der Bundesgesetzgebung über die Alters- und Hinterlassenenversicherung vor, ist der Kanton AHV-rechtlicher Arbeitgeber. Vorbehalten sind Anstellungen von Pflegeeltern bei einer Organisation mit einem Dienstleistungsangebot in Familienplatzierung. Diesfalls besteht ausschliesslich ein Arbeitsverhältnis mit dieser Organisation.
 
-<sup>3</sup> Die im Rahmen der AHV-rechtlichen Arbeitgeberstellung des Kantons übernommenen Verpflichtungen sowie die Entschädigungen sind in der Verordnung vom 12. März 2013[^6] über die Vergütung von Mandaten an unselbständig Erwerbende geregelt, wobei die Bestimmungen über die Vergütungsfortzahlung gemäss § 12 dieser Verordnung nur zum Tragen kommen, wenn sie zur Unmöglichkeit der Weiterführung des Pflegeverhältnisses führen.
+<sup>3</sup> Die im Rahmen der AHV-rechtlichen Arbeitgeberstellung des Kantons übernommenen Verpflichtungen sowie die Entschädigungen sind in der Verordnung vom 12. März 2013[^7] über die Vergütung von Mandaten an unselbständig Erwerbende geregelt, wobei die Bestimmungen über die Vergütungsfortzahlung gemäss § 12 dieser Verordnung nur zum Tragen kommen, wenn sie zur Unmöglichkeit der Weiterführung des Pflegeverhältnisses führen.
 
 <sup>4</sup> Es erfolgt keine Anstellung im Sinne des Personalgesetzes. Für personalrechtliche Fragen gilt das Obligationenrecht.
 
@@ -260,11 +260,16 @@ dem vereinbarten Pflegegeld, beträgt jedoch höchstens:
 <sup>1</sup> Zur Indikation ermächtigte Stellen sind:
 
 - a. die Sozialdienste der Gemeinden;
+- a<sup>bis</sup>. \* die Kindesschutzbehörden;
 - b. die Beratungsstelle der Stiftung Mosaik;
 - c. die Sozialberatung der Birmann-Stiftung;
 - d. die Kinder- und Jugendpsychiatrie im Falle einer kinder- und jugendpsychiatrischen Indikation;
 - e. der Schulpsychologische Dienst im Falle einer sonderschulischen Indikation;
 - f. das Amt für tageweise Aufenthalte behinderter Kinder und Jugendlichen zur Entlastung der Erziehungsberechtigten, auf Antrag derselben.
+
+<sup>2</sup> Gemeinden und Kindesschutzbehörden können an Stelle eines Sozialdienstes geeignete Personen mit der fachlichen Indikationsstellung und Fallbegleitung beauftragen. \*
+
+<sup>3</sup> Geeignet ist eine Person, wenn sie über einen Hochschulabschluss in Sozialer Arbeit oder eine vergleichbare Qualifikation sowie über eine mehrjährige Berufserfahrung in der Kinder- und Jugendhilfe verfügt. \*
 
 ###### § 26 Fachliche Indikation (§ 28 Abs. 2 SHG)
 
@@ -282,7 +287,7 @@ dem vereinbarten Pflegegeld, beträgt jedoch höchstens:
 
 <sup>1</sup> Kindesschutzrechtliche Anordnungen im Sinne dieser Verordnung sind:
 
-- a. die durch die Kindesschutzbehörde gestützt auf Artikel 310 ZGB[^7] gegenüber Minderjährigen angeordneten Unterbringungen,
+- a. die durch die Kindesschutzbehörde gestützt auf Artikel 310 ZGB[^8] gegenüber Minderjährigen angeordneten Unterbringungen,
 - b. die durch die Kindesschutzbehörde gestützt auf Artikel 327c Absatz 3/Artikel 428 Absatz 1 ZGB oder durch den Vormund gestützt auf Artikel 327c Absatz 1 ZGB gegenüber Kindern unter Vormundschaft angeordneten Unterbringungen,
 - c. die durch das Gericht gestützt auf Artikel 315a Absatz 1 ZGB gegenüber Minderjährigen angeordneten Unterbringungen.
 
@@ -304,7 +309,7 @@ dem vereinbarten Pflegegeld, beträgt jedoch höchstens:
 
 <sup>3</sup> Die gesamte Kostenbeteiligung darf den Kantonsbeitrag nicht übersteigen.
 
-<sup>4</sup> Bei Unterbringungen von Personen, die der kantonalen Asylverordnung unterstehen, beteiligt sich die Gemeinde mit 2/3 der Pauschale gemäss § 18 Absatz 1 Buchstabe a oder b der kantonalen Asylverordnung vom 16. Oktober 2007[^8] an der Deckung der Kosten der stationären Unterbringung.
+<sup>4</sup> Bei Unterbringungen von Personen, die der kantonalen Asylverordnung unterstehen, beteiligt sich die Gemeinde mit 2/3 der Pauschale gemäss § 18 Absatz 1 Buchstabe a oder b der kantonalen Asylverordnung vom 16. Oktober 2007[^9] an der Deckung der Kosten der stationären Unterbringung.
 
 <sup>5</sup> Bei Härtefällen kann das Amt auf Gesuch der Unterhaltspflichtigen, der Minderjährigen mit eigenem Einkommen, Unterhaltsbeiträgen bzw. Verwandtenunterstützung sowie der jungen Erwachsenen, die gemäss § 28 Absatz 3 des Sozialhilfegesetzes weiterhin Ansprüche auf Beiträge haben, die Kostenbeteiligung angemessen reduzieren. \*
 
@@ -412,7 +417,7 @@ dem vereinbarten Pflegegeld, beträgt jedoch höchstens:
 - g. \* …
 - h. \* …
 
-<sup>2<sup>bis</sup></sup> Das Nettoeinkommen aus nicht selbst bewohnten Liegenschaften gemäss Absatz 2 Buchstabe b entspricht den steuerbaren Einkünften aus diesen Liegenschaften abzüglich dem Pauschalabzug für Liegenschaftsunterhaltskosten. \*
+<sup>2<sup>bis</sup></sup> Das Nettoeinkommen aus nicht selbst bewohnten Liegenschaften gemäss Absatz 2 Buchstabe a entspricht den steuerbaren Einkünften aus diesen Liegenschaften abzüglich dem Pauschalabzug für Liegenschaftsunterhaltskosten. \*
 
 <sup>2<sup>ter</sup></sup> Das anrechenbare Gesamteinkommen der gesetzlich verpflichteten Person oder der Partnerin bzw. des Partners in gefestigter Lebensgemeinschaft beträgt 50%. \*
 
@@ -433,17 +438,17 @@ dem vereinbarten Pflegegeld, beträgt jedoch höchstens:
 
 <sup>2</sup> Bestehende Verfügungen behalten bis zum Ablauf ihrer Befristung grundsätzlich ihre Gültigkeit.
 
-<sup>3</sup> Führen die Bestimmungen der §§ 28 - 37 zu einer geringeren Kostenbeteiligung der betroffenen Person als gemäss den §§ 28 und 29 der Verordnung vom 5. September 2006[^9] über die Kinder- und Jugendhilfe, kann diese innert 3 Monaten seit Inkrafttreten dieser Verordnung eine Anpassung der Verfügung für den Rest ihrer Dauer beantragen.
+<sup>3</sup> Führen die Bestimmungen der §§ 28 - 37 zu einer geringeren Kostenbeteiligung der betroffenen Person als gemäss den §§ 28 und 29 der Verordnung vom 5. September 2006[^10] über die Kinder- und Jugendhilfe, kann diese innert 3 Monaten seit Inkrafttreten dieser Verordnung eine Anpassung der Verfügung für den Rest ihrer Dauer beantragen.
 
 ###### § 39 Änderung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung vom 15. Januar 2002[^10] über die Kosten des Straf- und Massnahmenvollzugs sowie von Untersuchungsgefangenen wird wie folgt geändert: ...[^11]
+<sup>1</sup> Die Verordnung vom 15. Januar 2002[^11] über die Kosten des Straf- und Massnahmenvollzugs sowie von Untersuchungsgefangenen wird wie folgt geändert: ...[^12]
 
-<sup>2</sup> Die Verordnung vom 12. März 2013[^12] über die Vergütung von Mandaten an unselbständig Erwerbende wird wie folgt geändert: ...[^13]
+<sup>2</sup> Die Verordnung vom 12. März 2013[^13] über die Vergütung von Mandaten an unselbständig Erwerbende wird wie folgt geändert: ...[^14]
 
 ###### § 40 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung vom 5. September 2006[^14] über die Kinder- und Jugendhilfe wird aufgehoben.
+<sup>1</sup> Die Verordnung vom 5. September 2006[^15] über die Kinder- und Jugendhilfe wird aufgehoben.
 
 ###### § 41 Inkrafttreten
 
@@ -473,12 +478,27 @@ GS 38.0318
 | 30.06.2015 | 01.08.2015 | § 37 Abs. 2, Bst. h. | aufgehoben | GS 2015.043 |
 | 30.06.2015 | 01.08.2015 | § 37 Abs. 2<sup>bis</sup> | eingefügt | GS 2015.043 |
 | 30.06.2015 | 01.08.2015 | § 37 Abs. 2<sup>ter</sup> | eingefügt | GS 2015.043 |
+| 20.12.2016 | 01.01.2017 | § 3 Abs. 2 | geändert | GS 2016.084 |
+| 20.12.2016 | 01.01.2017 | § 8 Abs. 1 | geändert | GS 2016.084 |
+| 20.12.2016 | 01.01.2017 | § 8 Abs. 2 | geändert | GS 2016.084 |
+| 20.12.2016 | 01.01.2017 | § 17 Abs. 5 | geändert | GS 2016.084 |
+| 20.12.2016 | 01.01.2017 | § 25 Abs. 1, Bst. a<sup>bis</sup>. | eingefügt | GS 2016.084 |
+| 20.12.2016 | 01.01.2017 | § 25 Abs. 2 | eingefügt | GS 2016.084 |
+| 20.12.2016 | 01.01.2017 | § 25 Abs. 3 | eingefügt | GS 2016.084 |
+| 20.12.2016 | 01.01.2017 | § 37 Abs. 2<sup>bis</sup> | geändert | GS 2016.084 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 03.12.2013 | 01.01.2014 | Erstfassung | GS 38.0318 |
+| § 3 Abs. 2 | 20.12.2016 | 01.01.2017 | geändert | GS 2016.084 |
+| § 8 Abs. 1 | 20.12.2016 | 01.01.2017 | geändert | GS 2016.084 |
+| § 8 Abs. 2 | 20.12.2016 | 01.01.2017 | geändert | GS 2016.084 |
+| § 17 Abs. 5 | 20.12.2016 | 01.01.2017 | geändert | GS 2016.084 |
+| § 25 Abs. 1, Bst. a<sup>bis</sup>. | 20.12.2016 | 01.01.2017 | eingefügt | GS 2016.084 |
+| § 25 Abs. 2 | 20.12.2016 | 01.01.2017 | eingefügt | GS 2016.084 |
+| § 25 Abs. 3 | 20.12.2016 | 01.01.2017 | eingefügt | GS 2016.084 |
 | § 27a | 30.06.2015 | 01.08.2015 | eingefügt | GS 2015.043 |
 | § 28 | 30.06.2015 | 01.08.2015 | Titel geändert | GS 2015.043 |
 | § 28 Abs. 1<sup>bis</sup> | 30.06.2015 | 01.08.2015 | eingefügt | GS 2015.043 |
@@ -495,19 +515,21 @@ GS 38.0318
 | § 37 Abs. 2, Bst. g. | 30.06.2015 | 01.08.2015 | aufgehoben | GS 2015.043 |
 | § 37 Abs. 2, Bst. h. | 30.06.2015 | 01.08.2015 | aufgehoben | GS 2015.043 |
 | § 37 Abs. 2<sup>bis</sup> | 30.06.2015 | 01.08.2015 | eingefügt | GS 2015.043 |
+| § 37 Abs. 2<sup>bis</sup> | 20.12.2016 | 01.01.2017 | geändert | GS 2016.084 |
 | § 37 Abs. 2<sup>ter</sup> | 30.06.2015 | 01.08.2015 | eingefügt | GS 2015.043 |
 
 [^1]: GS 29.276, SGS 100
 [^2]: GS 34.0143, SGS 850
 [^3]: GS 35.0726, SGS 855.2
 [^4]: SR 211.222.338
-[^5]: GS 36.0153, SGS 211
-[^6]: GS 38.0081, SGS 153.18
-[^7]: SR 210
-[^8]: GS 36.0303, SGS 850.19
-[^9]: GS 35.971, SGS 850.15
-[^10]: GS 34.0399, SGS 261.31
-[^11]: GS 38.330
-[^12]: GS 38.0081, SGS 153.18
-[^13]: GS 38.331
-[^14]: GS 35.971, SGS 850.15
+[^5]: SR 211.222.338
+[^6]: GS 36.0153, SGS 211
+[^7]: GS 38.0081, SGS 153.18
+[^8]: SR 210
+[^9]: GS 36.0303, SGS 850.19
+[^10]: GS 35.971, SGS 850.15
+[^11]: GS 34.0399, SGS 261.31
+[^12]: GS 38.330
+[^13]: GS 38.0081, SGS 153.18
+[^14]: GS 38.331
+[^15]: GS 35.971, SGS 850.15
