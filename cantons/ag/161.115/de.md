@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "161.115"
 title: "Arbeitszeitverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/3950/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/3951/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1151"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 161.115
 
 Arbeitszeitverordnung (AZV)
-Vom 1. September 1999 (Stand 1. Januar 2013)
+Vom 1. September 1999 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 25 Abs. 1 des Gesetzes über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom 16. Mai 2000 1), *
@@ -22,9 +22,10 @@ beschliesst:
 1.1. Allgemeines
 § 1
 Geltungsbereich
-1
 Diese Verordnung gilt für die Mitarbeiterinnen und Mitarbeiter der kantonalen
 Verwaltung sowie der Gerichte. Ausgenommen sind Mitarbeiterinnen und Mitarbeiter, für deren Berufsgruppe spezielle Erlasse bestehen.
+1
+
 § 2
 Zuständigkeiten
 1
@@ -32,8 +33,7 @@ Der Vollzug dieser Verordnung obliegt den Departementen, der Justizleitung sowie
 Stellen und Personen. *
 2
 Die Abteilung Personal und Organisation berät und unterstützt die Departemente,
-die Justizleitung sowie die Staatskanzlei bei der Umsetzung. Sie überprüft den
-vorschriftsgemässen Vollzug. *
+die Justizleitung sowie die Staatskanzlei bei der Umsetzung. Sie überprüft den vorschriftsgemässen Vollzug. *
 
 1)
 
@@ -48,7 +48,6 @@ AGS 1999 S. 219
 1.2. Betriebszeit
 § 3
 Betriebszeit; Auskunfts- und Funktionsbereitschaft
-1
 Die Betriebszeiten sind von Montag bis Freitag von 8.00 Uhr bis 12.00 Uhr und
 von 14.00 Uhr bis 17.00 Uhr. Während den Betriebszeiten ist die Auskunfts- und
 Funktionsbereitschaft der einzelnen Organisationseinheiten für die Öffentlichkeit
@@ -59,6 +58,8 @@ legen die Departemente, die Gerichte sowie die Staatskanzlei für einzelne Diens
 3
 Reduktionen der Betriebszeiten gemäss Absatz 1 bedürfen der Genehmigung des
 Regierungsrates bzw. der Justizleitung. *
+1
+
 § 4
 Weihnachten / Neujahr
 1
@@ -93,7 +94,6 @@ Arbeitszeit abgezogen.
 161.115
 § 8
 Abwesenheiten
-1
 Ganz- oder mehrtägige Verhinderungen an der Arbeitsleistung infolge Krankheit,
 Unfall, Ferien, Erfüllung gesetzlicher Pflichten oder infolge Urlaub werden für die
 Zeiterfassung analog der täglichen Regel-Sollarbeitszeit im Sinne von § 5 behandelt.
@@ -102,8 +102,11 @@ Absenzen zur Erledigung persönlicher Angelegenheiten gelten nicht als Arbeitsze
 3
 Für persönliche Arztbesuche, ärztliche Therapien usw., die sich nicht in die arbeitsfreie Zeit legen lassen, kann pro Besuch und Tag höchstens 1 Stunde als Arbeitszeit
 angerechnet werden. Das Gleiche gilt bei Ausübung der elterlichen Pflicht, erkrankte Kinder bei Arztbesuchen usw. zu begleiten.
+1
+
 § 9
 Dienstliche Verrichtungen ausserhalb des Arbeitsortes
+1
 Bei dienstlichen Verrichtungen ausserhalb des Arbeitsortes wird der tatsächliche
 Zeitaufwand als Arbeitszeit angerechnet.
 2
@@ -113,10 +116,9 @@ Nimmt ausnahmsweise aus dienstlichen Gründen die Dienstreise ihren Anfang am
 Wohnsitz und/oder führt sie dorthin zurück, gilt die Reisezeit als Arbeitszeit.
 4
 Bei Mitarbeitenden im Aussendienst beginnt die Arbeitszeit am jeweiligen Einsatzort.
-1
-
 § 10
 Zeiterfassung
+1
 Die Zeiterfassung erfolgt durch alle Mitarbeitenden persönlich mit den am Arbeitsort vorhandenen Zeiterfassungsgeräten oder manuell auf Zeiterfassungsbogen.
 Die Stellvertretung bei der Zeiterfassung ist nicht erlaubt.
 2
@@ -143,29 +145,28 @@ die in ihrem Bereich geltende Erfassung der Arbeitszeit erlassen. *
 5
 Der Regierungsrat und die Justizleitung können Ausnahmen von der Pflicht zur
 Arbeitszeiterfassung beschliessen. *
-1
 
 3
 
 161.115
 § 11
 Monatsabrechnung
-1
 Nach Ablauf eines jeden Monates ist die Monatsabrechnung vorzunehmen.
 2
 Die Mitarbeiterinnen und Mitarbeiter haben ihre abgeschlossenen und unterzeichneten Monatsabrechnungen ihrer vorgesetzten Person zur Überprüfung zu übergeben.
 3
 Die Monatsabrechnungen sind während fünf Jahren aufzubewahren.
+1
 
 2. Regeleinteilung der Arbeitszeit
 2.1. Feste Arbeitszeit
 § 12
 Bereiche mit fester Arbeitszeit
-1
 In Schichtbetrieben oder in Bereichen, bei denen der Diensteinsatz aus betriebsorganisatorischen Gründen festgelegt werden muss, wird nach festen Arbeitszeiten
 gearbeitet. Die Arbeitszeit wird mittels Einsatzplänen bestimmt.
 2
 Die Mitarbeitenden sind an diese festgelegten Arbeitszeiten gebunden. Abwesenheiten gemäss § 8 sind abzusprechen.
+1
 
 2.2. Gleitende Arbeitszeit
 § 13
@@ -179,27 +180,27 @@ grundsätzlich frei wählbar. Die einzelnen Organisationseinheiten gewährleiste
 sie zu den gemäss § 3 festgelegten Zeiten erreichbar sind.
 § 14
 Gleitzeitsaldo
+1
 Der Gleitzeitsaldo am Ende des Kalenderjahres ergibt sich aus der Differenz zwischen der jährlich innerhalb des Arbeitszeitrahmens gemäss § 6 geleisteten Arbeitszeit und der jährlich zu leistenden Regel-Sollarbeitszeit gemäss § 5. Vorbehalten
 bleibt angeordnete Überzeit.
 2
-Ein positiver oder negativer Gleitzeitsaldo von höchstens 80 Stunden darf auf das
-neue Kalenderjahr übertragen werden. Das 80 Stunden übersteigende Gleitzeitguthaben verfällt am Ende des Kalenderjahres ohne Vergütung. Die 80 Stunden übersteigende Gleitzeitschuld führt zu einer entsprechenden Gehaltsreduktion. Bei Teilzeitbeschäftigten bemisst sich der positive oder negative Übertrag des Gleitzeitsaldos im Verhältnis zum Beschäftigungsgrad.
-1
+Ein positiver oder negativer Gleitzeitsaldo von höchstens 42 Stunden darf auf das
+neue Kalenderjahr übertragen werden. Das 42 Stunden übersteigende Gleitzeitguthaben verfällt am Ende des Kalenderjahres ohne Vergütung. Die 42 Stunden übersteigende Gleitzeitschuld führt zu einer entsprechenden Gehaltsreduktion. Bei Teilzeitbeschäftigten bemisst sich der positive oder negative Übertrag des Gleitzeitsaldos im Verhältnis zum Beschäftigungsgrad. *
 
 4
 
 161.115
 3
 
-Vor Auflösung des Arbeitsverhältnisses ist ein positiver oder negativer Gleitzeitsaldo abzutragen. Ein Gleitzeitguthaben verfällt grundsätzlich am Austrittstag. Die
-vorgesetzte Stelle kann ausnahmsweise eine Vergütung bewilligen, wenn eine Kompensation aus betrieblichen Gründen nicht möglich war. Eine Gleitzeitschuld am
-Austrittstag führt zu einer entsprechenden Gehaltsreduktion.
-
+Vor Auflösung des Arbeitsverhältnisses ist ein positiver oder negativer Gleitzeitsaldo abzutragen. Ein Gleitzeitguthaben verfällt grundsätzlich am Austrittstag.
+Die vorgesetzte Stelle kann ausnahmsweise eine Vergütung bewilligen, wenn eine
+Kompensation aus betrieblichen Gründen nicht möglich war. Eine Gleitzeitschuld
+am Austrittstag führt zu einer entsprechenden Gehaltsreduktion.
 § 15
 Kompensation
+1
 Ein Gleitzeitguthaben wird nach vorheriger Absprache mit der vorgesetzten Stelle
 kompensiert.
-1
 
 3. Flexible Arbeitszeitmodelle
 3.1. Grundsätze
@@ -217,22 +218,21 @@ c)
 Bandbreitenmodell.
 § 17
 Einschränkungen
+1
 Auf Grund betrieblicher Bedürfnisse der einzelnen Organisationseinheiten kann
 das Angebot der flexiblen Arbeitszeitmodelle ganz oder für Einzelfälle eingeschränkt werden.
 2
 Die Beteiligung an den flexiblen Arbeitszeitmodellen ist für die Mitarbeitenden
 freiwillig. Es besteht gegenseitig kein Anspruch auf ein flexibles Arbeitszeitmodell;
 insbesondere besteht kein Anspruch auf eine bestimmte Variante beim Bandbreitenmodell.
-1
-
 § 18
 Arbeitszeitvereinbarung
+1
 Die Wahl des Arbeitszeitmodells und die Ausgestaltung der Arbeitszeit sind zwischen den Mitarbeitenden und der vorgesetzten Stelle schriftlich festzuhalten.
 2
 Die Arbeitszeitvereinbarung gilt in der Regel jeweils für ein Kalenderjahr und ist
 bis Ende November des Vorjahres zu regeln. Sie wird automatisch um ein Kalenderjahr verlängert, wenn von den Beteiligten keine Änderungswünsche angemeldet
 werden.
-1
 
 5
 
@@ -251,12 +251,13 @@ geregelt bzw. vereinbart wird, gelten die §§ 3–15.
 3.2. Jahresarbeitszeitmodelle
 § 20
 Jahres-Sollarbeitszeit
-1
 Die nach Massgabe von § 5 berechnete jährliche Regel-Sollarbeitszeit bildet die
 Grundlage für die Jahresarbeitszeitmodelle.
 2
 Die Jahressollarbeitszeit kann in weniger als zwölf Monaten erbracht werden. Der
 Zeitausgleich kann zusammenhängend bezogen werden.
+1
+
 § 21
 Jahresarbeitszeit mit festgelegten Sollzeiten
 1
@@ -266,22 +267,21 @@ oder mittels Einsatzplänen zu vereinbaren.
 Die vereinbarte Sollarbeitszeit darf höchstens 46 Wochenstunden betragen.
 § 22
 Jahresarbeitszeit ohne festgelegte Sollzeiten
+1
 Bei der Jahresarbeitszeit ohne festgelegte tägliche, wöchentliche oder monatliche
 Sollarbeitszeiten wird die zu leistende Jahres-Sollarbeitszeit vereinbart.
 2
 Die wöchentliche Arbeitszeit darf im Durchschnitt nicht mehr als
 46 Wochenstunden betragen.
-1
-
 § 23
 Abwesenheiten bei der Jahresarbeitszeit
+1
 Bei der Jahresarbeitszeit mit festgelegten Sollarbeitszeiten gilt folgende Abweichung von § 8: Abwesenheiten, die nicht im Voraus bekannt oder geplant sind, werden mit der vereinbarten täglichen Sollarbeitszeit angerechnet. Vorbehalten bleibt
 Absatz 2.
 2
 Abwesenheiten, die zusammenhängend mehr als 30 Kalendertage betragen, werden
 rückwirkend ab dem ersten Tag mit der entsprechenden Regel-Sollarbeitszeit im
 Sinne von § 5 angerechnet.
-1
 
 6
 
@@ -289,13 +289,17 @@ Sinne von § 5 angerechnet.
 3.3. Bandbreitenmodell
 § 24
 Arbeitszeitvarianten beim Bandbreitenmodell
-1
 Auf der Basis der Regel-Sollarbeitszeit gemäss § 5 stehen den Mitarbeitenden die
 folgenden Arbeitszeitvarianten zur Verfügung: *
+
+1
+
 Variante
 
-Jährliche SollarLohn in %
-beitszeit gemäss § 5
+Jährliche Sollarbeitszeit
+gemäss § 5
+
+Lohn in %
 
 Zusätzliche Ferientage
 
@@ -361,8 +365,10 @@ Der Regierungsrat bestimmt, ab welchem Zeitpunkt zusätzlich folgende Variante
 zur Anwendung kommt: *
 Variante
 
-Jährliche SollarLohn in %
-beitszeit gemäss § 5
+Jährliche Sollarbeitszeit
+gemäss § 5
+
+Lohn in %
 
 Zusätzliche Ferientage
 
@@ -370,9 +376,9 @@ VIII
 
 +4%
 
-10
-
 100 %
+
+10
 
 3
 
@@ -383,12 +389,11 @@ Für Mitarbeitende mit einem befristeten Arbeitsverhältnis unter einem Jahr ist
 Bandbreitenmodell nicht möglich. *
 § 25
 Lohn und versicherter Verdienst beim Bandbreitenmodell
+1
 Der Lohn wird auf Grund der vereinbarten Arbeitszeitvariante ausgerichtet.
 2
 Die Berechnung des versicherten Verdienstes im Rahmen der beruflichen Vorsorge
 erfolgt auf der Basis eines Lohnes von 100 % des entsprechenden Pensums. *
-1
-
 § 26
 Abwesenheiten beim Bandbreitenmodell
 1
@@ -409,17 +414,13 @@ Publikation und Inkrafttreten
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am
 1. Januar 2000 in Kraft.
 § 27a * Publikation von Änderungen
+1
 Änderungen, welche eine Verschlechterung der Stellung der Mitarbeiterinnen und
 Mitarbeiter mit sich bringen, sind 4 Monate vor ihrem Inkrafttreten zu publizieren.
-
-1
-
 § 28
 Aufhebung bisherigen Rechts
-Die Arbeitszeitverordnung vom 22. August 1988 1) ist aufgehoben.
-
 1
-
+Die Arbeitszeitverordnung vom 22. August 1988 1) ist aufgehoben.
 § 29
 Übergangsrecht
 Die beim Inkrafttreten dieser Verordnung bestehenden positiven oder negativen
@@ -465,6 +466,7 @@ Beschluss
 27.06.2012
 27.06.2012
 27.06.2012
+10.08.2016
 
 Inkrafttreten
 01.04.2001
@@ -484,6 +486,7 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2017
 
 Element
 § 27a
@@ -503,6 +506,7 @@ Ingress
 § 3 Abs. 3
 § 10 Abs. 4
 § 10 Abs. 5
+§ 14 Abs. 2
 
 Änderung
 eingefügt
@@ -517,6 +521,7 @@ geändert
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -541,6 +546,7 @@ AGS 2012/5-9
 AGS 2012/5-9
 AGS 2012/5-9
 AGS 2012/5-9
+AGS 2016/6-5
 
 9
 
@@ -556,6 +562,7 @@ Ingress
 § 10 Abs. 4
 § 10 Abs. 5
 § 10 Abs. 5
+§ 14 Abs. 2
 § 24 Abs. 1
 § 24 Abs. 2
 § 24 Abs. 3
@@ -577,6 +584,7 @@ Beschluss
 27.06.2012
 20.10.2004
 27.06.2012
+10.08.2016
 21.09.2005
 21.09.2005
 21.09.2005
@@ -596,6 +604,7 @@ Inkrafttreten
 01.01.2013
 01.11.2004
 01.01.2013
+01.01.2017
 01.11.2005
 01.11.2005
 01.11.2005
@@ -618,6 +627,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 aufgehoben
@@ -634,6 +644,7 @@ AGS 2004 S. 115
 AGS 2012/5-9
 AGS 2004 S. 289
 AGS 2012/5-9
+AGS 2016/6-5
 AGS 2005 S. 478
 AGS 2005 S. 478
 AGS 2005 S. 478
