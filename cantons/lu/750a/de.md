@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "750a"
 title: "Gebäudeversicherungsverordnung"
 lang: "de"
-version: "2015-06-01"
-source: "https://www.lexfind.ch/tolv/59775/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/59776/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11312"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 750a
 Gebäudeversicherungsverordnung
 (GVV)
-vom 10. September 1976 (Stand 1. Juni 2015)
+vom 10. September 1976 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf das Gebäudeversicherungsgesetz (GVG) vom 29. Juni 1976 1,
@@ -119,8 +119,7 @@ Nr. 750a
 5
 
 Ein vollständiger oder teilweiser Abbruch eines Gebäudes ist der Gebäudeversicherung
-vom Eigentümer zu melden. Die Gebäudeversicherung kann von der Gemeinde eine
-Bestätigung der Abbruchmeldung verlangen. *
+vom Eigentümer zu melden. Die Gebäudeversicherung kann von der Gemeinde eine Bestätigung der Abbruchmeldung verlangen. *
 
 § 6
 
@@ -250,7 +249,7 @@ Als massiv gelten Gebäude, deren Umfassungswände, Bedachung und Decken als
 Ganzes zu 80 % aus nichtbrennbaren Bauelementen bestehen. Alle andern Gebäude gelten als nichtmassiv.
 3
 
-Die Prämie beträgt für massive Gebäude 0,59 ‰ des Versicherungswertes, für nichtmassive 0,72 ‰. *
+Die Prämie beträgt für massive Gebäude 0,55 ‰ des Versicherungswertes, für nichtmassive 0,68 ‰. *
 4
 
 Wenn die finanzielle Lage der Gebäudeversicherung und das Jahresergebnis es erlauben, kann die Verwaltungskommission Prämienrückerstattungen anordnen. *
@@ -476,6 +475,7 @@ Erlass
 § 5 Abs. 5
 § 17
 § 17 Abs. 3
+§ 17 Abs. 3
 § 17 Abs. 4
 
 Beschlussdatum
@@ -487,6 +487,7 @@ Beschlussdatum
 11.12.2007
 21.09.2010
 21.09.2010
+06.09.2016
 21.09.2010
 
 Inkrafttreten
@@ -498,6 +499,7 @@ Inkrafttreten
 01.01.2008
 01.01.2011
 01.01.2011
+01.01.2017
 01.01.2011
 
 Änderung
@@ -508,6 +510,7 @@ geändert
 geändert
 geändert
 Titel geändert
+geändert
 geändert
 eingefügt
 
@@ -520,6 +523,7 @@ G 2010 358
 G 2007 445
 G 2010 228
 G 2010 228
+G 2016-41
 G 2010 228
 
 10
@@ -537,6 +541,7 @@ Beschlussdatum
 14.12.2010
 14.12.2010
 19.05.2015
+06.09.2016
 
 Inkrafttreten
 01.01.1977
@@ -548,6 +553,7 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.06.2015
+01.01.2017
 
 Element
 Erlass
@@ -559,6 +565,7 @@ Erlass
 § 1 Abs. 3
 § 1 Abs. 4
 § 1 Abs. 2
+§ 17 Abs. 3
 
 Änderung
 Erstfassung
@@ -567,6 +574,7 @@ geändert
 Titel geändert
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -581,3 +589,4 @@ G 2010 228
 G 2010 358
 G 2010 358
 G 2015 189
+G 2016-41
