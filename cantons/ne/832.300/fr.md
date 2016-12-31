@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "832.300"
 title: "Règlement provisoire d'exécution de la loi sur le financement des établissements médico - sociaux"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/64426/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/64429/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12348"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ décembre
 Règlement
 provisoire d'exécution de la loi sur le financement des
 établissements médico-sociaux
+
+Etat au
+er
+1 janvier 2017
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le financement des établissements médico-sociaux (LFinEMS), du
@@ -123,7 +127,7 @@ des indemnités versées.
 Il adresse une décision motivée à l'EMS.
 
 Section 2 : Catalogue des prestations
-PRESTATIONS INDIVIDUELLES
+Prestations individuelles
 1. Prestations
 Art. 9
 socio-hôtelières
@@ -172,11 +176,33 @@ critères définis par les associations d'EMS.
 Le Conseil d'Etat fixe chaque année, par voie d'arrêté, le montant journalier
 du supplément pour chambre individuelle.
 c) Prestation
-Art. 12 Tant que le Conseil d'Etat n'a pas fait usage des compétences qui lui
-journalière loyer sont conférées dans le cadre du chapitre 5 de la LFinEMS, la prestation
+Art. 123)
+journalière loyer
 
+1
+
+Tant que le Conseil d'Etat n'a pas fait usage des compétences qui
+lui sont conférées dans le cadre du chapitre 5 de la LFinEMS, la prestation
 journalière loyer se calcule en principe en fonction des informations
 comptables les plus récentes de chaque EMS.
+2
+
+Dans le cadre de la phase de préparation de l'établissement du tarif journalier,
+le département édicte des directives.
+3
+
+Le département peut constituer une commission chargée de l’évaluation des
+infrastructures. Il en définit la composition, les tâches et les règles de
+fonctionnement.
+4
+
+Le département fixe une procédure pour l’évaluation des infrastructures.
+
+5
+
+Le département est l’autorité compétente pour prendre une décision finale en
+matière de tarif pour la rémunération de la prestation journalière loyer, basé
+sur l’évaluation des infrastructures.
 d) CCT santé 21
 
 Art. 13 1L'application des conventions collectives de travail du secteur de la
@@ -202,6 +228,15 @@ bénéficiant d'une reconnaissance LAMal au sens de l'article 8, alinéa 1
 LFinEMS et selon les dispositions prévues dans le Règlement d'introduction de
 la loi fédérale sur le nouveaux régime de financement des soins, du 19
 décembre 2012.
+3)
+
+er
+
+Teneur selon A du 21 décembre 2016 (FO 2016 N° 51) avec effet au 1 janvier 2017
+
+3
+
+832.300
 2
 
 La part à charge du résidant s'ajoute au prix de pension journalier facturable
@@ -217,10 +252,7 @@ peuvent être facturées à l'acte aux résidants.
 La taxe d'entrée couvre tous les frais liés à l'admission d'un résidant et ne
 peut être perçue qu'une seule fois par séjour et par EMS.
 
-3
-
-832.300
-PRESTATIONS D'INTÉRÊT PUBLIC
+Prestations d'intérêt public
 Liste
 
 Art. 17 Sont considérées comme des prestations d'intérêt public notamment :
@@ -277,6 +309,10 @@ b) les membres de la direction;
 c) les personnes ayant investi dans l'EMS;
 d) les membres de l'autorité supérieure de l'institution, tels que les membres
 du conseil d'administration ou du conseil de fondation;
+
+4
+
+832.300
 2
 
 Ils doivent être intégralement détaillés dans le rapport de contrôle des
@@ -291,10 +327,6 @@ applicables dans l'EMS.
 Le salaire du directeur ou de la directrice de l'établissement est reconnu à
 hauteur du salaire maximum que recevrait le directeur ou la directrice d'un
 établissement de même taille affilié à la CCT Santé 21.
-
-4
-
-832.300
 3
 
 En cas de gestion de l'établissement par un couple, pour autant que le
@@ -352,6 +384,10 @@ l'AVS/AI.
 Les EMS au bénéfice d'un contrat de prestations annoncent à la caisse les
 prix de pension facturables de chaque résidant, déterminés dans le contrat de
 prestations.
+
+5
+
+832.300
 Obligation des
 résidants
 
@@ -368,9 +404,6 @@ résidant.
 Elle établit à l'intention du service une liste mensuelle des aides individuelles
 à verser à chaque EMS.
 
-5
-
-832.300
 CHAPITRE 3
 Dispositions finales
 Dispositions
@@ -379,7 +412,7 @@ transitoires
 Art. 29 Conformément à l'article 33 LFinEMS, le département est chargé de
 tenir compte dans les contrats de prestations des situations particulières des
 EMS et de prévoir dans chaque cas justifié une phase de convergence entre
-les anciens tarifs applicables et ceux valables dès le 1 er janvier 2013.
+les anciens tarifs applicables et ceux valables dès le 1er janvier 2013.
 
 Entrée en vigueur
 
@@ -388,7 +421,7 @@ Art. 30
 
 1
 
-Le présent règlement entre en vigueur le 1 er janvier 2013.
+Le présent règlement entre en vigueur le 1er janvier 2013.
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
