@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "320.1"
 title: "Gesetz über die Spitalplanung und -finanzierung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/84208/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/185314/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17049"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Gesetz
 über die Spitalplanung und -finanzierung
-vom 31. Januar 2012 (Stand 1. Januar 2012)
+vom 31. Januar 2012 (Stand 1. Januar 2017)
 
 Der Kantonsrat des Kantons St.Gallen
 hat von der Botschaft der Regierung vom 24. Mai 20111 Kenntnis genommen und
@@ -45,9 +45,8 @@ Art. 2
 Begriffe
 
 In diesem Erlass bedeuten:
-a) Spital: Gesamtheit der Institutionen, einschliesslich Geburtshäuser, oder deren
-Abteilungen, die der stationären Behandlung akuter Krankheiten oder der stationären Durchführung von Massnahmen der medizinischen Rehabilitation
-dienen;
+a) Spital: Gesamtheit der Institutionen, einschliesslich Geburtshäuser, oder deren Abteilungen, die der stationären Behandlung akuter Krankheiten oder der
+stationären Durchführung von Massnahmen der medizinischen Rehabilitation dienen;
 1
 
 1
@@ -80,7 +79,10 @@ Der Kantonsrat:
 a) übt die Oberaufsicht über die stationäre Gesundheitsversorgung aus;
 b) beschliesst im Rahmen des Voranschlags Kantonsbeiträge für die stationäre
 Gesundheitsversorgung sowie für gemeinwirtschaftliche Leistungen;
-c) beschliesst zusätzliche kantonale Beiträge zur Sicherstellung versorgungspolitisch notwendiger Leistungen.
+c)* beschliesst zusätzliche kantonale Beiträge zur Sicherstellung versorgungspolitisch notwendiger Leistungen;
+d)* nimmt den Wirksamkeitsbericht Spitalplanung zur Kenntnis;
+e)* legt auf Grundlage des Wirksamkeitsberichts Spitalplanung die Grundsätze
+und Ziele der Spitalplanung für die nachfolgende Amtsdauer fest.
 1
 
 Art. 4
@@ -93,16 +95,11 @@ b) erlässt und überprüft periodisch Spitalplanung und Spitalliste;
 c) erteilt Leistungsaufträge und legt damit verbundene Auflagen und Bedingungen fest;
 d) genehmigt die Tarifverträge nach dem Bundesgesetz über die Krankenversicherung vom 18. März 1994;4
 e) setzt die Tarife fest, wenn keine Einigung zwischen den Tarifpartnern zustande kommt;
-f) kann nach Art. 51 und 54 des Bundesgesetzes über die Krankenversicherung
-vom 18. März 19945 ein Globalbudget für die Finanzierung der Spitäler aufstellen.
-1
-
-Art. 5
-
-Zuständiges Departement
-
-Das zuständige Departement erfüllt die Aufgaben der Spitalplanung und der
-Spitalfinanzierung, die nicht einem anderen Organ zugewiesen sind.
+f)* kann nach Art. 51 und 54 des Bundesgesetzes über die Krankenversicherung
+vom 18. März 19945 ein Globalbudget für die Finanzierung der Spitäler aufstellen;
+g)* erstellt einmal je Amtsdauer einen Wirksamkeitsbericht Spitalplanung. Dieser
+enthält insbesondere den aktuellen Stand der stationären Spitalversorgung
+und die Überprüfung der Zielerreichung der vorangegangenen Amtsdauer.
 1
 
 4
@@ -114,6 +111,14 @@ SR 832.10.
 SR 832.10.
 
 320.1
+Art. 5
+
+Zuständiges Departement
+
+Das zuständige Departement erfüllt die Aufgaben der Spitalplanung und der
+Spitalfinanzierung, die nicht einem anderen Organ zugewiesen sind.
+1
+
 Dem zuständigen Departement obliegen insbesondere:
 a) Erstellung und periodische Überprüfung der Spitalplanung sowie der Spitalliste zuhanden der Regierung;
 b) Durchführung des Evaluationsverfahrens zur Vergabe der Leistungsaufträge
@@ -152,11 +157,6 @@ und Pflege von Kranken einschliesslich medizinische Prävention, Rehabilitation
 und Palliation.
 1
 
-Grundlagen der Spitalplanung bilden:
-a) die Ziele und der aktuelle Stand der stationären Spitalversorgung;
-b) der zukünftige Bedarf und die voraussichtlichen Angebote im Bereich der stationären Spitalversorgung.
-2
-
 6
 
 SR 832.10.
@@ -164,6 +164,12 @@ SR 832.10.
 3
 
 320.1
+Grundlagen der Spitalplanung bilden:
+a)* der aktuelle Stand der stationären Spitalversorgung;
+b)* der zukünftige Bedarf und die voraussichtlichen Angebote im Bereich der stationären Spitalversorgung;
+c)* der Kantonsratsbeschluss über die Grundsätze und Ziele der Spitalplanung.
+2
+
 Art. 8
 1
 
@@ -181,7 +187,8 @@ Veröffentlichung im Amtsblatt
 
 Die Spitalliste wird im Amtsblatt veröffentlicht.
 
-Die Publikation kann auf die Verteilung der Leistungsgruppen auf die Spitäler beschränkt werden.
+Die Publikation kann auf die Verteilung der Leistungsgruppen auf die Spitäler
+beschränkt werden.
 2
 
 Art. 10
@@ -215,13 +222,16 @@ a) die Planungsziele nach Art. 6 dieses Erlasses am besten erfüllen;
 b) sich im Rahmen ihres Leistungsauftrags und ihrer Kapazitäten verpflichten,
 Patientinnen und Patienten mit Wohnsitz im Kanton sowie ausserkantonale
 Patientinnen und Patienten, soweit eine Vereinbarung vorliegt, aufzunehmen;
-c) für die vereinbarten Leistungen über eine ausreichende Zahl von entsprechend qualifizierten Mitarbeiterinnen und Mitarbeitern verfügen, deren
-Arbeitsbedingungen angemessen sind.
 2
 
 4
 
 320.1
+c)
+
+für die vereinbarten Leistungen über eine ausreichende Zahl von entsprechend qualifizierten Mitarbeiterinnen und Mitarbeitern verfügen, deren
+Arbeitsbedingungen angemessen sind.
+
 Art. 12
 
 c) Auflagen und Bedingungen
@@ -273,12 +283,12 @@ Bei Nichterfüllung oder Verletzung des Leistungsauftrags können als Sanktionen
 angeordnet werden:
 a) durch das zuständige Departement eine Verwarnung oder eine Geldleistung
 bis Fr. 200 000.–;
-b) durch die Regierung ein teilweiser oder vollständiger Entzug des Leistungsauftrags.
 1
 
 5
 
 320.1
+b) durch die Regierung ein teilweiser oder vollständiger Entzug des Leistungsauftrags.
 Art. 16
 
 Zusätzliche Leistungen
@@ -317,7 +327,8 @@ Art. 19
 
 b) Bearbeitung
 
-Betriebsbezogene Daten können in nicht anonymisierter Form veröffentlicht werden. Das Geschäftsgeheimnis des Spitals wird gewahrt.
+Betriebsbezogene Daten können in nicht anonymisierter Form veröffentlicht
+werden. Das Geschäftsgeheimnis des Spitals wird gewahrt.
 1
 
 Patientenbezogene Daten werden nach der Erhebung anonymisiert, soweit sie
@@ -344,8 +355,9 @@ Art. 21
 
 Finanzierungsanteil des Kantons7
 
-Der Anteil des Kantons an den Abgeltungen der stationären Leistungen nach Art.
-49 a des Bundesgesetzes über die Krankenversicherung vom 18. März 1994 8 beträgt 55 Prozent.
+Der Anteil des Kantons an den Abgeltungen der stationären Leistungen nach
+Art. 49 a des Bundesgesetzes über die Krankenversicherung vom 18. März 1994 8
+beträgt 55 Prozent.
 1
 
 Art. 22
@@ -420,11 +432,7 @@ Die Regierung kann den Spitälern mit Standort im Kanton St.Gallen für die Erf�
 
 2
 
-8
-
 Darlehen werden gesichert, verzinst und amortisiert.
-
-320.1
 
 V. Schlussbestimmungen
 Art. 26
@@ -455,11 +463,30 @@ Art. 32
 
 17
 
+11
+12
+13
+14
+15
+16
+17
+
+8
+
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+
+(5.)
+
+320.1
 Art. 33
 
 Aufhebung bisherigen Rechts
-
-(5.)
 
 Es werden aufgehoben:
 a) der Kantonsratsbeschluss über die Finanzierung der Geriatrischen Klinik des
@@ -478,24 +505,18 @@ Art. 21 dieses Erlasses wird ab 1. Januar 2017, die übrigen Bestimmungen werden
 ab 1. Januar 2012 angewendet.
 1
 
-11
-12
-13
-14
-15
-16
-17
+Art. 35*
+
+Übergangsbestimmung des Nachtrags vom 28. Juni 2016
+
+Der erste Wirksamkeitsbericht Spitalplanung nach Art. 4 Bst. b dieses Erlasses
+beschränkt sich auf den Bereich Akutsomatik.
+1
+
 18
 19
 20
 
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
 nGS 43–60 (sGS 323.962).
 nGS 11–35 (sGS 325.916).
 nGS 27–11 (sGS 325.917).
@@ -507,29 +528,123 @@ nGS 27–11 (sGS 325.917).
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 3, Abs. 1, c)
+Art. 3, Abs. 1, d)
+Art. 3, Abs. 1, e)
+Art. 4, Abs. 1, f)
+Art. 4, Abs. 1, g)
+Art. 7, Abs. 2, a)
+Art. 7, Abs. 2, b)
+Art. 7, Abs. 2, c)
+Art. 35
 
 Änderungstyp
 Grunderlass
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
 
 nGS-Fundstelle
 47–44
+2016-091
+2016-091
+2016-091
+2016-091
+2016-091
+2016-091
+2016-091
+2016-091
+2016-091
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 31.01.2012
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+
+Vollzugsbeginn
 01.01.2012
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+Änderungstyp
+Grunderlass
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+
+nGS-Fundstelle
+47–44
+2016-091
+2016-091
+2016-091
+2016-091
+2016-091
+2016-091
+2016-091
+2016-091
+2016-091
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 31.01.2012
-01.01.2012
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
+28.06.2016
 
 10
 
+Vollzugsbeginn
+01.01.2012
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
 Bestimmung
 Erlass
-
-Änderungstyp
-Grunderlass
-
-nGS-Fundstelle
-47–44
+Art. 3, Abs. 1, c)
+Art. 3, Abs. 1, d)
+Art. 3, Abs. 1, e)
+Art. 4, Abs. 1, f)
+Art. 4, Abs. 1, g)
+Art. 7, Abs. 2, a)
+Art. 7, Abs. 2, b)
+Art. 7, Abs. 2, c)
+Art. 35
