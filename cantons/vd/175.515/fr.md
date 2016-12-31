@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "175.515"
 title: "DÉCRET fixant pour les années 2011 à 2018 les modalités d'application de la loi sur les péréquations intercommunales"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/97360/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/97366/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19133"
 format: "pdf"
 ---
 
-Adopté le 15.06.2010, entrée en vigueur le 01.01.2011 - Etat au 01.01.2014 (en vigueur)
+Adopté le 15.06.2010, entrée en vigueur le 01.01.2011 - Etat au 01.01.2017 (en vigueur)
 
 DÉCRET
 fixant pour les années 2011 à 2018 les modalités d'application de la loi sur les
@@ -128,10 +128,27 @@ Art. 11
 
 Le Conseil d'Etat est chargé de l'exécution du présent décret. Il en publiera le texte conformément à l'article 84, alinéa 1,
 lettre a) de la Constitution cantonale et le mettra en vigueur, par voie d'arrêté, conformément à l'article 10 ci-dessus.
+Art. 12
+Dispositions transitoires du décret du 13 septembre 20162
+1
+Le présent décret entre en vigueur le 1er janvier 2019, excepté la suppression du recours au point d'impôt écrêté
+(modifications des articles 3 et 4), ainsi que le rehaussement du plafond prévu à l'article 7, alinéa 1, modifications qui
+entrent en vigueur au 1er janvier 2017, avec les mesures transitoires énoncées aux alinéas suivants.
+2
+A titre de mesure transitoire et jusqu'au 31 décembre 2018, l'utilisation de la valeur du point d'impôt écrêté calculée
+conformément à l'article 5 de la loi sur les péréquations intercommunales (LPIC) dans sa teneur au 31 décembre 2016 est
+maintenue dans le cadre de l'application des articles 3 et 4 DLPIC, avec les adaptations suivantes :
+a. jusqu'au 31 décembre 2017, la déduction sur le rendement communal calculé conformément à l'article 2 LPIC
+s'effectue à raison de 65% du prélèvement progressif ;
+b. jusqu'au 31 décembre 2018, la déduction sur le rendement communal calculé conformément à l'article 2 LPIC
+s'effectue à raison de 50% du prélèvement progressif.
+3
+De même, le plafond prévu à l'article 4, alinéa 2 demeure fixé à 4 points d'impôts et celui prévu à l'article 7, alinéa 1 est
+fixé à 6,5 points d'impôt jusqu'au 31 décembre 2018.
 Entrée en vigueur : 01.01.2011
 
 en vigueur
-Etat au 01.01.2014
+Etat au 01.01.2017
 
 Tableau des modifications ( DLPIC )
 
@@ -182,9 +199,7 @@ Alinéa(s)
 
 175.515-02
 
-le 13.09.2016
-
-(RA/FAO 27.09.2016)
+modif. diff. le 13.09.2016 (RA/FAO 27.09.2016)
 
 Actes liés
 
@@ -216,12 +231,12 @@ ev le 01.01.2019
 (RA/FAO 13.12.2016)
 Actes liés
 
+Certaines dispositions incluses dans la présente modiﬁcation font l'objet d'une disposition transitoire (art. 12) qui prévoit leur entrée en vigueur
+échelonnée dès le 1er janvier 2017.
 Art.
 Titre
 
 Alinéa(s)
-
-En vigueur le
 
 1
 
@@ -247,22 +262,13 @@ Modification
 
 historique
 
+4
+
+1,2
+
 Modification
 
 historique
-
-4
-
-Etat
-Introduction
-
-Ancien titre : Décret fixant
-historique
-pour les
-années 2011 à 2018 les
-modalités d'application de la
-loi sur les péréquations
-intercommunales
 
 7
 
@@ -294,7 +300,20 @@ historique
 
 12
 
+En vigueur le
+
 01.01.2017
+
+Etat
+Introduction
+
+Ancien titre : Décret fixant
+historique
+pour les
+années 2011 à 2018 les
+modalités d'application de la
+loi sur les péréquations
+intercommunales
 
 Tableau des commentaires (DLPIC)
 
