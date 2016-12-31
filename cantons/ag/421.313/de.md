@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.313"
 title: "Verordnung über die Volksschule"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/6274/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/6279/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1651"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Volksschule
-Vom 27. Juni 2012 (Stand 1. August 2016)
+Vom 27. Juni 2012 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 4 Abs. 4, 7 Abs. 5, 13 Abs. 2 und 3, 16 Abs. 3, 38 Abs. 3, 38e
@@ -24,21 +24,23 @@ beschliesst:
 1. Allgemeine Bestimmungen
 § 1
 Meldung
-1
 Die für die Einwohnerkontrolle zuständige Behörde meldet bis Ende Januar den
-Schulleitungen die Personalien der Kinder, die im laufenden Jahr schulpflichtig wer den, sowie laufend die Zu- und Wegzüge von schulpflichtigen Kindern und deren
-Personalien.
+Schulleitungen die Personalien der Kinder, die im laufenden Jahr schulpflichtig
+werden, sowie laufend die Zu- und Wegzüge von schulpflichtigen Kindern und deren Personalien.
 2
 Die Eltern sind verpflichtet, ihre schulpflichtigen Kinder am Wohn- beziehungsweise Aufenthaltsort bei der Schulpflege einschreiben zu lassen.
 3
 Eintritte in eine Privatschule und Austritte sowie Aufnahme und Beendigung einer
 privaten Schulung vor Beendigung der Schulpflicht sind der Schulpflege mindestens
 14 Tage im Voraus zu melden.
+1
+
 § 2
 Hinausschieben der Schulpflicht
-1
 Spätere Eintritte in den Kindergarten sind in der Regel auf den Beginn eines neuen
 Schuljahrs zu legen.
+
+1
 
 1)
 
@@ -52,14 +54,15 @@ AGS 2013/2-1
 421.313
 § 3
 Schulortswechsel
-1
-Bei einem Schulortswechsel sind der Schulleitung des neuen Schulorts die Unterlagen der Schülerin beziehungsweise des Schülers zuzustellen, für welche die Schulen
-zur Führung und Aufbewahrung verpflichtet sind.
+Bei einem Schulortswechsel sind der Schulleitung des neuen Schulorts die Unterlagen der Schülerin beziehungsweise des Schülers zuzustellen, für welche die Schulen zur Führung und Aufbewahrung verpflichtet sind.
 2
-Mit dem Aufnahmeentscheid der Schulpflege am neuen Schulort gehen alle Lauf bahnentscheidkompetenzen auf diese über. Vorbehalten bleiben die besonderen Regelungen der Sonderschulgesetzgebung.
+Mit dem Aufnahmeentscheid der Schulpflege am neuen Schulort gehen alle Laufbahnentscheidkompetenzen auf diese über. Vorbehalten bleiben die besonderen
+Regelungen der Sonderschulgesetzgebung.
 3
 Schülerinnen und Schüler dürfen nach disziplinarischen Umteilungen nur dann
 wieder ihrer angestammten Schule zugeteilt werden, wenn die beteiligten Schulpflegen dazu vorgängig eine schriftliche Vereinbarung abgeschlossen haben.
+1
+
 § 4
 Lehrpläne und Lehrmittel *
 1
@@ -72,7 +75,7 @@ b) * …
 § 5
 Schülerinnen- und Schülerausweis
 1
-Die Schulleitung stellt den Schülerinnen und Schülern nach Bedarf den vom öf fentlichen Verkehr anerkannten Schülerinnen- und Schülerausweis aus.
+Die Schulleitung stellt den Schülerinnen und Schülern nach Bedarf den vom öffentlichen Verkehr anerkannten Schülerinnen- und Schülerausweis aus.
 
 2. Öffentliche Schulen
 2.1. Organisatorische Bestimmungen
@@ -85,8 +88,7 @@ um 18.00 Uhr, beim freiwilligen Schulsport ausnahmsweise spätestens um
 des öffentlichen Verkehrs eine Abweichung von diesen Zeiten um bis zu 20 Minuten
 beschliessen.
 2
-Lektionen dauern 45 Minuten. Sie können zu Unterrichtseinheiten zusammengelegt
-oder in kürzere Sequenzen aufgeteilt werden.
+Lektionen dauern 45 Minuten. Sie können zu Unterrichtseinheiten zusammengelegt oder in kürzere Sequenzen aufgeteilt werden.
 3
 Die Schulleitung legt Lektionen, Pausen und Mittagspausen innerhalb dieser Unterrichtszeiten so fest, dass dem Bildungsauftrag und den Bedürfnissen der Schülerinnen, Schüler, Eltern und Lehrpersonen angemessen Rechnung getragen wird.
 4
@@ -97,13 +99,15 @@ der freiwillige Schulsport.
 421.313
 § 7
 Schulanlässe
-1
-Schulreisen und Lagerwochen, Jugendfeste, Sport- und Exkursionstage, Projektwochen und weitere Schulanlässe gelten als Schultage. Ihre Durchführung ist von der
-Schulpflege oder Schulleitung zu bewilligen und gegenüber den Schülerinnen, Schülern und Eltern rechtzeitig zu kommunizieren.
+Schulreisen und Lagerwochen, Jugendfeste, Sport- und Exkursionstage, Projektwochen und weitere Schulanlässe gelten als Schultage. Ihre Durchführung ist von
+der Schulpflege oder Schulleitung zu bewilligen und gegenüber den Schülerinnen,
+Schülern und Eltern rechtzeitig zu kommunizieren.
 2
 Schulanlässe können an Samstagen durchgeführt werden, insbesondere wenn die
 Eltern oder die Öffentlichkeit mit einbezogen werden oder zur Durchführung von
 Projektwochen und Klassenlagern.
+1
+
 § 8
 Schulferien
 1
@@ -116,16 +120,17 @@ Die gemäss Bundesgesetzgebung und kantonaler Ausführungsgesetzgebung zum
 Arbeitsgesetz festgelegten Feiertage sind am betreffenden Schulort schulfrei.
 2
 Darüber hinaus können die Schulpflegen maximal drei einzelne Tage pro Schuljahr
-an lokalen Feiertagen, zum Semesterwechsel oder an Brückentagen für schulfrei erklären. Die Tage dürfen entsprechend auf Halbtage aufgeteilt werden.
+an lokalen Feiertagen, zum Semesterwechsel oder an Brückentagen für schulfrei
+erklären. Die Tage dürfen entsprechend auf Halbtage aufgeteilt werden.
 3
 Die Schulpflege kann überdies für die schulinterne Weiterbildung im Rahmen der
-Vorgaben durch das BKS bis zu zwei Tage pro Schuljahr als schulfrei erklären, so weit der Zweck der Weiterbildung die Teilnahme eines Grossteils der Lehrpersonen
-erfordert und die Stellvertretung nicht gewährleistet ist. Den Eltern sind die betreffenden Daten bis spätestens zu Beginn des Schulhalbjahrs mitzuteilen.
+Vorgaben durch das BKS bis zu zwei Tage pro Schuljahr als schulfrei erklären,
+soweit der Zweck der Weiterbildung die Teilnahme eines Grossteils der Lehrpersonen erfordert und die Stellvertretung nicht gewährleistet ist. Den Eltern sind die
+betreffenden Daten bis spätestens zu Beginn des Schulhalbjahrs mitzuteilen.
 
 2.2. Schülerinnen und Schüler
 § 10
 Anhörung und Mitsprache
-1
 Schülerinnen und Schüler haben das Recht, in schulischen Sachfragen, vor schulischen Entscheidungen, die sie persönlich betreffen, sowie in persönlichen Anliegen
 und Problemen angehört zu werden. Sie werden auf ihr Recht aufmerksam gemacht
 und eingeladen, ihre Meinung frei zu äussern.
@@ -133,6 +138,8 @@ und eingeladen, ihre Meinung frei zu äussern.
 Sie erhalten die Möglichkeit, gegenüber den zuständigen Personen, Behörden und
 Instanzen stufengerechte und konstruktive Rückmeldungen zum Schulbetrieb abzugeben und an den Evaluationen über die Qualität ihrer Schulen teilzunehmen. Die
 entsprechenden Beiträge sind angemessen zu berücksichtigen.
+1
+
 § 11
 Schulbesuch
 1
@@ -166,41 +173,49 @@ mitzubringen.
 Die Schulpflege kann eine Schulordnung erlassen, die weitere allgemeine Weisungen zum Verhalten im Schulhaus, auf dem Schulareal und bei schulischen Anlässen
 auch ausserhalb der Schule enthält.
 § 13
-Dispensationen, Grundsatz
+Urlaub *
 1
-Die Schulpflege dispensiert Schülerinnen und Schüler aus wichtigen Gründen vom
-Unterrichtsbesuch. Sie berücksichtigt dabei die persönlichen, familiären und schulischen Bedürfnisse.
+Die Schulpflege beurlaubt auf entsprechendes Gesuch hin Schülerinnen und Schüler vom Unterrichtsbesuch. Sie berücksichtigt dabei einerseits den Grundsatz der
+Schulpflicht und den ordnungsgemässen Schulbetrieb, andererseits die persönlichen,
+familiären und schulischen Bedürfnisse der Gesuchstellenden. *
 2
-Dispensationsgründe sind
-a)
-ansteckende Krankheiten im persönlichen Umfeld der Schülerinnen und Schüler oder Lausbefall,
+Urlaubsgründe sind im Wesentlichen *
+a) * …
 b)
 besondere Anlässe im persönlichen Umfeld der Schülerinnen und Schüler,
 c)
 hohe religiöse Feiertage oder entsprechende besondere Anlässe,
 d)
 Vorbereitung und aktive Teilnahme an bedeutenden wissenschaftlichen, kulturellen und sportlichen Anlässen,
-e)
-aussergewöhnlicher Förderbedarf von besonderen Begabungen, ohne länger
-dauernde gänzliche Abwahl eines Pflichtfachs,
+e) * aussergewöhnlicher Förderbedarf von besonderen Begabungen,
 f)
 Schnupperlehren und ähnliche Anlässe für die Berufsvorbereitung.
 3
-Die Schulpflege kann die Dispensationskompetenz an die Schulleitung oder Lehrperson delegieren. Bei Uneinigkeit im Einzelfall fällt die Schulpflege einen formellen Entscheid.
+Die Schulpflege kann die Urlaubskompetenz an die Schulleitung oder Lehrperson
+delegieren. Bei Uneinigkeit im Einzelfall fällt die Schulpflege einen formellen Entscheid. *
 4
-Die Modalitäten von Dispensationen, namentlich die Aufarbeitung des versäumten
-Lernstoffs oder die anderweitige Erreichung des Lernziels, sind schriftlich zu vereinbaren.
-
+Auf Gesuche, mit denen ein Urlaub von mehr als 30 Unterrichtstagen beantragt
+wird, darf nur eingetreten werden, wenn die gesetzlichen Voraussetzungen der privaten Schulung vollumfänglich nachgewiesen sind. *
+§ 14
+Dispensation *
+1
+Die Schulpflege kann Schülerinnen und Schüler dauerhaft von einzelnen Lektionen
+dispensieren, wenn deren überdurchschnittliche Sachkompetenz im betreffenden
+Fach anderweitig ausgewiesen ist oder andere wichtige Gründe vorliegen. *
 4
 
 421.313
-§ 14
-Dispensationen, Spezialfälle
-1
-Über eine Dispensation einzelner Schülerinnen und Schüler ausserhalb der in § 13
-Abs. 2 festgelegten Gründe, namentlich bei länger dauernder gänzlicher Abwahl eines Pflichtfachs, entscheidet das BKS.
 2
-Die Schulpflege kann auf Gesuch der Eltern deren Kind während des ersten Kindergartenjahrs für maximal einen Unterrichtshalbtag pro Woche dispensieren.
+
+Sie kann auf Gesuch der Eltern deren Kind während des ersten Kindergartenjahrs
+für maximal einen Unterrichtshalbtag pro Woche dispensieren. *
+3
+Sie dispensiert Schülerinnen und Schüler, wenn polizeiliche beziehungsweise gesundheitspolizeiliche Gründe es erfordern und Gefahr in Verzug ist. Dispensationen
+aus disziplinarischen Gründen gemäss Schulgesetz bleiben vorbehalten. *
+§ 14a * Modalitäten bei Urlaub und Dispensation
+1
+Die Modalitäten bei Urlaub und Dispensation, namentlich die Aufarbeitung des
+versäumten Lernstoffs oder die anderweitige Erreichung des Lernziels, sind schriftlich zu vereinbaren.
 § 15
 Absenzen
 1
@@ -226,9 +241,17 @@ bei besonderen Schulanlässen oder an Prüfungstagen keine freien Schulhalbtage 
 Die Eltern teilen den Bezug mindestens zwei Schultage davor der Schulleitung mit.
 § 17
 Schulausschluss
+Die Schulpflege hat dem Departement Bildung, Kultur und Sport im Zeitpunkt
+eines geplanten Schulausschlusses Meldung zu erstatten und demselben die Akten
+über die Schülerin beziehungsweise den Schüler zur Einsichtnahme zur Verfügung
+zu stellen. *
 1
-Die Schulpflege hat dem Inspektorat im Zeitpunkt eines geplanten Schulausschlusses Meldung zu erstatten und demselben die Akten über die Schülerin beziehungsweise den Schüler zur Einsichtnahme zur Verfügung zu stellen.
+
+5
+
+421.313
 2
+
 Der Entscheid über den Schulausschluss muss zusätzlich zu den sich aus der Verwaltungsverfahrensgesetzgebung ergebenden Vorgaben folgende Angaben enthalten:
 a)
 Vorkommnisse,
@@ -238,16 +261,13 @@ c)
 Art der Beschäftigung während des Schulausschlusses,
 d)
 Regelung hinsichtlich des Lernens.
-
-5
-
-421.313
 § 18
 Statistische Erhebungen
 1
 Statistik Aargau kann im Rahmen der als Individualerhebung konzipierten Schulstatistik sowie darüber hinaus im Auftrag des BKS Befragungen in den Schulen
 durchführen, namentlich bei jährlichen Schulabgängerbefragungen mit dem Zweck,
-zeitgerecht über die nötigen Grundlagen für die Beantwortung wichtiger bildungspolitischer Fragen im Übergang von der Sekundarstufe I in die Sekundarstufe II zu verfügen.
+zeitgerecht über die nötigen Grundlagen für die Beantwortung wichtiger bildungspolitischer Fragen im Übergang von der Sekundarstufe I in die Sekundarstufe II zu
+verfügen.
 2
 Die Schulen sind verpflichtet, Statistik Aargau die verlangten Angaben zu machen.
 3
@@ -274,15 +294,17 @@ Klassenlehrpersonen und Fachlehrpersonen haben sich über Umfang und Verteilung 
 2.4. Eltern
 § 21
 Orientierung und Information
-1
 Die Schulleitung orientiert die Eltern rechtzeitig über die Schulorganisation, insbesondere über die Zuteilung zu einer Schule und Abteilung sowie über den Stundenplan, das Verhalten in der Schule sowie auf dem Schulweg und die Versicherungsbestimmungen.
-2
-Lehrpersonen und Eltern informieren sich gegenseitig bei erkannten Schwierigkeiten einer Schülerin oder eines Schülers, bei besonderen Ereignissen oder aussergewöhnlichen Entwicklungen von Leistungen und Verhalten, insbesondere wenn eine
-wesentlich schlechtere Qualifikation im Zeugnis zu erwarten ist.
+
+1
 
 6
 
 421.313
+2
+
+Lehrpersonen und Eltern informieren sich gegenseitig bei erkannten Schwierigkeiten einer Schülerin oder eines Schülers, bei besonderen Ereignissen oder aussergewöhnlichen Entwicklungen von Leistungen und Verhalten, insbesondere wenn eine
+wesentlich schlechtere Qualifikation im Zeugnis zu erwarten ist.
 § 22
 Anhörung, Begründung und Akteneinsicht
 1
@@ -315,6 +337,14 @@ Absenzen der Lehrperson
 1
 Bei Absenzen von Lehrpersonen dürfen Schülerinnen und Schüler nur unter vorgehender Information der Eltern vorzeitig nach Hause geschickt werden.
 
+1)
+
+SR 210
+
+7
+
+421.313
+
 2.5. Kantonale Leistungstests
 § 26
 Durchführung und Verwendungszweck
@@ -332,14 +362,6 @@ d)
 der Schulentwicklung,
 e)
 als Information über die Wirksamkeit des kantonalen Bildungssystems.
-
-1)
-
-SR 210
-
-7
-
-421.313
 § 27
 
 Information der Lehrperson, der Schülerin oder des Schülers und der Eltern
@@ -348,7 +370,7 @@ Die Lehrperson erhält die individuellen Testergebnisse der einzelnen Schülerin
 und Schüler ihrer Klasse, die Testergebnisse ihrer Klasse sowie die anonymisierten
 Testergebnisse aller anderen teilnehmenden Klassen desselben Schuljahrs.
 2
-Die Lehrperson teilt den Schülerinnen und Schülern und deren Eltern die individu ellen Testergebnisse in geeigneter Form mit.
+Die Lehrperson teilt den Schülerinnen und Schülern und deren Eltern die individuellen Testergebnisse in geeigneter Form mit.
 § 28
 Information der Schulleitung
 1
@@ -357,31 +379,32 @@ Die Schulleitung erhält die Testergebnisse der Klassen ihrer Schule, das Gesamt
 Sie kann Einsicht in die individuellen Testergebnisse einzelner Schülerinnen und
 Schüler ihrer Schule nehmen, soweit es für die Aufgabenerfüllung erforderlich ist.
 § 29
-Information der Schulpflege und der zuständigen Inspektoratsperson
+Information der Schulpflege *
 1
 Die Schulpflege erhält das Gesamtergebnis ihrer Schule und die anonymisierten
 Gesamtergebnisse aller teilnehmenden Schulen.
 2
-Die zuständige Inspektoratsperson erhält Einsicht in das Gesamtergebnis der von
-ihr beaufsichtigten Schule sowie die anonymisierten Gesamtergebnisse aller teilnehmenden Schulen.
+…*
 § 30
 Information des zuständigen Departements
 1
-Das BKS erhält die anonymisierten Testergebnisse aller teilnehmenden Klassen sowie aller teilnehmenden Schulen und informiert die Öffentlichkeit in angemessener
-Weise.
-§ 31
-Sicherungsmassnahmen und Veröffentlichung von Testergebnissen
-1
-Das BKS trifft die geeigneten und notwendigen Sicherungsmassnahmen zur Vermeidung eines unbefugten Zugriffs durch Dritte auf Daten, die bei den Leistungs tests anfallen.
-2
-Die Veröffentlichung von Testergebnissen, die Rückschlüsse auf einzelne Schülerinnen und Schüler, Lehrpersonen und Schulen ermöglichen, ist unzulässig.
-§ 31a * Rechtsstreitigkeiten
-1
-Bei Rechtsstreitigkeiten steht den zuständigen Schulbehörden auch in Einzelfällen ein umfassendes Einsichtsrecht zu.
+Das BKS erhält die anonymisierten Testergebnisse aller teilnehmenden Klassen
+sowie aller teilnehmenden Schulen und informiert die Öffentlichkeit in angemessener Weise.
 
 8
 
 421.313
+§ 31
+Sicherungsmassnahmen und Veröffentlichung von Testergebnissen
+Das BKS trifft die geeigneten und notwendigen Sicherungsmassnahmen zur Vermeidung eines unbefugten Zugriffs durch Dritte auf Daten, die bei den Leistungstests anfallen.
+2
+Die Veröffentlichung von Testergebnissen, die Rückschlüsse auf einzelne Schülerinnen und Schüler, Lehrpersonen und Schulen ermöglichen, ist unzulässig.
+1
+
+§ 31a * Rechtsstreitigkeiten
+Bei Rechtsstreitigkeiten steht den zuständigen Schulbehörden auch in Einzelfällen ein umfassendes Einsichtsrecht zu.
+1
+
 § 32
 Erhebung der sozioökonomischen Herkunft
 1
@@ -399,14 +422,18 @@ Aufnahme in weiterführende schulische Ausbildungsgänge.
 2
 Es wird den Schülerinnen und Schülern am Ende der obligatorischen Schulzeit abgegeben.
 3
-Bei Schülerinnen und Schülern mit besonderen schulischen Bedürfnissen oder einer Behinderung entscheidet die Schulpflege in Berücksichtigung der spezifischen
+Bei Schülerinnen und Schülern mit besonderen schulischen Bedürfnissen oder
+einer Behinderung entscheidet die Schulpflege in Berücksichtigung der spezifischen
 Ausgangslage und der konkreten Umstände über die Ausstellung des Abschlusszertifikats.
 § 32b * Inhalt
 1
 Das Abschlusszertifikat umfasst in der Regel die Ergebnisse der Leistungstests des
 10. und 11. Schuljahrs, die Zeugnisnoten der Fächer Deutsch, Mathematik, Fremdsprachen, Natur und Technik im letzten Schuljahr sowie das Ergebnis einer Projektarbeit im letzten Jahr.
+
+9
+
+421.313
 § 32c * Projektarbeit
-1
 Mit der Projektarbeit wird ausgewiesen, wie gut die Schülerinnen und Schüler über
 eine längere Zeit hinweg ein Thema vertieft und eigenständig erarbeiten können.
 Dokumentiert und beurteilt werden damit insbesondere die Schlüsselqualifikationen
@@ -417,13 +444,12 @@ Verfügung.
 3
 In Bezug auf den Umgang mit der Projektarbeit gelten sinngemäss die Regelungen
 der §§ 26–31a dieser Verordnung zu den kantonalen Leistungstests.
+1
+
 § 32d * Form
 1
 Das BKS macht verbindliche Vorgaben zur Form des Abschlusszertifikats.
 
-9
-
-421.313
 3. Privatschulen und private Schulung
 § 33
 Privatkindergarten und Privatschulen
@@ -454,7 +480,12 @@ c)
 auf der Kindergarten- und Primarstufe höchstens zwei Kinder mindestens
 zwei Stunden oder eine Gruppe von drei bis fünf Kindern mindestens drei
 Stunden täglich fünf Mal pro Woche strukturierten Unterricht erhalten,
+
+10
+
+421.313
 d)
+
 auf der Oberstufe höchstens zwei Kinder mindestens drei Stunden oder eine
 Gruppe von drei bis fünf Kindern mindestens vier Stunden täglich fünf Mal
 pro Woche strukturierten Unterricht erhalten,
@@ -465,14 +496,17 @@ f)
 sich die auf der Oberstufe unterrichtende Person über ausreichende Fähigkeiten für das Erteilen der obligatorischen Fächer ausweisen kann.
 2
 Ausnahmsweise kann auf die Voraussetzungen von Absatz 1 lit. e und f verzichtet
-werden, wenn der Unterricht mittels geeignetem Fernstudium erfolgt, wobei ein entsprechender Vertragsabschluss vorzulegen ist.
+werden, wenn der Unterricht mittels geeignetem Fernstudium erfolgt, wobei ein
+entsprechender Vertragsabschluss vorzulegen ist.
 3
-Eine vom BKS beauftragte Person überprüft mindestens einmal jährlich den Entwicklungsstand des Kinds in Bezug auf dessen Sach-, Selbst- und Sozialkompetenzen. Erweist sich der Unterricht als ungenügend, beantragt sie der zuständigen
-Schulpflege die Zuweisung des Kinds in die öffentliche Schule.
+Planung, Umsetzung und Zielerreichung des Unterrichts werden von einer durch
+das Departement Bildung, Kultur und Sport beauftragten Person regelmässig überprüft. Erweist sich der Unterricht als ungenügend, beantragt es der Schulpflege die
+Zuweisung des Kinds oder Jugendlichen in die öffentliche Schule. *
+4
+Das Departement Bildung, Kultur und Sport und die Schulpflege können von den
+Eltern die Unterzeichnung einer schriftlichen Vereinbarung verlangen, worin die
+einzelnen Modalitäten der privaten Schulung festgelegt sind. *
 
-10
-
-421.313
 4. Schulsozialarbeit
 § 35
 Fachliche Unterstützung
@@ -501,16 +535,22 @@ kommunale und regionale Kurse und Veranstaltungen.
 2
 Die subventionsberechtigten Ausgaben und die Förderkriterien sind in Anhang 1
 geregelt.
+
+11
+
+421.313
 § 37
 Beitragsgesuche
-1
-Gemeinden und Kirchgemeinden können pro Kalenderjahr ein Beitragsgesuch einreichen.
+Gemeinden und Kirchgemeinden können pro Kalenderjahr ein Beitragsgesuch
+einreichen.
 2
 Nach der Beitragszusicherung kann ein neuerliches Beitragsgesuch für dasselbe
 Leitbild frühestens nach acht Jahren, für dasselbe Konzept oder dieselbe Infrastruktur einer Jugendeinrichtung frühestens nach vier Jahren eingereicht werden.
 3
 Beitragsgesuche sind mittels offiziellem Antragsformular jeweils bis Ende Juli des
 Vorjahrs beim BKS einzureichen.
+1
+
 § 38
 Zusicherung und Bemessung der Beiträge
 1
@@ -527,16 +567,11 @@ und Projekte für Jugendliche sowie Netzwerke bis 40 % der ausgewiesenen
 Kosten der subventionsberechtigten Ausgaben,
 b)
 kommunale und regionale Kurse und Veranstaltungen bis 20 % der ausgewiesenen Kosten der subventionsberechtigten Ausgaben.
-11
-
-421.313
 4
-
 Beiträge können mit Auflagen und Bedingungen versehen werden.
+5
 Bei grösseren Vorhaben können Beiträge über mehrere Jahre verteilt zugesichert
 werden.
-5
-
 § 39
 Auszahlung
 1
@@ -545,11 +580,16 @@ Zahlung nach Vorlage der Abrechnung (auf Basis des eingereichten Kostenvoranschl
 2
 Bei ausgewiesenem Bedarf können Akontozahlungen geleistet werden.
 
+12
+
+421.313
+
 6. Schlussbestimmung
 § 40
 Inkrafttreten
-1
 Diese Verordnung tritt am 1. August 2013 in Kraft.
+
+1
 
 Aarau, 27. Juni 2012
 
@@ -559,7 +599,7 @@ HOCHULI
 Staatsschreiber
 GRÜNENFELDER
 
-12
+13
 
 421.313
 
@@ -591,6 +631,25 @@ Beschluss
 27.01.2016
 08.06.2016
 08.06.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+
+14
 
 Inkrafttreten
 01.08.2014
@@ -619,6 +678,23 @@ Inkrafttreten
 01.08.2016
 01.08.2016
 01.08.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Element
 §4
@@ -647,6 +723,23 @@ Anhang 3
 Anhang 5
 Anhang 2
 Anhang 3
+§ 13
+§ 13 Abs. 1
+§ 13 Abs. 2
+§ 13 Abs. 2, lit. a)
+§ 13 Abs. 2, lit. e)
+§ 13 Abs. 3
+§ 13 Abs. 4
+§ 14
+§ 14 Abs. 1
+§ 14 Abs. 2
+§ 14 Abs. 3
+§ 14a
+§ 17 Abs. 1
+§ 29
+§ 29 Abs. 2
+§ 34 Abs. 3
+§ 34 Abs. 4
 
 Änderung
 Titel geändert
@@ -675,6 +768,23 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+Titel geändert
+aufgehoben
+geändert
+eingefügt
 
 AGS Fundstelle
 AGS 2014/3-13
@@ -703,8 +813,23 @@ AGS 2016/3-10
 AGS 2016/2-12
 AGS 2016/3-25
 AGS 2016/3-25
-
-13
+AGS 2016/7-30
+AGS 2016/7-30
+AGS 2016/7-30
+AGS 2016/7-30
+AGS 2016/7-30
+AGS 2016/7-30
+AGS 2016/7-30
+AGS 2016/7-30
+AGS 2016/7-30
+AGS 2016/7-30
+AGS 2016/7-30
+AGS 2016/7-30
+AGS 2016/7-30
+AGS 2016/7-30
+AGS 2016/7-30
+AGS 2016/7-30
+AGS 2016/7-30
 
 421.313
 
@@ -715,13 +840,30 @@ Element
 § 4 Abs. 1, lit. a)
 § 4 Abs. 1, lit. b)
 § 4 Abs. 2
+§ 13
+§ 13 Abs. 1
+§ 13 Abs. 2
+§ 13 Abs. 2, lit. a)
+§ 13 Abs. 2, lit. e)
+§ 13 Abs. 3
+§ 13 Abs. 4
+§ 14
+§ 14 Abs. 1
+§ 14 Abs. 2
+§ 14 Abs. 3
+§ 14a
+§ 17 Abs. 1
 § 26 Abs. 1
+§ 29
+§ 29 Abs. 2
 § 31a
 Titel 2.6.
 § 32a
 § 32b
 § 32c
 § 32d
+§ 34 Abs. 3
+§ 34 Abs. 4
 § 35 Abs. 1
 § 35 Abs. 2
 Anhang 2
@@ -737,21 +879,36 @@ Anhang 5
 Anhang 5
 Anhang 5
 
-14
-
 Beschluss
 26.03.2014
 26.03.2014
 26.03.2014
 26.03.2014
 26.03.2014
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
 26.03.2014
+26.10.2016
+26.10.2016
 02.07.2014
 02.07.2014
 02.07.2014
 02.07.2014
 02.07.2014
 02.07.2014
+26.10.2016
+26.10.2016
 26.03.2014
 26.03.2014
 26.03.2014
@@ -773,13 +930,30 @@ Inkrafttreten
 01.08.2014
 01.08.2014
 01.08.2014
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.08.2014
+01.01.2017
+01.01.2017
 01.08.2015
 01.08.2015
 01.08.2015
 01.08.2015
 01.08.2015
 01.08.2015
+01.01.2017
+01.01.2017
 01.08.2014
 01.08.2014
 01.08.2014
@@ -801,12 +975,29 @@ geändert
 aufgehoben
 aufgehoben
 aufgehoben
+Titel geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+Titel geändert
+geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+Titel geändert
+aufgehoben
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
 eingefügt
 geändert
 aufgehoben
@@ -829,13 +1020,30 @@ AGS 2014/3-13
 AGS 2014/3-13
 AGS 2014/3-13
 AGS 2014/3-13
+AGS 2016/7-30
+AGS 2016/7-30
+AGS 2016/7-30
+AGS 2016/7-30
+AGS 2016/7-30
+AGS 2016/7-30
+AGS 2016/7-30
+AGS 2016/7-30
+AGS 2016/7-30
+AGS 2016/7-30
+AGS 2016/7-30
+AGS 2016/7-30
+AGS 2016/7-30
 AGS 2014/3-13
+AGS 2016/7-30
+AGS 2016/7-30
 AGS 2015/3-3
 AGS 2015/3-3
 AGS 2015/3-3
 AGS 2015/3-3
 AGS 2015/3-3
 AGS 2015/3-3
+AGS 2016/7-30
+AGS 2016/7-30
 AGS 2014/3-13
 AGS 2014/3-13
 AGS 2014/3-13
@@ -850,6 +1058,8 @@ AGS 2015/3-3
 AGS 2014/3-13
 AGS 2015/3-6
 AGS 2016/2-12
+
+15
 
 421.313
 Anhang 1 1 (Stand 1. August 2013) 2
