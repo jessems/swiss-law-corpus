@@ -4,357 +4,185 @@ sr: "413.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/157"
 title: "Ordinanza del 2 febbraio 2011 concernente l'esame complementare per l'ammissione dei titolari di un attestato di maturità professionale federale o di un attestato di maturità specializzata riconosciuto a livello nazionale alle università cantonali e ai politecnici federali"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/157/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-157-20130101-it-pdf-a.pdf"
-format: "pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/157/20170101/it/xml/fedlex-data-admin-ch-eli-cc-2011-157-20170101-it-xml-5.xml"
+format: "akn"
 ---
 
 413.14
-Ordinanza
-concernente l’esame complementare per l’ammissione
-dei titolari di un attestato di maturità professionale federale
-alle università cantonali e ai politecnici federali
-del 2 febbraio 2011 (Stato 1° gennaio 2013)
+
+Ordinanza<br>concernente l’esame complementare per l’ammissione dei titolari di un attestato di maturità professionale federale o di un attestato di maturità specializzata riconosciuto a livello nazionale alle università cantonali e ai politecnici federali[^1]
+
+del 2 febbraio 2011 (Stato 1° gennaio 2017)
 
 Il Consiglio federale svizzero,
-visto l’articolo 39 capoverso 2 della legge del 4 ottobre 19911 sui PF;
-visto l’articolo 60 della legge del 23 giugno 20062 sulle professioni mediche;
-in esecuzione dell’Accordo amministrativo del 16 gennaio/15 febbraio 19953 tra il
-Consiglio federale svizzero e la Conferenza svizzera dei direttori cantonali della
-pubblica educazione (CDPE) relativo al riconoscimento degli attestati di maturità,
+
+visto l’articolo 39 capoverso 2 della legge del 4 ottobre 1991[^2] sui PF; <br>visto l’articolo 60 della legge del 23 giugno 2006[^3] sulle professioni mediche; <br>in esecuzione dell’Accordo amministrativo del 16 gennaio/15 febbraio 1995[^4] tra il Consiglio federale svizzero e la Conferenza svizzera dei direttori cantonali della <br>pubblica educazione (CDPE) relativo al riconoscimento degli attestati di maturità,
+
 ordina:
 
-Sezione 1: Disposizioni generali
-Art. 1
+# Sezione 1: Disposizioni generali
 
-Oggetto
+###### Art. 1[^5] Oggetto
 
-La presente ordinanza disciplina l’esame complementare per l’ammissione dei
-titolari di un attestato federale di maturità professionale alle università cantonali e ai
-politecnici federali.
-Art. 2
+La presente ordinanza disciplina l’esame complementare per l’ammissione dei titolari dei seguenti attestati alle università cantonali e ai politecnici federali:
 
-Scopo dell’esame complementare
+- a. attestato federale di maturità professionale;
+- b. attestato di maturità specializzata riconosciuto a livello nazionale.
 
-1 L’esame complementare ha lo scopo di consentire ai titolari di un attestato federale
+###### Art. 2 Scopo dell’esame complementare
 
-di maturità professionale di acquisire le conoscenze e le capacità generali necessarie
-per intraprendere studi universitari generali.
-2 L’attestato di superamento dell’esame complementare, assieme all’attestato federa-
+<sup>1</sup> L’esame complementare ha lo scopo di consentire ai titolari di un attestato federale di maturità professionale o di un attestato di maturità specializzata riconosciuto a livello nazionale di acquisire le conoscenze e le capacità generali necessarie per intraprendere studi universitari generali.[^6]
 
-le di maturità professionale, vale come attestato equivalente alla maturità liceale
-svizzera o riconosciuta dalla Confederazione. In quanto tale, dà diritto all’ammissione:
-a.
+<sup>2</sup>
 
-ai politecnici federali secondo la legge del 4 ottobre 1991 sui PF;
+L’attestato di superamento dell’esame complementare, assieme all’attestato federale di maturità professionale o all’attestato di maturità specializzata riconosciuto a livello svizzero, vale come attestato equivalente alla maturità liceale svizzera o riconosciuta dalla Confederazione.[^7] In quanto tale, dà diritto all’ammissione:
 
-b.
+- a. ai politecnici federali secondo la legge del 4 ottobre 1991 sui PF;
+- b. agli esami federali per le professioni mediche secondo la legge del 23 giugno 2006 sulle professioni mediche.
 
-agli esami federali per le professioni mediche secondo la legge del 23 giugno 2006 sulle professioni mediche.
+<sup>3</sup> L’ammissione alle università cantonali è retta dal diritto cantonale.
 
-3 L’ammissione alle università cantonali è retta dal diritto cantonale.
+# Sezione 2: Esame complementare
 
-RU 2011 1065
-1
-RS 414.110
-2
-RS 811.11
-3
-FF 1995 II 242, 2004 203
+###### Art. 3 Principi
 
-1
+<sup>1</sup> L’esame complementare sottostà alla vigilanza della Commissione svizzera di maturità.
 
-413.14
+<sup>2</sup> Fatto salvo il capoverso 3, è organizzato dalla Commissione svizzera di maturità.
 
-Scuole medie
+<sup>3</sup> La Commissione svizzera di maturità può, su proposta di un Cantone, autorizzare una scuola che rilascia attestati di maturità liceale riconosciuti dalla Confederazione a organizzare l’esame complementare. La condizione è che questa scuola proponga un corso di preparazione di un anno.
 
-Sezione 2: Esame complementare
-Art. 3
+###### Art. 4 Scopo dell’esame, sessioni, iscrizione, ammissione, tasse
 
-Principi
+<sup>1</sup>
 
-1 L’esame
+Allo scopo dell’esame, alle sessioni, all’iscrizione, all’ammissione e alle tasse si applicano per analogia:
 
-complementare sottostà alla vigilanza della Commissione svizzera di
+- a. le disposizioni dell’ordinanza del 7 dicembre 1998[^8] sull’esame svizzero di maturità;
+- b.[^9] le disposizioni dell’ordinanza del 3 novembre 2010[^10] sulle tasse e le indennità per l’esame svizzero di maturità e gli esami complementari.
 
-maturità.
-2 Fatto salvo il capoverso 3, è organizzato dalla Commissione svizzera di maturità.
-3 La Commissione svizzera di maturità può, su proposta di un Cantone, autorizzare
+<sup>2</sup> Le sessioni d’esame, l’iscrizione e le tasse per l’esame complementare svolto nelle scuole cantonali sono rette dalle corrispondenti disposizioni cantonali.
 
-una scuola che rilascia attestati di maturità liceale riconosciuti dalla Confederazione
-a organizzare l’esame complementare. La condizione è che questa scuola proponga
-un corso di preparazione di un anno.
-Art. 4
+<sup>3</sup> Le scuole autorizzate a organizzare l’esame complementare possono ammettere soltanto i candidati che hanno seguito il corso di preparazione di un anno.
 
-Scopo dell’esame, sessioni, iscrizione, ammissione, tasse
+###### Art. 5 Obiettivi e programmi d’esame per le singole materie
 
-1 Allo scopo dell’esame, alle sessioni, all’iscrizione, all’ammissione e alle tasse si
+<sup>1</sup> Gli obiettivi e i programmi d’esame per le singole materie si fondano sul Piano quadro degli studi per le scuole di maturità della CDPE valido in tutta la Svizzera.
 
-applicano per analogia:
-a.
+<sup>2</sup> Essi sono contenuti nelle direttive.
 
-le disposizioni dell’ordinanza del 7 dicembre 19984 sull’esame svizzero di
-maturità;
+###### Art. 6 Direttive
 
-b.5 le disposizioni dell’ordinanza del 3 novembre 20106 sulle tasse e le indennità per l’esame svizzero di maturità e gli esami complementari.
-2 Le sessioni d’esame, l’iscrizione e le tasse per l’esame complementare svolto nelle
+<sup>1</sup>
 
-scuole cantonali sono rette dalle corrispondenti disposizioni cantonali.
-3 Le scuole autorizzate a organizzare l’esame complementare possono ammettere
+A complemento della presente ordinanza, la Commissione svizzera di maturità emana direttive. Esse disciplinano in particolare:
 
-soltanto i candidati che hanno seguito il corso di preparazione di un anno.
-Art. 5
+- a. i dettagli dell’ammissione;
+- b. gli obiettivi e i programmi d’esame per le singole materie;
+- c. la procedura d’esame e i criteri di valutazione;
+- d. gli strumenti di lavoro ammessi all’esame;
+- e. i gruppi di materie se l’esame è suddiviso in due sessioni.
 
-Obiettivi e programmi d’esame per le singole materie
+<sup>2</sup> La Commissione svizzera di maturità elabora le direttive insieme alla Commissione federale di maturità professionale e alla Conferenza svizzera dei rettori delle scuole universitarie.[^11]
 
-1 Gli obiettivi e i programmi d’esame per le singole materie si fondano sul Piano
+<sup>3</sup> Le direttive sottostanno all’approvazione del Dipartimento federale dell’economia, della formazione e della ricerca[^12] e del Comitato della CDPE.
 
-quadro degli studi per le scuole di maturità della CDPE valido in tutta la Svizzera.
-2 Essi sono contenuti nelle direttive.
-
-Art. 6
-
-Direttive
-
-1 A complemento della presente ordinanza, la Commissione svizzera di maturità
-
-emana direttive. Esse disciplinano in particolare:
-
-4
-5
-6
-
-2
-
-a.
-
-i dettagli dell’ammissione;
-
-b.
-
-gli obiettivi e i programmi d’esame per le singole materie;
-
-c.
-
-la procedura d’esame e i criteri di valutazione;
-
-d.
-
-gli strumenti di lavoro ammessi all’esame;
-
-e.
-
-i gruppi di materie se l’esame è suddiviso in due sessioni.
-RS 413.12
-RU 2012 3625
-RS 172.044.13
-
-Esame complementare per l’ammissione dei titolari di un attestato
-di maturità professionale federale alle università cantonali e ai politecnici federali
-
-413.14
-
-2 La Commissione svizzera di maturità elabora le direttive insieme alla Commissione
-
-federale di maturità professionale e alla Conferenza dei rettori delle scuole universitarie svizzere.
-3 Le direttive sottostanno all’approvazione del Dipartimento federale dell’interno,
-
-del Dipartimento federale dell'economia, della formazione e della ricerca7 e del
-Comitato della CDPE.
-Art. 7
-
-Materie d’esame
+###### Art. 7 Materie d’esame
 
 I candidati sostengono esami complementari nelle materie seguenti:
-a.
 
-prima lingua nazionale (tedesco, francese o italiano);
+- a. prima lingua nazionale (tedesco, francese o italiano);
+- b. seconda lingua nazionale (tedesco, francese o italiano) o inglese;
+- c. matematica;
+- d. scienze sperimentali (ambiti biologia, chimica e fisica);
+- e. scienze umane e sociali (ambiti storia e geografia).
 
-b.
-
-seconda lingua nazionale (tedesco, francese o italiano) o inglese;
-
-c.
-
-matematica;
-
-d.
-
-scienze sperimentali (ambiti biologia, chimica e fisica);
-
-e.
-
-scienze umane e sociali (ambiti storia e geografia).
-
-Art. 8
-
-Modalità d’esame
+###### Art. 8 Modalità d’esame
 
 Nelle materie d’esame si procede come segue:
-a.
 
-prima lingua nazionale: prova scritta e orale;
+- a. prima lingua nazionale: prova scritta e orale;
+- b. seconda lingua nazionale o inglese: prova scritta e orale;
+- c. matematica: prova scritta e orale;
+- d. scienze sperimentali: prova scritta;
+- e. scienze umane e sociali: prova scritta.
 
-b.
+###### Art. 9 Esame in due sessioni
 
-seconda lingua nazionale o inglese: prova scritta e orale;
+<sup>1</sup> L’esame della Commissione svizzera di maturità può essere sostenuto come esame completo in un’unica sessione oppure suddiviso in due sessioni.
 
-c.
+<sup>2</sup> Se svolto in una scuola, l’esame deve essere sostenuto come esame completo in un’unica sessione.
 
-matematica: prova scritta e orale;
+###### Art. 10 Note, totale dei punti e ponderazione delle note
 
-d.
+<sup>1</sup> Le prestazioni in ognuna delle cinque materie sono espresse in punti e mezzi punti. La nota migliore è 6, la peggiore 1; le note inferiori al 4 indicano prestazioni insufficienti.
 
-scienze sperimentali: prova scritta;
+<sup>2</sup> Le note delle prove orali sono attribuite congiuntamente dall’esperto e dall’esaminatore. Nelle materie oggetto di una prova scritta e di una prova orale, la nota finale è la media aritmetica arrotondata al mezzo punto.
 
-e.
+<sup>3</sup> Il totale dei punti è dato dalla somma delle note nelle cinque materie.
 
-scienze umane e sociali: prova scritta.
+<sup>4</sup> Tutte le note hanno lo stesso peso.
 
-Art. 9
+###### Art. 11 Superamento dell’esame
 
-Esame in due sessioni
+<sup>1</sup>
 
-1 L’esame della Commissione svizzera di maturità può essere sostenuto come esame
+L’esame è superato se il candidato:
 
-completo in un’unica sessione oppure suddiviso in due sessioni.
-2 Se svolto in una scuola, l’esame deve essere sostenuto come esame completo in
+- a. ha ottenuto un totale di almeno 20 punti;
+- b. non ha più di due note inferiori a 4; e
+- c. non ha nessuna nota inferiore a 2.
 
-un’unica sessione.
-Art. 10
+<sup>2</sup>
 
-Note, totale dei punti e ponderazione delle note
+L’esame non è superato se il candidato:
 
-1 Le prestazioni in ognuna delle cinque materie sono espresse in punti e mezzi punti.
+- a. non adempie le condizioni del capoverso 1;
+- b. non si presenta all’esame senza fornire tempestivamente ragioni fondate;
+- c. senza autorizzazione, non continua l’esame iniziato;
+- d. si serve di strumenti di lavoro non ammessi o si rende colpevole di altri comportamenti sleali.
 
-La nota migliore è 6, la peggiore 1; le note inferiori al 4 indicano prestazioni insufficienti.
+###### Art. 12 Sanzioni, valutazione dell’esame, attestato, deroghe e procedura di ricorso
 
-7
+Alle sanzioni, alla valutazione dell’esame, all’attestato, alle deroghe, in particolare a favore delle persone con disabilità, e alla procedura di ricorso si applicano per analogia:
 
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
-con effetto dal 1° gen. 2013.
+- a. le disposizioni dell’ordinanza del 7 dicembre 1998[^13] sull’esame svizzero di maturità, se l’esame complementare è organizzato dalla Commissione svizzera di maturità;
+- b. le disposizioni cantonali sull’esame liceale di maturità, se l’esame complementare è organizzato da una scuola.
 
-3
+###### Art. 13 Ripetizione dell’esame
 
-413.14
+<sup>1</sup> L’esame può essere ripetuto una volta. Se l’esame è stato sostenuto in due sessioni, ogni parte può essere ripetuta una volta.
 
-Scuole medie
+<sup>2</sup> Le prove nelle materie in cui il candidato ha ottenuto almeno la nota 5 al primo tentativo non devono essere ripetute.
 
-2 Le note delle prove orali sono attribuite congiuntamente dall’esperto e dall’esami-
+# Sezione 3: Disposizioni finali
 
-natore. Nelle materie oggetto di una prova scritta e di una prova orale, la nota finale
-è la media aritmetica arrotondata al mezzo punto.
-3 Il totale dei punti è dato dalla somma delle note nelle cinque materie.
-4 Tutte le note hanno lo stesso peso.
+###### Art. 14 Diritto previgente: abrogazione
 
-Art. 11
+L’ordinanza del 19 dicembre 2003[^14] concernente il riconoscimento degli attestati di maturità professionale per l’ammissione alle scuole universitarie è abrogata.
 
-Superamento dell’esame
+###### Art. 15 Disposizioni transitorie
 
-1 L’esame è superato se il candidato:
+<sup>1</sup> Chi inizia l’esame alle condizioni definite dal diritto anteriore può portarlo a termine secondo questo diritto entro la fine del 2012.
 
-a.
+<sup>2</sup> Chi non supera l’esame alle condizioni definite dal diritto anteriore, dal 1° maggio 2012 può ripeterlo soltanto secondo il nuovo diritto.
 
-ha ottenuto un totale di almeno 20 punti;
-
-b.
-
-non ha più di due note inferiori a 4; e
-
-c.
-
-non ha nessuna nota inferiore a 2.
-
-2 L’esame non è superato se il candidato:
-
-a.
-
-non adempie le condizioni del capoverso 1;
-
-b.
-
-non si presenta all’esame senza fornire tempestivamente ragioni fondate;
-
-c.
-
-senza autorizzazione, non continua l’esame iniziato;
-
-d.
-
-si serve di strumenti di lavoro non ammessi o si rende colpevole di altri
-comportamenti sleali.
-
-Art. 12
-
-Sanzioni, valutazione dell’esame, attestato, deroghe e procedura
-di ricorso
-
-Alle sanzioni, alla valutazione dell’esame, all’attestato, alle deroghe, in particolare a
-favore delle persone con disabilità, e alla procedura di ricorso si applicano per
-analogia:
-a.
-
-le disposizioni dell’ordinanza del 7 dicembre 19988 sull’esame svizzero di
-maturità, se l’esame complementare è organizzato dalla Commissione svizzera di maturità;
-
-b.
-
-le disposizioni cantonali sull’esame liceale di maturità, se l’esame complementare è organizzato da una scuola.
-
-Art. 13
-
-Ripetizione dell’esame
-
-1 L’esame può essere ripetuto una volta. Se l’esame è stato sostenuto in due sessioni,
-
-ogni parte può essere ripetuta una volta.
-2 Le prove nelle materie in cui il candidato ha ottenuto almeno la nota 5 al primo
-
-tentativo non devono essere ripetute.
-
-8
-
-4
-
-RS 413.12
-
-Esame complementare per l’ammissione dei titolari di un attestato
-di maturità professionale federale alle università cantonali e ai politecnici federali
-
-413.14
-
-Sezione 3: Disposizioni finali
-Art. 14
-
-Diritto previgente: abrogazione
-
-L’ordinanza del 19 dicembre 20039 concernente il riconoscimento degli attestati di
-maturità professionale per l’ammissione alle scuole universitarie è abrogata.
-Art. 15
-
-Disposizioni transitorie
-
-1 Chi inizia l’esame alle condizioni definite dal diritto anteriore può portarlo a ter-
-
-mine secondo questo diritto entro la fine del 2012.
-2 Chi non supera l’esame alle condizioni definite dal diritto anteriore, dal 1° maggio
-
-2012 può ripeterlo soltanto secondo il nuovo diritto.
-Art. 16
-
-Entrata in vigore
+###### Art. 16 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° aprile 2012.
 
-9
-
-[RU 2004 629]
-
-5
-
-413.14
-
-6
-
-Scuole medie
+[^1]: Nuovo testo giusta il n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4153).
+[^2]: RS 414.110
+[^3]: RS 811.11
+[^4]: FF 1995 II 242, 2004 203
+[^5]: Nuovo testo giusta il n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4153).
+[^6]: Nuovo testo giusta il n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4153).
+[^7]: Nuovo testo giusta il n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4153).
+[^8]: RS 413.12
+[^9]: RU 2012 3625
+[^10]: RS 172.044.13
+[^11]: Nuovo testo giusta il n. I dell’O del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4153).
+[^12]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013.
+[^13]: RS 413.12
+[^14]: [RU 2004 629]
