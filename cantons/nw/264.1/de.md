@@ -1,320 +1,252 @@
 ---
 jurisdiction: "NW"
 number: "264.1"
-title: "Verordnung über die Sozialversicherungsrechtspflege"
+title: "Gesetz über die Sozialversicherungsrechtspflege"
 lang: "de"
-version: "1996-01-01"
-source: "https://www.lexfind.ch/tolv/66980/de"
+version: "2017-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/264.1/versions/853/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13020"
-format: "pdf"
+format: "lexwork"
 ---
 
 264.1
-Verordnung
-über die Sozialversicherungsrechtspflege
-vom 18. November 19831
 
-Der Landrat,
-gestützt auf Art. 60 der Kantonsverfassung, in Ausführung von Art. 66
-des Gesetzes vom 28. April 1968 über die Organisation und das Verfahren der Gerichte (Gerichtsgesetz)2,
-b e s c h l i e s s t:
+Gesetz<br>über die Sozialversicherungsrechtspflege
 
-I.
+(Sozialversicherungsrechtspflegegesetz, SRG)
 
-ALLGEMEINE BESTIMMUNGEN
+vom 29.06.2016 (Stand 01.01.2017)
 
-§1
+Landrat von Nidwalden,
 
-Geltungsbereich
+gestützt auf Art. 60, 68 und 69a der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 6. Oktober 2000 über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)[^1],
 
-Diese Verordnung regelt das Verfahren der Sozialversicherungsrechtspflege, soweit nicht besondere Vorschriften eine Ausnahme begründen.
-§2
+beschliesst:
 
-Zuständigkeit des Versicherungsgerichts
+# 1 Allgemeine Bestimmungen
 
-Die Zuständigkeit des Versicherungsgerichts richtet sich nach dem Gerichtsgesetz und den einschlägigen eidgenössischen und kantonalen
-Bestimmungen.
-§3
+###### Art. 1 Gegenstand
 
-Offizialmaxime
+<sup>1</sup> Dieses Gesetz regelt das Verfahren der Sozialversicherungsrechtspflege, abweichende Bestimmungen des Bundesrechts und in Spezialerlassen bleiben vorbehalten.
 
-1 Das Versicherungsgericht stellt von Amtes wegen die für den Entscheid wesentlichen Tatsachen fest; es würdigt die Beweise nach freiem Ermessen.
-2 Es ist an die Parteibegehren nicht gebunden; es kann eine Verfügung zu Ungunsten des Beschwerdeführers oder Klägers ändern oder
-diesem mehr zusprechen, als er verlangt hat. Den Parteien ist jedoch
-vorher Gelegenheit zur Stellungnahme zu geben.
+<sup>2</sup> Das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRG)[^2] findet subsidiär Anwendung.
 
-1
-2
+<sup>3</sup> Die Organisation und Zuständigkeit des Versicherungsgerichts richtet sich nach dem Gesetz über die Gerichte und die Justizbehörden (Gerichtsgesetz, GerG)[^3].
 
-A 1983, 1065; 1984, 118; vom Bundesrat genehmigt am 6. September 1984
-NG 261.1
+# 2 Verfahren vor dem Versicherungsgericht
 
-1
+## 2.1 Verfahrensablauf
 
-264.1
-§4
+###### Art. 2 Einleitung des Verfahrens
 
-Unentgeltliche Rechtspflege
+<sup>1</sup> Das Verfahren wird unter Vorbehalt spezialgesetzlicher Regelungen durch die Einreichung einer Beschwerde- oder Klageschrift eingeleitet.
 
-Für den Anspruch und das Verfahren betreffend die Gewährung von
-unentgeltlicher Rechtspflege sind die Bestimmungen des Gerichtsgesetzes und der Zivilprozessordnung1 anwendbar.
-§5
+<sup>2</sup> Die Rechtsmittelschrift hat zu enthalten:
 
-Eröffnung der Entscheide
+- 1. die genaue Bezeichnung der Parteien;
+- 2. die Rechtsbegehren;
+- 3. eine gedrängte Darstellung des Sachverhalts und eine kurze Begründung.
 
-Die Entscheide sind, mit Begründung und Rechtsmittelbelehrung versehen, in der Regel binnen 30 Tagen seit der Ausfällung den Parteien,
-dem Bundesamt für Sozialversicherung und allfällig weiteren Beteiligten
-schriftlich zu eröffnen.
+<sup>3</sup> Die Beweismittel sind zu bezeichnen und, soweit möglich, einzureichen.
 
-II.
-§6
+<sup>4</sup> Die angefochtene Verfügung oder der angefochtene Einspracheentscheid und eine allfällige Vertretungsvollmacht sind beizulegen.
 
-VERFAHREN VOR DEM SCHIEDSGERICHT
-Zuständigkeit
+###### Art. 3 Mängel
 
-1 Bei Streitigkeiten zwischen Versicherern und Medizinalpersonen,
-Laboratorien oder Heil- und Kuranstalten entscheidet gemäss dem Bundesgesetz über die Unfallversicherung2 ein Schiedsgericht von drei
-Mitgliedern.3
-2 Das Schiedsgerichtsverfahren gemäss Art. 26 Abs. 4 des Bundesgesetzes über die Invalidenversicherung4 bleibt vorbehalten.
+<sup>1</sup> Leidet die Rechtsmittelschrift an einem Mangel oder ist sie unleserlich, ungebührlich, unverständlich oder in einer fremden Sprache abgefasst, wird sie zur Verbesserung oder zur Übersetzung unter Ansetzung einer angemessenen Frist zurückgewiesen mit der Androhung, dass auf die Sache nicht eingetreten werde.
 
-§7
+###### Art. 4 Fristen
 
-Bestimmung des Verfahrens
+<sup>1</sup> Die Berechnung, der Stillstand und die Einhaltung der Fristen sowie die Fristerstreckung, die Säumnisfolgen und die Wiederherstellung der Frist richten sich nach Art. 38–41 ATSG[^4].
 
-Das Verfahren vor dem Schiedsgericht richtet sich unter Vorbehalt der
-nachfolgenden Vorschriften nach dem Konkordat über die Schiedsgerichtsbarkeit5.
-§8
+<sup>2</sup> Die kantonalen Feiertage richten sich nach Art. 69 GerG[^5].
 
-Zusammensetzung
+###### Art. 5 Vernehmlassung
 
-1 Jede Partei ernennt einen Schiedsrichter; den Vorsitz führt der Präsident des Versicherungsgerichts.
-2 Der Vorsitzende setzt den Parteien für die Ernennung der Schiedsrichter eine angemessene Frist. Verstreicht diese unbenützt, bestimmt
-1
+<sup>1</sup> Wird die Beschwerde oder Klage nicht sofort als unzulässig erklärt oder abgewiesen, ist die Vernehmlassung der Gegenpartei einzuholen.
 
-NG 262.1
-SR 832.21
-3
-Fassung gemäss Landratsbeschluss vom 24. April 1996, A 1996, 903, 1516; in Kraft seit
-1. Januar 1996
-4
-SR 831.20
-5
-NG 262.2
-2
+<sup>2</sup> Die Vernehmlassung ist binnen der von der oder dem Vorsitzenden angesetzten Frist einzureichen.
 
-2
+<sup>3</sup> Die Vernehmlassung hat allfällige verfahrensrechtliche Einwendungen, die Rechtsbegehren und eine kurze Begründung zu enthalten. Die Beweismittel sind zu bezeichnen und, soweit möglich, einzureichen.
 
-264.1
-der Vorsitzende die Schiedsrichter aus Vertretern der Parteien.
-3 Der Kantonsgerichtsschreiber amtet als Sekretär und hat beratende
-Stimme.
+###### Art. 6 Weiterer Schriftenwechsel
 
-§9
+<sup>1</sup> Sofern es notwendig erscheint, kann ein weiterer Schriftenwechsel angeordnet werden.
 
-Schriftenwechsel
+###### Art. 7 Verhandlung
 
-Für den Schriftenwechsel sind die Paragraphen 15 bis 18 sinngemäss
-anwendbar.
-§ 10
+<sup>1</sup> Die Parteien können zur Verhandlung vorgeladen werden, wenn es die Umstände rechtfertigen oder ein begründeter Antrag vorliegt.
 
-Vermittlungsverfahren
+## 2.2 Verfahrensgrundsätze
 
-Hat nicht bereits eine vertraglich eingesetzte Schlichtungsinstanz
-geamtet, lädt der Vorsitzende die Parteien zunächst zu einer Vermittlungsverhandlung vor.
-1
+###### Art. 8 Beschwerde- und Klagegründe
 
-2 Die Parteien haben persönlich daran teilzunehmen, dürfen sich jedoch verbeiständen lassen.
-3 Leistet eine Partei der Vorladung ohne genügende Entschuldigung
-nicht Folge, wird sie für das Vermittlungsverfahren kosten- und entschädigungspflichtig; das Schiedsgerichtsverfahren wird fortgesetzt.
+<sup>1</sup> Vor dem Versicherungsgericht können gerügt werden:
 
-§ 11
+- 1. Rechtsverletzungen einschliesslich Überschreitung, Unterschreitung oder Missbrauch des Ermessens;
+- 2. unrichtige oder unvollständige Feststellung des Sachverhalts;
+- 3. Unangemessenheit.
 
-Kosten
+<sup>2</sup> Neue Rechtsbegehren und neue tatsächliche Behauptungen sowie die Bezeichnung neuer Beweismittel sind zulässig.
 
-Die Schiedsgerichtskosten sowie die Parteientschädigung werden
-den Parteien im Verhältnis ihres Unterliegens auferlegt.
-1
+<sup>3</sup> Die Anfechtbarkeit von verfahrensleitenden und anderen Zwischenentscheiden richtet sich nach Art. 69 VRG[^6].
 
-Die Schiedsrichter werden gemäss der Behördenverordnung1 entschädigt.
-2
+###### Art. 9 Beweisverfahren
 
-§ 12
+<sup>1</sup> Das Versicherungsgericht stellt unter Mitwirkung der Parteien die für den Entscheid erheblichen Tatsachen fest; es erhebt die notwendigen Beweise und ist in der Beweiswürdigung frei.
 
-Rechtsmittel
+<sup>2</sup> Den Parteien werden die Rechtsnachteile förmlich angedroht, die ihnen entstehen, wenn sie die Mitwirkung verweigern.
 
-1 Gegen den Entscheid des Schiedsgerichts kann gemäss dem Bundesgesetz über die Organisation der Bundesrechtspflege2 binnen 30
-Tagen seit der Zustellung beim Eidgenössischen Versicherungsgericht
-Verwaltungsgerichtsbeschwerde erhoben werden.
-2 Die Revision von Entscheiden des Schiedsgerichts richtet sich nach
-§ 22.
+<sup>3</sup> Sind Beweise erhoben worden, erhalten die Parteien Gelegenheit zur Stellungnahme.
 
-1
-2
+###### Art. 10 Aktenübermittlung
 
-NG 161.11
-SR 173.110
+<sup>1</sup> Der Versicherungsträger hat dem Versicherungsgericht sämtliche massgeblichen Unterlagen systematisch geordnet zu übermitteln.
 
-3
+###### Art. 11 Massgebende Verhältnisse
 
-264.1
-III.
+<sup>1</sup> Soweit sich aus der Natur der Streitsache nichts anderes ergibt, sind für die Beurteilung der Beschwerde oder der Klage die tatsächlichen und rechtlichen Verhältnisse im Zeitpunkt des angefochtenen Entscheides massgebend.
 
-VERFAHREN VOR DEM VERSICHERUNGSGERICHT
+###### Art. 12 Entscheid
 
-1.
+<sup>1</sup> Das Versicherungsgericht ist an die Begehren der Parteien nicht gebunden. Es kann eine Verfügung oder einen Einspracheentscheid zu Ungunsten der Beschwerde führenden Person ändern oder dieser mehr zusprechen, als sie verlangt hat, wobei den Parteien vorher Gelegenheit zur Stellungnahme sowie zum Rückzug der Beschwerde zu geben ist.
 
-Allgemeines
+###### Art. 13 Kosten
 
-§ 13
+<sup>1</sup> Die Verfahrenskosten richten sich nach Art. 18 des Gesetzes über die Kosten im Verfahren vor den Gerichten und den Justizbehörden (Prozesskostengesetz, PKoG)[^7].
 
-Verfahren
+###### Art. 14 Parteientschädigung
 
-1 Soweit in dieser Verordnung nichts anderes bestimmt wird, sind die
-Vorschriften der Zivilprozessordnung über das beschleunigte Verfahren
-sinngemäss anwendbar.
-2 Das Beweisverfahren vor Versicherungsgericht richtet sich im Rahmen dieser Verordnung nach den Vorschriften der Zivilprozessordnung.
+<sup>1</sup> Stellt die ganz oder teilweise obsiegende Partei einen entsprechenden Antrag oder ist dies gesetzlich vorgesehen, ist ihr eine angemessene Entschädigung zulasten der unterliegenden Partei zuzuerkennen.
 
-§ 14
+<sup>2</sup> Den am Verfahren beteiligten Versicherungsträgern wird in der Regel keine Parteientschädigung zugesprochen.
 
-Kosten
+# 3 Verfahren vor dem Schiedsgericht
 
-1 Das Verfahren ist grundsätzlich kostenlos; einer Partei, die sich
-leichtsinnig oder mutwillig verhält, können jedoch die Gerichtskosten
-auferlegt werden.
-2 Dem obsiegenden Beschwerdeführer kann eine Parteientschädigung
-zulasten des Beschwerdegegners zugesprochen werden.
+## 3.1 Allgemeines
 
-2.
-§ 15
+###### Art. 15 Zuständigkeit
 
-Beschwerdeverfahren
-Beschwerde
-1. Einreichung
+<sup>1</sup> Das Schiedsgericht beurteilt als einzige kantonale Instanz Streitigkeiten, für die das eidgenössische Sozialversicherungsrecht ein Schiedsgerichtsverfahren vorsieht.
 
-1 Die Beschwerde ist beim Versicherungsgericht schriftlich einzureichen.
-2 Der Beschwerde sind die angefochtene Verfügung, das Zustellkuvert, die Beweismittel und eine allfällige Vertretungsvollmacht beizulegen.
+###### Art. 16 Zusammensetzung
 
-§ 16
+<sup>1</sup> Das Schiedsgericht setzt sich zusammen aus dem Präsidium des Versicherungsgerichts sowie je einer Vertreterin oder einem Vertreter der Parteien.
 
-2. Form
+<sup>2</sup> Das Präsidium des Versicherungsgerichts hat den Vorsitz und bezeichnet auf Vorschlag der Parteien deren Vertreterinnen oder Vertreter. Reichen die Parteien binnen angemessener Frist keinen Vorschlag ein, bezeichnet das Präsidium die Vertreterinnen oder Vertreter.
 
-1 Die Beschwerde hat die genaue Bezeichnung der Parteien, das
-Rechtsbegehren, eine gedrängte Darstellung des Sachverhalts und
-eine kurze Begründung zu enthalten.
-2 Ist die Beschwerde mangelhaft, setzt der Vorsitzende dem Beschwerdeführer eine angemessene Frist zur Verbesserung und verbindet damit die Androhung, dass sonst auf die Beschwerde nicht eingetre-
+<sup>3</sup> Für die Vertreterinnen oder Vertreter der Parteien ist der Wohnsitz im Kanton Nidwalden nicht erforderlich.
 
-4
+<sup>4</sup> Ist ein Ausstand streitig, entscheidet das Präsidium des Versicherungsgerichts. Betrifft der Ausstand die oder den Vorsitzenden, entscheidet die Verwaltungskommission des Verwaltungsgerichts.
 
-264.1
-ten wird.
-§ 17
+###### Art. 17 Organisation
 
-Vernehmlassung
+<sup>1</sup> Das Versicherungsgericht stellt die betriebliche Organisation des Schiedsgerichts sicher.
 
-1 Der Vorsitzende stellt die Beschwerde dem Beschwerdegegner zu
-und fordert diesen auf, eine Vernehmlassung binnen 14 Tagen einzureichen; diese Frist kann auf begründetes Gesuch hin durch den Vorsitzenden verlängert werden.
-2 In der Vernehmlassung hat sich der Beschwerdegegner über die der
-Beschwerde zugrunde gelegten Tatsachen bestimmt und deutlich zu
-erklären.
-3 Die Vernehmlassung hat allfällige prozessuale Einwendungen, das
-Rechtsbegehren und eine kurze Begründung zu enthalten; die Beweismittel sind beizulegen oder, soweit möglich, zu bezeichnen.
+###### Art. 18 Kosten und Entschädigung
 
-§ 18
+<sup>1</sup> Das Schiedsgerichtsverfahren ist kostenpflichtig.
 
-Weiterer Schriftenwechsel
+<sup>2</sup> Die Entschädigung der Vertreterinnen und Vertreter der Beteiligten richtet sich nach den Bestimmungen des Gesetzes über die Entschädigung der Behörden (Entschädigungsgesetz)[^8].
 
-Sofern es notwendig erscheint, kann der Vorsitzende einen weiteren
-Schriftenwechsel anordnen.
-§ 19
+## 3.2 Verfahrensablauf
 
-Verhandlung
+###### Art. 19 Einleitung des Verfahrens
 
-Die Parteien werden in der Regel zur Verhandlung vorgeladen, soweit es das Bundesrecht vorsieht.
-1
+<sup>1</sup> Das Verfahren wird durch Einreichung einer Klageschrift eingeleitet.
 
-2 Rechtfertigen es die Umstände, kann ohne Parteiverhandlung aufgrund der Akten entschieden werden.
-3 Art. 85 Abs. 2 Buchstabe e des Bundesgesetzes über die Alters- und
-Hinterlassenenversicherung (AHVG)1 bleibt vorbehalten.
+<sup>2</sup> Die Gegenpartei erhält Gelegenheit zur Stellungnahme.
 
-3.
+###### Art. 20 Vermittlungsverfahren 1. Vermittlungsverhandlung
 
-Klagen
+<sup>1</sup> Die oder der Vorsitzende führt eine Vermittlungsverhandlung durch, wenn:
 
-§ 20
+- 1. dies durch das Bundesrecht vorgeschrieben ist;
+- 2. es beide Parteien verlangen; oder
+- 3. nach Einschätzung der oder des Vorsitzenden Aussicht auf gütliche Einigung besteht.
 
-Verfahren
+<sup>2</sup> Zur Durchführung der Vermittlungsverhandlung kann die oder der Vorsitzende weitere Mitglieder des Schiedsgerichts nach Massgabe von Art. 16 beiziehen.
 
-Für das Klageverfahren vor dem Versicherungsgericht gemäss dem
-AHVG und dem Bundesgesetz über die Militärversicherung2 sind die
-Paragraphen 13-19 und die Paragraphen 21 und 22 sinngemäss anwendbar.
-1
-2
+<sup>3</sup> Die Vermittlungsverhandlung ist nicht öffentlich.
 
-SR 831.10
-SR 833.1
+###### Art. 21 2. Vertretung und Verbeiständung
 
-5
+<sup>1</sup> Natürliche Personen erscheinen persönlich zur Vermittlungsverhandlung. Juristische Personen, Verwaltungsstellen und Behörden entsenden eine Person, die zu Vergleichsabschlüssen ermächtigt ist.
 
-264.1
-IV. RECHTSSCHUTZ
-§ 21
+<sup>2</sup> Die Parteien können sich verbeiständen lassen.
 
-Rechtsmittel
+###### Art. 22 3. Abschluss
 
-Gegen Entscheide des Versicherungsgerichts kann gemäss dem Bundesgesetz über die Organisation der Bundesrechtspflege binnen 30
-Tagen seit der Zustellung beim Eidgenössischen Versicherungsgericht
-Verwaltungsgerichtsbeschwerde erhoben werden.
-§ 22
+<sup>1</sup> Besteht Aussicht, dass sich die Parteien nach der Vermittlungsverhandlung aussergerichtlich einigen werden, kann die oder der Vorsitzende das Verfahren im Einvernehmen mit den Parteien sistieren.
 
-Revision
+<sup>2</sup> Wird der Prozess im Vermittlungsverfahren erledigt, wird eine Gerichtskostenpauschale gemäss Art. 23 PKoG[^9] erhoben. Sofern die Parteien nichts anderes vereinbart haben, wird sie ihnen bei einem Vergleich je zur Hälfte und in den übrigen Fällen nach richterlichem Ermessen auferlegt.
 
-Die Revision eines rechtskräftigen Entscheides des Versicherungsgerichts ist zulässig, wenn neue und wesentliche Tatsachen oder Beweismittel entdeckt werden oder wenn durch ein Verbrechen oder Vergehen auf das Urteil eingewirkt worden ist.
-1
+<sup>3</sup> Wird der Prozess im Vermittlungsverfahren erledigt, werden keine Parteientschädigungen zugesprochen. Abweichende Vereinbarungen der Parteien bleiben vorbehalten.
 
-2 Das Revisionsgesuch ist binnen 90 Tagen nach Entdeckung des
-Revisionsgrundes beim Versicherungsgericht schriftlich einzureichen;
-nach Ablauf von zehn Jahren seit der Urteilsfällung kann die Revision
-nur noch verlangt werden, wenn durch ein rechtskräftiges Strafurteil
-festgestellt ist, dass die Gegenpartei selbst durch ein Verbrechen oder
-Vergehen auf das Zustandekommen des angefochtenen Entscheides
-eingewirkt hat.
-3 Die Vorschriften über das Beschwerdeverfahren finden sinngemäss
-Anwendung.
+###### Art. 23 Schiedsgerichtsverfahren
 
-V.
+<sup>1</sup> Findet keine Vermittlungsverhandlung statt oder kann der Rechtsstreit im Vermittlungsverfahren nicht erledigt werden, wird der klägerischen Partei Gelegenheit gegeben, die Klagebegründung zu ergänzen und weitere Beweismittel einzureichen.
 
-SCHLUSSBESTIMMUNGEN
+<sup>2</sup> Im Übrigen richten sich der Schriftenwechsel und die Durchführung des Beweisverfahrens nach den Bestimmungen, wie sie vor dem Versicherungsgericht gelten.
 
-§ 23
+###### Art. 24 Revision
 
-Änderung der Ausführungsverordnung zum Bundesgesetz betreffend die Kranken- und Unfallversicherung
+<sup>1</sup> Die Revision eines rechtskräftigen Entscheids des Schiedsgerichts richtet sich nach dem VRG[^10].
 
-1 Titel und § 3 der Ausführungs-Verordnung vom 24. Dezember 1914
-zum Bundesgesetz betreffend die Kranken- und Unfallversicherung1
-werden aufgehoben.
-2 Die Ausführungsverordnung zum Bundesgesetz betreffend die Kranken- und Unfallversicherung lautet neu: ...
+# 4 Schlussbestimmungen
 
-1
+###### Art. 25 Vollzug
 
-6
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
 
-NG 742.12
+###### Art. 26 Änderung bisherigen Rechts 1. Einführungsverordnung zur Bundesgesetzgebung über die Invalidenversicherung
 
-264.1
-§ 24
+<sup>1</sup> Die Einführungsverordnung vom 2. September 1992 zur Bundesgesetzgebung über die Invalidenversicherung[^11] wird wie folgt geändert: …
 
-Rechtskraft
+###### Art. 27 2. Krankenversicherungsgesetz
 
-1 Diese Verordnung untersteht dem fakultativen Referendum; sie ist im
-Amtsblatt zu veröffentlichen.
-2 Sie tritt unter dem Vorbehalt der Genehmigung durch den Bundesrat
-gemäss Art. 46 des Organisationsgesetzes1 in Kraft und ist in die Gesetzessammlung aufzunehmen.
-3 Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere die Verordnung vom 4. Februar 1950 über die Organisation und das Verfahren des kantonalen Versicherungsgerichts in
-Militärversicherungssachen sowie die Verordnung vom 6. November
-1961 betreffend Organisation und Verfahren vor der kantonalen Rekursbehörde für die AHV.
+<sup>1</sup> Das Einführungsgesetz vom 25. Oktober 2006 zum Bundesgesetz über die Krankenversicherung (Krankenversicherungsgesetz, kKVG)[^12] wird wie folgt geändert: …
 
-1
+###### Art. 28 3. Verwaltungsrechtspflegegesetz
 
-NG 151.1
+<sup>1</sup> Das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRG)[^13] wird wie folgt geändert: …
 
-7
+###### Art. 29 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die Verordnung vom 18. November 1983 über die Sozialversicherungsrechtspflege[^14] wird aufgehoben.
+
+###### Art. 30 Inkrafttreten
+
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
+
+<sup>2</sup> Der Regierungsrat legt den Zeitpunkt des Inkrafttretens fest[^15].
+
+A 2016, 1169, 1604
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 29.06.2016 | 01.01.2017 | Erlass | Erstfassung | A 2016, 1169, 1604 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 29.06.2016 | 01.01.2017 | Erstfassung | A 2016, 1169, 1604 |
+
+[^1]: SR 830.1
+[^2]: NG 265.1
+[^3]: NG 261.1
+[^4]: SR 830.1
+[^5]: NG 261.1
+[^6]: NG 265.1
+[^7]: NG 261.2
+[^8]: NG 161.3
+[^9]: NG 261.2
+[^10]: NG 265.1
+[^11]: NG 741.2
+[^12]: NG 742.1
+[^13]: NG 265.1
+[^14]: A 1983, 1065
+[^15]: In Kraft seit 1. Januar 2017
