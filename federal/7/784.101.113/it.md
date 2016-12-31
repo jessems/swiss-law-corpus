@@ -4,28 +4,30 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Ordinanza dell'UFCOM del 9 dicembre 1997 sui servizi di telecomunicazione e gli elementi d'indirizzo"
 lang: "it"
-version: "2015-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20150901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20150901-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-784.101.113
 Ordinanza
-dell’Ufficio federale delle comunicazioni sui servizi
-di telecomunicazione e gli elementi d’indirizzo
-del 9 dicembre 1997 (Stato 1° settembre 2015)
+dell’UFCOM sui servizi di telecomunicazione
+e gli elementi d’indirizzo1
+
+784.101.113
+
+del 9 dicembre 1997 (Stato 1° gennaio 2017)
 
 L’Ufficio federale delle comunicazioni (UFCOM),
-visto l’articolo 28 della legge del 30 aprile 19971 sulle telecomunicazioni;
+visto l’articolo 28 della legge del 30 aprile 19972 sulle telecomunicazioni;
 visti gli articoli 7 capoverso 4, 15 capoverso 3, 16 capoverso 3, 17 capoverso 5,
 21 capoverso 2, 30 capoverso 3, 31 capoverso 5, 96 capoverso 2 e 105 capoverso 1
-dell’ordinanza del 9 marzo 20072 sui servizi di telecomunicazione;
+dell’ordinanza del 9 marzo 20073 sui servizi di telecomunicazione;
 visti gli articoli 2 capoverso 1, 13m capoverso 2, 18, 20 capoverso 3,
 24a capoverso 1, 24b, 24e capoverso 3, 24h capoverso 1, 31a e 52 capoverso 1
-dell’ordinanza del 6 ottobre 19973 concernente gli elementi d’indirizzo nel settore
+dell’ordinanza del 6 ottobre 19974 concernente gli elementi d’indirizzo nel settore
 delle telecomunicazioni;
 visti gli articoli 9 capoverso 3, 24 capoversi 3 e 4, 25 capoverso 1 lettera a e
-60 capoverso 1 dell’ordinanza del 5 novembre 20144 sui domini Internet,5
+60 capoverso 1 dell’ordinanza del 5 novembre 20145 sui domini Internet,6
 ordina:
 
 Art. 1
@@ -37,14 +39,17 @@ La presente ordinanza entra in vigore il 1° gennaio 1998.
 
 RU 1998 480
 1
-RS 784.10
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 25 nov. 2016, in vigore dal
+1° gen. 2017 (RU 2016 4631).
 2
-RS 784.101.1
+RS 784.10
 3
-RS 784.104
+RS 784.101.1
 4
-RS 784.104.2
+RS 784.104
 5
+RS 784.104.2
+6
 Nuovo testo giusta il n. I dell’O dell’UFCOM del 14 nov. 2014, in vigore dal
 1° gen. 2015 (RU 2014 4353).
 
@@ -54,14 +59,14 @@ Nuovo testo giusta il n. I dell’O dell’UFCOM del 14 nov. 2014, in vigore dal
 
 Telecomunicazioni
 
-Allegato 16
+Allegato 17
 (art. 1)
 
-Prescrizioni tecniche e amministrative relative ai servizi
-di telecomunicazione7
+Prescrizioni tecniche e amministrative relative ai servizi di
+telecomunicazione8
 
-6
 7
+8
 
 2
 
@@ -82,7 +87,7 @@ Prescrizioni tecniche e amministrative relative all’istradamento e alla locali
 
 Prescrizioni tecniche e amministrative relative alla segnalazione e alla
 pubblicazione delle interfacce per l’accesso alle reti di telecomunicazione
-(5a edizione)
+(6a edizione)
 
 5.
 
@@ -102,35 +107,35 @@ chiamante (2a edizione)
 
 Prescrizioni tecniche e amministrative relative alla segnalazione di interferenze sulle reti (1a edizione)
 
-Aggiornato dal n. II dell’O dell’UFCOM del 14 nov. 2014, in vigore dal 1° gen. 2015
-(RU 2014 4353).
+Aggiornato dal n. II delle O dell’UFCOM del 14 nov. 2014 (RU 2014 4353) e del 25 nov.
+2016, in vigore dal 1° gen. 2017 (RU 2016 4631).
 Il testo delle prescrizioni tecniche e amministrative non è pubblicato nella RU. È ottenibile presso l’UFCOM, rue de l’Avenir 44, casella postale, 2501 Bienne o consultabile
 all’indirizzo Internet: www.ufcom.admin.ch > L’UFCOM > Basi legali > Prassi
-d’esecuzione > Telecomunicazione
+d’esecuzione > Telecomunicazione.
 
 Servizi di telecomunicazione e elementi d’indirizzo. O dell’UFCOM
 
 784.101.113
-Allegato 28
+Allegato 29
 (art. 2)
 
 Piani nazionali di numerazione e prescrizioni tecniche e
-amministrative relative agli elementi d’indirizzo9
+amministrative relative agli elementi d’indirizzo10
 1.
 
 …
 
 2.
 
-Piano di numerazione E.164 (6a edizione)10
+Piano di numerazione E.164 (6a edizione)11
 
 3.
 
-Piano di numerazione Telex F.69 (2a edizione)11
+Piano di numerazione Telex F.69 (2a edizione)12
 
 4.
 
-Piano di numerazione X.12112
+Piano di numerazione X.12113
 
 5.
 
@@ -148,7 +153,7 @@ comunicazione (7a edizione)
 8.
 
 Prescrizioni tecniche e amministrative relative alla ripartizione dei numeri
-E.164 (15a edizione)
+E.164 (16a edizione)
 
 9.
 
@@ -165,21 +170,23 @@ edizione)
 14. Prescrizioni tecniche e amministrative relative all’attribuzione e alla gestione
 di nomi di dominio di secondo livello che dipendono dal dominio «.swiss»
 (1a edizione)
-15. Prescrizioni tecniche e amministrative relative all’utilizzazione degli elementi d’indirizzo senza attribuzione formale (3a edizione)
+15. Prescrizioni tecniche e amministrative relative all’utilizzazione degli elementi d’indirizzo senza attribuzione formale (4a edizione)
 
-8
 9
 
 10
+
 11
 12
+13
 
-Aggiornato dal n. II dell’O dell’UFCOM del 14 nov. 2014 (RU 2014 4353) e dal n. I
-dell’O dell’UFCOM del 14 ago. 2015, in vigore dal 1° set. 2015 (RU 2015 2769)
-I piani di numerazione e delle prescrizioni tecniche e amministrative non sono pubblicati
-nella RU. Sono ottenibili presso l’UFCOM, rue de l’Avenir 44, casella postale, 2501
-Bienne o consultabili all’indirizzo Internet www.ufcom.admin.ch > L’UFCOM > Basi
-legali > Prassi d’esecuzione > Telecomunicazione
+Aggiornato dal n. II dell’O dell’UFCOM del 14 nov. 2014 (RU 2014 4353), dal n. I
+dell’O dell’UFCOM del 14 ago. 2015 (RU 2015 2769) e dal n. II dell’O dell’UFCOM del
+25 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4631).
+I piani di numerazione e le prescrizioni tecniche e amministrative non sono pubblicati
+nella RU. Sono ottenibili presso l’UFCOM, rue de l’Avenir 44, casella postale,
+2501 Bienne o consultabili all’indirizzo Internet www.ufcom.admin.ch > L’UFCOM >
+Basi legali > Prassi d’esecuzione > Telecomunicazione.
 Approvato dalla ComCom il 29 ott. 2009.
 Approvato dalla ComCom il 28 feb. 2007.
 Approvato dalla ComCom il 9 dic. 1997.
