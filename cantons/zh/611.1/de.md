@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "611.1"
 title: "Rechnungslegungsverordnung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/132187/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/132193/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23543"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ das Handbuch für Rechnungslegung (Handbuch). Das Handbuch ist
 verbindlich.
 5 Der Regierungsrat legt den Anhang zur RLV abschliessend fest.
 
-1. 1. 15 - 87
+1. 1. 17 - 95
 
 1
 
@@ -129,7 +129,7 @@ Bio- und
 vermögen.
 Geotope
 
-1. 1. 15 - 87
+1. 1. 17 - 95
 
 3
 
@@ -213,10 +213,9 @@ C. Geldflussrechnung
 wird das Jahresergebnis nach der indirekten Methode bereinigt hin- Tätigkeit
 sichtlich:
 a. nicht geldwirksamer Erfolgsbuchungen,
-b. Veränderungen der nicht im Fonds enthaltenen Positionen des
-Umlaufvermögens und des kurzfristigen Fremdkapitals.
+b.12 Veränderungen der nicht in den flüssigen Mitteln enthaltenen Positionen des Umlaufvermögens und des kurzfristigen Fremdkapitals.
 
-1. 1. 15 - 87
+1. 1. 17 - 95
 
 5
 
@@ -239,10 +238,10 @@ b. wesentliche rechnungsrelevante Annahmen und Schätzungen,
 c. wesentliche Finanzrisikofaktoren,
 d. weitere Informationen zu den Positionen der Bilanz, Erfolgsrechnung, Geldflussrechnung und des Eigenkapitalnachweises,
 e. Eventualforderungen und -verbindlichkeiten,
-f. finanzielle Zusicherungen,
-g. wesentliche Ereignisse, die sich nach dem Bilanzstichtag zugetragen
-haben,
-h. Informationen über die Direktionen und die Staatskanzlei (Segmentinformation).
+f.
+finanzielle Zusicherungen,
+g. wesentliche Ereignisse, die sich nach dem Bilanzstichtag zugetragen haben,
+h.12 Segmentinformation.
 2 Die zusätzlichen Angaben sind Teil des Anhangs der konsolidierten Rechnung.
 
 Finanzielle
@@ -309,13 +308,13 @@ Einheiten
 § 28 dieser Verordnung erfüllt sind.
 2 Die Finanzdirektion ist gegenüber den konsolidierten Einheiten
 in Bezug auf die Konsolidierung weisungsberechtigt.
-§ 31. 1 Der Beteiligungsspiegel gemäss § 54 Abs. 3 CRG ist Teil Beteiligungsspiegel
-des Anhanges der konsolidierten Rechnung.
+§ 31. 1 Der Beteiligungsspiegel ist Teil des Anhanges der konsoli- Beteiligungsspiegel
+dierten Rechnung.12
 2 Im Beteiligungsspiegel werden alle Kapitalbeteiligungen des Kantons aufgeführt, die nicht konsolidiert werden.
 § 31 a.6 Die Vorsorgeverpflichtungen nach IPSAS 25 werden im VorsorgeAnhang der konsolidierten Rechnung ausgewiesen und mindestens verpflichtungen
 alle vier Jahre neu berechnet.
 
-1. 1. 15 - 87
+1. 1. 17 - 95
 
 7
 
@@ -402,7 +401,7 @@ Erstellung der Jahresrechnung und der konsolidierten Rechnung richtig und vollst
 5. Teil: Schlussbestimmungen
 § 43.8
 
-1. 1. 15 - 87
+1. 1. 17 - 95
 
 9
 
@@ -434,6 +433,8 @@ In Kraft seit 1. Januar 2012.
 In Kraft seit 1. Januar 2015.
 11 Fassung gemäss RRB vom 3. September 2013 (OS 69, 291; ABl 2013-09-13).
 In Kraft seit 1. Januar 2015.
+12 Fassung gemäss RRB vom 29. Juni 2016 (OS 71, 408; ABl 2016-07-08). In Kraft
+seit 1. Januar 2017.
 2
 
 10
@@ -443,7 +444,7 @@ Rechnungslegungsverordnung (RLV)
 611.1
 
 Anhang7, 11
-Liste der massgeblichen Standards und Abweichungen1
+A. Liste der massgeblichen Standards und Abweichungen1
 1.
 
 2.
@@ -500,7 +501,7 @@ Abschlussstichtag), Stand Dezember 2006.
 IPSAS 16, Investment Property (Als Finanzinvestition gehaltene
 Immobilien), Stand Dezember 2006.
 
-1. 1. 15 - 87
+1. 1. 17 - 95
 
 11
 
@@ -567,6 +568,6 @@ des Sektors Staat), Stand Dezember 2006, kommt nicht zur Anwendung.
 
 Die Standards können unter www.ifac.org/public-sector oder bei der Staatskanzlei eingesehen werden.
 
-1. 1. 15 - 87
+1. 1. 17 - 95
 
 13
