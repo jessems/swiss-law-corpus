@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.150.20"
 title: "Arrêté fixant les émoluments relatifs à la santé publique"
 lang: "fr"
-version: "2014-11-12"
-source: "https://www.lexfind.ch/tolv/64593/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/64594/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12406"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ novembre
 Arrêté
 fixant les émoluments relatifs à la santé publique
 
+Etat au
+er
+1 janvier 2017
+
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi concernant les émoluments, du 10 novembre 19201);
 vu la loi de santé du, 6 février 19952);
@@ -27,7 +31,7 @@ arrête:
 
 Emolument
 
-Article premier Les divers émoluments perçus pour les actes émanant du
+Article premier3) Les divers émoluments perçus pour les actes émanant du
 Conseil d'Etat et du département chargé de la santé publique sont fixés
 comme suit:
 
@@ -71,8 +75,6 @@ b) Autres professions de la santé:
 – Ostéopathe
 – Physiothérapeute
 – Podologue-pédicure
-– Sage-femme
-– Technicien-dentiste
 
 550.–
 550.–
@@ -82,7 +84,7 @@ b) Autres professions de la santé:
 550.–
 500.–
 
-400.400.400.400.400.400.400.400.400.400.400.400.400.400.-
+400.400.400.400.400.400.400.400.400.400.400.400.-
 
 o
 
@@ -91,10 +93,15 @@ FO 2014 N 46
 RSN 152.150
 2)
 RSN 800.1
+3)
+er
+Teneur selon A du 15 mars 2017 (FO 2017 N° 11) avec effet rétroactif au 1 janvier 2017
 
 1
 
 152.150.20
+–
+–
 1.2.
 –
 –
@@ -106,6 +113,11 @@ RSN 800.1
 1.3.
 
 Institutions
+
+Sage-femme
+Technicien-dentiste
+
+400.400.-
 
 Autres émoluments liés à l'autorisation pour:
 traitement de l'autorisation d'un professionnel
@@ -171,13 +183,8 @@ domicile et service extrahospitalier:
 2.2.
 –
 –
-–
-
-–
 
 2
-
-l'heure
 
 autorisation
 1.000.renouvellement de l'autorisation sans visite de
@@ -195,6 +202,9 @@ contrôle, dont:
 retrait de l'autorisation
 1.000.–
 Etablissement spécialisé:
+
+–
+
 autorisation
 renouvellement de l'autorisation sans visite de
 contrôle
@@ -205,11 +215,26 @@ contrôle, dont :
 - supplément visite ciblée
 retrait de l'autorisation
 
+–
+
+reconnaissance
+
+–
+
+l'heure
+
+des
+
+appartements
+
+avec
+
 1.000.100.max.
 2.000.100.500.300.max.
 1.000.-
 
 152.150.20
+encadrement
 2.3.
 –
 –
@@ -228,8 +253,6 @@ contrôle, dont:
 - supplément visite de contrôle
 - supplément visite ciblée
 retrait de l'autorisation
-
-autorisation
 
 –
 
@@ -264,8 +287,6 @@ contrôle, dont :
 retrait de l'autorisation
 
 –
-
-–
 2.6.
 
 2.000.100.max.
@@ -273,8 +294,7 @@ retrait de l'autorisation
 1.500.-
 
 Maison de naissance:
-
-–
+autorisation
 
 –
 
@@ -282,6 +302,12 @@ Equipements
 techniques lourds
 
 Hôpital et clinique:
+
+–
+
+–
+
+400.-
 
 max.
 2.000.100.max.
@@ -306,6 +332,10 @@ max.
 
 3. Mise en service d'équipements techniques lourds et d'autres
 équipements de médecine de pointe
+
+3
+
+152.150.20
 –
 
 autorisation, renouvellement, retrait
@@ -313,9 +343,6 @@ autorisation, renouvellement, retrait
 max.
 2.000.-
 
-3
-
-152.150.20
 Procédures liées à 4. Procédures liées à l'assurance obligatoire des soins
 l'assurancemaladie
 
@@ -426,23 +453,23 @@ l'heure
 
 Police des inhumations
 – laissez-passer pour cadavres
-– autorisation pour exhumation
-– autorisation
-du
-médecin
 
 4
 
 250.–
 
-250.–
-200.–
+150.–
 
 152.150.20
+– autorisation pour exhumation
+– autorisation
+du
+médecin
 cantonal lors d'une exhumation
 – autorisation d'agrandissement et
 d'aménagement d'un cimetière
 
+200.–
 250.–
 
 l'heure
@@ -490,7 +517,7 @@ Autres
 émoluments
 
 Art. 4 L'arrêté d'exécution de la loi du 10 novembre 1920 concernant les
-émoluments, du 7 janvier 19213), est applicable pour le surplus.
+émoluments, du 7 janvier 19214), est applicable pour le surplus.
 
 Abrogation
 
@@ -510,7 +537,7 @@ Le présent arrêté entre en vigueur immédiatement.
 Il sera publié dans la Feuille officielle et inséré au recueil de la législation
 neuchâteloise.
 
-3)
+4)
 
 RSN 152.150.10
 
