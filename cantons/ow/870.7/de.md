@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "870.7"
 title: "Gesetz über die familienergänzende Kinderbetreuung"
 lang: "de"
-version: "2008-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/870.7/versions/605/show_as_json"
+version: "2017-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/870.7/versions/1604/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13669"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die familienergänzende Kinderbetreuung
 
-vom 29.11.2007 (Stand 01.01.2008)
+vom 29.11.2007 (Stand 01.01.2017)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -35,7 +35,7 @@ beschliesst:
 
 ###### Art. 3 b. des Kantons
 
-<sup>1</sup> Der Kanton unterstützt die familienergänzende Kinderbetreuung, indem er die Hälfte der Kosten der Gemeindebeiträge übernimmt.
+<sup>1</sup> Der Kanton unterstützt die familienergänzende Kinderbetreuung, indem er 40 Prozent der Kosten der Gemeindebeiträge übernimmt. \*
 
 ###### Art. 4 Zuständigkeiten
 
@@ -44,7 +44,7 @@ beschliesst:
 - a. den Elternbeitrag nach Art. 8 dieses Gesetzes;
 - b. die kantonalen Normkosten für Kindertagesstätten sowie den Stundenansatz für Tagesfamilien nach Art. 9 dieses Gesetzes.
 
-<sup>2</sup> Das Sicherheits- und Justizdepartement[^2] bestimmt nach Anhörung der Einwohnergemeinden die kantonalen Qualitätsrichtlinien nach Art. 5 dieses Gesetzes.
+<sup>2</sup> Das Sicherheits- und Sozialdepartement{[^2] bestimmt nach Anhörung der Einwohnergemeinden die kantonalen Qualitätsrichtlinien nach Art. 5 dieses Gesetzes.
 
 ###### Art. 5 Anerkannte Betreuungseinrichtungen
 
@@ -104,11 +104,21 @@ beschliesst:
 
 ###### Art. 11 Evaluation
 
-<sup>1</sup> Das Sicherheits- und Justizdepartement sorgt für eine Evaluation der Massnahmen nach diesem Gesetz und erstattet darüber innert drei Jahren nach Inkrafttreten dem Regierungsrat, dem Kantonsrat und den Gemeinden Bericht und unterbreitet Vorschläge für das weitere Vorgehen.
+<sup>1</sup> Das Sicherheits- und Sozialdepartement sorgt für eine Evaluation der Massnahmen nach diesem Gesetz und erstattet darüber innert drei Jahren nach Inkrafttreten dem Regierungsrat, dem Kantonsrat und den Gemeinden Bericht und unterbreitet Vorschläge für das weitere Vorgehen.
 
 ###### Art. 12 Inkrafttreten
 
 <sup>1</sup> Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.[^7] Es unterliegt dem fakultativen Referendum.
+
+Informationen zum Erlass
+
+Ursprüngliche Fundstelle: OGS 2007, 73
+
+Ursprüngliches Inkrafttreten: 1. Januar 2008 (OGS 2008, 5)
+
+Geändert durch:
+
+- das Gesetz über das Konsolidierungs- und Aufgabenüberprüfungspaket vom 19. Mai 2016 (OGS 2016, 35), Botschaft und Vorlage des Regierungsrats vom 15. Dezember 2015, Kantonsratssitzungen vom 14. April und 19. Mai 2016 (22.15.07), in Kraft seit 1. Januar 2017 (OGS 2016, 35 und 44)
 
 OGS 2007, 73
 
@@ -117,15 +127,17 @@ OGS 2007, 73
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 29.11.2007 | 01.01.2008 | Erlass | Erstfassung | OGS 2007, 73 |
+| 19.05.2016 | 01.01.2017 | Art. 3 Abs. 1 | geändert | OGS 2016, 35 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 29.11.2007 | 01.01.2008 | Erstfassung | OGS 2007, 73 |
+| Art. 3 Abs. 1 | 19.05.2016 | 01.01.2017 | geändert | OGS 2016, 35 |
 
 [^1]: GDB 101.0
-[^2]: Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) auf 1. Juli 2008 angepasst. Diese Anpassung wurde auch in Art. 11 vorgenommen
+[^2]: Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) auf den 1. Juli 2008 (OGS 2008, 49) und auf den 1. Juli 2022 (OGS 2022, 20) angepasst. Die Anpassung wurde im ganzen Erlass vorgenommen.
 [^3]: SR 211.222.338
 [^4]: SR 211.222.338
 [^5]: GDB 870.1
