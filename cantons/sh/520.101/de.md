@@ -1,460 +1,282 @@
 ---
 jurisdiction: "SH"
 number: "520.101"
-title: "Verordnung über den Zivilschutz"
+title: "Kantonale Zivilschutzverordnung"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/71530/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/71532/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14152"
 format: "pdf"
 ---
 
 520.101
 
-Verordnung über den Zivilschutz
-(Kantonale Zivilschutzverordnung, KZSV)
-vom 16. Dezember 2003
+Kantonale Zivilschutzverordnung (KZSV)
+vom 6. Dezember 2016
 
 Der Regierungsrat des Kantons Schaffhausen,
-gestützt auf das Bundesgesetz über den Bevölkerungsschutz und
-den Zivilschutz (Bevölkerungs- und Zivilschutzgesetz, BZG) vom 4.
-Oktober 2002 1) , die Verordnung über den Zivilschutz (Zivilschutz2)
-, Art. 18 Abs. 4, Art.
-verordnung, ZSV) vom 5. Dezember 2003
-29 Abs. 5 und Art. 42 Abs. 2 des Gesetzes über Organisation und
-Schutzmassnahmen bei ausserordentlichen Ereignissen (Katastrophen- und Nothilfegesetz) vom 26. Juni 1995 3) ,
-verordnet:
+gestützt auf Art. 2 Abs. 2 des Zivilschutzgesetzes (ZSG) vom 22. August 2016 1),
+beschliesst:
 
 I.
 
-Allgemeine Bestimmungen
-
-§ 1
-Im Rahmen des Bevölkerungsschutzes stellt der Zivilschutz insbe- Zweck
-sondere bei ausserordentlichen Ereignissen und ausserordentlichen Lagen den Schutz der Bevölkerung, die Betreuung von
-Schutz suchenden Personen, den Schutz der Kulturgüter und die
-Unterstützung der Führungsorgane der anderen Partnerorganisationen sicher. Seine Mittel ermöglichen einen selbständigen oder ergänzenden und längerfristigen Einsatz im Rahmen der Katastrophen- und Nothilfe. Der Zivilschutz leistet zudem entsprechende
-Instandstellungsarbeiten sowie Einsätze zugunsten der Gemeinschaft.
-§ 2
-1
-Das Amt für Militär und Zivilschutz ist zuständig für den Vollzug Zuständigkeit
-der eidgenössischen und kantonalen Vorschriften über den Zivil- und
 Organisation
-schutz und den Bevölkerungsschutz.
 
-Amtsblatt 2003, S. 1811.
+§1
+Die Hauptabteilung Bevölkerungsschutz und Armee der Schaffhau- Zuständigkeit
+ser Polizei ist die für den Zivilschutz zuständige Verwaltungsstelle
+des Kantons.
+2 Sie betreibt die Zivilschutzorganisation sowie die Zivilschutzstelle.
+3
+Sie erfüllt sämtliche Aufgaben im Zivilschutz, die dem Kanton übertragen sind und für die keine andere Behörde zuständig ist.
+1
+
+§2
+1
+Die Zivilschutzorganisation (ZSO) wird von der Kommandantin Zivilschutzorganisation
+oder dem Kommandanten geführt.
+2
+Sie besteht aus Einsatzformationen, die mit folgenden Aufgaben
+betraut sind:
+a) Führungsunterstützung,
+b) Betreuung,
+c) Technische Hilfe,
+d) Kulturgüterschutz,
+e) Logistik,
+f) Unterstützung der Partnerorganisationen.
+
+Amtsblatt 2016, S. 2013
 Schaffhauser Rechtsbuch 1997
 
-1/2004
+1/2017
 
 1
 
 520.101
 
-Kantonale Zivilschutzverordnung
+Kantonale Zivilschutzverordnung (KZSV)
 
+Dienstgrade
+und Beförderung
+
+Die Zivilschutzkommandantin oder der Zivilschutzkommandant bekleidet den Grad eines Oberstleutnants, seine Stellvertretung den
+Grad eines Majors.
 2
-Es koordiniert den Bevölkerungsschutz und die Katastrophenvorsorge mit den Partnerorganisationen und dem kantonalen Führungsstab und betreibt zugunsten der Gemeinden und des Kantons
-eine kantonale Zivilschutzorganisation.
-3
-Die kantonale Zivilschutzorganisation gliedert sich für die Aufgabenerfüllung in die Ressorts «Ausbildung, Einsatz und Kommando»
-sowie «Schutzbauten».
+Die Hauptabteilung Bevölkerungsschutz und Armee legt die weiteren Dienstgrade fest. Diese sind dem Finanzdepartement zur Genehmigung zu unterbreiten.
+3 Die hauptamtlichen Mitarbeitenden der ZSO werden von der Vorsteherin oder dem Vorsteher des Finanzdepartementes befördert.
+4 Die ZSO kann Schutzdienstpflichtige befördern, wenn sie die erforderliche Ausbildung erfolgreich absolviert haben. Die Hauptabteilungsleiterin oder der Hauptabteilungsleiter Bevölkerungsschutz und
+Armee genehmigt die Beförderungen.
+5 Es besteht kein Rechtsanspruch auf eine Beförderung zu einem
+bestimmten Grad.
 
-Kantonale
-Zivilschutzorganisation;
-a) Ausbildung,
-Einsatz und
-Kommando
-
-b) Schutzbauten
-
-2
-
-§ 3
+§3
 1
-Das Ressort «Ausbildung, Einsatz und Kommando» stellt insbesondere die Grund- und die Kaderausbildung, die Durchführung der
-Wiederholungskurse sowie die Einsatzbereitschaft und die zeitund lagegerechte Führung der Zivilschutzeinheiten und deren
-Sachmittel sowie den Betrieb und Unterhalt von Schutzräumen und
-Zivilschutzanlagen in Zusammenarbeit mit dem Ressort «Schutzbauten» sicher.
-2
-Die Einsatzformationen und deren Mittel haben sich nach dem
-Gefährdungspotenzial im Kanton Schaffhausen zu richten und
-werden vom Ressortleiter als Kommandant geführt. Sie gliedern
-sich in die folgenden Fachgebiete:
-a) Führungsunterstützung;
-b) Betreuung;
-c) Pionierdienst;
-d) Kulturgüterschutz;
-e) Logistik;
-f) weitere Unterstützungsformationen, insbesondere Sanitätsunterstützung und Polizeiunterstützung;
-3
-Die Organisationsstruktur der Einsatzformationen und deren regionale Verteilung bedarf der Genehmigung durch das zuständige
-Departement.
-§ 4
-Das Ressort «Schutzbauten» stellt den Bau und die Erneuerung
-der öffentlichen Schutzräume und Zivilschutzanlagen, den baulichen Kulturgüterschutz sowie den privaten Schutzraumbau sicher.
-2
-Es stellt die Erhebung und die Verwaltung der Ersatzbeiträge sowie deren Verwendung gemäss dem Bundesrecht sicher.
-1
-
-Schaffhauser Rechtsbuch 1997
-
-520.101
-
-Kantonale Zivilschutzverordnung
 
 II.
 
-Dienstpflicht, Einteilung und Ausbildung
+Einteilung, Ausbildung und Aufgebot
 
-§ 5
-1
-Die Schutzdienstpflicht und die Rekrutierung richtet sich nach Schutzdienstpflicht und
-Bundesrecht.
-Einteilung
+§4
+Rekrutierung,
+Entlassung und
+Ausschluss
+
+Die Dienstpflicht und die Rekrutierung der Schutzdienstpflichtigen
+richten sich nach Bundesrecht.
 2
-Das Amt für Militär und Zivilschutz entscheidet über die Einteilung
-der Schutzdienstpflichtigen in die Zivilschutzeinheiten sowie
-a) über die Verpflichtung, Kaderfunktionen zu übernehmen (Art.
-26 Abs. 2 BZG);
-b) über Gesuche für die Übernahme des freiwilligen Schutzdienstes (Art. 15 BZG);
-c) über Gesuche für die vorzeitige Entlassung aus der Schutzdienstpflicht (Art. 20 BZG);
-d) den Ausschluss aus der Schutzdienstpflicht (Art. 21 BZG).
-§ 6
+Die ZSO entscheidet über
+a) die Verpflichtung, Kaderfunktionen zu übernehmen;
+b) Gesuche für die Übernahme des freiwilligen Schutzdienstes;
+c) Gesuche für die überörtliche Einteilung;
+d) Gesuche für die vorzeitige Entlassung aus der Schutzdienstpflicht;
+e) den Ausschluss aus der Schutzdienstpflicht.
+3 Gesuche nach Abs. 2 lit. b – d sind schriftlich an die ZSO zu richten.
 1
-Die Ausbildung im Zivilschutz richtet sich nach den bundesrechtli- Ausbildung und
-zur
-chen Vorgaben. Die Ausbildungsinhalte berücksichtigen das Ge- Aufgebot
-Ausbildung
-fährdungspotenzial und die Einsatzschwerpunkte im Kanton
-Schaffhausen.
+
+§5
+Sicherheitsempfindliche Funktionen
+
 2
-Das Amt für Militär und Zivilschutz bietet die Schutzdienstpflichtigen zur Grundausbildung, Kaderausbildung, Weiterbildung, zu den
-Wiederholungskursen sowie zum Dienst in der Zivilschutzverwaltung auf.
-3
-Das Aufgebot ist den Schutzdienstpflichtigen mindestens sechs
-Wochen vor Dienstbeginn zuzustellen. Gesuche um Dienstverschiebung und Urlaubsgesuche sind an das Amt für Militär und Zivilschutz zu richten.
-§ 7
-Das Amt für Militär und Zivilschutz koordiniert die interkantonale Interkantonale
-Zusammenarbeit im Bereich der Aus- und Weiterbildung und kann Ausbildungszusammenhierzu namentlich Ausbildungsanlässe mit den Nachbarkantonen arbeit
-organisieren oder veranlassen.
+
+Schutzdienstpflichtige können für die Ausübung sicherheitsempfindlicher Funktionen, insbesondere zugunsten der kantonalen Führungsorganisation (KFO), der Schaffhauser Polizei und der Zivilschutzstelle, mit ihrem Einverständnis einer Sicherheitsüberprüfung
+gemäss Art. 10 der Verordnung über die Personensicherheitsprüfungen unterzogen werden.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2004
+Kantonale Zivilschutzverordnung (KZSV)
+
+520.101
+
+§6
+1
+Die ZSO legt jährlich das Ausbildungsprogramm für das kommende AusbildungsJahr fest. Dieses enthält Angaben über die Art und das Datum der dienste
+Kurse. Es ist der Hauptabteilung Bevölkerungsschutz und Armee zur
+Genehmigung zu unterbreiten.
+2 Die Schutzdienstpflichtigen werden von der Zivilschutzstelle durch
+das öffentliche Aufgebotstableau und das persönliche Aufgebot zu
+den Ausbildungsdiensten aufgeboten.
+3 Das öffentliche Aufgebot wird spätestens Ende November des Vorjahres elektronisch auf der Internetseite des Kantons Schaffhausen
+aufgeschaltet. Die Angehörigen des Zivilschutzes haben sich frühzeitig über ihre Dienstpflicht durch das öffentliche Aufgebot zu informieren.
+4 Das persönliche Aufgebot wird den Schutzdienstpflichtigen mindestens sechs Wochen vor Dienstbeginn schriftlich zugestellt.
+Schutzdienstpflichtige, die 14 Tage vor Beginn des Dienstes das
+persönliche Aufgebot noch nicht erhalten haben, melden dies unverzüglich der Zivilschutzstelle.
+
+§7
+Für die Anordnung von Einsätzen bei bevölkerungsschutzrelevan- Einsätze bei beten Ereignissen ist die KFO oder die ZSO zuständig. Findet der Ein- völkerungssatz in einem anderen Kanton oder im grenznahen Ausland statt, ist schutzrelevanten Ereignissen
+vorgängig die Zustimmung des Regierungsrates einzuholen.
+2 Die Zivilschutzformationen sind über die Einsatzzentrale der
+Schaffhauser Polizei zu beantragen.
+3
+Die Frist und die Form des Aufgebotes der Schutzdienstpflichtigen
+richten sich nach der Art des Ereignisses.
+1
+
+§8
+Gesuche für Einsätze zugunsten der Gemeinschaft sind mindes- Einsätze zugunsten der Getens ein Jahr im Voraus der ZSO zuzustellen.
+meinschaft
+2 Sie entscheidet nach Rücksprache mit dem Bund über die Bewilligung der Gesuche.
+1
+
+§9
+Die Hauptabteilung Bevölkerungsschutz und Armee erlässt zur Re- Dienstbetrieb
+gelung des Dienstbetriebes ein Dienstreglement, welches die
+Rechte und Pflichten der Schutzdienstpflichtigen festlegt. Dieses ist
+dem Finanzdepartement zur Genehmigung zu unterbreiten.
+
+Schaffhauser Rechtsbuch 1997
+
+1/2017
 
 3
 
 520.101
 
-Kantonale Zivilschutzverordnung
+Kantonale Zivilschutzverordnung (KZSV)
+
+Dienstverschiebung, Urlaub
+und Krankheit
+
+Gesuche um Dienstverschiebung und Urlaube sind vom Schutzdienstpflichtigen der Zivilschutzstelle bis spätestens 10 Tage vor
+Dienstbeginn schriftlich einzureichen. Sie sind zu begründen, zu datieren und vom Schutzdienstpflichtigen zu unterzeichnen.
+2 Die Zivilschutzstelle entscheidet über das Gesuch. Ein Anspruch
+auf Verschiebung besteht nicht.
+3 Schutzdienstpflichtige, deren Dienstleistung auf ihr Gesuch hin verschoben worden ist, haben keinen Anspruch auf Nachholung des
+Dienstes im gleichen Kalenderjahr.
+4 Schutzdienstpflichtige, die aus gesundheitlichen Gründen nicht einrücken können, haben die Zivilschutzstelle unverzüglich zu orientieren und ihr innert fünf Tage unaufgefordert ein ärztliches Zeugnis
+sowie das Dienstbüchlein zuzustellen.
+
+§ 10
+1
 
 III.
 
-Einsatzzentrale
-der
-Schaffhauser
-Polizei
+Material
 
-Aufgebot durch
-die Gemeinden
+§ 11
+Material der
+ZSO
 
-Aufgebot durch
-kantonale
-Behörden
+Persönliche
+Ausrüstung
 
-Zuweisung zur
-Zusammenarbeit
+Die ZSO bestimmt Art und Umfang des Materials und hält dieses
+in einem Inventar fest. Sie kontrolliert periodisch dessen Lagerung
+und Zustand.
+2 Die Gemeinden und die Partnerorganisationen können von der
+ZSO Material ausleihen, solange die ZSO das Material selbst nicht
+benötigt.
+3 Die Entlehner bezeichnen für das ausgeliehene Material eine verantwortliche Person. Sie lagern, unterhalten und verwalten das Material auf eigene Kosten.
+1
+
+§ 12
+1 Die Schutzdienstpflichtigen erhalten eine persönliche Ausrüstung.
+2 Sie geben die persönliche Ausrüstung bei ihrer Entlassung aus
+dem Zivilschutz oder beim Wegzug aus dem Kanton wieder ab.
+
+IV. Schutzbauten
+§ 13
+Ersatzbeiträge
+für Schutzbauten
 
 4
 
-Aufgebot für Zivilschutzeinsätze
-
-§ 8
-1
-Für Ernstfalleinsätze fordert die aufbietende Behörde Zivilschutzformationen bei der Einsatzzentrale der Schaffhauser Polizei an.
-2
-Die Einsatzzentrale der Schaffhauser Polizei bietet in Absprache
-mit dem Zivilschutzkommandanten die angeforderten Zivilschutzformationen durch ein geeignetes Alarmierungsmittel auf.
-§ 9
-1
-Die Gemeinden und die Feuerwehren können Zivilschutzformationen anfordern bei Katastrophen und in Notlagen, welche ihr Gemeindegebiet betreffen. Das Aufgebot ist an die Einsatzzentrale
-der Schaffhauser Polizei zu richten.
-2
-Die Gemeinden können einzelne Zivilschutzformationen während
-Wiederholungskursen für Instandstellungsarbeiten oder für Einsätze zugunsten der Gemeinschaft einsetzen. Entsprechende Gesuche sind frühzeitig an das Amt für Militär und Zivilschutz zu richten.
-Dieses entscheidet unter Berücksichtigung des Ausbildungsprogrammes über die Gesuche.
-§ 10
-1
-Der Regierungsrat, das zuständige Departement, das Amt für Militär und Zivilschutz sowie die Schaffhauser Polizei können Zivilschutzformationen anfordern bei Katastrophen und in Notlagen,
-welche mehrere Gemeinden betreffen oder wenn der Einsatz von
-Zivilschutzformationen erforderlich ist, um die öffentliche Sicherheit
-und Versorgung zu gewährleisten oder die nötigen Schutz- und
-Rettungsmassnahmen durchführen zu können. Das Aufgebot ist an
-die Einsatzzentrale der Schaffhauser Polizei zu richten.
-2
-Das Amt für Militär und Zivilschutz kann Zivilschutzformationen für
-Instandstellungsarbeiten und für Einsätze zugunsten der Gemeinschaft aufbieten.
-§ 11
-Bei Ernstfalleinsätzen werden die Zivilschutzformationen der kommunalen oder kantonalen Einsatzleitung zur Zusammenarbeit zugewiesen. Das Kommando der Zivilschutzformationen unterstützt
-die Einsatzleitung.
+1 Die Hauptabteilung Bevölkerungsschutz und Armee legt die Ersatzbeiträge für Schutzbauten fest, zieht diese ein und verwaltet sie in
+einem kantonalen Ersatzabgabe-Fonds. Über die erhobenen Ersatzbeiträge und deren Verwendung wird eine Kontrolle geführt. Die
+Höhe der erhobenen Ersatzbeiträge wird jährlich veröffentlicht.
 
 Schaffhauser Rechtsbuch 1997
+
+Kantonale Zivilschutzverordnung (KZSV)
 
 520.101
 
-Kantonale Zivilschutzverordnung
+2 Die Ersatzbeiträge sind von der Hauptabteilung Bevölkerungsschutz und Armee nach den Vorgaben des Bundesrechts zweckgebunden zu verwenden für:
+a) die Erstellung, die Ausrüstung, den Betrieb, den Unterhalt und
+die Werterhaltung von öffentlichen Schutzräumen;
+b) die Finanzierung zusätzlicher Schutzplätze, die in Schutzräumen
+privater und öffentlicher Bauherren erstellt werden;
+c) die Deckung der Betriebs- und Unterhaltskosten der Schutzanlagen, soweit sie den jährlichen Pauschalbeitrag des Bundes übersteigen;
+d) die Planung und Durchführung der periodischen Kontrollen der
+Schutzräume und Zivilschutzanlagen;
+e) die Alarmierung der Bevölkerung;
+f) weitere Massnahmen des Zivilschutzes, insbesondere im Bereich der Anschaffung von Material und Fahrzeugen, der Ausbildung, der Führungseinrichtungen und des Kulturgüterschutzes.
 
-§ 12
-Ausserkantonale Einsätze von Zivilschutzformationen sowie Ein- Einsätze in
-sätze im grenznahen Ausland benötigen die Zustimmung des zu- anderen
-Kantonen und
-ständigen Departementes.
-im grenznahen
-Ausland
-
-IV.
-
-Material
-
-§ 13
-1
-Das standardisierte Zivilschutzmaterial der Gemeinden, das vom Übernahme des
-Bund beschafft und vom Bund oder Kanton subventioniert oder mit kommunalen
-ZivilschutzErsatzbeiträgen finanziert wurde, geht ohne Verrechnung an die materials
-kantonale Zivilschutzorganisation über.
-2
-Zivilschutzmaterial der Gemeinden, das nicht unter Absatz 1 fällt,
-wird zum Zeitwert von der kantonalen Zivilschutzorganisation übernommen. Die Gemeinden erstellen ein entsprechendes Inventar.
 § 14
-1
-Soweit es für den Einsatz von Zivilschutzformationen in der be- Dezentral
-troffenen Region notwendig und sinnvoll ist, können Teile des Ma- gelagertes
-Material
-terials der kantonalen Zivilschutzorganisation dezentral gelagert
-werden. Die kantonale Zivilschutzorganisation legt fest, welches
-Material dezentral zu lagern ist, erstellt entsprechende Inventare
-und regelt den allfälligen Gebrauch des Materials durch die Partnerorganisationen des Bevölkerungsschutzes sowie die entsprechenden Kostenfolgen.
+1 Die Schutzanlagen der Gemeinden stehen der ZSO bei bevölkeSchutzanlagen
+rungsschutzrelevanten Ereignissen und zu Ausbildungszwecken der Gemeinden
+kostenlos zur Verfügung. Sie müssen für die ZSO jederzeit zugänglich sein.
 2
-Das von der kantonalen Zivilschutzorganisation nicht benötigte
-Material (Reservematerial) kann von den Gemeinden leihweise bezogen und benutzt werden. Die Gemeinden führen über das leihweise erhaltene Material ein Inventar, bezeichnen eine verantwortliche Person und lagern, unterhalten und verwalten dieses auf eigene Kosten.
-3
-Die kantonale Zivilschutzorganisation kontrolliert periodisch die
-Lagerung und den Zustand des in den Gemeinden gelagerten oder
-an diese ausgeliehenen Materials.
-4
-Die kantonale Zivilschutzorganisation kann jederzeit über das in
-den Gemeinden gelagerte oder an diese ausgeliehene Material
-verfügen.
+Eine dauerhafte Nutzung einer Schutzanlage durch die ZSO ist mittels Vereinbarung mit der Gemeinde zu regeln.
+3 Die Schutzanlagen der Gemeinden dürfen nur soweit zivilschutzfremd genutzt werden, als sie rechtzeitig für die vorgesehene Nutzung betriebsbereit gemacht werden können. Eine zivilschutzfremde
+Nutzung von Schutzanlagen wird durch die Hauptabteilung Bevölkerungsschutz und Armee geprüft und bewilligt.
+
+VI. Gebühren-, Straf- und Schlussbestimmungen
+§ 15
+Die Hauptabteilung Bevölkerungsschutz und Armee erlässt für die Gebühren
+ZSO und den Bereich Schutzbauten, eine Gebührenordnung für ihre
+Verwaltungshandlungen. Die Gebührenordnung ist dem Finanzdepartement zur Genehmigung zu unterbreiten.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2004
+1/2017
 
 5
 
 520.101
 
-Kantonale Zivilschutzverordnung
+Kantonale Zivilschutzverordnung (KZSV)
 
-V.
+Strafverfolgung
 
-Schutzräume
+Zuständig für die Strafverfolgung gemäss Art. 70 des Bevölkerungs- und Zivilschutzgesetzes 2) sind die ordentlichen Strafverfolgungsbehörden gemäss der Strafprozessordnung 3).
+2 Bei leichten Fällen kann die ZSO eine Verwarnung aussprechen.
 
-Zivilschutzanlagen
-
-Kostentragung
-
-Zivilschutzfremde Nutzung
-von Schutzbauten
-
-6
-
-Schutzräume und Zivilschutzanlagen
-
-§ 15
-1
-Die Baupflicht von Schutzräumen richtet sich nach dem Bundesrecht.
-2
-Das Amt für Militär und Zivilschutz steuert den Schutzraumbau
-nach den Vorgaben des Bundes und
-a) genehmigt die Projekte für den privaten Schutzraumbau;
-b) entscheidet über die Ausnahmen von der Schutzraumbaupflicht;
-c) entscheidet über die Erstellung von gemeinsamen Schutzräumen;
-d) entscheidet über die Aufhebung von Schutzräumen;
-e) nimmt die Kontrolltätigkeit nach den Vorgaben des Bundesrechts wahr.
-3
-Die Baubewilligungsbehörden sind verpflichtet, dem Amt für Militär und Zivilschutz vor Erteilung der Baubewilligung die Projekte für
-den Schutzraumbau beziehungsweise die Gesuche um Befreiung
-von der Schutzraumbaupflicht zu unterbreiten.
 § 16
-Das Amt für Militär und Zivilschutz legt nach den Vorgaben des
-Bundes den Bedarf an Schutzanlagen fest und sorgt für die Erstellung, die Ausrüstung, den Unterhalt und die Erneuerung der Kommandoposten, Bereitstellungsanlagen und geschützten Sanitätsstellen und nimmt die entsprechende Kontrolltätigkeit wahr.
+1
+
 § 17
-1
-Der Kanton trägt die Kosten für den Bau, die Erneuerung, den Betrieb und den Unterhalt der öffentlichen Schutzräume, der Zivilschutzanlagen und der übrigen Zivilschutzeinrichtungen.
-2
-Im Rahmen des Unterhaltes werden den Gemeinden, welche Eigentümer entsprechender Anlagen sind, die Kosten für Strom,
-Wasser, Abwasser und die Gebäudeversicherung für die jeweilige
-Anlage vergütet.
+Aufhebung bisherigen Rechts
+
+Inkrafttreten
+
+Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über
+den Zivilschutz (Kantonale Zivilschutzverordnung, KZSV) vom
+16. Dezember 2003 aufgehoben.
 § 18
-1
-Öffentliche Schutzräume, Zivilschutzanlagen und -einrichtungen
-dürfen nur soweit zivilschutzfremd genutzt werden, als sie rechtzeitig für die Nutzung, die nach Bewilligung vorgesehen ist, betriebsbereit gemacht werden können.
-Schaffhauser Rechtsbuch 1997
+1 Diese Verordnung tritt am 1. Januar 2017 in Kraft.
+2 Sie ist im Amtsblatt zu veröffentlichen 4) und in die kantonale Gesetzessammlung aufzunehmen.
 
-520.101
-
-Kantonale Zivilschutzverordnung
-
-2
-Das Amt für Militär und Zivilschutz kann mit Gemeinden oder Privatpersonen Vereinbarungen über die zivilschutzfremde Nutzung
-von Zivilschutzanlagen und die entsprechenden finanziellen Folgen
-abschliessen.
-
-VI.
-
-Ersatzbeiträge
-
-§ 19
-1
-Erstellen Hauseigentümer und -eigentümerinnen keinen privaten Zuständigkeit
-Schutzraum, so haben sie gemäss den Bestimmungen des Bun- und
-Verwendung
-desrechts vor Baubeginn einen Ersatzbeitrag zu entrichten.
-2
-Bei gedecktem Schutzplatzbedarf in einer Gemeinde entscheidet
-das Amt für Militär und Zivilschutz, inwieweit Schutzräume zu
-erstellen oder Ersatzbeiträge zu leisten sind und legt nach den
-Vorgaben des Bundes die Höhe der Ersatzbeiträge fest. Die Höhe
-der Ersatzbeiträge wird jährlich veröffentlicht.
-3
-Das Amt für Militär und Zivilschutz legt die Ersatzbeiträge fest,
-zieht diese ein und verwaltet sie in einem kantonalen Ersatzabgabe-Fonds. Über die verfügten Ersatzbeiträge und deren Verwendung wird eine Kontrolle geführt.
-4
-Die Ersatzbeiträge sind vom Amt für Militär und Zivilschutz nach
-den Vorgaben des Bundesrechts zweckgebunden zu verwenden
-für:
-a) die Erstellung, die Ausrüstung, den Betrieb, den Unterhalt und
-die Werterhaltung von öffentlichen Schutzräumen;
-b) die Finanzierung zusätzlicher Schutzplätze, die in Schutzräumen privater und öffentlicher Bauherren erstellt werden;
-c) die Deckung der Betriebs- und Unterhaltskosten der Schutzanlagen, soweit sie den jährlichen Pauschalbeitrag des Bundes
-übersteigen;
-d) die Planung und Durchführung der periodischen Kontrollen der
-Schutzräume und Zivilschutzanlagen;
-e) weitere Massnahmen des Zivilschutzes wie die Anschaffung
-von Material und Ausrüstung, Geräte, Maschinen und Fahrzeuge für den Zivilschutz sowie für Massnahmen im Kulturgüterschutz.
-§ 20
-1
-Die bisher von den Gemeinden verwalteten Ersatzbeiträge sind Überführung der
-innerhalb von zwei Jahren in den kantonalen Ersatzabgabe-Fonds Ersatzbeiträge
-an den Kanton
-zu überführen.
-
-Schaffhauser Rechtsbuch 1997
-
-1/2004
-
-7
-
-520.101
-
-Kantonale Zivilschutzverordnung
-
-2
-Für die Berechnung des Überführungsbetrages ist der vom Amt
-für Militär und Zivilschutz genehmigte Stand der ErsatzabgabeFonds der Gemeinden per 31. Dezember 2003 massgebend.
-3
-Der Überführungsbetrag ergibt sich aus der Summe der nachfolgenden drei Berechnungselemente:
-a) Berücksichtigung der in einer Gemeinde fehlenden und noch zu
-erstellenden Schutzplätze bis zur Basis von 110 Prozent der
-Einwohner: Pro fehlenden Schutzplatz sind 500 Franken in den
-kantonalen Ersatzabgabe-Fonds zu überführen;
-b) Berücksichtigung der überdurchschnittlichen Bautätigkeit mit
-Ersatzabgabepflicht in der Gemeinde: Der den Grenzwert der
-Ersatzabgaben-Einnahmen pro Einwohner seit 1998 in Höhe
-von 27.50 Franken übersteigende Betrag wird mit der Einwohnerzahl multipliziert. Der sich daraus ergebende Betrag ist in
-den kantonalen Ersatzabgabe-Fonds zu überführen;
-c) Berücksichtigung der in einer Gemeinde fehlenden oder nicht in
-ausreichendem Ausmass erstellten Zivilschutzanlagen und sanitätsdienstlichen Anlagen: Bei fehlenden Zivilschutzanlagen ist
-pro Einwohner 80 Franken und bei fehlenden sanitätsdienstlichen Anlagen pro Einwohner 40 Franken in den kantonalen Ersatzabgabe-Fonds zu überführen.
-4
-Verbleibt nach der Berechnung des Überweisungsbetrages ein
-positiver Saldo im Ersatzabgabe-Fonds einer Gemeinde, so kann
-die Gemeinde über diesen Betrag frei verfügen.
-
-Verfahren der
-Überführung
-
-8
-
-§ 21
-1
-Die Gemeinden können die Rechnung ihres Ersatzabgabe-Fonds
-per 31. Dezember 2003 unabhängig von der Gemeinderechnung
-dem Amt für Militär und Zivilschutz zur Genehmigung einreichen.
-Dieses berechnet den Überführungsbetrag aufgrund der genehmigten Fonds-Rechnung zuhanden des zuständigen Departementes.
-2
-Das zuständige Departement verfügt den an den kantonalen Ersatzabgabe-Fonds zu überführenden Betrag für jede Gemeinde.
-Sobald der in der Verfügung festgelegte Betrag an den kantonalen
-Ersatzabgabe-Fonds überwiesen ist, gibt das Amt für Militär und
-Zivilschutz den allfälligen Restbetrag zugunsten der Gemeinde frei.
-Die Gemeinde löst danach ihren Ersatzabgabe-Fonds auf.
-3
-Jene Gemeinden, die nicht sofort eine definitive Abrechnung gemäss den Absätzen 1 und 2 anstreben, sind gehalten, bis am 30.
-Juni 2004 ein Fünftel des aufgrund der provisorischen Berechnung
-vom November 2003 festgelegten Überführungsbetrages an den
-kantonalen Ersatzabgabe-Fonds zu überweisen. Ein weiterer Fünftel ist per 31. Januar 2005 zu überweisen. Die Überweisung des
-
-Schaffhauser Rechtsbuch 1997
-
-520.101
-
-Kantonale Zivilschutzverordnung
-
-vollständigen Betrages gemäss der definitiven Abrechnung hat bis
-spätestens Ende 2005 zu erfolgen.
-§ 22
-Vom Amt für Militär und Zivilschutz anerkannte Forderungen der Verrechnung
-Gemeinden für die Abgeltung von Zivilschutzmaterial gemäss Artikel 29 Absatz 4 des Katastrophen- und Nothilfegesetzes können
-mit dem Überführungsbetrag gemäss § 21 Absatz 2 verrechnet
-werden.
-
-VII.
-
-Schlussbestimmungen
-
-§ 23
-Das Amt für Militär und Zivilschutz kann Weisungen administrativer Erlass von
-oder technischer Art erlassen. Diese bedürfen der Genehmigung Weisungen
-durch das zuständige Departement.
-§ 24
-1
-In-Kraft-Treten
-Diese Verordnung tritt am 1. Januar 2004 in Kraft.
-und Aufhebung
-2
-Sie ist im Amtsblatt zu veröffentlichen 5) und in die kantonale Ge- bisherigen
-Rechts
-setzessammlung aufzunehmen.
-3
-Mit dem In-Kraft-Treten dieser Verordnung werden aufgehoben:
-§ 36 und § 37 der Verordnung über die Organisation und Schutzmassnahmen bei ausserordentlichen Ereignissen (Katastrophenund Nothilfeverordnung) vom 28. Oktober 1997 4) .
 Fussnoten:
 1)
 2)
 3)
 4)
-5)
 
+6
+
+SHR 520.100.
 SR 520.1.
-SR 520.11.
-SHR 500.100.
-SHR 500.101.
-Amtsblatt 2003, S. 1811.
+SR 312.0.
+Amtsblatt 2016, S. 2013.
 
 Schaffhauser Rechtsbuch 1997
-
-1/2004
-
-9
