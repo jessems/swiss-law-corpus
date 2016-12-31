@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "651.111"
 title: "Ausführungsbestimmungen über die Eignungsprüfung der Jägerinnen und Jäger"
 lang: "de"
-version: "2013-02-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/651.111/versions/576/show_as_json"
+version: "2017-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/651.111/versions/1159/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12593"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Eignungsprüfung der Jägerinnen und Jäger
 
-vom 22.01.2013 (Stand 01.02.2013)
+vom 22.01.2013 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -29,9 +29,9 @@ beschliesst:
 
 ###### Art. 2 Prüfungskommission
 
-<sup>1</sup> Die Prüfungskommission besteht aus dem Obmann, vier Mitgliedern und zwei Ersatzmitgliedern. Das Sekretariat führt die Jagdverwaltung.
+<sup>1</sup> Die Prüfungskommission besteht aus dem Obmann, vier Mitgliedern und zwei Ersatzmitgliedern. Das Sekretariat führt das Amt für Wald und Landschaft. \*
 
-<sup>2</sup> Die Mitglieder der Prüfungskommission haben in sinngemässer Anwendung von Art. 47 der Zivilprozessordnung[^2] in den Ausstand zu treten, wenn ein Ausstandsgrund vorliegt. Im Zweifelsfall entscheidet das Bau- und Raumentwicklungsdepartement.
+<sup>2</sup> Die Mitglieder der Prüfungskommission haben in sinngemässer Anwendung von Art. 47 der Zivilprozessordnung[^2] in den Ausstand zu treten, wenn ein Ausstandsgrund vorliegt. Im Zweifelsfall entscheidet das Amt für Wald und Landschaft. \*
 
 ###### Art. 3 Zulassungsbestimmungen
 
@@ -41,13 +41,13 @@ beschliesst:
 
 <sup>3</sup> Zum Jagdlehrgang wird nur zugelassen, wer sich über eine Unfallversicherung ausweist sowie den Auszug aus dem Zentralstrafregister vorlegt.
 
-<sup>4</sup> Über die Zulassung entscheidet das Bau- und Raumentwicklungsdepartement.
+<sup>4</sup> Über die Zulassung entscheidet das Amt für Wald und Landschaft. \*
 
 ###### Art. 4 Anmeldung und Gebühr
 
 <sup>1</sup> Der Anmeldetermin für den Jagdlehrgang und die Eignungsprüfung wird jeweils im Amtsblatt bekannt gegeben.
 
-<sup>2</sup> Die Anmeldung hat schriftlich an die Jagdverwaltung zu erfolgen.
+<sup>2</sup> Die Anmeldung hat schriftlich an das Amt für Wald und Landschaft zu erfolgen. \*
 
 <sup>3</sup> Die Gebühr für den Jagdlehrgang beträgt Fr. 700.– und für die Eignungsprüfung Fr. 300.–. Diese Gebühren sind spätestens bis zum Anmeldetermin für den Jagdlehrgang zu entrichten. In der Gebühr inbegriffen ist das vom Amt für Wald und Landschaft zur Verfügung gestellte Jagdlehrmittel „Jagen in der Schweiz“. Nicht inbegriffen in den Gebühren sind Versicherungen, weiteres Instruktions- und Lehrmaterial, Munition, Fahrspesen, Exkursionen usw..
 
@@ -68,11 +68,11 @@ beschliesst:
 - e. Begleitung einer Einzeljägerin oder eines Einzeljägers, einer Jagdgruppe oder einer Wildhüterin bzw. eines Wildhüters an mindestens vier Jagdtagen (davon mindestens drei während der Hoch- oder Niederjagd) zur Beobachtung des Jagdbetriebs und der Jagdhundeführung und zur praktischen Übung des Aufbrechens von Wild und der richtigen Versorgung des Wildbrets;
 - f. Hegeleistungen als Gehilfin bzw. Gehilfe der freiwilligen Jagdaufsicht, der Wildhut oder der Forstorgane während mindestens 30 Stunden.
 
-<sup>3</sup> Die Prüfungskommission und die Jagdverwaltung legen vor Beginn des jeweiligen Jagdlehrgangs fest, welche Leistungen zwingend zu erbringen sind und geben diese bekannt.
+<sup>3</sup> Die Prüfungskommission und das Amt für Wald und Landschaft legen vor Beginn des jeweiligen Jagdlehrgangs fest, welche Leistungen zwingend zu erbringen sind und geben diese bekannt. \*
 
 <sup>4</sup> Entschuldigungen über Nichterfüllen einzelner Pflichtleistungen können in begründeten Fällen angenommen werden.
 
-<sup>5</sup> Die Leistungen der Anwärterin oder des Anwärters sind von Mitgliedern der Jägerprüfungskommission, von der Jagdverwalterin bzw. vom Jagdverwalter, von der Wildhüterin bzw. vom Wildhüter, von der Försterin bzw. vom Förster, von der freiwilligen Jagdaufseherin bzw. vom freiwilligen Jagdaufseher und bei der Jagdbegleitung durch die Einzeljägerin bzw. durch den Einzeljäger oder durch die Leiterin bzw. durch den Leiter der Jagdgruppe unter Angabe des Datums unterschriftlich im Leistungsheft zu bestätigen. Das Leistungsheft wird von der Jagdverwaltung abgegeben.
+<sup>5</sup> Die Leistungen der Anwärterin oder des Anwärters sind von Mitgliedern der Jägerprüfungskommission, von der Jagdverwalterin bzw. vom Jagdverwalter, von der Wildhut, von der Försterin bzw. vom Förster, von der freiwilligen Jagdaufsicht und bei der Jagdbegleitung durch die Einzeljägerin bzw. durch den Einzeljäger oder durch die Leiterin bzw. durch den Leiter der Jagdgruppe unter Angabe des Datums unterschriftlich im Leistungsheft zu bestätigen. Das Leistungsheft wird vom Amt für Wald und Landschaft abgegeben. \*
 
 <sup>6</sup> Die Jagdanwärter sind nicht berechtigt, im praktischen Lehrgang Jagdwaffen zu führen, auf Wild Schüsse abzugeben oder Jagdbeihilfe zu leisten.
 
@@ -80,7 +80,7 @@ beschliesst:
 
 ###### Art. 6 Eignungsprüfung
 
-<sup>1</sup> Die Eignungsprüfung findet im Bedarfsfall alle Jahre statt. Zur Eignungsprüfung wird zugelassen, wer die von der Prüfungskommission und der Jagdverwaltung festgelegten Leistungen des Jagdlehrgangs erfüllt und das Leistungsheft fristgerecht eingereicht hat.
+<sup>1</sup> Die Eignungsprüfung findet im Bedarfsfall alle Jahre statt. Zur Eignungsprüfung wird zugelassen, wer die von der Prüfungskommission und dem Amt für Wald und Landschaft festgelegten Leistungen des Jagdlehrgangs erfüllt und das Leistungsheft fristgerecht eingereicht hat. \*
 
 <sup>2</sup> Die Eignungsprüfung erstreckt sich auf folgende zwei Teilgebiete:
 
@@ -122,8 +122,8 @@ beschliesst:
 
 <sup>1</sup> Die Mindestanforderungen beim Prüfungsschiessen auf feste und bewegliche Ziele sind:
 
-- a. auf Gems- und Rehbockscheibe, 10er-Einteilung, 120 bis 150 m Distanz, mit oder ohne Zielfernrohr, sitzend oder stehend angestrichen, je fünf Schüsse, fünf Treffer. Als Treffer gelten Schüsse mit acht und mehr Punkten. Zugelassen sind alle jagdlich erlaubten Waffen und sogenannte Jagdübungsgewehre (Ordonnanz-Munition GP 11) mit üblichen Hilfsmitteln. Das Kaliber muss mindestens 6.5 mm betragen.
-- b. auf den laufenden, dreiteiligen Kipp-Hasen, der von der Schützin bzw. vom Schützen selbst ausgelöst wird, 25 bis 35 m Distanz, Schrot 3½ mm, 10 Schüsse ohne doppellieren, 7 Treffer. Als Treffer gilt, wenn mindestens die vorderste Klappe geöffnet ist. Geht das Ziel unbeschossen durch die Bahn, so gilt dies als Fehlschuss und wird als „Null“ (0) eingetragen.
+- a. \* auf Gems- und Rehbockscheibe, 10er-Einteilung, 120 bis 150 m Distanz, mit oder ohne Zielfernrohr, sitzend oder stehend angestrichen, je fünf Schüsse, fünf Treffer. Als Treffer gelten Schüsse mit acht und mehr Punkten. Zugelassen sind alle jagdlich erlaubten Waffen und Jagdübungsgewehre (Ordonnanz-Munition GP 11) mit üblichen Hilfsmitteln. Das Kaliber muss mindestens 6.5 mm betragen.
+- b. \* auf den laufenden, dreiteiligen Kipp-Hasen, 25 bis 35 m Distanz, Schrot 3½ mm, 10 Schüsse ohne doppellieren, 7 Treffer. Als Treffer gilt, wenn mindestens die vorderste Klappe geöffnet ist. Geht das Ziel unbeschossen durch die Bahn, so gilt dies als Fehlschuss und wird als „Null“ (0) eingetragen.
 
 <sup>2</sup> Je Disziplin sind höchstens zwei Probeschüsse gestattet.
 
@@ -141,13 +141,13 @@ beschliesst:
 
 ###### Art. 11 Prüfungsergebnis
 
-<sup>1</sup> Über das Prüfungsergebnis ist ein Protokoll anzufertigen. Dieses ist von allen Mitgliedern der Prüfungskommission zu unterzeichnen und an das Bau- und Raumentwicklungsdepartement weiterzuleiten.
+<sup>1</sup> Über das Prüfungsergebnis ist ein Protokoll anzufertigen. Dieses ist von allen Mitgliedern der Prüfungskommission zu unterzeichnen und an das Amt für Wald und Landschaft weiterzuleiten. \*
 
 ###### Art. 12 Prüfungsentscheid, Beschwerde
 
-<sup>1</sup> Der Prüfungsentscheid wird dem Kandidaten vom Bau- und Raumentwicklungsdepartement schriftlich bekannt gegeben. Die Übergabe des Jagdfähigkeitsausweises erfolgt bei einer offiziellen Feier.
+<sup>1</sup> Der Prüfungsentscheid wird dem Kandidaten vom Amt für Wald und Landschaft schriftlich bekannt gegeben. Die Übergabe des Jagdfähigkeitsausweises erfolgt bei einer offiziellen Feier. \*
 
-<sup>2</sup> Gegen den Prüfungsentscheid kann innert 20 Tagen seit Eröffnung beim Regierungsrat Beschwerde erhoben werden. Diese ist schriftlich und begründet einzureichen.
+<sup>2</sup> Gegen den Prüfungsentscheid kann innert 20 Tagen seit Eröffnung beim Bau- und Raumentwicklungsdepartement Beschwerde erhoben werden. Diese ist schriftlich und begründet einzureichen. \*
 
 ###### Art. 13 Aufhebung bisherigen Rechts
 
@@ -159,6 +159,16 @@ beschliesst:
 
 <sup>2</sup> Sie sind dem Bundesamt für Umwelt mitzuteilen.
 
+**Informationen zum Erlass**
+
+Ursprüngliche Fundstelle: OGS 2013, 4
+
+Ursprüngliches Inkrafttreten: 1. Februar 2013
+
+Geändert durch:
+
+- Nachtrag vom 22. November 2016, in Kraft seit 1. Januar 2017 (OGS 2016, 74)
+
 OGS 2013, 4
 
 # Änderungstabelle - Nach Beschluss
@@ -166,12 +176,36 @@ OGS 2013, 4
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 22.01.2013 | 01.02.2013 | Erlass | Erstfassung | OGS 2013, 4 |
+| 22.11.2016 | 01.01.2017 | Art. 2 Abs. 1 | geändert | OGS 2016, 74 |
+| 22.11.2016 | 01.01.2017 | Art. 2 Abs. 2 | geändert | OGS 2016, 74 |
+| 22.11.2016 | 01.01.2017 | Art. 3 Abs. 4 | geändert | OGS 2016, 74 |
+| 22.11.2016 | 01.01.2017 | Art. 4 Abs. 2 | geändert | OGS 2016, 74 |
+| 22.11.2016 | 01.01.2017 | Art. 5 Abs. 3 | geändert | OGS 2016, 74 |
+| 22.11.2016 | 01.01.2017 | Art. 5 Abs. 5 | geändert | OGS 2016, 74 |
+| 22.11.2016 | 01.01.2017 | Art. 6 Abs. 1 | geändert | OGS 2016, 74 |
+| 22.11.2016 | 01.01.2017 | Art. 8 Abs. 1, a. | geändert | OGS 2016, 74 |
+| 22.11.2016 | 01.01.2017 | Art. 8 Abs. 1, b. | geändert | OGS 2016, 74 |
+| 22.11.2016 | 01.01.2017 | Art. 11 Abs. 1 | geändert | OGS 2016, 74 |
+| 22.11.2016 | 01.01.2017 | Art. 12 Abs. 1 | geändert | OGS 2016, 74 |
+| 22.11.2016 | 01.01.2017 | Art. 12 Abs. 2 | geändert | OGS 2016, 74 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 22.01.2013 | 01.02.2013 | Erstfassung | OGS 2013, 4 |
+| Art. 2 Abs. 1 | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 74 |
+| Art. 2 Abs. 2 | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 74 |
+| Art. 3 Abs. 4 | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 74 |
+| Art. 4 Abs. 2 | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 74 |
+| Art. 5 Abs. 3 | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 74 |
+| Art. 5 Abs. 5 | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 74 |
+| Art. 6 Abs. 1 | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 74 |
+| Art. 8 Abs. 1, a. | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 74 |
+| Art. 8 Abs. 1, b. | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 74 |
+| Art. 11 Abs. 1 | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 74 |
+| Art. 12 Abs. 1 | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 74 |
+| Art. 12 Abs. 2 | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 74 |
 
 [^1]: GDB 651.11
 [^2]: ZPO (SR 272)
