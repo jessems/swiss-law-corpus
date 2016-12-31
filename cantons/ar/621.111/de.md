@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "621.111"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2016-09-30"
-source: "https://ar.clex.ch/api/de/texts_of_law/621.111/versions/1153/show_as_json"
+version: "2017-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/621.111/versions/1176/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2058"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Steuergesetz
 
 (Steuerverordnung)
 
-vom 08.08.2000 (Stand 30.09.2016)
+vom 08.08.2000 (Stand 01.01.2017)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -155,13 +155,7 @@ verordnet:
 
 <sup>3</sup> Der Nachweis höherer notwendiger Kosten bleibt vorbehalten.
 
-###### Art. 20 Weiterbildungs- und Umschulungskosten \*
-
-<sup>1</sup> … \*
-
-<sup>2</sup> Bei der Anschaffung von Personalcomputern, Zubehör und Software mit Bezug zur beruflichen Tätigkeit wird vermutet, dass die Hälfte der Aufwendungen nicht zur Weiterbildung erfolgt.
-
-###### Art. 21–22 \* …
+###### Art. 20–22 \* … \*
 
 ###### Art. 23 \* Ersatzbeschaffung (Art. 32 StG)
 
@@ -324,7 +318,10 @@ verordnet:
 
 ###### Art. 43 Interkommunale Steuerausscheidung (Art. 85 und 91, 96 StG)
 
-<sup>1</sup> Besteht die Steuerpflicht einer juristischen Person in mehreren Gemeinden des Kantons, wird zwischen den beteiligten Gemeinden eine Steuerausscheidung vorgenommen, wenn der auf eine Gemeinde, in welcher nur eine beschränkte Steuerpflicht besteht, entfallende Anteil der einfachen Staatssteuer einen durch den Regierungsrat festgesetzten Betrag übersteigt.
+<sup>1</sup> Besteht die Steuerpflicht einer juristischen Person in mehreren Gemeinden des Kantons, wird zwischen den beteiligten Gemeinden eine Steuerausscheidung vorgenommen, sofern \*
+
+- a) \* der auf die Gemeinde entfallende Anteil am steuerbaren Gewinn grösser als Fr. 1 500.– ist oder
+- b) \* der auf die Gemeinde entfallende Anteil am steuerbaren Kapital grösser als Fr. 100 000.– ist.
 
 <sup>2</sup> Die Steuerausscheidung durch die Kantonale Steuerverwaltung erfolgt nach den Grundsätzen der bundesgerichtlichen Rechtsprechung über das Verbot der interkantonalen Doppelbesteuerung.
 
@@ -363,7 +360,7 @@ verordnet:
 
 ###### Art. 46 Nachträgliche Gewährung von Abzügen \*
 
-<sup>1</sup> Ausländische Arbeitnehmerinnen und Arbeitnehmer mit steuerrechtlichem Wohnsitz oder Aufenthalt im Kanton können bis Ende März des auf die Fälligkeit der Leistung folgenden Kalenderjahres bei der Kantonalen Steuerverwaltung schriftlich ein Begehren um nachträgliche Gewährung von Abzügen, die nicht in den Tarifen berücksichtigt sind, einreichen. Zu viel bezahlte Steuern werden zinslos zurückbezahlt.
+<sup>1</sup> Ausländische Arbeitnehmerinnen und Arbeitnehmer mit steuerrechtlichem Wohnsitz oder Aufenthalt im Kanton können bis Ende März des auf die Fälligkeit der Leistung folgenden Kalenderjahres bei der Kantonalen Steuerverwaltung schriftlich ein Begehren um nachträgliche Gewährung von Abzügen, die nicht in den Tarifen berücksichtigt sind, einreichen. In diesen Fällen erfolgt eine nachträgliche ordentliche Veranlagung nach Art. 104 StG. \*
 
 <sup>2</sup> Auf Gesuch von steuerpflichtigen Personen nach Art. 44 Abs. 1 mit dem Tarifcode A, B, C oder H, die Unterhaltsbeiträge leisten, kann die Kantonale Steuerverwaltung zur Milderung von Härtefällen bei der Anwendung der Tarife Kinderabzüge bis höchstens zur Höhe der Unterhaltsbeiträge berücksichtigen. \*
 
@@ -373,7 +370,11 @@ verordnet:
 
 ###### Art. 47 Nachträgliche ergänzende Veranlagung (Art. 103 Abs. 1 StG)
 
-<sup>1</sup> Allgemeine Abzüge und Sozialabzüge werden nur abgerechnet, soweit sie nicht im Quellensteuertarif berücksichtigt oder auf Begehren nachträglich gewährt werden können.
+<sup>1</sup> Allgemeine Abzüge und Sozialabzüge werden nur abgerechnet, soweit sie nicht im Quellensteuertarif berücksichtigt sind. \*
+
+<sup>2</sup> Quellensteuerpflichtige Personen, welche zusätzliche Einkünfte oder Vermögen deklarieren und gleichzeitig die nachträgliche Gewährung von Abzügen geltend machen, die nicht in den Tarifen berücksichtigt sind, werden nach Art. 104 StG veranlagt. \*
+
+<sup>3</sup> Das Begehren um nachträgliche Gewährung von Abzügen kann bis Ende März des auf die Fälligkeit der Leistung folgenden Kalenderjahres schriftlich bei der Kantonalen Steuerverwaltung eingereicht werden. \*
 
 ###### Art. 48 Nachträgliche ordentliche Veranlagung (Art. 104 Abs. 1 StG)
 
@@ -473,6 +474,14 @@ verordnet:
 
 ### (1.6.3.) C. Veranlagung im ordentlichen Verfahren
 
+###### Art. 59a \* Verfahrensgebühren (Art. 161 ff. StG)
+
+<sup>1</sup> Die Kantonale Steuerverwaltung erhebt für die Gewährung von Fristerstreckung eine Gebühr. Die erstmalige Fristerstreckung ist kostenlos. Jede weitere Fristerstreckung ist kostenpflichtig.
+
+<sup>2</sup> Die Kantonale Steuerverwaltung erhebt Mahngebühren. Die erstmalige Mahnung ist kostenlos. Jede weitere Mahnung ist kostenpflichtig.
+
+<sup>3</sup> Die Höhe der Gebühren richtet sich nach der Kanzleigebührenverordnung[^8].
+
 ###### Art. 60 Eröffnung der Veranlagung (Art. 170 Abs. 3 StG)
 
 <sup>1</sup> Die Eröffnung kann in elektronischer Form, auf Datenträger oder durch Zugänglichmachen der Veranlagungsdaten in einem Abrufverfahren erfolgen.
@@ -483,7 +492,7 @@ verordnet:
 
 ###### Art. 60a \* Kosten im Nachsteuerverfahren (Art. 195 Abs. 1 StG)
 
-<sup>1</sup> Die Kosten im Nachsteuerverfahren richten sich nach dem Gesetz über die Gebühren in Verwaltungssachen[^8].
+<sup>1</sup> Die Kosten im Nachsteuerverfahren richten sich nach dem Gesetz über die Gebühren in Verwaltungssachen[^9].
 
 ## (1.7.) 7. Steuerbezug, Steuersicherung und Steuererlass
 
@@ -539,13 +548,20 @@ verordnet:
 
 ###### Art. 67a \* Grundlagen (Art. 222 StG)
 
-<sup>1</sup> Die Bestimmungen des Bundesgesetzes über die direkte Bundessteuer[^9] und der Verordnung des EFD über die Behandlung von Erlassgesuchen für die direkte Bundessteuer[^10] werden sinngemäss angewendet. \*
+<sup>1</sup> Die Bestimmungen des Bundesgesetzes über die direkte Bundessteuer[^10] und der Verordnung des EFD über die Behandlung von Erlassgesuchen für die direkte Bundessteuer[^11] werden sinngemäss angewendet. \*
 
 ###### Art. 68 Stundung (Art. 222 StG)
 
 <sup>1</sup> Verzugs- und Ausgleichszinsen bleiben bei Gewährung einer Stundung geschuldet.
 
 # (2.) Zweiter Teil: Steuern der Gemeinden und von Körperschaften
+
+###### Art. 68a \* Interkommunale Steuerausscheidung (Art. 231 StG)
+
+<sup>1</sup> Besteht die Steuerpflicht einer natürlichen Person in mehreren Gemeinden des Kantons, wird zwischen den beteiligten Gemeinden eine Steuerausscheidung vorgenommen, sofern:
+
+- a) der auf die Gemeinde entfallende Anteil am steuerbaren Einkommen grösser als Fr. 1 000.– ist oder
+- b) der auf die Gemeinde entfallende Anteil am steuerbaren Vermögen grösser als Fr. 25 000.– ist.
 
 ###### Art. 69 Wirtschaftliche Handänderung (Art. 234 Abs. 1 StG)
 
@@ -707,6 +723,16 @@ Lf. Nr. / Abl. 1125
 | 15.12.2015 | 01.01.2016 | Art. 67 Abs. 3 | eingefügt | 1298 / 2015, S. 1475 |
 | 15.12.2015 | 01.01.2016 | Art. 67a Abs. 1 | geändert | 1298 / 2015, S. 1475 |
 | 27.09.2016 | 30.09.2016 | Art. 58 Abs. 2, d) | geändert | 1321 / 2016, S. 1332 |
+| 20.12.2016 | 01.01.2017 | Art. 20 | aufgehoben | 1331 / 2016, S. 1719 |
+| 20.12.2016 | 01.01.2017 | Art. 43 Abs. 1 | geändert | 1331 / 2016, S. 1719 |
+| 20.12.2016 | 01.01.2017 | Art. 43 Abs. 1, a) | eingefügt | 1331 / 2016, S. 1719 |
+| 20.12.2016 | 01.01.2017 | Art. 43 Abs. 1, b) | eingefügt | 1331 / 2016, S. 1719 |
+| 20.12.2016 | 01.01.2017 | Art. 46 Abs. 1 | geändert | 1331 / 2016, S. 1719 |
+| 20.12.2016 | 01.01.2017 | Art. 47 Abs. 1 | geändert | 1331 / 2016, S. 1719 |
+| 20.12.2016 | 01.01.2017 | Art. 47 Abs. 2 | eingefügt | 1331 / 2016, S. 1719 |
+| 20.12.2016 | 01.01.2017 | Art. 47 Abs. 3 | eingefügt | 1331 / 2016, S. 1719 |
+| 20.12.2016 | 01.01.2017 | Art. 59a | eingefügt | 1331 / 2016, S. 1719 |
+| 20.12.2016 | 01.01.2017 | Art. 68a | eingefügt | 1331 / 2016, S. 1719 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -723,6 +749,7 @@ Lf. Nr. / Abl. 1125
 | Art. 14 | 04.12.2012 | 01.01.2013 | Titel geändert | 1244 / 2012, S. 1468 |
 | Art. 14 Abs. 1 | 04.12.2012 | 01.01.2013 | aufgehoben | 1244 / 2012, S. 1468 |
 | Art. 20 | 15.12.2015 | 01.01.2016 | Titel geändert | 1298 / 2015, S. 1475 |
+| Art. 20 | 20.12.2016 | 01.01.2017 | aufgehoben | 1331 / 2016, S. 1719 |
 | Art. 20 Abs. 1 | 15.12.2015 | 01.01.2016 | aufgehoben | 1298 / 2015, S. 1475 |
 | Art. 21 | 04.12.2012 | 01.01.2013 | aufgehoben | 1244 / 2012, S. 1468 |
 | Art. 22 | 15.12.2015 | 01.01.2016 | aufgehoben | 1298 / 2015, S. 1475 |
@@ -752,6 +779,9 @@ Lf. Nr. / Abl. 1125
 | Art. 31a Abs. 1 | 04.12.2012 | 01.01.2013 | geändert | 1244 / 2012, S. 1468 |
 | Art. 31a Abs. 2 | 04.12.2012 | 01.01.2013 | eingefügt | 1244 / 2012, S. 1468 |
 | Art. 31b | 04.12.2012 | 01.01.2013 | eingefügt | 1244 / 2012, S. 1468 |
+| Art. 43 Abs. 1 | 20.12.2016 | 01.01.2017 | geändert | 1331 / 2016, S. 1719 |
+| Art. 43 Abs. 1, a) | 20.12.2016 | 01.01.2017 | eingefügt | 1331 / 2016, S. 1719 |
+| Art. 43 Abs. 1, b) | 20.12.2016 | 01.01.2017 | eingefügt | 1331 / 2016, S. 1719 |
 | Art. 43 Abs. 4 | 21.12.2004 | 01.01.2005 | eingefügt | 895 / 2004, S. 1144 |
 | Titel 1.3.1. | 17.12.2013 | 01.01.2014 | geändert | 1264 / 2013, S. 1436 |
 | Art. 44 | 19.12.2000 | 01.01.2001 | totalrevidiert | 744 / 2000, S. 952 |
@@ -773,9 +803,13 @@ Lf. Nr. / Abl. 1125
 | Art. 44 Abs. 3 | 17.12.2013 | 01.01.2014 | eingefügt | 1264 / 2013, S. 1436 |
 | Art. 45 Abs. 1 | 17.12.2013 | 01.01.2014 | geändert | 1264 / 2013, S. 1436 |
 | Art. 46 | 17.12.2013 | 01.01.2014 | Titel geändert | 1264 / 2013, S. 1436 |
+| Art. 46 Abs. 1 | 20.12.2016 | 01.01.2017 | geändert | 1331 / 2016, S. 1719 |
 | Art. 46 Abs. 2 | 17.12.2013 | 01.01.2014 | eingefügt | 1264 / 2013, S. 1436 |
 | Art. 46 Abs. 3 | 17.12.2013 | 01.01.2014 | eingefügt | 1264 / 2013, S. 1436 |
 | Titel 1.3.1a. | 17.12.2013 | 01.01.2014 | eingefügt | 1264 / 2013, S. 1436 |
+| Art. 47 Abs. 1 | 20.12.2016 | 01.01.2017 | geändert | 1331 / 2016, S. 1719 |
+| Art. 47 Abs. 2 | 20.12.2016 | 01.01.2017 | eingefügt | 1331 / 2016, S. 1719 |
+| Art. 47 Abs. 3 | 20.12.2016 | 01.01.2017 | eingefügt | 1331 / 2016, S. 1719 |
 | Titel 1.3.2. | 17.12.2013 | 01.01.2014 | geändert | 1264 / 2013, S. 1436 |
 | Art. 49 Abs. 3 | 17.12.2013 | 01.01.2014 | eingefügt | 1264 / 2013, S. 1436 |
 | Art. 50 Abs. 1 | 11.11.2014 | 01.01.2015 | geändert | 1276 / 2014, S. 1228 |
@@ -789,12 +823,14 @@ Lf. Nr. / Abl. 1125
 | Art. 57 | 08.12.2009 | 01.01.2010 | aufgehoben | 1124 / 2009, S. 1638 |
 | Art. 57a | 04.12.2012 | 01.01.2013 | eingefügt | 1244 / 2012, S. 1468 |
 | Art. 58 Abs. 2, d) | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
+| Art. 59a | 20.12.2016 | 01.01.2017 | eingefügt | 1331 / 2016, S. 1719 |
 | Art. 60a | 15.12.2015 | 01.01.2016 | eingefügt | 1298 / 2015, S. 1475 |
 | Art. 62 | 19.12.2000 | 01.01.2001 | totalrevidiert | 744 / 2000, S. 952 |
 | Art. 63 | 21.12.2004 | 01.01.2005 | totalrevidiert | 895 / 2004, S. 1144 |
 | Art. 67 Abs. 3 | 15.12.2015 | 01.01.2016 | eingefügt | 1298 / 2015, S. 1475 |
 | Art. 67a | 04.12.2007 | 01.01.2008 | eingefügt | 1047 / 2007, S. 1305 |
 | Art. 67a Abs. 1 | 15.12.2015 | 01.01.2016 | geändert | 1298 / 2015, S. 1475 |
+| Art. 68a | 20.12.2016 | 01.01.2017 | eingefügt | 1331 / 2016, S. 1719 |
 
 [^1]: StG (bGS 621.11)
 [^2]: Vgl. Fussnote zu Art. 1 lit. a StG
@@ -803,6 +839,7 @@ Lf. Nr. / Abl. 1125
 [^5]: SR 220
 [^6]: IVG (SR 831.20)
 [^7]: AHVV (SR 831.101)
-[^8]: bGS 233.2
-[^9]: DBG (SR 642.11)
-[^10]: Steuererlassverordnung (SR 642.121)
+[^8]: KGV (bGS 233.21)
+[^9]: bGS 233.2
+[^10]: DBG (SR 642.11)
+[^11]: Steuererlassverordnung (SR 642.121)
