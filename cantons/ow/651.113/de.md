@@ -3,532 +3,297 @@ jurisdiction: "OW"
 number: "651.113"
 title: "Ausführungsbestimmungen über die Hegegemeinschaft"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/67545/de"
+version: "2017-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/651.113/versions/1158/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13168"
-format: "pdf"
+format: "lexwork"
 ---
 
 651.113
-Ausführungsbestimmungen
-über die Hegegemeinschaft
-vom 11. Januar 1994 (Stand 1. August 2007)
+
+Ausführungsbestimmungen<br>über die Hegegemeinschaft
+
+vom 11.01.1994 (Stand 01.01.2017)
+
 Der Regierungsrat des Kantons Obwalden,
-gestützt auf Artikel 30 Absatz 2 und Artikel 39 Absatz 2 der
-Jagdverordnung vom 25. Januar 19911),
+
+gestützt auf Artikel 2 Absatz 2 Buchstabe k sowie Artikel 30 Absatz 2 und Artikel 39 Absatz 2 der Jagdverordnung vom 25. Januar 1991[^1], \*
+
 beschliesst:
-1. Allgemeines
-Art. 1
 
-Geltungsbereich
+# 1. Allgemeines
 
-1
+###### Art. 1 Geltungsbereich
 
-Diese Ausführungsbestimmungen regeln die Hegemassnahmen, die
-Hegetätigkeit und die Verwendung der Hegemittel sowie die Aufgaben der
-freiwilligen Jagdaufsicht.
-Art. 2
+<sup>1</sup> Diese Ausführungsbestimmungen regeln die Hegemassnahmen, die Hegetätigkeit und die Verwendung der Hegemittel sowie die Aufgaben der freiwilligen Jagdaufsicht.
 
-Grundsatz
+###### Art. 2 Grundsatz
 
-1
+<sup>1</sup> Jägerinnen und Jäger haben den Aufgeboten der Jagdbehörde und der Wildhut zur Mithilfe bei Hegemassnahmen und bei der Bekämpfung von Wildseuchen Folge zu leisten.
 
-Jägerinnen und Jäger haben den Aufgeboten der Jagdbehörde und der
-Wildhut zur Mithilfe bei Hegemassnahmen und bei der Bekämpfung von
-Wildseuchen Folge zu leisten.
-2
+<sup>2</sup> Die Obmannschaft und die Hegechefs sind berechtigt, Jägerinnen und Jäger für Hegetätigkeiten aufzubieten.
 
-Die Obmannschaft und die Hegechefs sind berechtigt, Jägerinnen und
-Jäger für Hegetätigkeiten aufzubieten.
-2. Hegegemeinschaft
-Art. 3
+# 2. Hegegemeinschaft
 
-Mitglieder
+###### Art. 3 Mitglieder
 
-1
-
-Der Hegegemeinschaft gehören an:
-a.
-die freiwilligen Jagdaufseherinnen und Jagdaufseher;
-b.
-die kantonalen Wildhüter und Fischereiaufseher;
-c.
-der Obmann der Jägerprüfungskommission;
-1
-
-GDB 651.11
+<sup>1</sup> Der Hegegemeinschaft gehören an:
 
-OGS 1995, 1
+- a. \* die freiwillige Jagdaufsicht;
+- b. \* die kantonale Wildhut und Fischereiaufsicht;
+- c. der Obmann der Jägerprüfungskommission;
+- d. \* die Präsidenten der Jagdvereine mit mindestens 30 Mitgliedern;
+- e. \* ein Forstingenieur des Amts für Wald und Landschaft.
 
-651.113
-d.
-e.
-
-die Präsidenten der kantonalen Jagdvereine;
-der Kantonsoberförster.
-
-2
-
-Die Mitglieder gemäss Bst. d und e können sich im Verhinderungsfall
-vertreten lassen.
-3
+<sup>2</sup> Die Mitglieder gemäss Bst. d und e können sich im Verhinderungsfall vertreten lassen.
 
-Der Jagdverwalter ist von Amtes wegen beratendes Mitglied.
+<sup>3</sup> Der Jagdverwalter ist von Amtes wegen beratendes Mitglied.
 
-Art. 4
+###### Art. 4 Organe
 
-Organe
-
-1
-
-Organe der Hegegemeinschaft sind:
-a.
-die Jahresversammlung;
-b.
-die Obmannschaft;
-c.
-die Rechnungsrevisoren.
-Art. 5
-
-Jahresversammlung
-
-1
-
-Die Obmannschaft beruft jährlich im Januar eine ordentliche
-Jahresversammlung ein. Die Einberufung einer ausserordentlichen
-Versammlung kann von der Obmannschaft oder von einem Drittel der
-Mitglieder der Hegegemeinschaft verlangt werden.
-2
-
-Die Jahresversammlung wählt auf eine Amtszeit von vier Jahren die
-Obmannschaft, bestehend aus Hegeobmann, Aktuar oder Aktuarin,
-Kassier oder Kassierin und zwei Beisitzern. In der Regel soll ein Wildhüter
-in der Obmannschaft vertreten sein. Die Jahresversammlung ist ferner
-zuständig für:
-a.
-die Genehmigung des Protokolls der letzten Jahresversammlung;
-b.
-die Genehmigung des Jahresberichtes des Hegeobmannes;
-c.
-die Genehmigung der Jahresrechnung;
-d.
-die Verabschiedung von Hegekonzepten;
-e.
-die Bestimmung des Ortes über die Durchführung der kantonalen
-Trophäenschau.
-3
-
-Für die Prüfung der Jahresrechnung sind für die Dauer von vier Jahren
-zwei Rechnungsrevisoren zu bestimmen. Sie haben zuhanden der
-Jahresversammlung einen Revisorenbericht abzugeben.
-4
-
-Die kantonale Trophäenschau ist in der Regel alle zwei Jahre
-durchzuführen.
-
-2
-
-651.113
-Art. 6
-
-Obmannschaft
-
-1
-
-Der Obmannschaft obliegen:
-a.
-die Durchführung der Jahresversammlung;
-b.
-die Auswertung der Jahresberichte der freiwilligen Jagdaufsicht;
-c.
-die Ausarbeitung von Hegekonzepten;
-d.
-das Einreichen von Beitragsgesuchen;
-e.
-die Durchführung der kantonalen Trophäenschau.
-2
-
-Die Durchführung der kantonalen Trophäenschau kann an die
-freiwilligen Jagdaufseherinnen und Jagdaufseher einer Gemeinde
-übertragen werden.
-3. Hege
-Art. 7
-
-Hegeumfang
-
-1
-
-Die Hegemassnahmen umfassen:
-a.
-Erhaltung, Verbesserung und Wiederherstellung
-Lebensräume;
-b.
-die Ergänzung der Nahrung in Notzeiten;
-c.
-die Weiterbildung der Jägerschaft.
-Art. 8
-
-wildgerechter
-
-Hegekonzepte
-
-1
-
-Die Hegekonzepte können folgende Massnahmen aufweisen:
-a.
-Pflege von Neuanlagen, Waldrändern, Hecken-, Brut- und
-Äsungsgehölzen;
-b.
-Bewirtschaftung und ökologische Pflege von Wiesen mit dem
-Zweck, geeignete Futtermittel und Äsungsflächen für das Wild zu
-fördern;
-c.
-Bau und Unterhalt von Futterstellen;
-d.
-Beschaffung und Zubereitung von Wildfutter;
-e.
-Bereitstellung von Verblendmitteln;
-f.
-Massnahmen zur Verhütung von Wildschäden;
-g.
-Massnahmen zur Bekämpfung von Wildkrankheiten;
-h.
-Massnahmen zur Verhütung von Verkehrsunfällen durch das Wild;
-i.
-Durchführung von Rettungsaktionen an wildlebenden Säugetieren
-und Vögeln.
-3
-
-651.113
-2
-
-Bei der Ausarbeitung der Konzepte sind insbesondere die
-Eigentumsverhältnisse, die Anliegen der Land- und Forstwirtschaft, des
-Naturschutzes sowie die weiteren Einwirkungen auf den Lebensraum zu
-berücksichtigen.
-3
-
-Futterstellen dürfen nur im Rahmen der Hegekonzepte angelegt werden.
-
-4
-
-Das Wildfutter ist in der Regel durch die Herstellung von Silage, Trester,
-Obst oder die ökologische Pflege von Wiesen bereitzustellen.
-Art. 9
-
-Bewilligungen
-
-1
-
-Wird bei der Durchführung von Hegemassnahmen privates oder
-öffentliches Eigentum beansprucht, so ist vorgängig das Einverständnis
-des Grundeigentümers einzuholen.
-2
-
-Hegemassnahmen im Wald und Feldgehölz bedürfen zudem der
-Zustimmung der zuständigen Forstorgane.
-Art. 10
-
-Verwendung der Hegemittel
-a. Grundsatz
-
-1
-
-Die Hegemittel setzen sich zusammen aus:
-a.
-Beiträgen des Kantons, die im Staatsvoranschlag bereitgestellt
-werden;
-b.
-Erträgen aus der Durchführung der kantonalen Trophäenschau;
-c.
-Beiträge und Spenden Dritter.
-2
-
-Die Hegemittel werden verwendet für:
-a.
-die Erarbeitung der Hegekonzepte;
-b.
-Beiträge an Hegemassnahmen im Rahmen der Hegekonzepte;
-c.
-die Wiederansiedlung von Wild und Vogelarten;
-d.
-die Abschussprämien für Haarraubwild und Raubzeug;
-e.
-die Weiterbildung der Jägerschaft.
-Art. 11
-
-b. Beitragsgesuche
-
-1
-
-Beitragsgesuche für Hegemassnahmen sind von der Obmannschaft an
-die Jagdverwaltung einzureichen. Die Gesuche haben den
-Hegekonzepten zu entsprechen.
-2
-
-Einzureichen
-sind
-die
-notwendigen
-Unterlagen
-und
-ein
-Kostenvoranschlag mit Angabe allfälliger Beitragsleistungen durch Dritte.
-4
-
-651.113
-Art. 12
-
-c. Zuständigkeit
-
-1
-
-Über die Verwendung von Hegemitteln und die Bewilligung von
-Beiträgen im Rahmen des Staatsvoranschlages bis je Fr. 1 000.– ist die
-Jagdverwaltung zuständig. Höhere Beiträge bedürfen gemäss
-Finanzhaushaltsrecht der Zustimmung durch das Bau- und
-Raumentwicklungsdepartement bzw. den Regierungsrat. *
-2
-
-Vor der Festlegung von Flächenbeiträgen für die ökologische
-Bewirtschaftung von Wiesen ist das Volkswirtschaftsdepartement (Amt für
-Landwirtschaft und Umwelt) anzuhören. Beiträge Dritter sind bei der
-Beurteilung allfälliger Beitragsleistungen zu berücksichtigen. *
-3
-
-Die Abrechnungen sind der Jagdverwaltung zuzustellen. Für die
-Auszahlungen ist die Finanzverwaltung zuständig. *
-4. Freiwillige Jagdaufsicht
-Art. 13
-
-Grundsatz
-
-1
-
-Der Regierungsrat wählt für jede Gemeinde höchstens drei freiwillige
-Jagdaufseherinnen oder Jagdaufseher.
-2
-
-Die Jägerinnen und Jäger der Gemeinde können Kandidaten ernennen
-und sie dem Bau- und Raumentwicklungsdepartement zuhanden des
-Regierungsrates vorschlagen. Die Vorschläge sind unverbindlich. *
-3
-
-Die Jägerinnen und Jäger der Gemeinde wählen aus dem Kreis der
-freiwilligen Jagdaufseherinnen und Jagdaufseher eine verantwortliche
-Hegechefin oder einen verantwortlichen Hegechef.
-Art. 14
-
-Aufgaben
-
-1
-
-Die freiwilligen Jagdaufseherinnen und Jagdaufseher sind verpflichtet,
-die Wildhüter in ihrem Aufgabenbereich und insbesondere bei der Hege
-und Jagdaufsicht zu unterstützen.
-2
-
-Die Aufsicht in den Banngebieten ist Sache der Wildhüter. Sie können
-bei Bedarf die freiwilligen Jagdaufseherinnen und Jagdaufseher zur
-Unterstützung beiziehen.
-3
-
-Die freiwilligen Jagdaufseherinnen und Jagdaufseher sind für die
-Durchführung der Gemeinde-Trophäenschau verantwortlich.
-
-5
-
-651.113
-Art. 15
-
-Berechtigung zum Befahren von Waldstrassen
-
-1
-
-Auf Aufsichtstouren und bei der Ausübung eines amtlichen Auftrages ist
-es den freiwilligen Jagdaufseherinnen und Jagdaufsehern gestattet,
-Waldstrassen sowie Strassen, die mit einem Fahrverbot belegt sind, zu
-befahren.
-2
-
-Das Bau- und Raumentwicklungsdepartement stellt die entsprechenden
-Ausweise aus. *
-Art. 16
-
-Berichterstattung
-
-1
-
-Die freiwilligen Jagdaufseherinnen und Jagdaufseher erstellen je
-Gemeinde jährlich einen Bericht über ihre Beobachtungen anlässlich der
-Aufsichtstouren und Hegetätigkeit. Dieser Bericht ist im Dezember dem
-Hegeobmann zur Auswertung zuzustellen.
-2
-
-Der Hegeobmann verfasst daraus schwerpunktmässig einen
-Jahresbericht zuhanden des Bau- und Raumentwicklungsdepartementes
-bzw. der Jagdkommission. *
-3
-
-Für die Berichterstattung wird den freiwilligen Jagdaufseherinnen und
-Jagdaufsehern jährlich eine Entschädigung von Fr. 60.– und dem
-Hegeobmann eine solche von Fr. 160.– zugesprochen.
-Art. 17
-
-Hegekassen
-
-1
-
-Die Hegegemeinschaft sowie die freiwilligen Jagdaufseherinnen und
-Jagdaufseher der Gemeinden sind befugt, mit anderen Organisationen
-zusammenzuarbeiten sowie auf eigene Rechnung Anlässe, insbesondere
-Trophäenschauen, durchzuführen.
-2
-
-Beiträge und Spenden Dritter, wie Flächenbeiträge für die ökologische
-Bewirtschaftung von Wiesen, fallen der Hegekasse der jeweiligen
-Gemeinde zu.
-5. Schlussbestimmungen
-Art. 18
-
-Aufhebung bisherigen Rechts
-
-1
-
-Die Bestimmungen des Regierungsrates über die freiwillige Jagdaufsicht
-vom 28. August 19432) werden aufgehoben.
-
-2
-
-6
-
-Nicht veröffentlicht
-
-651.113
-Art. 19
-
-Inkrafttreten
-
-1
-
-Diese Ausführungsbestimmungen treten auf den 1. Februar 1994 in
-Kraft.
-
-Informationen zum Erlass
+<sup>1</sup> Organe der Hegegemeinschaft sind:
+
+- a. die Jahresversammlung;
+- b. die Obmannschaft;
+- c. die Rechnungsrevisoren.
+
+###### Art. 5 Jahresversammlung
+
+<sup>1</sup> Die Obmannschaft beruft jährlich im Januar eine ordentliche Jahresversammlung ein. Die Einberufung einer ausserordentlichen Versammlung kann von der Obmannschaft oder von einem Drittel der Mitglieder der Hegegemeinschaft verlangt werden.
+
+<sup>2</sup> Die Jahresversammlung wählt auf eine Amtszeit von vier Jahren die Obmannschaft, bestehend aus Hegeobmann, Aktuar oder Aktuarin, Kassier oder Kassierin und zwei Beisitzern. In der Regel soll ein Wildhüter in der Obmannschaft vertreten sein. Die Jahresversammlung ist ferner zuständig für:
+
+- a. die Genehmigung des Protokolls der letzten Jahresversammlung;
+- b. die Genehmigung des Jahresberichtes des Hegeobmannes;
+- c. die Genehmigung der Jahresrechnung;
+- d. die Verabschiedung von Hegekonzepten;
+- e. \* die Bestimmung des Ortes über die Durchführung der kantonalen Trophäenschau;
+- f. \* die Genehmigung der Verwendung der Hegemittel gemäss Art. 10 Abs. 1 Bst. b dieser Ausführungsbestimmungen.
+
+<sup>3</sup> Die Jahresversammlung wählt für die Prüfung der Jahresrechnung für die Dauer von vier Jahren zwei Rechnungsrevisoren. Sie haben zuhanden der Jahresversammlung einen Revisorenbericht abzugeben. \*
+
+<sup>4</sup> Die kantonale Trophäenschau ist in der Regel alle zwei Jahre durchzuführen.
+
+###### Art. 6 Obmannschaft
+
+<sup>1</sup> Der Obmannschaft obliegen:
+
+- a. die Durchführung der Jahresversammlung;
+- b. die Auswertung der Jahresberichte der freiwilligen Jagdaufsicht;
+- c. die Ausarbeitung von Hegekonzepten;
+- d. das Einreichen von Beitragsgesuchen;
+- e. die Durchführung der kantonalen Trophäenschau.
+
+<sup>2</sup> Die Durchführung der kantonalen Trophäenschau kann an die freiwillige Jagdaufsicht einer Gemeinde übertragen werden. \*
+
+# 3. Hege
+
+###### Art. 7 Hegeumfang
+
+<sup>1</sup> Die Hegemassnahmen umfassen:
+
+- a. \* Erhaltung, Verbesserung und Wiederherstellung wildgerechter Lebensräume gemäss dem Wald-Wild-Konzept;
+- b. \* die Ergänzung der Nahrung in Notzeiten gemäss dem Notfütterungskonzept;
+- c. die Weiterbildung der Jägerschaft.
+
+###### Art. 8 Hegekonzepte
+
+<sup>1</sup> Die Hegekonzepte können folgende Massnahmen aufweisen:
+
+- a. \* Pflanzung von Gehölzen, Pflege von Neuanlagen, Waldrändern, Hecken-, Brut- und Äsungsgehölzen;
+- b. Bewirtschaftung und ökologische Pflege von Wiesen mit dem Zweck, geeignete Futtermittel und Äsungsflächen für das Wild zu fördern;
+- c. \* Umsetzung des Notfütterungskonzepts;
+- d. \* …
+- e. Bereitstellung von Verblendmitteln;
+- f. Massnahmen zur Verhütung von Wildschäden;
+- g. Massnahmen zur Bekämpfung von Wildkrankheiten;
+- h. Massnahmen zur Verhütung von Verkehrsunfällen durch das Wild;
+- i. Durchführung von Rettungsaktionen an wildlebenden Säugetieren und Vögeln.
+
+<sup>2</sup> Bei der Ausarbeitung der Konzepte sind insbesondere die Eigentumsverhältnisse, die Anliegen der Land- und Forstwirtschaft, des Naturschutzes sowie die weiteren Einwirkungen auf den Lebensraum zu berücksichtigen.
+
+<sup>3–4</sup> … \*
+
+###### Art. 9 Bewilligungen
+
+<sup>1</sup> Bei der Durchführung von Hegemassnahmen ist vorgängig das Einverständnis des Grundeigentümers einzuholen. \*
+
+<sup>2</sup> Hegemassnahmen im Wald und Feldgehölz bedürfen zudem der Zustimmung der zuständigen Forstorgane.
+
+###### Art. 10 Verwendung der Hegemittel a. Grundsatz
+
+<sup>1</sup> Die Hegemittel setzen sich zusammen aus:
+
+- a. \* Beiträgen des Kantons, die im Budget bereitgestellt werden;
+- b. Erträgen aus der Durchführung der kantonalen Trophäenschau;
+- c. \* Beiträgen und Spenden Dritter.
+
+<sup>2</sup> Die Hegemittel werden verwendet für:
+
+- a. die Erarbeitung der Hegekonzepte;
+- b. Beiträge an Hegemassnahmen im Rahmen der Hegekonzepte;
+- c. die Wiederansiedlung von Wild und Vogelarten;
+- d. \* …
+- e. die Weiterbildung der Jägerschaft.
+
+###### Art. 11 b. Beitragsgesuche
+
+<sup>1</sup> Beitragsgesuche für Hegemassnahmen sind von der Obmannschaft an das Amt für Wald und Landschaft einzureichen. Die Gesuche haben den Hegekonzepten zu entsprechen. \*
+
+<sup>2</sup> Einzureichen sind die notwendigen Unterlagen und ein Kostenvoranschlag mit Angabe allfälliger Beitragsleistungen durch Dritte.
+
+###### Art. 12 \* …
+
+# 4. Freiwillige Jagdaufsicht
+
+###### Art. 13 Grundsatz
+
+<sup>1</sup> Das Bau- und Raumentwicklungsdepartement kann für jede Gemeinde höchstens drei freiwillige Jagdaufseherinnen oder Jagdaufseher bestellen. \*
+
+<sup>2</sup> Die Jägerinnen und Jäger der Gemeinde können Kandidaten ernennen und sie dem Bau- und Raumentwicklungsdepartement vorschlagen. Die Vorschläge sind unverbindlich. \*
+
+<sup>3</sup> Die Jägerinnen und Jäger der Gemeinde wählen aus dem Kreis der freiwilligen Jagdaufsicht eine verantwortliche Hegechefin oder einen verantwortlichen Hegechef. \*
+
+###### Art. 14 Aufgaben
+
+<sup>1</sup> Die freiwillige Jagdaufsicht ist verpflichtet, die Wildhut in ihrem Aufgabenbereich und insbesondere bei der Hege und Jagdaufsicht zu unterstützen. \*
+
+<sup>2</sup> Die Aufsicht in den Banngebieten ist Sache der Wildhut. Sie können bei Bedarf die freiwillige Jagdaufsicht zur Unterstützung beiziehen. \*
+
+<sup>3</sup> Die freiwillige Jagdaufsicht ist für die Durchführung der Gemeinde-Trophäenschau verantwortlich. \*
+
+###### Art. 15 Berechtigung zum Befahren von Waldstrassen
+
+<sup>1</sup> Auf Aufsichtstouren und bei der Ausübung eines amtlichen Auftrages ist es der freiwilligen Jagdaufsicht gestattet, Waldstrassen sowie Strassen, die mit einem Fahrverbot belegt sind, zu befahren. \*
+
+<sup>2</sup> Das Amt für Wald und Landschaft stellt die entsprechenden Ausweise aus. \*
+
+###### Art. 16 Berichterstattung
+
+<sup>1</sup> Die Hegechefs erstellen je Gemeinde jährlich einen Bericht über ihre Beobachtungen anlässlich der Aufsichtstouren und Hegetätigkeit. Dieser Bericht ist bis Ende November dem Hegeobmann zur Auswertung zuzustellen. \*
+
+<sup>2</sup> Der Hegeobmann verfasst daraus schwerpunktmässig einen Jahresbericht zuhanden des Bau- und Raumentwicklungsdepartementes bzw. der Jagdkommission. \*
+
+<sup>3</sup> Für die Berichterstattung wird der freiwilligen Jagdaufsicht jährlich eine Entschädigung von Fr. 60.–, den Hegechefs eine solche von Fr. 120.- und dem Hegeobmann eine solche von Fr. 180.– zugesprochen. \*
+
+###### Art. 17 Hegekassen
+
+<sup>1</sup> Die Hegegemeinschaft sowie die freiwillige Jagdaufsicht der Gemeinden ist befugt, mit anderen Organisationen zusammenzuarbeiten sowie auf eigene Rechnung Anlässe, insbesondere Trophäenschauen, durchzuführen. \*
+
+<sup>2</sup> Spenden Dritter sowie Beiträge aus Bewirtschaftungs- und Pflegevereinbarungen fallen der Hegekasse der jeweiligen Gemeinde zu. \*
+
+# 5. Schlussbestimmungen
+
+###### Art. 18 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die Bestimmungen des Regierungsrates über die freiwillige Jagdaufsicht vom 28. August 1943[^2] werden aufgehoben.
+
+###### Art. 19 Inkrafttreten
+
+<sup>1</sup> Diese Ausführungsbestimmungen treten auf den 1. Februar 1994 in Kraft.
+
+**Informationen zum Erlass**
+
 Ursprüngliche Fundstelle: OGS 1995, 1
+
 geändert durch
-- die Ausführungsbestimmungen über die Bereinigung des
-Verordnungsrechts des Regierungsrats vom 1. Mai 2007, in Kraft seit 1.
-August 2007 (OGS 2007, 26 und 35)
 
-7
-
-651.113
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-11.01.1994
-01.05.2007
-01.05.2007
-01.05.2007
-01.05.2007
-01.05.2007
-01.05.2007
-
-01.02.1994
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-
-Erlass
-Art. 12 Abs. 1
-Art. 12 Abs. 2
-Art. 12 Abs. 3
-Art. 13 Abs. 2
-Art. 15 Abs. 2
-Art. 16 Abs. 2
-
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+- die Ausführungsbestimmungen über die Bereinigung des Verordnungsrechts des Regierungsrats vom 1. Mai 2007, in Kraft seit 1. August 2007 (OGS 2007, 26 und 35),
+- Nachtrag vom 22. November 2016, in Kraft seit 1. Januar 2017 (OGS 2016, 73)
 
 OGS 1995, 1
-OGS 2007, 26
-OGS 2007, 26
-OGS 2007, 26
-OGS 2007, 26
-OGS 2007, 26
-OGS 2007, 26
 
-8
+# Änderungstabelle - Nach Beschluss
 
-651.113
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 11.01.1994 | 01.02.1994 | Erlass | Erstfassung | OGS 1995, 1 |
+| 01.05.2007 | 01.08.2007 | Art. 12 Abs. 1 | geändert | OGS 2007, 26 |
+| 01.05.2007 | 01.08.2007 | Art. 12 Abs. 2 | geändert | OGS 2007, 26 |
+| 01.05.2007 | 01.08.2007 | Art. 12 Abs. 3 | geändert | OGS 2007, 26 |
+| 01.05.2007 | 01.08.2007 | Art. 13 Abs. 2 | geändert | OGS 2007, 26 |
+| 01.05.2007 | 01.08.2007 | Art. 15 Abs. 2 | geändert | OGS 2007, 26 |
+| 01.05.2007 | 01.08.2007 | Art. 16 Abs. 2 | geändert | OGS 2007, 26 |
+| 22.11.2016 | 01.01.2017 | Ingress | geändert | OGS 2016, 73 |
+| 22.11.2016 | 01.01.2017 | Art. 3 Abs. 1, a. | geändert | OGS 2016, 73 |
+| 22.11.2016 | 01.01.2017 | Art. 3 Abs. 1, b. | geändert | OGS 2016, 73 |
+| 22.11.2016 | 01.01.2017 | Art. 3 Abs. 1, d. | geändert | OGS 2016, 73 |
+| 22.11.2016 | 01.01.2017 | Art. 3 Abs. 1, e. | geändert | OGS 2016, 73 |
+| 22.11.2016 | 01.01.2017 | Art. 5 Abs. 2, e. | geändert | OGS 2016, 73 |
+| 22.11.2016 | 01.01.2017 | Art. 5 Abs. 2, f. | eingefügt | OGS 2016, 73 |
+| 22.11.2016 | 01.01.2017 | Art. 5 Abs. 3 | geändert | OGS 2016, 73 |
+| 22.11.2016 | 01.01.2017 | Art. 6 Abs. 2 | geändert | OGS 2016, 73 |
+| 22.11.2016 | 01.01.2017 | Art. 7 Abs. 1, a. | geändert | OGS 2016, 73 |
+| 22.11.2016 | 01.01.2017 | Art. 7 Abs. 1, b. | geändert | OGS 2016, 73 |
+| 22.11.2016 | 01.01.2017 | Art. 8 Abs. 1, a. | geändert | OGS 2016, 73 |
+| 22.11.2016 | 01.01.2017 | Art. 8 Abs. 1, c. | geändert | OGS 2016, 73 |
+| 22.11.2016 | 01.01.2017 | Art. 8 Abs. 1, d. | aufgehoben | OGS 2016, 73 |
+| 22.11.2016 | 01.01.2017 | Art. 8 Abs. 3 | aufgehoben | OGS 2016, 73 |
+| 22.11.2016 | 01.01.2017 | Art. 8 Abs. 4 | aufgehoben | OGS 2016, 73 |
+| 22.11.2016 | 01.01.2017 | Art. 9 Abs. 1 | geändert | OGS 2016, 73 |
+| 22.11.2016 | 01.01.2017 | Art. 10 Abs. 1, a. | geändert | OGS 2016, 73 |
+| 22.11.2016 | 01.01.2017 | Art. 10 Abs. 1, c. | geändert | OGS 2016, 73 |
+| 22.11.2016 | 01.01.2017 | Art. 10 Abs. 2, d. | aufgehoben | OGS 2016, 73 |
+| 22.11.2016 | 01.01.2017 | Art. 11 Abs. 1 | geändert | OGS 2016, 73 |
+| 22.11.2016 | 01.01.2017 | Art. 12 | aufgehoben | OGS 2016, 73 |
+| 22.11.2016 | 01.01.2017 | Art. 13 Abs. 1 | geändert | OGS 2016, 73 |
+| 22.11.2016 | 01.01.2017 | Art. 13 Abs. 2 | geändert | OGS 2016, 73 |
+| 22.11.2016 | 01.01.2017 | Art. 13 Abs. 3 | geändert | OGS 2016, 73 |
+| 22.11.2016 | 01.01.2017 | Art. 14 Abs. 1 | geändert | OGS 2016, 73 |
+| 22.11.2016 | 01.01.2017 | Art. 14 Abs. 2 | geändert | OGS 2016, 73 |
+| 22.11.2016 | 01.01.2017 | Art. 14 Abs. 3 | geändert | OGS 2016, 73 |
+| 22.11.2016 | 01.01.2017 | Art. 15 Abs. 1 | geändert | OGS 2016, 73 |
+| 22.11.2016 | 01.01.2017 | Art. 15 Abs. 2 | geändert | OGS 2016, 73 |
+| 22.11.2016 | 01.01.2017 | Art. 16 Abs. 1 | geändert | OGS 2016, 73 |
+| 22.11.2016 | 01.01.2017 | Art. 16 Abs. 3 | geändert | OGS 2016, 73 |
+| 22.11.2016 | 01.01.2017 | Art. 17 Abs. 1 | geändert | OGS 2016, 73 |
+| 22.11.2016 | 01.01.2017 | Art. 17 Abs. 2 | geändert | OGS 2016, 73 |
 
-Änderungstabelle - Nach Artikel
-Element
+# Änderungstabelle - Nach Artikel
 
-Beschluss
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 11.01.1994 | 01.02.1994 | Erstfassung | OGS 1995, 1 |
+| Ingress | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 73 |
+| Art. 3 Abs. 1, a. | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 73 |
+| Art. 3 Abs. 1, b. | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 73 |
+| Art. 3 Abs. 1, d. | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 73 |
+| Art. 3 Abs. 1, e. | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 73 |
+| Art. 5 Abs. 2, e. | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 73 |
+| Art. 5 Abs. 2, f. | 22.11.2016 | 01.01.2017 | eingefügt | OGS 2016, 73 |
+| Art. 5 Abs. 3 | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 73 |
+| Art. 6 Abs. 2 | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 73 |
+| Art. 7 Abs. 1, a. | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 73 |
+| Art. 7 Abs. 1, b. | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 73 |
+| Art. 8 Abs. 1, a. | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 73 |
+| Art. 8 Abs. 1, c. | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 73 |
+| Art. 8 Abs. 1, d. | 22.11.2016 | 01.01.2017 | aufgehoben | OGS 2016, 73 |
+| Art. 8 Abs. 3 | 22.11.2016 | 01.01.2017 | aufgehoben | OGS 2016, 73 |
+| Art. 8 Abs. 4 | 22.11.2016 | 01.01.2017 | aufgehoben | OGS 2016, 73 |
+| Art. 9 Abs. 1 | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 73 |
+| Art. 10 Abs. 1, a. | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 73 |
+| Art. 10 Abs. 1, c. | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 73 |
+| Art. 10 Abs. 2, d. | 22.11.2016 | 01.01.2017 | aufgehoben | OGS 2016, 73 |
+| Art. 11 Abs. 1 | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 73 |
+| Art. 12 | 22.11.2016 | 01.01.2017 | aufgehoben | OGS 2016, 73 |
+| Art. 12 Abs. 1 | 01.05.2007 | 01.08.2007 | geändert | OGS 2007, 26 |
+| Art. 12 Abs. 2 | 01.05.2007 | 01.08.2007 | geändert | OGS 2007, 26 |
+| Art. 12 Abs. 3 | 01.05.2007 | 01.08.2007 | geändert | OGS 2007, 26 |
+| Art. 13 Abs. 1 | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 73 |
+| Art. 13 Abs. 2 | 01.05.2007 | 01.08.2007 | geändert | OGS 2007, 26 |
+| Art. 13 Abs. 2 | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 73 |
+| Art. 13 Abs. 3 | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 73 |
+| Art. 14 Abs. 1 | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 73 |
+| Art. 14 Abs. 2 | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 73 |
+| Art. 14 Abs. 3 | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 73 |
+| Art. 15 Abs. 1 | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 73 |
+| Art. 15 Abs. 2 | 01.05.2007 | 01.08.2007 | geändert | OGS 2007, 26 |
+| Art. 15 Abs. 2 | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 73 |
+| Art. 16 Abs. 1 | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 73 |
+| Art. 16 Abs. 2 | 01.05.2007 | 01.08.2007 | geändert | OGS 2007, 26 |
+| Art. 16 Abs. 3 | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 73 |
+| Art. 17 Abs. 1 | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 73 |
+| Art. 17 Abs. 2 | 22.11.2016 | 01.01.2017 | geändert | OGS 2016, 73 |
 
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-Art. 12 Abs. 1
-Art. 12 Abs. 2
-Art. 12 Abs. 3
-Art. 13 Abs. 2
-Art. 15 Abs. 2
-Art. 16 Abs. 2
-
-11.01.1994
-01.05.2007
-01.05.2007
-01.05.2007
-01.05.2007
-01.05.2007
-01.05.2007
-
-01.02.1994
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-OGS 1995, 1
-OGS 2007, 26
-OGS 2007, 26
-OGS 2007, 26
-OGS 2007, 26
-OGS 2007, 26
-OGS 2007, 26
-
-9
+[^1]: GDB 651.11
+[^2]: Nicht veröffentlicht
