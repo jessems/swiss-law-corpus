@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "642.11.9.4"
 title: "ARRÊTÉ relatif à la consultation du résultat de la taxation des contribuables assujettis aux impôts directs cantonaux"
 lang: "fr"
-version: "2003-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/77d75e28-c4c6-4c58-a9de-f1683ccf14a7/html"
+version: "2017-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/642.11.9.4?id=34e64522-9631-4316-a86c-d7f9eead31e2"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21146"
 format: "portal-html"
 ---
@@ -33,7 +33,7 @@ arrête
 
 <sup>1</sup> La requête a pour objet la communication des éléments imposables d'un ou de plusieurs contribuables. Elle est présentée par écrit et mentionne les nom et prénom, ou raison sociale, ainsi que l'adresse de la personne requérante. Les mêmes informations doivent être fournies au sujet du ou des contribuables concernés. La personne requérante peut être invitée à apporter la preuve de son identité. Si cette personne agit pour le compte d'un tiers, elle doit être à même d'indiquer à l'autorité fiscale, à sa demande, les nom et prénom ou raison sociale ainsi que l'adresse de ce tiers.
 
-<sup>2</sup> La requête est adressée à l'Office d'impôt de district du domicile s'il s'agit d'une personne physique et à l'Office d'impôt des personnes morales (OIPM) s'il s'agit d'une personne morale.
+<sup>2</sup> La requête est adressée à l'Administration cantonale des impôts (ACI).
 
 ###### Art. 3
 
@@ -46,11 +46,11 @@ arrête
 
 ###### Art. 4[^3]
 
-<sup>1</sup> Les contribuables dont la communication des éléments imposables est demandée doivent être domiciliés ou avoir leur siège dans le canton et y être imposés selon le régime ordinaire sur l'ensemble de leur patrimoine.
+<sup>1</sup> Les contribuables dont la communication des éléments imposables est demandée doivent être domiciliés ou avoir leur siège dans le canton et y être imposés selon le régime ordinaire sur l'ensemble de leur patrimoine. Ils sont informés de l'identité de l'auteur de la demande.
 
 ###### Art. 5[^4]
 
-<sup>1</sup> L'Etat perçoit un émolument de 50 francs, frais compris, pour la communication des éléments imposables d'un contribuable.
+<sup>1</sup> L'Etat perçoit un émolument de 60 francs, frais compris, pour la communication des éléments imposables d'un contribuable.
 
 ###### Art. 6
 
