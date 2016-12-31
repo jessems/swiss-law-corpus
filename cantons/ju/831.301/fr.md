@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "831.301"
 title: "Ordonnance sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/49342/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/49343/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9306"
 format: "pdf"
 ---
@@ -26,8 +26,10 @@ CHAPITRE PREMIER : Conditions personnelles du droit aux prestations
 Domicile dans le
 Canton
 
-Article premier Le domicile au sens de l'article 2, alinéa 1, LiLPC, s'entend
-du domicile civil au sens des articles 23 à 26 du Code civil suisse2).
+Article premier Le domicile au sens de l'article 2, alinéa 1, de la loi portant
+introduction à la loi fédérale sur les prestations complémentaires à
+l'assurance-vieillesse, survivants et invalidité1) (ci-après : "LiLPC") s'entend du
+domicile civil au sens des articles 23 à 26 du Code civil suisse2).
 
 Ayant droit
 
@@ -35,6 +37,32 @@ Art. 2 Le requérant est reconnu bénéficiaire de prestations complémentaires
 lorsque la part des dépenses reconnues excède les revenus déterminants.
 CHAPITRE II : Dépenses reconnues
 
+Supplément pour
+loyer en faveur
+des personnes
+résidant dans un
+appartement
+protégé
+
+Art. 2a13) 1 Au niveau cantonal, les dépenses reconnues pour les personnes
+résidant dans un appartement protégé comprennent le supplément pour loyer
+octroyé conformément à l'article 3a LiLPC.
+2 Le montant annuel maximal reconnu est de :
+
+a) pour les personnes seules :
+1. 7 200 francs pour un studio ou un appartement d'une pièce et demie;
+2. 8 400 francs pour un appartement de deux pièces et plus.
+b) pour les couples et les personnes qui ont des enfants ayant droit à une
+rente d'orphelin ou donnant droit à une rente pour enfant de l'AVS ou de
+l'AI :
+1. 7 200 francs pour un studio ou un appartement d'une pièce et demie;
+
+1
+
+831.301
+2. 8 400 francs pour un appartement de deux pièces ou de deux pièces et
+demie;
+3. 9 600 francs pour un appartement de trois pièces et plus.
 Personnes
 demeurant dans
 des homes ou
@@ -51,11 +79,6 @@ reconnus par l'Etat.
 
 compensation la liste officielle de toutes les institutions et leurs taxes
 journalières à prendre en considération.
-
-1
-
-831.301
-
 3 Pour les établissements domiciliés hors Canton, la Caisse de compensation
 
 s'enquiert des tarifs reconnus par le canton concerné et prend au maximum
@@ -93,6 +116,11 @@ Art. 6 1 Les frais de maladie, d'invalidité et de moyens auxiliaires, dûment
 établis, ne sont remboursés que pour l'année civile au cours de laquelle le
 traitement ou l'achat a eu lieu. Cette réglementation s'applique par analogie
 lorsqu'il s'agit de frais se rapportant à un séjour passager dans un home.
+
+2
+
+831.301
+
 2 Lorsqu'une personne assurée ou des membres de sa famille cessent d'avoir
 
 droit à une prestation complémentaire annuelle, ou cessent d'y donner droit,
@@ -107,10 +135,6 @@ remboursement
 Art. 7 Les frais mentionnés à l'article 6, alinéa 1, sont remboursés
 conformément à l'article 15 de la loi fédérale du 6 octobre 2006 sur les
 prestations complémentaires à l'AVS et à l'AI (LPC)3).
-
-2
-
-831.301
 
 Rapport aux
 prestations
@@ -154,6 +178,10 @@ l'étranger.
 
 Lorsqu'un moyen auxiliaire qui n'est pas remis en prêt est acheté à
 l'étranger, c'est le prix pratiqué en Suisse qui est déterminant s'il est inférieur.
+
+3
+
+831.301
 4 Les frais des cures balnéaires et des séjours de convalescence à l'étranger
 
 ne sont pas remboursés.
@@ -163,11 +191,6 @@ maximaux
 Art. 10 Les montants maximaux des frais de maladie et d’invalidité
 remboursés en plus de la prestation complémentaire annuelle correspondent
 aux montants indiqués à l'article 14, alinéa 3, LPC3).
-
-3
-
-831.301
-
 SECTION 2 :
 
 Participation aux
@@ -182,7 +205,7 @@ remboursées par l'assurance obligatoire des soins en vertu de l'article 24
 LAMal est remboursée.
 2 La participation aux coûts des soins prévue aux articles 10, lettre b, et 13,
 
-lettre b, de la loi du 16 juin 2010 sur le financement des soins6) est
+lettre b, de la loi du 16 juin 2010 sur le financement des soins 6) est
 remboursée.
 3
 
@@ -215,6 +238,10 @@ transmis pour validation du traitement au médecin-dentiste conseil.
 vraisemblance, de dépasser 1 000 francs, un devis doit être adressé pour
 approbation à la Caisse de compensation du canton du Jura avant le début du
 traitement en vue de son remboursement.
+
+4
+
+831.301
 4 Le tarif pour le catalogue des prestations reconnues, incluant les valeurs du
 
 point, qui figure en annexe I12) à la présente ordonnance, est déterminant pour
@@ -224,10 +251,6 @@ technique dentaire.
 
 devis et factures à présenter doivent être conformes aux positions
 tarifaires de l'annexe mentionnée à l'alinéa 4.
-
-4
-
-831.301
 6
 
 La Caisse de compensation du canton du Jura édicte les directives
@@ -278,6 +301,10 @@ sont pris en compte, après déduction d'un montant approprié pour les frais
 d'entretien selon l’article 11, alinéa 2, RAVS8), si, durant la cure, la personne
 assurée était sous contrôle médical.
 
+5
+
+831.301
+
 Frais d'aide, de
 soins et de
 tâches
@@ -297,10 +324,6 @@ fortune, seul le tarif le plus bas est pris en compte.
 
 hôpital de jour ou dans un dispensaire, publics ou reconnus d'utilité publique,
 sont également remboursés.
-5
-
-831.301
-
 4
 
 Les frais d'aide ainsi que les frais découlant de soins et de tâches
@@ -313,8 +336,8 @@ publique.
 d'assistance apportées dans la tenue du ménage sont remboursés jusqu'à
 concurrence de 4'800 francs par année civile au plus si les prestations
 considérées sont fournies par une personne :
-a) ne vivant pas dans le même ménage; ou
-b) engagée par une organisation d’aide et de soins à domicile non reconnue.
+c) ne vivant pas dans le même ménage; ou
+d) engagée par une organisation d’aide et de soins à domicile non reconnue.
 6 Lors d'un remboursement au sens de l'alinéa 5, les frais facturés peuvent
 
 être pris en compte jusqu'à concurrence de 25 francs l'heure au maximum.
@@ -335,6 +358,11 @@ cas concret, être assumée par une organisation d’aide et de soins à domicil
 reconnue, ainsi que le profil de la personne à engager. Si l'organe compétent
 n'est pas consulté ou si ses directives ne sont pas respectées, les frais ne
 sont pas remboursés.
+
+6
+
+831.301
+
 Frais de soins
 et d'assistance
 dispensés par
@@ -351,11 +379,6 @@ gain notable pendant une période prolongée.
 2 Les frais peuvent être remboursés jusqu'à concurrence de la perte de gain
 
 au plus.
-
-6
-
-831.301
-
 Frais d'aide,
 de soins et de
 tâches
@@ -392,6 +415,11 @@ transport, les frais correspondants sont remboursés.
 3 Les structures de jour au sens de l'article 21 de la présente ordonnance sont
 
 assimilées aux lieux de traitement médical au sens de l'alinéa 2.
+
+7
+
+831.301
+
 SECTION 3 : Moyens auxiliaires et appareils auxiliaires
 Droit
 
@@ -408,10 +436,6 @@ faveur des moyens auxiliaires :
 a) qui figurent dans l'annexe de l'ordonnance du 28 août 1978 concernant la
 remise de moyens auxiliaires par l'assurance-vieillesse9); et
 b) pour lesquels l'AVS a fourni une contribution.
-
-7
-
-831.301
 3
 
 Sont en outre remboursés les frais d'endoprothèses anatomiques ou
@@ -442,6 +466,10 @@ ou d'un service d'ergothérapie.
 
 invalidité attestera que l'assuré en a besoin et qu'il s'agit d'un modèle simple
 et adéquat.
+
+8
+
+831.301
 3 Les frais de ces examens et expertises sont réputés frais au sens de l'article
 
 14, alinéa 1, lettre f, LPC3).
@@ -458,11 +486,6 @@ d'un appareil neuf.
 
 La reprise, l'entreposage et la réutilisation des moyens et appareils
 auxiliaires remis en prêt sont régis par les prescriptions de l'assuranceinvalidité.
-
-8
-
-831.301
-
 CHAPITRE V : Dispositions diverses
 Collaboration
 des autorités
@@ -495,10 +518,17 @@ Le chancelier : Sigismond Jacquod
 Approuvée par le Département fédéral de l'intérieur le 10 janvier 2011
 La modification du 21 octobre 2014 a été approuvée par le Département
 fédéral de l'intérieur le 3 décembre 2014
+
+9
+
+831.301
 La modification du 17 novembre 2015 a été approuvée par le Département
 fédéral de l'intérieur le 11 janvier 2016
 
-9
+La modification du 22 novembre 2016 a été approuvée par le Département
+fédéral de l'intérieur le 21 décembre 2016
+
+10
 
 831.301
 
@@ -517,11 +547,10 @@ Orthèses
 1.01.
 
 Orthèses du tronc
-en cas d'insuffisance fonctionnelle de la colonne vertébrale se traduisant
-par d'importantes douleurs dorsales et par des altérations de la colonne
-vertébrale révélées par l'examen clinique et radiologique, si cette
-insuffisance ne peut être palliée par des mesures médicales, ou ne peut
-l'être qu'insuffisamment.
+en cas d'insuffisance fonctionnelle de la colonne vertébrale se traduisant par
+d'importantes douleurs dorsales et par des altérations de la colonne vertébrale
+révélées par l'examen clinique et radiologique, si cette insuffisance ne peut être
+palliée par des mesures médicales, ou ne peut l'être qu'insuffisamment.
 
 2.
 
@@ -529,16 +558,15 @@ Chaussures
 
 2.01.
 
-Retouches orthopédiques coûteuses/éléments orthopédiques incorporés
-aux chaussures de confection
+Retouches orthopédiques coûteuses/éléments orthopédiques incorporés aux
+chaussures de confection
 
 3.
 
-Lunettes à cataracte ou verres de contact après opération de la
-cataracte
-Pour les lunettes à cataracte provisoires utilisées directement après
-l'opération, seuls les frais de location sont remboursés, et cela jusqu'à
-concurrence de 60 francs au plus.
+Lunettes à cataracte ou verres de contact après opération de la cataracte
+Pour les lunettes à cataracte provisoires utilisées directement après l'opération,
+seuls les frais de location sont remboursés, et cela jusqu'à concurrence de 60
+francs au plus.
 
 4.
 
@@ -551,17 +579,14 @@ Cannes longues d'aveugle
 4.02.*
 
 Chiens-guides pour aveugles
-s'il est établi que la personne assurée saura s'occuper d'un chien-guide et
-que, grâce à celui-ci, elle sera capable de se déplacer seule hors de son
-domicile. L'assurance prend en charge les frais de location.
+s'il est établi que la personne assurée saura s'occuper d'un chien-guide et que,
+grâce à celui-ci, elle sera capable de se déplacer seule hors de son domicile.
+L'assurance prend en charge les frais de location.
 
 4.03.*
 
 Machines à écrire en Braille
 
-10
-
-831.301
 5.
 
 Moyens auxiliaires permettant d'établir des contacts avec l'entourage
@@ -576,12 +601,15 @@ l’écriture en voix ou sans un contacteur particulier pour guider la souris.
 
 Tourneurs de page
 
+11
+
+831.301
 5.03.*
 
 Dispositifs automatiques de commande du téléphone
-lorsque l'assuré très gravement paralysé, qui n'est ni hospitalisé, ni placé
-dans une institution spécialisée pour malades chroniques, ne peut établir
-des contacts avec son entourage qu'au moyen d'un tel dispositif.
+lorsque l'assuré très gravement paralysé, qui n'est ni hospitalisé, ni placé dans une
+institution spécialisée pour malades chroniques, ne peut établir des contacts avec
+son entourage qu'au moyen d'un tel dispositif.
 
 II. Appareils de traitement ou de soins
 6.*
@@ -600,14 +628,14 @@ lorsque l'assuré ne peut faire sa toilette qu'au moyen de cet appareil.
 9.*
 
 Elévateurs pour malades
-s'il est attesté par un médecin qu'un tel moyen est indispensable pour les
-soins à domicile.
+s'il est attesté par un médecin qu'un tel moyen est indispensable pour les soins à
+domicile.
 
 10.*
 
 Lits électriques
-s'il est attesté par un médecin qu'un lit électrique est indispensable pour les
-soins à domicile.
+s'il est attesté par un médecin qu'un lit électrique est indispensable pour les soins
+à domicile.
 
 11.
 
@@ -620,25 +648,16 @@ Chaises pour personnes atteintes de coxarthrose
 13.*
 
 Potences
-
 * Ne sont remis qu'à titre de prêt (article 23, alinéa 1, 2ème phrase, de
 l'ordonnance).
 
 1)
-2)
-3)
 
 RSJU 831.30
 RS 210
-RS 831.30
-
-11
-
-831.301
-4)
-
-RS 831.301
-RS 832.10
+3) RS 831.30
+4) RS 831.301
+5) RS 832.10
 6) RSJU 832.11
 7) RS 832.102
 8) RS 831.101
@@ -649,6 +668,8 @@ RS 832.10
 le 1er janvier 2016
 12) Cette annexe n'est pas publiée dans le Recueil systématique du droit jurassien, mais
 elle se trouve dans le Journal officiel 2015, n°44, p. 936-945
-5)
+13) Introduit par le ch. I de l'ordonnance du 22 novembre 2016, en vigueur depuis le
+1er janvier 2017
+2)
 
 12
