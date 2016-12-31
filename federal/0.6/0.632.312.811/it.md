@@ -4,8 +4,8 @@ sr: "0.632.312.811"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/571"
 title: "Accordo di libero scambio del 15 dicembre 2005 tra gli Stati dell'AELS e la Repubblica di Corea (con allegati e Prot. d'intesa)"
 lang: "it"
-version: "2015-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/571/20150501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-571-20150501-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/571/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-571-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 19 giugno 20062
 Ratificato dalla Svizzera con strumenti depositati il 30 giugno 2006
 Entrato in vigore per la Svizzera il 1° settembre 2006
 
-(Stato 1° maggio 2015)
+(Stato 1° gennaio 2017)
 
 Preambolo
 La Repubblica d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia
@@ -29,41 +29,39 @@ e la Confederazione Svizzera
 e
 la Repubblica di Corea
 (denominata di seguito «la Corea»),
-denominati collettivamente di seguito «le Parti»,
-considerata l’importanza dei legami esistenti tra la Corea e gli Stati dell’AELS,
+denominati collettivamente di seguito «le Parti»;
+considerata l’importanza dei legami esistenti tra la Corea e gli Stati dell’AELS;
 animati dal desiderio di consolidare detti legami mediante l’istituzione di una zona
-di libero scambio, stabilendo tra di essi relazioni strette e durature,
+di libero scambio, stabilendo tra di essi relazioni strette e durature;
 convinti che la zona di libero scambio sui loro territori costituirà un mercato più
 esteso e sicuro per i beni e i servizi e produrrà un ambiente stabile e sicuro per gli
-investimenti, migliorando la competitività delle loro imprese sui mercati mondiali,
+investimenti, migliorando la competitività delle loro imprese sui mercati mondiali;
 riaffermata la loro adesione allo Statuto delle Nazioni Unite3 e alla Dichiarazione
-universale dei diritti dell’uomo,
+universale dei diritti dell’uomo;
 decisi, eliminando gli ostacoli al commercio mediante l’istituzione di una zona di
-libero scambio, a contribuire all’espansione e allo sviluppo armoniosi del commercio mondiale e a promuovere una più stretta cooperazione internazionale, in particolare fra l’Europa e l’Asia,
+libero scambio, a contribuire all’espansione e allo sviluppo armoniosi del commercio mondiale e a promuovere una più stretta cooperazione internazionale, in particolare fra l’Europa e l’Asia;
 con l’obiettivo di creare nuovi impieghi, migliorare il livello di vita e garantire un
 incremento elevato e costante del reddito reale nei rispettivi territori mediante
-l’espansione del commercio e degli investimenti,
+l’espansione del commercio e degli investimenti;
 convinti che il presente Accordo creerà le condizioni favorevoli allo sviluppo delle
-loro relazioni economiche, commerciali e finanziarie,
+loro relazioni economiche, commerciali e finanziarie;
 fondandosi sui rispettivi diritti e obblighi derivanti dall’Accordo di Marrakech che
 istituisce l’Organizzazione mondiale del commercio4 e da altri accordi negoziati in
 RU 2006 3731; FF 2006 839
 1
-Traduzione dal testo originale inglese.
+Dal testo originale inglese.
 2
 Art. 1 cpv. 1 lett. a del DF del 19 giu. 2006 (RU 2006 3729).
 3
 RS 0.120
-4
-RS 0.632.20
 
 1
 
 0.632.312.811
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
-questo ambito (denominato di seguito «Accordo dell’OMC») nonché da altri strumenti di cooperazione multilaterali e bilaterali di cui sono Parti, e
+questo ambito (denominato di seguito «Accordo dell’OMC») nonché da altri strumenti di cooperazione multilaterali e bilaterali di cui sono Parti;e
 riconoscendo che la liberalizzazione del commercio dovrebbe permettere un’utilizzazione ottimale delle risorse mondiali conformemente all’obiettivo dello sviluppo
 sostenibile, che miri a tutelare e a preservare l’ambiente,
 hanno convenuto, al fine di conseguire gli obiettivi sopraelencati, quanto segue:
@@ -94,15 +92,17 @@ Campo d’applicazione territoriale
 (a) al territorio terrestre, alle acque interne e alle acque territoriali di ciascuna
 Parte nonché al suo spazio aereo territoriale, conformemente al diritto internazionale; e
 
+4
 5
 6
 
 2
 
+RS 0.632.20
 RS 0.632.20 Allegato 1A.1
 RS 0.632.20 Allegato 1B
 
-Acc. tra gli Stati dell’AELS e la Corea
+Acc. di libero scambio tra gli Stati dell’AELS e la Corea
 
 0.632.312.811
 
@@ -111,8 +111,8 @@ Parte nell’esercizio della sua sovranità o della sua giurisdizione, conformem
 2. L’Allegato II del presente Accordo si applica alla Norvegia.
 Art. 1.3
 
-Relazioni economiche e commerciali disciplinate
-dal presente Accordo
+Relazioni economiche e commerciali disciplinate dal presente
+Accordo
 
 1. Le disposizioni del presente Accordo si applicano alle relazioni economiche e
 commerciali tra gli Stati dell’AELS, da un lato, e la Corea, dall’altro, ma non alle
@@ -161,7 +161,7 @@ RS 0.975.228.1
 
 0.632.312.811
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
 II. Scambi di merci
 Art. 2.1
@@ -213,7 +213,7 @@ misura in cui è inferiore all’aliquota di dazio calcolata conformemente al ca
 
 RS 0.632.11
 
-Acc. tra gli Stati dell’AELS e la Corea
+Acc. di libero scambio tra gli Stati dell’AELS e la Corea
 
 0.632.312.811
 
@@ -271,7 +271,7 @@ RS 0.632.20 Allegato 1A.6
 
 0.632.312.811
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
 (b) promuovere l’accreditamento degli organismi preposti alla valutazione della
 conformità sulla base delle pertinenti norme e direttive dell’Organizzazione
@@ -307,7 +307,7 @@ consultazioni.
 
 6
 
-Acc. tra gli Stati dell’AELS e la Corea
+Acc. di libero scambio tra gli Stati dell’AELS e la Corea
 
 Art. 2.9
 
@@ -357,7 +357,7 @@ RS 0.632.20 Allegato 1A.8
 
 0.632.312.811
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
 nale, e in condizioni tali da provocare o rischiare di provocare un danno grave
 all’industria nazionale che produce prodotti simili o in concorrenza diretta nel territorio della Parte importatrice, quest’ultima può adottare le misure di salvaguardia
@@ -403,7 +403,7 @@ le misure compensative, si privilegiano quelle che perturbano meno l’esecuzion
 
 RS 0.632.20 Allegato 1A.14
 
-Acc. tra gli Stati dell’AELS e la Corea
+Acc. di libero scambio tra gli Stati dell’AELS e la Corea
 
 0.632.312.811
 
@@ -451,7 +451,7 @@ RS 0.632.20 Allegato 1A.1.c
 
 0.632.312.811
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
 3. La Parte che adotta misure conformemente al presente articolo ne informa immediatamente le altri Parti e il Comitato misto.
 Art. 2.13
@@ -493,7 +493,7 @@ dell’articolo 3.16.
 
 10
 
-Acc. tra gli Stati dell’AELS e la Corea
+Acc. di libero scambio tra gli Stati dell’AELS e la Corea
 
 Art. 3.3
 
@@ -544,7 +544,7 @@ luogo la fornitura del servizio.
 
 0.632.312.811
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
 (e) «settore» di un servizio;
 (f) «servizio fornito da un altro Membro»
@@ -601,7 +601,7 @@ inserito nel presente capitolo e ne costituisce parte integrante.
 
 12
 
-Acc. tra gli Stati dell’AELS e la Corea
+Acc. di libero scambio tra gli Stati dell’AELS e la Corea
 
 Art. 3.8
 
@@ -660,7 +660,7 @@ con un’altra Parte.
 
 0.632.312.811
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
 2. Nessuna disposizione del presente capitolo influisce sui diritti e sugli obblighi
 delle Parti derivanti dagli articoli degli accordi statutari del Fondo monetario internazionale (FMI), ivi compreso il ricorso a provvedimenti valutari in conformità
@@ -709,7 +709,7 @@ prima dei negoziati. La modifica degli elenchi sottostà alle procedure descritt
 nell’articolo 8.1.
 14
 
-Acc. tra gli Stati dell’AELS e la Corea
+Acc. di libero scambio tra gli Stati dell’AELS e la Corea
 
 Art. 3.18
 
@@ -776,7 +776,7 @@ L’articolo 3.2 si applica al presente capitolo.
 0.632.312.811
 Art. 4.3
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
 Definizioni
 
@@ -819,7 +819,7 @@ stabiliti sul suo territorio.
 
 16
 
-Acc. tra gli Stati dell’AELS e la Corea
+Acc. di libero scambio tra gli Stati dell’AELS e la Corea
 
 Art. 4.7
 
@@ -872,7 +872,7 @@ presente capitolo e ne costituisce parte integrante.
 0.632.312.811
 Art. 4.11
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
 Monopoli e prestatori esclusivi di servizi
 
@@ -929,7 +929,7 @@ in relazione con gli scambi di servizi finanziari; e
 
 18
 
-Acc. tra gli Stati dell’AELS e la Corea
+Acc. di libero scambio tra gli Stati dell’AELS e la Corea
 
 0.632.312.811
 
@@ -978,7 +978,7 @@ cui le Parti alla controversia non dispongano altrimenti.
 
 0.632.312.811
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
 (a) soddisfare i requisiti di cui all’articolo 9.5; e
 (b) essere esperti o possedere esperienza nel diritto o nella prassi relativa ai servizi finanziari, che può includere la regolamentazione di istituzioni finanziarie.
@@ -1015,7 +1015,7 @@ proprie leggi,
 
 20
 
-Acc. tra gli Stati dell’AELS e la Corea
+Acc. di libero scambio tra gli Stati dell’AELS e la Corea
 
 0.632.312.811
 
@@ -1069,7 +1069,7 @@ RS 0.632.231.422
 
 0.632.312.811
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
 Parte si impegna ad avviare negoziati con un’altra Parte in merito alla possibilità di
 estendere detti vantaggi su base reciproca.
@@ -1114,7 +1114,7 @@ quale fattore di sviluppo sociale, economico e culturale, promuovono la loro coo
 
 RS 0.632.20 Allegato 1C
 
-Acc. tra gli Stati dell’AELS e la Corea
+Acc. di libero scambio tra gli Stati dell’AELS e la Corea
 
 0.632.312.811
 
@@ -1159,7 +1159,7 @@ agiscono su mandato del Comitato misto.
 
 0.632.312.811
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
 5. Il Comitato misto si riunisce entro un anno dall’entrata in vigore del presente
 Accordo. In seguito, si riunisce in funzione delle esigenze, ma normalmente una
@@ -1205,7 +1205,7 @@ essere risolte nel foro scelto a tal fine dalla Parte instante. Il foro scelto �
 
 RS 0.632.20 Allegato 2
 
-Acc. tra gli Stati dell’AELS e la Corea
+Acc. di libero scambio tra gli Stati dell’AELS e la Corea
 
 0.632.312.811
 
@@ -1258,7 +1258,7 @@ soluzione mutuamente convenuta.
 0.632.312.811
 Art. 9.4
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
 Istituzione di un tribunale arbitrale
 
@@ -1304,7 +1304,7 @@ del tribunale arbitrale e termina alla data in cui è designato il sostituto.
 In seguito, i termini «Parte alla controversia», «Parte instante», «Controparte» sono usati
 a prescindere dal fatto che nella controversia siano coinvolte due o più Parti.
 
-Acc. tra gli Stati dell’AELS e la Corea
+Acc. di libero scambio tra gli Stati dell’AELS e la Corea
 
 0.632.312.811
 
@@ -1351,7 +1351,7 @@ diritto internazionale pubblico.
 
 0.632.312.811
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
 6. Le decisioni del tribunale arbitrale sono prese a maggioranza dei voti. In assenza
 di unanimità, i membri del tribunale possono esprimere pareri distinti sulle questioni
@@ -1400,7 +1400,7 @@ rapporto finale.
 
 28
 
-Acc. tra gli Stati dell’AELS e la Corea
+Acc. di libero scambio tra gli Stati dell’AELS e la Corea
 
 0.632.312.811
 
@@ -1441,7 +1441,7 @@ controversia non siano giunte a un accordo che ne ponga termine.
 
 0.632.312.811
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
 8. Su richiesta di una delle Parti alla controversia, il tribunale arbitrale originale
 decide in merito alla conformità del rapporto finale con le misure esecutive adottate
@@ -1490,7 +1490,7 @@ ratifica, accettazione o approvazione.
 approvazione sono depositati presso il Depositario.
 30
 
-Acc. tra gli Stati dell’AELS e la Corea
+Acc. di libero scambio tra gli Stati dell’AELS e la Corea
 
 Art. 10.4
 
@@ -1542,7 +1542,7 @@ applicare il presente Accordo a titolo provvisorio. L’applicazione provvisoria
 0.632.312.811
 Art. 10.7
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
 Depositario
 
@@ -1555,7 +1555,7 @@ certificate conformi a tutti gli Stati firmatari.
 
 32
 
-Acc. tra gli Stati dell’AELS e la Corea
+Acc. di libero scambio tra gli Stati dell’AELS e la Corea
 
 0.632.312.811
 
@@ -1592,13 +1592,15 @@ RS 0.632.20 Allegato 1B
 
 0.632.312.811
 
-Ordinamento tariffale AELS
+Tariffe doganali
 
 Indice
+
 I. Disposizioni generali
 Obiettivi ...................................................................................... Art. 1.1
 Campo d’applicazione territoriale .............................................. Art. 1.2
-Relazioni economiche e commerciali disciplinate dal presente Accordo ............................................................................. Art. 1.3
+Relazioni economiche e commerciali disciplinate dal
+presente Accordo ........................................................................ Art. 1.3
 Investimenti ................................................................................ Art. 1.4
 Relazione con altri accordi ......................................................... Art. 1.5
 Governi regionali e locali ........................................................... Art. 1.6
@@ -1630,15 +1632,14 @@ Impegni aggiuntivi .............................................................
 Regolamentazione interna .......................................................... Art. 3.8
 Riconoscimento reciproco .......................................................... Art. 3.9
 Circolazione delle persone fisiche ............................................ Art. 3.10
-
+Monopoli e prestatori esclusivi di servizi ................................. Art. 3.11
+Prassi commerciali .................................................................... Art. 3.12
 34
 
-Acc. tra gli Stati dell’AELS e la Corea
+Acc. di libero scambio tra gli Stati dell’AELS e la Corea
 
 0.632.312.811
 
-Monopoli e prestatori esclusivi di servizi ..................................Art. 3.11
-Prassi commerciali.....................................................................Art. 3.12
 Pagamenti e trasferimenti ..........................................................Art. 3.13
 Restrizioni a salvaguardia della bilancia dei pagamenti............Art. 3.14
 Eccezioni ...................................................................................Art. 3.15
@@ -1674,16 +1675,16 @@ Composizione delle controversie...............................................Ar
 V. Concorrenza
 Regole della concorrenza relative alle imprese ...........................Art. 5.1
 
+VI. Appalti pubblici
+Campo d’applicazione .................................................................Art. 6.1
+Scambio di informazioni .............................................................Art. 6.2
+Negoziati successivi ....................................................................Art. 6.3
+
 35
 
 0.632.312.811
 
-Ordinamento tariffale AELS
-
-VI. Appalti pubblici
-Campo d’applicazione ................................................................ Art. 6.1
-Scambio di informazioni............................................................. Art. 6.2
-Negoziati successivi.................................................................... Art. 6.3
+Tariffe doganali
 
 VII. Proprietà intellettuale
 Protezione della proprietà intellettuale ....................................... Art. 7.1
@@ -1720,7 +1721,7 @@ Protocollo d’intesa
 
 36
 
-Acc. tra gli Stati dell’AELS e la Corea
+Acc. di libero scambio tra gli Stati dell’AELS e la Corea
 
 0.632.312.811
 
@@ -1740,9 +1741,14 @@ Annex IX
 Annex X
 Annex XI
 Annex XII
+ment
 Annex XIII
 Declaration
 Final Act
+Korea
+Joint
+Declaration
+22
 
 Referred to in Article 2.2 – Rules of origin and customs procedures
 Appendix 1 to Annex I – Introductory notes to the list in Appendix 2
@@ -1774,54 +1780,58 @@ Referred to in Paragraph 3 of Article 3.9 – Mutual recognition
 Referred to in Paragraph 4 of Article 3.16 – Telecommunications services
 Referred to in Paragraph 4 of Article 3.16 – Co-production of broadcasting
 programmes
-Referred to in Article 6.2 – Contact points regarding government procurement
-Referred to in Paragraph 1 of Article 7.1 – Intellectual property rights
+Referred to in Article 6.2 – Contact points regarding government procureReferred to in Paragraph 1 of Article 7.1 – Intellectual property rights
 by Korea and Switzerland on medical devices
 to the Free Trade Agreement between the EFTA States and the Republic of
-Korea
 
-Joint
-Declaration
-22
-
-Questi doc. e le loro mod. (con l’eccezione del Prot. d’intesa) non sono pubblicati né nella
-RU né nella RS (RU 2010 5373 5437 6361 6363 6365, 2012 475 e 2015 1371). Possono
-essere ottenuti in inglese presso l’Ufficio federale delle costruzioni e della logistica,
-Pubblicazioni federali, 3003 Berna. È inoltre disponibile in Internet sul sito del
-Segretariato dell’AELS: www.efta.int/free-trade/free-trade-agreements/korea
+Questi doc. e le loro mod. (con l’eccezione del Prot. d’intesa) non sono pubblicati nella
+RU (RU 2010 5373 5437 6361 6363 6365, 2012 475, 2015 1371 e 2017 119). Possono
+essere ottenuti, in inglese, presso l’Ufficio federale delle costruzioni e della logistica,
+Pubblicazioni federali, 3003 Berna. È inoltre disponibile in Internet sul sito del Segretariato dell’AELS: www.efta.int/free-trade/free-trade-agreements/korea.
 
 37
 
 0.632.312.811
-
-Ordinamento tariffale AELS
-
-Record of
-Protocollo d’intesa relativo all’Accordo di libero scambio tra gli Stati
-Understanding dell’AELS e la Repubblica di Corea
-Joint Committee
-Decisions
+Record of Understanding
+Joint Committee Decisions
+No 2-15
 No 1-15
-Amendment to Annex I to the Agreement on Rules of Origin and Customs
-Procedures
 No 1-10
-Amendment to Annex I to the Agreement on Rules of Origin and Customs
-Procedures
 No 6-09
-Amendment to Annex VI to the Agreement – Customs duties
 No 5-09
-Amendment to Annex V to the Agreement – Fish and other marine products
 No 4-09
-Amendments to Annex IV to the Agreement – Processed agricultural products
 No 3-09
-Amendment to Annex III to the Agreement – Products referred to in Paragraph 1(a) of Article 2.1
 No 2-09
-Amendment to Annex I to the Agreement – Rules of origin and customs
-procedures
 No 1-09
-Model rules of procedure for arbitration
 No 1-08
+
+38
+
+Tariffe doganali
+
+Protocollo d’intesa relativo all’Accordo di libero scambio tra
+gli Stati dell’AELS e la Repubblica di Corea
+Amendment to Annex I to the Agreement on Rules of Origin
+and Customs Procedures
+Amendment to Annex I to the Agreement on Rules of Origin
+and Customs Procedures
+Amendment to Annex I to the Agreement on Rules of Origin
+and Customs Procedures
+Amendment to Annex VI to the Agreement – Customs duties
+Amendment to Annex V to the Agreement – Fish and other
+marine products
+Amendments to Annex IV to the Agreement – Processed
+agricultural products
+Amendment to Annex III to the Agreement – Products referred
+to in Paragraph 1(a) of Article 2.1
+Amendment to Annex I to the Agreement – Rules of origin and
+customs procedures
+Model rules of procedure for arbitration
 Rules of procedure for the Joint Committee
+
+0.632.312.811
+
+Acc. di libero scambio tra gli Stati dell’AELS e la Corea
 
 Campo d’applicazione il 1° settembre 2006
 Stati parte
@@ -1839,8 +1849,6 @@ Svizzera
 29 maggio
 16 giugno
 30 giugno
-
-38
 
 Entrata in vigore
 
@@ -1861,3 +1869,11 @@ Entrata in vigore
 2006
 2006
 2006
+
+39
+
+0.632.312.811
+
+40
+
+Tariffe doganali
