@@ -3,42 +3,42 @@ jurisdiction: "ZH"
 number: "177.11"
 title: "Personalverordnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://zh.odat.ch/cc/177.11-083.html"
+version: "2017-01-01"
+source: "https://zh.odat.ch/cc/177.11-097.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22910"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Personalverordnung
+Personalverordnung (PVO)[^1]
 
-(vom 16. Dezember 1998)[^1]
+(vom 16. Dezember 1998)[^2]
 
 # I. Allgemeine Bestimmungen
 
 ###### § 1 Zweck, Geltungsbereich, Begriffe
 
-<sup>1</sup> Diese Verordnung regelt den Vollzug des Personalgesetzes[^2] für das Personal der Verwaltung und der Rechtspflege.
+<sup>1</sup> Diese Verordnung regelt den Vollzug des Personalgesetzes[^3] für das Personal der Verwaltung und der Rechtspflege.
 
-<sup>2</sup> In dieser Verordnung werden bezeichnet[^3]
+<sup>2</sup> In dieser Verordnung werden bezeichnet[^4]
 
-- a. als Personal der Verwaltung: das Personal der Zentral- und Bezirksverwaltung und der unselbständigen staatlichen Anstalten,
+- a. [^1] als Personal der Verwaltung: das Personal der Zentral- und Bezirksverwaltung und der unselbstständigen kantonalen Anstalten,
 - b. als Personal der Rechtspflege: das Personal der obersten kantonalen Gerichte, der dem Obergericht angegliederten Gerichte, der Bezirksgerichte, des Baurekursgerichts, des Steuerrekursgerichts und der Notariate,
 - c. als Direktion: die Direktionen des Regierungsrates und die Staatskanzlei.
 
 ###### § 2 Behörden im Nebenamt
 
-<sup>1</sup> Soweit keine besonderen gesetzlichen Vorschriften bestehen, gelten das Personalgesetz[^2] und seine Ausführungsbestimmungen auch für[^3]
+<sup>1</sup> Soweit keine besonderen gesetzlichen Vorschriften bestehen, gelten das Personalgesetz[^3] und seine Ausführungsbestimmungen auch für[^4]
 
 - a. die Mitglieder und Ersatzmitglieder der Bezirksräte,
 - b. nicht vollamtliche Bezirksrichterinnen und Bezirksrichter sowie Ersatzmitglieder der Bezirksgerichte,
-- c. [^3][^4] die Mitglieder des Verkehrsrates,
-- d. die Mitglieder des Handelsgerichts, die Beisitzenden der Arbeitsgerichte und der Mietgerichte sowie die Mitglieder und Ersatzmitglieder des Landwirtschaftsgerichts,
+- c. [^4][^5] die Mitglieder des Verkehrsrates,
+- d. [^1] die Mitglieder des Handelsgerichts sowie die Beisitzenden der Arbeitsgerichte und der Mietgerichte,
 - e. die Ersatzmitglieder des Steuerrekursgerichts und die Mitglieder und Ersatzmitglieder des Baurekursgerichts.
 
-<sup>2</sup> Die Bestimmungen des Personalgesetzes[^2] über die Beendigung des Arbeitsverhältnisses durch Kündigung sind nicht anwendbar.
+<sup>2</sup> Die Bestimmungen des Personalgesetzes[^3] über die Beendigung des Arbeitsverhältnisses durch Kündigung sind nicht anwendbar.
 
-<sup>3</sup> Das Personalgesetz[^2] und seine Ausführungserlasse gelten ferner für die Mitglieder der Kommissionen des Regierungsrates und seiner Direktionen sowie für Personen mit weiteren nebenamtlichen Aufgaben nach Massgabe der besonderen Verordnungen und Beschlüsse des Regierungsrates.
+<sup>3</sup> Das Personalgesetz[^3] und seine Ausführungserlasse gelten ferner für die Mitglieder der Kommissionen des Regierungsrates und seiner Direktionen sowie für Personen mit weiteren nebenamtlichen Aufgaben nach Massgabe der besonderen Verordnungen und Beschlüsse des Regierungsrates.
 
 # II. Arbeitsverhältnis
 
@@ -52,17 +52,17 @@ Personalverordnung
 
 <sup>1</sup> Anstellungsbehörde für Angestellte der Zentral- und Bezirksverwaltung und der unselbständigen Anstalten ab Lohnklasse 24 ist der Regierungsrat, soweit er diese Zuständigkeit nicht ganz oder teilweise an ihm nachgeordnete Stellen delegiert.
 
-<sup>2</sup> Der Regierungsrat bestimmt in der Vollzugsverordnung[^5] die Anstellungsbehörden bis Klasse 23 und deren Befugnisse.
+<sup>2</sup> Der Regierungsrat bestimmt in der Vollzugsverordnung[^6] die Anstellungsbehörden bis Klasse 23 und deren Befugnisse.
 
 <sup>3</sup> Die obersten kantonalen Gerichte regeln im Sinne von Abs. 1 und 2 die Zuständigkeiten für das Personal der Rechtspflege.
 
 ###### § 5 Anstellung durch Vertrag
 
-<sup>1</sup> Die Anstellung mit öffentlichrechtlichem Vertrag ist zulässig für:
+<sup>1</sup> Die Anstellung mit öffentlich-rechtlichem Vertrag ist zulässig für:[^1]
 
 - a. persönliche Mitarbeiterinnen und Mitarbeiter der Mitglieder des Regierungsrates,
 - b. Angestellte, deren Lohn durch Drittmittel finanziert wird,
-- c. Lehrlinge nach der Bundesgesetzgebung über die Berufsbildung.
+- c. Lernende nach der Bundesgesetzgebung über die Berufsbildung[^7].
 
 <sup>2</sup> Im Übrigen ist die vertragliche Anstellung nur ausnahmsweise und nur für Spezialistenfunktionen zulässig, zu deren Besetzung zwingend vom Personalrecht abgewichen werden muss. Die vertragliche Anstellung bedarf in diesen Fällen der Genehmigung durch die vorgesetzte Direktion oder das zuständige oberste kantonale Gericht.
 
@@ -92,7 +92,7 @@ Als Angehörige des höheren Kaders mit einer Kündigungsfrist von sechs Monaten
 
 ###### § 8 Einreihungsplan
 
-<sup>1</sup> Der Regierungsrat und die obersten kantonalen Gerichte legen in der Vollzugsverordnung[^5] den Einreihungsplan fest. Dieser enthält die Richtpositionen, die nach 29 Lohnklassen geordnet sind.
+<sup>1</sup> Der Regierungsrat und die obersten kantonalen Gerichte legen in der Vollzugsverordnung[^6] den Einreihungsplan fest. Dieser enthält die Richtpositionen, die nach 29 Lohnklassen geordnet sind.
 
 <sup>2</sup> Die Richtpositionen werden gemäss dem Verfahren der «Vereinfachten Funktionsanalyse» eingereiht. Massgebend sind die vorausgesetzte Ausbildung und Erfahrung, die mit der Stelle verbundenen geistigen Anforderungen, die Verantwortung, die psychischen und körperlichen Anforderungen und Belastungen, die Beanspruchung der Sinnesorgane und die besondern äussern Arbeitsbedingungen, denen die Inhaberin oder der Inhaber der Stelle ausgesetzt ist.
 
@@ -112,17 +112,17 @@ Der Regierungsrat und die obersten kantonalen Gerichte umschreiben, soweit erfor
 
 <sup>1</sup> Der Lohn bildet das Entgelt für die gesamte amtliche Tätigkeit. Für Protokollführung, Augenscheine, Inspektionen und ähnliche dienstliche Verrichtungen werden keine besondern Vergütungen geleistet.
 
-<sup>2</sup> Vorbehalten bleibt der Ersatz der dienstlichen Auslagen gemäss der Vollzugsverordnung zum Personalgesetz[^5].
+<sup>2</sup> Vorbehalten bleibt der Ersatz der dienstlichen Auslagen gemäss der Vollzugsverordnung zum Personalgesetz[^6].
 
-<sup>3</sup> Die Angestellten haben für die zu ihren Pflichten gehörenden Verrichtungen keinen Anspruch auf Gebührenanteile, Taggelder, Provisionen und sonstige Entschädigungen. Solche Leistungen fallen an den Staat.
+<sup>3</sup> Die Angestellten haben für die zu ihren Pflichten gehörenden Verrichtungen keinen Anspruch auf Gebührenanteile, Taggelder, Provisionen und sonstige Entschädigungen. Solche Leistungen fallen an den Kanton.[^1]
 
 ###### § 12 Auszahlung des Jahreslohnes
 
 <sup>1</sup> Der Jahreslohn wird in 13 gleichen Teilen ausbezahlt, zwölf davon monatlich.
 
-<sup>2</sup> Die Vollzugsverordnung[^5] regelt die Einzelheiten und legt fest, auf welchen Zulagen der 13. Monatslohn entrichtet wird.
+<sup>2</sup> Die Vollzugsverordnung[^6] regelt die Einzelheiten und legt fest, auf welchen Zulagen der 13. Monatslohn entrichtet wird.
 
-###### § 13[^6] Lohnklassen und Lohnstufen
+###### § 13[^8] Lohnklassen und Lohnstufen
 
 <sup>1</sup> Für jede Lohnklasse besteht ein Minimum und ein Maximum. Das Maximum beträgt rund 146% des Minimums.
 
@@ -130,7 +130,7 @@ Der Regierungsrat und die obersten kantonalen Gerichte umschreiben, soweit erfor
 
 <sup>3</sup> Dem Minimum der Lohnklassen sind zwei Anlaufstufen vorangestellt, die rund 7 bzw. 3,5% unterhalb des Minimums der betreffenden Lohnklasse liegen.
 
-<sup>4</sup> Das Minimum sowie das Maximum jeder Klasse sind im Anhang dieser Verordnung festgelegt; im Übrigen bestimmt der Regierungsrat die Beträge der einzelnen Lohnstufen in der Vollzugsverordnung[^5].
+<sup>4</sup> Das Minimum sowie das Maximum jeder Klasse sind im Anhang dieser Verordnung festgelegt; im Übrigen bestimmt der Regierungsrat die Beträge der einzelnen Lohnstufen in der Vollzugsverordnung[^6].
 
 ###### § 14 Leistungsklassen
 
@@ -140,7 +140,7 @@ Der Regierungsrat und die obersten kantonalen Gerichte umschreiben, soweit erfor
 
 ###### § 15 Anfangslohn, Anlaufstufen
 
-<sup>1</sup> Der Anfangslohn wird in der Regel in den Lohnstufen 1–17 der Einreihungsklasse festgesetzt.[^6]
+<sup>1</sup> Der Anfangslohn wird in der Regel in den Lohnstufen 1–17 der Einreihungsklasse festgesetzt.[^8]
 
 <sup>2</sup> Bei der Festsetzung werden namentlich Erfahrungen in früherer Stellung, ausgewiesene Fähigkeiten und besondere Eignung für die neue Stelle berücksichtigt. Erfahrungen in Haus-, Erziehungs- und Betreuungsarbeit werden angemessen berücksichtigt.
 
@@ -150,21 +150,21 @@ Der Regierungsrat und die obersten kantonalen Gerichte umschreiben, soweit erfor
 - b. eine besonders intensive Einarbeitung benötigt,
 - c. die Funktion anfänglich nur mit beschränkter Verantwortung übernimmt.
 
-<sup>4</sup> Wird der Lohn in den Anlaufstufen festgesetzt, ist er innert dreier Jahre in die Lohnstufen zu führen. Der Aufstieg innerhalb der Anlaufstufen und aus diesen heraus ist auf Beginn eines Monats zulässig.[^6]
+<sup>4</sup> Wird der Lohn in den Anlaufstufen festgesetzt, ist er innert dreier Jahre in die Lohnstufen zu führen. Der Aufstieg innerhalb der Anlaufstufen und aus diesen heraus ist auf Beginn eines Monats zulässig.[^8]
 
-###### § 16[^6] Lohnentwicklung
+###### § 16[^8] Lohnentwicklung
 
 <sup>1</sup> Die durchschnittliche Lohnentwicklung orientiert sich grundsätzlich an jener von Arbeitgebern mit Bedeutung für den Wirtschaftsraum Zürich. Die Situation des kantonalen Finanzhaushalts wird dabei angemessen berücksichtigt.
 
 <sup>2</sup> Der Lohn kann sich aufgrund einer Individuellen Lohnerhöhung, eines Ausgleichs der Jahresteuerung oder einer Reallohnerhöhung entwickeln.
 
-###### § 17[^7] Individuelle Lohnerhöhungen – a. Einreihungsklasse
+###### § 17[^9] Individuelle Lohnerhöhungen – a. Einreihungsklasse
 
 <sup>1</sup> Angestellten mit der Qualifikation «Gut» kann pro Kalenderjahr eine Individuelle Lohnerhöhung um bis zwei Lohnstufen bis zum Maximum der Einreihungsklasse gewährt werden.
 
 <sup>2</sup> Angestellten, die mit mindestens «Sehr gut» qualifiziert werden, kann pro Kalenderjahr eine Individuelle Lohnerhöhung um bis fünf Lohnstufen bis zum Maximum der Einreihungsklasse gewährt werden.
 
-###### § 18[^6] b. Leistungsklassen
+###### § 18[^8] b. Leistungsklassen
 
 <sup>1</sup> Angestellten in Lohnstufe 25 oder höher der Einreihungsklasse, die mindestens mit «Sehr gut» qualifiziert werden, kann eine Individuelle Lohnerhöhung in die erste Leistungsklasse gewährt werden.
 
@@ -172,9 +172,9 @@ Der Regierungsrat und die obersten kantonalen Gerichte umschreiben, soweit erfor
 
 <sup>3</sup> Der Regierungsrat regelt die Lohnentwicklung bei der Überführung in die neue Klasse.
 
-<sup>4</sup> Angestellten in der ersten Leistungsklasse, die mit mindestens «Sehr gut» qualifiziert werden, und Angestellten in der zweiten Leistungsklasse, die mit «Vorzüglich» qualifiziert werden, kann pro Kalenderjahr eine Individuelle Lohnerhöhung um bis fünf Lohnstufen gewährt werden.[^7]
+<sup>4</sup> Angestellten in der ersten Leistungsklasse, die mit mindestens «Sehr gut» qualifiziert werden, und Angestellten in der zweiten Leistungsklasse, die mit «Vorzüglich» qualifiziert werden, kann pro Kalenderjahr eine Individuelle Lohnerhöhung um bis fünf Lohnstufen gewährt werden.[^9]
 
-###### § 19[^6] Rückstufung
+###### § 19[^8] Rückstufung
 
 <sup>1</sup> Angestellte in der Einreihungsklasse können um bis zwei Lohnstufen zurückversetzt werden, wenn sie mit «Ungenügend» qualifiziert werden.
 
@@ -186,7 +186,7 @@ Der Regierungsrat und die obersten kantonalen Gerichte umschreiben, soweit erfor
 
 <sup>5</sup> Eine zweite Rückstufung kann frühestens ein Jahr nach der ersten Rückstufung erfolgen. Es ist eine Mitarbeiterbeurteilung durchzuführen und wiederum eine Bewährungsfrist nach Abs. 4 anzusetzen.
 
-###### § 19a[^8] Förderung der Gleichstellung
+###### § 19a[^10] Förderung der Gleichstellung
 
 <sup>1</sup> Bei Individuellen Lohnerhöhungen ist darauf zu achten, dass bei gleicher Leistung das Verhältnis zwischen Frauen und Männern sowie zwischen Angestellten in den unteren, mittleren und oberen Lohnklassen ausgewogen ist.
 
@@ -194,11 +194,11 @@ Der Regierungsrat und die obersten kantonalen Gerichte umschreiben, soweit erfor
 
 ###### § 20 Mitarbeiterbeurteilung
 
-<sup>1</sup> Individuelle Lohnerhöhungen und Rückstufungen setzen eine Mitarbeiterbeurteilung mit den gemäss §§ 17–19 verlangten Qualifikationen voraus.[^6]
+<sup>1</sup> Individuelle Lohnerhöhungen und Rückstufungen setzen eine Mitarbeiterbeurteilung mit den gemäss §§ 17–19 verlangten Qualifikationen voraus.[^8]
 
-<sup>2</sup> Die Vollzugsverordnung[^5] regelt das Nähere.
+<sup>2</sup> Die Vollzugsverordnung[^6] regelt das Nähere.
 
-###### § 21[^6] Ergänzende Bestimmungen und Sonderregelungen
+###### § 21[^8] Ergänzende Bestimmungen und Sonderregelungen
 
 <sup>1</sup> Individuelle Lohnerhöhungen sind nur im Rahmen der bewilligten Kredite und Quoten zulässig.
 
@@ -228,27 +228,27 @@ Die Anstellungsbehörde gewährt Angestellten, denen während mindestens zwei Mo
 
 <sup>2</sup> In besondern Fällen kann der Stellenplan eine ständige Funktionszulage für sich aus der Stellenbeschreibung ergebende Aufgaben vorsehen, wenn diese durch die bestehende Einreihung nicht hinreichend abgedeckt sind, eine Höhereinreihung aber nicht gerechtfertigt ist. Solche Zulagen sind nach den Bestimmungen zum Einreihungsverfahren zu begründen und zu bemessen.
 
-<sup>3</sup> Besondere Leistungen können durch Einmalzulagen oder andere Anreize, wie durch zusätzliche Frei-Tage oder Naturalien, belohnt werden. Einmalzulagen sind zu budgetieren. Der Regierungsrat regelt die Einzelheiten.[^6]
+<sup>3</sup> Besondere Leistungen können durch Einmalzulagen oder andere Anreize, wie durch zusätzliche Frei-Tage oder Naturalien, belohnt werden. Einmalzulagen sind zu budgetieren. Der Regierungsrat regelt die Einzelheiten.[^8]
 
-<sup>4</sup> Einmalzulagen sind nur im Rahmen der bewilligten Kredite und Quoten zulässig.[^6]
+<sup>4</sup> Einmalzulagen sind nur im Rahmen der bewilligten Kredite und Quoten zulässig.[^8]
 
 ###### § 27 Gewinnung oder Erhaltung vorzüglicher Angestellter
 
 Die Anstellungsbehörde kann zur Gewinnung oder Erhaltung vorzüglicher Angestellter in wichtiger Stellung ausnahmsweise eine Erhöhung des Lohnes bis auf einen Viertel über den vorgesehenen Höchstlohn gewähren.
 
-###### § 28[^9] Dienstaltersgeschenk
+###### § 28[^1] Dienstaltersgeschenk
 
-<sup>1</sup> Für treue Tätigkeit im Staatsdienst wird den Angestellten nach Vollendung von 10, 15, 20, 30, 35, 45 und 50 Jahren je 15 Arbeitstage besoldeter Urlaub als Dienstaltersgeschenk gewährt. Nach Vollendung von 25 Jahren beträgt der Urlaub 22, nach Vollendung von 40 Jahren 30 Arbeitstage.
+<sup>1</sup> Für treue Tätigkeit im Dienst des Kantons wird den Angestellten nach Vollendung von 10, 15, 20, 30, 35, 45 und 50 Jahren je 15 Arbeitstage bezahlter Urlaub als Dienstaltersgeschenk gewährt. Nach Vollendung von 25 Jahren beträgt der Urlaub 22, nach Vollendung von 40 Jahren 30 Arbeitstage.
 
 <sup>2</sup> Auf Wunsch der oder des Angestellten, oder wenn die betrieblichen Verhältnisse den Urlaub nicht zulassen, wird das Dienstaltersgeschenk ausbezahlt.
 
-<sup>3</sup> Ein Anteil des nächstfälligen Dienstaltersgeschenks wird gewährt, wenn bei Auflösung des Arbeitsverhältnisses mindestens 21 Jahre im Staatsdienst zurückgelegt sind und bis zur Fälligkeit des nächsten Dienstaltersgeschenks nicht mehr als vier Dienstjahre fehlen.
+<sup>3</sup> Ein Anteil des nächstfälligen Dienstaltersgeschenks wird gewährt, wenn bei Auflösung des Arbeitsverhältnisses mindestens 21 Jahre im Dienst des Kantons zurückgelegt sind und bis zur Fälligkeit des nächsten Dienstaltersgeschenks nicht mehr als vier Dienstjahre fehlen.
 
 <sup>4</sup> Der Anteil wird nicht ausgerichtet:
 
-- a. wenn das Arbeitsverhältnis durch den Staat gekündigt und die Beendigung durch die Angestellte oder den Angestellten verschuldet ist,
+- a. wenn das Arbeitsverhältnis durch den Kanton gekündigt und die Beendigung durch die Angestellte oder den Angestellten verschuldet ist,
 - b. wenn das Arbeitsverhältnis aus wichtigen Gründen aufgelöst wird und die Beendigung durch die Angestellte oder den Angestellten verschuldet ist,
-- c. bei einer Kündigung durch die Angestellte oder den Angestellten, bei Verzicht auf Wiederwahl bei Ablauf der Amtsdauer, bei Entlassung auf eigenes Gesuch bei gewählten Angestellten; handelt es sich um einen Altersrücktritt im Sinne der Statuten der Versicherungskasse für das Staatspersonal, wird der Anteil ausgerichtet,
+- c. bei einer Kündigung durch die Angestellte oder den Angestellten, bei Ablauf der Amtsdauer, bei Entlassung auf eigenes Gesuch bei gewählten Angestellten; handelt es sich um einen Altersrücktritt im Sinne von § 24 a des Personalgesetzes[^3], wird der Anteil ausgerichtet,
 - d. im Todesfall.
 
 ## C. Verwaltungs- und Gerichtsbehörden im Nebenamt
@@ -257,17 +257,17 @@ Die Anstellungsbehörde kann zur Gewinnung oder Erhaltung vorzüglicher Angestel
 
 ###### § 29 Grundsatz, Beschäftigungsgrad, Geschäftslast
 
-<sup>1</sup> Die in diesem Abschnitt aufgeführten Mitglieder von nebenamtlichen Behörden erhalten nach Massgabe ihres Beschäftigungsgrads einen Teil-Jahreslohn gemäss Lohnstufen 19–23 der jeweiligen Lohnklasse.[^6]
+<sup>1</sup> Die in diesem Abschnitt aufgeführten Mitglieder von nebenamtlichen Behörden erhalten nach Massgabe ihres Beschäftigungsgrads einen Teil-Jahreslohn gemäss Lohnstufen 19–23 der jeweiligen Lohnklasse.[^8]
 
 <sup>2</sup> Für Richterinnen und Richter im Nebenamt gelten die §§ 14 bis 20.
 
-<sup>3</sup> Der Regierungsrat, das Obergericht und der Kantonsrat legen den Beschäftigungsgrad in der Regel auf Beginn der Amtsdauer, bei Bedarf auch während derselben, auf der Grundlage der Geschäftslast der betreffenden Behörde fest.[^3]
+<sup>3</sup> Der Regierungsrat, das Obergericht und der Kantonsrat legen den Beschäftigungsgrad in der Regel auf Beginn der Amtsdauer, bei Bedarf auch während derselben, auf der Grundlage der Geschäftslast der betreffenden Behörde fest.[^4]
 
-###### § 30 Bezirksbehörden
+###### § 30[^1] Bezirksbehörden
 
-Die Mitglieder der Bezirksräte und die nicht vollamtlichen Mitglieder der Bezirksgerichte werden gemäss Lohnklasse 23 besoldet.
+Die Mitglieder der Bezirksräte und die nicht vollamtlichen Mitglieder der Bezirksgerichte werden gemäss Lohnklasse 23 entlöhnt.
 
-###### § 31[^3] Baurekursgericht
+###### § 31[^4] Baurekursgericht
 
 <sup>1</sup> Die Mitglieder des Baurekursgerichts werden gemäss Lohnklasse 23, die Abteilungspräsidentinnen und Abteilungspräsidenten gemäss Lohnklasse 24 entlöhnt.
 
@@ -275,7 +275,7 @@ Die Mitglieder der Bezirksräte und die nicht vollamtlichen Mitglieder der Bezir
 
 ###### § 32 Verkehrsrat
 
-<sup>1</sup> Die Mitglieder des Verkehrsrates werden gemäss Lohnklasse 24 entlöhnt.[^3][^4]
+<sup>1</sup> Die Mitglieder des Verkehrsrates werden gemäss Lohnklasse 24 entlöhnt.[^4][^5]
 
 <sup>2</sup> Für jede Sitzung wird ihnen ausserdem das gleiche Taggeld wie den Mitgliedern der Kommissionen des Kantonsrates ausgerichtet, ausgenommen die Vertreterinnen oder Vertreter des Kantons im Verkehrsrat.
 
@@ -283,7 +283,7 @@ Die Mitglieder der Bezirksräte und die nicht vollamtlichen Mitglieder der Bezir
 
 ###### § 33 Grundsatz
 
-Die Mitglieder nebenamtlicher Behörden nach §§ 34, 38 und 39 erhalten Taggelder gemäss dem Minimum der jeweiligen Lohnklasse.[^3]
+Die Mitglieder nebenamtlicher Behörden nach §§ 34, 38 und 39 erhalten Taggelder gemäss dem Minimum der jeweiligen Lohnklasse.[^4]
 
 Diese gelten für eine ganztägige Beanspruchung und schliessen den Anteil für Ferien und Frei-Tage sowie, soweit nichts anderes bestimmt ist, den Aufwand für Vorbereitungen mit ein. Für Beanspruchungen von weniger als einem Tag wird die Vergütung anteilmässig ausgerichtet.
 
@@ -293,35 +293,29 @@ Diese gelten für eine ganztägige Beanspruchung und schliessen den Anteil für 
 
 <sup>2</sup> Ersatzmitglieder der Bezirksgerichte erhalten ein Taggeld gemäss Lohnklasse 24. Die Präsidentin oder der Präsident des Bezirksgerichts kann für Referate oder die Beteiligung an der Prozessleitung nach Massgabe der geleisteten Arbeit zusätzlich ganze oder halbe Taggelder gewähren.
 
-###### § 35[^3] Ersatzmitglieder des Baurekursgerichts
+###### § 35[^4] Ersatzmitglieder des Baurekursgerichts
 
 Ersatzmitglieder des Baurekursgerichts erhalten eine Fallpauschale, die das Verwaltungsgericht festlegt. Für Referententätigkeit, Augenscheine und Fachberichte werden zusätzlich die besonderen Vergütungen nach § 31 ausgerichtet.
 
-###### § 36[^10]
+###### § 36[^11]
 
-###### § 37[^11]
+###### § 37[^12]
 
-###### § 38[^3] Handelsgericht
+###### § 38[^4] Handelsgericht
 
 <sup>1</sup> Handelsrichterinnen und Handelsrichter erhalten, die Vorbereitung eingeschlossen, ein Taggeld gemäss Lohnklasse 25.
 
 <sup>2</sup> Das Obergericht bestimmt für die Handelsrichterinnen und Handelsrichter die Vergütung für die Vorbereitung einer in der Folge nicht stattfindenden Sitzung und für die Mitwirkung bei Zirkularbeschlüssen. Für ausserordentliche Bemühungen kann die oder der Vorsitzende eine angemessene Zulage bewilligen.
 
-###### § 39 Arbeits- und Mietgerichte, Schlichtungsbehörden, Landwirtschaftsgericht
+###### § 39[^1] Arbeits- und Mietgerichte, Schlichtungsbehörden
 
-<sup>1</sup> Beisitzende der Arbeits- und Mietgerichte sowie die Mitglieder der Paritätischen Schlichtungsbehörden in Miet- und Pachtsachen erhalten ein Taggeld gemäss Lohnklasse 23.[^3]
+<sup>1</sup> Beisitzende der Arbeits- und Mietgerichte sowie die Mitglieder der Paritätischen Schlichtungsbehörden in Miet- und Pachtsachen erhalten ein Taggeld gemäss Lohnklasse 23.[^4]
 
-<sup>2</sup> Die Mitglieder der Paritätischen Schlichtungsbehörde für Streitigkeiten nach dem Gleichstellungsgesetz vom 24. März 1995[^12] erhalten ein Taggeld gemäss Lohnklasse 23. Für die Vorsitzende oder den Vorsitzenden und für deren Stellvertretung gelten die Ansätze für Ersatzmitglieder der Bezirksgerichte; für die Beanspruchung ausserhalb von Sitzungen werden nach Massgabe der geleisteten Arbeit zusätzliche halbe oder ganze Taggelder ausgerichtet.[^3]
+<sup>2</sup> Die Mitglieder der Paritätischen Schlichtungsbehörde für Streitigkeiten nach dem Gleichstellungsgesetz vom 24. März 1995[^13] erhalten ein Taggeld gemäss Lohnklasse 23. Für die Vorsitzende oder den Vorsitzenden und für deren Stellvertretung gelten die Ansätze für Ersatzmitglieder der Bezirksgerichte; für die Beanspruchung ausserhalb von Sitzungen werden nach Massgabe der geleisteten Arbeit zusätzliche halbe oder ganze Taggelder ausgerichtet.[^4]
 
-<sup>3</sup> Den Mitgliedern und Ersatzmitgliedern des Landwirtschaftsgerichts wird ein Taggeld gemäss Lohnklasse 25 ausgerichtet. Die Präsidentin oder der Präsident und deren Stellvertretung erhalten für jede Sitzung ein Taggeld gemäss Lohnklasse 26.
+###### § 40[^4] Ersatz der Fahrauslagen
 
-<sup>4</sup> Das Taggeld einer Juristischen Sekretärin oder eines Juristischen Sekretärs des Landwirtschaftsgerichts bemisst sich nach Lohnklasse 18. Für die Beanspruchung ausserhalb von Sitzungen erhalten die Präsidentin oder der Präsident, deren Stellvertretung und die Juristische Sekretärin oder der Juristische Sekretär eine Stundenvergütung, die das Obergericht festlegt.
-
-<sup>5</sup> Das Landwirtschaftsgericht kann für die Führung seiner Kanzlei Vergütungen ausrichten.
-
-###### § 40[^3] Ersatz der Fahrauslagen
-
-Den in §§ 34, 35, 38 und 39 dieser Verordnung genannten Behördenmitgliedern steht der Ersatz[^13] der Fahrauslagen vom Wohnort zum Arbeitsort gemäss den Regelungen betreffend den Ersatz der dienstlichen Auslagen zu.
+Den in §§ 34, 35, 38 und 39 dieser Verordnung genannten Behördenmitgliedern steht der Ersatz[^14] der Fahrauslagen vom Wohnort zum Arbeitsort gemäss den Regelungen betreffend den Ersatz der dienstlichen Auslagen zu.
 
 ###### § 41 Kommissionen, weitere Taggelder und Vergütungen
 
@@ -331,11 +325,11 @@ Den in §§ 34, 35, 38 und 39 dieser Verordnung genannten Behördenmitgliedern s
 
 <sup>3</sup> Der Regierungsrat und die obersten kantonalen Gerichte regeln für ihren Zuständigkeitsbereich die Taggelder und Vergütungen weiterer nebenamtlich beschäftigter Behördenmitglieder sowie die Vergütung für andere nebenamtlich ausgeübte Funktionen.
 
-## D. Teuerungszulagen, Reallohnerhöhung[^6], Familienzulagen[^14]
+## D. Teuerungszulagen, Reallohnerhöhung[^8], Familienzulagen[^15]
 
 ### 1. Teuerungszulagen
 
-###### § 42[^6] Grundsatz und Vollzug
+###### § 42[^8] Grundsatz und Vollzug
 
 <sup>1</sup> Der Regierungsrat setzt jeweils gemäss dem Stand des Landesindexes der Konsumentenpreise vom September die Teuerungszulage auf den 1. Januar des folgenden Jahres fest. Er berücksichtigt dabei angemessen die Lohnentwicklung bei Arbeitgebern mit Bedeutung für den Wirtschaftsraum Zürich sowie den kantonalen Finanzhaushalt.
 
@@ -345,13 +339,13 @@ Den in §§ 34, 35, 38 und 39 dieser Verordnung genannten Behördenmitgliedern s
 
 <sup>4</sup> Der Regierungsrat regelt die Einzelheiten.
 
-### 2. Familienzulagen[^14]
+### 2. Familienzulagen[^15]
 
-###### § 43[^14] Massgebendes Recht
+###### § 43[^15] Massgebendes Recht
 
-Der Anspruch auf Familienzulagen richtet sich nach dem Bundesgesetz über die Familienzulagen vom 24. März 2006[^15] und dem hierzu erlassenen kantonalen Einführungsrecht[^16].
+Der Anspruch auf Familienzulagen richtet sich nach dem Bundesgesetz über die Familienzulagen vom 24. März 2006[^16] und dem hierzu erlassenen kantonalen Einführungsrecht[^17].
 
-###### § 44[^11]
+###### § 44[^12]
 
 ## E. Mitsprache
 
@@ -363,7 +357,7 @@ Der Anspruch auf Familienzulagen richtet sich nach dem Bundesgesetz über die Fa
 
 <sup>3</sup> Die Vereinigten Personalverbände werden vor dem Erlass oder der Änderung von Bestimmungen des Personalrechts zur Vernehmlassung eingeladen.
 
-<sup>4</sup> Personalverbände, die nicht den Vereinigten Personalverbänden angehören, werden vor Änderungen des Personalgesetzes[^2], der Personalverordnung, der Spezialverordnungen und der Vollzugsverordnung[^5] von der Fachdirektion zur Vernehmlassung eingeladen, sofern sie
+<sup>4</sup> Personalverbände, die nicht den Vereinigten Personalverbänden angehören, werden vor Änderungen des Personalgesetzes[^3], der Personalverordnung, der Spezialverordnungen und der Vollzugsverordnung[^6] von der Fachdirektion zur Vernehmlassung eingeladen, sofern sie
 
 - a. eigene Rechtspersönlichkeit und Statuten haben und
 - b. wesentliche Teile des Personals oder einer Personalgruppe vertreten, die von der Änderung betroffen sind.
@@ -378,7 +372,7 @@ Der Anspruch auf Familienzulagen richtet sich nach dem Bundesgesetz über die Fa
 
 ###### § 47 b. Aufgaben und Befugnisse
 
-<sup>1</sup> Die Personalausschüsse wahren die Interessen des von ihnen vertretenen Personals in betrieblichen und organisatorischen Fragen, ausgenommen in Angelegenheiten persönlicher Natur, wie Anstellung, Einreihung, Individuelle Lohnerhöhung, Versetzung oder Entlassung. Sie fördern die Zusammenarbeit zwischen der Leitung des Amtes und dem Personal.[^6]
+<sup>1</sup> Die Personalausschüsse wahren die Interessen des von ihnen vertretenen Personals in betrieblichen und organisatorischen Fragen, ausgenommen in Angelegenheiten persönlicher Natur, wie Anstellung, Einreihung, Individuelle Lohnerhöhung, Versetzung oder Entlassung. Sie fördern die Zusammenarbeit zwischen der Leitung des Amtes und dem Personal.[^8]
 
 <sup>2</sup> Die Personalausschüsse haben insbesondere folgende Befugnisse:
 
@@ -421,7 +415,7 @@ Die Direktionen erlassen für die Personalausschüsse in ihrem Bereich soweit er
 
 ###### § 51 Besondere Informations- und Mitwirkungsrechte
 
-<sup>1</sup> Die besondern Mitwirkungsrechte des Personals und der Personalausschüsse in Fragen der Arbeitssicherheit und des Gesundheitsschutzes, bei der Auslagerung oder beim Übergang von Ämtern sowie bei der Schliessung von Ämtern oder Teilen davon richten sich nach dem Bundesgesetz über die Information und Mitsprache der Arbeitnehmerinnen und Arbeitnehmer in den Betrieben.
+<sup>1</sup> Die besonderen Mitwirkungsrechte des Personals und der Personalausschüsse in Fragen der Arbeitssicherheit und des Gesundheitsschutzes, bei der Auslagerung oder beim Übergang von Ämtern, bei der Schliessung von Ämtern oder Teilen davon sowie beim Anschluss an eine Einrichtung der beruflichen Vorsorge und bei der Auflösung eines Anschlussvertrages richten sich nach dem Bundesgesetz vom 17. Dezember 1993 über die Information und Mitsprache der Arbeitnehmerinnen und Arbeitnehmer in den Betrieben[^18].[^1]
 
 <sup>2</sup> Die Personalverbände und Personalausschüsse haben das Recht, in der Nähe aller Eingänge zu den Verwaltungs- und Betriebsgebäuden Anschlagbretter für ihre Informationen und Flugblätter anzubringen.
 
@@ -435,7 +429,7 @@ Die Direktionen erlassen für die Personalausschüsse in ihrem Bereich soweit er
 
 ###### § 53 Inkrafttreten, Aufhebung früheren Rechts
 
-<sup>1</sup> Diese Verordnung tritt nach Genehmigung durch den Kantonsrat[^17] am 1. Juli 1999 in Kraft.
+<sup>1</sup> Diese Verordnung tritt nach Genehmigung durch den Kantonsrat[^19] am 1. Juli 1999 in Kraft.
 
 <sup>2</sup> Auf den gleichen Zeitpunkt wird die Verordnung über das Dienstverhältnis der Beamten der Verwaltung und der Rechtspflege vom 15. Mai 1991 aufgehoben.
 
@@ -445,7 +439,7 @@ Die Direktionen erlassen für die Personalausschüsse in ihrem Bereich soweit er
 
 Anwartschaften auf anteilmässige Auszahlung des Dienstaltersgeschenkes gemäss dem bisherigen § 47 der Vollzugsverordnung zum Personalgesetz, die im Zeitpunkt des Inkrafttretens dieser Verordnungsänderung bereits entstanden, bleiben bestehen.
 
-# Anhang[^18]
+# Anhang[^4]
 
 # Mindest- und Höchstbeträge der Lohnklassen
 
@@ -485,22 +479,25 @@ Anwartschaften auf anteilmässige Auszahlung des Dienstaltersgeschenkes gemäss 
 
 \*\* In Lohnklasse 29 entspricht das Maximum der LS 25.
 
-[^1]: OS 55, 196.
-[^2]: LS 177.10.
-[^3]: Fassung gemäss RRB vom 3. November 2010 (OS 66, 322; ABl 2010, 2407). In Kraft seit 1. Januar 2011.
-[^4]: Fassung gemäss RRB vom 11. Februar 2009 (OS 64, 270; ABl 2009, 339). In Kraft seit 1. Juli 2011.
-[^5]: LS 177.111.
-[^6]: Fassung gemäss RRB vom 17. Juni 2009 (OS 65, 98; ABl 2009, 1076). In Kraft seit 1. Januar 2010.
-[^7]: Fassung gemäss RRB vom 12. Juni 2013 (OS 68, 415; ABl 2013-06-28). In Kraft seit 1. Januar 2014.
-[^8]: Eingefügt durch RRB vom 17. Juni 2009 (OS 65, 98; ABl 2009, 1076). In Kraft seit 1. Januar 2010.
-[^9]: Fassung gemäss RRB vom 5. Mai 2004 (OS 59, 351). In Kraft seit 1. Januar 2005.
-[^10]: Aufgehoben durch RRB vom 5. Mai 2004 (OS 59, 351). In Kraft seit 1. Januar 2005.
-[^11]: Aufgehoben durch RRB vom 11. Februar 2009 (OS 64, 270; ABl 2009, 339). In Kraft seit 1. Januar 2009.
-[^12]: SR 151.1.
-[^13]: Redaktionell berichtigt.
-[^14]: Fassung gemäss RRB vom 11. Februar 2009 (OS 64, 270; ABl 2009, 339). In Kraft seit 1. Januar 2009.
-[^15]: SR 836.2.
-[^16]: LS 836.1, LS 836.11.
-[^17]: Genehmigt am 22. März 1999.
-[^18]: Fassung gemäss RRB vom 2. November 2011 (OS 66, 978; ABl 2011, 3236). In Kraft seit 1. Januar 2012.
-[^19]: Fassung gemäss RRB vom 3. Dezember 2008 (OS 63, 665; ABl 2008, 2285). In Kraft seit 1. Januar 2009.
+[^1]: Fassung gemäss RRB vom 18. Mai 2016 (OS 72, 329; ABl 2016-06-03). In Kraft seit 1. Januar 2017.
+[^2]: OS 55, 196.
+[^3]: LS 177.10.
+[^4]: Fassung gemäss RRB vom 3. November 2010 (OS 66, 322; ABl 2010, 2407). In Kraft seit 1. Januar 2011.
+[^5]: Fassung gemäss RRB vom 11. Februar 2009 (OS 64, 270; ABl 2009, 339). In Kraft seit 1. Juli 2011.
+[^6]: LS 177.111.
+[^7]: SR 412.10.
+[^8]: Fassung gemäss RRB vom 17. Juni 2009 (OS 65, 98; ABl 2009, 1076). In Kraft seit 1. Januar 2010.
+[^9]: Fassung gemäss RRB vom 12. Juni 2013 (OS 68, 415; ABl 2013-06-28). In Kraft seit 1. Januar 2014.
+[^10]: Eingefügt durch RRB vom 17. Juni 2009 (OS 65, 98; ABl 2009, 1076). In Kraft seit 1. Januar 2010.
+[^11]: Aufgehoben durch RRB vom 5. Mai 2004 (OS 59, 351). In Kraft seit 1. Januar 2005.
+[^12]: Aufgehoben durch RRB vom 11. Februar 2009 (OS 64, 270; ABl 2009, 339). In Kraft seit 1. Januar 2009.
+[^13]: SR 151.1.
+[^14]: Redaktionell berichtigt.
+[^15]: Fassung gemäss RRB vom 11. Februar 2009 (OS 64, 270; ABl 2009, 339). In Kraft seit 1. Januar 2009.
+[^16]: SR 836.2.
+[^17]: LS 836.1, LS 836.11.
+[^18]: SR 822.14.
+[^19]: Genehmigt am 22. März 1999.
+[^20]: Fassung gemäss RRB vom 5. Mai 2004 (OS 59, 351). In Kraft seit 1. Januar 2005.
+[^21]: Fassung gemäss RRB vom 3. Dezember 2008 (OS 63, 665; ABl 2008, 2285). In Kraft seit 1. Januar 2009.
+[^22]: Fassung gemäss RRB vom 2. November 2011 (OS 66, 978; ABl 2011, 3236). In Kraft seit 1. Januar 2012.
