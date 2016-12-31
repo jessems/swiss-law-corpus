@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/329"
 title: "Ordonnance du 25 mai 2016 sur le transport de marchandises par des entreprises de chemin de fer et de navigation (Ordonnance sur le transport de marchandises, OTM)"
 short: "OTM"
 lang: "fr"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/329/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-329-20160701-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/329/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-329-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des entreprises de chemin de fer et de navigation
 742.411
 
 (Ordonnance sur le transport de marchandises, OTM)
-du 25 mai 2016 (Etat le 1er juillet 2016)
+du 25 mai 2016 (Etat le 1er janvier 2017)
 
 Le Conseil fédéral suisse,
 vu les art. 2, al. 3, 5, al. 1, 6, al. 2, 14, al. 3, 18, al. 4, 19, al. 4, 20, al. 3,
@@ -138,6 +138,8 @@ l’extension d’ITTC à l’étranger sous forme de contributions à fonds per
 prêts sans intérêts et remboursables. L’Office fédéral des transports (OFT) définit la
 répartition des contributions d’investissement en contributions à fonds perdus et en
 prêts en se fondant sur l’effet que l’investissement aura selon toute vraisemblance
+sur le transfert de la route au rail du transport lourd de marchandises à travers les
+Alpes.
 4
 
 2
@@ -148,8 +150,6 @@ O sur le transport de marchandises
 
 742.411
 
-sur le transfert de la route au rail du transport lourd de marchandises à travers les
-Alpes.
 3 Le bénéficiaire cautionne les prêts sans intérêts et remboursables au moyen d’un
 
 droit de gage immobilier ou d’une garantie bancaire. L’OFT peut exiger que les
@@ -214,14 +214,15 @@ c.
 en publiant les conditions fondamentales de l’accès, de l’attribution des
 capacités, de la fourniture de prestations de service et de la procédure ainsi
 que les prix;
+
+d.
+
+en publiant les prestations de service à proposer et leurs prix (y c. les conditions en matière de rabais ou de conventions-cadre pluriannuelles).
 3
 
 742.411
-d.
 
 Chemins de fer
-
-en publiant les prestations de service à proposer et leurs prix (y c. les conditions en matière de rabais ou de conventions-cadre pluriannuelles).
 
 2 Les indications visées à l’al. 1, let. c et d, concernant les voies de raccordement
 
@@ -248,7 +249,10 @@ a.
 
 les coûts des moyens de traction;
 
-b.5 …
+b.
+
+les coûts du dispositif de raccordement;
+
 c.
 
 les indemnités dues aux autorités et aux commissions;
@@ -286,11 +290,8 @@ une installation comparable, l’OFT peut abaisser le montant des coûts imputab
 définit les limites supérieures pour chaque élément de coûts des ITTC et des voies
 de raccordement.
 6 L’OFT fixe le montant des coûts imputables au cas par cas.
-5
 
 4
-
-En vigueur à partir du 1er janv. 2017.
 
 O sur le transport de marchandises
 
@@ -377,18 +378,16 @@ c.
 
 autres projets.
 
+5
+
+742.411
 Art. 10
+
+Chemins de fer
 
 Demande
 
 1 La demande de contributions d’investissement doit être présentée à l’OFT.
-
-5
-
-742.411
-
-Chemins de fer
-
 2 Dans la mesure où un projet concerne une ITTC et une voie de raccordement, ces
 
 dernières sont considérées comme des objets sectoriels pour lesquels une demande
@@ -539,18 +538,16 @@ des taux maximaux de contribution.
 3 Les entreprises de transport ferroviaire et les tiers qui font valoir leur droit à des
 
 contributions d’exploitation présentent chaque année une offre à l’OFT.
-
-7
-
-742.411
-
-Chemins de fer
-
 4 L’offre doit notamment contenir les indications suivantes:
 
 a.
 
 le nombre de trains;
+7
+
+742.411
+
+Chemins de fer
 
 b.
 
@@ -598,7 +595,7 @@ correspondante.
 étroite, les contributions d’exploitation de la Confédération peuvent être augmentées
 jusqu’à concurrence de la part en pour-cent de la participation fédérale prévue à
 l’annexe 2 de l’ordonnance du 11 novembre 2009 sur l’indemnisation du trafic
-régional de voyageurs (OITRV)6.
+régional de voyageurs (OITRV)5.
 3 L’OFT conclut, conjointement avec le canton, une convention avec le prestataire.
 
 Art. 17
@@ -617,7 +614,11 @@ joncturels est exclu.
 
 cinq premières années d’exploitation. Il y expose comment il entend fournir les
 prestations de manière autofinancée après trois ans au plus.
-6
+4 La contribution d’exploitation de la Confédération à la nouvelle offre est fonction
+
+du déficit attendu au cours des trois premières années d’exploitation; elle ne doit
+toutefois pas dépasser 50 % des coûts liés à l’offre.
+5
 
 8
 
@@ -627,10 +628,6 @@ O sur le transport de marchandises
 
 742.411
 
-4 La contribution d’exploitation de la Confédération à la nouvelle offre est fonction
-
-du déficit attendu au cours des trois premières années d’exploitation; elle ne doit
-toutefois pas dépasser 50 % des coûts liés à l’offre.
 5 Si les volumes transportés annuellement au moyen de la nouvelle offre sont infé-
 
 rieurs de plus de 20 % aux volumes indiqués dans la demande, la Confédération peut
@@ -693,18 +690,20 @@ c.
 
 de soutenir et d’accélérer la migration vers de nouveaux standards techniques.
 
-9
-
-742.411
 Art. 20
-
-Chemins de fer
 
 Coûts imputables
 
 1 Sont notamment imputables les coûts d’établissement de projets et d’acquisition
 
 ainsi que les charges propres indispensables, liées au projet.
+
+9
+
+742.411
+
+Chemins de fer
+
 2 Ne sont pas imputables les coûts:
 
 a.
@@ -771,17 +770,20 @@ Rapport
 
 technique, les résultats pratiques et l’utilité effective pour le transport ferroviaire de
 marchandises.
+2 Le
+
+contenu du rapport n’est pas considéré comme un secret professionnel,
+d’affaires ou de fabrication au sens de la loi du 17 décembre 2004 sur la transparence6.
+
+6
 
 10
+
+RS 152.3
 
 O sur le transport de marchandises
 
 742.411
-
-2 Le
-
-contenu du rapport n’est pas considéré comme un secret professionnel,
-d’affaires ou de fabrication au sens de la loi du 17 décembre 2004 sur la transparence7.
 
 Section 5
 Contributions d’investissement ou d’exploitation pour le transport
@@ -794,7 +796,7 @@ des automobiles), les contributions d’investissement sont allouées en tant qu
 sans intérêt remboursable, ou à fonds perdus.
 2 La procédure de commande et de demande de contribution d’exploitation est régie
 
-par les art. 16 à 23 OITRV8.
+par les art. 16 à 23 OITRV7.
 
 Section 6
 Octroi du raccordement, planification et construction de voies
@@ -823,22 +825,12 @@ de raccordement
 1 Si un dispositif de raccordement doit être modifié ou fermé temporairement, le
 gestionnaire d’infrastructure doit l’annoncer au raccordé un an à l’avance. Le contrat
 de raccordement doit être adapté en conséquence.
-
-7
-8
-
-RS 152.3
-RS 745.16
-
-11
-
-742.411
-
-Chemins de fer
-
 2 Le gestionnaire d’infrastructure communique au raccordé et motive par écrit, en
 
 résiliant le contrat de raccordement un an à l’avance, que:
+
+7
+
 a.
 
 le dispositif de raccordement sera démantelé;
@@ -847,7 +839,14 @@ b.
 
 le dispositif de raccordement ne pourra plus être utilisé.
 
+RS 745.16
+
+11
+
+742.411
 Art. 28
+
+Chemins de fer
 
 Prise en charge des coûts des dispositifs de raccordement
 
@@ -889,7 +888,7 @@ l’exploitation des voies de raccordement.
 2 Ne sont pas soumises à cette vérification les demandes d’autorisation de construire
 
 qui portent sur les constructions et les installations visées à l’art. 1a de l’ordonnance
-du 2 février 2000 sur la procédure d’approbation des plans des installations ferroviaires (OPAPIF)9.
+du 2 février 2000 sur la procédure d’approbation des plans des installations ferroviaires (OPAPIF)8.
 3 Les documents à présenter en vue de la vérification sont mentionnés à l’art. 3, al. 1
 
 et 2, OPAPIF.
@@ -897,8 +896,11 @@ et 2, OPAPIF.
 
 fier lui-même les documents ou les faire vérifier par des experts indépendants, ou
 encore exiger du requérant des attestations et des rapports d’examen d’experts.
+5 Il communique le résultat des vérifications au requérant et à l’autorité dirigeante
 
-9
+dans les six mois qui suivent la réception de l’intégralité des documents.
+
+8
 
 12
 
@@ -907,10 +909,6 @@ RS 742.142.1
 O sur le transport de marchandises
 
 742.411
-
-5 Il communique le résultat des vérifications au requérant et à l’autorité dirigeante
-
-dans les six mois qui suivent la réception de l’intégralité des documents.
 
 Section 7
 
@@ -934,7 +932,7 @@ Autorisation d’exploiter
 
 plus tard trois mois avant la mise en service prévue des voies de raccordement. Les
 documents à présenter sont régis par l’art. 8 de l’ordonnance du 23 novembre 1983
-sur les chemins de fer (OCF)10.
+sur les chemins de fer (OCF)9.
 2 L’OFT peut retirer l’autorisation lorsqu’une exploitation sûre des voies de raccor-
 
 dement n’est plus garantie, en particulier du fait d’un entretien défectueux.
@@ -954,7 +952,7 @@ perturbation.
 
 que les mesures à prendre en cas d’événement conformément aux art. 15 et 16 de
 l’ordonnance du 17 décembre 2014 sur les enquêtes de sécurité en cas d’incident
-dans le domaine des transports11.
+dans le domaine des transports10.
 3 Les
 
 raccordés qui exécutent eux-mêmes des courses édictent les prescriptions
@@ -965,11 +963,12 @@ d’exploitation nécessaires à une exploitation sûre sur la voie de raccordem
 plus tard trois mois avant la mise en vigueur prévue, à la disposition de l’OFT en
 vue de son activité de surveillance. Les prescriptions d’exploitation qui dérogent aux
 prescriptions de circulation des trains édictées par l’OFT en vertu de l’art. 17, al. 3,
-LCdF12 doivent être présentées à l’OFT pour approbation au plus tard trois mois
+LCdF11 doivent être présentées à l’OFT pour approbation au plus tard trois mois
 avant la mise en vigueur prévue.
+
+9
 10
 11
-12
 
 RS 742.141.1
 RS 742.161
@@ -998,14 +997,14 @@ personnel.
 
 déterminantes pour la sécurité sur les voies de raccordement sont soumises aux
 dispositions d’exécution, édictées par le DETEC, de l’ordonnance du 4 novembre
-2009 sur les activités déterminantes pour la sécurité dans le domaine ferroviaire13.
+2009 sur les activités déterminantes pour la sécurité dans le domaine ferroviaire12.
 Art. 35
 
 Véhicules
 
 1 Les véhicules qui circulent uniquement sur des voies de raccordement sont soumis
 
-aux dispositions d’exécution édictées par le DETEC en vertu de l’art. 81 OCF14.
+aux dispositions d’exécution édictées par le DETEC en vertu de l’art. 81 OCF13.
 2 Ces véhicules ne sont pas soumis au régime de l’autorisation d’exploiter.
 
 Section 8
@@ -1020,8 +1019,8 @@ choses ou des droits importants.
 
 tives à la technique, à l’exploitation ou à la sécurité lorsque le requérant prouve:
 
+12
 13
-14
 
 14
 
@@ -1057,7 +1056,7 @@ nouvelles connaissances, conditions-cadre ou prescriptions, dans la mesure où l
 sécurité l’exige.
 3 En ce qui concerne les installations électriques, le raccordé est considéré comme
 
-l’exploitant conformément à l’art. 46 OCF15.
+l’exploitant conformément à l’art. 46 OCF14.
 Art. 38
 
 Assurance responsabilité civile
@@ -1095,7 +1094,7 @@ Abrogation et modification d’autres actes
 
 L’abrogation et la modification d’autres actes sont réglées en annexe.
 
-15
+14
 
 RS 742.141.1
 
@@ -1166,24 +1165,24 @@ Sont abrogées:
 1.
 
 l’ordonnance du 4 novembre 2009 sur la promotion du transport ferroviaire
-de marchandises16;
+de marchandises15;
 
 2.
 
-l’ordonnance du 26 février 1992 sur les voies de raccordement17;
+l’ordonnance du 26 février 1992 sur les voies de raccordement16;
 
 3.
 
-l’ordonnance du 4 novembre 2009 sur le transport de marchandises18.
+l’ordonnance du 4 novembre 2009 sur le transport de marchandises17.
 
 II
 Les actes mentionnés ci-après sont modifiés comme suit:
-…19
+…18
 
+15
 16
 17
 18
-19
 
 [RO 2009 5953]
 [RO 1992 573, 1994 10 ch. I 4, 2000 741 art. 10 ch. 3, 2009 6013]
