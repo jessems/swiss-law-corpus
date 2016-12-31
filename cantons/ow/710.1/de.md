@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "710.1"
 title: "Baugesetz"
 lang: "de"
-version: "2016-06-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/710.1/versions/1103/show_as_json"
+version: "2017-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/710.1/versions/1179/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13328"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Baugesetz
 
-vom 12.06.1994 (Stand 01.06.2016)
+vom 12.06.1994 (Stand 01.01.2017)
 
 Das Volk des Kantons Obwalden erlässt,
 
@@ -49,7 +49,7 @@ als Gesetz:
 - a. den Erlass des kantonalen Richtplanes;
 - b. den Erlass der kantonalen Nutzungs- und Schutzpläne;
 - c. die Festlegung der massgebenden kantonalen Grundlagen, wie Inventare, Sachpläne und Konzepte;
-- d. die Genehmigung der Ortsplanungen und der nach Art. 18 Abs. 9 und 10 dieses Gesetzes genehmigungsbedürftigen Quartierpläne;
+- d. \* die Genehmigung der Ortsplanungen und der nach Art. 18 Abs. 9 und 10 dieses Gesetzes genehmigungsbedürftigen Quartierpläne, soweit Letztere nicht vom zuständigen Departement gemäss Art. 5 Abs. 1 Bst. b dieses Gesetzes genehmigt werden können;
 - e. den Erlass von Planungszonen im kantonalen Zuständigkeitsbereich und die Verlängerung kommunaler Planungszonen;
 - f. die Genehmigung des gewerbsmässigen Abbaus von Steinen und Erden;
 - g. die Genehmigung von Ausnahmebewilligungen im Rahmen von Beschwerdeverfahren;
@@ -58,7 +58,11 @@ als Gesetz:
 
 ###### Art. 5 d. Zuständiges Departement
 
-<sup>1</sup> Soweit keine andere kantonale Vollzugsbehörde bestimmt ist, vollzieht das zuständige Departement die Aufgaben auf dem Gebiet des Planungs- und Baurechts. Es erteilt insbesondere die Ausnahmebewilligungen für Bauten und Anlagen ausserhalb der Bauzonen[^4] und genehmigt die von den Gemeinden erteilten genehmigungsbedürftigen baurechtlichen Ausnahmebewilligungen.
+<sup>1</sup> Soweit keine andere kantonale Vollzugsbehörde bestimmt ist, vollzieht das zuständige Departement die Aufgaben auf dem Gebiet des Planungs- und Baurechts. Es ist insbesondere zuständig für: \*
+
+- a. \* die Erteilung von Ausnahmebewilligungen für Bauten und Anlagen ausserhalb der Bauzonen[^4];
+- b. \* die Genehmigung von Änderungen an vom Regierungsrat genehmigten Quartierplänen, sofern gegen diese Änderungen keine Beschwerden durch den Regierungsrat zu entscheiden sind;
+- c. \* die Genehmigung der von den Gemeinden erteilten, genehmigungsbedürftigen baurechtlichen Ausnahmebewilligungen.
 
 ###### Art. 6 Aufgaben und Organisation der Gemeinden a. Aufgaben
 
@@ -181,7 +185,7 @@ als Gesetz:
 
 <sup>3</sup> Quartierpläne können von den Vorschriften der Regelbauweise abweichen, wenn dadurch ein siedlungs- und landschaftsgestalterisch besseres sowie energieeffizienteres Ergebnis erzielt wird, die zonengemässe Nutzungsart eingehalten wird und keine überwiegenden Interessen entgegenstehen. Die Gemeinden legen im Baureglement fest, unter welchen Voraussetzungen und in welchem Umfang von der Regelbauweise abgewichen werden darf. \*
 
-<sup>4</sup> In Quartierplänen können zudem die baugesetzlichen Gebäudeabstände unterschritten werden, gegenüber Nachbargrundstücken jedoch nur unter Vorbehalt von Art. 23 Abs. 6 dieses Gesetzes.
+<sup>4</sup> In Quartierplänen können zudem die baugesetzlichen Gebäudeabstände unterschritten werden, gegenüber Nachbargrundstücken jedoch nur unter Vorbehalt von Art. 23 Abs. 6[^5] dieses Gesetzes.
 
 <sup>5</sup> Quartierpläne können gemeinsame Anlagen für das Plangebiet vorsehen, wie Parkierungsanlagen, Energieerzeugungsanlagen, Spielplätze und Freizeiträume.
 
@@ -191,7 +195,7 @@ als Gesetz:
 
 <sup>8</sup> Die Mindestfläche für einen Quartierplan, bei dem von der Regelbauweise abgewichen werden kann, ist im Baureglement festzulegen.
 
-<sup>9</sup> Ein Quartierplan bedarf der Genehmigung des Regierungsrates, wenn innerhalb des Quartierplanareals:
+<sup>9</sup> Ein Quartierplan bedarf der Genehmigung des Regierungsrates beziehungsweise in Fällen gemäss Art. 5 Abs. 1 Bst. b dieses Gesetzes des zuständigen Departementes, wenn innerhalb des Quartierplanareals: \*
 
 - a. \* die Gesamthöhe von 20.0 m überschritten wird;
 - b. \* die traufseitige Fassadenhöhe von 15.0 m überschritten wird;
@@ -311,7 +315,7 @@ Der Gemeinderat kann im Einzelfall weitere Unterlagen verlangen.
 
 ###### Art. 26 Entschädigungspflichtige Eingriffe und Heimschlagsrecht
 
-<sup>1</sup> Führen Planungen zu Eigentumsbeschränkungen, die einer Enteignung gleichkommen, so wird nach Massgabe des Enteignungsrechts[^5] voll entschädigt.
+<sup>1</sup> Führen Planungen zu Eigentumsbeschränkungen, die einer Enteignung gleichkommen, so wird nach Massgabe des Enteignungsrechts[^6] voll entschädigt.
 
 <sup>2</sup> Kommt die auf einem Grundstück lastende Grünzone oder Zone für öffentliche Bauten und Anlagen in ihrer Wirkung einer Enteignung gleich, so kann der Eigentümer gegen volle Entschädigung die Übernahme des Bodens durch das Gemeinwesen verlangen.
 
@@ -321,13 +325,13 @@ Der Gemeinderat kann im Einzelfall weitere Unterlagen verlangen.
 
 <sup>2</sup> Der Nachteilsausgleich wird vom Gemeinwesen geleistet, welches die Planänderung auslöst.
 
-<sup>3</sup> Das Verfahren richtet sich nach dem Enteignungsrecht.[^6]
+<sup>3</sup> Das Verfahren richtet sich nach dem Enteignungsrecht.[^7]
 
 ###### Art. 28 Erschliessungspflicht und -recht
 
 <sup>1</sup> Die Groberschliessung des Baugebietes obliegt den Gemeinden. Diese Aufgabe kann an öffentlich-rechtliche oder privatrechtliche Versorgungswerke abgetreten werden. In diesem Fall obliegt die Pflicht zur Groberschliessung dem Versorgungswerk.
 
-<sup>2</sup> Der Gemeinderat kann gestützt auf das Erschliessungsprogramm[^7] den interessierten Grundeigentümern vertraglich die Planung und Erstellung von Erschliessungsanlagen nach den von der Gemeinde festgelegten Plänen übertragen. Für den entsprechenden Vertrag gelten folgende Mindestinhalte: \*
+<sup>2</sup> Der Gemeinderat kann gestützt auf das Erschliessungsprogramm[^8] den interessierten Grundeigentümern vertraglich die Planung und Erstellung von Erschliessungsanlagen nach den von der Gemeinde festgelegten Plänen übertragen. Für den entsprechenden Vertrag gelten folgende Mindestinhalte: \*
 
 - a. Zeit und Höhe der Leistungen der Gemeinde an die Kosten der betreffenden Anlagen sowie der Grundeigentümeranteil;
 - b. Aufsicht über Bau und Ausführung der Anlagen;
@@ -337,9 +341,9 @@ Der Gemeinderat kann im Einzelfall weitere Unterlagen verlangen.
 
 <sup>4</sup> Erfordert die Feinerschliessung die gemeinsame Mitwirkung mehrerer Grundeigentümer und können sich diese nicht einigen, so kann die Gemeinde die Erschliessung anstelle der Grundeigentümer selber ausführen, wenn ein ausgewiesener Bedarf an erschlossenem Bauland besteht.
 
-<sup>5</sup> Der Gemeinderat kann Eigentümer privater Erschliessungsanlagen verpflichten, deren Mitbenützung durch Dritte gegen volle Entschädigung zu dulden, sofern dies zumutbar und für eine landsparende oder technisch zweckmässige Lösung notwendig ist. Können sich die beteiligten Grundeigentümer nach dem Entscheid des Gemeinderates nicht einigen, so wird die Entschädigung nach Massgabe des Enteignungsrechts[^8] festgelegt.
+<sup>5</sup> Der Gemeinderat kann Eigentümer privater Erschliessungsanlagen verpflichten, deren Mitbenützung durch Dritte gegen volle Entschädigung zu dulden, sofern dies zumutbar und für eine landsparende oder technisch zweckmässige Lösung notwendig ist. Können sich die beteiligten Grundeigentümer nach dem Entscheid des Gemeinderates nicht einigen, so wird die Entschädigung nach Massgabe des Enteignungsrechts[^9] festgelegt.
 
-<sup>6</sup> Die Bestimmungen über die Bodenverbesserungen nach Art. 114 ff. des Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches[^9] finden auch auf die Grob- und Feinerschliessung von Baugebiet Anwendung. \*
+<sup>6</sup> Die Bestimmungen über die Bodenverbesserungen nach Art. 114 ff. des Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches[^10] finden auch auf die Grob- und Feinerschliessung von Baugebiet Anwendung. \*
 
 ###### Art. 28a \* Vertragliche Mehrwertbeteiligung
 
@@ -361,13 +365,13 @@ Der Gemeinderat kann im Einzelfall weitere Unterlagen verlangen.
 
 ###### Art. 30 \* Erschliessungsprogramm und -reglement
 
-<sup>1</sup> Der Gemeinderat beschliesst das Erschliessungsprogramm[^10]. Darin wird gestützt auf die erwünschte räumliche Ordnung der Gemeinde aufgezeigt, wie, wann und mit welchen Gesamtkosten die Erschliessung, ihr Ausbau oder Ersatz erfolgen.
+<sup>1</sup> Der Gemeinderat beschliesst das Erschliessungsprogramm[^11]. Darin wird gestützt auf die erwünschte räumliche Ordnung der Gemeinde aufgezeigt, wie, wann und mit welchen Gesamtkosten die Erschliessung, ihr Ausbau oder Ersatz erfolgen.
 
 <sup>2</sup> Die Gemeinden regeln die Einzelheiten der Kostentragung der Erschliessungsaufwendungen sowie die weiteren Folgen, die sich aus der Erschliessungspflicht ergeben, in einem Erschliessungsreglement.
 
 ###### Art. 31 Ergänzendes Recht
 
-<sup>1</sup> Soweit dieses Gesetz keine besonderen Vorschriften enthält, gelten die Grundsätze und Bestimmungen des Erschliessungsrechts gemäss der Wohnbau- und Eigentumsförderungsgesetzgebung[^11].
+<sup>1</sup> Soweit dieses Gesetz keine besonderen Vorschriften enthält, gelten die Grundsätze und Bestimmungen des Erschliessungsrechts gemäss der Wohnbau- und Eigentumsförderungsgesetzgebung[^12].
 
 <sup>2</sup> Der Kantonsrat kann durch Verordnung Bestimmungen über Erschliessungskosten erlassen, die für jene Gemeinden verbindlich sind, die über kein eigenes Erschliessungsreglement verfügen.
 
@@ -489,7 +493,7 @@ Der Gemeinderat kann im Einzelfall weitere Unterlagen verlangen.
 
 <sup>6</sup> Die durch Baulinien festgelegten Abstände gehen allen anderen öffentlich-rechtlichen Abstandsbestimmungen vor.
 
-<sup>7</sup> Der Abstand gegenüber Bahnlinien und Hochspannungsleitungen bemisst sich nach den Bestimmungen des Bundesrechts[^12].
+<sup>7</sup> Der Abstand gegenüber Bahnlinien und Hochspannungsleitungen bemisst sich nach den Bestimmungen des Bundesrechts[^13].
 
 ###### Art. 42 e. Berechnung einzelner Abstände \*
 
@@ -635,7 +639,7 @@ In jedem Fall dürfen durch die Ausnahmebewilligungen weder andere wichtige öff
 
 ###### Art. 56 Bauten und Anlagen ausserhalb der Bauzone
 
-<sup>1</sup> Für die Errichtung neuer und die vollständige Zweckänderung bestehender Bauten und Anlagen ausserhalb der Bauzone, die dem Zweck der Nutzungszone widersprechen, gelten die bundesrechtlichen Vorschriften[^13].
+<sup>1</sup> Für die Errichtung neuer und die vollständige Zweckänderung bestehender Bauten und Anlagen ausserhalb der Bauzone, die dem Zweck der Nutzungszone widersprechen, gelten die bundesrechtlichen Vorschriften[^14].
 
 <sup>2</sup> Bestehende Bauten und Anlagen ausserhalb der Bauzone dürfen erneuert, teilweise geändert, erweitert oder wieder aufgebaut werden, wenn dies mit den wichtigen Anliegen der Raumplanung vereinbar ist.
 
@@ -683,7 +687,7 @@ In jedem Fall dürfen durch die Ausnahmebewilligungen weder andere wichtige öff
 
 <sup>4</sup> Dem Regierungsrat kommt die volle Überprüfungsbefugnis zu.
 
-<sup>5</sup> Auf dem Gebiet des Bau- und Planungsrechts ist die Beschwerde an das kantonale Verwaltungsgericht zulässig. Vorbehalten bleiben die Ausnahmen nach dem Gerichtsorganisationsgesetz[^14]. \*
+<sup>5</sup> Auf dem Gebiet des Bau- und Planungsrechts ist die Beschwerde an das kantonale Verwaltungsgericht zulässig. Vorbehalten bleiben die Ausnahmen nach dem Gerichtsorganisationsgesetz[^15]. \*
 
 # 5. Strafbestimmungen
 
@@ -693,7 +697,7 @@ In jedem Fall dürfen durch die Ausnahmebewilligungen weder andere wichtige öff
 
 <sup>2</sup> In schweren Fällen oder bei wiederholten Zuwiderhandlungen kann mit der Busse eine Freiheitsstrafe bis zu drei Jahren verbunden werden. \*
 
-<sup>3</sup> Zuständigkeit und Verfahren richten sich nach der Strafprozessordnung[^15].
+<sup>3</sup> Zuständigkeit und Verfahren richten sich nach der Strafprozessordnung[^16].
 
 <sup>4</sup> Anstiftung und Gehilfenschaft sind strafbar.
 
@@ -731,13 +735,13 @@ In jedem Fall dürfen durch die Ausnahmebewilligungen weder andere wichtige öff
 
 <sup>2</sup> Bis zum Inkrafttreten der angepassten Ortsplanungen bleiben für die betreffenden Gemeinden die bisherigen kantonalen und kommunalen Bestimmungen in Kraft.
 
-<sup>3</sup> Die Regelung von Art. 64 Abs. 1 dieses Gesetzes ist auf den Nachtrag vom 29. Januar 2015 anwendbar.[^16]
+<sup>3</sup> Die Regelung von Art. 64 Abs. 1 dieses Gesetzes ist auf den Nachtrag vom 29. Januar 2015 anwendbar.[^17]
 
 <sup>4</sup> Passt eine Gemeinde ihre Ortsplanung nicht innert der Frist gemäss Absatz 1 an, so kann der Regierungsrat in Ausführungsbestimmungen festlegen, welche Bestimmungen dieses Gesetzes unmittelbar anwendbar sind und abweichenden kommunalen Vorschriften vorgehen.
 
 ###### Art. 65 Änderung bisherigen Rechts
 
-<sup>1</sup> ...[^17]
+<sup>1</sup> ...[^18]
 
 ###### Art. 66 Vollzugsverordnung
 
@@ -749,13 +753,13 @@ In jedem Fall dürfen durch die Ausnahmebewilligungen weder andere wichtige öff
 
 ###### Art. 67 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes wird das Baugesetz vom 4. Juni 1972[^18] aufgehoben.
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes wird das Baugesetz vom 4. Juni 1972[^19] aufgehoben.
 
 ###### Art. 68 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.[^19]
+<sup>1</sup> Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.[^20]
 
-<sup>2</sup> Art. 15 Abs. 7, Art. 22 Abs. 1 und Art. 40 Abs. 1 Bst. g dieses Gesetzes bedürfen der Genehmigung des Bundes.[^20]
+<sup>2</sup> Art. 15 Abs. 7, Art. 22 Abs. 1 und Art. 40 Abs. 1 Bst. g dieses Gesetzes bedürfen der Genehmigung des Bundes.[^21]
 
 **Informationen zum Erlass**
 
@@ -773,7 +777,8 @@ geändert durch:
 - den Nachtrag vom 14. April 2011 (Umsetzung Energiekonzept 2009), in Kraft seit 1. Juni 2011 (OGS 2011, 25 und 31),
 - den Nachtrag vom 14. April 2011 (Zonen für Arbeitsgebiete von kantonalem Interesse), in Kraft seit 1. Juni 2011 (OGS 2011, 26 und 31),
 - Nachtrag vom 29. Januar 2015, Botschaft und Entwurf des Regierungsrats vom 11. Februar 2014, Kantonsratssitzungen vom 16. April 2014 und 29. Januar 2015 (22.14.02), Abstimmungserläuterungen zur Volksabstimmung vom 18. Oktober 2015 (OGS 2015, 49), Volksabstimmung vom 18. Oktober 2015 (OGS 2015, 51 und 55), in Kraft seit 1. Januar 2016 (OGS 2015, 55),
-- Einführungsgesetz zum Bundesgesetz über den Wald (kantonales Waldgesetz) vom 10. März 2016 (OGS 2016, 16), Botschaft und Vorlage des Regierungsrats vom 3. November 2015, Kantonsratssitzungen vom 28. Januar und 10. März 2016 (22.15.06), in Kraft seit 1. Juni 2016 (OGS 2016, 22)
+- Einführungsgesetz zum Bundesgesetz über den Wald (kantonales Waldgesetz) vom 10. März 2016 (OGS 2016, 16), Botschaft und Vorlage des Regierungsrats vom 3. November 2015, Kantonsratssitzungen vom 28. Januar und 10. März 2016 (22.15.06), in Kraft seit 1. Juni 2016 (OGS 2016, 22),
+- das Gesetz über das Konsolidierungs- und Aufgabenüberprüfungspaket vom 19. Mai 2016 (OGS 2016, 35), Botschaft und Vorlage des Regierungsrats vom 15. Dezember 2015, Kantonsratssitzungen vom 14. April und 19. Mai 2016 (22.15.07), in Kraft seit 1. Januar 2017 (OGS 2016, 35 und 44)
 
 Der Nachtrag zum Baugesetz (Dringliche Umsetzung der Richtplanung im Bereich von Zonen mit hoher Wohnqualität von kantonalem Interesse sowie von Arbeitsgebieten von kantonalem Interesse) vom 30. April 2009 (OGS 2009, 21) wurde vom Volk abgelehnt (OGS 2009, 51)
 
@@ -874,14 +879,25 @@ OGS 1995, 22
 | 10.03.2016 | 01.06.2016 | Art. 18 Abs. 9, e. | geändert | OGS 2016, 16 |
 | 10.03.2016 | 01.06.2016 | Art. 40 Abs. 1, g. | geändert | OGS 2016, 16 |
 | 10.03.2016 | 01.06.2016 | Art. 42 Abs. 2 | geändert | OGS 2016, 16 |
+| 19.05.2016 | 01.01.2017 | Art. 4 Abs. 1, d. | geändert | OGS 2016, 35 |
+| 19.05.2016 | 01.01.2017 | Art. 5 Abs. 1 | geändert | OGS 2016, 35 |
+| 19.05.2016 | 01.01.2017 | Art. 5 Abs. 1, a. | eingefügt | OGS 2016, 35 |
+| 19.05.2016 | 01.01.2017 | Art. 5 Abs. 1, b. | eingefügt | OGS 2016, 35 |
+| 19.05.2016 | 01.01.2017 | Art. 5 Abs. 1, c. | eingefügt | OGS 2016, 35 |
+| 19.05.2016 | 01.01.2017 | Art. 18 Abs. 9 | geändert | OGS 2016, 35 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 12.06.1994 | 01.09.1994 | Erstfassung | OGS 1995, 22 |
+| Art. 4 Abs. 1, d. | 19.05.2016 | 01.01.2017 | geändert | OGS 2016, 35 |
 | Art. 4 Abs. 1, h. | 14.04.2011 | 01.06.2011 | eingefügt | OGS 2011, 25 |
 | Art. 4 Abs. 1, i. | 14.04.2011 | 01.06.2011 | eingefügt | OGS 2011, 25 |
+| Art. 5 Abs. 1 | 19.05.2016 | 01.01.2017 | geändert | OGS 2016, 35 |
+| Art. 5 Abs. 1, a. | 19.05.2016 | 01.01.2017 | eingefügt | OGS 2016, 35 |
+| Art. 5 Abs. 1, b. | 19.05.2016 | 01.01.2017 | eingefügt | OGS 2016, 35 |
+| Art. 5 Abs. 1, c. | 19.05.2016 | 01.01.2017 | eingefügt | OGS 2016, 35 |
 | Art. 6 Abs. 2 | 04.12.2008 | 15.01.2009 | eingefügt | OGS 2008, 109 |
 | Art. 7 Abs. 1 | 15.03.2007 | 01.08.2007 | geändert | OGS 2007, 13 |
 | Art. 9 Abs. 3 | 14.04.2011 | 01.06.2011 | eingefügt | OGS 2011, 26 |
@@ -892,6 +908,7 @@ OGS 1995, 22
 | Art. 16 Abs. 2 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
 | Art. 18 Abs. 3 | 14.04.2011 | 01.06.2011 | geändert | OGS 2011, 25 |
 | Art. 18 Abs. 3 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
+| Art. 18 Abs. 9 | 19.05.2016 | 01.01.2017 | geändert | OGS 2016, 35 |
 | Art. 18 Abs. 9, a. | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
 | Art. 18 Abs. 9, b. | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
 | Art. 18 Abs. 9, e. | 10.03.2016 | 01.06.2016 | geändert | OGS 2016, 16 |
@@ -975,19 +992,20 @@ OGS 1995, 22
 [^2]: GDB 101.0
 [^3]: SR 730.0
 [^4]: Art. 24 ff. RPG, SR 700
-[^5]: GDB 760.1
+[^5]: Richtigerweise Art. 23 Abs. 7; beim Verweis auf Art. 23 Abs. 6 handelt es sich um ein gesetzgeberisches Versehen (RRB vom 14. Februar 2017 [Nr. 324])
 [^6]: GDB 760.1
-[^7]: Art. 19 Abs. 2 RPG (SR 700)
-[^8]: GDB 760.1
-[^9]: GDB 210.1
-[^10]: Art. 19 Abs. 2 RPG (SR 700)
-[^11]: SR 843 und 843.1
-[^12]: SR 742.141.1, SR 734
-[^13]: SR 700 und 700.1
-[^14]: GDB 134.1
-[^15]: SR 312.0
-[^16]: Die Übergangsregelung von Art. 64 Abs. 1 gelangt zur Anwendung, sobald in der betreffenden Gemeinde der Nachtrag vom 29. Januar 2015 anwendbar ist
-[^17]: Die Änderungen bisherigen Rechts sind im entsprechenden Erlass nachgeführt und können unter OGS 1995, 22 konsultiert werden
-[^18]: OGS 1973, 14
-[^19]: Vom Regierungsrat auf 1. September 1994 in Kraft gesetzt
-[^20]: Art. 15 Abs. 7 und Art. 22 Abs. 1 vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 20. Oktober 1994; Art. 40 Abs. 1 Bst. g vom Eidgenössischen Departement des Innern genehmigt am 28. Juli 1994
+[^7]: GDB 760.1
+[^8]: Art. 19 Abs. 2 RPG (SR 700)
+[^9]: GDB 760.1
+[^10]: GDB 210.1
+[^11]: Art. 19 Abs. 2 RPG (SR 700)
+[^12]: SR 843 und 843.1
+[^13]: SR 742.141.1, SR 734
+[^14]: SR 700 und 700.1
+[^15]: GDB 134.1
+[^16]: SR 312.0
+[^17]: Die Übergangsregelung von Art. 64 Abs. 1 gelangt zur Anwendung, sobald in der betreffenden Gemeinde der Nachtrag vom 29. Januar 2015 anwendbar ist
+[^18]: Die Änderungen bisherigen Rechts sind im entsprechenden Erlass nachgeführt und können unter OGS 1995, 22 konsultiert werden
+[^19]: OGS 1973, 14
+[^20]: Vom Regierungsrat auf 1. September 1994 in Kraft gesetzt
+[^21]: Art. 15 Abs. 7 und Art. 22 Abs. 1 vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 20. Oktober 1994; Art. 40 Abs. 1 Bst. g vom Eidgenössischen Departement des Innern genehmigt am 28. Juli 1994
