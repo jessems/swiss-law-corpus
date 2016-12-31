@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "120.100"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/70741/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/70744/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14012"
 format: "pdf"
 ---
@@ -16,8 +16,7 @@ vom 17. August 1998
 
 Der Grosse Rat des Kantons Schaffhausen,
 in Ausführung von Art. 90 ff. der Kantonsverfassung vom 24. März
-1)
-1876 ,
+1876 1),
 beschliesst als Gesetz:
 
 I. Allgemeine Bestimmungen
@@ -39,17 +38,15 @@ des Bundes oder des Kantons sind.
 2 Insbesondere obliegen der Gemeinde im Rahmen der Gesetze:
 a) die Durchführung von Wahlen und Abstimmungen;
 b) die Erteilung des Gemeindebürgerrechts;
-16)
-c) die Besorgung der kommunalpolizeilichen Aufgaben;
+c) die Besorgung der kommunalpolizeilichen Aufgaben; 16)
 d) die Bau-, Flur-, Forst-, Handels- und Gewerbe-, Gesundheits-,
-19)
-Lebensmittel- und Sittenpolizei.
+Lebensmittel- und Sittenpolizei. 19)
 1
 
 Amtsblatt 1999, S. 1123.
 Schaffhauser Rechtsbuch 1997
 
-1/2013
+1/2017
 
 1
 
@@ -57,21 +54,25 @@ Schaffhauser Rechtsbuch 1997
 
 Gemeindegesetz
 
-18)
-
-e)...
-f) das Bestattungswesen;
-g) die Feuerwehr;
-h) der Zivilschutz;
-i) die Sicherstellung der elementaren Lebensbedürfnisse, insbesondere die Versorgung und die Entsorgung, sowie der Schutz
+... 18)
+das Bestattungswesen;
+die Feuerwehr;
+… 30)
+die Sicherstellung der elementaren Lebensbedürfnisse, insbesondere die Versorgung und die Entsorgung, sowie der Schutz
 der Umwelt;
-k) das Sozialhilfewesen, die Führung von Berufsbeistandschaf28)
-ten, das Erbschaftswesen;
+k) das Sozialhilfewesen, die Führung von Berufsbeistandschaften, das Erbschaftswesen; 28)
 l) das Schulwesen;
 m) die Förderung des kulturellen Lebens und der Volksgesundheit;
 n) die Raumplanung;
 o) der öffentliche Verkehr;
 p) die Förderung der Volkswirtschaft.
+
+e)
+f)
+g)
+h)
+i)
+
 Art. 3
 Autonomie
 
@@ -86,21 +87,22 @@ Steuern und
 weitere
 Abgaben
 
+1
+Die Gemeinden erheben Steuern. Der Gemeindesteuerfuss wird
+mit dem Voranschlag festgesetzt.
+2 Die Gemeinde kann Gebühren und Beiträge erheben.
+
+Art. 5
 Kanton und
 Gemeinden
 
 2
 
-1 Die Gemeinden erheben Steuern. Der Gemeindesteuerfuss wird
-mit dem Voranschlag festgesetzt.
-2 Die Gemeinde kann Gebühren und Beiträge erheben.
-
-Art. 5
-1 Die Gemeinden unterstehen der Aufsicht des Kantons.
-2
+Die Gemeinden unterstehen der Aufsicht des Kantons.
 Der Kanton und Gemeinden können vereinbaren, einander einzelne Verwaltungsaufgaben gegen Entgelt zur Erledigung zu übertragen.
-3
-Der Kanton beteiligt sich am Finanzausgleich zwischen den Gemeinden.
+3 Der Kanton beteiligt sich am Finanzausgleich zwischen den Gemeinden.
+1
+2
 
 Schaffhauser Rechtsbuch 1997
 
@@ -112,8 +114,7 @@ Gemeindegesetz
 Art. 6
 1 Die Wahlen an der Urne oder in der Gemeindeversammlung wer- Wahlverfahren
 den, unter Vorbehalt von Art. 36, nach den Bestimmungen des
-2)
-Wahlgesetzes durchgeführt, Wahlen durch Behörden nach deren
+Wahlgesetzes 2) durchgeführt, Wahlen durch Behörden nach deren
 Geschäftsordnung.
 2 An der Urne werden gewählt:
 a) die Gemeindepräsidentin oder der Gemeindepräsident und die
@@ -135,8 +136,7 @@ a) in den Gemeinderat, den Einwohnerrat und die Schulbehörde,
 als Präsidentin oder Präsident und Vizepräsidentin oder Vizepräsident der Gemeindeversammlung sowie als Stimmenzählerin oder Stimmenzähler jede in der Gemeinde stimmberechtigte Person;
 b) für alle übrigen auf Amtsdauer gewählte Personen oder als
 Mitglied einer Kommission, unter Vorbehalt von Art. 66, jede
-28)
-Person, die nicht unter umfassender Beistandschaft ist.
+Person, die nicht unter umfassender Beistandschaft ist. 28)
 Art. 8
 Mitglieder des Gemeinderates und der Rechnungs- oder Ge- Unvereinschäftsprüfungskommission können nicht gleichzeitig der jeweils barkeiten
 anderen Behörde, die Mitglieder des Gemeinderates nicht dem
@@ -155,12 +155,8 @@ Schaffhauser Rechtsbuch 1997
 
 Gemeindegesetz
 
-Art. 9a
 Gemeindezusammenschluss
 
-24)
-
-1
 Schliessen sich Gemeinden zusammen, so können sie im Vertrag
 über den Zusammenschluss vorsehen, für die laufende und eine
 weitere Amtsperiode von den in diesem Gesetz oder im Gemeinderecht festgelegten Obergrenzen für die Zahl von Behördemitglieder
@@ -169,6 +165,9 @@ abzuweichen.
 Gemeinderat, der Schulbehörde sowie der Bürgerkommission einräumen. In diesem Fall ist als Mitglied in die Behörde für den festen
 Sitz nur wählbar, wer in den entsprechenden Ortsteilen Wohnsitz
 hat.
+
+Art. 9a 24)
+1
 
 3. Grundsätze der Geschäftsführung
 Art. 10
@@ -179,8 +178,7 @@ bei der Behandlung von Geschäften, die es persönlich betreffen, in
 den Ausstand. Die Gemeindeverfassung kann weitere Ausstandsgründe vorsehen.
 2
 Der Ausstand eines Mitglieds der Gemeindebehörden und Kommissionen sowie der im Dienst der Gemeinde stehenden Personen
-3)
-richtet sich nach dem Verwaltungsrechtspflegegesetz .
+richtet sich nach dem Verwaltungsrechtspflegegesetz 3).
 
 Protokoll
 
@@ -273,18 +271,15 @@ Besoldungsverhältnisse
 
 Die Gemeinde ordnet die Dienst- und Besoldungsverhältnisse ihrer Behördemitglieder und der in ihrem Dienst stehenden Personen.
 2 Soweit Vorschriften fehlen, gelten die Bestimmungen über das
-4)
-Dienstverhältnis des Staatspersonals sinngemäss.
+Dienstverhältnis des Staatspersonals 4) sinngemäss.
 3 Der Kanton kann den Gemeinden einen Beitrag an die Besoldung
-des Gemeindepräsidiums ausrichten. Das Nähere regelt der Kan21)
-tonsrat .
+des Gemeindepräsidiums ausrichten. Das Nähere regelt der Kantonsrat 21) .
 
 Verantwortlichkeit
 
 Die Behörden und die im Dienst der Gemeinde stehenden Personen sind für ihre Amtshandlungen verantwortlich.
 2 Die vermögensrechtliche Verantwortung richtet sich nach dem
-5)
-Haftungsgesetz .
+Haftungsgesetz 5).
 
 1
 
@@ -303,17 +298,16 @@ a) der Gemeinderat;
 b) die Gemeindepräsidentin oder der Gemeindepräsident;
 c) die Gemeindeschreiberin oder der Gemeindeschreiber;
 d) die Rechnungs- oder Geschäftsprüfungskommission;
-e) die Bürgerversammlung, die Bürgerkommission oder die Ein29)
-bürgerungskommission.
+e) die Bürgerversammlung, die Bürgerkommission oder die Einbürgerungskommission. 29)
 3 Bei Gemeinden mit Einwohnerrat tritt dieser als Organ an die Stelle der Gemeindeversammlung. Vorbehalten bleiben Art. 49 f.
 
 6
 
 Schaffhauser Rechtsbuch 1997
 
-120.100
-
 Gemeindegesetz
+
+120.100
 
 Art. 20
 Die Stimmberechtigung in Gemeindeangelegenheiten richtet sich Stimmrecht
@@ -340,15 +334,11 @@ de. Vorbehalten bleibt Art. 25 Abs. 3.
 Die Gemeindeschreiberin oder der Gemeindeschreiber hat beratende Stimme und das Recht der Antragstellung.
 
 Art. 23
-Dem Büro kommen die in diesem Gesetz sowie im Wahlgesetz
+Dem Büro kommen die in diesem Gesetz sowie im Wahlgesetz 2) 2. Aufgaben
 bestimmten Aufgaben zu.
 2 Es ist zugleich Büro der Gemeindeversammlung.
 1/2014
 1
-
-2)
-
-2. Aufgaben
 
 2. Organisation mit Gemeindeversammlung
 Art. 24
@@ -401,8 +391,7 @@ h) Genehmigung der Gemeinderechnung und allfälliger Separatrechnungen sowie geg
 i) Beschlussfassung über neue Ausgaben und Kredite, soweit
 nicht der Gemeinderat zuständig ist;
 k) Beschlussfassung über den Beitritt zu einem Zweckverband,
-einen allfälligen Austritt sowie über die Auflösung eines Ver23)
-bandes;
+einen allfälligen Austritt sowie über die Auflösung eines Verbandes; 23)
 l) Beschlussfassung über die Errichtung öffentlichrechtlicher Anstalten und Beteiligung an solchen;
 m) Beschlussfassung über die Gründung oder die Beteiligung an
 privatrechtlichen oder gemischtwirtschaftlichen Unternehmungen oder Organisationen sowie über die Gewährung von Dar-
@@ -423,8 +412,7 @@ Stimmenzählerinnen und Stimmenzähler an der Urne gewählt werden.
 3 Im Weiteren kann festgelegt werden, dass die Schlussabstimmung über bestimmte Geschäfte an der Urne stattfindet, sofern es
 ein Drittel der anwesenden Stimmberechtigten in der Gemeindeversammlung verlangt.
 4 Der Entscheid der Gemeindeversammlung gemäss Abs. 1 lit. c
-24)
-unterliegt der Gemeindeabstimmung an der Urne.
+unterliegt der Gemeindeabstimmung an der Urne. 24)
 n)
 
 Art. 27
@@ -545,9 +533,7 @@ im zweiten Wahlgang am meisten Stimmen erreicht. Bei Stimmengleichheit zieht die
 Bei Wahlen und Abstimmungen entscheidet das offene Handmehr.
 4 Wenn es ein Sechstel der anwesenden Stimmberechtigten verlangt, ist geheim zu wählen oder abzustimmen.
 5
-Stehen sich mehrere Anträge gegenüber, bestimmt die Versammlungsleitung die Abstimmungsfolge. Die Regelung über das Ab6) 21)
-gilt sinngemäss. Wird ein
-stimmungsverfahren im Kantonsrat
+Stehen sich mehrere Anträge gegenüber, bestimmt die Versammlungsleitung die Abstimmungsfolge. Die Regelung über das Abstimmungsverfahren im Kantonsrat 6) 21) gilt sinngemäss. Wird ein
 Einwand erhoben, entscheidet die Versammlung.
 1
 
@@ -603,9 +589,7 @@ Art. 40
 1 Die Wahl des Einwohnerrates erfolgt nach dem proportionalen
 Wahlverfahren in einem Wahlkreis.
 2 Das Verfahren richtet sich sinngemäss nach dem kantonalen
-7) 21)
-Recht über die Wahl des Kantonsrates
-.
+Recht über die Wahl des Kantonsrates 7) 21) .
 3 Durch die Gemeindeverfassung kann bestimmt werden, dass die
 Wahl des Einwohnerrates nach dem Majorzverfahren oder in mehreren Wahlkreisen durchgeführt wird.
 
@@ -644,8 +628,7 @@ eine Abstimmung verlangt.
 2 Die Gemeinden können für weitere Bereiche das fakultative Referendum vorsehen oder solche, die dem fakultativen Referendum
 unterliegen, dem obligatorischen Referendum unterstellen.
 3 Die Gemeindeverfassung bestimmt, innert welcher Frist das Referendum ergriffen werden kann. Für die Form des Referendums gilt
-2)
-das Wahlgesetz .
+das Wahlgesetz 2).
 
 Art. 44
 1 Der Voranschlag mit der Festsetzung des Steuerfusses unterliegt 2. Bei Festsetzung des
@@ -679,9 +662,7 @@ Gemeindegesetz
 Art. 46
 2. Verfahren
 
-2)
-
-Für das Verfahren bei Initiativen gilt das Wahlgesetz , soweit in
+Für das Verfahren bei Initiativen gilt das Wahlgesetz 2), soweit in
 der Gemeindeverfassung keine besonderen Regelungen vorgesehen werden.
 Art. 47
 
@@ -798,8 +779,7 @@ b) Kein Mitglied darf ohne wichtigen Grund einer Sitzung fernbleiben.
 c) Die Mitglieder sind bei Abstimmungen und Wahlen zur Stimmabgabe verpflichtet.
 d) Der Rat ist beschlussfähig, wenn die Mehrheit der Mitglieder
 anwesend und stimmberechtigt ist.
-e) Der Ausstand richtet sich nach dem Verwaltungsrechtspflege3)
-gesetz ; ein ausstandspflichtiges Mitglied hat den Sitzungsraum vor Behandlung des Geschäftes zu verlassen.
+e) Der Ausstand richtet sich nach dem Verwaltungsrechtspflegegesetz 3); ein ausstandspflichtiges Mitglied hat den Sitzungsraum vor Behandlung des Geschäftes zu verlassen.
 f) Die Präsidentin oder der Präsident setzt die Traktanden fest,
 leitet die Verhandlungen und wacht über die Einhaltung der
 Geschäftsordnung.
@@ -902,8 +882,7 @@ d) Führung des Stimmregisters, des Einwohnerregisters sowie
 der weiteren Register und des Gemeindearchivs, soweit der
 Gemeinderat die Führung nicht einem Behördenmitglied oder
 einer anderen im Dienst der Gemeinde stehenden Person
-26)
-übertragen hat;
+übertragen hat; 26)
 e) Besorgung der weiteren Geschäfte, die der Gemeindeschreiberin oder dem Gemeindeschreiber durch Gesetz oder vom
 Gemeinderat übertragen sind.
 Art. 63
@@ -921,8 +900,7 @@ oder Schreiber
 18
 
 1
-Die Gemeindeverfassung kann vorsehen, dass für bestimmte Geschäftsbereiche, insbesondere für das Erbschaftswesen, besonde28)
-re Schreiberinnen oder Schreiber bestimmt werden.
+Die Gemeindeverfassung kann vorsehen, dass für bestimmte Geschäftsbereiche, insbesondere für das Erbschaftswesen, besondere Schreiberinnen oder Schreiber bestimmt werden. 28)
 2
 Im Rahmen ihres Aufgabenbereichs kommen ihnen die Rechte
 und Pflichten der Gemeindeschreiberin oder des Gemeindeschreibers zu.
@@ -996,8 +974,7 @@ a) Allgemeine Bestimmungen
 Art. 71
 Grundsatz
 
-Unter dem Vorbehalt der nachfolgenden Vorschriften ist das Fi8)
-nanzhaushaltgesetz anwendbar.
+Unter dem Vorbehalt der nachfolgenden Vorschriften ist das Finanzhaushaltgesetz 8) anwendbar.
 Art. 72
 
 Ausgabenbewilligung
@@ -1039,8 +1016,7 @@ dürfen eine für die Bedürfnisse des Betriebes angemessene Höhe
 nicht übersteigen. Dasselbe gilt auch für Aufgaben, die aufgrund
 des übergeordneten Rechts oder eines allgemein verbindlichen
 Gemeindereglements vollständig durch Abgaben finanziert werden
-23)
-und für die keine separate Betriebsrechnung geführt wird.
+und für die keine separate Betriebsrechnung geführt wird. 23)
 3 Das für Gemeindeangelegenheiten zuständige Departement kann
 in begründeten Fällen Ausnahmen von der Konsolidierungspflicht
 bewilligen.
@@ -1067,8 +1043,7 @@ zur Vorfinanzierung von Investitionen, für die ein Grundsatzbeschluss oder ein 
 Jahren nicht mehr verfolgt worden ist;
 zur Speisung eines Fonds des Gemeinderechts, mit dem ausserordentliche Einnahmen wie Mittel aus Devestitionen einem
 besonderen Zweck gewidmet werden. Fonds mit allgemeiner
-24)
-Zweckbestimmung sind unzulässig.
+Zweckbestimmung sind unzulässig. 24)
 
 Art. 77
 Selbständige
@@ -1092,8 +1067,7 @@ Gemeindeverbindungen
 1 Erfüllt eine Gemeinde öffentliche Aufgaben gemeinsam mit anderen Gemeinden, stellt sie ihren Anteil jährlich in die Rechnung ein.
 2
 Zweckverbände teilen die Betriebsgewinne oder -verluste sowie
-23)
-die Investitionslasten auf die Gemeinden auf.
+die Investitionslasten auf die Gemeinden auf. 23)
 
 c) Haushaltsführung
 Art. 80
@@ -1159,13 +1133,13 @@ Schaffhauser Rechtsbuch 1997
 Gemeindegesetz
 
 d) Finanzausgleich
-Art. 86-87
-
-22)
+Art. 86-87 22)
 
 2. Einwohnerregister 26)
-Art. 88
-Grundsatz 26)
+Art. 88 26)
+Grundsatz
+
+26)
 
 1 Die Gemeinden führen das Einwohnerregister in elektronischer
 Form.
@@ -1185,16 +1159,10 @@ für Statistik festgelegt worden sind, sowie die erforderliche Historisierung de
 4 Der Gemeinderat legt in einem allgemein verbindlichen Reglement die zusätzlichen Personendaten fest, die im Einwohnerregister zur Erfüllung von kommunalen Verwaltungsaufgaben geführt
 werden.
 
-Art. 89
-Meldepflicht
+Art. 89 26)
+Meldepflicht 26)
 
 24
-
-26)
-
-26)
-
-26)
 
 1 Wer in eine Gemeinde zuzieht, in ihr umzieht oder aus der Gemeinde wegzieht, hat dies innert 14 Tagen der zur Führung des
 Einwohnerregisters zuständigen Stelle zu melden.
@@ -1213,10 +1181,7 @@ Zweck in der Gemeinde aufhalten.
 4 Die Gemeinden können in einem allgemein verbindlichen Reglement Personen, die Wohn- und Geschäftsräume entgeltlich oder
 unentgeltlich zur Allein- oder Mitbenutzung zur Verfügung stellen,
 verpflichten, ein- und ausziehende Vertragsparteien der zur Führung des Einwohnerregisters zuständigen Stelle zu melden.
-Art. 89a
-
-27)
-
+Art. 89a 27)
 Wer verpflichtet ist, kommunalen oder kantonalen Stellen den Wirkung der
 27)
 Wohn- oder Aufenthaltsort beziehungsweise die Änderung der im Meldung
@@ -1224,10 +1189,7 @@ Einwohnerregister geführten Daten mitzuteilen, hat seine Pflicht mit
 der Meldung gemäss Art. 89 gegenüber allen kommunalen Stellen
 sowie den kantonalen Stellen erfüllt, welche berechtigt sind, die
 kantonale Plattform «Personendaten» zu nutzen.
-Art. 90
-
-26)
-
+Art. 90 26)
 1
 Die meldepflichtigen Personen sind zur wahrheitsgetreuen Aus- Wahrheitspflicht 26)
 kunft über die im Einwohnerregister geführten Daten verpflichtet.
@@ -1236,10 +1198,7 @@ Heimatschein oder ein ähnliches Zivilstandsdokument zu hinterlegen. Miet- und P
 entgeltliche oder unentgeltliche Nutzung von Wohnräumen sind
 soweit möglich vorzuweisen.
 
-Art. 91
-
-26)
-
+Art. 91 26)
 Die nachfolgenden Personen erteilen auf Anfrage der zur Führung Auskunfts26)
 des Einwohnerregisters zuständigen Stelle unentgeltlich Auskunft pflicht
 über die meldepflichtige Person, wenn diese ihre Meldepflicht innert Frist nicht erfüllt hat:
@@ -1257,12 +1216,9 @@ Schaffhauser Rechtsbuch 1997
 
 Gemeindegesetz
 
-Art. 92
 Wohnungsidentifikator und
 nummerierung
-26)
 
-1
 Industrielle Werke und andere Stellen, die über Daten zur Bestimmung oder Nachführung des Wohnungsidentifikators einer
 Person im Einwohnerregister verfügen, sind verpflichtet, diese auf
 Anfrage der registerführenden Stelle unentgeltlich zur Verfügung zu
@@ -1271,38 +1227,34 @@ stellen.
 diesem Fall ist die Wohnungsnummer ausserhalb der Wohnung gut
 sichtbar anzubringen und im Mietvertrag anzugeben.
 
-Art. 93
-Straf26)
-bestimmung
-
-26
+Art. 92 26)
 
 26)
 
-Zieht eine Person aus der Gemeinde weg, übermittelt die registerführende Stelle die Daten auf elektronischem Weg und in verschlüsselter Form der kantonalen Plattform «Personendaten» zur
-Weiterleitung an die neue registerführende Stelle nach Massgabe
-der vom Bundesrat erlassenen Modalitäten und Schnittstellen für
-den Datenaustausch.
-Art. 95
+1
 
-Bekanntgabe
-von Einwohner26)
-registerdaten
-
-26)
+Art. 93 26)
+Strafbestimmung 26)
 
 Wer seine Melde-, die Wahrheits- oder Auskunftspflicht verletzt,
 wird im Rahmen der Strafbefugnis des Gemeinderates mit Busse
 bestraft.
-Art. 94
+Art. 94 26)
 
 Übermittlung
 der Einwohnerregisterdaten
 bei Wegzug 26)
 
-26)
+Zieht eine Person aus der Gemeinde weg, übermittelt die registerführende Stelle die Daten auf elektronischem Weg und in verschlüsselter Form der kantonalen Plattform «Personendaten» zur
+Weiterleitung an die neue registerführende Stelle nach Massgabe
+der vom Bundesrat erlassenen Modalitäten und Schnittstellen für
+den Datenaustausch.
+Art. 95 26)
 
-26)
+Bekanntgabe
+von Einwohnerregisterdaten 26)
+
+26
 
 1
 Der Gemeinderat bestimmt in einem allgemein verbindlichen Reglement die Bekanntgabe der Einwohnerregisterdaten an kommunale Stellen. Die Daten können in elektronischer Form zur Verfügung
@@ -1324,26 +1276,21 @@ Gemeindegesetz
 
 4 Der Regierungsrat regelt die weitere Bekanntgabe von Registerdaten an kantonale Stellen.
 
-26)
-
-Art. 96
+Art. 96 26)
 1
 Der Kanton führt die elektronische Plattform «Personendaten».
 Plattform
-2 Sie dient zum Austausch von Daten der Einwohnerregister mit «Personen26)
-daten»
+2 Sie dient zum Austausch von Daten der Einwohnerregister mit «Personendaten» 26)
 dem Bundesamt für Statistik gemäss Art. 14 des Registerharmonisierungsgesetzes sowie für kantonale statistische Zwecke.
 3 Der Regierungsrat bestimmt in einer Verordnung die kantonalen
 Stellen, die für die Erfüllung ihrer Aufgaben Personendaten nutzen
 können, und den Umfang der Nutzung.
 4 Der Gemeinderat bezeichnet in einem allgemein verbindlichen
 Reglement die kommunalen Stellen, die für die Erfüllung ihrer Aufgaben die Personendaten der entsprechenden Gemeinden unentgeltlich nutzen können, und den Umfang der Nutzung.
-Art. 96a
-
-27)
-
+Art. 96a 27)
 Der Regierungsrat erlässt die zum Vollzug dieses Abschnittes und Verordnung 27)
-des Registerharmonisierungsgesetzes erforderlichen näheren Bestimmungen.
+des Registerharmonisierungsgesetzes erforderlichen näheren
+Bestimmungen.
 
 3. Erteilung des Gemeindebürgerrechts
 Art. 97
@@ -1351,13 +1298,11 @@ Der Entscheid über die Erteilung des Gemeindebürgerrechts auf Erteilung des
 Antrag des Gemeinderates obliegt dem durch die Gemeindeverfas- Bürgerrechts
 sung bestimmten Organ der Einwohnergemeinde.
 Art. 98
-Die Einbürgerungskommission besteht aus der in der Gemeinde- Einbürgerungs29)
-kommission,
-verfassung bestimmten Anzahl von Stimmberechtigten.
+Die Einbürgerungskommission besteht aus der in der Gemeinde- Einbürgerungskommission,
+verfassung bestimmten Anzahl von Stimmberechtigten. 29)
 Bürgerver2 Die Bürgerversammlung besteht aus den Stimmberechtigten der
 sammlung und
-Gemeinde, die das Gemeindebürgerrecht besitzen. Sie wählt die Bürger29)
-kommission
+Gemeinde, die das Gemeindebürgerrecht besitzen. Sie wählt die Bürgerkommission 29)
 Versammlungspräsidentin oder den -präsidenten, die Vizepräsidentin oder den -präsidenten sowie die erforderlichen Stimmenzählerinnen und Stimmenzähler.
 3 Die Bürgerkommission besteht aus der in der Gemeindeverfassung bestimmten Anzahl von Stimmberechtigten, die das Gemeindebürgerrecht besitzen.
 1
@@ -1372,8 +1317,7 @@ Schaffhauser Rechtsbuch 1997
 
 Gemeindegesetz
 
-4 Die Gemeindeschreiberin oder der Gemeindeschreiber ist zu29)
-ständig für das Protokoll.
+4 Die Gemeindeschreiberin oder der Gemeindeschreiber ist zuständig für das Protokoll. 29)
 
 4. Gemeindearchiv
 Art. 99
@@ -1399,8 +1343,7 @@ Kantons
 28
 
 1 Die Gemeinden können zur gemeinsamen Erfüllung ihrer Aufgaben:
-23)
-a) Zweckverbände errichten;
+a) Zweckverbände errichten; 23)
 b) Aufgaben anderen Gemeinden übertragen;
 c) gemeinsame Verwaltungsstellen, Einrichtungen und öffentlichrechtliche Anstalten schaffen;
 d) Einrichtungen anderer Gemeinden benützen und deren Personal beanspruchen;
@@ -1431,17 +1374,13 @@ Art. 103
 1 Die Gemeinden können sich an Zweck- beziehungsweise Ge- Beteiligung an
 meindeverbänden von Gemeinden ausserhalb des Kantons beteili- ausserkantonalen
 gen und Verträge über die Benützung von Einrichtungen und die Einrichtungen
-Beanspruchung von Personal ausserkantonaler Gemeinden ab23)
-schliessen.
+Beanspruchung von Personal ausserkantonaler Gemeinden abschliessen. 23)
 2 Die entsprechenden Vereinbarungen bedürfen der Genehmigung
 des Regierungsrates.
 3 Vorbehalten bleiben staatsvertragliche Regelungen.
 
 2. Zweckverband 23)
-Art. 104
-
-23)
-
+Art. 104 23)
 1
 Der Zweckverband ist eine Körperschaft des öffentlichen Rechts Rechtsnatur
 mit eigener Rechtspersönlichkeit zur Erfüllung einer oder mehrerer
@@ -1451,10 +1390,7 @@ Gemeindeaufgaben.
 Der Zweckverband tritt im Umfang der ihm übertragenen Aufgaben an die Stelle der betreffenden Gemeinde. Sein Recht geht
 demjenigen der Gemeinden vor.
 
-Art. 105
-
-23)
-
+Art. 105 23)
 Der Zweckverband wird durch Vereinbarung zwischen den betei- Gründung
 ligten Gemeinden und durch Genehmigung der Verbandsordnung
 begründet.
@@ -1465,10 +1401,7 @@ der Einwohnerrat jeder angeschlossenen Gemeinde.
 Die Verbandsordnung bedarf der Genehmigung durch den Regierungsrat.
 1
 
-Art. 106
-
-23)
-
+Art. 106 23)
 1
 
 Die Verbandsordnung hat Bestimmungen zu enthalten über:
@@ -1507,16 +1440,15 @@ Verfahren zur Änderung der Verbandsordnung.
 Gewaltenteilung (Art. 8 KV). Unter Vorbehalt der Verbandsordnung
 gilt für das Exekutivorgan Art. 52 Abs. 3 sinngemäss.
 3 Beschlüsse des Verbandes gemäss Art. 26 Abs. 1 lit. e und lit. g
-sowie Beschlüsse über neue Ausgaben, die einen in der Verbandsordnung festzulegenden Betrag überschreiten, bedürfen der
-Zustimmung der Gemeindeversammlung beziehungsweise der
-Einwohnerräte der Verbandsgemeinden. Die Verbandsordnung
-kann stattdessen die Möglichkeit des fakultativen oder obligatorischen Referendums durch die Stimmberechtigten der Verbandsgemeinden vorsehen.
+sowie Beschlüsse über neue Ausgaben, die einen in der Verbandsordnung festzulegenden Betrag überschreiten, bedürfen der Zustimmung der Gemeindeversammlung beziehungsweise der Einwohnerräte der Verbandsgemeinden. Die Verbandsordnung kann
+stattdessen die Möglichkeit des fakultativen oder obligatorischen
+Referendums durch die Stimmberechtigten der Verbandsgemeinden vorsehen.
 4
 Die Gemeinderäte der Verbandsgemeinden haben das Recht,
 den Verbandsorganen Anträge zu unterbreiten. Sie sind vor der
 Beschlussfassung über Geschäfte mit finanziellen Folgen für die
 Gemeinde anzuhören.
-Art. 107
+Art. 107 23)
 Mittelbeschaffung
 und Haushalt
 
@@ -1526,14 +1458,10 @@ nicht aus Gebühren oder anderen Einnahmen decken kann.
 Der Zweckverband untersteht den Vorschriften über den Gemeindehaushalt und das Rechnungswesen.
 1
 
-Art. 108
+Art. 108 23)
 Haftung
 
 30
-
-23)
-
-23)
 
 1
 Für die Verbindlichkeiten gegenüber Dritten haftet der Zweckverband.
@@ -1546,12 +1474,9 @@ Schaffhauser Rechtsbuch 1997
 
 Gemeindegesetz
 
-Art. 109
-
 120.100
 
-23)
-
+Art. 109 23)
 1
 Der Zweckverband erlässt die zur Erfüllung seiner Aufgaben not- Reglemente
 wendigen Reglemente und trifft die entsprechenden Verfügungen. und
@@ -1559,36 +1484,24 @@ Verfügungen
 2
 Das Verwaltungsrechtspflegegesetz ist sinngemäss anwendbar.
 
-Art. 110
-
-23)
-
+Art. 110 23)
 Der Zweckverband ist nach Möglichkeit als offener Verband einzu- Anschluss
 weiterer
 richten.
 Gemeinden
-Art. 110a
-
-24)
-
+Art. 110a 24)
 1 Schliessen sich Gemeinden, welche an einem Zweckverband be- Gemeindeteiligt sind, zusammen, wird die neue Gemeinde im Zeitpunkt der zusammenschluss
 Vereinigung mit den Rechten und Pflichten der bisherigen Gemeinden Mitglied.
 2 Schliessen sich alle am Zweckverband beteiligten Gemeinden zusammen, wird der Verband im Vertrag über den Zusammenschluss
 aufgelöst.
 
-Art. 111
-
-23)
-
+Art. 111 23)
 1 Eine Gemeinde kann aus dem Zweckverband austreten, wenn Austritt
 dies die Erfüllung der Verbandsaufgaben nicht übermässig erschwert.
 2 Eine austretende Gemeinde hat keinen Anspruch auf das Verbandsvermögen, sofern die Verbandsordnung keine andere Regelung vorsieht. Die durch den Austritt dem Verband entstehenden
 Kosten gehen zulasten der austretenden Gemeinde.
 
-Art. 112
-
-23)
-
+Art. 112 23)
 1
 Auflösung
 Der Zweckverband wird aufgelöst:
@@ -1640,8 +1553,7 @@ Zuständigkeit
 
 Die Gemeinden unterstehen der staatlichen Aufsicht.
 Aufsichtsorgane sind:
-21)
-a) der Kantonsrat ; in den vom Gesetz vorgesehenen Fällen;
+a) der Kantonsrat 21) ; in den vom Gesetz vorgesehenen Fällen;
 b) der Regierungsrat;
 c) das für Gemeindeangelegenheiten zuständige Departement,
 sofern kein anderes Departement sachlich zuständig ist.
@@ -1724,13 +1636,10 @@ Entzug der
 Selbstverwaltung
 1. Zuständigkeit
 
-In besonders schweren Fällen kann der Kantonsrat
-einer Gemeinde vorübergehend das Recht auf Selbstverwaltung ganz oder
+In besonders schweren Fällen kann der Kantonsrat 21) einer Gemeinde vorübergehend das Recht auf Selbstverwaltung ganz oder
 teilweise entziehen.
 2 Der Regierungsrat kann die nötigen vorsorglichen Massnahmen
-21)
-bis zum Entscheid des Kantonsrates
-treffen.
+bis zum Entscheid des Kantonsrates 21) treffen.
 
 2. Sachwalterin
 und
@@ -1741,8 +1650,6 @@ Sachwalterinnen oder einen oder mehrere Sachwalter, welche anstelle der Gemeinde
 2 Der Regierungsrat kann solche Gemeinden einer anderen Gemeinde unterstellen. Dabei üben die Behörden und die Mitarbeiterinnen und Mitarbeiter der verwaltenden Gemeinde die entsprechenden Funktionen der unterstellten Gemeinde aus.
 
 Art. 123
-21)
-
 1
 
 Art. 124
@@ -1752,13 +1659,11 @@ Art. 125
 Kosten
 
 Die Kosten der Untersuchung sowie der angeordneten Massnahmen hat die Gemeinde zu tragen, die hierfür Anlass gegeben hat.
-Art. 126
+Art. 126 23)
 
 Aufsicht über
 interkommunale
 Organisationen
-
-23)
 
 Der Zweckverband und die übrigen der Zusammenarbeit der Gemeinden dienenden öffentlichrechtlichen Organisationen unterliegen wie die Gemeinden der Staatsaufsicht.
 
@@ -1783,17 +1688,14 @@ a) wenn sie gegen gesetzliche Bestimmungen verstossen oder
 wenn Beschlüsse des Einwohnerrates mit einem Gemeindebeschluss in Widerspruch stehen;
 b) wenn sie offenbar über die Zwecke der Gemeinde hinausgehen und zugleich eine erhebliche Belastung der Steuerpflichtigen zur Folge haben.
 2 Vorbehalten bleiben Art. 82bis des Wahlgesetzes 2) und Art. 51 des
-3)
-Verwaltungsrechtspflegegesetzes .
-3 Das Verfahren richtet sich nach den Art. 16 ff. des Verwaltungs3)
-rechtspflegegesetzes .
+Verwaltungsrechtspflegegesetzes 3).
+3 Das Verfahren richtet sich nach den Art. 16 ff. des Verwaltungsrechtspflegegesetzes 3).
 Art. 128
 Anordnungen einer unteren Gemeindebehörde können bei dem in Rekurs
 der Sache zuständigen obersten Gemeindeorgan angefochten
 werden.
 2 Gegen die Anordnungen und Entscheide des obersten zuständigen Gemeindeorgans kann Rekurs gemäss Art. 16 Abs. 2 des
-3)
-Verwaltungsrechtspflegegesetzes an den Regierungsrat erhoben
+Verwaltungsrechtspflegegesetzes 3) an den Regierungsrat erhoben
 werden.
 1
 
@@ -1804,13 +1706,9 @@ insbesondere wegen Rechtsverweigerung und Rechtsverzögerung, Rechtsverweigerung
 und Rechts2 Jedermann kann zudem Tatsachen, die im öffentlichen Interesse verzögerungsbeschwerde
 ein Einschreiten gegen eine Gemeindebehörde von Amtes wegen
 erfordern, dem Regierungsrat anzeigen.
-3 Das Verfahren richtet sich nach dem Verwaltungsrechtspflegege3)
-setz .
+3 Das Verfahren richtet sich nach dem Verwaltungsrechtspflegegesetz 3).
 
-Art. 130
-
-23)
-
+Art. 130 23)
 Die Anordnungen und Entscheide der Zweckverbände sowie der Entscheide der
 übrigen der Zusammenarbeit dienenden öffentlichrechtlichen Or- interkommunalen
 ganisationen sind nach den Vorschriften dieses Abschnittes an- Organisationen
@@ -1838,8 +1736,7 @@ Die nachstehenden Gesetze werden wie folgt geändert:
 a)
 
 das Gesetz über die vom Volke vorzunehmenden Abstimmungen und Wahlen sowie über die Ausübung der Volksrechte
-2)
-(Wahlgesetz) vom 15. März 1904 :
+(Wahlgesetz) vom 15. März 1904 2):
 
 Art. 2 lit. c
 Dieses Gesetz ist massgebend für das Verfahren bei:
@@ -1868,9 +1765,9 @@ Aufgehoben
 
 Schaffhauser Rechtsbuch 1997
 
-120.100
-
 Gemeindegesetz
+
+120.100
 
 Art. 33 - Art. 42
 Aufgehoben
@@ -1883,22 +1780,15 @@ sowie die Bezirkswahlen sind der Staatskanzlei zur Kenntnis zu
 bringen.
 b)
 
-das Gesetz über die Durchführung von Wahlen ohne Wahl9)
-gang (stille Wahlen) vom 19. November 1956 :
+das Gesetz über die Durchführung von Wahlen ohne Wahlgang (stille Wahlen) vom 19. November 1956 9):
 
 Art. 7
 Die Gemeinden können durch die Gemeindeverfassung auch für
 bestimmte Gemeindewahlen die Wahl ohne Wahlgang nach den
 Vorschriften dieses Gesetzes einführen.
-c) das Bürgerrechtsgesetz vom 23. September 1991
-
-10)
-
-:
-
+c) das Bürgerrechtsgesetz vom 23. September 1991 10):
 Art. 6
-Die Gemeinde regelt die Zuständigkeit zur Erteilung des Gemeindebürgerrechts. Das Kantonsbürgerrecht wird durch den Kantons21)
-rat erteilt.
+Die Gemeinde regelt die Zuständigkeit zur Erteilung des Gemeindebürgerrechts. Das Kantonsbürgerrecht wird durch den Kantonsrat 21) erteilt.
 Art. 7 Abs. 3
 Besitzen die Bewerberinnen oder Bewerber bereits das Kantonsbürgerrecht, so wird das Gemeindebürgerrecht mit dessen Verleihung rechtswirksam.
 3
@@ -1910,9 +1800,7 @@ Erwerb des Gemeindebürgerrechts auf.
 1
 
 Art. 17 Abs. 2
-Die Einbürgerungsgebühren werden durch Dekret des Kantonsra21)
-geregelt. Darin wird auch der Rahmen für die von den Eintes
-wohnergemeinden zu erhebenden Einbürgerungsgebühren festge2
+Die Einbürgerungsgebühren werden durch Dekret des Kantonsrates 21) geregelt. Darin wird auch der Rahmen für die von den Einwohnergemeinden zu erhebenden Einbürgerungsgebühren festge2
 
 Schaffhauser Rechtsbuch 1997
 
@@ -1926,8 +1814,7 @@ Gemeindegesetz
 
 setzt, welche im einzelnen im von der Einwohnergemeinde zu erlassenden Reglement festzulegen sind.
 d) das Gesetz über die direkten Steuern vom 17. Dezember
-11)
-1956 :
+1956 11):
 Art. 23 Ziff. I lit. e
 Vom rohen Einkommen werden abgezogen
 I. bei allen steuerpflichtigen Personen
@@ -1948,11 +1835,9 @@ bisherigen
 Rechts
 
 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
-a) das Gesetz über das Gemeindewesen für den Kanton Schaff12)
-hausen (Gemeindegesetz) vom 9. Juli 1892 ;
+a) das Gesetz über das Gemeindewesen für den Kanton Schaffhausen (Gemeindegesetz) vom 9. Juli 1892 12);
 b) das Gesetz betreffend die Schaffung von römisch-katholischen
-13)
-Kirchgemeinden vom 13. November 1967 .
+Kirchgemeinden vom 13. November 1967 13).
 
 3. Übergangsbestimmungen
 Art. 134
@@ -2014,8 +1899,7 @@ bisherigen Umfang gewahrt.
 4. Inkrafttreten
 Art. 139
 1 Dieses Gesetz wird nach der Annahme durch das Volk vom Re- Inkrafttreten
-14)
-gierungsrat in Kraft gesetzt.
+gierungsrat in Kraft gesetzt. 14)
 2 Es ist im Amtsblatt zu veröffentlichen 15) und in die kantonale Gesetzessammlung aufzunehmen.
 
 Schaffhauser Rechtsbuch 1997
@@ -2104,9 +1988,11 @@ Gemeindegesetz
 
 29) Fassung gemäss G vom 21. Januar 2013, in Kraft getreten am
 1. Januar 2014 (Amtsblatt 2013, S. 137, S. 670).
+30) Aufgehoben durch G vom 22. August 2016, in Kraft getreten am
+1. Januar 2017 (Amtsblatt 2016, S. 1301, S. 1900).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2014
+1/2017
 
 41
