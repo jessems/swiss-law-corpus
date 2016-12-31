@@ -3,110 +3,79 @@ jurisdiction: "BS"
 number: "258.450"
 title: "Verordnung über die finanzielle Beteiligung von verurteilten Personen und Eltern an jugendstrafrechtlichen Sanktionen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/20814/de"
+version: "2017-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/258.450/versions/4044/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4763"
-format: "pdf"
+format: "lexwork"
 ---
 
-Finanzielle Beteiligung an jugendstrafrechtl. Sanktionen: Verordnung
-
 258.450
 
-Verordnung über die finanzielle Beteiligung von verurteilten
-Personen und Eltern an jugendstrafrechtlichen Sanktionen 1)
-Vom 21. Dezember 2010 (Stand 1. Januar 2011)
+Verordnung über die finanzielle Beteiligung von verurteilten Personen und Eltern an jugendstrafrechtlichen Sanktionen[^1]
+
+Vom 21. Dezember 2010 (Stand 1. Januar 2017)
+
 Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf § 19 des Gesetzes über den Vollzug von jugendstrafrechtlichen Sanktionen vom 15. Oktober 2010 2),
+
+gestützt auf § 19 des Gesetzes über den Vollzug von jugendstrafrechtlichen Sanktionen vom 15. Oktober 2010[^2],
+
 beschliesst:
 
-§ 1.
+###### § 1 Allgemeines
 
-Allgemeines
+<sup>1</sup> Als Vollzugskosten gelten Kosten, die mit dem Vollzug stationärer oder ambulanter jugendstrafrechtlicher Sanktionen entstehen.
 
-Als Vollzugskosten gelten Kosten, die mit dem Vollzug stationärer
-oder ambulanter jugendstrafrechtlicher Sanktionen entstehen.
-2
-Soweit diese Verordnung nichts anders bestimmt, gilt betreffend
-Kostentragung bei Unterbringungen die Verordnung über Beiträge an
-die Betreuung von Kindern und Jugendlichen in Heimen und Pflegefamilien (Kinderbetreuungsverordnung, VKB) vom 25. November
-2008 sinngemäss.
-1
+<sup>2</sup> Soweit diese Verordnung nichts anders bestimmt, gilt betreffend Kostentragung bei Unterbringungen die Verordnung über die Beiträge der Kinder, Jugendlichen und Eltern an die Kosten der Unterbringung von Kindern und Jugendlichen in Heimen und in Pflegefamilien (Kinderbetreuungsbeitragsverordnung, KBBV) vom 6. Dezember 2016 sinngemäss. \*
 
-§ 2.
+###### § 2 Stationäre Massnahmen
 
-Stationäre Massnahmen
+<sup>1</sup> Die Beteiligung von verurteilten Personen und Eltern an den Kosten von Unterbringungen richtet sich nach der Kinderbetreuungsbeitragsverordnung. \*
 
-Die Beteiligung von verurteilten Personen und Eltern an den Kosten
-von Unterbringungen richtet sich nach §§ 13 ff. der Kinderbetreuungsverordnung.
-1
+###### § 3 Übrige Sanktionen
 
-§ 3.
+<sup>1</sup> Verurteilte Personen und Eltern können im Rahmen ihrer finanziellen Leistungsfähigkeit an den Kosten von anderen Sanktionen beteiligt werden.
 
-Übrige Sanktionen
+###### § 4 Berechnungsgrundsätze
 
-Verurteilte Personen und Eltern können im Rahmen ihrer finanziellen Leistungsfähigkeit an den Kosten von anderen Sanktionen beteiligt werden.
-1
+<sup>1</sup> Die Jugendanwaltschaft berechnet die von der verurteilten Person und von den Eltern zu erbringenden Kostenbeiträge und sorgt für deren Geltendmachung und das Inkasso.
 
-§ 4.
+<sup>2</sup> Grundlage für die Ermittlung und Berechnung der Beiträge von verurteilten Personen und Eltern an Unterbringungen bilden das Harmonisierungsgesetz Sozialleistungen (SoHaG) vom 25. Juni 2008, die Verordnung über die Harmonisierung und Koordination von bedarfsabhängigen Sozialleistungen (SoHaV) vom 25. November 2008 sowie die massgebenden Richtlinien des Erziehungsdepartements für zivilrechtliche Unterbringungskosten.
 
-Berechnungsgrundsätze
+###### § 5 Antrag auf Überprüfung
 
-Die Jugendanwaltschaft berechnet die von der verurteilten Person
-und von den Eltern zu erbringenden Kostenbeiträge und sorgt für deren Geltendmachung und das Inkasso.
-2
-Grundlage für die Ermittlung und Berechnung der Beiträge von verurteilten Personen und Eltern an Unterbringungen bilden das Harmonisierungsgesetz Sozialleistungen (SoHaG) vom 25. Juni 2008, die
-Verordnung über die Harmonisierung und Koordination von bedarfsabhängigen Sozialleistungen (SoHaV) vom 25. November 2008 sowie
-die massgebenden Richtlinien des Erziehungsdepartements für zivilrechtliche Unterbringungskosten.
-1
+<sup>1</sup> Bei erheblich veränderten finanziellen Verhältnissen können die Beitragspflichtigen bei der Jugendanwaltschaft Antrag auf Herabsetzung der Beitragsverfügung stellen oder die Jugendanwaltschaft kann von Amtes wegen eine neue Beitragsverfügung erlassen.
 
-1)
-2)
+###### § 6 Beschwerde
 
-Titel redaktionell berichtigt.
-SG 258.400.
+<sup>1</sup> Gegen die Festsetzung der Beiträge der verurteilten Person und/oder der Eltern und gegen die Ablehnung eines Herabsetzungsantrages können die urteilsfähigen verurteilten Personen und die Eltern gemäss § 20 des Gesetzes über den Vollzug von jugendstrafrechtlichen Sanktionen Beschwerde erheben, soweit ihre Beschwernis CHF 3'000 pro Jahr übersteigt.
 
-1
+###### § 7 Änderung bisherigen Rechts
 
-258.450
-§ 5.
-
-Strafvollzug/Gefängniswesen
-
-Antrag auf Überprüfung
-
-Bei erheblich veränderten finanziellen Verhältnissen können die Beitragspflichtigen bei der Jugendanwaltschaft Antrag auf Herabsetzung
-der Beitragsverfügung stellen oder die Jugendanwaltschaft kann von
-Amtes wegen eine neue Beitragsverfügung erlassen.
-1
-
-§ 6.
-
-Beschwerde
-
-Gegen die Festsetzung der Beiträge der verurteilten Person und/oder
-der Eltern und gegen die Ablehnung eines Herabsetzungsantrages
-können die urteilsfähigen verurteilten Personen und die Eltern gemäss § 20 des Gesetzes über den Vollzug von jugendstrafrechtlichen
-Sanktionen Beschwerde erheben, soweit ihre Beschwernis CHF 3'000
-pro Jahr übersteigt.
-1
-
-§ 7.
-
-Änderung bisherigen Rechts
-
-Die Verordnung über Beiträge an die Betreuung von Kindern und
-Jugendlichen in Heimen und Pflegefamilien (Kinderbetreuungsverordnung, VKB) vom 25. November 2008 3) wird wie folgt geändert: 4)
-1
+<sup>1</sup> Die Verordnung über Beiträge an die Betreuung von Kindern und Jugendlichen in Heimen und Pflegefamilien (Kinderbetreuungsverordnung, VKB) vom 25. November 2008[^3] wird wie folgt geändert:[^4]
 
 Schlussbestimmung
-Diese Verordnung ist zu publizieren. Sie wird auf den 1. Januar 2011
-wirksam.
 
-3)
-4)
+Diese Verordnung ist zu publizieren. Sie wird auf den 1. Januar 2011 wirksam.
 
-2
+KB 29.12.2010
 
-SG 212.470.
-§ 7: Diese Änderung wird hier nicht abgedruckt.
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 21.12.2010 | 01.01.2011 | Erlass | Erstfassung | KB 29.12.2010 |
+| 06.12.2016 | 01.01.2017 | § 1 Abs. 2 | geändert | KB 10.12.2016 |
+| 06.12.2016 | 01.01.2017 | § 2 Abs. 1 | geändert | KB 10.12.2016 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 21.12.2010 | 01.01.2011 | Erstfassung | KB 29.12.2010 |
+| § 1 Abs. 2 | 06.12.2016 | 01.01.2017 | geändert | KB 10.12.2016 |
+| § 2 Abs. 1 | 06.12.2016 | 01.01.2017 | geändert | KB 10.12.2016 |
+
+[^1]: Titel redaktionell berichtigt.
+[^2]: SG 258.400.
+[^3]: Diese Verordnung ist aufgehoben.
+[^4]: § 7: Diese Änderung wird hier nicht abgedruckt.
