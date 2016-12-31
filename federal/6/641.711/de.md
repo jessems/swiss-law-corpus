@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Verordnung vom 30. November 2012 über die Reduktion der CO<sub>2</sub>-Emissionen (CO<sub>2</sub>-Verordnung)"
 lang: "de"
-version: "2016-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20160801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20160801-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 641.711
 
 (CO2-Verordnung)
-vom 30. November 2012 (Stand am 1. August 2016)
+vom 30. November 2012 (Stand am 1. Januar 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf das CO2-Gesetz vom 23. Dezember 20111 (CO2-Gesetz),
@@ -5193,11 +5193,11 @@ Ethylenoxid und Ethylenglycole
 
 CO2-Verordnung
 
-Anhang 10
+Anhang 10155
 (Art. 86 Abs. 1 und 89 Abs. 2)
 
 Treibstoffe, deren CO2-Emissionen kompensiert werden müssen
-Zolltarifnummer155
+Zolltarifnummer156
 
 Warenbezeichnung
 
@@ -5211,40 +5211,40 @@ Fraktionen, ohne
 Flugbenzin
 Flugbenzin
 
-3.14
+3,15
 
 2710.1911
 
-Petroleum, inkl.
-Flugpetrol
+Petroleum,
+inkl. Flugpetrol
 
-3.15
+3,14
 
 2710.1912
 
 Dieselöl
 
-3.15
+3,15
 
 2711.1110
 
 Erdgas verflüssigt
 
-2.56
+2,58
 
 2711.2110
 
 Erdgas in gasförmigem Zustand
 
-2.56
+2,58
 
 ex 2710.1211
 
 ex 2711
 
-3.17
+3,17
 
-LPG (Butan, Propan) 3.01
+LPG (Butan, Propan) 3,01
 
 Emissionsfaktor
 t CO2 je TJ
@@ -5252,72 +5252,74 @@ t CO2 je TJ
 Emissionsfaktor
 t CO2 je m3
 
-73.90
+73,80
 
-2.34
+2,32
 
-72.50
+72,50
 
-2. 27
+2,27
 
-73.20
+72,80
 
-2.52
+2,51
 
-73.60
+73,30
 
-2.63
+2,62
 
-55.0
+56,4
 
-1.15
+1,16
 
-55.0
+56,4
 
-0.002
+0,002
 
-65.50
+65,50
 
-1.63
+1,63
 
 bei einem Heizwert
-(Hu) von 42.5 MJ/kg
+(Hu) von 42.6 MJ/kg
 bei einem Heizwert
 (Hu) von 43.7 MJ/kg
 bei einem Heizwert
+(Hu) von 43.2 MJ/kg
+bei einem Heizwert
 (Hu) von 43.0 MJ/kg
 bei einem Heizwert
-(Hu) von 42.8 MJ/kg
+(Hu) von 45.7 MJ/kg
 bei einem Heizwert
-(Hu) von 46.5 MJ/kg
-bei einem Heizwert
-(Hu) von 46.5 MJ/kg
+(Hu) von 45.7 MJ/kg
 bei einem Heizwert
 (Hu) von 46.0 MJ/kg
 
 bei einer Dichte*
-von 744 kg/m3
+von 737 kg/m3
 bei einer Dichte*
 von 715 kg/m3
 bei einer Dichte*
-von 800 kg/m3
+von 799 kg/m3
 bei einer Dichte*
-von 835 kg/m3
+von 830 kg/m3
 bei einer Dichte**
 von 451 kg/m3
 bei einer Dichte***
-von 0.793 kg/m3
+von 0.795 kg/m3
 bei einer Dichte*
 von 540 kg/m3
 
 *
 bei 15 °C
-** bei –161.5 °C
+** bei –161,5 °C
 *** bei 0 °C, 1 bar
 
 155
 
-SR 632.10 Anhang
+Fassung gemäss Ziff. II der V vom 22. Juni 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 2473).
+156 SR 632.10 Anhang
 
 75
 
@@ -5325,12 +5327,12 @@ SR 632.10 Anhang
 
 Steuern
 
-Anhang 11156
+Anhang 11157
 (Art. 94 Abs. 2)
 
 Tarif der CO2-Abgabe auf Brennstoffen:
 84 Franken pro Tonne CO2
-Zolltarifnummer157
+Zolltarifnummer158
 
 Warenbezeichnung
 
@@ -5410,13 +5412,13 @@ je 1000 kg
 
 – – – – – mittel und schwer
 
-156
+157
 
 266.30
 
 Fassung gemäss Ziff. II der V des UVEK vom 24. Sept. 2015, in Kraft seit 1. Jan. 2016
 (AS 2015 3939).
-157 SR 632.10 Anhang
+158 SR 632.10 Anhang
 
 76
 
