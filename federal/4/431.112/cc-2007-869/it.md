@@ -4,457 +4,235 @@ sr: "431.112"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/869"
 title: "Legge del 22 giugno 2007 sul censimento federale della popolazione (Legge sul censimento)"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/869/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-869-20080101-it-pdf-a.pdf"
-format: "pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/869/20170101/it/xml/fedlex-data-admin-ch-eli-cc-2007-869-20170101-it-xml-9.xml"
+format: "akn"
 ---
 
-Legge
-sul censimento federale della popolazione
-
 431.112
+
+Legge *<br>*sul censimento federale della popolazione
 
 (Legge sul censimento)
-del 22 giugno 2007 (Stato 1° gennaio 2008)
+
+del 22 giugno 2007 (Stato 1° gennaio 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
-visto l’articolo 65 della Costituzione federale1;
-visto il messaggio del Consiglio federale del 29 novembre 20062,
+
+visto l’articolo 65 della Costituzione federale[^1]; <br>visto il messaggio del Consiglio federale del 29 novembre 2006[^2],
+
 decreta:
 
-Sezione 1: Disposizioni generali
-Art. 1
+# Sezione 1: Disposizioni generali
 
-Principi
+###### Art. 1 Principi
 
-1 Annualmente o ad intervalli più brevi sono effettuate rilevazioni di dati sulla
+<sup>1</sup> Annualmente o ad intervalli più brevi sono effettuate rilevazioni di dati sulla struttura demografica e sull’evoluzione sociale della Svizzera.
 
-struttura demografica e sull’evoluzione sociale della Svizzera.
-2 I dati rilevati riguardano:
+<sup>2</sup>
 
-a.
+I dati rilevati riguardano:
 
-lo stato, la struttura e l’evoluzione della popolazione;
+- a. lo stato, la struttura e l’evoluzione della popolazione;
+- b. le famiglie, le economie domestiche e le condizioni di abitazione;
+- c. il lavoro e il reddito;
+- d. la salute e gli aspetti sociali;
+- e.[^3] la formazione e la formazione continua;
+- f. i movimenti migratori;
+- g. le lingue, le religioni e la cultura;
+- h. i trasporti e l’ambiente;
+- i. gli edifici, le abitazioni e i luoghi di lavoro e di formazione.
 
-b.
+<sup>3</sup> Nella misura del possibile, le rilevazioni dei dati si basano sui registri ufficiali.
 
-le famiglie, le economie domestiche e le condizioni di abitazione;
+<sup>4</sup> Le caratteristiche non contenute nei registri sono rilevate mediante campionamento.
 
-c.
+###### Art. 2 Oggetto
 
-il lavoro e il reddito;
+Il censimento della popolazione è una rilevazione delle persone e delle economie domestiche, nonché degli edifici e delle abitazioni che mette a disposizione delle autorità, dell’economia, della ricerca e di altri ambienti interessati dati statistici fondamentali per:
 
-d.
+- a. pianificazioni;
+- b. decisioni politiche;
+- c. la ricerca;
+- d. l’informazione del pubblico;
+- e. l’elaborazione di altre statistiche.
 
-la salute e gli aspetti sociali;
+###### Art. 3 Universi di base e caratteristiche di rilevazione
 
-e.
+<sup>1</sup> Il Consiglio federale stabilisce in un prospetto generale gli universi di base e le caratteristiche di rilevazione per il censimento della popolazione.
 
-la formazione e il perfezionamento;
+<sup>2</sup> Aggiorna periodicamente il prospetto generale.
 
-f.
+<sup>3</sup> Consulta previamente i Cantoni e ne ricerca la collaborazione.
 
-i movimenti migratori;
+# Sezione 2: Parti integranti del censimento della popolazione
 
-g.
+###### Art. 4 Rilevazioni basate sui registri e rilevazioni campionarie
 
-le lingue, le religioni e la cultura;
+<sup>1</sup> Il censimento della popolazione è composto di rilevazioni basate sui registri e rilevazioni campionarie complementari.
 
-h.
+<sup>2</sup> Il censimento della popolazione è costituito dall’insieme di tutte le rilevazioni basate sui registri e rilevazioni campionarie effettuate ai sensi della presente legge in un periodo di dieci anni.
 
-i trasporti e l’ambiente;
+<sup>3</sup>
 
-i.
+Il Consiglio federale emana per il censimento della popolazione in generale prescrizioni dettagliate concernenti:
 
-gli edifici, le abitazioni e i luoghi di lavoro e di formazione.
+- a. l’oggetto della rilevazione;
+- b. le modalità di rilevazione;
+- c. gli identificatori;
+- d. i provvedimenti a garanzia della qualità.
 
-3 Nella misura del possibile, le rilevazioni dei dati si basano sui registri ufficiali.
-4 Le caratteristiche non contenute nei registri sono rilevate mediante campiona-
+###### Art. 5 Rilevazione basata sui registri
 
-mento.
+<sup>1</sup>
 
-RU 2007 6743
-1
-RS 101
-2
-FF 2007 55
+Nel quadro delle rilevazioni basate sui registri, i dati per la realizzazione di statistiche sulle persone e sulle economie domestiche, nonché di statistiche sugli edifici e sulle abitazioni sono tratti direttamente, per via elettronica o mediante supporti informatici:
 
-1
+- a. dai registri ufficiali di persone armonizzati della Confederazione, dei Cantoni e dei Comuni;
+- b. dal registro federale degli edifici e delle abitazioni.
 
-431.112
-Art. 2
+<sup>2</sup>
 
-Statistica
+La trasmissione dei dati sottostà:
 
-Oggetto
+- a. alla legge del 23 giugno 2006[^4] sull’armonizzazione dei registri (LArRa) e alle relative disposizioni d’esecuzione;
+- b. alle disposizioni concernenti il Registro federale degli edifici e delle abitazioni.
 
-Il censimento della popolazione è una rilevazione delle persone e delle economie
-domestiche, nonché degli edifici e delle abitazioni che mette a disposizione delle
-autorità, dell’economia, della ricerca e di altri ambienti interessati dati statistici
-fondamentali per:
-a.
+<sup>3</sup> I dati dei registri ufficiali di persone della Confederazione, dei Cantoni e dei Comuni, non ancora armonizzati entro i termini stabiliti conformemente alla LArRa e alle relative disposizioni esecutive, devono essere forniti in altra forma adeguata dai rispettivi servizi incaricati della gestione dei registri, con lo stesso giorno di riferimento dei dati dei registri armonizzati. Il Consiglio federale può incaricare l’Ufficio federale di statistica di emanare istruzioni per disciplinare i particolari.
 
-pianificazioni;
+###### Art. 6 Rilevazioni campionarie
 
-b.
+<sup>1</sup> Le rilevazioni campionarie sono rilevazioni rappresentative di dati effettuate presso una parte della popolazione determinata casualmente secondo principi scientifici o presso un altro universo statistico da esaminare.
 
-decisioni politiche;
+<sup>2</sup>
 
-c.
+Le rilevazioni campionarie comprendono:
 
-la ricerca;
+- a. una rilevazione strutturale: rilevazione campionaria di caratteristiche non contenute né nel Registro federale degli edifici e delle abitazioni, né nei registri ufficiali di persone armonizzati della Confederazione, dei Cantoni e dei Comuni;
+- b. rilevazioni campionarie tematiche: rilevazioni campionarie su svariati settori tematici sociopolitici, demografici e culturali.
 
-d.
+<sup>3</sup>
 
-l’informazione del pubblico;
+Per ciascuna rilevazione campionaria il Consiglio federale emana prescrizioni dettagliate concernenti in particolare:
 
-e.
+- a. l’oggetto della rilevazione;
+- b. l’organo di rilevazione;
+- c. la periodicità;
+- d. la data;
+- e. l’esecuzione;
+- f. il metodo.
 
-l’elaborazione di altre statistiche.
+###### Art. 7 Programma standard
 
-Art. 3
+<sup>1</sup> Il programma standard consta delle rilevazioni basate sui registri come anche delle rilevazioni campionarie effettuate periodicamente dalla Confederazione indipendentemente dalle richieste dei Cantoni.
 
-Universi di base e caratteristiche di rilevazione
+<sup>2</sup> Il programma standard è realizzato sull’intero territorio svizzero.
 
-1 Il Consiglio federale stabilisce in un prospetto generale gli universi di base e le
+<sup>3</sup> Il Consiglio federale stabilisce il programma standard. Lo pubblica insieme al prospetto generale degli universi di base e delle caratteristiche di rilevazione.
 
-caratteristiche di rilevazione per il censimento della popolazione.
-2 Aggiorna periodicamente il prospetto generale.
-3 Consulta previamente i Cantoni e ne ricerca la collaborazione.
+###### Art. 8 Ampliamento delle rilevazioni
 
-Sezione 2: Parti integranti del censimento della popolazione
-Art. 4
+<sup>1</sup> I Cantoni possono richiedere all’Ufficio federale di statistica un ampliamento della rilevazione strutturale e delle rilevazioni campionarie tematiche. L’ampliamento delle rilevazioni campionarie tematiche non può includere nuovi settori tematici.
 
-Rilevazioni basate sui registri e rilevazioni campionarie
+<sup>2</sup> Il Consiglio federale disciplina la competenza, le delimitazioni territoriali, l’estensione, i termini e i costi relativi alle richieste cantonali, nonché i diritti e doveri dei Cantoni richiedenti.
 
-1 Il censimento della popolazione è composto di rilevazioni basate sui registri e
+<sup>3</sup> L’Ufficio federale di statistica e il Cantone richiedente stipulano un accordo per il mandato complementare.
 
-rilevazioni campionarie complementari.
-2 Il censimento della popolazione è costituito dall’insieme di tutte le rilevazioni
+# Sezione 3: Organo di rilevazione
 
-basate sui registri e rilevazioni campionarie effettuate ai sensi della presente legge in
-un periodo di dieci anni.
-3 Il Consiglio federale emana per il censimento della popolazione in generale pre-
+###### Art. 9
 
-scrizioni dettagliate concernenti:
-a.
+<sup>1</sup> L’organo di rilevazione è l’Ufficio federale di statistica.
 
-l’oggetto della rilevazione;
+<sup>2</sup> L’Ufficio federale di statistica può affidare le rilevazioni a terzi.
 
-b.
+# Sezione 4: Obbligo d’informare, utilizzo e protezione dei dati, pubblicazione
 
-le modalità di rilevazione;
+###### Art. 10 Obbligo d’informare
 
-c.
+<sup>1</sup> Chiunque sia interrogato nel quadro della rilevazione strutturale è tenuto a fornire le informazioni richieste.
 
-gli identificatori;
+<sup>2</sup> Nell’ambito delle rilevazioni tematiche campionarie il Consiglio federale può prevedere un obbligo d’informare.
 
-d.
+<sup>3</sup> Sono tenute a fornire le informazioni richieste le persone fisiche per sé e per le persone che rappresentano legalmente.
 
-i provvedimenti a garanzia della qualità.
+<sup>4</sup> Le persone interrogate devono fornire le informazioni in maniera veritiera, nei termini richiesti e gratuitamente.
 
-Art. 5
+<sup>5</sup> La procedura nel caso di inosservanza dell’obbligo d’informare è retta dal diritto cantonale.
 
-Rilevazione basata sui registri
+###### Art. 11 Tasse per oneri supplementari
 
-1 Nel quadro delle rilevazioni basate sui registri, i dati per la realizzazione di statisti-
+<sup>1</sup> Chiunque, nonostante l’obbligo d’informare, risponda in modo incompleto o fornendo informazioni non veritiere oppure, nonostante sollecito, non invii i moduli di rilevazione o altra documentazione entro i termini stabiliti è tenuto a pagare all’autorità competente una tassa per gli oneri supplementari cagionati.
 
-che sulle persone e sulle economie domestiche, nonché di statistiche sugli edifici e
-sulle abitazioni sono tratti direttamente, per via elettronica o mediante supporti
-informatici:
+<sup>2</sup> Il Consiglio federale stabilisce la tariffa oraria. La tassa non può superare 1000 franchi.
 
-2
+<sup>3</sup> Sono esonerate dalla tassa le persone che non sono in grado di rispondere alle domande, di compilare i moduli di rilevazione o di farli compilare.
 
-Legge sul censimento
+###### Art. 12 Dominio sui dati, protezione dei dati e segreto d’ufficio
 
-431.112
+<sup>1</sup> Il dominio sui dati ottenuti dal programma standard è esercitato dall’Ufficio federale di statistica.
 
-a.
+<sup>2</sup> I dati ottenuti sulla base dei mandati complementari sono di dominio congiunto dell’Ufficio federale di statistica e del Cantone richiedente.
 
-dai registri ufficiali di persone armonizzati della Confederazione, dei Cantoni e dei Comuni;
+<sup>3</sup> Una volta appurati, i dati del censimento della popolazione sono resi anonimi e le designazioni delle persone sono soppresse. È fatto salvo l’articolo 16 capoverso 3 LArRa[^5].
 
-b.
+<sup>4</sup> I dati del censimento della popolazione possono essere utilizzati per scopi privi di riferimenti a persone, in particolare per la ricerca, la pianificazione e la statistica. I risultati della rilevazione possono essere pubblicati soltanto in una forma che non permetta d’identificare le persone interessate.
 
-dal registro federale degli edifici e delle abitazioni.
+<sup>5</sup> Il Consiglio federale emana disposizioni dettagliate sulla protezione dei dati, in particolare sui diritti degli interpellati e sulla distruzione dei moduli di rilevazione dopo la raccolta dei dati.
 
-2 La trasmissione dei dati sottostà:
+<sup>6</sup> Le persone incaricate della realizzazione del censimento della popolazione sono tenute al segreto d’ufficio giusta l’articolo 320 del Codice penale[^6].
 
-a.
+###### Art. 13 Pubblicazione dei dati sulla popolazione residente
 
-alla legge del 23 giugno 20063 sull’armonizzazione dei registri (LArRa) e
-alle relative disposizioni d’esecuzione;
+Il Consiglio federale attesta ogni quattro anni in modo vincolante i dati sulla popolazione residente e li pubblica nel Foglio federale. Sono determinanti i dati delle rilevazioni basate sui registri effettuate nel primo anno civile successivo alle elezioni per il rinnovo integrale del Consiglio nazionale.
 
-b.
+# Sezione 5: Costi
 
-alle disposizioni concernenti il Registro federale degli edifici e delle abitazioni.
+###### Art. 14
 
-3 I dati dei registri ufficiali di persone della Confederazione, dei Cantoni e dei
+<sup>1</sup> La Confederazione si fa carico dei costi per il censimento della popolazione realizzato secondo il programma standard, in particolare per l’esecuzione dell’indagine, la registrazione e l’elaborazione dei dati e per la pubblicazione dei risultati.
 
-Comuni, non ancora armonizzati entro i termini stabiliti conformemente alla LArRa
-e alle relative disposizioni esecutive, devono essere forniti in altra forma adeguata
-dai rispettivi servizi incaricati della gestione dei registri, con lo stesso giorno di
-riferimento dei dati dei registri armonizzati. Il Consiglio federale può incaricare
-l’Ufficio federale di statistica di emanare istruzioni per disciplinare i particolari.
-Art. 6
+<sup>2</sup> L’Assemblea federale può accordare mediante decreto federale semplice un limite di spesa per il censimento della popolazione.
 
-Rilevazioni campionarie
+<sup>3</sup> I costi derivanti da mandati supplementari sono interamente a carico del Cantone richiedente.
 
-1 Le rilevazioni campionarie sono rilevazioni rappresentative di dati effettuate presso
+# Sezione 6: Disposizioni finali
 
-una parte della popolazione determinata casualmente secondo principi scientifici o
-presso un altro universo statistico da esaminare.
-2 Le rilevazioni campionarie comprendono
+###### Art. 15 Diritto suppletorio
 
-a.
+Per il resto sono applicabili le disposizioni della legge del 9 ottobre 1992[^7] sulla statistica federale e le pertinenti disposizioni d’esecuzione.
 
-una rilevazione strutturale: rilevazione campionaria di caratteristiche non
-contenute né nel Registro federale degli edifici e delle abitazioni, né nei
-registri ufficiali di persone armonizzati della Confederazione, dei Cantoni e
-dei Comuni;
+###### Art. 16 Diritto previgente: abrogazione
 
-b.
+La legge federale del 26 giugno 1998[^8] sul censimento federale della popolazione è abrogata.
 
-rilevazioni campionarie tematiche: rilevazioni campionarie su svariati settori
-tematici sociopolitici, demografici e culturali.
-
-3 Per
-
-ciascuna rilevazione campionaria il Consiglio federale emana prescrizioni
-dettagliate concernenti in particolare:
-
-3
-
-a.
-
-l’oggetto della rilevazione;
-
-b.
-
-l’organo di rilevazione;
-
-c.
-
-la periodicità;
-
-d.
-
-la data;
-
-e.
-
-l’esecuzione;
-
-f.
-
-il metodo.
-
-RS 431.02
-
-3
-
-431.112
-Art. 7
-
-Statistica
-
-Programma standard
-
-1 Il programma standard consta delle rilevazioni basate sui registri come anche delle
-
-rilevazioni campionarie effettuate periodicamente dalla Confederazione indipendentemente dalle richieste dei Cantoni.
-2 Il programma standard è realizzato sull’intero territorio svizzero.
-3 Il Consiglio federale stabilisce il programma standard. Lo pubblica insieme al pro-
-
-spetto generale degli universi di base e delle caratteristiche di rilevazione.
-Art. 8
-
-Ampliamento delle rilevazioni
-
-1 I Cantoni possono richiedere all’Ufficio federale di statistica un ampliamento della
-
-rilevazione strutturale e delle rilevazioni campionarie tematiche. L’ampliamento
-delle rilevazioni campionarie tematiche non può includere nuovi settori tematici.
-2 Il
-
-Consiglio federale disciplina la competenza, le delimitazioni territoriali,
-l’estensione, i termini e i costi relativi alle richieste cantonali, nonché i diritti e
-doveri dei Cantoni richiedenti.
-
-3 L’Ufficio federale di statistica e il Cantone richiedente stipulano un accordo per il
-
-mandato complementare.
-
-Sezione 3: Organo di rilevazione
-Art. 9
-1 L’organo di rilevazione è l’Ufficio federale di statistica.
-2 L’Ufficio federale di statistica può affidare le rilevazioni a terzi.
-
-Sezione 4:
-Obbligo d’informare, utilizzo e protezione dei dati, pubblicazione
-Art. 10
-
-Obbligo d’informare
-
-1 Chiunque sia interrogato nel quadro della rilevazione strutturale è tenuto a fornire
-
-le informazioni richieste.
-2 Nell’ambito delle rilevazioni tematiche campionarie il Consiglio federale può pre-
-
-vedere un obbligo d’informare.
-3 Sono tenute a fornire le informazioni richieste le persone fisiche per sé e per le
-
-persone che rappresentano legalmente.
-4 Le persone interrogate devono fornire le informazioni in maniera veritiera, nei ter-
-
-mini richiesti e gratuitamente.
-5 La procedura nel caso di inosservanza dell’obbligo d’informare è retta dal diritto
-
-cantonale.
-
-4
-
-Legge sul censimento
-
-Art. 11
-
-431.112
-
-Tasse per oneri supplementari
-
-1 Chiunque, nonostante l’obbligo d’informare, risponda in modo incompleto o for-
-
-nendo informazioni non veritiere oppure, nonostante sollecito, non invii i moduli di
-rilevazione o altra documentazione entro i termini stabiliti è tenuto a pagare all’autorità competente una tassa per gli oneri supplementari cagionati.
-2 Il Consiglio federale stabilisce la tariffa oraria. La tassa non può superare 1000
-
-franchi.
-3 Sono esonerate dalla tassa le persone che non sono in grado di rispondere alle
-
-domande, di compilare i moduli di rilevazione o di farli compilare.
-Art. 12
-
-Dominio sui dati, protezione dei dati e segreto d’ufficio
-
-1 Il dominio sui dati ottenuti dal programma standard è esercitato dall’Ufficio fede-
-
-rale di statistica.
-2 I dati ottenuti sulla base dei mandati complementari sono di dominio congiunto
-
-dell’Ufficio federale di statistica e del Cantone richiedente.
-3 Una volta appurati, i dati del censimento della popolazione sono resi anonimi e le
-
-designazioni delle persone sono soppresse. È fatto salvo l’articolo 16 capoverso 3
-LArRa4.
-4 I dati del censimento della popolazione possono essere utilizzati per scopi privi di
-riferimenti a persone, in particolare per la ricerca, la pianificazione e la statistica. I
-risultati della rilevazione possono essere pubblicati soltanto in una forma che non
-permetta d’identificare le persone interessate.
-5 Il Consiglio federale emana disposizioni dettagliate sulla protezione dei dati, in
-
-particolare sui diritti degli interpellati e sulla distruzione dei moduli di rilevazione
-dopo la raccolta dei dati.
-6 Le persone incaricate della realizzazione del censimento della popolazione sono
-
-tenute al segreto d’ufficio giusta l’articolo 320 del Codice penale5.
-Art. 13
-
-Pubblicazione dei dati sulla popolazione residente
-
-Il Consiglio federale attesta ogni quattro anni in modo vincolante i dati sulla popolazione residente e li pubblica nel Foglio federale. Sono determinanti i dati delle rilevazioni basate sui registri effettuate nel primo anno civile successivo alle elezioni
-per il rinnovo integrale del Consiglio nazionale.
-
-4
-5
-
-RS 431.02
-RS 311.0
-
-5
-
-431.112
-
-Statistica
-
-Sezione 5: Costi
-Art. 14
-1 La Confederazione si fa carico dei costi per il censimento della popolazione realizzato secondo il programma standard, in particolare per l’esecuzione dell’indagine, la
-registrazione e l’elaborazione dei dati e per la pubblicazione dei risultati.
-2 L’Assemblea federale può accordare mediante decreto federale semplice un limite
-
-di spesa per il censimento della popolazione.
-3 I costi derivanti da mandati supplementari sono interamente a carico del Cantone
-
-richiedente.
-
-Sezione 6: Disposizioni finali
-Art. 15
-
-Diritto suppletorio
-
-Per il resto sono applicabili le disposizioni della legge del 9 ottobre 19926 sulla
-statistica federale e le pertinenti disposizioni d’esecuzione.
-Art. 16
-
-Diritto previgente: abrogazione
-
-La legge federale del 26 giugno 19987 sul censimento federale della popolazione è
-abrogata.
-Art. 17
-
-Modifica del diritto vigente
+###### Art. 17 Modifica del diritto vigente
 
 Le leggi federali qui appresso sono modificate come segue:
-1. Legge federale del 17 dicembre 19768 sui diritti politici
-Art. 16
-...
-2. Legge del 9 ottobre 19929 sulla statistica federale
-Art. 4 cpv. 5
-...
 
-6
-7
-8
-9
+...[^9]
 
-6
+###### Art. 18 Disposizioni transitorie
 
-RS 431.01
-[RU 1999 917]
-RS 161.1. La modifica qui appresso é inserita nella LF menzionata.
-RS 431.01. La modifica qui appresso é inserita nella L menzionata.
+<sup>1</sup> Il censimento della popolazione secondo il nuovo diritto è eseguito a partire dal 2010.
 
-Legge sul censimento
+<sup>2</sup> Il Consiglio federale presenta a tempo debito all’Assemblea federale un rapporto di valutazione sul censimento della popolazione 2010. Vi espone i risultati nei singoli settori censiti e vi valuta gli effetti del cambiamento di sistema.
 
-Art. 18
+###### Art. 19 Referendum ed entrata in vigore
 
-431.112
+<sup>1</sup> La presente legge sottostà a referendum facoltativo.
 
-Disposizioni transitorie
+<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-1 Il censimento della popolazione secondo il nuovo diritto è eseguito a partire dal
+Data dell’entrata in vigore: 1° gennaio 2008[^10]
 
-2010.
-2 Il Consiglio federale presenta a tempo debito all’Assemblea federale un rapporto di
-
-valutazione sul censimento della popolazione 2010. Vi espone i risultati nei singoli
-settori censiti e vi valuta gli effetti del cambiamento di sistema.
-Art. 19
-
-Referendum ed entrata in vigore
-
-1 La presente legge sottostà a referendum facoltativo.
-2 Il Consiglio federale ne determina l’entrata in vigore.
-
-Data dell'entrata in vigore: 1° gennaio 200810
-
-10
-
-DCF del 7 dic. 2007 (RU 2007 6749).
-
-7
-
-431.112
-
-8
-
-Statistica
+[^1]: RS 101
+[^2]: FF 2007 55
+[^3]: Nuovo testo giusta il n. 14 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
+[^4]: RS 431.02
+[^5]: RS 431.02
+[^6]: RS 311.0
+[^7]: RS 431.01
+[^8]: [RU 1999 917]
+[^9]: Le mod. possono essere consultate alla RU 2007 6743.
+[^10]: DCF del 7 dic. 2007.
