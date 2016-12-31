@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "506.060"
 title: "Verordnung zum Gesetz über die Förderung der Krankenpflege und der Betreuung von betagten und pflegebedürftigen Personen"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/45368/it"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/45371/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8449"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza della legge sulla promozione della cura degli
 ammalati e dell'assistenza alle persone anziane e bisognose
 di cure (Ordinanza della legge sulla cura degli ammalati)
-del 11 dicembre 2007 (stato 1 gennaio 2016)
+del 11 dicembre 2007 (stato 1 gennaio 2017)
 
 emanata dal Governo l'11 dicembre 2007
 visto l'art. 52 della legge del 2 dicembre 19791)
@@ -41,11 +41,14 @@ Art. 2a *
 …
 
 Art. 3 *
-Approvazione delle tariffe
-1
-I contratti tariffali vengono di norma approvati per un anno. Se il contratto contiene
-una clausola di rincaro, può essere approvato per due anni.
 
+…
+
+Art. 4
+Sussidi per caso *
+1
+Vengono versati sussidi per caso per il trattamento stazionario di persone assicurate
+LAMal e AI/AM domiciliate nel Cantone dei Grigioni. *
 1)
 
 CSC 506.000
@@ -55,12 +58,8 @@ CSC 506.000
 1
 
 506.060
-Art. 4
-Sussidi per caso *
-1
-Vengono versati sussidi per caso per il trattamento stazionario di persone assicurate
-LAMal e AI/AM domiciliate nel Cantone dei Grigioni. *
 2
+
 Il presupposto per il sussidio del Cantone conformemente all'articolo 41 capoverso 3 LAMal è costituito da una garanzia dell'assunzione delle spese del medico cantonale o del suo sostituto.
 3
 …*
@@ -105,13 +104,12 @@ f) * i dati finanziari determinanti per il sussidio cantonale in base a un modul
 messo a disposizione dall'Ufficio dell'igiene pubblica;
 g) * il conto d'esercizio REKOLE aggregato secondo il modello ITAR-K di H+ Gli
 Ospedali Svizzeri;
-
-2
-
-506.060
 h) * il calcolo dei costi, il risultato dei rilevamenti della qualità prescritti dal Governo, nonché i dati e i documenti necessari per il calcolo dei sussidi e per la
 verifica dell'autorizzazione d'esercizio, entro il 31 marzo dell'anno seguente;
 i) * il conto annuale sottoposto a una revisione ordinaria conformemente all'articolo 727 CO insieme alla contabilità degli investimenti, nonché il rapporto completo dell'ufficio di revisione, entro il 30 aprile dell'anno seguente.
+2
+
+506.060
 Art. 7a *
 Condizioni d'impiego
 1
@@ -150,12 +148,7 @@ a)
 ad allestire il conto annuale conformemente ai principi per la presentazione
 dei conti emanati dalla Fondazione per le raccomandazioni relative alla presentazione dei conti (Swiss GAAP RPC) e al manuale della Federazione gri gionese ospedali e case di cura basato su di esse. Il manuale va approvato
 dall'Ufficio dell'igiene pubblica;
-
-3
-
-506.060
 b)
-
 a calcolare e registrare i costi e le prestazioni conformemente all'ordinanza del
 Consiglio federale sul calcolo dei costi e la registrazione delle prestazioni da
 parte degli ospedali e delle case di cura nell'assicurazione malattie (OCPre) e
@@ -166,6 +159,9 @@ L'anno d'esercizio deve corrispondere all'anno civile.
 Gli ospedali con un reparto di cura devono tenere una contabilità separata per
 quest'ultimo.
 
+3
+
+506.060
 3. Sussidi alle offerte per la cura e l'assistenza stazionarie a
 pazienti lungodegenti e persone anziane
 Art. 10
@@ -196,10 +192,6 @@ la media aritmetica ponderata dei costi medi delle case per anziani e di cura e 
 unità di cura economiche. *
 4
 I costi riconosciuti e la partecipazione ai costi degli ospiti sono stabiliti nell'appendice 1 all'ordinanza. *
-
-4
-
-506.060
 Art. 11a *
 
 Sussidi alle prestazioni
@@ -211,6 +203,10 @@ a) * entro il 30 aprile dell'anno seguente, il conto annuale sottoposto a una re
 investimenti, il rapporto completo dell'ufficio di revisione, il calcolo dei costi,
 il risultato dei rilevamenti della qualità prescritti dal Governo, nonché i dati e i
 documenti necessari per il calcolo dei sussidi e per la verifica dell'autorizza zione d'esercizio;
+
+4
+
+506.060
 b) * entro dieci giorni dopo la fine di un trimestre, il numero di giorni di cura for niti per prestazioni di cura e per prestazioni di cure acute e transitorie, suddivisi per bisogno di cure, nonché l'organico quadro attuale.
 c) * …
 Art. 11b *
@@ -224,7 +220,8 @@ trimestre.
 La determinazione definitiva dei sussidi alle prestazioni da parte dell'Ufficio
 dell'igiene pubblica avviene dopo l'esame dei dati determinanti.
 3
-Se i giorni di cura notificati superano il massimo possibile di giorni di cura conformemente al numero di posti letto attribuiti secondo l'elenco delle case di cura, i giorni di cura non aventi diritto a sussidi vengono dedotti proporzionalmente da tutti i livelli di cura. *
+Se i giorni di cura notificati superano il massimo possibile di giorni di cura conformemente al numero di posti letto attribuiti secondo l'elenco delle case di cura, i giorni di cura non aventi diritto a sussidi vengono dedotti iniziando dal livello di cura
+più basso. *
 4
 L'articolo 2 fa stato per analogia. *
 Art. 11c *
@@ -243,10 +240,6 @@ Il calcolo dei costi va allestito conformemente al manuale dell'Associazione deg
 istituti sociali e di cura svizzeri e alle direttive dell'Ufficio dell'igiene pubblica.
 5
 L'anno d'esercizio deve corrispondere all'anno civile.
-
-5
-
-506.060
 Art. 11d *
 4. Riduzione dei sussidi
 1
@@ -259,6 +252,10 @@ Si può rinunciare a una riduzione conformemente all'articolo 21g lettera f dell
 3
 Il regolamento del fondo di formazione e l'ammontare dei contributi di formazione
 da versare vanno sottoposti al Governo per approvazione.
+
+5
+
+506.060
 Art. 11e *
 Comuni
 1
@@ -291,9 +288,47 @@ Art. 16 *
 
 …
 
+4a. Strutture con appartamenti protetti *
+Art. 16a *
+
+Presupposti per il riconoscimento di strutture con appartamenti protetti
+1
+Le costruzioni soddisfano le norme specifiche riconosciute per costruzioni senza
+ostacoli se:
+a)
+soddisfano la norma SIA 500 "Costruzioni senza ostacoli";
+b)
+soddisfano quanto previsto dal promemoria dell'Ufficio dell'igiene pubblica
+"Requisiti edilizi posti a strutture con appartamenti protetti".
+2
+L'assistenza di base conformemente all'articolo 29c capoverso 2 lettera c della legge comprende almeno le seguenti prestazioni:
+a)
+nei giorni feriali la persona incaricata dell'assistenza deve essere presente nella
+struttura per almeno un'ora;
+b)
+nei giorni feriali la persona incaricata dell'assistenza deve essere reperibile telefonicamente per almeno cinque ore.
+
 6
 
 506.060
+Art. 16b *
+Documentazione da inoltrare
+1
+Alla domanda di riconoscimento deve essere allegata la seguente documentazione:
+a)
+una conferma del servizio specializzato "Costruzioni senza ostacoli" di Pro Infirmis Grigioni secondo cui le costruzioni soddisfano le direttive previste dalla
+norma SIA 500 "Costruzioni senza ostacoli" nonché il promemoria "Requisiti
+edilizi posti a strutture con appartamenti protetti" dell'Ufficio dell'igiene pubblica;
+b)
+un piano d'esercizio che si esprima in generale in merito all'offerta e in particolare in merito all'organizzazione e alle prestazioni dell'assistenza di base
+nonché all'ulteriore offerta di servizi.
+2
+Invece della conferma di cui all'articolo 16b capoverso 1 lettera a, le strutture già
+esistenti prima del 1° gennaio 2017 devono presentare insieme alla domanda di riconoscimento un rapporto del servizio specializzato "Costruzioni senza ostacoli" di
+Pro Infirmis Grigioni relativo al rispetto della norma SIA 500 "Costruzioni senza
+ostacoli" e delle direttive stabilite dal promemoria dell'Ufficio dell'igiene pubblica
+"Requisiti edilizi posti a strutture con appartamenti protetti".
+
 5. Sussidi ai servizi di cura e assistenza a domicilio e agli
 infermieri diplomati riconosciuti *
 Art. 17 *
@@ -318,12 +353,13 @@ g) * dimostrano di aver seguito una formazione per la verifica del bisogno;
 h) * …
 i) * …
 2
-Il riconoscimento va limitato a un massimo di quattro anni. *
+…*
 3
-Gli infermieri diplomati indipendenti devono inoltrare entro il 30 aprile dell'anno
-seguente un rapporto secondo il programma per la qualità del libero esercizio delle
-cure infermieristiche in Svizzera dell'Associazione svizzera infermiere e infermieri.
-Se il rapporto non viene inoltrato, il riconoscimento decade. *
+…*
+
+7
+
+506.060
 Art. 18
 Diritto a prestazioni
 1
@@ -347,11 +383,7 @@ Art. 19 *
 Prestazioni aventi diritto a sussidi
 1
 Hanno diritto a sussidi le prestazioni di cura e le prestazioni di cure acute e transitorie per persone domiciliate nel Cantone per le quali l'assicurazione malattie obbligatoria versa contributi.
-7
-
-506.060
 2
-
 Sono prestazioni di economia domestica e di assistenza aventi diritto a sussidi le
 seguenti prestazioni per persone domiciliate nel Cantone:
 a)
@@ -382,7 +414,12 @@ Il capointervento può estendere l'entità delle prestazioni aventi diritto a su
 a)
 ad al massimo 48 ore la settimana per sgravare i congiunti che dispensano
 cure;
+
+8
+
+506.060
 b)
+
 ad al massimo 168 ore la settimana per persone la cui entrata in un'istituzione
 stazionaria non è possibile, nonché in caso di malati gravi e di persone in fin
 di vita;
@@ -402,10 +439,6 @@ giorni dopo il primo intervento. *
 …*
 3
 In caso di cambiamenti rilevanti, le prestazioni da fornire vanno adeguate al biso gno. La verifica del bisogno va riesaminata sul posto almeno una volta all'anno. *
-
-8
-
-506.060
 Art. 22 *
 
 Determinazione dei costi riconosciuti
@@ -426,11 +459,18 @@ degli utenti conformemente all'articolo 31b capoverso 1 e 2 della legge è deter
 I costi riconosciuti e la partecipazione ai costi massima degli utenti sono fissati
 nell'appendice 2 all'ordinanza. *
 Art. 22a *
-
-2. Servizi senza mandato di prestazioni comunale e infermieri diplomati
+2. Servizi senza mandato di prestazioni comunale *
 1
-I costi riconosciuti dei servizi senza mandato di prestazioni comunale e degli infermieri diplomati riconosciuti ammontano all'85 per cento dei costi riconosciuti dei
-servizi con mandato di prestazioni comunale.
+I costi riconosciuti dei servizi senza mandato di prestazioni comunale ammontano
+all'85 per cento dei costi riconosciuti dei servizi con mandato di prestazioni comunale. *
+Art. 22b *
+3. Infermieri diplomati
+1
+I costi riconosciuti degli infermieri diplomati riconosciuti ammontano al 90 per
+cento dei costi riconosciuti dei servizi con mandato di prestazioni comunale.
+9
+
+506.060
 Art. 23
 
 Sussidi alle prestazioni
@@ -454,9 +494,6 @@ La determinazione definitiva dei sussidi alle prestazioni da parte dell'Ufficio
 dell'igiene pubblica avviene dopo l'esame dei dati determinanti. *
 3
 L'articolo 2 fa stato per analogia.
-9
-
-506.060
 Art. 25
 3. Rendiconto
 1
@@ -478,7 +515,12 @@ Art. 25a *
 1
 Si procede a una riduzione conformemente all'articolo 31f lettera a della legge, se
 non sono soddisfatti i requisiti posti al personale conformemente all'articolo 22 lettera c dell'ordinanza relativa alla legge sull'igiene pubblica. *
+
+10
+
+506.060
 2
+
 Si può rinunciare a una riduzione conformemente all'articolo 31f lettera g della legge, se per posti di formazione e di pratica mancanti vengono versati contributi di for mazione nel fondo di formazione dell'Associazione Spitex Grigioni.
 3
 Il regolamento del fondo di formazione e l'ammontare dei contributi di formazione
@@ -497,10 +539,6 @@ non hanno ancora raggiunto l'età AVS.
 2
 Su richiesta motivata, l'Ufficio dell'igiene pubblica può nel singolo caso esonerare i
 servizi dall'obbligo di assunzione. *
-
-10
-
-506.060
 Art. 27 *
 Comuni
 1
@@ -529,6 +567,9 @@ Art. 31a *
 
 …
 
+11
+
+506.060
 7. Sussidi al servizio di salvataggio *
 Art. 31b *
 Medici liberi professionisti
@@ -541,9 +582,11 @@ medici aventi diritto a indennizzo.
 Art. 31c *
 Posto centrale di coordinamento
 1
-Per tutti gli interventi primari e secondari disposti dalla Centrale per chiamate
-d'emergenza sanitaria 144 di tutti i livelli d'urgenza (urgenza 1–3) va fatturata una
-forfetaria di 27 franchi.
+Per tutti gli interventi disposti dalla Centrale per chiamate d'emergenza sanitaria 144 vanno fatturate le forfetarie seguenti: *
+a) * interventi primari dei livelli d'urgenza 1 e 2
+fr. 50.–
+b) * tutti gli altri interventi
+fr. 30.–
 2
 In caso di interventi primari e di trasporti secondari senza indicazione medica,
 l'ospedale competente per il servizio ambulanza o per la base delle ambulanze deve
@@ -553,16 +596,9 @@ In caso di interventi secondari con indicazione medica, l'ospedale che deve assu
 4
 Gli ospedali devono versare le corrispondenti entrate alla Centrale per chiamate
 d'emergenza sanitaria 144 entro la fine di gennaio dell'anno seguente.
-
-11
-
-506.060
 5
-
 I capoversi da 1 a 4 fanno stato per analogia per le regioni ospedaliere per le quali
-il Governo, in virtù dell'articolo 38 capoverso 2 della legge sulla cura degli ammalati, ha approvato l'adesione a un posto di coordinamento extracantonale. L'organizzazione incaricata del servizio di soccorso e trasporto sanitario su strada nella regione
-deve versare all'Ufficio dell'igiene pubblica le corrispondenti entrate entro la fine di
-gennaio dell'anno seguente.
+il Governo, in virtù dell'articolo 38 capoverso 2 della legge sulla cura degli ammalati, ha approvato l'adesione a un posto di coordinamento extracantonale. *
 
 8. Posti di formazione per scuole in campo sanitario e sociale *
 Art. 31d *
@@ -576,6 +612,9 @@ scuola, la rimunerazione viene trattenuta dal sussidio alle prestazioni del quar
 3
 L'ammontare della rimunerazione viene fissato nell'appendice 3 all'ordinanza.
 
+12
+
+506.060
 9. Disposizioni finali *
 Art. 32 *
 
@@ -607,37 +646,32 @@ Art. 35b *
 
 …
 
-1)
-
-12
-
-CSC 506.000
-
-506.060
 Art. 36
 Entrata in vigore, abrogazione del diritto previgente
 1
 La presente ordinanza entra in vigore contemporaneamente alla revisione parziale
-della legge sulla cura degli ammalati del 13 giugno 2007 1).
+della legge sulla cura degli ammalati del 13 giugno 2007 2).
 2
 A tale data sono abrogati:
 a)
-ordinanza della legge sulla cura degli ammalati del 14 dicembre 20042);
+ordinanza della legge sulla cura degli ammalati del 14 dicembre 20043);
 b)
-regolamento tariffario per le organizzazioni per la cura e l'assistenza a domici lio del 26 settembre 19943);
+regolamento tariffario per le organizzazioni per la cura e l'assistenza a domici lio del 26 settembre 19944);
 c)
 regolamento per lo scambio del personale addetto alla cura e all'assistenza e
-per l'intervento delle organizzazioni interregionali del 7 luglio 19984);
+per l'intervento delle organizzazioni interregionali del 7 luglio 19985);
 d)
 regolamento per lo sgravio e l'assunzione di congiunti che dispensano cure del
-7 luglio 19985).
+7 luglio 19986).
 
 1)
 2)
 3)
 4)
 5)
+6)
 
+CSC 506.000
 1° gennaio 2008
 AGS 2004, FUC 2004_4396, CSC 506.060
 AGS 1994, 3109 e modifiche secondo indice AGS; CSC 506.095
@@ -970,6 +1004,10 @@ Decisione
 01.12.2015
 01.12.2015
 01.12.2015
+13.06.2016
+13.06.2016
+13.06.2016
+05.12.2016
 
 Entrata in vigore
 01.01.2012
@@ -1034,6 +1072,10 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Elemento
 Art. 34
@@ -1098,6 +1140,10 @@ Art. 11c cpv. 2
 Art. 11c cpv. 3
 Allegato 1
 Allegato 2
+Titolo 4a.
+Art. 16a
+Art. 16b
+Art. 3
 
 Cambiamento
 abrogazione
@@ -1162,6 +1208,10 @@ modifica
 abrogazione
 contenuto modificato
 contenuto modificato
+introduzione
+introduzione
+introduzione
+abrogazione
 
 Rimando AGS
 2015-021
@@ -1174,8 +1224,85 @@ Rimando AGS
 2015-042
 2015-042
 2015-042
+2016-012
+2016-012
+2016-012
+2016-028
 
 15
+
+506.060
+Decisione
+05.12.2016
+05.12.2016
+05.12.2016
+05.12.2016
+05.12.2016
+05.12.2016
+05.12.2016
+05.12.2016
+05.12.2016
+05.12.2016
+05.12.2016
+05.12.2016
+
+16
+
+Entrata in vigore
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+Elemento
+Art. 11b cpv. 3
+Art. 17 cpv. 2
+Art. 17 cpv. 3
+Art. 22a
+Art. 22a cpv. 1
+Art. 22b
+Art. 31c cpv. 1
+Art. 31c cpv. 1, a)
+Art. 31c cpv. 1, b)
+Art. 31c cpv. 5
+Allegato 1
+Allegato 2
+
+Cambiamento
+modifica
+abrogazione
+abrogazione
+modifica titolo
+modifica
+introduzione
+modifica
+introduzione
+introduzione
+modifica
+contenuto modificato
+contenuto modificato
+
+Rimando AGS
+2016-028
+2016-028
+2016-028
+2016-028
+2016-028
+2016-028
+2016-028
+2016-028
+2016-028
+2016-028
+2016-028
+2016-028
 
 506.060
 
@@ -1187,6 +1314,7 @@ Art. 1 cpv. 2
 Art. 1 cpv. 3
 Art. 2
 Art. 2a
+Art. 3
 Art. 3
 Art. 4
 Art. 4 cpv. 1
@@ -1221,6 +1349,7 @@ Art. 11a cpv. 1, b)
 Art. 11a cpv. 1, c)
 Art. 11b
 Art. 11b cpv. 3
+Art. 11b cpv. 3
 Art. 11b cpv. 4
 Art. 11c
 Art. 11c cpv. 2
@@ -1233,17 +1362,13 @@ Art. 13
 Art. 14
 Art. 15
 Art. 16
+Titolo 4a.
+Art. 16a
+Art. 16b
 Titolo 5.
 Art. 17
 Art. 17 cpv. 1, f)
 Art. 17 cpv. 1, g)
-Art. 17 cpv. 1, h)
-Art. 17 cpv. 1, i)
-Art. 17 cpv. 2
-Art. 17 cpv. 3
-Art. 18 cpv. 1
-
-16
 
 Decisione
 11.12.2007
@@ -1253,6 +1378,7 @@ Decisione
 01.11.2011
 01.11.2011
 18.12.2012
+05.12.2016
 01.11.2011
 13.05.2014
 01.11.2011
@@ -1286,6 +1412,7 @@ Decisione
 17.12.2013
 21.12.2010
 18.11.2014
+05.12.2016
 18.11.2014
 21.12.2010
 01.12.2015
@@ -1298,15 +1425,13 @@ Decisione
 01.11.2011
 01.11.2011
 01.11.2011
+13.06.2016
+13.06.2016
+13.06.2016
 21.12.2010
 21.12.2010
 18.12.2012
 17.12.2013
-18.12.2012
-17.12.2013
-17.12.2013
-17.12.2013
-18.12.2012
 
 Entrata in vigore
 01.01.2008
@@ -1316,6 +1441,7 @@ Entrata in vigore
 01.01.2012
 01.01.2012
 01.01.2013
+01.01.2017
 01.01.2012
 01.06.2014
 01.01.2012
@@ -1349,6 +1475,7 @@ Entrata in vigore
 01.01.2014
 01.01.2011
 01.01.2015
+01.01.2017
 01.01.2015
 01.01.2011
 01.01.2016
@@ -1361,15 +1488,13 @@ Entrata in vigore
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2011
 01.01.2011
 01.01.2013
 01.01.2014
-01.01.2013
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2013
 
 Cambiamento
 prima versione
@@ -1379,18 +1504,19 @@ abrogazione
 revisione totale
 abrogazione
 revisione totale
-modifica titolo
-modifica
-abrogazione
-abrogazione
-abrogazione
-abrogazione
-abrogazione
-revisione totale
-abrogazione
 abrogazione
 modifica titolo
 modifica
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+revisione totale
+abrogazione
+abrogazione
+modifica titolo
+modifica
 modifica
 introduzione
 introduzione
@@ -1412,6 +1538,7 @@ modifica
 abrogazione
 introduzione
 modifica
+modifica
 introduzione
 introduzione
 modifica
@@ -1424,23 +1551,35 @@ abrogazione
 abrogazione
 abrogazione
 abrogazione
+introduzione
+introduzione
+introduzione
 modifica
 revisione totale
 abrogazione
-modifica
-abrogazione
-abrogazione
-introduzione
-introduzione
 modifica
 
 Rimando AGS
+2016-028
+2016-028
 2015-042
 2015-042
+2016-012
+2016-012
+2016-012
 -
+
+17
 
 506.060
 Elemento
+Art. 17 cpv. 1, h)
+Art. 17 cpv. 1, i)
+Art. 17 cpv. 2
+Art. 17 cpv. 2
+Art. 17 cpv. 3
+Art. 17 cpv. 3
+Art. 18 cpv. 1
 Art. 18 cpv. 2
 Art. 18 cpv. 2, b)
 Art. 18 cpv. 2, c)
@@ -1458,6 +1597,9 @@ Art. 22 cpv. 2
 Art. 22 cpv. 3
 Art. 22 cpv. 4
 Art. 22a
+Art. 22a
+Art. 22a cpv. 1
+Art. 22b
 Art. 23 cpv. 1
 Art. 23 cpv. 1, a)
 Art. 23 cpv. 1, a)
@@ -1490,9 +1632,240 @@ Titolo 7.
 Art. 31b
 Art. 31c
 Art. 31c
+Art. 31c cpv. 1
+Art. 31c cpv. 1, a)
+Art. 31c cpv. 1, b)
+Art. 31c cpv. 5
 Titolo 8.
 Art. 31d
 Titolo 9.
+
+18
+
+Decisione
+18.12.2012
+17.12.2013
+17.12.2013
+05.12.2016
+17.12.2013
+05.12.2016
+18.12.2012
+21.12.2010
+18.12.2012
+18.12.2012
+21.12.2010
+21.12.2010
+21.12.2010
+18.12.2012
+18.12.2012
+18.12.2012
+21.12.2010
+17.12.2013
+18.11.2014
+18.12.2012
+21.12.2010
+18.12.2012
+18.12.2012
+21.12.2010
+05.12.2016
+05.12.2016
+05.12.2016
+21.12.2010
+17.12.2013
+18.11.2014
+17.12.2013
+18.11.2014
+17.12.2013
+18.11.2014
+21.12.2010
+21.12.2010
+21.12.2010
+21.12.2010
+21.12.2010
+21.12.2010
+21.12.2010
+17.12.2013
+13.05.2014
+13.05.2014
+18.12.2012
+21.12.2010
+01.11.2011
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+21.12.2010
+30.06.2015
+21.12.2010
+30.06.2015
+01.11.2011
+01.11.2011
+18.12.2012
+18.11.2014
+05.12.2016
+05.12.2016
+05.12.2016
+05.12.2016
+18.12.2012
+18.11.2014
+18.12.2012
+
+Entrata in vigore
+01.01.2013
+01.01.2014
+01.01.2014
+01.01.2017
+01.01.2014
+01.01.2017
+01.01.2013
+01.01.2011
+01.01.2013
+01.01.2013
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2011
+01.01.2014
+01.01.2015
+01.01.2013
+01.01.2011
+01.01.2013
+01.01.2013
+01.01.2011
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2011
+01.01.2014
+01.01.2015
+01.01.2014
+01.01.2015
+01.01.2014
+01.01.2015
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2014
+01.06.2014
+01.06.2014
+01.01.2013
+01.01.2011
+01.01.2012
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2011
+01.01.2016
+01.01.2011
+01.01.2016
+01.01.2012
+01.01.2012
+01.01.2013
+01.01.2015
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2013
+01.01.2015
+01.01.2013
+
+Cambiamento
+abrogazione
+abrogazione
+introduzione
+abrogazione
+introduzione
+abrogazione
+modifica
+modifica
+modifica
+introduzione
+revisione totale
+modifica
+introduzione
+modifica
+abrogazione
+modifica
+revisione totale
+modifica
+modifica
+modifica
+abrogazione
+modifica
+introduzione
+introduzione
+modifica titolo
+modifica
+introduzione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+abrogazione
+modifica
+modifica
+modifica
+modifica
+modifica
+introduzione
+introduzione
+modifica
+modifica
+modifica
+introduzione
+revisione totale
+modifica
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+revisione totale
+abrogazione
+introduzione
+abrogazione
+introduzione
+introduzione
+introduzione
+revisione totale
+modifica
+introduzione
+introduzione
+modifica
+introduzione
+introduzione
+introduzione
+
+Rimando AGS
+2016-028
+2016-028
+2016-028
+2016-028
+2016-028
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2016-028
+2016-028
+2016-028
+2016-028
+-
+
+506.060
+Elemento
 Art. 32
 Art. 33
 Art. 34
@@ -1502,61 +1875,11 @@ Art. 35a
 Art. 35b
 Art. 35b
 Allegato 1
+Allegato 1
+Allegato 2
 Allegato 2
 
 Decisione
-21.12.2010
-18.12.2012
-18.12.2012
-21.12.2010
-21.12.2010
-21.12.2010
-18.12.2012
-18.12.2012
-18.12.2012
-21.12.2010
-17.12.2013
-18.11.2014
-18.12.2012
-21.12.2010
-18.12.2012
-18.12.2012
-21.12.2010
-21.12.2010
-17.12.2013
-18.11.2014
-17.12.2013
-18.11.2014
-17.12.2013
-18.11.2014
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-17.12.2013
-13.05.2014
-13.05.2014
-18.12.2012
-21.12.2010
-01.11.2011
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-21.12.2010
-30.06.2015
-21.12.2010
-30.06.2015
-01.11.2011
-01.11.2011
-18.12.2012
-18.11.2014
-18.12.2012
-18.11.2014
-18.12.2012
 01.11.2011
 01.11.2011
 01.11.2011
@@ -1566,61 +1889,11 @@ Decisione
 17.12.2013
 18.11.2014
 01.12.2015
+05.12.2016
 01.12.2015
+05.12.2016
 
 Entrata in vigore
-01.01.2011
-01.01.2013
-01.01.2013
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2011
-01.01.2014
-01.01.2015
-01.01.2013
-01.01.2011
-01.01.2013
-01.01.2013
-01.01.2011
-01.01.2011
-01.01.2014
-01.01.2015
-01.01.2014
-01.01.2015
-01.01.2014
-01.01.2015
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2014
-01.06.2014
-01.06.2014
-01.01.2013
-01.01.2011
-01.01.2012
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2011
-01.01.2016
-01.01.2011
-01.01.2016
-01.01.2012
-01.01.2012
-01.01.2013
-01.01.2015
-01.01.2013
-01.01.2015
-01.01.2013
 01.01.2012
 01.01.2012
 01.01.2012
@@ -1630,61 +1903,11 @@ Entrata in vigore
 01.01.2014
 01.01.2015
 01.01.2016
+01.01.2017
 01.01.2016
+01.01.2017
 
 Cambiamento
-modifica
-modifica
-introduzione
-revisione totale
-modifica
-introduzione
-modifica
-abrogazione
-modifica
-revisione totale
-modifica
-modifica
-modifica
-abrogazione
-modifica
-introduzione
-introduzione
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-abrogazione
-modifica
-modifica
-modifica
-modifica
-modifica
-introduzione
-introduzione
-modifica
-modifica
-modifica
-introduzione
-revisione totale
-modifica
-abrogazione
-abrogazione
-abrogazione
-abrogazione
-revisione totale
-abrogazione
-introduzione
-abrogazione
-introduzione
-introduzione
-introduzione
-revisione totale
-introduzione
-introduzione
-introduzione
 revisione totale
 abrogazione
 abrogazione
@@ -1693,26 +1916,24 @@ introduzione
 abrogazione
 revisione totale
 abrogazione
+contenuto modificato
+contenuto modificato
 contenuto modificato
 contenuto modificato
 
 Rimando AGS
-2015-021
-2015-021
-2015-021
-2015-021
-2015-021
-2015-021
 2015-042
+2016-028
 2015-042
+2016-028
 
-17
+19
 
 506.060-A1
 
 Appendice 1: Case per anziani e di cura e unità di cura
 (art. 11 cpv. 4)
-(Stato 1° gennaio 2016)
+(Stato 1° gennaio 2017)
 
 0
 1
@@ -1740,7 +1961,7 @@ Assistenza
 
 Riparazione / rinnovo
 
-Soggiorno
+Pensione
 
 Bisogno di cure in minuti
 
@@ -1749,111 +1970,111 @@ Livello di cura
 1. Costi riconosciuti delle case per anziani e di cura e delle unità
 di cura
 
-min./giorno di
+min./giorno
 fr./giorno fr./giorno fr./giorno fr./giorno fr./giorno
-cura
+di cura
 0.–
-162.–
+161.–
 nessuno
-100.–
+98.–
 25.–
-37.–
-37.–
-11.20
-173.20
+38.–
+11.50
+172.50
 0 - 20
-100.–
+98.–
 25.–
-37.–
-33.60
-195.60
+38.–
+34.50
+195.50
 21 - 40
-100.–
+98.–
 25.–
-37.–
-56.–
-218.–
+38.–
+57.50
+218.50
 41 - 60
-100.–
+98.–
 25.–
-37.–
-78.40
-240.40
+38.–
+80.50
+241.50
 61 - 80
-100.–
+98.–
 25.–
-37.–
-100.80
-262.80
+38.–
+103.50
+264.50
 81 - 100
-100.–
+98.–
 25.–
-37.–
-123.20
-285.20
+38.–
+126.50
+287.50
 101 - 120
-100.–
+98.–
 25.–
-37.–
-145.60
-307.60
+38.–
+149.50
+310.50
 121 - 140
-100.–
+98.–
 25.–
-37.–
-168.–
-330.–
+38.–
+172.50
+333.50
 141 - 160
-100.–
+98.–
 25.–
-37.–
-190.40
-352.40
+38.–
+195.50
+356.50
 161 - 180
-100.–
+98.–
 25.–
-37.–
-212.80
-374.80
+38.–
+218.50
+379.50
 181 - 200
-100.–
+98.–
 25.–
-37.–
-235.20
-397.20
+38.–
+241.50
+402.50
 201 - 220
-100.–
+98.–
 25.–
-37.–
-257.60
-419.60
+38.–
+264.50
+425.50
 221 - 240
-100.–
+98.–
 25.–
-37.–
-302.40
-464.40
+38.–
+310.50
+471.50
 241 - 300
-100.–
+98.–
 25.–
-37.–
-369.60
-531.60
+38.–
+379.50
+540.50
 301 - 360
-100.–
+98.–
 25.–
-37.–
-436.80
-598.80
+38.–
+448.50
+609.50
 361 - 420
-100.–
+98.–
 25.–
-37.–
-504.–
-666.–
+38.–
+517.50
+678.50
 > 420
-100.–
+98.–
 25.–
+38.–
 1
 
 506.060-A1
@@ -1876,25 +2097,6 @@ nessuno
 15
 16
 
-min./giorno
-nessuno
-0 - 20
-21 - 40
-41 - 60
-61 - 80
-81 - 100
-101 - 120
-121 - 140
-141 - 160
-161 - 180
-181 - 200
-201 - 220
-221 - 240
-241 - 300
-301 - 360
-361 - 420
-> 420
-
 Totale
 
 Cura
@@ -1903,7 +2105,7 @@ Assistenza
 
 Riparazione / rinnovo
 
-Soggiorno
+Pensione
 
 Bisogno di cure in minuti
 
@@ -1912,94 +2114,111 @@ Livello di cura
 2. Partecipazione ai costi massima degli ospiti delle case per
 anziani e di cura e delle unità di cura
 
-fr./giorno fr./giorno fr./giorno fr./giorno
+min./giorno
+fr./giorno fr./giorno fr./giorno fr./giorno fr./giorno
+di cura
+161.–
+nessuno
+98.–
+25.–
+38.–
 0.–
-100.–
+163.50
+0 - 20
+98.–
 25.–
-37.–
-37.–
-2.20
-100.–
+38.–
+2.50
+177.50
+21 - 40
+98.–
 25.–
-37.–
-15.60
-100.–
+38.–
+16.50
+182.60
+41 - 60
+98.–
 25.–
-37.–
+38.–
 21.60
-100.–
+182.60
+61 - 80
+98.–
 25.–
-37.–
+38.–
 21.60
-100.–
+182.60
+81 - 100
+98.–
 25.–
-37.–
+38.–
 21.60
-100.–
+182.60
+101 - 120
+98.–
 25.–
-37.–
+38.–
 21.60
-100.–
+182.60
+121 - 140
+98.–
 25.–
-37.–
+38.–
 21.60
-100.–
+182.60
+141 - 160
+98.–
 25.–
-37.–
+38.–
 21.60
-100.–
+182.60
+161 - 180
+98.–
 25.–
-37.–
+38.–
 21.60
-100.–
+182.60
+181 - 200
+98.–
 25.–
-37.–
+38.–
 21.60
-100.–
+182.60
+201 - 220
+98.–
 25.–
-37.–
+38.–
 21.60
-100.–
+182.60
+221 - 240
+98.–
 25.–
-37.–
+38.–
 21.60
-100.–
+182.60
+241 - 300
+98.–
 25.–
-37.–
+38.–
 21.60
-100.–
+182.60
+301 - 360
+98.–
 25.–
-37.–
+38.–
 21.60
-100.–
+182.60
+361 - 420
+98.–
 25.–
-37.–
+38.–
 21.60
-100.–
+182.60
+> 420
+98.–
 25.–
-37.–
+38.–
 21.60
-100.–
-25.–
-
-fr./giorno
-162.–
-164.20
-177.60
-183.60
-183.60
-183.60
-183.60
-183.60
-183.60
-183.60
-183.60
-183.60
-183.60
-183.60
-183.60
-183.60
-183.60
 
 3. Supplementi e riduzioni sui costi riconosciuti
 Sui costi riconosciuti possono essere riscossi al massimo i seguenti supplementi:
@@ -2023,35 +2242,46 @@ Non è ammessa la riscossione di altri supplementi.
 Non rientrano tra i supplementi individuali i servizi personali quali l'allacciamento
 telefonico, le tasse per le comunicazioni telefoniche, la tassa per la televisione via
 cavo, la tassa di allacciamento a internet, le trasferte in taxi, ecc. Servizi personali
-richiesti dai beneficiari possono essere fatturati in aggiunta, secondo il dispendio.
+richiesti dai beneficiari delle prestazioni possono essere fatturati in aggiunta, secondo il dispendio.
 Sui costi riconosciuti devono essere applicate almeno le seguenti riduzioni:
 a) per camere doppie e triple: 10 franchi per giorno di cura;
 b) senza bagno privato: 10 franchi per giorno di cura;
 c) in caso di assenza possono essere fatturati a partire dal primo giorno soltanto i
-costi di pensione dedotti 15 franchi (al massimo fr. 85 per giorno di cura), nonché i costi di riparazione e rinnovo (al massimo fr. 25 per giorno di cura).
+costi di pensione dedotti 15 franchi (al massimo fr. 83.– per giorno di cura),
+nonché i costi di riparazione e rinnovo (al massimo fr. 25.– per giorno di cura).
 
-4. Strutture diurne e notturne
-Per il soggiorno in strutture diurne o notturne delle case di cura che figurano sull'elenco delle case di cura viene riconosciuto per i costi di pensione, di riparazione e di
-rinnovo e per l'assistenza il 50% dei costi conformemente alla tabella "Costi riconosciuti delle case per anziani e di cura e delle unità di cura".
-La partecipazione massima dei beneficiari delle prestazioni in caso di soggiorno in
-strutture diurne o notturne delle case di cura che figurano sull'elenco delle case di
-cura ammonta per i costi di pensione, di riparazione e di rinnovo e per l'assistenza al
-50% dei costi conformemente alla tabella "Partecipazione ai costi massima degli
-ospiti delle case per anziani e di cura e delle unità di cura".
-
+4. Strutture diurne e notturne delle case per anziani e di cura e
+delle unità di cura
+Per il soggiorno nelle strutture diurne o notturne, i costi conformemente alla tabella
+"Costi riconosciuti delle case per anziani e di cura e delle unità di cura" vengono
+riconosciuti come segue:
+a) costi di pensione 50%;
+b) costi di riparazione e di rinnovo 50%;
+c) costi per l'assistenza 100%.
+In caso di soggiorno nelle strutture diurne o notturne, i beneficiari delle prestazioni
+sono tenuti a partecipare come segue ai contributi indicati nella tabella "Partecipazione ai costi massima degli ospiti delle case per anziani e di cura e delle unità di
+cura":
+a) costi di pensione 50%;
+b) costi di riparazione e di rinnovo 50%;
 3
+
+506.060-A1
+c) costi per l'assistenza 100%.
+
+4
 
 506.060-A2
 
 Appendice 2: Servizi di cura e assistenza a domicilio
 (art. 22 cpv. 4)
-(Stato 1° gennaio 2016)
+(Stato 1° gennaio 2017)
 
 Prestazioni di cure acute e
 transitorie
 (fr. all'ora)
 
-Prestazioni di economia domestica e di assistenza
+Prestazioni di economia
+domestica e di assistenza
 (fr. all'ora)
 
 Servizio pasti
@@ -2062,24 +2292,29 @@ domicilio con mandato di
 prestazioni comunale
 Servizi di cura e assistenza a
 domicilio senza mandato di
-prestazioni comunale e infermieri diplomati riconosciuti
+prestazioni comunale
+Infermieri diplomati riconosciuti
 
 Prestazioni di cura
 (fr. all'ora)
 
 1. Costi riconosciuti dei servizi di cura e assistenza a domicilio
 
-96.40
+95.10
 
 100.–
 
-74.80
+73.50
 
-21.90
+21.30
 
-81.90
+80.80
 
 85.–
+
+85.60
+
+90.–
 
 1
 
@@ -2092,7 +2327,8 @@ Prestazioni di cure acute e
 transitorie
 (fr. all'ora)
 
-Prestazioni di economia domestica e di assistenza
+Prestazioni di economia
+domestica e di assistenza
 (fr. all'ora)
 
 Servizio pasti

@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "506.060"
 title: "Verordnung zum Gesetz über die Förderung der Krankenpflege und der Betreuung von betagten und pflegebedürftigen Personen"
 lang: "rm"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/45368/rm"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/45371/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8449"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Ordinaziun tar la lescha per promover la tgira da persunas
 malsaunas e l'assistenza da persunas attempadas e da
 persunas che basegnan tgira (ordinaziun tar la lescha per
 promover la tgira da persunas malsaunas)
-dals 11-12-2007 (versiun dals 01-01-2016)
+dals 11-12-2007 (versiun dals 01-01-2017)
 
 sa basond sin l'art. 52 da la lescha dals 2 da december 19791)
 relaschadas da la regenza ils 11 da december 2007
@@ -43,10 +43,9 @@ Art. 2a *
 …
 
 Art. 3 *
-Approvaziun da las tariffas
-1
-Per regla vegnan contracts tariffars approvads per 1 onn. Sch'il contract cuntegna
-ina clausula davart la chareschia, po el vegnir approvà per 2 onns.
+
+…
+
 1)
 
 DG 506.000
@@ -256,8 +255,8 @@ La determinaziun definitiva da las contribuziuns da prestaziun tras l'uffizi da
 sanadad vegn fatga suenter la controlla da las datas decisivas.
 3
 Sch'ils dis da tgira annunziads surpassan il maximum da dis da tgira pussaivels
-tenor ils letgs attribuids sin la glista da las chasas da tgira, vegnan ils dis da tgira
-betg subvenziunabels deducids proporziunalmain sur tut ils stgalims da tgira. *
+tenor ils letgs attribuids sin la glista da las chasas da tgira, vegnan deducids ils dis da
+tgira betg subvenziunabels, e quai cumenzond cun il stgalim da tgira il pli bass. *
 4
 L'artitgel 2 vala confurm al senn. *
 
@@ -331,6 +330,54 @@ Art. 16 *
 
 …
 
+4a. Instituziuns da l'abitar assistì *
+Art. 16a *
+Premissas per renconuscher instituziuns da l'abitar assistì
+1
+Ils edifizis correspundan a las normas spezialas renconuschidas per edifizis senza
+obstachels, sch'els:
+a)
+b)
+
+correspundan a la norma SIA 500 "Edifizis senza obstachels";
+correspundan al fegl d'infurmaziun da l'uffizi da sanadad "Pretensiuns
+architectonicas envers instituziuns da l'abitar assistì".
+2
+La tgira da basa tenor l'artitgel 29c alinea 2 litera c da la lescha cumpiglia almain
+las suandantas prestaziuns:
+a)
+la persuna d'assistenza sto esser preschenta ils lavurdis durant almain 1 ura en
+l'instituziun;
+b)
+la persuna d'assistenza sto esser cuntanschibla per telefon ils lavurdis durant
+almain 5 uras.
+Art. 16b *
+Documents che ston vegnir inoltrads
+1
+A la dumonda da renconuschientscha ston vegnir agiuntads ils suandants
+documents:
+a)
+ina conferma dal post spezialisà "Construir senza obstachels" da la Pro
+infirmis dal Grischun, tenor la quala ils edifizis adempleschan las
+prescripziuns da la norma SIA 500 "Edifizis senza obstachels" sco er il fegl
+d'infurmaziun "Pretensiuns architectonicas envers instituziuns da l'abitar
+assistì" da l'uffizi da sanadad;
+b)
+in concept da gestiun che infurmescha en general davart la purschida ed en
+spezial davart la concepziun e davart las prestaziuns da la tgira da basa sco er
+davart la purschida d'ulteriurs servetschs.
+2
+Instituziuns ch'existivan gia avant il 1. da schaner 2017 ston agiuntar a la dumonda
+da renconuschientscha, empè d'ina conferma tenor l'artitgel 16b alinea 1 litera a, in
+rapport dal post spezialisà "Construir senza obstachels" da la Pro infirmis dal
+Grischun davart l'adempliment da las prescripziuns da la norma SIA 500 "Edifizis
+senza obstachels" sco er davart las prescripziuns tenor il fegl d'infurmaziun
+"Pretensiuns architectonicas envers instituziuns da l'abitar assistì" da l'uffizi da
+sanadad.
+
+7
+
+506.060
 5. Contribuziuns als servetschs da la tgira ed assistenza a chasa
 ed a las tgirunzas ed als tgirunzs diplomads renconuschids *
 Art. 17 *
@@ -360,13 +407,9 @@ g) * cumprovan ina scolaziun per sclerir il basegn da tgira.
 h) * …
 i) * …
 2
-La renconuschientscha dastga durar maximalmain 4 onns. *
+…*
 3
-Tgirunzas e tgirunzs diplomads che pratitgeschan in'activitad da gudogn
-independenta ston inoltrar mintgamai fin ils 30 d'avrigl da l'onn suandant in rapport
-tenor il concept da qualitad per la tgira sco professiun libra en Svizra, edì da
-l'associaziun svizra da las tgirunzas e dals tgirunzs. Sche quest rapport na vegn betg
-inoltrà, scroda la renconuschientscha. *
+…*
 Art. 18
 Dretg da survegnir prestaziuns
 1
@@ -380,12 +423,7 @@ dunnas avant e/u suenter la pagliola;
 c)
 confamigliaras e confamigliars che tgiran en il senn d'ina distgargia
 temporara.
-
-7
-
-506.060
 2
-
 L'uffizi da sanadad po – sin dumonda motivada – deliberar in servetsch cun ina
 incarica da prestaziun communala da sia obligaziun da prestaziun: *
 a)
@@ -395,6 +433,10 @@ b) * en cas d'ina periclitaziun fisica e psichica cumprovada da las collavuratur
 dals collavuraturs u en cas ch'i n'è autramain betg supportabel da furnir la
 prestaziun;
 c) * sch'ils quints na vegnan repetidamain betg pajads.
+
+8
+
+506.060
 Art. 19 *
 Prestaziuns cun dretg da survegnir contribuziuns
 1
@@ -440,12 +482,7 @@ maximalmain 60 dis:
 a)
 sin maximalmain 48 uras per emna per distgargiar confamigliaras e
 confamigliars che tgiran;
-
-8
-
-506.060
 b)
-
 sin maximalmain 168 uras per emna tar persunas, per las qualas i n'è betg
 pussaivel d'entrar en ina instituziun staziunara, sco er en cas da persunas
 grevamain malsaunas u en cas da persunas muribundas;
@@ -457,6 +494,10 @@ malsauna u ha in accident.
 La dimensiun da las prestaziuns cun dretg da survegnir contribuziuns tenor
 l'alinea 1 litera b po vegnir extendida da la direcziun da l'acziun durant la tgira acuta
 e da la tgira transitorica a maximalmain 168 uras per emna. *
+
+9
+
+506.060
 Art. 21
 Scleriment dal basegn
 1
@@ -492,15 +533,19 @@ economics che han ina incarica da prestaziun communala. *
 Ils custs renconuschids ed ils custs che dastgan vegnir adossads maximalmain a las
 clientas ed als clients vegnan fixads en l'agiunta 2 da l'ordinaziun. *
 Art. 22a *
-
-2. servetschs senza ina incarica da prestaziun communala e tgirunzas
-e tgirunzs diplomads
+2. servetschs senza ina incarica da prestaziun communala *
 1
 Ils custs renconuschids dals servetschs senza ina incarica da prestaziun communala
-e da las tgirunzas e dals tgirunzs diplomads renconuschids importan 85 pertschient
-dals custs renconuschids dals servetschs cun ina incarica da prestaziun communala.
+importan 85 pertschient dals custs renconuschids dals servetschs cun ina incarica da
+prestaziun communala. *
+Art. 22b *
+3. tgirunzas e tgirunzs diplomads
+1
+Ils custs renconuschids da las tgirunzas e dals tgirunzs diplomads renconuschids
+importan 90 pertschient dals custs renconuschids dals servetschs cun ina incarica da
+prestaziun communala.
 
-9
+10
 
 506.060
 Art. 23
@@ -553,7 +598,7 @@ tgirunzas e dals tgirunzs diplomads renconuschids po l'uffizi da sanadad reducir
 pretensiuns al rendaquint u deliberar quellas e quels da l'obligaziun da manar ina
 calculaziun dals custs. *
 
-10
+11
 
 506.060
 Art. 25a *
@@ -612,7 +657,7 @@ Art. 31 *
 
 …
 
-11
+12
 
 506.060
 Art. 31a *
@@ -634,9 +679,13 @@ da survegnir ina indemnisaziun.
 Art. 31c *
 Post da coordinaziun central
 1
-Per tut las acziuns primaras e secundaras da tut ils stgalims d'urgenza (urgenza 1–
-3) che vegnan disponidas da la centrala dal clom d'agid sanitar 144 sto vegnir messa
-a quint ina pauschala da 27 francs.
+Per tut las acziuns che vegnan disponidas da la centrala dal clom d'agid sanitar 144
+ston vegnir messas a quint las suandantas pauschalas:
+*
+a) * acziuns primaras dal stgalim d'urgenza 1 e 2
+50.– francs
+b) * tut las autras acziuns
+30.– francs
 2
 En cas d'acziuns primaras ed en cas da transports secundars betg inditgads
 medicinalmain sto l'ospital ch'è responsabel per il servetsch da salvament
@@ -652,10 +701,8 @@ suandant a la centrala dal clom d'agid sanitar 144.
 5
 Per regiuns d'ospital, a las qualas la regenza ha permess – sa basond sin l'artitgel 38
 alinea 2 da la lescha per promover la tgira da persunas malsaunas – da collavurar
-cun in post da coordinaziun extrachantunal, valan ils alineas 1 fin 4 confurm al senn.
-L'organisaziun ch'è incumbensada da far ils servetschs da transport sin via en cas
-d'urgenza e d'ambulanza en la regiun sto transferir las entradas correspundentas fin
-la fin da schaner da l'onn suandant a l'uffizi da sanadad.
+cun in post da coordinaziun extrachantunal, valan ils alineas 1 fin 4 confurm al
+senn. *
 
 8. Plazzas da scolaziun per scolas dals fatgs da la sanadad e
 socials *
@@ -665,7 +712,7 @@ Cumpensaziun da la lavur prestada
 Ils manaschis che vegnan subvenziunads dal chantun ston indemnisar la lavur
 prestada da las praticantas e dals praticants en la dimensiun dal dumber da plazzas
 da praticum fixà tenor l'artitgel 22 alinea 2 da la lescha.
-12
+13
 
 506.060
 2
@@ -727,29 +774,29 @@ dals 26 da settember 19944);
 3)
 4)
 
+14
+
 DG 506.000
 1. da schaner 2008
 CUL 2004, FUC 2004_4396; DG 506.060
 CUL 1994, 3109 e midadas tenor il register da la CUL; DG 506.095
 
-13
-
 506.060
 c)
 d)
 
-4)
-5)
-
-14
+1)
+2)
 
 il reglament per il barat da persunas da tgira ed assistenza e per
-l'engaschament d'organisaziuns surregiunalas dals 7 da fanadur 19984);
+l'engaschament d'organisaziuns surregiunalas dals 7 da fanadur 19981);
 il reglament per distgargiar ed engaschar confamigliaras e confamigliars che
-tgiran dals 7 da fanadur 19985).
+tgiran dals 7 da fanadur 19982).
 
 CUL 1998, 4125; DG 506.100
 CUL 1998, 4130; DG 506.110
+
+15
 
 506.060
 
@@ -817,6 +864,8 @@ Conclus
 01-11-2011
 01-11-2011
 
+16
+
 Entrada en vigur
 01-01-2008
 01-01-2011
@@ -1009,8 +1058,6 @@ aboliziun
 Publicaziun en la CUL
 -
 
-15
-
 506.060
 Conclus
 01-11-2011
@@ -1075,8 +1122,10 @@ Conclus
 01-12-2015
 01-12-2015
 01-12-2015
-
-16
+13-06-2016
+13-06-2016
+13-06-2016
+05-12-2016
 
 Entrada en vigur
 01-01-2012
@@ -1141,6 +1190,10 @@ Entrada en vigur
 01-01-2016
 01-01-2016
 01-01-2016
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
 
 Element
 Art. 34
@@ -1205,6 +1258,10 @@ Art. 11c al. 2
 Art. 11c al. 3
 Agiunta 1
 Agiunta 2
+Titel 4a.
+Art. 16a
+Art. 16b
+Art. 3
 
 Modificaziun
 aboliziun
@@ -1269,6 +1326,10 @@ midada
 aboliziun
 midada dal cuntegn
 midada dal cuntegn
+integraziun
+integraziun
+integraziun
+aboliziun
 
 Publicaziun en la CUL
 2015-021
@@ -1281,6 +1342,85 @@ Publicaziun en la CUL
 2015-042
 2015-042
 2015-042
+2016-012
+2016-012
+2016-012
+2016-028
+
+17
+
+506.060
+Conclus
+05-12-2016
+05-12-2016
+05-12-2016
+05-12-2016
+05-12-2016
+05-12-2016
+05-12-2016
+05-12-2016
+05-12-2016
+05-12-2016
+05-12-2016
+05-12-2016
+
+18
+
+Entrada en vigur
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+
+Element
+Art. 11b al. 3
+Art. 17 al. 2
+Art. 17 al. 3
+Art. 22a
+Art. 22a al. 1
+Art. 22b
+Art. 31c al. 1
+Art. 31c al. 1, a)
+Art. 31c al. 1, b)
+Art. 31c al. 5
+Agiunta 1
+Agiunta 2
+
+Modificaziun
+midada
+aboliziun
+aboliziun
+midada dal titel
+midada
+integraziun
+midada
+integraziun
+integraziun
+midada
+midada dal cuntegn
+midada dal cuntegn
+
+Publicaziun en la CUL
+2016-028
+2016-028
+2016-028
+2016-028
+2016-028
+2016-028
+2016-028
+2016-028
+2016-028
+2016-028
+2016-028
+2016-028
 
 506.060
 
@@ -1293,6 +1433,7 @@ Art. 1 al. 3
 Art. 2
 Art. 2a
 Art. 3
+Art. 3
 Art. 4
 Art. 4 al. 1
 Art. 4 al. 3
@@ -1326,6 +1467,7 @@ Art. 11a al. 1, b)
 Art. 11a al. 1, c)
 Art. 11b
 Art. 11b al. 3
+Art. 11b al. 3
 Art. 11b al. 4
 Art. 11c
 Art. 11c al. 2
@@ -1338,15 +1480,13 @@ Art. 13
 Art. 14
 Art. 15
 Art. 16
+Titel 4a.
+Art. 16a
+Art. 16b
 Titel 5.
 Art. 17
 Art. 17 al. 1, f)
 Art. 17 al. 1, g)
-Art. 17 al. 1, h)
-Art. 17 al. 1, i)
-Art. 17 al. 2
-Art. 17 al. 3
-Art. 18 al. 1
 
 Conclus
 11-12-2007
@@ -1356,6 +1496,7 @@ Conclus
 01-11-2011
 01-11-2011
 18-12-2012
+05-12-2016
 01-11-2011
 13-05-2014
 01-11-2011
@@ -1389,6 +1530,7 @@ Conclus
 17-12-2013
 21-12-2010
 18-11-2014
+05-12-2016
 18-11-2014
 21-12-2010
 01-12-2015
@@ -1401,15 +1543,13 @@ Conclus
 01-11-2011
 01-11-2011
 01-11-2011
+13-06-2016
+13-06-2016
+13-06-2016
 21-12-2010
 21-12-2010
 18-12-2012
 17-12-2013
-18-12-2012
-17-12-2013
-17-12-2013
-17-12-2013
-18-12-2012
 
 Entrada en vigur
 01-01-2008
@@ -1419,6 +1559,7 @@ Entrada en vigur
 01-01-2012
 01-01-2012
 01-01-2013
+01-01-2017
 01-01-2012
 01-06-2014
 01-01-2012
@@ -1452,6 +1593,7 @@ Entrada en vigur
 01-01-2014
 01-01-2011
 01-01-2015
+01-01-2017
 01-01-2015
 01-01-2011
 01-01-2016
@@ -1464,15 +1606,13 @@ Entrada en vigur
 01-01-2012
 01-01-2012
 01-01-2012
+01-01-2017
+01-01-2017
+01-01-2017
 01-01-2011
 01-01-2011
 01-01-2013
 01-01-2014
-01-01-2013
-01-01-2014
-01-01-2014
-01-01-2014
-01-01-2013
 
 Modificaziun
 emprima versiun
@@ -1482,18 +1622,19 @@ aboliziun
 revisiun totala
 aboliziun
 revisiun totala
-midada dal titel
-midada
-aboliziun
-aboliziun
-aboliziun
-aboliziun
-aboliziun
-revisiun totala
-aboliziun
 aboliziun
 midada dal titel
 midada
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+revisiun totala
+aboliziun
+aboliziun
+midada dal titel
+midada
 midada
 integraziun
 integraziun
@@ -1515,6 +1656,7 @@ midada
 aboliziun
 integraziun
 midada
+midada
 integraziun
 integraziun
 midada
@@ -1527,25 +1669,35 @@ aboliziun
 aboliziun
 aboliziun
 aboliziun
+integraziun
+integraziun
+integraziun
 midada
 revisiun totala
 aboliziun
-midada
-aboliziun
-aboliziun
-integraziun
-integraziun
 midada
 
 Publicaziun en la CUL
+2016-028
+2016-028
 2015-042
 2015-042
+2016-012
+2016-012
+2016-012
 -
 
-17
+19
 
 506.060
 Element
+Art. 17 al. 1, h)
+Art. 17 al. 1, i)
+Art. 17 al. 2
+Art. 17 al. 2
+Art. 17 al. 3
+Art. 17 al. 3
+Art. 18 al. 1
 Art. 18 al. 2
 Art. 18 al. 2, b)
 Art. 18 al. 2, c)
@@ -1563,6 +1715,9 @@ Art. 22 al. 2
 Art. 22 al. 3
 Art. 22 al. 4
 Art. 22a
+Art. 22a
+Art. 22a al. 1
+Art. 22b
 Art. 23 al. 1
 Art. 23 al. 1, a)
 Art. 23 al. 1, a)
@@ -1595,9 +1750,240 @@ Titel 7.
 Art. 31b
 Art. 31c
 Art. 31c
+Art. 31c al. 1
+Art. 31c al. 1, a)
+Art. 31c al. 1, b)
+Art. 31c al. 5
 Titel 8.
 Art. 31d
 Titel 9.
+
+20
+
+Conclus
+18-12-2012
+17-12-2013
+17-12-2013
+05-12-2016
+17-12-2013
+05-12-2016
+18-12-2012
+21-12-2010
+18-12-2012
+18-12-2012
+21-12-2010
+21-12-2010
+21-12-2010
+18-12-2012
+18-12-2012
+18-12-2012
+21-12-2010
+17-12-2013
+18-11-2014
+18-12-2012
+21-12-2010
+18-12-2012
+18-12-2012
+21-12-2010
+05-12-2016
+05-12-2016
+05-12-2016
+21-12-2010
+17-12-2013
+18-11-2014
+17-12-2013
+18-11-2014
+17-12-2013
+18-11-2014
+21-12-2010
+21-12-2010
+21-12-2010
+21-12-2010
+21-12-2010
+21-12-2010
+21-12-2010
+17-12-2013
+13-05-2014
+13-05-2014
+18-12-2012
+21-12-2010
+01-11-2011
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+21-12-2010
+30-06-2015
+21-12-2010
+30-06-2015
+01-11-2011
+01-11-2011
+18-12-2012
+18-11-2014
+05-12-2016
+05-12-2016
+05-12-2016
+05-12-2016
+18-12-2012
+18-11-2014
+18-12-2012
+
+Entrada en vigur
+01-01-2013
+01-01-2014
+01-01-2014
+01-01-2017
+01-01-2014
+01-01-2017
+01-01-2013
+01-01-2011
+01-01-2013
+01-01-2013
+01-01-2011
+01-01-2011
+01-01-2011
+01-01-2013
+01-01-2013
+01-01-2013
+01-01-2011
+01-01-2014
+01-01-2015
+01-01-2013
+01-01-2011
+01-01-2013
+01-01-2013
+01-01-2011
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2011
+01-01-2014
+01-01-2015
+01-01-2014
+01-01-2015
+01-01-2014
+01-01-2015
+01-01-2011
+01-01-2011
+01-01-2011
+01-01-2011
+01-01-2011
+01-01-2011
+01-01-2011
+01-01-2014
+01-06-2014
+01-06-2014
+01-01-2013
+01-01-2011
+01-01-2012
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2011
+01-01-2016
+01-01-2011
+01-01-2016
+01-01-2012
+01-01-2012
+01-01-2013
+01-01-2015
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2013
+01-01-2015
+01-01-2013
+
+Modificaziun
+aboliziun
+aboliziun
+integraziun
+aboliziun
+integraziun
+aboliziun
+midada
+midada
+midada
+integraziun
+revisiun totala
+midada
+integraziun
+midada
+aboliziun
+midada
+revisiun totala
+midada
+midada
+midada
+aboliziun
+midada
+integraziun
+integraziun
+midada dal titel
+midada
+integraziun
+midada
+midada
+midada
+midada
+midada
+midada
+aboliziun
+midada
+midada
+midada
+midada
+midada
+integraziun
+integraziun
+midada
+midada
+midada
+integraziun
+revisiun totala
+midada
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+revisiun totala
+aboliziun
+integraziun
+aboliziun
+integraziun
+integraziun
+integraziun
+revisiun totala
+midada
+integraziun
+integraziun
+midada
+integraziun
+integraziun
+integraziun
+
+Publicaziun en la CUL
+2016-028
+2016-028
+2016-028
+2016-028
+2016-028
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2016-028
+2016-028
+2016-028
+2016-028
+-
+
+506.060
+Element
 Art. 32
 Art. 33
 Art. 34
@@ -1607,63 +1993,11 @@ Art. 35a
 Art. 35b
 Art. 35b
 Agiunta 1
+Agiunta 1
+Agiunta 2
 Agiunta 2
 
-18
-
 Conclus
-21-12-2010
-18-12-2012
-18-12-2012
-21-12-2010
-21-12-2010
-21-12-2010
-18-12-2012
-18-12-2012
-18-12-2012
-21-12-2010
-17-12-2013
-18-11-2014
-18-12-2012
-21-12-2010
-18-12-2012
-18-12-2012
-21-12-2010
-21-12-2010
-17-12-2013
-18-11-2014
-17-12-2013
-18-11-2014
-17-12-2013
-18-11-2014
-21-12-2010
-21-12-2010
-21-12-2010
-21-12-2010
-21-12-2010
-21-12-2010
-21-12-2010
-17-12-2013
-13-05-2014
-13-05-2014
-18-12-2012
-21-12-2010
-01-11-2011
-30-06-2015
-30-06-2015
-30-06-2015
-30-06-2015
-21-12-2010
-30-06-2015
-21-12-2010
-30-06-2015
-01-11-2011
-01-11-2011
-18-12-2012
-18-11-2014
-18-12-2012
-18-11-2014
-18-12-2012
 01-11-2011
 01-11-2011
 01-11-2011
@@ -1673,61 +2007,11 @@ Conclus
 17-12-2013
 18-11-2014
 01-12-2015
+05-12-2016
 01-12-2015
+05-12-2016
 
 Entrada en vigur
-01-01-2011
-01-01-2013
-01-01-2013
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2011
-01-01-2014
-01-01-2015
-01-01-2013
-01-01-2011
-01-01-2013
-01-01-2013
-01-01-2011
-01-01-2011
-01-01-2014
-01-01-2015
-01-01-2014
-01-01-2015
-01-01-2014
-01-01-2015
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2014
-01-06-2014
-01-06-2014
-01-01-2013
-01-01-2011
-01-01-2012
-01-01-2016
-01-01-2016
-01-01-2016
-01-01-2016
-01-01-2011
-01-01-2016
-01-01-2011
-01-01-2016
-01-01-2012
-01-01-2012
-01-01-2013
-01-01-2015
-01-01-2013
-01-01-2015
-01-01-2013
 01-01-2012
 01-01-2012
 01-01-2012
@@ -1737,61 +2021,11 @@ Entrada en vigur
 01-01-2014
 01-01-2015
 01-01-2016
+01-01-2017
 01-01-2016
+01-01-2017
 
 Modificaziun
-midada
-midada
-integraziun
-revisiun totala
-midada
-integraziun
-midada
-aboliziun
-midada
-revisiun totala
-midada
-midada
-midada
-aboliziun
-midada
-integraziun
-integraziun
-midada
-midada
-midada
-midada
-midada
-midada
-aboliziun
-midada
-midada
-midada
-midada
-midada
-integraziun
-integraziun
-midada
-midada
-midada
-integraziun
-revisiun totala
-midada
-aboliziun
-aboliziun
-aboliziun
-aboliziun
-revisiun totala
-aboliziun
-integraziun
-aboliziun
-integraziun
-integraziun
-integraziun
-revisiun totala
-integraziun
-integraziun
-integraziun
 revisiun totala
 aboliziun
 aboliziun
@@ -1800,24 +2034,24 @@ integraziun
 aboliziun
 revisiun totala
 aboliziun
+midada dal cuntegn
+midada dal cuntegn
 midada dal cuntegn
 midada dal cuntegn
 
 Publicaziun en la CUL
-2015-021
-2015-021
-2015-021
-2015-021
-2015-021
-2015-021
 2015-042
+2016-028
 2015-042
+2016-028
+
+21
 
 506.060-A1
 
 Agiunta 1: Chasas da persunas attempadas e da tgira e
 gruppas da tgira (art. 11 al. 4)
-(versiun dals 01-01-2016)
+(versiun dal 01-01-2017)
 
 Reparaziun / renovaziun
 
@@ -1850,21 +2084,21 @@ Basegn da tgira en minutas
 min./di da
 tgira
 naginas
-0 – 20
-21 – 40
-41 – 60
-61 – 80
-81 – 100
-101 – 120
-121 – 140
-141 – 160
-161 – 180
-181 – 200
-201 – 220
-221 – 240
-241 – 300
-301 – 360
-361 – 420
+0 - 20
+21 - 40
+41 - 60
+61 - 80
+81 - 100
+101 - 120
+121 - 140
+141 - 160
+161 - 180
+181 - 200
+201 - 220
+221 - 240
+241 - 300
+301 - 360
+361 - 420
 > 420
 
 Pensiun
@@ -1884,23 +2118,23 @@ fr./di
 
 fr./di
 
-100.–
-100.–
-100.–
-100.–
-100.–
-100.–
-100.–
-100.–
-100.–
-100.–
-100.–
-100.–
-100.–
-100.–
-100.–
-100.–
-100.–
+98.–
+98.–
+98.–
+98.–
+98.–
+98.–
+98.–
+98.–
+98.–
+98.–
+98.–
+98.–
+98.–
+98.–
+98.–
+98.–
+98.–
 
 25.–
 25.–
@@ -1920,68 +2154,64 @@ fr./di
 25.–
 25.–
 
-37.–
-37.–
-37.–
-37.–
-37.–
-37.–
-37.–
-37.–
-37.–
-37.–
-37.–
-37.–
-37.–
-37.–
-37.–
-37.–
-37.–
+38.–
+38.–
+38.–
+38.–
+38.–
+38.–
+38.–
+38.–
+38.–
+38.–
+38.–
+38.–
+38.–
+38.–
+38.–
+38.–
+38.–
 
 0.–
-11.20
-33.60
-56.–
-78.40
-100.80
-123.20
-145.60
-168.–
-190.40
-212.80
-235.20
-257.60
-302.40
-369.60
-436.80
-504.–
+11.50
+34.50
+57.50
+80.50
+103.50
+126.50
+149.50
+172.50
+195.50
+218.50
+241.50
+264.50
+310.50
+379.50
+448.50
+517.50
 
-162.–
-173.20
-195.60
-218.–
-240.40
-262.80
-285.20
-307.60
-330.–
-352.40
-374.80
-397.20
-419.60
-464.40
-531.60
-598.80
-666.–
+161.–
+172.50
+195.50
+218.50
+241.50
+264.50
+287.50
+310.50
+333.50
+356.50
+379.50
+402.50
+425.50
+471.50
+540.50
+609.50
+678.50
 1
 
 506.060-A1
 
-Stgalim dal basegn da tgira
-
-Basegn da tgira en minutas
-
-Pensiun
+2
 
 Reparaziun / renovaziun
 
@@ -1991,9 +2221,7 @@ Tgira
 
 Total
 
-2. Custs che dastgan vegnir adossads maximalmain a las
-abitantas ed als abitants da las chasa da persunas attempadas e
-da tgira sco er da las gruppas da tgira
+Basegn da tgira en minutas
 
 0
 1
@@ -2013,45 +2241,62 @@ da tgira sco er da las gruppas da tgira
 15
 16
 
-min./di
+min./di da
+tgira
 naginas
-0 – 20
-21 – 40
-41 – 60
-61 – 80
-81 – 100
-101 –
-121 –
-141 –
-161 –
-181 –
-201 –
-221 –
-241 –
-301 –
-361 –
+0 - 20
+21 - 40
+41 - 60
+61 - 80
+81 - 100
+101 - 120
+121 - 140
+141 - 160
+161 - 180
+181 - 200
+201 - 220
+221 - 240
+241 - 300
+301 - 360
+361 - 420
 > 420
 
-fr./di
-100.–
-100.–
-100.–
-100.–
-100.–
-100.–
-100.–
-100.–
-100.–
-100.–
-100.–
-100.–
-100.–
-100.–
-100.–
-100.–
-100.–
+Pensiun
+
+Stgalim dal basegn da tgira
+
+2. Custs che dastgan vegnir adossads maximalmain a las
+abitantas ed als abitants da las chasa da persunas attempadas e
+da tgira sco er da las gruppas da tgira
 
 fr./di
+
+fr./di
+
+fr./di
+
+fr./di
+
+fr./di
+
+98.–
+98.–
+98.–
+98.–
+98.–
+98.–
+98.–
+98.–
+98.–
+98.–
+98.–
+98.–
+98.–
+98.–
+98.–
+98.–
+98.–
+
 25.–
 25.–
 25.–
@@ -2070,29 +2315,27 @@ fr./di
 25.–
 25.–
 
-fr./di
-37.–
-37.–
-37.–
-37.–
-37.–
-37.–
-37.–
-37.–
-37.–
-37.–
-37.–
-37.–
-37.–
-37.–
-37.–
-37.–
-37.–
+38.–
+38.–
+38.–
+38.–
+38.–
+38.–
+38.–
+38.–
+38.–
+38.–
+38.–
+38.–
+38.–
+38.–
+38.–
+38.–
+38.–
 
-fr./di
 0.–
-2.20
-15.60
+2.50
+16.50
 21.60
 21.60
 21.60
@@ -2108,37 +2351,34 @@ fr./di
 21.60
 21.60
 
-fr./di
-162.–
-164.20
-177.60
-183.60
-183.60
-183.60
-183.60
-183.60
-183.60
-183.60
-183.60
-183.60
-183.60
-183.60
-183.60
-183.60
-183.60
+161.–
+163.50
+177.50
+182.60
+182.60
+182.60
+182.60
+182.60
+182.60
+182.60
+182.60
+182.60
+182.60
+182.60
+182.60
+182.60
+182.60
 
+506.060-A1
 3. Supplements e reducziuns sin ils custs renconuschids
 Sin ils custs renconuschids pon vegnir pretendids maximalmain ils suandants
 supplements:
 a) retschavidras e retschaviders extrachantunals da prestaziuns: 20 francs per di da
 tgira;
-2
-
-506.060-A1
-b) infrastructura: locaziun d'ina chombra d'ina surfatscha da basa da passa 30m2
+b) infrastructura: locaziun d'ina chombra d'ina surfatscha da basa da passa 30 m2
 inclusiv ina plazza davantvart ed in local sanitar respectivamain d'ina chombra
 supplementara: 1 franc per m2 e di da tgira per la surfatscha da basa che surpassa
-ils 30m2;
+ils 30 m2;
 c) supplements individuals per prestaziuns da confort (p.ex. service en la stanza
 che na vegn betg chaschunà da la malsogna resp. da l'impediment): supplement
 da 20 pertschient sin ils custs cumplains cumprovads;
@@ -2161,27 +2401,29 @@ Dals custs renconuschids ston vegnir fatgas almain las suandantas reducziuns:
 a) per chombras dublas e per chombras da trais: 10 francs per di da tgira;
 b) nagin agen local sanitar: 10 francs per di da tgira;
 c) en cas d'absenzas dastgan vegnir mess a quint – a partir da l'emprim di d'absenza
-– mo ils custs da pensiun main 15 francs (maximalmain 85 francs per di da
+– mo ils custs da pensiun main 15 francs (maximalmain 83 francs per di da
 tgira), sco er ils custs da reparaziun e da renovaziun (maximalmain 25 francs per
 di da tgira).
-
-4. Structuras da di e da notg
-Per la dimora en las structuras da di u da notg da las chasas da persunas attempadas
-e da tgira che vegnan menziunadas sin la glista da las chasas da tgira vegnan
-renconuschids per ils custs da pensiun renconuschids, per ils custs da reparaziun e da
-renovaziun e per l'assistenza 50 % dals custs tenor la tabella "Custs renconuschids
-da las chasas da persunas attempadas e da tgira sco er da las gruppas da tgira".
 
 3
 
 506.060-A1
-La participaziun maximala da las persunas che retiran prestaziuns importa, sch'ellas
-fan ina dimora en las structuras da di u da notg da las chasas da persunas attempadas
-e da tgira che vegnan menziunadas sin la glista da las chasas da tgira, per ils custs da
-pensiun renconuschids, per ils custs da reparaziun e da renovaziun e per l'assistenza
-50 % dals custs tenor la tabella "Custs che dastgan vegnir adossads maximalmain a
-las abitantas ed als abitants da las chasas da persunas attempadas e da tgira sco er da
-las gruppas da tgira".
+4. Structuras da di e da notg da las chasas da persunas
+attempadas e da tgira sco er da las gruppas da tgira
+Per la dimora en las structuras da di u da notg vegnan renconuschids ils custs tenor
+la tabella "Custs renconuschids da las chasas da persunas attempadas e da tgira sco
+er da las gruppas da tgira" sco suonda:
+a) custs da pensiun: 50 %;
+b) custs da reparaziun e da renovaziun: 50 %;
+c) custs d'assistenza: 100 %.
+Las persunas che retiran prestaziuns ston, sch'ellas prendan dimora en las structuras
+da di u da notg, sa participar sco suonda vi da las contribuziuns menziunadas en la
+tabella "Custs che dastgan vegnir adossads maximalmain a las abitantas ed als
+abitants da las chasas da persunas attempadas e da tgira sco er da las gruppas da
+tgira":
+a) custs da pensiun: 50 %;
+b) custs da reparaziun e da renovaziun: 50 %;
+c) custs d'assistenza: 100 %.
 
 4
 
@@ -2189,10 +2431,10 @@ las gruppas da tgira".
 
 Agiunta 2: Servetschs da la tgira ed assistenza a chasa
 (art. 22 al. 4)
-(versiun dals 01-01-2016)
+(versiun dal 01-01-2017)
 
-Prestaziuns da la tgira acuta e
-transitorica
+Prestaziuns da la tgira acuta
+e transitorica
 (fr. per ura)
 
 Prestaziuns da tegnairchasa
@@ -2203,15 +2445,15 @@ Servetsch da pasts
 (fr. per past)
 
 Servetschs da la tgira ed
-assistenza a chasa che han ina
-incarica da prestaziun
+assistenza a chasa che han
+ina incarica da prestaziun
 communala
 Servetschs da la tgira ed
-assistenza a chasa che n'han
-betg ina incarica da
-prestaziun communala
-sco er tgirunzas e tgirunzs
-renconuschids
+assistenza a chasa senza
+ina incarica communala
+da prestaziun
+Tgirunzas e tgirunzs
+diplomads renconuschids
 
 Prestaziuns da tgira
 (fr. per ura)
@@ -2219,17 +2461,21 @@ Prestaziuns da tgira
 1. Custs renconuschids dals servetschs da la tgira ed assistenza a
 chasa
 
-96.40
+95.10
 
 100.–
 
-74.80
+73.50
 
-21.90
+21.30
 
-81.90
+80.80
 
 85.–
+
+85.60
+
+90.–
 
 1
 
@@ -2238,8 +2484,8 @@ chasa
 Prestaziuns da tgira
 (fr. per ura)
 
-Prestaziuns da la tgira acuta e
-transitorica
+Prestaziuns da la tgira acuta
+e transitorica
 (fr. per ura)
 
 Prestaziuns da tegnairchasa
@@ -2264,8 +2510,7 @@ dals servetschs da la tgira ed assistenza a chasa
 Grischun e participaziun maximala als custs tras las clientas ed
 ils clients
 Ils custs renconuschids per prestaziuns da tgira importan 300 francs per ura.
-La participaziun maximala als custs tras las clientas ed ils clients per
-prestaziuns da tgira importa 8 francs per ura.
+La participaziun maximala als custs tras las clientas ed ils clients per prestaziuns da tgira importa 8 francs per ura.
 
 2
 
