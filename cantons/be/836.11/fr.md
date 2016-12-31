@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "836.11"
 title: "Arbeitsmarktgesetz"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/103932/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/103933/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19984"
 format: "pdf"
 ---
@@ -15,35 +15,29 @@ format: "pdf"
 
 Loi
 sur le marché du travail (LMT)
-du 23.06.2003 (état au 01.01.2010)
+du 23.06.2003 (état au 01.01.2017)
 
 Le Grand Conseil du canton de Berne,
 en exécution de l'article 30, alinéa 1, lettre a et de l'article 39 de la Constitution
-du canton de Berne1), vu l'article 7, alinéa 1, lettre d de la loi fédérale du 8
-octobre 1999 sur les conditions minimales de travail et de salaire applicables
-aux travailleurs détachés en Suisse et sur les mesures d'accompagnement (loi
-sur les travailleurs détachés)2), l'article 360b, alinéas 1 et 5 du Code des
-obligations (CO)3), l'article 34) de la loi fédérale du 17 juin 2005 concernant des
-mesures en matière de lutte contre le travail au noir (loi fédérale contre le
-travail au noir, LTN)5), les articles 32 et 41, alinéa 2 de la loi fédérale du 6
-octobre 1989 sur le service de l'emploi et la location de services (loi sur le
-service de l'emploi, LSE)6), ainsi que l'article 113 de la loi fédérale du 25 juin
-1982 sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité
-(loi sur l'assurance-chômage, LACI)7),
+du canton de Berne1), vu l'article 7, alinéa 1, lettre d de la loi fédérale du 8 octobre 1999 sur les conditions minimales de travail et de salaire applicables aux
+travailleurs détachés en Suisse et sur les mesures d'accompagnement (loi sur
+les travailleurs détachés)2), l'article 360b, alinéas 1 et 5 du Code des obligations (CO)3), l'article 34) de la loi fédérale du 17 juin 2005 concernant des mesures en matière de lutte contre le travail au noir (loi fédérale contre le travail
+au noir, LTN)5), les articles 32 et 41, alinéa 2 de la loi fédérale du 6 octobre
+1989 sur le service de l'emploi et la location de services (loi sur le service de
+l'emploi, LSE)6), ainsi que l'article 113 de la loi fédérale du 25 juin 1982 sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (loi sur l'assurance-chômage, LACI)7),
 sur proposition du Conseil-exécutif,
 arrête:
 
 1 Objets et buts
 Art. 1
 1
-La présente loi règle l'exécution de la législation fédérale relative
+La présente loi règle l’exécution de la législation fédérale relative *
 a
-
+b*
 1)
 
-aux conditions minimales de travail et de salaire applicables aux
-travailleurs et travailleuses détachés en Suisse et aux mesures
-d'accompagnement,
+aux conditions minimales de travail et de salaire applicables aux travailleurs et travailleuses détachés en Suisse et aux mesures d'accompagnement,
+…
 
 RSB 101.1
 FF 1999 IX 7942 ss
@@ -65,14 +59,8 @@ RS 837.0
 
 2
 
-b
-
-à l'examen, dans la perspective du marché du travail, de l'admission de
-personnes étrangères à une activité lucrative,
-c
-aux mesures de lutte contre le travail au noir,
-d
-au service de l'emploi et à la location de services,
+c* …
+d * au service de l’emploi,
 e
 à l'assurance-chômage et à l'indemnité en cas d'insolvabilité.
 2
@@ -82,19 +70,16 @@ du travail, ainsi que de prévention et de lutte contre le chômage.
 3
 
 Afin que toute personne puisse subvenir à ses besoins par un travail effectué
-dans des conditions raisonnables et soit protégée des conséquences du
-chômage qui ne peut lui être imputé à faute, il convient de
+dans des conditions raisonnables et soit protégée des conséquences du chômage qui ne peut lui être imputé à faute, il convient de
 a
 b
 c
 
-prendre des mesures visant à favoriser et à maintenir un marché du
-travail équilibré ainsi qu'à prévenir et lutter contre le chômage et le travail
-au noir;
+prendre des mesures visant à favoriser et à maintenir un marché du travail équilibré ainsi qu'à prévenir et lutter contre le chômage et le travail au
+noir;
 concevoir une exécution transparente en collaboration étroite avec les
 partenaires sociaux et les autorités et
-regrouper autant que possible les différentes tâches d'exécution
-concernant le marché du travail.
+regrouper autant que possible les différentes tâches d'exécution concernant le marché du travail.
 
 2 Surveillance du travail et observation du marché du travail
 2.1 Principes
@@ -109,23 +94,21 @@ Le service compétent de la Direction de l'économie publique favorise autant
 que possible une solution émanant des partenaires sociaux.
 3
 
-La réglementation conventionnelle des compétences des commissions
-paritaires n'est pas restreinte par la présente loi.
-
-3
-
-836.11
+La réglementation conventionnelle des compétences des commissions paritaires n'est pas restreinte par la présente loi.
 
 2.2 Commission tripartite
 Art. 3
 Commission cantonale du marché du travail (CCMT)
 1
 La Commission cantonale du marché du travail (CCMT) conseille le service
-compétent de la Direction de l'économie publique en matière de marché du
-travail et présente à la commission tripartite de la Confédération ou à la
-Direction de l'économie publique à l'attention du Conseil-exécutif les
-propositions de contrats-types de travail de durée déterminée et d'extension du
-champ d'application des conventions collectives de travail.
+compétent de la Direction de l'économie publique en matière de marché du travail et présente à la commission tripartite de la Confédération ou à la Direction
+de l'économie publique à l'attention du Conseil-exécutif les propositions de
+contrats-types de travail de durée déterminée et d'extension du champ d'application des conventions collectives de travail.
+
+3
+
+836.11
+
 2
 
 Elle accomplit les tâches des commissions tripartites fixées par le droit fédéral
@@ -141,105 +124,73 @@ Délégation de tâches
 1
 La CCMT peut, aux fins de remplir ses tâches de manière efficace et en
 temps utile,
-a
+a*
 b
 c
-d
+d*
 
-charger, contre rémunération, des commissions paritaires également de
-tâches de contrôle dans des branches qui sont réglementées par une
-convention collective dont le champ d'application n'a pas été étendu;
+…
 constituer des comités spéciaux ou permanents pour examiner des cas
 concernant certaines branches ou certaines régions;
 faire appel à des experts et à des expertes;
 charger le service compétent de la Direction de l'économie publique de
-requérir des documents et des informations.
+procéder aux éclaircissements nécessaires et à la préparation des décisions.
 
 Art. 5
 Composition et organisation
 1
-Le Conseil-exécutif nomme les membres de la CCMT sur proposition des
-partenaires sociaux et sur proposition des Directions concernées et approuve
-son règlement.
+Le Conseil-exécutif nomme les membres de la CCMT sur proposition des partenaires sociaux et sur proposition des Directions concernées et approuve son
+règlement.
 2
-3
 
 La commission est composée de 15 membres au plus.
 
+3
+
 Chaque partenaire social est représenté par quatre personnes issues de la
-partie germanophone du canton et par une personne issue de la partie
-francophone.
-
-836.11
-
-4
-
+partie germanophone du canton et par une personne issue de la partie francophone.
 4
 
 Pour autant que le droit fédéral le permette, les tâches de la CCMT peuvent
 être déléguées au service compétent de la Direction de l'économie publique
 par la voie de son règlement.
 
-2.3 Commissions paritaires
-Art. 6
-1
-Les commissions paritaires remplissent les tâches que leur confère le droit
-fédéral dans le domaine d'application de la présente loi ainsi que les tâches de
-contrôle selon l'article 4, lettre a.
+2.3 … *
+Art. 6 *
 
-2.4 Centrale de communication et de contrôle
-Art. 7
-1
-Le service compétent de la Direction de l'économie publique est la centrale de
-communication et de contrôle pour les travailleurs et travailleuses détachés
-dans le canton de Berne et la lutte contre le travail au noir.
-2
+…
 
-Elle enregistre les avis et les transmet au service compétent avec les
-données nécessaires aux contrôles des personnes.
-3
+2.4 … *
+Art. 7 *
 
-Elle prépare les mesures nécessaires pour lutter contre le travail au noir et
-prononce les sanctions prévues par le droit fédéral.
-
-2.5 Examen de l'admission des personnes étrangères à une activité
-lucrative
-Art. 8
-1
-Le service compétent de la Direction de l'économie publique statue, dans la
-perspective du marché du travail, sur l'admission des personnes étrangères à
-une activité lucrative, si le droit fédéral le prévoit.
-2
-
-Il demande l'avis de la CCMT sur les questions de principe en la matière et
-tient compte en particulier, dans son activité, de considérations relevant de
-l'économie générale et des différences régionales.
-
-5
+…
 
 836.11
+
+4
+
+2.5 … *
+Art. 8 *
+
+…
 
 2.6 Lutte contre le travail au noir
 Art. 9
 1
-Le service compétent de la Direction de l'économie publique exerce son
-activité de lutte contre le travail au noir conformément aux prescriptions
-fédérales et aux principes suivants:
+Le service compétent de la Direction de l'économie publique exerce son activité de lutte contre le travail au noir conformément aux prescriptions fédérales
+et aux principes suivants:
 a
 
 information du public de manière ciblée sur les conséquences néfastes du
 travail au noir,
 b
-poursuite et sanction du travail au noir au moyen de contrôles et en
-communiquant rapidement les cas découverts à tous les services de
-surveillance, de contrôle et d'exécution compétents en vertu de la loi ou
+poursuite et sanction du travail au noir au moyen de contrôles et en communiquant rapidement les cas découverts à tous les services de surveillance, de contrôle et d'exécution compétents en vertu de la loi ou
 d'une convention collective de travail,
 c
 simplification maximale des procédures administratives en collaboration
 avec les autorités fédérales.
 2
-Il demande l'approbation de la CCMT pour les projets à caractère
-fondamental et rend compte de leur déroulement.
+Il demande l'approbation de la CCMT pour les projets à caractère fondamental et rend compte de leur déroulement.
 
 2.7 Protection des données et collaboration
 Art. 10
@@ -254,24 +205,18 @@ qu'aux fins d'exécution de la présente loi.
 3
 
 Les personnes qui travaillent dans les services chargés par la CCMT ou par
-le service compétent de la Direction de l'économie publique d'exécuter la
-présente loi sont tenues au secret à l'égard d'autres autorités et des
-particuliers.
-Art. 11
-Communication de données
-1
-Lorsque le service compétent de la Direction de l'économie publique
-rencontre, lors de l'exécution de la surveillance du travail conformément à la
-présente loi, des situations qui fondent le soupçon d'une violation d'autres
-actes législatifs concernant le travail au noir, il peut communiquer les noms de
-personnes ou d'entreprises aux services de surveillance, de contrôle et
-d'exécution compétents en vertu de la loi ou d'une convention collective de
-travail pour qu'ils remplissent leurs tâches.
+le service compétent de la Direction de l'économie publique d'exécuter la présente loi sont tenues au secret à l'égard d'autres autorités et des particuliers.
+
+5
 
 836.11
 
-6
-
+Art. 11
+Communication de données
+1
+Lorsque le service compétent de la Direction de l'économie publique rencontre, lors de l'exécution de la surveillance du travail conformément à la présente loi, des situations qui fondent le soupçon d'une violation d'autres actes
+législatifs concernant le travail au noir, il peut communiquer les noms de personnes ou d'entreprises aux services de surveillance, de contrôle et d'exécution compétents en vertu de la loi ou d'une convention collective de travail pour
+qu'ils remplissent leurs tâches.
 2
 
 Ces données peuvent être communiquées aux autorités et organes suivants
@@ -296,99 +241,89 @@ travail.
 2.8 Observation du marché du travail
 Art. 12
 1
-Le service compétent de la Direction de l'économie publique tient la
-statistique cantonale du marché du travail.
+Le service compétent de la Direction de l’économie publique observe le marché du travail et peut participer à des instances intercantonales d’observation
+du marché du travail. *
 2
 
-Il peut confier des mandats d'analyses à des tiers aux fins d'observation du
-marché du travail et participer à des instances intercantonales d'observation du
-marché du travail.
+…*
 
 3 Service de l'emploi et assurance-chômage
-3.1 Service public de l'emploi
+3.1 Service de l'emploi *
 Art. 13
-Tâches cantonales
+Collaboration *
 1
-Le service compétent de la Direction de l'économie publique gère les offices
-régionaux de placement (ORP) conformément aux prescriptions fédérales.
-2
-
-a
-b
-c
+Le Service de l’emploi encourage la collaboration avec les caisses de chômage et les associations d’employeurs et de travailleurs. *
 
 1)
 
-Il encourage la collaboration
-entre services compétents pour le service de l'emploi et pour l'assurancechômage,
-des ORP avec les associations d'employeurs et de travailleurs,
-des ORP avec d'autres institutions chargées, dans le cadre de la
-collaboration interinstitutionnelle, de tâches d'intégration et de réinsertion.
-
 RSB 731.2
+
+836.11
+
+6
+
+2
+
+Il encourage et dirige la collaboration interinstitutionnelle (CII) entre les institutions de sécurité sociale, de formation, d’insertion professionnelle ainsi qu’entre
+les autorités en charge du domaine des migrations conformément à la législation sur l’assurance-chômage et l’indemnité en cas d’insolvabilité. *
+a*
+b*
+c*
+
+…
+…
+…
+
+Art. 14
+Traitement et communication de données *
+1
+Les institutions suivantes sont habilitées à traiter et à se communiquer les
+données personnelles, y compris les données personnelles particulièrement
+dignes de protection, dont elles ont besoin pour définir au cas par cas les mesures de réinsertion adaptées ou le droit aux prestations: *
+a*
+
+les services habilités à verser l’aide sociale matérielle au sens de la législation sur l’aide sociale,
+b * les prestataires d’offres visant l’occupation, le placement et la réinsertion
+professionnelle au sens de la législation sur l’aide sociale,
+c * le Service de l’emploi et les caisses de chômage en vertu de la législation
+sur l’assurance-chômage et l’indemnité en cas d’insolvabilité,
+d * les autorités scolaires au sens des législations sur l’école obligatoire et
+sur les écoles moyennes ainsi que de la législation sur la formation professionnelle, la formation continue et l’orientation professionnelle,
+e * les services d’orientation professionnelle et personnelle au sens de la législation sur la formation professionnelle, la formation continue et l’orientation professionnelle,
+f * les services compétents conformément à la législation sur les étrangers et
+l’asile,
+g * les services de l’AI en vertu de la législation sur l’assurance-invalidité,
+h * les assureurs au sens de la loi sur l’assurance-accidents.
+2
+Une plateforme électronique d’appel permet, en vue du traitement et de la
+communication des données au sens de l’alinéa 1, de consulter des données
+dans le cadre de leur échange et de la coordination. *
+Art. 15
+Licenciements et fermetures d’entreprise *
+1
+Les déclarations des employeurs concernant les licenciements ainsi que les
+déclarations concernant les fermetures d'entreprises prescrites par le droit fédéral doivent être remises au service compétent de la Direction de l'économie
+publique. Celui-ci informe la CCMT. *
 
 7
 
 836.11
 
-Art. 14
-Tâches des communes
-1
-Les communes municipales gèrent à leurs frais un service qui enregistre les
-inscriptions personnelles aux fins de placement des demandeurs et
-demandeuses d'emploi domiciliés dans la commune.
-2
+3.2 … *
+Art. 16 *
 
-Le Conseil-exécutif peut, par voie d'ordonnance, décharger toutes les
-communes ou, selon la structure organisationnelle et les conditions
-géographiques, certaines communes de cette tâche et ordonner que
-l'inscription personnelle ne se fasse pas à la commune, mais auprès de
-l'autorité cantonale compétente.
-Art. 15
-Déclaration obligatoire
-1
-Les déclarations des employeurs concernant les licenciements ainsi que les
-déclarations concernant les fermetures d'entreprises prescrites par le droit
-fédéral doivent être remises au service compétent de la Direction de
-l'économie publique. Celui-ci informe immédiatement la CCMT.
-
-3.2 Placement privé et location de services
-Art. 16
-1
-L'autorisation obligatoire pour le placement privé et la location de services est
-régie par la législation fédérale.
-2
-
-Le service compétent de la Direction de l'économie publique est l'autorité
-compétente en matière d'autorisation et de surveillance.
-3
-
-En cas de non respect des prescriptions du droit fédéral, le service compétent
-de la Direction de l'économie publique peut retirer l'autorisation pour le
-placement privé et la location de services.
+…
 
 3.3 Assurance-chômage
-Art. 17
-Mise en œuvre
-1
-Le service compétent de la Direction de l'économie publique exécute les
-prescriptions fédérales sur l'assurance-chômage, dans la mesure où les tâches
-en question ne sont pas expressément confiées à d'autres services.
-2
+Art. 17 *
 
-Il gère la caisse publique de chômage conformément aux prescriptions
-fédérales.
-
-836.11
-
-8
+…
 
 Art. 18
 Jours fériés cantonaux
 1
-Donnent droit à l'indemnité de chômage les jours fériés définis par le droit
-fédéral, ainsi que le Vendredi saint, le lundi de Pâques, le lundi de Pentecôte,
-le 26 décembre et le 2 janvier, lorsqu'ils tombent sur un jour de travail.
+Donnent droit à l'indemnité de chômage les jours fériés définis par le droit fédéral, ainsi que le Vendredi saint, le lundi de Pâques, le lundi de Pentecôte, le
+26 décembre et le 2 janvier, lorsqu'ils tombent sur un jour de travail.
 
 4 Mesures de marché du travail
 4.1 Principes
@@ -399,40 +334,16 @@ doivent toujours viser une coopération efficace avec les institutions publiques
 les institutions privées et celles d'utilité publique qui luttent contre le chômage.
 2
 
-Il convient de contrôler les effets de ces mesures et d'en tenir compte en
-préparant et en réalisant d'autres mesures.
+Il convient de contrôler les effets de ces mesures et d'en tenir compte en préparant et en réalisant d'autres mesures.
 
-4.2 Mesures de marché du travail selon la LACI
-Art. 20
-Mise en œuvre
-1
-Le service compétent de la Direction de l'économie publique prévoit la nature
-et l'ampleur des mesures de marché du travail, fixe la procédure d'acquisition
-et définit les exigences posées aux organisations responsables qui les mettent
-en œuvre.
-2
+4.2 … *
+Art. 20 *
 
-Il est le service de logistique des mesures de marché du travail (service
-LMMT).
-3
+…
 
-Il incombe au service LMMT de procéder à l'analyse systématique et au
-contrôle de la qualité des mesures de marché du travail et de les adapter à
-l'état du marché du travail, dans le cadre des prescriptions fédérales et du
-financement par le fonds de compensation de l'assurance-chômage.
-Art. 21
-Mesures ordonnées
-1
-Les ORP s'assurent de l'aptitude des personnes qu'ils doivent assigner aux
-mesures de marché du travail.
-2
+Art. 21 *
 
-Ils visent avant tout la réinsertion professionnelle rapide et durable des
-personnes en quête d'emploi grâce aux mesures de marché du travail.
-
-9
-
-836.11
+…
 
 4.3 Mesures cantonales de marché du travail
 Art. 22
@@ -441,20 +352,22 @@ Principes
 Des prestations peuvent être allouées dans le cadre des mesures cantonales
 de marché du travail à des organisations d'employeurs et d'employés, à des
 institutions communes des partenaires sociaux, à des communes et syndicats
-de communes, à d'autres institutions publiques ou privées ainsi qu'à des
-personnes aptes au placement qui n'ont pas ou plus droit aux prestations de
-l'assurance-chômage.
+de communes, à d'autres institutions publiques ou privées ainsi qu'à des personnes aptes au placement qui n'ont pas ou plus droit aux prestations de l'as surance-chômage.
 2
 
-Les prestations au sens de l'alinéa 1 sont accordées
-
 a
+
+Les prestations au sens de l'alinéa 1 sont accordées
+pour permettre de mener à terme une mesure introduite selon la LACI;
+
+836.11
+
+8
+
 b
 
-pour permettre de mener à terme une mesure introduite selon la LACI;
-pour réaliser des mesures uniques qui servent à éviter un chômage
-imminent ou à permettre l'insertion, et pour lesquelles il n'y a pas ou pas
-assez de prestations de l'assurance-chômage;
+pour réaliser des mesures uniques qui servent à éviter un chômage imminent ou à permettre l'insertion, et pour lesquelles il n'y a pas ou pas assez
+de prestations de l'assurance-chômage;
 c
 pour encourager les personnes sans emploi ou les personnes menacées
 de chômage à entreprendre une activité indépendante;
@@ -463,14 +376,12 @@ pour mener des projets-pilotes qui servent à expérimenter de nouvelles
 mesures de marché du travail, à maintenir des emplois ou à réinsérer des
 personnes sans emploi;
 e
-pour des projets-pilotes qui servent à favoriser la collaboration
-interinstitutionnelle selon les prescriptions fédérales.
+pour des projets-pilotes qui servent à favoriser la collaboration interinstitutionnelle selon les prescriptions fédérales.
 3
 Le Conseil-exécutif peut instaurer des mesures spéciales de durée limitée,
 aux fins de favoriser le placement ou l'occupation temporaire de personnes
-sans emploi d'un certain âge, ou des mesures encourageant la retraite
-anticipée lorsqu'une situation de chômage prononcé et durable dans une
-région, une branche ou le canton dans son ensemble l'exige.
+sans emploi d'un certain âge, ou des mesures encourageant la retraite anticipée lorsqu'une situation de chômage prononcé et durable dans une région, une
+branche ou le canton dans son ensemble l'exige.
 Art. 23
 Prestations
 1
@@ -483,17 +394,10 @@ d'intégration professionnels,
 b
 allocations de formation ou d'initiation au travail,
 c
-contributions aux frais de déplacement quotidien ou de frais de
-déplacement et de séjour hebdomadaires.
+contributions aux frais de déplacement quotidien ou de frais de déplacement et de séjour hebdomadaires.
 2
-Le Conseil-exécutif définit, par voie d'ordonnance, les conditions et la
-procédure ainsi que les modalités de détail sur le cercle des ayants droit, les
-frais déterminants, les conditions et les charges.
-
-836.11
-
-10
-
+Le Conseil-exécutif définit, par voie d'ordonnance, les conditions et la procédure ainsi que les modalités de détail sur le cercle des ayants droit, les frais
+déterminants, les conditions et les charges.
 3
 
 La nature et le montant des prestations sont coordonnées autant que possible
@@ -502,14 +406,17 @@ Art. 24
 Durée des prestations
 1
 Les contributions aux frais de cours de reconversion, de perfectionnement et
-d'insertion professionnels peuvent, durant un délai-cadre de deux ans, être
-versées pendant au plus 130 jours de cours au total. Le délai-cadre individuel
-de deux ans commence dès la fin du droit aux prestations de l'assurancechômage.
+d'insertion professionnels peuvent, durant un délai-cadre de deux ans, être versées pendant au plus 130 jours de cours au total. Le délai-cadre individuel de
+deux ans commence dès la fin du droit aux prestations de l'assurance-chômage.
+
+9
+
+836.11
+
 2
 
-Les allocations d'initiation au travail, les contributions aux frais de
-déplacement quotidien ou aux frais de déplacement et de séjour
-hebdomadaires peuvent être versées pendant six mois au plus.
+Les allocations d'initiation au travail, les contributions aux frais de déplacement quotidien ou aux frais de déplacement et de séjour hebdomadaires
+peuvent être versées pendant six mois au plus.
 3
 
 Les allocations de formation peuvent être versées pendant douze mois au
@@ -517,39 +424,24 @@ plus.
 Art. 25
 Participation
 1
-Il n'existe aucun droit à participer à une mesure cantonale de marché du
-travail.
+Il n'existe aucun droit à participer à une mesure cantonale de marché du travail.
 2
 
-La participation de personnes en quête d'emploi aptes au placement peut
-dépendre de leur comportement durant le chômage et d'obligations de
-collaborer réglées contractuellement.
-Art. 26
-Mise en œuvre
-1
-L'introduction et la mise en œuvre des mesures cantonales de marché du
-travail incombe au service compétent de la Direction de l'économie publique
-qui collabore, pour ce faire, avec les ORP et les institutions d'aide sociale.
-2
+La participation de personnes en quête d'emploi aptes au placement peut dépendre de leur comportement durant le chômage et d'obligations de collaborer
+réglées contractuellement.
+Art. 26 *
 
-Les besoins en mesures cantonales de marché du travail doivent faire l'objet
-d'une analyse systématique, leur qualité doit être contrôlée et les expériences
-faites doivent être soumises à évaluation.
+…
 
 5 Financement et subventions
 Art. 27
 Prise en charge des frais par le canton
 1
 Le canton prend en charge les frais liés à l'exécution de la présente loi après
-déduction des subventions fédérales et sous réserve de la prise en charge des
-frais par les communes selon l'article 14, alinéa 1.
+déduction des subventions fédérales. *
 Art. 28 *
 
 …
-
-11
-
-836.11
 
 Art. 29 *
 
@@ -557,30 +449,30 @@ Art. 29 *
 
 Art. 30
 
-Montant des subventions et compétences en matière
-d’autorisation de dépenses *
+Montant des subventions et compétences en matière d’autorisation de dépenses *
 1
-Des subventions au sens des articles 22 et 34 peuvent être versées pour
-couvrir 100 pour cent au plus des frais déterminants, pour autant que le
-financement des mesures ne soit pas du ressort exclusif de la Confédération
-ou que, déduction faite de la subvention fédérale et d'autres recettes, il reste
-des frais non couverts. *
+Des subventions au sens des articles 22 et 34 peuvent être versées pour couvrir 100 pour cent au plus des frais déterminants, pour autant que le financement des mesures ne soit pas du ressort exclusif de la Confédération ou que,
+déduction faite de la subvention fédérale et d'autres recettes, il reste des frais
+non couverts. *
 2
 
 Les frais déterminants pour les mesures cantonales de marché du travail sont
 régis en principe par la LACI.
 3
 
-Le service compétent de la Direction de l'économie publique peut, sur
-demande, verser une avance de 50 pour cent au plus des frais totaux devisés
-ou des paiements partiels dans les limites des coûts établis, aux institutions et
+Le service compétent de la Direction de l'économie publique peut, sur demande, verser une avance de 50 pour cent au plus des frais totaux devisés ou
+des paiements partiels dans les limites des coûts établis, aux institutions et
 personnes chargées de l'étude et de la mise en œuvre de mesures cantonales
 de marché du travail.
+
+836.11
+
+10
+
 4
 
 Les compétences en matière d’autorisation de dépenses du peuple et du
-Grand Conseil pour les subventions versées par le canton en vertu de la
-présente loi sont déléguées au Conseil-exécutif. *
+Grand Conseil pour les paiements effectués par le canton en vertu de la présente loi sont déléguées au Conseil-exécutif. *
 
 6 Exécution, juridiction et droits de partie
 Art. 31
@@ -589,37 +481,30 @@ Dispositions d'exécution
 Le Conseil-exécutif édicte les dispositions d'exécution nécessaires.
 2
 
-a
-b
-c
-
 Il règle en particulier
+
+a
+b*
+c*
+
 les tâches et la composition de la CCMT,
-l'ampleur et le contenu de la statistique cantonale du marché du travail,
-l'indemnisation de la CCMT et des commissions paritaires.
+le traitement et la communication des données dans le cadre de la CII,
+l'indemnisation de la CCMT.
 
 Art. 32
 Collaboration
 1
 Le Conseil-exécutif est habilité à conclure des contrats avec d'autres cantons,
 institutions ou organisations et à prendre les engagements de contributions
-correspondants, pour le service de l'emploi, la surveillance du marché du
-travail, l'observation et la statistique du marché du travail ainsi que pour les
-mesures de marché du travail.
+correspondants, pour le service de l'emploi, la surveillance du marché du travail, l'observation et la statistique du marché du travail ainsi que pour les mesures de marché du travail.
 2
 
 Il peut déléguer cette compétence à la Direction de l'économie publique par
 voie d'ordonnance.
-
-836.11
-
-12
-
 Art. 33
 Exécution
 1
-Le service compétent de la Direction de l'économie publique exécute la
-présente loi, sauf disposition contraire.
+Le service compétent de la Direction de l'économie publique exécute la présente loi, sauf disposition contraire.
 Art. 34
 Délégation de tâches cantonales
 1
@@ -636,14 +521,17 @@ l'exécution de la présente loi.
 Les prestations de tiers sont en principe rémunérées selon des barèmes fixés
 à l'avance. L'intérêt propre des tiers à l'exécution des tâches en question est
 pris équitablement en considération.
+
+11
+
+836.11
+
 Art. 35
 Juridiction
 1
-Les décisions du service compétent de la Direction de l'économie publique,
-des ORP, de la caisse de chômage ainsi que de tiers au sens de l'article 34,
-alinéa 1, rendues en vertu de la LACI, peuvent, dans les 30 jours à compter de
-leur notification, faire l'objet d'une opposition auprès de l'autorité désignée par
-le Conseil-exécutif.
+Les décisions du service compétent de la Direction de l’économie publique et
+de tiers au sens de l’article 34, alinéa 1, rendues en application de la LACI,
+peuvent, dans les 30 jours à compter de leur notification, faire l’objet d’une opposition auprès de l’autorité qui a rendu la décision. *
 2
 
 Les décisions rendues sur opposition selon l'alinéa 1 peuvent faire l'objet d'un
@@ -651,30 +539,19 @@ recours auprès du Tribunal administratif dans les 30 jours à compter de leur
 notification.
 3
 
-Le recours au Tribunal administratif est également recevable contre des
-décisions qui concernent l'admission de personnes à des mesures cantonales
-de marché du travail.
+Le recours au Tribunal administratif est également recevable contre des décisions qui concernent l'admission de personnes à des mesures cantonales de
+marché du travail.
 4
 
-Au surplus, les prescriptions de la loi du 23 mai 1989 sur la procédure et la
-juridiction administratives (LPJA)1) sont applicables.
+Au surplus, les prescriptions de la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA)1) sont applicables.
 Art. 36
 Droits de partie
 1
 Le service compétent de la Direction de l'économie publique peut exercer les
-droits de partie dans les procédures pénales qui sont menées en vertu de la
-législation fédérale mentionnée à l'article 1.
+droits de partie dans les procédures pénales qui sont menées en vertu de la législation fédérale mentionnée à l'article 1.
 2
 
-Tous les jugements pénaux selon l'alinéa 1 doivent être communiqués au
-service compétent de la Direction de l'économie publique.
-1)
-
-RSB 155.21
-
-13
-
-836.11
+Tous les jugements pénaux selon l'alinéa 1 doivent être communiqués au service compétent de la Direction de l'économie publique.
 
 7 Disposition transitoire et dispositions finales
 Art. 37
@@ -685,13 +562,19 @@ par la Confédération pour l'année 2003 peut être imputée au Fonds du march�
 du travail jusqu'au 31 décembre 2004.
 2
 
-Le plafonds du fonds fixé à l'article 28, alinéa 2, peut le cas échéant être
-dépassé en 2004 à hauteur de la participation évoquée à l'alinéa 1.
+Le plafonds du fonds fixé à l'article 28, alinéa 2, peut le cas échéant être dépassé en 2004 à hauteur de la participation évoquée à l'alinéa 1.
 3
 
-Les créances sur des prêts provenant du Fonds du marché du travail et
-accordés avant l'entrée en vigueur de la présente loi ne doivent pas être
-imputées à l'avoir du fonds.
+Les créances sur des prêts provenant du Fonds du marché du travail et accordés avant l'entrée en vigueur de la présente loi ne doivent pas être imputées à l'avoir du fonds.
+
+1)
+
+RSB 155.21
+
+836.11
+
+12
+
 Art. 38
 Modification d'un acte législatif
 1
@@ -714,22 +597,23 @@ Entrée en vigueur
 1
 Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
 
-Berne, le 23 juin 2003
+Berne, le 19 novembre 2015
 
 Au nom du Grand Conseil,
-le président: Rychiger
-le vice-chancelier: Krähenbühl
+le président: Jost
+le secrétaire général: Trees
 
 ACE n° 3139 du 19 novembre 2003:
 entrée en vigueur le 1er janvier 2004
 Approuvée par le Département fédéral de l'économie le 25 septembre 2003
+
 1)
 
 RSB 833.21
 
-836.11
+13
 
-14
+836.11
 
 Tableau des modifications par date de décision
 Décision
@@ -739,15 +623,84 @@ Décision
 11.06.2009
 11.06.2009
 11.06.2009
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2004
 01.01.2010
 01.01.2010
 01.01.2010
 01.01.2010
 01.01.2010
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Elément
 
@@ -761,6 +714,41 @@ Art. 29
 Art. 30
 Art. 30 al. 1
 Art. 30 al. 4
+Art. 1 al. 1
+Art. 1 al. 1, b
+Art. 1 al. 1, c
+Art. 1 al. 1, d
+Art. 4 al. 1, a
+Art. 4 al. 1, d
+Titre 2.3
+Art. 6
+Titre 2.4
+Art. 7
+Titre 2.5
+Art. 8
+Art. 12 al. 1
+Art. 12 al. 2
+Titre 3.1
+Art. 13
+Art. 13 al. 1
+Art. 13 al. 2
+Art. 13 al. 2, a
+Art. 13 al. 2, b
+Art. 13 al. 2, c
+Art. 14
+Art. 14 al. 1
+Art. 14 al. 1, a
+Art. 14 al. 1, b
+Art. 14 al. 1, c
+Art. 14 al. 1, d
+Art. 14 al. 1, e
+Art. 14 al. 1, f
+Art. 14 al. 1, g
+Art. 14 al. 1, h
+Art. 14 al. 2
+Art. 15
+Art. 15 al. 1
+Titre 3.2
 
 première version
 abrogé
@@ -768,6 +756,41 @@ abrogé
 titre modifié
 modifié
 introduit
+modifié
+abrogé
+abrogé
+modifié
+abrogé
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+modifié
+abrogé
+modifié
+titre modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+titre modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+titre modifié
+modifié
+abrogé
 
 03-117
 09-149
@@ -775,6 +798,111 @@ introduit
 09-149
 09-149
 09-149
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+
+836.11
+Décision
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+
+14
+Entrée en vigueur
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 16
+Art. 17
+Titre 4.2
+Art. 20
+Art. 21
+Art. 26
+Art. 27 al. 1
+Art. 30 al. 4
+Art. 31 al. 2, b
+Art. 31 al. 2, c
+Art. 35 al. 1
+
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
 
 15
 
@@ -786,42 +914,289 @@ Elément
 Décision
 
 Texte législatif
-Art. 28
-Art. 29
-Art. 30
-Art. 30 al. 1
-Art. 30 al. 4
+Art. 1 al. 1
+Art. 1 al. 1, b
+Art. 1 al. 1, c
+Art. 1 al. 1, d
+Art. 4 al. 1, a
+Art. 4 al. 1, d
+Titre 2.3
+Art. 6
+Titre 2.4
+Art. 7
+Titre 2.5
+Art. 8
+Art. 12 al. 1
+Art. 12 al. 2
+Titre 3.1
+Art. 13
+Art. 13 al. 1
+Art. 13 al. 2
+Art. 13 al. 2, a
+Art. 13 al. 2, b
+Art. 13 al. 2, c
+Art. 14
+Art. 14 al. 1
+Art. 14 al. 1, a
+Art. 14 al. 1, b
+Art. 14 al. 1, c
+Art. 14 al. 1, d
+Art. 14 al. 1, e
+Art. 14 al. 1, f
+Art. 14 al. 1, g
+Art. 14 al. 1, h
+Art. 14 al. 2
+Art. 15
+Art. 15 al. 1
+Titre 3.2
+Art. 16
+Art. 17
+Titre 4.2
+Art. 20
+Art. 21
 
 23.06.2003
-11.06.2009
-11.06.2009
-11.06.2009
-11.06.2009
-11.06.2009
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2004
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Modification
 
 Référence ROB
 
 première version
+modifié
+abrogé
+abrogé
+modifié
+abrogé
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+modifié
+abrogé
+modifié
+titre modifié
+modifié
+modifié
+abrogé
 abrogé
 abrogé
 titre modifié
 modifié
 introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+titre modifié
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
 
 03-117
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+16-068
+
+836.11
+
+16
+
+Elément
+
+Décision
+
+Art. 26
+Art. 27 al. 1
+Art. 28
+Art. 29
+Art. 30
+Art. 30 al. 1
+Art. 30 al. 4
+Art. 30 al. 4
+Art. 31 al. 2, b
+Art. 31 al. 2, c
+Art. 35 al. 1
+
+19.11.2015
+19.11.2015
+11.06.2009
+11.06.2009
+11.06.2009
+11.06.2009
+11.06.2009
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+
+Entrée en vigueur
+01.01.2017
+01.01.2017
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+Modification
+
+Référence ROB
+
+abrogé
+modifié
+abrogé
+abrogé
+titre modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+
+16-068
+16-068
 09-149
 09-149
 09-149
 09-149
 09-149
+16-068
+16-068
+16-068
+16-068
