@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "108.111"
 title: "Verordnung über die Archivierung"
 lang: "fr"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/132493/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/132496/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23600"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur l'archivage (OArch)
-du 04.11.2009 (état au 01.06.2014)
+du 04.11.2009 (état au 01.01.2017)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 9, alinéa 2, 11, 15, alinéa 2 et 27 de la loi du 31 mars 2009 sur
@@ -32,18 +32,16 @@ d’application
 La présente ordonnance règle
 a
 
-la conservation des documents des organes du canton, de ses
-établissements et de ses collectivités, dans la mesure où elle n’est pas
-réglée par d’autres ordonnances ou règlements en vertu des articles 10,
-11 et 12 LArch;
+la conservation des documents des organes du canton, de ses établissements et de ses collectivités, dans la mesure où elle n’est pas réglée par
+d’autres ordonnances ou règlements en vertu des articles 10, 11 et 12
+LArch;
 b
 la conservation des documents de personnes privées dans la mesure où
 elles accomplissent des tâches de droit public à elles confiées;
 c
 les tâches des Archives de l’Etat et la communication de leurs fonds.
 2
-La Direction de la justice, des affaires communales et des affaires
-ecclésiastiques règle par voie d’ordonnance la gestion des archives
+La Direction de la justice, des affaires communales et des affaires ecclésiastiques règle par voie d’ordonnance la gestion des archives
 a
 b
 
@@ -76,15 +74,13 @@ de consultation et les droits des personnes concernées.
 Art. 3
 Définitions
 1
-Les supports sont tous les matériaux utilisés pour l’enregistrement ou la
-reproduction d’informations sous forme analogique ou numérique.
+Les supports sont tous les matériaux utilisés pour l’enregistrement ou la reproduction d’informations sous forme analogique ou numérique.
 2
 
 Les instruments de recherche sont des outils nécessaires pour trouver,
-consulter et comprendre les documents, comme les inventaires, les
-répertoires, les fichiers, les listes et les tableaux sommaires, sur support papier
-ou électronique. Ils fournissent les renseignements complémentaires suivants
-sur les données primaires:
+consulter et comprendre les documents, comme les inventaires, les répertoires, les fichiers, les listes et les tableaux sommaires, sur support papier ou
+électronique. Ils fournissent les renseignements complémentaires suivants sur
+les données primaires:
 a
 b
 
@@ -98,12 +94,9 @@ Les documents électroniques sont
 a
 b
 
-des sous-produits, des produits dérivés ou des produits finis issus de
-processus de traitement électroniques, dont le support peut être
-numérique ou analogique;
-des documents accessibles exclusivement sous forme numérique et
-lisibles uniquement à l’aide d’outils électroniques (documents
-numériques).
+des sous-produits, des produits dérivés ou des produits finis issus de processus de traitement électroniques, dont le support peut être numérique
+ou analogique;
+des documents accessibles exclusivement sous forme numérique et lisibles uniquement à l’aide d’outils électroniques (documents numériques).
 
 2. Organisation de l’archivage
 Art. 4
@@ -183,8 +176,7 @@ au soleil;
 c
 les personnes non autorisées n’ont pas accès aux documents.
 2
-Elle décide qui est responsable de la bonne tenue et de la conservation
-adéquate des documents.
+Elle décide qui est responsable de la bonne tenue et de la conservation adéquate des documents.
 
 108.111
 
@@ -193,15 +185,13 @@ adéquate des documents.
 3
 
 Les Archives de l’Etat édictent des instructions sur la gestion des archives
-courantes par les autorités soumises à l’obligation de proposer leurs
-documents.
+courantes par les autorités soumises à l’obligation de proposer leurs documents.
 Art. 8
 
 Remise de publications officielles et d’imprimés aux Archives de
 l’Etat
 1
-Les autorités cantonales remettent aux Archives de l’Etat un exemplaire
-justificatif gratuit
+Les autorités cantonales remettent aux Archives de l’Etat un exemplaire justificatif gratuit
 a
 b
 
@@ -213,8 +203,7 @@ financier.
 Art. 9
 Echange et cession d’archives
 1
-L’échange et la cession d’archives sont autorisés dans la mesure où les
-archives restent en possession d’archives publiques.
+L’échange et la cession d’archives sont autorisés dans la mesure où les archives restent en possession d’archives publiques.
 Art. 10
 Contestation
 1
@@ -235,13 +224,11 @@ Compétences
 2
 
 La Chancellerie d’Etat veille à ce que les documents du Conseil-exécutif
-soient archivés et assume en cela les tâches des autorités soumises à
-l’obligation de proposer leurs documents.
+soient archivés et assume en cela les tâches des autorités soumises à l’obligation de proposer leurs documents.
 3
 
 Les Directions et la Chancellerie d’Etat veillent à ce que les documents des
-commissions de l’administration centrale de leur ressort soient archivés et
-assument en cela les tâches des autorités soumises à l’obligation de proposer
+commissions de l’administration centrale de leur ressort soient archivés et assument en cela les tâches des autorités soumises à l’obligation de proposer
 leurs documents.
 
 5
@@ -257,9 +244,7 @@ d’ordonnance de Direction.
 Art. 13
 Coordination avec les Archives de l’Etat
 1
-Les autorités soumises à l’obligation de proposer leurs documents
-s’accordent avec les Archives de l’Etat lors de l’élaboration de leurs plans
-d’archivage et de leurs instruments de recherche afin que les Archives de l’Etat
+Les autorités soumises à l’obligation de proposer leurs documents s’accordent avec les Archives de l’Etat lors de l’élaboration de leurs plans d’archivage et de leurs instruments de recherche afin que les Archives de l’Etat
 puissent ensuite autant que possible les reprendre intégralement et les utiliser
 pour trouver les documents.
 2
@@ -282,8 +267,7 @@ Art. 15
 Evaluation par les Archives de l’Etat
 1
 L’autorité soumise à l’obligation de proposer ses documents désigne sous
-forme de proposition les documents dont elle estime qu’ils ont une valeur
-archivistique conformément à l’article 3, alinéa 2 LArch.
+forme de proposition les documents dont elle estime qu’ils ont une valeur archivistique conformément à l’article 3, alinéa 2 LArch.
 2
 
 Elle les prépare de telle manière qu’il soit possible, sans surcroît de travail, de
@@ -291,9 +275,8 @@ les évaluer et, s’ils ont été désignés comme ayant une valeur archivistiq
 les archiver.
 3
 
-Les Archives de l’Etat évaluent les documents et décident s’ils doivent être
-archivés durablement en tenant compte des propositions de l’autorité soumise
-à l’obligation de proposer ses documents.
+Les Archives de l’Etat évaluent les documents et décident s’ils doivent être archivés durablement en tenant compte des propositions de l’autorité soumise à
+l’obligation de proposer ses documents.
 4
 
 Elles décident si les documents seront archivés sur papier ou sous forme
@@ -308,21 +291,17 @@ Documents électroniques
 1
 Pour l’évaluation des documents électroniques, les autorités soumises à
 l’obligation de proposer leurs documents consultent les Archives de l’Etat dès
-la planification de nouveaux systèmes. Elles doivent impliquer de manière
-adéquate les Archives de l’Etat dans le projet.
+la planification de nouveaux systèmes. Elles doivent impliquer de manière adéquate les Archives de l’Etat dans le projet.
 2
 
-Les Archives de l’Etat accèdent à tous les systèmes dont la valeur
-archivistique des données doit être vérifiée, en particulier à toute la
-documentation de projet et de système et aux notices d’utilisation, dans la
-mesure où elles en ont besoin pour accomplir leurs tâches. L’accès par une
-procédure d’appel est exclu.
+Les Archives de l’Etat accèdent à tous les systèmes dont la valeur archivistique des données doit être vérifiée, en particulier à toute la documentation de
+projet et de système et aux notices d’utilisation, dans la mesure où elles en ont
+besoin pour accomplir leurs tâches. L’accès par une procédure d’appel est exclu.
 3
 
 Si des documents électroniques à conserver durablement selon les Archives
-de l’Etat sont totalement conservés sur support analogique (papier ou
-microfilm) et que leur fiabilité soit préservée, l’autorité responsable peut être
-libérée de l’obligation de proposer les données contenues dans le système.
+de l’Etat sont totalement conservés sur support analogique (papier ou microfilm) et que leur fiabilité soit préservée, l’autorité responsable peut être libérée
+de l’obligation de proposer les données contenues dans le système.
 Art. 17
 Versement
 1
@@ -331,8 +310,7 @@ doivent être accompagnés de leurs instruments de recherche et d’autres outil
 éventuels.
 2
 
-Un inventaire des documents versés est joint au versement. Il contient les
-informations suivantes:
+Un inventaire des documents versés est joint au versement. Il contient les informations suivantes:
 a
 b
 c
@@ -341,13 +319,10 @@ contenu des documents décrit de manière concise,
 indication quant aux données personnelles,
 dates extrêmes des séries de documents versées.
 3
-Les autorités soumises à l’obligation de proposer leurs documents sont
-responsables du transfert de leurs archives. Elles concluent au préalable les
-accords nécessaires avec les Archives de l’Etat.
+Les autorités soumises à l’obligation de proposer leurs documents sont responsables du transfert de leurs archives. Elles concluent au préalable les accords nécessaires avec les Archives de l’Etat.
 4
 
-Les Archives de l’Etat rédigent un bordereau de versement décrivant les
-documents versés. Il sert de reçu à l’autorité versante.
+Les Archives de l’Etat rédigent un bordereau de versement décrivant les documents versés. Il sert de reçu à l’autorité versante.
 5
 
 Les Archives de l’Etat édictent des instructions qui détaillent l’obligation de
@@ -371,34 +346,27 @@ Elles veillent à la conservation des archives qui leur sont confiées.
 
 3
 
-Dans les limites de leurs moyens, elles aident dans leurs recherches les
-utilisateurs et les utilisatrices de leurs fonds.
+Dans les limites de leurs moyens, elles aident dans leurs recherches les utilisateurs et les utilisatrices de leurs fonds.
 4
 
-Elles n’effectuent des recherches approfondies que sur mandat de la
-Chancellerie d’Etat, du Conseil-exécutif ou du Grand Conseil.
+Elles n’effectuent des recherches approfondies que sur mandat de la Chancellerie d’Etat, du Conseil-exécutif ou du Grand Conseil.
 Art. 19
 Archivage des documents électroniques
 1
-Les Archives de l’Etat gèrent un centre pour la conservation définitive de
-documents électroniques. Elles sont conseillées par l’Office d’informatique et
-d’organisation.
+Les Archives de l’Etat gèrent un centre pour la conservation définitive de do cuments électroniques. Elles sont conseillées par l’Office d’informatique et d’organisation.
 Art. 20
 Surveillance spécialisée
 1
-Les Archives de l’Etat surveillent la section historique des archives
-communales et les archives de l’administration cantonale décentralisée de la
-Direction de la justice, des affaires communales et des affaires ecclésiastiques
-en collaboration avec cette Direction.
+Les Archives de l’Etat surveillent la section historique des archives communales et les archives de l’administration cantonale décentralisée de la Direction
+de la justice, des affaires communales et des affaires ecclésiastiques en collaboration avec cette Direction.
 2
 
 Elles sont l’organe cantonal spécialisé dans le domaine de la surveillance des
 archives communales.
 Art. 21
-Armoiries cantonales et communales
+Registre des armoiries *
 1
-Les Archives de l’Etat tiennent les registres des armoiries cantonales et
-communales.
+Les Archives de l’Etat tiennent le registre des armoiries du canton et le re gistre des armoiries des communes. *
 
 5 Communication des fonds des Archives de l’Etat
 Art. 22
@@ -417,14 +385,12 @@ lorsque la protection des archives l’exige.
 
 3
 
-Les demandes de consultation de documents contenant des données
-personnelles conformément à l’article 20 LArch sont présentées par écrit
-accompagnées d’une justification.
+Les demandes de consultation de documents contenant des données personnelles conformément à l’article 20 LArch sont présentées par écrit accompagnées d’une justification.
 Art. 23
 Consultation sur Internet
 1
-Les Archives de l’Etat peuvent mettre des instruments de recherche
-électroniques et des photos à disposition sur Internet dans la mesure où ceuxci sont accessibles au public au sens des articles 16 à 18 LArch.
+Les Archives de l’Etat peuvent mettre des instruments de recherche électro niques et des photos à disposition sur Internet dans la mesure où ceux-ci sont
+accessibles au public au sens des articles 16 à 18 LArch.
 2
 
 Il est renoncé à la communication sur Internet si une personne autorisée rend
@@ -432,19 +398,15 @@ vraisemblable un intérêt privé ou public prépondérant opposé.
 Art. 24
 Restriction à la communication pour des raisons conservatoires
 1
-Les Archives de l’Etat peuvent restreindre ou refuser la consultation de
-certaines catégories d’archives ou de certains documents lorsque, en raison de
-leur âge et de leur état, les archives concernées ne peuvent pas être
-présentées ou ne le peuvent qu’avec des mesures de protection particulières.
+Les Archives de l’Etat peuvent restreindre ou refuser la consultation de certaines catégories d’archives ou de certains documents lorsque, en raison de
+leur âge et de leur état, les archives concernées ne peuvent pas être présen tées ou ne le peuvent qu’avec des mesures de protection particulières.
 Art. 25
 
-Restriction à la communication pour cause de travail
-disproportionné
+Restriction à la communication pour cause de travail disproportionné
 1
 Les Archives de l’Etat peuvent refuser la consultation d’archives pour cause
 de travail disproportionné, en particulier lorsque les capacités d’encadrement
-du personnel de surveillance sont épuisées en raison du grand nombre
-d’utilisateurs et d’utilisatrices.
+du personnel de surveillance sont épuisées en raison du grand nombre d’utilisateurs et d’utilisatrices.
 2
 
 En règle générale, la consultation de registres paroissiaux est accordée au
@@ -454,13 +416,11 @@ Communication de données extraites de registres paroissiaux
 1
 Les Archives de l’Etat sont habilitées à communiquer des données extraites
 de registres paroissiaux à des personnes privées (art. 11 de la loi du 19 février
-1986 sur la protection des données [LCPD] 1)). Celles-ci peuvent également
-acquérir des copies de ces registres.
+1986 sur la protection des données [LCPD]1)). Celles-ci peuvent également acquérir des copies de ces registres.
 Art. 27
 Prêt
 1
-Les Archives de l’Etat peuvent prêter des archives aux autorités de
-l’administration cantonale.
+Les Archives de l’Etat peuvent prêter des archives aux autorités de l’administration cantonale.
 
 1)
 
@@ -473,12 +433,10 @@ RSB 152.04
 2
 
 A des fins de recherche scientifique, elles peuvent aussi prêter des archives à
-d’autres Archives, dans la mesure où celles-ci offrent la garantie d’un
-traitement approprié de ces documents.
+d’autres Archives, dans la mesure où celles-ci offrent la garantie d’un traitement approprié de ces documents.
 3
 
-Des archives peuvent sur demande être prêtées à l’extérieur afin d’être
-exposées
+Des archives peuvent sur demande être prêtées à l’extérieur afin d’être exposées
 a
 b
 c
@@ -487,11 +445,8 @@ s’il n’en découle aucun risque pour leur conservation;
 si le lieu d’exposition présente toutes garanties en matière de sécurité et
 si le but visé ne peut être atteint à l’aide de reproductions.
 4
-Les documents présentant une valeur historique particulière, tels que les
-manuaux du Conseil, les procès-verbaux, les terriers, les volumes faisant
-partie d’importantes séries, les chartes, les plans, les registres, sont en règle
-générale exclus du prêt. Des exceptions peuvent être consenties dans des cas
-particuliers, notamment pour des expositions d’une importance considérable.
+Les documents présentant une valeur historique particulière, tels que les manuaux du Conseil, les procès-verbaux, les terriers, les volumes faisant partie
+d’importantes séries, les chartes, les plans, les registres, sont en règle générale exclus du prêt. Des exceptions peuvent être consenties dans des cas particuliers, notamment pour des expositions d’une importance considérable.
 Art. 28
 Publications
 1
@@ -505,15 +460,11 @@ Les reproductions sont faites par les Archives de l’Etat ou commandées par
 elles.
 2
 
-Les fonds des Archives de l’Etat peuvent servir à la production de
-photocopies, de photographies, de diapositives, de microfilms ou de supports
-électroniques, dans la mesure où cela n’endommage pas les documents.
+Les fonds des Archives de l’Etat peuvent servir à la production de photocopies, de photographies, de diapositives, de microfilms ou de supports électroniques, dans la mesure où cela n’endommage pas les documents.
 3
 
 La reproduction d’unités d’archives complètes (volumes, séries, liasses, etc.)
-ainsi que d’archives restaurées, d’archives particulièrement menacées et
-d’archives reliées n’est pas autorisée. La reproduction complète de registres
-paroissiaux est réservée.
+ainsi que d’archives restaurées, d’archives particulièrement menacées et d’archives reliées n’est pas autorisée. La reproduction complète de registres paroissiaux est réservée.
 4
 
 Les reproductions sont autorisées uniquement pour un usage personnel. Les
@@ -540,9 +491,8 @@ cantonal ou l’archiviste cantonale.
 Art. 32
 Disposition transitoire
 1
-L’archivage des documents des tribunaux de première instance et des
-services de juges d’instruction est régi par les dispositions de l’ordonnance du
-6 août 1943 concernant les archives de district ) jusqu’à l’entrée en vigueur des
+L’archivage des documents des tribunaux de première instance et des services de juges d’instruction est régi par les dispositions de l’ordonnance du 6
+août 1943 concernant les archives de district ) jusqu’à l’entrée en vigueur des
 règlements de la Cour suprême et du Parquet général prévus à l’article 12
 LArch.
 Art. 33
@@ -593,11 +543,14 @@ Tableau des modifications par date de décision
 Décision
 04.11.2009
 19.02.2014
+09.11.2016
+09.11.2016
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2010
 01.06.2014
+01.01.2017
+01.01.2017
 
 Elément
 
@@ -607,12 +560,18 @@ Référence ROB
 
 Texte législatif
 Art. 11 al. 1
+Art. 21
+Art. 21 al. 1
 
 première version
 abrogé
+titre modifié
+modifié
 
 09-137
 14-28
+16-074
+16-074
 
 108.111
 
@@ -625,14 +584,19 @@ Décision
 
 Texte législatif
 Art. 11 al. 1
+Art. 21
+Art. 21 al. 1
 
 04.11.2009
 19.02.2014
+09.11.2016
+09.11.2016
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2010
 01.06.2014
+01.01.2017
+01.01.2017
 
 Modification
 
@@ -640,6 +604,10 @@ Référence ROB
 
 première version
 abrogé
+titre modifié
+modifié
 
 09-137
 14-28
+16-074
+16-074
