@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 35.02"
 title: "Règlement d'application de la loi fédérale sur le commerce itinérant"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/171746/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/171747/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31065"
 format: "pdf"
 ---
@@ -25,7 +25,7 @@ vu l'ordonnance fédérale sur le commerce itinérant, du 4 septembre 2002 (ci�
 arrête :
 Art. 1 Autorité cantonale
 1 Le département de la sécurité et de l’économie (5) est l'autorité compétente pour l'exécution des tâches dévolues au canton par la loi fédérale.
-2 Il délègue cette compétence au service du commerce (ci-après : service). (2)
+2 Il délègue cette compétence au service de police du commerce et de lutte contre le travail au noir (6) (ci-après : service). (2)
 Art. 2 (2) Compétence
 Le service est l'autorité compétente pour l'application de la loi fédérale et de l'ordonnance fédérale, sous réserve des compétences dévolues à d'autres autorités par la loi fédérale sur
 l'alcool, du 21 juin 1932.
@@ -58,12 +58,14 @@ Entrée en vigueur
 18.05.2010
 06.04.2011
 15.05.2014
+01.01.2017
 
 28.02.2006
 01.12.2007
 18.05.2010
 14.04.2011
 15.05.2014
+01.01.2017
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1)
@@ -71,3 +73,4 @@ Modifications :
 3. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 4. n.t. : 3/2
 5. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+6. n.t. : rectification selon 7C/1, B 2 05 (1/2)
