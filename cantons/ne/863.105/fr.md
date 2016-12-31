@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "863.105"
 title: "Règlement concernant l'accès aux données de l'assurance immobilière par le guichet sécurisé unique"
 lang: "fr"
-version: "2005-05-01"
-source: "https://www.lexfind.ch/tolv/58251/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/58253/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11018"
 format: "pdf"
 ---
@@ -18,9 +18,13 @@ Règlement
 concernant l'accès aux données de l'assurance
 immobilière par le guichet sécurisé unique
 
+Etat au
+er
+1 janvier 2017
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur la préservation et l’assurance des bâtiments (LAB), du 23 avril
-20031), et son règlement d’exécution (RLAB), du 1er décembre 20032);
+vu la loi sur la préservation et l’assurance des bâtiments (LAB), du 30 août
+20161), et son règlement d’exécution (RLAB), du 1er décembre 20032);
 vu la loi sur le guichet sécurisé unique (LGSU), du 28 septembre 20043), et son
 règlement d’exécution (RELGSU), du 22 décembre 20044);
 sur la proposition du conseiller d'Etat, chef du Département de la gestion du
@@ -55,9 +59,11 @@ uniquement aux données relatives à ses bâtiments.
 Le mandataire a accès aux données relatives aux bâtiments des propriétaires
 qu’il représente.
 
-FO 2005 No 29
+o
+
+FO 2005 N 29
 1)
-RSN 863.10
+Teneur selon L du 30 août 2016 (RSN 863.10; FO 2016 N° 37) avec effet au 1er janvier 2017
 2)
 RSN 863.102
 3)
@@ -121,6 +127,5 @@ Art. 6
 Le présent règlement entre en vigueur le 1er mai 2005.
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
 
 2
