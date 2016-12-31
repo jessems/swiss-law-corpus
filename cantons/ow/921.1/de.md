@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "921.1"
 title: "Einführungsgesetz zum Bundesgesetz über die Landwirtschaft sowie zum bäuerlichen Boden- und Pachtrecht"
 lang: "de"
-version: "2008-03-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/921.1/versions/184/show_as_json"
+version: "2017-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/921.1/versions/1685/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13250"
 format: "lexwork"
 ---
@@ -13,9 +13,9 @@ format: "lexwork"
 
 Einführungsgesetz<br>zum Bundesgesetz über die Landwirtschaft sowie zum bäuerlichen Boden- und Pachtrecht
 
-(kantonales Landwirtschaftsgesetz)
+(kantonales Landwirtschaftsgesetz, kLwG)
 
-vom 25.01.2008 (Stand 01.03.2008)
+vom 25.01.2008 (Stand 01.01.2017)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -57,7 +57,7 @@ beschliesst:
 - h. bestimmt weitere Massnahmen zur Qualitätsverbesserung (Art. 13 Abs. 2 dieses Gesetzes);
 - i. legt die Voraussetzungen zur Gewährung von einmaligen Innovationsbeiträgen zur Absatzförderung fest (Art. 14 Abs. 2 dieses Gesetzes);
 - k. bestimmt Auflagen und Bedingungen bei der Gewährung von Betriebshilfen (Art. 16 dieses Gesetzes) und von Investitionshilfen (Art. 17 Abs. 1 und Art. 18 dieses Gesetzes) und legt den Anteil der kantonalen Leistung (Art. 18 dieses Gesetzes) sowie Mindestbeträge fest (Art. 19 dieses Gesetzes);
-- l. bestimmt Auflagen und Bedingungen bei der Gewährung von kantonalen Beiträgen an Strukturverbesserungsmassnahmen (Art. 17 Abs. 2 und 3 dieses Gesetzes), insbesondere legt er die Beitragskriterien und die Höhe der Beiträge fest und regelt die Folgen der Zweckentfremdung sowie die Rückerstattung der Beiträge bei Nichteinhalten der Bestimmungen;
+- l. \* bestimmt Auflagen und Bedingungen bei der Gewährung von kantonalen Beiträgen an Strukturverbesserungsmassnahmen (Art. 17 Abs. 3 dieses Gesetzes), insbesondere legt er die Beitragskriterien und die Höhe der Beiträge fest und regelt die Folgen der Zweckentfremdung sowie die Rückerstattung der Beiträge bei Nichteinhalten der Bestimmungen;
 - m. regelt das Verfahren betreffend die Duldungspflicht zur Bewirtschaftung von Brachland gemäss Art. 71 LwG und betreffend die vertraglichen Landumlegungen nach Art. 101 Abs. 4 LwG;
 - n. legt die Bedingungen für die Definition eines landwirtschaftlichen Gewerbes nach Art. 5 Bst. a und Art. 7 BGBB, für die Selbstbewirtschaftung nach Art. 9 BGBB sowie für die Zerstückelung nach Art. 60 BGBB fest;
 - o. regelt die Anwendung von Art. 5 Bst. b BGBB und Art. 3 LPG für Pacht, Anteils- und Nutzungsrechte und legt den ortsüblichen Bewirtschaftungsbereich bei der Zupacht von Grundstücken nach Art. 33 Abs. 1 LPG und beim Erwerb von Grundstücken nach Art. 63 Abs. 1 Bst. d BGBB fest;
@@ -165,7 +165,7 @@ beschliesst:
 
 <sup>1</sup> Der Kanton fördert Strukturverbesserungsmassnahmen im Sinne des Bundesrechts.
 
-<sup>2</sup> Er kann eigenständig den Ersatzbau und die Sanierung von landwirtschaftlichen Betriebsleiterwohnungen im Berggebiet mit Beiträgen unterstützen.
+<sup>2</sup> … \*
 
 <sup>3</sup> Er kann eigenständig weitere Strukturverbesserungsmassnahmen in der Landwirtschaft unterstützen.
 
@@ -225,28 +225,34 @@ beschliesst:
 
 <sup>3</sup> In Bezug auf Beiträge, die nach der Verordnung über die Verbesserung der Wohnverhältnisse in Berggebieten vom 18. April 2002[^13] entrichtet wurden, gelten die Bestimmungen dieser Verordnung weiter.
 
+<sup>4</sup> Die Ausrichtung von Beiträgen an den Ersatzbau und die Sanierung von landwirtschaftlichen Betriebsleiterwohnungen im Berggebiet gemäss bisherigem Recht[^14] erfolgt längstens bis am 31. Juli 2019 und nur im Rahmen der verfügbaren finanziellen Mittel. \*
+
 ###### Art. 28 Änderung bisherigen Rechts
 
-<sup>1</sup> ...[^14]
+<sup>1</sup> ...[^15]
 
 ###### Art. 29 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Es werden aufgehoben:
 
-- a. das Einführungsgesetz zum Bundesgesetz über die Landwirtschaft (Landwirtschaftsgesetz) vom 26. Januar 2001[^15];
-- b. die Verordnung über die Verbesserung der Wohnverhältnisse in Berggebieten vom 18. April 2002[^16];
-- c. die Ausführungsbestimmungen zum Bundesgesetz über das bäuerliche Bodenrecht vom 21. Dezember 2004[^17];
-- d. die Ausführungsbestimmungen zum Bundesgesetz über die landwirtschaftliche Pacht vom 21. Dezember 2004[^18].
+- a. das Einführungsgesetz zum Bundesgesetz über die Landwirtschaft (Landwirtschaftsgesetz) vom 26. Januar 2001[^16];
+- b. die Verordnung über die Verbesserung der Wohnverhältnisse in Berggebieten vom 18. April 2002[^17];
+- c. die Ausführungsbestimmungen zum Bundesgesetz über das bäuerliche Bodenrecht vom 21. Dezember 2004[^18];
+- d. die Ausführungsbestimmungen zum Bundesgesetz über die landwirtschaftliche Pacht vom 21. Dezember 2004[^19].
 
 ###### Art. 30 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.[^19] Es unterliegt dem fakultativen Referendum.
+<sup>1</sup> Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.[^20] Es unterliegt dem fakultativen Referendum.
 
-<sup>2</sup> Dieses Gesetz ist dem Eidgenössischen Volkswirtschaftsdepartement[^20], die Bestimmungen zum bäuerlichen Boden- und Pachtrecht sind dem Eidgenössischen Justiz- und Polizeidepartement[^21] zur Kenntnis zu bringen.
+<sup>2</sup> Dieses Gesetz ist dem Eidgenössischen Volkswirtschaftsdepartement[^21], die Bestimmungen zum bäuerlichen Boden- und Pachtrecht sind dem Eidgenössischen Justiz- und Polizeidepartement[^22] zur Kenntnis zu bringen.
 
 **Informationen zum Erlass**
 
 Ursprüngliche Fundstelle: OGS 2008, 15 und 22
+
+Geändert durch:
+
+- das Gesetz über das Konsolidierungs- und Aufgabenüberprüfungspaket vom 19. Mai 2016 (OGS 2016, 35), Botschaft und Vorlage des Regierungsrats vom 15. Dezember 2015, Kantonsratssitzungen vom 14. April und 19. Mai 2016 (22.15.07), dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung WBF am 22. August 2016 zu Kenntnis gebracht, in Kraft seit 1. Januar 2017 (OGS 2016, 35 und 44)
 
 OGS 2008, 15
 
@@ -255,12 +261,18 @@ OGS 2008, 15
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 25.01.2008 | 01.03.2008 | Erlass | Erstfassung | OGS 2008, 15 |
+| 19.05.2016 | 01.01.2017 | Art. 3 Abs. 1, l. | geändert | OGS 2016, 35 |
+| 19.05.2016 | 01.01.2017 | Art. 17 Abs. 2 | aufgehoben | OGS 2016, 35 |
+| 19.05.2016 | 01.01.2017 | Art. 27 Abs. 4 | eingefügt | OGS 2016, 35 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 25.01.2008 | 01.03.2008 | Erstfassung | OGS 2008, 15 |
+| Art. 3 Abs. 1, l. | 19.05.2016 | 01.01.2017 | geändert | OGS 2016, 35 |
+| Art. 17 Abs. 2 | 19.05.2016 | 01.01.2017 | aufgehoben | OGS 2016, 35 |
+| Art. 27 Abs. 4 | 19.05.2016 | 01.01.2017 | eingefügt | OGS 2016, 35 |
 
 [^1]: SR 910.1
 [^2]: SR 211.412.11
@@ -275,11 +287,12 @@ OGS 2008, 15
 [^11]: GDB 133.21
 [^12]: GDB 310.1
 [^13]: OGS 2002, 9
-[^14]: Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und kann unter OGS 2008, 15 konsultiert werden
-[^15]: OGS 2001, 6, OGS 2001, 83, OGS 2005, 29, OGS 2007, 13
-[^16]: OGS 2002, 9
-[^17]: OGS 2004, 93
-[^18]: OGS 2004, 94
-[^19]: Vom Regierungsrat auf 1. März 2008 in Kraft gesetzt (OGS 2008, 22)
-[^20]: Art. 178 Abs. 2 LwG
-[^21]: Art. 90 Abs. 2 BGBB und Art. 58 Abs. 1 LPG
+[^14]: Art. 17 Abs. 2 dieses Gesetzes, Fassung in Kraft bis 31. Dezember 2016
+[^15]: Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und kann unter OGS 2008, 15 konsultiert werden
+[^16]: OGS 2001, 6, OGS 2001, 83, OGS 2005, 29, OGS 2007, 13
+[^17]: OGS 2002, 9
+[^18]: OGS 2004, 93
+[^19]: OGS 2004, 94
+[^20]: Vom Regierungsrat auf 1. März 2008 in Kraft gesetzt (OGS 2008, 22)
+[^21]: Art. 178 Abs. 2 LwG
+[^22]: Art. 90 Abs. 2 BGBB und Art. 58 Abs. 1 LPG
