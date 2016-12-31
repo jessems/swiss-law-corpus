@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "411.250"
 title: "Dekret über die Beteiligung der Gemeinden am Personalaufwand der Volksschulen und Kindergärten"
 lang: "de"
-version: "2014-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/411.250/versions/1927/show_as_json"
+version: "2017-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/411.250/versions/2307/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>über die Beteiligung der Gemeinden am Personalaufwand der Volksschule
 
 (Gemeindebeteiligungsdekret, GbD)
 
-Vom 22.02.2005 (Stand 01.01.2014)
+Vom 22.02.2005 (Stand 01.01.2017)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -29,7 +29,7 @@ beschliesst:
 
 - a) \* die Bruttolohnsumme der Lehr- und Schulleitungspersonen einschliesslich Stellvertretungen an Kindergärten und an der Volksschule;
 - b) die Weiterbildungskosten;
-- c) die Kosten für das Inspektorat und Mentorat;
+- c) \* die Kosten für die Schulaufsicht und das Mentorat;
 - d) \* die Sozialversicherungsbeiträge der Arbeitgeberin beziehungsweise des Arbeitgebers einschliesslich der Teuerungszulagen auf Renten und Leistungen auf Grund vorzeitiger Pensionierungen.
 
 <sup>2</sup> Massgebend sind nur diejenigen Löhne, die auf Grund der vom Kanton auf der Basis tatsächlicher Verhältnisse bewilligten Pensen anfallen. Weitergehender Personalaufwand wird den Gemeinden und Gemeindeverbänden vollumfänglich in Rechnung gestellt.
@@ -115,6 +115,7 @@ i.V. Meier
 | 08.11.2011 | 01.08.2013 | § 2 Abs. 1, lit. f) | geändert | 2013/1-06 |
 | 06.12.2011 | 01.01.2013 | § 4 Abs. 2 | geändert | 2012/6-04 |
 | 12.11.2013 | 01.01.2014 | § 4 Abs. 2 | aufgehoben | 2013/7-30 |
+| 13.09.2016 | 01.01.2017 | § 1 Abs. 1, lit. c) | geändert | 2016/7-14 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -123,6 +124,7 @@ i.V. Meier
 | Erlass | 22.02.2005 | 01.01.2006 | Erstfassung | 2005 S. 584 |
 | Erlasstitel | 12.01.2010 | 01.01.2010 | geändert | 2010 S.26 |
 | § 1 Abs. 1, lit. a) | 12.01.2010 | 01.01.2010 | geändert | 2010 S.26 |
+| § 1 Abs. 1, lit. c) | 13.09.2016 | 01.01.2017 | geändert | 2016/7-14 |
 | § 1 Abs. 1, lit. d) | 01.06.2010 | 01.01.2011 | geändert | 2010/5-10 |
 | § 2 Abs. 1 | 12.01.2010 | 01.01.2010 | geändert | 2010 S.26 |
 | § 2 Abs. 1 | 03.05.2011 | 01.08.2011 | geändert | 2011/3-24 |
