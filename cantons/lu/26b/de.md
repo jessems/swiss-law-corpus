@@ -1,89 +1,118 @@
 ---
 jurisdiction: "LU"
 number: "26b"
-title: "Verordnung über die Informatiksicherheit"
+title: "Verordnung über die Informatiksicherheit und über die Nutzung von Informatikmitteln"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/62253/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/62256/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11763"
 format: "pdf"
 ---
 
 Nr. 26b
 Verordnung
-über die Informatiksicherheit
-vom 2. Februar 2010 (Stand 1. August 2015)
+über die Informatiksicherheit und über die Nutzung
+von Informatikmitteln
+(Informatiksicherheitsverordnung)
+vom 22. November 2016 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf § 19 Absatz 3 des Informatikgesetzes vom 7. März 2005 1 und § 7 Absatz 2
-des Datenschutzgesetzes vom 2. Juli 19902,
+gestützt auf die §§ 2 Absatz 2, 19 Absatz 3, 20 Absätze 2 und 4 des Informatikgesetzes
+vom 7. März 20051, § 7 Absatz 2 des Datenschutzgesetzes vom 2. Juli 19902 sowie § 81
+des Personalgesetzes vom 26. Juni 20013,
 auf Antrag des Finanzdepartementes,
 beschliesst:
 
-1 Zweck und Geltungsbereich
+1 Allgemeine Bestimmungen
 § 1
 
 Gegenstand und Zweck
-Die Verordnung bestimmt
-a.
-die Sicherheitsanforderungen, die bei der Bearbeitung von Daten mit Informatikmitteln einzuhalten sind, sowie
-b. * das Verfahren, die Zuständigkeiten und Verantwortlichkeiten sowie den Vollzug
-zur Gewährleistung der Sicherheit von Daten, die mit Informatikmitteln bearbeitet
-werden.
+Die Verordnung bestimmt das Verfahren, die Zuständigkeiten und Verantwortlichkeiten
+sowie den Vollzug zur Gewährleistung der Sicherheit von Informationen, die mit Informatikmitteln bearbeitet werden.
+1
+
 2
-Sie bezweckt eine geordnete, wirksame und wirtschaftliche Informatiksicherheit.
-1
 
-§ 2
-
-Geltungsbereich
-Diese Verordnung gilt für die kantonale Verwaltung (einschliesslich kantonaler Schulen) und für die Gerichte.
-1
+Sie bezweckt die Regelung des sicheren und wirtschaftlichen Einsatzes von Informatikmitteln zur Erfüllung von gesetzlichen Aufgaben sowie die Wahrung der Persönlichkeitsrechte der Anwenderinnen und Anwender.
 
 1
 2
+3
 
 *
 
 SRL Nr. 26
 SRL Nr. 38
+SRL Nr. 51
 Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
 
-G 2010 21
+G 2016-54
 
 2
 
 Nr. 26b
 
-2
+§ 2
 
-Ausgenommen sind die Ausgleichskasse Luzern, die IV-Stelle Luzern, die Arbeitslosenkasse, die Gebäudeversicherung Luzern, die Luzerner Pensionskasse, die Lustat Statistik Luzern, der Verkehrsverbund Luzern, die kantonalen Spitäler (Luzerner Kantonsspital, Luzerner Psychiatrie), die Pädagogische Hochschule Luzern und die Universität. *
-3
-
-Sie gilt jedoch auch für die in Absatz 2 genannten sowie für weitere Stellen und Körperschaften, soweit diese Informatikmittel des Kantons Luzern benutzen.
-
-2 Allgemeine Bestimmungen
-§ 3
-
-Begriffe
-Der Begriff «Informatikmittel» richtet sich nach dem Informatikgesetz vom 7. März
-20053.
+Geltungsbereich
+Diese Verordnung gilt für die kantonale Verwaltung (einschliesslich kantonaler Schulen) und für die Gerichte. Soweit die Sicherheit, die Funktionsfähigkeit, die Vertraulichkeit und die Verfügbarkeit der Informatikmittel betroffen sind, unterstehen ihr auch die
+Behördenmitglieder. Ausgenommen sind die Ausgleichskasse Luzern, die IV-Stelle Luzern, die Arbeitslosenkasse, die Gebäudeversicherung Luzern, die Luzerner Pensionskasse, die Lustat Statistik Luzern, der Verkehrsverbund Luzern, die kantonalen Spitäler
+(Luzerner Kantonsspital, Luzerner Psychiatrie), die Pädagogische Hochschule Luzern
+und die Universität.
 1
 
 2
 
-Die Begriffe «Personendaten», «besonders schützenswerte Personendaten», «Inhaber
-einer Datensammlung», «Bearbeiten von Personendaten» sowie «Organ» richten sich
-nach dem Datenschutzgesetz vom 2. Juli 19904.
+Sie gilt jedoch auch für die gemäss Absatz 1 ausgenommenen sowie für weitere Stellen, Körperschaften, Organe und Anwenderinnen und Anwender, soweit diese Informatikmittel des Kantons Luzern benutzen.
 3
 
-Der Begriff «Informationen» richtet sich nach der Verordnung über die Benutzung von
-Informatikmitteln am Arbeitsplatz vom 10. Dezember 2002 5.
+Soweit diese Verordnung nichts anderes bestimmt, gelten für die Lernenden der kantonalen Schulen sinngemäss dieselben Vorschriften wie für die übrigen Anwenderinnen
+und Anwender.
+
+§ 3
+1
+
+Begriffe
+Informationen im Sinn dieser Verordnung sind Sach- und Personendaten.
+
+2
+
+Der Begriff der Informatikmittel richtet sich nach dem Informatikgesetz vom 7. März
+20054. Informatikmittel sind Geräte, Einrichtungen und Dienste, wie insbesondere Computersysteme, Computerprogramme, Kommunikationsdienste, die der elektronischen Erfassung, Verarbeitung, Speicherung, Übermittlung, Auswertung, Archivierung oder Vernichtung von Informationen dienen. Falls damit Informationen des Kantons Luzern bearbeitet werden, fallen mit Ausnahme der §§ 4, 7, 8 Absätze 1 und 2, 9-16, 18, 20, 24
+Absatz 3 und 26 auch nichtkantonale Geräte darunter.
+3
+
+Die Begriffe der Personendaten und der Organe richten sich nach dem Gesetz über den
+Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990 5.
+4
+
+Anonym bedeutet, dass keine Rückschlüsse auf eine einzelne Person möglich sind.
+
+5
+
+Protokolldaten sind sämtliche zum Zweck der Überwachung und Kontrolle nach dieser
+Verordnung notwendigen Daten.
+6
+
+Der Begriff der Leistungserbringer richtet sich nach der Informatikverordnung vom
+17. Juni 20166.
+
+4
+5
+6
+
+SRL Nr. 26
+SRL Nr. 38
+SRL Nr. 26a
+
+Nr. 26b
+
+3
 
 § 4
 
 Zuständigkeit
-Inhaber einer Datensammlung und Betreiber einer zentralen Datenbank sind verpflichtet, Informatikmittel gegen Verlust und unerwünschte Einwirkungen zu sichern und Personendaten vor unbefugtem Zugriff und unbefugter Bearbeitung zu schützen.
+Inhaber einer Datensammlung und Betreiber einer zentralen Datenbank sind verpflichtet, Informatikmittel gegen Verlust und unerwünschte Einwirkungen zu sichern und Informationen, insbesondere Personendaten, vor unbefugtem Zugriff und unbefugter Bearbeitung zu schützen.
 1
 
 2
@@ -92,413 +121,724 @@ Die Organe sind in ihrem Zuständigkeitsbereich verantwortlich für
 a.
 die Bestimmung der Schutzziele für Informationen und Informatikmittel,
 b.
-die Klassifizierung der Informationen und Informatikmittel nach den Schutzzielen,
+die Klassifizierung und Inventarisierung der Informationen und Informatikmittel
+nach den Schutzzielen,
 c.
 die Erstellung eines Massnahmenplans zur Erreichung der Schutzziele und die
 Umsetzung der Sicherheitsanforderungen,
 d.
-die Sensibilisierung ihrer Angestellten, Auftragnehmer und Drittbenutzer hinsichtlich der Informatiksicherheit,
+die Sensibilisierung der Anwenderinnen und Anwender hinsichtlich der Informatiksicherheit,
 e.
 die Kontrolle der Informatiksicherheit.
 3
 Die Dienststelle Informatik
 a.
 bewirtschaftet die Informatiksicherheitsprojekte,
-3
-4
-5
-
-SRL Nr. 26. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-SRL Nr. 38. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-SRL Nr. 26c (bis 28. Februar 2009 Nr. 38c). Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-
-Nr. 26b
 b.
-c.
-d.
-e.
-
-3
-
 unterstützt in Zusammenarbeit mit den Organisations- und Informatikbeauftragten
 die Organe bei der Einrichtung einer sicheren Informatik und der Umsetzung und
 Kontrolle der Sicherheitsmassnahmen,
+c.
 überwacht die Einhaltung der technischen Sicherheitsanforderungen,
-dokumentiert den Stand der Informatiksicherheit des Kantons Luzern,
+d.
+dokumentiert den Stand der Informatiksicherheit des Kantons Luzern und informiert darüber,
+e.
 ist Ansprechpartnerin für die Organe in Fragen der Informatiksicherheit.
 
 § 5
+
+Persönliche Verantwortung
+Alle Anwenderinnen und Anwender sind für die Verwendung ihrer Informatikmittel im
+Rahmen der geltenden Rechtsordnung und dieser Verordnung persönlich verantwortlich.
+1
+
+2
+
+Insbesondere sind sie dafür verantwortlich, dass an ihrem Arbeitsplatz und in ihrem
+Zuständigkeitsbereich die entsprechenden Vorgaben zur Gewährleistung von Datenschutz und Informationssicherheit befolgt werden.
+
+§ 6
+
+Schulungs- und Informationspflicht, Sensibilisierung
+Die Departemente, die Staatskanzlei und die Gerichte sowie die gemäss § 2 Absatz 1
+ausgenommenen und die weiteren Organe, Stellen und Körperschaften, soweit diese Informatikmittel des Kantons Luzern benutzen, sorgen dafür, dass die Anwenderinnen und
+Anwender über den richtigen Umgang mit den Informatikmitteln geschult und regelmässig informiert werden.
+1
+
+2
+
+Sie sind befugt, für ihren Zuständigkeitsbereich Weisungen über die Nutzung der Informatikmittel zu erlassen. Diese Weisungen sind dem oder der kantonalen Beauftragten
+für Informationssicherheit bekannt zu machen.
+
+4
+
+Nr. 26b
+
+3
+
+Um die Risiken durch menschlichen Irrtum, Diebstahl, Betrug oder Missbrauch von Informationen und Informatikmitteln zu verringern, sensibilisieren sie die Anwenderinnen
+und Anwender für die Informatiksicherheit. Sie stellen dabei sicher, dass diese ihre Verantwortlichkeiten in Bezug auf die Schutzziele verstehen und regelmässig über organisationseigene Regelungen und Verfahren zur Informatiksicherheit informiert werden.
+
+§ 7
 
 Schutzziele
 Für Informationen und Informatikmittel gelten folgende Schutzziele:
 a.
 Verfügbarkeit: Informationen und Informatikmittel sind zugänglich und nutzbar.
-Massgeblich sind die zulässige Ausfalldauer im Einzelfall und die Anzahl zulässiger Ausfälle pro Kalenderjahr.
+Massgeblich sind die zulässige Ausfalldauer im Einzelfall und die Anzahl zulässiger Ausfälle pro Kalenderjahr,
 b.
-Vertraulichkeit: Daten sind nur den berechtigten Personen zugänglich.
+Vertraulichkeit: Informationen sind nur den berechtigten Personen zugänglich,
 c.
-Integrität: Anwendungen und Daten sind vor unberechtigten Änderungen geschützt. Die Daten sind vollständig und richtig.
+Integrität: Informationen und Informatikmittel sind vor unberechtigten Änderungen geschützt. Die Informationen sind vollständig und richtig,
 d.
-Nachvollziehbarkeit: Eine Ereigniskette kann nachträglich nachvollzogen werden.
+Nachvollziehbarkeit: Eine Ereigniskette (z.B. hinsichtlich der Bearbeitung oder
+des Zugriffs auf Informationen) kann nachträglich nachvollzogen werden.
 2
 Die Organe und die Dienststelle Informatik sind befugt, für ihren Zuständigkeitsbereich die Schutzziele zu verfeinern und zusätzliche Weisungen zu erlassen.
 1
 
-§ 6
+§ 8
 
 Klassifizierung
 Die Informationen und Informatikmittel sind nach folgenden Kriterien zu klassifizieren:
 a.
-Verfügbarkeit: während der Bürozeiten, während erweiterter Bürozeiten und
-7 × 24 Stunden,
+Verfügbarkeit: während der Bürozeiten, während erweiterter Bürozeiten, während
+7×24 Stunden; jeweils unter Angabe der zulässigen Ausfalldauer,
 b.
-Vertraulichkeit: öffentlich, intern und geheim,
+Vertraulichkeit: öffentlich, intern, vertraulich und geheim,
 c.
 Integrität: unkritisch (bezüglich Abweichungen und Fehler tolerierbar), mittel
 (Grad der Integrität erkennbar, Fehler behebbar) und hoch (Integrität zwingend sicherzustellen),
 d.
 Nachvollziehbarkeit: keine Nachvollziehbarkeit, anonymisierte Nachvollziehbarkeit und personenbezogene Nachvollziehbarkeit.
 2
-Die Organe und die Dienststelle Informatik sind befugt, für ihren Zuständigkeitsbereich die Klassifikation zu verfeinern und zusätzliche Weisungen zu erlassen.
+Die Organe und die Dienststelle Informatik sind befugt, für ihren Zuständigkeitsbereich die Klassifikation zu verfeinern und zusätzliche Weisungen zu erlassen. Darin können Behandlungsregeln aufgenommen werden, welche von den Anwenderinnen und Anwendern im Umgang mit klassifizierten Informationen zu beachten sind.
 1
 
-§ 7
+3
+
+Vertrauliche und geheime Informationen, namentlich besonders schützenswerte Personendaten und Persönlichkeitsprofile, dürfen nur verschlüsselt übertragen und auf Endgeräten gespeichert werden. Der oder die kantonale Datenschutzbeauftragte kann für die
+Speicherung von Personendaten und Persönlichkeitsprofilen auf Endgeräten Ausnahmen
+bewilligen.
+
+Nr. 26b
+
+5
+
+§ 9
+
+Projekte
+In allen Projekten für neue Anwendungen und Systeme, mit denen vertrauliche oder
+geheime Informationen bearbeitet werden, ist ein Informationssicherheits- und Datenschutzkonzept zu erstellen. Die Dienststelle Informatik überwacht die Umsetzung der in
+den Projekten vereinbarten technischen Sicherheitsanforderungen.
+1
+
+2
+
+Die Dienststelle Informatik plant die kantonalen Informatiksicherheitsprojekte. Sie unterstützt die Organe bei der Projektierung und Einrichtung einer sicheren Informatik.
+
+§ 10
 
 Massnahmenplan
-Der Massnahmenplan dient der Erreichung der Schutzziele im Zuständigkeitsbereich
-des Organs. Die einzelnen Massnahmen richten sich nach den Sicherheitsanforderungen
-im dritten Teil dieser Verordnung. Dabei sind der Grundsatz der Verhältnismässigkeit,
-der Stand der Technik und die verfügbaren Mittel zu berücksichtigen.
+Der Massnahmenplan dient der Erreichung der Schutzziele und der Einhaltung der Sicherheitsanforderungen im Zuständigkeitsbereich der Organe. Die einzelnen Massnahmen richten sich nach den Sicherheitsanforderungen im zweiten Teil dieser Verordnung.
+Dabei sind der Grundsatz der Verhältnismässigkeit, der Stand der Technik und die verfügbaren Mittel zu berücksichtigen.
 1
 
 2
 
 Der Massnahmenplan enthält für jede Massnahme folgende Angaben:
 a.
-Schutzziele und Klassifizierung,
+Schutzziel und Geltungsbereich (bezüglich Informatikmitteln und Klassifizierung),
 b.
 Inhalt,
-
-4
 c.
-d.
-e.
-f.
-g.
-
-Nr. 26b
 Kosten,
-Verantwortlichkeiten,
+d.
+Verantwortlichkeit,
+e.
 Umsetzungsschritte und Termine,
+f.
 Restrisiko,
-Dokumentation.
-
-§ 8
-
-Sensibilisierung
-Um die Risiken durch menschlichen Irrtum, Diebstahl, Betrug oder Missbrauch von Informationen und Informatikmittel zu verringern, sensibilisieren die Organe ihre Angestellten, Auftragnehmer und Drittbenutzer für die Informatiksicherheit. Sie stellen dabei
-sicher, dass diese ihre Verantwortlichkeiten in Bezug auf die Schutzziele verstehen und
-regelmässig über organisationseigene Regelungen und Verfahren zur Informatiksicherheit informiert werden.
-1
-
-3 Sicherheitsanforderungen
-§ 9
-
-Schutz der Organisationsinfrastruktur und der zugehörigen Informationen
-1
-Zur Verhinderung von Verlust, Beschädigung und Missbrauch von Informatikmitteln
-und zur Verhinderung eines Unterbruchs von Geschäftsaktivitäten müssen die Gebäude,
-Räume und Geräte vor Sicherheitsbedrohungen und umgebungsbedingten Gefahren geschützt werden.
-
-§ 10
-
-Zugriffsschutz
-Der Zugriff auf Informationen, Informatikmittel und Daten ist in einem Zugriffskonzept zu regeln.
-1
-
-2
-
-Zur Beschränkung des Zugriffs sind die Sicherheitseinrichtungen des zentralen System-Managements zu verwendet.
-3
-
-Benutzerpasswörter für die Informatikmittel müssen den Angestellten, Auftragnehmern
-und Drittbenutzern in einem geregelten und kontrollierbaren Verfahren zugeteilt werden.
-Die Benutzerinnen und Benutzer müssen dabei auf ihre Verantwortung für die Aufrechterhaltung effektiver Zugangskontrollen, insbesondere in Bezug auf den Gebrauch des
-Passworts und die Sicherheit der Benutzergeräte, hingewiesen werden.
-4
-
-Privilegierte Zugriffsrechte dürfen nur zurückhaltend vergeben werden. Sie müssen registriert und periodisch überprüft werden.
-
-Nr. 26b
-
-5
+g.
+Dokumentation (Nachweis der Umsetzung und Wirksamkeit der Massnahme).
 
 § 11
 
-Beendigung oder Änderung der Anstellung
-Die Rechte der Angestellten, Auftragnehmer oder Drittbenutzer auf Zugang zu Informationen und Informatikmitteln müssen sofort entzogen werden, wenn ihre Anstellung, ihr Auftrag oder eine entsprechende Nutzungsvereinbarung beendet ist. Ändern
-Anstellung, Auftrag oder Nutzungsvereinbarung, sind die Zugangsrechte umgehend anzupassen.
+Überprüfung Schutzziele, Klassifizierung, Sicherheitsmassnahmen
+Die Organe überprüfen in ihrem Zuständigkeitsbereich mindestens jährlich die Schutzziele und die Klassifizierung der Informationen und Informatikmittel sowie die Einhaltung der Sicherheitsanforderungen und die Angemessenheit der Sicherheitsmassnahmen.
+Sie erstatten den Organisations- und Informatikbeauftragten und dem oder der kantonalen Beauftragten für Informationssicherheit darüber Bericht und passen den Massnahmenplan wenn nötig an. Die Prüfung ist umgehend vorzunehmen, wenn die Aufgaben,
+die Organisation oder die eingesetzten Informatikmittel eines Organs ändern. Die Organe können die Schutzziele und die Klassifizierung sowie die getroffenen Massnahmen in
+ihrem Zuständigkeitsbereich zusätzlich durch eine qualifizierte unabhängige externe
+Stelle prüfen lassen.
 1
-
-2
-
-Sicherheitsbereiche müssen durch angemessene Zutrittskontrollen geschützt sein, um
-sicherzustellen, dass nur autorisierten Personen Zutritt gewährt wird.
-
-§ 12
-
-Management der elektronischen Datenkommunikation
-Der ausgewiesene Datenkommunikationsbedarf der kantonalen Organe wird grundsätzlich über das Datenkommunikationsnetz des Kantons Luzern (LUnet) abgewickelt.
-1
-
-2
-
-Anschlüsse an verwaltungsinterne oder -externe Informationssysteme, Netzwerke und
-Anwendungen bedürfen einer Bewilligung der betroffenen Organe.
-3
-
-Die Dienststelle Informatik ist verantwortlich für die Sicherheit des LUnet. Sie kann
-Einschränkungen in der Nutzung festlegen, um die allgemeine Verfügbarkeit sicherzustellen.
-
-§ 13
-
-Datenaustausch
-Der Austausch von Informationen zwischen sämtlichen Kommunikationseinrichtungen
-hat nach einem fest geregelten, sicheren Verfahren zu erfolgen.
-1
-
-2
-
-Es sind geeignete Schutzmassnahmen zu ergreifen, um unbefugten Zugriff, Missbrauch
-und Verfälschung der Informationen während des Datenaustausches zu verhindern. Der
-Schutz muss auch beim Austausch über Organisationsgrenzen hinweg gewährleistet
-sein.
-
-§ 14
-
-Datensicherung, Sicherstellung des Geschäftsbetriebs
-Informationen und Software müssen in regelmässigen Abständen mittels Datensicherung gesichert werden.
-1
-
-2
-
-Die Funktionsfähigkeit der Datensicherungskopien ist sicherzustellen.
-
-3
-
-Es müssen Pläne entwickelt und umgesetzt werden, um bei Störungen den Betrieb aufrechtzuerhalten oder wieder herzustellen und um die Verfügbarkeit von Informatikmitteln nach Unterbrechungen oder Ausfällen von kritischen Geschäftsprozessen im erforderlichen Mass und im erforderlichen Zeitraum sicherzustellen.
-
-§ 15
-
-Entsorgung von Datenträgern
-Bei der Entsorgung sämtlicher Datenträger ist sicherzustellen, dass vorher alle Informationen entfernt werden und lizenzierte Software irreversibel überschrieben ist.
-1
-
-6
-
-Nr. 26b
-
-§ 16
-
-Mobile Datenträger und Informatikmittel sowie Telearbeit
-Für den sicheren Umgang mit mobilen Datenträgern und Informatikmitteln sind spezielle Weisungen zu erlassen. Insbesondere müssen die Weisungen vorsehen, dass Informationen vor unberechtigten Zugriffen zu schützen sind.
-1
-
-2
-
-Die Weisungen sind periodisch dem neusten Stand der Technik anzupassen.
-
-3
-
-Bei Einrichtung und Nutzung eines Telearbeitsplatzes zu Hause muss die infrastrukturelle Sicherheit gewährleistet sein. Zum Schutz der Informationen vor unbefugtem Zugriff ist dabei insbesondere sicherzustellen, dass sichere Geräte und Telekommunikationsverbindung benutzt werden.
-
-§ 17
-
-Schutz vor Schadsoftware
-Das Eindringen von Schadsoftware muss erkannt und soweit möglich verhindert werden. Es ist sicherzustellen, dass bei einem Schadensfall die Informationen und die Software wiederhergestellt werden können.
-1
-
-4 Kontrolle
-§ 18
-
-Meldung von Vorkommnissen und Schwachstellen
-Angestellte, Auftragnehmer und Drittbenutzer von Informatikmitteln sind verpflichtet,
-alle beobachteten oder vermuteten sicherheitsrelevanten Vorkommnisse den zuständigen
-Organisations- und Informatikbeauftragten ohne Verzug zu melden. Sie informieren diese auch über neu entdeckte Schwachstellen der Informatiksicherheit.
-1
-
-2
-
-Sicherheitsrelevante Vorkommnisse im Zusammenhang mit Personendaten sind auch
-dem oder der kantonalen Datenschutzbeauftragten zu melden.
-3
-
-Die Organe müssen ein Verfahren vorsehen, das eine schnelle, wirksame und planmässige Reaktion auf sicherheitsrelevante Vorkommnisse ermöglicht. Für Informationen und
-Informatikmittel mit der Klassifizierung Verfügbarkeit 7 × 24 Stunden ist ein spezielles
-Notfallkonzept zu erstellen.
-
-§ 19
-
-Überprüfung
-Die Organe überprüfen regelmässig die Schutzziele und die Klassifizierung der Informationen und Informatikmittel sowie die Einhaltung und die Angemessenheit der Sicherheitsmassnahmen. Sie erstatten dem oder der Organisations- und Informatikbeauftragten darüber Bericht und passen den Massnahmenplan wenn nötig an. Die Prüfung ist
-umgehend vorzunehmen, wenn Aufgaben, Organisation oder eingesetzte Informatikmittel eines Organs ändern. Der oder die Organisations- und Informatikbeauftragte kann die
-Schutzziele und die Klassifizierung sowie die getroffenen Massnahmen zusätzlich durch
-eine qualifizierte unabhängige externe Stelle prüfen lassen.
-1
-
-Nr. 26b
-
-7
 
 2
 
 Sicherheitsmassnahmen und Notfallkonzepte für Informationen und Informatikmittel
-mit der Klassifizierung geheim oder Verfügbarkeit 7 × 24 Stunden sind regelmässig
-durch die Organisations- und Informatikbeauftragten oder eine unabhängige externe
-Stelle zu überprüfen.
+mit der Klassifizierung «geheim» oder «Verfügbarkeit während 7x24 Stunden» sind
+jährlich durch die Organe oder eine unabhängige externe Stelle zu überprüfen.
 3
 
 Der oder die kantonale Datenschutzbeauftragte überprüft periodisch die Sicherheit, die
 Massnahmen und deren Umsetzung bei personenbezogenen Daten.
 
-§ 20
+6
 
-Protokollierung
-Es werden Protokolle erstellt, welche Benutzeraktivitäten, Systemfehler und sicherheitsrelevante Vorkommnisse festhalten. Dabei sind der Grundsatz der Verhältnismässigkeit, der Stand der Technik und die verfügbaren Mittel zu berücksichtigen. Die Protokolle sind regelmässig von unabhängigen Personen oder maschinell auszuwerten, um sicherheitsrelevante Vorkommnisse zu identifizieren.
+Nr. 26b
+
+4
+
+Die in der vorliegenden Verordnung enthaltenen Regelungen zur Klassifizierung und
+zur Behandlung klassifizierter Informationen und Informatikmittel gelten nur insofern,
+als sie den übergeordneten bundes- und kantonalrechtlichen Vorgaben zur Vertraulichkeit von Informationen und Informatikmitteln nicht widersprechen.
+
+2 Sicherheitsanforderungen
+§ 12
+
+Schutz der Infrastruktur und der Informationen
+Zur Verhinderung von Verlust, Beschädigung und Missbrauch von Informationen und
+Informatikmitteln und zur Verhinderung eines Unterbruchs von Geschäftsaktivitäten
+müssen die Gebäude, Räume und Geräte vor Sicherheitsbedrohungen und umgebungsbedingten Gefahren geschützt werden.
+1
+
+§ 13
+
+Zugriffsschutz und Zutrittskontrollen
+Der Zugriff auf Informationen und Informatikmittel sowie die Vergabe und Mutation
+von Berechtigungen sind durch die Organe in einem Zugriffskonzept zu regeln.
 1
 
 2
 
-Die Auswertung erfolgt anonym. Ist eine personenbezogene Auswertung notwendig,
-richtet sich diese nach den Vorschriften in der Verordnung über die Benutzung von Informatikmitteln am Arbeitsplatz.
+Sicherheitsbereiche müssen durch angemessene Zutrittskontrollen geschützt sein, damit sichergestellt ist, dass nur autorisierten Personen Zutritt gewährt wird.
 3
 
-Die Aufzeichnungen sind vor Verlust, Zerstörung und Fälschung zu schützen. Datenschutz, Integrität und Vertraulichkeit sind zu wahren.
+Benutzerpasswörter für die Informatikmittel müssen den Anwenderinnen und Anwendern (Angestellten, Auftragnehmern und Drittbenutzern) durch die Organe in einem geregelten und kontrollierbaren Verfahren zugeteilt werden. Die Anwenderinnen und Anwender müssen dabei auf ihre Verantwortung für die Aufrechterhaltung effektiver Zugriffskontrollen, insbesondere in Bezug auf die Nutzung des Passworts gemäss der entsprechenden Weisung zur Passwort-Policy, und auf die Sicherheit der Benutzergeräte
+hingewiesen werden.
 4
 
-Die Protokolle sind während zweier Jahre aufzubewahren. Bei personenbezogenen
-Protokollen beträgt die Aufbewahrungsfrist sechs Monate.
+Privilegierte Zugriffsrechte sowie Zugriffsrechte auf vertraulich und geheim klassifizierte Informationen und Informatikmittel dürfen nur zurückhaltend vergeben werden.
+Solche Zugriffe müssen protokolliert und die Zugriffsrechte periodisch überprüft werden.
+5
 
-4a Überprüfung des Vollzugs *
-§ 20a *
-1
-
-Der Regierungsrat und der Präsident oder die Präsidentin des Kantonsgerichtes sind für
-die Überprüfung des Vollzugs dieser Verordnung zuständig.
-
-5 Schlussbestimmungen
-§ 21
-
-Aufhebung bisherigen Recht
-Die Verordnung über die Sicherheitsgrundsätze und das Bewilligungsverfahren im Bereich des elektronischen Datenaustausches vom 23. April 1996 6 wird aufgehoben.
-1
-
+Im Rahmen der einzelnen Funktionen eines Systems oder einer Anwendung sind die jeweiligen Anforderungen an die Überprüfung der Identität des Benutzers oder der Benutzerin beziehungsweise des Systems direkt zu formulieren und entsprechend in den Systemen und Anwendungen abzubilden.
 6
 
-G 1996 65 (SRL Nr. 39b)
+Zur Authentifizierung des Benutzers oder der Benutzerin ist grundsätzlich das zentrale
+Benutzerregister zu verwenden.
+
+Nr. 26b
+
+7
+
+§ 14
+
+Entzug Zutritts- und Zugriffsrechte
+Zutritts- und Zugriffsrechte von Anwenderinnen und Anwendern, Auftragnehmern
+oder Drittbenutzern müssen von den zuständigen Organen sofort entzogen werden, wenn
+deren Anstellung, deren Auftrag oder eine entsprechende Nutzungsvereinbarung beendet
+ist. Ändern Anstellung, Auftrag oder Nutzungsvereinbarung, sind die Zutritts- und Zugriffsrechte umgehend anzupassen.
+1
+
+§ 15
+
+Management der elektronischen Datenkommunikation
+Informationen der kantonalen Organe sind grundsätzlich über das Datenkommunikationsnetz des Kantons Luzern (LUnet) auszutauschen.
+1
+
+2
+
+Anschlüsse an verwaltungsinterne oder -externe Informatikmittel, Netzwerke und Anwendungen bedürfen einer Bewilligung der betroffenen Organe. Mit einem externen
+Partner sind die seitens der Dienststelle Informatik vorgeschriebenen Sicherheitsmassnahmen schriftlich zu vereinbaren. Die Einhaltung der Sicherheitsanforderungen und die
+Angemessenheit der Sicherheitsmassnahmen ist durch die betroffenen Organe regelmässig risikobasiert zu überprüfen.
+3
+
+Die Dienststelle Informatik ist verantwortlich für die Sicherheit des LUnet. Sie kann
+Einschränkungen in der Nutzung festlegen, um die allgemeine Verfügbarkeit des LUnet
+sicherzustellen.
+4
+
+Die Dienststelle Informatik ist für die Sicherung der Netzübergänge zuständig.
+
+§ 16
+
+Datenaustausch
+Der Austausch von Informationen zwischen sämtlichen Kommunikationseinrichtungen
+hat nach den von der Dienststelle Informatik festgelegten Verfahren und Methoden zu
+erfolgen.
+1
+
+2
+
+Die Leistungserbringer ergreifen geeignete Schutzmassnahmen, um unbefugten Zugriff, Missbrauch und Verfälschung der Informationen während des Datenaustausches zu
+verhindern. Der Schutz muss auch beim Austausch über Organisationsgrenzen hinweg
+gewährleistet sein.
+3
+
+Die Kommunikationsteilnehmerinnen und -teilnehmer sind selbst dafür verantwortlich,
+dass bei der Kommunikation über LUnet die jeweiligen Vertraulichkeitsanforderungen
+eingehalten werden.
+
+§ 17
+
+Speicherung und Ablage der Informationen
+Informationen und elektronische Datenträger sind so aufzubewahren, dass sie für Unberechtigte nicht einsehbar sind. Anwenderinnen und Anwender müssen Informationen
+gemäss den geltenden Weisungen geordnet und zentral auf den dafür vorgesehenen und
+geeigneten Anwendungen und Systemen speichern und ablegen, damit sie verfügbar
+bleiben und regelmässig gesichert werden.
+1
 
 8
 
 Nr. 26b
 
-§ 22 *
+2
 
-Übergangsbestimmung
-Die Bestimmung der Schutzziele, die Klassifizierung von Informationen und Informatikmitteln und die Erstellung eines Massnahmenplans haben bis 28. Februar 2013 zu erfolgen.
+Die Dienststelle Informatik ist in alle Vorhaben, die eine temporäre oder dauerhafte
+Speicherung von Informationen des Kantons Luzern auf Systemen von Dritten
+einschliessen, frühzeitig einzubeziehen.
+
+§ 18
+
+Datensicherung, Sicherstellung des Geschäftsbetriebs
+Der Leistungserbringer stellt sicher, dass Informationen und Software in regelmässigen
+Abständen gesichert werden.
 1
 
-§ 23
+2
+
+Der Leistungserbringer ist verantwortlich dafür, dass die Funktionsfähigkeit der Datensicherungskopien regelmässig getestet wird. Bei der elektronischen Archivierung stellt
+er die Verlässlichkeit und die Authentizität der Informationen mit angemessenen organisatorischen und technischen Vorkehrungen sicher.
+3
+
+Die Organe sind dafür verantwortlich, dass Pläne entwickelt und umgesetzt werden,
+um Störungen und Ausfällen von kritischen Geschäftsprozessen im erforderlichen Umfang zu begegnen und die Verfügbarkeit der Informatikmittel in Zusammenarbeit mit
+dem Leistungserbringer sicherzustellen.
+
+§ 19
+
+Entsorgung von Datenträgern
+Defekte oder zu entsorgende Datenträger sind
+a.
+entweder der Dienststelle Informatik zu übergeben; diese stellt sicher, dass alle Informationen und lizenzierte Software irreversibel vernichtet und die Datenträger
+sicher und umweltgerecht entsorgt werden, oder
+b.
+gemäss den Vorgaben der Dienstelle Informatik zu vernichten.
 1
 
-Inkrafttreten
-Die Verordnung tritt am 1. März 2010 in Kraft. Sie ist zu veröffentlichen.
+§ 20
+
+Schutz vor Schadsoftware
+Die Leistungserbringer betreiben Infrastrukturen, mit denen das Eindringen und die
+Verbreitung von Schadsoftware erkannt und soweit möglich verhindert werden.
+1
+
+3 Nutzung und Missbrauch von Informatikmitteln
+§ 21
+
+Grundsätze für die Nutzung
+Für die Bearbeitung von Informationen des Kantons Luzern dürfen grundsätzlich nur
+kantonale Informatikmittel verwendet werden. Kantonale Schulen sind von dieser Regelung nicht betroffen.
+1
+
+2
+
+Bei der Verwendung kantonaler Informatikmittel ist zu beachten:
+a.
+Es dürfen nur kantonale Informatikmittel eingesetzt werden, die von den zuständigen Organen zugelassen werden.
+b.
+Die Informatikmittel dürfen grundsätzlich nur zur Erfüllung dienstlicher Aufgaben
+benutzt werden.
 
 Nr. 26b
 
 9
 
-Änderungstabelle - nach Paragraf
-Element
-Erlass
-§ 1 Abs. 1, b.
-§ 2 Abs. 2
-Titel 4a
-§ 20a
+c.
+
+Die Verwendung kantonaler Informatikmittel zu privaten Zwecken darf den
+Dienstbetrieb nicht erschweren oder einschränken und die Sicherheit nicht gefährden.
+d.
+Aus der privaten Nutzung kantonaler Informatikmittel kann kein Rechtsanspruch
+auf die Verfügbarkeit der Infrastruktur des Kantons Luzern und der privaten Informationen abgeleitet werden.
+e.
+Benutzernamen und Passwörter sind persönlich und nicht übertragbar. Die Passwörter sind geheim zu halten.
+3
+Die Verwendung nichtkantonaler Geräte ist von dem oder der zuständigen Organisations- und Informatikbeauftragten zu bewilligen. Dabei gilt:
+a.
+Die Dienststelle Informatik legt die mit kantonalen Informatikmitteln und nichtkantonalen Geräten nutzbaren Informatikservices in einer Weisung fest.
+b.
+Die Weisung ist periodisch dem neuesten Stand der Technik anzupassen und bedarf der Genehmigung des Gremiums der Organisationsverantwortlichen (OVG).
+c.
+Die Dienststelle Informatik lehnt die Verantwortung für allfällige auf der Infrastruktur des Kantons Luzern abgelegte nichtkantonale Informationen ab.
+d.
+Benutzernamen und Passwörter sind persönlich und nicht übertragbar. Die Passwörter sind geheim zu halten.
+4
+Bei der Verwendung nichtkantonaler Geräte ist zu beachten:
+a.
+Für nichtkantonale Geräte erlässt die Dienststelle Informatik Weisungen.
+b.
+Die Dienststelle Informatik legt die Anforderungen an zugreifende Geräte in einer
+Weisung fest, entscheidet über die zugelassenen Geräte und überprüft die Einhaltung der technischen Anforderungen.
+c.
+Den Anwenderinnen und Anwendern ist zur Kenntnis zu bringen, dass Informationen und Software auf ihren Geräten aus Sicherheitsgründen gelöscht werden können.
+d.
+Anwenderinnen und Anwender stellen sicher, dass ihr nichtkantonales Gerät kein
+Risiko für die Sicherheit und die Unversehrtheit der Infrastruktur des Kantons Luzern darstellt.
+e.
+Die Verwendung nichtkantonaler Geräte darf den Dienstbetrieb nicht erschweren
+oder einschränken.
+
 § 22
 
-Beschlussdatum
-02.02.2010
-03.07.2015
-21.05.2013
-03.07.2015
-03.07.2015
-17.01.2012
+Mobile Datenträger und Informatikmittel sowie mobiles Arbeiten
+Für den sicheren Umgang mit mobilen Datenträgern und Informatikmitteln sind von
+der Dienststelle Informatik spezielle Weisungen zu erlassen. Insbesondere müssen die
+Weisungen vorsehen, dass Informationen vor unberechtigten Zugriffen zu schützen sind,
+und festlegen, welche Informationen auf mobilen Datenträgern und Informatikmitteln
+gespeichert werden dürfen.
+1
 
-Inkrafttreten
-01.03.2010
-01.08.2015
-01.08.2013
-01.08.2015
-01.08.2015
-01.03.2012
+2
 
-Änderung
-Erstfassung
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-
-Fundstelle G
-G 2010 21
-G 2015 209
-G 2013 266
-G 2015 209
-G 2015 209
-G 2012 3
+Nutzen Anwenderinnen und Anwender einen mobilen Arbeitsplatz, haben sie sich an
+die geltenden Weisungen und Sicherheitsvorgaben zu halten. Wenn sie hoheitliche Aufgaben erfüllen, hat dies unter Ausschluss der Öffentlichkeit an den von den Organen dafür vorgeschriebenen Arbeitsorten zu erfolgen.
 
 10
 
 Nr. 26b
 
-Änderungstabelle - nach Beschlussdatum
-Beschlussdatum
-02.02.2010
-17.01.2012
-21.05.2013
-03.07.2015
-03.07.2015
-03.07.2015
+§ 23
 
-Inkrafttreten
-01.03.2010
-01.03.2012
-01.08.2013
-01.08.2015
-01.08.2015
-01.08.2015
+Feststellung von Vorkommnissen und Schwachstellen
+Alle Anwenderinnen und Anwender von Informatikmitteln des Kantons Luzern sind
+verpflichtet, beobachtete oder vermutete Vorkommnisse oder Schwachstellen, welche
+eine Gefährdung darstellen für
+a.
+die technische Sicherheit, die Funktionsfähigkeit und die Verfügbarkeit von Informatikmitteln,
+b.
+die Schutzziele gemäss § 7 dieser Verordnung oder
+c.
+den wirtschaftlichen Einsatz von Informatikmitteln,
+den zuständigen Organisations- und Informatikbeauftragten ohne Verzug zu melden.
+Diese entscheiden über das weitere Vorgehen.
+1
 
+2
+
+Vorkommnisse oder Schwachstellen im Zusammenhang mit Personendaten sind von
+den zuständigen Organisations- und Informatikbeauftragten dem oder der kantonalen
+Datenschutzbeauftragten zu melden.
+3
+
+Die zuständigen Organisations- und Informatikbeauftragten müssen ein Verfahren vorsehen, das eine schnelle, planmässige und wirksame Reaktion auf sicherheitsrelevante
+Vorkommnisse ermöglicht. Für Informationen und Informatikmittel mit Verfügbarkeit
+während 7x24 Stunden ist ein spezielles Notfallkonzept zu erstellen.
+
+§ 24
+
+Nutzung von E-Mail und Internet
+Mit E-Mail dürfen keine vertraulichen und geheimen Informationen und namentlich
+keine besonders schützenswerte Personendaten unverschlüsselt übermittelt werden.
+1
+
+2
+
+Vorbehalten bleibt das Versenden von vertraulichen und geheimen Informationen namentlich von besonders schützenswerten Personendaten ohne Verschlüsselung, soweit
+die Dateneigner der vertraulichen Informationen und bei Personendaten die betroffenen
+Personen ausdrücklich damit einverstanden sind.
+3
+
+Die private Nutzung von Internet und E-Mail ist in beschränktem Umfang zulässig. Sie
+ist auf ein Minimum zu beschränken und soll in der Regel ausserhalb der Arbeitszeiten
+stattfinden.
+
+§ 25
+
+Missbrauch der Informatikmittel
+Missbräuchlich ist jede Verwendung der Informatikmittel, die
+a.
+gegen diese Verordnung verstösst,
+b.
+gegen andere Bestimmungen der Rechtsordnung verstösst,
+c.
+Rechte Dritter verletzt.
+2
+Missbräuchlich sind insbesondere folgende absichtliche Handlungen:
+a.
+Einrichten, Anschliessen oder Installation von Informatikmitteln entgegen den Bestimmungen dieser Verordnung,
+b.
+Einloggen mit einem fremden Benutzerpasswort,
+c.
+Nutzung von Informatikservices entgegen den geltenden Weisungen,
+1
+
+Nr. 26b
+
+11
+
+d.
+
+Manipulation von Informatikmitteln des Kantons, insbesondere Änderungen an
+vorgegebenen Konfigurationseinstellungen,
+e.
+Ausnutzen von Fehlkonfigurationen,
+f.
+Vorkehrungen zur Störung des Betriebs von Computern oder Netzwerken,
+g.
+Erstellen, Speichern, Ausführen und Verbreiten von Fernsteuerungs-, Spionageund Virenprogrammen (z.B. Viren, trojanische Pferde, Würmer oder Scripte),
+h.
+Versenden von E-Mails in Täuschungs- oder Belästigungsabsicht und private
+Massenversendungen,
+i.
+Zugreifen auf Informationen mit rassistischem, sexistischem, pornografischem
+oder gewaltverherrlichendem Inhalt sowie deren Erfassung, Verarbeitung, Speicherung und Übermittlung, soweit die Handlungen nicht im Rahmen eines dienstlichen Auftrags erfolgen,
+j.
+widerrechtliches Kopieren von Informationen oder Software jeglicher Art,
+k.
+widerrechtliches Bereitstellen, Verbreiten und Verwenden von urheberrechtlich
+geschützten Werken jeglicher Art (insbes. Filme, Musik und Fotos).
+3
+Zur Gewährleistung der Sicherheit der Informatikmittel ist es dem oder der kantonalen
+Beauftragten für Informationssicherheit erlaubt, anerkannte Werkzeuge und Methoden
+für die Schwachstellenanalyse einzusetzen. Er oder sie kann eine externe Stelle mit dieser Analyse beauftragen. Der Leiter oder die Leiterin der Dienststelle Informatik ist vorgängig über die beabsichtigte Überprüfung zu informieren.
+
+§ 26
+
+Notfallzugriff auf Informationen und E-Mails
+Kann in einem dienstlichen Notfall vom betroffenen Anwender oder von der betroffenen Anwenderin nicht vorgängig die Zustimmung eingeholt werden, so kann bei den
+Organisations- und Informatikbeauftragten, beim Leiter oder bei der Leiterin der Dienststelle Informatik, bei deren Stellvertretung oder bei dem oder der kantonalen Beauftragten für Informationssicherheit Antrag gestellt werden, damit unter Aufsicht des oder der
+kantonalen Beauftragten für Informationssicherheit oder deren Stellvertretung auf das
+Postfach oder auf Dateien des persönlichen Laufwerks des Anwenders oder der Anwenderin zugegriffen werden kann, um dringend benötigte dienstliche Informationen zu beschaffen. Auf privat gekennzeichnete Unterordner, offensichtlich private oder als solche
+gekennzeichnete E-Mails oder Dateien darf nicht zugegriffen werden. Der betroffene
+Anwender oder die betroffene Anwenderin ist vom Leiter oder von der Leiterin der
+Dienststelle Informatik über den Vorgang schriftlich zu informieren.
+1
+
+4 Überwachung und Kontrollen
+§ 27
+
+Zweck von Überwachung und Kontrolle
+Die Massnahmen und Tätigkeiten zur Überwachung und Kontrolle der Informatikmittel dienen in erster Linie der Überprüfung und der Gewährleistung
+a.
+der technischen Sicherheit,
+1
+
+12
+
+Nr. 26b
+
+b.
+der Funktionsfähigkeit,
+c.
+der Verfügbarkeit der Informatikmittel.
+2
+Überwachungs- und Kontrollmassnahmen dienen zudem
+a.
+der Überprüfung und der Gewährleistung der Schutzziele gemäss § 7 dieser Verordnung,
+b.
+der Prävention des Missbrauchs von Informatikmitteln,
+c.
+dem personenbezogenen Nachweis des Missbrauchs von Informatikmitteln,
+d.
+der Sicherstellung des wirtschaftlichen Einsatzes von Informatikmitteln.
+
+§ 28
+
+Zuständigkeit für die Überwachung und Kontrolle
+Die Organe und die Dienststelle Informatik haben die Informatikmittel in ihrem Zuständigkeitsbereich zu überwachen und zu kontrollieren.
+1
+
+2
+
+Die zuständigen Organe können die Ausführung von Aufgaben im Bereich der Überwachung und Kontrolle an andere Organe oder unabhängige Dritte delegieren. Der
+Leiter oder die Leiterin der Dienststelle Informatik und der oder die Datenschutzbeauftragte sind durch die Organe vor der Delegation rechtzeitig zu orientieren.
+
+§ 29
+
+Überwachungs- und Kontrollmassnahmen
+Informatikmittel werden, soweit wirtschaftlich und technisch sinnvoll, mit geeigneten
+technischen und organisatorischen Massnahmen vor unerwünschten Einwirkungen, technischen Störungen und missbräuchlicher Nutzung geschützt. Die Wirksamkeit der technischen Massnahmen wird mit Systemüberwachungssoftware und mittels Auswertung
+von Protokolldaten gewährleistet.
+1
+
+2
+
+E-Mails inklusive Attachments und als privat gekennzeichnete Informationen dürfen
+ohne vorgängige Zustimmung der betroffenen Personen nicht gelesen werden.
+3
+
+Unzulässig sind die Erstellung und die Auswertung von Protokolldaten mit dem einzigen Zweck, personenbezogene Nutzungsprofile von Informatikmitteln zu erhalten. Ausgenommen sind Auswertungen, wenn Störungen festgestellt werden, welche die technische Sicherheit, die Funktionsfähigkeit oder die Verfügbarkeit der Informatikmittel
+ernsthaft gefährden, sowie Auswertungen bei begründetem Verdacht auf Missbrauch der
+Informatikmittel oder bei strafrechtlichen Vorfällen.
+4
+
+Technische Überwachungs- und Kontrollinstrumente sowie Filtersperren sind zulässig.
+
+5
+
+Gesicherte und archivierte Protokolldaten dürfen nur im Rahmen der gesetzlichen Vorgaben verwendet werden.
+6
+
+Protokolldaten dürfen nur anonymisiert an Dritte übergeben werden. Ist es für die Gewährleistung der technischen Sicherheit, der Funktionsfähigkeit oder der Verfügbarkeit
+der Informatikmittel zwingend, kann ausnahmsweise auf die Anonymisierung verzichtet
+werden. Vor der Übergabe von Protokolldaten an Dritte muss mit diesen eine Geheimhaltungsvereinbarung abgeschlossen werden.
+
+Nr. 26b
+
+13
+
+§ 30
+
+Anonyme Auswertungen von Protokolldaten
+Die Organisations- und Informatikverantwortlichen, der Leiter oder die Leiterin der
+Dienststelle Informatik, deren Stellvertretung und der oder die kantonale Beauftragte für
+Informationssicherheit können einzelne anonyme Auswertungen zur Überprüfung der
+Zweckerfüllung der Überwachungs- und Kontrollmassnahmen anordnen. Die eingesetzten Systemverantwortlichen sind für die Durchführung der angeordneten anonymen
+Auswertungen und für Auswertungen im Rahmen ihres dienstlichen Auftrages verantwortlich. Die Auswertungen können von der Dienststelle Informatik oder von Dritten
+manuell oder maschinell mittels spezieller Software durchgeführt werden.
+1
+
+2
+
+Anonyme Auswertungen zur Gewährleistung der technischen Sicherheit, der Funktionsfähigkeit oder der Verfügbarkeit der Informatikmittel sind uneingeschränkt erlaubt.
+
+§ 31
+
+Personenbezogene Auswertungen von Protokolldaten
+Die zuständigen Departementssekretärinnen und -sekretäre, der Staatsschreiber oder
+die Staatsschreiberin, der Präsident oder die Präsidentin des Kantonsgerichtes, der Leiter
+oder die Leiterin der Dienststelle Informatik und der oder die kantonale Beauftragte für
+Informationssicherheit können ausnahmsweise einzelne personenbezogene Auswertungen zur Gewährleistung der technischen Sicherheit, der Funktionsfähigkeit oder der Verfügbarkeit der Informatikmittel anordnen, wenn eine ernsthafte Gefährdung besteht und
+personenbezogene Auswertungen zur Störungsbehebung unumgänglich sind.
+1
+
+2
+
+Bei begründetem Verdacht auf Missbrauch von Informatikmitteln können die Departementssekretärinnen und -sekretäre, der Staatsschreiber oder die Staatsschreiberin
+und der Präsident oder die Präsidentin des Kantonsgerichtes ausnahmsweise einzelne
+personenbezogene Auswertungen anordnen, welche sich auch auf den Inhalt von EMails und auf Internetzugriffe beziehen. Über personenbezogene Auswertungen, welche
+sich auf den Inhalt von E-Mails und auf Internetzugriffe beziehen, müssen betroffene
+Personen sowie der oder die Datenschutzbeauftragte vorgängig schriftlich informiert
+werden.
+3
+
+Der Leiter oder die Leiterin der Dienststelle Informatik ist für die Durchführung von
+personenbezogenen Auswertungen zuständig. Die Auswertungen können manuell
+oder mittels spezieller Software durchgeführt werden.
+4
+
+Dem oder der Datenschutzbeauftragten und den betroffenen Personen ist nachträglich über die durchgeführten Auswertungen Bericht zu erstatten. Den betroffenen Personen sind die sie betreffenden Auswertungsresultate mitzuteilen, ausser wenn eine solche
+Auswertung im Rahmen eines Ermittlungs- oder Strafverfahrens erfolgt ist und die
+Strafprozessordnung darauf Anwendung findet.
+
+§ 32
+
+Aufbewahrung von Protokolldaten
+Protokolldaten werden mindestens sechs Monate und längstens zwei Jahre beziehungsweise spätestens bis zum Abschluss eines Straf-, Zivil- oder Verwaltungsverfahrens aufbewahrt.
+1
+
+14
+
+Nr. 26b
+
+2
+
+Personenbezogene Protokolle und Protokolldaten werden sechs Monate beziehungsweise spätestens bis zum Abschluss eines Straf-, Zivil- oder Verwaltungsverfahrens aufbewahrt und danach irreversibel vernichtet.
+3
+
+Nach Ablauf der Aufbewahrungsfrist werden die Protokolldaten gelöscht. Archiv-,
+Backup- und Sicherungsdaten bleiben davon unberührt.
+4
+
+Archiv-, Backup- und Sicherungsdaten dürfen nur innerhalb der Fristen gemäss den
+Absätzen 1 und 2 zum Zweck der Kontrolle und zur Überwachung des Nutzerverhaltens
+verwendet werden.
+
+5 Überprüfung des Vollzugs
+§ 33
+
+Vollzug
+Der Regierungsrat und der Präsident oder die Präsidentin des Kantonsgerichtes sind für
+die Überprüfung des Vollzugs dieser Verordnung mittels Auswertung von Protokolldaten
+zuständig.
+1
+
+2
+
+Die gemäss Absatz 1 zuständige Behörde kann durch den Leiter oder die Leiterin der
+Dienststelle Informatik unter den Voraussetzungen gemäss § 30 anonyme Plausibilitätskontrollen (Stichproben) über eine beschränkte vergangene oder zukünftige Benutzungsdauer durchführen lassen, um den Vollzug dieser Verordnung zu überprüfen.
+3
+
+Besteht begründeter Verdacht auf Missbrauch von Informatikmitteln, kann die gemäss
+Absatz 1 zuständige Behörde unter den Voraussetzungen gemäss § 31 personenbezogene
+Auswertungen von Protokolldaten durchführen lassen.
+
+§ 34
+
+Sanktionen
+Bei Verstoss gegen die Rechtsordnung im Zusammenhang mit der Nutzung von Informatikmitteln und bei Verstoss gegen diese Verordnung können die personalrechtlich vorgesehenen Sanktionen ergriffen werden, soweit für die betroffenen Personen das Personalrecht des Kantons Luzern anwendbar ist.
+1
+
+2
+
+Gegen Lernende der kantonalen Schulen, welche im Zusammenhang mit der Nutzung
+von Informatikmitteln gegen die Rechtsordnung oder gegen diese Verordnung verstossen, können bildungsrechtlich vorgesehene Massnahmen ergriffen werden.
+3
+
+Die Strafverfolgung und die Geltendmachung zivilrechtlicher Ansprüche bleiben vorbehalten.
+
+§ 35
+
+Umsetzungsfristen
+Die Umsetzung der §§ 15 Absatz 4, 20 und 32 Absatz 1 hat bis zum 31. Dezember
+2018 zu erfolgen.
+1
+
+Nr. 26b
+2
+
+15
+
+Die Umsetzung der §§ 8 Absatz 3 und 24 Absatz 1 hat bis zum 31. Dezember 2019 zu
+erfolgen.
+
+16
+
+Nr. 26b
+
+Änderungstabelle - nach Paragraf
 Element
 Erlass
-§ 22
-§ 2 Abs. 2
-§ 1 Abs. 1, b.
-Titel 4a
-§ 20a
+
+Beschlussdatum
+22.11.2016
+
+Inkrafttreten
+01.01.2017
 
 Änderung
 Erstfassung
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
 
 Fundstelle G
-G 2010 21
-G 2012 3
-G 2013 266
-G 2015 209
-G 2015 209
-G 2015 209
+G 2016-54
+
+Nr. 26b
+
+17
+
+Änderungstabelle - nach Beschlussdatum
+Beschlussdatum
+22.11.2016
+
+Inkrafttreten
+01.01.2017
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+Fundstelle G
+G 2016-54
