@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "640.12"
 title: "Verordnung des Regierungsrates über die Steuerschätzung der Grundstücke"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/640.12/versions/2340/show_as_json"
+version: "2017-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/640.12/versions/2342/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18110"
 format: "lexwork"
 ---
@@ -13,15 +13,15 @@ format: "lexwork"
 
 Verordnung des Regierungsrates über die Steuerschätzung der Grundstücke
 
-(Schätzungsverordnung)
+(Schätzungsverordnung; SchäV)
 
-vom 24.11.1992 (Stand 01.01.2013)
+vom 24.11.1992 (Stand 01.01.2017)
 
 # 1. Allgemeine Bestimmungen
 
 ###### § 1 Begriff
 
-<sup>1</sup> Gegenstand der Bewertung sind die Grundstücke im Sinne von Artikel 655 des Schweizerischen Zivilgesetzbuches[^1].
+<sup>1</sup> Gegenstand der Bewertung sind die Grundstücke im Sinne von Artikel 655 des Schweizerischen Zivilgesetzbuches (ZGB)[^1].
 
 ###### § 2 Umfang der Schätzung
 
@@ -29,7 +29,7 @@ vom 24.11.1992 (Stand 01.01.2013)
 
 ###### § 3 Gesamthafte Neuschätzung
 
-<sup>1</sup> Jedes Grundstück im Sinne von § 1 wird in der Regel alle 15 Jahre gesamthaft neu geschätzt. Diese Frist wird durch allfällige Zwischenschätzungen gemäss den §§ 4 und 5 nicht berührt. \*
+<sup>1</sup> Jedes nichtlandwirtschaftliche Grundstück im Sinne von § 1 wird in der Regel alle 15 Jahre gesamthaft neu geschätzt. Diese Frist wird durch allfällige Zwischenschätzungen gemäss den § 4 und § 5 nicht berührt. \*
 
 <sup>2</sup> Die Frist beginnt ungeachtet einer späteren Eröffnung in jenem Zeitpunkt zu laufen, in welchem die letzte gesamthafte Neuschätzung tatsächlich durchgeführt worden ist.
 
@@ -52,6 +52,7 @@ vom 24.11.1992 (Stand 01.01.2013)
 - 5. wenn bei land- und forstwirtschaftlichen Grundstücken in wesentlichem Ausmass eine Umstellung auf Intensivkulturen erfolgt oder diese erheblich vermehrt oder vermindert worden sind;
 - 6. wenn Bauten durch Brand oder Abbruch untergegangen sind;
 - 7. \* wenn die Gründe, die nach § 4 Ziffern 2 und 3 zu einer Zwischenschätzung Anlass gegeben haben, weggefallen sind.
+- 8. \* wenn bei land- und forstwirtschaftlichen Grundstücken eine Wertveränderung wesentlichen Ausmasses aufgrund einer Änderung der Anleitung zur Verordnung über die Schätzung des landwirtschaftlichen Ertragswertes, Anhang zur Verordnung über das bäuerliche Bodenrecht (VBB)[^2], stattgefunden hat.
 
 ###### § 6 \* Liegenschaftenschätzer
 
@@ -65,17 +66,15 @@ vom 24.11.1992 (Stand 01.01.2013)
 
 <sup>1</sup> Die Steuerschätzung wird in der Regel durch einen einzelnen Schätzer vorgenommen. \*
 
-###### § 9 Mitwirkung der Gemeinden
+###### § 9 Schätzung land- und forstwirtschaftlicher Grundstücke \*
 
-<sup>1</sup> Die Gemeindesteuerämter treffen nach Weisung der kantonalen Steuerverwaltung die erforderlichen Vorbereitungen für die Schätzung.
+<sup>1</sup> Land- und forstwirtschaftliche Grundstücke, welche zu einem landwirtschaftlichen Betrieb gehören, werden durch das Landwirtschaftsamt im Auftrag der Steuerverwaltung geschätzt. \*
 
-<sup>2</sup> Die Politischen Gemeinden stellen der Schätzungskommission auf deren Verlangen eine ortskundige Person zur Verfügung. \*
-
-<sup>3</sup> Sie orientieren die Steuerverwaltung rechtzeitig über alle in § 5 genannten Zwischenschätzungsgründe. \*
+<sup>2–3</sup> … \*
 
 ###### § 10 Mitwirkung der Grundeigentümer
 
-<sup>1</sup> Die Grundeigentümer sind im Sinne von § 157 des Steuergesetzes[^2] zur Mitwirkung bei der Schätzung verpflichtet. Sie haben den Schätzern insbesondere Zugang zum Grundstück einschliesslich der Gebäude zu ermöglichen und auf Verlangen Kauf- und Bauabrechnungen vorzulegen.
+<sup>1</sup> Die Grundeigentümer sind im Sinne von § 157 des Steuergesetzes (StG)[^3] zur Mitwirkung bei der Schätzung verpflichtet. Sie haben den Schätzern insbesondere Zugang zum Grundstück einschliesslich der Gebäude zu ermöglichen und auf Verlangen Kauf- und Bauabrechnungen vorzulegen.
 
 ###### § 11 \* Verfahren
 
@@ -87,7 +86,7 @@ vom 24.11.1992 (Stand 01.01.2013)
 
 <sup>1</sup> Der Verkehrswert eines Grundstückes bestimmt sich aus der Gesamtheit aller wertbildenden Faktoren, wie Land- und Bauwert, rechtliche Gegebenheiten, Nutzungsmöglichkeiten, tatsächliche Eigenschaften, besondere Lage und Beschaffenheit.
 
-<sup>2</sup> Der Verkehrswert wird in der Regel aus dem Ertrags- und dem Realwert ermittelt. Vorbehalten bleiben die Vorschriften der §§ 15 und 17 bis 19. \*
+<sup>2</sup> Der Verkehrswert wird in der Regel aus dem Ertrags- und dem Realwert ermittelt. Vorbehalten bleiben die Vorschriften der § 15 und § 17 bis § 19. \*
 
 ###### § 13 Ertragswert
 
@@ -163,7 +162,7 @@ vorzunehmen.
 
 ###### § 21 Ermittlung des Ertragswertes
 
-<sup>1</sup> Die Bewertung erfolgt grundsätzlich nach dem Anhang zur Verordnung des Bundesrates über die Schätzung des landwirtschaftlichen Ertragswertes (Anleitung für die Schätzung des landwirtschaftlichen Ertragswertes)[^3] in der jeweils gültigen Fassung.
+<sup>1</sup> Die Bewertung erfolgt grundsätzlich nach dem Anhang zur Verordnung des Bundesrates über die Schätzung des landwirtschaftlichen Ertragswertes (Anleitung für die Schätzung des landwirtschaftlichen Ertragswertes)[^4] in der jeweils gültigen Fassung.
 
 <sup>2</sup> … \*
 
@@ -197,13 +196,19 @@ vorzunehmen.
 |---|---|---|---|---|
 | Erlass | 24.11.1992 | 01.01.1993 | Erstfassung | 51/1992 |
 | § 3 Abs. 1 | 04.12.2012 | 01.01.2013 | geändert | 49/2012 |
+| § 3 Abs. 1 | 22.03.2016 | 01.01.2017 | geändert | 13/2016 |
 | § 4 | 21.10.2003 | 01.01.2004 | geändert | 42/2003 |
 | § 5 Abs. 1, 7. | 11.12.2007 | 01.01.2008 | geändert | 50/2007 |
+| § 5 Abs. 1, 8. | 22.03.2016 | 01.01.2017 | eingefügt | 13/2016 |
 | § 6 | 21.10.2003 | 01.01.2004 | geändert | 42/2003 |
 | § 7 | 21.10.2003 | 01.01.2004 | geändert | 42/2003 |
 | § 8 Abs. 1 | 14.12.2004 | 01.01.2005 | geändert | 50/2004 |
+| § 9 | 22.03.2016 | 01.01.2017 | Titel geändert | 13/2016 |
+| § 9 Abs. 1 | 22.03.2016 | 01.01.2017 | geändert | 13/2016 |
 | § 9 Abs. 2 | 21.10.2003 | 01.01.2004 | geändert | 42/2003 |
+| § 9 Abs. 2 | 22.03.2016 | 01.01.2017 | aufgehoben | 13/2016 |
 | § 9 Abs. 3 | 21.10.2003 | 01.01.2004 | geändert | 42/2003 |
+| § 9 Abs. 3 | 22.03.2016 | 01.01.2017 | aufgehoben | 13/2016 |
 | § 11 | 21.10.2003 | 01.01.2004 | geändert | 42/2003 |
 | § 12 Abs. 2 | 21.10.2003 | 01.01.2004 | geändert | 42/2003 |
 | § 13 Abs. 2 | 21.10.2003 | 01.01.2004 | geändert | 42/2003 |
@@ -219,5 +224,6 @@ vorzunehmen.
 | § 24 | 04.12.2012 | 01.01.2013 | aufgehoben | 49/2012 |
 
 [^1]: SR 210
-[^2]: 640.1
-[^3]: SR 211.412.123
+[^2]: SR 211.412.110
+[^3]: RB 640.1
+[^4]: Jetzt Anhang 1 der Verordnung über das bäuerliche Bodenrecht; SR 211.412.110.
