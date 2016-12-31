@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "610.111"
 title: "Ausführungsbestimmungen über den Vollzug des Finanzhaushaltsgesetzes durch den Kanton"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/68307/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/68308/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13325"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ausführungsbestimmungen
 über den Vollzug des Finanzhaushaltsgesetzes
 durch den Kanton
-vom 27. November 2012 (Stand 1. Januar 2013)
+vom 27. November 2012 (Stand 1. Januar 2017)
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 56 Absatz 3, Artikel 59 Absatz 4, Artikel 66 Absatz 3
 sowie Artikel 71 Absatz 2 des Finanzhaushaltsgesetzes vom 11. März
@@ -27,9 +27,7 @@ Zuständigkeit
 
 1
 
-Die Amtsleitungen und die Departementssekretariate sind in ihrem
-Zuständigkeitsbereich für die Einhaltung der Verpflichtungs- und
-Budgetkredite verantwortlich.
+Die Amtsleitungen und die Departementssekretariate sind in ihrem Zuständigkeitsbereich für die Einhaltung der Verpflichtungs- und Budgetkredite verantwortlich.
 Art. 2
 
 Budgetkontrolle
@@ -41,22 +39,13 @@ muss eine regelmässige und systematische Budgetkontrolle vollzogen
 werden.
 2
 
-Die
-Budgetkontrolle
-durch
-die
-Amtsleitungen
-und
-die
-Departementssekretariate erfolgt jeweils per Ende Juni, Ende September
-und Ende Dezember.
+Die Budgetkontrolle durch die Amtsleitungen und die Departementssekretariate erfolgt jeweils per Ende Juni, Ende September und Ende Dezember.
 3
 
-Die Budgetkontrolle umfasst im Wesentlichen die gegenüber dem
-Budget vorliegenden zwischenzeitlich eingetretenen Entwicklungen. Für
-die Kontrolle müssen die Kontoblätter überprüft werden.
+Die Budgetkontrolle umfasst im Wesentlichen die gegenüber dem Budget vorliegenden zwischenzeitlich eingetretenen Entwicklungen. Für die
+Kontrolle müssen die Kontoblätter überprüft werden.
 
-1
+1)
 
 GDB 610.1
 
@@ -65,30 +54,17 @@ OGS 2012, 71
 610.111
 4
 
-Wird aufgrund dieser Entwicklung per Jahresabschluss eine
-Budgetüber- oder -unterschreitung von mehr als Fr. 50 000.– pro Konto
-erwartet, so muss eine entsprechend erwartete Prognose dieser Position
-im Buchhaltungssystem der Finanzverwaltung eingesetzt und die
-entsprechende Begründung angegeben werden. Bei freien Ausgaben
-muss bei einer Budgetüberschreitung von mehr als Fr. 50 000.– vor dem
-Eingehen
-neuer
-Verpflichtungen
-nach
-Orientierung
-des
-Departementsvorstehers bzw. der Departementsvorsteherin und in
-Absprache mit der Finanzverwaltung ohne Verzug ein Nachtragskredit
-gemäss Art. 46 FHG angefordert werden.
+Wird aufgrund dieser Entwicklung per Jahresabschluss eine Budgetüber- oder -unterschreitung von mehr als Fr. 50 000.– pro Konto erwartet,
+so muss eine entsprechend erwartete Prognose dieser Position im Buchhaltungssystem der Finanzverwaltung eingesetzt und die entsprechende
+Begründung angegeben werden. Bei freien Ausgaben muss bei einer
+Budgetüberschreitung von mehr als Fr. 50 000.– vor dem Eingehen neuer
+Verpflichtungen nach Orientierung des Departementsvorstehers bzw. der
+Departementsvorsteherin und in Absprache mit der Finanzverwaltung
+ohne Verzug ein Nachtragskredit gemäss Art. 46 FHG angefordert werden.
 5
 
 Die Finanzverwaltung orientiert den Departementsvorsteher bzw. die
-Departementsvorsteherin
-über
-die
-entsprechenden
-erwarteten
-Budgetentwicklungen ihres Departementes.
+Departementsvorsteherin über die entsprechenden erwarteten Budgetentwicklungen ihres Departementes.
 1.2. Abrechnungen mit der Finanzverwaltung
 Art. 3
 
@@ -116,21 +92,12 @@ Zuständigkeit
 1
 
 Die Amtsstellen und Departemenssekretariate sowie die weiteren von
-der zuständigen Departementsvorsteherin oder dem zuständigen
-Departementsvorsteher bezeichneten Personen sind ermächtigt, in ihrem
-Zuständigkeitsbereich Zahlungen im Rahmen ihrer Ausgabenbefugnis für
-gebundene und frei bestimmbare Ausgaben zuhanden der
-Finanzverwaltung anzuweisen.
+der zuständigen Departementsvorsteherin oder dem zuständigen Departementsvorsteher bezeichneten Personen sind ermächtigt, in ihrem Zuständigkeitsbereich Zahlungen im Rahmen ihrer Ausgabenbefugnis für
+gebundene und frei bestimmbare Ausgaben zuhanden der Finanzverwaltung anzuweisen.
 2
 
-Die Departemente stellen dem Finanzdepartement und der
-Finanzkontrolle eine namentliche Liste der Anweisungsberechtigten und
-ihre
-von
-diesen
-Ausführungsbestimmungen
-abweichende
-Anweisungsbefugnis zu.
+Die Departemente stellen dem Finanzdepartement und der Finanzkontrolle eine namentliche Liste der Anweisungsberechtigten und ihre von
+diesen Ausführungsbestimmungen abweichende Anweisungsbefugnis zu.
 2
 
 610.111
@@ -140,24 +107,19 @@ Prüfung und Kontierung der Belege
 
 1
 
-Die Belege müssen von den Anweisungsberechtigten geprüft und
-kontiert werden. Dabei müssen mindestens folgende Prüfungen
-durchgeführt werden:
+Die Belege müssen von den Anweisungsberechtigten geprüft und kontiert werden. Dabei müssen mindestens folgende Prüfungen durchgeführt
+werden:
 a.
-vor der Anweisung und Kontierung wird geprüft, ob der
-entsprechende Budgetkredit vorhanden ist; der Beleg wird dann
-entsprechend kontiert;
+vor der Anweisung und Kontierung wird geprüft, ob der entsprechende Budgetkredit vorhanden ist; der Beleg wird dann entsprechend
+kontiert;
 b.
 vor der Bestätigung der materiellen Richtigkeit eines Beleges wird
 geprüft, ob die Rechnung korrekt auf den Kanton ausgestellt wurde,
-ob die auf dem Beleg verrechnete Leistung dem Auftrag
-entsprechend richtig erfolgt ist; geprüft wird auch der verrechnete
-Preis sowie die Berechtigung von Zuschlägen und Abzügen; bei
-Zahlungen ohne Gegenleistung erfolgt die materielle Prüfung
-aufgrund der Rechtsgrundlagen;
+ob die auf dem Beleg verrechnete Leistung dem Auftrag entsprechend richtig erfolgt ist; geprüft wird auch der verrechnete Preis sowie die Berechtigung von Zuschlägen und Abzügen; bei Zahlungen
+ohne Gegenleistung erfolgt die materielle Prüfung aufgrund der
+Rechtsgrundlagen;
 c.
-vor der Bestätigung der formellen Richtigkeit wird geprüft, ob der
-Beleg ordnungsgemäss erstellt ist und zwingend folgende Angaben
+vor der Bestätigung der formellen Richtigkeit wird geprüft, ob der Beleg ordnungsgemäss erstellt ist und zwingend folgende Angaben
 enthält:
 1.
 Name, Vorname und vollständige Adresse des Begünstigten
@@ -168,26 +130,21 @@ Gültige Kontoverbindung im IBAN-Format,
 Auszahlungsbetrag;
 d.
 vor der Bestätigung der rechnerischen Richtigkeit wird geprüft, ob
-die Rechenvorgänge stimmen und allfällige Rabatte und Skonti
-abgezogen worden sind.
+die Rechenvorgänge stimmen und allfällige Rabatte und Skonti abgezogen worden sind.
 2
 
 Fällt die Zahlungsanweisung unmittelbar mit der Verfügung über einen
-Kantonsbeitrag zusammen, so muss der Kantonsbeitrag auch in
-materieller Hinsicht auf die Rechtmässigkeit geprüft werden.
+Kantonsbeitrag zusammen, so muss der Kantonsbeitrag auch in materieller Hinsicht auf die Rechtmässigkeit geprüft werden.
 3
 
 Amtsstellen, welche der Mehrwertsteuer (MwSt.) unterstehen, müssen
 bei den Kreditoren-Rechnungen folgende Punkte zusätzlich überprüfen:
 a.
-den Namen und den Ort des Leistungserbringers oder der
-Leistungserbringerin, wie er oder sie im Geschäftsverkehr auftritt,
-den Hinweis, dass er oder sie im Register der steuerpflichtigen
-Personen eingetragen ist, sowie die Nummer, unter der er oder sie
-eingetragen ist;
+den Namen und den Ort des Leistungserbringers oder der Leistungserbringerin, wie er oder sie im Geschäftsverkehr auftritt, den
+Hinweis, dass er oder sie im Register der steuerpflichtigen Personen
+eingetragen ist, sowie die Nummer, unter der er oder sie eingetragen ist;
 b.
-den Namen und den Ort des Leistungsempfängers oder der
-Leistungsempfängerin, wie er oder sie im Geschäftsverkehr auftritt;
+den Namen und den Ort des Leistungsempfängers oder der Leistungsempfängerin, wie er oder sie im Geschäftsverkehr auftritt;
 c.
 Datum oder Zeitraum der Leistungserbringung, soweit diese nicht
 mit dem Rechnungsdatum übereinstimmen;
@@ -201,26 +158,15 @@ das Entgelt für die Leistung;
 f.
 
 den anwendbaren Steuersatz und den vom Entgelt geschuldeten
-Steuerbetrag; schliesst das Entgelt die Steuer ein, so genügt die
-Angabe des anwendbaren Steuersatzes.
+Steuerbetrag; schliesst das Entgelt die Steuer ein, so genügt die Angabe des anwendbaren Steuersatzes.
 
 4
 
-Die Rechnungen werden innerhalb der vereinbarten Zahlungsfrist
-beglichen. Die Auszahlung erfolgt in der Regel einmal wöchentlich,
-jeweils am Donnerstag. Rechnungen, die bis am Dienstagmorgen bei der
-Finanzverwaltung eingehen, werden für den Zahllauf vom Donnerstag
-berücksichtigt, wenn die Zahlungsfälligkeit gegeben ist.
+Die Rechnungen werden innerhalb der vereinbarten Zahlungsfrist beglichen. Die Auszahlung erfolgt in der Regel einmal wöchentlich, jeweils am
+Donnerstag. Rechnungen, die bis am Dienstagmorgen bei der Finanzverwaltung eingehen, werden für den Zahllauf vom Donnerstag berücksichtigt, wenn die Zahlungsfälligkeit gegeben ist.
 5
 
-Die materielle, formelle und rechnerische Richtigkeit wird von den
-Anweisungsberechtigten auf dem Beleg bzw. der Verfügung mit einem
-Visum bestätigt. Der Beleg bzw. die Verfügung ist departementsintern
-gegenzuzeichnen, in der Regel durch die sachbearbeitende oder eine
-zweite, anweisungsberechtigte Person, sofern er nicht der
-Departementsvorsteherin oder dem Departementsvorsteher zum
-Endvisum nach Art. 6 dieser Ausführungsbestimmungen vorgelegt
-werden muss.
+Die materielle, formelle und rechnerische Richtigkeit wird von den Anweisungsberechtigten auf dem Beleg bzw. der Verfügung mit einem Visum bestätigt. Der Beleg bzw. die Verfügung ist departementsintern gegenzuzeichnen, in der Regel durch die sachbearbeitende oder eine zweite, anweisungsberechtigte Person, sofern er nicht der Departementsvorsteherin oder dem Departementsvorsteher zum Endvisum nach Art. 6 dieser Ausführungsbestimmungen vorgelegt werden muss.
 Art. 6
 
 Endvisierung
@@ -228,31 +174,23 @@ Endvisierung
 1
 
 Die Departementsvorsteherin oder der Departementsvorsteher können
-darüber hinaus allgemein oder in besonderen Fällen verlangen, dass
-ihnen Belege zum Endvisum vorgelegt werden. In jedem Fall aber
-müssen der Departementsvorsteherin oder dem Departementsvorsteher
-zum Endvisum vorgelegt werden:
+darüber hinaus allgemein oder in besonderen Fällen verlangen, dass ihnen Belege zum Endvisum vorgelegt werden. In jedem Fall aber müssen
+der Departementsvorsteherin oder dem Departementsvorsteher zum Endvisum vorgelegt werden:
 a.
-Zahlungsanweisungen zugunsten der Amtsleiterinnen und
-Amtsleiter sowie der Departementssekretärinnen und -sekretäre
-selbst (d. h. insbesondere Spesenabrechnungen);
+Zahlungsanweisungen zugunsten der Amtsleiterinnen und Amtsleiter
+sowie der Departementssekretärinnen und -sekretäre selbst (d. h.
+insbesondere Spesenabrechnungen);
 b.
-Zahlungsanweisungen betreffend Feierlichkeiten, Empfänge und
-Ehrenkosten;
+Zahlungsanweisungen betreffend Feierlichkeiten, Empfänge und Ehrenkosten;
 c.
-Zahlungsanweisungen für gebundene und frei bestimmbare
-Ausgaben über Fr. 10 000.– im Einzelfall; vorbehalten bleiben
-weitergehende Ermächtigungen durch die Departementsvorsteherin
-oder den Departementsvorsteher, welche dem Finanzdepartement
-und der Finanzkontrolle gemäss Art. 4 Abs. 2 dieser
-Ausführungsbestimmungen gemeldet werden müssen.
+Zahlungsanweisungen für gebundene und frei bestimmbare Ausgaben über Fr. 10 000.– im Einzelfall; vorbehalten bleiben weitergehende Ermächtigungen durch die Departementsvorsteherin oder
+den Departementsvorsteher, welche dem Finanzdepartement und
+der Finanzkontrolle gemäss Art. 4 Abs. 2 dieser Ausführungsbestimmungen gemeldet werden müssen.
 2
 
 Zahlungsanweisungen zugunsten der Visumsberechtigten selbst (d. h.
 insbesondere Spesenabrechnungen) müssen der vorgesetzten Person
-zum Endvisum vorgelegt werden. Davon ausgenommen sind
-Zahlungsanweisungen zugunsten der Regierungsräte und des
-Landschreibers.
+zum Endvisum vorgelegt werden. Davon ausgenommen sind Zahlungsanweisungen zugunsten der Regierungsräte und des Landschreibers.
 
 4
 
@@ -260,14 +198,12 @@ Landschreibers.
 1.4. Übrige Bereiche
 Art. 7
 
-Büromaterial und -mobiliar, Druckaufträge sowie
-Informatikbeschaffung
+Büromaterial und -mobiliar, Druckaufträge sowie Informatikbeschaffung
 
 1
 
 Die Bestellung von Büromaterial oder Büromaschinen erfolgt über die
-von der Materialzentrale bezeichneten Lieferanten. Druckaufträge
-müssen den Anforderungen des „Corporate Designs“ entsprechen.
+von der Materialzentrale bezeichneten Lieferanten. Druckaufträge müssen den Anforderungen des „Corporate Designs“ entsprechen.
 2
 
 Die Bestellung von Büromobiliar hat in Absprache mit der Abteilung
@@ -276,9 +212,8 @@ Hochbau und Energie zu erfolgen.
 
 Für die Informatikbeschaffung, ausgenommen diejenige der Schulen, ist
 das Informatikleistungszentrum Obwalden/Nidwalden (ILZ) zuständig.
-Ebenso müssen in der Regel die Peripherie-Geräte (Kabel, Maus,
-Stecker, Tablet, Smartphones usw.) über das ILZ bezogen oder der
-Bezug mit dem ILZ abgestimmt werden.
+Ebenso müssen in der Regel die Peripherie-Geräte (Kabel, Maus, Stecker, Tablet, Smartphones usw.) über das ILZ bezogen oder der Bezug
+mit dem ILZ abgestimmt werden.
 Art. 8
 
 Gehalts- und Spesenabrechnungen
@@ -287,32 +222,23 @@ Gehalts- und Spesenabrechnungen
 
 Die Auszahlung erfolgt in der Regel am 25. des Monats. Ist der 25. des
 Monats kein Bank-Valutatag, erfolgt die Auszahlung am vorhergehenden
-Valuta-Tag. Damit variable Lohnbelege in der Lohnverarbeitung des
-entsprechenden Monats berücksichtigt werden, müssen diese bis zum 15.
+Valuta-Tag. Damit variable Lohnbelege in der Lohnverarbeitung des entsprechenden Monats berücksichtigt werden, müssen diese bis zum 15.
 des Monats bei der Finanzverwaltung eintreffen.
 2
 
-Spesenabrechnungen werden in der Regel quartalsweise mit den
-Formularen des Personalamtes abgerechnet. Amtsstellen mit
-weitergehenden Anforderungen können in Absprache mit der
-Finanzverwaltung eigene Spesenabrechnungsformulare benützen.
+Spesenabrechnungen werden in der Regel quartalsweise mit den Formularen des Personalamtes abgerechnet. Amtsstellen mit weitergehenden Anforderungen können in Absprache mit der Finanzverwaltung eigene Spesenabrechnungsformulare benützen.
 3
 
-Die Spesenabrechnungen für das letzte Quartal des Jahres müssen
-gemäss besonderer Weisung anfangs Januar bei der Finanzverwaltung
-eintreffen.
+Die Spesenabrechnungen für das letzte Quartal des Jahres müssen gemäss besonderer Weisung anfangs Januar bei der Finanzverwaltung eintreffen.
 4
 
-Bei Vereinbarungen mit unselbstständig erwerbenden Dritten gilt
-bezüglich der Abrechnung mit den Sozialversicherungen:
+Bei Vereinbarungen mit unselbstständig erwerbenden Dritten gilt bezüglich der Abrechnung mit den Sozialversicherungen:
 a.
 bei Entschädigungen unter dem jährlichen AHV-Freibeitrag werden
-die Abzüge nur getätigt, wenn das Personalamt sowie die
-Finanzverwaltung eine entsprechende Mitteilung erhalten;
+die Abzüge nur getätigt, wenn das Personalamt sowie die Finanzverwaltung eine entsprechende Mitteilung erhalten;
 b.
 bei Entschädigungen über dem jährlichen AHV-Freibetrag müssen
-die Sozialabgaben zwingend abgerechnet werden; in den
-Vereinbarungen muss darauf hingewiesen werden;
+die Sozialabgaben zwingend abgerechnet werden; in den Vereinbarungen muss darauf hingewiesen werden;
 c.
 sobald bei einem Einsatz acht Stunden pro Kalenderwoche erreicht
 werden, erfolgt die Versicherung gegen Nichtbetriebsunfall;
@@ -323,31 +249,16 @@ d.
 
 e.
 
-bei Entschädigungen von Personen mit öffentlich-rechtlichen
-Verträgen wird die Krankentaggeld-Versicherung abgerechnet. Bei
-zivilrechtlichen Verträgen (unter einem Jahr) oder bei Einsätzen
-ohne schriftlichen Vertrag erfolgt keine KrankentaggeldVersicherung;
+bei Entschädigungen von Personen mit öffentlich-rechtlichen Verträgen wird die Krankentaggeld-Versicherung abgerechnet. Bei zivilrechtlichen Verträgen (unter einem Jahr) oder bei Einsätzen ohne
+schriftlichen Vertrag erfolgt keine Krankentaggeld-Versicherung;
 Die Versicherungspflicht bei der Pensionskasse erfolgt bei Erreichen
 des Minimalbeitrages und ab einem Arbeitsverhältnis von mehr als
-drei
-Monaten
-gemäss
-dem
-Vorsorgereglement
-der
-Personalversicherungskasse Obwalden.
+drei Monaten gemäss dem Vorsorgereglement der Personalversicherungskasse Obwalden.
 
 5
 
-Bei Auftragsleistungen an selbstständig Erwerbende ist eine aktuelle
-Bestätigung
-über
-die
-selbstständige
-Erwerbstätigkeit
-ihrer
-Ausgleichskasse zu verlangen. Die Sozialabzüge sind durch diese selbst
-vorzunehmen.
+Bei Auftragsleistungen an selbstständig Erwerbende ist eine aktuelle Bestätigung über die selbstständige Erwerbstätigkeit ihrer Ausgleichskasse
+zu verlangen. Die Sozialabzüge sind durch diese selbst vorzunehmen.
 1.5. Finanzvermögen
 Art. 9
 
@@ -362,14 +273,11 @@ Finanzanlagen
 
 1
 
-Die Anlagedauer der Finanzanlagen orientiert sich grundsätzlich am
-Liquiditätsbedarf des Kantons, der sich aus der Finanzplanung ergibt.
+Die Anlagedauer der Finanzanlagen orientiert sich grundsätzlich am Liquiditätsbedarf des Kantons, der sich aus der Finanzplanung ergibt.
 2
 
 Bei den Anlagen des Finanzvermögens stehen sichere festverzinsliche
-Anlagen im Vordergrund, d. h. auf Aktien und Anlagen in
-Fremdwährungen wird verzichtet. Direktanlagen bedürfen einer
-Genehmigung des Regierungsrats.
+Anlagen im Vordergrund, d. h. auf Aktien und Anlagen in Fremdwährungen wird verzichtet. Direktanlagen bedürfen einer Genehmigung des Regierungsrats.
 3
 
 Auf den Anlagen ist ein marktkonformer Ertrag zu erwirtschaften.
@@ -379,22 +287,19 @@ Auf den Anlagen ist ein marktkonformer Ertrag zu erwirtschaften.
 Zur Vermeidung von Klumpenrisiken sind die Anlagen grundsätzlich zu
 diversifizieren. Eine Ausnahme besteht bei Banken mit Staatsgarantie.
 Art. 11
-1
 
 Bewertung
 
+1
+
 Finanzanlagen in Obligationen, Darlehen und ähnlichen Anlagen werden
-in der Regel bis zur Endfälligkeit gehalten. In diesen Fällen werden
-zinsbedingte Kursschwankungen während der Laufzeit der Anlagen nicht
-erfolgswirksam gebucht. Ausgenommen bleiben Wertberichtigungen
-aufgrund einer dauerhaften Wertminderung.
+in der Regel bis zur Endfälligkeit gehalten. In diesen Fällen werden zinsbedingte Kursschwankungen während der Laufzeit der Anlagen nicht erfolgswirksam gebucht. Ausgenommen bleiben Wertberichtigungen aufgrund einer dauerhaften Wertminderung.
+2
+
+Die Anlagen müssen im Anhang der Jahresrechnung detailliert ausgewiesen werden.
 6
 
 610.111
-2
-
-Die Anlagen müssen im Anhang der Jahresrechnung detailliert
-ausgewiesen werden.
 Art. 12
 1
 
@@ -404,22 +309,13 @@ Fonds- und Spezialfinanzierungen werden verzinst.
 
 2
 
-Erträge,
-die
-aus
-speziellen
-Anlagen
-von
-Fondsund
-Spezialfinanzierungen stammen, sind diesen gutzuschreiben. Sind die
-Fonds- und Spezialfinanzierungen nicht speziell angelegt, ist ihnen der
-Ertrag aufgrund eines marktkonformen Zinssatzes gutzuschreiben.
+Erträge, die aus speziellen Anlagen von Fonds- und Spezialfinanzierungen stammen, sind diesen gutzuschreiben. Sind die Fonds- und Spezialfinanzierungen nicht speziell angelegt, ist ihnen der Ertrag aufgrund eines
+marktkonformen Zinssatzes gutzuschreiben.
 3
 
-Der marktkonforme Zinssatz richtet sich nach der Rendite der
-zehnjährigen Schweizer Bundesobligationen. Es gilt das arithmetische
-Mittel der vorangehenden zwölf Monatswerte Oktober bis September,
-veröffentlicht durch die Schweizerische Nationalbank.
+Der marktkonforme Zinssatz richtet sich nach der Rendite der dreijährigen Schweizer Bundesobligationen. Es gilt das arithmetische Mittel der
+vorangehenden zwölf Monatswerte Oktober bis September, veröffentlicht
+durch die Schweizerische Nationalbank. *
 1.6. Jahresabschluss
 Art. 13
 
@@ -436,17 +332,13 @@ Inventare
 
 1
 
-Die Inventarführung dient der Kontrolle und der Übersicht über die
-vorhandenen Vermögenswerte.
+Die Inventarführung dient der Kontrolle und der Übersicht über die vorhandenen Vermögenswerte.
 2
 
-Die Sachinventare sind laufend nachzuführen und auf Ende der
-Rechnungsperiode dem zuständigen Departement zu melden.
+Die Sachinventare sind laufend nachzuführen und auf Ende der Rechnungsperiode dem zuständigen Departement zu melden.
 3
 
-Die Inventur ist in der Regel jährlich per 31. Dezember von den
-Verwaltungseinheiten über die massgeblichen Werte, Sachen und Vorräte
-zu erstellen.
+Die Inventur ist in der Regel jährlich per 31. Dezember von den Verwaltungseinheiten über die massgeblichen Werte, Sachen und Vorräte zu erstellen.
 4
 
 Als massgeblich werden Werte, Sachen und Vorräte im Einzelfall von
@@ -458,8 +350,8 @@ Vollständigkeitserklärung
 1
 
 Die Amtsleitungen und Departementssekretariate bestätigen gegenüber
-der Finanzverwaltung und zuhanden der Finanzkontrolle die
-Vollständigkeit der Jahresrechnung in ihrem Amtsbereich.
+der Finanzverwaltung und zuhanden der Finanzkontrolle die Vollständigkeit der Jahresrechnung in ihrem Amtsbereich.
+
 7
 
 610.111
@@ -474,13 +366,11 @@ Auf eine generelle Einführung einer Kosten- und Leistungsrechnung wird
 verzichtet.
 2
 
-Sie kann für jene Verwaltungsbereiche erstellt werden, welche ein
-ausgewiesenes Bedürfnis haben. In diesem Falle richtet sie sich in erster
-Linie nach den Bedürfnissen der Führung dieses Verwaltungsbereichs.
+Sie kann für jene Verwaltungsbereiche erstellt werden, welche ein ausgewiesenes Bedürfnis haben. In diesem Falle richtet sie sich in erster Linie nach den Bedürfnissen der Führung dieses Verwaltungsbereichs.
 3
 
-Über die ganze Verwaltung wird eine Kostenstellenrechnung geführt.
-Die Gliederung der Kostenstellen folgt dabei der Organisationsstruktur der
+Über die ganze Verwaltung wird eine Kostenstellenrechnung geführt. Die
+Gliederung der Kostenstellen folgt dabei der Organisationsstruktur der
 Verwaltung und ist dabei bis auf Stufe Abteilung einzuhalten. Die Totale
 werden dabei pro Departement und Amtsstelle zusammengefasst.
 Art. 17
@@ -489,26 +379,22 @@ Leistungsverrechnung
 
 1
 
-Um auf Stufe der Kostenstellenrechnung eine entsprechende
-Kostenwahrheit zu erzielen, sind die anfallenden Kosten wo möglich
-entsprechend zuzuteilen, z.B. bei den Personalkosten, den Sachkosten,
-den EDV-Kosten, den kalkulatorischen Mietkosten und den
-Abschreibungen. Auf die Aufteilung tiefer Beträge oder auf Bereiche,
-deren Aufteilung einen unverhältnismässigen Aufwand nach sich ziehen
-würde, kann verzichtet werden.
+Um auf Stufe der Kostenstellenrechnung eine entsprechende Kostenwahrheit zu erzielen, sind die anfallenden Kosten wo möglich entsprechend zuzuteilen, z.B. bei den Personalkosten, den Sachkosten, den
+EDV-Kosten, den kalkulatorischen Mietkosten und den Abschreibungen.
+Auf die Aufteilung tiefer Beträge oder auf Bereiche, deren Aufteilung einen
+unverhältnismässigen Aufwand nach sich ziehen würde, kann verzichtet
+werden.
 2
 
 Die interne departementsübergreifende Leistungsverrechnung zwischen
 den Verwaltungseinheiten erfolgt in der Regel:
 a.
-wo der Verrechnungsbetrag jährlich mindestens Fr. 10 000.–
-übersteigt;
+wo der Verrechnungsbetrag jährlich mindestens Fr. 10 000.– übersteigt;
 b.
 wo der Minimalbetrag nicht durch hoheitliche Tätigkeiten tangiert
 wird oder;
 c.
-wenn die Leistung im Rahmen einer Zusammenarbeit an Dritte
-verrechnet werden kann.
+wenn die Leistung im Rahmen einer Zusammenarbeit an Dritte verrechnet werden kann.
 3. Konsolidierung
 Art. 18
 1
@@ -524,10 +410,9 @@ verzichtet.
 610.111
 2
 
-Die Finanzverwaltung führt im Anhang zur Jahresrechnung einen
-Beteiligungsspiegel für Gesellschaften, an denen der Kanton mit mehr als
-zwei Prozent am Gesellschaftskapital beteiligt ist oder die vollumfänglich
-der öffentlichen Hand gehören.
+Die Finanzverwaltung führt im Anhang zur Jahresrechnung einen Beteiligungsspiegel für Gesellschaften, an denen der Kanton mit mehr als zwei
+Prozent am Gesellschaftskapital beteiligt ist oder die vollumfänglich der
+öffentlichen Hand gehören.
 3
 
 Der Beteiligungsspiegel umfasst in der Regel folgende Angaben:
@@ -552,22 +437,18 @@ Umfang
 
 1
 
-Der Regierungsrat legt die für das Verwaltungscontrolling
-massgebenden Kennzahlen anlässlich der Amtsdauerplanung und der
-Integrierten Aufgaben- und Finanzplanung fest.
+Der Regierungsrat legt die für das Verwaltungscontrolling massgebenden Kennzahlen anlässlich der Amtsdauerplanung und der Integrierten
+Aufgaben- und Finanzplanung fest.
 2
 
-Die Kennzahlen werden mit Bezug auf die strategischen Leitideen
-klassifiziert und die wichtigsten Kennzahlen zusammen mit dem
-Geschäftsbericht veröffentlicht.
+Die Kennzahlen werden mit Bezug auf die strategischen Leitideen klassifiziert und die wichtigsten Kennzahlen zusammen mit dem Geschäftsbericht veröffentlicht.
 3
 
 Im August und November muss der Regierungsrat über die wichtigsten
 Kennzahlen informiert werden.
 4
 
-Die Departemente legen die weitergehenden Kennzahlen und ihre
-Verwendung selbstständig fest.
+Die Departemente legen die weitergehenden Kennzahlen und ihre Verwendung selbstständig fest.
 5. Internes Kontrollsystem (IKS)
 Art. 20
 
@@ -587,10 +468,8 @@ Verantwortlichkeiten
 
 1
 
-Die Amtsleitungen sowie die Departementssekretariate tragen die
-Gesamtverantwortung für die Einführung, den Einsatz, die Umsetzung
-und die Überwachung des IKS in ihrem Bereich. Sie sind primär für die
-operative Ausgestaltung und Steuerung des IKS zuständig.
+Die Amtsleitungen sowie die Departementssekretariate tragen die Gesamtverantwortung für die Einführung, den Einsatz, die Umsetzung und
+die Überwachung des IKS in ihrem Bereich. Sie sind primär für die operative Ausgestaltung und Steuerung des IKS zuständig.
 Art. 22
 
 Aufhebung bisherigen Rechts
@@ -599,24 +478,11 @@ Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
 a.
-die Ausführungsbestimmungen über das verwaltungsinterne
-Zahlungsanweisungs- und Bestellverfahren vom 25. April 2000 2);
+die Ausführungsbestimmungen über das verwaltungsinterne Zahlungsanweisungs- und Bestellverfahren vom 25. April 2000 2);
 b.
-die
-Weisung
-des
-Finanzdepartementes
-über
-die
-Voranschlagskreditkontrolle vom 18. Februar 1993 3);
+die Weisung des Finanzdepartementes über die Voranschlagskreditkontrolle vom 18. Februar 19933);
 c.
-die
-Weisungen
-des
-Finanzdepartementes
-über
-das
-Anweisungsverfahren vom 22. April 20084).
+die Weisungen des Finanzdepartementes über das Anweisungsverfahren vom 22. April 20084).
 Art. 23
 1
 
@@ -624,9 +490,15 @@ Inkrafttreten
 
 Diese Ausführungsbestimmungen treten am 1. Januar 2013 in Kraft.
 
-2
-3
-4
+Informationen zum Erlass
+Ursprüngliche Fundstelle: OGS 2012, 17
+Ursprüngliches Inkrafttreten: 1. Januar 2013
+Geändert durch:
+- Ausführungsbestimmungen über das Konsolidierung- und Aufgabenüberprüfungspaket vom 8. November 2016 (OGS 2016, 64)
+
+2)
+3)
+4)
 
 10
 
@@ -648,14 +520,19 @@ Element
 Fundstelle
 
 27.11.2012
+08.11.2016
 
 01.01.2013
+01.01.2017
 
 Erlass
+Art. 12 Abs. 3
 
 Erstfassung
+geändert
 
 OGS 2012, 71
+OGS 2016, 64
 
 11
 
@@ -673,13 +550,18 @@ Inkrafttreten
 Fundstelle
 
 Erlass
+Art. 12 Abs. 3
 
 27.11.2012
+08.11.2016
 
 01.01.2013
+01.01.2017
 
 Erstfassung
+geändert
 
 OGS 2012, 71
+OGS 2016, 64
 
 12
