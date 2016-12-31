@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "834.2.41"
 title: "Verordnung über die Liste der Pflegeheime des Kantons Freiburg"
 lang: "fr"
-version: "2015-09-01"
-source: "https://www.lexfind.ch/tolv/23364/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/23368/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5317"
 format: "pdf"
 ---
@@ -52,7 +52,7 @@ Lits longs séjours
 70
 87
 32
-68
+100
 
 1
 
@@ -63,23 +63,21 @@ Liste des établissements médico-sociaux – O
 1.7 Résidence Les Epinettes, 1723 Marly
 1.8 Résidence Saint-Martin, 1741 Cottens
 1.9 Home du Gibloux, 1726 Farvagny
-1.10 Le Manoir, 1762 Givisiez
+1.10 Résidence Le Manoir, 1762 Givisiez
 1.11 Villa Beausite, 1700 Fribourg
-1.12 Maison Sainte Jeanne-Antide, 1762 Givisiez
-
-50
-102
-48
-55
-80
-32
-
+1.12 …
 Lits courts séjours
 1.2 EMS La Providence, 1700 Fribourg
 1.5 Foyer La Rose d’Automne, 1752 Villars-sur-Glâne
 1.6 Résidence Les Martinets, 1752 Villars-sur-Glâne
 1.8 Résidence Saint-Martin, 1741 Cottens
 1.11 Villa Beausite, 1700 Fribourg
+
+50
+102
+71
+87
+80
 
 19
 4
@@ -113,13 +111,13 @@ Lits longs séjours
 3186 Düdingen ; Pflegeheim Auried, 3175 Flamatt ;
 Pflegeheim Bachtela, 3178 Bösingen)
 
-93
+90
 
 34
-44
 45
+46
 
-159
+160
 
 2
 
@@ -147,10 +145,10 @@ Places en foyer de jour
 3186 Düdingen)
 3
 
-3
+2
 
 1
-1
+2
 3
 2
 6
