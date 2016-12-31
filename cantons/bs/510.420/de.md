@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "510.420"
 title: "Verordnung über die Meldung von gefährdenden Personen im Rahmen eines Pilotversuchs («Erweiterte Gefährderansprache»)"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/180778/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/180781/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32096"
 format: "pdf"
 ---
@@ -16,9 +16,9 @@ Erweiterte Gefährderansprache: Verordnung
 Verordnung über die Meldung von gefährdenden Personen im
 Rahmen eines Pilotversuchs («Erweiterte
 Gefährderansprache»)
-Vom 25. August 2015 (Stand 1. Januar 2016)
+Vom 25. August 2015 (Stand 1. Januar 2017)
 Der Regierungsrat des Kantons Basel-Stadt beschliesst:
-§ 1.
+§ 1
 
 Zweck
 
@@ -33,7 +33,7 @@ zur Vermeidung von physischer Gewalt teilnehmen. Weitere Ziele
 sind die Evaluation der Tauglichkeit der Voraussetzungen zur Meldung von Personen gemäss § 2 dieser Verordnung und die Überprüfung der Tauglichkeit und Notwendigkeit der übermittelten Informationen an die zuständige Beratungsstelle.
 1
 
-§ 2.
+§ 2
 
 Voraussetzungen zur Meldung einer Person
 
@@ -50,14 +50,14 @@ c)
 Es liegt ein Antragsdelikt mit Strafantrag vor.
 1
 
-§ 3.
+§ 3
 
 Übermittlung von Informationen
 
 Die Polizei übermittelt der zuständigen Beratungsstelle den Polizeirapport.
 1
 
-§ 4.
+§ 4
 
 Übermittlung von Informationen bei weggewiesenen und
 mit einem Rückkehrverbot belegten Personen
@@ -68,7 +68,7 @@ Die Polizei übermittelt der zuständigen Beratungsstelle dieselben Informatione
 1
 
 510.420
-§ 5.
+§ 5
 
 Polizei
 
@@ -78,7 +78,7 @@ Die zuständige Beratungsstelle nimmt mit der gefährdenden Person
 Kontakt auf und schlägt eine kostenlose Gewaltberatung auf freiwilliger Basis vor.
 1
 
-§ 6.
+§ 6
 
 Schutz der Personendaten
 
@@ -86,7 +86,7 @@ Die übermittelten Informationen dürfen nur von der zuständigen
 Beratungsstelle bearbeitet werden. Dazu muss die zuständige Beratungsstelle ein Datenschutzkonzept erstellen, das aufzeigt, wie die Informationen bearbeitet und adäquat geschützt werden. Zudem werden Stichprobenkontrollen im Rahmen der Evaluation durchgeführt.
 1
 
-§ 7.
+§ 7
 
 Vernichtung der Informationen
 
@@ -94,14 +94,14 @@ Wünscht eine Person keine Beratung, werden alle Informationen von
 der zuständigen Beratungsstelle vernichtet.
 1
 
-§ 8.
+§ 8
 1
 
 Dauer des Pilotversuchs
 
-Der Pilotversuch dauert vom 1. Januar bis 31. Dezember 2016.
+Der Pilotversuch dauert vom 1. Januar 2016 bis 31. Dezember 2018. 1)
 
-§ 9.
+§ 9
 
 Evaluation
 
@@ -111,4 +111,8 @@ Das Justiz- und Sicherheitsdepartment berichtet dem Regierungsrat
 
 Diese Verordnung ist zu publizieren; sie wird per 1. Januar 2016 wirksam.
 
+1)
+
 2
+
+Fassung vom 25. August 2015, wirksam seit 1. Januar 2017 (KB 29.12.2016)
