@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511"
 title: "Règlement général d'application de la loi sur le statut de la fonction publique"
 lang: "fr"
-version: "2016-03-01"
-source: "https://www.lexfind.ch/tolv/55307/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/55309/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10413"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ d'application de la loi sur le statut de la fonction publique
 
 Etat au
 er
-1 mars 2016
+1 janvier 2017
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
