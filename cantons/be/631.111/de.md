@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "631.111"
 title: "Verordnung über den Finanz- und Lastenausgleich"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/110601/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/110604/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20650"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über den Finanz- und Lastenausgleich (FILAV)
-vom 22.08.2001 (Stand 01.01.2015)
+vom 22.08.2001 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 52 des Gesetzes vom 27. November 2000 über den Finanzund Lastenausgleich (FILAG1)),
@@ -575,8 +575,8 @@ BSG 821.1
 T2 Übergangsbestimmungen der Änderung vom 02.04.2014 *
 Art. T2-1 *
 1
-Die Gemeindestrassenlängen werden bei der Berechnung des geografisch-topografischen Zuschusses nach dem Inkrafttreten dieser Änderung wie
-folgt gewichtet:
+Die Gemeindestrassenlängen werden bei der Berechnung des geografischtopografischen Zuschusses nach dem Inkrafttreten dieser Änderung wie folgt
+gewichtet:
 a
 
 im ersten Jahr: Strassenlängen nach neuer Klassierung zu einem Drittel
@@ -588,6 +588,22 @@ und Strassenlängen nach bisheriger Klassierung zu einem Drittel.
 Massgebend für die Gemeindestrassenlängen nach bisheriger Klassierung ist
 der Stand per 30. Juni 2013 der Gemeindestrassen erster bis dritter Klasse gemäss der auf dem Strassendatensatz 2008 basierenden Einstufung durch das
 Bundesamt für Landestopografie.
+
+T3 Übergangsbestimmungen der Änderung vom 26.10.2016 *
+Art. T3-1 *
+1
+Die finanzielle Situation von Gemeinden im Sinne von Artikel 19 berechnet
+sich wie folgt:
+a
+
+b
+
+Im Vollzugsjahr 2017 gilt Anhang 1 Buchstabe F für die Grundlagenjahre
+2014 und 2015 in der Fassung vor dem Inkrafttreten dieser Änderung
+(Fassung gemäss HRM1) und für das Grundlagenjahr 2016 in der Fassung nach Inkrafttreten dieser Änderung (Zahlen gemäss HRM2).
+Im Vollzugsjahr 2018 gilt Anhang 1 Buchstabe F für das Grundlagenjahr
+2015 in der Fassung vor dem Inkrafttreten dieser Änderung (Fassung gemäss HRM1) und für die Grundlagenjahre 2016 und 2017 in der Fassung
+nach Inkrafttreten dieser Änderung (Zahlen gemäss HRM2).
 
 Bern, 22. August 2001
 
@@ -866,6 +882,7 @@ Beschluss
 29.10.2014
 29.10.2014
 29.10.2014
+26.10.2016
 
 14
 Inkrafttreten
@@ -900,10 +917,10 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
-01.01.2012
 01.08.2012
 01.01.2012
 01.01.2012
+01.01.2012
 01.08.2012
 01.08.2012
 01.01.2015
@@ -913,6 +930,7 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2017
 
 Element
 Art. 17 Abs. 3
@@ -959,6 +977,7 @@ Art. 16 Abs. 1
 Art. 16 Abs. 2, c
 Art. 17 Abs. 1
 Art. 18 Abs. 3
+Titel T3
 
 Änderung
 eingefügt
@@ -1005,6 +1024,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 
 BAG-Fundstelle
 11-123 | 12-12
@@ -1051,10 +1071,33 @@ BAG-Fundstelle
 14-100
 14-100
 14-100
+16-067
 
 15
+Beschluss
+26.10.2016
+26.10.2016
 
 631.111
+Inkrafttreten
+01.01.2017
+01.01.2017
+
+Element
+Art. T3-1
+Anhang 1
+
+Änderung
+eingefügt
+Inhalt geändert
+
+BAG-Fundstelle
+16-067
+16-067
+
+631.111
+
+16
 
 Änderungstabelle - nach Artikel
 Element
@@ -1277,7 +1320,7 @@ BAG-Fundstelle
 11-123 | 12-12
 11-123 | 12-12
 
-631.111
+17
 Element
 Art. 16 Abs. 2, c
 Art. 16 Abs. 2, d
@@ -1321,10 +1364,11 @@ Titel T1
 Art. T1-1
 Titel T2
 Art. T2-1
-Anhang 1
+Titel T3
+Art. T3-1
 Anhang 1
 
-16
+631.111
 Beschluss
 29.10.2014
 26.10.2011
@@ -1368,7 +1412,8 @@ Beschluss
 26.10.2011
 02.04.2014
 02.04.2014
-26.10.2011
+26.10.2016
+26.10.2016
 26.10.2011
 
 Inkrafttreten
@@ -1414,8 +1459,9 @@ Inkrafttreten
 01.01.2012
 01.01.2015
 01.01.2015
+01.01.2017
+01.01.2017
 01.01.2012
-01.08.2012
 
 Änderung
 geändert
@@ -1460,7 +1506,8 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-Inhalt geändert
+eingefügt
+eingefügt
 Inhalt geändert
 
 BAG-Fundstelle
@@ -1506,15 +1553,38 @@ BAG-Fundstelle
 11-123 | 12-12
 14-37
 14-37
+16-067
+16-067
 11-123 | 12-12
+
+631.111
+Element
+Anhang 1
+Anhang 1
+
+18
+Beschluss
+26.10.2011
+26.10.2016
+
+Inkrafttreten
+01.08.2012
+01.01.2017
+
+Änderung
+Inhalt geändert
+Inhalt geändert
+
+BAG-Fundstelle
 11-123 | 12-12
+16-067
 
 1
 
 631.111-A1
 
 Anhang 1
-(Stand 01.01.2012)
+(Stand 01.01.2017)
 
 A Zuschuss Fläche (Art. 12)
 Schlüsselzahl
@@ -1612,8 +1682,8 @@ Kosten
 yg = 1223 x (AAusg) + 13546 x (AArbg) + 3416 x (AELg) + 233
 Bevg x (ỹg – ỹMin)
 Index Zg =
-
-∑ N1 Bevg x (ỹg – ỹMin)
+N
+∑ 1 Bevg x (ỹg – ỹMin)
 
 3
 
@@ -1720,10 +1790,6 @@ Kostenanteil nach Schülerzahl der Gemeinde g in CHF
 Basisanteil der Gemeinde g in CHF
 Indexierter Anteil der Gemeinde g in CHF
 
-5
-
-631.111-A1
-
 E Schullastenindex (Art. 17b)
 Regressionsgleichung zur Berechnung der abgeltungsberechtigten
 Kosten
@@ -1745,15 +1811,19 @@ SLIg
 MKg
 SF
 SBnormg
-Schg
-StrEg
-SchEg
-SchFg
 
 Wert des Schullastenindexes der Gemeinde g (Zuschlagsfaktor)
 Mehrkosten der Gemeinde g (im Vergleich zu den minimalen Kosten)
 Skalierungsfaktor für Unterschied Wohnort-/Standortschüler
 Schülerbeiträge in der Gemeinde g (Basis Normkosten)
+
+5
+Schg
+StrEg
+SchEg
+SchFg
+
+631.111-A1
 Anzahl Schüler mit gesetzlichem Wohnsitz in der Gemeinde g
 Strassenlänge pro Einwohner der Gemeinde g
 Anzahl Schüler pro Einwohner der Gemeinde g
@@ -1763,27 +1833,23 @@ F Kennzahlenmix und Kürzungsfaktor (Art. 19)
 Kennzahlen
 ZBAg =
 
-(Nettozinsen x 100)
-Finanzertrag
+(Nettozinsaufwand x 100)
+Laufender Ertrag
 
 NZBg =
 
-(Zinsen netto x 100)
+(Finanzaufwand netto x 100)
 Direkter Steuerertrag
 
 BVAg =
 
 (Bruttoschulden x 100)
-Finanzertrag
+Laufender Ertrag
 
 BSKg =
 
-Eigenkapital oder Bilanzfehlbetrag
+massgebendes Eigenkapital
 Wohnbevölkerung
-
-6
-
-631.111-A1
 
 Wobei
 ZBAg
@@ -1791,143 +1857,201 @@ NZBg
 BVAg
 BSKg
 
-Kennzahl «Zinsbelastungsanteil» der Gemeinde g
-Kennzahl «Nettozinsbelastungsanteil» der Gemeinde g
-Kennzahl «Bruttoverschuldungsanteil» der Gemeinde g
-Kennzahl «Bilanzsituation pro Kopf» der Gemeinde g
+Kennzahl „Zinsbelastungsanteil“ der Gemeinde g
+Kennzahl „Nettozinsbelastungsanteil“ der Gemeinde g
+Kennzahl „Bruttoverschuldungsanteil“ der Gemeinde g
+Kennzahl „Bilanzsituation pro Kopf“ der Gemeinde g
 
-Finanzertrag
+6
+
+631.111-A1
+
+Laufender Ertrag
 Rubrik
-Ertrag Laufende Rechnung
-Durchlaufende Beiträge
-Entnahmen aus Spezialfinanzierungen
-Interne Verrechnungen
-Finanzertrag
+Ertrag Erfolgsrechnung
 
-+/–
-+
-–
-–
-–
-=
++/+
 
 Konten
-4
-47
-48
+
+Durchlaufende Beiträge
+
+-
+
+Interne Verrechnungen
+
+-
+
 49
 
-+/–
+Entnahmen aus dem Eigenkapital
+
+-
+
+489
+
+Entnahmen aus der Neubewertungsreserve
+
 +
-+
-+
+
+4896
+
+Laufender Ertrag
+
 =
 
+4
+47
+
+Bruttoschulden
+Rubrik
+Laufende Verbindlichkeiten
+
++/+
+
 Konten
+200
+
+Kurzfristige Finanzverbindlichkeiten
+
++
+
 201
-202
-203
 
-+/–
-+
-–
-–
-–
-=
+Derivate Finanzinstrumente
 
-Konten
-32
-421
-422
-423
+-
 
-+/–
-+
-–
-+
-+
-+
-–
-+
-–
-=
+2016
 
-Konten
-32
-42
-424
-428
-942
-942.391
-943
-943.391
+Langfristige Finanzverbindlichkeiten
 
-+/–
 +
-+
-+
-+
-=
 
-Konten
-400
-401
-402
-403
-
-+/–
-+
-–
-=
-
-Konten
-23
-13
+206
 
 Bruttoschulden
-Rubrik
-Kurzfristige Schulden
-Mittel- und langfristige Schulden
-Sonderrechnungen
-Bruttoschulden
 
-Zinsen netto
-Rubrik
-Passivzinsen
-Vermögenserträge flüssige Mittel und Guthaben
-Vermögenserträge Anlagen des Finanzvermögens
-Vermögenserträge Liegenschaften des FV
-Zinsen netto
+=
 
-Nettozinsen
+Finanzaufwand netto
 Rubrik
-Passivzinsen
-Vermögenserträge
-Buchgewinne Finanzvermögen
-Einnahmenüberschuss Investitionsrechnung
-Aufwand Liegenschaften Finanzvermögen
-Verrechnete Zinsen
-Aufwand Gutsbetriebe
-Verrechnete Zinsen
-Nettozinsen
+Finanzaufwand
 
-Direkter Steuerertrag
-Rubrik
-Einkommens- und Vermögenssteuern
-Gewinn- und Kapitalsteuern
-Liegenschaftssteuern
-Vermögensgewinnsteuern
-Direkter Steuerertrag
++/+
 
-Eigenkapital / Bilanzfehlbetrag
+Konten
+
+Zinsertrag
+
+-
+
+440
+
+Realisierte Gewinne Finanzvermögen
+
+-
+
+441
+
+Beteiligungsertrag Finanzvermögen
+
+-
+
+442
+
+34
+
+Liegenschaftsertrag Finanzvermögen
+
+-
+
+443
+
+Wertberichtigungen Anlagen Finanzvermögen
+
+-
+
+444
+
+Finanzaufwand netto
+
+=
+
+Nettozinsaufwand
 Rubrik
-Eigenkapital
-Bilanzfehlbetrag
-Eigenkapital/Bilanzfehlbetrag
+Zinsaufwand
+
++/+
+
+Konten
+340
+
+Zinsertrag
+
+-
+
+440
+
+Nettozinsaufwand
+
+=
 
 7
 
 631.111-A1
+
+Direkter Steuerertrag
+Rubrik
+Direkte Steuern natürliche Personen
+
++/+
+
+Konten
+400
+
+Direkte Steuern juristische Personen
+
++
+
+401
+
+Übrige direkte Steuern
+
++
+
+402
+
+Direkter Steuerertrag
+
+=
+
+Massgebendes Eigenkapital
+Rubrik
+Eigenkapital
+
++/+
+
+Verpflichtungen(+) / Vorschüsse(-) gegenüber Spezialfinanzierungen
+Vorfinanzierung (Werterhalt) Wasserversorgung
+
+-
+
+29301
+
+Vorfinanzierung (Werterhalt) Abwasserentsorgung
+
+-
+
+29302
+
+massgebendes Eigenkapital
+
+=
+
+Konten
+29
+290
 
 Standardisierung der Kennzahlen
 ZBVAg =
@@ -1959,11 +2083,42 @@ BVAg
 NZBg
 ZBAg
 BSKg
+������
 BVA
 NZB
 ZBA
 BSK
+
+Kennzahl „Bruttoverschuldungsanteil“ der Gemeinde g
+Kennzahl „Nettozinsbelastungsanteil“ der Gemeinde g
+Kennzahl „Zinsbelastungsanteil“ der Gemeinde g
+Kennzahl „Bilanzsituation pro Kopf“ der Gemeinde g
+Mittelwert der Kennzahlen „Bruttoverschuldungsanteil“
+der Gemeinden
+Mittelwert der Kennzahlen „Nettozinsbelastungsanteil“ der Gemeinden
+Mittelwert der Kennzahlen „Zinsbelastungsanteil“ der Gemeinden
+Mittelwert der Kennzahlen „Bilanzsituation pro Kopf“ der Gemeinden
+
+8
+
+631.111-A1
+
 S
+
+Standardabweichung der Kennzahlen „Bruttoverschuldungsanteil“
+der Gemeinden
+Standardabweichung der Kennzahlen „Nettozinsbelastungsanteil“
+der Gemeinden
+Standardabweichung der Kennzahlen „Zinsbelastungsanteil“ der
+Gemeinden
+Standardabweichung der Kennzahlen „Bilanzsituation pro Kopf“
+der Gemeinden
+Standardisierte Kennzahl „Bruttoverschuldungsanteil“
+der Gemeinde g
+Standardisierte Kennzahl „Nettozinsbelastungsanteil“
+der Gemeinde g
+Standardisierte Kennzahl „Zinsbelastungsanteil“ der Gemeinde g
+Standardisierte Kennzahl „Bilanzsituation pro Kopf“der Gemeinde g
 
 BVA
 
@@ -1983,30 +2138,6 @@ ZBVAg
 ZNZBg
 ZZBAg
 ZBSKg
-
-Kennzahl «Bruttoverschuldungsanteil» der Gemeinde g
-Kennzahl «Nettozinsbelastungsanteil» der Gemeinde g
-Kennzahl «Zinsbelastungsanteil» der Gemeinde g
-Kennzahl «Bilanzsituation pro Kopf» der Gemeinde g
-Mittelwert der Kennzahlen «Bruttoverschuldungsanteil» der Gemeinden
-Mittelwert der Kennzahlen «Nettozinsbelastungsanteil» der Gemeinden
-Mittelwert der Kennzahlen «Zinsbelastungsanteil» der Gemeinden
-Mittelwert der Kennzahlen «Bilanzsituation pro Kopf» der Gemeinden
-Standardabweichung der Kennzahlen «Bruttoverschuldungsanteil»
-der Gemeinden
-Standardabweichung der Kennzahlen «Nettozinsbelastungsanteil»
-der Gemeinden
-Standardabweichung der Kennzahlen der Gemeinden «Zinsbelastungsanteil»
-Standardabweichung der Kennzahlen «Bilanzsituation pro Kopf» der
-Gemeinden
-Standardisierte Kennzahl «Bruttoverschuldungsanteil» der Gemeinde g
-Standardisierte Kennzahl «Nettozinsbelastungsanteil» der Gemeinde g
-Standardisierte Kennzahl «Zinsbelastungsanteil» der Gemeinde g
-Standardisierte Kennzahl «Bilanzsituation pro Kopf» der Gemeinde g
-
-8
-
-631.111-A1
 
 Kennzahlenmix
 KMixg =
@@ -2021,11 +2152,15 @@ ZNZBg
 ZZBAg
 ZBSKg
 
-Kennzahlenmix der Gemeindeg
-Standardisierte Kennzahl «Bruttoverschuldungsanteil» der Gemeinde g
-Standardisierte Kennzahl «Nettozinsbelastungsanteil» der Gemeinde g
-Standardisierte Kennzahl «Zinsbelastungsanteil» der Gemeinde g
-Standardisierte Kennzahl «Bilanzsituation pro Kopf» der Gemeinde g
+Kennzahlenmix der Gemeinde g
+Standardisierte Kennzahl „Bruttoverschuldungsanteil“
+der Gemeinde g
+Standardisierte Kennzahl „Nettozinsbelastungsanteil“
+der Gemeinde g
+Standardisierte Kennzahl „Zinsbelastungsanteil“
+der Gemeinde g
+Standardisierte Kennzahl „Bilanzsituation pro Kopf“
+der Gemeinde g
 
 Kürzungsfaktor
 KFakg = (KMixg – UBbw) ×
@@ -2043,6 +2178,10 @@ Kennzahlenmix der Gemeinde g
 Oberer Bandbreitenwert des Kennzahlenmix
 Unterer Bandbreitenwert des Kennzahlenmix
 Kürzungsfaktor der Gemeinde g in Prozent
+
+9
+
+631.111-A1
 
 G Kürzungsfaktor beim geografisch-topografischen
 Zuschuss (Art. 20)
