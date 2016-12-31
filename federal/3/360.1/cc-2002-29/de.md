@@ -4,8 +4,8 @@ sr: "360.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/29"
 title: "Verordnung vom 30. November 2001 über die Wahrnehmung kriminalpolizeilicher Aufgaben im Bundesamt für Polizei"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/29/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-29-20160101-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/29/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-29-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Aufgaben im Bundesamt für Polizei
 
 360.1
 
-vom 30. November 2001 (Stand am 1. Januar 2016)
+vom 30. November 2001 (Stand am 1. Januar 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 4 Absatz 1, 6 Absatz 2 und 13 Absatz 1 des Bundesgesetzes
@@ -378,11 +378,11 @@ d.
 den Finanzbehörden des Bundes und der Kantone für deren gerichtspolizeilichen Ermittlungen im Fiskalbereich;
 
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
-wurde im ganzen Text vorgenommen. Vormals: der Eidgenössischen Bankenkommission.
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung
+wurde im ganzen Text vorgenommen.
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
-wurde im ganzen Text vorgenommen. Vormals: der Kontrollstelle für Geldwäscherei.
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung
+wurde im ganzen Text vorgenommen.
 SR 120
 
 5
@@ -446,7 +446,7 @@ SR 956.1
 Aufgehoben durch Anhang 1 Ziff. 4 der Finanzmarktinfrastrukturverordnung vom
 25. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5413).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
 SR 152.1
 
 Wahrnehmung kriminalpolizeilicher Aufgaben im Bundesamt für Polizei. V
@@ -458,10 +458,10 @@ Art. 8
 
 Polizeiverbindungsleute
 
-1 Die schweizerischen Verbindungsleute werden im Empfangsstaat als diplomati-
+1 Die Polizeiverbindungsleute werden im Empfangsstaat als diplomatische Attachés
 
-sche Attachés der Schweizer Botschaft angemeldet. Fachlich werden sie durch die
-Hauptabteilung Internationale Polizeikooperation geführt.23
+der Schweizer Botschaft angemeldet. Fachlich werden sie durch die Hauptabteilung
+Internationale Polizeikooperation geführt.23
 2 Sie haben insbesondere folgende Aufgaben:
 
 a.
@@ -495,9 +495,31 @@ Behörden.
 
 ZentG und Artikel 6 Absatz 2 Buchstaben a und b dieser Verordnung mit ausländischen Behörden zusammen. Für die Zusammenarbeit mit inländischen Behörden
 gelten die Artikel 4–7.
+3bis Fedpol kann im Einvernehmen mit der Eidgenössischen Zollverwaltung (EZV)
+Aufgaben der Polizeiverbindungsleute an die Verbindungsleute der EZV delegieren.
+Die Verbindungleute der EZV sind im Rahmen der von fedpol übertragenen Aufgaben den Polizeiverbindungsleuten bezüglich des Zugriffs auf Informationssysteme
+und der Berechtigung zur Datenbearbeitung gleichgestellt, soweit dies für die Aufgabenerfüllung erforderlich ist.24
+
+23
+
+24
+
+Fassung gemäss Ziff. I 2 der V vom 23. Nov. 2016 über die gegenseitige Wahrnehmung
+von Aufgaben durch Polizeiverbindungsleute und Verbindungsleute der Eidgenössischen
+Zollverwaltung, in Kraft seit 1. Jan. 2017 (AS 2016 4525).
+Eingefügt durch Ziff. I 2 der V vom 23. Nov. 2016 über die gegenseitige Wahrnehmung
+von Aufgaben durch Polizeiverbindungsleute und Verbindungsleute der Eidgenössischen
+Zollverwaltung, in Kraft seit 1. Jan. 2017 (AS 2016 4525).
+
+7
+
+360.1
+
+Polizeikoordination und Dienstleistungen
+
 4 Das Eidgenössische Justiz- und Polizeidepartement ist zuständig für den Abschluss
 
-von Vereinbarungen mit dem Ausland über die Stationierung von Verbindungsleuten.
+von Vereinbarungen mit dem Ausland über die Stationierung von Polizeiverbindungsleuten.25
 Art. 9
 
 Meldepflicht im Bereich des organisierten Verbrechens
@@ -507,17 +529,6 @@ Meldepflicht im Bereich des organisierten Verbrechens
 len die Staatsanwaltschaften, Untersuchungsrichter, Rechtshilfebehörden und die
 Organe der gerichtlichen Polizei des Bundes und der Kantone. Die von diesen Behörden an die Bundeskriminalpolizei zu erstattenden Meldungen erfolgen zum
 Zwecke der gegenseitigen Unterstützung bei der Erfüllung ihrer gesetzlichen Aufträge.
-23
-
-Fassung gemäss Anhang Ziff. 14 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6305).
-
-7
-
-360.1
-
-Polizeikoordination und Dienstleistungen
-
 2 Zu melden sind die Eröffnung und Einstellung von Ermittlungsverfahren sowie
 
 kriminalpolizeiliche Informationen über:
@@ -552,7 +563,7 @@ Meldepflicht im Bereich des unerlaubten Betäubungsmittelverkehrs
 
 nach Artikel 10 ZentG sind die Strafverfolgungsbehörden, insbesondere die Staatsanwaltschaften, Untersuchungsrichter, Rechtshilfebehörden
 sowie die Organe der gerichtlichen Polizei der Kantone, die mit der Verfolgung von
-Widerhandlungen gegen das Betäubungsmittelgesetz vom 3. Oktober 195124 befasst
+Widerhandlungen gegen das Betäubungsmittelgesetz vom 3. Oktober 195126 befasst
 sind.
 2 Zu melden sind nach Artikel 10 ZentG alle wegen Widerhandlungen gegen das
 
@@ -561,26 +572,45 @@ und die damit verbundenen technischen Überwachungsmassnahmen. Besteht die
 Widerhandlung ausschliesslich im Konsum oder Handel mit geringfügigen Mengen
 von Betäubungsmitteln, so kann sich die meldende Stelle unter Hinweis auf diesen
 Umstand auf Kurzangaben beschränken.
+25
+
+26
+
+8
+
+Fassung gemäss Ziff. I 1 der V vom 23. Nov. 2016 über die gegenseitige Wahrnehmung
+von Aufgaben durch Polizeiverbindungsleute und Verbindungsleute der Eidgenössischen
+Zollverwaltung, in Kraft seit 1. Jan. 2017 (AS 2016 4525).
+SR 812.121
+
+Wahrnehmung kriminalpolizeilicher Aufgaben im Bundesamt für Polizei. V
+
 Art. 11
+
+360.1
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 19. November 199725 über kriminalpolizeiliche Zentralstellen
+Die Verordnung vom 19. November 199727 über kriminalpolizeiliche Zentralstellen
 im Bundesamt für Polizeiwesen wird aufgehoben.
-Art. 1226
+Art. 1228
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
-24
-25
-26
+27
+28
 
-8
-
-SR 812.121
 [AS 1998 34, 2000 766 Art. 125 Ziff. 1]
 Fassung gemäss Ziff. I 12 der V vom 15. Okt. 2008 über die Anpassungen an das
 Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit
 5. Dez. 2008 (AS 2008 4943).
+
+9
+
+360.1
+
+10
+
+Polizeikoordination und Dienstleistungen
