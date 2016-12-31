@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "681"
 title: "Gebührentarif und Kostenverordnung für die Staatsverwaltung"
 lang: "de"
-version: "2014-07-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/681/versions/2771/show_as_json"
+version: "2017-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/681/versions/2936/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11591"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gebührentarif und Kostenverordnung<br>für die Staatsverwaltung \*
 
-vom 28.05.1982 (Stand 01.07.2014)
+vom 28.05.1982 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -65,16 +65,23 @@ beschliesst:
 
 - 1. Nachschlagen in Protokollen oder Akten, nach Zeitaufwand, pro Stunde Fr. 60.– bis Fr. 175.–
 - 2. Transkriptionen, Abschriften, Auszüge, nach Zeitaufwand, pro Stunde Fr. 60.– bis Fr. 175.–
-- 3. Herstellen einer Scannerkopie, pro Aufnahme: Fr. 2.10
-- 4. Rückvergrösserung ab Mikrofilm (Fotonegativ)
-  -  bei Herstellung durch Benutzer, pro Kopie: Fr. –.60
-  -  bei Herstellung durch das Staatsarchiv: Zusatzgebühr nach Aufwand, mindestens Fr. 11.–
-- 5. Fotoaufnahmen
-  -  pro Aufnahme analog: Fr. 90.–
-  -  pro Aufnahme digital, inkl. Grundbearbeitung: Fr. 80.–
-- 6. Farbausdruck eines Wappens: Fr. 10.–
-  -  bei Erstellung durch Benutzer, pro Ausdruck: Fr. 2.–
-  -  bei Erstellung durch Staatsarchiv: Zusatzgebühr nach Aufwand, mindestens Fr. 10.–
+- 3. \* Herstellen von Fotokopien und Scans
+  -  Fotokopien von Archivunterlagen, Lieferformat Papier, s/w, pro Kopie Fr. 2.10
+  -  Scans von Archivunterlagen, Lieferformat Datei, pro Scan Fr. 2.10
+- 4. \* Fotokopien aus Bibliotheksbüchern durch Benutzer, pro Kopie Fr. –.20
+  -  …
+  -  …
+- 5. \* Kopien bereits vorhandener digitaler Daten, Lieferformat Datei, pro Datei Fr. 1.–
+  -  …
+  -  …
+- 6. \* Rückvergrösserung ab Mikrofilm (Fotonegativ)
+  -  bei Herstellung durch Benutzer, pro Kopie Fr. –.60
+  -  bei Herstellung durch das Staatsarchiv: zusätzliche Gebühr nach Aufwand, mindestens Fr. 11.–
+- 7. \* Fotoaufnahmen digital, pro Aufnahme inkl. Grundbearbeitung Fr. 80.–
+- 8. \* Erstellen einer CD-R (DVD-R), pro CD-R 5.–
+- 9. \* Bearbeitungsgebühren für
+  -  Versand (per Mail oder per Post) bei Barzahlung: effektive Kosten, mindestens Fr. 5.–
+  -  Versand (per Mail oder Post) mit Rechnungsstellung: effektive Kosten, mindestens Fr. 25.–
 
 # 4 … \*
 
@@ -158,6 +165,21 @@ G 1982 158
 | § 1 | 27.11.2009 | 01.01.2010 | geändert | G 2009 444 |
 | § 2 | 27.11.2009 | 01.01.2010 | geändert | G 2009 444 |
 | § 3 | 27.11.2009 | 01.01.2010 | geändert | G 2009 444 |
+| § 3 Abs. 1, 3. | 29.11.2016 | 01.01.2017 | geändert | G 2016-56 |
+| § 3 Abs. 1, 3., a. | 29.11.2016 | 01.01.2017 | eingefügt | G 2016-56 |
+| § 3 Abs. 1, 3., b. | 29.11.2016 | 01.01.2017 | eingefügt | G 2016-56 |
+| § 3 Abs. 1, 4. | 29.11.2016 | 01.01.2017 | geändert | G 2016-56 |
+| § 3 Abs. 1, 4., a. | 29.11.2016 | 01.01.2017 | aufgehoben | G 2016-56 |
+| § 3 Abs. 1, 4., b. | 29.11.2016 | 01.01.2017 | aufgehoben | G 2016-56 |
+| § 3 Abs. 1, 5. | 29.11.2016 | 01.01.2017 | geändert | G 2016-56 |
+| § 3 Abs. 1, 5., a. | 29.11.2016 | 01.01.2017 | aufgehoben | G 2016-56 |
+| § 3 Abs. 1, 5., b. | 29.11.2016 | 01.01.2017 | aufgehoben | G 2016-56 |
+| § 3 Abs. 1, 6. | 29.11.2016 | 01.01.2017 | geändert | G 2016-56 |
+| § 3 Abs. 1, 6., a. | 29.11.2016 | 01.01.2017 | geändert | G 2016-56 |
+| § 3 Abs. 1, 6., b. | 29.11.2016 | 01.01.2017 | geändert | G 2016-56 |
+| § 3 Abs. 1, 7. | 29.11.2016 | 01.01.2017 | eingefügt | G 2016-56 |
+| § 3 Abs. 1, 8. | 29.11.2016 | 01.01.2017 | eingefügt | G 2016-56 |
+| § 3 Abs. 1, 9. | 29.11.2016 | 01.01.2017 | eingefügt | G 2016-56 |
 | Titel 4 | 07.04.2014 | 01.07.2014 | aufgehoben | G 2014 181 |
 | § 4 | 07.04.2014 | 01.07.2014 | aufgehoben | G 2014 181 |
 | Titel 5 | 02.06.1992 | 01.07.1992 | eingefügt | G 1992 187 |
@@ -192,6 +214,21 @@ G 1982 158
 | 30.04.2013 | 01.06.2013 | § 4a Abs. 1 | geändert | G 2013 187 |
 | 07.04.2014 | 01.07.2014 | Titel 4 | aufgehoben | G 2014 181 |
 | 07.04.2014 | 01.07.2014 | § 4 | aufgehoben | G 2014 181 |
+| 29.11.2016 | 01.01.2017 | § 3 Abs. 1, 3. | geändert | G 2016-56 |
+| 29.11.2016 | 01.01.2017 | § 3 Abs. 1, 3., a. | eingefügt | G 2016-56 |
+| 29.11.2016 | 01.01.2017 | § 3 Abs. 1, 3., b. | eingefügt | G 2016-56 |
+| 29.11.2016 | 01.01.2017 | § 3 Abs. 1, 4. | geändert | G 2016-56 |
+| 29.11.2016 | 01.01.2017 | § 3 Abs. 1, 4., a. | aufgehoben | G 2016-56 |
+| 29.11.2016 | 01.01.2017 | § 3 Abs. 1, 4., b. | aufgehoben | G 2016-56 |
+| 29.11.2016 | 01.01.2017 | § 3 Abs. 1, 5. | geändert | G 2016-56 |
+| 29.11.2016 | 01.01.2017 | § 3 Abs. 1, 5., a. | aufgehoben | G 2016-56 |
+| 29.11.2016 | 01.01.2017 | § 3 Abs. 1, 5., b. | aufgehoben | G 2016-56 |
+| 29.11.2016 | 01.01.2017 | § 3 Abs. 1, 6. | geändert | G 2016-56 |
+| 29.11.2016 | 01.01.2017 | § 3 Abs. 1, 6., a. | geändert | G 2016-56 |
+| 29.11.2016 | 01.01.2017 | § 3 Abs. 1, 6., b. | geändert | G 2016-56 |
+| 29.11.2016 | 01.01.2017 | § 3 Abs. 1, 7. | eingefügt | G 2016-56 |
+| 29.11.2016 | 01.01.2017 | § 3 Abs. 1, 8. | eingefügt | G 2016-56 |
+| 29.11.2016 | 01.01.2017 | § 3 Abs. 1, 9. | eingefügt | G 2016-56 |
 
 [^1]: SRL Nr. 680
 [^2]: SRL Nr. 40
