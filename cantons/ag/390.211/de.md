@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "390.211"
 title: "Verordnung zum Einführungsgesetz zum Tierseuchengesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/5223/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/5224/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1405"
 format: "pdf"
 ---
@@ -12,9 +12,9 @@ format: "pdf"
 390.211
 
 Verordnung
-zum Einführungsgesetz zum Tierseuchengesetz
-(V EG TSG)
-Vom 19. November 2008 (Stand 1. Januar 2015)
+zum Einführungsgesetz zum Tierseuchengesetz (V EG
+TSG)
+Vom 19. November 2008 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 2 Abs. 2 und 3, 3 Abs. 3, 5 Abs. 4, 11 Abs. 3 und 18 des Einführungsgesetzes zum Tierseuchengesetz (EG TSG) vom 6. Mai 2008 1) und § 50
@@ -37,8 +37,6 @@ d)
 die Kontrolltierärztinnen und Kontrolltierärzte,
 e)
 die Fleischkontrolleurinnen und Fleischkontrolleure,
-f)
-die Bieneninspektorinnen und Bieneninspektoren,
 1
 
 1)
@@ -53,6 +51,8 @@ AGS 2008 S. 539
 1
 
 390.211
+f)
+die Bieneninspektorinnen und Bieneninspektoren,
 g)
 die Schätzungsexpertinnen und Schätzungsexperten,
 h)
@@ -224,7 +224,7 @@ Tierhalterbeiträge
 1
 Der Tierhalterbeitrag beträgt
 a) * pro Grossvieheinheit (GVE)
-Fr. 5.–
+Fr. 3.–
 b) * pro Bienenvolk
 Fr. 1.–
 c)
@@ -369,6 +369,7 @@ Beschluss
 29.02.2012
 29.02.2012
 17.12.2014
+09.11.2016
 
 8
 
@@ -381,6 +382,7 @@ Inkrafttreten
 01.05.2012
 01.05.2012
 01.01.2015
+01.01.2017
 
 Element
 § 5 Abs. 2
@@ -391,6 +393,7 @@ Element
 § 15 Abs. 2
 Anhang 1
 § 15 Abs. 4
+§ 11 Abs. 1, lit. a)
 
 Änderung
 eingefügt
@@ -400,6 +403,7 @@ geändert
 geändert
 geändert
 Inhalt geändert
+geändert
 geändert
 
 AGS Fundstelle
@@ -411,12 +415,14 @@ AGS 2012/2-3
 AGS 2012/2-3
 AGS 2012/2-3
 AGS 2014/6-22
+AGS 2016/7-42
 
 390.211
 
 Änderungstabelle - Nach Paragraph
 Element
 § 5 Abs. 2
+§ 11 Abs. 1, lit. a)
 § 11 Abs. 1, lit. a)
 § 11 Abs. 1, lit. b)
 § 11 Abs. 3
@@ -428,6 +434,7 @@ Anhang 1
 Beschluss
 29.02.2012
 29.02.2012
+09.11.2016
 29.02.2012
 29.02.2012
 29.02.2012
@@ -438,6 +445,7 @@ Beschluss
 Inkrafttreten
 01.05.2012
 01.05.2012
+01.01.2017
 01.01.2013
 01.01.2013
 01.05.2012
@@ -453,11 +461,13 @@ geändert
 geändert
 geändert
 geändert
+geändert
 Inhalt geändert
 
 AGS Fundstelle
 AGS 2012/2-3
 AGS 2012/2-3
+AGS 2016/7-42
 AGS 2012/2-3
 AGS 2012/2-3
 AGS 2012/2-3
