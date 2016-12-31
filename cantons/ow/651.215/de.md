@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "651.215"
 title: "Ausführungsbestimmungen über die Fischerei im Lungerersee"
 lang: "de"
-version: "2015-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/651.215/versions/897/show_as_json"
+version: "2017-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/651.215/versions/1207/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13840"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Fischerei im Lungerersee
 
-vom 22.06.2010 (Stand 01.01.2015)
+vom 22.06.2010 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -29,7 +29,7 @@ beschliesst:
 
 ###### Art. 2 Allgemeine Patentpflicht
 
-<sup>1</sup> Das Freiangelrecht gemäss Art. 3 Abs. 1 des Fischereigesetzes[^2] ist für den Lungerersee aufgehoben. Das Fischen im Lungerersee, auch vom Ufer aus, darf nur mit besonderem Patent ausgeübt werden.
+<sup>1</sup> Das Freiangelrecht gemäss Art. 3 Abs. 1 des Fischereigesetzes[^2] ist für den Lungerersee aufgehoben. Das Fischen im Lungerersee, auch vom Ufer aus, darf nur mit besonderem Patent ausgeübt werden. Dieses ist persönlich und nicht übertragbar. \*
 
 <sup>2</sup> Die Einwohnergemeinde Lungern bezeichnet eine oder mehrere Patentabgabestellen.
 
@@ -39,13 +39,17 @@ beschliesst:
 
 <sup>2</sup> Der Sachkunde-Nachweis wird durch das Schweizer Sportfischerbrevet, den schweizerischen Sachkunde-Nachweis oder einen gleichwertigen Nachweis erbracht. Über die Gleichwertigkeit entscheidet das Amt für Landwirtschaft und Umwelt. \*
 
-# 2. Patentgebühren
+# 2. Patentarten und -gebühren \*
 
 ###### Art. 4
 
-<sup>1</sup> Die Einwohnergemeinde Lungern legt die Patentgebühren für die Ausübung der Angelfischerei am Lungerersee fest. Es gilt der Gebührenrahmen gemäss Art. 15 Abs. 2 der Fischereiverordnung[^4]. Die Patentgebühren sind durch das Amt für Landwirtschaft und Umwelt genehmigen zu lassen. \*
+<sup>1</sup> Die Einwohnergemeinde Lungern ist berechtigt, Tages-, Wochen-, Monats- und Jahrespatente abzugeben. Sie legt die Patentarten und die Patentgebühren für die Ausübung der Angelfischerei am Lungerersee fest. Es gilt der Gebührenrahmen gemäss Art. 15 Abs. 2 der Fischereiverordnung[^4]. Die Patentgebühren sind durch das Amt für Landwirtschaft und Umwelt genehmigen zu lassen. Pro Person können für die gleiche Patentdauer mehrere Patente der gleichen Art abgegeben werden. \*
 
 <sup>2</sup> Kinder und Jugendliche mit gesetzlichem Wohnsitz in Obwalden, welche einen Sachkundenachweis nach Art. 3 Abs. 2 dieser Ausführungsbestimmungen besitzen, können ein kostenloses Jahrespatent beantragen. Dieses Patent berechtigt nur zum Fischen vom Ufer aus mit einer Angelrute. Dabei darf nur ein einfacher Angelhaken ohne Widerhaken mit natürlichem Köder verwendet werden. Köderfische dürfen nicht verwendet werden.
+
+<sup>3</sup> Jugendlichen wird ab Beginn des Kalenderjahres, in welchem sie das 10. Altersjahr erreichen, bis zum Ende des Kalenderjahres, in welchem sie das 16. Altersjahr erreichen, ein Patent für Jugendliche erteilt. Personen gelten fischereirechtlich ab Beginn des Kalenderjahres, in welchem sie das 17. Altersjahr erreichen, als Erwachsene. \*
+
+<sup>4</sup> Kinder unter 10 Jahren dürfen auch ohne Patent fischen, wenn sie von einer erwachsenen Person begleitet und beaufsichtigt werden, welche ein eigenes Patent für den Lungerersee besitzt. Pro erwachsene Person dürfen maximal drei Kinder ohne Patent fischen, wobei die erwachsene Person und die Kinder nur mit je einer Rute fischen dürfen. Die Fänge sind in der Statistik der erwachsenen Person einzutragen. \*
 
 # 3. Fangausübung
 
@@ -57,6 +61,10 @@ beschliesst:
 
 <sup>3</sup> Als nicht mehr überlebensfähig beurteilte Krebse und Fische, die geschützt sind, die während der Schonzeit gefangen werden oder die das Fangmindestmass nicht erreichen, sind sofort zu töten und in das Gewässer zurückzuversetzen.
 
+<sup>4</sup> Das Angeln mit der Absicht, die Fische wieder frei zu lassen (catch and release), ist verboten. \*
+
+<sup>5</sup> Die Fische müssen möglichst schonend gefangen werden. Zum Landen der angehakten Fische ist in der Regel ein Feumer (Kescher) zu verwenden. \*
+
 ###### Art. 6 b. Fang und Handel von Fischnährtieren
 
 <sup>1</sup> Der Fang von Fischnährtieren ist nur der Einwohnergemeinde und dem Kanton für die eigene Fischaufzucht gestattet.
@@ -67,7 +75,7 @@ beschliesst:
 
 <sup>1</sup> Die Verwendung toter Köderfische ist erlaubt. Diese dürfen nur für die eigenen Gerätschaften mit dem Ködernetz (Senknetz), der Köderreuse oder mit der Flasche gefangen werden. Das zum Köderfang ausgelegte Gerät muss von der verantwortlichen Person überwacht werden.
 
-<sup>2</sup> Das Kinderpatent berechtigt nicht zum Fischfang mit dem Ködernetz.
+<sup>2</sup> Das Patent für Jugendliche berechtigt nicht zum Fischfang mit dem Ködernetz. \*
 
 # 4. Fanggeräte und Fangmethoden
 
@@ -84,6 +92,10 @@ beschliesst:
 - g. \* Die Verwendung von Angeln mit Widerhaken ist für Anglerinnen und Angler, welche über einen Sachkunde-Nachweis nach Art. 3 dieser Ausführungsbestimmungen verfügen, zugelassen.
 
 <sup>2</sup> Das Auswechseln behändigter Fische, die das Fangmindestmass erreichen, ist untersagt.
+
+<sup>3</sup> Jede gefangene Regenbogenforelle ist zu entnehmen und sofort fachgerecht zu töten. \*
+
+<sup>4</sup> Die Lebendhälterung von Fischen ist verboten. \*
 
 ###### Art. 9 Verbotene Fanggeräte und Fangmethoden
 
@@ -129,15 +141,19 @@ beschliesst:
 
 ###### Art. 13 Statistik
 
-<sup>1</sup> Jede patentinhabende Person ist gemäss den Ausführungsbestimmungen über die Fischfangstatistik[^8] zur wahrheitsgetreuen Führung und Abgabe der Fangstatistik verpflichtet. Die Einwohnergemeinde Lungern bezeichnet eine oder mehrere Stellen, wo die Fangstatistik abgegeben werden kann.
+<sup>1</sup> Jede patentinhabende Person ist zur wahrheitsgetreuen Führung und Abgabe der Fangstatistik verpflichtet. Die Einwohnergemeinde Lungern bezeichnet eine oder mehrere Stellen, wo die Fangstatistik abgegeben werden kann. \*
+
+<sup>2</sup> Für die Fangstatistik wird eine Kaution erhoben. Die Kaution wird bei fristgerechter Abgabe der Statistik zurückerstattet. Die Rückerstattung verfällt ein halbes Jahr nach Ablauf der Gültigkeit des entsprechenden Patents. \*
+
+<sup>3</sup> Die Fänge von Forellen müssen sofort nach dem Fang mit Kugelschreiber oder Filzstift unabänderlich in die Statistik eingetragen werden. Die Fänge von anderen Fischarten sind spätestensunmittelbar nach Beendigung der Tagesfischerei einzutragen. \*
 
 ###### Art. 13a \* Administrativmassnahmen
 
-<sup>1</sup> Bei leichten Verstössen gegen die Fischereigesetzgebung wie Missachtung der örtlichen und zeitlichen Einschränkungen, Verunreinigung von Ufer, Lagerplätzen und Gewässern, widerrechtliche Verwendung von Widerhaken, Lebendhälterung von Regenbogenforellen oder Nichteintragen der behändigten Fische in die Statistik können die Kontrollorgane eine Verwarnung aussprechen und eine Behandlungsgebühr von Fr. 50.– erheben.
+<sup>1</sup> Bei leichten Verstössen gegen die Fischereigesetzgebung wie Missachtung der örtlichen und zeitlichen Einschränkungen, Verunreinigung von Ufer, Lagerplätzen und Gewässern, widerrechtliche Verwendung von Widerhaken, Lebendhälterung von Regenbogenforellen oder Nichteintragen der behändigten Fische in die Statistik können die Kontrollorgane eine Verwarnung aussprechen und eine Behandlungsgebühr von Fr. 100.– erheben. \*
 
 ###### Art. 14 Inkrafttreten
 
-<sup>1</sup> Diese Ausführungsbestimmungen treten unter dem Vorbehalt der Genehmigung durch den Bund[^9] auf den 1. Januar 2011 in Kraft.
+<sup>1</sup> Diese Ausführungsbestimmungen treten unter dem Vorbehalt der Genehmigung durch den Bund[^8] auf den 1. Januar 2011 in Kraft.
 
 **Informationen zum Erlass**
 
@@ -147,7 +163,8 @@ Geändert durch:
 
 - Nachtrag vom 13. November 2012, vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) genehmigt am 22. Januar 2013, in Kraft seit 1. Januar 2013 (OGS 2012, 63)
 - Nachtrag vom 20. Mai 2014, vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) genehmigt am 18. Juli 2014, in Kraft seit 1. Juli 2014 (OGS 2014, 23)
-- Nachtrag zu den AB über die Fischerei vom 4. November 2014, in Kraft seit 1. Januar 2015 (OGS 2014, 49)
+- Nachtrag zu den AB über die Fischerei vom 4. November 2014, in Kraft seit 1. Januar 2015 (OGS 2014, 49),
+- Nachtrag vom 13. Dezember 2016, vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) genehmigt am 26. Januar 2017, in Kraft seit 1. Januar 2017 (OGS 2016, 83, OGS 2017, 6)
 
 OGS 2010, 39
 
@@ -169,25 +186,53 @@ OGS 2010, 39
 | 04.11.2014 | 01.01.2015 | Art. 10 Abs. 1 | geändert | OGS 2014, 49 |
 | 04.11.2014 | 01.01.2015 | Art. 12 Abs. 1 | geändert | OGS 2014, 49 |
 | 04.11.2014 | 01.01.2015 | Art. 12 Abs. 2 | geändert | OGS 2014, 49 |
+| 13.12.2016 | 01.01.2017 | Art. 2 Abs. 1 | geändert | OGS 2016, 83 |
+| 13.12.2016 | 01.01.2017 | Titel 2. | geändert | OGS 2016, 83 |
+| 13.12.2016 | 01.01.2017 | Art. 4 Abs. 1 | geändert | OGS 2016, 83 |
+| 13.12.2016 | 01.01.2017 | Art. 4 Abs. 3 | eingefügt | OGS 2016, 83 |
+| 13.12.2016 | 01.01.2017 | Art. 4 Abs. 4 | eingefügt | OGS 2016, 83 |
+| 13.12.2016 | 01.01.2017 | Art. 5 Abs. 4 | eingefügt | OGS 2016, 83 |
+| 13.12.2016 | 01.01.2017 | Art. 5 Abs. 5 | eingefügt | OGS 2016, 83 |
+| 13.12.2016 | 01.01.2017 | Art. 7 Abs. 2 | geändert | OGS 2016, 83 |
+| 13.12.2016 | 01.01.2017 | Art. 8 Abs. 3 | eingefügt | OGS 2016, 83 |
+| 13.12.2016 | 01.01.2017 | Art. 8 Abs. 4 | eingefügt | OGS 2016, 83 |
+| 13.12.2016 | 01.01.2017 | Art. 13 Abs. 1 | geändert | OGS 2016, 83 |
+| 13.12.2016 | 01.01.2017 | Art. 13 Abs. 2 | eingefügt | OGS 2016, 83 |
+| 13.12.2016 | 01.01.2017 | Art. 13 Abs. 3 | eingefügt | OGS 2016, 83 |
+| 13.12.2016 | 01.01.2017 | Art. 13a Abs. 1 | geändert | OGS 2016, 83 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 22.06.2010 | 01.01.2011 | Erstfassung | OGS 2010, 39 |
+| Art. 2 Abs. 1 | 13.12.2016 | 01.01.2017 | geändert | OGS 2016, 83 |
 | Art. 3 Abs. 2 | 04.11.2014 | 01.01.2015 | geändert | OGS 2014, 49 |
+| Titel 2. | 13.12.2016 | 01.01.2017 | geändert | OGS 2016, 83 |
 | Art. 4 Abs. 1 | 04.11.2014 | 01.01.2015 | geändert | OGS 2014, 49 |
+| Art. 4 Abs. 1 | 13.12.2016 | 01.01.2017 | geändert | OGS 2016, 83 |
+| Art. 4 Abs. 3 | 13.12.2016 | 01.01.2017 | eingefügt | OGS 2016, 83 |
+| Art. 4 Abs. 4 | 13.12.2016 | 01.01.2017 | eingefügt | OGS 2016, 83 |
+| Art. 5 Abs. 4 | 13.12.2016 | 01.01.2017 | eingefügt | OGS 2016, 83 |
+| Art. 5 Abs. 5 | 13.12.2016 | 01.01.2017 | eingefügt | OGS 2016, 83 |
+| Art. 7 Abs. 2 | 13.12.2016 | 01.01.2017 | geändert | OGS 2016, 83 |
 | Art. 8 Abs. 1, a. | 20.05.2014 | 01.07.2014 | geändert | OGS 2014, 23 |
 | Art. 8 Abs. 1, b. | 20.05.2014 | 01.07.2014 | geändert | OGS 2014, 23 |
 | Art. 8 Abs. 1, c. | 20.05.2014 | 01.07.2014 | geändert | OGS 2014, 23 |
 | Art. 8 Abs. 1, f. | 20.05.2014 | 01.07.2014 | geändert | OGS 2014, 23 |
 | Art. 8 Abs. 1, g. | 20.05.2014 | 01.07.2014 | eingefügt | OGS 2014, 23 |
+| Art. 8 Abs. 3 | 13.12.2016 | 01.01.2017 | eingefügt | OGS 2016, 83 |
+| Art. 8 Abs. 4 | 13.12.2016 | 01.01.2017 | eingefügt | OGS 2016, 83 |
 | Art. 9 Abs. 1, e. | 13.11.2012 | 01.01.2013 | aufgehoben | OGS 2012, 63 |
 | Art. 10 Abs. 1 | 04.11.2014 | 01.01.2015 | geändert | OGS 2014, 49 |
 | Art. 11 Abs. 2a | 20.05.2014 | 01.07.2014 | eingefügt | OGS 2014, 23 |
 | Art. 12 Abs. 1 | 04.11.2014 | 01.01.2015 | geändert | OGS 2014, 49 |
 | Art. 12 Abs. 2 | 04.11.2014 | 01.01.2015 | geändert | OGS 2014, 49 |
+| Art. 13 Abs. 1 | 13.12.2016 | 01.01.2017 | geändert | OGS 2016, 83 |
+| Art. 13 Abs. 2 | 13.12.2016 | 01.01.2017 | eingefügt | OGS 2016, 83 |
+| Art. 13 Abs. 3 | 13.12.2016 | 01.01.2017 | eingefügt | OGS 2016, 83 |
 | Art. 13a | 13.11.2012 | 01.01.2013 | eingefügt | OGS 2012, 63 |
+| Art. 13a Abs. 1 | 13.12.2016 | 01.01.2017 | geändert | OGS 2016, 83 |
 
 [^1]: GDB 651.21
 [^2]: GDB 651.2
@@ -196,5 +241,4 @@ OGS 2010, 39
 [^5]: GDB 651.21
 [^6]: SR 747.201.1 (Art. 31)
 [^7]: SR 923.0 und 923.01
-[^8]: GDB 651.213
-[^9]: Vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) genehmigt am 28. Oktober 2010
+[^8]: Vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) genehmigt am 28. Oktober 2010
