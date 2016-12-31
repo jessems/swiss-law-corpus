@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/328"
 title: "Legge federale del 25 settembre 2015 sul trasporto di merci da parte di imprese ferroviarie e di navigazione (Legge sul trasporto di merci, LTM)"
 short: "LTM"
 lang: "it"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/328/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-328-20160701-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/328/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-328-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
