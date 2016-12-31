@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/350"
 title: "Ordinanza del 19 maggio 2010 concernente l'immissione in commercio di prodotti fabbricati conformemente a prescrizioni tecniche estere e la loro sorveglianza sul mercato (Ordinanza sull'immissione in commercio di prodotti conformi a prescrizioni tecniche estere, OIPPE)"
 short: "OIPPE"
 lang: "it"
-version: "2016-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20160801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20160801-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ fabbricati conformemente a prescrizioni tecniche estere
 e la loro sorveglianza sul mercato
 (Ordinanza sull’immissione in commercio di prodotti conformi
 a prescrizioni tecniche estere, OIPPE)
-del 19 maggio 2010 (Stato 1° agosto 2016)
+del 19 maggio 2010 (Stato 1° gennaio 2017)
 
 Il Consiglio federale svizzero,
 visti gli articoli 16a capoverso 2 lettera e, nonché 31 capoverso 1 della
@@ -125,7 +125,8 @@ RS 814.81
 Nuovo testo giusta il n. 9 dell’all. 6 all’O del 5 giu. 2015 sui prodotti chimici in vigore dal
 1° lug. 2015 (RU 2015 1903).
 RS 813.11
-RS 817.022.110
+[RU 2005 6097, 2006 4967, 2007 1067, 2008 1017 6041, 2009 2021, 2010 6391. RU
+2013 4977 art. 104]. Vedi ora l’O del 29 nov. 2013 (RS 817.022.110).
 RS 680.11
 RS 641.31
 RS 641.311
@@ -467,6 +468,25 @@ b.
 le disposizioni sulla protezione delle denominazioni di origine e delle indicazioni geografiche dei prodotti agricoli e dei prodotti agricoli trasformati
 secondo l’ordinanza DOP/IGP del 28 maggio 199741.
 
+Art. 6a42
+
+Informazione sul prodotto per le derrate alimentari fabbricate
+in Svizzera conformemente a prescrizioni tecniche estere e immesse
+in commercio in Svizzera
+
+Se una derrata alimentare è fabbricata in Svizzera conformemente a prescrizioni
+tecniche estere e immessa in commercio in Svizzera, l’informazione di cui all’articolo 16e capoverso 1 lettera b LOTC deve essere completata come segue:
+a.
+
+se le prescrizioni tecniche sono armonizzate nell’UE: «Prodotto in Svizzera
+secondo le prescrizioni tecniche dell’UE»;
+
+b.
+
+se le prescrizioni tecniche non sono armonizzate nell’UE o non lo sono
+completamente: «Prodotto in Svizzera secondo le prescrizioni tecniche [nome dello Stato membro dell’UE o dello SEE]» (p. es. «Prodotto in Svizzera
+secondo le prescrizioni tecniche del Belgio»).
+
 Art. 7
 
 Decisioni di portata generale
@@ -483,8 +503,26 @@ portata generale e al suo passaggio in giudicato.
 SECO viene informata in merito.
 5 Per il resto, la procedura di autorizzazione è disciplinata dalla legge federale del
 
-20 dicembre 196842 sulla procedura amministrativa.
+20 dicembre 196843 sulla procedura amministrativa.
+
+40
+41
+42
+43
+
+8
+
+RS 232.11
+RS 910.12
+Introdotto dal n. I dell’O del 29 giu. 2016, in vigore dal 1° gen. 2017 (RU 2016 2701).
+RS 172.021
+
+O sull’immissione in commercio di prodotti conformi
+a prescrizioni tecniche estere
+
 Art. 8
+
+946.513.8
 
 Contenuto delle decisioni di portata generale
 
@@ -514,23 +552,7 @@ derrate alimentari sono fabbricate in Svizzera.
 
 generica possibile. Può differire dalla denominazione specifica utilizzata dal diritto
 svizzero per designare la derrata alimentare corrispondente.
-
-40
-41
-42
-
-8
-
-RS 232.11
-RS 910.12
-RS 172.021
-
-O sull’immissione in commercio di prodotti conformi
-a prescrizioni tecniche estere
-
 Art. 9
-
-946.513.8
 
 Effetti della decisione di portata generale
 
@@ -568,43 +590,33 @@ tale derrata deve essere conforme alle nuove prescrizioni.
 nente derrate alimentari sono modificate in modo tale da minacciare un interesse
 pubblico di cui all’articolo 4 capoverso 4 lettere a–e LOTC, l’USAV revoca tale
 decisione.
-Art. 10a43
+9
+
+946.513.8
+Art. 10a44
+
+Commercio con l’estero
 
 Esclusione dell’autorizzazione per determinati prodotti agricoli
 
 Ai produttori in Svizzera non è rilasciata un’autorizzazione secondo l’articolo 16c
 LOTC per i seguenti prodotti agricoli:
-
-43
-44
-45
-46
-
 a.
 
-prodotti agricoli e derrate alimentari da essi ottenute, recanti una designazione conformemente all’ordinanza del 25 maggio 201144 sulle designazioni
+prodotti agricoli e derrate alimentari da essi ottenute, recanti una designazione conformemente all’ordinanza del 25 maggio 201145 sulle designazioni
 «montagna» e «alpe»;
 
 b.
 
-vini sottostanti all’ordinanza del DFI del 23 novembre 200545 sulle bevande
+vini sottostanti all’ordinanza del DFI del 23 novembre 200546 sulle bevande
 alcoliche;
 
 c.
 
 prodotti e derrate alimentari, recanti una designazione conformemente
-all’ordinanza del 22 settembre 199746 sull’agricoltura biologica.
-Introdotto dal n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5821).
-RS 910.19
-RS 817.022.110
-RS 910.18
+all’ordinanza del 22 settembre 199747 sull’agricoltura biologica.
 
-9
-
-946.513.8
 Art. 11
-
-Commercio con l’estero
 
 Emolumenti
 
@@ -638,6 +650,24 @@ colo 16a capoverso 1 LOTC sono adottate sotto forma di una decisione di portata
 generale secondo gli articoli 19 capoverso 7 e 20 capoverso 5 LOTC. Se riguarda
 unicamente alcuni esemplari o una serie di un prodotto, una misura può essere
 adottata sotto forma di decisione individuale.
+44
+45
+46
+47
+
+10
+
+Introdotto dal n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5821).
+RS 910.19
+[RU 2005 6097, 2006 4967, 2007 1067, 2008 1017 6041, 2009 2021, 2010 6391. RU
+2013 4977 art. 104]. Vedi ora l’O del 29 nov. 2013 (RS 817.022.110).
+RS 910.18
+
+O sull’immissione in commercio di prodotti conformi
+a prescrizioni tecniche estere
+
+946.513.8
+
 2 Se un prodotto è immesso in commercio in virtù di un accordo internazionale, la
 
 sorveglianza del mercato avviene conformemente a tale accordo e, a titolo sussidiario, conformemente alle disposizioni di diritto interno determinanti per il relativo
@@ -658,13 +688,6 @@ un prodotto in commercio.
 2 L’autorità della Confederazione si pronuncia entro due mesi sulle misure chieste
 
 dall’organo cantonale di esecuzione.
-10
-
-O sull’immissione in commercio di prodotti conformi
-a prescrizioni tecniche estere
-
-946.513.8
-
 3 Se esiste un sospetto fondato che vi sia un pericolo immediato e grave per un
 
 interesse pubblico ai sensi dell’articolo 4 capoverso 4 lettere a–e LOTC, gli organi
@@ -702,6 +725,12 @@ della decisione di portata generale nel Foglio federale
 nale di esecuzione competente, la SECO e la Commissione della concorrenza in
 merito alla pubblicazione di una decisione generale e al suo passaggio in giudicato.
 
+11
+
+946.513.8
+
+Commercio con l’estero
+
 Sezione 5: Disposizioni finali
 Art. 16
 
@@ -733,12 +762,7 @@ LOTC.
 3 L’USAV tiene e aggiorna l’elenco di cui all’articolo 31 capoverso 2 lettera b
 
 LOTC.
-11
-
-946.513.8
 Art. 17
-
-Commercio con l’estero
 
 Aggiornamento dell’articolo 2
 
@@ -755,27 +779,16 @@ Disposizioni transitorie
 1 Le indicazioni sulla salute per le derrate alimentari immesse in commercio con-
 
 formemente all’articolo 16a capoverso 1 LOTC sono disciplinate fino al 31 dicembre 2010 secondo le esigenze della legislazione sulle derrate alimentari.
-1bis La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2011.47
-1ter La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2012.48
-1quater La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2013.49
+1bis La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2011.48
+1ter La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2012.49
+1quater La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2013.50
 1quinquies La
 
 durata di validità del capoverso 1 è prorogata fino al 31 dicembre
 
-2015.50
-1sexies La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2017.51
-2 Fino al 30 giugno 2011 le esigenze in materia di efficienza energetica dei motori
+2015.51
+1sexies La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2017.52
 
-elettrici normalizzati con raccordo alla rete con una potenza nominale tra 0.75 kW e
-375kW sono disciplinate dagli articoli 7, 10 e 11 e dall’appendice 2.10 dell’ordinanza del 7 dicembre 199852 sull’energia.
-Art. 20
-
-Entrata in vigore
-
-1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° luglio 2010.
-2 L’articolo 2 lettera b numero 11 entra in vigore il 1° gennaio 2012.
-
-47
 48
 49
 50
@@ -789,28 +802,47 @@ Introdotto dal n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2
 Introdotto dal n. II dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6809).
 Introdotto dal n. III dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3669).
 Introdotto dal n. I dell’O del 29 giu. 2016, in vigore dal 1° gen. 2016 (RU 2016 2701).
-RS 730.01
 
 O sull’immissione in commercio di prodotti conformi
 a prescrizioni tecniche estere
 
 946.513.8
 
-Allegato
-(art. 18)
+2 Fino al 30 giugno 2011 le esigenze in materia di efficienza energetica dei motori
 
-Modifica del diritto vigente
-Le ordinanze qui appresso sono modificate come segue:
-…53
+elettrici normalizzati con raccordo alla rete con una potenza nominale tra 0.75 kW e
+375kW sono disciplinate dagli articoli 7, 10 e 11 e dall’appendice 2.10 dell’ordinanza del 7 dicembre 199853 sull’energia.
+3 Dopo l’entrata in vigore dell’articolo 6a, le derrate alimentari caratterizzate secon-
+
+do il diritto anteriore, possono ancora essere distribuite alle consumatrici e ai consumatori fino a esaurimento delle scorte.54
+Art. 20
+
+Entrata in vigore
+
+1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° luglio 2010.
+2 L’articolo 2 lettera b numero 11 entra in vigore il 1° gennaio 2012.
 
 53
+54
 
-Le mod. possono essere consultate alla RU 2010 2631.
+RS 730.01
+Introdotto dal n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4421).
 
 13
 
 946.513.8
 
+Commercio con l’estero
+
+Allegato
+(art. 18)
+
+Modifica del diritto vigente
+Le ordinanze qui appresso sono modificate come segue:
+…55
+
+55
+
 14
 
-Commercio con l’estero
+Le mod. possono essere consultate alla RU 2010 2631.

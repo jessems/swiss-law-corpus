@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/350"
 title: "Ordonnance du 19 mai 2010 réglant la mise sur le marché de produits fabriqués selon des prescriptions techniques étrangères et la surveillance du marché de ceux-ci (Ordonnance sur la mise sur le marché de produits fabriqués selon des prescriptions étrangères, OPPEtr)"
 short: "OPPEtr"
 lang: "fr"
-version: "2016-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20160801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20160801-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ selon des prescriptions techniques étrangères et la
 surveillance du marché de ceux-ci
 (Ordonnance sur la mise sur le marché de produits fabriqués selon
 des prescriptions étrangères, OPPEtr)
-du 19 mai 2010 (Etat le 1er août 2016)
+du 19 mai 2010 (Etat le 1er janvier 2017)
 
 Le Conseil fédéral suisse,
 vu les art. 16a, al. 2, let. e, et 31, al. 1, de la loi fédérale du 6 octobre 1995
@@ -481,6 +481,27 @@ Commerce extérieur
 les dispositions concernant la protection des appellations d’origine et des indications géographiques des produits agricoles et des produits agricoles
 transformés de l’ordonnance du 28 mai 1997 sur les AOP et les IGP41.
 
+Art. 6a42
+
+Information sur le produit pour les denrées alimentaires fabriquées
+en Suisse selon des prescriptions techniques étrangères et mises
+sur le marché suisse
+
+Si une denrée alimentaire est fabriquée en Suisse selon des prescriptions techniques
+étrangères et mise sur le marché suisse, l’information à fournir en vertu de l’art. 16e,
+al. 1, let. b, LETC doit être complétée comme suit:
+a.
+
+si les prescriptions techniques sont harmonisées dans l’UE: «Produit en
+Suisse selon les prescriptions techniques de l’UE»;
+
+b.
+
+si les prescriptions techniques ne sont pas ou pas entièrement harmonisées
+dans l’UE: «Produit en Suisse selon les prescriptions techniques [nom de
+l’Etat membre concerné de l’UE ou de l’EEE]» (p. ex. «Produit en Suisse
+selon les prescriptions techniques de la Belgique»).
+
 Art. 7
 
 Décisions de portée générale
@@ -497,12 +518,18 @@ force.
 SECO en est informé.
 5 Au surplus, la procédure d’autorisation est régie par la loi fédérale du 20 décembre
 
-1968 sur la procédure administrative42.
+1968 sur la procédure administrative43.
 Art. 8
 
 Contenu des décisions de portée générale
 
 1 Les décisions de portée générale visées à l’art. 16d, al. 2, LETC contiennent:
+
+41
+42
+43
+
+8
 
 a.
 
@@ -517,7 +544,17 @@ c.
 l’indication de l’Etat membre de l’UE ou de l’EEE dans lequel la denrée
 alimentaire est légalement sur le marché;
 
+RS 910.12
+Introduit par le ch. I de l’O du 29 juin 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 2701).
+RS 172.021
+
+O sur la mise sur le marché de produits fabriqués selon
+des prescriptions étrangères
+
 d.
+
+946.513.8
 
 une mention prescrivant que les dispositions suisses relatives à la protection
 des travailleurs et à la protection des animaux doivent être respectées si la
@@ -534,30 +571,15 @@ Effets de la décision de portée générale
 La décision de portée générale s’applique aux denrées alimentaires similaires:
 a.
 
-41
-42
-
-8
-
 provenant d’un Etat membre de l’UE ou de l’EEE, si ces denrées:
 1. correspondent à la description de la denrée alimentaire figurant dans la
 décision de portée générale,
 2. satisfont aux prescriptions techniques qui font l’objet de la décision de
 portée générale, et
-
-RS 910.12
-RS 172.021
-
-O sur la mise sur le marché de produits fabriqués selon
-des prescriptions étrangères
-
-3.
-b.
-
-946.513.8
-
-sont légalement sur le marché de l’Etat membre de l’UE ou de l’EEE
+3. sont légalement sur le marché de l’Etat membre de l’UE ou de l’EEE
 auquel les prescriptions se réfèrent;
+
+b.
 
 provenant de Suisse, si ces denrées:
 1. correspondent à la description de la denrée alimentaire figurant dans la
@@ -579,7 +601,7 @@ celle-ci doit satisfaire aux nouvelles prescriptions.
 des denrées alimentaires sont modifiées de telle sorte que des intérêts publics visés à
 l’art. 4, al. 4, let. a à e, LETC sont menacés, l’OSAV révoque la décision de portée
 générale.
-Art. 10a43
+Art. 10a44
 
 Autorisations exclues pour certains produits agricoles
 
@@ -588,17 +610,27 @@ Autorisations exclues pour certains produits agricoles
 Suisse pour les produits agricoles suivants:
 a.
 
+44
+
 les produits agricoles et les denrées alimentaires qui en sont issues désignés
-conformément à l’ordonnance du 25 mai 2011 sur les dénominations «montagne» et «alpage»44;
+conformément à l’ordonnance du 25 mai 2011 sur les dénominations «montagne» et «alpage»45;
+Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5821).
+
+9
+
+946.513.8
+
+Commerce extérieur
 
 b.
 
 le vin soumis à l’ordonnance du DFI du 23 novembre 2005 sur les boissons
-alcooliques45;
+alcooliques46;
 
 c.
 
-les produits et les denrées alimentaires désignés conformément à l’ordonnance du 22 septembre 1997 sur l’agriculture biologique46.
+les produits et les denrées alimentaires désignés conformément à l’ordonnance du 22 septembre 1997 sur l’agriculture biologique47.
 
 Art. 11
 
@@ -606,23 +638,6 @@ Emolument
 
 L’OSAV perçoit un émolument forfaitaire de 500 francs pour le traitement d’une
 demande d’autorisation.
-
-43
-44
-45
-46
-
-Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 5821).
-RS 910.19
-RS 817.022.110
-RS 910.18
-
-9
-
-946.513.8
-
-Commerce extérieur
 
 Section 4
 
@@ -663,7 +678,22 @@ dispositions internes déterminantes pour le produit concerné.
 la surveillance du marché se fonde sur ces prescriptions. Pour les denrées alimentaires dont la mise sur le marché n’a pas été autorisée par une décision de portée
 générale, la surveillance du marché s’exerce conformément à la législation sur les
 denrées alimentaires.
+45
+46
+47
+
+10
+
+RS 910.19
+RS 817.022.110
+RS 910.18
+
+O sur la mise sur le marché de produits fabriqués selon
+des prescriptions étrangères
+
 Art. 14
+
+946.513.8
 
 Mesures des organes d’exécution cantonaux
 
@@ -678,14 +708,6 @@ l’organe d’exécution cantonal.
 
 un intérêt public au sens de l’art. 4, al. 4, let. a à e, LETC, les organes d’exécution
 cantonaux prennent des mesures provisionnelles. Ils en informent sans délai l’autorité fédérale compétente.
-
-10
-
-O sur la mise sur le marché de produits fabriqués selon
-des prescriptions étrangères
-
-946.513.8
-
 4 Les mesures provisionnelles prises par un organe d’exécution cantonal sont appli-
 
 cables jusqu’au jour où la décision de l’autorité fédérale compétente est rendue, mais
@@ -744,6 +766,11 @@ aux produits qui requièrent une autorisation d’importation préalable;
 d.
 
 aux produits frappés d’une interdiction d’importer.
+11
+
+946.513.8
+
+Commerce extérieur
 
 2 Le SECO tient à jour la liste visée à l’art. 31, al. 2, let. a, LETC.
 3 L’OSAV tient à jour la liste visée à l’art. 31, al. 2, let. b, LETC.
@@ -758,40 +785,34 @@ Art. 18
 Modification du droit en vigueur
 
 La modification du droit en vigueur est réglée en annexe.
-11
-
-946.513.8
 Art. 19
-
-Commerce extérieur
 
 Dispositions transitoires
 
 1 Les allégations de santé relatives aux denrées alimentaires mises sur le marché
 
 conformément à l’art. 16a, al. 1, LETC sont régies par les prescriptions de la législation sur les denrées alimentaires jusqu’au 31 décembre 2010.
-1bis La durée d’application de l’al. 1 est prolongée jusqu’au 31 décembre 2011.47
-1ter La durée d’application de l’al. 1 est prolongée jusqu’au 31 décembre 2012.48
-1quater La durée de validité de l’al. 1 est prolongée jusqu’au 31 décembre 2013.49
-1quinquies La durée de validité de l’al. 1 est prolongée jusqu’au 31 décembre 2015.50
-1sexies La durée de validité de l’al. 1 est prolongée jusqu’au 31 décembre 2017.51
+1bis La durée d’application de l’al. 1 est prolongée jusqu’au 31 décembre 2011.48
+1ter La durée d’application de l’al. 1 est prolongée jusqu’au 31 décembre 2012.49
+1quater La durée de validité de l’al. 1 est prolongée jusqu’au 31 décembre 2013.50
+1quinquies La durée de validité de l’al. 1 est prolongée jusqu’au 31 décembre 2015.51
+1sexies La durée de validité de l’al. 1 est prolongée jusqu’au 31 décembre 2017.52
 2 Jusqu’au 30 juin 2011, les exigences relatives à l’efficacité énergétique des mo-
 
 teurs électriques standard alimentés par le secteur d’une puissance nominale oscillant entre 0,75 kW et 375 kW sont celles fixées aux art. 7, 10 et 11 ainsi qu’à
-l’appendice 2.10 de l’ordonnance du 7 décembre 1998 sur l’énergie52.
-Art. 20
+l’appendice 2.10 de l’ordonnance du 7 décembre 1998 sur l’énergie53.
+3 Après l’entrée en vigueur de l’art. 6a, les denrées alimentaires qui ont été étique-
 
-Entrée en vigueur
+tées selon le droit en vigueur peuvent encore être distribuées au consommateur
+jusqu’à l’épuisement des stocks.54
 
-1 La présente ordonnance entre en vigueur le 1er juillet 2010, sous réserve de l’al. 2.
-2 L’art. 2, let. b, ch. 11, entre en vigueur le 1er janvier 2012.
-
-47
 48
 49
 50
 51
 52
+53
+54
 
 12
 
@@ -806,26 +827,35 @@ Introduit par le ch. III de l’O du 23 oct. 2013, en vigueur depuis le 1er janv
 Introduit par le ch. I de l’O du 29 juin 2016, en vigueur depuis le 1er janv. 2016
 (RO 2016 2701).
 RS 730.01
+Introduit par le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4421).
 
 O sur la mise sur le marché de produits fabriqués selon
 des prescriptions étrangères
 
+Art. 20
+
 946.513.8
 
-Annexe
-(art. 18)
+Entrée en vigueur
 
-Modification du droit en vigueur
-…53
-
-53
-
-Les mod. peuvent être consultées au RO 2010 2631.
+1 La présente ordonnance entre en vigueur le 1er juillet 2010, sous réserve de l’al. 2.
+2 L’art. 2, let. b, ch. 11, entre en vigueur le 1er janvier 2012.
 
 13
 
 946.513.8
 
+Commerce extérieur
+
+Annexe
+(art. 18)
+
+Modification du droit en vigueur
+…55
+
+55
+
 14
 
-Commerce extérieur
+Les mod. peuvent être consultées au RO 2010 2631.
