@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/676"
 title: "Ordonnance du DFI du 18 octobre 2011 sur les réserves dans l'assurance-maladie sociale (ORe-DFI)"
 short: "ORe-DFI"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/676/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-676-20160101-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/676/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-676-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les réserves dans l’assurance-maladie sociale
 832.102.15
 
 (ORe-DFI)
-du 18 octobre 2011 (Etat le 1er janvier 2016)
+du 18 octobre 2011 (Etat le 1er janvier 2017)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 10, al. 5, 11, al. 2, et 13, al. 3, de l’ordonnance du 18 novembre 2015
@@ -224,8 +224,8 @@ Assurance en cas de maladie et d’accidents
 Annexe8
 (art. 8)
 
-Formulaire électronique pour le calcul du niveau minimal
-des réserves9
+Formulaire électronique pour le calcul du niveau
+minimal des réserves9
 
 8
 
@@ -234,9 +234,8 @@ des réserves9
 4
 
 Introduite par le ch. II de l’O du DFI du 5 déc. 2011 (RO 2011 6257). Nouvelle teneur
-selon le ch. I de l’O du DFI du 9 déc. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 5327).
-Conformément à l’art. 5, al. 1, let. c, de la loi du 18 juin 2004 sur les publications
-officielles (RS 170.512), le formulaire électronique n’est pas publié au RO. Il peut être
-consulté sous www.bag.admin.ch > Thèmes > Assurance-maladie > Assureurs et
-surveillance > Test de solvabilité LAMal. La version en vigueur est celle du 8 nov. 2013.
+selon le ch. I de l’O du DFI du 9 nov. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4347).
+Le formulaire électronique n’est pas publié au RO. Il peut être consulté sous
+www.ofsp.admin.ch > Thèmes > Assurances > Assurance-maladie > Assureurs et surveillance > Présentation des rapports > Test de solvabilité LAMal. La version en vigueur est
+celle du 9 nov. 2016.
