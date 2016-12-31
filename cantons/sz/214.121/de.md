@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "214.121"
 title: "Verordnung über die amtliche Vermessung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/86133/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/86135/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17520"
 format: "pdf-layout"
 ---
@@ -51,15 +51,17 @@ In dieser Verordnung bedeuten:
 - f) Nachführungsinfrastruktur des Kantons: technische Infrastruktur sowie finanzielle, administrative und organisatorische Festlegungen, die der Umsetzung, Anwendung und dem Vollzug der Bestimmungen im Bereich der laufenden Nachführung und Abgabe von Daten der amtlichen Vermessung dienen;
 - g) Ik-Grundbuch: Informatisiertes Grundbuch des Kantons Schwyz.
 
-###### § 3 Zuständiges Amt
+###### § 3[^5] Zuständiges Amt
 
 <sup>1</sup> Das für die amtliche Vermessung zuständige Amt ist das Amt für Vermessung und Geoinformation (AVG).
 
-<sup>2</sup> Der Regierungsrat regelt die Gebühren für die Tätigkeiten des AVG.
+<sup>2</sup> Das AVG genehmigt diejenigen Daten der amtlichen Vermessung, welche durch die Bearbeitung in der Rechtskraft keine Änderung erfahren.
+
+<sup>3</sup> Der Regierungsrat regelt die Gebühren für die Tätigkeiten des AVG.
 
 ###### § 4 Geometer
 
-Es gelten die Berufspflichten der Geometer nach Art. 22 der Verordnung über die Ingenieur-Geometerinnen und Ingenieur-Geometer vom 21. Mai 2008 (GeomV)[^5].
+Es gelten die Berufspflichten der Geometer nach Art. 22 der Verordnung über die Ingenieur-Geometerinnen und Ingenieur-Geometer vom 21. Mai 2008 (GeomV)[^6].
 
 ###### § 5 Streitigkeiten
 
@@ -69,7 +71,7 @@ Es gelten die Berufspflichten der Geometer nach Art. 22 der Verordnung über die
 
 ###### § 6 Haftung
 
-Geometer und qualifizierte Vermessungsfachleute gemäss § 26 Abs. 1 KGeoiG haften für die richtige Erfüllung der Arbeiten in der amtlichen Vermessung, der laufenden Nachführung und der Datenabgabe, vorbehältlich abweichender Regelungen in laufenden Werkverträgen, nach dem Obligationenrecht (OR).[^6]
+Geometer und qualifizierte Vermessungsfachleute gemäss § 26 Abs. 1 KGeoiG haften für die richtige Erfüllung der Arbeiten in der amtlichen Vermessung, der laufenden Nachführung und der Datenabgabe, vorbehältlich abweichender Regelungen in laufenden Werkverträgen, nach dem Obligationenrecht (OR).[^7]
 
 # II. Vermarkung und Unterhalt
 
@@ -81,7 +83,7 @@ Geometer und qualifizierte Vermessungsfachleute gemäss § 26 Abs. 1 KGeoiG haft
 
 ###### § 8 Anzeige Fixpunktarbeiten
 
-Der Geometer hat den betroffenen Grundeigentümern die Errichtung, die Sicherung und den Unterhalt von Lage- und Höhenfixpunkten rechtzeitig anzuzeigen und sie dabei auf ihre Verpflichtungen nach Art. 20 und 21 des Bundesgesetzes über Geoinformation vom 5. Oktober 2007 (GeoIG)[^7] hinzuweisen.
+Der Geometer hat den betroffenen Grundeigentümern die Errichtung, die Sicherung und den Unterhalt von Lage- und Höhenfixpunkten rechtzeitig anzuzeigen und sie dabei auf ihre Verpflichtungen nach Art. 20 und 21 des Bundesgesetzes über Geoinformation vom 5. Oktober 2007 (GeoIG)[^8] hinzuweisen.
 
 ###### § 9 Erhalt und Unterhalt
 
@@ -111,7 +113,7 @@ Die Erhebung neuer sowie die Änderung oder Löschung genehmigter geografischer 
 
 ###### § 13 Feststellungsverfahren
 
-<sup>1</sup> Werden bei Arbeiten in der amtlichen Vermessung oder bei Arbeiten des Amtes für Wald und Naturgefahren (AWN) Gebiete mit dauernden Bodenverschiebungen nach Art. 660a ZGB[^8] festgestellt, leitet das AVG das Verfahren zur Ausscheidung dieser Gebiete.
+<sup>1</sup> Werden bei Arbeiten in der amtlichen Vermessung oder bei Arbeiten des Amtes für Wald und Naturgefahren (AWN) Gebiete mit dauernden Bodenverschiebungen nach Art. 660a ZGB[^9] festgestellt, leitet das AVG das Verfahren zur Ausscheidung dieser Gebiete.
 
 <sup>2</sup> Das AVG lädt das AWN sowie die betroffenen Gemeinden und Bezirke zum Mitbericht ein.
 
@@ -190,9 +192,9 @@ Die Erhebung neuer sowie die Änderung oder Löschung genehmigter geografischer 
 
 <sup>2</sup> Bei halbgrafischen (HG) und teilnumerischen (TN) Vermessungen sind die Grundstücke und Bauten mit gerechneten Punkten nachzuführen.
 
-###### § 21 Nummerierungen
+###### § 21[^10] Nummerierungen
 
-Das AVG erlässt Vorgaben über die Nummerierungen von:
+Das AVG erlässt Vorgaben über die Nummerierungen, insbesondere von:
 
 - a) Mutationen;
 - b) Liegenschaften;
@@ -203,11 +205,11 @@ Das AVG erlässt Vorgaben über die Nummerierungen von:
 
 Das AVG sorgt für die Nachführung der Eigentümer- und Flächenverzeichnisse der AV derjenigen Gemeinden, welche noch nicht vollständig und rechtskräftig im Ik-Grundbuch geführt werden.
 
-###### § 23 Fixpunkte und Hoheitsgrenzpunkte
+###### § 23[^11] Fixpunkte und Hoheitsgrenzpunkte
 
-<sup>1</sup> Der Geometer hat fehlende Fix- und Hoheitsgrenzpunkte umgehend dem AVG zu melden.
+<sup>1</sup> Der Geometer hat fehlende Fixpunkte der Kategorien 1 und 2 sowie Hoheitsgrenzpunkte umgehend dem AVG zu melden.
 
-<sup>2</sup> Sind bei Arbeiten der laufenden Nachführung neue Lagefixpunkte der Kategorie 3 zu setzen, ist dies vorgängig zwischen Geometer und AVG abzusprechen.
+<sup>2</sup> Sind bei Arbeiten der laufenden Nachführung neue Lagefixpunkte der Kategorie 3 zu setzen, die keinem Verursacher zugeordnet werden können, ist dies vorgängig zwischen Geometer und AVG abzusprechen.
 
 <sup>3</sup> Das AVG koordiniert die Rekonstruktion von fehlenden Hoheitsgrenzpunkten.
 
@@ -259,17 +261,17 @@ Sind fehlende, veränderte oder zu löschende Daten der amtlichen Vermessung nac
 
 ###### § 31 Datenzugriff
 
-<sup>1</sup> Der Regierungsrat erteilt die Berechtigung zum Datenzugriff auf das Ik-Grundbuch gemäss Art. 28 der Grundbuchverordnung vom 23. September 2011 (GBV)[^9] an:
+<sup>1</sup> Der Regierungsrat erteilt die Berechtigung zum Datenzugriff auf das Ik-Grundbuch gemäss Art. 28 der Grundbuchverordnung vom 23. September 2011 (GBV)[^12] an:
 
 - a) das AVG;
 - b) Geometer, die über einen Anschlussvertrag an die Nachführungsinfrastruktur des Kantons verfügen;
 - c) Geometer, die im Auftrag des Kantons arbeiten.
 
-<sup>2</sup> Er regelt mit den Benutzern die Einzelheiten der Zugangsberechtigung und die Kostenfolgen nach Art. 29 GBV sowie §§ 10 und 11 der Verordnung über die Ersterfassung und Führung des Grundbuchs mittels Informatik vom 14. März 2006 (Ik-GBV)[^10].
+<sup>2</sup> Er regelt mit den Benutzern die Einzelheiten der Zugangsberechtigung und die Kostenfolgen nach Art. 29 GBV sowie §§ 10 und 11 der Verordnung über die Ersterfassung und Führung des Grundbuchs mittels Informatik vom 14. März 2006 (Ik-GBV)[^13].
 
 ###### § 32 Grundstücksidentifikator E-GRID
 
-<sup>1</sup> Der E-GRID nach Art. 16 ff. der Technischen Verordnung des EJPD und des VBS über das Grundbuch vom 6. Juni 2007 (TGBV)[^11] wird durch die Grundbuchämter den Grundstücken zugeordnet.
+<sup>1</sup> Der E-GRID nach Art. 16 ff. der Technischen Verordnung des EJPD und des VBS über das Grundbuch vom 6. Juni 2007 (TGBV)[^14] wird durch die Grundbuchämter den Grundstücken zugeordnet.
 
 <sup>2</sup> Die Nachführung des E-GRID erfolgt im Rahmen der laufenden Nachführung durch den Geometer.
 
@@ -282,15 +284,15 @@ Sind fehlende, veränderte oder zu löschende Daten der amtlichen Vermessung nac
 
 <sup>2</sup> Gleichzeitig stellt er dem AVG eine Originalkopie der Mutationsunterlagen sowie die weiteren Mutationsakten zu.
 
-###### § 34 Verrechnung Gebäude- und Kulturgrenzmutationen
+###### § 34[^15] Verrechnung Gebäude- und Kulturgrenzmutationen
 
-Das Grundbuchamt stellt dem Geometer seine Aufwendungen für Gebäude- und Kulturgrenzmutationen pro Grundstück gemäss § 5 Abs. 1 Nr. 17 des Gebührentarifs für Notare und Grundbuchverwalter sowie freiberufliche Urkundspersonen vom 27. Januar 1975[^12] in Rechnung.
+Das Grundbuchamt stellt für diejenigen Gemeinden, welche nicht über die elektronische Schnittstelle zwischen der amtlichen Vermessung und dem Grundbuchamt (AVGBS) nachgeführt werden können, dem Geometer seine Aufwendungen für Gebäude- und Kulturgrenzmutationen pro Grundstück gemäss § 5 Abs. 1 Nr. 17 des Gebührentarifs für Notare und Grundbuchverwalter sowie freiberufliche Urkundspersonen vom 27. Januar 1975[^16] in Rechnung.
 
-###### § 35 Rückmutation
+###### § 35[^17] Rückmutation
 
-<sup>1</sup> Das Grundbuchamt hat das AVG über nicht innerhalb von zwölf Monaten vollzogene Mutationen zwecks Rückmutation zu informieren.
+<sup>1</sup> Das Grundbuchamt hat das AVG über nicht innerhalb von zwölf Monaten vollzogene Mutationen zu informieren und beauftragt den ausführenden Geometer mit der Rückmutation.
 
-<sup>2</sup> Die Kosten der Rückmutation trägt der Auftraggeber der nicht vollzogenen Mutation.
+<sup>2</sup> Die Kosten der Rückmutation bzw. Annullation trägt der Auftraggeber der nicht vollzogenen Mutation.
 
 <sup>3</sup> Der Geometer informiert den Auftraggeber bei der Erstellung der Mutationsunterlagen über die Frist des Vollzuges der Mutation auf dem Grundbuchamt und die Kostenfolgen.
 
@@ -330,7 +332,7 @@ Sind die Mutationsunterlagen mangelhaft, so weist das Grundbuchamt die Mutation 
 
 <sup>2</sup> Nachführungen von abgenommenen Bauten und Anlagen gemäss § 15 Abs. 2 dieser Verordnung, welche vor dem Inkrafttreten dieser Verordnung dem Geometer gemeldet wurden, sind durch diesen abzuschliessen.
 
-<sup>3</sup> Die Mutationen und Nachführungen nach Abs. 1 und 2 werden gemäss der Verordnung über die Leistungen und Abgeltungen der Nachführungsgeometer (VLAN) vom 17. August 1999[^13] verrechnet.
+<sup>3</sup> Die Mutationen und Nachführungen nach Abs. 1 und 2 werden gemäss der Verordnung über die Leistungen und Abgeltungen der Nachführungsgeometer (VLAN) vom 17. August 1999[^18] verrechnet.
 
 ###### § 41 Informationswesen bei Erneuerungen
 
@@ -342,10 +344,10 @@ Sind die Mutationsunterlagen mangelhaft, so weist das Grundbuchamt die Mutation 
 
 <sup>1</sup> Mit dem Inkrafttreten dieser Verordnung werden folgende Verordnungen aufgehoben:
 
-- a) Verordnung über die amtliche Vermessung im Kanton Schwyz vom 6. März 1996;[^14]
-- b) Verordnung über die Leistungen und die Abgeltung der Nachführungsgeometer (VLAN) vom 17. August 1999.[^15]
+- a) Verordnung über die amtliche Vermessung im Kanton Schwyz vom 6. März 1996;[^19]
+- b) Verordnung über die Leistungen und die Abgeltung der Nachführungsgeometer (VLAN) vom 17. August 1999.[^20]
 
-<sup>2</sup> Der Gebührentarif für Notare und Grundbuchverwalter sowie freiberufliche Urkundspersonen vom 27. Januar 1975[^16] wird wie folgt geändert:
+<sup>2</sup> Der Gebührentarif für Notare und Grundbuchverwalter sowie freiberufliche Urkundspersonen vom 27. Januar 1975[^21] wird wie folgt geändert:
 
 § 5 Abs. 1
 
@@ -356,22 +358,27 @@ Sind die Mutationsunterlagen mangelhaft, so weist das Grundbuchamt die Mutation 
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt am 1. Juli 2012 in Kraft.[^17]
+<sup>2</sup> Sie tritt am 1. Juli 2012 in Kraft.[^22]
 
-[^1]: GS 23-38 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^1]: GS 23-38 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 20. Dezember 2016 (GS 24-93).
 [^2]: SRSZ 214.110.
 [^3]: SR 211.432.2.
 [^4]: SR 211.432.21.
-[^5]: SR 211.432.261.
-[^6]: SR 220.
-[^7]: SR 510.62.
-[^8]: SR 210.
-[^9]: SR 211.432.1.
-[^10]: SRSZ 213.401.
-[^11]: SR 211.432.11.
-[^12]: SRSZ 213.512.
-[^13]: GS 19-406.
-[^14]: GS 19-109.
-[^15]: GS 19-406.
-[^16]: SRSZ 213.512; GS 16-653.
-[^17]: Abl 2012 1549; Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+[^5]: Abs. 2 neu eingefügt am 20. Dezember 2016, bisheriger Abs. 2 wird zu Abs. 3.
+[^6]: SR 211.432.261.
+[^7]: SR 220.
+[^8]: SR 510.62.
+[^9]: SR 210.
+[^10]: Einleitungssatz in der Fassung vom 20. Dezember 2016.
+[^11]: Abs. 1 und 2 in der Fassung vom 20. Dezember 2016.
+[^12]: SR 211.432.1.
+[^13]: SRSZ 213.401.
+[^14]: SR 211.432.11.
+[^15]: Fassung vom 20. Dezember 2016.
+[^16]: SRSZ 213.512.
+[^17]: Abs. 1 und 2 in der Fassung vom 20. Dezember 2016.
+[^18]: GS 19-406.
+[^19]: GS 19-109.
+[^20]: GS 19-406.
+[^21]: SRSZ 213.512; GS 16-653.
+[^22]: Abl 2012 1549; Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 20. Dezember 2016 am 1. Januar 2017 (Abl 2016 3012) in Kraft getreten.
