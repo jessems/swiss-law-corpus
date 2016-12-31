@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/29505/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/29510/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "pdf"
 ---
@@ -216,10 +216,13 @@ Staatskanzlei (SK)
 a) das Amt für Gesetzgebung (GeGA);
 b) das Amt für Drucksachen und Material (DMA);
 c) das Staatsarchiv (StAF).
-2 Ihr ist ausserdem die kantonale Behörde für Öffentlichkeit und
-Datenschutz (ÖDSB) administrativ zugewiesen.
+2 Ihr sind ausserdem die kantonale Behörde für Öffentlichkeit und
+Datenschutz (ÖDSB) sowie die kantonale Mediatorin oder der kantonale
+Mediator administrativ zugewiesen.
 Art. 9
+
 Zentrale Dienste
+
 Folgende Verwaltungseinheiten sind zentrale Dienste im Sinne von Artikel
 51 SVOG:
 a) das Amt für Gesetzgebung;
@@ -230,7 +233,11 @@ e) das Hochbauamt;
 f) das Amt für Drucksachen und Material;
 g) das Staatsarchiv.
 Art. 10
+
 Organigramme
+
+1
+
 Die offiziellen Organigramme der Direktionen und der Staatskanzlei
 werden im Anhang zu dieser Verordnung aufgeführt.
 2 Das Amt für Personal und Organisation erlässt Richtlinien zu diesen
@@ -239,8 +246,6 @@ folgende Punkte beziehen:
 a) weitere Aspekte der grafischen Darstellung der Organigramme der
 Direktionen, die nötig sind, damit diese im Internet und in anderen
 Publikationen verbreitet werden können;
-1
-
 5
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
