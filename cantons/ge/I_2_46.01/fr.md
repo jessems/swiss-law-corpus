@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 46.01"
 title: "Règlement d’application de la loi sur les traducteurs-jurés"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/180187/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/180188/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31936"
 format: "pdf"
 ---
@@ -84,26 +84,22 @@ et, en général, d’apporter à l’exécution des travaux qui me seront confi
 2 Dès qu'il a été assermenté, le traducteur-juré est autorisé à porter ce titre et à exercer cette activité.
 
 Chapitre II Statut des traducteurs-jurés
-Art. 9 Tableau
-La chancellerie d’Etat dresse un tableau des traducteurs-jurés, qui est publié sur le site Internet de l’Etat de Genève et mensuellement dans la Feuille d'avis officielle.
+Art. 9 (2) Tableau
+La chancellerie d’Etat dresse un tableau des traducteurs-jurés, qui est publié sur le site Internet de l’Etat de Genève.
 Art. 10 Tarif
 1 Le prix des traductions est calculé sur la base du nombre de lignes dactylographiées de 60 frappes (espaces compris). Les lignes commencées sont groupées pour former des lignes
 entières. Les chiffres et tableaux sont convertis en lignes normalisées. Le texte de la langue d'aboutissement fait foi pour le calcul des lignes. Toutefois, pour les langues
 idéographiques, le décompte des lignes est effectué à partir du français.
 2 Le prix minimum par document est de 85 F.
 3 Le tarif des traductions est fixé par groupe de langues. Le prix du groupe de langues le plus élevé est toujours déterminant pour le calcul. Les fourchettes suivantes sont applicables :
+
+Groupe de langues
+
 Langues indo-européennes
 
-Groupe de
-langues
+Langues non indo‑européennes
 
-Langues latines et germaniques
-
-Autres langues indo‑européennes
-
-Langues non
-indo‑européennes
-
+Langues latines et germaniques Autres langues indo-européennes
 Prix par ligne
 
 3,50 F à 4,50 F
@@ -163,8 +159,11 @@ Entrée en vigueur
 31.08.2013
 
 15.05.2014
+07.12.2016
 
 15.05.2014
+01.01.2017
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1/b, 3/1, 3/2, 12/2b)
+2. n.t. : 9
