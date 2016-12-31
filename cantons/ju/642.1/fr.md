@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "642.1"
 title: "Loi sur l'impôt de succession et de donation"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/49321/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/49323/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9305"
 format: "pdf"
 ---
@@ -164,12 +164,24 @@ IV. Exonérations
 A. Personnes
 physiques
 
-Art. 10 Sont exonérés de l'impôt de succession et de donation pour les biens
-acquis :
+Art. 1014) 1 Sont exonérés de l'impôt de succession et de donation pour les
+biens acquis :
 a) le conjoint et le partenaire enregistré du défunt ou du donateur;
 b) les descendants du défunt ou du donateur, l'article 22, alinéa 3, étant
 réservé.
 
+3
+
+642.1
+
+2
+
+Lorsqu'aucune convention internationale en vue d'éviter les doubles
+impositions en matière d'impôt de succession et de donation n'est en vigueur
+entre la Suisse et un Etat étranger et que les catégories d'héritiers
+mentionnées à l'alinéa 1 sont imposées par ledit Etat étranger, il est renoncé
+à l'exonération prévue à l'alinéa 1. L'impôt correspond à celui de l'article 22,
+alinéa 1, chiffre 1.
 B. Collectivités
 publiques et
 personnes
@@ -180,14 +192,19 @@ Art. 11 1 Sont exonérées de l'impôt de succession et de donation les
 collectivités publiques et les personnes morales qui, lors de l'acquisition de
 biens, remplissent les conditions d'exonération prévues à l'article 69, alinéa 1,
 de la loi d'impôt3).10)
-
-3
-
-642.1
 1bis Sont également exonérées de l'impôt de succession et de donation les
 
 nouvelles entreprises innovantes bénéficiant du statut "NEI" en vertu de la loi
 du 21 novembre 2012 concernant les nouvelles entreprises innovantes 12).11)
+1ter Les associations ne bénéficiant pas de l'exonération de l'article 69, alinéa
+
+1, de la loi d'impôt3), et poursuivant un but idéal, peuvent être exonérées, sur
+demande, de l'impôt de succession et de donation. Il s'agit notamment :
+a) des associations musicales locales et régionales;
+b) des associations sportives locales et régionales;
+c) des associations culturelles locales et régionales;
+d) des associations d'entraide à caractère social et associations de
+jeunesse.15)
 2 Les collectivités publiques et les personnes morales sises hors du Canton
 
 peuvent, sur production des preuves nécessaires, être exonérées entièrement
@@ -209,6 +226,9 @@ dans l'intérêt de l'économie jurassienne.
 
 privilège consiste en une exonération totale ou partielle de l’impôt de
 succession ou de donation.
+4
+
+642.1
 3
 
 Si les conditions auxquelles le privilège est subordonné ne sont pas
@@ -233,10 +253,6 @@ officielle.
 2 Toutefois, les immeubles agricoles et sylvicoles sont estimés à la valeur de
 
 rendement.
-4
-
-642.1
-
 B. Titres,
 créances et
 droits
@@ -267,6 +283,10 @@ Art. 17 Lorsqu’il y a constitution, transfert ou renonciation à un droit
 d'usufruit, à un droit d'habitation ou à une autre prestation périodique,
 l’évaluation est effectuée selon la valeur capitalisée.
 
+5
+
+642.1
+
 E. Majoration de
 l'impôt
 
@@ -290,17 +310,21 @@ défunt ou le donateur, la somme y relative peut être déduite.
 
 et 2 réduisent effectivement la valeur des biens acquis par le bénéficiaire.
 4 Il incombe au bénéficiaire d'établir les montants des déductions.
-
-5
-
-642.1
-
 5 Les engagements pris par le défunt, pour le compte de tiers notamment, à
 
 titre de caution, les hypothèques consenties et les gages constitués sur des
 biens de la succession en garantie de dettes dues par des tiers ne donnent
 lieu à aucune déduction.
+IV. Corrections
+des déductions
+
+Art. 19a15) Lorsque, en vertu de l'article 19 de la présente loi, une prestation
+périodique a été capitalisée et déduite de l'assiette imposable et que le
+bénéficiaire du droit décède dans un délai de cinq ans, la prestation
+périodique est calculée, valeur au jour du décès, et imposée auprès du
+bénéficiaire.
 CHAPITRE IV : Calcul de l’impôt
+
 Principe
 
 Art. 20 Le montant de l'impôt est déterminé en multipliant la valeur des biens
@@ -312,6 +336,11 @@ d'imposition
 
 Art. 21 1 L'acquisition de biens de moins de 10 000 francs n'est pas
 imposable.
+
+6
+
+642.1
+
 2 Toutefois, les biens que le bénéficiaire a acquis de la même personne durant
 
 les cinq années précédant celle du décès ou de la dernière donation sont
@@ -321,17 +350,23 @@ Taux
 d'imposition
 
 Art. 22 1 Le taux d'imposition des successions et donations est le suivant :
-1. 7 %, pour les ascendants, les enfants du conjoint, de l’ex-conjoint, du
+7 %, pour les ascendants, les enfants du conjoint, de l’ex-conjoint, du
 partenaire enregistré, de l’ex-partenaire enregistré, ainsi que leurs
 descendants, les enfants placés ou confiés;
-2. 14 %, pour les frères et sœurs, le conjoint des ascendants, le concubin qui
-fait ménage commun depuis plus de dix ans avec le défunt ou le donateur,
-ainsi que pour ses descendants et ceux de l'ex-concubin qui a fait ménage
-commun durant plus de 10 ans;
-3. 21 %, pour les oncles et les tantes, les neveux et les nièces, les cousins et
-les cousines, les beaux-frères et les belles-soeurs;
-4. 35 %, pour les autres parents et les personnes sans parenté avec le
-défunt ou le donateur.
+2.
+14 %, pour les frères et sœurs, le conjoint des ascendants, le concubin
+qui fait ménage commun depuis plus de dix ans avec le défunt ou le
+donateur, ainsi que pour ses descendants et ceux de l'ex-concubin qui a
+fait ménage commun durant plus de 10 ans;
+3.
+21 %, pour les oncles et les tantes, les neveux et les nièces, les cousins
+et les cousines, les beaux-frères et les belles-sœurs;
+14)
+4.
+35 % pour les autres parents, tous les parents par alliance ainsi que les
+personnes sans parenté avec le défunt ou le donateur.
+1.
+
 2
 
 Sont des enfants placés ou confiés au sens de l'alinéa 1, chiffre 1,
@@ -343,11 +378,6 @@ descendants.
 
 défunt ou du donateur imposé d’après la dépense au sens de l’article 54 de la
 loi d'impôt3).
-
-6
-
-642.1
-
 CHAPITRE V : Droits et obligations
 Droits du
 contribuable
@@ -362,7 +392,15 @@ Art. 24 1 La personne qui est assujettie à l’impôt (art. 7 ss) a l’obligat
 remettre au Service des contributions une déclaration exacte, complète et
 signée par le bénéficiaire ou un représentant et d'y joindre toutes les pièces
 utiles.
-2 Pour le surplus, les articles 138 alinéas 2, 3 et 5, et 139 de la loi d'impôt3)
+1bis Le donateur et le donataire assujettis aux impôts directs dans le Canton
+
+ont l'obligation de faire mention de toute donation, de quelque nature que ce
+soit, imposable ou non, dans la déclaration d'impôt sur le revenu et la fortune
+de l'année.15)
+7
+
+642.1
+2 Pour le surplus, les articles 138 alinéas 2, 3 et 5, et 139 de la loi d'impôt 3)
 
 sont applicables par analogie.
 Taxation d'office
@@ -396,11 +434,6 @@ En cas de donation, la personne assujettie requiert du Service des
 contributions, par le Bureau des personnes morales et des autres impôts,
 l'envoi d'une déclaration de donation, dans les 30 jours après acquisition du
 bien.
-
-7
-
-642.1
-
 3 La déclaration d’impôt, accompagnée de tous les documents utiles, doit être
 
 déposée auprès du Service des contributions, par le Bureau des personnes
@@ -412,6 +445,11 @@ personnes morales et des autres impôts en cas de donation.
 
 une déclaration commune, chacun répondant du dépôt régulier et ponctuel de
 celle-ci.
+
+8
+
+642.1
+
 Prescription du
 droit de taxer
 
@@ -445,11 +483,6 @@ dès leur échéance.
 3 Le Gouvernement fixe pour chaque année fiscale le taux d'intérêt moratoire
 
 conformément à l'article 181a de la loi d'impôt3).
-
-8
-
-642.1
-
 Dation en
 paiement
 
@@ -465,6 +498,11 @@ concurrence de leur propre part.
 2 Si le paiement de l'impôt ne peut pas être obtenu du donataire, le donateur
 
 en répond subsidiairement de manière solidaire.
+
+9
+
+642.1
+
 3 Les conventions entre donataires ou toutes dispositions prises par le défunt
 
 ou le donateur contraires aux alinéas 1 et 2 n'ont aucun effet sur l'obligation
@@ -504,11 +542,6 @@ commune du siège de l’autorité de protection de l'enfant et de l'adulte.9)
 donateur se trouve hors du Canton ou hors de Suisse, la part revient à la
 commune municipale ou mixte du lieu de situation de l’immeuble soumis à
 l’impôt.
-
-9
-
-642.1
-
 CHAPITRE VIII : Garantie de la créance fiscale
 Hypothèque
 légale
@@ -527,6 +560,10 @@ Art. 39 1 Aux conditions de l'article 191 de la loi d'impôt 3), le Service des
 contributions peut exiger des sûretés du contribuable afin de garantir la
 créance fiscale au sens de la présente loi.
 2 Les articles 191a et 191b de la loi d'impôt 3) s'appliquent par analogie.
+
+10
+
+642.1
 
 CHAPITRE IX : Dispositions pénales
 a) Infractions de
@@ -563,11 +600,6 @@ cinquième de l'impôt soustrait.
 4 En cas de tentative de soustraction d'impôt, l'amende est fixée aux deux
 
 tiers de celle qui aurait été infligée en cas de soustraction consommée.
-
-10
-
-642.1
-
 Instigation et
 complicité
 
@@ -590,63 +622,69 @@ successoraux dont il est tenu d’annoncer l’existence dans la procédure
 d’apposition des scellés ou d’inventaire, ainsi que dans la procédure
 d’imposition de la succession, est puni d’une amende de 10 000 francs au
 plus, et de 50 000 au plus dans les cas graves ou de récidive.
+
+11
+
+642.1
+
 2 Les articles 41 et 42 s’appliquent par analogie.
 
 Prescription de la
 poursuite pénale
 
 Art. 44 1 La poursuite pénale se prescrit :
-a) en cas de violation des obligations de procédure, par deux ans et, en cas
-de tentative de soustraction d’impôt, par quatre ans à compter de la
-clôture définitive de la procédure au cours de laquelle l’infraction a été
+a)14) en cas de violation des obligations de procédure, par trois ans et, en cas
+de tentative de soustraction d’impôt, par six ans à compter de la clôture
+définitive de la procédure au cours de laquelle l’infraction a été
 commise;
-b) en cas de soustraction consommée, par dix ans à compter de la fin de
+b)
+en cas de soustraction consommée, par dix ans à compter de la fin de
 l’année civile au cours de laquelle les libéralités imposables auraient dû
 être ou ont été déclarées ou au cours de laquelle une remise ou une
 restitution d’impôt injustifiée a été obtenue;
-c) en cas de dissimulation ou de distraction de biens successoraux au sens
-de l’article 43, par dix ans après la clôture de l’inventaire, de la procédure
-de mise sous scellés ou dans les dix ans dès l’entrée en force de la
-taxation.
-2 Tout acte de procédure tendant à la poursuite de l’infraction interrompt la
+14)
+c)
+en cas de dissimulation ou de distraction de biens successoraux au
+sens de l’article 43, par dix ans à compter de la fin de l'année civile au
+cours de laquelle des biens successoraux ont été dissimulés ou distraits
+dans la procédure d'inventaire ou d'imposition de la succession.
+2 La
 
-prescription; l’interruption de la prescription vaut à l’égard de l’ensemble des
-participants. Cependant, aucune sanction ne peut plus être prononcée après
-l’écoulement d’une durée égale au délai de prescription initial augmenté de la
-moitié.
+prescription ne court plus si une décision a été rendue par l'autorité
+cantonale compétente avant l'échéance du délai de prescription.14)
 3 L'article 46 est réservé.
-
-11
-
-642.1
 
 b) Délit
 Escroquerie
 
 Art. 45 1 Celui qui, dans le but de commettre une soustraction, fait usage de
-documents faux, falsifiés ou inexacts quant à leur contenu, tels que les
-testaments, pactes successoraux, actes de donation ou les livres comptables,
+documents faux, falsifiés ou inexacts quant à leur contenu, tels que
+testaments, pactes successoraux, actes de donation, livres comptables,
 bilans, comptes de résultats, certificats de salaire et autres attestations de
 tiers, dans le dessein de tromper l’autorité fiscale, est puni d'une peine
-privative de liberté de 3 ans au plus ou d'une peine pécuniaire.
+privative de liberté de trois ans au plus ou d'une peine pécuniaire. Une peine
+avec sursis peut être assortie d'une amende de 10 000 francs au plus.14)
 2 La répression de la soustraction est réservée.
 
 Prescription en
 matière
 d'escroquerie
 
-Art. 46 1 La poursuite pénale de l’escroquerie à l’impôt se prescrit par dix ans
-à compter du jour où le délinquant a exercé son activité coupable.
+Art. 4614) 1 La poursuite pénale de l’escroquerie à l’impôt se prescrit par
+quinze ans à compter du jour où le délinquant a exercé sa dernière infraction.
 2 La
 
-prescription est interrompue par tout acte de procédure tendant à la
-poursuite du délit. L’interruption de la prescription vaut à l’égard de l’ensemble
-des participants. Aucune peine ne peut cependant plus être prononcée après
-quinze ans.
+prescription ne court plus si un jugement de première instance a été
+rendu avant l'échéance du délai de precription.
 c) Renvoi
 
 Art. 47 Pour le surplus, les articles 205, 206 et 212 de la loi d'impôt 3)
 s'appliquent par analogie.
+
+12
+
+642.1
+
 CHAPITRE X : Dispositions d'exécution, transitoires et finales
 
 Dispositions
@@ -666,6 +704,17 @@ fiscales nées (art. 4) après son entrée en vigueur.
 2 Les créances fiscales nées avant l'entrée en vigueur de la présente loi sont
 
 régies par l'ancien droit.
+Adaptation aux
+dispositions
+générales du
+Code pénal
+suisse
+
+Art. 49a15) Le nouveau droit est applicable au jugement des infractions
+commises au cours de périodes fiscales précédant l'entrée en vigueur de la
+modification du 26 octobre 2016 s'il est plus favorable que le droit en vigueur
+au cours de ces périodes fiscales.
+
 Abrogation
 
 Art. 50 La loi du 26 octobre 1978 sur la taxe des successions et donations
@@ -675,10 +724,6 @@ Référendum
 facultatif
 
 Art. 51 La présente loi est soumise au référendum facultatif.
-
-12
-
-642.1
 
 Entrée en
 vigueur
@@ -691,13 +736,17 @@ REPUBLIQUE ET CANTON DU JURA
 Le président : Charles Juillard
 Le vice-chancelier : Jean-Claude Montavon
 
+13
+
+642.1
+
 1)
 
 RSJU 101
 RS 210
 3) RSJU 641.11
 4) 1er janvier 2007
-5) Introduit par le ch. I de la loi du 25 mars 2009, en vigueur depuis le 1er septembre 2009
+5) Introduit par le ch. I de la loi du 25 mars 2009, en vigueur depuis le 1 er septembre 2009
 6) RSJU 175.1
 7) Nouvelle teneur selon le ch. VIII de la loi du 29 février 2012 portant adaptation du droit
 cantonal à la modification du Code civil suisse du 11 décembre 2009, en vigueur depuis le
@@ -714,10 +763,9 @@ entreprises innovantes, en vigueur depuis le 1er février 2013 (RSJU 901.6)
 13 Nouvelle teneur selon le ch. XXIX de la loi du 1er octobre 2014 portant modification des
 actes législatifs liés au changement de statut des magistrats, fonctionnaires, employés de
 l'Etat et des enseignants, en vigueur depuis le 1er janvier 2015
+14) Nouvelle teneur selon le ch. I de la loi du 26 octobre 2016, en vigueur depuis le 1 er janvier
+2017
+15) Introduit par le ch. I de la loi du 26 octobre 2016, en vigueur depuis le 1 er janvier 2017
 2)
-
-13
-
-642.1
 
 14
