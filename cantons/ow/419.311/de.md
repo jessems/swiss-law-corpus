@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "419.311"
 title: "Reglement über den Kathriner-Egger-Fonds"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/69607/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/69609/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13630"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 419.311
 Reglement
 über den Kathriner-Egger-Fonds
-vom 6. Februar 2007 (Stand 1. Januar 2012)
+vom 6. Februar 2007 (Stand 1. Januar 2017)
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 76 Absatz 2 Ziffer 9 der Kantonsverfassung vom 19.
 Mai 19681),
@@ -60,7 +60,7 @@ OGS 2007, 7
 419.311
 2
 
-Personen, die gesetzlich verpflichtet sind, die Ausbildungskosten zu tragen oder sich daran zu beteiligen, wird eine den Verhältnissen entspre chende Eigenleistung zugemutet.
+Personen, die gesetzlich verpflichtet sind, die Ausbildungskosten zu tragen oder sich daran zu beteiligen, wird eine den Verhältnissen entsprechende Eigenleistung zugemutet.
 3
 
 Gesuchstellende müssen den Nachweis erbringen, dass andere Möglichkeiten der Mitfinanzierung der entsprechenden Ausbildung ausgeschöpft sind (kantonaler Stipendienentscheid, Beitragsentscheide von
@@ -71,7 +71,7 @@ Mittelverwendung
 
 1
 
-Für die Jahre 2012 bis 2016 dürfen dem Fonds höchstens Fr. 150 000.–
+Für die Jahre 2017 bis 2021 dürfen dem Fonds höchstens Fr. 150 000.–
 entnommen werden. Pro Jahr können somit durchschnittlich Fr. 30 000.–
 an Ausbildungsbeiträgen ausgeschüttet werden. *
 2
@@ -79,7 +79,7 @@ an Ausbildungsbeiträgen ausgeschüttet werden. *
 Die in einem Kalenderjahr anfallenden Zinsen werden dem Fondsvermögen zugeschlagen.
 3
 
-Über die Mittelverwendung ab 2017 wird im Jahre 2016 neu entschieden. *
+Über die Mittelverwendung ab 2022 wird im Jahre 2021 neu entschieden. *
 Art. 5 *
 
 Ausbildungsbeiträge
@@ -130,7 +130,7 @@ Der Kathriner-Egger-Fonds untersteht der Aufsicht des Regierungsrats.
 2
 
 Das Bildungs- und Kulturdepartement hat das vorliegende Reglement zu
-evaluieren, dem Regierungsrat bis Mitte 2016 Bericht zu erstatten und
+evaluieren, dem Regierungsrat bis Mitte 2021 Bericht zu erstatten und
 insbesondere gemäss Art. 4 Abs. 3 dieses Reglements Antrag zu stellen. *
 Art. 8
 
@@ -151,7 +151,9 @@ Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 2007, 7
 geändert durch
 - Nachtrag vom 29. November 2011, in Kraft seit 1. Januar 2012 (OGS
-2011, 71)
+2011, 71),
+- Nachtrag vom 13. Dezember 2016, in Kraft seit 1. Januar 2017 (OGS
+2016, 87)
 
 2)
 
@@ -176,17 +178,26 @@ Fundstelle
 29.11.2011
 29.11.2011
 29.11.2011
+13.12.2016
+13.12.2016
+13.12.2016
 
 01.02.2007
 01.01.2012
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2017
+01.01.2017
+01.01.2017
 
 Erlass
 Art. 4 Abs. 1
 Art. 4 Abs. 3
 Art. 5
+Art. 7 Abs. 2
+Art. 4 Abs. 1
+Art. 4 Abs. 3
 Art. 7 Abs. 2
 
 Erstfassung
@@ -194,12 +205,18 @@ geändert
 geändert
 totalrevidiert
 geändert
+geändert
+geändert
+geändert
 
 OGS 2007, 7
 OGS 2011, 71
 OGS 2011, 71
 OGS 2011, 71
 OGS 2011, 71
+OGS 2016, 87
+OGS 2016, 87
+OGS 2016, 87
 
 4
 
@@ -218,32 +235,47 @@ Fundstelle
 
 Erlass
 Art. 4 Abs. 1
+Art. 4 Abs. 1
+Art. 4 Abs. 3
 Art. 4 Abs. 3
 Art. 5
+Art. 7 Abs. 2
 Art. 7 Abs. 2
 
 06.02.2007
 29.11.2011
+13.12.2016
+29.11.2011
+13.12.2016
 29.11.2011
 29.11.2011
-29.11.2011
+13.12.2016
 
 01.02.2007
 01.01.2012
+01.01.2017
+01.01.2012
+01.01.2017
 01.01.2012
 01.01.2012
-01.01.2012
+01.01.2017
 
 Erstfassung
 geändert
 geändert
+geändert
+geändert
 totalrevidiert
+geändert
 geändert
 
 OGS 2007, 7
 OGS 2011, 71
+OGS 2016, 87
+OGS 2011, 71
+OGS 2016, 87
 OGS 2011, 71
 OGS 2011, 71
-OGS 2011, 71
+OGS 2016, 87
 
 5
