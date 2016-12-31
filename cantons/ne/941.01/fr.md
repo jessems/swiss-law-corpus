@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "941.01"
 title: "Loi sur la police du commerce"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/62455/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/62456/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11801"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur la police du commerce (LPCom)
 
 Etat au
 er
-1 janvier 2015
+1 janvier 2017
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 5, alinéa 1, lettres b, e, f et h, 26 et 33 de la Constitution de la
@@ -648,9 +648,8 @@ Inspection et
 prélèvement
 d’échantillons
 
-Art. 45 1Dans l’accomplissement de leur tâche, les agents du service ont
-accès, pendant les heures d’exploitation usuelles, aux biens-fonds,
-exploitations, locaux et véhicules.
+Art. 454) 1Dans l’accomplissement de leur tâche, les agents du service et
+de la police ont accès, pendant les heures d’exploitation usuelles, aux biensfonds, exploitations, locaux et véhicules.
 2
 
 Ils peuvent:
@@ -660,7 +659,7 @@ b) requérir la production de pièces;
 c) prélever des échantillons.
 3
 
-Les dispositions du Code de procédure pénale suisse4) sont réservées.
+Les dispositions du Code de procédure pénale suisse5) sont réservées.
 
 Mesures
 
@@ -697,14 +696,18 @@ leurs tâches et de fournir les renseignements nécessaires.
 
 Le titulaire répond administrativement des actes commis par les membres de
 son personnel ou par ses auxiliaires.
-
 4)
+5)
 
+er
+
+Teneur selon L du 30 août 2016 (RSN 941.70; FO 2016 N° 37) avec effet au 1 janvier 2017
 RS 312.0
 
 9
 
 941.01
+
 Droits éludés
 
 Art. 49 1Les redevances, émoluments et autres droits éludés pour une
@@ -722,7 +725,7 @@ Recours
 Art. 50 Les décisions rendues par le service en application des législations
 fédérales et cantonales peuvent faire l'objet d'un recours au département puis
 au Tribunal cantonal, conformément à loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19795).
+administratives (LPJA), du 27 juin 19796).
 
 CHAPITRE 12
 Dispositions pénales
@@ -766,18 +769,19 @@ délivrées
 Art. 54 1Les autorisations délivrées avant l'entrée en vigueur de la présente
 loi restent valables pour autant qu'elles respectent les exigences de la
 présente loi.
-2
 
-Si tel n'est pas le cas, le service invite le titulaire à déposer une nouvelle
-demande dans un délai de trois mois. S’il ne s’exécute pas, l’autorisation est
-caduque.
-5)
+6)
 
 10
 
 RSN 152.130
 
 941.01
+2
+
+Si tel n'est pas le cas, le service invite le titulaire à déposer une nouvelle
+demande dans un délai de trois mois. S’il ne s’exécute pas, l’autorisation est
+caduque.
 3
 
 Les patentes d'établissements publics délivrées selon l'ancien droit sont
@@ -798,12 +802,12 @@ l’entrée en vigueur de la présente loi.
 Abrogation
 
 Art. 56 Sont abrogées:
-a) la loi sur la police du commerce, du 30 septembre 19916);
-b) la loi sur les collectes, du 30 septembre 19917),
+a) la loi sur la police du commerce, du 30 septembre 19917);
+b) la loi sur les collectes, du 30 septembre 19918),
 c) la loi concernant l'exécution de la loi fédérale, du 8 juin 1923, sur les loteries
-et les paris professionnels (LE-LFLot), du 19 mai 19248),
-d) la loi concernant la profession de maître coiffeur, du 18 novembre 19429),
-e) l'article 50, alinéa 5, de la loi de la loi de santé (LS), du 6 février 199510).
+et les paris professionnels (LE-LFLot), du 19 mai 19249),
+d) la loi concernant la profession de maître coiffeur, du 18 novembre 194210),
+e) l'article 50, alinéa 5, de la loi de la loi de santé (LS), du 6 février 199511).
 
 Référendum,
 exécution,
@@ -823,16 +827,16 @@ fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 1er décembre 2014.
 L'entrée en vigueur est fixée avec effet au 1er janvier 2015.
 
-6)
+7)
 
 RLN XVI 559
 RLN XVI 582
-8)
-RLN I 451
 9)
-RLN I 782
+RLN I 451
 10)
+RLN I 782
+11)
 FO 1995 N° 14
-7)
+8)
 
 11
