@@ -4,8 +4,8 @@ sr: "0.946.292.941"
 eli: "https://fedlex.data.admin.ch/eli/cc/1954/521_537_421"
 title: "Accord commercial du 30 mars 1954 entre la Confédération Suisse et la République de Cuba"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/521_537_421/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1954-521_537_421-20140101-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/521_537_421/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1954-521_537_421-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,15 +14,15 @@ Texte original
 0.946.292.941
 
 Accord commercial
-entre la Confédération Suisse
-et la République de Cuba
+entre la Confédération Suisse et la République de Cuba
 Conclu le 30 mars 1954
 Entrée en vigueur le 14 avril 1954
 
-(Etat le 1er janvier 2014)
+(Etat le 1er janvier 2017)
 
 Le Gouvernement de la Confédération Suisse
-et le Gouvernement de la République de Cuba,
+et
+le Gouvernement de la République de Cuba,
 animés du désir de renforcer les liens de traditionnelle amitié existant entre les deux
 pays moyennant le principe de l’égalité de traitement sous forme inconditionnelle et
 illimitée,
@@ -69,8 +69,9 @@ exception faite des dispositions de l’article IV ci-après.
 
 c.
 
-Aux préférences douanières, faveurs, privilèges particuliers, etc., que la République de Cuba accorde exclusivement aux Etats-Unis d’Amérique dans
-tous les domaines régis par le présent accord.
+Aux préférences douanières, faveurs, privilèges particuliers, etc., que la
+République de Cuba accorde exclusivement aux Etats-Unis d’Amérique
+dans tous les domaines régis par le présent accord.
 
 Art. IV
 Les dispositions du présent accord seront applicables à la principauté de Liechtenstein aussi longtemps que celle-ci sera liée à la Suisse par un traité d’union douanière1.
@@ -86,16 +87,17 @@ Contractante des taxes ou autres impôts intérieurs quelconques qui seraient su
 nationale.
 Art. VII
 Le Gouvernement de chacune des Hautes Parties Contractantes examinera avec
-bienveillance toute demande que le Gouvernement de l’autre Haute Partie Contractante pourrait lui soumettre, se rapportant à l’application des clauses du présent accord.
+bienveillance toute demande que le Gouvernement de l’autre Haute Partie Contractante pourrait lui soumettre, se rapportant à l’application des clauses du présent
+accord.
 1
 
 2
 
 RS 0.631.112.514
 
-0.946.292.941
-
 Ac. commercial avec Cuba
+
+0.946.292.941
 
 Art. VIII
 1. Le présent accord entrera en vigueur 15 jours après la date de sa signature et
@@ -114,8 +116,8 @@ et deux en langues espagnole, les deux textes ayant valeur égale d’originaux.
 Pour le Gouvernement
 de la Confédération suisse:
 
-Pour le Gouvernement de la
-République de Cuba:
+Pour le Gouvernement
+de la République de Cuba:
 
 Ernest Schlatter
 
@@ -123,8 +125,8 @@ Miguel Angel Campa
 
 2
 
-Prorogé en dernier lieu jusqu’au 31 déc. 2016 par échanges de notes des
-17 nov. 2011/30 déc. 2013/14 avr. 2014 (RO 2014 4069).
+Prorogé en dernier lieu jusqu’au 31 déc. 2019 par échanges de notes des 15 août et
+12 sept. 2016 (RO 2016 3871).
 
 3
 
