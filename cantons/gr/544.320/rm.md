@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "544.320"
 title: "Ausführungsbestimmungen zum kantonalen Gesetz über Ergänzungsleistungen"
 lang: "rm"
-version: "2009-03-01"
-source: "https://www.lexfind.ch/tolv/44725/rm"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/44732/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8308"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Disposiziuns executivas tar la lescha chantunala davart las
 prestaziuns supplementaras (DEtLCPS)
-dals 27-11-2007 (versiun dals 01-03-2009)
+dals 27-11-2007 (versiun dals 01-01-2017)
 
 sa basond sin l'art. 20 da la lescha chantunala davart las prestaziuns supplementaras 1)
 relaschadas da la regenza ils 27 da november 2007
@@ -307,6 +307,28 @@ pauschalas mensilas na pon betg vegnir indemnisadas.
 En cas da dimoras en chasas, per las qualas i vegnan calculadas las prestaziuns
 supplementaras tenor l'artitgel 10 alinea 2 LPS 2), na vegnan indemnisads nagins
 custs.
+Art. 16a *
+Custs da l'abitar assistì
+1
+Las taxas da di per ils custs da la tgira da basa tenor l'artitgel 46 da la lescha per
+promover la tgira da persunas malsaunas e per ils custs supplementars d'ina
+abitaziun adattada a persunas attempadas tenor l'artitgel 47 da la lescha per
+promover la tgira da persunas malsaunas vegnan indemnisadas a las persunas che
+retiran prestaziuns supplementaras fin a l'import maximal da 10 francs, sch'ellas
+vivan en ina instituziun renconuschida da l'abitar assistì tenor l'artitgel 48 da la
+lescha per promover la tgira da persunas malsaunas e sch'ellas retiran prestaziuns da
+tgira, d'assistenza e da tegnairchasa tras in servetsch da la tgira ed assistenza a chasa
+u tras ina tgirunza diplomada renconuschida.
+
+1)
+2)
+
+6
+
+CS 831.26
+CS 831.30
+
+544.320
 Art. 17
 Custs da transport
 1
@@ -325,15 +347,6 @@ Structuras dal di tenor l'artitgel 16 han il medem status sco ils lieus da tract
 medicinal en il senn da l'alinea 2.
 4
 Ils custs per accumpagnaments da viadi na vegnan betg indemnisads.
-1)
-2)
-
-6
-
-CS 831.26
-CS 831.30
-
-544.320
 Art. 18
 Meds auxiliars ed utensils auxiliars
 1
@@ -372,9 +385,20 @@ ch'èn menziunads en l'agiunta tar l'ordinaziun dals 28 d'avust 1978 davart la
 consegna da meds auxiliars tras l'assicuranza per vegls 2); ed
 b)
 als quals la AVS ha pajà ina contribuziun als custs.
+
+1)
+2)
+
+CS 831.30
+CS 831.135.1
+
+7
+
+544.320
 4
+
 Per indemnisar ils custs da reparatura, d'adattaziun, da renovaziun e dal trenament
-da l'utilisaziun valan las prescripziuns da l'assicuranza d'invaliditad 3) confurm al
+da l'utilisaziun valan las prescripziuns da l'assicuranza d'invaliditad 1) confurm al
 senn.
 
 3. Organisaziun
@@ -388,20 +412,7 @@ Ella examinescha tut ils fatgs ch'èn relevants per giuditgar la dumonda,
 spezialmain las relaziuns persunalas ed economicas da la persuna che fa valair in
 dretg da survegnir prestaziuns supplementaras, e rapporta en chaussa a la cassa da
 cumpensaziun da la AVS.
-
-1)
-2)
-3)
-
-CS 831.30
-CS 831.135.1
-CS 831.20
-
-7
-
-544.320
 3
-
 La filiala da la AVS al lieu da domicil da la persuna che retira prestaziuns
 supplementaras communitgescha d'uffizi – en colliaziun cun ils uffizis communals –
 a la cassa da cumpensaziun da la AVS mintga midada ch'è cundecisiva per fixar la
@@ -427,12 +438,14 @@ Entrada en vigur
 1
 Questas disposiziuns executivas entran en vigur il 1. da schaner 2008. Il medem
 mument vegnan abolidas las disposiziuns executivas tar la lescha chantunala davart
-las prestaziuns supplementaras dals 15 da mars 19711).
+las prestaziuns supplementaras dals 15 da mars 19712).
 
 1)
+2)
 
 8
 
+CS 831.20
 CUL 1971, 16, CUL 1996, 1733 e CUL 1998, 4398
 
 544.320
@@ -442,24 +455,28 @@ Conclus
 27-11-2007
 03-03-2009
 03-03-2009
+13-06-2016
 
 Entrada en vigur
 01-01-2008
 01-03-2009
 01-03-2009
+01-01-2017
 
 Element
 relasch
 Art. 2 al. 1, a)
 Art. 2 al. 1, b)
+Art. 16a
 
 Modificaziun
 emprima versiun
 midada
 midada
+integraziun
 
 Publicaziun en la CUL
--
+2016-012
 
 9
 
@@ -470,6 +487,7 @@ Element
 relasch
 Art. 2 al. 1, a)
 Art. 2 al. 1, b)
+Art. 16a
 
 10
 
@@ -477,16 +495,19 @@ Conclus
 27-11-2007
 03-03-2009
 03-03-2009
+13-06-2016
 
 Entrada en vigur
 01-01-2008
 01-03-2009
 01-03-2009
+01-01-2017
 
 Modificaziun
 emprima versiun
 midada
 midada
+integraziun
 
 Publicaziun en la CUL
--
+2016-012
