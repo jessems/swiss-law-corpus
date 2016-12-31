@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/748"
 title: "Ordinanza del 19 novembre 2003 sulla formazione professionale (OFPr)"
 short: "OFPr"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-748-20160101-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-748-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla formazione professionale
 412.101
 
 (OFPr)
-del 19 novembre 2003 (Stato 1° gennaio 2016)
+del 19 novembre 2003 (Stato 1° gennaio 2017)
 
 Il Consiglio federale svizzero,
 visto l’articolo 65 capoverso 1 della legge del 13 dicembre 20021
@@ -68,8 +68,8 @@ RU 2003 5047
 RS 412.10
 2
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
-1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto
+dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 
 1
 
@@ -398,7 +398,7 @@ Introdotto dal n. I 6.3 dell’O del 9 nov. 2011 (verifica delle commissioni ext
 Introdotto dal n. I 6.3 dell’O del 9 nov. 2011 (verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
 RS 822.11
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta
 mod. è tenuto conto in tutto il presente testo.
 Abrogato dall’art. 82 n. 3 dell’O del 23 mag. 2012 sulla promozione dello sport, con
 effetto dal 1° ott. 2012 (RU 2012 3967).
@@ -727,8 +727,8 @@ equivalenti.
 13
 
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
-1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto
+dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 RS 837.0
 
 11
@@ -1863,62 +1863,7 @@ SEFRI o terzi classificano il titolo in base al sistema di formazione svizzero m
 
 o terzi riconoscono il titolo estero.
 Art. 69c31
-
-Riconoscimento delle qualifiche professionali croate
-(art. 68 LFPr)
-
-1 Le qualifiche professionali croate conseguite da cittadini dell’UE/AELS che con-
-
-sentono di esercitare una professione regolamentata in Svizzera sono riconosciute in
-applicazione della direttiva 2005/36/CE32 nella versione in vigore secondo l’allegato
-III sezione A numero 1 dell’Accordo del 21 giugno 199933 tra la Confederazione
-Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla
-libera circolazione delle persone.
-2 Per
-
-quanto riguarda il sistema settoriale di riconoscimento delle qualifiche di
-infermieri responsabili dell’assistenza generale sono applicabili le disposizioni
-pertinenti dell’allegato III numero 1 del trattato di adesione della Repubblica di
-Croazia all’UE34 e della direttiva 2013/25/UE35.
-
-30
-
-31
-32
-33
-34
-
-35
-
-Introdotto dal n. 2 dell’all. all’O del 12 nov. 2014 concernente la L sulla promozione
-e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015
-(RU 2014 4137).
-Originario art. 69a. Introdotto dal n. II dell’O del 14 set. 2005, in vigore da 5 ott. 2005
-(RU 2005 4645).
-Direttiva 2005/36/CE del Parlamento europeo e del Consiglio del 7 settembre 2005
-relativa al riconoscimento delle qualifiche professionali.
-RS 0.142.112.681
-Trattato tra il Regno del Belgio, la Repubblica di Bulgaria, la Repubblica ceca, il Regno
-di Danimarca, la Repubblica federale di Germania, la Repubblica di Estonia, l’Irlanda, la
-Repubblica ellenica, il Regno di Spagna, la Repubblica francese, la Repubblica italiana, la
-Repubblica di Cipro, la Repubblica di Lettonia, la Repubblica di Lituania, il Granducato
-di Lussemburgo, la Repubblica di Ungheria, la Repubblica di Malta, il Regno dei Paesi
-Bassi, la Repubblica d’Austria, la Repubblica di Polonia, la Repubblica portoghese, la
-Romania, la Repubblica di Slovenia, la Repubblica slovacca, la Repubblica di Finlandia,
-il Regno di Svezia, il Regno Unito di Gran Bretagna e Irlanda del Nord (Stati membri
-dell’Unione europea) e la Repubblica di Croazia relativo all’adesione della Repubblica di
-Croazia all’Unione europea, versione GU L 112 del 24.4.2012, p. 10.
-Direttiva 2013/25/UE del Consiglio del 13 maggio 2013 che adegua determinate direttive
-in materia di diritto di stabilimento e libera prestazione dei servizi a motivo dell’adesione
-della Repubblica di Croazia, versione GU L 158 del 10.6.2013, p. 368.
-
-27
-
-412.101
-
-Istruzione professionale
-
-Art. 7036
+Art. 7032
 
 Capitolo 10: Disposizioni finali
 Sezione 1: Esecuzione
@@ -1934,23 +1879,48 @@ ti disciplinata.
 
 SEFRI è l’organo di contatto per il mutuo riconoscimento dei diplomi
 nell’ambito dell’esecuzione dei seguenti accordi internazionali:
+
+30
+
+31
+32
+
+33
+34
+
 a.
 
-Accordo del 21 giugno 199937 tra la Confederazione Svizzera, da una parte,
+Accordo del 21 giugno 199933 tra la Confederazione Svizzera, da una parte,
 e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone;
 
 b.
 
-Convenzione del 4 gennaio 196038 istitutiva dell’Associazione europea di
+Convenzione del 4 gennaio 196034 istitutiva dell’Associazione europea di
 libero scambio (AELS).
 
-Art. 71a39
+Introdotto dal n. 2 dell’all. all’O del 12 nov. 2014 concernente la L sulla promozione
+e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015
+(RU 2014 4137).
+Originario art. 69a. Introdotto dal n. II dell’O del 14 set. 2005 (RU 2005 4645). Abrogato
+dal n. 2 dell’all. all’O del 21 dic. 2016, con effetto dal 1° gen. 2017 (RU 2016 5113).
+Abrogato dal n. 2 dell’all. all’O del 12 nov. 2014 concernente la L sulla promozione
+e sul coordinamento del settore universitario svizzero, con effetto dal 1° gen. 2015
+(RU 2014 4137).
+RS 0.142.112.681
+RS 0.632.31
+
+27
+
+412.101
+Art. 71a35
+
+Istruzione professionale
 
 Emolumenti della SEFRI
 
 Gli emolumenti per le decisioni di prima istanza e le prestazioni riguardanti il campo
 d’attività della SEFRI sono disciplinati nell’ordinanza sugli emolumenti SEFRI del
-16 giugno 200640.
+16 giugno 200636.
 Art. 72
 
 Diritto d’accesso e obbligo d’informazione
@@ -1970,28 +1940,6 @@ Ritiro di certificati e titoli
 1 La SEFRI ritira certificati e titoli ottenuti illecitamente. È fatto salvo il persegui-
 
 mento penale.
-36
-
-37
-38
-39
-40
-
-28
-
-Abrogato dal n. 2 dell’all. all’O del 12 nov. 2014 concernente la L sulla promozione
-e sul coordinamento del settore universitario svizzero, con effetto dal 1° gen. 2015
-(RU 2014 4137).
-RS 0.142.112.681
-RS 0.632.31
-Introdotto dal n. 2 dell’all. all’O dal 16 giu. 2006 sugli emolumenti del SEFRI, in vigore
-dal 1° ago. 2006 (RU 2006 2639).
-RS 412.109.3
-
-Formazione professionale. O
-
-412.101
-
 2 La revoca definitiva di un certificato è comunicata ai Cantoni; un’eventuale iscri-
 
 zione nel registro pubblico è cancellata.
@@ -2001,7 +1949,7 @@ Art. 74
 1 L’abrogazione e la modifica del diritto vigente sono disciplinate nell’allegato.
 2 La SEFRI è competente dell’abrogazione dei regolamenti di tirocinio emanati dal
 
-DEFR in base all’articolo 12 della legge federale del 19 aprile 197841 sulla formazione professionale.
+DEFR in base all’articolo 12 della legge federale del 19 aprile 197837 sulla formazione professionale.
 
 Sezione 3: Disposizioni transitorie
 Art. 75
@@ -2013,6 +1961,23 @@ Titoli di formazione professionale secondo il diritto cantonale
 
 professionali di diritto cantonale sono considerati titoli federali se sino a tale data
 erano disciplinati da accordi intercantonali.
+35
+36
+37
+
+28
+
+Introdotto dal n. 2 dell’all. all’O dal 16 giu. 2006 sugli emolumenti del SEFRI, in vigore
+dal 1° ago. 2006 (RU 2006 2639).
+RS 412.109.3
+[RU 1979 1687, 1985 660 n. I 21, 1987 600 art. 17 n. 3, 1991 857 all. n. 4, 1992 288 all.
+n. 17 2521 art. 55 n. 1, 1996 2588 art. 25 n. 2 e all. n. 1, 1998 1822 art. 2, 1999 2374 n. I
+2, 2003 187 all. n. II 2. RU 2003 4557 all. ch. I 1]
+
+Formazione professionale. O
+
+412.101
+
 2 L’equipollenza di titoli ai sensi del capoverso 1 con i titoli secondo i nuovi disci-
 
 plinamenti federali nonché le condizioni per eventuali conversioni di titoli sono
@@ -2034,24 +1999,9 @@ di applicazione del diritto anteriore
 
 1 I responsabili della formazione professionale non soggetti al campo di applicazione
 
-della legge federale del 19 aprile 197842 sulla formazione professionale che hanno
+della legge federale del 19 aprile 197838 sulla formazione professionale che hanno
 svolto un’attività formativa per almeno cinque anni sono considerati qualificati ai
 sensi degli articoli 44 e 45.
-41
-
-42
-
-[RU 1979 1687, 1985 660 n. I 21, 1987 600 art. 17 n. 3, 1991 857 all. n. 4, 1992 288 all.
-n. 17 2521 art. 55 n. 1, 1996 2588 art. 25 n. 2 e all. n. 1, 1998 1822 art. 2, 1999 2374 n. I
-2, 2003 187 all. n. II 2. RU 2003 4557 all. ch. I 1]
-[RU 1979 1687]
-
-29
-
-412.101
-
-Istruzione professionale
-
 2 La Commissione federale per i responsabili della formazione professionale verifica
 
 l’equipollenza delle qualifiche dei seguenti responsabili della formazione professionale:
@@ -2070,14 +2020,27 @@ eventuali qualificazioni complementari.
 4 Eventuali qualificazioni complementari devono avvenire entro cinque anni dalla
 
 decisione della SEFRI.
-Art 76a43
+Art 76a39
 
 Abilitazione all’insegnamento dell’educazione fisica
 
 Il diploma di maestro di ginnastica e sport I o II ottenuto secondo il diritto anteriore,
 il diploma di «maestro di sport SUP» e il titolo di bachelor in sport della Scuola
 universitaria federale dello sport Macolin sono considerati abilitazioni all’insegnamento ai sensi dell’articolo 46 capoverso 3.
+
+38
+39
+
+[RU 1979 1687]
+Introdotto dall’art. 82 n. 3 dell’O del 23 mag. 2012 sulla promozione dello sport, in vigore
+dal 1° ott. 2012 (RU 2012 3967).
+
+29
+
+412.101
 Art. 77
+
+Istruzione professionale
 
 Contributi forfettari
 (art. 73 cpv. 3 e 4 LFPr)
@@ -2090,39 +2053,21 @@ cui all’articolo 53 capoverso 2 LFPr sono interamente cofinanziati dalla Confe
 disciplinamento:
 a.
 
-43
-44
-45
-46
-47
-
-30
-
 i compiti di cui all’articolo 53 capoverso 2 LFPr per i quali finora la Confederazione ha versato contributi in base a una delle seguenti leggi sono sostenuti anche in seguito in base a tali leggi:
-1. legge federale del 19 aprile 197844 sulla formazione professionale,
-2. legge del 29 aprile 199845 sull’agricoltura,
-3. legge forestale del 4 ottobre 199146,
-4. legge federale del 19 giugno 199247 sugli aiuti finanziari alle scuole
+1. legge federale del 19 aprile 197840 sulla formazione professionale,
+2. legge del 29 aprile 199841 sull’agricoltura,
+3. legge forestale del 4 ottobre 199142,
+4. legge federale del 19 giugno 199243 sugli aiuti finanziari alle scuole
 superiori di lavoro sociale;
 
-Introdotto dall’art. 82 n. 3 dell’O del 23 mag. 2012 sulla promozione dello sport, in vigore
-dal 1° ott. 2012 (RU 2012 3967).
-[RU 1979 1687]
-RS 910.1
-RS 921.0
-[RU 1992 1973. RU 2003 4557 all. I 2]
-
-Formazione professionale. O
-
 b.
-
-Art. 78
-
-412.101
 
 gli altri compiti di cui all’articolo 53 capoverso 2 LFPr sono sostenuti dalla
 Confederazione nei limiti dei mezzi a disposizione secondo l’articolo 53
 capoverso 1.
+
+Art. 78
+
 Progetti di costruzione e locazioni
 (art. 73 cpv. 3 LFPr)
 
@@ -2146,6 +2091,22 @@ locali che, prima dell’entrata in vigore della LFPr, sono presentate con una t
 dei locali, un contratto di locazione o un contratto preliminare di locazione e un
 piano d’occupazione. I sussidi sono concessi per al massimo quattro anni
 dall’entrata in vigore della LFPr.
+40
+41
+42
+43
+
+30
+
+[RU 1979 1687]
+RS 910.1
+RS 921.0
+[RU 1992 1973. RU 2003 4557 all. I 2]
+
+Formazione professionale. O
+
+412.101
+
 5 Il credito di pagamento per costruzioni e locazioni è a carico del limite di spesa
 
 conformemente all’articolo 59 capoverso 1 lettera a LFPr.
@@ -2165,14 +2126,14 @@ Allegato
 
 Abrogazione e modifica del diritto vigente
 I
-L’ordinanza del 7 novembre 197948 sulla formazione professionale (OFP) è
+L’ordinanza del 7 novembre 197944 sulla formazione professionale (OFP) è
 abrogata.
 II
 Le seguenti ordinanze sono modificate come segue:
-…49
+…45
 
-48
-49
+44
+45
 
 32
 
