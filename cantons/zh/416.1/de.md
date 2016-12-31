@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "416.1"
 title: "Stipendienverordnung"
 lang: "de"
-version: "2016-10-01"
-source: "https://zh.odat.ch/cc/416.1-094.html"
+version: "2017-01-01"
+source: "https://zh.odat.ch/cc/416.1-095.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22000"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -666,9 +666,9 @@ Zahlt eine Darlehensnehmerin oder ein Darlehensnehmer die Schuld freiwillig vorz
 
 ###### § 80 Auskunftspflicht der Behörden
 
-<sup>1</sup> Als Verwaltungsbehörden des Kantons und der Gemeinde im Sinn von § 19 Abs. 2 des Bildungsgesetzes[^4] gelten insbesondere das kantonale Steueramt und die Steuerbehörden der Gemeinden. Sie haben dem Amt für Jugend und Berufsberatung die zur Prüfung der Beitragsgesuche erforderlichen Steuerdaten über die Eltern der gesuchstellenden Personen bekannt zu geben.
+<sup>1</sup> Als Verwaltungsbehörden des Kantons und der Gemeinde im Sinn von § 19 Abs. 2\* des Bildungsgesetzes[^4] gelten insbesondere das kantonale Steueramt und die Steuerbehörden der Gemeinden. Sie haben dem Amt für Jugend und Berufsberatung die zur Prüfung der Beitragsgesuche erforderlichen Steuerdaten über die Eltern der gesuchstellenden Personen bekannt zu geben.
 
-<sup>2</sup> Kann die Person in Ausbildung die Steuererklärung und -belege ihrer Eltern nicht selber beschaffen, fordert das Amt die Eltern direkt auf, die entsprechenden Unterlagen einzureichen, mit der Androhung, dass die entsprechenden Auskünfte im Weigerungsfall gestützt auf § 19 Abs. 2 des Bildungsgesetzes[^4] direkt bei den Steuerbehörden eingeholt werden müssten.
+<sup>2</sup> ...[^10]
 
 ###### § 81 Eingabestelle
 
@@ -682,7 +682,7 @@ Beitragsgesuche für Ausbildungen an kantonalen Mittelschulen sind bei der Schul
 
 <sup>3</sup> Der Beginn des Ausbildungsjahres richtet sich nach den für die Ausbildungsstätte massgeblichen Bestimmungen.
 
-<sup>4</sup> Reicht die gesuchstellende Person das Gesuch verspätet ein, werden die Beiträge anteilmässig ab dem ersten des Monats, welcher der Gesuchseingabe folgt, bemessen.
+<sup>4</sup> Reicht die gesuchstellende Person das Gesuch verspätet ein, werden die Beiträge anteilmässig ab dem ersten Tag des Monats, welcher der Gesuchseingabe folgt, bemessen. Die verbleibende beitragsberechtigte Dauer des Ausbildungsjahres muss mindestens drei Monate betragen.[^11]
 
 <sup>5</sup> Die vollen Beiträge können zugesprochen werden, wenn die gesuchstellende Person nicht grob nachlässig gehandelt hat und sie das Gesuch innert 30 Tagen nach Wegfall des Grundes, der die Einhaltung der Frist verhindert hat, einreicht.
 
@@ -698,7 +698,7 @@ Beitragsgesuche für Ausbildungen an kantonalen Mittelschulen sind bei der Schul
 
 <sup>1</sup> Beiträge werden in der Regel für ein Jahr zugesprochen.
 
-<sup>2</sup> Zugesprochene Beiträge werden in der Regel in zwei Raten ausbezahlt.
+<sup>2</sup> Zugesprochene Beiträge werden in der Regel in zwei Raten ausbezahlt. \* Heute: Abs. 4.
 
 <sup>3</sup> Die Auszahlung erfolgt nach Eingang einer Bestätigung über die Aufnahme bzw. Fortsetzung der Ausbildung sowie allfälliger weiterer noch nachzureichender Unterlagen oder Erfüllen besonderer Auflagen.
 
@@ -746,15 +746,13 @@ Das Amt für Jugend und Berufsberatung vollzieht diese Verordnung, soweit Gesetz
 
 (OS 61, 487)
 
-Bis zur Aufhebung des Gesetzes über die Registrierung gleichgeschlechtlicher Paare[^10] gilt § 27 a sinngemäss für registrierte Partnerinnen und Partner.
+Bis zur Aufhebung des Gesetzes über die Registrierung gleichgeschlechtlicher Paare[^12] gilt § 27 a sinngemäss für registrierte Partnerinnen und Partner.
 
 # Anhang: Bemessungsansätze
 
 Fr./Jahr
 
-# Anerkannte Ausgaben der Person in Ausbildung
-
-(§§ 34–40)
+Anerkannte Ausgaben der Person in Ausbildung (§§ 34–40)
 
 - 1.1 Grundbetrag Sekundarstufe I 7 500
 - 1.2 Grundbetrag Sekundarstufe II 9 300
@@ -771,8 +769,8 @@ Fr./Jahr
 
 (§§ 41–54)
 
-- 2.1 [^11] Freibetrag Eltern 50 000
-- 2.2 [^11] Freibetrag je Elternteil bei separater Ermittlung 36 000
+- 2.1 [^13] Freibetrag Eltern 50 000
+- 2.2 [^13] Freibetrag je Elternteil bei separater Ermittlung 36 000
 - 2.3 Freibetrag je Geschwister 6 000
 - 2.4 Freibetrag Wohnkosten je Kind im elterlichen Haushalt 3 000
 - 2.5 Maximaler Freibetrag Wohnkosten bei mehr als vier Kindern im elterlichen Haushalt 12 000
@@ -817,5 +815,7 @@ Fr./Jahr
 [^7]: Aufgehoben durch RRB vom 9. März 2016 (OS 71, 114; ABl 2016-03-18). In Kraft seit 1. Oktober 2016.
 [^8]: Aufgehoben durch RRB vom 7. November 2012 (OS 67, 608; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
 [^9]: SR 220.
-[^10]: In Kraft bis 1. Januar 2010.
-[^11]: Fassung gemäss B vom 14. Mai 2010 (OS 65, 285; ABl 2010, 1126). In Kraft seit 1. Mai 2010, anwendbar ab der Bemessungsperiode August 2010/2011.
+[^10]: Aufgehoben durch RRB vom 23. November 2016 (OS 71, 490; ABl 2016-12-02). In Kraft seit 1. Januar 2017.
+[^11]: Fassung gemäss RRB vom 23. November 2016 (OS 71, 490; ABl 2016-12-02). In Kraft seit 1. Januar 2017.
+[^12]: In Kraft bis 1. Januar 2010.
+[^13]: Fassung gemäss B vom 14. Mai 2010 (OS 65, 285; ABl 2010, 1126). In Kraft seit 1. Mai 2010, anwendbar ab der Bemessungsperiode August 2010/2011.
