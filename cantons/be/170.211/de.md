@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.211"
 title: "Verordnung über die Regionalkonferenzen"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/130886/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/130888/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23257"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Regionalkonferenzen (RKV)
-vom 24.10.2007 (Stand 01.01.2016)
+vom 24.10.2007 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 139 Absatz 1 des Gemeindegesetzes vom 16. März 1998
@@ -260,9 +260,7 @@ Herbligen, Iffwil, Ittigen, Jaberg, Jegenstorf, Kaufdorf, Kehrsatz, Kiesen, Kirc
 Mühleberg, Mühledorf (BE), Mühlethurnen, Münchenbuchsee, Münchenwiler,
 Münsingen, Muri bei Bern, Neuenegg, Niederhünigen, Niedermuhlern, Noflen,
 Oberbalm, Oberdiessbach, Oberhünigen, Oberthal, Oppligen, Ostermundigen,
-Riggisberg, Rubigen, Rüeggisberg, Rümligen, Rüschegg, Schlosswil, Schwarzenburg, Stettlen, Tägertschi, Toffen, Urtenen-Schönbühl, Vechigen, Wald
-(BE), Walkringen, Wichtrach, Wiggiswil, Wileroltigen, Wohlen bei Bern, Worb,
-Zäziwil, Zollikofen, Zuzwil (BE). *
+Riggisberg, Rubigen, Rüeggisberg, Rümligen, Rüschegg, Schlosswil, Schwarzenburg, Stettlen, Toffen, Urtenen-Schönbühl, Vechigen, Wald (BE), Walkringen, Wichtrach, Wiggiswil, Wileroltigen, Wohlen bei Bern, Worb, Zäziwil, Zollikofen, Zuzwil (BE). *
 Art. A1-5 Regionalkonferenz Thun Oberland-West
 1
 Perimeter: Die Regionalkonferenz Thun Oberland-West umfasst das Gebiet
@@ -322,6 +320,7 @@ Beschluss
 28.10.2015
 28.10.2015
 28.10.2015
+16.11.2016
 
 Inkrafttreten
 01.01.2008
@@ -347,6 +346,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2017
 
 Element
 Erlass
@@ -372,9 +372,11 @@ Art. A1-1 Abs. 2
 Art. A1-1 Abs. 2
 Art. A1-2 Abs. 2
 Art. A1-3 Abs. 2
+Art. A1-4 Abs. 2
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -422,6 +424,7 @@ BAG-Fundstelle
 15-89
 15-89
 15-89
+16-082
 
 9
 
@@ -442,6 +445,7 @@ Art. A1-2 Abs. 2
 Art. A1-2 Abs. 2
 Art. A1-2 Abs. 2
 Art. A1-3 Abs. 2
+Art. A1-4 Abs. 2
 Art. A1-4 Abs. 2
 Art. A1-4 Abs. 2
 Art. A1-4 Abs. 2
@@ -475,6 +479,7 @@ Beschluss
 07.11.2012
 06.11.2013
 13.11.2013
+16.11.2016
 06.11.2013
 06.11.2013
 
@@ -500,11 +505,13 @@ Inkrafttreten
 01.01.2013
 01.01.2014
 01.01.2014
+01.01.2017
 01.01.2014
 01.01.2014
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -550,5 +557,6 @@ BAG-Fundstelle
 12-104
 13-98
 13-101
+16-082
 13-98
 13-98
