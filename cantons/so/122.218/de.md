@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.218"
 title: "Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen"
 lang: "de"
-version: "2016-03-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/122.218/versions/4510/show_as_json"
+version: "2017-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/122.218/versions/4570/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15438"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen
 
-Vom 25.05.2004 (Stand 01.03.2016)
+Vom 25.05.2004 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -63,8 +63,8 @@ beschliesst:
   -  Strassengesetz und Einführungsgesetz zum Bundesgesetz über die Nationalstrassen;
   -  Umweltschutzgesetzgebung;
   -  Verordnung über den Strassenverkehr;
-  -  Verfügungen in Anwendung von § 5 Verordnung über die Schifffahrt[^3];
-  -  Verfügungen in Anwendung von § 4 Verordnung über den Strassenverkehr[^4].
+  -  § 6 Verordnung über die Schifffahrt[^3].
+  -  …
 - b)\* vom Departementssekretär oder von der Departementssekretärin
   -  Leistungsvereinbarungen mit Unternehmen des öffentlichen Verkehrs;
   -  Verfügungen nach § 30 Absatz 2 Buchstabe b des Submissionsgesetzes.
@@ -73,9 +73,9 @@ beschliesst:
 - d)\* …
 - e)\* vom Chef des Amtes für Denkmalpflege und Archäologie:
   -  Verwendung von Mitteln für Beiträge an Restaurierungen und der damit verbundenen Bauuntersuchungen und Dokumentationen historischer Kulturdenkmäler bis 20’000 Franken, sofern der festgelegte Betrag vom Empfänger oder von der Empfängerin nicht bestritten wird. Ist der Betrag bestritten, so entscheidet der Regierungsrat;
-  -  Verfügungen nach der Verordnung über den Bevölkerungsschutz und den Zivilschutz[^5] im Bereich des Kulturgüterschutzes.
+  -  Verfügungen nach der Verordnung über den Bevölkerungsschutz und den Zivilschutz[^4] im Bereich des Kulturgüterschutzes.
 - f)\* vom Leiter oder von der Leiterin, vom stellvertretenden Leiter oder von der stellvertretenden Leiterin oder vom Verwaltungsjuristen oder von der Verwaltungsjuristin der Administrativmassnahmen im Strassenverkehr:
-  -  Verfügungen in Anwendung von § 8 Verordnung über den Strassenverkehr[^6].
+  -  Verfügungen in Anwendung von § 8 Verordnung über den Strassenverkehr[^5].
 
 ### 2.2.2. Geschäftskreis des Departementes des Innern
 
@@ -95,7 +95,7 @@ beschliesst:
   -  Verfügungen nach der Gesetzgebung über Heilmittel- und Betäubungsmittel.
 - c) vom Leiter oder von der Leiterin der Abteilung Kantonsärztlicher Dienst:
   -  Verfügungen im Bereich der Spitalaufenthalte nach der Gesetzgebung über die Krankenversicherung;
-  -  Verfügungen nach der Epidemiengesetzgebung;
+  -  Verfügungen nach der Epidemiengesetzgebung; Leichenpässe werden aufgrund des Sterbeortes vom Vorsteher oder der Vorsteherin des Oberamtes oder deren bezeichneter Stellvertretung ausgestellt;
   -  Bewilligungen von Methadonprogrammen;
   -  Bewilligungen für ärztliche Verschreibung von Heroin;
   -  Entbindungen von der ärztlichen Schweigepflicht;
@@ -109,7 +109,7 @@ beschliesst:
 - d<sup>ter</sup>)\* vom Departementssekretär oder von der Departementssekretärin oder vom Leiter oder von der Leiterin Rechtsdienst
   -  Einspracheentscheide im Bereich der Gesetzgebung über die Krankenversicherung;
   -  Beschwerdeentscheide nach den Gesetzgebungen im Bereich der Sozialhilfe;
-  -  Entscheide in Anwendung von § 6 Absatz 2 Buchstabe a des Justizvollzugsgesetzes[^7];
+  -  Entscheide in Anwendung von § 6 Absatz 2 Buchstabe a des Justizvollzugsgesetzes[^6];
   -  Bewilligungen zur Aussage vor Gericht; diese Verrichtungen können auch vom juristischen Sekretär oder der juristischen Sekretärin übernommen werden.
 - e)\* …
 - f)\* vom Chef oder der Chefin des Amtes für soziale Sicherheit
@@ -183,7 +183,7 @@ beschliesst:
 - o)\* …
 - p)\* vom Chef oder von der Chefin Amt für Justizvollzug
   -  die dem Departementssekretär oder der Departementssekretärin im Amtsbereich zugewiesenen Verrichtungen;
-  -  Verfügungen und Entscheide in Anwendung von § 6 Absatz 1 und Absatz 2 Buchstabe b - d des Justizvollzugsgesetzes[^8];
+  -  Verfügungen und Entscheide in Anwendung von § 6 Absatz 1 und Absatz 2 Buchstabe b - d des Justizvollzugsgesetzes[^7];
   -  die den einzelnen Leitern oder Leiterinnen der Abteilungen des Amtes zugewiesenen Verrichtungen.
 - q)\* von der Leitung der Justizvollzugsanstalt Solothurn, von der Leitung der Untersuchungsgefängnisse oder vom Abteilungleiter oder von der Abteilungsleiterin Bewährungshilfe:
   -  Strafanträge wegen Sachbeschädigung.
@@ -205,21 +205,23 @@ beschliesst:
   -  Bewilligung des Besuchs von allgemein bildenden Schulen auf der Sekundarstufe II und von tertiären Bildungsgängen ausserhalb des Kantons.
 - b)\* vom Vorsteher oder von der Vorsteherin des Volksschulamtes:
   -  Befreiung von der Schulpflicht (§ 20 VSG);
+  -  Bewilligung zur beschleunigten Absolvierung der Schulpflicht (§ 19 Abs. 4<sup>bis</sup> VSG);
   -  …
   -  …
-  -  Bewilligung des Schulbesuchs in einer anderen Gemeinde (§§ 45 und 46 VSG);
+  -  Bewilligung des Schulbesuchs in einer anderen Gemeinde (§ 20<sup>ter</sup> Abs. 2 VSG);
   -  Beurlaubungen von Lehrpersonen an der Volksschule (§ 63 VSG);
   -  …
-  -  Einsetzung von Arbeitsgruppen im Aufgabenbereich des Amtes für Volksschule und Kindergarten;
+  -  Einsetzung von Arbeitsgruppen im Aufgabenbereich des Volksschulamtes;
   -  Beschwerdeentscheide, die das Departement ihm oder ihr zur Erledigung zuweist;
-  -  Genehmigungen von Statutenänderungen bestehender Zweckverbände;
+  -  Genehmigungen von öffentlich-rechtlichen Verträgen über die Bildung von Schulkreisen und von öffentlich-rechtlichen Verträgen zur Führung einzelner Schularten, Schulstufen oder Fächern ohne Schulkreisbildung (§§ 41 Abs. 3 und 44 Abs. 2 VSG);
   -  Genehmigungen von Schulordnungen;
-  -  Genehmigungen von Musikschul- und Kindergartenreglementen;
+  -  …
   -  Einsatz von Stellvertretungen für Kursleiter oder Kursleiterinnen und Teilnehmer oder Teilnehmerinnen von Weiterbildungen;
   -  Entlastung und Beurlaubung von Kursleitern oder Kursleiterinnen;
   -  Ausnahmen von der Gestaltung der Blockzeiten (§ 10<sup>bis</sup> Abs. 3 VSG);
   -  Sonderschulmassnahmen (§ 37<sup>ter</sup> Abs. 2 VSG);
-  -  pädagogisch-therapeutische Massnahmen (§ 37<sup>octies</sup> Abs. 2 VSG).
+  -  pädagogisch-therapeutische Massnahmen (§ 37<sup>octies</sup> Abs. 2 VSG);
+  -  Erteilung, Wiedererteilung, Aberkennung und Entzug der Unterrichtsberechtigung (§ 50<sup>bis</sup> Abs. 1 VSG).
 - c)\* …
 - d)\* …
 
@@ -241,7 +243,7 @@ beschliesst:
 - e)\* vom Chef oder von der Chefin des Amtes für Finanzen
   -  Verfügungen zur Rückforderung der unentgeltlichen Rechtspflege.
 - f)\* vom Amtsschreiberei-Inspektor oder der Amtsschreiberei-Inspektorin
-  -  die Verzichtserklärung, gegen die Erteilung von Bewilligungen der kantonalen Bewilligungsbehörde gemäss Artikel 83 Absatz 3 Bundesgesetz über das bäuerliche Bodenrecht[^9] beim Verwaltungsgericht Beschwerde zu erheben.
+  -  die Verzichtserklärung, gegen die Erteilung von Bewilligungen der kantonalen Bewilligungsbehörde gemäss Artikel 83 Absatz 3 Bundesgesetz über das bäuerliche Bodenrecht[^8] beim Verwaltungsgericht Beschwerde zu erheben.
 
 ### 2.2.5. Geschäftskreis des Volkswirtschaftsdepartementes
 
@@ -302,7 +304,7 @@ beschliesst:
 
 ###### § 8
 
-<sup>1</sup> Diese Verordnung tritt am 1. August 2004 in Kraft und ersetzt die Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen vom 18. Dezember 1995[^10]. Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
+<sup>1</sup> Diese Verordnung tritt am 1. August 2004 in Kraft und ersetzt die Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen vom 18. Dezember 1995[^9]. Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
 
 Die Einspruchsfrist ist am 12. August 2004 unbenutzt abgelaufen.
 
@@ -492,6 +494,16 @@ GS 99, 156
 | 22.12.2015 | 01.03.2016 | § 4 Abs. 1, j<sup>bis</sup>) | aufgehoben | GS 2015, 61 |
 | 22.12.2015 | 01.03.2016 | § 4 Abs. 2 | aufgehoben | GS 2015, 61 |
 | 22.12.2015 | 01.03.2016 | § 7 Abs. 1, g), 4. | eingefügt | GS 2015, 61 |
+| 20.09.2016 | 01.01.2017 | § 3 Abs. 1, a), 8. | geändert | GS 2016, 30 |
+| 20.09.2016 | 01.01.2017 | § 3 Abs. 1, a), 9. | aufgehoben | GS 2016, 30 |
+| 20.09.2016 | 01.01.2017 | § 4 Abs. 1, c), 2. | geändert | GS 2016, 30 |
+| 20.09.2016 | 01.01.2017 | § 5 Abs. 1, b), 1<sup>bis</sup> | eingefügt | GS 2016, 30 |
+| 20.09.2016 | 01.01.2017 | § 5 Abs. 1, b), 4. | geändert | GS 2016, 30 |
+| 20.09.2016 | 01.01.2017 | § 5 Abs. 1, b), 7. | geändert | GS 2016, 30 |
+| 20.09.2016 | 01.01.2017 | § 5 Abs. 1, b), 9. | geändert | GS 2016, 30 |
+| 20.09.2016 | 01.01.2017 | § 5 Abs. 1, b), 11. | aufgehoben | GS 2016, 30 |
+| 20.09.2016 | 01.01.2017 | § 5 Abs. 1, b), 16. | geändert | GS 2016, 30 |
+| 20.09.2016 | 01.01.2017 | § 5 Abs. 1, b), 17. | eingefügt | GS 2016, 30 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -502,7 +514,9 @@ GS 99, 156
 | § 3 Abs. 1, a), 7. | 05.04.2011 | 01.07.2011 | eingefügt | GS 2011,12 |
 | § 3 Abs. 1, a), 7. | 14.01.2014 | 01.04.2014 | geändert | GS 2014, 1 |
 | § 3 Abs. 1, a), 8. | 14.01.2014 | 01.04.2014 | eingefügt | GS 2014, 1 |
+| § 3 Abs. 1, a), 8. | 20.09.2016 | 01.01.2017 | geändert | GS 2016, 30 |
 | § 3 Abs. 1, a), 9. | 14.01.2014 | 01.04.2014 | eingefügt | GS 2014, 1 |
+| § 3 Abs. 1, a), 9. | 20.09.2016 | 01.01.2017 | aufgehoben | GS 2016, 30 |
 | § 3 Abs. 1, b) | 28.09.2010 | 01.01.2011 | geändert | - |
 | § 3 Abs. 1, d) | 28.09.2010 | 01.01.2011 | aufgehoben | - |
 | § 3 Abs. 1, e) | 07.06.2011 | 01.08.2011 | geändert | GS 2011, 25 |
@@ -512,6 +526,7 @@ GS 99, 156
 | § 4 Abs. 1, a), 1<sup>bis</sup>. | 17.01.2012 | 01.04.2012 | eingefügt | GS 2012, 1 |
 | § 4 Abs. 1, a), 6. | 21.09.2010 | 01.01.2011 | eingefügt | - |
 | § 4 Abs. 1, c), 1. | 22.12.2015 | 01.03.2016 | geändert | GS 2015, 61 |
+| § 4 Abs. 1, c), 2. | 20.09.2016 | 01.01.2017 | geändert | GS 2016, 30 |
 | § 4 Abs. 1, c), 6. | 21.09.2010 | 01.01.2011 | eingefügt | - |
 | § 4 Abs. 1, d), 2. | 17.01.2012 | 01.04.2012 | eingefügt | GS 2012, 1 |
 | § 4 Abs. 1, d), 2. | 22.12.2015 | 01.03.2016 | aufgehoben | GS 2015, 61 |
@@ -626,19 +641,26 @@ GS 99, 156
 | § 5 Abs. 1, b) | 06.06.2006 | 01.08.2006 | geändert | - |
 | § 5 Abs. 1, b) | 18.12.2012 | 01.04.2013 | geändert | GS 2012, 87 |
 | § 5 Abs. 1, b), 1. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
+| § 5 Abs. 1, b), 1<sup>bis</sup> | 20.09.2016 | 01.01.2017 | eingefügt | GS 2016, 30 |
 | § 5 Abs. 1, b), 2. | 21.03.2011 | 01.07.2011 | aufgehoben | GS 2011,6 |
 | § 5 Abs. 1, b), 3. | 21.03.2011 | 01.07.2011 | aufgehoben | GS 2011,6 |
 | § 5 Abs. 1, b), 4. | 01.04.2008 | 01.08.2008 | geändert | - |
+| § 5 Abs. 1, b), 4. | 20.09.2016 | 01.01.2017 | geändert | GS 2016, 30 |
 | § 5 Abs. 1, b), 6. | 21.03.2011 | 01.07.2011 | aufgehoben | GS 2011,6 |
+| § 5 Abs. 1, b), 7. | 20.09.2016 | 01.01.2017 | geändert | GS 2016, 30 |
 | § 5 Abs. 1, b), 8. | 01.04.2008 | 01.08.2008 | eingefügt | - |
 | § 5 Abs. 1, b), 9. | 01.04.2008 | 01.08.2008 | eingefügt | - |
+| § 5 Abs. 1, b), 9. | 20.09.2016 | 01.01.2017 | geändert | GS 2016, 30 |
 | § 5 Abs. 1, b), 10. | 01.04.2008 | 01.08.2008 | eingefügt | - |
 | § 5 Abs. 1, b), 11. | 01.04.2008 | 01.08.2008 | eingefügt | - |
+| § 5 Abs. 1, b), 11. | 20.09.2016 | 01.01.2017 | aufgehoben | GS 2016, 30 |
 | § 5 Abs. 1, b), 12. | 01.04.2008 | 01.08.2008 | eingefügt | - |
 | § 5 Abs. 1, b), 13. | 01.04.2008 | 01.08.2008 | eingefügt | - |
 | § 5 Abs. 1, b), 14. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
 | § 5 Abs. 1, b), 15. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
 | § 5 Abs. 1, b), 16. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
+| § 5 Abs. 1, b), 16. | 20.09.2016 | 01.01.2017 | geändert | GS 2016, 30 |
+| § 5 Abs. 1, b), 17. | 20.09.2016 | 01.01.2017 | eingefügt | GS 2016, 30 |
 | § 5 Abs. 1, c) | 01.04.2008 | 01.08.2008 | geändert | - |
 | § 5 Abs. 1, c) | 21.03.2011 | 01.07.2011 | aufgehoben | GS 2011,6 |
 | § 5 Abs. 1, d) | 01.04.2008 | 01.08.2008 | geändert | - |
@@ -679,10 +701,9 @@ GS 99, 156
 [^1]: BGS 111.1.
 [^2]: BGS 122.111.
 [^3]: BGS 736.12.
-[^4]: BGS 733.11.
-[^5]: BGS 531.2.
-[^6]: BGS 733.11.
-[^7]: BGS 331.12.
-[^8]: BGS 331.11.
-[^9]: SR 211.412.11.
-[^10]: GS 93, 734 (BGS 122.218).
+[^4]: BGS 531.2.
+[^5]: BGS 733.11.
+[^6]: BGS 331.12.
+[^7]: BGS 331.11.
+[^8]: SR 211.412.11.
+[^9]: GS 93, 734 (BGS 122.218).
