@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/609"
 title: "Ordinanza del DFI del 5 settembre 2008 concernente le formazioni per la detenzione e il trattamento degli animali (Ordinanza sulla formazione in protezione degli animali, OFPAn)"
 short: "OFPAn"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/609/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-609-20140101-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/609/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-609-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente le formazioni per la detenzione e il trattamento
 degli animali
 (Ordinanza sulla formazione in protezione degli animali, OFPAn)1
-del 5 settembre 2008 (Stato 1° gennaio 2014)
+del 5 settembre 2008 (Stato 1° gennaio 2017)
 
 Il Dipartimento federale dell’interno (DFI)2,
 visti gli articoli 190 capoversi 3 e 4, 197 capoverso 3, 198 capoverso 3,
@@ -55,7 +55,7 @@ Introdotto dal n. I dell’O del DFI del 23 ott. 2013, in vigore il 1° gen. 201
 (RU 2013 3781).
 2
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto
 dal 1° gen. 2013.
 3
 RS 455.1
@@ -82,10 +82,7 @@ a.
 
 la detenzione e l’accudimento di animali domestici e di animali selvatici;
 
-b.
-
-la detenzione di cani;
-
+b.7 ...
 c.
 
 il trattamento di pesci e decapodi;
@@ -108,7 +105,7 @@ corsi di formazione, di perfezionamento e di aggiornamento.
 5bis Essa stabilisce il contenuto e la forma della formazione richiesta per ottenere
 
 l’autorizzazione cantonale a utilizzare apparecchi a scopi terapeutici nel trattamento
-dei cani secondo l’articolo 76 capoverso 3 OPAn.7
+dei cani secondo l’articolo 76 capoverso 3 OPAn.8
 6 Essa contiene il regolamento d’esame per la formazione:
 
 a.
@@ -123,23 +120,26 @@ c.
 
 dei formatori dei detentori di animali; e
 
-d.8 delle persone che intendono ottenere l’autorizzazione cantonale a utilizzare
+d.9 delle persone che intendono ottenere l’autorizzazione cantonale a utilizzare
 apparecchi a scopi terapeutici nel trattamento dei cani secondo l’articolo 76
 capoverso 3 OPAn.
 6bis Essa contiene il regolamento d’esame per il perfezionamento degli impiegati del
-commercio al dettaglio con indirizzo Commercio specializzato di animali.9
+commercio al dettaglio con indirizzo Commercio specializzato di animali.10
 7 Essa non è applicabile alla formazione con un attestato di competenza per il tratta-
 
 mento di pesci e decapodi di cui all’articolo 5a dell’ordinanza del 24 novembre
-199310 concernente la legge federale sulla pesca.
+199311 concernente la legge federale sulla pesca.
 
 7
 8
 9
 10
+11
 
 2
 
+Abrogata dal n. I dell’O del DFI del 23 nov. 2016, con effetto dal 1° gen. 2017
+(RU 2016 4873).
 Introdotto dal n. I dell’O del DFI del 23 ott. 2013, in vigore il 1° gen. 2014
 (RU 2013 3781).
 Introdotta dal n. I dell’O del DFI del 23 ott. 2013, in vigore il 1° gen. 2014
@@ -153,8 +153,8 @@ O sulla formazione in protezione degli animali
 455.109.1
 
 Capitolo 2: Formazione specialistica non legata a una professione
-Sezione 1: Accudimento, cura, allevamento e detenzione di animali11
-Art. 212
+Sezione 1: Accudimento, cura, allevamento e detenzione di animali12
+Art. 213
 
 Obiettivi di apprendimento
 
@@ -182,7 +182,7 @@ pratica. Il periodo di pratica comprende almeno 3 mesi.
 3 La formazione delle persone che allevano a titolo professionale animali da compa-
 
 gnia o cani da lavoro deve comprendere almeno 10 ore di insegnamento teorico nei
-settori di cui all’articolo 4 capoverso 2 lettere d–g.13
+settori di cui all’articolo 4 capoverso 2 lettere d–g.14
 Art. 4
 
 Contenuto della parte teorica
@@ -191,9 +191,9 @@ Contenuto della parte teorica
 
 accuditi negli ambiti seguenti:
 
-11
 12
 13
+14
 
 a.
 
@@ -237,7 +237,7 @@ ansietà, stress e sofferenza.
 2 La parte teorica della formazione di cui agli articoli 31 capoverso 5, 85 capo-
 
 verso 2, 97 capoverso 2 o 102 capoverso 2 OPAn permette di acquisire conoscenze
-approfondite in merito agli animali accuditi negli ambiti seguenti:14
+approfondite in merito agli animali accuditi negli ambiti seguenti:15
 a.
 
 accudimento nonché cura degli animali malati e feriti;
@@ -289,9 +289,9 @@ esecuzione dei servizi corretta e riguardosa;
 
 e.
 
-pulizia e disinfezione dei locali, dei parchi e degli apparecchi.15
+pulizia e disinfezione dei locali, dei parchi e degli apparecchi.16
 
-Art. 516
+Art. 517
 
 Contenuto della parte pratica
 
@@ -306,9 +306,9 @@ comprendere esercizi inerenti al modo di trattare gli animali, di fornire loro l
 necessarie, di rispettare le norme igieniche e alle manipolazioni sull’animale legate
 al servizio offerto.
 
-14
 15
 16
+17
 
 4
 
@@ -354,7 +354,7 @@ c.
 
 in tutti gli altri casi almeno cinque giorni lavorativi, di cui almeno uno deve
 essere impiegato per ogni gruppo di animali di cui all’articolo 9 capoverso 1
-lettere a–d.17
+lettere a–d.18
 
 Art. 8
 
@@ -378,7 +378,7 @@ anatomia e fisiologia degli animali.
 
 2 Essa permette di acquisire conoscenze approfondite negli ambiti seguenti:
 
-17
+18
 
 a.
 
@@ -442,12 +442,12 @@ e.
 
 volatili;
 
-f.18
+f.19
 
 animali da compagnia, in particolare cani e gatti;
 
-g.19 animali da laboratorio; e
-h.20 animali selvatici.
+g.20 animali da laboratorio; e
+h.21 animali selvatici.
 2 Essa
 
 deve comprendere esercitazioni inerenti al modo di trattare gli animali
@@ -462,7 +462,7 @@ Obiettivi di apprendimento
 L’obiettivo della formazione di cui all’articolo 177 capoverso 2 OPAn è di insegnare
 al personale del macello a trattare gli animali con riguardo nonché a stordirli e a
 dissanguarli correttamente.
-Art. 1121
+Art. 1122
 
 Forma e durata della formazione
 
@@ -472,10 +472,10 @@ svolge in base a indicazioni precise durante il lavoro in uno o in diversi impia
 macellazione. Essa è effettuata in modo specifico con almeno un gruppo di animali
 di cui all’articolo 9 capoverso 1. Le persone che eseguono attività con più di un
 
-18
 19
 20
 21
+22
 
 6
 
@@ -591,12 +591,7 @@ Obiettivi di apprendimento
 
 dei detentori di animali conoscenze approfondite riguardo alle esigenze particolari
 delle diverse specie animali e alla loro detenzione adeguata.
-2 I formatori dei detentori di animali nel settore della detenzione di cani di cui
-
-all’articolo 68 OPAn devono inoltre disporre delle conoscenze approfondite di cui
-all’articolo 35 della presente ordinanza, delle teorie di apprendimento e dei metodi
-di educazione per i cani basati su di esse nonché della conduzione corretta di un
-cane.
+2 ... 23
 3 Dopo aver svolto la formazione, i formatori devono essere in grado di trasmettere
 
 le loro conoscenze in modo semplice e comprensibile.
@@ -642,7 +637,12 @@ Contenuto della parte pratica
 La parte pratica permette di acquisire competenze pratiche negli ambiti di cui
 all’articolo 16.
 
+23
+
 8
+
+Abrogato dal n. I dell’O del DFI del 23 nov. 2016, con effetto dal 1° gen. 2017
+(RU 2016 4873).
 
 O sulla formazione in protezione degli animali
 
@@ -992,62 +992,8 @@ negli ambiti seguenti: basi legali, esigenze particolari delle diverse specie an
 accudimento degli animali, alimentazione, allestimento dell’ambiente nel quale
 tenere gli animali e allevamento della progenie.
 
-Sezione 2: Detenzione di cani
-Art. 33
-
-Obiettivi di apprendimento
-
-1 L’obiettivo della formazione teorica di cui all’articolo 68 capoverso 1 OPAn è di
-
-sensibilizzare le persone che intendono acquistare un cane a una detenzione conforme alla protezione degli animali e socialmente rispettosa nonché a un trattamento
-adeguato del cane.
-2 L’obiettivo della formazione pratica di cui all’articolo 68 capoverso 2 OPAn è di
-insegnare alle persone responsabili dell’accudimento come si educano i cani in
-modo adeguato, come si capiscono i loro principali modi di esprimersi e come si
-conducono con prudenza.
-
-Art. 34
-
-Forma e durata della formazione
-
-1 La formazione di cui all’articolo 33 capoverso 1 si svolge sotto forma di un corso
-
-di teoria della durata di almeno 4 ore.
-2 La formazione di cui all’articolo 33 capoverso 2 si svolge sotto forma di corso con
-
-esercizi pratici suddivisi, di regola, in almeno quattro unità della durata massima di
-
-13
-
-455.109.1
-
-Protezione della natura e del paesaggio
-
-un’ora. La persona responsabile dell’accudimento del cane deve frequentare il corso
-assieme al suo cane. Non può essere frequentata più di un’unità al giorno.22
-Art. 35
-
-Contenuto
-
-1 La formazione di cui all’articolo 33 capoverso 1 comprende nozioni fondamentali
-
-negli ambiti seguenti: basi legali, esigenze particolari delle diverse specie animali,
-scopi di utilizzazione tipici delle varie razze, comportamento sociale, alimentazione,
-impegno necessario per accudire gli animali, trattamento adeguato dei cani e
-allestimento di un ambiente adeguato nel quale tenere gli animali.
-2 La formazione di cui all’articolo 33 capoverso 2 permette di acquisire:
-
-a.
-
-le competenze pratiche che permettono di tenere sotto controllo un cane
-nelle varie situazioni della vita quotidiana;
-
-b.
-
-le nozioni concernenti il trattamento adeguato e l’educazione metodicamente
-corretta dei cani nonché il riconoscimento dei segnali del corpo, che indicano un atteggiamento minaccioso o aggressivo, di insicurezza oppure di
-sottomissione, come pure le nozioni inerenti alla consultazione di specialisti
-in caso di comportamenti problematici di un cane.
+Sezione 2: ...
+Art. 33 a 3524
 
 Sezione 3: Trattamento di pesci e decapodi
 Art. 36
@@ -1062,16 +1008,22 @@ Forma e durata della formazione
 
 La formazione si svolge sotto forma di un corso con esercitazioni pratiche e dura
 almeno 5 ore.
+
+24
+
+Abrogati dal n. I dell’O del DFI del 23 nov. 2016, con effetto dal 1° gen. 2017
+(RU 2016 4873).
+
+13
+
+455.109.1
 Art. 38
+
+Protezione della natura e del paesaggio
 
 Contenuto della formazione
 
 La formazione permette di acquisire:
-
-22
-
-14
-
 a.
 
 nozioni fondamentali nei settori delle basi legali, dell’anatomia nonché della
@@ -1084,14 +1036,7 @@ conoscenze approfondite inerenti ai requisiti per la detenzione, in particolare
 in caso di elevata densità di occupazione dei bacini, e al livello di sofferenza
 dovuto ai metodi di marchiatura;
 
-Nuovo testo giusta il n. I dell’O del DFI del 23 ott. 2013, in vigore il 1° gen. 2014
-(RU 2013 3781).
-
-O sulla formazione in protezione degli animali
-
 c.
-
-455.109.1
 
 la capacità di usare un trattamento di riguardo durante la cattura, la marchiatura, la detenzione temporanea nonché l’uccisione dei pesci e dei decapodi.
 
@@ -1129,7 +1074,14 @@ Obiettivo di apprendimento
 L’obiettivo della formazione di cui all’articolo 32 OPAn è di insegnare al detentore
 di animali a castrare o a decornare gli animali giovani in un modo che rispetti
 l’animale e a regola d’arte.
+
+14
+
+O sulla formazione in protezione degli animali
+
 Art. 43
+
+455.109.1
 
 Forma e durata della formazione
 
@@ -1144,18 +1096,12 @@ Contenuto della formazione
 
 nonché conoscenze approfondite negli ambiti inerenti alla sofferenza, al dolore,
 all’anestesia e alla chirurgia.
-15
-
-455.109.1
-
-Protezione della natura e del paesaggio
-
 2 L’esercitazione pratica nella propria azienda deve prevedere diversi esercizi con-
 
 cernenti la preparazione dell’animale all’intervento, il corretto dosaggio e la somministrazione di medicamenti veterinari nonché l’esecuzione corretta dell’intervento e
 la sorveglianza dell’animale.
 
-Capitolo 4a:23
+Capitolo 4a:25
 Formazione per l’utilizzo di apparecchi a scopi terapeutici
 nel trattamento dei cani
 Art. 44a
@@ -1188,6 +1134,8 @@ Contenuto della parte teorica
 
 1 La parte teorica permette di acquisire nozioni fondamentali negli ambiti seguenti:
 
+25
+
 a.
 
 teoria di apprendimento ed etologia;
@@ -1197,6 +1145,15 @@ b.
 applicazione dei principi etici nel trattamento dei cani e valutazione dei
 metodi terapeutici sotto il profilo della loro conformità alla protezione degli
 animali.
+
+Introdotto dal n. I dell’O del DFI del 23 ott. 2013, in vigore il 1° gen. 2014
+(RU 2013 3781).
+
+15
+
+455.109.1
+
+Protezione della natura e del paesaggio
 
 2 Essa permette di acquisire conoscenze approfondite negli ambiti seguenti:
 
@@ -1215,18 +1172,8 @@ Contenuto del periodo di pratica
 
 Il periodo di pratica deve comprendere esercizi concernenti:
 a.
-23
-
-16
 
 la valutazione del carattere di un cane;
-
-Introdotto dal n. I dell’O del DFI del 23 ott. 2013, in vigore il 1° gen. 2014
-(RU 2013 3781).
-
-O sulla formazione in protezione degli animali
-
-455.109.1
 
 b.
 
@@ -1272,6 +1219,9 @@ Contenuto della parte teorica
 
 parte teorica permette di acquisire le nozioni fondamentali negli ambiti
 seguenti:
+
+16
+
 a.
 
 legislazione sulla protezione degli animali e altre legislazioni specifiche rilevanti;
@@ -1279,6 +1229,10 @@ legislazione sulla protezione degli animali e altre legislazioni specifiche rile
 b.
 
 trattamento rispettoso degli animali;
+
+O sulla formazione in protezione degli animali
+
+455.109.1
 
 c.
 
@@ -1300,12 +1254,6 @@ negoziate spesso negli ambiti seguenti:
 a.
 
 accudimento nonché cura degli animali malati e feriti;
-
-17
-
-455.109.1
-
-Protezione della natura e del paesaggio
 
 b.
 
@@ -1337,7 +1285,7 @@ b.
 
 piccoli mammiferi, in particolare roditori, conigli e ricci;
 
-c.24 uccelli, in particolare canarini, estrildidi e psittacidi;
+c.26 uccelli, in particolare canarini, estrildidi e psittacidi;
 d.
 
 pesci di acqua dolce e di mare;
@@ -1346,7 +1294,7 @@ e.
 
 pesci di stagno;
 
-f.25
+f.27
 
 rettili, in particolare sauri, serpenti e tartarughe, nonché anfibi, in particolare
 anuri e urodeli.
@@ -1363,17 +1311,25 @@ Scopo dell’aggiornamento
 
 Lo scopo dell’aggiornamento consiste nell’attualizzare le conoscenze tecniche e le
 competenze pratiche conformemente al più recente stato della scienza.
+
+26
+27
+
+Nuovo testo giusta il n. I dell’O del DFI del 23 ott. 2013, in vigore il 1° gen. 2014
+(RU 2013 3781).
+Nuovo testo giusta il n. I dell’O del DFI del 23 ott. 2013, in vigore il 1° gen. 2014
+(RU 2013 3781).
+
+17
+
+455.109.1
 Art. 50
+
+Protezione della natura e del paesaggio
 
 Forma dell’aggiornamento
 
 L’aggiornamento può svolgersi:
-
-24
-25
-
-18
-
 a.
 
 sotto forma di un corso;
@@ -1385,15 +1341,6 @@ sotto forma di un periodo di pratica;
 c.
 
 mediante la partecipazione a congressi o a workshop.
-
-Nuovo testo giusta il n. I dell’O del DFI del 23 ott. 2013, in vigore il 1° gen. 2014
-(RU 2013 3781).
-Nuovo testo giusta il n. I dell’O del DFI del 23 ott. 2013, in vigore il 1° gen. 2014
-(RU 2013 3781).
-
-O sulla formazione in protezione degli animali
-
-455.109.1
 
 Capitolo 7: Procedura
 Sezione 1:
@@ -1430,6 +1377,9 @@ a una formazione o a un corso
 L’attestazione della partecipazione a un perfezionamento o a una formazione di cui
 all’articolo 197 OPAn e l’attestato di competenza conseguito dopo un corso di cui
 all’articolo 198 capoverso 2 OPAn devono contenere almeno le indicazioni seguenti:
+
+18
+
 a.
 
 logo o timbro con il nome e l’indirizzo dell’organizzatore della formazione;
@@ -1438,6 +1388,10 @@ b.
 
 cognome, nome, data di nascita, luogo di origine o Paese di provenienza e
 luogo di domicilio del partecipante al corso;
+
+O sulla formazione in protezione degli animali
+
+455.109.1
 
 c.
 
@@ -1454,12 +1408,6 @@ Attestazione di un periodo di pratica
 
 L’attestato di competenza di un periodo di pratica di cui all’articolo 198 capoverso 2
 OPAn deve contenere almeno le indicazioni seguenti:
-19
-
-455.109.1
-
-Protezione della natura e del paesaggio
-
 a.
 
 nome, indirizzo, formazione ed esperienza pratica della persona responsabile
@@ -1524,7 +1472,13 @@ c.
 
 il nome del partecipante.
 
-Capitolo 8: Regolamento d’esame26
+19
+
+455.109.1
+
+Protezione della natura e del paesaggio
+
+Capitolo 8: Regolamento d’esame28
 Sezione 1: Organizzazione degli esami
 Art. 58
 
@@ -1533,29 +1487,17 @@ Svolgimento dell’esame
 1 Le persone che offrono le formazioni di cui all’articolo 201 capoversi 1 e 2 OPAn
 
 organizzano gli esami al termine della formazione per il personale addetto al trasporto degli animali e per il personale del macello.
-
-26
-
-20
-
-Nuovo testo giusta il n. I dell’O del DFI del 23 ott. 2013, in vigore il 1° gen. 2014
-(RU 2013 3781).
-
-O sulla formazione in protezione degli animali
-
-455.109.1
-
 2 I centri di formazione di cui all’articolo 205 OPAn organizzano l’esame al termine
 
 della formazione per i formatori dei detentori di animali.
 3 I Cantoni organizzano gli esami di cui all’articolo 76 capoverso 3 OPAn che per-
 
 mettono di ottenere l’autorizzazione a utilizzare apparecchi a scopi terapeutici nel
-trattamento dei cani.27
+trattamento dei cani.29
 4 Gli operatori dei corsi di perfezionamento specifico per impiegati del commercio al
 
 dettaglio con indirizzo Commercio specializzato di animali di cui all’articolo 103
-lettera b OPAn organizzaziono gli esami al termine di tale perfezionamento.28
+lettera b OPAn organizzaziono gli esami al termine di tale perfezionamento.30
 Art. 59
 
 Sorveglianza degli esami
@@ -1589,6 +1531,24 @@ Decisione in merito al risultato dell’esame
 1 I periti d’esame comunicano per scritto al comitato di sorveglianza degli esami i
 
 risultati dell’esame e la loro valutazione in merito all’eventuale successo.
+
+28
+29
+30
+
+20
+
+Nuovo testo giusta il n. I dell’O del DFI del 23 ott. 2013, in vigore il 1° gen. 2014
+(RU 2013 3781).
+Introdotto dal il n. I dell’O del DFI del 23 ott. 2013, in vigore il 1° gen. 2014
+(RU 2013 3781).
+Introdotto dal il n. I dell’O del DFI del 23 ott. 2013, in vigore il 1° gen. 2014
+(RU 2013 3781).
+
+O sulla formazione in protezione degli animali
+
+455.109.1
+
 2 Il comitato di sorveglianza degli esami decide se l’esame è stato superato basan-
 
 dosi su tale valutazione.
@@ -1604,20 +1564,7 @@ corsi di formazione prescritti.
 
 2 Il centro di formazione competente decide in merito all’ammissione all’esame.
 
-27
-28
-
-Introdotto dal il n. I dell’O del DFI del 23 ott. 2013, in vigore il 1° gen. 2014
-(RU 2013 3781).
-Introdotto dal il n. I dell’O del DFI del 23 ott. 2013, in vigore il 1° gen. 2014
-(RU 2013 3781).
-
-21
-
-455.109.1
 Art. 63
-
-Protezione della natura e del paesaggio
 
 Valutazione
 
@@ -1634,12 +1581,12 @@ macello è superato se è stata ottenuta almeno la nota 4.
 almeno il 4: nessuna nota parziale della parte scritta o orale può essere inferiore al 3.
 4 L’esame che permette di ottenere l’autorizzazione a utilizzare apparecchi a scopi
 
-terapeutici nel trattamento dei cani secondo l’articolo 76 capoverso 3 OPAn è superato se la media delle note raggiunge almeno il 4.29
+terapeutici nel trattamento dei cani secondo l’articolo 76 capoverso 3 OPAn è superato se la media delle note raggiunge almeno il 4.31
 5 L’esame relativo al perfezionamento specifico per impiegati del commercio al
 
 dettaglio con indirizzo Commercio specializzato di animali è superato se la media
 delle note raggiunge almeno il 4 e se nessuna nota parziale della parte scritta o orale
-è inferiore al 3.30
+è inferiore al 3.32
 Art. 64
 
 Ripetizione dell’esame
@@ -1658,10 +1605,8 @@ Chi ha superato l’esame ottiene dall’organizzazione competente in questo amb
 attestato che conferma il superamento dell’esame e contiene almeno le indicazioni
 seguenti:
 
-29
-30
-
-22
+31
+32
 
 a.
 
@@ -1671,6 +1616,17 @@ b.
 
 cognome, nome, data di nascita, luogo di origine o Paese di provenienza e
 luogo di domicilio del candidato;
+
+Introdotto dal il n. I dell’O del DFI del 23 ott. 2013, in vigore il 1° gen. 2014
+(RU 2013 3781).
+Introdotto dal il n. I dell’O del DFI del 23 ott. 2013, in vigore il 1° gen. 2014
+(RU 2013 3781).).
+
+21
+
+455.109.1
+
+Protezione della natura e del paesaggio
 
 c.
 
@@ -1684,19 +1640,10 @@ e.
 
 luogo, data, nome e firma dell’organizzatore dell’esame.
 
-Introdotto dal il n. I dell’O del DFI del 23 ott. 2013, in vigore il 1° gen. 2014
-(RU 2013 3781).
-Introdotto dal il n. I dell’O del DFI del 23 ott. 2013, in vigore il 1° gen. 2014
-(RU 2013 3781).).
-
-O sulla formazione in protezione degli animali
-
-455.109.1
-
 Sezione 2:
 Forma, contenuto e durata degli esami per il personale addetto
 al trasporto degli animali e per il personale del macello
-Art. 6631
+Art. 6633
 
 Forma e durata
 
@@ -1719,7 +1666,7 @@ Forma e contenuto dell’esame per i formatori dei detentori di animali,
 le persone che utilizzano apparecchi a scopi terapeutici secondo
 l’articolo 76 capoverso 3 OPAn, nonché per il perfezionamento degli
 impiegati del commercio al dettaglio con indirizzo Commercio
-specializzato di animali32
+specializzato di animali34
 Art. 68
 
 Forma dell’aggiornamento
@@ -1732,36 +1679,34 @@ Contenuto dell’esame
 L’esame scritto e l’esame orale coprono complessivamente tutti gli ambiti inerenti
 alle materie previste dalla formazione.
 
+33
+34
+
+22
+
+Nuovo testo giusta il n. I dell’O del DFI del 23 ott. 2013, in vigore il 1° gen. 2014
+(RU 2013 3781).
+Nuovo testo giusta il n. I dell’O del DFI del 23 ott. 2013, in vigore il 1° gen. 2014
+(RU 2013 3781).
+
+O sulla formazione in protezione degli animali
+
+455.109.1
+
 Capitolo 9: Disposizioni finali
 Art. 70
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 22 agosto 198633 concernente l’ottenimento del certificato di capacità di guardiano d’animali (OGA) è abrogata.
-
-31
-32
-33
-
-Nuovo testo giusta il n. I dell’O del DFI del 23 ott. 2013, in vigore il 1° gen. 2014
-(RU 2013 3781).
-Nuovo testo giusta il n. I dell’O del DFI del 23 ott. 2013, in vigore il 1° gen. 2014
-(RU 2013 3781).
-[RU 1986 1511]
-
-23
-
-455.109.1
+L’ordinanza del 22 agosto 198635 concernente l’ottenimento del certificato di capacità di guardiano d’animali (OGA) è abrogata.
 Art. 71
-
-Protezione della natura e del paesaggio
 
 Disposizioni transitorie
 
 1 Le
 
 formazioni che permettono di ottenere il certificato di capacità di cui
-all’articolo 13 OGA34 e che sono state iniziate prima del 1° ottobre 2008 si svolgono
+all’articolo 13 OGA36 e che sono state iniziate prima del 1° ottobre 2008 si svolgono
 conformemente al diritto previgente.
 2 Le formazioni per i formatori dei detentori di animali che si sono svolte prima del
 
@@ -1774,8 +1719,16 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 2008.
 
-34
+35
+36
+
+[RU 1986 1511]
+[RU 1986 1511]
+
+23
+
+455.109.1
 
 24
 
-[RU 1986 1511]
+Protezione della natura e del paesaggio
