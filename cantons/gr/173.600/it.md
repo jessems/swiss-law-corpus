@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "173.600"
 title: "Verordnung über die Stellung, Besoldung und das Rechnungswesen der Schlichtungsbehörden"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/52216/it"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/52222/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9836"
 format: "pdf"
 ---
@@ -14,75 +14,70 @@ format: "pdf"
 Ordinanza sulla posizione, la retribuzione e la contabilità
 delle autorità di conciliazione (Ordinanza sulle autorità di
 conciliazione, OAConc)
-del 14 dicembre 2010 (stato 1 gennaio 2011)
+del 14 dicembre 2010 (stato 1 gennaio 2017)
 
 emanata dal Tribunale cantonale il 14 dicembre 2010
-visti l'art. 51a cpv. 3 della Costituzione cantonale1), nonché l'art. 49 cpv. 2,
-l'art. 55 cpv. 2 e l'art. 61 cpv. 2 della legge sull'organizzazione giudiziaria2)
+visti l'art. 51a cpv. 3 della Costituzione cantonale1), l'art. 8a cpv. 3 e l'art. 71 cpv. 3
+della legge sull'organizzazione giudiziaria 2) nonché l'art. 39a della legge sulla gestione finanziaria3) *
 
 1. Giudicatura di pace
 Art. 1
 Volume d'impiego
 1
 Il volume d'impiego dei giudici di pace incluso il tempo impiegato per la loro attività di presidente dell'autorità di conciliazione in materia di locazione ammonta a:
-a)
-Distretto Albula
+a) * Regione Albula
 10 %
-b)
-Distretto Bernina
+b) * Regione Bernina
 5%
-c)
-Distretto Hinterrhein
-15 %
-d)
-Distretto Imboden
-20 %
-e)
-Distretto Inn
+c) * Regione Engiadina Bassa/Val Müstair
 10 %
-f)
-Distretto Landquart
-30 %
-g)
-Distretto Maloja
-35 %
-h)
-Distretto Moesa
+d) * Regione Imboden
 15 %
-i)
-Distretto Plessur
-50 %
-j)
-Distretto Prettigovia/Davos
+e) * Regione Landquart
+25 %
+f) * Regione Maloja
 30 %
-k)
-Distretto Surselva
+g) * Regione Moesa
+15 %
+h) * Regione Plessur
+40 %
+i) * Regione Prättigau/Davos
 20 %
+j) * Regione Surselva
+15 %
+k) * Regione Viamala
+15 %
 2
-Gli aumenti del volume d'impiego devono essere autorizzati dal Tribunale cantonale.
+Il Tribunale cantonale calcola il volume d'impiego per ogni periodo di carica sulla
+base del numero di casi risultanti dalla statistica. *
 
 1)
 2)
+3)
 
 CSC 110.100
 CSC 173.000
+CSC 710.100
 
 * Tabelle con le modifiche in fondo all'atto normativo
 
 1
 
 173.600
+3
+
+In caso di straordinarie variazioni del numero di casi, il Tribunale cantonale può
+autorizzare un adeguamento del volume d'impiego e anche durante il periodo di carica. *
 Art. 2
 Supplenza
 1
 I supplenti vengono impiegati in caso di impedimento dei giudici di pace e in presenza di altri motivi importanti.
 Art. 3
-Retribuzione dei giudici di pace
+Retribuzione dei giudici di pace *
 1
 I giudici di pace vengono attribuiti alle seguenti classi di funzione (CF) secondo il
-diritto cantonale sul personale1):
-a)
-con formazione in diritto
+diritto cantonale sul personale1): *
+a) * con formazione in diritto (licenza o master)
 CF 22
 b)
 senza formazione in diritto
@@ -90,14 +85,14 @@ CF 20
 2
 La determinazione concreta dell'indennità all'interno della corrispondente classe di
 funzione avviene da parte della Commissione amministrativa del rispettivo tribunale
-distrettuale prima dell'assunzione della carica e in seguito ogni anno nel quadro della
-procedura di preventivo secondo il diritto cantonale sul personale 2).
+regionale prima dell'assunzione della carica e in seguito ogni anno nel quadro della
+procedura di preventivo secondo il diritto cantonale sul personale 2). *
 Art. 4
-Indennità per i supplenti
+Indennità per i supplenti *
 1
 I supplenti percepiscono di principio la loro indennità sotto forma di indennità
 giornaliera di importo uguale a quello dei giudici a titolo accessorio del rispettivo
-tribunale distrettuale (art. 6 cpv. 1 OTDistr3)).
+tribunale regionale (art. 6 cpv. 1 OTRreg3)). *
 2
 In casi eccezionali, segnatamente in caso di operazioni che richiedono molto tempo
 come la preparazione di proposte di sentenze e la redazione di decisioni, i supplenti
@@ -106,15 +101,9 @@ lordo, minimo + 10 %).
 
 2. Autorità di conciliazione in materia di locazione
 Art. 5
-Indennità per i rappresentanti dei locatari e dei locatori
+Indennità per i rappresentanti dei locatari e dei locatori *
 1
-I rappresentanti dei locatari e dei locatori, nonché i loro supplenti vengono inden nizzati con un'indennità giornaliera di importo uguale a quello dei giudici a titolo accessorio del rispettivo tribunale distrettuale.
-Art. 6
-Servizio di consulenza
-1
-Il servizio di consulenza che ogni autorità di conciliazione in materia di locazione
-deve creare non può essere insediato presso il tribunale distrettuale o esercitato da
-membri e collaboratori dei tribunali distrettuali.
+I rappresentanti dei locatari e dei locatori, nonché i loro supplenti vengono inden nizzati con un'indennità giornaliera di importo uguale a quello dei giudici a titolo accessorio del rispettivo tribunale regionale. *
 
 1)
 2)
@@ -122,15 +111,20 @@ membri e collaboratori dei tribunali distrettuali.
 
 2
 
-Art. 18 LCPers (CSC 170.400), art. 12 segg. OCPers (CSC 170.410)
-Art. 18, 22 LCPers (CSC 170.400)
+Art. 18 LCPers, CSC 170.400, art. 12 segg. OCPers, CSC 170.410
+Art. 18, 22 LCPers, CSC 170.400
 CSC 173.500
 
 173.600
+Art. 6
+Servizio di consulenza
+1
+Il servizio di consulenza che ogni autorità di conciliazione in materia di locazione
+deve creare non può essere insediato presso il tribunale regionale o esercitato da
+membri e collaboratori dei tribunali regionali. *
 2
-
-Il volume d'impiego del consulente viene stabilito dalla Commissione amministrativa del rispettivo tribunale distrettuale dopo aver sentito il giudice di pace e in base
-ai rapporti di lavoro del servizio di consulenza.
+Il volume d'impiego del consulente viene stabilito dalla Commissione amministrativa del rispettivo tribunale regionale dopo aver sentito il giudice di pace e in base ai
+rapporti di lavoro del servizio di consulenza. *
 3
 I consulenti con formazione in diritto vengono attribuiti alla classe di funzione 20,
 quelli senza formazione in diritto alla classe di funzione 18 secondo il diritto cantonale sul personale1). Se il consulente si occupa al contempo dell'evasione dei lavori
@@ -138,8 +132,9 @@ di segretariato dell'autorità di conciliazione in materia di locazione, il cons
 viene attribuito alla classe di funzione 16 per entrambe le attività.
 4
 La determinazione concreta dello stipendio all'interno della corrispondente classe
-di funzione avviene da parte della Commissione amministrativa del rispettivo tribunale distrettuale dopo aver sentito il giudice di pace prima dell'assunzione
-dell'impiego e in seguito ogni anno nel quadro della procedura di preventivo secondo il diritto cantonale sul personale2).
+di funzione avviene da parte della Commissione amministrativa del rispettivo tribunale regionale dopo aver sentito il giudice di pace prima dell'assunzione dell'impiego
+e in seguito ogni anno nel quadro della procedura di preventivo secondo il diritto
+cantonale sul personale2). *
 5
 Se il servizio di consulenza non viene affidato a una determinata persona fisica, nei
 limiti delle classi di funzione secondo il capoverso 3 valgono le aliquote di compen sazione per prestazioni dell'Amministrazione cantonale a favore di terzi stabilite dal
@@ -151,19 +146,19 @@ Art. 7
 Indennità per il presidente
 1
 Il presidente dell'autorità di conciliazione in materia di parità dei sessi riceve la
-stessa indennità del supplente del giudice di pace del Distretto Plessur 3).
+stessa indennità del supplente del giudice di pace della Regione Plessur 3). *
 Art. 8
-Indennità per i rappresentanti dei datori di lavoro e dei lavoratori
+Indennità per i rappresentanti dei datori di lavoro e dei lavoratori *
 1
 I rappresentanti dei datori di lavoro e dei lavoratori, nonché i loro supplenti vengo no indennizzati con un'indennità giornaliera di importo uguale a quello dei giudici a
-titolo accessorio del Tribunale distrettuale Plessur.
+titolo accessorio del Tribunale regionale Plessur. *
 
 1)
 2)
 3)
 
 Art. 18 LCPers (CSC 170.400), art. 12 segg. OCPers (CSC 170.410)
-Art. 18, 22 PLCPers (CSC 170.400)
+Art. 18, 22 LCPers (CSC 170.400)
 Cfr. art. 4
 
 3
@@ -174,51 +169,47 @@ Art. 9
 Cancelleria
 1
 Se i lavori di segretariato delle autorità di conciliazione non vengono eseguiti da
-parte della cancelleria del tribunale distrettuale, la Commissione amministrativa del
-rispettivo tribunale distrettuale deve, dopo aver sentito il presidente dell'autorità di
-conciliazione e in base a rilevamenti delle prestazioni, stabilire il volume d'impiego
-quale percentuale di un rapporto di lavoro secondo la legge cantonale sul personale 1).
-Il Tribunale cantonale verifica l'adeguatezza nel quadro dell'approvazione del preventivo.
+parte della cancelleria del tribunale regionale, la Commissione amministrativa del rispettivo tribunale regionale deve, dopo aver sentito il presidente dell'autorità di conciliazione e in base a rilevamenti delle prestazioni, stabilire il volume d'impiego quale percentuale di un rapporto di lavoro secondo la legge cantonale sul personale 1). Il
+Tribunale cantonale verifica l'adeguatezza nel quadro dell'approvazione del preventivo. *
 2
 Il responsabile per la direzione della cancelleria dell'autorità di conciliazione viene
 attribuito alla classe di funzione 14 secondo il diritto cantonale sul personale 2).
 3
 La determinazione concreta dello stipendio all'interno di questa classe di funzione
-avviene da parte della Commissione amministrativa del rispettivo tribunale distrettuale dopo aver sentito il presidente dell'autorità di conciliazione prima dell'assunzione dell'impiego e in seguito ogni anno nel quadro della procedura di preventivo
-secondo il diritto cantonale sul personale3).
+avviene da parte della Commissione amministrativa del rispettivo tribunale regionale
+dopo aver sentito il presidente dell'autorità di conciliazione prima dell'assunzione
+dell'impiego e in seguito ogni anno nel quadro della procedura di preventivo secondo il diritto cantonale sul personale3). *
 4
 Se i lavori di segretariato non vengono affidati a una determinata persona fisica, fa
 stato per analogia l'articolo 6 capoverso 5.
 Art. 10
-Spese accessorie per il personale, previdenza professionale
+Settore stipendi *
 1
-Le disposizioni dell'ordinanza sui tribunali distrettuali 4) relative alle spese accessorie per il personale e alla previdenza professionale vanno applicate anche ai membri
-e ai collaboratori delle autorità di conciliazione con stipendio fisso.
+Il settore stipendi delle autorità di conciliazione viene gestito da parte del rispettivo
+tribunale regionale e dell'Ufficio cantonale del personale. *
 Art. 11
 Spese
 1
 Ai membri e ai collaboratori delle autorità di conciliazione vengono versate spese
-secondo il diritto cantonale sul personale5).
+secondo il diritto cantonale sul personale4).
 Art. 12
 Infrastruttura
 1
 Se le autorità di conciliazione dispongono di infrastrutture proprie o prendono in
 affitto tali infrastrutture (uffici, mobilia, attrezzatura informatica, ecc.), i loro costi
 non possono superare i costi che risulterebbero in caso di annessione amministrativa
-alla cancelleria del tribunale distrettuale.
+alla cancelleria del tribunale regionale. *
 
 1)
 2)
 3)
 4)
-5)
 
 4
 
-Art. 49 LCPers (CSC 170.400)
+Art. 49 LCPers, CSC 170.400
 Art. 18 LCPers (CSC 170.400), art. 12 segg. OCPers (CSC 170.410)
-Art. 18, 22 LCPers (CSC 170.400)
-Art. 12 e13 OTDistr (CSC 173.500)
+Art. 18, 22 LCPers, CSC 170.400
 Cfr. art. 34 LCPers (CSC 170.400) e art. 25 segg. OCPers (CSC 170.410)
 
 173.600
@@ -227,36 +218,39 @@ Art. 13
 Gestione contabile, verifica, approvazione
 1
 Il preventivo e il conto annuale delle autorità di conciliazione sono parte integrante
-del preventivo e del conto annuale del rispettivo tribunale distrettuale. Essi vengono
-allestiti dalla cancelleria del tribunale distrettuale.
+del preventivo e del conto annuale del rispettivo tribunale regionale. Essi vengono
+allestiti dalla cancelleria del tribunale regionale. *
 2
-Essi vengono verificati dal Controllo delle finanze e poi sottoposti per approvazio ne al Tribunale cantonale.
+…*
 3
-Le disposizioni dell'ordinanza sui tribunali distrettuali 1) relative alla contabilità fanno stato per analogia per le autorità di conciliazione.
+Le disposizioni dell'ordinanza sui tribunali regionali 1) relative alla contabilità fanno
+stato per analogia per le autorità di conciliazione. *
 Art. 14
 Preventivo
 1
-Entro il 31 agosto, le autorità di conciliazione comunicano alla cancelleria del tri bunale distrettuale i dati del loro preventivo, dove vengono esaminati dal punto di
-vista formale secondo le istruzioni del Controllo delle finanze.
+In virtù delle istruzioni del Tribunale cantonale, la cancelleria del tribunale regionale comunica all'autorità di conciliazione le date entro le quali l'autorità di conciliazione deve comunicare ad essa le cifre del preventivo. La cancelleria del tribunale
+regionale verifica l'esattezza formale di tali dati. *
 2
-La Commissione amministrativa del rispettivo tribunale distrettuale approva il preventivo delle autorità di conciliazione insieme a quello del tribunale distrettuale.
+La Commissione amministrativa del rispettivo tribunale regionale approva il preventivo delle autorità di conciliazione insieme a quello del tribunale regionale. *
 Art. 15
 Controllo dei crediti
 1
-Le autorità di conciliazione effettuano le loro spese attraverso la cancelleria del tribunale distrettuale, che controlla i crediti di preventivo.
+Le autorità di conciliazione effettuano le loro spese attraverso la cancelleria del tribunale regionale, che controlla i crediti di preventivo. *
 2
-Eventuali domande di credito suppletivo necessarie vanno presentate tramite il tribunale distrettuale.
+Eventuali notifiche di sorpassi di credito necessarie nonché domande di trasferi menti di crediti e crediti suppletivi devono essere trasmesse tramite il tribunale regionale. *
 Art. 16
-Entrate
+
+Anticipi delle spese, entrate derivante dalla riscossione di tasse, incasso *
 1
-Se l'incasso non avviene interamente tramite la cancelleria del tribunale distrettua le, almeno le entrate delle autorità di conciliazione vanno gestite su un conto ammi nistrato dal tribunale distrettuale.
+Gli anticipi delle spese giudiziarie devono essere gestiti su un conto separato amministrato dal tribunale regionale. La cancelleria del tribunale regionale comunica
+immediatamente all'autorità di conciliazione la ricezione di anticipi delle spese. *
+2
+Dopo la chiusura del caso, le autorità di conciliazione allestiscono il relativo con teggio e consegnano il conteggio delle tasse alla cancelleria del tribunale regionale
+per l'ulteriore evasione contabile. *
 Art. 17
 Statistica sul numero di casi
 1
-Se il numero di casi non viene rilevato direttamente dalla cancelleria del tribunale
-distrettuale, le autorità di conciliazione comunicano entro metà febbraio il numero di
-casi dell'anno precedente al rispettivo tribunale distrettuale, che lo trasmette entro
-fine febbraio al Tribunale cantonale insieme alla propria statistica.
+Le giudicature di pace e l'autorità di conciliazione in materia di parità dei sessi comunicano al Tribunale cantonale entro fine gennaio il numero di casi dell'anno precedente. *
 
 1)
 
@@ -265,6 +259,15 @@ CSC 173.500
 5
 
 173.600
+2
+
+Le autorità di conciliazione in materia di locazione comunicano entro fine gennaio
+ed entro fine luglio il numero di casi del semestre precedente. *
+3
+Le statistiche devono essere trasmesse al Tribunale cantonale in forma elettronica. *
+4
+Onde garantire dati statistici uniformi, il Tribunale cantonale può emanare istruzioni e direttive per le registrazione delle pratiche e la gestione del sistema. *
+
 6. Disposizione finale
 Art. 18
 Entrata in vigore
@@ -278,18 +281,252 @@ La presente ordinanza entra in vigore il 1° gennaio 2011.
 Tabella modifiche - Secondo decisione
 Decisione
 14.12.2010
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
 
 Entrata in vigore
 01.01.2011
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Elemento
 atto normativo
+ingresso
+Art. 1 cpv. 1, a)
+Art. 1 cpv. 1, b)
+Art. 1 cpv. 1, c)
+Art. 1 cpv. 1, d)
+Art. 1 cpv. 1, e)
+Art. 1 cpv. 1, f)
+Art. 1 cpv. 1, g)
+Art. 1 cpv. 1, h)
+Art. 1 cpv. 1, i)
+Art. 1 cpv. 1, j)
+Art. 1 cpv. 1, k)
+Art. 1 cpv. 2
+Art. 1 cpv. 3
+Art. 3
+Art. 3 cpv. 1
+Art. 3 cpv. 1, a)
+Art. 3 cpv. 2
+Art. 4
+Art. 4 cpv. 1
+Art. 5
+Art. 5 cpv. 1
+Art. 6 cpv. 1
+Art. 6 cpv. 2
+Art. 6 cpv. 4
+Art. 7 cpv. 1
+Art. 8
+Art. 8 cpv. 1
+Art. 9 cpv. 1
+Art. 9 cpv. 3
+Art. 10
+Art. 10 cpv. 1
+Art. 12 cpv. 1
+Art. 13 cpv. 1
+Art. 13 cpv. 2
+Art. 13 cpv. 3
+Art. 14 cpv. 1
+Art. 14 cpv. 2
+Art. 15 cpv. 1
+Art. 15 cpv. 2
+Art. 16
+Art. 16 cpv. 1
+Art. 16 cpv. 2
+Art. 17 cpv. 1
+Art. 17 cpv. 2
+Art. 17 cpv. 3
+Art. 17 cpv. 4
 
 Cambiamento
 prima versione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+introduzione
+modifica titolo
+modifica
+modifica
+modifica
+modifica titolo
+modifica
+modifica titolo
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica titolo
+modifica
+modifica
+modifica
+modifica titolo
+modifica
+modifica
+modifica
+abrogazione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica titolo
+modifica
+introduzione
+modifica
+introduzione
+introduzione
+introduzione
 
 Rimando AGS
--
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
 
 7
 
@@ -298,17 +535,251 @@ Rimando AGS
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+ingresso
+Art. 1 cpv. 1, a)
+Art. 1 cpv. 1, b)
+Art. 1 cpv. 1, c)
+Art. 1 cpv. 1, d)
+Art. 1 cpv. 1, e)
+Art. 1 cpv. 1, f)
+Art. 1 cpv. 1, g)
+Art. 1 cpv. 1, h)
+Art. 1 cpv. 1, i)
+Art. 1 cpv. 1, j)
+Art. 1 cpv. 1, k)
+Art. 1 cpv. 2
+Art. 1 cpv. 3
+Art. 3
+Art. 3 cpv. 1
+Art. 3 cpv. 1, a)
+Art. 3 cpv. 2
+Art. 4
+Art. 4 cpv. 1
+Art. 5
+Art. 5 cpv. 1
+Art. 6 cpv. 1
+Art. 6 cpv. 2
+Art. 6 cpv. 4
+Art. 7 cpv. 1
+Art. 8
+Art. 8 cpv. 1
+Art. 9 cpv. 1
+Art. 9 cpv. 3
+Art. 10
+Art. 10 cpv. 1
+Art. 12 cpv. 1
+Art. 13 cpv. 1
+Art. 13 cpv. 2
+Art. 13 cpv. 3
+Art. 14 cpv. 1
+Art. 14 cpv. 2
+Art. 15 cpv. 1
+Art. 15 cpv. 2
+Art. 16
+Art. 16 cpv. 1
+Art. 16 cpv. 2
+Art. 17 cpv. 1
+Art. 17 cpv. 2
+Art. 17 cpv. 3
+Art. 17 cpv. 4
 
 8
 
 Decisione
 14.12.2010
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
 
 Entrata in vigore
 01.01.2011
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Cambiamento
 prima versione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+introduzione
+modifica titolo
+modifica
+modifica
+modifica
+modifica titolo
+modifica
+modifica titolo
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica titolo
+modifica
+modifica
+modifica
+modifica titolo
+modifica
+modifica
+modifica
+abrogazione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica titolo
+modifica
+introduzione
+modifica
+introduzione
+introduzione
+introduzione
 
 Rimando AGS
--
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
+2016-033
