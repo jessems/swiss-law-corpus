@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "181.100"
 title: "Legge organica comunale"
 lang: "it"
-version: "2015-05-15"
-source: "https://www.lexfind.ch/tolv/109074/it"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/109087/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20495"
 format: "pdf"
 ---
@@ -177,7 +177,7 @@ l)
 autorizza il municipio a intraprendere o a stare in lite, a transigere o a compromettere; sono
 riservate le procedure amministrative;
 19
-m) ...
+m) ...;
 n) accorda l’attinenza comunale;
 o) nomina i delegati del comune nei consorzi giusta le norme della legge sul consorziamento dei
 comuni e dei singoli statuti consortili;
@@ -594,9 +594,9 @@ Art. 44
 
 …
 
-Dimissioni e rinuncia
 58
-alla carica
+
+Dimissioni e rinuncia alla carica
 59
 1Le dimissioni e la rinuncia alla carica sono inoltrate al municipio che le trasmette al
 Art. 45
@@ -619,6 +619,7 @@ dall’Autorità designata.
 Ufficio presidenziale
 1L’ufficio presidenziale è costituito di:
 Art. 48
+a) un presidente;
 54
 
 Art. abrogato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
@@ -637,7 +638,6 @@ Nota marginale modificata dalla L 7.10.1998 - BU 1998, 391; in vigore dal 2.6.19
 Art. modificato dalla L 7.10.1998 - BU 1998, 391; in vigore dal 2.6.1999 - FU 1999, 5138.
 55
 
-a) un presidente;
 b) uno o due vicepresidenti;
 c) due scrutatori.
 2Esso viene nominato ogni anno la prima volta nella seduta costitutiva e in seguito all’apertura
@@ -687,7 +687,7 @@ Luogo
 Art. 52
 2...69
 
-1Le sedute sono tenute nel luogo stabilito dal regolamento comunale. 68
+1Le sedute sono tenute nel luogo stabilito dal regolamento comunale.68
 
 Frequenza. Sanzioni
 1La partecipazione alle sedute è obbligatoria.
@@ -713,6 +713,8 @@ Cpv. modificato dalla L 20.6.1994; in vigore dal 5.8.1994 - BU 1994, 285.
 68
 Cpv. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 69
+Cpv. abrogato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+70
 Cpv. abrogato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
 3...71
@@ -777,11 +779,11 @@ essere dichiarata per le mozioni e nella seduta costitutiva.
 2Per le proposte di emendamento formulate su oggetti all’ordine del giorno è applicabile la
 procedura di cui all’art. 38 cpv. 2.
 Sistema di voto
-70
+1Il consiglio comunale vota per alzata di mano.
+Art. 60
+71
 
 Cpv. abrogato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
-Cpv. abrogato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
-72
 Cpv. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 73
 Cpv. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
@@ -804,15 +806,13 @@ Nota marginale modificata dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 27
 81
 Cpv. modificato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627; precedente modifica: BU
 1999, 273.
-71
+72
 
-1Il consiglio comunale vota per alzata di mano.
-Art. 60
 2Esso vota per appello nominale o per voto segreto se sarà deciso a maggioranza dei votanti
+
 prima di ogni votazione.
 3In materia di concessione dell’attinenza comunale e di nomine di competenza il sistema di voto è
 disciplinato dal regolamento comunale; sono riservati i casi in cui la legge prescrive il sistema.
-
 Quoziente di voto:
 a) maggioranza semplice
 b) maggioranza qualificata
@@ -876,6 +876,8 @@ Art. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 Cpv. modificato dalla L 24.3.2015; in vigore dal 15.5.2015 - BU 2015, 224.
 84
 Cpv. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+85
+Art. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 83
 
 2Esse devono essere immediatamente demandate per esame ad una commissione permanente o
@@ -934,12 +936,11 @@ gruppi
 Art. 73
 compone il consiglio; per i supplenti vale quanto prescritto dal regolamento comunale.
 2Il gruppo è costituito da tre o più consiglieri eletti sulla stessa lista. 93
+3I consiglieri appartenenti a liste con un numero di eletti insufficiente per formare gruppo possono
+costituire gruppi misti.
+86
 
-85
-
-Art. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 Cpv. modificato dalla L 14.2.2012; in vigore dal 20.4.2012 - BU 2012, 157.
-87
 Entrata in vigore del cpv.: 24 aprile 1988 - BU 1987, 206.
 88
 Cpv. introdotto dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
@@ -953,12 +954,10 @@ Nota marginale modificata dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 62
 Art. modificato dalla L 7.11.1994; in vigore dal 20.12.1994 - BU 1994, 631.
 93
 Cpv. modificato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
-86
+87
 
-3I consiglieri appartenenti a liste con un numero di eletti insufficiente per formare gruppo possono
-
-costituire gruppi misti.
 4La formazione di un gruppo misto deve essere comunicata alla cancelleria comunale almeno
+
 cinque giorni prima della seduta costitutiva.
 5I seggi sono ripartiti proporzionalmente tra i gruppi secondo il sistema di riparto stabilito dalla
 Legge sull’esercizio dei diritti politici, con la variante che anche i gruppi i quali non hanno raggiunto
@@ -1012,6 +1011,7 @@ cittadini, ritenuto un massimo di 3000 cittadini.
 4Nel computo del numero si tiene conto dei cittadini iscritti nel catalogo al momento del deposito
 105
 del testo da parte dei promotori, esclusi i cittadini all’estero.
+
 94
 
 Cpv. modificato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
@@ -1050,9 +1050,9 @@ sottopone al Consiglio comunale, accompagnandola eventualmente con un controprog
 6Se si tratta di normativa legislativa, essa può essere presentata in forma generica o in forma
 107
 elaborata.
-Esame e decisione del
 108
-Consiglio comunale
+
+Esame e decisione del Consiglio comunale
 109 1
 Art. 77
 Il Consiglio comunale decide previo esame e preavviso di una sua commissione, sulla
@@ -1098,6 +1098,7 @@ Per la presentazione delle domande di iniziativa e di referendum, la raccolta, i
 ed il controllo delle firme, come pure per le votazioni sono applicabili per analogia le norme della
 Legge sull’esercizio dei diritti politici.
 Capitolo IV
+Il Municipio
 106
 
 Cpv. modificato dalla L 4.4.2000; in vigore dal 9.6.2000 - BU 2000, 207; precedente modifica: BU
@@ -1122,7 +1123,6 @@ Nota marginale modificata dalla L 7.10.1998 - BU 1998, 391; in vigore dal 2.6.19
 114
 Art. modificato dalla L 7.10.1998 - BU 1998, 391; in vigore dal 2.6.1999 - FU 1999, 5138.
 
-Il Municipio
 Funzione, composizione,
 115
 carica
@@ -1174,9 +1174,13 @@ b) l’età di 65 anni;
 c) un’infermità che la rende eccessivamente gravosa o altro motivo grave.
 2Le dimissioni dalla carica di sindaco comportano automaticamente anche quelle dalla carica di
 municipale.
-Procedura dimissioni
 123
-e rinuncia alla carica
+
+Procedura dimissioni e rinuncia alla carica
+124 1
+Art. 86
+Le dimissioni per i motivi di cui all’art. 85 cpv. 1 lett. a) e b) sono inoltrate al municipio
+e hanno effetto dopo due mesi dalla presentazione.
 115
 
 Nota marginale modificata dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
@@ -1203,15 +1207,10 @@ Frase modificata dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 Nota marginale modificata dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
 116
 
-124
-
-1Le dimissioni per i motivi di cui all’art. 85 cpv. 1 lett. a) e b) sono inoltrate al municipio
-Art. 86
-e hanno effetto dopo due mesi dalla presentazione.
 2Il Consiglio di Stato decide, su preavviso del municipio, in merito alle dimissioni di chi invoca il
+
 motivo dell’art. 85 cpv. 1 lett. c) e alla rinuncia alla carica.
 3È riservata la legge speciale.
-
 Art. 87
 
 125
@@ -1268,6 +1267,8 @@ b) su istanza di almeno un terzo dei municipali.
 In quest’ultimo caso il sindaco vi dà seguito entro tre giorni, sotto comminatoria delle sanzioni
 131
 disciplinari di cui all’art. 197.
+3Se il termine trascorre infruttuoso la convocazione può essere fatta dal vicesindaco o da un
+municipale.
 124
 
 Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 21; precedente modifica: BU
@@ -1288,9 +1289,6 @@ Cpv. modificato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627; precede
 131
 Cpv. modificato dalla L 20.6.1994; in vigore dal 5.8.1994 - BU 1994, 285.
 
-3Se il termine trascorre infruttuoso la convocazione può essere fatta dal vicesindaco o da un
-
-municipale.
 Validità della seduta
 1Il municipio può validamente deliberare se interviene alla seduta almeno la
 Art. 94
@@ -1347,6 +1345,8 @@ Art. 99
 possono astenersi dal voto.
 2Se vi sono più proposte si procede con votazioni eventuali.
 3In caso di parità di voti viene esperita una seconda votazione in una seduta successiva.
+4Se il risultato è ancora di parità è determinante il voto del sindaco o di chi ne fa le veci. Se la
+votazione è segreta, decide la sorte.
 132
 
 Cpv. abrogato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
@@ -1360,9 +1360,6 @@ Cpv. modificato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
 Cpv. introdotto dalla L 17.2.2014; in vigore dal 1.9.2014 - BU 2014, 191.
 133
 
-4Se il risultato è ancora di parità è determinante il voto del sindaco o di chi ne fa le veci. Se la
-
-votazione è segreta, decide la sorte.
 Collisione di interesse
 Art. 100 1Un membro del municipio non può essere presente alle discussioni e al voto su
 oggetti che riguardano il suo personale interesse e quello dei suoi parenti secondo l’art. 83.
@@ -1415,7 +1412,9 @@ LOC.
 2Lo stesso diritto spetta alle commissioni dell’assemblea o del consiglio comunale o loro
 delegazioni per oggetti di loro pertinenza, durante il periodo che intercorre tra l’invio del messaggio
 e la consegna del rapporto scritto.
-
+3Identico diritto compete alle commissioni municipali per oggetti di loro pertinenza durante il
+144
+periodo che intercorre tra la convocazione e la riunione.
 137
 
 Cpv. modificato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
@@ -1430,16 +1429,13 @@ Art. introdotto dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 251.
 Nota marginale modificata dalla L 17.2.2014; in vigore dal 1.9.2014 - BU 2014, 191.
 143
 Cpv. modificato dalla L 17.2.2014; in vigore dal 1.9.2014 - BU 2014, 191.
+144
+Cpv. modificato dalla L 20.6.1994; in vigore dal 5.8.1994 - BU 1994, 285.
 138
 
-3Identico diritto compete alle commissioni municipali per oggetti di loro pertinenza durante il
-
-periodo che intercorre tra la convocazione e la riunione.
 4…145
 5…146
 6…147
-
-144
 
 Competenze generali
 148
@@ -1488,9 +1484,11 @@ amministrativo.
 Pericolo generale
 Art. 109 1In caso di pericolo pubblico il municipio può chiedere alle persone presenti nel
 comune di prestargli man forte.
-144
+2Ai renitenti sarà inflitta una multa fino a fr. 500.--, riservata l’azione penale per disobbedienza a
+155
+decisioni dell’autorità.
+145
 
-Cpv. modificato dalla L 20.6.1994; in vigore dal 5.8.1994 - BU 1994, 285.
 Cpv. abrogato dalla L 15.3.2011; in vigore dal 1.1.2013 - BU 2012, 427; precedente modifica: BU
 1994, 285.
 146
@@ -1514,13 +1512,8 @@ Cpv. introdotto dalla L 17.2.2014; in vigore dal 1.9.2014 - BU 2014, 191.
 Art. abrogato dalla L 17.2.2014; in vigore dal 1.9.2014 - BU 2014, 191.
 154
 Art. introdotto dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 251.
-145
-
-2Ai renitenti sarà inflitta una multa fino a fr. 500.--, riservata l’azione penale per disobbedienza a
-
-decisioni dell’autorità.
-
 155
+Cpv. modificato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
 
 Competenze amministrative
 156
@@ -1575,9 +1568,12 @@ di cancelleria, fissandone in via di ordinanza l’ammontare e le modalità di p
 2Il regolamento comunale fissa l’ammontare delle indennità per prestazioni e interventi del
 comune richiesti da privati e che esulano dai normali compiti.
 Onorario e rimborso spese dei membri del municipio
-155
+163
+Art. 117 Il regolamento comunale stabilisce il rimborso delle spese vive, delle spese di
+rappresentanza, e la retribuzione spettante ai membri del municipio, tenendo conto in modo
+adeguato del lavoro richiesto per l’assolvimento del mandato pubblico.
+156
 
-Cpv. modificato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
 Art. modificato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627; precedente modifica: BU
 1999, 273.
 157
@@ -1594,13 +1590,9 @@ Art. abrogato dalla L 20.2.2001; in vigore dal 1.5.2001 - BU 2001, 99.
 162
 Art. modificato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627; precedente modifica: BU
 1999, 273.
-156
-
 163
+Art. modificato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
 
-Art. 117 Il regolamento comunale stabilisce il rimborso delle spese vive, delle spese di
-rappresentanza, e la retribuzione spettante ai membri del municipio, tenendo conto in modo
-adeguato del lavoro richiesto per l’assolvimento del mandato pubblico.
 Capitolo V
 Il sindaco
 Competenze e funzioni del sindaco:
@@ -1653,11 +1645,12 @@ Art. 124 1Chi, in seguito a nomina viene a trovarsi in un caso di incompatibilit
 2Se non opta entro quindici giorni si presume che abbia rinunciato alla nomina.
 3Il termine di quindici giorni decorre dalla crescita in giudicato dell’atto di nomina.
 4Nel caso di elezione è applicabile la legge speciale.
-163
+TITOLO III
+Capitolo I
+I dipendenti del comune
+164
 
-Art. modificato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
 Cpv. modificato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627
-165
 Cpv. abrogato dalla L 28.11.2005; in vigore dal 1.1.2006 - BU 2006, 30.
 166
 Art. modificato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627; precedente modifica: BU
@@ -1670,11 +1663,8 @@ Art. abrogato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 Art. abrogato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 170
 Art. modificato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
-164
+165
 
-TITOLO III
-Capitolo I
-I dipendenti del comune
 In genere
 Art. 125 Il municipio nomina ogni quadriennio il segretario comunale e i dipendenti del comune
 previsti da leggi speciali o dai regolamenti.
@@ -1723,6 +1713,8 @@ Art. 131 1I dipendenti del comune sono tenuti al segreto d’ufficio.
 2Questo obbligo sussiste anche una volta cessato il rapporto di servizio.
 Scioglimento del rapporto d’impiego
 Art. 132 1Ogni dipendente può recedere dal contratto con un preavviso di almeno tre mesi.
+2Il regolamento comunale può prevedere un termine di disdetta più lungo a dipendenza della
+funzione e della durata dell’impiego.
 
 171
 
@@ -1740,9 +1732,6 @@ Art. modificato dalla L 7.10.1998 - BU 1998, 391; in vigore dal 2.6.1999 - FU 19
 Art. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 172
 
-2Il regolamento comunale può prevedere un termine di disdetta più lungo a dipendenza della
-
-funzione e della durata dell’impiego.
 Obbligo di notifica dell’autorità giudiziaria
 178
 Art. 133 Il procuratore pubblico notifica al municipio, al più presto ma al massimo entro tre mesi
@@ -1795,6 +1784,9 @@ cauzioni.
 3In deroga alle disposizioni di questo titolo, i comuni possono adottare le disposizioni della
 183
 LORD.
+Dipendenti delle aziende municipalizzate
+Art. 136 Ai dipendenti delle aziende municipalizzate si applicano le norme della presente legge;
+sono riservate le leggi speciali e i regolamenti comunali particolari.
 178
 
 Art. modificato dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 363.
@@ -1811,9 +1803,6 @@ Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 471.
 Cpv. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273; introdotto dalla L 15.3.1995 BU 1995, 237 e 297.
 179
 
-Dipendenti delle aziende municipalizzate
-Art. 136 Ai dipendenti delle aziende municipalizzate si applicano le norme della presente legge;
-sono riservate le leggi speciali e i regolamenti comunali particolari.
 Capitolo II
 Il segretario comunale
 Competenze:
@@ -1864,7 +1853,12 @@ in possesso del diploma cantonale, che lo abilita all’esercizio della professi
 2Il segretario privo del diploma cantonale deve conseguirlo entro due anni, pena la decadenza
 dalla carica. Il municipio può concedere una proroga di un anno.
 3Il segretario in carica è tenuto a seguire i corsi obbligatori di formazione continua.
+Art. 143
 184
+
+192
+
+...
 
 Cpv. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 Art. modificato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
@@ -1881,13 +1875,9 @@ Art. modificato dalla L 17.2.2014; in vigore dal 1.9.2014 - BU 2014, 191.
 Nota marginale modificata dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
 191
 Art. modificato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
-185
-
-Art. 143
-
 192
-
-...
+Art. abrogato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627
+185
 
 193
 
@@ -1901,9 +1891,12 @@ Contravvenzioni
 Art. 145 1Il municipio punisce con la multa le contravvenzioni ai regolamenti comunali, alle
 ordinanze municipali o alle leggi la cui applicazione gli è affidata.
 2Il massimo della multa è di fr. 10’000.-, riservate le leggi speciali.
+3La polizia può richiedere al contravventore residente all’estero una anticipata garanzia necessaria
+195
+a coprire le spese procedurali e la multa, oppure a designare un recapito legale in Svizzera.
 Rapporti. Segnalazioni
 Art. 146 1I municipali e i dipendenti che vengono a conoscenza di una trasgressione ne fanno
-195
+196
 rapporto al municipio.
 2Le segnalazioni possono essere fatte anche da terzi.
 Procedura:
@@ -1912,7 +1905,7 @@ Art. 147 1Il rapporto di contravvenzione deve indicare i fatti, il luogo, la dat
 infrazioni sono avvenute e le norme di legge o di regolamento violate.
 2Il municipio lo intima al denunciato assegnandogli un termine perentorio di quindici giorni per le
 osservazioni scritte.
-3È applicabile, per il resto, la legge sulla procedura amministrativa del 24 settembre 2013. 196
+3È applicabile, per il resto, la legge sulla procedura amministrativa del 24 settembre 2013. 197
 b) decisione
 Art. 148 1Accertata la violazione il municipio infligge la multa; nella decisione devono essere
 richiamati:
@@ -1921,12 +1914,12 @@ b) i motivi della multa;
 c) l’indicazione delle norme di legge o di regolamento violate e di quella che reprime la
 trasgressione;
 d) l’indicazione dei mezzi e dei termini di ricorso.
-2La decisione di multa è impugnabile dinnanzi al Consiglio di Stato. 197
-3Contro la decisione del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo. 198
+2La decisione di multa è impugnabile dinnanzi al Consiglio di Stato.198
+3Contro la decisione del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo. 199
 4La decisione di abbandono del procedimento contravvenzionale dev’essere notificata al
 denunciato.
 Prescrizione
-199
+200
 Art. 149 Per la prescrizione è applicabile la legge del 20 aprile 2010 di procedura per le
 contravvenzioni.
 Pagamento e commutazione
@@ -1935,33 +1928,33 @@ Art. 150 1Le multe devono essere pagate entro un mese da quando sono definitive.
 pagamento a rate nel termine massimo di sei mesi.
 3Se la multa non è pagata tempestivamente, il municipio procede in via esecutiva.
 
-192
+193
 
-Art. abrogato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627
 Nota marginale modificata dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
-194
 Art. modificato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
 195
-Cpv. modificato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
+Cpv. introdotto dalla L 22.2.2016; in vigore dal 15.4.2016 - BU 2016, 201.
 196
-Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 480.
-197
 Cpv. modificato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
+197
+Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 480.
 198
-Cpv. modificato dal DL 16.12.1991; in vigore dal 1.3.1992 - BU 1992, 63.
+Cpv. modificato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
 199
+Cpv. modificato dal DL 16.12.1991; in vigore dal 1.3.1992 - BU 1992, 63.
+200
 Art. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 260; precedente modifica: BU
 2006, 561.
-193
+194
 
 4Non essendo possibile l’incasso, il giudice dell’applicazione della pena, su istanza del municipio e
 
 previa diffida di 10 giorni, commuta la multa in pena detentiva sostitutiva fino a un massimo di tre
-200 201
+201 202
 mesi con comunicazione all’autorità di esecuzione.
 5Contro la decisione di commutazione della multa il condannato e il municipio possono interporre
 reclamo alla Corte di appello e di revisione penale giusta il Codice di procedura penale del 5
-202 203
+203 204
 ottobre 2007.
 TITOLO V
 Funzionamento amministrativo del comune
@@ -1992,32 +1985,32 @@ d’utilizzazione di più anni.
 2Esso deve indicare l’investimento lordo e netto.
 3Il legislativo vota il credito necessario per la realizzazione dell’investimento e ad opera conclusa,
 nella risoluzione finale di approvazione dei conti consuntivi, ne dà scarico al municipio a
-204
+205
 maggioranza semplice.
 Piano finanziario
-205
+206
 Art. 156 1Il comune può dotarsi di un piano finanziario, allestito dal municipio, che contenga le
 indicazioni:
 a) sulle spese e ricavi della gestione corrente;
 b) sugli investimenti;
-200
+201
 
 Cpv. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 318; precedenti modifiche: BU
 2007, 17; BU 2010, 251.
-201
-Norma transitoria: BU 2007, 21 (27 novembre 2006).
-- Per le multe passate in giudicato prima del 1° gennaio 2007, la commutazione è di competenza
-dell’autorità designata dal diritto anteriore (Tribunale cantonale amministrativo).
 202
 Norma transitoria: BU 2007, 21 (27 novembre 2006).
 - Per le multe passate in giudicato prima del 1° gennaio 2007, la commutazione è di competenza
 dell’autorità designata dal diritto anteriore (Tribunale cantonale amministrativo).
 203
+Norma transitoria: BU 2007, 21 (27 novembre 2006).
+- Per le multe passate in giudicato prima del 1° gennaio 2007, la commutazione è di competenza
+dell’autorità designata dal diritto anteriore (Tribunale cantonale amministrativo).
+204
 Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 251; precedenti modifiche: BU
 1994, 285; BU 2007, 17; BU 2008, 204.
-204
-Cpv. introdotto dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
 205
+Cpv. introdotto dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
+206
 Art. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
 c) sul fabbisogno finanziario e il possibile finanziamento;
@@ -2025,17 +2018,17 @@ d) sull’evoluzione del patrimonio, dei debiti e del capitale proprio.
 2Per il comune con oltre 500 abitanti il piano finanziario è obbligatorio.
 3Il piano finanziario deve essere sottoposto per discussioni all’assemblea o al consiglio comunale.
 4Il piano finanziario va aggiornato quando vi sono modifiche di rilievo, in ogni caso dopo due anni,
-206
+207
 con comunicazione al Consiglio comunale.
 Contenuto del preventivo
-207
+208
 Art. 157 1Il preventivo deve contenere le previsioni sui ricavi, sulle spese di gestione corrente
 con esplicita indicazione del fabbisogno. Deve inoltre dare indicazioni sul gettito dell’imposta
 comunale, determinando il presumibile risultato d’esercizio.
 2Esso deve inoltre dare indicazioni sulla situazione delle entrate e delle uscite del conto
 investimenti per opere già votate o da votare.
 Assenza di preventivo approvato
-208
+209
 1In assenza di un preventivo approvato dal legislativo, il municipio può effettuare
 Art. 157a
 spese e incassare ricavi solo se questi hanno base legale in altri atti, segnatamente in leggi,
@@ -2044,11 +2037,10 @@ convenzioni o statuti; sono riservati i casi d’urgenza.
 Consiglio di Stato sospende il versamento di aiuti, sussidi e contributi cantonali al Comune fino
 all’approvazione del preventivo.
 Ammortamento. Interesse del debito
-209
+210
 Art. 158 1Ogni anno deve essere previsto l’ammortamento della sostanza ammortizzabile con
 tassi differenziati a seconda del genere d’investimento.
-2In ogni caso il totale degli ammortamenti non può risultare inferiore al 10% della sostanza
-ammortizzabile allibrata a bilancio.
+2In ogni caso il totale degli ammortamenti non può risultare inferiore all’8%. 211
 3Le infrastrutture per il servizio di approvvigionamento dell’acqua potabile e per la depurazione
 delle acque quali le canalizzazioni e gli impianti di depurazione non fanno parte della sostanza
 ammortizzabile e sono ammortizzate in base alla durata di utilizzo del bene, applicando i tassi
@@ -2056,8 +2048,7 @@ d’ammortamento sul valore iniziale stabiliti dal regolamento.
 4I terreni patrimoniali non edificati e le partecipazioni amministrative non fanno parte della
 sostanza ammortizzabile e sono ammortizzati sulla base della perdita effettiva subita dal bene
 durante l’esercizio.
-5L’eccedenza passiva deve essere ammortizzata di regola entro quattro anni. Il Dipartimento può
-concedere un lasso di tempo superiore se sussistono fondati motivi.
+5L’eccedenza passiva deve essere ammortizzata entro quattro anni. 212
 6Le spese per ammortamento, unitamente a quelle degli interessi del debito comunale, deve
 essere iscritta nel preventivo del conto gestione corrente.
 Contenuto della sostanza ammortizzabile
@@ -2075,23 +2066,27 @@ patrimoniali allibrati a bilancio.
 2L’autofinanziamento è la somma algebrica degli ammortamenti sui beni amministrativi e
 dell’avanzo o del disavanzo del conto di gestione corrente.
 
-206
+207
 
 Cpv. introdotto dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
 Art. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
-208
-Art. introdotto dalla L 17.2.2014; in vigore dal 1.9.2014 - BU 2014, 191.
 209
+Art. introdotto dalla L 17.2.2014; in vigore dal 1.9.2014 - BU 2014, 191.
+210
 Art. modificato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
-207
+211
+Cpv. modificato dalla L 23.11.2015; in vigore dal 1.1.2017 - BU 2016, 39.
+212
+Cpv. modificato dalla L 20.9.2016; in vigore dal 1.1.2017 - BU 2016, 443.
+208
 
 3Il municipio provvede a contrarre i prestiti necessari a sopperire al fabbisogno di liquidità non
 
 coperto dall’autofinanziamento. Sono riservate le competenze delegate secondo la presente legge
-210
+213
 e il regolamento comunale.
 Moltiplicatore
-211
+214
 Art. 162 1Il moltiplicatore d’imposta è la percentuale di prelievo per l’imposta comunale,
 applicata al gettito di imposta cantonale base del comune; la percentuale va arrotondata all’unità
 intera.
@@ -2110,14 +2105,15 @@ esprime il suo preavviso tramite un breve rapporto.
 riservato l’art. 162a cpv. 2.
 Criteri di fissazione del moltiplicatore e intervento
 del Consiglio di Stato
-212
+215
 1Nella fissazione del moltiplicatore, l’Assemblea comunale o il Consiglio comunale
 Art. 162a
-tengono conto del principio dell’equilibrio finanziario secondo l’art. 151 cpv. 1, in particolare delle
-regole per il capitale proprio degli art. 169 cpv. 2 e 158 cpv. 5.
-2In casi eccezionali, il Consiglio di Stato può modificare d’ufficio il moltiplicatore se il medesimo è
-di grave pregiudizio per gli interessi finanziari del comune, in particolare quando non sono più
-rispettate le condizioni dell’art. 158 cpv. 5.
+tengono conto del principio dell’equilibrio finanziario secondo l’art. 151 cpv. 1 e dell’ammontare del
+capitale proprio.
+2In presenza di un’eccedenza passiva il comune aumenta il moltiplicatore secondo quanto stabilito
+dal regolamento sulla gestione finanziaria e contabilità dei comuni del 30 giugno 1987.
+3Il Consiglio di Stato modifica d’ufficio il moltiplicatore se il comune non dà seguito a quanto
+stabilito al cpv. 2.
 Deliberazioni sul preventivo
 Art. 163 1L’assemblea o il consiglio comunale esamina il preventivo voce per voce.
 2La decisione formale avviene sui singoli emendamenti e sul complesso.
@@ -2125,7 +2121,7 @@ Impiego di crediti
 Art. 164 I crediti possono essere impiegati dal municipio solo per l’oggetto per il quale furono
 accordati.
 Credito quadro
-213
+216
 1I comuni possono utilizzare il credito quadro per la realizzazione di un programma
 Art. 164a
 di investimenti articolato in più interventi.
@@ -2135,25 +2131,26 @@ b) l’ammontare massimo del credito quadro;
 c) l’organo competente per la suddivisione in singoli crediti d’impegno;
 d) il termine entro il quale decade se non utilizzato.
 Messaggi relativi a investimenti
-214
+217
 Art. 164b
 I messaggi con proposte di investimento rilevanti per rapporto all’importanza del
 bilancio del comune contengono indicazioni sulle conseguenze finanziarie.
-Gestione corrente. Spese non preventivate. Sorpassi
-210
+213
 
 Cpv. modificato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627; precedente modifica: BU
 1999, 273.
-211
+214
 Art. modificato dalla L 14.2.2012; in vigore dal 20.4.2012 - BU 2012, 157; precedente modifica: BU
 1999, 273.
-212
-Art. introdotto dalla L 14.2.2012; in vigore dal 20.4.2012 - BU 2012, 157.
-213
+215
+Art. modificato dalla L 20.9.2016; in vigore dal 1.1.2017 - BU 2016, 443; precedente modifica: BU
+2012, 157.
+216
 Art. introdotto dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
-214
+217
 Art. introdotto dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
 
+Gestione corrente. Spese non preventivate. Sorpassi
 Art. 165 1Il municipio non può fare spese che non siano iscritte nel preventivo, né superare
 quelle iscritte, senza il consenso dell’assemblea o del consiglio comunale, riservato l’art. 115.
 2I sorpassi devono essere evidenziati e giustificati in sede di consuntivo.
@@ -2168,12 +2165,12 @@ Art. 167 1Il consuntivo contiene:
 a) il conto amministrativo;
 b) il bilancio patrimoniale.
 2Nel bilancio patrimoniale figurano tutte le attività e passività del comune, compresi i crediti verso i
-215
+218
 debitori e i debiti verso i creditori.
-216
+219
 
 Credito suppletorio
-217
+220
 Art. 168 1Il credito suppletorio è il complemento di un credito d’investimento.
 2Il credito suppletorio deve essere chiesto se il sorpasso accertato sarà di almeno il 10% del
 credito originario e superiore a fr. 20’000.--. Tali sorpassi devono essere approvati con apposito
@@ -2183,8 +2180,7 @@ chiedere la ratifica ad opera terminata.
 Avanzo d’esercizio
 Art. 169 1L’avanzo d’esercizio deve essere destinato a diminuzione del disavanzo riportato o ad
 aumento del capitale proprio.
-2L’ammontare del capitale proprio non può superare il gettito d’imposta cantonale base salvo
-autorizzazione del Consiglio di Stato.
+2…221
 Pagamenti e riscossioni
 Art. 170 1Il comune deve tenere un conto corrente mediante il quale effettuare i pagamenti e le
 riscossioni.
@@ -2194,10 +2190,10 @@ comune.
 Norme per i libri contabili e i conti
 Art. 171 1I comuni devono tenere la contabilità a partita doppia.
 2Il Dipartimento emana disposizioni per uniformare il piano dei conti, i criteri di valutazione
-218
+222
 contabile e i tassi di ammortamento differenziati.
 Controllo finanziario
-219
+223
 1La commissione della gestione controlla la gestione finanziaria e la tenuta dei
 Art. 171a
 conti; essa esperisce verifiche secondo le modalità previste dal regolamento sulla gestione
@@ -2205,26 +2201,31 @@ finanziaria e contabilità dei Comuni e da direttive dell’autorità superiore.
 2Per il controllo dell’esattezza formale e materiale dei conti consuntivi il comune affida un mandato
 ad un organo di controllo esterno, che redige un rapporto all’indirizzo del municipio. Il Dipartimento
 emana direttive circa i contenuti minimi del rapporto.
-3Nell’esercizio delle sue competenze, la commissione della gestione prende visione del rapporto
-dell’organo di controllo esterno e ha diritto di chiedere informazioni e verifiche supplementari.
-4Il Dipartimento fissa i requisiti per chi esercita funzioni di organo di controllo esterno.
-215
+
+218
 
 Cpv. modificato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
 Nota marginale modificata dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
-217
+220
 Art. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
-218
+221
+Cpv. abrogato dalla L 20.9.2016; in vigore dal 1.1.2017 - BU 2016, 443.
+222
 Cpv. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
-219
+223
 Art. modificato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627; precedente modifica: BU
 1999, 273.
-216
+219
+
+3Nell’esercizio delle sue competenze, la commissione della gestione prende visione del rapporto
+
+dell’organo di controllo esterno e ha diritto di chiedere informazioni e verifiche supplementari.
+4Il Dipartimento fissa i requisiti per chi esercita funzioni di organo di controllo esterno.
 
 Sistema di gestione della qualità.
-220
+224
 Organo di controllo interno
-221
+225
 1Il municipio può dotare l’amministrazione di un sistema di gestione della qualità,
 Art. 171b
 comprensivo di un sistema di controllo interno fondato sull’analisi dei rischi.
@@ -2233,7 +2234,7 @@ di Stato ne stabilisce le modalità e le competenze.
 3Riservate le competenze di legge, il regolamento comunale può inoltre prevedere un organo di
 controllo amministrativo interno, disciplinandone le modalità operative.
 Previsione di spesa globale
-222
+226
 Art. 171c
 I Comuni possono derogare dalle norme contabili degli art. da 151 a 171,
 allestendo il preventivo per i loro servizi con una previsione di spesa globale. Il consuntivo deve
@@ -2242,7 +2243,7 @@ emana le direttive in materia.
 Capitolo II
 L’esame della gestione
 Attribuzioni
-223
+227
 Art. 172 1L’esame della gestione è affidata alla commissione della gestione. È riservato l’art.
 171a cpv. 2.
 2A tale scopo le è conferita facoltà di esame degli atti dell’amministrazione comunale. I commissari
@@ -2256,7 +2257,7 @@ pronunciarsi sugli aspetti finanziari.
 c) sul consuntivo.
 4La carica di membro o di supplente della commissione della gestione è obbligatoria.
 Incompatibilità
-224
+228
 Art. 173 1Non possono far parte della commissione:
 a) i membri del municipio ed i supplenti;
 b) i congiunti nei gradi seguenti: coniuge, partner registrato, convivente di fatto, genitori e figli,
@@ -2270,26 +2271,25 @@ Collisione
 Art. 174 1Chi ha rivestito la carica di municipale o di supplente può far parte della commissione
 della gestione.
 2Egli non può tuttavia partecipare alla discussione e al voto sulla gestione che lo concerne.
-Rapporto
-Art. 175 1La commissione della gestione allestisce il rapporto scritto secondo l’art. 71.
-2Qualora la commissione non fosse in grado di presentare un rapporto di merito sui conti, riferisce
-i motivi all’assemblea o al consiglio comunale.
-220
+224
 
 Nota marginale modificata dalla L 17.2.2014; in vigore dal 1.9.2014 - BU 2014, 191.
 Art. modificato dalla L 17.2.2014; in vigore dal 1.9.2014 - BU 2014, 191; precedente modifica: BU
 2008, 627.
-222
+226
 Art. introdotto dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
-223
+227
 Art. modificato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
-224
+228
 Art. modificato dalla L 7.5.2008; in vigore dal 1.1.2012 - BU 2008, 627; precedente modifica: BU
 2007, 575.
-221
+225
 
+Rapporto
+Art. 175 1La commissione della gestione allestisce il rapporto scritto secondo l’art. 71.
+2Qualora la commissione non fosse in grado di presentare un rapporto di merito sui conti, riferisce
+i motivi all’assemblea o al consiglio comunale.
 3L’assemblea o il consiglio comunale stabilisce un nuovo termine non superiore a un mese. Di ciò
-
 il municipio dà sollecita comunicazione al Dipartimento.
 TITOLO VI
 I beni comunali
@@ -2304,7 +2304,7 @@ diritto pubblico.
 3Sono autorizzate le alienazioni di scorpori di terreno, le rettifiche di confine e le permute che non
 hanno utilità prevedibile.
 Beni patrimoniali
-225
+229
 Art. 178 1I beni patrimoniali sono beni comunali privi di uno scopo pubblico diretto.
 2I beni patrimoniali possono essere alienati, purché non siano pregiudicati gli interessi collettivi.
 Amministrazione
@@ -2334,26 +2334,28 @@ associazioni locali di interesse pubblico.
 2Il Consiglio di Stato può accordarne l’autorizzazione anche a favore di privati quando l’interesse
 del comune fosse evidente.
 Divieto di speculazione
-Art. 184 I beni comunali non possono essere impiegati in speculazione.
-Divieto di ripartizione
-Art. 185 È vietata qualsiasi ripartizione di rendite, di proventi e di beni comunali.
-
-225
+229
 
 Art. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
 
+Art. 184
+
+I beni comunali non possono essere impiegati in speculazione.
+
+Divieto di ripartizione
+Art. 185 È vietata qualsiasi ripartizione di rendite, di proventi e di beni comunali.
 TITOLO VII
 Regolamenti, ordinanze, convenzioni
-226
+230
 
 Regolamenti; procedura
 Art. 186 1Il comune disciplina mediante regolamenti le materie che rientrano nelle sue
 competenze.
 2L’approvazione dei regolamenti deve avvenire mediante voto sul complesso; il voto avviene sui
-227
+231
 singoli articoli se vi sono proposte di modifica rispetto alla proposta municipale.
 Esposizione
-228
+232
 Art. 187 I regolamenti comunali devono essere esposti al pubblico previo avviso agli albi
 comunali:
 a) in tutti i comuni per il periodo di trenta giorni durante il quale è ammesso il ricorso al Consiglio
@@ -2364,6 +2366,9 @@ Approvazione
 Art. 188 1Trascorsi i termini di esposizione di cui all’art. 187, i regolamenti sono sottoposti al
 Consiglio di Stato per l’approvazione.
 2Analoga procedura deve essere ossequiata per ogni loro variazione.
+3Il Consiglio di Stato applica una tassa di giudizio che varia da fr. 100.– a fr. 2’000.– in sede di
+233
+decisione sulla ratifica.
 Facoltà del Consiglio di Stato
 Art. 189 1Il Consiglio di Stato nella procedura di approvazione dei regolamenti comunali,
 valendosi dei poteri di vigilanza conferitigli dall’art. 194 della legge, può:
@@ -2378,7 +2383,7 @@ limitatamente alle disposizioni di natura essenziale, quando un comune, trascors
 stabilito e previa formale diffida con l’assegnazione di un nuovo termine, non vi avesse
 provveduto.
 3I regolamenti sono approvati dal Consiglio di Stato con la riserva dei diritti di terzi. Il dispositivo
-229
+234
 della risoluzione di approvazione va pubblicato all’albo comunale.
 Applicabilità
 Art. 190 1Con l’approvazione del Consiglio di Stato i regolamenti diventano esecutivi.
@@ -2387,30 +2392,31 @@ Copia ai cittadini
 Art. 191 1Un esemplare dei regolamenti comunali sarà consegnato dal municipio ai cittadini che
 ne faranno richiesta.
 2I comuni possono estenderne la distribuzione ad altri destinatari.
-Ordinanze
+
 230
+
+Nota marginale modificata dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
+Cpv. introdotto dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
+232
+Art. modificato dalla L 17.2.2014; in vigore dal 1.9.2014 - BU 2014, 191; precedente modifica: BU
+2013, 471.
+233
+Cpv. introdotto dalla L 20.9.2016; in vigore dal 1.1.2017 - BU 2016, 443.
+234
+Cpv. modificato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
+231
+
+Ordinanze
+235
 Art. 192 1Il municipio può emanare ordinanze per disciplinare materie di competenza propria o
 delegata da leggi o da regolamenti.
 2Le ordinanze sono esposte all’albo comunale per un periodo di quindici giorni durante il quale è
 ammesso il ricorso al Consiglio di Stato contro le disposizioni in esse contenute.
 Esecuzione dei compiti pubblici
-226
-
-Nota marginale modificata dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
-Cpv. introdotto dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
-228
-Art. modificato dalla L 17.2.2014; in vigore dal 1.9.2014 - BU 2014, 191; precedente modifica: BU
-2013, 471.
-229
-Cpv. modificato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
-230
-Art. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
-227
-
 a) principio.
-231
+236
 Istruzioni e revoca rappresentanti
-232 1
+237 1
 Art. 193
 Riservate competenze particolari non delegabili, il comune può ricorrere a soggetti
 esterni per lo svolgimento di compiti di natura pubblica; nelle forme di legge, esso può costituire
@@ -2422,11 +2428,11 @@ tutti i soggetti esterni previsti al cpv. 1. Il regolamento definisce i campi in
 devono essere date senza restrizioni.
 4Il Municipio, l’Assemblea e il Consiglio comunale possono dare istruzioni vincolanti sull’attività. In
 caso di mancato rispetto di dette istruzioni, l’organo di nomina può revocare il mandato conferito ai
-233
+238
 rappresentanti diretti in soggetti esterni.
 5Sono riservati le disposizioni di leggi speciali e il diritto federale.
 b) convenzioni
-234
+239
 1Il comune può sottoscrivere convenzioni di diritto pubblico con enti pubblici o
 Art. 193a
 privati per l’esecuzione dei suoi compiti.
@@ -2435,7 +2441,7 @@ termine di rinnovo e di disdetta.
 3La stessa dev’essere adottata dall’assemblea o dal consiglio comunale secondo le modalità
 previste per il regolamento comunale, salvo i casi di esclusiva competenza municipale.
 c) mandati di prestazione
-235
+240
 1Il comune può affidare mandati di prestazione a enti pubblici o privati per
 Art. 193b
 l’esecuzione di suoi compiti. Il mandato deve prevedere:
@@ -2450,7 +2456,7 @@ art. 208 e seguenti.
 previste per il regolamento comunale.
 d) ente autonomo di diritto comunale.
 Principio
-236
+241
 1Il comune può costituire enti di diritto pubblico con propria personalità giuridica,
 Art. 193c
 anche con la collaborazione di altri enti pubblici e di privati.
@@ -2458,8 +2464,26 @@ anche con la collaborazione di altri enti pubblici e di privati.
 per il regolamento comunale.
 3Il comune può attribuire il compito all’ente mediante mandato di prestazione. È applicabile l’art.
 193b.
-Statuti e organizzazione
+
+235
+
+Art. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+Nota marginale modificata dalla L 20.4.2009; in vigore dal 1.7.2009 - BU 2009, 274; precedente
+modifica: BU 2008, 627.
 237
+Art. modificato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
+238
+Cpv. modificato dalla L 20.4.2009; in vigore dal 1.7.2009 - BU 2009, 274.
+239
+Art. introdotto dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
+240
+Art. introdotto dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
+241
+Art. introdotto dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
+236
+
+Statuti e organizzazione
+242
 1Lo statuto dell’ente deve in particolare contenere:
 Art. 193d
 scopi e compiti;
@@ -2467,23 +2491,6 @@ organi dell’ente, competenze e funzionamento;
 meccanismi di controllo degli organi comunali;
 in che misura l’ente soggiace ai principi di gestione finanziaria comunale;
 finanziamento, copertura del disavanzo, ripartizione degli utili;
-231
-
-Nota marginale modificata dalla L 20.4.2009; in vigore dal 1.7.2009 - BU 2009, 274; precedente
-modifica: BU 2008, 627.
-232
-Art. modificato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
-233
-Cpv. modificato dalla L 20.4.2009; in vigore dal 1.7.2009 - BU 2009, 274.
-234
-Art. introdotto dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
-235
-Art. introdotto dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
-236
-Art. introdotto dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
-237
-Art. introdotto dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
-
 eventuali mandati di prestazione;
 modalità di scioglimento.
 Lo statuto deve essere approvato dal Consiglio di Stato.
@@ -2491,7 +2498,7 @@ Lo statuto deve essere approvato dal Consiglio di Stato.
 organi dell’ente sono vincolati agli articoli 32 e 100, quelli dell’Esecutivo pure all’art. 101, della
 presente legge. Sono inoltre applicabili gli art. 208 e seguenti.
 Scioglimento
-238
+243
 Art. 193e
 L’ente può essere sciolto in ogni tempo, se non vi si oppongono interessi pubblici
 preponderanti, secondo le modalità previste dallo statuto, con decisione del Legislativo comunale
@@ -2500,13 +2507,13 @@ TITOLO VIII
 Capitolo I
 Della vigilanza sui comuni
 Vigilanza
-239
+244
 Art. 194 I comuni, nel rispetto della loro autonomia, sono sottoposti alla vigilanza del Consiglio
 di Stato, che designa il Dipartimento competente.
 Diritto di ispezione; vigilanza in ambito
-240
+245
 di leggi speciali
-241 1
+246 1
 Art. 195
 Nell’esercizio dei compiti di vigilanza è conferita al Consiglio di Stato facoltà di esame
 dei registri, dei libri contabili e degli archivi dei Comuni come pure sull’uso e sulla gestione dei beni
@@ -2515,10 +2522,10 @@ comunali.
 dei Comuni.
 3Dalla vigilanza sui comuni ai sensi del presente capitolo è escluso il campo di applicazione di
 leggi speciali, di competenza del Dipartimento cui spetta la relativa applicazione.
-242
+247
 
 Procedura di vigilanza
-243
+248
 Art. 196 1L’autorità, d’ufficio o su istanza, entra in materia quando a carico degli organi comunali
 e dei loro membri ravvisa indizi di cattiva amministrazione a detrimento di importanti interessi
 collettivi, rispettivamente ravvisa una violazione degli obblighi derivanti dalla carica.
@@ -2526,59 +2533,55 @@ collettivi, rispettivamente ravvisa una violazione degli obblighi derivanti dall
 sospetto di cattiva amministrazione.
 Istanza d’intervento:
 a) generalità
-244
+249
 1L’istanza di intervento è un rimedio di diritto sussidiario, riservata ai casi in cui
 Art. 196a
 non sia possibile promuovere una normale procedura ricorsuale. Se è pendente una procedura
 penale, il Consiglio di Stato sospende la procedura di vigilanza.
-2L’introduzione dell’istanza non dà diritto all’entrata in materia. L’istante non ha ruolo di parte.
-3Istanze generiche o contenenti segnalazioni che da accertamenti preliminari non lasciano
-intravedere i presupposti per un’entrata in materia sono evase con breve motivazione.
-b) forma
-245
-Art. 196b
-238
-
-1L’istanza deve essere presentata in forma scritta all’autorità di vigilanza.
+242
 
 Art. introdotto dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
+Art. introdotto dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
+244
 Art. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
-240
+245
 Nota marginale modificata dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627; precedente
 modifica: BU 1999, 273.
-241
+246
 Art. modificato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627; precedente modifica: BU
 1999, 273.
-242
+247
 Nota marginale modificata dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+248
+Art. modificato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627; precedente modifica: BU
+1999, 273.
+249
+Art. modificato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627; precedente modifica: BU
+1999, 273.
 243
-Art. modificato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627; precedente modifica: BU
-1999, 273.
-244
-Art. modificato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627; precedente modifica: BU
-1999, 273.
-245
-Art. modificato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627; precedente modifica: BU
-1999, 273.
-239
 
+2L’introduzione dell’istanza non dà diritto all’entrata in materia. L’istante non ha ruolo di parte.
+3Istanze generiche o contenenti segnalazioni che da accertamenti preliminari non lasciano
+
+intravedere i presupposti per un’entrata in materia sono evase con breve motivazione.
+b) forma
+250
+1L’istanza deve essere presentata in forma scritta all’autorità di vigilanza.
+Art. 196b
 2Essa deve contenere:
-
-a)
-b)
-
-la menzione della decisione o del comportamento censurati;
-una chiara elencazione dei fatti, una breve motivazione e l’indicazione di eventuali mezzi di
+a) la menzione della decisione o del comportamento censurati;
+b) una chiara elencazione dei fatti, una breve motivazione e l’indicazione di eventuali mezzi di
 prova richiesti;
 c) le conclusioni dell’istante.
 3L’istanza deve essere corredata dall’eventuale decisione censurata e da ogni utile
 documentazione.
 Inchiesta amministrativa; provvedimenti
-246
+251
 dell’autorità di vigilanza
-247
-1L’autorità di vigilanza può adottare provvedimenti particolari o annullare le
+252
+1
 Art. 196c
+L’autorità di vigilanza può adottare provvedimenti particolari o annullare le
 risoluzioni degli organi comunali, allorquando, cumulativamente:
 a) l’agire degli organi locali violi manifestamente norme della Costituzione, di leggi o di
 regolamenti;
@@ -2589,12 +2592,12 @@ comminatoria dell’art. 292 Codice penale svizzero.
 dalla loro crescita in giudicato. È riservata ai terzi l’azione di risarcimento.
 Sanzioni disciplinari:
 a) nell’ambito delle funzioni
-248
+253
 Art. 197 1ll Consiglio di Stato può infliggere ai membri ed ai supplenti del municipio, della
 commissione della gestione, del consiglio comunale e degli uffici presidenziali, in carica, colpevoli
 di inosservanza delle disposizioni legali, degli ordini dell’autorità di vigilanza o di grave negligenza
 nell’esercizio delle loro funzioni i seguenti provvedimenti:
-a) ...
+a) ...;
 b) l’ammonimento;
 c) la multa fino ad un massimo di fr. 20'000.--;
 d) la sospensione dalla carica fino ad un massimo di sei mesi;
@@ -2607,44 +2610,47 @@ all’interessato la possibilità di giustificarsi.
 caso di sospensione o di destituzione la pubblicazione è obbligatoria.
 5I provvedimenti disciplinari si prescrivono nel termine di cinque anni dal compimento dei fatti.
 6Le multe non possono essere messe a carico della cassa comunale.
-7…249
+7…254
 b) sospensione per altri motivi
 Art. 198 1Se un membro del Municipio è perseguito per crimini o delitti contrari alla dignità della
 carica, il Consiglio di Stato può sospenderlo dalle sue funzioni. Esso è sostituito in tal caso da un
-250
+255
 supplente secondo le norme dell’art. 95 cpv. 4.
+
+250
+
+Art. modificato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627; precedente modifica: BU
+1999, 273.
+251
+Nota marginale modificata dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
+252
+Art. modificato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627; precedente modifica: BU
+1999, 273.
+253
+Art. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+254
+Cpv. abrogato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 21.
+255
+Cpv. modificato dalla L 17.12.2014; in vigore dal 1.3.2015 - BU 2015, 51.
+
 2La sospensione può essere decretata dal Consiglio di Stato quando nei confronti di un membro di
+
 un Municipio, ai sensi della legge federale sulla esecuzione e sul fallimento, fossero adottati i
 seguenti provvedimenti:
 a) rilascio di un attestato di carenza beni;
-251
+256
 b) dichiarazione di fallimento.
 3L’interessato dev’essere udito prima del provvedimento.
 Destituzione
-246
-
-Nota marginale modificata dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
-Art. modificato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627; precedente modifica: BU
-1999, 273.
-248
-Art. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
-249
-Cpv. abrogato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 21.
-250
-Cpv. modificato dalla L 17.12.2014; in vigore dal 1.3.2015 - BU 2015, 51.
-251
-Cpv. modificato dalla L 7.12.1993; in vigore dal 21.1.1994 - BU 1994, 3.
-247
-
 Art. 199 1Se un membro del Municipio è condannato alla pena detentiva o alla pena pecuniaria
 per crimini o delitti contrari alla dignità della carica, il Consiglio di Stato lo destituisce dalle sue
 funzioni. In tal caso si provvede alla sua sostituzione secondo la legge sull’esercizio dei diritti
-252
+257
 politici.
 2Il provvedimento dev’essere motivato e preceduto da un’inchiesta nella quale è data
 all’interessato la possibilità di giustificarsi.
 Obbligo di notifica dell’autorità giudiziaria
-253
+258
 Art. 200 L’autorità giudiziaria notifica al Consiglio di Stato la sentenza definitiva di condanna di
 un membro del municipio alla pena detentiva o alla pena pecuniaria per crimini o delitti contrari
 alla dignità della carica; essa notifica inoltre al Consiglio di Stato, al più presto ma al massimo
@@ -2652,7 +2658,7 @@ entro tre mesi dall’apertura dell’istruzione, l’esistenza di un procedimen
 membro del municipio quando l’interessato è perseguito per crimini o delitti contrari alla dignità
 della carica.
 Provvedimenti di eccezione:
-254
+259
 a) gestione speciale
 Art. 201 1Quando un comune si trova nell’impossibilità di costituire i propri organi o in difficoltà
 ad assicurare la normale amministrazione o quando il municipio si sottrae in modo deliberato e
@@ -2660,83 +2666,78 @@ continuo ai doveri del suo ufficio, l’autorità di vigilanza può, previa diff
 mezzo di uno o più delegati affiancarsi o sostituirsi al municipio nell’amministrazione del comune,
 fintanto che perdurano i motivi che hanno giustificato l’intervento.
 2L’assemblea comunale o il consiglio comunale mantengono tuttavia le proprie prerogative.
-255
+260
 
 b) aggregazione
-256
+261
 Art. 202 Perdurando i motivi d’intervento di cui all’art. 201, il Consiglio di Stato può avviare
 d’ufficio il procedimento di aggregazione ai sensi della Legge sulle aggregazioni e separazioni dei
 Comuni.
-257
+262
 
 c) sostegno del Cantone
 Art. 203 1Il Consiglio di Stato può, in caso di provata insolvenza di un comune o quando il
 comune non potesse altrimenti evitare un dissesto imminente, concedergli un mutuo o un
 contributo a fondo perso.
 2Esso può accordare una garanzia presso un Istituto di credito al comune cui è negata l’apertura
-258
+263
 di crediti sul mercato monetario.
 3In questi casi il comune deve essere sottoposto a speciali misure di sorveglianza che saranno
 fissate da apposita risoluzione.
-259
+264
 
 Spese d’istruttoria
 Art. 204 1Il Consiglio di Stato ed i servizi dipartimentali preposti a compiti di vigilanza,
-260
+265
 recuperano le spese d’istruttoria.
-2Le spese accollate al comune sono a carico della cassa comunale.
-3Se l’istanza è infondata l’istante deve essere tenuto a pagare le spese. 261
-262
+256
 
-Ratifica di crediti
-263
-Art. 205 1Le risoluzioni dell’assemblea o del Consiglio comunale concernenti aperture di crediti
-di investimento devono essere ratificate dal Dipartimento.
-252
-
+Cpv. modificato dalla L 7.12.1993; in vigore dal 21.1.1994 - BU 1994, 3.
 Cpv. modificato dalla L 17.12.2014; in vigore dal 1.3.2015 - BU 2015, 51; precedente modifica: BU
 2007, 17.
-253
+258
 Art. modificato dalla L 17.12.2014; in vigore dal 1.3.2015 - BU 2015, 51; precedente modifica: BU
 2012, 363.
-254
-Nota marginale modificata dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
-255
-Nota marginale modificata dalla L 16.12.2003; in vigore dal 13.2.2004 - BU 2004, 59.
-256
-Art. modificato dalla L 16.12.2003; in vigore dal 13.2.2004 - BU 2004, 59.
-257
-Nota marginale modificata dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
-258
-Cpv. modificato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
 259
-Nota marginale modificata dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+Nota marginale modificata dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
 260
-Cpv. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+Nota marginale modificata dalla L 16.12.2003; in vigore dal 13.2.2004 - BU 2004, 59.
 261
-Cpv. introdotto dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
+Art. modificato dalla L 16.12.2003; in vigore dal 13.2.2004 - BU 2004, 59.
 262
 Nota marginale modificata dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
-
-2I crediti di investimento divengono esecutivi con la ratifica.
-3La ratifica può essere negata in caso di violazione di formalità essenziali o di pregiudizio per gli
-
-interessi finanziari del comune.
-Mancata approvazione dei conti e dei
+263
+Cpv. modificato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
 264
+Nota marginale modificata dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+265
+Cpv. modificato dalla L 3.2.1999; in vigore dal 1.1.2000 - BU 1999, 273.
+257
+
+2Le spese accollate al comune sono a carico della cassa comunale.
+3Se l’istanza è infondata l’istante deve essere tenuto a pagare le spese. 266
+
+Art. 205
+
+267
+
+…
+
+Mancata approvazione dei conti e dei
+268
 sorpassi di credito
-265 1
+269 1
 Art. 206
 Se i conti comunali o parte di essi, come pure i sorpassi di credito, non sono
 approvati, il municipio ne fa immediato rapporto al Consiglio di Stato; quest’ultimo statuisce in
 merito, ritenuto che i conti preventivi vengono come regola ritornati agli organi comunali per nuova
-266
+270
 deliberazione del legislativo.
 2Il Consiglio di Stato può coinvolgere in sede di istruttoria la commissione della gestione.
-267
+271
 
 Autorità di ricorso
-268
+272
 Art. 207 1Chi è leso nei suoi legittimi interessi ha diritto di ricorso al Tribunale cantonale
 amministrativo, contro le decisioni emanate dal Consiglio di Stato quale autorità di vigilanza in
 applicazione del presente capitolo.
@@ -2766,29 +2767,33 @@ b) quando la riunione fosse stata tenuta in un locale vietato dalla legge.
 b) delle singole decisioni
 Art. 212 Le singole decisioni degli organi comunali sono annullabili:
 a) se contrarie a norme della Costituzione, di legge o di regolamenti;
-b) quando fossero state ammesse a votare persone non aventi diritto, e quando ciò abbia potuto
-influire sulle deliberazioni;
-c) se la votazione non sia stata eseguita secondo le norme di legge;
-263
-
-Art. modificato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627; precedente modifica: BU
-1999, 273.
-264
-Nota marginale modificata dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
-265
-Art. modificato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627; precedente modifica: BU
-1999, 273.
 266
-Cpv. modificato dalla L 17.2.2014; in vigore dal 1.9.2014 - BU 2014, 191.
-267
-Nota marginale modificata dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 21.
+
+Cpv. introdotto dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
+Art. abrogato dalla L 20.9.2016; in vigore dal 1.1.2017 - BU 2016, 443; precedenti modifiche: BU
+1999, 273; BU 2008, 627.
 268
+Nota marginale modificata dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
+269
+Art. modificato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627; precedente modifica: BU
+1999, 273.
+270
+Cpv. modificato dalla L 17.2.2014; in vigore dal 1.9.2014 - BU 2014, 191.
+271
+Nota marginale modificata dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 21.
+272
 Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 21; precedente modifica: BU
 1999, 273.
+267
 
+b)
+c)
 d)
 e)
 
+quando fossero state ammesse a votare persone non aventi diritto, e quando ciò abbia potuto
+influire sulle deliberazioni;
+se la votazione non sia stata eseguita secondo le norme di legge;
 se conseguenti a pratiche illecite, oppure quando vi fossero stati disordini o intimidazioni tali
 da presumere che i cittadini non abbiano potuto esprimere liberamente il loro voto;
 quando fossero violate formalità essenziali prescritte da leggi o da regolamenti.
@@ -2797,40 +2802,29 @@ Termini e forma
 Art. 213 1Le decisioni degli organi comunali viziate di nullità assoluta possono essere
 impugnate in ogni tempo.
 2Negli altri casi, il ricorso deve essere inoltrato per iscritto, entro trenta giorni dall’intimazione o
-269
+273
 dalla data di pubblicazione della decisione impugnata.
 3È applicabile la legge sulla procedura amministrativa del 24 settembre 2013, riservate le
-270
+274
 disposizioni di altre leggi speciali.
-271
+275
 
 Capitolo III
 Dei ricorsi contro le decisioni delle autorità cantonali
 Autorità di ricorso
-272
+276
 1Contro le decisioni del Dipartimento e delle autorità ad esso subordinate è dato
 Art. 213a
 ricorso al Consiglio di Stato.
 2Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.
 TITOLO IX
 Disposizioni transitorie, abrogative e finali
-Misure per facilitare l’adeguamento
-273
-ai nuovi limiti d’ammortamento
-274 1
 Art. 214
-Per facilitare l’adeguamento al nuovo limite di ammortamento del 10% di cui all’art.
-158 i Comuni possono adottare le seguenti misure:
-a) entro otto anni deve essere raggiunto il limite minimo dell’8% di ammortamento; entro dieci
-275
-anni deve essere raggiunto il limite minimo del 10%.
-b) la sostanza ammortizzabile può essere ridotta in contropartita al capitale proprio;
-c) i beni immobili patrimoniali possono essere rivalutati fino al raggiungimento del valore reale
-commerciale per permettere la registrazione di ammortamenti particolari sulla sostanza
-ammortizzabile;
-d) il Dipartimento può accordare ulteriori deroghe limitate nel tempo.
-2Per i nuovi investimenti i nuovi tassi di ammortamento a seconda del genere di investimento sono
-immediatamente applicati.
+
+277
+
+…
+
 Bilancio patrimoniale. Fondi di riserva
 Art. 215 1Al Dipartimento compete l’emanazione delle direttive e dei criteri di valutazione per
 l’allestimento dei bilanci patrimoniali.
@@ -2840,46 +2834,46 @@ esclusi quelli vincolati per volontà di terzi.
 se entro un certo lasso di tempo, stabilito dal Dipartimento competente, non saranno utilizzati per
 gli scopi prefissati.
 4È riservata la competenza delle autorità di vigilanza sulle fondazioni.
-276
+278
 
 Art. 215a
 ...
-277
+279
 Art. 216-217 ...
-269
-
-Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 471.
-Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 480.
-271
-Capitolo introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 21.
-272
-Art. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 21.
-273
-Nota marginale modificata dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
-274
-Art. modificato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
-275
-Lett. modificata dalla L 20.12.2012; in vigore dal 15.2.2013 - BU 2013, 95; precedente modifica: BU
-2009, 544.
-276
-Art. abrogato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627; precedente modifica: BU 1999,
-273.
-277
-Art. abrogato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
-270
-
 Regolamenti di applicazione
 Art. 218 Il Consiglio di Stato emana i regolamenti d’applicazione della presente legge.
 Art. 219
 
-278
+280
 
 ...
 
 Entrata in vigore
 Art. 220 1Decorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata
 nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato fissa la data d’entrata in vigore 279.
+2Il Consiglio di Stato fissa la data d’entrata in vigore 281.
+273
+
+Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 471.
+Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 480.
+275
+Capitolo introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 21.
+276
+Art. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 21.
+277
+Art. abrogato dalla L 23.11.2015; in vigore dal 1.1.2017 - BU 2016, 39; precedente modifica: BU
+2008, 627.
+278
+Art. abrogato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627; precedente modifica: BU 1999,
+273.
+279
+Art. abrogato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
+280
+Art. abrogato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
+281
+Entrata in vigore: 7 luglio 1987 - BU 1987, 173.
+274
+
 IL CONSIGLIO DI STATO
 visto l’art. 220 della legge che precede,
 decreta:
@@ -2888,9 +2882,3 @@ degli atti esecutivi ed entra in vigore a contare dalla data di pubblicazione su
 degli art. 68 cpv. 2 e 82 lett. b) e c), la cui entrata in vigore viene differita al 24 aprile 1988.
 
 Pubblicata nel BU 1987, 173.
-
-278
-279
-
-Art. abrogato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 627.
-Entrata in vigore: 7 luglio 1987 - BU 1987, 173.
