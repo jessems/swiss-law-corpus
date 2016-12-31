@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "173.100"
 title: "Verordnung über die Organisation des Kantonsgerichts"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/51800/it"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/242135/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9795"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza sull'organizzazione del Tribunale cantonale
 (Ordinanza sul Tribunale cantonale, OOTC)
-del 14 dicembre 2010 (stato 1 gennaio 2011)
+del 14 dicembre 2010 (stato 1 gennaio 2017)
 
 emanata dal Tribunale cantonale il 14 dicembre 2010
 visti l'art. 51a cpv. 3 della Costituzione cantonale1) e l'art. 20 della legge sull'organizzazione giudiziaria2)
@@ -22,18 +22,15 @@ visti l'art. 51a cpv. 3 della Costituzione cantonale1) e l'art. 20 della legge s
 Art. 1
 Compiti, presidenza
 1
-La Corte plenaria è diretta dal presidente. Essa
+La Corte plenaria è diretta dal presidente. Essa: *
 a)
-adempie ai compiti secondo l'articolo 20 LOG 3);
-b)
-in qualità di organo giurisdizionale o di vigilanza decide i casi nei quali è pre vista od ordinata una composizione di cinque giudici (art. 18 cpv. 2,
-art. 67 cpv. 1 LOG4));
-c)
-approva il preventivo e il conto annuale del Tribunale cantonale a destinazione
-del Gran Consiglio e presenta alla Commissione della gestione del Gran Consiglio le proposte di credito suppletivo necessarie secondo l'articolo 23
-LGVF5);
+adempie ai compiti secondo l'articolo 20 LOG3);
+b) * …
+c) * approva il preventivo e il conto annuale del Tribunale cantonale a destinazione del Gran Consiglio e presenta alla Commissione della gestione del Gran
+Consiglio le proposte di credito suppletivo necessarie secondo l'articolo 20
+seg. LGF4) (art. 36 cpv. 3 LGF);
 d)
-licenzia il rapporto annuale relativo all'attività del Tribunale cantonale a destinazione del Gran Consiglio (art. 68 cpv. 2 e 3 LOG6));
+licenzia il rapporto annuale relativo all'attività del Tribunale cantonale a destinazione del Gran Consiglio (art. 68 cpv. 2 e 3 LOG5));
 e)
 presenta al Gran Consiglio proposte per la creazione di impieghi;
 f)
@@ -45,10 +42,8 @@ cantonale e contratti a lungo termine.
 3)
 4)
 5)
-6)
 
 CSC 110.100
-CSC 173.000
 CSC 173.000
 CSC 173.000
 CSC 710.100
@@ -82,6 +77,10 @@ Composizione
 1
 Ogni camera è composta dal relativo presidente, dal supplente e da un ulteriore
 giudice.
+2
+Se è prevista o viene disposta una composizione di cinque giudici
+(art. 18 cpv. 2 e 4 LOG6)), il presidente di camera designa gli altri due giudici che si
+aggiungono agli altri membri della camera. *
 Art. 4
 Evasione degli affari
 1
@@ -100,21 +99,20 @@ Art. 5
 Camera di vigilanza sulla giustizia
 1
 La Camera di vigilanza sulla giustizia è competente per la decisione su:
-a)
-ricorsi di vigilanza contro un tribunale distrettuale, un'autorità di conciliazione, i loro membri, nonché contro il giudice cantonale dei provvedimenti coercitivi (art. 66 LOG);
-b)
-tutti gli affari di vigilanza sulla giustizia che non siano esplicitamente riservati
-alla Corte plenaria (art. 20, art. 67 LOG), nonché su tutti gli affari dell'amministrazione della giustizia in relazione ai tribunali distrettuali secondo l'ordinanza sui tribunali distrettuali1) e alle autorità di conciliazione secondo l'ordinanza sulle autorità di conciliazione2).
+a) * ricorsi di vigilanza contro un tribunale regionale, un'autorità di conciliazione, i
+loro membri, nonché contro il giudice cantonale dei provvedimenti coercitivi
+(art. 66 LOG);
 
-1)
-2)
+6)
 
 2
 
-CSC 173.500
-CSC 173.600
+CSC 173.000
 
 173.100
+b) * tutti gli affari di vigilanza sulla giustizia che non siano esplicitamente riservati
+alla Corte plenaria (art. 20, art. 67 LOG), nonché su tutti gli affari dell'amministrazione della giustizia in relazione ai tribunali regionali secondo l'ordinanza sui tribunali regionali7) e alle autorità di conciliazione secondo l'ordinanza
+sulle autorità di conciliazione8).
 Art. 6
 I. Camera civile
 1
@@ -129,7 +127,7 @@ protezione dei dati, la legge federale sul diritto fondiario rurale, la legge fe
 Art. 7
 II. Camera civile
 1
-La II. Camera civile tratta casi civili nei quali il Tribunale cantonale è l'unica istan za cantonale, nonché appelli, reclami, ricorsi e revisioni in materia civile provenienti
+La II. Camera civile tratta casi civili nei quali il Tribunale cantonale è l'unica istanza cantonale, nonché appelli, reclami, ricorsi e revisioni in materia civile provenienti
 dai seguenti ambiti giuridici:
 a)
 diritto delle obbligazioni (parte generale incluse le obbligazioni derivanti da
@@ -146,9 +144,21 @@ Camera delle esecuzioni e dei fallimenti
 1
 La Camera delle esecuzioni e dei fallimenti svolge da un lato i compiti spettanti al
 Tribunale cantonale quale autorità di vigilanza sull'esecuzione e sul fallimento
-(art. 11 segg. OE della LEF1)).
+(art. 14 segg. LAdLEF9)). *
 2
 Essa giudica inoltre le impugnazioni risultanti dal diritto sulle esecuzioni e sui fallimenti nella procedura sommaria (art. 251 CPC).
+
+7)
+8)
+9)
+
+CSC 173.500
+CSC 173.600
+CSC 220.000
+
+3
+
+173.100
 Art. 9
 I. Camera penale
 1
@@ -156,14 +166,6 @@ La I. Camera penale giudica gli appelli in materia penale secondo le disposizion
 del Codice di procedura penale.
 2
 Essa esercita inoltre la funzione di istanza d'appello in cause penali minorili.
-
-1)
-
-CSC 220.100
-
-3
-
-173.100
 Art. 10
 II. Camera penale
 1
@@ -178,18 +180,18 @@ Disposizioni comuni
 Nell'ambito dell'istruzione il presidente di camera emana le necessarie decisioni determinanti il corso della procedura incluse misure cautelari e decisioni sull'assistenza
 giudiziaria gratuita.
 2
-Il relativo presidente di camera o giudice dell'istruzione è competente per l'emanazione delle decisioni che concludono la procedura conformemente all'articolo 9 capoverso 2 e all'articolo 18 capoverso 3 LOG1).
+Il relativo presidente di camera o giudice dell'istruzione è competente per l'emanazione delle decisioni che concludono la procedura conformemente all'articolo 9 capoverso 2 e all'articolo 18 capoverso 3 LOG10).
 Art. 12
 2. Delimitazione delle competenze
 1
 Per l'attribuzione di un affare a una camera è determinante la questione giuridica
 principale su cui si basa la decisione.
 2
-Quando si tratta principalmente di controversie processuali, dei costi, della concessione dell'assistenza giudiziaria gratuita o dell'esecuzione di una sentenza, la compe tenza viene determinata in base alla questione giuridico-materiale principale su cui si
+Quando si tratta principalmente di controversie processuali, dei costi, della concessione dell'assistenza giudiziaria gratuita o dell'esecuzione di una sentenza, la competenza viene determinata in base alla questione giuridico-materiale principale su cui si
 basa la decisione.
 3
 Nel singolo caso è possibile divergere dalla ripartizione prescritta degli affari, ad
-esempio per motivi di connessione tra due affari. In questi casi i presidenti delle camere interessate si mettono d'accordo. In caso di divergenze d'opinione decide il pre sidente del Tribunale cantonale.
+esempio per motivi di connessione tra due affari. In questi casi i presidenti delle camere interessate si mettono d'accordo. In caso di divergenze d'opinione decide il presidente del Tribunale cantonale.
 
 3. Presidente del Tribunale cantonale
 Art. 13
@@ -200,33 +202,32 @@ competono in particolare i seguenti compiti:
 a)
 evasione di tutti gli affari amministrativi e di diritto del personale in collaborazione con la cancelleria del Tribunale, fatte salve le competenze della Corte
 plenaria;
-b)
-preparazione degli affari riservati alla Corte plenaria secondo l'articolo 20
-LOG2);
-c)
-allestimento del preventivo, del conto annuale e del rendiconto a destinazione
-della Corte plenaria e del Gran Consiglio;
-1)
-2)
+10)
 
 4
 
 CSC 173.000
-CSC 173.000
 
 173.100
+b)
+c)
 d)
 e)
-f)
+f) *
 g)
 h)
 i)
 
+preparazione degli affari riservati alla Corte plenaria secondo l'articolo 20
+LOG11);
+allestimento del preventivo, del conto annuale e del rendiconto a destinazione
+della Corte plenaria e del Gran Consiglio;
 attuazione di spese nei limiti del preventivo approvato e del diritto cantonale
 sulle finanze;
 cura dei contatti con le commissioni del Gran Consiglio e gli uffici
 dell'Amministrazione cantonale competenti per il Tribunale cantonale;
-cura dei contatti con le autorità distrettuali e di circolo sottoposte alla vigilan za del Tribunale cantonale;
+cura dei contatti con i tribunali regionali, le autorità di conciliazione nonché
+gli uffici esecuzioni e fallimenti sottoposti alla vigilanza del Tribunale cantonale;
 redazione di prese di posizione in merito a progetti di legge e collaborazione a
 progetti giudiziari riguardanti il Tribunale cantonale e la sua giurisprudenza;
 controllo periodico del carico di lavoro da sbrigare dalle camere e dai singoli
@@ -241,7 +242,7 @@ impiegato per le attività presidenziali.
 2
 Il vicepresidente aiuta il presidente nell'adempimento dei suoi compiti e lo sostituisce.
 3
-Per attività particolari che rientrano nella sua competenza, il presidente è autorizza to a coinvolgere anche gli altri giudici.
+Per attività particolari che rientrano nella sua competenza, il presidente è autorizzato a coinvolgere anche gli altri giudici.
 
 4. Norme di procedura
 4.1. ISTRUZIONE DEL PROCESSO
@@ -254,18 +255,23 @@ ordini alla cancelleria concernenti la registrazione dei casi;
 b)
 emanazione delle necessarie decisioni determinanti il corso del processo incluse decisioni su misure cautelari e sull'assistenza giudiziaria gratuita;
 c)
-accertamento delle questioni di fatto e di diritto che si pongono, eventualmen te coinvolgendo un attuario;
+accertamento delle questioni di fatto e di diritto che si pongono, eventualmente coinvolgendo un attuario;
 d)
 assunzione di prove, per quanto ciò sia necessario e ammesso;
 e)
 verifica se si pongono questioni di importanza fondamentale e se di conseguenza è necessaria una composizione di cinque giudici;
-f)
-nei casi con comparsa delle parti organizzazione del dibattimento principale
-con l'aiuto della cancelleria e della direzione della stessa.
+11)
+
+CSC 173.000
 
 5
 
 173.100
+f)
+
+nei casi con comparsa delle parti organizzazione del dibattimento principale
+con l'aiuto della cancelleria e della direzione della stessa.
+
 4.2. PROCEDURA CON COMPARSA DELLE PARTI
 Art. 16
 Esposizione degli atti
@@ -280,7 +286,8 @@ Art. 17
 Polizia cantonale
 1
 Se nelle cause penali l'imputato deve comparire dinanzi al Tribunale cantonale, al
-dibattimento è presente un agente della Polizia cantonale.
+dibattimento è presente un agente della Polizia cantonale, per quanto il presidente di
+camera lo ritenga necessario. *
 Art. 18
 Abbigliamento
 1
@@ -305,6 +312,10 @@ Redazione della sentenza
 L'attuario redige la sentenza il più rapidamente possibile.
 2
 Il presidente della camera competente sorveglia la redazione della sentenza e corregge la bozza.
+
+6
+
+173.100
 Art. 22
 Comunicazione della sentenza, pubblicazione
 1
@@ -312,36 +323,41 @@ Dopo la sottoscrizione della sentenza da parte del presidente della camera compe
 2
 Su proposta dell'attuario, il presidente della camera competente decide su un'eventuale pubblicazione della sentenza e sul tipo di pubblicazione.
 
-6
-
-173.100
 4.3. PROCEDURA SENZA COMPARSA DELLE PARTI
 Art. 23
 Preparazione
 1
 Quando un caso è pronto per il giudizio, il presidente della camera competente lo
-prepara per la deliberazione nel collegio giudicante. Di regola viene redatta una boz za di sentenza dettagliata o vengono formulate in dettaglio almeno in un rapporto le
+prepara per la deliberazione nel collegio giudicante. Di regola viene redatta una bozza di sentenza dettagliata o vengono formulate in dettaglio almeno in un rapporto le
 considerazioni determinanti.
 2
-Se non è lo stesso presidente della camera competente ad occuparsi della redazione, in casi semplici e in procedure con giudice unico sono sufficienti brevi annota zioni a destinazione dell'attuario, che redige la bozza di sentenza su questa base.
+Se non è lo stesso presidente della camera competente ad occuparsi della redazione, in casi semplici e in procedure con giudice unico sono sufficienti brevi annotazioni a destinazione dell'attuario, che redige la bozza di sentenza su questa base.
 Art. 24
 Ricorso a un attuario
 1
-Il presidente della camera competente può ricorrere a un attuario per chiarire singo le questioni oppure per redigere la relazione o la bozza di sentenza o singole parti
+Il presidente della camera competente può ricorrere a un attuario per chiarire singole questioni oppure per redigere la relazione o la bozza di sentenza o singole parti
 delle stesse.
 Art. 25
 Pronuncia della sentenza senza deliberazione
 1
 Una volta pronta la bozza di sentenza, in caso di competenza del Tribunale cantonale essa viene fatta circolare insieme agli atti presso gli altri membri della camera.
 2
-Se questi sono d'accordo con la bozza di sentenza e le considerazioni, si può rinun ciare a una deliberazione comune e, con il consenso di tutti i giudici, la bozza viene
+Se questi sono d'accordo con la bozza di sentenza e le considerazioni, si può rinunciare a una deliberazione comune e, con il consenso di tutti i giudici, la bozza viene
 dichiarata sentenza.
 Art. 26
 Pronuncia della sentenza con deliberazione
 1
-Una deliberazione comune della sentenza ha luogo quando il presidente della camera competente lo ordina fin dall'inizio o quando lo desidera un membro della ca mera. Nei casi in cui la Corte plenaria è competente quale collegio giudicante secondo l'articolo 18 capoverso 2 LOG1) ha sempre luogo una deliberazione della sentenza.
+Una deliberazione comune della sentenza ha luogo quando il presidente della camera competente lo ordina fin dall'inizio o quando lo desidera un membro della ca mera. Nei casi in cui la Corte plenaria è competente quale collegio giudicante secondo l'articolo 18 capoverso 2 LOG12) ha sempre luogo una deliberazione della sentenza.
 2
 Alla deliberazione prende parte un attuario che redige il protocollo.
+
+12)
+
+CSC 173.000
+
+7
+
+173.100
 Art. 27
 Redazione definitiva
 1
@@ -349,13 +365,6 @@ Una volta pronunciata la sentenza, l'attuario procede alla redazione definitiva 
 2
 Per la comunicazione e la pubblicazione fa stato l'articolo 22 della presente ordinanza.
 
-1)
-
-CSC 173.000
-
-7
-
-173.100
 5. Attuariato
 Art. 28
 Compiti
@@ -367,8 +376,7 @@ b)
 collaborazione all'istruzione del processo, accertamento di questioni giuridiche e parziale redazione di bozze di sentenza;
 c)
 gestione della biblioteca del Tribunale;
-d)
-supporto informatico in collaborazione con l'Ufficio d'informatica;
+d) * …
 e)
 assunzione di altri compiti attribuiti dalla presidenza.
 Art. 29
@@ -387,12 +395,20 @@ Art. 31
 Retribuzione degli attuari
 1
 Gli attuari con impiego fisso vengono attribuiti alla classe di funzione 24 secondo
-la legge cantonale sul personale1).
+la legge cantonale sul personale13).
 2
-All'inizio del rapporto di lavoro, la Corte plenaria stabilisce lo stipendio iniziale se condo le disposizioni del diritto cantonale sul personale.
+All'inizio del rapporto di lavoro, la Corte plenaria stabilisce lo stipendio iniziale secondo le disposizioni del diritto cantonale sul personale.
 3
 Il presidente decide ogni anno sull'aumento dello stipendio e sul versamento di in dennità di funzione, di premi di prestazione, nonché di premi spontanei, sulla base di
 una valutazione dei collaboratori secondo il diritto cantonale sul personale.
+
+13)
+
+8
+
+Art. 18 LCPers (CSC 170.400), art. 12 segg. OCPers (CSC 170.410)
+
+173.100
 Art. 32
 Retribuzione degli attuari ad hoc
 1
@@ -408,16 +424,24 @@ in caso di retribuzione oraria (solo per attuari esperti con patente di avvocato
 110 franchi per ora
 2
 Il Tribunale cantonale adegua periodicamente questi importi al rincaro.
-1)
-
-8
-
-Art. 18 LCPers (CSC 170.400), art. 12 segg. OCPers (CSC 170.410)
-
-173.100
 3
-
 Con attuari ad hoc a cui si ricorre più volte vanno stipulati contratti conformi al diritto delle assicurazioni sociali.
+
+5a. Responsabile IT dei tribunali cantonali *
+Art. 32a *
+Compito, posizione
+1
+In collaborazione con l'Ufficio d'informatica cantonale, il responsabile IT dei tribunali cantonali garantisce l'esercizio dei sistemi informatici presso tutte le autorità
+giudiziarie cantonali.
+2
+Dal punto di vista amministrativo, il responsabile IT è annesso al Tribunale cantonale ed è subordinato al presidente del Tribunale cantonale.
+Art. 32b *
+Stipendio
+1
+Il responsabile IT viene attribuito alla classe di funzione 18 secondo la legge cantonale sul personale14).
+2
+Per la determinazione dello stipendio all'inizio del rapporto di lavoro e per il futuro
+aumento dello stipendio fa stato per analogia l'articolo 31 capoversi 2 e 3 della presente ordinanza.
 
 6. Cancelleria del Tribunale
 Art. 33
@@ -428,13 +452,24 @@ a)
 registrazione di tutti i casi in entrata e svolgimento di istruzioni di processi se condo le indicazioni dei presidenti delle relative camere;
 b)
 comunicazione e fatturazione di decisioni;
+bbis) * gestione della contabilità;
 c)
 evasione della corrispondenza e del traffico telefonico;
 d)
 archiviazione di atti processuali;
+
+14)
+
+Art. 18 LCPers, CSC 170.400, art. 12 segg. OCPers, CSC 170.410
+
+9
+
+173.100
 e)
+
 evasione di altri lavori amministrativi in relazione all'attività del Tribunale e al
 settore del personale su ordine del presidente.
+
 Art. 34
 Direzione
 1
@@ -448,8 +483,13 @@ Art. 36
 Retribuzione
 1
 Il cancelliere viene attribuito alla classe di funzione 17 secondo la legge cantonale
-sul personale1). Per il rimanente personale di cancelleria vi sono a disposizione le
-classi di funzione 11 - 13.
+sul personale15). Per il rimanente personale di cancelleria senza compiti specifici vi
+sono a disposizione le classi di funzione 11 - 13. *
+1bis
+In caso di svolgimento di tutte le funzioni di supplenza, il supplente del cancelliere può essere attribuito al massimo alla classe di funzione 15. *
+1ter
+In caso di svolgimento di tutte le funzioni conformemente all'articolo 38 segg.
+della presente ordinanza, lo specialista competente per la contabilità può essere attribuito alla classe di funzione 15. *
 2
 Per la determinazione dello stipendio all'inizio del rapporto di lavoro e del futuro
 aumento dello stipendio fa stato l'articolo 31 capoverso 2 e 3 della presente ordinanza.
@@ -459,38 +499,37 @@ Art. 37
 Delega di attività particolari
 1
 D'intesa con il direttore del Dipartimento competente, il Tribunale cantonale può
-affidare a determinati servizi dell'Amministrazione cantonale attività che non rientrano tra i suoi compiti fondamentali, come:
+affidare a determinati servizi dell'Amministrazione cantonale attività che non rientrano tra i suoi compiti fondamentali, come: *
 a)
 l'incasso delle tasse giudiziarie da parte dell'Amministrazione delle finanze;
-1)
-
-CSC 170.400
-
-9
-
-173.100
 b)
-
 il coinvolgimento dell'Ufficio del personale per questioni inerenti il diritto del
 personale e gli stipendi;
-c)
-la delega della responsabilità per i sistemi informatici all'Ufficio d'informatica;
+c) * l'esercizio dell'infrastruttura informatica e delle applicazioni specialistiche da
+parte dell'Ufficio d'informatica;
 d)
-la gestione dei locali del Tribunale (manutenzione, pulizia) da parte dell'Uffi cio edile.
+la gestione dei locali del Tribunale (manutenzione, pulizia) da parte dell'Ufficio edile.
 2
 Il Tribunale cantonale concorda con gli uffici l'indennità per le loro spese.
 
+15)
+
+10
+
+CSC 170.400
+
+173.100
 8. Contabilità
 Art. 38
 Preventivo e conto annuale
 1
-Il presidente allestisce insieme al cancelliere e all'Amministrazione delle finanze il
-preventivo e il conto annuale a destinazione della Corte plenaria e del Gran Consiglio.
+Il presidente allestisce insieme allo specialista competente per la contabilità e
+all'Amministrazione delle finanze il preventivo e il conto annuale a destinazione della Corte plenaria e del Gran Consiglio. *
 Art. 39
 Controllo dei crediti
 1
-Il presidente controlla insieme al cancelliere i crediti di preventivo e, se necessario,
-prepara in tempo utile le proposte di credito suppletivo necessarie.
+Il presidente controlla insieme allo specialista competente per la contabilità i crediti
+di preventivo e, se necessario, prepara in tempo utile le proposte di credito suppletivo necessarie. *
 Art. 40
 Regolamentazione delle firme
 1
@@ -498,13 +537,34 @@ Tutti i documenti giustificativi di una spesa devono essere firmati da un giudic
 da un collaboratore della cancelleria.
 2
 Per settori speciali, il presidente può anche accordare a un attuario il diritto di fir mare insieme a un collaboratore della cancelleria.
+Art. 40a *
+Contabilità dei tribunali regionali
+1
+Lo specialista competente per la contabilità fornisce consulenza ai tribunali regionali in relazione alla gestione contabile, predispone le istruzioni necessarie e controlla le istanze dei tribunali regionali inoltrate in relazione al preventivo e al conto annuale.
+2
+Esso predispone le constatazioni e proposte a destinazione del presidente e per approvazione da parte della camera di vigilanza sulla giustizia.
+Art. 40b *
+Ammortamenti amministrativi di crediti inesigibili
+1
+L'Amministrazione delle finanze è competente per ammortamenti amministrativi di
+crediti inesigibili del Tribunale cantonale. Per importi superiori a 10 000 franchi per
+caso deve essere richiesto il consenso del Tribunale cantonale.
 
 9. Pubblicità
 Art. 41
 Udienze, conferenza stampa
 1
-Il Tribunale cantonale informa sul suo sito internet (www.kg.gr.ch) in merito a dibattimenti pubblici.
+Il Tribunale cantonale informa sul suo sito internet16) in merito a dibattimenti pubblici. *
+
+16)
+
+Portale giudiziario https://www.justiz-gr.ch
+
+11
+
+173.100
 2
+
 Nelle cause penali, ai giornalisti accreditati può essere consegnata della documentazione particolare ed essi possono essere ammessi alla pronuncia di sentenze generalmente non pubbliche.
 3
 In casi particolari il Tribunale cantonale può convocare una conferenza stampa.
@@ -515,9 +575,7 @@ Il Tribunale cantonale pubblica decisioni importanti in forma anonima in interne
 2
 Ogni anno, le decisioni più importanti vengono pubblicate in forma cartacea nella
 prassi del Tribunale cantonale dei Grigioni (PTC).
-10
 
-173.100
 10. Disposizione finale
 Art. 43
 Entrata in vigore, abrogazione del diritto previgente
@@ -526,44 +584,282 @@ La presente ordinanza entra in vigore il 1° gennaio 2011.
 2
 A questa data viene abrogata l'ordinanza sull'organizzazione del Tribunale cantonale (OOTC) del 16 dicembre 2008.
 
-11
+12
 
 173.100
 
 Tabella modifiche - Secondo decisione
 Decisione
 14.12.2010
-
-12
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
 
 Entrata in vigore
 01.01.2011
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Elemento
 atto normativo
+Art. 1 cpv. 1
+Art. 1 cpv. 1, b)
+Art. 1 cpv. 1, c)
+Art. 3 cpv. 2
+Art. 5 cpv. 1, a)
+Art. 5 cpv. 1, b)
+Art. 8 cpv. 1
+Art. 13 cpv. 1, f)
+Art. 17 cpv. 1
+Art. 28 cpv. 1, d)
+Titolo 5a.
+Art. 32a
+Art. 32b
+Art. 33 cpv. 1, bbis)
+Art. 36 cpv. 1
+Art. 36 cpv. 1bis
+Art. 36 cpv. 1ter
+Art. 37 cpv. 1
+Art. 37 cpv. 1, c)
+Art. 38 cpv. 1
+Art. 39 cpv. 1
+Art. 40a
+Art. 40b
+Art. 41 cpv. 1
 
 Cambiamento
 prima versione
+modifica
+abrogazione
+modifica
+introduzione
+modifica
+modifica
+modifica
+modifica
+modifica
+abrogazione
+introduzione
+introduzione
+introduzione
+introduzione
+modifica
+introduzione
+introduzione
+modifica
+modifica
+modifica
+modifica
+introduzione
+introduzione
+modifica
 
 Rimando AGS
--
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+
+13
 
 173.100
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 1 cpv. 1
+Art. 1 cpv. 1, b)
+Art. 1 cpv. 1, c)
+Art. 3 cpv. 2
+Art. 5 cpv. 1, a)
+Art. 5 cpv. 1, b)
+Art. 8 cpv. 1
+Art. 13 cpv. 1, f)
+Art. 17 cpv. 1
+Art. 28 cpv. 1, d)
+Titolo 5a.
+Art. 32a
+Art. 32b
+Art. 33 cpv. 1, bbis)
+Art. 36 cpv. 1
+Art. 36 cpv. 1bis
+Art. 36 cpv. 1ter
+Art. 37 cpv. 1
+Art. 37 cpv. 1, c)
+Art. 38 cpv. 1
+Art. 39 cpv. 1
+Art. 40a
+Art. 40b
+Art. 41 cpv. 1
+
+14
 
 Decisione
 14.12.2010
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
 
 Entrata in vigore
 01.01.2011
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Cambiamento
 prima versione
+modifica
+abrogazione
+modifica
+introduzione
+modifica
+modifica
+modifica
+modifica
+modifica
+abrogazione
+introduzione
+introduzione
+introduzione
+introduzione
+modifica
+introduzione
+introduzione
+modifica
+modifica
+modifica
+modifica
+introduzione
+introduzione
+modifica
 
 Rimando AGS
--
-
-13
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
