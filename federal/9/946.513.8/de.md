@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/350"
 title: "Verordnung vom 19. Mai 2010 über das Inverkehrbringen von nach ausländischen technischen Vorschriften hergestellten Produkten und über deren Überwachung auf dem Markt (Verordnung über das Inverkehrbringen von Produkten nach ausländischen Vorschriften, VIPaV)"
 short: "VIPaV"
 lang: "de"
-version: "2016-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20160801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20160801-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ technischen Vorschriften hergestellten Produkten und
 über deren Überwachung auf dem Markt
 (Verordnung über das Inverkehrbringen von Produkten
 nach ausländischen Vorschriften, VIPaV)
-vom 19. Mai 2010 (Stand am 1. August 2016)
+vom 19. Mai 2010 (Stand am 1. Januar 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 16a Absatz 2 Buchstabe e und 31 Absatz 1
@@ -122,7 +122,8 @@ SR 814.81
 Fassung gemäss Anhang 6 Ziff. 9 der Chemikalienverordnung vom 5. Juni 2015, in Kraft
 seit 1. Juli 2015 (AS 2015 1903).
 SR 813.11
-SR 817.022.110
+[AS 2005 6097, 2006 4967, 2007 1067, 2008 1017 6041, 2009 2021, 2010 6391. AS 2013
+4977 Art. 104]. Siehe heute die V vom 29. Nov. 2013 (SR 817.022.110).
 SR 680.11
 SR 641.31
 SR 641.311
@@ -445,9 +446,29 @@ SR 910.12
 7
 
 946.513.8
-Art. 7
+Art. 6a41
 
 Aussenhandel
+
+Produktinformation für in der Schweiz nach ausländischen
+technischen Vorschriften hergestellte und in Verkehr gebrachte
+Lebensmittel
+
+Wird ein Lebensmittel in der Schweiz nach ausländischen technischen Vorschriften
+hergestellt und in Verkehr gebracht, so muss die Angabe nach Artikel 16e Absatz 1
+Buchstabe b THG mit folgender Information ergänzt werden:
+a.
+
+wenn die technischen Vorschriften in der EU harmonisiert sind: «Hergestellt
+in der Schweiz nach den technischen Vorschriften der EU»;
+
+b.
+
+wenn die technischen Vorschriften in der EU nicht oder nicht vollständig
+harmonisiert sind: «Hergestellt in der Schweiz nach den technischen Vorschriften [Name des betreffenden EU- oder EWR-Mitgliedstaates]» (z. B.
+«Hergestellt in der Schweiz nach den technischen Vorschriften Belgiens»).
+
+Art. 7
 
 Allgemeinverfügungen
 
@@ -464,12 +485,17 @@ den Eintritt von deren Rechtskraft.
 mitgeteilt.
 5 Im Übrigen richtet sich das Bewilligungsverfahren nach dem Bundesgesetz vom
 
-20. Dezember 196841 über das Verwaltungsverfahren.
+20. Dezember 196842 über das Verwaltungsverfahren.
 Art. 8
 
 Inhalt von Allgemeinverfügungen
 
 1 Allgemeinverfügungen nach Artikel 16d Absatz 2 THG müssen enthalten:
+
+41
+42
+
+8
 
 a.
 
@@ -489,6 +515,14 @@ d.
 die Auflage, dass die schweizerischen Vorschriften über den Arbeitnehmerund den Tierschutz eingehalten werden müssen, wenn die Lebensmittel in
 der Schweiz hergestellt werden.
 
+Eingefügt durch Ziff. I der V vom 29. Juni 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 2701).
+SR 172.021
+
+V über das Inverkehrbringen von Produkten nach ausländischen Vorschriften
+
+946.513.8
+
 2 Die das Lebensmittel identifizierende Beschreibung muss so generisch wie mög-
 
 lich sein. Sie kann von der für das entsprechende Lebensmittel nach schweizerischem Recht geltenden Sachbezeichnung abweichen.
@@ -497,11 +531,6 @@ Art. 9
 Wirkung der Allgemeinverfügung
 
 Die Allgemeinverfügung gilt für gleichartige Lebensmittel:
-
-41
-
-8
-
 a.
 
 aus einem EU- oder EWR-Mitgliedstaat, welche die folgenden Voraussetzungen erfüllen:
@@ -514,24 +543,14 @@ Bezug genommen wird, rechtmässig in Verkehr;
 b.
 
 aus der Schweiz, welche die folgenden Voraussetzungen erfüllen:
-
-SR 172.021
-
-V über das Inverkehrbringen von Produkten nach ausländischen Vorschriften
-
-1.
-2.
-3.
+1. sie entsprechen der das Lebensmittel identifizierenden Beschreibung
+der Allgemeinverfügung,
+2. sie entsprechen den der Allgemeinverfügung zugrunde liegenden technischen Vorschriften, und
+3. bei ihrer Herstellung werden die schweizerischen Vorschriften über den
+Arbeitnehmer- und den Tierschutz eingehalten.
 
 Art. 10
 
-946.513.8
-
-sie entsprechen der das Lebensmittel identifizierenden Beschreibung
-der Allgemeinverfügung,
-sie entsprechen den der Allgemeinverfügung zugrunde liegenden technischen Vorschriften, und
-bei ihrer Herstellung werden die schweizerischen Vorschriften über den
-Arbeitnehmer- und den Tierschutz eingehalten.
 Änderung der technischen Vorschriften
 
 1 Ändern die technischen Vorschriften für ein Lebensmittel, so hat dieses den neuen
@@ -542,7 +561,7 @@ Vorschriften zu entsprechen.
 technischen Vorschriften in einer Weise geändert, dass öffentliche Interessen nach
 Artikel 4 Absatz 4 Buchstaben a–e THG gefährdet sind, so widerruft das BLV die
 Allgemeinverfügung.
-Art. 10a42
+Art. 10a43
 
 Ausschluss von Bewilligungen für bestimmte landwirtschaftliche
 Erzeugnisse
@@ -551,41 +570,37 @@ Herstellern in der Schweiz wird für die folgenden landwirtschaftlichen Erzeugni
 keine Bewilligung nach Artikel 16c THG erteilt:
 a.
 
-landwirtschaftliche Erzeugnisse und daraus hergestellte Lebensmittel, die
-nach der Berg- und Alp-Verordnung vom 25. Mai 201143 gekennzeichnet
-werden;
-
-b.
-
-Wein, der unter die Verordnung des EDI vom 23. November 200544 über
-alkoholische Getränke fällt;
-
-c.
-
-Erzeugnisse und Lebensmittel, die nach der Bio-Verordnung vom 22. September 199745 gekennzeichnet werden.
-
-Art. 11
-
-Gebühren
-
-Für die Behandlung eines Bewilligungsgesuches erhebt das BLV eine Pauschalgebühr von 500 Franken.
-
-42
 43
 44
-45
+
+landwirtschaftliche Erzeugnisse und daraus hergestellte Lebensmittel, die
+nach der Berg- und Alp-Verordnung vom 25. Mai 201144 gekennzeichnet
+werden;
 
 Eingefügt durch Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5821).
 SR 910.19
-SR 817.022.110
-SR 910.18
 
 9
 
 946.513.8
 
 Aussenhandel
+
+b.
+
+Wein, der unter die Verordnung des EDI vom 23. November 200545 über
+alkoholische Getränke fällt;
+
+c.
+
+Erzeugnisse und Lebensmittel, die nach der Bio-Verordnung vom 22. September 199746 gekennzeichnet werden.
+
+Art. 11
+
+Gebühren
+
+Für die Behandlung eines Bewilligungsgesuches erhebt das BLV eine Pauschalgebühr von 500 Franken.
 
 4. Abschnitt: Marktüberwachung
 Art. 12
@@ -623,6 +638,19 @@ nach den für das betreffende Produkt massgebenden landesrechtlichen Bestimmunge
 3 Erfolgt das Inverkehrbringen eines Produktes nach schweizerischen technischen
 
 Vorschriften, so erfolgt die Marktüberwachung nach Massgabe dieser schweizerischen technischen Vorschriften. Für Lebensmittel, deren Inverkehrbringen nicht
+45
+46
+
+10
+
+[AS 2005 6097, 2006 4967, 2007 1067, 2008 1017 6041, 2009 2021, 2010 6391. AS 2013
+4977 Art. 104]. Siehe heute die V vom 29. Nov. 2013 (SR 817.022.110).
+SR 910.18
+
+V über das Inverkehrbringen von Produkten nach ausländischen Vorschriften
+
+946.513.8
+
 mittels einer Allgemeinverfügung bewilligt worden ist, erfolgt die Marktüberwachung nach Massgabe der Lebensmittelgesetzgebung.
 Art. 14
 
@@ -638,13 +666,6 @@ kantonalen Vollzugsorgan beantragten Massnahmen.
 
 Interessen im Sinne von Artikel 4 Absatz 4 Buchstaben a–e THG, so treffen die
 kantonalen Vollzugsorgane vorsorgliche Massnahmen. Sie melden diese der zuständigen Behörde des Bundes umgehend.
-
-10
-
-V über das Inverkehrbringen von Produkten nach ausländischen Vorschriften
-
-946.513.8
-
 4 Vorsorgliche
 
 Massnahmen eines kantonalen Vollzugsorgans bleiben bis zum
@@ -691,6 +712,11 @@ Produkten, die einer Zulassungspflicht unterliegen;
 b.
 
 anmeldepflichtigen Stoffen nach der Chemikaliengesetzgebung;
+11
+
+946.513.8
+
+Aussenhandel
 
 c.
 
@@ -714,46 +740,33 @@ Art. 18
 Änderung bisherigen Rechts
 
 Die Änderung bisherigen Rechts wird im Anhang geregelt.
-
-11
-
-946.513.8
 Art. 19
-
-Aussenhandel
 
 Übergangsbestimmungen
 
 1 Gesundheitsbezogene Angaben für nach Artikel 16a Absatz 1 THG in Verkehr
 
 gebrachte Lebensmittel richten sich bis zum 31. Dezember 2010 nach den Anforderungen der Lebensmittelgesetzgebung.
-1bis Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2011 verlängert.46
-1ter Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2012 verlängert.47
-1quater Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2013 verlängert.48
+1bis Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2011 verlängert.47
+1ter Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2012 verlängert.48
+1quater Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2013 verlängert.49
 1quinquies Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2015 verlän-
 
-gert.49
-1sexies Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2017 verlängert.50
+gert.50
+1sexies Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2017 verlängert.51
 2 Energieeffizienzvorschriften
 
 für netzbetriebene, elektrische Normmotoren im
 Leistungsbereich von 0,75 bis 375 kW richten sich bis zum 30. Juni 2011 nach den
 Artikeln 7, 10 und 11 sowie Anhang 2.10 der Energieverordnung vom 7. Dezember
-199851.
+199852.
 
-Art. 20
-
-Inkrafttreten
-
-1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Juli 2010 in Kraft.
-2 Artikel 2 Buchstabe b Ziffer 11 tritt am 1. Januar 2012 in Kraft.
-
-46
 47
 48
 49
 50
 51
+52
 
 12
 
@@ -772,21 +785,37 @@ SR 730.01
 V über das Inverkehrbringen von Produkten nach ausländischen Vorschriften
 
 946.513.8
-Anhang
-(Art. 18)
 
-Änderung bisherigen Rechts
-Die nachstehenden Verordnungen werden wie folgt geändert:
-…52
+3 Nach dem Inkrafttreten von Artikel 6a dürfen Lebensmittel, die nach bisherigem
 
-52
+Recht gekennzeichnet sind, noch bis zur Erschöpfung der Bestände an Konsumentinnen und Konsumenten abgegeben werden.53
+Art. 20
 
-Die Änd. können unter AS 2010 2631 konsultiert werden.
+Inkrafttreten
+
+1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Juli 2010 in Kraft.
+2 Artikel 2 Buchstabe b Ziffer 11 tritt am 1. Januar 2012 in Kraft.
+
+53
+
+Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4421).
 
 13
 
 946.513.8
 
+Aussenhandel
+
+Anhang
+(Art. 18)
+
+Änderung bisherigen Rechts
+Die nachstehenden Verordnungen werden wie folgt geändert:
+…54
+
+54
+
 14
 
-Aussenhandel
+Die Änd. können unter AS 2010 2631 konsultiert werden.
