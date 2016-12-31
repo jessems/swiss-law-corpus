@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.12"
 title: "Gesetz zur Förderung von Gemeindezusammenschlüssen"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/122786/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/122789/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22120"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Loi
 sur l'encouragement des fusions de communes (Loi sur les fusions de
 communes, LFCo)
-du 25.11.2004 (état au 01.01.2013)
+du 25.11.2004 (état au 01.01.2017)
 
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
@@ -150,7 +150,7 @@ sens de l'article 49 LPFC.
 2
 
 En complément aux ressources prévues à l'alinéa 1, le Grand Conseil
-autorise un crédit-cadre à charge du compte de fonctionnement.
+autorise un crédit-cadre à charge du compte de résultats. *
 Art. 9
 Procédure et compétences
 1
@@ -233,6 +233,7 @@ Décision
 23.09.2012
 23.09.2012
 23.09.2012
+28.11.2013
 
 Entrée en
 vigueur
@@ -255,6 +256,7 @@ vigueur
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2017
 
 Elément
 
@@ -281,6 +283,7 @@ Art. 7
 Art. 7a
 Art. 9 al. 3
 Art. 12
+Art. 8 al. 2
 
 première version
 modifié
@@ -301,6 +304,7 @@ modifié
 introduit
 modifié
 titre modifié
+modifié
 
 05-28
 08-109
@@ -321,6 +325,7 @@ titre modifié
 12-83
 12-83
 12-83
+14-88
 
 170.12
 
@@ -345,6 +350,7 @@ Art. 5
 Art. 6
 Art. 7
 Art. 7a
+Art. 8 al. 2
 Art. 9 al. 3
 Art. 9 al. 4
 Art. 9 al. 4
@@ -365,6 +371,7 @@ Art. 12
 23.09.2012
 23.09.2012
 23.09.2012
+28.11.2013
 23.09.2012
 10.04.2008
 29.10.2008
@@ -387,6 +394,7 @@ vigueur
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2017
 01.01.2013
 01.01.2009
 01.01.2009
@@ -414,6 +422,7 @@ introduit
 modifié
 modifié
 modifié
+modifié
 introduit
 titre modifié
 
@@ -431,6 +440,7 @@ titre modifié
 12-83
 12-83
 12-83
+14-88
 12-83
 08-109
 08-123
