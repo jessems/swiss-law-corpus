@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "401.100"
 title: "Schulgesetz"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/241/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/242/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/45"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 401.100
 
 Schulgesetz
-Vom 17. März 1981 (Stand 1. August 2016)
+Vom 17. März 1981 (Stand 1. Januar 2017)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf die §§ 28–35 und 38bis der Kantonsverfassung,
@@ -118,8 +118,8 @@ zweite Schulhalbjahr endet mit den Sommerferien. Je zwei Wochen Frühlings-,
 Herbst- und Weihnachtsferien sowie drei Wochen Sommerferien werden für den
 Kanton einheitlich durch den Erziehungsrat festgelegt. 1) *
 2
-Den Rahmen für vier weitere Ferienwochen setzt der Schulrat des Bezirks nach
-Anhören der Schulpflegen fest.
+Den Rahmen für vier weitere Ferienwochen setzt das zuständige Departement nach
+Anhören der Schulpflegen fest. *
 3
 In der Volksschule dauert der Unterricht von Montag bis Freitag. An den kantonalen Schulen werden die Unterrichtstage vom Regierungsrat festgelegt. *
 4
@@ -461,6 +461,7 @@ der Sonderschulung fest und regelt den Schulbetrieb.
 § 29 * Arten
 Bei Kleinkindern mit Entwicklungsauffälligkeiten können zur Vorbereitung auf
 den Kindergarten und die Schule pädagogisch-therapeutische Massnahmen durchgeführt werden. Dazu gehört insbesondere die heilpädagogische Früherziehung.
+
 1
 
 10
@@ -517,7 +518,7 @@ Betrieb der Schulen.
 
 …
 
-3. Eltern, Schüler, Lehrer und Inspektoren
+3. Eltern, Schülerinnen und Schüler, Lehrpersonen *
 § 35
 Grundsatz
 1
@@ -754,25 +755,19 @@ Die Lehrer aller öffentlichen Schulen des Kantons oder ihre Delegierten bilden 
 Kantonalkonferenz. Sie organisiert und konstituiert sich selbst; ihre Statuten bedürfen der Genehmigung durch das Erziehungsdepartement 1).
 2
 Die Kantonalkonferenz befasst sich mit Schulfragen von allgemeiner Bedeutung
-und begutachtet Schulangelegenheiten zuhanden des Erziehungsrates und des Erziehungsdepartementes 2). Sie hat das Recht der Antragstellung an Erziehungsrat und
-Erziehungsdepartement 3).
+und begutachtet Schulangelegenheiten zuhanden des Erziehungsrates und des Erziehungsdepartementes 1). Sie hat das Recht der Antragstellung an Erziehungsrat und
+Erziehungsdepartement 1).
+3
+Sie hat das Vorschlagsrecht für die Wahl von vier Mitgliedern des Erziehungsrates.
 1
 
 1)
-2)
-3)
 
 16
 
 Heute: Departement Bildung, Kultur und Sport
-Heute: Departement Bildung, Kultur und Sport
-Heute: Departement Bildung, Kultur und Sport
 
 401.100
-3
-
-Sie hat das Vorschlagsrecht für die Wahl von vier Mitgliedern des Erziehungsrates.
-
 § 49 *
 
 …
@@ -799,19 +794,21 @@ Das zuständige Departement erlässt eine beschwerdefähige Verfügung, wenn ein
 Weitermeldung gemäss Art. 12bis der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen vom 18. Februar 1993 1) notwendig erscheint.
 § 50b * …
 § 51
-Aufsicht und Beratung *
+Aufsicht *
 1
-Die Inspektoren üben die pädagogische und fachliche Aufsicht über den Unterricht
-an den öffentlichen und privaten Schulen aus; sie beraten die Lehrer.
+Das zuständige Departement übt die Aufsicht über die öffentlichen und privaten
+Schulen aus. *
 2
-Sie stehen den Schulbehörden als Berater zur Verfügung.
+Es legt Qualitätsansprüche an die Schulen fest, stellt diesen ein Instrumentarium
+für die Qualitätssicherung zur Verfügung und kann den Schulen im Rahmen seines
+Budgets zusätzliche finanzielle Mittel für qualitätssichernde Massnahmen gewähren. *
 § 51a * Meldung an Schulleitung
+1
 Hat eine Schülerin oder ein Schüler ein Verbrechen oder Vergehen begangen,
 durch das die physische, psychische oder sexuelle Integrität einer anderen Person
 erheblich beeinträchtigt wurde oder werden sollte, und ist das entsprechende Verfahren abgeschlossen, informiert die frühere Schulleitung nach einem Schulübertritt
 oder Schulwechsel der Schülerin oder des Schülers die nachfolgende Schulleitung
 über die wesentlichen Umstände der Tat.
-1
 
 1)
 
@@ -917,8 +914,8 @@ Rahmenbedingungen dieses Gesetzes einer Gemeinde die eigenständige Errichtung
 und Führung eines Oberstufenzentrums und einer Bezirksschule nicht zulassen oder
 wenn eine Zusammenarbeit im Hinblick auf einen lehrplangerechten und wirtschaftlichen Schulbetrieb als erforderlich erscheint. *
 2
-Die Gemeinden, Regionalplanungsverbände und Schulräte der Bezirke planen
-gemeinsam unter Mithilfe des Kantons die Bildung von Schulkreisen für Oberstufenzentren und Bezirksschulen. *
+Die Gemeinden und Regionalplanungsverbände planen gemeinsam unter Mithilfe
+des Kantons die Bildung von Schulkreisen für Oberstufenzentren und Bezirksschulen. *
 3
 Kommt es dabei zu keiner Einigung, legt der Regierungsrat die Schulkreise, die
 Standorte und die Art der Zusammenarbeit, namentlich die Zusammenlegung von
@@ -1182,22 +1179,26 @@ Der Rat konstituiert sich selbst. *
 1
 
 § 77
+…*
+2
+…*
+
 Aufgaben
-Der Schulrat des Bezirks überwacht die Volksschule; er begutachtet die Errichtung
-neuer Schulen, nimmt Stellung zur Schulplanung und fördert die Zusammenarbeit
-der Gemeinden. *
+
 1
 
 25
 
 401.100
-2
-
-Er behebt Anstände zwischen Schulbehörden und Lehrern und überwacht den
-Vollzug der Weisungen höherer Instanzen.
 3
-Er entscheidet über Beschwerden gegen Entscheide der Schulpflegen des Bezirks,
-wenn es sich nicht um solche des Strafverfahrens gemäss § 37a handelt. *
+
+Der Schulrat des Bezirks entscheidet über Beschwerden gegen Entscheide der
+Schulpflegen des Bezirks, wenn es sich nicht um solche des Strafverfahrens gemäss
+§ 37a handelt. *
+4
+Er führt nach Bedarf Orientierungs- und Weiterbildungsveranstaltungen für die
+Schulpflegen des Bezirks durch und kann dazu die Unterstützung des zuständigen
+Departements anfordern. *
 § 78 * Beschwerderecht
 1
 Gegen Entscheide des Schulrats des Bezirks kann innert 30 Tagen von der Zustellung an Beschwerde beim Regierungsrat geführt werden; vorbehalten bleibt § 38f
@@ -1250,22 +1251,22 @@ Der Erziehungsrat kann für örtlich und zeitlich begrenzte Schulversuche die Ei
 1
 
 § 85 * Beschwerderecht
+1
 Gegen Entscheide des Erziehungsrats kann innert 30 Tagen von der Zustellung an
 Beschwerde beim Regierungsrat geführt werden.
-1
 
-7.4. Erziehungsdepartement 1)
+7.4. Departement Bildung, Kultur und Sport *
 § 86
 Aufgaben
-Das Schul- und Bildungswesen des Kantons untersteht der Leitung des Erziehungsdepartementes 2). Es ist in allen Fragen zuständig, deren Behandlung nicht
-dem Regierungsrat, dem Erziehungsrat oder einer anderen Instanz durch Gesetz
-übertragen ist.
+Das Schul- und Bildungswesen des Kantons untersteht der Leitung
+des Departements Bildung, Kultur und Sport. Dieses nimmt seine Aufgaben im
+Rahmen der ihm vom Regierungsrat zugewiesenen Aufgabenbereiche wahr. *
 1
 
 § 86a * Berichterstattung
 1
 Der Regierungsrat erstattet dem Grossen Rat jährlich Bericht über die Anzahl besetzter Stellen des dem Gesetz über die Anstellung von Lehrpersonen (GAL) vom
-17. Dezember 2002 3) unterstellten Personals per Stichtag 1. November.
+17. Dezember 2002 1) unterstellten Personals per Stichtag 1. November.
 § 87 *
 
 …
@@ -1273,8 +1274,7 @@ Der Regierungsrat erstattet dem Grossen Rat jährlich Bericht über die Anzahl b
 7.5. Regierungsrat
 § 88
 Zuständigkeit
-Der Regierungsrat übt die Schulaufsicht aus, soweit sie nicht vom Inspektorat
-wahrgenommen wird. *
+…*
 2
 Der Regierungsrat kann einzelnen Gemeinden Ausnahmen von den Vorschriften
 über die Schulorganisation bewilligen, sofern es im eindeutigen Interesse der Schüler liegt.
@@ -1283,11 +1283,7 @@ Der Regierungsrat ist ermächtigt, mit anderen Kantonen Verträge über die Aufn
 1
 
 1)
-2)
-3)
 
-Heute: Departement Bildung, Kultur und Sport
-Heute: Departement Bildung, Kultur und Sport
 SAR 411.200
 
 27
@@ -1324,14 +1320,13 @@ Ausschluss der Jesuitenzöglinge von der Maturitäts- und Staatsprüfung vom
 Der Gemeinderat entscheidet auf Antrag der Schulpflege über eine Staffelung der
 Verschiebung des Einschulungsstichtags gemäss § 4 Abs. 2. Die Verschiebung muss
 spätestens bis zum Schuljahresbeginn 2018/19 vollzogen sein.
-
 1
 
 § 90d * Organisation der Bezirksschulen
+1
 Die zum Zeitpunkt des Inkrafttretens von § 22a bestehenden Bezirksschulen mit
 weniger als sechs Abteilungen dürfen längstens acht Jahre weitergeführt werden,
 müssen aber mindestens drei Abteilungen umfassen.
-1
 
 1)
 2)
@@ -2443,6 +2438,19 @@ Beschluss
 12.01.2016
 12.01.2016
 12.01.2016
+13.09.2016
+13.09.2016
+13.09.2016
+13.09.2016
+13.09.2016
+13.09.2016
+13.09.2016
+13.09.2016
+13.09.2016
+13.09.2016
+13.09.2016
+13.09.2016
+13.09.2016
 
 Inkrafttreten
 01.08.2014
@@ -2494,6 +2502,19 @@ Inkrafttreten
 01.08.2016
 01.08.2016
 01.08.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Element
 § 22 Abs. 4
@@ -2545,6 +2566,19 @@ Element
 § 7 Abs. 4
 § 12a
 § 68a
+§ 7 Abs. 2
+Titel 3.
+§ 51
+§ 51 Abs. 1
+§ 51 Abs. 2
+§ 57 Abs. 2
+§ 77 Abs. 1
+§ 77 Abs. 2
+§ 77 Abs. 3
+§ 77 Abs. 4
+Titel 7.4.
+§ 86 Abs. 1
+§ 88 Abs. 1
 
 Änderung
 aufgehoben
@@ -2595,6 +2629,19 @@ eingefügt
 eingefügt
 aufgehoben
 eingefügt
+aufgehoben
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
 aufgehoben
 
 AGS Fundstelle
@@ -2647,6 +2694,19 @@ AGS 2015/6-2
 AGS 2016/4-1
 AGS 2016/3-17
 AGS 2016/4-1
+AGS 2016/7-7
+AGS 2016/7-7
+AGS 2016/7-7
+AGS 2016/7-7
+AGS 2016/7-7
+AGS 2016/7-7
+AGS 2016/7-7
+AGS 2016/7-7
+AGS 2016/7-7
+AGS 2016/7-7
+AGS 2016/7-7
+AGS 2016/7-7
+AGS 2016/7-7
 
 33
 
@@ -2674,6 +2734,7 @@ Ingress
 §6
 § 6 Abs. 2
 § 7 Abs. 1
+§ 7 Abs. 2
 § 7 Abs. 3
 § 7 Abs. 3
 § 7 Abs. 4
@@ -2724,6 +2785,7 @@ Beschluss
 17.03.1998
 17.03.1998
 17.12.2002
+13.09.2016
 17.03.1998
 08.11.2011
 17.03.1998
@@ -2774,6 +2836,7 @@ Inkrafttreten
 01.08.1998
 01.08.1998
 01.01.2005
+01.01.2017
 01.08.1998
 01.08.2013
 01.08.1998
@@ -2826,6 +2889,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 aufgehoben
 eingefügt
@@ -2865,7 +2929,6 @@ totalrevidiert
 § 15 Abs. 5
 § 15 Abs. 6
 § 15a
-§ 16 Abs. 3
 
 08.11.2011
 05.05.2015
@@ -2879,7 +2942,6 @@ totalrevidiert
 08.11.2011
 08.11.2011
 20.11.2013
-02.07.2002
 
 01.08.2013
 01.01.2016
@@ -2893,7 +2955,6 @@ totalrevidiert
 01.08.2013
 01.08.2013
 01.08.2014
-01.01.2003
 
 geändert
 eingefügt
@@ -2905,7 +2966,6 @@ geändert
 geändert
 eingefügt
 geändert
-eingefügt
 eingefügt
 eingefügt
 
@@ -2932,6 +2992,7 @@ AGS 2012/7-4
 AGS 1998 S. 175
 AGS 1998 S. 175
 AGS 2004 S. 155
+AGS 2016/7-7
 AGS 1998 S. 175
 AGS 2012/7-4
 AGS 1998 S. 175
@@ -2973,10 +3034,10 @@ AGS 2006 S. 131
 AGS 2012/7-4
 AGS 2012/7-4
 AGS 2014/3-6
-AGS 2002 S. 390
 
 401.100
 Element
+§ 16 Abs. 3
 § 17
 § 17 Abs. 1
 § 18
@@ -3018,10 +3079,12 @@ Titel 2.3.
 § 29a
 Titel 2.5.
 § 34
+Titel 3.
 § 36a
 § 36a Abs. 3
 
 Beschluss
+02.07.2002
 08.11.2011
 08.11.2011
 17.03.1998
@@ -3063,10 +3126,12 @@ Beschluss
 02.05.2006
 03.07.2007
 03.07.2007
+13.09.2016
 01.03.2005
 16.03.2010
 
 Inkrafttreten
+01.01.2003
 01.08.2013
 01.08.2013
 01.08.1998
@@ -3108,10 +3173,12 @@ Inkrafttreten
 01.01.2007
 01.01.2008
 01.01.2008
+01.01.2017
 01.08.2005
 01.01.2011
 
 Änderung
+eingefügt
 Titel geändert
 geändert
 aufgehoben
@@ -3153,6 +3220,7 @@ geändert
 eingefügt
 aufgehoben
 aufgehoben
+geändert
 eingefügt
 geändert
 
@@ -3198,8 +3266,6 @@ geändert
 § 38e
 § 38e Abs. 3
 § 38f
-§ 38f Abs. 3
-§ 40
 
 17.03.1998
 01.03.2005
@@ -3215,8 +3281,6 @@ geändert
 01.03.2005
 04.12.2007
 01.03.2005
-04.12.2007
-16.05.2000
 
 01.08.1998
 01.08.2005
@@ -3232,8 +3296,6 @@ geändert
 01.08.2005
 01.01.2009
 01.08.2005
-01.01.2009
-01.04.2001
 
 Titel geändert
 geändert
@@ -3249,10 +3311,9 @@ geändert
 eingefügt
 geändert
 eingefügt
-geändert
-aufgehoben
 
 AGS Fundstelle
+AGS 2002 S. 390
 AGS 2012/7-4
 AGS 2012/7-4
 AGS 1998 S. 175
@@ -3294,6 +3355,7 @@ AGS 2012/7-4
 AGS 2006 S. 132
 AGS 2007 S. 361
 AGS 2007 S. 361
+AGS 2016/7-7
 AGS 2005 S. 254
 AGS 2010/5-3, AGS
 2010/5-4
@@ -3318,13 +3380,13 @@ AGS 2012/6-3
 AGS 2005 S. 254
 AGS 2008 S. 363
 AGS 2005 S. 254
-AGS 2008 S. 363
-AGS 2000 S. 242
 
 35
 
 401.100
 Element
+§ 38f Abs. 3
+§ 40
 § 41
 § 42
 § 43
@@ -3340,6 +3402,8 @@ Titel 3.3.
 § 50a
 
 Beschluss
+04.12.2007
+16.05.2000
 17.12.2002
 17.12.2002
 17.12.2002
@@ -3355,6 +3419,8 @@ Beschluss
 16.03.2010
 
 Inkrafttreten
+01.01.2009
+01.04.2001
 01.01.2005
 01.01.2005
 01.01.2005
@@ -3370,6 +3436,8 @@ Inkrafttreten
 01.01.2011
 
 Änderung
+geändert
+aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -3386,18 +3454,30 @@ Titel geändert
 
 § 50b
 § 51
+§ 51
+§ 51 Abs. 1
+§ 51 Abs. 2
 § 51a
 
 04.12.2007
 17.12.2002
+13.09.2016
+13.09.2016
+13.09.2016
 16.03.2010
 
 01.08.2008
 01.01.2005
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2011
 
 aufgehoben
 Titel geändert
+Titel geändert
+geändert
+geändert
 eingefügt
 
 § 52 Abs. 1
@@ -3416,6 +3496,7 @@ Titel 4.1.3.
 § 57
 § 57
 § 57 Abs. 1
+§ 57 Abs. 2
 § 57 Abs. 2
 § 57 Abs. 3
 § 57 Abs. 4
@@ -3443,12 +3524,6 @@ Titel 4.2.
 § 67a
 § 67a
 § 67a Abs. 4
-§ 67b
-§ 68
-§ 68a
-§ 68a
-§ 69 Abs. 1
-§ 69 Abs. 2
 
 08.11.2011
 08.11.2011
@@ -3467,6 +3542,7 @@ Titel 4.2.
 08.11.2011
 08.11.2011
 08.11.2011
+13.09.2016
 08.11.2011
 01.03.2005
 01.03.2005
@@ -3493,12 +3569,6 @@ Titel 4.2.
 11.01.2000
 08.11.2011
 02.07.2002
-31.03.2009
-02.05.2006
-02.05.2006
-12.01.2016
-11.01.2000
-11.01.2000
 
 01.08.2013
 01.08.2013
@@ -3517,6 +3587,7 @@ Titel 4.2.
 01.08.2014
 01.08.2014
 01.08.2014
+01.01.2017
 01.08.2014
 01.08.2005
 01.08.2005
@@ -3543,12 +3614,6 @@ Titel 4.2.
 01.01.2003
 01.01.2013
 01.01.2003
-01.01.2010
-01.01.2007
-01.01.2007
-01.08.2016
-01.01.2003
-01.01.2003
 
 geändert
 geändert
@@ -3569,6 +3634,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -3593,16 +3659,12 @@ aufgehoben
 eingefügt
 aufgehoben
 aufgehoben
-eingefügt
-totalrevidiert
-eingefügt
-aufgehoben
-geändert
-geändert
 
 36
 
 AGS Fundstelle
+AGS 2008 S. 363
+AGS 2000 S. 242
 AGS 2004 S. 155
 AGS 2004 S. 155
 AGS 2004 S. 155
@@ -3619,6 +3681,9 @@ AGS 2010/5-3, AGS
 2010/5-4
 AGS 2008 S. 92
 AGS 2004 S. 156
+AGS 2016/7-7
+AGS 2016/7-7
+AGS 2016/7-7
 AGS 2010/5-3, AGS
 2010/5-4
 AGS 2012/7-4
@@ -3638,6 +3703,7 @@ AGS 2002 S. 329
 AGS 2012/7-4
 AGS 2012/7-4
 AGS 2012/7-4
+AGS 2016/7-7
 AGS 2012/7-4
 AGS 2005 S. 254
 AGS 2005 S. 254
@@ -3664,15 +3730,15 @@ AGS 2005 S. 568
 AGS 2002 S. 329
 AGS 2012/7-4
 AGS 2002 S. 390
-AGS 2009 S. 303
-AGS 2006 S. 133
-AGS 2006 S. 133
-AGS 2016/4-1
-AGS 2002 S. 329
-AGS 2002 S. 329
 
 401.100
 Element
+§ 67b
+§ 68
+§ 68a
+§ 68a
+§ 69 Abs. 1
+§ 69 Abs. 2
 § 69 Abs. 4
 § 70 Abs. 1
 § 71
@@ -3695,6 +3761,12 @@ Element
 § 75 Abs. 1
 
 Beschluss
+31.03.2009
+02.05.2006
+02.05.2006
+12.01.2016
+11.01.2000
+11.01.2000
 11.01.2000
 11.01.2000
 17.12.2002
@@ -3717,6 +3789,12 @@ Beschluss
 16.03.2010
 
 Inkrafttreten
+01.01.2010
+01.01.2007
+01.01.2007
+01.08.2016
+01.01.2003
+01.01.2003
 01.01.2003
 01.01.2003
 01.01.2005
@@ -3739,6 +3817,12 @@ Inkrafttreten
 01.01.2011
 
 Änderung
+eingefügt
+totalrevidiert
+eingefügt
+aufgehoben
+geändert
+geändert
 geändert
 geändert
 totalrevidiert
@@ -3764,6 +3848,8 @@ geändert
 § 76 Abs. 2
 § 76 Abs. 3
 § 77 Abs. 1
+§ 77 Abs. 1
+§ 77 Abs. 2
 § 77 Abs. 3
 § 77 Abs. 3
 
@@ -3771,6 +3857,8 @@ geändert
 07.03.2000
 01.03.2005
 08.11.2011
+13.09.2016
+13.09.2016
 18.03.2008
 16.03.2010
 
@@ -3778,6 +3866,8 @@ geändert
 01.07.2000
 01.08.2005
 01.08.2013
+01.01.2017
+01.01.2017
 01.01.2009
 01.01.2011
 
@@ -3785,17 +3875,24 @@ geändert
 aufgehoben
 geändert
 geändert
+aufgehoben
+aufgehoben
 geändert
 geändert
 
+§ 77 Abs. 3
+§ 77 Abs. 4
 § 78
 § 80 Abs. 1
 § 80 Abs. 2, lit. c)
 § 82
 § 83
 § 85
+Titel 7.4.
+§ 86 Abs. 1
 § 86a
 § 87
+§ 88 Abs. 1
 § 88 Abs. 1
 § 89 Abs. 1
 § 89 Abs. 2
@@ -3810,15 +3907,20 @@ geändert
 § 91 Abs. 3
 § 91 Abs. 4
 
+13.09.2016
+13.09.2016
 04.12.2007
 01.03.2005
 01.03.2005
 17.12.2002
 01.03.2005
 04.12.2007
+13.09.2016
+13.09.2016
 11.01.2005
 04.12.2007
 01.03.2005
+13.09.2016
 08.11.2011
 08.11.2011
 09.03.1999
@@ -3832,15 +3934,20 @@ geändert
 08.11.2011
 08.11.2011
 
+01.01.2017
+01.01.2017
 01.01.2009
 01.08.2005
 01.08.2005
 01.01.2005
 01.08.2005
 01.01.2009
+01.01.2017
+01.01.2017
 01.08.2005
 01.01.2009
 01.08.2005
+01.01.2017
 01.08.2013
 01.08.2013
 01.08.1999
@@ -3854,15 +3961,20 @@ geändert
 01.08.2013
 01.08.2013
 
+geändert
+eingefügt
 totalrevidiert
 geändert
 eingefügt
 aufgehoben
 aufgehoben
 totalrevidiert
+geändert
+geändert
 totalrevidiert
 aufgehoben
 geändert
+aufgehoben
 aufgehoben
 geändert
 geändert
@@ -3877,6 +3989,12 @@ aufgehoben
 aufgehoben
 
 AGS Fundstelle
+AGS 2009 S. 303
+AGS 2006 S. 133
+AGS 2006 S. 133
+AGS 2016/4-1
+AGS 2002 S. 329
+AGS 2002 S. 329
 AGS 2002 S. 329
 AGS 2002 S. 329
 AGS 2004 S. 157
@@ -3902,18 +4020,25 @@ AGS 2005 S. 254
 AGS 2000 S. 89
 AGS 2005 S. 254
 AGS 2012/7-4
+AGS 2016/7-7
+AGS 2016/7-7
 AGS 2008 S. 416
 AGS 2010/5-3, AGS
 2010/5-4
+AGS 2016/7-7
+AGS 2016/7-7
 AGS 2008 S. 363
 AGS 2005 S. 254
 AGS 2005 S. 254
 AGS 2004 S. 157
 AGS 2005 S. 254
 AGS 2008 S. 363
+AGS 2016/7-7
+AGS 2016/7-7
 AGS 2005 S. 230
 AGS 2008 S. 363
 AGS 2005 S. 254
+AGS 2016/7-7
 AGS 2012/7-4
 AGS 2012/7-4
 AGS 1999 S. 119
