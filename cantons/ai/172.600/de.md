@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "172.600"
 title: "Verwaltungsverfahrensgesetz"
 lang: "de"
-version: "2014-04-27"
-source: "https://www.lexfind.ch/tolv/5175/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/5176/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1394"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – April 2014
+Gesetzessammlung Appenzell I. Rh. – April 2016
 1
 
 172.600
@@ -57,14 +57,14 @@ Einspracheentscheide, Rekursentscheide, Entscheide im Rahmen einer Revision
 und die Erläuterung.
 
 1 Mit Revisionen vom 29. April 2001, 27. April 2003, 30. April 2006, 29. April 2007, 27. April 2008,
-26. April 2009, 29. April 2012 und 27. April 2014.
+26. April 2009, 29. April 2012, 27. April 2014 und 24. April 2016.
 2 Abgeändert (Abs. 2) durch GöB vom 29. April 2001 (Inkrafttreten: 1. Januar 2002). Abgeändert
 (Abs. 2) durch EG StPO vom 26. April 2009 (Inkrafttreten: 1. Januar 2011).
 
 Verfügungen
 a. Begriff
 
-Gesetzessammlung Appenzell I. Rh. – April 2014
+Gesetzessammlung Appenzell I. Rh. – April 2016
 
 172.600
 
@@ -127,7 +127,7 @@ Rechtsmittel gegen die Verfügung zusteht.
 
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
-Gesetzessammlung Appenzell I. Rh. – April 2014
+Gesetzessammlung Appenzell I. Rh. – April 2016
 3
 
 172.600
@@ -188,7 +188,7 @@ b) bei Bezirksräten aus dem gemäss der Aufzählung von Art. 15 Abs. 1 KV nachf
 
 Ausstand
 
-Gesetzessammlung Appenzell I. Rh. – April 2014
+Gesetzessammlung Appenzell I. Rh. – April 2016
 
 172.600
 
@@ -260,7 +260,7 @@ ein einzelnes Mitglied oder einen Angestellten vornehmen lassen.
 1 Angefügt (Abs. 2) durch Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 29. April
 2012 (Inkrafttreten: 1. Januar 2013).
 
-Gesetzessammlung Appenzell I. Rh. – April 2014
+Gesetzessammlung Appenzell I. Rh. – April 2016
 5
 
 172.600
@@ -321,7 +321,7 @@ sich auf neue Tatsachen, Beweismittel und Vorschriften berufen.
 
 Neue Vorbringen
 
-Gesetzessammlung Appenzell I. Rh. – April 2014
+Gesetzessammlung Appenzell I. Rh. – April 2016
 
 172.600
 
@@ -391,7 +391,7 @@ Erleidet jemand, der im Vertrauen auf die widerrufene Verfügung gutgläubig Auf
 1 Abgeändert (Abs. 3) durch Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 29. April
 2012 (Inkrafttreten: 1. Januar 2013).
 
-Gesetzessammlung Appenzell I. Rh. – April 2014
+Gesetzessammlung Appenzell I. Rh. – April 2016
 7
 
 172.600
@@ -460,7 +460,7 @@ Vertreter unverschuldet abgehalten worden ist, innert der Frist zu handeln, binn
 
 c. Wiederherstellung
 
-Gesetzessammlung Appenzell I. Rh. – April 2014
+Gesetzessammlung Appenzell I. Rh. – April 2016
 
 172.600
 
@@ -528,7 +528,7 @@ d. Entzug
 
 Die Bewilligung zur unentgeltlichen Rechtspflege wird entzogen, soweit die Voraussetzungen nicht erfüllt waren oder im Laufe des Verfahrens dahinfallen.
 
-Gesetzessammlung Appenzell I. Rh. – April 2014
+Gesetzessammlung Appenzell I. Rh. – April 2016
 9
 
 172.600
@@ -580,7 +580,7 @@ vorgeschriebene Beschwerdefrist angegeben, so ist die Beschwerde zulässig bis
 
 Form und Frist
 
-Gesetzessammlung Appenzell I. Rh. – April 2014
+Gesetzessammlung Appenzell I. Rh. – April 2016
 
 172.600
 
@@ -593,12 +593,12 @@ Beilagen
 
 Der Rechtsschrift ist die angefochtene Verfügung samt allfälligen Beweismitteln
 beizulegen. Soweit dies nicht möglich ist, sind sie zu bezeichnen.
+Art. 41
 
 Mängel
 
 1
 
-Art. 41
 Fehlen in einer Rechtsschrift Antrag, Darstellung des Sachverhaltes, Begründung,
 Unterschrift oder die gesetzlichen Beilagen, so fordert die Rechtsmittelbehörde den
 Einsprecher bzw. den Rekurrenten unter Ansetzung einer Frist zur Ergänzung auf.
@@ -642,7 +642,7 @@ eine gütliche Verständigung zu erreichen.
 
 1 Abgeändert (Abs. 3 und 4) durch LdsgB vom 29. April 2012 (Inkrafttreten: 1. August 2012).
 
-Gesetzessammlung Appenzell I. Rh. – April 2014
+Gesetzessammlung Appenzell I. Rh. – April 2016
 11
 
 172.600
@@ -708,7 +708,7 @@ Soweit dieser Abschnitt nichts anderes bestimmt, richtet sich das Rechtsmittelve
 Ergänzende
 Vorschriften
 
-Gesetzessammlung Appenzell I. Rh. – April 2014
+Gesetzessammlung Appenzell I. Rh. – April 2016
 
 172.600
 
@@ -733,7 +733,8 @@ und Planungszonen;
 c) Auf dem Gebiet des Umweltschutzrechts:
 beim Bezirksrat gegen die Zuordnung von Empfindlichkeitsstufen.
 d) Auf dem Gebiete der Wasserbaugesetzgebung:
-beim zuständigen Departement gegen Pläne betreffend die Verbauung öffentlicher Gewässer und die entsprechenden Perimeterpläne.
+beim zuständigen Departement gegen Pläne betreffend die Verbauung öffentlicher Gewässer, entsprechende Perimeterpläne und Pläne zur Festlegung oder
+Änderung von Gewässerraumlinien.
 e) Auf dem Gebiete des Gewässerschutzrechts:
 beim Bau- und Umweltdepartement gegen Schutzzonenpläne und -reglemente
 sowie Perimeterpläne.
@@ -752,8 +753,9 @@ Mit Einsprache kann eine Überprüfung einer Verfügung bei der verfügenden Beh
 
 1 Abgeändert (Abs. 1 lit. d) durch Wasserbaugesetz vom 29. April 2001 (Inkrafttreten: 1. Januar
 2002). Abgeändert (Abs. 1 lit. b) durch Baugesetz vom 29. April 2012 (Inkrafttreten: 1. Januar 2013).
+Abgeändert (Abs. 1 lit. d) durch LdsgB vom 24. April 2016 (Inkrafttreten: 1. Januar 2017).
 
-Gesetzessammlung Appenzell I. Rh. – April 2014
+Gesetzessammlung Appenzell I. Rh. – April 2016
 13
 
 172.600
@@ -817,7 +819,7 @@ durch LdsgB vom 27. April 2008.
 
 Erläuterung
 
-Gesetzessammlung Appenzell I. Rh. – April 2014
+Gesetzessammlung Appenzell I. Rh. – April 2016
 
 172.600
 
@@ -875,7 +877,7 @@ geltend gemacht wird, ist an keine Frist gebunden.
 
 1 Abgeändert durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – April 2014
+Gesetzessammlung Appenzell I. Rh. – April 2016
 15
 
 172.600
@@ -941,7 +943,7 @@ Die Verwaltungsbehörde kann die für den Fall des Ungehorsams gesetzlich vorges
 Androhung der
 Ungehorsamsstrafe
 
-Gesetzessammlung Appenzell I. Rh. – April 2014
+Gesetzessammlung Appenzell I. Rh. – April 2016
 
 172.600
 
