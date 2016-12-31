@@ -3,200 +3,162 @@ jurisdiction: "NE"
 number: "150.20"
 title: "Loi sur la publication des actes officiels"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/62589/fr"
+version: "2017-01-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/150.20.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11839"
-format: "pdf"
+format: "portal-html"
 ---
 
-150.20
-20
-mars
-1972
+27 septembre 2016
 
-Loi
-sur la publication des actes officiels
+Loi sur la publication des actes officiels (LPAO)
 
-Etat au
-er
-1 janvier 2015
+[^1]
+
+État au 1<sup>er</sup> janvier 2017
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-sur la proposition du Conseil d'Etat,
-décrète:
 
-1. Publication
-a) Feuille officielle
+sur la proposition du Conseil d'État, du 25 avril 2016,
 
-Article premier 1La Feuille officielle de la République et Canton de Neuchâtel
-donne la publicité légale aux actes officiels des autorités cantonales.
-2
+décrète :
 
-Dans les cas non réglés par la loi, l'étendue de la publication d'un acte officiel
-est fixée par l'autorité dont il émane.
-3
+# TITRE I Dispositions générales
 
-La production du numéro de la Feuille officielle contenant une insertion, suffit
-pour faire la preuve de cette publicité.
-b) Autres moyens
+###### Article premier Objet
 
-Art. 2 1Si des circonstances particulières empêchent de publier en temps utile
-dans la Feuille officielle l'acte d'une autorité cantonale, cet acte peut être porté
-à la connaissance du public par voie d'affichage ou par tout autre moyen
-approprié.
-2
+La présente loi régit la publication de la Feuille officielle de la République et Canton de Neuchâtel (ci-après : la Feuille officielle) et du Recueil systématique de la législation neuchâteloise (ci-après : le Recueil systématique).
 
-Sous peine d'être considéré comme non avenu, l'acte doit toutefois, dans les
-cinq jours au plus tard à compter de la date de son entrée en vigueur, être
-publié dans la Feuille officielle.
-c) Effets
+###### Art. 2 Publication électronique
 
-Art. 3 1Les actes insérés dans la Feuille officielle sont opposables aux tiers le
-jour suivant leur publication.
-2
+La publication au sens de la présente loi est effectuée de manière numérique.
 
-Si, en vertu de l'article 2, cet acte a été porté à la connaissance du public
-d'une manière autre que l'insertion dans la Feuille officielle, tout tiers peut
-apporter la preuve qu'il n'a pas eu connaissance de l'acte en question et n'a pu
-en avoir connaissance malgré tous les soins auxquels il était tenu.
-2. Feuille officielle
-a) Parution
+# TITRE II Feuille officielle
 
-Art. 4 1Les avis officiels à insérer dans la Feuille officielle sont remis à la
-chancellerie d'Etat, qui les classe et les envoie à l'impression.
-2
+###### Art. 3 En général
 
-La Feuille officielle paraît chaque semaine.
+<sup>1</sup> La Feuille officielle donne la publicité légale aux actes officiels des autorités cantonales et communales.
 
-3
+<sup>2</sup> Elle paraît chaque vendredi ou, en cas de féries, le jour ouvrable qui le précède.
 
-Le Conseil d'Etat fixe le nombre des numéros hebdomadaires.
+<sup>3</sup> Elle est publiée par la chancellerie d'État.
 
-b) Affermage
+###### Art. 4 Contenu
 
-Art. 5 1La publication de la Feuille officielle est adjugée à ferme par le Conseil
-d'Etat ensuite d'une soumission.
-2
+<sup>1</sup> Sont publiés dans la Feuille officielle :
 
-Une convention passée entre le Conseil d'Etat et le fermier fixe:
+- a) tout acte normatif de portée générale et abstraite émanant d'une autorité cantonale ou communale ;
+- b) les décrets relatifs au budget et aux comptes de l'État ;
+- c) les autres publications imposées par le droit fédéral, cantonal et communal.
 
-a) le tarif auxquels sont payés les avis officiels;
-b) le prix des abonnements et de la vente au numéro;
-RLN IV 829
+<sup>2</sup> Dans les cas non réglés par la loi, le contenu et la fréquence de la publication d'un acte officiel sont précisés par l'autorité ou l'administration dont il émane.
 
-1
+<sup>3</sup> Le Conseil d'État précise le champ d'application de la lettre *a*.
 
-150.20
-c) la mesure dans laquelle la Feuille officielle peut contenir des annonces
-commerciales ou des avis privés;
-d) les autres conditions d'insertion et de publication de la Feuille officielle.
-c) Conservation
+###### Art. 5 Autres moyens de publication
 
-Art. 61) 1La Feuille officielle est conservée dans chaque département de
-l'administration cantonale, à la chancellerie d'Etat, aux archives de l'Etat, dans
-les greffes des tribunaux et dans les offices de poursuites et faillites.
-2
+<sup>1</sup> Si des circonstances particulières empêchent de publier en temps utile dans la Feuille officielle l'acte d'une autorité cantonale ou d'une autorité communale, cet acte peut être porté à la connaissance du public par voie d'affichage ou par tout autre moyen approprié.
 
-Sont tenus de s'abonner à la Feuille officielle:
+<sup>2</sup> Sous peine d'être considéré comme non avenu, l'acte doit toutefois être publié dans la prochaine édition de la Feuille officielle.
 
-a) les communes;
-b) les avocats et les notaires qui exercent leur profession pour leur propre
-compte dans le canton;
-c) les titulaires d'une autorisation de tenir un établissement public délivrée en
-application de la loi sur la police du commerce (LPCom), du 18 février
-20142), sous réserve des exceptions prévues par le Conseil d'Etat.
-Art. 73)
-3. Recueil
-systématique
-de la législation
-neuchâteloise
-a) Forme
+###### Art. 6 Effets
 
-Art. 8 1Le Conseil d'Etat publie un Recueil systématique de la législation
-neuchâteloise sur feuillets mobiles.
-2
+<sup>1</sup> Les actes insérés dans la Feuille officielle sont réputés avoir été portés à la connaissance de leur destinataire ou du public le jour de leur publication.
 
-Ce recueil est mis à jour plusieurs fois par an.
+<sup>2</sup> Si, en vertu de l'article 5, cet acte a été porté à la connaissance du public d'une manière autre que l'insertion dans la Feuille officielle, tout tiers peut apporter la preuve qu'il n'a pas eu connaissance de l'acte en question et n'a pu en avoir connaissance malgré tous les soins auxquels il était tenu.
 
-3
+<sup>3</sup> La production d'une copie certifiée conforme d'une publication suffit pour faire la preuve de cette publicité.
 
-Les modifications apportées aux textes publiés dans le recueil systématique
-sont indiquées dans le corps même de ces textes.
-b) Contenu
+<sup>4</sup> La copie certifiée conforme d'une publication dans la Feuille officielle est délivrée par la chancellerie d'État, moyennant un émolument fixé par le Conseil d'État.
 
-Art. 8a4) 1Le recueil systématique contient toutes les prescriptions de droit
-cantonal qui sont de portée générale, sont édictées pour une durée
-indéterminée ou supérieure à une année et émanent du peuple, du Grand
-Conseil, du Conseil d'Etat, d'un département de l'administration cantonale ou
-d'une autorité judiciaire.
-2
+###### Art. 7 Abonnement
 
-Sont considérées comme de portée générale les normes abstraites qui
-imposent des obligations ou confèrent des droits à un nombre indéterminé de
-personnes physiques ou morales, ainsi que les normes qui règlent
-l'organisation, la compétence ou les tâches des autorités ou qui fixent une
-procédure.
-3
+<sup>1</sup> Toute personne peut souscrire un abonnement à la Feuille officielle ou acquérir au numéro l'édition courante.
 
-N'entrent notamment pas dans cette catégorie les actes qui:
+<sup>2</sup> Le Conseil d'État en fixe le prix.
 
-a) concernent une personne privée ou une commune considérée isolément;
-b) ne s'appliquent qu'à l'occasion d'un événement déterminé;
-c) se rapportent à une chose ou à un lieu considéré isolément;
-d) concernent l'applicabilité d'un texte ou d'un plan déterminé;
-e) ont trait à la gestion financière de l'Etat ou de ses établissements;
-f) règlent des questions de détail relatives au fonctionnement des services de
-l'administration cantonale ou des établissements de l'Etat.
-1)
+<sup>3</sup> Les membres du Grand Conseil, les services de l'État, les autorités judiciaires et les communes sont abonnés d'office et gratuitement.
 
-2)
-3)
-4)
+###### Art. 8 Consultation
 
-2
+Toute personne peut consulter gratuitement la Feuille officielle auprès des communes et de la chancellerie d'État selon les modalités définies par le Conseil d'État.
 
-er
+###### Art. 9 Insertion et tarifs
 
-Teneur selon L du 25 juin 1990 (RLN XV 145) avec effet au 1 janvier 1991 et L du 18 février
-er
-2014 (RSN 933.10; FO 2014 N° 11) avec effet au 1 janvier 2015
-RSN 941.01
-o
-Abrogé par L du 16 novembre 1992 (FO 1992 N 91)
-o
-Teneur selon L du 16 novembre 1992 (FO 1992 N 91)
+<sup>1</sup> Les avis à insérer dans la Feuille officielle sont remis à la chancellerie d'État, selon les modalités définies par le Conseil d'État.
 
-150.20
-4
+<sup>2</sup> Le Conseil d'État fixe les tarifs des insertions.
 
-Les traités et les conventions signés par l'Etat ne sont publiés que dans la
-mesure où ils confèrent un droit ou imposent une obligation à une personne
-autre que le cocontractant.
-4. Disposition
-commune
+###### Art. 10 Protection des données – a) maître de fichier
 
-Art. 8b5) En cas de divergence entre un texte porté à la connaissance du
-public par la voie de la Feuille officielle et un texte publié dans le Recueil
-systématique de la législation neuchâteloise, la priorité est accordée au
-premier de ces textes.
+La chancellerie d'État est maître de fichier au sens de l'article 14, lettre *f* de la convention intercantonale relative à la protection des données et à la transparence dans les cantons du Jura et de Neuchâtel (CPDT-JUNE), du 9 mai 2012[^2].
 
-5. Dispositions
-finales
-a) Prescriptions
-abrogées
+###### Art. 11 b) conservation et archivage
 
-Art. 9 La loi sur la Feuille officielle, du 28 octobre 1925, est abrogée.
+<sup>1</sup> Chaque édition de la Feuille officielle demeure accessible sans limite de temps.
 
-b) Promulgation et Art. 10 Le Conseil d'Etat est chargé de pourvoir, s'il y a lieu, après les
-exécution
-formalités du référendum, à la promulgation et à l'exécution de la présente loi.
+<sup>2</sup> Elle est en outre archivée conformément à la loi sur l'archivage (LArch), du 22 février 2011[^3].
 
-Loi promulguée par le Conseil d'Etat le 19 mai 1972, avec effet immédiat.
+###### Art. 12 c) données personnelles
 
-5)
+<sup>1</sup> La chancellerie d'État supprime de la Feuille officielle ou anonymise tous les 6 mois les publications contenant des noms de personnes insérées plus de 18 mois auparavant.
 
-o
+<sup>2</sup> Le destinataire d'une publication supprimée ou anonymisée ainsi que l'autorité ou l'administration qui y a procédé peuvent en obtenir en tout temps une copie conforme au sens de l'article 6, alinéas 3 et 4.
 
-Teneur selon L du 16 novembre 1992 (FO 1992 N 91)
+<sup>3</sup> La convention intercantonale relative à la protection des données et à la transparence dans les cantons du Jura et de Neuchâtel (CPDT-JUNE) est applicable pour le surplus.
 
-3
+# TITRE III Recueil systématique
+
+###### Art. 13 En général
+
+<sup>1</sup> Le Conseil d'État publie le Recueil systématique sous forme numérique.
+
+<sup>2</sup> Ce Recueil systématique est mis à jour plusieurs fois par an.
+
+###### Art. 14 Contenu
+
+<sup>1</sup> Le Recueil systématique contient toutes les dispositions de droit cantonal qui sont de portée générale, sont édictées pour une durée indéterminée ou supérieure à une année et émanent du peuple, du Grand Conseil, du Conseil d'État, d'un département de l'administration cantonale ou d'une autorité judiciaire.
+
+<sup>2</sup> Sont considérées comme de portée générale les normes abstraites qui imposent des obligations ou confèrent des droits à un nombre indéterminé de personnes physiques ou morales, ainsi que les normes qui règlent l'organisation, la compétence ou les tâches des autorités ou qui fixent une procédure.
+
+<sup>3</sup> N'entrent notamment pas dans cette catégorie les actes qui :
+
+- a) concernent une personne privée ou une commune considérée isolément ;
+- b) ne s'appliquent qu'à l'occasion d'un événement déterminé ;
+- c) se rapportent à une chose ou à un lieu considéré isolément ;
+- d) concernent l'applicabilité d'un texte ou d'un plan déterminé ;
+- e) ont trait à la gestion financière de l'État ou de ses établissements ;
+- f) règlent des questions de détail relatives au fonctionnement des services de l'administration cantonale ou des établissements de l'État.
+
+<sup>4</sup> Les traités et les conventions signés par l'État ne sont publiés que dans la mesure où ils confèrent un droit ou imposent une obligation à une personne autre que le cocontractant.
+
+###### Art. 15 Modification des textes publiés
+
+Les modifications apportées aux textes publiés dans le Recueil systématique sont indiquées dans le corps même de ces textes.
+
+###### Art. 16 Primauté de la Feuille officielle
+
+En cas de divergence entre un texte porté à la connaissance du public par la voie de la Feuille officielle et un texte publié dans le Recueil systématique, le premier de ces textes fait foi.
+
+# TITRE IV Dispositions finales
+
+###### Art. 17 Abrogation
+
+La loi sur la publication des actes officiels, du 20 mars 1972[^4], est abrogée.
+
+###### Art. 18 Référendum
+
+La présente loi est soumise au référendum facultatif.
+
+###### Art. 19 Promulgation et entrée en vigueur
+
+<sup>1</sup> Le Conseil d'État pourvoit, s'il y a lieu, à la promulgation de la présente loi.
+
+<sup>2</sup> La loi entre en vigueur le 1<sup>er</sup> janvier 2017.
+
+Loi promulguée par le Conseil d'État le 16 novembre 2016.
+
+[^1]: FO 2016 No 42
+[^2]: RSN 150.30
+[^3]: RSN 442.20
+[^4]: RLN IV 829
