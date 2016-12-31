@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "151.10"
 title: "Loi d'organisation du Grand Conseil"
 lang: "fr"
-version: "2016-05-24"
-source: "https://www.lexfind.ch/tolv/61238/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/61239/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11572"
 format: "pdf"
 ---
@@ -17,8 +17,9 @@ octobre
 Loi
 d'organisation du Grand Conseil (OGC)
 
-État au
-24 mai 2016
+Etat au
+er
+1 janvier 2017
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 52 à 65 et 79 à 82 de la Constitution de la République et Canton
@@ -4381,10 +4382,6 @@ Art. 325 Les élections des membres de la magistrature de l'ordre judiciaire
 sont soumises aux dispositions de la loi sur la haute surveillance, LHS et de
 l'article 321.
 
-CHAPITRE 3
-Membres assesseurs et assesseurs suppléants du Tribunal pénal
-des mineurs
-
 29)
 
 er
@@ -4399,6 +4396,9 @@ Abrogé par L du 21 mars 2016 (FO 2016 N° 14) avec effet au 11 mai 2016
 52
 
 151.10
+CHAPITRE 3
+Membres assesseurs et assesseurs suppléants du Tribunal pénal
+des mineurs
 Art. 326 Les articles 321 à 324 s'appliquent à l'élection et à la réélection des
 membres assesseurs et assesseurs suppléants du Tribunal pénal des
 mineurs.
@@ -4451,12 +4451,6 @@ provisoire
 
 Art. 326c35) 1Dès que la procédure de destitution est engagée, le Grand
 Conseil peut, par un décret voté à la majorité de trois quarts de ses membres,
-prononcer la suspension provisoire du membre du Conseil d'Etat, avec ou
-sans privation de traitement.
-2
-
-Si le Grand Conseil renonce ensuite à le destituer, le membre du Conseil
-d'Etat a droit au versement du traitement dont il a le cas échéant été privé.
 
 32)
 
@@ -4475,6 +4469,12 @@ janvier 2015 (FO 2015 N° 3) avec effet au 30 novembre 2014
 53
 
 151.10
+prononcer la suspension provisoire du membre du Conseil d'Etat, avec ou
+sans privation de traitement.
+2
+
+Si le Grand Conseil renonce ensuite à le destituer, le membre du Conseil
+d'Etat a droit au versement du traitement dont il a le cas échéant été privé.
 Dissolution du
 Conseil d'Etat
 
@@ -4528,21 +4528,6 @@ leur mandat et à couvrir les frais liés à leur fonction.
 
 Elles ne sont pas des subventions.
 
-Indemnités de
-présence:
-1. Principe
-
-Art. 328 1Chaque membre et membre suppléant du Grand Conseil reçoit une
-indemnité de présence pour chaque séance du Grand Conseil, du bureau,
-d’une commission ou d’un groupe parlementaire à laquelle il participe.
-2
-
-L’indemnité est de 200 francs par séance.
-
-3
-
-Lorsque la séance dure moins de deux heures, l’indemnité est de 100 francs.
-
 36)
 
 Introduit par D accepté en votation populaire du 30 novembre 2014; L promulguée le 19
@@ -4562,6 +4547,21 @@ janvier 2015 (FO 2015 N° 3) avec effet au 30 novembre 2014
 54
 
 151.10
+Indemnités de
+présence:
+1. Principe
+
+Art. 328 1Chaque membre et membre suppléant du Grand Conseil reçoit une
+indemnité de présence pour chaque séance du Grand Conseil, du bureau,
+d’une commission ou d’un groupe parlementaire à laquelle il participe.
+2
+
+L’indemnité est de 200 francs par séance.
+
+3
+
+Lorsque la séance dure moins de deux heures, l’indemnité est de 100 francs.
+
 4
 
 L'indemnité couvre de manière forfaitaire le temps passé à la préparation de
@@ -4615,18 +4615,35 @@ déplacement:
 1. Indemnité
 kilométrique
 
-Art. 332 1Chaque membre et membre suppléant du Grand Conseil reçoit une
-indemnité kilométrique de déplacement, indépendante du mode de
+Art. 33243) 1Chaque membre et membre suppléant du Grand Conseil reçoit
+une indemnité kilométrique de déplacement, indépendante du mode de
 déplacement, pour chaque séance du Grand Conseil, du bureau ou d’une
 commission à laquelle il participe.
 2
 
 Cette indemnité est fixée selon le barème applicable aux titulaires de
 fonctions publiques, sauf dispositions contraires de la présente loi.
+2bis
+
+L’indemnité est plafonnée à la valeur de l’abonnement annuel de la
+Communauté tarifaire neuchâteloise «Onde verte» adulte, 2e classe, pour le
+maximum du nombre de zones existantes.
 3
 
 Le bureau peut accorder des indemnités supplémentaires de déplacement si
 elles sont justifiées.
+41)
+
+Teneur selon L du 21 mars 2016 (FO 2016 N° 14) avec effet au 11 mai 2016
+Teneur selon L du 21 mars 2016 (FO 2016 N° 14) avec effet au 11 mai 2016
+43)
+er
+Teneur selon L du 7 décembre 2016 (FO 2016 N° 51) avec effet au 1 janvier 2017
+42)
+
+55
+
+151.10
 2. Indemnité
 forfaitaire pour
 séances de
@@ -4643,25 +4660,16 @@ Le bureau en fixe le montant sur proposition du secrétariat général.
 
 L'article 330, alinéa 2, est applicable.
 
-41)
-42)
-
-Teneur selon L du 21 mars 2016 (FO 2016 N° 14) avec effet au 11 mai 2016
-Teneur selon L du 21 mars 2016 (FO 2016 N° 14) avec effet au 11 mai 2016
-
-55
-
-151.10
 3. Bons d'achat
 d'abonnements
 
-Art. 334 1Chaque membre et membre suppléant du Grand Conseil peut
+Art. 33444) 1Chaque membre et membre suppléant du Grand Conseil peut
 renoncer à l'indemnité kilométrique de déplacement au profit de bons
 permettant l'achat d'abonnements d'entreprises de transports publics.
 2
 
-La valeur des bons correspond à 1,5 fois l'indemnité kilométrique de
-déplacement.
+La valeur des bons correspond à l’indemnité kilométrique de déplacement.
+
 3
 
 La renonciation à l'indemnité kilométrique est communiquée par courrier
@@ -4722,6 +4730,15 @@ Art. 340 Le bureau statue définitivement en matière d'indemnités, notamment
 en cas de litige sur le montant, le versement, la réduction ou la suppression
 d’une indemnité
 
+44)
+
+56
+
+er
+
+Teneur selon L du 7 décembre 2016 (FO 2016 N° 51) avec effet au 1 janvier 2017
+
+151.10
 Règlement
 
 Art. 341 1Le bureau peut édicter un règlement en matière d’indemnisation
@@ -4731,16 +4748,13 @@ des membres et membres suppléants du Grand Conseil.
 Ce règlement peut prévoir d'autres règles que celles qui prévalent pour la
 fixation des indemnités qui sont versées aux titulaires de fonctions publiques.
 
-56
-
-151.10
 CHAPITRE 2
 Indemnisation des groupes parlementaires
-Indemnité annuelle Art. 34243)
+Indemnité annuelle Art. 34245)
 Versement et droit
 aux indemnités
 
-Art. 34344)
+Art. 34346)
 
 Conditions de
 versement des
@@ -4748,8 +4762,8 @@ indemnités
 Nature des
 indemnités
 
-Art. 34445)
-Art. 34546)
+Art. 34447)
+Art. 34548)
 
 CHAPITRE 3
 Indexation des indemnités
@@ -4774,7 +4788,7 @@ Comptes de bilan
 et de profits et
 pertes
 
-Art. 34747)
+Art. 34749)
 
 TITRE 16
 Commission d'enquête parlementaire
@@ -4787,34 +4801,13 @@ parlementaire (CEP) (ci-après: commission d'enquête) peut être instituée pou
 établir les faits, réunir d'autres moyens d'appréciation, porter une appréciation
 politique et formuler des propositions.
 
-Initiative
-
-Art. 349 L'initiative de proposer la constitution d'une commission d'enquête
-appartient à chaque membre du Grand Conseil, au bureau, aux groupes et aux
-commissions.
-
-1
-
-2
-
-Après audition en plénum du président ou de la présidente du Conseil d'Etat
-ou de l'un de ses membres désigné à cet effet, la commission d'enquête est
-instituée par un décret.
-43)
-
-er
-
-er
-
-Abrogé par L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2015
-er
-er
-Abrogé par L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2015
 45)
+
 er
+
 er
+
 Abrogé par L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2015
-46)
 er
 er
 Abrogé par L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2015
@@ -4822,11 +4815,31 @@ Abrogé par L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2015
 er
 er
 Abrogé par L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2015
-44)
+48)
+er
+er
+Abrogé par L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2015
+49)
+er
+er
+Abrogé par L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2015
+46)
 
 57
 
 151.10
+Initiative
+
+1
+
+Art. 349 L'initiative de proposer la constitution d'une commission d'enquête
+appartient à chaque membre du Grand Conseil, au bureau, aux groupes et aux
+commissions.
+2
+
+Après audition en plénum du président ou de la présidente du Conseil d'Etat
+ou de l'un de ses membres désigné à cet effet, la commission d'enquête est
+instituée par un décret.
 Composition
 
 1
@@ -4894,9 +4907,13 @@ ou de membre suppléant du Grand Conseil (art. 33 LDP).
 
 2. Sur requête
 
+58
+
 Art. 354 1Les personnes touchées peuvent demander la récusation de l'un ou
 plusieurs membres de la commission d'enquête si les conditions de l'article
 353 sont réalisées.
+
+151.10
 2
 
 La demande de récusation doit être présentée sans délai à la commission
@@ -4909,10 +4926,6 @@ La commission d'enquête se prononce sur la demande de récusation.
 
 Si elle admet le bien-fondé de la demande, elle récuse le ou les membres
 concernés.
-
-58
-
-151.10
 Conséquences de
 la violation des
 règles sur la
@@ -4989,6 +5002,10 @@ l’exigent.
 Dans ce cas, elle lui communique oralement ou par écrit l’essentiel du
 contenu de ces auditions ou de ces pièces et lui donne la possibilité de
 s’exprimer à leur sujet.
+
+59
+
+151.10
 3
 
 Le contenu des auditions ou des pièces qui n’ont pas été portées à la
@@ -4999,10 +5016,6 @@ défaveur du représenté.
 La consultation par le représentant du Conseil d'Etat de ses propres
 mémoires, des documents qu'il a produits et des procès-verbaux relatifs aux
 déclarations qu'il a faites ne peut pas lui être refusée.
-
-59
-
-151.10
 3. Copies des
 pièces du
 
@@ -5081,6 +5094,10 @@ l'obligation de garder le secret.
 
 Il en est de même pour toutes les personnes qui, à n'importe quel titre, ont eu
 connaissance des pièces du dossier.
+
+60
+
+151.10
 3
 
 Le secret porte sur l'ensemble des éléments et des faits du dossier constitué
@@ -5092,12 +5109,8 @@ sont plus secret dès que ledit rapport est rendu public.
 Effets sur d'autres
 procédures
 
-60
-
 Art. 366 1Lorsque le Grand Conseil a décidé d'instituer une commission
 d'enquête, aucune autre commission n'est plus autorisée à procéder à des
-
-151.10
 investigations sur les événements qui font l'objet des missions confiées à cette
 commission.
 2
@@ -5159,20 +5172,18 @@ Droit supplétif
 Art. 370 Sont applicables à titre de droit supplétif:
 1. les articles 64 à79;
 2. les articles 15 à 19 de la loi sur la procédure et la juridiction administrative
-(LPJA), du 27 juin 197948), relatifs au témoignage et à la production de
+(LPJA), du 27 juin 197950), relatifs au témoignage et à la production de
 documents;
-3. les dispositions des articles 292 et 309 du code pénal suisse, du 21
-décembre 193749).
-
-48)
-49)
+50)
 
 RSN 152.130
-RS 311.0
 
 61
 
 151.10
+3. les dispositions des articles 292 et 309 du code pénal suisse, du 21
+décembre 193751).
+
 TITRE 17
 Dispositions transitoires
 Bénéfice du statut
@@ -5240,12 +5251,16 @@ en vigueur au moment de leur prise en considération.
 
 Les autres motions et postulats en suspens sont soumis au nouveau droit.
 
+51)
+
 62
+
+RS 311.0
 
 151.10
 TITRE 18
 Dispositions finales
-Abrogation du droit Art. 376 La loi d'organisation du Grand Conseil (OGC), du 22 mars 199350),
+Abrogation du droit Art. 376 La loi d'organisation du Grand Conseil (OGC), du 22 mars 199352),
 en vigueur
 est abrogée.
 Projets de loi
@@ -5278,21 +5293,27 @@ La loi entre en vigueur dans sa totalité le 28 mai 2013.
 
 Loi promulguée par le Conseil d'Etat le 3 décembre 2012.
 
-Modification temporaire selon la loi du 4 décembre 201251)
+Modification temporaire selon la loi du 4 décembre 201253)
 
-Modification temporaire selon la loi du 1er décembre 201552)
+Modification temporaire selon la loi du 1er décembre 201554)
 Pour l'année de législature 2016-2017, l'indemnité annuelle prévue à l'article
 331, alinéa 3, est fixée à 500 francs.
 
-50)
+Modification temporaire selon la loi du 7 décembre 201655)
+Pour l'année 2017, le montant des indemnités prévues à l'article 328, alinéas 2
+et 3, est diminué de 2,5%.
+
+52)
 
 FO 1993 N° 26
 er
 er
 Abrogé par L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2015
-52)
+54)
 FO 2015 N° 50
-51)
+55)
+FO 2016 N° 51
+53)
 
 63
 
@@ -5305,7 +5326,7 @@ PREMIER
 CHAPITRE
 PREMIER
 
-DISPOSITIONS GENERALES
+DISPOSITIONS GÉNÉRALES
 PRINCIPES
 Objet et champ d'application
 Caractère politique prépondérant des décisions
@@ -5358,7 +5379,7 @@ Initiative:
 3
 4
 
-INCOMPATIBILITES DE FONCTION
+INCOMPATIBILITÉS DE FONCTION
 
 Du Grand Conseil
 Des membres du Grand Conseil:
@@ -5399,7 +5420,7 @@ Articles
 151.10
 TITRE VI
 
-SUPPLEANCE
+SUPPLÉANCE
 Principe
 1. Sessions du Grand Conseil
 2. Commissions
@@ -5443,17 +5464,17 @@ l'administration:
 37
 38
 
-CHAPITRE 2 LIENS D'INTERETS
+CHAPITRE 2 LIENS D'INTÉRÊTS
 Obligation d'indiquer les liens d'intérêts
 Registre des liens d'intérêts
 
-CHAPITRE 3 IMMUNITE
+CHAPITRE 3 IMMUNITÉ
 
 39
 40
 41
 
-CHAPITRE 4 RECUSATION
+CHAPITRE 4 RÉCUSATION
 Principe
 Exceptions
 Procédure
@@ -5479,7 +5500,7 @@ ORGANES DU GRAND CONSEIL
 CHAPITRE
 PREMIER
 
-PRESIDENCE
+PRÉSIDENCE
 Composition
 Compétences
 Maintien de l'ordre
@@ -5672,10 +5693,10 @@ Nature des affaires traitées
 
 TITRE X
 
-SECRETARIAT
+SECRÉTARIAT
 CONSEIL
 
-GENERAL
+GÉNÉRAL
 
 102
 
@@ -5830,7 +5851,7 @@ Supports et contenu
 147
 148
 
-CHAPITRE 2 OBJETS A L'ORDRE DU JOUR
+CHAPITRE 2 OBJETS À L'ORDRE DU JOUR
 Section 1
 
 Avis lors de consultations fédérales
@@ -6420,7 +6441,7 @@ Section 3
 304
 
 CLAUSE D'URGENCE – PROMUGATION
-ET EXECUTION
+ET EXÉCUTION
 Clause d'urgence : Art. 43 Cst NE
 Promulgation et exécution
 
@@ -6456,7 +6477,7 @@ Election
 CHAPITRE 3
 
 MEMBRES ASSESSEURS ET ASSESSEURS
-SUPPLEANTS DU TRIBUNAL PENAL DES
+SUPPLÉANTS DU TRIBUNAL PÉNAL DES
 MINEURS
 
 TITRE XIVA
@@ -6487,13 +6508,13 @@ Recours
 
 TITRE XV
 
-DISPOSITIONS FINANCIERES
+DISPOSITIONS FINANCIÈRES
 
 CHAPITRE
 PREMIER
 
 INDEMNISATION DES MEMBRES ET
-MEMBRES SUPPLEANT DU GRAND
+MEMBRES SUPPLÉANT DU GRAND
 CONSEIL
 Principe
 Indemnité de présence:
@@ -6542,12 +6563,12 @@ Abrogés
 
 342 à 345
 
-CHAPITRE 3 INDEXATION DES INDEMNITES
+CHAPITRE 3 INDEXATION DES INDEMNITÉS
 Clause d'indexation
 
 346
 
-CHAPITRE 4 PUBLICITE DES COMPTES
+CHAPITRE 4 PUBLICITÉ DES COMPTES
 Abrogé
 
 TITRE XVI
@@ -6559,7 +6580,7 @@ Initiative
 
 347
 
-D'ENQUETE
+D'ENQUÊTE
 348
 349
 
@@ -6661,17 +6682,17 @@ I. Les actes législatifs suivants sont modifiés comme suit:
 1.
 
 Loi sur les droits politiques (LDP), du 17 octobre 1984 (RSN 141)
-Art. 33a53)
-Art. 117a, al. 254)
-Art. 117d, al. 1 et 3; al. 4 (nouveau)55 )
-Art. 117e56)
-Art. 117f57)
+Art. 33a56)
+Art. 117a, al. 257)
+Art. 117d, al. 1 et 3; al. 4 (nouveau)58 )
+Art. 117e59)
+Art. 117f60)
 
 2.
 
 Loi sur la protection des données (LCPD), du 30 septembre 2008
 (RSN 150.30)
-Art. 45, al 358)
+Art. 45, al 361)
 
 3.
 
@@ -6679,24 +6700,18 @@ Loi sur la haute surveillance de la gestion des autorités judiciaires
 et l'exercice des autres compétences du Grand Conseil en matière
 judiciaire (loi sur la haute surveillance, LHS), du 27 janvier 2004
 (RSN 151.110)
-Art. 14, al. 1 à 359)
+Art. 14, al. 1 à 362)
 
 4.
 
 Loi sur le droit de pétition (LDPé), du 15 mars 2005 (RSN 151.115)
-Art. 860)
-Art. 1061)
-Art. 1662)
+Art. 863)
+Art. 1064)
+Art. 1665)
 
-53)
-
-Texte inséré dans ladite L
-Texte inséré dans ladite L
-55)
-Texte inséré dans ladite L
 56)
+
 Texte inséré dans ladite L
-57)
 Texte inséré dans ladite L
 58)
 Texte inséré dans ladite L
@@ -6708,7 +6723,13 @@ Texte inséré dans ladite L
 Texte inséré dans ladite L
 62)
 Texte inséré dans ladite L
-54)
+63)
+Texte inséré dans ladite L
+64)
+Texte inséré dans ladite L
+65)
+Texte inséré dans ladite L
+57)
 
 77
 
@@ -6717,46 +6738,40 @@ Texte inséré dans ladite L
 
 Loi sur l'organisation du Conseil d'Etat et de l'administration
 cantonale (LCE), du 22 mars 1983 (RSN 152.100)
-Art. 9, al. 363)
-Art. 37, al. 564)
-Art. 5365)
+Art. 9, al. 366)
+Art. 37, al. 567)
+Art. 5368)
 
 6.
 
 Loi sur le statut de la fonction publique (LSt), du 28 juin 1995 (RSN
 152.510)
-Art. 20, al. 466)
+Art. 20, al. 469)
 
 7.
 
 Loi d'organisation judiciaire neuchâteloise (OJN), du 27 janvier 2010
 (RSN 161.1)
-Art. 63, al. 4; al. 5 (nouveau)67 )
-Art. 75, al. 468)
-Art. 76, note marginale, al. 169)
+Art. 63, al. 4; al. 5 (nouveau)70 )
+Art. 75, al. 471)
+Art. 76, note marginale, al. 172)
 
 8.
 
 Loi sur la magistrature de l'ordre judiciaire et la surveillance des
 autorités judiciaires (LMSA), du 27 janvier 2010 (RSN 162.7)
-Art. 470)
-Art. 8, al. 271)
+Art. 473)
+Art. 8, al. 274)
 
 9.
 
 Loi sur la péréquation financière intercommunale (LPFI), du 2
 février 2000 (RSN 171.16)
-Art. 28, al. 372)
+Art. 28, al. 375)
 
-63)
-
-Texte inséré dans ladite L
-Texte inséré dans ladite L
-65)
-Texte inséré dans ladite L
 66)
+
 Texte inséré dans ladite L
-67)
 Texte inséré dans ladite L
 68)
 Texte inséré dans ladite L
@@ -6768,7 +6783,13 @@ Texte inséré dans ladite L
 Texte inséré dans ladite L
 72)
 Texte inséré dans ladite L
-64)
+73)
+Texte inséré dans ladite L
+74)
+Texte inséré dans ladite L
+75)
+Texte inséré dans ladite L
+67)
 
 78
 
@@ -6778,26 +6799,26 @@ Texte inséré dans ladite L
 Décret sur l'intégration d'activités issues de l'Observatoire cantonal
 au Centre suisse d'électronique et de microtechnique S.A., du 25
 avril 2007 (RSN 441.0)
-Art. 6, al. 273)
+Art. 6, al. 276)
 
 11.
 
 Loi sur les finances, du 21 octobre 1980 (RSN 601)
-Art. 26, al. 174)
-Art. 41, al. 175)
-Art. 5676)
+Art. 26, al. 177)
+Art. 41, al. 178)
+Art. 5679)
 
 12.
 
 Décret sur le redressement durable des finances cantonales ainsi
 que l'adaptation en profondeur des structures et du fonctionnement
 de l'Etat, du 23 février 2010 (RSN 601.21)
-Art. 2, al. 277)
-Art. 6, al. 278)
-Art. 11, al. 279)
-Art. 12, lettre b; lettre b' (nouvelle)80 )
-Art. 1481)
-Art. 15, al. 182)
+Art. 2, al. 280)
+Art. 6, al. 281)
+Art. 11, al. 282)
+Art. 12, lettre b; lettre b' (nouvelle)83 )
+Art. 1484)
+Art. 15, al. 185)
 
 13.
 
@@ -6808,17 +6829,11 @@ structures de l'Etat, du 3 octobre 2006 (RSN 601.23)
 
 Loi sur le contrôle des finances (LCCF), du 3 octobre 2006 (RSN
 601.3)
-Art. 7, al. 383)
+Art. 7, al. 386)
 
-73)
-
-Texte inséré dans ladite L
-Texte inséré dans ladite L
-75)
-Texte inséré dans ladite L
 76)
+
 Texte inséré dans ladite L
-77)
 Texte inséré dans ladite L
 78)
 Texte inséré dans ladite L
@@ -6832,21 +6847,27 @@ Texte inséré dans ladite L
 Texte inséré dans ladite L
 83)
 Texte inséré dans ladite L
-74)
+84)
+Texte inséré dans ladite L
+85)
+Texte inséré dans ladite L
+86)
+Texte inséré dans ladite L
+77)
 
 79
 
 151.10
-Art. 15, al. 184)
-Art. 18 al. 1 et 2; al. 3 (nouveau)85 )
-Art. 2086)
-Art. 22, al. 1)87
-Art. 23, al. 288)
+Art. 15, al. 187)
+Art. 18 al. 1 et 2; al. 3 (nouveau)88 )
+Art. 2089)
+Art. 22, al. 1)90
+Art. 23, al. 291)
 15.
 
 Loi sur les contributions directes (LCdir), du 21 mars 2000 (RSN
 631.0)
-Art. 82, al. 489)
+Art. 82, al. 492)
 
 II. Coordination avec un autre acte
 Quel que soit l'ordre dans lequel le projet de loi portant modification de la loi
@@ -6873,18 +6894,18 @@ Pour le volet cantonal, l'aide projetée dépassant 20% de l'enveloppe
 quadriennale fait l'objet d'une information préalable à la commission des
 finances.
 
-84)
+87)
 
 Texte inséré dans ladite L
 Texte inséré dans ladite L
-86)
-Texte inséré dans ladite L
-87)
-Texte inséré dans ladite L
-88)
-Texte inséré dans ladite L
 89)
 Texte inséré dans ladite L
-85)
+90)
+Texte inséré dans ladite L
+91)
+Texte inséré dans ladite L
+92)
+Texte inséré dans ladite L
+88)
 
 80
