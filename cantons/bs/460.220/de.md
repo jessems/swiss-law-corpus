@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "460.220"
 title: "Verordnung über die Abschlussprüfungen der Maturitätskurse für Berufstätige"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/460.220/versions/3688/show_as_json"
+version: "2017-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/460.220/versions/6786/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4286"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Abschlussprüfungen der Maturitätskurse für Berufstätige
 
-Vom 11. Dezember 2007 (Stand 1. Januar 2008)
+Vom 11. Dezember 2007 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -23,7 +23,7 @@ beschliesst:
 
 ###### § 1 Gegenstand
 
-<sup>1</sup> Diese Verordnung regelt die Durchführung der Maturitätsprüfungen an den Maturitätskursen für Berufstätige (MfB), die unter der Aufsicht der Kantonalen Maturitätskommission durchgeführt werden.
+<sup>1</sup> Diese Verordnung regelt die Durchführung der Maturitätsprüfungen an den Maturitätskursen für Berufstätige (MfB), die unter der Oberaufsicht der Leitung Mittelschulen und Berufsbildung durchgeführt werden. \*
 
 ###### § 2 Maturitätsausweise
 
@@ -45,17 +45,17 @@ beschliesst:
 
 ###### § 5 Maturitätsprogramm
 
-<sup>1</sup> Die Prüfungsleitung unterbreitet der Kantonalen Maturitätskommission das Maturitätsprogramm zur Überprüfung der Prüfungsberechtigung der Examinatorinnen und Examinatoren sowie zur Zulassung der von ihr vorgeschlagenen Expertinnen und Experten.
+<sup>1</sup> Der Prüfungsleitung obliegt die Verantwortung für das Maturitätsprogramm. Sie überprüft insbesondere, ob die Examinatorinnen und Examinatoren sowie die Expertinnen und Experten die Voraussetzungen nach §§ 6 und 7 dieser Verordnung erfüllen. \*
 
 ###### § 6 Examinatorinnen und Examinatoren
 
 <sup>1</sup> Examinatorinnen und Examinatoren sind die Lehrpersonen der Prüfungsfächer in der obersten Klasse.
 
-<sup>2</sup> Entsprechen diese Lehrpersonen nicht der Bestimmung von § 5 der Maturitätsprüfungsverordnung vom 28. März 2000, hat die Prüfungsleitung vor Beginn des letzten Jahreskurses der Kantonalen Maturitätskommission ein Gesuch um Erteilung einer Prüfungserlaubnis einzureichen.
+<sup>2</sup> Entsprechen diese Lehrpersonen nicht der Bestimmung von § 5 der Verordnung betreffend die Maturitätsprüfungen im Kanton Basel-Stadt (Maturitätsprüfungsverordnung, MPV) vom 28. März 2000, hat die Prüfungsleitung vor Beginn des letzten Jahreskurses der Leitung Mittelschulen und Berufsbildung ein Gesuch um Erteilung einer Prüfungserlaubnis einzureichen. \*
 
 ###### § 7 Expertinnen und Experten
 
-<sup>1</sup> Expertinnen und Experten sind die von der Kantonalen Maturitätskommission zugelassenen Personen.
+<sup>1</sup> Die Expertinnen und Experten werden durch die Prüfungsleitung bestimmt. \*
 
 <sup>2</sup> Die Expertinnen und Experten nehmen Einblick in die Aufgabenstellungen sowie in die schriftlichen Arbeiten. Sie sind an den mündlichen Prüfungen anwesend und protokollieren den Prüfungsverlauf.
 
@@ -67,41 +67,24 @@ beschliesst:
 
 <sup>1</sup> Die Maturitätsprüfung erstreckt sich auf folgende Fächer:
 
-a) an der Abteilung sprachlich-historischer Richtung mit Latein:
-
-– Deutsch;
-
-– Französisch;
-
-– Englisch;
-
-– Geschichte;
-
-– Latein.
-
-b) an der Abteilung sprachlich-historischer Richtung mit Mathematik:
-
-– Deutsch;
-
-– Französisch;
-
-– Englisch;
-
-– Geschichte;
-
-– Mathematik.
-
-c) an der Abteilung mathematisch-naturwissenschaftlicher Richtung:
-
-– Deutsch;
-
-– Englisch-Französisch;
-
-– Mathematik;
-
-– Biologie;
-
-– Physik-Chemie.
+- a) an der Abteilung sprachlich-historischer Richtung mit Latein:
+  -  Deutsch;
+  -  Französisch;
+  -  Englisch;
+  -  Geschichte;
+  -  Latein.
+- b) an der Abteilung sprachlich-historischer Richtung mit Mathematik:
+  -  Deutsch;
+  -  Französisch;
+  -  Englisch;
+  -  Geschichte;
+  -  Mathematik.
+- c) an der Abteilung mathematisch-naturwissenschaftlicher Richtung:
+  -  Deutsch;
+  -  Englisch-Französisch;
+  -  Mathematik;
+  -  Biologie;
+  -  Physik-Chemie.
 
 <sup>2</sup> Physik-Chemie und Englisch-Französisch gelten je als ein Prüfungsfach.
 
@@ -117,37 +100,21 @@ c) an der Abteilung mathematisch-naturwissenschaftlicher Richtung:
 
 <sup>1</sup> Schriftlich wird geprüft:
 
-a) an der Abteilung sprachlich-historischer Richtung mit Latein:
-
-– Deutsch;
-
-– Französisch;
-
-– Latein;
-
-– Englisch.
-
-b) an der Abteilung sprachlich-historischer Richtung mit Mathematik:
-
-– Deutsch;
-
-– Französisch;
-
-– Englisch;
-
-– Mathematik.
-
-c) an der Abteilung mathematisch-naturwissenschaftlicher Richtung:
-
-– Deutsch;
-
-– Englisch oder Französisch;
-
-– Mathematik;
-
-– Biologie.
-
-Die Prüfungsleitung entscheidet, ob Englisch oder Französisch geprüft wird.
+- a) an der Abteilung sprachlich-historischer Richtung mit Latein:
+  -  Deutsch;
+  -  Französisch;
+  -  Latein;
+  -  Englisch.
+- b) an der Abteilung sprachlich-historischer Richtung mit Mathematik:
+  -  Deutsch;
+  -  Französisch;
+  -  Englisch;
+  -  Mathematik.
+- c) an der Abteilung mathematisch-naturwissenschaftlicher Richtung:
+  -  Deutsch;
+  -  Englisch oder Französisch;
+  -  Mathematik;
+  -  Biologie.
 
 <sup>2</sup> Für die schriftlichen Arbeiten wird eine Zeit von drei Stunden eingeräumt.
 
@@ -159,7 +126,7 @@ Die Prüfungsleitung entscheidet, ob Englisch oder Französisch geprüft wird.
 
 <sup>3</sup> Jede Kandidatin bzw. jeder Kandidat wird pro Fach mindestens 15 Minuten geprüft. Dies gilt auch für die Doppelfächer Englisch-Französisch und Physik-Chemie.
 
-<sup>4</sup> Zu den Prüfungen sind die Mitglieder der Kantonalen Maturitätskommission einzuladen.
+<sup>4</sup> … \*
 
 ###### § 14 Leistungsbewertung
 
@@ -223,12 +190,12 @@ Die Prüfungsleitung entscheidet, ob Englisch oder Französisch geprüft wird.
 
 ###### § 22 Prüfungswiederholung
 
-<sup>1</sup> Eine Kandidatin oder ein Kandidat, welche oder welcher die Prüfung nicht bestanden hat, hat folgende Möglichkeiten, die Prüfung zu wiederholen:
+<sup>1</sup> Eine Kandidatin oder ein Kandidat, welche beziehungsweise welcher die Prüfung nicht bestanden hat, hat folgende Möglichkeiten, die Prüfung zu wiederholen: \*
 
 - a) Vollständige Wiederholung der Prüfung anlässlich der nächstfolgenden Prüfungssession. Bedingung für eine erneute Zulassung zur Maturitätsprüfung ist der reguläre Besuch des letzten Kursjahres des Maturitätskurses, der dem Kurs, in dem die Prüfung nicht bestanden wurde, folgt.
 - b) Wurde die Maturitätsprüfung aufgrund einer einzigen Prüfungsnote nicht bestanden, so kann die Prüfung in diesem Fach entweder
   -  anlässlich der Maturitätsprüfung des unmittelbar folgenden Kurses wiederholt werden. Bedingung für eine erneute Zulassung zu dieser Maturitätsprüfung ist der reguläre Besuch des letzten Kursjahres dieses Faches im entsprechenden Kurs; oder
-  -  anlässlich der Ergänzungsprüfungen vor der Kantonalen Maturitätskommission in den beiden Prüfungssessionen des der nicht bestandenen Prüfung folgenden Jahres wiederholen. Eine entsprechende ordentliche Anmeldung ist zusammen mit dem Bestätigungsschreiben der Leitung der Maturitätskurse über die Bedingungen für die Anerkennung der Ergänzungsprüfung an die Kantonale Maturitätskommission zu richten.
+  -  …
 
 <sup>2</sup> Eine zweite Wiederholung ist ausgeschlossen.
 
@@ -264,11 +231,25 @@ KB 15.12.2007
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 11.12.2007 | 01.01.2008 | Erlass | Erstfassung | KB 15.12.2007 |
+| 18.10.2016 | 01.01.2017 | § 1 Abs. 1 | geändert | KB 22.10.2016 |
+| 18.10.2016 | 01.01.2017 | § 5 Abs. 1 | geändert | KB 22.10.2016 |
+| 18.10.2016 | 01.01.2017 | § 6 Abs. 2 | geändert | KB 22.10.2016 |
+| 18.10.2016 | 01.01.2017 | § 7 Abs. 1 | geändert | KB 22.10.2016 |
+| 18.10.2016 | 01.01.2017 | § 13 Abs. 4 | aufgehoben | KB 22.10.2016 |
+| 18.10.2016 | 01.01.2017 | § 22 Abs. 1 | geändert | KB 22.10.2016 |
+| 18.10.2016 | 01.01.2017 | § 22 Abs. 1, lit. b), bb) | aufgehoben | KB 22.10.2016 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 11.12.2007 | 01.01.2008 | Erstfassung | KB 15.12.2007 |
+| § 1 Abs. 1 | 18.10.2016 | 01.01.2017 | geändert | KB 22.10.2016 |
+| § 5 Abs. 1 | 18.10.2016 | 01.01.2017 | geändert | KB 22.10.2016 |
+| § 6 Abs. 2 | 18.10.2016 | 01.01.2017 | geändert | KB 22.10.2016 |
+| § 7 Abs. 1 | 18.10.2016 | 01.01.2017 | geändert | KB 22.10.2016 |
+| § 13 Abs. 4 | 18.10.2016 | 01.01.2017 | aufgehoben | KB 22.10.2016 |
+| § 22 Abs. 1 | 18.10.2016 | 01.01.2017 | geändert | KB 22.10.2016 |
+| § 22 Abs. 1, lit. b), bb) | 18.10.2016 | 01.01.2017 | aufgehoben | KB 22.10.2016 |
 
 [^1]: SG 410.100.
