@@ -4,8 +4,8 @@ sr: "0.632.312.811"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/571"
 title: "Accord de libre-échange du 15 décembre 2005 entre les États de l'AELE et la République de Corée (avec annexes et prot. d'entente)"
 lang: "fr"
-version: "2015-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/571/20150501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-571-20150501-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/571/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-571-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 19 juin 20062
 Instrument de ratification déposé par la Suisse le 30 juin 2006
 Entré en vigueur pour la Suisse le 1er septembre 2006
 
-(Etat le 1er mai 2015)
+(Etat le 1er janvier 2017)
 
 Préambule
 La République d’Islande, la Principauté du Liechtenstein, le Royaume de Norvège et
@@ -48,7 +48,7 @@ relations économiques, commerciales et d’investissements,
 
 RO 2006 3731; FF 2006 901
 1
-Traduction du texte original anglais.
+Texte original anglais.
 2
 Art. 1 al. 1 let. a de l’AF du 19 juin 2006 (RO 2006 3729)
 3
@@ -88,7 +88,13 @@ des Parties;
 (f) contribuer ainsi, en levant les obstacles au commerce et en développant
 un environnement favorisant l’accroissement des flux d’investissements, à
 l’expansion et au développement harmonieux du commerce mondial.
+Art. 1.2
 
+Champ d’application géographique
+
+1. Sans préjudice de l’Annexe I, le présent Accord s’applique:
+(a) au territoire terrestre, aux eaux intérieures et aux eaux territoriales de chaque
+Partie, ainsi qu’à son espace aérien territorial, conformément au droit international, et
 4
 5
 6
@@ -99,17 +105,10 @@ RS 0.632.20
 RS 0.632.20, Annexe 1A.1
 RS 0.632.20, Annexe 1B
 
-Ac. entre les Etats de l’AELE et la République de Corée
-
-Art. 1.2
+Libre-échange. Ac. entre les Etats de l’AELE et la Corée
 
 0.632.312.811
 
-Champ d’application géographique
-
-1. Sans préjudice de l’Annexe I, le présent Accord s’applique:
-(a) au territoire terrestre, aux eaux intérieures et aux eaux territoriales de chaque
-Partie, ainsi qu’à son espace aérien territorial, conformément au droit international, et
 (b) au-delà des eaux territoriales, en ce qui concerne les mesures prises par une
 Partie dans l’exercice de sa souveraineté ou de sa juridiction, conformément
 au droit international;
@@ -146,6 +145,12 @@ Gouvernement régional et gouvernement local
 Chacune des Parties assurera sur son territoire que toutes les obligations et tous les
 engagements aux termes du présent Accord soient respectés par ses propres gouvernements régionaux et locaux, ainsi que par les organismes non gouvernementaux
 dans l’exercice de compétences à eux déléguées par les gouvernements et les autorités centraux, régionaux et locaux.
+Art. 1.7
+
+Accords préférentiels
+
+Le présent Accord ne doit pas empêcher le maintien ou la création d’unions douanières, de zones de libre-échange, d’arrangements sur le commerce transfrontalier et
+d’autres accords préférentiels, dans la mesure où ceux-ci n’affectent pas négativement le régime commercial qu’il fournit.
 
 7
 8
@@ -156,14 +161,8 @@ RS 0.975.228.1
 3
 
 0.632.312.811
-Art. 1.7
 
 Tarifs douaniers
-
-Accords préférentiels
-
-Le présent Accord ne doit pas empêcher le maintien ou la création d’unions douanières, de zones de libre-échange, d’arrangements sur le commerce transfrontalier et
-d’autres accords préférentiels, dans la mesure où ceux-ci n’affectent pas négativement le régime commercial qu’il fournit.
 
 II. Commerce des marchandises
 Art. 2.1
@@ -197,17 +196,7 @@ exportations de produits originaires de Corée ou d’un Etat de l’AELE ne ser
 en relation à l’importation ou à l’exportation d’un produit, y compris quelque forme
 que ce soit de surtaxe ou de surcoût en rapport à une telle importation ou exportation. Ces notions ne comprennent toutefois pas les taxes imposées conformément
 aux art. III et VIII du GATT 1994.
-9
-
-4
-
-RS 0.632.11
-
-Ac. entre les Etats de l’AELE et la République de Corée
-
 Art. 2.4
-
-0.632.312.811
 
 Taux de base des droits de douane
 
@@ -215,6 +204,17 @@ Taux de base des droits de douane
 successives fixées aux Annexes IV, V et VI s’appliqueront sera le taux des droits de
 douane de la nation la plus favorisée (ci-après désignée «NPF») appliqué au
 1er janvier 2005.
+
+9
+
+4
+
+RS 0.632.11
+
+Libre-échange. Ac. entre les Etats de l’AELE et la Corée
+
+0.632.312.811
+
 2. Si, à un quelconque moment, l’une des Parties réduit son taux de droits de
 douanes NPF pour un ou plusieurs biens couverts par le présent Accord, ce taux
 s’appliquera aussi longtemps qu’il est inférieur au taux de droits de douane calculé
@@ -248,17 +248,7 @@ Mesures sanitaires et phytosanitaires
 et phytosanitaires10.
 2. Les Parties échangeront les noms et adresses de points de contact disposant
 d’expertise dans les domaines sanitaire et phytosanitaire, afin de faciliter les consultations techniques et l’échange d’informations.
-
-10
-
-RS 0.632.20, Annexe 1A.4
-
-5
-
-0.632.312.811
 Art. 2.8
-
-Tarifs douaniers
 
 Réglementations techniques
 
@@ -266,7 +256,21 @@ Réglementations techniques
 les normes et l’évaluation de la conformité sont régis par l’Accord de l’OMC sur les
 obstacles techniques au commerce11 (ci-après dénommé «Accord OTC»), lequel est
 incorporé au présent Accord et en fait partie intégrante.
-2. Les Parties renforceront leur coopération en matière de réglementations techniques, de normes et d’évaluation de la conformité, afin d’améliorer la compréhension mutuelle de leurs systèmes respectifs et de faciliter l’accès à leurs marchés
+2. Les Parties renforceront leur coopération en matière de réglementations techniques, de normes et d’évaluation de la conformité, afin d’améliorer la compréhen-
+
+10
+11
+
+RS 0.632.20, Annexe 1A.4
+RS 0.632.20, Annexe 1A.6
+
+5
+
+0.632.312.811
+
+Tarifs douaniers
+
+sion mutuelle de leurs systèmes respectifs et de faciliter l’accès à leurs marchés
 respectifs. A cette fin, elles coopéreront en particulier à:
 (a) renforcer le rôle des standards internationaux comme base des réglementations techniques, y compris les procédures d’évaluation de la conformité;
 (b) promouvoir l’accréditation des organismes d’évaluation de la conformité sur
@@ -290,16 +294,6 @@ de la conformité;
 (d) la reconnaissance par l’une des Parties des résultats obtenus par les évaluations de la conformité réalisées sur le territoire d’une autre Partie;
 (e) les arrangements volontaires entre les organismes d’évaluation de la conformité sur les territoires respectifs de chacune des Parties, et
 (f) l’acceptation par la Partie importatrice de la déclaration de conformité apportée par le fournisseur.
-11
-
-6
-
-RS 0.632.20, Annexe 1A.6
-
-Ac. entre les Etats de l’AELE et la République de Corée
-
-0.632.312.811
-
 Trois ans au plus après la date d’entrée en vigueur du présent Accord, les Parties
 évalueront au sein du Comité mixte visé à l’art. 8.1 (ci-après dénommé «Comité
 mixte») les progrès réalisés entre elles quant à l’acceptation des résultats d’évaluation de la conformité et, dans la mesure où cela s’avère nécessaire, elles adopteront des mesures supplémentaires.
@@ -307,6 +301,12 @@ mixte») les progrès réalisés entre elles quant à l’acceptation des résul
 et tenir des consultations d’experts afin de traiter toute question qui pourrait surgir
 de l’application de certaines réglementations techniques spécifiques, des normes et
 des procédures d’évaluation de la conformité, et qui a créé ou est susceptible de
+6
+
+Libre-échange. Ac. entre les Etats de l’AELE et la Corée
+
+0.632.312.811
+
 créer, de l’avis de la Corée ou d’un ou plusieurs Etats de l’AELE, un obstacle au
 commerce entre les Parties en vue d’élaborer une solution appropriée et conforme à
 l’Accord OTC. Le Comité mixte sera informé de telles consultations.
@@ -337,6 +337,13 @@ l’une contre l’autre. A cette fin, avant d’entamer une enquête en vertu d
 l’Accord antidumping de l’OMC, la Partie qui aura reçu une demande proprement documentée adressera une notification écrite à l’autre Partie dont
 les marchandises sont soupçonnées faire l’objet de dumping, permettant ainsi des consultations en vue de trouver une solution mutuellement acceptable.
 Le résultat des consultations sera communiqué aux autres Parties;
+(b) si une Partie prend la décision de percevoir des droits antidumping conformément à l’art. 9.1 de l’Accord antidumping de l’OMC, cette Partie sera tenue d’appliquer la règle du «droit moindre» en imposant un droit inférieur à
+la marge de dumping, si un tel droit suffit à éliminer le préjudice subi par
+l’industrie domestique.
+2. Cinq ans après l’entrée en vigueur du présent Accord, les Parties examineront au
+sein du Comité mixte s’il est nécessaire de maintenir la possibilité de prendre des
+mesures antidumping entre elles. Si les Parties décident, au terme du premier examen, de maintenir une telle possibilité, elles réexamineront cette question par la
+suite tous les deux ans au sein du Comité mixte.
 
 12
 13
@@ -347,17 +354,9 @@ RS 0.632.20, Annexe 1A.8
 7
 
 0.632.312.811
+Art. 2.11
 
 Tarifs douaniers
-
-(b) si une Partie prend la décision de percevoir des droits antidumping conformément à l’art. 9.1 de l’Accord antidumping de l’OMC, cette Partie sera tenue d’appliquer la règle du «droit moindre» en imposant un droit inférieur à
-la marge de dumping, si un tel droit suffit à éliminer le préjudice subi par
-l’industrie domestique.
-2. Cinq ans après l’entrée en vigueur du présent Accord, les Parties examineront au
-sein du Comité mixte s’il est nécessaire de maintenir la possibilité de prendre des
-mesures antidumping entre elles. Si les Parties décident, au terme du premier examen, de maintenir une telle possibilité, elles réexamineront cette question par la
-suite tous les deux ans au sein du Comité mixte.
-Art. 2.11
 
 Mesures de sauvegarde bilatérales
 
@@ -387,20 +386,7 @@ cette Partie.
 produit en question prévue par le présent Accord, ou
 (b) relever le taux de droits de douane du produit concerné à un niveau qui
 n’excèdera pas la plus faible valeur entre:
-
-14
-
-8
-
-RS 0.632.20, Annexe 1A.14
-
-Ac. entre les Etats de l’AELE et la République de Corée
-
-0.632.312.811
-
-(i)
-
-le taux NPF des droits de douane appliqué au moment où la mesure de
+(i) le taux NPF des droits de douane appliqué au moment où la mesure de
 sauvegarde est prise, ou
 (ii) le taux NPF des droits de douane appliqué le jour précédant immédiatement la date d’entrée en vigueur du présent Accord.
 5. Les mesures d’urgence ne seront pas prises pour une période excédant une année.
@@ -409,7 +395,17 @@ mesures pourront être prolongées à une durée totale d’au maximum trois ans
 l’objet de telles mesures, et ceci pendant une période d’au moins trois ans à compter
 de l’expiration de la dernière mesure.
 6. Le Comité mixte examinera l’information fournie selon l’al. 3, dans un délai de
-30 jours à compter de la date de notification, afin de faciliter la résolution mutuellement acceptable de la question. A défaut d’une telle résolution, la Partie importatrice
+30 jours à compter de la date de notification, afin de faciliter la résolution mutuelle14
+
+8
+
+RS 0.632.20, Annexe 1A.14
+
+Libre-échange. Ac. entre les Etats de l’AELE et la Corée
+
+0.632.312.811
+
+ment acceptable de la question. A défaut d’une telle résolution, la Partie importatrice
 pourra adopter une mesure conformément à l’al. 4 pour remédier au problème, et en
 l’absence d’une compensation mutuellement acceptée, la Partie dont le produit est
 visé par la mesure pourra prendre des mesures compensatoires. Les mesures de
@@ -433,13 +429,6 @@ calcul de la durée de la mesure visée à l’al. 4 et de toute extension de ce
 augmentation des droits de douane sera remboursée dans les moindres délais si
 l’enquête décrite à l’al. 2 n’aboutit pas à la conclusion que les conditions de l’al. 1
 sont remplies.
-
-9
-
-0.632.312.811
-
-Tarifs douaniers
-
 10. Cinq ans après l’entrée en vigueur du présent Accord, les Parties examineront
 au sein du Comité mixte s’il est nécessaire de maintenir la possibilité de prendre des
 mesures de sauvegarde entre elles. Si les Parties décident, au terme du premier
@@ -454,6 +443,13 @@ balance des paiements.
 2. Une Partie en sérieuses difficultés de balance des paiements ou sous la menace
 imminente de telles difficultés peut, conformément aux conditions établies par le
 GATT 1994 et le Mémorandum d’accord sur les dispositions relatives à la balance
+
+9
+
+0.632.312.811
+
+Tarifs douaniers
+
 des paiements du GATT 199415, adopter des mesures commerciales restrictives qui
 seront d’une durée limitée et non discriminatoires, et elles n’iront pas au-delà de ce
 qui est nécessaire pour remédier à la situation de balance des paiements. Les dispositions pertinentes du GATT 1994 et le Mémorandum d’accord sur les dispositions
@@ -484,16 +480,6 @@ par les autorités ou les gouvernements centraux, régionaux ou locaux. Il s’a
 aux mesures dans tous les secteurs des services sous réserve des exceptions prévues
 à l’art. 4.1. Il ne s’applique pas aux mesures affectant les droits du trafic aérien ou
 les mesures touchant les services directement liés à l’exercice des droits du trafic
-15
-
-10
-
-RS 0.632.20, Annexe 1A.1.c
-
-Ac. entre les Etats de l’AELE et la République de Corée
-
-0.632.312.811
-
 aérien, sous réserve des dispositions de l’al. 3 de l’Annexe sur les services de transport aérien de l’AGCS.
 2. Les art. 3.4, 3.5 et 3.6 ne s’appliquent pas aux lois, réglementations ou conditions
 régissant l’acquisition par des agences gouvernementales de services achetés à des
@@ -505,6 +491,16 @@ Incorporation des dispositions de l’AGCS
 
 Lorsqu’une disposition du présent chapitre prévoit qu’une disposition de l’AGCS y
 est incorporée et en fait partie intégrante du présent chapitre, les termes de la disposition de l’AGCS doivent être compris comme suit:
+15
+
+10
+
+RS 0.632.20, Annexe 1A.1.c
+
+Libre-échange. Ac. entre les Etats de l’AELE et la Corée
+
+0.632.312.811
+
 (a) «membre» signifie «Partie», à l’exception de «parmi les membres» qui signifie «parmi les membres de l’OMC»;
 (b) «listes» renvoie aux listes mentionnées à l’art. 3.16 et à l’Annexe VII, et
 (c) «engagement spécifique» signifie un engagement spécifique aux termes
@@ -523,24 +519,6 @@ chapitre et en font partie intégrante:
 fournir un service.»16
 3. Par «personne physique d’une Partie», il faut comprendre, selon sa législation, un
 ressortissant de cette Partie ou l’un de ses résidents permanents, si cette Partie accorde en substance le même traitement à ses résidents permanents et à ses ressortissants en ce qui concerne les mesures touchant le commerce des services.
-
-16
-
-Lorsque le service n’est pas fourni par une personne morale, mais par d’autres formes de
-présence commerciale telles qu’une succursale ou un bureau de représentation,
-le fournisseur de services (soit la personne morale) recevra néanmoins par cette présence
-commerciale le même traitement que celui accordé aux fournisseurs de services aux
-termes du présent chapitre. Ce traitement sera étendu à la présence commerciale qui
-fournit ou cherche à fournir le service et il convient de l’étendre à toute autre partie du
-fournisseur de services établi hors du territoire où l’on fournit ou cherche à fournir
-le service.
-
-11
-
-0.632.312.811
-
-Tarifs douaniers
-
 4. Par «personne morale d’une Partie», il faut entendre une personne morale qui:
 (a) soit est constituée ou organisée par ailleurs selon la législation de cette Partie, et
 (i) se trouve engagée dans des opérations commerciales substantielles sur
@@ -553,6 +531,20 @@ est détenue ou contrôlée par:
 (ii) des personnes morales qui remplissent les conditions de l’al. 4, let. a.
 5. Les définitions suivantes de l’art. XXVIII de l’AGCS sont incorporées à ce
 chapitre et en font partie intégrante:
+16
+
+Lorsque le service n’est pas fourni par une personne morale, mais par d’autres formes de
+présence commerciale telles qu’une succursale ou un bureau de représentation, le fournisseur de services (soit la personne morale) recevra néanmoins par cette présence commerciale le même traitement que celui accordé aux fournisseurs de services aux termes du
+présent chapitre. Ce traitement sera étendu à la présence commerciale qui fournit ou
+cherche à fournir le service et il convient de l’étendre à toute autre partie du fournisseur
+de services établi hors du territoire où l’on fournit ou cherche à fournir le service.
+
+11
+
+0.632.312.811
+
+Tarifs douaniers
+
 (a) «mesure»;
 (b) «fourniture d’un service»;
 (c) «mesures des Membres qui affectent le commerce des services»;
@@ -588,12 +580,6 @@ pays non Partie.
 2. Les traitements accordés en vertu d’autres accords conclus par l’une des Parties
 et notifiés aux termes de l’art. V ou de l’art. Vbis de l’AGCS ne sont pas soumis à
 l’al. 1.
-12
-
-Ac. entre les Etats de l’AELE et la République de Corée
-
-0.632.312.811
-
 3. Si une Partie entre dans un accord du type visé à l’al. 2, elle doit, à la demande
 d’une autre Partie, lui donner une possibilité adéquate de négocier les bénéfices
 fournis dans le cadre de cet accord.
@@ -611,7 +597,14 @@ Traitement national
 
 Les engagements relatifs au traitement national sont régis par l’art. XVII de
 l’AGCS, qui est incorporé au présent chapitre et en fait partie intégrante.
+
+12
+
+Libre-échange. Ac. entre les Etats de l’AELE et la Corée
+
 Art. 3.7
+
+0.632.312.811
 
 Engagements additionnels
 
@@ -638,13 +631,7 @@ conforme aux dispositions afférentes de l’Accord sur l’OMC et, en particuli
 l’art. VII de l’AGCS.
 3. L’Annexe IX s’applique à la reconnaissance mutuelle, entre autres, de l’éducation ou de l’expérience, des qualifications, des licences, certificats ou accréditations
 des fournisseurs de services.
-
-13
-
-0.632.312.811
 Art. 3.10
-
-Tarifs douaniers
 
 Mouvement des personnes physiques
 
@@ -662,7 +649,13 @@ Pratiques commerciales
 
 Les droits et obligations des Parties quant aux pratiques commerciales sont régis par
 l’art. IX de l’AGCS, qui est incorporé au présent chapitre et en fait partie intégrante.
+
+13
+
+0.632.312.811
 Art. 3.13
+
+Tarifs douaniers
 
 Paiements et transferts
 
@@ -694,14 +687,7 @@ Exceptions
 
 Les droits et obligations des Parties relatifs aux exceptions générales et aux exceptions concernant la sécurité sont régis par les art. XIV et XIVbis de l’AGCS, qui sont
 incorporés au présent chapitre et en font partie intégrante.
-
-14
-
-Ac. entre les Etats de l’AELE et la République de Corée
-
 Art. 3.16
-
-0.632.312.811
 
 Liste des engagements spécifiques
 
@@ -713,7 +699,14 @@ aux dispositions prévues à l’al. 2 de l’art XX de l’AGCS.
 3. Les listes d’engagements spécifiques des Parties sont présentées à l’Annexe VII.
 4. Les Annexes X et XI couvrent les aspects particuliers de l’accès aux marchés, du
 traitement national et d’engagements additionnels applicables aux services de télécommunication et à la coproduction d’émissions télévisées.
+
+14
+
+Libre-échange. Ac. entre les Etats de l’AELE et la Corée
+
 Art. 3.17
+
+0.632.312.811
 
 Modification des listes
 
@@ -764,11 +757,6 @@ Annexe X (Services de télécommunication), et
 –
 
 Annexe XI (Coproduction d’émissions télévisées).
-15
-
-0.632.312.811
-
-Tarifs douaniers
 
 IV. Services financiers
 Art. 4.1
@@ -781,6 +769,12 @@ locaux ainsi que par les organismes non gouvernementaux dans l’exercice de pou
 locaux.
 2. Les art. 4.4, 4.5 et 4.6 ne s’appliquent pas aux lois, réglementations ou exigences
 régissant l’acquisition par des agences gouvernementales de services financiers
+15
+
+0.632.312.811
+
+Tarifs douaniers
+
 achetés à des fins gouvernementales et non pour être revendus commercialement ou
 utilisés dans la fourniture de services vendus commercialement.
 3. Le chap. 3 s’applique aux mesures décrites à l’al. 1 dans les cas où cela est spécifiquement prévu par le présent chapitre.
@@ -818,13 +812,6 @@ Traitement national
 
 1. Les engagements relatifs au traitement national sont régis par l’art. XVII de
 l’AGCS, qui est incorporé au présent chapitre et en fait partie intégrante.
-
-16
-
-Ac. entre les Etats de l’AELE et la République de Corée
-
-0.632.312.811
-
 2. En outre, aux termes et conditions conférant le traitement national, chaque Partie
 accordera aux fournisseurs de services financiers d’une autre Partie établis sur son
 territoire l’accès aux systèmes de paiement et de clearing exploités par les entités
@@ -835,7 +822,13 @@ l’accès aux possibilités de prêt offertes en dernier recours par une Partie
 d’autorégulation, à la bourse ou au marché des valeurs mobilières ou des instruments
 à terme, ou à toute autre organisation ou association pour que les fournisseurs de
 services financiers de toute autre Partie apportent leurs prestations sur une base
-égale à celle des fournisseurs de services financiers de la première Partie, ou si celleci accorde directement ou indirectement de telles entités et leurs privilèges ou avantages pour la fourniture de services financiers, la Partie en question garantira que ces
+égale à celle des fournisseurs de services financiers de la première Partie, ou si celleci accorde directement ou indirectement de telles entités et leurs privilèges ou avan16
+
+Libre-échange. Ac. entre les Etats de l’AELE et la Corée
+
+0.632.312.811
+
+tages pour la fourniture de services financiers, la Partie en question garantira que ces
 entités accordent le traitement national aux fournisseurs de services financiers de
 toute autre Partie établie sur son territoire.
 Art. 4.7
@@ -863,13 +856,7 @@ que nécessaire pour remplir leur fonction.
 3. Aucune disposition du présent chapitre ne sera interprétée comme obligeant une
 Partie à révéler des renseignements en rapport avec les affaires et les comptes des
 différents clients ou tout autre renseignement confidentiel ou exclusif en la possession des entités publiques.
-
-17
-
-0.632.312.811
 Art. 4.9
-
-Tarifs douaniers
 
 Reconnaissance
 
@@ -881,7 +868,13 @@ négocier leur adhésion à cet accord ou arrangement ou de négocier des accord
 arrangements comparables avec elle, dans les circonstances où il y aurait équivalence au niveau de la réglementation, du suivi, de la mise en oeuvre de la réglementation et, s’il y a lieu, des procédures concernant le partage de renseignements entre
 les Parties à l’accord ou à l’arrangement. Dans les cas où une Partie accorderait la
 reconnaissance de manière autonome, elle ménagera à toute autre Partie une possibilité adéquate de démontrer que de telles circonstances existent.
+
+17
+
+0.632.312.811
 Art. 4.10
+
+Tarifs douaniers
 
 Mouvement des personnes physiques
 
@@ -918,14 +911,7 @@ Exceptions
 
 Les droits et obligations des Parties quant aux exceptions générales et aux exceptions concernant la sécurité sont régis par les art. XIV et XIVbis de l’AGCS, qui sont
 incorporés au présent chapitre et en font partie intégrante.
-
-18
-
-Ac. entre les Etats de l’AELE et la République de Corée
-
 Art. 4.16
-
-0.632.312.811
 
 Listes d’engagements spécifiques
 
@@ -943,6 +929,13 @@ Transparence
 1. Les droits et obligations des Parties quant à la transparence sont régis par les al. 1
 et 2 de l’art. III et par l’art. IIIbis de l’AGCS, qui sont incorporés au présent chapitre
 et en font partie intégrante.
+
+18
+
+Libre-échange. Ac. entre les Etats de l’AELE et la Corée
+
+0.632.312.811
+
 2. En outre, chaque Partie s’engage à promouvoir la transparence réglementaire
 dans les services financiers. En conséquence, les Parties entreprennent de se consulter de manière appropriée afin de promouvoir des processus réglementaires objectifs
 et transparents auprès de chacune des Parties, tout en tenant compte:
@@ -970,13 +963,7 @@ autorité financière.
 dispositions prises par ailleurs entre les Parties.
 4. Le Sous-Comité sera présidé communément par la Corée et l’un des Etats de
 l’AELE. Il procédera par consensus.
-
-19
-
-0.632.312.811
 Art. 4.21
-
-Tarifs douaniers
 
 Règlement des différends
 
@@ -991,6 +978,12 @@ consultations au Sous-Comité.
 (a) au cas où les Parties au différend s’entendent sur ce point, le tribunal arbitral
 se composera intégralement de personnes qui répondent aux qualifications
 de l’al. 4, et
+19
+
+0.632.312.811
+
+Tarifs douaniers
+
 (b) dans tout autre cas,
 (i) chacune des Parties au différend pourra choisir des personnes qui répondent aux qualifications présentées à l’al. 7 de l’art. 9.5, et
 (ii) si la Partie requise invoque l’art. 4.8, la présidence du tribunal répondra
@@ -1011,12 +1004,6 @@ pour chacun des secteurs, ou
 requérante cherchera à éviter de suspendre des avantages dans le secteur des
 services financiers.
 
-20
-
-Ac. entre les Etats de l’AELE et la République de Corée
-
-0.632.312.811
-
 V. Concurrence
 Art. 5.1
 
@@ -1034,6 +1021,13 @@ ceux-ci, lorsque ces pratiques ont pour objet ou pour effet de prévenir, de
 restreindre ou de fausser la concurrence, et
 (b) peut survenir s’agissant du commerce des biens et des services. Une telle
 conduite peut être le fait d’entreprises privées ou publiques, ou d’entreprises
+
+20
+
+Libre-échange. Ac. entre les Etats de l’AELE et la Corée
+
+0.632.312.811
+
 dotées de droits spéciaux ou exclusifs, à moins que les tâches particulières
 qu’on leur a confiées ne soient entravées.
 3. Les dispositions des al. 1 et 2 ne seront pas interprétées de façon à créer des
@@ -1052,12 +1046,6 @@ Parties concernées fourniront au Comité mixte tout soutien et toute informatio
 utiles pour qu’il puisse examiner le cas et aider les Parties concernées à éliminer la
 conduite mise en question et, si cela est approprié, à rétablir l’équilibre des droits et
 des obligations aux termes du présent Accord.
-
-21
-
-0.632.312.811
-
-Tarifs douaniers
 
 VI. Marchés publics
 Art. 6.1
@@ -1078,7 +1066,17 @@ Des points de contact responsables de fournir l’information voulue sur les rè
 les réglementations dans le domaine des marchés publics sont énumérés à l’Annexe
 XII, afin de faciliter la communication entre les Parties sur tout sujet touchant ces
 marchés.
+
+17
+
+RS 0.632.231.422
+
+21
+
+0.632.312.811
 Art. 6.3
+
+Tarifs douaniers
 
 Négociations ultérieures
 
@@ -1105,16 +1103,6 @@ conformément aux dispositions du présent article, de l’Annexe XIII et des ac
 internationaux qui y sont mentionnés.
 2. Les Parties accorderont aux ressortissants des autres Parties un traitement non
 moins favorable qu’à leurs propres ressortissants. Les exceptions à cette obligation
-17
-
-22
-
-RS 0.632.231.422
-
-Ac. entre les Etats de l’AELE et la République de Corée
-
-0.632.312.811
-
 doivent être conformes aux dispositions matérielles des art. 3 et 5 de l’Accord de
 l’OMC sur les aspects des droits de propriété intellectuelle qui touchent au commerce18 (ci-après dénommé «Accord ADPIC»).
 3. En matière de protection de la propriété intellectuelle, les Parties accorderont,
@@ -1130,7 +1118,17 @@ Art. 7.2
 Champ d’application de la propriété intellectuelle
 
 La «propriété intellectuelle» comprend notamment le droit d’auteur, y compris des
-programmes d’ordinateur et des compilations de données, ainsi que les droits voisins, les marques de produit et de service, les indications géographiques, y compris
+programmes d’ordinateur et des compilations de données, ainsi que les droits voi18
+
+22
+
+RS 0.632.20, Annexe 1C
+
+Libre-échange. Ac. entre les Etats de l’AELE et la Corée
+
+0.632.312.811
+
+sins, les marques de produit et de service, les indications géographiques, y compris
 les appellations d’origine, les designs, les brevets, les variétés végétales, les topographies de circuits intégrés, ainsi que les renseignements non divulgués.
 Art. 7.3
 
@@ -1150,17 +1148,6 @@ pour les examinateurs;
 (b) dans le domaine des systèmes d’information en matière de propriété intellectuelle;
 (c) à promouvoir la compréhension mutuelle de la politique, des activités et des
 expériences de chacune des Parties dans le domaine de la propriété intellectuelle;
-
-18
-
-RS 0.632.20, Annexe 1C
-
-23
-
-0.632.312.811
-
-Tarifs douaniers
-
 (d) à promouvoir l’éducation en matière de propriété intellectuelle et la conscience de l’invention.
 
 VIII. Dispositions institutionnelles
@@ -1180,6 +1167,12 @@ Accord;
 et d’autres mesures restrictives en matière de commerce entre la Corée et les
 Etats de l’AELE;
 (c) assurera le suivi du développement futur du présent Accord;
+23
+
+0.632.312.811
+
+Tarifs douaniers
+
 (d) supervisera le travail de tous les sous-comités et groupes de travail établis
 dans le cadre du présent Accord;
 (e) s’efforcera de résoudre les différends qui pourraient surgir quant à l’interprétation ou l’application du présent Accord, et
@@ -1199,13 +1192,6 @@ intérieur.
 Parties la tenue d’une réunion spéciale du Comité mixte. Une telle réunion se tiendra
 dans les 30 jours à dater de la réception de la demande, à moins que les Parties n’en
 conviennent autrement.
-
-24
-
-Ac. entre les Etats de l’AELE et la République de Corée
-
-0.632.312.811
-
 7. Le Comité mixte a compétence pour décider d’amender les Annexes et les Appendices du présent Accord. Sous réserve de l’al. 8, il peut fixer une date pour
 l’entrée en vigueur de telles décisions.
 8. Si le représentant d’une Partie au Comité mixte a accepté une décision sous
@@ -1227,6 +1213,11 @@ respectifs aux fins du présent Accord:
 2. Sans préjudice de l’art. 10.7 et sauf entente différente entre Parties ou dispositions contraire du présent Accord, toutes les communications ou notifications
 officielles émanant d’une Partie ou à son endroit au titre du présent Accord sera
 transmise par le biais de son Secrétariat.
+24
+
+Libre-échange. Ac. entre les Etats de l’AELE et la Corée
+
+0.632.312.811
 
 IX. Règlement des différends
 Art. 9.1
@@ -1247,17 +1238,6 @@ l’une des Parties pour la constitution d’un tribunal arbitral.
 l’Accord sur l’OMC à l’encontre d’une autre Partie ou d’autres Parties, s’agissant
 d’un objet touchant aussi bien le présent Accord que l’Accord sur l’OMC, elle est
 tenue de notifier son intention à toutes les Parties.
-
-19
-
-RS 0.632.20, Annexe 2
-
-25
-
-0.632.312.811
-
-Tarifs douaniers
-
 5. Les règles d’arbitrage stipulées aux art. 9.4 à 9.10 ne s’appliquent pas aux
 art. 2.7, 2.9, 2.10 et au chap. 5.
 Art. 9.2
@@ -1282,6 +1262,16 @@ qu’une mesure appliquée par la (ou les) Partie(s) à qui la requête s’adre
 conforme au présent Accord ou que l’un ou l’autre avantage qui lui revient directement ou indirectement au titre du présent Accord s’en trouve préjudicié ou annulé.
 Les consultations seront conduites au sein du Comité mixte, à moins que la (ou les)
 Partie(s) requérante(s) ou requise(s) y objectent.
+19
+
+RS 0.632.20, Annexe 2
+
+25
+
+0.632.312.811
+
+Tarifs douaniers
+
 3. Les consultations se tiendront dans un délai de 30 jours à dater de la réception de
 la requête de consultations. Les consultations portant sur des sujets urgents, y compris ceux touchant des biens agricoles périssables, commenceront dans un délai de
 quinze jours à dater de la réception de la demande de consultations.
@@ -1301,13 +1291,6 @@ Constitution d’un tribunal arbitral
 1. Si l’affaire n’a pas trouvé de solution dans les 60 jours, ou dans les 30 jours en
 cas d’affaire urgente, à compter de la date de réception de la requête de consultations, l’une des Parties impliquées ou plusieurs d’entre elles peuvent faire appel à un
 arbitrage par demande écrite adressée à la Partie ou aux Parties requises. Une copie
-
-26
-
-Ac. entre les Etats de l’AELE et la République de Corée
-
-0.632.312.811
-
 de cette demande sera également adressée à toutes les Parties, de sorte que chacune
 d’elles puisse déterminer si elle entend ou non participer au litige.
 2. Si plus d’une Partie demande la constitution d’un tribunal arbitral concernant le
@@ -1329,6 +1312,18 @@ membre nommé présidera le tribunal arbitral.
 de l’OMC, à la demande de l’une ou l’autre des Parties au différend, procédera aux
 désignations nécessaires dans un délai supplémentaire de 30 jours. Au cas où le
 Directeur Général de l’OMC n’aurait pas désigné les membres du tribunal arbitral
+20
+
+26
+
+Ci-après, les expressions «Parties au différend», «Partie requérante» et «Partie requise»
+sont appliquées sans égard au fait qu’il y ait deux ou plus de deux Parties impliquées dans
+un litige.
+
+Libre-échange. Ac. entre les Etats de l’AELE et la Corée
+
+0.632.312.811
+
 dans le délai prescrit, les Parties au différend échangeront, durant les dix jours
 suivants, des listes comprenant quatre candidats, dont aucun ne sera ressortissant de
 l’une ou de l’autre Partie. Les membres du tribunal seront ensuite choisis en présence des deux Parties, dans un délai de dix jours à compter de l’échange de leurs
@@ -1347,18 +1342,6 @@ congédiement du membre de la date où son remplaçant est choisi.
 expertise ou d’expérience en droit, en commerce international, en d’autres domaines
 couverts par le présent Accord ou dans la résolution des différends survenant dans le
 cadre d’accords commerciaux internationaux. Un membre sera choisi strictement sur
-20
-
-Ci-après, les expressions «Parties au différend», «Partie requérante» et «Partie requise»
-sont appliquées sans égard au fait qu’il y ait deux ou plus de deux Parties impliquées dans
-un litige.
-
-27
-
-0.632.312.811
-
-Tarifs douaniers
-
 la base de critères objectifs, de sa fiabilité, de l’exactitude de son jugement et de son
 indépendance, et il se comportera conformément à ces caractéristiques durant tout le
 cours de la procédure d’arbitrage. Si une Partie est d’avis qu’un membre ne respecte
@@ -1382,6 +1365,13 @@ par un tribunal arbitral:
 le tribunal arbitral ainsi qu’à la possibilité de soumettre leurs arguments initiaux et de réfutation par écrit;
 (b) que les Parties au différend soient invitées à toutes les auditions tenues par le
 tribunal arbitral;
+
+27
+
+0.632.312.811
+
+Tarifs douaniers
+
 (c) que tous les arguments et commentaires fournis au tribunal arbitral soient
 disponibles aux Parties au différend, sous réserve de toute exigence de confidentialité, et
 (d) que toutes les auditions, les délibérations, le rapport initial et les autres contributions écrites à l’attention du tribunal arbitral ainsi que les communications avec celui-ci soient confidentiels.
@@ -1395,13 +1385,6 @@ des conclusions de droit et de fait motivées et formuler, le cas échéant, des
 d’experts, selon qu’il le juge approprié.
 5. Le tribunal arbitral basera sa décision sur les dispositions du présent Accord,
 appliquées et interprétées conformément aux règles d’interprétation du droit international public.
-
-28
-
-Ac. entre les Etats de l’AELE et la République de Corée
-
-0.632.312.811
-
 6. Les décisions du tribunal arbitral seront prises à la majorité de ses membres. Tout
 membre est habilité à fournir des opinions divergentes sur des points qui ne font pas
 l’unanimité. Aucun tribunal arbitral n’est autorisé à révéler lesquels de ses membres
@@ -1427,6 +1410,12 @@ obtenu conformément à l’al. 4 de l’art. 9.6.
 3. Les Parties au différend pourront soumettre au tribunal arbitral leurs commentaires écrits sur le rapport initial dans les quatorze jours à dater de la présentation
 dudit rapport.
 4. En pareil cas, en considération des commentaires écrits, le tribunal arbitral pourra, de sa propre initiative ou à la demande de l’une des Parties au différend:
+28
+
+Libre-échange. Ac. entre les Etats de l’AELE et la Corée
+
+0.632.312.811
+
 (a) requérir les avis de toute Partie au différend;
 (b) reconsidérer son rapport, et/ou
 (c) procéder à tout examen supplémentaire qu’il jugera approprié.
@@ -1447,13 +1436,6 @@ Mise en oeuvre des rapports du tribunal arbitral
 1. Le rapport final est définitif et obligatoire pour les Parties au différend. Chacune
 des Parties au différend sera tenue de prendre les mesures qu’implique l’exécution
 du rapport final.
-
-29
-
-0.632.312.811
-
-Tarifs douaniers
-
 2. A la réception du rapport final présenté par le tribunal arbitral, les Parties au
 différend devront s’entendre sur:
 (a) les moyens de résoudre le différend, qui correspondront normalement aux
@@ -1475,6 +1457,13 @@ pour résoudre leur différend, mais que la Partie requise manque de les mettre 
 entrer dans des consultations en vue de consentir à une compensation mutuellement
 acceptable. Si un tel accord n’est pas intervenu dans les 20 jours à dater de la demande, la Partie requérante sera autorisée à suspendre l’application des avantages
 qu’elle confère au titre du présent Accord dans une mesure équivalente au préjudice
+
+29
+
+0.632.312.811
+
+Tarifs douaniers
+
 causé à ses propres avantages par la mesure dont il a été établi qu’elle viole ce même
 Accord.
 5. Au moment où elle envisage de suspendre des avantages, la Partie requérante
@@ -1487,13 +1476,6 @@ toute Partie au différend peut requérir que le tribunal arbitral d’origine �
 les avantages que la Partie requérante a l’intention de suspendre sont équivalents ou
 non à ceux affectés par la mesure reconnue violer le présent Accord, et si la suspension proposée est conforme aux al. 4 et 5. La décision du tribunal arbitral sera prononcée dans les 45 jours à dater de cette demande. La suspension des avantages ne
 prendra pas effet avant que le tribunal arbitral n’ait rendu sa décision.
-
-30
-
-Ac. entre les Etats de l’AELE et la République de Corée
-
-0.632.312.811
-
 7. La suspension d’avantages est une mesure temporaire que la Partie requérante
 appliquera seulement jusqu’à ce que la mesure jugée violer le présent Accord ait été
 retirée ou suffisamment amendée pour la rendre conforme au présent Accord, ou
@@ -1520,6 +1502,13 @@ Transparence
 leurs lois, réglementations, décisions administratives et judiciaires d’application
 générale ainsi que leurs accords internationaux respectifs susceptibles d’affecter le
 fonctionnement du présent Accord.
+
+30
+
+Libre-échange. Ac. entre les Etats de l’AELE et la Corée
+
+0.632.312.811
+
 2. Les Parties répondront aux questions spécifiques dans les moindres délais et elles
 se communiqueront mutuellement sur demande les informations relatives aux questions visées à l’al. 1.
 3. Aucune disposition, aux termes du présent Accord, ne contraindra une Partie à
@@ -1534,13 +1523,7 @@ Art. 10.2
 Annexes et Appendices
 
 Les Annexes et les Appendices du présent Accord en constituent une partie intégrante.
-
-31
-
-0.632.312.811
 Art. 10.3
-
-Tarifs douaniers
 
 Amendements
 
@@ -1570,6 +1553,13 @@ Retrait et extinction
 Dépositaire. Le retrait prend effet six mois après réception de ladite notification par
 le Dépositaire.
 2. Si la Corée se retire, l’Accord prend fin à la date spécifiée à l’al. 1.
+
+31
+
+0.632.312.811
+
+Tarifs douaniers
+
 3. Si l’un des Etats de l’AELE se retire de la Convention instituant l’Association
 européenne de libre-échange, cet Etat se retirera du présent Accord conformément à
 l’al. 1.
@@ -1587,12 +1577,6 @@ des Etats qui ont déposé leurs instruments.
 3. Au cas où le présent Accord n’entrerait pas en vigueur le 1er juillet 2006, il
 entrera en vigueur le premier jour du deuxième mois suivant la date à laquelle la
 Corée et au moins l’un des Etats de l’AELE auront déposé leurs instruments de
-32
-
-Ac. entre les Etats de l’AELE et la République de Corée
-
-0.632.312.811
-
 ratification, d’acceptation ou d’approbation auprès du Dépositaire, la dernière des
 deux dates du dépôt étant déterminante.
 4. S’agissant d’un Etat de l’AELE qui déposerait son instrument de ratification,
@@ -1612,16 +1596,15 @@ anglaise, lequel sera déposé auprès du Gouvernement de la Norvège. Le Dépos
 transmettra des copies certifiées conformes à tous les Etats signataires.
 (Suivent les signatures)
 
-33
+32
+
+Libre-échange. Ac. entre les Etats de l’AELE et la Corée
 
 0.632.312.811
 
-Tarifs douaniers
-
 Protocole d’entente
 
-Chapitre III (Commerce des services) et
-Chapitre IV (Services financiers)
+Chapitre III (Commerce des services) et Chapitre IV (Services financiers)
 Il est entendu que par rapport à des subventions, le champ d’application des chap. III
 et IV est le même que le champ d’application de l’AGCS21.
 En outre, il est reconnu que des subventions, dans certaines circonstances, peuvent
@@ -1646,147 +1629,149 @@ Fait à Hongkong, le 15 décembre 2005, en un seul exemplaire original en langue
 anglaise, lequel sera déposé auprès du Gouvernement de la Norvège. Le Dépositaire
 transmettra des copies certifiées conformes à tous les Etats signataires.
 (Suivent les signatures)
-21
 
-34
+21
 
 RS 0.632.20, Annexe 1B
 
-Ac. entre les Etats de l’AELE et la République de Corée
+33
 
 0.632.312.811
 
+Tarifs douaniers
+
 Table des matières
+
 I. Dispositions générales
-Objectifs ......................................................................................Art. 1.1
-Champ d’application géographique .............................................Art. 1.2
-Relations économiques et commerciales régies par le présent Accord ..................................................................................Art. 1.3
-Investissement .............................................................................Art. 1.4
-Relation à d’autres accords ..........................................................Art. 1.5
-Gouvernement régional et gouvernement local ...........................Art. 1.6
-Accords préférentiels ...................................................................Art. 1.7
+Objectifs ...................................................................................... Art. 1.1
+Champ d’application géographique ............................................ Art. 1.2
+Relations économiques et commerciales régies par le
+présent Accord ............................................................................ Art. 1.3
+Investissement............................................................................. Art. 1.4
+Relation à d’autres accords ......................................................... Art. 1.5
+Gouvernement régional et gouvernement local .......................... Art. 1.6
+Accords préférentiels .................................................................. Art. 1.7
 
 II. Commerce des marchandises
-Champ d’application ...................................................................Art. 2.1
-Règles d’origine et procédures douanières ..................................Art. 2.2
-Droits de douane ..........................................................................Art. 2.3
-Taux de base des droits de douane ..............................................Art. 2.4
-Restrictions à l’importation et à l’exportation .............................Art. 2.5
-Traitement national ......................................................................Art. 2.6
-Mesures sanitaires et phytosanitaires ..........................................Art. 2.7
-Réglementations techniques ........................................................Art. 2.8
-Subventions et mesures compensatoires .....................................Art. 2.9
-Mesures antidumping ................................................................Art. 2.10
-Mesures de sauvegarde bilatérales ............................................Art. 2.11
-Difficultés de balance des paiements ........................................Art. 2.12
-Exceptions et autres droits et obligations ..................................Art. 2.13
+Champ d’application ................................................................... Art. 2.1
+Règles d’origine et procédures douanières ................................. Art. 2.2
+Droits de douane ......................................................................... Art. 2.3
+Taux de base des droits de douane ............................................. Art. 2.4
+Restrictions à l’importation et à l’exportation ............................ Art. 2.5
+Traitement national ..................................................................... Art. 2.6
+Mesures sanitaires et phytosanitaires.......................................... Art. 2.7
+Réglementations techniques ....................................................... Art. 2.8
+Subventions et mesures compensatoires ..................................... Art. 2.9
+Mesures antidumping................................................................ Art. 2.10
+Mesures de sauvegarde bilatérales............................................ Art. 2.11
+Difficultés de balance des paiements ........................................ Art. 2.12
+Exceptions et autres droits et obligations ................................. Art. 2.13
 
 III. Commerce des services
-Champ d’application et portée.....................................................Art. 3.1
-Incorporation des dispositions de l’AGCS ..................................Art. 3.2
-Définitions ...................................................................................Art. 3.3
-Traitement de la nation la plus favorisée (NPF) ..........................Art. 3.4
-Accès aux marchés ......................................................................Art. 3.5
-Traitement national ......................................................................Art. 3.6
-Engagements additionnels ...........................................................Art. 3.7
-Réglementation intérieure............................................................Art. 3.8
-Reconnaissance............................................................................Art. 3.9
-Mouvement des personnes physiques .......................................Art. 3.10
+Champ d’application et portée .................................................... Art. 3.1
+Incorporation des dispositions de l’AGCS ................................. Art. 3.2
+Définitions .................................................................................. Art. 3.3
+Traitement de la nation la plus favorisée (NPF) ......................... Art. 3.4
+Accès aux marchés ..................................................................... Art. 3.5
+Traitement national ..................................................................... Art. 3.6
+Engagements additionnels .......................................................... Art. 3.7
+Réglementation intérieure ........................................................... Art. 3.8
+Reconnaissance ........................................................................... Art. 3.9
+Mouvement des personnes physiques ....................................... Art. 3.10
+Monopoles et fournisseurs exclusifs de services ...................... Art. 3.11
+Pratiques commerciales ............................................................ Art. 3.12
+34
 
+Libre-échange. Ac. entre les Etats de l’AELE et la Corée
+
+0.632.312.811
+
+Paiements et transferts ...............................................................Art. 3.13
+Restrictions destinées à protéger l’équilibre de la balance
+des paiements.............................................................................Art. 3.14
+Exceptions .................................................................................Art. 3.15
+Liste des engagements spécifiques ............................................Art. 3.16
+Modification des listes ...............................................................Art. 3.17
+Transparence..............................................................................Art. 3.18
+Réexamen ..................................................................................Art. 3.19
+Annexes .....................................................................................Art. 3.20
+
+IV. Services financiers
+Champ d’application et portée.....................................................Art. 4.1
+Incorporation des dispositions de l’AGCS ..................................Art. 4.2
+Définitions ...................................................................................Art. 4.3
+Traitement de la nation la plus favorisée (NPF) ..........................Art. 4.4
+Accès aux marchés ......................................................................Art. 4.5
+Traitement national ......................................................................Art. 4.6
+Engagements additionnels ...........................................................Art. 4.7
+Réglementation intérieure............................................................Art. 4.8
+Reconnaissance............................................................................Art. 4.9
+Mouvement des personnes physiques .......................................Art. 4.10
+Monopoles et fournisseurs exclusifs de services .......................Art. 4.11
+Pratiques commerciales .............................................................Art. 4.12
+Paiements et transferts ...............................................................Art. 4.13
+Restrictions destinées à protéger l’équilibre de la balance
+des paiements.............................................................................Art. 4.14
+Exceptions .................................................................................Art. 4.15
+Listes d’engagements spécifiques .............................................Art. 4.16
+Modification des listes ...............................................................Art. 4.17
+Transparence..............................................................................Art. 4.18
+Réexamen ..................................................................................Art. 4.19
+Sous-Comité des services financiers .........................................Art. 4.20
+Règlement des différends ..........................................................Art. 4.21
+
+V. Concurrence
+Règles de concurrence concernant les entreprises .......................Art. 5.1
+
+VI. Marchés publics
+Champ d’application et portée.....................................................Art. 6.1
+Echange d’information ................................................................Art. 6.2
 35
 
 0.632.312.811
 
 Tarifs douaniers
 
-Monopoles et fournisseurs exclusifs de services ...................... Art. 3.11
-Pratiques commerciales ............................................................ Art. 3.12
-Paiements et transferts .............................................................. Art. 3.13
-Restrictions destinées à protéger l’équilibre de la balance
-des paiements ............................................................................ Art. 3.14
-Exceptions................................................................................. Art. 3.15
-Liste des engagements spécifiques ........................................... Art. 3.16
-Modification des listes .............................................................. Art. 3.17
-Transparence ............................................................................. Art. 3.18
-Réexamen ................................................................................. Art. 3.19
-Annexes .................................................................................... Art. 3.20
-
-IV. Services financiers
-Champ d’application et portée .................................................... Art. 4.1
-Incorporation des dispositions de l’AGCS ................................. Art. 4.2
-Définitions .................................................................................. Art. 4.3
-Traitement de la nation la plus favorisée (NPF) ......................... Art. 4.4
-Accès aux marchés ..................................................................... Art. 4.5
-Traitement national ..................................................................... Art. 4.6
-Engagements additionnels .......................................................... Art. 4.7
-Réglementation intérieure ........................................................... Art. 4.8
-Reconnaissance ........................................................................... Art. 4.9
-Mouvement des personnes physiques ....................................... Art. 4.10
-Monopoles et fournisseurs exclusifs de services ...................... Art. 4.11
-Pratiques commerciales ............................................................ Art. 4.12
-Paiements et transferts .............................................................. Art. 4.13
-Restrictions destinées à protéger l’équilibre de la balance
-des paiements ............................................................................ Art. 4.14
-Exceptions................................................................................. Art. 4.15
-Listes d’engagements spécifiques............................................. Art. 4.16
-Modification des listes .............................................................. Art. 4.17
-Transparence ............................................................................. Art. 4.18
-Réexamen ................................................................................. Art. 4.19
-Sous-Comité des services financiers ........................................ Art. 4.20
-Règlement des différends ......................................................... Art. 4.21
-
-V. Concurrence
-Règles de concurrence concernant les entreprises ...................... Art. 5.1
-
-36
-
-Ac. entre les Etats de l’AELE et la République de Corée
-
-0.632.312.811
-
-VI. Marchés publics
-Champ d’application et portée.....................................................Art. 6.1
-Echange d’information ................................................................Art. 6.2
-Négociations ultérieures ..............................................................Art. 6.3
+Négociations ultérieures ............................................................. Art. 6.3
 
 VII. Propriété intellectuelle
-Protection de la propriété intellectuelle .......................................Art. 7.1
-Champ d’application de la propriété intellectuelle ......................Art. 7.2
-Coopération dans le domaine de la propriété intellectuelle.........Art. 7.3
+Protection de la propriété intellectuelle ...................................... Art. 7.1
+Champ d’application de la propriété intellectuelle ..................... Art. 7.2
+Coopération dans le domaine de la propriété intellectuelle ........ Art. 7.3
 
 VIII. Dispositions institutionnelles
-Le Comité mixte ..........................................................................Art. 8.1
-Secrétariat ....................................................................................Art. 8.2
+Le Comité mixte ......................................................................... Art. 8.1
+Secrétariat ................................................................................... Art. 8.2
 
 IX. Règlement des différends
-Champ d’application et portée.....................................................Art. 9.1
-Bons offices, conciliation ou médiation ......................................Art. 9.2
-Consultations ...............................................................................Art. 9.3
-Constitution d’un tribunal arbitral ...............................................Art. 9.4
-Tribunal arbitral ...........................................................................Art. 9.5
-Procédures du tribunal arbitral ....................................................Art. 9.6
-Retrait de la plainte ......................................................................Art. 9.7
-Rapport initial ..............................................................................Art. 9.8
-Rapport final ................................................................................Art. 9.9
-Mise en oeuvre des rapports du tribunal arbitral .......................Art. 9.10
-Autres dispositions ....................................................................Art. 9.11
+Champ d’application et portée .................................................... Art. 9.1
+Bons offices, conciliation ou médiation ..................................... Art. 9.2
+Consultations .............................................................................. Art. 9.3
+Constitution d’un tribunal arbitral .............................................. Art. 9.4
+Tribunal arbitral .......................................................................... Art. 9.5
+Procédures du tribunal arbitral.................................................... Art. 9.6
+Retrait de la plainte ..................................................................... Art. 9.7
+Rapport initial ............................................................................. Art. 9.8
+Rapport final ............................................................................... Art. 9.9
+Mise en oeuvre des rapports du tribunal arbitral ...................... Art. 9.10
+Autres dispositions.................................................................... Art. 9.11
 
 X. Dispositions finales
-Transparence..............................................................................Art. 10.1
-Annexes et Appendices .............................................................Art. 10.2
-Amendements ............................................................................Art. 10.3
-Adhésion ....................................................................................Art. 10.4
-Retrait et extinction ...................................................................Art. 10.5
-Entrée en vigueur .......................................................................Art. 10.6
-Dépositaire .................................................................................Art. 10.7
+Transparence ............................................................................. Art. 10.1
+Annexes et Appendices............................................................. Art. 10.2
+Amendements ........................................................................... Art. 10.3
+Adhésion ................................................................................... Art. 10.4
+Retrait et extinction................................................................... Art. 10.5
+Entrée en vigueur ...................................................................... Art. 10.6
+Dépositaire ................................................................................ Art. 10.7
 
 Protocole d’entente
 
-37
+36
+
+Libre-échange. Ac. entre les Etats de l’AELE et la Corée
 
 0.632.312.811
-
-Tarifs douaniers
 
 Liste des annexes22
 Annex I
@@ -1810,15 +1795,13 @@ Final Act
 
 22
 
-38
-
 Referred to in Article 2.2 – Rules of origin and customs procedures
 Appendix 1 to Annex I – Introductory notes to the list in Appendix 2
 Appendix 2 to Annex I – List of working or processing required to be carried
 out on non-originating materials in order that the product manufactured can
 obtain originating status
-Appendix 3 to Annex I – Text of the origin declaration referred to in Article
-15
+Appendix 3 to Annex I – Text of the origin declaration referred to in
+Article 15
 Appendix 4 to Annex I – Exemptions from the principle of territoriality
 Referred to in Paragraph 2 of Article 1.2 – Territorial application
 Products referred to in Paragraph 1(a) of Article 2.1 – Excluded products
@@ -1842,28 +1825,32 @@ Referred to in Paragraph 3 of Article 3.9 – Mutual recognition
 Referred to in Paragraph 4 of Article 3.16 – Telecommunications services
 Referred to in Paragraph 4 of Article 3.16 – Co-production of broadcasting
 programmes
-Referred to in Article 6.2 – Contact points regarding government procurement
+Referred to in Article 6.2 – Contact points regarding government
+procurement
 Referred to in Paragraph 1 of Article 7.1 – Intellectual property rights
 by Korea and Switzerland on medical devices
 to the Free Trade Agreement between the EFTA States and the Republic of
 Korea
 
 Ces documents et leurs mod. (à l’exception du protocole d’entente) ne sont pas publiés au
-RO (RO 2010 5373 5437 6361 6363 6365, 2012 475, 2015 1371).
-Ils peuvent être obtenus en anglais auprès de l’Office fédéral des constructions et de la logistique, Diffusions publications, 3003 Berne, et sont disponibles sur le site Internet du
-Secrétariat de l’AELE: www.efta.int/free-trade/free-trade-agreements/korea.aspx
+RO (RO 2010 5373 5437 6361 6363 6365, 2012 475, 2015 1371, 2017 119).
+Ils peuvent être obtenus en anglais auprès de l’Office fédéral des constructions et de la
+logistique, Vente des publications fédérales, 3003 Berne, et il est disponible sur le site
+Internet du Secrétariat de l’AELE: www.efta.int/free-trade/free-trade-agreements/korea.
 
-Ac. entre les Etats de l’AELE et la République de Corée
+37
 
 0.632.312.811
 
-Joint
-Declaration
-Record of
-Protocole d’entente relatif à l’Accord de libre-échange entre les Etats de
-Understanding l’AELE et la Corée
-Joint Committee
-Decisions
+Tarifs douaniers
+
+Joint Declaration
+Record of Understanding
+Protocole d’entente relatif à l’Accord de libre-échange entre les Etats de l’AELE et la Corée
+Joint Committee Decisions
+No 2-15
+Amendment to Annex I to the Agreement on Rules of Origin and Customs
+Procedures
 No 1-15
 Amendment to Annex I to the Agreement on Rules of Origin and Customs
 Procedures
@@ -1875,9 +1862,11 @@ Amendment to Annex VI to the Agreement – Customs duties
 No 5-09
 Amendment to Annex V to the Agreement – Fish and other marine products
 No 4-09
-Amendments to Annex IV to the Agreement – Processed agricultural products
+Amendments to Annex IV to the Agreement – Processed agricultural
+products
 No 3-09
-Amendment to Annex III to the Agreement – Products referred to in Paragraph 1(a) of Article 2.1
+Amendment to Annex III to the Agreement – Products referred to in
+Paragraph 1(a) of Article 2.1
 No 2-09
 Amendment to Annex I to the Agreement – Rules of origin and customs
 procedures
@@ -1886,11 +1875,11 @@ Model rules of procedure for arbitration
 No 1-08
 Rules of procedure for the Joint Committee
 
-39
+38
+
+Libre-échange. Ac. entre les Etats de l’AELE et la Corée
 
 0.632.312.811
-
-Tarifs douaniers
 
 Champ d’application le 1er septembre 2006
 Etats parties
@@ -1908,8 +1897,6 @@ Suisse
 29 mai
 16 juin
 30 juin
-
-40
 
 Entrée en vigueur
 
@@ -1930,3 +1917,11 @@ Entrée en vigueur
 2006
 2006
 2006
+
+39
+
+0.632.312.811
+
+40
+
+Tarifs douaniers
