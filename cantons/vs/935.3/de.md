@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "935.3"
 title: "Gesetz über die Beherbergung, die Bewirtung und den Kleinhandel mit alkoholischen Getränken"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/97738/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/97740/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19184"
 format: "pdf"
 ---
@@ -99,7 +99,14 @@ Diese Betriebsbewilligung ist persönlich und nicht übertragbar.
 3
 Die Betriebsbewilligung ist bei jeder Inbetrieb- und Wiederinbetriebnahme
 der Räumlichkeiten und Plätze sowie jeder Änderung der rechtskräftigen
-Betriebsbewilligung einzuholen.
+Betriebsbewilligung
+einzuholen.
+Bei
+Wiederinbetriebnahme
+von
+Räumlichkeiten und Plätzen oder bei Änderung einer rechtskräftigen
+Betriebsbewilligung kann nur in Bezug auf den Grund, der zu einem neuen
+Bewilligungsverfahren geführt hat, Einsprache erhoben werden.3
 Art. 5
 Voraussetzungen betreffend Räumlichkeiten und Plätze
 Die in der Betriebsbewilligung festgelegten Räumlichkeiten und Plätze haben
@@ -116,17 +123,17 @@ Gefahr in der Ausübung der Beherbergung und Bewirtung darstellen kann.
 2
 Der Gesuchsteller muss:
 a) die obligatorische Prüfung der grundlegenden Kenntnisse bestanden haben
-oder
+oder;
 b) über eine anerkannte Berufsausbildung oder Berufserfahrung verfügen.
-3
-Der Staatsrat legt in der Verordnung die Ausnahmen bezüglich dieser
-Bedingungen fest.
 
 935.3
--3Die persönlichen Vorsaussetzungen finden keine Anwendung auf das
+-3Der Staatsrat legt in der Verordnung die Ausnahmen bezüglich dieser
+Bedingungen fest.
+4
+Die persönlichen Vorsaussetzungen finden keine Anwendung auf das
 gelegentliche Angebot von Speisen und Getränken sowie auf das Angebot der
 Beherbergung von geringer Bedeutung.
-4
+3
 
 Art. 7
 Entzug der Betriebsbewilligung und Schliessung
@@ -192,13 +199,12 @@ Art. 11
 1
 Der Gemeinderat legt die Öffnungs- und Schliessungszeiten der
 Räumlichkeiten und Plätze fest. Bei Fehlen eines Beschlusses sind die
-Räumlichkeiten und Plätze von 24 Uhr bis 5 Uhr zu schliessen.
 
 935.3
--4Vorbehalten bleiben die eidgenössischen und kantonalen arbeitsrechtlichen
-Bestimmungen sowie die Bestimmungen betreffend die Ladenöffnung.
+-4Räumlichkeiten und Plätze von 24 Uhr bis 5 Uhr zu schliessen.
 2
-
+Vorbehalten bleiben die eidgenössischen und kantonalen arbeitsrechtlichen
+Bestimmungen sowie die Bestimmungen betreffend die Ladenöffnung.
 Art. 12
 Jugendschutz
 1
@@ -254,11 +260,11 @@ ausfüllen zu lassen. Er hat zudem ein Kontrollregister seiner Gäste zu führen
 Jeder Gast ist verpflichtet, den Meldeschein wahrheitsgetreu auszufüllen, zu
 unterschreiben und sich über seine Identität mittels eines amtlichen
 Dokuments auszuweisen. Bei der Beherbergung von Gruppen (Kongressen,
-Versammlungen usw.) genügt es, dass sich der Gruppenverantwortliche
-einträgt und eine Liste mit den Namen und Vornamen der übrigen
 
 935.3
--5Gruppenmitglieder abgibt.
+-5Versammlungen usw.) genügt es, dass sich der Gruppenverantwortliche
+einträgt und eine Liste mit den Namen und Vornamen der übrigen
+Gruppenmitglieder abgibt.
 3
 Die Kantonspolizei, welche ein Einsichtsrecht in das Kontrollregister der
 Gäste besitzt, hat die Meldescheine regelmässig einzusammeln und deren
@@ -313,11 +319,13 @@ eines kantonalen Fonds für die Aus- und Weiterbildung verwendet.
 Der Kanton behält einen Anteil von 10 Prozent zur Deckung der
 Verwaltungs- und Einzugskosten und vergütet die verbleibenden 30 Prozent
 den Gemeinden zurück.
-3
-Der Grosse Rat kann durch Beschluss die Prozentsätze abändern.
 
 935.3
--6Art. 23
+3
+
+-6Der Grosse Rat kann durch Beschluss die Prozentsätze abändern.
+
+Art. 23
 Kantonaler Fonds für die Aus- und Weiterbildung
 1
 Der kantonale Fonds für die Aus- und Weiterbildung ist ein Spezialfonds im
@@ -426,7 +434,7 @@ vorangehenden Monats;
 b) ein Handelsregisterauszug, ausgestellt innerhalb der letzten drei der
 Gesuchseinreichung vorangehenden Monate, sofern der Gesuchsteller im
 Handelregister eingetragen oder für eine ins Handelsregister
-eintragungspflichtige Gesellschaft tätig ist;
+eintragungspflichtige Gesellschaft tätig ist.
 3
 Jedes Gesuch um Erteilung einer Bewilligung im Sinne des vorliegenden
 Gesetzes ist durch die zuständige Behörde im kantonalen Amtsblatt und in der
@@ -509,6 +517,10 @@ Der Staatsrat bestimmt den Zeitpunkt des In-Kraft-Tretens.
 2004.
 Der Präsident des Grossen Rates: Jean-Paul Duroux
 Der Chef des Parlamentsdienstes: Claude Bumann
+Übergangsbestimmung der Änderung vom 12. Mai 2016
+Die bei Inkrafttreten des vorliegenden Rechtserlasses bei den
+Gemeindebehörden hängigen Bewilligungsverfahren sind nach neuem Recht
+zu behandeln.
 Titel und Änderungen
 Gesetz über die Beherbergung, die
 Bewirtung und den Kleinhandel mit
@@ -521,6 +533,8 @@ Nov. 2009
 die erste Phase der Prüfung der Aufgaben und
 Strukturen des Staates vom 12. März 2014
 (PAS 1), Ziff. 11)
+3
+Änderung vom 12. Mai 2016
 
 Powered by TCPDF (www.tcpdf.org)
 
@@ -539,3 +553,8 @@ Abl. Nr. 15/2014;
 Abl. Nr. 41/2014
 
 01.01.2015
+
+Abl. Nr. 24/2016;
+Abl. Nr. 50/2016
+
+01.01.2017
