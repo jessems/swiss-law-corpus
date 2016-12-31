@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "91"
 title: "Verordnung über Vergütungen im Bildungswesen"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/57422/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/57423/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10867"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 91
 Verordnung
 über Vergütungen im Bildungswesen
-vom 4. Dezember 2001 (Stand 1. August 2013)
+vom 4. Dezember 2001 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1 Absatz 3 und 38 Absatz 1 des Personalgesetzes vom 26. Juni 2001 1,
@@ -64,7 +64,7 @@ Examinatorinnen und Examinatoren, Korrektorinnen und Korrektoren: pro Stunde
 Fr. 40.–
 2
 In der beruflichen Grundbildung beträgt der Stundenansatz für Expertentätigkeiten im
-Zusammenhang mit dem betrieblichen Qualifikationsverfahren sowie für Betriebsexpertinnen und -experten 50 Franken. *
+Zusammenhang mit dem betrieblichen Qualifikationsverfahren sowie für Betriebsexpertinnen und -experten 45 Franken. *
 1
 
 3
@@ -144,6 +144,7 @@ Ingress
 §4
 §5
 § 5 Abs. 2
+§ 5 Abs. 2
 § 5 Abs. 3
 §7
 Titel 3
@@ -159,6 +160,7 @@ Beschlussdatum
 04.12.2012
 16.12.2003
 03.04.2012
+20.12.2016
 17.01.2012
 04.12.2012
 16.12.2003
@@ -174,6 +176,7 @@ Inkrafttreten
 01.01.2013
 01.01.2004
 01.02.2012
+01.01.2017
 01.02.2012
 01.01.2013
 01.01.2004
@@ -187,6 +190,7 @@ geändert
 aufgehoben
 geändert
 aufgehoben
+geändert
 geändert
 geändert
 aufgehoben
@@ -204,6 +208,7 @@ G 2013 293
 G 2012 347
 G 2003 408
 G 2012 97
+G 2016-69
 G 2012 6
 G 2012 347
 G 2003 408
@@ -229,6 +234,7 @@ Beschlussdatum
 04.12.2012
 02.07.2013
 02.07.2013
+20.12.2016
 
 Inkrafttreten
 01.12.2000
@@ -244,6 +250,7 @@ Inkrafttreten
 01.01.2013
 01.08.2013
 01.08.2013
+01.01.2017
 
 Element
 Erlass
@@ -259,6 +266,7 @@ Titel 3
 §7
 §1
 §3
+§ 5 Abs. 2
 
 Änderung
 Erstfassung
@@ -271,6 +279,7 @@ aufgehoben
 aufgehoben
 geändert
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -289,3 +298,4 @@ G 2012 347
 G 2012 347
 G 2013 293
 G 2013 293
+G 2016-69
