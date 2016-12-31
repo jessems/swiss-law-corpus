@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.100"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "rm"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/48318/rm"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/48322/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9100"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Lescha introductiva tar il cudesch da procedura penala
 svizzer (LItCPP)
-dals 16-06-2010 (versiun dals 01-01-2016)
+dals 16-06-2010 (versiun dals 01-01-2017)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 31 da la constituziun chantunala2),
@@ -359,7 +359,7 @@ CS 312.1
 Art. 19
 Dretgira d'emprima instanza
 1
-La dretgira districtuala è la dretgira penala d'emprima instanza.
+La dretgira regiunala è la dretgira penala d'emprima instanza. *
 2
 Ella decida en in gremi da tschintg:
 a)
@@ -376,11 +376,11 @@ propona in internament u ina mesira terapeutica staziunara;
 propona ina privaziun da la libertad da passa 5 onns en cas da sancziuns
 cundiziunadas ch'èn da revocar a medem temp.
 3
-En ils ulteriurs cas decida la dretgira districtuala en ina cumposiziun da trais.
+En ils ulteriurs cas decida la dretgira regiunala en ina cumposiziun da trais. *
 Art. 20
 Dretgira per giuvenils
 1
-La dretgira districtuala è la dretgira per giuvenils.
+La dretgira regiunala è la dretgira per giuvenils. *
 Art. 21
 Dretgira da mesiras repressivas
 1
@@ -906,24 +906,39 @@ Conclus
 16-06-2010
 07-12-2011
 13-01-2015
+02-02-2016
+02-02-2016
+02-02-2016
 
 Entrada en vigur
 01-01-2011
 01-01-2013
 01-01-2016
+01-01-2017
+01-01-2017
+01-01-2017
 
 Element
 relasch
 Art. 27
 Art. 34 al. 1, a)
+Art. 19 al. 1
+Art. 19 al. 3
+Art. 20 al. 1
 
 Modificaziun
 emprima versiun
 revisiun totala
 midada
+midada
+midada
+midada
 
 Publicaziun en la CUL
 2015-005
+2016-001
+2016-001
+2016-001
 
 17
 
@@ -932,6 +947,9 @@ Publicaziun en la CUL
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 19 al. 1
+Art. 19 al. 3
+Art. 20 al. 1
 Art. 27
 Art. 34 al. 1, a)
 
@@ -939,18 +957,30 @@ Art. 34 al. 1, a)
 
 Conclus
 16-06-2010
+02-02-2016
+02-02-2016
+02-02-2016
 07-12-2011
 13-01-2015
 
 Entrada en vigur
 01-01-2011
+01-01-2017
+01-01-2017
+01-01-2017
 01-01-2013
 01-01-2016
 
 Modificaziun
 emprima versiun
+midada
+midada
+midada
 revisiun totala
 midada
 
 Publicaziun en la CUL
+2016-001
+2016-001
+2016-001
 2015-005

@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.100"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/48318/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/48322/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9100"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Einführungsgesetz zur Schweizerischen
 Strafprozessordnung (EGzStPO)
-Vom 16. Juni 2010 (Stand 1. Januar 2016)
+Vom 16. Juni 2010 (Stand 1. Januar 2017)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 31 der Kantonsverfassung 2),
@@ -312,7 +312,7 @@ Für nachträgliche Entscheide ist die Staatsanwaltschaft zuständig.
 Art. 19
 Erstinstanzliches Gericht
 1
-Das Bezirksgericht amtet als erstinstanzliches Strafgericht.
+Das Regionalgericht amtet als erstinstanzliches Strafgericht. *
 2
 Es entscheidet in Fünferbesetzung:
 a)
@@ -336,11 +336,11 @@ eine Verwahrung oder eine stationäre therapeutische Massnahme beantragt;
 3.
 bei gleichzeitig zu widerrufenden bedingten Sanktionen einen Freiheitsentzug von mehr als fünf Jahren beantragt.
 3
-In den anderen Fällen entscheidet das Bezirksgericht in Dreierbesetzung.
+In den anderen Fällen entscheidet das Regionalgericht in Dreierbesetzung. *
 Art. 20
 Jugendgericht
 1
-Das Bezirksgericht amtet als Jugendgericht.
+Das Regionalgericht amtet als Jugendgericht. *
 Art. 21
 Zwangsmassnahmengericht
 1
@@ -405,8 +405,7 @@ allfällige Geheimhaltungspflichten Akteneinsicht zu gewähren und ihnen Akten h
 2
 Erstattet eine Verwaltungsbehörde Anzeige oder reicht sie einen Strafantrag ein, so
 hat sie in ihrem Zuständigkeitsbereich die Beweise zu erheben und zu sichern, bei
-denen Gefahr in Verzug ist. Die Behörde kann von der Staatsanwaltschaft zur
-Klärung des Sachverhalts beigezogen werden.
+denen Gefahr in Verzug ist. Die Behörde kann von der Staatsanwaltschaft zur Klärung des Sachverhalts beigezogen werden.
 3
 Das für den Vollzug von Strafen und Massnahmen zuständige Amt kann seine Anträge für nachträgliche Entscheide selber vor Gericht vertreten.
 Art. 29
@@ -417,8 +416,7 @@ zweckdienliche Unterlagen zu übermitteln, wenn sich in einem Strafverfahren beg
 2
 Die Meldung über ein hängiges Strafverfahren ist nur zulässig, wenn
 a)
-die Behörde diese Angabe für die Erfüllung einer gesetzlichen Aufgabe
-benötigt oder
+die Behörde diese Angabe für die Erfüllung einer gesetzlichen Aufgabe benötigt oder
 b)
 von einer unmittelbaren Gefährdung auszugehen ist.
 1)
@@ -564,8 +562,8 @@ Die Strafbehörden führen für jeden Fall eine eigene Rechnung.
 Im Übrigen richtet sich das Rechnungswesen nach der Finanzhaushaltsgesetzgebung beziehungsweise nach den Bestimmungen über die Gerichtsorganisation und
 den Justizvollzug.
 3
-Das Inkasso obliegt bei der Staatsanwaltschaft und den kantonalen Verwaltungsbehörden dem von der Regierung bezeichneten Amt. Bei den Gerichten richtet es
-sich nach den Bestimmungen über die Gerichtsorganisation.
+Das Inkasso obliegt bei der Staatsanwaltschaft und den kantonalen Verwaltungsbehörden dem von der Regierung bezeichneten Amt. Bei den Gerichten richtet es sich
+nach den Bestimmungen über die Gerichtsorganisation.
 Art. 40
 Verwendung der Geldstrafen und Bussen
 1
@@ -602,8 +600,7 @@ Art. 42
 Kantonale Verwaltungsbehörden
 1
 Überträgt ein Gesetz die Verfolgung und Beurteilung von Übertretungen nach
-kantonalem oder Bundesrecht einer kantonalen Verwaltungsbehörde, liegt die
-Zuständigkeit ohne eine besondere Zuweisung beim sachlich zuständigen Amt.
+kantonalem oder Bundesrecht einer kantonalen Verwaltungsbehörde, liegt die Zuständigkeit ohne eine besondere Zuweisung beim sachlich zuständigen Amt.
 2
 Das Verfahren richtet sich nach der Strafprozessordnung 2) und diesem Gesetz. Besondere Verfahrensvorschriften bleiben vorbehalten.
 Art. 43
@@ -652,8 +649,7 @@ Grundsatz
 Ordnungsbussen geahndet werden, wenn es sich um einfache und klar erfassbare
 Tatbestände handelt und ein Gesetz dies ausdrücklich vorsieht.
 2
-Die Ordnungsbusse darf höchstens 500 Franken betragen. Dabei dürfen keine
-zusätzlichen Kosten erhoben werden.
+Die Ordnungsbusse darf höchstens 500 Franken betragen. Dabei dürfen keine zusätzlichen Kosten erhoben werden.
 3
 Vorleben und persönliche Verhältnisse der Täterschaft werden im Rahmen des Ordnungsbussenverfahrens nicht berücksichtigt.
 Art. 46
@@ -805,6 +801,9 @@ Beschluss
 16.06.2010
 07.12.2011
 13.01.2015
+02.02.2016
+02.02.2016
+02.02.2016
 
 16
 
@@ -812,44 +811,71 @@ Inkrafttreten
 01.01.2011
 01.01.2013
 01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
 
 Element
 Erlass
 Art. 27
 Art. 34 Abs. 1, a)
+Art. 19 Abs. 1
+Art. 19 Abs. 3
+Art. 20 Abs. 1
 
 Änderung
 Erstfassung
 totalrevidiert
 geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 2015-005
+2016-001
+2016-001
+2016-001
 
 350.100
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 19 Abs. 1
+Art. 19 Abs. 3
+Art. 20 Abs. 1
 Art. 27
 Art. 34 Abs. 1, a)
 
 Beschluss
 16.06.2010
+02.02.2016
+02.02.2016
+02.02.2016
 07.12.2011
 13.01.2015
 
 Inkrafttreten
 01.01.2011
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2013
 01.01.2016
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
 totalrevidiert
 geändert
 
 AGS Fundstelle
+2016-001
+2016-001
+2016-001
 2015-005
 
 17
