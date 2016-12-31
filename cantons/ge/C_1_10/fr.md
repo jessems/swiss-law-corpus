@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10"
 title: "Loi sur l’instruction publique"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/174472/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/174474/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31331"
 format: "pdf"
 ---
@@ -733,7 +733,7 @@ réalisation d’une palette d’enseignements de base répondant aux exigences 
 les inégalités de chance de réussite dans les 4 domaines considérés. En outre, elle garantit l’articulation des enseignements de base avec la formation professionnelle subséquente en
 hautes écoles. De plus, elle veille à l’organisation et à la gestion optimales des services et ressources mis en commun par les écoles accréditées. Par ailleurs, elle collabore étroitement
 avec l’école publique dans la recherche d’une articulation optimale des enseignements de base dispensés dans les écoles accréditées, d’une part, et dans les établissements scolaires
-publics, d’autre part. A cet effet, elle est mise au bénéfice d’une convention d’objectifs pluriannuels.
+publics, d’autre part. A cet effet, elle est mise au bénéfice d’une convention d’objectifs pluriannuelle.
 Enseignement professionnel en hautes écoles
 
 5 Demeurent réservées :
@@ -762,12 +762,13 @@ Art. 110 Mission
 2 Les activités parascolaires contribuent au développement harmonieux des enfants dans un cadre sécurisant. Elles jouent ainsi un rôle de prévention et d’intégration par un
 encadrement de qualité.
 Art. 111 Organisation
-1 Les articles 51 à 60 de la loi sur l’administration des communes, du 13 avril 1984, s’appliquent par analogie, l’Etat étant membre du groupement.
+1 Les articles 51 à 60 et 91, alinéa 1, lettre g, de la loi sur l'administration des communes, du 13 avril 1984, s'appliquent par analogie. (2)
 2 Les organes du groupement sont :
 a) le conseil, organe suprême du groupement, responsable de sa politique générale;
 b) le comité, responsable de la gestion administrative et financière du groupement ainsi que du maintien de la qualité de la prise en charge sur le plan éducatif;
 c) la direction en la personne d’un directeur général ou d’une directrice générale.
 3 Les statuts du groupement précisent les principes d’admission aux activités parascolaires ainsi que ceux relatifs à l’exclusion.
+4 Les statuts sont soumis à l'approbation du Conseil d'Etat. (2)
 Art. 112 Dispositions relatives au statut du personnel
 1 Le groupement constitue l’employeur unique du personnel parascolaire qui est régi par un statut qui lui est propre.
 2 L’organe exécutif du groupement est notamment compétent pour prendre les décisions suivantes :
@@ -778,15 +779,12 @@ d) résiliation des rapports de service pour suppression d’emploi et pour inva
 3 Conformément au statut de la fonction d’animateur parascolaire, toutes ces mesures sont précédées d’une enquête dont les résultats sont communiqués à l’intéressé; celui-ci a le
 droit d’être entendu avant toute décision.
 4 L’article 86A de la loi sur l’administration des communes, du 13 avril 1984, est applicable par analogie aux recours contre les décisions relatives au personnel du groupement.
-Art. 113 Participation financière de l’Etat et des communes
-1 Une subvention annuelle de fonctionnement est octroyée au titre de participation financière aux frais d’animation et de fonctionnement du groupement.
+Art. 113 (2) Financement
 
-2 Cette participation se détermine sur la base du budget du groupement. Le budget comprend une contribution parentale, tenant compte de la situation sociale et économique des
-familles. Toutefois, aucun enfant ne doit être exclu des activités parascolaires en raison des ressources modestes de ses parents ou de son répondant ou sa répondante.
-3 Les contributions des communes sont réparties entre elles selon un principe de solidarité défini par le groupement.
-4 Dès 2008, les communes accroissent leur participation aux frais d’animation et de fonctionnement du groupement de 50% à 90%, l’Etat réduisant simultanément sa propre
-participation de 50% à 10%.
-5 Le budget annuel du groupement prévoit le montant destiné aux cuisines et restaurants scolaires.
+1 Le budget du groupement comprend une contribution parentale, tenant compte de la situation sociale et économique des familles. Toutefois, aucun enfant ne doit être exclu des
+activités parascolaires en raison des ressources modestes de ses parents ou de son répondant ou sa répondante.
+2 Les contributions des communes couvrent les dépenses du groupement, après déduction des différentes recettes. Ces contributions sont réparties entre les communes selon un
+principe de solidarité défini par le groupement.
 
 Chapitre XVII Dispositions propres aux élèves
 Art. 114 Droits des élèves
@@ -870,6 +868,7 @@ Art. 121 Recours hiérarchique
 2 La même compétence appartient à l’organe supérieur des établissements visés par l’article 106 en ce qui concerne les décisions affectant les élèves de ces établissements.
 
 Chapitre XVIII Personnel enseignant de l’instruction publique
+
 Art. 122 Composition et statut du corps enseignant
 Le Conseil d’Etat fixe la composition, les droits et devoirs ainsi que les caractéristiques de chaque catégorie des membres du personnel enseignant par voie réglementaire.
 Art. 123 Attitude générale
@@ -963,9 +962,9 @@ avant son échéance à la mission complémentaire confiée à l’enseignant s�
 le bon fonctionnement de l’institution, soit notamment en raison de :
 a) l’insuffisance des prestations;
 b) l’inaptitude à remplir les exigences de la mission;
-
 c) le non-respect des devoirs généraux de la fonction;
 d) la disparition durable d’un motif de la mission.
+
 7 En cas de résiliation des rapports de service du membre du corps enseignant, la mission complémentaire qui lui est confiée est automatiquement résiliée par le même acte.
 Art. 131 Engagement
 1 Le Conseil d’Etat engage les membres du corps enseignant et fixe leur rétribution compte tenu des normes énoncées dans la loi concernant le traitement et les diverses prestations
@@ -1049,9 +1048,9 @@ personnelles requises pour occuper le nouveau poste,
 2° la révocation, notamment en cas de violations incompatibles avec la mission éducative.
 2 Lorsqu’il prononce la révocation, le Conseil d’Etat peut stipuler que celle-ci déploie un effet immédiat si l’intérêt public le commande, en dérogation au délai de résiliation ordinaire de
 3 mois pour la fin d’un mois.
-
 Art. 143 Procédure pour sanctions disciplinaires
 1 Les dispositions de la loi sur la procédure administrative, du 12 septembre 1985, sont applicables, en particulier celles relatives à l’établissement des faits (article 18 et suivants).
+
 2 Le Conseil d’Etat peut en tout temps ordonner l’ouverture d’une enquête administrative qu’il confie à une personne qui a les compétences requises. Il doit le faire dans les hypothèses
 visées à l’article 142, alinéa 1, lettre c.
 3 L’intéressé est informé de l’enquête dès son ouverture et il peut se faire assister d’un conseil de son choix.
@@ -1117,8 +1116,11 @@ Entrée en vigueur
 01.01.2016
 
 16.10.2015
+18.03.2016
 
 19.12.2015
+01.01.2017
 
-Modification :
+Modifications :
 1. n.t. : 147
+2. n. : 111/4; n.t. : 111/1, 113
