@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "631.1"
 title: "Steuergesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/129980/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/129987/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23108"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ wenn sie sich hier, ungeachtet vorübergehender Unterbrechung, bei Ausübung ein
 Steuergesetz für weibliche und männliche Personen, ausser wenn sich aus der
 Natur der Sache ergibt, dass ein Begriff ausschliesslich auf Angehörige eines
 bestimmten Geschlechts ausgelegt werden kann.
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 1
 
@@ -133,7 +133,7 @@ oder eine Einschränkung durch ein Doppelbesteuerungsabkommen.
 Für den Steuersatz ist, unter Anwendung des Verheiratetentarifs und
 der Sozialabzüge für Verheiratete, auf das gesamte eheliche Einkommen und Vermögen abzustellen.
 
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 3
 
@@ -224,7 +224,7 @@ solche gesicherte Forderungen veräussern oder verwerten, bis
 zum Betrag des Reinerlöses, wenn der Steuerpflichtige keinen
 steuerrechtlichen Wohnsitz in der Schweiz hat.
 
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 5
 
@@ -320,7 +320,7 @@ rie-, Gewerbe-, Land- und Forstwirtschaftsbetrieb, aus einem freien Erwerbstäti
 Beruf sowie aus jeder anderen selbstständigen Erwerbstätigkeit.
 a. Grundsatz
 
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 7
 
@@ -401,7 +401,7 @@ geleistet worden sind, wird gleich behandelt wie die Rückzahlung von
 Grund- oder Stammkapital. Vorbehalten bleibt die Rückzahlung von
 Gratisaktien.76
 
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 9
 
@@ -481,7 +481,7 @@ f.23 Unterhaltsbeiträge, die ein Steuerpflichtiger bei Scheidung, gerichtlicher
 Sorge oder Obhut stehenden Kinder erhält.
 a.
 
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 11
 
@@ -569,7 +569,7 @@ statt, kann im Umfang der stillen Reserven eine Rückstellung gebildet
 werden. Diese Rückstellung ist innert angemessener Frist zur Abschreibung auf dem Ersatzobjekt zu verwenden oder zugunsten der
 Erfolgsrechnung aufzulösen.
 
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 13
 
@@ -664,7 +664,7 @@ sind,
 2. in einem kantonalen Parlament vertreten sind oder
 3. in einem Kanton bei den letzten Wahlen des kantonalen Parlaments mindestens 3 Prozent der Stimmen erreicht haben,
 
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 15
 
@@ -749,7 +749,7 @@ am Ende der Steuerperiode oder der Steuerpflicht festgelegt.
 3 Besteht die Steuerpflicht nur während eines Teils der Steuerperiode, werden die Sozialabzüge gemäss Abs. 1 anteilmässig gewährt.
 Für die Satzbestimmung werden sie voll angerechnet.
 
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 17
 
@@ -855,7 +855,7 @@ folge Invalidität definitiv aufgegeben, ist die Summe der in den letzten
 zwei Geschäftsjahren realisierten stillen Reserven getrennt vom übrigen Einkommen zu besteuern. Einkaufsbeiträge gemäss § 31 Abs. 1
 lit. d sind abziehbar. Werden keine solchen Einkäufe vorgenommen,
 wird der Betrag der realisierten stillen Reserven, für den der Steuerpflichtige die Zulässigkeit eines Einkaufs gemäss § 31 Abs. 1 lit. d
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 19
 
@@ -939,7 +939,7 @@ von 1 Promille und zum Steuerfuss, der im Jahr der Veräusserung oder
 der Beendigung der land- oder forstwirtschaftlichen Nutzung Geltung
 hatte.
 
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 21
 
@@ -1045,7 +1045,7 @@ Erwerbstätigkeit erst im letzten Quartal der Steuerperiode aufgenommen wird.
 § 51. 1 Das steuerbare Vermögen bemisst sich nach dem Stand am III. Vermögensbesteuerung
 Ende der Steuerperiode oder der Steuerpflicht.
 
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 23
 
@@ -1067,9 +1067,7 @@ IV. Volljährigkeit; Begründung und Auflösung der Ehe63
 der sie volljährig werden, selbstständig eingeschätzt. Vorbehalten bleibt
 eine selbstständige Einschätzung, soweit sie ein Erwerbseinkommen
 erzielen oder nicht unter elterlicher Sorge stehen.63
-2 Bei Heirat wird jeder Ehegatte für die ganze Steuerperiode
-getrennt besteuert. Der Kinderabzug gemäss § 34 Abs. 1 lit. a kann nur
-einmal gewährt werden.
+2 Bei Heirat werden die Ehegatten für die ganze Steuerperiode gemeinsam besteuert.84
 3 Bei Scheidung und bei rechtlicher oder tatsächlicher Trennung
 wird jeder Ehegatte für die ganze Steuerperiode getrennt besteuert.
 4 Bei Tod eines Ehegatten werden die Ehegatten bis zum Todestag
@@ -1141,7 +1139,7 @@ Steuerpflicht
 gesamten Gewinn und Kapital entspricht. Vorbehalten bleibt jedoch
 Abs. 2.
 
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 25
 
@@ -1238,7 +1236,7 @@ deren Anleger ausschliesslich steuerbefreite Einrichtungen der
 beruflichen Vorsorge nach lit. e oder steuerbefreite inländische
 Sozialversicherungs- und Ausgleichskassen nach lit. f sind,
 
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 27
 
@@ -1314,7 +1312,7 @@ f.80 die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich U
 2 Nicht zum geschäftsmässig begründeten Aufwand gehören Zahlungen von Bestechungsgeldern im Sinn des schweizerischen Strafrechts
 an schweizerische oder fremde Amtsträger.22
 
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 29
 
@@ -1395,7 +1393,7 @@ benen Anlagegüter übertragen werden, wenn diese ebenfalls betriebsnotwendig si
 die Besteuerung beim Ersatz von Liegenschaften durch Gegenstände
 des beweglichen Vermögens.77
 
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 31
 
@@ -1485,7 +1483,7 @@ b. und sofern die veräusserte oder aufgewertete Beteiligung während
 wenigstens eines Jahres im Besitz der Kapitalgesellschaft oder
 Genossenschaft war.
 
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 33
 
@@ -1570,7 +1568,7 @@ werden nicht besteuert.
 Kapitalanlagen
 tem Grundbesitz beträgt 4 Prozent des steuerbaren Reingewinns.
 
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 35
 
@@ -1669,7 +1667,7 @@ Einkommen aus unselbstständiger Erwerbstätigkeit einem Steuerabzug an der Quel
 leben, werden im ordentlichen Verfahren eingeschätzt, wenn einer der
 Ehegatten das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt.
 
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 37
 
@@ -1761,7 +1759,7 @@ einem Dritten zufliessen, der dessen Tätigkeit organisiert hat.
 4 Die Finanzdirektion kann für die abzugsfähigen Gewinnungskosten einen Pauschalabzug festlegen.
 5 Der mit der Organisation der Darbietung im Kanton beauftragte
 Veranstalter ist für die Steuer solidarisch haftbar.
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 39
 
@@ -1863,7 +1861,7 @@ Steuerbeträge der Steuerbehörde des Kantons, in welchem der Gläubiger steuerp
 der Quellensteuer nach diesem Gesetz.
 Schuldner
 
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 41
 
@@ -1901,12 +1899,13 @@ Besteuerung
 im ordentlichen
 Verfahren
 
-§ 108. 1 Die Einschätzung erfolgt in der Gemeinde, in welcher der
-Steuerpflichtige zu Beginn der Steuerperiode oder der Steuerpflicht
+§ 108.84 1 Die Einschätzung erfolgt in der Gemeinde, in welcher
+der Steuerpflichtige am Ende der Steuerperiode oder der Steuerpflicht
 seinen steuerrechtlichen Wohnsitz oder Aufenthalt, seinen Sitz oder
-seine tatsächliche Verwaltung hat.
-2 Für Steuerpflichtige mit steuerrechtlichem Wohnsitz oder Aufenthalt, Sitz oder tatsächlicher Verwaltung ausserhalb des Kantons erfolgt
-die Einschätzung in der Gemeinde, in der sich zu Beginn der Steuerperiode oder der Steuerpflicht die steuerbaren Werte oder deren
+seine tatsächliche Verwaltung hat. Vorbehalten bleibt § 190 Abs. 2.
+2 Für Steuerpflichtige mit steuerrechtlichem Wohnsitz oder Aufenthalt, Sitz oder tatsächlicher Verwaltung ausserhalb des Kantons
+erfolgt die Einschätzung in der Gemeinde, in der sich am Ende der
+Steuerperiode oder der Steuerpflicht die steuerbaren Werte oder deren
 Hauptteile befinden.
 3 In Zweifelsfällen bezeichnet das kantonale Steueramt die Einschätzungsgemeinde.
 
@@ -1954,7 +1953,7 @@ und dem kantonalen Steuerregister erlassen. Gegenstand solcher Vor- a. Elektroni
 austausch
 a. die auszutauschenden Daten;
 
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 43
 
@@ -2038,7 +2037,7 @@ Tätigkeit unabhängig.
 Aufsicht
 2 Es ist administrativ dem Verwaltungsgericht unterstellt.
 
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 45
 
@@ -2063,8 +2062,8 @@ IX. Geschäftsordnung
 
 § 118 a.57 1 Das Steuerrekursgericht erlässt eine Geschäftsordnung.
 2 Die Geschäftsordnung bedarf der Genehmigung durch das Verwaltungsgericht.
-C. Allgemeine Verfahrensgrundsätze
 
+C. Allgemeine Verfahrensgrundsätze
 I. Amtspflichten
 1. Ausstand
 
@@ -2130,7 +2129,7 @@ menden Verfahrensrechte und Verfahrenspflichten gemeinsam aus.
 Ehegatten
 2 Sie unterschreiben die Steuererklärung gemeinsam.
 3 Rechtsmittel und andere Eingaben gelten als rechtzeitig eingereicht, wenn ein Ehegatte innert Frist handelt.
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 47
 
@@ -2227,7 +2226,7 @@ Einschätzung rechtskräftig geworden ist.
 3 Die Verjährung tritt in jedem Fall zehn Jahre nach Ablauf des
 Jahres ein, in dem die Steuern rechtskräftig festgesetzt worden sind.
 
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 49
 
@@ -2270,10 +2269,8 @@ c. Verzeichnisse über sämtliche Wertschriften, Forderungen und Schulden,
 d. Bescheinigungen über geleistete Beiträge an Einrichtungen der
 beruflichen Vorsorge und an die ihr gleichgestellten anderen Vorsorgeformen, sofern diese nicht mit dem Lohnausweis bescheinigt
 sind.
-2 Natürliche Personen mit Einkommen aus selbstständiger Erwerbstätigkeit und juristische Personen müssen der Steuererklärung die unterzeichneten Jahresrechnungen (Erfolgsrechnungen und Bilanzen) der
-Steuerperiode oder, wenn sie nach dem Obligationenrecht nicht zur
-Führung von Geschäftsbüchern verpflichtet sind, Aufstellungen über
-Aktiven und Passiven, Einnahmen und Ausgaben sowie Privatentnahmen und Privateinlagen beilegen.
+2 Natürliche Personen mit Einkommen aus selbstständiger Erwerbstätigkeit und juristische Personen müssen der Steuererklärung beilegen:85
+a. die unterzeichneten Jahresrechnungen (Bilanzen, Erfolgsrechnungen) der Steuerperiode oder
 
 50
 
@@ -2281,6 +2278,8 @@ Steuergesetz (StG)
 
 631.1
 
+b. bei vereinfachter Buchführung nach Art. 957 Abs. 2 OR11: Aufstellungen über Einnahmen und Ausgaben, über Vermögenslage sowie
+über Privatentnahmen und -einlagen der Steuerperiode.
 § 135. 1 Der Steuerpflichtige muss alles tun, um eine vollständige c. Weitere
 Mitwirkungsund richtige Einschätzung zu ermöglichen.
 pflichten
@@ -2289,7 +2288,7 @@ oder schriftlich Auskunft erteilen und Geschäftsbücher, Belege und
 weitere Bescheinigungen sowie Urkunden über den Geschäftsverkehr
 vorlegen.
 3 Natürliche Personen mit Einkommen aus selbstständiger Erwerbstätigkeit und juristische Personen müssen Urkunden und sonstige Belege, die mit ihrer Tätigkeit in Zusammenhang stehen, während zehn
-Jahren aufbewahren. Die Art und Weise der Führung, der Aufbewahrung und der Edition richtet sich nach den Bestimmungen des Obligationenrechts11 (Art. 957 und 963 Abs. 2).40
+Jahren aufbewahren. Die Art und Weise der Führung und der Aufbewahrung richtet sich nach Art. 957–958 f OR11.85
 4 Die kollektiven Kapitalanlagen mit direktem Grundbesitz müssen für jede Steuerperiode eine Bescheinigung über alle Verhältnisse
 einreichen, die für die Besteuerung des Grundbesitzes und dessen
 Erträge massgeblich sind.47
@@ -2312,15 +2311,17 @@ andere Personen, die Vermögen des Steuerpflichtigen in Besitz
 oder in Verwaltung haben oder hatten, über dieses Vermögen und
 seine Erträgnisse,
 h. Personen, die mit dem Steuerpflichtigen Geschäfte tätigen oder getätigt haben, über die beiderseitigen Ansprüche und Leistungen.
-2 Reicht der Steuerpflichtige trotz Mahnung die nötigen Bescheinigungen nicht ein, kann sie die Steuerbehörde vom Dritten einfordern.
-Das gesetzlich geschützte Berufsgeheimnis bleibt vorbehalten.
-1. 1. 16 - 91
+
+1. 1. 17 - 95
 
 51
 
 631.1
 
 Steuergesetz (StG)
+
+2 Reicht der Steuerpflichtige trotz Mahnung die nötigen Bescheinigungen nicht ein, kann sie die Steuerbehörde vom Dritten einfordern.
+Das gesetzlich geschützte Berufsgeheimnis bleibt vorbehalten.
 
 4. Auskunftspflicht Dritter
 
@@ -2360,8 +2361,8 @@ und Voraussetzungen
 § 140. 1 Gegen den Einschätzungsentscheid können der Steuerpflichtige und die Gemeinde innert 30 Tagen nach Zustellung beim
 kantonalen Steueramt schriftlich Einsprache erheben.
 2 Eine Einschätzung nach pflichtgemässem Ermessen kann der
-Steuerpflichtige nur wegen offensichtlicher Unrichtigkeit anfechten.
-Die Einsprache ist zu begründen und muss allfällige Beweismittel nennen.
+Steuerpflichtige nur wegen offensichtlicher Unrichtigkeit anfechten. Die
+Einsprache ist zu begründen und muss allfällige Beweismittel nennen.
 
 2. Einspracheverfahren
 
@@ -2372,7 +2373,6 @@ kantonalen Steueramt mündlich zu vertreten.
 3 Einem Rückzug der Einsprache wird keine Folge gegeben, wenn
 nach den Umständen anzunehmen ist, dass die Einschätzung unrichtig
 war, oder wenn die Gemeinde Anträge gestellt hat.
-
 52
 
 Steuergesetz (StG)
@@ -2404,7 +2404,7 @@ Steuerabzug vorgenommen, muss er dem Steuerpflichtigen die Differenz zurückzahl
 § 146. Gegen einen Entscheid über die Quellensteuer können der IV. Einsprache
 Steuerpflichtige, der Schuldner der steuerbaren Leistung und die Gemeinde Einsprache nach § 140 erheben.
 
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 53
 
@@ -2487,7 +2487,7 @@ Verwaltungsrechtspflegegesetz4 sinngemäss.
 ben.58
 2 Im Verfahren bei Erhebung der Quellensteuer steht das Beschwerderecht auch dem Schuldner der steuerbaren Leistung zu.
 
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 55
 
@@ -2574,7 +2574,7 @@ zu Unrecht unterblieben oder eine rechtskräftige Einschätzung unvollständig i
 2 Das Recht, die Nachsteuer festzusetzen, erlischt 15 Jahre nach
 Ablauf der Steuerperiode, auf die sie sich bezieht.
 
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 57
 
@@ -2658,7 +2658,7 @@ entgegen, kann der Dritte die verlangten Angaben direkt der Inventarbehörde mac
 § 168. Dem Willensvollstrecker oder dem von den Erben bezeich- VI. Mitteilung
 neten Vertreter und dem kantonalen Steueramt wird eine Ausfertigung des Inventars zugestellt.
 
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 59
 
@@ -2742,7 +2742,7 @@ eine Zahlungserleichterung kann beim Gemeindesteueramt Einspra- und Rekurs
 che, gegen den Einspracheentscheid Rekurs beim kantonalen Steueramt erhoben werden. Gegen den Entscheid des kantonalen Steueramtes kann Beschwerde beim Verwaltungsgericht erhoben werden.
 2 Die Bestimmungen über das Einsprache-, Rekurs- und Beschwerdeverfahren bei Einschätzungen für die Staatssteuern gelten sinngemäss.
 
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 61
 
@@ -2835,7 +2835,7 @@ A. Allgemeine Bestimmungen
 § 187. 1 Die Gemeinden erheben als Gemeindesteuern jährlich:
 a. Einkommens- und Vermögenssteuern von natürlichen Personen,
 b. Gewinn- und Kapitalsteuern von juristischen Personen,
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 63
 
@@ -2870,9 +2870,12 @@ Verlegung
 des Wohnsitzes
 oder Sitzes
 
-§ 190. Verlegt ein Steuerpflichtiger seinen steuerrechtlichen Wohnsitz oder seinen Sitz in eine andere zürcherische Gemeinde, dauert die
-Steuerhoheit der Wegzugsgemeinde für die laufende Steuerperiode
-unverändert fort.
+§ 190.84 1 Verlegt ein Steuerpflichtiger seinen steuerrechtlichen
+Wohnsitz oder seinen Sitz in eine andere zürcherische Gemeinde,
+kommt die Steuerhoheit für die laufende Steuerperiode der Zuzugsgemeinde zu.
+2 Kapitalleistungen gemäss § 37 sind in der Gemeinde steuerbar, in
+welcher der Steuerpflichtige im Zeitpunkt der Fälligkeit der Leistung
+seinen Wohnsitz hat.
 
 c. Bei
 Steuerpflicht
@@ -2901,7 +2904,6 @@ a. Anmeldung
 
 § 193. Gemeinden, die erstmals eine Steuerausscheidung verlangen, haben ihren Anspruch gegenüber dem Steuerpflichtigen und der
 Einschätzungsgemeinde in der Steuerperiode oder der darauf folgenden Periode anzumelden. Später angemeldete Ansprüche sind verwirkt.
-
 64
 
 Steuergesetz (StG)
@@ -2947,7 +2949,7 @@ haben die Kirchensteuer nur der Kirchgemeinde dieser Konfession zu a.
 Allgemeinen
 entrichten.
 
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 65
 
@@ -3048,7 +3050,7 @@ Jahre nach Ablauf des Jahres, in dem die Handänderung stattfand.
 Vorbehalten bleibt die Erhebung von Nachsteuern und Bussen.23
 2 Im Übrigen gelten die §§ 130 und 131 sinngemäss.
 
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 67
 
@@ -3122,7 +3124,7 @@ nicht auf solche Ursachen zurückzuführende Handänderung abzustellen.
 4 Bei Erwerb infolge Landumlegungen zwecks Güterzusammenlegung, Quartierplanung, Grenzbereinigung, Abrundung landwirtschaftlicher Heimwesen sowie bei Landumlegungen im Enteignungsverfahren oder angesichts drohender Enteignung ist auf den Erwerb der bei
 dieser Handänderung tauschweise abgetretenen, bei Ersatzbeschaffungen gemäss § 216 Abs. 3 auf den Erwerb der bei dieser Handänderung veräusserten Grundstücke abzustellen.
 
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 69
 
@@ -3248,7 +3250,7 @@ Bund konzessionierten Verkehrs- und Infrastrukturunternehmen der
 Zeitraum, während dessen die Grundstücke keine notwendige Beziehung zur konzessionierten Tätigkeit hatten.71
 5 Grundstückgewinne unter Fr. 5000 werden nicht besteuert.
 
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 71
 
@@ -3344,7 +3346,7 @@ b. zu einer solchen Handlung anstiftet oder dazu Hilfe leistet.
 Wiederholungsfall bis zu Fr. 50 000.
 3 Der Versuch einer Verheimlichung oder Beiseiteschaffung von
 Nachlasswerten ist strafbar.
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 73
 
@@ -3414,20 +3416,22 @@ bekannt, wird von einer Strafverfolgung der juristischen Person, sämtlicher akt
 5 Bei jeder weiteren Selbstanzeige wird die Busse unter den Voraussetzungen nach Abs. 1 auf einen Fünftel der hinterzogenen Steuer ermässigt.
 6 Nach Beendigung der Steuerpflicht einer juristischen Person in
 der Schweiz kann keine Selbstanzeige mehr eingereicht werden.
-§ 242. 1 Die Strafverfolgung verjährt:
-IV. Verjährung
-a. bei Verletzung von Verfahrenspflichten zwei Jahre und bei ver- der
-Strafverfolgung
-suchter Steuerhinterziehung vier Jahre nach dem rechtskräftigen
-Abschluss des Verfahrens, in dem die Verfahrenspflichten verletzt
-oder die versuchte Steuerhinterziehung begangen wurden,
-b. bei vollendeter Steuerhinterziehung zehn Jahre nach dem Ablauf
-der Steuerperiode, für die der Steuerpflichtige nicht oder unvollständig eingeschätzt wurde oder der Steuerabzug an der Quelle nicht
-gesetzmässig erfolgte, oder zehn Jahre nach Ablauf des Kalenderjahrs, in dem eine unrechtmässige Rückerstattung oder ein ungerechtfertigter Erlass erwirkt wurde oder Vermögenswerte im Inventarverfahren verheimlicht oder beiseite geschafft wurden.
-2 Die Verjährung wird durch jede Strafverfolgungshandlung gegenüber dem Steuerpflichtigen oder gegenüber einer der in § 237 genannten Personen unterbrochen. Die Unterbrechung wirkt sowohl gegenüber dem Steuerpflichtigen wie gegenüber diesen andern Personen.
-Mit jeder Unterbrechung beginnt die Verjährungsfrist neu zu laufen;
-sie kann aber insgesamt nicht um mehr als die Hälfte ihrer ursprünglichen Dauer verlängert werden.
-1. 1. 16 - 91
+§ 242.85 1 Die Strafverfolgung wegen Verletzung von Verfahrens- IV. Verjährung
+pflichten verjährt drei Jahre und diejenige wegen versuchter Steuer- der
+hinterziehung sechs Jahre nach dem rechtskräftigen Abschluss des Strafverfolgung
+Verfahrens, in dem die Verfahrenspflichten verletzt oder die Steuern
+zu hinterziehen versucht wurden.
+2 Die Strafverfolgung wegen vollendeter Steuerhinterziehung verjährt zehn Jahre nach Ablauf:
+a. der Steuerperiode, für welche die steuerpflichtige Person nicht oder
+unvollständig veranlagt wurde oder der Steuerabzug an der Quelle
+nicht gesetzmässig erfolgte,
+b. des Kalenderjahres, in dem eine unrechtmässige Rückerstattung
+oder ein ungerechtfertigter Erlass erwirkt wurde oder Nachlasswerte im Inventarverfahren verheimlicht oder beiseite geschafft
+wurden.
+3 Die Verjährung tritt nicht mehr ein, wenn die zuständige Behörde
+gemäss § 243 vor Ablauf der Verjährungsfrist einen Strafbescheid erlassen hat.
+
+1. 1. 17 - 95
 
 75
 
@@ -3519,7 +3523,7 @@ eine Begründung enthalten.
 3 Im Bereich der Grundsteuern steht das Recht, Einsprache zu
 erheben, dem Angeschuldigten zu; die Einsprache ist beim Gemeindesteueramt einzureichen.
 
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 77
 
@@ -3613,13 +3617,7 @@ betreffenden Gemeinde zu.
 3 Die Bestimmungen über den Steuerbezug und den Steuererlass
 für die Staatssteuern gelten sinngemäss.54
 
-B. Steuervergehen
-§ 261. 1 Wer zum Zweck der Steuerhinterziehung im Sinn von I. Steuerbetrug
-§§ 235–237 gefälschte, verfälschte oder inhaltlich unwahre Urkunden
-wie Geschäftsbücher, Bilanzen, Erfolgsrechnungen oder Lohnausweise
-und andere Bescheinigungen Dritter zur Täuschung gebraucht, wird
-mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.41
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 79
 
@@ -3627,20 +3625,26 @@ mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.41
 
 Steuergesetz (StG)
 
-2
+B. Steuervergehen
+I. Steuerbetrug
 
-Die Bestrafung wegen Steuerhinterziehung bleibt vorbehalten.
-Liegt eine straflose Selbstanzeige nach den §§ 235 Abs. 3, 237 Abs. 4
+§ 261. 1 Wer zum Zweck der Steuerhinterziehung im Sinn von
+§§ 235–237 gefälschte, verfälschte oder inhaltlich unwahre Urkunden
+wie Geschäftsbücher, Bilanzen, Erfolgsrechnungen oder Lohnausweise
+und andere Bescheinigungen Dritter zur Täuschung gebraucht, wird
+mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft. Eine bedingte Strafe kann mit Busse bis zu Fr. 10 000 verbunden werden.85
+2 Die Bestrafung wegen Steuerhinterziehung bleibt vorbehalten.
+3 Liegt eine straflose Selbstanzeige nach den §§ 235 Abs. 3, 237 Abs. 4
 oder 241 a Abs. 1, 3 oder 4 vor, wird von einer Strafverfolgung wegen
 allen anderen Straftaten abgesehen, die zum Zweck dieser Steuerhinterziehung begangen wurden.61
-3
 
 II. Veruntreuung von
 Quellensteuern
 
 § 262. 1 Wer zum Steuerabzug an der Quelle verpflichtet ist und
 abgezogene Steuern zu seinem oder eines andern Nutzen verwendet,
-wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.41
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
+Eine bedingte Strafe kann mit Busse bis zu Fr. 10 000 verbunden werden.85
 2 Werden Quellensteuern im Geschäftsbereich einer juristischen
 Person, eines Personenunternehmens, einer Körperschaft oder Anstalt
 des öffentlichen Rechts veruntreut, ist Abs. 1 auf die Personen anwendbar, die für sie gehandelt haben oder hätten handeln sollen.
@@ -3658,17 +3662,15 @@ III. Verfahren
 IV. Verjährung
 der Strafverfolgung
 
-§ 264. 1 Die Strafverfolgung der Steuervergehen verjährt nach
-Ablauf von zehn Jahren, seitdem der Täter die letzte strafbare Tätigkeit ausgeführt hat.
-2 Die Verjährung wird durch jede Strafverfolgungshandlung gegenüber dem Täter, dem Anstifter oder dem Gehilfen unterbrochen. Die
-Unterbrechung wirkt gegenüber allen Beteiligten. Mit jeder Unterbrechung beginnt die Verjährungsfrist neu zu laufen; sie kann aber insgesamt nicht um mehr als fünf Jahre hinausgeschoben werden.
+§ 264.85 1 Die Strafverfolgung der Steuervergehen verjährt 15 Jahre,
+nachdem der Täter die letzte strafbare Handlung ausgeführt hat.
+2 Die Verjährung tritt nicht mehr ein, wenn vor Ablauf der Verjährungsfrist ein erstinstanzliches Urteil ergangen ist.
 
 Vierter Teil: Schlussbestimmungen
 I. Ausführungsbestimmungen
 
 § 265. Der Regierungsrat erlässt die zur Ausführung dieses
 Gesetzes erforderlichen Verordnungen.
-
 80
 
 Steuergesetz (StG)
@@ -3718,7 +3720,7 @@ Vorsorge von Selbstständigerwerbenden, die vor dem 1. Januar 1987
 zu laufen begannen oder fällig wurden oder die vor dem 1. Januar 2002
 zu laufen beginnen oder fällig werden und auf einem Vorsorgeverhältnis beruhen, das am 31. Dezember 1985 bereits bestand, werden zu vier
 Fünfteln besteuert.
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 81
 
@@ -3812,7 +3814,7 @@ wie Kapital- und Aufwertungsgewinne, die Auflösung von Rückstellungen und die 
 zember 1998 vollzogen wird.
 2 Der Regierungsrat ist ermächtigt, mit anderen Kantonen Vereinbarungen über die gegenseitige Ausdehnung der Steueraufschubstatbestände im Bereich der Grundsteuern im Zusammenhang mit
 Ersatzbeschaffungen auf das Gebiet des anderen Kantons abzuschliessen.
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 83
 
@@ -3901,7 +3903,7 @@ kommissionen
 2 Der Lohn und die übrigen Anstellungsbedingungen richten sich
 nach bisherigem Recht.
 
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 85
 
@@ -3993,7 +3995,7 @@ seit 1. Januar 2006.
 seit 1. Januar 2006.
 13
 
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 87
 
@@ -4093,7 +4095,7 @@ seit 1. Januar 2015.
 78 Fassung gemäss G vom 20. Oktober 2014 (OS 70, 94; ABl 2014-03-21). In
 Kraft seit 1. Januar 2016.
 
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 89
 
@@ -4110,7 +4112,11 @@ Kraft seit 1. Januar 2016.
 Kraft seit 1. Januar 2016.
 82 Aufgehoben durch G vom 8. Dezember 2014 (OS 70, 249; ABl 2014-06-06).
 In Kraft seit 1. Januar 2016.
-83 Eingefügt durch Gesetz über das Meldewesen und die Einwohnerregister vom
+83 Eingefügt durch G über das Meldewesen und die Einwohnerregister vom
 11. Mai 2015 (OS 70, 407; ABl 2014-10-31). In Kraft seit 1. Januar 2016.
+84 Fassung gemäss G vom 19. Oktober 2015 (OS 71, 175; ABl 2015-01-09). In
+Kraft seit 1. Januar 2017.
+85 Fassung gemäss G vom 4. April 2016 (OS 71, 443; ABl 2015-05-15). In Kraft
+seit 1. Januar 2017.
 
 90
