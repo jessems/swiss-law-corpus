@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "121.1"
 title: "Grossratsgesetz"
 lang: "fr"
-version: "2016-12-01"
-source: "https://www.lexfind.ch/tolv/19526/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/19531/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4520"
 format: "pdf"
 ---
@@ -2551,7 +2551,6 @@ parlementaire touche un forfait annuel pour ses travaux de préparation,
 correspondant au montant versé à un groupe par membre inscrit.
 2. Montants
 Art. 170
-
 1 Les montants des indemnités ordinaires sont fixés dans une annexe à la
 présente loi.
 2 Le Bureau est compétent pour procéder à l’adaptation au coût de la vie
@@ -3173,6 +3172,15 @@ par séance du Grand Conseil
 – supplément pour les scrutateurs et scrutatrices
 suppléants, par séance du Grand Conseil au cours de
 laquelle il a été fait appel à leurs services
+– montant forfaitaire annuel lié au Parlement sans
+papier
+d) Indemnités de déplacement
+– indemnité journalière de base
+– indemnité kilométrique
+– indemnité de temps, par minute
+C. Indemnité annuelle des groupes parlementaires
+– montant de base
+– montant par membre
 
 121.1
 
@@ -3185,20 +3193,7 @@ laquelle il a été fait appel à leurs services
 320.–
 
 11.–
-
-66
-
-Grand Conseil – L
-
-d) Indemnités de déplacement
-– indemnité journalière de base
-– indemnité kilométrique
-– indemnité de temps, par minute
-C. Indemnité annuelle des groupes parlementaires
-– montant de base
-– montant par membre
-
-121.1
+500.–
 
 10.–
 0.65
@@ -3207,4 +3202,4 @@ C. Indemnité annuelle des groupes parlementaires
 5 200.–
 260.–
 
-67
+66

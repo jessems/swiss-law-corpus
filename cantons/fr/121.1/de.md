@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "121.1"
 title: "Grossratsgesetz"
 lang: "de"
-version: "2016-12-01"
-source: "https://www.lexfind.ch/tolv/19526/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/19531/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4520"
 format: "pdf"
 ---
@@ -3429,6 +3429,13 @@ b) Präsidentin oder Präsident des Grossen Rates
 – jährliche Entschädigung
 – Präsidieren einer Sitzung des Grossen Rates
 – offizieller Dienst
+
+121.1
+
+3 900.–
+265.–
+220.–
+
 c) Weitere besondere Entschädigungen
 – zusätzliche Entschädigung für das Präsidieren einer
 Kommissionssitzung, pro Kommissionssitzung
@@ -3439,29 +3446,29 @@ Stimmenzähler
 – Zuschlag für Stimmenzähler-Stellvertreterinnen und
 -Stellvertreter, für jede Sitzung des Grossen Rates,
 in denen sie wirklich ihres Amtes walten mussten
+– jährlicher Pauschalbetrag im Zusammenhang mit
+dem papierlosen Parlament
+
+500.–
+
 d) Reiseentschädigungen
 – pauschale Reiseentschädigung pro Tag
 – Kilometerentschädigung
 – Reisezeitentschädigung, pro Minute
+
+10.–
+0.65
+0.50
+
 C. Jährliche Fraktionsentschädigungen
 – Grundbetrag
 – Betrag pro Fraktionsmitglied
-
-121.1
-
-3 900.–
-265.–
-220.–
 
 85.–
 85.–
 320.–
 
 11.–
-
-10.–
-0.65
-0.50
 
 5 200.–
 260.–
