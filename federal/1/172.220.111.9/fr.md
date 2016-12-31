@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/764"
 title: "Ordonnance du 2 décembre 2005 sur le personnel affecté à la promotion de la paix, au renforcement des droits de l'homme et à l'aide humanitaire (OPers-PDHH)"
 short: "OPers-PDHH"
 lang: "fr"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/764/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-764-20130701-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/764/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-764-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 172.220.111.9
 Ordonnance
 sur le personnel affecté à la promotion de la paix,
-au renforcement des droits de l’homme
-et à l’aide humanitaire
+au renforcement des droits de l’homme et à
+l’aide humanitaire
 (OPers-PDHH)
-du 2 décembre 2005 (Etat le 1er juillet 2013)
+du 2 décembre 2005 (Etat le 1er janvier 2017)
 
 Le Conseil fédéral suisse,
 vu l’art. 37, al. 1, de la loi du 24 mars 2000 sur le personnel de la Confédération
@@ -27,10 +27,10 @@ vu l’art. 150, al. 1, de la loi fédérale du 3 février 1995 sur l’armée e
 militaire3,
 vu l’art. 15 de la loi fédérale du 19 mars 1976 sur la coopération au développement
 et l’aide humanitaire internationales4,
-vu l’art. 18 de l’arrêté fédéral du 24 mars 1995 concernant la coopération avec
-les Etats d’Europe de l’Est5,
-vu la loi fédérale du 19 décembre 2003 sur des mesures de promotion civile de
-la paix et de renforcement des droits de l’homme6,
+vu l’art. 18 de l’arrêté fédéral du 24 mars 1995 concernant la coopération avec les
+Etats d’Europe de l’Est5,
+vu la loi fédérale du 19 décembre 2003 sur des mesures de promotion civile de la
+paix et de renforcement des droits de l’homme6,
 arrête:
 
 Chapitre 1
@@ -71,7 +71,7 @@ Nouvelle teneur selon le ch. I 1 de l’O du 3 déc. 2010, en vigueur depuis le 
 172.220.111.9
 c.
 
-Personnel fédéral
+Conseil fédéral et administration fédérale
 
 la compétence de conclure des accords dans le domaine de la promotion
 civile de la paix, du renforcement des droits de l’homme et de l’aide humanitaire.
@@ -138,8 +138,8 @@ Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 15
 (RO 2010 2945).
 Abrogée par le ch. I de l’O du 30 juin 2010, avec effet au 15 juil. 2010 (RO 2010 2945).
 
-Promotion de la paix, renforcement des droits de l’homme
-et aide humanitaire
+Personnel affecté à la promotion de la paix,
+au renforcement des droits de l’homme et à l’aide humanitaire. O
 
 172.220.111.9
 
@@ -213,7 +213,7 @@ Abrogée par le ch. I de l’O du 30 juin 2010, avec effet au 15 juil. 2010 (RO 
 
 172.220.111.9
 
-Personnel fédéral
+Conseil fédéral et administration fédérale
 
 2 La formation permet d’acquérir les connaissances nécessaires sur l’engagement, la
 
@@ -243,8 +243,6 @@ Données personnelles
 
 son personnel.
 2 Elle peut traiter les données suivantes:
-
-4
 
 a.
 
@@ -287,14 +285,17 @@ j.
 
 qualifications établies par des organisations partenaires.
 
-Promotion de la paix, renforcement des droits de l’homme
-et aide humanitaire
-
-172.220.111.9
-
 3 Elle peut exploiter les fichiers informatisés comme un système fermé ne disposant
 
 d’aucune interface avec d’autres fichiers ou systèmes ou encore prévoir une interface avec le système System BV Plus au sens de l’art. 29, al. 3, de l’ordonnance du
+
+4
+
+Personnel affecté à la promotion de la paix,
+au renforcement des droits de l’homme et à l’aide humanitaire. O
+
+172.220.111.9
+
 3 juillet 2001 concernant la protection des données personnelles dans l’administration fédérale16.
 4 Elle peut aussi permettre à d’autres autorités compétentes de consulter des données
 
@@ -337,25 +338,23 @@ Conditions particulières
 1 L’autorité compétente peut lier le contrat de travail à la condition que la personne
 
 engagée ne soit pas suivie par des membres de sa famille lorsqu’elle est en mission.
-Elle tient compte à cet effet des conditions de vie et de travail ainsi que des possibi-
+Elle tient compte à cet effet des conditions de vie et de travail ainsi que des possibilités de formation pour les enfants. La possibilité d’un regroupement familial doit
+être expressément mentionnée dans le contrat de travail.
 
 16
 
 17
 
 [RO 2001 2251, 2009 5101 art. 17. RO 2011 5589 art 42 al. 2]. Voir actuellement l’O du
-26 oct. 2011 concernant la protection des données personnelles du personnel de la
-Confédération (RS 172.220.111.4).
+26 oct. 2011 concernant la protection des données personnelles du personnel de la Confédération (RS 172.220.111.4).
 MedicalService (AeD)
 
 5
 
 172.220.111.9
 
-Personnel fédéral
+Conseil fédéral et administration fédérale
 
-lités de formation pour les enfants. La possibilité d’un regroupement familial doit
-être expressément mentionnée dans le contrat de travail.
 2 L’autorité compétente peut limiter le recrutement aux personnes de nationalité
 
 suisse si l’accomplissement de tâches impliquant l’exercice de la puissance publique
@@ -411,17 +410,20 @@ Augmentations de salaire
 
 salaire au plus tôt après une année d’engagement à moins qu’elle ne prenne une
 fonction affectée à une classe de salaire supérieure.
-
-6
-
-Promotion de la paix, renforcement des droits de l’homme
-et aide humanitaire
-
-172.220.111.9
-
 2 Les augmentations de salaire ne doivent pas dépasser la progression du salaire
 
 correspondant à l’échelon d’évaluation 3 définie à l’art. 39, al. 3, OPers18. L’autorité
+18
+
+6
+
+RS 172.220.111.3
+
+Personnel affecté à la promotion de la paix,
+au renforcement des droits de l’homme et à l’aide humanitaire. O
+
+172.220.111.9
+
 compétente peut déroger à cette règle si la personne engagée assume une fonction
 affectée à une classe de salaire supérieure et que son salaire soit trop bas, compte
 tenu de la valeur de la fonction.19
@@ -474,23 +476,20 @@ accrus pour la vie ou l’intégrité corporelle.
 
 montant de l’indemnité de risques. Celle-ci ne peut être supérieure à 800 francs par
 mois.
-18
+3 Il fait rapport chaque année au DFF sur le montant des indemnités de risques
+
+allouées par lieu d’affectation.
 19
 
-RS 172.220.111.3
 Nouvelle teneur selon le ch. I 5 de l’O du 5 nov. 2008 sur l’optimisation du système
 salarial du personnel fédéral, en vigueur depuis le 1er fév. 2009 (RO 2008 5643).
 
 7
 
 172.220.111.9
-
-Personnel fédéral
-
-3 Il fait rapport chaque année au DFF sur le montant des indemnités de risques
-
-allouées par lieu d’affectation.
 Art. 20
+
+Conseil fédéral et administration fédérale
 
 Indemnités versées par des tiers
 
@@ -548,11 +547,11 @@ RS 172.220.111.3
 Nouvelle teneur selon le ch. II 4 de l’O du 21 mai 2008 modifiant le droit fédéral à la
 suite du changement de régime de prévoyance de PUBLICA, en vigueur depuis le
 1er juil. 2008 (RO 2008 2181).
-Pas encore publié.
+RS 172.220.141.1.
 RS 833.1
 
-Promotion de la paix, renforcement des droits de l’homme
-et aide humanitaire
+Personnel affecté à la promotion de la paix,
+au renforcement des droits de l’homme et à l’aide humanitaire. O
 
 Section 4
 
@@ -618,7 +617,7 @@ en conséquence.
 
 172.220.111.9
 
-Personnel fédéral
+Conseil fédéral et administration fédérale
 
 7 En lieu et place d’un voyage de vacances payé auquel a droit la personne engagée,
 
@@ -685,8 +684,8 @@ choisi.
 
 10
 
-Promotion de la paix, renforcement des droits de l’homme
-et aide humanitaire
+Personnel affecté à la promotion de la paix,
+au renforcement des droits de l’homme et à l’aide humanitaire. O
 
 Section 5
 
@@ -757,7 +756,7 @@ Nouvelle teneur selon le ch. I de l’O du 7 juin 2013, en vigueur depuis le 1er
 
 172.220.111.9
 
-Personnel fédéral
+Conseil fédéral et administration fédérale
 
 3 L’autorité compétente peut verser une indemnité journalière pour les repas qui cor-
 
@@ -800,9 +799,7 @@ Autres indemnités
 sans qu’il y ait faute de la personne engagée, une indemnité de 5000 francs au
 maximum peut lui être accordée dans la mesure où le dommage n’est pas couvert
 par l’assurance militaire, une assurance privée, ni une tiers personne responsable.
-2 Si un véhicule à moteur privé est utilisé, les directives du 12 mars 2001 du DFF en
-
-cas d’usage d’un véhicule privé pour les voyages de service s’appliquent.
+2 …29
 3 L’autorité compétente peut, sur demande, verser aux indépendants une indemnité
 
 pour les frais de bureaux ou de cabinet qui continuent à courir pendant leur engagement s’ils sont dûment attestés. Elle en fixe, dans le cas d’espèce, le montant mensuel. Celui-ci ne peut être supérieur à 5000 francs et n’est versé que pendant une
@@ -811,6 +808,7 @@ année.
 26
 27
 28
+29
 
 12
 
@@ -818,9 +816,11 @@ RS 172.220.111.3
 Nouvelle teneur selon le ch. I de l’O du 7 juin 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1631).
 RS 172.220.111.343.3
+Abrogé par le ch. III 2 de l’O du 2 déc. 2016, avec effet au 1er janv. 2017
+(RO 2016 4507).
 
-Promotion de la paix, renforcement des droits de l’homme
-et aide humanitaire
+Personnel affecté à la promotion de la paix,
+au renforcement des droits de l’homme et à l’aide humanitaire. O
 
 Art. 36
 
@@ -843,8 +843,8 @@ Responsabilité
 La responsabilité découlant d’un dommage et la responsabilité pénale sont régies,
 pour le personnel engagé dans des actions militaires, par la loi fédérale du 3 février
 1995 sur l’armée et l’administration militaire et par le code pénal militaire du 13 juin
-192729; pour tous les autres engagements, elles sont régies par la loi du 14 mars
-1958 sur la responsabilité30.
+192730; pour tous les autres engagements, elles sont régies par la loi du 14 mars
+1958 sur la responsabilité31.
 Art. 38
 
 Secret de fonction
@@ -864,8 +864,8 @@ Taxe d’exemption de l’obligation de servir
 En cas d’engagement militaire, l’autorité compétente prend à sa charge le paiement
 de la taxe d’exemption de l’obligation de servir des personnes non astreintes au service militaire pour:
 
-29
 30
+31
 
 a.
 
@@ -883,7 +883,7 @@ RS 170.32
 
 172.220.111.9
 
-Personnel fédéral
+Conseil fédéral et administration fédérale
 
 Chapitre 6
 
@@ -900,12 +900,12 @@ Art. 41
 Abrogation du droit en vigueur
 
 L’ordonnance du 24 avril 1996 sur l’engagement de personnel dans des actions de
-maintien de la paix et de bons offices31 est abrogée.
+maintien de la paix et de bons offices32 est abrogée.
 Art. 42
 
 Modification du droit en vigueur
 
-…32
+…33
 Art. 43
 
 Dispositions transitoires
@@ -929,18 +929,18 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
-31
 32
+33
 
 14
 
 [RO 1996 1343, 1999 2449, 2001 121]
 Les mod. peuvent être consultées au RO 2005 5607.
 
-172.220.111.9
+Personnel affecté à la promotion de la paix,
+au renforcement des droits de l’homme et à l’aide humanitaire. O
 
-Promotion de la paix, renforcement des droits de l’homme
-et aide humanitaire
+172.220.111.9
 
 Annexe 1
 (art. 30, al. 3)
@@ -1010,7 +1010,7 @@ aérien
 250 kg de fret
 maritime/
 terrestre
-+ 50 kg de fret
++50 kg de fret
 aérien
 
 500 kg de fret
@@ -1019,7 +1019,14 @@ terrestre
 + 50 kg de fret
 aérien
 
-Pays d’affectation – Pays d’origine ou pays d’affectation – Pays d’affectation
+15
+
+172.220.111.9
+
+Conseil fédéral et administration fédérale
+
+Pays d’affectation – Pays d’origine ou pays d’affectation –
+Pays d’affectation
 
 Par personne
 adulte
@@ -1027,6 +1034,8 @@ ou
 
 Par enfant
 ou
+
+16
 
 Jusqu’à 3 mois
 
@@ -1091,11 +1100,10 @@ terrestre
 + 50 kg de fret
 aérien
 
-15
+Personnel affecté à la promotion de la paix,
+au renforcement des droits de l’homme et à l’aide humanitaire. O
 
 172.220.111.9
-
-Personnel fédéral
 
 Annexe 2
 (art. 14, al. 2)
@@ -1106,6 +1114,7 @@ Classes de salaire de référence 4–9
 Employés possédant une formation ad hoc et qui exécutent, dans un environnement
 international, des travaux simples ou difficiles nécessitant une formation.
 Entrent par exemple dans cette bande de fonction les catégories de personnel suivantes: chauffeurs, agents polyvalents, magasiniers, courriers.
+
 Bande de fonction 2
 Classes de salaire de référence 10–14
 Employés ayant terminé une formation professionnelle et possédant une formation
@@ -1113,6 +1122,7 @@ ad hoc, qui exécutent de façon indépendante des travaux professionnels simple
 difficiles dans un environnement international ou qui dirigent une équipe de petite
 ou de moyenne taille.
 Entrent par exemple dans cette bande de fonction les catégories de personnel suivantes: artisans, employés/es de commerce, infirmiers/ières ND I, personnels de surveillance et de sécurité.
+
 Bande de fonction 3
 Classes de salaire de référence 15–17
 Employés possédant la formation et l’expérience requises ainsi qu’une formation ad
@@ -1122,21 +1132,22 @@ tâches qualifiées nécessitant de solides connaissances techniques ou qui diri
 Entrent par exemple dans cette bande de fonction les catégories de personnel suivantes: policiers militaires ayant une formation de police, infirmiers/ières ND II,
 chef/fes de service administratif, chef/fes de cuisine.
 
-16
-
-Promotion de la paix, renforcement des droits de l’homme
-et aide humanitaire
-
-172.220.111.9
-
 Bande de fonction 4
 Classes de salaire de référence 18–21
 Employés possédant la formation et l’expérience requises ainsi qu’une formation ad
 hoc, à qui sont confiées des fonctions techniques ou de conduite dans le domaine
+
+17
+
+172.220.111.9
+
+Conseil fédéral et administration fédérale
+
 militaire, scientifique, technique, logistique ou administratif qu’ils remplissent de
 façon indépendante dans un environnement international.
 Entrent par exemple dans cette bande de fonction les catégories de personnel suivantes: observateurs/trices électoraux/ales, conseillers/ères en matière de police,
 experts/es des douanes, superviseurs/ses de déminage 1, officiers de réparation, officiers automobilistes.
+
 Bande de fonction 5
 Classes de salaire de référence 22–25
 Employés possédant la formation supérieure et l’expérience requises ainsi qu’une
@@ -1150,6 +1161,7 @@ Entrent par exemple dans cette bande de fonction les catégories de personnel su
 de l’aide humanitaire, coordinateurs/trices adjoints/es de l’aide humanitaire, ingénieurs/es, chefs/cheffes de projet, conseillers/ères en matière de police, formateurs/trices de police, experts/es en réforme de la police, expert/tes des douanes,
 logisticiens/nes, officiers de liaison, officiers de renseignement, officiers de presse,
 délégués/ées en Corée, observateurs/trices militaires, médecins militaires, chimistes.
+
 Bande de fonction 6
 Classes de salaire de référence 26–29
 Employés possédant la formation supérieure et l’expérience requises ainsi qu’une
@@ -1161,11 +1173,12 @@ Entrent par exemple dans cette bande de fonction les catégories de personnel su
 de promotion de la paix, experts/es en médiation et en gestion des conflits, coordinateurs/trices de l’aide humanitaire, scientifiques, experts/es en réforme de la police,
 experts/tes en matière de police, chef/fes de police, experts/tes des douanes, commandant/e de la Swisscoy, commandant/e suppléant/e de la Swisscoy, médecin-chef.
 
-17
+18
+
+Personnel affecté à la promotion de la paix,
+au renforcement des droits de l’homme et à l’aide humanitaire. O
 
 172.220.111.9
-
-Personnel fédéral
 
 Bande de fonction 7
 Classes de salaire de référence 30–31
@@ -1174,4 +1187,10 @@ formation ad hoc et ayant prouvé leurs compétences techniques et de direction,
 est confiée la responsabilité politique, technique, en matière de personnel et d’organisation, d’un grand domaine important dans une organisation ou une mission internationale, ou qui interviennent en qualité de spécialistes hautement qualifiés reconnus au niveau international.
 Entrent par exemple dans cette bande de fonction les catégories de personnel suivantes: représentants/es spéciaux/les du Secrétaire général des Nations Unies, scientifiques, experts/es en matière de police, chef/fes de police, experts/tes des douanes.
 
-18
+19
+
+172.220.111.9
+
+20
+
+Conseil fédéral et administration fédérale
