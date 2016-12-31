@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 30.01"
 title: "Règlement d’exécution de la loi sur les ventes volontaires aux enchères publiques"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/174939/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/174940/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31371"
 format: "pdf"
 ---
@@ -24,7 +24,7 @@ vu l’article 21 de la loi sur les ventes volontaires aux enchères publiques, 
 arrête :
 Art. 1 Autorisation
 1 L'huissier requis de prêter son ministère pour une vente volontaire aux enchères publiques établit la demande d'autorisation à l'adresse du département de la sécurité et de
-l'économie(9), soit pour lui le service du commerce (ci-après : service), sur la formule délivrée par ce dernier. (6)
+l'économie(9), soit pour lui le service de police du commerce et de lutte contre le travail au noir (10) (ci-après : service), sur la formule délivrée par ce dernier. (6)
 2 Il joint à la requête les documents et attestations établissant qu’aucun des motifs prévus à l’article 3, alinéa 2, de la loi ne s’oppose à la vente, notamment les attestations de l’office
 des poursuites, de l’office des faillites, de la justice de paix, et, en cas de vente d’armes, une copie de l’annonce faite aux services de la police.
 Art. 2 Vente d’armes et de munitions
@@ -492,6 +492,7 @@ Entrée en vigueur
 29.10.2008
 18.05.2010
 15.05.2014
+01.01.2017
 
 13.12.1984
 01.01.1994
@@ -502,6 +503,7 @@ Entrée en vigueur
 06.11.2008
 18.05.2010
 15.05.2014
+01.01.2017
 
 Modifications :
 1. n.t. : 17/5
@@ -513,3 +515,4 @@ Modifications :
 7. n.t. : 5
 8. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 9. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+10. n.t. : rectification selon 7C/1, B 2 05 (1/1)
