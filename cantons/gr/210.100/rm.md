@@ -3,16 +3,16 @@ jurisdiction: "GR"
 number: "210.100"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "rm"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/49386/rm"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/49387/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9298"
 format: "pdf"
 ---
 
 210.100
 
-Lescha introductiva tar il cudesch civil svizzer1)
-dals 12-06-1994 (versiun dals 01-01-2016)
+Lescha introductiva tar il cudesch civil svizzer1) * (LItCCS)
+dals 12-06-1994 (versiun dals 01-01-2017)
 
 acceptada dal pievel ils 12 da zercladur 19942)
 
@@ -154,7 +154,7 @@ La suprastanza communala da l'ultim lieu da domicil d'ina persuna u l'uffizi ch'
 ha designà fa immediatamain a savair a l'administraziun chantunala da taglia ils
 mortoris ch'èn vegnids annunziads ad ella u ad el. Disposiziuns testamentaras e
 contracts d'ierta che vegnan conservads tar la vischnanca ston vegnir tramess
-vinavant a la dretgira districtuala.2) *
+vinavant a la dretgira regiunala.2) *
 Art. 15
 3. la regenza
 1
@@ -230,7 +230,8 @@ administrativa6). *
 Cunter conclus da la regenza, dals departaments chantunals e d'autras instanzas
 chantunalas sin il champ dal dretg civil po vegnir recurrì cun appellaziun tar la
 dretgira chantunala tenor il cudesch da procedura civila 7), sch'in giudicament en
-ultima instanza tenor il dretg surordinà è necessari tras ina dretgira chantunala. *
+ultima instanza tenor il dretg surordinà è necessari tras ina dretgira chantunala
+superiura. *
 
 1.2. PUBLICAZIUNS *
 1.2.1. Documentaziun publica
@@ -1356,21 +1357,22 @@ Art. 72 *
 4. avertura
 1
 Tgi che ha enconuschientscha d'ina disposiziun testamentara u d'in contract d'ierta
-è obligà da trametter quest al president da la dretgira districtuala cumpetent per
-l'avertura, uschespert ch'el ha survegnì enconuschientscha da la mort dal testader.
+è obligà da trametter quest al derschader singul da la dretgira regiunala cumpetenta
+per l'avertura, uschespert ch'el ha survegnì enconuschientscha da la mort dal
+testader. *
 2
-Sch'il testader è mort, ston ils ertavels enconuschents vegnir envidads a l'uffizi
-districtual per l'avertura da la disposiziun testamentara u dal contract d'ierta.
-L'avertura sto vegnir nudada en il register.
+Sch'il testader è mort, ston ils ertavels enconuschents vegnir envidads davant la
+dretgira regiunala per l'avertura da la disposiziun testamentara u dal contract d'ierta.
+L'avertura sto vegnir nudada en il register. *
 Art. 73
 III. Cumpetenza locala per retschaiver disposiziuns oralas
 1
 Las perditgas pon deponer u dar a protocol la disposiziun testamentara orala tenor
-ils artitgels 506 e 507 tar mintga president da la dretgira districtuala. *
+ils artitgels 506 e 507 tar mintga derschader singul da la dretgira regiunala. *
 2
 Il document ch'è vegnì redigì da las perditgas u – en cas d'ina decleranza orala – il
-protocol ch'è vegnì fatg en chaussa sto il president cirquital surdar a l'instanza da la
-vischnanca da domicil ch'è cumpetenta per la conservaziun u per l'avertura.
+protocol ch'è vegnì fatg en chaussa sto quel surdar a l'instanza da la vischnanca da
+domicil ch'è cumpetenta per la conservaziun u per l'avertura. *
 
 2.3.2. Successiun d'ierta
 Art. 74
@@ -1391,10 +1393,10 @@ sch'in ertavel pretenda expressivamain la sigillaziun da l'ierta.
 2
 En ils cas da l'alinea 1 cifras 1 e 2 da quest artitgel èn ils ertavels, ils cussedents dal
 testader e la suprastanza da sia vischnanca da domicil obligads da far
-immediatamain annunzia al president da la dretgira districtuala. *
+immediatamain annunzia al derschader singul da la dretgira regiunala. *
 3
-La sigillaziun vegn fatga dal president da la dretgira districtuala u d'in auter
-emploià da la dretgira districtuala. *
+La sigillaziun vegn fatga dal derschader singul da la dretgira regiunala u d'in auter
+emploià da la dretgira regiunala. *
 
 23
 
@@ -1402,9 +1404,9 @@ emploià da la dretgira districtuala. *
 Art. 75
 2. inventari da segiranza
 1
-L'inventari da segiranza (art. 553) vegn fatg dal president da la dretgira districtuala,
-d'in actuar da la dretgira districtuala u d'in notar designà dal president da la dretgira
-districtuala. *
+L'inventari da segiranza (art. 553) vegn fatg dal derschader singul da la dretgira
+regiunala, d'in actuar da la dretgira regiunala u d'in notar designà dal derschader
+singul da la dretgira regiunala. *
 2
 En in register uschè cumplet sco pussaivel duai l'inventari cuntegnair las valurs da
 facultad ed ils debits dal testader sco er inditgar ils cudeschs ed ils documents che
@@ -1420,16 +1422,16 @@ Art. 76
 II. Inventari public
 1. nominaziun ed incumbensa da l'administratur d'ierta
 1
-Il president da la dretgira districtuala nominescha in administratur d'ierta che ha ils
-dretgs e las obligaziuns d'in procuratur (art. 408 al. 1 e 2). *
+Il derschader singul da la dretgira regiunala nominescha in administratur d'ierta che
+ha ils dretgs e las obligaziuns d'in procuratur (art. 408 al. 1 e 2). *
 2
 L'administratur d'ierta sto administrar l'ierta fin ch'i vegn dada la decleranza tenor
 l'artitgel 588.
 Art. 77
 2. inventarisaziun
 1
-Il notar incumbensà dal president da la dretgira districtuala dissigillescha l'ierta e fa
-uschè svelt sco pussaivel l'inventari ensemen cun l'administratur d'ierta. *
+Il notar incumbensà dal derschader singul da la dretgira regiunala dissigillescha
+l'ierta e fa uschè svelt sco pussaivel l'inventari ensemen cun l'administratur d'ierta. *
 2
 Bains immobigliars pon vegnir stimads da la cumissiun uffiziala da stimaziun,
 autras valurs da facultad – uschenavant che quai è necessari – d'experts.
@@ -1459,15 +1461,16 @@ fatschenta avess dischavantatgs per l'ierta.
 210.100
 2
 
-Sch'in president da la dretgira districtuala permetta ch'in cunertavel mainia
+Sch'il derschader singul da la dretgira regiunala permetta ch'in cunertavel mainia
 vinavant la fatschenta dal testader, decida el er davart eventualas pretensiuns da
 garanzia dals cunertavels. *
 Art. 80
 5. clom da quints
 1
-Il clom da quints (art. 582) sto vegnir publitgà dal president da la dretgira
-districtuala duas giadas en il fegl uffizial dal chantun, a l'ultim lieu da domicil dal
-testader e, sche quai para d'esser necessari, en ulteriurs organs da publicaziun. *
+Il clom da quints (art. 582) sto vegnir publitgà dal derschader singul da la dretgira
+regiunala duas giadas en il fegl uffizial dal chantun Grischun, a l'ultim lieu da
+domicil dal testader e, sche quai para d'esser necessari, en ulteriurs organs da
+publicaziun. *
 2
 Il termin per annunziar las pretensiuns sto vegnir fixà sin almain 1 mais, quintà dal
 di da l'emprima publicaziun en il fegl uffizial dal chantun. En la publicaziun ston ils
@@ -1478,12 +1481,12 @@ che l'annunzia saja succedida.
 Art. 81 *
 6. conclusiun da l'inventari e termin per la decleranza dals ertavels
 1
-Il president da la dretgira districtuala constatescha la conclusiun da
+Il derschader singul da la dretgira regiunala constatescha la conclusiun da
 l'inventarisaziun e communitgescha questa disposiziun en scrit als ertavels. Cun
-questa communicaziun cumenza il termin per la decleranza tenor l'artitgel 588.
+questa communicaziun cumenza il termin per la decleranza tenor l'artitgel 588. *
 2
 Crediturs negligents na pon betg profitar d'ina prolungaziun dal termin tras il
-president da la dretgira districtuala tenor l'artitgel 587.
+derschader singul da la dretgira regiunala tenor l'artitgel 587. *
 Art. 82
 III. Tariffa da taxas
 1
@@ -1493,19 +1496,19 @@ Art. 83 *
 IV. Administratur d'ierta ed executur dal testament
 1
 L'administratur d'ierta e l'executur dal testament èn suttamess a la surveglianza dal
-president da la dretgira districtuala.
+derschader singul da la dretgira regiunala. *
 2
-L'administratur d'ierta è obligà da communitgar al president da la dretgira
-districtuala, cur che sia activitad è terminada.
+L'administratur d'ierta è obligà da communitgar al derschader singul da la dretgira
+regiunala, cur che sia activitad è terminada. *
 
 2.3.3. Partiziun d'ierta
 Art. 84
 I. Valur imputabla da bains immobigliars
 1
 Sch'ils ertavels na pon betg sa cunvegnir davart la valur imputabla da bains
-immobigliars en il senn da l'artitgel 618, è il president da la dretgira districtuala
-cumpetent per nominar ils experts; el incumbensescha per regla la cumissiun
-uffiziala da stimaziun.
+immobigliars en il senn da l'artitgel 618, è il derschader singul da la dretgira
+regiunala cumpetent per nominar ils experts; el incumbensescha per regla la
+cumissiun uffiziala da stimaziun. *
 1)
 
 DG 219.300
@@ -1515,7 +1518,7 @@ DG 219.300
 210.100
 2
 
-Il recurs sa drizza tenor il cudesch da procedura civila 2). *
+Il recurs sa drizza tenor il cudesch da procedura civila 1). *
 
 Art. 85
 II. Plant da partiziun d'ierta
@@ -1569,7 +1572,7 @@ n'èn betg avant maun ils indrizs correspundents ch'èn colliads cun l'edifizi e
 ch'èn necessaris tenor l'isanza locala per far diever da las abitaziuns;
 4.
 deposits da butschins, curunas e.u.v. sco er ils apparats da stizzar fieu.
-2)
+1)
 2)
 
 26
@@ -1875,13 +1878,14 @@ cooperar a la fixaziun d'in cunfin intschert u al plazzament da terms da cunfin
 2
 Per verifitgar segns da cunfin existents e lingias da cunfin existentas sco er per ina
 nova termaziun po mintga proprietari da bains immobigliars pretender la
-cooperaziun dal president da la dretgira districtuala. Quel sto envidar tut ils vischins
-cunfinants sco er – en cas da basegn – in geometer ad ina tractativa d'inspecziun. El
-sto far in protocol e notar en quel en spezial il resultat da la tractativa. El ed ils
-participants da la tractativa ston suttascriver il protocol. La fixaziun dals cunfins ch'è
-succedida en questa moda è – cun resalva ch'i vegnia cumprovà sia incorrectadad –
-lianta per tut ils participants ch'èn vegnids envidads en moda cunvegnenta, er per
-quels che n'han senza motivs suffizients betg obedì a la citaziun. *
+cooperaziun dal derschader singul da la dretgira regiunala. Quel sto envidar tut ils
+vischins cunfinants sco er – en cas da basegn – in geometer ad ina tractativa
+d'inspecziun. El sto far in protocol e notar en quel en spezial il resultat da la
+tractativa. El ed ils participants da la tractativa ston suttascriver il protocol. La
+fixaziun dals cunfins ch'è succedida en questa moda è – cun resalva ch'i vegnia
+cumprovà sia incorrectadad – lianta per tut ils participants ch'èn vegnids envidads en
+moda cunvegnenta, er per quels che n'han senza motivs suffizients betg obedì a la
+citaziun. *
 3
 Il recurs sa drizza tenor il cudesch da procedura civila 1). *
 Art. 110
@@ -2576,16 +2580,16 @@ Art. 151
 1
 Ils novs crediturs d'in consort che viva suenter l'entrada en vigur dal nov dretg
 matrimonial dals 5 d'october 1984 sut il stadi da l'uniun dals bains pon pretender tar
-il president da la dretgira districtuala l'ordinaziun da la separaziun dals bains, sch'els
-han gì perditas tar la scussiun sin sequestraziun fatga cunter il consort (art. 115 e 149
-LSC1)).
+il derschader singul da la dretgira regiunala l'ordinaziun da la separaziun dals bains,
+sch'els han gì perditas tar la scussiun sin sequestraziun fatga cunter il consort
+(art. 115 e 149 LSC1)). *
 Art. 152
 3. segirada dal bain da la dunna appurtà tar l'uniun dals bains
 1
-La consorta che viva suenter l'entrada en vigur dal nov dretg matrimonial dals
-5 d'october 1984 sut il stadi da l'uniun dals bains po pretender tar il president da la
-dretgira districtuala l'ordinaziun da la segirada da ses bain appurtà en la lètg, sch'il
-consort refusa ina tala segirada.
+La consorta che viva suenter l'entrada en vigur dal nov dretg matrimonial dals 5
+d'october 1984 sut il stadi da l'uniun dals bains po pretender tar il derschader singul
+da la dretgira regiunala l'ordinaziun da la segirada da ses bain appurtà en la lètg,
+sch'il consort refusa ina tala segirada. *
 1)
 
 44
@@ -2605,15 +2609,14 @@ crediturs
 Sch'il consort survivent viva suenter l'entrada en vigur dal nov dretg matrimonial
 dals 5 d'october 1984 cun ils uffants communabels sut ina cuminanza dals bains
 cuntinuada, pon ils crediturs che han gì perditas tar la scussiun sin sequestraziun
-fatga cunter il consort u cunter in dals uffants, pretender tar il president da la dretgira
-districtuala l'aboliziun da la cuminanza dals bains. Sche questa aboliziun vegn
+fatga cunter il consort u cunter in dals uffants, pretender tar il derschader singul da la
+dretgira regiunala l'aboliziun da la cuminanza dals bains. Sche questa aboliziun vegn
 pretendida dals crediturs d'in uffant, pon ils ulteriurs participads pretender che quest
-uffant vegnia exclus.
+uffant vegnia exclus. *
 Art. 153a * II. Curatellas professiunalas
 1
-Las curatellas professiunalas pon vegnir manadas dal purtader vertent u d'ina
-corporaziun regiunala fin 2 onns suenter l'entrada en vigur da la divisiun dal chantun
-en regiuns.
+Las curatellas professiunalas pon vegnir manadas d'ina corporaziun regiunala fin 2
+onns suenter l'entrada en vigur da la divisiun dal chantun en regiuns. *
 
 3.1.3. Dretgs reals
 Art. 154
@@ -3332,6 +3335,30 @@ Conclus
 13-01-2015
 13-01-2015
 13-01-2015
+20-10-2015
+20-10-2015
+20-10-2015
+20-10-2015
+20-10-2015
+20-10-2015
+20-10-2015
+20-10-2015
+20-10-2015
+20-10-2015
+20-10-2015
+20-10-2015
+20-10-2015
+20-10-2015
+20-10-2015
+20-10-2015
+20-10-2015
+20-10-2015
+20-10-2015
+20-10-2015
+20-10-2015
+20-10-2015
+20-10-2015
+20-10-2015
 
 50
 
@@ -3350,6 +3377,30 @@ Entrada en vigur
 01-01-2016
 01-01-2016
 01-01-2016
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
 
 Element
 Art. 147d
@@ -3366,12 +3417,60 @@ Art. 38 al. 1, c)
 Art. 38 al. 1, d)
 Art. 38 al. 1, e)
 Art. 51 al. 1, b)
+titel dal relasch
+Art. 14 al. 7
+Art. 16 al. 3
+Art. 72 al. 1
+Art. 72 al. 2
+Art. 73 al. 1
+Art. 73 al. 2
+Art. 74 al. 2
+Art. 74 al. 3
+Art. 75 al. 1
+Art. 76 al. 1
+Art. 77 al. 1
+Art. 79 al. 2
+Art. 80 al. 1
+Art. 81 al. 1
+Art. 81 al. 2
+Art. 83 al. 1
+Art. 83 al. 2
+Art. 84 al. 1
+Art. 109 al. 2
+Art. 151 al. 1
+Art. 152 al. 1
+Art. 153 al. 1
+Art. 153a al. 1
 
 Modificaziun
 integraziun
 revisiun totala
 revisiun totala
 aboliziun
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
 midada
 midada
 midada
@@ -3394,12 +3493,37 @@ Publicaziun en la CUL
 2015-005
 2015-005
 2015-005
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
 
 210.100
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+titel dal relasch
 Titel 1.1.1.
 Art. 2
 Art. 3
@@ -3422,6 +3546,7 @@ Art. 14 al. 5
 Art. 14 al. 6
 Art. 14 al. 7
 Art. 14 al. 7
+Art. 14 al. 7
 Art. 15 al. 1, 3.
 Art. 15 al. 1, 4.
 Art. 15 al. 2
@@ -3429,6 +3554,7 @@ Art. 15 al. 3
 Art. 15a
 Art. 16 al. 1
 Art. 16 al. 2
+Art. 16 al. 3
 Art. 16 al. 3
 Titel 1.2.
 Art. 17
@@ -3457,12 +3583,10 @@ Art. 23
 Art. 24 al. 3
 Art. 25
 Art. 25a
-Art. 25a
-Art. 25a al. 1
-Art. 25a al. 2
 
 Conclus
 12-06-1994
+20-10-2015
 16-06-2010
 16-06-2010
 16-06-2010
@@ -3485,6 +3609,7 @@ Conclus
 20-10-2004
 20-10-2004
 16-06-2010
+20-10-2015
 06-12-2006
 06-12-2006
 16-06-2010
@@ -3493,6 +3618,7 @@ Conclus
 31-08-2006
 31-08-2006
 16-06-2010
+20-10-2015
 18-10-2004
 18-10-2004
 20-10-2004
@@ -3520,12 +3646,10 @@ Conclus
 22-10-2007
 22-10-2007
 25-06-1995
-31-08-2006
-22-10-2007
-16-06-2010
 
 Entrada en vigur
 01-10-1994
+01-01-2017
 01-01-2011
 01-01-2011
 01-01-2011
@@ -3548,6 +3672,7 @@ Entrada en vigur
 01-01-2005
 01-01-2005
 01-01-2011
+01-01-2017
 01-04-2007
 01-04-2007
 01-01-2011
@@ -3556,6 +3681,7 @@ Entrada en vigur
 01-01-2007
 01-01-2007
 01-01-2011
+01-01-2017
 01-05-2005
 01-05-2005
 01-01-2005
@@ -3583,13 +3709,11 @@ Entrada en vigur
 01-01-2008
 01-01-2008
 25-06-1995
-01-07-2007
-01-01-2008
-01-01-2011
 
 Modificaziun
 emprima versiun
 midada
+midada
 revisiun totala
 aboliziun
 aboliziun
@@ -3615,9 +3739,11 @@ midada
 midada
 midada
 midada
+midada
 integraziun
 midada
 aboliziun
+midada
 midada
 midada
 aboliziun
@@ -3646,11 +3772,9 @@ aboliziun
 midada
 aboliziun
 integraziun
-midada dal titel
-midada
-midada
 
 Publicaziun en la CUL
+2016-001
 2010, 2483
 2010, 2483
 2010, 2483
@@ -3667,6 +3791,7 @@ Publicaziun en la CUL
 2006, 4885
 2010, 2483
 2010, 2483
+2016-001
 2006, 4885
 2006, 4885
 2010, 2483
@@ -3674,6 +3799,7 @@ Publicaziun en la CUL
 2006, 3311
 2006, 3311
 2010, 2483
+2016-001
 2006, 3311
 2015-005
 2006, 3311
@@ -3681,12 +3807,15 @@ Publicaziun en la CUL
 2015-005
 2015-005
 01.01.2011
-2010, 2483
+-
 
 51
 
 210.100
 Element
+Art. 25a
+Art. 25a al. 1
+Art. 25a al. 2
 Art. 32 al. 3
 Art. 32 al. 5
 Titel 2.2.
@@ -3699,16 +3828,32 @@ Art. 51 al. 1, b)
 Art. 69
 Art. 70 al. 1
 Art. 72
+Art. 72 al. 1
+Art. 72 al. 2
 Art. 73 al. 1
+Art. 73 al. 1
+Art. 73 al. 2
+Art. 74 al. 2
 Art. 74 al. 2
 Art. 74 al. 3
+Art. 74 al. 3
+Art. 75 al. 1
 Art. 75 al. 1
 Art. 76 al. 1
+Art. 76 al. 1
+Art. 77 al. 1
 Art. 77 al. 1
 Art. 79 al. 2
+Art. 79 al. 2
+Art. 80 al. 1
 Art. 80 al. 1
 Art. 81
+Art. 81 al. 1
+Art. 81 al. 2
 Art. 83
+Art. 83 al. 1
+Art. 83 al. 2
+Art. 84 al. 1
 Art. 84 al. 2
 Art. 89
 Art. 90
@@ -3720,6 +3865,7 @@ Art. 95
 Art. 100 al. 1
 Art. 101 al. 1
 Art. 101 al. 2
+Art. 109 al. 2
 Art. 109 al. 2
 Art. 109 al. 3
 Art. 111
@@ -3733,6 +3879,259 @@ Art. 131 al. 1, 2.
 Art. 131 al. 2, 1.
 Art. 131 al. 2, 2.
 Art. 132 al. 1
+
+52
+
+Conclus
+31-08-2006
+22-10-2007
+16-06-2010
+31-08-2006
+31-08-2006
+07-12-2011
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+16-06-2010
+16-06-2010
+16-06-2010
+20-10-2015
+20-10-2015
+16-06-2010
+20-10-2015
+20-10-2015
+16-06-2010
+20-10-2015
+16-06-2010
+20-10-2015
+16-06-2010
+20-10-2015
+07-12-2011
+20-10-2015
+16-06-2010
+20-10-2015
+16-06-2010
+20-10-2015
+16-06-2010
+20-10-2015
+16-06-2010
+20-10-2015
+20-10-2015
+16-06-2010
+20-10-2015
+20-10-2015
+20-10-2015
+16-06-2010
+06-12-2004
+06-12-2004
+06-12-2004
+06-12-2004
+06-12-2004
+06-12-2004
+06-12-2004
+06-12-2004
+06-12-2004
+06-12-2004
+16-06-2010
+20-10-2015
+16-06-2010
+19-10-2010
+19-10-2010
+19-10-2010
+19-10-2010
+19-10-2010
+31-08-2006
+10-03-1996
+06-12-2004
+26-11-2000
+06-12-2004
+15-06-2010
+
+Entrada en vigur
+01-07-2007
+01-01-2008
+01-01-2011
+01-01-2007
+01-01-2007
+01-01-2013
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2011
+01-01-2011
+01-01-2011
+01-01-2017
+01-01-2017
+01-01-2011
+01-01-2017
+01-01-2017
+01-01-2011
+01-01-2017
+01-01-2011
+01-01-2017
+01-01-2011
+01-01-2017
+01-01-2013
+01-01-2017
+01-01-2011
+01-01-2017
+01-01-2011
+01-01-2017
+01-01-2011
+01-01-2017
+01-01-2011
+01-01-2017
+01-01-2017
+01-01-2011
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2011
+01-11-2005
+01-11-2005
+01-11-2005
+01-11-2005
+01-11-2005
+01-11-2005
+01-11-2005
+01-11-2005
+01-11-2005
+01-11-2005
+01-01-2011
+01-01-2017
+01-01-2011
+01-05-2011
+01-05-2011
+01-05-2011
+01-05-2011
+01-05-2011
+01-01-2007
+01-01-1997
+01-11-2005
+01-01-2001
+01-11-2005
+01-01-2011
+
+Modificaziun
+midada dal titel
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+revisiun totala
+midada
+revisiun totala
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+revisiun totala
+midada
+midada
+revisiun totala
+midada
+midada
+midada
+midada
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+midada
+aboliziun
+aboliziun
+midada
+midada
+midada
+midada dal titel
+aboliziun
+aboliziun
+aboliziun
+revisiun totala
+midada
+midada
+midada
+midada
+midada
+midada
+
+Publicaziun en la CUL
+2010, 2483
+2006, 3311
+2006, 3311
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2010, 2483
+2010, 2483
+2010, 2483
+2016-001
+2016-001
+2010, 2483
+2016-001
+2016-001
+2010, 2483
+2016-001
+2010, 2483
+2016-001
+2016-001
+2016-001
+2010, 2483
+2016-001
+2010, 2483
+2016-001
+2010, 2483
+2016-001
+2010, 2483
+2016-001
+2016-001
+2010, 2483
+2016-001
+2016-001
+2016-001
+2010, 2483
+2010, 2483
+2016-001
+2010, 2483
+2006, 3311
+-
+
+210.100
+Element
 Art. 135
 Art. 137
 Art. 138
@@ -3753,243 +4152,6 @@ Art. 146
 Art. 146a
 Art. 146b
 Art. 146c
-
-52
-
-Conclus
-31-08-2006
-31-08-2006
-07-12-2011
-13-01-2015
-13-01-2015
-13-01-2015
-13-01-2015
-13-01-2015
-13-01-2015
-16-06-2010
-16-06-2010
-16-06-2010
-16-06-2010
-16-06-2010
-16-06-2010
-16-06-2010
-07-12-2011
-16-06-2010
-16-06-2010
-16-06-2010
-16-06-2010
-16-06-2010
-16-06-2010
-06-12-2004
-06-12-2004
-06-12-2004
-06-12-2004
-06-12-2004
-06-12-2004
-06-12-2004
-06-12-2004
-06-12-2004
-06-12-2004
-16-06-2010
-16-06-2010
-19-10-2010
-19-10-2010
-19-10-2010
-19-10-2010
-19-10-2010
-31-08-2006
-10-03-1996
-06-12-2004
-26-11-2000
-06-12-2004
-15-06-2010
-26-11-2000
-11-06-2014
-11-06-2014
-11-06-2014
-11-06-2014
-11-06-2014
-11-06-2014
-11-06-2014
-11-06-2014
-16-06-2010
-16-06-2010
-11-06-2014
-11-06-2014
-11-06-2014
-11-06-2014
-11-06-2014
-11-06-2014
-11-06-2014
-11-06-2014
-11-06-2014
-
-Entrada en vigur
-01-01-2007
-01-01-2007
-01-01-2013
-01-01-2016
-01-01-2016
-01-01-2016
-01-01-2016
-01-01-2016
-01-01-2016
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2013
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2011
-01-11-2005
-01-11-2005
-01-11-2005
-01-11-2005
-01-11-2005
-01-11-2005
-01-11-2005
-01-11-2005
-01-11-2005
-01-11-2005
-01-01-2011
-01-01-2011
-01-05-2011
-01-05-2011
-01-05-2011
-01-05-2011
-01-05-2011
-01-01-2007
-01-01-1997
-01-11-2005
-01-01-2001
-01-11-2005
-01-01-2011
-01-01-2001
-01-01-2015
-01-01-2015
-01-01-2015
-01-01-2015
-01-01-2015
-01-01-2015
-01-01-2015
-01-01-2015
-01-01-2011
-01-01-2011
-01-01-2015
-01-01-2015
-01-01-2015
-01-01-2015
-01-01-2015
-01-01-2015
-01-01-2015
-01-01-2015
-01-01-2015
-
-Modificaziun
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-revisiun totala
-midada
-revisiun totala
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-revisiun totala
-revisiun totala
-midada
-aboliziun
-aboliziun
-aboliziun
-aboliziun
-aboliziun
-aboliziun
-aboliziun
-midada
-aboliziun
-aboliziun
-midada
-midada
-midada dal titel
-aboliziun
-aboliziun
-aboliziun
-revisiun totala
-midada
-midada
-midada
-midada
-midada
-midada
-aboliziun
-revisiun totala
-revisiun totala
-revisiun totala
-aboliziun
-revisiun totala
-revisiun totala
-revisiun totala
-revisiun totala
-aboliziun
-aboliziun
-revisiun totala
-revisiun totala
-integraziun
-integraziun
-integraziun
-revisiun totala
-integraziun
-integraziun
-integraziun
-
-Publicaziun en la CUL
-2006, 3311
-2006, 3311
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2010, 2483
-2010, 2483
-2010, 2483
-2010, 2483
-2010, 2483
-2010, 2483
-2010, 2483
-2010, 2483
-2010, 2483
-2010, 2483
-2010, 2483
-2010, 2483
-2010, 2483
-2010, 2483
-2006, 3311
-2010, 2483
-2010, 2483
--
-
-210.100
-Element
 Art. 146d
 Art. 146e
 Art. 147
@@ -3998,7 +4160,11 @@ Art. 147b
 Art. 147c
 Art. 147d
 Art. 148
+Art. 151 al. 1
+Art. 152 al. 1
+Art. 153 al. 1
 Art. 153a
+Art. 153a al. 1
 Art. 155
 Art. 156
 Titel 3.1.5.
@@ -4006,6 +4172,7 @@ Art. 160a
 Art. 163
 
 Conclus
+26-11-2000
 11-06-2014
 11-06-2014
 11-06-2014
@@ -4014,7 +4181,30 @@ Conclus
 11-06-2014
 11-06-2014
 11-06-2014
+16-06-2010
+16-06-2010
+11-06-2014
+11-06-2014
+11-06-2014
+11-06-2014
+11-06-2014
+11-06-2014
+11-06-2014
+11-06-2014
+11-06-2014
+11-06-2014
+11-06-2014
+11-06-2014
+11-06-2014
+11-06-2014
+11-06-2014
+11-06-2014
+11-06-2014
+20-10-2015
+20-10-2015
+20-10-2015
 07-12-2011
+20-10-2015
 11-06-2014
 11-06-2014
 16-06-2010
@@ -4022,6 +4212,7 @@ Conclus
 07-12-2011
 
 Entrada en vigur
+01-01-2001
 01-01-2015
 01-01-2015
 01-01-2015
@@ -4030,7 +4221,30 @@ Entrada en vigur
 01-01-2015
 01-01-2015
 01-01-2015
+01-01-2011
+01-01-2011
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2017
+01-01-2017
+01-01-2017
 01-01-2013
+01-01-2017
 01-01-2015
 01-01-2015
 01-01-2011
@@ -4038,6 +4252,26 @@ Entrada en vigur
 01-01-2013
 
 Modificaziun
+aboliziun
+revisiun totala
+revisiun totala
+revisiun totala
+aboliziun
+revisiun totala
+revisiun totala
+revisiun totala
+revisiun totala
+aboliziun
+aboliziun
+revisiun totala
+revisiun totala
+integraziun
+integraziun
+integraziun
+revisiun totala
+integraziun
+integraziun
+integraziun
 integraziun
 integraziun
 revisiun totala
@@ -4046,7 +4280,11 @@ integraziun
 integraziun
 integraziun
 revisiun totala
+midada
+midada
+midada
 integraziun
+midada
 revisiun totala
 aboliziun
 integraziun
@@ -4054,6 +4292,12 @@ integraziun
 revisiun totala
 
 Publicaziun en la CUL
+2010, 2483
+2010, 2483
+2016-001
+2016-001
+2016-001
+2016-001
 2010, 2483
 2010, 2483
 -
