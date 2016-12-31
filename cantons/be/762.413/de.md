@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "762.413"
 title: "Verordnung über die regionalen Verkehrskonferenzen"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/131155/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/131159/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23313"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die regionalen Verkehrskonferenzen (RVKV)
-vom 24.10.2007 (Stand 01.01.2016)
+vom 24.10.2007 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 139 Absätze 1 und 3 des Gemeindegesetzes vom 16. März
@@ -240,7 +240,8 @@ Kaufdorf, Kehrsatz, Kernenried (bis spätestens 31.12.2009), Kiesen, Kirchdorf
 1.1.2010)15), Oberbalm, Oberdiessbach (spätestens ab 1.1.2010)16), Oberhünigen (spätestens ab 1.1.2010)17), Oberthal (spätestens ab 1.1.2010)18), Oppligen, Ostermundigen, Rapperswil (BE) (bis spätestens 31.12.2009), Riggisberg,
 Rubigen, Rüeggisberg, Rümligen, Rüschegg, Schlosswil (spätestens ab
 1.1.2010)19), Schüpfen (bis spätestens 31.12.2009), Schwarzenburg, Stettlen,
-Tägertschi, Toffen, Urtenen-Schönbühl, Vechigen, Wald (BE), Walkringen (spä1)
+Toffen, Urtenen-Schönbühl, Vechigen, Wald (BE), Walkringen (spätestens ab
+1)
 
 bisher: RVK Emmental
 bisher: RVK Emmental
@@ -284,8 +285,8 @@ bisher: RVK Emmental
 
 762.413
 
-testens ab 1.1.2010)1), Wichtrach, Wiggiswil, Wileroltigen, Wohlen bei Bern,
-Worb, Zäziwil (spätestens ab 1.1.2010)2), Zollikofen, Zuzwil (BE). *
+1.1.2010)1), Wichtrach, Wiggiswil, Wileroltigen, Wohlen bei Bern, Worb, Zäziwil
+(spätestens ab 1.1.2010)2), Zollikofen, Zuzwil (BE). *
 Art. A1-5 * Regionale Verkehrskonferenz Oberland West (RVK 5) / Regionalkonferenz Thun-Oberland West
 1
 Gemeinden der RVK 5 / Regionalkonferenz Thun- Oberland West:
@@ -337,6 +338,7 @@ Beschluss
 28.10.2015
 28.10.2015
 28.10.2015
+16.11.2016
 
 Inkrafttreten
 01.01.2008
@@ -359,6 +361,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2017
 
 Element
 Erlass
@@ -381,9 +384,11 @@ Art. A1-1
 Art. A1-1 Abs. 1
 Art. A1-2 Abs. 1
 Art. A1-3 Abs. 1
+Art. A1-4 Abs. 1
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -425,6 +430,7 @@ BAG-Fundstelle
 15-89
 15-89
 15-89
+16-082
 
 9
 
@@ -446,6 +452,7 @@ Art. A1-3
 Art. A1-3 Abs. 1
 Art. A1-3 Abs. 1
 Art. A1-4
+Art. A1-4 Abs. 1
 Art. A1-4 Abs. 1
 Art. A1-4 Abs. 1
 Art. A1-4 Abs. 1
@@ -472,6 +479,7 @@ Beschluss
 11.11.2009
 14.12.2011
 07.11.2012
+16.11.2016
 06.11.2013
 06.11.2013
 
@@ -494,11 +502,13 @@ Inkrafttreten
 01.01.2010
 01.01.2012
 01.01.2013
+01.01.2017
 01.01.2014
 01.01.2014
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -538,5 +548,6 @@ BAG-Fundstelle
 09-142
 12-8
 12-104
+16-082
 13-98
 13-98
