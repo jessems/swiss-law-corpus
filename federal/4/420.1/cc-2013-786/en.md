@@ -4,8 +4,8 @@ sr: "420.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/786"
 title: "Bundesgesetz vom 14. Dezember 2012 über die Förderung der Forschung und der Innovation (FIFG)"
 lang: "en"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/786/20150101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2013-786-20150101-en-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/786/20170101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2013-786-20170101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
