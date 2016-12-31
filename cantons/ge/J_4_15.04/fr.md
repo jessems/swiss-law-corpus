@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 15.04"
 title: "Règlement sur les collectes"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/177226/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/177228/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31582"
 format: "pdf"
 ---
@@ -32,8 +32,8 @@ l’association;
 d) les appels de fonds effectués soit au moyen de listes de souscriptions déposées dans des établissements ouverts au public, soit au moyen de souscriptions ouvertes dans les
 journaux ou publications, soit par l’envoi de chèques postaux.
 Art. 3 Autorisation préalable
-1 Nul ne peut organiser ou exploiter une collecte sans l'autorisation préalable du département de la sécurité et de l’économie (12), soit pour lui le service du commerce (ci-après :
-service).(9)
+1 Nul ne peut organiser ou exploiter une collecte sans l'autorisation préalable du département de la sécurité et de l’économie (12), soit pour lui le service de police du commerce et de
+lutte contre le travail au noir (13) (ci-après : service). (9)
 2 Seules peuvent être autorisées les collectes organisées dans un but de bienfaisance ou d’utilité publique.
 3 Les collectes organisées en faveur de particuliers sont interdites.
 Art. 4 Requête
@@ -150,20 +150,22 @@ Entrée en vigueur
 18.05.2010
 01.01.2011
 15.05.2014
+01.01.2017
 
 01.12.2007
 18.05.2010
 01.01.2011
 15.05.2014
+01.01.2017
 
 Modifications :
 1. n.t. : 12
 2. n.t. : 9/3, 13/1 phr. 1, 13/6
-Création du RSG
+Création du rs/GE
 3. a. : 14 in fine
 4. n.t. : 14
 5. n.t. : 4/1a
-6. n.t. : dénomination du département (3/1, 4/1, 4/3, 6/1, 8/1, 9/1, 10/1, 11/1, 12/1
+6. n.t. : dénomination du département (3/1, 4/1, 4/3, 6/1, 8/1, 9/1, 10/1, 11/1, 12/1)
 7. n.t. : rectification selon 7C/1, B 2 05 (3, 4, 6, 8, 9, 10, 11, 12)
 8. n.t. : 3/1, 4/1 phr. 1, 4/1b, 4/1d, 4/2-3, 6/1, 8/1, 9/1, 10/1, 11/1, 11/3, 13/1, 13/4, 14;
 a. : 12
@@ -171,3 +173,4 @@ a. : 12
 10. n.t. : rectification selon 7C/1, B 2 05 (3/1, 13/1, 13/2)
 11. n.t. : rectification selon 7C/1, B 2 05 (14)
 12. n.t. : rectification selon 7C/1, B 2 05 (3/1)
+13. n.t. : rectification selon 7C/1, B 2 05 (3/1)
