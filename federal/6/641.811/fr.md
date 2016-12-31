@@ -5,20 +5,20 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/192"
 title: "Ordonnance du 6 mars 2000 concernant une redevance sur le trafic des poids lourds liée aux prestations (Ordonnance relative à une redevance sur le trafic des poids lourds, ORPL)"
 short: "ORPL"
 lang: "fr"
-version: "2016-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/192/20160301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-192-20160301-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/192/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-192-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordonnance
-concernant une redevance sur le trafic des
-poids lourds liée aux prestations
+concernant une redevance sur le trafic des poids
+lourds liée aux prestations
 
 641.811
 
 (Ordonnance relative à une redevance sur le trafic des poids lourds,
 ORPL)
-du 6 mars 2000 (Etat le 1er mars 2016)
+du 6 mars 2000 (Etat le 1er janvier 2017)
 
 Le Conseil fédéral suisse,
 vu la loi du 19 décembre 1997 relative à une redevance sur le trafic des poids lourds
@@ -431,16 +431,23 @@ Francs
 a.
 
 pour les unités de chargement ou semi-remorques d’une longueur
-comprise entre 5,5 m et 6,1 m ou entre 18 pieds et 20 pieds
+de 4,8 à 5,5 m
 
-24
+15
 
 b.
 
 pour les unités de chargement ou semi-remorques d’une longueur
-supérieure à 6,1 m ou à 20 pieds
+de plus de 5,5 m et jusqu’à 6,1 m
 
-37.20
+22
+
+c.
+
+pour les unités de chargement ou semi-remorques d’une longueur
+supérieure à 6,1 m
+
+33.20
 
 3 La demande de remboursement doit être adressée à l’Administration des douanes
 
@@ -457,10 +464,9 @@ Courses effectuées en TCNA: exigences
 des véhicules routiers chargés d’unités de chargement (conteneurs, caisses mobiles)
 ou tractant des semi-remorques effectuent entre le lieu de chargement ou de déchargement et une gare de transbordement ou un port rhénan, sans que la marchandise
 transportée change de contenant lors du passage d’un mode de transport à l’autre.
-2 Les unités de chargement doivent présenter une longueur minimale de 5,5 m ou
-18 pieds et une largeur minimale de 2,1 m ou 7 pieds.
+2 …22
 
-Art. 1022
+Art. 1023
 
 Courses effectuées en TCNA: devoirs et procédure
 
@@ -470,8 +476,22 @@ initiaux et terminaux effectués en TCNA:
 20
 21
 22
+23
 
 6
+
+Nouvelle teneur selon le ch. II 2 de l’annexe à l’O du 25 mai 2016 sur le transport de
+marchandises, en vigueur depuis le 1er janv. 2017 (RO 2016 1859).
+Introduit par le ch. I de l’O du 15 sept. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 4525).
+Abrogé par le ch. II 2 de l’annexe à l’O du 25 mai 2016 sur le transport de marchandises,
+avec effet au 1er janv. 2017 (RO 2016 1859).
+Nouvelle teneur selon le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016
+(RO 2016 513).
+
+O relative à une redevance sur le trafic des poids lourds
+
+641.811
 
 a.
 
@@ -481,18 +501,7 @@ b.
 
 la procédure de remboursement.
 
-Nouvelle teneur selon le ch. I de l’O du 12 sept. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 4695).
-Introduit par le ch. I de l’O du 15 sept. 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 4525).
-Nouvelle teneur selon le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016
-(RO 2016 513).
-
-O relative à une redevance sur le trafic des poids lourds
-
-641.811
-
-Section 323
+Section 324
 Transports de bois brut, de lait en vrac et d’animaux de rente
 Art. 11
 
@@ -542,10 +551,20 @@ conditions de l’allégement et preuve du droit à l’allégement
 du véhicule:
 a.
 
+24
+
 demande l’allégement auprès de la Direction générale des douanes lors de
 chaque mise en circulation du véhicule, et
 
+Nouvelle teneur selon le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016
+(RO 2016 513).
+
+7
+
+641.811
 b.
+
+Impôts
 
 s’engage à utiliser le véhicule uniquement aux fins visées à l’art. 11, al. 1, ou
 à l’art. 12.
@@ -555,24 +574,13 @@ s’engage à utiliser le véhicule uniquement aux fins visées à l’art. 11, 
 justificatifs essentiels pour l’allégement. Il doit prouver le respect de l’engagement
 visé à l’al. 1, let. b, à la Direction générale des douanes lorsque celle-ci en fait la
 demande.
-23
-
-Nouvelle teneur selon le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016
-(RO 2016 513).
-
-7
-
-641.811
-
-Impôts
-
 3 Si la Direction générale des douanes constate que le véhicule n’a pas été utilisé
 
 correctement, elle retire l’allégement.
 
 Chapitre 3
 
-Poids déterminant et tarif24
+Poids déterminant et tarif25
 
 Art. 13
 
@@ -601,12 +609,10 @@ déterminant.
 
 selon art. 15, al. 5, c’est le poids maximal autorisé de l’ensemble qui est déterminant.
 7 Si le poids déterminant calculé selon les al. 1 à 6 dépasse le poids effectif maximal
-autorisé (art. 67 OCR25) ou le poids total maximal autorisé ou le poids maximal
+autorisé (art. 67 OCR26) ou le poids total maximal autorisé ou le poids maximal
 autorisé de l’ensemble mentionné dans le permis de circulation (art. 7, al. 4 et 6,
-OETV26), c’est le poids le plus bas des deux derniers poids cités qui est déterminant.27
-8 Le poids déterminant est de 40 t au plus.28
+OETV27), c’est le poids le plus bas des deux derniers poids cités qui est déterminant.28
 
-24
 25
 26
 27
@@ -620,16 +626,16 @@ RS 741.11
 RS 741.41
 Nouvelle teneur selon le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016
 (RO 2016 513).
-Introduit par le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016
-(RO 2016 513).
 
 O relative à une redevance sur le trafic des poids lourds
 
-Art. 14
-
 641.811
 
-Tarif pour les véhicules soumis à la redevance liée aux prestations29
+8 Le poids déterminant est de 40 t au plus.29
+
+Art. 14
+
+Tarif pour les véhicules soumis à la redevance liée aux prestations30
 
 1 Pour les véhicules soumis à la redevance liée aux prestations, la redevance, par
 
@@ -644,7 +650,7 @@ b.
 
 c.
 
-2,28 centimes pour la catégorie de redevance 3.30
+2,28 centimes pour la catégorie de redevance 3.31
 
 2 L’annexe 1 est déterminante pour l’attribution aux catégories de redevance. Si
 
@@ -653,28 +659,19 @@ l’appartenance d’un véhicule à l’une des catégories de redevance 2 ou 3
 3 Les véhicules qui sont attribués à la catégorie de redevance 3 restent classés dans
 
 cette catégorie pendant au moins sept ans. Le délai commence à courir au moment
-où, en application des annexes 2 et 5 OETV31 et de l’ordonnance du 19 juin 1995
+où, en application des annexes 2 et 5 OETV32 et de l’ordonnance du 19 juin 1995
 concernant les exigences techniques requises pour les voitures automobiles de
-transport et leurs remorques32, la classe d’émission correspondante devient obligatoire pour la première mise en circulation des véhicules neufs de cette catégorie.33
-Art. 14a34
+transport et leurs remorques33, la classe d’émission correspondante devient obligatoire pour la première mise en circulation des véhicules neufs de cette catégorie.34
+Art. 14a35
 
 Rabais accordé aux véhicules équipés a posteriori d’un système
 de filtre à particules
 
-1 Pour les voitures automobiles lourdes et légères des classes d’émission EURO II/
+1 Pour les voitures automobiles lourdes et légères des classes d’émission EURO II /
 
-EURO 2 et EURO III/EURO 3 dont il est prouvé qu’elles ont été équipées a posteriori d’un système de filtre à particules et qu’elles satisfont par ailleurs aux exigences définies à l’annexe 1a, la redevance se monte, par kilomètre parcouru et par
-tonne de poids déterminant, à:
-a.
-
-2,79 centimes pour les véhicules des classes d’émission EURO II/EURO 2
-(catégorie de redevance 1);
-
-b.
-
-2,42 centimes pour les véhicules des classes d’émission EURO III/EURO 3
-(catégorie de redevance 2).35
-
+EURO 2 et EURO III / EURO 3 dont il est prouvé qu’elles ont été équipées a posteriori d’un système de filtre à particules et qu’elles satisfont par ailleurs aux
+exigences définies à l’annexe 1a, la redevance se monte, par kilomètre parcouru et
+par tonne de poids déterminant, à 2,79 centimes.36
 2 L’Administration
 
 des douanes peut contrôler le respect de la valeur limite
@@ -687,47 +684,30 @@ d’émission de particules sur les véhicules visés à l’al. 1.
 33
 34
 35
+36
 
-Nouvelle teneur selon le ch. I de l’O du 1er juin 2012, en vigueur depuis le 1er juillet 2012
+Introduit par le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016
+(RO 2016 513).
+Nouvelle teneur selon le ch. I de l’O du 1er juin 2012, en vigueur depuis le 1er juil. 2012
 (RO 2012 3423).
-Nouvelle teneur selon le ch. I de l’O du 1er juin 2012, en vigueur depuis le 1er juillet 2012
+Nouvelle teneur selon le ch. I de l’O du 1er juin 2012, en vigueur depuis le 1er juil. 2012
 (RO 2012 3423).
 RS 741.41
 RS 741.412
-Introduit par le ch. I de l’O du 1er juin 2012, en vigueur depuis le 1er juillet 2012
+Introduit par le ch. I de l’O du 1er juin 2012, en vigueur depuis le 1er juil. 2012
 (RO 2012 3423).
 Introduit par le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 5947).
-Nouvelle teneur selon le ch. I de l’O du 1er juin 2012, en vigueur depuis le 1er juillet 2012
-(RO 2012 3423).
+Nouvelle teneur selon le ch. I de l’O du 23 sept. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 3275).
 
 9
 
 641.811
-Art. 14b36
 
 Impôts
 
-Rabais pour les véhicules des classes d’émission EURO VI/EURO 6
-
-1 Pour les voitures automobiles lourdes et légères dont il est prouvé qu’elles satisfont
-
-aux critères des classes d’émission EURO VI/EURO 6 (catégorie de redevance 3), la
-redevance se monte à 2,05 centimes par kilomètre parcouru et par tonne de poids
-déterminant.
-2 La preuve doit être apportée:
-
-a.
-
-par la mention correspondante apposée dans le permis de circulation; ou
-
-b.
-
-par une attestation équivalente établie par les autorités nationales.
-
-3 L’administration des douanes peut vérifier que les véhicules visés à l’al. 1 respec-
-
-tent les valeurs limites.
+Art. 14b37
 
 Chapitre 4
 Section 1
@@ -744,10 +724,10 @@ Equipement
 agréé par l’Administration des douanes. Ce dispositif se compose du tachygraphe
 monté dans le véhicule ou de l’enregistreur d’impulsions destiné à déterminer la
 distance parcourue, ainsi que d’un appareil de saisie qui compte et enregistre le
-kilométrage parcouru déterminant.37
+kilométrage parcouru déterminant.38
 2 Les erreurs maximales tolérées pour le tachygraphe sont définies dans les disposi-
 
-tions relatives au montage du tachygraphe (art. 100, al. 2, OETV38).
+tions relatives au montage du tachygraphe (art. 100, al. 2, OETV39).
 3 Le détenteur doit équiper à ses frais les véhicules à moteur suivants immatriculés
 
 en Suisse (véhicules suisses):
@@ -769,29 +749,12 @@ l’obligation de monter l’appareil de saisie.
 
 sont équipés d’un moyen d’identification électronique en état de fonctionner et agréé
 par l’Administration des douanes. Elle se prononce sur les exceptions.
-
-36
-37
-38
-
-10
-
-Introduit par le ch. I de l’O du 1er juin 2012, en vigueur depuis le 1er juillet 2012
-(RO 2012 3423).
-Nouvelle teneur selon le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016
-(RO 2016 513).
-RS 741.41
-
-O relative à une redevance sur le trafic des poids lourds
-
-641.811
-
 7 Les véhicules automobiles qui ne sont pas soumis à la redevance peuvent, sur
 
 demande du détenteur, être équipés d’un moyen d’identification électronique. Le
 DFF peut prescrire le montage du moyen d’identification pour d’autres catégories de
 véhicules.
-Art. 15a39
+Art. 15a40
 
 Remise gratuite de l’appareil de saisie
 
@@ -799,6 +762,25 @@ Remise gratuite de l’appareil de saisie
 
 aux détenteurs un appareil de saisie par véhicule à moteur soumis à l’obligation de
 montage. Le remplacement d’appareils de saisie défectueux est également gratuit.
+37
+38
+39
+40
+
+10
+
+Introduit par le ch. I de l’O du 1er juin 2012 (RO 2012 3423). Abrogé par le ch. I de l’O
+du 23 sept. 2016, avec effet au 1er janv. 2017 (RO 2016 3275).
+Nouvelle teneur selon le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016
+(RO 2016 513).
+RS 741.41
+Introduit par le ch. I de l’O du 15 sept. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 4525).
+
+O relative à une redevance sur le trafic des poids lourds
+
+641.811
+
 2 Les appareils de saisie qui ne sont plus utilisés doivent être restitués à la Direction
 générale des douanes ou à un office désigné par cette dernière.
 3 Le détenteur du véhicule à moteur assume les frais de montage de l’appareil de
@@ -820,7 +802,7 @@ l’appareil de saisie.
 des stations de montage agréées par l’Administration des douanes. Lors de la mise
 en service, ainsi que lors de chaque vérification ultérieure, ces stations de montage
 procèdent au test de conformité de l’ensemble de l’instrument de mesure; elles
-établissent l’attestation de conformité requise contre versement d’un émolument.40
+établissent l’attestation de conformité requise contre versement d’un émolument.41
 3 Le détenteur du véhicule doit initialiser ou faire initialiser l’appareil de saisie au
 
 moyen d’une carte à puce remise par l’Administration des douanes.
@@ -833,24 +815,13 @@ n’est pas équipé d’un tel appareil, l’autorité cantonale d’exécution
 circulation du véhicule automobile concerné.
 6 Le DFF règle:
 
-a.
+41
+42
 
-39
-40
+a.
 
 les modalités concernant le montage, la mise en service, la réparation,
 l’échange et l’enlèvement temporaire de l’appareil de saisie;
-
-Introduit par le ch. I de l’O du 15 sept. 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 4525).
-Nouvelle teneur selon le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016
-(RO 2016 513).
-
-11
-
-641.811
-
-Impôts
 
 b.
 
@@ -865,15 +836,25 @@ par l’Administration des douanes;
 d.
 
 la procédure d’homologation pour la reconnaissance de services compétents
-pour la remise de sceaux par l’Administration des douanes.41
+pour la remise de sceaux par l’Administration des douanes.42
 
+Nouvelle teneur selon le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016
+(RO 2016 513).
+Nouvelle teneur selon le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016
+(RO 2016 513).
+
+11
+
+641.811
 Art. 17
+
+Impôts
 
 Remorques
 
 1 Si le véhicule automobile tracte une remorque, le conducteur doit introduire toutes
 
-les indications nécessaires à la taxation dans l’appareil de saisie. La Direction générale des douanes énumère les indications nécessaires.42
+les indications nécessaires à la taxation dans l’appareil de saisie. La Direction générale des douanes énumère les indications nécessaires.43
 2 Pour chaque remorque d’un poids total supérieur à 3,5 t, à l’exception des remor-
 
 ques agricoles, l’Administration des douanes établit une carte à puce contenant toutes les données nécessaires pour la saisie. Pour les remorques agricoles ainsi que
@@ -891,10 +872,10 @@ Panne de l’instrument de mesure
 de mesure.
 2 En cas de défectuosité ou de panne, il faut immédiatement faire réparer ou rempla-
 
-cer l’instrument de mesure par une station de montage.43
+cer l’instrument de mesure par une station de montage.44
 3 En cas de soupçon de défectuosité, il faut faire contrôler l’aptitude au fonctionne-
 
-ment de l’instrument de mesure par une station de montage.44
+ment de l’instrument de mesure par une station de montage.45
 4 Si
 
 l’instrument de mesure défectueux n’est pas réparé dans le délai fixé par
@@ -904,28 +885,7 @@ circulation et les plaques de contrôle du véhicule concerné. Les plaques inte
 5 L’Administration des douanes décline toute responsabilité pour les conséquences
 
 des défaillances techniques des moyens auxiliaires électroniques.
-
-41
-42
-43
-44
-
-12
-
-Nouvelle teneur selon le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016
-(RO 2016 513).
-Nouvelle teneur selon le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016
-(RO 2016 513).
-Nouvelle teneur selon le ch. I de l’O du 7 mars 2008, en vigueur depuis le 1er avr. 2008
-(RO 2008 769).
-Nouvelle teneur selon le ch. I de l’O du 7 mars 2008, en vigueur depuis le 1er avr. 2008
-(RO 2008 769).
-
-O relative à une redevance sur le trafic des poids lourds
-
 Art. 19
-
-641.811
 
 Formulaire d’enregistrement en lieu et place de l’appareil de saisie
 
@@ -937,7 +897,24 @@ laire d’enregistrement utilisable en cas de panne de l’instrument de mesure,
 doit être déclaré sur le formulaire.
 3 Le détenteur veille à ce que le conducteur procède aux relevés prescrits.
 
+43
+44
+45
+
+12
+
+Nouvelle teneur selon le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016
+(RO 2016 513).
+Nouvelle teneur selon le ch. I de l’O du 7 mars 2008, en vigueur depuis le 1er avr. 2008
+(RO 2008 769).
+Nouvelle teneur selon le ch. I de l’O du 7 mars 2008, en vigueur depuis le 1er avr. 2008
+(RO 2008 769).
+
+O relative à une redevance sur le trafic des poids lourds
+
 Art. 20
+
+641.811
 
 Carnet de route
 
@@ -974,7 +951,7 @@ l’expiration de la période fiscale.
 1bis Si la personne assujettie à la redevance demande le calcul de la redevance sur la
 base du poids le plus bas visé à l’art. 13, al. 7, elle doit joindre à la demande des
 copies des permis de circulation valables. A défaut, la redevance est perçue sur la
-base du poids déterminant au sens de l’art. 13, al. 1 à 6.45
+base du poids déterminant au sens de l’art. 13, al. 1 à 6.46
 2 Pour les véhicules automobiles équipés d’un appareil de saisie, ce sont les kilo-
 
 mètres comptés par cet appareil qui sont déterminants. S’il y a eu des annonces
@@ -983,17 +960,6 @@ la déclaration.
 3 Pour les véhicules automobiles ne disposant pas d’un appareil de saisie, ce sont les
 
 indications du tachygraphe qui sont déterminantes.
-45
-
-Introduit par le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016
-(RO 2016 513).
-
-13
-
-641.811
-
-Impôts
-
 4 Si le véhicule automobile est équipé d’un appareil de saisie, la déclaration se fait
 
 par transmission électronique des données ou par support électronique de données;
@@ -1007,6 +973,17 @@ Taxation
 1 La redevance est déterminée sur la base de la déclaration électronique ou écrite
 
 remise par la personne assujettie à la redevance.
+46
+
+Introduit par le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016
+(RO 2016 513).
+
+13
+
+641.811
+
+Impôts
+
 2 L’Administration des douanes peut exiger d’autres moyens de preuve.
 3 Si la déclaration fait défaut, si elle est incomplète ou contradictoire, ou si l’Ad-
 
@@ -1022,14 +999,14 @@ Période fiscale
 jusqu’à trois mois au maximum.
 2 Si un véhicule est mis en circulation dans le courant du mois, la période fiscale se
 
-termine à la fin du mois.46
+termine à la fin du mois.47
 3 Lors du retrait du véhicule de la circulation, la période fiscale se termine le jour de
 
 l’annulation du permis de circulation.
 4 L’Administration des douanes peut fixer une autre période fiscale dans des cas
 
 particuliers.
-Art. 2547
+Art. 2548
 
 Recouvrement de la redevance
 
@@ -1046,8 +1023,12 @@ un délai de 30 jours à compter de l’établissement de la décision de taxati
 délai n’est pas observé, ou si la décision de taxation provisoire se solde par une
 différence en faveur ou à la charge de la personne assujettie, le montant impayé ou
 payé en trop est passible d’intérêts. Les intérêts se calculent sur la base de
-46
+l’appendice de l’ordonnance du 10 décembre 1992 sur l’échéance et les intérêts en
+matière d’impôt fédéral direct49.
+
 47
+48
+49
 
 14
 
@@ -1055,13 +1036,9 @@ Nouvelle teneur selon le ch. I de l’O du 7 mars 2008, en vigueur depuis le 1er
 (RO 2008 769).
 Nouvelle teneur selon le ch. I de l’O du 7 mars 2008, en vigueur depuis le 1er avr. 2008
 (RO 2008 769).
+RS 642.124
 
 O relative à une redevance sur le trafic des poids lourds
-
-641.811
-
-l’appendice de l’ordonnance du 10 décembre 1992 sur l’échéance et les intérêts en
-matière d’impôt fédéral direct48.
 
 Section 2
 
@@ -1070,6 +1047,8 @@ Véhicules étrangers
 Art. 26
 
 Véhicules avec appareil de saisie
+
+641.811
 
 1 Les véhicules automobiles immatriculés à l’étranger (véhicules étrangers) passibles
 
@@ -1080,7 +1059,7 @@ carte à puce remise par l’Administration des douanes, dès réception de cett
 mais au plus tard avant la prochaine entrée en Suisse. Sur demande, l’Administration
 des douanes peut établir une carte à puce pour la remorque.
 3 Sont applicables au surplus les art. 15 à 19, 21, 22, al. 1bis et 2, 23, al. 3, et 25,
-al. 1.49
+al. 1.50
 4 Les art. 27 et 28 s’appliquent aux véhicules à moteur dont l’appareil de saisie est
 
 défectueux au moment de l’entrée en Suisse.
@@ -1092,7 +1071,7 @@ Véhicules sans appareils de saisie
 
 teur doit déclarer à l’entrée et à la sortie de Suisse les données nécessaires à la perception de la redevance. Pour la détermination de la distance, c’est le tachygraphe
 qui est déterminant.
-2 Au surplus, l’art. 22, al. 1bis, est applicable.50
+2 Au surplus, l’art. 22, al. 1bis, est applicable.51
 
 Art. 28
 
@@ -1111,11 +1090,11 @@ la combinaison de véhicules lors du séjour en Suisse.
 
 attestation écrite en fait foi, la redevance est perçue d’après le kilométrage et les
 poids déterminants respectifs. L’Administration des douanes désigne des zones
-48
-49
-50
+réputées environnement contrôlé et habilite les offices appelés à établir les attestations.
 
-RS 642.124
+50
+51
+
 Nouvelle teneur selon le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016
 (RO 2016 513).
 Introduit par le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016
@@ -1124,11 +1103,9 @@ Introduit par le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 
 15
 
 641.811
+Art. 29
 
 Impôts
-
-réputées environnement contrôlé et habilite les offices appelés à établir les attestations.
-Art. 29
 
 Recouvrement de la redevance
 
@@ -1182,14 +1159,7 @@ Art. 32
 Remboursement lors de mise hors circulation
 
 Les montants jusqu’à 50 francs ne doivent pas être remboursés.
-
-16
-
-O relative à une redevance sur le trafic des poids lourds
-
 Art. 33
-
-641.811
 
 Remboursement pour courses à l’étranger
 
@@ -1198,6 +1168,13 @@ Remboursement pour courses à l’étranger
 l’étranger, le détenteur a droit au remboursement de 1/360 de la redevance annuelle.
 Chaque jour durant lequel le véhicule circule à l’étranger et en Suisse donne droit à
 la moitié du remboursement.
+
+16
+
+O relative à une redevance sur le trafic des poids lourds
+
+641.811
+
 2 Les
 
 demandes de remboursement, accompagnées des fiches de contrôle des
@@ -1207,7 +1184,7 @@ douanes peut exiger d’autres moyens de preuve.
 
 3 Les montants inférieurs à 50 francs par demande ne sont pas remboursés.
 
-Art. 33a51
+Art. 33a52
 
 Remboursement en cas de location pour l’armée ou la protection
 civile
@@ -1257,10 +1234,12 @@ d.
 une année.
 
 2 Le justificatif de paiement est constitué par une quittance de l’Administration des
-
 douanes. Sur demande, le conducteur doit la présenter aux organes de contrôle.
+3 Les personnes assujetties à la redevance qui ne disposent pas d’un justificatif de
 
-51
+paiement valable doivent s’annoncer à un office douanier desservi.
+
+52
 
 Introduit par le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016
 (RO 2016 513).
@@ -1268,13 +1247,9 @@ Introduit par le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 
 17
 
 641.811
+Art. 35
 
 Impôts
-
-3 Les personnes assujetties à la redevance qui ne disposent pas d’un justificatif de
-
-paiement valable doivent s’annoncer à un office douanier desservi.
-Art. 35
 
 Calcul de la redevance
 
@@ -1306,7 +1281,7 @@ Responsabilité solidaire
 
 Art. 36
 
-Personnes solidairement responsables52
+Personnes solidairement responsables53
 
 1 Outre le détenteur, sont solidairement responsables du paiement de la redevance,
 
@@ -1316,15 +1291,9 @@ a.
 le détenteur d’un véhicule tracteur pour une remorque tractée appartenant à
 une tierce personne;
 
-b.53 le détenteur d’une remorque, lorsque le détenteur du véhicule tracteur est
+b.54 le détenteur d’une remorque, lorsque le détenteur du véhicule tracteur est
 insolvable ou qu’il a été mis en demeure sans effet: compte tenu du poids
 total de la remorque pour les kilomètres parcourus avec cette dernière;
-
-52
-53
-
-18
-
 c.
 
 les associés d’une société simple, en nom collectif ou en commandite, dans
@@ -1340,6 +1309,18 @@ e.
 pour la redevance due par une personne morale transférant son siège à
 l’étranger sans liquidation: les organes personnellement, jusqu’à concurrence du montant de l’actif net de la personne morale.
 
+1bis Outre le détenteur, sont solidairement responsables du paiement de la redevance
+ainsi que des intérêts et émoluments éventuels, sous réserve des art. 36a et 36b:
+
+a.
+
+53
+54
+
+18
+
+le propriétaire, le loueur ou le donneur de leasing d’un véhicule tracteur,
+lorsque le détenteur du véhicule est insolvable ou qu’il a été mis en demeure
 Introduit par le ch. I de l’O du 7 mars 2008, en vigueur depuis le 1er avr. 2008
 (RO 2008 769).
 Nouvelle teneur selon le ch. I de l’O du 7 mars 2008, en vigueur depuis le 1er avr. 2008
@@ -1349,28 +1330,20 @@ O relative à une redevance sur le trafic des poids lourds
 
 641.811
 
-1bis Outre le détenteur, sont solidairement responsables du paiement de la redevance
-ainsi que des intérêts et émoluments éventuels, sous réserve des art. 36a et 36b:
-
-a.
-
-le propriétaire, le loueur ou le donneur de leasing d’un véhicule tracteur,
-lorsque le détenteur du véhicule est insolvable ou qu’il a été mis en demeure
 sans effet: compte tenu du poids total du véhicule tracteur pour les kilomètres parcourus avec ce dernier;
-
 b.
 
 le propriétaire, le loueur ou le donneur de leasing d’une remorque, lorsque le
 détenteur du véhicule est insolvable ou qu’il a été mis en demeure sans effet:
 compte tenu du poids total de la remorque pour les kilomètres parcourus
-avec cette dernière.54
+avec cette dernière.55
 
 2 Les personnes assujetties à la redevance et les personnes solidairement responsa-
 
 bles doivent conserver toutes les pièces comptables déterminantes, conformément à
-l’art. 962 du code des obligations55. Si la créance de redevance n’est pas encore
+l’art. 962 du code des obligations56. Si la créance de redevance n’est pas encore
 prescrite à l’expiration du délai de conservation, les documents doivent être conservés jusqu’à l’échéance du délai de prescription.
-Art. 36a56
+Art. 36a57
 
 Demande à la Direction générale des douanes
 
@@ -1380,7 +1353,7 @@ personne solidairement responsable au sens de l’art. 36, al. 1bis, qui désire
 remettre un véhicule tracteur ou une remorque (véhicule) à un tiers pour utilisation
 peut, dans le cadre de la conclusion du contrat, demander à la Direction générale des
 douanes si le tiers (partie contractante), ou le détenteur du véhicule s’il ne s’agit pas
-de la même personne, est insolvable ou a été mis en demeure sans effet.57
+de la même personne, est insolvable ou a été mis en demeure sans effet.58
 2 La demande doit comporter:
 
 a.
@@ -1401,10 +1374,16 @@ en demeure sans effet, la Direction générale des douanes, dans sa réponse, at
 l’attention du requérant sur le fait que celui-ci, du fait de la conclusion du contrat et
 pour le véhicule concerné, devient solidairement responsable du paiement des redevances dues à partir de ce moment ainsi que des intérêts et émoluments éventuels.
 
-54
-55
+Art. 36b59
+
+Communication ultérieure de la Direction générale des douanes
+
+Si la Direction générale des douanes constate, après la mise en circulation du véhicule visé à l’art. 36a, al. 2, let. b, que le détenteur est insolvable ou a été mis en
+demeure sans effet et qu’elle envisage d’actionner la personne solidairement respon55
 56
 57
+58
+59
 
 Introduit par le ch. I de l’O du 7 mars 2008, en vigueur depuis le 1er avr. 2008
 (RO 2008 769).
@@ -1413,18 +1392,16 @@ Introduit par le ch. I de l’O du 7 mars 2008, en vigueur depuis le 1er avr. 20
 (RO 2008 769).
 Nouvelle teneur selon le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016
 (RO 2016 513).
+Introduit par le ch. I de l’O du 7 mars 2008, en vigueur depuis le 1er avr. 2008
+(RO 2008 769).
 
 19
 
 641.811
-Art. 36b58
 
 Impôts
 
-Communication ultérieure de la Direction générale des douanes
-
-Si la Direction générale des douanes constate, après la mise en circulation du véhicule visé à l’art. 36a, al. 2, let. b, que le détenteur est insolvable ou a été mis en
-demeure sans effet et qu’elle envisage d’actionner la personne solidairement responsable au sens de l’art. 36, al. 1bis, elle informe cette personne par écrit que celle-ci
+sable au sens de l’art. 36, al. 1bis, elle informe cette personne par écrit que celle-ci
 est solidairement responsable du paiement des redevances futures ainsi que des
 intérêts et émoluments éventuels concernant ce véhicule:
 a.
@@ -1452,31 +1429,42 @@ Répartition de la part des cantons
 
 1 10 % de la part des cantons sont attribués conformément à l’art. 14, al. 1, de la loi
 
-du 6 octobre 2006 sur le fonds d’infrastructure59.60
+du 6 octobre 2006 sur le fonds d’infrastructure60.61
 2 Conformément à l’art. 39, 13,5 % de la part des cantons sont d’abord attribués aux
 
 cantons comportant des régions de montagne et des régions périphériques. Font
 partie des régions de montagne et des régions périphériques, les régions au sens de
-l’annexe 2.61
+l’annexe 2.62
 3 Les 76,5 % restants de la part des cantons sont répartis entre tous les cantons selon
 
-la clé de répartition de l’art. 40.62
+la clé de répartition de l’art. 40.63
 4 La répartition et l’affectation des moyens supplémentaires dont les cantons dispo-
 
 sent après l’augmentation de la redevance à partir de 2008 sont régies par l’art. 14 de
-la loi du 6 octobre 2006 sur le fonds d’infrastructure.63
+la loi du 6 octobre 2006 sur le fonds d’infrastructure.64
+Art. 39
 
-58
-59
+Répartition aux cantons comportant des régions de montagne et des
+régions périphériques
+
+1 Sont déterminantes pour le calcul les répercussions sur:
+
 60
 61
 62
 63
+64
 
 20
 
-Introduit par le ch. I de l’O du 7 mars 2008, en vigueur depuis le 1er avr. 2008
-(RO 2008 769).
+a.
+
+la population dans les régions de montagne et les régions périphériques;
+
+b.
+
+l’économie dans les régions de montagne et les régions périphériques;
+
 RS 725.13
 Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 4333).
@@ -1489,30 +1477,15 @@ Introduit par le ch. I de l’O du 12 sept. 2007, en vigueur depuis le 1er janv.
 
 O relative à une redevance sur le trafic des poids lourds
 
-Art. 39
+c.
 
 641.811
-
-Répartition aux cantons comportant des régions de montagne et des
-régions périphériques
-
-1 Sont déterminantes pour le calcul les répercussions sur:
-
-a.
-
-la population dans les régions de montagne et les régions périphériques;
-
-b.
-
-l’économie dans les régions de montagne et les régions périphériques;
-
-c.
 
 les entreprises de transport routier de marchandises dans ces régions.
 
 2 Ces trois indicateurs sont pondérés de manière identique.
 3 Le calcul est effectué périodiquement, mais au minimum tous les dix ans, selon le
-modèle de l’annexe 3.64
+modèle de l’annexe 3.65
 
 Art. 40
 
@@ -1520,7 +1493,7 @@ Clé de répartition pour la part restante
 
 1 Le solde de la part du produit net revenant aux cantons leur est réparti de la
 
-manière suivante (cf. annexe 4, modèle de calcul):65
+manière suivante (cf. annexe 4, modèle de calcul):66
 a.
 
 20 % d’après la longueur des routes:
@@ -1543,12 +1516,6 @@ d.
 2 Sont déterminants pour établir la longueur des routes les chiffres les plus récents
 
 relatifs:
-
-64
-65
-66
-67
-
 a.
 
 au réseau des routes nationales, à l’exception des tronçons qui ne sont pas en
@@ -1557,14 +1524,27 @@ service et qui ne remplacent pas de routes principales;
 b.
 
 au réseau des routes principales selon l’annexe 2 de l’ordonnance du 7 novembre 2007 concernant l’utilisation de l’impôt sur les huiles minérales à
-affectation obligatoire (OUMin)66;
+affectation obligatoire (OUMin)67;
 
 c.
 
 aux routes cantonales, déduction faite des routes principales et des routes
 nationales planifiées remplaçant des routes principales, ainsi qu’aux autres
 routes ouvertes au trafic motorisé selon les relevés de l’Office fédéral de la
-statistique.67
+statistique.68
+
+3 L’art. 30 OUMin s’applique aux charges routières.69
+4 Sont déterminants pour établir la population résidente les chiffres du dernier relevé
+
+de la population résidente moyenne.70
+65
+66
+67
+68
+
+69
+
+70
 
 Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 4333).
@@ -1574,6 +1554,12 @@ RS 725.116.21
 Nouvelle teneur selon l’art. 35 de l’O du 7 nov. 2007 concernant l’utilisation de l’impôt
 sur les huiles minérales à affectation obligatoire, en vigueur depuis le 1er janv. 2008
 (RO 2007 5987).
+Nouvelle teneur selon l’art. 35 de l’O du 7 nov. 2007 concernant l’utilisation de l’impôt
+sur les huiles minérales à affectation obligatoire, en vigueur depuis le 1er janv. 2008
+(RO 2007 5987).
+Introduit par l’art. 35 de l’O du 7 nov. 2007 concernant l’utilisation de l’impôt sur les
+huiles minérales à affectation obligatoire, en vigueur depuis le 1er janv. 2008
+(RO 2007 5987).
 
 21
 
@@ -1581,14 +1567,10 @@ sur les huiles minérales à affectation obligatoire, en vigueur depuis le 1er j
 
 Impôts
 
-3 L’art. 30 OUMin s’applique aux charges routières.68
-4 Sont déterminants pour établir la population résidente les chiffres du dernier relevé
-
-de la population résidente moyenne.69
 5 S’agissant de l’imposition par les cantons du trafic automobile, l’indice total des
 
 impôts sur les véhicules à moteur est déterminant. L’Administration fédérale des
-contributions établit cet indice chaque année.70
+contributions établit cet indice chaque année.71
 
 Chapitre 8
 
@@ -1612,7 +1594,7 @@ ordonner la vérification des instruments de mesure.
 d’exécution. Sur demande de ces dernières, il faut leur donner tous les renseignements, leur présenter tous les livres, papiers d’affaires et documents et les autoriser à
 prendre connaissance de toutes les données électroniques ayant de l’importance pour
 l’exécution de la redevance.
-Art. 4271
+Art. 4272
 
 Installations de contrôle
 
@@ -1624,23 +1606,19 @@ Sauvegarde des preuves
 
 Les autorités d’exécution retiennent les objets susceptibles de servir de preuves dans
 la procédure pénale à l’intention de l’autorité de poursuite pénale compétente.
+Art. 44
 
-68
+Exclusion de la responsabilité
 
-69
-
-70
+Les moins-values et les frais résultant des contrôles ne donnent pas lieu à une
+indemnisation.
 
 71
 
+72
+
 22
 
-Nouvelle teneur selon l’art. 35 de l’O du 7 nov. 2007 concernant l’utilisation de l’impôt
-sur les huiles minérales à affectation obligatoire, en vigueur depuis le 1er janv. 2008
-(RO 2007 5987).
-Introduit par l’art. 35 de l’O du 7 nov. 2007 concernant l’utilisation de l’impôt sur les
-huiles minérales à affectation obligatoire, en vigueur depuis le 1er janv. 2008
-(RO 2007 5987).
 Introduit par l’art. 35 de l’O du 7 nov. 2007 concernant l’utilisation de l’impôt sur les
 huiles minérales à affectation obligatoire, en vigueur depuis le 1er janv. 2008
 (RO 2007 5987).
@@ -1648,15 +1626,6 @@ Nouvelle teneur selon le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1
 (RO 2016 513).
 
 O relative à une redevance sur le trafic des poids lourds
-
-Art. 44
-
-641.811
-
-Exclusion de la responsabilité
-
-Les moins-values et les frais résultant des contrôles ne donnent pas lieu à une
-indemnisation.
 
 Chapitre 9
 Section 1
@@ -1668,6 +1637,8 @@ Art. 45
 
 Généralités
 
+641.811
+
 1 Les autorités cantonales d’exécution communiquent à l’Administration des doua-
 
 nes au fur et à mesure les données nécessaires à la perception de la redevance.
@@ -1676,7 +1647,7 @@ nes au fur et à mesure les données nécessaires à la perception de la redevan
 4 Pour les charges spéciales, notamment pour le retrait des plaques de contrôle et les
 
 mises en demeure, les autorités d’exécution perçoivent des émoluments selon leurs
-propres dispositions.72
+propres dispositions.73
 5 Les autorités d’exécution doivent être indemnisées pour le travail qu’elles accomplissent en exécution de la LRPL et de la présente ordonnance. Le DFF règle les
 dispositions de détail.
 6 Dans la mesure où la LRPL et la présente ordonnance n’en disposent pas autre-
@@ -1705,19 +1676,9 @@ assujetties à la redevance dans le but de simplifier la fixation de la redevanc
 notamment au sujet de:
 a.
 
-72
-
 la procédure de déclaration;
 
-Nouvelle teneur selon le ch. I de l’O du 7 mars 2008, en vigueur depuis le 1er avr. 2008
-(RO 2008 769).
-
-23
-
-641.811
 b.
-
-Impôts
 
 l’imposition de personnes assujetties à la redevance pour lesquelles plusieurs
 autorités d’exécution sont compétentes.
@@ -1725,7 +1686,18 @@ autorités d’exécution sont compétentes.
 2 Les accords concernant des véhicules suisses sont conclus après entente avec les
 
 autorités cantonales compétentes, dans la mesure où celles-ci sont touchées.
+
+73
+
+Nouvelle teneur selon le ch. I de l’O du 7 mars 2008, en vigueur depuis le 1er avr. 2008
+(RO 2008 769).
+
+23
+
+641.811
 Art. 48
+
+Impôts
 
 Fourniture de sûretés
 
@@ -1744,7 +1716,7 @@ la personne assujettie à la redevance est en retard de paiement.
 
 mesure, le montant à garantir et l’office qui accepte les sûretés; elle est réputée
 ordonnance de séquestre au sens de l’art. 274 de la loi fédérale du 11 avril 1889 sur
-la poursuite pour dettes et la faillite73.
+la poursuite pour dettes et la faillite74.
 3 Le recours contre des décisions relatives à la constitution d’une garantie est régi
 
 par l’art. 23 LRPL. Le recours n’a pas d’effet suspensif.
@@ -1759,7 +1731,7 @@ douanes, selon les instructions de cette dernière. Un bouclement définitif doi
 établi à la fin de l’année comptable.
 3 L’année comptable est l’année civile.
 
-Art. 5074
+Art. 5075
 
 Retard de paiement
 
@@ -1782,18 +1754,11 @@ proportionnalité compte tenu des circonstances.
 
 pés ou des fournitures de sûretés sont omis ou si des mesures de garantie ordonnées
 par les autorités d’exécution ne sont pas mises en œuvre par le détenteur, l’Administration des douanes peut:
-73
+
 74
+75
 
 24
-
-RS 281.1
-Nouvelle teneur selon le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016
-(RO 2016 513).
-
-O relative à une redevance sur le trafic des poids lourds
-
-641.811
 
 a.
 
@@ -1804,7 +1769,15 @@ b.
 séquestrer le véhicule, pour autant que cela soit conforme au principe de la
 proportionnalité compte tenu des circonstances.
 
-Art. 50a75
+RS 281.1
+Nouvelle teneur selon le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016
+(RO 2016 513).
+
+O relative à une redevance sur le trafic des poids lourds
+
+Art. 50a76
+
+641.811
 
 Refus et retrait du permis de circulation et des plaques de contrôle
 
@@ -1828,7 +1801,7 @@ Art. 51
 Révision
 
 La révision de décisions et de décisions sur recours s’opère conformément aux
-art. 66 à 68 de la loi fédérale du 20 décembre 1968 sur la procédure administrative76.
+art. 66 à 68 de la loi fédérale du 20 décembre 1968 sur la procédure administrative77.
 Art. 52
 
 Remise de la redevance
@@ -1860,19 +1833,6 @@ des directions d’arrondissement des douanes pour les autres véhicules étrang
 d’une demande de remise, la procédure de recours est suspendue jusqu’à ce que la
 demande de remise ait fait l’objet d’une décision définitive.
 
-75
-76
-
-Introduit par le ch. I de l’O du 7 mars 2008, en vigueur depuis le 1er avr. 2008
-(RO 2008 769).
-RS 172.021
-
-25
-
-641.811
-
-Impôts
-
 Section 3
 
 Protection des données
@@ -1884,9 +1844,22 @@ Collecte des données
 1 L’Administration des douanes collecte les données d’identité et les adresses des
 
 personnes assujetties ainsi que leurs relations financières.
-2 Ces données transmises par les autorités cantonales d’exécution et par les bureaux
+76
+77
 
+Introduit par le ch. I de l’O du 7 mars 2008, en vigueur depuis le 1er avr. 2008
+(RO 2008 769).
+RS 172.021
+
+25
+
+641.811
+
+Impôts
+
+2 Ces données transmises par les autorités cantonales d’exécution et par les bureaux
 de douane sont traitées de manière centralisée par l’Administration des douanes.
+
 Art. 54
 
 Sécurité des données
@@ -1926,10 +1899,6 @@ Le détenteur a accès aux données enregistrées par l’appareil de saisie. Fo
 les abus relevant de la législation concernant la redevance sur le trafic des poids
 lourds.
 
-26
-
-O relative à une redevance sur le trafic des poids lourds
-
 Section 4
 
 Abrogation et modification du droit en vigueur
@@ -1938,24 +1907,35 @@ Art. 58
 
 Abrogation du droit en vigueur
 
-641.811
-
 Sont abrogées:
+
+78
+79
+
+26
+
 a.
 
 l’ordonnance du 23 décembre 1999 sur le montage d’appareils, durant
 l’année 2000, pour l’exécution de la loi relative à une redevance sur le trafic
-des poids lourds77;
+des poids lourds78;
 
 b.
 
-l’ordonnance du 25 juin 1997 relative aux gares de transbordement du transport combiné78.
+l’ordonnance du 25 juin 1997 relative aux gares de transbordement du transport combiné79.
+
+[RO 2000 341 937]
+[RO 1997 1633, 1998 1648 2051]
+
+O relative à une redevance sur le trafic des poids lourds
 
 Art. 59
 
+641.811
+
 Modification du droit en vigueur
 
-…79
+…80
 
 Section 5
 
@@ -1969,43 +1949,21 @@ Les véhicules suisses et étrangers soumis à la redevance sur le trafic des po
 liée aux prestations, ainsi que les véhicules étrangers soumis à la redevance forfaitaire sur le trafic des poids lourds qui passent directement de l’étranger aux vallées
 de Samnaun et de Sampuoir, sont exonérés de la redevance sur le trafic des poids
 lourds jusqu’à l’ouverture d’un bureau de douane sur le territoire de ces vallées.
-Art. 6180
+Art. 6181
 
 Utilisation de l’appareil de saisie
 
 Les appareils de saisie remis gratuitement par la Direction générale des douanes ne
 peuvent être ni offerts, ni vendus, ni loués, ni prêtés. Les infractions font l’objet
 d’une amende de 5000 francs au plus.
-Art. 6281
-Art. 62a82
+Art. 6282
+Art. 62a83
 
 Véhicules de la catégorie de redevance 2
 
 Les véhicules de la catégorie de redevance 2 (EURO 3) sont imposés selon le taux
 de la catégorie de redevance 3 jusqu’au 31 décembre 2008.
-
-77
-78
-79
-80
-81
-82
-
-[RO 2000 341 937]
-[RO 1997 1633, 1998 1648 2051]
-Les mod. peuvent être consultées au RO 2000 1170.
-Nouvelle teneur selon le ch. I de l’O du 15 sept. 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 4525).
-Abrogé par le ch. I de l’O du 15 sept. 2004, avec effet au 1er janv. 2005 (RO 2004 4525).
-Introduit par le ch. I de l’O du 12 sept. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 4695).
-
-27
-
-641.811
-Art. 62b83
-
-Impôts
+Art. 62b84
 
 Responsabilité solidaire
 
@@ -2019,178 +1977,222 @@ Entrée en vigueur
 
 Art. 63
 La présente ordonnance entre en vigueur le 1er janvier 2001.
-
+80
+81
+82
 83
+84
 
-28
-
+Les mod. peuvent être consultées au RO 2000 1170.
+Nouvelle teneur selon le ch. I de l’O du 15 sept. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 4525).
+Abrogé par le ch. I de l’O du 15 sept. 2004, avec effet au 1er janv. 2005 (RO 2004 4525).
+Introduit par le ch. I de l’O du 12 sept. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 4695).
 Introduit par le ch. I de l’O du 7 mars 2008, en vigueur depuis le 1er avr. 2008
 (RO 2008 769 1653).
 
-O relative à une redevance sur le trafic des poids lourds
-
-641.811
-Annexe 184
-(art. 14)
-
-Catégories de redevances
-Les titres et références complets des prescriptions légales de l’UE ainsi que les titres
-des règlements ECE et leurs compléments sont énumérés dans l’annexe 2 OETV85.
-Les offices où il est possible de consulter les règlements ECE et auprès desquels il
-est possible de se les procurer sont énumérés à l’art. 3a, al. 2, OETV.
-
-a. Voitures automobiles lourdes (poids total > 3,5 t)
-Catégorie de redevance 1:
-EURO I, EURO 0 et antérieur
-EURO II/EURO 2
-Prescriptions concernant les gaz d’échappement
-
-– Norme A (OEV 286 à partir du 1.10.1993) avec les valeurs limites ci-après:
-CO ≤ 4,0 / HC ≤ 1,1 / NOx ≤ 7,0 g/kWh
-particules ≤ 0,15 / particules ≤ 0,25 g/kWh
-pour les moteurs ≤ 0,7 l/cyl. et > 3000/min
-– Directive 88/77/CEE
-dans la version de la directive 91/542/CEE, valeurs limites fixées à la ligne B ou
-dans la version de la directive 96/1/CE
-– Directive 70/220/CEE dans la version de la directive 96/69/CE
-– Règlement ECE no 49, amendement 02, valeurs limites fixées à la ligne B
-– Règlement ECE no 83, amendement 04
-La catégorie de redevance 1 s’applique aux véhicules qui ne remplissent les critères
-ni de la catégorie de redevance 2 ni de la catégorie de redevance 3.
-
-84
-85
-86
-
-Nouvelle teneur selon le ch. II al. 1 de l’O du 23 nov. 2011 (RO 2011 5947). Mise à jour
-selon le ch. II de l’O du 1er juin 2012, en vigueur depuis le 1er juil. 2012 (RO 2012 3423).
-RS 741.41
-O du 22 oct. 1986 sur les émissions de gaz d’échappement des voitures automobiles
-lourdes (RO 1986 1866, 1987 223, 1989 496, 1993 240, 1994 167, 1995 4425).
-
-29
+27
 
 641.811
 
 Impôts
 
-Catégorie de redevance 2:
-EURO III/EURO 3
-Prescriptions concernant les gaz d’échappement
+Annexe 185
+(art. 14)
 
-– Directive 88/77/CEE dans la version de la directive 1999/96/CE, valeurs limites
-fixées à la ligne A ou dans la version de la directive 2001/27/CE, valeurs limites
-fixées à la ligne A (y compris les moteurs à gaz)
-– Directive 70/220/CEE dans la version de la directive 98/69/CE, valeurs limites
-fixées à la ligne A
-– Règlement ECE no 49, amendement 03, valeurs limites fixées à la ligne A ou
-amendement 04, valeurs limites fixées à la ligne A (y compris les moteurs à gaz)
-– Règlement ECE no 83, amendement 05, valeurs limites fixées à la ligne A
+Catégories de redevances
+Les titres complets et les références du droit de l’UE ainsi que les titres des règlements UNECE et leurs compléments sont mentionnés à l’annexe 2 OETV86.
+Le service où peuvent être consultés et obtenus les règlements de l’UNECE est
+mentionné à l’art. 3a, al. 2, OETV.
 
-Catégorie de redevance 3:
-EURO IV, EURO V, EURO VI et ultérieur / EURO 4, EURO 5, EURO 6 et ultérieur
-Prescriptions concernant les gaz d’échappement
+1
+1.1
 
-– Directive 88/77/CEE dans la version de la directive 1999/96/CE, valeurs limites
-fixées à la ligne B1 et suivantes ou dans la version de la directive 2001/27/CE,
-valeurs limites fixées à la ligne B1 (y compris les moteurs à gaz) et suivantes
-– Directive 70/220/CEE dans la version de la directive 98/69/CE, valeurs limites
-fixées à la ligne B
-– Directive 2005/55/CE dans sa version d’origine
-– Règlement (CE) no 595/2009 dans la version du règlement (UE) no 582/2011
-– Règlement (CE) no 715/2007 dans la version du règlement (CE) no 692/2008
-– Règlement ECE no 49, amendement 03, valeurs limites fixées à la ligne B1 et
-suivantes ou amendement 04, valeurs limites fixées à la ligne B1 (y compris les
-moteurs à gaz) ou amendement 05, valeurs limites fixées à la ligne B1
-– Règlement ECE no 49, amendement 06
-– Règlement ECE no 83, amendement 05, valeurs limites fixées à la ligne B
-– Règlement ECE no 83, amendement 06
-Restent classées dans la catégorie de redevance 3:
+Voitures automobiles lourdes (poids total > 3,5 t)
+Catégorie de redevance 1
+–
+–
+–
 
-30
+85
+86
+87
 
-a.
+28
 
-les classes d’émission EURO IV/4: au moins jusqu’en octobre 2013;
+EURO I / EURO 1, EURO 0 et antérieur
+EURO II / EURO 2
+EURO III / EURO 3
+Les prescriptions sur les gaz d’échappement déterminantes sont énumérées ci-après:
+– norme A (OEV 287 à partir du 1.10.1993) avec les valeurs limites
+ci-après: CO ≤ 4,0 / HC ≤ 1,1 / NOx ≤ 7,0 g/kWh / particules
+≤ 0,15 / particules ≤ 0,25 g/kWh pour les moteurs ≤ 0,7 l/cyl. et
+> 3000/min
+– directive 88/77/CEE dans la version de la directive 91/542/CEE,
+valeurs limites fixées à la ligne B ou dans la version de la directive
+96/1/CE
+– directive 70/220/CEE dans la version de la directive 96/69/CE
+– directive 88/77/CEE dans la version de la directive 1999/96/CE,
+valeurs limites fixées à la ligne A ou dans la version de la directive
+2001/27/CE, valeurs limites fixées à la ligne A (y compris les moteurs à gaz)
+– directive 70/220/CEE dans la version de la directive 98/69/CE, valeurs limites fixées à la ligne A
+– règlement UNECE no 49, amendement 02, valeurs limites fixées à
+la ligne B
+– règlement UNECE no 83, amendement 04
+– règlement UNECE no 49, amendement 03, valeurs limites fixées à
+la ligne A ou amendement 04, valeurs limites fixées à la ligne A (y
+compris les moteurs à gaz)
+– règlement UNECE no 83, amendement 05, valeurs limites fixées à
+la ligne A
 
-b.
-
-les classes d’émission EURO V/5: au moins jusqu’en octobre 2016.
+Nouvelle teneur selon le ch. II de l’O du 23 sept. 2016, en vigueur depuis le
+1er janv. 2017 (RO 2016 3275).
+RS 741.41
+O du 22 oct. l986 sur les émissions de gaz d’échappement des voitures automobiles
+lourdes (RO 1986 1866, 1987 223, 1989 496, 1993 240, 1994 167, 1995 4425).
 
 O relative à une redevance sur le trafic des poids lourds
 
 641.811
 
-b. Voitures automobiles légères (poids total  3,5 t)
-Catégorie de redevance 1:
-EURO 1, EURO 0 et antérieur
-EURO 2/EURO II
-Prescriptions concernant les gaz d’échappement
+La catégorie de redevance 1 s’applique aux véhicules qui ne remplissent pas les critères de la catégorie de redevance 2 ni ceux de la catégorie de redevance 3.
 
-– Directive 70/220/CEE dans la version de la directive 96/69/CE
-– Directive 88/77/CEE dans la version de la directive 91/542/CEE, valeurs limites
-fixées à la ligne B ou dans la version de la directive 96/1/CE
-– Règlement ECE no 83, amendement 04
-– Règlement ECE no 49, amendement 02, valeurs limites fixées à la ligne B
-La catégorie de redevance 1 s’applique aux véhicules qui ne remplissent les critères
-ni de la catégorie de redevance 2 ni de la catégorie de redevance 3.
+1.2
 
-Catégorie de redevance 2:
-EURO 3/EURO III
-Prescriptions concernant les gaz d’échappement
+Catégorie de redevance 2
+–
+–
 
-– Directive 70/220/CEE dans la version de la directive 98/69/CE, valeurs limites
-fixées à la ligne A
-– Directive 88/77/CEE dans la version de la directive 1999/96/CE, valeurs limites
-fixées à la ligne A ou dans la version de la directive 2001/27/CE, valeurs limites
-fixées à la ligne A
-– Règlement ECE no 83, amendement 05, valeurs limites fixées à la ligne A
-– Règlement ECE no 49, amendement 03, valeurs limites fixées à la ligne A ou
-amendement 04, valeurs limites fixées à la ligne A
+1.3
 
-Catégorie de redevance 3:
-EURO 4, EURO 5, EURO 6 et ultérieur / EURO IV, EURO V, EURO VI et ultérieur
-Prescriptions concernant les gaz d’échappement
+EURO IV / EURO 4
+EURO V / EURO 5
+Les prescriptions sur les gaz d’échappement déterminantes sont énumérées ci-après:
+– directive 88/77/CEE dans la version de la directive 1999/96/CE,
+valeurs limites fixées à la ligne B1 et suivantes ou dans la version
+de la directive 2001/27/CE, valeurs limites fixées à la ligne B1 (y
+compris les moteurs à gaz) et suivantes
+– directive 70/220/CEE dans la version de la directive 98/69/CE,
+valeurs limites fixées à la ligne B
+– Directive 2005/55/CE dans sa version d’origine
+– règlement (CE) no 715/2007 dans la version du règlement (CE) no
+692/2008, valeurs limites fixées au tableau 1
+– règlement UNECE no 49, amendement 03, valeurs limites fixées à
+la ligne B1 et suivantes ou amendement 04, valeurs limites fixées à
+la ligne B1 (y compris les moteurs à gaz) ou amendement 05,
+valeurs limites fixées à la ligne B1
+– règlement UNECE no 83, amendement 05, valeurs limites fixées à
+la ligne B
+– règlement UNECE no 83, amendement 06
 
-– Directive 70/220/CEE dans la version de la directive 98/69/CE, valeurs limites
-fixées à la ligne B
-– Directive 88/77/CEE dans la version de la directive 1999/96/CE, valeurs limites
-fixées à la ligne B1 et suivantes ou dans la version de la directive 2001/27/CE,
-valeurs limites fixées à la ligne B1 et suivantes
-– Directive 2005/55/CE dans la version d’origine
-– Règlement (CE) no 715/2007 dans la version du règlement (CE) no 692/2008
+Catégorie de redevance 3
+–
+
+EURO VI / EURO 6 et ultérieur
+Les prescriptions sur les gaz d’échappement déterminantes sont énumérées ci-après:
+– règlement (CE) no 595/2009 dans la version du règlement (UE)
+no 582/2011
+– règlement (CE) no 715/2007 dans la version du règlement (CE)
+no 692/2008, valeurs limites fixées au tableau 2
+– règlement UNECE no 49, amendement 06
+– règlement UNECE no 83, amendement 07
+La classe d’émission EURO VI / EURO 6 reste classée dans la catégorie de redevance 3 au moins jusqu’au 31 décembre 2020.
+
+29
+
+641.811
+
+2
+2.1
+
+Voitures automobiles légères (poids total  3,5 t)
+Catégorie de redevance 1
+–
+–
+–
+
+2.2
+
+EURO I / EURO 1, EURO 0 et antérieur
+EURO II / EURO 2
+EURO III / EURO 3
+Les prescriptions sur les gaz d’échappement déterminantes sont énumérées ci-après:
+– directive 70/220/CEE dans la version de la directive 96/69/CE
+– directive 88/77/CEE dans la version de la directive 91/542/CEE,
+valeurs limites fixées à la ligne B ou dans la version de la directive
+96/1/CE
+– règlement UNECE no 83, amendement 04
+– règlement UNECE no 49, amendement 02, valeurs limites fixées à
+la ligne B
+– directive 70/220/CEE dans la version de la directive 98/69/CE,
+valeurs limites fixées à la ligne A
+– directive 88/77/CEE dans la version de la directive 1999/96/CE,
+valeurs limites fixées à la ligne A ou dans la version de la directive
+2001/27/CE, valeurs limites fixées à la ligne A
+– règlement UNECE no 83, amendement 05, valeurs limites fixées à
+la ligne A
+– règlement UNECE no 49, amendement 03, valeurs limites fixées à
+la ligne A ou amendement 04, valeurs limites fixées à la ligne A
+La catégorie de redevance 1 s’applique aux véhicules qui ne remplissent pas les critères de la catégorie de redevance 2 ni ceux de la catégorie de redevance 3.
+
+Catégorie de redevance 2
+–
+–
+
+30
+
+Impôts
+
+EURO IV / EURO 4
+EURO V / EURO 5
+Les prescriptions sur les gaz d’échappement déterminantes sont énumérées ci-après:
+– directive 70/220/CEE dans la version de la directive 98/69/CE,
+valeurs limites fixées à la ligne B
+– directive 88/77/CEE dans la version de la directive 1999/96/CE,
+valeurs limites fixées à la ligne B1 et suivantes ou dans la version
+de la directive 2001/27/CE, valeurs limites fixées à la ligne B1 et
+suivantes
+– directive 2005/55/CE dans sa version d’origine
+– règlement (CE) no 715/2007 dans la version du règlement (CE)
+no 692/2008, valeurs limites fixées au tableau 1
+– règlement UNECE no 83, amendement 05, valeurs limites fixées à
+la ligne B
+– règlement UNECE no 83, amendement 06
+
+O relative à une redevance sur le trafic des poids lourds
+
+–
+
+2.3
+
+641.811
+
+règlement UNECE no 49, amendement 03, valeurs limites fixées à
+la ligne B1 et suivantes ou amendement 04, valeurs limites fixées à
+la ligne B1 et suivantes ou amendement 05, valeurs limites fixées à
+la ligne B1
+
+Catégorie de redevance 3
+–
+
+EURO VI / EURO 6 et ultérieur
+Les prescriptions sur les gaz d’échappement déterminantes sont énumérées ci-après:
+– règlement (CE) no 715/2007 dans la version du règlement (CE)
+no 692/2008, valeurs limites fixées au tableau 2
+– règlement (CE) no 595/2009 dans la version du règlement (UE)
+no 582/2011
+– règlement UNECE no 83, amendement 07
+– règlement UNECE no 49, amendement 06
+La classe d’émission EURO IV / EURO 6 reste classée dans la catégorie de redevance 3 au moins jusqu’au 31 décembre 2020.
+
 31
 
 641.811
 
 Impôts
 
-Prescriptions concernant les gaz d’échappement
-
-– Règlement (CE) no 595/2009 dans la version du règlement (UE) no 582/2011
-– Règlement ECE no 83, amendement 05, valeurs limites fixées à la ligne B
-– Règlement ECE no 83, amendement 06
-– Règlement ECE no 49, amendement 03, valeurs limites fixées à la ligne B1 et
-suivantes ou amendement 04, valeurs limites fixées à la ligne B1 et suivantes ou
-amendement 05, valeurs limites fixées à la ligne B1
-– Règlement ECE no 49, amendement 06
-Restent classées dans la catégorie de redevance 3:
-
-32
-
-a.
-
-les classes d’émission EURO 4/IV: au moins jusqu’en octobre 2013;
-
-b.
-
-les classes d’émission EURO 5/V: au moins jusqu’en octobre 2016.
-
-641.811
-
-O relative à une redevance sur le trafic des poids lourds
-
-Annexe 1a87
+Annexe 1a88
 (art. 14a)
 
 Exigences requises pour les voitures automobiles équipées
@@ -2209,8 +2211,8 @@ des classes d’émission EURO II/EURO 2 et EURO III/EURO 3 qui ont été
 équipées a posteriori d’un système de filtre à particules doivent respecter les
 valeurs limites d’émission de particules des voitures automobiles de la classe
 d’émission EURO IV/EURO 4.
-La liste des filtres88 de l’Office fédéral de l’environnement et l’aidemémoire de l’Office fédéral des routes concernant le montage subséquent de
-filtres à particules89 doivent par ailleurs être pris en considération.
+La liste des filtres89 de l’Office fédéral de l’environnement et l’aidemémoire de l’Office fédéral des routes concernant le montage subséquent de
+filtres à particules90 doivent par ailleurs être pris en considération.
 Les systèmes de filtre à particules montés dans les voitures automobiles
 immatriculées à l’étranger des classes d’émission EURO II/EURO 2 et
 EURO III/EURO 3 doivent atteindre le même niveau de réduction des émissions de particules que les systèmes de filtre à particules montés dans les
@@ -2218,9 +2220,11 @@ voitures automobiles immatriculées en Suisse.
 
 c.
 
-87
 88
 89
+90
+
+32
 
 Il faut prouver que le système de filtre à particules satisfait aux exigences
 définies à la let. b. Cette preuve est apportée par une inscription dans le permis de circulation ou dans le certificat d’immatriculation ou par une autre
@@ -2233,17 +2237,15 @@ Introduite par le ch. II al. 2 de l’O du 23 nov. 2011, en vigueur depuis le 1e
 www.bafu.admin.ch/partikelfilterliste/index.html?lang=fr
 Aide-mémoire du 4 avr. 2006 concernant le montage subséquent de filtres à particules
 
-33
-
 641.811
 
-Impôts
+O relative à une redevance sur le trafic des poids lourds
 
-Annexe 290
+Annexe 291
 (art. 38, al. 2)
 
-Communes appartenant aux régions de montagne et
-régions périphériques
+Communes appartenant aux régions de montagne
+et régions périphériques
 (Les calculs relatifs à la clé de répartition sont basés sur des données régionales
 agrégées)
 Code
@@ -2379,16 +2381,16 @@ Appenzell Rh.-Int.
 3001–3007, 3021–3025, 3031–3038, 3111
 3101–3105
 
-90
-
-34
+91
 
 Nouvelle teneur selon le ch. II al. 1 de l’O du 19 août 2009, en vigueur depuis le
 1er janv. 2010 (RO 2009 4333).
 
-O relative à une redevance sur le trafic des poids lourds
+33
 
 641.811
+
+Impôts
 
 Code
 
@@ -2574,13 +2576,13 @@ Jura
 6501–6511
 6701–6728, 6741–6759, 6771–6806
 
-35
+34
 
 641.811
 
-Impôts
+O relative à une redevance sur le trafic des poids lourds
 
-Annexe 391
+Annexe 392
 (art. 39, al. 3)
 
 Quote-parts des cantons à la redevance
@@ -2712,18 +2714,18 @@ Total
 55
 
 * Exemple de calcul
-91
-
-36
+92
 
 Nouvelle teneur selon le ch. II al. 1 de l’O du 19 août 2009, en vigueur depuis le
 1er janv. 2010 (RO 2009 4333).
 
+35
+
 641.811
 
-Redevance sur le trafic des poids lourds. O
+Impôts
 
-Annexe 492
+Annexe 493
 (art. 40, al. 1)
 
 Quote-parts des cantons à la redevance sur le trafic des poids lourds liée aux prestations*
@@ -2741,9 +2743,9 @@ GL
 ZG
 FR
 SO
-92
+93
 
-37
+36
 
 Routes
 nationales et
@@ -3002,7 +3004,7 @@ fr./hab.
 
 641.811
 
-Impôts
+O relative à une redevance sur le trafic des poids lourds
 
 Longueur des routes (20 %)
 
@@ -3132,7 +3134,7 @@ Total 4 025
 
 * Exemple de calcul
 
-38
+37
 
 69 606
 
@@ -3361,3 +3363,9 @@ fr./hab.
 8
 13
 276
+
+Impôts
+
+38
+
+641.811
