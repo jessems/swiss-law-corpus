@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "850.14"
 title: "Verordnung über die Bewilligung und Beaufsichtigung von Heimen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/14301/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/14305/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3433"
 format: "pdf"
 ---
@@ -16,21 +16,22 @@ format: "pdf"
 Verordnung
 über die Bewilligung und Beaufsichtigung von Heimen
 (Heimverordnung)
-Vom 25. September 2001 (Stand 1. Januar 2013)
+Vom 25. September 2001 (Stand 1. Januar 2017)
+
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 74 Absatz 2 der Kantonsverfassung1),
+gestützt auf § 74 Abs. 2 der Kantonsverfassung1),
 beschliesst:
 
 1 Allgemeine Bestimmungen
 § 1
 Regelungsbereich
 1
-Diese Verordnung vollzieht
+Diese Verordnung vollzieht:
 a.
-die eidgenössische Verordnung vom 19. Oktober 1977 2) über die Aufnahme von Pflegekindern (kurz: Pflegekinderverordnung) im Bereich der
-Heimpflege,
+die eidgenössische Verordnung vom 19. Oktober 1977 2) über
+die Aufnahme von Pflegekindern (kurz: Pflegekinderverordnung) im Bereich der Heimpflege;
 b.
-das Sozialhilfegesetz vom 21. Juni 2001 3) (SHG) im Bereich der Bewilligung und Aufsicht über Heime.
+das Sozialhilfegesetz (SHG) vom 21. Juni 20013) im Bereich der Bewilligung und Aufsicht über Heime.
 2
 Sie gilt nicht für Einrichtungen, die einer spezialgesetzlichen Heimaufsicht unterstehen.
 § 2
@@ -44,8 +45,7 @@ des Heimes, die Bewilligung an 2 natürliche Personen zur gemeinsamen, persönli
 3
 Die Bewilligung an eine juristische Person setzt voraus, dass:
 a.
-die Leitung des Heimes vertraglich 1 Person oder gemeinsam 2 Personen
-übertragen wird und dass
+die Leitung des Heimes vertraglich 1 Person oder gemeinsam 2 Personen übertragen wird und dass
 b.
 diese Personen die fachlichen und persönlichen Voraussetzungen für die
 Bewilligung erfüllen.
@@ -74,8 +74,8 @@ verbinden.
 § 4*
 Beratung
 1
-Die Bewilligungsbehörden beraten auf Verlangen private und kommunale Träger von Heimen bei der Planung neuer Institutionen und bei konzeptionellen
-Fragen.
+Die Bewilligungsbehörden beraten auf Verlangen private und kommunale
+Träger von Heimen bei der Planung neuer Institutionen und bei konzeptionellen Fragen.
 § 5
 Rechte der aufgenommen Personen
 1
@@ -112,12 +112,15 @@ GS 34.0278
 § 7
 Bewilligungs- und Aufsichtsbehörde (§ 26 Abs. 1 SHG)
 1
-Zuständige Behörde im Sinne von Artikel 2 Absatz 2 Buchstabe a der eigenössischen Pflegekinderverordnung1) ist für die Bewilligung und die Aufsicht eines Heims für Kinder und Jugendliche das Amt für Kind, Jugend und Behinder tenangebote (kurz: Amt). *
+Zuständige Behörde im Sinne von Art. 2 Abs. 2 Bst. a der eigenössischen
+Pflegekinderverordnung1) ist für die Bewilligung und die Aufsicht eines Heims
+für Kinder und Jugendliche das Amt für Kind, Jugend und Behindertenangebote (kurz: Amt). *
 2
 ... *
 3
 Das Amt kann bei Heimen für Kinder und Jugendliche mit ausserkantonalem
-Trägerschaftssitz seine Aufsichtsaufgaben an die zuständige Behörde des Sitzkantons übertragen. *
+Trägerschaftssitz seine Aufsichtsaufgaben an die zuständige Behörde des
+Sitzkantons übertragen. *
 
 3 Heime für Erwachsene
 § 8*
@@ -143,7 +146,8 @@ der §§ 6 oder 8 im Besitze einer Bewilligung sind.
 § 9
 Fachliche Anforderungen (§ 26 Abs. 2 SHG)
 1
-Die fachlichen Anforderungen zur Führung eines Heimes für Erwachsene umfassen ein Heimkonzept sowie die fachliche und persönliche Eignung der heimleitenden Person oder Personen.
+Die fachlichen Anforderungen zur Führung eines Heimes für Erwachsene umfassen ein Heimkonzept sowie die fachliche und persönliche Eignung der
+heimleitenden Person oder Personen.
 2
 Das Heimkonzept bezeichnet:
 a.
@@ -193,8 +197,9 @@ müssen den Bedürfnissen der aufzunehmenden Personen entsprechen und
 dem Heimzweck dienen.
 4
 In Heimen für behinderte Erwachsene sind die Rahmenrichtlinien zu den
-Qualitätsanforderungen der Interkantonalen Vereinbarung vom 13. Dezember
-20021) für soziale Einrichtungen (IVSE) in Bezug auf die Räumlichkeiten einzuhalten. In Altbauten darf bei besonderen Gründen davon abgewichen werden. *
+Qualitätsanforderungen der Interkantonalen Vereinbarung vom 13. Dezember 20021) für soziale Einrichtungen (IVSE) in Bezug auf die Räumlichkeiten
+einzuhalten. In Altbauten darf bei besonderen Gründen davon abgewichen
+werden. *
 § 11
 Bauliche Anforderungen (§ 26 Abs. 2 SHG)
 1
@@ -204,7 +209,6 @@ Meldung von Änderungen
 1
 Die heimleitende Person hat beabsichtige Änderungen, die eine Bewilligungsvoraussetzung betreffen können, unverzüglich der Bewilligungsbehörde zu
 melden.
-
 1) GS 35.726 SGS 855.2
 
 * Änderungstabellen am Schluss des Erlasses
@@ -214,6 +218,8 @@ GS 34.0278
 5
 
 850.14
+
+2
 
 Meldepflichtig sind insbesondere:
 a.
@@ -225,8 +231,6 @@ Wechsel des Bewilligungsinhabers oder der heimleitenden Person oder
 Personen;
 d.
 massgebliche Änderungen bei den Räumlichkeiten.
-2
-
 3.2 Betriebsführung
 § 13
 Verzeichnis der aufgenommenen Personen
@@ -271,10 +275,8 @@ GS 34.0278
 Bewilligungsbehörden
 1
 Bewilligungsbehörde ist:
-a. * das Amt für diejenigen Heime, die überwiegend Personen mit einer Behinderung betreuen, gemäss den Definitionen der Institutionen des Bundesgesetzes1) über die Institutionen zur Förderung der Eingliederung von
-invaliden Personen (IFEG);
-b. * der kantonsärztliche Dienst für diejenigen Heime, in denen eine stationäre
-Therapie oder Rehabilitation für alkohol- oder drogenkranke Personen angeboten wird;
+a. * …
+b. * der kantonsärztliche Dienst für diejenigen Heime, in denen eine stationäre Therapie oder Rehabilitation für alkohol- oder drogenkranke Personen angeboten wird;
 c.
 das kantonale Sozialamt für die übrigen Heime.
 2
@@ -289,8 +291,6 @@ Die Bewilligungsbehörden koordinieren ihre Tätigkeiten.
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
-
-1) Bbl 2005 6029
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -511,6 +511,16 @@ totalrevidiert
 
 wg. GS 37.1145
 
+06.12.2016
+
+01.01.2017
+
+§ 17 Abs. 1, lit. a.
+
+aufgehoben
+
+GS 2016.072
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0278
@@ -709,6 +719,16 @@ GS 34.1152
 geändert
 
 GS 37.655
+
+§ 17 Abs. 1, lit. a.
+
+06.12.2016
+
+01.01.2017
+
+aufgehoben
+
+GS 2016.072
 
 § 17 Abs. 1, lit. b.
 
