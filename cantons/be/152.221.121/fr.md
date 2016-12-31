@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121"
 title: "Verordnung über die Organisation und die Aufgaben der Gesundheits- und Fürsorgedirektion"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/127567/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/127569/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22769"
 format: "pdf"
 ---
@@ -16,12 +16,10 @@ format: "pdf"
 Ordonnance
 sur l'organisation et les tâches de la Direction de la santé publique et de
 la prévoyance sociale (Ordonnance d'organisation SAP, OO SAP)
-du 29.11.2000 (état au 01.01.2016)
+du 29.11.2000 (état au 01.01.2017)
 
 Le Conseil-exécutif du canton de Berne,
-vu les articles 21, 25, 28 et 50, lettre b de la loi du 20 juin 1995 sur
-l'organisation du Conseil-exécutif et de l'administration (loi d'organisation,
-LOCA)1),
+vu les articles 21, 25, 28 et 50, lettre b de la loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration (loi d'organisation, LOCA) 1),
 sur proposition de la Direction de la santé publique et de la prévoyance sociale,
 arrête:
 
@@ -31,9 +29,8 @@ Art. 1
 1
 La Direction de la santé publique et de la prévoyance sociale remplit les
 tâches qui lui sont attribuées dans les domaines de la santé publique, de l'aide
-sociale, de l'aide aux victimes d'infractions et de la protection de
-l'environnement, qui incluent la législation sur les produits thérapeutiques, les
-stupéfiants, les denrées alimentaires et les produits chimiques. *
+sociale, de l'aide aux victimes d'infractions et de la protection de l'environnement, qui incluent la législation sur les produits thérapeutiques, les stupéfiants,
+les denrées alimentaires et les produits chimiques. *
 2
 
 Elle a compétence pour décider dans tous les cas qui ne relèvent ni du Grand
@@ -41,8 +38,7 @@ Conseil, ni du Conseil-exécutif, ni d'une autre autorité
 3
 
 Elle coordonne dans son domaine les activités des Directions, sous réserve
-des compétences d'autres Directions en matière de protection de
-l'environnement.
+des compétences d'autres Directions en matière de protection de l'environnement.
 4
 
 Elle est chargée dans son domaine d'activité des relations avec les autorités
@@ -84,23 +80,17 @@ Laboratoire cantonal (LC).
 Le Secrétariat général et les offices se subdivisent au besoin en états-majors,
 en secteurs, en divisions et en services.
 Art. 3 *
-Unités administratives assimilées
 1
-Les institutions psychiatriques suivantes sont subordonnées à la Direction de
-la santé publique et de la prévoyance sociale:
-a
-b
-c
+…*
 
-Services psychiatriques universitaires de Berne (SPU),
-Centre psychiatrique de Münsingen (CPM),
-Services psychiatriques Jura bernois – Bienne-Seeland (SPJBB).
+Unités administratives assimilées
+
 2
-Le sont également les institutions pédagogiques et socio-pédagogiques cidessous:
+
+Les institutions pédagogiques et socio-pédagogiques suivantes sont subordonnées à la Direction de la santé publique et de la prévoyance sociale: *
 a
 
-Centre pédagogique de logopédie et d’entraînement auditif de
-Münchenbuchsee (CPLEAM),
+Centre pédagogique de logopédie et d’entraînement auditif de Münchenbuchsee (CPLEAM),
 b
 Foyer scolaire du Château de Cerlier (FSCC),
 c
@@ -108,10 +98,22 @@ Centre de pédagogie spécialisée Landorf Köniz – Schlössli Kehrsatz
 (CPSKK).
 3
 L’est également la Commission cantonale d’éthique de la recherche (CCER
-Berne) instituée par l’ordonnance du 20 août 2014 sur la Commission
-cantonale d’éthique de la recherche (OCCER)1). *
-
+Berne) instituée par l’ordonnance du 20 août 2014 sur la Commission cantonale d’éthique de la recherche (OCCER)1). *
+Art. 4
+Commissions
+1
+Les commissions permanentes suivantes instituées par la législation spéciale
+sont rattachées à la Direction de la santé publique et de la prévoyance sociale: *
+a*
+b
+c
+d
 1)
+
+…
+Commission spécialisée pour l'optique,
+Commission spécialisée pour la psychothérapie,
+Commission spécialisée pour les médecines douces,
 
 RSB 811.05
 
@@ -119,35 +121,18 @@ RSB 811.05
 
 152.221.121
 
-Art. 4
-Commissions
-1
-Les commissions permanentes suivantes instituées par la législation spéciale
-sont rattachées à la Direction de la santé publique et de la prévoyance
-sociale: *
-a*
-b
-c
-d
 e*
 
-…
-Commission spécialisée pour l'optique,
-Commission spécialisée pour la psychothérapie,
-Commission spécialisée pour les médecines douces,
-Comités des institutions pédagogiques et socio-pédagogiques de la
-Direction de la santé publique et de la prévoyance sociale,
+Comités des institutions pédagogiques et socio-pédagogiques de la Direction de la santé publique et de la prévoyance sociale,
 f* …
 g
 Commission cantonale pour le service médical scolaire,
-h * Commission cantonale de promotion de la santé et de lutte contre les
-dépendances,
+h * Commission cantonale de promotion de la santé et de lutte contre les dépendances,
 i
 Commission des soins psychiatriques,
 k
 Commission des soins préhospitaliers,
-l * Commission pour la politique sociale, la politique de couverture du
-minimum vital et la politique de la famille,
+l * Commission pour la politique sociale, la politique de couverture du minimum vital et la politique de la famille,
 m Collège de santé,
 n
 Commission des soins hospitaliers,
@@ -157,9 +142,7 @@ q * Conseil transitoire des Services psychiatriques universitaires de Berne,
 r * Comité consultatif sur les innovations médicales.
 2
 Le Conseil-exécutif et la Direction de la santé publique et de la prévoyance
-sociale peuvent constituer d'autres commissions consultatives non
-permanentes. Les commissions permanentes sont instituées par voie
-d'ordonnance.
+sociale peuvent constituer d'autres commissions consultatives non permanentes. Les commissions permanentes sont instituées par voie d'ordonnance.
 3
 
 Les deux sexes sont représentés équitablement au sein des commissions.
@@ -168,41 +151,37 @@ Les deux sexes sont représentés équitablement au sein des commissions.
 Art. 5
 Directeur ou directrice
 1
-Le directeur ou la directrice est à la tête de la Direction et prend toutes les
-décisions du ressort de celle-ci, pour autant que la compétence de décision
-n'ait pas été déléguée au Secrétariat général, à un office ou à une autre unité
-administrative par la législation ou le règlement de la Direction.
-
-152.221.121
-
-4
-
+Le directeur ou la directrice est à la tête de la Direction et prend toutes les décisions du ressort de celle-ci, pour autant que la compétence de décision n'ait
+pas été déléguée au Secrétariat général, à un office ou à une autre unité administrative par la législation ou le règlement de la Direction.
 2
 
 Il ou elle règle les détails de l'organisation dans une ordonnance de Direction
 et dans le règlement, en particulier
 a
+b
+c
+d
+e
 
 la répartition des tâches, des compétences et des responsabilités au sein
 de la Direction, pour autant que la législation n'y pourvoie pas,
-b
 les pouvoirs de représentation et la signature,
-c
 les suppléances,
-d
 la communication d'informations à l'intérieur et à l'extérieur de la Direction,
-e
 les autres questions d'organisation au sein de la Direction.
+
+152.221.121
+
+4
+
 3
+
 Il ou elle approuve les règlements d'organisation du Secrétariat général et des
 offices ainsi que le descriptif de poste du secrétaire général ou de la secrétaire
-générale, des secrétaires généraux adjoints ou des secrétaires générales
-adjointes, des chefs ou cheffes d'offices et des directeurs ou directrices des
-unités administratives assimilées. *
+générale, des secrétaires généraux adjoints ou des secrétaires générales adjointes, des chefs ou cheffes d'offices et des directeurs ou directrices des unités administratives assimilées. *
 Art. 6
 
-Secrétaire général ou secrétaire générale, chefs ou cheffes
-d'office
+Secrétaire général ou secrétaire générale, chefs ou cheffes d'office
 1
 Le secrétaire général ou la secrétaire générale et les chefs ou cheffes d'office
 veillent à l'accomplissement des tâches attribuées à leur unité administrative.
@@ -211,8 +190,7 @@ la Direction et de l'administration ainsi qu'avec les services externes à celle
 2
 
 Ils fixent par écrit les tâches, les compétences et les responsabilités de leurs
-collaborateurs et collaboratrices et définissent l'organisation de leur unité
-administrative dans un règlement.
+collaborateurs et collaboratrices et définissent l'organisation de leur unité administrative dans un règlement.
 3
 
 Les présentes dispositions s'appliquent par analogie aux chefs ou cheffes
@@ -228,44 +206,37 @@ Le Secrétariat général
 a
 b
 c*
+d
+e
+
+f
+g
 
 conseille et seconde le directeur ou la directrice dans l'accomplissement
 de ses tâches;
 examine toutes les propositions et tous les projets que les offices et les
-unités administratives assimilées soumettent au directeur ou à la
-directrice;
-traite, en collaboration avec les offices, toutes les questions ayant une
-importance fondamentale pour la politique sanitaire et sociale;
-
-5
-
-152.221.121
-
-d
-
-coordonne l'activité des offices et nomme un ou une responsable
-lorsqu'une affaire concerne plusieurs offices;
+unités administratives assimilées soumettent au directeur ou à la directrice;
+traite, en collaboration avec les offices, toutes les questions ayant une importance fondamentale pour la politique sanitaire et sociale;
+coordonne l'activité des offices et nomme un ou une responsable lorsqu'une affaire concerne plusieurs offices;
 traite les différentes affaires concernant les unités administratives qui lui
 sont assimilées, sous réserve des compétences attribuées soit aux unités
 elles-mêmes en vertu de la législation ou du règlement, soit aux offices
 aux termes des dispositions ci-après;
 coordonne l'information du public sur l'activité de la Direction;
 assure la liaison avec les Directions, la Chancellerie d'Etat, le Conseilexécutif et les organes du Grand Conseil;
-est responsable de l'élaboration des réponses aux interventions
-parlementaires, s'occupe de la préparation des affaires parlementaires et
-veille à l'exécution des motions et des postulats adoptés par le Grand
-Conseil;
+
+5
+
+152.221.121
+
+h
+
+est responsable de l'élaboration des réponses aux interventions parlementaires, s'occupe de la préparation des affaires parlementaires et veille
+à l'exécution des motions et des postulats adoptés par le Grand Conseil;
 …
-coordonne avec les autres Directions les efforts déployés dans le
-domaine sanitaire et social, pourvoit à la représentation du canton au sein
+coordonne avec les autres Directions les efforts déployés dans le domaine sanitaire et social, pourvoit à la représentation du canton au sein
 des organes de coordination intercantonaux de la santé publique et de la
 prévoyance sociale et assure la liaison avec les autorités fédérales.
-
-e
-
-f
-g
-h
 
 i*
 k*
@@ -283,35 +254,22 @@ e
 f
 g
 h
+i*
 
-pourvoit, par le biais de sa coordination et de son assistance, à la
-planification, à l'exécution, au controlling et à l'information dans tout ce qui
-touche aux tâches (objectifs et mesures) et aux ressources de la
-Direction;
+pourvoit, par le biais de sa coordination et de son assistance, à la planification, à l'exécution, au controlling et à l'information dans tout ce qui
+touche aux tâches (objectifs et mesures) et aux ressources de la Direction;
 gère les finances et la comptabilité de la Direction;
-s'occupe du personnel de la Direction, y compris de la nomination des
-représentants et représentantes cantonaux et des membres de
-commissions ainsi que des questions ayant trait à l'égalité des sexes;
-coordonne l’exploitation et les projets du secteur Technologie de
-l’information et de la communication (TIC) de la Direction;
+s'occupe du personnel de la Direction, y compris de la nomination des représentants et représentantes cantonaux et des membres de commissions ainsi que des questions ayant trait à l'égalité des sexes;
+coordonne l’exploitation et les projets du secteur Technologie de l’information et de la communication (TIC) de la Direction;
 planifie l'occupation des locaux;
 veille, dans les limites de la présente ordonnance, à ce que la Direction se
 dote d'une bonne organisation structurelle et fonctionnelle;
 est chargé des questions touchant au bilinguisme et dirige le service de
 traduction;
-gère les autres services centraux, tels que l'enregistrement, le tri et la
-distribution du courrier, la messagerie, la reprographie, les fournitures,
-l'intendance et les services techniques;
-
-152.221.121
-i*
-
-6
-
-organise le relevé des statistiques fédérales obligatoires des
-établissements de santé, encadre l'élaboration des rapports en matière
-sociale et de santé publique et conseille les offices pour le relevé des
-données et la méthode d'évaluation.
+gère les autres services centraux, tels que l'enregistrement, le tri et la distribution du courrier, la messagerie, la reprographie, les fournitures, l'intendance et les services techniques;
+organise le relevé des statistiques fédérales obligatoires des établissements de santé, encadre l'élaboration des rapports en matière sociale et
+de santé publique et conseille les offices pour le relevé des données et la
+méthode d'évaluation.
 
 Art. 8a *
 
@@ -322,12 +280,17 @@ Art. 9 *
 1
 Le Secrétariat général
 a*
+
+…
+
+152.221.121
 b*
 c*
 d*
 e
 
-…
+6
+
 …
 …
 est compétent pour la préparation et la mise en œuvre de la stratégie de
@@ -348,46 +311,44 @@ c
 d
 
 e
+f
+g
+h
 
 1)
 2)
 3)
+4)
+5)
 
 Il est en particulier compétent pour3) *
 conseiller le directeur ou la directrice, le secrétariat général et les offices
 de la Direction de la santé publique et de la prévoyance sociale ainsi que
 les unités administratives assimilées sur les questions juridiques;
 préparer les actes législatifs de la Direction, les envoyer en procédure de
-consultation et de corapport et en assurer le suivi au cours de la
-procédure parlementaire;
+consultation et de corapport et en assurer le suivi au cours de la procédure parlementaire;
 instruire les recours et préparer les décisions sur recours;
 préparer, dans les limites de leur compétence respective, les écrits que la
-Direction et le Conseil-exécutif adressent aux autorités de justice
-administrative et aux tribunaux cantonaux ou fédéraux, et représenter la
-Direction et le Conseil-exécutif auprès de ces instances;
+Direction et le Conseil-exécutif adressent aux autorités de justice administrative et aux tribunaux cantonaux ou fédéraux, et représenter la Direction
+et le Conseil-exécutif auprès de ces instances;
 instruire les procédures selon la législation sur l’information concernant la
-consultation des dossiers de la Direction de la santé publique et de la
-prévoyance sociale;
+consultation des dossiers de la Direction de la santé publique et de la prévoyance sociale;
+gérer la procédure de consultation et la procédure de corapport des actes
+législatifs fédéraux et cantonaux avec la coopération des Offices et du Secrétariat général;
+veiller à l'application uniforme du droit au sein de la Direction; 4)
+traiter les questions en matière de protection des données au sein de la
+Direction et il est l’interlocuteur du Secrétariat général, des offices et des
+unités administratives assimilées pour les demandes y relatives. 5)
+
 Abrogée par O du 23. 10. 2013 sur les soins hospitaliers (OSH); RSB 812.112
 Ancienne lettre d
 Alinéa 2 selon teneur du 1. 6. 2011
+Ancienne lettre e
+Ancienne lettre f
 
 7
 
 152.221.121
-
-f
-
-gérer la procédure de consultation et la procédure de corapport des actes
-législatifs fédéraux et cantonaux avec la coopération des Offices et du
-Secrétariat général;
-veiller à l'application uniforme du droit au sein de la Direction; 1)
-traiter les questions en matière de protection des données au sein de la
-Direction et il est l’interlocuteur du Secrétariat général, des offices et des
-unités administratives assimilées pour les demandes y relatives. 2)
-
-g
-h
 
 Art. 11
 Office des personnes âgées et handicapées (OPAH)
@@ -399,62 +360,45 @@ au canton dans le domaine de l'aide aux personnes âgées et handicapées.
 Il est en particulier compétent pour *
 
 a*
+
+la conception et la mise en œuvre de stratégies d'assistance et l'établissement de planifications dans son domaine de compétence, incluant les
+places nécessaires pour la formation et le perfectionnement,
 b
-c
-
-d
-e
-
-f
-g
-h
-i
-k
-l*
-1)
-2)
-
-la conception et la mise en œuvre de stratégies d'assistance et
-l'établissement de planifications dans son domaine de compétence,
-incluant les places nécessaires pour la formation et le perfectionnement,
 la mise en place d'un système de financement efficace et économique,
+c
 l’octroi de subventions de construction et d’exploitation aux fournisseurs
 de prestations de l’aide sociale institutionnelle, l’examen et le suivi des
 projets de construction et d’équipement subventionnés par le canton, ainsi
 que le contrôle de l’utilisation de ces subventions sur le plan de la légalité
 et de l’économicité,
+d
 l’élaboration des bases de données nécessaires au pilotage ainsi qu’à la
 planification et à la gestion d’un système de controlling,
-la conclusion de contrats de prestations avec les fournisseurs de
-prestations et l’octroi aux communes d’autorisations d’admission à la
-compensation des charges des dépenses découlant des prestations de
-l’aide sociale institutionnelle,
+e
+la conclusion de contrats de prestations avec les fournisseurs de prestations et l’octroi aux communes d’autorisations d’admission à la compensation des charges des dépenses découlant des prestations de l’aide sociale institutionnelle,
+f
 l’octroi d’autorisations et la surveillance des fournisseurs de prestations
 de l’aide sociale institutionnelle,
+g
 la surveillance des professions soignantes,
+h
 l’exécution de la législation fédérale sur l’assurance-maladie,
+i
 la préparation et l’exécution des accords intercantonaux sur la rétribution
 des prestations réciproques,
-les conseils et l’information des fournisseurs de prestations sur des
-questions techniques ainsi qu’en matière de finances, de comptabilité et
-de personnel.
-…
-
-Ancienne lettre e
-Ancienne lettre f
+k * les conseils et l’information des fournisseurs de prestations sur des questions techniques ainsi qu’en matière de finances, de comptabilité et de
+personnel,
+l* …
+m * la garantie de la disponibilité des places nécessaires à l’exécution du placement à des fins d’assistance dans des institutions et foyers appropriés.
+3
+L'Office des personnes âgées et handicapées traite les différentes affaires
+concernant les institutions pédagogiques et socio-pédagogiques de la Direction
+de la santé publique et de la prévoyance sociale, sous réserve des compétences attribuées à ces unités elles-mêmes et au Secrétariat général. *
 
 152.221.121
 
 8
 
-m * la garantie de la disponibilité des places nécessaires à l’exécution du
-placement à des fins d’assistance dans des institutions et foyers
-appropriés.
-3
-L'Office des personnes âgées et handicapées traite les différentes affaires
-concernant les institutions pédagogiques et socio-pédagogiques de la Direction
-de la santé publique et de la prévoyance sociale, sous réserve des
-compétences attribuées à ces unités elles-mêmes et au Secrétariat général. *
 Art. 12
 Office des affaires sociales (OAS)
 1
@@ -476,51 +420,49 @@ g
 
 h*
 i
+k
+l*
 
 1)
 2)
 3)
+4)
+5)
 
-la conception et la mise en œuvre de stratégies d'assistance et
-l'élaboration de planifications,
+la conception et la mise en œuvre de stratégies d'assistance et l'élaboration de planifications,
 la mise en place d'un système de financement efficace et économique,
 l'élaboration des bases de données nécessaires au pilotage ainsi qu'à la
 planification et la gestion d'un système de controlling,
 l’octroi de subventions de construction et d’exploitation aux fournisseurs
 de prestations d’aide sociale institutionnelle et le contrôle de l’utilisation
 de ces subventions sur le plan de la légalité et de l’économicité,
-la conclusion de contrats de prestations avec des fournisseurs de
-prestations et l’octroi aux communes d’autorisations d’admission à la
-compensation des charges des dépenses découlant des prestations de
-l’aide sociale institutionnelle,
+la conclusion de contrats de prestations avec des fournisseurs de prestations et l’octroi aux communes d’autorisations d’admission à la compensation des charges des dépenses découlant des prestations de l’aide sociale institutionnelle,
 les questions de toxicomanie et de promotion de la santé, à l'exception
 des aspects médicaux,1)
 les mesures et structures favorisant l'insertion sociale et professionnelle
 (en particulier les institutions de prévention et de soutien à la famille, les
-structures d'accueil de la petite enfance, les maisons pour femmes en
-détresse et les mesures d'occupation),2)
+structures d'accueil de la petite enfance, les maisons pour femmes en détresse et les mesures d'occupation),2)
 l’élaboration d’une politique d’intégration cantonale ainsi que l’exécution
 de la législation cantonale sur l’intégration,
 l'exécution de l'aide sociale cantonale, intercantonale et internationale, 3)
+l’aide aux victimes d’infractions, y compris le traitement des demandes
+ainsi que la représentation de la Direction auprès des autorités de justice
+administrative et des tribunaux aux niveaux cantonal et fédéral, 4)
+le contrôle des dépenses sociales des communes en vue de leur admission à la compensation des charges, l’exécution de la compensation des
+charges, les paiements compensatoires découlant de la loi du 1er février
+2012 sur la protection de l’enfant et de l’adulte (LPEA) 5) et la fixation des
+contributions des biens de bourgeoisie,
 
 Ancienne lettre e
 Ancienne lettre f
 Ancienne lettre h
+Ancienne lettre i
+RSB 213.316
 
 9
 
 152.221.121
 
-k
-
-l’aide aux victimes d’infractions, y compris le traitement des demandes
-ainsi que la représentation de la Direction auprès des autorités de justice
-administrative et des tribunaux aux niveaux cantonal et fédéral, 1)
-l * le contrôle des dépenses sociales des communes en vue de leur
-admission à la compensation des charges, l’exécution de la compensation
-des charges, les paiements compensatoires découlant de la loi du 1er
-février 2012 sur la protection de l’enfant et de l’adulte (LPEA) 2) et la
-fixation des contributions des biens de bourgeoisie,
 m * l’octroi d’autorisations et la surveillance des fournisseurs de prestations
 de l’aide sociale institutionnelle,
 n * l'exécution de la législation fédérale sur l'assurance-maladie,
@@ -528,9 +470,8 @@ o * la préparation et l'exécution des accords intercantonaux sur la rétributi
 des prestations réciproques,
 p* …
 q
-les conseils et l'information, dans son domaine, aux organes et au
-personnel des services sociaux et des institutions spécialisées,
-notamment en matière de formation continue et de perfectionnement. 3)
+les conseils et l'information, dans son domaine, aux organes et au personnel des services sociaux et des institutions spécialisées, notamment en
+matière de formation continue et de perfectionnement. 1)
 Art. 13
 Office des hôpitaux (ODH)
 1
@@ -549,9 +490,10 @@ d*
 e*
 f
 g
-1)
-2)
-3)
+h
+i*
+k
+l*
 
 la conception et la mise en œuvre de la planification des soins, incluant
 les prestations de formation et de perfectionnement,
@@ -559,24 +501,10 @@ l'élaboration des contrats conclus avec les fournisseurs de prestations,
 l'examen et le suivi des projets d'investissement,
 la fixation du montant des rétributions des prestations convenues et des
 investissements lors des décomptes finaux,
-le contrôle de l'utilisation des rétributions accordées sur le plan de la
-légalité et de l'économicité,
+le contrôle de l'utilisation des rétributions accordées sur le plan de la légalité et de l'économicité,
 l'élaboration des décisions tarifaires dans le domaine sanitaire (Service de
 tarification),
 la surveillance des fournisseurs de prestations,
-
-Ancienne lettre i
-RSB 213.316
-Ancienne lettre p
-
-152.221.121
-h
-i*
-k
-l*
-
-10
-
 l'exécution de la loi fédérale sur l'assurance-maladie,
 les autorisations,
 la préparation et l'exécution, dans son domaine de spécialité, des accords
@@ -588,7 +516,14 @@ Office du pharmacien cantonal (OPHC)
 1
 L'Office du pharmacien cantonal traite les affaires qui lui sont attribuées par la
 législation et participe à celles qui font appel à sa compétence d'expert.
+1)
+
+Ancienne lettre p
+
+152.221.121
 2
+
+10
 
 Il est en particulier compétent pour
 
@@ -597,33 +532,27 @@ b*
 
 l'aspect pharmaceutique de la prévention et de la promotion de la santé,
 l’exécution des législations sur l’usage des produits thérapeutiques et sur
-les stupéfiants, pour autant qu’elle ne ressortisse pas à d’autres
-institutions ou autorités,
+les stupéfiants, pour autant qu’elle ne ressortisse pas à d’autres institutions ou autorités,
 c* …
 d* …
 e
-la surveillance des professions pharmaceutiques et des professions
-pharmaceutiques auxiliaires,
+la surveillance des professions pharmaceutiques et des professions pharmaceutiques auxiliaires,
 f * la surveillance des pharmacies, drogueries et autres établissements de
 fabrication et de vente de produits thérapeutiques, pour autant qu’elle ne
 ressortisse pas à d’autres institutions ou autorités;
 g
-l'exécution, dans son domaine de spécialité, de la loi fédérale sur
-l'assurance-maladie,
+l'exécution, dans son domaine de spécialité, de la loi fédérale sur l'assurance-maladie,
 h
 les autorisations relevant de son domaine.
 3
-Pour les tâches de surveillance, le Conseil-exécutif peut nommer des
-inspecteurs ou des inspectrices exerçant à titre accessoire.
+Pour les tâches de surveillance, le Conseil-exécutif peut nommer des inspecteurs ou des inspectrices exerçant à titre accessoire.
 4
 
-Le pharmacien cantonal ou la pharmacienne cantonale doit être titulaire du
-diplôme fédéral de pharmacie.
+Le pharmacien cantonal ou la pharmacienne cantonale doit être titulaire du diplôme fédéral de pharmacie.
 Art. 15
 Office du médecin cantonal (OMC)
 1
-L'Office du médecin cantonal traite les affaires qui lui sont attribuées par la
-législation et participe à celles qui font appel à sa compétence d'expert.
+L'Office du médecin cantonal traite les affaires qui lui sont attribuées par la législation et participe à celles qui font appel à sa compétence d'expert.
 2
 
 Il est en particulier compétent pour
@@ -632,92 +561,62 @@ a
 b
 c
 d*
+e
+f
+g*
+h
 
 l'aspect médical de la prévention et de la promotion de la santé,
 la lutte contre les maladies transmissibles de l'homme,
 la police sanitaire, pour autant qu'elle ne ressortisse pas à un autre office,
 les questions médicales ayant trait aux hôpitaux et aux foyers,
+la surveillance des professions de la santé, à l'exception des professions
+pharmaceutiques et des professions soignantes,
+la surveillance du service médical scolaire,
+les tâches qui lui sont conférées par la législation sur la protection de la
+population, en particulier le service sanitaire coordonné et la direction des
+états-majors spéciaux au sein de l’organe de conduite cantonal (OCCant),
+l'exécution, dans son domaine de spécialité, de la loi fédérale sur l'assurance-maladie, en particulier de son article 41, alinéa 3 (prise en charge
+des frais),
 
 11
 
 152.221.121
 
-e
-
-la surveillance des professions de la santé, à l'exception des professions
-pharmaceutiques et des professions soignantes,
-f
-la surveillance du service médical scolaire,
-g * les tâches qui lui sont conférées par la législation sur la protection de la
-population, en particulier le service sanitaire coordonné et la direction des
-états-majors spéciaux au sein de l’organe de conduite cantonal (OCCant),
-h
-l'exécution, dans son domaine de spécialité, de la loi fédérale sur
-l'assurance-maladie, en particulier de son article 41, alinéa 3 (prise en
-charge des frais),
-i * la réception des annonces au sens de l'article 44, alinéa 2 LAMal 1),
-k * l'octroi d'autorisations au sens de l'article 8 de la loi fédérale du 18
-décembre 1998 sur la procréation médicalement assistée (LPMA) 2) et
-l'exécution des autres tâches dévolues par cette loi à l'autorité cantonale
-délivrant les autorisations,
+la réception des annonces au sens de l'article 44, alinéa 2 LAMal 1),
+l'octroi d'autorisations au sens de l'article 8 de la loi fédérale du 18 décembre 1998 sur la procréation médicalement assistée (LPMA) 2) et l'exécution des autres tâches dévolues par cette loi à l'autorité cantonale délivrant les autorisations,
 l * la reconnaissance de la formation de logopédiste au sens de l'article 50
 de l'ordonnance du 27 juin 1995 sur l'assurance-maladie (OAMal)3),
 m * les autorisations dans son domaine,
 n * l’exécution de l’article 119 du Code pénal suisse du 21 décembre 1937
 (CP)4),
 o * la libération du secret professionnel au sens de l'article 8, alinéa 2 et du
-devoir de discrétion au sens de l'article 27, alinéa 2 de la loi du 2
-décembre 1984 sur la santé publique (LSP)5),
+devoir de discrétion au sens de l'article 27, alinéa 2 de la loi du 2 décembre 1984 sur la santé publique (LSP)5),
 p * la réception des annonces effectuées en vertu de l’article 10, alinéa 2 de
-la loi fédérale du 17 décembre 2004 sur les conditions et la procédure
-régissant la stérilisation de personnes (loi sur la stérilisation) 6).
+la loi fédérale du 17 décembre 2004 sur les conditions et la procédure régissant la stérilisation de personnes (loi sur la stérilisation) 6).
 3
 …*
+i*
+k*
+
 4
 
-La personne exerçant la fonction de médecin cantonal doit être titulaire du
-diplôme fédéral de médecine ou d’un diplôme de médecine reconnu par la
+La personne exerçant la fonction de médecin cantonal doit être titulaire du diplôme fédéral de médecine ou d’un diplôme de médecine reconnu par la
 Confédération. *
 Art. 16
 Laboratoire cantonal (LC)
 1
-Le Laboratoire cantonal traite les affaires qui lui sont attribuées par la
-législation et participe à celles qui font appel à sa compétence d'expert.
-1)
-2)
-3)
-4)
-5)
-6)
-
-RS 832.10
-RS 814.90
-RS 832.102
-RS 311.0
-RSB 811.01
-RS 211.111.1
-
-152.221.121
-
-12
-
+Le Laboratoire cantonal traite les affaires qui lui sont attribuées par la législation et participe à celles qui font appel à sa compétence d'expert.
 2
 
 Service spécialisé pour la sécurité biologique au sens de l'article 42 de la loi
-fédérale du 7 octobre 1983 sur la protection de l'environnement (loi sur la
-protection de l'environnement, LPE)1), il coordonne l'exécution des dispositions
-y relatives. *
+fédérale du 7 octobre 1983 sur la protection de l'environnement (loi sur la protection de l'environnement, LPE)7), il coordonne l'exécution des dispositions y
+relatives. *
 3
 
 Il est en particulier compétent pour
 
 a*
-b*
-c*
-d*
-
-e
-f*
 
 1)
 2)
@@ -726,85 +625,93 @@ f*
 5)
 6)
 7)
-8)
-9)
 
-l’exécution de la législation fédérale sur les denrées alimentaires, y
-compris dans les domaines de la production primaire de denrées
-alimentaires végétales, de l’eau potable et des objets usuels,
-l'exécution de la législation fédérale sur les produits chimiques
-conformément aux dispositions de l'ordonnance du 24 mai 2006 portant
-introduction à la loi fédérale sur les produits chimiques (OiLChim) 2),
-le contrôle de l'hygiène de l'eau conformément à l'ordonnance du 12
-janvier 1985 concernant les bains et les piscines3),
+l’exécution de la législation fédérale sur les denrées alimentaires, y compris dans les domaines de la production primaire de denrées alimentaires
+végétales, de l’eau potable et des objets usuels,
+
+RS 832.10
+RS 814.90
+RS 832.102
+RS 311.0
+RSB 811.01
+RS 211.111.1
+RS 814.01
+
+152.221.121
+b*
+c*
+d*
+
+e
+f*
+
+g*
+
+h*
+i*
+1)
+
+l'exécution de la législation fédérale sur les produits chimiques conformément aux dispositions de l'ordonnance du 24 mai 2006 portant introduction à la loi fédérale sur les produits chimiques (OiLChim)1),
+le contrôle de l'hygiène de l'eau conformément à l'ordonnance du 12 janvier 1985 concernant les bains et les piscines2),
 l'exécution de l'ordonnance fédérale du 27 février 1991 sur la protection
 contre les accidents majeurs (ordonnance sur les accidents majeurs,
-OPAM)4) conformément aux dispositions de l'ordonnance du 22
-septembre 1993 d'introduction de l'ordonnance fédérale sur les accidents
-majeurs (OiOPAM)5),
+OPAM)3) conformément aux dispositions de l'ordonnance du 22 septembre 1993 d'introduction de l'ordonnance fédérale sur les accidents majeurs (OiOPAM)4),
 l'exécution de la législation sur la radioprotection, pour autant qu'elle ne
 relève pas de la Confédération,
-l’exécution de l’ordonnance du 5 juillet 2000 sur les emballages pour
-boissons (OEB)6), de l’ordonnance du 15 juin 2001 sur les conseillers à la
-sécurité pour le transport de marchandises dangereuses par route, par
-rail ou par voie navigable (ordonnance sur les conseillers à la sécurité,
-OCS)7), de l’ordonnance du 25 août 1999 sur l’utilisation des organismes
-en milieu confiné (ordonnance sur l’utilisation confinée, OUC) 8) ainsi que
+l’exécution de l’ordonnance du 5 juillet 2000 sur les emballages pour boissons (OEB)5), de l’ordonnance du 15 juin 2001 sur les conseillers à la sécurité pour le transport de marchandises dangereuses par route, par rail
+ou par voie navigable (ordonnance sur les conseillers à la sécurité,
+OCS)6), de l’ordonnance du 25 août 1999 sur l’utilisation des organismes
+en milieu confiné (ordonnance sur l’utilisation confinée, OUC) 7) ainsi que
 de l’ordonnance du 10 septembre 2008 sur l’utilisation d’organismes dans
 l’environnement (ordonnance sur la dissémination dans l’environnement,
-ODE)9),
+ODE)8),
+l'exécution de l'ordonnance fédérale du 26 novembre 2003 relative à la
+déclaration de produits agricoles issus de modes de production interdits
+en Suisse (ordonnance agricole sur la déclaration, OAgrD) 9) ainsi que
+pour le contrôle du commerce des vins des vignerons-encaveurs et des
+vigneronnes-encaveuses conformément aux dispositions de l'ordonnance
+du 29 mai 1996 sur la viticulture (OVit)10),
+l'exécution de la surveillance du marché en vertu de l'ordonnance du 10
+janvier 2001 sur la mise en circulation des engrais 11),
+…
 
-RS 814.01
 RSB 813.151
 RSB 815.171
+3)
 RS 814.012
+4)
 RSB 820.131
+5)
 RS 814.621
+6)
 RS 741.622
+7)
 RS 814.912
+8)
 RS 814.911
+9)
+RS 916.51
+10)
+RSB 916.141.111
+11)
+RS 916.171
+2)
+
+12
 
 13
 
 152.221.121
 
-g*
-
-l'exécution de l'ordonnance fédérale du 26 novembre 2003 relative à la
-déclaration de produits agricoles issus de modes de production interdits
-en Suisse (ordonnance agricole sur la déclaration, OAgrD) 1) ainsi que
-pour le contrôle du commerce des vins des vignerons-encaveurs et des
-vigneronnes-encaveuses conformément aux dispositions de l'ordonnance
-du 29 mai 1996 sur la viticulture (OVit)2),
-h * l'exécution de la surveillance du marché en vertu de l'ordonnance du 10
-janvier 2001 sur la mise en circulation des engrais 3),
-i* …
+les autorisations relevant de son domaine.1)
+4
+Le chimiste cantonal ou la chimiste cantonale doit être titulaire du diplôme fédéral de chimiste pour l'analyse des denrées alimentaires.2)
 k
-les autorisations relevant de son domaine.4)
-4
-Le chimiste cantonal ou la chimiste cantonale doit être titulaire du diplôme
-fédéral de chimiste pour l'analyse des denrées alimentaires. 5)
+
 Art. 17 *
-Institutions psychiatriques cantonales *
-1
-Les trois institutions psychiatriques cantonales désignées à l'article 3, lettres a
-à c remplissent le mandat de prestations qui leur a été attribué. *
-2
 
-Les structures d'organisation, les fonctions de direction et les domaines de
-compétence des institutions psychiatriques cantonales sont fixés par le
-directeur ou la directrice de la santé publique et de la prévoyance sociale. *
-3
+…*
 
-L'organisation et les compétences internes sont définies par les institutions
-psychiatriques cantonales dans un règlement devant être approuvé par le
-directeur ou la directrice de la santé publique et de la prévoyance sociale. *
-4
-
-Sont réservées les prescriptions de l’ordonnance du 18 décembre 2013 sur le
-conseil transitoire des Services psychiatriques universitaires de Berne 6) ainsi
-que les dispositions dérogatoires de la législation sur l’Université pour toutes
-les tâches universitaires déléguées aux institutions psychiatriques. *
 Art. 18 *
 
 …
@@ -815,34 +722,15 @@ Institutions pédagogiques et socio-pédagogiques *
 Les institutions pédagogiques et socio-pédagogiques de la Direction de la
 santé publique et de la prévoyance sociale *
 a
-1)
-2)
-3)
-4)
-5)
-6)
-
-remplissent le mandat de prestations qui leur a été attribué;
-RS 916.51
-RSB 916.141.111
-RS 916.171
-Ancienne lettre i
-Ancien alinéa 3
-RSB 812.51
-
-152.221.121
 b
 
 c*
 
-14
-
+remplissent le mandat de prestations qui leur a été attribué;
 fixent leur organisation et les domaines de compétence de leurs secteurs,
-groupes et services dans un règlement interne et un organigramme
-devant être approuvés par le directeur ou la directrice de la santé
-publique et de la prévoyance sociale;
-sont dirigés par un directeur ou une directrice, dont la suppléance est
-définie par le règlement interne.
+groupes et services dans un règlement interne et un organigramme devant être approuvés par le directeur ou la directrice de la santé publique
+et de la prévoyance sociale;
+sont dirigés par un directeur ou une directrice, dont la suppléance est définie par le règlement interne.
 
 5 Personnel
 Art. 20
@@ -857,20 +745,27 @@ deux suppléants ou suppléantes du secrétaire général ou de la secrétaire
 générale,
 c
 sept chefs ou cheffes d'office,
-d * un président ou une présidente de la Direction des SPU ainsi qu'un
-directeur ou une directrice de clinique tant pour le CPM que pour les
-SPJBB,
+d* …
 e * un directeur ou une directrice pour chacune des institutions pédagogiques
 et socio-pédagogiques.
 2
 Le règlement désigne les autres postes de cadres.
 
+1)
+2)
+
+Ancienne lettre i
+Ancien alinéa 3
+
+152.221.121
+
+14
+
 6 Dispositions finales
 Art. 21
 Abrogation d'un acte législatif
 1
-L'ordonnance du 18 octobre 1995 sur l'organisation et les tâches de la
-Direction de la santé publique et de la prévoyance sociale est abrogée.
+L'ordonnance du 18 octobre 1995 sur l'organisation et les tâches de la Direction de la santé publique et de la prévoyance sociale est abrogée.
 Art. 22
 Entrée en vigueur
 1
@@ -934,8 +829,7 @@ Décision
 20.01.2010
 01.06.2011
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.02.2001
 01.01.2002
 01.01.2002
@@ -1158,8 +1052,7 @@ Décision
 29.10.2014
 
 16
-Entrée en
-vigueur
+Entrée en vigueur
 01.07.2011
 01.07.2011
 01.07.2011
@@ -1351,13 +1244,22 @@ Décision
 16.09.2015
 16.09.2015
 04.11.2015
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
 
 152.221.121
-Entrée en
-vigueur
+Entrée en vigueur
 01.12.2015
 01.12.2015
 01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Elément
 
@@ -1368,14 +1270,29 @@ Référence ROB
 Art. 4 al. 1, q
 Art. 4 al. 1, r
 Art. 16 al. 3, a
+Art. 3 al. 1
+Art. 3 al. 2
+Art. 11 al. 2, k
+Art. 17
+Art. 20 al. 1, d
 
 modifié
 introduit
 modifié
+abrogé
+modifié
+modifié
+abrogé
+abrogé
 
 15-69
 15-69
 15-91
+16-070
+16-070
+16-070
+16-070
+16-070
 
 152.221.121
 
@@ -1389,6 +1306,8 @@ Décision
 Texte législatif
 Art. 1 al. 1
 Art. 3
+Art. 3 al. 1
+Art. 3 al. 2
 Art. 3 al. 3
 Art. 4 al. 1
 Art. 4 al. 1, a
@@ -1416,6 +1335,7 @@ Art. 9 al. 1, d
 Art. 10 al. 2
 Art. 11 al. 2
 Art. 11 al. 2, a
+Art. 11 al. 2, k
 Art. 11 al. 2, l
 Art. 11 al. 2, m
 Art. 11 al. 3
@@ -1424,13 +1344,12 @@ Art. 12 al. 2, a
 Art. 12 al. 2, b
 Art. 12 al. 2, d
 Art. 12 al. 2, e
-Art. 12 al. 2, h
-Art. 12 al. 2, l
-Art. 12 al. 2, m
 
 29.11.2000
 26.10.2005
 01.06.2011
+26.10.2016
+26.10.2016
 20.08.2014
 20.08.2014
 19.12.2007
@@ -1458,6 +1377,7 @@ Art. 12 al. 2, m
 01.06.2011
 01.06.2011
 22.11.2006
+26.10.2016
 01.06.2011
 24.10.2012
 01.06.2011
@@ -1465,16 +1385,14 @@ Art. 12 al. 2, m
 01.06.2011
 01.06.2011
 01.06.2011
-01.06.2011
-22.10.2014
-24.10.2012
 01.06.2011
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.02.2001
 01.01.2006
 01.07.2011
+01.01.2017
+01.01.2017
 01.09.2014
 01.09.2014
 01.01.2008
@@ -1502,6 +1420,7 @@ vigueur
 01.07.2011
 01.07.2011
 01.02.2007
+01.01.2017
 01.07.2011
 01.01.2013
 01.07.2011
@@ -1509,9 +1428,6 @@ vigueur
 01.07.2011
 01.07.2011
 01.07.2011
-01.07.2011
-01.01.2015
-01.01.2013
 01.07.2011
 
 Modification
@@ -1521,6 +1437,8 @@ Référence ROB
 première version
 modifié
 modifié
+abrogé
+modifié
 introduit
 modifié
 abrogé
@@ -1548,11 +1466,9 @@ modifié
 modifié
 modifié
 modifié
+modifié
 abrogé
 introduit
-modifié
-modifié
-modifié
 modifié
 modifié
 modifié
@@ -1563,6 +1479,8 @@ modifié
 01-1
 05-123
 11-56
+16-070
+16-070
 14-75
 14-75
 08-6
@@ -1590,6 +1508,7 @@ modifié
 11-56
 11-56
 07-11
+16-070
 11-56
 12-97
 11-56
@@ -1597,9 +1516,6 @@ modifié
 11-56
 11-56
 11-56
-11-56
-14-95
-12-97
 11-56
 
 19
@@ -1610,6 +1526,9 @@ Elément
 
 Décision
 
+Art. 12 al. 2, h
+Art. 12 al. 2, l
+Art. 12 al. 2, m
 Art. 12 al. 2, n
 Art. 12 al. 2, o
 Art. 12 al. 2, p
@@ -1645,16 +1564,16 @@ Art. 16 al. 3, h
 Art. 16 al. 3, i
 Art. 17
 Art. 17
+Art. 17
 Art. 17 al. 1
 Art. 17 al. 2
 Art. 17 al. 3
 Art. 17 al. 4
 Art. 18
-Art. 19
-Art. 19 al. 1
-Art. 19 al. 1, c
-Art. 20 al. 1, b
 
+22.10.2014
+24.10.2012
+01.06.2011
 01.06.2011
 01.06.2011
 01.06.2011
@@ -1690,18 +1609,17 @@ Art. 20 al. 1, b
 22.11.2006
 03.07.2002
 19.12.2007
+26.10.2016
 19.12.2007
 19.12.2007
 19.12.2007
 18.12.2013
 26.10.2005
-01.06.2011
-01.06.2011
-22.11.2006
-26.10.2005
 
-Entrée en
-vigueur
+Entrée en vigueur
+01.01.2015
+01.01.2013
+01.07.2011
 01.07.2011
 01.07.2011
 01.07.2011
@@ -1737,20 +1655,20 @@ vigueur
 01.02.2007
 01.08.2002
 01.01.2008
+01.01.2017
 01.01.2008
 01.01.2008
 01.01.2008
 01.01.2014
-01.01.2006
-01.07.2011
-01.07.2011
-01.02.2007
 01.01.2006
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
+modifié
 modifié
 modifié
 abrogé
@@ -1786,16 +1704,16 @@ modifié
 abrogé
 modifié
 titre modifié
+abrogé
 modifié
 modifié
 modifié
 modifié
 abrogé
-titre modifié
-modifié
-modifié
-modifié
 
+14-95
+12-97
+11-56
 11-56
 11-56
 11-56
@@ -1831,14 +1749,11 @@ modifié
 07-11
 02-49
 08-6
+16-070
 08-6
 08-6
 08-6
 14-16
-05-123
-11-56
-11-56
-07-11
 05-123
 
 152.221.121
@@ -1849,17 +1764,31 @@ Elément
 
 Décision
 
+Art. 19
+Art. 19 al. 1
+Art. 19 al. 1, c
+Art. 20 al. 1, b
+Art. 20 al. 1, d
 Art. 20 al. 1, d
 Art. 20 al. 1, e
 Annexe 1
 
+01.06.2011
+01.06.2011
 22.11.2006
+26.10.2005
+22.11.2006
+26.10.2016
 01.06.2011
 01.06.2011
 
-Entrée en
-vigueur
+Entrée en vigueur
+01.07.2011
+01.07.2011
 01.02.2007
+01.01.2006
+01.02.2007
+01.01.2017
 01.07.2011
 01.07.2011
 
@@ -1867,11 +1796,21 @@ Modification
 
 Référence ROB
 
+titre modifié
 modifié
+modifié
+modifié
+modifié
+abrogé
 modifié
 Contenu modifié
 
+11-56
+11-56
 07-11
+05-123
+07-11
+16-070
 11-56
 11-56
 
