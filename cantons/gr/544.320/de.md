@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "544.320"
 title: "Ausführungsbestimmungen zum kantonalen Gesetz über Ergänzungsleistungen"
 lang: "de"
-version: "2009-03-01"
-source: "https://www.lexfind.ch/tolv/44725/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/44732/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8308"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ausführungsbestimmungen zum kantonalen Gesetz über
 Ergänzungsleistungen (ABzKELG)
-Vom 27. November 2007 (Stand 1. März 2009)
+Vom 27. November 2007 (Stand 1. Januar 2017)
 
 Gestützt auf Art. 20 des kantonalen Gesetzes über Ergänzungsleistungen 1)
 von der Regierung erlassen am 27. November 2007
@@ -52,8 +52,7 @@ Art. 3
 Zeitlich massgebende Kosten
 1
 Ausgewiesene Krankheits-, Behinderungs- und Hilfsmittelkosten werden nur für
-das Kalenderjahr vergütet, in dem die Behandlung vorgenommen oder der Kauf
-getätigt wurde. Diese Regelung gilt sinngemäss auch für die Kosten eines vorübergehenden Heimaufenthaltes.
+das Kalenderjahr vergütet, in dem die Behandlung vorgenommen oder der Kauf getätigt wurde. Diese Regelung gilt sinngemäss auch für die Kosten eines vorübergehenden Heimaufenthaltes.
 2
 Die AHV-Ausgleichskasse als Durchführungsstelle ist ermächtigt, allgemein auf
 das Datum der Rechnungsstellung abzustellen. Vorbehalten bleibt Absatz 3.
@@ -67,11 +66,11 @@ Verhältnis zur Hilflosenentschädigung
 Erhöht sich der Betrag der Kostenvergütung nach Artikel 14 Absatz 4 des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)1), so wird die Hilflosenentschädigung der Invaliden- und der Unfallversicherung von den ausgewiesenen Pflege- und Betreuungskosten nach den Artikeln 13–15 abgezogen. Der Mindestbetrag nach Artikel 14 Absatz 3 ELG darf jedoch nicht unterschritten werden.
 2
 Hat die Krankenversicherung für ihre Vergütung von Pflege- und Betreuungskosten
-zu Hause die Hilflosenentschädigung der Invaliden- oder der Unfallversicherung angerechnet, so wird die Hilflosenentschädigung im Umfang der Anrechnung nicht
+zu Hause die Hilflosenentschädigung der Invaliden- oder der Unfallversicherung
+angerechnet, so wird die Hilflosenentschädigung im Umfang der Anrechnung nicht
 von den ausgewiesenen Kosten abgezogen.
 3
-Bei Anwendung von Artikel 14 Absatz 5 ELG gelten die Absätze 1 und 2
-sinngemäss.
+Bei Anwendung von Artikel 14 Absatz 5 ELG gelten die Absätze 1 und 2 sinngemäss.
 Art. 5
 Im Ausland entstandene Krankheits- und Hilfsmittelkosten
 1
@@ -152,16 +151,14 @@ Spitalaufenthalt in Kurhäusern, die vom Branchenverband der schweizerischen
 Krankenversicherer santésuisse anerkannt sind, wird höchstens eine Tagestaxe von
 160 Franken berücksichtigt. Ein angemessener Selbstbehalt für Verpflegung und allfällige Leistungen Dritter werden angerechnet.
 2
-Kosten von Erholungsaufenthalten zur Entlastung von Angehörigen werden
-berücksichtigt, wenn der Aufenthalt in einem anerkannten Heim oder Spital erfolgt.
+Kosten von Erholungsaufenthalten zur Entlastung von Angehörigen werden berücksichtigt, wenn der Aufenthalt in einem anerkannten Heim oder Spital erfolgt.
 3
 Vergütet werden höchstens 21 Tage pro Kalenderjahr.
 Art. 11
 Kosten bei vorübergehendem Aufenthalt in einem Heilbad
 1
 Bei Kosten für eine ärztlich verordnete und in einem nach KVG 1) anerkannten
-Heilbad durchgeführte Badekur wird höchstens eine Tagestaxe von 160 Franken
-berücksichtigt. Ein angemessener Selbstbehalt für Verpflegung und allfällige Leistungen Dritter werden angerechnet.
+Heilbad durchgeführte Badekur wird höchstens eine Tagestaxe von 160 Franken berücksichtigt. Ein angemessener Selbstbehalt für Verpflegung und allfällige Leistungen Dritter werden angerechnet.
 2
 Vergütet werden höchstens 21 Tage pro Kalenderjahr.
 Art. 12
@@ -185,8 +182,8 @@ Kosten für Pflege und Betreuung zu Hause
 Kosten für Pflege und Betreuung, die infolge Alter, Invalidität, Unfall oder Krankheit notwendig sind und von anerkannten Spitexorganisationen nach Artikel 51
 KVV3) erbracht werden, werden vergütet.
 2
-Zur Pflege gehören die Behandlungs- und die Grundpflege. Zur Grundpflege
-gehört die notwendige Hilfe beim Aufstehen, Ankleiden, Baden, bei der Essenseingabe und bei anderen körperlichen Verrichtungen.
+Zur Pflege gehören die Behandlungs- und die Grundpflege. Zur Grundpflege gehört die notwendige Hilfe beim Aufstehen, Ankleiden, Baden, bei der Essenseingabe
+und bei anderen körperlichen Verrichtungen.
 
 1)
 2)
@@ -256,6 +253,13 @@ SR 831.30
 5
 
 544.320
+Art. 16a *
+Kosten für betreutes Wohnen
+1
+Die Tagestaxen für die Kosten der Grundbetreuung gemäss Artikel 46 des Krankenpflegegesetzes und für die Mehrkosten der altersgerechten Wohnung gemäss Artikel 47 des Krankenpflegegesetzes werden den Bezügerinnen und Bezügern von Ergänzungsleistungen bis zum maximalen Betrag von je zehn Franken vergütet, wenn
+sie in einer anerkannten Einrichtung des betreuten Wohnens gemäss Artikel 48 des
+Krankenpflegegesetzes leben und pflegerische, betreuerische oder hauswirtschaftliche Leistungen durch einen Dienst der häuslichen Pflege und Betreuung oder durch
+eine anerkannte Pflegefachperson beziehen.
 Art. 17
 Transportkosten
 1
@@ -273,7 +277,7 @@ Kosten für Fahrbegleitungen werden nicht vergütet.
 Art. 18
 Hilfsmittel und Hilfsgeräte
 1
-Bezüger und Bezügerinnen von Ergänzungsleistungen haben im Rahmen von Artikel 14 Absatz 1 Buchstabe f ELG1) Anspruch auf die Vergütung:
+Bezüger und Bezügerinnen von Ergänzungsleistungen haben im Rahmen von Artikel 14 Absatz 1 Buchstabe f ELG2) Anspruch auf die Vergütung:
 a)
 der Anschaffungskosten für:
 1.
@@ -294,7 +298,16 @@ Krankenheber, sofern ärztlich bescheinigt ist, dass ein Krankenheber für
 die Hauspflege notwendig ist;
 3.
 Aufzugständer (Bettgalgen).
+
+2)
+
+6
+
+SR 831.30
+
+544.320
 2
+
 Die Pflegehilfs- und Behandlungsgeräte werden abgesehen von kostspieligen orthopädischen Änderungen / Schuhzurichtungen an Konfektionsschuhen nur für die
 Hauspflege abgegeben.
 3
@@ -302,22 +315,12 @@ Bezüger und Bezügerinnen von Ergänzungsleistungen haben zudem Anspruch auf
 eine Vergütung in Höhe eines Drittels des Kostenbeitrages der AHV bei Hilfsmitteln:
 a)
 die im Anhang zur Verordnung vom 28. August 1978 über die Abgabe von
-Hilfsmitteln durch die Altersversicherung2) aufgeführt sind und
+Hilfsmitteln durch die Altersversicherung1) aufgeführt sind und
 b)
 an welche die AHV einen Kostenbeitrag geleistet hat.
 4
-Für die Vergütung der Reparatur-, Anpassungs-, Erneuerungs- und Gebrauchstrainingskosten gelten sinngemäss die Vorschriften der Invalidenversicherung 3).
-1)
-2)
-3)
+Für die Vergütung der Reparatur-, Anpassungs-, Erneuerungs- und Gebrauchstrainingskosten gelten sinngemäss die Vorschriften der Invalidenversicherung 2).
 
-6
-
-SR 831.30
-SR 831.135.1
-SR 831.20
-
-544.320
 3. Organisation
 Art. 19
 Aufgaben der AHV-Zweigstellen
@@ -341,6 +344,16 @@ Art. 20
 Übergangsrecht
 1
 Krankheits-, Behinderungs- und Hilfsmittelkosten werden nach diesen Ausführungsbestimmungen vergütet, wenn nach Inkrafttreten die Behandlung vorgenommen oder der Kauf getätigt wurde.
+
+1)
+2)
+
+SR 831.135.1
+SR 831.20
+
+7
+
+544.320
 Art. 21
 Inkrafttreten
 1
@@ -349,9 +362,9 @@ werden die Ausführungsbestimmungen zum kantonalen Gesetz über Ergänzungsleist
 
 3)
 
-AGS 1971, 16; AGS 1996, 1733 und AGS 1998, 4398
+8
 
-7
+AGS 1971, 16; AGS 1996, 1733 und AGS 1998, 4398
 
 544.320
 
@@ -360,26 +373,30 @@ Beschluss
 27.11.2007
 03.03.2009
 03.03.2009
-
-8
+13.06.2016
 
 Inkrafttreten
 01.01.2008
 01.03.2009
 01.03.2009
+01.01.2017
 
 Element
 Erlass
 Art. 2 Abs. 1, a)
 Art. 2 Abs. 1, b)
+Art. 16a
 
 Änderung
 Erstfassung
 geändert
 geändert
+eingefügt
 
 AGS Fundstelle
--
+2016-012
+
+9
 
 544.320
 
@@ -388,23 +405,27 @@ Element
 Erlass
 Art. 2 Abs. 1, a)
 Art. 2 Abs. 1, b)
+Art. 16a
+
+10
 
 Beschluss
 27.11.2007
 03.03.2009
 03.03.2009
+13.06.2016
 
 Inkrafttreten
 01.01.2008
 01.03.2009
 01.03.2009
+01.01.2017
 
 Änderung
 Erstfassung
 geändert
 geändert
+eingefügt
 
 AGS Fundstelle
--
-
-9
+2016-012
