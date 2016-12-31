@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "000.001"
 title: "Alphabetisches Register"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/6008/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/6010/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1579"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – Januar 2017
 1
 
 Alphabetisches Register
@@ -18,113 +18,128 @@ die weiteren Zahlen auf die Nummer des Erlasses)
 
 A
 Abfallbewirtschaftung und Gebührenbezug, StKB
-V
 Abgaben siehe Gebühren
 Abstellplätze für Motorfahrzeuge, StKB
-IV
 Abstimmungen
 — Beitragsleistung an die Kosten der Bezirke, StKB
-I
 — Landsgemeinde- und Gemeindeversammlungen, V
-I
 — Politische Rechte, V
-I
 Abwasserbehandlung und Gebührenbezug, StKB
-V
 Acetylen, Vertrag mit Schweizerischem Acetylen-Verein
-V
-Adoption und die Aufnahme von Pflegekindern (APfV), V
-II
+Adoption und Aufnahme von Pflegekindern (APV,) V
 Alp
 — Alpregister im Grundbuch, V
-II
 — G
-VI
 — Gemeine Alpen (Alpbüchlein), V
-VI
 — V (Alpverordnung)
-VI
-Alter, Fonds, StKB
-V
+Alter
+Fonds, StKB
+Fonds, Feuerschaukreis, StKB
 Altershilfegesetz (AhiG)
-V
 Alters- und Hinterlassenenversicherung
-— Ergänzungsleistungen (GEL), G
-V
-— Ergänzungsleistungen (GEL), StKB
-V
+— Ergänzungsleistungen, G
+— Ergänzungsleistungen, StKB
 — V zum BG
-V
 — Verwaltungskostenbeiträge, StKB
-V
 Amtszeitbeschränkung, GrRB
-I
-Anerkennung von privatrechtlichen Institutionen, GrRB
-IV
 Angestellte
+— Kantonale Versicherungskasse
+— StKB
+—V
 — Personalverordnung (PeV)
-I
-— Pflichtenhefte, StKB
-I
-— Spezielle Personalbestimmungen für das Spital und Pflegeheim I
+— Personalregelungen für das Kantonale Spital und Pflegeheim
 — StKB zur Personalverordnung
-I
 — Versicherung der Angestellten (Gruppenversicherung), StKB
-I
 Anstellung des Bezirksgerichtspräsidenten, V
-I
 Anwälte
 — Anwaltsgesetz (AnwG)
-I
 — Gebühren der Anwaltskammer, V
-I
-— Geschäftsordnung der Anwaltskammer
-I
-— Honorare der Anwälte (AnwHV), V
-I
+
+V
 
 814.101
+
+IV
+
 700.014
-160.101
+
+I
+I
+I
+V
+V
+II
+
+160.011
 160.410
 160.010
 814.311
 822.004
 211.210
+
+II
+VI
+VI
+VI
+
 211.640
 916.500
 916.520
 916.510
+
+V
+V
+V
+
 801.301
+801.302
 801.300
+
+V
+V
+V
+V
+I
+
 831.200
 831.211
 831.010
 831.011
 171.310
-700.020
+
+I
+I
+I
+I
+I
+I
+I
+
+172.411
+172.410
 172.310
-172.312
 172.314
 172.311
 172.401
 173.510
+
+I
+I
+
 177.000
 177.310
-177.101
-177.410
 
-Gesetzessammlung Appenzell I. Rh. – Januar 201
+Gesetzessammlung Appenzell I. Rh. – Januar 2017
 2
 
+— Geschäftsordnung der Anwaltskammer
+— Honorare der Anwälte (AnwHV), V
 — Reglement über die Prüfungen für die Zulassung
-Appenzeller Bahnen, Beteiligung der Bezirke, StKB
 Appenzeller Kantonalbank, G
 Appenzeller Milch, Benutzung der Marke, StKB
 Arbeit
 — Arbeitsbeschaffungsreserven, steuerbegünstigte, V
-— Arbeitsgesetz, VVO
-— Bewilligung für Ausländer, StKB
+— Arbeitsgesetz, VVO zum BG
 — Einigungsstellen, V
 — Entsendung und die Schwarzarbeit, StKB
 — Heimarbeit, VVO zum BG
@@ -136,6 +151,7 @@ Arbeitslosenversicherung
 — Arbeitsvermittlung und Arbeitslosenversicherung (AVALG), G
 Arbeitsvermittlung und Arbeitslosenversicherung (AVALG), G
 Arbeitsvermittlung, regionale, StKB
+Archäologie (ArchV), V
 Asylwesen(AsylV), V
 Ausbildungsbeiträge
 — G
@@ -148,7 +164,6 @@ Ausländer
 — Betreuung schutzsuchender Ausländer, StKB
 — Entsendung, Schwarzarbeit, StKB
 — Erwerb von Grundstücken (EG BewG), EG zum BG
-— Erwerbstätige, Erteilung von Bewilligungen, StKB
 — Integration
 — Integrationsgesetz (IntG)
 — Integrationsverordnung (IntV)
@@ -157,12 +172,14 @@ Ausserordentliche Lagen, Organisation, StKB
 Automobilkonzession, StKB zur Bundesverordnung
 
 I
-V
+I
+I
 VI
 VI
 
+177.101
+177.410
 177.301
-740.301
 951.000
 916.351
 
@@ -174,11 +191,9 @@ V
 V
 V
 V
-V
 
 823.110
 822.010
-823.301
 823.210
 823.302
 822.020
@@ -190,12 +205,14 @@ V
 V
 V
 V
+III
 I
 
 837.101
 837.000
 837.000
 837.501
+445.010
 142.210
 
 III
@@ -213,14 +230,12 @@ I
 I
 V
 II
-V
 
 142.210
 142.110
 142.211
 823.302
 211.500
-823.301
 
 I
 I
@@ -247,25 +262,25 @@ Bäderkontrolle, StKB
 Bahnübergänge, Beiträge an die Sanierung, V
 Bäuerliches Bodenrecht, EG zum BG
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – Januar 2017
 3
 
+Baubegriffe, Harmonisierung (IVHB)
+— Vereinbarung
+— GrRB
 Baurecht
-— Abstellplätze für Motorfahrzeuge, StKB
-— Anerkennung privatrechtlicher Institutionen, GrRB
 — Baugesetz (BauG)
 — V zum Baugesetz (BauV)
-Behördenmitglieder
-— Amtszeitbeschränkung, GrRB
-— Entschädigung, StKB
 Behördenverordnung
+— Entschädigung, StKB
+Beistände, Entschädigung, StKB
 Beitragsleistung an die Kosten der Bezirke - Eidg. Abstimmungen
-Bekämpfung übertragbarer Krankheiten, Massnahmen, StKB
+Bekämpfung übertragbarer Krankheiten des Menschen, StKB
 Bekanntgabe von Preisen, V
 Bergführerwesen, V
 Berggebiete, Investitionshilfe, V
 Berufsbildung (EG BBG), EG zum BG
-Berufsbildung (VEG BBG), V zum EG zum BG
+Berufsbildung (VEG BBG), V zum EG
 Beschaffungswesen, öffentlich
 — G (GöB)
 — V (VöB)
@@ -276,24 +291,21 @@ Bevorschussung von Unterhaltsbeiträgen (IBV), V
 Bevölkerungsschutz und Zivilschutz (EG BZG), EG zum BG
 Bodenrecht, bäuerliches, siehe Landwirtschaft
 Brückenangebote, StKB
-Bundessteuer, StKB zum BG
 Bürgerrecht
 — Erteilung, LdsgB
 — Landrecht und Gemeindebürgerrecht, V
 
 IV
 IV
+
+700.910
+700.911
+
 IV
 IV
-
-700.014
-700.020
-700.000
-700.010
-
 I
 I
-I
+l
 I
 V
 VI
@@ -302,10 +314,12 @@ VI
 III
 III
 
-171.310
-170.011
+700.000
+700.010
 170.010
-160.101
+170.011
+172.512
+160.011
 818.101
 942.010
 935.210
@@ -330,10 +344,8 @@ III
 520.000
 
 III
-IV
 
 413.011
-658.001
 
 I
 I
@@ -347,41 +359,10 @@ V
 935.610
 814.801
 
-V
-V
-
-822.002
-822.003
-
-V
 I
-
-822.001
-172.800
-
-C
-Campingverordnung
-Chemikaliengesetzgebung, Vollzug, StKB
-
-D
-Dampfkessel und Dampfgefässe
-— Aufstellung und Betrieb, StKB
-— Aufstellung und Betrieb, Zusatz zum StKB
-— Übereinkommen mit dem Schweizerischen Verein
-von Dampfkessel-Besitzern
-Datenschutzgesetz (DSchG)
-
-Gesetzessammlung Appenzell I. Rh. – Januar 201
-4
-
-Denkmalpflegekommission, StKB
-Departemente
-— StKB (StKB Dep)
-— V (DepV)
-Disziplinarstrafrecht, Zuständigkeit, StKB
-
 III
 
+172.800
 450.011
 
 I
@@ -392,6 +373,22 @@ II
 172.110
 322.001
 
+C
+Campingverordnung
+Chemikaliengesetzgebung, Vollzug, StKB
+
+D
+Datenschutzgesetz (DSchG)
+Denkmalpflegekommission, StKB
+Departemente
+— StKB (StKB Dep)
+— V (DepV)
+Disziplinarstrafrecht, Zuständigkeit, StKB
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2017
+4
+
+E
 Eichwesen, V
 VI
 Einigungsstelle, Errichtung, V
@@ -407,8 +404,6 @@ V
 V
 Enteignung (EntG), G
 IV
-Entschädigung von Behördenmitgliedern, StKB
-I
 Erbschafts-, Vermächtnis- und Schenkungssteuer
 — Gegenrechtserklärung Bern
 IV
@@ -449,13 +444,9 @@ VI
 823.210
 172.910
 963.401
-
-E
-
 730.000
 730.010
 710.000
-170.011
 648.910
 648.923
 648.921
@@ -476,16 +467,6 @@ E
 F
 Fähigkeitsausweis für den Wirteberuf, StKB
 Fähigkeitsausweis zur Ausübung der Fischerei, StKB
-
-VI
-VI
-
-935.301
-923.012
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
-5
-
 Familienzulagen
 — Beiträge an die Aufwendungen, StKB
 — G (FZG)
@@ -493,44 +474,12 @@ Familienzulagen
 Fernsehprogramm-Versorgung, G
 Feuerbrand, Bekämpfung, StKB
 Feuerschaugemeinde, Grenzbeschriebe
-Feuerschutz
-— G (FSG)
-— V (FSV)
-Feuerwehrfonds, Verwendung, StKB
-Finanzausgleich
-— G (FAG)
-— V (FAV)
-Finanzhaushalt, Prüfung, Überwachung des Geschäftsganges, V
-Finanzreferendum, fakultativ, V
-Fischerei
-— Fähigkeitsausweis zur Ausübung der Fischerei, StKB
-— Fischereifonds, StKB
-— G (FischG)
-— Grenzgewässer, Vereinbarung
-— V (FischV)
-Fleischhygiene
-— Entschädigungen und Gebühren, StKB
-— V (VFH)
-Flurgenossenschaften, G
-Fonds für das Alter, StKB
-Fonds für kulturelle Zwecke, StKB
-Förderung der Wirtschaft
-— G (WFG)
-— V (WFV)
-Forstwirtschaft
-— Försterschule Maienfeld, Errichtung einer Stiftung
-— Beitritt, StKB
-— Stiftungsurkunde
-— Vereinbarung über den Ausbau und Betrieb
-— Wald
-— EG zum BG (EG WaG)
-— V zum EG zum BG (VEG WaG)
-Freizeitangebote für Kinder und Jugendliche, StKB
-Fristenlauf, G (FriG)
-Fürsorgewesen siehe Sozialhilfe
-Fuss- und Wanderwege
-— EG zum BG (EG FWG)
-— V zum EG zum BG (VEG FWG)
+
+VI
+VI
+
+935.301
+923.012
 
 V
 V
@@ -546,6 +495,52 @@ I
 916.131
 175.250
 
+Gesetzessammlung Appenzell I. Rh. – Januar 2017
+5
+
+Feuerschutz
+— G (FSG)
+— V (FSV)
+Feuerwehrfonds, Verwendung, StKB
+Feuerwehrersatzabgabe, StKB
+Finanzausgleich
+— G (FAG)
+— V (FAV)
+Finanzprüfung, Geschäftsüberwachung, V (VFG)
+Finanzreferendum, fakultativ, V
+Fischerei
+— Fähigkeitsausweis zur Ausübung der Fischerei, StKB
+— Fischereifonds, StKB
+— G (FischG)
+— V (FischV)
+Fleischhygiene
+— Entschädigungen und Gebühren, StKB
+— V (VFH)
+Flurgenossenschaften, G
+Fonds für das Alter, StKB
+Fonds für kulturelle Zwecke, StKB
+Fonds für soziale Härtefälle und Förderbedürfnisse, StKB
+Förderung der Wirtschaft
+— G (WFG)
+— StKB (WiFö)
+— V (WiFöV)
+Forstwirtschaft
+— Försterschule Maienfeld, Errichtung einer Stiftung
+— Beitritt, StKB
+— Stiftungsurkunde
+— Vereinbarung über den Ausbau und Betrieb
+— Wald
+— EG zum BG (EG WaG)
+— V zum EG (VEG WaG)
+Freizeitangebote für Kinder und Jugendliche, Förderung, StKB
+Fristenlauf, G (FriG)
+Fürsorgewesen siehe Sozialhilfe
+Fusion von Bezirken (FusG), G
+Fuss- und Wanderwege
+— EG zum BG (EG FWG)
+— V zum EG (VEG FWG)
+
+VI
 VI
 VI
 VI
@@ -553,6 +548,7 @@ VI
 963.100
 963.110
 963.111
+963.112
 
 IV
 IV
@@ -568,12 +564,10 @@ VI
 VI
 VI
 VI
-VI
 
 923.012
 923.011
 923.000
-923.911
 923.010
 
 V
@@ -581,17 +575,21 @@ V
 VI
 V
 III
+V
 
 817.211
 817.210
 913.000
 801.301
 446.002
+850.511
 
+VI
 VI
 VI
 
 900.000
+900.012
 900.010
 
 VI
@@ -609,8 +607,12 @@ I
 
 921.000
 921.010
-491.211
+419.211
 172.700
+
+l
+
+175.600
 
 IV
 IV
@@ -618,7 +620,7 @@ IV
 725.300
 725.310
 
-Gesetzessammlung Appenzell I. Rh. – Januar 201
+Gesetzessammlung Appenzell I. Rh. – Januar 2017
 6
 
 G
@@ -654,6 +656,10 @@ Geldspiel in öffentlichen Lokalen
 VI
 — StKB zum SpG
 VI
+Geodaten und Geodienste, Gebühren, StKB
+II
+Geodatengesetz (GeoDG)
+II
 Gerichte
 — Anstellung des Bezirksgerichtspräsidenten, V
 I
@@ -693,9 +699,6 @@ V
 V
 — V zum G
 V
-Gewässerschutz
-— Abwasserbehandlung und Gebührenbezug, StKB
-V
 
 935.300
 935.310
@@ -712,6 +715,8 @@ V
 
 935.550
 935.551
+211.610
+211.600
 173.510
 173.810
 173.000
@@ -731,26 +736,24 @@ V
 810.000
 810.010
 800.010
-814.311
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – Januar 2017
 7
 
+Gewässerschutz
+— Abwasserbehandlung und Gebührenbezug, StKB
+V
 — Chemikalien, Vollzug der Bundesgesetzgebung, StKB
 V
 — EG zum BG (EG GSchG)
 V
-— Richtlinien über den Vollzug in der Landwirtschaft, StKB
-V
-— V zum EG zum BG (VEG GSchG)
+— V zum EG (VEG GSchG)
 V
 Gewerbepolizei, Handel
 — G (HGPG)
 VI
 — V (HGPV)
 VI
-Gleichstellung von Frau und Mann, V zum BG
-I
 Grenzbeschriebe
 — Feuerschaugemeinde
 I
@@ -796,13 +799,12 @@ II
 — StKB zur GymV
 II
 
+814.311
 814.801
 814.300
-814.312
 814.310
 930.000
 930.010
-172.250
 175.250
 175.220
 175.240
@@ -848,14 +850,16 @@ I
 930.010
 172.910
 
-Gesetzessammlung Appenzell I. Rh. – Januar 201
+Gesetzessammlung Appenzell I. Rh. – Januar 2017
 8
 
 Hege des Wildes (Hegereglement), StKB
 Heilmittel, Verkehr, StKB
-Heimarbeit, VVO zum BG
-Heimatschein, StKB
+Heimarbeit, V zum BG
 Heimat- und Naturschutz (VNH), V
+Hochschule
+— Konkordat
+— G
 Hochschulen, Kostenbeiträge, G
 Hunde
 — G (HuG)
@@ -864,15 +868,19 @@ Hunde
 VI
 VI
 V
-I
-III
 III
 
 922.011
 812.001
 822.020
-143.001
 450.010
+
+III
+III
+III
+
+414.940
+414.941
 414.100
 
 III
@@ -882,8 +890,10 @@ III
 560.110
 
 I
+l
 
 172.112
+172.315
 
 I
 I
@@ -938,6 +948,7 @@ II
 
 l
 Immobilien und Konzessionen, Zuständigkeiten, StKB
+Informatiknutzung, StKB
 Innerer Landesteil
 — Grenzbeschriebe der Bezirke, GrRB
 — Landesteile, GrRB
@@ -955,23 +966,22 @@ Investitionshilfe für Berggebiete, V
 
 J
 
-K
-Kantonalbank Appenzeller
-— G
-— V
-Kantonsbibliothek, Ablieferung von Publikationen, StKB
-
-VI
-VI
-III
-
-951.000
-951.010
-433.001
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – Januar 2017
 9
 
+K
+Kantonalbank, Appenzeller
+— G
+VI
+— V
+VI
+Kantonale Versicherungskasse
+— StKB
+l
+— V
+1
+Kantonsbibliothek, Ablieferung von Publikationen, StKB
+III
 Kantonschemiker, Gebührentarif, StKB
 V
 Kantonsgefängnis, StKB
@@ -983,9 +993,6 @@ III
 Kantonsschule siehe Gymnasium Appenzell
 Kantonsverfassung
 I
-Kapuzinerkloster, Regelung der staatlichen Leistungen, GrRB
-I
-Katholiken in Appenzell A.Rh. siehe Pastoration
 Kehrichtbeseitigung siehe Umweltschutz
 Kinderbetreuung, Leistungen von Beiträgen
 — GrRB
@@ -1006,9 +1013,9 @@ III
 III
 — Vereinbarung
 III
-— Erdöl, Schürfung und Ausbeutung
+— Beiträge an die Bildungsgänge der höheren Fachschulen (HFSV)
 — GrRB
-IV
+III
 — Vereinbarung
 IV
 — Fachhochschulvereinbarung (FHV) ab 2005
@@ -1033,6 +1040,46 @@ VI
 VI
 — Vereinbarung
 VI
+
+951.000
+951.010
+172.411
+172.410
+433.001
+817.401
+340.001
+132.200
+550.011
+101.000
+
+410.610
+410.611
+175.240
+
+418.911
+418.910
+416.911
+416.910
+413.921
+413.920
+414.911
+414.910
+414.921
+414.920
+413.911
+413.910
+923.911
+943.011
+943.010
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2017
+10
+
+— Kultureinrichtungen, Lastenausgleich
+— LdsgB
+III
+— Vereinbarung
+III
 — Leistung von Schulbeiträgen für Auszubildende an Schulen
 der Sekundarstufe II (Regionales Schulabkommen)
 III
@@ -1046,42 +1093,6 @@ VI
 VI
 — Vereinbarung
 VI
-
-817.401
-340.001
-132.200
-550.011
-101.000
-180.010
-
-410.610
-410.611
-175.240
-
-418.911
-418.910
-416.911
-416.910
-685.911
-685.910
-414.911
-414.910
-414.921
-414.920
-413.911
-413.910
-923.911
-943.011
-943.010
-412.901
-935.534
-935.533
-935.531
-935.530
-
-Gesetzessammlung Appenzell I. Rh. – Januar 201
-10
-
 — Luftseilbahnen und Skilifte, nicht eidgenössisch konzessionierte
 — GrRB
 V
@@ -1091,6 +1102,8 @@ V
 — GrRB
 III
 — Vereinbarung
+III
+— Verordnung
 III
 — Multikomponentendeponie, Bau und Betrieb, Vereinbarung
 V
@@ -1109,9 +1122,14 @@ II
 — Verfahrensrechtliche Bestimmungen
 II
 — Pastoration und Besteuerung
-— Angehörige der evangelischen Konfession in Appenzell I.Rh. I
+— Innerrhoder Evangelisch-Reformierten zur Evangelischreformierten Landeskirche beider Appenzell und zu
+Ausserrhoder Kirchgemeinden
+I
 — in Appenzell A.Rh. wohnhafter Katholiken
 I
+— in Oberegg wohnhafte Katholiken in St.Galler Pfarreien
+I
+— in Oberegg wohnhafte Evangelen zur Kirchgemeinde Altstätten I
 — Polizeiliche Zusammenarbeit
 — GrRB
 III
@@ -1129,36 +1147,19 @@ IV
 II
 — Vereinbarung
 II
-— öffentlich-rechtliche Ansprüche
-— GrRB
-II
-— Vereinbarung
-II
-— Zivilsachen
-— GrRB
-II
-— Vereinbarung
-II
-— Salzverkauf in der Schweiz
-— GrRB
-IV
-— Vereinbarung
-IV
-— Schiedsgerichtsbarkeit
-— GrRB
-I
-— Vereinbarung
-I
-— Schulkoordination
-— GrRB
-III
-— Vereinbarung
-III
 
+446.900
+446.910
+412.901
+935.534
+935.533
+935.531
+935.530
 743.911
 743.910
 550.711
 550.710
+550.720
 814.911
 726.911
 726.910
@@ -1166,8 +1167,11 @@ III
 211.911
 211.912
 211.913
+
 180.301
 180.101
+180.201
+180.302
 550.911
 550.910
 
@@ -1176,20 +1180,28 @@ III
 
 351.911
 351.910
-280.911
-280.910
-274.010
-274.000
-690.911
-690.910
-173.710
-173.700
-411.911
-411.910
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – Januar 2017
 11
 
+— öffentlich-rechtliche Ansprüche
+— GrRB
+— Vereinbarung
+— Zivilsachen
+— GrRB
+— Vereinbarung
+— Salzverkauf in der Schweiz
+— GrRB
+— Vereinbarung
+— Schiedsgerichtsbarkeit
+— GrRB
+— Vereinbarung
+— Schulkoordination
+— GrRB
+— Vereinbarung
+— Sicherheitsdienstleistungen
+— GrRB
+— Konkordat
 — Sportveranstaltungen, Massnahmen gegen Gewalt
 — GrRB, Beitritt zum Konkordat
 — Konkordat
@@ -1209,27 +1221,50 @@ Dublin-Besitzstands
 — Universitätsvereinbarung
 — GrRB
 — Vereinbarung
-— Viehhandel
-— GrRB
-— Konkordat
-— Vereinbarung
 — Vollzug von Strafen und Massnahmen Ostschweizer Kantone
 — GrRB
 — Vereinbarung
 Konsumkredit (EV KKG), EV zum BG
 Korporationen, Beschränkung der Taxen für den Einkauf, GrRB
 Kostenbeiträge an kantonale Hochschulen, G
+Krankenpflegeversicherung, Zulassung von Leistungserbringern
 Krankenversicherung
-— Prämienverbilligung, LdsgB
-— Prämienverbilligung, StKB
-— V zum BG (VKVG)
-— Zulassung von Leistungserbringern, StKB
-Kultur
-— G
-— Kulturelle Zwecke, Fonds, StKB
-— V
-Kulturgüterschutz, Schutz bei bewaffneten Konflikten (EG BZG)
-Kündigungsfrist für Lehrkräfte am Gymnasium, StKB
+
+II
+II
+
+280.911
+280.910
+
+II
+II
+
+274.010
+274.000
+
+IV
+IV
+
+690.911
+690.910
+
+I
+I
+
+173.710
+173.700
+
+III
+III
+
+411.911
+411.910
+
+VI
+VI
+
+930.911
+930.910
 
 III
 III
@@ -1267,27 +1302,38 @@ III
 414.931
 414.930
 
-VI
-VI
-VI
-
-916.911
-916.910
-916.912
-
 II
 II
 VI
 II
 III
+V
 
 340.921
 340.920
 944.010
 211.010
 414.100
+811.003
 
-V
+Gesetzessammlung Appenzell I. Rh. – Januar 2017
+12
+
+— Prämienverbilligung, LdsgB
+— Prämienverbilligung, StKB
+— V zum BG (VKVG)
+Kultur
+— G
+— Kultureinrichtung von überregionaler Bedeutung
+— Zusammenarbeit und Lastenausgleich, interkantonale
+Vereinbarung
+— Beitritt, LdsgB
+— Vereinbarung
+— Kulturelle Zwecke, Fonds, StKB
+— V
+Kulturgüterschutz, EG zum BG (EG BZG)
+Kündigungsfrist für Lehrkräfte am Gymnasium, StKB
+
 V
 V
 V
@@ -1295,28 +1341,29 @@ V
 832.500
 832.501
 832.010
-811.003
 
+III
+
+446.000
+
+III
 III
 III
 III
 III
 I
 
-446.000
+446.900
+446.910
 446.002
 446.010
 520.000
 172.313
 
-Gesetzessammlung Appenzell I. Rh. – Januar 201
-12
-
-L
-Landesarchiv, StKB
-III
 Landesteile, GrRB
 I
+Landesversorgung, V zum BG
+III
 Landrecht und Gemeindebürgerrecht, V
 I
 Landsgemeinde
@@ -1333,9 +1380,9 @@ VI
 VI
 — Bäuerliches Bodenrecht, EG zum BG
 VI
-— G (LaG)
+— Fonds Wirtschaftsförderung, StKB
 VI
-— Gewässerschutz, Richtlinien (StKB GSchL), StKB
+— G (LaG)
 VI
 — Landwirtschaftliche Pacht, V zum BG
 II
@@ -1361,34 +1408,21 @@ VI
 II
 — Viehwährschaft, kantonale Zusatzbestimmungen, GrRB
 II
-— Viehzucht, -absatz, Unterstützung von Viehversicherungen, V VI
-Lebensmittel und Gebrauchsgegenstände (LGV), V zum BG
-V
-Liegenschaften, Verpfändung
-— Erläuterung des Zeddelgesetzes, GrRB
-II
-— Zeddelgesetz (ZeG)
-II
-Lotterien und Wetten
-— Aufteilung des Gewinnanteiles aus Zahlenlotto, StKB
-VI
-— Lotteriegesetz, LG, EG zum BG
-VI
-— Verwendung und Verteilung, Sport-Toto-Gewinnanteile, StKB VI
-Luftfahrt, V zum BG
-V
 
-432.101
 132.100
+530.010
 141.010
+
+L
+
 160.411
 160.410
 916.520
 916.500
 916.510
 911.000
+900.011
 910.000
-814.312
 221.310
 821.001
 910.211
@@ -1399,28 +1433,42 @@ V
 916.410
 211.430
 221.210
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2017
+13
+
+— Viehzucht, -absatz, Unterstützung von Viehversicherungen, V
+Lebensmittel und Gebrauchsgegenstände (LGV), V zum BG
+Liegenschaften, Verpfändung
+— Erläuterung des Zeddelgesetzes, GrRB
+— Zeddelgesetz (ZeG)
+Lotterien und Wetten
+— Aufteilung des Gewinnanteiles aus Zahlenlotto, StKB
+— Lotteriegesetz (LG), EG zum BG
+— Verwendung und Verteilung, Sport-Toto-Gewinnanteile, StKB
+Luftfahrt, V zum BG
+
+VI
+V
+
 916.310
 817.010
+
+II
+II
+
 211.410
 211.400
+
+VI
+VI
+VI
+V
+
 935.511
 935.500
 935.512
 748.010
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
-13
-
-M
-Medizinische Berufe, StKB
-Milch
-— Benutzung der Marke "Appenzeller Milch", StKB
-— Qualitätssicherung und -kontrolle (QMV), V
-Militärisches Disziplinarstrafrecht, Zuständigkeit, StKB
-Moorlandschaften Schwägalp und Fähnerenspitz, StKB
-Multikomponentendeponie, Bau und Betrieb (Vereinbarung
-mit Appenzell A. Rh.)
-Munition, Waffen und Waffenzubehör (EV WG), EV zum BG
 
 V
 
@@ -1443,9 +1491,13 @@ III
 502.010
 
 Natur- und Heimatschutz
+— Fonds für Naturschutz, StKB
+III
 — Moorlandschaften Schwägalp und Fähnerenspitz, StKB
 III
 — Pflanzenschutzgebiete, StKB
+III
+— Standeskommissionsbeschluss
 III
 — V (VNH)
 III
@@ -1453,11 +1505,24 @@ Niederlassung und Aufenthalt der Schweizerbürger, StKB
 I
 Normalarbeitsvertrag, landwirtschaftliche Arbeitsverhältnisse, StKB V
 
+450.013
 454.001
 450.012
+450.014
 450.010
 142.001
 821.001
+
+M
+Medizinische Berufe, StKB
+Milch
+— Benutzung der Marke "Appenzeller Milch", StKB
+— Qualitätssicherung und -kontrolle (QMV), V
+Militärisches Disziplinarstrafrecht, Zuständigkeit, StKB
+Moorlandschaften Schwägalp und Fähnerenspitz, StKB
+Multikomponentendeponie, Bau und Betrieb (Vereinbarung
+mit Appenzell A. Rh.)
+Munition, Waffen und Waffenzubehör (EV WG), EV zum BG
 
 N
 
@@ -1469,10 +1534,6 @@ O
 Öffentliches Beschaffungswesen
 — G (GöB)
 — V (VöB)
-Öffnung von Verkaufsgeschäften an öffentlichen Ruhetagen, V
-Opferhilfe V zum BG
-Ordnungsbussen (VOB), V
-Organisation in ausserordentlichen Lagen, StKB
 
 I
 
@@ -1486,13 +1547,23 @@ V
 
 IV
 IV
+
+726.000
+726.010
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2017
+14
+
+Öffnung von Verkaufsgeschäften an öffentlichen Ruhetagen, V
+Opferhilfe V zum BG
+Ordnungsbussen (VOB), V
+Organisation in ausserordentlichen Lagen, StKB
+
 V
 II
 II
 III
 
-726.000
-726.010
 822.210
 312.410
 311.010
@@ -1501,50 +1572,18 @@ III
 II
 I
 I
-I
 VI
 III
-
-221.310
-172.310
-172.311
-150.010
-916.130
-450.012
-
-P
-Pacht, landwirtschaftliche, V zum BG
-Personalverordnung (PeV)
-Personalverordnung (StKB PeV)
-Personenregister, Harmonisierung (RegV), V zum BG
-Pflanzenkrankheiten, Bekämpfung, V
-Pflanzenschutzgebiete, Errichtung, StKB
-
-Gesetzessammlung Appenzell I. Rh. – Januar 201
-14
-
-Pflegefinanzierung, StKB
-Pflichtenhefte, StKB
-Pistenschäden, Schatzung, StKB
-Politische Rechte, V
-Polizei
-— Dienstreglement der Kantonspolizei, StKB
-— G (PolG)
-— V (PolV)
-Prämienverbilligung zur Krankenpflegegrundversicherung, LdsgB
-Prämienverbilligung in der Krankenversicherung, StKB
-Preise, Bekanntgabe, V
-Pro Innerrhoden, Errichtung einer Stiftung
-— G
-— V
-
 V
-I
 IV
 I
 
+221.310
+172.310
+150.010
+916.130
+450.012
 800.011
-172.312
 700.012
 160.010
 
@@ -1571,12 +1610,14 @@ III
 IV
 IV
 V
+VI
 IV
 V
 
 688.000
-700.013
+611.001
 837.501
+900.020
 700.011
 746.010
 
@@ -1592,14 +1633,101 @@ V
 725.020
 814.001
 
+P
+Pacht, landwirtschaftliche, V zum BG
+Personalverordnung (PeV)
+Personenregister, Harmonisierung (RegV), V zum BG
+Pflanzenkrankheiten, Bekämpfung, V
+Pflanzenschutzgebiete, Errichtung, StKB
+Pflegefinanzierung, StKB
+Pistenschäden, Schatzung, StKB
+Politische Rechte, V
+Polizei
+— Dienstreglement der Kantonspolizei, StKB
+— G (PolG)
+— V (PolV)
+Prämienverbilligung zur Krankenpflegegrundversicherung, LdsgB
+Prämienverbilligung in der Krankenversicherung, StKB
+Preise, Bekanntgabe, V
+Pro Innerrhoden, Errichtung einer Stiftung
+— G
+— V
+
+R
+Radio- und Fernsehprogramm, Versorgung, G
+Rechnungslegung, StKB
+Regionale Arbeitsvermittlung, StKB
+Regionalpolitik, V (NRP-Verordnung)
+Reklamen, Aussenreklamen und Anschlagstellen, StKB
+Rohrleitungen, Einführungsverordnung zum eidgenössischen G
+Ruhetage, öffentliche
+— G
+— Öffnung von Verkaufsgeschäften, V
+
+S
+Sanierung bestehender Bahnübergänge, V
+Schall- und Laserverordnung, Vollzug, StKB
+Schätzung von Grundstücken
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2017
+15
+
+—V
+— StKB
+Schätzung von Pistenschäden, StKB
+Schriftgut, Umgang, StKB
+Schuldbetreibung und Konkurs (EG SchKG), EG zum BG
+Schule
+— Ausbildungsbeiträge
+—G
+— StKB
+—V
+— Beiträge an die Kosten der Zahnbehandlung der
+Schulkinder, StKB
+— Gesundheitliche Dienste in den Schulen, V
+— Gymnasium
+— Gymnasialverordnung (GymV)
+— Kündigungsfrist für Lehrkräfte am Gymnasium, StKB
+— LdsKB zur GymV
+— StKB zur GymV
+— Hochschulen, Kostenbeiträge, G
+— Kantonsschule siehe Gymnasium
+— Schulgemeinden, Grenzbeschriebe, GrRB
+— Schulgesetzgebung
+— G(SchG)
+— LdsKB
+— StKB
+— V (SchV)
+Schutz der Gewässer, EG zum BG
+— G (EG GSchG)
+— V (VEG GSchG)
+Schutzplatzersatzbeiträge, V
+Schwarzarbeit, Entsendung, StKB
+Solaranlagen, Baubewilligungspflicht, StKB
+Soziale Härtefälle, Fonds, StKB
+Sozialhilfe, öffentliche
+— G (ShiG)
+— V (ShiV)
+Spital und Pflegeheim Appenzell
+— G (SpitG)
+— Personalregelungen
+— Spitalrat, Amtsdauer der Mitglieder, StKB
+— V (SpitV)
+Sport
+— G (SportG)
+— StKB zur SportV
+— V (SportV)
+
 II
 II
 IV
+III
 II
 
 211.450
 211.451
 700.012
+432.101
 280.100
 
 III
@@ -1615,82 +1743,6 @@ III
 
 411.511
 400.110
-
-R
-Radio- und Fernsehprogramm, Versorgung, G
-Raumplanung, Anwendung der Änderung des BG (RPG), StKB
-Regionale Arbeitsvermittlung, StKB
-Reklamen, Aussenreklamen und Anschlagstellen, StKB
-Rohrleitungen, Einführungsverordnung zum eidgenössischen G
-Ruhetage, öffentliche
-— G
-— Öffnung von Verkaufsgeschäften, V
-
-S
-Sanierung bestehender Bahnübergänge, V
-Schall- und Laserverordnung, Vollzug, StKB
-Schätzung von Grundstücken
-—V
-— StKB
-Schätzung von Pistenschäden, StKB
-Schuldbetreibung und Konkurs (EG SchKG), EG zum BG
-Schule
-— Ausbildungsbeiträge
-—G
-— StKB
-—V
-— Beiträge an die Kosten der Zahnbehandlung der
-Schulkinder, StKB
-— Gesundheitliche Dienste in den Schulen, V
-— Gymnasium
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
-15
-
-— Gymnasialverordnung (GymV)
-— Kündigungsfrist für Lehrkräfte am Gymnasium, StKB
-— LdsKB zur GymV
-— StKB zur GymV
-— Hochschulen, Kostenbeiträge, G
-— Kantonsschule siehe Gymnasium
-— Schulgemeinden, Grenzbeschriebe, GrRB
-— Schulgesetz (SchG)
-—G
-— LdsKB
-— StKB
-— V (SchV)
-Schutz der Gewässer, EG zum BG
-— G (EG GSchG)
-— V (VEG GSchG)
-Schwarzarbeit, Entsendung, StKB
-Sozialhilfe, öffentliche
-— G (ShiG)
-— V (ShiV)
-Sozialhilfeverordnung (ShiV)
-Spital und Pflegeheim Appenzell
-— G (SpitG)
-— Spezielle Personalbestimmungen
-— Spitalrat, Amtsdauer der Mitglieder, StKB
-— V (SpitV)
-Sportgesetz (SportG)
-— G
-— StKB zur SportV
-— V (SportV)
-Sportveranstaltungen, Massnahmen gegen Gewalt, StKB
-Sport-Toto-Gewinnanteile, Verwendung und Verteilung, StKB
-Sport-Toto, Zahlenlotto, Aufteilung des Gewinnanteiles, StKB
-Staatspersonal, Anstellungsbedingungen
-— Spezielle Personalbestimmungen, Spitalratsbeschluss
-— StKB (StKB PeV)
-— V (PeV)
-Steuern
-— Befreiung von der Erbschafts-, Vermächtnisund Schenkungssteuer
-— Gegenrechtserklärung Bern
-— Gegenrechtsvereinbarung Aargau
-— Gegenrechtsvereinbarung Appenzell A. Rh.
-— Gegenrechtsvereinbarung Basel-Stadt
-— Gegenrechtsvereinbarung Basel-Landschaft
-— Gegenrechtsvereinbarung St. Gallen
 
 II
 II
@@ -1720,7 +1772,9 @@ III
 
 V
 V
+lll
 V
+IV
 V
 V
 V
@@ -1728,10 +1782,12 @@ V
 
 814.300
 814.310
+520.010
 823.302
+700.015
+850.511
 850.000
 850.000
-850.010
 850.010
 
 V
@@ -1747,50 +1803,37 @@ V
 III
 III
 III
-III
-VI
-VI
 
 415.000
 415.011
 415.010
-550.701
-935.512
-935.511
 
-I
-I
-I
-
-172.314
-172.311
-172.310
-
-IV
-IV
-IV
-IV
-IV
-IV
-
-648.910
-648.923
-648.921
-648.926
-648.926
-648.924
-
-Gesetzessammlung Appenzell I. Rh. – Januar 201
+Gesetzessammlung Appenzell I. Rh. – Januar 2017
 16
 
+Sport-Toto-Gewinnanteile, Verwendung und Verteilung, StKB
+Sport-Toto, Zahlenlotto, Aufteilung des Gewinnanteiles, StKB
+Staatspersonal, Anstellungsbedingungen
+— Informatiknutzung, StKB
+— Personalregelungen, Spitalratsbeschluss
+— StKB (StKB PeV)
+— V (PeV)
+Steuern
+— Befreiung von der Erbschafts-, Vermächtnisund Schenkungssteuer
+— Gegenrechtserklärung Bern
+— Gegenrechtsvereinbarung Aargau
+— Gegenrechtsvereinbarung Appenzell A. Rh.
+— Gegenrechtsvereinbarung Basel-Stadt
+— Gegenrechtsvereinbarung Basel-Landschaft
+— Gegenrechtsvereinbarung St. Gallen
 — Gegenrechtsvereinbarung Uri
 — Gegenrechtsvereinbarung Zürich
-— Bundessteuer, StKB zum BG
+— Direkte Bundessteuer, V zum BG
 — Steueranrechnung, Pauschale, StKB
 — Steuerbegünstigte Arbeitsbeschaffungsreserven
-— Steuergesetz
+— Steuergesetzgebung
 — G (StG)
-— StKB
+— StKB zum StG und zur StV
 — V (StV)
 — Steuerparameter, GrRB
 — Verrechnungssteuer, StKB zum BG
@@ -1808,33 +1851,48 @@ Stiftungen
 —G
 — StKB
 Stipendien (Ausbildungsbeiträge)
-— Ausbildungsbeiträge, G
-— Ausbildungsbeiträge, StKB
-— Ausbildungsbeiträge, V
+—G
+— StKB
+—V
 Strafprozessordnung (EG StPO)
-Strafregister und Strafkontrolle, StKB
-Strafvollzug und die Halbgefangenschaft
-Strafvollzug, gemeinnützige Arbeit, StKB
-Strassenverkehr
-— Abgaben, Höhe, StKB
-— EG (EG SVG)
-— V zum EG zum BG (VEG SVG)
-Strassenwesen
-— Strassengesetz (StrG)
-— Strassenverordnung (StrV)
-Strukturverbesserungen, Fonds, StKB
-Strukturverbesserungen und soziale Begleitmassnahmen, V
-Swisslos siehe Lotterien und Wetten
 
+VI
+VI
+
+935.512
+935.511
+
+I
+I
+I
+I
+
+172.315
+172.314
+172.311
+172.310
+
+IV
+IV
+IV
+IV
+IV
+IV
 IV
 IV
 IV
 IV
 V
 
+648.910
+648.923
+648.921
+648.926
+648.926
+648.924
 648.925
 648.922
-658.001
+658.010
 672.001
 823.110
 
@@ -1880,14 +1938,33 @@ III
 III
 III
 II
-II
-II
-II
 
 416.000
 416.011
 416.010
 312.000
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2017
+17
+
+Strafregister und Strafkontrolle, StKB
+Strafvollzug und die Halbgefangenschaft, StKB
+Strafvollzug, gemeinnützige Arbeit, StKB
+Strassenverkehr
+— Abgaben, Höhe, StKB
+— EG (EG SVG)
+— V zum EG (VEG SVG)
+Strassenwesen
+— Strassengesetz (StrG)
+— Strassenverordnung (StrV)
+Strukturverbesserungen, Fonds, StKB
+Strukturverbesserungen und soziale Begleitmassnahmen, V
+Swisslos siehe Lotterien und Wetten
+
+II
+II
+II
+
 330.001
 340.002
 340.003
@@ -1910,20 +1987,6 @@ VI
 913.011
 913.010
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
-17
-
-T
-Tierschutzgesetz (EV TSchG), EV zum BG
-Tierseuchen
-— Entschädigungen zur Tierseuchenverordnung, StKB
-— V
-Tourismusförderung
-— Fonds, StKB
-— G (TFG)
-— V (TFV)
-Tuberkulose, Massnahmen, Bekämpfung von Krankheiten, StKB
-
 III
 
 452.010
@@ -1937,12 +2000,10 @@ VI
 VI
 VI
 VI
-V
 
 935.111
 935.100
 935.110
-818.101
 
 IV
 II
@@ -1968,22 +2029,60 @@ VI
 822.210
 812.001
 
-V
-V
-V
+T
+Tierschutzgesetz, EV zum BG (EV TSchG)
+Tierseuchen
+— Entschädigungen zur Tierseuchenverordnung, StKB
+— V
+Tourismusförderung
+— Fonds, StKB
+— G (TFG)
+— V (TFV)
 
-744.301
-740.300
-740.301
+U
+Übereinkommen, siehe Konkordate
+Übergang des Vermögens des Inneren und Äusseren Landes
+Übertretungsstrafgesetz (UeStG)
+Umweltschutz
+— EG zum BG (EG USG)
+— V zum EG (VEG USG)
+Unfallversicherung, StKB zum BG
+Unterhaltsbeiträge, Inkassohilfe und Bevorschussung (IBV), V
 
-II
-II
+V
+Vereinbarungen, siehe Konkordate
+Verfassung für den eidgenössischen Stand Appenzell I. Rh.
+Verkaufsgeschäfte, Öffnung an öffentlichen Ruhetagen, V
+Verkehr mit Heilmitteln, StKB
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2017
+18
+
+Verkehrsunternehmen
+— Automobilkonzession, StKB zur Bundesverordnung
+— Öffentlicher Verkehr, G
+Verpfändung der Liegenschaften (Zeddelgesetz, ZeG)
+Verrechnungssteuer, StKB zum BG
+Versicherung der Angestellten (Gruppenversicherung), StKB
+Versicherungskasse
+— StKB
+— V
+— Wahlen der Arbeitgebervertreter, StKB
+Verträge über die Kantonsgrenze
+Verwaltungsgerichtsgesetz (VerwGG)
+Verwaltungsverfahrensgesetz (VerwVG)
+Viehverpfändung, V
+Viehwährschaft, kantonale Zusatzbestimmungen, GrRB
+Viehzucht, Viehabsatz, Unterstützung von Viehversicherungen, V
+
+V
+V
 II
 IV
 I
 
-211.600
-211.610
+744.301
+740.300
 211.400
 658.002
 172.401
@@ -1992,56 +2091,17 @@ I
 I
 I
 I
-
-172.411
-172.410
-132.200
-173.400
-
-U
-Übereinkommen, interkantonale, siehe Konkordate
-Übergang des Vermögens des Inneren und Äusseren Landes
-Übertretungsstrafgesetz (UeStG)
-Umweltschutz
-— EG zum BG (EG USG)
-— V zum EG zum BG (VEG USG)
-Unfallversicherung, StKB zum BG
-Unterhaltsbeiträge, Inkassohilfe und Bevorschussung (IBV), V
-
-V
-Vereinbarungen, interkantonale, siehe Konkordate
-Verfassung für den eidgenössischen Stand Appenzell I. Rh.
-Verkaufsgeschäfte, Öffnung an öffentlichen Ruhetagen, V
-Verkehr mit Heilmitteln, StKB
-Verkehrsunternehmen
-— Automobilkonzession, StKB zur BV
-— Beiträge, G
-— Beteiligung der Bezirke an den Appenzellerbahnen, StKB
-Vermessung
-— G (VermG)
-— V (VermV)
-Verpfändung der Liegenschaften (Zeddelgesetz, ZeG)
-Verrechnungssteuer, StKB zum BG
-Versicherung der Angestellten (Gruppenversicherung), StKB
-Versicherungskasse
-— Vorsorgereglement, StKB
-— V (VKV)
-Verträge über die Kantonsgrenze
-Verwaltungsgerichtsgesetz (VerwGG)
-
-Gesetzessammlung Appenzell I. Rh. – Januar 201
-18
-
-Verwaltungsverfahrensgesetz (VerwVG)
-Viehverpfändung, V
-Viehwährschaft, kantonale Zusatzbestimmungen, GrRB
-Viehzucht, Viehabsatz, Unterstützung von Viehversicherungen, V
-
+I
 I
 II
 II
 VI
 
+172.411
+172.410
+172.412
+132.200
+173.400
 172.600
 211.430
 221.210
@@ -2073,6 +2133,7 @@ IV
 III
 VI
 VI
+III
 
 721.000
 721.010
@@ -2080,13 +2141,50 @@ VI
 660.010
 922.301
 935.301
+530.010
 
 VI
 VI
-V
+VI
 
 900.000
 900.010
+900.011
+
+W
+Waffen, Waffenzubehör und Munition, EV zum BG (EV WG)
+Waisen- und Erbschaftslade, Führung, V
+Wald
+— EG zum BG (EG WaG)
+— V zum EG (VEG WaG)
+Wald - und Güterstrassen, Beitragsleistung an den Unterhalt, V
+Wanderwege
+— Fuss- und Wanderwege
+— EG zum BG (EG FWG)
+— V zum EG zum BG (VEG FWG)
+Wasserbau
+— G (WbauG)
+— V (WbauV)
+Wasserversorgungen, Fonds für die Unterstützung, StKB
+Wehrpflichtersatzabgabe) EV zum BG (EV WP)
+Wildschadenreglement, StKB
+Wirteberuf, Fähigkeitsausweis, StKB
+Wirtschaftliche Landesversorgung
+Wirtschaftsförderung
+— G (WFG)
+— V (WiFöV)
+— Landwirtschaft, StKB
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2017
+19
+
+Wohnbau- und Eigentumsförderung, V
+Wohnbausanierungen, Unterstützung
+— G (WSG)
+— V (WSV)
+
+V
+
 845.010
 
 V
@@ -2110,44 +2208,21 @@ II
 II
 I
 II
+IV
 
 211.110
 172.112
 322.001
-
-W
-Waffen, Waffenzubehör und Munition (EV WG), EV zum BG
-Waisen- und Erbschaftslade, Führung, V
-Wald
-— EG zum BG (EG WaG)
-— V zum EG zum BG (VEG WaG)
-Wald - und Güterstrassen, Beitragsleistung an den Unterhalt, V
-Wanderwege
-— Fuss- und Wanderwege
-— EG zum BG (EG FWG)
-— V zum EG zum BG (VEG FWG)
-Wasserbau
-— G (WbauG)
-— V (WbauV)
-Wasserversorgungen, Fonds für die Unterstützung, StKB
-Wehrpflichtersatzabgabe (EV WP), EV zum BG
-Wildschadenreglement, StKB
-Wirteberuf, Fähigkeitsausweis, StKB
-Wirtschaftsförderung
-— G (WFG)
-— V (WFV)
-Wohnbau- und Eigentumsförderung, V
-Wohnbausanierungen, Unterstützung
-— G (WSG)
-— V (WSV)
+702.010 IV
 
 Z
 Zahlenlotto und Sport-Toto, Aufteilung des Gewinnanteiles, StKB
 Zeddelgesetz, Erläuterung, GrRB
 Zeddelgesetz (ZeG)
-Zivilgesetzbuch (EG ZGB)
-Zivilprozessordnung (EG ZPO)
+Zivilgesetzbuch, EG (EG ZGB)
+Zivilprozessordnung, EG (EG ZPO)
 Zivilschutz siehe Bevölkerungsschutz
 Zivilstandsverordnung (ZiV)
 Zuständigkeiten bei den Immobilien und Konzessionen, StKB
 Zuständigkeit im militärischen Disziplinarstrafrecht, StKB
+Zweitwohnungen, EV zum Bundesgesetz
