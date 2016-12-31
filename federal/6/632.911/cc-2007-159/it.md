@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Ordinanza del 16 marzo 2007 concernente le aliquote di dazio preferenziali a favore dei Paesi in sviluppo (Ordinanza sulle preferenze tariffali)"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20160101-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ a favore dei Paesi in sviluppo
 632.911
 
 (Ordinanza sulle preferenze tariffali)
-del 16 marzo 2007 (Stato 1° gennaio 2016)
+del 16 marzo 2007 (Stato 1° gennaio 2017)
 
 Il Consiglio federale svizzero,
 visto l’articolo 1 capoverso 1 della legge del 9 ottobre 19811 sulle preferenze
@@ -135,7 +135,7 @@ Nuovo testo giusta il n. I dell’O del 7 dic. 2007, in vigore dal 1° gen. 2008
 Nuovo testo giusta il n. I dell’O del 25 mar. 2009, in vigore dal 1° apr. 2009
 (RU 2009 1149).
 La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937),
 con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 Nuove voci di tariffa giusta il n. 11 dell’all. 3 all’O del 22 giu. 2011 concernente la
 modifica della tariffa doganale, in vigore dal 1° gen. 2012 (RU 2011 3331).
@@ -245,23 +245,14 @@ Allegato 115
 (art. 2, 5 cpv. 4, 6 cpv. 1 e 2)
 
 Elenco dei Paesi e territori in sviluppo
-Colonna A:
-Colonna B:
-Colonna C:
-Colonna D:
-Colonna E:
-
-Codice ISO del Paese
-Nome del Paese
-Paesi che sono considerati Paesi in sviluppo meno progrediti
-(art. 6 cpv. 1)
-Paesi che hanno aderito ad un’iniziativa internazionale per la
-riduzione del debito e che non sono ancora sdebitati
-(art. 6 cpv. 2)
-Sospensioni delle preferenze tariffali
-(art. 5 cpv. 4; art. 2 cpv. 1 della L del 9 ott. 1981 sulle preferenze
-tariffali)
-
+Colonna A: Codice ISO del Paese
+Colonna B: Nome del Paese
+Colonna C: Paesi che sono considerati Paesi in sviluppo meno progrediti (art. 6
+cpv. 1)
+Colonna D: Paesi che hanno aderito ad un’iniziativa internazionale per la riduzione
+del debito e che non sono ancora sdebitati (art. 6 cpv. 2)
+Colonna E: Sospensioni delle preferenze tariffali (art. 5 cpv. 4; art. 2 cpv. 1 della L
+del 9 ott. 1981 sulle preferenze tariffali)
 A
 
 B
@@ -755,8 +746,6 @@ lordo
 22 91
 29 10
 29 81
-0204. 10 10, 21 10
-22 10, 23 10
 
 Fr./pezzo
 
@@ -783,20 +772,21 @@ esente
 13.—
 10.—
 10.—
-10.—
-10.—
 
 Nuovo testo giusta il n. II cpv. 1 dell’O del 25 mar. 2009 (RU 2009 1149). Aggiornato
 dal n. I cpv. 2 dell’O del 10 giu. 2011 (RU 2011 2541), dal n. 11 dell’all. 3 all’O del
-22 giu. 2011 concernente la modifica della tariffa doganale (RU 2011 3331) e dal n. I cpv.
-2 dell’O del 6 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 1573 4499).
+22 giu. 2011 concernente la modifica della tariffa doganale (RU 2011 3331), dal n. I cpv.
+2 dell’O del 6 giu. 2014 (RU 2014 1573 4499), dal n. 8 dell’all. 3 all’O del 10 giu. 2016
+concernente la modifica della tariffa doganale (RU 2016 2445) e dal n. 5 dell’all. 2 dell’O
+del 29 giu. 2016 che modifica la tariffa doganale relativamente ai dazi doganali per alcuni
+prodotti delle tecnologie dell’informazione, in vigore dal 1° gen. 2017 (RU 2016 2647).
 RS 632.10, allegato
 
 9
 
 632.911
 
-Voce di tariffa17
+Voce di tariffa
 
 Tariffe doganali
 
@@ -804,6 +794,8 @@ Aliquota di dazio preferenziale
 applicabile Aliquota normale
 meno
 
+0204. 10 10, 21 10
+22 10, 23 10
 30 10, 41 10
 42 10, 43 10
 50 10
@@ -846,27 +838,12 @@ meno
 19 91
 0301. 11 00/19 00
 92 00/93 00
-99 10
+99 20
 0302. 19 00
 71 00/79 00
-89 10, 90 00
+89 20, 91 00
 0303. 19 00/29 00
-89 10, 90 00
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
-0304. 31 00/39 00
-49 10, 51 00
-
-esente
-esente
+89 20, 91 00
 
 10
 
@@ -880,7 +857,17 @@ esente
 
 esente
 esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
 
+10.—
+10.—
 10.—
 10.—
 9.—
@@ -921,7 +908,7 @@ Contingenti doganali; disposizioni particolari
 
 O sulle preferenze tariffali
 
-Voce di tariffa17
+Voce di tariffa
 
 Aliquota di dazio preferenziale
 
@@ -930,16 +917,19 @@ Contingenti doganali; disposizioni particolari
 applicabile Aliquota normale
 meno
 
-59 10
+0304. 31 00/39 00
+49 20, 51 00
+59 20
 61 00/69 00
-82 00, 89 10
+82 00, 89 20
 0305. 20 00
-31 10, 39 10
+31 00, 39 20
 43 00/44 00
-49 10
-59 10
+49 20
+52 00
+59 20
 64 00
-69 10
+69 20
 0402. 21 11
 91 10
 0403. 10 10/10 20
@@ -971,6 +961,9 @@ esente
 esente
 esente
 esente
+esente
+esente
+esente
 
 0504. 00 39
 0507. 10 00
@@ -984,9 +977,6 @@ esente
 13 10
 14 10
 15 10
-19 11/19 18
-90 90
-0604. 20 29, 90 12
 
 esente
 esente
@@ -1023,9 +1013,6 @@ esente
 20.—
 20.—
 20.—
-20.—
-esente
-esente
 
 miele d’acacia
 altro
@@ -1039,7 +1026,7 @@ elemento mobile
 
 632.911
 
-Voce di tariffa17
+Voce di tariffa
 
 Tariffe doganali
 
@@ -1047,6 +1034,9 @@ Aliquota di dazio preferenziale
 applicabile Aliquota normale
 meno
 
+19 11/19 18
+90 90
+0604. 20 29, 90 12
 90 99
 0701. 10 10
 90 10
@@ -1096,12 +1086,12 @@ meno
 90 21/90 28
 90 30/90 31
 90 40/90 41
-90 50/90 51
-90 60/90 61
-90 90
 
 12
 
+20.—
+esente
+esente
 esente
 esente
 esente
@@ -1147,9 +1137,6 @@ esente
 2.—
 2.—
 3.50
-5.—
-5.—
-5.—
 5.—
 5.—
 
@@ -1163,7 +1150,7 @@ Contingenti doganali; disposizioni particolari
 
 O sulle preferenze tariffali
 
-Voce di tariffa17
+Voce di tariffa
 
 Aliquota di dazio preferenziale
 
@@ -1172,6 +1159,9 @@ Contingenti doganali; disposizioni particolari
 applicabile Aliquota normale
 meno
 
+90 50/90 51
+90 60/90 61
+90 90
 0707. 00 10/00 11
 00 20/00 21
 0708. 10 10
@@ -1220,10 +1210,10 @@ meno
 30 90, 40 90
 50 90, 90 80
 0801. 11 00/19 00
-0802. 21 90, 22 90
-31 90, 32 90
-61 00/90 90
 
+5.—
+5.—
+5.—
 5.—
 5.—
 esente
@@ -1278,15 +1268,12 @@ aglio e pomodori, non mescolati
 –.75
 –.75
 esente
-esente
-esente
-esente
 
 13
 
 632.911
 
-Voce di tariffa17
+Voce di tariffa
 
 Tariffe doganali
 
@@ -1294,9 +1281,12 @@ Aliquota di dazio preferenziale
 applicabile Aliquota normale
 meno
 
+0802. 21 90, 22 90
+31 90, 32 90
+61 00/90 90
 0804. 10 00
 20 20/50 00
-0805. 10 00/20 00
+0805. 10 00/29 00
 40 00, 90 00
 0807. 11 00/19 00
 0808. 10 11
@@ -1339,9 +1329,6 @@ meno
 0909. 21 00/
 0910. 99 00
 1001. 19 90
-1006. 30 90
-40 90
-1007. 10 00, 90 90
 
 14
 
@@ -1351,6 +1338,9 @@ esente
 esente
 esente
 esente
+esente
+esente
+esente
 2.50
 esente
 esente
@@ -1371,9 +1361,6 @@ esente
 esente
 esente
 
-esente
-esente
-esente
 esente
 esente
 esente
@@ -1403,7 +1390,7 @@ Contingenti doganali; disposizioni particolari
 
 O sulle preferenze tariffali
 
-Voce di tariffa17
+Voce di tariffa
 
 Aliquota di dazio preferenziale
 
@@ -1412,9 +1399,15 @@ Contingenti doganali; disposizioni particolari
 applicabile Aliquota normale
 meno
 
+1006. 30 90
+40 90
+1007. 10 00, 90 90
 1008. 50 29
 90 27
 
+esente
+esente
+esente
 esente
 esente
 
@@ -1459,15 +1452,7 @@ esente
 90 91/90 99
 1502. 10 91/10 99
 90 91/90 99
-1504. 10 98/10 99
-20 91/20 99
-30 91/30 99
-1505. 00 99
 
-esente
-esente
-esente
-esente
 esente
 esente
 esente
@@ -1518,15 +1503,12 @@ per usi tecnici
 per usi tecnici
 per usi tecnici
 per usi tecnici
-per usi tecnici
-per usi tecnici
-per usi tecnici
 
 15
 
 632.911
 
-Voce di tariffa17
+Voce di tariffa
 
 Tariffe doganali
 
@@ -1537,8 +1519,16 @@ Contingenti doganali; disposizioni particolari
 applicabile Aliquota normale
 meno
 
+1504. 10 98/10 99
+20 91/20 99
+30 91/30 99
+1505. 00 99
 1506. 00 91/00 99
 
+esente
+esente
+esente
+esente
 esente
 
 1508. 10 90
@@ -1575,68 +1565,65 @@ esente
 90 98/90 99
 1516. 10 91/10 99
 20 92/20 98
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
 1517. 10 62, 10 67
 10 72, 10 77
 10 82, 10 87
 10 92, 10 97
 90 20
 90 62, 90 67
-
-em
-em
-em
-em
-esente
-em
-
 1518. 00 19
 00 89/00 92
 00 97
-1520. 00 00
 
 esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+em
+em
+em
+em
+esente
+em
 esente
 esente
 esente
 
 16
 
+per usi tecnici
+per usi tecnici
+per usi tecnici
 olio di piede di bue, grassi e oli di ossa,
 per usi tecnici
 per usi tecnici
@@ -1680,7 +1667,7 @@ per usi tecnici
 
 O sulle preferenze tariffali
 
-Voce di tariffa17
+Voce di tariffa
 
 Aliquota di dazio preferenziale
 
@@ -1689,6 +1676,7 @@ Contingenti doganali; disposizioni particolari
 applicabile Aliquota normale
 meno
 
+1520. 00 00
 1521. 90 20
 1601. 00 21, 00 31
 00 49
@@ -1704,6 +1692,7 @@ meno
 20 90
 1701. 13 00/14 00
 
+esente
 esente
 
 esente
@@ -1799,7 +1788,7 @@ funghi, capperi e olive
 
 632.911
 
-Voce di tariffa17
+Voce di tariffa
 
 Tariffe doganali
 
@@ -1940,7 +1929,7 @@ prugne
 
 O sulle preferenze tariffali
 
-Voce di tariffa17
+Voce di tariffa
 
 Aliquota di dazio preferenziale
 
@@ -1966,12 +1955,15 @@ meno
 90 99
 2201. 10 00
 2202. 10 00
-90 90
-2204. 21 50
-29 41/29 42
-29 50
-30 00
+91 00
+99 90
 2203. 00 10/00 39
+2204. 21 50
+22 41/22 42
+22 50
+29 43/29 44
+29 60
+30 00
 2205. 10 20, 90 20
 2207. 10 00/20 00
 2208. 20 11/90 10
@@ -1993,9 +1985,6 @@ meno
 2905. 11 90, 12 90
 13 00, 14 90
 16 90, 17 00
-19 80, 22 99
-29 99/42 00
-43 00
 
 esente
 esente
@@ -2011,6 +2000,8 @@ esente
 esente
 em
 em
+esente
+esente
 esente
 esente
 esente
@@ -2027,6 +2018,7 @@ esente
 non a base di frutta a granella
 non a base di frutta a granella
 
+17.50
 17.50
 17.50
 
@@ -2047,15 +2039,12 @@ esente
 esente
 esente
 esente
-esente
-esente
-em
 
 19
 
 632.911
 
-Voce di tariffa17
+Voce di tariffa
 
 Tariffe doganali
 
@@ -2063,6 +2052,9 @@ Aliquota di dazio preferenziale
 applicabile Aliquota normale
 meno
 
+19 80, 22 99
+29 99/42 00
+43 00
 44 00/59 90
 2906. 11 90/
 2908. 99 80
@@ -2078,7 +2070,7 @@ meno
 3407. 00 00
 3503. 0000/
 3504. 00 00
-3506. 10 00/91 90
+3506. 10 00/91 80
 99 10
 99 90
 3507 1010/
@@ -2098,17 +2090,18 @@ meno
 12 90/13 00
 19 90/70 00
 3824. 10 10
-10 90/90 19
-90 91
-90 98
+19 90/99 19
+99 91
+99 99
 3825. 10 00/69 00
 90 90
 3826. 00 90
-3901. 10 00/
-4911. 99 00
 
 20
 
+esente
+esente
+em
 esente
 esente
 esente
@@ -2132,8 +2125,6 @@ esente
 esente
 esente
 esente
-
-esente
 esente
 esente
 esente
@@ -2152,7 +2143,7 @@ Contingenti doganali; disposizioni particolari
 
 O sulle preferenze tariffali
 
-Voce di tariffa17
+Voce di tariffa
 
 Aliquota di dazio preferenziale
 
@@ -2161,6 +2152,8 @@ Contingenti doganali; disposizioni particolari
 applicabile Aliquota normale
 meno
 
+3901. 10 00/
+4911.99 90
 5004. 00 10/
 5007. 90 30
 5104. 00 00/
@@ -2192,40 +2185,35 @@ meno
 6305. 10 00
 6305. 20 00/
 6309. 00 00
-
-50 %
-50 %
-esente
-50 %
-esente
-50 %
-esente
-50 %
-esente
-esente
-
-50 %
-50 %
-
-esente
-50 %
-esente
-50 %
-esente
-50 %
-esente
-50 %
-
 6401. 10 00/
-6507. 00 00
 6601. 10 00/99 00
-
-esente
-esente
-
 6602. 00 00/
 9706. 00 00
 
+esente
+50 %
+50 %
+esente
+50 %
+esente
+50 %
+esente
+50 %
+esente
+esente
+
+50 %
+50 %
+
+esente
+50 %
+esente
+50 %
+esente
+50 %
+esente
+50 %
+esente
 esente
 
 21

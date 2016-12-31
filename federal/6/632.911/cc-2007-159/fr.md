@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Ordonnance du 16 mars 2007 fixant les droits de douane préférentiels en faveur des pays en développement (Ordonnance sur les préférences tarifaires)"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20160101-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ en faveur des pays en développement
 632.911
 
 (Ordonnance sur les préférences tarifaires)
-du 16 mars 2007 (Etat le 1er janvier 2016)
+du 16 mars 2007 (Etat le 1er janvier 2017)
 
 Le Conseil fédéral suisse,
 vu l’art. 1, al. 1, de la loi du 9 octobre 1981 sur les préférences tarifaires1,
@@ -130,7 +130,7 @@ Nouvelle teneur selon le ch. I de l’O du 7 déc. 2007, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 25 mars 2009, en vigueur depuis le 1er avr. 2009
 (RO 2009 1149).
 La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
 été tenu compte de cette mod. dans tout le texte.
 Nouveaux numéros selon le ch. 11 de l’annexe 3 à l’O du 22 juin 2011 modifiant le tarif
 des douanes, en vigueur depuis le 1er janv. 2012 (RO 2011 3331).
@@ -200,8 +200,8 @@ prises au titre de l’al. 1. conformément à l’art. 10, al. 4, de la loi fé
 11
 12
 
-RS 946.39. Le renvoi a été adapté en application de l’art. 12 al. 2 de la Loi du 18 juin
-2004 sur les publications officielles (RS 170.512).
+RS 946.39. Le renvoi a été adapté en application de l’art. 12 al. 2 de la L du 18 juin 2004
+sur les publications officielles (RS 170.512).
 RS 946.201
 
 3
@@ -320,7 +320,7 @@ X
 Nouvelle teneur selon le ch. I de l’O du 15 août 2012 (RO 2012 4331). Mise à jour selon
 le ch. I de l’O du 17 sept. 2010 (RO 2010 4097, 2014 1463), le ch. I de l’O du
 20 août 2014 (RO 2014 2749) et le ch. I al. 1 de l’O du 6 juin 2014, en vigueur depuis le
-1er janvier 2015 (RO 2014 1573 4499).
+1er janv. 2015 (RO 2014 1573 4499).
 
 5
 
@@ -676,18 +676,18 @@ Annexe 216
 Liste des préférences tarifaires
 N° du tarif17
 
-0101. 21 10
+0101.21 10
 29 11
 29 91
-0102. 29 11
+0102.29 11
 39 11
 90 12
 29 91
 39 91
 90 92
-0103. 91 10/91 20
+0103.91 10/91 20
 92 10/92 20
-0104. 10 10/10 20
+0104.10 10/10 20
 20 10/20 20
 
 Taux préférentiel
@@ -720,14 +720,14 @@ exempt
 3.—
 Fr./100 kg brut
 
-0105. 99 00
-0201. 10 11, 10 91
+0105.99 00
+0201.10 11, 10 91
 20 11, 20 91
 30 11, 30 91
-0202. 10 11, 10 91
+0202.10 11, 10 91
 20 11, 20 91
 30 11, 30 91
-0203. 11 10
+0203.11 10
 11 91
 12 10
 12 91
@@ -769,8 +769,10 @@ exempt
 
 Nouvelle teneur selon le ch. II al. 1 de l’O du 25 mars 2009 (RO 2009 1149). Mise à jour
 selon le ch. I al. 2 de l’O du 10 juin 2011 (RO 2011 2541), le ch. 11 de l’annexe 3 à
-l’O du 22 juin 2011 modifiant le tarif des douanes (RO 2011 3331) et le ch. I al. 2 de l’O
-du 6 juin 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 1573).
+l’O du 22 juin 2011 modifiant le tarif des douanes (RO 2011 3331), le ch. I al. 2 de l’O du
+6 juin 2014 (RO 2014 1573 4499), le ch. 8 de l’annexe 3 à l’O du 10 juin 2016 modifiant
+le tarif des douanes (RO 2016 2445) et le ch. 5 de l’annexe 2 de l’O du 29 juin 2016 modifiant le tarif des douanes concernant les droits de douane pour certains produits des
+technologies de l’information, en vigueur depuis le 1er janv. 2017 (RO 2016 2647).
 RS 632.10 annexe
 
 9
@@ -784,25 +786,13 @@ Tarifs douaniers
 Taux préférentiel
 applicable
 
-Contingents tarifaires; dispositions particulières
-
-taux normal
-moins
-
-0204. 10 10, 21 10
+0204.10 10, 21 10
 22 10, 23 10
 30 10, 41 10
 42 10, 43 10
 50 10
-
-10.—
-10.—
-10.—
-10.—
-9.—
-
-0205. 00 10
-0206. 10 11, 10 21
+0205.00 10
+0206.10 11, 10 21
 10 91
 21 10, 22 10
 29 10
@@ -814,7 +804,7 @@ moins
 49 91
 80 10
 90 10
-0207. 11 10
+0207.11 10
 12 10
 14 81, 14 91
 24 10, 25 10
@@ -833,25 +823,20 @@ moins
 60 11
 60 21
 60 91
-0208. 10 00/90 90
-0210. 11 10
+0208.10 00/90 90
+0210.11 10
 11 91
 19 10
 19 91
-0301. 11 00/19 00
+0301.11 00/19 00
 92 00/93 00
-99 10
-0302. 19 00
+99 20
+0302.19 00
 71 00/79 00
-89 10, 90 00
-0303. 19 00/29 00
-89 10, 90 00
-
-9.—
-9.—
-9.—
-40.—
-40.—
+89 20, 91 00
+0303.19 00/29 00
+89 20, 91 00
+0304.31 00/39 00
 
 10
 
@@ -873,7 +858,23 @@ exempt
 exempt
 exempt
 exempt
+exempt
 
+Contingents tarifaires; dispositions particulières
+
+taux normal
+moins
+
+10.—
+10.—
+10.—
+10.—
+9.—
+9.—
+9.—
+9.—
+40.—
+40.—
 10.—
 30.—
 30.—
@@ -909,38 +910,38 @@ N° du tarif
 Taux préférentiel
 applicable
 
-0304. 31 00/39 00
-49 10, 51 00
-59 10
+49 20, 51 00
+59 20
 61 00/69 00
-82 00, 89 10
-0305. 20 00
-31 10, 39 10
+82 00, 89 20
+0305.20 00
+31 00, 39 20
 43 00/44 00
-49 10
-59 10
+49 20
+52 00
+59 20
 64 00
-69 10
-0402. 21 11
+69 20
+0402.21 11
 91 10
-0403. 10 10/10 20
+0403.10 10/10 20
 90 31, 90 41
 90 49, 90 61
 90 72/90 79
-0405. 20 11, 20 91
-0406. 10 10
+0405.20 11, 20 91
+0406.10 10
 10 20
 10 90
 20 10/20 90
 30 90
-0407. 11 10
+0407.11 10
 19 10
 21 10
 29 10
 90 10
-0408. 91 10
+0408.91 10
 99 10
-0409. 00 00
+0409.00 00
 
 exempt
 exempt
@@ -955,19 +956,20 @@ exempt
 exempt
 exempt
 
-0504. 00 39
-0507. 10 00
-0511. 10 10
-0601. 10 10
+0504.00 39
+0507.10 00
+0511.10 10
+0601.10 10
 10 90/20 99
-0602. 10 00
+0602.10 00
 40 91/40 99
 90 11/90 99
-0603. 11 10, 12 10
+0603.11 10, 12 10
 13 10
 14 10
 15 10
 19 11/19 18
+90 90
 
 exempt
 exempt
@@ -1010,6 +1012,7 @@ exempt
 20.—
 20.—
 20.—
+exempt
 
 miel d’acacias
 autre
@@ -1030,16 +1033,15 @@ Tarifs douaniers
 Taux préférentiel
 applicable
 
-90 90
-0604. 20 29, 90 12
+0604.20 29, 90 12
 90 99
-0701. 10 10
+0701.10 10
 90 10
-0702. 00 10
+0702.00 10
 00 20
 00 30
 00 90
-0703. 10 11/10 13
+0703.10 11/10 13
 10 20/10 21
 10 30/10 31
 10 40/10 41
@@ -1050,7 +1052,7 @@ applicable
 90 10/90 11
 90 20/90 21
 90 90
-0704. 10 10/10 11
+0704.10 10/10 11
 10 20/10 21
 10 90/10 91
 20 10/20 11
@@ -1064,7 +1066,7 @@ applicable
 90 70/90 71
 90 80/90 81
 90 90
-0705. 11 11/11 18
+0705.11 11/11 18
 11 20/11 21
 11 91/11 98
 19 10/19 11
@@ -1074,13 +1076,15 @@ applicable
 19 50/19 51
 19 90/19 91
 21 10/21 11
-0706. 10 10/10 11
+0706.10 10/10 11
 10 20/10 21
 10 30/10 31
 90 11/90 18
 90 21/90 28
 90 30/90 31
 90 40/90 41
+90 50/90 51
+90 60/90 61
 
 12
 
@@ -1099,7 +1103,6 @@ exempt
 exempt
 exempt
 exempt
-exempt
 5.—
 5.—
 exempt
@@ -1131,6 +1134,8 @@ exempt
 2.—
 2.—
 3.50
+5.—
+5.—
 5.—
 5.—
 
@@ -1152,12 +1157,10 @@ N° du tarif
 Taux préférentiel
 applicable
 
-90 50/90 51
-90 60/90 61
 90 90
-0707. 00 10/00 11
+0707.00 10/00 11
 00 20/00 21
-0708. 10 10
+0708.10 10
 10 11
 10 20
 10 21
@@ -1168,7 +1171,7 @@ applicable
 90 80
 90 81
 90 90
-0709. 20 90
+0709.20 90
 30 10
 30 11
 40 10/40 11
@@ -1184,12 +1187,12 @@ applicable
 99 50/99 51
 99 80
 99 99
-0710. 40 00
-0711. 90 10
-0712. 20 00
+0710.40 00
+0711.90 10
+0712.20 00
 90 21
 90 81/90 89
-0713. 10 19
+0713.10 19
 10 99
 20 99
 31 99
@@ -1199,18 +1202,18 @@ applicable
 34 99, 35 99
 39 99, 50 99
 60 99, 90 89
-0714. 10 90, 20 90
+0714.10 90, 20 90
 30 90, 40 90
 50 90, 90 80
-0801. 11 00/19 00
+0801.11 00/19 00
+0802.21 90, 22 90
+31 90, 32 90
 
 Contingents tarifaires; dispositions particulières
 
 taux normal
 moins
 
-5.—
-5.—
 5.—
 5.—
 5.—
@@ -1266,6 +1269,8 @@ aulx et tomates, non mélangés
 –.75
 –.75
 exempt
+exempt
+exempt
 
 13
 
@@ -1278,15 +1283,13 @@ Tarifs douaniers
 Taux préférentiel
 applicable
 
-0802. 21 90, 22 90
-31 90, 32 90
 61 00/90 90
-0804. 10 00
+0804.10 00
 20 20/50 00
-0805. 10 00/20 00
+0805.10 00/29 00
 40 00, 90 00
-0807. 11 00/19 00
-0808. 10 11
+0807.11 00/19 00
+0808.10 11
 10 21/10 22
 10 31/10 32
 30 11/40 11
@@ -1294,38 +1297,40 @@ applicable
 40 21/40 22
 30 31/30 32
 40 31/40 32
-0809. 10 11/10 18
+0809.10 11/10 18
 10 91/10 98
 21 10/21 11
 29 10/29 11
 40 12/40 13
 40 15/40 93
 40 95
-0810. 10 10/10 11
+0810.10 10/10 11
 20 10/20 11
 20 20/20 21
 20 30
 30 12/30 22
 50 00/90 98
-0811. 10 00
+0811.10 00
 20 10
 20 90
 90 10
 90 29/90 90
-0812. 90 10
+0812.90 10
 90 80
-0813. 10 00
+0813.10 00
 40 99
 50 29
-0901. 12 00/22 00
+0901.12 00/22 00
 90 20
-0904. 12 00, 22 00
-0906. 20 00
-0908. 12 00, 22 00
+0904.12 00, 22 00
+0906.20 00
+0908.12 00, 22 00
 32 00
-0909. 21 00/
-0910. 99 00
-1001. 19 90
+0909.21 00/
+0910.99 00
+1001.19 90
+1006.30 90
+40 90
 
 14
 
@@ -1341,14 +1346,30 @@ exempt
 exempt
 exempt
 exempt
-exempt
-exempt
 2.50
 exempt
 exempt
 exempt
 2.50
 2.50
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+
+exempt
+exempt
+exempt
+exempt
 exempt
 exempt
 exempt
@@ -1362,23 +1383,6 @@ exempt
 exempt
 
 5.—
-
-exempt
-exempt
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
 
 22.50
 8.—
@@ -1396,41 +1400,37 @@ N° du tarif
 Taux préférentiel
 applicable
 
-1006. 30 90
-40 90
-1007. 10 00, 90 90
-1008. 50 29
+1007.10 00, 90 90
+1008.50 29
 90 27
 
 exempt
 exempt
 exempt
-exempt
-exempt
 
-1102. 90 59
-1104. 30 99
-1106. 10 90
-1107. 10 19, 20 19
-1108. 11 90
+1102.90 59
+1104.30 99
+1106.10 90
+1107.10 19, 20 19
+1108.11 90
 12 90
 13 90
 14 90
 19 19
 19 99
 20 90
-1201. 10 00, 90 99
-1202. 30 00, 41 99
+1201.10 00, 90 99
+1202.30 00, 41 99
 42 99
-1203. 00 90
-1204. 00 99
-1205. 10 31/10 39
+1203.00 90
+1204.00 99
+1205.10 31/10 39
 10 61/10 69
 90 31/90 39
 90 61/90 69
-1206. 00 31/00 39
+1206.00 31/00 39
 00 61/00 69
-1207. 10 91/10 99
+1207.10 91/10 99
 21 00
 29 91/29 99
 30 91/30 99
@@ -1441,15 +1441,21 @@ exempt
 91 18/91 19
 99 27/99 29
 99 88/99 89
-1208. 10 90
+1208.10 90
 90 90
-1404. 20 90
-1501. 10 91/10 99
+1404.20 90
+1501.10 91/10 99
 20 91/20 99
 90 91/90 99
-1502. 10 91/10 99
+1502.10 91/10 99
 90 91/90 99
+1504.10 98/10 99
+20 91/20 99
+30 91/30 99
 
+exempt
+exempt
+exempt
 exempt
 exempt
 exempt
@@ -1505,6 +1511,9 @@ pour usages techniques
 pour usages techniques
 pour usages techniques
 pour usages techniques
+pour usages techniques
+pour usages techniques
+pour usages techniques
 
 15
 
@@ -1517,42 +1526,36 @@ Tarifs douaniers
 Taux préférentiel
 applicable
 
-1504. 10 98/10 99
-20 91/20 99
-30 91/30 99
-1505. 00 99
-1506. 00 91/00 99
+1505.00 99
+1506.00 91/00 99
 
 exempt
 exempt
-exempt
-exempt
-exempt
 
-1508. 10 90
+1508.10 90
 90 18/90 19
 90 98/90 99
-1509. 10 91/10 99
+1509.10 91/10 99
 90 91/90 99
-1510. 00 91/00 99
-1511. 10 90
+1510.00 91/00 99
+1511.10 90
 90 18/90 19
 90 98/90 99
-1512. 11 90
+1512.11 90
 19 18/19 19
 19 98/19 99
 21 90
 29 91/29 99
-1513. 11 90
+1513.11 90
 19 18/19 19
 19 98/19 99
 21 90
 29 18/29 19
 29 98/29 99
-1514. 11 90, 19 91
+1514.11 90, 19 91
 19 99, 91 90
 99 91, 99 99
-1515. 21 90
+1515.21 90
 29 91/29 99
 30 91/30 99
 50 19
@@ -1561,17 +1564,20 @@ exempt
 90 28/90 29
 90 38/90 39
 90 98/90 99
-1516. 10 91/10 99
+1516.10 91/10 99
 20 92/20 98
-1517. 10 62, 10 67
+1517.10 62, 10 67
 10 72, 10 77
 10 82, 10 87
 10 92, 10 97
 90 20
 90 62, 90 67
-1518. 00 19
+1518.00 19
 00 89/00 92
 00 97
+1520.00 00
+1521.90 20
+1601.00 21, 00 31
 
 exempt
 exempt
@@ -1613,6 +1619,8 @@ em
 em
 exempt
 em
+exempt
+exempt
 exempt
 exempt
 exempt
@@ -1624,9 +1632,6 @@ Contingents tarifaires; dispositions particulières
 taux normal
 moins
 
-pour usages techniques
-pour usages techniques
-pour usages techniques
 huile de pied de boeuf, graisse d’os et
 huile d’os, pour usages techniques
 pour usages techniques
@@ -1666,6 +1671,8 @@ pour usages techniques
 
 pour usages techniques
 
+15.—
+
 632.911
 
 O sur les préférences tarifaires
@@ -1675,33 +1682,26 @@ N° du tarif
 Taux préférentiel
 applicable
 
-1520. 00 00
-1521. 90 20
-1601. 00 21, 00 31
 00 49
-1602. 10 10
+1602.10 10
 20 10
 31 10, 32 10
 39 10
 41 11
-1604. 12 90, 13 90
+1604.12 90, 13 90
 14 90, 15 90
 16 90, 17 00
 19 99
 20 90
-1701. 13 00/14 00
+1701.13 00/14 00
+
+exempt
 
 Contingents tarifaires; dispositions particulières
 
 taux normal
 moins
 
-exempt
-exempt
-
-exempt
-
-15.—
 15.—
 42.50
 25.—
@@ -1724,60 +1724,68 @@ exempt
 22.—
 7.—
 
-1702. 50 00
+1702.50 00
 90 22/90 28
-1704. 10 10/90 31
+1704.10 10/90 31
 90 32
 90 41/90 93
-1802. 00 90/
-1805. 00 00
-1806. 10 10/90 69
-1901. 10 11/90 96
+1802.00 90/
+1805.00 00
+1806.10 10/90 69
+1901.10 11/90 96
 90 99
-1902. 11 10/40 90
-1903. 00 00
-1904. 10 10/90 10
+1902.11 10/40 90
+1903.00 00
+1904.10 10/90 10
 90 90
-1905. 10 10/40 29
+1905.10 10/40 29
 90 25/90 39
 90 71/90 89
-2001. 90 11
+2001.90 11
 90 20
 90 92
 
 exempt
-em
-em
 exempt
 em
 exempt
 em
-em
-em
-em
-em
-exempt
-exempt
-exempt
 
 90 98
 
 exempt
 
-2002. 90 10
+2002.90 10
+2004.10 12
+10 14, 10 92
+10 94
+90 13
 
+exempt
+em
+em
+em
+exempt
+
+exempt
+em
+em
+exempt
+em
+exempt
+em
+em
+em
+em
+em
+exempt
+exempt
 exempt
 
 contingent tarifaire annuel de 7 000 t
 masse nette, uniquement pour l’alimentation humaine, non destiné au raffinage
 contingent tarifaire annuel de 10 000 t
 masse nette
-
-exempt
-exempt
-em
-exempt
-em
 
 coeurs de palmier; ignames, patates
 douces et parties comestibles similaires
@@ -1797,20 +1805,16 @@ Tarifs douaniers
 Taux préférentiel
 applicable
 
-2004. 10 12
-10 14, 10 92
-10 94
-90 13
 90 41
 90 43
-2005. 60 90
-2006. 00 10/00 20
+2005.60 90
+2006.00 10/00 20
 00 80
 
 exempt
 exempt
 
-2007. 10 00
+2007.10 00
 
 exempt
 
@@ -1830,7 +1834,7 @@ exempt
 exempt
 exempt
 
-2008. 11 90/19 10
+2008.11 90/19 10
 19 90
 20 00
 30 10
@@ -1849,7 +1853,7 @@ exempt
 
 99 96
 99 98
-2009. 11 10/19 40
+2009.11 10/19 40
 21 20, 29 20
 31 19
 39 19
@@ -1859,7 +1863,7 @@ exempt
 89 81/89 99
 90 61/90 69
 90 98/90 99
-2101. 11 00
+2101.11 00
 12 11
 12 19
 12 91
@@ -1868,16 +1872,16 @@ exempt
 20 19
 20 91
 20 99/30 00
+2102.10 99
+20 19
+20 29/30 00
+2103.10 00/20 00
 
 exempt
 exempt
 
 18
 
-em
-em
-em
-exempt
 exempt
 
 Contingents tarifaires; dispositions particulières
@@ -1909,6 +1913,10 @@ em
 exempt
 em
 exempt
+exempt
+exempt
+exempt
+exempt
 
 pas à base de fruits à pépin, cerises ou
 quetsche
@@ -1937,51 +1945,53 @@ N° du tarif
 Taux préférentiel
 applicable
 
-2102. 10 99
-20 19
-20 29/30 00
-2103. 10 00/20 00
 30 18/90 00
-2104. 10 00
+2104.10 00
 20 00
-2105. 00 10/00 53
-2106. 10 11
+2105.00 10/00 53
+2106.10 11
 10 19/90 10
-2106. 90 21/90 23
+2106.90 21/90 23
 90 24
 90 29/90 30
 90 40
 90 50/90 96
 90 99
-2201. 10 00
-2202. 10 00
-90 90
-2203. 00 10/00 39
-2204. 21 50
-29 41/29 42
-29 50
+2201.10 00
+2202.10 00
+91 00
+99 90
+2203.00 10/00 39
+2204.21 50
+22 41/22 42
+22 50
+29 43/29 44
+29 60
 30 00
-2205. 10 20, 90 20
-2207. 10 00/20 00
-2208. 20 11/90 10
+2205.10 20, 90 20
+2207.10 00/20 00
+2208.20 11/90 10
 90 21
 90 22
 90 99
-2209. 00 00
-2309. 10 21
+2209.00 00
+2309.10 21
 10 29
-2402. 20 10/20 20
-2403. 91 00/99 20
-2501. 00 10/
-2706. 0000
-2708. 1000
-2712. 1000/
-2853. 0000
-2903. 1100/
+2402.20 10/20 20
+2403.91 00/99 20
+2501.00 10/
+2706.0000
+2708.1000
+2712.1000/
+2853.0000
+2903.1100/
 2904.9090
-2905. 11 90, 12 90
+2905.11 90, 12 90
 13 00, 14 90
 16 90, 17 00
+19 80, 22 99
+29 99/42 00
+43 00
 
 Contingents tarifaires; dispositions particulières
 
@@ -1990,10 +2000,6 @@ moins
 
 exempt
 exempt
-exempt
-exempt
-exempt
-exempt
 em
 em
 em
@@ -2003,6 +2009,9 @@ exempt
 exempt
 em
 em
+exempt
+exempt
+exempt
 exempt
 exempt
 exempt
@@ -2018,13 +2027,13 @@ exempt
 pas à base de fruits à pépin
 pas à base de fruits à pépin
 
+17.50
 17.50
 17.50
 
 29.—
 40.—
 
-exempt
 6.40
 5.50
 exempt
@@ -2039,6 +2048,9 @@ exempt
 exempt
 exempt
 exempt
+exempt
+exempt
+em
 
 19
 
@@ -2051,52 +2063,53 @@ Tarifs douaniers
 Taux préférentiel
 applicable
 
-19 80, 22 99
-29 99/42 00
-43 00
 44 00/59 90
-2906. 11 90/
-2908. 99 80
-2909. 11 00, 19 99
+2906.11 90/
+2908.99 80
+2909.11 00, 19 99
 20 99, 30 99
 41 00, 43 90
 44 80, 49 99
 50 99, 60 90
-2910. 1000/
-3403. 11 00
-3403. 91 00
-3404. 20 00/
-3407. 00 00
-3503. 0000/
-3504. 00 00
-3506. 10 00/91 90
+2910.1000/
+3403.11 00
+3403.91 00
+3404.20 00/
+3407.00 00
+3503.0000/
+3504.00 00
+3506.10 00/91 80
 99 10
 99 90
-3507. 1010/
-3603. 00 00
-3604. 10 00/90 00
-3605. 00 00/
-3808. 99 00
-3809. 10 90/
-3811. 29 00
-3811. 90 90/
-3813. 00 00
-3814. 00 90/
-3816. 00 00
-3817. 00 90/
-3822. 00 00
-3823. 11 90
+3507.1010/
+3603.00 00
+3604.10 00/90 00
+3605.00 00/
+3808.99 00
+3809.10 90/
+3811.29 00
+3811.90 90/
+3813.00 00
+3814.00 90/
+3816.00 00
+3817.00 90/
+3822.00 00
+3823.11 90
 12 90/13 00
 19 90/70 00
-3824. 10 10
-10 90/90 19
-90 91
-90 98
-3825. 10 00/69 00
+3824.10 10
+19 90/99 19
+99 91
+99 99
+3825.10 00/69 00
 90 90
-3826. 00 90
-3901. 10 00/
-4911. 99 00
+3826.00 90
+3901.10 00/
+4911.99 90
+5004.00 10/
+5007.90 30
+5104.00 00/
+5109.90 00
 
 20
 
@@ -2105,9 +2118,6 @@ Contingents tarifaires; dispositions particulières
 taux normal
 moins
 
-exempt
-exempt
-em
 exempt
 exempt
 exempt
@@ -2138,11 +2148,14 @@ exempt
 exempt
 exempt
 exempt
-exempt
 
 1.—
 1.50
 2.—
+
+exempt
+50 %
+50 %
 
 632.911
 
@@ -2153,50 +2166,44 @@ N° du tarif
 Taux préférentiel
 applicable
 
-5004. 00 10/
-5007. 90 30
-5104. 00 00/
-5109. 90 00
-5110. 00 10/00 90
-5111. 11 00/
-5112. 90 90
-5113. 00 00
-5204. 11 00/
-5212. 25 00
-5306. 10 10/
-5311. 00 00
-5401. 10 00/
-5606. 00 90
-5607. 21 00/29 00
+5110.00 10/00 90
+5111.11 00/
+5112.90 90
+5113.00 00
+5204.11 00/
+5212.25 00
+5306.10 10/
+5311.00 00
+5401.10 00/
+5606.00 90
+5607.21 00/29 00
 41 00/50 00
 90 10/90 20
-5607. 90 80/
-5608. 19 00
-5608. 90 00
-5609. 00 00/
-5702. 10 00
-5702. 20 00
-5702. 31 00/
-5704. 90 00
-5705. 00 00
-5801. 10 00/
-6304. 99 90
-6305. 10 00
-6305. 20 00/
-6309. 00 00
-6401. 10 00/
-6507. 00 00
-6601. 10 00/99 00
-6602. 00 00/
-9706. 00 00
+5607.90 80/
+5608.19 00
+5608.90 00
+5609.00 00/
+5702.10 00
+5702.20 00
+5702.31 00/
+5704.90 00
+5705.00 00
+5801.10 00/
+6304.99 90
+6305.10 00
+6305.20 00/
+6309.00 00
+6401.10 00/
+6507.00 00
+6601.10 00/99 00
+6602.00 00/
+9706.00 00
 
 Contingents tarifaires; dispositions particulières
 
 taux normal
 moins
 
-50 %
-50 %
 exempt
 50 %
 exempt
@@ -2216,7 +2223,6 @@ exempt
 exempt
 50 %
 exempt
-
 50 %
 exempt
 exempt

@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Verordnung vom 16. März 2007 über die Präferenz-Zollansätze zugunsten der Entwicklungsländer (Zollpräferenzenverordnung)"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20160101-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zugunsten der Entwicklungsländer
 632.911
 
 (Zollpräferenzenverordnung)
-vom 16. März 2007 (Stand am 1. Januar 2016)
+vom 16. März 2007 (Stand am 1. Januar 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 1 Absatz 1 des Zollpräferenzengesetzes vom 9. Oktober 19811,
@@ -127,7 +127,7 @@ Fassung gemäss Ziff. I der V vom 7. Dez. 2007, in Kraft seit 1. Jan. 2008
 Fassung gemäss Ziff. I der V vom 25. März 2009, in Kraft seit 1. April 2009
 (AS 2009 1149).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 1937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 Nummern gemäss Anhang 3 Ziff. 11 der V vom 22. Juni 2011 über die Änderung des
 Zolltarifs, in Kraft seit 1. Jan. 2012 (AS 2011 3331).
 SR 0.632.11
@@ -753,7 +753,6 @@ Fr./100 kg brutto Fr./100 kg brutto
 22 91
 29 10
 29 81
-
 16
 
 17
@@ -779,10 +778,12 @@ frei
 10.—
 10.—
 
-Fassung gemäss Ziff. II Abs. 1 der V vom 25. März 2009 (AS 2009 1149). Bereinigt
-gemäss Ziff. I Abs. 2 der V vom 10. Juni 2011 (AS 2011 2541), Anhang 3 Ziff. 11 der V
-vom 22. Juni 2011 über die Änderung des Zolltarifs (AS 2011 3331) und Ziff. I Abs. 2
-der V vom 6. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 1573 4499).
+Fassung gemäss Ziff. II Abs. 1 der V vom 25. März 2009 (AS 2009 1149). Bereinigt gemäss Ziff. I Abs. 2 der V vom 10. Juni 2011 (AS 2011 2541), Anhang 3 Ziff. 11 der V
+vom 22. Juni 2011 über die Änderung des Zolltarifs (AS 2011 3331), Ziff. I Abs. 2 der V
+vom 6. Juni 2014 (AS 2014 1573 4499), Anhang 3 Ziff. 8 der V vom 10. Juni 2016 über
+die Änderung des Zolltarifs (AS 2016 2445) und Anhang 2 Ziff. 5 der V vom
+29. Juni 2016 über die Änderung des Zolltarifs im Zusammenhang mit Zollansätzen für
+gewisse Informationstechnologieprodukte, in Kraft seit 1. Jan. 2017 (AS 2016 2647).
 SR 632.10 Anhang
 
 9
@@ -801,13 +802,12 @@ anwendbar
 30 10, 41 10
 42 10, 43 10
 50 10
-0205. 00 10
+0205.
 0206. 10 11, 10 21
 10 91
 21 10, 22 10
 29 10
 30 10
-frei
 30 91
 41 10
 41 91
@@ -841,14 +841,35 @@ frei
 19 91
 0301. 11 00/19 00
 92 00/93 00
-99 10
+99 20
 0302. 19 00
 71 00/79 00
-89 10, 90 00
+89 20, 91 00
 0303. 19 00/29 00
-89 10, 90 00
+89 20, 91 00
+0304. 31 00/39 00
 
 10
+
+frei
+frei
+frei
+
+frei
+
+frei
+
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
 
 Zollkontingente; besondere Bestimmungen
 
@@ -865,24 +886,6 @@ minus
 9.—
 40.—
 40.—
-frei
-frei
-
-frei
-
-frei
-
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-
 10.—
 30.—
 30.—
@@ -918,18 +921,18 @@ Tarif-Nr.
 Präferenz-Zollansatz
 anwendbar
 
-0304. 31 00/39 00
-49 10, 51 00
-59 10
+49 20, 51 00
+59 20
 61 00/69 00
-82 00, 89 10
+82 00, 89 20
 0305. 20 00
-31 10, 39 10
+31 00, 39 20
 43 00/44 00
-49 10
-59 10
+49 20
+52 00
+59 20
 64 00
-69 10
+69 20
 0402. 21 11
 91 10
 0403. 10 10/10 20
@@ -962,7 +965,8 @@ anwendbar
 13 10
 14 10
 15 10
-
+19 11/19 18
+90 90
 18
 
 Zollkontingente; besondere Bestimmungen
@@ -1001,12 +1005,8 @@ bT
 3.—
 16.—
 8.—
-30.—
-19.—
-
-Akazienhonig
-anderer
-
+30.—Akazienhonig
+19.—anderer
 frei
 frei
 frei
@@ -1017,6 +1017,8 @@ frei
 20.—
 20.—
 20.—
+20.—
+frei
 
 17.—
 20.—
@@ -1034,8 +1036,6 @@ Zolltarife
 Präferenz-Zollansatz
 anwendbar
 
-19 11/19 18
-90 90
 0604. 20 29, 90 12
 90 99
 0701. 10 10
@@ -1086,11 +1086,11 @@ anwendbar
 90 21/90 28
 90 30/90 31
 90 40/90 41
+90 50/90 51
+90 60/90 61
 
 12
 
-20.—
-frei
 frei
 frei
 frei
@@ -1137,6 +1137,8 @@ frei
 2.—
 2.—
 3.50
+5.—
+5.—
 5.—
 5.—
 
@@ -1158,8 +1160,6 @@ Tarif-Nr.
 Präferenz-Zollansatz
 anwendbar
 
-90 50/90 51
-90 60/90 61
 90 90
 0707. 00 10/00 11
 00 20/00 21
@@ -1191,7 +1191,7 @@ anwendbar
 99 80
 99 99
 0710. 40 00
-0711 90 10
+0711. 90 10
 0712. 20 00
 90 21
 90 81/90 89
@@ -1209,14 +1209,14 @@ anwendbar
 30 90, 40 90
 50 90, 90 80
 0801. 11 00/19 00
+0802. 21 90, 22 90
+31 90, 32 90
 
 Zollkontingente; besondere Bestimmungen
 
 Normalansatz
 minus
 
-5.—
-5.—
 5.—
 5.—
 5.—
@@ -1265,12 +1265,13 @@ frei
 5.—
 
 10.—
-
 Knoblauch und Tomaten, unvermischt
 
 –.75
 –.75
 –.75
+frei
+frei
 frei
 
 13
@@ -1284,12 +1285,10 @@ Zolltarife
 Präferenz-Zollansatz
 anwendbar
 
-0802. 21 90, 22 90
-31 90, 32 90
 61 00/90 90
 0804. 10 00
 20 20/50 00
-0805. 10 00/20 00
+0805. 10 00/29 00
 40 00, 90 00
 0807. 11 00/19 00
 0808. 10 11
@@ -1332,6 +1331,8 @@ anwendbar
 0909. 21 00/
 0910. 99 00
 1001. 19 90
+1006. 30 90
+40 90
 
 14
 
@@ -1347,8 +1348,6 @@ frei
 frei
 frei
 frei
-frei
-frei
 2.50
 frei
 frei
@@ -1369,6 +1368,8 @@ frei
 frei
 frei
 
+frei
+frei
 frei
 frei
 frei
@@ -1401,14 +1402,10 @@ Tarif-Nr.
 Präferenz-Zollansatz
 anwendbar
 
-1006. 30 90
-40 90
 1007. 10 00, 90 90
 1008. 50 29
 90 27
 
-frei
-frei
 frei
 frei
 frei
@@ -1454,7 +1451,13 @@ frei
 90 91/90 99
 1502. 10 91/10 99
 90 91/90 99
+1504. 10 98/10 99
+20 91/20 99
+30 91/30 99
 
+frei
+frei
+frei
 frei
 frei
 frei
@@ -1510,6 +1513,9 @@ zu technischen Zwecken
 zu technischen Zwecken
 zu technischen Zwecken
 zu technischen Zwecken
+zu technischen Zwecken
+zu technischen Zwecken
+zu technischen Zwecken
 
 15
 
@@ -1522,15 +1528,9 @@ Zolltarife
 Präferenz-Zollansatz
 anwendbar
 
-1504. 10 98/10 99
-20 91/20 99
-30 91/30 99
 1505. 00 99
 1506. 00 91/00 99
 
-frei
-frei
-frei
 frei
 frei
 
@@ -1577,6 +1577,9 @@ frei
 1518. 00 19
 00 89/00 92
 00 97
+1520. 00 00
+1521. 90 20
+1601. 00 21, 00 31
 
 frei
 frei
@@ -1618,6 +1621,8 @@ bT
 bT
 frei
 bT
+frei
+frei
 frei
 frei
 frei
@@ -1629,11 +1634,8 @@ Zollkontingente; besondere Bestimmungen
 Normalansatz
 minus
 
-zu technischen Zwecken
-zu technischen Zwecken
-zu technischen Zwecken
-Klauenöl, Knochenfett und Knochenöl,
-zu technischen Zwecken
+Klauenöl, Knochenfett und Knochenöl, zu
+technischen Zwecken
 zu technischen Zwecken
 zu technischen Zwecken
 zu technischen Zwecken
@@ -1670,6 +1672,8 @@ zu technischen Zwecken
 zu technischen Zwecken
 
 zu technischen Zwecken
+
+15.—
 
 632.911
 
@@ -1680,9 +1684,6 @@ Tarif-Nr.
 Präferenz-Zollansatz
 anwendbar
 
-1520. 00 00
-1521. 90 20
-1601. 00 21, 00 31
 00 49
 1602. 10 10
 20 10
@@ -1696,22 +1697,7 @@ anwendbar
 20 90
 1701. 13 00/14 00
 
-Zollkontingente; besondere Bestimmungen
-
-Normalansatz
-minus
-
 frei
-frei
-
-frei
-
-15.—
-15.—
-42.50
-25.—
-25.—
-52.—
 
 frei
 frei
@@ -1723,12 +1709,6 @@ frei
 13 00/14 00
 12 00
 99 99
-
-22.—
-22.—
-22.—
-7.—
-
 1702. 50 00
 90 22/90 28
 1704. 10 10/90 31
@@ -1770,14 +1750,36 @@ frei
 frei
 
 2002. 90 10
+2004. 10 12
+10 14, 10 92
+10 94
+90 13
+90 41
 
 frei
+bT
+bT
+bT
+frei
 
-jährliches Zollkontingent von 7000 t
-netto, nur zu Speisezwecken, nicht zur
-Raffination
-jährliches Zollkontingent von
+Zollkontingente; besondere Bestimmungen
+
+Normalansatz
+minus
+
+15.—
+42.50
+25.—
+25.—
+52.—
+
+jährliches Zollkontingent von 7000 t netto,
+nur zu Speisezwecken, nicht zur Raffination
+22.—
+22.—
+22.—jährliches Zollkontingent von
 10 000 t netto
+7.—
 
 frei
 frei
@@ -1785,10 +1787,14 @@ bT
 frei
 bT
 
-Palmherzen; Yamswurzeln, Süsskartoffeln und ähnliche geniessbare Pflanzenteile mit einem Gehalt an Stärke von
+Palmherzen; Yamswurzeln, Süsskartoffeln
+und ähnliche geniessbare Pflanzenteile mit
+einem Gehalt an Stärke von
 5 Gewichtsprozent oder mehr
 Früchte der Gattungen Capsicum oder
 Pimenta, Pilze, Kapern und Oliven
+
+5.10
 
 17
 
@@ -1801,11 +1807,6 @@ Zolltarife
 Präferenz-Zollansatz
 anwendbar
 
-2004. 10 12
-10 14, 10 92
-10 94
-90 13
-90 41
 90 43
 2005. 60 90
 2006. 00 10/00 20
@@ -1875,24 +1876,23 @@ frei
 20 19
 20 91
 20 99/30 00
+2102. 10 99
+20 19
+20 29/30 00
+2103. 10 00/20 00
+30 18/90 00
 
 frei
 frei
 
 18
 
-bT
-bT
-bT
-frei
-frei
-
 Zollkontingente; besondere Bestimmungen
 
 Normalansatz
 minus
 
-5.10
+frei
 4.20
 
 frei
@@ -1914,6 +1914,11 @@ bT
 frei
 bT
 frei
+frei
+frei
+frei
+frei
+frei
 
 nicht auf der Grundlage von Kernobst,
 Kirschen oder Zwetschgen
@@ -1926,8 +1931,7 @@ nicht auf der Grundlage von Kernobst,
 Kirschen oder Zwetschgen
 7.50
 12.50
-Pulpe, ohne Zusatz von Zucker oder
-anderen Süssstoffen
+Pulpe, ohne Zusatz von Zucker oder anderen Süssstoffen
 nicht auf der Grundlage von Kernobst,
 Kirschen oder Zwetschgen
 14.—
@@ -1942,11 +1946,6 @@ Tarif-Nr.
 Präferenz-Zollansatz
 anwendbar
 
-2102. 10 99
-20 19
-20 29/30 00
-2103. 10 00/20 00
-30 18/90 00
 2104. 10 00
 20 00
 2105. 00 10/00 53
@@ -1960,11 +1959,14 @@ anwendbar
 90 99
 2201. 10 00
 2202. 10 00
-90 90
+91 00
+99 90
 2203. 00 10/00 39
 2204. 21 50
-29 41/29 42
-29 50
+22 41/22 42
+22 50
+29 43/29 44
+29 60
 30 00
 2205. 10 20, 90 20
 2207. 10 00/20 00
@@ -1983,48 +1985,48 @@ anwendbar
 2712. 1000/
 2853. 0000
 2903. 1100/
-2904.9090
+2904. 9090
 2905. 11 90, 12 90
 13 00, 14 90
 16 90, 17 00
 19 80, 22 99
+29 99/42 00
+43 00
+
+frei
+bT
+bT
+bT
+frei
+bT
+frei
+frei
+bT
+bT
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
 
 Zollkontingente; besondere Bestimmungen
 
 Normalansatz
 minus
 
-frei
-frei
-frei
-frei
-frei
-frei
-bT
-bT
-bT
-frei
-bT
-frei
-frei
-bT
-bT
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-
 nicht auf der Grundlage von Kernobst
 nicht auf der Grundlage von Kernobst
 
+17.50
 17.50
 17.50
 
@@ -2046,6 +2048,8 @@ frei
 frei
 frei
 frei
+frei
+bT
 
 19
 
@@ -2058,9 +2062,7 @@ Zolltarife
 Präferenz-Zollansatz
 anwendbar
 
-29 99/42 00
-43 00
-44 00/59 90
+4 00/59 90
 2906. 11 90/
 2908. 99 80
 2909. 11 00, 19 99
@@ -2075,7 +2077,7 @@ anwendbar
 3407. 00 00
 3503. 0000/
 3504. 00 00
-3506. 10 00/91 90
+3506. 10 00/91 80
 99 10
 99 90
 3507. 1010/
@@ -2095,16 +2097,14 @@ anwendbar
 12 90/13 00
 19 90/70 00
 3824. 10 10
-10 90/90 19
-90 91
-90 98
+19 90/99 19
+99 91
+99 99
 3825. 10 00/69 00
 90 90
 3826. 00 90
 3901. 10 00/
-4911. 99 00
-5004. 00 10/
-5007. 90 30
+4911. 99 90
 
 20
 
@@ -2113,8 +2113,6 @@ Zollkontingente; besondere Bestimmungen
 Normalansatz
 minus
 
-frei
-bT
 frei
 frei
 frei
@@ -2145,13 +2143,11 @@ frei
 frei
 frei
 frei
+frei
 
 1.—
 1.50
 2.—
-
-frei
-50 %
 
 632.911
 
@@ -2162,6 +2158,8 @@ Tarif-Nr.
 Präferenz-Zollansatz
 anwendbar
 
+5004. 00 10/
+5007. 90 30
 5104. 00 00/
 5109. 90 00
 5110. 00 10/00 90
@@ -2203,6 +2201,7 @@ Normalansatz
 minus
 
 50 %
+50 %
 frei
 50 %
 frei
@@ -2213,8 +2212,8 @@ frei
 frei
 
 50 %
-50 %
 
+50 %
 frei
 50 %
 frei
