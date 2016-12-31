@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "971.31"
 title: "Tourismusverordnung"
 lang: "de"
-version: "2012-07-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/971.31/versions/102/show_as_json"
+version: "2017-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/971.31/versions/1680/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12559"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Tourismusverordnung
 
-vom 03.05.2012 (Stand 01.07.2012)
+(TV)
+
+vom 03.05.2012 (Stand 01.01.2017)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -38,19 +40,19 @@ beschliesst:
 
 ###### Art. 3 Höhe der Tourismusabgaben
 
-<sup>1</sup> Die jährliche Pauschale für regelmässig angebotene Unterkunftsmöglichkeiten, Zweitwohnungen und Ferienunterkünfte beträgt (Beträge in Fr.):
+<sup>1</sup> Die jährliche Pauschale beträgt (Beträge in Fr.): \*
 
 - a. in Hotelbetrieben je Zimmer
 - b. auf Campingplätzen für Dauermieter je Standplatz
 - c. auf Campingplätzen für Passantenplätze je Standplatz
-- d. in Parahotelleriebetrieben je Zimmer
-- e. in Zweitwohnungen je Zimmer
+- d. \* in Parahotelleriebetrieben je Zimmer
+- e. \* bei Eigentümern von Zweit- und Ferienwohnungen je Zimmer
 - f. in entgeltlichen Übernachtungsmöglichkeiten je Schlafplatz
 - g. in Jugendherbergen je Bett
 
-<sup>2</sup> Werden Zweitwohnungen auch als Ferienwohnungen an Dritte vermietet, wird vom Eigentümer oder Dauermieter bzw. Eigentümerin oder Dauermieterin insgesamt nur eine Abgabe erhoben.
+<sup>2</sup> Werden Zweitwohnungen auch als Ferienwohnungen vermietet, wird vom Eigentümer bzw. von der Eigentümerin insgesamt nur eine Abgabe erhoben. \*
 
-<sup>3</sup> Bei Zweitwohnungen und Parahotelleriebetrieben werden halbe Zimmer nicht berechnet; Küchen, Badezimmer, Toiletten, Veranden, Galerien und dergleichen gelten nicht als Zimmer.
+<sup>3</sup> Bei Zweitwohnungen und Parahotelleriebetrieben werden Küchen, Badezimmer, Duschen, Toiletten, Reduits, Korridore, halbe Zimmer, Veranden sowie zusätzliche separate Wohnräume ausserhalb der Wohnung nicht gezählt. \*
 
 <sup>4</sup> Bei Hotel-, Restaurations- und Cafébetrieben sowie Pubs und Bars beträgt die Tourismusabgabe pro Jahr (ohne Anrechnung von Sälen und Aussensitzplätzen):
 
@@ -107,6 +109,10 @@ Der Regierungsrat legt die Kriterien und die Ansätze in Ausführungsbestimmunge
 
 Ursprüngliche Fundstelle: OGS 2012, 32 und 41
 
+Geändert durch:
+
+Nachtrag zum Tourismusgesetz vom 1. Dezember 2016 (OGS 2016, 77), Botschaft und Vorlage des Regierungsrats vom 29. August 2016, Kantonsratssitzungen vom 26. Oktober und 1. Dezember 2016 (22.16.03), in Kraft rückwirkend seit 1. Januar 2017 (OGS 2017, 2)
+
 OGS 2012, 32
 
 # Änderungstabelle - Nach Beschluss
@@ -114,12 +120,22 @@ OGS 2012, 32
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 03.05.2012 | 01.07.2012 | Erlass | Erstfassung | OGS 2012, 32 |
+| 01.12.2016 | 01.01.2017 | Art. 3 Abs. 1 | geändert | OGS 2016, 77 |
+| 01.12.2016 | 01.01.2017 | Art. 3 Abs. 1, d. | geändert | OGS 2016, 77 |
+| 01.12.2016 | 01.01.2017 | Art. 3 Abs. 1, e. | geändert | OGS 2016, 77 |
+| 01.12.2016 | 01.01.2017 | Art. 3 Abs. 2 | geändert | OGS 2016, 77 |
+| 01.12.2016 | 01.01.2017 | Art. 3 Abs. 3 | geändert | OGS 2016, 77 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.05.2012 | 01.07.2012 | Erstfassung | OGS 2012, 32 |
+| Art. 3 Abs. 1 | 01.12.2016 | 01.01.2017 | geändert | OGS 2016, 77 |
+| Art. 3 Abs. 1, d. | 01.12.2016 | 01.01.2017 | geändert | OGS 2016, 77 |
+| Art. 3 Abs. 1, e. | 01.12.2016 | 01.01.2017 | geändert | OGS 2016, 77 |
+| Art. 3 Abs. 2 | 01.12.2016 | 01.01.2017 | geändert | OGS 2016, 77 |
+| Art. 3 Abs. 3 | 01.12.2016 | 01.01.2017 | geändert | OGS 2016, 77 |
 
 [^1]: GDB 971.3
 [^2]: Vom Regierungsrat auf den 1. Juli 2012 in Kraft gesetzt
