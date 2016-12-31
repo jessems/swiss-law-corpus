@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "172.31"
 title: "LOI sur le personnel de l'Etat de Vaud"
 lang: "fr"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/131242/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/131249/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23321"
 format: "pdf"
 ---
 
-Adopté le 12.11.2001, entrée en vigueur le 01.01.2003 - Etat au 01.09.2014 (en vigueur)
+Adopté le 12.11.2001, entrée en vigueur le 01.01.2003 - Etat au 01.01.2017 (en vigueur)
 
 LOI
 sur le personnel de l'Etat de Vaud
@@ -310,6 +310,16 @@ aptitudes ou le comportement du collaborateur, l'autorité d'engagement peut dé
 mois le temps d'essai.
 2
 Un entretien d'appréciation a lieu au cours de cette période.
+Art. 20a
+Réengagement de retraités8
+1
+Le Conseil d'Etat peut autoriser, pour une durée limitée, le réengagement de collaborateurs au bénéfice d'une pension de
+retraite lorsqu'il constate une pénurie dans un secteur spécifique.
+2
+A titre exceptionnel le Conseil d'Etat peut engager un collaborateur au bénéfice d'une pension de retraite, pour une durée
+limitée, pour s'occuper d'une tâche particulière pour laquelle il dispose de compétences pointues.
+3
+Il détermine par règlement les modalités et conditions applicables à ces réengagements.
 
 SECTION II
 Art. 21
@@ -373,7 +383,13 @@ Pour maintenir ou renforcer l'attractivité de l'Etat ou lorsque la situation fi
 peut, pour une durée limitée, instaurer des mesures d'exception dans la politique salariale. Ces mesures ne dépasseront pas
 30% du budget affecté aux augmentations annuelles. Le choix et le montant total de ces mesures sont négociés avec les
 associations du personnel.
+
+Engagement, statut, rapports de service personnel de l'Etat
+
+172.31
+
 4
+
 Lorsque le marché du travail l'exige, le Conseil d'Etat peut décider, pour certaines catégories de fonction et à titre
 temporaire, d'augmenter le montant maximum d'une classe. Un règlement précise les modalités A.
 Art. 26
@@ -383,13 +399,7 @@ Le Conseil d'Etat détermine les critères qui président à la fixation du sala
 2
 Au début de chaque année civile et après au moins six mois d'activité, le collaborateur obtient une augmentation annuelle
 jusqu'au maximum de la classe de la fonction qu'il occupe.
-
-Engagement, statut, rapports de service personnel de l'Etat
-
-172.31
-
 3
-
 En cas de prestations particulièrement élevées, l'autorité d'engagement peut octroyer des augmentations de salaire plus
 importantes. Elle peut également décider d'octroyer au collaborateur un salaire supérieur au maximum de la classe de la
 fonction occupée. Un règlement précise les modalités A.
@@ -468,7 +478,10 @@ Les services sont compétents pour accorder un congé de courte durée, notammen
 5
 Le Conseil d'Etat peut instaurer des congés prolongés. Un règlement Adétermine les conditions et les modalités d'octroi.
 
+172.31
 SECTION III
+
+L. personnel de l'Etat
 
 ENTRETIEN D'APPRÉCIATION ET FORMATION
 
@@ -481,13 +494,7 @@ Les constatations sont consignées par écrit.
 2
 Dans des cas exceptionnels et avec l'accord du responsable de l'évaluation, le collaborateur peut se faire accompagner
 d'une personne de confiance de son entité administrative. La personne de confiance n'intervient pas.
-
-172.31
-
-L. personnel de l'Etat
-
 3
-
 En cas de désaccord sur le constat ou la procédure, le collaborateur évalué peut saisir le supérieur du responsable de
 l'évaluation. Si le désaccord persiste, il peut saisir le Tribunal, dont l'examen est limité à la légalité et à l'arbitraire s'agissant
 de l'appréciation.
@@ -558,7 +565,11 @@ Le Conseil d'Etat peut instaurer d'autres congés formation de durée plus impor
 3
 Un règlement Adéfinit les modalités et précise l'étendue de ces droits.
 
+Engagement, statut, rapports de service personnel de l'Etat
+
 SECTION IV
+
+172.31
 
 RESPONSABILITÉS CIVILE ET PÉNALE
 
@@ -576,11 +587,7 @@ Responsabilité pénale
 Le collaborateur poursuivi pénalement pour un acte commis dans l'exercice de son activité professionnelle en informe
 immédiatement l'autorité d'engagement qui décide dans quelle mesure il y a lieu de l'assister pour sa défense.
 
-Engagement, statut, rapports de service personnel de l'Etat
-
 SECTION V
-
-172.31
 
 AUTRES DROITS
 
@@ -652,7 +659,13 @@ conscience professionnelle. Il travaille dans un esprit d'entraide et de collabo
 2
 Le collaborateur doit agir, en toutes circonstances, de manière professionnelle et conformément aux intérêts de l'Etat et du
 service public, dans le respect des normes en vigueur, des missions et des directives de son supérieur.
+
+172.31
+
+L. personnel de l'Etat
+
 3
+
 Le collaborateur qui a du personnel sous ses ordres veille à confier les tâches de manière équitable en tenant compte du
 cahier des charges, du volume du travail et des compétences de chacun. Il définit clairement ses attentes en termes de
 missions, de tâches et d'objectifs. Il met à disposition les moyens nécessaires et assure un contrôle suffisant de l'activité.
@@ -667,11 +680,6 @@ l'Etat.
 Le Conseil d'Etat détermine à quelles conditions les collaborateurs peuvent accepter une charge publique. Il arrête la liste
 des activités incompatibles avec l'exercice d'une charge publique. Il fixe la durée du congé octroyé pour l'exercice d'une
 charge publique autorisée.
-
-172.31
-
-L. personnel de l'Etat
-
 Art. 52
 Paix du travail et recours à la grève
 1
@@ -720,16 +728,27 @@ d. la démission;
 e. la résiliation du contrat;
 f. la suppression du poste.
 Art. 55
-Mise à la retraite
+Retraite8
 1
-Dès l'âge de la retraite, tel que fixé par la loi sur la Caisse de pensions A, le contrat de travail entre l'Etat et le collaborateur
-prend fin automatiquement.
+Le contrat de travail prend fin
+1. lorsque le collaborateur fait valoir son droit à la retraite conformément aux dispositions régissant la Caisse de
+pensions de l'Etat de Vaud ;
+2. lorsque le collaborateur atteint l'âge maximal fixé par les dispositions régissant la Caisse de pensions de l'Etat de
+Vaud. L'employeur en informe le collaborateur au plus tard six mois avant l'échéance.
+2
+Avec l'accord de l'intéressé, le Conseil d'Etat, à titre exceptionnel, peut prolonger les rapports de travail au maximum
+jusqu'à l'âge prévu par la loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité.
 Art. 56
 Retraite anticipée
 1
 Le Conseil d'Etat peut instaurer des programmes d'encouragement à la retraite.
 2
 Un règlement définit les modalités de ces programmes et leur financement.
+
+Engagement, statut, rapports de service personnel de l'Etat
+
+172.31
+
 Art. 57
 Invalidité
 1
@@ -742,27 +761,23 @@ contrat est résilié moyennant le préavis prévu à l'article 59, alinéa 1.
 Art. 58
 1
 
+Résiliation
+a) Pendant le temps d'essai
+
 Pendant le temps d'essai, chaque partie peut résilier librement le contrat moyennant un préavis de sept jours.
 
 Art. 59
-1
 
-Résiliation
-a) Pendant le temps d'essai
 b) Après le temps d'essai
+
+1
 
 Sauf accord différent, le collaborateur ou l'autorité d'engagement peut résilier le contrat moyennant un préavis d'un mois
 pour la fin d'un mois la première année et de trois mois pour la fin d'un mois dès la deuxième année.
 2
 Le Conseil d'Etat peut convenir de délais plus longs et de modalités de départ particulières pour certaines catégories de
 fonction.
-
-Engagement, statut, rapports de service personnel de l'Etat
-
-172.31
-
 3
-
 Sous réserve des cas d'application des articles 61 et 63, l'autorité d'engagement ne peut résilier le contrat qu'après avoir
 notifié un avertissement par écrit. Un règlement précise la procédure. L'autorité d'engagement motive la résiliation par :
 a. la violation des devoirs légaux ou contractuels;
@@ -816,7 +831,10 @@ avec les associations du personnel, met sur pied un plan social.
 Avant de procéder au licenciement collectif, le Conseil d'Etat donne l'occasion aux associations du personnel de proposer
 d'autres solutions.
 
+172.31
 Chapitre VII
+
+L. personnel de l'Etat
 
 Dispositions transitoires et finales
 
@@ -841,13 +859,7 @@ Nomination des membres de la COPAR, de l'organe de conciliation et d'arbitrage
 1
 Dès l'entrée en vigueur de la présente loi et des dispositions d'application relatives à la COPAR, le Conseil d'Etat procède
 à la nomination des membres de celle-ci jusqu'à la fin de la période législative en cours.
-
-172.31
-
-L. personnel de l'Etat
-
 2
-
 Dès l'entrée en vigueur de la présente loi, le Tribunal cantonal procède jusqu'à la fin de la législature à la nomination des
 membres de l'organe de conciliation et d'arbitrage.
 Art. 68
@@ -886,7 +898,7 @@ entrés en vigueur le 01.12.2008 (arrêté du 28.11.2008 relatif à la mise en o
 de Vaud - RSV 172.320.1).
 
 en vigueur
-Etat au 01.09.2014
+Etat au 01.01.2017
 
 Tableau des modifications ( LPers-VD )
 
