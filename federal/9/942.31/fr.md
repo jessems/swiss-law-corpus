@@ -4,106 +4,66 @@ sr: "942.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/71"
 title: "Ordonnance du 7 décembre 1998 sur l'observation du marché dans le domaine de l'agriculture"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/71/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-71-20080101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/71/20170101/fr/xml/fedlex-data-admin-ch-eli-cc-1999-71-20170101-fr-xml-5.xml"
+format: "akn"
 ---
 
-Ordonnance
-sur l’observation du marché1 dans le domaine
-de l’agriculture
-
 942.31
 
-du 7 décembre 1998 (Etat le 1er janvier 2008)
+Ordonnance<br>sur l’observation du marché[^1] dans le domaine de l’agriculture
+
+du 7 décembre 1998 (État le 1<sup>er</sup> janvier 2017)
 
 Le Conseil fédéral suisse,
-vu les art. 27, 177 et 185, al. 2 et 3, de la loi sur l’agriculture2,
+
+vu les art. 27, 177 et 185, al. 2 et 3, de la loi sur l’agriculture[^2],
+
 arrête:
-Art. 1
 
-Service d’observation du marché3
+###### Art. 1[^3] Observation du marché
 
-L’Office fédéral de l’agriculture est chargé de l’observation du marché. Le service
-d’observation du marché suit périodiquement le niveau des prix des produits agricoles et des produits agricoles transformés aux divers échelons de la transformation et
-du commerce.
-Art. 2
+<sup>1</sup> L’Office fédéral de l’agriculture procède à l’observation du marché dans le secteur agroalimentaire. A cette fin, il gère un service d’observation du marché.
 
-Marchandises soumises à l’observation du marché
+<sup>2</sup> Le service d’observation du marché enregistre périodiquement le niveau des prix des produits agricoles et des produits agricoles transformés à différents échelons de la transformation et du commerce.
 
-1 L’observation du marché porte sur les groupes de marchandises suivants:
+<sup>3</sup> Il peut en outre enregistrer périodiquement le niveau des prix de certains moyens de production à différents échelons de la transformation et du commerce.
 
-a.
+###### Art. 2 Marchandises soumises à l’observation du marché
 
-viande, produits carnés et charcuterie;
+<sup>1</sup>
 
-b.
+L’observation du marché porte sur les groupes de marchandises suivants:
 
-lait et produits laitiers;
+- a. viande, produits carnés et charcuterie;
+- b. lait et produits laitiers;
+- c. œufs et volaille;
+- d. produits des champs et produits dérivés;
+- e. fruits et légumes et produits dérivés;
+- f.[^4] moyens de production agricoles.
 
-c.
+<sup>2</sup> Le service d’observation du marché détermine les marchandises dont il convient d’observer les paramètres du marché.[^5]
 
-œufs et volaille;
+###### Art. 2a[^6] Collaboration des acteurs du marché
 
-d.
+Les acteurs du marché sont tenus de fournir au service d’observation du marché les données du marché selon les exigences de calendrier et de contenu fixées par celui-ci.
 
-produits des champs et produits dérivés;
+###### Art. 3 Collaboration d’autres services
 
-e.
+Les données saisies et les statistiques établies par d’autres autorités de la Confédération, des cantons ou des communes dans le cadre de relevés des prix doivent être mises à la disposition du service d’observation du marché[^7].
 
-fruits et légumes et produits dérivés.
+###### Art. 4 Information du public
 
-2 Le service d’observation du marché détermine les marchandises dont il convient
+Le service d’observation du marché informe régulièrement le public des résultats de ses relevés.
 
-d’observer les paramètres du marché.4
+###### Art. 5 Entrée en vigueur
 
-RO 1999 569
-1
-Nouvelle expression selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis
-le 1er janv. 2008 (RO 2007 6471). Il a été tenu compte de cette modification dans tout le
-présent texte.
-2
-RS 910.1
-3
-Nouveau terme selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6471). Il a été tenu compte de cette modification dans tout le présent texte.
-4
-Nouvelle teneur selon le ch. I de l'O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6471).
+La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1999.
 
-1
-
-942.31
-Art. 2a5
-
-Commerce
-
-Collaboration des acteurs du marché
-
-Les acteurs du marché sont tenus de fournir au service d’observation du marché
-les données du marché selon les exigences de calendrier et de contenu fixées par
-celui-ci.
-Art. 3
-
-Collaboration d’autres services
-
-Les données saisies et les statistiques établies par d’autres autorités de la Confédération, des cantons ou des communes dans le cadre de relevés des prix doivent être
-mises à la disposition du service d’observation du marché.
-Art. 4
-
-Information du public
-
-Le service d’observation du marché informe régulièrement le public des résultats de
-ses relevés.
-Art. 5
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 1999.
-
-5
-
-2
-
-Introduit par le ch. I de l'O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6471).
+[^1]: Nouvelle expression selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6471). Il a été tenu compte de cette mod. dans tout le texte.
+[^2]: RS 910.1
+[^3]: Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3407).
+[^4]: Introduite par le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3407).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6471).
+[^6]: Introduit par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6471).
+[^7]: Nouvelle expression selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6471). Il a été tenu compte de cette mod. dans tout le texte.

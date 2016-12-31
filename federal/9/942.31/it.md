@@ -4,103 +4,66 @@ sr: "942.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/71"
 title: "Ordinanza del 7 dicembre 1998 concernente il monitoraggio del mercato nel settore agricolo"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/71/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-71-20080101-it-pdf-a.pdf"
-format: "pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/71/20170101/it/xml/fedlex-data-admin-ch-eli-cc-1999-71-20170101-it-xml-5.xml"
+format: "akn"
 ---
-
-Ordinanza
-concernente il monitoraggio del mercato1
-nel settore agricolo
 
 942.31
 
-del 7 dicembre 1998 (Stato 1° gennaio 2008)
+Ordinanza<br>concernente il monitoraggio del mercato[^1] <br>nel settore agricolo
+
+del 7 dicembre 1998 (Stato 1° gennaio 2017)
 
 Il Consiglio federale svizzero,
-visti gli articoli 27, 177 e 185 capoversi 2 e 3 della legge sull’agricoltura2,
+
+visti gli articoli 27, 177 e 185 capoversi 2 e 3 della legge sull’agricoltura[^2],
+
 ordina:
-Art. 1
 
-Servizio di monitoraggio del mercato
+###### Art. 1[^3] Monitoraggio del mercato
 
-L’Ufficio federale dell’agricoltura è incaricato del monitoraggio del mercato3. Il
-servizio di monitoraggio del mercato rileva a diversi stadi di trasformazione e smercio il livello dei prezzi di prodotti agricoli e di prodotti agricoli trasformati.
-Art. 2
+<sup>1</sup> L’Ufficio federale dell’agricoltura è incaricato del monitoraggio del mercato in relazione alla filiera agroalimentare. A tal fine dispone di un servizio di monitoraggio del mercato.
 
-Merci che sottostanno al monitoraggio del mercato
+<sup>2</sup> Il servizio di monitoraggio del mercato rileva periodicamente il livello dei prezzi di prodotti agricoli e prodotti agricoli trasformati a diversi stadi di trasformazione e smercio.
 
-1 Sottostanno al monitoraggio del mercato i seguenti gruppi di merci:
+<sup>3</sup> Può inoltre rilevare periodicamente il livello dei prezzi di mezzi di produzione a diversi stadi di trasformazione e smercio.
 
-a.
+###### Art. 2 Merci che sottostanno al monitoraggio del mercato
 
-carne, prodotti di carne e insaccati;
+<sup>1</sup>
 
-b.
+Sottostanno al monitoraggio del mercato i seguenti gruppi di merci:
 
-latte e latticini;
+- a. carne, prodotti di carne e insaccati;
+- b. latte e latticini;
+- c. uova e pollame;
+- d. prodotti della campicoltura e loro prodotti trasformati;
+- e. frutta e verdura e loro prodotti trasformati;
+- f. [^4] mezzi di produzione agricoli.
 
-c.
+<sup>2</sup> Il servizio di monitoraggio del mercato stabilisce le singole merci i cui dati di mercato vanno monitorati.[^5]
 
-uova e pollame;
-
-d.
-
-prodotti della campicoltura e loro prodotti trasformati;
-
-e.
-
-frutta e verdura e loro prodotti trasformati.
-
-Il servizio di monitoraggio del mercato stabilisce le singole merci i cui dati di
-mercato vanno monitorati.4
-
-2
-
-Art. 2a5
-
-Collaborazione degli operatori del mercato
+###### Art. 2a[^6] Collaborazione degli operatori del mercato
 
 Gli operatori del mercato sono tenuti a fornire al servizio di monitoraggio del mercato i dati di mercato conformemente alle esigenze riguardanti le scadenze e il contenuto da esso fissate.
 
-RU 1999 569
-1
-Nuova espr. giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6471). Di detta modifica è stato tenuto conto in tutto il presente testo.
-2
-3
-4
-5
+###### Art. 3 Collaborazione di altri servizi
 
-RS 910.1
-Nuova espr. giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6471). Di detta modifica è stato tenuto conto in tutto il presente testo.
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6471).
-Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6471).
+I dati rilevati o le statistiche allestite da altre autorità federali, cantonali o comunali nell’ambito di rilevazioni dei prezzi devono essere messi a disposizione del servizio di monitoraggio del mercato[^7].
 
-1
+###### Art. 4 Informazione del pubblico
 
-942.31
-Art. 3
+Il servizio di monitoraggio del mercato informa regolarmente il pubblico sui risultati delle sue rilevazioni.
 
-Commercio
-
-Collaborazione di altri servizi
-
-I dati rilevati o le statistiche allestite da altre autorità federali, cantonali o comunali
-nell’ambito di rilevazioni dei prezzi devono essere messi a disposizione del servizio
-di monitoraggio del mercato.
-Art. 4
-
-Informazione del pubblico
-
-Il servizio di monitoraggio del mercato informa regolarmente il pubblico sui risultati
-delle sue rilevazioni.
-Art. 5
-
-Entrata in vigore
+###### Art. 5 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1999.
 
-2
+[^1]: Nuova espr. giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6471). Di detta mod. è tenuto conto in tutto il presente testo.
+[^2]: RS 910.1
+[^3]: Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3407).
+[^4]: Introdotta dal n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3407).
+[^5]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6471).
+[^6]: Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6471).
+[^7]: Nuova espr. giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6471). Di detta mod. è tenuto conto in tutto il presente testo.
