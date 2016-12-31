@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/667"
 title: "Ordonnance du 23 septembre 2011 sur le registre foncier (ORF)"
 short: "ORF"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/667/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-667-20120101-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/667/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-667-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,14 +16,13 @@ sur le registre foncier
 211.432.1
 
 (ORF)
-du 23 septembre 2011 (Etat le 1er janvier 2012)
+du 23 septembre 2011 (Etat le 1er janvier 2017)
 
 Le Conseil fédéral suisse,
-vu les art. 943, al. 2, 945, al. 2, 949, al. 1, 949a, al. 2, 962, al. 3, 967, al. 3,
-970, al. 3, 977, al. 3, et l’art. 18, al. 2, du titre final du code civil (CC)1,
-l’art. 102, let. b, de la loi du 3 octobre 2003 sur la fusion (LFus)2
-et les art. 5, 6, 13, al. 1 à 4, et 24, al. 2, de la loi du 5 octobre 2007
-sur la géoinformation (LGéo)3,
+vu les art. 943, al. 2, 945, al. 2, 949, al. 1, 949a, al. 2, 962, al. 3, 967, al. 3, 970, al. 3,
+977, al. 3, et l’art. 18, al. 2, du titre final du code civil (CC)1, l’art. 102, let. b, de la
+loi du 3 octobre 2003 sur la fusion (LFus)2 et les art. 5, 6, 13, al. 1 à 4, et 24, al. 2, de
+la loi du 5 octobre 2007 sur la géoinformation (LGéo)3,
 arrête:
 
 Titre 1
@@ -89,9 +88,9 @@ Dispositions complémentaires et d’exécution du CC
 
 c.
 
-grand livre: le répertoire de toutes les données en relation avec les immeubles immatriculés au registre foncier, en ce qui concerne les droits réels, les
-annotations et les mentions, qu’ils aient des effets juridiques ou qu’ils soient
-radiés;
+grand livre: le répertoire de toutes les données en relation avec les immeubles immatriculés au registre foncier, en ce qui concerne les droits réels,
+les annotations et les mentions, qu’ils aient des effets juridiques ou qu’ils
+soient radiés;
 
 d.
 
@@ -111,7 +110,7 @@ f.
 
 plan du registre foncier: l’extrait des données de la mensuration officielle
 telles que prévues à l’art. 7 de l’ordonnance du 18 novembre 1992 sur la
-mensuration officielle (OMO)4.
+mensuration officielle (OMO)4;
 
 g.
 
@@ -153,19 +152,23 @@ la légalisation:
 1. la légalisation effectuée sur support papier conformément au droit cantonal,
 2. la légalisation effectuée par voie électronique conformément à l’OAAE;
 
+d.
+
+la réquisition:
+
 RS 211.432.2
 RS 220
 RS 943.033
 
+Registre foncier. O
+
+1.
+2.
+
 211.432.1
 
-Registre foncier
-
-d.
-
-la réquisition:
-1. la remise d’un document sur support papier,
-2. la transmission d’un document électronique sur la plateforme de messagerie conformément à l’art. 40.
+la remise d’un document sur support papier,
+la transmission d’un document électronique sur la plateforme de messagerie conformément à l’art. 40.
 
 2 L’utilisation de documents électroniques présuppose que le canton ait autorisé
 
@@ -181,7 +184,7 @@ Art. 4
 Offices du registre foncier
 
 L’organisation des offices du registre foncier et de la tenue du registre foncier
-incombent aux cantons. Ceux-ci veillent à que le registre foncier soit tenu de
+incombent aux cantons. Ceux-ci veillent à ce que le registre foncier soit tenu de
 manière à répondre à des qualifications techniques élevées.
 Art. 5
 
@@ -218,6 +221,12 @@ qu’il a désignés.
 
 ment des modèles de données et des interfaces uniformes pour la tenue du registre
 foncier.
+3 Il peut en particulier:
+
+a.
+
+édicter des directives concernant l’application de la présente ordonnance et
+des dispositions d’exécution du Département fédéral de justice et police
 
 3
 
@@ -225,15 +234,8 @@ foncier.
 
 Dispositions complémentaires et d’exécution du CC
 
-3 Il peut en particulier:
-
-a.
-
-édicter des directives concernant l’application de la présente ordonnance et
-des dispositions d’exécution du Département fédéral de justice et police
 (DFJP) et du Département de la défense, de la protection de la population et
 des sports (DDPS);
-
 b.
 
 inspecter les offices du registre foncier;
@@ -300,13 +302,6 @@ entre elles. Les données sont accessibles tant par la désignation des immeuble
 par d’autres critères de recherche tels que le nom d’une personne et, le cas échéant,
 les adresses d’immeubles ou les toponymes.
 3 L’office du registre foncier a un accès aux données de la mensuration officielle.
-
-4
-
-211.432.1
-
-Registre foncier
-
 4 Dans le registre foncier tenu sur papier, le grand livre est séparé du journal; il est
 
 tenu par immeuble dans un livre ou sur des feuillets mobiles. Il est tenu un registre
@@ -314,7 +309,13 @@ des propriétaires et un registre des créanciers afin de rechercher les personn
 droits.
 5 Les cantons peuvent tenir des registres accessoires supplémentaires.
 
+4
+
+Registre foncier. O
+
 Art. 9
+
+211.432.1
 
 Rubriques du feuillet du grand livre
 
@@ -386,12 +387,7 @@ papier.
 2 Au lieu d’être inscrits dans le registre des créanciers, ces créanciers peuvent l’être
 
 au feuillet du grand livre dans la rubrique «gages immobiliers».
-5
-
-211.432.1
 Art. 13
-
-Dispositions complémentaires et d’exécution du CC
 
 Registres accessoires
 
@@ -401,7 +397,12 @@ d’autres registres accessoires tels que des registres des rues ou des bâtimen
 2 Il peut prélever les données destinées à ces registres auprès d’autres systèmes
 
 d’informations.
+5
+
+211.432.1
 Art. 14
+
+Dispositions complémentaires et d’exécution du CC
 
 Disponibilité des données
 
@@ -418,8 +419,8 @@ système utilisé pour le registre foncier informatisé, en particulier celles q
 sur les concepts ou l’évolution du système, soient communiquées à l’OFRF.
 
 Chapitre 4
-Immatriculation, désignation, présentation et description
-des immeubles
+Immatriculation, désignation, présentation et
+description des immeubles
 Art. 16
 
 Compétence à raison du lieu
@@ -457,13 +458,9 @@ Désignation des immeubles
 1 Chaque immeuble immatriculé au registre foncier est désigné de telle manière qu’il
 
 puisse être identifié de manière univoque pour tout le pays.
-6
-
-211.432.1
-
-Registre foncier
-
 2 Cette désignation contient:
+
+6
 
 a.
 
@@ -474,6 +471,10 @@ b.
 
 dans le but de l’échange des données entre les systèmes informatiques, une
 identification fédérale des immeubles (E-GRID).
+
+Registre foncier. O
+
+211.432.1
 
 3 La désignation des immeubles figurant sur le plan du registre foncier concorde
 avec celle qui figure dans le grand livre.
@@ -528,7 +529,7 @@ valeur fiscale et valeur d’assurance-incendie.
 chés au registre foncier (art. 971 à 974 CC).
 3 L’office du registre foncier peut prélever ces données auprès d’autres systèmes
 
-d’information.
+d’informations.
 4 Les
 
 mentions et observations figurant dans l’état descriptif de l’immeuble au
@@ -540,13 +541,7 @@ Représentation des immeubles sur le plan du registre foncier
 Les biens-fonds et les droits distincts et permanents portant sur une surface délimitée
 destinés à être immatriculés au registre foncier sont saisis, administrés et représentés
 conformément aux règles de la mensuration officielle.
-
-7
-
-211.432.1
 Art. 22
-
-Dispositions complémentaires et d’exécution du CC
 
 Immatriculation des droits distincts et permanents et des mines
 
@@ -556,12 +551,22 @@ demande écrite de l’ayant droit:
 a.
 
 les droits distincts et permanents sur les immeubles, soit:
-1. les servitudes cessibles constituées pour 30 ans au moins ou pour une
+
+7
+
+211.432.1
+
+Dispositions complémentaires et d’exécution du CC
+
+1.
+
+les servitudes cessibles constituées pour 30 ans au moins ou pour une
 durée indéterminée telles que les droits de superficie et les droits à une
 source (art. 943, al. 1, ch. 2, CC),
-2. les concessions de droits d’eau octroyées pour 30 ans au moins (art. 59
+les concessions de droits d’eau octroyées pour 30 ans au moins (art. 59
 de la loi du 22 déc. 1916 sur les forces hydrauliques7);
 
+2.
 b.
 
 les mines.
@@ -606,10 +611,6 @@ par l’ouverture d’un feuillet du grand livre pour chaque part de copropriét
 
 4 Une part de copropriété en propriété par étages est immatriculée:
 
-7
-
-8
-
 a.
 
 par l’inscription sur le feuillet du grand livre de l’immeuble de base des
@@ -620,13 +621,11 @@ b.
 par l’ouverture d’un feuillet du grand livre pour chaque unité d’étage avec
 son état descriptif.
 
-RS 721.80
-
-211.432.1
-
-Registre foncier
-
 5 Le feuillet du grand livre de la part à immatriculer indique:
+
+7
+
+8
 
 a.
 
@@ -640,6 +639,12 @@ c.
 
 en cas de copropriété en propriété par étages: l’indication qu’il s’agit d’une
 part de copropriété en propriété par étages ainsi que la quote-part.
+
+RS 721.80
+
+Registre foncier. O
+
+211.432.1
 
 Chapitre 5
 
@@ -657,11 +662,11 @@ Art. 25
 
 Clôture du feuillet du grand livre
 
-1 Un feuillet du grand livre est clôturé, après radiation de toutes les écritures existan-
+1 Un feuillet du grand livre est clôturé, après radiation de toutes les écritures exis-
 
-tes, par le transfert de la désignation de l’immeuble dans l’état des données qui n’ont
-plus d’effets juridiques (données historiques), avec indication de la date et de la
-pièce justificative correspondantes.
+tantes, par le transfert de la désignation de l’immeuble dans l’état des données qui
+n’ont plus d’effets juridiques (données historiques), avec indication de la date et de
+la pièce justificative correspondantes.
 2 Dans le registre foncier sur papier, le feuillet du grand livre est en outre biffé
 diagonalement.
 
@@ -677,9 +682,6 @@ Données du grand livre ouvertes au public
 
 d’exiger de l’office du registre foncier un renseignement ou un extrait des données
 du grand livre ayant des effets juridiques concernant:
-
-8
-
 a.
 
 la désignation et l’état descriptif de l’immeuble, le nom et l’identité du propriétaire, la forme de propriété et la date d’acquisition (art. 970, al. 2, CC);
@@ -694,27 +696,25 @@ les mentions, à l’exception:
 1. des blocages du registre foncier prévus par les art. 55, al. 1, et 56,
 2. des restrictions du droit d’aliéner destinées à garantir le but de la prévoyance prévues à l’art. 30e, al. 2, de la loi fédérale du 25 juin 1982 sur
 la prévoyance professionnelle vieillesse, survivants et invalidité (LPP)8,
+3. des restrictions de la propriété ayant pour but de garantir le maintien de
+la destination selon les dispositions fédérales et cantonales encourageant la construction et la propriété du logement,
+4. des restrictions de la propriété basées sur le droit cantonal comparables
+aux droits de gage.
+
+2 Un renseignement ou un extrait ne peut être délivré qu’en relation avec un im-
+
+meuble déterminé.
+
+8
+
 RS 831.40
 
 9
 
 211.432.1
+Art. 27
 
 Dispositions complémentaires et d’exécution du CC
-
-3.
-
-des restrictions de la propriété ayant pour but de garantir le maintien de
-la destination selon les dispositions fédérales et cantonales encourageant la construction et la propriété du logement,
-des restrictions de la propriété basées sur le droit cantonal comparables
-aux droits de gage.
-
-4.
-
-2 Un renseignement ou un extrait ne peut être délivré qu’en relation avec un immeu-
-
-ble déterminé.
-Art. 27
 
 Renseignements électroniques et consultation
 
@@ -740,11 +740,6 @@ Accès étendu: titulaires du droit
 1 Sur la base de conventions particulières, un accès aux données du grand livre, du
 
 journal et des registres accessoires peut être donné aux personnes et autorités suivantes sans qu’elles soient tenues de rendre vraisemblable un intérêt en l’espèce:
-
-9
-
-10
-
 a.
 
 les personnes habilitées à dresser des actes authentiques, les ingénieurs géomètres inscrits au registre des géomètres, les autorités fiscales et d’autres
@@ -763,12 +758,6 @@ c.
 
 les avocats inscrits au registre des avocats, s’agissant des données nécessaires à l’exercice de leur profession;
 
-RS 211.412.11
-
-211.432.1
-
-Registre foncier
-
 d.
 
 des personnes déterminées, s’agissant des données:
@@ -786,6 +775,15 @@ Accès étendu: règlement des détails
 
 Les cantons ou les organismes responsables concluent avec les utilisateurs des
 conventions conformes aux modèles de l’OFRF. Ces conventions règlent au moins:
+
+9
+
+10
+
+RS 211.412.11
+
+Registre foncier. O
+
 a.
 
 le type et le mode d’accès;
@@ -801,6 +799,8 @@ la finalité des données obtenues;
 d.
 
 la protection contre l’accès non autorisé aux données;
+
+211.432.1
 
 e.
 
@@ -847,11 +847,6 @@ b.
 
 le moment de l’établissement de l’extrait et, le cas échéant, l’indication du
 moment auquel les données contenues dans celui-ci se réfèrent;
-11
-
-211.432.1
-
-Dispositions complémentaires et d’exécution du CC
 
 c.
 
@@ -874,6 +869,12 @@ f.
 
 l’indication, le cas échéant, qu’il s’agit d’une institution du registre foncier
 régie par le droit cantonal.
+
+11
+
+211.432.1
+
+Dispositions complémentaires et d’exécution du CC
 
 2 Des extraits du journal, des registres accessoires et des pièces justificatives sont
 
@@ -912,12 +913,6 @@ Publication électronique des transferts de propriété
 Les cantons peuvent rendre publiques sous forme électronique les données destinées
 à la publication conformément à l’art. 970a, al. 1, CC.
 
-12
-
-211.432.1
-
-Registre foncier
-
 Chapitre 7
 
 Sécurité des données et obligation de conserver
@@ -929,16 +924,22 @@ Sécurité des données
 1 Les données du registre foncier informatisé, y compris les pièces justificatives
 
 électroniques, sont maintenues et sauvegardées de telle manière que leur existence et
-leur qualité soient préservées. La sauvegarde des données s’effectue selon un
-concept cantonal répondant à des normes reconnues et correspondant à l’état actuel
-de la technique.
+leur qualité soient préservées. La sauvegarde des données s’effectue selon un concept cantonal répondant à des normes reconnues et correspondant à l’état actuel de la
+technique.
 2 La Confédération effectue périodiquement une sauvegarde à long terme des don-
 
 nées du grand livre informatisé sous forme numérique.
 3 Les cantons remettent les données destinées à la sauvegarde à long terme par
 
-l’intermédiaire d'interface prévue à cet effet en application de l’art. 949a, al. 3, CC.
+l’intermédiaire d’interface prévue à cet effet en application de l’art. 949a, al. 3, CC.
+
+12
+
+Registre foncier. O
+
 Art. 36
+
+211.432.1
 
 Conservation du grand livre et des registres accessoires
 
@@ -971,12 +972,6 @@ intégralement numérisées dans le cadre d’une affaire et qu’elles ont ét�
 et sauvegardées de façon que les données ne puissent plus être modifiées. Les données numérisées n’ont pas les effets juridiques du registre foncier informatisé.
 5 Les cantons règlent l’archivage des autres documents du registre foncier.
 
-13
-
-211.432.1
-
-Dispositions complémentaires et d’exécution du CC
-
 Titre 2
 Communications et transactions avec l’office du registre foncier
 Chapitre 1 Notion
@@ -996,9 +991,20 @@ la notification aux parties par l’office du registre foncier, notamment:
 2. du certificat de l’écriture effectuée au grand livre,
 3. de la fixation d’un délai pour introduire une procédure d’autorisation,
 4. de la fixation d’un délai supplémentaire pour compléter une réquisition,
-5. de la décision de rejet,
-6. de la délivrance d’un extrait du registre foncier,
-7. de l’avis obligatoire aux intéressés des opérations effectuées au registre
+
+13
+
+211.432.1
+
+Dispositions complémentaires et d’exécution du CC
+
+5.
+6.
+7.
+
+de la décision de rejet,
+de la délivrance d’un extrait du registre foncier,
+de l’avis obligatoire aux intéressés des opérations effectuées au registre
 foncier sans que ceux-ci aient été prévenus (art. 969 CC).
 
 Chapitre 2
@@ -1026,27 +1032,16 @@ Transmission
 par l’intermédiaire de plateformes de messagerie conformément aux art. 2 et 4 de
 l’ordonnance du 18 juin 2010 sur la communication électronique dans le cadre de
 procédures civiles et pénales et de procédures en matière de poursuite pour dettes et
-
-10
-
-14
-
-RS 272.1
-
-211.432.1
-
-Registre foncier
-
 de faillite11, ou par l’intermédiaire des pages Internet de la Confédération ou des
 cantons pour autant que celles-ci:
 a.
 
-garantissent la confidentialité (cryptage); et
+garantissent la confidentialité (cryptage), et
 
-b.
+b.12
 
-délivrent une quittance de réception signée et munie d’un certificat et d’un
-timbre horodateur d’un fournisseur reconnu de services de certification.
+délivrent une quittance de réception munie d’un cachet électronique réglementé et d’un horodatage électronique au sens de l’art. 2, let. d et i, de la loi
+du 18 mars 2016 sur la signature électronique (SCSE)13.
 
 2 Le DFJP peut réglementer le déroulement et l’automatisation des communications
 
@@ -1059,6 +1054,24 @@ Formats de données et modèles
 1 Le DFJP détermine les formats de données autorisés pour les communications et
 
 les transactions électroniques.
+
+10
+11
+12
+13
+
+14
+
+RS 272.1
+RS 272.1
+Nouvelle teneur selon le ch. II 3 de l’annexe à l’O du 23 nov. 2016 sur la signature
+électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
+RS 943.03
+
+Registre foncier. O
+
+211.432.1
+
 2 L’OFRF publie des modèles qui peuvent être utilisés pour la transmission électro-
 
 nique des requêtes.
@@ -1082,15 +1095,9 @@ Notification par l’office du registre foncier
 
 1 La notification par l’office du registre foncier doit être munie d’une signature
 
-électronique qualifiée qui repose sur un certificat qualifié émanant d’un fournisseur
-reconnu de services de certification au sens de la loi fédérale du 19 décembre 2003
-sur la signature électronique (SCSE)12.
-2 Les certificats doivent contenir, conformément à l’art. 7, al. 2, let. a, SCSE, les
-
-éléments suivants:
-
-11
-12
+électronique qualifiée avec horodatage électronique qualifié au sens de l’art. 2, let. e
+et j, SCSE14.15
+2 Les certificats doivent contenir les éléments suivants:16
 
 a.
 
@@ -1099,15 +1106,6 @@ le nom et prénom ainsi que la désignation de la fonction officielle du titulai
 b.
 
 la désignation de l’organisation et le nom du canton.
-
-RS 272.1
-RS 943.03
-
-15
-
-211.432.1
-
-Dispositions complémentaires et d’exécution du CC
 
 3 Un fournisseur de services de certification reconnu ne peut délivrer un certificat
 
@@ -1128,6 +1126,21 @@ La notification par l’office du registre foncier est réputée intervenir au m
 téléchargement par la partie concernée tel qu’il apparaît sur la quittance délivrée par
 la plateforme de messagerie, mais au plus tard le septième jour de l’arrivée de
 l’envoi dans la boîte postale électronique.
+14
+15
+16
+
+RS 943.03
+Nouvelle teneur selon le ch. II 3 de l’annexe à l’O du 23 nov. 2016 sur la signature
+électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
+Nouvelle teneur selon le ch. II 3 de l’annexe à l’O du 23 nov. 2016 sur la signature
+électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
+
+15
+
+211.432.1
+
+Dispositions complémentaires et d’exécution du CC
 
 Titre 3
 Chapitre 1
@@ -1166,13 +1179,6 @@ Art. 48
 Forme
 
 1 Toute réquisition doit être effectuée par écrit.
-
-16
-
-211.432.1
-
-Registre foncier
-
 2 En cas d’urgence, les autorités et les tribunaux peuvent requérir sans forme les
 
 écritures suivantes:
@@ -1193,7 +1199,8 @@ al. 1, prévue par le droit matrimonial;
 
 d.
 
-les mentions de l’art. 55, al. 3, prévues par le droit de la poursuite pour dettes et de la faillite;
+les mentions de l’art. 55, al. 3, prévues par le droit de la poursuite pour
+dettes et de la faillite;
 
 e.
 
@@ -1206,7 +1213,14 @@ mission initiale.
 
 Lorsque la réquisition ne parvient pas à l’office du registre foncier dans le délai
 usuel de délivrance du courrier postal, l’office du registre foncier la rejette.
+
+16
+
+Registre foncier. O
+
 Art. 49
+
+211.432.1
 
 Réquisition par un représentant
 
@@ -1247,13 +1261,7 @@ répond aux exigences de l’art. 64, al. 1, let. b.
 2 En cas de pluralité d’exécuteurs testamentaires, chacun d’eux qui entend exercer
 
 son droit doit justifier de son pouvoir d’agir de manière indépendante.
-
-17
-
-211.432.1
 Art. 51
-
-Dispositions complémentaires et d’exécution du CC
 
 Pièces justificatives accompagnant la réquisition
 
@@ -1283,10 +1291,16 @@ par une disposition légale ou un contrat et sont propriétaires en main commune
 2 Elles doivent en outre contenir les indications permettant d’apprécier si l’autorisa-
 
 tion d’une autorité ou le consentement de tiers (par ex. celui du conjoint) est nécessaire pour disposer de l’immeuble.
+
+17
+
+211.432.1
+
+Dispositions complémentaires et d’exécution du CC
+
 3 En cas d’acquisition en régime de propriété collective, elles doivent comporter les
 
-indications nécessaires à la présentation de ce rapport de propriété collective
-conformément à l’art. 96.
+indications nécessaires à la présentation de ce rapport de propriété collective conformément à l’art. 96.
 
 Section 2
 
@@ -1319,8 +1333,6 @@ Légitimation à requérir une mention en général
 
 1 Sont légitimés à requérir la mention d’une restriction de la propriété:
 
-18
-
 a.
 
 le propriétaire;
@@ -1328,10 +1340,6 @@ le propriétaire;
 b.
 
 tout titulaire d’un droit réel affecté par la mention.
-
-211.432.1
-
-Registre foncier
 
 2 Les restrictions de droit public de la propriété et les autres obligations de droit
 
@@ -1364,13 +1372,20 @@ immeuble appartient à un territoire en mouvement permanent (art. 660a, al. 3, C
 3 Tout artisan ou entrepreneur est légitimé à requérir la mention du début des travaux
 
 sur l’immeuble sur lequel il travaille (art. 841, al. 3, CC).
+
+18
+
+Registre foncier. O
+
+211.432.1
+
 4 Les représentants ou les autorités peuvent requérir la mention de la représentation
 
 prévue à l’art. 962a CC.
 5 Un descendant du bailleur d’une entreprise agricole est légitimé à requérir la
 
 mention de son droit de préaffermage (art. 5 de la LF du 4 oct. 1985 sur le bail à
-ferme agricole13).
+ferme agricole17).
 Art. 55
 
 Restrictions du droit de disposer prévues par le droit fédéral
@@ -1378,59 +1393,67 @@ Restrictions du droit de disposer prévues par le droit fédéral
 1 Le tribunal compétent ou le conjoint ou le partenaire enregistré au bénéfice d’une
 
 décision exécutoire est légitimé à requérir la mention de la restriction du droit de
-disposer d’un immeuble prévue à l’art. 178, al. 3, CC ou à l’art. 22, al. 2, de la LF du
-18 juin 2004 sur le partenariat enregistré14.
+disposer d’un immeuble prévue à l’art. 178, al. 3, CC ou à l’art. 22, al. 2, de la loi
+fédérale du 18 juin 2004 sur le partenariat enregistré18.
 2 Les institutions de prévoyance ne peuvent requérir la mention d’une restriction du
 
 droit d’aliéner destinée à garantir le but de la prévoyance en cas d’encouragement à
-la propriété du logement conformément à l’art. 30e, al. 2, LPP15 qu’avec le consentement du propriétaire.
+la propriété du logement conformément à l’art. 30e, al. 2, LPP19 qu’avec le consentement du propriétaire.
 3 Le tribunal de la faillite ou du concordat ainsi que l’office des poursuites ou des
 
 faillites compétent sont légitimés à requérir les mentions prévues par les art. 176,
 al. 2, 296, 319 et 345 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes
-et la faillite16 ainsi que par l’art. 23a de l’ordonnance du 23 avril 1920 sur la réalisation forcée des immeubles17.
+et la faillite20 ainsi que par l’art. 23a de l’ordonnance du 23 avril 1920 sur la réalisation forcée des immeubles21.
+Art. 56
 
-13
-14
-15
-16
+Blocage du registre foncier
+
+Le propriétaire ou l’autorité compétente peut requérir la mention de blocage du
+registre foncier lorsqu’une décision exécutoire a été rendue concernant:
+
 17
+18
+19
+20
+21
+22
+23
+24
+25
+
+a.
+
+un séquestre dans une procédure pénale (art. 266, al. 3, du code de procédure
+pénale22) et dans une procédure de droit pénal administratif (art. 46 de la LF
+du 22 mars 1974 sur le droit pénal administratif23);
+
+b.
+
+une mesure provisionnelle dans une procédure civile (art. 262, let. c, du code
+de procédure civile24), sous réserve des cas où le CC prévoit une annotation
+(art. 960, 961 CC);
+
+c.
+
+les mesures provisionnelles ordonnées par l’autorité compétente en application de la loi fédérale du 16 décembre 1983 sur l’acquisition d’immeubles
+par des personnes à l’étranger25;
 
 RS 221.213.2
 RS 211.231
 RS 831.40
 RS 281.1
 RS 281.42
+RS 312.0
+RS 313.0
+RS 272
+RS 211.412.41
 
 19
 
 211.432.1
-Art. 56
+d.
 
 Dispositions complémentaires et d’exécution du CC
-
-Blocage du registre foncier
-
-Le propriétaire ou l’autorité compétente peut requérir la mention de blocage du
-registre foncier lorsqu’une décision exécutoire a été rendue concernant:
-a.
-
-un séquestre dans une procédure pénale (art. 266, al. 3, du code de procédure
-pénale18) et dans une procédure de droit pénal administratif (art. 46 de la LF
-du 22 mars 1974 sur le droit pénal administratif19);
-
-b.
-
-une mesure provisionnelle dans une procédure civile (art. 262, let. c, du code
-de procédure civile20), sous réserve des cas où le CC prévoit une annotation
-(art. 960, 961 CC);
-
-c.
-
-les mesures provisionnelles ordonnées par l’autorité compétente en application de la loi fédérale du 16 décembre 1983 sur l’acquisition d’immeubles
-par des personnes à l’étranger21;
-
-d.
 
 les mesures provisionnelles ordonnées par l’autorité compétente en application du droit cantonal dans la mesure où la procédure suit les règles du droit
 cantonal.
@@ -1439,27 +1462,16 @@ Art. 57
 
 Droit foncier rural
 
-L’autorité compétente prévue par l’art. 80 de la LDFR22 est légitimée à requérir la
+L’autorité compétente prévue par l’art. 80 de la LDFR26 est légitimée à requérir la
 mention de l’assujettissement ou du non-assujettissement de l’immeuble à cette
 législation (art. 86 LDFR, art. 3 de l’ordonnance du 4 octobre 1993 sur le droit
-foncier rural23).
+foncier rural27).
 Art. 58
 
 Lien avec un trust
 
 La mention d’un lien avec un trust (art. 149d de la LF du 18 déc. 1987 sur le droit
-international privé24) a lieu:
-
-18
-19
-20
-21
-22
-23
-24
-
-20
-
+international privé28) a lieu:
 a.
 
 sur réquisition du constituant inscrit au registre foncier dans le cadre de
@@ -1473,18 +1485,6 @@ c.
 
 sur la base d’une décision judiciaire d’un tribunal suisse.
 
-RS 312.0
-RS 313.0
-RS 272
-RS 211.412.41
-RS 211.412.11
-RS 211.412.110
-RS 291
-
-211.432.1
-
-Registre foncier
-
 Art. 59
 
 Indemnité d’expropriation
@@ -1497,8 +1497,7 @@ de la commission d’estimation;
 
 b.
 
-de l’expropriant, avec l’accord du propriétaire, en cas d’indemnisation
-convenue contractuellement.
+de l’expropriant, avec l’accord du propriétaire, en cas d’indemnisation convenue contractuellement.
 
 Art. 60
 
@@ -1506,7 +1505,7 @@ Modification des frontières nationales
 
 1 Lorsque la frontière nationale doit être modifiée, le service cantonal du cadastre
 
-visé à l’art. 42, al. 1, OMO25 en requiert la mention auprès de l’office du registre
+visé à l’art. 42, al. 1, OMO29 en requiert la mention auprès de l’office du registre
 foncier de l’arrondissement concerné.
 2 L’office
 
@@ -1516,7 +1515,23 @@ immeubles désignés.
 3 Une fois la modification de frontière nationale en vigueur et le registre foncier mis
 à jour, l’office du registre foncier radie les mentions d’office.
 
+26
+27
+28
+29
+
+20
+
+RS 211.412.11
+RS 211.412.110
+RS 291
+RS 211.432.2
+
+Registre foncier. O
+
 Art. 61
+
+211.432.1
 
 Droits de passage établis par la loi
 
@@ -1544,17 +1559,7 @@ contenant le mot-clé de l’inscription ainsi que ses motifs.
 3 Les cantons peuvent édicter des prescriptions concernant les exigences formelles
 
 relatives aux pièces justificatives.
-
-25
-
-RS 211.432.2
-
-21
-
-211.432.1
 Art. 63
-
-Dispositions complémentaires et d’exécution du CC
 
 Actes authentiques et légalisations faits à l’étranger
 
@@ -1580,11 +1585,6 @@ Acquisition par l’inscription
 
 la propriété (art. 656, al. 1, CC), le justificatif relatif au titre pour le transfert de la
 propriété consiste:
-
-26
-
-22
-
 a.
 
 en cas de convention de droit privé: dans un acte authentique ou dans un
@@ -1592,9 +1592,14 @@ contrat dans la forme prescrite par le droit fédéral;
 
 b.
 
-en cas de partage successoral: dans une déclaration écrite constatant le
-consentement unanime des héritiers ou dans un acte de partage dressé en la
+en cas de partage successoral: dans une déclaration écrite constatant le consentement unanime des héritiers ou dans un acte de partage dressé en la
 forme écrite;
+
+21
+
+211.432.1
+
+Dispositions complémentaires et d’exécution du CC
 
 c.
 
@@ -1605,7 +1610,7 @@ d.
 
 en cas d’exercice d’un droit de préemption: dans le contrat de vente et dans
 la déclaration d’exercice du titulaire du droit de préemption; lorsqu’il s’agit
-d’un droit de préemption contractuel qui n’est pas annoté, le pacte de préemption (art. 216, al. 2 et 3, CO26) doit en outre être produit;
+d’un droit de préemption contractuel qui n’est pas annoté, le pacte de préemption (art. 216, al. 2 et 3, CO30) doit en outre être produit;
 
 e.
 
@@ -1624,12 +1629,6 @@ g.
 
 en cas de décision d’une autorité administrative: dans la décision entrée en
 force;
-
-RS 220
-
-211.432.1
-
-Registre foncier
 
 h.
 
@@ -1651,6 +1650,11 @@ Acquisition avant l’inscription
 
 l’acquisition de la propriété intervient avant l’inscription au registre
 foncier (art. 656, al. 2, CC), le justificatif relatif au titre pour le transfert de la propriété consiste:
+
+30
+
+22
+
 a.
 
 en cas de succession: dans un certificat constatant que les héritiers légaux et
@@ -1675,6 +1679,12 @@ e.
 en cas de jugement formateur: dans le jugement accompagné de l’attestation
 d’entrée en force.
 
+RS 220
+
+Registre foncier. O
+
+211.432.1
+
 2 Dans les autres cas, le justificatif relatif au titre de l’acquisition de la propriété
 
 avant l’inscription au registre foncier consiste:
@@ -1692,12 +1702,11 @@ dans le prononcé entré en force.
 
 Art. 66
 
-Acquisition et transformation fondées sur des circonstances
-relevant de la loi sur la fusion
+Acquisition et transformation fondées sur des circonstances relevant
+de la loi sur la fusion
 
 1 Lorsque l’acquisition de la propriété intervient du fait de circonstances relevant de
-la loi sur la fusion, le justificatif relatif au titre pour le transfert de la propriété
-consiste:
+la loi sur la fusion, le justificatif relatif au titre pour le transfert de la propriété consiste:
 
 a.
 
@@ -1709,12 +1718,6 @@ en cas de fusion d’associations ou de fondations, lorsque le sujet transféran
 ou le sujet reprenant n’est pas inscrit au registre du commerce: dans un acte
 authentique constatant le transfert de la propriété des immeubles au sujet
 reprenant et dans un extrait légalisé du registre du commerce du sujet inscrit;
-
-23
-
-211.432.1
-
-Dispositions complémentaires et d’exécution du CC
 
 c.
 
@@ -1749,21 +1752,31 @@ Acquisition en relation avec un trust
 1 Lorsque le transfert de la propriété a lieu en relation avec un trust, le justificatif
 
 relatif au titre consiste:
-
-24
-
 a.
 
 dans un contrat en la forme authentique:
-1. lorsque l’immeuble est transféré du constituant au trustee et que le trust
+
+23
+
+211.432.1
+
+Dispositions complémentaires et d’exécution du CC
+
+1.
+
+lorsque l’immeuble est transféré du constituant au trustee et que le trust
 est constitué par acte entre vifs,
-2. lorsque l’immeuble est transféré ultérieurement des ayants droit intermédiaires (administrateur officiel de la succession, exécuteur testamentaire) ou des héritiers du constituant au trustee,
-3. lorsque l’immeuble faisant partie d’un trust est transféré d’un trustee
+lorsque l’immeuble est transféré ultérieurement des ayants droit intermédiaires (administrateur officiel de la succession, exécuteur testamentaire) ou des héritiers du constituant au trustee,
+lorsque l’immeuble faisant partie d’un trust est transféré d’un trustee
 inscrit comme propriétaire unique à un autre,
-4. lorsque l’immeuble est transféré ultérieurement des ayants droit intermédiaires ou des héritiers d’un trustee décédé au trustee suivant,
-5. lorsqu’un immeuble faisant partie d’un trust est transféré d’un trustee
+lorsque l’immeuble est transféré ultérieurement des ayants droit intermédiaires ou des héritiers d’un trustee décédé au trustee suivant,
+lorsqu’un immeuble faisant partie d’un trust est transféré d’un trustee
 aux bénéficiaires;
 
+2.
+3.
+4.
+5.
 b.
 
 dans un certificat d’héritier ou dans une attestation de l’autorité successorale
@@ -1775,10 +1788,6 @@ trustee décédé au trustee suivant,
 3. lorsque l’immeuble est acquis par un ayant droit intermédiaire ou par
 un héritier du constituant ou du trustee obligés au transfert ultérieur de
 l’immeuble;
-
-211.432.1
-
-Registre foncier
 
 c.
 
@@ -1813,6 +1822,12 @@ mitation et la composition des étages.
 
 production d’un plan de répartition signé par tous les propriétaires et, au besoin,
 d’une attestation officielle conforme aux prescriptions cantonales aux termes de
+24
+
+Registre foncier. O
+
+211.432.1
+
 laquelle les locaux objets d’un droit exclusif sont des appartements ou des locaux
 commerciaux ou autres formant un tout et disposant d’un accès propre.
 3 Pour l’inscription de propriétés par étages régies par l’ancien droit, l’art. 20bis
@@ -1840,12 +1855,6 @@ par l’attestation officielle prévue à l’art. 68, al. 2.
 
 constaté que les locaux objet d’un droit exclusif ne sont ni des appartements ni des
 locaux commerciaux ou autres formant un tout et disposant d’un accès propre,
-25
-
-211.432.1
-
-Dispositions complémentaires et d’exécution du CC
-
 l’office du registre foncier fixe un délai à l’expiration duquel, en l’absence d’une
 décision judiciaire, la propriété par étages est convertie en copropriété ordinaire en
 application par analogie des art. 976a et 976b CC.
@@ -1873,7 +1882,13 @@ aucune ambiguïté du point de vue géométrique.
 4 La constitution d’un usufruit par transfert de patrimoine est régie par l’art. 66, al. 1,
 
 let. e.
+
+25
+
+211.432.1
 Art. 71
+
+Dispositions complémentaires et d’exécution du CC
 
 Droits sur des concessions de droits d’eau et sur des mines
 
@@ -1899,8 +1914,6 @@ Transformation de droits de gage
 
 1 Les justificatifs relatifs au titre doivent revêtir la forme authentique pour:
 
-26
-
 a.
 
 la transformation d’une cédule hypothécaire sur papier en cédule hypothécaire de registre et inversement;
@@ -1913,10 +1926,6 @@ c.
 
 la transformation d’une hypothèque en cédule hypothécaire et inversement.
 
-211.432.1
-
-Registre foncier
-
 2 L’al. 1 est également applicable aux cédules hypothécaires créées au nom du
 
 propriétaire.
@@ -1926,8 +1935,8 @@ Transformation simplifiée d’une cédule hypothécaire en cédule
 hypothécaire de registre
 
 Une cédule hypothécaire au porteur ou nominative constituée avant le 1er janvier
-2012 est transformée en cédule hypothécaire de registre sur réquisition du propriétaire ou du créancier gagiste sur la base d’une convention écrite entre le propriétaire et
-les ayants droit de la cédule hypothécaire.
+2012 est transformée en cédule hypothécaire de registre sur réquisition du propriétaire ou du créancier gagiste sur la base d’une convention écrite entre le propriétaire
+et les ayants droit de la cédule hypothécaire.
 Art. 75
 
 Droits de gage en cas d’améliorations du sol
@@ -1936,11 +1945,17 @@ Droits de gage en cas d’améliorations du sol
 
 rations du sol exécutées avec le concours d’autorités publiques ou sous leur surveillance, consiste dans une attestation de l’autorité compétente constatant le montant de
 la part des frais incombant à l’immeuble.
-2 Lorsque l’amélioration du sol a été exécutée sans subside de l’Etat, il faut le
+2 Lorsque l’amélioration du sol a été exécutée sans subside de l’Etat, il faut le con-
 
-consentement unanime de tous les titulaires de droits réels sur l’immeuble ou une
-décision du tribunal.
+sentement unanime de tous les titulaires de droits réels sur l’immeuble ou une décision du tribunal.
+
+26
+
+Registre foncier. O
+
 Art. 76
+
+211.432.1
 
 Hypothèques légales
 
@@ -1977,12 +1992,6 @@ propriété par étages, le droit de la communauté aux contributions des propri
 l’annotation d’une inscription provisoire destinée à garantir les droits de celui qui
 allègue un droit réel (art. 961, al. 1, ch. 1, CC).
 
-27
-
-211.432.1
-
-Dispositions complémentaires et d’exécution du CC
-
 Section 5
 
 Annotations et mentions
@@ -2008,18 +2017,29 @@ Annotation de droits personnels
 
 l’annotation des droits personnels conventionnels suivants, le justificatif
 relatif au titre doit revêtir la forme authentique:
+
+31
+
 a.
 
 droits d’emption et de réméré;
 
 b.
 
-droits de préemption à un prix fixé à l’avance (art. 216, al. 2, CO27,
+droits de préemption à un prix fixé à l’avance (art. 216, al. 2, CO31,
 art. 712c, al. 1, CC);
 
 c.
 
 droits de retour du donateur (art. 247 CO);
+
+RS 220
+
+27
+
+211.432.1
+
+Dispositions complémentaires et d’exécution du CC
 
 d.
 
@@ -2028,7 +2048,7 @@ interdiction du partage (art. 650, al. 2, CC);
 e.
 
 suppression ou modification du droit d’attribution dans le droit foncier rural
-(art. 39 LDFR28);
+(art. 39 LDFR32);
 
 f.
 
@@ -2061,20 +2081,9 @@ Le justificatif relatif au titre en vue de l’annotation de restrictions du dro
 consiste dans:
 a.
 
-27
-28
-
-28
-
 la décision de l’autorité compétente, lorsqu’il s’agit de droits litigieux ou de
 prétentions exécutoires, d’une saisie, d’une réalisation de gages ou d’un
 séquestre;
-RS 220
-RS 211.412.11
-
-211.432.1
-
-Registre foncier
 
 b.
 
@@ -2092,12 +2101,20 @@ opérer une mention doivent revêtir la forme écrite.
 
 nauté des copropriétaires (art. 649a, al. 2, CC) doivent être signés par tous les
 copropriétaires.
-3 Les règlements de la propriété par étages doivent être signés par tous les propriétai-
+3 Les règlements de la propriété par étages doivent être signés par tous les proprié-
 
-res d’étages. Le procès-verbal constatant la décision de la communauté des copropriétaires d’étages de les admettre est également réputé pièce justificative.
+taires d’étages. Le procès-verbal constatant la décision de la communauté des copropriétaires d’étages de les admettre est également réputé pièce justificative.
 4 Le justificatif relatif au titre pour les mentions qui reposent sur une décision d’une
 
 autorité consiste dans la décision exécutoire.
+
+32
+
+28
+
+RS 211.412.11
+
+Registre foncier. O
 
 Chapitre 3
 
@@ -2106,6 +2123,8 @@ Procédure d’inscription
 Art. 81
 
 Traitement de la réquisition
+
+211.432.1
 
 1 Doivent être portées au journal:
 
@@ -2149,12 +2168,7 @@ tenu sur papier
 
 Lorsqu’une inscription est pendante au journal, le feuillet du grand livre tenu sur
 papier l’indique.
-29
-
-211.432.1
 Art. 83
-
-Dispositions complémentaires et d’exécution du CC
 
 Obligation générale de contrôle du registre foncier
 
@@ -2193,6 +2207,11 @@ d’une inscription au registre foncier;
 g.
 
 le justificatif relatif au titre, en particulier sa forme;
+29
+
+211.432.1
+
+Dispositions complémentaires et d’exécution du CC
 
 h.
 
@@ -2214,7 +2233,7 @@ s’assure que la personne qui présente la réquisition et la personne inscrite
 identiques.
 2 Lorsque la réquisition émane d’une personne ayant acquis le droit avant l’inscrip-
 
-tion (art. 656, al. 2, 665, al. 2 et 3, 836, 963, al. 2, CC, art. 34, al. 3, LDFR29, art. 22,
+tion (art. 656, al. 2, 665, al. 2 et 3, 836, 963, al. 2, CC, art. 34, al. 3, LDFR33, art. 22,
 al. 1, 52 et 73, al. 2, LFus), l’office du registre foncier s’assure que la personne qui
 présente la réquisition et l’ayant droit sont identiques.
 3 Lorsque la réquisition émane de l’ayant droit résultant de l’écriture (art. 964, al. 1,
@@ -2230,17 +2249,6 @@ publique (conservateur du registre foncier, personne ayant qualité pour dresser
 actes authentiques, autorité judiciaire, de poursuite ou de faillite), l’office du registre
 foncier vérifie si ladite autorité ou personne est compétente pour présenter cette
 réquisition.
-
-29
-
-30
-
-RS 211.412.11
-
-211.432.1
-
-Registre foncier
-
 Art. 86
 
 Légalisation des signatures
@@ -2251,7 +2259,7 @@ de la signature, il exige sa légalisation.
 2 La signature de la personne qui présente la réquisition n’a pas besoin d’être légali-
 
 sée lorsque la légalisation figure déjà dans un acte authentique.
-3 La légalisation électronique des signatures électroniques obéit à l’art. 14 OAAE30.
+3 La légalisation électronique des signatures électroniques obéit à l’art. 14 OAAE34.
 
 Art. 87
 
@@ -2264,6 +2272,19 @@ du registre foncier rejette la requête.
 
 bref délai pour apporter les pièces justificatives manquantes. Lorsque le défaut n’est
 pas réparé dans le délai fixé, la requête est rejetée.
+
+33
+34
+
+30
+
+RS 211.412.11
+RS 943.033
+
+Registre foncier. O
+
+211.432.1
+
 3 Les motifs du rejet doivent être communiqués par écrit à la personne qui présente
 
 la réquisition ainsi qu’à quiconque touché par la décision, avec l’indication des voies
@@ -2294,16 +2315,6 @@ réquisition.
 
 que son rejet est entré en force.
 
-30
-
-RS 943.033
-
-31
-
-211.432.1
-
-Dispositions complémentaires et d’exécution du CC
-
 Chapitre 4
 Section 1
 
@@ -2319,9 +2330,9 @@ Principes
 réquisition.
 2 Les écritures s’opèrent dans les rubriques du grand livre prévues pour cela.
 3 L’écriture au grand livre porte la date de son inscription au journal.
-4 Des observations relatives aux écritures peuvent être portées dans toutes les rubri-
+4 Des observations relatives aux écritures peuvent être portées dans toutes les ru-
 
-ques et font partie de l’écriture.
+briques et font partie de l’écriture.
 Art. 90
 
 Désignation des personnes
@@ -2334,6 +2345,12 @@ a.
 
 pour les personnes physiques: le nom, les prénoms, la date de naissance, le
 sexe, le lieu d’origine ou la nationalité;
+
+31
+
+211.432.1
+
+Dispositions complémentaires et d’exécution du CC
 
 b.
 
@@ -2364,9 +2381,6 @@ soient affectées.
 3 L’office du registre foncier met fin à la procédure de traitement par un ordre spé-
 
 cial, signifiant:
-
-32
-
 a.
 
 que l’inscription, la modification ou la radiation des données du grand livre
@@ -2375,10 +2389,6 @@ entre en force;
 b.
 
 que le rejet de la réquisition entre en force;
-
-211.432.1
-
-Registre foncier
 
 c.
 
@@ -2408,7 +2418,14 @@ feuillet du grand livre doit en faire expressément état.
 
 dispositions spéciales relatives aux rapports de rang en matière de gages
 immobiliers (art. 118, al. 2, let. c) demeurent réservées.
+
+32
+
+Registre foncier. O
+
 Art. 93
+
+211.432.1
 
 Certificat de l’écriture
 
@@ -2458,13 +2475,6 @@ Immeubles dépendants
 1 Lorsqu’un immeuble (immeuble dépendant) appartient au propriétaire actuel d’un
 
 autre immeuble (immeuble principal; art. 655a, al. 1, CC), il y a lieu de remplacer la
-
-33
-
-211.432.1
-
-Dispositions complémentaires et d’exécution du CC
-
 désignation du propriétaire dans la rubrique «propriété» du feuillet du grand livre de
 l’immeuble dépendant par la désignation de l’immeuble principal.
 2 Lorsque l’immeuble dépendant est une part de copropriété, tous les copropriétaires
@@ -2484,7 +2494,13 @@ en copropriété doit également demeurer libre de gages et de charges foncière
 5 Ce lien de dépendance est indiqué dans l’état descriptif ou dans la rubrique «men-
 
 tions» du feuillet du grand livre de l’immeuble principal.
+
+33
+
+211.432.1
 Art. 96
+
+Dispositions complémentaires et d’exécution du CC
 
 Copropriété et propriété commune
 
@@ -2507,8 +2523,6 @@ Propriété par étages
 
 dans la rubrique «propriété».
 2 L’inscription indique:
-
-34
 
 a.
 
@@ -2535,10 +2549,6 @@ f.
 
 la référence à la pièce justificative.
 
-211.432.1
-
-Registre foncier
-
 Section 3
 
 Servitudes et charges foncières
@@ -2552,6 +2562,8 @@ Servitudes
 La servitude foncière est en outre inscrite au feuillet du fonds dominant dans la
 même rubrique.
 2 L’inscription au feuillet du grand livre comprend:
+
+34
 
 a.
 
@@ -2572,6 +2584,10 @@ le cas échéant, les indications suivantes:
 2. qu’il s’agit d’un droit distinct et permanent,
 3. qu’il existe une obligation accessoire de faire dont l’inscription a été
 requise;
+
+Registre foncier. O
+
+211.432.1
 
 e.
 
@@ -2615,13 +2631,6 @@ Charges foncières
 la rubrique «charges foncières». Les charges foncières constituées en faveur du
 propriétaire actuel d’un immeuble sont inscrites en plus au feuillet du grand livre du
 fonds dominant dans la même rubrique.
-
-35
-
-211.432.1
-
-Dispositions complémentaires et d’exécution du CC
-
 2 L’inscription au feuillet du grand livre comprend:
 
 a.
@@ -2660,6 +2669,13 @@ h.
 la valeur de la charge conformément à l’art. 783, al. 2, CC.
 
 3 Le mot-clé de la charge foncière est fixé par l’office du registre foncier.
+
+35
+
+211.432.1
+
+Dispositions complémentaires et d’exécution du CC
+
 4 Lorsque la charge foncière est liée à une servitude foncière irrachetable, cette
 
 servitude est signalée, sur requête, comme observation dans la rubrique «charges
@@ -2716,16 +2732,10 @@ la référence à la pièce justificative.
 3 L’inscription peut contenir une référence à l’annotation du droit de profiter des
 
 cases libres.
-36
-
-211.432.1
-
-Registre foncier
-
 Art. 102
 
-Observations concernant les inscriptions de gages immobiliers
-dans le registre foncier tenu sur papier
+Observations concernant les inscriptions de gages immobiliers dans
+le registre foncier tenu sur papier
 
 1 Dans le registre foncier tenu sur papier, les observations relatives aux inscriptions
 
@@ -2734,9 +2744,9 @@ inscriptions et groupées autant que possible.
 2 Une ligne est laissée en blanc après chaque inscription pour indiquer les renvois
 
 aux observations relatives aux gages immobiliers.
-3 L’inscription à laquelle se rapportent ces observations doit renvoyer à ces derniè-
+3 L’inscription à laquelle se rapportent ces observations doit renvoyer à ces der-
 
-res.
+nières.
 Art. 103
 
 Inscriptions sans effets attachés au registre foncier
@@ -2745,8 +2755,11 @@ Inscriptions sans effets attachés au registre foncier
 
 droit peut requérir l’inscription, sans que celle-ci déploie les effets attachés au registre foncier, dans la rubrique «gages immobiliers»:
 a.
+36
 
 du transfert du droit de créancier;
+
+Registre foncier. O
 
 b.
 
@@ -2755,6 +2768,8 @@ d’un gage mobilier ou d’un nantissement;
 c.
 
 d’un usufruit.
+
+211.432.1
 
 2 Il doit rendre vraisemblable son statut auprès de l’office du registre foncier.
 3 L’office du registre foncier adresse toutes les communications à l’ayant droit dans
@@ -2787,16 +2802,10 @@ immobiliers».
 
 droit de disposer relevant du droit de la réalisation forcée sont indiquées en tant
 qu’observations relatives au droit de gage.
-
-37
-
-211.432.1
 Art. 105
 
-Dispositions complémentaires et d’exécution du CC
-
-Fondé de pouvoirs dans le cadre d’une cédule hypothécaire
-et représentant dans le cadre d’obligations foncières
+Fondé de pouvoirs dans le cadre d’une cédule hypothécaire et
+représentant dans le cadre d’obligations foncières
 
 1 Dans la rubrique «gages immobiliers», on indique en tant qu’observations:
 
@@ -2820,6 +2829,13 @@ Conventions accessoires, remboursements
 
 l’amortissement ainsi que des clauses relatives à la dénonciation dérogeant aux
 dispositions légales (art. 846, al. 2, CC) ou d’autres clauses accessoires concernant
+
+37
+
+211.432.1
+
+Dispositions complémentaires et d’exécution du CC
+
 la créance, ou que ces conventions sont modifiées, une référence à celles-ci peut être
 opérée en tant qu’observation relative aux droits de gage.
 2 Sur requête du débiteur, les acomptes sans réduction de la dette et de la somme
@@ -2857,13 +2873,6 @@ titre de gage.
 2 L’al. 1 est applicable par analogie à la transformation d’une hypothèque en cédule
 
 hypothécaire et inversement.
-
-38
-
-211.432.1
-
-Registre foncier
-
 Art. 108
 
 Transformation simplifiée d’une cédule hypothécaire sur papier
@@ -2898,16 +2907,24 @@ immeubles qu’il contient doivent en être grevés.
 tains immeubles au feuillet collectif, l’office du registre foncier transfère lesdits
 immeubles ou les autres immeubles se trouvant sur le feuillet sur un nouveau feuillet
 du grand livre.
+
+38
+
+Registre foncier. O
+
 Art. 110
+
+211.432.1
 
 Droits de gage collectifs
 
 1 Lorsque plusieurs immeubles situés dans un même arrondissement, mais ne figu-
 
-rant pas sur un feuillet collectif, doivent être constitués en gage pour la même créance (art. 798, al. 1, CC), il convient, lors de l’inscription du droit de gage aux divers
-feuillets du grand livre, d’indiquer sur chaque feuillet, en tant que somme garantie
-par gage, le montant total de la créance, et en tant qu’observations, la référence aux
-immeubles grevés du même gage (p. ex. «ad A: numéro … est engagé collectivement pour la même créance»).
+rant pas sur un feuillet collectif, doivent être constitués en gage pour la même
+créance (art. 798, al. 1, CC), il convient, lors de l’inscription du droit de gage aux
+divers feuillets du grand livre, d’indiquer sur chaque feuillet, en tant que somme
+garantie par gage, le montant total de la créance, et en tant qu’observations, la référence aux immeubles grevés du même gage (p. ex. «ad A: numéro … est engagé
+collectivement pour la même créance»).
 2 Lorsque le droit de gage collectif doit grever des immeubles situés dans plusieurs
 
 arrondissements, la réquisition et l’inscription doivent tout d’abord être effectuées
@@ -2925,15 +2942,10 @@ peuvent obliger l’office du registre foncier, auquel doit être présentée la
 réquisition conformément à l’al. 2, à provoquer d’office l’inscription des gages
 immobiliers dans les autres arrondissements.
 
-39
-
-211.432.1
 Art. 111
 
-Dispositions complémentaires et d’exécution du CC
-
-Droits de gage collectifs sur des immeubles appartenant
-à des propriétaires différents
+Droits de gage collectifs sur des immeubles appartenant à des
+propriétaires différents
 
 Lorsque, dans les cas prévus à l’art. 110, al. 1 et 2, plusieurs immeubles situés dans
 un arrondissement appartiennent à différents propriétaires, la réquisition d’inscription doit être faite simultanément pour tous les immeubles.
@@ -2956,6 +2968,12 @@ réquisition (art. 798, al. 2, CC).
 2 Lorsque les parties n’ont pas fait cette répartition, l’office du registre foncier peut
 
 rejeter la réquisition ou, lorsque la valeur estimative des immeubles a été indiquée
+39
+
+211.432.1
+
+Dispositions complémentaires et d’exécution du CC
+
 au registre foncier, opérer la répartition d’après cette valeur estimative en avisant les
 parties et procéder à l’inscription des droits de gage correspondants.
 3 Les montants résultant de cette répartition sont arrondis au franc supérieur.
@@ -2966,7 +2984,7 @@ Transfert légal des droits du créancier d’une créance partielle
 
 1 Lorsque les droits du créancier d’une créance partielle passent de par la loi à un
 
-nouveau créancier (art. 110 CO31), un droit de gage partiel de même montant et de
+nouveau créancier (art. 110 CO35), un droit de gage partiel de même montant et de
 même case hypothécaire est inscrit à la requête des créanciers qui y sont partie sous
 réduction correspondante du droit de gage actuel.
 2 Dans la mesure où le droit de gage partiel est de rang postérieur au droit de gage
@@ -2986,20 +3004,10 @@ où les parties n’ont pas indiqué de montant réparti.
 2 Lorsque l’office du registre foncier opère cette répartition, il en avise immédiate-
 
 ment les parties.
-31
-
-40
-
-RS 220
-
-211.432.1
-
-Registre foncier
-
 Art. 116
 
-Inscription de gages immobiliers et de charges foncières
-sur des parts de copropriété
+Inscription de gages immobiliers et de charges foncières sur des
+parts de copropriété
 
 Lorsque des gages immobiliers ou des charges foncières sont inscrits aux feuillets du
 grand livre ouverts à des parts de copropriété ou à des unités d’étage, mention en est
@@ -3021,12 +3029,21 @@ Hypothèques légales
 
 a.
 
+35
+
+40
+
 les données prévues à l’art. 101, al. 2, let. a, d, e, g et h;
+
+RS 220
+
+Registre foncier. O
+
+211.432.1
 
 b.
 
-le type de créance garantie, par exemple créance des artisans et entrepreneurs, rente du droit de superficie, indemnité de retour, impôt foncier,
-contribution pour les routes;
+le type de créance garantie, par exemple créance des artisans et entrepreneurs, rente du droit de superficie, indemnité de retour, impôt foncier, contribution pour les routes;
 
 c.
 
@@ -3064,12 +3081,6 @@ a.
 pour les hypothèques des artisans et entrepreneurs (art. 837, al. 1, ch. 3, CC):
 l’observation «hypothèque des artisans et entrepreneurs»;
 
-41
-
-211.432.1
-
-Dispositions complémentaires et d’exécution du CC
-
 b.
 
 pour les hypothèques légales garantissant la rente du droit de superficie
@@ -3100,8 +3111,12 @@ b.
 
 le montant, le nombre et la nature des obligations (obligations nominatives
 ou au porteur);
+41
 
+211.432.1
 c.
+
+Dispositions complémentaires et d’exécution du CC
 
 en tant qu’observation, le nom du représentant.
 
@@ -3129,8 +3144,6 @@ Annotations
 annotations.
 2 L’annotation contient en outre:
 
-42
-
 a.
 
 le contenu essentiel du droit annoté;
@@ -3147,10 +3160,6 @@ d.
 
 la référence à la pièce justificative.
 
-211.432.1
-
-Registre foncier
-
 3 Elle contient une référence au droit correspondant:
 
 a.
@@ -3166,9 +3175,10 @@ c.
 
 dans le cas du droit de profiter des cases libres (art. 814, al. 3, CC).
 
-4 Lorsque l’annotation fait référence à une servitude immatriculée comme immeu-
+4 Lorsque
 
-ble, l’annotation est aussi portée sur le feuillet du grand livre de ce droit.
+l’annotation fait référence à une servitude immatriculée comme immeuble, l’annotation est aussi portée sur le feuillet du grand livre de ce droit.
+
 5 Lorsqu’il faut annoter un droit personnel qui appartient au propriétaire actuel d’un
 
 immeuble (art. 959 CC), l’annotation doit également être portée dans la rubrique du
@@ -3182,6 +3192,8 @@ Annotation d’une inscription provisoire
 tribunal sont nécessaires pour l’annotation d’une inscription provisoire.
 2 Les inscriptions provisoires sont désignées comme telles et contiennent:
 
+42
+
 a.
 
 un mot-clé décrivant l’essentiel du contenu du droit;
@@ -3189,6 +3201,8 @@ un mot-clé décrivant l’essentiel du contenu du droit;
 b.
 
 la désignation de l’ayant droit;
+
+Registre foncier. O
 
 c.
 
@@ -3199,6 +3213,8 @@ d.
 la référence à la pièce justificative.
 
 Art. 125
+
+211.432.1
 
 Mentions
 
@@ -3215,29 +3231,22 @@ Mention de mutations de projets avec abornement différé
 1 Lorsque la division d’un immeuble intervient dans le cadre d’un projet de mutation
 
 avec abornement différé, les pièces justificatives accompagnant la réquisition doivent l’indiquer.
-2 L’office
+2 L’office du registre foncier porte aux feuillets du grand livre des immeubles con-
 
-du registre foncier porte aux feuillets du grand livre des immeubles
-concernés la mention «mutation de projet».
-
+cernés la mention «mutation de projet».
 3 Après l’abornement, l’ingénieur-géomètre compétent communique à l’office du
 
 registre foncier:
 a.
 
-que la mention peut être radiée, ou:
+que la mention peut être radiée; ou
 
 b.
 
 qu’une mutation de correction aura lieu et que la mention ne pourra être
 radiée qu’une fois celle-ci exécutée.
 
-43
-
-211.432.1
 Art. 127
-
-Dispositions complémentaires et d’exécution du CC
 
 Mention d’un droit de passage établi par la loi
 
@@ -3270,6 +3279,11 @@ l’utilisation et l’aménagement des cours d’eau;
 c.
 
 la construction et la police des routes;
+43
+
+211.432.1
+
+Dispositions complémentaires et d’exécution du CC
 
 d.
 
@@ -3310,9 +3324,6 @@ Observations
 
 rubriques pour rendre apparentes des circonstances particulières ayant une portée
 juridique, par exemple:
-
-44
-
 a.
 
 des modifications de rapports de rang;
@@ -3320,10 +3331,6 @@ des modifications de rapports de rang;
 b.
 
 des immeubles engagés collectivement;
-
-211.432.1
-
-Registre foncier
 
 c.
 
@@ -3359,7 +3366,14 @@ des droits, l’autorisation du tribunal ou d’une autre autorité compétente.
 dispositions spéciales concernant les conditions dans lesquelles peuvent
 s’opérer la modification et la radiation des écritures faites sans cause légitime ou
 ayant perdu toute valeur juridique demeurent réservées (art. 975 CC à 976b CC).
+
+44
+
+Registre foncier. O
+
 Art. 132
+
+211.432.1
 
 Procédure
 
@@ -3388,13 +3402,7 @@ modifier et par l’inscription du nouveau texte.
 3 La date de la modification ou de la radiation et la référence à la pièce justificative
 
 doivent être indiquées.
-
-45
-
-211.432.1
 Art. 134
-
-Dispositions complémentaires et d’exécution du CC
 
 Radiation de gages immobiliers
 
@@ -3416,7 +3424,13 @@ données qui font partie du contenu nécessaire du titre de gage ne peuvent êtr
 
 le titre a été annulé par le tribunal et qu’un titre de remplacement (duplicata) a été
 dressé à sa place.
+
+45
+
+211.432.1
 Art. 136
+
+Dispositions complémentaires et d’exécution du CC
 
 Radiation d’une mention sur requête
 
@@ -3462,13 +3476,6 @@ Radiation d’une mention d’office
 
 al. 2, CC à l’occasion d’une nouvelle écriture sur le feuillet du grand livre ou lors
 d’un examen général des écritures.
-
-46
-
-211.432.1
-
-Registre foncier
-
 2 Lorsque, sur requête d’un ayant droit ou d’office, l’office du registre foncier par-
 
 vient provisoirement à la conviction qu’une mention de droit public selon l’art. 962,
@@ -3495,6 +3502,10 @@ pondante ou lorsqu’elles sont rendues caduques par une observation ultérieure
 
 modifiée en conséquence.
 
+46
+
+Registre foncier. O
+
 Chapitre 6
 
 Rectifications
@@ -3503,15 +3514,18 @@ Art. 140
 
 Obligation de rectifier
 
+211.432.1
+
 1 Une rectification est une modification des données inexactes qui ont des effets
 
 juridiques.
-2 L’office du registre foncier rectifie dans la mesure du possible les données inexac-
+2 L’office
 
-tes qu’il constate.
+du registre foncier rectifie dans la mesure du possible les données
+inexactes qu’il constate.
 Art. 141
 
-Rectification de simples erreurs de plume
+Rectifications de simples erreurs de plume
 
 L’office du registre foncier peut en tout temps rectifier d’office les erreurs de plume
 qui ne touchent pas à la consistance même du droit ou à l’identification d’une personne.
@@ -3519,9 +3533,10 @@ Art. 142
 
 Rectifications d’erreurs modifiant le sens de l’écriture
 
-1 Si l’office du registre foncier ne peut rectifier immédiatement de sa propre initiati-
+1 Si l’office du registre foncier ne peut rectifier immédiatement de sa propre initia-
 
-ve les écritures et radiations inexactes, il les signale au moyen d’une mention. Celleci est radiée d’office une fois que la rectification a eu lieu.
+tive les écritures et radiations inexactes, il les signale au moyen d’une mention.
+Celle-ci est radiée d’office une fois que la rectification a eu lieu.
 2 Il demande aux personnes concernées de consentir à la rectification.
 3 Lorsqu’une
 
@@ -3530,12 +3545,7 @@ foncier demande au tribunal compétent d’ordonner la rectification.
 
 4 L’écriture rectifiée fait référence à l’inscription au journal.
 
-47
-
-211.432.1
 Art. 143
-
-Dispositions complémentaires et d’exécution du CC
 
 Rectifications dans le registre foncier tenu sur papier
 
@@ -3565,8 +3575,11 @@ grand livre.
 2 Le titre de gage est dressé conformément au modèle établi par l’OFRF. Il contient
 
 au moins les indications suivantes:
+47
 
-48
+211.432.1
+
+Dispositions complémentaires et d’exécution du CC
 
 a.
 
@@ -3614,10 +3627,6 @@ i.
 en cas d’engagement de parts de copropriété ou de propriété par étages: les
 droits de gage de rang antérieur grevant l’immeuble entier;
 
-211.432.1
-
-Registre foncier
-
 j.
 
 le cas échéant, le nom du fondé de pouvoirs au sens de l’art. 850 CC ou du
@@ -3648,6 +3657,12 @@ droits de gage (y compris les cases libres et les cases réservées), pour les c
 foncières, les droits distincts et permanents, les usufruits et les droits d’habitation de
 rang antérieur ou à égalité de rang. Dans ce cas, il y a lieu d’indiquer sur le titre que
 d’autres charges de rang antérieur figurent au grand livre.
+48
+
+Registre foncier. O
+
+211.432.1
+
 7 Lorsqu’un nouveau titre de gage remplace un titre annulé ou cancellé (art. 152), le
 
 nouveau titre doit indiquer qu’il remplace l’ancien.
@@ -3683,13 +3698,7 @@ Délivrance d’un titre en cas d’extension de gage
 
 L’art. 145 est applicable pour la délivrance d’un titre de gage lorsque, postérieurement à la constitution d’une cédule hypothécaire, d’autres immeubles situés dans le
 même arrondissement doivent être grevés du même droit de gage.
-
-49
-
-211.432.1
 Art. 147
-
-Dispositions complémentaires et d’exécution du CC
 
 Délivrance d’un titre en cas de gage collectif sur des immeubles
 situés dans différents arrondissements
@@ -3702,9 +3711,9 @@ grevés doivent être portés sur le titre.
 
 2 Le titre doit être signé par la personne compétente (art. 144, al. 2, let. k) de chaque
 arrondissement concerné.
-3 Les cantons peuvent prévoir une réglementation différente pour plusieurs immeu-
+3 Les
 
-bles situés dans le même canton.
+cantons peuvent prévoir une réglementation différente pour plusieurs immeubles situés dans le même canton.
 Art. 148
 
 Délivrance du titre
@@ -3723,6 +3732,11 @@ de registre
 
 En cas de délivrance d’un extrait portant sur une hypothèque ou une cédule hypothécaire de registre (art. 825, al. 2, CC), les règles relatives au contenu du titre de gage
 (art. 144) sont applicables par analogie.
+49
+
+211.432.1
+
+Dispositions complémentaires et d’exécution du CC
 
 Chapitre 2
 
@@ -3750,13 +3764,6 @@ Cancellation de titres de gage
 1 Pour canceller des titres de gage, il y a lieu d’y pratiquer une incision, de les perfo-
 
 rer ou de les barrer en diagonale, et d’indiquer la radiation sur le titre. Cette indication est datée et signée par la personne compétente de l’office du registre foncier.
-
-50
-
-211.432.1
-
-Registre foncier
-
 2 Lorsqu’un titre est endommagé, surchargé ou illisible, ou que la délivrance d’un
 nouveau titre est préférable à la modification du titre existant, l’office du registre
 foncier le cancelle et en délivre un nouveau en mentionnant qu’il est délivré en
@@ -3770,8 +3777,12 @@ d’autres dispositions.
 
 remis au propriétaire si celui-ci le requiert.
 
-Titre 5: Division et réunion d’immeubles
-Chapitre 1: Division d’immeubles
+Titre 5
+Chapitre 1
+
+Division et réunion d’immeubles
+Division d’immeubles
+
 Art. 153
 
 Ouverture de nouveaux feuillets du grand livre
@@ -3779,13 +3790,20 @@ Ouverture de nouveaux feuillets du grand livre
 1 En cas de réquisition de division d’un immeuble, le feuillet primitif est, en règle
 
 générale, maintenu pour l’une des parcelles.
-2 Pour autant que les autres parcelles ne soient pas réunies à des immeubles limitro-
+2 Pour autant que les autres parcelles ne soient pas réunies à des immeubles limi-
 
-phes, de nouveaux feuillets sont ouverts pour elles.
-3 La date et la pièce justificative de la division sont indiquées pour tous les immeu-
+trophes, de nouveaux feuillets sont ouverts pour elles.
+3 La date et la pièce justificative de la division sont indiquées pour tous les im-
 
-bles modifiés ou nouveaux.
+meubles modifiés ou nouveaux.
+
+50
+
+Registre foncier. O
+
 Art. 154
+
+211.432.1
 
 Epuration des servitudes
 
@@ -3815,12 +3833,6 @@ al. 2, CC).
 2 Lorsque la prestation n’a un rapport qu’avec l’économie de l’une des parcelles, la
 
 charge n’est reportée que sur cette seule parcelle.
-51
-
-211.432.1
-
-Dispositions complémentaires et d’exécution du CC
-
 3 L’office
 
 du registre foncier communique immédiatement cette répartition aux
@@ -3849,14 +3861,20 @@ autres sont clôturés.
 
 feuillets du grand livre concernés.
 
+51
+
+211.432.1
+
+Dispositions complémentaires et d’exécution du CC
+
 Titre 6
 
 Dispositions finales
 
 Art. 159
 
-Procédure d’examen préliminaire pour la tenue du registre foncier
-au moyen de l’informatique
+Procédure d’examen préliminaire pour la tenue du registre foncier au
+moyen de l’informatique
 
 1 Lorsqu’un canton entend tenir le registre foncier au moyen de l’informatique, il
 
@@ -3878,8 +3896,6 @@ différents offices ou arrondissements du registre foncier.
 
 3 Le commentaire du système porte en particulier sur:
 
-52
-
 a.
 
 la conception du système présentée par écrit et à l’aide de schémas;
@@ -3891,10 +3907,6 @@ le catalogue des données avec leurs typologies et un schéma de leurs relations
 c.
 
 l’explication des mesures techniques et organisationnelles destinées à garantir l’intégrité des données (consistances, plausibilités);
-
-211.432.1
-
-Registre foncier
 
 d.
 
@@ -3939,7 +3951,17 @@ le système satisfait aux conditions légales.
 d’exécution lorsque celles-ci doivent encore être approuvées.
 3 Pour le surplus, la procédure est régie par les art. 27k à 27n de l’ordonnance du
 
-25 novembre 1998 sur l’organisation du gouvernement et de l’administration32.
+25 novembre 1998 sur l’organisation du gouvernement et de l’administration36.
+36
+
+52
+
+RS 172.010.1
+
+Registre foncier. O
+
+211.432.1
+
 4 Lorsque le système ne satisfait pas aux conditions légales ou que les dispositions
 
 cantonales d’exécution ne peuvent être approuvées sans réserve, le DFJP renvoie la
@@ -3948,7 +3970,7 @@ Art. 161
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 22 février 1910 sur le registre foncier33 est abrogée.
+L’ordonnance du 22 février 1910 sur le registre foncier37 est abrogée.
 Art. 162
 
 Modification du droit en vigueur
@@ -3958,24 +3980,10 @@ Art. 163
 
 Cédules hypothécaires existantes
 
-Les gages immobiliers inscrits au registre foncier comme cédules hypothécaire avant
-le 1er janvier 2012 sont réputés cédules hypothécaires sur papier tant qu’ils n’ont pas
-été transformés conformément à l’art. 33b, tit. fin. CC.
-
-32
-33
-
-RS 172.010.1
-[RS 2 514; RO 1964 409, 1965 471 1268, 1987 1600, 1988 876, 1993 2904 art. 7 ch. 1,
-1995 14, 1996 3106, 2004 2669 annexe ch. II, 2005 1343, 2006 2923 annexe 2 ch. 3
-4705 ch. II 19, 2008 2745 annexe ch. I , 2009 4723 annexe ch. I]
-
-53
-
-211.432.1
+Les gages immobiliers inscrits au registre foncier comme cédules hypothécaires
+avant le 1er janvier 2012 sont réputés cédules hypothécaires sur papier tant qu’ils
+n’ont pas été transformés conformément à l’art. 33b, tit. fin. CC.
 Art. 164
-
-Dispositions complémentaires et d’exécution du CC
 
 Restrictions de droit public de la propriété existantes
 
@@ -3987,26 +3995,27 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2012.
 
-54
+37
 
-Registre foncier
+[RS 2 514; RO 1964 409, 1965 471 1268, 1987 1600, 1988 876, 1993 2904 art. 7 ch. 1,
+1995 14, 1996 3106, 2004 2669 annexe ch. II, 2005 1343, 2006 2923 annexe 2 ch. 3
+4705 ch. II 19, 2008 2745 annexe ch. I , 2009 4723 annexe ch. I]
+
+53
 
 211.432.1
+
+Dispositions complémentaires et d’exécution du CC
+
 Annexe
 (art. 162)
 
 Modification du droit en vigueur
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-…34
+…38
 
-34
+38
+
+54
 
 Les mod. peuvent être consultées au RO 2011 4659.
-
-55
-
-211.432.1
-
-56
-
-Dispositions complémentaires et d’exécution du CC
