@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 18.01"
 title: "Règlement d'exécution de la loi relative à l'office cantonal des assurances sociales"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/180092/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/180093/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31911"
 format: "pdf"
 ---
@@ -43,8 +43,8 @@ directeur de l'OCAS ou de l'un ou l'autre des directeurs des établissements com
 
 Chapitre II Caisse cantonale de compensation
 Art. 6 Principes de fonctionnement
-1 La caisse cantonale de compensation (ci-après : la caisse) est organisée de manière à garantir la bonne exécution des tâches qui lui incombent en vertu de la législation fédérale et
-des législations cantonales qu'elle applique.
+1 La caisse cantonale de compensation (ci-après : la caisse), instituée par l'article 12 de la loi, est organisée de manière à garantir la bonne exécution des tâches qui lui incombent en
+vertu de la législation fédérale et des législations cantonales qu’elle applique. (7)
 2 Elle doit notamment assurer la perception des cotisations et des contributions prévues par les dispositions légales pertinentes.
 3 Elle doit également garantir le calcul et le versement des prestations fédérales et cantonales.
 Art. 7 Organisation
@@ -74,8 +74,8 @@ Art. 10A(3) Taux de contribution aux frais d'administration – allocations fami
 Le taux de contribution aux frais d'administration pour les allocations familiales aux travailleurs agricoles, fixé par le conseil d'administration conformément à l'article 6, lettre f, de la loi,
 s'élève à 0,12% des salaires sur lesquels un employeur agricole est tenu de verser des contributions aux allocations familiales en vertu de l'article 18, alinéa 1, de la loi fédérale sur les
 allocations familiales dans l'agriculture, du 20 juin 1952.
-Art. 11 Autorité chargée de préaviser en cas de remise
-L'autorité appelée à préaviser quant aux remises de cotisations prévues à l'article 11, alinéa 2, LAVS, est le maire ou le conseil administratif de la commune de domicile du requérant.
+Art. 11(7) Autorité chargée de préaviser en cas de remise
+La caisse est l'autorité appelée à préaviser quant aux remises de cotisations prévues à l'article 11, alinéa 2, LAVS.
 
 Chapitre III Office de l'assurance-invalidité
 Art. 12 Principes de fonctionnement
@@ -152,6 +152,7 @@ Entrée en vigueur
 21.12.2011
 01.11.2012
 13.11.2013
+14.12.2016
 
 01.01.2007
 07.06.2007
@@ -160,6 +161,7 @@ Entrée en vigueur
 01.01.2012
 01.11.2012
 01.01.2014
+01.01.2017
 
 Modifications et commentaire :
 1. n.t.: 10/1-2
@@ -169,3 +171,4 @@ Modifications et commentaire :
 5. n.t. : 10/1b
 a. changement de la référence du règlement (anc. J 7 04.01)
 6. n. : 10/1c; n.t. : 10/1b
+7. n.t. : 6/1, 11
