@@ -1,20 +1,20 @@
 ---
 jurisdiction: "FR"
 number: "433.14"
-title: "Verordnung über die Zulassungsbeschränkung an der Pädagogischen Hochschule Freiburg für das Schuljahr 2016/17"
+title: "Verordnung über die Zulassungsbeschränkung an der Pädagogischen Hochschule Freiburg für das Schuljahr 2017/18"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/32243/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/32246/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6616"
 format: "pdf"
 ---
 
 433.14
 Verordnung
-vom 19. Januar 2016
+vom 28. November 2016
 
 über die Zulassungsbeschränkung an der Pädagogischen
-Hochschule Freiburg für das Schuljahr 2016/17
+Hochschule Freiburg für das Schuljahr 2017/18
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 21. Mai 2015 über die Pädagogische
@@ -22,7 +22,7 @@ Hochschule Freiburg;
 gestützt auf die Verordnung vom 19. Januar 2016 über die Aufnahme in die
 Grundausbildung der Pädagogischen Hochschule Freiburg;
 in Erwägung:
-Im Schuljahr 2015/16 beschränkte der Staatsrat die Zahl der Aufnahmen für
+Im Schuljahr 2016/17 beschränkte der Staatsrat die Zahl der Aufnahmen für
 beide Abteilungen auf 150 Studierende, nämlich 100 in der
 französischsprachigen und 50 in der deutschsprachigen Abteilung. Die
 Pädagogische Hochschule Freiburg (HEP-PH FR) kann eine Ausbildung
@@ -33,7 +33,7 @@ Unterricht in Gruppen, dem Mentorat und der Praktikumsbetreuung sowie
 nach den verfügbaren Hörsälen.
 Da sich die Aufnahmekapazität und das Betreuungsverhältnis gegenüber
 dem Vorjahr nicht geändert haben, wird die Aufnahmebeschränkung für
-das Schuljahr 2016/17 für beide sprachlichen Abteilungen beibehalten.
+das Schuljahr 2017/18 für beide sprachlichen Abteilungen beibehalten.
 Auf Antrag der Direktion für Erziehung, Kultur und Sport,
 
 beschliesst:
@@ -43,8 +43,8 @@ Geltungsbereich und Zweck
 4 Abs. 1 Bst. a, d, e und f und 5 der Verordnung vom 19. Januar 2016 über
 die Aufnahme in die Grundausbildung der Pädagogischen Hochschule
 Freiburg.
-2 Sie regelt für das Schuljahr 2016/17 die Zulassungsbeschränkung zum
-Studium, die sich auf ein selektives Aufnahmeverfahren stützt.
+2 In ihr wird für das Schuljahr 2017/18 die Zulassungsbeschränkung zum
+Studium, die sich auf ein selektives Aufnahmeverfahren stützt, geregelt.
 1
 
 433.14
@@ -69,7 +69,7 @@ ist;
 b) die Summe der Notenabweichungen von 4 nach unten für die drei
 genannten Fächer.
 2 Die Aufnahmekommission teilt den Kandidatinnen und Kandidaten den
-definitiven Entscheid über ihr Aufnahmegesuch bis zum 20. Juli 2016 mit.
+definitiven Entscheid über ihr Aufnahmegesuch bis zum 21. Juli 2017 mit.
 Art. 4
 
 Organisation
@@ -81,12 +81,11 @@ Art. 5
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 20. Januar 2015 über die Zulassungsbeschränkung an
-der Pädagogischen Hochschule Freiburg für das Schuljahr 2015/16 (SGF
-433.14, vorher 412.2.14) wird aufgehoben.
+Die Verordnung vom 19. Januar 2016 über die Aufnahmebeschränkung an
+der Pädagogischen Hochschule Freiburg für das Schuljahr 2016/17 (SGF
+433.14) wird aufgehoben.
 Art. 6
 Inkrafttreten
-Diese Verordnung wird rückwirkend auf den 1. Januar 2016 in Kraft
-gesetzt.
+Diese Verordnung tritt am 1. Januar 2017 in Kraft.
 
 2
