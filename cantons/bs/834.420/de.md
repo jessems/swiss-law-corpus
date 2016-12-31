@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "834.420"
 title: "Beschluss des Regierungsrates betreffend Liste der Pflegeheime für den Kanton Basel-Stadt"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/10539/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/10541/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2837"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Pflegeheimliste: RRB
 
 Beschluss des Regierungsrates betreffend Liste der
 Pflegeheime für den Kanton Basel-Stadt
-Vom 12. Dezember 1995 (Stand 1. Januar 2016)
+Vom 12. Dezember 1995 (Stand 1. Januar 2017)
 Der Regierungsrat des Kantons Basel-Stadt erlässt,
 1. gestützt auf Art. 35 Abs. 2 lit. k und Art. 39 Abs. 3 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994 1) sowie § 6 der Verordnung über die Krankenversicherung im Kanton Basel-Stadt (KVO) vom 7. November 1995 2), die Liste der Pflegeheime
 für den Kanton Basel-Stadt gemäss Anhang.
@@ -43,178 +43,222 @@ Umbenennung «Sanitätsdepartement des Kantons Basel-Stadt» in «Gesundheitsdep
 
 1
 
-Pflegeheimliste: RRB
-
 Anhang
 
 834.420
 
-Anhang1
-Liste der Pflegeheime für den Kanton Basel-Stadt 2016
-Heim
+Suchtplätze
 
-Adresse
+Entlastungsplätze
 
-Adullam Stiftung Basel
-Pflegeheim Basel
+Pflegeheimliste: RRB
 
-Mittlere Strasse 15
-4003 Basel
-
-Plätze
-220
-
-Adullam Stiftung Basel
-Pflegeheim Riehen
-
-Schützengasse 60
-4125 Riehen
+Anhang1)
 
 75
 
-Alterszentrum Alban-Breite
+Alterszentrum AlbanBreite
 
 Zürcherstrasse 143
 4052 Basel
 
 83
 
-Bethesda Gellert
-Alterszentrum
+75
+
+8
+
+Bethesda Gellert Alterszentrum
 
 Gellertstrasse 138
 4055 Basel
 
-133
+140
 
-Bethesda Gellert
-PWG2 Bethesda
+85
 
-Gellertstrasse 144
-4020 Basel
+18
 
-6
+1)
+2)
 
-Blindenheim Basel
-Pflegeabteilung
+17
 
-Kohlenbergasse 20
-4051 Basel
+Anhang in der Fassung des RRB vom 30. 5. 2017 (wirksam seit 1. 1. 2017, publiziert 8. 6. 2017).
+15 Pflegeplätze sind auf der Pflegeheimliste Basel-Landschaft.
+1
 
-70
+Nichtvertragsplätze
 
-Bürgerspital Basel
-Pflegewohnheim am Bruderholz
+75
 
-Bruderholzweg 21
-4053 Basel
+Plätze für Schwerstpflegebedürftige
 
-58
+Schützengasse 60
+4125 Riehen
 
-Bürgerspital Basel
-Alterszentrum Burgfelderhof
+Psychiatrie
+
+Adullam Stiftung Basel
+Pflegeheim Riehen
+
+9
+
+Plätze in Demenzabteilungen
+
+200
+
+Plätze in psychogeriatrischen
+Pflegewohngruppen
+
+220
+
+psychogeriatrische Plätze
+
+allgemeine Pflegeheimplätze
+
+Mittlere Strasse 15
+4003 Basel
+
+Adresse
+
+Adullam Stiftung Basel2)
+
+Pflegeheim
+
+Plätze Total
+
+Plätze in Pflegewohngruppen
+
+Liste der Pflegeheime für den Kanton Basel-Stadt 2017
+
+11
+
+20
+
+834.420
 
 Im Burgfelderhof 30
 4056 Basel
 
 113
 
-Bürgerspital Basel
-Pflegewohnheim Falkenstein
+96
 
-Falkensteinerstrasse 30
+Bürgerspital Basel Alterszentrum Falkenstein
+
+Falkensteinerstr. 30
 4053 Basel
 
 86
 
-Bürgerspital Basel
-Alterszentrum Weiherweg
+44
+
+Bürgerspital Basel Alterszentrum Weiherweg
 
 Rudolfstrasse 43
 4054 Basel
 
 85
 
-Bürgerspital Basel
-Alterszentrum zum Lamm
+73
+
+12
+
+Bürgerspital Basel Alterszentrum zum Lamm
 
 Rebgasse 16
 4058 Basel
 
 70
 
-CasaVita
-Hasenbrunnen
+53
+
+17
+
+CasaVita Hasenbrunnen
 
 Feierabendstrasse 1
 4051 Basel
 
 57
 
-CasaVita
-Kannenfeld
+57
 
-Burgfelderstrasse 188
-4055 Basel
+12
 
-72
+22
 
-CasaVita
-Rosental
-
-Rosentalstrasse 70
-4058 Basel
-Schliessung per 30. April
-2016
-
-44
-
-1
-
-Anhang in der Fassung des RRB vom 1. 3. 2016 (wirksam seit 1. 1. 2016, publiziert 5. 3. 2016).
 2
-PWG: Pflegewohngruppe
-1
 
-834.420
+20
+
+12
+
+5
+
+Adresse
+
+Nichtvertragsplätze
+
+Bürgerspital Basel Alterszentrum Burgfelderhof
+
+46
+
+Entlastungsplätze
+
+58
+
+Suchtplätze
+
+Bruderholzweg 21
+4053 Basel
+
+Plätze für Schwerstpflegebedürftige
+
+Bürgerspital Basel Alterszentrum am Bruderholz
+
+Psychiatrie
+
+70
+
+Plätze in Demenzabteilungen
+
+70
+
+Plätze in psychogeriatrischen
+Pflegewohngruppen
+
+Kohlenberggasse 20
+4051 Basel
+
+psychogeriatrische Plätze
+
+allgemeine Pflegeheimplätze
+
+irides AG Pflegeabteilung
+
+Pflegeheim
+
+Plätze Total
+
+Plätze in Pflegewohngruppen
 
 Spitäler / Sanitätsdienst
-
-CasaVita
-Vincentianum
 
 Nonnenweg 3
 4055 Basel
 
 46
 
-CasaVita
-Wettstein
+46
 
-Fischerweg 2
-4058 Basel
-Schliessung per 30. April
-2016
-
-43
-
-CasaVita
-Lehenmatt
-
-Birsstrasse
-4052 Basel
-geplante Eröffnung per 1.
-Mai 2016
-
-63
-
-Dandelion
-Pflegezentrum
+Dandelion Pflegezentrum
 
 Sperrstrasse 100
 4057 Basel
 
-60
+62
 
 APH Dominikushaus
 
@@ -223,50 +267,95 @@ Albert Oeri-Strasse 7
 
 77
 
-Kommunität Diakonissenhaus
-Riehen
+77
+
+Kommunität Diakonissenhaus Riehen
 
 Schützengasse 51
 4125 Riehen
 
-12
+6
 
-Feierabend- und Pflegeheim
-St. Chrischona
+6
 
-Chrischonarain 135
-4126 Bettingen
+25
 
-40
+3
 
-Generationenhaus Neubad
+35
 
-Holeestrasse 119
-4054 Basel
+2
 
-86
+Adresse
 
-APH Gundeldingen
+Nichtvertragsplätze
+
+CasaVita Vincentanum
+
+834.420
+
+Entlastungsplätze
+
+63
+
+Anhang
+
+Suchtplätze
+
+63
+
+Plätze für Schwerstpflegebedürftige
+
+Birsstrasse
+4052 Basel
+
+Psychiatrie
+
+CasaVita Lehenmatt
+
+Plätze in Demenzabteilungen
+
+72
+
+Plätze in psychogeriatrischen
+Pflegewohngruppen
+
+72
+
+psychogeriatrische Plätze
+
+Burgfelderstrasse 188
+4055 Basel
+
+Plätze in Pflegewohngruppen
+
+allgemeine Pflegeheimplätze
+
+CasaVita Kannenfeld
+
+Pflegeheim
+
+Plätze Total
+
+Pflegeheimliste: RRB
+
+834.420
 
 Bruderholzstrasse 104
 4053 Basel
 
 110
 
+87
+
 APH Gustav Benz-Haus
 
 Brantgasse 5
 4057 Basel
 
+81
+
 71
-
-APH Gustav Benz-Haus
-PWG3 Hammerstrasse
-
-Hammerstrasse 161
-4057 Basel
-
-10
 
 APH Haus zum Wendelin
 
@@ -275,6 +364,8 @@ Inzlingerstrasse 50
 
 84
 
+82
+
 APH Holbeinhof
 
 Leimenstrasse 67
@@ -282,67 +373,97 @@ Leimenstrasse 67
 
 111
 
-APH Humanitas
+105
 
-Inzlingerstrasse 230
-4125 Riehen
+Adresse
 
-83
+Nichtvertragsplätze
 
-APH Johanniter
+APH Gundeldingen
 
-Mülhauserstrasse 35
-4056 Basel
+12
 
-137
+Entlastungsplätze
 
-Ländliheim
+73
 
-St Alban-Vorstadt 85
-4052 Basel
+Suchtplätze
 
-42
+86
 
-3
+Plätze für Schwerstpflegebedürftige
+
+Holeestrasse 119
+4054 Basel
+
+Psychiatrie
+
+Generationenhaus Neubad
+
+Plätze in Demenzabteilungen
+
+40
+
+Plätze in psychogeriatrischen
+Pflegewohngruppen
+
+40
+
+psychogeriatrische Plätze
+
+Chrischonarain 135
+4126 Bettingen
+
+Plätze in Pflegewohngruppen
+
+allgemeine Pflegeheimplätze
+
+Feierabend- und Pflegeheim St. Chrischona
+
+Pflegeheim
+
+Plätze Total
+
+Spitäler / Sanitätsdienst
+
+1
+
+23
+
+10
 
 2
 
-PWG: Pflegewohngruppe
+6
 
-Pflegeheimliste: RRB
+4
 
-Anhang
+48
 
-834.420
+44
 
 APH Marienhaus
 
 Horburgstrasse 54
 4057 Basel
 
+111
+
 77
 
-APH Marienhaus
-PWG4 Markgräflerstrasse 47/49
+APH neues Marthastift
 
-c/o Marienhaus, Horburgstrasse 54, 4057 Basel
+Friedrich Miescher Str. 1
+4056 Basel
 
-34
-
-APH Marthastift
-
-Peterskirchplatz 1
-4051 Basel
-ab Bezug des Neubaus
-Friedrich Miescher Str.
-
-41
-100
+101
 
 Murtengasse Pflegehotel
 
 Murtengasse 2
 4051 Basel
+
+23
 
 23
 
@@ -353,32 +474,85 @@ Erlenmattstrasse 7
 
 56
 
-Senevita Gellertblick
+56
 
-St. Jakobs-Strasse 197
+Nichtvertragsplätze
+
+St. Alban-Vorstadt 85
 4052 Basel
 
-65
+834.420
 
-APH St. Christophorus
+Entlastungsplätze
 
-Dorfstrasse 38
-4057 Basel
+Ländliheim
 
-57
+Anhang
 
-APH St. Christophorus
-PGA5
+Suchtplätze
 
-Dorfstrasse 26
-4057 Basel
+109
 
-14
+Plätze für Schwerstpflegebedürftige
 
-APH St. Elisabethenheim
+134
 
-Allmendstrasse 40
-4058 Basel
+Psychiatrie
+
+Mülhauserstrasse 35
+4056 Basel
+
+Plätze in Demenzabteilungen
+
+APH Johanniter
+
+Plätze in psychogeriatrischen
+Pflegewohngruppen
+
+107
+
+psychogeriatrische Plätze
+
+111
+
+Plätze in Pflegewohngruppen
+
+allgemeine Pflegeheimplätze
+
+Inzlingerstrasse 230
+4125 Riehen
+
+Adresse
+
+APH Humanitas
+
+Pflegeheim
+
+Plätze Total
+
+Pflegeheimliste: RRB
+
+4
+
+7
+
+18
+
+4
+
+34
+
+22
+
+5
+
+11
+
+68
+
+834.420
+
+70
 
 70
 
@@ -389,94 +563,141 @@ St. Johanns-Ring 122
 
 75
 
-Sternenhof
-Haus für Betagte
+75
+
+Sternenhof Haus für
+Betagte
 
 Sternengasse 27
 4051 Basel
 
+73
+
 58
 
-Sternenhof
-PWG6 Hirschgässlein
-
-c/o Sternenhof
-4051 Basel
-
-15
-
-Sternenhof
-PWG7 Laufenstrasse
+Sternenhof Laufenstrasse
 
 Laufenstrasse 46
 4053 Basel
 
 24
 
-Sternenhof
-PWG8 Vogesenstrasse
+Nichtvertragsplätze
+
+Allmendstrasse 40
+4058 Basel
+
+Entlastungsplätze
+
+APH St. Elisabethenheim
+
+Suchtplätze
+
+53
+
+Plätze für Schwerstpflegebedürftige
+
+72
+
+Psychiatrie
+
+Dorfstrasse 38
+4057 Basel
+
+Plätze in Demenzabteilungen
+
+APH St. Christophorus
+
+Plätze in psychogeriatrischen
+Pflegewohngruppen
+
+64
+
+psychogeriatrische Plätze
+
+65
+
+Plätze in Pflegewohngruppen
+
+allgemeine Pflegeheimplätze
+
+St. Jakobs-Strasse 197
+4052 Basel
+
+Adresse
+
+Senevita Gellertblick
+
+Pflegeheim
+
+Plätze Total
+
+Spitäler / Sanitätsdienst
+
+1
+
+10
+
+8
+
+1
+
+15
+
+24
+
+6
+
+Sternenhof Vogesenstrasse
 
 Vogesenstrasse 111
 4056 Basel
 
 30
 
-Sternenhof
-PWG9 Riehen-Dorf
+13
+
+Sternenhof Riehen-Dorf
 
 Bahnhofstrasse 23
 4125 Riehen
 
 28
 
+21
+
+7
+
 Südpark
 
-Meret Oppenheim-Str. 62
-4053 Basel
+Meret Oppenheim-Str.62
+4052 Basel
 
 28
 
-4
+28
 
-PWG: Pflegewohngruppe
-PGA: Psychogeriatrische Abteilung
-PWG: Pflegewohngruppe
-7
-PWG: Pflegewohngruppe
-8
-PWG: Pflegewohngruppe
-9
-PWG: Pflegewohngruppe
-5
-6
-
-3
-
-834.420
-
-Spitäler / Sanitätsdienst
-
-Tertianum St. Jakob-Park
+Tertianum St. JakobPark
 
 St. Jakobs-Strasse 395
 4052 Basel
 
 16
 
-Alterszentrum Wesley-Haus
+16
 
-Hammerstrasse 88
+Bethesda Wesley-Haus
+
+Hammerstr. 88
 4057 Basel
 
-68
+78
 
-Alterszentrum Wesley-Haus
-PWG10
-
-Drahtzugstrasse 51
-4057 Basel
+36
 
 10
+
+30
 
 Alterszentrum Wiesendamm
 
@@ -485,20 +706,98 @@ Wiesendamm 20
 
 72
 
+55
+
+17
+
+7
+
+834.420
+
+Entlastungsplätze
+
+17
+
+2
+
+Nichtvertragsplätze
+
+Anhang
+
+Suchtplätze
+
+Plätze für Schwerstpflegebedürftige
+
+Psychiatrie
+
+Plätze in Demenzabteilungen
+
+Plätze in psychogeriatrischen
+Pflegewohngruppen
+
+psychogeriatrische Plätze
+
+Plätze in Pflegewohngruppen
+
+allgemeine Pflegeheimplätze
+
+Plätze Total
+
+Adresse
+
+Pflegeheim
+
+Pflegeheimliste: RRB
+
 Betagtenzentrum zum
 Wasserturm
+
+8
+
+Psychiatrie
+Plätze für Schwerstpflegebedürftige
+Suchtplätze
+Entlastungsplätze
+Nichtvertragsplätze
+
+2471
+
+Plätze in Demenzabteilungen
+
+3160
+
+Plätze in psychogeriatrischen
+Pflegewohngruppen
+
+50
+
+psychogeriatrische Plätze
+
+50
+
+Plätze in Pflegewohngruppen
+
+allgemeine Pflegeheimplätze
 
 Giornicostrasse 144
 4059 Basel
 
-54
+Plätze Total
 
-Jahr 2016: Total
+Total
+Adresse
 
-10
+Pflegeheim
 
-4
+834.420
+Spitäler / Sanitätsdienst
 
-PWG: Pflegewohngruppe
-
-3’133
+197
+243
+28
+137
+12
+5
+24
+8
+35
