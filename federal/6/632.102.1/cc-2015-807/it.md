@@ -4,8 +4,8 @@ sr: "632.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/807"
 title: "Ordinanza del 18 novembre 2015 sulla riduzione temporanea delle aliquote di dazio per tessili"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/807/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-807-20160101-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/807/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-807-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ di dazio per tessili
 
 632.102.1
 
-del 18 novembre 2015 (Stato 1° gennaio 2016)
+del 18 novembre 2015 (Stato 1° gennaio 2017)
 
 Il Consiglio federale svizzero,
 visto l’articolo 4 capoverso 3 lettera b della legge del 9 ottobre 19861 sulla
@@ -50,28 +50,11 @@ RS 632.10
 
 Tariffe doganali
 
-Allegato 1
+Allegato 12
 (art. 1)
 
 Aliquote di dazio per tessili che divergono dalla tariffa generale
-Voce di
-tariffa
-
-ex
-
-ex
-ex
-ex
-ex
-ex
-ex
-ex
-ex
-ex
-ex
-ex
-
-2
+Voce di tariffa
 
 5205.3290
 5208.1100
@@ -82,7 +65,7 @@ ex
 5210.1900
 5402.3300
 5407.1000
-5407.2000
+ex 5407.2000
 5407.4100
 5407.4200
 5407.4400
@@ -101,102 +84,91 @@ ex
 5407.7200
 5407.8200
 5407.9200
-5508.1000
+ex 5508.1000
 5513.2300
-5603.1100
-5603.1200
-5606.0090
-5806.1000
-5806.3200
-5806.4000
+ex 5603.1100
+ex 5603.1200
+ex 5606.0090
+ex 5806.1000
+ex 5806.3200
+ex 5806.4000
 5810.9220
 5810.9900
-5903.1000
-5903.2000
-5903.9000
-5907.0000
-5911.1000
-5911.4000
+ex 5903.1000
+ex 5903.2000
+2
 
-Aliquota di
-dazio per
-100 kg peso
-lordo
+2
 
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
+Aliquota di dazio
+per 100 kg
+peso lordo
 
 Restrizioni
 
-Non condizionati per la vendita al minuto; non pronti per l’uso
+0.–
+0.–
+0.–
+0.–
+0.–
+0.–
+0.–
+0.–
+0.–
+0.– Non condizionati per la vendita al minuto; non pronti per l’uso
+0.–
+0.–
+0.–
+0.–
+0.–
+0.–
+0.–
+0.–
+0.–
+0.–
+0.–
+0.–
+0.–
+0.–
+0.–
+0.–
+0.–
+0.–
+0.– Non condizionati per la vendita al minuto
+0.–
+0.– Non condizionati per la vendita al minuto; non pronti per l’uso
+0.– Non condizionati per la vendita al minuto; non pronti per l’uso
+0.– Non condizionati per la vendita al minuto
+0.– Non condizionati per la vendita al minuto
+0.– Non condizionati per la vendita al minuto; non pronti per l’uso
+0.– Non condizionati per la vendita al minuto; non pronti per l’uso
+0.–
+0.–
+0.– Non condizionati per la vendita al minuto
+0.– Non condizionati per la vendita al minuto
 
-Non condizionati per la vendita al minuto
-Non condizionati per la vendita al minuto; non pronti per l’uso
-Non condizionati per la vendita al minuto; non pronti per l’uso
-Non condizionati per la vendita al minuto
-Non condizionati per la vendita al minuto
-Non condizionati per la vendita al minuto; non pronti per l’uso
-Non condizionati per la vendita al minuto; non pronti per l’uso
-Non condizionati per la vendita al minuto
-Non condizionati per la vendita al minuto
-Non condizionati per la vendita al minuto
-Non condizionati per la vendita al minuto
+Aggiornato dal n. 4 dell’all. 3 all’O del 10 giu. 2016 concernente la modifica della tariffa
+doganale, in vigore dal 1° gen. 2017 (RU 2016 2445) e dal n. 1 dell’all. 2 all’O del 29 giu.
+2016 che modifica la tariffa doganale relativamente ai dazi doganali per alcuni prodotti
+delle tecnologie dell’informazione, in vigore dal 1° gen. 2017 (RU 2016 2647).
 
 Riduzione temporanea delle aliquote di dazio per tessili. O
 
-Voce di
-tariffa
+Voce di tariffa
 
-ex 5911.9000
+ex 5903.9000
+ex 5907.0000
+5911.1000
+5911.4000
+ex 5911.9090
 6001.1000
 6001.9100
 6001.9200
 6004.1000
-ex 6005.3100
-6005.3300
-6005.3400
+ex 6005.3500
+ex 6005.3600
+6005.3800
+6005.3900
 6005.9090
 6006.3100
 6006.3200
@@ -206,35 +178,35 @@ ex 6005.3100
 6006.4400
 6006.9000
 
-Aliquota di
-dazio per
-100 kg peso
-lordo
-
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
+Aliquota di dazio
+per 100 kg
+peso lordo
 
 632.102.1
 
 Restrizioni
 
-Non condizionati per la vendita al minuto; non pronti per l’uso
-
-Non condizionati per la vendita al minuto; non pronti per l’uso
+0.– Non condizionati per la vendita al minuto
+0.– Non condizionati per la vendita al minuto
+0.–
+0.–
+0.– Non condizionati per la vendita al minuto; non pronti per l’uso
+0.–
+0.–
+0.–
+0.–
+0.– Di filati di diversi colori o stampate
+0.– Non condizionati per la vendita al minuto; non pronti per l’uso
+0.–
+0.–
+0.–
+0.–
+0.–
+0.–
+0.–
+0.–
+0.–
+0.–
 
 3
 
@@ -246,9 +218,9 @@ Allegato 2
 (art. 2)
 
 Modifica di altri atti normativi
-...2
+...3
 
-2
+3
 
 4
 
