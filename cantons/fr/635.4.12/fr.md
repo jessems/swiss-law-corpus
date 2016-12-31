@@ -1,19 +1,19 @@
 ---
 jurisdiction: "FR"
 number: "635.4.12"
-title: "Verordnung zur Erhöhung des Tarifs 2016 für bestimmte Personenwagen (Energieetikette)"
+title: "Verordnung zur Erhöhung des Tarifs 2017 für bestimmte Personenwagen (Energieetikette)"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/31691/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/31694/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6517"
 format: "pdf"
 ---
 
 635.4.12
 Ordonnance
-du 3 novembre 2015
+du 8 novembre 2016
 
-fixant, pour l’année 2016, la majoration tarifaire applicable
+fixant, pour l’année 2017, la majoration tarifaire applicable
 à certaines voitures de tourisme (système de l’étiquette
 Energie)
 
@@ -25,15 +25,15 @@ Le Conseil d’Etat adapte chaque année le tarif applicable à l’imposition d
 voitures de tourisme des catégories D, E, F, G et sans étiquette, afin de
 compenser l’exonération des voitures de la catégorie A pendant trois ans.
 Sur la base des éléments fournis par l’Office de la circulation et de la
-navigation (OCN), il convient de prévoir, pour 2016, le taux de 3,1 % pour
+navigation (OCN), il convient de prévoir, pour 2017, le taux de 2,8 % pour
 la majoration tarifaire applicable à ces véhicules.
 Sur la proposition de la Direction de la sécurité et de la justice,
 
 Arrête :
 Art. 1
-La majoration tarifaire applicable en 2016 aux voitures de tourisme des
-catégories d’efficience D, E, F, G et sans étiquette est fixée à 3,1 %.
+La majoration tarifaire applicable en 2017 aux voitures de tourisme des
+catégories d’efficience D, E, F, G et sans étiquette est fixée à 2,8 %.
 Art. 2
-Cette ordonnance entre en vigueur le 1er janvier 2016.
+Cette ordonnance entre en vigueur le 1er janvier 2017.
 
 1
