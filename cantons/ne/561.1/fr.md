@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "561.1"
 title: "Loi sur la police"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/57664/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/57670/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10914"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Loi
 sur la police (LPol)
 
 Etat au
-er
-1 janvier 2015
+1er janvier 2017
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 5, alinéa 1, lettre b, et 92, alinéa 1, de la Constitution de la
@@ -69,16 +68,12 @@ b) fonctionner comme organe de concertation et de coordination entre les
 communes, les régions et l'Etat;
 c) exprimer des besoins issus des politiques régionales dans les domaines de
 la sécurité publique.
-4
-
 Pour le surplus, le Conseil d’Etat arrête les dispositions d’exécution
 nécessaires.
+4
 
-o
-
-FO 2014 N 47
-1)
-RSN 101
+FO 2014 No 47
+1) RSN 101
 
 1
 
@@ -179,11 +174,11 @@ b) au Département de la justice, de la sécurité et de la culture (ci-après l
 département);
 c) aux autorités judiciaires;
 d) aux bureaux électoraux.
-2
-
 Le Conseil d'Etat peut habiliter d’autres départements à requérir la police
 neuchâteloise lorsque tous les autres moyens à leur disposition ont été
 épuisés ou lorsque l'usage de la force est nécessaire.
+2
+
 3
 
 A défaut de dispositions spécifiques, les autres départements de
@@ -324,11 +319,9 @@ La gendarmerie est organisée hiérarchiquement par grades.
 Elle est subdivisée en quatre unités opérationnelles:
 
 a) police secours;
-3)
+3) RSN 568.10
 
 4
-
-RSN 568.10
 
 561.1
 b) police de proximité;
@@ -426,10 +419,10 @@ commune porte à la connaissance du chef de département en charge de la
 sécurité l'identité du candidat retenu. Le chef du département peut interdire
 son engagement si le candidat est connu des services de police pour des
 actes incompatibles avec la fonction envisagée.
-4
-
 Le Conseil communal procède à l’assermentation des agents de sécurité
 publique, en principe avant leur entrée en fonction.
+4
+
 5
 
 Au surplus, les communes peuvent faire appel à des entreprises de sécurité
@@ -500,12 +493,12 @@ extraordinaires
 
 Art. 35 1Les manifestations ordinaires ne font l'objet d'aucune facturation par
 la police neuchâteloise.
-2
-
 Si l’intervention de la police neuchâteloise est rendue nécessaire en raison
 d’une manifestation extraordinaire autorisée par la commune, les prestations
 de la police neuchâteloise et leur rémunération font l’objet d’une convention
 particulière.
+2
+
 3
 
 A défaut, l'intervention de la police neuchâteloise sera facturée à la commune
@@ -537,14 +530,14 @@ Entraide
 
 Art. 39 1Le Conseil d'Etat peut solliciter de la Confédération ou des cantons
 l’intervention de forces de police dans le canton de Neuchâtel.
-2
-
 Il peut autoriser l’engagement de la police neuchâteloise hors du canton.
 
-3
+2
 
 En cas d’urgence, le département est compétent. Il fait part au Conseil d’Etat
 des décisions prises.
+3
+
 4
 
 Le Grand Conseil est informé des activités déployées au niveau fédéral ou
@@ -589,9 +582,9 @@ résultat recherché.
 
 Une mesure doit être levée lorsque le but est atteint ou lorsqu'il se révèle
 impossible à atteindre.
-4
-
 Pour le surplus, le droit fédéral et le droit cantonal s’appliquent.
+
+4
 
 Mode
 d'intervention
@@ -609,10 +602,10 @@ publique se légitiment lors de leurs interventions.
 Ils disposent d'une carte de légitimation qui atteste de leur appartenance et de
 leur fonction au sein du corps de la police neuchâteloise. Ils la présentent
 d'office s'ils sont en tenue civile ou sur demande s'ils sont en uniforme.
-3
-
 En outre, à la demande d'une personne interpellée, l'agent ou l’assistant a le
 devoir de décliner son identité.
+3
+
 4
 
 Lors d'interventions particulières, notamment en cas de menaces, ils
@@ -809,9 +802,9 @@ personnels qui lui sont nécessaires pour la durée de l'interdiction.
 561.1
 b) Modalités
 
-Art. 58 1L'officier communique par écrit à la personne expulsée ou interdite la
-durée de la mesure, ainsi que les locaux et lieux concernés par l'interdiction, et
-la menace de la peine prévue par l'article 292 du code pénal suisse en cas
+Art. 585) 1L'officier communique par écrit à la personne expulsée ou interdite
+la durée de la mesure, ainsi que les locaux et lieux concernés par l'interdiction,
+et la menace de la peine prévue par l'article 292 du code pénal suisse en cas
 d'insoumission à une décision de l'autorité.
 2
 
@@ -822,6 +815,11 @@ vérifier que la décision soit conforme à la loi.
 La personne concernée communique à l'officier de police judiciaire tout
 moyen permettant de la contacter, notamment l'adresse où elle se trouvera
 pendant la durée de la mesure.
+L’adresse mentionnée à l'alinéa 3 constitue un domicile de notification pour
+les actes de procédure. Lorsque la personne ne peut être jointe à l'adresse
+indiquée, les actes sont toutefois considérés comme valablement notifiés.
+3bis
+
 4
 
 Il communique une copie de la décision d'expulsion ou d'interdiction à la
@@ -873,6 +871,13 @@ temporaire
 Art. 62 1L'officier de police judiciaire peut éloigner temporairement une
 personne d'un lieu ou d'un périmètre déterminé ou lui en interdire l'accès
 lorsqu'elle représente un trouble pour l'ordre et la tranquillité publics.
+5)
+
+Teneur selon L du 26 avril 2016 (FO 2016 N° 19) avec effet au 1er janvier 2017
+
+11
+
+561.1
 2
 
 La durée de l'éloignement peut s'étendre jusqu'à 96 heures maximum.
@@ -884,9 +889,7 @@ Dans la mesure du possible, la notification de la décision se fait au minimum
 4
 
 Les articles 58 à 61 s'appliquent par analogie.
-11
 
-561.1
 Accès aux lieux
 privés
 
@@ -906,7 +909,7 @@ discrète ou
 contrôle ciblé
 
 Art. 65 La police neuchâteloise peut, selon les conditions prévues aux
-articles 33 et 34 de l’ordonnance N-SIS5), signaler dans le système
+articles 33 et 34 de l’ordonnance N-SIS6), signaler dans le système
 d'informations de Schengen (SIS) des personnes et des objets aux fins de
 surveillance discrète ou de contrôle ciblé.
 
@@ -956,11 +959,7 @@ surveillance
 Art. 69 Dans le cadre d'une observation préventive, les agents de la police
 neuchâteloise peuvent utiliser dans les lieux librement accessibles au public
 des dispositifs techniques aux fins:
-a) d'écouter ou d'enregistrer des conversations;
-b) d'effectuer des enregistrements vidéo;
-c) de localiser une personne ou une chose.
-
-5)
+6)
 
 12
 
@@ -968,6 +967,9 @@ Ordonnance sur la partie nationale du Système d’information Schengen (N-SIS) 
 bureau SIRENE (Ordonnance N-SIS) du 8 mars 2013 ; RS 362.0
 
 561.1
+a) d'écouter ou d'enregistrer des conversations;
+b) d'effectuer des enregistrements vidéo;
+c) de localiser une personne ou une chose.
 Recherches
 préliminaires
 secrètes
@@ -1027,26 +1029,21 @@ de protéger les agents infiltrés, en dehors de la procédure pénale.
 Dans ce contexte, le commandant de la police neuchâteloise peut doter les
 agents infiltrés d'une identité d'emprunt.
 
+13
+
+561.1
 CHAPITRE 8
 Statut du personnel
 Section 1: Généralités
 Statut
 
 Art. 73 1Les membres de la police neuchâteloise sont soumis à la loi sur le
-statut de la fonction publique, du 28 juin 19956), sous réserve des conditions
+statut de la fonction publique, du 28 juin 19957), sous réserve des conditions
 particulières fixées par le Conseil d'Etat.
 2
 
 Les agents de police judiciaire et les opérateurs de la centrale d'engagement
 et de transmissions sont soumis à un plan de prévoyance particulier.
-
-6
-
-RSN 152.510
-
-13
-
-561.1
 Qualités
 judiciaires
 
@@ -1075,10 +1072,9 @@ d) jouissent d'une bonne réputation.
 
 Les agents de police doivent être au bénéfice du brevet fédéral de policier ou
 d'un titre répondant aux besoins spécifiques d'une fonction.
-3
-
 Les assistants de sécurité publique doivent être au bénéfice d’une formation
 reconnue par l’Institut suisse de police (ISP).
+3
 
 Section 2: Droits et obligations
 Secret de fonction
@@ -1102,6 +1098,12 @@ Le secret de fonction des membres de la police neuchâteloise ne peut être
 invoqué à l'égard du chef du département en charge de la sécurité,
 subsidiairement du Conseil d'Etat, pour les éléments d'information nécessaires
 à l'exercice de ses tâches.
+
+7 RSN 152.510
+
+14
+
+561.1
 Assermentation
 
 Art. 77 1Les membres de la police neuchâteloise prêtent serment de remplir
@@ -1121,23 +1123,19 @@ d'engagement portent également un uniforme, distinct de celui des gendarmes.
 Port et usage de
 l'arme
 
-14
-
 Art. 79 1Les agents de la police neuchâteloise sont armés pour accomplir leur
 service. Le commandant de la police neuchâteloise peut prévoir des
 exceptions pour certaines fonctions.
-
-561.1
 2
 
 Les assistants de sécurité publique ne portent en principe pas d'armes à feu.
 Ils peuvent en revanche porter une matraque et un spray de défense, s'ils
 suivent la formation adéquate.
-3
-
 Le commandant de la police neuchâteloise fixe les modalités de l’usage des
 armes à feu dans un règlement sanctionné par le Conseil d’Etat publié dans la
 Feuille officielle et inséré au Recueil de la législation neuchâteloise.
+3
+
 Domicile
 
 Art. 80 A condition que la marche du service ne soit pas perturbée, les
@@ -1184,17 +1182,20 @@ conseil désigné par ses soins.
 
 Ce dernier établit un bilan de santé à l'intention du médecin cantonal qui
 évalue leur aptitude à servir au sein du corps et en informe le commandant.
+15
+
+561.1
 Formation
 continue
 
 Art. 85 1Le département veille à ce que les officiers, les agents de police,
 ainsi que les opérateurs et assistants de sécurité publique disposent d’une
 formation adéquate et d’une instruction régulière.
-2
-
 Ils suivent des cours de formation continue notamment en matière d’utilisation
 de moyens de contrainte et dans tout autre domaine de compétences propres
 à l'accomplissement de leurs missions.
+2
+
 Promotion et
 avancement
 
@@ -1203,12 +1204,9 @@ fonction ou à un grade supérieur, ainsi que lors du passage dans la ou les
 classes supérieures prévues pour sa fonction, l'autorité de nomination tient
 compte dans sa décision de la formation professionnelle, de l'expérience
 acquise, de la qualité et de l'efficacité du travail, des compétences
-
-15
-
-561.1
 d'encadrement, de la conduite, des années de service et de l'âge de
 l'intéressé.
+
 Mobilité interne
 
 Art. 87 1En cas d'inaptitude physique ou psychique attestée médicalement
@@ -1259,6 +1257,10 @@ a) relatives à un crime, à un délit ou à une contravention relevant du droit
 pénal fédéral, cantonal ou communal;
 b) utiles à la prévention, à la répression des infractions, à la recherche de leur
 auteur ainsi qu'à la protection de l'Etat.
+
+16
+
+561.1
 2
 
 Le Conseil d'Etat édicte un catalogue des données pouvant constituer des
@@ -1275,12 +1277,9 @@ sont en relation étroite avec la commission d'un crime ou d'un délit.
 Systèmes
 d'information
 
-16
-
 Art. 92 1La police neuchâteloise exploite des systèmes d'information relatifs à
 ses missions légales, soit notamment:
 
-561.1
 1. celles relevant de ses tâches de sécurité publique:
 a) la résolution des problèmes de sécurité locaux (police de proximité au
 sens strict);
@@ -1314,6 +1313,9 @@ ses missions mais à des fins de gestion administrative.
 
 Le commandant de la police neuchâteloise fixe par voie de directive l'étendue
 de l'accès des membres de la police aux différents systèmes d'information.
+17
+
+561.1
 4
 
 Les fichiers constitués aux fins d'enquête de police judiciaire peuvent, pour
@@ -1336,9 +1338,6 @@ soit nécessaire à l'accomplissement des tâches de police.
 
 Elle ne peut communiquer des informations à un autre département de
 l'administration cantonale ou à des tiers justifiant d'un intérêt légitime, avec
-17
-
-561.1
 l'autorisation du commandant de la police neuchâteloise, que si une base
 légale le prévoit ou si l'accomplissement par le destinataire d'une tâche légale
 clairement définie l'exige.
@@ -1371,8 +1370,7 @@ s'adresser à l'autorité de surveillance selon la procédure prévue par les r�
 cantonales sur la protection des données.
 Échange de
 Art. 96 1La police neuchâteloise peut échanger avec des autorités ou des
-données à des fins
-tiers privés justifiant d'un intérêt légitime toutes les données, y compris les
+données à des fins tiers privés justifiant d'un intérêt légitime toutes les données, y compris les
 de prévention et
 données fiscales, nécessaires à prévenir la commission d'infractions graves ou
 de détection des
@@ -1389,6 +1387,10 @@ contraire au but prévu.
 
 Les données échangées sont détruites sitôt que les risques de commission
 d'infraction ont disparus.
+
+18
+
+561.1
 Droit d'accès aux
 données de police
 
@@ -1408,10 +1410,6 @@ b) sauvegarder la prévention, la détection, à la recherche et à la poursuite
 d'infractions ou pour exécuter des sanctions pénales,
 c) assurer la protection de la sécurité publique,
 d) assurer la sûreté de l'Etat,
-
-18
-
-561.1
 e) assurer la protection des droits et libertés d'autrui.
 2
 
@@ -1448,7 +1446,7 @@ Les enregistrements sont conservés pendant un an, puis détruit à la fin de
 cette période.
 Vidéosurveillance
 
-Art. 101 1La police neuchâteloise peut, à des fins sécuritaire, équiper de
+Art. 101 1La police neuchâteloise peut, à des fins sécuritaires, équiper de
 systèmes de vidéosurveillance:
 a) l'intérieur et les abords de ses bâtiments;
 b) les infrastructures routières du canton;
@@ -1463,6 +1461,10 @@ situationnelle sur différents lieux.
 Les données recueillies par ces différents types de vidéosurveillance peuvent
 être ou non enregistrées et visionnées en direct sur un écran ou
 ultérieurement.
+
+19
+
+561.1
 4
 
 Le Conseil d'Etat définit les modalités d'utilisation et d'enregistrement des
@@ -1484,10 +1486,6 @@ assurer l'intégrité, la disponibilité et la confidentialité des données.
 Il prend position sur les demandes de consultation qui sont de la compétence
 du maître de fichier selon la législation en matière de protection des données
 et de transparence.
-
-19
-
-561.1
 Prises d'images
 
 Art. 103 1En cas de risques de troubles à l'ordre public, la police
@@ -1544,14 +1542,17 @@ la poursuite pénale, le commandant en refuse l'effacement.
 Destruction des
 données de police
 
+20
+
 Art. 106
 
 1
 
 A l'échéance du délai de conservation, les données de police sont:
 
+561.1
 a) versées aux archives de l'Etat selon les prescriptions de la loi sur
-l'archivage (LArch), du 22 février 20117) ou;
+l'archivage (LArch), du 22 février 20118) ou;
 b) détruites.
 2
 
@@ -1566,14 +1567,6 @@ La prolongation est admise notamment:
 
 a) lorsque la conservation des données échues demeure nécessaire pour la
 prévention ou la poursuite d'infractions graves;
-
-7)
-
-20
-
-RSN 442.20
-
-561.1
 b) lorsque la conservation se justifie en raison de motifs particuliers
 notamment d'ordre scientifiques, didactiques ou statistiques.
 4
@@ -1588,7 +1581,7 @@ Responsabilité
 Art. 107 L'Etat répond du dommage causé par les organes de la police
 neuchâteloise dans l'exercice de leurs fonctions, selon les dispositions de la loi
 sur la responsabilité des collectivités publiques et de leurs agents, du 26 juin
-19898).
+19899).
 
 Assistance de tiers Art. 108
 
@@ -1608,10 +1601,9 @@ des frais
 Art. 110 1Les organisateurs de manifestations nécessitant un important
 service d'ordre ou de protection peuvent être tenus de verser un émolument
 dont le montant correspond à tout ou partie des frais engagés.
-2
-
 Les manifestations politiques autorisées sont exemptes d’émoluments.
 
+2
 3
 
 Le Conseil d'Etat arrête les modalités d'exécution, sur préavis du Conseil de
@@ -1627,6 +1619,16 @@ justifié l'intervention de la police, celle-ci lui en facture les frais.
 Lorsque l'intervention résulte de circonstances qui la rendent nécessaire, ou
 d'une demande particulière, la police peut en facturer les frais au bénéficiaire
 de l'intervention.
+
+8)
+
+RSN 442.20
+
+9 RSN 150.10
+
+21
+
+561.1
 3
 
 Les frais d'intervention de la police sont fixés par l'arrêté fixant les
@@ -1646,14 +1648,6 @@ La formation peut être dispensée en commun avec la police neuchâteloise.
 Elle peut être soumise à des frais sur la base de l'arrêté fixant les tarifs des
 émoluments de la police neuchâteloise du 18 décembre 2013, notamment
 lorsqu'elle est faite en dehors de la formation de la police neuchâteloise.
-
-8
-
-RSN 150.10
-
-21
-
-561.1
 Dispositifs
 d'alarme
 
@@ -1666,10 +1660,11 @@ Procédure et voies de recours
 Procédure et voies Art. 114 1Les décisions prises par la police neuchâteloise en vertu de la
 de recours
 présente loi peuvent faire l’objet d’un recours auprès du département.
-2
 
 Les décisions du département peuvent faire l’objet d’un recours au Tribunal
 cantonal.
+2
+
 3
 
 Au surplus, la loi sur la procédure et la juridiction administratives (LPJA), du
@@ -1709,42 +1704,43 @@ en charge par une contribution par habitant, dès le 1er janvier 2015 jusqu'à
 l'entrée en vigueur de la modification de la loi sur la péréquation financière
 intercommunale relative au volet des charges, mais au plus tard jusqu'au 31
 décembre 2016, selon les règles suivantes:
+
+22
+
+561.1
 a) pour les communes de Neuchâtel, La Chaux-de-Fonds et Le Locle: soit
 68 francs par habitant;
 b) pour toutes les autres communes: soit 23 francs par habitant.
-
 Abrogation et
 modification du
 droit en vigueur
 
-Art. 119 La loi sur la police neuchâteloise, du 20 février 20079), est abrogée.
+Art. 119 La loi sur la police neuchâteloise, du 20 février 200710), est abrogée.
 
 Référendum
 
 Art. 120 La présente loi est soumise au référendum facultatif.
 
-2
-
-La modification du droit en vigueur figure en annexe.
-
-9)
-
-22
-
-FO 2007 N° 15
-
-561.1
 Promulgation et
 entrée en vigueur
 
 Art. 121 1Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à
 l'exécution de la présente loi.
+
+2
+
+La modification du droit en vigueur figure en annexe.
+
 2
 
 Il fixe la date de son entrée en vigueur.
 
 Loi promulguée par le Conseil d'Etat le 17 décembre 2014.
 L'entrée en vigueur est fixée avec effet au 1er janvier 2015.
+
+10)
+
+FO 2007 N° 15
 
 23
 
@@ -1755,71 +1751,59 @@ Abrogation et modification du droit en vigueur
 
 I
 Sont abrogés:
-1. La loi sur la police neuchâteloise (LPol), du 20 février 200710).
+1. La loi sur la police neuchâteloise (LPol), du 20 février 200711).
 2. Le décret instituant des pensions en faveur des agents de la police
 cantonale et du service des ponts et chaussées nommés avant le 1er janvier
-1926, du 21 décembre 195411).
+1926, du 21 décembre 195412).
 
 II
 Le droit en vigueur est modifié comme suit:
-1. Loi sur les sépultures (inhumations gratuites), du 10 juillet 189412)
-Art. 1013)
+1. Loi sur les sépultures (inhumations gratuites), du 10 juillet 189413)
+Art. 1014)
 2. Décret fixant les coefficients de l'impôt cantonal direct et de l'impôt
 communal direct dus par les personnes physiques, du 2 décembre
-201314)
-Article premier, al. 2 et 3 (nouveau)15)
-Art. 2, al. 2, 3 (nouveau), 4 et 516)
+201315)
+Article premier, al. 2 et 3 (nouveau)16)
+Art. 2, al. 2, 3 (nouveau), 4 et 517)
 3. Décret fixant les coefficients de l'impôt cantonal et communal sur le
-bénéfice et le capital des personnes morales, du 2 décembre 201317)
-Article premier, al. 2 et 3 (nouveau)18)
-Art 2, al. 2 et 3 (nouveau)19)
+bénéfice et le capital des personnes morales, du 2 décembre 201318)
+Article premier, al. 2 et 3 (nouveau)19)
+Art 2, al. 2 et 3 (nouveau)20)
 
-10)
+11)
 
 FO 2007 N° 15
 RLN II 562
+13) RSN 565.1
+14) Texte inséré dans ladite L
+15) RSN 631.00
+16) Texte inséré dans ladite L
+17) Texte inséré dans ladite L
+18) RSN 631.00.1
+19) Texte inséré dans ladite L
+20) Texte inséré dans ladite L
 12)
-RSN 565.1
-13)
-Texte inséré dans ladite L
-14)
-RSN 631.00
-15)
-Texte inséré dans ladite L
-16)
-Texte inséré dans ladite L
-17)
-RSN 631.00.1
-18)
-Texte inséré dans ladite L
-19)
-Texte inséré dans ladite L
-11)
 
 24
 
 561.1
 4. Loi d'introduction de la loi fédérale sur la surveillance de la
 correspondance par poste et télécommunication (LI-LSCPT), du 3
-septembre 200820)
-Art. 2, note marginale, alinéa unique21)
-5. Loi sur la faune sauvage (LFS), du 7 février 199522)
-Art. 58, let. d23)
-6. Loi sur la faune aquatique (LFAq), du 26 août 199624)
-Art. 41, let. c25)
+septembre 200821)
+Art. 2, note marginale, alinéa unique22)
+5. Loi sur la faune sauvage (LFS), du 7 février 199523)
+Art. 58, let. d24)
+6. Loi sur la faune aquatique (LFAq), du 26 août 199625)
+Art. 41, let. c26)
 
-20)
+21)
 
 RSN 780
 Texte inséré dans ladite L
+23) RSN 922.10
+24) Texte inséré dans ladite L
+25) RSN 923.10
+26) Texte inséré dans ladite L
 22)
-RSN 922.10
-23)
-Texte inséré dans ladite L
-24)
-RSN 923.10
-25)
-Texte inséré dans ladite L
-21)
 
 25
