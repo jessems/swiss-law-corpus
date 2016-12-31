@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "492.100"
 title: "Sprachengesetz des Kantons Graubünden"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/51493/it"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/242199/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9763"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 492.100
 
 Legge sulle lingue del Cantone dei Grigioni (LCLing)
-del 19 ottobre 2006 (stato 1 gennaio 2016)
+del 19 ottobre 2006 (stato 1 gennaio 2017)
 
 Il Gran Consiglio del Cantone dei Grigioni,
 visto l'art. 3 della Costituzione cantonale1);
@@ -39,7 +39,7 @@ f)
 creare nel Cantone i presupposti per un istituto per il plurilinguismo.
 2
 Nell'adempimento dei loro compiti il Cantone, le regioni, i comuni, le corporazioni
-comunali ed altri enti di diritto pubblico prestano attenzione alla composizione linguistica tradizionale delle regioni e hanno riguardo per la comunità linguistica autoctona. *
+comunali e altri enti di diritto pubblico prestano attenzione alla composizione linguistica tradizionale delle regioni e hanno riguardo per la comunità linguistica autoctona. *
 
 1)
 2)
@@ -64,9 +64,9 @@ b)
 le misure volte alla salvaguardia e alla promozione della lingua romancia e
 italiana, nonché gli scambi fra le comunità linguistiche cantonali;
 c) * l'assegnazione dei comuni e delle regioni alle regioni linguistiche, nonché la
-cooperazione tra il Cantone ed i comuni, le regioni, le corporazioni comunali,
-i distretti ed altri enti di diritto pubblico nella determinazione delle loro lingue
-ufficiali e scolastiche.
+cooperazione tra il Cantone e i comuni, le regioni e le corporazioni comunali e
+altri enti di diritto pubblico nella determinazione delle loro lingue ufficiali e
+scolastiche.
 
 2. Lingue ufficiali cantonali
 Art. 3
@@ -80,10 +80,10 @@ Le autorità cantonali rispondono nella lingua ufficiale nella quale sono state 
 le rispettive lingue ufficiali. Nella procedura di ricorso la lingua della procedura si
 conforma alla lingua ufficiale usata nella decisione impugnata. *
 4
-Nei rapporti scritti, le autorità cantonali ed i Tribunali cantonali usano le lingue ufficiali nelle loro forme standard.
+Nei rapporti scritti, le autorità cantonali, il Tribunale cantonale, il Tribunale amministrativo e il giudice dei provvedimenti coercitivi usano le lingue ufficiali nelle loro
+forme standard. *
 5
-La forma standard del romancio usata dalle autorità cantonali e dai Tribunali cantonali è il rumantsch grischun. Le persone di lingua romancia possono rivolgersi al
-Cantone negli idiomi o in rumantsch grischun.
+La forma standard del romancio usata dalle autorità cantonali, dal Tribunale cantonale, dal Tribunale amministrativo e dal giudice dei provvedimenti coercitivi è il rumantsch grischun. Le persone di lingua romancia possono rivolgersi al Cantone negli idiomi o in rumantsch grischun. *
 Art. 4
 Gran Consiglio
 1
@@ -93,19 +93,20 @@ esprime nella lingua ufficiale di sua scelta.
 Ogni membro del Gran Consiglio può richiedere traduzioni delle proposte inoltrate
 nella lingua ufficiale che conosce.
 3
-I testi ufficiali da pubblicare nella Collezione sistematica del diritto cantonale gri gionese devono essere tradotti in tutte le lingue ufficiali per la trattazione in Gran
+I testi ufficiali da pubblicare nella Collezione sistematica del diritto cantonale grigionese devono essere tradotti in tutte le lingue ufficiali per la trattazione in Gran
 Consiglio e nelle sue commissioni.
 Art. 5
 Governo
 1
 I membri del Governo lavorano nella lingua ufficiale di loro scelta.
-2
-Il Governo regola in un'ordinanza speciale la traduzione nelle lingue ufficiali cantonali di testi ufficiali, avvisi, comunicati stampa, siti Internet, documenti, corrispondenza e di insegne di edifici e strade cantonali.
+
 2
 
 492.100
-3
+2
 
+Il Governo regola in un'ordinanza speciale la traduzione nelle lingue ufficiali cantonali di testi ufficiali, avvisi, comunicati stampa, siti Internet, documenti, corrispondenza e di insegne di edifici e strade cantonali.
+3
 Il Cantone promuove le conoscenze del suo personale nelle lingue ufficiali cantonali.
 Art. 6
 Assunzioni
@@ -132,43 +133,45 @@ del dibattimento rispettivamente della sentenza. *
 Una deroga alle disposizioni della presente legge è ammessa con il consenso delle
 parti.
 Art. 8
-2. Tribunali cantonali
+
+2. Tribunale cantonale, Tribunale amministrativo e giudice dei provvedimenti coercitivi *
 1
-Nelle loro memorie e istanze destinate ai Tribunali cantonali le parti possono usare
-una lingua ufficiale cantonale di loro scelta.
+Nelle loro memorie e istanze destinate al Tribunale cantonale, al Tribunale ammi nistrativo e al giudice dei provvedimenti coercitivi le parti possono usare una lingua
+ufficiale cantonale di loro scelta. *
 2
 La lingua della procedura si conforma di regola alla lingua ufficiale usata nella decisione impugnata rispettivamente alla lingua ufficiale parlata dalla parte convenuta.
 Art. 9
 
-3. Tribunali distrettuali
-a) Distretti monolingui
+3. Tribunali regionali
+a) Regioni monolingui *
+
 1
-I distretti composti da circoli monolingue con medesima lingua ufficiale sono considerati distretti monolingue. La lingua ufficiale di un distretto monolingue corrisponde a quella dei circoli.
-2
-Nelle memorie e istanze deve essere usata la lingua ufficiale del distretto.
+
+…*
+Nelle memorie e istanze deve essere usata la lingua ufficiale della regione. *
 3
-Il dibattimento principale si tiene nella lingua ufficiale del distretto.
-Art. 10
-b) Distretti plurilingui
-1
-I distretti composti da circoli monolingui con lingue ufficiali diverse rispettivamente circoli plurilingui sono considerati distretti plurilingui. Le lingue ufficiali di un distretto plurilingue sono tutte le lingue ufficiali dei circoli.
+Il dibattimento principale si tiene nella lingua ufficiale della regione. *
+2
 
 3
 
 492.100
+Art. 10
+b) Regioni plurilingui *
+1
+…*
 2
-
-Nelle loro memorie e istanze le parti possono usare una lingua ufficiale del distretto.
+Nelle loro memorie e istanze le parti possono usare una lingua ufficiale della regione. *
 3
-Il dibattimento principale si tiene di regola nella lingua ufficiale parlata dalla parte
-convenuta rispettivamente dall'imputato.
+Il dibattimento principale si tiene di regola in una lingua ufficiale della regione parlata dalla parte convenuta rispettivamente dall'imputato. *
 Art. 10a *
 4. Autorità di conciliazione
 1
-Se un'autorità di conciliazione è competente per l'intero Cantone, si applicano le di sposizioni relative ai Tribunali cantonali.
+Se un'autorità di conciliazione è competente per l'intero Cantone, si applicano le disposizioni relative al Tribunale cantonale, al Tribunale amministrativo e al giudice
+dei provvedimenti coercitivi. *
 2
 Alle procedure dinanzi alle altre autorità di conciliazione si applicano per analogia
-le disposizioni relative ai tribunali distrettuali.
+le disposizioni relative ai tribunali regionali. *
 
 3. Promozione della lingua romancia e italiana / Scambi fra le
 comunità linguistiche
@@ -178,7 +181,7 @@ Cantone
 1. Istituzioni
 1
 Il Cantone versa sussidi annuali alla Lia Rumantscha, alla Pro Grigioni Italiano e
-all'Agentura da Novitads Rumantscha per la salvaguardia e la promozione della lingua e cultura romancia rispettivamente italiana.
+alla Fundaziun Medias Rumantschas per la salvaguardia e la promozione della lingua e cultura romancia rispettivamente italiana.
 2
 La concessione dei sussidi cantonali viene fatta dipendere dal rispetto di accordi di
 prestazione stipulati tra il Cantone e le istituzioni aventi diritto a sussidi, validi per
@@ -201,14 +204,14 @@ a)
 misure e progetti volti alla salvaguardia e alla promozione della lingua romancia e italiana, nonché del trilinguismo cantonale;
 b)
 misure e progetti volti alla comprensione fra le comunità linguistiche cantonali;
-c)
-giornali e riviste di lingua romancia e italiana, quale indennizzo per prestazioni a salvaguardia della lingua, nella misura in cui queste prestazioni non possano essere fornite a copertura delle spese;
 
 4
 
 492.100
-d)
+c)
 
+giornali e riviste di lingua romancia e italiana, quale indennizzo per prestazioni a salvaguardia della lingua, nella misura in cui queste prestazioni non possano essere fornite a copertura delle spese;
+d)
 l'elaborazione, la traduzione e la pubblicazione di lavori scientifici sulle lingue
 cantonali, sui loro idiomi e dialetti, sul plurilinguismo, nonché sulla politica
 linguistica e della comprensione;
@@ -243,7 +246,7 @@ comunità linguistiche.
 2
 A questo scopo esso può versare sussidi a organizzazioni preposte agli scambi.
 
-4. Lingue ufficiali e scolastiche dei comuni e dei circoli
+4. Lingue ufficiali e scolastiche dei comuni e delle regioni *
 Art. 16
 
 Comuni
@@ -255,16 +258,16 @@ della presente legge.
 2
 I comuni con una quota di almeno il 40 per cento di persone appartenenti ad una
 comunità linguistica autoctona sono considerati comuni monolingui. In questi comuni la lingua autoctona è la lingua ufficiale del comune.
-3
-I comuni con una quota di almeno il 20 per cento di persone appartenenti ad una
-comunità linguistica autoctona sono considerati comuni plurilingui. In questi comuni
-la lingua autoctona è una delle lingue ufficiali del comune.
 
 5
 
 492.100
-4
+3
 
+I comuni con una quota di almeno il 20 per cento di persone appartenenti ad una
+comunità linguistica autoctona sono considerati comuni plurilingui. In questi comuni
+la lingua autoctona è una delle lingue ufficiali del comune.
+4
 Per la determinazione della quota percentuale di una comunità linguistica fanno
 stato i risultati dell'ultimo censimento federale. Sono considerate appartenenti alla
 comunità linguistica romancia o italiana tutte le persone che nella risposta ad almeno
@@ -289,7 +292,7 @@ a) Disposizioni generali
 I comuni disciplinano nella loro legislazione la lingua scolastica di insegnamento
 nella scuola popolare secondo i principi della presente legge.
 2
-L'assegnazione dei comuni ai comuni monolingui e plurilingui avviene analoga mente alle disposizioni sulle lingue ufficiali.
+L'assegnazione dei comuni ai comuni monolingui e plurilingui avviene analogamente alle disposizioni sulle lingue ufficiali.
 3
 Nell'interesse della salvaguardia di una lingua cantonale minacciata il Governo
 può, su richiesta del comune, autorizzare eccezioni nella scelta della lingua scolastica.
@@ -305,15 +308,15 @@ Art. 20
 c) Comuni plurilingui e comuni di lingua tedesca
 1
 Nei comuni plurilingui l'insegnamento della prima lingua avviene nella lingua autoctona.
-2
-Nei comuni plurilingui e nei comuni di lingua tedesca, nell'interesse della salvaguardia della lingua autoctona, il Governo può, su richiesta del comune, autorizzare
-la conduzione di una scuola popolare bilingue.
 
 6
 
 492.100
-3
+2
 
+Nei comuni plurilingui e nei comuni di lingua tedesca, nell'interesse della salvaguardia della lingua autoctona, il Governo può, su richiesta del comune, autorizzare
+la conduzione di una scuola popolare bilingue.
+3
 Nei comuni con una quota di almeno il 10 per cento di persone appartenenti ad una
 comunità linguistica autoctona, nella scuola dell'obbligo devono essere offerti il romancio o l'italiano.
 Art. 21
@@ -347,7 +350,7 @@ Un cambiamento della lingua è considerato accettato se in caso di passaggio da 
 comune monolingue ad un comune plurilingue la maggioranza e in caso di passaggio da un comune plurilingue ad un comune di lingua tedesca due terzi dei votanti,
 dedotti i suffragi in bianco e nulli, approvano il cambiamento.
 3
-Le decisioni su cambiamenti della lingua necessitano dell'approvazione del Gover no.
+Le decisioni su cambiamenti della lingua necessitano dell'approvazione del Governo.
 
 7
 
@@ -371,7 +374,7 @@ ufficiali in cooperazione con il Governo. *
 5. Disposizioni finali
 Art. 26
 
-Modifiche del diritto previgente1)
+Modifiche del diritto previgente4)
 
 Art. 27
 Disposizione transitoria
@@ -387,14 +390,14 @@ della presente legge.
 Art. 29
 Referendum ed entrata in vigore
 1
-La presente legge è soggetta a referendum facoltativo 2).
+La presente legge è soggetta a referendum facoltativo5).
 2
-Il Governo stabilisce l'entrata in vigore 3) della presente legge.
+Il Governo stabilisce l'entrata in vigore6) della presente legge.
 
-1)
-2)
+4)
+5)
 
-3)
+6)
 
 8
 
@@ -423,6 +426,23 @@ Decisione
 13.01.2015
 13.01.2015
 13.01.2015
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
 
 Entrata in vigore
 01.01.2008
@@ -441,6 +461,23 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Elemento
 atto normativo
@@ -459,6 +496,23 @@ Art. 25
 Art. 25 cpv. 1
 Art. 25 cpv. 2
 Art. 25 cpv. 4
+Art. 1 cpv. 2
+Art. 2 cpv. 1, c)
+Art. 3 cpv. 4
+Art. 3 cpv. 5
+Art. 8
+Art. 8 cpv. 1
+Art. 9
+Art. 9 cpv. 1
+Art. 9 cpv. 2
+Art. 9 cpv. 3
+Art. 10
+Art. 10 cpv. 1
+Art. 10 cpv. 2
+Art. 10 cpv. 3
+Art. 10a cpv. 1
+Art. 10a cpv. 2
+Titolo 4.
 
 Cambiamento
 prima versione
@@ -474,6 +528,23 @@ modifica
 modifica
 modifica
 modifica titolo
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica titolo
+modifica
+modifica titolo
+abrogazione
+modifica
+modifica
+modifica titolo
+abrogazione
+modifica
+modifica
 modifica
 modifica
 modifica
@@ -494,6 +565,23 @@ Rimando AGS
 2015-005
 2015-005
 2015-005
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
 
 9
 
@@ -503,13 +591,30 @@ Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
 Art. 1 cpv. 2
+Art. 1 cpv. 2
+Art. 2 cpv. 1, c)
 Art. 2 cpv. 1, c)
 Art. 3 cpv. 3
+Art. 3 cpv. 4
+Art. 3 cpv. 5
 Art. 7
 Art. 7 cpv. 2
 Art. 7 cpv. 3
 Art. 7 cpv. 4
+Art. 8
+Art. 8 cpv. 1
+Art. 9
+Art. 9 cpv. 1
+Art. 9 cpv. 2
+Art. 9 cpv. 3
+Art. 10
+Art. 10 cpv. 1
+Art. 10 cpv. 2
+Art. 10 cpv. 3
 Art. 10a
+Art. 10a cpv. 1
+Art. 10a cpv. 2
+Titolo 4.
 Art. 21 cpv. 1
 Art. 23 cpv. 2
 Art. 25
@@ -523,13 +628,30 @@ Art. 25 cpv. 4
 Decisione
 19.10.2006
 13.01.2015
+02.02.2016
 13.01.2015
+02.02.2016
 13.01.2015
+02.02.2016
+02.02.2016
 16.06.2010
 16.06.2010
 16.06.2010
 16.06.2010
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
 23.12.2010
+02.02.2016
+02.02.2016
+02.02.2016
 13.01.2015
 13.01.2015
 13.01.2015
@@ -541,13 +663,30 @@ Decisione
 Entrata in vigore
 01.01.2008
 01.01.2016
+01.01.2017
 01.01.2016
+01.01.2017
 01.01.2016
+01.01.2017
+01.01.2017
 01.01.2011
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2011
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2016
 01.01.2016
 01.01.2016
@@ -561,11 +700,28 @@ prima versione
 modifica
 modifica
 modifica
+modifica
+modifica
+modifica
+modifica
 modifica titolo
 modifica
 modifica
 modifica
+modifica titolo
+modifica
+modifica titolo
+abrogazione
+modifica
+modifica
+modifica titolo
+abrogazione
+modifica
+modifica
 introduzione
+modifica
+modifica
+modifica
 modifica
 modifica
 modifica titolo
@@ -576,13 +732,30 @@ modifica
 
 Rimando AGS
 2015-005
+2016-001
 2015-005
+2016-001
 2015-005
+2016-001
+2016-001
 2010, 2553
 2010, 2553
 2010, 2553
 2010, 2553
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
 2010, 2553
+2016-001
+2016-001
+2016-001
 2015-005
 2015-005
 2015-005
