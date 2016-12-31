@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "853.2"
 title: "Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2012-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/853.2/versions/595/show_as_json"
+version: "2017-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/853.2/versions/1122/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12697"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung
 
-vom 25.10.2007 (Stand 01.01.2012)
+vom 25.10.2007 (Stand 01.01.2017)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -77,6 +77,8 @@ beschliesst:
 
 <sup>1</sup> Der Kanton trägt die aus der Durchführung des ELG entstehenden Verwaltungskosten nach Abzug der Beiträge des Bundes nach Art. 24 ELG.
 
+<sup>2</sup> Der Regierungsrat legt auf Antrag der Ausgleichskasse die Höhe der Verwaltungskosten fest. \*
+
 # 3. Schlussbestimmungen
 
 ###### Art. 9 Subsidiäres Recht
@@ -104,7 +106,8 @@ Ursprüngliche Fundstelle: OGS 2007, 66 und 76
 
 geändert durch
 
-- Nachtrag vom 3. November 2011, genehmigt vom Eidgenössischen Departement des Innern EDI am 12. Dezember 2011, in Kraft seit 1. Januar 2012 (OGS 2011, 60 und 74)
+- Nachtrag vom 3. November 2011, genehmigt vom Eidgenössischen Departement des Innern EDI am 12. Dezember 2011, in Kraft seit 1. Januar 2012 (OGS 2011, 60 und 74),
+- das Gesetz über das Konsolidierungs- und Aufgabenüberprüfungspaket vom 19. Mai 2016 (OGS 2016, 35), Botschaft und Vorlage des Regierungsrats vom 15. Dezember 2015, Kantonsratssitzungen vom 14. April und 19. Mai 2016 (22.15.07), genehmigt vom Eidgenössischen Departement des Innern EDI am 7. September 2016, in Kraft seit 1. Januar 2017 (OGS 2016, 35 und 44)
 
 OGS 2007, 66
 
@@ -114,12 +117,14 @@ OGS 2007, 66
 |---|---|---|---|---|
 | 25.10.2007 | 01.01.2008 | Erlass | Erstfassung | OGS 2007, 66 |
 | 03.11.2011 | 01.01.2012 | Art. 9 Abs. 1 | geändert | OGS 2011, 60 |
+| 19.05.2016 | 01.01.2017 | Art. 8 Abs. 2 | eingefügt | OGS 2016, 35 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 25.10.2007 | 01.01.2008 | Erstfassung | OGS 2007, 66 |
+| Art. 8 Abs. 2 | 19.05.2016 | 01.01.2017 | eingefügt | OGS 2016, 35 |
 | Art. 9 Abs. 1 | 03.11.2011 | 01.01.2012 | geändert | OGS 2011, 60 |
 
 [^1]: SR 831.30
