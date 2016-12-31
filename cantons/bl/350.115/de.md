@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "350.115"
 title: "Reglement über die Versicherungsprämien und die Brandschutzabgaben"
 lang: "de"
-version: "2016-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/350.115/versions/1711/show_as_json"
+version: "2017-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/350.115/versions/1750/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2702"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über die Versicherungsprämien und die Brandschutzabgaben
 
-Vom 18.02.2015 (Stand 01.01.2016)
+Vom 18.02.2015 (Stand 01.01.2017)
 
 Die Verwaltungskommission der Basellandschaftlichen Gebäudeversicherung,
 
@@ -26,6 +26,8 @@ beschliesst:
 <sup>1</sup> Der Index der Versicherungswerte für das Jahr 2015 beträgt 137 Punkte.
 
 <sup>2</sup> Der Index der Versicherungswerte für das Jahr 2016 beträgt 137 Punkte. \*
+
+<sup>3</sup> Der Index der Versicherungswerte für das Jahr 2017 beträgt 137 Punkte. \*
 
 # 1 Gebäude-Feuer- und Gebäude-Elementarschadenversicherung, Tarifsätze (Versicherungsprämie, Brandschutzabgabe) je CHF 1'000 Versicherungswert
 
@@ -105,6 +107,10 @@ beschliesst:
 
 Zusatzdeckung Wasser plus: Ab 1. Januar 2005 beträgt der Zuschlag dafür 15% der Jahresprämie der Basisdeckung.
 
+###### § 8 Mahngebühren
+
+<sup>1</sup> Für ausstehende Versicherungsprämien und Brandschutzabgaben kann pro Mahnung eine Bearbeitungsgebühr von CHF 30 in Rechnung gestellt werden.
+
 GS 2015.020
 
 # Änderungstabelle - Nach Beschlussdatum
@@ -113,6 +119,7 @@ GS 2015.020
 |---|---|---|---|---|
 | 18.02.2015 | 01.01.2015 | Erlass | Erstfassung | GS 2015.020 |
 | 16.09.2015 | 01.01.2016 | § 1 Abs. 2 | eingefügt | GS 2016.087 |
+| 14.09.2016 | 01.01.2017 | § 1 Abs. 3 | eingefügt | GS 2016.088 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -120,5 +127,6 @@ GS 2015.020
 |---|---|---|---|---|
 | Erlass | 18.02.2015 | 01.01.2015 | Erstfassung | GS 2015.020 |
 | § 1 Abs. 2 | 16.09.2015 | 01.01.2016 | eingefügt | GS 2016.087 |
+| § 1 Abs. 3 | 14.09.2016 | 01.01.2017 | eingefügt | GS 2016.088 |
 
 [^1]: GS 27.690, SGS 350
