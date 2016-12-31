@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "403.151"
 title: "Verordnung über das Schulgeld"
 lang: "de"
-version: "2016-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/403.151/versions/2140/show_as_json"
+version: "2017-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/403.151/versions/2287/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/723"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Schulgeld
 
-Vom 16.12.1985 (Stand 01.01.2016)
+Vom 16.12.1985 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -58,7 +58,7 @@ beschliesst:
 - a) Primarschule, Einschulungsklasse und Kleinklasse Primarschule
 - b) Oberstufe der Volksschule
 
-<sup>3<sup>bis</sup></sup> Die Zahl der in Absatz 3 aufgeführten Kosteneinheiten ist angemessen zu kürzen, wenn einzelne Schulräume nicht vorhanden oder nicht bedürfnisgerecht sind. \*
+<sup>3<sup>bis</sup></sup> … \*
 
 <sup>4</sup> Die massgebenden Anlagekosten dürfen nicht höher sein als die effektiven Nettoinvestitionsausgaben, erhöht um die Teuerung gemäss Baukostenindex (Wiedererstellungswert).
 
@@ -130,6 +130,7 @@ Bd. 11 S. 651
 | 18.03.2015 | 01.01.2016 | § 4 Abs. 3<sup>bis</sup> | geändert | 2015/5-01 |
 | 18.03.2015 | 01.01.2016 | § 5 Abs. 1 | geändert | 2015/5-01 |
 | 18.03.2015 | 01.01.2016 | § 5 Abs. 2 | geändert | 2015/5-01 |
+| 14.09.2016 | 01.01.2017 | § 4 Abs. 3<sup>bis</sup> | aufgehoben | 2016/6-07 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -149,6 +150,7 @@ Bd. 11 S. 651
 | § 4 Abs. 3 | 08.04.1998 | 30.06.1998 | geändert | 1998 S.155 |
 | § 4 Abs. 3<sup>bis</sup> | 08.04.1998 | 30.06.1998 | eingefügt | 1998 S. 155 |
 | § 4 Abs. 3<sup>bis</sup> | 18.03.2015 | 01.01.2016 | geändert | 2015/5-01 |
+| § 4 Abs. 3<sup>bis</sup> | 14.09.2016 | 01.01.2017 | aufgehoben | 2016/6-07 |
 | § 4 Abs. 5 | 26.02.1990 | 01.01.1990 | eingefügt | Bd. 13 S. 233 |
 | § 4 Abs. 5 | 19.09.2012 | 01.01.2014 | geändert | 2013/7-03 |
 | § 5 Abs. 1 | 08.04.1998 | 30.06.1998 | geändert | 1998 S. 155 |
