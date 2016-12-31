@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "25a"
 title: "Verordnung zum Registergesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/62221/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/62222/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11757"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 25a
 Verordnung
 zum Registergesetz
 (Registerverordnung)
-vom 27. November 2009 (Stand 1. Januar 2016)
+vom 27. November 2009 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 9, 10 Absatz 5, 11 Absatz 4, 20 Absatz 3 und 22 des Registergesetzes
@@ -169,6 +169,7 @@ Erlass
 § 4 Abs. 6
 Anhang 1
 Anhang 1
+Anhang 1
 Anhang 2
 Anhang 3
 
@@ -177,6 +178,7 @@ Beschlussdatum
 01.02.2011
 11.11.2014
 17.11.2015
+22.11.2016
 11.11.2014
 11.11.2014
 
@@ -185,6 +187,7 @@ Inkrafttreten
 01.03.2011
 01.01.2015
 01.01.2016
+01.01.2017
 01.01.2015
 01.01.2015
 
@@ -195,12 +198,14 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 Fundstelle G
 G 2009 431
 G 2011 56
 G 2014 374
 G 2015 329
+G 2016-53
 G 2014 374
 G 2014 374
 
@@ -216,6 +221,7 @@ Beschlussdatum
 11.11.2014
 11.11.2014
 17.11.2015
+22.11.2016
 
 Inkrafttreten
 01.01.2010
@@ -224,6 +230,7 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2016
+01.01.2017
 
 Element
 Erlass
@@ -232,10 +239,12 @@ Anhang 1
 Anhang 2
 Anhang 3
 Anhang 1
+Anhang 1
 
 Änderung
 Erstfassung
 geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -248,12 +257,14 @@ G 2014 374
 G 2014 374
 G 2014 374
 G 2015 329
+G 2016-53
 
 Nr. 25a-A1
 
 1
 Anhang 1
-(Stand 01.01.2016)
+
+(Stand 01.01.2017)
 
 Zugriffsberechtigungen kantonale Einwohnerplattform
 (§ 9 Registergesetz;§ 4 Registerverordnung)
@@ -749,16 +760,19 @@ Nr. 25a-A1
 
 A1-2 Ereignisgruppen
 Ereignisgruppen
+
+Ereignisse
+
 A
 
 Namen
+
+Namensänderung
 
 B
 
 Natürliche Bevölkerungsbewegung
 
-Ereignisse
-Namensänderung
 Geburt
 Tod
 Verschollenerklärung
@@ -822,969 +836,1267 @@ Nr. 25a-A1
 
 3
 
-A1-3 Zugriffsberechtigung Stellen
-Merkmalsgruppe
+ABCF.!"#$%&&'()$)*+,%#"-#.O,)22)-.)
+:2)--)"&
 
-Ereignisgruppen
+W"(2#+5,* )) X&"%.$/$2+.B("%)
+) P("$<%$,*
+)
+<('SS")
+<('SS"%)
+4JA8) P!XH)) PNXH )
+9Z:)
 
-Raum
+P"',0,.O,0,%',%/.P";)$-..
 
-(1)
+9[:)
 
-(2)
+9\:)
 
-(3)
+9]:)
 
-(4)
+9^:)
 
-(5)
+)
 
-(6)
+C+'#) J$,.B($") PYSB(.)
 
-(7)
+4DB)
 
-(8)
+9_:)
 
-(9)
+9`:)
 
-M1
+9a:)
 
-X
+9b:)
 
-X
+3)
 
-X
+WZ)
 
-A bis G
+)
 
-KT
+3)
 
-X
+3)
 
-X
+3)
 
-X
+) 4)D$,)!)
 
-Einwohnerkontrolle
+)
 
-M1
+KE)
 
-X
+3)
 
-X
+3)
 
-X
+N)6)%-?)-.
 
-A bis G
+)
 
-GD
+)
 
-X
+)
 
-X
+)
 
-X
+)
 
-Kindes- und Erwachsenenschutzbehörden
+) )
 
-M2
+)
 
-–
+)
 
-X
+)
 
-X
+)
 
-A bis F
+)
 
-KT
+P$%MB7%"(2B%.(B55")
 
-X
+WZ)
 
-X
+)
 
-X
+3)
 
-Sozialberatungszentren
+3)
 
-M2
+3)
 
-–
+) 4)D$,)!)
 
-X
+)
 
-X
+!H)
 
-A bis F
+3)
 
-KT
+3)
 
-X
+3)
 
-X
+K$%&",*)'%&)P(M+67,"%"%,67'.=D"7L(&"%)
 
-X
+W[)
 
-Betreibungsämter
+)
 
-M2
+I)
 
-–
+3)
 
-–
+3)
 
-–
+) 4)D$,)R)
 
-B, E
+)
 
-KT
+KE)
 
-X
+3)
 
-–
+3)
 
-–
+3)
 
-Kirchgemeinden der Landeskirchen
+1B=$+5D"(+.'%<,="%.("%)
 
-M1
+W[)
 
-–
+)
 
-–
+-".("$D'%<,@#."()
 
-–
+W[)
 
-B, C, E,
-F, G
+)
 
-GD
+3)
+I)
 
-X
+3)
+3)
 
-X
+3)
+3)
 
-X
+) 4)D$,)R)
+) -Q)P)
 
-Stellen
-Lustat Statistik Luzern
-Zentrale Statistikstelle und registerführende Stelle
+)
+)
 
-Identifikatoren
-AHVN EGID EWID
+KE)
+KE)
 
-Historie Export
+3)
+3)
 
-Abo
+3)
+I)
 
-Gemeinden
+3)
+I)
 
-Departemente/Dienststellen (DS)/Abteilungen/öffentlich-rechtliche Anstalten
-Bau-, Umwelt- und Wirtschaftsdepartement
-DS Landwirtschaft und Wald
+3)
 
-M4
+) 4Q)-Q)cQ)
+HQ)PQ)!)
 
-–
+)
 
-X
+!H)
 
-–
+3)
 
-B, E
+3)
 
-KT
+3)
 
-X
+F"%.(+5")1.+.$,.$2,."55")'%&)("<$,."(/07("%&")1."55").
 
-X
+K$(67<"#"$%&"%)&"();+%&",2$(67"%)
 
-X
+WZ)
 
-DS Raum und Wirtschaft: Baubewilligungen
+)
 
-M7
+3)
 
-–
+3)
 
-X
+L)50$,)6)-,)QL%)-',',)22)-.7LO@QA(,)%2"-#)-QR&&)-,2%*+C$)*+,2%*+).A-',02,)-)
+)
 
-X
+)
 
-B
+)
 
-KT
+)
 
-X
+) )
 
-–
+)
 
-–
+)
 
-Bildungs- und Kulturdepartement
-DS Volksschulbildung
+)
 
-M2
+)
 
-X
+)
 
-–
+H1);+%&M$(.,67+/.)'%&)N+5&)
 
-–
+W])
 
-–
+)
 
-KT
+I)
 
-X
+3)
 
-X
+I)
 
-X
+) -Q)P)
 
-DS Gymnasialbildung
+)
 
-M2
+KE)
 
-X
+3)
 
-–
+3)
 
-–
+3)
 
-A, B, D,
-E, F
+H1)C+'#)'%&)N$(.,67+/.O)-+'D"M$55$<'%<"%)
 
-KT
+W`)
 
-X
+J%2?"-#'C."-?.V"2,"$?)50$,)6)-,.
 
-X
+.
 
-X
+)
+.
 
-DS Berufs- und Weiterbildung
+I)
+.
 
-M2
+3)
+.
 
-X
+3)
+.
 
-–
+) -)
+. .
 
-–
+)
+.
 
-A, B, D,
-E, F
+KE)
+.
 
-KT
+3)
+.
 
-X
+I)
+.
 
-X
+I)
+.
 
-X
+H1)AB52,,67'5D$5&'%<)
 
-DS Berufs- und Weiterbildung: Fachstelle Stipendien
+W[)
 
-M2
+)
 
-X
+3)
 
-–
+I)
 
-–
+I)
 
-B bis F
+KE)
 
-KT
+3)
 
-X
+3)
 
-X
+3)
 
-X
+W[)
 
-Finanzdepartement
-DS Finanzen
+)
 
-M5
+3)
 
-–
+I)
 
-–
+I)
 
-–
+)
 
-A, B, E
+KE)
 
-KT
+3)
 
-–
+3)
 
-–
+3)
 
-–
+H1)-"('/,*)'%&)N"$."(D$5&'%<)
 
-DS Steuern
+W[)
 
-M1
+)
 
-X
+3)
 
-X
+I)
 
-X
+I)
 
-A bis G
+)
 
-KT
+KE)
 
-X
+3)
 
-X
+3)
 
-X
+3)
 
-Gesundheits- und Sozialdepartement
-DS Gesundheit und Sport
+H1)-"('/,*)'%&)N"$."(D$5&'%<O)R+67,."55")1.$S"%&$"%)
 
-M5
+W[)
 
-X
+M%-0-;?)50$,)6)-,.
 
-–
+)
 
-–
+)
+)
 
-B, E
+3)
+)
 
-KT
+I)
+)
 
-X
+I)
+)
 
-X
+) I)
+4Q)-Q)HQ)
+)
+PQ)R)
+4Q)-Q)HQ)
+)
+PQ)R)
+) -)D$,)R)
+) )
 
-X
+)
 
-Veterinärdienst
+H1)!d#%+,$+5D$5&'%<)
 
-M7
+)
+)
 
-X
+KE)
+)
 
-X
+3)
+)
 
-X
+3)
+)
 
-A, B, D, E
+3)
+)
 
-KT
+H1)R$%+%="%)
 
-X
+W^)
 
-X
+)
 
-–
+I)
 
-DS Soziales und Gesellschaft
+I)
 
-M4
+I)
 
-–
+) 4Q)-Q)P)
 
-–
+)
 
-–
+KE)
 
-B
+I)
 
-KT
+I)
 
-–
+I)
 
-–
+H1)1."'"(%)
 
-–
+WZ)
 
-DS Soziales und Gesellschaft: Sozialhilfe / Asyl- und
-Flüchtlingswesen
+3)
+)
 
-M4
+3)
+)
 
-–
+3)
+)
 
-–
+) 4)D$,)!)
+) )
 
-–
+)
+)
 
-B, C, D
+KE)
+)
 
-KT
+3)
+)
 
-–
+3)
+)
 
-–
+3)
+)
+3)
 
-–
-–
+J0"CS.T64)2,C."-?.U%$,'*+0&,'?)50$,)6)-,.
 
-DS Soziales und Gesellschaft: Soziale Einrichtungen
+)
 
-M4
+N)'"-?+)%,'C."-?.O1;%02?)50$,)6)-,.
 
-X
+)
 
-–
+)
+)
 
-–
+H1)!",'%&7"$.)'%&)1SB(.)
 
-A, B, D,
-E, F
+W^)
 
-KT
+)
 
-X
+3)
 
-–
+I)
 
-DS Soziales und Gesellschaft: Opferhilfe
+I)
 
-M6
+) -Q)P)
 
-–
+)
 
-–
+KE)
 
-–
+3)
 
-B, E
+3)
 
-KT
+A"."($%@(&$"%,.)
 
-X
+W`)
 
-–
+)
 
-–
+3)
 
-DS Wirtschaft und Arbeit (wira): Arbeitsämter (RAV)
+3)
 
-M4
+3)
 
-X
+) 4Q)-Q)HQ)P) )
 
-–
+KE)
 
-–
+3)
 
-B
+3)
 
-KT
+I)
 
-–
+H1)4,d5*)'%&)R5067.5$%<,M","%)
 
-–
+W[)
 
-–
+)
 
-DS wira: Stab Recht
+3)
 
-M4
+I)
 
-X
+I)
 
-–
+) 4)D$,)R)
 
-–
+)
 
-B, E
+KE)
 
-KT
+3)
 
-X
+3)
 
-–
+3)
 
-–
+H1)1B=$+5",)'%&)!","55,67+/.)
 
-DS wira: Arbeitslosenkasse
+W])
 
-M3
+)
 
-X
+I)
 
-–
+I)
 
-–
+I)
 
-B, E
+) -)
 
-KT
+)
 
-X
+KE)
 
-X
+I)
 
-X
+I)
 
-Luzerner Kantonsspital: Krebsregister
+I)
 
-M2
+H1)1B=$+5",)'%&)!","55,67+/.O)1B=$+57$5/")
 
-X
+W])
 
-–
+)
 
-–
+I)
 
-A, B, D, E
+I)
 
-KT
+I)
 
-X
+)
 
-X
+KE)
 
-X
+I)
 
-Luzerner Kantonsspital: Patientenanmeldung
+I)
 
-M5
+I)
 
-X
+H1)1B=$+5",)'%&)!","55,67+/.O)1B=$+5")P$%($67.'%<"%)
 
-–
+W])
 
-–
+)
 
-A, E
+3)
 
-KT
+I)
 
-–
+I)
 
-X
+)
 
-X
+KE)
 
-Luzerner Psychiatrie
+3)
 
-M5
+I)
 
-X
+I)
 
-–
+H1)1B=$+5",)'%&)!","55,67+/.O)eS/"(7$5/")
 
-–
+W_)
 
-A, E
+)
 
-KT
+I)
 
-–
+I)
 
-–
+I)
 
-–
+) -Q)cQ)H)
+4Q)-Q)HQ)
+)
+PQ)R)
+) -Q)P)
 
-Ausgleichskasse Luzern
+)
 
-M2
+KE)
 
-X
+3)
 
-X
+I)
 
-X
+I)
 
-B bis F
+H1)N$(.,67+/.)'%&)4(D"$.)9M$(+:O)4(D"$.,@#."()9C4A:)
 
-KT
+W])
 
-X
+)
 
-X
+3)
 
-X
+I)
 
-IV-Stelle Luzern
+I)
 
-M2
+) -)
 
-X
+)
 
-X
+KE)
 
-X
+I)
 
-B, E
+I)
 
-KT
+I)
 
-X
+H1)M$(+O)1.+D)C"67.)
 
-X
+W])
 
-X
+)
 
-– = keine Berechtigung
+3)
 
-X = Berechtigung
+I)
 
-(1) Merkmalsgruppe gemäss Anhang A1-1
-(2) AHV-Versichertennummer
-(3) Eidgenössischer Gebäudeidentifikator
-(4) Eidgenössischer Wohnungsidentifikator
-(5) Bezug von Ereignismeldungen gemäss Anhang A1-2 (beschränkt auf Merkmale gemäss zugewiesener Merkmalsgruppe)
-(6) Raum: Zugriffsberechtigung beschränkt auf einzelne Gemeinden (GD) oder Zugriffsberechtigung für den ganzen Kanton (KT)
-(7) Historie: Berechtigung, bisherige Verläufe einer Person auf den Merkmalen zu verfolgen, für die Zugriffsberechtigung besteht
-(8) Export: Berechtigung zum elektronischen Export von Daten (das Ausdrucken von Listen ist für alle Stellen möglich)
-(9) Abo: Berechtigung zum automatischen Bezug von Daten und Ereignismeldungen im Abonnement
+I)
+
+) -Q)P)
+
+)
+
+KE)
+
+3)
+
+I)
+
+I)
+
+H1)M$(+O)4(D"$.,5B,"%2+,,")
+
+W\)
+
+)
+
+3)
+
+I)
+
+I)
+
+) -Q)P)
+
+)
+
+KE)
+
+3)
+
+3)
+
+3)
+
+;'="(%"()K+%.B%,,S$.+5O)K("D,("<$,."())
+
+W[)
+
+)
+
+3)
+
+I)
+
+I)
+
+) 4Q)-Q)HQ)P) )
+
+KE)
+
+3)
+
+3)
+
+3)
+
+;'="(%"()K+%.B%,,S$.+5O)?+.$"%."%+%#"5&'%<)
+
+W^)
+
+)
+
+3)
+
+I)
+
+I)
+
+) 4Q)P)
+
+)
+
+KE)
+
+I)
+
+3)
+
+3)
+
+;'="(%"()?,d67$+.($")
+
+W^)
+
+)
+
+3)
+
+I)
+
+I)
+
+) 4Q)P)
+
+)
+
+KE)
+
+I)
+
+I)
+
+I)
+
+4',<5"$67,2+,,");'="(%)
+
+W[)
+
+)
+
+3)
+
+3)
+
+3)
+
+) -)D$,)R)
+
+)
+
+KE)
+
+3)
+
+3)
+
+3)
+
+XA*1."55");'="(%)
+
+W[)
+
+)
+
+3)
+
+3)
+
+3)
+
+) -Q)P)
+
+)
+
+KE)
+
+3)
+
+3)
+
+3)
+
+)
+
+)
+
+)
+
+)
+
+)
+
+)
+I)T)2"$%")-"("67.$<'%<))))3)T)-"("67.$<'%<))
+
+)
+
+9Z:)W"(2#+5,<('SS")<"#@,,)4%7+%<)4Z*Z))
+9[:)4JA*A"(,$67"(."%%'##"())
+9\:)P$&<"%L,,$,67"()!"D@'&"$&"%.$/$2+.B()
+9]:)P$&<"%L,,$,67"()NB7%'%<,$&"%.$/$2+.B()
+9^:)-"='<)GB%)P("$<%$,#"5&'%<"%)<"#@,,)4%7+%<)4Z*[)9D",67(@%2.)+'/)W"(2#+5")<"#@,,)='<"M$","%"()W"(2#+5,<('SS":)
+9_:)C+'#O)F'<($//,D"("67.$<'%<)D",67(@%2.)+'/)"$%="5%")!"#"$%&"%)9!H:)B&"()F'<($//,D"("67.$<'%<)/0()&"%)<+%="%)K+%.B%)9KE: )
+9`:)J$,.B($"O)-"("67.$<'%<Q)D$,7"($<")A"(5@'/")"$%"()?"(,B%)+'/)&"%)W"(2#+5"%)=')G"(/B5<"%Q)/0()&$")F'<($//,D"("67.$<'%<)D",."7.)
+9a:)PYSB(.O)-"("67.$<'%<)='#)"5"2.(B%$,67"%)PYSB(.)GB%)H+."%)9&+,)4',&('62"%)GB%);$,."%)$,.)/0()+55")1."55"%)#L<5$67:)
+9b:)4DBO)-"("67.$<'%<)='#)+'.B#+.$,67"%)-"='<)GB%)H+."%)'%&)P("$<%$,#"5&'%<"%)$#)4DB%%"#"%.))
+
+)
+)
+)
+)
+)
+)
+
+)
+
+)
+
+)
+
+)
+
+)
+
+) )
 
 4
 
 Nr. 25a-A1
 
-Merkmalsgruppe
+)
+)
+)
 
-Ereignisgruppen
+:2)--)"&
 
-Raum
+W"(2#+5,* )) X&"%.$/$2+.B("%)
+) P("$<%$,*
+<('SS")
+<('SS"%)
+)
+4JA8) P!XH)) PNXH )
+9Z:)
 
-(1)
+9[:)
 
-(2)
+9\:)
 
-(3)
+9]:)
 
-(4)
+9^:)
 
-(5)
+)
 
-(6)
+C+'#) J$,.B($") PYSB(.)
 
-(7)
+4DB)
 
-(8)
+9_:)
 
-(9)
+9`:)
 
-Justiz- und Sicherheitsdepartement
-Luzerner Polizei
+9a:)
 
-M2
+9b:)
 
-X
+W"',%;C."-?.O%*+)$+)%,'?)50$,)6)-,)
+;'="(%"()?B5$="$)
 
-X
+W[)
 
-X
+)
 
-A, B, E
+3)
 
-KT
+3)
 
-X
+3)
 
-X
+) 4Q)-Q)P)
 
-X
+)
 
-Luzerner Polizei: Kantonales Passbüro
+KE)
 
-M2
+3)
 
-X
+3)
 
-X
+3)
 
-X
+;'="(%"()?B5$="$O)K+%.B%+5",)?+,,D0(B)
 
-A, B, E, F
+W[)
 
-KT
+)
 
-X
+3)
 
-X
+3)
 
-X
+3)
 
-Amt für Migration
+) 4Q)-Q)PQ)R)
 
-M2
+)
 
-X
+KE)
 
-X
+3)
 
-X
+3)
 
-B bis E
+3)
 
-KT
+4#.)/0()W$<(+.$B%)
 
-X
+W[)
 
-–
+)
 
-–
+3)
 
-Strassenverkehrsamt
+3)
 
-M5
+3)
 
-X
+) -)D$,)P)
 
-–
+)
 
-–
+KE)
 
-A, B, E
+3)
 
-KT
+I)
 
-X
+I)
 
-X
+1.(+,,"%G"(2"7(,+#.)
 
-X
+W^)
 
-DS Militär, Zivilschutz und Justizvollzug: Militär
+)
 
-M2
+3)
 
-X
+I)
 
-–
+I)
 
-–
+) 4Q)-Q)P)
 
-A, B, D, E
+)
 
-KT
+KE)
 
-X
+3)
 
-X
+3)
 
-X
+3)
 
-DS Militär, Zivilschutz und Justizvollzug: Zivilschutz
+H1)W$5$.@(Q)F$G$5,67'.=)'%&)f',.$=GB55='<O)W$5$.@()
 
-M7
+W[)
 
-X
+)
 
-X
+3)
 
-X
+I)
 
-B, D, E
+I)
 
-KT
+) 4Q)-Q)HQ)P) )
 
-–
+KE)
 
-X
+3)
 
-X
+3)
 
-DS Militär, Zivilschutz und Justizvollzug: Vollzugs- und
-Bewährungsdienste
+3)
 
-M2
+H1)W$5$.@(Q)F$G$5,67'.=)'%&)f',.$=GB55='<O)F$G$5,67'.=)
+H1)W$5$.@(Q)F$G$5,67'.=)'%&)f',.$=GB55='<O)AB55='<,*)'%&)
+-"M@7('%<,&$"%,.")
+H1)!"#"$%&"%Q)J+%&"5,("<$,."()'%&)1.++.,+(67$G)9!J1:O)
+J+%&"5,("<$,."())
 
-–
+W`)
 
-–
+)
 
-–
+3)
 
-A bis F
+3)
 
-KT
+3)
 
-X
+) -Q)HQ)P)
 
-X
+)
 
-–
+KE)
 
-DS Gemeinden, Handelsregister und Staatsarchiv (GHS):
-Handelsregister
+I)
 
-M4
+3)
 
-–
+3)
 
-–
+W[)
 
-–
+)
 
-B
+I)
 
-KT
+I)
 
-X
+I)
 
-–
+) 4)D$,)R)
 
-–
+)
 
-Staatsanwaltschaft
+KE)
 
-M2
+3)
 
-X
+3)
 
-X
+I)
 
-–
+W^)
 
-A, B, E
+)
 
-KT
+I)
 
-X
+I)
 
-X
+I)
 
-X
+) -)
 
-Gebäudeversicherung Luzern
+)
 
-M7
+KE)
 
-–
+3)
 
-X
+I)
 
-X
+I)
 
-B, E
+1.++.,+%M+5.,67+/.)
 
-KT
+W[)
 
-–
+)
 
-–
+3)
 
-–
+3)
 
-Gerichte
-Kantonsgericht
+I)
 
-M2
+) 4Q)-Q)P)
 
-X
+)
 
-X
+KE)
 
-X
+3)
 
-B, E
+3)
 
-KT
+3)
 
-X
+!"D@'&"G"(,$67"('%<);'="(%)
 
-–
+W`)
 
-–
+)
 
-Bezirksgerichte, Arbeitsgericht, Kriminalgericht
+I)
 
-M2
+3)
 
-X
+3)
 
-–
+) -Q)P)
 
-–
+)
 
-B, E
+KE)
 
-KT
+I)
 
-X
+I)
 
-–
+I)
 
-–
+K+%.B%,<"($67.)
 
-Grundbuchämter, Leitung Gruppe Grundbuch
+W[)
 
-M2
+)
 
-X
+3)
 
-X
+3)
 
-X
+3)
 
-A, B, E
+) -Q)P)
 
-KT
+)
 
-–
+KE)
 
-X
+3)
 
-X
+I)
 
-Konkursämter
+I)
 
-M2
+-"=$(2,<"($67."Q)4(D"$.,<"($67.Q)K($#$%+5<"($67.)
 
-–
+W[)
 
-–
+)
 
-–
+3)
 
-B, E
+I)
 
-KT
+I)
 
-X
+) -Q)P)
 
-–
+)
 
-–
+KE)
 
-Schlichtungsbehörde für Miete und Pacht
+3)
 
-M7
+I)
 
-X
+I)
 
-X
+!('%&D'67@#."(Q);"$.'%<)!('SS")!('%&D'67)
 
-X
+W[)
 
-B
+)
 
-KT
+3)
 
-–
+3)
 
-–
+3)
 
-–
+) 4Q)-Q)P)
 
-Stellen
+)
 
-– = keine Berechtigung
+KE)
 
-X = Berechtigung
+I)
 
-Identifikatoren
-AHVN EGID EWID
+3)
 
-Historie Export
+3)
 
-Abo
+KB%2'(,@#."()
+
+W[)
+
+)
+
+I)
+
+I)
+
+I)
+
+) -Q)P)
+
+)
+
+KE)
+
+3)
+
+I)
+
+I)
+
+1675$67.'%<,D"7L(&")/0()W$".")'%&)?+67.)
+
+W`)
+
+)
+
+3)
+
+3)
+
+3)
+
+) -)
+
+)
+
+KE)
+
+I)
+
+I)
+
+I)
+
+N)$%*+,))
+
+)
+I)T)2"$%")-"("67.$<'%<))))3)T)-"("67.$<'%<))
+
+)
+
+)
 
 Nr. 25a-A2
 
