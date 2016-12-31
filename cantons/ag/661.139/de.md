@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "661.139"
 title: "Verordnung über die beim Vollzug des Umweltschutz- und Gewässerschutzrechtes zu erhebenden Gebühren"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/877/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/879/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/254"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die beim Vollzug des Umweltschutz- und
 Gewässerschutzrechtes zu erhebenden Gebühren
-Vom 1. Mai 2002 (Stand 1. August 2013)
+Vom 1. Mai 2002 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf §§ 37 Abs. 2 und 40 des Einführungsgesetzes zur Bundesgesetzgebung
@@ -24,8 +24,8 @@ Gebühren vom 23. November 1977 2), *
 beschliesst:
 § 1
 1
-Diese Verordnung findet Anwendung auf Amtshandlungen, die der Kanton gestützt
-auf Vorschriften im Bereich des Umweltschutzes und des Gewässerschutzes vornimmt.
+Diese Verordnung findet Anwendung auf Amtshandlungen, die der Kanton gestützt auf Vorschriften im Bereich des Umweltschutzes und des Gewässerschutzes
+vornimmt.
 § 2
 1
 Der Kanton erhebt Gebühren für folgende Amtshandlung:
@@ -56,8 +56,8 @@ AGS 2002 S. 160
 3
 
 Bei Immissionsklagen wird die Gebühr in der Regel nach Massgabe des Unterliegens und Obsiegens verlegt. *
+
 § 3
-1
 Nicht gebührenpflichtig sind:
 a)
 Auskünfte und Beratungen, die unter den gesetzlichen Informations- und Beratungsauftrag fallen, sofern sie nicht mit einem besonderen Aufwand verbunden sind;
@@ -65,14 +65,15 @@ b) * die Bearbeitung von Gesuchen um die Zusicherung von Kantonsbeiträgen.
 2
 Gemeinden und öffentlich-rechtlichen Organisationen werden für Auskünfte und
 Beratungen keine Gebühren auferlegt.
+1
+
 § 4
 1
 Die Gebühren bestimmen sich nach dem Aufwand, sofern im Anhang zu dieser
 Verordnung nicht feste Ansätze festgelegt sind.
 § 5
 1
-Auslagen für Leistungen Dritter (Gutachten, Untersuchungen, Betriebs- und
-Vollzugsüberwachungen) sind nicht in den Gebühren inbegriffen und werden zu den
+Auslagen für Leistungen Dritter (Gutachten, Untersuchungen, Betriebs- und Vollzugsüberwachungen) sind nicht in den Gebühren inbegriffen und werden zu den
 tatsächlichen Kosten belastet.
 § 6
 1
@@ -88,10 +89,7 @@ Gebiet von Tank- und anderen Anlagen für wassergefährdende Flüssigkeiten
 (Tankgebührenverordnung) vom 21. Mai 1990 1);
 b)
 die Verordnung über die vom Kanton zu beziehenden Gebühren beim Materialabbau vom 29. November 2000 2).
-§ 8
-1
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt 10 Tage
-nach der Veröffentlichung in Kraft.
+
 1)
 2)
 
@@ -101,6 +99,12 @@ AGS Bd. 13 S. 265; 1996 S. 387
 AGS 2000 S. 346
 
 661.139
+
+§ 8
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt 10 Tage
+nach der Veröffentlichung in Kraft.
+1
+
 Aarau, 1. Mai 2002
 
 Regierungsrat Aargau
@@ -124,6 +128,7 @@ Beschluss
 15.09.2010
 15.09.2010
 05.12.2012
+26.10.2016
 
 4
 
@@ -135,6 +140,7 @@ Inkrafttreten
 01.11.2010
 01.11.2010
 01.08.2013
+01.01.2017
 
 Element
 Ingress
@@ -144,6 +150,7 @@ Ingress
 Anhang 1
 Anhang Anhang
 § 3 Abs. 1, lit. b)
+Anhang Anhang
 
 Änderung
 geändert
@@ -152,6 +159,8 @@ geändert
 eingefügt
 aufgehoben
 eingefügt
+geändert
+Name und Inhalt
 geändert
 
 AGS Fundstelle
@@ -162,6 +171,7 @@ AGS 2010 S. 234
 AGS 2010 S. 234
 AGS 2010 S. 234
 AGS 2013/1-17
+AGS 2016/7-34
 
 661.139
 
@@ -174,6 +184,7 @@ Ingress
 § 3 Abs. 1, lit. b)
 Anhang 1
 Anhang Anhang
+Anhang Anhang
 
 Beschluss
 14.05.2008
@@ -183,6 +194,7 @@ Beschluss
 05.12.2012
 15.09.2010
 15.09.2010
+26.10.2016
 
 Inkrafttreten
 01.09.2008
@@ -192,6 +204,7 @@ Inkrafttreten
 01.08.2013
 01.11.2010
 01.11.2010
+01.01.2017
 
 Änderung
 geändert
@@ -201,6 +214,8 @@ eingefügt
 geändert
 aufgehoben
 eingefügt
+Name und Inhalt
+geändert
 
 AGS Fundstelle
 AGS 2008 S. 277
@@ -210,50 +225,60 @@ AGS 2010 S. 234
 AGS 2013/1-17
 AGS 2010 S. 234
 AGS 2010 S. 234
+AGS 2016/7-34
 
 5
 
-Anhang
-
 661.139
 
-Anhang (Stand 1. November 2010)
+Anhang 1 (Stand 1. Januar 2017)
 1.
-
-1)
-2)
 
 Behandlung von Gesuchen (inklusive Änderung, Erweiterung und Erneuerung
 von Bewilligungen und Genehmigungen) sowie Erlass von Verfügungen
-a) Abbaubewilligung für Steine und Erden
-– 1 Rp. pro m3 abzubauendes Material zuzüglich 10 % pro
-Jahr Laufzeit der Abbaubewilligung, höchstens Fr. 20'000.–
+a)
+
+b)
+
+c)
+
+d)
+
+e)
+
+1)
+
+2)
+3)
+
+Abbau- oder Auffüllbewilligung für Steine und Erden
+– 2 Rp. pro m3 Material,
+zuzüglich 15 % pro Jahr ihrer Laufzeit, höchstens
+Fr. 40'000.–
 – Minimalgebühr
-Fr.
-500.–
-b) Betriebsbewilligungen/Projektgenehmigungen
+Fr. 1'000.–
+Betriebsbewilligung/Projektgenehmigung
 – nach Aufwand
 Ansätze gemäss Ziffer 6
 – Minimalgebühr
 Fr.
 300.–
-c) Genehmigung des Generellen Entwässerungsplanes
+Genehmigung des Generellen Entwässerungsplans
 – Grundgebühr
 Fr.
 800.–
 – zusätzlich pro ha Einzugsgebiet
 Fr.
 5.–
-d) Empfängerbewilligungen gemäss der Verordnung über den Verkehr mit
-Abfällen (VeVa) vom 22. Juni 2005 1)
+Bewilligung zur Entgegennahme von Sonderabfällen und anderen kontrollpflichtigen Abfällen gemäss der Verordnung über den Verkehr mit Abfällen (VeVA) vom 22. Juni 2005 2)
 – nach Aufwand
 Ansätze gemäss Ziffer 6
 – Minimalgebühr
 Fr.
 300.–
-e) Bewilligungen in den Gewässerschutzbereichen gemäss dem Bundesgesetz
+Bewilligung in den Gewässerschutzbereichen gemäss dem Bundesgesetz
 über den Schutz der Gewässer (Gewässerschutzgesetz, GSchG) vom
-24. Januar 1991 2)
+24. Januar 1991 3)
 aa) Gebühren
 – Tankvolumen bis
 2 m3
@@ -271,17 +296,18 @@ Fr.
 700.–
 – Tankvolumen bis
 50 m3
-– Tankvolumen bis 100 m3
 Fr.
 900.–
-Fr. 1'200.–
+– Tankvolumen bis 100 m3
 – Tankvolumen bis 250 m3
+Fr. 1'200.–
 – Tankvolumen über 250 m3
 nach Aufwand
 Ansätze gemäss Ziffer 6
 Minimalgebühr
 Fr. 1'200.–
 
+Anhang zur Verordnung über die beim Vollzug des Umweltschutz- und Gewässerschutzrechtes zu erhebenden Gebühren vom 1. Mai 2002 (SAR 661.139)
 SR 814.610
 SR 814.20
 
@@ -289,26 +315,37 @@ SR 814.20
 
 661.139
 
+f)
+
+g)
+
+h)
+
 2.
+
+Mündliche und schriftliche Auskünfte und Beratungen
+a)
+
+b)
 
 1)
 
 2
 
-Anhang
-
 bb) Zuschläge und weitere Gebühren
 – Bei mehreren sowie unterteilten Tanks wird für jeden zusätzlichen
-Behälter bzw. jede zusätzliche Kammer die Gebühr um Fr. 150.– erhöht; Kleintanks sind davon ausgenommen.
+Behälter bzw. jede zusätzliche Kammer die Gebühr um Fr. 150.–
+erhöht; Kleintanks sind davon ausgenommen.
 – Bei erdverlegten Tankanlagen wird ein Zuschlag von 50 % erhoben.
 – In der Bewilligungsgebühr ist die erste Abnahme enthalten. Nachkontrollen werden zusätzlich verrechnet
 nach Aufwand
 Ansätze gemäss Ziffer 6
-– Bei Änderungen und Erweiterungen von Tankanlagen wird die Gebühr berechnet
+– Bei Änderungen und Erweiterungen von Tankanlagen wird die
+Gebühr berechnet
 nach Aufwand
 Ansätze gemäss Ziffer 6
-– Für Aufforderungen, Mahnungen und Verfügungen zur Einreichung
-eines Gesuches sowie zur Revision, zur Sanierung oder zur Funktionskontrolle einer Anlage werden verrechnet
+– Für Aufforderungen, Mahnungen und Verfügungen zur Einreichung eines Gesuchs sowie zur Revision, zur Sanierung oder zur
+Funktionskontrolle einer Anlage werden verrechnet
 Aufforderungen
 unentgeltlich
 Mahnungen
@@ -317,15 +354,11 @@ Fr.
 Verfügungen
 Fr.
 250.–
-– Für die Verarbeitung von Rapporten über durchgeführte Revisionen
-und Funktionskontrollen von Anlagen werden verrechnet
-pro Revisionsrapport
+– Für die Verarbeitung von Rapporten über durchgeführte Funktionskontrollen und Revisionen von Anlagen werden verrechnet
+pro Funktionskontroll- oder Revisionsrapport
 Fr.
 15.–
-pro Funktionskontrollrapport
-Fr.
-10.–
-f) Behandlung von Gesuchen für Anlagen, die der Verordnung über den
+Behandlung von Gesuchen für Anlagen, die der Verordnung über den
 Schutz vor nichtionisierender Strahlung (NISV) vom 23. Dezember 1999 1)
 unterstehen
 – nach Aufwand
@@ -333,63 +366,66 @@ Ansätze gemäss Ziffer 6
 – Minimalgebühr
 Fr.
 800.–
-g) Behandlung von Immissionsklagen
+Behandlung von Immissionsklagen
 – nach Aufwand
 Ansätze gemäss Ziffer 6
 – Minimalgebühr
 Fr.
 100.–
-h) Übrige Gesuche und Verfügungen
+Übrige Gesuche und Verfügungen
 – nach Aufwand
 Ansätze gemäss Ziffer 6
 – Minimalgebühr
 Fr.
 150.–
-Mündliche und schriftliche Auskünfte und Beratungen
-a) Auskunft aus dem Kataster der belasteten Standorte
+
+Auskunft aus dem Kataster der belasteten Standorte
 – nach Aufwand
 Ansätze gemäss Ziffer 6
 – Minimalgebühr
 Fr.
 40.–
-b) Auskunft über die Erdwärmenutzungsmöglichkeiten
+Auskunft über die Erdwärmenutzungsmöglichkeiten
 – nach Aufwand
 Ansätze gemäss Ziffer 6
 – Minimalgebühr
 Fr.
 40.–
-c) besonders aufwändige mündliche und schriftliche Auskünfte und
-Beratungen
-– nach Aufwand
-Ansätze gemäss Ziffer 6
+
 SR 814.710
 
-Anhang
+661.139
+c)
 
 3.
 
-4.
-
-5.
-
-1)
-
-661.139
-
-– Minimalgebühr
-Fr.
-150.–
-Aufsichtsfunktionen, Messungen, Schulungen, Projektbegleitungen und andere
-Dienstleistungen im Rahmen des Vollzugs des Umweltrechts
-a) …
-b) andere Leistungen
+besonders aufwändige mündliche und schriftliche Auskünfte
+und Beratungen
 – nach Aufwand
 Ansätze gemäss Ziffer 6
 – Minimalgebühr
 Fr.
 150.–
-c) Reisespesen werden gemäss der Verordnung über Spesen, Sitzungsgelder
+
+Aufsichtsfunktionen, Messungen, Schulungen, Projektbegleitungen und andere
+Dienstleistungen im Rahmen des Vollzugs des Umweltrechts
+a)
+b)
+
+c)
+
+…
+andere Leistungen
+– nach Aufwand
+Ansätze gemäss Ziffer 6
+– Minimalgebühr
+Fr.
+150.–
+Reisespesen werden gemäss der Verordnung über Spesen, Sitzungsgelder
 und übrige Entschädigungen vom 31. Januar 2001 1) zusätzlich erhoben.
+
+4.
+
 Abgabe von Dokumentationen, Merkblättern, Broschüren, Publikationen und
 Datenauswertungen
 – von 10 bis 30 Seiten
@@ -404,65 +440,64 @@ Fr.
 – besondere Datenauswertungen
 nach Aufwand
 Ansätze gemäss Ziffer 6
+
+5.
+
 Tarife für Geräte und damit verbundene Dienstleistungen, Analysen
-a) Tarife für Geräte und damit verbundene Dienstleistungen
+a)
+
+Tarife für Geräte und damit verbundene Dienstleistungen
 aa) Dichtheitsmessgerät
 pro Messung
 Fr.
-150.–
 bb) Multimeter für automatisierte Datenerfassung
 Miete pro Tag
 Fr.
+
+150.–
 45.–
+
 cc) Probenehmer mit Volumenstrommessung
 – Miete pro Tag
 Fr.
 150.–
-– Auf- und Abbau, Kontrolle, Datenauswertung
+– Auf- und Abbau, Kontrolle,
+Datenauswertung, Reinigung
 nach Aufwand
 Ansätze gemäss Ziffer 6
 Minimalgebühr
 Fr.
 600.–
-b) Tarife für Analysen
+b)
+
+1)
+
+Tarife für Analysen
 aa) Probenvorbereitung
 – Sieben oder Trocknen von Feststoffproben
-Fr.
-50.–
 – Filtration von Wasserproben
-Fr.
-30.–
-– Saures und neutrales TVA-Eluat
-24 h und 48 h
-Fr.
-140.–
 – Homogenisieren von Wasserproben
+
 Fr.
-30.–
-bb) Allgemeine Parameter
-– Absetzbare Stoffe
 Fr.
-40.–
-– Alkalinitätstest von Feststoffproben
 Fr.
-100.–
-– Durchsichtigkeit nach Snellen
-Fr.
-20.–
-– Gesamthärte und Karbonathärte je
-Fr.
-40.–
-– Glührückstand
-Fr.
+
 50.–
-– Gesamte ungelöste Stoffe (GUS)
-Fr.
-60.–
+30.–
+30.–
+
 SAR 165.171
 
 3
 
 661.139
+bb) Allgemeine Parameter
+– Absetzbare Stoffe
+– Alkalinitätstest von Feststoffproben
+– Durchsichtigkeit nach Snellen
+– Gesamthärte (Ca + Mg) und Karbonathärte je
+– Glührückstand
+– Gesamte ungelöste Stoffe (GUS)
 – Elektrische Leitfähigkeit
 – pH-Wert
 – Sauerstoff (nach Winkler)
@@ -479,13 +514,12 @@ oder partikulärer organischer Kohlenstoff)
 – Gesamt-Stickstoff in Wasser
 – Kaliumpermanganatverbrauch
 – CSB (chemischer Sauerstoffbedarf;
-Küvettentest
+Küvettentest)
 ee) Anionen
 – Anionen (Bromid, Chlorid, Fluorid,
 Nitrit, Nitrat, Sulfat)
 Einzelpreis je
 maximal
-– Bor (als Borat)
 – Chrom-VI (Chromat)
 – Cyanid in Wasser
 (Schnelltest, halbquantitativ)
@@ -494,24 +528,30 @@ maximal
 – Sulfid
 ff) Kationen
 – Ammonium
-– Kationen (Calcium, Kalium,
-Magnesium, Natrium)
-Einzelpreis je
-maximal
 
 4
 
-Anhang
+Fr.
+Fr.
+Fr.
+Fr.
+Fr.
+Fr.
+Fr.
+Fr.
+Fr.
+Fr.
+Fr.
+Fr.
+Fr.
+Fr.
 
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-
+40.–
+100.–
+20.–
+40.–
+50.–
+60.–
 20.–
 25.–
 50.–
@@ -542,11 +582,9 @@ Fr.
 Fr.
 Fr.
 Fr.
-Fr.
 
 50.–
 170.–
-80.–
 100.–
 
 Fr.
@@ -563,39 +601,22 @@ Fr.
 
 50.–
 
-Fr.
-Fr.
-
-50.–
-170.–
-
 661.139
-
-Anhang
-
 gg) Metalle
 – Einzelpreis je Element (inkl. Aufschluss)
-– Quecksilber und Arsen je
 – je weiteres Element
 hh) Sonstige Analysen
-– Aschenschnelltest (nach EMPA)
 – Luftfiltermessung auf Anfrage;
 pro Filter maximal
-ii) Expresszuschlag (Analyse innert
-2 Arbeitstagen)
+ii) Expresszuschlag
+(Analyse innert 2 Arbeitstagen)
 6.
 
 Fr.
 Fr.
-Fr.
 
-130.–
 130.–
 50.–
-
-Fr.
-
-200.–
 
 Fr.
 
@@ -605,22 +626,32 @@ plus 50 %
 
 Die Ansätze für die nach Aufwand berechneten Gebühren betragen:
 Funktion
-Wissenschaftliche Mitarbeitende
-Projektleitende
-Technische Sachbearbeiterinnen
-und Sachbearbeiter
-Administration
-Lehrlinge, Studierende
-und Aushilfsmitarbeitende
-Schülerinnen und Schüler
 
 Stundenansatz in Fr.
+
+Wissenschaftliche Mitarbeitende
+
 170.–
+
+Projektleitende
+
 130.–
+
+Technische Sachbearbeiterinnen
+und Sachbearbeiter
+
 100.–
 
+Administration
+
 75.–
+
+Lehrlinge, Studierende
+und Aushilfsmitarbeitende
+
 45.–
+
+Schülerinnen und Schüler
 
 30.–
 
