@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BL"
 number: "854.11"
-title: "Verordnung zum Gesetz über die Betreuung und Pflege im Alter"
+title: "Verordnung zum Gesetz über die Betreuung und Pflege im Alter --> 941.11"
 lang: "de"
-version: "2014-10-01"
-source: "https://www.lexfind.ch/tolv/14169/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/14170/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3411"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 zum Gesetz über die Betreuung und Pflege im Alter
-Vom 5. Dezember 2006 (Stand 1. Oktober 2014)
+Vom 5. Dezember 2006 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom
@@ -65,7 +65,7 @@ Die Direktion kann Abweichungen bewilligen, wenn die Einhaltung der Normen und R
 Verzinsung der Investitionsbeiträge
 1
 Die Pauschale für die Verzinsung der Investitionsbeiträge gemäss § 23 des
-Gesetzes beträgt CHF 12 pro Tag.
+Gesetzes beträgt CHF 18 pro Tag. *
 2
 Die Alters- und Pflegeeinrichtungen reichen der Direktion jährlich jeweils bis
 Ende Februar eine Abrechnung ein.
@@ -302,6 +302,16 @@ aufgehoben
 
 GS 2014.093
 
+20.09.2016
+
+01.01.2017
+
+§ 4 Abs. 1
+
+geändert
+
+GS 2016.047
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.1064
@@ -340,6 +350,16 @@ GS 35.1064
 totalrevidiert
 
 GS 2014.093
+
+§ 4 Abs. 1
+
+20.09.2016
+
+01.01.2017
+
+geändert
+
+GS 2016.047
 
 § 10
 
