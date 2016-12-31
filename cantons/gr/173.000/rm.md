@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "173.000"
 title: "Gerichtsorganisationsgesetz"
 lang: "rm"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/51227/rm"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/51233/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9702"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 173.000
 
 Lescha davart l'organisaziun giudiziala (LOG)
-dals 16-06-2010 (versiun dals 01-01-2016)
+dals 16-06-2010 (versiun dals 01-01-2017)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 31 da la constituziun chantunala2),
@@ -68,8 +68,10 @@ La dretgira chantunala, la dretgira administrativa, la dretgira chantunala da me
 repressivas e l'autoritad da mediaziun per dumondas d'egualitad han lur sedia a
 Cuira.
 2
-Las dretgiras districtualas, ils uffizis da mediaziun e las autoritads da mediaziun
-per dumondas da locaziun han lur sedia en la chapitala dal district.
+Las dretgiras regiunalas, ils uffizis da mediaziun e las autoritads da mediaziun per
+dumondas da locaziun han lur sedia per regla en la chapitala da la regiun
+respectivamain en il lieu fixà da la cumissiun administrativa da la dretgira
+regiunala. *
 Art. 4
 Exclusiun
 1
@@ -106,20 +108,16 @@ administrativa davant il cussegl grond;
 b)
 las commembras ed ils commembers da la dretgira chantunala e da la dretgira
 administrativa davant la presidenta u davant il president da la dretgira;
-c)
-las presidentas ed ils presidents da las dretgiras districtualas davant la dretgira
+c) * las presidentas ed ils presidents da las dretgiras regiunalas davant la dretgira
 chantunala (dretgira cumplessiva);
-d)
-las commembras ed ils commembers da la dretgira districtuala davant la
-presidenta u davant il president da la dretgira districtuala;
 2
 
 173.000
-e)
-
-las commembras ed ils commembers da las autoritads da mediaziun sco er lur
+d) * las commembras ed ils commembers da la dretgira regiunala davant la
+presidenta u davant il president da la dretgira regiunala;
+e) * las commembras ed ils commembers da las autoritads da mediaziun sco er lur
 substitutas e lur substituts davant la presidenta u davant il president da la
-dretgira districtuala;
+dretgira regiunala;
 f)
 las actuaras ed ils actuars davant la presidenta u davant il president da la
 dretgira.
@@ -127,9 +125,9 @@ dretgira.
 Il sarament e l'empermischun solenna han la suandanta formulaziun: «Vus sco
 presidenta elegida / president elegì (derschadra elegida / derschader elegì,
 commembra elegida / commember elegì, actuara / actuar) da la dretgira (chantunala,
-administrativa, districtuala u da l'autoritad da mediaziun) engirais davant Dieu
+administrativa, regiunala u da l'autoritad da mediaziun) engirais davant Dieu
 (empermettais) d'ademplir tut las obligaziuns da Voss uffizi tenor meglier savair e
-pudair.» – «Jau engir (empermet).»
+pudair.» – «Jau engir (empermet).» *
 Art. 7
 Destituziun da l'uffizi
 1
@@ -160,7 +158,74 @@ e represchenta la dretgira vers anora.
 2
 La chanzlia fa las controllas da gestiun e procura per las lavurs generalas da
 chanzlia.
+Art. 8a *
+Creaziun e classificaziun da plazzas
+1
+La dretgira chantunala respectivamain la dretgira administrativa suttametta al
+cussegl grond las propostas per stgaffir plazzas.
+2
+Per mintga dretgira regiunala fixescha la dretgira chantunala ils pertschients da
+plazzas per l'actuariat e per il persunal da chanzlia sin basa da la chargia da lavur
+respectiva e suenter avair tadlà las dretgiras regiunalas.
 
+3
+
+173.000
+3
+
+Sin basa da propostas correspundentas da l'uffizi chantunal da persunal e suenter
+avair tadlà las dretgiras regiunalas classifitgescha la dretgira chantunala las plazzas
+da las commembras e dals commembers da las dretgiras regiunalas sco er da las
+mediaturas e dals mediaturs en las classas da salari tenor il dretg chantunal da
+persunal u prevesa per las mediaturas e per ils mediaturs ina indemnisaziun tenor
+diarias. En in'ordinaziun regla ella las cumpetenzas, la procedura sco er ulteriurs
+detagls.
+Art. 8b *
+Posiziun, salarisaziun e prevenziun professiunala
+1
+La salarisaziun, ils custs accessorics dal persunal e la prevenziun professiunala da
+las derschadras e dals derschaders da la dretgira chantunala respectivamain da la
+dretgira administrativa sa drizzan tenor la legislaziun speziala.
+2
+La salarisaziun, ils custs accessorics dal persunal e la prevenziun professiunala da
+las commembras e dals commembers da las dretgiras regiunalas en uffizi cumplain e
+principal sa drizzan tenor il dretg chantunal davart il persunal respectivamain davart
+la cassa da pensiun. Areguard la relaziun da servetsch valan las medemas
+disposiziuns sco per las derschadras e per ils derschaders da la dretgira chantunala
+respectivamain da la dretgira administrativa.
+3
+Las indemnisaziuns da las commembras e dals commembers da las dretgiras
+regiunalas en uffizi accessoric sco er da las actuaras e dals actuars en uffizi
+accessoric vegnan fixadas da las dretgiras regiunalas en il rom dal dretg chantunal.
+La posiziun e la salarisaziun da las commembras e dals commembers da las
+autoritads da mediaziun per dumondas da locaziun e per dumondas d'egualitad sa
+drizzan tenor las disposiziuns per las commembras e per ils commembers da las
+dretgiras regiunalas en uffizi accessoric. La dretgira chantunala regla en
+in'ordinaziun ils detagls areguard las autoritads da mediaziun.
+4
+Las relaziuns d'engaschament, la salarisaziun e la prevenziun professiunala da las
+mediaturas e dals mediaturs sco er da las collavuraturas e dals collavuraturs da las
+dretgiras e da las autoritads da mediaziun sa drizzan tenor las disposiziuns dal dretg
+davart il persunal respectivamain davart la cassa da pensiun. Resalvadas restan
+disposiziuns divergentas en questa lescha.
+Art. 8c *
+Access al register central da persunas e d'objects
+1
+Las dretgiras, ils uffizis da mediaziun e las autoritads da mediaziun han access a las
+datas ch'els dovran per ademplir lur incumbensas legalas.
+2
+L'access a las datas po avair lieu tras ina procedura d'invista.
+3
+Dal rest valan las disposiziuns da la lescha davart ils registers d'abitantas e
+d'abitants e davart ulteriurs registers da persunas e d'objects 1).
+
+1)
+
+4
+
+DG 171.200
+
+173.000
 2.2. TRACTATIVA
 Art. 9
 Direcziun da la procedura
@@ -168,12 +233,7 @@ Direcziun da la procedura
 Las parsuras ed ils parsuras ubain las derschadras ed ils derschaders ch'ellas e
 ch'els han designà mainan la procedura sco derschadras u sco derschaders
 d'instrucziun fin a la decisiun e relaschan, sche necessari, disposiziuns preventivas.
-
-3
-
-173.000
 2
-
 Ellas ed els stritgan la procedura sco liquidada, sche l'interess giuridicamain
 relevant vi da la decisiun scada durant la procedura spezialmain pervia da retratga,
 pervia da renconuschientscha u pervia d'enclegientscha.
@@ -204,7 +264,7 @@ Art. 12
 Linguas uffizialas
 1
 La determinaziun da las linguas uffizialas sa drizza tenor la lescha da linguas dal
-chantun Grischun1).
+chantun Grischun2).
 Art. 13
 Secret d'uffizi
 1
@@ -216,18 +276,18 @@ Il secret d'uffizi vala er per expertas e per experts, per interpretas e per int
 sco er per ulteriuras persunas participadas. La parsura u il parsura sto far attents ellas
 ed els a l'obligaziun da discreziun sco er a las consequenzas penalas en cas ch'ellas e
 ch'els violeschan questa obligaziun.
-3
-La dretgira chantunala respectivamain la dretgira administrativa decidan davart la
-liberaziun dal secret d'uffizi per la perditga davant dretgira u en la procedura penala
-sco er per l'ediziun d'actas.
-
-1)
-
-4
+2)
 
 DG 492.100
 
+5
+
 173.000
+3
+
+La dretgira chantunala respectivamain la dretgira administrativa decida davart la
+liberaziun dal secret d'uffizi per la deposiziun davant dretgira u en la procedura
+penala sco er per l'ediziun d'actas. *
 Art. 14
 Actuariat
 1
@@ -268,6 +328,10 @@ public e la morala publica u l'interess degn da vegnir protegì d'ina persuna
 pertutgada.
 4
 Registraziuns visualas e sonoras da las tractativas giudizialas èn scumandadas.
+5
+Las partidas sco er las represchentantas legalas ed ils represchentants legals ston
+cumparair a las tractativas en vestgadira correcta che respecta la dignitad da la
+dretgira. *
 Art. 16
 Decisiuns giudizialas
 1
@@ -276,7 +340,7 @@ La dretgira renda accessiblas sias decisiuns a la publicitad en ina furma adequa
 La dretgira chantunala e la dretgira administrativa publitgeschan sentenzias
 impurtantas.
 
-5
+6
 
 173.000
 3. Autoritads giudizialas
@@ -323,9 +387,9 @@ ils commembers da l'autra dretgira.
 3
 Sin il conclus da la cumissiun dal cussegl grond ch'è cumpetenta per la giustia pon
 – sche necessari – vegnir incumbensads las presidentas ed ils presidents da la
-dretgira districtuala sco derschadras suppleantas e sco derschaders suppleants.
+dretgira regiunala sco derschadras suppleantas e sco derschaders suppleants. *
 
-6
+7
 
 173.000
 Art. 20
@@ -381,25 +445,25 @@ En scrutinis separads elegia il cussegl grond la presidenta u il president, la
 vicepresidenta u il vicepresident sco er las ulteriuras commembras ed ils ulteriurs
 commembers da la dretgira respectiva.
 4
-Tar l'elecziun da las derschadras chantunalas e dals derschaders chantunals ston las
-trais linguas uffizialas dal chantun vegnir resguardadas adequatamain.
+Tar l'elecziun da las derschadras e dals derschaders da la dretgira chantunala e da la
+dretgira administrativa ston las trais linguas uffizialas dal chantun vegnir
+resguardadas adequatamain. *
+
+8
+
+173.000
 Art. 23
 Premissas d'elegibladad
 1
 Derschadras e derschaders han la qualificaziun persunala e professiunala necessaria
 e possedan per regla ina patenta d'advocata u d'advocat.
-7
-
-173.000
 2
-
 Il pli tard cur ch'ellas e ch'els entran en uffizi, prendan ellas ed els domicil en il
 chantun.
-Art. 24
-Salarisaziun e prevenziun professiunala
-1
-La salarisaziun e la prevenziun professiunala sa drizzan tenor la legislaziun
-speziala1).
+Art. 24 *
+
+…
+
 Art. 25
 Occupaziuns accessoricas
 1
@@ -435,20 +499,13 @@ disposiziuns dal dretg chantunal da persunal. Ella fixescha il grad d'occupaziun
 Sco actuara u sco actuar po vegnir engaschada quella persuna che ha terminà ina
 scolaziun da giurisprudenza e che posseda per regla ina patenta d'advocata u
 d'advocat.
+Art. 29 *
 
-1)
+…
 
-8
-
-DG 173.050
+9
 
 173.000
-Art. 29
-Engaschament e prevenziun professiunala
-1
-Las relaziuns d'engaschament sco er la prevenziun professiunala sa drizzan tenor il
-dretg chantunal da persunal respectivamain tenor il dretg chantunal davart la cassa
-da pensiun. Resalvadas restan disposiziuns divergentas en questa lescha.
 Art. 30
 Occupaziuns accessoricas
 1
@@ -485,18 +542,13 @@ accessoricas sco per las actuaras e per ils actuars en uffizi cumplain e princip
 
 3.1.4. Chanzlia da la dretgira
 Art. 32
-Cumposiziun e posiziun
+Cumposiziun *
 1
 La chanzlia sa cumpona d'ina scheffa u d'in schef da chanzlia e da l'ulteriur
 persunal necessari.
 2
-Las relaziuns d'engaschament sco er la prevenziun professiunala sa drizzan tenor il
-dretg chantunal da persunal respectivamain tenor il dretg chantunal davart la cassa
-da pensiun. Resalvadas restan disposiziuns divergentas en questa lescha.
+…*
 
-9
-
-173.000
 3.2. DRETGIRA CHANTUNALA DA MESIRAS REPRESSIVAS
 Art. 33
 Cumposiziun e posiziun
@@ -507,54 +559,52 @@ d'in derschader singul sco er da duas substitutas u da dus substituts.
 Sche la derschadra singula u sch'il derschader singul na po betg vegnir remplazzà
 tras ina substituta u tras in substitut, designescha la dretgira chantunala ina
 substituziun extraordinaria.
+
+10
+
+173.000
 3
+
 La dretgira chantunala da mesiras repressivas è independenta areguard la materia.
 En quai che reguarda l'administraziun e l'actuariat è ella integrada en la dretgira
-districtuala.
+regiunala. *
 Art. 34
 Designaziun
 1
 Sin proposta da la dretgira chantunala designescha il cussegl grond las
 commembras ed ils commembers da la dretgira chantunala da mesiras repressivas or
 dal circul da las commembras e dals commembers en uffizi cumplain e principal da
-las dretgiras districtualas, e quai per ina perioda da 4 onns.
+las dretgiras regiunalas, e quai per ina perioda da 4 onns. *
 2
 La cumposiziun da la dretgira chantunala da mesiras repressivas sto vegnir
 annunziada a l'autoritad da surveglianza e sto vegnir publitgada uffizialmain.
 3
 La lavur per la dretgira chantunala da mesiras repressivas vegn resguardada cun
-fixar las resursas persunalas per la dretgira districtuala respectiva.
+fixar las resursas persunalas per la dretgira regiunala respectiva. *
 
-3.3. DRETGIRAS DISTRICTUALAS
-Art. 35
-District
-1
-Il district ha la capacitad giuridica e l'abilitad d'agir en il sectur da sias
-cumpetenzas da giurisdicziun e da las incumbensas ch'èn vegnidas surdadas ad el
-tras la lescha.
+3.3. DRETGIRAS REGIUNALAS *
+Art. 35 *
+
+…
+
 Art. 36
 Cumposiziun
 1
-Las dretgiras districtualas sa cumponan d'ina presidenta u d'in president en uffizi
+Las dretgiras regiunalas sa cumponan d'ina presidenta u d'in president en uffizi
 cumplain, d'ina vicepresidenta u d'in vicepresident en uffizi principal sco er dad otg
-derschadras e derschaders en uffizi accessoric.
+derschadras e derschaders en uffizi accessoric. *
 2
-Las dretgiras districtualas da l'Alvra, da l'En e da la Moesa sa cumponan
-mintgamai d'ina presidenta u d'in president en uffizi cumplain e dad otg derschadras
-e derschaders en uffizi accessoric. *
+Las dretgiras regiunalas da l'Alvra, da l'Engiadina bassa/Val Müstair e da la Moesa
+sa cumponan mintgamai d'ina presidenta u d'in president en uffizi cumplain e dad
+otg derschadras e derschaders en uffizi accessoric. *
 3
-La dretgira districtuala dal Bernina sa cumpona d'ina presidenta u d'in president en
+La dretgira regiunala dal Bernina sa cumpona d'ina presidenta u d'in president en
 uffizi principal e dad otg derschadras e derschaders en uffizi accessoric. *
-
-10
-
-173.000
 4
-
-La dretgira districtuala da la Plessur sa cumpona d'ina presidenta u d'in president e
+La dretgira regiunala da la Plessur sa cumpona d'ina presidenta u d'in president e
 d'ina vicepresidenta u d'in vicepresident en uffizi cumplain, d'ina derschadra u d'in
 derschader en uffizi principal sco er dad otg derschadras e derschaders en uffizi
-accessoric.
+accessoric. *
 5
 Per mintga dretgira fixescha la dretgira chantunala il grad d'occupaziun:
 a)
@@ -565,6 +615,10 @@ da las derschadras e dals derschaders en uffizi principal.
 6
 Sche la lavur tar la dretgira chantunala da mesiras repressivas pretenda quai, po la
 dretgira chantunala midar in uffizi principal en in uffizi cumplain.
+
+11
+
+173.000
 Art. 37
 Elecziun
 1
@@ -579,26 +633,26 @@ d)
 las ulteriuras derschadras ed ils ulteriurs derschaders.
 2
 Las vicepresidentas ed ils vicepresidents en uffizi accessoric vegnan elegids tras las
-dretgiras districtualas or dal ravugl da las derschadras e dals derschaders en uffizi
-accessoric.
+dretgiras regiunalas or dal ravugl da las derschadras e dals derschaders en uffizi
+accessoric. *
 Art. 38
 Occupaziuns accessoricas
 1
-Per commembras e per commembers da las dretgiras districtualas en uffizi
-cumplain vegnan applitgadas las disposiziuns davart las occupaziuns accessoricas
-per derschadras e per derschaders da la dretgira chantunala e da la dretgira
-administrativa.
+Per commembras e per commembers da las dretgiras regiunalas en uffizi cumplain
+vegnan applitgadas las disposiziuns davart las occupaziuns accessoricas per
+derschadras e per derschaders da la dretgira chantunala e da la dretgira
+administrativa. *
 2
-Commembras e commembers da las dretgiras districtualas en uffizi principal na
+Commembras e commembers da las dretgiras regiunalas en uffizi principal na
 dastgan exequir naginas occupaziuns accessoricas che pudessan disfavurisar
 l'execuziun da l'uffizi u l'independenza e la reputaziun da la dretgira. Activitads da
 gudogn independentas e dependentas ston vegnir annunziadas a l'autoritad da
-surveglianza.
+surveglianza. *
 Art. 39
 Chombras ed occupaziun
 1
-Mintga dretgira districtuala nominescha ina chombra civila ed ina chombra penala
-e communitgescha publicamain sia cumposiziun.
+Mintga dretgira regiunala nominescha ina chombra civila ed ina chombra penala e
+communitgescha publicamain sia cumposiziun. *
 2
 Las chombras decidan per regla en ina cumposiziun da trais derschadras e
 derschaders.
@@ -609,19 +663,20 @@ e derschaders.
 4
 En tscherts secturs po la lescha prevair ina cumposiziun da tschintg ubain ina
 cumpetenza da derschadra singula u da derschader singul.
-11
-
-173.000
 Art. 40
 Substituziun
 1
 Las derschadras ed ils derschaders èn obligads da far substituziun en l'autra
 chombra. La dretgira regla la substituziun.
 2
-Sch'i n'è betg pussaivel d'occupar ina dretgira districtuala cun sias atgnas
-derschadras e cun ses agens derschaders, po la dretgira chantunala la cumplettar cun
-derschadras e cun derschaders d'ina dretgira vischina u declerar in'autra dretgira sco
-cumpetenta.
+Sch'i n'è betg pussaivel d'occupar ina dretgira regiunala cun sias atgnas derschadras
+e cun ses agens derschaders, po la dretgira chantunala la cumplettar cun derschadras
+e cun derschaders d'ina dretgira vischina u declerar in'autra dretgira sco
+cumpetenta. *
+
+12
+
+173.000
 Art. 41
 Incumbensas presidialas
 1
@@ -631,13 +686,14 @@ derschadra u ad in auter derschader.
 Art. 42
 Administraziun giudiziala
 1
-Mintga dretgira districtuala nominescha ina cumissiun administrativa che consista
-da tschintg commembras e commembers e ch'è – cun resalva da disposiziuns
+Mintga dretgira regiunala nominescha ina cumissiun administrativa che consista da
+tschintg commembras e commembers e ch'è – cun resalva da disposiziuns
 divergentas – cumpetenta per elecziuns, per dumondas dal dretg da persunal e per
-ulteriuras fatschentas da l'administraziun giudiziala.
+ulteriuras fatschentas da l'administraziun giudiziala. *
 2
-Cunter decisiuns dal dretg da persunal po vegnir fatg recurs tar la dretgira
-chantunala.
+Suenter avair tadlà las dretgiras regiunalas po la dretgira chantunala prevair en
+in'ordinaziun cumpetenzas singulas da la presidenta u dal president da la dretgira
+regiunala per chaussas subordinadas. *
 Art. 43
 Actuariat
 1
@@ -651,105 +707,67 @@ dretgira administrativa en uffizi cumplain e principal.
 3
 La presidenta u il president decida, sch'i duajan vegnir incumbensads actuaras ed
 actuars ad hoc.
-Art. 44
-Posiziun e salarisaziun
-1
-La salarisaziun da las presidentas e dals presidents, da las vicepresidentas e dals
-vicepresidents en uffizi cumplain e principal sco er da las derschadras e dals
-derschaders en uffizi principal sa drizza tenor il dretg chantunal da persunal.
-Areguard la relaziun d'engaschament valan las medemas disposiziuns sco per las
-derschadras e per ils derschaders da la dretgira chantunala e da la dretgira
-administrativa.
+Art. 44 *
 
-12
-
-173.000
-2
-
-En il rom dal dretg chantunal fixeschan las dretgiras districtualas las
-indemnisaziuns da las vicepresidentas e dals vicepresidents en uffizi accessoric, da
-las ulteriuras derschadras e dals ulteriurs derschaders sco er da las actuaras e dals
-actuars en uffizi accessoric.
-3
-Las relaziuns da salarisaziun e d'engaschament da las actuaras e dals actuars en
-uffizi cumplain e principal sco er dal persunal da chanzlia sa drizzan tenor il dretg
-chantunal da persunal.
-4
-Sin basa da propostas correspundentas da l'uffizi chantunal da persunal e suenter
-avair tadlà las dretgiras districtualas classifitgescha la dretgira chantunala las plazzas
-en las classas da salari tenor il dretg chantunal da persunal. En in'ordinaziun regla
-ella las cumpetenzas, la procedura sco er ulteriurs detagls.
-5
-La prevenziun professiunala da las commembras e dals commembers en uffizi
-cumplain e principal sco er da tut las collavuraturas e da tut ils collavuraturs sa
-drizza tenor il dretg da la cassa da pensiun chantunala.
+…
 
 4. Autoritads da mediaziun
 4.1. UFFIZI DA MEDIAZIUN
 Art. 45
 Dumber e posiziun
 1
-Sco autoritad da mediaziun exista en mintga district in uffizi da mediaziun.
+Sco autoritad da mediaziun exista en mintga regiun in uffizi da mediaziun. *
 2
 L'uffizi da mediaziun è independent areguard la materia. En quai che reguarda
-l'administraziun è el integrà en la dretgira districtuala. Ils detagls vegnan reglads da
-l'uffizi da mediaziun e da la dretgira districtuala en ina cunvegna.
+l'administraziun è el integrà en la dretgira regiunala. Ils detagls vegnan reglads da
+l'uffizi da mediaziun e da la dretgira regiunala en ina cunvegna. *
 Art. 46
 Cumposiziun ed elecziun
 1
-La dretgira districtuala elegia ina mediatura u in mediatur ed ina substituta u in
-substitut per ina perioda d'uffizi da 4 onns.
+La dretgira regiunala elegia ina mediatura u in mediatur ed ina substituta u in
+substitut per ina perioda d'uffizi da 4 onns. *
+13
+
+173.000
 2
+
 Elecziuns cumplementaras durant la perioda d'uffizi èn pussaivlas.
-3
-La dretgira districtuala publitgescha uffizialmain las plazzas che vegnan libras.
+La dretgira regiunala publitgescha uffizialmain las plazzas ch'èn d'occupar. *
 4
 La cumposiziun da l'uffizi da mediaziun sto vegnir annunziada a l'autoritad da
 surveglianza e sto vegnir publitgada uffizialmain.
+3
+
 Art. 47
 Premissas d'elegibladad ed occupaziuns accessoricas
 1
 Las mediaturas ed ils mediaturs han la qualificaziun persunala necessaria.
 2
-En districts plurilings sto vegnir tegnì quint d'enconuschientschas adequatas da las
-linguas uffizialas u ch'ellas sajan represchentadas adequatamain.
+En regiuns plurilinguas sto vegnir tegnì quint d'enconuschientschas adequatas da
+las linguas uffizialas u ch'ellas sajan represchentadas adequatamain. *
 3
 Las mediaturas ed ils mediaturs na dastgan betg pratitgar in'activitad che pudess
 metter en privel l'independenza da l'autoritad da mediaziun.
-
-13
-
-173.000
 Art. 48
 Substituziun
 1
 Sche la mediatura u sch'il mediatur na po betg vegnir remplazzà tras la substituta u
-tras il substitut, designescha la dretgira districtuala ina substituziun extraordinaria.
-Art. 49
-Posiziun e salarisaziun
-1
-Las relaziuns da salarisaziun e d'engaschament sco er la prevenziun professiunala
-sa drizzan tenor il dretg chantunal da persunal respectivamain tenor il dretg
-chantunal davart la cassa da pensiun. Resalvadas restan disposiziuns divergentas en
-questa lescha.
-2
-Sin basa da propostas correspundentas da l'uffizi chantunal da persunal e suenter
-avair tadlà las dretgiras districtualas classifitgescha la dretgira chantunala las plazzas
-en las classas da salari tenor il dretg chantunal da persunal u prevesa ina
-indemnisaziun tenor diarias. En in'ordinaziun regla ella las cumpetenzas, la
-procedura sco er ulteriurs detagls.
+tras il substitut, designescha la dretgira regiunala ina substituziun extraordinaria. *
+Art. 49 *
+
+…
+
 Art. 50
 Actuariat e chanzlia
 1
-La dretgira districtuala determinescha la concepziun organisatorica fundamentala
-da l'actuariat e da la chanzlia suenter avair tadlà l'uffizi da mediaziun.
+La dretgira regiunala determinescha la concepziun organisatorica fundamentala da
+l'actuariat e da la chanzlia suenter avair tadlà l'uffizi da mediaziun. *
 2
 Uschenavant che las lavurs d'actuariat e da chanzlia n'èn betg chaussa da las
-emploiadas e dals emploiads da la dretgira districtuala, è l'uffizi da mediaziun
-cumpetent per l'elecziun.
+emploiadas e dals emploiads da la dretgira regiunala, è l'uffizi da mediaziun
+cumpetent per l'elecziun. *
 3
-Las cundiziuns da salarisaziun e d'engaschament sa drizzan tenor las disposiziuns
-davart las dretgiras districtualas.
+…*
 
 4.2. AUTORITAD DA MEDIAZIUN PER DUMONDAS DA
 LOCAZIUN
@@ -757,31 +775,33 @@ Art. 51
 Dumber e posiziun
 1
 Per dispitas che resultan tras la locaziun e tras la fittanza da locals d'abitar e da
-fatschenta ha mintga district in'autoritad da mediaziun.
+fatschenta ha mintga regiun in'autoritad da mediaziun. *
 2
 L'autoritad da mediaziun per dumondas da locaziun è independenta areguard la
 materia. En quai che reguarda l'administraziun è ella integrada en la dretgira
-districtuala.
+regiunala. *
 Art. 52
 Cumposiziun
 1
 L'autoritad da mediaziun per dumondas da locaziun sa cumpona:
 a)
 da la mediatura u dal mediatur (presidi);
-b)
-da mintgamai ina represchentanza da la partida da las locatarias e dals
-locataris sco er da la partida da las locaturas e dals locaturs;
-c)
-da mintgamai ina substituta u in substitut.
 14
 
 173.000
+b)
+c)
+
+da mintgamai ina represchentanza da la partida da las locatarias e dals
+locataris sco er da la partida da las locaturas e dals locaturs;
+da mintgamai ina substituta u in substitut.
+
 Art. 53
 Elecziun
 1
-La dretgira districtuala elegia la represchentanza e la substituziun da la partida da
-las locatarias e dals locataris sco er da la partida da las locaturas e dals locaturs per
-ina perioda d'uffizi da 4 onns.
+La dretgira regiunala elegia la represchentanza e la substituziun da la partida da las
+locatarias e dals locataris sco er da la partida da las locaturas e dals locaturs per ina
+perioda d'uffizi da 4 onns. *
 2
 Elecziuns cumplementaras durant la perioda d'uffizi èn pussaivlas.
 3
@@ -794,30 +814,24 @@ Art. 54
 Substituziun
 1
 Sche l'autoritad da mediaziun per dumondas da locaziun na po betg vegnir
-cumplettada cun ina substituziun elegida, designescha la dretgira districtuala ina
-substituziun extraordinaria.
-Art. 55
-Posiziun e salarisaziun
-1
-La posiziun e la salarisaziun da las commembras e dals commembers da l'autoritad
-da mediaziun per dumondas da locaziun sa drizzan tenor las disposiziuns per las
-derschadras e per ils derschaders da las dretgiras districtualas en uffizi accessoric.
-Resalvadas restan disposiziuns divergentas en questa lescha.
-2
-La dretgira chantunala regla ils detagls en in'ordinaziun.
+cumplettada cun ina substituziun elegida, designescha la dretgira regiunala ina
+substituziun extraordinaria. *
+Art. 55 *
+
+…
+
 Art. 56
 Actuariat e chanzlia
 1
-La dretgira districtuala determinescha la concepziun organisatorica fundamentala
-da l'actuariat e da la chanzlia.
+La dretgira regiunala determinescha la concepziun organisatorica fundamentala da
+l'actuariat e da la chanzlia. *
 2
 Uschenavant che las lavurs d'actuariat e da chanzlia n'èn betg chaussa da las
-emploiadas e dals emploiads da la dretgira districtuala, è l'autoritad da mediaziun
-per dumondas da locaziun cumpetenta per l'elecziun. Ella regla l'organisaziun da la
-cussegliaziun giuridica tenor il dretg federal.
+emploiadas e dals emploiads da la dretgira regiunala, è l'autoritad da mediaziun per
+dumondas da locaziun cumpetenta per l'elecziun. Ella regla l'organisaziun da la
+cussegliaziun giuridica tenor il dretg federal. *
 3
-Las cundiziuns da salarisaziun e d'engaschament sa drizzan tenor las disposiziuns
-davart las dretgiras districtualas.
+…*
 
 4.3. AUTORITAD DA MEDIAZIUN PER DUMONDAS
 D'EGUALITAD
@@ -826,6 +840,7 @@ Dumber e posiziun
 1
 Per dispitas tenor la lescha d'egualitad 1) exista in'autoritad chantunala da
 mediaziun.
+
 1)
 
 CS 151.1
@@ -837,7 +852,7 @@ CS 151.1
 
 L'autoritad da mediaziun per dumondas d'egualitad è independenta areguard la
 materia. En quai che reguarda l'administraziun è ella integrada en la dretgira
-districtuala da la Plessur.
+regiunala da la Plessur. *
 Art. 58
 Cumposiziun
 1
@@ -869,22 +884,10 @@ Substituziun
 Sche l'autoritad da mediaziun per dumondas da d'egualitad na po betg vegnir
 cumplettada cun ina substituziun elegida, designescha la dretgira chantunala ina
 substituziun extraordinaria.
-Art. 61
-Posiziun e salarisaziun
-1
-La posiziun e la salarisaziun da las commembras e dals commembers da l'autoritad
-da mediaziun per dumondas d'egualitad sa drizzan tenor las disposiziuns per las
-derschadras e per ils derschaders da las dretgiras districtualas en uffizi accessoric.
-2
-La dretgira chantunala regla ils detagls en in'ordinaziun 1).
+Art. 61 *
 
-1)
+…
 
-16
-
-DG 173.600
-
-173.000
 5. Surveglianza e surveglianza suprema
 5.1. DISPOSIZIUNS GENERALAS
 Art. 62
@@ -897,6 +900,9 @@ En dumondas da la giurisdicziun na dastgan ni las instanzas giudizialas
 surordinadas ni autoritads administrativas far prescripziuns u dar instrucziuns a las
 dretgiras ed a las autoritads da mediaziun. Exceptadas da quai èn decisiuns da refusa
 en ina procedura da meds legals.
+16
+
+173.000
 Art. 63
 Cumpetenzas
 1
@@ -932,35 +938,34 @@ destituziun da l'uffizi.
 2
 La responsabladad civila e penala resta resalvada.
 
+17
+
+173.000
 5.2. SURVEGLIANZA DA LA DRETGIRA CHANTUNALA
 Art. 65
 Princip
 1
 La dretgira chantunala sa lascha rapportar annualmain davart l'activitad da tut las
 partiziuns da la giurisdicziun civila e penala.
-17
-
-173.000
 2
-
 Ella surveglia l'andament da lur fatschentas en moda adattada e po dar instrucziuns
 generalas ad ellas.
 Art. 66
 Recurs da surveglianza
 1
-Recurs da surveglianza cunter ina dretgira districtuala, cunter in'autoritad da
+Recurs da surveglianza cunter ina dretgira regiunala, cunter in'autoritad da
 mediaziun u cunter la dretgira chantunala da mesiras repressivas sco er cunter lur
 commembras e cunter lur commembers ston vegnir inoltrads a la dretgira
-chantunala.
+chantunala. *
 2
 Per la procedura da recurs valan dal rest las disposiziuns da la lescha davart la
 giurisdicziun administrativa1).
 Art. 67
 Cumpetenza
 1
-La dretgira cumplessiva è cumpetenta per conclus, cun ils quals derschadras e
-derschaders dals districts sco er commembras e commembers da l'autoritad da
-mediaziun vegnan suspendids temporarmain u destituids da lur uffizi.
+La dretgira cumplessiva è cumpetenta per conclus, cun ils quals commembras e
+commembers da las dretgiras regiunalas sco er da las autoritads da mediaziun
+vegnan suspendids temporarmain u destituids da lur uffizi. *
 2
 Las ulteriuras fatschentas da la surveglianza giudiziala po la dretgira delegar tras
 in'ordinaziun ad in auter gremi entaifer la dretgira.
@@ -982,14 +987,6 @@ ulteriurs organs da la giurisdicziun ch'èn suttamess a sia surveglianza.
 4
 Ils dretgs spezials d'infurmaziun sa drizzan tenor la legislaziun davart il cussegl
 grond.
-Art. 69
-Cumpetenza
-1
-Il cussegl grond è cumpetent per mesiras disciplinaras, cun las qualas derschadras e
-derschaders chantunals vegnan suspendids temporarmain u destituids da lur uffizi.
-2
-Las ulteriuras mesiras disciplinaras pon vegnir pronunziadas da la cumissiun dal
-cussegl grond ch'è cumpetenta per la giustia.
 
 1)
 
@@ -998,6 +995,15 @@ cussegl grond ch'è cumpetenta per la giustia.
 DG 370.100
 
 173.000
+Art. 69
+Cumpetenza
+1
+Il cussegl grond è cumpetent per mesiras disciplinaras, cun las qualas derschadras e
+derschaders da la dretgira chantunala e da la dretgira administrativa vegnan
+suspendids temporarmain u destituids da lur uffizi. *
+2
+Las ulteriuras mesiras disciplinaras pon vegnir pronunziadas da la cumissiun dal
+cussegl grond ch'è cumpetenta per la giustia.
 Art. 70
 Recurs da surveglianza
 1
@@ -1011,13 +1017,21 @@ Finanzas e contabilitad
 Mintga dretgira maina las finanzas e la contabilitad tenor ils princips dal dretg
 chantunal da finanzas.
 2
-Suenter l'examinaziun tras la controlla chantunala da finanzas e sin proposta da
-quella approvescha la dretgira chantunala il preventiv ed il quint da las dretgiras
-districtualas.
+La dretgira chantunala examinescha ed approvescha il preventiv ed il quint da las
+dretgiras regiunalas. *
+2bis
+Lura examinescha la controlla chantunala da finanzas ils preventivs ed ils quints
+da las dretgiras regiunalas sco er da la dretgira chantunala e da la dretgira
+administrativa per mauns da la cumissiun da gestiun dal cussegl grond. *
 3
-Ella regla ils detagls davart las finanzas e la contabilitad da las dretgiras
-districtualas en in'ordinaziun. L'emprim ston vegnir tadlads il departament ch'è
-cumpetent per las finanzas, la controlla da finanzas e las dretgiras districtualas.
+La dretgira chantunala regla ils detagls davart las finanzas e la contabilitad da las
+dretgiras regiunalas e da las autoritads da mediaziun en in'ordinaziun. L'emprim ston
+vegnir tadlads il departament ch'è cumpetent per las finanzas, la controlla da
+finanzas sco er las dretgiras regiunalas e las autoritads da mediaziun. *
+4
+En cunvegnientscha cun il departament ch'è cumpetent per las finanzas pon la
+dretgira chantunala e la dretgira administrativa surdar a l'administraziun da finanzas
+cunter indemnisaziun incumbensas dals fatgs da finanzas e da contabilitad. *
 Art. 72
 Custs da dretgira
 1
@@ -1030,13 +1044,13 @@ Davart l'adossament dals custs sto vegnir decidì en las sentenzias ed en ils co
 Ils chastis pecuniars e las multas che vegnan pronunziads da las autoritads
 giudizialas e da las autoritads da mediaziun crodan en la cassa da la dretgira ch'è
 cumpetenta en l'emprima instanza.
-Art. 73
-Surpigliada dals custs
-1
-Uschenavant ch'ils custs da la giurisdicziun na vegnan betg cuvrids tras ils custs da
-dretgira, tras chastis pecuniars, tras multas e tras eventualas autras entradas, van els
-a donn e cust dal chantun.
+Art. 73 *
 
+…
+
+19
+
+173.000
 7. Disposiziuns finalas
 Art. 74
 Aboliziun da relaschs
@@ -1046,77 +1060,67 @@ giudiziala dals 31 d'avust 20061).
 2
 Sche relaschs vertents renvieschan a disposiziuns che vegnan abolidas tras questa
 lescha, vegnan applitgadas las disposiziuns correspundentas da questa lescha.
-1)
-
-CUL 2006, FUC 4554 e CUL 2007, FUC 1039; DG 173.000
-
-19
-
-173.000
 Art. 75
 Midada da relaschs
 1
-La midada da leschas vegn reglada en l'agiunta 1).
-Art. 76
+La midada da leschas vegn reglada en l'agiunta 2).
+Art. 76 *
+
+…
+
+Art. 76a *
 Disposiziuns transitoricas
 1
-Las commembras ed ils commembers da las dretgiras districtualas restan en uffizi
-en lur funcziun vertenta er en cas d'ina midada dal grad d'occupaziun, fin che la
-perioda d'uffizi va a fin, cun resalva da las suandantas excepziuns:
-a)
-la dretgira districtuala po reparter augments dal grad d'occupaziun dal
-vicepresidi sin pliras commembras e sin plirs commembers da la dretgira
-districtuala, e quai cun il consentiment da la dretgira chantunala e fin a la
-scadenza da la perioda d'uffizi;
-b)
-la dretgira districtuala da la Plessur elegia la derschadra u il derschader en
-uffizi principal per il rest da la perioda d'uffizi or dal ravugl da las derschadras
-e dals derschaders en uffizi accessoric. Ella po reparter l'augment dal grad
-d'occupaziun sin pliras commembras e sin plirs commembers da la dretgira
-districtuala, e quai cun il consentiment da la dretgira chantunala e fin a la
-scadenza da la perioda d'uffizi;
-c)
-las disposiziuns davart las occupaziuns accessoricas valan per il nov grad
-d'occupaziun a partir dal mument che questa lescha entra en vigur 2);
-d)
-per elecziuns cumplementaras valan las disposiziuns da questa lescha;
-e)
-midadas areguard il dumber da derschadras e da derschaders survegnan lur
-vigur legala pir per la proxima perioda d'uffizi.
+Las valurs da facultad e las obligaziuns ch'èn avant maun il mument da la
+schliaziun da las dretgiras districtualas passan – cun resalva da l'alinea 2 – senza
+indemnisaziun al chantun.
 2
-Cun resalva da las suandantas excepziuns restan las commembras ed ils
-commembers da las autoritads da mediaziun per dumondas da locaziun en uffizi fin
-a la scadenza da la perioda d'uffizi tenor il dretg vertent:
-a)
-la perioda d'uffizi da la parsura u dal parsura vegn scursanida als 31 da
-december 2010;
-b)
-per novas elecziuns e per elecziuns cumplementaras valan las disposiziuns da
-questa lescha.
+Cun l'entrada en vigur da questa lescha passan ils bains immobigliars ed ils dretgs
+reals limitads, ch'èn en proprietad dals districts e da las corporaziuns regiunalas e
+che vegnan duvrads per ademplir las incumbensas da las dretgiras regiunalas, al
+chantun, che surpiglia cun quai er las obligaziuns e paja ina indemnisaziun adequata.
+L'inscripziun en il register funsil vegn fatga gratuitamain sin annunzia dal chantun.
 3
-L'elecziun da las commembras e dals commembers dals uffizis da mediaziun e da
-l'autoritad da mediaziun per dumondas d'egualitad sco er da la dretgira chantunala da
-mesiras repressivas sa drizza tenor questa lescha. L'emprima perioda d'uffizi da
-questas autoritads dura dal 1. da schaner 2011 fin ils 31 da december 2012.
+Ils contracts da lavur ch'existan il mument da l'entrada en vigur da questa lescha
+tranter las dretgiras districtualas respectivamain tranter las autoritads da mediaziun e
+lur collavuraturas e collavuraturs ston vegnir transferids entaifer 3 mais sin il nov
+patrun.
+4
+Cun l'entrada en vigur da questa lescha passan tut las cumpetenzas da las dretgiras
+districtualas a las dretgiras regiunalas.
+5
+Per proceduras ch'èn pendentas davant in'autoritad da mediaziun il mument che
+questa lescha entra en vigur, sa drizza la cumpetenza tenor il dretg nov, suenter che
+la procedura da mediaziun è terminada.
+6
+Per proceduras ch'èn pendentas davant ina dretgira il mument che questa lescha
+entra en vigur, resta la cumpetenza la medema, fin che la procedura è liquidada cun
+vigur legala.
 Art. 77
 Referendum ed entrada en vigur
 1
 Questa lescha è suttamessa al referendum facultativ 3).
-2
-La regenza fixescha il termin da l'entrada en vigur 4).
 1)
 2)
 3)
 
-4)
-
 20
 
+CUL 2006, FUC 4554 e CUL 2007, FUC 1039; DG 173.000
 L'agiunta n'è betg cuntegnida en il DG. Vesair FUC 2010, 2575 ss.
-1. da schaner 2011
 Il termin da referendum è scadì ils 29 da settember 2009. Entaifer quest termin n'èn vegnids
 inoltrads nagins referendums.
+
+173.000
+2
+
+4)
+
+La regenza fixescha il termin da l'entrada en vigur 4).
+
 messa en vigur cun CR dals 21 da december 2010 per il 1. da schaner 2011
+
+21
 
 173.000
 
@@ -1128,6 +1132,63 @@ Conclus
 15-12-2015
 15-12-2015
 15-12-2015
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+
+22
 
 Entrada en vigur
 01-01-2011
@@ -1136,6 +1197,61 @@ Entrada en vigur
 01-01-2016
 01-01-2016
 01-01-2016
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
 
 Element
 relasch
@@ -1144,6 +1260,61 @@ Art. 36 al. 3
 Art. 20 al. 3
 Art. 21 al. 1
 Art. 21 al. 1bis
+Art. 3 al. 2
+Art. 6 al. 2, c)
+Art. 6 al. 2, d)
+Art. 6 al. 2, e)
+Art. 6 al. 3
+Art. 8a
+Art. 8b
+Art. 8c
+Art. 13 al. 3
+Art. 15 al. 5
+Art. 19 al. 3
+Art. 22 al. 4
+Art. 24
+Art. 29
+Art. 32
+Art. 32 al. 2
+Art. 33 al. 3
+Art. 34 al. 1
+Art. 34 al. 3
+Titel 3.3.
+Art. 35
+Art. 36 al. 1
+Art. 36 al. 2
+Art. 36 al. 3
+Art. 36 al. 4
+Art. 37 al. 2
+Art. 38 al. 1
+Art. 38 al. 2
+Art. 39 al. 1
+Art. 40 al. 2
+Art. 42 al. 1
+Art. 42 al. 2
+Art. 44
+Art. 45 al. 1
+Art. 45 al. 2
+Art. 46 al. 1
+Art. 46 al. 3
+Art. 47 al. 2
+Art. 48 al. 1
+Art. 49
+Art. 50 al. 1
+Art. 50 al. 2
+Art. 50 al. 3
+Art. 51 al. 1
+Art. 51 al. 2
+Art. 53 al. 1
+Art. 54 al. 1
+Art. 55
+Art. 56 al. 1
+Art. 56 al. 2
+Art. 56 al. 3
+Art. 57 al. 2
+Art. 61
+Art. 66 al. 1
+Art. 67 al. 1
 
 Modificaziun
 emprima versiun
@@ -1152,53 +1323,541 @@ midada
 midada
 midada
 integraziun
+midada
+midada
+midada
+midada
+midada
+integraziun
+integraziun
+integraziun
+midada
+integraziun
+midada
+midada
+aboliziun
+aboliziun
+midada dal titel
+aboliziun
+midada
+midada
+midada
+midada
+aboliziun
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+aboliziun
+midada
+midada
+midada
+midada
+midada
+midada
+aboliziun
+midada
+midada
+aboliziun
+midada
+midada
+midada
+midada
+aboliziun
+midada
+midada
+aboliziun
+midada
+aboliziun
+midada
+midada
 
 Publicaziun en la CUL
 2015-051
 2015-051
 2015-051
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
 
-21
+173.000
+Conclus
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+
+Entrada en vigur
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+
+Element
+Art. 69 al. 1
+Art. 71 al. 2
+Art. 71 al. 2bis
+Art. 71 al. 3
+Art. 71 al. 4
+Art. 73
+Art. 76
+Art. 76a
+
+Modificaziun
+midada
+midada
+integraziun
+midada
+integraziun
+aboliziun
+aboliziun
+integraziun
+
+Publicaziun en la CUL
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+
+23
 
 173.000
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 3 al. 2
+Art. 6 al. 2, c)
+Art. 6 al. 2, d)
+Art. 6 al. 2, e)
+Art. 6 al. 3
+Art. 8a
+Art. 8b
+Art. 8c
+Art. 13 al. 3
+Art. 15 al. 5
+Art. 19 al. 3
 Art. 20 al. 3
 Art. 21 al. 1
 Art. 21 al. 1bis
+Art. 22 al. 4
+Art. 24
+Art. 29
+Art. 32
+Art. 32 al. 2
+Art. 33 al. 3
+Art. 34 al. 1
+Art. 34 al. 3
+Titel 3.3.
+Art. 35
+Art. 36 al. 1
+Art. 36 al. 2
 Art. 36 al. 2
 Art. 36 al. 3
+Art. 36 al. 3
+Art. 36 al. 4
+Art. 37 al. 2
+Art. 38 al. 1
+Art. 38 al. 2
+Art. 39 al. 1
+Art. 40 al. 2
+Art. 42 al. 1
+Art. 42 al. 2
+Art. 44
+Art. 45 al. 1
+Art. 45 al. 2
+Art. 46 al. 1
+Art. 46 al. 3
+Art. 47 al. 2
+Art. 48 al. 1
+Art. 49
+Art. 50 al. 1
+Art. 50 al. 2
+Art. 50 al. 3
+Art. 51 al. 1
+Art. 51 al. 2
+Art. 53 al. 1
+Art. 54 al. 1
+Art. 55
+Art. 56 al. 1
+Art. 56 al. 2
+Art. 56 al. 3
+Art. 57 al. 2
+Art. 61
+Art. 66 al. 1
+Art. 67 al. 1
 
-22
+24
 
 Conclus
 16-06-2010
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
 15-12-2015
 15-12-2015
 15-12-2015
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
 04-12-2012
+02-02-2016
 04-12-2012
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
 
 Entrada en vigur
 01-01-2011
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
 01-01-2016
 01-01-2016
 01-01-2016
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
 01-01-2013
+01-01-2017
 01-01-2013
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
 
 Modificaziun
 emprima versiun
 midada
 midada
+midada
+midada
+midada
 integraziun
+integraziun
+integraziun
+midada
+integraziun
+midada
+midada
+midada
+integraziun
+midada
+aboliziun
+aboliziun
+midada dal titel
+aboliziun
+midada
+midada
+midada
+midada
+aboliziun
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+aboliziun
+midada
+midada
+midada
+midada
+midada
+midada
+aboliziun
+midada
+midada
+aboliziun
+midada
+midada
+midada
+midada
+aboliziun
+midada
+midada
+aboliziun
+midada
+aboliziun
 midada
 midada
 
 Publicaziun en la CUL
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
 2015-051
 2015-051
 2015-051
--
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+
+173.000
+Element
+Art. 69 al. 1
+Art. 71 al. 2
+Art. 71 al. 2bis
+Art. 71 al. 3
+Art. 71 al. 4
+Art. 73
+Art. 76
+Art. 76a
+
+Conclus
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+
+Entrada en vigur
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+
+Modificaziun
+midada
+midada
+integraziun
+midada
+integraziun
+aboliziun
+aboliziun
+integraziun
+
+Publicaziun en la CUL
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+
+25
