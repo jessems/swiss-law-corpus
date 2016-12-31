@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "613.000"
 title: "Polizeigesetz des Kantons Graubünden"
 lang: "it"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/43999/it"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/44000/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8176"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 613.000
 
 Legge sulla polizia del Cantone dei Grigioni (LPol)
-del 20 ottobre 2004 (stato 1 gennaio 2013)
+del 20 ottobre 2004 (stato 1 gennaio 2017)
 
 Il Gran Consiglio del Cantone dei Grigioni,
 visto l'art. 79 della Costituzione cantonale1), visto il messaggio del Governo del
@@ -260,20 +260,22 @@ Art. 16 *
 Intervento in caso di violenza domestica
 1
 La Polizia cantonale può decidere l'allontanamento immediato conformemente
-all'art. 28b capoverso 4 CC, per al massimo dieci giorni. La decisione va accompagnata da un'indicazione dei rimedi giuridici e:
+all'articolo 28b capoverso 4 CC, per al massimo dieci giorni. La decisione va accompagnata da un'indicazione dei rimedi giuridici e: *
 a)
 va consegnata in forma scritta alla persona allontanata e alla vittima, al più
 tardi dopo l'intervento;
 5
 
 613.000
-b) * va trasmessa al presidente del Tribunale distrettuale e, nel caso siano interessati dei minori, all'autorità di protezione dei minori, entro 24 ore;
+b) * va trasmessa al giudice unico presso il tribunale regionale, nel caso siano interessati dei minori, all'autorità di protezione dei minori, entro 24 ore;
 c)
 va trasmessa all'ufficio di consulenza per le persone che esercitano violenza
 insieme all'eventuale ulteriore documentazione necessaria.
 2
 Durante l'espulsione, la decisione della Polizia cantonale può essere impugnata per
-iscritto con ricorso al presidente del tribunale distrettuale. Nel ricorso si deve indicare con una breve motivazione quali sono i punti impugnati e quali le modifiche richieste. *
+iscritto con ricorso al giudice unico presso il tribunale regionale. Nel ricorso si deve
+indicare con una breve motivazione quali sono i punti impugnati e quali le modifiche
+richieste. *
 3
 La Polizia cantonale informa:
 a)
@@ -682,6 +684,9 @@ Decisione
 16.10.2010
 07.12.2011
 07.12.2011
+02.02.2016
+02.02.2016
+02.02.2016
 
 14
 
@@ -707,6 +712,9 @@ Entrata in vigore
 01.01.2011
 01.01.2013
 01.01.2013
+01.01.2017
+01.01.2017
+01.01.2017
 
 Elemento
 atto normativo
@@ -730,6 +738,9 @@ Titolo 11.
 Art. 1 cpv. 3
 Art. 14
 Art. 16 cpv. 1, b)
+Art. 16 cpv. 1
+Art. 16 cpv. 1, b)
+Art. 16 cpv. 2
 
 Cambiamento
 prima versione
@@ -753,6 +764,9 @@ introduzione
 modifica
 revisione totale
 modifica
+modifica
+modifica
+modifica
 
 Rimando AGS
 2010, 2491
@@ -772,7 +786,9 @@ Rimando AGS
 2010, 2407
 2010, 2407
 2010, 2407
--
+2016-001
+2016-001
+2016-001
 
 613.000
 
@@ -782,7 +798,10 @@ atto normativo
 Art. 1 cpv. 3
 Art. 14
 Art. 16
+Art. 16 cpv. 1
 Art. 16 cpv. 1, b)
+Art. 16 cpv. 1, b)
+Art. 16 cpv. 2
 Art. 16 cpv. 2
 Art. 22 cpv. 2
 Art. 26 cpv. 2
@@ -805,8 +824,11 @@ Decisione
 16.10.2010
 07.12.2011
 27.08.2009
+02.02.2016
 07.12.2011
+02.02.2016
 16.06.2010
+02.02.2016
 16.06.2010
 16.06.2010
 16.06.2010
@@ -828,8 +850,11 @@ Entrata in vigore
 01.01.2011
 01.01.2013
 01.01.2010
+01.01.2017
 01.01.2013
+01.01.2017
 01.01.2011
+01.01.2017
 01.01.2011
 01.01.2011
 01.01.2011
@@ -856,6 +881,9 @@ modifica
 modifica
 modifica
 modifica
+modifica
+modifica
+modifica
 introduzione
 introduzione
 introduzione
@@ -871,7 +899,10 @@ introduzione
 
 Rimando AGS
 2010, 2407
+2016-001
+2016-001
 2010, 2491
+2016-001
 2010, 2407
 2010, 2407
 2010, 2407
