@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/639"
 title: "Verordnung vom 20. September 2013 über das Informationssystem für Strafsachen des Bundesamts für Zoll und Grenzsicherheit (IStrV-BAZG)"
 short: "IStrV-BAZG"
 lang: "de"
-version: "2013-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/639/20131101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-639-20131101-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/639/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-639-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Eidgenössischen Zollverwaltung
 313.041
 
 (IStrV-EZV)
-vom 20. September 2013 (Stand am 1. November 2013)
+vom 20. September 2013 (Stand am 1. Januar 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 110 Absatz 3, 112 Absatz 5 und 130 des Zollgesetzes
@@ -63,7 +63,12 @@ mationssystem.
 2 Für die technische Umsetzung und den Betrieb ist im Auftrag der EZV das Bun-
 
 desamt für Informatik und Telekommunikation (BIT) verantwortlich.
+Art. 3
 
+Bearbeitungsreglement
+
+Die EZV erstellt ein Bearbeitungsreglement nach Artikel 21 der Verordnung vom
+14. Juni 19934 zum Bundesgesetz über den Datenschutz (VDSG).
 AS 2013 3361
 1
 SR 631.0
@@ -71,18 +76,14 @@ SR 631.0
 SR 313.0
 3
 SR 351.1
+4
+SR 235.11
 
 1
 
 313.041
-Art. 3
 
 Verwaltungsstrafrecht
-
-Bearbeitungsreglement
-
-Die EZV erstellt ein Bearbeitungsreglement nach Artikel 21 der Verordnung vom
-14. Juni 19934 zum Bundesgesetz über den Datenschutz.
 
 2. Abschnitt: Zweck und Inhalt des Informationssystems
 Art. 4
@@ -118,8 +119,6 @@ Inhalt des Informationssystems
 
 Das Informationssystem enthält Angaben über:
 
-4
-
 2
 
 a.
@@ -149,13 +148,8 @@ Verdächtigungen, Beschuldigungen und Bestrafungen;
 e.
 
 Straftaten (Ort, Datum und Zeit der Straftat, Art der Straftat, anwendbare
-Straftatbestände, Verfahrensart, Verkehrsart, Warenarten, verwendete Verkehrsmittel und Kontrollschilder, Verstecke, Bezeichnung und TarifnumSR 235.11
+Straftatbestände, Verfahrensart, Verkehrsart, Warenarten, verwendete Verkehrsmittel und Kontrollschilder, Verstecke, Bezeichnung und Tarifnummern der Waren, Herkunfts-, Versendungs-, Ursprungs- und Bestimmungsland, Bestimmungsort);
 
-Informationssystem für Strafsachen der EZV
-
-313.041
-
-mern der Waren, Herkunfts-, Versendungs-, Ursprungs- und Bestimmungsland, Bestimmungsort);
 f.
 
 beschlagnahmte Gegenstände und Beweismittel;
@@ -165,7 +159,11 @@ g.
 Amts- und Rechtshilfeersuchen (ersuchende Behörde, Datum, Gegenstand
 des Ersuchens, Art der Massnahmen);
 
+Informationssystem für Strafsachen der EZV. V
+
 h.
+
+313.041
 
 den Verlauf von Strafverfahren (Vorermittlungs- und Untersuchungsverfahren, Vollzug) und von Rechts- und Amtshilfeverfahren;
 
@@ -199,7 +197,11 @@ Grundsatz
 im Informationssystem gespeicherten Daten dürfen nur im Rahmen des
 Zwecks (Art. 4) abgefragt und bearbeitet werden.
 
-2 Das Informationssystem wird ausschliesslich durch die EZV benutzt.
+2 Das Informationssystem wird ausschliesslich durch die EZV benutzt. Die Polizei-
+
+verbindungsleute des Bundesamtes für Polizei (fedpol) haben, wenn sie im Ausland
+Aufgaben von Verbindungsleuten der EZV wahrnehmen, Zugriff auf das Informationssystem und dürfen die entsprechenden Daten bearbeiten, soweit dies für die
+Erfüllung der Aufgaben nach Artikel 4 Buchstaben a und b erforderlich ist.5
 3 Eine Vernetzung mit Informationssystemen ausserhalb der EZV ist nicht zulässig.
 
 Art. 7
@@ -220,6 +222,12 @@ der EZV einzuholen.
 Artikel 16 und 17 aufzubewahren und zu vernichten.
 4 Die EZV regelt die Einzelheiten im Bearbeitungsreglement.
 
+5
+
+Fassung gemäss Ziff. I 1 der V vom 23. Nov. 2016 über die gegenseitige Wahrnehmung
+von Aufgaben durch Polizeiverbindungsleute und Verbindungsleute der Eidgenössischen
+Zollverwaltung, in Kraft seit 1. Jan. 2017 (AS 2016 4525).
+
 3
 
 313.041
@@ -231,7 +239,7 @@ Datenaustausch mit anderen Informationssystemen
 
 Der automatisierte Austausch von Daten mit den Informationssystemen Finanzen
 und Rechnungswesen nach Anhang A 2 der Datenbearbeitungsverordnung für die
-EZV vom 4. April 20075 ist zulässig.
+EZV vom 4. April 20076 ist zulässig.
 Art. 9
 
 Statistik
@@ -260,7 +268,7 @@ Bst. a) die Daten nach Artikel 5 Buchstaben a, b, d–f und m anhand der Persona
 und Geburtsdatum) oder anhand des Kontrollschilds abfragen.
 4 Abfragen durch Zollstellen sind längstens möglich:
 
-5
+6
 
 4
 
@@ -281,7 +289,7 @@ Franken oder zu einer Freiheitsstrafe: bis fünf Jahre nach Verfahrensabschluss.
 
 SR 631.061
 
-Informationssystem für Strafsachen der EZV
+Informationssystem für Strafsachen der EZV. V
 
 Art. 11
 
@@ -317,9 +325,13 @@ Art. 13
 
 Übrige Dienste der EZV
 
-Die übrigen Dienste der EZV dürfen die Daten nach Artikel 5 Buchstaben a, b, d–g
+1 Die übrigen Dienste der EZV dürfen die Daten nach Artikel 5 Buchstaben a, b, d–g
+
 und m anhand der Personalien (Name, Name und Vorname, Name und Geburtsdatum, oder Name und Vorname und Geburtsdatum) oder anhand des Kontrollschilds abfragen, soweit dies zur Erfüllung ihrer Aufgaben im Rahmen von Artikel 4
 Buchstaben a und b erforderlich ist.
+2 Absatz 1 gilt auch für die Polizeiverbindungsleute von fedpol, wenn sie im Aus-
+
+land Aufgaben von Verbindungsleuten der EZV wahrnehmen.7
 
 5. Abschnitt: Datenschutz und Datensicherheit
 Art. 14
@@ -328,30 +340,33 @@ Rechte der betroffenen Personen
 
 1 Die Rechte der betroffenen Personen, insbesondere das Recht auf Auskunft, auf
 
-Berichtigung und auf Vernichtung der Daten, richten sich bei nicht hängigen Strafverfahren nach dem Bundesgesetz vom 19. Juni 19926 über den Datenschutz und
+Berichtigung und auf Vernichtung der Daten, richten sich bei nicht hängigen Strafverfahren nach dem Bundesgesetz vom 19. Juni 19928 über den Datenschutz und
 nach dem VStrR.
 2 Bei
 
 hängigen Strafverfahren richten sich diese Rechte nach Artikel 36 VStrR
 betreffend das Akteneinsichtsrecht.
 
-3 Bei Amtshilfeersuchen richten sich diese Rechte nach den Bestimmungen des
-
-Verwaltungsverfahrensgesetzes vom 20. Dezember 19687, bei Rechtshilfeersuchen
-nach denjenigen des Rechtshilfegesetzes vom 20. März 1981.
-
-6
 7
 
+8
+
+Eingefügt durch Ziff. I 1 der V vom 23. Nov. 2016 über die gegenseitige Wahrnehmung
+von Aufgaben durch Polizeiverbindungsleute und Verbindungsleute der Eidgenössischen
+Zollverwaltung, in Kraft seit 1. Jan. 2017 (AS 2016 4525).
 SR 235.1
-SR 172.021
 
 5
 
 313.041
-Art. 15
 
 Verwaltungsstrafrecht
+
+3 Bei Amtshilfeersuchen richten sich diese Rechte nach den Bestimmungen des
+
+Verwaltungsverfahrensgesetzes vom 20. Dezember 19689, bei Rechtshilfeersuchen
+nach denjenigen des Rechtshilfegesetzes vom 20. März 1981.
+Art. 15
 
 Berichtigung der Daten
 
@@ -404,20 +419,22 @@ Archivierung und Vernichtung der Daten
 
 1 Die Ablieferung von Daten aus dem Informationssystem ans Bundesarchiv richtet
 
-sich nach den Bestimmungen des Archivierungsgesetzes vom 26. Juni 19988.
+sich nach den Bestimmungen des Archivierungsgesetzes vom 26. Juni 199810.
 2 Die Daten werden nach Ablieferung ans Bundesarchiv vernichtet. Daten, die nicht
 
 ans Bundesarchiv übergeben werden, werden nach Ablauf der Aufbewahrungsfrist
 vernichtet.
 3 Die Datenübergabe ans Bundesarchiv kann in elektronischer Form erfolgen.
 
-8
+9
+10
 
 6
 
+SR 172.021
 SR 152.1
 
-Informationssystem für Strafsachen der EZV
+Informationssystem für Strafsachen der EZV. V
 
 Art. 18
 
@@ -425,10 +442,9 @@ Art. 18
 
 Datensicherheit
 
-1 Für die Gewährleistung der Datensicherheit gelten die Artikel 20 und 21 der Ver-
+1 Für die Gewährleistung der Datensicherheit gelten die Artikel 20 und 21 VDSG11
 
-ordnung vom 14. Juni 19939 zum Bundesgesetz über den Datenschutz und die
-Bestimmungen der Bundesinformatikverordnung vom 9. Dezember 201110.
+und die Bestimmungen der Bundesinformatikverordnung vom 9. Dezember 201112.
 2 Die Daten, Programme und dazugehörige Dokumentationen sind gegen unbefugtes
 
 Bearbeiten sowie gegen Zerstörung und Entwendung zu schützen. Sie müssen wieder hergestellt werden können.
@@ -445,7 +461,7 @@ Art. 19
 
 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 6. März 200011 über das Informationssystem der Eidgenössischen Zollverwaltung für Strafsachen wird aufgehoben.
+Die Verordnung vom 6. März 200013 über das Informationssystem der Eidgenössischen Zollverwaltung für Strafsachen wird aufgehoben.
 Art. 20
 
 Übergangsbestimmung
@@ -466,9 +482,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. November 2013 in Kraft.
 
-9
-10
 11
+12
+13
 
 SR 235.11
 SR 172.010.58
