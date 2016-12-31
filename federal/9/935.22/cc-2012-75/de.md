@@ -4,172 +4,102 @@ sr: "935.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/75"
 title: "Bundesgesetz vom 30. September 2011 über die Förderung von Innovation, Zusammenarbeit und Wissensaufbau im Tourismus"
 lang: "de"
-version: "2012-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/75/20120201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-75-20120201-de-pdf-a.pdf"
-format: "pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/75/20170101/de/xml/fedlex-data-admin-ch-eli-cc-2012-75-20170101-de-xml-2.xml"
+format: "akn"
 ---
 
-Bundesgesetz
-über die Förderung von Innovation,
-Zusammenarbeit und Wissensaufbau im Tourismus
-
 935.22
 
-vom 30. September 2011 (Stand am 1. Februar 2012)
+Bundesgesetz<br>über die Förderung von Innovation,<br>Zusammenarbeit und Wissensaufbau im Tourismus
+
+vom 30. September 2011 (Stand am 1. Januar 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf Artikel 103 der Bundesverfassung1,
-nach Einsicht in die Botschaft des Bundesrates vom 23. Februar 20112,
+
+gestützt auf Artikel 103 der Bundesverfassung[^1],<br>nach Einsicht in die Botschaft des Bundesrates vom 23. Februar 2011[^2],
+
 beschliesst:
-Art. 1
 
-Gegenstand
+###### Art. 1 Gegenstand
 
-Der Bund kann im Rahmen der bewilligten Kredite Finanzhilfen zur Förderung der
-Innovation, der Zusammenarbeit und des Wissensaufbaus im Tourismus gewähren.
-Art. 2
+Der Bund kann im Rahmen der bewilligten Kredite Finanzhilfen zur Förderung der Innovation, der Zusammenarbeit und des Wissensaufbaus im Tourismus gewähren.
 
-Unterstützte Vorhaben
+###### Art. 2 Unterstützte Vorhaben
 
-1 Der Bund kann Vorhaben unterstützen, mit denen folgende Ziele verfolgt werden:
+<sup>1</sup>
 
-a.
+Der Bund kann Vorhaben unterstützen, mit denen folgende Ziele verfolgt werden:
 
-die Entwicklung und Einführung neuer Produkte, Ausrüstungen und Vertriebskanäle;
+- a. die Entwicklung und Einführung neuer Produkte, Ausrüstungen und Vertriebskanäle;
+- b. die Verbesserung der bestehenden Dienstleistungen;
+- c. die Schaffung wettbewerbsfähiger Strukturen, die eine Steigerung der Effizienz ermöglichen;
+- d.[^3] die Verbesserung der Aus- und Weiterbildung.
 
-b.
+<sup>2</sup> Er konzentriert den grösseren Teil der Mittel auf wenige, bedeutende Vorhaben.
 
-die Verbesserung der bestehenden Dienstleistungen;
+###### Art. 3 Voraussetzungen
 
-c.
+<sup>1</sup>
 
-die Schaffung wettbewerbsfähiger Strukturen, die eine Steigerung der Effizienz ermöglichen;
+Vorhaben werden nur unterstützt, wenn sie:
 
-d.
+- a. zur Stärkung der Wettbewerbsfähigkeit der Schweiz als Tourismusland beitragen;
+- b. zu einer nachhaltigen Entwicklung des Tourismus beitragen; und
+- c. attraktive Beschäftigungsmöglichkeiten schaffen oder sichern.
 
-die Verbesserung der Aus- und Weiterbildung.
+<sup>2</sup>
 
-2 Er konzentriert den grösseren Teil der Mittel auf wenige, bedeutende Vorhaben.
+Vorhaben nach Absatz 1 werden zudem nur unterstützt, wenn sie:
 
-Art. 3
+- a. gesamtschweizerisch angelegt sind oder eine gesamtschweizerische Koordination verlangen; oder
+- b. regional oder lokal angelegt sind und den Kriterien von Modellvorhaben des Bundes entsprechen.
 
-Voraussetzungen
+<sup>3</sup> Vorhaben müssen auf überbetrieblicher Ebene geplant und umgesetzt werden.
 
-1 Vorhaben werden nur unterstützt, wenn sie:
+###### Art. 4 Auflage
 
-a.
+Die Vorhaben müssen innerhalb von sechs Monaten nach der Zusicherung der Finanzhilfe begonnen werden.
 
-zur Stärkung der Wettbewerbsfähigkeit der Schweiz als Tourismusland beitragen;
+###### Art. 5 Höhe und Art der Finanzhilfen
 
-b.
+<sup>1</sup> Der Bund kann Vorhaben mit einer Finanzhilfe bis zu 50 Prozent der anrechenbaren Kosten unterstützen. Die Finanzhilfe wird in Pauschalbeiträgen ausgerichtet.
 
-zu einer nachhaltigen Entwicklung des Tourismus beitragen; und
+<sup>2</sup> Können für ein Vorhaben auch andere Bundessubventionen beansprucht werden, so dürfen die gesamten Bundesmittel höchstens 50 Prozent der Gesamtkosten betragen.
 
-c.
+###### Art. 6 Verfahren
 
-attraktive Beschäftigungsmöglichkeiten schaffen oder sichern.
+<sup>1</sup> Gesuche um Finanzhilfe sind dem Staatssekretariat für Wirtschaft (SECO) einzureichen. Dieses holt die Stellungnahmen der unmittelbar betroffenen Kantone ein. Es kann zur Prüfung der Gesuche auch Sachverständige beiziehen.
 
-2 Vorhaben nach Absatz 1 werden zudem nur unterstützt, wenn sie:
+<sup>2</sup> Es entscheidet nach Konsultation der direkt betroffenen Bundesämter über die Gewährung der Finanzhilfen.
 
-a.
+###### Art. 7 Information und Evaluation
 
-gesamtschweizerisch angelegt sind oder eine gesamtschweizerische Koordination verlangen; oder
+<sup>1</sup> Das SECO fördert den Austausch von Informationen im Tourismus im Allgemeinen sowie über die unterstützten Vorhaben im Besonderen.
 
-AS 2012 501
-1
-SR 101
-2
-BBl 2011 2337
+<sup>2</sup> Es stellt die Evaluation der unterstützen Vorhaben sicher.
 
-1
+###### Art. 8 Finanzierung
 
-935.22
-b.
+Die Bundesversammlung legt die zur Verfügung stehenden Mittel alle vier Jahre als Verpflichtungskredit mit einfachem Bundesbeschluss fest.
 
-Dienstleistungsgewerbe
-
-regional oder lokal angelegt sind und den Kriterien von Modellvorhaben des
-Bundes entsprechen.
-
-3 Vorhaben müssen auf überbetrieblicher Ebene geplant und umgesetzt werden.
-
-Art. 4
-
-Auflage
-
-Die Vorhaben müssen innerhalb von sechs Monaten nach der Zusicherung der
-Finanzhilfe begonnen werden.
-Art. 5
-
-Höhe und Art der Finanzhilfen
-
-1 Der Bund kann Vorhaben mit einer Finanzhilfe bis zu 50 Prozent der anrechenba-
-
-ren Kosten unterstützen. Die Finanzhilfe wird in Pauschalbeiträgen ausgerichtet.
-2 Können für ein Vorhaben auch andere Bundessubventionen beansprucht werden,
-
-so dürfen die gesamten Bundesmittel höchstens 50 Prozent der Gesamtkosten betragen.
-Art. 6
-
-Verfahren
-
-1 Gesuche um Finanzhilfe sind dem Staatssekretariat für Wirtschaft (SECO) einzu-
-
-reichen. Dieses holt die Stellungnahmen der unmittelbar betroffenen Kantone ein. Es
-kann zur Prüfung der Gesuche auch Sachverständige beiziehen.
-2 Es entscheidet nach Konsultation der direkt betroffenen Bundesämter über die
-
-Gewährung der Finanzhilfen.
-Art. 7
-
-Information und Evaluation
-
-1 Das SECO fördert den Austausch von Informationen im Tourismus im Allgemei-
-
-nen sowie über die unterstützten Vorhaben im Besonderen.
-2 Es stellt die Evaluation der unterstützen Vorhaben sicher.
-
-Art. 8
-
-Finanzierung
-
-Die Bundesversammlung legt die zur Verfügung stehenden Mittel alle vier Jahre als
-Verpflichtungskredit mit einfachem Bundesbeschluss fest.
-Art. 9
-
-Berichterstattung
+###### Art. 9 Berichterstattung
 
 Der Bundesrat berichtet der Bundesversammlung über die Verwendung der gesprochenen finanziellen Mittel.
-Art. 10
 
-Vollzug
+###### Art. 10 Vollzug
 
 Der Bundesrat erlässt die Ausführungsbestimmungen.
 
-2
+###### Art. 11 Referendum und Inkrafttreten
 
-Förderung von Innovation, Zusammenarbeit und
-Wissensaufbau im Tourismus. BG
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-Art. 11
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-935.22
+Datum des Inkrafttretens: 1. Febr. 2012[^4]
 
-Referendum und Inkrafttreten
-
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten.
-
-Datum des Inkrafttretens: 1. Febr. 20123
-
-3
-
-BRB vom 30. Nov. 2011
-
-3
-
-935.22
-
-4
-
-Dienstleistungsgewerbe
+[^1]: SR 101
+[^2]: BBl 2011 2337
+[^3]: Die Änd. gemäss BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017, betrifft nur den französischen und den italienischen Text (AS 2016 689; BBl 2013 3729).
+[^4]: BRB vom 30. Nov. 2011
