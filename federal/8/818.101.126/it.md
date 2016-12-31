@@ -4,8 +4,8 @@ sr: "818.101.126"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/892"
 title: "Ordinanza del DFI del 1° dicembre 2015 sulla dichiarazione di osservazioni relative alle malattie trasmissibili dell'essere umano (ODMT)"
 lang: "it"
-version: "2016-03-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/892/20160305/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-892-20160305-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/892/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-892-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza del DFI
 sulla dichiarazione di osservazioni relative alle malattie
 trasmissibili dell’essere umano
-del 1° dicembre 2015 (Stato 5 marzo 2016)
+del 1° dicembre 2015 (Stato 1° gennaio 2017)
 
 Il Dipartimento federale dell’interno (DFI),
 visto l’articolo 19 dell’ordinanza del 29 aprile 20151 sulle epidemie (OEp),
@@ -387,9 +387,6 @@ della salute pubblica.
 
 6
 
-Informazioni sulla persona
-interessata
-
 – diagnosi e manifestazione
 – numero di persone interessate
 – diagnostica di laboratorio
@@ -399,7 +396,8 @@ disposta
 – misure
 – nome e indirizzo dell’istituzione eventualmente interessata
 
-Aggiornato dal n. I dell’O del DFI del 1° mar. 2016, in vigore dal 5 mar. 2016 (RU 2016 667).
+Informazioni sulla persona
+interessata
 
 Dichiarazione Commenti
 anche
@@ -412,6 +410,8 @@ che nel caso specifico
 non sono soggetti
 all’obbligo di dichiarazione o non vi sono
 soggetti entro 24 ore.
+
+Aggiornato dal n. I dell’O del DFI del 1° mar. 2016 (RU 2016 667) e dal n. II dell’O del DFI del 19 ott. 2016, in vigore da 1° gen. 2017 (RU 2016 3841).
 
 818.101.126
 
@@ -1061,6 +1061,20 @@ Lotta contro le malattie
 
 Osservazione
 
+Criteri di dichiarazione
+
+18 Haemophilus Referto positivo delle
+influenzae,
+analisi di laboratorio*
+malattia invasiva
+
+19 Epatite A
+
+14
+
+Referto positivo delle
+analisi di laboratorio
+
 Termine
 Informazioni sull’osservazione soggetta
 di dichiaraall’obbligo di dichiarazione
@@ -1071,47 +1085,18 @@ specifico
 Informazioni sulla persona
 interessata
 
-18 Haemophilus Referto positivo delle
-influenzae,
-analisi di laboratorio*
-malattia invasiva
+Dichiarazione Commenti
+anche
+all’UFSP
 
 1 settimana – diagnosi e manifestazione
 – diagnostica di laboratorio
 disposta
 – decorso
-– esposizione
 – stato vaccinale
 – comportamenti a rischio o
 fattori di rischio
-– misure
-
-– iniziali di nome e no
-cognome, luogo di
-domicilio
-– data di nascita,
-sesso, nazionalità
-
-19 Epatite A
-
 24 ore
-
-– nome, cognome,
-no
-indirizzo e numero
-di telefono; eventualmente luogo di
-dimora
-– data di nascita,
-sesso, nazionalità
-– attività professionale
-
-14
-
-Criteri di dichiarazione
-
-Referto positivo delle
-analisi di laboratorio
-
 – diagnosi e manifestazione
 – diagnostica di laboratorio
 disposta
@@ -1125,9 +1110,19 @@ d’infezione
 fattori di rischio
 – misure
 
-Dichiarazione Commenti
-anche
-all’UFSP
+– iniziali di nome e no
+cognome, luogo di
+domicilio
+– data di nascita,
+sesso, nazionalità
+– nome, cognome,
+no
+indirizzo e numero
+di telefono; eventualmente luogo di
+dimora
+– data di nascita,
+sesso, nazionalità
+– attività professionale
 
 * solo da materiale
 normalmente sterile
@@ -1994,17 +1989,15 @@ sesso, nazionalità
 38 SARS
 
 Sospetto clinico* e
-consultazione di uno
+2 ore,
+telefoniconsultazione di uno
+camente
 specialista per le malattie
 infettive e
 disposizione di una diagnostica di laboratorio
 specifica per l’agente
 patogeno, e
-legame epidemiologico*
-**
-
-2 ore,
-telefonicamente
+legame epidemiologico* **
 
 – diagnosi e manifestazione
 – diagnostica di laboratorio
@@ -2360,6 +2353,10 @@ Dichiarazione Commenti
 anche
 all’UFSP
 
+i campioni prelevati da
+donne incinte vanno inoltrati a un centro di riferimento
+indicato dall’UFSP.
+
 818.101.126
 
 Dichiarazione di osservazioni relative alle malattie trasmissibili dell’essere umano. O del DFI
@@ -2556,13 +2553,15 @@ dimora
 metodo
 – data di nascita, sesso
 
-Previo accordo con * vale anche per i
-l’UFSP, i campioni
+Su richiesta
+dell’UFSP vanno
+inoltrati campioni
+al centro di riferimento.
+
+* vale anche per i
 referti che nel
-vanno inoltrati a un
 caso specifico
-centro di riferimennon devono esto.
-sere dichiarati
+non devono essere dichiarati
 entro 24 ore.
 
 – risultato con
@@ -2574,13 +2573,14 @@ dimora
 metodo
 – data di nascita, sesso
 
-Previo accordo con * a seconda
-l’UFSP, i campioni
-dell’agente pavanno inoltrati a
-togeno presunto
-un centro di
+Su richiesta
+dell’UFSP vanno
+inoltrati campioni
+al centro di riferimento.
+
+* a seconda
+dell’agente patogeno presunto
 si devono
-riferimento.
 osservare le
 necessarie
 disposizioni
@@ -2588,7 +2588,7 @@ concernenti
 imballaggi e
 spedizioni.
 
-Aggiornato dal n. I dell’O del DFI del 1° mar. 2016, in vigore dal 5 mar. 2016 (RU 2016 667).
+Aggiornato dal n. I dell’O del DFI del 1° mar. 2016 (RU 2016 667) e dal n. II dell’O del DFI del 19 ott. 2016, in vigore da 1° gen. 2017 (RU 2016 3841).
 
 818.101.126
 
@@ -2660,6 +2660,11 @@ specie
 – esame: materiale,
 metodo
 
+Su richiesta
+dell’UFSP vanno
+inoltrati campioni
+al centro di riferimento.
+
 5 Campylobacter spp.
 
 Referto positivo
@@ -2674,6 +2679,11 @@ specie
 – data di nascita, sesso
 – esame: materiale,
 metodo
+
+Su richiesta
+dell’UFSP vanno
+inoltrati isolati al
+centro di riferimento.
 
 32
 
@@ -2778,11 +2788,10 @@ Inoltro dei campioni
 
 Commenti
 
-Previo accordo con
-l’UFSP, i campioni
-vanno inoltrati a
-un centro di
-riferimento
+Su richiesta
+dell’UFSP vanno
+inoltrati campioni
+al centro di riferimento.
 * Occorre dichiarare soltanto i
 risultati dei
 campioni del
@@ -2859,6 +2868,11 @@ fase II
 – esame: materiale,
 metodo
 
+Su richiesta
+dell’UFSP vanno
+inoltrati campioni
+al centro di riferimento.
+
 12 Virus della dengue
 
 Referto positivo
@@ -2873,6 +2887,11 @@ eventualmente luogo di
 dimora
 metodo
 – data di nascita, sesso
+
+Su richiesta
+dell’UFSP vanno
+inoltrati campioni
+al centro di riferimento.
 
 13 Virus di Ebola
 
@@ -2905,11 +2924,6 @@ sullo stato immunitario.
 * Occorre dichiarare soltanto le
 infezioni acute.
 
-Previo accordo con
-l’UFSP, i campioni
-vanno inoltrati a
-un centro di
-riferimento
 * I campioni
 devono essere
 analizzati
@@ -2961,7 +2975,15 @@ tossina
 – esame: materiale,
 metodo
 
-15 Francisella tularensis
+Su richiesta
+dell’UFSP, una
+selezione di
+campioni va
+inoltrata al centro
+di riferimento.
+
+15 Francisella
+tularensis
 
 Referto positivo
 
@@ -2973,6 +2995,11 @@ interpretazione
 luogo di domicilio
 – esame: materiale, – data di nascita, sesso
 metodo
+
+Su richiesta
+dell’UFSP vanno
+inoltrati campioni
+al centro di riferimento.
 
 16 Virus della febbre
 gialla
@@ -2990,6 +3017,12 @@ dimora
 metodo
 – data di nascita, sesso
 
+I campioni vanno
+inoltrati al centro
+di riferimento
+indicato
+dall’UFSP.
+
 Referto negativo
 
 24 ore
@@ -3003,21 +3036,6 @@ dimora
 metodo
 – data di nascita, sesso
 
-Referto positivo
-
-1 settimana
-
-– risultato con
-– iniziali di nome e cognome,
-interpretazione:
-luogo di domicilio
-tipo, se noto
-– data di nascita, sesso
-– esame: materiale,
-metodo
-
-17 Hantavirus
-
 35
 
 Informazioni sulla persona interessata
@@ -3028,17 +3046,6 @@ Commenti
 
 dal centro di
 riferimento indicato
-dall’UFSP.
-I campioni vanno
-inoltrati al centro
-di riferimento
-indicato
-dall’UFSP.
-
-I campioni vanno
-inoltrati al centro
-di riferimento
-indicato
 dall’UFSP.
 
 818.101.126
@@ -3052,6 +3059,21 @@ Criteri di dichiarazione
 Termine di
 Informazioni sul referto
 dichiarazione delle analisi di laboratorio
+
+17 Hantavirus
+
+Referto positivo
+
+1 settimana
+
+– risultato con
+– iniziali di nome e cognome,
+interpretazione:
+luogo di domicilio
+tipo, se noto
+– data di nascita, sesso
+– esame: materiale,
+metodo
 
 18 Haemophilus
 influenzae
@@ -3334,7 +3356,7 @@ Referto positivo
 1 settimana
 
 – risultato con
-– nome cognome e indirizzo;
+– nome, cognome e indirizzo;
 interpretazione:
 eventualmente luogo di
 titolo e tipo di
@@ -3343,9 +3365,7 @@ anticorpo, se noto – data di nascita, sesso
 – esame: materiale,
 metodo
 
-Se sono impiegate
-colture, i relativi
-isolati vanno
+Gli isolati vanno
 inoltrati al centro
 di riferimento
 indicato
@@ -3438,7 +3458,9 @@ dimora
 metodo
 – data di nascita, sesso
 
-Referto negativo
+Referto negativo*
+per mezzo di un
+esame PCR
 
 24 ore
 
@@ -3762,9 +3784,9 @@ Referto positivo*
 
 Referto negativo
 
-40 Virus della rosolia
+Referto positivo*
 
-41 Salmonella spp.
+40 Virus della rosolia
 
 42
 
@@ -3810,8 +3832,6 @@ di riferimento
 indicato
 dall’UFSP.
 
-Referto positivo*
-
 24 ore
 
 – risultato con
@@ -3823,28 +3843,10 @@ dimora
 metodo
 – data di nascita, sesso
 
-Referto positivo
-
-24 ore
-
-– risultato con
-– nome, cognome e indirizzo;
-interpretazione:
-eventualmente luogo di
-specie, tipo
-dimora
-– esame: materiale, – data di nascita, sesso
-metodo
-
 * Non dichiarare:
 accertamenti
 sullo stato
 immunitario.
-Tutti gli isolati che
-non appartengono
-al sierotipo enteritidis vanno inoltrati
-al centro di riferimento indicato
-dall’UFSP.
 
 818.101.126
 
@@ -3858,11 +3860,37 @@ Termine di
 Informazioni sul referto
 dichiarazione delle analisi di laboratorio
 
+41 Salmonella spp.
+
+Referto positivo
+
+24 ore
+
 Informazioni sulla persona interessata
+
+– risultato con
+– nome, cognome e indirizzo;
+interpretazione:
+eventualmente luogo di
+specie, tipo
+dimora
+– esame: materiale, – data di nascita, sesso
+metodo
 
 Inoltro dei campioni
 
 Commenti
+
+Tutti gli isolati non
+appartenenti al
+sierotipo Enteritidis vanno inoltrati
+al centro di riferimento indicato
+dall’UFSP.
+Su richiesta
+dell’UFSP, gli
+isolati appartenenti
+al sierotipo Enteriditis vanno inoltrati
+al centro di riferimento.
 
 42 Streptococcus pneumoniae
 
@@ -3885,11 +3913,6 @@ di riferimento
 indicato
 dall’UFSP.
 
-* solo da materiale normalmente sterile
-(sangue, liquor,
-liquido sinoviale; non da
-urina).
-
 43 SARS-Coronavirus
 
 Referto positivo
@@ -3906,6 +3929,31 @@ dimora
 metodo
 – data di nascita, sesso
 
+I campioni vanno
+inoltrati al centro
+di riferimento
+indicato
+dall’UFSP.
+
+43
+
+* solo da materiale normalmente sterile
+(sangue, liquor,
+liquido sinoviale; non da
+urina).
+
+818.101.126
+
+Lotta contro le malattie
+
+Osservazione
+
+Criteri di dichiarazione
+
+Termine di
+Informazioni sul referto
+dichiarazione delle analisi di laboratorio
+
 Referto negativo
 
 2 ore,
@@ -3919,17 +3967,6 @@ eventualmente luogo di
 dimora
 metodo
 – data di nascita, sesso
-
-I campioni vanno
-inoltrati al centro
-di riferimento
-indicato
-dall’UFSP.
-I campioni vanno
-inoltrati al centro
-di riferimento
-indicato
-dall’UFSP.
 
 44 Shigella spp.
 
@@ -3958,26 +3995,6 @@ interpretazione*
 luogo di domicilio
 – esame: materiale, – data di nascita, sesso
 metodo
-
-43
-
-* per quanto
-concerne gli
-stadi attivi vs
-tardivi della
-sifilide
-
-818.101.126
-
-Lotta contro le malattie
-
-Osservazione
-
-Criteri di dichiarazione
-
-Termine di
-Informazioni sul referto
-dichiarazione delle analisi di laboratorio
 
 46 Trichinella spiralis
 
@@ -4008,34 +4025,78 @@ tossina
 – esame: materiale,
 metodo
 
+44
+
+Informazioni sulla persona interessata
+
+Inoltro dei campioni
+
+Commenti
+
+I campioni vanno
+inoltrati al centro
+di riferimento
+indicato
+dall’UFSP.
+Su richiesta
+dell’UFSP vanno
+inoltrati isolati al
+centro di riferimento.
+* per quanto
+concerne gli
+stadi attivi vs
+tardivi della
+sifilide
+
 Gli isolati vanno
 inoltrati al centro
 di riferimento
 indicato
 dall’UFSP.
 
+818.101.126
+
+Dichiarazione di osservazioni relative alle malattie trasmissibili dell’essere umano. O del DFI
+
+Osservazione
+
+Criteri di dichiarazione
+
+Termine di
+Informazioni sul referto
+dichiarazione delle analisi di laboratorio
+
 48 Virus del Nilo occidentale
 
 Referto positivo
 
+49 Yersinia pestis
+
+50 Virus dell’encefalite
+da zecche
+
+45
+
+Informazioni sulla persona interessata
+
+Inoltro dei campioni
+
 1 settimana
 
-– risultato con
 – iniziali di nome e cognome,
-interpretazione:
+– risultato con
 luogo di domicilio
+interpretazione:
 tipo, se cono– data di nascita, sesso
 sciuto
 – esame: materiale,
 metodo
 
-Previo accordo con
-l’UFSP, i campioni
-vanno inoltrati al
-laboratorio di
-riferimento indicato dall’UFSP.
-
-49 Yersinia pestis
+I campioni vanno
+inoltrati al centro
+di riferimento
+indicato
+dall’UFSP.
 
 Referto positivo
 
@@ -4076,29 +4137,6 @@ di riferimento
 indicato
 dall’UFSP.
 
-44
-
-Informazioni sulla persona interessata
-
-Inoltro dei campioni
-
-Commenti
-
-818.101.126
-
-Dichiarazione di osservazioni relative alle malattie trasmissibili dell’essere umano. O del DFI
-
-Osservazione
-
-Criteri di dichiarazione
-
-Termine di
-Informazioni sul referto
-dichiarazione delle analisi di laboratorio
-
-50 Virus dell’encefalite
-da zecche
-
 Referto positivo*
 
 1 settimana
@@ -4110,15 +4148,33 @@ luogo di domicilio
 – esame: materiale, – data di nascita, sesso
 metodo
 
+Commenti
+
 * Non dichiarare:
 accertamenti
 sullo stato immunitario.
 
+818.101.126
+
+Lotta contro le malattie
+
+Osservazione
+
+Criteri di dichiarazione
+
+Termine di
+Informazioni sul referto
+dichiarazione delle analisi di laboratorio
+
 51 Virus Zika
 
-Referto positivo*
+Referto positivo
 
 24 ore
+
+46
+
+Informazioni sulla persona interessata
 
 – risultato con
 – nome, cognome e indirizzo;
@@ -4129,27 +4185,24 @@ dimora
 metodo
 – data di nascita, sesso
 
-Previo accordo con * Non dichiarare:
-l’UFSP, i campioni
-reazioni
-prelevati da donne
-crociate
-incinte vanno
-manifeste.
-inoltrati a un
-centro di riferimento.
-
-45
-
-Informazioni sulla persona interessata
-
 Inoltro dei campioni
+
+I campioni prelevati da donne incinte
+vanno inoltrati a un
+centro di riferimento indicato
+dall’UFSP.
+Su richiesta
+dell’UFSP, campioni ottenuti da
+altri casi sospetti
+vanno inoltrati al
+centro di riferimento.
 
 Commenti
 
-818.101.126
+Dichiarazione di osservazioni relative alle malattie trasmissibili
+dell’essere umano. O del DFI
 
-Lotta contro le malattie
+818.101.126
 
 Allegato 48
 (art. 5 cpv. 1)
@@ -4179,11 +4232,10 @@ specificando il numero di referti positivi e negativi
 
 Virus HI
 
-Totale complessivo dei referti durante un anno civile (per mese e
-con la documentazione del numero di test reattivi), specificando il
-numero di referti positivi confermati
-Menzionare separatamente la statistica sui test diagnostici (esclusa la donazione di sangue) e quella sui test relativi alla donazione
-di sangue.
+Totale complessivo di tutti i test eseguiti durante un anno civile,
+specificando il numero di test reattivi e il numero di referti positivi confermati.
+Statistica basata soltanto sui test diagnostici (senza i test eseguiti
+nel quadro della donazione di sangue).
 
 Legionella spp.
 
@@ -4207,7 +4259,13 @@ Totale complessivo di tutti i test eseguiti durante un anno civile
 
 8
 
-46
+Aggiornato dai n. I delle O del DFI del 1° mar. 2016 (RU 2016 667) e dal n. II dell’O del
+DFI del 19 ott. 2016, in vigore da 1° gen. 2017 (RU 2016 3841).
 
-Aggiornato dal n. I dell’O del DFI del 1° mar. 2016, in vigore dal 5 mar. 2016
-(RU 2016 667).
+47
+
+818.101.126
+
+48
+
+Lotta contro le malattie
