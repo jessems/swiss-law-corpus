@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "641.100"
 title: "Legge per il riparto in sede comunale dell’imposta delle aziende idroelettriche , delle aziende del gas e dell’acqua potabile, delle imprese ferroviarie, tramvie e funicolari e delle aziende municipalizzate"
 lang: "it"
-version: "2003-11-01"
-source: "https://www.lexfind.ch/tolv/114309/it"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/114314/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21043"
 format: "pdf"
 ---
 
-10.2.3.2
+641.100
+
 Legge
 per il riparto in sede comunale dell’imposta delle aziende
 idroelettriche, delle aziende del gas e dell’acqua potabile,
@@ -19,8 +20,7 @@ aziende municipalizzate
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
 in applicazione della Legge tributaria;
-1
-visto il messaggio 29 luglio 1955, n. 568 del Consiglio di Stato,
+visto il messaggio 29 luglio 1955, n. 568 del Consiglio di Stato,1
 decreta:
 Riparto
 Art. 1
@@ -31,8 +31,7 @@ base alle norme della presente legge.
 Capitolo I
 Aziende idroelettriche
 Elementi di riparto
-2
-Art. 2
+Art. 22
 Dall’importo complessivo d’imposta cantonale che forma oggetto di riparto fra i Comuni, si
 deducono preliminarmente
 1 Precipuo
@@ -58,16 +57,17 @@ giurisdizioni comunali moltiplicati per i rispettivi deflussi naturali misurati 
 b) per il 40% ai medesimi Comuni in proporzione della cifra indicativa costituita dalla somma delle
 singole lunghezze di sponda dei corsi d’acqua entro le giurisdizioni comunali moltiplicate per i
 rispettivi deflussi naturali misurati alla captazione.
-5 In base alla capacità finanziaria dei Comuni
-Per l’ultimo terzo a tutti i Comuni partecipanti al riparto in funzione degli indici finanziari inversi.
+
 1
 2
 
 Ingresso modificato dalla L 21.6.1994; in vigore dal 1.1.1995 - BU 1994, 345.
 Art. modificato dalla L 16.12.1974; in vigore dal 1.1.1975 - BU 1975, 27.
-
 1
 
+641.100
+5 In base alla capacità finanziaria dei Comuni
+Per l’ultimo terzo a tutti i Comuni partecipanti al riparto in funzione degli indici finanziari inversi.
 Quando l’azienda sfrutta acque provenienti da più comprensori idrografici l’imposta ripartibile a questo
 titolo è assegnata ad ogni comprensorio, per la ripartizione tra i Comuni in esso compresi o che
 partecipano alla produzione mediante impianti che sfruttino le sue acque, in proporzione alla
@@ -75,23 +75,19 @@ produzione mediante impianti che sfruttino le sue acque, in proporzione alla pro
 energia conseguibile con l’acqua captata in ogni bacino imbrifero.
 Gli indici più recenti della capacità finanziaria comunale servono quale base di calcolo.
 Limite massimo
-34
 1La quotaparte d’imposta toccante a ogni Comune partecipante per qualsiasi titolo al
-Art. 3
+Art. 33 4
 riparto, ivi compresa la quotaparte dell’imposta immobiliare cantonale e l’imposta immobiliare
-5
-comunale non può superare i franchi 1’500.- per abitante.
+comunale non può superare i franchi 1’500.- per abitante.5
 2Ogni Comune avrà tuttavia il diritto a prelevare per intero l’imposta immobiliare dell’articolo 291 LT.6
 3La quota d’imposta eccedente il limite massimo del cpv. 1 è ripartita tra gli altri Comuni partecipanti al
 riparto in funzione reciproca degli indici di capacità finanziaria comunale fissati dal Consiglio di Stato.
 Eventuali ulteriori eccedenze saranno successivamente ripartite con gli stessi criteri.
 4La popolazione e gli indici della capacità finanziaria determinanti ai fini dei calcoli saranno accertati
 dalla competente autorità cantonale in base alle disposizioni stabilite dalla Legge sulla perequazione
-7
-finanziaria intercomunale e dal relativo regolamento d’applicazione.
+finanziaria intercomunale e dal relativo regolamento d’applicazione.7
 Concorrenza di impianti o di bacini imbriferi
-8
-Art. 4
+Art. 48
 Qualora un’azienda possieda impianti tra di loro indipendenti, a ognuno di essi è assegnata
 una quotaparte d’imposta da ripartire in base ai salti ed alle sponde, calcolata in proporzione alla loro
 potenza lorda, paragonata alla potenza lorda complessiva.
@@ -102,16 +98,12 @@ captata in ogni bacino imbrifero, paragonata alla produzione media dell’impian
 Art. 5
 Art. 6
 
-9
-
-...
-10
-...
+...9
+...10
 
 Aziende di distribuzione e aziende miste
 a) aziende di distribuzione
-11
-Art. 7
+Art. 711
 Le aziende idroelettriche concessionarie per la fornitura di energia ai Comuni, la cui
 produzione attraverso impianti propri non superi il 20% dell’energia totale venduta, sono considerate
 aziende di distribuzione. L’imposta delle stesse è attribuita, previa deduzione di un precipuo del 20%
@@ -119,37 +111,29 @@ dell’imposta sull’utile e sul capitale a favore della sede, per il 30% ai Co
 immobiliare. La rimanenza è data ai Comuni acquisitori di energia in proporzione al quantitativo da essi
 acquistato per rapporto all’energia totale venduta e al Comune sede per il resto. Non è fatto luogo a
 riparto in base alla popolazione.
-b) aziende miste
-12
-Art. 8
-Se la produzione degli impianti supera il 20% dell’energia totale venduta, l’azienda è
-considerata azienda mista. In tal caso il riparto dell’imposta, nella percentuale pari al rapporto fra
-3
 
 Art. modificato dalla L 21.12.1993; in vigore dal 1.1.1994 - BU 1994, 20; precedente modifica: BU 1975, 27.
 Norma transitoria:
 La presente modifica di legge 21.12.1993 si applica per la prima volta al riparto dell’imposta delle aziende
 idroelettriche dovuta per l’anno 1993.
-5
-Cpv. modificato dalla L 21.6.1994; in vigore dal 1.1.1995 - BU 1994, 345.
-6
-Cpv. modificato dalla L 21.6.1994; in vigore dal 1.1.1995 - BU 1994, 345.
-7
-Cpv. modificato dalla L 25.6.2002; in vigore dal 11.2003 - BU 2002, 444.
-8
-Art. modificato dalla L 16.12.1974; in vigore dal 1.1.1975 - BU 1975, 27.
-9
-Art. abrogato dalla L 16.12.1974; in vigore dal 1.1.1975 - BU 1975, 27.
-10
-Art. abrogato dalla L 3.7.1961; in vigore dal 1.1.1962 - BU 1961, 157.
-11
-Art. modificato dalla L 16.12.1974; in vigore dal 1.1.1975 - BU 1975, 27.
-12
-Art. modificato dalla L 16.12.1974; in vigore dal 1.1.1975 - BU 1975, 27.
+5 Cpv. modificato dalla L 21.6.1994; in vigore dal 1.1.1995 - BU 1994, 345.
+6 Cpv. modificato dalla L 21.6.1994; in vigore dal 1.1.1995 - BU 1994, 345.
+7 Cpv. modificato dalla L 25.6.2002; in vigore dal 1.1.2003 - BU 2002, 444.
+8 Art. modificato dalla L 16.12.1974; in vigore dal 1.1.1975 - BU 1975, 27.
+9 Art. abrogato dalla L 16.12.1974; in vigore dal 1.1.1975 - BU 1975, 27.
+10 Art. abrogato dalla L 3.7.1961; in vigore dal 1.1.1962 - BU 1961, 157.
+11 Art. modificato dalla L 16.12.1974; in vigore dal 1.1.1975 - BU 1975, 27.
+3
 4
 
 2
 
+641.100
+
+b) aziende miste
+Art. 812
+Se la produzione degli impianti supera il 20% dell’energia totale venduta, l’azienda è
+considerata azienda mista. In tal caso il riparto dell’imposta, nella percentuale pari al rapporto fra
 energia prodotta ed energia totale, avviene come all’art. 2; la rimanenza è attribuita ai Comuni secondo
 le norme di cui all’articolo precedente. La quota da ripartire in base alla popolazione è ridotta alla
 medesima percentuale di energia prodotta in confronto all’energia totale venduta.
@@ -164,35 +148,27 @@ Periodo di costruzione
 Art. 10
 ufficialmente stimati, il 30% del valore di costruzione annualmente contabilizzato è parificato,
 unicamente agli effetti del riparto intercomunale e a far tempo del terzo anno, al valore di stima, con
-13
-diritto di partecipazione, secondo la situazione, per i Comuni interessati.
+diritto di partecipazione, secondo la situazione, per i Comuni interessati.13
 2I diritti d’acqua concessionati e non ancora sfruttati, da valutarsi ai sensi della LT, partecipano al
 riparto per il loro valore di stima. A misura che determinate forze d’acqua saranno sfruttate, per cui
 potrà essere assegnata ai comuni interessati la percentuale di sostanza mobiliare, cadrà il diritto di
-14
-partecipazione al riparto di sostanza immobiliare a questo titolo.
+partecipazione al riparto di sostanza immobiliare a questo titolo.14
 3Il riparto in base alla popolazione avviene già con il primo anno di imposizione.
 4Il Comune sede beneficerà della quota d’imposta riservata ai salti e alle sponde quando non si
 giustificherà un riparto a tale titolo, per mancata totale o parziale produzione di energia.
-Aziende idroelettriche con produzione ed esercizio fuori
-Cantone:
-15
-Art. 11
-L’imposta a carico di aziende idroelettriche con produzione ed esercizio fuori Cantone,
+Aziende idroelettriche con produzione
+ed esercizio fuori Cantone:
+Art. 1115 L’imposta a carico di aziende idroelettriche con produzione ed esercizio fuori Cantone,
 imponibili nel Ticino unicamente a dipendenza di elettrodotti e connessi impianti ivi situati, è ripartita in
 proporzione dei valori di stima nei singoli Comuni.
 Art. 12
 
-16
-
-...
-
+...16
 Capitolo II
 Altre imprese
+
 1 Aziende gas e acqua potabile
-17
-Art. 13
-La sostanza immobiliare e la sostanza mobiliare nette, calcolate per le aziende del gas e
+Art. 1317 La sostanza immobiliare e la sostanza mobiliare nette, calcolate per le aziende del gas e
 dell’acqua potabile come per le aziende idroelettriche, sono assegnate nel riparto intercomunale la
 prima in proporzione ai valori di stima e la seconda interamente al Comune sede.
 L’imposta cantonale sulla sostanza netta è ripartita di conseguenza.
@@ -200,30 +176,28 @@ L’imposta sul reddito, riservato alla sede un precipuo del 20%, è assegnata:
 a) ai Comuni della sostanza immobiliare proporzionalmente ai valori di stima siti in ognuno di essi e
 ritenuto un reddito imponibile della stessa, calcolato nella medesima ragione percentuale
 esistente fra capitale e utile tassabile della società;
-b) ai Comuni acquisitori di acqua e di gas, compresa la sede, per il rimanente reddito cantonalmente
-imponibile in ragione del quantitativo ritirato da ognuno di essi.
-2 Ferrovie, ecc
-18
-Art. 14
-La sostanza immobiliare e la sostanza mobiliare nette calcolate per le ferrovie, le tramvie e
-le funicolari come per le aziende idroelettriche, sono aggiudicate nel riparto intercomunale la prima in
-13
 
+Art. modificato dalla L 16.12.1974; in vigore dal 1.1.1975 - BU 1975, 27.
 Cpv. modificato dalla L 24.11.1970; in vigore dal 1.1.1971 - BU 1971, 22.
-Cpv. modificato dalla L 21.6.1994; in vigore dal 1.1.1995 - BU 1994, 345; precedente modifica: BU 1971,
+14 Cpv. modificato dalla L 21.6.1994; in vigore dal 1.1.1995 - BU 1994, 345; precedente modifica: BU 1971,
 22.
-15
-Art. modificato dalla L 24.11.1970; in vigore dal 1.1.1971 - BU 1971, 22.
-16
-Art. abrogato dalla L 16.12.1974; in vigore dal 1.1.1975 - BU 1975, 27.
-17
-Art. modificato dalla L 24.11.1970; in vigore dal 1.1.1971 - BU 1971, 22.
-18
-Art. modificato dalla L 24.11.1970; in vigore dal 1.1.1971 - BU 1971, 22.
-14
+15 Art. modificato dalla L 24.11.1970; in vigore dal 1.1.1971 - BU 1971, 22.
+16 Art. abrogato dalla L 16.12.1974; in vigore dal 1.1.1975 - BU 1975, 27.
+17 Art. modificato dalla L 24.11.1970; in vigore dal 1.1.1971 - BU 1971, 22.
+12
+13
 
 3
 
+641.100
+b)
+
+ai Comuni acquisitori di acqua e di gas, compresa la sede, per il rimanente reddito cantonalmente
+imponibile in ragione del quantitativo ritirato da ognuno di essi.
+
+2 Ferrovie, ecc
+Art. 1418 La sostanza immobiliare e la sostanza mobiliare nette calcolate per le ferrovie, le tramvie e
+le funicolari come per le aziende idroelettriche, sono aggiudicate nel riparto intercomunale la prima in
 proporzione dei valori di stima e la seconda al Comune sede per la metà e ancora ai valori di stima per
 l’altra metà.
 L’imposta cantonale sulla sostanza netta è ripartita di conseguenza.
@@ -260,9 +234,7 @@ Tale convenzione necessita dell’approvazione del Gran Consiglio.
 Capitolo IV
 Procedura
 a) Esecuzione del riparto
-19
-Art. 17
-Il riparto è eseguito su rivendicazione dei Comuni interessati. La rivendicazione è
+Art. 1719 Il riparto è eseguito su rivendicazione dei Comuni interessati. La rivendicazione è
 tempestiva se perviene all’Autorità fiscale prima che la relativa tassazione cantonale sia cresciuta in
 forza di cosa giudicata.
 Il riparto può essere eseguito d’ufficio se i requisiti sono desumibili dagli atti in possesso dell’Autorità
@@ -270,6 +242,16 @@ fiscale.
 Il riparto è eseguito dall’Amministrazione cantonale delle contribuzioni ed è notificato direttamente agli
 interessati.
 b) reclamo
+
+18
+19
+
+4
+
+Art. modificato dalla L 24.11.1970; in vigore dal 1.1.1971 - BU 1971, 22.
+Art. modificato dalla L 16.12.1974; in vigore dal 1.1.1975 - BU 1975, 27.
+
+641.100
 Contro le decisioni dell’Autorità fiscale il contribuente e i Comuni interessati possono reclamare entro
 30 giorni dalla pubblicazione.
 Il reclamo va presentato all’Amministrazione cantonale delle contribuzioni in carta semplice, in tante
@@ -277,13 +259,6 @@ copie quanti sono gli interessati, più una.
 L’Amministrazione cantonale delle contribuzioni trasmette un esemplare del reclamo a ogni interessato
 con un termine di 30 giorni per le osservazioni.
 c) ricorso
-
-19
-
-Art. modificato dalla L 16.12.1974; in vigore dal 1.1.1975 - BU 1975, 27.
-
-4
-
 Contro le decisioni su reclamo gli interessati possono ricorrere alla camera di diritto tributario del
 Tribunale di appello entro il termine di 30 giorni dall’intimazione, con atto in carta semplice, in tante
 copie quanti sono gli interessati, più una.
@@ -311,9 +286,14 @@ Disposizioni abrogative e transitorie
 Art. 22
 Sono abrogati gli art. 41 e 44 della Legge tributaria 11 dicembre 1907 rimasti in vigore in
 virtù dell’art. 77 Legge tributaria 11 aprile 1950, e ogni altra disposizione contraria o incompatibile.
+Disposizione transitoria per le aggregazioni
+Art. 22a20 A partire dal periodo fiscale 2017 e sino alla revisione degli elementi di riparto della
+presente Legge, il calcolo del riparto in sede comunale dell’imposta delle aziende idroelettriche, delle
+aziende del gas e dell’acqua potabile, delle imprese ferroviarie, tramvie e funicolari e delle aziende
+municipalizzate viene effettuato senza tenere conto delle aggregazioni ai sensi della legge sulle
+aggregazioni e separazioni dei Comuni del 16 dicembre 2003, avvenute dopo il 1° gennaio 2016.
 Entrata in servizio
-20
-Scaduti i termini per l’esercizio del diritto di referendum, la presente legge entrerà in vigore con la
+Scaduti i termini per l’esercizio del diritto di referendum, la presente legge entrerà in vigore21 con la
 pubblicazione nel Bollettino ufficiale delle leggi e degli atti esecutivi e sarà applicata la prima volta al
 riparto dell’imposta comunale per l’anno 1957. Le pratiche in corso per il riparto d’imposta degli anni
 precedenti saranno portate a termine in base al diritto e alla procedura anteriori.
@@ -321,7 +301,8 @@ precedenti saranno portate a termine in base al diritto e alla procedura anterio
 Pubblicata nel BU 1957, 181.
 
 20
+21
 
+Art. introdotto dalla L 7.11.2017; in vigore dal 1.1.2017 - BU 2017, 488.
 Entrata in vigore: 31 dicembre 1957 - BU 1957, 181.
-
 5
