@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 08"
 title: "Loi sur l'imposition des personnes physiques"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/179580/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/179582/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31836"
 format: "pdf"
 ---
@@ -1190,65 +1190,96 @@ Modification du 17 décembre 2015
 13 La première adaptation au renchérissement, selon l’article 67, alinéa 2, du montant prévu à l’article 29, alinéa 1, lettre a, a lieu pour la période fiscale 2017. L’indice de
 renchérissement pour l’année de référence est celui pour l’année 2016.(10)
 
-RSG
+Date
+d'adoption
 
-Intitulé
-
-D 3 08
-
-L sur l’imposition des personnes physiques
-
-Date d'adoption
-
-Entrée en vigueur
+Entrée en
+vigueur
 
 27.09.2009
 
 01.01.2010
 
+a. ad 19A, 21, 22/3, 44A, 49/3, 60 : (autre date d​entrée en vigueur)
+
 27.09.2009
-07.03.2010
-15.05.2011
-15.05.2011
-29.08.2013
 
 01.01.2011
+
+1. n.t. : 34/d
+
+07.03.2010
+
 05.08.2010
+
+2. n. : 37/2, 72/6
+
+15.05.2011
+
 30.08.2011
+
+3. n.t. : 38/e
+
+15.05.2011
+
 30.08.2011
-01.01.2014
+
+4. n. : 27/l, 36A, 72/7;
+n.t. : 26/e, 32/b, 37/1, 67/2
 
 29.08.2013
+
+01.01.2014
+
+5. n. : 27/m, 72/8; n.t. : 27/g, 67/2
+
+29.08.2013
+
+01.01.2014
+
+6. n. : 18A, 18B, 18C, 18D, 49A;
+n.t. : 3/2b, 18 (note), 18/1
+
 20.09.2013
 
 01.01.2014
-01.01.2014
+
+7. n.t. : 35
 
 19.09.2014
-18.09.2015
 
 01.01.2013
-01.01.2016
 
-15.10.2015
-17.12.2015
-
-01.01.2016
-01.01.2016
-
-Modifications et commentaires :
-a. ad 19A, 21, 22/3, 44A, 49/3, 60 : (autre date d’entrée en vigueur)
-1. n.t. : 34/d
-2. n. : 37/2, 72/6
-3. n.t. : 38/e
-4. n. : 27/l, 36A, 72/7;
-n.t. : 26/e, 32/b, 37/1, 67/2
-5. n. : 27/m, 72/8; n.t. : 27/g, 67/2
-6. n. : 18A, 18B, 18C, 18D, 49A;
-n.t. : 3/2b, 18 (note), 18/1
-7. n.t. : 35
 8. n. : (d. : 18/2 >> 18/3) 18/2, 30/k, 36B, 72/9, 72/10;
 n.t. : 29, 32/b, 37/1, 67/2;
 a. : 38/b
+
+18.09.2015
+
+01.01.2016
+
 9. n. : 72/11, 72/12; n.t. : 14, 67/2
+
+15.10.2015
+
+01.01.2016
+
 10. n. : 72/13; n.t. : 29/1a, 67/2
+Entrée en vigueur de la loi 11685
+
+17.12.2015
+
+01.01.2017
+
+RSG
+
+D 3 08
+
+Intitulé
+
+L sur l​imposition des personnes physiques
+
+Modifications et commentaires :
+
+le 1er janvier 2017 (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/13/2017 du
+03.08.2017, confirmé par Arrêt TF 2C_735/2017, du 06.02.2018)
