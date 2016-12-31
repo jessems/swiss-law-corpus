@@ -1,65 +1,72 @@
 ---
 jurisdiction: "JU"
 number: "649.791"
-title: "Ordonnance concernant le remboursement de la retenue supplémentaire d’impôt Etats-Unis d’Amérique"
+title: "Ordonnance relative au remboursement de la retenue supplémentaire d'impôt des Etats-Unis d'Amérique"
 lang: "fr"
-version: "1979-01-01"
-source: "https://www.lexfind.ch/tolv/48277/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/48278/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9097"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-649.791
+Ordonnance relative au remboursement de la retenue supplémentaire d’impôt des Etats-Unis d’Amérique
 
-Ordonnance
-concernant le remboursement de la retenue
-supplémentaire d’impôt Etats-Unis d’Amérique1)
-du 6 décembre 1978
+du 13 décembre 2016
 
-L'Assemblée constituante de la République et Canton du Jura,
-vu l'ordonnance fédérale du 2 novembre 1951 concernant la convention
-américano-suisse de double imposition2),
-vu l'article 3 des dispositions finales et transitoires de la Constitution
-cantonale,
+Le Gouvernement de la République et Canton du Jura,
+
+vu l’ordonnance fédérale du 15 juin 1998 concernant la convention de double imposition américano-suisse du 2 octobre 1996[^1],
+
+vu l’article 90, alinéa 2, de la Constitution cantonale[^2],
+
 arrête :
-Article premier 1 La retenue supplémentaire USA est remboursée en
-espèces aux ayants droit par le Bureau des personnes morales et des
-autres impôts.
-2 Les
 
-extances d'impôt (impôts communaux et de l'Etat) peuvent être
-compensées.
-Art. 2 1 Les ayants droit présenteront leur demande de remboursement
-en utilisant une formule spéciale (feuille annexée à l'état des titres).
-2
+###### Article premier But
 
-La formule de demande peut être obtenue gratuitement auprès du
-Bureau des personnes morales et des autres impôts.
-Art. 3 Les dispositions de l'ordonnance du 6 décembre 1978 sur le
-remboursement de l'impôt anticipé3) sont applicables par analogie.
-Art. 4 Le Gouvernement fixe la date de l'entrée en vigueur4) de la
-présente ordonnance.
-Delémont, le 6 décembre 1978
+La présente ordonnance a pour but de définir la procédure de remboursement de la retenue supplémentaire d’impôt des Etats-Unis d’Amérique.
 
-AU NOM DE L'ASSEMBLEE CONSTITUANTE
-DE LA REPUBLIQUE ET CANTON DU JURA
-Le président : François Lachat
-Le secrétaire général : Joseph Boinay
+###### Art. 2 Autorité compétente
 
-1
+La Section des personnes physiques est chargée du remboursement de la retenue supplémentaire d’impôt des Etats-Unis d’Amérique.
 
-649.791
+###### Art. 3 Demande de remboursement
 
-1)
+<sup>1</sup> L’ayant droit doit présenter sa demande de remboursement sur une formule spéciale (DA – 1 / R – US) et l’adresser à la Section des personnes physiques accompagnée des justificatifs ad hoc.
 
-2)
-3)
-4)
+<sup>2</sup> Cette formule est disponible auprès de la Section des personnes physiques.
 
-Ordonnance du 17 juin 1952 concernant le remboursement de la retenue
-supplémentaire d'impôt Etats-Unis d'Amérique (RSB 669.791)
-RS 672.933.61
-RSJU 648.21
-1er janvier 1979
+###### Art. 4 Remboursement et compensation
 
-2
+<sup>1</sup> La Section des personnes physiques rembourse la retenue supplémentaire d’impôt à l’ayant droit.
+
+<sup>2</sup> Le montant à rembourser peut être compensé avec des arriérés d’impôts ou avec des acomptes si le paiement de ceux-ci s’avère menacé.
+
+<sup>3</sup> Les montants à rembourser inférieurs à 500 francs sont portés en compte.
+
+###### Art. 5 Renvoi
+
+Pour le surplus, les dispositions relatives à l’organisation (section 2) et aux réclamation et recours (section 4) de l’ordonnance du 13 décembre 2016 relative au remboursement de l’impôt anticipé[^3] sont applicables.
+
+###### Art. 6 Dispositions transitoires
+
+<sup>1</sup> La présente ordonnance s’applique aux procédures de remboursement de la retenue supplémentaire d’impôt effectuée dès le 1er janvier 2016.
+
+<sup>2</sup> Le remboursement de la retenue supplémentaire d’impôt effectuée jusqu’au 31 décembre 2015 est régi par l’ordonnance du 6 décembre 1978 concernant le remboursement de la retenue supplémentaire d’impôt États-Unis d’Amérique.
+
+###### Art. 7 Abrogation
+
+L’ordonnance du 6 décembre 1978 concernant le remboursement de la retenue supplémentaire d’impôt États-Unis d’Amérique est abrogée.
+
+###### Art. 8 Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er janvier 2017.
+
+Delémont, le 13 décembre 2016
+
+AU NOM DU GOUVERNEMENT DE LA REPUBLIQUE ET CANTON DU JURA Le président : Charles Juillard Le chancelier : Jean-Christophe Kübler
+
+Approuvée par le Département fédéral des finances le 25 janvier 2017.
+
+[^1]: RS 672.933.61
+[^2]: RSJU 101
+[^3]: RSJU 648.21
