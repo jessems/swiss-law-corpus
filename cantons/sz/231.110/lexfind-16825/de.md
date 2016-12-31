@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "231.110"
 title: "Justizgesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/83115/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/83118/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16825"
 format: "pdf-layout"
 ---
@@ -169,7 +169,7 @@ Die Mitglieder der Justizbehörden und ihr Personal sind zur Wahrung des Amtsgeh
 
 <sup>2</sup> Diese erstattet dem Verwaltungsgericht jährlich Bericht über ihre Tätigkeit.
 
-## 3. Abschnitt: Kantonales Straf- und Jugendgericht
+- 3. Abschnitt: Kantonales Straf- und Jugendgericht
 
 ###### § 18 Bestand
 
@@ -238,7 +238,7 @@ Das kantonale Strafgericht beurteilt Anklagen wegen:
   - - Aufforderung und Verleitung zur Verletzung militärischer Dienstpflichten (Art. 276 Ziffer 1 StGB)
   - - Geldwäscherei (Art. 305bis Ziffer 1 StGB)
   - - Mangelnde Sorgfalt bei Finanzgeschäften (Art. 305ter Abs. 1 StGB)
-- c) Steuervergehen nach Bundes- und kantonalem Verwaltungsrecht.
+  - c) Steuervergehen nach Bundes- und kantonalem Verwaltungsrecht.
 
 ###### § 21 b) des Einzelrichters
 
@@ -1311,7 +1311,7 @@ Die Bestimmungen über die Vorladung gelten sinngemäss für andere gerichtliche
 
 Richterliche Fristen sollen der Bedeutung des Streitfalles entsprechend angesetzt werden und in der Regel nicht weniger als zehn und nicht mehr als 30 Tage dauern.
 
-###### § 157 Stillstand der Fristen
+###### § 157[^36] Stillstand der Fristen
 
 <sup>1</sup> Keine Verhandlungen finden statt, und gesetzliche und richterlich bestimmte Fristen stehen still:
 
@@ -1319,7 +1319,14 @@ Richterliche Fristen sollen der Bedeutung des Streitfalles entsprechend angesetz
 - b) vom 15. Juli bis und mit dem 15. August;
 - c) vom 18. Dezember bis und mit dem 7. Januar.
 
-<sup>2</sup> Diese Vorschrift gilt nicht für Verhandlungen in dringenden Fällen und vorsorgliche Massnahmen, das Einsprache- und Rechtsmittelverfahren in Planungs- und Bausachen sowie nach Steuergesetz, Rechtsmittelverfahren bei einer fürsorgerischen Unterbringung und betreffend die Aufnahme in Schulen, die Promotion und den Abschluss einer Schul- und Berufsausbildung, das öffentliche Beschaffungswesen sowie Verhandlungen und Fristansetzungen im Einvernehmen mit den Parteien.
+<sup>2</sup> Diese Vorschrift gilt nicht für:
+
+- a) Verhandlungen in dringenden Fällen und vorsorgliche Massnahmen;
+- b) Einsprache- und Rechtsmittelverfahren in Planungs- und Bausachen sowie nach Steuergesetz;
+- c) Rechtsmittelverfahren bei einer fürsorgerischen Unterbringung und betreffend die Aufnahme in Schulen, die Promotion und den Abschluss einer Schul- und Berufsausbildung;
+- d) das öffentliche Beschaffungswesen;
+- e) Wahl-, Abstimmungs- und Stimmrechtssachen;
+- f) Verhandlungen und Fristansetzungen im Einvernehmen mit den Parteien.
 
 ###### § 158 Fristberechnung
 
@@ -1401,7 +1408,7 @@ Die Parteien haben nach den Bestimmungen über die Kostenauflage zu bezahlen:
 
 ###### § 169 Verjährung
 
-Die Gerichtskosten und Ordnungsbussen verjähren in zehn Jahren; die Vorschriften des Obligationenrechts[^36] sind sinngemäss anwendbar.
+Die Gerichtskosten und Ordnungsbussen verjähren in zehn Jahren; die Vorschriften des Obligationenrechts[^37] sind sinngemäss anwendbar.
 
 # 5. Titel: Schlussbestimmungen
 
@@ -1417,13 +1424,13 @@ Die Aufhebung und Änderung bisherigen Rechts wird im Anhang geregelt.
 
 ###### § 172 Übergangsbestimmung und Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz tritt zusammen mit den Schweizerischen Prozessordnungen in Kraft.[^37]
+<sup>1</sup> Dieses Gesetz tritt zusammen mit den Schweizerischen Prozessordnungen in Kraft.[^38]
 
 <sup>2</sup> Der Regierungsrat kann einzelne Bestimmungen vor diesem Zeitpunkt in Kraft setzen.
 
 <sup>3</sup> Es gelten die Übergangsbestimmungen der Schweizerischen Prozessordnungen.
 
-###### § 173[^38] Referendum und Publikation
+###### § 173[^39] Referendum und Publikation
 
 <sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
@@ -1435,22 +1442,22 @@ Die Aufhebung und Änderung bisherigen Rechts wird im Anhang geregelt.
 
 Folgende Erlasse werden aufgehoben:
 
-- a) Gerichtsordnung vom 10. Mai 1974[^39]
-- b) Zivilprozessordnung vom 25. Oktober 1974[^40]
-- c) Kantonsratsbeschluss über den Beitritt zum interkantonalen Konkordat betreffend die Befreiung von der Verpflichtung zur Sicherheitsleistung für die Prozesskosten (cautio judicatum solvi) vom 2. Dezember 1903[^41]
-- d) Kantonsratsbeschluss über den Beitritt des Kantons Schwyz zum Konkordat über die Schiedsgerichtsbarkeit vom 20. Februar 1970[^42]
-- e) Verordnung über den Vollzug des Konkordates über die Schiedsgerichtsbarkeit vom 6. April 1970[^43]
-- f) Kantonsratsbeschluss über den Beitritt des Kantons Schwyz zum Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen vom 11. September 1975[^44]
-- g) Verordnung über den Strafprozess im Kanton Schwyz (Strafprozessordnung) vom 28. August 1974[^45]
-- h) Kantonsratsbeschluss über den Beitritt zum Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen und die Anpassung der Gerichtsordnung vom 23. März 1994[^46]
-- i) Kantonsratsbeschluss über den Beitritt des Kantons Schwyz zum Konkordat über die Vollstreckung von Zivilurteilen vom 26. Oktober 1977[^47]
-- j) Kantonsratsbeschluss über den Beitritt zum Konkordat über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlichrechtlicher Ansprüche vom 18. Mai 1972[^48]
+- a) Gerichtsordnung vom 10. Mai 1974[^40]
+- b) Zivilprozessordnung vom 25. Oktober 1974[^41]
+- c) Kantonsratsbeschluss über den Beitritt zum interkantonalen Konkordat betreffend die Befreiung von der Verpflichtung zur Sicherheitsleistung für die Prozesskosten (cautio judicatum solvi) vom 2. Dezember 1903[^42]
+- d) Kantonsratsbeschluss über den Beitritt des Kantons Schwyz zum Konkordat über die Schiedsgerichtsbarkeit vom 20. Februar 1970[^43]
+- e) Verordnung über den Vollzug des Konkordates über die Schiedsgerichtsbarkeit vom 6. April 1970[^44]
+- f) Kantonsratsbeschluss über den Beitritt des Kantons Schwyz zum Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen vom 11. September 1975[^45]
+- g) Verordnung über den Strafprozess im Kanton Schwyz (Strafprozessordnung) vom 28. August 1974[^46]
+- h) Kantonsratsbeschluss über den Beitritt zum Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen und die Anpassung der Gerichtsordnung vom 23. März 1994[^47]
+- i) Kantonsratsbeschluss über den Beitritt des Kantons Schwyz zum Konkordat über die Vollstreckung von Zivilurteilen vom 26. Oktober 1977[^48]
+- j) Kantonsratsbeschluss über den Beitritt zum Konkordat über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlichrechtlicher Ansprüche vom 18. Mai 1972[^49]
 
 # II. Änderung von Erlassen
 
 Folgende Erlasse werden geändert:
 
-# 1. Kantonales Gesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz (Migrationsgesetz) vom 21. Mai 2008[^49]
+# 1. Kantonales Gesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz (Migrationsgesetz) vom 21. Mai 2008[^50]
 
 § 7 Abs. 1
 
@@ -1466,7 +1473,7 @@ Folgende Erlasse werden geändert:
 
 <sup>4</sup> Gegen den Entscheid des Zwangsmassnahmengerichts kann gemäss der Verordnung über die Verwaltungsrechtspflege innert 20 Tagen beim Verwaltungsgericht Beschwerde erhoben werden.
 
-# 2. Gesetz über die Haftung des Gemeinwesens und die Verantwortlichkeit seiner Funktionäre vom 20. Februar 1970[^50]
+# 2. Gesetz über die Haftung des Gemeinwesens und die Verantwortlichkeit seiner Funktionäre vom 20. Februar 1970[^51]
 
 § 17
 
@@ -1474,7 +1481,7 @@ Folgende Erlasse werden geändert:
 
 <sup>2</sup> Vorbehalten bleibt § 104 der Justizverordnung.
 
-# 3. Verordnung über die Gleichstellung von Frau und Mann vom 8. Mai 1996[^51]
+# 3. Verordnung über die Gleichstellung von Frau und Mann vom 8. Mai 1996[^52]
 
 § 4 Abs. 1
 
@@ -1486,7 +1493,7 @@ Folgende Erlasse werden geändert:
 
 § 8 Streitigkeiten über Diskriminierungen im Erwerbsleben werden im vereinfachten Verfahren nach der Schweizerischen Zivilprozessordnung beurteilt.
 
-# 4. Geschäftsordnung für den Kantonsrat des Kantons Schwyz vom 28. April 1977[^52]
+# 4. Geschäftsordnung für den Kantonsrat des Kantons Schwyz vom 28. April 1977[^53]
 
 § 39 Die Mitglieder des Kantonsrates, des Regierungsrates und des Kantons- und des Verwaltungsgerichts können wegen mündlicher oder schriftlicher Äusserungen in den Verhandlungen des Kantonsrates und seiner Kommissionen rechtlich nicht zur Verantwortung gezogen werden. Der Kantonsrat kann die Immunität aufheben, wenn sie missbraucht wird.
 
@@ -1502,13 +1509,13 @@ Rechts- und Justizkommission
 
 - – Vorberatung oder Entscheid von Begnadigungsgesuchen nach Massgabe der Justizverordnung
 
-# 5. Verordnung über die Pensionskasse des Kantons Schwyz vom 19. Mai 2004[^53]
+# 5. Verordnung über die Pensionskasse des Kantons Schwyz vom 19. Mai 2004[^54]
 
 § 3 Abs. 1 Bst. f ([^1] Die Mitgliedschaft bei der Pensionskasse ist obligatorisch für:)
 
 - f) den Oberstaatsanwalt und dessen Stellvertretung.
 
-# 6. Steuergesetz vom 9. Februar 2000[^54]
+# 6. Steuergesetz vom 9. Februar 2000[^55]
 
 | § 222 | gg) Verweisung auf die Schweizerische Strafprozessordnung und das Beschwerdeverfahren |
 |---|---|
@@ -1519,7 +1526,7 @@ Soweit dieses Gesetz oder dessen Ausführungsbestimmungen nichts anderes vorschr
 
 <sup>1</sup> Das Verfahren richtet sich nach der Justizverordnung und der Schweizerischen Strafprozessordnung.
 
-# 7. Einführungsgesetz zum schweizerischen Zivilgesetzbuch vom 14. September 1978[^55]
+# 7. Einführungsgesetz zum schweizerischen Zivilgesetzbuch vom 14. September 1978[^56]
 
 | § 1 | I. Richterliche Behörden |
 |---|---|
@@ -1567,7 +1574,7 @@ Zuständigkeit und Verfahren für gerichtliche Entscheidungen beurteilen sich na
 
 § 14 Urkunds- und Beglaubigungspersonen treten in den Ausstand, wenn ein Ausschlussgrund gemäss den Bestimmungen der Schweizerischen Zivilprozessordnung vorliegt.
 
-# 8. Verordnung über die Beurkundung und die Beglaubigung vom 24. Mai 2000[^56]
+# 8. Verordnung über die Beurkundung und die Beglaubigung vom 24. Mai 2000[^57]
 
 § 2 Abs. 1 Bst. c ([^1] Begehren um Vornahme einer Beurkundung haben die zuständigen Amtsnotare innert angemessener Frist zu entsprechen, ausser)
 
@@ -1575,13 +1582,13 @@ Zuständigkeit und Verfahren für gerichtliche Entscheidungen beurteilen sich na
 
 § 12 Abs. 5[^5] Für den Beizug von Zeugen und Sachverständigen sind die entsprechenden Vorschriften der Schweizerischen Zivilprozessordnung, und bezüglich deren Ausstand § 14 des Einführungsgesetzes zum Zivilgesetzbuch sinngemäss anzuwenden. Vorbehalten bleiben die Vorschriften des Bundesrechts.
 
-# 9. Verordnung über die Bereinigung der dinglichen Rechte, die Anlage und Führung des eidgenössischen Grundbuches vom 26. Februar 1958[^57]
+# 9. Verordnung über die Bereinigung der dinglichen Rechte, die Anlage und Führung des eidgenössischen Grundbuches vom 26. Februar 1958[^58]
 
 § 23 Die Klage ist bei dem nach der Schweizerischen Zivilprozessordnung zuständigen Gericht anhängig zu machen.
 
 Abs. 2 wird aufgehoben.
 
-# 10. Verordnung über die amtliche Vermessung im Kanton Schwyz vom 6. März 1996[^58]
+# 10. Verordnung über die amtliche Vermessung im Kanton Schwyz vom 6. März 1996[^59]
 
 § 17 Abs. 4[^4] Gegen den Einspracheentscheid ist unabhängig vom Streitwert die Beschwerde gemäss der Schweizerischen Zivilprozessordnung an das Kantonsgericht zulässig.
 
@@ -1589,7 +1596,7 @@ Abs. 2 wird aufgehoben.
 
 <sup>2</sup> Im Übrigen finden die Verordnung über die Verwaltungsrechtspflege sowie auf das Verfahren gemäss § 17 Abs. 4 der vorliegenden Verordnung die Schweizerische Zivilprozessordnung Anwendung.
 
-# 11. Kantonale Vollzugsverordnung zum Schweizerischen Obligationenrecht und zu den dazugehörenden Ergänzungs- und Ausführungserlassen vom 25. Oktober 1974[^59]
+# 11. Kantonale Vollzugsverordnung zum Schweizerischen Obligationenrecht und zu den dazugehörenden Ergänzungs- und Ausführungserlassen vom 25. Oktober 1974[^60]
 
 | § 2 | 2. Richterliche Behörden |
 |---|---|
@@ -1622,7 +1629,7 @@ Das Bezirksgericht beurteilt einzelrichterlich im summarischen Verfahren aufgrun
 
 §§ 20 bis 22 werden aufgehoben.
 
-# 12. Verordnung über die Verwaltungsrechtspflege vom 6. Juni 1974[^60]
+# 12. Verordnung über die Verwaltungsrechtspflege vom 6. Juni 1974[^61]
 
 | § 4 | d) Anwendung der Justizverordnung |
 |---|---|
@@ -1664,11 +1671,11 @@ Im Übrigen sind die Bestimmungen der Schweizerischen Zivilprozessordnung sinnge
 
 § 77 Abs. 2[^2] Urteile des Verwaltungsgerichtes in Klagefällen werden nach den Vorschriften der Schweizerischen Zivilprozessordnung vollstreckt, soweit sich aus der Natur der Sache nichts anderes ergibt.
 
-# 13. Gesetz über den kantonalen Sicherheitsstützpunkt Biberbrugg vom 17. März 1999[^61]
+# 13. Gesetz über den kantonalen Sicherheitsstützpunkt Biberbrugg vom 17. März 1999[^62]
 
 § 1 Der Kanton errichtet und betreibt in Biberbrugg einen Sicherheitsstützpunkt für die Kantonspolizei, die Staatsanwaltschaft und den Vollzug von Haft und von Freiheitsstrafen.
 
-# 14. Einführungsverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs vom 25. Oktober 1974[^62]
+# 14. Einführungsverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs vom 25. Oktober 1974[^63]
 
 | § 12 | Richterliche Behörden |
 |---|---|
@@ -1706,37 +1713,37 @@ Das Bezirksgericht beurteilt einzelrichterlich im summarischen Verfahren nebst d
 
 Im Übrigen gelten die Bestimmungen der Justizverordnung und der Schweizerischen Zivilprozessordnung.
 
-# 15. Gesetz über die Landwirtschaft vom 26. November 2003[^63]
+- 15. Gesetz über die Landwirtschaft vom 26. November 2003[^64]
 
 § 25 Der Einzelrichter entscheidet zivilrechtliche Streitigkeiten über das Kaufs- und Vorkaufsrecht der Verwandten (Art. 25 und 42 BGBB) sowie das Vorkaufsrecht des Pächters (Art. 47 BGBB).
 
 § 31 Der Einzelrichter entscheidet zivilrechtliche Streitigkeiten aus Verträgen über die landwirtschaftliche Pacht und Begehren um Erstreckung des Pachtverhältnisses (Art. 15 Abs. 3 und 26 LPG).
 
-# 16. Kantonale Verordnung zum Bundesgesetz über den Wald vom 21. Oktober 1998[^64]
+# 16. Kantonale Verordnung zum Bundesgesetz über den Wald vom 21. Oktober 1998[^65]
 
 § 23a Wer einem Feuer- oder Feuerwerksverbot nach § 14a zuwiderhandelt, wird mit Busse bestraft, sofern nicht ein mit einer höheren Strafe bedrohter Straftatbestand des Bundesrechts erfüllt ist.
 
-# 17. Gesetz über die Erhebung einer Kurtaxe durch die Gemeinden vom 10. November 1970[^65]
+# 17. Gesetz über die Erhebung einer Kurtaxe durch die Gemeinden vom 10. November 1970[^66]
 
 § 6 Abs. 2[^2] Verfahren und Zuständigkeit richten sich nach der Justizverordnung und der Schweizerischen Strafprozessordnung.
 
-# 18. Verordnung betreffend Aufstellung und Betrieb von Dampfkesseln und Dampfgefässen vom 14. Januar 1926[^66]
+# 18. Verordnung betreffend Aufstellung und Betrieb von Dampfkesseln und Dampfgefässen vom 14. Januar 1926[^67]
 
 § 11 Abs. 1
 
 <sup>1</sup> Ist eine Explosion erfolgt, so ist der Betriebsinhaber verpflichtet, ohne Verzug der Staatsanwaltschaft und der Prüfungsstelle gleichzeitig Anzeige zu erstatten. Vor der amtlichen Untersuchung darf der durch den Unfall geschaffene Zustand nicht verändert werden, es sei denn zur Verhütung weiteren Schadens und zur Rettung von Personen.
 
-# 19. Vollziehungsverordnung zur bundesrätlichen Verordnung über Azetylen, Sauerstoff und Kalziumkarbid vom 29. Oktober 1953[^67]
+# 19. Vollziehungsverordnung zur bundesrätlichen Verordnung über Azetylen, Sauerstoff und Kalziumkarbid vom 29. Oktober 1953[^68]
 
 § 4 Übertretungen der für die Aufstellung oder Einrichtung der in § 1 bezeichneten Lager, Apparate und Anlagen geltenden Vorschriften werden nach Massgabe der Justizverordnung und der Schweizerischen Strafprozessordnung mit Busse bis Fr. 500.-- gebüsst.
 
-# 20. Gesetz über die Prämienverbilligung in der Krankenpflegeversicherung[^68]
+# 20. Gesetz über die Prämienverbilligung in der Krankenpflegeversicherung[^69]
 
 § 24 Abs. 2
 
 <sup>2</sup> Es ist auch für die Entscheidung von Streitigkeiten aus Zusatzversicherungen zur sozialen Krankenversicherung zuständig.
 
-# 21. Planungs- und Baugesetz vom 14. Mai 1987[^69]
+# 21. Planungs- und Baugesetz vom 14. Mai 1987[^70]
 
 § 80 Abs. 2 und 4
 
@@ -1748,21 +1755,21 @@ Im Übrigen gelten die Bestimmungen der Justizverordnung und der Schweizerischen
 
 <sup>1</sup> Wer Bauten und Anlagen ohne Baubewilligung oder in Abweichung einer Baubewilligung errichtet, ändert oder umnutzt, wird nach den Vorschriften der Justizverordnung und der Schweizerischen Strafprozessordnung mit Busse bis Fr. 50 000.-- bestraft. Bei Gewinnsucht ist die Strafbehörde an den Höchstbetrag der Busse nicht gebunden.
 
-# 22. Gesetz über den Bevölkerungsschutz und den Zivilschutz vom 16. März 2005[^70]
+# 22. Gesetz über den Bevölkerungsschutz und den Zivilschutz vom 16. März 2005[^71]
 
 § 10 Abs. 1
 
 <sup>1</sup> Genügt § 72 der Justizverordnung für ausserordentliche Besetzungen zur Aufrechterhaltung der Rechtspflege infolge äusserer Umstände nicht, kann die gerichtliche Aufsichtsbehörde ausserordentliche Ersatzrichter ernennen oder ein anderes Gericht vorübergehend mit dessen Aufgaben betrauen.
 
-# 23. Verordnung über die Schadenwehr vom 27. Januar 1994[^71]
+# 23. Verordnung über die Schadenwehr vom 27. Januar 1994[^72]
 
 § 36 Widerhandlungen gegen diese Verordnung oder gegen die gestützt darauf erlassenen Vorschriften des Kantons und der Gemeinden werden nach den Vorschriften der Justizverordnung und der Schweizerischen Strafprozessordnung mit Busse bestraft.
 
-# 24. Verordnung über die obligatorische Versicherung der Gebäude gegen Feuer- und Elementarschäden vom 25. März 1981[^72]
+# 24. Verordnung über die obligatorische Versicherung der Gebäude gegen Feuer- und Elementarschäden vom 25. März 1981[^73]
 
 § 3 Abs. 3[^3] Ist eine Einigung nicht möglich, so setzt der Einzelrichter des Ortes, wo das zu versichernde Objekt liegt, den Versicherungswert im summarischen Verfahren fest.
 
-# 25. Verordnung betreffend Sammlungen zu wohltätigen und gemeinnützigen Zwecken vom 25. Januar 1946[^73]
+# 25. Verordnung betreffend Sammlungen zu wohltätigen und gemeinnützigen Zwecken vom 25. Januar 1946[^74]
 
 § 7 Zur Strafverfolgung ist die Staatsanwaltschaft zuständig. Sie verfolgt Widerhandlungen gegen die vorliegende Verordnung von Amtes wegen.
 
@@ -1784,7 +1791,7 @@ Im Übrigen gelten die Bestimmungen der Justizverordnung und der Schweizerischen
 
 <sup>2</sup> Nach Abschluss der Untersuchung überweist die Staatsanwaltschaft die beschlagnahmten Gelder und Naturalien jener Behörde, die gemäss § 3 zur Bewilligung zuständig ist. Diese Behörde entscheidet über die Verwendung des Sammelergebnisses zugunsten eines wohltätigen oder gemeinnützigen Zweckes.
 
-# 26. Gesundheitsverordnung vom 16. Oktober 2002[^74]
+# 26. Gesundheitsverordnung vom 16. Oktober 2002[^75]
 
 § 48 Abs. 2
 
@@ -1796,13 +1803,13 @@ Im Übrigen gelten die Bestimmungen der Justizverordnung und der Schweizerischen
 
 § 54 Das Verfahren richtet sich, soweit es nicht bundesrechtlich geregelt ist, nach den Bestimmungen für die verwaltungsgerichtliche Klage gemäss der Verordnung über die Verwaltungsrechtspflege und nach den Bestimmungen der Justizverordnung.
 
-# 27. Verordnung über die Volksschule vom 19. Oktober 2005[^75]
+# 27. Verordnung über die Volksschule vom 19. Oktober 2005[^76]
 
 § 41 Abs. 4
 
 <sup>4</sup> Für Tatbestände, die dem schweizerischen oder kantonalen Strafgesetz unterliegen, gelten die Vorschriften der Schweizerischen Strafprozessordnung. Solche Fälle hat die Lehrperson der Schulleitung zur Weiterleitung an die zuständige Untersuchungsbehörde zu melden.
 
-[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 22-82 mit Änderung vom 17. März 2010 (PolV, GS 22-97a), vom 14. September 2011 (Einführungsgesetz zum schweizerischen Zivilgesetzbuch, GS-23-14e), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80r), vom 20. November 2013 (FHG, GS 23-83b), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 25. März 2015 (GS 24-30).
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 22-82 mit Änderung vom 17. März 2010 (PolV, GS 22-97a), vom 14. September 2011 (Einführungsgesetz zum schweizerischen Zivilgesetzbuch, GS-23-14e), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80r), vom 20. November 2013 (FHG, GS 23-83b), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 25. März 2015 (WAG, GS 24-29b) und vom 25. März 2015 (GS 24-30).
 [^2]: BBl 2007 6977.
 [^3]: BBl 2009 1993.
 [^4]: BBl 2009 21.
@@ -1837,43 +1844,44 @@ Im Übrigen gelten die Bestimmungen der Justizverordnung und der Schweizerischen
 [^33]: SR 351.1.
 [^34]: SR 313.0.
 [^35]: Abs. 4 in der Fassung vom 25. September 2013.
-[^36]: SR 220.
-[^37]: Inkraftsetzung der §§ 23, 24, 34, 47, 48 Bst. h und i, 50, 53 bis 55, 59, 63, 64, 114, Anhang Ziffer 4/§ 77 Bst. e am 1. April 2010 (Abl 2010 643) und die übrigen Bestimmungen am 1. Januar 2011 (Abl 2010 1508); Änderungen vom 17. März 2010 am 1. Januar 2011 (Abl 2010 2291), vom 14. September 2011 am 1. Januar 2013 (Abl 2012 2962), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 25. März 2015 am 1. Juli 2015 (Abl 2015 1366) und vom 20. November 2013 am 1. Januar 2016 (Abl 2015 2211) in Kraft getreten.
-[^38]: Fassung vom 25. September 2013.
-[^39]: SRSZ 231.110; GS 16-427.
-[^40]: SRSZ 232.110; GS 16-563
-[^41]: SRSZ 232.210; GS 4-348.
-[^42]: SRSZ 232.220; GS 15-720.
-[^43]: SRSZ 232.221; GS 15-721.
-[^44]: SRSZ 232.230; GS 16-696.
-[^45]: SRSZ 233.110; GS 16-509.
-[^46]: SRSZ 233.220; GS 18-392.
-[^47]: SRSZ 270.310; GS 17-13.
-[^48]: SRSZ 270.320; GS 16-140.
-[^49]: SRSZ 111.210; GS 22-8.
-[^50]: SRSZ 140.100; GS 15-733.
-[^51]: SRSZ 140.310; GS 19-116.
-[^52]: SRSZ 142.110; GS 16-841.
-[^53]: SRSZ 145.210; GS 20-551.
-[^54]: SRSZ 172.200; GS 19-492.
-[^55]: SRSZ 210.100; GS 17-79.
-[^56]: SRSZ 210.210; GS 19-597.
-[^57]: SRSZ 213.410; GS 14-82.
-[^58]: SRSZ 214.110; GS 19-509.
-[^59]: SRSZ 217.110; GS 16-549.
-[^60]: SRSZ 234.110; GS 16-455.
-[^61]: SRSZ 250.110; GS 20-1.
-[^62]: SRSZ 270.110; GS 16-545.
-[^63]: SRSZ 312.100; GS 20-452.
-[^64]: SRSZ 313.110; GS 19-329.
-[^65]: SRSZ 314.110; GS 15-784.
-[^66]: SRSZ 351.510; GS 10-323.
-[^67]: SRSZ 351.520; GS 13-486.
-[^68]: SRSZ 361.100; GS 21-145.
-[^69]: SRSZ 400.100; GS 17-685.
-[^70]: SRSZ 512.100; GS 21-18.
-[^71]: SRSZ 530.110; GS 18-381.
-[^72]: SRSZ 531.110; GS 17-304.
-[^73]: SRSZ 544.110; GS 12-444.
-[^74]: SRSZ 571.110; GS 20-364.
-[^75]: SRSZ 611.210; GS 21-38.
+[^36]: Abs. 2 in der Fassung vom 25. März 2015.
+[^37]: SR 220.
+[^38]: Inkraftsetzung der §§ 23, 24, 34, 47, 48 Bst. h und i, 50, 53 bis 55, 59, 63, 64, 114, Anhang Ziffer 4/§ 77 Bst. e am 1. April 2010 (Abl 2010 643) und die übrigen Bestimmungen am 1. Januar 2011 (Abl 2010 1508); Änderungen vom 17. März 2010 am 1. Januar 2011 (Abl 2010 2291), vom 14. September 2011 am 1. Januar 2013 (Abl 2012 2962), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 25. März 2015 (GS 24-30) am 1. Juli 2015 (Abl 2015 1366), vom 20. November 2013 am 1. Januar 2016 (Abl 2015 2211) und vom 25. März 2015 (GS 24-29b) am 1. Januar 2017 (Abl 2016 2674) in Kraft getreten.
+[^39]: Fassung vom 25. September 2013.
+[^40]: SRSZ 231.110; GS 16-427.
+[^41]: SRSZ 232.110; GS 16-563
+[^42]: SRSZ 232.210; GS 4-348.
+[^43]: SRSZ 232.220; GS 15-720.
+[^44]: SRSZ 232.221; GS 15-721.
+[^45]: SRSZ 232.230; GS 16-696.
+[^46]: SRSZ 233.110; GS 16-509.
+[^47]: SRSZ 233.220; GS 18-392.
+[^48]: SRSZ 270.310; GS 17-13.
+[^49]: SRSZ 270.320; GS 16-140.
+[^50]: SRSZ 111.210; GS 22-8.
+[^51]: SRSZ 140.100; GS 15-733.
+[^52]: SRSZ 140.310; GS 19-116.
+[^53]: SRSZ 142.110; GS 16-841.
+[^54]: SRSZ 145.210; GS 20-551.
+[^55]: SRSZ 172.200; GS 19-492.
+[^56]: SRSZ 210.100; GS 17-79.
+[^57]: SRSZ 210.210; GS 19-597.
+[^58]: SRSZ 213.410; GS 14-82.
+[^59]: SRSZ 214.110; GS 19-509.
+[^60]: SRSZ 217.110; GS 16-549.
+[^61]: SRSZ 234.110; GS 16-455.
+[^62]: SRSZ 250.110; GS 20-1.
+[^63]: SRSZ 270.110; GS 16-545.
+[^64]: SRSZ 312.100; GS 20-452.
+[^65]: SRSZ 313.110; GS 19-329.
+[^66]: SRSZ 314.110; GS 15-784.
+[^67]: SRSZ 351.510; GS 10-323.
+[^68]: SRSZ 351.520; GS 13-486.
+[^69]: SRSZ 361.100; GS 21-145.
+[^70]: SRSZ 400.100; GS 17-685.
+[^71]: SRSZ 512.100; GS 21-18.
+[^72]: SRSZ 530.110; GS 18-381.
+[^73]: SRSZ 531.110; GS 17-304.
+[^74]: SRSZ 544.110; GS 12-444.
+[^75]: SRSZ 571.110; GS 20-364.
+[^76]: SRSZ 611.210; GS 21-38.
