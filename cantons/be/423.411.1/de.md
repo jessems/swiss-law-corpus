@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.411.1"
 title: "Kantonale Kulturförderungsverordnung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/117696/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/117698/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21392"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 423.411.1
 
 Kantonale Kulturförderungsverordnung (KKFV)
-vom 13.11.2013 (Stand 01.01.2016)
+vom 13.11.2013 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 38 des Kantonalen Kulturförderungsgesetzes vom 12. Juni
@@ -273,15 +273,19 @@ b
 für Beiträge über 10 000 bis 20 000 Franken das Amt für Kultur,
 c
 für Beiträge über 20 000 bis 200 000 Franken die Erziehungsdirektion.
-3
-Im Übrigen ist die Gesetzgebung über das Sonderstatut des Berner Juras und
-über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel
-bei der Zuständigkeit für die Gewährung von Beiträgen zu beachten.
+2a
+Für Beiträge bis 10'000 Franken, die den zweisprachigen Amtsbezirk Biel
+betreffen, ist die oder der Beauftragte für französischsprachige und zweisprachige Angelegenheiten des Amtes für Kultur anstelle der Abteilung zuständig. *
 
 423.411.1
 
 6
 
+3
+
+Im Übrigen ist die Gesetzgebung über das Sonderstatut des Berner Juras und
+über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel
+bei der Zuständigkeit für die Gewährung von Beiträgen zu beachten.
 4
 
 Über die Gewährung von Beiträgen von mehr als 200 000 Franken entscheidet das Organ, das über die entsprechenden verfassungsmässigen Ausgabenbefugnisse verfügt. Die Erziehungsdirektion entscheidet über die Ablehnung
@@ -318,10 +322,6 @@ Die zuständige Stelle der zuständigen Direktion kann für die Vorbereitung bes
 
 Sie kann insbesondere eine Jury mit der Durchführung eines Wettbewerbs
 und der Beurteilung der eingereichten Arbeiten beauftragen.
-3
-
-Für nicht ständige Gremien gelten die Artikel 39 bis 45 und 47 sinngemäss,
-soweit die einsetzende Stelle nichts anderes anordnet.
 
 1)
 
@@ -330,6 +330,11 @@ BSG 935.520
 7
 
 423.411.1
+
+3
+
+Für nicht ständige Gremien gelten die Artikel 39 bis 45 und 47 sinngemäss,
+soweit die einsetzende Stelle nichts anderes anordnet.
 
 4.3 Vertreterinnen und Vertreter des Kantons in Kulturinstitutionen
 Art. 20
@@ -371,9 +376,6 @@ Zuständigkeiten
 Massnahmen zugunsten besonderer Bedürfnisse der Fahrenden obliegen der
 zuständigen Stelle der Direktion, in deren Aufgabenbereich das betreffende
 Geschäft fällt.
-2
-
-Die Zuständigkeit für die Gewährung von Beiträgen aus dem Kulturförderungsfonds richtet sich nach Artikel 16.
 
 1)
 
@@ -383,6 +385,9 @@ BSG 153.15
 
 8
 
+2
+
+Die Zuständigkeit für die Gewährung von Beiträgen aus dem Kulturförderungsfonds richtet sich nach Artikel 16.
 Art. 23
 Arbeitsgruppe
 1
@@ -829,7 +834,7 @@ Péry-La Heutte, Petit-Val, Plateau de Diesse, Rebévelier, Reconvilier, Renan
 Schelten, Seehof, Sonceboz-Sombeval, Sonvilier, Sorvilier, Tavannes, Tramelan, Valbirse, Villeret. *
 4
 
-Folgende Kulturinstitutionen werden in der gesamten Region Biel / Bienne-Seeland-Jura Bernois unterstützt:
+Folgende Kulturinstitutionen werden in der gesamten Region Biel / BienneSeeland-Jura Bernois unterstützt:
 a
 b
 c
@@ -1078,6 +1083,7 @@ Beschluss
 09.09.2015
 09.09.2015
 28.10.2015
+21.12.2016
 
 Inkrafttreten
 01.01.2014
@@ -1094,6 +1100,7 @@ Inkrafttreten
 01.11.2015
 01.11.2015
 01.01.2016
+01.01.2017
 
 Element
 Erlass
@@ -1110,6 +1117,7 @@ Art. A1-4
 Art. A1-5
 Art. A1-6
 Art. A1-1 Abs. 2
+Art. 16 Abs. 2a
 
 Änderung
 Erstfassung
@@ -1126,6 +1134,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 
 BAG-Fundstelle
 13-103
@@ -1142,6 +1151,7 @@ BAG-Fundstelle
 15-63
 15-63
 15-89
+17-002
 
 21
 
@@ -1150,6 +1160,7 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 16 Abs. 2a
 Titel A1
 Titel A1
 Art. A1-1
@@ -1166,6 +1177,7 @@ Art. A1-6
 
 Beschluss
 13.11.2013
+21.12.2016
 14.05.2014
 09.09.2015
 17.09.2014
@@ -1182,6 +1194,7 @@ Beschluss
 
 Inkrafttreten
 01.01.2014
+01.01.2017
 01.07.2014
 01.11.2015
 01.12.2014
@@ -1199,6 +1212,7 @@ Inkrafttreten
 Änderung
 Erstfassung
 eingefügt
+eingefügt
 geändert
 eingefügt
 geändert
@@ -1214,6 +1228,7 @@ geändert
 
 BAG-Fundstelle
 13-103
+17-002
 14-50
 15-63
 14-83
