@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "850.03.1"
 title: "RÈGLEMENT d’application de la loi du 9 novembre 2010 sur l’harmonisation et la coordination de l’octroi des prestations sociales et d’aide à la formation et au logement cantonales vaudoises"
 lang: "fr"
-version: "2016-03-01"
-source: "https://www.lexfind.ch/tolv/136149/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/136151/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24296"
 format: "pdf"
 ---
 
-Adopté le 30.05.2012, entrée en vigueur le 01.01.2013 - Etat au 01.03.2016 (en vigueur)
+Adopté le 30.05.2012, entrée en vigueur le 01.01.2013 - Etat au 01.01.2017 (en vigueur)
 
 RÈGLEMENT
 850.03.1
@@ -80,7 +80,7 @@ participations qualifiées commerciales ne sont pas prises en compte pour le cal
 R. d'applic. LHPS
 
 Art. 4
-Fortune 1
+Fortune 1, 7
 1
 Pour le calcul de la fortune déterminante, des franchises équivalentes aux seuils d'imposition au sens des
 articles 58 et 60 de la loi sur les impôts directs cantonaux (ci-après : LI) Asont déduites de la fortune. Les dettes ne sont pas
@@ -91,6 +91,8 @@ enregistrés vivant en ménage commun et des partenaires vivant en ménage commu
 3
 Sur la valeur fiscale d’un immeuble dont le requérant est propriétaire et qui lui sert de demeure permanente, s’applique
 une franchise de CHF 300'000.-.
+4
+Sur la valeur de la fortune commerciale, s'applique une franchise par UER de CHF 100'000.-.
 Art. 5
 Situations particulières de taxation
 1
@@ -867,7 +869,7 @@ O
 (1) et (2) en référence à l'article 14, alinéa 2 du règlement d'application LHPS
 
 en vigueur
-Etat au 01.03.2016
+Etat au 01.01.2017
 
 Tableau des modifications ( RLHPS )
 
