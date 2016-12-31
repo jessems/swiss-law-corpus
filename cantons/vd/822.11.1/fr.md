@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "822.11.1"
 title: "RÈGLEMENT d'application de la loi du 5 juillet 2005 sur l'emploi"
 lang: "fr"
-version: "2016-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/b61b11e3-c11e-40fb-a1b2-5b6994d9e029/html"
+version: "2017-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/b5682f76-3d63-46f7-b45f-37aca08ee5c6/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19551"
 format: "portal-html"
 ---
@@ -536,7 +536,7 @@ arrête
 
 <sup>1</sup> …
 
-<sup>2</sup> Les personnes contrôlées qui n'ont pas respecté leurs obligations en matière d'annonce et d'autorisation visées à l'article 6 LTN s'acquittent d'un émolument d'un montant de CHF 100.- par heure.
+<sup>2</sup> Les personnes contrôlées qui n'ont pas respecté leurs obligations en matière d'annonce et d'autorisation visées à l'article 6 LTN[^49] s'acquittent d'un émolument d'un montant de CHF 150.- par heure.
 
 # Titre VI Dispositions finales
 
@@ -602,6 +602,6 @@ arrête
 [^46]: Loi fédérale du 08.10.1999 sur les conditions minimales de travail et de salaire applicables aux travailleurs détachés en Suisse et sur les mesures d'accompagnement (RS 823.20)
 [^47]: Historique: Modif. 4 du 01.10.2008 (Modification ; entrée en vigueur au 01.11.2008)
 [^48]: Historique: Modif. 4 du 01.10.2008 (Modification Al. t,2; entrée en vigueur au 01.11.2008; Abrogation Al. 1; entrée en vigueur au 01.11.2008) / Modif. 9 du 02.11.2016 (Modification Al. 2; entrée en vigueur au 01.01.2017)
-[^49]: Voir l'organigramme de l'Etat de Vaud
-[^50]: Loi fédérale du 17.06.2005 concernant des mesures en matière de lutte contre le travail au noir (RS 822.41)
+[^49]: Loi fédérale du 17.06.2005 concernant des mesures en matière de lutte contre le travail au noir (RS 822.41)
+[^50]: Voir l'organigramme de l'Etat de Vaud
 [^51]: Code des obligations du 30 mars 1911, RS 220
