@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Ordinanza del 30 novembre 2012 sulla riduzione delle emissioni di CO<sub>2</sub> (Ordinanza sul CO<sub>2</sub>)"
 lang: "it"
-version: "2016-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20160801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20160801-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sulla riduzione delle emissioni di CO2
 641.711
 
 (Ordinanza sul CO2)
-del 30 novembre 2012 (Stato 1° agosto 2016)
+del 30 novembre 2012 (Stato 1° gennaio 2017)
 
 Il Consiglio federale svizzero,
 vista la legge del 23 dicembre 20111 sul CO2 (legge sul CO2),
@@ -5154,50 +5154,32 @@ Ossido di etilene/glicoli etilenici
 
 O sul CO2
 
-Allegato 10
-(art. 86 cpv. 1, 89 cpv. 3)
+Allegato 10154
+(art. 86 cpv. 1, 89 cpv. 2)
 
 Carburanti le cui emissioni di CO2 devono essere compensate
 Voce della tariffa
-doganale154
+doganale155
 
-Designazione della
-merce
+Designazione
+della merce
 
 Fattore di emissione
 t CO2 per 1000 kg
 
-Fattore di emissione
-t CO2 per TJ
-
-Fattore di emissione
-t CO2 per m3
-
 Benzina e sue
-frazioni, senza la
-benzina avio
+frazioni, senza
+la benzina avio
 Benzina avio
-
-3,14
-
-73,90
-
-2,34
-
-72,50
-
-2, 27
-
-2710.1911
-
-Petrolio, incl.
-cherosene
 
 3,15
 
-73,20
+2710.1911
 
-2,52
+Petrolio,
+incl. cherosene
+
+3,14
 
 2710.1912
 
@@ -5205,40 +5187,24 @@ Olio diesel
 
 3,15
 
-73,60
-
-2,63
-
 2711.1110
 
 Gas naturale
 liquefatto
 
-2,56
-
-55,0
-
-1,15
+2,58
 
 2711.2110
 
 Gas naturale allo
 stato gassoso
 
-2,56
-
-55,0
-
-0,002
+2,58
 
 GPL (butano,
 propano)
 
 3,01
-
-65,50
-
-1,63
 
 2710.1211
 ex 2710.1211
@@ -5250,26 +5216,79 @@ ex 2711
 
 3,17
 
-a un potere calorifico a una densità*
-(PCI) di 42,5 MJ/kg di 744 kg/m3
-a un potere calorifico a una densità*
-(PCI) di 43,7 MJ/kg di 715 kg/m3
-a un potere calorifico a una densità*
-(PCI) di 43,0 MJ/kg di 800 kg/m3
-a un potere calorifico a una densità*
-(PCI) di 42,8 MJ/kg di 835 kg/m3
-a un potere calorifico a una densità**
-(PCI) di 46,5 MJ/kg di 451 kg/m3
-a un potere calorifico a una densità***
-(PCI) di 46,5 MJ/kg di 0,793 kg/m3
-a un potere calorifico a una densità*
-(PCI) di 46,0 MJ/kg di 540 kg/m3
+Fattore di emissione
+t CO2 per TJ
+
+Fattore di emissione
+t CO2 per m3
+
+73,80
+
+2,32
+
+72,50
+
+2,27
+
+72,80
+
+2,51
+
+73,30
+
+2,62
+
+56,4
+
+1,16
+
+56,4
+
+0,002
+
+65,50
+
+1,63
+
+a un potere calorifico
+(PCI) di 42,6 MJ/kg
+a un potere calorifico
+(PCI) di 43,7 MJ/kg
+a un potere calorifico
+(PCI) di 43,2 MJ/kg
+a un potere calorifico
+(PCI) di 43,0 MJ/kg
+a un potere calorifico
+(PCI) di 45,7 MJ/kg
+a un potere calorifico
+(PCI) di 45,7 MJ/kg
+a un potere calorifico
+(PCI) di 46,0 MJ/kg
+
+a una densità*
+di 737 kg/m3
+a una densità*
+di 715 kg/m3
+a una densità*
+di 799 kg/m3
+a una densità*
+di 830 kg/m3
+a una densità**
+di 451 kg/m3
+a una densità***
+di 0,795 kg/m3
+a una densità*
+di 540 kg/m3
 
 a 15 °C
-a –161.5 °C
+a –161,5 °C
 a 0 °C, 1 bar
 
-154 RS 632.10, All.
+154
+
+Nuovo testo giusta il n. II dell’O del 22 giu. 2016, in vigore dal 1° gen. 2017
+(RU 2016 2473).
+155 RS 632.10, allegato
 
 73
 
@@ -5277,13 +5296,13 @@ a 0 °C, 1 bar
 
 Imposte
 
-Allegato 11155
+Allegato 11156
 (art. 94 cpv. 2)
 
 Tariffa della tassa sul CO2 sui combustibili:
 84 franchi per tonnellata di CO2
 Voce della tariffa
-doganale156
+doganale157
 
 Designazione della merce
 
@@ -5365,13 +5384,13 @@ ogni 1000 kg
 
 – – – – – medi e pesanti
 
-155
+156
 
 266.30
 
 Nuovo testo giusta il n. II dell’O del DATEC del 24 set. 2015. in vigore dal 1° gen. 2016
 (RU 2015 3939).
-156 RS 632.10, All.
+157 RS 632.10, All.
 
 74
 

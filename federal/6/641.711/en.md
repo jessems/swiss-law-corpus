@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Verordnung vom 30. November 2012 über die Reduktion der CO<sub>2</sub>-Emissionen (CO<sub>2</sub>-Verordnung)"
 lang: "en"
-version: "2016-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20160801/en/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20160801-en-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20170101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20170101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,9 +16,7 @@ provided for information purposes only and has no legal force.
 Ordinance
 on the Reduction of CO2 Emissions
 (CO2 Ordinance)
-of 30 November 2012 (Status as of 1 August 2016)
-
-Please note: this translation does not yet include the amendments of 1.1.2017
+of 30 November 2012 (Status as of 1 January 2017)
 
 The Swiss Federal Council,
 on the basis of the CO2 Act of 23 December 20111 (CO2 Act),
@@ -5194,12 +5192,12 @@ Taxation
 
 CO2 Ordinance
 
-Annex 10
+Annex 10155
 (Art. 86 para. 1 and 89 para. 2)
 
 Motor fuels for which CO2 emissions must be compensated
 Customs tariff
-number155
+number156
 
 2710.1211
 ex 2710.1211
@@ -5208,6 +5206,10 @@ ex 2710.1211
 2711.1110
 2711.2110
 ex 2711
+
+*
+**
+***
 
 Description
 
@@ -5223,13 +5225,13 @@ fractions thereof,
 without aviation fuel
 Aviation fuel
 
-3.14
+3.15
 3.17
 
 Petroleum oil, incl.
 aviation petrol
 
-3.15
+3.14
 
 Diesel oil
 
@@ -5238,32 +5240,20 @@ Diesel oil
 Liquefied natural gas
 Natural gas in gaseous state
 
-2.56
-2.56
+2.58
+2.58
 
 LPG (butane, propane) 3.01
 
-*
-**
-***
+73.80
 
-at 15 °C
-at –161.5 °C
-at 0 °C, 1 bar
-
-155
-
-SR 632.10 Annex
-
-73.90
-
-2.34
+2.32
 
 at a calorific value
-(Hu) of 42.5 MJ/kg
+(Hu) of 42.6 MJ/kg
 
 with a density*
-of 744 kg/m3
+of 737 kg/m3
 
 72.50
 
@@ -5275,45 +5265,45 @@ at a calorific value
 with a density*
 of 715 kg/m3
 
-73.20
+72.80
 
-2.52
+2.51
 
 at a calorific value
-(Hu) of 43.0 MJ/kg
+(Hu) of 43.2 MJ/kg
 
 with a density*
-of 800 kg/m3
+of 799 kg/m3
 
-73.60
+73.30
 
-2.63
+2.62
 
 at a calorific value
-(Hu) from 42.8 MJ/kg
+(Hu) from 43.0 MJ/kg
 
 with a density*
-of 835 kg/m3
+of 830 kg/m3
 
-55.0
+56.4
 
-1.15
+1.16
 
 at a calorific value
-(Hu) of 46.5 MJ/kg
+(Hu) of 45.7 MJ/kg
 
 with a density**
 of 451 kg/m3
 
-55.0
+56.4
 
 0.002
 
 at a calorific value
-(Hu) from 46.5 MJ/kg
+(Hu) from 45.7 MJ/kg
 
 with a density***
-of 0.793 kg/m3
+of 0.795 kg/m3
 
 65.50
 
@@ -5325,18 +5315,28 @@ at a calorific value
 with a density*
 of 540 kg/m3
 
+at 15 °C
+at –161.5 °C
+at 0 °C, 1 bar
+
+155
+
+Amended by No II of the Ordinance of 22 June 2016, in force since 1 Jan. 2017
+(AS 2016 2473).
+156 SR 632.10 Annex
+
 73
 
 641.711
 
 Taxation
 
-Annex 11156
+Annex 11157
 (Art. 94 para. 2)
 
 Tariff of the CO2 levy for thermal fuels: 60 francs per tonne CO2
 Customs tariff Description
-number157
+number158
 
 levy
 Fr.
@@ -5400,13 +5400,13 @@ per 1000 kg
 – – – – – medium, having a sulphur content
 1999 – – – – other distillates and products:
 
-156
+157
 
 266.30
 
 Amended by No II of the DETEC Ordinance of 24 Sept. 2015, in force since 1 Jan. 2016
 (AS 2015 3939).
-157 SR 632.10 Annex
+158 SR 632.10 Annex
 
 74
 
