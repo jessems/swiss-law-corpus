@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.114"
 title: "Verordnung des Regierungsrates über die Rechtsstellung der Lehrpersonen an den Volksschulen"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/90319/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/90323/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18191"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates über die Rechtsstellung
 der Lehrpersonen an den Volksschulen *
-vom 25. Januar 2005 (Stand 1. Januar 2015)
+vom 25. Januar 2005 (Stand 1. Januar 2017)
 
 1. Allgemeine Bestimmungen
 § 1*
@@ -92,8 +92,9 @@ Fortführung kann nur als unbefristetes Anstellungsverhältnis erfolgen.
 § 9
 Berufseinführung
 1 Neu und wieder in den Beruf einsteigende Personen durchlaufen eine obligatorische Berufseinführung von maximal drei Jahren.
-2 Wieder in den Beruf einsteigende Personen können ganz oder teilweise von der Berufseinführung freigestellt werden, wenn die Lücke zwischen letzter Anstellung als
-Lehrperson und Wiedereinstieg kleiner als fünf Jahre ist. *
+2 Wieder in den Beruf einsteigende Personen können ganz oder teilweise von der
+Berufseinführung freigestellt werden, wenn die Lücke zwischen letzter Anstellung
+als Lehrperson und Wiedereinstieg kleiner als fünf Jahre ist. *
 3 … *
 4 Das Departement regelt das Nähere.
 § 10
@@ -488,23 +489,32 @@ Orientierungstag über Militär-, Schutz- und Zivildienst
 Entlassung aus der Militärdienstpflicht
 1 Tag
 Todesfälle:
-8.1. Ehepartner oder -partnerin
+8.1.
+Ehepartner oder -partnerin
 3 Tage
-8.2. Lebenspartner oder -partnerin
+8.2.
+Lebenspartner oder -partnerin
 3 Tage
-8.3. eigene Kinder oder Stiefkinder
+8.3.
+eigene Kinder oder Stiefkinder
 3 Tage
-8.4. Enkelkinder und weitere Nachkommen
+8.4.
+Enkelkinder und weitere Nachkommen
 1 Tag
-8.5. Eltern
+8.5.
+Eltern
 2 Tage
-8.6. Geschwister
+8.6.
+Geschwister
 2 Tage
-8.7. Schwiegereltern
+8.7.
+Schwiegereltern
 2 Tage
-8.8. Eltern des Lebenspartners oder der -partnerin
+8.8.
+Eltern des Lebenspartners oder der -partnerin
 2 Tage
-8.9. Schwiegertöchter und -söhne
+8.9.
+Schwiegertöchter und -söhne
 1 Tag
 8.10. Lebenspartnerin oder Lebenspartner des Sohnes oder der Tochter 1 Tag
 8.11. Grosseltern
@@ -584,18 +594,18 @@ personalrechtlicher Bestimmungen stellen.
 § 42
 Einreihung
 1 Die Einreihung der Lehrpersonen richtet sich nach der Verordnung des Grossen
-Rates über die Besoldung der Lehrpersonen 1) und dem Anhang. Der Anhang unterscheidet nach Stufenlehrpersonen und Fachlehrpersonen. Als Stufenlehrpersonen
-gelten Personen mit einem ordentlichen, EDK-anerkannten Abschluss für die Vorschulstufe, Primarstufe oder Sekundarstufe I (Master) oder II. Als Stufenlehrpersonen gelten auch Lehrpersonen mit einem Lehrdiplom Textilarbeit/Werken oder
-Hauswirtschaft. Für Personen mit nicht aufgeführten Abschlüssen regelt das Departement die Besoldung durch Richtlinie. *
+Rates über die Besoldung der Lehrpersonen 1) und dem Anhang. Der Anhang unterscheidet nach Stufenlehrdiplom, Fachlehrdiplom und Diplom in Schulischer
+Heilpädagogik. Als Stufenlehrdiplom gilt ein ordentlicher, EDK-anerkannter Abschluss für die Vorschulstufe, Primarstufe, Sekundarstufe I oder II. Als Stufenlehrdiplom gilt auch das Lehrdiplom Textilarbeit/Werken oder Hauswirtschaft. Als Fachlehrdiplom gilt ein Lehrdiplom in einem Fach. Für Personen mit nicht aufgeführten
+Abschlüssen sowie für Personen in Ausbildung zu EDK-anerkannten Stufendiplomen regelt das Departement die Besoldung durch Richtlinie. *
 2 Lehrpersonen mit Abschlüssen, welche zum Unterricht auf einer höheren Stufe berechtigen, werden nach der für den Einsatzbereich erforderlichen Ausbildung eingereiht. *
+2bis Personen mit altrechtlichen Lehrdiplomen, die eine anerkannte Lehrbefähigung in
+einem zusätzlichen Unterrichtsfach erwerben, werden für den Unterricht im neuen
+Fach gemäss ihrem ursprünglichen Lehrdiplom eingereiht, vorbehältlich einer besonderen Regelung im Anhang. Als anerkannt gelten Facherweiterungen, die der
+Ausbildung zum regulären Stufendiplom entsprechen und die Zulassungsvoraussetzungen der EDK erfüllen, sowie altrechtliche Nachqualifikationen mit Lehrberechtigung im Fach Englisch Sekundarstufe I des Kantons Thurgau. *
 3 Personen, welche auf der Sekundarstufe ohne anerkanntes Lehrdiplom unterrichten
 und für das unterrichtete Fach über einen anerkannten Ausbildungsabschluss auf
 Tertiärstufe verfügen, werden für dieses Fach in das Lohnband 4 eingereiht. *
 4 Lehrpersonen, welche auf der Sekundarstufe mit einem tieferen, stufenfremden anerkannten Lehrdiplom unterrichten und für das unterrichtete Fach über einen anerkannten Master verfügen, werden für dieses Fach in das Lohnband 5 eingereiht. *
-5 Für alle übrigen Personen ohne anerkanntes Lehrdiplom beträgt die Entschädigung
-jeweils 85 % von Lohnband 2 bei Unterricht auf Kindergartenstufe, Basisstufe und
-Primarstufe und von Lohnband 3 bei Unterricht auf Sekundarstufe I. *
-
 1)
 
 14
@@ -606,10 +616,15 @@ RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
 
 411.114
 
+Für alle übrigen Personen ohne anerkanntes Lehrdiplom beträgt die Entschädigung
+jeweils 85 % von Lohnband 2 bei Unterricht auf Kindergartenstufe, Basisstufe und
+Primarstufe und von Lohnband 3 bei Unterricht auf Sekundarstufe I. *
+5
+
 § 43 *
 Einstufung
-1 Die Einstufung innerhalb eines Lohnbandes bemisst sich nach der bisherigen Berufserfahrung. Bruchteile der Anrechnung werden auf die nächste ganze Lohnposition abgerundet. Nur bei Beginn einer unbefristeten Anstellung per 1. August erfolgt
-bereits auf das neue Kalenderjahr der Anstieg um eine Lohnposition. *
+1 Die Einstufung innerhalb eines Lohnbandes bemisst sich nach der bisherigen
+Berufserfahrung. Bruchteile der Anrechnung werden auf die nächste ganze Lohnposition abgerundet. Nur bei Beginn einer unbefristeten Anstellung per 1. August erfolgt bereits auf das neue Kalenderjahr der Anstieg um eine Lohnposition. *
 2 Personen, welche auf der Kindergartenstufe, der Primarstufe oder auf der Sekundarstufe I oder II im Klassenverband unterrichten oder als Schulleiterin oder Schulleiter gewirkt haben, als Schulische Heilpädagogin oder Schulischer Heilpädagoge
 oder sonderpädagogische Fachperson angestellt waren, wird bei unbefristeten Anstellungsverhältnissen pro Kalenderjahr die volle Anrechnung gewährt. Befristete
 Anstellungsverhältnisse von mindestens zwei Jahren im thurgauischen Schuldienst
@@ -630,12 +645,6 @@ der Schulgemeinde eingereichten Unterlagen.
 Einstufung im Folgemonat der Ausstellung des Diploms.
 3 Nachträglich eingereichte Unterlagen berechtigen zu einer neuen Einreihung und
 Einstufung ab dem Folgemonat der Einreichung.
-§ 44
-Bedeutung der Grundbesoldung
-1 Die Grundbesoldung deckt die Unterrichtstätigkeit im Rahmen des Pflichtpensums
-und die Aufgaben gemäss Berufsauftrag ab.
-2 Anspruch auf eine zusätzliche Entschädigung besteht nur, wo ein Auftrag erteilt
-wurde, welcher eine erhebliche Mehrbelastung mit sich bringt.
 
 15
 
@@ -643,6 +652,12 @@ wurde, welcher eine erhebliche Mehrbelastung mit sich bringt.
 
 RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
 
+§ 44
+Bedeutung der Grundbesoldung
+1 Die Grundbesoldung deckt die Unterrichtstätigkeit im Rahmen des Pflichtpensums
+und die Aufgaben gemäss Berufsauftrag ab.
+2 Anspruch auf eine zusätzliche Entschädigung besteht nur, wo ein Auftrag erteilt
+wurde, welcher eine erhebliche Mehrbelastung mit sich bringt.
 § 45 *
 Entschädigung für vorübergehende Pensenabweichung *
 1 Lektionen infolge einer vorübergehenden Pensenabweichung sind innerhalb der
@@ -677,9 +692,6 @@ erfüllt;
 2.
 Prädikat „ungenügend“: Wesentliche Leistungs- und Verhaltensanforderungen
 wurden nicht oder ungenügend erfüllt.
-§ 46b * Anstieg auf nächste Lohnposition
-1 Nach der letzten Lohnposition des ersten, zweiten und dritten Abschnitts wird die
-nächste Lohnposition mit einer Beurteilung „gut“ erreicht. Fällt die Beurteilung „ungenügend“ aus, wird der Anstieg auf die nächste Lohnposition ausgesetzt. *
 1)
 
 16
@@ -690,7 +702,10 @@ RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
 
 411.114
 
-Frühestens ein Jahr nach Aussetzung des Anstiegs auf die nächste Lohnposition
+§ 46b * Anstieg auf nächste Lohnposition
+1 Nach der letzten Lohnposition des ersten, zweiten und dritten Abschnitts wird die
+nächste Lohnposition mit einer Beurteilung „gut“ erreicht. Fällt die Beurteilung „ungenügend“ aus, wird der Anstieg auf die nächste Lohnposition ausgesetzt. *
+2 Frühestens ein Jahr nach Aussetzung des Anstiegs auf die nächste Lohnposition
 wird auf Begehren der Lehrperson erneut eine Mitarbeiterbeurteilung durchgeführt.
 Bei der Beurteilung „gut“ wird im folgenden Jahr die übernächste Lohnposition er reicht. Ohne neue Mitarbeiterbeurteilung und bei der Beurteilung „ungenügend“
 bleibt der Anstieg auf die übernächste Lohnposition ausgesetzt. *
@@ -698,8 +713,6 @@ bleibt der Anstieg auf die übernächste Lohnposition ausgesetzt. *
 4 Nach erfolglos durchgeführten Massnahmen zur Verbesserung der Leistung und
 des Verhaltens kann auch innerhalb eines Abschnittes der Anstieg in die nächste
 Lohnposition ausgesetzt werden.
-2
-
 § 46c *
 Anhörungsverfahren
 1 Bei einer ungenügenden Beurteilung kann die Lehrperson innert zehn Tagen beim
@@ -718,14 +731,16 @@ Weiterbildungskosten
 durch den Kanton tragen die Schulgemeinden die Kosten für die interne und die von
 ihnen obligatorisch erklärte externe Weiterbildung.
 2 Auf vorgängiges Gesuch kann sich die Schulgemeinde an den Kosten der im Interesse der Schule liegenden freiwilligen externen Weiterbildung beteiligen.
-3 Die Beteiligung kann Kurskosten, Prüfungsgebühren, Spesen sowie Lohnkosten
-für ausfallende Arbeitszeit einschliesslich Funktionszulagen umfassen.
 
 17
 
 411.114
 
 RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
+
+Die Beteiligung kann Kurskosten, Prüfungsgebühren, Spesen sowie Lohnkosten
+für ausfallende Arbeitszeit einschliesslich Funktionszulagen umfassen.
+3
 
 § 49
 Folgen einer Beteiligung
@@ -759,11 +774,6 @@ die Weiterbildung;
 die Mitarbeit bei Qualitätssicherung und -entwicklung;
 4.
 die Zusammenarbeit im Lehrteam, mit Eltern, Beratungs- und Fachstellen sowie Behörden und Diensten;
-5.
-die Erledigung der damit zusammenhängenden Administration und Planung;
-6. * Beiträge an die eigene Schule;
-7.
-eine angemessene Präsenzzeit vor und nach dem Unterricht;
 
 18
 
@@ -771,8 +781,14 @@ RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
 
 411.114
 
+5.
+6. *
+7.
 8. *
 
+die Erledigung der damit zusammenhängenden Administration und Planung;
+Beiträge an die eigene Schule;
+eine angemessene Präsenzzeit vor und nach dem Unterricht;
 für Klassenlehrpersonen die Planung und Organisation des Klassenlebens, die
 Leitung von Klassenverlegungen und die Koordination von Beurteilungen.
 3 Im Rahmen individueller Leistungsvorgaben durch die vorgesetzte Stelle kann von
@@ -800,13 +816,15 @@ Vorübergehende Pensenabweichung *
 2 In Ausnahmefällen können Lehrpersonen mit einem Pensum von über 50 % verpflichtet werden, bis zu vier Lektionen pro Woche zusätzlich zu erteilen, solche mit
 einem Pensum unter 50 % bis zu zwei Lektionen. Für Lehrpersonen mit Altersentlastung gilt diese Regelung nicht. *
 3 Die Erteilung von mehr als vier Lektionen über dem Pflichtpensum (Zusatzlektionen) bedarf der Genehmigung durch das Amt. *
-4 Die Schulgemeinden können statt der generellen Auszahlung von zusätzlich erteilten Lektionen die Einführung von Pensenbuchhaltungen mit der Pflicht zur Kompensation von Plus- und Minuslektionen vorsehen. *
 
 19
 
 411.114
 
 RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
+
+Die Schulgemeinden können statt der generellen Auszahlung von zusätzlich erteilten Lektionen die Einführung von Pensenbuchhaltungen mit der Pflicht zur Kompensation von Plus- und Minuslektionen vorsehen. *
+4
 
 § 55
 Freistellung
@@ -1202,7 +1220,9 @@ Element
 § 41 Abs. 1
 § 42 Abs. 1
 § 42 Abs. 1
+§ 42 Abs. 1
 § 42 Abs. 2
+§ 42 Abs. 2bis
 § 42 Abs. 3
 § 42 Abs. 4
 § 42 Abs. 5
@@ -1214,8 +1234,6 @@ Element
 § 43 Abs. 4
 § 43 Abs. 5
 § 43a
-§ 45
-§ 45
 
 Beschluss
 17.11.2009
@@ -1249,7 +1267,9 @@ Beschluss
 01.11.2011
 01.11.2011
 16.09.2014
+16.08.2016
 17.11.2009
+16.08.2016
 01.11.2011
 01.11.2011
 01.11.2011
@@ -1261,8 +1281,6 @@ Beschluss
 16.09.2014
 16.09.2014
 16.09.2014
-15.12.2009
-01.11.2011
 
 Inkrafttreten
 21.11.2009
@@ -1296,7 +1314,9 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2015
+01.01.2017
 21.11.2009
+01.01.2017
 01.01.2012
 01.01.2012
 01.01.2012
@@ -1308,8 +1328,6 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
-01.01.2010
-01.01.2012
 
 Änderung
 geändert
@@ -1344,6 +1362,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1355,8 +1375,6 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
-geändert
 
 411.114
 Amtsblatt
@@ -1391,7 +1409,9 @@ Amtsblatt
 44/2011
 44/2011
 38/2014
+33/2016
 47/2009
+33/2016
 44/2011
 44/2011
 44/2011
@@ -1403,8 +1423,6 @@ Amtsblatt
 38/2014
 38/2014
 38/2014
-51/2009
-44/2011
 
 25
 
@@ -1413,6 +1431,8 @@ Amtsblatt
 RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
 
 Element
+§ 45
+§ 45
 § 45
 § 45 Abs. 1
 § 46 Abs. 2
@@ -1456,10 +1476,10 @@ Titel 6.
 § 58 Abs. 2
 § 59 Abs. 1
 § 60 Abs. 1
-§ 61 Abs. 1
-§ 64
 
 Beschluss
+15.12.2009
+01.11.2011
 16.09.2014
 16.09.2014
 17.11.2009
@@ -1503,12 +1523,12 @@ Beschluss
 01.11.2011
 17.11.2009
 17.11.2009
-17.11.2009
-27.11.2007
 
 26
 
 Inkrafttreten
+01.01.2010
+01.01.2012
 01.01.2015
 01.01.2015
 21.11.2009
@@ -1552,10 +1572,10 @@ Inkrafttreten
 01.01.2012
 21.11.2009
 21.11.2009
-21.11.2009
-01.01.2008
 
 Änderung
+geändert
+geändert
 Titel geändert
 geändert
 geändert
@@ -1599,10 +1619,10 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
 
 Amtsblatt
+51/2009
+44/2011
 38/2014
 38/2014
 47/2009
@@ -1646,12 +1666,12 @@ Amtsblatt
 44/2011
 47/2009
 47/2009
-47/2009
-48/2007
 
 RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
 
 Element
+§ 61 Abs. 1
+§ 64
 § 65
 § 65
 § 65 Abs. 1
@@ -1671,6 +1691,8 @@ Element
 Anhang 1
 
 Beschluss
+17.11.2009
+27.11.2007
 16.05.2006
 01.11.2011
 16.09.2014
@@ -1690,6 +1712,8 @@ Beschluss
 28.05.2013
 
 Inkrafttreten
+21.11.2009
+01.01.2008
 01.08.2006
 01.01.2012
 01.01.2015
@@ -1714,7 +1738,15 @@ Anhang 1
 
 01.01.2015
 
+Anhang 1
+
+16.08.2016
+
+01.01.2017
+
 Änderung
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -1735,9 +1767,12 @@ Name und Inhalt
 geändert
 Name und Inhalt
 geändert
+Inhalt geändert
 
 411.114
 Amtsblatt
+47/2009
+48/2007
 22/2006
 44/2011
 38/2014
@@ -1756,166 +1791,182 @@ Amtsblatt
 38/2014
 22/2013
 38/2014
+33/2016
 
 27
 
 411.114
 Anhang1)
-Einreihung Lehrpersonen
+Einreihung Lehrpersonen und Schulische
+Heilpädagoginnen oder Schulische Heilpädagogen
 Einsatzbereich
 
 Ausbildung
 
 Kindergarten
 
-EDK-anerkannte Diplome für die Vorschulstufe
-vom Kanton Thurgau
-anerkannter Abschluss
-für Schulische Heilpädagogik
-EDK-anerkannter Masterabschluss für Schulische Heilpädagogik
-EDK-anerkannte Diplome für die Vorschulstufe
-EDK-anerkanntes Lehrdiplom (Bachelor) für
-die Primarstufe
-EDK-anerkanntes Lehrdiplom (Bachelor) für
-die Primarstufe
-Lehrdiplom Textilarbeit/Werken
-Lehrdiplom Textilarbeit/Werken mit Lehrberechtigung für 4 oder
-mehr Unterrichtsfächer
-Lehrdiplom (Bachelor)
-Fachhochschule Magglingen
-Lehrdiplom der ETH für
-Sport
+EDK-anerkanntes Lehrdiplom für die Vorschulstufe
+vom Kanton Thurgau anerkannter Abschluss für Schulische Heilpädagogik
+EDK-anerkannter Abschluss für Schulische Heilpädagogik
+EDK-anerkanntes Lehrdiplom für die Vorschulstufe
+EDK-anerkanntes Lehrdiplom für die Primarstufe
+vom Kanton Thurgau anerkannter Abschluss für Schulische Heilpädagogik
+EDK-anerkannter Abschluss für Schulische Heilpädagogik
+EDK-anerkanntes Lehrdiplom für die Primarstufe
+altrechtliches Lehrdiplom
+Textilarbeit/Werken unabhängig der Anzahl lehrberechtigter Unterrichtsfächer
 
 Basisstufe
 
-Primarschule
+Primarstufe
 
 Lohnband
-Stufendiplom
+Stufenlehrdiplom
 
 Lohnband
-Fachdiplom
+Fachlehrdiplom
+
+Lohnband
+Diplom Schulische Heilpädagogik
 
 2
 
 4
 
 5
-
-2
-
-3
-
-3
-2
-
-3
-
 2
 3
+4
 
-1) Fassung gemäss RRB vom 16. September 2014, in Kraft gesetzt auf den 1. Januar 2015.
+5
+3
+
+3
+
+1) Fassung gemäss RRB vom 16. August 2016, in Kraft gesetzt auf den 1. Januar 2017.
 
 1
 
 411.114
+Einsatzbereich
+
+Ausbildung
+
+Primarstufe
+
+altrechtliches Lehrdiplom
+Sport, Schulmusik oder
+Musik ohne EDKAnerkennung
+altrechtliches, EDKanerkanntes Lehrdiplom
+Sport, Schulmusik oder
+Musik
+vom Kanton Thurgau anerkannter Abschluss für Schulische Heilpädagogik
+EDK-anerkannter Abschluss für Schulische Heilpädagogik
+EDK-anerkanntes Lehrdiplom für die Primarstufe
+vom Kanton Thurgau anerkannter Abschluss für Schulische Heilpädagogik/Sonderklasse
+EDK-anerkannter Abschluss für Schulische Heilpädagogik
+EDK-anerkanntes Lehrdiplom für die Primarstufe
+vom Kanton Thurgau anerkannter Abschluss für Schulische Heilpädagogik/Sonderklasse
+EDK-anerkannter Abschluss für Schulische Heilpädagogik
 
 Einschulungsklasse
 
-Sonderklassen
-auf Primarstufe
-
-Sekundarschule
+Sonderklassen auf
+Primarstufe
 
 2
 
-Lehrdiplom (Master) für
-Schulmusik
-Lehrdiplom (Master) für
-Musik
-vom Kanton Thurgau
-anerkannter Abschluss
-für Schulische Heilpädagogik
-EDK-anerkannter Masterabschluss für Schulische Heilpädagogik
-vom Kanton Thurgau
-anerkannter Abschluss
-für Schulische Heilpädagogik/Sonderklasse
-EDK-anerkannter Masterabschluss für Schulische Heilpädagogik
-EDK-anerkanntes Lehrdiplom (Bachelor) für
-die Primarstufe
-vom Kanton Thurgau
-anerkannter Abschluss
-für Schulische Heilpädagogik
-EDK-anerkannter Masterabschluss für Schulische Heilpädagogik
-EDK-anerkanntes Lehrdiplom (Master) für die
-Sekundarstufe I oder
-vom Kanton Thurgau
-anerkannter Abschluss
-EDK-anerkanntes Lehrdiplom (Bachelor) für
-die Primarstufe
+Lohnband
+Stufenlehrdiplom
+
+Lohnband
+Fachlehrdiplom
+
+Lohnband
+Diplom Schulische Heilpädagogik
+
+2
 
 3
-2
 
 4
 
 5
+3
 
 4
 
 5
-
 4
 
 4
 
 5
-
-6
-
-4
 
 411.114
+Einsatzbereich
 
-Sonderklassen
-auf Sekundarstufe
+Ausbildung
 
-Lehrdiplom Textilarbeit/
-Werken oder Hauswirtschaft
-Lehrdiplom Textilarbeit/
-Werken oder Hauswirtschaft mit Lehrberechtigung für 4 oder mehr
+Sekundarstufe I
+(Sek I)
+
+EDK-anerkanntes Lehrdiplom für die Sek I oder vom
+Kanton Thurgau anerkannter Abschluss
+EDK-anerkanntes Lehrdiplom für die Primarstufe
+altrechtliches Lehrdiplom
+Textilarbeit/Werken oder
+Hauswirtschaft
+
+Lohnband
+Stufenlehrdiplom
+
+mit zusätzlich zwei und
+mehr anerkannten Facherweiterungen Sek I, für alle
+Fächer mit Lehrbefähigung
+
+altrechtliches Lehrdiplom
+für Sport oder Schulmusik
+ohne EDK-Anerkennung
+altrechtliches, EDKanerkanntes Lehrdiplom für
+Sport oder Schulmusik
+mit zusätzlich zwei und
+mehr anerkannten Facherweiterungen Sek I, für alle
+Fächer mit Lehrbefähigung
+
+Lehrdiplom für Musik
+
+Lohnband
+Diplom Schulische Heilpädagogik
+
+6
+4
+
+4
+
+mit zusätzlich einer anerkannten Facherweiterung
+Sek I, für das neue Fach
+mit zusätzlich zwei und
+mehr anerkannten Facherweiterungen Sek I, für alle
+Fächer mit Lehrbefähigung
+
+altrechtliches Lehrdiplom
+Textilarbeit/Werken oder
+Hauswirtschaft mit Lehrberechtigung für 4 oder mehr
 Unterrichtsfächer
-Lehrdiplom (Bachelor)
-Fachhochschule Magglingen
-Lehrdiplom der ETH für
-Sport
-Lehrdiplom (Master) für
-Schulmusik
-Lehrdiplom (Master) für
-Musik
-vom Kanton Thurgau
-anerkannter Abschluss
-für Schulische Heilpädagogik
-EDK-anerkannter Masterabschluss für Schulische Heilpädagogik
-vom Kanton Thurgau
-anerkannter Abschluss
-für Schulische Heilpädagogik / Sonderklasse
-EDK-anerkannter Master-Abschluss für Schulische Heilpädagogik
-EDK-anerkanntes Lehrdiplom (Bachelor) für
-die Primarstufe
 
-3
+Lohnband
+Fachlehrdiplom
 
-4
-
-3
 5
+
 5
-4
 
 5
 
 6
+
+3
 
 5
 
@@ -1924,3 +1975,48 @@ die Primarstufe
 4
 
 3
+
+411.114
+Einsatzbereich
+
+Ausbildung
+
+Sekundarstufe I
+(Sek I)
+
+Altrechtliche Nachqualifikation Englisch Sek I des
+Kantons Thurgau
+vom Kanton Thurgau anerkannter Abschluss für Schulische Heilpädagogik
+EDK-anerkannter Abschluss für Schulische Heilpädagogik
+EDK-anerkanntes Lehrdiplom für die Sek I oder vom
+Kanton Thurgau anerkannter Abschluss
+EDK-anerkanntes Lehrdiplom für die Primarstufe
+vom Kanton Thurgau anerkannter Abschluss für Schulische Heilpädagogik/Sonderklasse
+EDK-anerkannter Abschluss für Schulische Heilpädagogik
+
+Sonderklassen auf
+Stufe Sek I
+
+4
+
+Lohnband
+Stufenlehrdiplom
+
+Lohnband
+Fachlehrdiplom
+
+Lohnband
+Diplom Schulische Heilpädagogik
+
+5
+
+5
+
+6
+
+6
+4
+
+5
+
+6
