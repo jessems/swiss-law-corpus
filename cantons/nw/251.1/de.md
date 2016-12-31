@@ -3,189 +3,134 @@ jurisdiction: "NW"
 number: "251.1"
 title: "Gesetz über das kantonale Strafrecht"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/67115/de"
+version: "2017-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/251.1/versions/817/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13066"
-format: "pdf"
+format: "lexwork"
 ---
 
 251.1
-Gesetz
-über das kantonale Strafrecht
-(Übertretungsstrafgesetz, ÜStG)5
-vom 27. April 19861
 
-Die Landsgemeinde,
-gestützt auf Art. 52 der Kantonsverfassung, in Ausführung von Art. 335
-Ziff. 1 Abs. 1 des Schweizerischen Strafgesetzbuches vom 21. Dezember 19372,
-b e sch li e s st:
+Gesetz<br>über das kantonale Strafrecht
 
-I.
-Art. 1
+(Kantonales Strafgesetz, kStG)
 
-ALLGEMEINE BESTIMMUNGEN
-Geltungsbereich
+vom 29.06.2016 (Stand 01.01.2017)
 
-Die allgemeinen Bestimmungen dieses Gesetzes finden auf alle Strafbestimmungen des kantonalen Rechts Anwendung, soweit die entsprechenden Erlasse keine Sondervorschriften enthalten.
-Art. 2
+Der Landrat von Nidwalden,
 
-Anwendbarkeit des Schweizerischen
-Strafgesetzbuches
+gestützt auf Art. 60 der Kantonsverfassung, in Ausführung von Art. 335 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 (StGB)[^1],
 
-Die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches finden auf die nach kantonalem Recht strafbaren Handlungen entsprechende Anwendung.
-Art. 3
+beschliesst:
 
-Strafbarkeit
+# 1 Allgemeine Bestimmungen
 
-Die Übertretungen des kantonalen Rechts sind auch strafbar, wenn sie
-fahrlässig begangen werden, sofern nicht nach dem Wortlaut oder dem
-Sinn der Strafbestimmung nur die vorsätzliche Begehung mit Strafe
-bedroht ist.
+###### Art. 1 Gegenstand
 
-Stand: 1. Januar 2013
+<sup>1</sup> Dieses Gesetz regelt die allgemeinen Bestimmungen des kantonalen Übertretungs- und Verwaltungsstrafrechts; vorbehalten bleiben abweichende Bestimmungen anderer Erlasse.
 
-1
+<sup>2</sup> Es ergänzt die Straftatbestände des StGB[^2], soweit dies den Kantonen im Rahmen des Übertretungsstrafrechts vorbehalten ist.
 
-251.1
-II.
-Art. 4
+###### Art. 2 Anwendbarkeit des schweizerischen Strafrechts
 
-Übertretungsstrafgesetz, ÜStG
+<sup>1</sup> Die allgemeinen Bestimmungen des StGB[^3] und das Bundesgesetz über das Jugendstrafrecht (JStGB)[^4] sind auf die nach kantonalem Recht strafbaren Handlungen anwendbar; vorbehalten bleiben abweichende Bestimmungen anderer Erlasse.
 
-ÜBERTRETUNGEN
-Falscher Alarm
+###### Art. 3 Strafbarkeit
 
-Mit Busse4 wird bestraft:
-1. wer mutwillig der Allgemeinheit dienende Sicherheits- und Hilfsdienste oder Medizinalpersonen alarmiert;
-2. wer der Allgemeinheit dienende Sirenen, Signalgeräte oder ähnliche Alarmvorrichtungen missbräuchlich verwendet;
-3. wer die Bevölkerung durch falschen Feueralarm, durch falsche
-Nachrichten, Gerüchte und dergleichen in Angst oder Schrecken
-versetzt.
-Art. 5
+<sup>1</sup> Bestimmt es das Gesetz nicht ausdrücklich anders, ist auch die fahrlässige Begehung der Straftat strafbar.
 
-Missbrauch von Läutwerken, Alarmvorrichtungen und
-Rettungsgeräten
+###### Art. 4 Strafen
 
-Wer Läutwerke oder Alarmvorrichtungen zur Belästigung oder Beunruhigung missbraucht, wird auf Antrag mit Busse4 bestraft.
-1
+<sup>1</sup> Die Übertretungen gemäss diesem Gesetz werden mit Busse bestraft.
 
-Wer Rettungsgeräte missbräuchlich verwendet oder ihre Funktion
-beeinträchtigt, wird mit Busse4 bestraft.
-2
+###### Art. 5 Strafverfahren
 
-Art. 6
+<sup>1</sup> Das Strafverfahren, einschliesslich des Ordnungsbussenverfahrens, richtet sich nach den Bestimmungen des Gerichtsgesetzes[^5].
 
-Rücksichtslose Belästigung, unanständiges Benehmen
+# 2 Übertretungen
 
-Mit Busse4 wird bestraft:
-1. wer andere rücksichtslos durch Lärm oder auf andere Weise grob
-belästigt, namentlich die Nachtruhe stört;
-2. wer durch sein Benehmen in der Öffentlichkeit Sitte und Anstand
-grob verletzt.
-Art. 7
+###### Art. 6 Missbrauch von Alarmvorrichtungen und Rettungsgeräten
 
-Beschädigung von Bekanntmachungen
+<sup>1</sup> Bestraft wird, wer vorsätzlich:
 
-Wer öffentlich angeschlagene amtliche Bekanntmachungen oder befugterweise angebrachte private Bekanntmachungen vorsätzlich wegnimmt, abreisst, entstellt oder besudelt, wird mit Busse4 bestraft.
-1
+- 1. Alarmvorrichtungen missbräuchlich verwendet; oder
+- 2. Rettungsgeräte missbräuchlich verwendet oder ihre Funktion beeinträchtigt.
 
-Betrifft die Übertretung private Bekanntmachungen, wird der Täter
-nur auf Antrag verfolgt.
-2
+###### Art. 7 Ruhestörung
 
-Art. 8
+<sup>1</sup> Wer die Ruhe Dritter nach vorgängiger polizeilicher Abmahnung rücksichtslos stört, wird bestraft, wenn der Lärm über das am fraglichen Ort und über das zur fraglichen Zeit zu tolerierende Mass hinausgeht.
 
-Verunreinigung fremden Eigentums
+<sup>2</sup> Kann die störende Person nicht erreicht werden, gilt die versuchte Kontaktaufnahme als Abmahnung.
 
-Mit Busse4 wird bestraft:
-1. wer unbefugt auf öffentlichem oder privatem Eigentum Zeichen,
-Inschriften oder Plakate anbringt;
-1
+###### Art. 8 Nicht gehörige Verwahrung oder Beaufsichtigung von Tieren
 
-2
+<sup>1</sup> Wer ein gefährliches oder bösartiges Tier weder gehörig verwahrt noch gehörig beaufsichtigt, wird bestraft.
 
-Übertretungsstrafgesetz, ÜStG
+###### Art. 9 Schaffung einer Gefahr durch Tiere
 
-2.
+<sup>1</sup> Wer durch vorsätzliches Hetzen, Reizen oder Scheumachen von Tieren eine Gefahr für Menschen oder Tiere herbeiführt, wird bestraft.
 
-251.1
+###### Art. 10 Verweigerung oder falsche Identitätsangabe
 
-wer öffentliches oder privates Eigentum verunreinigt oder verunstaltet.
+<sup>1</sup> Wer einer Behörde auf berechtigte Aufforderung hin die Angabe seines Namens oder andere Angaben über die eigene Person verweigert, darüber unrichtige Angaben macht oder seine Mitwirkungspflicht verletzt, wird bestraft.
 
-Betrifft die Übertretung privates Eigentum, wird der Täter nur auf Antrag verfolgt.
-2
+###### Art. 11 Störung des Polizeidienstes
 
-Art. 9
+<sup>1</sup> Bestraft wird, wer vorsätzlich:
 
-Gefährdung durch Tiere
-4
+- 1. die Polizei in der Ausübung ihres Dienstes stört, ihren Anordnungen nicht nachkommt oder deren Zweck vereitelt; oder
+- 2. polizeiliche Zeichen, Uniformen oder sonstige eindeutige Polizeimerkmale unbefugt verwendet.
 
-Mit Busse wird bestraft:
-1. wer ein gefährliches oder bösartiges Tier nicht gehörig verwahrt
-und beaufsichtigt;
-2. wer durch vorsätzliches Hetzen, Reizen oder Scheumachen von
-Tieren eine Gefahr für Menschen oder Tiere herbeiführt.
-Art. 10
+###### Art. 12 Grobe Belästigung
 
-Leichtfertiger Umgang mit Schusswaffen und Munition
+<sup>1</sup> Wer andere grob belästigt oder durch sein Benehmen in der Öffentlichkeit Sitte und Anstand grob verletzt, wird bestraft.
 
-Mit Busse4 wird bestraft:
-1. wer Personen unter 18 Jahren ohne pflichtgemässe Beaufsichtigung Schusswaffen oder Munition zum Gebrauch überlässt;
-5
-2. wer Personen, die gemäss Art. 398 ZGB2 umfassend verbeiständet
-sind, Schusswaffen oder Munition abgibt;
-3. wer bei der Verwahrung von Schusswaffen oder Munition die durch
-die Umstände gebotene Vorsicht vernachlässigt.
-Art. 11
+###### Art. 13 Verunreinigungen
 
-Falsche Identitätsangabe
+<sup>1</sup> Bestraft wird, wer vorsätzlich:
 
-Wer einer Behörde oder einem Beamten auf berechtigte Aufforderung
-hin die Angabe seines Namens oder andere Angaben über die eigene
-Person verweigert oder darüber unrichtige Angaben macht, wird mit
-Busse4 bestraft.
-Art. 12
+- 1. unbefugt Gebäude und Anlagen verunreinigt oder verunstaltet und sie dadurch in ihrem Aussehen oder dem bestimmungsgemässen Gebrauch beeinträchtigt; oder
+- 2. unbefugt an Gebäuden, Anlagen oder Bäumen Werbe- oder Informationsmaterial anbringt oder anbringen lässt.
 
-Störung des Polizeidienstes
+# 3 Schlussbestimmungen
 
-Wer der Anordnung nicht nachkommt, die ein Polizeibeamter innerhalb
-seiner Befugnisse erlässt, wird mit Busse4 bestraft.
+###### Art. 14 Änderung des Gerichtsgesetzes
 
-III.
+<sup>1</sup> Das Gesetz vom 9. Juni 2010 über die Gerichte und die Justizbehörden (Gerichtsgesetz, GerG)[^6] wird wie folgt geändert: …
 
-SCHLUSSBESTIMMUNG
+###### Art. 15 Aufhebung bisherigen Rechts
 
-Art. 13
+<sup>1</sup> Das Gesetz vom 27. April 1986 über das kantonale Strafrecht (Übertretungsstrafgesetz, ÜStG)[^7] wird aufgehoben.
 
-Rechtskraft
+###### Art. 16 Befristung der kantonalen Straftatbestände
 
-Dieses Gesetz tritt mit der Annahme durch die Landsgemeinde in
-Kraft; es ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
-1
+<sup>1</sup> Die kantonalen Strafbestimmungen gemäss Art. 6–13 sind bis 31. Dezember 2024 befristet.
 
-Stand: 1. Januar 2013
+###### Art. 17 Inkrafttreten
 
-3
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-251.1
+<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^8].
 
-Übertretungsstrafgesetz, ÜStG
+A 2016, 1193, 1604
 
-Alle mit ihm in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Polizei-Strafgesetz vom 27. April 1941.
-2
+# Änderungstabelle - Nach Beschluss
 
-1
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 29.06.2016 | 01.01.2017 | Erlass | Erstfassung | A 2016, 1193, 1604 |
 
-A 1986, 740
-SR 311.0
-3
-SR 210
-4
-Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in
-Kraft seit 1. Januar 2007
-5
-Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1743; A 2012,
-558; in Kraft seit 1. Januar 2013
-2
+# Änderungstabelle - Nach Artikel
 
-4
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 29.06.2016 | 01.01.2017 | Erstfassung | A 2016, 1193, 1604 |
+
+[^1]: SR 311.0
+[^2]: SR 311.0
+[^3]: SR 311.0
+[^4]: SR 311.1
+[^5]: NG 261.1
+[^6]: NG 261.1
+[^7]: A 1986, 740
+[^8]: In Kraft seit 1. Januar 2017
