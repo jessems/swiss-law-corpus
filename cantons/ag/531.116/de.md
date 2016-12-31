@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "531.116"
 title: "Verordnung über die Dienstgrade bei der Kantonspolizei"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/531.116/versions/1690/show_as_json"
+version: "2017-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/531.116/versions/2327/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1606"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Dienstgrade bei der Kantonspolizei
 
 (Dienstgradverordnung)
 
-Vom 26.09.2012 (Stand 01.01.2013)
+Vom 26.09.2012 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -61,11 +61,11 @@ beschliesst:
 | Kpl | Sachbearbeiter/-in |
 | Wm | Sachbearbeiter/-in Sachbearbeiter/-in mit Universitäts-, Fachhochschulabschluss oder ähnlich höherer Ausbildung, der/die über spezifisches Fachwissen verfügt und in speziellen Arbeitsbereichen eingesetzt wird |
 | Wm mbA | Sachbearbeiter/-in Sachbearbeiter/-in mit Universitäts-, Fachhochschulabschluss oder ähnlich höherer Ausbildung, der/die über spezifisches Fachwissen verfügt und in speziellen Arbeitsbereichen eingesetzt wird Instruktor/-in Stabs- und Projektmitarbeiter/-in ohne Kaderausbildung Fachstellenleiter/-in Stellvertreter/-in einer Kaderfunktion |
-| Wm mbV | Gruppenchef/-in Postenchef/-in Postenchef/-in 2 Einsatzleiter/-in Einsatzzentralen Einsatzleiter/-in 2 Mobile Einsatzpolizei Stabs- und Projektmitarbeiter/-in mit Kaderausbildung Dienstchef/-in-Stellvertreter/-in |
-| Fw | Postenchef/-in 1Einsatzleiter/-in 1 Mobile Einsatzpolizei Dienstchef/-in-Stellvertreter/-in |
-| Adj | Dienstchef/-in |
-| Lt | Abteilungschef/-in-Stellvertreter/-in |
-| Oblt | Abteilungschef/-in-Stellvertreter/-in |
+| Wm mbV | Gruppenchef/-in Einsatzleiter/-in Kantonale Notrufzentrale Einsatzleiter/-in 2 Mobile Polizei Stabs- und Projektmitarbeiter/-in mit Kaderausbildung Dienstchef/-in-Stellvertreter/-in Dienstchef/-in 2-Stellvertreter/-in \* |
+| Fw | Stützpunktchef/-in Einsatzleiter/-in 1 Mobile Polizei Dienstchef/-in-Stellvertreter/-in Dienstchef/-in 2-Stellvertreter/-in \* |
+| Adj | Dienstchef/-in Dienstchef/-in 2 Stützpunktchef/-in \* |
+| Lt | Dienstchef/-in 1 Abteilungschef/-in-Stellvertreter/-in \* |
+| Oblt | Dienstchef/-in 1 Abteilungschef/-in-Stellvertreter/-in \* |
 | Hptm | Abteilungschef/-in |
 | Major | Abteilungschef/-in Stellvertreter/-in der Kommandantin oder des Kommandanten |
 | Oberstlt | Kommandant/-in Stellvertreter/-in der Kommandantin oder des Kommandanten |
@@ -142,12 +142,22 @@ Grünenfelder
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 26.09.2012 | 01.01.2013 | Erlass | Erstfassung | 2012/7-20 |
+| 26.10.2016 | 01.01.2017 | § 3 Abs. 1, Tabelle, "Wm mbV" / "Funktion" | geändert | 2016/7-33 |
+| 26.10.2016 | 01.01.2017 | § 3 Abs. 1, Tabelle, "Fw" / "Funktion" | geändert | 2016/7-33 |
+| 26.10.2016 | 01.01.2017 | § 3 Abs. 1, Tabelle, "Adj" / "Funktion" | geändert | 2016/7-33 |
+| 26.10.2016 | 01.01.2017 | § 3 Abs. 1, Tabelle, "Lt" / "Funktion" | geändert | 2016/7-33 |
+| 26.10.2016 | 01.01.2017 | § 3 Abs. 1, Tabelle, "Oblt" / "Funktion" | geändert | 2016/7-33 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 26.09.2012 | 01.01.2013 | Erstfassung | 2012/7-20 |
+| § 3 Abs. 1, Tabelle, "Wm mbV" / "Funktion" | 26.10.2016 | 01.01.2017 | geändert | 2016/7-33 |
+| § 3 Abs. 1, Tabelle, "Fw" / "Funktion" | 26.10.2016 | 01.01.2017 | geändert | 2016/7-33 |
+| § 3 Abs. 1, Tabelle, "Adj" / "Funktion" | 26.10.2016 | 01.01.2017 | geändert | 2016/7-33 |
+| § 3 Abs. 1, Tabelle, "Lt" / "Funktion" | 26.10.2016 | 01.01.2017 | geändert | 2016/7-33 |
+| § 3 Abs. 1, Tabelle, "Oblt" / "Funktion" | 26.10.2016 | 01.01.2017 | geändert | 2016/7-33 |
 
 [^1]: SAR 531.200
 [^2]: SAR 165.100
