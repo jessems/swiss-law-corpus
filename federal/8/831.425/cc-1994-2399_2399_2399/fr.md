@@ -5,21 +5,24 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399"
 title: "Ordonnance du 3 octobre 1994 sur le libre passage dans la prévoyance professionnelle vieillesse, survivants et invalidité (Ordonnance sur le libre passage, OLP)"
 short: "OLP"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2399_2399_2399-20130101-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2399_2399_2399-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-831.425
 Ordonnance
 sur le libre passage dans la prévoyance
 professionnelle vieillesse, survivants et invalidité
+
+831.425
+
 (Ordonnance sur le libre passage, OLP)
-du 3 octobre 1994 (Etat le 1er janvier 2013)
+du 3 octobre 1994 (Etat le 1er janvier 2017)
 
 Le Conseil fédéral suisse,
-vu l’art. 26 de la loi fédérale du 17 décembre 1993 sur le libre passage (LFLP)1,
-vu l’art. 99 de la loi fédérale du 2 avril 1908 sur le contrat d’assurance (LCA)2,
+vu l’art. 26, al. 1 de la loi du 17 décembre 1993 sur le libre passage (LFLP)1,
+vu l’ art. 124a, al. 3, du code civil (CC)2,
+vu l’art. 99 de la loi du 2 avril 1908 sur le contrat d’assurance3,4
 arrête:
 
 Section 1
@@ -40,28 +43,33 @@ ont été résiliés ou dont le degré de l’activité lucrative a été modifi
 velle institution de prévoyance ou à quelle institution de libre passage elle doit transférer la prestation de sortie.
 3 L’employeur doit communiquer à l’institution de prévoyance le nom des assurés
 
-qui se sont mariés ou qui ont conclu un partenariat enregistré.3
-Art. 2
+qui se sont mariés ou qui ont conclu un partenariat enregistré.5
+Art. 26
 
-Obligation de constater et de communiquer
+Consignation et communication de la prestation de sortie
 
-1 L’institution de prévoyance doit déterminer pour l’assuré qui a atteint l’âge de
+1 L’institution de prévoyance ou de libre passage doit consigner, pour l’assuré qui
 
-50 ans après le 1er janvier 1995 ou qui se marie ou conclut un partenariat enregistré
-après cette date la prestation de sortie à laquelle il a droit à ce moment-là.4
+atteint l’âge de 50 ans, qui se marie ou qui conclut un partenariat enregistré, la
+prestation de sortie à laquelle il a droit à ce moment-là.
+
 RO 1994 2399
 1
 RS 831.42
 2
-RS 221.229.1
+RS 210
 3
-Nouvelle teneur selon le ch. I 2 de l’O du 29 sept. 2006 sur la mise en œuvre de la loi du
-18 juin 2004 sur le partenariat dans la prévoyance professionnelle vieillesse, survivants et
-invalidité, en vigueur depuis le 1er janv. 2007 (RO 2006 4155).
+RS 221.229.1
 4
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 10 juin 2016, en vigueur depuis le
+1er janv. 2017 (RO 2016 2347).
+5
 Nouvelle teneur selon le ch. I 2 de l’O du 29 sept. 2006 sur la mise en œuvre de la loi du
 18 juin 2004 sur le partenariat dans la prévoyance professionnelle vieillesse, survivants et
 invalidité, en vigueur depuis le 1er janv. 2007 (RO 2006 4155).
+6
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 10 juin 2016, en vigueur depuis le
+1er janv. 2017 (RO 2016 2347).
 
 1
 
@@ -69,23 +77,15 @@ invalidité, en vigueur depuis le 1er janv. 2007 (RO 2006 4155).
 
 Assurance-vieillesse et survivants, assurance-invalidité
 
-2 Elle doit, en outre, déterminer pour chaque assuré:
+2 Elle doit, si l’assuré s’est marié avant le 1er janvier 1995, consigner le montant de
 
-a.
+la première prestation de sortie communiqué ou échu après cette date conformément
+à l’art. 24 LFLP, ainsi que la date à laquelle il a été communiqué ou la date de son
+échéance.
+3 Lors du transfert de la prestation de sortie, l’institution de prévoyance ou de libre
 
-le montant de la première prestation de sortie communiqué après le
-1er janvier 1995, conformément à l’art. 24 LFLP, et la date à laquelle il a été
-communiqué; ou
-
-b.
-
-le montant de la première prestation de sortie, échue après le 1er janvier
-1995, mais avant la première communication selon l’art. 24 LFLP, ainsi que
-la date de son échéance.
-
-3 Lors d’un cas de libre passage, l’institution de prévoyance transmet à la nouvelle
-
-institution de prévoyance ou à l’institution de libre passage les informations mentionnées aux al. 1 et 2.
+passage doit communiquer à la nouvelle institution de prévoyance ou de libre passage les informations visées aux al. 1 et 2. A défaut, la nouvelle institution doit les
+lui demander.
 Art. 3
 
 Communication de données médicales
@@ -118,16 +118,17 @@ risque ont été payées, celles-ci n’entrent pas en considération.
 2 Le taux d’intérêt visé à l’art. 17, al. 1 et 4, LFLP correspond au taux d’intérêt
 
 minimal fixé dans la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle
-vieillesse, survivants et invalidité (LPP)5. Aussi longtemps qu’il existe un découvert,
+vieillesse, survivants et invalidité (LPP)7. Aussi longtemps qu’il existe un découvert,
 il peut, si le règlement le prévoit, être réduit au maximum:
 a.
 
-5
+7
 
 2
 
 dans les institutions d’épargne: au taux d’intérêt auquel les avoirs d’épargne
 sont rémunérés;
+
 RS 831.40
 
 O sur le libre passage
@@ -138,7 +139,7 @@ b.
 
 dans les institutions d’assurance gérées en primauté des cotisations et dans
 les institutions de prévoyance en primauté des prestations: au taux d’intérêt
-minimal fixé dans la LPP, diminué de 0,5 point.6
+minimal fixé dans la LPP, diminué de 0,5 point.8
 
 3 La part des prestations d’entrée apportées qui a servi au financement des presta-
 
@@ -151,31 +152,31 @@ délai peut être porté à dix ans au maximum.
 5 La majoration prévue à l’art. 17, al. 1, LFLP, est, à 21 ans, de 4 pour cent et elle
 
 augmente de 4 pour cent par an.
-Art. 6a7
+Art. 6a9
 
 Rachat des prestations réglementaires
 
 La limitation prévue à l’art. 60a de l’ordonnance du 18 avril 1984 sur la prévoyance
-professionnelle vieillesse, survivants et invalidité (OPP 2)8 s’applique au rachat des
+professionnelle vieillesse, survivants et invalidité (OPP 2)10 s’applique au rachat des
 prestations réglementaires complètes (art. 9, al. 2, LFLP).
-Art. 79
+Art. 711
 
 Taux de l’intérêt moratoire
 
 Le taux de l’intérêt moratoire correspond au taux d’intérêt minimal fixé dans la
-LPP10, augmenté de 1 %. L’art. 65d, al. 4, LPP n’est pas applicable.
-Art. 811
+LPP12, augmenté de 1 %. L’art. 65d, al. 4, LPP n’est pas applicable.
+Art. 813
 
 Taux d’intérêt technique
 
 Le taux d’intérêt technique est fixé dans une fourchette comprise entre 2,5 et 4,5 %.
 
-6
-7
 8
 9
 10
 11
+12
+13
 
 Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 27 oct. 2004, en vigueur depuis le
 1er janv. 2005 (RO 2004 4643).
@@ -194,22 +195,22 @@ Nouvelle teneur selon le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1
 
 Assurance-vieillesse et survivants, assurance-invalidité
 
-Art. 8a12
+Art. 8a14
 
 Taux d’intérêt en cas de partage de la prestation de sortie
 à la suite d’un divorce ou de la dissolution judiciaire d’un partenariat
-enregistré13
+enregistré15
 
 1 Lors du partage de la prestation de sortie en cas de divorce, conformément à
 
 l’art. 22 LFLP, le taux d’intérêt applicable aux prestations de sortie et de libre passage acquises au moment de la conclusion du mariage et aux versements uniques
 effectués jusqu’au moment du divorce correspond au taux minimal fixé à l’art. 12
-OPP 214. L’art. 65d, al. 4, LPP15 n’est pas applicable.16
+OPP 216. L’art. 65d, al. 4, LPP17 n’est pas applicable.18
 1bis L’al. 1 s’applique par analogie lors du partage de la prestation de sortie en cas de
-dissolution judiciaire du partenariat enregistré, conformément à l’art. 22d LFLP.17
+dissolution judiciaire du partenariat enregistré, conformément à l’art. 22d LFLP.19
 2 Le taux de 4 % s’applique à la période antérieure au 1er janvier 1985.
 
-Art. 918
+Art. 920
 
 Section 2
 
@@ -227,16 +228,16 @@ compte de libre passage.
 compris d’éventuelles assurances complémentaires décès ou invalidité, qui sont
 affectées exclusivement et irrévocablement à la prévoyance et qui ont été conclues:
 
-12
-13
-
 14
 15
+
 16
 17
-
 18
 19
+
+20
+21
 
 4
 
@@ -248,7 +249,7 @@ assurances ou auprès d’un groupe réunissant de telles institutions d’assur
 b.
 
 auprès d’une institution d’assurance de droit public au sens de l’art. 67, al. 1,
-LPP19.
+LPP21.
 
 Introduit par le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000
 (RO 1999 3604).
@@ -273,15 +274,15 @@ O sur le libre passage
 3 Par comptes de libre passage, on entend des contrats spéciaux qui sont affectés
 
 exclusivement et irrévocablement à la prévoyance et qui ont été conclus avec une
-fondation qui remplit les conditions fixées à l’art. 1920. Ces contrats peuvent être
+fondation qui remplit les conditions fixées à l’art. 1922. Ces contrats peuvent être
 complétés par une assurance décès ou invalidité.
 Art. 11
 
 Réserves pour raisons de santé
 
-Les art. 14 LFLP et 331c du code des obligations (CO)21 sont applicables par analogie aux polices de libre passage ainsi qu’aux assurances complémentaires visées à
+Les art. 14 LFLP et 331c du code des obligations (CO)23 sont applicables par analogie aux polices de libre passage ainsi qu’aux assurances complémentaires visées à
 l’art. 10, al. 3, deuxième phrase.
-Art. 1222
+Art. 1224
 
 Transmission
 
@@ -301,7 +302,7 @@ contrat ou du règlement.
 2 Les prestations sont versées conformément au contrat ou au règlement sous la
 
 forme d’une rente ou d’un capital. Le paiement en espèces (art. 5 LFLP) ainsi que le
-prêt anticipé (art. 30c LPP23 et art. 331e CO24) sont également considérés comme
+prêt anticipé (art. 30c LPP25 et art. 331e CO26) sont également considérés comme
 des prestations.
 3 Les rentes de survivants et d’invalidité doivent être adaptées à l’évolution des prix
 
@@ -309,18 +310,19 @@ conformément à l’art. 36, al. 1, LPP, dans les limites de la prévoyance min
 légale. Celle-ci est déterminée par l’avoir de vieillesse acquis par l’assuré en vertu
 de la LPP en cas de libre passage.
 4 Pour la police de libre passage, le montant du capital de prévoyance correspond à
-la réserve mathématique. 25
+la réserve mathématique. 27
 5 Pour un compte de libre passage sous forme d’épargne pure, le montant du capital
 
 de prévoyance correspond à la prestation de sortie apportée, majorée des intérêts, et,
-pour un compte de libre passage sous forme d’épargne liée à des placements (épargne-titres), à la valeur actuelle de ces derniers. Les frais administratifs et le coût des
+pour un compte de libre passage sous forme d’épargne liée à des placements
+(épargne-titres), à la valeur actuelle de ces derniers. Les frais administratifs et le coût
 
-20
-21
 22
 23
 24
 25
+26
+27
 
 Actuellement: art. 19 et 19a.
 RS 220
@@ -337,8 +339,8 @@ Nouvelle teneur selon le ch. I de l’O du 17 sept. 2010, en vigueur depuis le 1
 
 Assurance-vieillesse et survivants, assurance-invalidité
 
-assurances complémentaires au sens de l’art. 10, al. 3, 2e phrase, peuvent être
-déduits si cela a été convenu par écrit. 26
+des assurances complémentaires au sens de l’art. 10, al. 3, 2e phrase, peuvent être
+déduits si cela a été convenu par écrit. 28
 Art. 14
 
 Paiement en espèces
@@ -355,10 +357,10 @@ a.
 
 en cas de survie, les assurés;
 
-b.27
+b.29
 
 en cas de décès, les personnes ci-après dans l’ordre suivant:
-1.28 les survivants au sens des art. 19, 19a et 20 LPP29,
+1.30 les survivants au sens des art. 19, 19a et 20 LPP31,
 2. les personnes à l’entretien desquelles l’assuré subvenait de façon substantielle, ou la personne qui avait formé avec lui une communauté de
 vie ininterrompue d’au moins cinq ans immédiatement avant le décès
 ou qui doit subvenir à l’entretien d’un ou de plusieurs enfants communs,
@@ -369,25 +371,25 @@ LPP, les parents ou les frères et sœurs,
 2 L’assuré peut préciser dans le contrat les droits de chacun des bénéficiaires et
 
 inclure dans le cercle des personnes défini à l’al. 1, let. b, ch. 1, celles qui sont
-mentionnées au ch. 2.30
-Art. 1631
+mentionnées au ch. 2.32
+Art. 1633
 
 Paiement des prestations de vieillesse
 
 1 Les prestations de vieillesse dues en vertu des polices et des comptes de libre
 
 passage peuvent être versées au plus tôt cinq ans avant que l’assuré n’atteigne l’âge
-ordinaire de la retraite visé à l’art. 13, al. 1, LPP32 et au plus tard cinq ans après.33
+ordinaire de la retraite visé à l’art. 13, al. 1, LPP34 et au plus tard cinq ans après.35
 
-26
-27
 28
-
 29
 30
+
 31
 32
 33
+34
+35
 
 6
 
@@ -415,13 +417,17 @@ O sur le libre passage
 
 que d’invalidité n’est pas assuré à titre complémentaire au sens de l’art. 10, al. 2 et
 3, deuxième phrase, la prestation de vieillesse lui est versée plus tôt, sur sa demande.
+3 Lorsque l’assuré est marié ou lié par un partenariat enregistré, le versement de la
+prestation de vieillesse en capital n’est autorisé que si le conjoint ou le partenaire
+enregistré donne son consentement écrit. S’il n’est pas possible de recueillir ce
+consentement ou s’il est refusé, l’assuré peut en appeler au tribunal civil.36
 
-Art. 1734
+Art. 1737
 
 Cession et mise en gage
 
 Le capital de prévoyance et le droit aux prestations non exigibles ne peuvent être ni
-cédés ni mis en gage. Les art. 22 et 22d LFLP, 30b LPP35 et 331d CO36 sont réservés.
+cédés ni mis en gage. Les art. 22 et 22d LFLP, 30b LPP38 et 331d CO39 sont réservés.
 Art. 18
 
 Financement
@@ -430,7 +436,7 @@ Financement
 2 Les frais résultant de la couverture supplémentaire des risques de décès et d’inva-
 
 lidité peuvent être prélevés sur le capital de prévoyance ou couverts par des cotisations supplémentaires.
-Art. 1937
+Art. 1940
 
 Dispositions en matière de placement
 
@@ -442,25 +448,26 @@ capital de prévoyance doit en tout temps répondre aux dispositions de l’art.
 2 Les placements effectués par une fondation de libre passage en son nom auprès
 
 d’une banque sont considérés comme des dépôts d’épargne de chacun des assurés,
-au sens de la loi du 8 novembre 1934 sur les banques38.
+au sens de la loi du 8 novembre 1934 sur les banques41.
 3 L’institution supplétive est, pour le placement de fonds relevant du domaine du
 
-libre passage, soumise aux dispositions en matière de placement des art. 71 LPP39 et
-49 à 58 OPP 240, applicables aux institutions de prévoyance. Elle doit en particulier
+libre passage, soumise aux dispositions en matière de placement des art. 71 LPP42 et
+49 à 58 OPP 243, applicables aux institutions de prévoyance. Elle doit en particulier
 veiller à ce que la fortune soit employée conformément à sa destination et, dans le
 placement de sa fortune, à ce que la sécurité de ses prestations soit suffisamment
 garantie.
-4 L’autorité de surveillance de l’institution supplétive peut en particulier ordonner
-
-des expertises et des tests de résistance. Si la sécurité des prestations s’avère insuffi34
-
-35
 36
 37
+
 38
 39
 40
+41
+42
+43
 
+Introduit par le ch. 1 de l’annexe à l’O du 10 juin 2016, en vigueur depuis le
+1er janv. 2017 (RO 2016 2347).
 Nouvelle teneur selon le ch. I 2 de l’O du 29 sept. 2006 sur la mise en œuvre de la loi du
 18 juin 2004 sur le partenariat dans la prévoyance professionnelle vieillesse, survivants et
 invalidité, en vigueur depuis le 1er janv. 2007 (RO 2006 4155).
@@ -478,16 +485,18 @@ RS 831.441.1
 
 Assurance-vieillesse et survivants, assurance-invalidité
 
-sante, elle prend les mesures appropriées; elle peut aussi exiger un ajustement des
+4 L’autorité de surveillance de l’institution supplétive peut en particulier ordonner
+
+des expertises et des tests de résistance. Si la sécurité des prestations s’avère insuffisante, elle prend les mesures appropriées; elle peut aussi exiger un ajustement des
 placements.
-Art. 19a41
+Art. 19a44
 
 Dispositions en matière de placement sous forme d’épargne-titres
 
 1 En cas d’épargne-titres, l’assuré doit être expressément informé des risques encou-
 
 rus.
-2 Les art. 49 à 58 OPP 242 s’appliquent par analogie au placement de la fortune. Le
+2 Les art. 49 à 58 OPP 245 s’appliquent par analogie au placement de la fortune. Le
 
 montant du capital de prévoyance déposé sur un compte de libre passage sous forme
 d’épargne pure peut être pris en compte dans l’évaluation de la capacité de risque et
@@ -497,8 +506,8 @@ de la diversification des placements.
 mobilières soumis à la surveillance de la FINMA. Les négociants en valeurs mobilières doivent être autorisés par la FINMA à accepter des dépôts. Sont autorisés les
 placements suivants:
 
-41
-42
+44
+45
 
 8
 
@@ -532,25 +541,14 @@ O sur le libre passage
 
 831.425
 
-Section 2a43 Centrale du 2e pilier
-Art. 19abis 44
+Section 2a46 Centrale du 2e pilier
+Art. 19abis 47
 
-Registre des avoirs oubliés
+Registre des personnes annoncées48
 
-1 La Centrale du 2e pilier tient un registre central (registre) dans lequel figurent:
+1 La Centrale du 2e pilier tient un registre central (registre) dans lequel figure les
 
-a.
-
-les avoirs oubliés au sens de l’art. 24a LFLP;
-
-b.
-
-les comptes et les polices de libre passage d’assurés avec lesquels les institutions concernées ne peuvent plus établir de contact (art. 24b, al. 2, LFLP);
-
-c.
-
-les données de tous les assurés visés à de l’art. 24b, al. 3, LFLP.
-
+personnes annoncées conformément à l’art. 24a LFLP.49
 2 Le fonds de garantie est responsable de la tenue et de la gestion du registre. Il
 
 veille en particulier à l’observation des dispositions sur la protection des données et
@@ -566,6 +564,9 @@ b.
 les noms des institutions de prévoyance ou des institutions qui gèrent des
 comptes ou des polices de libre passage pour les assurés en question.
 
+4 Le registre mentionne si l’institution de prévoyance ou de libre passage est en
+
+mesure de contacter la personne annoncée.50
 Art. 19b
 
 Consultation du registre
@@ -579,35 +580,43 @@ b.
 
 les autorités cantonales de surveillance;
 
-c.45 la Commission de haute surveillance.
-Art. 19c
+c.51 la Commission de haute surveillance.
+Art. 19c52
 
-Obligation d’annoncer
+Avoirs de prévoyance oubliés et avoirs de prévoyance pour lesquels
+le contact a été rompu
 
-1 Les institutions de prévoyance ou les institutions qui gèrent des comptes ou des
+1 Les avoirs de prévoyance oubliés au sens de l’art. 24d, al. 2, LFLP sont les avoirs
 
-polices de libre passage annoncent les assurés à la Centrale du 2e pilier, dans la
-mesure où elles ne peuvent plus atteindre la personne concernée.
-2 Les institutions de prévoyance et les institutions qui gèrent des comptes ou des
+des personnes qui ont atteint l’âge de la retraite au sens de l’art. 13, al. 1, LPP53 et
+n’ont pas encore fait valoir leur droit aux prestations de vieillesse.
+2 Les avoirs de prévoyance pour lesquels le contact a été rompu sont les avoirs des
 
-polices de libre passage et qui renoncent au contact périodique annoncent à la Centrale du 2e pilier les données de tous les assurés au moins une fois par année
-(art. 24b, al. 3, LFLP).
-Art. 19d
-
-Information des assurés et des bénéficiaires
-
-1 La Centrale du 2e pilier informe les assurés qui le demandent des institutions qui
-
-pourraient détenir des avoirs de prévoyance, des comptes ou des polices de libre passage.
-43
-44
-45
+personnes que l’institution de prévoyance ou de libre passage n’est plus en mesure
+de contacter.
+46
+47
+48
+49
+50
+51
+52
+53
 
 Introduite par le ch. I de l’O du 19 avril 1999, en vigueur depuis le 1er mai 1999
 (RO 1999 1773).
 Anciennement art. 19a.
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 10 juin 2016, en vigueur depuis le
+1er janv. 2017 (RO 2016 2347).
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 10 juin 2016, en vigueur depuis le
+1er janv. 2017 (RO 2016 2347).
+Introduit par le ch. 1 de l’annexe à l’O du 10 juin 2016, en vigueur depuis le
+1er janv. 2017 (RO 2016 2347).
 Introduite par le ch. 2 de l’annexe à l’O des 10 et 22 juin 2011, en vigueur depuis le
 1er janv. 2012 (RO 2011 3435).
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 10 juin 2016, en vigueur depuis le
+1er janv. 2017 (RO 2016 2347).
+RS 831.40
 
 9
 
@@ -615,9 +624,21 @@ Introduite par le ch. 2 de l’annexe à l’O des 10 et 22 juin 2011, en vigueu
 
 Assurance-vieillesse et survivants, assurance-invalidité
 
-2 En cas de décès de l’assuré, la même obligation d’informer vaut à l’égard des
+3 Lors de l’annonce visée à l’art. 24a LFLP, l’institution de prévoyance ou de libre
+passage indique à la Centrale du 2e pilier les personnes dont elle gère un avoir de
+prévoyance pour lequel le contact a été rompu.
 
-bénéficiaires.
+Art. 19d54
+
+Information des assurés et des bénéficiaires
+
+1 La Centrale du 2e pilier indique aux assurés qui le demandent quelles sont les
+
+institutions qui ont communiqué la gestion d’un avoir de prévoyance à leur nom au
+cours du mois de décembre de l’année précédente.
+2 La même obligation de renseigner vaut à l’égard du juge pendant la procédure de
+
+divorce et à l’égard des bénéficiaires au décès de l’assuré.
 Art. 19e
 
 Rapport
@@ -631,67 +652,228 @@ Financement
 
 1 Le fonds de garantie couvre les coûts engendrés par la Centrale du 2e pilier au
 
-moyen des cotisations visées à l’art. 16 de l’ordonnance du 22 juin 1998 sur le
-«fonds de garantie LPP»46; ces coûts sont comptabilisés séparément.
+moyen des avoirs visés à l’art. 12a de l’ordonnance du 22 juin 1998 sur le «fonds de
+garantie LPP»55; ces coûts sont comptabilisés séparément.56
 2 Le fonds de garantie peut, à la fin de l’année civile, prélever auprès des institutions
 qui gèrent des comptes ou des polices de libre passage une cotisation couvrant les
 coûts qui résultent pour lui de la transmission de cas.
 
-Section 3
+Section 2b57 Divorce et dissolution judiciaire du partenariat enregistré
+Art. 19g
 
-Dispositions finales
+Calcul de la prestation de sortie lorsque le cas de prévoyance
+vieillesse survient pendant la procédure de divorce
+(art. 22a, al. 4, LFLP)
 
-Art. 2047
-Art. 21
+1 Si le conjoint débiteur atteint l’âge de la retraite pendant la procédure de divorce,
 
-Abrogation du droit en vigueur
+l’institution de prévoyance peut réduire la prestation de sortie à partager au sens de
+l’art. 123 CC ainsi que la rente de vieillesse. La réduction correspond au maximum
+au montant dont auraient été amputées les prestations jusqu'à l’entrée en force du
+jugement de divorce si leur calcul s’était basé sur l’avoir diminué de la part transfé-
 
-L’ordonnance du 12 novembre 198648 sur le maintien de la prévoyance et le libre
-passage est abrogée.
-Art. 22
-
-Modification du droit en vigueur
-
-...49
-
-46
-47
-48
-49
+54
+55
+56
+57
 
 10
 
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 10 juin 2016, en vigueur depuis le
+1er janv. 2017 (RO 2016 2347).
 RS 831.432.1
-Abrogé par le ch. IV 48 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-[RO 1986 2008]
-Les mod. peuvent être consultées au RO 1994 2399.
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 10 juin 2016, en vigueur depuis le
+1er janv. 2017 (RO 2016 2347).
+Introduite par le ch. 1 de l’annexe à l’O du 10 juin 2016, en vigueur depuis le
+1er janv. 2017 (RO 2016 2347).
 
 O sur le libre passage
 
 831.425
 
-Art. 2350
-Art. 23a51
+rée de la prestation de sortie. Le montant équivalent à la réduction est partagé par
+moitié entre les deux conjoints.
+2 Si le conjoint débiteur perçoit une rente d’invalidité et qu’il atteint l’âge réglemen-
+
+taire de la retraite pendant la procédure de divorce, l’institution de prévoyance peut
+réduire la prestation de sortie au sens de l’art. 124, al. 1, CC ainsi que la rente de
+vieillesse. La réduction correspond au maximum au montant dont auraient été amputées les prestations entre le moment où l’âge réglementaire de la retraite a été atteint
+et l’entrée en force du jugement de divorce si leur calcul s’était basé sur l’avoir
+diminué de la part transférée de la prestation de sortie. Le montant équivalent à la
+réduction est partagé par moitié entre les deux conjoints.
+Art. 19h
+
+Conversion de la part de rente attribuée au conjoint créancier en
+rente viagère
+(art. 124a, al. 3, ch. 1, CC)
+
+1 L’institution de prévoyance du conjoint débiteur convertit la part de rente attribuée
+
+au conjoint créancier en rente viagère selon la formule indiquée dans l’annexe.
+L’Office fédéral des assurances sociales met gratuitement à disposition un outil
+électronique de conversion58.
+2 La date déterminante pour la conversion est celle de l’entrée en force du jugement
+
+de divorce.
+Art. 19i
+
+Partage de la prévoyance en cas d’ajournement de la rente
+de vieillesse
+(art. 124a, al. 3, ch. 2, CC)
+
+Lorsqu’un conjoint a atteint l’âge réglementaire de la retraite au moment de
+l’introduction de la procédure de divorce et qu’il a ajourné la perception de sa prestation de vieillesse, la prestation de sortie à partager correspond à son avoir de
+prévoyance à ce moment-là.
+Art. 19j
+
+Modalités de transfert d’une part de rente à une institution de
+prévoyance ou de libre passage
+(art. 22c, al. 3, LFLP)
+
+1 L’institution du conjoint débiteur transfère la rente viagère au sens de l’art. 124a,
+
+al. 2, CC à l’institution de prévoyance ou de libre passage du conjoint créancier. Le
+transfert correspond à la rente due pour une année civile et est effectué annuellement
+au plus tard le 15 décembre de l’année considérée.
+2 Si le conjoint créancier a droit à une rente d’invalidité ou de vieillesse (art. 22e
+
+LFLP) ou s’il décède, le transfert correspond à la rente due entre le début de l’année
+en question et le moment de la survenance du cas de prévoyance.
+3 Le conjoint créancier informe son institution de prévoyance ou de libre passage de
+
+son droit à toucher une rente viagère et lui indique le nom de l’institution du conjoint
+58
+
+L’outil électronique de conversion sera disponible à partir du 1er janvier 2017 sur le site
+www.bsv.admin.ch/olp19h-conversion.
+
+11
+
+831.425
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
+débiteur. S’il change d’institution de prévoyance ou de libre passage, il en informe
+l’institution de prévoyance du conjoint débiteur au plus tard le 15 novembre de
+l’année considérée.
+4 Si le nom de l’institution de prévoyance ou de libre passage du conjoint créancier
+
+n’a pas été communiqué à l’institution de prévoyance du conjoint débiteur, cette
+dernière verse le montant dû à l’institution supplétive, au plus tôt six mois mais au
+plus tard deux ans, après la date fixée pour le transfert. Elle effectue annuellement
+les transferts suivants à l’institution supplétive jusqu’à ce qu’elle reçoive
+l’information visée à l’al. 3.
+5 L’institution de prévoyance du conjoint débiteur verse, sur le montant annuel de la
+
+prestation à transférer, un intérêt qui correspond à la moitié du taux réglementaire en
+vigueur pour l’année considérée.
+Art. 19k
+
+Informations
+(art. 24, al. 4, LFLP)
+
+En cas de divorce, l’institution de prévoyance ou de libre passage doit, sur demande,
+indiquer à l’assuré ou au juge, outre les informations visées à l’art. 24, al. 3, LFLP:
+
+59
+
+12
+
+a.
+
+si la prestation de libre passage a été versée dans le cadre de l’encouragement à la propriété du logement et, le cas échéant, le montant du versement;
+
+b.
+
+le montant de la prestation de sortie au moment d’un éventuel versement
+anticipé;
+
+c.
+
+si la prestation de libre passage ou la prestation de prévoyance a été mise en
+gage et, le cas échéant, le montant de la mise en gage;
+
+d.
+
+le montant présumé de la rente de vieillesse;
+
+e.
+
+si des prestations en capital ont été versées;
+
+f.
+
+le montant de la rente d’invalidité ou de vieillesse;
+
+g.
+
+si une rente d’invalidité est réduite et, le cas échéant, l’ampleur de la réduction; si la réduction est due à un concours de prestations de l’assuranceaccidents ou de l’assurance militaire et, le cas échéant, si la rente d’invalidité
+n’était pas réduite en l’absence de rentes pour enfant;
+
+h.
+
+le montant de la prestation de sortie auquel le bénéficiaire d’une rente
+d’invalidité aurait droit en cas de suppression de cette rente;
+
+i.
+
+le montant de l’adaptation de la rente d’invalidité visée à l’art. 24, al. 5,
+LPP59;
+
+j.
+
+les autres informations nécessaires à l’exécution du partage de la prévoyance.
+
+RS 831.40
+
+O sur le libre passage
+
+Section 3
+
+831.425
+
+Dispositions finales
+
+Art. 2060
+Art. 21
+
+Abrogation du droit en vigueur
+
+L’ordonnance du 12 novembre 198661 sur le maintien de la prévoyance et le libre
+passage est abrogée.
+Art. 22
+
+Modification du droit en vigueur
+
+...62
+Art. 2363
+Art. 23a64
 Art. 24
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1995.
 
-Dispositions transitoires de la modification du 19 septembre 200852
-Dispositions transitoires de la modification du 17 septembre 201053
+Dispositions transitoires de la modification du 19 septembre 200865
+Dispositions transitoires de la modification du 17 septembre 201066
 Le placement des fonds appartenant aux fondations de libre passage doit être adapté
-aux dispositions des modifications du 19 septembre 200854 et du 17 septembre 2010
+aux dispositions des modifications du 19 septembre 200867 et du 17 septembre 2010
 d’ici au 1er janvier 2012.
 
-50
-51
+60
+61
+62
+63
+64
 
-52
-53
-54
+65
+66
+67
 
+Abrogé par le ch. IV 48 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+[RO 1986 2008]
+Les mod. peuvent être consultées au RO 1994 2399.
 Abrogé par le ch. IV 48 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 Introduit par le ch. I de l’O du 19 avril 1999 (RO 1999 1773). Abrogé par le ch. IV 48 de
@@ -702,10 +884,74 @@ RO 2008 4651. Abrogées par le ch. I de l’O du 17 sept. 2010, avec effet au 1e
 RO 2010 4431
 RO 2008 4651
 
-11
+13
 
 831.425
 
+Assurance-vieillesse et survivants, assurance-invalidité
+
+Disposition transitoire de la modification du 10 juin 201668
+En 2017, les institutions de prévoyance et les institutions qui gèrent des comptes ou
+des polices de libre passage doivent remplir leur obligation d’annoncer visée à
+l’art. 24a LFLP pour le 31 mars.
+
+68
+
+14
+
+RO 2016 2347
+
+O sur le libre passage
+
+831.425
+Annexe69
+(art. 19h)
+
+Conversion de la part de rente en rente viagère
+1. La part de rente attribuée au conjoint créancier est convertie en rente viagère selon
+la formule suivante:
+ rv (12)  f   exp (12) 
+RC
+d
+
+rente viagère  part de rente   d
+
+
+rvc(12)
+
+
+2. où:
 12
+
+12
+
+12
+
+correspond à la valeur actuelle de la rente viagère due mensuellement au
+conjoint débiteur (en fonction de son sexe et de son âge);
+correspond à la valeur effective de la rente viagère due mensuellement au
+conjoint créancier (en fonction de son sexe et de son âge);
+correspond aux expectatives de rente du conjoint débiteur (en fonction de
+son sexe et de son âge) calculées selon la méthode collective sur la base
+de la rente viagère de conjoint due mensuellement;
+correspond au rapport entre le montant de la rente de conjoint réglementaire et celui de la rente de vieillesse en cours du conjoint débiteur.
+
+3. Les valeurs actuelles et expectatives de rentes sont calculées d’après les bases
+techniques LPP 2015. Les tables de génération pour l’année civile sans renforcement
+et le taux d’intérêt technique de référence70 de l’année civile fixé par la Chambre
+suisse des experts en caisses de pensions sont appliqués.
+
+69
+70
+
+Introduite par le ch. 1 de l’annexe à l’O du 10 juin 2016, en vigueur depuis le
+1er janv. 2017 (RO 2016 2347).
+www.skpe.ch
+
+15
+
+831.425
+
+16
 
 Assurance-vieillesse et survivants, assurance-invalidité
