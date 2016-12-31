@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "521.11"
 title: "Kantonale Verordnung über den Zivilschutz"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/111879/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/111881/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20781"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Kantonale Verordnung über den Zivilschutz (Kantonale
 Zivilschutzverordnung, KZSV)
-vom 03.12.2014 (Stand 01.01.2015)
+vom 03.12.2014 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 47 Absatz 3, 62 Absatz 3, 82 Absatz 5 und 90 des Kantonalen Bevölkerungsschutz- und Zivilschutzgesetzes vom 19. März 2014 (KBZG) 1),
@@ -480,15 +480,14 @@ das BSM bewilligt werden.
 Art. 24
 Dienstgrade und Funktionsbezeichnungen
 1
-Die Dienstgrade und die Funktionsbezeichnungen sind im Anhang geregelt.
+Die Dienstgrade und die Funktionsbezeichnungen sind im Anhang 1 geregelt. *
 2
-3
 
 Schutzdienstleistende im Grade eines Korporals und höher bilden das Kader.
 
-Kommandantinnen und Kommandanten einer ZSO mit mehreren Kompanien
-bekleiden den Dienstgrad eines Majors, solche einer ZSO mit einer Kompanie
-jenen eines Hauptmanns.
+3
+
+…*
 
 521.11
 
@@ -529,40 +528,26 @@ und der Einsätze.
 Art. 28
 Spezialistinnen und Spezialisten
 1
-Basierend auf Artikel 1 Absatz 5 der Verordnung des VBS vom 9. Dezember
-2003 über die Funktionen, die Grade und den Sold im Zivilschutz (FGSV) [SR
-520.112] gelten die Schutzdienstleistenden folgender Funktionen als Spezialistinnen und Spezialisten:
-a
-b
-c
-d
-e
-f
-g
-
-Personen mit Spezialistenfunktionen gemäss Artikel 1 Absatz 2 FGSV,
-Polycom-Spezialist/-in,
-Absturzsicherungsspezialist/-in,
-Tiefenrettungsspezialist/-in,
-Holzerspezialist/-in,
-Zuweisungsplanungsspezialist/-in (Zupla-Spezialist/-in),
-Dekontaminationsspezialist/-in (nur für Angehörige der kantonalen Formation),
+Die Spezialisten und Spezialistinnen sowie ihre Grade sind im Anhang 1 festgelegt. *
+a* …
+b* …
+c* …
+d* …
+e* …
+f* …
+g* …
+h* …
+2
+…*
 
 11
 
 521.11
 
-h
-
-Seuchenabwehrspezialist/-in (nur für Angehörige der kantonalen Formation).
-2
-Das BSM kann basierend auf Artikel 1 Absatz 5 FGSV weitere Spezialistenfunktionen bezeichnen.
 3
 
-Zur Erlangung einer Spezialistenfunktion gemäss Absatz 1 Buchstabe b bis h
-ist eine vom BSM anerkannte Zusatzausbildung zu absolvieren. Die Ernennung
-zur Spezialistin oder zum Spezialisten wird in diesen Fällen ausschliesslich
-durch das BSM vorgenommen.
+Zur Erlangung einer Spezialistenfunktion ist eine vom BSM anerkannte Zusatzausbildung zu absolvieren. Die Ernennung zur Spezialistin oder zum
+Spezialisten wird ausschliesslich durch das BSM vorgenommen. *
 
 7 Finanzen
 Art. 29
@@ -593,16 +578,19 @@ Kostentragung für Einsätze zugunsten der Gemeinschaft
 1
 Bei einer überörtlichen Hilfe durch eine ZSO für Einsätze zugunsten der
 Gemeinschaft wird die Frage der Kostentragung in einer Leistungsvereinbarung mit den Gesuchstellerinnen und Gesuchstellern geregelt.
-
-521.11
-
-12
-
 Art. 32
 Kostentragung im Bereich der Ausbildung
 1
 Einsätze von Personal des BSM in der Ausbildung (Klassenlehrer usw.) werden den Leistungsbestellerinnen und Leistungsbestellern in Rechnung gestellt.
 Die Tarife richten sich nach der Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung, GebV)1).
+1)
+
+BSG 154.21
+
+521.11
+
+12
+
 2
 
 Der Kanton richtet für Informationsveranstaltungen nach Artikel 22 keine Entschädigung aus. Die Gemeinden tragen die Kosten für Sold, Verpflegung,
@@ -634,10 +622,8 @@ Januar 19932) amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
 
 Bern, 3. Dezember 2014
 
-1)
 2)
 
-BSG 154.21
 BSG 103.1
 
 Im Namen des Regierungsrates
@@ -651,18 +637,89 @@ Der Staatsschreiber: Auer
 Änderungstabelle - nach Beschluss
 Beschluss
 03.12.2014
+02.11.2016
+02.11.2016
+02.11.2016
+02.11.2016
+02.11.2016
+02.11.2016
+02.11.2016
+02.11.2016
+02.11.2016
+02.11.2016
+02.11.2016
+02.11.2016
+02.11.2016
+02.11.2016
 
 Inkrafttreten
 01.01.2015
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Element
 Erlass
+Art. 24 Abs. 1
+Art. 24 Abs. 3
+Art. 28 Abs. 1
+Art. 28 Abs. 1, a
+Art. 28 Abs. 1, b
+Art. 28 Abs. 1, c
+Art. 28 Abs. 1, d
+Art. 28 Abs. 1, e
+Art. 28 Abs. 1, f
+Art. 28 Abs. 1, g
+Art. 28 Abs. 1, h
+Art. 28 Abs. 2
+Art. 28 Abs. 3
+Anhang 1
 
 Änderung
 Erstfassung
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+Name und Inhalt
+geändert
 
 BAG-Fundstelle
 15-5
+16-073
+16-073
+16-073
+16-073
+16-073
+16-073
+16-073
+16-073
+16-073
+16-073
+16-073
+16-073
+16-073
+16-073
 
 521.11
 
@@ -671,25 +728,96 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 24 Abs. 1
+Art. 24 Abs. 3
+Art. 28 Abs. 1
+Art. 28 Abs. 1, a
+Art. 28 Abs. 1, b
+Art. 28 Abs. 1, c
+Art. 28 Abs. 1, d
+Art. 28 Abs. 1, e
+Art. 28 Abs. 1, f
+Art. 28 Abs. 1, g
+Art. 28 Abs. 1, h
+Art. 28 Abs. 2
+Art. 28 Abs. 3
+Anhang 1
 
 Beschluss
 03.12.2014
+02.11.2016
+02.11.2016
+02.11.2016
+02.11.2016
+02.11.2016
+02.11.2016
+02.11.2016
+02.11.2016
+02.11.2016
+02.11.2016
+02.11.2016
+02.11.2016
+02.11.2016
+02.11.2016
 
 Inkrafttreten
 01.01.2015
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Änderung
 Erstfassung
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+Name und Inhalt
+geändert
 
 BAG-Fundstelle
 15-5
+16-073
+16-073
+16-073
+16-073
+16-073
+16-073
+16-073
+16-073
+16-073
+16-073
+16-073
+16-073
+16-073
+16-073
 
 1
 
 521.11-A1
 
-Anhang 1 zu Artikel 24 Absatz 1
-(Stand 01.01.2015)
+Anhang 1 zu Artikel 24 Absatz 1 und Artikel 28 Absatz 1
+(Stand 01.01.2017)
 
 Dienstgrade und Funktionsbezeichnungen
 1. Dienstgrade im Zivilschutz
@@ -698,204 +826,189 @@ Funktion
 Dienstgrad
 (Abkürzung)
 
-Chef/-in Zivilschutz
-Kanton Bern
-
-Oberst
-
-BSM
-
-Stv Chef/-in Zivilschutz
-Kanton Bern
+Bataillonskommandant/in (Bat Kdt)
 
 Oberstleutnant
 (Oberstlt)
 
-BSM
-
-Kantonale/r ZivilschutzInspektor/-in
-
-Major (Maj)
-
-BSM
-
-Zivilschutzkommandant/-in
-
-Major (Maj)
-oder Hauptmann (Hptm)
-
-zuständige Stelle
-der ZSO
-
 Gradabzeichen
-
-Maj
-
-Zivilschutzkommandant/-in
-Stellvertreter/-in
 
 Ernennung
 durch
 
-Hptm
+vorgesetzte Stelle der ZSO
+Oberstlt
+
+Bataillonskommandant/in, Stellvertreter/in
+(Bat Kdt Stv)
+
+Major
+(Maj)
+
+vorgesetzte Stelle der ZSO
+Maj
+
+Kompaniekommandant/in (Kp Kdt)
 
 Hauptmann
 (Hptm)
-oder Oberleutnant (Oblt)
 
-zuständige Stelle
-der ZSO
+vorgesetzte Stelle oder Bat Kdt
 Hptm
 
-Obtl
+Kompaniekommandant/in, Stellvertreter/
+in (Kp Kdt Stv)
 
-2
+Oberleutnant
+(Oblt)
 
-521.11-A1
+vorgesetzte Stelle oder Bat Kdt
+Oblt
 
-Funktion
+Führungsgehilfe/
+-gehilfin:
+Chef/in Personelles
+Offizier/in zur Verfügung
+Kommandant/in
+Offizier/in zur Verfügung
+Führungsorgan
+Chef/in Führungsunterstützung
 
-Dienstgrad
-(Abkürzung)
-
-Chef/-in Lage
-Chef/-in Telematik
-Chef/-in ABC-Schutz
-Chef/-in Logistische Koordination
-Chef/-in Kulturgüterschutz
-Zugführer/-in
-Betreuung
-Zugführer/-in
-Unterstützung
-
+Oberleutnant
+(Oblt),
 Leutnant (Lt)
-(Beförderung
-zum Oberleutnant [Oblt]
-möglich)
 
-Chef/-in Logistisches
-Element
-
-Feldweibel
-(Fw)
-
-Zivilschutzkommandant/-in
-
-Rechnungs- und
-Haushaltsführer/-in
-
-Fourier (Four)
-
-Zivilschutzkommandant/-in
-
-Gruppenführer/-in Lage
-Gruppenführer/-in
-Telematik
-Gruppenführer/-in
-Betreuung
-Gruppenführer/-in
-Kulturgüterschutz
-Gruppenführer/-in
-Unterstützung
-Küchenchef/-in
-
-Korporal (Kpl)
-(Beförderung
-zum Wachtmeister [Wm]
-möglich)
-
-Zivilschutzkommandant/-in
-
-Gradabzeichen
+Zivilschutzkommandant/in
+Oblt
 
 Lt
 
-Kpl
-
-Oblt
-
-Wm
-
-Ernennung
-durch
-
-Zivilschutzkommandant/-in
-
-3
+2
 Funktion
-Spezialistenfunktionen
-gemäss Artikel 28 Absatz 1 Bst b bis h KZSV:
-Polycom-Spezialist/-in
-Absturzsicherungsspezialist/-in
-Tiefenrettungsspezialist/-in
-Holzerspezialist/-in
-Zuweisungsplanungsspezialist/-in
-(Zupla-Spezialist/-in)
-Dekontaminationsspezialist/-in (nur für
-Angehörige der kantonalen Formationen)
-Seuchenabwehrspezialist/-in (nur für Angehörige der kantonalen
-Formationen)
-Spezialistenfunktionen
-gemäss Artikel 1 Absatz
-2 FGSV:
-Zentralist/-in
-Polycom-Dispatcher/-in
-A-Spürer/-in
-Sachkundige/r
-Strahlenschutz
-Psychologische/r
-Nothelfer/-in
-Sanitäter/-in
-Fahrer/-in
-KulturgüterschutzSpezialist/-in
-Grundfunktionen gemäss Artikel 1 Absatz 2
-FGSV:
-Stabsassistent/-in
-Betreuer/-in
-Pionier/-in
-Anlagewart/-in
-Materialwart/-in
-Koch/Köchin
 
 521.11-A1
 Dienstgrad
 (Abkürzung)
 
-Zivilschutzsoldat (Sdt)
-(Beförderung
-zum Gefreiten
-[Gfr] möglich)
-
-Zivilschutzsoldat (Sdt)
-(Beförderung
-zum Gefreiten
-[Gfr] möglich)
-
-Zivilschutzsoldat (Sdt)
-(Beförderung
-zum Gefreiten
-[Gfr] möglich)
-
 Gradabzeichen
-
-Sdt
 
 Ernennung
 durch
 
-Gfr
+Chef/in Lage
+Chef/in Telematik
+Chef/in Information
+Chef/in ABC-Schutz
+Chef/in Logistische Koordination
+Chef/in Betreuung
+Chef/in Sanität
+Chef/in Care
+Chef/in Pionier
+Chef/in Kulturgüterschutz
+
+Zugführer/in:
+Führungsunterstützungsoffizier/in
+Betreuungsoffizier/in
+Sanitätsoffizier/in
+Pionieroffizier/in
+Logistikoffizier/in
+Kulturgüterschutzoffizier/in
+
+Feldweibel
+
+Oberleutnant
+(Oblt), Leutnant
+(Lt)
+
+Zivilschutzkommandant/in
+Oblt
+
+Lt
+
+Hauptfeldweibel
+(Hptfw)
+
+Zivilschutzkommandant/in
+Hptfw
+
+Fourier
+
+Fourier
+(Four)
+
+Zivilschutzkommandant/in
+Four
+
+Gruppenführer/in:
+Telematikunteroffizier/in
+Führungsunterstützungsunteroffizier/in
+Betreuungsunteroffizier/in
+
+Wachtmeister
+(Wm),
+Korporal (Kpl)
+
+Zivilschutzkommandant/in
+Wm
+
+Kpl
+
+3
+Funktion
+
+521.11-A1
+Dienstgrad
+(Abkürzung)
+
+Gradabzeichen
+
+Ernennung
+durch
+
+Sanitätsunteroffizier/in
+Pionierunteroffizier/in
+Küchenchef/in
+Materialunteroffizier/in
+Anlageunteroffizier/in
+Transportunteroffizier/in
+Kulturgüterschutzunteroffizier/in
+
+Spezialist/in:
+A-Spürer/in
+Sachkundige/r Strahlenschutz
+Spezialist/in Dekontamination
+Spezialist/in Seuchenwehr
+Spezialist/in Polycom
+Sanitäter/in
+Holzer/in
+Spezialist/in Absturzsicherung
+Spezialist/in Tiefenrettung
+Fahrer/in
+Spezialist/in Kulturgüterschutz
+
+Gefreiter (Gfr),
+Soldat (Sdt)
+
+Grundfunktionen:
+Stabsassistent/in
+Betreuer/in
+Pionier/in
+Koch/Köchin
+Anlagewart/in
+Materialwart/in
+
+Gefreiter (Gfr),
+Soldat (Sdt)
+
 BSM
+Gfr
 
 Sdt
 
+Zivilschutzkommandant/in
 Gfr
 
-Zivilschutzkommandant/-in
-
-Zivilschutzkommandant/-in
 Sdt
-
-Gfr
 
 4
 
@@ -903,135 +1016,171 @@ Gfr
 
 2. Funktionsbezeichnungen im Zivilschutz
 Funktion (Abkürzung)
-
-Funktionsbezeichnung
-
-Dienstgrad
-
-Stabsassistent/-in
+Stabsassistent/in
 (Stabsassi)
 
-Zivilschutzsoldat (Sdt)
-oder Gefreiter (Gfr)
+Betreuer/in (Betreu)
 
-Betreuer/-in (Betreu)
+Pionier/in (Pi)
 
-Zivilschutzsoldat (Sdt)
-oder Gefreiter (Gfr)
+Materialwart/in (Matw)
 
-Pionier/-in (Pi)
-
-Zivilschutzsoldat (Sdt)
-oder Gefreiter (Gfr)
-
-Materialwart/-in (Matw)
-
-Zivilschutzsoldat (Sdt)
-oder Gefreiter (Gfr)
-
-Anlagewart/-in (Anlw)
-
-Zivilschutzsoldat (Sdt)
-oder Gefreiter (Gfr)
+Anlagewart/in (Anlw)
 
 Koch/Köchin (Koch)
 
-Zivilschutzsoldat (Sdt)
-oder Gefreiter (Gfr)
+Sanitäter/in (San)
 
-Sanitäter/-in (San)
+Fahrer/in (Fhr)
 
-Zivilschutzsoldat (Sdt)
-oder Gefreiter (Gfr)
+ABC-Spezialist/in
 
-Fahrer/-in (Fhr)
-
-Zivilschutzsoldat (Sdt)
-oder Gefreiter (Gfr)
+Funktionsbezeichnung
 
 5
 
 521.11-A1
 
-3. Dienstgrade und Funktionsbezeichnungen des Personals
-der Ausbildungszentren, des Care-Teams Kanton Bern sowie
-der Führungskoordinatorinnen und Führungskoordinatoren Front
+3. Dienstgrade von Funktionären des BSM
+
 Funktion
 
 Dienstgrad
 (Abkürzung)
 
+Chef/in Zivilschutz
+Kanton Bern
+
+Oberst
+
+Gradabzeichen
+
+Ernennung
+durch
+
+BSM
+Oberst
+
+Chef/in Zivilschutz
+Kanton Bern, Stellvertreter/in
+
+Oberstleutnant
+(Oberstlt)
+
+BSM
+Oberstlt
+
+Kantonale/r ZivilschutzInspektor/in
+
+Major
+(Maj)
+
+BSM
+Maj
+
+Kantonale/r ZivilschutzInspektor/in (in Ausbildung)
+
+Hauptmann
+(Hptm)
+
+BSM
+Hptm
+
+4. Dienstgrade und Funktionsbezeichnungen des Personals
+der Ausbildungszentren und des Care-Teams Kanton Bern
+Funktion
+
+Dienstgrad
+(Abkürzung)
+
+Leiter/in Zivilschutzausbildungszentrum
+
+Major
+(Maj)
+
 Gradabzeichen
 
 Ernennung durch
 
-Leiter/-in Zivilschutzausbildungszentrum
-
-Major (Maj)
-
 zuständige Stelle
 des Zivilschutzausbildungszentrums
-
-Hauptamtliche/r Zivilschutzinstruktor/-in
-
-Hauptmann
-(Hptm)
-
-zuständige Stelle
-des Zivilschutzausbildungszentrums
-
-Leiter/-in Care-Team
-Kanton Bern
-
-Major (Maj)
-
-BSM
-
-Stv Leiter/-in Care-Team
-Kanton Bern
-
-Hauptmann
-(Hptm)
-
-BSM
-
-Einsatzleiter/-in Care-Team Hauptmann
-Kanton Bern
-(Hptm)
-
-BSM
-
-Care Profi
-
-Oberleutnant
-(Oblt)
-
-Care Giver
-
-Korporal (Kpl)
-
-kein
-GradBSM
-abzeichen
-kein
-GradBSM
-abzeichen
+Maj
 
 6
 
 521.11-A1
 Funktion
 
-Führungskoordinator/-in
-Front
-
 Dienstgrad
 (Abkürzung)
 
-Major (Maj)
+Hauptamtliche/r Zivilschutzinstruktor/in
+
+Hauptmann
+(Hptm)
 
 Gradabzeichen
 
 Ernennung durch
+
+zuständige Stelle
+des Zivilschutzausbildungszentrums
+Hptm
+
+Hauptamtlich/r Zivilschutzinstruktor/in (in
+Ausbildung)
+
+zuständige Stelle
+des Zivilschutzausbildungszentrums
+
+Oberleutnant
+(Oblt)
+Oblt
+
+Leiter/in Care-Team
+Kanton Bern
+
+Major
+(Maj)
+
+BSM
+Maj
+
+Leiter/in Care-Team
+Kanton Bern, Stellvertreter/in
+
+Hauptmann
+(Hptm)
+
+BSM
+Hptm
+
+Einsatzleiter/in CareTeam Kanton Bern
+
+Hauptmann
+(Hptm)
+
+BSM
+Hptm
+
+Betreuungsoffizier/in
+(Care Profi)
+
+Oberleutnant
+(Oblt)
+
+kein
+Gradabzeichen
+
+BSM
+
+Betreuungsunteroffizier/in
+(Care Giver)
+
+Korporal
+(Kpl)
+
+kein
+Gradabzeichen
 
 BSM
