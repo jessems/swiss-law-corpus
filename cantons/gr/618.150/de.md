@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "618.150"
 title: "Gebührentarif zur Ausländer- und Asylgesetzgebung"
 lang: "de"
-version: "2011-01-24"
-source: "https://www.lexfind.ch/tolv/43890/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/43895/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8165"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 618.150
 
 Gebührentarif zur Ausländer- und Asylgesetzgebung *
-Vom 27. Oktober 1998 (Stand 24. Januar 2011)
+Vom 27. Oktober 1998 (Stand 1. Januar 2017)
 
 Gestützt auf Art. 45 der Kantonsverfassung1) *
 von der Regierung erlassen am 27. Oktober 1998
@@ -33,12 +33,12 @@ e) * für die Zustimmung oder Ablehnung der Umwandlung einer Kurzaufenthaltsbewi
 Art. 2
 1
 Die Kanzleigebühren betragen:
-a) * für den Eintrag von An- und Abmeldung sowie von Zivilstands- und
-Adressänderungen, das Nachsenden der Schriften an ohne Abmeldung weggezogene ausländische Staatsangehörige, die Ausstellung fremdenpolizeilicher
-Bescheinigungen auf Verlangen, die Visierung einer Verpflichtungserklärung,
-die Abhebung des Passes ausserhalb der ordentlichen Bürozeit, das Inkasso
-bei Nichteinlösung von Gebührennachnahmen, die Mahnungen, die Erteilung
-von Auskünften, die Zustellung von Akten im Rahmen eines Akteneinsichtsverfahrens: Fr. 20.–
+a) * für den Eintrag von An- und Abmeldung sowie von Zivilstands- und Adressänderungen, das Nachsenden der Schriften an ohne Abmeldung weggezogene
+ausländische Staatsangehörige, die Ausstellung fremdenpolizeilicher Bescheinigungen auf Verlangen, die Visierung einer Verpflichtungserklärung, die Abhebung des Passes ausserhalb der ordentlichen Bürozeit, das Inkasso bei
+Nichteinlösung von Gebührennachnahmen, die Mahnungen, die Erteilung von
+Auskünften: Fr. 20.–
+b)
+für dringliche Amtshandlungen: Fr. 30.–
 1)
 
 BR 110.100
@@ -48,10 +48,6 @@ BR 110.100
 1
 
 618.150
-b)
-
-für dringliche Amtshandlungen: Fr. 30.–
-
 2. Aufteilung der Gebühren
 Art. 3
 1
@@ -87,6 +83,7 @@ dahin.
 Art. 8
 1
 Der Erlass der Kanzleigebühr liegt im Ermessen der bezugsberechtigten Amtsstelle.
+
 2
 
 618.150
@@ -116,6 +113,7 @@ Beschluss
 11.01.2011
 11.01.2011
 11.01.2011
+29.11.2016
 
 4
 
@@ -132,6 +130,7 @@ Inkrafttreten
 24.01.2011
 24.01.2011
 24.01.2011
+01.01.2017
 
 Element
 Erlass
@@ -146,6 +145,7 @@ Art. 2 Abs. 1, a)
 Art. 4
 Art. 5
 Art. 6 Abs. 1
+Art. 2 Abs. 1, a)
 
 Änderung
 Erstfassung
@@ -160,9 +160,10 @@ geändert
 totalrevidiert
 aufgehoben
 geändert
+geändert
 
 AGS Fundstelle
--
+2016-027
 
 618.150
 
@@ -174,6 +175,7 @@ Ingress
 Art. 1 Abs. 1, c)
 Art. 1 Abs. 1, d)
 Art. 1 Abs. 1, e)
+Art. 2 Abs. 1, a)
 Art. 2 Abs. 1, a)
 Art. 4
 Art. 5
@@ -189,6 +191,7 @@ Beschluss
 11.01.2011
 04.06.2002
 11.01.2011
+29.11.2016
 11.01.2011
 11.01.2011
 04.06.2002
@@ -203,6 +206,7 @@ Inkrafttreten
 24.01.2011
 01.06.2002
 24.01.2011
+01.01.2017
 24.01.2011
 24.01.2011
 01.06.2002
@@ -217,6 +221,7 @@ aufgehoben
 aufgehoben
 geändert
 geändert
+geändert
 totalrevidiert
 aufgehoben
 totalrevidiert
@@ -224,6 +229,7 @@ geändert
 geändert
 
 AGS Fundstelle
+2016-027
 -
 
 5
