@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "610.15.1"
 title: "RÈGLEMENT d'application de la loi du 22 février 2005 sur les subventions"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/134410/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/134414/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24075"
 format: "pdf"
 ---
 
-Adopté le 22.11.2006, entrée en vigueur le 01.01.2007 - Etat au 01.01.2007 (en vigueur)
+Adopté le 22.11.2006, entrée en vigueur le 01.01.2007 - Etat au 01.01.2017 (en vigueur)
 
 RÈGLEMENT
 d'application de la loi du 22 février 2005 sur les subventions
@@ -125,18 +125,24 @@ caractéristiques de la subvention concernée, conformément aux lois spéciales
 L'autorité compétente requiert du bénéficiaire de la subvention tous les renseignements utiles au suivi et au contrôle de la
 subvention.
 Art. 9
-Révisions des comptes du bénéficiaire des subventions (art. 17 LSubv)
+Tenue de la comptabilité et révision des comptes du bénéficiaire (art. 17 LSubv)1
 1
-Le bénéficiaire d'une subvention supérieure à 100'000 francs par an doit faire réviser ses comptes.
+Tout bénéficiaire d'une subvention supérieure à 100'000 francs par an est soumis aux règles en matière de tenue de
+comptabilité et de présentation des comptes applicables en vertu de l'article 957, alinéa 1 du Code des obligations. Il doit
+soumettre ses comptes annuels au contrôle ordinaire ou restreint d'un organe de révision agréé.
 2
-Les dispositions légales prescrivant au bénéficiaire l'obligation de se doter d'un organe de révision sont expressément
-réservées.
+Les dispositions légales prescrivant au bénéficiaire l'obligation de se doter d'un organe de révision ou de respecter des
+règles comptables spécifiques sont expressément réservées.
 3
-Au cas où le bénéficiaire doit faire réviser ses comptes en vertu du présent règlement, l'autorité compétente peut imposer
-des conditions au bénéficiaire quant à la révision de ses comptes.
+
+L'autorité compétente peut imposer des conditions supplémentaires au bénéficiaire quant à la tenue de sa comptabilité ou
+la révision de ses comptes.
 4
-Les honoraires de l'organe de révision sont à la charge du bénéficiaire.
+
+Les honoraires de l'organe de révision et les coûts de tenue de la comptabilité sont à la charge du bénéficiaire.
+
 5
+
 Le versement de la subvention ne peut être effectué que lorsque le bénéficiaire désigne l'organe de révision aux conditions
 posées par la loi sur les subventions ou le présent règlement.
 Art. 10
@@ -231,7 +237,7 @@ subventions concernées est effectué en 2008.
 2
 
 en vigueur
-Etat au 01.01.2007
+Etat au 01.01.2017
 
 Tableau des modifications ( RLSubv )
 
