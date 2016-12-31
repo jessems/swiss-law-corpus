@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "712.16"
 title: "Verordnung über Wasser, Boden und Abfall"
 lang: "de"
-version: "2010-10-01"
-source: "https://www.lexfind.ch/tolv/81124/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/81125/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16419"
 format: "pdf"
 ---
@@ -12,11 +12,11 @@ format: "pdf"
 712.16
 Verordnung über Wasser, Boden und
 Abfall (VWBA)
-Vom 22. Dezember 2009 (Stand 1. Oktober 2010)
+Vom 22. Dezember 2009 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf §§ 31 Absatz 2, 38 Absatz 1, 45 Absatz 2, 73 Absatz 2, 75 Absatz 2, 83 Absatz 3 Buchstabe a, 89, 106, 130, 133 Absatz 2, 135 Absatz 3,
-159 Absatz 1 und 170 Absatz 3 des Gesetzes über Wasser, Boden und Abfall (GWBA) vom 4. März 2009 1) sowie § 20 des Gesetzes über Massnahmen
+159 Absatz 1 und 170 Absatz 3 des Gesetzes über Wasser, Boden und Abfall (GWBA) vom 4. März 20091) sowie § 20 des Gesetzes über Massnahmen
 für den Fall von Katastrophen und kriegerischen Ereignissen vom 5. März
 19722)
 beschliesst:
@@ -26,7 +26,8 @@ beschliesst:
 § 1
 Öffentliche Quellen (§ 6 Abs. 2 Bst. c GWBA)
 1
-Als grösser im Sinne von § 6 Absatz 2 Buchstabe c GWBA gelten in der Regel Quellen, die im langjährigen Mittel eine Schüttung von mindestens 6
+Als grösser im Sinne von § 6 Absatz 2 Buchstabe c GWBA gelten in der
+Regel Quellen, die im langjährigen Mittel eine Schüttung von mindestens 6
 Litern pro Sekunde aufweisen und in einem hydrologisch normalen Jahr
 höchstens kurzzeitig versiegen.
 2
@@ -35,18 +36,14 @@ In einem engen räumlichen Zusammenhang stehende Quellen (Quellgruppe) werden al
 Als für die öffentliche Wasserversorgung oder die kommerzielle Nutzung
 von Bedeutung gelten namentlich
 a)
-Quellen, deren Wasser sich von der Güte her, nötigenfalls unter Anwendung einfacher Aufbereitungsverfahren, als Trink- oder Brauchwasser verwenden lässt;
+Quellen, deren Wasser sich von der Güte her, nötigenfalls unter Anwendung einfacher Aufbereitungsverfahren, als Trink- oder
+Brauchwasser verwenden lässt;
 b)
 Thermal- und Mineralquellen.
 4
 Durch künstliche Fassung zu Tage tretendes privates Grundwasser
 (§ 6 Abs. 3 GWBA) bildet keine öffentliche Quelle.
 
-1.2. Vollzugsharmonisierung
-§ 2
-Zusammenarbeit und Anerkennung von Vollzugshilfen
-1
-Das Departement arbeitet zur Harmonisierung des Vollzugs mit den anderen Kantonen und den Branchenorganisationen zusammen.
 1)
 2)
 
@@ -58,8 +55,13 @@ GS 104, 183
 1
 
 712.16
-Es anerkennt die im Rahmen dieser Zusammenarbeit erarbeiteten Vollzugshilfen.
+1.2. Vollzugsharmonisierung
+§ 2
+Zusammenarbeit und Anerkennung von Vollzugshilfen
+1
+Das Departement arbeitet zur Harmonisierung des Vollzugs mit den anderen Kantonen und den Branchenorganisationen zusammen.
 2
+Es anerkennt die im Rahmen dieser Zusammenarbeit erarbeiteten Vollzugshilfen.
 
 2. Wasserbau
 2.1. Naturnahe Nutzung der Gewässerufer
@@ -96,13 +98,11 @@ vom Kanton zu unterhalten sind.
 § 6
 Beiträge an den Unterhalt (§ 45 Abs. 2 GWBA)
 1
-Die Laufmeterpauschalen für Unterhaltsmassnahmen der Einwohnergemeinden richten sich nach der Art des Gewässers und der notwendigen Arbeiten.
+Die Laufmeterpauschalen für Unterhaltsmassnahmen der Einwohnergemeinden richten sich nach der Art des Gewässers und der notwendigen
+Arbeiten.
 2
 Sie werden durch das Departement festgelegt (Anhang I) und periodisch
 überprüft.
-3
-Das Departement richtet die Pauschale jährlich nach Eingang des Protokolls über die gemäss Unterhaltskonzept ausgeführten Massnahmen aus.
-
 1)
 
 2
@@ -110,6 +110,10 @@ Das Departement richtet die Pauschale jährlich nach Eingang des Protokolls übe
 BGS 712.15.
 
 712.16
+3
+
+Das Departement richtet die Pauschale jährlich nach Eingang des Protokolls über die gemäss Unterhaltskonzept ausgeführten Massnahmen aus.
+
 § 7
 
 Verfahren bei Delegation der Ausführung wasserbaulicher Massnahmen (§ 39 Abs. 1 und § 45 Abs. 3 GWBA)
@@ -134,14 +138,15 @@ Gesteigerter Gemeingebrauch und Sondernutzung an Quellen
 1
 Die bloss vorübergehende oder mengenmässig unbedeutende Nutzung
 öffentlicher Quellen stellt keine Sondernutzung dar, sondern lediglich bewilligungspflichtigen gesteigerten Gemeingebrauch. Im Einzelfall beurteilt
-sich die Rechtsform der Nutzung nach der Dauer der Wasserentnahme, deren Menge und ihrem Verhältnis zur Schüttung der Quelle.
+sich die Rechtsform der Nutzung nach der Dauer der Wasserentnahme,
+deren Menge und ihrem Verhältnis zur Schüttung der Quelle.
 
 3.2. Bewilligungs- und Konzessionsverfahren
 § 10
 Gesuch
-1
 Für bewilligungs- und konzessionspflichtige Nutzungen von öffentlichen
-oder privaten Gewässern ist beim Departement oder, wenn zugleich baubewilligungspflichtig, bei der zuständigen Baubehörde ein schriftliches Gesuch zu stellen.
+oder privaten Gewässern ist beim Departement oder, wenn zugleich baubewilligungspflichtig, bei der zuständigen Baubehörde ein schriftliches
+Gesuch zu stellen.
 2
 Das Gesuch ist, falls zutreffend, mit folgenden Beilagen im Doppel einzureichen:
 a)
@@ -154,15 +159,17 @@ d)
 Beschreibung der Auswirkungen des Projekts auf die Umwelt, insbesondere auf das Gewässer;
 e)
 Bericht über durchgeführte Untersuchungen;
-f)
-bei Nutzungen auf fremdem Grund: die schriftliche Zustimmung der
-Grundeigentümerin oder des Grundeigentümers;
+
+1
 
 3
 
 712.16
-g)
+f)
 
+bei Nutzungen auf fremdem Grund: die schriftliche Zustimmung der
+Grundeigentümerin oder des Grundeigentümers;
+g)
 bei Vorhaben im Sinne von § 10 Absatz 3 GWBA1): eine Kopie der
 Anzeige.
 3
@@ -170,7 +177,6 @@ Das Departement kann weitere Angaben und Unterlagen verlangen oder
 eine Vereinfachung des Gesuches gestatten.
 § 11
 Untersuchungen im Hinblick auf Nutzungen
-1
 Die für die vorgesehene Nutzung gebotenen Untersuchungen sind mit
 dem Departement abzusprechen.
 2
@@ -179,17 +185,19 @@ Art, Methode, Zweck, Ort und Ablauf der Untersuchungen.
 3
 Erforderliche gewässerschutzrechtliche Bewilligungen oder solche nach
 dem Planungs- und Baugesetz vom 3. Dezember 19782) bleiben vorbehalten.
+1
+
 § 12
 Verfahren und Koordination
-1
 Könnten Dritte durch die Bewilligung oder Konzession betroffen sein, ist
 das Gesuch zu publizieren und unterliegt der Einsprache.
 2
 Der Regierungsrat erlässt Richtlinien über Verfahren und Koordination
 der Entscheide.
+1
+
 § 13
 Inhalt der Bewilligung oder Konzession
-1
 Die Bewilligung oder Konzession soll, falls zutreffend, insbesondere enthalten:
 a)
 Angaben zur Person der Empfängerin oder des Empfängers des Nutzungsrechts;
@@ -209,7 +217,9 @@ das Nutzungsrecht erteilt wird.
 2
 Weitergehende Bestimmungen des Bundesrechts4) bezüglich Mindestinhalt der Konzession bleiben vorbehalten.
 3
-Nach Eintritt der Rechtskraft der Bewilligung oder Konzession ist dem Gesuchsteller oder der Gesuchstellerin ein von der Bewilligungs- oder Konzessionsbehörde unterzeichnetes Exemplar des Gesuches auszuhändigen.
+Nach Eintritt der Rechtskraft der Bewilligung oder Konzession ist dem
+Gesuchsteller oder der Gesuchstellerin ein von der Bewilligungs- oder Konzessionsbehörde unterzeichnetes Exemplar des Gesuches auszuhändigen.
+1
 
 1)
 2)
@@ -226,7 +236,6 @@ Vgl. insb. Art. 54 des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte
 (SR 721.80).
 
 712.16
-
 3.3. Berechnung und Nachprüfung der Bruttoleistung von
 Anlagen zur Nutzung der Wasserkräfte
 (§ 73 Abs. 2 GWBA)
@@ -241,20 +250,23 @@ Bei gemischten Wassernutzungsrechten, bei Grenzkraftwerken und bei
 Stauwehrturbinen ist stets die Gesamtleistung der Anlage Berechnungsgrundlage.
 § 15
 Provisorische Festsetzung
-1
-Sind bei Erteilung von neuen Nutzungsrechten die für die Berechnung erforderlichen Unterlagen nicht bekannt, kann die Konzessionsbehörde die
-Bruttoleistung provisorisch festsetzen.
+Sind bei Erteilung von neuen Nutzungsrechten die für die Berechnung
+erforderlichen Unterlagen nicht bekannt, kann die Konzessionsbehörde
+die Bruttoleistung provisorisch festsetzen.
 2
 Für die Übergangsperiode wird der jährliche Wasserzins nach dieser Leistung berechnet.
+1
+
 § 16
 Definitive Festsetzung
-1
 Die Unterlagen zur definitiven Festsetzung der Bruttoleistung sind von
 den Nutzungsberechtigten innert fünf Jahren seit Inbetriebnahme des
 Werkes zu beschaffen. Der Wasserzins wird nach Massgabe dieser Unterlagen rückwirkend auf den Zeitpunkt der Inbetriebnahme bestimmt.
 2
 Die seit der Inbetriebnahme zuviel oder zuwenig bezahlten Wasserzinse
 sind ohne Zins zurückzuerstatten oder nachzuzahlen.
+1
+
 § 17
 Nachprüfung
 1
@@ -269,11 +281,6 @@ Die Kosten von Nachprüfungen gehen zu Lasten der Nutzungsberechtigten, es sei d
 Fehler behaftet war. Eine abweichende Regelung in der Konzession bleibt
 vorbehalten.
 
-3.4. Nutzungsgebühren (§§ 72-75 GWBA)
-§ 18
-Nutzung der Wasserkräfte
-1
-Für die Bestimmung der Bruttoleistung ist das kantonale Wasserrechtsverzeichnis massgebend.
 1)
 
 Vgl. Art. 51 des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte (SR
@@ -282,22 +289,27 @@ Vgl. Art. 51 des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte (SR
 5
 
 712.16
+3.4. Nutzungsgebühren (§§ 72-75 GWBA)
+§ 18
+Nutzung der Wasserkräfte
+1
+Für die Bestimmung der Bruttoleistung ist das kantonale Wasserrechtsverzeichnis massgebend.
+2
 Der Wasserzins wird im Voraus erhoben. Er ist für das Folgejahr bis am
 31. Dezember zu leisten.
 3
 Die Rechnung ist den Nutzungsberechtigten vom Amt bis Ende November
 zu stellen.
-2
-
 § 19
 Andere Nutzungen
-1
 Nutzungsgebühren, deren Umfang sich im Voraus bestimmen lässt, sind
 auch im Voraus zu leisten.
 2
 Gebühren, welche sich ganz oder zum Teil nach Massgabe der effektiven
 Nutzung bemessen, sind im Folgejahr zu leisten. Sie werden im ersten
 Halbjahr des Folgejahres in Rechnung gestellt.
+1
+
 § 20
 Bestimmung der Menge bei Wasserentnahmen
 1
@@ -329,16 +341,16 @@ Im Einzelnen richtet sich die Zuständigkeit von Einwohnergemeinden und
 Departement nach Anhang II.
 3
 Die durch die zuständige kantonale Behörde zu erteilende fischereirechtliche Bewilligung bleibt vorbehalten.
+
+6
+
+712.16
 § 23
 Gewässerschutz in der Landwirtschaft: Richtlinien
 1
 Richtlinien über den Vollzug des Gewässerschutzes in der Landwirtschaft
 erlässt das Departement. Es arbeitet dabei mit den für die Landwirtschaft
 zuständigen kantonalen Behörden zusammen.
-
-6
-
-712.16
 § 24
 
 Verfahren bei der Erteilung gewässerschutzrechtlicher
@@ -347,8 +359,8 @@ Bewilligungen
 Gesuche um Erteilung gewässerschutzrechtlicher Bewilligungen sind im
 Doppel bei der zuständigen Baubehörde einzureichen. Sie haben alle massgeblichen Angaben inklusive zugehöriger Pläne und Unterlagen zu enthalten. Im Übrigen gilt § 12 sinngemäss.
 2
-Bedürfen Untersuchungen nach § 11 einer gewässerschutzrechtlichen Bewilligung, kann das Gesuch direkt beim Departement eingereicht werden,
-falls nicht zugleich eine Baubewilligung der kommunalen Baubehörde erforderlich ist.
+Bedürfen Untersuchungen nach § 11 einer gewässerschutzrechtlichen
+Bewilligung, kann das Gesuch direkt beim Departement eingereicht werden, falls nicht zugleich eine Baubewilligung der kommunalen Baubehörde erforderlich ist.
 
 4.2. Anlagen mit wassergefährdenden Flüssigkeiten
 (§ 89 GWBA)
@@ -356,7 +368,8 @@ falls nicht zugleich eine Baubewilligung der kommunalen Baubehörde erforderlich
 
 Bewilligung und Meldung von Lageranlagen mit wassergefährdenden Flüssigkeiten
 1
-Bewilligungen nach Artikel 19 Absatz 2 Gewässerschutzgesetz vom 24. Januar 19911) erteilt das Departement.
+Bewilligungen nach Artikel 19 Absatz 2 Gewässerschutzgesetz vom 24.
+Januar 19911) erteilt das Departement.
 2
 Meldungen nach Artikel 22 Absatz 5 Gewässerschutzgesetz vom 24. Januar 1991 sind dem Departement mit dem entsprechenden Meldeformular
 und den nötigen Angaben innert 30 Tagen nach Abschluss der Arbeiten zu
@@ -372,16 +385,17 @@ Dieses ist vom Inhaber oder von der Inhaberin der Anlage an gut sichtbarer
 Stelle derselben anzubringen.
 § 27
 Nachweis und Beurteilung der fachlichen Eignung
-1
 Personen, die Arbeiten nach Artikel 22 Absatz 3 Gewässerschutzgesetz
 vom 24. Januar 19912) ausführen, haben sich bezüglich ihrer Ausbildung
 und Erfahrung gegenüber dem Departement auszuweisen. Sie haben
 glaubhaft darzulegen, dass sie über das nötige Wissen, die Erfahrung und
 die nötige Ausrüstung verfügen, um die entsprechenden Arbeiten und
-Kontrollen an den Anlagen nach dem Stand der Technik ausführen zu können.
+Kontrollen an den Anlagen nach dem Stand der Technik ausführen zu
+können.
 2
 Das Departement stützt sich bei der Beurteilung der fachlichen Eignung
 auf die von den Branchenorganisationen anerkannten Aus- und Weiterbildungen.
+1
 
 1)
 2)
@@ -394,15 +408,16 @@ SR 814.20.
 712.16
 § 28
 Meldepflicht und Überwachung der Arbeiten
-1
-Wer Arbeiten nach Artikel 22 Absatz 3 Gewässerschutzgesetz vom 24. Januar 1991 ausführt, muss:
+Wer Arbeiten nach Artikel 22 Absatz 3 Gewässerschutzgesetz vom 24.
+Januar 1991 ausführt, muss:
 a)
 über die ausgeführten Arbeiten und die dabei festgestellten Mängel
 einen Rapport erstellen, diesen dem Inhaber oder der Inhaberin der
 Anlage zustellen, eine Kopie desselben während 10 Jahren aufbewahren und diese dem Departement auf Verlangen zur Verfügung
 stellen;
 b)
-die Durchführung der Arbeiten (Ausnahme: Befüllung) innert 30 Tagen nach deren Abschluss dem Departement nach dessen Weisungen auf schriftlichem oder elektronischem Weg melden;
+die Durchführung der Arbeiten (Ausnahme: Befüllung) innert 30
+Tagen nach deren Abschluss dem Departement nach dessen Weisungen auf schriftlichem oder elektronischem Weg melden;
 c)
 festgestellte Mängel an der Anlage, die eine konkrete Gefahr für die
 Gewässer darstellen, dem Departement unverzüglich melden.
@@ -410,12 +425,17 @@ Gewässer darstellen, dem Departement unverzüglich melden.
 Das Departement überwacht die Arbeiten aller auf dem Kantonsgebiet
 nach Artikel 22 Absatz 3 Gewässerschutzgesetz vom 24. Januar 1991 tätigen Personen und Unternehmungen.
 3
-Artikel 49 Absatz 3 Gewässerschutzgesetz vom 24. Januar 1991 bleibt vorbehalten.
+Artikel 49 Absatz 3 Gewässerschutzgesetz vom 24. Januar 1991 bleibt
+vorbehalten.
+1
+
 § 29
 Anerkennung von Standards
-1
-Das Departement anerkennt die im Rahmen der Zusammenarbeit mit anderen Kantonen und Branchenorganisationen festgelegten Regeln der
+Das Departement anerkennt die im Rahmen der Zusammenarbeit mit
+anderen Kantonen und Branchenorganisationen festgelegten Regeln der
 Technik, den veröffentlichten Stand der Technik sowie die erlassenen Bescheinigungen für Anlagen und Anlagenteile.
+
+1
 
 5. Siedlungswasserwirtschaft
 5.1. Aufgaben der Träger
@@ -471,11 +491,12 @@ Ihre Ausarbeitung erfolgt unter Einbezug der betroffenen Träger und
 nach Anhören der kantonalen Fachstellen.
 3
 RWP und REP sind behördenverbindlich.
+
 § 34
 Musterreglemente
 1
 Das Departement kann zur Siedlungswasserwirtschaft und insbesondere
-zur Ausgestaltung der Abgaben im Sinne von §§ 117 ff. GWBA 2) Musterreglemente erlassen.
+zur Ausgestaltung der Abgaben im Sinne von §§ 117 ff. GWBA2) Musterreglemente erlassen.
 
 5.3. Trinkwasserversorgung in Notlagen (§ 106 GWBA)
 § 35
@@ -489,11 +510,11 @@ Werkhöfe sowie die Beschaffung von schwerem und speziellem Material
 nach den Bundesvorschriften.
 § 36
 Aufgaben der Träger
-1
 Die Träger der Wasserversorgung planen die Massnahmen gemäss den
 Bundesvorschriften über die Sicherstellung der Trinkwasserversorgung in
 Notlagen4) in Abstimmung mit ihrem Generellen Wasserversorgungsplan
 (GWP).
+1
 
 1)
 2)
@@ -508,14 +529,14 @@ SR 531.32.
 9
 
 712.16
+2
+
 Sie treffen die notwendigen baulichen, betrieblichen und organisatorischen Massnahmen.
 3
 Träger ohne direkte Wasserabgabe an Bezüger und Bezügerinnen sind
 nur für ihre eigenen Anlagen verantwortlich, sofern ihnen nicht zusätzliche Aufgaben übertragen werden.
 4
 Die Träger wie auch Private können dazu angehalten werden, überschüssiges Trinkwasser an notleidende Gebiete abzugeben.
-2
-
 § 37
 Aufgaben der Einwohnergemeinden
 1
@@ -560,10 +581,8 @@ SR 814.12.
 SR 814.680.
 Vgl. Art. 32c Abs. 2 Umweltschutzgesetz vom 7. Oktober 1983 (SR 814.01).
 
-7. Beiträge nach § 165 GWBA
-
 712.16
-
+7. Beiträge nach § 165 GWBA
 7.1. Beitragszwecke und Rangfolge
 § 41
 
@@ -582,38 +601,39 @@ c)
 an die Aufwendungen der Träger der Wasserversorgung in Erfüllung
 der Aufgaben nach § 84 Absatz 2 GWBA.
 2
-Der Beitragssatz beträgt maximal 35 %. Basis der Beitragsberechnung bilden die erforderlichen Gesamtkosten.
+Der Beitragssatz beträgt maximal 35 %. Basis der Beitragsberechnung
+bilden die erforderlichen Gesamtkosten.
 § 42
 Prioritätenordnung
-1
 Das Departement erstellt zuhanden des Regierungsrates jährlich eine
 Prioritätenordnung betreffend die Verwendung der für Beiträge nach
 § 165 GWBA verfügbaren Mittel. Es berücksichtigt dabei die Dringlichkeit,
 Wichtigkeit und Wirkung der geförderten Massnahmen im Hinblick auf die
 wasserbaulichen Ziele, den Gewässerschutz, die angestrebte Siedlungswasserwirtschaft sowie den Umweltschutz.
 
+1
+
 7.2. Vollzug
 § 43
 Massgebliche Bestimmungen
 1
-Für Beiträge nach § 165 Absatz 1 Buchstabe b GWBA 1) gelten die Vollzugsbestimmungen der kantonalen Energiegesetzgebung2), im Übrigen die
+Für Beiträge nach § 165 Absatz 1 Buchstabe b GWBA1) gelten die Vollzugsbestimmungen der kantonalen Energiegesetzgebung2), im Übrigen die
 nachfolgenden.
 § 44
 Zuständigkeiten
-1
 Beitragsgesuche sind beim Amt einzureichen.
 2
 Der Entscheid über die Gesuche obliegt dem Regierungsrat.
+1
+
 § 45
 Zeitpunkt des Beitragsgesuches
-1
 Das Gesuch ist zu stellen, bevor das Gegenstand bildende Vorhaben an
 die Hand genommen wird. Späteren Gesuchen kann nicht entsprochen
 werden.
-2
-Bei Vorhaben, welche den Bau von Anlagen mit umfassen, entfällt die
-Beitragsberechtigung nur für die Planungskosten, wenn das Gesuch noch
-vor Baubeginn gestellt wird.
+
+1
+
 1)
 2)
 
@@ -623,19 +643,25 @@ BGS 941.
 11
 
 712.16
-Nicht nachteilig wirken vorgezogene Planungsvorkehren, die für die Dokumentation des Gesuches unerlässlich sind.
-3
+2
 
+Bei Vorhaben, welche den Bau von Anlagen mit umfassen, entfällt die
+Beitragsberechtigung nur für die Planungskosten, wenn das Gesuch noch
+vor Baubeginn gestellt wird.
+3
+Nicht nachteilig wirken vorgezogene Planungsvorkehren, die für die Dokumentation des Gesuches unerlässlich sind.
 § 46
 Auszahlung der Beiträge
-1
 Entsprechend dem Fortschritt der Arbeiten können Abschlagszahlungen
 geleistet werden.
 2
-Die Schlusszahlung erfolgt gestützt auf die vom Amt genehmigte Schlussabrechnung.
+Die Schlusszahlung erfolgt gestützt auf die vom Amt genehmigte
+Schlussabrechnung.
+
+1
+
 § 47
 Verfall
-1
 Zugesicherte Beiträge verfallen, wenn mit den geförderten Arbeiten
 nicht innert zwei Jahren begonnen wird; desgleichen, wenn die rechtzeitig
 aufgenommenen Arbeiten nicht binnen zumutbarer Frist abgeschlossen
@@ -645,11 +671,14 @@ Die Zahlung oder Schlusszahlung verfällt, wenn die Schlussabrechnung
 nicht innert eines Jahres seit Abschluss der Arbeiten eingereicht wird.
 3
 In beiden Fällen kann das Amt auf Gesuch hin eine angemessene Fristverlängerung gewähren, wenn besondere Umstände dies rechtfertigen.
+1
+
 § 48
 Rückforderung
 1
 Das Departement fordert bezogene Beiträge zurück, wenn die Anlage
-oder Einrichtung ihrem Zweck entfremdet wird, wenn Beitragsbedingungen ausfallen respektive eintreten oder wenn verfügte Auflagen nicht eingehalten werden.
+oder Einrichtung ihrem Zweck entfremdet wird, wenn Beitragsbedingungen ausfallen respektive eintreten oder wenn verfügte Auflagen nicht
+eingehalten werden.
 2
 Rückforderungsansprüche verjähren mit Ablauf eines Jahres, nachdem
 das Departement davon Kenntnis erlangt hat, in jedem Fall aber mit Ablauf von zehn Jahren seit ihrer Entstehung.
@@ -657,25 +686,25 @@ das Departement davon Kenntnis erlangt hat, in jedem Fall aber mit Ablauf von ze
 8. Ordnungsbussen (§ 170 GWBA)
 § 49
 Tatbestände und Erhebung
-1
 Die Übertretungen nach § 170 GWBA und die entsprechenden Ordnungsbussen sind in Anhang III Ziffer 1 geregelt.
 2
-Die Ordnungsbussen werden durch die Kantonspolizei und die Polizeikorps der Städte Solothurn, Grenchen und Olten erhoben.
+Die Ordnungsbussen werden durch die Kantonspolizei und die Polizeikorps der Städte erhoben.*
+2bis
+Die Polizeiorgane gemäss Absatz 2 sind befugt, die Ordnungsbussen
+gemäss Anhang III Ziffer 1 in Dienstuniform und in Zivil zu erheben.*
 3
 Täter und Täterinnen, die das 15. Altersjahr noch nicht vollendet haben,
 verzeigt die Polizei bei der Jugendanwaltschaft.
 4
 Die Formulare im Ordnungsbussenverfahren müssen mindestens die Angaben nach Anhang III Ziffer 2 enthalten.
+1
 
 12
 
 712.16
-
 9. Übergangs- und Schlussbestimmungen
-
 § 50
 Aufhebung bisherigen Rechts
-1
 Mit Inkrafttreten dieser Verordnung werden die folgenden Erlasse aufgehoben:
 a)
 die Vollzugsverordnung zum Gesetz über die Rechte am Wasser
@@ -688,7 +717,12 @@ vom 7. Januar 19553);
 d)
 die Vollzugsverordnung über die Trinkwasserversorgung in Notlagen vom 1. April 19964);
 e)
-die Verordnung über Gruppenwasserversorgungen vom 5. Januar 19625);
+die
+Verordnung
+über
+Gruppenwasserversorgungen
+vom
+5. Januar 19625);
 f)
 die Verordnung zum Schutz der Gewässer (Gewässerschutzverordnung, GSchV-SO) vom 19. Dezember 20006);
 g)
@@ -699,16 +733,21 @@ die Sicherheitsvorschriften für den Bau und Betrieb von Wärmepumpen mit öffen
 i)
 die Verordnung über den Vollzug der Altlasten-Verordnung und der
 Verordnung über Belastungen des Bodens (ABV)9).
+1
+
 § 51
 Änderung bisherigen Rechts
-1
 Die Änderungen wurden in den entsprechenden Erlassen nachgeführt.
+
+1
+
 § 52
 Inkrafttreten
-1
 Diese Verordnung tritt zusammen mit dem Gesetz über Wasser, Boden
 und Abfall (GWBA) vom 4. März 200910) in Kraft. Vorbehalten bleibt das
 Einspruchsrecht des Kantonsrates.
+1
+
 Die Einspruchsfrist ist am 26. Februar 2010 unbenutzt abgelaufen.
 Inkrafttreten am 1. Januar 2010.
 Publiziert im Amtsblatt vom 5. März 2010.
@@ -736,6 +775,54 @@ GS 100, 107 (BGS 812.54).
 BGS 712.15.
 
 13
+
+712.16
+* Änderungstabelle - Nach Beschluss
+Beschluss
+07.11.2016
+07.11.2016
+
+14
+
+Inkrafttreten
+01.01.2017
+01.01.2017
+
+Element
+§ 49 Abs. 2
+§ 49 Abs. 2bis
+
+Änderung
+geändert
+eingefügt
+
+GS Fundstelle
+GS 2016, 33
+GS 2016, 33
+
+712.16
+* Änderungstabelle - Nach Artikel
+Element
+§ 49 Abs. 2
+§ 49 Abs. 2bis
+
+Beschluss
+07.11.2016
+07.11.2016
+
+Inkrafttreten
+01.01.2017
+01.01.2017
+
+Änderung
+geändert
+eingefügt
+
+GS Fundstelle
+GS 2016, 33
+GS 2016, 33
+
+15
 
 712.16
 Laufmeterpauschalen für
