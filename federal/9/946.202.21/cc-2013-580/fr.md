@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/580"
 title: "Ordonnance du 21 août 2013 sur le contrôle des produits chimiques utilisables à des fins civiles et militaires (Ordonnance sur le contrôle des produits chimiques, OCPCh)"
 short: "OCPCh"
 lang: "fr"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/580/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-580-20160701-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/580/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-580-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ sur le contrôle des produits chimiques utilisables
 946.202.21
 
 (Ordonnance sur le contrôle des produits chimiques, OCPCh)
-du 21 août 2013 (Etat le 1er juillet 2016)
+du 21 août 2013 (Etat le 1er janvier 2017)
 
 Le Conseil fédéral suisse,
 vu les art. 4, 11 et 22, al. 1, de la loi du 13 décembre 1996 sur le contrôle des biens1,
@@ -512,9 +512,9 @@ Exportation exempte de permis
 1 Quiconque
 
 exporte des produits chimiques relevant des chap. 28 à 30
-(nos 3002.1000–9000 du tarif), 34, 36 à 40 et 81 du tarif des douanes15 et dont
+(nos 3002.1100–9000 du tarif), 34, 36 à 40 et 81 du tarif des douanes15 et dont
 l’exportation ne requiert pas de permis est tenu de faire figurer la mention «exempt
-de permis» dans la déclaration d’exportation.
+de permis» dans la déclaration d’exportation.16
 2 Sur
 
 demande du SECO, il doit pouvoir être prouvé à tout moment que
@@ -530,16 +530,13 @@ produits chimiques en transit.
 2 Le transit n’est autorisé que si l’exportation répond aux prescriptions du pays
 
 d’origine ou du pays de provenance.
-3 L’entreprise
-
-chargée du transit doit fournir la preuve prévue à l’al. 2 lors de
-l’introduction sur le territoire douanier. Dans des cas dûment motivés et après entente avec l’autorité compétente, la preuve peut être fournie plus tard.
 
 11
 12
 13
 14
 15
+16
 
 Nouvelle teneur selon le ch. I de l’O du 28 janv. 2015, en vigueur depuis le 1er mars 2015
 (RO 2015 517).
@@ -547,7 +544,9 @@ RS 0.515.08
 Introduite par le ch. I de l’O du 28 janv. 2015, en vigueur depuis le 1er mars 2015
 (RO 2015 517).
 Abrogé par le ch. I de l’O du 28 janv. 2015, avec effet au 1er mars 2015 (RO 2015 517).
-Le tarif des douanes peut être consulté sur l’internet à l’adresse: www.tares.ch.
+RS 632.10, annexe
+Nouvelle teneur selon le ch. 15 de l’annexe 3 à l’O du 10 juin 2016 modifiant le tarif des
+douanes, en vigueur depuis le 1er janv. 2017 (RO 2016 2445).
 
 7
 
@@ -555,9 +554,14 @@ Le tarif des douanes peut être consulté sur l’internet à l’adresse: www.t
 
 Commerce extérieur
 
+3 L’entreprise
+
+chargée du transit doit fournir la preuve prévue à l’al. 2 lors de
+l’introduction sur le territoire douanier. Dans des cas dûment motivés et après entente avec l’autorité compétente, la preuve peut être fournie plus tard.
+
 4 Le SECO interdit le transit s’il y a des raisons de supposer qu’il contrevient à la
 
-CAC16.
+CAC17.
 5 La sortie d’un entrepôt douanier ouvert, d’un entrepôt de marchandises de grande
 
 consommation ou d’un dépôt franc sous douane est assimilée au transit.
@@ -576,12 +580,12 @@ le SECO.
 2 Les certificats fournis par l’Etat destinataire en application des art. 13, al. 4, et 15,
 
 al. 2, peuvent être rédigés en allemand, en français, en italien ou en anglais. Les
-traductions à partir d’autres langues doivent être accompagnées d’une authentification officielle.17
+traductions à partir d’autres langues doivent être accompagnées d’une authentification officielle.18
 Art. 20
 
 Refus de permis
 
-1 Le permis n’est pas délivré si l’activité envisagée est contraire à la CAC18.
+1 Le permis n’est pas délivré si l’activité envisagée est contraire à la CAC19.
 2 La licence générale d’exportation (LG) n’est pas délivrée si le requérant ou un
 
 membre de ses organes a fait l’objet, au cours des deux années précédant la présentation de la demande, d’une condamnation exécutoire prononcée pour infraction:
@@ -592,9 +596,9 @@ a.
 b.
 
 aux dispositions en matière d’exportation, d’importation ou de transit de la
-loi fédérale du 13 décembre 1996 sur le matériel de guerre19, de la loi du
-21 mars 2003 sur l’énergie nucléaire20 ou de la loi fédérale du 25 juin 1982
-sur les mesures économiques extérieures21.
+loi fédérale du 13 décembre 1996 sur le matériel de guerre20, de la loi du
+21 mars 2003 sur l’énergie nucléaire21 ou de la loi fédérale du 25 juin 1982
+sur les mesures économiques extérieures22.
 
 Art. 21
 
@@ -605,14 +609,12 @@ Permis individuels
 ayant son domicile ou un établissement sur le territoire douanier suisse ou dans une
 enclave douanière suisse pour l’importation de produits chimiques mentionnés dans
 les tableaux de produits chimiques et leur exportation.
-2 Le permis individuel n’est pas transmissible.
-
-16
 17
 18
 19
 20
 21
+22
 
 8
 
@@ -628,9 +630,10 @@ O sur le contrôle des produits chimiques
 
 946.202.21
 
+2 Le permis individuel n’est pas transmissible.
 3 Il est valable deux ans. Sa durée de validité peut être prolongée une fois de deux
 
-ans.22
+ans.23
 4 Il peut être assorti de charges et de conditions.
 5 Le SECO retire le permis:
 
@@ -667,7 +670,7 @@ Art. 23
 
 Condition préalable à l’octroi d’une LG
 
-Une LG peut être délivrée lorsque les produits chimiques sont destinés à des utilisateurs finaux ayant leur siège ou leur domicile dans un Etat partie à la CAC23 ou que
+Une LG peut être délivrée lorsque les produits chimiques sont destinés à des utilisateurs finaux ayant leur siège ou leur domicile dans un Etat partie à la CAC24 ou que
 le requérant peut prouver:
 a.
 
@@ -687,8 +690,8 @@ Charges liées à la LG
 
 Le titulaire d’une LG doit remplir les charges suivantes:
 
-22
 23
+24
 
 a.
 
@@ -699,11 +702,6 @@ b.
 faire figurer, dans les documents commerciaux relatifs à l’exportation, la
 mention «Ces biens sont soumis aux contrôles internationaux à l’exportation» ou une mention de teneur équivalente;
 
-c.
-
-conserver tous les documents essentiels à l’exportation, pendant dix ans à
-compter de la date du placement sous régime douanier, et les remettre sur
-demande aux autorités compétentes.
 Nouvelle teneur selon le ch. 3 de l’annexe 8 à l’O du 3 juin 2016 sur le contrôle des biens,
 en vigueur depuis le 1er juil. 2016 (RO 2016 2195).
 RS 0.515.08
@@ -711,8 +709,13 @@ RS 0.515.08
 9
 
 946.202.21
+c.
 
 Commerce extérieur
+
+conserver tous les documents essentiels à l’exportation, pendant dix ans à
+compter de la date du placement sous régime douanier, et les remettre sur
+demande aux autorités compétentes.
 
 Chapitre 5
 Section 1
@@ -795,6 +798,10 @@ sera selon les prévisions, ainsi que leurs emplacements exacts, la désignation
 des entreprises qui les gèrent, leurs activités principales et leurs capacités de
 fabrication des produits chimiques déclarés;
 
+O sur le contrôle des produits chimiques
+
+946.202.21
+
 c.
 
 la désignation exacte des produits chimiques, ainsi que l’indication de leurs
@@ -804,10 +811,6 @@ d.
 
 s’agissant de la déclaration d’activités prévues: la période pendant laquelle
 elles seront pratiquées.
-
-O sur le contrôle des produits chimiques
-
-946.202.21
 
 4 Si, après la présentation de la déclaration visée à l’al. 2, let. b, une activité supplé-
 
@@ -869,6 +872,11 @@ b.
 
 avant la fin de l’année, une déclaration sur les activités prévues au cours de
 l’année civile suivante.
+11
+
+946.202.21
+
+Commerce extérieur
 
 3 Les déclarations doivent contenir les indications suivantes:
 
@@ -876,12 +884,6 @@ a.
 
 la description du site d’usines, son emplacement exact, y compris son
 adresse, et la désignation de l’entreprise qui le gère;
-
-11
-
-946.202.21
-
-Commerce extérieur
 
 b.
 
@@ -953,13 +955,13 @@ c.
 
 son emplacement exact, y compris son adresse;
 
-d.
-
-la désignation de l’entreprise qui gère le site d’usines.
-
 O sur le contrôle des produits chimiques
 
+d.
+
 946.202.21
+
+la désignation de l’entreprise qui gère le site d’usines.
 
 Section 2
 
@@ -1038,14 +1040,13 @@ Agents de lutte antiémeute
 
 spéciales et l’acquisition de moyens auxiliaires chimiques pour faire usage de la
 contrainte policière doivent être déclarées au Laboratoire Spiez dans un délai de dix
-jours à compter de l’acquisition, en indiquant la désignation chimique des composants actifs et les numéros CAS.
-
 13
 
 946.202.21
 
 Commerce extérieur
 
+jours à compter de l’acquisition, en indiquant la désignation chimique des composants actifs et les numéros CAS.
 2 Ne doivent pas être déclarés les agents qui, en tant que composants actifs, contien-
 
 nent exclusivement les substances suivantes:
@@ -1109,11 +1110,15 @@ Tâches de l’équipe d’accompagnement
 
 1 L’équipe d’accompagnement assume, entre autres, les tâches suivantes:
 
-14
-
 a.
 
+14
+
 veiller à ce que la zone inspectée ne soit perturbée que dans la mesure nécessaire à l’inspection;
+
+O sur le contrôle des produits chimiques
+
+946.202.21
 
 b.
 
@@ -1122,10 +1127,6 @@ veiller à la protection des données confidentielles et des installations;
 c.
 
 veiller à la classification des informations accessibles;
-
-O sur le contrôle des produits chimiques
-
-946.202.21
 
 d.
 
@@ -1151,7 +1152,7 @@ d’inspection et veiller à ce que les représentants du site d’usines y aien
 accès.
 
 2 La responsabilité pour dommages imputables au comportement illicite des représentants de la Confédération au sein de l’équipe d’accompagnement est régie par la
-loi du 14 mars 1958 sur la responsabilité24.
+loi du 14 mars 1958 sur la responsabilité25.
 
 Art. 38
 
@@ -1176,7 +1177,7 @@ noms des personnes qui forment l’équipe d’accompagnement.
 
 particulier:
 
-24
+25
 
 a.
 
@@ -1193,12 +1194,6 @@ c.
 
 de mettre à la disposition de l’équipe d’inspection et de l’équipe d’accompagnement des moyens de communication, des locaux de travail équipés de
 raccordements électriques et les moyens de locomotion nécessaires aux
-déplacements à l’intérieur du site d’usines, dans la mesure où ceux-ci sont
-nécessaires au bon déroulement de l’inspection;
-
-d.
-
-de fournir le soutien nécessaire à l’exécution du mandat d’inspection;
 
 RS 170.32
 
@@ -1207,6 +1202,12 @@ RS 170.32
 946.202.21
 
 Commerce extérieur
+
+déplacements à l’intérieur du site d’usines, dans la mesure où ceux-ci sont
+nécessaires au bon déroulement de l’inspection;
+d.
+
+de fournir le soutien nécessaire à l’exécution du mandat d’inspection;
 
 e.
 
@@ -1223,7 +1224,7 @@ g.
 
 de démontrer à l’équipe d’inspection, en produisant des documents appropriés ou par d’autres moyens, que les parties ou les objets du site d’usines
 auxquels l’accès a été refusé au cours de l’inspection ou de l’enquête n’ont
-pas été ni ne sont utilisés à des fins interdites par la CAC25;
+pas été ni ne sont utilisés à des fins interdites par la CAC26;
 
 h.
 
@@ -1247,12 +1248,12 @@ Art. 40
 
 Prérogatives en matière d’inspection
 
-1 Si la conduite des inspections prévues aux art. VI et IX de la CAC26 l’exige,
+1 Si la conduite des inspections prévues aux art. VI et IX de la CAC27 l’exige,
 
 l’équipe d’inspection est habilitée notamment:
 
-25
 26
+27
 
 16
 
@@ -1282,20 +1283,19 @@ f.
 
 à analyser des échantillons à l’intérieur du site d’usines au moyen du matériel approuvé, ou à les faire analyser dans un laboratoire externe désigné par
 l’OIAC;
-
-g.
-
-à installer, dans des unités où sont fabriqués des produits chimiques du
-tableau 1, des instruments de surveillance continue, pour autant que le
-fonctionnement de ces unités n’en soit pas entravé, et à y conserver des
-photographies, plans et autres documents.
-
 RS 0.515.08
 RS 0.515.08
 
 O sur le contrôle des produits chimiques
 
+g.
+
 946.202.21
+
+à installer, dans des unités où sont fabriqués des produits chimiques du
+tableau 1, des instruments de surveillance continue, pour autant que le
+fonctionnement de ces unités n’en soit pas entravé, et à y conserver des
+photographies, plans et autres documents.
 
 2 Si la conduite des inspections prévues à l’art. IX de la CAC l’exige, elle est égale-
 
@@ -1339,14 +1339,14 @@ Art. 42
 
 Abrogation d’un autre acte
 
-L’ordonnance du 17 octobre 2007 sur le contrôle des produits chimiques27 est abrogée.
+L’ordonnance du 17 octobre 2007 sur le contrôle des produits chimiques28 est abrogée.
 Art. 43
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 2013.
 
-27
+28
 
 [RO 2007 5057, 2009 6937 annexe 4 ch. II 23]
 
@@ -1359,8 +1359,8 @@ Commerce extérieur
 Annexe
 (art. 1, al. 2 et 3)
 
-Tableaux de produits chimiques28
-(v. aussi le numéro de contrôle à l’exportation 1C350 à l’ann. 2, partie 2, de l’ordonnance du 25 juin 1997 sur le contrôle des biens29)
+Tableaux de produits chimiques29
+(v. aussi le numéro de contrôle à l’exportation 1C350 à l’ann. 2, partie 2, de l’ordonnance du 25 juin 1997 sur le contrôle des biens30)
 Tableau
 1A
 
@@ -1398,9 +1398,9 @@ S-2-diisopropylaminoéthyle
 
 6.
 
-28
-
 29
+
+30
 
 18
 
