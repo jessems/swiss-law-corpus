@@ -4,8 +4,8 @@ sr: "632.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/807"
 title: "Ordonnance du 18 novembre 2015 sur la réduction temporaire des droits de douane sur les textiles"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/807/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-807-20160101-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/807/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-807-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur les textiles
 
 632.102.1
 
-du 18 novembre 2015 (Etat le 1er janvier 2016)
+du 18 novembre 2015 (Etat le 1er janvier 2017)
 
 Le Conseil fédéral suisse,
 vu l’art. 4, al. 3, let. b, de la loi fédérale du 9 octobre 1986 sur le tarif des douanes1,
@@ -50,27 +50,14 @@ RS 632.10
 
 Tarifs douaniers
 
-Annexe 1
+Annexe 12
 (art. 1)
 
 Droits de douane pour les textiles dérogeant au tarif général
 No du tarif
 
-ex
-
-ex
-ex
-ex
-ex
-ex
-ex
-ex
-ex
-ex
-ex
-ex
-
-2
+Taux du droit Restrictions
+Fr./100 kg brut
 
 5205.3290
 5208.1100
@@ -81,7 +68,19 @@ ex
 5210.1900
 5402.3300
 5407.1000
-5407.2000
+ex 5407.2000
+
+0.–
+0.–
+0.–
+0.–
+0.–
+0.–
+0.–
+0.–
+0.–
+0.–
+
 5407.4100
 5407.4200
 5407.4400
@@ -100,25 +99,9 @@ ex
 5407.7200
 5407.8200
 5407.9200
-5508.1000
+ex 5508.1000
 5513.2300
-5603.1100
-5603.1200
-5606.0090
-5806.1000
-5806.3200
-5806.4000
-5810.9220
-5810.9900
-5903.1000
-5903.2000
-5903.9000
-5907.0000
-5911.1000
-5911.4000
-
-Taux du droit
-Fr./100 kg brut
+ex 5603.1100
 
 0.–
 0.–
@@ -141,58 +124,91 @@ Fr./100 kg brut
 0.–
 0.–
 0.–
+
+ex 5603.1200
+
 0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
+
+ex 5606.0090
+ex 5806.1000
+ex 5806.3200
+
 0.–
 0.–
 0.–
 
-Restrictions
+ex 5806.4000
 
-non conditionnés pour la vente au détail; non prêts à l’emploi
+0.–
+
+2
+
+2
+
+non conditionnés pour la vente au détail; non prêts à
+l’emploi
 
 non conditionnés pour la vente au détail
-non conditionnés pour la vente au détail; non prêts à l’emploi
-non conditionnés pour la vente au détail; non prêts à l’emploi
+non conditionnés pour la vente au détail; non prêts à
+l’emploi
+non conditionnés pour la vente au détail; non prêts à
+l’emploi
 non conditionnés pour la vente au détail
 non conditionnée pour la vente au détail
-non conditionnée pour la vente au détail; non prête à l’emploi
-non conditionnés pour la vente au détail; non prêts à l’emploi
-non conditionnés pour la vente au détail
-non conditionnés pour la vente au détail
-non conditionnés pour la vente au détail
-non conditionnés pour la vente au détail
+non conditionnée pour la vente au détail; non prête à
+l’emploi
+non conditionnés pour la vente au détail; non prêts à
+l’emploi
+
+Mise à jour selon le ch. 4 de l’annexe 3 à l’O du 10 juin 2016 modifiant le tarif des
+douanes (RO 2016 2445) et le ch. 1 de l’annexe 2 de l’O du 29 juin 2016 modifiant le tarif des douanes concernant les droits de douane pour certains produits des technologies de
+l’information, en vigueur depuis le 1er janv. 2017 (RO 2016 2647).
 
 Réduction temporaire des droits de douane sur les textiles. O
 
 No du tarif
 
-ex 5911.9000
+632.102.1
+
+Taux du droit Restrictions
+Fr./100 kg brut
+
+5810.9220
+5810.9900
+ex 5903.1000
+ex 5903.2000
+ex 5903.9000
+ex 5907.0000
+5911.1000
+5911.4000
+ex 5911.9090
+
+0.–
+0.–
+0.–
+0.–
+0.–
+0.–
+0.–
+0.–
+0.–
+
 6001.1000
 6001.9100
 6001.9200
 6004.1000
-ex 6005.3100
-6005.3300
-6005.3400
+ex 6005.3500
+ex 6005.3600
+
+0.–
+0.–
+0.–
+0.–
+0.–
+0.–
+
+6005.3800
+6005.3900
 6005.9090
 6006.3100
 6006.3200
@@ -202,15 +218,6 @@ ex 6005.3100
 6006.4400
 6006.9000
 
-Taux du droit
-Fr./100 kg brut
-
-0.–
-0.–
-0.–
-0.–
-0.–
-0.–
 0.–
 0.–
 0.–
@@ -222,13 +229,16 @@ Fr./100 kg brut
 0.–
 0.–
 
-632.102.1
+non conditionnés pour la vente au détail
+non conditionnés pour la vente au détail
+non conditionnés pour la vente au détail
+non conditionnés pour la vente au détail
+non conditionnés pour la vente au détail; non prêts à
+l’emploi
 
-Restrictions
-
-non conditionnés pour la vente au détail; non prêts à l’emploi
-
-non conditionnés pour la vente au détail; non prêtes à l’emploi
+en fils de diverses couleurs ou imprimées
+non conditionnées pour la vente au détail et non prêtes à
+l’emploi
 
 3
 
@@ -241,9 +251,9 @@ Annexe 2
 
 Modification d’autres actes
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-…2
+…3
 
-2
+3
 
 4
 
