@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "837.11"
 title: "Verordnung des Regierungsrates zum Gesetz über Massnahmen gegen die Arbeitslosigkeit und zur Standortförderung"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/837.11/versions/678/show_as_json"
+version: "2017-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/837.11/versions/1334/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18450"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Regierungsrates zum Gesetz über Massnahmen gegen die Arbeitslosigkeit und zur Standortförderung \*
 
-vom 03.12.1996 (Stand 01.01.2006)
+vom 03.12.1996 (Stand 01.01.2017)
 
 # 1. Allgemeines
 
@@ -47,13 +47,11 @@ vom 03.12.1996 (Stand 01.01.2006)
 
 ###### § 5 \* Aufgabenbereich
 
-<sup>1</sup> Das regionale Arbeitsvermittlungszentrum vermittelt, berät und betreut Stellensuchende im Rahmen des Leistungsauftrages des Bundes.
+<sup>1</sup> Das regionale Arbeitsvermittlungszentrum nimmt die Anmeldungen der in den Gemeinden seiner Region wohnhaften Stellensuchenden entgegen. \*
 
-###### § 6 \* Gemeinden
+<sup>2</sup> Es vermittelt, berät und betreut die Stellensuchenden im Rahmen des Leistungsauftrages des Bundes. \*
 
-<sup>1</sup> Die Gemeinden nehmen die Anmeldungen der in ihrer Gemeinde wohnhaften Arbeitslosen entgegen, verweisen diese an das regionale Arbeitsvermittlungszentrum und sind beim Einreichen des Entschädigungsantrages behilflich.
-
-<sup>2</sup> Die Gemeinden können diese Aufgaben mittels Vereinbarung dem regionalen Arbeitsvermittlungszentrum übertragen.
+###### § 6 \* …
 
 ###### § 7 \* Zusammenarbeit mit privater Arbeitsvermittlung
 
@@ -223,7 +221,10 @@ ABl. 51/1996
 | § 3 | 27.03.2001 | 28.04.2001 | geändert | 17/2001 |
 | § 4 | 27.03.2001 | 28.04.2001 | geändert | 17/2001 |
 | § 5 | 27.03.2001 | 28.04.2001 | geändert | 17/2001 |
+| § 5 Abs. 1 | 29.11.2016 | 01.01.2017 | geändert | 48/2016 |
+| § 5 Abs. 2 | 29.11.2016 | 01.01.2017 | eingefügt | 48/2016 |
 | § 6 | 27.03.2001 | 28.04.2001 | geändert | 17/2001 |
+| § 6 | 29.11.2016 | 01.01.2017 | aufgehoben | 48/2016 |
 | § 7 | 27.03.2001 | 28.04.2001 | geändert | 17/2001 |
 | § 9 | 27.03.2001 | 28.04.2001 | geändert | 17/2001 |
 | Titel 3. | 20.12.2005 | 01.01.2006 | geändert | 51/2005 |
