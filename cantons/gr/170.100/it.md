@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.100"
 title: "Gesetz über den Grossen Rat"
 lang: "it"
-version: "2016-11-01"
-source: "https://www.lexfind.ch/tolv/50250/it"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/191392/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9486"
 format: "pdf"
 ---
@@ -12,9 +12,9 @@ format: "pdf"
 170.100
 
 Legge sul Gran Consiglio (LGC)
-del 8 dicembre 2005 (stato 1 novembre 2016)
+del 8 dicembre 2005 (stato 1 gennaio 2017)
 
-Il Gran Consiglio del Cantone dei Grigioni 1),
+Il Gran Consiglio del Cantone dei Grigioni1),
 visti gli art. 27 cpv. 5, 28 cpv. 3, 31, 32 cpv. 3 e 49 cpv. 2 della Costituzione cantonale2);
 visto il rapporto della Conferenza dei presidenti del 19 settembre 2005,
 decide:
@@ -75,7 +75,7 @@ deputati, ma al massimo dieci supplenti. *
 Art. 5
 Ricorsi contro elezioni
 1
-La Segreteria del Gran Consiglio sottopone immediatamente al presidente dell'uffi cio elettorale per parere il ricorso pervenuto alla Cancelleria dello Stato, ordina se
+La Segreteria del Gran Consiglio sottopone immediatamente al presidente dell'ufficio elettorale per parere il ricorso pervenuto alla Cancelleria dello Stato, ordina se
 necessario ulteriori accertamenti e presenta gli atti alla Commissione di giustizia e
 sicurezza.
 2
@@ -277,7 +277,7 @@ delle frazioni per i lavori di segretariato e di preparazione degli affari del G
 
 170.100
 3. Diritti d'informazione e segreto d'ufficio
-3.1. MEMBRI DEL GRAN CONSILIO
+3.1. MEMBRI DEL GRAN CONSIGLIO
 Art. 26
 Diritto all'informazione e alla visione degli atti
 1
@@ -383,9 +383,10 @@ Art. 34
 Commissione di giustizia e sicurezza;
 particolari diritti d'informazione
 1
-Oltre ai diritti generali d'informazione previsti per le commissioni specifiche, dai
-tribunali cantonali e dalle commissioni di vigilanza sui notai e sugli avvocati la
-Commissione di giustizia e sicurezza può, nel quadro della sua vigilanza sulla gestione e sull'amministrazione della giustizia e per quanto rilevante ai fini dell'adempimento dei suoi compiti, in particolare:
+Oltre ai diritti generali d'informazione previsti per le commissioni specifiche, dal
+Tribunale cantonale e dal Tribunale amministrativo, nonché dalle commissioni di vigilanza sui notai e sugli avvocati la Commissione di giustizia e sicurezza può, nel
+quadro della sua vigilanza sulla gestione e sull'amministrazione della giustizia e per
+quanto rilevante ai fini dell'adempimento dei suoi compiti, in particolare: *
 a)
 esigere rapporti scritti;
 b)
@@ -409,7 +410,7 @@ interrogare quali testimoni persone dell'Amministrazione;
 b)
 consultare informatori;
 c)
-richiedere informazioni verbali o scritte ad uffici, membri delle autorità e per sone dell'Amministrazione;
+richiedere informazioni verbali o scritte ad uffici, membri delle autorità e persone dell'Amministrazione;
 d)
 consultare esperti;
 e)
@@ -417,7 +418,7 @@ esigere la consegna di tutti gli atti ufficiali necessari all'adempimento del pr
 f)
 effettuare sopralluoghi.
 2
-Per quanto concerne l'audizione di testimoni fanno stato per analogia le disposizioni del codice di procedura civile 1).
+Per quanto concerne l'audizione di testimoni fanno stato per analogia le disposizioni del codice di procedura civile1).
 
 3.3. SEGRETO D'UFFICIO
 Art. 36
@@ -472,7 +473,7 @@ Se per motivi legali di ricusa non è più raggiunta la metà dei membri, il Gra
 Art. 42
 Obbligo di presenza
 1
-I membri sono tenuti a partecipare regolarmente alle sedute. Gli impedimenti van no annunciati al presidente.
+I membri sono tenuti a partecipare regolarmente alle sedute. Gli impedimenti vanno annunciati al presidente.
 Art. 43
 Ricusa
 1
@@ -555,7 +556,7 @@ Proposta di decreto diretto
 Con la proposta di decreto diretto si può esigere che il Gran Consiglio prenda una
 decisione nei limiti della propria competenza.
 2
-Oggetto di una simile proposta può essere in particolare l'esercizio dei diritti fede rali di partecipazione.
+Oggetto di una simile proposta può essere in particolare l'esercizio dei diritti federali di partecipazione.
 Art. 51
 Iniziativa parlamentare
 1
@@ -598,7 +599,7 @@ Esso può inoltre infliggere una multa fino a 500 franchi a ricorrenti temerari.
 Art. 56
 Istruzione e presentazione della proposta
 1
-I ricorsi di vigilanza indirizzati al Gran Consiglio contro il Governo vengono istruiti dalla Commissione della gestione, quelli contro i tribunali cantonali dalla Commissione di giustizia e sicurezza.
+I ricorsi di vigilanza indirizzati al Gran Consiglio contro il Governo vengono istruiti dalla Commissione della gestione, quelli contro il Tribunale cantonale e il Tribunale amministrativo dalla Commissione di giustizia e sicurezza. *
 2
 La commissione istruente procede a tutti i chiarimenti opportuni e sottopone al
 Gran Consiglio per la successiva sessione un rapporto e una proposta.
@@ -639,7 +640,7 @@ Esse devono essere sottoscritte da almeno 25 membri del Gran Consiglio.
 Art. 60
 Principio
 1
-Il Gran Consiglio ed il Governo cooperano nelle pianificazioni politiche e strategi che.
+Il Gran Consiglio ed il Governo cooperano nelle pianificazioni politiche e strategiche.
 2
 Le basi vengono elaborate e utilizzate in comune e le pianificazioni vengono coordinate dal punto di vista del contenuto.
 3
@@ -824,6 +825,8 @@ Decisione
 13.01.2015
 13.01.2015
 13.01.2015
+20.10.2015
+20.10.2015
 19.04.2016
 
 18
@@ -862,6 +865,8 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2017
+01.01.2017
 01.11.2016
 
 Elemento
@@ -898,6 +903,8 @@ Art. 2 cpv. 1, c)
 Art. 3 cpv. 1
 Art. 4 cpv. 1
 Allegato 1
+Art. 34 cpv. 1
+Art. 56 cpv. 1
 Art. 12 cpv. 1
 
 Cambiamento
@@ -935,6 +942,8 @@ modifica
 modifica
 introduzione
 modifica
+modifica
+modifica
 
 Rimando AGS
 2006, 4571
@@ -952,6 +961,8 @@ Rimando AGS
 2015-005
 2015-005
 2015-005
+2016-001
+2016-001
 2016-019
 
 170.100
@@ -978,9 +989,11 @@ Art. 12 cpv. 1
 Art. 18 cpv. 4
 Art. 24
 Art. 29 cpv. 4
+Art. 34 cpv. 1
 Art. 44a
 Art. 45
 Art. 52 cpv. 1
+Art. 56 cpv. 1
 Art. 56 cpv. 3
 Art. 62 cpv. 1
 Art. 62 cpv. 2
@@ -1014,9 +1027,11 @@ Decisione
 18.04.2012
 30.08.2007
 31.08.2006
+20.10.2015
 23.04.2013
 19.10.2006
 31.08.2006
+20.10.2015
 31.08.2006
 17.10.2006
 19.10.2011
@@ -1050,9 +1065,11 @@ Entrata in vigore
 01.08.2012
 01.01.2008
 01.01.2008
+01.01.2017
 28.08.2013
 01.01.2008
 01.01.2007
+01.01.2017
 01.01.2007
 01.05.2007
 01.01.2013
@@ -1086,8 +1103,10 @@ modifica
 modifica
 abrogazione
 modifica
+modifica
 introduzione
 abrogazione
+modifica
 modifica
 modifica
 modifica
@@ -1115,7 +1134,9 @@ Rimando AGS
 2015-005
 2016-019
 2006, 4571
+2016-001
 2006, 3309
+2016-001
 2006, 3309
 2015-005
 
@@ -1124,8 +1145,9 @@ Rimando AGS
 170.100-A1
 
 Allegato 1: art. 1 cpv. 2
-(Stato 1° gennaio 2016)
-I comuni sono attribuiti ai circondari elettorali come segue:
+(Stato 1° gennaio 2020)
+
+I comuni sono attribuiti ai circondari elettorali come segue1:
 Circondario elettorale
 Alvaschein
 Avers
@@ -1151,15 +1173,13 @@ Mesocco
 Engadina Alta
 
 Poschiavo
-Ramosch
-Rhäzüns
-Rheinwald
+1
 
 Comuni
-Albula/Alvra, Mutten, Vaz/Obervaz
+Albula/Alvra, Vaz/Obervaz
 Avers
 Lantsch/Lenz, Schmitten
-Bergün/Bravuogn, Filisur
+Bergün Filisur
 Bregaglia
 Brusio
 Buseno, Calanca, Castaneda, Rossa, Sta.
@@ -1167,8 +1187,8 @@ Maria i.C.
 Coira
 Churwalden, Tschiertschen-Praden
 Davos
-Breil/Brigels, Disentis/Mustér, Medel
-(Lucmagn), Sumvitg, Trun, Tujetsch
+Disentis/Mustér, Medel (Lucmagn),
+Sumvitg, Trun, Tujetsch
 Domleschg, Fürstenau, Rothenbrunnen,
 Scharans, Sils i.D.
 Haldenstein, Landquart, Trimmis, Untervaz, Zizers
@@ -1182,19 +1202,23 @@ Luzein
 Fläsch, Jenins, Maienfeld, Malans
 Lostallo, Mesocco, Soazza
 Bever, Celerina/Schlarigna, Madulain,
-Pontresina, La Punt-Chamues-ch, Samedan, St. Moritz, S-chanf, Sils i.E./Segl,
+Pontresina, La Punt Chamues-ch, Samedan, St. Moritz, S-chanf, Sils i.E./Segl,
 Silvaplana, Zuoz
 Poschiavo
-Samnaun, Valsot
-Bonaduz, Domat/Ems, Rhäzüns
-Hinterrhein, Nufenen, Splügen, Sufers
+
+Lo stato e le designazioni dei comuni vengono adeguati ogni anno in modo informale conformemente alle aggregazioni di comuni.
+
 1
 
 170.100-A1
+Ramosch
+Rhäzüns
+Rheinwald
 Roveredo
 Ruis
 Safien
 Schams
+
 Schanfigg
 Schiers
 Seewis
@@ -1207,12 +1231,14 @@ Val Müstair
 
 2
 
-Cama, Grono, Leggia, Roveredo, San
-Vittore, Verdabbio
-Andiast, Waltensburg/Vuorz
+Samnaun, Valsot
+Bonaduz, Domat/Ems, Rhäzüns
+Rheinwald, Sufers
+Cama, Grono, Roveredo, San Vittore
+Breil/Brigels
 Safiental
 Andeer, Casti-Wergenstein, Donat, Ferrera, Lohn, Mathon, Rongellen, ZillisReischen
-Arosa, Maladers
+Arosa
 Grüsch, Schiers
 Seewis
 Scuol
