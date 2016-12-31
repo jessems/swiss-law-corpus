@@ -4,8 +4,8 @@ sr: "632.421.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/455"
 title: "Ordinanza del 18 giugno 2008 sulle aliquote di dazio per le merci nel traffico con gli Stati membri dell'UE e dell'AELS (Ordinanza sul libero scambio 1)"
 lang: "it"
-version: "2014-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/455/20140401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-455-20140401-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/455/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-455-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ con gli Stati membri dell’UE e dell’AELS
 632.421.0
 
 (Ordinanza sul libero scambio 1)
-del 18 giugno 2008 (Stato 1° aprile 2014)
+del 18 giugno 2008 (Stato 1° gennaio 2017)
 
 Il Consiglio federale svizzero,
 visto l’articolo 3 della legge federale del 25 giugno 19821 sulle misure
@@ -26,6 +26,7 @@ visti gli articoli 4 e 10 della legge del 9 ottobre 19863 sulla tariffa delle do
 viste le disposizioni delle convenzioni, degli accordi e degli scambi di lettere
 menzionati nell’allegato 1,4
 decreta:
+
 Art. 1
 
 Dazi d’importazione
@@ -51,7 +52,6 @@ Contingenti doganali
 essere effettuata per via elettronica. D’intesa con l’Ufficio federale dell’agricoltura,
 l’Amministrazione federale delle dogane può concedere deroghe alla dichiarazione
 doganale elettronica, ad esempio in caso di piccoli invii e importazioni occasionali.
-
 RU 2008 3519
 1
 RS 946.201
@@ -235,7 +235,6 @@ applicabile
 0104. 1010
 1020
 2010
-2020
 19
 
 5
@@ -270,13 +269,12 @@ esente
 esente
 30.—
 20.—
-40.—
 
 5.—
 3.—
 
-Nuovo testo giusta il n. I cpv. 1 dell’O del 14 giu. 2013 (RU 2013 1879). Aggiornato dal n. II cpv. 2 dell’O del 7 mar. 2014, in vigore dal 1° apr. 2014
-(RU 2014 607).
+Nuovo testo giusta il n. I cpv. 1 dell’O del 14 giu. 2013 (RU 2013 1879). Aggiornato dal n. II cpv. 2 dell’O del 7 mar. 2014 (RU 2014 607) e dal n. 7 dell’all. 3
+all’O del 10 giu. 2016 concernente la modifica della tariffa doganale, in vigore dal 1° gen. 2017 (RU 2016 2445).
 
 632.421.0
 
@@ -288,6 +286,7 @@ Aliquota preferenziale
 UE
 applicabile
 
+2020
 0105. 1100/1500
 0106. 1100/3200
 3990/9000
@@ -315,7 +314,6 @@ applicabile
 2291
 2910
 2981
-0204. 1010
 
 6
 
@@ -327,6 +325,7 @@ normale meno
 
 applicabile
 
+40.—
 esente
 esente
 esente
@@ -346,7 +345,6 @@ esente
 40.—
 esente
 40.—
-esente
 
 aliquota
 normale meno
@@ -372,6 +370,7 @@ Aliquota preferenziale
 UE
 applicabile
 
+0204. 1010
 2110
 2210
 2310
@@ -380,9 +379,6 @@ applicabile
 4210
 4310
 5010
-
-40.—
-
 0205. 0010
 0206. 1011
 1021
@@ -402,13 +398,9 @@ applicabile
 1210
 1481
 
-15.—
-
-1491
-
-15.—
-
 7
+
+40.—
 
 Contingenti doganali; disposizioni particolari
 AELS
@@ -418,9 +410,7 @@ normale meno
 
 applicabile
 
-aliquota
-normale meno
-
+esente
 esente
 esente
 esente
@@ -443,6 +433,11 @@ esente
 esente
 38.—
 
+15.—
+
+aliquota
+normale meno
+
 20.—
 40.—
 80.—
@@ -454,7 +449,6 @@ esente
 15.—
 
 contingente doganale n. 120
-contingente doganale n. 121
 
 632.421.0
 
@@ -465,6 +459,10 @@ Voce di tariffa
 Aliquota preferenziale
 UE
 applicabile
+
+1491
+
+15.—
 
 2410
 2510
@@ -513,8 +511,6 @@ applicabile
 
 11.—
 
-3000/4000
-
 8
 
 Contingenti doganali; disposizioni particolari
@@ -547,7 +543,8 @@ esente
 15.—
 30.—
 11.—
-esente
+
+contingente doganale n. 121
 
 contingente doganale n. 122
 contingente doganale n. 123
@@ -572,20 +569,18 @@ Aliquota preferenziale
 UE
 applicabile
 
+3000/4000
 6000
 9010
-
-esente
-
 9090
 0210. 1110
 1191
-
-esente
-
 1910
 1991
 
+esente
+
+esente
 esente
 esente
 
@@ -638,6 +633,7 @@ esente
 esente
 esente
 esente
+esente
 50.—
 esente
 em
@@ -648,8 +644,6 @@ em
 em
 em
 em
-
-esente
 
 aliquota
 normale meno
@@ -704,7 +698,6 @@ esente
 0508.0010
 0508. 0099/
 0510.0000
-0511. 1010
 
 10
 
@@ -721,6 +714,10 @@ normale meno
 
 applicabile
 
+aliquota
+normale meno
+
+esente
 esente
 47.—
 47.—
@@ -746,10 +743,6 @@ esente
 esente
 
 esente
-esente
-
-aliquota
-normale meno
 
 per il consumo; contingente doganale n. 129
 per il consumo; contingente doganale n. 129
@@ -768,6 +761,7 @@ Aliquota preferenziale
 UE
 applicabile
 
+0511. 1010
 9190
 9980
 0601. 1010
@@ -816,9 +810,6 @@ esente
 esente
 
 1430
-1510
-
-esente
 
 11
 
@@ -833,6 +824,7 @@ applicabile
 aliquota
 normale meno
 
+esente
 esente
 esente
 esente
@@ -863,7 +855,6 @@ contingente doganale n. 105
 contingente doganale n. 105
 contingente doganale n. 105
 contingente doganale n. 105
-contingente doganale n. 105
 
 632.421.0
 
@@ -874,6 +865,10 @@ Voce di tariffa
 Aliquota preferenziale
 UE
 applicabile
+
+1510
+
+esente
 
 1530
 1911/1918
@@ -912,7 +907,6 @@ esente
 9020/9021
 9090
 0704. 1010/1011
-1020/1021
 
 12
 
@@ -948,11 +942,11 @@ esente
 esente
 esente
 esente
-esente
 
 aliquota
 normale meno
 
+contingente doganale n. 105
 contingente doganale n. 105
 
 contingente doganale n. 106
@@ -970,6 +964,7 @@ Aliquota preferenziale
 UE
 applicabile
 
+1020/1021
 1090/1091
 2010/2011
 9011/9018
@@ -1002,7 +997,6 @@ esente
 2111
 0706. 1010/1011
 1020/1021
-1030/1031
 
 13
 
@@ -1028,8 +1022,8 @@ esente
 esente
 esente
 esente
-5.—
 esente
+5.—
 esente
 esente
 esente
@@ -1059,6 +1053,7 @@ Aliquota preferenziale
 UE
 applicabile
 
+1030/1031
 9011/9018
 9021/9028
 9030/9031
@@ -1095,9 +1090,6 @@ applicabile
 9090
 0709. 2010/2011
 2090
-3010
-
-esente
 
 14
 
@@ -1112,6 +1104,7 @@ applicabile
 aliquota
 normale meno
 
+esente
 esente
 esente
 esente
@@ -1143,8 +1136,6 @@ contingente doganale n. 132
 contingente doganale n. 133
 contingente doganale n. 134
 
-contingente doganale n. 109
-
 632.421.0
 
 O sul libero scambio 1
@@ -1154,6 +1145,10 @@ Voce di tariffa
 Aliquota preferenziale
 UE
 applicabile
+
+3010
+
+esente
 
 3011
 4010/4011
@@ -1193,8 +1188,6 @@ esente
 
 esente
 
-3100/3900
-
 15
 
 esente
@@ -1232,10 +1225,11 @@ esente
 esente
 esente
 esente
-esente
 
 aliquota
 normale meno
+
+contingente doganale n. 109
 
 contingente doganale n. 135
 
@@ -1256,6 +1250,7 @@ Aliquota preferenziale
 UE
 applicabile
 
+3100/3900
 9021
 9081/9089
 0713. 1011
@@ -1283,7 +1278,6 @@ applicabile
 6099
 9029
 9089
-0714. 1090
 
 16
 
@@ -1295,12 +1289,12 @@ normale meno
 
 applicabile
 
+esente
 10.—
 esente
 esente
 
 –.90
-esente
 esente
 esente
 esente
@@ -1343,6 +1337,7 @@ Aliquota preferenziale
 UE
 applicabile
 
+0714. 1090
 2090
 3090
 4090
@@ -1357,7 +1352,7 @@ applicabile
 4100/9030
 9090
 0804. 1000/5000
-0805. 1000/2000
+0805. 1000/2900
 4000/9000
 0806. 2000
 0807. 1100/1900
@@ -1367,8 +1362,6 @@ applicabile
 1031/1032
 3011
 3021/3022
-3031/3032
-4011
 
 17
 
@@ -1414,7 +1407,6 @@ esente
 esente
 esente
 esente
-esente
 
 aliquota
 normale meno
@@ -1432,6 +1424,8 @@ Aliquota preferenziale
 UE
 applicabile
 
+3031/3032
+4011
 4021/4022
 4031/4032
 0809. 1011
@@ -1471,9 +1465,6 @@ esente
 4000
 5000
 6000/9098
-0811. 1000
-
-esente
 
 18
 
@@ -1490,8 +1481,10 @@ normale meno
 
 esente
 esente
+esente
+esente
 
-10.—
+esente
 
 esente
 esente
@@ -1522,9 +1515,6 @@ contingente doganale n. 112
 contingente doganale n. 141
 contingente doganale n. 142
 
-senza aggiunta di zuccheri o di altri dolcificanti, sfuse, per l’ulteriore lavorazione;
-contingente doganale n. 143
-
 632.421.0
 
 O sul libero scambio 1
@@ -1534,6 +1524,17 @@ Voce di tariffa
 Aliquota preferenziale
 UE
 applicabile
+
+0811. 1000
+
+19
+
+aliquota
+normale meno
+
+applicabile
+
+10.—
 
 2010
 2090
@@ -1565,23 +1566,14 @@ esente
 0902.4000
 0903. 0000
 0904. 1100/2100
-2200
-
-19
-
-esente
-esente
-esente
-esente
-esente
 
 Contingenti doganali; disposizioni particolari
 AELS
 
-aliquota
-normale meno
-
-applicabile
+esente
+esente
+esente
+esente
 
 15.—
 26.—
@@ -1600,20 +1592,18 @@ esente
 esente
 esente
 esente
+esente
+esente
 
 aliquota
 normale meno
 
 senza aggiunta di zuccheri o di altri dolcificanti, sfuse, per l’ulteriore lavorazione;
+contingente doganale n. 143
+senza aggiunta di zuccheri o di altri dolcificanti, sfuse, per l’ulteriore lavorazione;
 contingente doganale n. 144
 contingente doganale n. 145
 contingente doganale n. 146
-
-esente
-esente
-esente
-
-contingente doganale n. 147
 
 632.421.0
 
@@ -1625,6 +1615,7 @@ Aliquota preferenziale
 UE
 applicabile
 
+2200
 0905. 1000/
 0910.1200
 0910. 2000
@@ -1650,7 +1641,6 @@ applicabile
 5090
 6090
 9024
-9090
 
 20
 
@@ -1660,8 +1650,11 @@ AELS
 aliquota
 normale meno
 
+esente
+
 applicabile
 
+esente
 esente
 esente
 esente
@@ -1690,10 +1683,11 @@ esente
 esente
 esente
 esente
-esente
 
 aliquota
 normale meno
+
+contingente doganale n. 147
 
 contingente doganale n. 148
 
@@ -1709,6 +1703,7 @@ Aliquota preferenziale
 UE
 applicabile
 
+9090
 1101. 0090
 1102. 2090
 9018
@@ -1749,6 +1744,7 @@ applicabile
 aliquota
 normale meno
 
+esente
 esente
 esente
 esente
@@ -2690,9 +2686,10 @@ applicabile
 9099
 2201. 1000/9000
 2202. 1000
-9031
-9032
-9090
+9100
+9931
+9932
+9990
 2203. 0010/0039
 2204. 1000
 2121
@@ -2703,33 +2700,32 @@ em
 esente
 esente
 esente
+esente
 
 2150
 
 esente
 8.50
 
-2921/2922
+2221/2222
 
 esente
 
-2941/2942
-2950
+2241/2242
+2250
+
+8.50
+
+2923/2924
+
+esente
+
+2943/2944
+2960
 
 8.50
 
 3000
-2205. 1010/9020
-2207. 1000/2000
-2208. 2011/7000
-9010/9022
-9099
-
-esente
-esente
-esente
-esente
-esente
 
 31
 
@@ -2751,15 +2747,13 @@ em
 esente
 esente
 esente
+esente
 4.—
-7. —
+7.—
 esente
 esente
 65.—
 
-esente
-esente
-esente
 esente
 esente
 esente
@@ -2781,6 +2775,9 @@ dell’accordo)
 Retsina (vino bianco greco), nei limiti del contingente doganale n. 116 e secondo la
 descrizione nell’allegato 3
 riguarda solo i prodotti ai sensi dell’allegato 7 dell’accordo
+Retsina (vino bianco greco), nei limiti del contingente doganale n. 116 e secondo la
+descrizione nell’allegato 3
+riguarda solo i prodotti ai sensi dell’allegato 7 dell’accordo
 
 632.421.0
 
@@ -2792,6 +2789,11 @@ Aliquota preferenziale
 UE
 applicabile
 
+2205. 1010/9020
+2207. 1000/2000
+2208. 2011/7000
+9010/9022
+9099
 2209. 0000
 2301. 1090
 2090
@@ -2813,13 +2815,14 @@ applicabile
 5090
 6090
 9019
-9029
-2307. 0000
-2308. 0090
-2309. 1010
 
 32
 
+esente
+esente
+esente
+esente
+esente
 esente
 
 Contingenti doganali; disposizioni particolari
@@ -2830,6 +2833,7 @@ normale meno
 
 applicabile
 
+esente
 esente
 esente
 esente
@@ -2869,7 +2873,28 @@ Aliquota preferenziale
 UE
 applicabile
 
+9029
+2307. 0000
+2308. 0090
+2309. 1010
+
+Contingenti doganali; disposizioni particolari
+AELS
+
+aliquota
+normale meno
+
+applicabile
+
+esente
+esente
+esente
+esente
+
 1021/1029
+
+esente
+
 1091/9030
 9049
 9081/9090
@@ -2890,65 +2915,41 @@ applicabile
 9099
 3502. 2000
 9000
-3503. 0000/
-3504.0000
-3505. 2090
-3506. 1000/
-3808.9900
+
+esente
+em
+
+esente
+em
+
+esente
+em
+esente
+em
+esente
+em
+
+esente
 
 33
 
-esente
-
-Contingenti doganali; disposizioni particolari
-AELS
-
 aliquota
 normale meno
 
-applicabile
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
-esente
-em
-
-esente
-em
-
-esente
-em
-esente
-em
-esente
-em
-
-esente
-
 esente
 
 esente
 esente
-
+esente
+esente
+esente
+esente
+esente
+esente
 esente
 
 esente
 esente
-
-esente
-
-esente
-
-aliquota
-normale meno
 
 contingente doganale n. 32
 
@@ -2962,6 +2963,11 @@ Aliquota preferenziale
 UE
 applicabile
 
+3503. 0000/
+3504.0000
+3505. 2090
+3506. 1000/
+3808.9900
 3809. 1010
 3809. 1090/
 3822.0000
@@ -2984,9 +2990,18 @@ AELS
 aliquota
 normale meno
 
+esente
+
 applicabile
 
+esente
+esente
+
+esente
+
+esente
 4.50
+
 esente
 esente
 esente
@@ -3048,34 +3063,34 @@ ex 0210.2010
 Carni di animali della specie bovina, secche
 Portinnesto di frutta a granella (ottenuti con semi
 o da moltiplicazione vegetativa):
-0602.2011
 – innestati, con radici nude
-– innestati, con piote
+0602.2011
 0602.2019
+– innestati, con piote
 0602.2021
 – non innestati, con radici nude
-0602.2029
 – non innestati, con piote
+0602.2029
 Portinnesto di frutta a nocciolo (ottenuti con
 semi o da moltiplicazione vegetativa):
-0602.2031
 – innestati, con radici nude
-– innestati, con piote
+0602.2031
 0602.2039
+– innestati, con piote
 0602.2041
 – non innestati, con radici nude
-0602.2049
 – non innestati, con piote
+0602.2049
 Alberi, arbusti, arboscelli e cespugli da frutta
 commestibile con radici nude:
 – di frutta a granella
 0602.2071
-– di frutta a nocciolo
 0602.2072
+– di frutta a nocciolo
 Alberi, arbusti, arboscelli e cespugli da frutta
 commestibile con piote:
-– di frutta a granella
 0602.2081
+– di frutta a granella
 0602.2082
 – di frutta a nocciolo
 0603.1210
@@ -3087,13 +3102,10 @@ fresche, dal 1° maggio al 25 ottobre
 Fiori e boccioli di fiori (esclusi garofani e rose),
 recisi, per mazzi o per ornamento
 dal 1° maggio al 25 ottobre:
-– legnosi
 0603.1911
+– legnosi
 0603.1310
 – diversi dai legnosi
-0603.1410
-0603.1510
-0603.1918
 
 Volume del
 contingente
@@ -3108,70 +3120,31 @@ doganale
 1 000 t nette
 
 Aggiornata dal n. 10 dell’all. 3 all’O del 22 giu. 2011 concernente la modifica della tariffa
-doganale (RU 2011 3331) e dal n. I cpv. 2 dell’O del 14 giu. 2013, in vigore dal
-1° lug. 2013 (RU 2013 1879).
+doganale (RU 2011 3331) e dal n. I cpv. 2 dell’O del 14 giu. 2013 (RU 2013 1879) e dal
+n. 7 dell’all. 3 all’O del 10 giu. 2016 concernente la modifica della tariffa doganale, in vigore dal 1° gen. 2017 (RU 2016 2445).
 RS 632.10 all.
 
 35
 
 632.421.0
 
-Tariffe doganali
-
 N. del
 Voce di tariffa
 contingente
 doganale
 
+Tariffe doganali
+
 Designazione della merce
 
-106
+Volume del
+contingente
+doganale
 
-Pomodori, freschi o refrigerati:
-– pomodori ciliegia (cherry):
-dal 21 ottobre al 30 aprile
-– pomodori peretti (di forma allungata):
-dal 21 ottobre al 30 aprile
-– altri pomodori con diametro di 80 mm o più
-(pomodori carnosi): dal 21 ottobre
-al 30 aprile
-– altri: dal 21 ottobre al 30 aprile
-Lattuga iceberg, senza corona: dal 1° gennaio a
-fine febbraio
-Witloof, fresca o refrigerata:
-dal 21 maggio al 30 settembre
-Melanzane, fresche o refrigerate:
-dal 16 ottobre al 31 maggio
-Zucchine (incluse le zucchine con fiore), fresche
-o refrigerate: dal 31 ottobre al 19 aprile
-Albicocche, fresche:
-– in imballaggio aperto:
-dal 1° settembre al 30 giugno
-– in altro imballaggio:
-dal 1° settembre al 30 giugno
-Fragole, fresche: dal 1° settembre al 14 maggio
-Porto (vino di qualità proveniente dalla zona
-geografica di produzione di Porto in Portogallo
-secondo l’ordinanza [CEE] n. 823/87),
-in recipienti di capacità non eccedente 2 l
-Retsina (vino da tavola secondo le prescrizioni
-di norma comuni (art. 17 e allegato I dell’ordinanza [CEE] n. 822/87), in recipienti di capacità:
-– non eccedente 2 l
-– eccedente 2 l:
-– – eccedente 13 % vol
-– – non eccedente 13 % vol
-Cavalli, vivi (esclusi i riproduttori di razza pura
-e quelli da macello)
-Petti di galli e galline, congelati
-Pezzi e frattaglie di galli e galline, fegati
-compresi, all’esclusione dei petti, congelati
-Petti di tacchini e tacchine, congelati
-Pezzi e frattaglie di tacchini e tacchine, fegati
-compresi, all’esclusione dei petti, congelati
-Anatre, non tagliate in pezzi, congelate
-fegati grassi, freschi o refrigerati
-– di anatre
-– di oche
+0603.1410
+0603.1510
+0603.1918
+106
 
 0702.0010
 0702.0020
@@ -3206,12 +3179,15 @@ fegati grassi, freschi o refrigerati
 2204.2150
 
 116
+
 ex 2204.2121
+ex 2204.2221
+ex 2204.2222
 
 119
 
-ex 2204.2921
-ex 2204.2922
+ex 2204.2923
+ex 2204.2924
 0101.2991
 
 120
@@ -3227,18 +3203,58 @@ ex 2204.2922
 0207.2791
 
 124
-125
 
 0207.4210
 
 36
 
-0207.4300
-0207.5300
-
-Volume del
-contingente
-doganale
+Pomodori, freschi o refrigerati:
+– pomodori ciliegia (cherry):
+dal 21 ottobre al 30 aprile
+– pomodori peretti (di forma allungata):
+dal 21 ottobre al 30 aprile
+– altri pomodori con diametro di 80 mm o più
+(pomodori carnosi): dal 21 ottobre
+al 30 aprile
+– altri: dal 21 ottobre al 30 aprile
+Lattuga iceberg, senza corona: dal 1° gennaio a
+fine febbraio
+Witloof, fresca o refrigerata:
+dal 21 maggio al 30 settembre
+Melanzane, fresche o refrigerate:
+dal 16 ottobre al 31 maggio
+Zucchine (incluse le zucchine con fiore), fresche
+o refrigerate: dal 31 ottobre al 19 aprile
+Albicocche, fresche:
+– in imballaggio aperto:
+dal 1° settembre al 30 giugno
+– in altro imballaggio:
+dal 1° settembre al 30 giugno
+Fragole, fresche: dal 1° settembre al 14 maggio
+Porto (vino di qualità proveniente dalla zona
+geografica di produzione di Porto in Portogallo
+secondo l’ordinanza [CEE] n. 823/87),
+in recipienti di capacità non eccedente 2 l
+Retsina (vino da tavola ai sensi delle
+disposizioni comunitarie (art. 17 e allegato I del
+regolamento [CEE] n. 822/87), in recipienti di
+capacità:
+– non eccedente 2 l
+– eccedente 2 l ma non eccedente 10 l:
+– – eccedente 13 % vol
+– – non eccedente 13 % vol
+– altri:
+– – eccedente 13 % vol
+– – non eccedente 13 % vol
+Cavalli, vivi (esclusi i riproduttori di razza pura
+e quelli da macello)
+Petti di galli e galline, congelati
+Pezzi e frattaglie di galli e galline, fegati
+compresi, all’esclusione dei petti, congelati
+Petti di tacchini e tacchine, congelati
+Pezzi e frattaglie di tacchini e tacchine, fegati
+compresi, all’esclusione dei petti, congelati
+Anatre, non tagliate in pezzi, congelate
 
 10 000 t nette
 
@@ -3259,14 +3275,13 @@ doganale
 800 t nette
 600 t nette
 700 t nette
-20 t nette
 
 632.421.0
 
 O sul libero scambio 1
 
 N. del
-Voce di tariffa
+Voce di tariffa21
 contingente
 doganale
 
@@ -3276,7 +3291,13 @@ Volume del
 contingente
 doganale
 
-126
+125
+
+fegati grassi, freschi o refrigerati
+– di anatre
+– di oche
+
+20 t nette
 
 pezzi e frattaglie, senza fegati grassi, congelati
 – di anatre
@@ -3320,13 +3341,13 @@ lavorati, diversi da quelli per l’alimentazione di
 animali o per fabbricare la birra
 Prugne e prugnole, fresche, alla rinfusa,
 dal 1° luglio al 30 settembre
-Fragole, fresche, dal 15 maggio al 31 agosto
-Lamponi, freschi, dal 1° giugno al 14 settembre
-Fragole, anche cotte in acqua o al vapore,
-congelate, senza aggiunta di zuccheri o di altri
-dolcificanti, sfuse, per l’ulteriore lavorazione
 
 100 t nette
+
+126
+
+0207.4300
+0207.5300
 
 127
 
@@ -3382,14 +3403,6 @@ ex 0409.0000
 
 0809.4013
 
-141
-142
-143
-
-0810.1011
-0810.2011
-ex 0811.1000
-
 1 700 t nette
 100 t nette
 150 t nette
@@ -3406,19 +3419,19 @@ ex 0811.1000
 1 000 t nette
 1 000 t nette
 600 t nette
-200 t nette
-250 t nette
-1 000 t nette
 
 37
 
 632.421.0
 
 N. del
-Voce di tariffa
+Voce di tariffa21
 contingente
 doganale
 
+141
+142
+143
 144
 
 145
@@ -3435,12 +3448,20 @@ doganale
 
 38
 
-ex 0811.2090
+0810.1011
+0810.2011
+ex 0811.1000
 
 Tariffe doganali
 
 Designazione della merce
 
+Fragole, fresche, dal 15 maggio al 31 agosto
+Lamponi, freschi, dal 1° giugno al 14 settembre
+Fragole, anche cotte in acqua o al vapore,
+congelate, senza aggiunta di zuccheri o di altri
+dolcificanti, sfuse, per l’ulteriore lavorazione
+ex 0811.2090
 Lamponi, more di rovo o di gelso, morelamponi, ribes a grappoli e uva spina, anche cotti
 in acqua o al vapore, congelati, senza aggiunta
 di zuccheri o di altri dolcificanti, sfusi, per
@@ -3488,6 +3509,9 @@ Volume del
 contingente
 doganale
 
+200 t nette
+250 t nette
+1 000 t nette
 1200 t nette
 
 200 t nette

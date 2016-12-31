@@ -4,8 +4,8 @@ sr: "632.421.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/455"
 title: "Verordnung vom 18. Juni 2008 über die Zollansätze für Waren im Verkehr mit EU- und EFTA-Mitgliedstaaten (Freihandelsverordnung 1)"
 lang: "de"
-version: "2014-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/455/20140401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-455-20140401-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/455/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-455-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ mit EU- und EFTA-Mitgliedstaaten
 632.421.0
 
 (Freihandelsverordnung 1)
-vom 18. Juni 2008 (Stand am 1. April 2014)
+vom 18. Juni 2008 (Stand am 1. Januar 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 3 des Bundesgesetzes vom 25. Juni 19821 über
@@ -26,6 +26,7 @@ auf die Artikel 4 und 10 des Zolltarifgesetzes vom 9. Oktober 19863
 sowie in Ausführung der in Anhang 1 aufgeführten Bestimmungen der
 Übereinkommen, Abkommen und Vereinbarungen in Form von Briefwechseln,4
 verordnet:
+
 Art. 1
 
 Einfuhrzölle
@@ -51,7 +52,6 @@ sind mit den betreffenden Mengen in Anhang 3 festgelegt.
 
 ronischer Datenverarbeitung zu erfolgen. Die Eidgenössische Zollverwaltung kann
 im Einvernehmen mit dem Bundesamt für Landwirtschaft Ausnahmen, wie bei
-
 AS 2008 3519
 1
 SR 946.201
@@ -240,6 +240,7 @@ anwendbarer
 1020
 2010
 2020
+0105. 1100/1500
 19
 
 5
@@ -252,16 +253,11 @@ EFTA
 Normalansatz
 minus
 
-anwendbarer
-
-Normalansatz
+anwendbarerNormalansatz
 minus
 
 frei
 80.—
-
-Zollkontingent Nr. 119
-
 frei
 85.—
 frei
@@ -275,12 +271,15 @@ frei
 30.—
 20.—
 40.—
+frei
+
+Zollkontingent Nr. 119
 
 5.—
 3.—
 
-Fassung gemäss Ziff. I Abs. 1 der V vom 14. Juni 2013 (AS 2013 1879). Bereinigt gemäss Ziff. II Abs. 2 der V vom 7. März 2014, in Kraft seit 1. April 2014
-(AS 2014 607).
+Fassung gemäss Ziff. I Abs. 1 der V vom 14. Juni 2013 (AS 2013 1879). Bereinigt gemäss Ziff. II Abs. 2 der V vom 7. März 2014 (AS 2014 607) und
+Anhang 3 Ziff. 7 der V vom 10. Juni 2016 über die Änderung des Zolltarifs, in Kraft seit 1. Jan. 2017 (AS 2016 2445).
 
 632.421.0
 
@@ -292,7 +291,6 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
-0105. 1100/1500
 0106. 1100/3200
 3990/9000
 0201. 1011
@@ -319,6 +317,8 @@ anwendbarer
 2291
 2910
 2981
+0204. 1010
+2110
 
 6
 
@@ -328,30 +328,29 @@ EFTA
 Normalansatz
 minus
 
-anwendbarer
-
-frei
-frei
-frei
-85.—
-
-85.—
-
-frei
-30.—
-frei
-40.—
-frei
-40.—
-frei
-30.—
-frei
-40.—
-frei
-40.—
-
-Normalansatz
+anwendbarerNormalansatz
 minus
+
+frei
+frei
+85.—
+
+85.—
+
+frei
+30.—
+frei
+40.—
+frei
+40.—
+frei
+30.—
+frei
+40.—
+frei
+40.—
+frei
+frei
 
 9.—
 38.—
@@ -374,8 +373,6 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
-0204. 1010
-2110
 2210
 2310
 3010
@@ -383,6 +380,9 @@ anwendbarer
 4210
 4310
 5010
+
+40.—
+
 0205. 0010
 0206. 1011
 1021
@@ -402,9 +402,13 @@ anwendbarer
 1210
 1481
 
-7
+15.—
 
-40.—
+1491
+
+15.—
+
+7
 
 Zollkontingente; besondere Bestimmungen
 EFTA
@@ -412,10 +416,9 @@ EFTA
 Normalansatz
 minus
 
-anwendbarer
+anwendbarerNormalansatz
+minus
 
-frei
-frei
 frei
 frei
 frei
@@ -437,11 +440,6 @@ frei
 frei
 38.—
 
-15.—
-
-Normalansatz
-minus
-
 20.—
 40.—
 80.—
@@ -451,8 +449,10 @@ minus
 15.—
 15.—
 15.—
+15.—
 
 Zollkontingent Nr. 120
+Zollkontingent Nr. 121
 
 632.421.0
 
@@ -463,10 +463,6 @@ Tarif-Nr.
 Präferenz-Zollansatz
 EU
 anwendbarer
-
-1491
-
-15.—
 
 2410
 2510
@@ -515,6 +511,9 @@ anwendbarer
 
 11.—
 
+3000/4000
+6000
+
 8
 
 Zollkontingente; besondere Bestimmungen
@@ -523,12 +522,9 @@ EFTA
 Normalansatz
 minus
 
-anwendbarer
-
-Normalansatz
+anwendbarerNormalansatz
 minus
 
-15.—
 6.—
 6.—
 15.—
@@ -547,8 +543,8 @@ frei
 15.—
 30.—
 11.—
-
-Zollkontingent Nr. 121
+frei
+frei
 
 Zollkontingent Nr. 122
 Zollkontingent Nr. 123
@@ -573,18 +569,19 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
-3000/4000
-6000
 9010
+
+frei
+
 9090
 0210. 1110
 1191
+
+frei
+
 1910
 1991
 
-frei
-
-frei
 frei
 frei
 
@@ -605,6 +602,7 @@ frei
 9079
 0405. 2011
 2091
+0406. 1010/4010
 
 bT
 bT
@@ -616,6 +614,11 @@ bT
 bT
 bT
 bT
+frei
+
+4021
+
+frei
 
 9
 
@@ -625,10 +628,9 @@ EFTA
 Normalansatz
 minus
 
-anwendbarer
+anwendbarerNormalansatz
+minus
 
-frei
-frei
 frei
 frei
 frei
@@ -647,8 +649,7 @@ bT
 bT
 bT
 
-Normalansatz
-minus
+frei
 
 Zollkontingent Nr. 128
 
@@ -667,14 +668,8 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
-0406. 1010/4010
-
-frei
-
-4021
 4029/9099
 
-frei
 frei
 
 0407. 1110
@@ -702,6 +697,10 @@ frei
 0505. 1010/1090
 9019/
 0508.0010
+0508. 0099/
+0510.0000
+0511. 1010
+9190
 
 10
 
@@ -716,12 +715,9 @@ EFTA
 Normalansatz
 minus
 
-anwendbarer
-
-Normalansatz
+anwendbarerNormalansatz
 minus
 
-frei
 frei
 47.—
 47.—
@@ -744,6 +740,12 @@ frei
 
 frei
 
+frei
+
+frei
+frei
+frei
+
 Zum Konsum; Zollkontingent Nr. 129
 Zum Konsum; Zollkontingent Nr. 129
 Zum Konsum; Zollkontingent Nr. 129
@@ -761,17 +763,11 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
-0508. 0099/
-0510.0000
-0511. 1010
-9190
 9980
 0601. 1010
 1090/2099
 0602. 1000
 2011/2039
-
-frei
 
 frei
 frei
@@ -808,6 +804,14 @@ frei
 
 frei
 
+Normalansatz
+minus
+
+anwendbarerNormalansatz
+minus
+
+frei
+
 1330
 
 11
@@ -815,31 +819,21 @@ frei
 Zollkontingente; besondere Bestimmungen
 EFTA
 
-Normalansatz
-minus
-
-anwendbarer
-
-Normalansatz
-minus
+1410
 
 frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
+
+1430
+1510
+
 frei
 
-20.—
-Zollkontingent Nr. 104
-Zollkontingent Nr. 104
-Zollkontingent Nr. 104
-Zollkontingent Nr. 104
-
+frei
+frei
+frei
+frei
+frei
+frei
 3.80
 frei
 frei
@@ -848,8 +842,19 @@ frei
 frei
 20.—
 frei
+frei
+frei
+
+20.—
+Zollkontingent Nr. 104
+Zollkontingent Nr. 104
+Zollkontingent Nr. 104
+Zollkontingent Nr. 104
 
 Zollkontingent Nr. 105
+Zollkontingent Nr. 105
+Zollkontingent Nr. 105
+
 Zollkontingent Nr. 105
 Zollkontingent Nr. 105
 
@@ -863,15 +868,6 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
-1410
-
-frei
-
-1430
-1510
-
-frei
-
 1530
 1911/1918
 
@@ -883,6 +879,8 @@ frei
 0604. 2010/9099
 0701. 1010
 0702. 0010
+
+frei
 
 frei
 
@@ -907,10 +905,11 @@ frei
 1070/1071
 1080/9011
 9020/9021
+9090
+0704. 1010/1011
+1020/1021
 
 12
-
-frei
 
 Zollkontingente; besondere Bestimmungen
 EFTA
@@ -918,36 +917,33 @@ EFTA
 Normalansatz
 minus
 
-anwendbarer
-
-frei
-frei
-20.—
-frei
-20.—
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-
-Normalansatz
+anwendbarerNormalansatz
 minus
 
-Zollkontingent Nr. 105
-Zollkontingent Nr. 105
+20.—
+frei
+20.—
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+
 Zollkontingent Nr. 105
 
 Zollkontingent Nr. 106
@@ -965,9 +961,6 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
-9090
-0704. 1010/1011
-1020/1021
 1090/1091
 2010/2011
 9011/9018
@@ -998,6 +991,9 @@ frei
 frei
 
 2111
+0706. 1010/1011
+1020/1021
+1030/1031
 
 13
 
@@ -1007,14 +1003,9 @@ EFTA
 Normalansatz
 minus
 
-anwendbarer
-
-Normalansatz
+anwendbarerNormalansatz
 minus
 
-frei
-frei
-frei
 frei
 frei
 frei
@@ -1027,6 +1018,9 @@ frei
 frei
 frei
 5.—
+frei
+frei
+frei
 frei
 frei
 frei
@@ -1054,9 +1048,6 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
-0706. 1010/1011
-1020/1021
-1030/1031
 9011/9018
 9021/9028
 9030/9031
@@ -1091,6 +1082,11 @@ anwendbarer
 2091/2098
 9080/9081
 9090
+0709. 2010/2011
+2090
+3010
+
+frei
 
 14
 
@@ -1100,14 +1096,9 @@ EFTA
 Normalansatz
 minus
 
-anwendbarer
-
-Normalansatz
+anwendbarerNormalansatz
 minus
 
-frei
-frei
-frei
 frei
 frei
 frei
@@ -1130,12 +1121,16 @@ frei
 frei
 frei
 frei
+frei
+frei
 
 Zollkontingent Nr. 152
 
 Zollkontingent Nr. 132
 Zollkontingent Nr. 133
 Zollkontingent Nr. 134
+
+Zollkontingent Nr. 109
 
 632.421.0
 
@@ -1146,12 +1141,6 @@ Tarif-Nr.
 Präferenz-Zollansatz
 EU
 anwendbarer
-
-0709. 2010/2011
-2090
-3010
-
-frei
 
 3011
 4010/4011
@@ -1184,9 +1173,16 @@ frei
 9020
 9090
 
-15
+frei
+
+0712. 2000
 
 frei
+
+3100/3900
+
+15
+
 frei
 frei
 frei
@@ -1197,10 +1193,9 @@ EFTA
 Normalansatz
 minus
 
-anwendbarer
+anwendbarerNormalansatz
+minus
 
-frei
-frei
 frei
 frei
 frei
@@ -1224,11 +1219,8 @@ frei
 frei
 frei
 frei
-
-Normalansatz
-minus
-
-Zollkontingent Nr. 109
+frei
+frei
 
 Zollkontingent Nr. 135
 
@@ -1237,6 +1229,7 @@ Zollkontingent Nr. 110
 essbare Pilze
 
 Zollkontingent Nr. 136
+Zollkontingent Nr. 137
 
 632.421.0
 
@@ -1248,8 +1241,6 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
-0712. 2000
-3100/3900
 9021
 9081/9089
 0713. 1011
@@ -1275,25 +1266,25 @@ anwendbarer
 5099
 6019
 6099
+9029
+9089
+0714. 1090
 
 16
-
-Normalansatz
-minus
-
-frei
-
-frei
 
 Zollkontingente; besondere Bestimmungen
 EFTA
 
-anwendbarer
+Normalansatz
+minus
 
-frei
-frei
+anwendbarerNormalansatz
+minus
+
 10.—
 frei
+frei
+
 –.90
 frei
 frei
@@ -1317,11 +1308,9 @@ frei
 frei
 frei
 frei
-
-Normalansatz
-minus
-
-Zollkontingent Nr. 137
+frei
+frei
+frei
 
 Knoblauch, Tomaten, Kerbel, Rauke, Estragon, Petersilie
 Zollkontingent Nr. 138
@@ -1337,9 +1326,6 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
-9029
-9089
-0714. 1090
 2090
 3090
 4090
@@ -1351,10 +1337,16 @@ anwendbarer
 2290
 3190
 3290
+
+frei
+
 4100/9030
 9090
+
+frei
+
 0804. 1000/5000
-0805. 1000/2000
+0805. 1000/2900
 4000/9000
 0806. 2000
 0807. 1100/1900
@@ -1362,11 +1354,13 @@ anwendbarer
 0808. 1011
 1021/1022
 1031/1032
+3011
+3021/3022
+3031/3032
+4011
 
 17
 
-frei
-frei
 frei
 frei
 
@@ -1380,36 +1374,35 @@ EFTA
 Normalansatz
 minus
 
-anwendbarer
-
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-
-Normalansatz
+anwendbarerNormalansatz
 minus
+
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
 
 Zollkontingent Nr. 153
 Pinienkerne
@@ -1424,10 +1417,6 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
-3011
-3021/3022
-3031/3032
-4011
 4021/4022
 4031/4032
 0809. 1011
@@ -1465,6 +1454,11 @@ frei
 2020/2021
 2030/3022
 4000
+5000
+6000/9098
+0811. 1000
+
+frei
 
 18
 
@@ -1474,15 +1468,14 @@ EFTA
 Normalansatz
 minus
 
-anwendbarer
-
-Normalansatz
+anwendbarerNormalansatz
 minus
 
 frei
 frei
-frei
-frei
+
+10.—
+
 frei
 frei
 frei
@@ -1512,6 +1505,9 @@ Zollkontingent Nr. 112
 Zollkontingent Nr. 141
 Zollkontingent Nr. 142
 
+ohne Zusatz von Zucker oder anderen Süssstoffen, en gros, zur Weiterverarbeitung;
+Zollkontingent Nr. 143
+
 632.421.0
 
 Freihandelsverordnung 1
@@ -1522,14 +1518,8 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
-5000
-6000/9098
-0811. 1000
-
-Normalansatz
-minus
-
-anwendbarer
+2010
+2090
 
 10.—
 
@@ -1541,21 +1531,6 @@ frei
 9090
 
 frei
-
-frei
-frei
-frei
-
-Normalansatz
-minus
-
-frei
-frei
-
-10.—
-
-2010
-2090
 
 0812. 9010
 9080
@@ -1571,13 +1546,26 @@ frei
 9011
 9019/
 0902.4000
+0903. 0000
+0904. 1100/2100
+2200
 
 19
 
 frei
+frei
+frei
+frei
+frei
 
 Zollkontingente; besondere Bestimmungen
 EFTA
+
+Normalansatz
+minus
+
+anwendbarerNormalansatz
+minus
 
 15.—
 26.—
@@ -1596,14 +1584,17 @@ frei
 frei
 frei
 frei
-frei
 
-ohne Zusatz von Zucker oder anderen Süssstoffen, en gros, zur Weiterverarbeitung;
-Zollkontingent Nr. 143
 ohne Zusatz von Zucker oder anderen Süssstoffen, en gros, zur Weiterverarbeitung;
 Zollkontingent Nr. 144
 Zollkontingent Nr. 145
 Zollkontingent Nr. 146
+
+frei
+frei
+frei
+
+Zollkontingent Nr. 147
 
 632.421.0
 
@@ -1615,9 +1606,6 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
-0903. 0000
-0904. 1100/2100
-2200
 0905. 1000/
 0910.1200
 0910. 2000
@@ -1640,6 +1628,10 @@ anwendbarer
 2990
 3090
 4090
+5090
+6090
+9024
+9090
 
 20
 
@@ -1649,31 +1641,16 @@ EFTA
 Normalansatz
 minus
 
-anwendbarer
+frei
+–.60
 
-Normalansatz
+–.50
+
+anwendbarerNormalansatz
 minus
 
 frei
 frei
-
-frei
-
-frei
-frei
-frei
-frei
-frei
-
-frei
-–.60
-
-frei
-frei
-frei
-frei
-–.50
-
 frei
 frei
 frei
@@ -1685,8 +1662,16 @@ frei
 frei
 frei
 frei
-
-Zollkontingent Nr. 147
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
 
 Zollkontingent Nr. 148
 
@@ -1702,10 +1687,6 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
-5090
-6090
-9024
-9090
 1101. 0090
 1102. 2090
 9018
@@ -1729,6 +1710,9 @@ anwendbarer
 1203. 0090
 1204. 0091/0099
 1205. 1031/1039
+1061/1069
+9031/9039
+9061/9069
 
 21
 
@@ -1738,9 +1722,7 @@ EFTA
 Normalansatz
 minus
 
-anwendbarer
-
-Normalansatz
+anwendbarerNormalansatz
 minus
 
 frei
@@ -1751,12 +1733,11 @@ frei
 frei
 frei
 frei
-frei
-frei
-frei
-frei
 5.—
 5.—
+frei
+frei
+frei
 frei
 frei
 frei
@@ -1781,9 +1762,6 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
-1061/1069
-9031/9039
-9061/9069
 1206. 0031/0039
 0061/0069
 1207. 1091/2100
@@ -1809,6 +1787,8 @@ anwendbarer
 9299
 9390
 9490
+9990
+1213. 0010
 
 22
 
@@ -1818,39 +1798,35 @@ EFTA
 Normalansatz
 minus
 
-anwendbarer
-
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-
-frei
-frei
-frei
-frei
-
-Normalansatz
+anwendbarerNormalansatz
 minus
+
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
 
 632.421.0
 
@@ -1862,8 +1838,6 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
-9990
-1213. 0010
 1214. 1090
 9090
 1301. 2000/9080
@@ -1887,6 +1861,9 @@ anwendbarer
 0099
 1506. 0091/0099
 1507. 1090
+1509. 1091
+1099
+9091
 
 23
 
@@ -1896,9 +1873,7 @@ EFTA
 Normalansatz
 minus
 
-anwendbarer
-
-Normalansatz
+anwendbarerNormalansatz
 minus
 
 frei
@@ -1908,8 +1883,6 @@ frei
 frei
 frei
 frei
-frei
-frei
 
 frei
 frei
@@ -1939,9 +1912,12 @@ zu technischen Zwecken
 zu technischen Zwecken
 zu technischen Zwecken
 zu technischen Zwecken
-
 zu technischen Zwecken
 67.—
+
+54.55
+77.75
+54.55
 
 632.421.0
 
@@ -1953,9 +1929,6 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
-1509. 1091
-1099
-9091
 9099
 1515. 9021
 9028/9029
@@ -1981,6 +1954,9 @@ anwendbarer
 0081
 0089
 0092
+0093
+0097
+1520. 0000/
 
 24
 
@@ -1990,14 +1966,9 @@ EFTA
 Normalansatz
 minus
 
-anwendbarer
-
-Normalansatz
+anwendbarerNormalansatz
 minus
 
-54.55
-77.75
-54.55
 77.75
 
 frei
@@ -2036,6 +2007,7 @@ bT
 frei
 bT
 bT
+frei
 frei
 frei
 frei
@@ -2049,9 +2021,9 @@ hydriertes Rizinusöl (sog. Opalwachs)
 zu technischen Zwecken
 zu technischen Zwecken
 
-5.—
-
 zu technischen Zwecken
+5.—
+40.—
 
 632.421.0
 
@@ -2063,9 +2035,6 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
-0093
-0097
-1520. 0000/
 1522.0000
 1601. 0011
 
@@ -2085,29 +2054,27 @@ frei
 3910
 4910
 
+1704. 1010/9031
+9032
+9041/9093
+1801. 0000
+1803. 1000/
+
+25
+
 Normalansatz
 minus
 
-anwendbarer
+anwendbarerNormalansatz
+minus
 
 frei
 
 frei
-
-frei
-frei
-
-1704. 1010/9031
-9032
 
 bT
 bT
-
-40.—
-
-Zollkontingent Nr. 301
-
-frei
+bT
 
 Zollkontingent Nr. 301
 
@@ -2118,13 +2085,10 @@ frei
 frei
 frei
 
-1604. 1100/
-1605.6900
-1702. 5000
-9024
+frei
+frei
 
-Normalansatz
-minus
+Zollkontingent Nr. 301
 
 frei
 
@@ -2133,8 +2097,10 @@ frei
 5011
 5091
 1603. 0000
-
-25
+1604. 1100/
+1605.6900
+1702. 5000
+9024
 
 Zollkontingente; besondere Bestimmungen
 EFTA
@@ -2143,19 +2109,21 @@ EFTA
 25.—
 25.—
 25.—
+40.—
+40.—
 
 Coppa; Zollkontingent Nr. 301
 
-40.—
-40.—
-Extrakte und Säfte von Fleisch von Walen, von Fischen, von Krebstieren, Weichtieren oder
-anderen wirbellosen Wassertieren
+Extrakte und Säfte von Fleisch von Walen, von Fischen, von Krebstieren, Weichtieren
+oder anderen wirbellosen Wassertieren
 
 frei
 frei
 frei
 bT
 bT
+bT
+frei
 
 nicht zu Futterzwecken
 
@@ -2169,9 +2137,6 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
-9041/9093
-1801. 0000
-1803. 1000/
 1805.0000
 1806. 1010/9069
 1901. 1011/9096
@@ -2194,6 +2159,9 @@ anwendbarer
 9020
 9092
 9098
+2002. 1010
+1020
+9010/9029
 
 26
 
@@ -2203,64 +2171,63 @@ EFTA
 Normalansatz
 minus
 
-anwendbarer
-
-bT
-
-bT
-frei
-
-frei
-bT
-bT
-frei
-bT
-frei
-bT
-bT
-bT
-bT
-bT
-frei
-4.80
-
-frei
-bT
-bT
-frei
-bT
-frei
-bT
-bT
-bT
-bT
-bT
-frei
-4.80
-
-bT
-
-bT
-
-bT
-bT
-frei
-bT
-
-bT
-bT
-frei
-bT
-frei
-frei
-frei
-frei
-
-frei
-frei
-
-Normalansatz
+anwendbarerNormalansatz
 minus
+
+frei
+bT
+bT
+frei
+bT
+frei
+bT
+bT
+bT
+bT
+bT
+frei
+4.80
+
+frei
+bT
+bT
+frei
+bT
+frei
+bT
+bT
+bT
+bT
+bT
+frei
+4.80
+
+bT
+
+bT
+
+bT
+bT
+frei
+bT
+
+bT
+bT
+frei
+bT
+frei
+frei
+frei
+frei
+2.50
+4.50
+frei
+
+frei
+frei
+2.50
+4.50
+frei
 
 Getreidekörner, gebrochen und zubereitet für die Herstellung von Cornflakes und
 dergleichen
@@ -2277,10 +2244,10 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
-2002. 1010
-1020
-9010/9029
 2003. 1000
+
+frei
+
 9010/9090
 2004. 1012
 1014
@@ -2289,13 +2256,25 @@ anwendbarer
 9011
 9012
 9013
-frei
 9018
+
+frei
+17.50
+
 9039
 9041
 9042
 9043
 9049
+
+frei
+24.50
+
+bT
+bT
+bT
+bT
+
 9069
 2005. 2011/2012
 4090
@@ -2304,25 +2283,18 @@ frei
 8000
 9911
 
+frei
+frei
+17.50
+
+9939
+9941
+
+24.50
+
 27
 
-2.50
-4.50
-frei
-frei
 bT
-bT
-bT
-bT
-
-17.50
-
-frei
-24.50
-bT
-frei
-frei
-17.50
 
 Zollkontingente; besondere Bestimmungen
 EFTA
@@ -2330,14 +2302,10 @@ EFTA
 Normalansatz
 minus
 
-anwendbarer
-
-Normalansatz
+anwendbarerNormalansatz
 minus
 
-2.50
-4.50
-frei
+Zollkontingent Nr. 150
 frei
 frei
 bT
@@ -2360,13 +2328,14 @@ bT
 frei
 frei
 17.50
-
-Zollkontingent Nr. 150
-
-Artischocken
+17.50
+24.50
 
 Artischocken
 
+Artischocken
+
+Kapern und Artischocken
 Kapern und Artischocken
 
 632.421.0
@@ -2379,8 +2348,6 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
-9939
-9941
 9969
 2006. 0010
 0020
@@ -2407,10 +2374,11 @@ anwendbarer
 9711
 9799
 9911
+9919
+9996
+9997
 
 28
-
-24.50
 
 frei
 frei
@@ -2433,10 +2401,9 @@ EFTA
 Normalansatz
 minus
 
-anwendbarer
+anwendbarerNormalansatz
+minus
 
-17.50
-24.50
 24.50
 frei
 frei
@@ -2461,11 +2428,9 @@ frei
 frei
 8.—
 frei
-
-Normalansatz
-minus
-
-Kapern und Artischocken
+13.—
+frei
+20.—
 
 geröstete Erdnüsse
 
@@ -2479,9 +2444,6 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
-9919
-9996
-9997
 9998
 2009. 1110
 1120
@@ -2508,6 +2470,9 @@ anwendbarer
 9029
 9061/9069
 9098/9099
+2101. 1100
+1211
+1219
 
 29
 
@@ -2516,17 +2481,19 @@ frei
 6.—
 14.—
 
+frei
+bT
+frei
+
 Zollkontingente; besondere Bestimmungen
 EFTA
 
 Normalansatz
 minus
 
-anwendbarer
+anwendbarerNormalansatz
+minus
 
-13.—
-frei
-20.—
 frei
 frei
 35.—
@@ -2553,9 +2520,9 @@ frei
 13.—
 frei
 frei
-
-Normalansatz
-minus
+frei
+bT
+frei
 
 eingedickt
 
@@ -2569,9 +2536,6 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
-2101. 1100
-1211
-1219
 1291
 1299
 2011
@@ -2597,16 +2561,33 @@ anwendbarer
 9010
 9021/9023
 
-30
+frei
+frei
+frei
+frei
+bT
+bT
+bT
+frei
+frei
+bT
+
+9024
+9029
+9030
 
 frei
+frei
+frei
+
+30
+
 bT
 frei
 bT
 frei
 bT
 frei
-bT
 frei
 frei
 frei
@@ -2614,17 +2595,6 @@ frei
 frei
 frei
 frei
-frei
-frei
-frei
-frei
-frei
-bT
-bT
-bT
-frei
-frei
-bT
 
 Zollkontingente; besondere Bestimmungen
 EFTA
@@ -2632,14 +2602,9 @@ EFTA
 Normalansatz
 minus
 
-anwendbarer
-
-Normalansatz
+anwendbarerNormalansatz
 minus
 
-frei
-bT
-frei
 bT
 frei
 bT
@@ -2664,6 +2629,9 @@ bT
 frei
 frei
 bT
+frei
+frei
+frei
 
 andere als gefärbte oder aromatisierte Zuckersirupe
 
@@ -2677,31 +2645,20 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
-9024
-9029
-9030
 9040
 9050
 9060/9096
 9099
 2201. 1000/9000
 2202. 1000
-9031
-9032
-9090
-2203. 0010/0039
+9100
+9931
+9932
+9990
+2203.0010/0039
 2204. 1000
 2121
 
-frei
-frei
-frei
-frei
-bT
-bT
-frei
-frei
-frei
 frei
 frei
 frei
@@ -2711,23 +2668,35 @@ frei
 frei
 8.50
 
-2921/2922
+2221/2222
 
 frei
 
-2941/2942
-2950
+2241/2242
+2250
+
+8.50
+
+2923/2924
+
+frei
+
+2943/2944
+2960
 
 8.50
 
 3000
-2205. 1010/9020
-2207. 1000/2000
-
-frei
-frei
 
 31
+
+frei
+bT
+bT
+frei
+frei
+frei
+frei
 
 Zollkontingente; besondere Bestimmungen
 EFTA
@@ -2735,19 +2704,18 @@ EFTA
 Normalansatz
 minus
 
-anwendbarer
+anwendbarerNormalansatz
+minus
 
 frei
-frei
-frei
-frei
 bT
 bT
+frei
 frei
 frei
 frei
 4.—
-7. —
+7.—
 frei
 frei
 65.—
@@ -2759,9 +2727,6 @@ frei
 frei
 frei
 
-Normalansatz
-minus
-
 Pfirsich-, Heidelbeer-, Brombeer- und Stachelbeersaft, mit Wasser verdünnt
 Pfirsich-, Heidelbeer-, Brombeer- und Stachelbeersaft, mit Wasser verdünnt
 
@@ -2770,6 +2735,9 @@ Beschreibung im Anhang 3
 Portwein, innerhalb des Zollkontingents Nr. 115 und gemäss Beschreibung im Anhang 3
 andere Süssweine, Weinspezialitäten und Mistellen (gilt nur für Erzeugnisse im Sinne von
 Anhang 7 des Abkommens)
+Retsina (griechischer Weisswein), innerhalb des Zollkontingents Nr. 116 und gemäss
+Beschreibung im Anhang 3
+gilt nur für Erzeugnisse im Sinne von Anhang 7 des Abkommens
 Retsina (griechischer Weisswein), innerhalb des Zollkontingents Nr. 116 und gemäss
 Beschreibung im Anhang 3
 gilt nur für Erzeugnisse im Sinne von Anhang 7 des Abkommens
@@ -2784,6 +2752,8 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
+2205. 1010/9020
+2207. 1000/2000
 2208. 2011/7000
 9010/9022
 9099
@@ -2808,10 +2778,11 @@ anwendbarer
 5090
 6090
 9019
-9029
 
 32
 
+frei
+frei
 frei
 frei
 frei
@@ -2823,36 +2794,35 @@ EFTA
 Normalansatz
 minus
 
-anwendbarer
-
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-
-Normalansatz
+anwendbarerNormalansatz
 minus
+
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
 
 632.421.0
 
@@ -2864,6 +2834,7 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
+9029
 2307. 0000
 2308. 0090
 2309. 1010
@@ -2878,7 +2849,7 @@ anwendbarer
 2403. 9100/9940
 2501. 0010/
 2905.4200
-2905. 4300
+2905.4300
 4400/
 3407.0000
 3501. 1010/1090
@@ -2888,7 +2859,6 @@ anwendbarer
 9099
 3502. 2000
 9000
-3503. 0000/
 
 33
 
@@ -2900,43 +2870,42 @@ EFTA
 Normalansatz
 minus
 
-anwendbarer
-
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-
-frei
-bT
-
-frei
-bT
-
-frei
-bT
-frei
-bT
-frei
-bT
-
-frei
-
-frei
-
-frei
-frei
-
-Normalansatz
+anwendbarerNormalansatz
 minus
+
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+
+frei
+bT
+
+frei
+bT
+
+frei
+bT
+frei
+bT
+frei
+bT
+
+frei
+
+frei
+
+frei
+frei
 
 Zollkontingent Nr. 32
 
@@ -2950,6 +2919,7 @@ Präferenz-Zollansatz
 EU
 anwendbarer
 
+3503. 0000/
 3504.0000
 3505. 2090
 3506. 1000/
@@ -2978,7 +2948,8 @@ minus
 
 frei
 
-anwendbarer
+anwendbarerNormalansatz
+minus
 
 frei
 frei
@@ -3003,9 +2974,6 @@ frei
 frei
 
 frei
-
-Normalansatz
-minus
 
 632.421.0
 
@@ -3035,8 +3003,8 @@ Bezeichnung der Ware
 den Einzelverkauf, in luftdicht verschlossenen
 Behältnissen
 ex 0210.1191
-Schinken und Stücke davon, nicht ausgebeint,
-von Tieren der Schweinegattung, ausgenommen
+Schinken und Stücke davon, nicht ausgebeint, von
+Tieren der Schweinegattung, ausgenommen
 Wildschwein, gesalzen oder in Salzlake,
 getrocknet oder geräuchert
 ex 0210.1991
@@ -3049,46 +3017,60 @@ Fleisch von Tieren der Rindviehgattung,
 getrocknet
 Unterlagen von Kernobst (Sämlinge,
 Pflänzlinge):
+–
+veredelt, mit nackten Wurzeln
 0602.2011
-– veredelt, mit nackten Wurzeln
 0602.2019
-– veredelt, mit Wurzelballen
-– nicht veredelt, mit nackten Wurzeln
+–
+veredelt, mit Wurzelballen
 0602.2021
+–
+nicht veredelt, mit nackten Wurzeln
+–
+nicht veredelt, mit Wurzelballen
 0602.2029
-– nicht veredelt, mit Wurzelballen
 Unterlagen von Steinobst (Sämlinge,
 Pflänzlinge):
+–
+veredelt, mit nackten Wurzeln
 0602.2031
-– veredelt, mit nackten Wurzeln
 0602.2039
-– veredelt, mit Wurzelballen
-– nicht veredelt, mit nackten Wurzeln
+–
+veredelt, mit Wurzelballen
 0602.2041
+–
+nicht veredelt, mit nackten Wurzeln
+–
+nicht veredelt, mit Wurzelballen
 0602.2049
-– nicht veredelt, mit Wurzelballen
 Bäume, Sträucher und Stauden von geniessbaren
 Fruchtarten mit nackten Wurzeln:
+–
+von Kernobst
 0602.2071
-– von Kernobst
 0602.2072
-– von Steinobst
+–
+von Steinobst
 Bäume, Sträucher und Stauden von geniessbaren
 Fruchtarten mit Wurzelballen:
-– von Kernobst
+–
+von Kernobst
 0602.2081
-– Steinobst
 0602.2082
+–
+Steinobst
+Nelken, geschnitten, zu Binde- oder Zierzwecken,
 0603.1210
-Nelken, geschnitten, zu Binde- oder Zierzwecken, frisch, vom 1. Mai bis 25. Oktober
+frisch, vom 1. Mai bis 25. Oktober
 0603.1110
-Rosen, geschnitten, zu Binde- oder Zierzwecken, frisch, vom 1. Mai bis 25. Oktober
+Rosen, geschnitten, zu Binde- oder Zierzwecken,
+frisch, vom 1. Mai bis 25. Oktober
 Blüten und Blütenknospen (ausser Nelken und
-Rosen), geschnitten, zu Binde- oder Zierzwecken, vom 1. Mai bis 25. Oktober:
-– verholzend
+Rosen), geschnitten, zu Binde- oder Zierzwecken,
+vom 1. Mai bis 25. Oktober:
+–
+verholzend
 0603.1911
-0603.1310
-– andere als verholzend
 
 Umfang des
 Zollkontingents
@@ -3102,8 +3084,9 @@ Zollkontingents
 1 000 t netto
 
 Bereinigt gemäss Anhang 3 Ziff. 10 der V vom 22. Juni 2011 über die Änderung des
-Zolltarifs (AS 2011 3331) und Ziff. I Abs. 2 der V vom 14. Juni 2013, in Kraft seit
-1. Juli 2013 (AS 2013 1879).
+Zolltarifs (AS 2011 3331), Ziff. I Abs. 2 der V vom 14. Juni 2013 (AS 2013 1879) und
+Anhang 3 Ziff. 7 der V vom 10. Juni 2016 über die Änderung des Zolltarifs, in Kraft seit
+1. Jan. 2017 (AS 2016 2445).
 
 35
 
@@ -3113,61 +3096,7 @@ Nr. des
 Tarif-Nr.
 Zollkontingents
 
-Zolltarife
-
-Bezeichnung der Ware
-
-Umfang des
-Zollkontingents
-
-Tomaten, frisch oder gekühlt:
-– Cherry-Tomaten (Kirschentomaten):
-vom 21. Oktober bis 30. April
-– Peretti-Tomaten (längliche Form):
-vom 21. Oktober bis 30. April
-– andere Tomaten mit einem Durchmesser von
-80 mm und mehr (sog. Fleischtomaten):
-vom 21. Oktober bis 30. April
-– andere: vom 21. Oktober bis 30. April
-Eisbergsalat ohne Umblatt: vom 1. Januar bis
-Ende Februar
-Witloof-Zichorie, frisch oder gekühlt:
-vom 21. Mai bis 30. September
-Auberginen, frisch oder gekühlt:
-vom 16. Oktober bis 31. Mai
-Zucchetti (einschliesslich Zucchettiblüten),
-frisch oder gekühlt:
-vom 31. Oktober bis 19. April
-Aprikosen, frisch:
-– in offener Packung:
-vom 1. September bis 30. Juni
-– in anderer Verpackung:
-vom 1. September bis 30. Juni
-Erdbeeren, frisch,
-vom 1. September bis 14. Mai
-Portwein (Qualitätswein aus dem bestimmten
-Anbaugebiet Porto in Portugal im Sinne der
-Verordnung (EWG) Nr. 823/87), in Behältnissen
-mit einem Fassungsvermögen bis 2 l
-Retsina (Tafelwein im Sinne der gemeinschaftlichen Rechtsvorschriften (Art. 17 und Anh. I
-der Verordnung EWG Nr. 822/87),
-in Behältnissen mit einem Fassungsvermögen:
-– von nicht mehr als 2 l
-– von mehr als 2 l:
-– – von mehr als 13 % vol
-– – von nicht mehr als 13 % vol
-Pferde, lebend (ausser reinrassigen Zuchttieren
-und zum Schlachten)
-Brüste von Hühnern, gefroren
-Stücke und Schlachtnebenprodukte von
-Hühnern, auch Leber, ohne Brüste, gefroren
-Brüste von Truthühnern, gefroren
-Stücke und Schlachtnebenprodukte von
-Truthühnern, auch Leber, ohne Brüste, gefroren
-Enten, nicht in Stücke zerteilt, gefroren
-
-10 000 t netto
-
+0603.1310
 0603.1410
 0603.1510
 0603.1918
@@ -3210,11 +3139,13 @@ Enten, nicht in Stücke zerteilt, gefroren
 116
 
 ex 2204.2121
+ex 2204.2221
+ex 2204.2222
 
 119
 
-ex 2204.2921
-ex 2204.2922
+ex 2204.2923
+ex 2204.2924
 0101.2991
 
 120
@@ -3224,16 +3155,74 @@ ex 2204.2922
 0207.1491
 
 122
-123
 
 0207.2781
-0207.2791
-
-124
-
-0207.4210
 
 36
+
+Zolltarife
+
+Bezeichnung der Ware
+
+–
+
+Umfang des
+Zollkontingents
+
+andere als verholzend
+
+Tomaten, frisch oder gekühlt:
+–
+Cherry-Tomaten (Kirschentomaten):
+vom 21. Oktober bis 30. April
+–
+Peretti-Tomaten (längliche Form):
+vom 21. Oktober bis 30. April
+–
+andere Tomaten mit einem Durchmesser von 80 mm und mehr (sog. Fleischtomaten):
+vom 21. Oktober bis 30. April
+–
+andere: vom 21. Oktober bis 30. April
+Eisbergsalat ohne Umblatt: vom 1. Januar bis
+Ende Februar
+Witloof-Zichorie, frisch oder gekühlt:
+vom 21. Mai bis 30. September
+Auberginen, frisch oder gekühlt:
+vom 16. Oktober bis 31. Mai
+Zucchetti (einschliesslich Zucchettiblüten), frisch
+oder gekühlt:
+vom 31. Oktober bis 19. April
+Aprikosen, frisch:
+–
+in offener Packung:
+vom 1. September bis 30. Juni
+–
+in anderer Verpackung:
+vom 1. September bis 30. Juni
+Erdbeeren, frisch,
+vom 1. September bis 14. Mai
+Portwein (Qualitätswein aus dem bestimmten
+Anbaugebiet Porto in Portugal im Sinne der
+Verordnung (EWG) Nr. 823/87), in Behältnissen
+mit einem Fassungsvermögen bis 2 l
+Retsina (Tafelwein im Sinne der gemeinschaftlichen Rechtsvorschriften (Art. 17 und Anh. I der
+Verordnung EWG Nr. 822/87), in Behältnissen
+mit einem Fassungsvermögen:
+– von nicht mehr als 2 l
+– von mehr als 2 l, jedoch nicht mehr als 10 l:
+– – von mehr als 13 % vol
+– – von nicht mehr als 13 % vol
+– andere:
+– – von mehr als 13 % vol
+– – von nicht mehr als 13 % vol
+Pferde, lebend (ausser reinrassigen Zuchttieren
+und zum Schlachten)
+Brüste von Hühnern, gefroren
+Stücke und Schlachtnebenprodukte von
+Hühnern, auch Leber, ohne Brüste, gefroren
+Brüste von Truthühnern, gefroren
+
+10 000 t netto
 
 2 000 t netto
 2 000 t netto
@@ -3250,8 +3239,6 @@ ex 2204.2922
 2100 t netto
 1 200 t netto
 800 t netto
-600 t netto
-700 t netto
 
 632.421.0
 
@@ -3263,55 +3250,19 @@ Zollkontingents
 
 Bezeichnung der Ware
 
-125
+123
 
-Fettlebern, frisch oder gekühlt
-– von Enten
-– von Gänsen
-Stücke und Schlachtnebenprodukte,
-ohne Fettleber, gefroren
-– von Enten
-– von Gänsen
-– von Perlhühnern
-Fleisch und geniessbare Schlachtnebenprodukte
-von Kaninchen oder Hasen, frisch, gekühlt oder
-gefroren
-Fleisch und geniessbare Schlachtnebenprodukte
-von Wild, ausser von Hasen und Wildschweinen, frisch, gekühlt oder gefroren
-Vogeleier in der Schale, zum Konsum
-– frisch:
-– – von Geflügel der Gattung Gallus
-domesticus
-– – andere
-– haltbar gemacht oder gekocht
-Akazienhonig
-Natürlicher Honig, ausser Akazienhonig
-Einmachgurken mit einer Länge von mehr als
-6 cm, jedoch nicht mehr als 12 cm, frisch oder
-gekühlt, vom 21. Oktober bis 14. April
-Einmachgurken mit einer Länge von mehr als
-6 cm, jedoch nicht mehr als 12 cm, frisch oder
-gekühlt, vom 15. April bis 20. Oktober
-Cornichons, frisch oder gekühlt
-Peperoni, frisch oder gekühlt, vom 1. April bis
-31. Oktober
-Gemüse und Gemüsemischungen, vorläufig
-haltbar gemacht (z.B. durch Schwefeldioxid
-oder in Wasser mit Zusatz von Salz, Schwefeldioxid oder anderen vorläufig konservierenden
-Stoffen), jedoch in diesem Zustand zum
-unmittelbaren Genuss nicht geeignet
-Speisezwiebeln, getrocknet, auch in Stücke oder
-Scheiben geschnitten, oder anders zerkleinert
-oder in Pulverform, aber nicht weiter zubereitet
-Erbsen [Pisum sativum], trocken, ausgelöst,
-ganz und unbearbeitet, zu Futterzwecken
-Erbsen [Pisum sativum], trocken, ausgelöst,
-ganz und unbearbeitet, nicht zu Futterzwecken
-und nicht zur Herstellung von Bier
-Pflaumen (einschliesslich Zwetschgen), frisch,
-in offener Packung, vom 1. Juli bis
-30. September
-Erdbeeren, frisch, vom 15. Mai bis 31. August
+0207.2791
+
+124
+
+0207.4210
+
+Stücke und Schlachtnebenprodukte von
+Truthühnern, auch Leber, ohne Brüste, gefroren
+Enten, nicht in Stücke zerteilt, gefroren
+
+125
 
 0207.4300
 0207.5300
@@ -3368,17 +3319,66 @@ ex 0409.0000
 
 0713.1019
 
-140
-
-0809.4013
-
-141
-
-0810.1011
+Fettlebern, frisch oder gekühlt
+–
+von Enten
+–
+von Gänsen
+Stücke und Schlachtnebenprodukte,
+ohne Fettleber, gefroren
+–
+von Enten
+–
+von Gänsen
+–
+von Perlhühnern
+Fleisch und geniessbare Schlachtnebenprodukte
+von Kaninchen oder Hasen, frisch, gekühlt oder
+gefroren
+Fleisch und geniessbare Schlachtnebenprodukte
+von Wild, ausser von Hasen und Wildschweinen,
+frisch, gekühlt oder gefroren
+Vogeleier in der Schale, zum Konsum
+–
+frisch:
+–
+– von Geflügel der Gattung Gallus
+domesticus
+–
+– andere
+–
+haltbar gemacht oder gekocht
+Akazienhonig
+Natürlicher Honig, ausser Akazienhonig
+Einmachgurken mit einer Länge von mehr als
+6 cm, jedoch nicht mehr als 12 cm, frisch oder
+gekühlt, vom 21. Oktober bis 14. April
+Einmachgurken mit einer Länge von mehr als
+6 cm, jedoch nicht mehr als 12 cm, frisch oder
+gekühlt, vom 15. April bis 20. Oktober
+Cornichons, frisch oder gekühlt
+Peperoni, frisch oder gekühlt, vom 1. April bis
+31. Oktober
+Gemüse und Gemüsemischungen, vorläufig
+haltbar gemacht (z.B. durch Schwefeldioxid oder
+in Wasser mit Zusatz von Salz, Schwefeldioxid
+oder anderen vorläufig konservierenden Stoffen),
+jedoch in diesem Zustand zum
+unmittelbaren Genuss nicht geeignet
+Speisezwiebeln, getrocknet, auch in Stücke oder
+Scheiben geschnitten, oder anders zerkleinert oder
+in Pulverform, aber nicht weiter zubereitet
+Erbsen [Pisum sativum], trocken, ausgelöst, ganz
+und unbearbeitet, zu Futterzwecken
+Erbsen [Pisum sativum], trocken, ausgelöst, ganz
+und unbearbeitet, nicht zu Futterzwecken und
+nicht zur Herstellung von Bier
 
 Umfang des
 Zollkontingents
 
+600 t netto
+700 t netto
 20 t netto
 100 t netto
 
@@ -3397,8 +3397,6 @@ Zollkontingents
 100 t netto
 1 000 t netto
 1 000 t netto
-600 t netto
-200 t netto
 
 37
 
@@ -3408,6 +3406,8 @@ Nr. des
 Tarif-Nr.
 Zollkontingents
 
+140
+141
 142
 143
 
@@ -3427,19 +3427,22 @@ Zollkontingents
 
 38
 
-0810.2011
+0809.4013
 
 Zolltarife
 
 Bezeichnung der Ware
 
-Himbeeren, frisch, vom 1. Juni bis
-14. September
+Pflaumen (einschliesslich Zwetschgen), frisch, in
+offener Packung, vom 1. Juli bis 30. September
+0810.1011
+Erdbeeren, frisch, vom 15. Mai bis 31. August
+0810.2011
+Himbeeren, frisch, vom 1. Juni bis 14. September
 ex 0811.1000
 Erdbeeren, nicht gekocht oder in Wasser oder
-Dampf gekocht, gefroren, ohne Zusatz von
-Zucker oder anderen Süssstoffen, en gros, zur
-Weiterverarbeitung
+Dampf gekocht, gefroren, ohne Zusatz von Zucker
+oder anderen Süssstoffen, en gros, zur Weiterverarbeitung
 ex 0811.2090
 Himbeeren, Brombeeren, Maulbeeren, Loganbeeren, Johannisbeeren und Stachelbeeren, nicht
 gekocht oder in Wasser oder Dampf gekocht,
@@ -3479,14 +3482,16 @@ Coppa, Blasenschinken und Lachsschinken
 Cotechini, Mortadelle, Salami, Salamini,
 Zamponi
 1601.0021
-Andere Würste von Tieren der Pferde-, Rindvieh-, Schweine-, Schaf- und Ziegengattung,
-ausgenommen von Wildschweinen
+Andere Würste von Tieren der Pferde-, Rindvieh-,
+Schweine-, Schaf- und Ziegengattung, ausgenommen von Wildschweinen
 ex 1602.4910
 Coppa
 
 Umfang des
 Zollkontingents
 
+600 t netto
+200 t netto
 250 t netto
 1 000 t netto
 
