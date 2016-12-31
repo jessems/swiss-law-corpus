@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII D/12/3"
 title: "Verordnung über die Gebühren im Strassenverkehr und in der Schifffahrt"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/36499/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/36502/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7272"
 format: "pdf"
 ---
@@ -13,19 +13,17 @@ VII D/12/3
 Verordnung über die Gebühren im Strassenverkehr und
 in der Schifffahrt
 (Strassen- und Schifffahrtsgebührenverordnung, StrGebV)
-Vom 17. November 2015 (Stand 1. Januar 2016)
+Vom 17. November 2015 (Stand 1. Januar 2017)
 
 Der Regierungsrat,
-gestützt auf Artikel 11 Absatz 2 des Einführungsgesetzes zum Bundesgesetz über den Strassenverkehr 1) und Artikel 8 des Einführungsgesetzes zum
-Bundesgesetz über die Binnenschifffahrt2),
+gestützt auf Artikel 11 Absatz 2 des Einführungsgesetzes zum Bundesgesetz
+über den Strassenverkehr1) und Artikel 8 des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt 2),
 verordnet:
 
 1. Allgemeines
 Art. 1
 
 Grundsätze
-
-1
 
 Die Gebühren haben die Kosten für die Dienstleistungen im Zusammenhang mit dem Strassenverkehr und der Schifffahrt zu decken.
 2
@@ -36,15 +34,16 @@ Der Gebührenpflicht unterliegen die in dieser Verordnung aufgeführten
 Dienstleistungen des Strassenverkehrs- und Schifffahrtsamts.
 4
 Invalide sind von der Bezahlung von Prüfungsgebühren und Abklärungen
-für die Verkehrszulassung befreit, nicht aber von den Gebühren für Ausweise und Bewilligungen.
+für die Verkehrszulassung befreit, nicht aber von den Gebühren für Ausweise
+und Bewilligungen.
+1
+
 Art. 2
 
 Prüfungsgebühren
 
-1
-
 Die Gebühren für die Prüfung von Fahrzeugführerinnen und -führern sowie
-von Fahrzeugen bemessen sich nach dem für die entsprechende Dienstleis tung nötigen Zeitaufwand.
+von Fahrzeugen bemessen sich nach dem für die entsprechende Dienstleistung nötigen Zeitaufwand.
 2
 Das Strassenverkehrs- und Schifffahrtsamt legt den entsprechenden
 Norm-Zeitaufwand für die Dienstleistungen fest und macht eine Zusammenstellung derselben in der jeweils geltenden Fassung in angemessener Weise
@@ -58,6 +57,7 @@ Führerprüfungen:
 b.
 Fahrzeugprüfungen:
 158 Fr.
+1
 
 1)
 2)
@@ -74,14 +74,12 @@ Art. 3
 
 Anderweitige Gebühren
 
+Für Expertisen, Bescheinigungen, aufwändigere Abklärungen, Kanzleiarbeiten sowie ausserhalb des Strassenverkehrs- und Schifffahrtsamts erbrachte Dienstleistungen beträgt der Stundenansatz 120 Franken.
 1
 
-Für Expertisen, Bescheinigungen, aufwändigere Abklärungen, Kanzleiarbeiten sowie ausserhalb des Strassenverkehrs- und Schifffahrtsamts erbrachte Dienstleistungen beträgt der Stundenansatz 120 Franken.
 Art. 4
 
 Zahlungsmodalität, Fälligkeit
-
-1
 
 Gebühren werden durch Barzahlung einkassiert.
 2
@@ -89,11 +87,11 @@ Das Strassenverkehrs- und Schifffahrtsamt entscheidet über die Zulassung
 anderer Zahlungsarten.
 3
 Die Fälligkeit bei Bezahlung mit Rechnung tritt innert 30 Tagen seit Zustellung der Rechnung ein.
+1
+
 Art. 5
 
 Säumigkeit, Mahnwesen
-
-1
 
 Säumige Gebührenschuldner werden unter Ansetzung einer Nachfrist gemahnt. Nach Ablauf der zweiten Nachfrist werden, wo das Bundesrecht es
 zulässt, die Kontrollschilder eingezogen und die Betreibung unter Kostenfolge eingeleitet.
@@ -101,15 +99,16 @@ zulässt, die Kontrollschilder eingezogen und die Betreibung unter Kostenfolge e
 Für die Ausstellung der zweiten Mahnung ist vom Schuldner eine Mahngebühr von 30 Franken geschuldet.
 3
 Weitere Dienstleistungen des Strassenverkehrs- und Schifffahrtsamts werden erst nach Begleichung des geschuldeten Betrags und nur gegen Barzahlung erbracht.
+1
+
 Art. 6
 
 Verjährung
 
+Ansprüche aus dieser Verordnung verjähren innert drei Jahren seit der Fälligkeit der Gebührenforderung.
 1
 
-Ansprüche aus dieser Verordnung verjähren innert drei Jahren seit der Fälligkeit der Gebührenforderung.
 Art. 7
-1
 
 Barauslagen, Kostenvorschuss
 
@@ -119,6 +118,7 @@ Das Strassenverkehrs- und Schifffahrtsamt kann von einer Person, welche
 eine Dienstleistung beansprucht, einen Vorschuss für die aufzuerlegenden
 Gebühren erheben, wenn sie mit der Bezahlung von rechtskräftig geschuldeten Abgaben im Verzug ist oder der begründete Verdacht besteht, dass
 die Gebühr nicht bezahlt wird.
+1
 
 2
 
@@ -127,8 +127,6 @@ VII D/12/3
 Art. 8
 
 Führerausweise
-
-1
 
 Für das Ausstellen von Führerausweisen werden folgende Gebühren erhoben:
 a.
@@ -147,14 +145,13 @@ e.
 Internationaler Führerausweis:
 40 Fr.
 f.
-Umschreiben ausländischer Führerausweis inklusive Gesuchs- und
-Ausweisprüfung:
+Umschreiben ausländischer Führerausweis inklusive Gesuchs- und Ausweisprüfung:
 100 bis 400 Fr.
+1
+
 Art. 9
 
 Führerprüfungen
-
-1
 
 Für das Durchführen von Führerprüfungen werden folgende Gebühren erhoben:
 a.
@@ -168,11 +165,11 @@ Einzelprüfung:
 b.
 Bestätigung bestandene Führerprüfung:
 30 Fr.
+1
+
 Art. 10
 
 Fahrzeugausweise
-
-1
 
 Für das Ausstellen von Fahrzeugausweisen werden folgende Gebühren erhoben:
 a.
@@ -215,6 +212,7 @@ Versicherungswechsel je Ausweis:
 Für den Export von Fahrzeugen, für Motorfahrräder und für Tagesschilder
 werden Versicherungsprämien erhoben, die sich nach der bevorschussten
 Haftpflichtversicherungsprämie richten.
+1
 
 3
 
@@ -223,10 +221,7 @@ Art. 11
 
 Fahrzeugprüfungen
 
-1
-
-Für das Prüfen von Fahrzeugen werden neben der allgemeinen Gebühr
-gemäss Artikel 2 Absatz 3 Buchstabe b folgende Gebühren erhoben:
+Für das Prüfen von Fahrzeugen werden neben der allgemeinen Gebühr gemäss Artikel 2 Absatz 3 Buchstabe b folgende Gebühren erhoben:
 a.
 Verarbeitung ausserkantonale Fahrzeugprüfung:
 20 Fr.
@@ -234,14 +229,15 @@ b.
 Zuschlag dezentrale Fahrzeugprüfung:
 15 Fr.
 c.
-Ermitteln Berechtigung für einen ökologischen Rabatt bei fehlender
-Energieeffizienzkategorie für Personenwagen:
+Ermitteln Berechtigung für einen ökologischen Rabatt
+bei fehlender Energieeffizienzkategorie für Personenwagen:
 30 Fr.
 d.
 Kontrolle und Erfassung Prüfbericht bei Selbstabnahme:
 25 Fr.
 e.
-Kontrolle und Erfassung Anhängerkupplung bei Selbstabnahme: 20 Fr.
+Kontrolle und Erfassung Anhängerkupplung bei Selbstabnahme:
+20 Fr.
 2
 Für Amtshandlungen ausserhalb der üblichen Bearbeitungsfristen oder
 Terminvereinbarungen wird ein Dringlichkeitszuschlag von 20 Franken bis
@@ -249,8 +245,9 @@ zur vollen Grundgebühr berechnet.
 3
 Bei Nichterscheinen oder verspäteter Abmeldung ist die entsprechende
 Gebühr als Ausbleibegebühr zu entrichten.
-Art. 12
 1
+
+Art. 12
 
 Kontrollschilder
 
@@ -286,8 +283,8 @@ Verlängerung Deponierung um ein Jahr:
 f.
 Übertragung weisser Kontrollschilder von Motorfahrzeugen:
 1.
-unter Ehepartnern oder innerhalb eingetragener Partnerschaften,
-ausgenommen bei Todesfall:
+unter Ehepartnern oder innerhalb eingetragener
+Partnerschaften, ausgenommen bei Todesfall:
 100 Fr.
 2.
 ein- bis dreistellige Kontrollschilder:
@@ -301,20 +298,22 @@ Motorradschilder:
 g.
 Kontrollschilder Spezialserie:
 50 bis 10 000 Fr.
-h.
-Kaution für Tagesschilder:
-100 bis 500 Fr.
-i.
-Ausschreibung im automatisierten Polizeifahndungssystem (RIPOL):
-30 Fr.
+1
+
 4
 
 VII D/12/3
+h.
+i.
+
+Kaution für Tagesschilder:
+100 bis 500 Fr.
+Ausschreibung im automatisierten Polizeifahndungssystem (RIPOL):
+30 Fr.
+
 Art. 13
 
 Entscheide
-
-1
 
 Für Entscheide im Zusammenhang mit Verkehrszulassungen von Fahrzeugen werden folgende Gebühren erhoben:
 a.
@@ -324,22 +323,22 @@ b.
 Verwarnung wegen missbräuchlicher Verwendung:
 120 Fr.
 c.
-Verwendungsverbote nach Artikel 110 Absatz 1 VZV 1):
+Verwendungsverbote nach Artikel 110 Absatz 1 VZV1):
 120 Fr.
 d.
 Entzug von Ausweisen und Kontrollschildern:
 50 bis 200 Fr.
+1
+
 Art. 14
 
 Bewilligungen
-
-1
 
 Für Bewilligungen werden folgende Gebühren erhoben:
 a.
 Sonderbewilligungen:
 1.
-Einzelbewilligung nach Artikel 78 ff. VRV2)
+Einzelbewilligung nach Artikel 78 ff. VRV 2)
 50 bis 2000 Fr.
 2.
 Jahresbewilligung:
@@ -372,19 +371,19 @@ Entzug von Bewilligungen:
 Die Gebühren für die Bewilligung für die Selbstabnahme von Fahrzeugen,
 den Kollektivausweis in Verbindung mit Händlerschildern und die periodische Betriebskontrolle sowie die Ausbildung von Lastwagenführern richten
 sich nach Artikel 3.
+1
+
 Art. 15
 
 Rückzug
 
-1
-
 Bei einem Rückzug von Anträgen auf eine Dienstleistung wird die bereits
 erbrachte Leistung nach Zeitaufwand verrechnet.
+1
+
 Art. 16
 
 Anderweitige Dienstleistungen
-
-1
 
 Es werden folgende Gebühren für anderweitige Dienstleistungen erhoben:
 a.
@@ -393,13 +392,7 @@ Bestätigung Prüfbericht:
 b.
 Zustellung Verfügung, Einzug Ausweis und Kontrollschilder durch Polizei:
 170 Fr.
-c.
-Bearbeitung Betreibung, Pfändung, Pfandverwertung und Konkurs, je
-ohne Verfahrenskosten:
-50 Fr.
-d.
-Kanzlei:
-nach Aufwand
+1
 
 1)
 2)
@@ -412,12 +405,19 @@ Chauffeurverordnung, SR 822.221.
 5
 
 VII D/12/3
+c.
+d.
+
+Bearbeitung Betreibung, Pfändung, Pfandverwertung
+und Konkurs, je ohne Verfahrenskosten:
+50 Fr.
+Kanzlei:
+nach Aufwand
+
 3. Schifffahrt
 Art. 17
 
 Führer- und Schiffsausweise
-
-1
 
 Für das Ausstellen von Führer- und Schiffsausweisen werden folgende Gebühren erhoben:
 a.
@@ -430,8 +430,7 @@ c.
 Internationaler Führerausweis:
 60 Fr.
 d.
-Umschreiben ausländischer Führerausweis inklusive Gesuchs- und
-Ausweisprüfung:
+Umschreiben ausländischer Führerausweis inklusive Gesuchs- und Ausweisprüfung:
 100 Fr.
 e.
 Schiffsausweis:
@@ -442,11 +441,11 @@ f.
 g.
 Versicherungswechsel Schiffsausweis:
 60 Fr.
+1
+
 Art. 18
 
 Führerprüfungen
-
-1
 
 Für das Durchführen von Führerprüfungen werden folgende Gebühren erhoben:
 a.
@@ -460,11 +459,11 @@ Einzelprüfung:
 b.
 Bestätigung bestandene Führerprüfung:
 30 Fr.
+1
+
 Art. 19
 
 Schiffsprüfungen
-
-1
 
 Für das Prüfen von Schiffen werden folgende Gebühren erhoben:
 a.
@@ -489,22 +488,8 @@ Motorlastschiffe bis 100 Tonnen Fassungsvermögen:
 Motorlastschiffe bis 200 Tonnen Fassungsvermögen:
 3.
 Motorlastschiffe über 200 Tonnen Fassungsvermögen:
-4.
-Lastschiffe ohne Motor:
-5.
-Motorschiffe zum Schleppen oder für Spezialtransporte:
-c.
-Segelschiffe mit einer Segelfläche bis 10 Quadratmeter:
-1.
-ohne Motor:
-2.
-mit Aussenbordmotor:
-3.
-mit Innenbordmotor:
-d.
-Segelschiffe mit einer Segelfläche bis 20 Quadratmeter:
-1.
-ohne Motor:
+1
+
 6
 
 42 Fr.
@@ -516,14 +501,28 @@ ohne Motor:
 240 Fr.
 300 Fr.
 360 Fr.
-72 Fr.
-120 Fr.
-30 Fr.
-42 Fr.
-54 Fr.
-48 Fr.
 
 VII D/12/3
+Lastschiffe ohne Motor:
+72 Fr.
+Motorschiffe zum Schleppen oder für Spezialtransporte:
+120 Fr.
+c.
+Segelschiffe mit einer Segelfläche bis 10 Quadratmeter:
+1.
+ohne Motor:
+30 Fr.
+2.
+mit Aussenbordmotor:
+42 Fr.
+3.
+mit Innenbordmotor:
+54 Fr.
+d.
+Segelschiffe mit einer Segelfläche bis 20 Quadratmeter:
+1.
+ohne Motor:
+48 Fr.
 2.
 mit Aussenbordmotor:
 60 Fr.
@@ -549,9 +548,8 @@ ohne Motor:
 2.
 mit Aussenbordmotor:
 120 Fr.
-3.
-mit Innenbordmotor:
-18 Fr.
+3. * mit Innenbordmotor:
+132 Fr.
 g.
 Ruderschiffe:
 18 Fr.
@@ -565,11 +563,12 @@ zur vollen Grundgebühr berechnet.
 4
 Bei Nichterscheinen oder verspäteter Abmeldung ist die entsprechende
 Gebühr als Ausbleibegebühr zu entrichten.
+4.
+5.
+
 Art. 20
 
 Bewilligungen
-
-1
 
 Für Bewilligungen werden folgende Gebühren erhoben:
 a.
@@ -591,37 +590,43 @@ Kollektivbewilligungen:
 b.
 Ausnahmebewilligungen:
 1.
-Schleppen von mehr als zwei Wasserskifahrern und von Flugkörpern:
+Schleppen von mehr als zwei Wasserskifahrern
+und von Flugkörpern:
 60 Fr.
 2.
-Transport wassergefährdender Flüssigkeiten und Güter: 300 Fr.
+Transport wassergefährdender Flüssigkeiten und
+Güter:
+300 Fr.
 3.
-Herabsetzung des Mindestalters zur Schiffsführerprüfung: 60 Fr.
-4.
-Zulassung von Teilnehmern ohne Ausweis an nautischen Veranstaltungen:
-36 Fr.
-c.
-anderweitige Bewilligungen:
-72 bis 420 Fr.
-Art. 21
-
-Anderweitige Dienstleistungen
-
+Herabsetzung des Mindestalters zur Schiffsführerprüfung:
+60 Fr.
 1
-
-Für anderweitige Dienstleistungen werden sinngemäss die in Artikel 16 genannten Gebühren erhoben.
 
 7
 
 VII D/12/3
-4. Administrativmassnahmen
-Art. 22
+Zulassung von Teilnehmern ohne Ausweis an nautischen Veranstaltungen:
+36 Fr.
+anderweitige Bewilligungen:
+72 bis 420 Fr.
+
+4.
+c.
+
+Art. 21
+
+Anderweitige Dienstleistungen
+
+Für anderweitige Dienstleistungen werden sinngemäss die in Artikel 16 genannten Gebühren erhoben.
 1
 
+4. Administrativmassnahmen
+Art. 22
 Für das Anordnen von Administrativmassnahmen im Strassenverkehr und
 der Schifffahrt werden folgende Gebühren erhoben:
 a.
-Verweigerung, Entzug oder Aberkennung von Ausweisen sowie Fahrverbot:
+Verweigerung, Entzug oder Aberkennung von Ausweisen
+sowie Fahrverbot:
 200 Fr.
 b.
 Verwarnung:
@@ -641,5 +646,56 @@ Anordnung medizinisches oder verkehrspsychologisches Gutachten:
 g.
 Kanzlei und Ausfertigung:
 nach Aufwand
+1
 
 8
+
+VII D/12/3
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+07.02.2017
+
+01.01.2017
+
+Art. 19 Abs. 1, f., 3.
+
+geändert
+
+SBE 2017 03
+
+9
+
+VII D/12/3
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 19 Abs. 1, f., 3.
+
+07.02.2017
+
+01.01.2017
+
+geändert
+
+SBE 2017 03
+
+10
