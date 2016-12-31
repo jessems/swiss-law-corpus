@@ -1,66 +1,58 @@
 ---
 jurisdiction: "FR"
 number: "122.72.31"
-title: "Verordnung über die Festsetzung der Gehaltsskalen des Staatspersonals für das Jahr 2014 und die Sparmassnahmen 2014–2016 (jährliche Gehaltserhöhung, Solidaritätsbeitrag)"
+title: "Verordnung über die Festsetzung der Gehaltsskalen des Staatspersonals für das Jahr 2017"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/24577/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/24579/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5502"
 format: "pdf"
 ---
 
 122.72.31
 Verordnung
-vom 9. Dezember 2013
+vom 5. Dezember 2016
 
 über die Festsetzung der Gehaltsskalen des Staatspersonals
-für das Jahr 2014 und die Sparmassnahmen 2014–2016
-(jährliche Gehaltserhöhung, Solidaritätsbeitrag)
+für das Jahr 2017
+
 Der Staatsrat des Kantons Freiburg
-gestützt auf die Artikel 138a und 138b des Gesetzes vom 17. Oktober 2001
-über das Staatspersonal (StPG);
+gestützt auf Artikel 81 des Gesetzes vom 17. Oktober 2001 über das
+Staatspersonal (StPG);
 in Erwägung:
-Mit dem Gesetz vom 8. Oktober 2013 zur Umsetzung von Struktur- und
-Sparmassnahmen (Staatspersonal) sind die neuen Artikel 138a und 138b in
-das Gesetz über das Staatspersonal eingeführt worden.
-Gemäss Artikel 138a Abs. 2 muss der Staatsrat die Gehälter nicht an die
-Teuerung
-anpassen,
-solange
-der
-als
-Referenz
-dienende
-Konsumentenpreisindex 112,0 Punkte (Basis Mai 2000 = 100 Pkt.) nicht
-erreicht. Folglich bleiben die Gehälter des Staatspersonals auf dem Stand
-gemäss Index von November 2010, d. h. 109,6 Punkte.
-In Anwendung von Artikel 138a Abs. 3 StPG sieht der Staatsrat 2014 auch
-von der Gewährung der jährlichen Lohnerhöhung um eine Gehaltsstufe ab.
-2015 und 2016 wird die Lohnerhöhung jeweils erst ab 1. Juli ausbezahlt.
-Schliesslich wird gemäss Artikel 138b Abs. 2 StPG 2014 noch ein
-Solidaritätsbeitrag von 1,3 % und 2015 und 2016 ein Solidaritätsbeitrag
-von 1 % auf dem Teil des Grundgehalts erhoben, der 39 000 Franken im
-Jahr für eine Vollzeitstelle übersteigt.
+Der Landesindex der Konsumentenpreise, der als Bezugsgrösse für die
+Berechnung des Teuerungsausgleichs dient, ist zwischen November 2010
+(Index = 109,6 Pkt.) und Oktober 2016 (Index = 107,0 Pkt.) um 2,6 Punkte
+gesunken. Auch der Index von November 2016 wird unter dem Index von
+November 2010 liegen. Deshalb bleibt der Index, der für die Festsetzung
+der Gehaltsskalen für das Jahr 2017 zugrunde gelegt wird, auf dem Stand
+nach dem Index von November 2010, d. h. 109,6 Punkte. Allerdings hat der
+Staatsrat beschlossen, dem Staatspersonal gemäss Artikel 81 Abs. 4 StPG
+eine Reallohnerhöhung zu gewähren.
 Auf Antrag der Finanzdirektion,
 
 beschliesst:
 Art. 1
-
-Anpassung der Gehaltsskalen für 2014
-
+Anpassung der Gehaltsskalen
+1
 Die allgemeine Gehaltsskala und die Sondergehaltsskala des
-Staatspersonals (Gehaltsskalen) bleiben auf dem Stand gemäss Index von
+Staatspersonals (Gehaltsskalen) bleiben auf dem Stand nach dem Index von
 November 2010, d. h. 109,6 Punkte (Mai 2000 = 100 Pkt.).
+2 Die Gehaltsskalen werden real um 0,4 % erhöht.
+Art. 2
+
+Allgemeine Gehaltsskala per 1. Januar 2017
+
+1 Für die Festsetzung des Grundgehalts des Staatspersonals per 1. Januar
+
+2017 ist folgende allgemeine Gehaltsskala massgebend:
+
 1
 
 122.72.31
 
 Staatspersonal, Gehaltsskalen – V
 
-Art. 2
-Allgemeine Gehaltsskala per 1. Januar 2014
-1 Für die Festsetzung des Grundgehalts des Staatspersonals per 1. Januar
-2014 ist folgende allgemeine Gehaltsskala massgebend:
 Klasse
 
 Minimum
@@ -77,253 +69,273 @@ Monatsgehalt)
 
 01
 
-40 668.60
+40 831.80
 
-44 057.65
+44 234.45
 
-58 660.80
+58 902.60
 
-63 549.20
+63 811.15
 
 02
 
-41 506.80
+41 673.60
 
-44 965.70
+45 146.40
 
-60 551.40
+60 796.20
 
-65 597.35
+65 862.55
 
 03
 
-42 445.20
+42 618.00
 
-45 982.30
+46 169.50
 
-62 594.40
+62 845.80
 
-67 810.60
+68 082.95
 
 04
 
-43 503.00
+43 683.00
 
-47 128.25
+47 323.25
 
-64 704.00
+64 963.20
 
-70 096.00
+70 376.80
 
 05
 
-44 682.60
+44 861.40
 
-48 406.15
+48 599.85
 
-66 961.80
+67 246.20
 
-72 541.95
+72 850.05
 
 06
 
-45 968.40
+46 152.60
 
-49 799.10
+49 998.65
 
-69 273.60
+69 562.80
 
-75 046.40
+75 359.70
 
 07
 
-47 360.40
+47 550.60
 
-51 307.10
+51 513.15
 
-71 744.40
+72 039.60
 
-77 723.10
+78 042.90
 
 08
 
-48 860.40
+49 056.60
 
-52 932.10
+53 144.65
 
-74 322.60
+74 623.80
 
-80 516.15
+80 842.45
 
 09
 
-50 477.40
+50 680.80
 
-54 683.85
+54 904.20
 
-76 939.20
+77 247.60
 
-83 350.80
+83 684.90
 
 10
 
-52 213.20
+52 428.00
 
-56 564.30
+56 797.00
 
-79 674.60
+79 994.40
 
-86 314.15
+86 660.60
 
 11
 
-54 070.80
+54 295.80
 
-58 576.70
+58 820.45
 
-82 584.00
+82 914.60
 
-89 466.00
+89 824.15
 
 12
 
-56 037.60
+56 275.20
 
-60 707.40
+60 964.80
 
-85 655.40
+85 999.20
 
-92 793.35
+93 165.80
 
 13
 
-58 114.20
+58 347.00
 
-62 957.05
+63 209.25
 
-88 758.00
+89 122.80
 
-96 154.50
+96 549.70
 
 14
 
-60 318.00
+60 559.80
 
-65 344.50
+65 606.45
 
-91 987.80
+92 361.00
 
-99 653.45
+100 057.75
 
 15
 
-62 639.40
+62 890.80
 
-67 859.35
+68 131.70
 
-95 309.40
+95 692.20
 
-103 251.85
+103 666.55
 
 16
 
-65 088.60
+65 353.20
 
-70 512.65
+70 799.30
 
-98 784.00
+99 180.00
 
-107 016.00
+107 445.00
 
 17
 
-67 661.40
+67 939.80
 
-73 299.85
+73 601.45
 
-102 330.00
+102 740.40
 
-110 857.50
+111 302.10
 
 18
 
-70 354.80
+70 647.00
 
-76 217.70
+76 534.25
 
-106 023.00
+106 447.20
 
-114 858.25
+115 317.80
 
 19
 
-73 161.00
+73 454.40
 
-79 257.75
+79 575.60
 
-109 855.20
+110 306.40
 
-119 009.80
+119 498.60
 
 20
 
-76 103.40
+76 408.80
 
-82 445.35
+82 776.20
 
-113 875.80
+114 339.00
 
-123 365.45
+123 867.25
 
 21
 
-79 171.20
+79 488.00
 
-85 768.80
+86 112.00
 
-118 048.20
+118 523.40
 
-127 885.55
+128 400.35
 
 22
 
-82 372.20
+82 705.20
 
-89 236.55
+89 597.30
 
-122 407.20
+122 897.40
 
-132 607.80
+133 138.85
 
 23
 
-85 705.20
+86 055.60
 
-92 847.30
+93 226.90
 
-126 923.40
+127 431.60
 
-137 500.35
+138 050.90
 
 24
 
-89 152.20
+89 520.60
 
-96 581.55
+96 980.65
 
-131 527.80
+132 054.00
 
-142 488.45
+143 058.50
 
 25
 
-92 746.20
+93 117.60
 
-100 475.05
+100 877.40
 
-136 305.60
+136 861.20
 
-147 664.40
+148 266.30
+
+26
+
+96 852.60
+
+104 923.65
+
+141 832.20
+
+153 651.55
+
+27
+
+100 727.40
+
+109 121.35
+
+146 917.20
+
+159 160.30
 
 2
 
@@ -345,125 +357,106 @@ Maximum
 (einschl. 13.
 Monatsgehalt)
 
-26
-
-96 466.20
-
-104 505.05
-
-141 261.60
-
-153 033.40
-
-27
-
-100 325.40
-
-108 685.85
-
-146 331.00
-
-158 525.25
-
 28
 
-104 317.20
+104 739.00
 
-113 010.30
+113 467.25
 
-151 585.20
+152 191.80
 
-164 217.30
+164 874.45
 
 29
 
-108 430.20
+108 874.20
 
-117 466.05
+117 947.05
 
-156 934.80
+157 563.00
 
-170 012.70
+170 693.25
 
 30
 
-112 695.00
+113 146.20
 
-122 086.25
+122 575.05
 
-162 514.80
+163 176.00
 
-176 057.70
+176 774.00
 
 31
 
-117 094.20
+117 562.80
 
-126 852.05
+127 359.70
 
-168 229.20
+168 908.40
 
-182 248.30
+182 984.10
 
 32
 
-121 643.40
+122 130.60
 
-131 780.35
+132 308.15
 
-174 040.80
+174 738.60
 
-188 544.20
+189 300.15
 
 33
 
-126 327.60
+126 837.60
 
-136 854.90
+137 407.40
 
-180 066.60
+180 787.20
 
-195 072.15
+195 852.80
 
 34
 
-131 140.20
+131 675.40
 
-142 068.55
+142 648.35
 
-186 299.40
+187 045.20
 
-201 824.35
+202 632.30
 
 35
 
-136 108.80
+136 653.60
 
-147 451.20
+148 041.40
 
-192 609.60
+193 391.40
 
-208 660.40
+209 507.35
 
 36
 
-141 216.60
+141 781.80
 
-152 984.65
+153 596.95
 
-199 137.60
+199 939.80
 
-215 732.40
+216 601.45
 
 2 Die Gehaltsskala entspricht dem Landesindex der Konsumentenpreise von
 
-109,6 Punkten (Mai 2000 = 100 Pkt.). Der Solidaritätsbeitrag nach Artikel
-5 dieser Verordnung ist von diesen Beträgen noch nicht abgezogen.
-
+109,6 Punkten (Mai 2000 = 100 Pkt.).
 Art. 3
-Sondergehaltsskala per 1. Januar 2014
+
+Sondergehaltsskala per 1. Januar 2017
+
 1 Für die Festsetzung des Grundgehalts gewisser Personalkategorien des
-Staates per 1. Januar 2014 gilt folgende Sondergehaltsskala:
+
+Staates per 1. Januar 2017 gilt folgende Sondergehaltsskala:
 Klasse
 
 Minimum
@@ -480,110 +473,56 @@ Monatsgehalt)
 
 H01
 
-146 466.60
+147 054.00
 
-158 672.15
+159 308.50
 
-205 808.40
+206 632.20
 
-222 959.10
+223 851.55
 
 H02
 
-151 883.40
+152 497.20
 
-164 540.35
+165 205.30
 
-212 750.40
+213 601.80
 
-230 479.60
+231 401.95
 
 H03
 
-157 422.60
+158 065.20
 
-170 541.15
+171 237.30
 
-219 711.00
+220 590.00
 
-238 020.25
+238 972.50
 
 H04
 
-163 122.00
+163 775.40
 
-176 715.50
+177 423.35
 
-226 909.20
+227 825.40
 
-245 818.30
+246 810.85
 
 2 Die Gehaltsskala entspricht dem Landesindex der Konsumentenpreise von
-109,6 Punkten (Mai 2000 = 100 Pkt.). Der Solidaritätsbeitrag nach Artikel
-5 dieser Verordnung ist von diesen Beträgen noch nicht abgezogen.
+109,6 Punkten (Mai 2000 = 100 Pkt.).
 
 Art. 4
-Jährliche Gehaltserhöhung 2014, 2015 und 2016
-1 Gemäss Artikel 138a Abs. 3 StPG hat der Staatsrat beschlossen, 2014
-keine jährliche Gehaltserhöhung zu gewähren.
-3
 
-Staatspersonal, Gehaltsskalen – V
-
-122.72.31
-
-2015 und 2016 wird die Gehaltserhöhung jeweils erst ab 1. Juli
-ausbezahlt.
-3
-Diese Massnahmen gelten für das gesamte Staatspersonal; ausgenommen
-bleiben die Lernenden sowie die Praktikantinnen und Praktikanten.
-4 Für Mitarbeitende, deren jährliche Gehaltserhöhung nach einer
-Sonderskala festgesetzt wird, gelten diese Massnahmen ebenfalls.
-2
-
-Art. 5
-
-Solidaritätsbeitrag
-
-1 Der Solidaritätsbeitrag besteht in einer Gehaltskürzung um 1,3 % im Jahr
-
-2014 sowie um jeweils 1 % in den Jahren 2015 und 2016 auf dem Teil des
-Grundgehalts, der 39 000 Franken im Jahr für eine Vollzeitstelle übersteigt.
-2 Das gesamte Staatspersonal muss diesen Solidaritätsbeitrag leisten;
-ausgenommen bleiben die Lernenden sowie die Praktikantinnen und
-Praktikanten.
-3 Gemäss Artikel 28a des Gesetzes vom 15. Juni 2004 über die Gehälter
-und die berufliche Vorsorge der Staatsräte, der Oberamtmänner und der
-Kantonsrichter müssen auch die Oberamtmänner und die Mitglieder des
-Staatsrats und des Kantonsgerichts diesen Solidaritätsbeitrag leisten.
-Art. 6
-Umsetzungsrichtlinien
-Das
-Amt
-für
-Personal
-und
-Organisation
-(POA)
-erlässt
-Umsetzungsrichtlinien zur jährlichen Gehaltserhöhung und zum
-Solidaritätsbeitrag. Diese Richtlinien werden vom Staatsrat genehmigt.
-Art. 7
 Subventionierte Sektoren
-In den Sektoren, deren Personalkosten vom Staat subventioniert werden,
-werden die Subventionen im gleichen Verhältnis angepasst wie die
-Gehälter des Staatspersonals.
-Art. 8
 
-Aufhebung bisherigen Rechts
-
-Die Verordnung vom 18. Dezember 2012 über die Festsetzung der
-Gehaltsskalen des Staatspersonals für das Jahr 2013 (SGF 122.72.31) wird
-aufgehoben.
-Art. 9
-
+Subventioniert der Staat die Lohnkosten gewisser Sektoren, so werden die
+entsprechenden Subventionen im gleichen Verhältnis wie die Gehälter des
+Staatspersonals angepasst.
+Art. 5
 Inkrafttreten
+Diese Verordnung tritt am 1. Januar 2017 in Kraft.
 
-Diese Verordnung tritt am 1. Januar 2014 in Kraft.
-
-4
+3
