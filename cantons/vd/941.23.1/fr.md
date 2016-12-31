@@ -1,201 +1,226 @@
 ---
 jurisdiction: "VD"
 number: "941.23.1"
-title: "RÈGLEMENT sur le tarif des émoluments et indemnités dus en matière de poids et mesures"
+title: "RÈGLEMENT sur les débours perçus en matière de métrologie"
 lang: "fr"
-version: "1992-01-01"
-source: "https://www.lexfind.ch/tolv/125157/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/250319/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22435"
 format: "pdf"
 ---
 
-Adopté le 09.04.1986, entrée en vigueur le 09.04.1986 - Etat au 01.01.2017 (en vigueur)
+Entrée en vigueur dès le 01.01.2017 jusqu'au 31.01.2025 (Actuelle)
+Document généré le : 24.01.2025
 
 RÈGLEMENT
-sur le tarif des émoluments et indemnités dus en matière de poids et mesures
-(RE-PMes)
+sur les débours perçus en matière de métrologie
+(RD-Métr)
 
 941.23.1
 
-du 9 avril 1986
-
+du 21 décembre 2016
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-
-vu l'ordonnance du 30 octobre 1985 sur les émoluments de vérification
-vu la loi du 18 décembre 1934 chargeant le Conseil d'Etat de fixer, par voie d'arrêtés, les émoluments à percevoir pour les
-actes ou décisions émanant du Conseil d'Etat ou de ses départements
-vu le préavis du Département de la justice, de la police et des affaires militaires
+vu la loi fédérale du 17 juin 2011 sur la métrologie (LMétr)[A]
+vu l'ordonnance du Conseil fédéral du 23 novembre 2005 sur les émoluments de vérification et
+de contrôle en métrologie (OEmV)[B]
+vu la loi du 16 mai 1894 sur les poids et mesures (LPMes)[C]
+vu le préavis du Département du territoire et de l'environnement
 arrête
+[A] Loi fédérale du 09.06.1977 sur la métrologie (RS 941.20)
+[B] Ordonnance du 23.11.2005 sur les émoluments de vérification et de contrôle en métrologie
+
+(RS 941.298.1)
+[C] Loi du 16.05.1894 sur les poids et mesures (BLV 941.21)
 
 Art. 1
-Champ d'application
-1
-Le présent règlement applique et complète l'ordonnance fédérale du 30 octobre 1985 sur les émoluments de vérification A.
+
+Objet et champ d'application
+
+1 Le présent règlement régit le tarif des débours perçus par l'office de vérification (Bureau cantonal des
+
+poids et mesures) en exécution de la législation sur la métrologie.
+2 Il règle l'application dans le canton de l'OEmV[B] .
+
+[B] Ordonnance du 23.11.2005 sur les émoluments de vérification et de contrôle en métrologie
+
+(RS 941.298.1)
+
 Art. 2
-Emoluments de vérification
+
+Principes
+
+1 Dans la règle, des indemnités forfaitaires sont perçues pour les débours prévus à l'article 6 OEmV[B] .
+2 Lorsqu'aucun forfait n'est prévu, la perception des débours est fixée en fonction de la durée du travail
+
+(tarif horaire) au taux horaire fixé dans l'annexe de l'OEmV. Les quarts d'heure entamés sont facturés.
+3 Le petit matériel d'usage courant prévu dans le présent règlement est compté séparément à l'unité.
+
+4 Les frais pour l'utilisation et le transport du camion étalon s'ajoutent aux indemnités forfaitaires. Ils se
+
+calculent sur la base du tarif horaire du camion étalon.
+
 1
-Le Bureau cantonal des poids et mesures et les vérificateurs sont chargés de la perception des émoluments qui doivent être
-versés au compte de l'Etat.
-2
-Les vérificateurs établiront une facture ou un décompte pour chaque opération.
+
+[B] Ordonnance du 23.11.2005 sur les émoluments de vérification et de contrôle en métrologie
+
+(RS 941.298.1)
+
 Art. 3
-Indemnités 1
-1
-En sus des émoluments de vérification et pour les travaux exécutés hors du Bureau cantonal et nécessitant le déplacement
-des vérificateurs au moyen d'un véhicule de service ou d'une voiture personnelle autorisée, les indemnités suivantes sont
-perçues :
-a. pour les frais de déplacement aller et retour : une indemnité de Fr. 0.70 par km ;
-b. pour les frais de transport de l'appareillage technique nécessaire à l'exécution des travaux, une indemnité unique
-selon le barème suivant:
-de
-21 kg à
-50 kg Fr. 5.de
-51 kg à
-60 kg Fr. 7.de
-61 kg à 100 kg Fr. 10.de
-101 kg à 200 kg Fr. 15.de
-201 kg à 300 kg Fr. 20.de
-301 kg à 500 kg Fr. 30.de
-501 kg à 750 kg Fr. 40.de
-751 kg à 1000 kg Fr. 50.de 1001 kg à 1500 kg Fr. 60.de 1501 kg à 2000 kg Fr. 70.a. pour le transport de la jauge-étalon de 2 000 litres : Fr. 50.- ;
-b. pour son utilisation et par compteur vérifié : Fr. 20.- ;
-c. frais d'utilisation de la jauge-étalon de 10 000 litres : Fr. 400.- par jour ;
-d. pour le transport du matériel technique nécessaire lors des vérifications d'appareils volumétriques de moins
-de 60 litres/minute, ainsi que des instruments utiles à divers travaux d'étalonnage : Fr. 20.- par station-service
-contrôlée ;
-e. pour les déplacements, l'attente ou le temps de présence improductif non imputable au vérificateur : l'indemnité
-horaire prévue dans l'annexe de l'article 3 de l'ordonnance fédérale du 30 octobre 1985/3 octobre 1988 sur les
-émoluments de vérification A ;
-f. pour la location des poids de 10 et 20 kg aux installateurs et utilisateurs d'engins de pesage : Fr. 2.- par pièce et par
-jour. Le Bureau cantonal des poids et mesures se réserve le droit de mettre en compte un supplément pour le
-nettoyage selon le tarif fédéral en vigueur ;
-g. déclarations diverses, relevés d'index, par pièce : Fr. 10.- ;
-h. plaque et fournitures pour caisses de cubage : Fr. 10.-.
 
-941.23.1
+Indemnités forfaitaires
 
-R. émoluments en matière de poids et mesures
+1 Les indemnités forfaitaires sont calculées selon les barèmes suivants :
 
-Art. 4
-Pont-bascule du Centre de la Blécherette 1
-1
-La gestion du pont-bascule incombe au Bureau cantonal des poids et mesures.
+A. Balance
+1. Pour les frais et le temps de déplacement aller et retour ainsi que les frais de transport de
+l'appareillage technique nécessaire à l'exécution des travaux :
+a) la première balance (si plusieurs balances doivent être vérifiées, la balance ayant la plus grande
+capacité fait référence pour l'application du tarif) :
+- jusqu'à 5 kg : Fr. 20.00
+- plus de 5 kg à 20 kg : Fr. 20.00
+- plus de 20 kg à 50 kg : Fr. 25.00
+- plus de 50 kg à 100 kg : Fr. 30.00
+- plus de 100 kg à 200 kg : Fr. 45.00
+- plus de 200 kg à 500 kg : Fr. 70.00
+- plus de 500 kg à 1'000 kg : Fr. 90.00
+- plus de 1'000 kg à 2'000 kg : Fr. 110.00
+- plus de 2'000 kg : Fr. 140.00
+b) pour chaque balance supplémentaire :
+- jusqu'à 100 kg : Fr. 5.00
+- plus de 100 kg à 200 kg : Fr. 15.00
+- plus de 200 kg à 1'000 kg : Fr. 35.00
+- plus de 1'000 kg : Fr. 50.00
+2. Un plafond de Fr. 150.00 par jour et par utilisateur est fixé pour les balances d'une capacité inférieure
+ou égale à 200 kg.
+3. Un plafond de Fr. 220.00 par jour et par utilisateur est fixé pour les balances d'une capacité
+supérieure à 200 kg.
+B. Pont bascule
+1. Pour les frais et le temps de déplacement aller et retour ainsi que les frais de transport de
+l'appareillage technique nécessaire à l'exécution des travaux :
 2
-Pour l'utilisation dudit engin de pesage par des entreprises privées, ainsi que sur réquisition des services autorisés lors
-d'expertises ou de contrôles, les émoluments suivants sont perçus:
-jusqu'à 10 tonnes
-Fr. 25.de 10 tonnes jusqu'à 20 tonnes
-Fr. 35.de 20 tonnes jusqu'à 30 tonnes
-Fr. 45.de 30 tonnes jusqu'à 40 tonnes
-Fr. 60.de 40 tonnes jusqu'à 50 tonnes
-Fr. 70.de 50 tonnes jusqu'à 75 tonnes
-Fr. 90.de 75 tonnes jusqu'à 100 tonnes
-Fr. 120.Art. 5
-Inspections générales
-1
-Pour les inspections générales prévues par les législations fédérale Aet cantonale B, est perçue l'indemnité horaire prévue
-dans l'annexe de l'article 3 de l'ordonnance du 30 octobre 1985 sur les émoluments de vérification C.
-Art. 6
-Dispositions finales
-1
-Le règlement du 20 mars 1981, modifié le 19 janvier 1983, sur le tarif des taxes et indemnités dues en matière de poids et
-mesures est abrogé.
-Art. 7
-1
 
-Le Département de la justice, de la police et des affaires militaires Aest chargé de l'exécution du présent règlement qui
-entre immédiatement en vigueur.
-
-en vigueur
-Etat au 01.01.2017
-
-Tableau des modifications ( RE-PMes )
-
-941.23.1
-
-Règlement sur le tarif des émoluments et indemnités dus en matière
-de poids et mesures (RE-PMes)
-du 09.04.1986
-
-(RA/FAO 1986 128)
-
-ev le 09.04.1986
-
-(RA/FAO 1986 128)
-
-Abrogé et remplacé par règlement du 21.12.2016 sur les débours en matière de métrologie (RSV 941.23.1)
-
-941.23.1-01
-
-modif. en
-bloc le 06.11.1991
-
-(RA/FAO 1991 606)
-
-Art.
+a) le premier pont bascule (si plusieurs ponts bascules doivent être vérifiés, le pont bascule ayant la
+plus grande capacité fait référence pour l'application du tarif) :
+- plus de 3'000 kg à 5'000 kg : Fr. 45.00 + le tarif horaire du camion étalon
+- plus de 5'000 kg à 20'000 kg : Fr. 55.00 + le tarif horaire du camion étalon
+- plus de 20'000 kg : Fr. 65.00 + le tarif horaire du camion étalon
+b) pour chaque pont bascule supplémentaire :
+- plus de 3'000 kg à 5'000 kg : Fr. 15.00
+- plus de 5'000 kg à 20'000 kg : Fr. 20.00
+- plus de 20'000 kg : Fr. 25.00
+C. Pelle mécanique
+1. Pour les frais et le temps de déplacement aller et retour ainsi que les frais de transport de
+l'appareillage technique nécessaire à l'exécution des travaux :
+a) la première pelle mécanique (si plusieurs pelles mécaniques doivent être vérifiées, la pelle
+mécanique ayant la plus grande capacité fait référence pour l'application du tarif) :
+- plus de 3'000 kg à 5'000 kg : Fr. 45.00 + le tarif horaire du camion étalon
+- plus de 5'000 kg à 20'000 kg : Fr. 55.00 + le tarif horaire du camion étalon
+- plus de 20'000 kg : Fr. 65.00 + le tarif horaire du camion étalon
+b) pour chaque pelle mécanique supplémentaire :
+- plus de 3'000 kg à 5'000 kg : Fr. 15.00
+- plus de 5'000 kg à 20'000 kg : Fr. 20.00
+- plus de 20'000 kg : Fr. 25.00
+D. Station-service
+1. Pour les frais et le temps de déplacement aller et retour ainsi que les frais de transport de
+l'appareillage technique nécessaire à l'exécution des travaux :
+- par station-service : Fr. 45.00
+- majoration par pistolet, par station-service : Fr. 5.00
+- pour l'utilisation de jauges étalons, par station-service : Fr. 40.00
+- relevé d'index, par pistolet : Fr. 10.00
+- pour le matériel, par colonne 2 temps : Fr. 20.00
+E. Jauges étalons
 3
 
-En vigueur le
-
-Etat
-Modification
-
-historique
-
-Modification
-
-historique
-
-Alinéa(s)
-
+1. Jauge étalon de 2'000 litres :
+- pour les frais de transport de la jauge étalon : Fr. 100.00
+- pour son utilisation, par compteur vérifié : Fr. 60.00
+2. Jauge étalon de 10'000 litres :
+- pour les frais de transport et pour l'utilisation de la jauge étalon, par jour : Fr. 400.00
+F. Appareil anti-pollution
+1. Pour les frais et le temps de déplacement aller et retour ainsi que les frais de transport de
+l'appareillage technique nécessaire à l'exécution des travaux :
+- pour le premier appareil ACG ou AFD ou combiné ACG/AFD : Fr. 45.00
+- par appareil supplémentaire : Fr. 20.00
+- pour les gaz de référence ou d'étalonnage, par appareil ACG : Fr. 30.00
+- pour l'utilisation de l'appareil mesureur de filtres gris, par appareil AFD : Fr. 55.00
+- pour les gaz de référence et d'étalonnage ainsi que pour l'utilisation de l'appareil mesureur de filtres
+gris, par appareil combiné ACG/AFD : Fr. 85.00
+G. Camion-citerne carburant
+1. Pour les frais et le temps de déplacement aller et retour ainsi que les frais de transport de
+l'appareillage technique nécessaire (hormis la jauge) à l'exécution des travaux :
+- pour le premier compteur : Fr. 45.00
+- par compteur supplémentaire : Fr. 5.00
+2. Le plafond est fixé à Fr. 150.00 par jour et par utilisateur.
+3. Les frais pour l'utilisation de la jauge et son éventuel transport sont à la charge de l'assujetti, à part
+des autres frais.
+H. Camion-citerne lait
+1. Pour les frais et le temps de déplacement aller et retour ainsi que les frais de transport de
+l'appareillage technique nécessaire (hormis la jauge) à l'exécution des travaux :
+- par camion : Fr. 45.00
+- par camion supplémentaire : Fr. 10.00
+2. Le plafond est fixé à Fr. 150.00 par jour et par utilisateur.
+3. Les frais pour l'utilisation de la jauge et son éventuel transport sont à la charge de l'assujetti, à part
+des autres frais.
+I. Location de poids
 4
 
-941.23.1-99
-Art.
+1. Pour la location aux installateurs et utilisateurs d'engins de pesage :
+- poids de 10 kg et 20 kg, par pièce et par jour : Fr. 5.00
+2. Si le nettoyage des poids est nécessaire à la fin de la location, les débours sont fixés sur la base du
+tarif horaire.
+J. Certificats
+1. Pour la fourniture lors de l'établissement de certificats :
+- certificat de vérification ou d'examen, par pièce : Fr. 15.00
+- copie de certificat de vérification ou d'examen, par pièce : Fr. 15.00
+- copie conforme de certificat des poids étalons, par pièce : Fr. 15.00
+K. Petit matériel d'usage courant
+1. Fourniture à l'unité :
+- plaque pour caisses de cubage, par pièce : Fr. 20.00
 
-acte
-abrogé le 21.12.2016
-Alinéa(s)
+Art. 4
 
-(RA/FAO 30.12.2016)
+Surveillance du marché ou inspection générale non couronnée de succès
 
-En vigueur le
+1 Si un contrôle ne peut être réalisé selon les normes parce que l'instrument de mesure ou les
 
-ev le 01.01.1992
+préemballages ne satisfont pas aux prescriptions ou pour toute autre raison imputable à l'assujetti,
+notamment si l'instrument de mesure n'a pas été mis sur le marché et mis en service conformément à
+la procédure définie, n'est pas utilisé conformément aux prescriptions légales, ne porte pas les
+marques de conformité et de vérification prescrites ou si le préemballage ne porte pas les inscriptions
+de déclaration de quantité prescrites, les débours pour les frais et le temps de déplacement aller et
+retour sont fixés sur la base du tarif horaire.
 
-ev le 01.01.2017
+Art. 5
 
-Etat
+Autres débours
 
-(RA/FAO 1991 606)
+1 Les débours pour les frais et le temps de déplacement ainsi que pour les prestations qui ne sont pas
 
-(RA/FAO 30.12.2016)
+réglés par les articles 3 et 4, notamment le travail sur demande, les conseils et instructions lors des
+réglages avec monteur, la main d'œuvre auxiliaire et le temps d'attente imputable à l'assujetti, sont
+fixés sur la base du tarif horaire.
+2 Si le tarif horaire ne peut pas être appliqué en raison de la nature de la prestation fournie, telle
 
-941.23.1
+notamment des mesures ou des transports spéciaux nécessitant l'intervention de tiers ou des moyens
+auxiliaires particuliers (appareil ou matériel), les débours sont comptés au coût effectif, par exception
+aux principes définis à l'article 2.
 
-Tableau des commentaires (RE-PMes)
+Art. 6
 
-en vigueur
+Abrogation
 
-lien vers acte en vigueur
+1 Le règlement du 9 avril 1986 sur le tarif des émoluments et indemnités dus en matière de poids et
 
-Règlement sur le tarif des émoluments et indemnités dus en matière de poids et
-mesures (RE-PMes)
-du 09.04.1986
+mesures est abrogé.
 
-Art. 1 lien vers article
-Comm. A : Ordonnance du 23.11.2005 sur les émoluments de vériﬁcation et de contrôle en métrologie
-(RS 941.298.1)
+5
 
-Art. 3 lien vers article
-Comm. A : Ordonnance du 23.11.2005 sur les émoluments de vériﬁcation et de contrôle en métrologie
-(RS 941.298.1)
+Art. 7
 
-Art. 5 lien vers article
-Comm. A : Loi fédérale du 09.06.1977 sur la métrologie (RS 941.20)
-Comm. B : Loi du 16.05.1894 sur les poids et mesures (RSV 941.21)
-Comm. C : Ordonnance du 23.11.2005 sur les émoluments de vériﬁcation et de contrôle en métrologie
-(RS 941.298.1)
+Entrée en vigueur
 
-Art. 7 lien vers article
-Comm. A : Actuellement Département du territoire et de l'envrionnement
+1 Le Département du territoire et de l'environnement est chargé de l'exécution du présent règlement qui
+
+entre en vigueur le 1er janvier 2017.
+
+6
