@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "212.223.3"
 title: "Gebührenreglement der Bernischen BVG- und Stiftungsaufsicht"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/133276/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/133281/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23744"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gebührenreglement der Bernischen BVG- und Stiftungsaufsicht (GebR
 BBSA)
-vom 20.08.2014 (Stand 01.01.2015)
+vom 20.08.2014 (Stand 01.01.2017)
 
 Der Aufsichtsrat der Bernischen BVG- und Stiftungsaufsicht,
 gestützt auf Artikel 7 Absatz 2 Buchstabe c des Gesetzes vom 17. März 2014
@@ -132,71 +132,71 @@ CHF
 
 bis 100'000
 
-180
+20 *
 
 100'001 bis 500'000
 
-600
+200 *
 
 500'001 bis 1'000'000
 
-1100
+800 *
 
 1'000'001 bis 5'000'000
 
-1700
+1450 *
 
 5'000'001 bis 10'000'000
 
-2250
+1950 *
 
 10'000'001 bis 20'000'000
 
-3350
+3000 *
 
 20'000'001 bis 50'000'000
 
-4050
+3750 *
 
 50'000'001 bis 100'000'000
 
-4700
+4400 *
 
-100'000'001 bis 250'000'000
+100'000'001 bis 250'000'000 *
 
-5850
+5500 *
 
-250'000'001 bis 500'000'000
+250'000'001 bis 500'000'000 *
 
-7200
+6750 *
 
-500'000'001 bis 1'000'000'000
+500'000'001 bis 1'000'000'000 *
 
-9000
+8500 *
 
-1'000'000'001 bis 5'000'000'000
+1'000'000'001 bis 5'000'000'000 *
 
-12000
+11'300 *
 
-5'000'000'001 bis 10'000'000'000
+5'000'000'001 bis 10'000'000'000 *
 
-15000
+14'000 *
 
-10'000'000'001 bis 15'000'000'000
+10'000'000'001 bis 15'000'000'000 *
 
-20000
+18'500 *
 
-15'000'000'001 bis 20'000'000'000
+15'000'000'001 bis 20'000'000'000 *
 
-25000
+23'100 *
 
 20'000'000'001 bis 25'000'000'000
 
-30000
+27'750 *
 
 25'000'000'001 bis 30'000'000'000
 
-35000
+32'400 *
 
 212.223.3
 
@@ -208,7 +208,7 @@ CHF
 
 ab 30'000'000'001
 
-40000
+37'000 *
 
 3.3 Klassische Stiftungen
 Art. 9
@@ -226,45 +226,45 @@ CHF
 
 bis 100'000
 
-150
+20 *
 
 100'001 bis 500'000
 
-350
+170 *
 
 500'001 bis 1'000'000
 
-570
+390 *
 
 1'000'001 bis 5'000'000
 
-870
+770 *
 
 5'000'001 bis 10'000'000
 
-1350
+1260 *
 
 10'000'001 bis 20'000'000
 
-1850
+1770 *
 
 20'000'001 bis 100'000'000
 
-2300
+2220 *
 
 100'000'001 bis 500'000'000
 
-2850
+2770 *
 
 ab 500'000'001
 
-3300
+3220 *
 
 3.4 Familienausgleichskassen
 Art. 11
 1
-Die jährliche Grundgebühr beträgt für jede Familienausgleichskasse 1'200
-Franken.
+Die jährliche Grundgebühr beträgt für jede Familienausgleichskasse 1050
+Franken. *
 
 5
 
@@ -352,9 +352,20 @@ Rahmentarife für Familienausgleichskassen
 CHF 450–3000
 
 7
-Bern, 20. August 2014
 
 212.223.3
+
+T1 Übergangsbestimmungen der Änderung vom 15.11.2016 *
+Art. T1-1 *
+1
+Für die Grundgebühr des Jahres 2017 ist der im Jahr 2017 geltende Gebüh rentarif anwendbar.
+2
+
+Für die Grundgebühr der Jahre 2014 bis und mit 2016 ist der in diesen Jahren
+geltende Gebührentarif anwendbar.
+
+Bern, 20. August 2014
+
 Im Namen des Aufsichtsrates
 Der Präsident: Gerber
 
@@ -365,35 +376,895 @@ Der Präsident: Gerber
 Änderungstabelle - nach Beschluss
 Beschluss
 20.08.2014
+15.11.2016
 
 Inkrafttreten
 01.01.2015
+01.01.2017
+
+15.11.2016
+
+01.01.2017
+
+15.11.2016
+
+01.01.2017
+
+15.11.2016
+
+01.01.2017
+
+15.11.2016
+
+01.01.2017
+
+15.11.2016
+
+01.01.2017
+
+15.11.2016
+
+01.01.2017
+
+15.11.2016
+
+01.01.2017
+
+15.11.2016
+
+01.01.2017
+
+15.11.2016
+
+01.01.2017
 
 Element
 Erlass
+Art. 8 Abs. 1, Tabelle, "bis
+100'000" / "CHF"
+Art. 8 Abs. 1, Tabelle, "100'001
+bis 500'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle, "500'001
+bis 1'000'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle, "1'000'001
+bis 5'000'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle, "5'000'001
+bis 10'000'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle, "10'000'001
+bis 20'000'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle, "20'000'001
+bis 50'000'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle, "50'000'001
+bis 100'000'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle,
+"100'000'001 bis
+250'000'000"
+Art. 8 Abs. 1, Tabelle,
+"100'000'001 bis
+250'000'000" /
+"CHF"
 
 Änderung
 Erstfassung
+geändert
 
 BAG-Fundstelle
 14-91
+16-087
+
+geändert
+
+16-087
+
+geändert
+
+16-087
+
+geändert
+
+16-087
+
+geändert
+
+16-087
+
+geändert
+
+16-087
+
+geändert
+
+16-087
+
+geändert
+
+16-087
+
+umbenannt
+
+16-087
+
+geändert
+
+16-087
 
 9
 
 212.223.3
 
+Beschluss
+15.11.2016
+
+Inkrafttreten
+01.01.2017
+
+15.11.2016
+
+01.01.2017
+
+15.11.2016
+
+01.01.2017
+
+15.11.2016
+
+01.01.2017
+
+15.11.2016
+
+01.01.2017
+
+15.11.2016
+
+01.01.2017
+
+15.11.2016
+
+01.01.2017
+
+15.11.2016
+
+01.01.2017
+
+15.11.2016
+
+01.01.2017
+
+15.11.2016
+
+01.01.2017
+
+Element
+Art. 8 Abs. 1, Tabelle,
+"250'000'001 bis
+500'000'000"
+Art. 8 Abs. 1, Tabelle,
+"250'000'001 bis
+500'000'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle,
+"500'000'001 bis
+1'000'000'000"
+Art. 8 Abs. 1, Tabelle,
+"500'000'001 bis
+1'000'000'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle,
+"1'000'000'001 bis
+5'000'000'000"
+Art. 8 Abs. 1, Tabelle,
+"1'000'000'001 bis
+5'000'000'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle,
+"5'000'000'001 bis
+10'000'000'000"
+Art. 8 Abs. 1, Tabelle,
+"5'000'000'001 bis
+10'000'000'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle,
+"10'000'000'001
+bis
+15'000'000'000"
+Art. 8 Abs. 1, Tabelle,
+"10'000'000'001
+bis
+15'000'000'000" /
+"CHF"
+
+Änderung
+umbenannt
+
+BAG-Fundstelle
+16-087
+
+geändert
+
+16-087
+
+umbenannt
+
+16-087
+
+geändert
+
+16-087
+
+umbenannt
+
+16-087
+
+geändert
+
+16-087
+
+umbenannt
+
+16-087
+
+geändert
+
+16-087
+
+umbenannt
+
+16-087
+
+geändert
+
+16-087
+
+212.223.3
+
+10
+
+Beschluss
+15.11.2016
+
+Inkrafttreten
+01.01.2017
+
+15.11.2016
+
+01.01.2017
+
+15.11.2016
+
+01.01.2017
+
+15.11.2016
+
+01.01.2017
+
+15.11.2016
+
+01.01.2017
+
+15.11.2016
+
+01.01.2017
+
+15.11.2016
+
+01.01.2017
+
+15.11.2016
+
+01.01.2017
+
+15.11.2016
+
+01.01.2017
+
+15.11.2016
+
+01.01.2017
+
+Element
+Art. 8 Abs. 1, Tabelle,
+"15'000'000'001
+bis
+20'000'000'000"
+Art. 8 Abs. 1, Tabelle,
+"15'000'000'001
+bis
+20'000'000'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle,
+"20'000'000'001
+bis
+25'000'000'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle,
+"25'000'000'001
+bis
+30'000'000'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle, "ab
+30'000'000'001" /
+"CHF"
+Art. 10 Abs. 1, Tabelle, "bis
+100'000" / "CHF"
+Art. 10 Abs. 1, Tabelle, "100'001
+bis 500'000" /
+"CHF"
+Art. 10 Abs. 1, Tabelle, "500'001
+bis 1'000'000" /
+"CHF"
+Art. 10 Abs. 1, Tabelle, "1'000'001
+bis 5'000'000" /
+"CHF"
+Art. 10 Abs. 1, Tabelle, "5'000'001
+bis 10'000'000" /
+"CHF"
+
+Änderung
+umbenannt
+
+BAG-Fundstelle
+16-087
+
+geändert
+
+16-087
+
+geändert
+
+16-087
+
+geändert
+
+16-087
+
+geändert
+
+16-087
+
+geändert
+
+16-087
+
+geändert
+
+16-087
+
+geändert
+
+16-087
+
+geändert
+
+16-087
+
+geändert
+
+16-087
+
+11
+
+212.223.3
+
+Beschluss
+15.11.2016
+
+Inkrafttreten
+01.01.2017
+
+15.11.2016
+
+01.01.2017
+
+15.11.2016
+
+01.01.2017
+
+15.11.2016
+
+01.01.2017
+
+15.11.2016
+15.11.2016
+15.11.2016
+
+01.01.2017
+01.01.2017
+01.01.2017
+
+Element
+Art. 10 Abs. 1, Tabelle, "10'000'001
+bis 20'000'000" /
+"CHF"
+Art. 10 Abs. 1, Tabelle, "20'000'001
+bis 100'000'000" /
+"CHF"
+Art. 10 Abs. 1, Tabelle,
+"100'000'001 bis
+500'000'000" /
+"CHF"
+Art. 10 Abs. 1, Tabelle, "ab
+500'000'001" /
+"CHF"
+Art. 11 Abs. 1
+Titel T1
+Art. T1-1
+
+Änderung
+geändert
+
+BAG-Fundstelle
+16-087
+
+geändert
+
+16-087
+
+geändert
+
+16-087
+
+geändert
+
+16-087
+
+geändert
+eingefügt
+eingefügt
+
+16-087
+16-087
+16-087
+
+212.223.3
+
+12
+
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 8 Abs. 1, Tabelle, "bis
+100'000" / "CHF"
+Art. 8 Abs. 1, Tabelle, "100'001
+bis 500'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle, "500'001
+bis 1'000'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle, "1'000'001
+bis 5'000'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle, "5'000'001
+bis 10'000'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle, "10'000'001
+bis 20'000'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle, "20'000'001
+bis 50'000'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle, "50'000'001
+bis 100'000'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle,
+"100'000'001 bis
+250'000'000"
+Art. 8 Abs. 1, Tabelle,
+"100'000'001 bis
+250'000'000" /
+"CHF"
 
 Beschluss
 20.08.2014
+15.11.2016
 
 Inkrafttreten
 01.01.2015
+01.01.2017
 
 Änderung
 Erstfassung
+geändert
 
 BAG-Fundstelle
 14-91
+16-087
+
+15.11.2016
+
+01.01.2017
+
+geändert
+
+16-087
+
+15.11.2016
+
+01.01.2017
+
+geändert
+
+16-087
+
+15.11.2016
+
+01.01.2017
+
+geändert
+
+16-087
+
+15.11.2016
+
+01.01.2017
+
+geändert
+
+16-087
+
+15.11.2016
+
+01.01.2017
+
+geändert
+
+16-087
+
+15.11.2016
+
+01.01.2017
+
+geändert
+
+16-087
+
+15.11.2016
+
+01.01.2017
+
+geändert
+
+16-087
+
+15.11.2016
+
+01.01.2017
+
+umbenannt
+
+16-087
+
+15.11.2016
+
+01.01.2017
+
+geändert
+
+16-087
+
+13
+Element
+Art. 8 Abs. 1, Tabelle,
+"250'000'001 bis
+500'000'000"
+Art. 8 Abs. 1, Tabelle,
+"250'000'001 bis
+500'000'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle,
+"500'000'001 bis
+1'000'000'000"
+Art. 8 Abs. 1, Tabelle,
+"500'000'001 bis
+1'000'000'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle,
+"1'000'000'001 bis
+5'000'000'000"
+Art. 8 Abs. 1, Tabelle,
+"1'000'000'001 bis
+5'000'000'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle,
+"5'000'000'001 bis
+10'000'000'000"
+Art. 8 Abs. 1, Tabelle,
+"5'000'000'001 bis
+10'000'000'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle,
+"10'000'000'001
+bis
+15'000'000'000"
+Art. 8 Abs. 1, Tabelle,
+"10'000'000'001
+bis
+15'000'000'000" /
+"CHF"
+
+212.223.3
+Beschluss
+15.11.2016
+
+Inkrafttreten
+01.01.2017
+
+Änderung
+umbenannt
+
+BAG-Fundstelle
+16-087
+
+15.11.2016
+
+01.01.2017
+
+geändert
+
+16-087
+
+15.11.2016
+
+01.01.2017
+
+umbenannt
+
+16-087
+
+15.11.2016
+
+01.01.2017
+
+geändert
+
+16-087
+
+15.11.2016
+
+01.01.2017
+
+umbenannt
+
+16-087
+
+15.11.2016
+
+01.01.2017
+
+geändert
+
+16-087
+
+15.11.2016
+
+01.01.2017
+
+umbenannt
+
+16-087
+
+15.11.2016
+
+01.01.2017
+
+geändert
+
+16-087
+
+15.11.2016
+
+01.01.2017
+
+umbenannt
+
+16-087
+
+15.11.2016
+
+01.01.2017
+
+geändert
+
+16-087
+
+212.223.3
+Element
+Art. 8 Abs. 1, Tabelle,
+"15'000'000'001
+bis
+20'000'000'000"
+Art. 8 Abs. 1, Tabelle,
+"15'000'000'001
+bis
+20'000'000'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle,
+"20'000'000'001
+bis
+25'000'000'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle,
+"25'000'000'001
+bis
+30'000'000'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle, "ab
+30'000'000'001" /
+"CHF"
+Art. 10 Abs. 1, Tabelle, "bis
+100'000" / "CHF"
+Art. 10 Abs. 1, Tabelle, "100'001
+bis 500'000" /
+"CHF"
+Art. 10 Abs. 1, Tabelle, "500'001
+bis 1'000'000" /
+"CHF"
+Art. 10 Abs. 1, Tabelle, "1'000'001
+bis 5'000'000" /
+"CHF"
+Art. 10 Abs. 1, Tabelle, "5'000'001
+bis 10'000'000" /
+"CHF"
+
+14
+Beschluss
+15.11.2016
+
+Inkrafttreten
+01.01.2017
+
+Änderung
+umbenannt
+
+BAG-Fundstelle
+16-087
+
+15.11.2016
+
+01.01.2017
+
+geändert
+
+16-087
+
+15.11.2016
+
+01.01.2017
+
+geändert
+
+16-087
+
+15.11.2016
+
+01.01.2017
+
+geändert
+
+16-087
+
+15.11.2016
+
+01.01.2017
+
+geändert
+
+16-087
+
+15.11.2016
+
+01.01.2017
+
+geändert
+
+16-087
+
+15.11.2016
+
+01.01.2017
+
+geändert
+
+16-087
+
+15.11.2016
+
+01.01.2017
+
+geändert
+
+16-087
+
+15.11.2016
+
+01.01.2017
+
+geändert
+
+16-087
+
+15.11.2016
+
+01.01.2017
+
+geändert
+
+16-087
+
+15
+Element
+Art. 10 Abs. 1, Tabelle, "10'000'001
+bis 20'000'000" /
+"CHF"
+Art. 10 Abs. 1, Tabelle, "20'000'001
+bis 100'000'000" /
+"CHF"
+Art. 10 Abs. 1, Tabelle,
+"100'000'001 bis
+500'000'000" /
+"CHF"
+Art. 10 Abs. 1, Tabelle, "ab
+500'000'001" /
+"CHF"
+Art. 11 Abs. 1
+Titel T1
+Art. T1-1
+
+212.223.3
+Beschluss
+15.11.2016
+
+Inkrafttreten
+01.01.2017
+
+Änderung
+geändert
+
+BAG-Fundstelle
+16-087
+
+15.11.2016
+
+01.01.2017
+
+geändert
+
+16-087
+
+15.11.2016
+
+01.01.2017
+
+geändert
+
+16-087
+
+15.11.2016
+
+01.01.2017
+
+geändert
+
+16-087
+
+15.11.2016
+15.11.2016
+15.11.2016
+
+01.01.2017
+01.01.2017
+01.01.2017
+
+geändert
+eingefügt
+eingefügt
+
+16-087
+16-087
+16-087
