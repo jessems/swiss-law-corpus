@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.1"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/129259/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/129263/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22992"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über die politischen Rechte (PRG)
-vom 05.06.2012 (Stand 01.01.2014)
+vom 05.06.2012 (Stand 01.01.2017)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 55 bis 63 sowie Artikel 73 und 85 der Kantonsverfassung1) und gestützt auf Artikel 6, Artikel 7 Absatz 1, 2 und 4, Artikel 8 Absatz 1,
@@ -2506,36 +2506,23 @@ Oberhünigen,
 Oberthal,
 
 49
-35
-36
-37
-38
-39
-40
-41
-42
-43
-44
-45
-46
-47
-48
 
 141.1
-Oppligen,
-Riggisberg,
-Rubigen,
-Rüeggisberg,
-Rümligen,
-Rüschegg,
-Schlosswil,
-Schwarzenburg,
-Tägertschi,
-Toffen,
-Wald (BE),
-Walkringen,
-Wichtrach,
-Zäziwil.
+
+35 Oppligen,
+36 Riggisberg,
+37 Rubigen,
+38 Rüeggisberg,
+39 Rümligen,
+40 Rüschegg,
+41 Schlosswil,
+42 Schwarzenburg,
+43 * …
+44 Toffen,
+45 Wald (BE),
+46 Walkringen,
+47 Wichtrach,
+48 Zäziwil.
 
 Bern, 5. Juni 2012
 
@@ -2570,12 +2557,18 @@ Inkrafttreten
 
 01.11.2013
 
+16.11.2016
+
+01.01.2017
+
 Element
 Erlass
 Art. A1-1 Abs. 1,
 25
 Art. A1-1 Abs. 1,
 29
+Art. A2-1 Abs. 1,
+43
 
 Änderung
 Erstfassung
@@ -2589,6 +2582,10 @@ aufgehoben
 
 13-68
 
+aufgehoben
+
+16-081
+
 51
 
 141.1
@@ -2600,6 +2597,8 @@ Art. A1-1 Abs. 1,
 25
 Art. A1-1 Abs. 1,
 29
+Art. A2-1 Abs. 1,
+43
 
 Beschluss
 05.06.2012
@@ -2624,3 +2623,11 @@ BAG-Fundstelle
 aufgehoben
 
 13-68
+
+16.11.2016
+
+01.01.2017
+
+aufgehoben
+
+16-081
