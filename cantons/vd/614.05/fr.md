@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "614.05"
 title: "LOI sur la Cour des comptes"
 lang: "fr"
-version: "2014-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/668a0dae-77b4-4035-b08e-70a908d3af06/html"
+version: "2017-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/5fa83aa0-7065-45e7-a078-c3878b6ca56b/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24149"
 format: "portal-html"
 ---
@@ -120,7 +120,7 @@ décrète
 
 ###### Art. 15 Administration et statut des membres de la Cour des comptes[^4]
 
-<sup>1</sup> La Cour des comptes élabore son budget sur la base des directives budgétaires de l'Etat. Le budget est proposé au Conseil d'Etat par l'intermédiaire du département en charge des finances et il est ensuite présenté au Grand Conseil. Le président de la Cour des comptes est entendu par la Commission des finances. Le représentant du Conseil d'Etat peut apporter ses propres observations.
+<sup>1</sup> La Cour des comptes élabore son budget sur la base des directives budgétaires de l'Etat. Il est proposé au Conseil d'Etat par l'intermédiaire du département en charge des finances et il est ensuite présenté au Grand Conseil. Le président de la Cour des comptes a le droit d'être entendu par la Commission des finances ou peut être convoqué par cette dernière. Le représentant du Conseil d'Etat peut apporter ses propres observations.
 
 <sup>2</sup> La Cour des comptes engage ses collaborateurs selon les dispositions de la législation sur le personnel de l'Etat de Vaud[^5] . Le Conseil d'Etat fixe le niveau de fonction des collaborateurs de la Cour des comptes, sur proposition de cette dernière.
 
@@ -271,9 +271,9 @@ décrète
 [^2]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
 [^3]: Historique: Modif. 3 du 24.05.2022 (Introduction Art. 3, Al. 1, cbis; entrée en vigueur au 01.01.2023; Modification Al. 1; entrée en vigueur au 01.01.2023)
 [^4]: Historique: Modif. 1 du 14.12.2016 (Modification Al. 1; entrée en vigueur au 01.01.2017)
-[^5]: Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 173.31)
+[^5]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
 [^6]: Décret du 20.11.2007 fixant le traitement des membres de la Cour des comptes ( BLV 614.055)
-[^7]: Loi du 12 décembre 1979 d'organisation judiciaire (BLV 173.01)
+[^7]: Loi du 12.12.1979 d'organisation judiciaire (BLV 173.01)
 [^8]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
 [^9]: Historique: Modif. 3 du 24.05.2022 (Introduction Art. 3, Al. 1, cbis; entrée en vigueur au 01.01.2023; Modification Al. 2; entrée en vigueur au 01.01.2023)
 [^10]: Historique: Modif. 3 du 24.05.2022 (Introduction Art. 3, Al. 1, cbis; entrée en vigueur au 01.01.2023; Modification Al. 1,4; entrée en vigueur au 01.01.2023)
@@ -282,5 +282,5 @@ décrète
 [^13]: Historique: Modif. 3 du 24.05.2022 (Introduction Art. 3, Al. 1, cbis; entrée en vigueur au 01.01.2023; Modification Al. 2; entrée en vigueur au 01.01.2023)
 [^14]: Historique: Modif. 2 du 08.12.2020 (Modification Al. 3; entrée en vigueur au 01.03.2021)
 [^15]: Voir l'organigramme de l'Etat de Vaud
-[^16]: Loi du 12.12.1979 d'organisation judiciaire (BLV 173.01)
-[^17]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+[^16]: Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 173.31)
+[^17]: Loi du 12 décembre 1979 d'organisation judiciaire (BLV 173.01)
