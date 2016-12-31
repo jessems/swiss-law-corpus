@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "258.450"
 title: "Verordnung über die finanzielle Beteiligung von verurteilten Personen und Eltern an jugendstrafrechtlichen Sanktionen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/258.450/versions/3949/show_as_json"
+version: "2017-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/258.450/versions/4044/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4763"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die finanzielle Beteiligung von verurteilten Personen und Eltern an jugendstrafrechtlichen Sanktionen[^1]
 
-Vom 21. Dezember 2010 (Stand 1. Januar 2011)
+Vom 21. Dezember 2010 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -25,11 +25,11 @@ beschliesst:
 
 <sup>1</sup> Als Vollzugskosten gelten Kosten, die mit dem Vollzug stationärer oder ambulanter jugendstrafrechtlicher Sanktionen entstehen.
 
-<sup>2</sup> Soweit diese Verordnung nichts anders bestimmt, gilt betreffend Kostentragung bei Unterbringungen die Verordnung über Beiträge an die Betreuung von Kindern und Jugendlichen in Heimen und Pflegefamilien (Kinderbetreuungsverordnung, VKB) vom 25. November 2008 sinngemäss.
+<sup>2</sup> Soweit diese Verordnung nichts anders bestimmt, gilt betreffend Kostentragung bei Unterbringungen die Verordnung über die Beiträge der Kinder, Jugendlichen und Eltern an die Kosten der Unterbringung von Kindern und Jugendlichen in Heimen und in Pflegefamilien (Kinderbetreuungsbeitragsverordnung, KBBV) vom 6. Dezember 2016 sinngemäss. \*
 
 ###### § 2 Stationäre Massnahmen
 
-<sup>1</sup> Die Beteiligung von verurteilten Personen und Eltern an den Kosten von Unterbringungen richtet sich nach §§ 13 ff. der Kinderbetreuungsverordnung.
+<sup>1</sup> Die Beteiligung von verurteilten Personen und Eltern an den Kosten von Unterbringungen richtet sich nach der Kinderbetreuungsbeitragsverordnung. \*
 
 ###### § 3 Übrige Sanktionen
 
@@ -64,14 +64,18 @@ KB 29.12.2010
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 21.12.2010 | 01.01.2011 | Erlass | Erstfassung | KB 29.12.2010 |
+| 06.12.2016 | 01.01.2017 | § 1 Abs. 2 | geändert | KB 10.12.2016 |
+| 06.12.2016 | 01.01.2017 | § 2 Abs. 1 | geändert | KB 10.12.2016 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.12.2010 | 01.01.2011 | Erstfassung | KB 29.12.2010 |
+| § 1 Abs. 2 | 06.12.2016 | 01.01.2017 | geändert | KB 10.12.2016 |
+| § 2 Abs. 1 | 06.12.2016 | 01.01.2017 | geändert | KB 10.12.2016 |
 
 [^1]: Titel redaktionell berichtigt.
 [^2]: SG 258.400.
-[^3]: SG 212.470.
+[^3]: Diese Verordnung ist aufgehoben.
 [^4]: § 7: Diese Änderung wird hier nicht abgedruckt.
