@@ -1,76 +1,62 @@
 ---
 jurisdiction: "VS"
 number: "935.304"
-title: "Beschluss betreffend die Kosten der freiwilligen Vorbereitungskurse, des Intensivtrainings und der obligatorischen Prüfung im Bereich der Beherbergung und der Bewirtung"
+title: "Beschluss betreffend die Kosten der freiwilligen Vorbereitungskurse und der obligatorischen Prüfung im Bereich der Beherbergung und der Bewirtung"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/97609/de"
+version: "2017-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/935.304/versions/2266/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19165"
-format: "pdf"
+format: "lexwork"
 ---
 
 935.304
--1-
 
-Beschluss
-betreffend die Kosten der freiwilligen
-Vorbereitungskurse, des Intensivtrainings und der
-obligatorischen Prüfung im Bereich der
-Beherbergung und der Bewirtung
-vom 25. April 2005
+Beschluss<br>betreffend die Kosten der freiwilligen Vorbereitungskurse und der obligatorischen Prüfung im Bereich der Beherbergung und der Bewirtung
+
+vom 07.12.2016 (Stand 01.01.2017)
+
 Der Staatsrat des Kantons Wallis
-eingesehen den Artikel 16 der Verordnung betreffend das Gesetz über die
-Beherbergung, die Bewirtung und den Kleinhandel mit alkoholischen
-Getränken vom 3. November 2004;
-auf Antrag des Departements für Volkswirtschaft, Institutionen und
-Sicherheit,
+
+eingesehen den Artikel 16 der Verordnung betreffend das Gesetz über die Beherbergung, die Bewirtung und den Kleinhandel mit alkoholischen Getränken vom 3. November 2004;
+
+auf Antrag des Departements für Volkswirtschaft, Energie und Raumentwicklung,
+
 beschliesst:
-Einziger Artikel
-1
-Die Einschreibe- und Schulkosten betreffend die freiwilligen
-Vorbereitungskurse, das Intensivtraining und die obligatorische Prüfung zur
-Erlangung der Prüfungsbestätigung werden wie folgt festgesetzt:
-Einschreibekosten
-Freiwillige Vorbereitungskurse
-1300 Franken
-Intensivtraining
-700 Franken
-Obligatorische Prüfung und Dokumentation
-1500 Franken
-Einschreibekosten für Vorbereitungskurse /
-obligatorische Prüfung (nach Modulen)
-Modul L (GBB, AlkG, Hygiene, Prävention usw.)
-450 Franken
-Modul C (Buchhaltung/Betriebsführung und Organisation)
-350 Franken
-Modul D (Sozialversicherungen, Arbeitsrecht usw.)
-500 Franken
-Obligatorische Prüfung und Dokumentation (pro Modul)
-500 Franken
-Einschreibekosten für Intensivtraining (nach Modulen)
-Modul L (GBB, AlkG, Hygiene, Prävention usw.)
-150 Franken
-Modul C (Buchhaltung/Betriebsführung und Organisation)
-250 Franken
-Modul D (Sozialversicherungen, Arbeitsrecht usw.)
-300 Franken
-Prüfungskosten (nach Modulen, bei Wiederholung)
-Modul L (GBB, AlkG, Hygiene, Prävention usw.)
-200 Franken
-Modul C (Buchhaltung/Betriebsführung und Organisation)
-200 Franken
-Modul D (Sozialversicherungen, Arbeitsrecht usw.)
-200 Franken
-2
-Bei einer Abmeldung innerhalb von zwei Wochen vor Kursbeginn oder dem
-Prüfungsdatum können diese Einschreibekosten nicht rückvergütet werden.
-3
-Dieser Beschluss wird im Amtsblatt publiziert um rückwirkend auf den
-1. Januar 2005 in Kraft zu treten.
-So beschlossen im Staatsrat zu Sitten, den 25. April 2005.
-Der Präsident des Staatsrates: Jean-René Fournier
 
-935.304
--2Der Staatskanzler: Henri v. Roten
+###### Art. 1
 
-Powered by TCPDF (www.tcpdf.org)
+<sup>1</sup> Die Einschreibe- und Schulkosten betreffend die freiwilligen Vorbereitungskurse (Theorie- und Intensivkurs) und die obligatorische Prüfung im Bereich der Beherbergung und Bewirtung werden wie folgt festgesetzt:
+
+- a) Einschreibekosten:
+  -  Theoriekurs
+  -  Intensivkurs
+  -  Obligatorische Prüfung und Dokumentation
+  -  Obligatorische Prüfung und Dokumentation (pro Modul)
+- b) Einschreibekosten für Theoriekurs (pro Modul):
+  -  Modul L (GBB, AlkG, Hygiene, Prävention usw.)
+  -  Modul C (Buchhaltung/Betriebsführung und Organisation)
+  -  Modul D (Sozialversicherungen, Arbeitsrecht usw.)
+- c) Einschreibekosten für Intensivkurs (pro Modul):
+  -  Modul L (GBB, AlkG, Hygiene, Prävention usw.)
+  -  Modul C (Buchhaltung/Betriebsführung und Organisation)
+  -  Modul D (Sozialversicherungen, Arbeitsrecht usw.)
+- d) Prüfungskosten bei Wiederholung (pro Modul):
+  -  Modul L (GBB, AlkG, Hygiene, Prävention usw.)
+  -  Modul C (Buchhaltung/Betriebsführung und Organisation)
+  -  Modul D (Sozialversicherungen, Arbeitsrecht usw.)
+
+<sup>2</sup> Bei einer Abmeldung innerhalb von zwei Wochen vor Kursbeginn oder dem Prüfungsdatum können diese Einschreibekosten nicht rückvergütet werden.
+
+CSW BO/Abl. 51/2016
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 07.12.2016 | 01.01.2017 | Erlass | Erstfassung | BO/Abl. 51/2016 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 07.12.2016 | 01.01.2017 | Erstfassung | BO/Abl. 51/2016 |
