@@ -4,8 +4,8 @@ sr: "172.220.111.343.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/424"
 title: "Ordinanza del DDPS del 21 giugno 2005 sulla valutazione delle funzioni particolari nel DDPS (Ordinanza sulla valutazione delle funzioni nel DDPS)"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/424/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-424-20160101-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/424/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-424-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza del DDPS
 sulla valutazione delle funzioni particolari nel DDPS
 (Ordinanza sulla valutazione delle funzioni nel DDPS)
-del 21 giugno 2005 (Stato 1° gennaio 2016)
+del 21 giugno 2005 (Stato 1° gennaio 2017)
 
 Il Dipartimento federale della difesa, della protezione della popolazione e
 dello sport (DDPS);
@@ -162,8 +162,9 @@ quadri e scuole specializzate oppure in qualità di ufficiali di professione del
 
 5
 
-Nuovo testo giusta il n. II cpv. 1 dell’O del DDPS del 7 dic. 2015, in vigore il 1° gen. 2016
-(RU 2015 5043).
+Nuovo testo giusta il n. II cpv. 1 dell’O del DDPS del 7 dic. 2015 (RU 2015 5043).
+Aggiornato dal n. II dell’O del DDPS dell’8 lug. 2016, in vigore dal 1° gen. 2017
+(RU 2016 2835).
 
 3
 
@@ -364,6 +365,12 @@ Base logistica dell’esercito (BLEs), ISQE, Base d’aiuto alla condotta
 (BAC) e cdt FOA, capicorso presso la SSPE o C BPM.
 (Gruppo d’impiego 5)
 
+6
+
+O sulla valutazione delle funzioni nel DDPS
+
+172.220.111.343.1
+
 2
 
 Ufficiali di professione specialisti, sottufficiali di professione
@@ -385,21 +392,7 @@ Ufficiale di professione specialista
 Aspiranti ufficiali di professione specialisti in possesso di un attestato
 federale di capacità, durante la formazione di base di membro della
 polizia militare.
-
-6
-
-O sulla valutazione delle funzioni nel DDPS
-
-Numero
-
 2.2
-
-172.220.111.343.1
-
-Funzione, criteri di valutazione
-
-Classe di
-stipendio
 
 Ufficiale di professione specialista
 
@@ -447,7 +440,21 @@ Ufficiale di professione specialista
 Uff prof spec in possesso di un attestato federale di capacità e di
 un’istruzione in materia di sicurezza e che sono impiegati in qualità di
 capi impiego (C impg) dei trasporti di sicurezza.
+
+7
+
+172.220.111.343.1
+
+Numero
+
 2.7
+
+Consiglio federale e Amministrazione federale
+
+Funzione, criteri di valutazione
+
+Classe di
+stipendio
 
 Ufficiale di professione specialista
 
@@ -468,20 +475,7 @@ Uff prof spec in possesso di un attestato federale di capacità, di
 un’istruzione in materia di sicurezza e di conoscenze ampliate e che
 sono impiegati in qualità di ufficiali operazioni (uff op), ufficiali di
 stato maggiore nello SM CFS o in funzioni equipollenti.
-7
-
-172.220.111.343.1
-
-Numero
-
 2.9
-
-Consiglio federale e Amministrazione federale
-
-Funzione, criteri di valutazione
-
-Classe di
-stipendio
 
 Ufficiale di professione specialista
 
@@ -515,12 +509,25 @@ C pol giudiziaria mil, cdt del distaccamento del servizio controinformazioni del
 2.12
 
 Ufficiale di professione specialista
+Uff prof spec in possesso di un attestato federale di capacità e di
+un’istruzione di polizia o di un’istruzione speciale e che sono impiegati in qualità di cdt DSPM.
+
+8
 
 25
 
-Uff prof spec in possesso di un attestato federale di capacità e di
-un’istruzione di polizia o di un’istruzione speciale e che sono impiegati in qualità di cdt DSPM.
+O sulla valutazione delle funzioni nel DDPS
+
+Numero
+
 2.13
+
+172.220.111.343.1
+
+Funzione, criteri di valutazione
+
+Classe di
+stipendio
 
 Sottufficiale di professione specialista
 
@@ -550,20 +557,7 @@ Sottufficiale di professione specialista
 Suff prof spec in possesso di un attestato federale di capacità e di
 un’istruzione in materia di sicurezza e che sono impiegati in qualità di
 capi nuclei PM mob.
-8
-
-O sulla valutazione delle funzioni nel DDPS
-
-Numero
-
 2.16
-
-172.220.111.343.1
-
-Funzione, criteri di valutazione
-
-Classe di
-stipendio
 
 Sottufficiale di professione specialista
 
@@ -583,8 +577,8 @@ Suff prof spec in possesso di un attestato federale di capacità e di
 un’istruzione di polizia e che sono impiegati in qualità di suff PM,
 spec log ops o spec trans ops nel CFS o in funzioni equipollenti.
 Aspiranti sottufficiali di professione specialisti in possesso di un
-diploma universitario durante l’istruzione di base di membro del DEE
-10.
+diploma universitario durante l’istruzione di base di membro
+del DEE 10.
 2.18
 
 Sottufficiale di professione specialista
@@ -596,7 +590,21 @@ un’istruzione in materia di sicurezza o di un’istruzione di polizia
 oppure di un’istruzione speciale e che sono impiegati in qualità di sost
 capoposto (sost C po) PM, capogr PM mob, sottufficiale superiore
 (suff sup) nel DSPM o in funzioni equipollenti.
+
+9
+
+172.220.111.343.1
+
+Numero
+
 2.19
+
+Consiglio federale e Amministrazione federale
+
+Funzione, criteri di valutazione
+
+Classe di
+stipendio
 
 Sottufficiale di professione specialista
 
@@ -607,8 +615,8 @@ un’istruzione in materia di sicurezza o di un’istruzione di polizia
 oppure di un’istruzione speciale (protezione delle persone,
 KAMIBES), nonché di conoscenze ampliate e che sono impiegati in
 qualità di sost caposez PM mob, specialista della polizia della circolazione (spec pol circol), specialista KAMIBES, incaricati
-dell’appoggio all’istruzione nelle FOA con FSEA 1, C trans ops
-nel CFS, suff sup soccorritore (soc) nel DSPM o in funzioni equipollenti.
+dell’appoggio all’istruzione nelle FOA con FSEA 1, C trans ops nel
+CFS, suff sup soccorritore (soc) nel DSPM o in funzioni equipollenti.
 Suff prof spec che hanno concluso con successo l’istruzione di base di
 operatore del DEE 10.
 2.20
@@ -623,21 +631,7 @@ un’istruzione speciale (pronto intervento, KAMIBES), nonché di
 conoscenze ampliate e che sono impiegati in qualità di suff impg PM,
 C po PM, esperti KAMIBES, C log ops/sost C Supporto nel CFS,
 insegnanti specialisti nel CFS o in funzioni equipollenti.
-
-9
-
-172.220.111.343.1
-
-Numero
-
 2.21
-
-Consiglio federale e Amministrazione federale
-
-Funzione, criteri di valutazione
-
-Classe di
-stipendio
 
 Sottufficiale di professione specialista
 
@@ -662,9 +656,8 @@ Soldato di professione
 
 10
 
-Aspiranti soldati di professione in possesso di un attestato federale
-di capacità, durante l’istruzione di base di membro della polizia
-militare.
+Aspiranti soldati di professione in possesso di un attestato federale di
+capacità, durante l’istruzione di base di membro della polizia militare.
 2.24
 
 Soldato di professione
@@ -674,6 +667,12 @@ Soldato di professione
 Soldati di professione in possesso di un attestato federale di capacità e
 di conoscenze ampliate e che sono impiegati in qualità di specialisti
 nel campo del materiale e/o delle munizioni.
+
+10
+
+O sulla valutazione delle funzioni nel DDPS
+
+172.220.111.343.1
 
 3
 
@@ -710,20 +709,6 @@ Pilota militare di professione
 
 Pil mil prof con elevate responsabilità a livello di condotta e che sono
 impiegati in qualità di cdt di squadriglia oppure in funzioni equipollenti.
-
-10
-
-O sulla valutazione delle funzioni nel DDPS
-
-172.220.111.343.1
-
-Numero
-
-Funzione, criteri di valutazione
-
-Classe di
-stipendio
-
 3.4
 
 Pilota militare di professione
@@ -766,6 +751,20 @@ responsabilità specialistiche, competenze ampliate e un ampio settore
 di condotta e che sono impiegati in qualità di cdt della Scuola per
 piloti delle Forze aeree, C Air Traffic Management (C ATM),
 C Pianificazione-progetti-prove (C PPP) oppure in funzioni equipollenti.
+
+11
+
+172.220.111.343.1
+
+Consiglio federale e Amministrazione federale
+
+Numero
+
+Funzione, criteri di valutazione
+
+Classe di
+stipendio
+
 3.8
 
 Operatore di bordo di professione
@@ -784,6 +783,15 @@ Operatore di bordo di professione
 Op bordo prof, operatori FLIR di professione o fotografi di bordo di
 professione i cui compiti comportano esigenze particolarmente
 elevate.
+3.9a
+
+Operatore di bordo di professione
+
+22
+
+Op bordo prof, operatori FLIR di professione o fotografi di bordo di
+professione che svolgono autonomamente attività particolarmente
+difficili nell’ambito delle Forze aeree.
 3.10
 
 Operatore di bordo di professione
@@ -793,12 +801,6 @@ Operatore di bordo di professione
 Op bordo prof con elevate responsabilità specialistiche e che sono
 impiegati in qualità di C di un servizio specialistico oppure in funzioni
 equipollenti.
-
-11
-
-172.220.111.343.1
-
-Consiglio federale e Amministrazione federale
 
 4
 
@@ -832,12 +834,25 @@ maggiori.
 4.3
 
 Ufficiale a contratto temporaneo
+Ufficiali a contratto temporaneo che hanno concluso con successo
+l’istruzione a cdt U e che sono impiegati in quanto tali.
+
+12
 
 16
 
-Ufficiali a contratto temporaneo che hanno concluso con successo
-l’istruzione a cdt U e che sono impiegati in quanto tali.
+O sulla valutazione delle funzioni nel DDPS
+
+Numero
+
 4.4
+
+172.220.111.343.1
+
+Funzione, criteri di valutazione
+
+Classe di
+stipendio
 
 Ufficiale a contratto temporaneo
 
@@ -877,20 +892,6 @@ Sottufficiale a contratto temporaneo
 
 Sottufficiali a contratto temporaneo che hanno concluso con successo
 l’istruzione a caposez log e che sono impiegati in quanto tali.
-
-12
-
-O sulla valutazione delle funzioni nel DDPS
-
-172.220.111.343.1
-
-Numero
-
-Funzione, criteri di valutazione
-
-Classe di
-stipendio
-
 4.8
 
 Soldato a contratto temporaneo
@@ -920,6 +921,12 @@ Maestro/maestra di guida
 
 Maestri di guida titolari di una licenza federale per maestro conducente e di un’autorizzazione per maestri conducenti e che sono
 impiegati a tempo pieno in qualità di maestri di guida.
+
+13
+
+172.220.111.343.1
+
+Consiglio federale e Amministrazione federale
 
 6
 
@@ -960,21 +967,7 @@ Responsabile del Servizio cure di una regione medica militare
 Infermieri dipl. SSS, o con una formazione equivalente, con esperienza di condotta, ai quali compete la responsabilità globale di una
 regione medica militare e che contemporaneamente dirigono un
 Centro medico regionale o un’infermeria.
-
-13
-
-172.220.111.343.1
-
-Numero
-
 6.4
-
-Consiglio federale e Amministrazione federale
-
-Funzione, criteri di valutazione
-
-Classe di
-stipendio
 
 Responsabile del Servizio cure dell’esercito
 
@@ -998,11 +991,11 @@ Funzione, criteri di valutazione
 Classe di
 stipendio
 
+7.1
+
 Custode di piazza di tiro
 
 8
-
-7.1
 
 Collaboratori appositamente formati impiegati in una piazza di tiro
 per l’esercizio degli impianti, che eseguono lavori di manutenzione e
@@ -1016,7 +1009,21 @@ Capo di piazza di tiro
 C piazza di tiro nelle piazze d’armi (pz armi) con impianti tecnici
 semplici e prescrizioni semplici concernenti la piazza di tiro, ai quali è
 assegnato personale ausiliario.
+
+14
+
+O sulla valutazione delle funzioni nel DDPS
+
+Numero
+
 7.3
+
+172.220.111.343.1
+
+Funzione, criteri di valutazione
+
+Classe di
+stipendio
 
 Capo di piazza di tiro
 
@@ -1040,11 +1047,12 @@ situati in zone abitate o in occasione di tiri al di sopra di tali zone,
 forniture alla truppa nonché la riparazione e la manutenzione del
 materiale.
 
-14
-
-O sulla valutazione delle funzioni nel DDPS
+15
 
 172.220.111.343.1
+
+Consiglio federale e Amministrazione federale
+
 Allegato 26
 (art. 1)
 
@@ -1102,15 +1110,14 @@ ingegneri addetti alle prove in volo.
 
 6
 
+16
+
 Nuovo testo giusta il n. II cpv. 1 dell’O del DDPS del 7 dic. 2015, in vigore il 1° gen. 2016
 (RU 2015 5043).
 
-15
+O sulla valutazione delle funzioni nel DDPS
 
 172.220.111.343.1
-
-Consiglio federale e Amministrazione federale
-
 Allegato 37
 (art. 1)
 
@@ -1152,14 +1159,15 @@ Cartografi che eseguono lavori cartografici particolarmente difficili.
 
 7
 
-16
-
 Nuovo testo giusta il n. II cpv. 1 dell’O del DDPS del 7 dic. 2015, in vigore il 1° gen. 2016
 (RU 2015 5043).
 
-O sulla valutazione delle funzioni nel DDPS
+17
 
 172.220.111.343.1
+
+Consiglio federale e Amministrazione federale
+
 Allegato 48
 (art. 1)
 
@@ -1215,14 +1223,14 @@ presso ubicazioni esterne.
 
 8
 
+18
+
 Nuovo testo giusta il n. II cpv. 1 dell’O del DDPS del 7 dic. 2015, in vigore il 1° gen. 2016
 (RU 2015 5043).
 
-17
+O sulla valutazione delle funzioni nel DDPS
 
 172.220.111.343.1
-
-Consiglio federale e Amministrazione federale
 
 Numero
 
@@ -1268,6 +1276,9 @@ dell’organizzazione e dello sviluppo continuo di ambiti specialistici.
 8
 
 Capo di una sezione
+
+27
+
 Insegnanti che hanno concluso l’istruzione alla condotta e che sono
 inoltre responsabili della condotta integrale di una sezione sul piano
 tecnico, amministrativo, finanziario e del personale. Sono responsabili dell’intera organizzazione tecnica e del coordinamento specialistico nonché dello svolgimento di corsi. In qualità di capiprogetto,
@@ -1278,13 +1289,12 @@ attuale dell’evoluzione dei settori tecnici interni o esterni all’UFPP e
 garantiscono la formazione di base e la formazione continua del
 personale subordinato.
 
-18
-
-27
-
-O sulla valutazione delle funzioni nel DDPS
+19
 
 172.220.111.343.1
+
+Consiglio federale e Amministrazione federale
+
 Allegato 59
 (art. 1)
 
@@ -1337,38 +1347,32 @@ o che assolvono compiti di direzione equivalenti.
 
 9
 
-Nuovo testo giusta il n. II cpv. 1 dell’O del DDPS del 7 dic. 2015, in vigore il 1° gen. 2016
-(RU 2015 5043).
-
-19
-
-172.220.111.343.1
-
-Consiglio federale e Amministrazione federale
-
-Allegati 6 a 1010
-
-10
-
 20
 
-Abrogati dal n. II cpv. 2 dell’O del DDPS del 7 dic. 2015, con effetto il 1° gen. 2016
+Nuovo testo giusta il n. II cpv. 1 dell’O del DDPS del 7 dic. 2015, in vigore il 1° gen. 2016
 (RU 2015 5043).
 
 O sulla valutazione delle funzioni nel DDPS
 
 172.220.111.343.1
-Allegato 1111
+Allegati 6 a 1010
 
-11
+10
 
-Introdotto dal n. II dell’O del DDPS del 13 dic. 2006 (RU 2006 5275). Abrogato dal n. II
-cpv. 2 dell’O del DDPS del 7 dic. 2015, con effetto il 1° gen. 2016 (RU 2015 5043).
+Abrogati dal n. II cpv. 2 dell’O del DDPS del 7 dic. 2015, con effetto il 1° gen. 2016
+(RU 2015 5043).
 
 21
 
 172.220.111.343.1
 
+Consiglio federale e Amministrazione federale
+
+Allegato 1111
+
+11
+
 22
 
-Consiglio federale e Amministrazione federale
+Introdotto dal n. II dell’O del DDPS del 13 dic. 2006 (RU 2006 5275). Abrogato dal n. II
+cpv. 2 dell’O del DDPS del 7 dic. 2015, con effetto il 1° gen. 2016 (RU 2015 5043).

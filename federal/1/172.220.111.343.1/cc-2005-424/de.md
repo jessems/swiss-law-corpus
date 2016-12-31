@@ -4,8 +4,8 @@ sr: "172.220.111.343.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/424"
 title: "Verordnung des VBS vom 21. Juni 2005 über die Bewertung der besonderen Funktionen im VBS (Funktionsbewertungsverordnung VBS)"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/424/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-424-20160101-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/424/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-424-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Funktionen im VBS
 172.220.111.343.1
 
 (Funktionsbewertungsverordnung VBS)
-vom 21. Juni 2005 (Stand am 1. Januar 2016)
+vom 21. Juni 2005 (Stand am 1. Januar 2017)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz
 und Sport (VBS),
@@ -167,8 +167,9 @@ sind.
 
 5
 
-Fassung gemäss Ziff. II Abs. 1 der V des VBS vom 7. Dez. 2015, in Kraft seit
-1. Jan. 2016 (AS 2015 5043).
+Fassung gemäss Ziff. II Abs. 1 der V des VBS vom 7. Dez. 2015 (AS 2015 5043).
+Bereinigt gemäss Ziff. II der V des VBS vom 8. Juli 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 2835).
 
 3
 
@@ -720,6 +721,14 @@ Berufsbordoperateur/in
 
 BBO, Berufs-FLIR-Operateure/Operateurinnen oder Berufsbordfotografen/-fotografinnen, deren Obliegenheiten besonders hohe
 Anforderungen stellen.
+3.9a
+
+Berufsbordoperateur/in
+
+22
+
+BBO, Berufs-FLIR-Operateure/Operateurinnen oder Berufsbordfotografen/-fotografinnen, die selbständig im Rahmen der Luftwaffe
+besonders schwierige Tätigkeiten ausüben.
 3.10
 
 Berufsbordoperateur/in
