@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Ordonnance de l'Institut suisse des produits thérapeutiques du 9 novembre 2001 concernant l'édiction de la pharmacopée et la reconnaissance d'autres pharmacopées"
 lang: "fr"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20160701-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ la reconnaissance d’autres pharmacopées1
 
 812.214.11
 
-du 9 novembre 2001 (Etat le 1er juillet 2016)
+du 9 novembre 2001 (Etat le 1er janvier 2017)
 
 Le Conseil de l’Institut suisse des produits thérapeutiques (Conseil de l’Institut),
 vu l’art. 52, al. 1, de la loi du 15 décembre 2000 sur les produits thérapeutiques
@@ -34,13 +34,13 @@ Pharmacopée
 Sont reconnus au titre de pharmacopée:
 a.
 
-la Pharmacopoea Europaea, 8e édition7 (Ph. Eur. 8), de novembre 2012, le
-supplément 8.1 à la Pharmacopoea Europaea de mars 2013, le supplément
-8.2 à la Pharmacopoea Europaea de juin 2013, le supplément 8.3 à la
-Pharmacopoea Europaea de novembre 2013, le supplément 8.4 à la Pharmacopoea Europaea de mars 2014, le supplément 8.5 à la Pharmacopoea
-Europaea de juin 2014, le supplément 8.6 à la Pharmacopoea Europaea de
-novembre 2014, le supplément 8.7 à la Pharmacopoea Europaea de mars
-2015 et le supplément 8.8 à la Pharmacopoea Europaea de juin 2015;
+la Pharmacopoea Europaea, 9e édition7 (Ph. Eur. 9), de novembre 2015;
+
+b.
+
+la Pharmacopoea Helvetica, 11e édition8 (Ph. Helv. 11), de mars 2012, le
+supplément 11.1 à la Pharmacopoea Helvetica de juin 2013 et le supplément
+11.2 à la Pharmacopoea Helvetica de mai 2015.
 
 RO 2001 3008
 1
@@ -57,8 +57,8 @@ Nouvelle teneur selon le ch. I de l’annexe 7 à l’O du 22 juin 2006 sur les 
 complémentaires et les phytomédicaments, en vigueur depuis le 1er oct. 2006
 (RO 2006 3641).
 6
-Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 13 mai 2016, en vigueur
-depuis le 1er juil. 2016 (RO 2016 1689).
+Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 16 sept. 2016, en vigueur
+depuis le 1er janv. 2017 (RO 2016 3229).
 7
 Les versions originales de la Pharmacopoea Europaea sont publiées par le Conseil de
 l’Europe. L’édition originale française peut être obtenue auprès de l’Office fédéral des
@@ -67,19 +67,17 @@ www.publicationsfederales.admin.ch, aux conditions fixées par l’ordonnance du
 19 nov. 2014 sur les émoluments relatifs aux publications (OEmol-Publ; RS 172.041.11).
 Jusqu’à la publication de la version allemande, les épreuves des textes en langue allemande peuvent être obtenues auprès de la division Pharmacopée de l’Institut suisse des
 produits thérapeutiques.
+8
+La Pharmacopoea Helvetica est publiée par l’Institut suisse des produits thérapeutiques;
+elle peut être obtenue auprès de l’OFCL, Vente des publications fédérales, 3003 Berne,
+www.publicationsfederales.admin.ch, aux conditions fixées par l’OEmol-Publ.
 
 1
 
 812.214.11
-b.
+Art. 1a9
 
 Substances thérapeutiques
-
-la Pharmacopoea Helvetica, 11e édition8 (Ph. Helv. 11), de mars 2012, le
-supplément 11.1 à la Pharmacopoea Helvetica de juin 2013 et le supplément
-11.2 à la Pharmacopoea Helvetica de mai 2015.
-
-Art. 1a9
 
 Pharmacopées reconnues
 
@@ -91,15 +89,10 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2002.
 
-8
-
 9
 
 2
 
-La Pharmacopoea Helvetica est publiée par l’Institut suisse des produits thérapeutiques;
-elle peut être obtenue auprès de l’OFCL, Vente des publications fédérales, 3003 Berne,
-www.publicationsfederales.admin.ch, aux conditions fixées par l’OEmol-Publ.
 Introduit par le ch. I de l’annexe 7 à l’O du 22 juin 2006 sur les médicaments complémentaires et les phytomédicaments, en vigueur depuis le 1er oct. 2006 (RO 2006 3641).
 
 Ediction de la pharmacopée et reconnaissance d’autres pharmacopées.
