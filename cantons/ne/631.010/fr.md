@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "631.010"
 title: "Arrêté fixant les taux d'intérêts pour la perception de l'impôt cantonal direct, de l'impôt communal direct et de leurs contributions annexes"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/57025/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/57026/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10794"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ contributions annexes
 
 Etat au
 er
-1 janvier 2015
+1 janvier 2017
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les contributions directes (LCdir), du 21 mars 20001);
@@ -35,27 +35,28 @@ années 2015 et
 2016
 
 Article premier 1Le taux de l'intérêt compensatoire en faveur du contribuable
-prévu à l'article 234, lettre a, LCdir est de 1% l'an.
+prévu à l'article 234, lettre a LCdir est de 1% l'an.
 2
 
 Le taux de l'intérêt compensatoire à charge du contribuable prévu à l'article
-234, lettre b, LCdir est de 3% l'an.
+234, lettre b LCdir est de 3% l'an.
 
 Intérêt
-Art. 2 1Le taux de l'intérêt compensatoire en faveur du contribuable prévu à
+Art. 22) 1Le taux de l'intérêt compensatoire en faveur du contribuable prévu à
 compensatoire dès
-l'article 234, lettre a, LCdir est de 1% l'an.
+l'article 234, lettre a LCdir est de 0.00% l'an.
 l'année 2017
 2
 
 Le taux de l'intérêt compensatoire à charge du contribuable prévu à l'article
-234, lettre b, LCdir est de 3.5% l'an.
+234, lettre b LCdir est de 3.5% l'an.
 Intérêt moratoire
-années 2015 et
-2016
+Art. 33) 1Le taux de l'intérêt moratoire prévu aux articles 229, alinéa 2, 235 et
+er
+du 1 janvier 2015
+238, alinéa 2 LCdir est de 3% l'an pour les montants d'impôt dus en dehors de
+au 31 mars 2017
 
-Art. 3 1Le taux de l'intérêt moratoire prévu aux articles 229, alinéa 2, 235 et
-238, alinéa 2, LCdir est de 3% l'an pour les montants d'impôt dus en dehors de
 facilités de paiement accordées par le service des contributions.
 2
 
@@ -65,13 +66,15 @@ l'octroi des facilités de paiement, pour autant que les conditions fixées soie
 respectées.
 3
 
-Les taux d'intérêts prévus aux alinéas 1 et 2 s'appliquent, durant l'année civile
+Les taux d'intérêts prévus aux alinéas 1 et 2 s'appliquent, durant la période
 concernée, à toutes les créances fiscales, amendes et frais.
 Intérêt moratoire
-dès l'année 2017
+er
+dès le 1 avril
+2017
 
-Art. 4 1Le taux de l'intérêt moratoire prévu aux articles 229, alinéa 2, 235 et
-238, alinéa 2, LCdir est de 8% l'an pour les montants d'impôt dus en dehors de
+Art. 44) 1Le taux de l'intérêt moratoire prévu aux articles 229, alinéa 2, 235 et
+238, alinéa 2 LCdir est de 8% l'an pour les montants d'impôt dus en dehors de
 facilités de paiement accordées par le service des contributions.
 2
 
@@ -79,24 +82,34 @@ Il est de 4% l'an pour les montants d'impôt dus dans le cadre de facilités de
 paiement accordées par le service des contributions. Ce taux s'applique dès
 l'octroi des facilités de paiement, pour autant que les conditions fixées soient
 respectées.
-3
-
-Les taux d'intérêts prévus aux alinéas 1 et 2 s'appliquent, durant l'année civile
-concernée, à toutes les créances fiscales, amendes et frais.
 o
 
 FO 2014 N 38
 1)
 RSN 631.0
+2)
+er
+Teneur selon A du 16 novembre 2016 (FO 2016 N° 46) avec effet au 1 janvier 2017
+3)
+er
+Teneur selon A du 21 décembre 2016 (FO 2016 N° 51) avec effet au 1 janvier 2017
+4)
+er
+Teneur selon A du 21 décembre 2016 (FO 2016 N° 51) avec effet au 1 janvier 2017
 
 1
 
 631.010
+3
+
+Les taux d'intérêts prévus aux alinéas 1 et 2 s'appliquent, à compter du 1er
+avril 2017 et pour l’année civile concernée, à toutes les créances fiscales,
+amendes et frais.
 Intérêt
 rémunératoire
 
-Art. 5 1Le taux de l'intérêt rémunératoire prévu aux articles 236 et 238, alinéa
-3, LCdir est de 1%.
+Art. 55) 1Le taux de l'intérêt rémunératoire prévu aux articles 236 et 238,
+alinéa 3 LCdir est de 0.00%.
 2
 
 Il commence à courir dès que le montant total des versements dépasse le
@@ -105,15 +118,13 @@ Intérêt sur les
 montants d'impôt
 restitués
 
-Art. 6 1Le taux de l'intérêt sur les montants d'impôt restitués prévu à l'article
-243 LCdir est de 1% l'an.
+Art. 66) 1Le taux de l'intérêt sur les montants d'impôt restitués prévu à l'article
+243 LCdir est de 0.00% l'an.
 2
 
 Le taux d'intérêt s'applique, durant l'année civile concernée, à toutes les
 créances du contribuable.
-1
-
-Montants d'intérêt Art. 7 Les montants de l'intérêt compensatoire à charge du contribuable et
+Montants d'intérêt Art. 7 1Les montants de l'intérêt compensatoire à charge du contribuable et
 de peu
 ceux de l'intérêt moratoire inférieurs à 75 francs par période fiscale ne sont pas
 d'importance
@@ -139,7 +150,7 @@ Abrogation
 
 Art. 10 L'arrêté fixant les taux d'intérêts pour la perception de l'impôt cantonal
 direct, de l'impôt communal direct et de leurs contributions annexes, du 21
-décembre 20052), est abrogé.
+décembre 20057), est abrogé.
 
 Disposition
 transitoire
@@ -161,8 +172,15 @@ Le présent arrêté entre en vigueur le 1er janvier 2015.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-2)
+5)
+6)
+7)
 
 2
 
+er
+
+Teneur selon A du 16 novembre 2016 (FO 2016 N° 46) avec effet au 1 janvier 2017
+er
+Teneur selon A du 16 novembre 2016 (FO 2016 N° 46) avec effet au 1 janvier 2017
 FO 2005 N°100
