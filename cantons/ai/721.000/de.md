@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "721.000"
 title: "Wasserbaugesetz"
 lang: "de"
-version: "2015-04-26"
-source: "https://www.lexfind.ch/tolv/5243/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/5248/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1408"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – April 2016
 1
 
 721.000
@@ -25,11 +25,11 @@ beschliesst:
 
 I. Allgemeine Bestimmungen
 
-Art. 1
+Art. 13
 1
 
 Dieses Gesetz regelt den Vollzug des Bundesgesetzes über den Wasserbau. Es
-regelt ferner die Wasserbaupolizei.
+regelt ferner die Wasserbaupolizei und die Festlegung des Gewässerraums gemäss dem eidgenössischen Gewässerschutzrecht.
 
 Zweck
 
@@ -41,7 +41,7 @@ Sachwerten vor schädlichen Auswirkungen des Wassers, insbesondere vor Überschw
 
 Der Hochwasserschutz erfolgt in erster Linie durch einen sachgerechten Unterhalt
 der Gewässer und durch raumplanerische Massnahmen. Sind bauliche Schutzmassnahmen in oder an Gewässern erforderlich, sind diese unter Wahrung oder Wiederherstellung möglichst naturnaher Verhältnisse vorzunehmen.
-Art. 23
+Art. 24
 1
 
 Dieses Gesetz gilt für alle öffentlichen, oberirdischen Gewässer.
@@ -57,13 +57,15 @@ fliessenden oder stehenden Gewässer, auch wenn sie eingedolt sind und wenn sie
 gemäss Gewässerschutzgesetzgebung nicht als Meteorwasserkanäle bezeichnet
 sind.
 
-1 Mit Revisionen vom 25. April 2004, 24. April 2005, 26. April 2009, 29. April 2012 und 26. April 2015.
+1 Mit Revisionen vom 25. April 2004, 24. April 2005, 26. April 2009, 29. April 2012, 26. April 2015 und
+24. April 2016
 2 Titel und Ingress abgeändert durch LdsgB vom 25. April 2004.
-3 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004 und 26. April 2015.
+3 Abgeändert (Abs. 1) durch LdsgB vom 24. April 2016 (Inkrafttreten 1. Januar 2017).
+4 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004 und 26. April 2015.
 
 Geltungsbereich
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – April 2016
 
 721.000
 
@@ -127,7 +129,7 @@ Die Bezirke und die Feuerschaugemeinde Appenzell berücksichtigen in ihren Nutzu
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 1 Abgeändert (Abs. 3) durch LdsgB vom 25. April 2004.
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – April 2016
 3
 
 721.000
@@ -152,19 +154,24 @@ Art. 91
 
 1
 
-In Absprache mit den Bezirken und der Feuerschaugemeinde Appenzell kann das
-Departement zur Freihaltung des Bodens, der für den Bau künftiger oder den Unterhalt bestehender Hochwasserschutzbauten erforderlich ist, Baulinienpläne erlassen.
+Das Departement legt nach Anhörung der Planungsbehörde den Gewässerraum
+der oberirdischen Gewässer fest und erlässt einen Gewässerraumlinienplan.
 
-Gewässerbaulinien
+Gewässerraumlinien
 
 2
 
-Baulinien im Sinne von Abs. 1 dieses Artikels gehen allen anderen Abstandsvorschriften vor. Art. 51 des Baugesetzes vom 29. April 2012 (BauG) ist sinngemäss
-anwendbar.
+Das Departement schreibt Gewässerraumlinien oder Planänderungen amtlich aus
+und legt sie 30 Tage öffentlich auf.
 3
 
-Vor dem Erlass legt das Departement den Baulinienplan während 30 Tagen öffentlich auf. Die betroffenen Grundeigentümer werden schriftlich benachrichtigt.
-III. Gewässerunterhalt und –bau
+Die Einspracheberechtigung richtet sich nach dem Verwaltungsverfahrensgesetz
+vom 30. April 2000 (VerwVG). Zusätzlich sind bei Vorhaben auf ihrem Planungsgebiet die Planungsbehörden berechtigt, Einsprache zu führen und daran anschliessend Rekurs und Beschwerde zu erheben.
+4
+
+Gewässerraumlinien gehen allen anderen Abstandsvorschriften vor. Im Übrigen gilt
+die Regelung zu den Baulinien gemäss Baugesetz sinngemäss.
+III. Gewässerunterhalt und -bau
 
 Art. 10
 1
@@ -181,14 +188,13 @@ Verbauungswerken.
 
 Bei Unterhaltsarbeiten sind die regionalen und überregionalen Anliegen des Naturund Landschaftsschutzes, des Gewässerschutzes, der Fischerei und des Waldes
 angemessen zu berücksichtigen.
-
 1 Abgeändert (Abs. 2 und 3) durch LdsgB vom 25. April 2004. Abgeändert (Abs. 2) durch Baugesetz
-vom 29. April 2012 (Inkrafttreten: 1. Januar 2013).
+vom 29. April 2012 (Inkrafttreten: 1. Januar 2013). Abgeändert durch LdsgB vom 24. April 2016 (Inkrafttreten 1. Januar 2017).
 
 Begriffe
 a) Gewässerunterhalt
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – April 2016
 
 721.000
 
@@ -256,7 +262,7 @@ Die Ausarbeitung eines Gewässerbauprojektes und dessen Ausführung sind Sache d
 
 1 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004.
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – April 2016
 5
 
 721.000
@@ -273,10 +279,11 @@ der Auflage schriftlich zu benachrichtigen.
 b) Auflage
 
 Art. 171
-Zur Ergreifung eines Rechtsmittels ist, in Ergänzung zu Art. 37 VerwVG, jede im
-Kanton wohnhafte natürliche Person berechtigt.
+Die Einspracheberechtigung richtet sich nach dem VerwVG. Zusätzlich ist jede im
+Kanton wohnhafte natürliche Person berechtigt, Einsprache zu führen und daran
+anschliessend Rekurs und Beschwerde zu erheben.
 
-c) Popularbeschwerde
+Popularbeschwerde
 
 IV. Kostentragung
 
@@ -302,22 +309,23 @@ Bei Massnahmen des Gewässerbaus kann der Kanton einen Beitrag bis zu 80 %
 der nach Abzug allfälliger Bundesbeiträge verbleibenden beitragsberechtigten Kosten leisten. Ein analoger Beitrag kann an Aufräumarbeiten nach Naturereignissen
 geleistet werden.
 
-b) Gewässerbau
-
-Art. 21
-Bei Hochwasserkatastrophen kann die Standeskommission ausserordentliche Beiträge gewähren, um die sofortige Einleitung sichernder Massnahmen und den unverzüglichen Beginn der Wiederinstandstellungsarbeiten zu erleichtern.
-1 Neue Fassung durch LdsgB vom 25. April 2004.
+1 Neue Fassung durch LdsgB vom 25. April 2004. Abgeändert durch LdsgB vom 24. April 2016 (Inkrafttreten 1. Januar 2017).
 2 Abgeändert (Abs. 1) durch LdsgB vom 25. April 2004.
 
-c) Ausserordentliche Beiträge
+b) Gewässerbau
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – April 2016
 
 721.000
 
 6
 
+Art. 21
+c) Ausserordentliche Beiträge
+
+Bei Hochwasserkatastrophen kann die Standeskommission ausserordentliche Beiträge gewähren, um die sofortige Einleitung sichernder Massnahmen und den unverzüglichen Beginn der Wiederinstandstellungsarbeiten zu erleichtern.
 Art. 22
+
 Perimeterverfahren
 a) Grundsatz
 
@@ -366,22 +374,20 @@ durch das Departement.
 2
 
 Bewilligungen aufgrund anderer Rechtserlasse bleiben vorbehalten.
+
+Gesetzessammlung Appenzell I. Rh. – April 2016
+7
+
+721.000
+
 Art. 271
-
-b) Materialbezug
-
 1
 
 Der regelmässige Bezug von Material aus Rüfen, Flüssen und Bächen, welcher
 über einen Gewässerunterhalt im Sinne von Art. 10 Abs. 2 dieses Gesetzes hinausgeht, bedarf der Bewilligung durch das Departement, wofür unter Berücksichtigung
 der Entnahmemenge eine angemessene Gebühr erhoben werden kann.
 
-1 Abgeändert durch LdsgB vom 25. April 2004.
-
-Gesetzessammlung Appenzell I. Rh. – April 2015
-7
-
-721.000
+b) Materialbezug
 
 2
 
@@ -418,29 +424,30 @@ Grundeigentümern ein gesetzliches Pfandrecht zu, das allen anderen eingetragene
 
 Grundpfandrecht
 
-Art. 311
+Art. 312
 1
 
 Widerhandlungen gegen Vorschriften der kantonalen Wasserbaugesetzgebung
 und der gestützt darauf erlassenen Verfügungen werden mit Busse bestraft. Das
 Strafverfahren richtet sich nach dem Einführungsgesetz zur Schweizerischen Strafprozessordnung.
-2
 
-Wird die Widerhandlung im Betrieb einer juristischen Person oder einer Kollektivoder Kommanditgesellschaft begangen, so sind die Strafbestimmungen auf die Mitglieder der Organe oder der Gesellschaft anwendbar, die für diese gehandelt haben
-oder hätten handeln sollen, für Bussen und Kosten jedoch unter solidarischer Mithaftung der juristischen Person oder Gesellschaft.
-
-1 Aufgehoben (Abs. 3) durch LdsgB vom 25. April 2004. Abgeändert (Abs. 1) durch LdsgB vom
+1 Abgeändert durch LdsgB vom 25. April 2004.
+2 Aufgehoben (Abs. 3) durch LdsgB vom 25. April 2004. Abgeändert (Abs. 1) durch LdsgB vom
 24. April 2005 (Inkrafttreten: 1. Januar 2007). Abgeändert (Abs. 1) durch EG StPO vom 26. April
 2009 (Inkrafttreten: 1. Januar 2011).
 
 Strafbestimmungen
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – April 2016
 
 721.000
 
 8
 
+2
+
+Wird die Widerhandlung im Betrieb einer juristischen Person oder einer Kollektivoder Kommanditgesellschaft begangen, so sind die Strafbestimmungen auf die Mitglieder der Organe oder der Gesellschaft anwendbar, die für diese gehandelt haben
+oder hätten handeln sollen, für Bussen und Kosten jedoch unter solidarischer Mithaftung der juristischen Person oder Gesellschaft.
 Art. 32
 Ersatzvornahme
 
@@ -468,4 +475,5 @@ Der Grosse Rat bestimmt, unter Vorbehalt der Genehmigung von Art. 12 Abs. 3 und
 Art. 23 durch den Bundesrat, das Inkrafttreten dieses Gesetzes.
 Vom Grossen Rat am 19. November 2001 per 1. Januar 2002 in Kraft gesetzt.
 
-1 Aufgehoben durch LdsgB vom 25. April 2004.
+1 Aufgehoben durch LdsgB vom 25. April 2004. Abgeändert und aufgehoben (Art. 34) durch LdsgB
+vom 24. April 2016 (Inkrafttreten 1. Januar 2017).
