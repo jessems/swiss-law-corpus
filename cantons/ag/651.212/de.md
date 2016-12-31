@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "651.212"
 title: "Verordnung über die Bewertung der Grundstücke"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/1386/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/243923/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/505"
 format: "pdf"
 ---
@@ -13,11 +13,10 @@ format: "pdf"
 
 Verordnung
 über die Bewertung der Grundstücke (VBG)
-Vom 4. November 1985 (Stand 1. Januar 2003)
+Vom 4. November 1985 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf § 52 Abs. 4 des Steuergesetzes (Gesetz über die Steuern auf Einkommen, Vermögen, Grundstückgewinnen, Erbschaften und Schenkungen) vom
-13. Dezember 1983 1), *
+gestützt auf § 51 Abs. 6 des Steuergesetzes (StG) vom 15. Dezember 1998 1), *
 beschliesst:
 
 1. Bewertungsgrundsätze
@@ -25,8 +24,7 @@ beschliesst:
 § 1
 Gegenstand der Bewertung
 1
-Gegenstand der Bewertung bilden die Grundstücke im Sinne von § 39 Abs. 1 des
-Steuergesetzes (StG).
+Gegenstand der Bewertung bilden die Grundstücke gemäss § 51 Abs. 1 des Steuergesetzes (StG). *
 2
 Zu den mit dem Grundstück fest verbundenen Sachen und Rechten gehören ebenfalls
 a)
@@ -36,7 +34,11 @@ die Fahrnisbauten gemäss Art. 677 ZGB, sofern die Absicht der bleibenden
 Verbindung vorliegt,
 c)
 die Dauerbauten auf fremdem Boden ohne selbstständiges Baurecht.
-
+§ 2
+Ausnahmen
+1
+Keine Steuerwerte sind zu ermitteln für
+a) * Grundstücke des Bundes und seiner Anstalten, soweit die Bundesgesetzgebung eine Befreiung von der Steuerpflicht vorschreibt (§ 13 Abs. 1 lit. a StG);
 1)
 2)
 
@@ -44,32 +46,15 @@ SAR 651.100
 SR 210
 
 * Änderungstabellen am Schluss des Erlasses
-AGS Bd. 11 S. 583
 
 1
 
 651.212
-§ 2
-Ausnahmen
-1
-Keine Steuerwerte sind zu ermitteln für
-a)
-Grundstücke des Bundes und seiner Anstalten, soweit die Bundesgesetzgebung eine Befreiung von der Steuerpflicht vorschreibt (§ 12 lit. a StG);
-b)
-Grundstücke des Staates und seiner Anstalten, ausgenommen jene, die einer
-selbstständigen staatlichen Anstalt gehören (§ 12 lit. b und § 100 Abs. 1 lit. a
-StG);
-c)
-Grundstücke der aargauischen Einwohner- und Ortsbürgergemeinden und
-deren Anstalten, der aargauischen Gemeindeverbände, der aargauischen
-Kirchgemeinden und der aargauischen Landeskirchen, mit Ausnahme der im
-Gebiet einer anderen Einwohnergemeinde liegenden Grundstücke, soweit es
-sich nicht um Verwaltungsvermögen oder Wald handelt (§ 12 lit. c und § 100
-Abs. 1 lit. b StG);
-d)
-Grundstücke im Eigentum einer steuerbefreiten juristischen Person mit besonderen Zwecken, ausgenommen jene, die der Eigentümerin zur Hauptsache nur
-durch ihren Vermögenswert und ihren Vermögensertrag dienen (§ 13 Abs. 2
-StG);
+b) * Grundstücke des Staates und seiner Anstalten, ausgenommen jene, die einer
+selbstständigen staatlichen Anstalt gehören (§ 13 Abs. 1 lit. b und § 159
+Abs. 2 StG);
+c) * Grundstücke der aargauischen Einwohner- und Ortsbürgergemeinden und deren Anstalten, der aargauischen Gemeindeverbände, der aargauischen Kirchgemeinden und der aargauischen Landeskirchen (§ 13 Abs. 1 lit. c StG);
+d) * Grundstücke im Eigentum einer gemäss § 14 steuerbefreiten juristischen Person mit besonderen Zwecken;
 e)
 Grundstücke, die im Eigentum einer Kapitalgesellschaft (Aktiengesellschaft,
 Gesellschaft mit beschränkter Haftung, Kommanditaktiengesellschaft) oder
@@ -81,26 +66,19 @@ Die mit dem Grundstück verbundenen Nutzungen, Rechte, Lasten, Dienstbarkeiten
 und Grundlasten sind bei der Bewertung zu berücksichtigen.
 § 4
 Bewertungsstichtag
-Die Grundstücke sind nach ihrem Bestand und ihrer Nutzung auf den Bewertungsstichtag 1. Januar 1999 zu schätzen. *
-2
-Bei Einzelschätzungen (§ 52 Abs. 3 StG) bildet der Beginn der Veranlagungsperiode, welcher der Einleitung der Schätzung folgt, den Bewertungsstichtag. Massgebend sind Bestand und Nutzung an diesem Stichtag. *
-3
-Ergeben sich in Bestand und Nutzung zwischen der Vornahme der Schätzung und
-dem Bewertungsstichtag Änderungen, ist die Schätzung zu berichtigen.
 1
-
+…*
+2
+Bei Einzelschätzungen (§ 218 Abs. 2 StG) sind die Verhältnisse am Ende derjenigen Steuerperiode massgebend, in der die wesentliche Änderung erfolgte oder bei
+unrichtigen Werten die Einleitung der Neuschätzung stattfand. *
+3
+…*
 § 5*
 Wertbasis
 1
-Wertbasis für die allgemeine Neuschätzung bilden die Verhältnisse am 1. Mai
-1998.
+Wertbasis bilden die Verhältnisse am 1. Mai 1998. *
 2
-Bei Einzelschätzungen sind die Verhältnisse im Zeitpunkt der Schätzung massgebend. Der Steuerwert und der Eigenmietwert sind auf die Wertbasis 1. Mai 1998
-zurückzurechnen.
-
-2
-
-651.212
+…*
 § 6
 Subventionen
 1
@@ -114,11 +92,20 @@ dieser Beschränkung beim Verkehrswert Rechnung zu tragen.
 1
 Überbaute Grundstücke sind mit Land und Bauten als Einheit zu bewerten.
 2
-Der Begriff des überbauten Grundstückes ergibt sich sinngemäss aus § 40 der Verordnung vom 13. Juli 1984 zum Steuergesetz (StGV) 1).
+Der Begriff des überbauten Grundstückes richtet sich nach § 46 der Verordnung
+zum Steuergesetz (StGV) vom 11. September 2000 3). *
+
+3)
+
+2
+
+SAR 651.111
+
+651.212
 § 8
 
 Landwirtschaftliche Nutzung
-(§ 39 Abs. 2 StG)
+(§ 51 Abs. 2 StG) *
 1
 Ein Grundstück ist landwirtschaftlich genutzt, wenn es der landwirtschaftlichen,
 bodenabhängigen Produktion sowie Betrieben des produzierenden Gartenbaus
@@ -133,36 +120,38 @@ Wohnräume von Gebäuden gelten insoweit als landwirtschaftlich genutzt, als sie
 unmittelbar dem landwirtschaftlichen Voll- und Zuerwerbsbetrieb dienen.
 4
 Bei Wohngebäuden von Nebenerwerbsbetrieben mit weniger als 3 Hektaren Fläche
-liegt keine landwirtschaftliche Nutzung im Sinne von § 39 Abs. 2 StG vor. *
+liegt keine landwirtschaftliche Nutzung gemäss § 51 Abs. 2 StG vor. *
 5
 Die Qualifikation über die landwirtschaftliche Nutzung eines Grundstückes besagt
 nichts über dessen Zugehörigkeit zum Geschäftsvermögen oder zum Privatvermögen des Eigentümers.
 § 9
 Wald
+1
 Sämtliche der Forstgesetzgebung unterstehenden Flächen sind als Wald zu bewerten.
 2
-Die forstwirtschaftliche Nutzung von Bauten wird der landwirtschaftlichen Nutzung im Sinne von § 39 Abs. 2 StG gleichgestellt.
-1
+Die forstwirtschaftliche Nutzung von Bauten wird der landwirtschaftlichen Nutzung gemäss § 51 Abs. 2 StG gleichgestellt. *
 
-1)
-
-SAR 651.111
-
-3
-
-651.212
 1.2. Vermögenssteuerwert von Grundstücken
 1.2.1. Bewertung nach landwirtschaftlichen Kriterien
 § 10 *
 
 Vermögenssteuerwert gleich Ertragswert
-(§ 39 Abs. 2 StG)
+(§ 51 Abs. 2 StG) *
 1
-Massgebend für die Bewertung des Ertragswertes im Sinne von § 39 Abs. 2 StG
-sind die Anleitungen für die Schätzung des landwirtschaftlichen Ertragswertes und
-für die Schätzung des Ertragswertes der Betriebe des produzierenden Gartenbaus
-vom 25. Oktober 1995 in den Anhängen 1 und 2 der Verordnung über das bäuerliche Bodenrecht vom 4. Oktober 1993 1).
+Massgebend für die Bewertung des Ertragswertes gemäss § 51 Abs. 2 StG sind die
+Anleitungen für die Schätzung des landwirtschaftlichen Ertragswertes und für die
+Schätzung des Ertragswertes der Betriebe des produzierenden Gartenbaus vom
+25. Oktober 1995 im Anhang 1 der Verordnung über das bäuerliche Bodenrecht
+vom 4. Oktober 1993 4). *
 
+4)
+
+SR 211.412.110; zu beziehen beim Bundesamt für Bauten und Logistik (BBL), Verkauf
+Bundespublikationen, 3003 Bern (AS 1995 5147, 2003 4539)
+
+3
+
+651.212
 1.2.2. Bewertung nach nichtlandwirtschaftlichen Kriterien
 § 11 *
 
@@ -185,27 +174,15 @@ Berechnung mit dem gewichteten Ertragswert und dem Realwert, sofern weder Kaufpr
 Verkehrswert = ((Gewichtung x Ertragswert) + Realwert) / (Gewichtung + 1)
 § 13
 Gewichtung
+1
 Der Realwert wird mit dem Faktor 1,0, der Ertragswert je nach seiner wirtschaftlichen Bedeutung mit dem Faktor 0,1 bis 4,0 gewichtet. Die Kriterien zur Gewichtung
 des Ertragswertes ergeben sich aus Tabelle 16 des Anhangs.
-
-1
-
 § 14
 Realwert
+1
 Der Realwert entspricht bei überbauten Grundstücken der Summe aus Zeitwert der
 Gebäulichkeiten und den Nebenkosten sowie dem Landwert. Die technische Altersentwertung ist auf Grund von Tabelle 15 des Anhangs zu ermitteln.
-
-1
-
-1)
-
-4
-
-SR 211.412.110
-
-651.212
 2
-
 Bei unüberbauten Grundstücken entspricht der Realwert dem Bodenwert, inbegriffen die Erschliessungskosten.
 § 15
 Ertragswert
@@ -214,10 +191,16 @@ Der Ertragswert eines Grundstückes ist die Summe der zukünftigen, auf den Bewe
 2
 Als Ertragswert gilt in der Regel der kapitalisierte Mietwert eines Grundstückes.
 3
-Der Kapitalisierungssatz liegt in der Regel zwischen 0 % und 5 % über dem langfristigen mittleren Zinssatz der aargauischen Kantonalbank für erste Hypotheken.
-Innerhalb dieses Rahmens richtet er sich nach dem Gebäude und dessen Nutzungsart, wirtschaftlichem Alter, Bauart und baulichem Zustand. Die Kapitalisierungssätze sind in Tabelle 14 des Anhangs aufgeführt. *
+Der Kapitalisierungssatz liegt in der Regel zwischen 0 % und 5 % über dem langfristigen mittleren Zinssatz der aargauischen Kantonalbank für erste Hypotheken. Innerhalb dieses Rahmens richtet er sich nach dem Gebäude und dessen Nutzungsart,
+wirtschaftlichem Alter, Bauart und baulichem Zustand. Die Kapitalisierungssätze
+sind in Tabelle 14 des Anhangs aufgeführt. *
+
+4
+
+651.212
 § 16
 Mietwert
+1
 Als Mietwert gilt der gesamte jährliche Ertrag des Grundstückes ohne die Zahlungen für Heizkosten. Nicht abgezogen werden können die Schuldzinsen, die Unterhalts-, Betriebs- und Verwaltungskosten, die Amortisation, das normale Mietzinsrisiko und die Steuern.
 2
 Massgebend ist der Mietwert, welcher bei Vermietung an Dritte erzielbar ist. Verfälschte Mietwerte wie Vorzugszinsen, unentgeltliche Überlassungen, übersetzte
@@ -227,18 +210,12 @@ erzielbare Werte zu korrigieren.
 Nutzt der Eigentümer oder Nutzniesser eine Liegenschaft selbst und erzielt er infolgedessen keinen Mietzins, so wird als Mietwert ein erzielbarer Normmietwert
 festgelegt.
 4
-Der Normmietwert von Wohnungen wird auf Grund des örtlichen Mietpreisniveaus und der individuell nach Objekt zu bestimmenden Faktoren wie Grösse der
-Wohnung, Ausbau, Anordnung, Heizung, Bauweise, Stockwerklage, wirtschaftliches Baujahr, Wohnlage sowie zusätzliche Einbauten und Anlagen bestimmt. Die
-Bewertungskriterien ergeben sich aus den im Anhang aufgeführten Mietwerttabellen
-Nr. 1–10 und 18.
+Der Normmietwert von Wohnungen wird auf Grund des örtlichen Mietpreisniveaus
+und der individuell nach Objekt zu bestimmenden Faktoren wie Grösse der Wohnung, Ausbau, Anordnung, Heizung, Bauweise, Stockwerklage, wirtschaftliches
+Baujahr, Wohnlage sowie zusätzliche Einbauten und Anlagen bestimmt. Die Bewertungskriterien ergeben sich aus den im Anhang aufgeführten Mietwerttabellen Nr.
+1–10 und 18.
 5
 Bei den übrigen selbst genutzten Grundstücken, insbesondere bei Geschäftsliegenschaften und Geschäftsräumen, wird der Normmietwert auf Grund des örtlich erzielbaren Preisniveaus ermittelt. Dieses ergibt sich aus den im Anhang enthaltenen Tabellen Nr. 11–13.
-1
-
-5
-
-651.212
-
 § 17
 Mit Baurecht belastete Grundstücke
 1
@@ -258,14 +235,17 @@ Der Verkehrswert eines mit einem Baurecht belasteten Grundstückes wird in sinng
 Bei der Bewertung sind die Vereinbarungen im Baurechtsvertrag zu berücksichtigen.
 4
 Bei einem vertraglich auf einen Index gestellten oder vom Hypothekarzinsniveau
-abhängig gemachten Baurechtszins ist von dessen Höhe am Bewertungsstichtag
-auszugehen. Der Steuerwert ist auf die Wertbasis 1. Mai 1998 zurückzurechnen. *
+abhängig gemachten Baurechtszins ist von dessen Höhe am Bewertungsstichtag auszugehen. Der Steuerwert ist auf die Wertbasis 1. Mai 1998 zurückzurechnen. *
 5
 Der Zinssatz für Kapitalisierung, Abzinsung und Barwertberechnung bemisst sich
 nach der ersten Hypothek der aargauischen Kantonalbank. Für die allgemeine Neuschätzung sind die Zinsverhältnisse am 1. Mai 1998 und bei Einzelschätzungen diejenigen bei Einleitung der Schätzung massgebend, sofern der Baurechtsvertrag keine
 andere Regelung enthält. *
+5
+
+651.212
 § 18
 Baurecht
+1
 Der Ertragswert des Baurechtes entspricht in der Regel dem auf den Bewertungsstichtag berechneten Barwert der dem Baurechtsberechtigten während der Restnutzungsdauer zufliessenden Bruttoerträge der Baurechtsliegenschaft. Zu diesem Barwert ist, je nach Regelung im Baurechtsvertrag, der auf den Stichtag abgezinste
 Wert der Heimfallentschädigung zuzuzählen, oder es ist davon der auf den Stichtag
 abgezinste Wert der Aufwendungen, welche der Bauberechtigte beim Ablauf des
@@ -275,37 +255,28 @@ Der Verkehrswert von Baurechten wird in sinngemässer Anwendung der §§ 12 ff.
 und unter Berücksichtigung des Baurechtsvertrages festgesetzt.
 3
 Der Steuerwert und der Eigenmietwert sind auf die Wertbasis 1. Mai 1998 zurückzurechnen. *
-1
-
 § 19
 Industrielle Grundstücke und spezielle Objekte
+1
 Bei überbauten industriellen Grundstücken, speziellen Objekten, Sportanlagen,
 Wasserversorgungsanlagen und dergleichen ist für die Berechnung des Verkehrsund Ertragswertes vom Realwert auszugehen, sofern kein zuverlässiger Mietwert
 festgesetzt werden kann.
-
-1
-
-6
-
-651.212
 2
-
-Der Verkehrswert und der Ertragswert werden mittels eines Betriebsfaktors, in
-dem die markt- und ertragswirksamen Kriterien berücksichtigt sind, vom Realwert
-berechnet.
-
+Der Verkehrswert und der Ertragswert werden mittels eines Betriebsfaktors, in dem
+die markt- und ertragswirksamen Kriterien berücksichtigt sind, vom Realwert berechnet.
 § 20
 Gruben
-Als Gruben, Steinbrüche, Deponien und dergleichen gelten Grundstücke, auf denen gemäss öffentlich-rechtlichen Vorschriften und privatrechtlichen Regelungen
-ein Abbau, das Erstellen der notwendigen Bauten und Anlagen oder Deponien gestattet ist.
+1
+Als Gruben, Steinbrüche, Deponien und dergleichen gelten Grundstücke, auf denen
+gemäss öffentlich-rechtlichen Vorschriften und privatrechtlichen Regelungen ein
+Abbau, das Erstellen der notwendigen Bauten und Anlagen oder Deponien gestattet
+ist.
 2
 Der Verkehrs- und Ertragswert von Betriebsbauten und Anlagen wird wie bei den
 industriellen Objekten festgelegt.
 3
 Der Verkehrs- und Ertragswert des Abbauareals wird auf Grund der vertraglichen
-Entschädigungen oder, wo taugliche Angaben fehlen, mittels Vergleichen unter
-Berücksichtigung der Qualität, des Vorrates und betriebswirtschaftlicher Faktoren
-bestimmt.
+Entschädigungen oder, wo taugliche Angaben fehlen, mittels Vergleichen unter Berücksichtigung der Qualität, des Vorrates und betriebswirtschaftlicher Faktoren bestimmt.
 4
 Für die Berechnung des Steuerwertes ist das halbe Abbauvolumen massgebend,
 welches voraussichtlich innerhalb von höchstens 10 Jahren abgebaut wird. Für das
@@ -313,17 +284,18 @@ restliche Abbauvolumen erfolgt die Bewertung analog, jedoch unter Berücksichtig
 5
 Abgebaute und wieder hergerichtete Areale werden wie unüberbaute Grundstücke
 bewertet.
-1
 
+6
+
+651.212
 § 21
 Wasserkräfte
+1
 Wasserkräfte werden nach ihrer Grösse und Beständigkeit und auf Grund des aus
 ihnen gezogenen oder zu erwartenden wirtschaftlichen Nutzens bewertet.
-
-1
-
 § 22
 Unvollendete Bauten
+1
 Für Bauten, die am Vermögenssteuerstichtag noch nicht vollendet sind, gilt ein
 Steuerwert, der im gleichen Verhältnis zu den aufgelaufenen Anlagekosten steht wie
 der mutmassliche Steuerwert nach Fertigstellung zu den endgültigen Anlagekosten.
@@ -331,36 +303,28 @@ der mutmassliche Steuerwert nach Fertigstellung zu den endgültigen Anlagekosten
 Als Ertragswert gilt der kapitalisierte mutmassliche Bruttoertrag gemäss § 15.
 3
 Der Verkehrswert ist gemäss § 12 zu bestimmen.
-1
-
 § 23
 
 Zweitwohnungen
-(§ 39 Abs. 3 StG und § 28 StGV)
+(§ 51 Abs. 3 StG und § 34 StGV) *
 1
 Bei Zweitwohnungen in Mehrfamilien-, Wohn- und Geschäftshäusern wird die
 Wertzerlegung in der Regel nach den Ertragsverhältnissen vorgenommen.
 2
 Landreserven bei Zweitwohnungen werden zum Mittel aus Verkehrswert und Ertragswert besteuert.
 
-7
-
-651.212
 1.3. Eigenmietwert
 § 24
 
 Eigenmietwert
-(§ 22 Abs. 2 StG)
-1
-Der Eigenmietwert von selbst genutzten Liegenschaften wie Einfamilienhaus,
-Wohnung im Mehrfamilien-, Wohn- und Geschäftshaus, Ferien- und Weekendhaus
-und Nutzniessungen hieran ist massvoll festzulegen. Er ergibt sich aus den im Anhang enthaltenen Mietwerttabellen Nr. 1–10 und 18. Das Resultat ist gemäss Anhang 17 zu kürzen. *
+(§ 30 Abs. 2 StG) *
+
 2
-Bei selbst genutzten landwirtschaftlichen Liegenschaften bestimmt sich der Eigenmietwert für den Wohnraum des landwirtschaftlichen Normalbedarfs nach der
-Anleitung für die Schätzung des landwirtschaftlichen Ertragswertes vom 25. Oktober 1995 1), und für den übrigen Wohnraum nach den Kriterien für nichtlandwirtschaftliche Liegenschaften. *
-3
+
+…*
 Der Pächter landwirtschaftlicher Betriebe ist dem Eigentümer beim Eigenmietwert
 gleichgestellt.
+3
 
 2. Vollzug und Verfahren
 § 25 *
@@ -370,91 +334,68 @@ gleichgestellt.
 § 26
 Mitwirkung des Gemeinderates
 1
-Der Gemeinderat stellt den Schätzungsorganen die für die Schätzung notwendigen
-Unterlagen wie das bereinigte Liegenschaftenverzeichnis, die Kataster- und Zonenpläne, die Bau- und Zonenordnungen zur Verfügung.
+Der Gemeinderat stellt dem Kantonalen Steueramt die für die Schätzung notwendigen Unterlagen wie das bereinigte Liegenschaftenverzeichnis, die Kataster- und Zonenpläne, die Bau- und Zonenordnungen zur Verfügung. *
 2
 Der Gemeinderat sorgt dafür, dass die notwendigen Unterlagen, insbesondere das
 Liegenschaftenverzeichnis und die Katasterpläne, laufend nachgeführt werden.
 3
 Das Gemeindesteueramt hat nach den Weisungen des Kantonalen Steueramtes die
 notwendigen Meldungen zur Schätzung vorzunehmen.
+
+7
+
+651.212
 § 27
 Mitwirkung der Gebäudeversicherungsanstalt
 1
-Die Gebäudeversicherungsanstalt stellt dem Kantonalen Steueramt rechtzeitig
-folgende Unterlagen zur Verfügung:
-a)
-Kopien der Frontseite des Formulars «Massblatt und Beschrieb» der von der
-Gebäudeversicherungsanstalt geschätzten Liegenschaften sowie der beiden
-Innenseiten des Einschätzungsprotokolls ohne die feuerpolizeilichen Bemerkungen,
-b) * ein Doppel der Liste über die versicherten Gebäude mit dem Datenstand je
-anfangs Jahr.
-1)
-
-8
-
-Anhang 1 der Verordnung über das bäuerliche Bodenrecht vom 4. Oktober 1993
-
-651.212
+Die Gebäudeversicherungsanstalt stellt dem Kantonalen Steueramt rechtzeitig folgende Unterlagen zur Verfügung:
+a) * Sämtliche Objektdaten sowie die Namen der Eigentümer zu den von der Gebäudeversicherungsanstalt geschätzten Liegenschaften ohne die feuerpolizeilichen Bemerkungen,
+b) * eine Liste der versicherten Gebäude.
 2
-
 Die Gebäudeversicherungsanstalt liefert die in Absatz 1 genannten Unterlagen
 kostenlos auf den vom Kantonalen Steueramt benötigten Zeitpunkt.
+§ 28 *
 
-§ 28
-Örtliche Zuständigkeit
-Die Bewertung erfolgt durch die am Ort der gelegenen Sache zuständige Kommission.
-2
-Ist die an der Schätzung beteiligte Delegation über Bewertungsfragen uneinig,
-entscheidet die gesamte Gemeindeschätzungskommission. Dem Kantonalen Steueramt stehen die Befugnisse gemäss § 114 Abs. 2 StG zu. *
-1
+…
 
 § 29
 Einleitung einer Einzelschätzung
-Sind die Voraussetzungen von § 52 Abs. 2 StG gegeben, so können der Eigentümer, der Steuerpflichtige, die Steuerkommission, der Gemeinderat und das Kantonale Steueramt das Begehren um Durchführung einer Einzelschätzung stellen.
-
 1
-
+Sind die Voraussetzungen von § 218 Abs. 2 StG gegeben, können der Eigentümer,
+der Steuerpflichtige, die Steuerkommission, der Gemeinderat und das Kantonale
+Steueramt das Begehren um Durchführung einer Einzelschätzung stellen. *
 § 30
 Auskunftspflicht und -recht
+1
 Grundeigentümer, Nutzniesser, Baurechtsberechtigte, Pächter und Mieter haben
-den zuständigen Schätzungsorganen wahrheitsgetreu alle Auskünfte zu erteilen sowie alle Unterlagen vorzuweisen, die für die Bewertung von Bedeutung sein können. Überdies haben sie den Schätzungsorganen auf rechtzeitige Voranmeldung hin
-die nötigen Augenscheine zu ermöglichen.
+den zuständigen Schätzungsorganen wahrheitsgetreu alle Auskünfte zu erteilen sowie alle Unterlagen vorzuweisen, die für die Bewertung von Bedeutung sein können.
+Überdies haben sie den Schätzungsorganen auf rechtzeitige Voranmeldung hin die
+nötigen Augenscheine zu ermöglichen.
 2
 Jeder Eigentümer und der Steuerpflichtige sind berechtigt, in das ihn betreffende
-Bewertungsprotokoll Einsicht zu nehmen. Er ist überdies berechtigt, die Vorladung
-vor die Gemeindeschätzungskommission zu verlangen und ihr von sich aus Beweismittel vorzulegen.
-1
-
+Bewertungsprotokoll Einsicht zu nehmen. *
 § 31
 Eröffnung
 1
-Das Kantonale Steueramt teilt die Schätzungsresultate der Steuerkommission der
-Grundstückgemeinde mit.
+Das Kantonale Steueramt teilt die Schätzungsresultate dem Gemeindesteueramt der
+Grundstückgemeinde mit. *
 2
-Die Steuerkommission der Grundstückgemeinde eröffnet die Schätzungsresultate
-unabhängig von der Steuerveranlagung an den Steuerpflichtigen und Eigentümer.
-Die Eröffnungen können durch zentralen Versand des Kantonalen Steueramtes erfolgen. *
+…*
 3
 Die Eröffnungen und Einspracheentscheide haben eine Rechtsmittelbelehrung zu
-enthalten (§ 121 Abs. 5 StG)
-§ 32
-Kostentragung
-Von den Kosten der Schätzungsbehörden tragen Staat und Gemeinden die Entschädigung derjenigen Mitglieder, welche sie gewählt haben.
-2
-Der Staat trägt die Kosten der notwendigen Formulare und Drucksachen sowie der
-EDV-Verarbeitung.
-1
+enthalten (§ 219 Abs. 2 StG). *
+§ 32 *
 
-9
+…
+
+3. Schluss- und Übergangsbestimmungen
+§ 33 *
+
+8
+
+…
 
 651.212
-3. Schluss- und Übergangsbestimmungen
-§ 33
-Wegleitung
-1
-Das Kantonale Steueramt erlässt für die Schätzungsorgane eine Wegleitung zur
-Durchführung der Bewertungen.
 § 34
 Inkrafttreten
 1
@@ -463,14 +404,12 @@ Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt im Hinbli
 Die Anhänge werden vom Regierungsrat vor der Eröffnung der Schätzungswerte
 erlassen und treten mit der Veröffentlichung in der Gesetzessammlung in Kraft. *
 3
-Die gestützt auf diese Verordnung festgesetzten neuen Steuerwerte und Eigenmietwerte gelten ab Steuerjahr 1989.
+…*
 § 35
 Aufhebung bisherigen Rechts
-Auf den 1. Januar 1989 werden alle widersprechenden Vorschriften, insbesondere
-die Verordnung über die Bewertung der Grundstücke vom 12. März 1971 1), aufgehoben. Diese Verordnung gilt jedoch für Steuerwerte der Steuerjahre vor dem 1.
-Januar 1989 weiter.
-
 1
+Auf den 1. Januar 1989 werden alle widersprechenden Vorschriften, insbesondere
+die Verordnung über die Bewertung der Grundstücke vom 12. März 1971 5), aufgehoben. Diese Verordnung gilt jedoch für Steuerwerte der Steuerjahre vor dem 1. Januar 1989 weiter.
 
 Aarau, den 4. November 1985
 
@@ -480,16 +419,17 @@ HUBER
 Staatsschreiber
 SIEBER
 
-1)
-
-10
+5)
 
 AGS Bd. 7 S. 613; Bd. 8 S. 698; Bd. 9 S. 662
+
+9
 
 651.212
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+04.11.1985
 16.05.1988
 16.05.1988
 25.11.1998
@@ -510,8 +450,44 @@ Beschluss
 25.11.1998
 25.11.1998
 25.11.2002
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+
+10
 
 Inkrafttreten
+01.01.1986
 25.06.1988
 25.06.1988
 01.01.1999
@@ -532,8 +508,42 @@ Inkrafttreten
 01.01.1999
 01.01.1999
 01.01.2003
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Element
+Erlass
 § 24 Abs. 1
 § 34 Abs. 2
 Ingress
@@ -554,8 +564,42 @@ Ingress
 § 28 Abs. 2
 § 31 Abs. 2
 § 25
+Ingress
+§ 1 Abs. 1
+§ 2 Abs. 1, lit. a)
+§ 2 Abs. 1, lit. b)
+§ 2 Abs. 1, lit. c)
+§ 2 Abs. 1, lit. d)
+§ 4 Abs. 1
+§ 4 Abs. 2
+§ 4 Abs. 3
+§ 5 Abs. 1
+§ 5 Abs. 2
+§ 7 Abs. 2
+§8
+§ 8 Abs. 4
+§ 9 Abs. 2
+§ 10
+§ 10 Abs. 1
+§ 23
+§ 24
+§ 24 Abs. 1
+§ 24 Abs. 2
+§ 26 Abs. 1
+§ 27 Abs. 1, lit. a)
+§ 27 Abs. 1, lit. b)
+§ 28
+§ 29 Abs. 1
+§ 30 Abs. 2
+§ 31 Abs. 1
+§ 31 Abs. 2
+§ 31 Abs. 3
+§ 32
+§ 33
+§ 34 Abs. 3
 
 Änderung
+Erstfassung
 geändert
 geändert
 geändert
@@ -575,113 +619,272 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+Titel geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
 aufgehoben
 
 AGS Fundstelle
-AGSBd.12 S. 617
-AGS Bd. 12 S.617
-AGS1998 S. 339
-AGS1998 S. 339
-AGS1998 S. 339
-AGS1998 S. 339
-AGS 1998 S. 339
-AGS1998 S. 339
-AGS1998 S. 339
-AGS1998 S. 339
-AGS 1998 S. 339
-AGS1998 S. 339
-AGS1998 S. 339
-AGS1998 S. 339
-AGS1998 S. 339
-AGS1998 S. 339
-AGS 1998 S. 339
-AGS 1998 S. 339
-AGS 1998 S. 339
-AGS 2002 S. 424
-
-11
+Bd. 11 S. 583
+Bd.12 S. 617
+Bd. 12 S.617
+1998 S. 339
+1998 S. 339
+1998 S. 339
+1998 S. 339
+1998 S. 339
+1998 S. 339
+1998 S. 339
+1998 S. 339
+1998 S. 339
+1998 S. 339
+1998 S. 339
+1998 S. 339
+1998 S. 339
+1998 S. 339
+1998 S. 339
+1998 S. 339
+1998 S. 339
+2002 S. 424
+2016/7-47
+2016/7-47
+2016/7-47
+2016/7-47
+2016/7-47
+2016/7-47
+2016/7-47
+2016/7-47
+2016/7-47
+2016/7-47
+2016/7-47
+2016/7-47
+2016/7-47
+2016/7-47
+2016/7-47
+2016/7-47
+2016/7-47
+2016/7-47
+2016/7-47
+2016/7-47
+2016/7-47
+2016/7-47
+2016/7-47
+2016/7-47
+2016/7-47
+2016/7-47
+2016/7-47
+2016/7-47
+2016/7-47
+2016/7-47
+2016/7-47
+2016/7-47
+2016/7-47
 
 651.212
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 Ingress
+Ingress
+§ 1 Abs. 1
+§ 2 Abs. 1, lit. a)
+§ 2 Abs. 1, lit. b)
+§ 2 Abs. 1, lit. c)
+§ 2 Abs. 1, lit. d)
+§ 4 Abs. 1
 § 4 Abs. 1
 § 4 Abs. 2
+§ 4 Abs. 2
+§ 4 Abs. 3
 §5
+§ 5 Abs. 1
+§ 5 Abs. 2
+§ 7 Abs. 2
+§8
 § 8 Abs. 1
 § 8 Abs. 2
 § 8 Abs. 4
+§ 8 Abs. 4
+§ 9 Abs. 2
 § 10
+§ 10
+§ 10 Abs. 1
 § 11
 § 15 Abs. 3
 § 17 Abs. 4
 § 17 Abs. 5
 § 18 Abs. 3
+§ 23
+§ 24
+§ 24 Abs. 1
 § 24 Abs. 1
 § 24 Abs. 2
+§ 24 Abs. 2
 § 25
+§ 26 Abs. 1
+§ 27 Abs. 1, lit. a)
 § 27 Abs. 1, lit. b)
+§ 27 Abs. 1, lit. b)
+§ 28
 § 28 Abs. 2
+§ 29 Abs. 1
+§ 30 Abs. 2
+§ 31 Abs. 1
 § 31 Abs. 2
+§ 31 Abs. 2
+§ 31 Abs. 3
+§ 32
+§ 33
 § 34 Abs. 2
-
-12
+§ 34 Abs. 3
 
 Beschluss
+04.11.1985
+25.11.1998
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+25.11.1998
+09.11.2016
+25.11.1998
+09.11.2016
+09.11.2016
+25.11.1998
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+25.11.1998
+25.11.1998
+25.11.1998
+09.11.2016
+09.11.2016
+25.11.1998
+09.11.2016
+09.11.2016
 25.11.1998
 25.11.1998
 25.11.1998
 25.11.1998
 25.11.1998
-25.11.1998
-25.11.1998
-25.11.1998
-25.11.1998
-25.11.1998
-25.11.1998
-25.11.1998
-25.11.1998
+09.11.2016
+09.11.2016
 16.05.1988
+09.11.2016
 25.11.1998
+09.11.2016
 25.11.2002
+09.11.2016
+09.11.2016
 25.11.1998
+09.11.2016
+09.11.2016
 25.11.1998
+09.11.2016
+09.11.2016
+09.11.2016
 25.11.1998
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
 16.05.1988
+09.11.2016
 
 Inkrafttreten
+01.01.1986
+01.01.1999
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.1999
+01.01.2017
+01.01.1999
+01.01.2017
+01.01.2017
+01.01.1999
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.1999
+01.01.1999
+01.01.1999
+01.01.2017
+01.01.2017
+01.01.1999
+01.01.2017
+01.01.2017
 01.01.1999
 01.01.1999
 01.01.1999
 01.01.1999
 01.01.1999
-01.01.1999
-01.01.1999
-01.01.1999
-01.01.1999
-01.01.1999
-01.01.1999
-01.01.1999
-01.01.1999
+01.01.2017
+01.01.2017
 25.06.1988
+01.01.2017
 01.01.1999
+01.01.2017
 01.01.2003
+01.01.2017
+01.01.2017
 01.01.1999
+01.01.2017
+01.01.2017
 01.01.1999
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.1999
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 25.06.1988
+01.01.2017
 
 Änderung
+Erstfassung
 geändert
 geändert
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-totalrevidiert
-aufgehoben
 geändert
 geändert
 geändert
@@ -691,30 +894,106 @@ geändert
 aufgehoben
 geändert
 geändert
+aufgehoben
+totalrevidiert
+geändert
+aufgehoben
+geändert
+Titel geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+totalrevidiert
+Titel geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
 
 AGS Fundstelle
-AGS1998 S. 339
-AGS1998 S. 339
-AGS1998 S. 339
-AGS1998 S. 339
-AGS 1998 S. 339
-AGS1998 S. 339
-AGS1998 S. 339
-AGS1998 S. 339
-AGS 1998 S. 339
-AGS1998 S. 339
-AGS1998 S. 339
-AGS1998 S. 339
-AGS1998 S. 339
-AGSBd.12 S. 617
-AGS1998 S. 339
-AGS 2002 S. 424
-AGS 1998 S. 339
-AGS 1998 S. 339
-AGS 1998 S. 339
-AGS Bd. 12 S.617
+Bd. 11 S. 583
+1998 S. 339
+2016/7-47
+2016/7-47
+2016/7-47
+2016/7-47
+2016/7-47
+2016/7-47
+1998 S. 339
+2016/7-47
+1998 S. 339
+2016/7-47
+2016/7-47
+1998 S. 339
+2016/7-47
+2016/7-47
+2016/7-47
+2016/7-47
+1998 S. 339
+1998 S. 339
+1998 S. 339
+2016/7-47
+2016/7-47
+1998 S. 339
+2016/7-47
+2016/7-47
+1998 S. 339
+1998 S. 339
+1998 S. 339
+1998 S. 339
+1998 S. 339
+2016/7-47
+2016/7-47
+Bd.12 S. 617
+2016/7-47
+1998 S. 339
+2016/7-47
+2002 S. 424
+2016/7-47
+2016/7-47
+1998 S. 339
+2016/7-47
+2016/7-47
+1998 S. 339
+2016/7-47
+2016/7-47
+2016/7-47
+1998 S. 339
+2016/7-47
+2016/7-47
+2016/7-47
+2016/7-47
+Bd. 12 S.617
+2016/7-47
+
+11
 
 651.212
 
@@ -722,7 +1001,7 @@ Anhang 1
 
 Anhänge 1–18 zur Verordnung über die Bewertung der
 Grundstücke vom 4. November 1985/16. Mai 1988 1)
-Anhang 1 2)
+Anhang 1 2) (Stand 1. Januar 2024)
 
 Ortskategorien für Mietwert
 12 Aarau
@@ -731,42 +1010,19 @@ Ortskategorien für Mietwert
 8 Ammerswil
 8 Aristau
 11 Arni
-5 Attelwil
+5 Attelwil 4
 8 Auenstein
 8 Auw
-14 Baden
-4 Baldingen
+14 Baden 6
+4 Baldingen 8
 7 Beinwil am See
 8 Beinwil (Freiamt)
 12 Bellikon
-8 Benzenschwil
-14 Bergdietikon
-14 Berikon
-8 Besenbüren
-5 Bettwil
-9 Biberstein
-11 Birmenstorf
-9 Birr
-7 Birrhard
-6 Birrwil
-3 Böbikon
-7 Boniswil
-8 Boswil
-5 Bottenwil
-8 Böttstein
-7 Bözen
-11 Bremgarten
-8 Brittnau
-12 Brugg
-
-1)
-
-2)
 
 9 Brunegg
 11 Buchs
 7 Bünzen
-7 Burg
+7 Burg 3
 9 Büttikon
 8 Buttwil
 6 Densbüren
@@ -775,27 +1031,8 @@ Ortskategorien für Mietwert
 8 Dottikon
 9 Döttingen
 6 Dürrenäsch
-5 Effingen
+5 Effingen 10
 9 Eggenwil
-8 Egliswil
-7 Eiken
-4 Elfingen
-9 Endingen
-14 Ennetbaden
-11 Erlinsbach
-5 Etzgen
-8 Fahrwangen
-7 Fischbach-Göslikon
-7 Fisibach
-12 Fislisbach
-8 Freienwil
-9 Frick
-6 Full-Reuenthal
-4 Gallenkirch
-6 Gansingen
-12 Gebenstorf
-6 Geltwil
-9 Gipf-Oberfrick
 
 6 Gontenschwil
 10 Gränichen
@@ -805,20 +1042,100 @@ Ortskategorien für Mietwert
 10 Hausen
 5 Hellikon
 8 Hendschiken
-8 Hermetschwil
-8 Herznach
-6 Hilfikon
+8 Hermetschwil 5
+8 Herznach 7
+6 Hilfikon 9
 8 Hirschthal
 7 Holderbank
 8 Holziken
-6 Hornussen
-4 Hottwil
+
+1)
+
+Eingefügt durch Verordnung vom 16. Mai 1988, in Kraft seit 25. Juni 1988 (AGS Bd. 12
+S. 619).
+2)
+Fassung gemäss Verordnung vom 25. November 1998, in Kraft seit 1. Januar 1999
+(AGS 1998 S. 339).
+3)
+Zusammenschluss der Gemeinden Burg und Menziken zur Gemeinde Menziken per 1. Januar
+2023, genehmigt durch den Grossen Rat am 14. Juni 2022 (GRB 2022-0563)
+4)
+Zusammenschluss der Gemeinden Attelwil und Reitnau zur Gemeinde Reitnau per 1. Januar
+2019 (GRB 2018-0700)
+5)
+Zusammenschluss der Gemeinden Bremgarten und Hermetschwil zur Gemeinde Bremgarten
+per 1. Januar 2014 (GRB 2012-2121)
+6)
+Zusammenschluss der Gemeinden Baden und Turgi zur Gemeinde Baden per 1. Januar 2024,
+genehmigt durch den Grossen Rat am 12. September 2023 (GRB 2023-1006)
+7)
+Zusammenschluss der Gemeinden Herznach und Ueken zur Gemeinde Herznach-Ueken per
+1. Januar 2023, genehmigt durch den Grossen Rat am 14. Juni 2022 (GRB 2022-0462)
+8)
+Zusammenschluss der Gemeinden Bad Zurzach, Baldingen, Böbikon, Kaiserstuhl, Rekingen,
+Rietheim, Rümikon und Wislikofen zur Gemeinde Zurzach per 1. Januar 2022 (GRB 20201646)
+9)
+Zusammenschluss der Gemeinden Hilfikon und Villmergen zur Gemeinde Villmergen per
+1. Januar 2010 (GRB 2008-1671)
+10)
+Zusammenschluss der Gemeinden Bözen, Effingen, Elfingen und Hornussen zur Gemeinde
+Böztal per 1. Januar 2022 (GRB 2020-1958)
+
+1
+
+6
+8 Benzenschwil 1
+14 Bergdietikon
+14 Berikon
+8 Besenbüren
+5 Bettwil
+9 Biberstein
+11 Birmenstorf
+9 Birr
+7 Birrhard
+6 Birrwil
+3 Böbikon 8
+7 Boniswil
+8 Boswil
+5 Bottenwil
+8 Böttstein
+7 Bözen 9
+11 Bremgarten
+8 Brittnau
+12 Brugg
+
+1)
+
+Anhang 1
+
+8 Egliswil
+7 Eiken
+4 Elfingen 4
+9 Endingen
+14 Ennetbaden
+11 Erlinsbach
+5 Etzgen 6
+8 Fahrwangen
+7 Fischbach-Göslikon
+7 Fisibach
+12 Fislisbach
+8 Freienwil
+9 Frick
+6 Full-Reuenthal
+4 Gallenkirch
+6 Gansingen 10
+12 Gebenstorf
+6 Geltwil
+9 Gipf-Oberfrick
+
+6 Hornussen 2
+4 Hottwil 3
 8 Hunzenschwil
 10 Islisberg
-3 Ittenthal
+3 Ittenthal 5
 10 Jonen
 9 Kaiseraugst
-9 Kaiserstuhl
+9 Kaiserstuhl 7
 8 Kaisten
 7 Kallern
 13 Killwangen
@@ -829,14 +1146,39 @@ Ortskategorien für Mietwert
 9 Künten
 11 Küttigen
 
-Eingefügt durch Verordnung vom 16. Mai 1988, in Kraft seit 25. Juni 1988 (AGS Bd. 12 S.
-619).
-Fassung gemäss Verordnung vom 25. November 1998, in Kraft seit 1. Januar 1999 (AGS
-1998 S. 339).
+Zusammenschluss der Gemeinden Benzenschwil und Merenschwand zur Gemeinde
+Merenschwand per 1. Januar 2012 (GRB 2009-0102)
+2)
+Zusammenschluss der Gemeinden Bözen, Effingen, Elfingen und Hornussen zur Gemeinde
+Böztal per 1. Januar 2022 (GRB 2020-1958)
+3)
+Zusammenschluss der Gemeinden Etzgen, Hottwil, Mettau, Oberhofen und Wil zur
+Gemeinde Mettauertal per 1. Januar 2010 (GRB 2008-2072)
+4)
+Zusammenschluss der Gemeinden Bözen, Effingen, Elfingen und Hornussen zur Gemeinde
+Böztal per 1. Januar 2022 (GRB 2020-1958)
+5)
+Zusammenschluss der Gemeinden Ittenthal und Kaisten zur Gemeinde Kaisten per 1. Januar
+2010 (GRB 2009-0101)
+6)
+Zusammenschluss der Gemeinden Etzgen, Hottwil, Mettau, Oberhofen und Wil zur
+Gemeinde Mettauertal per 1. Januar 2010 (GRB 2008-2072)
+7)
+Zusammenschluss der Gemeinden Bad Zurzach, Baldingen, Böbikon, Kaiserstuhl, Rekingen,
+Rietheim, Rümikon und Wislikofen zur Gemeinde Zurzach per 1. Januar 2022 (GRB 20201646)
+8)
+Zusammenschluss der Gemeinden Bad Zurzach, Baldingen, Böbikon, Kaiserstuhl, Rekingen,
+Rietheim, Rümikon und Wislikofen zur Gemeinde Zurzach per 1. Januar 2022 (GRB 20201646)
+9)
+Zusammenschluss der Gemeinden Bözen, Effingen, Elfingen und Hornussen zur Gemeinde
+Böztal per 1. Januar 2022 (GRB 2020-1958)
+10)
+Zusammenschluss der Gemeinden Gallenkirch, Linn, Oberbözberg und Unterbözberg zur
+Gemeinde Bözberg per 1. Januar 2013 (GRB 2012-2120)
 
-1
+2
 
-6
+651.212
 
 Anhang 1
 
@@ -848,7 +1190,7 @@ Ortskategorien für Mietwert
 12 Lenzburg
 7 Leuggern
 6 Leutwil
-4 Linn
+4 Linn2
 9 Lupfig
 10 Magden
 10 Mägenwil
@@ -856,38 +1198,10 @@ Ortskategorien für Mietwert
 9 Meisterschwanden
 4 Mellikon
 11 Mellingen
-7 Menziken
+7 Menziken 11
 9 Merenschwand
-4 Mettau
+4 Mettau 12
 10 Möhlin
-6 Mönthal
-5 Moosleerau
-10 Möriken-Wildegg
-9 Muhen
-7 Mühlau
-7 Mühlethal
-8 Mülligen
-7 Mumpf
-7 Münchwilen
-6 Murgenthal
-9 Muri
-12 Neuenhof
-10 Niederlenz
-12 Niederrohrdorf
-8 Niederwil
-6 Oberbözberg
-9 Oberehrendingen
-11 Oberentfelden
-6 Oberflachs
-5 Oberhof
-4 Oberhofen
-8 Oberkulm
-11 Oberlunkhofen
-6 Obermumpf
-13 Oberrohrdorf
-7 Oberrüti
-
-2
 
 (Fortsetzung)
 
@@ -899,25 +1213,115 @@ Ortskategorien für Mietwert
 8 Othmarsingen
 7 Reinach
 6 Reitnau
-6 Rekingen
+6 Rekingen 4
 11 Remetschwil
 8 Remigen
 10 Rheinfelden
-6 Rietheim
+6 Rietheim 7
 9 Riniken
-9 Rohr
+9 Rohr 10
 8 Rothrist
 8 Rottenschwil
 12 Rudolfstetten
 8 Rüfenach
-4 Rümikon
+
+11 Suhr
+5 Sulz
+8 Tägerig
+8 Tegerfelden
+8 Teufenthal
+6 Thalheim
+11 Turgi 1
+7 Ueken 3
+6 Uerkheim
+5 Uezwil
+9 Umiken 5
+7 Unterbözberg 6
+9 Unterehrendingen 8
+8 Unterendingen 9
+11 Unterentfelden
+8 Unterkulm
+10 Unterlunkhofen
+12 Untersiggenthal
+7 Veltheim
+
+1)
+
+Zusammenschluss der Gemeinden Baden und Turgi zur Gemeinde Baden per 1. Januar 2024,
+genehmigt durch den Grossen Rat am 12. September 2023 (GRB 2023-1006)
+2)
+Zusammenschluss der Gemeinden Gallenkirch, Linn, Oberbözberg und Unterbözberg zur
+Gemeinde Bözberg per 1. Januar 2013 (GRB 2012-2120)
+3)
+Zusammenschluss der Gemeinden Herznach und Ueken zur Gemeinde Herznach-Ueken per
+1. Januar 2023, genehmigt durch den Grossen Rat am 14. Juni 2022 (GRB 2022-0462)
+4)
+Zusammenschluss der Gemeinden Bad Zurzach, Baldingen, Böbikon, Kaiserstuhl, Rekingen,
+Rietheim, Rümikon und Wislikofen zur Gemeinde Zurzach per 1. Januar 2022 (GRB 20201646)
+5)
+Zusammenschluss der Gemeinden Brugg und Umiken zur Gemeinde Brugg per 1. Januar
+2010 (GRB 2009-2189)
+6)
+Zusammenschluss der Gemeinden Gallenkirch, Linn, Oberbözberg und Unterbözberg zur
+Gemeinde Bözberg per 1. Januar 2013 (GRB 2012-2120)
+7)
+Zusammenschluss der Gemeinden Bad Zurzach, Baldingen, Böbikon, Kaiserstuhl, Rekingen,
+Rietheim, Rümikon und Wislikofen zur Gemeinde Zurzach per 1. Januar 2022 (GRB 20201646)
+8)
+Zusammenschluss der Gemeinden Oberehrendingen und Unterehrendingen zur Gemeinde
+Ehrendingen per 1. Januar 2006 (GRB 2004-2149)
+9)
+Zusammenschluss der Gemeinden Endingen und Unterendingen zur Gemeinde Endingen per
+1. Januar 2014 (GRB 2013-2304)
+10)
+Zusammenschluss der Gemeinden Aarau und Rohr zur Gemeinde Aarau per 1. Januar 2010
+(GRB 2008-1918)
+11)
+Zusammenschluss der Gemeinden Burg und Menziken zur Gemeinde Menziken per 1. Januar
+2023, genehmigt durch den Grossen Rat am 14. Juni 2022 (GRB 2022-0563)
+12)
+Zusammenschluss der Gemeinden Etzgen, Hottwil, Mettau, Oberhofen und Wil zur
+Gemeinde Mettauertal per 1. Januar 2010 (GRB 2008-2072)
+
+3
+
+6
+6 Mönthal
+5 Moosleerau
+10 Möriken-Wildegg
+9 Muhen
+7 Mühlau
+7 Mühlethal 2
+8 Mülligen
+7 Mumpf
+7 Münchwilen
+6 Murgenthal
+9 Muri
+12 Neuenhof
+10 Niederlenz
+12 Niederrohrdorf
+8 Niederwil
+6 Oberbözberg 8
+9 Oberehrendingen 9
+11 Oberentfelden
+6 Oberflachs 10
+5 Oberhof
+4 Oberhofen 11
+8 Oberkulm
+11 Oberlunkhofen
+6 Obermumpf
+1)
+
+Anhang 1
+
+4 Rümikon 1
 8 Rupperswil
 7 Safenwil
 8 Sarmenstorf
 7 Schafisheim
-7 Scherz
-9 Schinznach-Bad
-9 Schinznach-Dorf
+7 Scherz 3
+9 Schinznach-Bad 4
+9 Schinznach-Dorf 5
 5 Schlossrued
 5 Schmiedrued
 9 Schneisingen
@@ -934,28 +1338,7 @@ Ortskategorien für Mietwert
 9 Staufen
 9 Stein
 9 Stetten
-7 Stilli
-9 Strengelbach
 
-11 Suhr
-5 Sulz
-8 Tägerig
-8 Tegerfelden
-8 Teufenthal
-6 Thalheim
-11 Turgi
-7 Ueken
-6 Uerkheim
-5 Uezwil
-9 Umiken
-7 Unterbözberg
-9 Unterehrendingen
-8 Unterendingen
-11 Unterentfelden
-8 Unterkulm
-10 Unterlunkhofen
-12 Untersiggenthal
-7 Veltheim
 8 Villigen
 10 Villmergen
 9 Villnachern
@@ -965,10 +1348,10 @@ Ortskategorien für Mietwert
 5 Wegenstetten
 14 Wettingen
 14 Widen
-4 Wil
+4 Wil 6
 3 Wiliberg
 11 Windisch
-5 Wislikofen
+5 Wislikofen 7
 6 Wittnau
 10 Wohlen
 9 Wohlenschwil
@@ -980,8 +1363,904 @@ Ortskategorien für Mietwert
 6 Zetzwil
 10 Zofingen
 13 Zufikon
+
+Zusammenschluss der Gemeinden Bad Zurzach, Baldingen, Böbikon, Kaiserstuhl, Rekingen,
+Rietheim, Rümikon und Wislikofen zur Gemeinde Zurzach per 1. Januar 2022 (GRB 20201646)
+2)
+Zusammenschluss der Gemeinden Mühlethal und Zofingen zur Gemeinde Zofingen per
+1. Januar 2002 (GRB 1999-1649)
+3)
+Zusammenschluss der Gemeinden Lupfig und Scherz zur Gemeinde Lupfig per 1. Januar
+2018 (GRB 2017-0068)
+4)
+Zusammenschluss der Gemeinden Brugg und Schinznach-Bad zur Gemeinde Brugg per
+1. Januar 2020 (GRB 2018-0799)
+5)
+Zusammenschluss der Gemeinden Oberflachs und Schinznach-Dorf zur Gemeinde
+Schinznach per 1. Januar 2014 (GRB 2013-2369)
+6)
+Zusammenschluss der Gemeinden Etzgen, Hottwil, Mettau, Oberhofen und Wil zur
+Gemeinde Mettauertal per 1. Januar 2010 (GRB 2008-2072)
+7)
+Zusammenschluss der Gemeinden Bad Zurzach, Baldingen, Böbikon, Kaiserstuhl, Rekingen,
+Rietheim, Rümikon und Wislikofen zur Gemeinde Zurzach per 1. Januar 2022 (GRB 20201646)
+8)
+Zusammenschluss der Gemeinden Gallenkirch, Linn, Oberbözberg und Unterbözberg zur
+Gemeinde Bözberg per 1. Januar 2013 (GRB 2012-2120)
+9)
+Zusammenschluss der Gemeinden Oberehrendingen und Unterehrendingen zur Gemeinde
+Ehrendingen per 1. Januar 2006 (GRB 2004-2149)
+10)
+Zusammenschluss der Gemeinden Oberflachs und Schinznach-Dorf zur Gemeinde
+Schinznach per 1. Januar 2014 (GRB 2013-2369)
+11)
+Zusammenschluss der Gemeinden Etzgen, Hottwil, Mettau, Oberhofen und Wil zur
+Gemeinde Mettauertal per 1. Januar 2010 (GRB 2008-2072)
+
+4
+
+651.212
+
+Anhang 1
+
+13 Oberrohrdorf
+7 Oberrüti
+
+1)
+
+7 Stilli 1
+9 Strengelbach
+
 9 Zurzach
 6 Zuzgen
+
+Zusammenschluss der Gemeinden Stilli und Villigen zur Gemeinde Villigen per 1. Januar
+2006 (GRB 2004-2150)
+
+5
+
+651.212
+
+Anhang 2
+
+Anhang 2 1)
+
+Ausbau
+–
+
+–
+
+–
+
+Ausbau allgemein
+. Baumaterialien
+. Qualität der Verarbeitung
+. Einbauschränke, Cheminée und dergleichen
+. Vorhandensein von Nebenräumen wie Keller und Estrichräume etc.
+Gebäudeisolation
+. Aussenwände, Dach
+. Fenster
+. allgemein
+Technische Installationen
+. Küchen-, Badezimmer- und Waschküchenausstattung
+. sonstige komforterhöhende Apparaturen
+. elektrische Anlage
+. zusätzlicher Heizungskomfort
+z.B. Klimaanlage, Warmluftcheminée, Sitzkunst, etc.
+
+Wertung
+sehr
+schlecht
+
+schlecht
+
+mittel
+
+Note
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+Abzug in %
+
+18
+
+13
+
+8
+
+3
+
+0
+
+––––––––––––––––––––––––
+
+Zuschlag in %
+
+––––––––––––––––––––––––
+
+Bezeichnung
+
+1)
+
+0
+
+Sehr
+gut
+
+gut
+7
+
+3
+
+8
+
+6
+
+9
+
+9
+
+10
+
+12
+
+Fassung gemäss Verordnung vom 25. November 1998, in Kraft seit 1. Januar 1999 (AGS
+1998 S. 339).
+
+1
+
+651.212
+
+2
+
+Anhang 2
+
+651.212
+
+Anhang 3
+
+Anhang 3 1)
+
+Anordnung
+–
+
+–
+
+Grundriss
+. Anzahl Geschosse
+. Raumhöhe
+. Anordnung der Zimmer
+. Anordnung der Treppe
+Zuschlag bei Kleinwohnungen
+1 bis 11/2 Zimmer = 3 Noten
+2 bis 21/2 Zimmer = 1–2 Noten
+
+Wertung
+sehr
+schlecht
+
+schlecht
+
+mittel
+
+Note
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+Abzug in %
+
+10
+
+7
+
+4
+
+2
+
+0
+
+––––––––––––––––––––––––
+
+Zuschlag in %
+
+––––––––––––––––––––––––
+
+Bezeichnung
+
+1)
+
+0
+
+Sehr
+gut
+
+gut
+7
+
+2
+
+8
+
+4
+
+9
+
+6
+
+10
+
+8
+
+Fassung gemäss Verordnung vom 25. November 1998, in Kraft seit 1. Januar 1999 (AGS
+1998 S. 339).
+
+1
+
+651.212
+
+2
+
+Anhang 3
+
+651.212
+
+Anhang 4
+
+Anhang 4 1)
+
+Heizung
+Heizungsart
+Zentralheizung
+Energieträger: Öl
+
+Abzug in %
+0
+
+Zentralheizung, Etagenzentralheizung, Einzelspeicheröfen
+Energieträger: Gas, Elektrisch, Wärmepumpe,
+Erd- und Sonnenkollektoren
+
+1– 5
+
+Zentralheizung, Etagenzentralheizung
+Energieträger: Holz, Kohle (feste Brennstoffe)
+Einzelöfen
+Energieträger: Öl, Gas, Elektrisch
+
+6–10
+
+Einzelöfen
+Energieträger: Holz, Kohle (feste Brennstoffe)
+
+11–15
+
+Zusätzlicher Heizungskomfort wie Klimaanlage, Cheminée, etc. ist im Kriterium
+«Ausbau» zu berücksichtigen.
+
+1)
+
+Eingefügt durch Verordnung vom 16. Mai 1988, in Kraft seit 25. Juni 1988 (AGS Bd. 12 S.
+619).
+
+1
+
+651.212
+
+2
+
+Anhang 4
+
+651.212
+
+Anhang 5
+
+Anhang 5 1)
+
+Bauweise
+Bautyp
+
+Zuschlag in %
+Umschwung/Gartenanlage
+unterdurchschnittlich
+
+normal
+
+grosszügig
+
+– frei stehendes
+Einfamilienhaus
+
+25
+
+30
+
+35
+
+– angebautes
+Einfamilienhaus
+
+15
+
+20
+
+25
+
+– eingebautes
+Einfamilienhaus
+
+10
+
+15
+
+20
+
+Terrasse/Gartenanlage
+
+– Attikawohnung
+
+1)
+
+unterdurchschnittlich
+
+normal
+
+grosszügig
+
+10
+
+15
+
+20
+
+– Eigentumswohnung und
+Wohnung im 2- oder
+3-Familienhaus
+
+10
+
+– Eigentumswohnung
+eingebaut im 4- und
+Mehrfamilienhaus
+
+5
+
+– Wohnung im 4- und
+Mehrfamilienhaus
+
+0
+
+Fassung gemäss Verordnung vom 25. November 1998, in Kraft seit 1. Januar 1999 (AGS
+1998 S. 339).
+
+1
+
+651.212
+
+2
+
+Anhang 5
+
+651.212
+
+Anhang 6
+
+Anhang 6 1)
+
+Stockwerklage des Wohngeschosses
+Diese Beurteilung wird nur bei der Wohnung mit Lift im
+. Stockwerkeigentum
+. Mehrfamilienhaus
+. Geschäftshaus
+. Terrassenhaus oder
+. Treppenhaus
+vorgenommen.
+
+Wertung
+
+1)
+
+Stockwerklage
+
+Zuschlag
+
+. Erdgeschoss
+
+0
+
+. 1. bis 10. Obergeschoss
+
+Fr. 10.– pro Geschoss und RE
+
+. ab 10. Obergeschoss
+
+Total Fr. 100.– pro RE
+
+Fassung gemäss Verordnung vom 25. November 1998, in Kraft seit 1. Januar 1999 (AGS
+1998 S. 339).
+
+1
+
+651.212
+
+2
+
+Anhang 6
+
+651.212
+
+Anhang 7
+
+Anhang 7 1)
+
+Wirtschaftliches Baujahr
+Wirtschaftliches Baujahr = Bewertungsstichtag minus wirtschaftliches Alter
+z.B.
+
+Bewertungsstichtag
+wirtschaftliches Alter
+
+=
+=
+
+1.1.1999
+20
+
+wirtschaftliches Baujahr
+
+=
+
+1979
+
+Wirtschaftliches Alter
+–
+
+–
+
+Unter wirtschaftlichem Alter versteht man das Alter einer Baute, unter
+Berücksichtigung des Erstellungsjahres, der Altersentwertung infolge
+Abnützung und Altersschäden, unzeitgemässen Ausbaustandes, sowie
+Verjüngung infolge Umbau und Renovation.
+Bei neueren Gebäuden ist das wirtschaftliche Alter in der Regel identisch mit
+dem effektiven Alter. Bei älteren Gebäuden, besonders wenn modernisiert
+wurde, ist das wirtschaftliche Alter zu bestimmen.
+
+Wertung
+
+1)
+
+Gebäudealter
+
+Abzug in %
+
+Abzug pro Jahr
+
+ab 1. bis 10. Jahr
+
+0,75– 7,5
+
+0,75 %
+
+ab 11. bis 20. Jahr
+
+8,75–20,0
+
+1,25 %
+
+ab 21. bis 40. Jahr
+
+20,50–30,0
+
+0,50 %
+
+ab 41. bis 60. Jahr
+
+30,25–35,0
+
+0,25 %
+
+ab 61. Jahr
+
+Total 35,0
+
+–
+
+1999
+
+0
+
+0,00 %
+
+2000 und jünger
+
+–
+
+–
+
+Zuschlag
+pro Jahr
+
+0,25 %
+
+Fassung gemäss Verordnung vom 25. November 1998, in Kraft seit 1. Januar 1999 (AGS
+1998 S. 339).
+
+1
+
+651.212
+
+2
+
+Anhang 7
+
+Anhang 8
+
+651.212
+
+Anhang 8 1)
+
+Wohnlage
+–
+
+–
+
+–
+–
+
+1)
+
+Örtliche Lage
+. Zentrum – Peripherie
+. Distanz zum öffentlichen Verkehrsmittel
+. Distanz zur Einkaufsmöglichkeit für den täglichen Bedarf
+. Distanz zur Schule
+. Allgemeine Verkehrsverbindungen etc.
+Zugangsverhältnisse, Umgebung
+. Zufahrt oder Zugang, Parkierungsmöglichkeit
+. Stellung der Baute
+. Grundstückform
+. Grenz- und Gebäudeabstände
+. Quartiercharakter
+. Gartenanlage
+Besonnung, Aussicht, Orientierung
+Immissionen
+. Lärm
+. Gestank, Rauch, Russ
+. Erschütterungen
+. Schattenwurf, Nebellage
+
+Eingefügt durch Verordnung vom 16. Mai 1988, in Kraft seit 25. Juni 1988 (AGS Bd. 12 S.
+619).
+
+1
+
+651.212
+
+Anhang 8
+
+Wertung
+Note
+
+Wohnlage
+
+× Faktor
+
+= Punkte
+
+1–10
+Örtliche Lage
+
+1
+
+Zugangsverhältnisse, Umgebung
+
+1
+
+Besonnung, Aussicht, Orientierung
+
+1
+
+Immissionen
+
+2
+
+Total Punkte (min. 5, max. 50)
+Pte.
+5 bis
+10 =
+11 =
+12 =
+13 =
+14 =
+15 =
+16 =
+17 =
+18 =
+19 =
+
+2
+
+%
+
+Abzug
+Pte.
+
+20
+19
+18
+17
+16
+15
+14
+13
+12
+11
+
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+
+%
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+
+10
+9
+8
+7
+6
+5
+4
+3
+2
+1
+0
+
+Pte.
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+
+Zuschlag
+%
+Pte.
+0
+1
+41
+2
+42
+3
+43
+4
+44
+5
+45
+6
+46
+7
+47
+8
+48
+9
+49
+10
+50
+
+%
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+
+651.212
+
+Anhang 9
+
+Anhang 9 1)
+
+Tabellarische Festsetzung der Raumeinheiten (RE)
+Zimmer:
+bis 3 m2 =0,3 RE
+3,1– 5 m2 = 0,4 RE
+5,1– 7 m2 = 0,5 RE
+7,1– 9 m2 = 0,6 RE
+9,1–11 m2 = 0,7 RE
+11,1–13 m2 = 0,8 RE
+13,1–15 m2 = 0,9 RE
+
+15,1–18 m2 = 1,0 RE
+18,1–21 m2 = 1,1 RE
+21,1–24 m2 = 1,2 RE
+24,1–27 m2 = 1,3 RE
+27,1–30 m2 = 1,4 RE
+30,1–34 m2 = 1,5 RE
+34,1–38 m2 = 1,6 RE
+38,1–42 m2 = 1,7 RE
+
+50,1–55 m2 = 2,0 RE
+55,1–60 m2 = 2,1 RE
+60,1–65 m2 = 2,2 RE
+65,1–70 m2 = 2,3 RE
+70,1–75 m2 = 2,4 RE
+75,1–80 m2 = 2,5 RE
+80,1–85 m2 = 2,6 RE
+85,1–90 m2 = 2,7 RE
+
+42,1–46 m2 = 1,8 RE
+46,1–50 m2 = 1,9 RE
+
+Dachzimmer: ohne Dachschräge:
+Dachzimmer: mit Dachschräge:
+
+Vorgehen wie bei normalem Zimmer
+Dachschräge ab 1 m bis 1,80 m
+fiktiver Kniewandhöhe wird zur
+Hälfte mitgemessen.
+
+Küchen: ohne Berücksichtigung des Ausbaues und der Apparate
+klein
+RE
+– Kochnische
+(Kleinwohnung, Weekendhäuser)
+0,4
+0,8
+– Normalküche
+(Fläche inkl. Einbauten
+ca. 6–8 m2)
+– Wohnküche
+(z.B. mit Eckbank)
+1,0
+
+1)
+
+mittel
+RE
+0,6
+1,0
+
+gross
+RE
+0,8
+1,1
+
+1,2
+
+1,5
+
+Fassung gemäss Verordnung vom 25. November 1998, in Kraft seit 1. Januar 1999 (AGS
+1998 S. 339).
+
+1
+
+651.212
+
+c
+– Badewannen oder Dusche mit WC und 1–2 Lavabo
+Badewannen oder Dusche mit WC ohne Lavabo
+Badewannen oder Dusche ohne WC und ohne Lavabo
+– Saunaraum
+– zusätzlich 1 Lavabo
+zusätzlich 1 Dusche
+– separat 1 WC
+separat 1 Dusche zusätzlich
+
+Anhang 9
+
+klein
+RE
+0,8
+0,7
+0,5
+0,2
+
+mittel
+RE
+1,0
+0,9
+0,7
+0,3
+0,1
+0,3
+0,2
+0,4
+
+gross
+RE
+1,2
+1,1
+0,9
+0,4
+
+Qualitative Unterschiede sind bei der Beurteilung des Ausbaues zu berücksichtigen.
+Dielen, Hallen: Sofern ausserhalb der Verkehrsfläche (Normalkorridor) noch
+Möblierungsraum (z.B. für Sitzgruppe) vorhanden, dann mit RE aufwerten (analog
+Zimmer), ab 0,1 RE. Dasselbe gilt auch für eingebaute Schrankfronten.
+Veranden und Laubenzimmer: Wenn nicht heizbar, dann halb so viele RE wie für
+ein gleich grosses Zimmer.
+Balkone, Terrassen, Lauben: Massgebend ist die Grundrissform
+–
+schmal und lang weniger RE (schlecht möblierbar) 0,1–0,5 RE
+–
+quadratisch mehr RE
+(gut möblierbar)
+Angebaute Gartensitzplätze: 0,1–0,3 RE (je nach Herrichtung, Plattenbelag).
+Gedeckte Gartenhallen und Gartenhäuser: 0,3–0,8 RE, je nach Grundrissform und
+Grösse.
+
+2
 
 651.212
 
@@ -2359,846 +3638,3 @@ Fassung gemäss Verordnung vom 25. November 1998, in Kraft seit 1. Januar 1999 (
 2
 
 Anhang 18
-
-651.212
-
-Anhang 2
-
-Anhang 2 1)
-
-Ausbau
-–
-
-–
-
-–
-
-Ausbau allgemein
-. Baumaterialien
-. Qualität der Verarbeitung
-. Einbauschränke, Cheminée und dergleichen
-. Vorhandensein von Nebenräumen wie Keller und Estrichräume etc.
-Gebäudeisolation
-. Aussenwände, Dach
-. Fenster
-. allgemein
-Technische Installationen
-. Küchen-, Badezimmer- und Waschküchenausstattung
-. sonstige komforterhöhende Apparaturen
-. elektrische Anlage
-. zusätzlicher Heizungskomfort
-z.B. Klimaanlage, Warmluftcheminée, Sitzkunst, etc.
-
-Wertung
-sehr
-schlecht
-
-schlecht
-
-mittel
-
-Note
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-Abzug in %
-
-18
-
-13
-
-8
-
-3
-
-0
-
-––––––––––––––––––––––––
-
-Zuschlag in %
-
-––––––––––––––––––––––––
-
-Bezeichnung
-
-1)
-
-0
-
-Sehr
-gut
-
-gut
-7
-
-3
-
-8
-
-6
-
-9
-
-9
-
-10
-
-12
-
-Fassung gemäss Verordnung vom 25. November 1998, in Kraft seit 1. Januar 1999 (AGS
-1998 S. 339).
-
-1
-
-651.212
-
-2
-
-Anhang 2
-
-651.212
-
-Anhang 3
-
-Anhang 3 1)
-
-Anordnung
-–
-
-–
-
-Grundriss
-. Anzahl Geschosse
-. Raumhöhe
-. Anordnung der Zimmer
-. Anordnung der Treppe
-Zuschlag bei Kleinwohnungen
-1 bis 11/2 Zimmer = 3 Noten
-2 bis 21/2 Zimmer = 1–2 Noten
-
-Wertung
-sehr
-schlecht
-
-schlecht
-
-mittel
-
-Note
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-Abzug in %
-
-10
-
-7
-
-4
-
-2
-
-0
-
-––––––––––––––––––––––––
-
-Zuschlag in %
-
-––––––––––––––––––––––––
-
-Bezeichnung
-
-1)
-
-0
-
-Sehr
-gut
-
-gut
-7
-
-2
-
-8
-
-4
-
-9
-
-6
-
-10
-
-8
-
-Fassung gemäss Verordnung vom 25. November 1998, in Kraft seit 1. Januar 1999 (AGS
-1998 S. 339).
-
-1
-
-651.212
-
-2
-
-Anhang 3
-
-651.212
-
-Anhang 4
-
-Anhang 4 1)
-
-Heizung
-Heizungsart
-Zentralheizung
-Energieträger: Öl
-
-Abzug in %
-0
-
-Zentralheizung, Etagenzentralheizung, Einzelspeicheröfen
-Energieträger: Gas, Elektrisch, Wärmepumpe,
-Erd- und Sonnenkollektoren
-
-1– 5
-
-Zentralheizung, Etagenzentralheizung
-Energieträger: Holz, Kohle (feste Brennstoffe)
-Einzelöfen
-Energieträger: Öl, Gas, Elektrisch
-
-6–10
-
-Einzelöfen
-Energieträger: Holz, Kohle (feste Brennstoffe)
-
-11–15
-
-Zusätzlicher Heizungskomfort wie Klimaanlage, Cheminée, etc. ist im Kriterium
-«Ausbau» zu berücksichtigen.
-
-1)
-
-Eingefügt durch Verordnung vom 16. Mai 1988, in Kraft seit 25. Juni 1988 (AGS Bd. 12 S.
-619).
-
-1
-
-651.212
-
-2
-
-Anhang 4
-
-651.212
-
-Anhang 5
-
-Anhang 5 1)
-
-Bauweise
-Bautyp
-
-Zuschlag in %
-Umschwung/Gartenanlage
-unterdurchschnittlich
-
-normal
-
-grosszügig
-
-– frei stehendes
-Einfamilienhaus
-
-25
-
-30
-
-35
-
-– angebautes
-Einfamilienhaus
-
-15
-
-20
-
-25
-
-– eingebautes
-Einfamilienhaus
-
-10
-
-15
-
-20
-
-Terrasse/Gartenanlage
-
-– Attikawohnung
-
-1)
-
-unterdurchschnittlich
-
-normal
-
-grosszügig
-
-10
-
-15
-
-20
-
-– Eigentumswohnung und
-Wohnung im 2- oder
-3-Familienhaus
-
-10
-
-– Eigentumswohnung
-eingebaut im 4- und
-Mehrfamilienhaus
-
-5
-
-– Wohnung im 4- und
-Mehrfamilienhaus
-
-0
-
-Fassung gemäss Verordnung vom 25. November 1998, in Kraft seit 1. Januar 1999 (AGS
-1998 S. 339).
-
-1
-
-651.212
-
-2
-
-Anhang 5
-
-651.212
-
-Anhang 6
-
-Anhang 6 1)
-
-Stockwerklage des Wohngeschosses
-Diese Beurteilung wird nur bei der Wohnung mit Lift im
-. Stockwerkeigentum
-. Mehrfamilienhaus
-. Geschäftshaus
-. Terrassenhaus oder
-. Treppenhaus
-vorgenommen.
-
-Wertung
-
-1)
-
-Stockwerklage
-
-Zuschlag
-
-. Erdgeschoss
-
-0
-
-. 1. bis 10. Obergeschoss
-
-Fr. 10.– pro Geschoss und RE
-
-. ab 10. Obergeschoss
-
-Total Fr. 100.– pro RE
-
-Fassung gemäss Verordnung vom 25. November 1998, in Kraft seit 1. Januar 1999 (AGS
-1998 S. 339).
-
-1
-
-651.212
-
-2
-
-Anhang 6
-
-651.212
-
-Anhang 7
-
-Anhang 7 1)
-
-Wirtschaftliches Baujahr
-Wirtschaftliches Baujahr = Bewertungsstichtag minus wirtschaftliches Alter
-z.B.
-
-Bewertungsstichtag
-wirtschaftliches Alter
-
-=
-=
-
-1.1.1999
-20
-
-wirtschaftliches Baujahr
-
-=
-
-1979
-
-Wirtschaftliches Alter
-–
-
-–
-
-Unter wirtschaftlichem Alter versteht man das Alter einer Baute, unter
-Berücksichtigung des Erstellungsjahres, der Altersentwertung infolge
-Abnützung und Altersschäden, unzeitgemässen Ausbaustandes, sowie
-Verjüngung infolge Umbau und Renovation.
-Bei neueren Gebäuden ist das wirtschaftliche Alter in der Regel identisch mit
-dem effektiven Alter. Bei älteren Gebäuden, besonders wenn modernisiert
-wurde, ist das wirtschaftliche Alter zu bestimmen.
-
-Wertung
-
-1)
-
-Gebäudealter
-
-Abzug in %
-
-Abzug pro Jahr
-
-ab 1. bis 10. Jahr
-
-0,75– 7,5
-
-0,75 %
-
-ab 11. bis 20. Jahr
-
-8,75–20,0
-
-1,25 %
-
-ab 21. bis 40. Jahr
-
-20,50–30,0
-
-0,50 %
-
-ab 41. bis 60. Jahr
-
-30,25–35,0
-
-0,25 %
-
-ab 61. Jahr
-
-Total 35,0
-
-–
-
-1999
-
-0
-
-0,00 %
-
-2000 und jünger
-
-–
-
-–
-
-Zuschlag
-pro Jahr
-
-0,25 %
-
-Fassung gemäss Verordnung vom 25. November 1998, in Kraft seit 1. Januar 1999 (AGS
-1998 S. 339).
-
-1
-
-651.212
-
-2
-
-Anhang 7
-
-Anhang 8
-
-651.212
-
-Anhang 8 1)
-
-Wohnlage
-–
-
-–
-
-–
-–
-
-1)
-
-Örtliche Lage
-. Zentrum – Peripherie
-. Distanz zum öffentlichen Verkehrsmittel
-. Distanz zur Einkaufsmöglichkeit für den täglichen Bedarf
-. Distanz zur Schule
-. Allgemeine Verkehrsverbindungen etc.
-Zugangsverhältnisse, Umgebung
-. Zufahrt oder Zugang, Parkierungsmöglichkeit
-. Stellung der Baute
-. Grundstückform
-. Grenz- und Gebäudeabstände
-. Quartiercharakter
-. Gartenanlage
-Besonnung, Aussicht, Orientierung
-Immissionen
-. Lärm
-. Gestank, Rauch, Russ
-. Erschütterungen
-. Schattenwurf, Nebellage
-
-Eingefügt durch Verordnung vom 16. Mai 1988, in Kraft seit 25. Juni 1988 (AGS Bd. 12 S.
-619).
-
-1
-
-651.212
-
-Anhang 8
-
-Wertung
-Note
-
-Wohnlage
-
-× Faktor
-
-= Punkte
-
-1–10
-Örtliche Lage
-
-1
-
-Zugangsverhältnisse, Umgebung
-
-1
-
-Besonnung, Aussicht, Orientierung
-
-1
-
-Immissionen
-
-2
-
-Total Punkte (min. 5, max. 50)
-Pte.
-5 bis
-10 =
-11 =
-12 =
-13 =
-14 =
-15 =
-16 =
-17 =
-18 =
-19 =
-
-2
-
-%
-
-Abzug
-Pte.
-
-20
-19
-18
-17
-16
-15
-14
-13
-12
-11
-
-20
-21
-22
-23
-24
-25
-26
-27
-28
-29
-30
-
-%
-=
-=
-=
-=
-=
-=
-=
-=
-=
-=
-=
-
-10
-9
-8
-7
-6
-5
-4
-3
-2
-1
-0
-
-Pte.
-30
-31
-32
-33
-34
-35
-36
-37
-38
-39
-40
-
-=
-=
-=
-=
-=
-=
-=
-=
-=
-=
-=
-
-Zuschlag
-%
-Pte.
-0
-1
-41
-2
-42
-3
-43
-4
-44
-5
-45
-6
-46
-7
-47
-8
-48
-9
-49
-10
-50
-
-%
-=
-=
-=
-=
-=
-=
-=
-=
-=
-=
-
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-
-651.212
-
-Anhang 9
-
-Anhang 9 1)
-
-Tabellarische Festsetzung der Raumeinheiten (RE)
-Zimmer:
-bis 3 m2 =0,3 RE
-3,1– 5 m2 = 0,4 RE
-5,1– 7 m2 = 0,5 RE
-7,1– 9 m2 = 0,6 RE
-9,1–11 m2 = 0,7 RE
-11,1–13 m2 = 0,8 RE
-13,1–15 m2 = 0,9 RE
-
-15,1–18 m2 = 1,0 RE
-18,1–21 m2 = 1,1 RE
-21,1–24 m2 = 1,2 RE
-24,1–27 m2 = 1,3 RE
-27,1–30 m2 = 1,4 RE
-30,1–34 m2 = 1,5 RE
-34,1–38 m2 = 1,6 RE
-38,1–42 m2 = 1,7 RE
-
-50,1–55 m2 = 2,0 RE
-55,1–60 m2 = 2,1 RE
-60,1–65 m2 = 2,2 RE
-65,1–70 m2 = 2,3 RE
-70,1–75 m2 = 2,4 RE
-75,1–80 m2 = 2,5 RE
-80,1–85 m2 = 2,6 RE
-85,1–90 m2 = 2,7 RE
-
-42,1–46 m2 = 1,8 RE
-46,1–50 m2 = 1,9 RE
-
-Dachzimmer: ohne Dachschräge:
-Dachzimmer: mit Dachschräge:
-
-Vorgehen wie bei normalem Zimmer
-Dachschräge ab 1 m bis 1,80 m
-fiktiver Kniewandhöhe wird zur
-Hälfte mitgemessen.
-
-Küchen: ohne Berücksichtigung des Ausbaues und der Apparate
-klein
-RE
-– Kochnische
-(Kleinwohnung, Weekendhäuser)
-0,4
-0,8
-– Normalküche
-(Fläche inkl. Einbauten
-ca. 6–8 m2)
-– Wohnküche
-(z.B. mit Eckbank)
-1,0
-
-1)
-
-mittel
-RE
-0,6
-1,0
-
-gross
-RE
-0,8
-1,1
-
-1,2
-
-1,5
-
-Fassung gemäss Verordnung vom 25. November 1998, in Kraft seit 1. Januar 1999 (AGS
-1998 S. 339).
-
-1
-
-651.212
-
-c
-– Badewannen oder Dusche mit WC und 1–2 Lavabo
-Badewannen oder Dusche mit WC ohne Lavabo
-Badewannen oder Dusche ohne WC und ohne Lavabo
-– Saunaraum
-– zusätzlich 1 Lavabo
-zusätzlich 1 Dusche
-– separat 1 WC
-separat 1 Dusche zusätzlich
-
-Anhang 9
-
-klein
-RE
-0,8
-0,7
-0,5
-0,2
-
-mittel
-RE
-1,0
-0,9
-0,7
-0,3
-0,1
-0,3
-0,2
-0,4
-
-gross
-RE
-1,2
-1,1
-0,9
-0,4
-
-Qualitative Unterschiede sind bei der Beurteilung des Ausbaues zu berücksichtigen.
-Dielen, Hallen: Sofern ausserhalb der Verkehrsfläche (Normalkorridor) noch
-Möblierungsraum (z.B. für Sitzgruppe) vorhanden, dann mit RE aufwerten (analog
-Zimmer), ab 0,1 RE. Dasselbe gilt auch für eingebaute Schrankfronten.
-Veranden und Laubenzimmer: Wenn nicht heizbar, dann halb so viele RE wie für
-ein gleich grosses Zimmer.
-Balkone, Terrassen, Lauben: Massgebend ist die Grundrissform
-–
-schmal und lang weniger RE (schlecht möblierbar) 0,1–0,5 RE
-–
-quadratisch mehr RE
-(gut möblierbar)
-Angebaute Gartensitzplätze: 0,1–0,3 RE (je nach Herrichtung, Plattenbelag).
-Gedeckte Gartenhallen und Gartenhäuser: 0,3–0,8 RE, je nach Grundrissform und
-Grösse.
-
-2
