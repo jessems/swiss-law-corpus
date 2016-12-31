@@ -4,550 +4,108 @@ sr: "632.231"
 eli: "https://fedlex.data.admin.ch/eli/cc/1984/1447_1447_1447"
 title: "Verordnung vom 3. Dezember 1984 über die Durchführung des GATT-Übereinkommens über den Handel mit Zivilluftfahrzeugen"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1447_1447_1447/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1447_1447_1447-20120101-de-pdf-a.pdf"
-format: "pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1447_1447_1447/20170101/de/xml/fedlex-data-admin-ch-eli-cc-1984-1447_1447_1447-20170101-de-xml-1.xml"
+format: "akn"
 ---
 
 632.231
-Verordnung
-über die Durchführung des GATT-Übereinkommens
-über den Handel mit Zivilluftfahrzeugen
-vom 3. Dezember 1984 (Stand am 1. Januar 2012)
+
+Verordnung <br>über die Durchführung des GATT-Übereinkommens <br>über den Handel mit Zivilluftfahrzeugen
+
+vom 3. Dezember 1984 (Stand am 1. Januar 2017)
 
 Der Schweizerische Bundesrat,
-in Ausführung des Übereinkommens vom 12. April 19791
-über den Handel mit Zivilluftfahrzeugen,
+
+in Ausführung des Übereinkommens vom 12. April 1979[^1] <br>über den Handel mit Zivilluftfahrzeugen,
+
 verordnet:
-Art. 12
-Die im Anhang aufgeführten Waren oder Warengruppen sind gegen Nachweis der
-Verwendung in der zivilen Luftfahrt zollfrei.
-Art. 2
-1 Die Verordnung vom 10. Dezember 19793 über die Durchführung des im Rahmen
 
-der Multilateralen Handelsverhandlungen unter der Ägide des GATT (Tokio-Runde)
-abgeschlossenen Übereinkommens über den Handel mit Zivilluftfahrzeugen wird
-aufgehoben.
-2 Diese Verordnung tritt am 1. Januar 1985 in Kraft.
+###### Art. 1[^2]
 
-AS 1984 1447
-1
-SR 0.632.231.8
-2
-Fassung gemäss Ziff. I der V vom 30. Nov. 1987, in Kraft seit 1. Jan. 1988
-(AS 1987 2367).
-3
-[AS 1979 2646]
+Die im Anhang aufgeführten Waren oder Warengruppen sind gegen Nachweis der Verwendung in der zivilen Luftfahrt zollfrei.
 
-1
+###### Art. 2
 
-632.231
+<sup>1</sup> Die Verordnung vom 10. Dezember 1979[^3] über die Durchführung des im Rahmen der Multilateralen Handelsverhandlungen unter der Ägide des GATT (Tokio-Runde) abgeschlossenen Übereinkommens über den Handel mit Zivilluftfahrzeugen wird aufgehoben.
 
-Zollbehandlung GATT
+<sup>2</sup> Diese Verordnung tritt am 1. Januar 1985 in Kraft.
 
-Anhang4
+Anhang
+
 (Art. 1)
-Ex Tarif
-Nr.5
 
-Bezeichnung der Ware
-
-3917.
-2100/
-3100
-3300/
-4000
-3926.
-9000
-4008.
-2910/
-2990
-4009.
-1200
-2200
-3200
-4200
-4011.
-3000
-4012.
-1300
-2000
-4016.
-1000
-9300
-9900
-4017.
-0020/
-0090
-4504.
-9000
-4823.
-9090
-6812.
-9900
-6813.
-2000/
-8900
-7007.
-2100
-
-Rohre und Schläuche mit Zubehör ausgerüstet (z. B. Nippel, Bogen,
-Verbindungsstücke), steife oder biegsame, aus Kunststoffen; Zubehör davon,
-aus Kunststoffen
-
-Luftfahrzeuge und deren Teile, zur Verwendung in der Zivilluftfahrt
-
-4
-
-5
-
-2
-
-Andere Waren aus Kunststoffen
-Profile aus kompaktem, vulkanisiertem Weichkautschuk, auf bestimmte Längen
-zugeschnitten
-Rohre und Schläuche mit Zubehör ausgerüstet, aus vulkanisiertem Weichkautschuk, zum Leiten von Gasen oder Flüssigkeiten
-
-Neue Luftreifen, aus Kautschuk
-Runderneuerte oder gebrauchte Luftreifen, aus Kautschuk
-Andere Waren aus vulkanisiertem Weichkautschuk
-
-Rohre und Schläuche mit Zubehör ausgerüstet, aus Hartkautschuk, zum Leiten
-von Gasen oder Flüssigkeiten
-Dichtungen aus Presskork
-Dichtungen aus Papier oder Pappe
-Andere Waren aus Asbest
-Reibungsbeläge, nicht montiert, für Bremsen, Kupplungen oder dergleichen, auf
-der Grundlage von Asbest oder anderen mineralischen Stoffen
-Windschutzscheiben aus mehrschichtigem Sicherheitsglas
-
-Fassung gemäss Anhang 4 Ziff. II 6 der V vom 28. Juni 2006 (AS 2006 2995). Bereinigt
-gemäss Anhang 3 Ziff. 8 der V vom 22. Juni 2011 über die Änderung des Zolltarifs, in
-Kraft seit 1. Jan. 2012 (AS 2011 3331).
-SR 632.10 Anhang
-
-Handel mit Zivilluftfahrzeugen – Durchführung des GATT-Übereinkommens
-
-632.231
-
-Ex Tarif
-Nr.
-
-Bezeichnung der Ware
-
-7304.
-3111/
-9020
-7306.
-3011/
-6920
-7312.
-1011/
-9020
-7322.
-9010/
-9030
-7324.
-1010
-1020
-9021/
-9039
-7326.
-2011/
-2034
-7413.
-0000
-7608.
-1000/
-2000
-8108.
-9000
-8302.
-1010/
-2090
-4210/
-4990
-6010/
-6090
-8307.
-1000/
-9000
-8407.
-1000
-8408.
-9010
-8409.
-1000
-8411.
-1100/
-2200
-8191/
-9900
-
-Rohre mit Zubehör ausgerüstet, nahtlos, aus Eisen oder Stahl, zum Leiten von
-Gasen oder Flüssigkeiten
-Rohre mit Zubehör ausgerüstet, geschweisst, aus Eisen oder Stahl, zum Leiten
-von Gasen oder Flüssigkeiten
-Litzen, Kabel, Seile, Seilschlingen und ähnliche Waren, mit Zubehör
-ausgerüstet, aus Eisen oder Stahl, nicht für die Elektrotechnik isoliert
-Heisslufterzeuger und -verteiler, nicht elektrisch beheizt, mit motorbetriebenem
-Ventilator oder Gebläse ausgerüstet, aus Eisen oder Stahl; ausgenommen Teile
-davon
-Hygiene- oder Toilettenartikel, aus Eisen oder Stahl
-
-Waren aus Eisen oder Stahldraht
-Litzen, Kabel, Seile, Seilschlingen und ähnliche Waren, mit Zubehör
-ausgerüstet, aus Kupfer, nicht für die Elektrotechnik isoliert
-Rohre mit Zubehör ausgerüstet, aus Aluminium, zum Leiten von Gasen oder
-Flüssigkeiten
-Rohre mit Zubehör ausgerüstet, aus Titan, zum Leiten von Gasen oder
-Flüssigkeiten
-Beschläge und ähnliche Waren sowie automatische Türschliesser, aus unedlen
-Metallen
-
-Schläuche mit Zubehör ausgerüstet, aus unedlen Metallen
-Hubkolben- oder Kreiskolbenmotoren mit Funkenzündung (Verbrennungsmotoren)
-Kolbenmotoren mit Kompressionszündung (Diesel- oder Halbdieselmotoren)
-Teile, erkennbar als ausschliesslich oder hauptsächlich für Motoren für Luftfahrzeuge der Nrn. 8407.1000 und 8408.9010 bestimmt
-Turbostrahltriebwerke, Turbopropellertriebwerke und andere Gasturbinen,
-Teile davon
-
-3
-
-632.231
-
-Zollbehandlung GATT
-
-Ex Tarif
-Nr.
-
-Bezeichnung der Ware
-
-8412.
-1000/
-9090
-8413.
-1900/
-3000
-5010/
-8130
-9110/
-9130
-8414.
-1000/
-3020
-5100/
-5920
-8010/
-9020
-8415.
-8110/
-9000
-
-Andere Motoren und Kraftmaschinen, Teile davon
-
-8418.
-1000
-3000/
-4000
-6910/
-6930
-8419.
-5010/
-5092
-8100
-9081/
-9089
-8421.
-1941/
-2130
-2300/
-3930
-8424.
-1000
-8479.
-8941/
-9042
-
-4
-
-Pumpen für Flüssigkeiten, auch mit Flüssigkeitsmesser; Teile davon
-
-Luft- oder Vakuumpumpen, Luft- oder andere Gaskompressoren und
-Ventilatoren; Teile davon
-
-Klimageräte, bestehend aus einem motorbetriebenen Ventilator und
-Vorrichtungen zum Ändern der Temperatur und des Feuchtigkeitsgehaltes der Luft,
-einschliesslich solcher, bei denen der Feuchtigkeitsgrad nicht separat
-regulierbar ist; Teile davon
-Gefrierschränke und andere Einrichtungen, Maschinen, Apparate und
-Geräte zur Kälteerzeugung, mit elektrischer oder anderer Ausrüstung
-
-Wärmeaustauscher sowie Teile davon; Apparate zum Zubereiten heisser
-Getränke oder zum Kochen oder Aufwärmen von Speisen
-
-Zentrifugen und Apparate zum Filtrieren oder Reinigen von Flüssigkeiten
-oder Gasen
-
-Feuerlöscher, auch mit Füllung
-Maschinen und Apparate mit eigenständiger Funktion, in diesem Kapitel
-anderweitig weder genannt noch inbegriffen, sowie Teile davon, gemäss nachfolgender Aufzählung:
-– nichtelektrische Anlasser
-– nichtelektrische Propellerverstellvorrichtungen
-– nichtelektrische Servomechanismen
-– nichtelektrische Scheibenwischer
-– hydropneumatische Energiespeicher
-– pneumatische Anlasser für Strahltriebwerke, Turbopropellertriebwerke oder
-andere Gasturbinen
-– speziell für Luftfahrzeuge hergerichtete Toilettenblöcke
-
-Handel mit Zivilluftfahrzeugen – Durchführung des GATT-Übereinkommens
-
-Ex Tarif
-Nr.
-
-8483.
-1010/
-1020
-3000/
-9020
-8484.
-1000/
-9000
-8501.
-2010/
-3300
-4010/
-5320
-3110/
-3420
-6110/
-6300
-8502.
-1100/
-4040
-8504.
-1000
-3100/
-3320
-4051/
-4053
-5051/
-5053
-8507.
-1000/
-9000
-8511.
-1000/
-8090
-8516.
-8010/
-8093
-8518.
-1090/
-2200
-2990
-3090/
-5000
-
-632.231
-
-Bezeichnung der Ware
-
-– mechanische Schubumkehrvorrichtungen
-– Luftbefeuchter und -entfeuchter
-Transmissionswellen (einschliesslich Nockenwellen und Kurbelwellen) und
-Kurbeln; Lagergehäuse und Lagerschalen; Zahnradgetriebe und Friktionsräder; Kugelrollspindeln; Untersetzungs-, Übersetzungs- und Wechselgetriebe, einschliesslich Drehmomentwandler; Schwungräder, Riemen- und
-Seilscheiben, einschliesslich Rollenblöcke für Flaschenzüge; Schaltkupplungen
-und andere Wellenkupplungen, einschliesslich Gelenkverbindungen;
-Teile davon
-Metalloplastische Dichtungen; Sätze oder Zusammenstellungen von
-Dichtungen verschiedenartiger Zusammensetzung in Beuteln, Umschlägen oder
-ähnlichen Umschliessungen
-Allstrom-, Gleichstrom- und Wechselmotoren mit einer Leistung von mehr als
-735 W, jedoch nicht mehr als 150 kW
-
-Gleichstromgeneratoren
-Wechselstromgeneratoren
-Stromerzeugungsaggregate und elektrisch rotierende Umformer
-Elektrische Transformatoren, elektrische statische Umformer
-(z. B. Gleichrichter), Reaktanz- und Drosselspulen
-
-Elektrische Akkumulatoren, einschliesslich Separatoren dafür,
-auch in quadratischer oder rechteckiger Form; Teile davon
-Elektrische Zündapparate, Zündvorrichtungen und Anlasser für Motoren mit
-Funken- oder Kompressionszündung (z. B. Magnetzünder, Lichtmagnetzünder,
-Zündspulen, Zünd- oder Glühkerzen); mit diesen Motoren verwendete
-Generatoren (z. B. Gleich- oder Wechselstromerzeuger) und Lade- oder Rückstromschalter
-Elektrische Heizwiderstände, auf einem einfachen Träger aus Isolierstoffen
-angebracht und an einen Stromkreis angeschlossen, gegen Frostbildung oder zum
-Entfrosten
-Mikrofone und Haltevorrichtungen dazu; Lautsprecher, auch in Gehäuse
-eingebaut; Kopf- und Ohrhörer, auch mit Mikrofon kombiniert; elektrische
-Tonfrequenzverstärker; elektrische Tonverstärker-Einrichtungen
-
-5
-
-632.231
-
-Zollbehandlung GATT
-
-Ex Tarif
-Nr.
-
-Bezeichnung der Ware
-
-8519.
-8100
-8521.
-1000
-8522.
-9090
-8526.
-1000/
-9200
-8529.
-1000
-9090
-
-Tonaufnahmegeräte, ohne eingebaute Tonwiedergabevorrichtung
-
-8531.
-1000/
-8090
-8539.
-1091/
-1099
-8543.
-7000/
-9053
-8544.
-3000
-8801.
-0010/
-0090
-8802.
-1100/
-4000
-8803.
-1000/
-9000
-8805.
-2900
-9001.
-9010/
-9090
-9002.
-9000
-9014.
-1000/
-2000
-9000
-
-6
-
-Videomagnetbandgeräte zur Bild- und Tonaufnahme- oder -wiedergabe
-Baugruppen und Untergruppen für Waren der Nr. 8519.8100, bestehend aus
-zwei oder mehr als zwei zusammengesetzten Teilen
-Geräte für Funkmessung und -ortung (Radar), Geräte für Funknavigation und
-Geräte für Funkfernsteuerung
-Antennen und Antennenreflektoren aller Art, als ausschliesslich oder hauptsächlich für Geräte der Nrn. 8525 bis 8527 bestimmt erkennbar; Baugruppen und
-Untergruppen für Geräte der Nr. 8526, bestehend aus zwei oder mehr als zwei
-zusammengesetzten Teilen, ihrer Beschaffenheit nach zum Einbau in zivile Luftfahrzeuge bestimmt
-Elektrische Signalgeräte zum Geben von akustischen oder sichtbaren
-Signalen
-Innenverspiegelte Scheinwerferlampen
-Flugschreiber; elektrische Synchronisiergeräte und elektrische MessgrössenUmwandler, Entfroster und Vorrichtungen gegen das Beschlagen von
-Fensterscheiben, mit elektrischem Widerstand, für Luftfahrzeuge; Baugruppen
-und Untergruppen für Flugschreiber, bestehend aus zwei oder mehr als zwei
-zusammengesetzten Teilen
-Zündkabelsätze und andere Kabelsätze der für Luftfahrzeuge verwendeten Art
-Ballone und Luftschiffe; Segelflugzeuge, Hängegleiter und andere Luftfahrzeuge, nicht zum Motorantrieb gebaut
-Andere Luftfahrzeuge (z. B. Hubschrauber, Flugzeuge)
-Teile von Waren der Nrn. 8801 oder 8802
-Bodengeräte zur Flugausbildung; Teile davon
-Linsen, Prismen, Spiegel und andere optische Elemente, aus Stoffen aller Art,
-ungefasst, ausgenommen solche aus optisch nicht bearbeitetem Glas
-Linsen, Prismen, Spiegel und andere optische Elemente, aus Stoffen aller Art,
-gefasst, ausgenommen solche aus optisch nicht bearbeitetem Glas,
-für Instrumente, Apparate oder Geräte
-Kompasse, einschliesslich Navigationskompasse; Instrumente, Apparate und
-Geräte für die Luftnavigation; Teile und Zubehör davon
-
-Handel mit Zivilluftfahrzeugen – Durchführung des GATT-Übereinkommens
-
-632.231
-
-Ex Tarif
-Nr.
-
-Bezeichnung der Ware
-
-9020.
-0000
-
-Atmungsapparate und -geräte und Gasmasken, ausgenommen Schutzmasken
-ohne mechanische Teile und ohne auswechselbares Filterelement; ausgenommen
-Teile davon
-Simulatoren für die Bodenwartung
-
-9023.
-0000
-9025.
-1190/
-9000
-9029.
-1090
-2090
-9090
-9030.
-1000/
-3900
-8400/
-8900
-9090
-9031.
-8000
-9099
-9032.
-1000/
-9090
-9104.
-0000
-9109.
-1000/
-9000
-9405.
-1000
-6000
-9200
-9919
-9990
-
-Thermometer; Barometer; andere elektrische oder elektronische Instrumente;
-Teile und Zubehör davon
-Elektrische oder elektronische Tourenzähler, Tachometer und andere
-Geschwindigkeitsmesser; Teile und Zubehör davon
-Oszilloskope, Geräte für die Spektralanalyse und andere Instrumente,
-Apparate und Geräte zum Messen oder Kontrollieren elektrischer Grössen;
-Instrumente, Apparate und Geräte zum Messen oder zum Nachweis von
-Alpha-, Beta-, Gamma-, Röntgen-, kosmischen oder anderen ionisierenden
-Strahlen; Teile davon
-Instrumente und Apparate, zum Messen oder Kontrollieren, unter der
-Nr. 9030 weder genannt noch inbegriffen; Teile und Zubehör davon
-Instrumente, Apparate und Geräte zum selbsttätigen Regeln oder
-Kontrollieren; Teile und Zubehör davon
-Armaturenbrettuhren und ähnliche Uhren, für Luftfahrzeuge
-Uhrwerke, mit einer Breite oder einem Durchmesser von nicht mehr als 50 mm,
-vollständig und zusammengesetzt
-Elektrische Decken- oder Wandlampen, Reklameleuchten, Leuchtschilder
-oder ähnliche Waren, aus unedlen Metallen oder Kunststoffen; Teile davon,
-aus unedlen Metallen oder Kunststoffen
-
-7
-
-632.231
-
-8
-
-Zollbehandlung GATT
+| Ex Tarif<br>Nr.<sup>[^4]</sup> | Bezeichnung der Ware |
+|---|---|
+|  | Luftfahrzeuge und deren Teile, zur Verwendung in der Zivilluftfahrt |
+| **3917.**<br> 2100/<br> 3100<br> 3300/<br> 4000 | **Rohre und Schläuche mit Zubehör ausgerüstet** (z. B. Nippel, Bogen, <br>Verbindungsstücke), steife oder biegsame, aus Kunststoffen; **Zubehör davon,**<br>aus Kunststoffen |
+| **3926.**<br> 9000 | **Andere Waren** aus Kunststoffen |
+| **4008.**<br> 2910/<br> 2990 | **Profile** aus kompaktem, vulkanisiertem Weichkautschuk, auf bestimmte Längen zugeschnitten |
+| **4009.**<br> 1200<br> 2200<br> 3200<br> 4200 | **Rohre und Schläuche mit Zubehör ausgerüstet,** aus vulkanisiertem Weichkautschuk, zum Leiten von Gasen oder Flüssigkeiten |
+| **4011**.<br> 3000 | Neue Luftreifen, aus Kautschuk |
+| **4012.**<br> 1300<br> 2000 | Runderneuerte oder gebrauchte Luftreifen, aus Kautschuk |
+| **4016.**<br> 1000<br> 9300<br> 9900 | **Andere Waren** aus vulkanisiertem Weichkautschuk |
+| **4017.**<br> 0020/<br> 0090 | **Rohre und Schläuche mit Zubehör ausgerüstet,** aus Hartkautschuk, zum Leiten von Gasen oder Flüssigkeiten |
+| **4504.**<br> 9000 | **Dichtungen** aus Presskork |
+| **4823.**<br> 9090 | **Dichtungen** aus Papier oder Pappe |
+| **6812.**<br> 9900 | **Andere Waren** aus Asbest |
+| **6813.**<br> 2000/<br> 8900 | **Reibungsbeläge,** nicht montiert, für Bremsen, Kupplungen oder dergleichen, auf der Grundlage von Asbest oder anderen mineralischen Stoffen |
+| **7007.**<br> 2100 | **Windschutzscheiben** aus mehrschichtigem Sicherheitsglas |
+
+| Ex Tarif<br>Nr. | Bezeichnung der Ware |
+|---|---|
+| **7304.**<br> 3111/<br> 9020 | **Rohre mit Zubehör ausgerüstet,** nahtlos, aus Eisen oder Stahl, zum Leiten von Gasen oder Flüssigkeiten |
+| **7306.**<br> 3011/<br> 6920 | **Rohre mit Zubehör ausgerüstet,** geschweisst, aus Eisen oder Stahl, zum Leiten von Gasen oder Flüssigkeiten |
+| **7312.**<br> 1011/<br> 9020 | Litzen, Kabel, Seile, Seilschlingen und ähnliche Waren, mit Zubehör <br>ausgerüstet, aus Eisen oder Stahl, nicht für die Elektrotechnik isoliert |
+| **7322.**<br> 9010/<br> 9030 | **Heisslufterzeuger und -verteiler,** nicht elektrisch beheizt, mit motorbetriebenem Ventilator oder Gebläse ausgerüstet, aus Eisen oder Stahl; **ausgenommen Teile davon** |
+| **7324.**<br> 1010<br> 1020<br> 9021/<br> 9039 | Hygiene- oder Toilettenartikel, aus Eisen oder Stahl |
+| **7326.**<br> 2011/<br> 2034 | **Waren** aus Eisen oder Stahldraht |
+| **7413.**<br> 0000 | Litzen, Kabel, Seile, Seilschlingen und ähnliche Waren, mit Zubehör <br>ausgerüstet, aus Kupfer, nicht für die Elektrotechnik isoliert |
+| **7608.**<br> 1000/<br> 2000 | **Rohre mit Zubehör ausgerüstet,** aus Aluminium, zum Leiten von Gasen oder Flüssigkeiten |
+| **8108.**<br> 9000 | **Rohre mit Zubehör ausgerüstet,** aus Titan, zum Leiten von Gasen oder <br>Flüssigkeiten |
+| **8302.**<br> 1010/<br> 2090<br> 4210/<br> 4990<br> 6010/<br> 6090 | **Beschläge und ähnliche Waren sowie automatische Türschliesser**, aus unedlen Metallen |
+| **8307****.**<br> 1000/<br> 9000 | **Schläuche****mit****Zubehör****ausgerüstet,** aus unedlen Metallen |
+| **8407****.**<br> 1000 | **Hubkolben****- oder Kreiskolbenmotoren mit Funkenzündung** (Verbrennungsmotoren) |
+| **8408****.**<br> 9010 | **Kolbenmotoren****mit Kompressionszündung** (Diesel- oder Halbdieselmotoren) |
+| **8409****.**<br> 1000 | **Teile,****erkennbar****als ausschliesslich oder hauptsächlich für Motoren für Luf****t****fahrzeuge** der Nrn. 8407.1000 und 8408.9010 bestimmt |
+| **8411****.**<br> 1100/<br> 2200<br> 8191/<br> 9900 | **Turbostrahltriebwerke****, Turbopropellertriebwerke und andere Gasturbinen, Teile davon** |
+| **8412****.**<br> 1000/<br> 9090 | **Andere****Motoren****und Kraftmaschinen, Teile davon** |
+| **8413****.**<br> 1900/<br> 3000<br> 5010/<br> 8130<br> 9110/<br> 9130 | **Pumpen****für Flüssigkeiten,** auch mit Flüssigkeitsmesser;**Teile davon** |
+| **8414****.**<br> 1090/<br> 3020<br> 5100/<br> 5992<br> 8010/<br> 9020 | **Luft- oder Vakuumpumpen, Luft- oder andere Gaskompressoren und <br>Ventilatoren; Teile davon** |
+| **8415****.**<br> 8110/<br> 9000 | **Klimageräte****,** bestehend aus einem motorbetriebenen Ventilator und <br>Vorrichtungen zum Ändern der Temperatur und des Feuchtigkeitsgehaltes der Luft, einschliesslich solcher, bei denen der Feuchtigkeitsgrad nicht separat <br>regulierbar ist; **Teile davon** |
+| **8418****.**<br> 1000<br> 3000/<br> 4000<br> 6910/<br> 6930 | **Gefrierschränke****und andere Einrichtungen, Maschinen, Apparate und <br>Geräte zur Kälteerzeugung,** mit elektrischer oder anderer Ausrüstung |
+| **8419****.**<br> 5010/<br> 5094<br> 8100<br> 9081/<br> 9089 | **Wärmeaustauscher****sowie Teile davon; Apparate zum Zubereiten heisser<br>Getränke oder zum Kochen oder Aufwärmen von Speisen** |
+| **8421****.**<br> 1941/<br> 2130<br> 2300/<br> 3933 | **Zentrifugen****und Apparate zum Filtrieren oder Reinigen von Flüssigkeiten****o****der Gasen** |
+| **8424****.**<br> 1000 | **Feuerlöscher****,** auch mit Füllung |
+| **8479.**<br> 8991/<br> 8992<br> 9091/<br> 9092 | **Maschinen****und Apparate mit eigenständiger Funktion,** in diesem Kapitel<br>anderweitig weder genannt noch inbegriffen, **sowie Teile davon, gemäss nach****folgender Aufzählung:** |
+|  | – nichtelektrische Anlasser– nichtelektrische Propellerverstellvorrichtungen– nichtelektrische Servomechanismen– nichtelektrische Scheibenwischer– hydropneumatische Energiespeicher– pneumatische Anlasser für Strahltriebwerke, Turbopropellertriebwerke oder <br>andere Gasturbinen– speziell für Luftfahrzeuge hergerichtete Toilettenblöcke– mechanische Schubumkehrvorrichtungen– Luftbefeuchter und -entfeuchter |
+| **8483****.**<br> 1010/<br> 1020<br> 3000/<br> 9020 | **Transmissionswellen** (einschliesslich Nockenwellen und Kurbelwellen)**und Ku****r****beln; Lagergehäuse und Lagerschalen; Zahnradgetriebe und Friktions****räder; Kugelrollspindeln; Untersetzungs-, Übersetzungs- und Wechsel****getriebe,** einschliesslich Drehmomentwandler; **Schwungräder, Riemen- und Seilscheiben,** einschliesslich Rollenblöcke für Flaschenzüge**; Schaltkupplungen und andere Wellenkupplungen,** einschliesslich Gelenkverbindungen; <br>**Teile davon** |
+| **8484****.**<br> 1000/<br> 9000 | **Metalloplastische****Dichtungen; Sätze oder Zusammenstellungen von <br>Dichtungen** verschiedenartiger Zusammensetzung in Beuteln, Umschlägen oder ähnlichen Umschliessungen |
+| **8501****.**<br> 2010/<br> 3300<br> 4010/<br> 5320 | **Allstrom****-, Gleichstrom- und Wechselmotoren** mit einer Leistung von mehr als <br>735 W, jedoch nicht mehr als 150 kW |
+| 3110/<br> 3420 | **Gleichstromgeneratoren** |
+| 6110/<br> 6300 | **Wechselstromgeneratoren** |
+| **8502****.**<br> 1100/<br> 4040 | **Stromerzeugungsaggregate****und elektrisch rotierende Umformer** |
+| **8504****.**<br> 1000<br> 3100/<br> 3320 | **Elektrische****Transformatoren, elektrische statische Umformer**<br>(z. B. Gleichrichter),**Reaktanz- und Drosselspulen** |
+| **8507****.**<br> 1000/<br> 9000 | **Elektrische****Akkumulatoren,** einschliesslich Separatoren dafür, <br>auch in quadratischer oder rechteckiger Form; **Teile davon** |
+| **8511****.**<br> 1000/<br> 8090 | **Elektrische****Zündapparate, Zündvorrichtungen und Anlasser für Mot****o****ren** mit Funken- oder Kompressionszündung (z. B. Magnetzünder, Lichtmagnetzünder, Zündspulen, Zünd- oder Glühkerzen); **mit diesen Motoren verwe****n****dete <br>Generatoren** (z. B. Gleich- oder Wechselstromerzeuger) **und Lade- oder****Rüc****k****stromschalter** |
+| **8516****.**<br> 8010/<br> 8093 | **Elektrische****Heizwiderstände,** auf einem einfachen Träger aus Isolierstoffen <br>angebracht und an einen Stromkreis angeschlossen, gegen Frostbildung oder zum Entfrosten |
+| **8529****.<br>** 9040 | **Ba****u****gruppen und Untergruppen für Geräte der Nr. 8526**, bestehend aus zwei oder mehr als zwei zusammengesetzten Teilen, ihrer Beschaffenheit nach zum Einbau in zivile Luftfahrzeuge bestimmt |
+| **8531****.**<br> 1000/<br> 8030 | **Elektrische****Signalgeräte zum Geben von akustischen oder sichtbaren <br>Signalen** |
+| **8539****.**<br> 1091/<br> 1099 | **Innenverspiegelte****Scheinwerferlampen** |
+| **8544**.<br> 3000 | **Zündkabelsätze****und andere Kabelsätze** der für Luftfahrzeuge verwendeten Art |
+| **8801****.**<br> 0010/<br> 0090 | **Ballone****und Luftschiffe; Segelflugzeuge, Hängegleiter und andere Luf****t****fah****r****zeuge, nicht zum Motorantrieb gebaut** |
+| **8802.**<br> 1100/<br> 4000 | **Andere****Luftfahrzeuge** (z. B. Hubschrauber, Flugzeuge) |
+| **8803****.**<br> 1000/<br> 3000<br> 9090 | **Teile****von****Waren der Nrn. 8801 oder 8802** |
+| **9020****.**<br> 0000 | **Atmungsapparate****und -geräte und Gasmasken,** ausgenommen Schutzmasken ohne mechanische Teile und ohne auswechselbares Filterelement; **ausg****e****nommen Teile davon** |
+| **9025****.**<br> 1190/<br> 8000 | **Thermometer****; Barometer; andere elektrische oder elektronische Instrumente; Teile und Zubehör davon** |
+| **9029****.**<br> 1090<br> 2090<br> 9090 | **Elektrische****oder elektronische Tourenzähler, Tachometer und andere <br>Geschwindigkeitsmesser; Teile und Zubehör davon** |
+| **9030****.**<br> 3310 | **Oszilloskope****, Geräte für die Spektralanalyse und andere Instrumente, <br>Apparate und Geräte zum Messen oder Kontrollieren elektrischer Grö****s****sen; Instrumente, Apparate und Geräte zum Messen oder zum Nachweis von <br>Alpha****‑, Beta****‑, Gamma****‑, Röntgen****‑, kosmischen oder anderen ionisiere****n****den Strahlen; Teile davon** |
+| **9032****.**<br> 1000<br> 8900/<br> 9090 | **Instrumente****, Apparate und Geräte zum selbsttätigen Regeln oder <br>Kontrollieren; Teile und Zubehör davon** |
+| **9104.**<br> 0000 | **Armaturenbrettuhren****und ähnliche Uhren,** für Luftfahrzeuge |
+| **9109****.**<br> 1000/<br> 9000 | **Uhrwerke****,** mit einer Breite oder einem Durchmesser von nicht mehr als 50 mm, vollständig und zusammengesetzt |
+| **9405****.**<br> 1000<br> 6000<br> 9200<br> 9919<br> 9990 | Elektrische**Decken- oder Wandlampen, Reklameleuchten, Leuchtschilder****o****der ähnliche Waren,** aus unedlen Metallen oder Kunststoffen; **Teile davon,**<br>aus unedlen Metallen oder Kunststoffen |
+
+[^1]: SR 0.632.231.8
+[^2]: Fassung gemäss Ziff. I der V vom 30. Nov. 1987, in Kraft seit 1. Jan. 1988 (AS 1987 2367).
+[^3]: [AS 1979 2646]
+[^4]: SR 632.10 Anhang
