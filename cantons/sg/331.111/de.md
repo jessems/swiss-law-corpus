@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.111"
 title: "Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.111/versions/1947/show_as_json"
+version: "2017-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.111/versions/2146/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14324"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung
 
-vom 12.12.1995 (Stand 01.01.2016)
+vom 12.12.1995 (Stand 01.01.2017)
 
 Landammann und Regierung des Kantons St.Gallen
 
@@ -158,9 +158,11 @@ als Verordnung:[^2]
 
 ###### Art. 12c\* dd) Abschluss und Aufnahme einer Ausbildung
 
-<sup>1</sup> Wurde in den zwei Jahren vor dem Bezugsjahr eine Ausbildung abgeschlossen, gilt das voraussichtliche Bruttoeinkommen des Bezugsjahres zuzüglich 20 Prozent des steuerbaren Vermögens als massgebendes Einkommen. Das Bruttoeinkommen wird zu 75 Prozent angerechnet. Vorbehalten bleibt Art. 12 Abs. 3 dieses Erlasses.\*
+<sup>1</sup> Wurde in den zwei Jahren vor dem Bezugsjahr eine Ausbildung abgeschlossen, gilt das voraussichtliche Bruttoeinkommen des Bezugsjahres zuzüglich 20 Prozent des steuerbaren Vermögens als massgebendes Einkommen. Das Bruttoeinkommen wird zu 75 Prozent angerechnet.\*
 
-<sup>2</sup> Wurde in den zwei Jahren vor dem Bezugsjahr eine Ausbildung aufgenommen und die Erwerbstätigkeit reduziert oder aufgegeben, gilt das voraussichtliche Bruttoeinkommen des Bezugsjahres zuzüglich 20 Prozent des steuerbaren Vermögens als massgebendes Einkommen. Das Bruttoeinkommen wird zu 75 Prozent angerechnet. Vorbehalten bleibt Art. 12 Abs. 3 dieses Erlasses.\*
+<sup>2</sup> Wurde in den zwei Jahren vor dem Bezugsjahr eine Ausbildung aufgenommen und die Erwerbstätigkeit reduziert oder aufgegeben, gilt das voraussichtliche Bruttoeinkommen des Bezugsjahres zuzüglich 20 Prozent des steuerbaren Vermögens als massgebendes Einkommen. Das Bruttoeinkommen wird zu 75 Prozent angerechnet.\*
+
+<sup>3</sup> Ist die Veranlagung rechtskräftig, führt die Sozialversicherungsanstalt die Neuberechnung der Prämienverbilligung nach Art. 12 Abs. 2 und Abs. 3 dieses Erlasses durch.\*
 
 ###### Art. 12<sup>bis</sup>\* 2. quellenbesteuerte Personen\*
 
@@ -174,6 +176,8 @@ als Verordnung:[^2]
 
 <sup>5</sup> Das für Grenzgänger mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der Europäischen Union ermittelte Einkommen wird in die Kaufkraft des Wohnlandes umgerechnet. Massgebend ist der Index nach Art. 1 der Verordnung des Eidgenössischen Departementes des Innern über die Preisniveauindizes und die Durchschnittsprämien für den Anspruch auf Prämienverbilligung in der Europäischen Union, in Island und in Norwegen[^18].\*
 
+<sup>6</sup> Bei nachträglich ordentlich veranlagten quellensteuerpflichtigen Personen wird das massgebende Einkommen nach Art. 12 Abs. 2 und 3 dieses Erlasses bestimmt.\*
+
 ###### Art. 12<sup>ter</sup>\* …\*
 
 ###### Art. 12<sup>quater</sup>\* 4. Abweichung des massgebenden Einkommens von der wirtschaftlichen Leistungsfähigkeit
@@ -186,7 +190,7 @@ als Verordnung:[^2]
 
 <sup>1</sup> Bei Geburt eines Kindes wird das massgebende Einkommen ab dem Geburtsmonat neu festgelegt.
 
-<sup>2</sup> Die Neuberechnung des massgebenden Einkommens kann bis 30. Juni des Jahres nach der Geburt rückwirkend geltend gemacht werden.
+<sup>2</sup> Die Neuberechnung des massgebenden Einkommens kann bis 31. März des Jahres nach der Geburt rückwirkend geltend gemacht werden.\*
 
 ###### Art. 14\* c) Kinderabzug
 
@@ -467,17 +471,22 @@ nGS 31–8
 | Art. 12b | eingefügt | 2014-014 | 02.07.2013 | 01.01.2014 |
 | Art. 12c | eingefügt | 2014-014 | 02.07.2013 | 01.01.2014 |
 | Art. 12c, Abs. 1 | geändert | 2014-027 | 10.12.2013 | 01.01.2014 |
+| Art. 12c, Abs. 1 | geändert | 2016-092 | 06.09.2016 | 01.01.2017 |
 | Art. 12c, Abs. 2 | geändert | 2014-027 | 10.12.2013 | 01.01.2014 |
 | Art. 12c, Abs. 2 | geändert | 2015-033 | 16.12.2014 | 01.01.2015 |
+| Art. 12c, Abs. 2 | geändert | 2016-092 | 06.09.2016 | 01.01.2017 |
+| Art. 12c, Abs. 3 | eingefügt | 2016-092 | 06.09.2016 | 01.01.2017 |
 | Art. 12<sup>bis</sup> | geändert | 40-9 | 06.12.2004 | *keine Angabe* |
 | Art. 12<sup>bis</sup> | Artikeltitel geändert | 2015-083 | 11.08.2015 | 01.01.2016 |
 | Art. 12<sup>bis</sup>, Abs. 2 | geändert | 2014-014 | 02.07.2013 | 01.01.2014 |
 | Art. 12<sup>bis</sup>, Abs. 5 | eingefügt | 2015-083 | 11.08.2015 | 01.01.2016 |
+| Art. 12<sup>bis</sup>, Abs. 6 | eingefügt | 2016-092 | 06.09.2016 | 01.01.2017 |
 | Art. 12<sup>ter</sup> | eingefügt | 37-8 | 04.12.2001 | *keine Angabe* |
 | Art. 12<sup>ter</sup> | Artikeltitel geändert | 2014-014 | 02.07.2013 | 01.01.2014 |
 | Art. 12<sup>ter</sup> | aufgehoben | 2015-083 | 11.08.2015 | 01.01.2016 |
 | Art. 12<sup>ter</sup>, Abs. 1 | geändert | 2014-014 | 02.07.2013 | 01.01.2014 |
 | Art. 12<sup>quater</sup> | eingefügt | 43-10 | 11.12.2007 | *keine Angabe* |
+| Art. 13, Abs. 2 | geändert | 2015-083 | 11.08.2015 | 01.01.2017 |
 | Art. 14 | geändert | 45–10 | 08.12.2009 | *keine Angabe* |
 | Art. 14 | geändert | 48-12 | 04.12.2012 | 01.01.2013 |
 | Art. 14, Abs. 1 | geändert | 2014-014 | 02.07.2013 | 01.01.2014 |
@@ -679,7 +688,12 @@ nGS 31–8
 | 11.08.2015 | 01.01.2016 | Art. 12<sup>bis</sup> | Artikeltitel geändert | 2015-083 |
 | 11.08.2015 | 01.01.2016 | Art. 12<sup>bis</sup>, Abs. 5 | eingefügt | 2015-083 |
 | 11.08.2015 | 01.01.2016 | Art. 12<sup>ter</sup> | aufgehoben | 2015-083 |
+| 11.08.2015 | 01.01.2017 | Art. 13, Abs. 2 | geändert | 2015-083 |
 | 11.08.2015 | 01.01.2016 | Art. 22, Abs. 2 | geändert | 2015-083 |
+| 06.09.2016 | 01.01.2017 | Art. 12c, Abs. 1 | geändert | 2016-092 |
+| 06.09.2016 | 01.01.2017 | Art. 12c, Abs. 2 | geändert | 2016-092 |
+| 06.09.2016 | 01.01.2017 | Art. 12c, Abs. 3 | eingefügt | 2016-092 |
+| 06.09.2016 | 01.01.2017 | Art. 12<sup>bis</sup>, Abs. 6 | eingefügt | 2016-092 |
 
 [^1]: sGS 331.11.
 [^2]: nGS 31–8; nGS 34–28; nGS 37–28; nGS 40–43; nGS 42–68. Im Amtsblatt veröffentlicht am 27. Dezember 1995, ABl 1995, 3083; in Vollzug ab 1. Januar 1996.
