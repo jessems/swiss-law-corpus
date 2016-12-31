@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.513.7"
 title: "Arrêté concernant le statut des enseignants porteurs d'un titre HES reconnu"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/55108/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/55109/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10374"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ d'un titre HES reconnu
 
 Etat au
 er
-1 août 2013
+1 janvier 2017
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 2 de la loi fédérale sur les hautes écoles spécialisées (LHES), du 6
@@ -47,14 +47,13 @@ règlement d'application qui en découle.
 2
 
 Les détenteurs d’un titre HES autre que le master, qui correspond à une
-durée d'études de trois ans, sont mis au bénéfice de la classe de traitement 4a
-– 3a – 2a pour le secondaire du degré supérieur et 6a – 5a – 4a pour le
-secondaire du degré inférieur. L’indice horaire correspond à celui en vigueur
-dans le degré et la branche correspondants.
+durée d’études de trois ans, sont mis au bénéficie de la classe de traitement K
+pour le secondaire du degré supérieur et I pour le secondaire du degré
+inférieur. L’indice horaire correspond à celui en vigueur dans le degré et la
+branche correspondants.
 Art. 2 Pour les détenteurs d'un titre HES, le titre pédagogique requis pour la
 nomination à un poste de directeur ou de membre du personnel enseignant,
 pour l'enseignement secondaire, degrés 1 et 2, est:
-– le diplôme délivré par la HEP-BEJUNE (+7 à +12);
 o
 
 FO 2002 N 40
@@ -73,11 +72,14 @@ RSN 152.513
 7)
 RSN 152.513.0
 8)
-Teneur selon A du 20 août 2008 (FO 2008 N° 40)
+Teneur selon A du 20 août 2008 (FO 2008 N° 40) et A du 5 décembre 2016 (FO 2016 N° 50)
+er
+avec effet au 1 janvier 2017
 
 1
 
 152.513.7
+– le diplôme délivré par la HEP-BEJUNE (+7 à +12);
 – l'autorisation d'enseigner dans les écoles secondaires, degrés 1 et 2;
 – les titres jugés équivalents.
 Art. 39) Pour les détenteurs d'un titre HES, le titre pédagogique requis pour la
