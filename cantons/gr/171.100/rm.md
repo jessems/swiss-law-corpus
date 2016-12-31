@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "171.100"
 title: "Kantonales Datenschutzgesetz"
 lang: "rm"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/49651/rm"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/49656/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9382"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 171.100
 
 Lescha chantunala davart la protecziun da datas (LCPD)
-dals 10-06-2001 (versiun dals 01-01-2016)
+dals 10-06-2001 (versiun dals 01-01-2017)
 
 acceptada dal pievel ils 10 da zercladur 20011)
 Art. 1
@@ -22,10 +22,10 @@ Questa lescha serva a proteger persunas cunter l'elavuraziun illegala da datas d
 persunas tras autoritads.
 2
 Sco autoritads en il senn da questa lescha valan:
-a) * autoritads ed uffizis dal chantun, dals districts, da las regiuns e da las
-vischnancas;
-b) * instituts, fundaziuns e corporaziuns da dretg public dal chantun, dals districts,
-da las regiuns e da las vischnancas;
+a) * autoritads ed uffizis dal chantun, da las regiuns, da las vischnancas e da las
+colliaziuns da vischnancas;
+b) * instituts, fundaziuns e corporaziuns da dretg public dal chantun, da las regiuns
+e da las vischnancas;
 c)
 persunas privatas, uschenavant che incumbensas publicas èn delegadas ad
 ellas.
@@ -131,10 +131,10 @@ CS 235.1
 171.100
 3
 
-Decisiuns dals departaments, da las autoritads communalas, districtualas e
-regiunalas, da las colliaziuns da vischnancas sco er dals instituts autonoms e da las
-corporaziuns autonomas da dretg public pon vegnir contestadas cun recurs tar la
-dretgira administrativa. *
+Decisiuns dals departaments, da las autoritads communalas e regiunalas, da las
+colliaziuns da vischnancas sco er dals instituts autonoms e da las corporaziuns
+autonomas da dretg public pon vegnir contestadas cun recurs tar la dretgira
+administrativa. *
 4
 Er il post da surveglianza ha il dretg da far recurs. *
 Art. 7
@@ -245,6 +245,9 @@ Conclus
 13-01-2015
 13-01-2015
 13-01-2015
+02-02-2016
+02-02-2016
+02-02-2016
 
 Entrada en vigur
 01-05-2002
@@ -257,6 +260,9 @@ Entrada en vigur
 01-01-2016
 01-01-2016
 01-01-2016
+01-01-2017
+01-01-2017
+01-01-2017
 
 Element
 relasch
@@ -268,6 +274,9 @@ Art. 10a
 Art. 1 al. 2, a)
 Art. 1 al. 2, b)
 Art. 1 al. 3
+Art. 6 al. 3
+Art. 1 al. 2, a)
+Art. 1 al. 2, b)
 Art. 6 al. 3
 
 Modificaziun
@@ -281,12 +290,18 @@ midada
 midada
 aboliziun
 midada
+midada
+midada
+midada
 
 Publicaziun en la CUL
 2015-005
 2015-005
 2015-005
 2015-005
+2016-001
+2016-001
+2016-001
 
 5
 
@@ -296,10 +311,13 @@ Tabella da las modificaziuns - tenor element
 Element
 relasch
 Art. 1 al. 2, a)
+Art. 1 al. 2, a)
+Art. 1 al. 2, b)
 Art. 1 al. 2, b)
 Art. 1 al. 3
 Art. 5 al. 2
 Art. 5 al. 3
+Art. 6 al. 3
 Art. 6 al. 3
 Art. 6 al. 3
 Art. 6 al. 4
@@ -310,24 +328,30 @@ Art. 10a
 Conclus
 10-06-2001
 13-01-2015
+02-02-2016
 13-01-2015
+02-02-2016
 13-01-2015
 31-08-2006
 31-08-2006
 31-08-2006
 13-01-2015
+02-02-2016
 31-08-2006
 31-08-2006
 
 Entrada en vigur
 01-05-2002
 01-01-2016
+01-01-2017
 01-01-2016
+01-01-2017
 01-01-2016
 01-10-2008
 01-10-2008
 01-10-2008
 01-01-2016
+01-01-2017
 01-10-2008
 01-10-2008
 
@@ -335,9 +359,12 @@ Modificaziun
 emprima versiun
 midada
 midada
+midada
+midada
 aboliziun
 midada
 integraziun
+midada
 midada
 midada
 integraziun
@@ -345,7 +372,10 @@ integraziun
 
 Publicaziun en la CUL
 2015-005
+2016-001
+2015-005
+2016-001
 2015-005
 2015-005
-2015-005
+2016-001
 -

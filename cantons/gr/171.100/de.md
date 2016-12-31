@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "171.100"
 title: "Kantonales Datenschutzgesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/49651/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/49656/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9382"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 171.100
 
 Kantonales Datenschutzgesetz (KDSG)
-Vom 10. Juni 2001 (Stand 1. Januar 2016)
+Vom 10. Juni 2001 (Stand 1. Januar 2017)
 
 Vom Volke angenommen am 10. Juni 20011)
 Art. 1
@@ -22,17 +22,16 @@ Dieses Gesetz dient dem Schutz von Personen vor widerrechtlichem Bearbeiten
 von Personendaten durch Behörden.
 2
 Als Behörden im Sinne dieses Gesetzes gelten:
-a) * Behörden und Amtsstellen des Kantons, der Bezirke, Regionen, Gemeinden
-und Gemeindeverbindungen;
+a) * Behörden und Amtsstellen des Kantons, der Regionen, Gemeinden und
+Gemeindeverbindungen;
 b) * öffentlich-rechtliche Anstalten, Stiftungen und Körperschaften des Kantons,
-der Bezirke, Regionen und Gemeinden;
+der Regionen und Gemeinden;
 c)
 Private, soweit ihnen öffentliche Aufgaben übertragen sind.
 3
 …*
 4
-Die Ausschlussgründe des Bundesgesetzes über den Datenschutz 2) gelten
-sinngemäss.
+Die Ausschlussgründe des Bundesgesetzes über den Datenschutz 2) gelten sinngemäss.
 5
 Zudem ist das Gesetz nicht anwendbar für:
 a)
@@ -122,10 +121,7 @@ SR 235.1
 171.100
 3
 
-Entscheide der Departemente, der Gemeinde-, Bezirks- und Regionalbehörden, der
-Gemeindeverbindungen sowie der selbständigen öffentlich-rechtlichen Anstalten
-und Körperschaften können beim Verwaltungsgericht mit Beschwerde angefochten
-werden. *
+Entscheide der Departemente, der Gemeinde- und Regionalbehörden, der Gemeindeverbindungen sowie der selbständigen öffentlich-rechtlichen Anstalten und Körperschaften können beim Verwaltungsgericht mit Beschwerde angefochten werden. *
 4
 Das Beschwerderecht steht auch der Aufsichtsstelle zu. *
 Art. 7
@@ -161,9 +157,9 @@ Art. 9
 1
 Die Behörden sind verpflichtet, die Aufsichtsstelle bei der Erfüllung ihrer Aufgaben zu unterstützen.
 2
-Die Aufsichtsstelle kann ungeachtet allfälliger Geheimhaltungsvorschriften bei
-Behörden schriftlich und mündlich Auskünfte über das Bearbeiten von Personendaten einholen, Einsicht in Datensammlungen und ihre Unterlagen nehmen und sich
-das Bearbeiten von Personendaten vorführen lassen.
+Die Aufsichtsstelle kann ungeachtet allfälliger Geheimhaltungsvorschriften bei Behörden schriftlich und mündlich Auskünfte über das Bearbeiten von Personendaten
+einholen, Einsicht in Datensammlungen und ihre Unterlagen nehmen und sich das
+Bearbeiten von Personendaten vorführen lassen.
 3
 Ergibt die Abklärung, dass Datenschutzvorschriften verletzt werden, fordert die
 Aufsichtsstelle die verantwortliche oder deren vorgesetzte Behörde auf, die erforderlichen Massnahmen zu ergreifen.
@@ -226,6 +222,9 @@ Beschluss
 13.01.2015
 13.01.2015
 13.01.2015
+02.02.2016
+02.02.2016
+02.02.2016
 
 Inkrafttreten
 01.05.2002
@@ -238,6 +237,9 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
 
 Element
 Erlass
@@ -249,6 +251,9 @@ Art. 10a
 Art. 1 Abs. 2, a)
 Art. 1 Abs. 2, b)
 Art. 1 Abs. 3
+Art. 6 Abs. 3
+Art. 1 Abs. 2, a)
+Art. 1 Abs. 2, b)
 Art. 6 Abs. 3
 
 Änderung
@@ -262,12 +267,18 @@ geändert
 geändert
 aufgehoben
 geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 2015-005
 2015-005
 2015-005
 2015-005
+2016-001
+2016-001
+2016-001
 
 5
 
@@ -277,10 +288,13 @@ AGS Fundstelle
 Element
 Erlass
 Art. 1 Abs. 2, a)
+Art. 1 Abs. 2, a)
+Art. 1 Abs. 2, b)
 Art. 1 Abs. 2, b)
 Art. 1 Abs. 3
 Art. 5 Abs. 2
 Art. 5 Abs. 3
+Art. 6 Abs. 3
 Art. 6 Abs. 3
 Art. 6 Abs. 3
 Art. 6 Abs. 4
@@ -291,24 +305,30 @@ Art. 10a
 Beschluss
 10.06.2001
 13.01.2015
+02.02.2016
 13.01.2015
+02.02.2016
 13.01.2015
 31.08.2006
 31.08.2006
 31.08.2006
 13.01.2015
+02.02.2016
 31.08.2006
 31.08.2006
 
 Inkrafttreten
 01.05.2002
 01.01.2016
+01.01.2017
 01.01.2016
+01.01.2017
 01.01.2016
 01.10.2008
 01.10.2008
 01.10.2008
 01.01.2016
+01.01.2017
 01.10.2008
 01.10.2008
 
@@ -316,9 +336,12 @@ Inkrafttreten
 Erstfassung
 geändert
 geändert
+geändert
+geändert
 aufgehoben
 geändert
 eingefügt
+geändert
 geändert
 geändert
 eingefügt
@@ -326,7 +349,10 @@ eingefügt
 
 AGS Fundstelle
 2015-005
+2016-001
+2015-005
+2016-001
 2015-005
 2015-005
-2015-005
+2016-001
 -
