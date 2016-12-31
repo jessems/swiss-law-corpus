@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "611.2"
 title: "Finanzcontrollingverordnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://zh.odat.ch/cc/611.2-083.html"
+version: "2017-01-01"
+source: "https://zh.odat.ch/cc/611.2-095.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23547"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -34,13 +34,11 @@ Diese Verordnung gilt für den Regierungsrat, die kantonale Verwaltung sowie fü
 
 ## A. Finanzcontrolling
 
-###### § 3 Haushaltsgleichgewicht (§ 4 CRG)
+###### § 3[^3] Haushaltsgleichgewicht (§ 4 CRG)
 
 <sup>1</sup> Die Mittelfristigkeit gemäss § 4 Abs. 1 CRG umfasst einen Zeitraum von acht Jahren.
 
-<sup>2</sup> Rückstellungen für Vorsorgeverpflichtungen werden nicht in den mittelfristigen Ausgleich der konsolidierten Erfolgsrechnung eingerechnet, wenn die Wahrscheinlichkeit eines Mittelabflusses gering ist.
-
-<sup>3</sup> Die Finanzdirektion unterstützt den Regierungsrat bei der Entwicklung von Entlastungsprogrammen gemäss § 4 Abs. 2 CRG und berichtet über deren Umsetzung.
+<sup>2</sup> Die Finanzdirektion unterstützt den Regierungsrat bei der Entwicklung von Entlastungsprogrammen gemäss § 4 Abs. 2 CRG und berichtet über deren Umsetzung.
 
 ###### § 4 Aspekte des Finanzcontrollings (§ 7 lit. b CRG)
 
@@ -49,7 +47,7 @@ Das Finanzcontrolling erfolgt insbesondere unter den Aspekten
 - a. der Einhaltung des Haushaltsgleichgewichts,
 - b. des sparsamen und wirtschaftlichen Mitteleinsatzes,
 - c. des Erhalts der kantonalen Vermögenswerte,
-- d. der finanziellen Risiken gemäss § 14 der Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung vom 18. Juli 2007 (VOG RR)[^3].
+- d. der finanziellen Risiken gemäss § 14 der Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung vom 18. Juli 2007 (VOG RR)[^4].
 
 ## B. Versicherung von finanziellen Risiken
 
@@ -164,7 +162,7 @@ Unerlässliche Ausgaben gemäss § 19 Abs. 2 CRG sind insbesondere:
 
 ###### § 16 b. Begrenzung und Auflösung
 
-<sup>1</sup> Die Bildung neuer Rücklagen darf jährlich 2% des Lohnaufwands gemäss Rechnung der Leistungsgruppe nach Abzug von Rückerstattungen Dritter nicht übersteigen. Rücklagen dürfen bis höchstens 5% dieses Lohnaufwands gebildet werden.
+<sup>1</sup> Die Bildung neuer Rücklagen darf jährlich 2% des Lohnaufwands gemäss Rechnung der Leistungsgruppe nicht übersteigen. Rücklagen dürfen bis höchstens 5% dieses Lohnaufwands gebildet werden.[^3]
 
 <sup>2</sup> Schliesst eine Leistungsgruppe schlechter ab als budgetiert, kann der Regierungsrat einen angemessenen Teil der bestehenden Rücklagen auflösen.
 
@@ -251,7 +249,7 @@ Unerlässliche Ausgaben gemäss § 19 Abs. 2 CRG sind insbesondere:
 
 ## G. Kosten-Leistungs-Rechnung
 
-###### § 25[^4] Kosten-Leistungs-Rechnung (§ 28 CRG)
+###### § 25[^5] Kosten-Leistungs-Rechnung (§ 28 CRG)
 
 <sup>1</sup> Die Kosten-Leistungs-Rechnung wird im Sinne einer Leistungserfassung mit Aufwandausweis (LEA) als Ist-Rechnung geführt. Die Ergebnisse werden für das vergangene Jahr nach dem Rechnungsabschluss bereitgestellt.
 
@@ -278,7 +276,7 @@ Unerlässliche Ausgaben gemäss § 19 Abs. 2 CRG sind insbesondere:
 
 - a. das Verwaltungsvermögen, einschliesslich aktivierte und passivierte Investitionsbeiträge,
 - b. die Sachanlagen des Finanzvermögens, ausgenommen jene der Legate und Stiftungen ohne Rechtspersönlichkeit,
-- c. Verpflichtungen und Vorschüsse der Fonds.
+- c. [^3] Verpflichtungen und Vorschüsse der Fonds im Eigenkapital.
 
 <sup>2</sup> Darlehen und Beteiligungen des Verwaltungsvermögens, die in der Finanzdirektion bilanziert sind, werden intern nicht verzinst.
 
@@ -286,11 +284,11 @@ Unerlässliche Ausgaben gemäss § 19 Abs. 2 CRG sind insbesondere:
 
 <sup>4</sup> Die Finanzdirektion kann Fonds, die sich in Auflösung befinden, von der Verzinsung ausnehmen.
 
-<sup>5</sup> Die selbstständigen Anstalten des Gesundheitswesens sind von der internen Verzinsung ausgenommen. Der Kontokorrent und die Verpflichtungen gegenüber dem Kanton werden gemäss § 28 verzinst.[^5]
+<sup>5</sup> Die selbstständigen Anstalten des Gesundheitswesens sind von der internen Verzinsung ausgenommen. Der Kontokorrent und die Verpflichtungen gegenüber dem Kanton werden gemäss § 28 verzinst.[^6]
 
-###### § 28 Andere Zinsen
+###### § 28[^3] Andere Zinsen
 
-Die Verzinsung von Kontokorrenten für Dritte sowie der liquiden Mittel der Bestandeskonten der Legate und Stiftungen ohne Rechtspersönlichkeit richtet sich nach der Weisung der Finanzdirektion. Diese bezeichnet die zu verzinsenden Konten.
+Die Verzinsung von Kontokorrenten für Dritte, Fonds im Fremdkapital sowie der liquiden Mittel der Bestandeskonten der Legate und Stiftungen ohne Rechtspersönlichkeit richtet sich nach der Weisung der Finanzdirektion. Diese bezeichnet die zu verzinsenden Konten.
 
 # 3. Abschnitt: Ausgaben
 
@@ -334,14 +332,11 @@ Die Verzinsung von Kontokorrenten für Dritte sowie der liquiden Mittel der Best
 
 <sup>3</sup> Bei Darlehen ist deren Höhe massgebend.
 
-<sup>4</sup> Die Ausgabenhöhe bei Bürgschaften und Garantieverpflichtungen bestimmt sich nach dem Höchstbetrag der Verpflichtung des Kantons. Lässt sich der Höchstbetrag nicht zuverlässig ermitteln, beschliesst über die Bürgschaft oder die Garantieverpflichtung
-
-- a. der Kantonsrat, wenn diese keine gesetzliche Grundlage hat,
-- b. der Regierungsrat in den übrigen Fällen.
+<sup>4</sup> Die Ausgabenhöhe bei Bürgschaften und Garantieverpflichtungen bestimmt sich nach dem Höchstbetrag der Verpflichtung des Kantons.[^3]
 
 ###### § 32 Ausgaben für Leasing
 
-<sup>1</sup> Ausgaben für Leasing ohne Kaufabsicht (operatives Leasing) werden als wiederkehrend, jene für Leasing mit Kaufabsicht (Finanzierungsleasing) als einmalig behandelt.
+<sup>1</sup> Ausgaben für operatives Leasing werden als wiederkehrend, jene für Finanzierungsleasing als einmalig behandelt.[^3]
 
 <sup>2</sup> Im Antrag ist die Wirtschaftlichkeit der Ausgaben für Leasing auszuweisen.
 
@@ -386,31 +381,19 @@ Die zuständige Verwaltungseinheit führt für jede Ausgabenbewilligung eine Obj
 
 <sup>4</sup> Für Ausgaben der Direktionen, die durch Unterzeichnung des Rechnungsbelegs durch die berechtigte Person bewilligt werden, ist keine Kreditabrechnung erforderlich.
 
-## B. Ausgabenbewilligungen des Kantonsrates (Verpflichtungskredite)
+###### § 37[^7]
 
-###### § 37 Verwendung von Verpflichtungskrediten (§ 43 Abs. 1 CRG)
+## B.[^8] Ausgabenbewilligungen des Regierungsrates und der Direktionen
 
-<sup>1</sup> Im Beschluss über die Verwendung eines Verpflichtungskredites legt der Regierungsrat fest:
-
-- a. den Ablauf und die Organisation des Projektes,
-- b. Angaben über den Abschluss von Verträgen zur Verwendung des Kredites,
-- c. die Zahlungsmodalitäten.
-
-<sup>2</sup> Ist der Regierungsrat für die Aufteilung eines Rahmenkredites in einzelne Objektkredite zuständig, so beschliesst er mit dem ersten Objektkredit das Programm der weiteren Objektkredite.
-
-## C. Ausgabenbewilligungen des Regierungsrates und der Direktionen
-
-###### § 38 Allgemeines
+###### § 38[^3] Allgemeines
 
 <sup>1</sup> Für Ausgabenbewilligungen im Zuständigkeitsbereich des Regierungsrates gemäss § 36 lit. b CRG gelten §§ 38–43 CRG sinngemäss, sofern nachfolgend nichts anders geregelt wird.
 
 <sup>2</sup> Beschliesst der Regierungsrat einen Rahmenkredit, legt er gleichzeitig fest, wer über dessen Aufteilung in einzelne Objektkredite entscheidet.
 
-<sup>3</sup> Über einen Zusatzkredit entscheidet das Organ, das für den Gesamtkredit zuständig wäre. Überschreitet der Gesamtkredit die Grenzen von Art. 33 Abs. 1 lit. d KV[^6], entscheidet der Kantonsrat abschliessend.
+<sup>3</sup> Über einen Zusatzkredit entscheidet das Organ, das für den Gesamtkredit zuständig wäre. Überschreitet der Gesamtkredit die Grenzen von Art. 33 Abs. 1 lit. d KV[^9], entscheidet der Kantonsrat abschliessend.
 
-<sup>4</sup> Über die Bewilligung und die Verwendung einer Ausgabe kann gleichzeitig beschlossen werden.
-
-<sup>5</sup> Das Organ, das die Ausgabe bewilligt hat,
+<sup>4</sup> Das Organ, das die Ausgabe bewilligt hat,
 
 - a. entscheidet über ihre Kürzung oder Aufhebung, wenn die Ausgabenbewilligung nicht oder nur teilweise beansprucht wird,
 - b. genehmigt die Abrechnung.
@@ -442,7 +425,7 @@ Die Finanzdirektion ist zuständig für
 
 ###### § 42 Delegation
 
-Die Direktionen und die Staatskanzlei können ihre Kompetenzen gemäss §§ 34, 39 und 47 im Sinne von § 66 Abs. 2 VOG RR[^3] delegieren.
+Die Direktionen und die Staatskanzlei können ihre Kompetenzen gemäss §§ 34, 39 und 47 im Sinne von § 66 Abs. 2 VOG RR[^4] delegieren.
 
 ###### § 43 Besondere Stellungnahme
 
@@ -479,10 +462,10 @@ Die Direktionen und die Staatskanzlei können ihre Kompetenzen gemäss §§ 34, 
 
 ###### § 47 Prozesse und Vergleiche
 
-<sup>1</sup> Der Regierungsrat entscheidet über
+<sup>1</sup> Der Regierungsrat entscheidet über[^3]
 
-- a. die Führung eines Prozesses, wenn der Streitwert über Fr. 400 000 liegt,
-- b. den Abschluss eines Vergleichs, wenn die Verpflichtung des Kantons über Fr. 400 000 liegt.
+- a. die Anhebung eines Prozesses, wenn der Streitwert mehr als 1 Mio. Franken beträgt,
+- b. die Anerkennung einer Klage oder den Abschluss eines Vergleichs, wenn die Verpflichtung des Kantons mehr als 1 Mio. Franken beträgt.
 
 <sup>2</sup> In den übrigen Fällen entscheiden die Direktionen oder die Staatskanzlei.
 
@@ -498,7 +481,7 @@ Die Direktionen und die Staatskanzlei können ihre Kompetenzen gemäss §§ 34, 
 
 <sup>2</sup> Über die Annahme anderer Erbschaften und von Zuwendungen Dritter entscheidet der Regierungsrat auf Antrag der Finanzdirektion, wenn
 
-- a. die Zuwendung zu Verpflichtungen des Kantons führt,
+- a. [^3] die Erbschaft oder Zuwendung zu Verpflichtungen des Kantons führt,
 - b. der Verwendungszweck noch zu bestimmen oder zu präzisieren ist oder
 - c. dem Kanton Liegenschaften zukommen.
 
@@ -530,7 +513,7 @@ Diese Verordnung tritt am 1. April 2008 in Kraft.
 
 # Anhang 1
 
-Konten der Staatsbuchhaltung gemäss § 39 lit. c
+Konten des kantonalen Kontenplans gemäss § 39 lit. c[^3]
 
 | Kontonummer | Kontobezeichnung |
 |---|---|
@@ -563,7 +546,7 @@ Bestimmungen gemäss § 39 lit. d
 | – Steuerkraftausgleich | 11 Abs. 2 |  |
 | – Investitionsbeiträge bis 2 Mio. Franken | 20 |  |
 | – Steuerfussausgleich | 26 |  |
-| LS 211.1<sup>[^7]</sup> | Gesetz über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess – Kosten einer Strafuntersuchung | 89 ff. |
+| LS 211.1<sup>[^10]</sup> | Gesetz über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess – Kosten einer Strafuntersuchung | 89 ff. |
 | LS 341 | Einführungsgesetz zum Opferhilfegesetz – Kostenanteile an Opferhilfeberatungs-stellen | 3 Abs. 2 |
 | LS 410.3 | Gesetz über den Beitritt des Kantons Zürich zum Konkordat über die Schulkoordination – Beitrag an Kosten des Konkordats | 5 Abs. 3 |
 | LS 412.100 | Volksschulgesetz – Betriebsbeiträge an die Besoldungen der Volksschullehrkräfte | 61 Abs. 1 und 2 |
@@ -576,8 +559,8 @@ Bestimmungen gemäss § 39 lit. d
 | LS 413.21 | Mittelschulgesetz – Staatsbeiträge an ausserkantonale Mittelschulen aufgrund von Vereinbarungen gemäss § 34 | 34 |
 | LS 413.30 | Gesetz über die Trägerschaft der Berufsschulen – Staatsbeiträge an nichtstaatliche Berufsfachschulen | 2 |
 | – Kostenanteile an übrige Einrichtungen und Veranstaltungen der Berufsschulen | 4 Abs. 1 |  |
-| LS 413.31<sup>[^8]</sup> | Einführungsgesetz zum Bundesgesetz über die Berufsbildung vom 14. Januar 2008 (EG BBG) – Staatsbeiträge an nichtkantonale Berufsfachschulen und Berufsmaturitätsunterricht – Staatsbeiträge an überbetriebliche Kurse und vergleichbare dritte Lernorte – Staatsbeiträge an vorbereitende Kurse für die eidgenössischen Berufsprüfungen und eidgenössischen höheren Fachprüfungen – Staatsbeiträge an die Bildungsgänge an höheren Fachschulen | 36 Abs. 1 36 Abs. 2 lit. d 36 Abs. 1 lit. a 37 Abs. 1 lit. b |
-| LS 413.312<sup>[^9]</sup> | Verordnung über die Finanzierung von Leistungen der Berufsbildung vom 24. November 2010 (VFin BBG) |  |
+| LS 413.31<sup>[^11]</sup> | Einführungsgesetz zum Bundesgesetz über die Berufsbildung vom 14. Januar 2008 (EG BBG) – Staatsbeiträge an nichtkantonale Berufsfachschulen und Berufsmaturitätsunterricht – Staatsbeiträge an überbetriebliche Kurse und vergleichbare dritte Lernorte – Staatsbeiträge an vorbereitende Kurse für die eidgenössischen Berufsprüfungen und eidgenössischen höheren Fachprüfungen – Staatsbeiträge an die Bildungsgänge an höheren Fachschulen | 36 Abs. 1 36 Abs. 2 lit. d 36 Abs. 1 lit. a 37 Abs. 1 lit. b |
+| LS 413.312<sup>[^12]</sup> | Verordnung über die Finanzierung von Leistungen der Berufsbildung vom 24. November 2010 (VFin BBG) |  |
 | – Kostenanteile für überbetriebliche Kurse und dritte Lernorte | 5a |  |
 | – Subventionen an vorbereitende Kurse – Subventionen an Bildungsgänge an höheren Fachschulen | 5b 5c |  |
 | LS 413.41 | Gesetz über die hauswirtschaftliche Fortbildung – Staatsbeiträge an die hauswirtschaftliche Fortbildung | 8 |
@@ -586,30 +569,33 @@ Bestimmungen gemäss § 39 lit. d
 | LS 415.17 | Interkantonale Universitätsvereinbarung – Beiträge an die Ausbildungskosten der Studierenden | 3 |
 | LS 415.171 | Interkantonales Konkordat über universitäre Koordination – Beitrag an Kosten der Schweiz. Universitätskonferenz | 4 Abs. 3 |
 | LS 415.22 | Verordnung über das Ruhegehalt der Professorinnen und Professoren der Universität Zürich – Ruhegehälter der Professorinnen und Professoren | Verordnung |
-| LS 440.2<sup>[^10]</sup> | Opernhausgesetz | 4 Abs. 3 |
-| SR 613.21<sup>[^11]</sup> | Verordnung über den Finanz- und Lastenausgleich (FiLaV) – Beiträge an den Ressourcenausgleich | Art. 25 und 50 |
-| LS 700.1<sup>[^11]</sup> | Planungs- und Baugesetz (PBG) – Kostenanteile für Massnahmen zur Erhaltung oder Pflege von Ortsbildern von kantonaler und regionaler Bedeutung | 217 Abs. 1 |
+| LS 440.2<sup>[^13]</sup> | Opernhausgesetz | 4 Abs. 3 |
+| SR 613.21<sup>[^14]</sup> | Verordnung über den Finanz- und Lastenausgleich (FiLaV) – Beiträge an den Ressourcenausgleich | Art. 25 und 50 |
+| LS 700.1<sup>[^14]</sup> | Planungs- und Baugesetz (PBG) – Kostenanteile für Massnahmen zur Erhaltung oder Pflege von Ortsbildern von kantonaler und regionaler Bedeutung | 217 Abs. 1 |
 | LS 722.1 | Strassengesetz – Kostenanteile für den Bau von Gemeindestrassen – Kostenanteile für den Unterhalt von Gemeindestrassen – Kostenanteile an die Städte Zürich und Winterthur für den Bau und Unterhalt von Strassen mit überkommunaler Bedeutung | 29 Abs. 1 30 Abs. 1 46 und 47 |
-| LS 832.01<sup>[^12]</sup> | Einführungsgesetz zum Krankenversicherungsgesetz – Beiträge für die Prämienübernahme der Bezügerinnen und Bezüger von Ergänzungsleistungen – Beiträge für die Prämienübernahme für Personen unter dem Existenzminimum – Entschädigungen für Verlustscheine aufgrund unbezahlter Prämien und Kostenbeteiligungen | 14 Abs. 2 18 Abs. 4 18 a Abs. 6 |
-| LS 832.1<sup>[^13]</sup> | Verordnung zum EG KVG – Beiträge für die Prämienübernahmen für die Zeit vor dem Sozialhilfebezug | 20 |
+| LS 832.01<sup>[^15]</sup> | Einführungsgesetz zum Krankenversicherungsgesetz – Beiträge für die Prämienübernahme der Bezügerinnen und Bezüger von Ergänzungsleistungen – Beiträge für die Prämienübernahme für Personen unter dem Existenzminimum – Entschädigungen für Verlustscheine aufgrund unbezahlter Prämien und Kostenbeteiligungen | 14 Abs. 2 18 Abs. 4 18 a Abs. 6 |
+| LS 832.1<sup>[^16]</sup> | Verordnung zum EG KVG – Beiträge für die Prämienübernahmen für die Zeit vor dem Sozialhilfebezug | 20 |
 | SR 836.1 | Bundesgesetz über die Familienzulagen in der Landwirtschaft – Beitrag an den Bund für Familienzulagen in der Landwirtschaft | Art. 21 |
 | SR 837.0 | Arbeitslosenversicherungsgesetz des Bundes – Kantonsbeitrag an den Bund für den AVIG-Vollzug | Art. 92 Abs. 7<sup>bis</sup> |
 | LS 851.1 | Sozialhilfegesetz – Wirtschaftliche Hilfe | 44 |
 | LS 852.2 | Gesetz über Jugendheime und Pflegekinderfürsorge – Kostenanteile an von Gemeinden oder privaten Trägern geführte Jugendheime – Beiträge für zürcherische Kinder und Jugendliche in ausserkantonalen Heimen | 7 9b |
-| LS 855.1<sup>[^11]</sup> | Pflegegesetz – Kostenanteile für Leistungen der Akut- und Übergangspflege – Kostenanteile für Pflegeleistungen von Pflegeheimen und ambulanten Leistungserbringern – Kostenanteile für nichtpflegerische Spitex-Leistungen | 10 Abs. 3 15 Abs. 4, i.V. m. 9 Abs. 4 13 Abs. 3, 18 Abs. 1 |
+| LS 855.1<sup>[^14]</sup> | Pflegegesetz – Kostenanteile für Leistungen der Akut- und Übergangspflege – Kostenanteile für Pflegeleistungen von Pflegeheimen und ambulanten Leistungserbringern – Kostenanteile für nichtpflegerische Spitex-Leistungen | 10 Abs. 3 15 Abs. 4, i.V. m. 9 Abs. 4 13 Abs. 3, 18 Abs. 1 |
 | LS 855.2 | Gesetz über Invalideneinrichtungen für Erwachsene – Beiträge an die Kosten der bewilligten Leistungen von ausserkantonalen Einrichtungen | 16 Abs. 1 lit. b |
 | LS 915.3 | Konkordat betreffend die Schweizerische Hochschule für Landwirtschaft – Beitrag an Betriebskosten der Hochschule | 7 |
 
 [^1]: OS 63, 115; Begründung siehe ABl 2008, 432.
 [^2]: LS 611.
-[^3]: LS 172.11.
-[^4]: Fassung gemäss RRB vom 19. September 2012 (OS 67, 561; ABl 2012-10-05). In Kraft seit 1. Januar 2013.
-[^5]: Eingefügt durch RRB vom 5. Oktober 2011 (OS 66, 908; ABl 2011, 3036). In Kraft seit 1. Januar 2012.
-[^6]: LS 101.
-[^7]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 804; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
-[^8]: Fassung gemäss RRB vom 19. Dezember 2012 (OS 68, 59; ABl 2012-12-28). In Kraft seit 1. Januar 2013.
-[^9]: Eingefügt durch RRB vom 19. Dezember 2012 (OS 68, 59; ABl 2012-12-28). In Kraft seit 1. Januar 2013.
-[^10]: Eingefügt durch RRB vom 11. Januar 2012 (OS 67, 106; ABl 2012, 39). In Kraft seit 1. Januar 2012.
-[^11]: Fassung gemäss RRB vom 15. Dezember 2010 (OS 66, 138; ABl 2010, 3063). In Kraft seit 1. März 2011.
-[^12]: Fassung gemäss RRB vom 6. November 2013 (OS 68, 485; ABl 2013-11-22). In Kraft seit 1. Januar 2014.
-[^13]: Eingefügt durch RRB vom 6. November 2013 (OS 68, 485; ABl 2013-11-22). In Kraft seit 1. Januar 2014.
+[^3]: Fassung gemäss RRB vom 29. Juni 2016 (OS 71, 410; ABl 2016-07-08). In Kraft seit 1. Januar 2017.
+[^4]: LS 172.11.
+[^5]: Fassung gemäss RRB vom 19. September 2012 (OS 67, 561; ABl 2012-10-05). In Kraft seit 1. Januar 2013.
+[^6]: Eingefügt durch RRB vom 5. Oktober 2011 (OS 66, 908; ABl 2011, 3036). In Kraft seit 1. Januar 2012.
+[^7]: Aufgehoben durch RRB vom 29. Juni 2016 (OS 71, 410; ABl 2016-07-08). In Kraft seit 1. Januar 2017.
+[^8]: Nummerierung gemäss RRB vom 29. Juni 2016 (OS 71, 410; ABl 2016-07-08). In Kraft seit 1. Januar 2017.
+[^9]: LS 101.
+[^10]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 804; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^11]: Fassung gemäss RRB vom 19. Dezember 2012 (OS 68, 59; ABl 2012-12-28). In Kraft seit 1. Januar 2013.
+[^12]: Eingefügt durch RRB vom 19. Dezember 2012 (OS 68, 59; ABl 2012-12-28). In Kraft seit 1. Januar 2013.
+[^13]: Eingefügt durch RRB vom 11. Januar 2012 (OS 67, 106; ABl 2012, 39). In Kraft seit 1. Januar 2012.
+[^14]: Fassung gemäss RRB vom 15. Dezember 2010 (OS 66, 138; ABl 2010, 3063). In Kraft seit 1. März 2011.
+[^15]: Fassung gemäss RRB vom 6. November 2013 (OS 68, 485; ABl 2013-11-22). In Kraft seit 1. Januar 2014.
+[^16]: Eingefügt durch RRB vom 6. November 2013 (OS 68, 485; ABl 2013-11-22). In Kraft seit 1. Januar 2014.
