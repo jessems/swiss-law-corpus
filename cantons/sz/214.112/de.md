@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "214.112"
 title: "Verordnung über die Gebühren und Nutzungsmodalitäten im Bereich der Geoinformation"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/82217/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/82220/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16680"
 format: "pdf"
 ---
@@ -18,6 +18,7 @@ gestützt auf die §§ 42, 43 und 45 des kantonalen Geoinformationsgesetzes vom
 24. Juni 2010 (KGeoiG), 2
 
 beschliesst:
+
 I. Allgemeines
 §1
 
@@ -51,6 +52,7 @@ gewerblichen Nutzung.
 Nutzung Geodienste
 
 Die zuständige Amtsstelle regelt die Nutzung von Geodiensten mit Geobasisdaten der Zugangsberechtigungsstufen B und C im Sinne von Art. 21 ff. GeoIV.
+
 II. Gebühren
 §4
 
@@ -62,17 +64,17 @@ zusammen.
 
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2017
 
 1
 
 214.112
+2
 Die Bereitstellungskosten enthalten die Aufwendungen für die Administration,
 einen angemessenen Anteil an die Bereitstellungsinfrastruktur und die von der
 Bestellung abhängigen Materialien und Aufwendungen.
 3
 Unter Transportkosten werden die Porti gemäss den Tarifen der Schweizerischen Post verstanden.
-2
 
 §5
 
@@ -85,8 +87,7 @@ a) Papierplot bis Format A3, schwarz-weiss oder farbig:
 - 1. Exemplar
 Fr. 30.-- weitere Exemplare desselben Ausschnittes bei
 gleichzeitigem Bezug
-Fr.
-5.-b) Papierplot grösser Format A3, schwarz-weiss oder farbig:
+Fr. 5.-b) Papierplot grösser Format A3, schwarz-weiss oder farbig:
 - 1. Exemplar
 Fr. 50.-- weitere Exemplare desselben Ausschnittes bei
 gleichzeitigem Bezug
@@ -104,8 +105,7 @@ Feste Bereitstellungskosten, pro Bestellung:
 Fr. 150.-Variable Bereitstellungskosten:
 a) Link für Download per E-Mail und für ein PDF
 Fr. 25.-b) elektronischer Datenträger wie CD, DVD
-Fr.
-5.-c) andere elektronische Datenträger (z.B. externe Festplatte)
+Fr. 5.-c) andere elektronische Datenträger (z.B. externe Festplatte)
 Einstandspreis
 d) Beschreiben des elektronischen Datenträgers
 Fr. 30.-3
@@ -114,49 +114,37 @@ In den Gebühren inbegriffen sind die Kosten für eine übliche Verpackung
 1
 2
 
-§7
+§7 4
+1
+2
 
 Netzgebundene Bereitstellung (online)
 
-Die Nutzung der folgenden Geodienste des Kantons ist gebührenpflichtig:
-a) Darstellungsdienst (WebMapServices) für Geobasisdaten mit
-Zugangsberechtigungsstufen B und C, pro Jahr
-Fr.
-500.-b) weitere Dienste gemäss technischer Verfügbarkeit,
-maximal pro Jahr
-Fr. 15 000.-2
-Folgende Geodienste des Kantons können gebührenfrei genutzt werden:
-a) Suchdienst;
-b) Darstellungsdienst (WebMap SZ);
-c) Download-Dienst;
-d) Darstellungsdienste (WebMapServices) mit Geobasisdatensätzen der Zugangsberechtigungsstufe A im Sinne von Art. 21 ff. GeoIV.
-3
-Die Gebühr für die Einrichtung von Diensten gemäss Abs. 1 und Abs. 2 Bst. d
-beträgt, vorbehältlich § 22 dieser Verordnung, pro Anschluss Fr. 200.--.
-1
+Die Nutzung der Darstellungs-, Such- und Download-Dienste ist gebührenfrei.
+Die Einrichtung von Diensten wird gemäss § 8 verrechnet.
 
-2
-
-214.112
-§8
+§8 5
 
 Zusätzliche Aufwendungen
 
 Folgende Leistungen werden zusätzlich nach Zeitaufwand oder effektiven
 Kosten verrechnet:
-a) Beratungen länger als eine Stunde;
+a) Beratungen und weitere Dienstleistungen länger als eine Stunde;
 b) Zusammenstellung von Datensätzen länger als eine Stunde;
 c) Erstellung von Spezialprodukten aus Geobasisdaten und Geodaten;
 d) Einsatz von speziellen Verpackungsmaterialien (z.B. Gebinde);
 e) Einsatz von zusätzlichen Datenträgern;
+1
+
+2
+
+214.112
 f) Einsatz von zusätzlichen Materialien;
 g) Transportkosten bei Expressversand oder einem anderen Transportdienst als
 die Schweizerische Post.
 2
 Die Abrechnung nach Zeitaufwand richtet sich nach den vom Regierungsrat
 festgelegten Stundenansätzen für Architekten- und Ingenieurverträge.
-1
-
 §9
 
 Gebührenerhebung und Mehrwertsteuer
@@ -197,23 +185,22 @@ Lizenzierte Daten für Projekte des Kantons
 
 Lizenzierte Geobasisreferenzdaten der swisstopo für kantonale Projekte sind
 durch die zuständige Amtsstelle beim AVG zu beziehen.
-SRSZ 1.1.2015
+
+IV. Daten und Auszüge der amtlichen Vermessung
+§ 13 6
+1
+Daten und Auszüge der amtlichen Vermessung können gebührenfrei über den
+Download-Dienst des Kantons bezogen werden.
+
+SRSZ 1.2.2017
 
 3
 
 214.112
-IV. Daten und Auszüge der amtlichen Vermessung
-§ 13
-Daten und Auszüge der amtlichen Vermessung können gebührenfrei über den
-Download-Dienst des Kantons (GeoShop) bezogen werden.
 2
 Der Übersichtsplan, der Basisplan und andere kantonale Daten der amtlichen
 Vermessung sind beim AVG zu beziehen. Dabei werden Gebühren gemäss §§ 5
 bis 8 dieser Verordnung erhoben.
-3
-Der Geodienst AV-WMS ist beim AVG zu bestellen. Für die Einrichtung werden
-Gebühren gemäss § 7 Abs. 3 dieser Verordnung erhoben.
-1
 
 § 14
 
@@ -224,13 +211,13 @@ Der Geometer stellt für seine Aufwendungen für die Abgabe von Daten der amtlic
 
 Beglaubigte Auszüge
 
+1
 Die Gebühr für die Beglaubigung von Daten der amtlichen Vermessung richtet
 sich nach Art. 73a der Technischen Verordnung über die amtliche Vermessung
-vom 10. Juni 1994 (TVAV). 4
+vom 10. Juni 1994 (TVAV). 7
 2
 Der Geometer stellt für seine Aufwendungen nach Art. 38 der Verordnung über
-die amtliche Vermessung vom 18. November 1992 (VAV) 5 Rechnung.
-1
+die amtliche Vermessung vom 18. November 1992 (VAV) 8 Rechnung.
 
 V. Nachführungsinfrastruktur des Kantons
 § 16
@@ -247,34 +234,35 @@ Fr. 18 000.-c) mit fixem Anschluss (nodelocked-Modus) im ersten Jahr
 Fr. 44 000.-und in den weiteren Jahren
 Fr. 7 500.-1
 
-§ 17
+§ 17 9
 
 Mutationspauschalen
 
+1
 Das AVG stellt dem Geometer seine Aufwendungen abhängig von der Mutationsart pro Auftrag in Rechnung:
 a) Mutation von Grundstücken wie Liegenschaften und selbständigen und
 dauernden Rechten:
 1. Vereinigung, Baurecht identisch mit Grundstück
 Fr. 100.-2. Parzellierung
-Fr. 300.--
-
-1
+Fr. 300.-3. Parzellierung ohne neue Grenzpunkte
+Fr. 100.-4. Löschung selbstständiges und dauerndes Recht
+Fr. 100.-b) Mutation von Gebäuden, Kleinbauten und Kulturgrenzen:
+1. Mutation von Gebäuden
+Fr. 150.-2. Mutation von Kleinbauten
+Fr. 30.-3. Mutation von Kulturgrenzen
+Fr. 150.-4. Mutation von kleineren Kulturgrenzänderungen
+Fr. 30.--
 
 4
 
 214.112
-b) Mutation von Gebäuden
-Fr. 150.-c) Mutation von Kleinbauten
-Fr.
-30.-d) Mutation von Kulturgrenzen
-Fr. 150.-e) Rückmutation, Annullation
+c) Löschung von Gebäuden und Kulturgrenzen
+ohne Ersatz durch gleichartige Objekte
+Fr. 30.-d) Rückmutation, Annullation einer
+Grundstücksmutation
 Fr. 100.-- bis 1 000.-2
-Die Aufwendungen des AVG für die Nachführung von Handänderungen in der
-Nachführungsinfrastruktur des Kantons von Fr. 20.-- werden dem neuen Grundeigentümer über das Grundbuchamt in Rechnung gestellt, solange kein direkter
-elektronischer Datenaustausch (Schnittstelle AVGBS) möglich ist.
-3
-Die Pauschale für eine Rückmutation oder Annullation stellt das AVG dem
-Auftraggeber der Mutation in Rechnung.
+Den Anteil der kantonalen Pauschale für eine Rückmutation oder Annullation
+stellt das AVG dem Auftraggeber der Mutation in Rechnung.
 § 18
 
 Mutationen während laufenden Arbeiten der AV
@@ -317,24 +305,56 @@ Den Behörden anderer Kantone können die Bereitstellungsgebühren nach §§ 5
 bis 8 dieser Verordnung erlassen werden, falls diese dem Kanton die Nutzung
 ihrer entsprechenden Dienste oder Geobasisdatensätze im Gegenrecht kostenlos
 anbieten.
-SRSZ 1.1.2015
+§ 21a 10
+
+Datenaustausch zwischen Bund und Kanton
+
+Für den kostenlosen Austausch von Geobasisdaten nach Bundesrecht (Anhang 1 GeoIV) gilt der Vertrag zwischen dem Bund und den Kantonen betreffend
+der Abgeltung und der Modalitäten des Austausches von Geobasisdaten des
+Bundesrechts unter Behörden ab 1. Oktober 2016.
+2
+Nutzungsberechtigt sind:
+a) die Behörden des Bundes und des Kantons im Rahmen ihrer gesetzlichen
+Aufgaben;
+1
+
+SRSZ 1.2.2017
 
 5
 
 214.112
+b) die Behörden von Gemeinden und Bezirken, sofern ihnen durch das kantonale Recht öffentliche Aufgaben des Bundes oder des Kantons übertragen wurden. Die Nutzung der Daten beschränkt sich auf diese Aufgaben.
+3
+Das AVG ist für den koordinierten Bezug von Geobasisdaten des Bundesrechts
+in der Zuständigkeit des Bundesamtes für Landestopografie swisstopo sowie für
+die Abgabe von Geobasisdaten des Bundesrechtes in der Zuständigkeit der
+Kantone verantwortlich.
+
 VII. Gewerbliche Leistungen des Kantons
-§ 22
+§ 22 11
 
 Dienstleistungen des Kantons für Gemeinden und Bezirke
 
-Das AVG erhebt für die Visualisierung kommunaler Geodaten im kantonalen
-Darstellungsdienst (WebMap SZ) für die Gemeinden und Bezirke folgende Gebühren:
-a) pauschaler Sockelbeitrag pro Jahr
-Fr. 3300.-b) weitere Aufwendungen pro Stunde
-Fr. 160.-2
+1
+Das AVG erhebt für die Nutzung der kantonalen Geodateninfrastruktur für die
+Gemeinden und Bezirke folgende Gebühren:
+a) Infrastruktur Darstellungsdienst:
+1. pauschaler Sockelbeitrag pro Jahr
+Fr. 3 300.-2. Jahresgebühr pro Geodatensatz
+Fr. 150.-3. Aufschaltgebühr einmalig pro Geodatensatz
+Fr. 1 000.-b) Infrastruktur Datenerfassung:
+1. pauschaler Sockelbeitrag pro Jahr
+Fr. 3 300.-2. Jahresgebühr pro Geodatensatz
+Fr. 150.-3. Aufschaltgebühr einmalig pro Geodatensatz
+Fr. 1 500.-4. Lizenzgebühr pro Benutzer und Jahr
+gemäss Systemanbieter
+c) weitere Aufwendungen pro Stunde
+Fr. 180.-2
+Bei einer gleichzeitigen Nutzung der Infrastruktur Darstellungsdienst und
+Datenerfassung ist der pauschale Sockelbeitrag pro Jahr nur einmal geschuldet.
+3
 Der Regierungsrat vereinbart die Modalitäten mit der Gemeinde oder dem
 Bezirk.
-1
 
 VIII. Übergangs- und Schlussbestimmungen
 § 23
@@ -350,31 +370,52 @@ Vermessung an den GeoShop.
 
 Aufhebungen und Änderungen bisherigen Rechts
 
-Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über die Benützung von Daten der amtlichen Vermessung (VBDAV) vom 17. August 1999 6 aufgehoben.
+Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über die Benützung von Daten der amtlichen Vermessung (VBDAV) vom 17. August 1999 12
+aufgehoben.
+
+6
+
+214.112
 § 25
 
 Inkrafttreten
 
+1
 Diese Verordnung wird im Amtsblatt veröffentlicht und nach Inkrafttreten in
 die Gesetzsammlung aufgenommen.
 2
-Sie tritt am 1. Juli 2012 in Kraft. 7
-1
+Sie tritt am 1. Juli 2012 in Kraft. 13
 
 1
 
-GS 23-39.
+GS 23-39 mit Änderungen vom 6. Dezember 2016 (GS 24-85).
 SRSZ 214.110.
 3
 SR 510.620.
 4
-SR 211.432.21.
+Abs. 1 und 2 in der Fassung vom und Abs. 3 aufgehoben am 6. Dezember 2016.
 5
-SR 211.432.2.
+Abs. 1 Bst. a in der Fassung vom 6. Dezember 2016.
 6
-GS 19-415.
+Abs. 1 in der Fassung vom und Abs. 3 aufgehoben am 6. Dezember 2016.
 7
-Abl 2012 1555.
+SR 211.432.21.
+8
+SR 211.432.2.
+9
+Abs. 1 und 2 in der Fassung vom und Abs. 3 aufgehoben am 6. Dezember 2016.
+10
+Neu eingefügt am 6. Dezember 2016.
+11
+Abs. 1 und 2 in der Fassung vom und Abs. 3 neu eingefügt am 6. Dezember 2016, bisheriger
+Abs. 2 wird zu Abs. 3.
+12
+GS 19-415.
+13
+Abl 2012 1555; Änderungen vom 6. Dezember 2016 am 1. Januar 2017 (Abl 2016 2871) in
+Kraft getreten.
 2
 
-6
+SRSZ 1.2.2017
+
+7
