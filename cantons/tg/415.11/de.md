@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "415.11"
 title: "Verordnung des Regierungsrates zum Gesetz über die Förderung von Sport und Bewegung"
 lang: "de"
-version: "2012-06-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/415.11/versions/785/show_as_json"
+version: "2017-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/415.11/versions/1351/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17675"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Regierungsrates zum Gesetz über die Förderung von Sport und Bewegung (Sportförderungsverordnung)
 
-vom 15.05.2012 (Stand 01.06.2012)
+vom 15.05.2012 (Stand 01.01.2017)
 
 # 1. Grundsätze
 
@@ -57,11 +57,11 @@ vom 15.05.2012 (Stand 01.06.2012)
 
 ###### § 6 Zuständigkeiten
 
-<sup>1</sup> Das Sportamt entscheidet über Beiträge bis zu einer Höhe von Fr. 10 000.–.
+<sup>1</sup> Der Regierungsrat entscheidet über Beiträge gemäss § 3a Absatz 3 des Lotteriegesetzes[^1]. \*
 
 <sup>2</sup> Das Departement für Erziehung und Kultur entscheidet über Beiträge bis zu einer Höhe von Fr. 20 000.–.
 
-<sup>3</sup> Über höhere Beiträge entscheidet der Regierungsrat.
+<sup>3</sup> Das Sportamt entscheidet über Beiträge bis zu einer Höhe von Fr. 10 000.–. \*
 
 # 3. Organisation
 
@@ -75,7 +75,7 @@ vom 15.05.2012 (Stand 01.06.2012)
 
 ###### § 8 Aufgaben der Sportkommission
 
-<sup>1</sup> Die Sportkommission berät das Departement in Fragen der Sport- und Bewegungsförderung.
+<sup>1</sup> Die Sportkommission berät das Departement in Fragen der Sport- und Bewegungsförderung und nimmt Stellung zu Beiträgen aus dem Sportfonds von mehr als Fr. 200 000.–. \*
 
 <sup>2</sup> Sie unterstützt die Zusammenarbeit zwischen den verschiedenen Behörden und Verbänden im Bereich der Sport- und Bewegungsförderung.
 
@@ -112,3 +112,8 @@ vom 15.05.2012 (Stand 01.06.2012)
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 15.05.2012 | 01.06.2012 | Erstfassung | 21/2012 |
+| § 6 Abs. 1 | 13.12.2016 | 01.01.2017 | geändert | 50/2016 |
+| § 6 Abs. 3 | 13.12.2016 | 01.01.2017 | geändert | 50/2016 |
+| § 8 Abs. 1 | 13.12.2016 | 01.01.2017 | geändert | 50/2016 |
+
+[^1]: 935.51
