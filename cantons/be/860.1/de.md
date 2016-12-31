@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.1"
 title: "Gesetz über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/102873/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/102886/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19876"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG)
-vom 11.06.2001 (Stand 01.01.2016)
+vom 11.06.2001 (Stand 01.01.2017)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -571,8 +571,7 @@ Dazu gehören insbesondere die Organe der Arbeitslosenversicherung, der Invalide
 Die mitwirkenden Institutionen stimmen ihre Angebote an Eingliederungsmassnahmen nach Möglichkeit aufeinander ab.
 3
 
-Der Regierungsrat regelt das Nähere durch Verordnung.
-
+Die Datenbearbeitung und -bekanntgabe in der interinstitutionellen Zusammenarbeit (IIZ) richten sich nach der kantonalen Arbeitsmarktgesetzgebung. *
 Art. 20 *
 Zusammenarbeit Kanton und Gemeinden
 1
@@ -1381,23 +1380,21 @@ Vertragsabschluss ein Ausschreibungsverfahren durchgeführt werden.
 Art. 63
 2. Inhalt
 1
-Die Leistungsverträge regeln die vom Leistungserbringer zu erbringenden
-Leistungen (Art, Menge und Qualität) und die von ihm zu liefernden Berichte
-und Daten sowie die vom Leistungsbesteller zu leistende Abgeltung.
+Zusätzlich zu den Vorgaben gemäss der Staatsbeitragsgesetzgebung ist im
+Rahmen der Leistungsverträge sicherzustellen, dass die Leistungserbringer die
+erforderlichen Ausbildungs- und Praktikumsplätze zur Verfügung stellen. *
 2
 
-Die Leistungsverträge regeln zudem, wie mit einer allfälligen Unter- oder
-Überdeckung umzugehen ist und ob und unter welchen Bedingungen die Leistungen für die Leistungsempfängerinnen oder Leistungsempfänger kostenlos
-oder kostenpflichtig sind.
+Die Leistungsverträge regeln zudem, ob und unter welchen Bedingungen die
+Leistungen für die Leistungsempfängerinnen und Leistungsempfänger kostenlos oder kostenpflichtig sind. *
 3
 
-Im Rahmen der Leistungsverträge ist sicherzustellen, dass die Leistungserbringer die erforderlichen Ausbildungs- und Praktikumsplätze zur Verfügung
-stellen, soweit es sich nicht um Leistungserbringer nach Artikel 77b Absatz 3
-handelt. *
+…*
+
 4
 
-In den Verträgen sind soweit möglich qualitativ und quantitativ überprüfbare
-Ziele festzulegen, die eine nachträgliche Kontrolle der Wirkung der Leistungsangebote ermöglichen.
+…*
+
 Art. 64
 Wirkungskontrolle
 1
@@ -1414,11 +1411,6 @@ Aufsicht
 1
 Wer Leistungen anbietet, die der Kanton bereitstellt, oder wer für sein Leistungsangebot einer kantonalen Bewilligungspflicht unterliegt, ist der Aufsicht
 des Kantons unterstellt.
-
-27
-
-860.1
-
 2
 
 Die Gemeinden beaufsichtigen die Erbringer von Leistungen, die sie mit Ermächtigung der Gesundheits- und Fürsorgedirektion bereitstellen oder die einer kommunalen Bewilligungspflicht unterliegen.
@@ -1426,6 +1418,11 @@ Die Gemeinden beaufsichtigen die Erbringer von Leistungen, die sie mit Ermächti
 
 Die zuständige Stelle der Gesundheits- und Fürsorgedirektion überprüft periodisch, ob die Leistungserbringer die gesetzlichen Voraussetzungen für ihre
 Tätigkeit erfüllen und ihre Leistungen in guter Qualität erbringen.
+
+27
+
+860.1
+
 Art. 66 *
 Bewilligungspflicht
 1
@@ -1463,11 +1460,6 @@ Art. 66b * Einschränkung der Bewilligung
 1
 Die Bewilligung kann befristet, unter Bedingungen erteilt oder mit Auflagen
 verbunden werden.
-
-860.1
-
-28
-
 Art. 66c * Entzug und Erlöschen der Bewilligung
 1
 Die zuständige Stelle der Gesundheits- und Fürsorgedirektion entzieht eine
@@ -1477,6 +1469,11 @@ werden müssen.
 2
 
 Die Bewilligung erlischt mit der Aufgabe des Betreuungs-, Pflege- oder Bildungsangebots.
+
+860.1
+
+28
+
 Art. 66d * Massnahmen gegen Inhaberinnen und Inhaber einer Bewilligung
 1
 Die zuständige Stelle der Gesundheits- und Fürsorgedirektion kann bei Verletzung betrieblicher Pflichten, Missachtung von Auflagen oder Bedingungen
@@ -1506,11 +1503,6 @@ Art. 66f * Amtshilfe
 1
 Die Gerichts- und Verwaltungsbehörden melden der zuständigen Stelle der
 Gesundheits- und Fürsorgedirektion unverzüglich Vorfälle, die auf eine Verletzung betrieblicher Pflichten hindeuten.
-
-29
-
-860.1
-
 Art. 66g * Verjährung
 1
 Die administrative Verfolgung verjährt nach Ablauf von zwei Jahren, nachdem
@@ -1519,6 +1511,11 @@ die zuständige Stelle der Gesundheits- und Fürsorgedirektion vom beanstandeten
 
 Die Frist wird durch jede Untersuchungs- und Prozesshandlung über den beanstandeten Vorfall unterbrochen, welche die zuständige Stelle der Gesundheits- und Fürsorgedirektion, eine Strafverfolgungsbehörde oder ein Gericht
 vornimmt.
+
+29
+
+860.1
+
 3
 
 Die administrative Verfolgung verjährt in jedem Fall nach Ablauf von zehn
@@ -1564,26 +1561,26 @@ Kinder und Jugendliche mit einem behinderungsbedingten oder sonstigem besonderen
 a
 b
 c
-
-Zu den Angeboten gehören insbesondere die Leistungen von
-Beratungs- und Informationsstellen,
-Kinder- und Jugendheimen,
-Organisationen der Hilfe und Pflege zu Hause (Spitex-Organisationen),
-
-860.1
-
-30
-
 d
 e
 f
 
+Zu den Angeboten gehören insbesondere die Leistungen von
+
+Beratungs- und Informationsstellen,
+Kinder- und Jugendheimen,
+Organisationen der Hilfe und Pflege zu Hause (Spitex-Organisationen),
 Sonderschulen,
 Assistenzdiensten,
 Transportdiensten.
 3
 Die Bereitstellung der Angebote erfolgt unter Berücksichtigung der Angebote
 der Volksschule. *
+
+860.1
+
+30
+
 Art. 69
 
 Gesundheitsförderung und Suchthilfe
@@ -1615,28 +1612,30 @@ Soziale Integration
 Die Gesundheits- und Fürsorgedirektion stellt die erforderlichen Angebote zur
 sozialen Integration insbesondere in den folgenden Bereichen bereit:
 a
+b
+c
+d
+e*
+
 1)
 
 2)
 3)
 
 Mütter- und Väterberatung,
+Ehe-, Partnerschafts- und Familienberatung,
+Schuldenberatung,
+Frauenhäuser,
+Beratung und Betreuung für Menschen, welche die Prostitution ausüben.
+
 Aufgehoben durch G vom 26. 3. 2002 über die Steuerung von Finanzen und Leistungen, BSG
 620.0
 BSG 935.1
 BSG 930.1
 
 31
-b
-c
-d
-e*
 
 860.1
-Ehe-, Partnerschafts- und Familienberatung,
-Schuldenberatung,
-Frauenhäuser,
-Beratung und Betreuung für Menschen, welche die Prostitution ausüben.
 
 Art. 71a * 2. Bereitstellung durch die Gemeinden
 1
@@ -1686,17 +1685,16 @@ Besondere Massnahmen
 1
 Die Gesundheits- und Fürsorgedirektion kann zur Erreichung des Zwecks und
 der Wirkungsziele der Sozialhilfe besondere Massnahmen treffen.
-
-860.1
-
-32
-
 2
 
 Sie kann namentlich Leistungsangebote für besondere Bedürfnisse bereitstellen und Beiträge an Organisationen des Sozialwesens gewähren.
 3
 
 Sie kann die Freiwilligenarbeit fördern und unterstützen.
+
+860.1
+
+32
 
 4
 
@@ -1741,18 +1739,18 @@ nicht mit Betriebsbeiträgen der Gesundheits- und Fürsorgedirektion, mit Leistu
 
 Sie gewährt die Beiträge aufgrund einer individuellen Bedarfsabklärung durch
 Verfügung.
-
-33
 3
 
 a
 b
 
-860.1
-
 Der Regierungsrat kann Vorschriften erlassen über
 das Verfahren für die Bedarfsabklärung und
 die für die Beitragsgewährung anrechenbaren Kosten.
+
+33
+
+860.1
 
 Art. 74c * 2. Sicherung des Verwendungszwecks und Rückerstattung
 1
@@ -1796,6 +1794,10 @@ Gesundheits- und Fürsorgedirektion Leistungen anbieten und erbringen.
 2
 
 Die entsprechenden Ausgaben werden abschliessend vom Regierungsrat bewilligt.
+3
+
+Der Regierungsrat kann diese Befugnis ganz oder teilweise der Gesundheitsund Fürsorgedirektion übertragen.
+
 1)
 
 SR 832.10
@@ -1804,9 +1806,6 @@ SR 832.10
 
 34
 
-3
-
-Der Regierungsrat kann diese Befugnis ganz oder teilweise der Gesundheitsund Fürsorgedirektion übertragen.
 Art. 77
 Beiträge der Gemeinden
 1
@@ -1843,16 +1842,16 @@ Die Leistungserbringer beteiligen sich an der praktischen Aus- und Weiterbildung
 Art. 77d * Ausbildungskonzept
 1
 Jeder Leistungserbringer erstellt ein Ausbildungskonzept.
-
-35
-
-860.1
-
 2
 
 Das Ausbildungskonzept beschreibt die betrieblichen Voraussetzungen sowie
 die Ziele und Schwerpunkte der praktischen Aus- und Weiterbildung in den
 vom Regierungsrat bezeichneten nichtuniversitären Gesundheitsberufen.
+
+35
+
+860.1
+
 Art. 77e * Aus- und Weiterbildungsleistung
 1
 Die zuständige Stelle der Gesundheits- und Fürsorgedirektion legt gegenüber
@@ -3057,6 +3056,11 @@ Beschluss
 13.06.2013
 02.09.2014
 02.09.2014
+09.09.2015
+09.09.2015
+09.09.2015
+09.09.2015
+19.11.2015
 
 860.1
 Inkrafttreten
@@ -3066,6 +3070,11 @@ Inkrafttreten
 01.01.2014
 01.01.2016
 01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Element
 Titel 4a.3
@@ -3074,6 +3083,11 @@ Art. 77m
 Art. 77n
 Art. 33
 Art. 80g Abs. 7
+Art. 63 Abs. 1
+Art. 63 Abs. 2
+Art. 63 Abs. 3
+Art. 63 Abs. 4
+Art. 19b Abs. 3
 
 Änderung
 eingefügt
@@ -3082,6 +3096,11 @@ eingefügt
 eingefügt
 aufgehoben
 aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
 
 BAG-Fundstelle
 13-89
@@ -3090,6 +3109,11 @@ BAG-Fundstelle
 13-89
 15-16
 15-16
+16-079
+16-079
+16-079
+16-079
+16-068
 
 860.1
 
@@ -3117,6 +3141,7 @@ Art. 18 Abs. 3
 Art. 19 Abs. 2
 Art. 19a
 Art. 19b
+Art. 19b Abs. 3
 Art. 20
 Art. 30 Abs. 2
 Art. 32 Abs. 3
@@ -3138,7 +3163,6 @@ Art. 46a
 Art. 46a Abs. 1, a
 Art. 46a Abs. 2
 Art. 46a Abs. 3
-Art. 46a Abs. 4
 
 Beschluss
 11.06.2001
@@ -3161,6 +3185,7 @@ Beschluss
 01.02.2012
 01.02.2011
 24.01.2011
+19.11.2015
 24.01.2011
 24.01.2011
 08.09.2005
@@ -3179,7 +3204,6 @@ Beschluss
 28.03.2006
 24.01.2011
 20.01.2009
-24.01.2011
 24.01.2011
 24.01.2011
 24.01.2011
@@ -3205,6 +3229,7 @@ Inkrafttreten
 01.01.2013
 01.01.2012
 01.01.2012
+01.01.2017
 01.01.2012
 01.01.2012
 01.01.2007
@@ -3223,7 +3248,6 @@ Inkrafttreten
 01.01.2010
 01.01.2012
 01.01.2010
-01.01.2012
 01.01.2012
 01.01.2012
 01.01.2012
@@ -3252,6 +3276,7 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -3269,7 +3294,6 @@ aufgehoben
 eingefügt
 geändert
 geändert
-aufgehoben
 aufgehoben
 
 BAG-Fundstelle
@@ -3293,6 +3317,7 @@ BAG-Fundstelle
 12-47
 11-105
 11-104
+16-068
 11-104
 11-104
 06-39
@@ -3314,10 +3339,10 @@ BAG-Fundstelle
 11-104
 11-104
 11-104
-11-104
 
 51
 Element
+Art. 46a Abs. 4
 Art. 46b
 Art. 46c
 Art. 50 Abs. 2
@@ -3345,7 +3370,11 @@ Art. 58 Abs. 2
 Art. 58 Abs. 3
 Art. 60
 Art. 60a
+Art. 63 Abs. 1
+Art. 63 Abs. 2
 Art. 63 Abs. 3
+Art. 63 Abs. 3
+Art. 63 Abs. 4
 Art. 64 Abs. 1
 Art. 64 Abs. 2
 Titel 4.2
@@ -3358,14 +3387,10 @@ Art. 66c
 Art. 66d
 Art. 66e
 Art. 66f
-Art. 66g
-Art. 67
-Art. 67 Abs. 3
-Art. 68
-Art. 68 Abs. 3
 
 860.1
 Beschluss
+24.01.2011
 24.01.2011
 24.01.2011
 01.02.2012
@@ -3393,7 +3418,11 @@ Beschluss
 01.02.2011
 01.02.2011
 01.02.2011
+09.09.2015
+09.09.2015
 13.06.2013
+09.09.2015
+09.09.2015
 01.02.2011
 01.02.2011
 24.01.2011
@@ -3406,13 +3435,9 @@ Beschluss
 24.01.2011
 24.01.2011
 24.01.2011
-24.01.2011
-01.02.2011
-01.02.2011
-01.02.2011
-01.02.2011
 
 Inkrafttreten
+01.01.2012
 01.01.2012
 01.01.2012
 01.01.2013
@@ -3440,7 +3465,11 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2017
+01.01.2017
 01.01.2014
+01.01.2017
+01.01.2017
 01.01.2012
 01.01.2012
 01.01.2012
@@ -3453,13 +3482,9 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
 
 Änderung
+aufgehoben
 eingefügt
 eingefügt
 geändert
@@ -3490,23 +3515,23 @@ eingefügt
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
+aufgehoben
 aufgehoben
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 
 BAG-Fundstelle
+11-104
 11-104
 11-104
 12-47
@@ -3534,7 +3559,11 @@ BAG-Fundstelle
 11-105
 11-105
 11-105
+16-079
+16-079
 13-89
+16-079
+16-079
 11-105
 11-105
 11-104
@@ -3547,14 +3576,14 @@ BAG-Fundstelle
 11-104
 11-104
 11-104
-11-104
-11-105
-11-105
-11-105
-11-105
 
 860.1
 Element
+Art. 66g
+Art. 67
+Art. 67 Abs. 3
+Art. 68
+Art. 68 Abs. 3
 Art. 69 Abs. 1
 Art. 71
 Art. 71 Abs. 1, e
@@ -3595,14 +3624,14 @@ Art. 79 Abs. 1, d
 Art. 80
 Art. 80a
 Art. 80b
-Art. 80c
-Art. 80d
-Art. 80e
-Art. 80f
-Art. 80g
 
 52
 Beschluss
+24.01.2011
+01.02.2011
+01.02.2011
+01.02.2011
+01.02.2011
 01.02.2011
 01.02.2011
 07.06.2012
@@ -3643,13 +3672,13 @@ Beschluss
 01.02.2011
 01.02.2011
 01.02.2011
-01.02.2011
-01.02.2011
-01.02.2011
-01.02.2011
-24.01.2011
 
 Inkrafttreten
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
 01.01.2012
 01.01.2012
 01.04.2013
@@ -3690,13 +3719,13 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
 
 Änderung
+eingefügt
+geändert
+aufgehoben
+geändert
+eingefügt
 geändert
 geändert
 eingefügt
@@ -3737,13 +3766,13 @@ eingefügt
 geändert
 eingefügt
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 
 BAG-Fundstelle
+11-104
+11-105
+11-105
+11-105
+11-105
 11-105
 11-105
 13-1
@@ -3784,14 +3813,14 @@ BAG-Fundstelle
 11-105
 11-105
 11-105
-11-105
-11-105
-11-105
-11-105
-11-104
 
 53
 Element
+Art. 80c
+Art. 80d
+Art. 80e
+Art. 80f
+Art. 80g
 Art. 80g Abs. 7
 Art. 82 Abs. 2
 Art. 82 Abs. 3
@@ -3801,6 +3830,11 @@ Art. T1-1
 
 860.1
 Beschluss
+01.02.2011
+01.02.2011
+01.02.2011
+01.02.2011
+24.01.2011
 02.09.2014
 01.02.2011
 01.02.2011
@@ -3809,6 +3843,11 @@ Beschluss
 01.02.2011
 
 Inkrafttreten
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
 01.01.2016
 01.01.2012
 01.01.2012
@@ -3817,6 +3856,11 @@ Inkrafttreten
 01.01.2012
 
 Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 aufgehoben
 geändert
 geändert
@@ -3825,6 +3869,11 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
+11-105
+11-105
+11-105
+11-105
+11-104
 15-16
 11-105
 11-105
