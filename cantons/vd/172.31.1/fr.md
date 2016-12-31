@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.31.1"
 title: "RÈGLEMENT d'application de la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud"
 lang: "fr"
-version: "2016-09-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/e1dd6045-1a7e-4fdc-bba0-a1efda05793a/html"
+version: "2017-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/d7fc018a-43bb-48c2-abeb-cfa1566922c9/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22180"
 format: "portal-html"
 ---
@@ -289,9 +289,11 @@ arrête
 <sup>1</sup> Le réengagement de personnel au bénéfice d'une pension de retraite s'effectue aux conditions cumulatives suivantes :
 
 - a. le salaire du retraité est fixé selon les règles ordinaires, conformément aux exigences et responsabilités liées au poste ;
-- b. les prestations de retraite de la Caisse de pensions de l'Etat de Vaud sont versées en sus, sauf la rente-pont AVS qui est supprimée tant que dure le réengagement ;
+- b. les prestations de retraite de la Caisse de pensions de l'Etat de Vaud sont versées en sus, à l'exception de la rente-pont AVS à laquelle le retraité s'engage à renoncer durant toute la durée du contrat :
+  - totalement lorsque le montant de la rente pont est inférieur à la rétribution ;
+  - partiellement lorsque le montant de la rente pont est supérieur à la rétribution, soit à hauteur de la rétribution ;
 - c. le retraité est engagé par un contrat de durée déterminée dont la durée n'excède en principe pas une année ;
-- d. en dérogation de l'article 34, alinéa 2, le contrat peut être renouvelé sans limite, sous réserve de la lettre e ci-dessous ;
+- d. en dérogation à l'article 34, alinéa 2, le contrat peut être renouvelé sans limite, sous réserve de la lettre e ci-dessous ;
 - e. l'âge du retraité réengagé et en activité n'excède pas 70 ans révolus.
 
 ###### Art. 36 Transfert – a) Dans un autre service (Lpers, art. 21 et 22)
@@ -1103,7 +1105,7 @@ arrête
 [^18]: Historique: Modif. 7 du 17.03.2010 (Abrogation Art. 55; entrée en vigueur au 01.04.2010)
 [^19]: Historique: Modif. 4 du 13.12.2006 (Modification Al. 1-2; entrée en vigueur au 01.01.2007) / Modif. 5 du 20.02.2008 (Modification Al. 2 a; entrée en vigueur au 01.01.2008) / Modif. 8 du 17.12.2014 (Modification Al. 2; entrée en vigueur au 01.01.2015; Abrogation Al. 3; entrée en vigueur au 01.01.2015)
 [^20]: Loi du 23.09.2008 d'application de la loi fédérale sur les allocations familiales et sur des prestations cantonales en faveur de la famille ( BLV 836.01)
-[^21]: Historique: Modif. 9 du 02.12.2015 (Modification Al. 2; entrée en vigueur au 01.09.2016) / Modif. 10 du 16.11.2016 (Introduction Art. 35a; entrée en vigueur au 01.01.2017; Modification Al. 2; entrée en vigueur au 01.01.2017)
+[^21]: Historique: Modif. 9 du 02.12.2015 (Modification Al. 2; entrée en vigueur au 01.09.2016) / Modif. 10 du 16.11.2016 (Modification Al. 2; entrée en vigueur au 01.01.2017)
 [^22]: Loi fédérale du 25.09.1952 sur les allocations pour perte de gain en cas de service et de maternité (RS 834.1)
 [^23]: Historique: Modif. 3 du 29.06.2005 (Modification Al. 1; entrée en vigueur au 01.07.2005) / Modif. 11 du 18.04.2018 (Modification Al. 1; entrée en vigueur au 01.05.2018)
 [^24]: Historique: Modif. 3 du 29.06.2005 (Modification Art. 67; entrée en vigueur au 01.07.2005) / Modif. 11 du 18.04.2018 (Abrogation Art. 67; entrée en vigueur au 01.05.2018)
