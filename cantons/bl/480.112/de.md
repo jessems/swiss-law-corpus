@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "480.112"
 title: "Verordnung über die Beitragsleistung an Fahrten von mobilitätseingeschränkten Personen"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/17773/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/17776/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4125"
 format: "pdf"
 ---
@@ -16,8 +16,7 @@ format: "pdf"
 Verordnung
 über die Beitragsleistung an Fahrten von
 mobilitätseingeschränkten Personen
-Vom 5. Juli 2016 (Stand 1. August 2016)
-
+Vom 5. Juli 2016 (Stand 1. Januar 2017)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf die Vereinbarung vom 25. August 2015 1) über die Beitragsleistung
 an Fahrten von mobilitätseingeschränkten Personen, § 2 Absätze 2 und 3 und
@@ -32,15 +31,19 @@ Diese Verordnung regelt den Vollzug der Vereinbarung vom 25. August
 20152) über die Beitragsleistung an Fahrten von mobilitätseingeschränkten Personen.
 
 2 Berechtigte Personen
-
-3 Beiträge an Fahrten
-§ 3
-Fahrtenkontingent
+§ 2*
+Berücksichtigung von Einkommen und Vermögen
 1
-Pro Jahr stehen einer anspruchsberechtigten Person mit zivilrechtlichem
-Wohnsitz im Kanton Basel-Landschaft 120 beitragsberechtigte Fahrten zu Verfügung.
+Bei der Prüfung der Anspruchsberechtigung werden das Einkommen und das
+Vermögen der antragstellenden Person berücksichtigt.
 2
-Der Regierungsrat kann bei Bedarf unterjährig das Kontingent an subventionierten Fahrten anpassen.
+Bei Personen, die Ergänzungsleistungen zur Invalidenversicherung oder zur
+Alters- und Hinterlassenenversicherung beziehen, werden das Einkommen und
+das Vermögen nicht berücksichtigt.
+3
+Die Grundlage für die Prüfung bildet die aktuelle Staatssteuereinschätzung
+des Kantons Basel-Landschaft oder, bei Personen, die Ergänzungsleistungen
+zur Invalidenversicherung oder zur Alters- und Hinterlassenenversicherung beziehen, die Verfügung über die Ergänzungsleistungen.
 
 1) GS 2015.070, SGS 480.111
 2) GS 2015.070, SGS 480.111
@@ -53,6 +56,56 @@ GS 2016.028
 
 2
 
+Das anrechenbare Einkommen setzt sich zusammen aus:
+a.
+dem Zwischentotal der Einkünfte der gesuchstellenden Person (Position
+399 der Staatssteuereinschätzung des Kantons Basel-Landschaft), wobei
+das Nettoeinkommen aus nicht selbst bewohnten Liegenschaften angerechnet wird (das Nettoeinkommen entspricht den steuerbaren Einkünften
+aus diesen Liegenschaften abzüglich dem Pauschalabzug für Liegenschaftskosten);
+b.
+zuzüglich 10% des steuerbaren Vermögens (Position 910);
+c.
+abzüglich der geleisteten Unterhaltsbeiträge;
+*
+d.
+abzüglich des Kinderabzuges von CHF 5‘000 pro Kind, das zu einem
+Steuerabzug berechtigt;
+*
+e.
+abzüglich der abzugsberechtigten Kosten für Krankheit, Unfall und behinderungsbedingte Kosten (Positionen 720, 730).
+5
+Werden die folgenden Einkommensgrenzen überschritten, besteht keine Anspruchsberechtigung:
+4
+
+Anrechenbares Einkommen *
+a CHF 80'000
+.
+
+1. Personen im erwerbsfähigen Alter
+2. Elternteile mit behinderten Kindern
+1. Ehepaare im erwerbsfähigen Alter
+
+b CHF 100'000
+.
+
+2. Eltern mit behinderten Kindern
+1. Personen im AHV-Alter
+
+c CHF 50'000
+.
+d CHF 59'000
+.
+
+1. Ehepaare im AHV-Alter
+
+3 Beiträge an Fahrten
+§ 3
+Fahrtenkontingent
+1
+Pro Jahr stehen einer anspruchsberechtigten Person mit zivilrechtlichem
+Wohnsitz im Kanton Basel-Landschaft 120 beitragsberechtigte Fahrten zu Verfügung.
+2
+Der Regierungsrat kann bei Bedarf unterjährig das Kontingent an subventionierten Fahrten anpassen.
 § 4
 Selbstbehalt
 1
@@ -62,6 +115,29 @@ b.
 c.
 d.
 e.
+
+Betrag Taxi
+CHF 00.00-10.00
+CHF 10.05-15.00
+CHF 15.05-20.00
+CHF 20.05-25.00
+CHF 25.05-30.00
+
+Selbstbehalt Fahrgast
+CHF 7
+CHF 8
+CHF 11
+CHF 12
+CHF 13
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.028
+
+480.112
+
+3
+
 f.
 g.
 h.
@@ -80,11 +156,6 @@ t.
 u.
 
 Betrag Taxi
-CHF 00.00-10.00
-CHF 10.05-15.00
-CHF 15.05-20.00
-CHF 20.05-25.00
-CHF 25.05-30.00
 CHF 30.05-35.00
 CHF 35.05-40.00
 CHF 40.05-45.00
@@ -103,11 +174,6 @@ CHF 100.05-110.00
 CHF 110.05-120.00
 
 Selbstbehalt Fahrgast
-CHF 7
-CHF 8
-CHF 11
-CHF 12
-CHF 13
 CHF 14
 CHF 15
 CHF 17
@@ -125,11 +191,10 @@ CHF 40
 CHF 45
 CHF 50
 
-2
-
 Übersteigt der Taxameterbetrag die Grenze von CHF 120, setzt sich der
 Selbstbehalt des Fahrgastes wie folgt zusammen:
 CHF 50 + Betrag, der CHF 120 übersteigt = Selbstbehalt.
+2
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -137,7 +202,7 @@ GS 2016.028
 
 480.112
 
-3
+4
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -160,13 +225,53 @@ Erstfassung
 
 GS 2016.028
 
+05.07.2016
+
+01.01.2017
+
+§2
+
+eingefügt
+
+GS 2016.028
+
+06.12.2016
+
+01.01.2017
+
+§ 2 Abs. 4, lit. d.
+
+geändert
+
+GS 2016.074
+
+06.12.2016
+
+01.01.2017
+
+§ 2 Abs. 4, lit. e.
+
+eingefügt
+
+GS 2016.074
+
+06.12.2016
+
+01.01.2017
+
+§ 2 Abs. 5, Tabelle, "Anrechenbares Einkommen"
+
+umbenannt
+
+GS 2016.074
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2016.028
 
 480.112
 
-4
+5
 
 Änderungstabelle - Nach Artikel
 Element
@@ -188,6 +293,46 @@ Erlass
 Erstfassung
 
 GS 2016.028
+
+§2
+
+05.07.2016
+
+01.01.2017
+
+eingefügt
+
+GS 2016.028
+
+§ 2 Abs. 4, lit. d.
+
+06.12.2016
+
+01.01.2017
+
+geändert
+
+GS 2016.074
+
+§ 2 Abs. 4, lit. e.
+
+06.12.2016
+
+01.01.2017
+
+eingefügt
+
+GS 2016.074
+
+§ 2 Abs. 5, Tabelle, "Anrechenbares Einkommen"
+
+06.12.2016
+
+01.01.2017
+
+umbenannt
+
+GS 2016.074
 
 * Änderungstabellen am Schluss des Erlasses
 
