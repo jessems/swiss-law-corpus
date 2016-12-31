@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.221"
 title: "Verordnung über die Kantonale Schule für Berufsbildung"
 lang: "de"
-version: "2016-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/422.221/versions/2246/show_as_json"
+version: "2017-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/422.221/versions/2288/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1348"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Kantonale Schule für Berufsbildung
 
-Vom 07.11.2007 (Stand 01.08.2016)
+Vom 07.11.2007 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -62,7 +62,7 @@ beschliesst:
 
 ###### § 7 Angebote
 
-<sup>1</sup> Die Brückenangebote gliedern sich in schulische und mit beruflichen Praktika kombinierte Angebote. Sie dauern ein oder zwei Semester.
+<sup>1</sup> Die Brückenangebote gliedern sich in schulische und mit beruflichen Praktika kombinierte Angebote. Sie dauern ein bis vier Semester. \*
 
 <sup>2</sup> Die Ausbildung in den Brückenangeboten erfolgt in Abteilungen und in abteilungsübergreifenden Lerngruppen.
 
@@ -121,6 +121,10 @@ beschliesst:
 <sup>1</sup> Die Lernenden werden in Ergänzung zur obligatorischen Krankenversicherung gemäss Bundesgesetz über die Krankenversicherung (KVG) vom 18. März 1994[^5] gegen die Folgen von Unfällen im Zusammenhang mit dem Schulbebtrieb versichert.
 
 ## 2.2. Aufnahmeverfahren
+
+###### § 15a \* Altersgrenze
+
+<sup>1</sup> Für die Aufnahme in ein Brückenangebot liegt die obere Altersgrenze bei Lernenden in der Regel beim vollendeten 21. Altersjahr.
 
 ###### § 16 Aufnahmevoraussetzungen
 
@@ -242,15 +246,19 @@ Dr. Grünenfelder
 | 14.01.2015 | 01.03.2015 | § 22 | aufgehoben | 2015/1-06 |
 | 14.01.2015 | 01.03.2015 | § 23 | aufgehoben | 2015/1-06 |
 | 25.11.2015 | 01.08.2016 | § 11 Abs. 1 | geändert | 2016/3-07 |
+| 25.05.2016 | 01.01.2017 | § 7 Abs. 1 | geändert | 2016/6-03 |
+| 25.05.2016 | 01.01.2017 | § 15a | eingefügt | 2016/6-03 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 07.11.2007 | 01.01.2008 | Erstfassung | 2007 S. 424 |
+| § 7 Abs. 1 | 25.05.2016 | 01.01.2017 | geändert | 2016/6-03 |
 | § 11 Abs. 1 | 09.05.2012 | 01.08.2012 | geändert | 2012/3-15 |
 | § 11 Abs. 1 | 14.01.2015 | 01.03.2015 | geändert | 2015/1-06 |
 | § 11 Abs. 1 | 25.11.2015 | 01.08.2016 | geändert | 2016/3-07 |
+| § 15a | 25.05.2016 | 01.01.2017 | eingefügt | 2016/6-03 |
 | § 16 Abs. 1 | 14.01.2015 | 01.03.2015 | geändert | 2015/1-06 |
 | § 16 Abs. 2 | 14.01.2015 | 01.03.2015 | geändert | 2015/1-06 |
 | § 16 Abs. 3 | 14.01.2015 | 01.03.2015 | aufgehoben | 2015/1-06 |
