@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "313.320"
 title: "Dekret über die Entschädigung von nebenamtlich tätigen Personen im Gesundheitswesen"
 lang: "de"
-version: "2015-05-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/313.320/versions/2083/show_as_json"
+version: "2017-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/313.320/versions/3641/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/369"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>über die Entschädigung von nebenamtlich tätigen Personen im Gesundh
 
 (DEPG)
 
-Vom 15.03.2005 (Stand 01.05.2015)
+Vom 15.03.2005 (Stand 01.01.2017)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -33,27 +33,11 @@ beschliesst:
 
 # 2. Entschädigung nach Personenkategorien
 
-###### § 2 Amtsärztinnen und -ärzte; a) Jahresentschädigung \*
+###### § 2 \* … \*
 
-<sup>1</sup> Die Amtsärztinnen und -ärzte erhalten eine Jahresentschädigung von Fr. 20'000.–. \*
+###### § 3 \* …
 
-<sup>2</sup> Die Jahresentschädigung ist das Entgelt für:
-
-- a) die generelle Bereitschaft zu amtlichen Verrichtungen;
-- b) allgemeine Auskunfts-, Beratungs- und Überwachungstätigkeit;
-- c) nicht einzelfallbezogene administrative Tätigkeiten.
-
-###### § 3 b) Übrige Verrichtungen
-
-<sup>1</sup> Die übrigen Verrichtungen im Auftrag des Kantons werden gemäss Tarmed zum UV/MV/IV-Taxpunktwert entschädigt.
-
-<sup>2</sup> Gefängnisärztliche Verrichtungen und andere Verrichtungen, die der obligatorischen Krankenversicherung weiterverrechnet werden können, werden gemäss Tarmed zum KVG-Taxpunktwert entschädigt.
-
-###### § 4 c) Pikettentschädigung
-
-<sup>1</sup> Pro geleisteten Pikettdienst-Tag wird für Werktage eine Entschädigung von Fr. 300.– und für Wochenend- und Feiertage eine Entschädigung von Fr. 800.– ausgerichtet. \*
-
-<sup>2</sup> Die Pikettentschädigung ist das Entgelt für die an den Pikettdienst-Tagen gewährleistete jederzeitige Erreichbarkeit für amtsärztliche Tätigkeiten sowie für die jederzeitige Bereitschaft zu einem Einsatz im Rahmen des aargauischen sanitätsdienstlichen Katastrophenbewältigungskonzepts. \*
+###### § 4 \* …
 
 ###### § 4a \* Einsatzleiterinnen und -leiter Sanität
 
@@ -156,6 +140,18 @@ beschliesst:
 
 <sup>1</sup> Für Visitationen (inkl. Vorbereitung, Fahrzeit und das Abfassen von Berichten) sowie für andere Verrichtungen im Auftrag der Kantonsapothekerin beziehungsweise des Kantonsapothekers wird eine Entschädigung von Fr. 100.– pro Stunde ausgerichtet.
 
+###### § 13a \* Infektionsärztinnen und -ärzte
+
+<sup>1</sup> Die Infektionsärztinnen und -ärzte erhalten eine Jahresentschädigung von Fr. 4'000.–.
+
+<sup>2</sup> Die im Auftrag des Kantons erbrachten Leistungen werden ihnen mit Fr. 250.– pro Stunde entschädigt.
+
+###### § 13b \* Ärztinnen und Ärzte des koordinierten Sanitätsdienstes
+
+<sup>1</sup> Die Ärztinnen und Ärzte des koordinierten Sanitätsdienstes erhalten eine Jahresentschädigung von Fr. 4'000.–.
+
+<sup>2</sup> Die im Auftrag des Kantons erbrachten Leistungen werden ihnen mit Fr. 250.– pro Stunde entschädigt.
+
 # 3. Weitere Entschädigungen
 
 ###### § 14 Spesen
@@ -245,6 +241,11 @@ i.V. Meier
 | 11.03.2015 | 01.05.2015 | § 11 | Titel geändert | 2015/2-04 |
 | 11.03.2015 | 01.05.2015 | § 11 Abs. 1 | geändert | 2015/2-04 |
 | 11.03.2015 | 01.05.2015 | § 11 Abs. 2 | geändert | 2015/2-04 |
+| 20.09.2016 | 01.01.2017 | § 2 | aufgehoben | 2016/7-16 |
+| 20.09.2016 | 01.01.2017 | § 3 | aufgehoben | 2016/7-16 |
+| 20.09.2016 | 01.01.2017 | § 4 | aufgehoben | 2016/7-16 |
+| 20.09.2016 | 01.01.2017 | § 13a | eingefügt | 2016/7-16 |
+| 20.09.2016 | 01.01.2017 | § 13b | eingefügt | 2016/7-16 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -252,7 +253,10 @@ i.V. Meier
 |---|---|---|---|---|
 | Erlass | 15.03.2005 | 01.05.2005 | Erstfassung | 2005 S. 123 |
 | § 2 | 10.05.2011 | 01.01.2011 | Titel geändert | 2011/3-27 |
+| § 2 | 20.09.2016 | 01.01.2017 | aufgehoben | 2016/7-16 |
 | § 2 Abs. 1 | 10.05.2011 | 01.01.2011 | geändert | 2011/3-27 |
+| § 3 | 20.09.2016 | 01.01.2017 | aufgehoben | 2016/7-16 |
+| § 4 | 20.09.2016 | 01.01.2017 | aufgehoben | 2016/7-16 |
 | § 4 Abs. 1 | 10.05.2011 | 01.01.2011 | geändert | 2011/3-27 |
 | § 4 Abs. 2 | 10.05.2011 | 01.01.2011 | geändert | 2011/3-27 |
 | § 4a | 04.11.2014 | 01.01.2015 | eingefügt | 2014/6-14 |
@@ -280,6 +284,8 @@ i.V. Meier
 | § 11 | 11.03.2015 | 01.05.2015 | Titel geändert | 2015/2-04 |
 | § 11 Abs. 1 | 11.03.2015 | 01.05.2015 | geändert | 2015/2-04 |
 | § 11 Abs. 2 | 11.03.2015 | 01.05.2015 | geändert | 2015/2-04 |
+| § 13a | 20.09.2016 | 01.01.2017 | eingefügt | 2016/7-16 |
+| § 13b | 20.09.2016 | 01.01.2017 | eingefügt | 2016/7-16 |
 | Titel 4. | 10.05.2011 | 01.07.2011 | geändert | 2011/3-27 |
 | § 17a | 10.05.2011 | 01.07.2011 | eingefügt | 2011/3-27 |
 | § 17a | 10.05.2011 | 01.04.2012 | aufgehoben | 2011/3-27 |
