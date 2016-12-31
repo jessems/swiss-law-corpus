@@ -1,19 +1,19 @@
 ---
 jurisdiction: "OW"
 number: "213.812"
-title: "Regierungsratsbeschluss über die Förderungsorte und die Verteilung der Bewilligungen betreffend den Erwerb von Grundstücken durch Personen im Ausland für die Jahre 2015/2016"
+title: "Regierungsratsbeschluss über die Förderungsorte und die Verteilung der Bewilligungen betreffend den Erwerb von Grundstücken durch Personen im Ausland für die Jahre 2017/2018"
 lang: "de"
-version: "2015-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/213.812/versions/891/show_as_json"
+version: "2017-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/213.812/versions/1145/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13392"
 format: "lexwork"
 ---
 
 213.812
 
-Regierungsratsbeschluss<br>über die Förderungsorte und die Verteilung der Bewilligungen betreffend den Erwerb von Grundstücken durch Personen im Ausland für die Jahre 2015/2016
+Regierungsratsbeschluss<br>über die Förderungsorte und die Verteilung der Bewilligungen betreffend den Erwerb von Grundstücken durch Personen im Ausland für die Jahre 2017/2018
 
-vom 28.10.2014 (Stand 01.01.2015)
+vom 08.11.2016 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -39,25 +39,25 @@ beschliesst:
 
 ###### Art. 3 Gültigkeitsdauer
 
-<sup>1</sup> Dieser Beschluss gilt ab 1. Januar 2015 bis 31. Dezember 2016.
+<sup>1</sup> Dieser Beschluss gilt ab 1. Januar 2017 bis 31. Dezember 2018.
 
 <sup>2</sup> Er ist dem Bundesamt für Justiz zur Kenntnis zu bringen[^4].
 
-OGS 2014, 46
+OGS 2016, 66
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
-| 28.10.2014 | 01.01.2015 | Erlass | Erstfassung | OGS 2014, 46 |
+| 08.11.2016 | 01.01.2017 | Erlass | Erstfassung | OGS 2016, 66 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
-| Erlass | 28.10.2014 | 01.01.2015 | Erstfassung | OGS 2014, 46 |
+| Erlass | 08.11.2016 | 01.01.2017 | Erstfassung | OGS 2016, 66 |
 
 [^1]: GDB 213.81
 [^2]: SR 211.412.41
 [^3]: SR 211.412.41
-[^4]: SR 211.412.41
+[^4]: SR 211.412.41 (Art. 36 Abs. 3)
