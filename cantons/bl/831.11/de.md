@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "831.11"
 title: "Verordnung zum Einführungsgesetz über die Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2011-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/831.11/versions/1638/show_as_json"
+version: "2017-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/831.11/versions/1639/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3499"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Einführungsgesetz über die Alters-, Hinterlassenen- und Inva
 
 (EG AHVG/IVG-BL)
 
-Vom 20.12.1994 (Stand 01.01.2011)
+Vom 20.12.1994 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -86,24 +86,23 @@ beschliesst:
 
 ###### § 7 \* Verwaltungskostenbeitrag der Arbeitgebenden
 
-<sup>1</sup> Der Verwaltungskostenbeitrag der Arbeitgebenden richtet sich nach den AHV/IV/EO-Bei-trägen und beträgt bei einer Lohnsumme:
+<sup>1</sup> Der Verwaltungskostenbeitrag der Arbeitgebenden richtet sich nach den AHV/IV/EO-Beiträgen und beträgt bei einer Lohnsumme: \*
 
-- a. bis CHF 150'000
-- b. von CHF 150'001 bis 200'000
-- c. von CHF 200'001 bis 250'000
-- d. von CHF 250'001 bis 300'000
-- e. von CHF 300'001 bis 700'000
-- f. über CHF 700'000
+- a. \* bis CHF 99'999
+- b. \* von CHF 100'000 bis 199'999
+- c. \* von CHF 200'000 bis 299'999
+- d. \* von CHF 300'000 bis 399'999
+- e. \* von CHF 400'000 bis 499'999
+- f. \* von CHF 500'000 bis 749'999
+- g. \* von CHF 750'000 bis 999'999
+- h. \* von CHF 1'000'000 bis 4'999'999
+- i. \* von CHF 5'000'000 bis 9'999'999
+- j. \* von CHF 10'000'000 bis 49'999'999
+- k. \* ab CHF 50'000'000
 
-<sup>2</sup> Sofern die abgerechnete Lohnsumme mehr als CHF 50'000 beträgt, werden anlässlich der Schlussabrechnung auf dem Verwaltungskostenbeitrag gemäss Absatz 1 folgende Rabatte gewährt:
+<sup>2</sup> … \*
 
-- a. bei 2 bis 4 Arbeitnehmenden
-- b. bei 5 bis 9 Arbeitnehmenden
-- c. bei 10 bis 14 Arbeitnehmenden
-- d. bei 15 bis 19 Arbeitnehmenden
-- e. bei mehr als 19 Arbeitnehmenden
-
-<sup>3</sup> Der Rabatt gemäss Absatz 2 wird nur gewährt, wenn der Arbeitgebende die Löhne elektronisch in der von der Ausgleichskasse vorgeschriebenen Form gemeldet und er seine Beiträge fristgerecht entrichtet hat.
+<sup>3</sup> … \*
 
 ###### § 7a \* Verwaltungskostenbeitrag der Selbständigerwerbenden
 
@@ -129,7 +128,7 @@ beschliesst:
 
 ###### § 7c \* Verwaltungskostenbeitrag der Arbeitnehmenden nicht beitragspflichtiger Arbeitgebender
 
-<sup>1</sup> Der Verwaltungskostenbeitrag der Arbeitnehmenden nicht beitragspflichtiger Arbeitgebender richtet sich nach § 7a.
+<sup>1</sup> Der Verwaltungskostenbeitrag der Arbeitnehmenden nicht beitragspflichtiger Arbeitgebender richtet sich nach § 7. \*
 
 ###### § 8 Gemeindezweigstellen
 
@@ -196,6 +195,21 @@ GS 31.888
 | 17.08.2010 | 01.01.2011 | § 7a | eingefügt | GS 37.187 |
 | 17.08.2010 | 01.01.2011 | § 7b | eingefügt | GS 37.187 |
 | 17.08.2010 | 01.01.2011 | § 7c | eingefügt | GS 37.187 |
+| 25.10.2016 | 01.01.2017 | § 7 Abs. 1 | geändert | GS 2016.055 |
+| 25.10.2016 | 01.01.2017 | § 7 Abs. 1, Bst. a. | geändert | GS 2016.055 |
+| 25.10.2016 | 01.01.2017 | § 7 Abs. 1, Bst. b. | geändert | GS 2016.055 |
+| 25.10.2016 | 01.01.2017 | § 7 Abs. 1, Bst. c. | geändert | GS 2016.055 |
+| 25.10.2016 | 01.01.2017 | § 7 Abs. 1, Bst. d. | geändert | GS 2016.055 |
+| 25.10.2016 | 01.01.2017 | § 7 Abs. 1, Bst. e. | geändert | GS 2016.055 |
+| 25.10.2016 | 01.01.2017 | § 7 Abs. 1, Bst. f. | geändert | GS 2016.055 |
+| 25.10.2016 | 01.01.2017 | § 7 Abs. 1, Bst. g. | eingefügt | GS 2016.055 |
+| 25.10.2016 | 01.01.2017 | § 7 Abs. 1, Bst. h. | eingefügt | GS 2016.055 |
+| 25.10.2016 | 01.01.2017 | § 7 Abs. 1, Bst. i. | eingefügt | GS 2016.055 |
+| 25.10.2016 | 01.01.2017 | § 7 Abs. 1, Bst. j. | eingefügt | GS 2016.055 |
+| 25.10.2016 | 01.01.2017 | § 7 Abs. 1, Bst. k. | eingefügt | GS 2016.055 |
+| 25.10.2016 | 01.01.2017 | § 7 Abs. 2 | aufgehoben | GS 2016.055 |
+| 25.10.2016 | 01.01.2017 | § 7 Abs. 3 | aufgehoben | GS 2016.055 |
+| 25.10.2016 | 01.01.2017 | § 7c Abs. 1 | geändert | GS 2016.055 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -213,9 +227,24 @@ GS 31.888
 | § 6 Abs. 1 | 20.04.2004 | 01.05.2004 | geändert | GS 35.91 |
 | § 6 Abs. 2 | 20.04.2004 | 01.05.2004 | geändert | GS 35.91 |
 | § 7 | 17.08.2010 | 01.01.2011 | totalrevidiert | GS 37.187 |
+| § 7 Abs. 1 | 25.10.2016 | 01.01.2017 | geändert | GS 2016.055 |
+| § 7 Abs. 1, Bst. a. | 25.10.2016 | 01.01.2017 | geändert | GS 2016.055 |
+| § 7 Abs. 1, Bst. b. | 25.10.2016 | 01.01.2017 | geändert | GS 2016.055 |
+| § 7 Abs. 1, Bst. c. | 25.10.2016 | 01.01.2017 | geändert | GS 2016.055 |
+| § 7 Abs. 1, Bst. d. | 25.10.2016 | 01.01.2017 | geändert | GS 2016.055 |
+| § 7 Abs. 1, Bst. e. | 25.10.2016 | 01.01.2017 | geändert | GS 2016.055 |
+| § 7 Abs. 1, Bst. f. | 25.10.2016 | 01.01.2017 | geändert | GS 2016.055 |
+| § 7 Abs. 1, Bst. g. | 25.10.2016 | 01.01.2017 | eingefügt | GS 2016.055 |
+| § 7 Abs. 1, Bst. h. | 25.10.2016 | 01.01.2017 | eingefügt | GS 2016.055 |
+| § 7 Abs. 1, Bst. i. | 25.10.2016 | 01.01.2017 | eingefügt | GS 2016.055 |
+| § 7 Abs. 1, Bst. j. | 25.10.2016 | 01.01.2017 | eingefügt | GS 2016.055 |
+| § 7 Abs. 1, Bst. k. | 25.10.2016 | 01.01.2017 | eingefügt | GS 2016.055 |
+| § 7 Abs. 2 | 25.10.2016 | 01.01.2017 | aufgehoben | GS 2016.055 |
+| § 7 Abs. 3 | 25.10.2016 | 01.01.2017 | aufgehoben | GS 2016.055 |
 | § 7a | 17.08.2010 | 01.01.2011 | eingefügt | GS 37.187 |
 | § 7b | 17.08.2010 | 01.01.2011 | eingefügt | GS 37.187 |
 | § 7c | 17.08.2010 | 01.01.2011 | eingefügt | GS 37.187 |
+| § 7c Abs. 1 | 25.10.2016 | 01.01.2017 | geändert | GS 2016.055 |
 | § 8 Abs. 1 | 20.04.2004 | 01.05.2004 | geändert | GS 35.91 |
 | § 8 Abs. 1 | 20.04.2004 | 01.05.2004 | geändert | GS 35.91 |
 
