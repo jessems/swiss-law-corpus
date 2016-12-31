@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "164.200"
 title: "Verordnung über die Ausrichtung von Anerkennungsprämien an die Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/164.200/versions/3250/show_as_json"
+version: "2017-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/164.200/versions/3913/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2850"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Ausrichtung von Anerkennungsprämien an die Mitarbeiterinne
 
 (Anerkennungsprämien-Verordnung)
 
-Vom 9. Dezember 1997 (Stand 1. Juli 2007)
+Vom 9. Dezember 1997 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Basel-Stadt
 
@@ -71,7 +71,7 @@ beschliesst:
 
 ###### § 10 \* Verfügbare Mittel
 
-<sup>1</sup> Für die Anerkennungsprämie wird jährlich ein Betrag von 1,2 Promille der Lohnsumme inkl. Arbeitgeber-Sozialbeiträge für die Departemente und Direktionen im Budget eingestellt.
+<sup>1</sup> Für die Anerkennungsprämie wird jährlich ein Betrag von 1 Promille der Lohnsumme inkl. Arbeitgeber-Sozialbeiträge für die Departemente und Direktionen im Budget eingestellt. \*
 
 <sup>2</sup> Der zur Verfügung gestellte Betrag darf nur für Anerkennungsprämien verwendet werden.
 
@@ -101,6 +101,7 @@ KB 17.12.1997
 | 20.03.2007 | 01.07.2007 | § 10 | totalrevidiert | - |
 | 20.03.2007 | 01.07.2007 | § 11 | totalrevidiert | - |
 | 20.03.2007 | 01.07.2007 | § 12 | aufgehoben | - |
+| 23.08.2016 | 01.01.2017 | § 10 Abs. 1 | geändert | KB 27.08.2016 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -112,5 +113,6 @@ KB 17.12.1997
 | § 8 | 20.03.2007 | 01.07.2007 | totalrevidiert | - |
 | § 9 | 20.03.2007 | 01.07.2007 | totalrevidiert | - |
 | § 10 | 20.03.2007 | 01.07.2007 | totalrevidiert | - |
+| § 10 Abs. 1 | 23.08.2016 | 01.01.2017 | geändert | KB 27.08.2016 |
 | § 11 | 20.03.2007 | 01.07.2007 | totalrevidiert | - |
 | § 12 | 20.03.2007 | 01.07.2007 | aufgehoben | - |
