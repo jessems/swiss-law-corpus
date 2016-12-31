@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "923.250"
 title: "Decreto esecutivo concernente le zone di protezione pesca 2013-2018"
 lang: "it"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/109273/it"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/109277/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20538"
 format: "pdf"
 ---
 
-8.5.2.2
+923.250
+
 Decreto esecutivo
 concernente le zone di protezione pesca 2013-2018
 (del 24 ottobre 2012)
@@ -39,49 +40,52 @@ Verzasca.
 8. Laghetto del Demanio dello Stato a Gudo.
 9. Riale di Gorduno: dalla confluenza con il fiume Ticino alla prima cascata a monte della
 piscicoltura.
-10. Fiume Moesa a Lumino: dall’attraversamento della linea elettrica a monte del ponte di
-Lumino (pilone in sponda destra) fino al confine del Cantone dei Grigioni.
-11. Canale di scarico della Centrale elettrica di Biasca: il divieto è esteso a tutto il canale.
-12. Roggia di Semione: dalla confluenza con il fiume Brenno a Loderio al ponte della Ganna a
+10.Fiume Moesa a Lumino: dal secondo pilone della linea elettrica in sponda destra a monte
+del riale Grande a Lumino fino al confine del Cantone dei Grigioni.1
+11.Canale di scarico della Centrale elettrica di Biasca: il divieto è esteso a tutto il canale.
+12.Roggia di Semione: dalla confluenza con il fiume Brenno a Loderio al ponte della Ganna a
 Malvaglia/Ludiano.
-13. Fiume Brenno: dal Ponte del Satro poco a monte di Dongio al ponte delle terme di
+13.Fiume Brenno: dal Ponte del Satro poco a monte di Dongio al ponte delle terme di
 Acquarossa; nonché l’affluente in sponda destra presso la piscicoltura, dalla confluenza
 col Brenno al ponte Scaradra sulla strada per Corzoneso.
-14. Fiume Brenno: dalla prima ansa del fiume salendo dal ponte per Loderio fino all’inizio della
+14.Fiume Brenno: dalla prima ansa del fiume salendo dal ponte per Loderio fino all’inizio della
 tratta arginata (sponda sinistra), nonché nell’affluente Legiuna dalla confluenza col Brenno
 fino alla prima briglia.
-15. Canale di scarico della Centrale Nuova Biaschina in Personico: il tratto di canale cintato.
-16. Roggia di Lavorgo: la roggia del Consorzio della campagna di Lavorgo.
-17. Fiume Ticino a Faido: dalla zona bersagli (bütt) dello stand di tiro a Chiggiogna al viadotto
+15.Canale di scarico della Centrale Nuova Biaschina in Personico: il tratto di canale cintato.
+16.Roggia di Lavorgo: la roggia del Consorzio della campagna di Lavorgo.
+17.Fiume Ticino a Faido: dalla zona bersagli (bütt) dello stand di tiro a Chiggiogna al viadotto
 autostradale sul fiume Ticino a Faido, compresi gli affluenti in sponda destra dal fiume fino
 ai piedi della roccia.
-18. Roggia delle tre cappelle ad Ambrì: dalla confluenza con il Rio Secco all’inizio della roggia
+18.Roggia delle tre cappelle ad Ambrì: dalla confluenza con il Rio Secco all’inizio della roggia
 (sbocco della tubazione).
-19. Rio Secco ad Ambrì e affluenti laterali: dalla vecchia strada per Quinto fino al ponte della
+19.Rio Secco ad Ambrì e affluenti laterali: dalla vecchia strada per Quinto fino al ponte della
 strada agricola nei pressi della ferrovia in località La Bassa.
-20. Roggia che alimenta e fiancheggia lo stabilimento cantonale di piscicoltura di Rodi: tratta
+20.Roggia che alimenta e fiancheggia lo stabilimento cantonale di piscicoltura di Rodi: tratta
 compresa tra la stradina del percorso vita fino alla strada cantonale.
-21. Fiume Ticino ad Airolo: dal ponte di accesso allo stand di tiro in zona Isera alla confluenza
+21.Fiume Ticino ad Airolo: dal ponte di accesso allo stand di tiro in zona Isera alla confluenza
 del riale Foss.
-22. Riale Murinascia di Cadagno: il tratto compreso fra il lago Cadagno e la strada mulattiera
+22.Riale Murinascia di Cadagno: il tratto compreso fra il lago Cadagno e la strada mulattiera
 per Campo, sulla riva del lago Ritom.
-23. Riale Franscinone: dal ponte che conduce alla centrale elettrica di Massagno al punto
-estremo nord della cinta del Penitenziario.
-
 1
 
+Numero modificato dal DE 15.11.2016; in vigore dal 1.1.2017 - BU 2016, 474.
+1
+
+923.250
+
 b)
-1.
 
 c)
 
 d)
 
-24. Riale Scairolo a Barbengo: dalla foce a Figino al ponte di Cadepiano.
-25. Fiume Laveggio a Riva S. Vitale: il tratto compreso fra la foce e il ponte della cantonale
+23.Riale Franscinone: dal ponte che conduce alla centrale elettrica di Massagno al punto
+estremo nord della cinta del Penitenziario.
+24.Riale Scairolo a Barbengo: dalla foce a Figino al ponte di Cadepiano.
+25.Fiume Laveggio a Riva S. Vitale: il tratto compreso fra la foce e il ponte della cantonale
 per Capolago.
 Zone di protezione permanenti nei laghi Verbano e Ceresio:
-Lago Verbano:
+1. Lago Verbano:
 A) ai sensi dell’art. 6 della Convenzione tra la Confederazione Svizzera e la Repubblica
 Italiana per la pesca nelle acque italo-svizzere, la pesca è vietata alle foci dei fiumi
 Maggia, Ticino (all’interno della zona delimitata a lago dalle boe di segnalazione, nonché
@@ -109,15 +113,17 @@ divieto e all’esterno della stessa per una fascia di 10 m;
 Lugano-Ponte Tresa.
 Zone di protezione temporanee nei laghi Verbano e Ceresio. Nelle seguenti zone qualsiasi
 tipo di pesca è vietato nel periodo di protezione del lucioperca (1° aprile-31 maggio).
-Lago Verbano:
-1. All’interno della fascia di lago di 250 m attorno alle isole di Brissago.
-Lago Ceresio:
-1. Golfo di Lugano: dalla foce del Cassarate fino alla fontana a lago di Paradiso, per
+1. Lago Verbano:
+A) All’interno della fascia di lago di 250 m attorno alle isole di Brissago.
+B) Golfo di Locarno: dal limite della zona di protezione permanente della foce del fiume
+Maggia fino al trampolino del lido di Locarno, per un’estensione di 100 m dalla riva.
+2. Lago Ceresio:
+A) Golfo di Lugano: dalla foce del Cassarate fino alla fontana a lago di Paradiso, per
 un’estensione di 80 m dalla riva.
-2. Golfo di Agno: dal limite della zona di divieto di pesca con reti in località Cosliva fino alla
+B) Golfo di Agno: dal limite della zona di divieto di pesca con reti in località Cosliva fino alla
 foce del Vecchio Vedeggio (compresa) per un’estensione di 100 m dalla riva.
-3. Capolago: l’area definita dalla riva e dalla linea ideale tra la punta del lido di Riva S. Vitale
-e l’imbarcadero della società di Navigazione a Capolago.
+C) Capolago: l’area definita dalla riva e dalla linea ideale tra la punta del lido di Riva S. Vitale
+e l’imbarcadero della società di Navigazione a Capolago.2
 Zone di divieto permanenti di pesca con reti:
 1. Golfo di Agno: dalla darsena Vigotti a Magliaso in linea retta alla proprietà dello Stato in
 territorio di Montagnola, località Cosliva.
@@ -132,10 +138,18 @@ Locarno.
 Art. 2
 Le zone di protezione permanenti sono di regola segnalate mediante cartelli indicatori
 e/o boe. Le zone di protezione temporanee non sono segnalate sul terreno.
+
+2
+
+2
+
+Lett. modificata dal DE 26.10.2016; in vigore dal 1.1.2017 - BU 2016, 427.
+
+923.250
 Art. 3
 Il presente decreto è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi
 del Cantone Ticino ed entra in vigore il 1° gennaio 2013.
 
 Pubblicato nel BU 2012, 495.
 
-2
+3
