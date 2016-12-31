@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "911.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/911.1/versions/1812/show_as_json"
+version: "2017-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/911.1/versions/2186/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16181"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz<br>zum Schweizerischen Zivilgesetzbuch
 
 (EG-ZGB)
 
-vom 03.07.1911 (Stand 01.01.2015)
+vom 03.07.1911 (Stand 01.01.2017)
 
 Der Grosse Rat des Kantons St.Gallen,
 
@@ -79,25 +79,25 @@ verordnet als Gesetz:[^4]
 - a) im Familienrecht:
   -  ZGB 259 Abs. 2 Ziff. 3, 260a (Anfechtung der Anerkennung).
 
-###### Art. 7\* VI. Zuständigkeit des Amtsnotariates
+###### Art. 7\* VI. Zuständigkeit des Amtsnotariates und des Handelsregisters\*
 
 <sup>1</sup> Das Amtsnotariat ist in folgenden Fällen zuständig:[^10]
 
 - a)\* im Familienrecht:
-  -  ZGB 361 Abs. 1 (Errichtung von öffentlichen Vorsorgeaufträgen),
+  -  …
   -  ZGB 361 Abs. 3 (Entgegennahme und Hinterlegung von Vorsorgeaufträgen);
 - b) im Erbrecht:
   -  ZGB 490 Abs. 1 und 3 (Anordnung und Aufnahme des Inventars bei Nacherbeneinsetzung und Anordnung der Erbschaftsverwaltung),
-  -  ZGB 499, EG 78, 79 (Errichtung und Entgegennahme von öffentlichen letztwilligen Verfügungen),
+  -  ZGB 504, EG 78, 79 (Entgegennahme von öffentlichen letztwilligen Verfügungen),
   -  ZGB 505 Abs. 2 (Entgegennahme von eigenhändigen letztwilligen Verfügungen),
   -  ZGB 507, EG 81 (Entgegennahme mündlicher letztwilliger Verfügungen vom Einzelrichter),
-  -  ZGB 512, EG 78, 79 (Errichtung und Entgegennahme von Erbverträgen),
+  -  ZGB 504, EG 78, 79 (Entgegennahme von Erbverträgen),
   -  ZGB 517 Abs. 2 (Mitteilung des Auftrags zur Vollstreckung einer letztwilligen Verfügung),
   -  ZGB 551 Abs. 1 (Anordnung und Durchführung von Massregeln zur Sicherung des Erbgangs im Allgemeinen),
   -  ZGB 552, EG 83 (Anordnung und Durchführung der Siegelung),
   -  ZGB 553 (Anordnung und Aufnahme des Inventars),
   -  ZGB [554]], 555 (Anordnung und allenfalls Durchführung der Erbschaftsverwaltung, Erbenruf),
-  -  ZGB 556 bis 559 (Eröffnung der letztwilligen Verfügungen und der Erbverträge),
+  -  ZGB 556 bis 559 (Eröffnung der letztwilligen Verfügungen und der Erbverträge, Ausstellung einer Erbbescheinigung),
   -  ZGB 570 (Entgegennahme der Ausschlagung der Erbschaft),
   -  ZGB 574, 575 (Mitteilung über die Ausschlagung der Erbschaft),
   -  ZGB 576 (Fristverlängerung für Annahme oder Ausschlagung der Erbschaft),
@@ -111,6 +111,14 @@ verordnet als Gesetz:[^4]
   -  ZGB 612 Abs. 3 (Entscheidung über die Art der Versteigerung),
   -  ZGB 613 Abs. 3 (Entscheidung über Veräusserung oder Zuweisung von unteilbaren Sachen, Familienschriften usw.),
   -  ZGB 618 (Bestellung von Sachverständigen für das Schätzungsverfahren).
+- c)\* im Obligationenrecht:
+  -  OR 1035 (Wechselnotariat, Protest).
+
+<sup>2</sup> Das Handelsregister ist in folgenden Fällen zuständig:\*
+
+- a) im Obligationenrecht:
+  -  OR 927 (Führen des Handelsregisters).
+- b) Aufgaben, die dem Handelsregister durch die besondere Gesetzgebung des Bundes übertragen werden.
 
 ###### Art. 7<sup>bis</sup>\* VI<sup>bis</sup>. Zuständigkeit des Departementes
 
@@ -161,9 +169,7 @@ verordnet als Gesetz:[^4]
 
 <sup>1</sup> Die im öffentlichen Interesse liegende Vollziehung einer Auflage bei einer Schenkung nach Art. 246 Abs. 2 OR kann von der Verwaltungsbehörde der betreffenden Gemeinde verlangt werden; erstreckt sich das Interesse über das Gebiet einer politischen Gemeinde hinaus, so ist die Regierung zuständig.
 
-###### Art. 10 IX. Wechselnotar
-
-<sup>1</sup> Für jede politische Gemeinde wird vom Gemeinderat auf Amtsdauer als amtliche Urkundsperson nach Art. 1035 OR ein Wechselnotar ernannt, dem die in Titel XXXIII Abschnitt 4, 5 und 6 OR genannten Aufgaben zukommen.
+###### Art. 10\* …
 
 ###### Art. 11\* X. Verfahren und Rechtsschutz 1. Grundsatz
 
@@ -192,16 +198,16 @@ verordnet als Gesetz:[^4]
 <sup>1</sup> Für die öffentliche Beurkundung ist zuständig:
 
 - a) das Amtsnotariat in allen Fällen sowohl im nationalen als auch im internationalen Verhältnis, ausgenommen Beurkundungen, für die der Grundbuchverwalter zuständig ist. Die Urkundsperson wird in der Urkunde mit «Amtsnotar» bezeichnet.
-- b) der im Register der Notare eingetragene Rechtsanwalt in allen Fällen sowohl im nationalen als auch im internationalen Verhältnis, ausgenommen:
-  -  Beurkundungen, für die der Grundbuchverwalter zuständig ist;
-  -  Errichtung des Inventars über Vermögenswerte (Art. 195a ZGB);
-  -  Errichtung des Inventars über Eigengut (alt Art. 197 ZGB);
-  -  Aufnahme des Inventars über Gegenstände der Nutzniessung (Art. 763 ZGB).
+- b)\* der im Register der Notare eingetragene Rechtsanwalt in allen Fällen sowohl im nationalen als auch im internationalen Verhältnis, ausgenommen Beurkundungen, für die der Grundbuchverwalter zuständig ist.
+  -  …
+  -  …
+  -  …
+  -  …
 - c) der Grundbuchverwalter in Grundbuchsachen einschliesslich Ersatz der Unterschrift, ausgenommen im internationalen Verhältnis;
 - d) der Handelsregisterführer in Handelsregistersachen und für Beschlüsse von Gläubigerversammlungen bei Anleihensobligationen;
 - e) der Gemeindepräsident für den Ersatz der Unterschrift.
 
-<sup>2</sup> Das Amtsnotariat, der im Register der Notare eingetragene Rechtsanwalt und der Handelsregisterführer sind im ganzen Kantonsgebiet zuständig. Der Grundbuchverwalter ist im Grundbuchkreis und der Gemeindepräsident im Gemeindegebiet zuständig.
+<sup>2</sup> Das Amtsnotariat, das Handelsregister und der im Register der Notare eingetragene Rechtsanwalt sind im ganzen Kantonsgebiet zuständig. Der Grundbuchverwalter ist im Grundbuchkreis und der Gemeindepräsident im Gemeindegebiet zuständig.\*
 
 ###### Art. 15<sup>bis</sup>\* 1<sup>bis</sup>. nicht vorgeschriebene Beurkundung
 
@@ -371,8 +377,10 @@ verordnet als Gesetz:[^4]
 
 <sup>1</sup> Es sind zuständig:
 
-- a) für die Beglaubigung der Echtheit von Unterschriften, Handzeichen, Kopien, Abschriften, Kalenderdaten und anderen Dokumenten sowie für die Ausstellung von amtlichen Zeugnissen und Bescheinigungen die Staatskanzlei, das Amtsnotariat, der Gemeindepräsident, der Gemeinderatsschreiber, der Grundbuchverwalter in Grundbuchsachen sowie der Handelsregisterführer in Handelsregistersachen;
+- a)\* für die Beglaubigung der Echtheit von Unterschriften, Handzeichen, Kopien, Abschriften, Kalenderdaten und anderen Dokumenten sowie für die Ausstellung von amtlichen Zeugnissen und Bescheinigungen die Staatskanzlei, das Amtsnotariat, das Handelsregister, der Gemeindepräsident, der Gemeinderatsschreiber sowie der Grundbuchverwalter in Grundbuchsachen;
 - b) für die Beglaubigung der Echtheit von Unterschriften, Handzeichen, Kopien, Abschriften, Kalenderdaten und anderen Dokumenten der Inhaber eines Anwaltspatents eines Kantons oder eines Staates, der Mitglied der Europäischen Union oder der Europäischen Freihandelsassoziation ist, und der Rechtsagent, wenn sie Wohn- oder Geschäftssitz im Kanton haben.
+
+<sup>2</sup> Urkundspersonen nach Art. 15 dieses Erlasses können die Übereinstimmung der von ihnen erstellten elektronischen Kopien mit dem auf Papier erstellten Originaldokument sowie die Echtheit von Unterschriften elektronisch beglaubigen.\*
 
 ###### Art. 35<sup>quater</sup>\* Verfahren
 
@@ -709,23 +717,51 @@ verordnet als Gesetz:[^4]
 
 <sup>2</sup> Andere Gruben und Wassergräben von mehr als fünfundvierzig Zentimeter Tiefe sind in einer Entfernung anzubringen, welche wenigstens dem Dritteil der Tiefe gleichkommt und mindestens dreissig Zentimeter beträgt.
 
-###### Art. 97 2. Bei toten Einfriedigungen (ZGB 686)
+###### Art. 97\* …
 
-<sup>1</sup> Bretterwände, tote Häge und nicht mehr als 45 Zentimeter hohe Mauereinfriedigungen dürfen bis an die Grenze reichen. Höhere Mauereinfriedigungen dürfen nur auf neun Zentimeter Entfernung von der Grenze angebracht werden.
+###### Art. 97<sup>bis</sup>\* 2. Bei toten Einfriedungen (ZGB 686)
 
-<sup>2</sup> Mauer- und Brettereinfriedigungen dürfen zudem die Höhe von einem Meter und achtzig Zentimeter nicht übersteigen.
+<sup>1</sup> Tote Einfriedungen bis zu einem Meter und achtzig Zentimeter Höhe können an der Grenze errichtet werden.
 
-###### Art. 98\* 3. Bei Anpflanzungen (ZGB 688)
+<sup>2</sup> Der Grenzabstand bei Einfriedungen, die eine Höhe von einem Meter und achtzig Zentimeter überschreiten, beträgt fünfzig Zentimeter plus die Mehrhöhe, jedoch höchstens zwei Meter bei licht- oder luftdurchlässigen Einfriedungen und höchstens drei Meter bei massiven Einfriedungen.
 
-<sup>1</sup> Lebhäge sollen wenigstens fünfundvierzig Zentimeter von der Grenzlinie angepflanzt und alljährlich gestutzt werden; sie dürfen nicht mehr als die Höhe von einem Meter und zwanzig Zentimeter erreichen.
+###### Art. 98\* …
 
-<sup>2</sup> Wildlinge dürfen bei Rebgeländen nur auf wenigstens neun Meter, anderwärts nur auf wenigstens sechs Meter Entfernung von der Grenzlinie belassen oder bepflanzt werden.
+###### Art. 98<sup>bis</sup>\* 3. Bei Pflanzen (ZGB 688) a) allgemein
 
-<sup>3</sup> Zierbäume und Gesträuche in Gärten und Parkanlagen sowie Zwergobstbäume, letztere ohne Rücksicht auf die Kulturart ihres Standorts, sollen wenigstens fünfundvierzig Zentimeter von der Grenzlinie angepflanzt werden. Sie sind, wenn sie näher als einen Meter und fünfzig Zentimeter von der Grenzlinie gepflanzt werden, auf die Höhe von zwei Meter und vierzig Zentimeter zu beschränken.
+<sup>1</sup> Für Pflanzen gelten folgende Grenzabstände:
 
-<sup>4</sup> Hochstämmige Bäume, die nicht zu den Obstbäumen gehören, sowie Nussbäume sind in einer Entfernung von sechs Meter, hochstämmige Obstbäume in einer Entfernung von vier Meter und fünfzig Zentimeter, Obstbaum-Halbhochstämme in einer Entfernung von drei Meter von der Grenze zu pflanzen. Besteht das angrenzende Land aus Reben, so soll der Grenzabstand für hochstämmige Bäume, die nicht Obstbäume sind, sowie für Nussbäume neun Meter, für hochstämmige Obstbäume sechs Meter, für Obstbaum-Halbhochstämme vier Meter betragen.
+- a) sechs Meter für hochstämmige Bäume, die nicht zu den Obstbäumen gehören, sowie Nuss- und Kastanienbäume;
+- b) vier Meter für hochstämmige Obstbäume;
+- c) die Hälfte ihrer Höhe für die übrigen Bäume und Sträucher, jedoch höchstens sechs Meter.
 
-<sup>5</sup> Wenn ein Waldbestand geschlagen wird, dessen Bäume weniger als sechs Meter oder, falls das angrenzende Land aus Reben besteht, weniger als neun Meter von der Grenze entfernt sind, so kann die betreffende Fläche innert fünf Jahren in den früheren Abständen wieder aufgeforstet werden.
+<sup>2</sup> Gegenüber Rebland betragen die Abstände nach Abs. 1 dieser Bestimmung das Anderthalbfache.
+
+<sup>3</sup> Wird eine Pflanze künstlich unter einem Meter und achtzig Zentimeter gehalten, gilt ein Grenzabstand von einem Meter.
+
+###### Art. 98<sup>ter</sup>\* b) Lebhäge
+
+<sup>1</sup> Für Lebhäge gilt ein Grenzabstand von fünfzig Zentimetern. Ist ein Lebhag höher als einen Meter und achtzig Zentimeter, beträgt der Grenzabstand fünfzig Zentimeter zuzüglich die Mehrhöhe.
+
+<sup>2</sup> Lebhäge dürfen nicht höher als drei Meter sein.
+
+###### Art. 98<sup>quater</sup>\* c) Wald
+
+<sup>1</sup> Wird ein Waldbestand geschlagen, dessen Bäume die vorgeschriebenen Abstände nicht einhalten, kann die betreffende Fläche innert fünf Jahren unter Einhaltung der bisherigen Abstände wieder aufgeforstet werden.
+
+<sup>2</sup> Kein Grenzabstand ist erforderlich zwischen zwei bewaldeten Grundstücken.
+
+###### Art. 98<sup>quinquies</sup>\* 4. Messweise
+
+<sup>1</sup> Der Grenzabstand bemisst sich bei Einfriedungen ab ihrem grenznächsten Punkt in waagrechter Linie bis zur Grenze.
+
+<sup>2</sup> Der Grenzabstand bemisst sich bei Pflanzen ab ihrer Mitte an der Erdoberfläche in waagrechter Linie bis zur Grenze.
+
+<sup>3</sup> Bei der Bemessung der Höhe von Pflanzen und Einfriedungen gilt als massgebendes Terrain der natürliche oder, wenn dieser nicht mehr festgestellt werden kann, der bewilligte Geländeverlauf.
+
+###### Art. 98<sup>sexies</sup>\* 5. Unverjährbarkeit
+
+<sup>1</sup> Verletzungen von Grenzabständen und Höhenbeschränkungen nach Art. 96, Art. 97bis, Art. 98bis und Art. 98ter dieses Erlasses können jederzeit geltend gemacht werden.
 
 ###### Art. 99\* …
 
@@ -787,31 +823,43 @@ verordnet als Gesetz:[^4]
 
 <sup>6</sup> ...\*
 
-###### Art. 112\* IX. Inanspruchnahme nachbarlichen Bodens (ZGB 695)
+###### Art. 112\* …
 
-<sup>1</sup> Steht eine Baute auf oder nahe der nachbarlichen Grenze, so darf zur Ermöglichung von Ausbesserungsarbeiten der für den Bestand des Gerüstes benötigte nachbarliche Boden in Anspruch genommen werden.
+###### Art. 112<sup>bis</sup>\* IX. Inanspruchnahme eines nachbarlichen Grundstücks (ZGB 695) 1. Bauten und Anlagen
 
-<sup>2</sup> Sind Bauten oder Anlagen an der Grenze zulässig, so darf unbebauter nachbarlicher Boden in Anspruch genommen werden, wenn anders der Bau nicht oder nur mit unverhältnismässigen Kosten möglich wäre.
+<sup>1</sup> Ein nachbarliches Grundstück kann betreten und vorübergehend benutzt werden, soweit die Inanspruchnahme für Erstellung, Änderung oder Unterhalt von Bauten, Anlagen, Ausrüstungen und Ausstattungen erforderlich ist und auf andere Weise die Erstellung, Änderung oder Unterhalt nicht oder nur mit unverhältnismässigen Kosten möglich wären.
 
-<sup>3</sup> Dieses Recht erstreckt sich jedoch nur auf einen Bodenstreifen von höchstens einem Meter fünfzig Zentimeter Breite.
+<sup>2</sup> Wer das nachbarliche Grundstück in Anspruch nehmen will:
 
-<sup>4</sup> Allfällig entstehender Schaden ist zu vergüten.
+- a) holt vorgängig die Zustimmung des betroffenen Nachbarn oder eine richterliche Ermächtigung zur Inanspruchnahme ein;
+- b) übt die Inanspruchnahme möglichst schonend aus;
+- c) vergütet dem Betroffenen den Schaden und den Nutzungsausfall, die durch die Inanspruchnahme entstehen. Der betroffene Nachbar kann eine Sicherheitsleistung vor der Inanspruchnahme verlangen.
 
-<sup>5</sup> Öffentlich-rechtliche Bestimmungen über die Benützung des öffentlichen Grundes bleiben vorbehalten.
+<sup>3</sup> Öffentlich-rechtliche Bestimmungen über die Benützung des öffentlichen Grunds bleiben vorbehalten.
+
+###### Art. 112<sup>ter</sup>\* 2. Einfriedungen und Pflanzen
+
+<sup>1</sup> Ein nachbarliches Grundstück kann betreten und vorübergehend benutzt werden, soweit die Inanspruchnahme zur Errichtung oder Ausbesserung von Einfriedungen sowie zur Pflege der Pflanzen erforderlich ist.
+
+<sup>2</sup> Wer das nachbarliche Grundstück in Anspruch nehmen will:
+
+- a) teilt dies dem betroffenen Nachbarn vorgängig mit;
+- b) übt die Inanspruchnahme möglichst schonend aus;
+- c) vergütet dem Betroffenen die Kosten, die durch die Inanspruchnahme entstehen.
 
 ###### Art. 113 X. Wegrechte (ZGB 695)
 
 <sup>1</sup> Für Art und Umfang der Ausübung von Rechten auf Tränkewege, Winterwege, Riesen, Reisten, Recken und dergleichen sind bestehende örtliche Übungen massgebend.
 
-###### Art. 114 XI. Einfriedigung (ZGB 697) 1. Pflicht
+###### Art. 114 XI. Einfriedung (ZGB 697) 1. Pflicht\*
 
-<sup>1</sup> Wo auf aneinander grenzenden Grundstücken beidseitiger Weidebetrieb stattfindet, kann jeder Anstösser die Einfriedigung auf Kosten beider Teile verlangen.
+<sup>1</sup> Wo auf aneinander grenzenden Grundstücken beidseitiger Weidebetrieb stattfindet, kann jeder Anstösser die Einfriedung auf Kosten beider Teile verlangen.\*
 
-<sup>2</sup> Mangels anderer Vereinbarung wird die Einfriedigung auf die Grenze gesetzt.
+<sup>2</sup> Mangels anderer Vereinbarung wird die Einfriedung auf die Grenze gesetzt.\*
 
-<sup>3</sup> Jeder Anstösser hat eine entsprechende Strecke der Einfriedigung zu erstellen und zu unterhalten.
+<sup>3</sup> Jeder Anstösser hat eine entsprechende Strecke der Einfriedung zu erstellen und zu unterhalten.\*
 
-<sup>4</sup> Sind Grundstücke mit Weidebetrieb durch Fusswege oder Güterwege voneinander getrennt, so besteht ohne besondere Vereinbarung keine Einfriedigungspflicht.
+<sup>4</sup> Sind Grundstücke mit Weidebetrieb durch Fusswege oder Güterwege voneinander getrennt, so besteht ohne besondere Vereinbarung keine Einfriedungspflicht.\*
 
 ###### Art. 115\* …
 
@@ -833,7 +881,7 @@ verordnet als Gesetz:[^4]
 
 ###### Art. 117<sup>quater</sup>\* XIII<sup>bis</sup>. Offenhalten von Skigelände (ZGB 702) 1. Massnahmen
 
-<sup>1</sup> Der Gemeinderat kann verfügen, dass Einfriedigungen, welche die Ausübung des Skisportes erschweren, durch die Besitzer vorübergehend weggenommen werden. Die Kosten für das Wegnehmen und Wiederaufstellen trägt die politische Gemeinde.
+<sup>1</sup> Der Gemeinderat kann verfügen, dass Einfriedungen, welche die Ausübung des Skisportes erschweren, durch die Besitzer vorübergehend weggenommen werden. Die Kosten für das Wegnehmen und Wiederaufstellen trägt die politische Gemeinde.\*
 
 <sup>2</sup> Der Gemeinderat kann Besitzer von Grundstücken verpflichten, Handlungen zu unterlassen, welche die Ausübung des Skisportes erheblich erschweren oder verunmöglichen. Erleidet ein Besitzer dadurch Schaden, so ist dieser von der politischen Gemeinde zu ersetzen.
 
@@ -1137,6 +1185,12 @@ verordnet als Gesetz:[^4]
 
 <sup>1</sup> Alle dem Schweizerischen Zivilgesetzbuche oder dem gegenwärtigen Gesetze widersprechenden Bestimmungen bestehender Gesetze und Verordnungen sowie die auf Grund solcher erlassenen Kreisschreiben, Beschlüsse, Bekanntmachungen, örtlichen Reglemente usw. sind aufgehoben, insbesondere:[^83]
 
+###### Art. 196\* Übergangsbestimmung des XII. Nachtrags vom 9. August 2016
+
+<sup>1</sup> Die bei Vollzugsbeginn dieses Erlasses bestehenden Pflanzen und Einfriedungen können nach bisherigem Recht beibehalten werden. Ausgenommen sind Lebhäge, die höher als drei Meter sind.
+
+<sup>2</sup> Der Ersatz bestehender Pflanzen und Einfriedungen richtet sich nach neuem Recht.
+
 nGS GS 17, 429
 
 # \* Änderungstabelle - Nach Bestimmung
@@ -1153,14 +1207,22 @@ nGS GS 17, 429
 | Art. 6 | geändert | 35–49 | 01.06.2000 | *keine Angabe* |
 | Art. 7 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 7 | geändert | 47–149 | 24.04.2012 | 01.01.2013 |
+| Art. 7 | Artikeltitel geändert | 2016-099 | 28.06.2016 | 01.01.2017 |
 | Art. 7, Abs. 1, a) | geändert | 2015-017 | 18.11.2014 | 01.01.2015 |
 | Art. 7, Abs. 1, a), 1. | geändert | 2015-017 | 18.11.2014 | 01.01.2015 |
+| Art. 7, Abs. 1, a), 1. | aufgehoben | 2016-099 | 28.06.2016 | 01.01.2017 |
 | Art. 7, Abs. 1, a), 2. | eingefügt | 2015-017 | 18.11.2014 | 01.01.2015 |
+| Art. 7, Abs. 1, b), 2. | geändert | 2016-099 | 28.06.2016 | 01.01.2017 |
+| Art. 7, Abs. 1, b), 5. | geändert | 2016-099 | 28.06.2016 | 01.01.2017 |
+| Art. 7, Abs. 1, b), 11. | geändert | 2016-099 | 28.06.2016 | 01.01.2017 |
+| Art. 7, Abs. 1, c) | eingefügt | 2016-099 | 28.06.2016 | 01.01.2017 |
+| Art. 7, Abs. 2 | eingefügt | 2016-099 | 28.06.2016 | 01.01.2017 |
 | Art. 7<sup>bis</sup> | geändert | 42–55 | 23.01.2007 | *keine Angabe* |
 | Art. 7<sup>bis</sup> | geändert | 47–149 | 24.04.2012 | 01.01.2013 |
 | Art. 8 | geändert | 39–63 | 01.04.2004 | *keine Angabe* |
 | Art. 8<sup>bis</sup> | eingefügt | 47–149 | 24.04.2012 | 01.01.2013 |
 | Art. 9 | geändert | 31–53 | 11.01.1996 | *keine Angabe* |
+| Art. 10 | aufgehoben | 2016-099 | 28.06.2016 | 01.01.2017 |
 | Art. 11 | geändert | 9, 671 | 20.06.1974 | *keine Angabe* |
 | Art. 11 | geändert | 47–149 | 24.04.2012 | 01.01.2013 |
 | Art. 12 | geändert | 47–58 | 31.01.2012 | *keine Angabe* |
@@ -1170,6 +1232,12 @@ nGS GS 17, 429
 | Art. 14 | aufgehoben | 26–39 | 20.09.1990 | *keine Angabe* |
 | Gliederungstitel 1.3. | geändert | 26–39 | 20.09.1990 | *keine Angabe* |
 | Art. 15 | geändert | 45–103 | 15.06.2010 | *keine Angabe* |
+| Art. 15, Abs. 1, b) | geändert | 2016-099 | 28.06.2016 | 01.01.2017 |
+| Art. 15, Abs. 1, b), 1. | aufgehoben | 2016-099 | 28.06.2016 | 01.01.2017 |
+| Art. 15, Abs. 1, b), 2. | aufgehoben | 2016-099 | 28.06.2016 | 01.01.2017 |
+| Art. 15, Abs. 1, b), 3. | aufgehoben | 2016-099 | 28.06.2016 | 01.01.2017 |
+| Art. 15, Abs. 1, b), 4. | aufgehoben | 2016-099 | 28.06.2016 | 01.01.2017 |
+| Art. 15, Abs. 2 | geändert | 2016-099 | 28.06.2016 | 01.01.2017 |
 | Art. 15<sup>bis</sup> | eingefügt | 39–63 | 01.04.2004 | *keine Angabe* |
 | Art. 16 | geändert | 42–55 | 23.01.2007 | *keine Angabe* |
 | Art. 17 | geändert | 39–63 | 01.04.2004 | *keine Angabe* |
@@ -1195,6 +1263,8 @@ nGS GS 17, 429
 | Art. 35<sup>bis</sup> | geändert | 39–63 | 01.04.2004 | *keine Angabe* |
 | Gliederungstitel 1.3<sup>bis</sup>. | eingefügt | 15–59 | 23.08.1979 | *keine Angabe* |
 | Art. 35<sup>ter</sup> | geändert | 39–63 | 01.04.2004 | *keine Angabe* |
+| Art. 35<sup>ter</sup>, Abs. 1, a) | geändert | 2016-099 | 28.06.2016 | 01.01.2017 |
+| Art. 35<sup>ter</sup>, Abs. 2 | eingefügt | 2016-099 | 28.06.2016 | 01.01.2017 |
 | Art. 35<sup>quater</sup> | eingefügt | 39–63 | 01.04.2004 | *keine Angabe* |
 | Art. 36 | geändert | 35–49 | 01.06.2000 | *keine Angabe* |
 | Art. 37, Abs. 2 | geändert | 13–5 | 05.01.1978 | *keine Angabe* |
@@ -1319,7 +1389,15 @@ nGS GS 17, 429
 | Art. 93 | aufgehoben | 26–39 | 20.09.1990 | *keine Angabe* |
 | Art. 94 | aufgehoben | 26–39 | 20.09.1990 | *keine Angabe* |
 | Art. 95 | aufgehoben | 26–39 | 20.09.1990 | *keine Angabe* |
+| Art. 97 | aufgehoben | 2016-100 | 09.08.2016 | 01.01.2017 |
+| Art. 97<sup>bis</sup> | eingefügt | 2016-100 | 09.08.2016 | 01.01.2017 |
 | Art. 98 | geändert | 47–58 | 31.01.2012 | *keine Angabe* |
+| Art. 98 | aufgehoben | 2016-100 | 09.08.2016 | 01.01.2017 |
+| Art. 98<sup>bis</sup> | eingefügt | 2016-100 | 09.08.2016 | 01.01.2017 |
+| Art. 98<sup>ter</sup> | eingefügt | 2016-100 | 09.08.2016 | 01.01.2017 |
+| Art. 98<sup>quater</sup> | eingefügt | 2016-100 | 09.08.2016 | 01.01.2017 |
+| Art. 98<sup>quinquies</sup> | eingefügt | 2016-100 | 09.08.2016 | 01.01.2017 |
+| Art. 98<sup>sexies</sup> | eingefügt | 2016-100 | 09.08.2016 | 01.01.2017 |
 | Art. 99 | aufgehoben | 8, 134 | 06.06.1972 | *keine Angabe* |
 | Art. 100 | aufgehoben | 8, 134 | 06.06.1972 | *keine Angabe* |
 | Art. 102 | aufgehoben | 47–58 | 31.01.2012 | *keine Angabe* |
@@ -1335,6 +1413,14 @@ nGS GS 17, 429
 | Art. 111, Abs. 4 | aufgehoben | 26–39 | 20.09.1990 | *keine Angabe* |
 | Art. 111, Abs. 6 | aufgehoben | 26–39 | 20.09.1990 | *keine Angabe* |
 | Art. 112 | geändert | 8, 134 | 06.06.1972 | *keine Angabe* |
+| Art. 112 | aufgehoben | 2016-100 | 09.08.2016 | 01.01.2017 |
+| Art. 112<sup>bis</sup> | eingefügt | 2016-100 | 09.08.2016 | 01.01.2017 |
+| Art. 112<sup>ter</sup> | eingefügt | 2016-100 | 09.08.2016 | 01.01.2017 |
+| Art. 114 | Artikeltitel geändert | 2016-100 | 09.08.2016 | 01.01.2017 |
+| Art. 114, Abs. 1 | geändert | 2016-100 | 09.08.2016 | 01.01.2017 |
+| Art. 114, Abs. 2 | geändert | 2016-100 | 09.08.2016 | 01.01.2017 |
+| Art. 114, Abs. 3 | geändert | 2016-100 | 09.08.2016 | 01.01.2017 |
+| Art. 114, Abs. 4 | geändert | 2016-100 | 09.08.2016 | 01.01.2017 |
 | Art. 115 | aufgehoben | 26–39 | 20.09.1990 | *keine Angabe* |
 | Art. 117 | geändert | 1, 143 | 23.12.1957 | *keine Angabe* |
 | Art. 117, Abs. 2 | aufgehoben | 8, 134 | 06.06.1972 | *keine Angabe* |
@@ -1344,6 +1430,7 @@ nGS GS 17, 429
 | Art. 117<sup>ter</sup> | eingefügt | 1, 143 | 23.12.1957 | *keine Angabe* |
 | Art. 117<sup>ter</sup> | aufgehoben | 8, 134 | 06.06.1972 | *keine Angabe* |
 | Art. 117<sup>quater</sup> | eingefügt | 5, 416 | 18.06.1968 | *keine Angabe* |
+| Art. 117<sup>quater</sup>, Abs. 1 | geändert | 2016-100 | 09.08.2016 | 01.01.2017 |
 | Art. 117<sup>quinquies</sup> | eingefügt | 5, 416 | 18.06.1968 | *keine Angabe* |
 | Art. 117<sup>sexies</sup> | eingefügt | 5, 416 | 18.06.1968 | *keine Angabe* |
 | Art. 117<sup>sexies</sup>, Abs. 1 | geändert | 31–53 | 11.01.1996 | *keine Angabe* |
@@ -1434,6 +1521,7 @@ nGS GS 17, 429
 | Art. 189d | aufgehoben | 39-63 | 01.04.2004 | *keine Angabe* |
 | Art. 189e | aufgehoben | 39-63 | 01.04.2004 | *keine Angabe* |
 | Art. 194, Abs. 1 | geändert | 31–53 | 11.01.1996 | *keine Angabe* |
+| Art. 196 | eingefügt | 2016-100 | 09.08.2016 | 01.01.2017 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -1730,6 +1818,40 @@ nGS GS 17, 429
 | 18.11.2014 | 01.01.2015 | Gliederungstitel 2.2<sup>bis</sup>. | eingefügt | 2015-017 |
 | 18.11.2014 | 01.01.2015 | Art. 75g | eingefügt | 2015-017 |
 | 18.11.2014 | 01.01.2015 | Art. 75h | eingefügt | 2015-017 |
+| 28.06.2016 | 01.01.2017 | Art. 7 | Artikeltitel geändert | 2016-099 |
+| 28.06.2016 | 01.01.2017 | Art. 7, Abs. 1, a), 1. | aufgehoben | 2016-099 |
+| 28.06.2016 | 01.01.2017 | Art. 7, Abs. 1, b), 2. | geändert | 2016-099 |
+| 28.06.2016 | 01.01.2017 | Art. 7, Abs. 1, b), 5. | geändert | 2016-099 |
+| 28.06.2016 | 01.01.2017 | Art. 7, Abs. 1, b), 11. | geändert | 2016-099 |
+| 28.06.2016 | 01.01.2017 | Art. 7, Abs. 1, c) | eingefügt | 2016-099 |
+| 28.06.2016 | 01.01.2017 | Art. 7, Abs. 2 | eingefügt | 2016-099 |
+| 28.06.2016 | 01.01.2017 | Art. 10 | aufgehoben | 2016-099 |
+| 28.06.2016 | 01.01.2017 | Art. 15, Abs. 1, b) | geändert | 2016-099 |
+| 28.06.2016 | 01.01.2017 | Art. 15, Abs. 1, b), 1. | aufgehoben | 2016-099 |
+| 28.06.2016 | 01.01.2017 | Art. 15, Abs. 1, b), 2. | aufgehoben | 2016-099 |
+| 28.06.2016 | 01.01.2017 | Art. 15, Abs. 1, b), 3. | aufgehoben | 2016-099 |
+| 28.06.2016 | 01.01.2017 | Art. 15, Abs. 1, b), 4. | aufgehoben | 2016-099 |
+| 28.06.2016 | 01.01.2017 | Art. 15, Abs. 2 | geändert | 2016-099 |
+| 28.06.2016 | 01.01.2017 | Art. 35<sup>ter</sup>, Abs. 1, a) | geändert | 2016-099 |
+| 28.06.2016 | 01.01.2017 | Art. 35<sup>ter</sup>, Abs. 2 | eingefügt | 2016-099 |
+| 09.08.2016 | 01.01.2017 | Art. 97 | aufgehoben | 2016-100 |
+| 09.08.2016 | 01.01.2017 | Art. 97<sup>bis</sup> | eingefügt | 2016-100 |
+| 09.08.2016 | 01.01.2017 | Art. 98 | aufgehoben | 2016-100 |
+| 09.08.2016 | 01.01.2017 | Art. 98<sup>bis</sup> | eingefügt | 2016-100 |
+| 09.08.2016 | 01.01.2017 | Art. 98<sup>ter</sup> | eingefügt | 2016-100 |
+| 09.08.2016 | 01.01.2017 | Art. 98<sup>quater</sup> | eingefügt | 2016-100 |
+| 09.08.2016 | 01.01.2017 | Art. 98<sup>quinquies</sup> | eingefügt | 2016-100 |
+| 09.08.2016 | 01.01.2017 | Art. 98<sup>sexies</sup> | eingefügt | 2016-100 |
+| 09.08.2016 | 01.01.2017 | Art. 112 | aufgehoben | 2016-100 |
+| 09.08.2016 | 01.01.2017 | Art. 112<sup>bis</sup> | eingefügt | 2016-100 |
+| 09.08.2016 | 01.01.2017 | Art. 112<sup>ter</sup> | eingefügt | 2016-100 |
+| 09.08.2016 | 01.01.2017 | Art. 114 | Artikeltitel geändert | 2016-100 |
+| 09.08.2016 | 01.01.2017 | Art. 114, Abs. 1 | geändert | 2016-100 |
+| 09.08.2016 | 01.01.2017 | Art. 114, Abs. 2 | geändert | 2016-100 |
+| 09.08.2016 | 01.01.2017 | Art. 114, Abs. 3 | geändert | 2016-100 |
+| 09.08.2016 | 01.01.2017 | Art. 114, Abs. 4 | geändert | 2016-100 |
+| 09.08.2016 | 01.01.2017 | Art. 117<sup>quater</sup>, Abs. 1 | geändert | 2016-100 |
+| 09.08.2016 | 01.01.2017 | Art. 196 | eingefügt | 2016-100 |
 
 [^1]: Art. 52 Schlusstitel zum Schweizerischen Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
 [^2]: ABl 1910 II, 353.
