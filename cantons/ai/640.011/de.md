@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "640.011"
 title: "Standeskommissionsbeschluss zum Steuergesetz und zur Steuerverordnung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/2048/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/2050/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/741"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+Gesetzessammlung Appenzell I. Rh. – November 2017
 1
 
 640.011
@@ -49,22 +49,22 @@ erwähnten Vermögenswerten ergibt.
 Art. 24
 1
 
-Der Mietwert selbstgenutzter Einfamilien- und Ferienhäuser, Eigentumswohnungen
-usw. beträgt 6,0 % des Steuerwertes. In der Grundstückschatzung noch nicht berücksichtigte Investitionen sind zu 70 % als zusätzlicher Steuerwert anzurechnen.
-
+Der Mietwert selbstgenutzter Grundstücke oder Grundstücksteile entspricht dem
+Mietwert, welcher vom Schatzungsamt periodisch festgelegt wird.
 1 Mit Revisionen vom 12. September 2006, 7. November 2006, 22. Juni 2010, 5. Februar 2013,
-12. November 2013, 16. September 2014, 28. Juni 2016 und 20. Dezember 2016.
+12. November 2013, 16. September 2014, 28. Juni 2016, 20. Dezember 2016 und 21. November
+2017.
 2 Eingefügt durch StKB vom 12. September 2006 (Inkrafttreten: 1. Januar 2007).
 3 Neue Artikelnummerierung durch StKB vom 12. September 2006 (Inkrafttreten: 1. Januar 2007).
 4 Abgeändert (Abs. 2) durch StKB vom 7. November 2006 (Inkrafttreten: 1. Januar 2007). Eingefügt
-(Abs. 4) durch StKB vom 20. Dezember 2016 (Inkrafttreten: 1. Januar 2016).
+(Abs. 4) durch StKB vom 20. Dezember 2016 (Inkrafttreten: 1. Januar 2016). Abgeändert durch StKB
+vom 21. November 2017 (Inkrafttreten: 1. Januar 2017).
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
-Mietwert
-(Art. 24 Abs. 2
-StG)
+Mietwert (Art. 24
+Abs. 2 StG)
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+Gesetzessammlung Appenzell I. Rh. – November 2017
 
 640.011
 
@@ -73,16 +73,11 @@ Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 2
 
 Der Mietwert für das Eigenheim, das der Steuerpflichtige an seinem Wohnsitz
-dauernd selbst bewohnt, beträgt 70 % des Mietwertes gemäss Abs. 1. Ein Unternutzungsabzug wird nicht gewährt.
+dauernd selbst bewohnt, beträgt 70% des Mietwertes gemäss Abs. 1. Ein Unternutzungsabzug wird nicht gewährt.
 3
 
 Der Bruttomietwert selbstgenutzter Betriebsleiterwohnungen in Landwirtschaftsbetrieben ist nach den Bestimmungen der landwirtschaftlichen Pachtzinsgesetzgebung (LPG), bei Fehlen der entsprechenden Berechnungsgrundlagen nach den
 Richtlinien der Eidg. Steuerverwaltung festzulegen.
-4
-
-Bei Luxusobjekten kann für den Betrag, der den Steuerwert von Fr. 800‘000.—
-übersteigt, ein tieferer Ansatz als 6 % angewandt werden. Der Steuerpflichtige kann
-im Einspracheverfahren anstelle der pauschalen Mietwertfestlegung eine individuelle Festlegung aufgrund eines regionalen Marktwertes für Luxusobjekte verlangen.
 Art. 31
 Berufskosten bei
 unselbständiger
@@ -175,26 +170,30 @@ Motorrads für den Weg zur nächsten Haltestelle eines öffentlichen Verkehrsmit
 
 Für die Hin- und Rückfahrt über Mittag ist der Fahrkostenabzug auf die Höhe des
 vollen Abzugs für die auswärtige Verpflegung beschränkt.
-
-1 Abgeändert (Abs. 3 und 4) und eingefügt (Abs. 5 und 6) durch StKB vom 28. Juni 2016 (Inkrafttreten: 1. Januar 2016).
-
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
-3
-
-640.011
-
 Art. 4
-1
-
-Mehrkosten für Verpflegung werden nach den für die direkte Bundessteuer massgebenden Pauschalansätzen abgezogen:
-a) wenn der Steuerpflichtige wegen grosser Entfernung zwischen Wohn- und Arbeitsstätte oder wegen kurzer Essenspause eine Hauptmahlzeit nicht zu Hause
-einnehmen kann;
-b) bei durchgehender Schicht- oder Nachtarbeit.
-
 b) Mehrkosten
 für Verpflegung
 (Art. 29 Abs. 1 lit.
 b StG)
+
+1
+
+Mehrkosten für Verpflegung werden nach den für die direkte Bundessteuer massgebenden Pauschalansätzen abgezogen:
+
+1 Abgeändert (Abs. 3 und 4) und eingefügt (Abs. 5 und 6) durch StKB vom 28. Juni 2016 (Inkrafttreten: 1. Januar 2016).
+
+Gesetzessammlung Appenzell I. Rh. – November 2017
+3
+
+a)
+
+b)
+
+640.011
+
+wenn der Steuerpflichtige wegen grosser Entfernung zwischen Wohn- und Arbeitsstätte oder wegen kurzer Essenspause eine Hauptmahlzeit nicht zu Hause
+einnehmen kann;
+bei durchgehender Schicht- oder Nachtarbeit.
 
 2
 
@@ -235,38 +234,39 @@ Arbeitszimmer, Berufskleider, besonderen Schuh- und Kleiderverschleiss, Schwerar
 insgesamt höchstens Fr. 5'000.— abgezogen werden. Die Nettoeinkünfte umfassen
 die Bruttoeinkünfte abzüglich Prämien und Beiträge gemäss Art. 35 Abs. 1 lit. d und
 f StG. Vorbehalten bleibt der Nachweis höherer Kosten.
-2
-
-Der Pauschalabzug ist angemessen zu kürzen, wenn die unselbständige Erwerbstätigkeit bloss während eines Teils des Jahres oder als Teilzeitarbeit ausgeübt wird.
 
 d) Übrige Berufskosten (Art.
 29 Abs. 1 lit. c
 StG)
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+2
 
-640.011
-
-4
-
+Der Pauschalabzug ist angemessen zu kürzen, wenn die unselbständige Erwerbstätigkeit bloss während eines Teils des Jahres oder als Teilzeitarbeit ausgeübt wird.
 Art. 71
+Erwerbseinkünfte, Erträge aus beweglichem und unbeweglichem Vermögen sowie
+Einkünfte aus der Hinterlassenen- und Invalidenversicherung des Steuerpflichtigen
+in Ausbildung bis höchstens Fr. 12'000. — im Jahr führen zu keinem steuerbaren
+Einkommen.
+1 Abgeändert durch StKB vom 7. November 2006 (Inkrafttreten: 1. Januar 2007).
+
 e) Berufskosten
 während der
 Ausbildung
 (Art. 29 StG)
 
-Erwerbseinkünfte, Erträge aus beweglichem und unbeweglichem Vermögen sowie
-Einkünfte aus der Hinterlassenen- und Invalidenversicherung des Steuerpflichtigen
-in Ausbildung bis höchstens Fr. 12'000. — im Jahr führen zu keinem steuerbaren
-Einkommen.
+Gesetzessammlung Appenzell I. Rh. – November 2017
 
+640.011
+
+4
+
+Art. 8
 f) Unselbständige Nebenerwerbstätigkeit
 (Art. 29 Abs. 1
 lit. a – c StG)
 
 1
 
-Art. 8
 Bei unselbständiger Nebenerwerbstätigkeit werden die notwendigen Berufskosten
 nach den für die direkte Bundessteuer massgebenden Pauschalansätzen abgezogen.
 2
@@ -305,24 +305,18 @@ Vorbehältlich der nachstehenden Sofortabschreibungen sind die durch Überabschr
 
 Sofortabschreibungen ohne Ausgleichszuschlag sind wie folgt zulässig:
 1. Auf Fabrikgebäuden des betriebsnotwendigen Anlagevermögens und vergleichbaren Bauten mit ausgesprochener Sondernutzung kann im Anschaffungs- oder Erstellungsjahr zusätzlich zur Normalabschreibung eine Sofortabschreibung von 30 % der gesamten Anlagekosten vorgenommen werden.
-1 Abgeändert durch StKB vom 7. November 2006 (Inkrafttreten: 1. Januar 2007).
+2. Energiesparende Einrichtungen und Umweltschutzanlagen können im ersten
+und zweiten Jahr je 50 % vom Buchwert und in den darauffolgenden Jahren zu
+den für die betreffenden Anlagen üblichen Sätzen abgeschrieben werden.
+3. Laufend zu ersetzende, abnutzbare bewegliche Gegenstände des betrieblichen
+Anlagevermögens (gemäss Tabelle im Anhang) können ohne Ausgleichszuschlag sofort abgeschrieben werden.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+Gesetzessammlung Appenzell I. Rh. – November 2017
 5
-
-2.
-
-3.
 
 640.011
 
-Energiesparende Einrichtungen und Umweltschutzanlagen können im ersten
-und zweiten Jahr je 50 % vom Buchwert und in den darauffolgenden Jahren zu
-den für die betreffenden Anlagen üblichen Sätzen abgeschrieben werden.
-Laufend zu ersetzende, abnutzbare bewegliche Gegenstände des betrieblichen
-Anlagevermögens (gemäss Tabelle im Anhang) können ohne Ausgleichszuschlag sofort abgeschrieben werden.
 Art. 10
-
 1
 
 Wertberichtigungen sind in der Steuererklärung auszuweisen und buchmässig
@@ -347,33 +341,33 @@ eine Wertberichtigung auf den Kurs per Bilanzstichtag zulässig.
 Bilanzstichtag zulässig.
 6. Für Liegenschaften, die konjunkturellen Preisschwankungen auf dem Immobilienmarkt unterliegen, ist eine Wertberichtigung auf die Bewertung per Bilanzstichtag zulässig, soweit eine entsprechende Entwertung über die zulässigen
 Abschreibungen hinaus nachgewiesen wird.
-3
-
-Bei begründetem Nachweis können Veranlagungsbehörden mit Steuerpflichtigen
-weitergehende, für den Einzelfall gültige Vereinbarungen treffen.
 
 Wertberichtigungen
 (Art. 31 Abs. 1
 lit. b StG)
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+3
 
-640.011
-
-6
-
+Bei begründetem Nachweis können Veranlagungsbehörden mit Steuerpflichtigen
+weitergehende, für den Einzelfall gültige Vereinbarungen treffen.
 Art. 11
+Anstelle der tatsächlichen Unterhalts- und Betriebskosten sowie der ihnen gleichgestellten energiesparenden und dem Umweltschutz dienenden Investitionen kann für
+vorwiegend Wohnzwecken dienenden Liegenschaften des Privatvermögens ein
+Pauschalabzug von 20 % des Brutto-Mietertrages bzw. –mietwertes abgezogen
+werden.
+
 Pauschalabzug
 für Liegenschaftsunterhalt
 (Art. 34 Abs. 4
 StG)
 
-Anstelle der tatsächlichen Unterhalts- und Betriebskosten sowie der ihnen gleichgestellten energiesparenden und dem Umweltschutz dienenden Investitionen kann für
-vorwiegend Wohnzwecken dienenden Liegenschaften des Privatvermögens ein
-Pauschalabzug von 20 % des Brutto-Mietertrages bzw. –mietwertes abgezogen
-werden.
-Art. 121
+Gesetzessammlung Appenzell I. Rh. – November 2017
 
+640.011
+
+6
+
+Art. 121
 Versicherungsabzug (Art. 35
 Abs. 1 lit. g StG)
 
@@ -410,21 +404,21 @@ StG)
 Bei Erhalt der Niederlassungsbewilligung, bei Heirat oder Eintragung einer Partnerschaft mit einer Person, die das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt, unterliegt die bis dahin quellensteuerpflichtige Person der ordentlichen Veranlagung. Der Wechsel zwischen Quellensteuerabzug und ordentlicher
 Veranlagung erfolgt nach den für die direkte Bundessteuer geltenden Bestimmungen.
 Die an der Quelle abgezogene Steuer wird zinslos angerechnet.
+Art. 14
+
+Steuerbare Leistungen (Art. 81
+StG)
+
+Trinkgelder und Naturalleistungen werden in der Regel nach den für die eidgenössische Alters- und Hinterlassenenversicherung geltenden Ansätzen bewertet.
 
 1 Abgeändert durch StKB vom 22. Juni 2010 (Inkrafttreten: 1. Januar 2011).
 2 Eingefügt durch StKB vom 22. Juni 2010 (Inkrafttreten: 1. Januar 2011).
 3 Abgeändert durch StKB vom 12. September 2006 (Inkrafttreten: 1. Januar 2007).
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+Gesetzessammlung Appenzell I. Rh. – November 2017
 7
 
 640.011
-
-Art. 14
-Trinkgelder und Naturalleistungen werden in der Regel nach den für die eidgenössische Alters- und Hinterlassenenversicherung geltenden Ansätzen bewertet.
-
-Steuerbare Leistungen (Art. 81
-StG)
 
 Art. 151
 1
@@ -464,22 +458,10 @@ Bei der Ermittlung der ergänzenden ordentlichen Veranlagung werden allgemeine
 Abzüge und Sozialabzüge nur abgerechnet, soweit sie nicht im Quellensteuertarif
 berücksichtigt oder auf Begehren nachträglich gewährt werden.
 
-1 Abgeändert durch StKB vom 12. November 2013 (Abs. 1; Inkrafttreten: 1. Januar 2014).
-
 Ergänzende ordentliche Veranlagung (Art. 84
 Abs. 1 StG)
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
-
-640.011
-
-8
-
 Art. 17
-Künstler, Sportler, Referenten
-(Art. 86 Abs. 3
-und 4 StG)
-
 1
 
 Der Pauschalabzug für die mit der Veranstaltung direkt zusammenhängenden Gewinnungskosten beträgt 20 % der Bruttoeinkünfte.
@@ -487,12 +469,23 @@ Der Pauschalabzug für die mit der Veranstaltung direkt zusammenhängenden Gewin
 
 Naturalleistungen werden in der Regel nach den für die eidgenössische Alters- und
 Hinterlassenenversicherung geltenden Ansätzen bewertet.
+1 Abgeändert durch StKB vom 12. November 2013 (Abs. 1; Inkrafttreten: 1. Januar 2014).
+
+Künstler, Sportler, Referenten
+(Art. 86 Abs. 3
+und 4 StG)
+
+Gesetzessammlung Appenzell I. Rh. – November 2017
+
+640.011
+
+8
+
 Art. 17bis1
 1
 
 Personen, die im Zeitpunkt des Zuflusses von geldwerten Vorteilen aus
-bis
-gesperrten Mitarbeiteroptionen (Art. 20 Abs. 3 StG) im Ausland wohnhaft sind, werden für den geldwerten Vorteil anteilsmässig nach Art.
+gesperrten Mitarbeiteroptionen (Art. 20bis Abs. 3 StG) im Ausland wohnhaft sind, werden für den geldwerten Vorteil anteilsmässig nach Art.
 20bis Abs. 4 StG steuerpflichtig.
 
 Empfänger von
@@ -525,41 +518,35 @@ Anlagekosten
 Bei Liegenschaften, die früher aus dem Geschäfts- in das Privatvermögen überführt
 worden sind, ist der Überführungswert gemäss Art. 7 StV zuzüglich die späteren
 wertvermehrenden Aufwendungen als Anlagekosten anrechenbar.
+Art. 20
 
 Steuerbehörde
 (Art. 120 StG)
 
 1
 
-Art. 20
 Die kantonale Steuerverwaltung bezeichnet die Zuständigkeiten in den einzelnen
 Aufgabengebieten, wie Steuerveranlagung, Steuerbezug, Verrechnungssteuer, allgemeine Dienste usw.
 2
 
 Die kantonale Steuerverwaltung führt insbesondere:
+a) die notwendigen Register mit den Stammdaten aller Steuerpflichtigen und den
+übrigen für die Steuererhebung notwendigen Daten in Form von Karteien oder
+elektronischen Datenbanken;
+b) führt ein Dossier für jeden Steuerpflichtigen mit den Unterlagen für die Veranlagung;
+c) Listen über die veranlagten und offenen Fälle.
 
 1 Eingefügt durch StKB vom 5. Februar 2013 (Inkrafttreten: 1. Januar 2013).
 2 Eingefügt durch StKB vom 22. Juni 2010 (Inkrafttreten: 1. Januar 2011). Neue Artikelnummerierung
 durch StKB vom 5. Februar 2013 (Inkrafttreten: 1. Januar 2013).
 3 Abgeändert durch StKB vom 12. November 2013 (Inkrafttreten: 1. Januar 2014).
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+Gesetzessammlung Appenzell I. Rh. – November 2017
 9
-
-a)
-
-b)
-c)
 
 640.011
 
-die notwendigen Register mit den Stammdaten aller Steuerpflichtigen und den
-übrigen für die Steuererhebung notwendigen Daten in Form von Karteien oder
-elektronischen Datenbanken;
-führt ein Dossier für jeden Steuerpflichtigen mit den Unterlagen für die Veranlagung;
-Listen über die veranlagten und offenen Fälle.
 Art. 21
-
 Der kantonalen Steuerverwaltung sind insbesondere unverzüglich zu melden durch:
 a) die Einwohnerämter: alle Veränderungen im Einwohnerbestand, die Zu- und
 Wegzüge, Berufs-, Ausweis- und Adressänderungen;
@@ -602,17 +589,6 @@ Die Inventarbehörde entscheidet nach dem Tod eines Steuerpflichtigen über:
 a) die Aufnahme eines amtlichen Inventars;
 b) die Einreichung eines Erbeninventars;
 c) den Verzicht auf Inventaraufnahme.
-1 Abgeändert (Abs. 2 lit. a) durch StKB vom 16. September 2014.
-
-Inventarpflicht
-(Art. 156 StG)
-
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
-
-640.011
-
-10
-
 2
 
 Für steuerliche Zwecke können dem Inventar gleichgestellt werden:
@@ -621,6 +597,18 @@ Beistandschaft stehenden Person erstellt;
 b) das Sicherungsinventar oder das öffentliche Inventar, das nach dem Tod eines
 Steuerpflichtigen aufgenommen wurde.
 Die Inventarbehörde ergänzt im Bedarfsfall diese Zusammenstellungen.
+
+1 Abgeändert (Abs. 2 lit. a) durch StKB vom 16. September 2014.
+
+Inventarpflicht
+(Art. 156 StG)
+
+Gesetzessammlung Appenzell I. Rh. – November 2017
+
+640.011
+
+10
+
 Art. 25
 Inventargegenstand
 
@@ -665,27 +653,27 @@ Erhält ein Erbe, ein gesetzlicher Vertreter von Erben, ein Erbschaftsverwalter 
 ein Willensvollstrecker nach Aufnahme des Inventars Kenntnis von Gegenständen
 des Nachlasses, die nicht im Inventar verzeichnet sind, so muss er diese innert
 zehn Tagen der Inventarbehörde bekanntgeben.
-
-1 Abgeändert (Abs. 4) durch StKB vom 16. September 2014.
-
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
-11
-
-640.011
-
 4
 
 Der Inventaraufnahme müssen mindestens ein handlungsfähiger Erbe und der
 Beistand eines unmündigen oder unter umfassender Beistandschaft stehenden
 Erben beiwohnen.
 Art. 28
-1
-
-Dritte, die Vermögenswerte des Erblassers verwahrten oder verwalteten oder denen gegenüber der Erblasser geldwerte Rechte oder Ansprüche hatte, sind verpflichtet, den Erben zuhanden der Inventarbehörde auf Verlangen schriftlich alle
-damit zusammenhängenden Auskünfte zu erteilen.
-
 c) Auskunftsund Bescheinigungspflicht
 
+1
+
+Dritte, die Vermögenswerte des Erblassers verwahrten oder verwalteten oder denen gegenüber der Erblasser geldwerte Rechte oder Ansprüche hatte, sind ver-
+
+1 Abgeändert (Abs. 4) durch StKB vom 16. September 2014.
+
+Gesetzessammlung Appenzell I. Rh. – November 2017
+11
+
+640.011
+
+pflichtet, den Erben zuhanden der Inventarbehörde auf Verlangen schriftlich alle
+damit zusammenhängenden Auskünfte zu erteilen.
 2
 
 Stehen der Erfüllung dieser Auskunftspflicht wichtige Gründe entgegen, kann der
@@ -728,7 +716,7 @@ Dieser Beschluss tritt nach Annahme durch die Standeskommission am 1. Januar
 
 Inkrafttreten
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+Gesetzessammlung Appenzell I. Rh. – November 2017
 
 640.011
 
@@ -815,7 +803,7 @@ Werkzeuge, Werkgeschirr, Geräte, Gebinde,
 Gerüstmaterial, Paletten; Geschirr- und Wäsche im Gastgewerbe
 * Entsprechende Investitionen können ohne Ausgleichszuschlag sofort abgeschrieben werden.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+Gesetzessammlung Appenzell I. Rh. – November 2017
 13
 
 640.011
