@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/444"
 title: "Legge federale del 19 marzo 2010 sull'organizzazione delle autorità penali della Confederazione (Legge sull'organizzazione delle autorità penali, LOAP)"
 short: "LOAP"
 lang: "it"
-version: "2016-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/444/20161001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-444-20161001-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/444/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-444-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ della Confederazione
 173.71
 
 (Legge sull’organizzazione delle autorità penali, LOAP)
-del 19 marzo 2010 (Stato 1° ottobre 2016)
+del 19 marzo 2010 (Stato 1° gennaio 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 123 capoverso 1, 173 capoverso 2 e 191a capoversi 1 e 3
@@ -66,12 +66,6 @@ c.
 i giudici cantonali dei provvedimenti coercitivi, se operano per conto della
 Confederazione.
 
-Art. 3
-
-Lingua del procedimento
-
-1 La lingua del procedimento è il tedesco, il francese o l’italiano.
-
 RU 2010 3267
 1
 RS 101
@@ -86,6 +80,11 @@ RS 312.0
 
 Autorità giudiziarie federali
 
+Art. 3
+
+Lingua del procedimento
+
+1 La lingua del procedimento è il tedesco, il francese o l’italiano.
 2 Il Ministero pubblico della Confederazione determina la lingua del procedimento
 
 all’apertura dell’istruzione. Tiene conto segnatamente:
@@ -783,12 +782,6 @@ applicano per analogia alla revisione, all’interpretazione e alla rettifica de
 
 della Corte dei reclami penali non sono proponibili come motivi di revisione.
 
-Sezione 5: Giudici
-Art. 41
-
-Composizione del Tribunale
-
-1 Il Tribunale penale federale si compone di 15–35 giudici ordinari.
 21
 22
 23
@@ -801,9 +794,9 @@ RS 312.0
 RS 313.0
 RS 172.021
 RS 172.220.1
-Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+Rettificato dalla CdR dekl’AF (art. 58 cpv. 1 LParl; RS 171.10).
 RS 173.110
-Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+Rettificato dalla CdR dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
 
 11
 
@@ -811,6 +804,12 @@ Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 1
 
 Autorità giudiziarie federali
 
+Sezione 5: Giudici
+Art. 41
+
+Composizione del Tribunale
+
+1 Il Tribunale penale federale si compone di 15–35 giudici ordinari.
 2 L’effettivo è integrato con giudici non di carriera; il loro numero è al massimo pari
 
 alla metà di quello dei giudici ordinari.
@@ -870,7 +869,14 @@ titoli o decorazioni conferiti da autorità estere.
 
 Cantone né altre attività lucrative. Non possono neppure essere membri della direzione, dell’amministrazione, dell’ufficio di vigilanza o dell’ufficio di revisione di
 un’impresa commerciale.
+
+12
+
+L sull’organizzazione delle autorità penali
+
 Art. 45
+
+173.71
 
 Altre attività
 
@@ -880,13 +886,7 @@ l’autorizzazione della Commissione amministrativa.
 2 Il Tribunale penale federale determina in un regolamento le condizioni per il
 
 rilascio di tale autorizzazione.
-12
-
-L sull’organizzazione delle autorità penali
-
 Art. 46
-
-173.71
 
 Grado di occupazione, rapporto di lavoro e retribuzione
 
@@ -931,14 +931,6 @@ ha durevolmente perso la capacità di esercitare il suo ufficio.
 
 Art. 5029
 
-Sezione 6: Organizzazione e amministrazione
-Art. 51
-
-Regolamento
-
-Il Tribunale penale federale disciplina la sua organizzazione e amministrazione in un
-regolamento.
-
 28
 29
 
@@ -950,9 +942,17 @@ dell’immunità), con effetto dal 5 dic. 2011 (RU 2011 4627; FF 2010 6497 6537)
 13
 
 173.71
-Art. 52
 
 Autorità giudiziarie federali
+
+Sezione 6: Organizzazione e amministrazione
+Art. 51
+
+Regolamento
+
+Il Tribunale penale federale disciplina la sua organizzazione e amministrazione in un
+regolamento.
+Art. 52
 
 Presidenza
 
@@ -986,6 +986,11 @@ Corte plenaria
 
 a.30 l’emanazione dei regolamenti concernenti l’organizzazione e l’amministrazione del Tribunale, la ripartizione delle cause e l’informazione, nonché le
 spese procedurali e le indennità di cui all’articolo 73;
+
+30
+
+14
+
 b.
 
 la proposta all’Assemblea federale per la nomina del presidente e del vicepresidente;
@@ -1013,7 +1018,13 @@ g.
 l’assunzione del segretario generale e del suo sostituto su proposta della
 Commissione amministrativa;
 
+Rettificato dalla CdR dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+
+L sull’organizzazione delle autorità penali
+
 h.
+
+173.71
 
 l’emissione di pareri sui progetti di atti normativi sottoposti a procedura di
 consultazione;
@@ -1029,17 +1040,6 @@ altri compiti attribuitile per legge.
 3 La Corte plenaria delibera validamente soltanto se alla seduta o alla procedura per
 
 circolazione degli atti partecipano almeno due terzi dei giudici.
-
-30
-
-14
-
-Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
-
-L sull’organizzazione delle autorità penali
-
-173.71
-
 4 Hanno diritto di voto anche i giudici che esercitano la loro funzione a tempo par-
 
 ziale.
@@ -1088,10 +1088,7 @@ d.
 
 approntare sufficienti servizi scientifici e amministrativi;
 
-e.
-
-garantire un adeguato perfezionamento professionale del personale;
-
+e.31 garantire un’adeguata formazione continua del personale;
 f.
 
 autorizzare i giudici ordinari a svolgere attività al di fuori del Tribunale;
@@ -1108,6 +1105,17 @@ Costituzione delle corti
 
 posizione.
 2 Per costituire le corti tiene adeguatamente conto delle lingue ufficiali.
+31
+
+Nuovo testo giusta il n. 7 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in
+vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
+
+15
+
+173.71
+
+Autorità giudiziarie federali
+
 3 Ciascun giudice è tenuto a prestare il proprio concorso in una corte diversa dalla
 
 sua.
@@ -1122,12 +1130,7 @@ bili due volte.
 
 corte con la maggiore anzianità di servizio; se vi sono più giudici con la stessa
 anzianità di servizio, dal più anziano tra di loro.
-15
-
-173.71
 Art. 57
-
-Autorità giudiziarie federali
 
 Votazione
 
@@ -1173,7 +1176,14 @@ Segretario generale
 Il segretario generale dirige l’amministrazione del Tribunale, compresi i servizi
 scientifici. Dirige inoltre il segretariato della Corte plenaria e della Commissione
 amministrativa.
+
+16
+
+L sull’organizzazione delle autorità penali
+
 Art. 62
+
+173.71
 
 Infrastruttura
 
@@ -1186,14 +1196,7 @@ servizi nell’ambito della logistica.
 3 Il Tribunale penale federale conclude una convenzione con il Consiglio federale
 
 per definire i dettagli della collaborazione tra il Tribunale penale federale e il DFF.
-
-16
-
-L sull’organizzazione delle autorità penali
-
-Art. 62a31
-
-173.71
+Art. 62a32
 
 Protezione dei dati derivanti dall’utilizzazione
 dell’infrastruttura elettronica
@@ -1201,7 +1204,7 @@ dell’infrastruttura elettronica
 1 Per
 
 l’utilizzazione dell’infrastruttura elettronica del Tribunale penale federale,
-nell’ambito della sua attività amministrativa si applicano per analogia gli articoli 57i–57q della legge del 21 marzo 199732 sull’organizzazione del Governo e
+nell’ambito della sua attività amministrativa si applicano per analogia gli articoli 57i–57q della legge del 21 marzo 199733 sull’organizzazione del Governo e
 dell’Amministrazione.
 
 2 Il Tribunale penale federale emana le disposizioni d’esecuzione necessarie.
@@ -1222,7 +1225,7 @@ Art. 64
 
 Principio della trasparenza
 
-1 La legge del 17 dicembre 200433 sulla trasparenza si applica per analogia al Tribu-
+1 La legge del 17 dicembre 200434 sulla trasparenza si applica per analogia al Tribu-
 
 nale penale federale laddove esso svolga compiti amministrativi.
 2 Il Tribunale penale federale può prevedere che non venga svolta una procedura di
@@ -1230,22 +1233,8 @@ nale penale federale laddove esso svolga compiti amministrativi.
 mediazione secondo gli articoli 13–15 della legge del 17 dicembre 2004 sulla trasparenza. In tal caso, sulla domanda di accedere ai documenti ufficiali si pronuncia con
 decisione ricorribile.
 
-Capitolo 2: Giudici cantonali dei provvedimenti coercitivi
-Art. 65
-1 I giudici cantonali dei provvedimenti coercitivi del luogo in cui ha sede principale
-
-o distaccata il Ministero pubblico della Confederazione si pronunciano, nei casi che
-sottostanno alla giurisdizione federale, su tutti i provvedimenti coercitivi di cui
-all’articolo 18 capoverso 1 CPP34.
-2 È competente il giudice cantonale dei provvedimenti coercitivi del luogo in cui si
-
-svolge il procedimento.
-3 Le decisioni di cui al capoverso 1 sono impugnabili con reclamo dinanzi al Tribu-
-
-nale penale federale.
-31
-
 32
+
 33
 34
 
@@ -1254,7 +1243,6 @@ dall’utilizzazione dell’infrastruttura elettronica), in vigore dal 1° apr. 
 FF 2009 7407).
 RS 172.010
 RS 152.3
-RS 312.0
 
 17
 
@@ -1262,6 +1250,19 @@ RS 312.0
 
 Autorità giudiziarie federali
 
+Capitolo 2: Giudici cantonali dei provvedimenti coercitivi
+Art. 65
+1 I giudici cantonali dei provvedimenti coercitivi del luogo in cui ha sede principale
+
+o distaccata il Ministero pubblico della Confederazione si pronunciano, nei casi che
+sottostanno alla giurisdizione federale, su tutti i provvedimenti coercitivi di cui
+all’articolo 18 capoverso 1 CPP35.
+2 È competente il giudice cantonale dei provvedimenti coercitivi del luogo in cui si
+
+svolge il procedimento.
+3 Le decisioni di cui al capoverso 1 sono impugnabili con reclamo dinanzi al Tribu-
+
+nale penale federale.
 4 Se un giudice cantonale dei provvedimenti coercitivi decide in un caso che sottostà
 
 alla giurisdizione federale, la Confederazione indennizza il Cantone. L’indennizzo è
@@ -1299,6 +1300,17 @@ Diritti e obblighi di comunicazione
 
 cantonali in merito ai loro procedimenti penali, nella misura in cui queste necessitino
 assolutamente di tali informazioni per adempiere i loro compiti legali.
+
+35
+
+18
+
+RS 312.0
+
+L sull’organizzazione delle autorità penali
+
+173.71
+
 2 Sono fatti salvi i diritti e gli obblighi di comunicazione derivanti da altre leggi
 
 federali.
@@ -1319,15 +1331,10 @@ Ricompense
 
 Possono offrire ricompense:
 a.
-18
 
 durante la procedura preliminare: il procuratore generale;
 
-L sull’organizzazione delle autorità penali
-
 b.
-
-173.71
 
 durante la procedura dibattimentale: chi dirige il procedimento.
 
@@ -1378,6 +1385,12 @@ c.
 
 procedura di ricorso.
 
+19
+
+173.71
+
+Autorità giudiziarie federali
+
 Art. 74
 
 Esecuzione da parte dei Cantoni
@@ -1413,28 +1426,18 @@ g.
 
 cauzioni preventive;
 
-gbis.35 espulsioni;
+gbis.36 espulsioni;
 h.
-35
 
 interdizioni dell’esercizio di una professione;
 
-Introdotta dal n. 4 dell’all. alla LF del 20 mar. 2015 (Attuazione dell’art. 121 cpv. 3–6
-Cost. sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott. 2016
-(RU 2016 2329; FF 2013 5163).
-
-19
-
-173.71
 i.
-
-Autorità giudiziarie federali
 
 divieti di condurre.
 
 2 Nella sua decisione l’autorità penale della Confederazione designa, in applicazione
 
-degli articoli 31–36 CPP36, il Cantone cui compete l’esecuzione.
+degli articoli 31–36 CPP37, il Cantone cui compete l’esecuzione.
 3 Il Cantone competente prende le decisioni inerenti all’esecuzione.
 4 Il Cantone competente è autorizzato a tenere il ricavato dell’esazione di multe e
 
@@ -1459,6 +1462,13 @@ Art. 76
 Decisioni successive
 
 Le decisioni successive che non competono al giudice spettano:
+
+36
+
+37
+
+20
+
 a.
 
 al servizio competente secondo il diritto cantonale, se una decisione delle
@@ -1467,6 +1477,15 @@ autorità penali della Confederazione è eseguita da un Cantone;
 b.
 
 al Ministero pubblico della Confederazione, negli altri casi.
+
+Introdotta dal n. 4 dell’all. alla LF del 20 mar. 2015 (Attuazione dell’art. 121 cpv. 3–6
+Cost. sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott. 2016
+(RU 2016 2329; FF 2013 5163).
+RS 312.0
+
+L sull’organizzazione delle autorità penali
+
+173.71
 
 Titolo quinto: Disposizioni finali
 Art. 77
@@ -1484,22 +1503,9 @@ nominati dal Consiglio federale conformemente al diritto anteriore è retta dal 
 anteriore.
 2 Fino alla conclusione della convenzione di cui all’articolo 62 capoverso 3, la colla-
 
-borazione tra il Tribunale penale federale e il DFF è retta per analogia dalla convenzione del 6 luglio 200737 tra il Tribunale federale e il Consiglio federale sulla
-
-36
-37
-
-20
-
-RS 312.0
-FF 2007 4827
-
-L sull’organizzazione delle autorità penali
-
-173.71
-
+borazione tra il Tribunale penale federale e il DFF è retta per analogia dalla convenzione del 6 luglio 200738 tra il Tribunale federale e il Consiglio federale sulla
 collaborazione nell’ambito dell’infrastruttura, conclusa in virtù dell’articolo 25a
-capoverso 3 della legge del 17 giugno 200538 sul Tribunale federale.
+capoverso 3 della legge del 17 giugno 200539 sul Tribunale federale.
 Art. 79
 
 Referendum ed entrata in vigore
@@ -1507,11 +1513,13 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata en vigore: 1° gennaio 201139
+Data dell’entrata en vigore: 1° gennaio 201140
 
 38
 39
+40
 
+FF 2007 4827
 RS 173.110
 DCF del 31 mar. 2010
 
@@ -1529,20 +1537,20 @@ I
 Le leggi federali qui appresso sono abrogate:
 1.
 
-legge del 4 ottobre 200240 sul Tribunale penale federale;
+legge del 4 ottobre 200241 sul Tribunale penale federale;
 
 2.
 
-legge federale del 21 giugno 200241 sulle sedi del Tribunale penale federale
+legge federale del 21 giugno 200242 sulle sedi del Tribunale penale federale
 e del Tribunale amministrativo federale
 
 II
 Le leggi federali qui appresso sono modificate come segue:
-…42
+…43
 
-40
 41
 42
+43
 
 22
 
