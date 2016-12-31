@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "133.111"
 title: "Ausführungsbestimmungen über die Aufgaben und Gliederung der Departemente"
 lang: "de"
-version: "2016-11-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/133.111/versions/1147/show_as_json"
+version: "2017-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/133.111/versions/1148/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12718"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Aufgaben und Gliederung der Departemente
 
-vom 04.06.2002 (Stand 01.11.2016)
+vom 04.06.2002 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -143,7 +143,7 @@ beschliesst:
   -  Adoption,
   -  Kindes- und Erwachsenenschutz mit: fürsorgerischer Unterbringung, internationaler Kindesentführung,
   -  Betreuung für Asylsuchende und Flüchtlinge,
-  -  Fachstelle Gesellschaftsfragen mit: Familienförderung, Kinder- und Jugendförderung, Gesundheitsförderung, Integration, Fahrende, Gleichstellung von Frau und Mann, Beratungen mit Suchtberatung sowie Jugend- und Familienberatung, Ehe- und Lebensberatung;
+  -  Fachstelle Gesellschaftsfragen mit: Familienförderung, Kinder- und Jugendförderung, Gesundheitsförderung, Integration, Fahrende, Beratungen mit Suchtberatung sowie Jugend- und Familienberatung, Ehe- und Lebensberatung;
   -  …
 - g. \* Staatsanwaltschaft (unter Vorbehalt der Aufsicht durch das Obergericht):
   -  Strafverfolgung,
@@ -318,6 +318,7 @@ geändert durch:
 - Kinder- und Jugendförderungsgesetz vom 6. Dezember 2012, in Kraft seit 1. Februar 2013 (OGS 2012, 69 und 2013, 2)
 - Ausführungsbestimmungen zum Bundesgesetz über das Bergführerwesen und Anbieten weiterer Risikoaktivitäten vom 21. Mai 2013, in Kraft seit 1. Januar 2014 (OGS 2013, 28),
 - Nachtrag vom 25. Oktober 2016, in Kraft seit 1. November 2016 (OGS 2016, 56)
+- Ausführungsbestimmungen über das Konsolidierung- und Aufgabenüberprüfungspaket vom 8. November 2016 (OGS 2016, 64)
 
 OGS 2002, 33
 
@@ -433,6 +434,7 @@ OGS 2002, 33
 | 21.05.2013 | 01.01.2014 | Art. 4 Abs. 1, c., 6. | geändert | OGS 2013, 28 |
 | 25.10.2016 | 01.11.2016 | Art. 3 Abs. 1, b., 8. | geändert | OGS 2016, 56 |
 | 25.10.2016 | 01.11.2016 | Art. 3 Abs. 1, c., 3. | eingefügt | OGS 2016, 56 |
+| 08.11.2016 | 01.01.2017 | Art. 3 Abs. 1, f., 8. | geändert | OGS 2016, 64 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -491,6 +493,7 @@ OGS 2002, 33
 | Art. 3 Abs. 1, f., 5. | 26.06.2012 | 01.01.2013 | geändert | OGS 2012, 48 |
 | Art. 3 Abs. 1, f., 8. | 14.12.2010 | 01.01.2011 | eingefügt | OGS 2010, 96 |
 | Art. 3 Abs. 1, f., 8. | 06.12.2012 | 01.02.2013 | geändert | OGS 2012, 69 |
+| Art. 3 Abs. 1, f., 8. | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
 | Art. 3 Abs. 1, f., 7. | 26.06.2012 | 01.01.2013 | aufgehoben | OGS 2012, 48 |
 | Art. 3 Abs. 1, g. | 06.12.2010 | 01.01.2011 | eingefügt | OGS 2010, 86 |
 | Art. 3 Abs. 2 | 10.06.2008 | 01.07.2008 | geändert | OGS 2008, 49 |
