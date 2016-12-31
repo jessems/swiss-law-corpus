@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.113"
 title: "Ausführungsbestimmungen 3 zum Einführungsgesetz Berufsbildung (Prüfungs- und Promotionsreglement für die Berufsmaturität am Gewerblich-industriellen Bildungszentrum und am Kaufmännischen Bildungszentrum)"
 lang: "de"
-version: "2007-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/413.113/versions/937/show_as_json"
+version: "2017-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/413.113/versions/1586/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20754"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen 3 zum Einführungsgesetz Berufsbildung (Prüfungs- und Promotionsreglement für die Berufsmaturität am Gewerblich-industriellen Bildungszentrum und am Kaufmännischen Bildungszentrum)
 
-Vom 21. November 2005 (Stand 1. August 2007)
+Vom 21. November 2005 (Stand 1. Januar 2017)
 
 Das Amt für Berufsbildung des Kantons Zug,
 
@@ -62,7 +62,7 @@ verfügt:
 
 ###### § 5 Promotion
 
-<sup>1</sup> Für die lehrbegleitenden Modelle und berufsbegleitenden Teilzeitmodelle gelten die Promotionsvorschriften gemäss Art. 14 der eidgenössischen Berufsmaturitätsverordnung[^2]. \*
+<sup>1</sup> Für die lehrbegleitenden Modelle und berufsbegleitenden Teilzeitmodelle gelten die Promotionsvorschriften gemäss Art. 17 der eidgenössischen Berufsmaturitätsverordnung[^2]. \*
 
 <sup>2</sup> Beim einjährigen Vollzeitmodell für gelernte Berufsleute kann die Promotion vom ersten ins zweite Semester nur definitiv erfolgen. Wer nicht promoviert wird, muss die Schule verlassen.
 
@@ -84,7 +84,7 @@ verfügt:
 
 <sup>1</sup> Eine Interdisziplinäre Projektarbeit (IDPA) ist obligatorischer Bestandteil der Berufsmaturität.
 
-<sup>2</sup> Die IDPA wird mit Titel, Gesamtnote und Bezeichnung der beurteilten Fächer im BM-Abschlusszeugnis ausgewiesen.
+<sup>2</sup> Die IDPA wird mit Gesamtnote und Titel der IDPA im BM-Abschlusszeugnis ausgewiesen. \*
 
 ###### § 10 Abwesenheit
 
@@ -131,6 +131,8 @@ GS 28, 539
 | 22.10.2007 | 01.08.2007 | § 8 | aufgehoben | GS 29, 367 |
 | 22.10.2007 | 01.08.2007 | § 9 | totalrevidiert | GS 29, 367 |
 | 22.10.2007 | 01.08.2007 | § 14 Abs. 1 | geändert | GS 29, 367 |
+| 22.11.2016 | 01.01.2017 | § 5 Abs. 1 | geändert | GS 2016/051 |
+| 22.11.2016 | 01.01.2017 | § 9 Abs. 2 | geändert | GS 2016/051 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -140,8 +142,10 @@ GS 28, 539
 | § 1 Abs. 2, f) | 22.10.2007 | 01.08.2007 | eingefügt | GS 29, 367 |
 | § 2 Abs. 1, e) | 22.10.2007 | 01.08.2007 | eingefügt | GS 29, 367 |
 | § 5 Abs. 1 | 22.10.2007 | 01.08.2007 | geändert | GS 29, 367 |
+| § 5 Abs. 1 | 22.11.2016 | 01.01.2017 | geändert | GS 2016/051 |
 | § 8 | 22.10.2007 | 01.08.2007 | aufgehoben | GS 29, 367 |
 | § 9 | 22.10.2007 | 01.08.2007 | totalrevidiert | GS 29, 367 |
+| § 9 Abs. 2 | 22.11.2016 | 01.01.2017 | geändert | GS 2016/051 |
 | § 14 Abs. 1 | 22.10.2007 | 01.08.2007 | geändert | GS 29, 367 |
 
 [^1]: BGS 413.11
