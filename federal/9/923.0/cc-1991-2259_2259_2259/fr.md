@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259"
 title: "Loi fédérale du 21 juin 1991 sur la pêche (LFSP)"
 short: "LFSP"
 lang: "fr"
-version: "2013-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259/20131001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2259_2259_2259-20131001-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2259_2259_2259-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la pêche
 923.0
 
 (LFSP1)
-du 21 juin 1991 (Etat le 1er octobre 2013)
+du 21 juin 1991 (Etat le 1er janvier 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 78, al. 4, et 79 de la Constitution2,3
@@ -53,12 +53,23 @@ d’encourager la recherche piscicole.
 2 Elle fixe les principes sur lesquels les cantons doivent se fonder pour réglementer
 
 la capture des poissons et des écrevisses.
+Art. 2
 
+Champ d’application
+
+1 La présente loi s’applique aux eaux publiques et privées.
+2 Les installations de pisciculture et les eaux privées aménagées artificiellement dans
+
+lesquelles les poissons et les écrevisses vivant en eau libre ne peuvent pas pénétrer
+naturellement sont soumises uniquement aux dispositions relatives aux espèces,
+races et variétés étrangères (art. 6 et 16, let. c et d). Les installations de pisciculture
+sont en outre soumises aux dispositions relatives aux interventions techniques (art. 8
+à 10).
 RO 1991 2259
 1
-Abréviation introduite par le ch. I 18 de la LF du 18 juin 1999 sur la coordination et la
-simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
-(RO 1999 3071; FF 1998 2221).
+Introduite par le ch. I 18 de la LF du 18 juin 1999 sur la coordination et la simplification
+des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071;
+FF 1998 2221).
 2
 RS 101
 3
@@ -72,19 +83,6 @@ FF 1988 II 1293
 923.0
 
 Pêche
-
-Art. 2
-
-Champ d’application
-
-1 La présente loi s’applique aux eaux publiques et privées.
-2 Les installations de pisciculture et les eaux privées aménagées artificiellement dans
-
-lesquelles les poissons et les écrevisses vivant en eau libre ne peuvent pas pénétrer
-naturellement sont soumises uniquement aux dispositions relatives aux espèces,
-races et variétés étrangères (art. 6 et 16, let. c et d). Les installations de pisciculture
-sont en outre soumises aux dispositions relatives aux interventions techniques (art. 8
-à 10).
 
 Section 2
 
@@ -148,8 +146,6 @@ les longueurs minimales des poissons et des écrevisses qui peuvent être captur
 2 Il détermine à quelles conditions les cantons peuvent déroger à ces prescriptions.
 3 Les cantons édictent des prescriptions sur:
 
-2
-
 a.
 
 la création de zones de protection, là où la préservation des peuplements de
@@ -160,10 +156,6 @@ b.
 la remise à l’eau, s’ils sont encore viables, des poissons et des écrevisses qui
 ont été capturés durant les périodes de protection ou qui n’atteignent pas les
 longueurs minimales.
-
-923.0
-
-LF
 
 Art. 5
 
@@ -176,6 +168,13 @@ sont menacées.
 
 espèces et des races menacées. Ils peuvent prendre d’autres mesures, en particulier
 interdire la pêche.
+
+2
+
+923.0
+
+Pêche. LF
+
 Art. 6
 
 Espèces, races et variétés étrangères
@@ -232,19 +231,9 @@ Autorisation pour les interventions techniques
 ou le fond des eaux est soumise à une autorisation de l’autorité cantonale compétente en matière de pêche (autorisation relevant du droit de la pêche), si elle est de
 nature à compromettre la pêche.
 2 …5
+3 Sont notamment soumis à autorisation:
 
 5
-
-Abrogé par le ch. I 18 de la LF du 18 juin 1999 sur la coordination et la simplification des
-procédures de décision, avec effet au 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
-
-3
-
-923.0
-
-Pêche
-
-3 Sont notamment soumis à autorisation:
 
 a.
 
@@ -265,6 +254,14 @@ la création de cours d’eau artificiels;
 e.
 
 la pose de conduites dans des eaux;
+Abrogé par le ch. I 18 de la LF du 18 juin 1999 sur la coordination et la simplification des
+procédures de décision, avec effet au 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
+
+3
+
+923.0
+
+Pêche
 
 f.
 
@@ -306,11 +303,6 @@ Mesures à prendre pour de nouvelles installations
 1 Les autorités compétentes pour accorder les autorisations relevant du droit de la
 
 pêche doivent, compte tenu des conditions naturelles et, le cas échéant, d’autres intérêts, imposer toutes les mesures propres à:
-
-6
-
-4
-
 a.
 
 créer des conditions de vie favorables à la faune aquatique en fixant:
@@ -334,12 +326,6 @@ d.
 empêcher que les poissons et les écrevisses ne soient tués ou blessés par des
 constructions ou des machines.
 
-RS 814.20
-
-923.0
-
-LF
-
 2 Si, lors de l’examen d’un projet tendant à modifier les eaux, leur régime, leur
 cours, les rives ou le fond des eaux, on ne peut trouver aucune mesure permettant
 d’empêcher que la pêche soit gravement compromise au sens de l’article premier, la
@@ -347,6 +333,17 @@ décision doit tenir compte de tous les intérêts en présence.
 3 Les mesures au sens de l’al. 1 doivent être prévues déjà lors de l’élaboration des
 
 projets.
+
+6
+
+4
+
+RS 814.20
+
+923.0
+
+Pêche. LF
+
 Art. 10
 
 Mesures à prendre pour les installations existantes
@@ -392,10 +389,21 @@ des mesures au sens de l’al. 1, let. a à c, relatives à la protection et à 
 des poissons et des écrevisses; elles représentent au maximum 40 % des frais.8
 3 …9
 
+Art. 1310
+
+Formation et formation continue
+
+1 L’Office
+
+fédéral de l’environnement soutient les autorités compétentes dans
+l’organisation des cours nécessaires à la formation et à la formation continue spécifiques des pêcheurs professionnels et des pisciculteurs.
+
 7
 8
 
 9
+
+10
 
 Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 9 oct. 1992 sur la statistique
 fédérale, en vigueur depuis le 1er août 1993 (RO 1993 2080; FF 1992 I 353).
@@ -405,6 +413,8 @@ vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 Abrogé par le ch. II 32 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière
 et de la répartition des tâches entre la Confédération et les cantons (RPT), avec effet au
 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+Nouvelle teneur selon le ch. 44 de l’annexe à la LF du 20 juin 2014 sur la formation
+continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689; FF 2013 3265).
 
 5
 
@@ -412,24 +422,16 @@ et de la répartition des tâches entre la Confédération et les cantons (RPT),
 
 Pêche
 
-Art. 13
+2 Il peut organiser des cours de formation continue pour le personnel chargé de la
 
-Formation et perfectionnement
-
-1 L’Office fédéral de l’environnement10 (office) soutient les autorités compétentes
-
-dans l’organisation des cours nécessaires à la formation spécifique des pêcheurs
-professionnels et des pisciculteurs.11
-2 Il peut organiser des cours de perfectionnement pour le personnel chargé de la sur-
-
-veillance de la pêche.
+surveillance de la pêche.
 Art. 14
 
 Allocations familiales versées aux pêcheurs professionnels
 
 Les pêcheurs professionnels qui exercent la pêche à titre principal ont droit à des
 allocations familiales conformément aux dispositions de la loi fédérale du 20 juin
-1952 sur les allocations familiales dans l’agriculture12.
+1952 sur les allocations familiales dans l’agriculture11.
 
 Section 6
 
@@ -454,16 +456,7 @@ Délits
 
 1 Sera puni d’une peine pécuniaire de 180 jours-amende au plus celui qui, intention-
 
-nellement, aura nui aux peuplements de poissons ou d’écrevisses ou en aura compromis l’existence:13
-
-10
-11
-
-12
-13
-
-6
-
+nellement, aura nui aux peuplements de poissons ou d’écrevisses ou en aura compromis l’existence:12
 a.
 
 en procédant à une intervention technique sans autorisation (art. 8);
@@ -472,19 +465,6 @@ b.
 
 en n’observant pas les conditions et les charges liées à une autorisation
 (art. 9, al. 1);
-
-La désignation de l’unité administrative a été adaptée en application l’art. 16 al. 3 de l’O
-du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-Nouvelle teneur selon le ch. I 18 de la LF du 18 juin 1999 sur la coordination et la
-simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
-(RO 1999 3071; FF 1998 2221).
-RS 836.1
-Nouvelle teneur selon le ch. II 4 de la LF du 19 mars 2010, en vigueur depuis le
-1er août 2010 (RO 2010 3233; FF 2009 4887).
-
-923.0
-
-LF
 
 c.
 
@@ -499,12 +479,29 @@ race ou de variété étrangère au pays ou à la région (art. 6, al. 4).
 
 2 Si l’auteur a agi par négligence, il sera passible d’une amende de 20 000 francs au
 
-plus.14
+plus.13
+
+11
+12
+13
+
+6
+
+RS 836.1
+Nouvelle teneur selon le ch. II 4 de la LF du 19 mars 2010, en vigueur depuis le
+1er août 2010 (RO 2010 3233; FF 2009 4887).
+Nouvelle teneur selon le ch. II 4 de la LF du 19 mars 2010, en vigueur depuis le
+1er août 2010 (RO 2010 3233; FF 2009 4887).
+
+923.0
+
+Pêche. LF
+
 Art. 17
 
 Contraventions
 
-1 Sera puni d’une amende de 20 000 francs au plus celui qui, intentionnellement:15
+1 Sera puni d’une amende de 20 000 francs au plus celui qui, intentionnellement:14
 
 a.
 
@@ -515,7 +512,7 @@ b.
 aura acquis, reçu en don ou écoulé des poissons, des écrevisses ou des organismes leur servant de pâture s’il savait ou devait présumer qu’ils avaient été
 obtenus par un acte punissable;
 
-c.16 aura contrevenu d’une autre manière aux dispositions de la présente loi, aux
+c.15 aura contrevenu d’une autre manière aux dispositions de la présente loi, aux
 prescriptions du Conseil fédéral qui prévoient la punissabilité de l’infraction
 ou à une décision individuelle faisant référence au présent article.
 2 La tentative et la complicité sont punissables.
@@ -525,7 +522,7 @@ Art. 18
 
 Application du droit pénal administratif
 
-Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif17
+Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif16
 s’appliquent par analogie aux actes punissables en vertu de la présente loi.
 Art. 19
 
@@ -538,36 +535,46 @@ graves ou réitérées.
 2 Le retrait administratif du droit de pêche par l’autorité cantonale compétente est
 réservé.
 
+Art. 20
+
+Poursuite pénale
+
+1 La poursuite pénale et le jugement des infractions sont du ressort des cantons.
+2 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires17 poursuit et
+juge les infractions commises lors de l’importation. S’il y a simultanément infraction
+à la loi du 18 mars 2005 sur les douanes18 ou à la loi du 12 juin 2009 sur la TVA19,
+l’Administration fédérale des douanes poursuit et juge ces infractions.20
+3 Si un acte constitue à la fois une infraction visée à l’al. 2 et une infraction à la loi
+
+fédérale du 16 mars 2012 sur les espèces protégées21, à la loi fédérale du
 14
 15
 16
 17
+18
+19
+20
+21
 
-Nouvelle teneur selon le ch. II 4 de la LF du 19 mars 2010, en vigueur depuis le
-1er août 2010 (RO 2010 3233; FF 2009 4887).
 Nouvelle teneur selon le ch. II 4 de la LF du 19 mars 2010, en vigueur depuis le
 1er août 2010 (RO 2010 3233; FF 2009 4887).
 Nouvelle teneur selon le ch. II 4 de la LF du 19 mars 2010, en vigueur depuis le
 1er août 2010 (RO 2010 3233; FF 2009 4887).
 RS 313.0
+La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+RS 631.0
+RS 641.20
+Nouvelle teneur selon le ch. 6 de l’annexe 1 à la LF du 16 mars 2012 sur les espèces
+protégées, en vigueur depuis le 1er oct. 2013 (RO 2013 3095; FF 2011 6439).
+RS 453
 
 7
 
 923.0
-Art. 20
 
 Pêche
 
-Poursuite pénale
-
-1 La poursuite pénale et le jugement des infractions sont du ressort des cantons.
-2 L’Office vétérinaire fédéral poursuit et juge les infractions commises lors de
-l’importation. S’il y a simultanément infraction à la loi du 18 mars 2005 sur les
-douanes18 ou à la loi du 12 juin 2009 sur la TVA19, l’Administration fédérale des
-douanes poursuit et juge ces infractions.20
-3 Si un acte constitue à la fois une infraction visée à l’al. 2 et une infraction à la loi
-
-fédérale du 16 mars 2012 sur les espèces protégées21, à la loi fédérale du
 16 décembre 2005 sur la protection des animaux22, à la loi du 18 mars 2005 sur les
 douanes, à la loi du 12 juin 2009 sur la TVA, à la loi du 9 octobre 1992 sur les
 denrées alimentaires23 ou à la loi du 1er juillet 1966 sur les épizooties24 et qu’elles
@@ -591,41 +598,8 @@ cantonaux chargés de la surveillance de la pêche dans les eaux frontière suis
 4 L’autorité fédérale qui exécute une autre loi fédérale ou un traité international est,
 dans l’accomplissement de cette tâche, responsable également de l’application de la
 loi sur la pêche. Avant de rendre sa décision, elle consulte les cantons concernés.
-L’office et les autres services fédéraux concernés collaborent à l’exécution conformément aux art. 62a et 62b de la loi fédérale du 21 mars 1997 sur l’organisation du
-gouvernement et de l’administration26.27
-
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-
-8
-
-RS 631.0
-RS 641.20
-Nouvelle teneur selon le ch. 6 de l’annexe 1 à la LF du 16 mars 2012 sur les espèces
-protégées, en vigueur depuis le 1er oct. 2013 (RO 2013 3095; FF 2011 6439).
-RS 453
-RS 455
-RS 817.0
-RS 916.40
-Nouvelle teneur selon le ch. 6 de l’annexe 1 à la LF du 16 mars 2012 sur les espèces
-protégées, en vigueur depuis le 1er oct. 2013 (RO 2013 3095; FF 2011 6439).
-RS 172.010
-Introduit par le ch. I 18 de la LF du 18 juin 1999 sur la coordination et la simplification
-des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071;
-FF 1998 2221).
-
-923.0
-
-LF
-
+L’Office fédéral de l’environnement et les autres services fédéraux concernés collaborent à l’exécution conformément aux art. 62a et 62b de la loi du 21 mars 1997 sur
+l’organisation du gouvernement et de l’administration26.27
 5 Si la procédure définie à l’al. 4 n’est pas adaptée à certaines tâches, le Conseil
 
 fédéral réglemente l’exécution de celles-ci par les services fédéraux concernés.28
@@ -637,6 +611,35 @@ Cantons
 
 combe pas à la Confédération.
 2 Ils édictent les dispositions nécessaires.
+
+22
+23
+24
+25
+26
+
+27
+28
+
+8
+
+RS 455
+RS 817.0
+RS 916.40
+Nouvelle teneur selon le ch. 6 de l’annexe 1 à la LF du 16 mars 2012 sur les espèces
+protégées, en vigueur depuis le 1er oct. 2013 (RO 2013 3095; FF 2011 6439).
+Introduit par le ch. I 18 de la LF du 18 juin 1999 sur la coordination et la simplification
+des procédures de décision (RO 1999 3071; FF 1998 2221). Nouvelle teneur de la phrase
+selon le ch. 44 de l’annexe à la LF du 20 juin 2014 sur la formation continue, en vigueur
+depuis le 1er janv. 2017 (RO 2016 689; FF 2013 3265).
+RS 172.010
+Introduit par le ch. I 18 de la LF du 18 juin 1999 sur la coordination et la simplification
+des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071;
+FF 1998 2221).
+
+923.0
+
+Pêche. LF
 
 Art. 22a29
 
@@ -653,7 +656,7 @@ Surveillance de la pêche
 
 1 Les cantons pourvoient à une surveillance efficace de la pêche. Ils assurent égale-
 
-ment la formation et le perfectionnement des agents chargés de la surveillance.
+ment la formation et la formation continue des agents chargés de la surveillance.30
 2 Lorsque l’accomplissement de leur tâche l’exige, les agents chargés de la surveil-
 
 lance et les experts auxquels ils ont recours ont en tout temps accès aux installations
@@ -685,23 +688,6 @@ Approbation d’actes législatifs cantonaux
 
 cantons soumettent à l’approbation de la Confédération leurs dispositions
 d’exécution concernant:
-
-28
-
-29
-
-Introduit par le ch. I 18 de la LF du 18 juin 1999 sur la coordination et la simplification
-des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071;
-FF 1998 2221).
-Introduit par le ch. 3 de l’annexe à la LF du 21 déc. 1995, en vigueur depuis
-le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
-
-9
-
-923.0
-
-Pêche
-
 a.
 
 l’exploitation (art. 3);
@@ -717,8 +703,23 @@ les espèces et les races menacées (art. 5).
 2 Les actes législatifs dont la durée de validité n’excède pas trois mois ne sont pas
 
 soumis à l’approbation.
-Art. 26a30
-Art. 26b31
+
+29
+30
+
+Introduit par le ch. 3 de l’annexe à la LF du 21 déc. 1995, en vigueur depuis le
+1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
+Nouvelle teneur selon le ch. 44 de l’annexe à la LF du 20 juin 2014 sur la formation
+continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689; FF 2013 3265).
+
+9
+
+923.0
+
+Pêche
+
+Art. 26a31
+Art. 26b32
 
 Section 9
 
@@ -728,9 +729,9 @@ Art. 27
 
 Abrogation et modification de lois fédérales
 
-1. La loi fédérale du 14 décembre 1973 sur la pêche32 est abrogée.
-2. et 3. …33
-Art. 2834
+1. La loi fédérale du 14 décembre 1973 sur la pêche33 est abrogée.
+2. et 3. …34
+Art. 2835
 Art. 29
 
 Référendum et entrée en vigueur
@@ -749,16 +750,17 @@ qui suit un délai de deux ans après l’acceptation de la loi par le peuple.
 3 L’art. 6 entre en vigueur après l’échéance du délai référendaire ou lorsque la loi a
 
 été acceptée par le peuple.
-Date de l’entrée en vigueur35: 1er janvier 1994
+Date de l’entrée en vigueur36: 1er janvier 1994
 Art. 6: 1er octobre 1991
-30
 
 31
 
 32
+
 33
 34
 35
+36
 
 10
 
