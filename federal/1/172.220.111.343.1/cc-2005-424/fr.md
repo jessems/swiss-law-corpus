@@ -4,8 +4,8 @@ sr: "172.220.111.343.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/424"
 title: "Ordonnance du DDPS du 21 juin 2005 régissant l'évaluation des fonctions particulières du DDPS (Ordonnance sur l'évaluation des fonctions du DDPS)"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/424/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-424-20160101-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/424/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-424-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ particulières du DDPS
 172.220.111.343.1
 
 (Ordonnance sur l’évaluation des fonctions du DDPS)
-du 21 juin 2005 (Etat le 1er janvier 2016)
+du 21 juin 2005 (Etat le 1er janvier 2017)
 
 Le Département fédéral de la défense, de la protection de la population et
 des sports (DDPS),
@@ -166,8 +166,9 @@ musicien)
 
 5
 
-Nouvelle teneur selon le ch. II al. 1 de l’O du DDPS du 7 déc. 2015, en vigueur depuis le
-1er janv. 2016 (RO 2015 5043).
+Nouvelle teneur selon le ch. II al. 1 de l’O du DDPS du 7 déc. 2015 (RO 2015 5043).
+Mise à jour selon le ch. II de l’O du DDPS du 8 juil. 2016, en vigueur depuis le
+1er janv. 2017 (RO 2016 2835).
 
 3
 
@@ -353,9 +354,6 @@ chef d’instruction spécialisée, de suppl chef Bases Personnel militaire (BPM
 1.19
 
 Sous-officier de carrière
-
-23
-
 Les sof carr qui ont achevé avec succès le SP 2 et qui sont engagés
 en qualité d’aide cdmt à l’échelon D, du chef Gestion de
 l’engagement et de la carrière (GEC) des sof carr, des Forces terrestres (FT), des Forces aériennes (FA), de la Base logistique de
@@ -363,6 +361,14 @@ l’armée (BLA), de la FSCA, de la Base d’aide au commandement
 (BAC) et du cdt FOAP, en qualité de directeur de stage à l’ESCA ou
 de chef BPM
 (groupe d’engagement 5)
+
+6
+
+23
+
+O sur l’évaluation des fonctions du DDPS
+
+172.220.111.343.1
 
 2
 
@@ -386,25 +392,13 @@ membres de la police militaire
 2.2
 
 Officier de carrière spécialiste
+
+15
+
 Les officiers de carrière spécialistes (of carr spéc) qui ont achevé
 avec succès leur instruction de base et qui sont engagés auprès du
 CFS en tant que spécialistes des opérations de logistique (spéc log
 ops) ou de transport (spéc trans ops)
-
-6
-
-15
-
-O sur l’évaluation des fonctions du DDPS
-
-Chiffre
-
-172.220.111.343.1
-
-Fonction, critères d’évaluation
-
-cs
-
 Les aspirants officiers de carrière spécialistes titulaires d’un certificat
 fédéral de capacité, pendant leur instruction de base pour devenir
 membres du Détachement de reconnaissance de l’armée 10
@@ -446,6 +440,19 @@ Officier de carrière spécialiste
 Les of carr spéc titulaires d’un certificat fédéral de capacité et ayant
 suivi une formation à la sécurité, qui exercent la fonction de chef
 d’engagement (chef eng) lors de transports de sécurité
+
+7
+
+172.220.111.343.1
+
+Conseil fédéral et administration fédérale
+
+Chiffre
+
+Fonction, critères d’évaluation
+
+cs
+
 2.7
 
 Officier de carrière spécialiste
@@ -466,19 +473,6 @@ Officier de carrière spécialiste
 Les of carr spéc titulaires d’un certificat fédéral de capacité, ayant
 suivi une formation à la sécurité et disposant de connaissances étendues, qui sont engagés en qualité d’of eng ou d’of EM à l’EM CFS,
 ou qui exercent une fonction équivalente
-
-7
-
-172.220.111.343.1
-
-Conseil fédéral et administration fédérale
-
-Chiffre
-
-Fonction, critères d’évaluation
-
-cs
-
 2.9
 
 Officier de carrière spécialiste
@@ -515,12 +509,24 @@ dét ou de chef EOD/PSO
 2.12
 
 Officier de carrière spécialiste
-
-25
-
 Les of carr spéc titulaires d’un certificat fédéral de capacité et ayant
 suivi une formation de policier ou une formation spéciale, qui sont
 engagés en qualité de cdt dét spéc PM
+
+8
+
+25
+
+O sur l’évaluation des fonctions du DDPS
+
+172.220.111.343.1
+
+Chiffre
+
+Fonction, critères d’évaluation
+
+cs
+
 2.13
 
 Sous-officier de carrière spécialiste
@@ -533,27 +539,15 @@ devenir membres de la police militaire
 2.14
 
 Sous-officier de carrière spécialiste
+
+12
+
 Les aspirants sous-officiers de carrière spécialistes titulaires d’un
 certificat fédéral de capacité, pendant leur instruction de base pour
 devenir membres du DRA 10
 Les sous-officiers de carrière spécialistes (sof carr spéc) titulaires
 d’un certificat fédéral de capacité et ayant suivi une formation à la
 sécurité, qui sont engagés dans la PM mob
-
-8
-
-12
-
-O sur l’évaluation des fonctions du DDPS
-
-172.220.111.343.1
-
-Chiffre
-
-Fonction, critères d’évaluation
-
-cs
-
 2.15
 
 Sous-officier de carrière spécialiste
@@ -597,6 +591,19 @@ suivi une formation à la sécurité, une formation de policier ou une
 formation spéciale, qui sont engagés en qualité de suppléant du chef
 de poste (suppl chef po) PM, de chef gr PM mob ou de sof sup
 auprès du dét spéc PM, ou qui exercent une fonction équivalente
+
+9
+
+172.220.111.343.1
+
+Conseil fédéral et administration fédérale
+
+Chiffre
+
+Fonction, critères d’évaluation
+
+cs
+
 2.19
 
 Sous-officier de carrière spécialiste
@@ -611,19 +618,6 @@ circ), de spécialiste EMUNEX, d’aide à l’instruction dans les formations d
 de sof sup ambulancier (ambul) auprès du dét spéc MP, ou qui exercent une fonction équivalente
 Les sof carr spéc ayant achevé avec succès leur instruction de base
 pour devenir opérateur au DRA 10
-
-9
-
-172.220.111.343.1
-
-Conseil fédéral et administration fédérale
-
-Chiffre
-
-Fonction, critères d’évaluation
-
-cs
-
 2.20
 
 Sous-officier de carrière spécialiste
@@ -632,7 +626,8 @@ Sous-officier de carrière spécialiste
 
 Les sof carr spéc titulaires d’un certificat fédéral de capacité, ayant
 suivi une formation à la sécurité, une formation de policier ou une
-formation spéciale (intervention, EMUNEX), et disposant de connaissances étendues, qui sont engagés en qualité de sof
+formation spéciale (intervention, EMUNEX), et disposant de
+connaissances étendues, qui sont engagés en qualité de sof
 d’engagement PM, de chef po PM, d’expert EMUNEX, de chef log
 ops/suppl chef du support au CFS, d’instructeur spécialiste au CFS,
 ou qui exercent une fonction équivalente
@@ -661,11 +656,23 @@ police criminelle militaire ou de sof sup dans l’EM CFS
 2.23
 
 Soldat de carrière
+Les aspirants soldats de carrière titulaires d’un certificat fédéral de
+capacité, pendant leur instruction de base PM
 
 10
 
-Les aspirants soldats de carrière titulaires d’un certificat fédéral de
-capacité, pendant leur instruction de base PM
+10
+
+O sur l’évaluation des fonctions du DDPS
+
+172.220.111.343.1
+
+Chiffre
+
+Fonction, critères d’évaluation
+
+cs
+
 2.24
 
 Soldat de carrière
@@ -694,19 +701,6 @@ Pilote militaire de carrière
 
 Les aspirants pilotes militaires de carrière pendant leur instruction de
 base pour devenir pilotes militaires de carrière (pil mil carr)
-
-10
-
-O sur l’évaluation des fonctions du DDPS
-
-172.220.111.343.1
-
-Chiffre
-
-Fonction, critères d’évaluation
-
-cs
-
 3.2
 
 Pilote militaire de carrière
@@ -741,6 +735,19 @@ Les pil mil carr ayant des responsabilités de commandement supérieures et des 
 commandant de stage de formation pour la sélection des pilotes/l’instruction de base aéronautique ou de cdt du Service de
 transport aérien de la Confédération (STAC), ou qui exercent une
 fonction équivalente
+
+11
+
+172.220.111.343.1
+
+Conseil fédéral et administration fédérale
+
+Chiffre
+
+Fonction, critères d’évaluation
+
+cs
+
 3.6
 
 Pilote militaire de carrière
@@ -765,19 +772,6 @@ responsabilités techniques supérieures ainsi que des compétences
 pilotes des Forces aériennes, de chef de l’Air Traffic Management
 (chef ATM) ou de chef Planification, projets et essais (chef PPE), ou
 qui exercent une fonction équivalente
-
-11
-
-172.220.111.343.1
-
-Conseil fédéral et administration fédérale
-
-Chiffre
-
-Fonction, critères d’évaluation
-
-cs
-
 3.8
 
 Opérateur de bord de carrière
@@ -793,14 +787,27 @@ Opérateur de bord de carrière
 20
 
 Les op bord carr, les opérateurs FLIR de carrière ou les photographes de bord de carrière dont les obligations sont très exigeantes
-3.10
+3.9a
 
 Opérateur de bord de carrière
 
-26
+22
 
+Les op bord carr, opérateurs FLIR ou photographes de bord de
+carrière qui exécutent de manière indépendante des tâches particulièrement difficiles pour les Forces aériennes.
+3.10
+
+Opérateur de bord de carrière
 Les op bord carr ayant des responsabilités techniques supérieures qui
 sont engagés en qualité de chef d’un service spécialisé, ou qui exercent une fonction équivalente
+
+12
+
+26
+
+O sur l’évaluation des fonctions du DDPS
+
+172.220.111.343.1
 
 4
 
@@ -840,26 +847,14 @@ cdt U et qui exercent cette fonction
 4.4
 
 Officier contractuel
+
+24
+
 Les juges d’instruction militaires qui, en tant qu’autorité de poursuite
 pénale de la justice militaire, procèdent à des enquêtes pénales dans
 la juridiction militaire, en particulier dans le domaine du code pénal
 militaire, de la loi fédérale sur la circulation routière et en cas de
 violation du droit international humanitaire
-
-12
-
-24
-
-O sur l’évaluation des fonctions du DDPS
-
-172.220.111.343.1
-
-Chiffre
-
-Fonction, critères d’évaluation
-
-cs
-
 4.5
 
 Sous-officier contractuel
@@ -896,6 +891,11 @@ Soldat contractuel
 Les soldats contractuels ayant achevé leur instruction (soldat [sdt],
 appointé [app] appointé-chef [app chef]) et qui sont engagés en
 qualité de soldat dans diverses fonctions
+13
+
+172.220.111.343.1
+
+Conseil fédéral et administration fédérale
 
 5
 
@@ -916,12 +916,6 @@ Moniteur de conduite
 Les moniteurs de conduite titulaires du permis fédéral de moniteur
 de conduite et d’une autorisation d’enseigner la conduite, qui sont
 occupés à plein temps comme moniteurs de conduite
-
-13
-
-172.220.111.343.1
-
-Conseil fédéral et administration fédérale
 
 6
 
@@ -965,15 +959,20 @@ régional ou une infirmerie
 6.4
 
 Responsable du Service des soins de l’armée
-
-25
-
 Les professionnels de soins titulaires d’un Bachelor of Science en
 soins infirmiers ou ayant achevé une formation d’infirmier diplômé
 ES et bénéficiant de plusieurs années d’expérience dans un domaine
 professionnel lié à la fonction ainsi que dans la conduite, qui assument la responsabilité générale de la conception, de l’organisation et
 de la formation du service des soins stationnaires et de la prise en
 charge ambulatoire des patients au sein de l’armée
+
+14
+
+25
+
+O sur l’évaluation des fonctions du DDPS
+
+172.220.111.343.1
 
 7
 
@@ -995,19 +994,6 @@ Les collaborateurs qui, au bénéfice d’une formation élémentaire,
 assurent, sur une place de tir (pl tir), le fonctionnement
 d’installations, des travaux de réparation et d’entretien et des tâches
 liées à la sécurité
-
-14
-
-O sur l’évaluation des fonctions du DDPS
-
-172.220.111.343.1
-
-Chiffre
-
-Fonction, critères d’évaluation
-
-cs
-
 7.2
 
 Chef de place de tir
@@ -1215,6 +1201,24 @@ d’expérience et titulaires du brevet fédéral de formateur, qui exercent
 en même temps la fonction de chef de projet partiel chargé de
 l’élaboration de documents d’instruction et qui sont engagés en
 qualité de responsable de manifestations sur des sites externes
+
+8
+
+18
+
+Nouvelle teneur selon le ch. II al. 1 de l’O du DDPS du 7 déc. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5043).
+
+O sur l’évaluation des fonctions du DDPS
+
+172.220.111.343.1
+
+Chiffre
+
+Fonction, critères d’évaluation
+
+cs
+
 5
 
 Ingénieur système
@@ -1227,23 +1231,6 @@ de la technique des réseaux, titulaires du brevet fédéral de formateur
 et disposant de plusieurs années d’expérience, qui sont engagés en
 qualité d’enseignant lors de cours destinés aux cadres, aux spécialistes et au personnel enseignant dans le domaine de la protection de
 la population, ainsi qu’en qualité de responsable système et de chef
-8
-
-18
-
-Nouvelle teneur selon le ch. II al. 1 de l’O du DDPS du 7 déc. 2015, en vigueur depuis le
-1er janv. 2016 (RO 2015 5043).
-
-O sur l’évaluation des fonctions du DDPS
-
-Chiffre
-
-172.220.111.343.1
-
-Fonction, critères d’évaluation
-
-cs
-
 de projet partiel chargé de l’élaboration de documents pour
 l’instruction technique
 6
@@ -1278,12 +1265,13 @@ Chef de domaine spécialisé
 
 Les enseignants ayant achevé une formation à la conduite et assurant
 la conduite globale d’un domaine spécialisé sur les plans technique,
-administratif, financier et du personnel, qui assument la responsabilité de l’ensemble de l’organisation technique, de la coordination et de
-la mise sur pied de manifestations, qui sont chargés, en tant que
+administratif, financier et du personnel, qui assument la responsabilité de l’ensemble de l’organisation technique, de la coordination et
+de la mise sur pied de manifestations, qui sont chargés, en tant que
 chefs de projet, de projets complexes à l’échelon de l’office et du
-secteur d’activité, ainsi que du développement continu de leur domaine spécialisé en prenant en compte toutes les informations relatives à l’état du développement des domaines au sein et en dehors de
-la protection de la population, et qui garantissent la formation et le
-perfectionnement de leur personnel subordonné
+secteur d’activité, ainsi que du développement continu de leur
+domaine spécialisé en prenant en compte toutes les informations
+relatives à l’état du développement des domaines au sein et en
+dehors de la protection de la population, et qui garantissent la formation et le perfectionnement de leur personnel subordonné
 
 19
 
@@ -1308,7 +1296,8 @@ Maître d’éducation physique
 20
 
 Les titulaires du diplôme I ou II de maître d’éducation physique
-délivré par une haute école et les collaborateurs disposant du diplôme de maître de sport de l’OFSPO (HEFSM) ou ayant achevé
+délivré par une haute école et les collaborateurs disposant du
+diplôme de maître de sport de l’OFSPO (HEFSM) ou ayant achevé
 avec succès une formation de maître de sport dans une école privée
 en vue d’accomplir des tâches équivalentes, qui exercent la fonction
 d’enseignant spécialisé, de maître de classe ou de chef de cours
