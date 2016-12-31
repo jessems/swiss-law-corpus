@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "850.14"
 title: "Verordnung über die Bewilligung und Beaufsichtigung von Heimen"
 lang: "de"
-version: "2013-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/850.14/versions/1671/show_as_json"
+version: "2017-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/850.14/versions/2489/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3433"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>über die Bewilligung und Beaufsichtigung von Heimen
 
 (Heimverordnung)
 
-Vom 25.09.2001 (Stand 01.01.2013)
+Vom 25.09.2001 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf § 74 Absatz 2 der Kantonsverfassung[^1],
+gestützt auf § 74 Abs. 2 der Kantonsverfassung[^1],
 
 beschliesst:
 
@@ -27,10 +27,10 @@ beschliesst:
 
 ###### § 1 Regelungsbereich
 
-<sup>1</sup> Diese Verordnung vollzieht
+<sup>1</sup> Diese Verordnung vollzieht:
 
-- a. die eidgenössische Verordnung vom 19. Oktober 1977[^2] über die Aufnahme von Pflegekindern (kurz: Pflegekinderverordnung) im Bereich der Heimpflege,
-- b. das Sozialhilfegesetz vom 21. Juni 2001[^3] (SHG) im Bereich der Bewilligung und Aufsicht über Heime.
+- a. die eidgenössische Verordnung vom 19. Oktober 1977[^2] über die Aufnahme von Pflegekindern (kurz: Pflegekinderverordnung) im Bereich der Heimpflege;
+- b. das Sozialhilfegesetz (SHG) vom 21. Juni 2001[^3] im Bereich der Bewilligung und Aufsicht über Heime.
 
 <sup>2</sup> Sie gilt nicht für Einrichtungen, die einer spezialgesetzlichen Heimaufsicht unterstehen.
 
@@ -77,7 +77,7 @@ beschliesst:
 
 ###### § 7 Bewilligungs- und Aufsichtsbehörde (§ 26 Abs. 1 SHG)
 
-<sup>1</sup> Zuständige Behörde im Sinne von Artikel 2 Absatz 2 Buchstabe a der eigenössischen Pflegekinderverordnung[^4] ist für die Bewilligung und die Aufsicht eines Heims für Kinder und Jugendliche das Amt für Kind, Jugend und Behindertenangebote (kurz: Amt). \*
+<sup>1</sup> Zuständige Behörde im Sinne von Art. 2 Abs. 2 Bst. a der eigenössischen Pflegekinderverordnung[^4] ist für die Bewilligung und die Aufsicht eines Heims für Kinder und Jugendliche das Amt für Kind, Jugend und Behindertenangebote (kurz: Amt). \*
 
 <sup>2</sup> ... \*
 
@@ -174,7 +174,7 @@ beschliesst:
 
 <sup>1</sup> Bewilligungsbehörde ist:
 
-- a. \* das Amt für diejenigen Heime, die überwiegend Personen mit einer Behinderung betreuen, gemäss den Definitionen der Institutionen des Bundesgesetzes[^6] über die Institutionen zur Förderung der Eingliederung von invaliden Personen (IFEG);
+- a. \* …
 - b. \* der kantonsärztliche Dienst für diejenigen Heime, in denen eine stationäre Therapie oder Rehabilitation für alkohol- oder drogenkranke Personen angeboten wird;
 - c. das kantonale Sozialamt für die übrigen Heime.
 
@@ -214,6 +214,7 @@ GS 34.0278
 | 04.12.2012 | 01.01.2013 | § 6 Abs. 1, Bst. b. | geändert | wg. GS 37.1145 |
 | 04.12.2012 | 01.01.2013 | § 7 Abs. 1 | geändert | wg. GS 37.1145 |
 | 04.12.2012 | 01.01.2013 | § 8a | totalrevidiert | wg. GS 37.1145 |
+| 06.12.2016 | 01.01.2017 | § 17 Abs. 1, Bst. a. | aufgehoben | GS 2016.072 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -237,6 +238,7 @@ GS 34.0278
 | § 15 Abs. 1 | 19.08.2003 | 01.07.2003 | geändert | GS 34.1152 |
 | § 17 | 19.08.2003 | 01.07.2003 | totalrevidiert | GS 34.1152 |
 | § 17 Abs. 1, Bst. a. | 18.10.2011 | 01.01.2012 | geändert | GS 37.655 |
+| § 17 Abs. 1, Bst. a. | 06.12.2016 | 01.01.2017 | aufgehoben | GS 2016.072 |
 | § 17 Abs. 1, Bst. b. | 20.11.2007 | 01.01.2008 | geändert | GS 36.383 |
 | § 18 | 20.11.2007 | 01.01.2008 | aufgehoben | GS 36.383 |
 
@@ -245,4 +247,3 @@ GS 34.0278
 [^3]: GS 34.143, SGS 850
 [^4]: SR 211.222.338
 [^5]: GS 35.726 SGS 855.2
-[^6]: Bbl 2005 6029
