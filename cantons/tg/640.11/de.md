@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "640.11"
 title: "Verordnung des Regierungsrates zum Gesetz über die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/86626/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/86631/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17607"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates zum Gesetz über die
 Staats- und Gemeindesteuern
-vom 10. November 1992 (Stand 1. Januar 2016)
+vom 10. November 1992 (Stand 1. Januar 2017)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -548,7 +548,8 @@ wählen, können die Meldung gemäss Absatz 1 zusammen mit der monatlichen Abrec
 5. Steuern vom Grundeigentum
 § 27
 Wirtschaftliche Handänderung
-1 Als Rechtsgeschäfte, die hinsichtlich der Verfügungsgewalt über Grundstücke wirtschaftlich wie Veräusserungen wirken, sind insbesondere anzusehen:
+1 Als Rechtsgeschäfte, die hinsichtlich der Verfügungsgewalt über Grundstücke
+wirtschaftlich wie Veräusserungen wirken, sind insbesondere anzusehen:
 1.
 Veräusserung einer beherrschenden Beteiligung an einer Immobiliengesellschaft oder -genossenschaft;
 2.
@@ -607,7 +608,8 @@ Umwandlung) auf eine andere Personenunternehmung (Einzelfirma, Personengesellsch
 keine Grundstückgewinn- und Handänderungssteuern erhoben.
 2 Werden während den der Umstrukturierung nachfolgenden fünf Jahren Beteiligungsrechte zu einem über dem übertragenen steuerlichen Eigenkapital liegenden
 Preis veräussert, werden die übertragenen stillen Reserven auf den Grundstücken mit
-der Grundstückgewinn- und Handänderungssteuer nach den §§ 204 bis 206 des Gesetzes nachbesteuert. Die Steuerbilanz der juristischen Person wird entsprechend angepasst.
+der Grundstückgewinn- und Handänderungssteuer nach den §§ 204 bis 206 des Gesetzes nachbesteuert. Die Steuerbilanz der juristischen Person wird entsprechend
+angepasst.
 
 6. Steuerbehörden
 § 32
@@ -645,8 +647,9 @@ der Steuerrevisionstabelle bis spätestens am 31. Januar des folgenden Jahres ei
 1 Ein wichtiger Grund gemäss § 147 Absatz 1 des Steuergesetzes liegt vor, wenn ein
 überwiegendes öffentliches Interesse an der Auskunft über die Steuerdaten besteht.
 2 Ein überwiegendes öffentliches Interesse liegt vor, wenn die Auskunft über die
-Steuerdaten für die Erfüllung der öffentlichen Aufgabe notwendig ist, nicht auf andere Weise beschafft werden kann und keinen unverhältnismässigen Eingriff in die
-Rechte des Steuerpflichtigen darstellt.
+Steuerdaten für die Erfüllung der öffentlichen Aufgabe notwendig ist, nicht auf
+andere Weise beschafft werden kann und keinen unverhältnismässigen Eingriff in
+die Rechte des Steuerpflichtigen darstellt.
 3 Auskünfte an ausserkantonale Behörden können erteilt werden, sofern diese Gegenrecht halten.
 § 35a * Verfahren
 1 Gesuche um Auskunftserteilung oder Amtshilfe sind beim Departement für Finanzen und Soziales einzureichen. Sie sind zu begründen. Insbesondere sind Zweck und
@@ -916,6 +919,7 @@ der Veranlagung, dem Bezug und der Ablieferung der Steuern abgegolten.
 4 Für das Vollscanning der Steuerakten haben die Gemeinden eine Fallentschädigung
 von Fr. 5.– zu entrichten, welche mit der allgemeinen Mitwirkungsentschädigung
 nach § 201 Absatz 1 des Gesetzes verrechnet wird. *
+5 Für die Beschaffung und den Betrieb des Quellensteuerprogrammes hat jede Politische Gemeinde jährlich einen festen Betrag von Fr. 800.– sowie pro quellensteuerpflichtige Person Fr. 9.50 zu entrichten, welche mit der allgemeinen Mitwirkungsentschädigung nach § 201 Absatz 1 des Gesetzes verrechnet werden. *
 § 53
 Ablieferung
 1 Die im Laufe eines Monats eingegangenen Hauptsteuern sind bis zum Ende des
@@ -927,16 +931,15 @@ Verweigerung der Mitwirkungsentschädigung gemäss § 201 Absatz 3 des Gesetzes.
 § 54a * Aufteilung der Zinsen
 1 Die von der Bezugsbehörde erhobenen Ausgleichs- und Verzugszinsen sowie ausgerichteten Rückerstattungszinsen sind im Verhältnis der Anteile an den Gesamtsteuern auf die beteiligten Körperschaften zu verteilen.
 
-9. Gemeindesteuern
-§ 54b * Wechsel der Steuerpflicht
-1 Für die Folgen des Beginns, der Änderung oder des Endes der Steuerpflicht aufgrund persönlicher und wirtschaftlicher Zugehörigkeit im interkommunalen Verhältnis gelten die interkantonalen Grundsätze sinngemäss.
-
 24
 
 RRV Staats- und Gemeindesteuern (StV)
 
 640.11
 
+9. Gemeindesteuern
+§ 54b * Wechsel der Steuerpflicht
+1 Für die Folgen des Beginns, der Änderung oder des Endes der Steuerpflicht aufgrund persönlicher und wirtschaftlicher Zugehörigkeit im interkommunalen Verhältnis gelten die interkantonalen Grundsätze sinngemäss.
 § 55
 Kirchensteuern natürlicher Personen *
 1 Natürliche Personen haben Kirchensteuern zu entrichten, wenn sie einer Landeskirche angehören. Massgebend sind die Verhältnisse am Ende der Steuerperiode oder
@@ -962,6 +965,13 @@ berechnet. *
 Elektronische Erfassung
 1 Die Steuerverwaltung kann für die elektronische Erfassung im Sinn von § 153b des
 Gesetzes Dritte betrauen.
+
+25
+
+640.11
+
+RRV Staats- und Gemeindesteuern (StV)
+
 § 60 *
 Informationssicherheit
 1 Die elektronisch erfassten Daten und Informationen werden bei der Erfassung mit
@@ -971,12 +981,6 @@ eine Konformitätsprüfung. *
 § 61 *
 
 …
-
-25
-
-640.11
-
-RRV Staats- und Gemeindesteuern (StV)
 
 11. Übergangs- und Schlussbestimmungen *
 § 62
@@ -1011,18 +1015,17 @@ mehr.
 
 …
 
-§ 63b * Alleinerziehende
-1 Für verwitwete, getrennt lebende, geschiedene und ledige Steuerpflichtige, die mit
-Kindern oder unterstützungsbedürftigen Personen zusammenleben und deren Unterhalt zur Hauptsache bestreiten, gilt § 37 Absatz 2 des Gesetzes sinngemäss.
-2 Der Sozialabzug nach § 36 Absatz 2 Ziffer 5 des Gesetzes findet keine Anwendung
-mehr.
-
 26
 
 RRV Staats- und Gemeindesteuern (StV)
 
 640.11
 
+§ 63b * Alleinerziehende
+1 Für verwitwete, getrennt lebende, geschiedene und ledige Steuerpflichtige, die mit
+Kindern oder unterstützungsbedürftigen Personen zusammenleben und deren Unterhalt zur Hauptsache bestreiten, gilt § 37 Absatz 2 des Gesetzes sinngemäss.
+2 Der Sozialabzug nach § 36 Absatz 2 Ziffer 5 des Gesetzes findet keine Anwendung
+mehr.
 § 63c *
 Rückkaufsfähige Rentenversicherungen
 1 Rentenversicherungen unterliegen der Vermögenssteuer mit ihrem Rückkaufswert.
@@ -1792,13 +1795,13 @@ Element
 § 52 Abs. 2
 § 52 Abs. 2
 § 52 Abs. 4
+§ 52 Abs. 5
 § 54a
 § 54b
 § 55
 § 58
 § 58 Abs. 1
 Titel 10.
-§ 59
 § 59
 
 Beschluss
@@ -1839,6 +1842,7 @@ Beschluss
 13.05.2008
 30.11.2010
 30.11.2010
+06.12.2016
 28.11.2000
 28.11.2000
 18.08.1998
@@ -1846,7 +1850,6 @@ Beschluss
 26.11.2013
 27.11.2012
 18.10.1994
-27.11.2012
 
 Inkrafttreten
 01.01.1999
@@ -1886,6 +1889,7 @@ Inkrafttreten
 01.01.2008
 01.01.2011
 01.01.2011
+01.01.2017
 01.01.2001
 01.01.2001
 01.01.1999
@@ -1893,7 +1897,6 @@ Inkrafttreten
 01.01.2014
 01.01.2013
 01.01.1995
-01.01.2013
 
 Änderung
 geändert
@@ -1935,12 +1938,12 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 Titel geändert
 geändert
 geändert
 eingefügt
 aufgehoben
-eingefügt
 
 Amtsblatt
 ABl. 33/1998
@@ -1980,6 +1983,7 @@ ABl. 49/2006
 ABl. 49/2008
 ABl. 48/2010
 ABl. 48/2010
+ABl. 49/2016
 ABl. 48/2000
 ABl. 48/2000
 ABl. 33/1998
@@ -1987,12 +1991,12 @@ ABl. 45/2003
 ABl. 48/2013
 ABl. 48/2012
 ABl. 42/1994
-ABl. 48/2012
 
 31
 
 640.11
 Element
+§ 59
 § 60
 § 60
 § 60 Abs. 1
@@ -2025,6 +2029,7 @@ Titel 11.
 RRV Staats- und Gemeindesteuern (StV)
 
 Beschluss
+27.11.2012
 08.12.2009
 27.11.2012
 18.08.1998
@@ -2053,6 +2058,7 @@ Beschluss
 27.11.2012
 
 Inkrafttreten
+01.01.2013
 01.01.2010
 01.01.2013
 01.01.1999
@@ -2081,6 +2087,7 @@ Inkrafttreten
 01.01.2013
 
 Änderung
+eingefügt
 aufgehoben
 eingefügt
 geändert
@@ -2109,6 +2116,7 @@ aufgehoben
 eingefügt
 
 Amtsblatt
+ABl. 48/2012
 ABl. 50/2009
 ABl. 48/2012
 ABl. 33/1998
