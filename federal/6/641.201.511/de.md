@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/829"
 title: "Verordnung des EFD vom 11. Dezember 2009 über elektronische Daten und Informationen (ElDI-V)"
 short: "ElDI-V"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/829/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-829-20100101-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/829/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-829-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,13 @@ Verordnung des EFD
 641.201.511
 
 (ElDI-V)
-vom 11. Dezember 2009 (Stand am 1. Januar 2010)
+vom 11. Dezember 2009 (Stand am 1. Januar 2017)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf Artikel 125 der Mehrwertsteuerverordnung vom 27. November 20091
 (MWSTV),
 verordnet:
+
 Art. 1
 
 Gegenstand und Zweck
@@ -45,72 +46,42 @@ b.
 Prüfungen am Sitz der Eidgenössischen Steuerverwaltung (ESTV) von Daten, die ihr durch die steuerpflichtige Person aufgrund des geltenden Rechts
 zugänglich zu machen sind.
 
-2 Als elektronische Signaturen im Sinn dieser Verordnung gelten fortgeschrittene
-Signaturen nach Artikel 2 Buchstabe b des Bundesgesetzes vom 19. Dezember
-20032 über die elektronische Signatur (ZertES), die die folgenden Bedingungen
-erfüllen:
+2 Als elektronische Signaturen im Sinn dieser Verordnung gelten Signaturen nach
 
-a.
-
-Sie beruhen auf einem Zertifikat, das von einer nach Artikel 3 ZertES anerkannten Anbieterin von Zertifizierungsdiensten unter Einhaltung der Pflichten im Sinn des 5. Abschnittes ZertES ausgestellt wurde und das die folgenden Angaben enthält:
-1. die Seriennummer,
-2. den Namen der natürlichen oder juristischen Person, die den Signaturprüfschlüssel innehat,
-3. den Signaturprüfschlüssel,
+Artikel 2 Buchstaben c–e des Bundesgesetzes vom 18. März 20162 über die elektronische Signatur, sofern sie keine Einschränkungen enthalten, die die Verwendung zu
+Zwecken dieser Verordnung ausschliessen.3
+3 und 4 …4
 
 AS 2009 6803
 1
 SR 641.201
 2
 SR 943.03
+3
+Fassung gemäss Ziff. I der V des EFD vom 23. Nov. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4615).
+4
+Aufgehoben durch Ziff. I der V des EFD vom 23. Nov. 2016, mit Wirkung seit
+1. Jan. 2017 (AS 2016 4615).
 
 1
 
 641.201.511
-4.
-5.
-
-b.
+Art. 3
 
 Steuern
 
-die Gültigkeitsdauer,
-den Namen, den Niederlassungsstaat und die fortgeschrittene elektronische Signatur der Anbieterin, durch die das Zertifikat ausgestellt wurde.
-
-Die Anforderungen an die Generierung von Signatur- und Signaturprüfschlüsseln nach Artikel 6 Absatz 1 ZertES sowie die Anforderungen an die
-Signaturerstellungseinheiten nach Artikel 6 Absatz 2 Buchstaben b und c
-ZertES sind erfüllt.
-
-3 Den
-
-elektronischen Signaturen nach Absatz 2 gleichgestellt sind elektronische
-Signaturen, die Artikel 14 Absatz 2bis des Obligationenrechts3 erfüllen, sofern sie
-keine Einschränkungen enthalten, die die Verwendung zu Zwecken dieser Verordnung ausschliessen.
-4 Die ESTV kann technische und administrative Vorschriften für fortgeschrittene
-
-Signaturen und für Zertifikate nach Absatz 2, namentlich für deren Erzeugung,
-Ausgabe sowie Verwendung erlassen.
-Art. 3
-
 Beweiskraft
 
-1 Die in Artikel 122 Absatz 1 MWSTV verlangten Voraussetzungen für die Beweis-
+1 Werden elektronische Daten signiert übermittelt und aufbewahrt, so sind die An-
 
-kraft elektronischer Daten sind erfüllt, sofern:
-
-3
-
-2
-
+forderungen an ihre Beweiskraft erfüllt, sofern:5
 a.
 
 die Übermittlung und die Aufbewahrung von Daten mittels elektronischer
 Signatur abgesichert sind;
 
-b.
-
-das durch eine Anbieterin von Zertifizierungsdiensten nach Artikel 2 Absatz 2 ausgestellte Zertifikat zum Zeitpunkt der Signaturerstellung gültig
-war;
-
+b.6 das Zertifikat zum Zeitpunkt der Signaturerstellung gültig war;
 c.
 
 die elektronischen Daten bis zum Ablauf der Aufbewahrungsdauer nach Artikel 11 im notwendigen Umfang mittels Verifikation der elektronischen
@@ -118,13 +89,9 @@ Signatur auf Integrität, Authentizität und Signaturberechtigung geprüft werde
 Daten systematisch nach abgeschlossener Übermittlung, spätestens aber vor
 ihrer Verwendung, stattfindet und das Ergebnis dokumentiert ist;
 
-d.
-
-der zur Überprüfung der elektronischen Signatur notwendige öffentliche
-Schlüssel mit den abgesicherten Daten aufbewahrt wird; dies gilt auch für
-das durch eine anerkannte Anbieterin von Zertifizierungsdiensten ausgestellte Zertifikat nach Buchstabe b, sofern das Zertifikat nicht veröffentlicht
-wurde;
-
+d.7 der zur Überprüfung der elektronischen Signatur notwendige öffentliche
+Schlüssel mit den abgesicherten Daten aufbewahrt wird, ausser wenn das
+Zertifikat veröffentlicht wurde;
 e.
 
 bei Einsatz von Kryptografietechniken der Schlüssel zur Entschlüsselung
@@ -137,12 +104,6 @@ keine Pseudonyme verwendet werden; und
 g.
 
 die Schlüssel im Zeitpunkt ihrer Verwendung unzweifelhaft als sicher betrachtet werden konnten.
-
-SR 220
-
-Elektronische Daten und Informationen
-
-641.201.511
 
 2 Elektronische Daten, die der Leistungsempfänger oder die Leistungsempfängerin
 
@@ -164,6 +125,23 @@ Datensicherheit
 
 verarbeitenden Daten, die für die Steuererhebung relevant sein können, erfasst
 werden und zudem nicht unbemerkt unterdrückt oder verändert werden können.
+5
+6
+7
+
+2
+
+Fassung gemäss Ziff. I der V des EFD vom 23. Nov. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4615).
+Fassung gemäss Ziff. I der V des EFD vom 23. Nov. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4615).
+Fassung gemäss Ziff. I der V des EFD vom 23. Nov. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4615).
+
+Elektronische Daten und Informationen. V des EFD
+
+641.201.511
+
 2 Sämtliche Datenbestände und Datenverarbeitungssysteme, die für die Steuererhe-
 
 bung und die diesbezüglichen Kontrollen durch die ESTV relevant sein können, sind
@@ -178,7 +156,7 @@ Prüfbarkeit
 rensdokumentation zu erstellen.
 2 Für die Ausgestaltung und den Umfang der Dokumentation gilt Artikel 4 Absatz 1
 
-der Geschäftsbücherverordnung vom 24. April 20024 sinngemäss.
+der Geschäftsbücherverordnung vom 24. April 20028 sinngemäss.
 3 Stammdaten und Steuerungstabellen sind zu dokumentieren.
 4 Die Lebensdauer der Einträge und alle Änderungen derselben sind festzuhalten
 
@@ -189,17 +167,7 @@ ohne unzumutbare zeitliche Verzögerung lesbar reproduziert werden können.
 bezeichnungen zulässig. Sie setzt voraus, dass die Bedeutung der Zahlen oder Codes
 sowohl bei der datensendenden als auch bei der datenempfangenden Person jederzeit
 eindeutig und ohne unzumutbare zeitliche Verzögerung festgestellt werden kann.
-
-4
-
-SR 221.431
-
-3
-
-641.201.511
 Art. 6
-
-Steuern
 
 Wiedergabe
 
@@ -227,11 +195,23 @@ Inland oder mit Einverständnis der steuerpflichtigen Person bei der ESTV erfolg
 2 Die ESTV kann verlangen, dass die für die Steuererhebung relevanten Daten nach
 
 ihren Vorgaben maschinell ausgewertet oder ihr die gespeicherten elektronischen
-Daten auf einem durch sie bestimmten maschinell verwertbaren Datenträger kostenlos zur Verfügung gestellt werden, soweit dies für die Prüfung erforderlich ist.
-3 Die steuerpflichtige Person hat das Nötige vorzukehren, damit durch den Daten-
 
-zugriff durch die ESTV keine Änderungen von Daten oder andere Schädigungen
-ihres Datenverarbeitungssystems eintreten können. Die Folgen der Nichtwahrnehmung ihrer Sorgfaltspflichten trägt ausschliesslich die steuerpflichtige Person.
+8
+
+SR 221.431
+
+3
+
+641.201.511
+
+Steuern
+
+Daten auf einem durch sie bestimmten maschinell verwertbaren Datenträger kostenlos zur Verfügung gestellt werden, soweit dies für die Prüfung erforderlich ist.
+3 Die steuerpflichtige Person hat das Nötige vorzukehren, damit durch den Datenzu-
+
+griff durch die ESTV keine Änderungen von Daten oder andere Schädigungen ihres
+Datenverarbeitungssystems eintreten können. Die Folgen der Nichtwahrnehmung
+ihrer Sorgfaltspflichten trägt ausschliesslich die steuerpflichtige Person.
 Art. 8
 
 Prüfpfad
@@ -248,14 +228,7 @@ relevanten elektronischen Daten den Eingang und den Ausgang lückenlos festhält
 5 Die Archivierung, allfällige Konvertierungen sowie weitere Verarbeitungen sind
 
 zu protokollieren.
-
-4
-
-Elektronische Daten und Informationen
-
 Art. 9
-
-641.201.511
 
 Einbezug Dritter
 
@@ -289,10 +262,16 @@ einer Summe zusammengefasst jeweils nur die Leistungen eines einzigen Leistungse
 3 Gegenüber der ESTV bleibt immer die auftraggebende Person (leistungserbringen-
 
 de bzw. leistungsempfangende Person) verantwortlich, ungeachtet der zwischen der
+4
+
+Elektronische Daten und Informationen. V des EFD
+
+641.201.511
+
 auftraggebenden Person und der eingeschalteten Drittperson getroffenen Abmachungen.
 4 Eingeschaltete Drittpersonen unterstehen der gleichen Auskunftspflicht wie Aus-
 
-kunftspflichtige nach Artikel 73 des Mehrwertsteuergesetzes vom 12. Juni 20095
+kunftspflichtige nach Artikel 73 des Mehrwertsteuergesetzes vom 12. Juni 20099
 (MWSTG).
 5 Eingeschaltete Drittpersonen müssen im schweizerischen Handelsregister einge-
 
@@ -306,17 +285,6 @@ Aufbewahrung
 denden und von der empfangenden Person in der ursprünglichen Form der Übermittlung und in ihrem ganzen Umfang auf maschinell verwertbaren Datenträgern
 aufzubewahren. Eine Aufbewahrung ausschliesslich in gedruckter Form oder auf
 Mikrofilm ist nicht zulässig.
-
-5
-
-SR 641.20
-
-5
-
-641.201.511
-
-Steuern
-
 2 Bei Umwandlung (Konvertierung) der für die Steuererhebung relevanten elektro-
 
 nischen Daten in ein anderes Format (Inhouse-Format) müssen beide Versionen
@@ -327,17 +295,17 @@ als solche zu kennzeichnen.
 festgelegten Aufbewahrungsdauer für die steuerpflichtige Person jederzeit direkt
 zugänglich sein und von ihr ohne unzumutbare zeitliche Verzögerung von nur einem
 Ort aus im Inland lesbar und maschinell auswertbar gemacht werden können.
-4 Die
+4 Die Aufbewahrung von Datenträgern im Ausland ist nur zulässig, wenn der Zu-
 
-Aufbewahrung von Datenträgern im Ausland ist nur zulässig, wenn der
-Zugriff, die Wiedergabe und die Verfügbarkeit der für die Steuererhebung relevanten Daten jederzeit gewährleistet bleiben.
+griff, die Wiedergabe und die Verfügbarkeit der für die Steuererhebung relevanten
+Daten jederzeit gewährleistet bleiben.
 Art. 11
 
 Aufbewahrungsdauer
 
 Bezüglich Aufbewahrungsdauer und Löschung von elektronischen Daten, die für die
 Erhebung der Mehrwertsteuer relevant sind, gelten Artikel 70 Absätze 2 und 3
-MWSTG6 sowie Artikel 41 des Zollgesetzes vom 18. März 20057 sinngemäss.
+MWSTG10 sowie Artikel 41 des Zollgesetzes vom 18. März 200511 sinngemäss.
 Art. 12
 
 Verfolgung der Entwicklung der Informationstechnologien
@@ -348,50 +316,43 @@ hebung relevanten Informationstechnologien.
 2 Dazu pflegt sie den nötigen Kontakt mit den in diesem Bereich massgebenden
 
 aktiven Anwendern und Anwenderinnen.
+
+9
+10
+11
+
+SR 641.20
+SR 641.20
+SR 631.0
+
+5
+
+641.201.511
 Art. 13
+
+Steuern
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des EFD vom 30. Januar 20028 über elektronische Daten und
+Die Verordnung des EFD vom 30. Januar 200212 über elektronische Daten und
 Informationen wird aufgehoben.
-Art. 14
+Art. 1413
 
-Übergangsbestimmungen
+Übergangsbestimmung zur Änderung vom 23. November 2016
 
-1 Solange es der steuerpflichtigen Person nicht möglich ist, sich Zertifikate nach
-
-Artikel 2 Absatz 2 von gemäss ZertES9 anerkannten Anbieterinnen von Zertifizierungsdiensten ausstellen zu lassen, akzeptiert die ESTV auch Zertifikate, die von
-einer Anbieterin von Zertifizierungsdiensten ausgestellt werden, die die Voraussetzungen nachweislich und zweifelsfrei erfüllt, um sich dereinst durch die Anerkennungsstelle nach Artikel 4 ZertES anerkennen lassen zu können.
-2 Zertifikate, die von der ESTV gestützt auf Absatz 1 akzeptiert wurden, behalten
-
-ihre Gültigkeit höchstens während eines Jahres ab dem Zeitpunkt, ab dem bei einer
-gemäss Artikel 3 ZertES anerkannten Anbieterin von Zertifizierungsdiensten Zertifikate nach Artikel 2 Absatz 2 erhältlich sind.
-6
-7
-8
-9
-
-6
-
-SR 641.20
-SR 631.0
-[AS 2002 259, 2007 4689]
-SR 943.03
-
-Elektronische Daten und Informationen
-
+Zertifikate, die nach bisherigem Recht ausgestellt worden sind, behalten ihre Gültigkeit bis zum Ende ihrer Gültigkeitsdauer. Überschreitet diese drei Jahre, so ist das
+Zertifikat auf das Ende dieser drei Jahre für ungültig zu erklären.
 Art. 15
-
-641.201.511
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2010 in Kraft.
 
-7
+12
+13
 
-641.201.511
+6
 
-8
-
-Steuern
+[AS 2002 259, 2007 4689]
+Fassung gemäss Ziff. I der V des EFD vom 23. Nov. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4615).
