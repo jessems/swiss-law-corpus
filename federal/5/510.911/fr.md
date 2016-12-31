@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/824"
 title: "Ordonnance du 16 décembre 2009 sur les systèmes d'information de l'armée et du DDPS (OSIAr)"
 short: "OSIAr"
 lang: "fr"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/824/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-824-20160701-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/824/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-824-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,15 @@ sur les systèmes d’information de l’armée
 510.911
 
 (OSIAr)1
-du 16 décembre 2009 (Etat le 1er juillet 2016)
+du 16 décembre 2009 (Etat le 1er janvier 2017)
 
 Le Conseil fédéral suisse,
-vu l’art. 186 de la loi fédérale du 3 octobre 2008 sur les systèmes d’information
-de l’armée (LSIA)2,
-vu les art. 27, al. 2, et 27c, al. 7, de la loi du 24 mars 2000 sur le personnel
-de la Confédération3,4
+vu l’art. 186 de la loi fédérale du 3 octobre 2008 sur les systèmes d’information de
+l’armée (LSIA)2,
+vu l’art. 75, al. 1, de la loi fédérale du 4 octobre 2002 sur la protection de la
+population et sur la protection civile (LPPCi)3,
+vu l’art. 27c, al. 7, de la loi du 24 mars 2000 sur le personnel de la Confédération
+(LPers)4,5
 arrête:
 
 Chapitre 1
@@ -71,16 +73,18 @@ sur les publications officielles (RS 170.512).
 2
 RS 510.91
 3
-RS 172.220.1
+RS 520.1
 4
-Nouvelle teneur selon le ch. I de l’O du 10 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 2101).
+RS 172.220.1
+5
+Nouvelle teneur le ch. 1 de l’annexe à l’O du 17 déc. 2014, en vigueur depuis le
+1er janv. 2017 (RO 2015 195, 2016 4331).
 
 1
 
 510.911
 
-Organisation et administration militaire
+Organisation et administration militaires
 
 Chapitre 2
 Section 1
@@ -115,53 +119,52 @@ Art. 4
 Données
 
 1 La liste des données personnelles contenues dans le SIPA figure à l’annexe 1.
-2 Les données visées aux ch. 98 à 103 de l’annexe 1 ne sont recueillies qu’avec
+2 Les données visées à l’annexe 1, ch. 1.8 et 2.7, ne sont recueillies qu’avec l’accord
 
-l’accord des personnes concernées.
+des personnes concernées.6
 Art. 5
 
 Collecte des données
 
-1 L’Etat-major de conduite de l’armée et les commandants d’arrondissement collec-
+1 L’Etat-major de conduite de l’armée, les commandants d’arrondissement et les
 
-tent les données destinées à être versées au SIPA auprès des services et personnes
-visés à l’art. 15 LSIA. L’Etat-major de conduite de l’armée collecte au surplus, au
-titre de service compétent de l’administration militaire conformément à l’art. 32c,
-al. 4, de la loi du 20 juin 1997 sur les armes (LArm)5, les communications de
-l’office central par le truchement d’une interface automatisée du Système
-d’information pour la gestion intégrée des ressources (PSN).6
-2 Les services fédéraux, cantonaux et communaux, les commandements militaires,
+autorités fédérales ou cantonales responsables de la protection civile collectent les
+données destinées à être versées au SIPA auprès des services et personnes visés à
+l’art. 15 LSIA.7
+2 Les services fédéraux, cantonaux ou communaux, les commandements militaires,
 
 ainsi que les tiers qui traitent des données conformément au droit militaire, au droit
 sur la taxe d’exemption de l’obligation de servir, au droit de l’assurance militaire, au
-droit pénal militaire ou au droit sur le service civil sont tenus de communiquer
-gratuitement ces données à l’Etat-major de conduite de l’armée.
+droit pénal militaire, au droit sur le service civil ou au droit de la protection civile,
+sont tenus de communiquer gratuitement ces données aux autorités et aux personnes
+visées à l’al. 1.8
 3 Les
 
 autorités responsables du contrôle des habitants ou des registres officiels
 cantonaux de personnes communiquent au commandant d’arrondissement concerné,
 à l’attention de l’Etat-major de conduite de l’armée, en ce qui concerne les conscrits
-selon les art. 11 et 27 de la loi fédérale du 3 février 1995 sur l’armée et l’administration militaire (LAAM)7:8
+selon les art. 11 et 27 de la loi fédérale du 3 février 1995 sur l’armée et l’administration militaire (LAAM)9:10
 
-5
 6
 7
 8
+9
 
 2
 
-RS 514.54
-Phrase introduite par le ch. I de l’O du 10 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 2101).
+Nouvelle teneur le ch. 1 de l’annexe à l’O du 17 déc. 2014, en vigueur depuis le
+1er janv. 2017 (RO 2015 195, 2016 4331).
+Nouvelle teneur le ch. 1 de l’annexe à l’O du 17 déc. 2014, en vigueur depuis le
+1er janv. 2017 (RO 2015 195, 2016 4331).
+Nouvelle teneur le ch. 1 de l’annexe à l’O du 17 déc. 2014, en vigueur depuis le
+1er janv. 2017 (RO 2015 195, 2016 4331).
 RS 510.10
-Nouvelle teneur selon le ch. I 5 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5971).
 
 Systèmes d’information de l’armée. O
 
 510.911
 
-a.9 à la fin de l’année, les citoyens suisses qui ont atteint l’âge de 17 ans au
+a.11 à la fin de l’année, les citoyens suisses qui ont atteint l’âge de 17 ans au
 cours de l’année, en indiquant leur nom, prénom, domicile et numéro
 d’assuré AVS.
 b.
@@ -172,7 +175,7 @@ c.
 
 les changements de domicile à l’intérieur de la commune;
 
-d.10 l’acquisition de la nationalité suisse par les hommes en âge d’être soumis à
+d.12 l’acquisition de la nationalité suisse par les hommes en âge d’être soumis à
 l’obligation d’accomplir un service militaire;
 e.
 
@@ -186,7 +189,7 @@ g.
 
 les décès;
 
-h. 11 …
+h. 13 …
 4 Les représentations suisses à l’étranger communiquent à l’Etat-major de conduite
 
 de l’armée:
@@ -211,16 +214,19 @@ sager une interdiction de convocation, un non-recrutement, une exclusion du serv
 militaire, une mutation ou une convocation à un service d’instruction pour monter en
 grade ou pour examiner les motifs d’empêchement de la remise de l’arme personnelle, les autorités d’instruction et les tribunaux lui donnent les renseignements
 nécessaires sur les procédures pénales pendantes ou closes qui ont été ouvertes ou
-qui sont menées contre des conscrits et des militaires.12
+qui sont menées contre des conscrits et des militaires.14
 7 L’Office de l’auditeur en chef annonce à l’Etat-major de conduite de l’armée, à
 
 propos des personnes astreintes aux obligations et au service militaires:
 
-9
 10
 11
 12
+13
+14
 
+Nouvelle teneur selon le ch. I 5 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5971).
 Nouvelle teneur selon le ch. I 5 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5971).
 Nouvelle teneur selon le ch. I 5 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
@@ -233,9 +239,9 @@ Nouvelle teneur selon le ch. I de l’O du 26 juin 2013, en vigueur depuis le 1e
 
 510.911
 
-Organisation et administration militaire
+Organisation et administration militaires
 
-a.13 les enquêtes ordinaires et les enquêtes en complément de preuves ordonnées
+a.15 les enquêtes ordinaires et les enquêtes en complément de preuves ordonnées
 par la justice militaire;
 b.
 
@@ -293,7 +299,7 @@ Collecte des données
 L’organe responsable du service sanitaire de l’armée collecte les données destinées à
 être versées au SIMED auprès:
 
-13
+15
 
 4
 
@@ -344,9 +350,9 @@ i.
 
 de l’Office fédéral de la protection de la population à partir de la correspondance officielle et de documents médicaux;
 
-j.14 du service chargé du contrôle de sécurité relatif aux personnes du Département fédéral de la défense, de la protection de la population et des sports
+j.16 du service chargé du contrôle de sécurité relatif aux personnes du Département fédéral de la défense, de la protection de la population et des sports
 (DDPS) à partir des résultats des contrôles portant sur l’état de santé physique et mental de la personne à examiner;
-k.15 des services et personnes, au sens de l’art. 113, al. 2, LAAM16, qui fournissent des indices ou renseignements sérieux sur des motifs d’empêchement de
+k.17 des services et personnes, au sens de l’art. 113, al. 2, LAAM18, qui fournissent des indices ou renseignements sérieux sur des motifs d’empêchement de
 la remise de l’arme personnelle ou de l’arme en prêt.
 
 Section 3
@@ -372,9 +378,9 @@ Banque de données cliniques du Service psycho-pédagogique
 
 La liste des données personnelles contenues dans la banque de données cliniques du
 Service psycho-pédagogique (banque de données SPP) figure à l’annexe 5.
-14
-15
 16
+17
+18
 
 Introduite par le ch. I de l’O du 26 juin 2013, en vigueur depuis le 1er août 2013
 (RO 2013 2209).
@@ -385,9 +391,9 @@ RS 510.10
 5
 
 510.911
-Art. 10a17
+Art. 10a19
 
-Organisation et administration militaire
+Organisation et administration militaires
 
 Système d’information de médecine aéronautique
 (art. 42 LSIA)
@@ -435,12 +441,12 @@ But et organe responsable
 
 1 Le Système d’information sur les contacts avec l’étranger (openIBV) sert à la
 
-gestion de la procédure d’autorisation de tous les contacts avec l’étranger des personnes visées à l’art. 1, al. 2, de l’ordonnance du 24 juin 2009 concernant les relations militaires internationales18 et à l’évaluation de ces contacts et des rapports de
+gestion de la procédure d’autorisation de tous les contacts avec l’étranger des personnes visées à l’art. 1, al. 2, de l’ordonnance du 24 juin 2009 concernant les relations militaires internationales20 et à l’évaluation de ces contacts et des rapports de
 voyage.
 2 L’Etat-major de l’armée exploite l’openIBV.
 
-17
-18
+19
+20
 
 6
 
@@ -517,7 +523,7 @@ pool de personnel.
 
 510.911
 
-Organisation et administration militaire
+Organisation et administration militaires
 
 Section 6
 
@@ -610,9 +616,9 @@ Conservation des données
 
 Les données du SIPONT sont conservées pendant dix ans.
 
-Section 819
-Système d’information pour l’administration des engagements
-à l’étranger
+Section 821
+Système d’information pour l’administration des
+engagements à l’étranger
 Art. 34a
 
 Organe responsable
@@ -646,19 +652,19 @@ Données
 
 Les données contenues dans le HYDRA figurent dans l’annexe 13a.
 
-19
+21
 
 Introduite par le ch. I de l’annexe 4 à l’O du 26 oct. 2011 concernant la protection des
 données personnelles du personnel de la Confédération, en vigueur depuis le
-1er janv. 2012 (RO 2011 5589). Nouvelle teneur selon le ch. I de l’O du 26 juin 2013,
-en vigueur depuis le 1er août 2013 (RO 2013 2209).
+1er janv. 2012 (RO 2011 5589). Nouvelle teneur selon le ch. I de l’O du 26 juin 2013, en
+vigueur depuis le 1er août 2013 (RO 2013 2209).
 
 9
 
 510.911
 Art. 34d
 
-Organisation et administration militaire
+Organisation et administration militaires
 
 Collecte des données
 
@@ -699,24 +705,24 @@ conduite pour le Service sanitaire coordonné (SIC SSC) figure à l’annexe 14.
 2 Les données du SIC SSC sont communiquées aux experts externes responsables
 
 dans le cadre de l’évaluation de l’aptitude dans les centres de recrutement.
-Art. 3620
-Art. 3721
+Art. 3622
+Art. 3723
 
 Système d’information pour les commandants
 (art. 86 LSIA)
 
 Les données personnelles du Système d’information du bureau du commandant
 (SICDT) figurent dans l’annexe 16.
-Art. 3822
+Art. 3824
 
 Système d’information pour le développement des cadres
 
 1 La liste des données personnelles contenues dans le Système d’information pour le
 
 développement des cadres (SIDC) figure à l’annexe 17.
-20
-21
 22
+23
+24
 
 10
 
@@ -760,7 +766,7 @@ c.
 
 les services et responsables du personnel compétents dans l’accomplissement de leurs tâches légales.
 
-Art. 3923
+Art. 3925
 Art. 40
 
 Système d’information et de conduite des Forces terrestres
@@ -783,7 +789,7 @@ Système d’information et de conduite des soldats
 La liste des données personnelles contenues dans le Système d’information et de
 conduite des soldats (SICS) figure à l’annexe 21.
 
-Section 224
+Section 226
 
 Système de journal et de rapport de la Sécurité militaire
 
@@ -793,10 +799,10 @@ But et organe responsable
 
 1 Le Système de journal et de rapport de la Sécurité militaire (JORASYS) sert à
 
-l’accomplissement des tâches selon l’art. 100, al. 2, LAAM25. Les tâches sont réparties comme suit:
-23
-24
+l’accomplissement des tâches selon l’art. 100, al. 2, LAAM27. Les tâches sont réparties comme suit:
 25
+26
+27
 
 Abrogé par le ch. I de l’O du 26 juin 2013, avec effet au 1er août 2013 (RO 2013 2209).
 Nouvelle teneur selon le ch. I de l’O du 26 juin 2013, en vigueur depuis le 1er août 2013
@@ -807,7 +813,7 @@ RS 510.10
 
 510.911
 
-Organisation et administration militaire
+Organisation et administration militaires
 
 a.
 
@@ -859,7 +865,7 @@ d.
 
 des autorités pénales civiles ou militaires et des autorités chargées de la juridiction administrative.
 
-2 Elle a accès en ligne aux registres et banques de données suivants:26
+2 Elle a accès en ligne aux registres et banques de données suivants:28
 
 a.
 
@@ -878,11 +884,11 @@ Art. 46
 
 Communication des données
 
-1 La Sécurité militaire donne accès en ligne aux données du JORASYS:27
+1 La Sécurité militaire donne accès en ligne aux données du JORASYS:29
 
-26
-27
 28
+29
+30
 
 12
 
@@ -893,7 +899,7 @@ au personnel des centrales d’engagement de la Sécurité militaire;
 b.
 
 au personnel de la Sécurité militaire dans l’accomplissement de leurs tâches
-selon l’art. 100 LAAM28;
+selon l’art. 100 LAAM30;
 
 Nouvelle teneur selon le ch. I de l’O du 10 juin 2016, en vigueur depuis le 1er juil. 2016
 (RO 2016 2101).
@@ -935,11 +941,11 @@ But et organe responsable
 
 1 Le Système d’information de commande (SIC) sert à la gestion des utilisateurs et
 
-de leurs comptes sur le réseau informatique du DDPS.29
+de leurs comptes sur le réseau informatique du DDPS.31
 1bis Certaines données pas particulièrement sensibles provenant de l’AIS (annexe 23,
 
 ch. 1, 2, 4, 5 et 14) sont, en vue d’être communiquées à des fournisseurs externes de
-prestations, traitées dans une banque auxiliaire de l’AIS.30
+prestations, traitées dans une banque auxiliaire de l’AIS.32
 2 La base d’aide au commandement (BAC) exploite le SIC.
 
 Art. 49
@@ -961,8 +967,8 @@ Communication des données
 
 a.
 
-29
-30
+31
+32
 
 aux utilisateurs du réseau informatique du DDPS: aux données figurant aux
 ch. 1 à 26 de l’annexe 23;
@@ -977,14 +983,14 @@ Introduit par le ch. I de l’O du 26 juin 2013, en vigueur depuis le 1er août 
 510.911
 b.
 
-Organisation et administration militaire
+Organisation et administration militaires
 
 aux personnes responsables de la gestion du réseau informatique du DDPS:
 aux données figurant aux ch. 27 à 31 de l’annexe 23.
 
 2 Elle donne accès en ligne aux données de la banque auxiliaire de l’AIS aux four-
 
-nisseurs externes de prestations.31
+nisseurs externes de prestations.33
 Art. 52
 
 Conservation des données
@@ -1005,7 +1011,7 @@ a.
 de l’informatique des systèmes d’armes et des systèmes de conduite et
 d’engagement de l’armée, et
 
-b. 32 …
+b. 34 …
 2 La BAC exploite le SD-PKI.
 
 Art. 54
@@ -1031,8 +1037,8 @@ personnel.
 
 nom et les certificats.
 
-31
-32
+33
+34
 
 14
 
@@ -1051,7 +1057,7 @@ Conservation des données
 Les données du SD-PKI sont conservées pendant dix ans au plus à compter de
 l’expiration du certificat.
 
-Section 533
+Section 535
 
 Système militaire de dosimétrie
 
@@ -1098,10 +1104,10 @@ Art. 57d
 Communication des données
 
 Le cen comp NBC-DEMUNEX donne accès en ligne aux données du Système
-militaire de dosimétrie aux organes et personnes suivants:34
+militaire de dosimétrie aux organes et personnes suivants:36
 
-33
-34
+35
+36
 
 a.
 
@@ -1121,19 +1127,19 @@ Nouvelle teneur selon le ch. I de l’O du 10 juin 2016, en vigueur depuis le 1e
 510.911
 Art. 57e
 
-Organisation et administration militaire
+Organisation et administration militaires
 
 Conservation des données
 
 Les données contenues dans le Système militaire de dosimétrie sont conservées
 pendant cinq ans au plus après leur saisie.
 
-Section 635
+Section 637
 
 Systèmes de géolocalisation
 
 Art. 57f
-1 Le Groupement Défense36 peut engager des systèmes de géolocalisation à des fins
+1 Le Groupement Défense38 peut engager des systèmes de géolocalisation à des fins
 
 de localisation ponctuelle de véhicules et d’appareils de communication, et pour
 fournir des prestations en temps réel.
@@ -1141,8 +1147,8 @@ fournir des prestations en temps réel.
 
 Chapitre 4 Systèmes d’information pour l’instruction
 Section 1
-Données des systèmes d’information pour l’instruction visés
-dans la LSIA
+Données des systèmes d’information pour l’instruction
+visés dans la LSIA
 Art. 58
 
 Systèmes d’information pour les simulateurs
@@ -1171,8 +1177,8 @@ Système d’information sur les autorisations de conduire militaires
 
 La liste des données personnelles contenues dans le Système d’information sur les
 autorisations de conduire militaires (SIAC) figure à l’annexe 28.
-35
-36
+37
+38
 
 16
 
@@ -1260,9 +1266,9 @@ Les données du SIIC sont conservées pendant cinq ans.
 
 510.911
 
-Organisation et administration militaire
+Organisation et administration militaires
 
-Section 337
+Section 339
 
 Système d’information Gestion de l’instruction
 
@@ -1324,7 +1330,7 @@ Conservation des données
 
 Les données du LMS DDPS sont conservées au plus jusqu’à:
 
-37
+39
 
 18
 
@@ -1343,9 +1349,9 @@ Systèmes d’information de l’armée. O
 
 510.911
 
-Section 438
-Système d’information pour l’instruction et le perfectionnement
-aéronautiques
+Section 440
+Système d’information pour l’instruction et
+le perfectionnement aéronautiques
 Art. 66f
 
 But et organe responsable
@@ -1412,10 +1418,10 @@ Communication des données
 
 1 Les Forces aériennes donnent accès en ligne aux données du SPHAIR-Expert aux
 
-organes et personnes suivants:39
+organes et personnes suivants:41
 
-38
-39
+40
+41
 
 Introduite par le ch. I de l’O du 26 juin 2013, en vigueur depuis le 1er août 2013
 (RO 2013 2209).
@@ -1426,7 +1432,7 @@ Nouvelle teneur selon le ch. I de l’O du 10 juin 2016, en vigueur depuis le 1e
 
 510.911
 
-Organisation et administration militaire
+Organisation et administration militaires
 
 a.
 
@@ -1464,7 +1470,7 @@ plus après la fin du dernier cours SPHAIR.
 
 Chapitre 5 Systèmes d’information sur la sécurité
 Section 1
-Données des systèmes d’information sur la sécurité visés dans la LSIA40
+Données des systèmes d’information sur la sécurité visés dans la LSIA42
 Art. 67
 
 Système d’information sur le contrôle de sécurité relatif
@@ -1488,7 +1494,7 @@ communiquées, avec la décision relative au contrôle et le niveau de sécurit�
 préposé à la sauvegarde du secret de l’employeur de ladite personne (ch. 1 à 10 de
 l’annexe 30).
 
-40
+42
 
 20
 
@@ -1520,7 +1526,7 @@ Système d’information sur le contrôle d’accès
 La liste des données personnelles contenues dans le Système d’information sur le
 contrôle d’accès (SICA) figure à l’annexe 33.
 
-Section 241
+Section 243
 Système électronique d’alerte pour la gestion des crises Défense
 Art. 70a
 
@@ -1537,7 +1543,7 @@ Données
 
 Les données contenues dans le Système électronique d’alerte pour la gestion des
 crises Défense figurent dans l’annexe 33a.
-Art. 70c42
+Art. 70c44
 
 Collecte des données
 
@@ -1551,8 +1557,8 @@ Communication des données
 Les données du Système électronique d’alerte pour la gestion des crises Défense
 sont accessibles aux organes et personnes suivants:
 
-41
-42
+43
+44
 
 a.
 
@@ -1571,7 +1577,7 @@ Nouvelle teneur selon le ch. I de l’O du 10 juin 2016, en vigueur depuis le 1e
 
 510.911
 
-Organisation et administration militaire
+Organisation et administration militaires
 
 c.
 
@@ -1589,7 +1595,7 @@ Les données saisies dans le système électronique d’alerte pour la gestion d
 Défense sont conservées au plus tard jusqu’au départ des membres des états-majors
 de crise concernés.
 
-Section 343
+Section 345
 
 Système d’annonce pour la sécurité des vols
 
@@ -1636,7 +1642,7 @@ Les données personnelles figurent dans le système pendant dix ans à compter d
 date de leur enregistrement, avant d’être rendues anonymes et conservées pour une
 période indéterminée.
 
-43
+45
 
 22
 
@@ -1645,7 +1651,7 @@ Introduite par le ch. I de l’O du 26 juin 2013, en vigueur depuis le 1er août
 
 Systèmes d’information de l’armée. O
 
-Section 444
+Section 446
 
 Système d’information «Conduite depuis Berne»
 
@@ -1709,7 +1715,7 @@ temps que les ouvrages concernés sont désignés comme infrastructures critique
 mais au plus pendant quatre ans à compter de la date à laquelle cette désignation a
 été supprimée.
 
-44
+46
 
 Introduite par le ch. 1 de l’annexe à l’O du 17 déc. 2014, en vigueur depuis le
 1er fév. 2015 (RO 2015 195).
@@ -1718,11 +1724,11 @@ Introduite par le ch. 1 de l’annexe à l’O du 17 déc. 2014, en vigueur depu
 
 510.911
 
-Organisation et administration militaire
+Organisation et administration militaires
 
 Chapitre 6 Autres systèmes d’information
 Section 1
-Données des autres systèmes d’information visés dans la LSIA45
+Données des autres systèmes d’information visés dans la LSIA47
 Art. 71
 
 Système d’information du Centre de dommages du DDPS
@@ -1737,7 +1743,7 @@ Système d’information stratégique de la logistique
 
 La liste des données personnelles contenues dans le Système d’information stratégique de la logistique (SISLOG) figure à l’annexe 35.
 
-Section 246
+Section 248
 
 Système d’information sur la circulation et le transport
 
@@ -1766,8 +1772,8 @@ Collecte des données
 La Base logistique de l’armée collecte les données destinées à être versées au
 CT-SPA:
 
-45
-46
+47
+48
 
 24
 
@@ -1806,9 +1812,9 @@ Conservation des données
 Les données du CT-SPA sont conservées pendant cinq ans à compter de la fin des
 rapports de travail auprès du Groupement Défense.
 
-Section 347
-Système d’information de l’administration des fédérations
-et des sociétés
+Section 349
+Système d’information de l’administration des
+fédérations et des sociétés
 Art. 72f
 
 But et organe responsable
@@ -1860,7 +1866,7 @@ Données
 1 L’AFS contient les données nécessaires au contrôle des exercices de tir, obliga-
 
 toires ou non:
-47
+49
 
 Introduite par le ch. I de l’O du 26 juin 2013, en vigueur depuis le 1er août 2013
 (RO 2013 2209).
@@ -1869,7 +1875,7 @@ Introduite par le ch. I de l’O du 26 juin 2013, en vigueur depuis le 1er août
 
 510.911
 
-Organisation et administration militaire
+Organisation et administration militaires
 
 a.
 
@@ -1971,7 +1977,7 @@ Systèmes d’information de l’armée. O
 
 510.911
 
-Section 448
+Section 450
 Système d’information pour la gestion intégrée des ressources
 Art. 72g
 
@@ -2000,8 +2006,8 @@ c.
 de contrôler la remise, la reprise, le dépôt, la reprise préventive et le retrait
 de l’arme personnelle et de l’arme en prêt, ainsi que la cession en propriété;
 
-d.49 d’échanger des données entre les systèmes militaires d’information et avec
-les systèmes d’information visés à l’art. 32a LArm50;
+d.51 d’échanger des données entre les systèmes militaires d’information et avec
+les systèmes d’information visés à l’art. 32a LArm52;
 e.
 
 d’administrer, d’exploiter et de classer les données personnelles et les
@@ -2017,7 +2023,7 @@ a.
 
 les données personnelles et de contrôle comportant l’incorporation, le grade,
 la fonction, l’instruction, l’engagement et l’équipement, ainsi que le statut
-selon la LAAM51;
+selon la LAAM53;
 
 b.
 
@@ -2040,10 +2046,10 @@ les données fournies volontairement.
 militaire ainsi que des personnes détenant une arme personnelle ou une arme en prêt:
 a.
 
-48
-49
 50
 51
+52
+53
 
 données d’identité;
 
@@ -2059,7 +2065,7 @@ RS 510.10
 510.911
 b.
 
-Organisation et administration militaire
+Organisation et administration militaires
 
 les données sur la remise, la reprise, le dépôt, la reprise préventive et le
 retrait des armes de l’armée;
@@ -2079,7 +2085,7 @@ et à la reprise de matériel de l’armée concernant les membres du personnel 
 l’administration fédérale et les tiers.
 4 Il contient les données du personnel visées aux art. 27b et 27c de la loi du 24 mars
 
-2000 sur le personnel de la Confédération52 et destinées au dossier de candidature et
+2000 sur le personnel de la Confédération54 et destinées au dossier de candidature et
 au dossier personnel.
 5 Les données personnelles contenues dans le PSN figurent dans l’annexe 35c.
 
@@ -2099,21 +2105,21 @@ c.
 des membres concernés du personnel du Groupement Défense et de leurs
 supérieurs hiérarchiques directs;
 
-d.53 les unités administratives compétentes de la Confédération et des cantons, et
+d.55 les unités administratives compétentes de la Confédération et des cantons, et
 à partir des systèmes militaires d’information, du BV PLUS et des systèmes
-d’information visés à l’art. 32a LArm54.
+d’information visés à l’art. 32a LArm56.
 Art. 72gquinquies
 
 Communication des données
 
 1 Les unités administratives du Groupement Défense donnent accès en ligne aux
 
-données du PSN aux organes et personnes suivants:55
+données du PSN aux organes et personnes suivants:57
 
-52
-53
 54
 55
+56
+57
 
 28
 
@@ -2160,12 +2166,12 @@ spécialisés du personnel et les supérieurs hiérarchiques nouvellement compé
 
 2 Elles communiquent, dans le cadre de l’accomplissement de leurs tâches légales ou
 
-contractuelles, les données du PSN:56
+contractuelles, les données du PSN:58
 a.
 
 aux commandements et autorités militaires;
 
-b.57 à l’Office central des armes pour leur traitement dans les systèmes d’information visés à l’art. 32a LArm58;
+b.59 à l’Office central des armes pour leur traitement dans les systèmes d’information visés à l’art. 32a LArm60;
 c.
 
 au personnel de l’entreprise RUAG habilité à traiter les affaires d’équipement;
@@ -2174,7 +2180,7 @@ d.
 
 au système BV PLUS, par le truchement d’une interface;
 
-dbis.59 au système SIPA, par le truchement d’une interface, les communications
+dbis.61 au système SIPA, par le truchement d’une interface, les communications
 de l’Office central des armes conformément à l’art. 32c, al. 4, LArm;
 e.
 
@@ -2202,10 +2208,10 @@ plus après la fin de leur rapports de travail avec le Groupement Défense. Les 
 ans au plus. Les évaluations des prestations et les décisions fondées sur une appréciation sont conservées cinq ans au plus; en cas de litige en cours, jusqu’à la fin de la
 procédure au plus tard.
 
-56
-57
 58
 59
+60
+61
 
 Nouvelle teneur selon le ch. I de l’O du 10 juin 2016, en vigueur depuis le 1er juil. 2016
 (RO 2016 2101).
@@ -2219,9 +2225,9 @@ Introduite par le ch. I de l’O du 10 juin 2016, en vigueur depuis le 1er juil.
 
 510.911
 
-Organisation et administration militaire
+Organisation et administration militaires
 
-Section 4a60
+Section 4a62
 Système d’information sur le personnel de la Pharmacie de l’armée
 Art. 72gsepties
 
@@ -2279,7 +2285,7 @@ personnes qui leur sont subordonnées ainsi que pour le contrôle et la validati
 
 2 Il communique, pour accomplir ses tâches légales ou contractuelles:
 
-60
+62
 
 30
 
@@ -2308,7 +2314,7 @@ Conservation des données
 Les données personnelles du PSA sont conservées dix ans au plus après la fin des
 rapports de travail.
 
-Section 561
+Section 563
 
 Recueils auxiliaires de données
 
@@ -2346,19 +2352,19 @@ c.
 
 des tiers auprès des personnes concernées ou à partir de sources publiques.
 
-Art. 72hquater 62
+Art. 72hquater 64
 
 Communication des données
 
 Les données contenues dans les recueils auxiliaires de données peuvent être rendues
 accessibles en ligne aux personnes compétentes du Groupement Défense et aux
 commandements militaires autorisés.
-Art. 72hquinquies 63 Conservation des données
+Art. 72hquinquies 65 Conservation des données
 Les données contenues dans les recueils auxiliaires doivent être conservées deux ans
 au plus après l’achèvement de l’école, du cours ou de l’engagement.
-61
-62
 63
+64
+65
 
 Introduite par le ch. I de l’O du 26 juin 2013, en vigueur depuis le 1er août 2013
 (RO 2013 2209).
@@ -2371,9 +2377,9 @@ Nouvelle teneur selon le ch. I de l’O du 10 juin 2016, en vigueur depuis le 1e
 
 510.911
 
-Organisation et administration militaire
+Organisation et administration militaires
 
-Section 664
+Section 666
 Système d’information concernant le matériel historique de l’armée
 Art. 72i
 
@@ -2414,7 +2420,7 @@ Art. 72ibis
 Données
 
 Les données contenues dans le SIMHA figurent dans l’annexe 35e.
-Art. 72iter 65
+Art. 72iter 67
 
 Collecte des données
 
@@ -2434,8 +2440,8 @@ de l’OCMHA.
 et de poursuite dans la mesure où cela s’avère nécessaire dans le cadre de leur
 instruction.
 
-64
-65
+66
+67
 
 32
 
@@ -2457,7 +2463,7 @@ Conservation des données
 Les données personnelles sont conservées deux ans au plus après la restitution du
 matériel historique à l’OCMHA.
 
-Section 766
+Section 768
 Système d’information sur le personnel des unités administratives
 du DDPS hors du Groupement Défense
 Art. 72j
@@ -2502,7 +2508,7 @@ Communication des données
 
 donnent accès en ligne aux données du PSB aux organes et personnes suivants:
 
-66
+68
 
 Introduite par le ch. I de l’O du 10 juin 2016, en vigueur depuis le 1er juil. 2016
 (RO 2016 2101).
@@ -2511,7 +2517,7 @@ Introduite par le ch. I de l’O du 10 juin 2016, en vigueur depuis le 1er juil.
 
 510.911
 
-Organisation et administration militaire
+Organisation et administration militaires
 
 a.
 
@@ -2548,7 +2554,7 @@ Chapitre 7
 
 Suppression de systèmes d’information
 
-Art. 7367
+Art. 7369
 Les systèmes d’information ci-après sont supprimés:
 a.
 
@@ -2575,7 +2581,7 @@ dans le cadre d’une mission concrète est conforme au principe de proportionna
 2 En déposant une demande d’utilisation de moyens de surveillance avec appui
 aérien, les autorités civiles doivent apporter la preuve de l’existence des bases légales visées à l’art. 183, al. 2, LSIA. Le Groupement Défense vérifie cette preuve.
 En l’absence des bases légales, la demande n’est pas acceptée.
-67
+69
 
 34
 
@@ -2645,24 +2651,49 @@ Art. 77
 Modification du droit en vigueur
 
 La modification du droit en vigueur est réglée à l’annexe 36.
+Art. 77a70
+
+Disposition transitoire relative à la modification du 17 décembre
+2014
+
+La mise en œuvre des art. 4, al. 2, et 5, al. 1 et 2, et de l’annexe 1, ch. 2, est effectuée
+par étapes, en fonction des adaptations techniques apportées au SIPA, mais doit
+avoir été achevée le 30 juin 2017 au plus tard.
+
+70
+
+Introduit par le ch. 1 de l’annexe à l’O du 17 déc. 2014, en vigueur depuis le
+1er janv. 2017 (RO 2015 195, 2016 4331).
+
+35
+
+510.911
 Art. 78
+
+Organisation et administration militaires
 
 Entrée en vigueur
 
 1 La présente ordonnance entre en vigueur le 1er janvier 2010.
 2 L’art. 53. al. 1, let. b, est applicable au plus tard jusqu’au 30 juin 2011.
 
-35
+36
+
+Systèmes d’information de l’armée. O
 
 510.911
-
-Organisation et administration militaire
-
-Annexe 168
+Annexe 171
 (art. 4)
 
 Données du SIPA
+1.
+
+Données des conscrits, des personnes astreintes au service
+militaire, ainsi que des civils pris en charge par la troupe ou qui
+participent à un engagement de l’armée de durée déterminée
 Données d’identité
+
+1.1
 1.
 
 Numéro d’assuré AVS
@@ -2711,30 +2742,35 @@ Commune(s) d’origine
 13f. Adresse électronique
 13g. Adresse postale
 
+71
+
+Mise à jour selon le ch. II al. 1 de l’O du 6 juil. 2011 (RO 2011 3323), du 26 juin 2013
+(RO 2013 2209), le ch. 1 de l’annexe à l’O du 17 déc. 2014 (RO 2015 195), le ch. II al. 3
+de l’O du 10 juin 2016 (RO 2016 2101) et le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4333).
+
+37
+
+510.911
+
+1.2
+
+Organisation et administration militaires
+
 Données de contrôle
+
 14. Date des annonces d’arrivée et de départ auprès de l’autorité militaire cantonale compétente
 15. Recherche sur le lieu de séjour
 16. Commune(s) de domicile précédente(s)
 17. Congé pour l’étranger
-
-68
-
-36
-
-Mise à jour selon le ch. II al. 1 de l’O du 6 juil. 2011 (RO 2011 3323), du 26 juin 2013
-(RO 2013 2209) et par le ch. II al. 3 de l’O du 10 juin 2016, en vigueur depuis le
-1er juil. 2016 (RO 2016 2101).
-
-Systèmes d’information de l’armée. O
-
-510.911
-
 18. Signalement au système de recherches informatisées de police (RIPOL) en
 cas de lieu de séjour inconnu
 19. Statut de frontalier
 20. Déclaration de disparition
 
+1.3
+
 Données de recrutement
+
 21. Données pour l’établissement de l’ordre de marche pour la journée d’information et le recrutement
 22. Date de recrutement souhaitée
 23. Date de recrutement
@@ -2752,10 +2788,20 @@ soulever des charges
 33. Aptitude à servir dans la protection civile, avec la date et l’indication de la
 fonction de base dans la protection civile
 
+1.4
+
 Incorporation, grade, fonction et instruction
+
 34. Affectation à une arme, à un service, à un service auxiliaire, à l’Etat-major
 général ou au Service Croix-Rouge, avec la date
 35. Formation d’incorporation, avec la date d’incorporation
+
+38
+
+Systèmes d’information de l’armée. O
+
+510.911
+
 36. Données relatives aux formations, articulation avec la dénomination, textes
 et numéros, fonctions, grades, effectifs réglementaires
 37. Données relatives aux unités avec le code linguistique, indication des organes chargés des contrôles, du numéro militaire d’acheminement ainsi que
@@ -2763,13 +2809,6 @@ des cantons compétents pour les tâches particulières
 38. Affectation à une section dans la formation
 39. Grade ou fonction d’officier, avec la date de la promotion ou de la nomination
 40. Données relatives au poste pour les sous-officiers supérieurs et les officiers
-
-37
-
-510.911
-
-Organisation et administration militaire
-
 41. Exercice d’une fonction en tant que remplaçant, délégation d’un commandement ou d’une fonction par intérim
 42. Fonction et date de l’entrée en fonction
 43. Nouvelle incorporation et mutation, avec la date
@@ -2797,22 +2836,18 @@ l’examen du militaire pour la fonction de responsable de la comptabilité de
 la troupe
 51. Données sur l’établissement du permis de conduire militaire et interdiction
 d’obtention ou de détention d’un permis de conduire militaire
-52. Désignation particulière des militaires accomplissant un service de promotion de la paix
-53. Appartenance à la catégorie des militaires non incorporés dans des formations selon l’art. 3 de l’ordonnance du 26 novembre 2003 sur l’organisation
-de l’armée69
-54. Etat de l’accomplissement des tirs obligatoires hors du service
-55. Convocation devant une commission de visite sanitaire
 
-69
-
-38
-
-RS 513.11
-
-Systèmes d’information de l’armée. O
+39
 
 510.911
 
+Organisation et administration militaires
+
+52. Désignation particulière des militaires accomplissant un service de promotion de la paix
+53. Appartenance à la catégorie des militaires non incorporés dans des formations selon l’art. 3 de l’ordonnance du 26 novembre 2003 sur l’organisation
+de l’armée72
+54. Etat de l’accomplissement des tirs obligatoires hors du service
+55. Convocation devant une commission de visite sanitaire
 56. Décisions des commissions de visite sanitaire quant à l’aptitude après le
 recrutement, restriction en matière de remise de l’arme pour raisons médicales (R-Flag) comprise
 57. Présentation d’une demande d’admission à un service militaire sans arme ou
@@ -2825,7 +2860,10 @@ décision
 62. Décès, ainsi que remarques de service et informations relatives à la date du
 décès telles que «décédé durant le SIB», «décédé pendant le SP trp», «décédé en cours d’engagement à l’étranger» ou «décédé hors du service»
 
+1.5
+
 Services
+
 63. Données pour l’établissement de l’ordre de marche (tableau de convocation
 militaire et indications détaillées)
 64. Déplacement et dispense de services, avec l’indication du motif et de l’année
@@ -2837,6 +2875,16 @@ et du motif du non-accomplissement
 nombre de jours imputables, motif des jours non imputables, rattrapage, service accompli par anticipation ou service volontaire
 68. Proposition pour la formation à un grade supérieur ou pour une nouvelle
 fonction, avec des indications sur le genre, l’auteur et la date de la proposition, la date, le type et le déroulement de l’instruction complémentaire
+72
+
+40
+
+RS 513.11
+
+Systèmes d’information de l’armée. O
+
+510.911
+
 (module de planification des cadres subalternes de milice), l’école ou le
 stage de formation prévus ainsi que la fonction, le grade et l’incorporation au
 grade supérieur
@@ -2846,18 +2894,13 @@ sous-officiers
 la personne astreinte au service militaire
 71. Programmes de formation, contingents, inscription aux cours, vue
 d’ensemble des cours et liste d’attente
-
-39
-
-510.911
-
-Organisation et administration militaire
-
 72. Planification de la carrière et de l’avancement, objectifs et possibilités de
 carrière et profils d’exigences
 
-Statut au regard de la loi fédérale sur l’armée et l’administration
-militaire
+1.6
+
+Statut au regard de la loi sur l’armée
+
 73. Exemption du service militaire conformément aux art. 4, 18 et 49, al. 2,
 LAAM; dans les cas visés à l’art. 18 LAAM, fournir les données du requérant (numéro, désignation / nom, coordonnées)
 74. Attribution aux doubles nationaux non incorporés selon l’art. 5 LAAM
@@ -2879,28 +2922,29 @@ fournir les données du requérant (numéro, désignation / nom, coordonnées)
 LAAM, avec l’indication de la date de la décision, du numéro du demandeur
 et de la tâche indispensable
 85. Admission au service civil conformément à l’art. 10 de la loi fédérale du
-6 octobre 1995 sur le service civil70
+6 octobre 1995 sur le service civil73
+
+73
+
+RS 824.0
+
+41
+
+510.911
+
+Organisation et administration militaires
+
 86. Annulation d’une attribution aux doubles nationaux non incorporés ou d’une
 exemption du service militaire
 87. Réadmission au service militaire
 88. Statut de personnel militaire ou de juge/de juge suppléant conformément à la
-procédure pénale militaire du 23 mars 197971
+procédure pénale militaire du 23 mars 197974
 89. Date de la justification ou de la modification du statut
 
-70
-71
+1.7
 
-40
+Peines, peines accessoires et mesures pénales
 
-RS 824.0
-RS 322.1
-
-Systèmes d’information de l’armée. O
-
-510.911
-
-Peines, peines accessoires, mesures pénales, procédures pénales et
-communications au sens de l’art. 113 LAAM
 90. Peines disciplinaires exécutoires pour des fautes disciplinaires commises en
 dehors du temps de service, avec la nature et le motif de la peine disciplinaire et la quotité de la peine
 91. Actes de la justice militaire (administration des preuves, instruction judiciaire)
@@ -2910,49 +2954,242 @@ l’exécution
 92a. Données annoncées sur les procédures pénales en cours
 92b. Données issues de procédures pénales fondées sur l’art. 14, al. 1, let. ebis,
 LSIA
-93. Exclusion de l’armée en vertu du code pénal militaire72
+93. Exclusion de l’armée en vertu du code pénal militaire75
 94. Dégradation
 95. Début de l’exécution de la peine et libération de l’exécution de la peine
 96. Date du jugement
 97. Interdiction de convocation conformément aux art. 22 ou 66, al. 2, de
-l’ordonnance du 19 novembre 2003 concernant les obligations militaires73
+l’ordonnance du 19 novembre 2003 concernant les obligations militaires76
 97a. Communications au sens de l’art. 113, al. 7 et 8, LAAM
 
-Données recueillies avec l’accord de la personne concernée
+1.8
+
+Données supplémentaires (recueillies avec l’approbation de la
+personne concernée)
+
 98. Connaissances civiles particulières (langues, formation spécialisée, etc.)
 99. à 101. …
 101a. Adresse du militaire ou adresse d’urgence avec numéros de téléphone, de
 télécopie et courriel
 102. Prolongation volontaire du service militaire
-103. Blocage de la transmission de données conformément à l’art. 147, al. 4,
-LAAM
-
-Contrôle des affaires et gestion de la correspondance
-104. Contrôle des affaires, avec la date des différents incidents et le service chargé de la modification
-105. Gestion électronique des documents, y compris la correspondance concernant les déplacements de service, les contrôles, les qualifications et la déclaration de consentement en vue de la réalisation d’un contrôle de sécurité
-relatif aux personnes
-
-72
-73
-
-RS 321.0
-RS 512.21
-
-41
-
-510.911
-
-Organisation et administration militaire
-
-106. Données pour la sélection des cadres et le contrôle de la procédure dans le
-cadre des qualifications et des mutations dans l’armée
+74
+75
+76
 
 42
+
+RS 322.1
+RS 321.0
+RS 512.21
 
 Systèmes d’information de l’armée. O
 
 510.911
-Annexe 274
+
+103. Interdiction de la communication de données selon l’art. 16, al. 4, LSIA
+
+1.9
+
+Contrôle des affaires et gestion de la correspondance
+
+104. Contrôle des affaires, avec la date des différents incidents et le service chargé de la modification
+105. Gestion électronique des documents, y compris la correspondance concernant les déplacements de service, les contrôles, les qualifications et la déclaration de consentement en vue de la réalisation d’un contrôle de sécurité
+relatif aux personnes
+106. Données pour la sélection des cadres et le contrôle de la procédure dans le
+cadre des qualifications et des mutations dans l’armée
+
+2.
+
+Données des personnes astreintes à servir dans la protection
+civile
+Données d’identité
+
+2.1
+1.
+
+Numéro d’assuré AVS (numéro de sécurité sociale)
+
+2.
+
+Nom
+
+3.
+
+Prénom
+
+4.
+
+Date de naissance (avec l’indication de l’âge actuel)
+
+5.
+
+Sexe
+
+6.
+
+Profession exercée
+
+7.
+
+Adresse de domicile
+
+8.
+
+Commune de domicile
+
+9.
+
+Commune(s) d’origine
+
+10. Canton(s) d’origine
+11. Nationalité (pour les personnes visées à l’art. 15, al. 1, let. e, LPPCi77)
+12. Langue maternelle
+13. Employeur et adresse
+
+2.2
+
+Données de contrôle
+
+14. Date des annonces d’arrivée et de départ auprès de l’autorité militaire cantonale compétente
+15. Recherche sur le lieu de séjour
+16. Commune(s) de domicile précédente(s)
+77
+
+RS 520.1
+
+43
+
+510.911
+
+Organisation et administration militaires
+
+17. Congé pour l’étranger
+18. Signalement au système de recherches informatisées de police (RIPOL) en
+cas de lieu de séjour inconnu
+19. Statut de frontalier
+20. Déclaration de disparition
+
+2.3
+
+Données de recrutement
+
+21. Date de recrutement
+22. Nombre de jours de recrutement effectués
+23. Aptitude au service de protection civile
+24. Fonction de base
+25. Nombre de points obtenus en sport
+26. Test de la vue positif
+27. Dates de l’instruction de base
+
+2.4
+
+Incorporation, grade et fonction
+
+28. Organisation de protection civile / Canton
+29. Unité / Formation
+30. Domaine
+31. Grade
+32. Fonction(s)
+33. Degré de fonction
+34. Instruction particulière dans la protection civile
+35. Remise d’une distinction
+36. Recommandation en vue d’une fonction de cadre
+37. Contrôle de sécurité relatif aux personnes avec décision, type et date du contrôle
+38. Statut (p. ex. actif, réserve, ancien)
+39. Service de protection civile volontaire
+40. Disponibilité (disponible, disponible de manière limitée [avec indications
+temporelles], non disponible)
+41. Convocation devant une commission de visite sanitaire
+42. Décisions des commissions de visite sanitaire quant à l’aptitude après le
+recrutement
+43. Libération de l’obligation de servir dans la protection civile
+44
+
+Systèmes d’information de l’armée. O
+
+510.911
+
+44. Décès
+45. Alarme
+46. Equipement personnel
+
+2.5
+
+Services
+
+47. Désignation du service
+48. Code, numéro (de référence) du service
+49. Ecole
+50. Type de service
+51. Base juridique de la convocation
+52. Date et heure d’entrée en service
+53. Lieu d’entrée en service
+54. Date et heure de licenciement
+55. Lieu de licenciement
+56. Ajournement de service, congé
+57. Période de service (du … au)
+58. Mutations
+59. Jours de service
+60. Total des jours de service (tous les jours de service effectués à ce jour, historique des services)
+61. Qualifications
+
+2.6
+
+Profil de prestations
+
+62. Taille
+63. Aptitude à marcher, à porter et à soulever des charges
+64. Port de lunettes / de lentilles de contact
+
+2.7
+
+Données supplémentaires (avec l’autorisation de la personne
+concernée)
+
+65. Numéro(s) de téléphone
+66. Adresse(s) électronique(s)
+67. Permis de conduire civils et militaires
+68. Connaissances civiles spéciales (p. ex. langues, formation spéciale)
+69. Coordonnées de payement
+45
+
+510.911
+
+Organisation et administration militaires
+
+70. Adresse postale
+71. Adresse des proches ou de personnes à contacter en cas d’urgence (avec
+téléphone, adresse électronique)
+
+2.8
+
+Peines
+
+72. Peines disciplinaires exécutoires, avec nature et le motif de la peine ainsi que
+sa quotité
+72a. Condamnations définitives avec la sanction, la loi enfreinte, la nature de la
+peine, la quotité de la peine, le type d’exécution, le canton chargé de l’exécution, le début de l’exécution et la libération de l’exécution
+73. Exclusion de la protection civile
+74. Dégradation
+75. Interdiction de convocation
+
+2.9
+
+Divers
+
+76. Carte d’identité de la protection civile (avec photo)
+77. Contrôle des affaires (données concernant les procédures administratives du
+SIPA)
+78. Gestion électronique des documents (archives centrales du SIPA)
+79. Données pour la sélection des cadres (planification de la carrière, objectifs et
+possibilités de carrière et profils d’exigences)
+
+46
+
+Systèmes d’information de l’armée. O
+
+510.911
+Annexe 278
 (art. 6)
 
 Données du SIMED
@@ -2996,7 +3233,7 @@ h. aptitudes physiques (résultats sportifs).
 Si disponibles:
 4.
 
-74
+78
 
 Examens volontaires lors du recrutement:
 a. examen de laboratoire (paramètres sanguins: hématologie, chimie,
@@ -3005,14 +3242,14 @@ infectiologie);
 Mise à jour selon le ch. II al. 1 de l’O du 26 juin 2013, en vigueur depuis le 1er août 2013
 (RO 2013 2209).
 
-43
+47
 
 510.911
 b.
 c.
 d.
 
-Organisation et administration militaire
+Organisation et administration militaires
 
 radiographie du thorax;
 radiographies d’autres structures (en cas d’indication);
@@ -3066,7 +3303,7 @@ d. Constat des médecins de l’organe responsable du service sanitaire de
 l’armée concernant l’étendue de la capacité de travail de la personne
 astreinte au service civil et indications sur les mesures qui s’imposent.
 
-44
+48
 
 Systèmes d’information de l’armée. O
 
@@ -3077,11 +3314,11 @@ a. des résultats du contrôle de sécurité relatif aux personnes dans le cadre
 des analyses de risques;
 b. d’informations sur des motifs empêchant la remise de l’arme personnelle ou d’une arme en prêt.
 
-45
+49
 
 510.911
 
-Organisation et administration militaire
+Organisation et administration militaires
 
 Annexe 3
 (art. 8)
@@ -3129,7 +3366,7 @@ Zone de recrutement
 13. Fonction militaire
 14. Fonction dans la protection civile
 
-46
+50
 
 Systèmes d’information de l’armée. O
 
@@ -3166,11 +3403,11 @@ Dispenses accordées
 
 Examens pratiqués
 
-47
+51
 
 510.911
 
-Organisation et administration militaire
+Organisation et administration militaires
 
 Annexe 5
 (art. 10)
@@ -3223,13 +3460,13 @@ Instruction dans l’armée
 18. Situation actuelle à l’école de recrues
 19. Ecoles
 
-48
+52
 
 510.911
 
 Systèmes d’information de l’armée. O
 
-Annexe 5a75
+Annexe 5a79
 (art. 10a)
 
 Données du SIMA
@@ -3278,18 +3515,18 @@ aéronautiques
 15. Données sur les mesures qui ont été prises en médecine et psychologie aéronautiques
 16. Décision relative à l’incorporation et à l’aptitude à voler et à sauter en parachute
 
-75
+79
 
 Introduite par le ch. II al. 3 de l’O du 26 juin 2013, en vigueur depuis le 1er août 2013
 (RO 2013 2209).
 
-49
+53
 
 510.911
 
-Organisation et administration militaire
+Organisation et administration militaires
 
-Annexe 676
+Annexe 680
 (art. 11)
 
 Données de l’EDRA
@@ -3337,7 +3574,8 @@ Adresse et commune de domicile
 15. Résultats des examens d’aptitude avec date
 16. Données relatives à l’exécution et au résultat des contrôles de sécurité relatifs aux personnes
 17. Données visées aux art. 27 et 28 de la loi du 24 mars 2000 sur le personnel
-de la Confédération77
+de la Confédération81
+
 En complément en cas d’engagement:
 18. Indications sur les rapports de travail, notamment sur le contrat de travail
 19. Lieu de travail
@@ -3347,10 +3585,10 @@ missions
 engagements à l’étranger, à des cours et à des stages à l’étranger
 22. Données relatives aux formations et aux brevets obtenus, avec la date
 d’obtention, le résultat et la date d’expiration
-76
-77
+80
+81
 
-50
+54
 
 Mise à jour selon le ch. II al. 1 de l’O du 26 juin 2013, en vigueur depuis le 1er août 2013
 (RO 2013 2209).
@@ -3361,6 +3599,7 @@ Systèmes d’information de l’armée. O
 510.911
 
 23. Données destinées au service des militaires décédés ou disparus
+
 Données collectées avec l’accord de la personne concernée:
 24. Indications détaillées sur les documents personnels (passeport, carte d’identité, permis de conduire, carte de légitimation, etc.)
 25. Connaissances et attestations civiles spécifiques (langues, formation spéciale, etc.)
@@ -3371,11 +3610,11 @@ Données collectées avec l’accord de la personne concernée:
 30. Données sur la planification de la carrière et de la relève
 31. Autres données communiquées volontairement par la personne concernée
 
-51
+55
 
 510.911
 
-Organisation et administration militaire
+Organisation et administration militaires
 
 Annexe 7
 (art. 12)
@@ -3420,13 +3659,13 @@ Connaissances linguistiques
 10. Sexe
 11. Données communiquées volontairement par la personne concernée
 
-52
+56
 
 510.911
 
 Systèmes d’information de l’armée. O
 
-Annexe 878
+Annexe 882
 (art. 13)
 
 Données du SIP DEF
@@ -3473,16 +3712,16 @@ absences pour cause de vacances
 des emplois
 13. Intérêts professionnels et pour une formation ou une formation continue
 
-78
+82
 
 Mise à jour selon le ch. II al. 1 de l’O du 26 juin 2013, en vigueur depuis le 1er août 2013
 (RO 2013 2209).
 
-53
+57
 
 510.911
 
-Organisation et administration militaire
+Organisation et administration militaires
 
 Annexe 9
 (art. 14)
@@ -3530,14 +3769,14 @@ descriptif du poste ou les décisions reposant sur une évaluation
 11. Données relatives à l’exécution et au résultat du contrôle de sécurité relatif
 aux personnes
 12. Données visées aux art. 27 et 28 de la loi du 24 mars 2000 sur le personnel
-de la Confédération79
+de la Confédération83
 13. Données communiquées volontairement par la personne concernée
 14. Données destinées au service des militaires décédés ou disparus
 15. Confession
 
-79
+83
 
-54
+58
 
 RS 172.220.1
 
@@ -3587,11 +3826,11 @@ Moyens de déplacement
 10. Habillement (uniforme, vêtements civils)
 11. Rapport de voyage
 
-55
+59
 
 510.911
 
-Organisation et administration militaire
+Organisation et administration militaires
 
 Annexe 11
 (art. 21)
@@ -3635,7 +3874,7 @@ Formations continues civiles
 
 10. Services d’avancement militaires
 
-56
+60
 
 Systèmes d’information de l’armée. O
 
@@ -3684,18 +3923,18 @@ Connaissances linguistiques
 11. Opérations antérieures
 12. Cours d’instruction pour vérificateurs suivis
 
-57
+61
 
 510.911
 
-Organisation et administration militaire
+Organisation et administration militaires
 
 Annexe 13
 (art. 31)
 
 Données du SIPONT
 
-58
+62
 
 1.
 
@@ -3736,7 +3975,7 @@ Identité, adresses, numéros de téléphone et numéro d’assuré AVS des insp
 Systèmes d’information de l’armée. O
 
 510.911
-Annexe 13a80
+Annexe 13a84
 (art. 34c)
 
 Données du HYDRA
@@ -3785,27 +4024,27 @@ Incorporation et grade militaire dans le cadre d’un engagement national
 15. Données sur l’assurance militaire (numéro de référence AM, date de l’accident et durée de l’incapacité de travail)
 16. Période et contributions de la caisse de pensions
 
-80
+84
 
 Introduit par le ch. II de l’annexe 4 à l’O du 26 oct. 2011 concernant la protection des
 données personnelles du personnel de la Confédération, en vigueur depuis le
 1er janv. 2012 (RO 2011 5589). Nouvelle teneur selon le ch. II al. 1 de l’O du
 26 juin 2013, en vigueur depuis le 1er août 2013 (RO 2013 2209).
 
-59
+63
 
 510.911
 
-Organisation et administration militaire
+Organisation et administration militaires
 
 Annexe 14
 (art. 35)
 
 Données du SIC SSC
 
-81
+85
 
-60
+64
 
 1.
 
@@ -3826,7 +4065,7 @@ a. données sur la fonction et l’instruction civiles ou militaires;
 b. données sur l’engagement dans l’armée et dans la protection civile;
 c. données sur le statut militaire et sur l’admission au service civil;
 d. données visées à l’art. 51 de la loi du 23 juin 2006 sur les professions
-médicales81 qui sont indispensables pour assurer l’exploitation médicale et technique des installations sanitaires et vétérinaires, des services
+médicales85 qui sont indispensables pour assurer l’exploitation médicale et technique des installations sanitaires et vétérinaires, des services
 de sauvetage et des centres de transfusion sanguine de la santé publique;
 e. données communiquées volontairement par la personne concernée.
 
@@ -3847,20 +4086,20 @@ RS 811.11
 
 Systèmes d’information de l’armée. O
 
-Annexe 1582
+Annexe 1586
 
-82
+86
 
 Abrogée par le ch. II al. 2 de l’O du 26 juin 2013, avec effet au 1er août 2013
 (RO 2013 2209).
 
-61
+65
 
 510.911
 
-Organisation et administration militaire
+Organisation et administration militaires
 
-Annexe 1683
+Annexe 1687
 (art. 37)
 
 Données du SICDT
@@ -3902,9 +4141,9 @@ Données communiquées volontairement par la personne concernée
 
 10. Données sur les procédures disciplinaires (contrôle des peines)
 
-83
+87
 
-62
+66
 
 Mise à jour selon le ch. II al. 1 de l’O du 26 juin 2013, en vigueur depuis le 1er août 2013
 (RO 2013 2209).
@@ -3913,7 +4152,7 @@ Mise à jour selon le ch. II al. 1 de l’O du 26 juin 2013, en vigueur depuis l
 
 Systèmes d’information de l’armée. O
 
-Annexe 1784
+Annexe 1788
 (art. 38, al. 1)
 
 Données du SIDC
@@ -3972,16 +4211,16 @@ Adresses postales professionnelle et privée*
 26. Langue pour la correspondance
 27. Connaissances linguistiques
 28. Activités extra-professionnelles
-84
+88
 
 Nouvelle teneur selon le ch. II al. 2 de l’O du 10 juin 2016, en vigueur depuis le
 1er juil. 2016 (RO 2016 2101).
 
-63
+67
 
 510.911
 
-Organisation et administration militaire
+Organisation et administration militaires
 
 29. Évaluation des prestations avec incidence sur le salaire
 30. Profil du membre du personnel
@@ -4011,24 +4250,24 @@ Données collectées avec l’accord de la personne concernée
 53. Photo d’identité numérique
 * Données provenant du système BV PLUS
 
-64
+68
 
 510.911
 
 Systèmes d’information de l’armée. O
 
-Annexe 1885
+Annexe 1889
 
-85
+89
 
 Abrogée par le ch. II al. 2 de l’O du 26 juin 2013, avec effet au 1er août 2013
 (RO 2013 2209).
 
-65
+69
 
 510.911
 
-Organisation et administration militaire
+Organisation et administration militaires
 
 Annexe 19
 (art. 40)
@@ -4076,7 +4315,7 @@ Grade
 13. Données du Système d’information et de conduite des soldats (SICS)
 14. Données communiquées volontairement par la personne concernée
 
-66
+70
 
 Systèmes d’information de l’armée. O
 
@@ -4124,11 +4363,11 @@ Instruction
 10. Numéro de passeport
 11. Données communiquées par la personne concernée
 
-67
+71
 
 510.911
 
-Organisation et administration militaire
+Organisation et administration militaires
 
 Annexe 21
 (art. 42)
@@ -4174,13 +4413,13 @@ Instruction
 11. Profils de prestations
 12. Données d’engagements tactiques et photos
 
-68
+72
 
 510.911
 
 Systèmes d’information de l’armée. O
 
-Annexe 21a86
+Annexe 21a90
 (art. 44, al. 2)
 
 Données du JORASYS
@@ -4225,7 +4464,9 @@ Type et numéro de permis
 fournir des renseignements)
 11. Plaque d’immatriculation et assurance du véhicule, nom, prénom et adresse
 de la personne détentrice du véhicule
-Données complémentaires des personnes soumises au droit pénal militaire:
+
+Données complémentaires des personnes soumises au droit pénal
+militaire:
 12. Incorporation, grade et fonction
 13. Services accomplis dans l’armée
 14. Type et numéro de l’arme militaire et remarques concernant sa reprise préventive ou son retrait
@@ -4234,22 +4475,22 @@ Données complémentaires des personnes soumises au droit pénal militaire:
 17. Revenus et situation financière
 18. Liste des objets saisis
 
-86
+90
 
 Introduite par le ch. II al. 3 de l’O du 26 juin 2013, en vigueur depuis le 1er août 2013
 (RO 2013 2209).
 
-69
+73
 
 510.911
 
-Organisation et administration militaire
+Organisation et administration militaires
 
-Annexe 2287
+Annexe 2291
 
-87
+91
 
-70
+74
 
 Abrogée par le ch. II al. 2 de l’O du 6 juil. 2011, avec effet au 1er août 2011
 (RO 2011 3323).
@@ -4318,17 +4559,17 @@ Type d’utilisateur
 28. Compte durée de validité
 29. Date du dernier enregistrement
 
-71
+75
 
 510.911
 
-Organisation et administration militaire
+Organisation et administration militaires
 
 30. Nombre d’enregistrements
 31. Date du dernier changement de mot de passe
 32. Mot de passe
 
-72
+76
 
 Systèmes d’information de l’armée. O
 
@@ -4369,20 +4610,20 @@ Unité administrative
 
 Certificats
 
-73
+77
 
 510.911
 
-Organisation et administration militaire
+Organisation et administration militaires
 
-Annexe 24a88
+Annexe 24a92
 (art. 57b)
 
 Données du Système militaire de dosimétrie
 
-88
+92
 
-74
+78
 
 1.
 
@@ -4423,7 +4664,7 @@ Introduite par le ch. II al. 3 de l’O du 26 juin 2013, en vigueur depuis le 1e
 
 Systèmes d’information de l’armée. O
 
-Annexe 2589
+Annexe 2593
 (art. 58)
 
 Données des systèmes d’information pour les simulateurs
@@ -4467,16 +4708,16 @@ Qualifications
 11. Données sur l’instruction accomplie sur les simulateurs et ses résultats
 12. Prises de vues et films
 
-89
+93
 
 Mise à jour selon le ch. II al. 1 de l’O du 26 juin 2013, en vigueur depuis le 1er août 2013
 (RO 2013 2209).
 
-75
+79
 
 510.911
 
-Organisation et administration militaire
+Organisation et administration militaires
 
 Annexe 26
 (art. 59)
@@ -4525,7 +4766,7 @@ Connaissances linguistiques
 14. Statut du militaire (actif, dans la réserve, libéré)
 15. Profession
 
-76
+80
 
 Systèmes d’information de l’armée. O
 
@@ -4566,18 +4807,18 @@ Domaine d’engagement
 
 Données sur l’accomplissement de la formation et du perfectionnement
 
-77
+81
 
 510.911
 
-Organisation et administration militaire
+Organisation et administration militaires
 
 Annexe 28
 (art. 61)
 
 Données du SIAC
 
-78
+82
 
 1.
 
@@ -4671,13 +4912,13 @@ Prénom
 20. Résultat de l’examen module 4 (réussi/non réussi/candidat absent)
 21. Résultat de l’examen module 5 (réussi/non réussi/candidat absent)
 
-79
+83
 
 510.911
 
-Organisation et administration militaire
+Organisation et administration militaires
 
-Annexe 29a90
+Annexe 29a94
 (art. 66b)
 
 Données du LMS DDPS
@@ -4727,9 +4968,9 @@ personne elle-même)
 14. Progrès accomplis dans l’instruction (unités d’instruction achevées indiquées
 en pour cent)
 
-90
+94
 
-80
+84
 
 Introduite par le ch. II al. 3 de l’O du 6 juil. 2011, en vigueur depuis le 1er août 2011
 (RO 2011 3323).
@@ -4737,7 +4978,7 @@ Introduite par le ch. II al. 3 de l’O du 6 juil. 2011, en vigueur depuis le 1e
 Systèmes d’information de l’armée. O
 
 510.911
-Annexe 29b91
+Annexe 29b95
 (art. 66g)
 
 Données du SPHAIR-Expert
@@ -4781,16 +5022,16 @@ Statut et décision quant à la sélection (apte/inapte pour poursuivre l’éva
 11. Données sur la taille des habits
 12. Numéros de téléphone (privé/portable)
 
-91
+95
 
 Introduite par le ch. II al. 3 de l’O du 26 juin 2013, en vigueur depuis le 1er août 2013
 (RO 2013 2209).
 
-81
+85
 
 510.911
 
-Organisation et administration militaire
+Organisation et administration militaires
 
 Annexe 30
 (art. 67 et 68)
@@ -4839,16 +5080,16 @@ Lieu de naissance
 14. Fonction
 15. Données collectées pour le contrôle de sécurité relatif aux personnes au sens
 de l’art. 20 de la loi fédérale du 21 mars 1997 instituant des mesures visant
-au maintien de la sûreté intérieure92
+au maintien de la sûreté intérieure96
 16. Analyse des risques
 17. Résultat du contrôle
 18. Contrôle des affaires
 19. Mandant et son adresse
 20. Projet
 
-92
+96
 
-82
+86
 
 RS 120
 
@@ -4914,15 +5155,14 @@ Dossiers
 19. Numéro d’exemplaire
 20. Expéditeur
 21. Date de dossier
-22. Date d’expédition
-23. Date de contrôle
-
-83
+87
 
 510.911
 
-Organisation et administration militaire
+Organisation et administration militaires
 
+22. Date d’expédition
+23. Date de contrôle
 24. Date de remise
 25. Désignation
 
@@ -4938,7 +5178,7 @@ Commandes
 34. Code de la branche correspondant à l’activité économique de l’entreprise
 (code NOGA)
 
-84
+88
 
 Systèmes d’information de l’armée. O
 
@@ -4985,11 +5225,11 @@ Numéro de passeport
 
 10. Décision sur le contrôle de sécurité relatif aux personnes
 
-85
+89
 
 510.911
 
-Organisation et administration militaire
+Organisation et administration militaires
 
 Annexe 33
 (art. 70)
@@ -5051,14 +5291,14 @@ carte à puce
 22. Fonction
 23. Gestion du fichier de données de base
 
-Données SICA sur les droits figurant dans le fichier personnel
-24. Droit d’accès
-
-86
+90
 
 Systèmes d’information de l’armée. O
 
 510.911
+
+Données SICA sur les droits figurant dans le fichier personnel
+24. Droit d’accès
 
 Données SICA sur les autorisations figurant dans le fichier personnel
 25. Autorisation d’accès
@@ -5080,21 +5320,21 @@ Données système
 Données de consignation
 34. Données de consignation du système (procès-verbal des visites, des mutations, des changements d’état, etc.)
 
-87
+91
 
 510.911
 
-Organisation et administration militaire
+Organisation et administration militaires
 
-Annexe 33a93
+Annexe 33a97
 (art. 70b)
 
 Données du Système électronique d’alerte pour la gestion
 des crises Défense
 
-93
+97
 
-88
+92
 
 1.
 
@@ -5134,12 +5374,12 @@ Introduite par le ch. II al. 3 de l’O du 26 juin 2013, en vigueur depuis le 1e
 Systèmes d’information de l’armée. O
 
 510.911
-Annexe 33b94
+Annexe 33b98
 (art. 70g)
 
 Données du HARAM
 
-94
+98
 
 1.
 
@@ -5178,20 +5418,20 @@ Noms, prénoms et adresses des autres personnes et organisations impliquées
 Introduite par le ch. II al. 3 de l’O du 26 juin 2013, en vigueur depuis le 1er août 2013
 (RO 2013 2209).
 
-89
+93
 
 510.911
 
-Organisation et administration militaire
+Organisation et administration militaires
 
-Annexe 33c95
+Annexe 33c99
 (art. 70m)
 
 Données du FABIS
 
-95
+99
 
-90
+94
 
 1.
 
@@ -5221,8 +5461,8 @@ du comité d’experts
 Nom, prénom(s), adresse postale professionnelle, adresse électronique professionnelle, numéro de téléphone professionnel de la personne ayant fourni
 les données détaillées de l’ouvrage
 
-Introduite par le ch. 1 de l’annexe à l’O du 17 déc. 2014, en vigueur depuis le 1er fév.
-2015 (RO 2015 195).
+Introduite par le ch. 1 de l’annexe à l’O du 17 déc. 2014, en vigueur depuis le
+1er fév. 2015 (RO 2015 195).
 
 Systèmes d’information de l’armée. O
 
@@ -5279,11 +5519,11 @@ Relatives au sinistre
 16. Indications nécessaires au calcul du dommage
 17. Résultats des investigations des experts
 
-91
+95
 
 510.911
 
-Organisation et administration militaire
+Organisation et administration militaires
 
 Annexe 35
 (art. 72)
@@ -5341,12 +5581,12 @@ Canton d’origine
 23. Données figurant dans les annexes 1 à 32, uniquement pendant l’échange de
 données visé à l’art. 175, let. c, LSIA
 
-92
+96
 
 Systèmes d’information de l’armée. O
 
 510.911
-Annexe 35a96
+Annexe 35a100
 (art. 72b)
 
 Données du CT-SPA
@@ -5400,18 +5640,18 @@ général)
 20. Absence prolongée
 21. Retraite, départ
 
-96
+100
 
 Introduite par le ch. II al. 3 de l’O du 6 juil. 2011, en vigueur depuis le 1er août 2011
 (RO 2011 3323).
 
-93
+97
 
 510.911
 
-Organisation et administration militaire
+Organisation et administration militaires
 
-Annexe 35b97
+Annexe 35b101
 (art. 72fbis, al. 2)
 
 Données de l’AFS
@@ -5457,9 +5697,9 @@ Complément de grade (EMG/SCR/hors S/aum)
 13. Remarque de service codée (R-Flag) pour l’inaptitude médicale ou l’inaptitude au tir
 14. Code de mutation (nouvelle entrée/suppression/mutation)
 
-97
+101
 
-94
+98
 
 Introduite par le ch. II al. 3 de l’O du 26 juin 2013, en vigueur depuis le 1er août 2013
 (RO 2013 2209).
@@ -5468,22 +5708,20 @@ Introduite par le ch. II al. 3 de l’O du 26 juin 2013, en vigueur depuis le 1e
 
 Systèmes d’information de l’armée. O
 
-Annexe 35c98
+Annexe 35c102
 (art. 72gter, al. 5)
 
 Données du PSN
 Données sur les conscrits, les militaires (mil), les anciens mil, le
 personnel militaires et les tiers détenant une arme en prêt
 1
-
 Données d’identité
-
 1.1. Nom, prénom
 1.2. Adresse, avec canton de domicile, lieu de domicile et numéro postal d’acheminement
+
 2
 
 Données de base
-
 2.1 Numéro d’assuré AVS
 2.2 Date de naissance
 2.3 Sexe
@@ -5492,10 +5730,10 @@ Données de base
 2.6 Numéros de téléphone, professionnel et privé
 2.6 Numéros de télécopie, professionnel et privé
 2.8. Courriels
+
 3
 
 Administration
-
 3.1 Numéro personnel
 3.2 Valable du/au
 3.3 Modifié par/le
@@ -5506,28 +5744,29 @@ Administration
 3.8 Type et numéro de l’arme
 3.9 Date d’exécution
 3.10 Sommation
-3.11 Dessaisissement en faveur de la BLA
-3.12 Dessaisissement en faveur de la Sécurité militaire
-98
+
+102
 
 Introduite par le ch. II al. 3 de l’O du 26 juin 2013 (RO 2013 2209). Mise à jour selon le
 ch. II al. 3 de l’O du 10 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2101).
 
-95
+99
 
 510.911
 
-Organisation et administration militaire
+Organisation et administration militaires
 
+3.11 Dessaisissement en faveur de la BLA
+3.12 Dessaisissement en faveur de la Sécurité militaire
 3.13 Dessaisissement en faveur de la région de sécurité militaire
 3.14 Dessaisissement en faveur de l’Office de l’auditeur en chef
 3.15 Dessaisissement en faveur du commandement d’arrondissement
 3.16 Restitution à la Base logistique de l’armée
 3.17 Restitution à un centre logistique de l’armée
+
 4
 
 Dépôt de l’équipement
-
 4.1 Valable du/au
 4.2 Modifié par/le
 4.3 Genre, motif et lieu du dépôt
@@ -5535,54 +5774,58 @@ Dépôt de l’équipement
 4.5 Assujettissement aux frais de dépôt
 4.6 Frais de dépôt jusqu’au
 4.7 Numéro de facture
+
 5
 
 Correspondance concernant l’équipement personnel
-
 5.1 Valable du/au
 5.2 Modifié par/le
 5.3 Documents (genre, version, documents partiels)
+
 6
 
 Engagement à l’étranger
-
 6.1 Valable du/au
 6.2 Modifié par/le
 6.3 Genre d’engagement
 6.4 Fin de l’engagement
+
 7
 
 Arme cédée en propriété
-
 7.1 Valable du/au
 7.2 Modifié par/le
 7.3 Matériel
 7.4 Numéro d’arme
 
-Données sur les conscrits, les mil, les anciens mil et le personnel
-militaire
-8
-
-Administration
-
-8.1 Livret de service reçu de
-8.2 Livret de service remis à
-96
+100
 
 Systèmes d’information de l’armée. O
 
-9
-
 510.911
+
+Données sur les conscrits, les mil, les anciens mil et le personnel
+militaire
+8
+Administration
+8.1 Livret de service reçu de
+8.2 Livret de service remis à
+
+9
 
 Statut au regard de la loi fédérale sur l’armée et l’administration
 militaire
-
 9.1 Aptitude, avec la date
-10 Catalogue des remarques de service
+
+10
+
+Catalogue des remarques de service
 10.1 Code remarque de service
 10.2 Date et statut de validité
-11 Remarques de service et autres indications concernant l’arme
+
+11
+
+Remarques de service et autres indications concernant l’arme
 11.1 Remarque de service codée pour l’arme, avec date et échéance
 11.2 R-Flag: inaptitude médicale
 11.3 Code 91: reprise préventive de l’arme personnelle ou de l’arme en prêt
@@ -5596,26 +5839,36 @@ de données visée à l’art. 32a, al. 1, let. d, LArm, conformément aux art. 
 al. 3bis, et 28, al. 2bis, LSIA
 11.7 Communications de l’Office central des armes conformément à l’art. 32c,
 al, 4, LArm
-12 Sans arme
+
+12
+
+Sans arme
 12.1 Valable du/au
 12.2 Modifié par/le
 12.3 Sans arme
-13 Munitions de poche
-13.1 Valable du/au
-13.2 Modifié par/le
-13.3 Munitions de poche
-14 Autres données
-14.1 Porteur de lunettes
-14.2 Catégorie de permis de conduire
 
-97
+101
 
 510.911
 
-Organisation et administration militaire
+13
+
+Organisation et administration militaires
+
+Munitions de poche
+13.1 Valable du/au
+13.2 Modifié par/le
+13.3 Munitions de poche
+
+14
+
+Autres données
+14.1 Porteur de lunettes
+14.2 Catégorie de permis de conduire
 
 Données sur les mil, les anciens mil et le personnel militaire
-15 Données de base
+15
+Données de base
 15.1 Code de mutation, enregistrement (code fonction/instruction/unité)
 15.2 Numéro d’unité, avec la dernière/l’actuelle incorporation
 15.3 Fonction et grade, avec le complément de grade
@@ -5624,7 +5877,10 @@ Données sur les mil, les anciens mil et le personnel militaire
 15.6 Distinctions (maximum 10)
 15.7 Arme
 15.8 Jours de service pris en compte
-16 Notification de service
+
+16
+
+Notification de service
 16.1 Unité/école/cours
 16.2 Genre de service
 16.3 Unité étrangère
@@ -5632,108 +5888,142 @@ Données sur les mil, les anciens mil et le personnel militaire
 16.5 Date de libération
 
 Données sur le personnel militaire
-17 Personnel militaire
+17
+Personnel militaire
 17.1 Valable du/au
 17.2 Modifié par/le
 17.3 Instruction complémentaire du personnel militaire
 17.4 Coupon, personnel militaire
-
-Données du dossier du personnel
-18 Recrutement du personnel
-18.1 Dossier de candidature
-18.2 Documents d’engagement
-18.3 Sécurité
-19 Gestion du personnel
-19.1 Données personnelles et données relatives à la famille et aux personnes de
-référence
-19.2 Descriptions de postes
-98
+102
 
 Systèmes d’information de l’armée. O
 
 510.911
 
+Données du dossier du personnel
+18
+Recrutement du personnel
+18.1 Dossier de candidature
+18.2 Documents d’engagement
+18.3 Sécurité
+
+19
+
+Gestion du personnel
+19.1 Données personnelles et données relatives à la famille et aux personnes de
+référence
+19.2 Descriptions de postes
 19.3 Certificats
 19.4 Temps de travail
 19.5 Affectation
 19.6 Affaires disciplinaires
 19.7 Autorisations
 19.8 Charges publiques et activités accessoires
-20 Rémunération du personnel
+
+20
+
+Rémunération du personnel
 20.1 Salaire/allocations
 20.2 Frais
 20.3 Primes
 20.4 Prestations accessoires/avantages sociaux
 20.5 Accueil extrafamilial d’enfants
-21 Assurances sociales
+
+21
+
+Assurances sociales
 21.1 Assurance-vieillesse et survivants/assurance-invalidité/régime des allocations pour perte de gain/assurance-chômage
 21.2 Caisse nationale suisse d’assurance en cas d’accidents/Assurance-accidents
 21.3 Allocations familiales
 21.4 Caisse de pensions de la caisse générale de la Confédération
 21.5 Assurance militaire
-22 Santé
+
+103
+
+510.911
+
+22
+
+Organisation et administration militaires
+
+Santé
 22.1 Attestation médicale d’aptitude à l’entrée
 22.2 Evaluation de l’aptitude médicale
 22.3 Certificats médicaux
 22.4 Autorisation accordée aux médecins et aux assurances
 22.5 Demandes/avis du service médical
 22.6 Durée des absences pour cause de maladie ou d’accident
-23 Assurances en général
+
+23
+
+Assurances en général
 23.1 Documents concernant des cas de responsabilité civile
 23.2 Dommages causés aux effets personnels
-24 Développement du personnel
+
+24
+
+Développement du personnel
 24.1 Formation et formation continue
 24.2 Mesures de développement
 24.3 Qualifications
-99
-
-510.911
-
-Organisation et administration militaire
-
 24.4 Compétences comportementales et professionnelles
 24.5 Résultats des tests de personnalité et des évaluations des potentiels
 24.6 Développement des cadres
 24.7 Formation professionnelle initiale
-25 Départ/Transfert
+
+25
+
+Départ/Transfert
 25.1 Résiliation par l’employeur
 25.2 Résiliation par l’employé
 25.3 Départ à la retraite
 25.4 Décès
 25.5 Formalités/Entretien de départ
 25.6 Formalités de transfert
-26 Personnel militaire
+
+26
+
+Personnel militaire
 26.1 Incorporation/Grade/Equipement
 26.2 Résultats d’examens et de tests militaires
 26.3 Promotions/Services commandés
+
+104
+
+Systèmes d’information de l’armée. O
+
+510.911
+
 26.4 Préretraite
 26.5 Militaire contractuel
-27 Données d’exploitation
+
+27
+
+Données d’exploitation
 27.1 Organisation du Groupement Défense/Plan des postes
 27.2 Affectation organisationnelle
 27.3 Gestion du temps et des prestations
 27.4 Objets en prêt
 27.5 Autres données d’exploitation importantes
 
-100
-
-Systèmes d’information de l’armée. O
+105
 
 510.911
-Annexe 35cbis 99
+
+Organisation et administration militaires
+
+Annexe 35cbis 103
 (art. 72gocties)
 
 Données du PSA
 Données relatives aux membres du personnel
 1
-
 Recrutement du personnel
-
 1.1 Données* et documents d’engagement
+
 2
 
 Gestion du personnel
-
 2.1 Données personnelles et données relatives à la famille et aux personnes de
 référence*
 2.2 Temps de travail, absences
@@ -5741,77 +6031,80 @@ référence*
 2.4 Affectation
 2.5 Autorisations
 2.6 Charges publiques et activités accessoires
+
 3
 
 Rémunération du personnel
-
 3.1 Salaire / allocations*
 3.2 Frais*
 3.3 Primes*
 3.4 Prestations accessoires / avantages sociaux*
 3.5 Accueil extrafamilial d’enfants*
+
 4
 
 Assurances sociales
-
 4.1 Assurance-vieillesse et survivants / assurance-invalidité / régime des allocations pour perte de gain / assurance-chômage*
 4.2 Caisse nationale suisse d’assurance en cas d’accidents / assurance-accidents*
 4.3 Allocations familiales*
 4.4 Assurance militaire*
-5
 
-Développement du personnel
+103
 
-5.1 Formation et formation continue
-6
-99
+106
 
-Départ / transfert
 Introduite par le ch. II al. 1 de l’O du 10 juin 2016, en vigueur depuis le 1er juil. 2016
 (RO 2016 2101).
 
-101
+Systèmes d’information de l’armée. O
+
+5
 
 510.911
 
-Organisation et administration militaire
+Développement du personnel
+5.1 Formation et formation continue
 
+6
+
+Départ / transfert
 6.1 Résiliation par l’employeur*
 6.2 Résiliation par l’employé*
 6.3 Départ à la retraite*
 6.4 Décès*
 6.5 Formalités de départ
 6.6 Formalités de transfert
+
 7
 
 Personnel militaire
-
 7.1 Incorporation* / grade* / équipement
 7.2 Préretraite*
 7.3 Militaire contractuel: fonction interne*
+
 8
 
 Données d’exploitation
-
 8.1 Organisation du Groupement Défense/plan des postes*
 8.2 Affectation organisationnelle*
 8.3 Gestion du temps et des prestations
 8.4 Prêts de matériel
 8.5 Autres données d’exploitation pertinentes*
+
 9
 
 Divers
-
 9.1 Données fournies volontairement par la personne concernée
+
 * Données provenant du système BV PLUS
 
-102
+107
 
 510.911
 
-Systèmes d’information de l’armée. O
+Organisation et administration militaires
 
-Annexe 35d100
+Annexe 35d104
 (art. 72hbis)
 
 Données des recueils auxiliaires
@@ -5866,18 +6159,18 @@ Adresse de correspondance, adresse d’urgence et courriel
 22. Inventaire, commandes, réservations, prêts
 23. Descriptif des ressources (véhicules, matériel, locaux, appareils)
 
-100
+104
+
+108
 
 Introduite par le ch. II al. 3 de l’O du 26 juin 2013, en vigueur depuis le 1er août 2013
 (RO 2013 2209).
 
-103
-
 510.911
 
-Organisation et administration militaire
+Systèmes d’information de l’armée. O
 
-Annexe 35e101
+Annexe 35e105
 (art. 72ibis)
 
 Données du Système d’information concernant le matériel
@@ -5934,24 +6227,24 @@ autorisations
 15. Répertoire des objets prêtés et des donations
 16. Obligations, exigences et autorisations
 
-101
-
-104
+105
 
 Introduite par le ch. II al. 3 de l’O du 26 juin 2013, en vigueur depuis le 1er août 2013
 (RO 2013 2209).
 
+109
+
 510.911
 
-Systèmes d’information de l’armée. O
+Organisation et administration militaires
 
-Annexe 35f102
+Annexe 35f106
 (art. 72jter)
 
 Données du PSB
 Les données relatives aux infotypes du système BV PLUS ci-après visés dans
 l’annexe 1 de l’ordonnance du 26 octobre 2011 concernant la protection des données
-personnelles du personnel de la Confédération103 sont traitées dans le PSB et proviennent du système BV PLUS:
+personnelles du personnel de la Confédération107 sont traitées dans le PSB et proviennent du système BV PLUS:
 –
 
 Mesures concernant le personnel
@@ -6029,27 +6322,32 @@ Poste vacant (poste)
 
 Catégorie / statut de salariés (poste)
 
-102
+106
 
 Introduite par le ch. II al. 1 de l’O du 10 juin 2016, en vigueur depuis le 1er juil. 2016
 (RO 2016 2101).
-103 RS 172.220.111.4
+107 RS 172.220.111.4
 
-105
+110
+
+Systèmes d’information de l’armée. O
 
 510.911
-
-Organisation et administration militaire
-
 Annexe 36
 (art. 77)
 
 Modification du droit en vigueur
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-…104
+…108
 
-104
-
-106
+108
 
 Les mod. peuvent être consultées au RO 2009 6667.
+
+111
+
+510.911
+
+112
+
+Organisation et administration militaires
