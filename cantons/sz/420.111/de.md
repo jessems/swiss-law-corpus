@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "420.111"
 title: "Energieverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/84877/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/84882/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17204"
 format: "pdf-layout"
 ---
@@ -250,53 +250,43 @@ Grossverbraucher, die Zielvereinbarungen gemäss § 9 des Gesetzes abschliessen 
 
 # V. Fördermassnahmen
 
-###### § 30 Grundsatz
+###### § 30[^3] Grundsatz
 
 <sup>1</sup> Auf Förderbeiträge nach dieser Verordnung besteht kein Rechtsanspruch.
 
-<sup>2</sup> Die Förderbeiträge können nur im Rahmen des Verpflichtungskredites gemäss § 15 des Gesetzes gewährt werden.
+<sup>2</sup> Es werden nur solange Förderbeiträge bezahlt, wie Mittel aus der Teilzweckbindung der CO[^2]-Abgabe dem Kanton zur Verfügung stehen.
 
-<sup>3</sup> Die Förderbedingungen basieren auf dem harmonisierten Fördermodell der Kantone.
+<sup>3</sup> Die Förderbedingungen basieren auf dem harmonisierten Fördermodell (HFM 2015) der Kantone.
 
-<sup>4</sup> Für Anlagen in Gebäuden des Kantons, der Gemeinden und der Bezirke, sowie in Gebäuden, die mehrheitlich durch die öffentliche Hand finanziert sind, werden keine Förderbeiträge ausgerichtet.
+<sup>4</sup> Öffentliche Bauten von Bund und Kanton sind nicht förderbeitragsberechtigt.
 
-<sup>5</sup> Kantonale Förderbeiträge können auch neben Förderbeiträgen Dritter ausgerichtet werden.
-
-###### § 31 Einreichung der Gesuche
+###### § 31[^4] Beitragsgesuch
 
 <sup>1</sup> Gesuche sind vor Baubeginn eines Vorhabens zusammen mit den notwendigen Unterlagen der Energiefachstelle einzureichen. Auf Gesuche, welche erst später eingereicht werden, wird nicht eingetreten.
 
-<sup>2</sup> Die Energiefachstelle entscheidet über die Gesuche in Form einer anfechtbaren Beitragszusicherung. Sie kann die Zusicherung an Auflagen und Bedingungen knüpfen. Die Ausführungsarbeiten dürfen erst nach Beitragszusicherung begonnen werden.
+<sup>2</sup> Der Kanton ist berechtigt, zusätzliche Unterlagen einzufordern oder eine Kontrolle vor Ort durchzuführen. Sollte der Förderbeitrag aufgrund falscher Angaben gewährt worden sein, kann der Kanton den Beitrag zurückfordern (inklusive Verrechnung eines angemessenen Aufwands).
 
-<sup>3</sup> Der Regierungsrat kann die Gesuchsprüfung Dritten übertragen.
+<sup>3</sup> Die Energiefachstelle teilt dem Gesuchsteller das Resultat der Prüfung schriftlich mit. Der Gesuchsteller kann innert 30 Tagen eine anfechtbare Verfügung verlangen.
 
-###### § 32 Beitragsarten – a) Erneuerbare Energie und Abwärme
+<sup>4</sup> Der Regierungsrat kann die Gesuchsprüfung Dritten übertragen.
 
-<sup>1</sup> Der Kanton fördert die Umstellung bestehender, mit nichterneuerbaren Energien betriebene Wärmeerzeugungsanlagen auf erneuerbare Energie oder Abwärme und die Nutzung erneuerbarer Energien bei bestehenden Warmwasserzeugungsanlagen mit einem Pauschalbeitrag gemäss Anhang 11.
+###### § 32[^5] Beitragsberechtigung – a) Gebäudehülle
 
-<sup>2</sup> Die Anlagen müssen dem Stand der Technik entsprechen. Für Heizungsanlagen muss der Heizleistungsbedarf der Anlage unter 40 W/m<sup>2</sup> EBF liegen.
+<sup>1</sup> Beitragsberechtigt sind die Wärmedämmung von Fassade, Dach, Wand und Boden gegen Erdreich (HFM 2015, M-01) gemäss Anhang 11.
 
-<sup>3</sup> Pro Gebäude wird ein Förderbeitrag von maximal Fr. 20 000.-- gewährt.
+<sup>2</sup> Der Aktionsbonus wird nach Massgabe der zur Verfügung stehenden Mittel aus der Teilzweckbindung der CO[^2]-Abgabe ausbezahlt.
 
-<sup>4</sup> Der Regierungsrat kann im Einzelfall Beiträge für andere Massnahmen im Sinne von § 14 Abs. 1 des Gesetzes sprechen.
+###### § 33[^6] b) Energieberatung
 
-###### § 33 b) Energieberatung und Gebäudeenergieausweis (GEAK)
+Der Kanton fördert die energetische Gebäudeanalyse (Vor-Ort-Energieberatung) mit einem Pauschalbeitrag gemäss Anhang 12.
 
-<sup>1</sup> Der Kanton fördert die energetische Gebäudeanalyse (Vor-Ort-Energieberatung) mit einem Pauschalbeitrag gemäss Anhang 12.
+###### § 34[^7] Beitragsbedingungen
 
-<sup>2</sup> Eine Gebäudeanalyse beinhaltet mindestens eine Energieberatung mit Bericht und eine Begehung vor Ort. Der Bericht kann mit der Ausfertigung eines Gebäudeenergieausweises (GEAK plus) verbunden werden.
+<sup>1</sup> Förderberechtigt sind Gebäude, welche vor dem 1. Januar 2000 rechtskräftig bewilligt worden sind.
 
-<sup>3</sup> Die Gebäudeanalyse ist durch einen vom Kanton anerkannten Energieberater auszuführen.
+<sup>2</sup> Kleinstprojekte mit einem resultierenden Förderbeitrag unter Fr. 3 000.-- werden nicht gefördert. Ausgenommen sind Energieberatungen.
 
-###### § 34 Auszahlung, Verfall und Rückforderung nach § 32
-
-<sup>1</sup> Die Auszahlung erfolgt an die Bauherrschaft.
-
-<sup>2</sup> Die Auszahlung erfolgt, sobald das Vorhaben dem Gesuch entsprechend ausgeführt wurde. Noch nicht ausbezahlte Beiträge verfallen und bereits geleistete Beiträge werden zurückgefordert:
-
-- a) sofern mit den Arbeiten nicht innert eines Jahres begonnen wird und sie innert zwei Jahren nicht beendet sind;
-- b) wenn die Abrechnung nicht innert eines halben Jahres nach Inbetriebnahme der Anlage eingereicht wird;
-- c) wenn das Vorhaben nicht oder nicht vollständig realisiert wird.
+<sup>3</sup> Vermieter sind zur Weitergabe der durch die Förderbeiträge erzielten Reduktion der Liegenschaftskosten infolge Ermässigung der Investitionskosten an die Mieterschaft verpflichtet.
 
 # VI. Schlussbestimmungen
 
@@ -312,13 +302,13 @@ Der Nachweis über den Wärmeschutz von Gebäuden (§ 7) kann bei Baueingaben, d
 
 ###### § 37 Aufhebung bisherigen Rechts
 
-Die Vollzugsverordnung zur Verordnung über das Energiesparen bei Bauten und Anlagen vom 1. April 2003[^3] wird aufgehoben.
+Die Vollzugsverordnung zur Verordnung über das Energiesparen bei Bauten und Anlagen vom 1. April 2003[^8] wird aufgehoben.
 
 ###### § 38 Inkrafttreten
 
 <sup>1</sup> Diese Verordnung wird mit den Anhängen im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt am 1. April 2010 in Kraft.[^4]
+<sup>2</sup> Sie tritt am 1. April 2010 in Kraft.[^9]
 
 # Anhang 1
 
@@ -373,8 +363,7 @@ Grenzwerte Uli in W/(m<sup>2</sup>K)
 |---|---|---|
 | Dach, Decke, | 0,25 | 0,28 |
 | Wand, Boden | 0,25 | 0,30 |
-| opake Bauteile mit | 0,25 | 0,28 |
-| Flächenheizung |  |  |
+| opake Bauteile mit Flächenheizung | 0,25 | 0,28 |
 | Fenster, Fenstertüren und Türen | 1,30 | 1,60 |
 | Fenster mit vorgelagerten Heizkörpern | 1,00 | 1,30 |
 | Tore (Türen grösser als 6 m<sup>2</sup>) | 1,70 | 2,00 |
@@ -402,9 +391,7 @@ Grenzwerte für Grenzwerte für Umbauten und
 | XI Sportbauten | 75 | 70 |  |
 | XII Hallenbäder | 70 | 90 |  |
 
-Grenzwerte für den Heizwärmebedarf pro Jahr (bei 8,5°C Jahresmitteltemperatur)
-
-Der Systemnachweis für Umbauten oder Umnutzungen hat alle Räume zu umfassen, die Bauteile aufweisen, die vom Umbau oder von der Umnutzung betroffen werden. Die vom Umbau oder der Umnutzung nicht betroffenen Räume können ebenfalls in den Systemnachweis einbezogen werden. Der Heizwärmebedarf darf dabei den in früher erteilten Baubewilligungen, direkt oder indirekt über Einzelanforderungen, geforderten Grenzwert nicht überschreiten.
+Grenzwerte für den Heizwärmebedarf pro Jahr (bei 8,5°C Jahresmitteltemperatur) Der Systemnachweis für Umbauten oder Umnutzungen hat alle Räume zu umfassen, die Bauteile aufweisen, die vom Umbau oder von der Umnutzung betroffen werden. Die vom Umbau oder der Umnutzung nicht betroffenen Räume können ebenfalls in den Systemnachweis einbezogen werden. Der Heizwärmebedarf darf dabei den in früher erteilten Baubewilligungen, direkt oder indirekt über Einzelanforderungen, geforderten Grenzwert nicht überschreiten.
 
 # Anhang 5
 
@@ -499,7 +486,9 @@ Mannlochdeckel und Heizregisterflansche sind mit derselben Dämmdicke zu versehe
 
 # Anhang 8
 
-Dämmstärken bei Verteilleitungen der Heizung sowie bei Warmwasserleitungen gemäss § 19 Abs. 1 In begründeten Fällen wie z.B. bei Kreuzungen, Wand- und Deckendurchbrüchen, bei maximalen Vorlauftemperaturen von 30°C und bei Armaturen, Pumpen usw. können die Dämmstärken reduziert werden.
+Dämmstärken bei Verteilleitungen der Heizung sowie bei Warmwasserleitungen gemäss § 19 Abs. 1
+
+In begründeten Fällen wie z.B. bei Kreuzungen, Wand- und Deckendurchbrüchen, bei maximalen Vorlauftemperaturen von 30°C und bei Armaturen, Pumpen usw. können die Dämmstärken reduziert werden.
 
 Die angegebenen Werte gelten für Betriebstemperaturen bis 90°C, bei höheren Betriebstemperaturen sind die Dämmstärken angemessen zu erhöhen.
 
@@ -517,9 +506,9 @@ Die angegebenen Werte gelten für Betriebstemperaturen bis 90°C, bei höheren B
 
 UR-Werte für erdverlegte Leitungen gemäss § 19 Abs. 2
 
-| Durchmesser 20 | 25 32 40 50 65 80 100 125 150 175 200 |
-|---|---|
-| 3/4’’ | 1’’ 5/4’’ 1,5’’ 2’’ 2,5’’ 3’’ 4’’ 5’’ 6’’ 7’’ 8’’ |
+| Durchmesser 20 | 25 | 32 40 50 65 80 100 125 150 175 200 |
+|---|---|---|
+| 3/4’’ | 1’’ | 5/4’’ 1,5’’ 2’’ 2,5’’ 3’’ 4’’ 5’’ 6’’ 7’’ 8’’ |
 
 Für starre Rohre [W/mK] 0,14 0,17 0,18 0,21 0,22 0,25 0,27 0,28 0,31 0,34 0,36 0,37
 
@@ -533,54 +522,39 @@ Dämmstärken bei Luftkanälen, Rohren und Geräten von Lüftungs- und Klimaanla
 |---|---|---|---|
 | Dämmstärke in mm bei λ > 0,03 W/mK bis λ ≤ 0,05 W/mK | 30 | 60 | 100 |
 
-# Anhang 11[^5]
+# Anhang 11[^10]
 
-Förderbeiträge erneuerbare Energie und Abwärme gemäss § 32
+Förderbeiträge an Gebäudesanierung mit Einzelmassnahmen gemäss § 32
 
-Solarthermische Anlagen (Sonnenkollektoren) Fr. 2 000.-- Grundpauschale + Fr. 200.-- /m<sup>2</sup> für Flachkollektoren + Fr. 260.-- /m<sup>2</sup> für Röhrenkollektoren
+Wärmedämmung Fassade, Dach, Wand und Boden gegen Erdreich (HFM 2015, M-01) Fr. 40.--/m<sup>2</sup> wärmegedämmtes Bauteil
 
-Beitragberechtigt ist die Neuinstallation von Sonnenkollektorenanlagen in bestehenden Gebäuden für Warmwasser oder für Warmwasser und Heizungsunterstützung. Gebäude gelten als bestehend, wenn sie mindestens 5 Jahre alt sind (ab Datum rechtskräftige Baubewilligung).
+Fr. 20.--/m<sup>2</sup> Aktionsbonus pro wärmegedämmtes Bauteil
 
-Holzheizungen Fr. 2000.-- Grundpauschale + Fr. 20.-- /m<sup>2</sup> beheizte Energiebezugsfläche (EBF)
+Es gelten folgende Förderbeitragsbedingungen:
 
-Energie aus Umgebungswärme oder Abwärme (Wärmepumpen)
+- - Förderberechtigt sind nur bereits im Ausgangszustand beheizte Gebäudeteile. Neue Auf‐ und Anbauten sowie Aufstockungen sind nicht förderberechtigt;
+- - Grenze für den U‐Wert geförderter Bauteile: U ≤ 0,20 W/m<sup>2</sup>K (Ausnahme bei Wand, Boden mehr als 2 m im Erdreich: U ≤ 0,25 W/m<sup>2</sup>K);
+- - U‐Wert‐Verbesserung geförderter Bauteile muss mindestens 0,07 W/m<sup>2</sup>K betragen;
+- - Für „geschützte“ Bauten oder Bauteile können gegen Nachweis, dass die geforderten U‐Werte nicht realisierbar sind, Erleichterungen gewährt werden;
+- - GEAK Plus ab Fr. 10 000.-- Förderbeitrag pro Antrag.
 
-Erdsonden- und Grundwasserwärmepumpen Fr. 2000.-- Grundpauschale + Fr. 10.-- /m<sup>2</sup> beheizte Energiebezugsfläche (EBF)
+# Anhang 12[^11]
 
-Luft-Wasserwärmepumpen für EFH/DEFH oder Gewerbebauten bis maximal 200 m<sup>2</sup>
+Förderbeitrag Energieberatung gemäss § 33
 
-| EBF | Fr. 1500.-- Grundpauschale |
+Beitrag an die Energieberatung mit Bericht und Begehung vor Ort
+
+| für alle Gebäudekategorien | Fr. 300.-- |
 |---|---|
 
-Luft-Wasserwärmepumpen für MFH oder Gewerbebauten mit mehr als 200 m2
-
-| EBF | Fr. 2500.-- Grundpauschale |
-|---|---|
-
-Fernwärme Fr. 2000.-- Grundpauschale + Fr. 10.--/m<sup>2</sup> beheizte Energiebezugsfläche (EBF)
-
-# Anhang 12
-
-Förderbeiträge Energieberatung gemäss § 33
-
-Gebäude-Analysen und Gebäudeenergieausweis (GEAK)
-
-Beitrag an die Energieberatung mit Bericht und Begehung vor Ort:
-
-| Alle Gebäudekategorien | Fr. 300.-- |
-|---|---|
-| Bei gleichzeitiger Erstellung eines GEAK (GEAK plus) | Fr. 500.-- |
-
-Inhalt Bericht:
-
-- - Erfassung Ist-Zustand (Gebäudehülle + Haustechnik), energetische Einstufung Gebäude (wahlweise GEAK);
-- - Aufzeigen der Energieeinsparpotenziale mit den entsprechenden Sanierungsmassnahmen;
-- - Priorisierung der Sanierungsmassnahmen;
-- - Information über Fördermöglichkeiten und Förderbeiträge;
-- - Empfehlung zum weiteren Vorgehen.
-
-[^1]: GS 22-94 mit Änderung vom 7. Dezember 2010 (GS 22-128).
+[^1]: GS 22-94 mit Änderung vom 7. Dezember 2010 (GS 22-128) und vom 20. Dezember 2016 (GS 24-94).
 [^2]: SRSZ 420.100.
-[^3]: SRSZ 420.111.
-[^4]: Abl 2010 443. Änderung vom 7. Dezember 2010 ist am 1. Januar 2011 (Abl 2010 2720) in Kraft getreten.
-[^5]: Fassung vom 7. Dezember 2010.
+[^3]: Abs. 2, 3 und 4 in der Fassung vom und Abs. 5 aufgehoben am 20. Dezember 2016.
+[^4]: Überschrift, Abs. 2 in der Fassung vom und Abs. 3 neu eingefügt am 20. Dezember 2016, bisheriger Abs. 3 wird zu Abs. 4.
+[^5]: Fassung vom 20. Dezember 2016.
+[^6]: Fassung vom 20. Dezember 2016.
+[^7]: Fassung vom 20. Dezember 2016.
+[^8]: SRSZ 420.111.
+[^9]: Abl 2010 443; Änderungen vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2720) und vom 20. Dezember 2016 am 1. Januar 2017 (Abl 2016 3011) in Kraft getreten.
+[^10]: Fassung vom 20. Dezember 2016.
+[^11]: Fassung vom 20. Dezember 2016.
