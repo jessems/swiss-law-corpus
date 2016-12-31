@@ -1,48 +1,74 @@
 ---
 jurisdiction: "GL"
 number: "VIII D/21/3"
-title: "Beschluss über die Selbstbehalte bei der Prämienverbilligung"
+title: "Verordnung über die Prämienverbilligung"
 lang: "de"
-version: "2005-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/21/3/versions/1217/show_as_json"
+version: "2017-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/21/3/versions/1921/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7037"
 format: "lexwork"
 ---
 
 VIII D/21/3
 
-Beschluss über die Selbstbehalte bei der Prämienverbilligung
+Verordnung über die Prämienverbilligung
 
-Vom 08.12.2004 (Stand 01.01.2005)
+(Prämienverbilligungsverordnung; PVV)
 
-(Erlassen vom Landrat am 8. Dezember 2004)
+Vom 21.12.2016 (Stand 01.01.2017)
 
-###### Ziff. 1
+Der Landrat,
 
-<sup>1</sup> Es gelten bei der Prämienverbilligung ab dem Jahr 2005 folgende Selbstbehalte:
+gestützt auf Artikel 14 Absatz 3, Artikel 15 Absatz 1 und Artikel 16 Absatz 3 des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung (EG KVG)[^1],
 
-- a. Sozialhilfe- und EL-Beziehende
-- b. bis 40 000 Franken anrechenbares Einkommen
-- c. bis 50 000 Franken anrechenbares Einkommen
-- d. bis 60 000 Franken anrechenbares Einkommen
-- e. bis 70 000 Franken anrechenbares Einkommen
-- f. bis 80 000 Franken anrechenbares Einkommen
-- g. über 80 000 Franken anrechenbares Einkommen
+erlässt:
 
-###### Ziff. 2
+###### Art. 1 Selbstbehalte
 
-<sup>1</sup> Der Beschluss vom 24. September 2003 über die Selbstbehalte bei der Prämienverbilligung ist damit aufgehoben.
+<sup>1</sup> Bei der Prämienverbilligung gelten folgende Selbstbehalte:
 
-SBE IX/3 180
+- a. bis 40 000 Franken anrechenbares Einkommen:
+- b. bis 50 000 Franken anrechenbares Einkommen:
+- c. bis 60 000 Franken anrechenbares Einkommen:
+- d. bis 70 000 Franken anrechenbares Einkommen:
+- e. bis 80 000 Franken anrechenbares Einkommen:
+- f. über 80 000 Franken anrechenbares Einkommen:
+
+###### Art. 2 Zuschläge
+
+<sup>1</sup> Zur Berechnung des anrechenbaren Einkommens sind zum Total der Einkünfte folgende Zuschläge vorzunehmen:
+
+- a. zehn Prozent des steuerbaren Vermögens;
+- b. Unterhaltskosten für Liegenschaften;
+- c. mit der AHV direkt abgerechnete Nebenerwerbe.
+
+###### Art. 3 Abzüge
+
+<sup>1</sup> Vom Total der Einkünfte sind folgende Abzüge vorzunehmen:
+
+- a. der Eigenmietwert des selbstbewohnten Wohneigentums;
+- b. 5000 Franken für jedes minderjährige Kind und jeden jungen Erwachsenen in Ausbildung;
+- c. Alimente für die geschiedenen oder getrennt lebenden Ehepartner und für minderjährige Kinder.
+
+###### Art. 4 Grenzbeträge
+
+<sup>1</sup> Die Grenzbeträge im Sinne von Artikel 16 Absatz 3 EG KVG betragen:
+
+- a. für Alleinstehende:
+- b. für Ehepaare und Personen in eheähnlicher Gemeinschaft:
+
+SBE 2017 01
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
-| 08.12.2004 | 01.01.2005 | Erlass | Erstfassung | SBE IX/3 180 |
+| 21.12.2016 | 01.01.2017 | Erlass | Erstfassung | SBE 2017 01 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
-| Erlass | 08.12.2004 | 01.01.2005 | Erstfassung | SBE IX/3 180 |
+| Erlass | 21.12.2016 | 01.01.2017 | Erstfassung | SBE 2017 01 |
+
+[^1]: VIII D/21/1
