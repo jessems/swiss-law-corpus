@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/674"
 title: "Legge federale del 13 dicembre 2002 sulla formazione professionale (Legge sulla formazione professionale, LFPr)"
 short: "LFPr"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-674-20160101-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-674-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla formazione professionale
 412.10
 
 (Legge sulla formazione professionale, LFPr)
-del 13 dicembre 2002 (Stato 1° gennaio 2016)
+del 13 dicembre 2002 (Stato 1° gennaio 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 63 della Costituzione federale1;
@@ -148,21 +148,19 @@ Cantoni e le organizzazioni interessate del mondo del lavoro, derogare temporane
 4 La qualità e l’indipendenza della ricerca in formazione professionale devono essere
 garantite da istituzioni di ricerca qualificate.
 
-2
-
-L sulla formazione professionale
-
 Art. 5
-
-412.10
 
 Informazione, documentazione e materiale didattico
 
 La Confederazione promuove:
 a.
 
+2
+
 l’informazione e la documentazione, purché abbiano valenza nazionale o
 interessino tutta una regione linguistica;
+
+L sulla formazione professionale
 
 b.
 
@@ -171,6 +169,8 @@ l’allestimento di materiale didattico per le minoranze linguistiche.
 Art. 6
 
 Comprensione e scambio fra le comunità linguistiche
+
+412.10
 
 1 Nel
 
@@ -220,13 +220,7 @@ Diritti di partecipazione delle persone in formazione
 
 Gli operatori della formazione professionale pratica e della formazione scolastica
 concedono alle persone in formazione un adeguato diritto di essere consultate.
-
-3
-
-412.10
 Art. 11
-
-Istruzione professionale
 
 Operatori privati
 
@@ -234,6 +228,13 @@ Operatori privati
 
 distorsioni ingiustificate della concorrenza a causa di misure prese in applicazione
 della presente legge.
+
+3
+
+412.10
+
+Istruzione professionale
+
 2 Gli operatori del settore pubblico che agiscono in concorrenza con operatori non
 
 sussidiati del settore privato devono applicare prezzi di mercato alle loro offerte di
@@ -250,8 +251,7 @@ base le persone che denotano lacune nella loro formazione alla fine della scuola
 dell’obbligo.
 Art. 13
 
-Squilibri sul mercato della formazione professionale
-di base
+Squilibri sul mercato della formazione professionale di base
 
 Il Consiglio federale può adottare, nel limite dei mezzi disponibili, provvedimenti
 temporanei per rimediare agli squilibri esistenti o incombenti sul mercato della formazione professionale di base.
@@ -277,6 +277,10 @@ immediatamente l’autorità cantonale e, se del caso, la scuola professionale d
 base conformemente alle disposizioni legislative, le autorità cantonali provvedono
 per quanto possibile affinché la formazione di base iniziata possa essere portata
 regolarmente a termine.
+6 Le disposizioni della presente legge sono applicabili al rapporto di tirocinio anche
+
+se le parti omettono di concludere un contratto o se il contratto non è sottoposto
+all’approvazione o vi è sottoposto tardivamente.
 
 3
 
@@ -287,11 +291,6 @@ RS 220
 L sulla formazione professionale
 
 412.10
-
-6 Le disposizioni della presente legge sono applicabili al rapporto di tirocinio anche
-
-se le parti omettono di concludere un contratto o se il contratto non è sottoposto
-all’approvazione o vi è sottoposto tardivamente.
 
 Sezione 2: Struttura
 Art. 15
@@ -354,18 +353,9 @@ complementi alla formazione professionale pratica e alla formazione scolastica, 
 2 La formazione professionale di base si svolge di regola nei seguenti luoghi di for-
 
 mazione:
+
 4
 5
-
-RS 415.0
-Nuovo testo giusta dall’art. 34 n. 3 della L del 17 giu. 2011 sulla promozione dello sport,
-in vigore dal 1° ott. 2012 (RU 2012 3953; FF 2009 7113).
-
-5
-
-412.10
-
-Istruzione professionale
 
 a.
 
@@ -378,7 +368,16 @@ b.
 in una scuola professionale di base per quanto concerne la formazione in
 cultura generale e in conoscenze professionali;
 
+RS 415.0
+Nuovo testo giusta dall’art. 34 n. 3 della L del 17 giu. 2011 sulla promozione dello sport,
+in vigore dal 1° ott. 2012 (RU 2012 3953; FF 2009 7113).
+
+5
+
+412.10
 c.
+
+Istruzione professionale
 
 in corsi interaziendali e in altri luoghi di insegnamento paragonabili per
 quanto concerne i complementi alla formazione professionale pratica e alla
@@ -696,8 +695,8 @@ una formazione riconosciuta dalla Confederazione presso una scuola specializzata
 
 Art. 28
 
-Esami federali di professione ed esami professionali
-federali superiori
+Esami federali di professione ed esami professionali federali
+superiori
 
 1 Gli esami federali di professione e gli esami professionali federali superiori presuppongono un’esperienza professionale e conoscenze specifiche nel settore interessato.
 2 Le organizzazioni competenti del mondo del lavoro disciplinano le condizioni di
@@ -1177,8 +1176,8 @@ Art. 54
 
 Istruzione professionale
 
-Contributi per progetti di sviluppo della formazione professionale
-e della qualità
+Contributi per progetti di sviluppo della formazione professionale e
+della qualità
 
 I contributi per progetti di sviluppo della formazione professionale conformemente
 all’articolo 4 capoverso 1 e i contributi per progetti di sviluppo della qualità conformemente all’articolo 8 capoverso 2 sono limitati nel tempo.
@@ -1318,21 +1317,20 @@ Art. 60
 promuovere la formazione professionale, le organizzazioni del mondo del
 lavoro competenti in materia di formazione, di formazione continua e di esami, possono istituire e alimentare propri fondi a favore della formazione professionale.
 
-2 Le organizzazioni delineano l’obiettivo di promozione del loro fondo a favore della
-
-formazione professionale. Esse devono segnatamente sostenere le aziende del loro
-ramo nella formazione continua specifica al settore professionale.
-
 19
 
 412.10
 
 Istruzione professionale
 
+2 Le organizzazioni delineano l’obiettivo di promozione del loro fondo a favore della
+
+formazione professionale. Esse devono segnatamente sostenere le aziende del loro
+ramo nella formazione specifica al settore professionale.20
 3 Su richiesta dell’organizzazione competente, il Consiglio federale può dichiarare
 
 obbligatoria la partecipazione a un fondo a favore della formazione professionale per
-le tutte le aziende del ramo e obbligare queste ultime a versare contributi di formazione. Le disposizioni della legge federale del 28 settembre 195620 concernente il
+le tutte le aziende del ramo e obbligare queste ultime a versare contributi di formazione. Le disposizioni della legge federale del 28 settembre 195621 concernente il
 conferimento del carattere obbligatorio generale al contratto collettivo di lavoro si
 applicano per analogia.
 4 Il Consiglio federale può procedere in questo senso a condizione che:
@@ -1372,6 +1370,19 @@ obbligatorietà generale.
 SEFRI esercita la vigilanza sui fondi dichiarati di obbligatorietà generale.
 L’ordinanza disciplina i dettagli della presentazione dei conti e della revisione.
 
+20
+21
+
+20
+
+Nuovo testo del per. giusta il n. 13 dell’all. alla LF del 20 giu. 2014 sulla formazione
+continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
+RS 221.215.311
+
+L sulla formazione professionale
+
+412.10
+
 Capitolo 9: Rimedi giuridici, disposizioni penali, esecuzione
 Sezione 1: Rimedi giuridici
 Art. 61
@@ -1379,21 +1390,11 @@ Art. 61
 
 a.
 
-20
-
-20
-
 l’autorità cantonale designata dal Cantone, per le decisioni di autorità cantonali e di operatori con mandato cantonale;
 
-RS 221.215.311
-
-L sulla formazione professionale
-
-412.10
-
-b.21 la SEFRI, per altre decisioni di organizzazioni estranee all’amministrazione
+b.22 la SEFRI, per altre decisioni di organizzazioni estranee all’amministrazione
 federale;
-c. e d. ...22
+c. e d. ...23
 2 Per il rimanente, la procedura è retta dalle disposizioni generali sulla procedura
 
 amministrativa federale.
@@ -1431,7 +1432,7 @@ b.
 utilizza un titolo atto a suscitare l’impressione che egli abbia superato
 l’esame corrispondente o seguito con successo una procedura di qualificazione equivalente.
 
-2 Sono fatte salve le disposizioni penali della legge federale del 19 dicembre 198623
+2 Sono fatte salve le disposizioni penali della legge federale del 19 dicembre 198624
 
 contro la concorrenza sleale.
 Art. 64
@@ -1439,19 +1440,9 @@ Art. 64
 Procedimento penale
 
 Il procedimento penale spetta ai Cantoni.
-
-Sezione 3: Esecuzione
-Art. 65
-
-Confederazione
-
-1 Il Consiglio federale emana le disposizioni di esecuzione, sempreché la legge non
-
-disciplini altrimenti tale competenza.
-2 Può delegare al DEFR o alla SEFRI la competenza di emanare prescrizioni.
-21
 22
 23
+24
 
 Nuovo testo giusta il n. 35 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
 federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
@@ -1465,6 +1456,15 @@ RS 241
 
 Istruzione professionale
 
+Sezione 3: Esecuzione
+Art. 65
+
+Confederazione
+
+1 Il Consiglio federale emana le disposizioni di esecuzione, sempreché la legge non
+
+disciplini altrimenti tale competenza.
+2 Può delegare al DEFR o alla SEFRI la competenza di emanare prescrizioni.
 3 I Cantoni e le organizzazioni interessate sono sentiti prima di emanare:
 
 a.
@@ -1489,11 +1489,11 @@ Delega di compiti a terzi
 
 La Confederazione e i Cantoni possono affidare a organizzazioni del mondo del
 lavoro compiti d’esecuzione. Queste organizzazioni possono riscuotere emolumenti
-per le loro decisioni e per i servizi da loro prestati.24
+per le loro decisioni e per i servizi da loro prestati.25
 Art. 68
 
-Riconoscimento di diplomi e certificati esteri; cooperazione
-e mobilità internazionali
+Riconoscimento di diplomi e certificati esteri; cooperazione e
+mobilità internazionali
 
 1 Il Consiglio federale disciplina il riconoscimento dei diplomi e dei certificati esteri
 
@@ -1512,24 +1512,12 @@ sionale.
 2 La Commissione è composta di al massimo 15 rappresentanti della Confedera-
 
 zione, dei Cantoni, delle organizzazioni del mondo del lavoro e delle cerchie scientifiche. I Cantoni possono proporre tre membri.
-3 La Commissione è presieduta dal segretario di Stato della SEFRI25.
-4 La SEFRI gestisce la segreteria.
+3 La Commissione è presieduta dal segretario di Stato della SEFRI26.
 
-Art. 70
-
-Compiti della Commissione federale della formazione professionale
-
-1 La Commissione federale della formazione professionale svolge i seguenti compiti:
-
-a.
-
-24
 25
+26
 
 22
-
-fornisce consulenza alle autorità federali su questioni generali in materia di
-formazione professionale, su questioni relative allo sviluppo e al coordina-
 
 Per. introdotto dal n. II della LF del 17 dic. 2004, in vigore dal 5 ott. 2005
 (RU 2005 4635; FF 2004 113).
@@ -1540,8 +1528,20 @@ L sulla formazione professionale
 
 412.10
 
-mento nonché alla loro armonizzazione con la politica generale in materia di
+4 La SEFRI gestisce la segreteria.
+
+Art. 70
+
+Compiti della Commissione federale della formazione professionale
+
+1 La Commissione federale della formazione professionale svolge i seguenti compiti:
+
+a.
+
+fornisce consulenza alle autorità federali su questioni generali in materia di
+formazione professionale, su questioni relative allo sviluppo e al coordinamento nonché alla loro armonizzazione con la politica generale in materia di
 formazione;
+
 b.
 
 valuta i progetti di sviluppo della formazione professionale secondo
@@ -1558,7 +1558,7 @@ Art. 71
 
 Commissione federale di maturità professionale
 
-Il Consiglio federale istituisce una Commissione federale di maturità professionale.26 La Commissione è organo consultivo per le questioni inerenti alla maturità
+Il Consiglio federale istituisce una Commissione federale di maturità professionale.27 La Commissione è organo consultivo per le questioni inerenti alla maturità
 professionale, in particolare per quelle relative al riconoscimento delle procedure di
 qualificazione.
 
@@ -1581,29 +1581,30 @@ tutelati.
 3 Il passaggio ai contributi forfettari ai sensi dell’articolo 53 capoverso 2 avviene in
 
 modo progressivo entro quattro anni.
-4 La partecipazione alle spese della Confederazione è adeguata progressivamente
 
-alla quota stabilita nell’articolo 59 capoverso 2 entro quattro anni.
-
-26
+27
 
 Nuovo testo giusta il n. I 6.2 dell’O del 9 nov. 2011 (Verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
 
 23
 
 412.10
-Art. 74
 
 Istruzione professionale
+
+4 La partecipazione alle spese della Confederazione è adeguata progressivamente
+
+alla quota stabilita nell’articolo 59 capoverso 2 entro quattro anni.
+Art. 74
 
 Referendum ed entrata in vigore
 
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 200427
+Data dell’entrata in vigore: 1° gennaio 200428
 
-27
+28
 
 24
 
@@ -1620,20 +1621,20 @@ I
 Le seguenti leggi sono abrogate:
 1.
 
-legge federale del 19 aprile 197828 sulla formazione professionale;
+legge federale del 19 aprile 197829 sulla formazione professionale;
 
 2.
 
-legge federale del 19 giugno 199229 sugli aiuti finanziari alle scuole superiori di lavoro sociale.
+legge federale del 19 giugno 199230 sugli aiuti finanziari alle scuole superiori di lavoro sociale.
 
 II
 Gli atti legislativi seguenti sono modificati come segue:
-...30
-
-28
+...31
 
 29
+
 30
+31
 
 [RU 1979 1687, 1985 660 I 21, 1987 600 art. 17 n. 3, 1991 857 all. n. 4, 1992 288 all. n.
 17 2521 art. 55 n. 1, 1996 2588 art. 25 cpv. 2 all. n. 1, 1998 1822 art. 2, 1999 2374 I 2,

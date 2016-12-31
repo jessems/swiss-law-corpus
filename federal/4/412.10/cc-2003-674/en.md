@@ -4,8 +4,8 @@ sr: "412.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/674"
 title: "Bundesgesetz vom 13. Dezember 2002 über die Berufsbildung (Berufsbildungsgesetz, BBG)"
 lang: "en"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20160101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2003-674-20160101-en-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20170101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2003-674-20170101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,9 +16,7 @@ provided for information purposes only and has no legal force.
 Federal Act
 on Vocational and Professional Education and Training
 (Vocational and Professional Education and Training Act, VPETA)
-of 13 December 2002 (Status as of 1 January 2016)
-
-Please note: this translation does not yet include the amendments of 1.1.2017
+of 13 December 2002 (Status as of 1 January 2017)
 
 The Federal Assembly of the Swiss Confederation,
 based on Art. 63 of the Federal Constitution1,
@@ -35,11 +33,12 @@ Principles
 
 1 Responsibility for upper-secondary level vocational education and training (VET)
 
-and tertiary-level professional education and training (PET) shall be shared by the
-Confederation, the Cantons and professional organisations (social partners, trade
-associations as well as other organisations and VET and PET providers). They shall
-strive to ensure that there is an adequate number of VET and PET programmes,
-particularly in promising occupational fields.
+and tertiary-level professional education shall be shared by the Confederation, the
+Cantons and professional organisations (social partners, trade associations as well as
+other organisations and education and training providers within the VPET system).
+They shall strive to ensure that there is an adequate number of training options
+within the VPET system, particularly in promising occupational and professional
+fields.
 2 The measures taken by the Confederation shall be designed to provide the Cantons
 
 and professional organisations with financial and other resources to encourage
@@ -54,13 +53,6 @@ b.
 
 the Cantons and professional organisations shall also coordinate their activities.
 
-Art. 2
-
-Object and scope
-
-1 This Act applies to all occupational fields except those covered by the higher
-
-education sector (ISCED 5A):
 AS 2003 4557
 1
 SR 101
@@ -70,9 +62,15 @@ BBl 2000 5686
 1
 
 412.10
+Art. 2
 
-Special Education and Training
+Specialised Training
 
+Object and scope
+
+1 This Act applies to all occupational and professional fields except those covered by
+
+the higher education sector:
 a.
 
 upper-secondary level vocational education and training (VET), including
@@ -81,11 +79,11 @@ Vocational Baccalaureate (FVB) Examination;
 
 b.
 
-tertiary-level professional education and training (PET);
+tertiary-level professional education;
 
 c.
 
-job-related continuing education and training (CET);
+job-related continuing education and training;
 
 d.
 
@@ -93,7 +91,7 @@ qualification procedures, qualifications and titles;
 
 e.
 
-training provided to VET and PET professionals;
+training provided to VPET professionals;
 
 f.
 
@@ -102,7 +100,7 @@ career guidance;
 
 g.
 
-federal funding to help cover the costs of VET and PET.
+federal funding to help cover the costs of the VPET system.
 
 2 This Act does not apply to education and training governed by other Federal Acts.
 3 The
@@ -136,8 +134,8 @@ people with disabilities;
 d.
 
 the ability of learners to transfer from one course of study and/or educational
-approach to another within the VET and PET sectors as well as between the
-VET and PET sectors and other sectors of the education system (permeability);
+approach to another within the VET and professional education sectors as
+well as between the VET and professional education sectors and other sectors of the education system (permeability);
 
 e.
 
@@ -151,9 +149,6 @@ Development of the VPET system
 
 studies, pilot projects, VPET research and the creation of viable structures in new
 VPET areas.
-2 The Confederation shall also become involved in such activities whenever this is
-
-needed to further the development of the VPET system.
 
 2
 
@@ -161,6 +156,9 @@ Vocational and Professional Education and Training Act
 
 412.10
 
+2 The Confederation shall also become involved in such activities whenever this is
+
+needed to further the development of the VPET system.
 3 If necessary, and following consultation with the Cantons and professional organi-
 
 sations concerned, the Federal Council may temporarily deviate from the provisions
@@ -211,9 +209,9 @@ Art. 8
 
 Improving quality
 
-1 VET and PET providers shall be responsible for ensuring the constant improve-
+1 Education and training providers within the VPET system shall be responsible for
 
-ment of quality.
+ensuring the constant improvement of quality.
 2 The Confederation shall promote quality improvement, establish quality standards
 
 and monitor compliance.
@@ -221,21 +219,24 @@ Art. 9
 
 Encouraging permeability within the education system
 
-1 Regulations on the VET and PET sectors shall ensure the greatest possible perme-
+1 Regulations on the VET and professional education sectors shall ensure the great-
 
-ability both within the VET and PET sectors as well as between the VET and PET
-sectors and other sectors of the education system.
+est possible permeability both within the VET and professional education sectors as
+well as between the VET and professional education sectors and other sectors of the
+education system.
+
+3
+
+412.10
+
+Specialised Training
+
 2 Technical or general skills, knowledge and know-how gained outside usual formal
 
 education and training pathways (non-formal learning) as well as professional or
 non-professional experience (informal learning) shall also be recognised and/or
 validated where appropriate.
-3
-
-412.10
 Art. 10
-
-Special Education and Training
 
 Rights of learners to be consulted
 
@@ -286,11 +287,6 @@ each successive apprenticeship.
 3 The apprenticeship contract must be approved by the local cantonal authority. No
 
 fees may be charged for such approval.
-4 If the apprenticeship contract is terminated, the host company providing work-
-
-based training must notify the local cantonal authority and, if applicable, the VET
-school without delay.
-
 3
 
 4
@@ -301,6 +297,10 @@ Vocational and Professional Education and Training Act
 
 412.10
 
+4 If the apprenticeship contract is terminated, the host company providing work-
+
+based training must notify the local cantonal authority and, if applicable, the VET
+school without delay.
 5 If a host company ceases its activities or no longer provides work-based training in
 
 accordance with statutory provisions, the Cantons shall ensure that learners are able
@@ -320,7 +320,7 @@ Subject matter
 1 VET programmes are intended to ensure the transfer and acquisition of upper
 
 secondary-level skills, knowledge and know-how (hereinafter referred to as competences) needed to carry out the tasks associated with an occupation, occupational
-field or field of activity (the latter two terms hereinafter referred to jointly as "occupational activity").
+field or field of activity (the latter two terms hereinafter referred to jointly as «occupational activity»).
 2 In particular, VET programmes include the transfer and acquisition of:
 
 a.
@@ -354,39 +354,37 @@ VET segments, learning locations, responsibilities
 
 1 VET programmes shall include the following segments:
 
+a.
 4
 5
 
-a.
-
-work-based training segment (apprenticeship);
-
-b.
-
-classroom instruction segment comprising vocational and LCS subjects;
-
+workplace training segment (apprenticeship);
 SR 415.0
-Amended by Art. 34 No. 3 of the Sport Promotion Act of 17 June 2012, in force since
+Amended by Art. 34 No. 3 of the Sport Promotion Act of 17 June 2017, in force since
 1 Oct. 2012 (AS 2012 3953; BBl 2009 8189).
 
 5
 
 412.10
+
+Specialised Training
+
+b.
+
+classroom instruction segment comprising vocational and LCS subjects;
+
 c.
 
-Special Education and Training
-
-additional training segment to complement the work-based training and
-classroom instruction segments if such additional training meets the needs of
-the occupational activity.
+additional training segment to complement the workplace training and classroom instruction segments if such additional training meets the needs of the
+occupational activity.
 
 2 VET normally occurs at the following learning locations:
 
 a.
 
-the work-based training segment is provided on the host company premises,
+the workplace training segment is provided on the host company premises,
 within host company networks, at upper-secondary level trade schools, at
-upper-secondary level commercial schools or at other accredited work-based
+upper-secondary level commercial schools or at other accredited workplace
 training institutions;
 
 b.
@@ -397,7 +395,7 @@ both vocational and LCS subjects;
 c.
 
 the additional training segment is provided at branch training centres or
-third-party training centres for the purpose of complementing work-based
+third-party training centres for the purpose of complementing workplace
 training and classroom instruction segments.
 
 3 Using the requirements of the occupational activity as a frame of reference, the
@@ -467,7 +465,7 @@ the subject matter and duration of the corresponding VET programme;
 
 b.
 
-the objectives and requirements of the work-based training segment;
+the objectives and requirements of the workplace training segment;
 
 c.
 
@@ -494,16 +492,14 @@ Art. 20
 
 Host companies
 
-1 The
+1 The host companies responsible for the workplace training segment of VET pro-
 
-host companies responsible for the work-based training segment of VET
-programmes shall strive to ensure that learners progress as much as possible and
-shall monitor learner progress periodically.
+grammes shall strive to ensure that learners progress as much as possible and shall
+monitor learner progress periodically.
+2 In order to provide workplace training within the framework of a VET programme,
 
-2 In order to provide work-based training within the framework of a VET pro-
-
-gramme, host companies must first obtain a permit from the local cantonal authority;
-no fees may be charged for the issuance of such permits.
+host companies must first obtain a permit from the local cantonal authority; no fees
+may be charged for the issuance of such permits.
 6
 
 7
@@ -517,9 +513,10 @@ BBl 2003 7711). Repealed by Annex No 4 of the Federal Act of 26 Sept. 2014, with
 7
 
 412.10
-Art. 21
 
-Special Education and Training
+Specialised Training
+
+Art. 21
 
 VET schools
 
@@ -544,7 +541,9 @@ design VET programmes in such a way as to promote true gender equality
 and discourage discrimination against people with disabilities.
 
 3 Attendance of VET school courses is mandatory.
-4 VET schools may also organise both PET and job-related CET courses.
+4 VET schools may also organise both professional education and job-related CET
+
+courses.
 5 VET schools may work with professional organisations and companies to organise
 
 branch courses or similar third-party training courses for the additional training
@@ -556,9 +555,9 @@ Art. 22
 
 Courses offered by VET schools
 
-1 In Cantons where work-based training takes place, the cantonal authorities shall
+1 In Cantons where workplace training takes place, the cantonal authorities shall see
 
-see to it that VET schools provide training content that corresponds to actual needs.
+to it that VET schools provide training content that corresponds to actual needs.
 2 Mandatory courses shall be free of charge.
 3 Anyone in the host company or VET school who meets the prerequisites may
 
@@ -575,7 +574,7 @@ courses without salary deduction.
 
 offered at the intercantonal level if the following conditions are met: the courses
 enable educational objectives to be reached more effectively, the courses increase
-host company willingness to provide work-based training within the framework of
+host company willingness to provide workplace training within the framework of
 VET programmes, the course can be given without excessive additional cost and
 there are no significant disadvantages for participants.
 
@@ -591,7 +590,7 @@ Branch courses and similar third-party training courses
 
 1 Branch courses and similar third-party training courses are designed to enable the
 
-transfer and acquisition of basic know-how. These courses are intended to complement the work-based training and classroom instruction segments of VET programmes if such additional training meets the needs of the occupational activity.
+transfer and acquisition of basic know-how. These courses are intended to complement the workplace training and classroom instruction segments of VET programmes if such additional training meets the needs of the occupational activity.
 2 Working with professional organisations, the Cantons shall ensure that an adequate
 number of branch courses or similar third-party training courses are made available.
 3 Attendance of branch courses is mandatory. At the request of the host company,
@@ -620,8 +619,7 @@ VET participants.
 
 a.
 
-ensuring the quality of work-based training, including branch courses or
-similar third-party training courses;
+ensuring the quality of workplace training, including branch courses or similar third-party training courses;
 
 b.
 
@@ -640,7 +638,7 @@ e.
 ensuring that contracting parties abide by the terms of their apprenticeship
 contracts.
 
-4 If a joint request is made by the VET and PET providers and the learners, the
+4 If a joint request is made by education and training providers and the learners, the
 
 Cantons shall decide on the following matters:
 a.
@@ -654,7 +652,7 @@ cases referred to in Article 18 paragraph 1.
 
 412.10
 
-Special Education and Training
+Specialised Training
 
 5 Within the framework of their supervisory activities, the Cantons may:
 
@@ -688,41 +686,40 @@ general education subjects may qualify for federal and/or cantonal funding.
 
 Chapter 3
 
-Professional Education and Training (PET)
+Professional education
 
 Art. 26
 
 Subject matter
 
-1 Tertiary-level PET is intended to enable the transfer and acquisition of tertiary-
+1 Tertiary-level professional education is intended to enable the transfer and acquisi-
 
-level competences needed to carry out the complex tasks and decision-making
+tion of competences needed to carry out the complex tasks and decision-making
 associated with a given profession.
-2 Holders of a Federal VET Diploma, a higher education qualification or an equiva-
+2 Holders of a Federal VET Diploma, a tertiary-level higher education qualification
+or an equivalent qualification may pursue professional education.
 
-lent qualification may enrol in PET programmes.
 Art. 27
 
-Forms of PET
+Forms of professional education
 
-PET may be obtained in the following manner:
+A tertiary-level professional qualification may be obtained:
 a.
 
-by preparing for examinations leading to issuance of the Federal PET Diploma
-or the Advanced Federal PET Diploma;
+by preparing for a federal professional examination;
 
 b.
 
-by enrolling in a federally recognised degree programme at a PET college.
+by enrolling in a federally recognised study programme at a professional education institution.
 
 Art. 28
 
-Federal PET examinations
+Federal professional examinations
 
-1 Suitable professional experience and expertise are required in order to take exami-
+1 Suitable professional experience and expertise are required in order to take federal
 
-nations leading to issuance of the Federal PET Diploma or Advanced Federal PET
-Diploma.
+professional examinations.
+
 10
 
 Vocational and Professional Education and Training Act
@@ -735,7 +732,7 @@ ments, course content, qualification procedures, qualifications and titles. They
 take into account completed courses of study. The regulations shall be subject to
 approval by SERI. These regulations shall be published in the Federal Gazette in the
 form of a reference made in accordance with Article 13 paragraph 1 letter g and 3 of
-the Publications Act of 18 June 2004.8 9
+the Publications Act of 18 June 20048. 9
 3 The Federal Council shall establish the requirements and procedures for obtaining
 
 approval.
@@ -743,29 +740,30 @@ approval.
 
 Art. 29
 
-PET colleges
+Professional education institutions
 
-1 Anyone wishing to attend a federally recognised course of study at a PET college
+1 Anyone wishing to attend a federally recognised study programme leading to
 
-must have sufficient professional experience, unless such professional experience is
-included in the course of study.
-2 The full-time study programme shall last a minimum of two years, including
+issuance of a tertiary-level professional qualification must have sufficient professional experience, unless such professional experience is included in the course of
+study.
+2 The full-time study programme at a professional education institution shall last a
 
-traineeships at host companies. The part-time study programme shall last a minimum of three years.
+minimum of two years, including traineeships at host companies. The part-time
+study programme shall last a minimum of three years.
 3 The Federal Department of Economic Affairs, Education and Research (EAER)10
 
 shall work with professional organisations to establish the minimum requirements
-for federal recognition of degree programmes and CET courses at PET colleges.
-They shall establish the admission requirements, course content, qualification procedures, qualifications and titles.
+for federal recognition of study programmes and job-related CET courses at professional education institutions. They shall establish the admission requirements, course
+content, qualification procedures, qualifications and titles.
 4 The Cantons may offer their own courses of study.
 
-5 The Cantons shall be responsible for overall supervision of PET colleges that offer
+5 The Cantons shall be responsible for overall supervision of professional education
 
-federally recognised courses of study.
+institutions that offer federally recognised study programmes.
 
 Chapter 4
 
-Job-Related Continuing Education and Training (CET)
+Job-Related Continuing Education and Training
 
 Art. 30
 
@@ -797,7 +795,7 @@ made throughout the text.
 
 412.10
 
-Special Education and Training
+Specialised Training
 
 Art. 31
 
@@ -825,7 +823,7 @@ they have stopped working entirely.
 tion, transparency and quality of job-related CET.
 4 Federally-funded job-related CET must be coordinated with the labour market
 
-measures mentioned in the Unemployment Insurance Act of 25 June 1982.11
+measures mentioned in the Unemployment Insurance Act of 25 June 198211.
 
 Chapter 5
 Section 1
@@ -871,13 +869,12 @@ Art. 36
 
 Protection of titles
 
-Only holders of an upper secondary-level VET qualification or a tertiary-level PET
-qualification shall be permitted to use the titles established in the corresponding
-regulations.
+Only holders of an upper secondary-level vocational qualification or a tertiary-level
+professional qualification shall be permitted to use the titles established in the corresponding regulations.
 
 Section 2
 
-Vocational Education and Training (VET)
+Vocational Education and Training
 
 Art. 37
 
@@ -938,87 +935,88 @@ from 1 Jan. 2015 (AS 2014 4103; BBl 2009 4561).
 
 412.10
 
-Special Education and Training
+Specialised Training
 
 Section 3
 
-Professional Education and Training (PET)
+Professional education
 
 Art. 42
 
-Federal PET examinations
+Federal professional examinations
 
-1 Examinations for the Federal PET Diploma and the Advanced Federal PET Di-
+1 Federal professional examinations are governed by examination rules established
 
-ploma are governed by examination rules established in Article 28 paragraph 2 of
-this Act.
+in Article 28 paragraph 2 of this Act.
 2 The Confederation shall be responsible for overall supervision of these examina-
 
 tions.
 Art. 43
 
-Federal PET Diplomas, Advanced Federal PET Diplomas; entry into
-the register
+Tertiary-level professional qualifications; entry into the register
 
-1 Learners who obtain passing scores on the Federal PET Diploma Examination
+1 Candidates who obtain passing scores on a federal professional examination shall
 
-shall be awarded the Federal PET Diploma. Learners who obtain passing scores on
-the Advanced Federal PET Diploma Examination shall be awarded an Advanced
-Federal PET Diploma.
-2 Both the Federal PET Diploma and the Advanced Federal PET Diploma shall be
+be awarded a tertiary-level professional qualification conferring either ‘chartered
+professional’ or ‘higher chartered professional’ status.
+2 Both types of professional qualifications shall be issued by SERI.
+3 SERI shall maintain a public register with the names of the holders of tertiary-level
 
-issued by SERI.
-3 SERI shall maintain a public register with the names of the holders of Federal PET
-
-Diplomas and Advanced Federal PET Diplomas.
+professional qualifications.
 Art. 44
 
-PET colleges
+Federally recognised study programmes
 
-1 Learners who obtain passing scores on the final examinations organised by a PET
+1 Candidates who complete a federally recognised study programme and obtain
 
-college or whose competences have been validated through an equivalent qualification procedure shall be awarded a PET college degree.
+passing scores on the final examination or equivalent qualification procedure shall
+be awarded a tertiary-level professional qualification conferring ‘higher chartered
+professional’ status.
 2 The examination procedure and equivalent qualification procedures are subject to
 
 the minimum requirements established in Article 29 paragraph 3.
 
 Chapter 6
 
-Training of VET and PET professionals
+Training of professionals working within VPET system
 
 Art. 45
 
-Requirements for VET trainers
+Requirements for workplace trainers
 
-1 VET trainers handle the work-based training segment of VET programmes.
-2 VET trainers shall have received training in their technical field as well as an
+1 Workplace trainers handle the workplace training segment of VET programmes.
+2 Workplace trainers shall have received training in their technical field as well as an
+
 adequate level of training in pedagogical and didactic methods.
 3 The Federal Council shall establish the minimum requirements for the training of
-VET trainers.
-4 The Cantons shall ensure that VET trainers receive adequate training.
+
+workplace trainers.
+4 The Cantons shall ensure that workplace trainers receive adequate training.
+
+Art. 46
+
+Requirements for teachers
+
+1 Teachers working in the VET, professional education and job-related CET sectors
+
+shall have received training in their technical field as well as in pedagogical and
+didactic methods.
 
 14
 
 Vocational and Professional Education and Training Act
 
-Art. 46
-
 412.10
 
-Requirements for teachers
-
-1 Teachers working in the VET, PET and job-related CET sectors shall have re-
-
-ceived training in their technical field as well as in pedagogical and didactic methods.
 2 The Federal Council shall establish the minimum requirements that must be met by
 
 teachers working in these sectors.
 Art. 47
 
-Other VET and PET professionals
+Other professionals within VPET system
 
-The Confederation may establish training programmes designed for other VET or
-PET professionals such as examiners and other workers in the VET or PET sectors.
+The Confederation may establish training programmes designed for other professionals within the VPET system such as examiners and other workers in the VET or
+professional education sectors.
 Art. 48
 
 Promotion of vocational pedagogy; Swiss Federal Institute for
@@ -1030,12 +1028,13 @@ Vocational Education and Training (SFIVET)13
 following:
 a.
 
-providing basic and continuing training of VET and PET professionals, particularly VET teachers, insofar as this does not overlap with similar activities carried out by the Cantons;
+providing basic and continuing training of professionals within the VPET
+system, particularly vocational school teachers, insofar as this does not overlap with similar activities carried out by the Cantons;
 
 b.
 
 carrying out research, studies, pilot projects and providing services relating
-to the VET, PET and job-related CET sectors.
+to the VET, professional education and job-related CET sectors.
 
 3 The Federal Council may give SFIVET other tasks that serve the interests of Swit-
 
@@ -1054,6 +1053,8 @@ Council shall issue the implementing provisions.
 7 Acting on behalf of SFIVET or alongside it, the Federal Council may work with
 
 the Cantons to devise new courses or recognise existing ones.
+8 SFIVET shall work with appropriate education and training institutions.
+
 13
 14
 
@@ -1069,9 +1070,7 @@ Budget Act of 7 October 2005 (SR 611.0).
 
 412.10
 
-Special Education and Training
-
-8 SFIVET shall work with appropriate education and training institutions.
+Specialised Training
 
 Art. 48a15
 
@@ -1142,19 +1141,22 @@ SR 837.0
 
 Vocational and Professional Education and Training Act
 
-412.10
-
 Chapter 8
-Federal Subsidies for VET and PET Sectors; VPET Funds
 Section 1
-Federal Subsidies for VET and PET Sectors
+
+Federal Subsidies for VPET system; VPET Funds
+Federal Subsidies for VPET system
+
 Art. 52
 
 Principle
 
+412.10
+
 1 Within the range of the approved budgets, the Confederation shall provide funding
 
-to cover an appropriate portion of the costs of VET and PET under this Act.
+to cover an appropriate portion of the costs of VET and professional education under
+this Act.
 2 The Confederation shall mainly provide the Cantons with lump-sum funding so
 
 that they may carry out the tasks referred to in Article 53. The Cantons shall pass on
@@ -1165,7 +1167,8 @@ been delegated to them.
 a.
 
 the Cantons and third parties so that they may carry out projects designed to
-develop and improve the quality of VET and PET (Art. 54);
+develop and improve the quality of VET and professional education (Art.
+54);
 
 b.
 
@@ -1174,9 +1177,8 @@ that serve the public interest (Art. 55);
 
 c.
 
-third parties so that they may organise Federal PET Diploma Examinations,
-Advanced Federal PET Diploma Examinations as well as the PET college
-degree programmes (Art. 56).
+third parties so that they may organise federal professional examinations and
+offer federally recognised study programmes at professional education institutions (Art. 56).
 
 Art. 53
 
@@ -1185,8 +1187,8 @@ Lump-sum funding for the Cantons
 1 The lump-sum funding paid by the Confederation to the Cantons shall mainly be
 
 calculated on the basis of the number of learners enrolled in VET programmes.
-Adequate consideration shall also be given to the range and type of VET programmes as well as the availability of PET programmes. The Federal Council may
-also take other criteria into account.17
+Adequate consideration shall also be given to the range and type of VET programmes as well as the availability of professional education. The Federal Council
+may also take other criteria into account.17
 2 Lump-sum funding shall be used for the following purpose:
 
 a.
@@ -1202,7 +1204,7 @@ education and training:
 4. branch courses or similar third-party training courses (Art. 23),
 5. general education subjects taught in the preparatory course for the FVB
 Examination (Art. 25),
-6. preparatory courses for federal PET examinations (Art. 28),
+
 Amended by No II 4 of the Federal Act of 6 Oct. 2006 on New System of Fiscal Equalisation and Division of Tasks between the Confederation and Cantons, in force since
 1 Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 
@@ -1210,31 +1212,29 @@ Amended by No II 4 of the Federal Act of 6 Oct. 2006 on New System of Fiscal Equ
 
 412.10
 
-Special Education and Training
+Specialised Training
 
+6.
 7.
-8.
-9.
-10.
-b.
 
-PET college degree programmes (Art. 29),
-job-related CET (Art. 30–32),
-training events for VET trainers (Art. 45),
-qualification of vocational, educational and career guidance counsellors
+preparatory courses for federal professional examinations (Art. 28),
+federally recognised study programmes at professional education institutions (Art. 29),
+8. job-related CET (Art. 30–32),
+9. training events for workplace trainers (Art. 45),
+10. qualification of vocational, educational and career guidance counsellors
 (Art. 50);
+b.
 
 examination and other qualification procedures (Art. 40 para. 1) are subject
 to the provisions of Article 52 paragraph 3 letter c.
 
 Art. 54
 
-Subsidies for projects that seek to develop VET and PET
-programmes and improve quality
+Subsidies for projects that seek to develop and improve the quality
+of the VPET system
 
-The subsidies in support of VET and PET development projects under Article 4
-paragraph 1 and projects that seek to improve quality under Article 8 paragraph 2
-shall be provided for a limited duration.
+The subsidies in support of VPET development projects under Article 4 paragraph 1
+and projects that seek to improve quality under Article 8 paragraph 2 shall be provided for a limited duration.
 Art. 55
 
 Subsidies for specific activities that serve the public interest
@@ -1302,12 +1302,12 @@ Art. 56
 
 412.10
 
-Subsidies for Federal PET Diploma Examinations, Advanced
-Federal PET Diploma Examinations and PET college degree
-programmes
+Subsidies for federal professional examinations and federally
+recognised study programmes at professional education institutions
 
-The Confederation may provide subsidies in support of Federal PET Diploma and
-Advanced Federal PET Diploma Examinations as well as PET college degree programmes offered by professional organisations.
+The Confederation may provide subsidies to professional organisations wishing to
+create federal professional examinations and federally recognised study programmes
+at professional education institutions.
 Art. 57
 
 Conditions and requirements
@@ -1351,11 +1351,11 @@ b.
 
 the guaranteed budget for subsidies for the projects referred to in Article 54,
 for the specific services in the public interest referred to in Article 55, for
-Federal PET Diploma Examinations, Advanced Federal PET Diploma Examinations and PET college degree programmes referred to in Article 56.
+federal professional examinations and federally recognised study programmes at professional education institutions under Article 56.
 
 2 As a guideline, the Confederation’s share of education funding should be one
-quarter of public expenditure on VET and PET under this Act. Ten per cent of that
-amount shall be allocated by the Confederation as a subsidy for the projects and
+quarter of public expenditure on the VPET system under this Act. Ten per cent of
+that amount shall be allocated by the Confederation as a subsidy for the projects and
 activities referred to in Articles 54 and 55.
 
 Section 2
@@ -1363,24 +1363,25 @@ Section 2
 VPET Funds
 
 Art. 60
-1 In order to promote the VET and PET sectors, professional organisations responsible for organising VET, PET, job-related CET and corresponding examinations may
-create and maintain their own VPET funds.
+1 In order to promote the VPET system, professional organisations responsible for
+
+organising VET, professional education, job-related CET and corresponding examinations may create and maintain their own VPET funds.
 
 19
 
 412.10
 
-Special Education and Training
+Specialised Training
 
 2 The professional organisations shall describe the purpose of their VPET fund.
 
 Specifically, the fund should be used to fund the activities of companies in their
-branch that carry out VET and PET activities for specific fields of activity.
+branch that carry out training activities for specific fields of activity.18
 3 At the request of corresponding professional organisation, the Federal Council may
 
 declare the professional organisation’s VPET fund mandatory for all companies
 within the given economic branch and require that each company contribute to the
-fund. By analogy, the provisions of the Federal Act of 28 September 195618 on the
+fund. By analogy, the provisions of the Federal Act of 28 September 195619 on the
 Declaration of General Application of Collective Employment Agreements also
 apply.
 4 In order for a fund to qualify as mandatory, the following conditions must be met:
@@ -1401,18 +1402,19 @@ branch;
 
 d.
 
-funds shall be used for VET and PET initiatives that benefit all of the companies within the given economic branch.
+funds shall be used for VET and professional education initiatives that benefit all of the companies within the given economic branch.
 
 5 The form and amount of contributions to the VPET fund shall depend on the
 amount of funding that the members of the corresponding professional organisation
-contribute to cover VET and PET costs. The Federal Council shall establish the
-maximum amount for contributions; this maximum amount may vary from one
-economic branch to another.
-6 Companies whose contribution to VET and PET costs is already included in their
+contribute to cover VPET costs. The Federal Council shall establish the maximum
+amount for contributions; this maximum amount may vary from one economic
+branch to another.
+6 Companies whose contribution to VPET costs is already included in their member-
 
-membership fees to the professional organisation or companies that are able to
-demonstrate that they already provide commensurate VET, PET and/or CET services, shall not be required to make payments into the VPET fund that has been
-declared mandatory for all other companies within the given economic branch.
+ship fees to the professional organisation or companies that are able to demonstrate
+that they already provide commensurate VET, professional education and/or jobrelated CET courses, shall not be required to make payments into the VPET fund
+that has been declared mandatory for all other companies within the given economic
+branch.
 7 SERI shall be responsible for overall supervision of mandatory VPET funds. SERI
 
 shall issue an ordinance to regulate the accounting and auditing aspects of such
@@ -1426,24 +1428,28 @@ Appeals
 
 Art. 61
 1 The appeal authorities are:
-
-a.
-
 18
+
+19
 
 20
 
-a local cantonal authority selected by the Canton, for decisions reached by
-the Cantons or by VET or PET providers working under a contract signed
-with the Canton;
+Second sentence amended by Annex No 13 of the Federal Act of 20 June 2014 on Continuing Education and Training, in force since 1 Jan. 2017 (AS 2016 689; BBl 2013
+3729).
 SR 221.215.311
 
 Vocational and Professional Education and Training Act
 
+a.
+
 412.10
 
-b.19 SERI, for decisions reached by professional organisations outside the Confederation.
-c. and d.20 …
+a local cantonal authority selected by the Canton, for decisions reached by
+the Cantons or by VET or professional education providers working under a
+contract signed with the Canton;
+
+b.20 SERI, for decisions reached by professional organisations outside the Confederation.
+c. and d.21 …
 2 All other cases shall be governed by the general provisions on federal administra-
 
 tive procedure.
@@ -1488,7 +1494,7 @@ scores on the required examinations or has been certified through equivalent
 qualification procedures;
 
 shall be liable to a fine.
-2 The criminal provisions of the Federal Act of 19 December 198621 on Unfair
+2 The criminal provisions of the Federal Act of 19 December 198622 on Unfair
 
 Competition are reserved.
 Art. 64
@@ -1497,9 +1503,9 @@ Prosecution
 
 The Cantons shall be responsible for prosecution.
 
-19
 20
 21
+22
 
 Amended by Annex No 35 of the Administrative Court Act of 17 June 2005, in force
 since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
@@ -1511,7 +1517,7 @@ SR 241
 
 412.10
 
-Special Education and Training
+Specialised Training
 
 Section 3
 
@@ -1551,23 +1557,23 @@ Art. 67
 Delegation of tasks to third parties
 
 The Confederation and the Cantons may delegate implementation to professional
-organisations, which may charge fees for consultation and services rendered.22
+organisations may charge fees for consultation and services rendered.23
 Art. 68
 
-Recognition of foreign qualifications; International cooperation and
-mobility
+Recognition of foreign qualifications;
+International cooperation and mobility
 
-1 The Federal Council shall establish criteria for the recognition of foreign VET and
+1 The Federal Council shall establish criteria for the recognition of foreign vocation-
 
-PET qualifications that fall within the scope of application of this Act.
+al and professional qualifications that fall within the scope of application of this Act.
 2 Under its own authority, the Federal Council may enter into international agree-
 
 ments intended to encourage international cooperation and mobility within the VET
-and PET sectors.
+and professional education sectors.
 Art. 69
 
-Federal Commission for Vocational and Professional Education and
-Training (EBBK)
+Federal Commission for Vocational and Professional Education
+and Training (EBBK)
 
 1 The Federal Council shall create a Federal Commission for Vocational and Profes-
 
@@ -1576,18 +1582,18 @@ sional Education and Training (EBBK).
 
 federal and cantonal levels, from professional organisations as well as from academic circles. The Cantons shall have the right to nominate three members.
 
-22
+23
 
 22
 
-Sentence inserted by No II of the Federal Act of 17 Dec. 2004, in force since 5 Oct. 2005
-(AS 2005 4635; BBl 2004 145).
+Second part of sentence inserted by No II of the Federal Act of 17 Dec. 2004, in force
+since 5 Oct. 2005 (AS 2005 4635; BBl 2004 145).
 
 Vocational and Professional Education and Training Act
 
 412.10
 
-3 The EBBK shall be run by the State Secretary of SERI23.
+3 The EBBK shall be run by the State Secretary of SERI.
 4 SERI shall act as the EBBK Secretariat.
 
 Art. 70
@@ -1599,15 +1605,15 @@ Tasks of the EBBK
 a.
 
 the provision of advice to the Confederation on general matters relating to
-the VET and PET sectors as well as on matters relating to development, coordination and harmonisation with general education sector policies;
+the VET and professional education sectors as well as on matters relating to
+development, coordination and harmonisation with general education sector
+policies;
 
 b.
 
-the assessment of VET and PET development projects referred to in Article
-54, requests for funding of specific activities that serve the public interest referred to in Article 55, requests for funding of PET activities referred to in
-Article 56 as well as activities relating to research, studies, pilot projects and
-services relating to the VET, PET and job-related CET sectors referred to in
-Article 48 paragraph 2 letter b.
+the assessment of VPET development projects referred to in Article 54, requests for funding of specific activities that serve the public interest referred
+to in Article 55, requests for funding of professional education activities referred to in Article 56 as well as activities relating to research, studies, pilot
+projects and services relating to the VET, professional education and jobrelated CET sectors referred to in Article 48 paragraph 2 letter b.
 
 2 The EBBK may also submit its own proposals and recommendations to grant
 
@@ -1640,13 +1646,9 @@ shall be phased in over a period of four years.
 4 The Confederation shall gradually increase its subsidy over a period of four years
 
 until this subsidy reaches the level established in Article 59 paragraph 2.
-23
 
 24
 
-Term in accordance with No I 8 of the Ordinance of 15 June 2012 (Reorganisation of the
-Departments), in force since 1 Jan. 2013 (AS 2012 3655). This amendment has been
-made throughout the text.
 Amended by No I 6.2 of the Ordinance of 9 Nov. 2011 (Review of Extra-Parliamentary
 Commissions), in force since 1 Jan. 2012 (AS 2011 5227).
 
@@ -1655,7 +1657,7 @@ Commissions), in force since 1 Jan. 2012 (AS 2011 5227).
 412.10
 Art. 74
 
-Special Education and Training
+Specialised Training
 
 Referendum and commencement
 
@@ -1670,10 +1672,9 @@ Commencement Date: 1 January 200425
 
 Federal Council Decree of 19 Nov. 2003.
 
-412.10
-
 Vocational and Professional Education and Training Act
 
+412.10
 Annex
 (Art. 72)
 
@@ -1682,11 +1683,12 @@ I
 The following enactments are repealed:
 1.
 
-Federal Act of 19 April 197826 on Vocational Education and Training
+Federal Act of 19 April 197826 on Vocational Education and Training;
 
 2.
 
-Federal Act of 19 June 199227 on Financial Aid to PET Colleges Specialising in Social Services
+Federal Act of 19 June 199227 on Financial Aid to Professional Education
+Institutions Specialised in Social Care.
 
 II
 The following enactments are amended as follows:
@@ -1709,4 +1711,4 @@ The amendments may be consulted under AS 2003 4557.
 
 26
 
-Special Education and Training
+Specialised Training
