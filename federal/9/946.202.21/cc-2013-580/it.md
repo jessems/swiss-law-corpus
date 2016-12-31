@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/580"
 title: "Ordinanza del 21 agosto 2013 sul controllo dei composti chimici utilizzabili a scopi civili e militari (Ordinanza sul controllo dei composti chimici, OCCC)"
 short: "OCCC"
 lang: "it"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/580/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-580-20160701-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/580/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-580-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ utilizzabili a scopi civili e militari
 946.202.21
 
 (Ordinanza sul controllo dei composti chimici, OCCC)
-del 21 agosto 2013 (Stato 1° luglio 2016)
+del 21 agosto 2013 (Stato 1° gennaio 2017)
 
 Il Consiglio federale svizzero,
 visti gli articoli 4, 11 e 22 capoverso 1 della legge del 13 dicembre 19961
@@ -478,8 +478,8 @@ Esportazione esente da autorizzazione
 1 Chi
 
 esporta composti chimici figuranti nei capitoli 28–30 (voci di tariffa
-3002.1000–9000), 34, 36–40 e 81 della tariffa doganale15 non soggetti ad autorizzazione di esportazione è tenuto ad apporre la menzione «esente da autorizzazione»
-sulla dichiarazione di esportazione.
+3002.1100–9000), 34, 36–40 e 81 della tariffa doganale15 non soggetti ad autorizzazione di esportazione è tenuto ad apporre la menzione «esente da autorizzazione»
+sulla dichiarazione di esportazione.16
 
 2 Su richiesta della SECO, l’esportatore deve poter provare in qualsiasi momento la
 
@@ -499,9 +499,7 @@ del Paese di origine o del Paese di provenienza.
 
 sentare la prova della conformità secondo il capoverso 2. In casi motivati, d’intesa
 con le autorità competenti la prova può essere presentata successivamente.
-4 La SECO vieta il transito se vi è motivo di ritenere che quest’ultimo contravvenga
 
-alle disposizioni della CAC16.
 12
 13
 14
@@ -512,8 +510,9 @@ RS 0.515.08
 Introdotta dal n. I dell’O del 28 gen. 2015, in vigore il 1° mar. 2015 (RU 2015 517).
 Abrogato dal n. I dal n. I dell’O del 28 gen. 2015, con effetto dal 1° mar. 2015
 (RU 2015 517).
-La tariffa doganale è consultabile sul sito Internet www.tares.ch.
-RS 0.515.08
+RS 632.10, allegato
+Nuovo testo giusta il n. 15 dell’all. 3 all’O del 10 giu. 2016 concernente la modifica della
+tariffa doganale, in vigore dal 1° gen. 2017 (RU 2016 2445).
 
 7
 
@@ -521,6 +520,9 @@ RS 0.515.08
 
 Commercio con l’estero
 
+4 La SECO vieta il transito se vi è motivo di ritenere che quest’ultimo contravvenga
+
+alle disposizioni della CAC17.
 5 L’uscita da un deposito doganale aperto, da un deposito di merci di gran consumo
 
 o da un deposito franco doganale è equiparata al transito.
@@ -535,12 +537,12 @@ Domande di autorizzazione
 SECO.
 2 I certificati del Paese di destinazione di cui agli articoli 13 capoverso 4 e 15 capo-
 
-verso 2 possono essere redatti in tedesco, francese, italiano o in inglese. Le traduzioni da altre lingue devono essere autenticate.17
+verso 2 possono essere redatti in tedesco, francese, italiano o in inglese. Le traduzioni da altre lingue devono essere autenticate.18
 Art. 20
 
 Rifiuto delle autorizzazioni
 
-1 Se l’attività prevista è in contrasto con la CAC18 l’autorizzazione non viene con-
+1 Se l’attività prevista è in contrasto con la CAC19 l’autorizzazione non viene con-
 
 cessa.
 2 Il permesso generale d’esportazione (PG) non viene concesso se nei due anni che
@@ -554,8 +556,8 @@ alla legge del 13 dicembre 1996 sul controllo dei beni a duplice impiego;
 b.
 
 alle disposizioni in materia di esportazione, importazione e transito della
-legge del 13 dicembre 199619 sul materiale bellico, della legge del 21 marzo
-200320 sull’energia nucleare o della legge federale del 25 giugno 198221 sulle misure economiche esterne.
+legge del 13 dicembre 199620 sul materiale bellico, della legge del 21 marzo
+200321 sull’energia nucleare o della legge federale del 25 giugno 198222 sulle misure economiche esterne.
 
 Art. 21
 
@@ -567,18 +569,18 @@ zione di composti chimici che figurano nelle tabelle dei composti chimici ad una
 persona fisica o giuridica avente domicilio o sede in territorio doganale svizzero
 oppure in una enclave doganale svizzera.
 2 L’autorizzazione singola non è trasferibile.
-3 È valida due anni. La sua validità può essere prorogata una volta di due anni.22
-4 L’autorizzazione singola può essere vincolata a condizioni ed oneri.
-
+3 È valida due anni. La sua validità può essere prorogata una volta di due anni.23
 17
 18
 19
 20
 21
 22
+23
 
 8
 
+RS 0.515.08
 Nuovo testo giusta il n. I dell’O del 28 gen. 2015, in vigore il 1° mar. 2015
 (RU 2015 517).
 RS 0.515.08
@@ -592,6 +594,7 @@ O sul controllo dei composti chimici
 
 946.202.21
 
+4 L’autorizzazione singola può essere vincolata a condizioni ed oneri.
 5 La SECO revoca l’autorizzazione se:
 
 a
@@ -630,7 +633,7 @@ Art. 23
 Presupposti per il rilascio di un PG
 
 Un PG può essere rilasciato se i composti chimici sono destinati a consumatori finali
-con sede o domicilio in uno Stato contraente della CAC23 e se il richiedente può
+con sede o domicilio in uno Stato contraente della CAC24 e se il richiedente può
 dimostrare che:
 a.
 
@@ -651,7 +654,7 @@ Oneri a carico dei titolari di un PG
 
 Il titolare di un PG deve adempiere agli oneri seguenti:
 
-23
+24
 
 a.
 
@@ -1093,7 +1096,7 @@ O sul controllo dei composti chimici
 
 2 In materia di responsabilità per danni riconducibili ad un comportamento illecito
 
-da parte di rappresentanti della Confederazione in seno al gruppo d’accompagnamento, si applica la legge del 14 marzo 195824 sulla responsabilità.
+da parte di rappresentanti della Confederazione in seno al gruppo d’accompagnamento, si applica la legge del 14 marzo 195825 sulla responsabilità.
 Art. 38
 
 Accordi d’ispezione
@@ -1117,8 +1120,8 @@ membri del gruppo d’accompagnamento.
 
 provvedendo in particolare a:
 
-24
 25
+26
 
 a.
 
@@ -1156,7 +1159,7 @@ g.
 
 dimostrare alla squadra ispettiva, esibendo la documentazione necessaria o
 in altro modo, che le parti e gli oggetti del sito d’impianti ai quali è stato negato l’accesso nel corso dell’ispezione o dell’inchiesta non sono stati e non
-sono impiegati per scopi vietati ai sensi della CAC25;
+sono impiegati per scopi vietati ai sensi della CAC26;
 
 RS 170.32
 RS 0.515.08
@@ -1191,7 +1194,7 @@ Prerogative in materia d’ispezione
 
 1 Se necessario ai fini dello svolgimento delle ispezioni ai sensi degli articoli VI e IX
 
-CAC26, la squadra ispettiva è in particolare autorizzata a:
+CAC27, la squadra ispettiva è in particolare autorizzata a:
 a.
 
 accedere a terreni e locali e ispezionarli durante gli orari d’esercizio e di
@@ -1227,7 +1230,7 @@ installare in unità in cui sono prodotti composti chimici della tabella 1 strum
 
 CAC, la squadra ispettiva è inoltre autorizzata in particolare a:
 
-26
+27
 
 16
 
@@ -1268,14 +1271,14 @@ Art. 42
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 17 ottobre 200727 sul controllo dei prodotti chimici è abrogata.
+L’ordinanza del 17 ottobre 200728 sul controllo dei prodotti chimici è abrogata.
 Art. 43
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 2013.
 
-27
+28
 
 [RU 2007 5057, 2009 6937 all. 4 n. II 23]
 
@@ -1288,9 +1291,9 @@ Commercio con l’estero
 Allegato
 (art. 1 cpv. 2 e 3)
 
-Tabelle dei composti chimici28
+Tabelle dei composti chimici29
 (cfr. anche il numero di controllo 1C350 dell’allegato 2 parte 2 dell’ordinanza del 25
-giugno 199729 sul controllo dei beni a duplice impiego)
+giugno 199730 sul controllo dei beni a duplice impiego)
 Tabella 1A Composti chimici tossici
 
 1.
@@ -1358,9 +1361,9 @@ Lewisite 3: tris (2-clorvinil) arsina
 
 6.
 
-28
-
 29
+
+30
 
 18
 
