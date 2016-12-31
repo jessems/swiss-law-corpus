@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "411.21"
 title: "Grossratsbeschluss betreffend die Umschreibung der evangelisch-reformierten Kirchgemeinden des Kantons Bern"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/118631/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/118634/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21511"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Grossratsbeschluss
 betreffend die Umschreibung der evangelisch-reformierten
 Kirchgemeinden des Kantons Bern
-vom 06.06.2012 (Stand 01.01.2016)
+vom 06.06.2012 (Stand 01.01.2017)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 108 der Kantonsverfassung1) und Artikel 8 des Gesetzes
@@ -137,7 +137,8 @@ Corcelles (BE), Crémines, Eschert, Grandval
 
 La Ferrière
 
-La Ferrière
+La Ferrière (zur Kirchgemeinde La Ferrière gehört ferner die jurassische Gemeinde Les
+Bois.) *
 
 La Neuveville
 
@@ -179,7 +180,8 @@ Sonvilier
 
 Sornetan
 
-Petit-Val, Rebévelier, Souboz *
+Petit-Val, Rebévelier (zur Kirchgemeinde Sornetan gehören ferner die jurassischen Gemeinden
+Les Genevez und Lajoux.) *
 
 Tavannes
 
@@ -194,15 +196,14 @@ Villeret
 
 Villeret
 
-Art. A1-2 Verwaltungsregion Seeland
-1
-Verwaltungskreis Biel/Bienne: Stadt Biel und Einwohnergemeinde Evilard;
-Gesamtkirchgemeinde Biel, umfassend die Kirchgemeinden:
-
 411.21
 
 4
 
+Art. A1-2 Verwaltungsregion Seeland
+1
+Verwaltungskreis Biel/Bienne: Stadt Biel und Einwohnergemeinde Evilard;
+Gesamtkirchgemeinde Biel, umfassend die Kirchgemeinden:
 Kirchgemeinden
 
 Einwohnergemeinden / Gemischte Gemeinden
@@ -278,14 +279,6 @@ Erlach-Tschugg
 
 Erlach, Tschugg
 
-Gampelen-Gals
-
-Gals, Gampelen
-
-Grossaffoltern
-
-Grossaffoltern *
-
 5
 
 411.21
@@ -293,6 +286,14 @@ Grossaffoltern *
 Kirchgemeinden
 
 Einwohnergemeinden / Gemischte Gemeinden
+
+Gampelen-Gals
+
+Gals, Gampelen
+
+Grossaffoltern
+
+Grossaffoltern *
 
 Ins
 
@@ -324,7 +325,7 @@ Radelfingen
 
 Radelfingen
 
-Rapperswil-Bangerten
+Rapperswil BE *
 
 Rapperswil (BE) (ohne Ortschaft Ruppoldsried) *
 
@@ -363,13 +364,6 @@ Wengi
 Art. A1-3 Verwaltungsregion Emmental-Oberaargau
 1
 Verwaltungskreis Oberaargau:
-Kirchgemeinden
-
-Einwohnergemeinden / Gemischte Gemeinden
-
-Aarwangen
-
-Aarwangen, Bannwil, Schwarzhäusern
 
 411.21
 
@@ -378,6 +372,10 @@ Aarwangen, Bannwil, Schwarzhäusern
 Kirchgemeinden
 
 Einwohnergemeinden / Gemischte Gemeinden
+
+Aarwangen
+
+Aarwangen, Bannwil, Schwarzhäusern
 
 Bleienbach
 
@@ -393,8 +391,7 @@ Huttwil
 
 Herzogenbuchsee
 
-Berken, Bettenhausen, Graben, Heimenhausen, Ortschaft Hermiswil der Gemeinde Seeberg, Herzogenbuchsee, Inkwil, Niederönz,
-Ochlenberg, Thörigen *
+Berken, Bettenhausen, Graben, Heimenhausen, Herzogenbuchsee, Inkwil, Niederönz, Ochlenberg, Thörigen *
 
 Langenthal
 
@@ -432,7 +429,7 @@ Einwohnergemeinde Madiswil, Rohrbach, Rohrbachgraben
 
 Seeberg
 
-Seeberg ohne Ortschaft Hermiswil *
+Seeberg *
 
 Thunstetten
 
@@ -451,10 +448,6 @@ Wangen an der Aare
 Walliswil bei Wangen, Wangen an der Aare,
 Wangenried
 
-Wynau
-
-Wynau
-
 7
 
 411.21
@@ -462,6 +455,10 @@ Wynau
 Kirchgemeinden
 
 Einwohnergemeinden / Gemischte Gemeinden
+
+Wynau
+
+Wynau
 
 Wyssachen
 
@@ -535,11 +532,6 @@ Lützelflüh
 
 Lützelflüh ohne das Gebiet Lauterbach
 
-Oberburg
-
-Oberburg und die Exklave Lauterbach der
-Einwohnergemeinde Lützelflüh, ohne Hinterbiembach, aber inkl. Brüschhüsli
-
 411.21
 
 8
@@ -547,6 +539,11 @@ Einwohnergemeinde Lützelflüh, ohne Hinterbiembach, aber inkl. Brüschhüsli
 Kirchgemeinden
 
 Einwohnergemeinden / Gemischte Gemeinden
+
+Oberburg
+
+Oberburg und die Exklave Lauterbach der
+Einwohnergemeinde Lützelflüh, ohne Hinterbiembach, aber inkl. Brüschhüsli
 
 Röthenbach im Emmental
 
@@ -592,6 +589,14 @@ Trub
 
 Trub (ohne das zur Kirchgemeinde Trubschachen gehörende Gebiet)
 
+9
+
+411.21
+
+Kirchgemeinden
+
+Einwohnergemeinden / Gemischte Gemeinden
+
 Trubschachen
 
 Trubschachen, die Kirchgemeinde Trubschachen umfasst ferner von der Einwohnergemeinde Trub: das Gebiet links der Ilfis, rechts der Ilfis das Gebiet Hämelbach-Risisegg, entsprechend der von den Kirchgemeinden Trub und
@@ -601,14 +606,6 @@ Grenzen.
 Utzenstorf
 
 Utzenstorf, Wiler bei Utzenstorf, Zielebach
-
-9
-
-411.21
-
-Kirchgemeinden
-
-Einwohnergemeinden / Gemischte Gemeinden
 
 Wasen i.E.
 
@@ -812,12 +809,11 @@ Belp, Toffen
 Bernisch Messen
 
 Ortschaften Etzelkofen und Mülchi der
-Einwohnergemeinde Fraubrunnen Ortschaft
-Ruppoldsried der Einwohnergemeinde Rapperswil BE Ortschaft Scheunen der Einwohnergemeinde Jegenstorf (ohne Oberscheunen)
-(zur bernisch-solothurnischen Kirchgemeinde
-Messen gehören ferner die solothurnischen
-Gemeinden Messen, Brunnental, Balm bei
-Messen, Oberramsern und Gächliwil) *
+Einwohnergemeinde Fraubrunnen, Ortschaft
+Ruppoldsried der Einwohnergemeinde
+Rapperswil BE, Ortschaft Scheunen der
+Einwohnergemeinde Jegenstorf (ohne Oberscheunen) (zur bernisch-solothurnischen Kirchgemeinde Messen gehören ferner die solothurnischen Gemeinden Messen, Brunnental, Balm
+bei Messen, Oberramsern und Gächliwil) *
 
 Biglen
 
@@ -872,8 +868,8 @@ Kehrsatz
 
 Kirchdorf
 
-Gelterfingen, Kirchdorf (BE), Mühledorf (BE),
-Noflen, Uttigen *
+Gelterfingen, Jaberg, Kirchdorf (BE), Mühledorf
+(BE), Noflen, Uttigen *
 
 Kirchlindach
 
@@ -919,7 +915,7 @@ Clavaleyres, Münchenwiler
 
 Münsingen
 
-Allmendingen, Münsingen, Rubigen, Tägertschi *
+Allmendingen, Münsingen, Rubigen *
 
 Muri-Gümligen
 
@@ -945,6 +941,10 @@ Riggisberg
 
 Riggisberg
 
+Rüeggisberg
+
+Rüeggisberg
+
 411.21
 
 18
@@ -952,10 +952,6 @@ Riggisberg
 Kirchgemeinden
 
 Einwohnergemeinden / Gemischte Gemeinden
-
-Rüeggisberg
-
-Rüeggisberg
 
 Rüschegg
 
@@ -1015,7 +1011,7 @@ Einwohnergemeinden / Gemischte Gemeinden
 
 Amsoldingen
 
-Amsoldingen, Ortschaft Höfen der Einwohnergemeinde Stocken-Höfen, Längenbühl, Zwieselberg *
+Amsoldingen, Ortschaft Höfen der Einwohnergemeinde Stocken-Höfen, Ortschaft Längenbühl der Einwohnergemeinde Forst-Längenbühl, Zwieselberg *
 
 Blumenstein
 
@@ -1060,7 +1056,7 @@ der Einwohnergemeinde Stocken-Höfen, Reutigen *
 
 Schwarzenegg
 
-Eriz, Oberlangenegg, Unterlangenegg, Inner-Horrenbach östlich des Hutgrabens (zur
+Eriz, Oberlangenegg, Unterlangenegg, InnerHorrenbach östlich des Hutgrabens (zur
 Einwohnergemeinde Horrenbach-Buchen gehörend)
 
 Sigriswil
@@ -1092,10 +1088,8 @@ b
 
 20
 
-Kirchgemeinde Thun-Strättligen: Diese umfasst das Gebiet der ehemaligen Einwohnergemeinde Strättligen südlich der Linie Kanderkiesareal-Schadaustrasse-Thalackerstrasse-Burgerweg-Tiefgraben-Leubank-Burger- und Thunerallmend, ferner die Quartiere Scherzligen, Dürrenast, Thalacker, Neufeld, Allmendingen, Buchholz, Schoren und Gwatt,
-angrenzend an den Thunersee, die Kirchgemeinden Thun-Stadt und
-Thun-Lerchenfeld sowie an die Einwohnergemeinden Spiez, Zwieselberg,
-Amsoldingen und Thierachern.
+Kirchgemeinde Thun-Strättligen: Diese umfasst das Gebiet der ehemaligen Einwohnergemeinde Strättligen südlich der Linie KanderkiesarealSchadaustrasse-Thalackerstrasse-Burgerweg-Tiefgraben-Leubank-Burger- und Thunerallmend, ferner die Quartiere Scherzligen, Dürrenast,
+Thalacker, Neufeld, Allmendingen, Buchholz, Schoren und Gwatt, angrenzend an den Thunersee, die Kirchgemeinden Thun-Stadt und Thun-Lerchenfeld sowie an die Einwohnergemeinden Spiez, Zwieselberg, Amsoldingen und Thierachern.
 Kirchgemeinde Lerchenfeld: Diese umfasst das Quartier Lerchenfeld, abgetrennt durch Kleine Allmend und Thuner Allmend, angrenzend an den
 Aarelauf, an die Kirchgemeinden Thun-Stadt und Thun-Strättligen sowie
 an die Einwohnergemeinden Thierachern und Uetendorf.
@@ -1120,7 +1114,7 @@ Einwohnergemeinden / Gemischte Gemeinden
 
 Wattenwil-Forst
 
-Forst, Wattenwil
+Ortschaft Forst der Einwohnergemeinde ForstLängenbühl, Wattenwil *
 
 2
 
@@ -1146,10 +1140,6 @@ Lenk
 
 Lenk
 
-Saanen
-
-Saanen
-
 21
 
 411.21
@@ -1157,6 +1147,10 @@ Saanen
 Kirchgemeinden
 
 Einwohnergemeinden / Gemischte Gemeinden
+
+Saanen
+
+Saanen
 
 St. Stephan
 
@@ -1413,7 +1407,9 @@ Art. A1-2 Abs. 2,
 Tabelle, "Lyss" /
 "Einwohnergemeinden / Gemischte Gemeinden"
 Art. A1-2 Abs. 2,
-Tabelle, "Rapperswil-Bangerten" / "Einwohnergemeinden / Gemischte Gemeinden"
+Tabelle,
+"Rapperswil BE" /
+"Einwohnergemeinden / Gemischte Gemeinden"
 Art. A1-4 Abs. 2,
 Tabelle, "Bernisch
 Messen" /
@@ -1589,11 +1585,21 @@ Inkrafttreten
 
 01.01.2016
 
+16.11.2016
+
+01.01.2017
+
+16.11.2016
+
+01.01.2017
+
 Element
 Art. A1-1 Abs. 1,
 Tabelle, "Sornetan" / "Einwohnergemeinden / Gemischte Gemeinden"
 Art. A1-2 Abs. 2,
-Tabelle, "Rapperswil-Bangerten" / "Einwohnergemeinden / Gemischte Gemeinden"
+Tabelle,
+"Rapperswil BE" /
+"Einwohnergemeinden / Gemischte Gemeinden"
 Art. A1-3 Abs. 1,
 Tabelle, "Herzogenbuchsee" /
 "Einwohnergemeinden / Gemischte Gemeinden"
@@ -1603,6 +1609,11 @@ Tabelle, "Seeberg" /
 Art. A1-3 Abs. 2,
 Tabelle, "Kirchberg" /
 "Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-1 Abs. 1,
+Tabelle, "La Ferrière" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-1 Abs. 1,
+Tabelle, "Sornetan" / "Einwohnergemeinden / Gemischte Gemeinden"
 
 Änderung
 geändert
@@ -1626,7 +1637,122 @@ geändert
 
 15-88
 
+geändert
+
+16-081
+
+geändert
+
+16-081
+
 27
+
+411.21
+
+Beschluss
+16.11.2016
+
+Inkrafttreten
+01.01.2017
+
+16.11.2016
+
+01.01.2017
+
+16.11.2016
+
+01.01.2017
+
+16.11.2016
+
+01.01.2017
+
+16.11.2016
+
+01.01.2017
+
+16.11.2016
+
+01.01.2017
+
+16.11.2016
+
+01.01.2017
+
+Element
+Art. A1-2 Abs. 2,
+Tabelle,
+"Rapperswil BE"
+Art. A1-3 Abs. 1,
+Tabelle, "Herzogenbuchsee" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-3 Abs. 1,
+Tabelle, "Seeberg" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-4 Abs. 2,
+Tabelle, "Bernisch
+Messen" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-4 Abs. 2,
+Tabelle, "Kirchdorf" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-4 Abs. 2,
+Tabelle, "Münsingen" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-5 Abs. 1a,
+Tabelle, "Amsoldingen" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+
+Änderung
+umbenannt
+
+BAG-Fundstelle
+16-081
+
+geändert
+
+16-081
+
+geändert
+
+16-081
+
+geändert
+
+16-081
+
+geändert
+
+16-081
+
+geändert
+
+16-081
+
+geändert
+
+16-081
+
+411.21
+Beschluss
+16.11.2016
+
+28
+Inkrafttreten
+01.01.2017
+
+Element
+Art. A1-5 Abs. 1c,
+Tabelle, "Wattenwil-Forst" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+
+Änderung
+geändert
+
+BAG-Fundstelle
+16-081
+
+29
 
 411.21
 
@@ -1640,6 +1766,9 @@ Art. A1-1 Abs. 1,
 Tabelle, "Diesse" /
 "Einwohnergemeinden / Gemischte Gemeinden"
 Art. A1-1 Abs. 1,
+Tabelle, "La Ferrière" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-1 Abs. 1,
 Tabelle, "Rondchâtel" /
 "Einwohnergemeinden / Gemischte Gemeinden"
 Art. A1-1 Abs. 1,
@@ -1647,9 +1776,6 @@ Tabelle, "Rondchâtel" /
 "Einwohnergemeinden / Gemischte Gemeinden"
 Art. A1-1 Abs. 1,
 Tabelle, "Sornetan" / "Einwohnergemeinden / Gemischte Gemeinden"
-Art. A1-2 Abs. 2,
-Tabelle, "Diessbach" /
-"Einwohnergemeinden / Gemischte Gemeinden"
 
 Beschluss
 06.06.2012
@@ -1675,6 +1801,14 @@ geändert
 
 13-97
 
+16.11.2016
+
+01.01.2017
+
+geändert
+
+16-081
+
 06.11.2013
 
 01.01.2014
@@ -1698,17 +1832,14 @@ geändert
 geändert
 
 14-110
-
-06.11.2013
-
-01.01.2014
-
-geändert
-
-13-97
 
 411.21
 Element
+Art. A1-1 Abs. 1,
+Tabelle, "Sornetan" / "Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-2 Abs. 2,
+Tabelle, "Diessbach" /
+"Einwohnergemeinden / Gemischte Gemeinden"
 Art. A1-2 Abs. 2,
 Tabelle, "Grossaffoltern" /
 "Einwohnergemeinden / Gemischte Gemeinden"
@@ -1719,59 +1850,108 @@ Art. A1-2 Abs. 2,
 Tabelle, "Lyss" /
 "Einwohnergemeinden / Gemischte Gemeinden"
 Art. A1-2 Abs. 2,
-Tabelle, "Rapperswil-Bangerten" / "Einwohnergemeinden / Gemischte Gemeinden"
+Tabelle,
+"Rapperswil BE"
 Art. A1-2 Abs. 2,
-Tabelle, "Rapperswil-Bangerten" / "Einwohnergemeinden / Gemischte Gemeinden"
+Tabelle,
+"Rapperswil BE" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+
+30
+Beschluss
+16.11.2016
+
+Inkrafttreten
+01.01.2017
+
+Änderung
+geändert
+
+BAG-Fundstelle
+16-081
+
+06.11.2013
+
+01.01.2014
+
+geändert
+
+13-97
+
+06.11.2013
+
+01.01.2014
+
+geändert
+
+13-97
+
+06.11.2013
+
+01.01.2014
+
+geändert
+
+13-97
+
+06.11.2013
+
+01.01.2014
+
+geändert
+
+13-97
+
+16.11.2016
+
+01.01.2017
+
+umbenannt
+
+16-081
+
+06.11.2013
+
+01.01.2014
+
+geändert
+
+13-97
+
+31
+Element
+Art. A1-2 Abs. 2,
+Tabelle,
+"Rapperswil BE" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-3 Abs. 1,
+Tabelle, "Herzogenbuchsee" /
+"Einwohnergemeinden / Gemischte Gemeinden"
 Art. A1-3 Abs. 1,
 Tabelle, "Herzogenbuchsee" /
 "Einwohnergemeinden / Gemischte Gemeinden"
 Art. A1-3 Abs. 1,
 Tabelle, "Seeberg" /
 "Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-3 Abs. 1,
+Tabelle, "Seeberg" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-3 Abs. 2,
+Tabelle, "Kirchberg" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-4 Abs. 1
 
-28
+411.21
 Beschluss
-06.11.2013
+28.10.2015
 
 Inkrafttreten
-01.01.2014
+01.01.2016
 
 Änderung
 geändert
 
 BAG-Fundstelle
-13-97
-
-06.11.2013
-
-01.01.2014
-
-geändert
-
-13-97
-
-06.11.2013
-
-01.01.2014
-
-geändert
-
-13-97
-
-06.11.2013
-
-01.01.2014
-
-geändert
-
-13-97
-
-28.10.2015
-
-01.01.2016
-
-geändert
-
 15-88
 
 28.10.2015
@@ -1782,6 +1962,14 @@ geändert
 
 15-88
 
+16.11.2016
+
+01.01.2017
+
+geändert
+
+16-081
+
 28.10.2015
 
 01.01.2016
@@ -1790,12 +1978,36 @@ geändert
 
 15-88
 
-29
+16.11.2016
+
+01.01.2017
+
+geändert
+
+16-081
+
+28.10.2015
+
+01.01.2016
+
+geändert
+
+15-88
+
+13.11.2013
+
+01.01.2014
+
+geändert
+
+13-100
+
+411.21
 Element
-Art. A1-3 Abs. 2,
-Tabelle, "Kirchberg" /
+Art. A1-4 Abs. 2,
+Tabelle, "Bernisch
+Messen" /
 "Einwohnergemeinden / Gemischte Gemeinden"
-Art. A1-4 Abs. 1
 Art. A1-4 Abs. 2,
 Tabelle, "Bernisch
 Messen" /
@@ -1814,29 +2026,17 @@ Art. A1-4 Abs. 2,
 Tabelle, "Kirchdorf" /
 "Einwohnergemeinden / Gemischte Gemeinden"
 
-411.21
+32
 Beschluss
-28.10.2015
+06.11.2013
 
 Inkrafttreten
-01.01.2016
+01.01.2014
 
 Änderung
 geändert
 
 BAG-Fundstelle
-15-88
-
-13.11.2013
-06.11.2013
-
-01.01.2014
-01.01.2014
-
-geändert
-geändert
-
-13-100
 13-97
 
 13.11.2013
@@ -1846,6 +2046,14 @@ geändert
 geändert
 
 13-100
+
+16.11.2016
+
+01.01.2017
+
+geändert
+
+16-081
 
 11.03.2013
 
@@ -1871,10 +2079,16 @@ geändert
 
 13-97
 
-411.21
+33
 Element
 Art. A1-4 Abs. 2,
+Tabelle, "Kirchdorf" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-4 Abs. 2,
 Tabelle, "Limpach" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-4 Abs. 2,
+Tabelle, "Münsingen" /
 "Einwohnergemeinden / Gemischte Gemeinden"
 Art. A1-4 Abs. 2,
 Tabelle, "Münsingen" /
@@ -1885,26 +2099,88 @@ Tabelle, "Oberdiessbach" /
 Art. A1-5 Abs. 1a,
 Tabelle, "Amsoldingen" /
 "Einwohnergemeinden / Gemischte Gemeinden"
+
+411.21
+Beschluss
+16.11.2016
+
+Inkrafttreten
+01.01.2017
+
+Änderung
+geändert
+
+BAG-Fundstelle
+16-081
+
+06.11.2013
+
+01.01.2014
+
+geändert
+
+13-97
+
+06.11.2013
+
+01.01.2014
+
+geändert
+
+13-97
+
+16.11.2016
+
+01.01.2017
+
+geändert
+
+16-081
+
+06.11.2013
+
+01.01.2014
+
+geändert
+
+13-97
+
+06.11.2013
+
+01.01.2014
+
+geändert
+
+13-97
+
+411.21
+Element
+Art. A1-5 Abs. 1a,
+Tabelle, "Amsoldingen" /
+"Einwohnergemeinden / Gemischte Gemeinden"
 Art. A1-5 Abs. 1a,
 Tabelle, "Reutigen" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-5 Abs. 1c,
+Tabelle, "Wattenwil-Forst" /
 "Einwohnergemeinden / Gemischte Gemeinden"
 Art. A1-5 Abs. 4,
 Tabelle, "Gadmen" / ""
 Art. A1-5 Abs. 4,
 Tabelle, "Innertkirchen" / ""
 
-30
+34
 Beschluss
-06.11.2013
+16.11.2016
 
 Inkrafttreten
-01.01.2014
+01.01.2017
 
 Änderung
 geändert
 
 BAG-Fundstelle
-13-97
+16-081
 
 06.11.2013
 
@@ -1914,29 +2190,13 @@ geändert
 
 13-97
 
-06.11.2013
+16.11.2016
 
-01.01.2014
-
-geändert
-
-13-97
-
-06.11.2013
-
-01.01.2014
+01.01.2017
 
 geändert
 
-13-97
-
-06.11.2013
-
-01.01.2014
-
-geändert
-
-13-97
+16-081
 
 06.11.2013
 
