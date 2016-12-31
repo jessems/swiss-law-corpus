@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/243"
 title: "Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (mit Anhängen, Prot. und Schlussakte)"
 short: "FZA"
 lang: "de"
-version: "2015-06-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/243/20150608/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-243-20150608-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/243/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-243-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 8. Oktober 19991
 Schweizerische Ratifikationsurkunde hinterlegt am 16. Oktober 2000
 In Kraft getreten am 1. Juni 2002
 
-(Stand am 8. Juni 2015)
+(Stand am 1. Januar 2017)
 
 Die Schweizerische Eidgenossenschaft
 einerseits
@@ -32,12 +32,13 @@ die Europäische Gemeinschaft,
 das Königreich Belgien, die Republik Bulgarien, die Tschechische Republik,
 das Königreich Dänemark, die Bundesrepublik Deutschland, die Republik Estland,
 die Hellenische Republik, das Königreich Spanien, die Französische Republik,
-Irland, die Italienische Republik, die Republik Zypern, die Republik Lettland,
-die Republik Litauen, das Grossherzogtum Luxemburg, die Republik Ungarn,
-die Republik Malta, das Königreich der Niederlande, die Republik Österreich,
-die Republik Polen, die Portugiesische Republik, Rumänien, die Republik Slowenien,
-die Slowakische Republik, die Republik Finnland, das Königreich Schweden und das
-Vereinigte Königreich Grossbritannien und Nordirland,
+Irland, die Republik Kroatien, die Italienische Republik, die Republik Zypern,
+die Republik Lettland, die Republik Litauen, das Grossherzogtum Luxemburg,
+die Republik Ungarn, die Republik Malta, das Königreich der Niederlande,
+die Republik Österreich, die Republik Polen, die Portugiesische Republik,
+Rumänien, die Republik Slowenien, die Slowakische Republik,
+die Republik Finnland, das Königreich Schweden und
+das Vereinigte Königreich Grossbritannien und Nordirland,
 andererseits,2
 nachstehend «Vertragsparteien» genannt –
 in der Überzeugung, dass die Freizügigkeit der Personen im Hoheitsgebiet der anderen Vertragspartei wesentlicher Bestandteil einer harmonischen Entwicklung ihrer
@@ -49,9 +50,9 @@ AS 2002 1529; BBl 1999 6128
 1
 Art. 1 Abs. 1 Bst. g des BB vom 8. Okt. 1999 (AS 2002 1527 1528)
 2
-Fassung gemäss Art. 2 Ziff. 1 des Prot. vom 27. Mai 2008 (Aufnahme von Bulgarien und
-Rumänien infolge ihres Beitritts zur EU), von der BVers genehmigt am 13. Juni 2008 und
-in Kraft seit 1. Juni 2009 (AS 2009 2421 2411, 2012 4479; BBl 2008 2135).
+Fassung gemäss Art. 2 Bst. a des Prot. vom 4. März 2016 (Aufnahme der Republik
+Kroatien infolge ihres Beitritts zur EU), von der BVers genehmigt am 17. Juni 2016 und
+in Kraft seit 1. Jan. 2017 (AS 2016 5251 5233; BBl 2016 2223).
 
 1
 
@@ -300,6 +301,21 @@ Migration
 
 ben. Diese Mitgliedstaaten sind berechtigt, für dieselben Zeiträume dieselben
 Höchstzahlen für Staatsangehörige der Schweiz einzuführen.
+(1c)7 Die Schweiz kann bis Ende des zweiten Jahres nach Inkrafttreten des Protokolls zu diesem Abkommen im Hinblick auf die Aufnahme der Republik Kroatien
+als Vertragspartei für die Kategorie der Aufenthalte von mehr als vier Monaten und
+weniger als einem Jahr und für die Kategorie der Aufenthalte von einem Jahr und
+mehr weiterhin Höchstzahlen für den Zugang zu einer Erwerbstätigkeit von Arbeitnehmern und Selbständigen aufrechterhalten, die Staatsangehörige der Republik
+Kroatien sind. Aufenthalte von weniger als vier Monaten unterliegen keinen Höchstzahlen.
+Vor Ende des genannten Übergangszeitraums prüft der Gemischte Ausschuss anhand eines Berichts der Schweiz das Funktionieren der für die Staatsangehörigen der
+Republik Kroatien geltenden Übergangsregelung. Nach Abschluss der Überprüfung,
+spätestens aber am Ende des genannten Zeitraums notifiziert die Schweiz dem
+Gemischten Ausschuss, ob sie weiterhin Höchstzahlen für diese in der Schweiz
+beschäftigten Arbeitnehmer anwenden wird. Die Schweiz kann solche Massnahmen
+während eines Zeitraums von fünf Jahren nach Inkrafttreten des genannten Protokolls anwenden. Erfolgt keine solche Notifikation, so endet der Übergangszeitraum
+mit dem in Unterabsatz 1 definierten Zweijahreszeitraum.
+Am Ende des in diesem Absatz definierten Übergangszeitraums werden alle Höchstzahlen für die Staatsangehörigen der Republik Kroatien aufgehoben. Kroatien ist
+berechtigt, für dieselben Zeiträume dieselben Höchstzahlen für Staatsangehörige der
+Schweiz einzuführen.
 (2) Die Vertragsparteien können die Kontrolle der Einhaltung des Vorrangs der in
 den regulären Arbeitsmarkt integrierten Arbeitnehmer und die Kontrolle der Entlohnungs- und Arbeitsbedingungen für die Staatsangehörigen der anderen Vertragspartei einschliesslich der in Artikel 5 genannten Dienstleistungserbringer höchstens
 zwei Jahre lang beibehalten. Vor Ablauf des ersten Jahres prüft der Gemischte Ausschuss, inwieweit diese Beschränkungen noch notwendig sind. Er kann die Höchstdauer von zwei Jahren verkürzen. Die Erbringer der Dienstleistungen, die durch ein
@@ -308,28 +324,54 @@ Vertragsparteien (einschliesslich des Abkommens über bestimmte Aspekte des
 öffentlichen Beschaffungswesens, sofern es die Erbringung von Dienstleistungen
 umfasst) liberalisiert wurden, unterliegen nicht der Kontrolle der Einhaltung des
 Vorrangs der in den regulären Arbeitsmarkt integrierten Arbeitnehmer.
-(2a)7 Die Schweiz und die Tschechische Republik, die Republik Estland, die Republik Lettland, die Republik Litauen, die Republik Ungarn, die Republik Polen, die
+(2a)8 Die Schweiz und die Tschechische Republik, die Republik Estland, die Republik Lettland, die Republik Litauen, die Republik Ungarn, die Republik Polen, die
 Republik Slowenien und die Slowakische Republik können bis zum 31. Mai 2007
-für Arbeitnehmer einer dieser Vertragsparteien, die in ihrem Hoheitsgebiet beschäftigt sind, die Kontrolle der Einhaltung des Vorrangs der in den regulären Arbeitsmarkt integrierten Arbeitnehmer und die Kontrolle der Entlohnungs- und Arbeitsbedingungen für die Staatsangehörigen der betreffenden Vertragspartei beibehalten.
+für Arbeitnehmer einer dieser Vertragsparteien, die in ihrem Hoheitsgebiet beschäf7
+
+8
+
+6
+
+Eingefügt durch Art. 2 Bst. b des Prot. vom 4. März 2016 (Aufnahme der Republik
+Kroatien infolge ihres Beitritts zur EU), von der BVers genehmigt am 17. Juni 2016 und
+in Kraft seit 1. Jan. 2017 (AS 2016 5251 5233; BBl 2016 2223).
+Eingefügt durch Art. 2 Bst. b des Prot. vom 26. Okt. 2004 über die Ausdehnung des Freizügigkeitsabkommens auf die neuen EG-Mitgliedstaaten, von der BVers genehmigt am
+17. Dez. 2004 und in Kraft seit 1. April 2006 (AS 2006 995 979; BBl 2004 5891 6565).
+
+Freizügigkeit. Abk. mit der EG
+
+0.142.112.681
+
+tigt sind, die Kontrolle der Einhaltung des Vorrangs der in den regulären Arbeitsmarkt integrierten Arbeitnehmer und die Kontrolle der Entlohnungs- und Arbeitsbedingungen für die Staatsangehörigen der betreffenden Vertragspartei beibehalten.
 Dieselben Kontrollen können für Personen beibehalten werden, die Dienstleistungen
 in den folgenden vier Sektoren erbringen, auf die in Artikel 5 Absatz 1 des Abkommens verwiesen wird: Gartenbau, Bauwesen und zugehörige Branchen; Sicherheit;
-industrielle Reinigung (NACE8-Kodes: 01.41, 45.1 bis 4, 74.60, 74.70). Die
+industrielle Reinigung (NACE9-Kodes: 01.41, 45.1 bis 4, 74.60, 74.70). Die
 Schweiz wird während der in den Absätzen 1a, 2a, 3a und 4a genannten Übergangszeiträume Arbeitnehmern, die Staatsangehörige der neuen Mitgliedstaaten sind,
 gegenüber Arbeitnehmern aus Nicht-EU- und Nicht-EFTA-Staaten den Vorzug
 hinsichtlich des Zugangs zu ihrem Arbeitsmarkt geben. Die Erbringer von Dienstleistungen, die durch ein besonderes Abkommen über die Erbringung von Dienstleistungen zwischen den Vertragsparteien (einschliesslich des Abkommens über bestimmte Aspekte des öffentlichen Beschaffungswesens, sofern es die Erbringung
 von Dienstleistungen umfasst) liberalisiert wurden, unterliegen nicht der Kontrolle
-der Einhaltung des Vorrangs der in den regulären Arbeitsmarkt integrierten Arbeitnehmer. Im selben Zeitraum können Qualifikationsanforderungen für Aufenthaltserlaubnisse von weniger als vier Monaten9 und für Personen aufrechterhalten wer-
+der Einhaltung des Vorrangs der in den regulären Arbeitsmarkt integrierten Arbeitnehmer. Im selben Zeitraum können Qualifikationsanforderungen für Aufenthaltserlaubnisse von weniger als vier Monaten10 und für Personen aufrechterhalten
+werden, die Dienstleistungen in den vier oben genannten Sektoren erbringen, auf die
+in Artikel 5 Absatz 1 des Abkommens verwiesen wird.
+Der Gemischte Ausschuss überprüft bis spätestens zum 31. Mai 2007 das Funktionieren der in diesem Absatz festgelegten Übergangsmassnahmen auf der Grundlage
+eines Berichts, der von jeder der Vertragsparteien, die diese Massnahmen anwenden,
+ausgearbeitet wird. Nach der Überprüfung kann die Vertragspartei, die die in diesem
+Absatz genannten Übergangsmassnahmen angewandt hat und dem Gemischten
+Ausschuss spätestens bis 31. Mai 2007 ihre Absicht notifiziert, dass sie diese auch
+weiterhin anwenden will, die Massnahmen bis zum 31. Mai 200911 fortsetzen.
+Erfolgt keine solche Notifikation, so läuft der Übergangszeitraum am 31. Mai 2007
+ab.
+Nach Ablauf des in diesem Absatz definierten Übergangszeitraums werden alle
+hierin genannten Beschränkungen aufgehoben.
+(2b)12 Die Schweiz und die Republik Bulgarien und Rumänien können während
+eines Zeitraums von zwei Jahren nach Inkrafttreten des Protokolls zu diesem Abkommen im Hinblick auf die Aufnahme der Republik Bulgarien und Rumäniens als
+Vertragsparteien für Arbeitnehmer einer dieser Vertragsparteien, die in ihrem Ho9
 
-7
+10
 
-8
+11
+12
 
-9
-
-6
-
-Eingefügt durch Art. 2 Bst. b des Prot. vom 26. Okt. 2004 über die Ausdehnung des Freizügigkeitsabkommens auf die neuen EG-Mitgliedstaaten, von der BVers genehmigt am
-17. Dez. 2004 und in Kraft seit 1. April 2006 (AS 2006 995 979; BBl 2004 5891 6565).
 NACE: Verordnung (EWG) Nr. 3037/90 des Rates vom 9. Oktober 1990 betreffend die
 statistische Systematik der Wirtschaftszweige in der Europäischen Gemeinschaft
 (ABl. L 293 vom 24.10.1990, S. 1). Zuletzt geändert durch die Verordnung (EG)
@@ -337,53 +379,11 @@ Nr. 29/2002 der Kommission vom 19. Dezember 2001 (ABl. L 6 vom 10.1.2002, S. 3).
 Arbeitnehmer können kurzfristige Aufenthaltserlaubnisse im Rahmen der in Absatz 3a
 genannten Kontingente selbst für einen Zeitraum von weniger als vier Monaten
 beantragen.
-
-Freizügigkeit. Abk. mit der EG
-
-0.142.112.681
-
-den, die Dienstleistungen in den vier oben genannten Sektoren erbringen, auf die in
-Artikel 5 Absatz 1 des Abkommens verwiesen wird.
-Der Gemischte Ausschuss überprüft bis spätestens zum 31. Mai 2007 das Funktionieren der in diesem Absatz festgelegten Übergangsmassnahmen auf der Grundlage
-eines Berichts, der von jeder der Vertragsparteien, die diese Massnahmen anwenden,
-ausgearbeitet wird. Nach der Überprüfung kann die Vertragspartei, die die in diesem
-Absatz genannten Übergangsmassnahmen angewandt hat und dem Gemischten
-Ausschuss spätestens bis 31. Mai 2007 ihre Absicht notifiziert, dass sie diese auch
-weiterhin anwenden will, die Massnahmen bis zum 31. Mai 200910 fortsetzen.
-Erfolgt keine solche Notifikation, so läuft der Übergangszeitraum am 31. Mai 2007
-ab.
-Nach Ablauf des in diesem Absatz definierten Übergangszeitraums werden alle
-hierin genannten Beschränkungen aufgehoben.
-(2b)11 Die Schweiz und die Republik Bulgarien und Rumänien können während
-eines Zeitraums von zwei Jahren nach Inkrafttreten des Protokolls zu diesem Abkommen im Hinblick auf die Aufnahme der Republik Bulgarien und Rumäniens als
-Vertragsparteien für Arbeitnehmer einer dieser Vertragsparteien, die in ihrem Hoheitsgebiet beschäftigt sind, die Kontrolle der Einhaltung des Vorrangs der in den
-regulären Arbeitsmarkt integrierten Arbeitnehmer und die Kontrolle der Entlohnungs- und Arbeitsbedingungen für die Staatsangehörigen der betreffenden Vertragspartei beibehalten. Dieselben Kontrollen können für Personen beibehalten
-werden, die nach Artikel 5 Absatz 1 des Abkommens Dienstleistungen in den folgenden vier Sektoren erbringen: gärtnerische Dienstleistungen; Baugewerbe, einschliesslich verwandte Wirtschaftszweige; Schutzdienste; industrielle Reinigung
-(NACE12-Codes 01.41; 45.1 bis 4; 74.60; 74.70). Die Schweiz wird während der in
-den Absätzen 1b, 2b, 3b und 4c genannten Übergangszeiträume Arbeitnehmern, die
-Staatsangehörige der neuen Mitgliedstaaten sind, gegenüber Arbeitnehmern aus
-Nicht-EU- und Nicht-EFTA-Staaten Vorrang hinsichtlich des Zugangs zu ihrem
-Arbeitsmarkt geben. Die Erbringer von Dienstleistungen, die durch ein besonderes
-Abkommen über die Erbringung von Dienstleistungen zwischen den Vertragsparteien (einschliesslich des Abkommens über bestimmte Aspekte des öffentlichen
-Beschaffungswesens, soweit es die Erbringung von Dienstleistungen umfasst) liberalisiert wurden, unterliegen nicht der Kontrolle der Einhaltung des Vorrangs der in
-den regulären Arbeitsmarkt integrierten Arbeitnehmer. Im selben Zeitraum können
-Qualifikationsanforderungen für Aufenthaltserlaubnisse von weniger als vier Mona-
-
-10
-11
-
-12
-
 Verlängert bis zu diesem Datum durch die Notifikation vom 29. Mai 2007
 (AS 2008 573).
 Eingefügt durch Art. 2 Ziff. 2 des Prot. vom 27. Mai 2008 (Aufnahme von Bulgarien und
 Rumänien infolge ihres Beitritts zur EU), von der BVers genehmigt am 13. Juni 2008 und
 in Kraft seit 1. Juni 2009 (AS 2009 2421 2411, 2012 4479; BBl 2008 2135).
-NACE: Verordnung (EWG) Nr. 3037/90 des Rates vom 9. Okt. 1990 betreffend die
-statistische Systematik der Wirtschaftszweige in der Europäischen Gemeinschaft
-(ABl. L 293 vom 24.10.1990, S. 1). Zuletzt geändert durch die Verordnung (EG)
-Nr. 1882/2003 des Europäischen Parlaments und des Rates vom 29. Sept. 2003
-(ABl. L 284 vom 31.10.2003, S. 1) .
 
 7
 
@@ -391,7 +391,18 @@ Nr. 1882/2003 des Europäischen Parlaments und des Rates vom 29. Sept. 2003
 
 Migration
 
-ten13 und für Personen aufrechterhalten werden, die nach Artikel 5 Absatz 1 des
+heitsgebiet beschäftigt sind, die Kontrolle der Einhaltung des Vorrangs der in den
+regulären Arbeitsmarkt integrierten Arbeitnehmer und die Kontrolle der Entlohnungs- und Arbeitsbedingungen für die Staatsangehörigen der betreffenden Vertragspartei beibehalten. Dieselben Kontrollen können für Personen beibehalten
+werden, die nach Artikel 5 Absatz 1 des Abkommens Dienstleistungen in den folgenden vier Sektoren erbringen: gärtnerische Dienstleistungen; Baugewerbe, einschliesslich verwandte Wirtschaftszweige; Schutzdienste; industrielle Reinigung
+(NACE13-Codes 01.41; 45.1 bis 4; 74.60; 74.70). Die Schweiz wird während der in
+den Absätzen 1b, 2b, 3b und 4c genannten Übergangszeiträume Arbeitnehmern, die
+Staatsangehörige der neuen Mitgliedstaaten sind, gegenüber Arbeitnehmern aus
+Nicht-EU- und Nicht-EFTA-Staaten Vorrang hinsichtlich des Zugangs zu ihrem
+Arbeitsmarkt geben. Die Erbringer von Dienstleistungen, die durch ein besonderes
+Abkommen über die Erbringung von Dienstleistungen zwischen den Vertragsparteien (einschliesslich des Abkommens über bestimmte Aspekte des öffentlichen
+Beschaffungswesens, soweit es die Erbringung von Dienstleistungen umfasst) liberalisiert wurden, unterliegen nicht der Kontrolle der Einhaltung des Vorrangs der in
+den regulären Arbeitsmarkt integrierten Arbeitnehmer. Im selben Zeitraum können
+Qualifikationsanforderungen für Aufenthaltserlaubnisse von weniger als vier Monaten14 und für Personen aufrechterhalten werden, die nach Artikel 5 Absatz 1 des
 Abkommens Dienstleistungen in den vier oben genannten Sektoren erbringen.
 Binnen zwei Jahren nach Inkrafttreten des Protokolls zu diesem Abkommen im
 Hinblick auf die Aufnahme der Republik Bulgarien und Rumäniens als Vertragsparteien überprüft der Gemischte Ausschuss das Funktionieren der in diesem Absatz
@@ -401,7 +412,56 @@ Vertragspartei, die diese Massnahmen anwendet, ausgearbeitet wird. Nach der
 kann die Vertragspartei, die die in diesem Absatz genannten Übergangsmassnahmen
 angewandt und dem Gemischten Ausschuss ihre Absicht, diese auch weiterhin
 anzuwenden, notifiziert hat, die Massnahmen bis fünf Jahre nach Inkrafttreten des
-Protokolls fortsetzen. Erfolgt keine solche Notifikation, so endet der Übergangszeitraum mit dem im ersten Unterabsatz definierten Zweijahreszeitraum.14
+Protokolls fortsetzen. Erfolgt keine solche Notifikation, so endet der Übergangszeitraum mit dem im ersten Unterabsatz definierten Zweijahreszeitraum.15
+Am Ende des in diesem Absatz definierten Übergangszeitraums werden alle in
+diesem Absatz genannten Beschränkungen aufgehoben.
+(2c)16 Die Schweiz und die Republik Kroatien können während eines Zeitraums
+von zwei Jahren nach Inkrafttreten des Protokolls zu diesem Abkommen im Hin13
+
+14
+15
+16
+
+8
+
+NACE: Verordnung (EWG) Nr. 3037/90 des Rates vom 9. Okt. 1990 betreffend die
+statistische Systematik der Wirtschaftszweige in der Europäischen Gemeinschaft
+(ABl. L 293 vom 24.10.1990, S. 1). Zuletzt geändert durch die Verordnung (EG)
+Nr. 1882/2003 des Europäischen Parlaments und des Rates vom 29. Sept. 2003
+(ABl. L 284 vom 31.10.2003, S. 1) .
+Arbeitnehmer können im Rahmen der in Ab. 3b genannten Höchstzahlen auch eine
+kurzfristige Aufenthaltserlaubnis für weniger als vier Monate beantragen.
+Massnahmen verlängert bis zum 31. Mai 2014 durch Mitteilung der Schweiz vom
+27. Mai 2011 (AS 2011 4127).
+Eingefügt durch Art. 2 Bst. b des Prot. vom 4. März 2016 (Aufnahme der Republik
+Kroatien infolge ihres Beitritts zur EU), von der BVers genehmigt am 17. Juni 2016 und
+in Kraft seit 1. Jan. 2017 (AS 2016 5251 5233; BBl 2016 2223).
+
+Freizügigkeit. Abk. mit der EG
+
+0.142.112.681
+
+blick auf die Aufnahme der Republik Kroatien als Vertragspartei für Arbeitnehmer
+einer dieser Vertragsparteien, die in ihrem Hoheitsgebiet beschäftigt sind, die Kontrolle der Einhaltung des Vorrangs der in den regulären Arbeitsmarkt integrierten
+Arbeitnehmer und die Kontrolle der Entlohnungs- und Arbeitsbedingungen für die
+Staatsangehörigen der betreffenden Vertragspartei beibehalten. Dieselben Kontrollen können für Personen beibehalten werden, die nach Artikel 5 Absatz 1 des Abkommens Dienstleistungen in den folgenden vier Sektoren erbringen: gärtnerische
+Dienstleistungen; Baugewerbe, einschliesslich verwandte Wirtschaftszweige;
+Schutzdienste; industrielle Reinigung (NACE17-Codes 01.41, 45.1 bis 4, 74.60 und
+74.70). Die Schweiz wird während der in den Absätzen 1c, 2c, 3c und 4d genannten
+Übergangszeiträume Arbeitnehmern, die Staatsangehörige der Republik Kroatien
+sind, gegenüber Arbeitnehmern aus Nicht-EU- und Nicht-EFTA-Staaten Vorrang
+hinsichtlich des Zugangs zu ihrem Arbeitsmarkt geben. Die Erbringer von Dienstleistungen, die durch ein besonderes Abkommen über die Erbringung von Dienstleistungen zwischen den Vertragsparteien (einschliesslich des Abkommens über
+bestimmte Aspekte des öffentlichen Beschaffungswesens, soweit es die Erbringung
+von Dienstleistungen umfasst) liberalisiert wurden, unterliegen nicht der Kontrolle
+der Einhaltung des Vorrangs der in den regulären Arbeitsmarkt integrierten Arbeitnehmer. Im selben Zeitraum können Qualifikationsanforderungen für Aufenthaltserlaubnisse von weniger als vier Monaten18 und für Personen aufrechterhalten werden,
+die nach Artikel 5 Absatz 1 des Abkommens Dienstleistungen in den vier oben
+genannten Sektoren erbringen.
+Binnen zwei Jahren nach Inkrafttreten des Protokolls zu diesem Abkommen im
+Hinblick auf die Aufnahme der Republik Kroatien als Vertragspartei überprüft der
+Gemischte Ausschuss das Funktionieren der in diesem Absatz festgelegten Übergangsmassnahmen auf der Grundlage eines Berichts, der von jeder Vertragspartei,
+die diese Massnahmen anwendet, ausgearbeitet wird. Nach der Überprüfung, spätestens aber zwei Jahre nach Inkrafttreten des genannten Protokolls kann die Vertragspartei, die die in diesem Absatz genannten Übergangsmassnahmen angewandt und
+dem Gemischten Ausschuss ihre Absicht, diese auch weiterhin anzuwenden, notifiziert hat, die Massnahmen bis Ende des fünften Jahres nach Inkrafttreten des
+Protokolls fortsetzen. Erfolgt keine solche Notifikation, so endet der Übergangszeitraum am Ende des in Unterabsatz 1 definierten Zweijahreszeitraums.
 Am Ende des in diesem Absatz definierten Übergangszeitraums werden alle in
 diesem Absatz genannten Beschränkungen aufgehoben.
 (3) Ab Inkrafttreten dieses Abkommens und bis zum Ende des fünften Jahres behält
@@ -409,38 +469,28 @@ die Schweiz innerhalb ihrer Gesamtkontingente mindestens folgende Anzahl neuer
 Aufenthaltserlaubnisse für Arbeitnehmer und Selbstständige der Europäischen
 Gemeinschaft vor: 15 000 Aufenthaltserlaubnisse pro Jahr mit einer Gültigkeitsdauer von einem Jahr oder mehr, 115 500 Aufenthaltserlaubnisse pro Jahr mit einer
 Gültigkeitsdauer von mehr als vier Monaten und weniger als einem Jahr.
-(3a)15 Nach Inkrafttreten des Protokolls zu diesem Abkommen über die Teilnahme
+17
+
+18
+
+NACE: Verordnung (EWG) Nr. 3037/90 des Rates vom 9. Oktober 1990 betreffend die
+statistische Systematik der Wirtschaftszweige in der Europäischen Gemeinschaft
+(ABl. L 293 vom 24.10.1990, S. 1).
+Arbeitnehmer können im Rahmen der in Absatz 3c genannten Höchstzahlen auch eine
+kurzfristige Aufenthaltserlaubnis für weniger als vier Monate beantragen.
+
+9
+
+0.142.112.681
+
+Migration
+
+(3a)19 Nach Inkrafttreten des Protokolls zu diesem Abkommen über die Teilnahme
 der nachstehend genannten Mitgliedstaaten als Vertragsparteien kann die Schweiz
 bis zum Ablauf des in Absatz 1a genannten Zeitraums im Rahmen ihres Gesamtkontingents für Drittländer den in der Schweiz beschäftigten Arbeitnehmern und Selbstständigen, die Staatsangehörige der Tschechischen Republik, der Republik Estland,
 der Republik Lettland, der Republik Litauen, der Republik Ungarn, der Republik
 Polen, der Republik Slowenien und der Slowakischen Republik sind, jährlich (pro
-rata temporis) gemäss dem nachstehenden Plan eine Mindestanzahl neuer Aufenthaltserlaubnisse16 vorbehalten:
-
-13
-14
-15
-
-16
-
-8
-
-Arbeitnehmer können im Rahmen der in Ab. 3b genannten Höchstzahlen auch eine
-kurzfristige Aufenthaltserlaubnis für weniger als vier Monate beantragen.
-Massnahmen verlängert bis zum 31. Mai 2014 durch Mitteilung der Schweiz vom
-27. Mai 2011 (AS 2011 4127).
-Eingefügt durch Art. 2 Bst. b des Prot. vom 26. Okt. 2004 über die Ausdehnung des Freizügigkeitsabkommens auf die neuen EG-Mitgliedstaaten, von der BVers genehmigt am
-17. Dez. 2004 und in Kraft seit 1. April 2006 (AS 2006 995 979; BBl 2004 5891 6565).
-Diese Erlaubnisse werden zusätzlich zu den in Artikel 10 des Abkommens genannten
-Höchstzahlen gewährt, die Arbeitnehmern und Selbstständigen vorbehalten sind, die
-Staatsangehörige der zum Zeitpunkt der Unterzeichnung des Abkommens (21. Juni 1999)
-vertretenen Mitgliedstaaten oder Staatsangehörige der Republik Zypern oder der Republik
-Malta sind. Sie werden außerdem zusätzlich zu den Erlaubnissen gewährt, die im Rahmen
-bestehender bilateraler Abkommen betreffend Praktikantenaustausch erteilt werden.
-
-0.142.112.681
-
-Freizügigkeit. Abk. mit der EG
-
+rata temporis) gemäss dem nachstehenden Plan eine Mindestanzahl neuer Aufenthaltserlaubnisse20 vorbehalten:
 Bis
 
 Anzahl der Erlaubnisse
@@ -482,13 +532,48 @@ als einem Jahr
 
 22 600
 
-(3b)17 Nach Inkrafttreten des Protokolls zu diesem Abkommen im Hinblick auf die
+(3b)21 Nach Inkrafttreten des Protokolls zu diesem Abkommen im Hinblick auf die
 Aufnahme der Republik Bulgarien und Rumäniens als Vertragsparteien kann die
 Schweiz bis zum Ende des in Absatz 1b genannten Zeitraums im Rahmen ihres
 Gesamtkontingents für Drittländer den in der Schweiz beschäftigten Arbeitnehmern
 und Selbständigen, die Staatsangehörige dieser neuen Mitgliedstaaten sind, jährlich
 (pro rata temporis) gemäss dem nachstehenden Plan eine Mindestanzahl neuer
-Aufenthaltserlaubnisse18 vorbehalten.
+Aufenthaltserlaubnisse22 vorbehalten.
+
+19
+
+20
+
+21
+
+22
+
+10
+
+Eingefügt durch Art. 2 Bst. b des Prot. vom 26. Okt. 2004 über die Ausdehnung des Freizügigkeitsabkommens auf die neuen EG-Mitgliedstaaten, von der BVers genehmigt am
+17. Dez. 2004 und in Kraft seit 1. April 2006 (AS 2006 995 979; BBl 2004 5891 6565).
+Diese Erlaubnisse werden zusätzlich zu den in Artikel 10 des Abkommens genannten
+Höchstzahlen gewährt, die Arbeitnehmern und Selbstständigen vorbehalten sind, die
+Staatsangehörige der zum Zeitpunkt der Unterzeichnung des Abkommens (21. Juni 1999)
+vertretenen Mitgliedstaaten oder Staatsangehörige der Republik Zypern oder der Republik
+Malta sind. Sie werden außerdem zusätzlich zu den Erlaubnissen gewährt, die im Rahmen
+bestehender bilateraler Abkommen betreffend Praktikantenaustausch erteilt werden.
+Eingefügt durch Art. 2 Ziff. 2 des Prot. vom 27. Mai 2008 (Aufnahme von Bulgarien und
+Rumänien infolge ihres Beitritts zur EU), von der BVers genehmigt am 13. Juni 2008 und
+in Kraft seit 1. Juni 2009 (AS 2009 2421 2411, 2012 4479; BBl 2008 2135).
+Diese Erlaubnisse werden zusätzlich zu den in Art. 10 genannten Höchstzahlen gewährt,
+die Arbeitnehmern und Selbständigen vorbehalten sind, die Staatsangehörige der zum
+Zeitpunkt der Unterzeichnung dieses Abk. (21. Juni 1999) vertretenen Mitgliedstaaten
+oder Staatsangehörige der Mitgliedstaaten, die aufgrund des Prot. von 2004
+Vertragsparteien dieses Abk. wurden, sind. Sie werden außerdem zusätzlich zu den
+Erlaubnissen gewährt, die im Rahmen bestehender bilateraler Abk. betreffend
+Praktikantenaustausch zwischen der Schweiz und den neuen Mitgliedstaaten erteilt
+werden.
+
+0.142.112.681
+
+Freizügigkeit. Abk. mit der EG
+
 Bis zum Ende des
 
 Anzahl der Erlaubnisse für einen
@@ -528,44 +613,131 @@ Fünften Jahres
 
 9 090
 
-(4) Ungeachtet des Absatzes 3 vereinbaren die Vertragsparteien folgende Regelung:
-Ist nach Ablauf eines Zeitraums von fünf Jahren und bis 12 Jahre nach Inkrafttreten
-des Abkommens in einem bestimmten Jahr die Zahl der neuen Aufenthaltserlaubnisse einer der Kategorien nach Absatz 1, die Arbeitnehmern und Selbstständigen
-der Europäischen Gemeinschaft erteilt wurden, um 10 % höher als der Durchschnitt
-der drei vorangegangenen Jahre, so kann die Schweiz für das folgende Jahr die Zahl
-17
+(3c)23 Nach Inkrafttreten des Protokolls zu diesem Abkommen im Hinblick auf die
+Aufnahme der Republik Kroatien als Vertragspartei behält die Schweiz bis zum
+Ende des in Absatz 1c genannten Zeitraums im Rahmen ihres Gesamtkontingents für
+Drittländer den in der Schweiz beschäftigten Arbeitnehmern und Selbständigen, die
+Staatsangehörige der Republik Kroatien sind, jährlich (pro rata temporis) gemäss
+dem nachstehenden Plan eine Mindestanzahl neuer Aufenthaltserlaubnisse24 vor:
+Bis Ende des
 
-18
+Anzahl der Erlaubnisse für einen Zeitraum von einem Jahr und mehr
 
-Eingefügt durch Art. 2 Ziff. 2 des Prot. vom 27. Mai 2008 (Aufnahme von Bulgarien und
-Rumänien infolge ihres Beitritts zur EU), von der BVers genehmigt am 13. Juni 2008 und
-in Kraft seit 1. Juni 2009 (AS 2009 2421 2411, 2012 4479; BBl 2008 2135).
-Diese Erlaubnisse werden zusätzlich zu den in Art. 10 genannten Höchstzahlen gewährt,
-die Arbeitnehmern und Selbständigen vorbehalten sind, die Staatsangehörige der zum
-Zeitpunkt der Unterzeichnung dieses Abk. (21. Juni 1999) vertretenen Mitgliedstaaten
-oder Staatsangehörige der Mitgliedstaaten, die aufgrund des Prot. von 2004
-Vertragsparteien dieses Abk. wurden, sind. Sie werden außerdem zusätzlich zu den
-Erlaubnissen gewährt, die im Rahmen bestehender bilateraler Abk. betreffend
-Praktikantenaustausch zwischen der Schweiz und den neuen Mitgliedstaaten erteilt
-werden.
+Anzahl der Erlaubnisse für einen Zeitraum von mehr als vier Monaten und
+weniger als einem Jahr
 
-9
+Ersten Jahres
+
+54
+
+543
+
+Zweiten Jahres
+
+78
+
+748
+
+Dritten Jahres
+
+103
+
+953
+
+Vierten Jahres
+
+133
+
+1158
+
+Fünften Jahres
+
+250
+
+2000
+
+(3d)25 Wenden die Schweiz und/oder Kroatien die in den Absätzen 1c, 2c und 3c
+beschriebenen Massnahmen auf Arbeitnehmer, die in ihrem bzw. seinem Hoheitsgebiet beschäftigt sind, an und kommt es zu ernsthaften Störungen auf ihrem Arbeitsmarkt oder besteht die Gefahr solcher Störungen, notifizieren sie diese Umstände
+
+23
+
+24
+
+25
+
+Eingefügt durch Art. 2 Bst. b des Prot. vom 4. März 2016 (Aufnahme der Republik
+Kroatien infolge ihres Beitritts zur EU), von der BVers genehmigt am 17. Juni 2016 und
+in Kraft seit 1. Jan. 2017 (AS 2016 5251 5233; BBl 2016 2223).
+Diese Erlaubnisse werden zusätzlich zu den in Artikel 10 genannten Höchstzahlen gewährt, die Arbeitnehmern und Selbständigen vorbehalten sind, die Staatsangehörige der
+zum Zeitpunkt der Unterzeichnung dieses Abkommens (21. Juni 1999) vertretenen Mitgliedstaaten oder Staatsangehörige der Mitgliedstaaten, die aufgrund des Protokolls von
+2004 und des Protokolls von 2008 Vertragsparteien dieses Abkommens wurden, sind. Sie
+werden außerdem zusätzlich zu den Erlaubnissen gewährt, die im Rahmen bestehender
+bilateraler Abkommen betreffend den Praktikantenaustausch zwischen der Schweiz und
+dem neuen Mitgliedstaat erteilt werden.
+Eingefügt durch Art. 2 Bst. b des Prot. vom 4. März 2016 (Aufnahme der Republik
+Kroatien infolge ihres Beitritts zur EU), von der BVers genehmigt am 17. Juni 2016 und
+in Kraft seit 1. Jan. 2017 (AS 2016 5251 5233; BBl 2016 2223).
+
+11
 
 0.142.112.681
 
 Migration
 
+vor Ablauf des in Absatz 1c genannten Übergangszeitraums dem Gemeinsamen
+Ausschuss.
+Der Gemischte Ausschuss entscheidet auf der Grundlage dieser Notifikation, ob das
+notifizierende Land die Übergangsmassnahmen weiter anwenden kann. Wenn der
+Ausschuss eine befürwortende Stellungnahme abgibt, kann das notifizierende Land
+die in den Absätzen 1c, 2c und 3c beschriebenen Massnahmen auf Arbeitnehmer,
+die in seinem Hoheitsgebiet beschäftigt sind, bis Ende des siebten Jahres nach Inkrafttreten des genannten Protokolls anwenden. Die jährliche Anzahl der in Absatz 1c genannten Aufenthaltserlaubnisse beläuft sich dann auf:
+Bis Ende des
+
+Anzahl der Erlaubnisse für einen Zeitraum von einem Jahr und mehr
+
+Anzahl der Erlaubnisse für einen Zeitraum von mehr als vier Monaten und
+weniger als einem Jahr
+
+Sechsten Jahres
+
+260
+
+2100
+
+Siebten Jahres
+
+300
+
+2300
+
+(4) Ungeachtet des Absatzes 3 vereinbaren die Vertragsparteien folgende Regelung:
+Ist nach Ablauf eines Zeitraums von fünf Jahren und bis 12 Jahre nach Inkrafttreten
+des Abkommens in einem bestimmten Jahr die Zahl der neuen Aufenthaltserlaubnisse einer der Kategorien nach Absatz 1, die Arbeitnehmern und Selbstständigen
+der Europäischen Gemeinschaft erteilt wurden, um 10 % höher als der Durchschnitt
+der drei vorangegangenen Jahre, so kann die Schweiz für das folgende Jahr die Zahl
 der neuen Aufenthaltserlaubnisse dieser Kategorie für Arbeitnehmer und Selbstständige der Europäischen Gemeinschaft einseitig auf den Durchschnitt der drei vorangegangenen Jahre plus 5 % begrenzen. Im darauffolgenden Jahr kann diese Zahl auf
 die gleiche Höhe begrenzt werden.
 Ungeachtet des Unterabsatzes 1 darf für Arbeitnehmer und Selbstständige der Europäischen Gemeinschaft die Zahl der neuen Aufenthaltserlaubnisse mit einer Gültigkeitsdauer von einem Jahr oder mehr nicht auf weniger als 15 000 pro Jahr bzw. die
 Zahl der Aufenthaltserlaubnisse mit einer Gültigkeitsdauer von mehr als vier Monaten und weniger als einem Jahr nicht auf weniger als 115 500 pro Jahr begrenzt
 werden.
-(4a)19 Nach Ablauf des in Absatz 1a und im vorliegenden Absatz genannten Zeitraums gelten bis zu 12 Jahre nach Inkrafttreten des Abkommens die Bestimmungen
+(4a)26 Nach Ablauf des in Absatz 1a und im vorliegenden Absatz genannten Zeitraums gelten bis zu 12 Jahre nach Inkrafttreten des Abkommens die Bestimmungen
 des Artikels 10 Absatz 4 des Abkommens.
 Bei ernsthaften Störungen auf ihrem Arbeitsmarkt oder bei Gefahr solcher Störungen melden die Schweiz und jeder der neuen Mitgliedstaaten, die Übergangsmassnahmen anwenden, diese Umstände bis zum 31. Mai 2009 dem Gemeinsamen
 Ausschuss. In diesem Fall kann das notifizierende Land die in den Absätzen 1a, 2a
 und 3a beschriebenen Massnahmen auf Arbeitnehmer, die in seinem Hoheitsgebiet
-beschäftigt sind, bis zum 30. April 2011 anwenden.20 Die jährliche Anzahl der in
+
+26
+
+12
+
+Eingefügt durch Art. 2 Bst. b des Prot. vom 26. Okt. 2004 über die Ausdehnung des Freizügigkeitsabkommens auf die neuen EG-Mitgliedstaaten, von der BVers genehmigt am
+17. Dez. 2004 und in Kraft seit 1. April 2006 (AS 2006 995 979; BBl 2004 5891 6565).
+
+0.142.112.681
+
+Freizügigkeit. Abk. mit der EG
+
+beschäftigt sind, bis zum 30. April 2011 anwenden.27 Die jährliche Anzahl der in
 Absatz 1a genannten Aufenthaltserlaubnisse beläuft sich dann auf:
 Bis
 
@@ -590,7 +762,7 @@ als einem Jahr
 
 29 000
 
-(4b)21 Wenn Malta auf seinem Arbeitsmarkt Störungen erleidet oder voraussieht,
+(4b)28 Wenn Malta auf seinem Arbeitsmarkt Störungen erleidet oder voraussieht,
 die eine ernstliche Gefährdung des Lebensstandards oder des Beschäftigungsstandes
 in einem bestimmten Gebiet oder Beruf mit sich bringen können, und beschliesst,
 die Bestimmungen des Anhangs XI Abschnitt 2 «Freizügigkeit» der Beitrittsakte
@@ -598,25 +770,7 @@ anzuwenden, so können die von Malta gegenüber den übrigen EU-Mitgliedstaaten
 ergriffenen Massnahmen auch auf die Schweiz angewandt werden. In diesem Fall
 kann die Schweiz entsprechende Massnahmen gegenüber Malta ergreifen.
 Malta und die Schweiz können bis zum 30. April 2011 auf dieses Verfahren zurückgreifen.
-
-19
-
-20
-21
-
-10
-
-Eingefügt durch Art. 2 Bst. b des Prot. vom 26. Okt. 2004 über die Ausdehnung des Freizügigkeitsabkommens auf die neuen EG-Mitgliedstaaten, von der BVers genehmigt am
-17. Dez. 2004 und in Kraft seit 1. April 2006 (AS 2006 995 979; BBl 2004 5891 6565).
-Verlängert bis zu diesem Datum durch Briefwechsel vom 29. Mai 2009 (AS 2009 3075).
-Eingefügt durch Art. 2 Bst. b des Prot. vom 26. Okt. 2004 über die Ausdehnung des Freizügigkeitsabkommens auf die neuen EG-Mitgliedstaaten, von der BVers genehmigt am
-17. Dez. 2004 und in Kraft seit 1. April 2006 (AS 2006 995 979; BBl 2004 5891 6565).
-
-0.142.112.681
-
-Freizügigkeit. Abk. mit der EG
-
-(4c)22 Nach Ende des in Absatz 1b und in diesem Absatz genannten Zeitraums gilt
+(4c)29 Nach Ende des in Absatz 1b und in diesem Absatz genannten Zeitraums gilt
 bis zu zehn Jahre nach Inkrafttreten des Protokolls zu diesem Abkommen im Hinblick auf die Aufnahme der Republik Bulgarien und Rumäniens als Vertragsparteien
 Artikel 10 Absatz 4 für Staatsangehörige dieser neuen Mitgliedstaaten.
 Bei ernsthaften Störungen auf ihrem Arbeitsmarkt oder bei Gefahr solcher Störungen notifizieren die Schweiz und jeder neue Mitgliedstaat, der Übergangsmassnahmen anwendet, diese Umstände vor Ablauf des in Absatz 2b zweiter Unterabsatz
@@ -646,34 +800,84 @@ Siebenten Jahres
 
 11 664
 
-(5) Die Übergangsbestimmungen der Absätze 1 bis 4, insbesondere die des Absatzes 2 über den Vorrang der in den regulären Arbeitsmarkt integrierten Arbeitnehmer
-und die Kontrolle der Entlohnungs- und Arbeitsbedingungen, gelten nicht für Arbeitnehmer und Selbstständige, die zum Zeitpunkt des Inkrafttretens dieses Abkommens zur Ausübung einer Erwerbstätigkeit im Gebiet der Vertragsparteien
-berechtigt sind. Sie haben insbesondere ein Recht auf geographische und berufliche
-Mobilität. Inhaber einer Aufenthaltserlaubnis mit einer Gültigkeitsdauer von weniger als einem Jahr haben ein Recht auf Erneuerung ihrer Aufenthaltserlaubnis; die
-Ausschöpfung der Höchstzahlen kann ihnen gegenüber nicht geltend gemacht werden. Inhaber einer Aufenthaltserlaubnis mit einer Gültigkeitsdauer von einem Jahr
-oder mehr haben automatisch ein Recht auf Verlängerung ihrer Aufenthaltserlaubnis; diesen Arbeitnehmern und Selbstständigen werden folglich die mit der Freizügigkeit verbundenen Rechte, die in den Grundbestimmungen dieses Abkommens,
-insbesondere in Artikel 7, festgelegt sind, ab Inkrafttreten dieses Abkommens eingeräumt.
-(5a)23 Die Übergangsbestimmungen der Absätze 1a, 2a, 3a, 4a und 4b, insbesondere
-die des Absatzes 2a über den Vorrang der in den regulären Arbeitsmarkt integrierten
-Arbeitnehmer und die Kontrolle der Entlohnungs- und Arbeitsbedingungen, gelten
-nicht für Arbeitnehmer und Selbstständige, die zum Zeitpunkt des Inkrafttretens des
-Protokolls zu diesem Abkommen über die Teilnahme der in jenen Absätzen genannten Mitgliedstaaten als Vertragsparteien zur Ausübung einer Erwerbstätigkeit im
-22
+27
+28
 
-23
+29
 
+Verlängert bis zu diesem Datum durch Briefwechsel vom 29. Mai 2009 (AS 2009 3075).
+Eingefügt durch Art. 2 Bst. b des Prot. vom 26. Okt. 2004 über die Ausdehnung des Freizügigkeitsabkommens auf die neuen EG-Mitgliedstaaten, von der BVers genehmigt am
+17. Dez. 2004 und in Kraft seit 1. April 2006 (AS 2006 995 979; BBl 2004 5891 6565).
 Eingefügt durch Art. 2 Ziff. 2 des Prot. vom 27. Mai 2008 (Aufnahme von Bulgarien und
 Rumänien infolge ihres Beitritts zur EU), von der BVers genehmigt am 13. Juni 2008 und
 in Kraft seit 1. Juni 2009 (AS 2009 2421 2411, 2012 4479; BBl 2008 2135).
-Eingefügt durch Art. 2 Bst. b des Prot. vom 26. Okt. 2004 über die Ausdehnung des Freizügigkeitsabkommens auf die neuen EG-Mitgliedstaaten, von der BVers genehmigt am
-17. Dez. 2004 und in Kraft seit 1. April 2006 (AS 2006 995 979; BBl 2004 5891 6565).
 
-11
+13
 
 0.142.112.681
 
 Migration
 
+(4d)30 Nach Ablauf des in den Absätzen 1c und 3d genannten Zeitraums und bis
+zum Ende des zehnten Jahres nach Inkrafttreten des Protokolls zu diesem Abkommen im Hinblick auf die Aufnahme der Republik Kroatien als Vertragspartei gelten
+folgende Bestimmungen: Liegt in einem bestimmten Jahr die Zahl der Selbstständigen und Arbeitnehmern aus Kroatien erteilten neuen Aufenthaltserlaubnisse in
+einer der in Absatz 1c genannten Kategorien mehr als 10 Prozent über dem Durchschnitt der drei dem Bezugsjahr vorausgegangenen Jahre, so kann die Schweiz für
+das Anwendungsjahr die Zahl neuer Aufenthaltserlaubnisse, die Selbstständigen und
+Arbeitnehmern aus Kroatien für einen Zeitraum von einem Jahr oder länger erteilt
+werden, auf den Durchschnitt der dem Anwendungsjahr vorausgegangenen drei
+Jahre plus 5 Prozent und die Zahl neuer Aufenthaltserlaubnisse für einen Zeitraum
+von mehr als vier Monaten und weniger als einem Jahr auf den Durchschnitt der
+dem Anwendungsjahr vorausgegangenen drei Jahre plus 10 Prozent einseitig beschränken. Dieselben Beschränkungen können auch im auf das Anwendungsjahr
+folgenden Jahr angewandt werden.
+Abweichend von dem vorstehenden Absatz finden folgende Bestimmungen nach
+Ablauf des sechsten und des siebten Bezugsjahres Anwendung: Liegt in einem
+bestimmten Jahr die Zahl der Selbstständigen und Arbeitnehmern aus Kroatien
+erteilten neuen Aufenthaltserlaubnisse in einer der in Absatz 1c genannten Kategorien, mehr als 10 Prozent über dem Durchschnitt des dem Bezugsjahr vorausgegangenen Jahres, so kann die Schweiz für das Anwendungsjahr die Zahl neuer Aufenthaltserlaubnisse, die Selbstständigen und Arbeitnehmern aus Kroatien für einen
+Zeitraum von einem Jahr oder länger erteilt werden, auf den Durchschnitt der dem
+Anwendungsjahr vorausgegangenen drei Jahre plus 5 Prozent und die Zahl neuer
+Aufenthaltserlaubnisse für einen Zeitraum von mehr als vier Monaten und weniger
+als einem Jahr auf den Durchschnitt der dem Anwendungsjahr vorausgegangenen
+drei Jahre plus 10 Prozent einseitig beschränken. Dieselben Beschränkungen können
+auch im auf das Anwendungsjahr folgenden Jahr angewandt werden.
+(4e)31 Für die Zwecke der Anwendung von Absatz 4d gelten folgende Definitionen:
+1.
+
+Als ‹Bezugsjahr› wird ein gegebenes Jahr, gerechnet ab dem ersten Tag des
+Monats, in dem das Protokoll in Kraft tritt, bezeichnet.
+
+2.
+
+Als ‹Anwendungsjahr› wird das auf das Bezugsjahr folgende Jahr bezeichnet.
+
+(5) Die Übergangsbestimmungen der Absätze 1 bis 4, insbesondere die des Absatzes 2 über den Vorrang der in den regulären Arbeitsmarkt integrierten Arbeitnehmer
+und die Kontrolle der Entlohnungs- und Arbeitsbedingungen, gelten nicht für Arbeitnehmer und Selbstständige, die zum Zeitpunkt des Inkrafttretens dieses Abkommens zur Ausübung einer Erwerbstätigkeit im Gebiet der Vertragsparteien
+berechtigt sind. Sie haben insbesondere ein Recht auf geographische und berufliche
+30
+
+31
+
+14
+
+Eingefügt durch Art. 2 Bst. b des Prot. vom 4. März 2016 (Aufnahme der Republik
+Kroatien infolge ihres Beitritts zur EU), von der BVers genehmigt am 17. Juni 2016 und
+in Kraft seit 1. Jan. 2017 (AS 2016 5251 5233; BBl 2016 2223).
+Eingefügt durch Art. 2 Bst. b des Prot. vom 4. März 2016 (Aufnahme der Republik
+Kroatien infolge ihres Beitritts zur EU), von der BVers genehmigt am 17. Juni 2016 und
+in Kraft seit 1. Jan. 2017 (AS 2016 5251 5233; BBl 2016 2223).
+
+Freizügigkeit. Abk. mit der EG
+
+0.142.112.681
+
+Mobilität. Inhaber einer Aufenthaltserlaubnis mit einer Gültigkeitsdauer von weniger als einem Jahr haben ein Recht auf Erneuerung ihrer Aufenthaltserlaubnis; die
+Ausschöpfung der Höchstzahlen kann ihnen gegenüber nicht geltend gemacht werden. Inhaber einer Aufenthaltserlaubnis mit einer Gültigkeitsdauer von einem Jahr
+oder mehr haben automatisch ein Recht auf Verlängerung ihrer Aufenthaltserlaubnis; diesen Arbeitnehmern und Selbstständigen werden folglich die mit der Freizügigkeit verbundenen Rechte, die in den Grundbestimmungen dieses Abkommens,
+insbesondere in Artikel 7, festgelegt sind, ab Inkrafttreten dieses Abkommens eingeräumt.
+(5a)32 Die Übergangsbestimmungen der Absätze 1a, 2a, 3a, 4a und 4b, insbesondere
+die des Absatzes 2a über den Vorrang der in den regulären Arbeitsmarkt integrierten
+Arbeitnehmer und die Kontrolle der Entlohnungs- und Arbeitsbedingungen, gelten
+nicht für Arbeitnehmer und Selbstständige, die zum Zeitpunkt des Inkrafttretens des
+Protokolls zu diesem Abkommen über die Teilnahme der in jenen Absätzen genannten Mitgliedstaaten als Vertragsparteien zur Ausübung einer Erwerbstätigkeit im
 Gebiet der Vertragsparteien berechtigt sind. Sie haben insbesondere ein Recht auf
 geografische und berufliche Mobilität.
 Inhaber einer Aufenthaltserlaubnis mit einer Gültigkeitsdauer von weniger als einem
@@ -682,7 +886,7 @@ Inhaber einer Aufenthaltserlaubnis mit einer Gültigkeitsdauer von einem Jahr od
 mehr haben automatisch ein Recht auf Verlängerung ihrer Aufenthaltserlaubnis.
 Diesen Arbeitnehmern und Selbstständigen werden folglich die mit der Freizügigkeit verbundenen Rechte, die in den Grundbestimmungen dieses Abkommens,
 insbesondere in Artikel 7, festgelegt sind, ab Inkrafttreten dieses Abkommens eingeräumt.
-(5b)24 Die Übergangsbestimmungen der Absätze 1b, 2b, 3b, und 4c, insbesondere
+(5b)33 Die Übergangsbestimmungen der Absätze 1b, 2b, 3b, und 4c, insbesondere
 die des Absatzes 2b über den Vorrang der in den regulären Arbeitsmarkt integrierten
 Arbeitnehmer und die Kontrolle der Entlohnungs- und Arbeitsbedingungen, gelten
 nicht für Arbeitnehmer und Selbständige, die zum Zeitpunkt des Inkrafttretens des
@@ -690,6 +894,34 @@ Protokolls zu diesem Abkommen im Hinblick auf die Aufnahme der Republik
 Bulgarien und Rumäniens als Vertragsparteien zur Ausübung einer Erwerbstätigkeit
 im Gebiet der Vertragsparteien berechtigt sind. Sie haben insbesondere ein Recht
 auf berufliche und geografische Mobilität.
+Inhaber einer Aufenthaltserlaubnis mit einer Gültigkeitsdauer von weniger als einem
+Jahr haben Anspruch auf Erneuerung ihrer Aufenthaltserlaubnis, wobei die Ausschöpfung der Höchstzahlen ihnen gegenüber nicht geltend gemacht werden kann.
+Inhaber einer Aufenthaltserlaubnis mit einer Gültigkeitsdauer von einem Jahr oder
+mehr haben automatisch Anspruch auf Verlängerung ihrer Aufenthaltserlaubnis.
+Diesen Arbeitnehmern und Selbständigen werden folglich die mit der Freizügigkeit
+32
+
+33
+
+Eingefügt durch Art. 2 Bst. b des Prot. vom 26. Okt. 2004 über die Ausdehnung des Freizügigkeitsabkommens auf die neuen EG-Mitgliedstaaten, von der BVers genehmigt am
+17. Dez. 2004 und in Kraft seit 1. April 2006 (AS 2006 995 979; BBl 2004 5891 6565).
+Eingefügt durch Art. 2 Ziff. 2 des Prot. vom 27. Mai 2008 (Aufnahme von Bulgarien und
+Rumänien infolge ihres Beitritts zur EU), von der BVers genehmigt am 13. Juni 2008 und
+in Kraft seit 1. Juni 2009 (AS 2009 2421 2411, 2012 4479; BBl 2008 2135).
+
+15
+
+0.142.112.681
+
+Migration
+
+verbundenen Rechte, die in den Grundbestimmungen dieses Abkommens, insbesondere in Artikel 7, festgelegt sind, ab Inkrafttreten des genannten Protokolls eingeräumt.
+(5c)34 Die Übergangsbestimmungen nach den Absätzen 1c, 2c, 3c und 4d, insbesondere die nach Absatz 2c über den Vorrang der in den regulären Arbeitsmarkt
+integrierten Arbeitnehmer und die Kontrolle der Entlohnungs- und Arbeitsbedingungen, gelten nicht für Arbeitnehmer und Selbständige, die zum Zeitpunkt des
+Inkrafttretens des Protokolls zu diesem Abkommen im Hinblick auf die Aufnahme
+der Republik Kroatien als Vertragspartei, zur Ausübung einer Erwerbstätigkeit im
+Gebiet der Vertragsparteien berechtigt sind. Sie haben insbesondere ein Recht auf
+berufliche und geografische Mobilität.
 Inhaber einer Aufenthaltserlaubnis mit einer Gültigkeitsdauer von weniger als einem
 Jahr haben Anspruch auf Erneuerung ihrer Aufenthaltserlaubnis, wobei die Ausschöpfung der Höchstzahlen ihnen gegenüber nicht geltend gemacht werden kann.
 Inhaber einer Aufenthaltserlaubnis mit einer Gültigkeitsdauer von einem Jahr oder
@@ -708,23 +940,24 @@ Behandlung von Beschwerden
 
 (1) Die unter dieses Abkommen fallenden Personen haben das Recht, hinsichtlich
 der Anwendung der Bestimmungen dieses Abkommens bei den zuständigen Behörden Beschwerde einzulegen.
-24
-
-12
-
-Eingefügt durch Art. 2 Ziff. 2 des Prot. vom 27. Mai 2008 (Aufnahme von Bulgarien und
-Rumänien infolge ihres Beitritts zur EU), von der BVers genehmigt am 13. Juni 2008 und
-in Kraft seit 1. Juni 2009 (AS 2009 2421 2411, 2012 4479; BBl 2008 2135).
-
-Freizügigkeit. Abk. mit der EG
-
-0.142.112.681
-
 (2) Die Beschwerden müssen innerhalb einer angemessenen Frist behandelt werden.
 (3) Die unter dieses Abkommen fallenden Personen erhalten die Möglichkeit, gegen
 die Entscheidungen über Beschwerden oder das Nichtergehen einer Entscheidung
 innerhalb einer angemessenen Frist bei dem zuständigen nationalen Gericht Berufung einzulegen.
+
+34
+
+16
+
+Eingefügt durch Art. 2 Bst. b des Prot. vom 4. März 2016 (Aufnahme der Republik
+Kroatien infolge ihres Beitritts zur EU), von der BVers genehmigt am 17. Juni 2016 und
+in Kraft seit 1. Jan. 2017 (AS 2016 5251 5233; BBl 2016 2223).
+
+Freizügigkeit. Abk. mit der EG
+
 Art. 12
+
+0.142.112.681
 
 Günstigere Bestimmungen
 
@@ -762,18 +995,19 @@ Absatz 2 gestellt wurde.
 die Verfahren zur Einberufung der Sitzungen, zur Ernennung des Vorsitzenden und
 zur Festlegung von dessen Mandat enthält.
 (6) Der Gemischte Ausschuss kann die Einsetzung von Arbeitsgruppen oder Sachverständigengruppen beschliessen, die ihn bei der Erfüllung seiner Aufgaben unterstützen.
-13
-
-0.142.112.681
 Art. 15
-
-Migration
 
 Anhänge und Protokolle
 
 Die Anhänge und Protokolle sind Bestandteile dieses Abkommens. Die Erklärungen
 sind in der Schlussakte enthalten.
+
+17
+
+0.142.112.681
 Art. 16
+
+Migration
 
 Bezugnahme auf das Gemeinschaftsrecht
 
@@ -809,18 +1043,18 @@ Streitbeilegung
 (2) Der Gemischte Ausschuss kann die Streitigkeit beilegen. Dem Gemischten Ausschuss werden alle zweckdienlichen Informationen für eine eingehende Prüfung der
 Angelegenheit im Hinblick auf eine annehmbare Lösung zur Verfügung gestellt. Zu
 diesem Zweck prüft der Gemischte Ausschuss alle Möglichkeiten zur Aufrechterhaltung des ordnungsgemässen Funktionierens dieses Abkommens.
-
-14
-
-Freizügigkeit. Abk. mit der EG
-
 Art. 20
-
-0.142.112.681
 
 Beziehung zu bilateralen Abkommen über die soziale Sicherheit
 
 Sofern in Anhang II nichts Gegenteiliges bestimmt ist, werden die bilateralen Abkommen über die soziale Sicherheit zwischen der Schweiz und den Mitgliedstaaten
+
+18
+
+Freizügigkeit. Abk. mit der EG
+
+0.142.112.681
+
 der Europäischen Gemeinschaft mit Inkrafttreten dieses Abkommens insoweit ausgesetzt, als in diesem Abkommen derselbe Sachbereich geregelt wird.
 Art. 21
 
@@ -852,19 +1086,19 @@ Erworbene Ansprüche
 Im Falle der Kündigung oder der Nichtverlängerung des Abkommens bleiben die
 erworbenen Ansprüche von Einzelnen unberührt. Die Vertragsparteien treffen im
 gegenseitigen Einvernehmen eine Regelung für die Anwartschaften.
-
-15
-
-0.142.112.681
 Art. 24
-
-Migration
 
 Räumlicher Geltungsbereich
 
 Dieses Abkommen gilt für das Hoheitsgebiet der Schweiz einerseits und die Gebiete, in denen der Vertrag zur Gründung der Europäischen Gemeinschaft Anwendung
 findet, und nach Massgabe jenes Vertrags andererseits.
+
+19
+
+0.142.112.681
 Art. 25
+
+Migration
 
 Inkrafttreten und Geltungsdauer
 
@@ -876,48 +1110,50 @@ Abkommen über die Freizügigkeit,
 
 –
 
-Abkommen über den Luftverkehr25,
+Abkommen über den Luftverkehr35,
 
 –
 
-Abkommen über den Güter- und Personenverkehr auf Schiene und Strasse26,
+Abkommen über den Güter- und Personenverkehr auf Schiene und Strasse36,
 
 –
 
-Abkommen über den Handel mit landwirtschaftlichen Erzeugnissen27,
+Abkommen über den Handel mit landwirtschaftlichen Erzeugnissen37,
 
 –
 
-Abkommen über die gegenseitige Anerkennung von Konformitätsbewertungen28,
+Abkommen über die gegenseitige Anerkennung von Konformitätsbewertungen38,
 
 –
 
-Abkommen über bestimmte Aspekte des öffentlichen Beschaffungswesens29,
+Abkommen über bestimmte Aspekte des öffentlichen Beschaffungswesens39,
 
 –
 
-Abkommen über die wissenschaftliche und technologische Zusammenarbeit30.
+Abkommen über die wissenschaftliche und technologische Zusammenarbeit40.
 
 (2) Dieses Abkommen wird für eine anfängliche Dauer von sieben Jahren geschlossen. Es verlängert sich für unbestimmte Zeit, sofern die Gemeinschaft oder die
 Schweiz der anderen Vertragspartei vor Ablauf der anfänglichen Geltungsdauer
 nichts Gegenteiliges notifiziert. Im Falle einer solchen Notifikation findet Absatz 4
-Anwendung31.
+Anwendung41.
 (3) Die Europäische Gemeinschaft oder die Schweiz kann dieses Abkommen durch
 Notifikation gegenüber der anderen Vertragspartei kündigen. Im Falle einer solchen
 Notifikation findet Absatz 4 Anwendung.
 (4) Die in Absatz 1 aufgeführten sieben Abkommen treten sechs Monate nach
 Erhalt der Notifikation über die Nichtverlängerung gemäss Absatz 2 oder über die
 Kündigung gemäss Absatz 3 ausser Kraft.
+Geschehen zu Luxemburg am einundzwanzigsten Juni neunzehnhundertneunundneunzig in zweifacher Ausfertigung in dänischer, deutscher, englischer, finnischer,
+französischer, griechischer, italienischer, niederländischer, portugiesischer, spanischer und schwedischer Sprache, wobei jeder dieser Wortlaute gleichermassen verbindlich ist.
+(Es folgen die Unterschriften)
+35
+36
+37
+38
+39
+40
+41
 
-25
-26
-27
-28
-29
-30
-31
-
-16
+20
 
 SR 0.748.127.192.68
 SR 0.740.72
@@ -931,18 +1167,7 @@ Dieses Abk. ist für eine unbestimmte Zeit verlängert (siehe Art. 1 des BB vom
 Freizügigkeit. Abk. mit der EG
 
 0.142.112.681
-
-Geschehen zu Luxemburg am einundzwanzigsten Juni neunzehnhundertneunundneunzig in zweifacher Ausfertigung in dänischer, deutscher, englischer, finnischer,
-französischer, griechischer, italienischer, niederländischer, portugiesischer, spanischer und schwedischer Sprache, wobei jeder dieser Wortlaute gleichermassen verbindlich ist.
-(Es folgen die Unterschriften)
-
-17
-
-0.142.112.681
-
-Migration
-
-Anhang I32
+Anhang I42
 
 Freizügigkeit
 I. Allgemeine Bestimmungen
@@ -972,21 +1197,22 @@ und Kapitel VII dieses Anhangs geltenden Bestimmungen haben die Staatsangehörig
 Hoheitsgebiet der anderen Vertragspartei aufzuhalten und dort eine Erwerbstätigkeit
 auszuüben. Zum Nachweis dieses Rechts wird eine Aufenthaltserlaubnis erteilt oder
 eine Sonderbescheinigung für Grenzgänger ausgestellt.
-
-32
-
-18
+42
 
 Bereinigt durch Art. 2 Bst. c und 5 des Prot. vom 26. Okt. 2004 über die Ausdehnung des
 Freizügigkeitsabkommens auf die neuen EG-Mitgliedstaaten, von der BVers genehmigt
 am 17. Dez. 2004 (AS 2006 995 979; BBl 2004 5891 6565) und Art . 2 Ziff. 3 des Prot.
 vom 27. Mai 2008 (Aufnahme von Bulgarien und Rumänien infolge ihres Beitritts zur
-EU), von der BVers genehmigt am 13. Juni 2008 und in Kraft seit 1. Juni 2009
-(AS 2009 2421 2411, 2012 4479; BBl 2008 2135).
+EU), von der BVers genehmigt am 13. Juni 2008 (AS 2009 2421 2411, 2012 4479;
+BBl 2008 2135) und Art. 2 Bst. c und 3 des Prot. vom 4. März 2016 (Aufnahme der
+Republik Kroatien infolge ihres Beitritts zur EU), von der BVers genehmigt am
+17. Juni 2016 und in Kraft seit 1. Jan. 2017 (AS 2016 5251 5233; BBl 2016 2223).
 
-Freizügigkeit. Abk. mit der EG
+21
 
 0.142.112.681
+
+Migration
 
 Die Staatsangehörigen der Vertragsparteien haben ferner das Recht, sich in das
 Hoheitsgebiet einer anderen Vertragspartei zu begeben oder nach Beendigung eines
@@ -1033,11 +1259,11 @@ im Fall von Studierenden der Ehegatte und die unterhaltsberechtigten Kinder.
 Die Vertragsparteien begünstigen die Aufnahme aller nicht unter den Buchstaben a,
 b und c genannten Familienangehörigen, denen der Staatsangehörige einer Vertrags-
 
-19
+22
+
+Freizügigkeit. Abk. mit der EG
 
 0.142.112.681
-
-Migration
 
 partei Unterhalt gewährt oder mit denen er im Herkunftsland in einer häuslichen
 Gemeinschaft lebt.
@@ -1075,29 +1301,29 @@ Verbleiberecht
 nach Beendigung ihrer Erwerbstätigkeit ein Recht auf Verbleib im Hoheitsgebiet der
 anderen Vertragspartei.
 (2) Gemäss Artikel 16 dieses Abkommens wird auf die Verordnung (EWG)
-Nr. 1251/70 (ABl. Nr. L 142, 1970, S. 24)33 und auf die Richtlinie 75/34/EWG
-(ABl. Nr. L 14, 1975, S. 10)34 Bezug genommen.
+Nr. 1251/70 (ABl. Nr. L 142, 1970, S. 24)43 und auf die Richtlinie 75/34/EWG
+(ABl. Nr. L 14, 1975, S. 10)44 Bezug genommen.
 Art. 5
 
 Öffentliche Ordnung
 
 (1) Die auf Grund dieses Abkommens eingeräumten Rechte dürfen nur durch Massnahmen, die aus Gründen der öffentlichen Ordnung, Sicherheit und Gesundheit
 gerechtfertigt sind, eingeschränkt werden.
-33
-34
-
-20
+43
+44
 
 In der zum Zeitpunkt der Unterzeichnung dieses Abk. geltenden Fassung.
 In der zum Zeitpunkt der Unterzeichnung dieses Abk. geltenden Fassung.
 
-Freizügigkeit. Abk. mit der EG
+23
 
 0.142.112.681
 
+Migration
+
 (2) Gemäss Artikel 16 dieses Abkommens wird auf die Richtlinien 64/221/EWG
-(ABl. Nr. 56, 1964, S. 850)35, 72/194/EWG (ABL. Nr. L 121, 1972, S. 32)36 und
-75/35/EWG (ABl. Nr. L 14, 1975, S. 10)37 Bezug genommen.
+(ABl. Nr. 56, 1964, S. 850)45, 72/194/EWG (ABL. Nr. L 121, 1972, S. 32)46 und
+75/35/EWG (ABl. Nr. L 14, 1975, S. 10)47 Bezug genommen.
 
 II. Arbeitnehmer
 Art. 6
@@ -1136,20 +1362,21 @@ arbeitslos geworden ist, sofern letzteres vom zuständigen Arbeitsamt ordnungsge
 (7) Die Erledigung der Formalitäten für die Erteilung der Aufenthaltserlaubnis darf
 die fristgerechte Erfüllung der von den Antragstellern geschlossenen Arbeitsverträge
 nicht behindern.
-35
-36
-37
+45
+46
+47
+
+24
 
 In der zum Zeitpunkt der Unterzeichnung dieses Abk. geltenden Fassung.
 In der zum Zeitpunkt der Unterzeichnung dieses Abk. geltenden Fassung.
 In der zum Zeitpunkt der Unterzeichnung dieses Abk. geltenden Fassung.
 
-21
+Freizügigkeit. Abk. mit der EG
 
-0.142.112.681
 Art. 7
 
-Migration
+0.142.112.681
 
 Abhängig beschäftigte Grenzgänger
 
@@ -1189,11 +1416,11 @@ Entlohnung und alle übrigen Arbeits- und Kündigungsbedingungen sind von Rechts
 wegen insoweit nichtig, als sie für ausländische Arbeitnehmer, die Staatsangehörige
 der Vertragsparteien sind, diskriminierende Bedingungen vorsehen oder zulassen.
 
-22
-
-Freizügigkeit. Abk. mit der EG
+25
 
 0.142.112.681
+
+Migration
 
 (5) Ein Arbeitnehmer, der die Staatsangehörigkeit einer Vertragspartei besitzt und
 im Hoheitsgebiet der anderen Vertragspartei beschäftigt ist, hat Anspruch auf gleiche Behandlung hinsichtlich der Zugehörigkeit zu Gewerkschaften und der Ausübung gewerkschaftlicher Rechte, einschliesslich des Wahlrechts und des Zugangs
@@ -1231,11 +1458,11 @@ Art. 12
 Aufenthaltsregelung
 
 (1) Ein Staatsangehöriger einer Vertragspartei, der sich zwecks Ausübung einer
-selbstständigen Erwerbstätigkeit im Hoheitsgebiet einer anderen Vertragspartei nie23
+selbstständigen Erwerbstätigkeit im Hoheitsgebiet einer anderen Vertragspartei nie26
+
+Freizügigkeit. Abk. mit der EG
 
 0.142.112.681
-
-Migration
 
 derlassen will (im Folgenden «Selbstständiger» genannt), erhält eine Aufenthaltserlaubnis mit einer Gültigkeitsdauer von mindestens fünf Jahren, gerechnet ab dem
 Zeitpunkt der Erteilung, sofern er den zuständigen nationalen Behörden nachweist,
@@ -1283,13 +1510,12 @@ gesamten Hoheitsgebiet des Aufnahmestaates.
 (2) Die berufliche Mobilität umfasst den Wechsel des Berufs und den Übergang von
 einer selbstständigen zu einer unselbstständigen Erwerbstätigkeit. Die geographische
 Mobilität umfasst den Wechsel des Arbeits- und des Aufenthaltsortes.
-24
-
-Freizügigkeit. Abk. mit der EG
-
-Art. 15
+27
 
 0.142.112.681
+Art. 15
+
+Migration
 
 Gleichbehandlung
 
@@ -1331,11 +1557,11 @@ Mitgliedstaats der Europäischen Gemeinschaft oder nach schweizerischem Recht
 gegründet wurden und ihren satzungsmässigen Sitz, ihre Hauptverwaltung oder ihre
 Hauptniederlassung im Gebiet einer Vertragspartei haben.
 
-25
+28
+
+Freizügigkeit. Abk. mit der EG
 
 0.142.112.681
-
-Migration
 
 Art. 19
 Der Dienstleistungserbringer, der zur Erbringung von Dienstleistungen berechtigt ist
@@ -1357,7 +1583,7 @@ beziehungsweise des betreffenden Mitgliedstaates der Europäischen Gemeinschaft.
 den Personen nach Artikel 17 Buchstabe b dieses Anhangs nur Folgendes verlangen:
 a)
 
-den Ausweis, mit dem er in ihr Hoheitsgebiet eingereist sind,
+den Ausweis, mit dem sie in ihr Hoheitsgebiet eingereist sind;
 
 b)
 
@@ -1376,14 +1602,14 @@ ausgenommen sind die Tätigkeiten, die auch nur gelegentlich die Ausübung hohei
 (2) Die Artikel 17 und 19 dieses Anhangs sowie die auf Grund dieser Artikel getroffenen Massnahmen lassen die Rechts- und Verwaltungsvorschriften über die
 Arbeits- und Beschäftigungsbedingungen für die im Rahmen der Erbringung von
 Dienstleistungen entsandten Arbeitnehmer unberührt. Gemäss Artikel 16 dieses
-26
-
-Freizügigkeit. Abk. mit der EG
+29
 
 0.142.112.681
 
+Migration
+
 Abkommens wird auf die Richtlinie 96/71/EG vom 16. Dezember 1996 (ABl.
-Nr. L 18, 1997, S. 1)38 über die Entsendung von Arbeitnehmern im Rahmen der
+Nr. L 18, 1997, S. 1)48 über die Entsendung von Arbeitnehmern im Rahmen der
 Erbringung von Dienstleistungen Bezug genommen.
 (3) Artikel 17 Buchstabe a und Artikel 19 dieses Anhangs lassen die zum Zeitpunkt
 des Inkrafttretens dieses Abkommens bestehenden Rechts- und Verwaltungsvorschriften jeder Vertragspartei in folgenden Bereichen unberührt:
@@ -1420,8 +1646,10 @@ Erwerbstätigkeit im Aufenthaltsstaat ausübt und dort kein Aufenthaltsrecht auf
 Grund anderer Bestimmungen dieses Abkommens hat, erhält eine Aufenthaltserlaubnis mit einer Gültigkeitsdauer von mindestens fünf Jahren, sofern sie den zuständigen nationalen Behörden den Nachweis dafür erbringt, dass sie für sich selbst
 und ihre Familienangehörigen über
 
-38
-39
+48
+49
+
+30
 
 a)
 
@@ -1429,17 +1657,15 @@ ausreichende finanzielle Mittel verfügt, so dass sie während ihres Aufenthalts
 
 b)
 
-einen Krankenversicherungsschutz verfügt, der sämtliche Risiken abdeckt39.
+einen Krankenversicherungsschutz verfügt, der sämtliche Risiken abdeckt49.
 
 In der zum Zeitpunkt der Unterzeichnung dieses Abk. geltenden Fassung.
 In der Schweiz muss die Krankenversicherung für Personen, die ihren Wohnsitz nicht
 dort wählen, auch Leistungen bei Unfall und Mutterschaft abdecken.
 
-27
+Freizügigkeit. Abk. mit der EG
 
 0.142.112.681
-
-Migration
 
 Die Vertragsparteien können, wenn sie dies für erforderlich erachten, nach Ablauf
 der beiden ersten Jahre des Aufenthalts eine Erneuerung der Aufenthaltserlaubnis
@@ -1479,14 +1705,14 @@ erteilt hat.
 (8) Das Aufenthaltsrecht besteht so lange, wie die Berechtigten die Bedingungen
 des Absatzes 1 erfüllen.
 
-28
-
-Freizügigkeit. Abk. mit der EG
+31
 
 0.142.112.681
 
+Migration
+
 VI. Erwerb von Immobilien
-Art. 2540
+Art. 2550
 (1) Der Staatsangehörige einer Vertragspartei, der ein Aufenthaltsrecht hat und
 seinen Hauptwohnsitz im Aufnahmestaat nimmt, hat hinsichtlich des Erwerbs von
 Immobilien die gleichen Rechte wie die Inländer. Er kann unabhängig von der
@@ -1523,26 +1749,26 @@ Aufenthaltsregelung für Arbeitnehmer
 
 (1) Die Aufenthaltserlaubnis eines Arbeitnehmers, der einen Arbeitsvertrag mit
 einer Laufzeit von weniger als einem Jahr hat, wird bis zu einer Gesamtdauer von
-weniger als 12 Monaten verlängert, sofern der Arbeitnehmer den zuständigen natio40
+50
+
+32
 
 Siehe Übergangsmassnahmen für den Erwerb von Grundstücken und Zweitwohnungen
-am Ende dieses Anhangs und im Anhang 1 des Prot. vom 27. Mai 2008 (AS 2009 2421;
-BBl 2008 2135).
+am Ende dieses Anhangs, im Anhang 1 des Prot. vom 27. Mai 2008 (AS 2009 2421;
+BBl 2008 2135) und im Anhang 1 des Prot. vom 4. März 2016 (AS 2016 5251 5233;
+BBl 2016 2223).
 
-29
+Freizügigkeit. Abk. mit der EG
 
 0.142.112.681
 
-Migration
-
-nalen Behörden nachweist, dass er eine Erwerbstätigkeit ausüben kann. Eine neue
+weniger als 12 Monaten verlängert, sofern der Arbeitnehmer den zuständigen nationalen Behörden nachweist, dass er eine Erwerbstätigkeit ausüben kann. Eine neue
 Aufenthaltserlaubnis wird erteilt, sofern der Arbeitnehmer nachweist, dass er eine
 Erwerbstätigkeit ausüben kann und die Höchstzahlen nach Artikel 10 dieses Abkommens nicht erreicht sind. Es besteht keine Verpflichtung gemäss Artikel 24
 dieses Anhangs, das Land zwischen zwei Arbeitsverhältnissen zu verlassen.
-(2) Während des in Artikel 10 Absätze 2, 2a, 2b, 4a, 4b und 4c dieses Abkommens
-genannten Zeitraums kann eine Vertragspartei für die Erteilung einer Aufenthaltserlaubnis die Vorlage eines schriftlichen Arbeitsvertrags oder einer Einstellungszusage verlangen.
+(2) Während des in Artikel 10 Absätze 2b, 2c, 4c und 4d dieses Abkommens genannten Zeitraums kann eine Vertragspartei für die Erteilung einer Aufenthaltserlaubnis die Vorlage eines schriftlichen Arbeitsvertrags oder einer Einstellungszusage verlangen.
 (3) a) Die Personen, die zuvor im Hoheitsgebiet des Aufnahmestaates befristete
-Arbeitsverhältnisse während mindestens 30 Monaten innehatten, haben automatisch das Recht, ein unbefristetes Arbeitsverhältnis einzugehen.41 Eine
+Arbeitsverhältnisse während mindestens 30 Monaten innehatten, haben automatisch das Recht, ein unbefristetes Arbeitsverhältnis einzugehen.51 Eine
 etwaige Ausschöpfung der garantierten Anzahl Aufenthaltserlaubnisse kann
 ihnen gegenüber nicht geltend gemacht werden.
 b)
@@ -1571,18 +1797,18 @@ Aufenthaltserlaubnis mit einer Gültigkeitsdauer von mindestens einem Jahr inneh
 seiner Ausreise ein Anrecht auf bevorrechtigten Zugang innerhalb der für seine
 Aufenthaltserlaubnis geltenden Quote, sofern er nachweist, dass er eine Erwerbstätigkeit ausüben kann.
 (2) Ein Grenzgänger hat innerhalb von sechs Jahren nach Beendigung seiner vorherigen ununterbrochenen Erwerbstätigkeit von drei Jahren ein Anrecht auf eine
-neue Sonderbescheinigung vorbehaltlich einer Kontrolle der Entlohnungs- und
-41
-
-30
+51
 
 Sie unterliegen weder dem Vorrang der inländischen Erwerbstätigen noch der Kontrolle
 der Einhaltung der branchen- und ortsüblichen Arbeits- und Entlohnungsbedingungen.
 
-Freizügigkeit. Abk. mit der EG
+33
 
 0.142.112.681
 
+Migration
+
+neue Sonderbescheinigung vorbehaltlich einer Kontrolle der Entlohnungs- und
 Arbeitsbedingungen, wenn es sich um einen Arbeitnehmer handelt, während der
 ersten beiden Jahre nach Inkrafttreten dieses Abkommens, sofern er den zuständigen
 nationalen Behörden nachweist, dass er eine Erwerbstätigkeit ausüben kann.
@@ -1624,13 +1850,13 @@ kleinen Grenzverkehr festgelegten Gebiete.
 eine Erwerbstätigkeit im Grenzgebiet der Schweiz oder ihrer Nachbarstaaten ausüben will, erhält im Voraus eine Sonderbescheinigung mit einer Gültigkeitsdauer von
 sechs Monaten. Er erhält eine Sonderbescheinigung mit einer Gültigkeitsdauer von
 mindestens fünf Jahren, sofern er vor Ablauf des Sechsmonatszeitraums den zuständigen nationalen Behörden nachweist, dass er eine selbstständige Erwerbstätigkeit
-ausübt. Dieser Sechsmonatszeitraum kann bei Bedarf um höchstens zwei Monate
-31
+34
+
+Freizügigkeit. Abk. mit der EG
 
 0.142.112.681
 
-Migration
-
+ausübt. Dieser Sechsmonatszeitraum kann bei Bedarf um höchstens zwei Monate
 verlängert werden, wenn echte Aussichten auf die Erbringung dieses Nachweises
 bestehen.
 (3) Die Sonderbescheinigung gilt für das gesamte Grenzgebiet des Staates, der sie
@@ -1671,13 +1897,13 @@ Vertretung haben, beibehalten.
 b. Die Tschechische Republik kann die Bestimmungen des Aussenhandelsgesetzes
 Nr. 219/1995 Sb. (geänderte Fassung), des Gesetzes Nr. 229/1991 Sb. zur Regelung
 von Eigentumsverhältnissen von Ackerland und sonstigen landwirtschaftlichen
-Flächen und des Gesetzes Nr. 95/1999 Sb. über die Bedingungen für die Übertra32
-
-Freizügigkeit. Abk. mit der EG
+35
 
 0.142.112.681
 
-gung landwirtschaftlicher Flächen und Wälder vom Staatseigentum in das Eigentum
+Migration
+
+Flächen und des Gesetzes Nr. 95/1999 Sb. über die Bedingungen für die Übertragung landwirtschaftlicher Flächen und Wälder vom Staatseigentum in das Eigentum
 anderer Stellen hinsichtlich des Erwerbs landwirtschaftlicher Flächen und Wälder
 durch Schweizer Staatsangehörige und durch Gesellschaften, die nach Schweizer
 Recht gegründet wurden und in der Tschechischen Republik weder niedergelassen
@@ -1711,13 +1937,13 @@ von Immobilien und die Änderungen zum Bodenreformgesetz verabschiedet.
 b. Schweizer Staatsangehörige, die sich in Estland als selbstständige Landwirte
 niederlassen und dort ihren Wohnsitz nehmen wollen und seit mindestens drei
 Jahren ununterbrochen einen rechtmässigen Wohnsitz in Estland hatten und in der
-Landwirtschaft tätig waren, dürfen weder den Bestimmungen des Buchstaben a noch
-33
+36
+
+Freizügigkeit. Abk. mit der EG
 
 0.142.112.681
 
-Migration
-
+Landwirtschaft tätig waren, dürfen weder den Bestimmungen des Buchstaben a noch
 anderen Verfahren unterworfen werden, als sie für estnische Staatsangehörige gelten.
 c. Im dritten Jahr nach dem Beitritt Estlands zur EU wird eine allgemeine Überprüfung dieser Übergangsmassnahmen vorgenommen. Die Kommission wird dem
 Gemischten Ausschuss dazu einen Bericht unterbreiten. Der Gemischte Ausschuss
@@ -1758,14 +1984,15 @@ oder Hauptniederlassung nicht in Zypern haben, während eines Zeitraums von fün
 Jahren nach dem Beitritt Zyperns zur EU ohne vorherige Genehmigung des Ministerrats, der, wie vorstehend erwähnt, seine Zuständigkeit an die Distriktbeamten
 delegiert hat, keine Immobilien für die Nutzung als Zweitwohnungen erwerben
 dürfen.
-4. Lettland
-a. Lettland kann die in dem Gesetz zur Änderung des Gesetzes über die Privatisierung von Boden in ländlichen Gebieten (seit 14. April 2003 in Kraft) enthaltenen
-34
 
-Freizügigkeit. Abk. mit der EG
+37
 
 0.142.112.681
 
+Migration
+
+4. Lettland
+a. Lettland kann die in dem Gesetz zur Änderung des Gesetzes über die Privatisierung von Boden in ländlichen Gebieten (seit 14. April 2003 in Kraft) enthaltenen
 Bestimmungen über den Erwerb von landwirtschaftlichen Flächen und Wäldern
 durch Schweizer Staatsangehörige und durch Gesellschaften, die nach Schweizer
 Gesetzen gegründet wurden und in Lettland weder niedergelassen noch eingetragen
@@ -1794,16 +2021,17 @@ niederlassen und dort ihren Wohnsitz nehmen wollen und seit mindestens drei
 Jahren ununterbrochen einen rechtmässigen Wohnsitz in Litauen hatten und in der
 Landwirtschaft tätig waren, dürfen weder den Bestimmungen des Buchstaben a noch
 anderen Verfahren unterworfen werden, als denjenigen, die für litauische Staatsangehörige gelten.
+
+38
+
+Freizügigkeit. Abk. mit der EG
+
+0.142.112.681
+
 c. Im dritten Jahr nach dem Beitritt Litauens zur EU wird eine allgemeine Überprüfung dieser Übergangsmassnahmen vorgenommen. Die Kommission wird dem
 Gemischten Ausschuss dazu einen Bericht unterbreiten. Der Gemischte Ausschuss
 kann beschliessen, die unter Buchstabe a genannte Übergangszeit zu verkürzen oder
 zu beenden.
-35
-
-0.142.112.681
-
-Migration
-
 d. Gibt es hinreichende Anzeichen dafür, dass nach Ablauf des Übergangszeitraums
 schwere Störungen des Markts für landwirtschaftliche Flächen in Litauen eintreten
 werden oder zu befürchten sind, so entscheidet der Gemischte Ausschuss auf Antrag
@@ -1835,15 +2063,14 @@ dauerhaften, transparenten und veröffentlichten Kriterien beruhen. Diese Kriter
 werden ohne Diskriminierung angewandt.
 g. Gibt es hinreichende Anzeichen dafür, dass nach Ablauf des Übergangszeitraums
 schwere Störungen des Markts für landwirtschaftliche Flächen in Ungarn eintreten
-werden oder zu befürchten sind, so entscheidet der Gemischte Ausschuss auf Antrag
-Ungarns über eine Verlängerung des Übergangszeitraums von längstens drei Jahren.
-
-36
-
-Freizügigkeit. Abk. mit der EG
+39
 
 0.142.112.681
 
+Migration
+
+werden oder zu befürchten sind, so entscheidet der Gemischte Ausschuss auf Antrag
+Ungarns über eine Verlängerung des Übergangszeitraums von längstens drei Jahren.
 7. Malta
 Der Erwerb von Grundbesitz auf den maltesischen Inseln wird durch das Immobiliengesetz (Erwerb durch Gebietsfremde) (Kap. 246 der maltesischen Gesetze) geregelt. Dieses Gesetz sieht Folgendes vor:
 a.
@@ -1885,15 +2112,14 @@ Auf keinen Fall dürfen Schweizer Staatsangehörige oder juristische Personen, d
 gemäss Schweizer Gesetzen gegründet wurden, beim Erwerb von landwirtschaftlichen Flächen und Wäldern ungünstiger als zum Datum der Unterzeichnung des
 Protokolls behandelt werden. Diesen Rechtsvorschriften zufolge müssen Schweizer
 Staatsangehörige die Anforderungen erfüllen, die im Gesetz vom 24. März 1920
-über den Erwerb von Grundbesitz durch Ausländer (Dz.U. 1996, Nr. 54, poz. 245
-mit Änderungen) (geänderte Fassung) festgelegt sind.
+40
 
-37
+Freizügigkeit. Abk. mit der EG
 
 0.142.112.681
 
-Migration
-
+über den Erwerb von Grundbesitz durch Ausländer (Dz.U. 1996, Nr. 54, poz. 245
+mit Änderungen) (geänderte Fassung) festgelegt sind.
 d. Schweizer Staatsangehörige, die sich als selbstständige Landwirte niederlassen
 wollen, mindestens drei Jahre lang ununterbrochen ihren rechtmässigen Wohnsitz in
 Polen hatten und dort mindestens drei Jahre lang ununterbrochen als natürliche oder
@@ -1926,15 +2152,15 @@ die ernsthafter und voraussichtlich anhaltender Natur sind oder Schwierigkeiten,
 den Immobilienmarkt in einem bestimmten Gebiet erheblich stören können, so kann
 Slowenien eine Genehmigung für Schutzmassnahmen beantragen, um der Lage auf
 dem Immobilienmarkt abzuhelfen.
-b. Auf Antrag Sloweniens legt der Gemischte Ausschuss im Dringlichkeitsverfahren die Schutzmassnahmen fest, die er als erforderlich erachtet, einschliesslich der
-Bedingungen und Modalitäten für ihre Anwendung.
 
-38
-
-Freizügigkeit. Abk. mit der EG
+41
 
 0.142.112.681
 
+Migration
+
+b. Auf Antrag Sloweniens legt der Gemischte Ausschuss im Dringlichkeitsverfahren die Schutzmassnahmen fest, die er als erforderlich erachtet, einschliesslich der
+Bedingungen und Modalitäten für ihre Anwendung.
 c. Im Fall ernsthafter Schwierigkeiten auf dem Immobilienmarkt und auf ausdrücklichen Antrag Sloweniens handelt der Gemischte Ausschuss innerhalb von fünf
 Arbeitstagen nach Eingang des mit entsprechenden Hintergrundinformationen
 versehenen Antrags. Die so beschlossenen Massnahmen finden unmittelbar Anwendung und tragen den Interessen aller Beteiligten Rechnung.
@@ -1964,16 +2190,22 @@ dürfen nicht zwischen slowakischen Staatsangehörigen und Schweizer Staatsangeh
 f. Liegen hinreichende Anhaltspunkte dafür vor, dass bei Ablauf der Übergangsfrist
 schwere Störungen des Markts für landwirtschaftliche Flächen in der Slowakei
 eintreten werden oder zu befürchten sind, so entscheidet der Gemischte Ausschuss
+42
+
+Freizügigkeit. Abk. mit der EG
+
+0.142.112.681
+
 auf Antrag der Slowakei über eine Verlängerung der Übergangsfrist von längstens
 drei Jahren.
 
-39
+43
 
 0.142.112.681
 
 Migration
 
-Anhang II42
+Anhang II52
 
 Koordinierung der Systeme der sozialen Sicherheit
 Art. 1
@@ -1995,40 +2227,39 @@ Hinterlassenen- und Invalidenvorsorge betreffen, sind in dem Protokoll zu diesem
 Anhang enthalten.
 2. Das Protokoll ist Bestandteil dieses Anhangs.
 
-Abschnitt A:
-Rechtsakte, auf die Bezug genommen wird
-1.
+52
 
-Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates
-vom 29. April 200443 zur Koordinierung der Systeme der sozialen Sicherheit
-
-geändert durch:
-42
-
-43
-
-40
+44
 
 Fassung gemäss Art. 1 des Beschlusses Nr. 1/2012 des Gemischten Ausschusses vom
 31. März 2012 (AS 2012 2345). Bereinigt gemäss Art. 1 des Beschlusses Nr. 1/2014 des
-Gemischten Ausschusses vom 28. Nov. 2014, in Kraft getreten für die Schweiz am
-1. Jan. 2015 (AS 2015 333).
-ABl. L 166 vom 30.4.2004, S. 1; SR 0.831.109.268.1
+Gemischten Ausschusses vom 28. Nov. 2014 (AS 2015 333) und Art. 4 des Prot. vom
+4. März 2016 (Aufnahme der Republik Kroatien infolge ihres Beitritts zur EU), von der
+BVers genehmigt am 17. Juni 2016 und in Kraft seit 1. Jan. 2017 (AS 2016 5251 5233;
+BBl 2016 2223).
 
 Freizügigkeit. Abk. mit der EG
 
 0.142.112.681
 
+Abschnitt A:
+Rechtsakte, auf die Bezug genommen wird
+1.
+
+Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates
+vom 29. April 200453 zur Koordinierung der Systeme der sozialen Sicherheit
+
+geändert durch:
 –
 
 Verordnung (EG) Nr. 988/2009 des Europäischen Parlaments und des
-Rates vom 16. September 200944 zur Änderung der Verordnung (EG)
+Rates vom 16. September 200954 zur Änderung der Verordnung (EG)
 Nr. 883/2004 zur Koordinierung der Systeme der sozialen Sicherheit und zur
 Festlegung des Inhalts ihrer Anhänge;
 
 –
 
-Verordnung (EU) Nr. 1244/2010 der Kommission vom 9. Dezember 201045
+Verordnung (EU) Nr. 1244/2010 der Kommission vom 9. Dezember 201055
 zur Änderung der Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates zur Koordinierung der Systeme der sozialen Sicherheit
 und der Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und
 des Rates zur Festlegung der Modalitäten für die Durchführung der Verordnung (EG) Nr. 883/2004;
@@ -2036,7 +2267,7 @@ des Rates zur Festlegung der Modalitäten für die Durchführung der Verordnung 
 –
 
 Verordnung (EU) Nr. 465/2012 des Europäischen Parlaments und des Rates
-vom 22. Mai 201246 zur Änderung der Verordnung (EG) Nr. 883/2004 zur
+vom 22. Mai 201256 zur Änderung der Verordnung (EG) Nr. 883/2004 zur
 Koordinierung der Systeme der sozialen Sicherheit und der Verordnung
 (EG) Nr. 987/2009 zur Festlegung der Modalitäten für die Durchführung der
 Verordnung (EG) Nr. 883/2004;
@@ -2044,11 +2275,38 @@ Verordnung (EG) Nr. 883/2004;
 –
 
 Verordnung (EU) Nr. 1224/2012 der Kommission vom 18. Dezember
-201247 zur Änderung der Verordnung (EG) Nr. 883/2004 des Europäischen
+201257 zur Änderung der Verordnung (EG) Nr. 883/2004 des Europäischen
 Parlaments und des Rates zur Koordinierung der Systeme der sozialen Sicherheit und der Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates zur Festlegung der Modalitäten für die Durchführung
 der Verordnung (EG) Nr. 883/2004.
-Die Verordnung (EG) Nr. 883/2004 gilt für die Zwecke dieses Abkommens
-mit folgenden Anpassungen:
+
+–
+
+Verordnung (EU) Nr. 517/2013 des Rates vom 13. Mai 201358 zur Anpassung einiger Verordnungen und Beschlüsse in den Bereichen freier
+Warenverkehr, Freizügigkeit, Gesellschaftsrecht, Wettbewerbspolitik, Landwirtschaft, Lebensmittelsicherheit, Tier- und Pflanzengesundheit, Verkehrspolitik, Energie, Steuern, Statistik, transeuropäische Netze, Justiz und
+Grundrechte, Recht, Freiheit und Sicherheit, Umwelt, Zollunion, Aussenbeziehungen, Aussen-, Sicherheits- und Verteidigungspolitik und Organe aufgrund des Beitritts der Republik Kroatien.
+
+Die Verordnung (EG) Nr. 883/2004 gilt für die Zwecke dieses Abkommens mit
+folgenden Anpassungen:
+
+53
+54
+55
+56
+57
+58
+
+ABl. L 166 vom 30.4.2004, S. 1; SR 0.831.109.268.1
+ABl. L 284 vom 30.10.2009, S. 43
+ABl. L 338 vom 22.12.2010, S. 35
+ABl. L 149 vom 8.6.2012, S. 4
+ABl. L 349 vom 19.12.2012, S. 45
+ABl. L 158 vom 10.6.2013, S. 1
+
+45
+
+0.142.112.681
+
+Migration
 
 a) Anhang I Teil I wird wie folgt ergänzt:
 «Schweiz
@@ -2059,27 +2317,10 @@ b) Anhang I Teil II wird wie folgt ergänzt:
 Geburts- und Adoptionszulagen nach den einschlägigen kantonalen Rechtsvorschriften auf der Grundlage von Artikel 3 Absatz 2 des Bundesgesetzes über Familienzulagen.»;
 c) Anhang II wird wie folgt ergänzt:
 «Deutschland-Schweiz
-
-44
-45
-46
-47
-
-ABl. L 284 vom 30.10.2009, S. 43
-ABl. L 338 vom 22.12.2010, S. 35
-ABl. L 149 vom 8.6.2012, S. 4
-ABl. L 349 vom 19.12.2012, S. 45
-
-41
-
-0.142.112.681
-
-Migration
-
 a)
 
-Abkommen vom 25. Februar 196448 über soziale Sicherheit, geändert durch
-das Erste Zusatzabkommen vom 9. September 197549 und das Zweite Zusatzabkommen vom 2. März 198950:
+Abkommen vom 25. Februar 196459 über soziale Sicherheit, geändert durch
+das Erste Zusatzabkommen vom 9. September 197560 und das Zweite Zusatzabkommen vom 2. März 198961:
 i) Nummer 9b Absatz 1 Nummern 1 bis 4 des Schlussprotokolls (geltende
 Rechtsvorschriften und Anspruch auf Sachleistungen im Krankheitsfall
 für Einwohner der deutschen Exklave Büsingen);
@@ -2088,39 +2329,26 @@ Verlegung des gewöhnlichen Aufenthalts nach Deutschland).
 
 b)
 
-Abkommen vom 20. Oktober 198251 über Arbeitslosenversicherung, geändert durch das Zusatzabkommen vom 22. Dezember 199252:
+Abkommen vom 20. Oktober 198262 über Arbeitslosenversicherung, geändert durch das Zusatzabkommen vom 22. Dezember 199263:
 i) Artikel 8 Absatz 5, Deutschland (die Gemeinde Büsingen) beteiligt sich
 in Höhe des nach den schweizerischen Rechtsvorschriften vorgesehenen kantonalen Beitrags an den Kosten für die von Arbeitnehmern, die
 unter diese Bestimmung fallen, tatsächlich belegten Plätze in arbeitsmarktlichen Massnahmen.
 
 Spanien-Schweiz
-Nummer 17 des Schlussprotokolls zum Abkommen vom 13. Oktober 196953 über
-soziale Sicherheit, geändert durch das Zusatzabkommen vom 11. Juni 198254; die
+Nummer 17 des Schlussprotokolls zum Abkommen vom 13. Oktober 196964 über
+soziale Sicherheit, geändert durch das Zusatzabkommen vom 11. Juni 198265; die
 gemäss dieser Bestimmung in der spanischen Versicherung versicherten Personen
 sind von der Versicherung in der schweizerischen Krankenversicherung befreit.
-Italien-Schweiz
-Artikel 9 Absatz 1 des Abkommens vom 14. Dezember 196255 über soziale Sicherheit, geändert durch das Erste Zusatzabkommen vom 18. Dezember 196356, die
-Zusatzvereinbarung vom 4. Juli 196957, das Zusatzprotokoll vom 25. Februar 197458
-und die Zweite Zusatzvereinbarung vom 2. April 198059.»;
-d) Anhang IV wird wie folgt ergänzt:
-«Schweiz»;
-e) Anhang VIII Teil 1 wird wie folgt ergänzt:
-«Schweiz
 
-48
-49
-50
-51
-52
-53
-54
-55
-56
-57
-58
 59
+60
+61
+62
+63
+64
+65
 
-42
+46
 
 SR 0.831.109.136.1
 SR 0.831.109.136.121
@@ -2129,16 +2357,19 @@ SR 0.837.913.6
 SR 0.837.913.61
 SR 0.831.109.332.2
 AS 1983 1369
-SR 0.831.109.454.2
-SR 0.831.109.454.22
-SR 0.831.109.454.21
-SR 0.831.109.454.211
-SR 0.831.109.454.24
 
 Freizügigkeit. Abk. mit der EG
 
 0.142.112.681
 
+Italien-Schweiz
+Artikel 9 Absatz 1 des Abkommens vom 14. Dezember 196266 über soziale Sicherheit, geändert durch das Erste Zusatzabkommen vom 18. Dezember 196367, die
+Zusatzvereinbarung vom 4. Juli 196968, das Zusatzprotokoll vom 25. Februar 197469
+und die Zweite Zusatzvereinbarung vom 2. April 198070.»;
+d) Anhang IV wird wie folgt ergänzt:
+«Schweiz»;
+e) Anhang VIII Teil 1 wird wie folgt ergänzt:
+«Schweiz
 Alle Anträge auf Alters-, Hinterlassenen- und Invalidenrenten des Grundsystems
 (Bundesgesetz über die Alters- und Hinterlassenenversicherung und Bundesgesetz
 über die Invalidenversicherung) sowie auf gesetzliche Altersrenten des gesetzlichen
@@ -2157,6 +2388,24 @@ h) Anhang X wird wie folgt ergänzt:
 2. Härtefallrenten der Invalidenversicherung (Artikel 28 Absatz 1bis des Bundesgesetzes vom 19. Juni 1959 über die Invalidenversicherung in seiner geänderten Fassung vom 7. Oktober 1994).
 3. Beitragsunabhängige Mischleistungen bei Arbeitslosigkeit nach kantonalen
 Rechtsvorschriften.
+66
+67
+68
+69
+70
+
+SR 0.831.109.454.2
+SR 0.831.109.454.22
+SR 0.831.109.454.21
+SR 0.831.109.454.211
+SR 0.831.109.454.24
+
+47
+
+0.142.112.681
+
+Migration
+
 4. Beitragsunabhängige ausserordentliche Invalidenrenten für Menschen mit Behinderungen (Artikel 39 des Bundesgesetzes vom 19. Juni 1959 über die Invalidenversicherung), die vor Eintritt ihrer Arbeitsunfähigkeit nicht aufgrund einer Tätigkeit
 als Arbeitnehmer oder Selbständige unter schweizerisches Recht gefallen sind.»;
 i) Anhang XI wird wie folgt ergänzt:
@@ -2167,15 +2416,7 @@ anwendbar auf ausserhalb der Schweiz wohnende Staatsangehörige der anderen
 Staaten, für die dieses Abkommen gilt, sowie auf Flüchtlinge und Staatenlose, die
 im Gebiet dieser Staaten wohnen, wenn diese Personen spätestens ein Jahr nach dem
 Tag, ab dem sie nach einer ununterbrochenen Versicherungszeit von mindestens
-fünf Jahren nicht mehr in der schweizerischen Alters-, Hinterlassenen- und Invali-
-
-43
-
-0.142.112.681
-
-Migration
-
-denversicherung versichert sind, ihren Beitritt zur freiwilligen Versicherung erklären.
+fünf Jahren nicht mehr in der schweizerischen Alters-, Hinterlassenen- und Invalidenversicherung versichert sind, ihren Beitritt zur freiwilligen Versicherung erklären.
 2. Ist eine Person nach einer ununterbrochenen Versicherungszeit von mindestens
 fünf Jahren nicht mehr in der Alters-, Hinterlassenen- und Invalidenversicherung
 versichert, ist sie berechtigt, die Versicherung mit Zustimmung des Arbeitgebers
@@ -2185,6 +2426,8 @@ Monaten nach Beendigung des Versicherungsverhältnisses stellt.
 3. Versicherungspflicht in der schweizerischen Krankenversicherung und mögliche
 Befreiungen:
 a)
+
+48
 
 Den schweizerischen Rechtsvorschriften über die Krankenversicherungspflicht unterliegen die nachstehend genannten Personen, die nicht in der
 Schweiz wohnen:
@@ -2201,35 +2444,29 @@ Königreich;
 v) die Familienangehörigen der unter Ziffer ii genannten Personen oder
 eines Rentners, der in der Schweiz wohnt und in der schweizerischen
 Krankenversicherung versichert ist, wenn diese Familienangehörigen
+
+Freizügigkeit. Abk. mit der EG
+
+0.142.112.681
+
 nicht in einem der folgenden Staaten wohnen: Dänemark, Portugal,
 Schweden, Vereinigtes Königreich.
 Als Familienangehörige gelten dabei diejenigen Personen, die nach den
 Rechtsvorschriften des Wohnstaates als Familienangehörige anzusehen sind.
-
 b)
 
 Die in Buchstabe a genannten Personen können auf Antrag von der Versicherungspflicht befreit werden, wenn sie in einem der folgenden Staaten
 wohnen und nachweisen, dass sie dort für den Krankheitsfall gedeckt sind:
 Deutschland, Frankreich, Italien, Österreich und – was die unter Buchstabe a
 Ziffern iv und v genannten Personen angeht – Finnland und – was die unter
-Buchstabe a Ziffer ii genannten Personen angeht – Portugal.60
+Buchstabe a Ziffer ii genannten Personen angeht – Portugal.71
 Dieser Antrag:
 aa) ist innerhalb von drei Monaten nach Entstehung der Versicherungspflicht in der Schweiz zu stellen; wird in begründeten Fällen der Antrag
-
-60
-
-44
-
-AS 2012 2901
-
-Freizügigkeit. Abk. mit der EG
-
-0.142.112.681
-
 nach diesem Zeitraum gestellt, so wird die Befreiung ab dem Zeitpunkt
 der Entstehung der Versicherungspflicht wirksam;
 bb) schliesst sämtliche im selben Staat wohnenden Familienangehörigen
 ein.
+
 4. Unterliegt eine nach Titel II der Verordnung den schweizerischen Rechtsvorschriften unterliegende Person in Anwendung von Nummer 3 Buchstabe b für die
 Krankenversicherung den Rechtsvorschriften eines anderen Staates, für den dieses
 Abkommen gilt, so werden die Kosten für Sachleistungen bei Nichtberufsunfällen
@@ -2248,6 +2485,16 @@ zurückgelegten Krankengeldversicherungszeiten werden berücksichtigt, um einen
 etwaigen Vorbehalt in der Krankengeldversicherung bei Mutterschaft oder Krankheit zu verringern oder aufzuheben, wenn sich die betreffende Person innerhalb von
 drei Monaten nach Beendigung des ausländischen Versicherungsverhältnisses bei
 einem schweizerischen Versicherer versichert.
+71
+
+AS 2012 2901
+
+49
+
+0.142.112.681
+
+Migration
+
 8. Ein Arbeitnehmer oder Selbstständiger, der den schweizerischen Rechtsvorschriften über die Invalidenversicherung nicht mehr unterliegt, weil er seine existenzsichernde Erwerbstätigkeit in der Schweiz infolge Unfalls oder Krankheit aufgeben
 musste, gilt als in dieser Versicherung versichert für den Erwerb des Anspruchs auf
 Eingliederungsmassnahmen bis zur Zahlung einer Invalidenrente und während der
@@ -2256,22 +2503,12 @@ ausserhalb der Schweiz aufnimmt.».
 2.
 
 Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates
-vom 16. September 200961 zur Festlegung der Modalitäten für die Durchführung der Verordnung (EG) Nr. 883/2004 über die Koordinierung der Systeme der sozialen Sicherheit
+vom 16. September 200972 zur Festlegung der Modalitäten für die Durchführung der Verordnung (EG) Nr. 883/2004 über die Koordinierung der Systeme der sozialen Sicherheit
 
 geändert durch:
-61
-
-ABl. L 284 vom 30.10.2009, S. 1; SR 0.831.109.268.11
-
-45
-
-0.142.112.681
-
-Migration
-
 –
 
-Verordnung (EU) Nr. 1244/2010 der Kommission vom 9. Dezember 201062
+Verordnung (EU) Nr. 1244/2010 der Kommission vom 9. Dezember 201073
 zur Änderung der Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates zur Koordinierung der Systeme der sozialen Sicherheit
 und der Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und
 des Rates zur Festlegung der Modalitäten für die Durchführung der Verordnung (EG) Nr. 883/2004;
@@ -2279,7 +2516,7 @@ des Rates zur Festlegung der Modalitäten für die Durchführung der Verordnung 
 –
 
 Verordnung (EU) Nr. 465/2012 des Europäischen Parlaments und des Rates
-vom 22. Mai 201263 zur Änderung der Verordnung (EG) Nr. 883/2004 zur
+vom 22. Mai 201274 zur Änderung der Verordnung (EG) Nr. 883/2004 zur
 Koordinierung der Systeme der sozialen Sicherheit und der Verordnung
 (EG) Nr. 987/2009 zur Festlegung der Modalitäten für die Durchführung der
 Verordnung (EG) Nr. 883/2004;
@@ -2287,57 +2524,54 @@ Verordnung (EG) Nr. 883/2004;
 –
 
 Verordnung (EU) Nr. 1224/2012 der Kommission vom 18. Dezember
-201264 zur Änderung der Verordnung (EG) Nr. 883/2004 des Europäischen
+201275 zur Änderung der Verordnung (EG) Nr. 883/2004 des Europäischen
 Parlaments und des Rates zur Koordinierung der Systeme der sozialen Sicherheit und der Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates zur Festlegung der Modalitäten für die Durchführung
 der Verordnung (EG) Nr. 883/2004.
 Die Verordnung (EG) Nr. 987/2009 gilt für die Zwecke dieses Abkommens
 mit folgenden Anpassungen:
 
 Anhang 1 wird wie folgt ergänzt:
-«Vereinbarung zwischen der Schweiz und Frankreich vom 26. Oktober 200465 zur
+«Vereinbarung zwischen der Schweiz und Frankreich vom 26. Oktober 200476 zur
 Festlegung der besonderen Verfahren für die Erstattung von Krankenpflegeleistungen».
-3.
 
-Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 197166 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und
-abwandern, zuletzt geändert durch die Verordnung (EG) Nr. 592/2008 des
-Europäischen Parlaments und des Rates vom 17. Juni 200867 in der zwischen der Schweiz und den Mitgliedstaaten vor dem Inkrafttreten des vorliegenden Beschlusses geltenden Fassung, soweit darauf in den Verordnungen
-(EG) Nr. 883/2004 oder (EG) Nr. 987/2009 Bezug genommen wird oder
-Fälle aus der Vergangenheit betroffen sind.
+72
+73
+74
+75
+76
 
-4.
+50
 
-Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 197268 über die
-Durchführung der Verordnung (EWG) Nr. 1408/71 über die Anwendung der
-Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbständige sowie
-
-62
-63
-64
-65
-66
-67
-68
-
-46
-
+ABl. L 284 vom 30.10.2009, S. 1; SR 0.831.109.268.11
 ABl. L 338 vom 22.12.2010, S. 35
 ABl. L 149 vom 8.6.2012, S. 4
 ABl. L 349 vom 19.12.2012, S. 45
 In der AS nicht veröffentlicht
-AS 2004 121, 2008 4219 4273, 2009 4831
-ABl. L 177 vom 4.7.2008, S. 1.
-AS 2005 3909, 2008 4273, 2009 621 4845
 
 Freizügigkeit. Abk. mit der EG
 
 0.142.112.681
 
-deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern, zuletzt geändert durch die Verordnung (EG) Nr. 120/2009 der Kommission vom 9. Februar 200969 in der zwischen der Schweiz und den Mitgliedstaaten vor dem Inkrafttreten des vorliegenden Beschlusses geltenden
+3.
+
+Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 197177 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und
+abwandern, zuletzt geändert durch die Verordnung (EG) Nr. 592/2008 des
+Europäischen Parlaments und des Rates vom 17. Juni 200878 in der zwischen der Schweiz und den Mitgliedstaaten vor dem Inkrafttreten des vorliegenden Beschlusses geltenden Fassung, soweit darauf in den Verordnungen
+(EG) Nr. 883/2004 oder (EG) Nr. 987/2009 Bezug genommen wird oder
+Fälle aus der Vergangenheit betroffen sind.
+
+4.
+
+Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 197279 über die
+Durchführung der Verordnung (EWG) Nr. 1408/71 über die Anwendung der
+Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbständige sowie
+deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern, zuletzt geändert durch die Verordnung (EG) Nr. 120/2009 der Kommission vom 9. Februar 200980 in der zwischen der Schweiz und den Mitgliedstaaten vor dem Inkrafttreten des vorliegenden Beschlusses geltenden
 Fassung, soweit darauf in den Verordnungen (EG) Nr. 883/2004 oder (EG)
 Nr. 987/2009 Bezug genommen wird oder Fälle aus der Vergangenheit betroffen sind.
+
 5.
 
-Richtlinie 98/49/EG des Rates vom 29. Juni 199870 zur Wahrung ergänzender Rentenansprüche von Arbeitnehmern und Selbständigen, die innerhalb
+Richtlinie 98/49/EG des Rates vom 29. Juni 199881 zur Wahrung ergänzender Rentenansprüche von Arbeitnehmern und Selbständigen, die innerhalb
 der Europäischen Gemeinschaft zu- und abwandern.
 
 Abschnitt B
@@ -2345,63 +2579,62 @@ Rechtsakte, die die Vertragsparteien berücksichtigen
 1.
 
 Beschluss Nr. A1 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 12. Juni 200971 über die Einrichtung
+Systeme der sozialen Sicherheit vom 12. Juni 200982 über die Einrichtung
 eines Dialog- und Vermittlungsverfahrens zu Fragen der Gültigkeit von Dokumenten, der Bestimmung der anzuwendenden Rechtsvorschriften und der
 Leistungserbringung gemäss der Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates.
 
 2.
 
 Beschluss Nr. A2 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 12. Juni 200972 zur Auslegung des Artikels 12 der Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments
+Systeme der sozialen Sicherheit vom 12. Juni 200983 zur Auslegung des Artikels 12 der Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments
 und des Rates hinsichtlich der auf entsandte Arbeitnehmer sowie auf Selbständige, die vorübergehend eine Tätigkeit in einem anderen als dem zuständigen Mitgliedstaat ausüben, anzuwendenden Rechtsvorschriften.
+
+77
+78
+79
+80
+81
+82
+83
+
+AS 2004 121, 2008 4219 4273, 2009 4831
+ABl. L 177 vom 4.7.2008, S. 1.
+AS 2005 3909, 2008 4273, 2009 621 4845
+ABl. L 39 vom 10.2.2009, S. 29.
+ABl. L 209 vom 25.7.1998, S. 46.
+ABl. C 106 vom 24.4.2010, S. 1.
+ABl. C 106 vom 24.4.2010, S. 5.
+
+51
+
+0.142.112.681
+
+Migration
 
 3.
 
 Beschluss Nr. A3 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 17. Dezember 200973 über die Zusammenrechnung ununterbrochener Entsendezeiten, die gemäss den Verordnungen (EWG) des Rates Nr. 1408/71 und (EG) Nr. 883/2004 des Europäischen
+Systeme der sozialen Sicherheit vom 17. Dezember 200984 über die Zusammenrechnung ununterbrochener Entsendezeiten, die gemäss den Verordnungen (EWG) des Rates Nr. 1408/71 und (EG) Nr. 883/2004 des Europäischen
 Parlaments und des Rates zurückgelegt wurden.
 
 4.
 
 Beschluss Nr. E1 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 12. Juni 200974 über die praktischen
+Systeme der sozialen Sicherheit vom 12. Juni 200985 über die praktischen
 Verfahren für die Zeit des Übergangs zum elektronischen Datenaustausch
 gemäss Artikel 4 der Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates.
 
 5.
 
 Beschluss Nr. F1 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 12. Juni 200975 zur Auslegung des Ar-
-
-69
-70
-71
-72
-73
-74
-75
-
-ABl. L 39 vom 10.2.2009, S. 29.
-ABl. L 209 vom 25.7.1998, S. 46.
-ABl. C 106 vom 24.4.2010, S. 1.
-ABl. C 106 vom 24.4.2010, S. 5.
-ABl. C 149 vom 8.6.2010, S. 3.
-ABl. C 106 vom 24.4.2010, S.9.
-ABl. C 106 vom 24.4.2010, S.11.
-
-47
-
-0.142.112.681
-
-Migration
-
-tikels 68 der Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments
+Systeme der sozialen Sicherheit vom 12. Juni 200986 zur Auslegung des Artikels 68 der Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments
 und des Rates hinsichtlich der Prioritätsregeln beim Zusammentreffen von
 Familienleistungen.
+
 6.
 
 Beschluss Nr. H1 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 12. Juni 200976 über die Rahmenbedingungen für den Übergang von den Verordnungen (EWG) Nr. 1408/71
+Systeme der sozialen Sicherheit vom 12. Juni 200987 über die Rahmenbedingungen für den Übergang von den Verordnungen (EWG) Nr. 1408/71
 und (EWG) Nr. 574/72 des Rates zu den Verordnungen (EG) Nr. 883/2004
 und (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates sowie
 über die Anwendung der Beschlüsse und Empfehlungen der Verwaltungskommission für die Koordinierung der Systeme der sozialen Sicherheit.
@@ -2409,70 +2642,73 @@ und (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates sowie
 7.
 
 Beschluss Nr. H2 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 12. Juni 200977 über die Arbeitsweise
+Systeme der sozialen Sicherheit vom 12. Juni 200988 über die Arbeitsweise
 und Zusammensetzung des Fachausschusses für Datenverarbeitung der
 Verwaltungskommission für die Koordinierung der Systeme der sozialen Sicherheit.
 
 8.
 
 Beschluss Nr. H3 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 15. Oktober 200978 über den Bezugszeitpunkt für die Festlegung der Umrechnungskurse gemäss Artikel 90 der
+Systeme der sozialen Sicherheit vom 15. Oktober 200989 über den Bezugszeitpunkt für die Festlegung der Umrechnungskurse gemäss Artikel 90 der
 Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates.
 
 9.
 
 Beschluss Nr. H4 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 22. Dezember 200979 über die Zusammensetzung und die Arbeitsweise des Rechnungsausschusses der Verwaltungskommission für die Koordinierung der Systeme der sozialen Sicherheit.
+Systeme der sozialen Sicherheit vom 22. Dezember 200990 über die Zusammensetzung und die Arbeitsweise des Rechnungsausschusses der Verwaltungskommission für die Koordinierung der Systeme der sozialen Sicherheit.
 
 10.
 
 Beschluss Nr. H5 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 18. März 201080 über die Zusammenarbeit zur Bekämpfung von Betrug und Fehlern im Rahmen der Verordnungen (EG) Nr. 883/2004 des Rates und (EG) Nr. 987/2009 des Europäischen
-Parlaments und des Rates zur Koordinierung der Systeme der sozialen Sicherheit.
+Systeme der sozialen Sicherheit vom 18. März 201091 über die Zusammen-
 
+84
+85
+86
+87
+88
+89
+90
+91
+
+52
+
+ABl. C 149 vom 8.6.2010, S. 3.
+ABl. C 106 vom 24.4.2010, S.9.
+ABl. C 106 vom 24.4.2010, S.11.
+ABl. C 106 vom 24.4.2010, S.13.
+ABl. C 106 vom 24.4.2010, S.17.
+ABl. C 106 vom 24.4.2010, S.56.
+ABl. C 107 vom 27.4.2010, S.3.
+ABl. C 149 vom 8.6.2010, S. 5.
+
+Freizügigkeit. Abk. mit der EG
+
+0.142.112.681
+
+arbeit zur Bekämpfung von Betrug und Fehlern im Rahmen der Verordnungen (EG) Nr. 883/2004 des Rates und (EG) Nr. 987/2009 des Europäischen
+Parlaments und des Rates zur Koordinierung der Systeme der sozialen Sicherheit.
 11.
 
 Beschluss Nr. P1 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 12. Juni 200981 zur Auslegung der Artikel 50 Absatz 4, 58 und 87 Absatz 5 der Verordnung (EG) Nr. 883/2004
+Systeme der sozialen Sicherheit vom 12. Juni 200992 zur Auslegung der Artikel 50 Absatz 4, 58 und 87 Absatz 5 der Verordnung (EG) Nr. 883/2004
 des Europäischen Parlaments und des Rates hinsichtlich der Feststellung von
 Leistungen bei Invalidität und Alter sowie Leistungen an Hinterbliebene.
 
 12.
 
 Beschluss Nr. S1 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 12. Juni 200982 betreffend die europäische Krankenversicherungskarte.
-
-76
-77
-78
-79
-80
-81
-82
-
-48
-
-ABl. C 106 vom 24.4.2010, S.13.
-ABl. C 106 vom 24.4.2010, S.17.
-ABl. C 106 vom 24.4.2010, S.56.
-ABl. C 107 vom 27.4.2010, S.3.
-ABl. C 149 vom 8.6.2010, S. 5.
-ABl. C 106 vom 24.4.2010, S.21.
-ABl. C 106 vom 24.4.2010, S.23.
-
-Freizügigkeit. Abk. mit der EG
-
-0.142.112.681
+Systeme der sozialen Sicherheit vom 12. Juni 200993 betreffend die europäische Krankenversicherungskarte.
 
 13.
 
 Beschluss Nr. S2 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 12. Juni 200983 betreffend die technischen Merkmale der europäischen Krankenversicherungskarte.
+Systeme der sozialen Sicherheit vom 12. Juni 200994 betreffend die technischen Merkmale der europäischen Krankenversicherungskarte.
 
 14.
 
 Beschluss Nr. S3 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 12. Juni 200984 zur Bestimmung der
+Systeme der sozialen Sicherheit vom 12. Juni 200995 zur Bestimmung der
 durch Artikel 19 Absatz 1 und Artikel 27 Absatz 1 der Verordnung (EG)
 Nr. 883/2004 des Europäischen Parlaments und des Rates sowie Artikel 25
 Buchstabe A Absatz 3 der Verordnung (EG) Nr. 987/2009 des Europäischen
@@ -2481,13 +2717,13 @@ Parlaments und des Rates abgedeckten Leistungen.
 15.
 
 Beschluss Nr. S4 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 2. Oktober 200985 über Erstattungsverfahren zur Durchführung der Artikel 35 und 41 der Verordnung (EG)
+Systeme der sozialen Sicherheit vom 2. Oktober 200996 über Erstattungsverfahren zur Durchführung der Artikel 35 und 41 der Verordnung (EG)
 Nr. 883/2004 des Europäischen Parlaments und des Rates.
 
 16.
 
 Beschluss Nr. S5 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 2. Oktober 200986 zur Auslegung des
+Systeme der sozialen Sicherheit vom 2. Oktober 200997 zur Auslegung des
 in Artikel 1 Buchstabe va der Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates definierten Begriffs «Sachleistungen» bei
 Krankheit und Mutterschaft gemäss den Artikeln 17, 19, 20, 22, 24 Absatz 1,
 25, 26, 27 Absätze 1, 3, 4 und 5, 28, 34 und 36 Absätze 1 und 2 der Verordnung (EG) Nr. 883/2004 sowie zur Berechnung der Erstattungsbeträge nach
@@ -2496,14 +2732,36 @@ den Artikeln 62, 63 und 64 der Verordnung (EG) Nr. 987/2009 des Europäischen Pa
 17.
 
 Beschluss Nr. S6 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 22. Dezember 200987 über die Eintragung im Wohnmitgliedstaat gemäss Artikel 24 der Verordnung (EG)
+Systeme der sozialen Sicherheit vom 22. Dezember 200998 über die Eintragung im Wohnmitgliedstaat gemäss Artikel 24 der Verordnung (EG)
+
+92
+93
+94
+95
+96
+97
+98
+
+ABl. C 106 vom 24.4.2010, S.21.
+ABl. C 106 vom 24.4.2010, S.23.
+ABl. C 106 vom 24.4.2010, S.26.
+ABl. C 106 vom 24.4.2010, S.40.
+ABl. C 106 vom 24.4.2010, S.52.
+ABl. C 106 vom 24.4.2010, S.54.
+ABl. C 107 vom 27.4.2010, S.6.
+
+53
+
+0.142.112.681
+
+Migration
+
 Nr. 987/2009 und die Erstellung der in Artikel 64 Absatz 4 der Verordnung
 (EG) Nr. 987/2009 vorgesehenen Verzeichnisse.
-
 18.
 
 Beschluss Nr. S7 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 22. Dezember 200988 betreffend den
+Systeme der sozialen Sicherheit vom 22. Dezember 200999 betreffend den
 Übergang von den Verordnungen (EWG) Nrn. 1408/71 und 574/72 zu den
 Verordnungen (EG) Nrn. 883/2004 und 987/2009 sowie die Anwendung der
 Erstattungsverfahren.
@@ -2511,36 +2769,14 @@ Erstattungsverfahren.
 19.
 
 Beschluss Nr. U1 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 12. Juni 200989 zu Artikel 54 Absatz 3
+Systeme der sozialen Sicherheit vom 12. Juni 2009100 zu Artikel 54 Absatz 3
 der Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des
 Rates hinsichtlich der Familienzuschläge zu Leistungen bei Arbeitslosigkeit.
-
-83
-84
-85
-86
-87
-88
-89
-
-ABl. C 106 vom 24.4.2010, S.26.
-ABl. C 106 vom 24.4.2010, S.40.
-ABl. C 106 vom 24.4.2010, S.52.
-ABl. C 106 vom 24.4.2010, S.54.
-ABl. C 107 vom 27.4.2010, S.6.
-ABl. C 107 vom 27.4.2010, S.8.
-ABl. C 106 vom 24.4.2010, S.42.
-
-49
-
-0.142.112.681
-
-Migration
 
 20.
 
 Beschluss Nr. U2 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 12. Juni 200990 zum Geltungsbereich
+Systeme der sozialen Sicherheit vom 12. Juni 2009101 zum Geltungsbereich
 des Artikels 65 Absatz 2 der Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates über den Anspruch auf Leistungen wegen
 Arbeitslosigkeit bei anderen Vollarbeitslosen als Grenzgängern, die während
 ihrer letzten Beschäftigung oder selbstständigen Erwerbstätigkeit im Gebiet
@@ -2549,74 +2785,73 @@ eines anderen als des zuständigen Mitgliedstaats gewohnt haben.
 21.
 
 Beschluss Nr. U3 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 12. Juni 200991 zur Bedeutung des Begriffs «Kurzarbeit» im Hinblick auf die in Artikel 65 Absatz 1 der Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates genannten Personen.
+Systeme der sozialen Sicherheit vom 12. Juni 2009102 zur Bedeutung des
+Begriffs «Kurzarbeit» im Hinblick auf die in Artikel 65 Absatz 1 der Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates genannten Personen.
 
 22.
 
 Beschluss Nr. E2 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 3. März 201092 über die Einführung
+Systeme der sozialen Sicherheit vom 3. März 2010103 über die Einführung
 eines Verfahrens für die Vornahme von Änderungen an den Angaben zu den
 in Artikel 1 der Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates genannten Stellen, die in dem elektronischen Verzeichnis, das Bestandteil von EESSI ist, aufgeführt sind,
 
 23.
 
 Beschluss Nr. E3 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 19. Oktober 201193 über die Übergangszeit gemäss Artikel 95 der Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates,
+Systeme der sozialen Sicherheit vom 19. Oktober 2011104 über die Übergangszeit gemäss Artikel 95 der Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates,
 
 24.
 
 Beschluss Nr. H6 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 16. Dezember 201094 über die Anwendung bestimmter Grundsätze für die Zusammenrechnung der Zeiten gemäss
-Artikel 6 der Verordnung (EG) Nr. 883/2004 zur Koordinierung der Systeme
-der sozialen Sicherheit,
+Systeme der sozialen Sicherheit vom 16. Dezember 2010105 über die Anwendung bestimmter Grundsätze für die Zusammenrechnung der Zeiten ge-
 
+99
+100
+101
+102
+103
+
+ABl. C 107 vom 27.4.2010, S.8.
+ABl. C 106 vom 24.4.2010, S.42.
+ABl. C 106 vom 24.4.2010, S.43.
+ABl. C 106 vom 24.4.2010, S.45.
+ABl. C 187 vom 10.7.2010, S. 5 (Elektronischer Austausch von Information der sozialen
+Sicherheit)
+104 ABl. C 12 vom 14.1.2012, S. 6
+105 ABl. C 45 vom 12.2.2011, S. 5
+
+54
+
+Freizügigkeit. Abk. mit der EG
+
+0.142.112.681
+
+mäss Artikel 6 der Verordnung (EG) Nr. 883/2004 zur Koordinierung der
+Systeme der sozialen Sicherheit,
 25.
 
 Beschluss Nr. S8 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 15. Juni 201195 über die Zuerkennung
+Systeme der sozialen Sicherheit vom 15. Juni 2011106 über die Zuerkennung
 des Anspruchs auf Körperersatzstücke, grössere Hilfsmittel oder andere
 Sachleistungen von erheblicher Bedeutung gemäss Artikel 33 der Verordnung (EG) Nr. 883/2004 zur Koordinierung der Systeme der sozialen Sicherheit,
 
 26.
 
 Beschluss Nr. U4 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 13. Dezember 201196 über die Erstattungsverfahren gemäss Artikel 65 Absätze 6 und 7 der Verordnung
+Systeme der sozialen Sicherheit vom 13. Dezember 2011107 über die Erstattungsverfahren gemäss Artikel 65 Absätze 6 und 7 der Verordnung
 (EG) Nr. 883/2004 und Artikel 70 der Verordnung (EG) Nr. 987/2009.
-
-90
-91
-92
-93
-94
-95
-96
-
-50
-
-ABl. C 106 vom 24.4.2010, S.43.
-ABl. C 106 vom 24.4.2010, S.45.
-ABl. C 187 vom 10.7.2010, S. 5 (Elektronischer Austausch von Information der sozialen
-Sicherheit)
-ABl. C 12 vom 14.1.2012, S. 6
-ABl. C 45 vom 12.2.2011, S. 5
-ABl. C 262 vom 6.9.2011, S. 6
-ABl. C 57 vom 25.2.2012, S. 4
-
-Freizügigkeit. Abk. mit der EG
-
-0.142.112.681
 
 Abschnitt C
 Rechtsakte, die die Vertragsparteien zur Kenntnis nehmen
 1.
 
 Empfehlung Nr. U1 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 12. Juni 200997 über die Rechtsvorschriften, die auf Arbeitslose anzuwenden sind, die in einem anderen Mitgliedstaat als dem Wohnstaat eine Teilzeittätigkeit ausüben.
+Systeme der sozialen Sicherheit vom 12. Juni 2009108 über die Rechtsvorschriften, die auf Arbeitslose anzuwenden sind, die in einem anderen Mitgliedstaat als dem Wohnstaat eine Teilzeittätigkeit ausüben.
 
 2.
 
 Empfehlung Nr. U2 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 12. Juni 200998 zur Anwendung des
+Systeme der sozialen Sicherheit vom 12. Juni 2009109 zur Anwendung des
 Artikels 64 Absatz 1 Buchstabe a der Verordnung (EG) Nr. 883/2004 des
 Europäischen Parlaments und des Rates auf Arbeitslose, die ihren Ehepartner oder Partner begleiten, der in einem anderen Mitgliedstaat als dem zuständigen Staat eine Erwerbstätigkeit ausübt.
 
@@ -2624,7 +2859,25 @@ Europäischen Parlaments und des Rates auf Arbeitslose, die ihren Ehepartner ode
 
 Empfehlung Nr. S1 der Verwaltungskommission für die Koordinierung der
 Systeme der sozialen Sicherheit vom 15. März 2012 über die finanziellen
-Aspekte grenzübergreifender Lebendorganspenden99.
+Aspekte grenzübergreifender Lebendorganspenden110.
+
+106
+107
+108
+109
+110
+
+ABl. C 262 vom 6.9.2011, S. 6
+ABl. C 57 vom 25.2.2012, S. 4
+ABl. C 106 vom 24.4.2010, S.49.
+ABl. C 106 vom 24.4.2010, S.51.
+ABl. C 240 vom 10.8.2012, S. 3
+
+55
+
+0.142.112.681
+
+Migration
 
 Protokoll
 zu Anhang II des Abkommens
@@ -2632,7 +2885,8 @@ I. Arbeitslosenversicherung
 Die folgenden Regelungen gelten für Arbeitnehmer, die Staatsangehörige der
 Tschechischen Republik, der Republik Estland, der Republik Lettland, der Republik
 Litauen, der Republik Ungarn, der Republik Polen, der Republik Slowenien und der
-Slowakischen Republik sind, bis 30. April 2011 und für Arbeitnehmer, die Staatsangehörige der Republik Bulgarien und Rumäniens sind, bis 31. Mai 2016.
+Slowakischen Republik sind, bis 30. April 2011, für Arbeitnehmer, die Staatsangehörige der Republik Bulgarien und Rumäniens sind, bis 31. Mai 2016 und für Arbeitnehmer und die Staatsangehörige der Republik Kroatien sind, bis 31. Dezember
+2023.
 1.
 
 Betreffend die Arbeitslosenversicherung der Arbeitnehmer mit einer Aufenthaltserlaubnis mit einer Gültigkeitsdauer von weniger als einem Jahr gilt
@@ -2641,7 +2895,7 @@ folgende Regelung:
 1.1
 
 Nur die Arbeitnehmer, die während des vom schweizerischen Bundesgesetz
-über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (AVIG) vorgesehenen Mindestzeitraums100 in der Schweiz Beiträge
+über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (AVIG) vorgesehenen Mindestzeitraums111 in der Schweiz Beiträge
 entrichtet haben und auch die übrigen Voraussetzungen für den Anspruch
 auf Arbeitslosenentschädigung erfüllen, haben gemäss den gesetzlichen
 Vorschriften Anspruch auf die Leistungen der Arbeitslosenversicherung.
@@ -2650,28 +2904,11 @@ Vorschriften Anspruch auf die Leistungen der Arbeitslosenversicherung.
 
 Ein Teil aller eingenommenen Beiträge für die Arbeitnehmer, die während
 eines zu kurzen Zeitraums Beiträge entrichtet haben, um gemäss Nummer 1.1 Anspruch auf Arbeitslosenentschädigung in der Schweiz zu haben,
-wird ihren Heimatstaaten gemäss dem unter Nummer 1.3 vorgesehenen Verfahren als Beitrag zu den Kosten für die Leistungen erstattet, die diese Ar-
-
-97
-98
-99
-100
-
-ABl. C 106 vom 24.4.2010, S.49.
-ABl. C 106 vom 24.4.2010, S.51.
-ABl. C 240 vom 10.8.2012, S. 3
-Derzeit 12 Monate.
-
-51
-
-0.142.112.681
-
-Migration
-
-beitnehmer bei Vollarbeitslosigkeit erhalten; somit haben diese Arbeitnehmer bei Vollarbeitslosigkeit in der Schweiz keinen Anspruch auf Leistungen
+wird ihren Heimatstaaten gemäss dem unter Nummer 1.3 vorgesehenen Verfahren als Beitrag zu den Kosten für die Leistungen erstattet, die diese Arbeitnehmer bei Vollarbeitslosigkeit erhalten; somit haben diese Arbeitnehmer bei Vollarbeitslosigkeit in der Schweiz keinen Anspruch auf Leistungen
 der Arbeitslosenversicherung. Dagegen haben sie Anspruch auf Schlechtwetterentschädigung und auf Entschädigung bei Zahlungsunfähigkeit des
 Arbeitgebers. Die Leistungen bei Vollarbeitslosigkeit übernimmt der Heimatstaat unter der Voraussetzung, dass sich die betreffenden Arbeitnehmer
 dort den Arbeitsämtern zur Verfügung stellen. Die in der Schweiz zurückgelegten Versicherungszeiten werden dabei so angerechnet, als ob sie im Herkunftsland zurückgelegt worden wären.
+
 1.3
 
 Der Teil der für die Arbeitnehmer gemäss Nummer 1.2 eingenommenen
@@ -2681,11 +2918,24 @@ Land anhand der Anzahl der pro Jahr beschäftigten Arbeitnehmer und
 der für jeden Arbeitnehmer durchschnittlich entrichteten jährlichen Beiträge (Beiträge der Arbeitgeber und der Arbeitnehmer) berechnet.
 b) Von dem so errechneten Betrag wird der Teil, der dem Prozentsatz der
 Arbeitslosenentschädigung verglichen mit allen übrigen unter Nummer 1.2 genannten Entschädigungen entspricht, den Heimatstaaten der
-Arbeitnehmer erstattet, während die Schweiz für spätere Leistungen eine Rücklage einbehält101.
-c) Die Schweiz übermittelt jedes Jahr eine Abrechnung der erstatteten
-Beiträge. Auf Anfrage gibt sie den Heimatstaaten die Berechnungsgrundlagen sowie den Betrag der Erstattungen bekannt. Die Heimatstaaten teilen der Schweiz jährlich die Zahl der Empfänger von Arbeitslosenleistungen gemäss Nummer 1.2 mit.
+
+111
+
+56
+
+Derzeit 12 Monate.
+
+Freizügigkeit. Abk. mit der EG
+
+c)
 
 2.
+
+0.142.112.681
+
+Arbeitnehmer erstattet, während die Schweiz für spätere Leistungen eine Rücklage einbehält112.
+Die Schweiz übermittelt jedes Jahr eine Abrechnung der erstatteten
+Beiträge. Auf Anfrage gibt sie den Heimatstaaten die Berechnungsgrundlagen sowie den Betrag der Erstattungen bekannt. Die Heimatstaaten teilen der Schweiz jährlich die Zahl der Empfänger von Arbeitslosenleistungen gemäss Nummer 1.2 mit.
 
 Ergeben sich für einen unter diese Regelung fallenden Mitgliedstaat wegen
 der Beendigung der Rückerstattungsregelung oder für die Schweiz wegen
@@ -2698,20 +2948,6 @@ Die Hilflosenentschädigungen im Rahmen des Bundesgesetzes vom 19. Juni 1959
 über die Alters- und Hinterlassenenversicherung in der geänderten Fassung vom
 8. Oktober 1999 werden nur dann gewährt, wenn die betreffende Person in der
 Schweiz wohnt.
-
-101
-
-52
-
-Erstattete Leistungen für die Arbeitnehmer, die ihren Anspruch auf Leistungen der
-Arbeitslosenversicherung in der Schweiz geltend machen werden, nachdem sie – während
-mehrerer Aufenthalte – innerhalb eines Zeitraums von zwei Jahren mindestens 12 Monate
-lang Beiträge gezahlt haben.
-
-Freizügigkeit. Abk. mit der EG
-
-0.142.112.681
-
 III. Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 Ungeachtet des Artikels 10 Absatz 2 der Verordnung (EWG) Nr. 1408/71 wird die
 Austrittsleistung nach dem schweizerischen Bundesgesetz vom 17. Dezember 1993
@@ -2720,13 +2956,20 @@ Schweiz endgültig zu verlassen, und der den schweizerischen Rechtsvorschriften
 nach den Bestimmungen des Titels II der Verordnung nicht mehr unterworfen ist,
 ausgezahlt, sofern diese Person die Schweiz innerhalb von fünf Jahren nach Inkrafttreten dieses Abkommens verlässt.
 
-53
+112
+
+Erstattete Leistungen für die Arbeitnehmer, die ihren Anspruch auf Leistungen der
+Arbeitslosenversicherung in der Schweiz geltend machen werden, nachdem sie – während
+mehrerer Aufenthalte – innerhalb eines Zeitraums von zwei Jahren mindestens 12 Monate
+lang Beiträge gezahlt haben.
+
+57
 
 0.142.112.681
 
 Migration
 
-Anhang III102
+Anhang III113
 
 Gegenseitige Anerkennung von Berufsqualifikationen
 (Diplome, Prüfungszeugnisse und sonstige Befähigungsnachweise)
@@ -2757,9 +3000,9 @@ Berufsqualifikationen (ABl. L 320 vom 6.12.2007, S. 3),
 Änderung des Anhangs II der Richtlinie 2005/36/EG des Europäischen
 Parlaments und des Rates über die Anerkennung von Berufsqualifikationen (ABl. L 205 vom 1.8.2008, S. 10),
 
-102
+113
 
-54
+58
 
 Fassung gemäss Art. 1 des Beschlusses Nr. 2/2011 des Gemischten Ausschusses
 EU-Schweiz vom 30. Sept. 2011, von der BVers genehmigt am 14. Dez, 2012
@@ -2767,7 +3010,9 @@ EU-Schweiz vom 30. Sept. 2011, von der BVers genehmigt am 14. Dez, 2012
 Rechte, die in der Richtlinie 2005/36/EG vorgesehen sind, gemäss der in diesem Beschluss und seinem Anhang festgelegten Bedingungen uneingeschränkt an (Art. 2 des
 genannten Beschlusses).
 Bereinigt gemäss Art. 1 des Beschlusses Nr. 1/2015 des Gemischten Ausschusses vom
-8. Juni 2015, in Kraft seit 8. Juni 2015 (AS 2015 2497).
+8. Juni 2015 (AS 2015 2497) und Art. 4 des Prot. vom 4. März 2016 (Aufnahme der
+Republik Kroatien infolge ihres Beitritts zur EU), von der BVers genehmigt am
+17. Juni 2016 und in Kraft seit 1. Jan. 2017 (AS 2016 5251 5233; BBl 2016 2223).
 
 Freizügigkeit. Abk. mit der EG
 
@@ -2828,7 +3073,7 @@ Berichtigung der Richtlinie 2005/36/EG des Europäischen Parlaments
 und des Rates vom 7. September 2005 über die Anerkennung von
 Berufsqualifikationen (ABl. L 271 vom 16.10.2007, S. 18),
 
-55
+59
 
 0.142.112.681
 –
@@ -2842,10 +3087,7 @@ Berufsqualifikationen (ABl. L 271 vom 16.10.2007, S. 18),
 –
 –
 –
-
-b.
-
-56
+–
 
 Migration
 
@@ -2869,7 +3111,56 @@ Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen (Anhang V)
 Mitteilung der Kommission – Meldung von Ausbildungsnachweisen –
 Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen (Anhang V) (ABl. C 183 vom 28.6.2013, S. 4),
 Mitteilung der Kommission – Meldung von Ausbildungsnachweisen –
-Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen (Anhang V) (ABl. C 301 vom 17.10.2013, S. 1).
+Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen (Anhang V) (ABl. C 301 vom 17.10.2013, S. 1),
+Akte über den Beitritt der Republik Kroatien (ABl. L 112 vom
+24. April 2012, S. 10), Anhang III (Liste gemäss Artikel 15 der Akte
+über den Beitritt der Republik Kroatien: Anpassungen der Rechtsakte
+der Organe – ABl. L 112 vom 24. April 2012, S. 41).
+Artikel 23 Absatz 5 der Richtlinie 2005/36/EG erhält folgende Fassung:
+
+«(5) Bei den Staatsangehörigen der Mitgliedstaaten, deren Ausbildungsnachweise
+vom früheren Jugoslawien verliehen wurden und die Aufnahme des Berufes des
+Arztes mit Grundausbildung und des Facharztes, der Krankenschwester und des
+Krankenpflegers, die für die allgemeine Pflege verantwortlich sind, des Zahnarztes,
+des Fachzahnarztes, des Tierarztes, der Hebamme, des Apothekers sowie des Architekten gestatten bzw. deren Ausbildung:
+a)
+
+im Falle Sloweniens vor dem 25. Juni 1991; und
+
+b)
+
+im Falle Kroatiens vor dem 8. Oktober 1991;
+
+aufgenommen wurde, erkennt jeder der Mitgliedstaaten unbeschadet des Artikels 43b diese Ausbildungsnachweise an, wenn die Behörden der vorgenannten
+60
+
+Freizügigkeit. Abk. mit der EG
+
+0.142.112.681
+
+Mitgliedstaaten bescheinigen, dass diese Ausbildungsnachweise hinsichtlich der
+Aufnahme und Ausübung des Berufes des Arztes mit Grundausbildung und des
+Facharztes, der Krankenschwester und des Krankenpflegers, die für die allgemeine
+Pflege verantwortlich sind, des Zahnarztes, des Fachzahnarztes, des Tierarztes, der
+Hebamme, des Apothekers – bezüglich der Tätigkeiten nach Artikel 45 Absatz 2 –
+sowie des Architekten – bezüglich der Tätigkeiten nach Artikel 48 – in ihrem Hoheitsgebiet die gleiche Rechtsgültigkeit haben wie die von ihnen verliehenen Ausbildungsnachweise und, im Falle von Architekten, wie die für diese Mitgliedstaaten
+in Anhang VI Nummer 6 aufgeführten Ausbildungsnachweise.
+Dieser Bescheinigung muss eine von den gleichen Behörden ausgestellte Bescheinigung darüber beigefügt sein, dass die betreffende Person in den fünf Jahren vor
+Ausstellung der Bescheinigung mindestens drei Jahre ununterbrochen tatsächlich
+und rechtmässig die betreffenden Tätigkeiten in ihrem Hoheitsgebiet ausgeübt hat.»
+Folgender Artikel 43b wird in die Richtlinie 2005/36/EG eingefügt:
+«Erworbene Rechte für die Tätigkeit als Hebamme/Geburtshelfer gelten nicht für die
+folgenden Ausbildungsnachweise, die in Kroatien vor dem 1. Juli 2013 erworben
+wurden: viša medicinska sestra ginekološko-opstetričkog smjera (Oberschwester/Oberpfleger für Frauenheilkunde und Geburtshilfe), medicinska sestra ginekološko-opstetričkog smjera (Krankenschwester/Krankenpfleger für Frauenheilkunde
+und Geburtshilfe), viša medicinska sestra primaljskog smjera (Oberschwester/
+Oberpfleger mit Hebammen-/Geburtshelferabschluss), medicinska sestra primaljskog smjera (Krankenschwester/Krankenpfleger mit Hebammen-/Geburtshelferabschluss), ginekološko-opstetrička primalja (Hebamme/Geburtshelfer für Frauenheilkunde und Geburtshilfe) und primalja (Hebamme/Geburtshelfer).»
+–
+
+Richtlinie 2013/25/EU des Rates vom 13. Mai 2013 zur Anpassung bestimmter Richtlinien im Bereich des Niederlassungsrechts und des freien
+Dienstleistungsverkehrs aufgrund des Beitritts der Republik Kroatien (ABl.
+L 158 vom 10. Juni 2013, S. 368), Anhang Teil A.
+
+b.
 
 Die Richtlinie 2005/36/EG gilt für die Zwecke dieses Abkommens mit folgenden Anpassungen:
 1. Die in den folgenden Artikeln der Richtlinie festgelegten Verfahren
@@ -2883,10 +3174,11 @@ einer Abweichung von der für die Antragsteller bestehenden
 Wahlmöglichkeit zwischen Anpassungslehrgang und Eignungsprüfung,
 – Artikel 15 Absätze 2 und 5 – Verfahren für die Annahme oder den
 Widerruf gemeinsamer Plattformen,
-
-Freizügigkeit. Abk. mit der EG
+61
 
 0.142.112.681
+
+Migration
 
 –
 
@@ -2926,21 +3218,21 @@ wird, unterrichtet die Kommission mit Kopie an den Gemischten Ausschuss über di
 Anhang II Nummer 1 der Richtlinie wird wie folgt ergänzt:
 «in der Schweiz:
 – diplomierter Augenoptiker, Opticien diplômé, ottico diplomato
-Erforderlich ist eine Schul- und Ausbildungszeit von insgesamt mindestens 17 Jahren, einschliesslich einer mindestens neunjährigen allgemei57
+Erforderlich ist eine Schul- und Ausbildungszeit von insgesamt mindestens 17 Jahren, einschliesslich einer mindestens neunjährigen allgemei-
+
+62
+
+Freizügigkeit. Abk. mit der EG
+
+–
+
+–
+
+–
+
+–
 
 0.142.112.681
-
-–
-
-–
-
-–
-
-–
-
-58
-
-Migration
 
 nen Schulbildung, einer vierjährigen beruflichen Ausbildung, die zum
 Teil im Unternehmen und zum Teil in einer berufsbildenden Einrichtung absolviert wird, vier Jahren Lehrausbildung oder Berufspraktikum,
@@ -2965,11 +3257,11 @@ Diploms, diesen Beruf als Selbständiger oder abhängig Beschäftigter
 auszuüben.
 diplomierter Orthopädist, Orthopédiste diplômé, ortopedista diplomato
 Erforderlich ist eine Schul- und Ausbildungszeit von insgesamt mindestens 18 Jahren, einschliesslich einer mindestens neunjährigen allgemeinen Schulbildung und einer vierjährigen beruflichen Ausbildung, die
-zum Teil im Unternehmen und zum Teil in einer berufsbildenden Ein-
+zum Teil im Unternehmen und zum Teil in einer berufsbildenden Ein63
 
 0.142.112.681
 
-Freizügigkeit. Abk. mit der EG
+Migration
 
 richtung absolviert wird, sowie fünf Jahren Lehrausbildung oder Berufspraktikum, einschliesslich Privatausbildung, sowie einer höheren
 Fachprüfung. Das Bestehen dieser Prüfung berechtigt den Inhaber des
@@ -3032,16 +3324,16 @@ Stichtag
 
 »
 f.
+«
+
+64
 
 Anhang V Ziffer 5.1.2 der Richtlinie wird wie folgt ergänzt:
 
-59
-
 0.142.112.681
 
-Migration
+Freizügigkeit. Abk. mit der EG
 
-«
 Land
 
 Ausbildungsnachweis
@@ -3089,8 +3381,6 @@ Schweiz
 
 Schweiz
 
-60
-
 Bezeichnung
 
 Anästhesiologie
@@ -3123,35 +3413,21 @@ Mindestdauer der fachärztlichen Weiterbildung: 3 Jahre
 Ophthalmologie
 Ophtalmologie
 Oftalmologia
+Hals-Nasen-Ohren-Heilkunde
+Mindestdauer der fachärztlichen Weiterbildung: 3 Jahre
 
-Freizügigkeit. Abk. mit der EG
-
-Land
-
-Schweiz
-
-Schweiz
-
-Schweiz
-
-Schweiz
-
-Schweiz
-
-Schweiz
-
-Schweiz
-
-Schweiz
-
-Schweiz
+65
 
 0.142.112.681
 
+Migration
+
+Land
+
 Bezeichnung
 
-Hals-Nasen-Ohren-Heilkunde
-Mindestdauer der fachärztlichen Weiterbildung: 3 Jahre
+Schweiz
+
 Oto-Rhino-Laryngologie
 Oto-rhino-laryngologie
 Otorinolaringoiatria
@@ -3197,23 +3473,59 @@ Radiologie
 Radiologia
 Strahlentherapie
 Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
-
-61
-
-0.142.112.681
-
-Migration
-
-Land
-
-Bezeichnung
-
-Schweiz
-
 Radio-Onkologie/Strahlentherapie
 Radio-oncologie/radiothérapie
 Radio-oncologia/radioterapia
 Plastische Chirurgie
+
+Schweiz
+
+Schweiz
+
+Schweiz
+
+Schweiz
+
+Schweiz
+
+Schweiz
+
+Schweiz
+
+Schweiz
+
+Schweiz
+
+66
+
+Freizügigkeit. Abk. mit der EG
+
+Land
+
+Schweiz
+
+Schweiz
+
+Schweiz
+
+Schweiz
+
+Schweiz
+
+Schweiz
+
+Schweiz
+
+Schweiz
+
+Schweiz
+
+Schweiz
+
+0.142.112.681
+
+Bezeichnung
+
 Mindestdauer der fachärztlichen Weiterbildung: 5 Jahre
 Plastische, Rekonstruktive und Ästhetische Chirurgie
 Chirurgie plastique, reconstructive et esthétique
@@ -3258,28 +3570,15 @@ Mindestdauer der fachärztlichen Weiterbildung: 3 Jahre
 Physikalische Medizin und Rehabilitation
 Médecine physique et réadaptation
 Medicina fisica e riabilitazione
+Haut- und Geschlechtskrankheiten
+Mindestdauer der fachärztlichen Weiterbildung: 3 Jahre
+Dermatologie und Venerologie
+Dermatologie et vénéréologie
+Dermatologia e venerologia
 
-Schweiz
+67
 
-Schweiz
-
-Schweiz
-
-Schweiz
-
-Schweiz
-
-Schweiz
-
-Schweiz
-
-Schweiz
-
-Schweiz
-
-62
-
-Freizügigkeit. Abk. mit der EG
+0.142.112.681
 
 Land
 
@@ -3301,15 +3600,14 @@ Schweiz
 
 Schweiz
 
-0.142.112.681
+Schweiz
+
+68
+
+Migration
 
 Bezeichnung
 
-Haut- und Geschlechtskrankheiten
-Mindestdauer der fachärztlichen Weiterbildung: 3 Jahre
-Dermatologie und Venerologie
-Dermatologie et vénéréologie
-Dermatologia e venerologia
 Tropenmedizin
 Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
 Tropen- und Reisemedizin
@@ -3352,19 +3650,6 @@ Allergologie et immunologie clinique
 Allergologia e immunologia clinica
 Nuklearmedizin
 Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
-
-63
-
-0.142.112.681
-
-Migration
-
-Land
-
-Bezeichnung
-
-Schweiz
-
 Nuklearmedizin
 Médecine nucléaire
 Medicina nucleare
@@ -3372,6 +3657,19 @@ Zahn-, Mund-, Kiefer- und Gesichtschirurgie
 (Grundausbildung des Arztes und des Zahnarztes)
 Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
 Mund-, Kiefer- und Gesichtschirurgie
+
+0.142.112.681
+
+Freizügigkeit. Abk. mit der EG
+
+Land
+
+Schweiz
+
+Schweiz
+
+Bezeichnung
+
 Chirurgie orale et maxillo-faciale
 Chirurgia oro-maxillo-facciale
 Medizinische Onkologie
@@ -3384,12 +3682,6 @@ Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
 Medizinische Genetik
 Génétique médicale
 Genetica medica
-
-Schweiz
-
-Schweiz
-
-Schweiz
 
 »
 h.
@@ -3424,13 +3716,7 @@ Medico generico
 »
 i.
 
-64
-
 Anhang V Ziffer 5.2.2 der Richtlinie wird wie folgt ergänzt:
-
-0.142.112.681
-
-Freizügigkeit. Abk. mit der EG
 
 «
 Land
@@ -3470,6 +3756,31 @@ Pflegefachmann
 Schulen, die staatlich anerkannte
 Bildungsgänge
 durchführen
+
+Pflegefachfrau,
+Pflegefachmann
+
+Infermiera diplomata e infermiere
+diplomato
+2. Bachelor of
+Science in Pflege
+
+Infirmière,
+infirmier
+Infermiera,
+infermiere
+
+30.
+September 2011
+
+69
+
+0.142.112.681
+
+Schweiz
+
+Migration
+
 Ecoles qui proposent des filières
 de formation
 reconnues par
@@ -3479,8 +3790,8 @@ formazione riconosciuti dallo Stato
 Höhere Fachschulen,
 die staatlich anerkannte Bildungsgänge durchführen
 
-Pflegefachfrau,
-Pflegefachmann
+Infirmière,
+infirmier
 
 Infirmière diplômée ES, infirmier
 diplômé ES
@@ -3501,27 +3812,9 @@ formazione riconosciuti dallo Stato
 
 Infermiera, infermiere
 
-Infermiera diplomata e infermiere
-diplomato
-2. Bachelor of
-Science in Pflege
-
-Schweiz
-
 3. Diplomierte
 Pflegefachfrau HF,
 diplomierter Pflegefachmann HF
-
-Infirmière,
-infirmier
-Infermiera,
-infermiere
-
-30.
-September 2011
-
-Infirmière,
-infirmier
 
 Infermiera,
 infermiere
@@ -3535,12 +3828,6 @@ Pflegefachmann
 j.
 
 Anhang V Ziffer 5.3.2 der Richtlinie wird wie folgt ergänzt:
-
-65
-
-0.142.112.681
-
-Migration
 
 «
 Land
@@ -3605,21 +3892,28 @@ Schweiz
 Diplom für
 Kieferorthopädie
 
-1. Juni 2002
 Eidgenössisches Departement
+1. Juni 2002
 des Innern und Schweizerische Zahnärzte-Gesellschaft
-Département fédéral de
-l’intérieur et Société Suisse d’Odontostomatologie
-Dipartimento federale
-dell’interno e Società Svizzera
-di Odontologia e Stomatologia
+
+70
+
+Stichtag
+
+0.142.112.681
+
+Freizügigkeit. Abk. mit der EG
 
 Diplôme fédéral
 d’orthodontiste
 Diploma di
 ortodontista
 
-Stichtag
+Département fédéral de
+l’intérieur et Société Suisse d’Odontostomatologie
+Dipartimento federale
+dell’interno e Società Svizzera
+di Odontologia e Stomatologia
 
 Oralchirurgie/Mundchirurgie
 Land
@@ -3653,13 +3947,7 @@ Stichtag
 »
 l.
 
-66
-
 Anhang V Ziffer 5.4.2 der Richtlinie wird wie folgt ergänzt:
-
-0.142.112.681
-
-Freizügigkeit. Abk. mit der EG
 
 «
 Land
@@ -3720,14 +4008,28 @@ anerkannte Bildungsgänge durchführen
 Ecoles qui proposent
 des filières de
 formation reconnues
-par l’Etat
-Scuole che propongono dei cicli di
-formazione riconosciuti dallo Stato
 
 Hebamme
 
 1. Juni
 2002
+
+Sage-femme diplômée
+
+Sage-femme
+
+71
+
+0.142.112.681
+
+Levatrice
+diplomata
+
+Migration
+
+par l’Etat
+Scuole che propongono dei cicli di
+formazione riconosciuti dallo Stato
 
 2. [Bachelor of
 Schulen, die staatlich
@@ -3747,15 +4049,9 @@ ZFH Hebamme»
 (Bachelor of Science
 ZHAW in Midwifery)
 
+Levatrice
+
 Hebamme
-
-Sage-femme diplômée
-Levatrice
-diplomata
-
-Sage-femme
-
-Levatrice
 
 1. Juni
 2002
@@ -3768,11 +4064,6 @@ Levatrice
 n.
 
 Anhang V Ziffer 5.6.2 der Richtlinie wird wie folgt ergänzt:
-67
-
-0.142.112.681
-
-Migration
 
 «
 Land
@@ -3833,23 +4124,45 @@ dell’Università
 della Svizzera
 Italiana
 
+Master of Arts
+
+Haute école
+
+72
+
+Zusätzliche
+Bescheinigung
+
+Akademisches
+Bezugsjahr
+
 1996–1997
 
-Master of Arts
+–
+
+2007–2008
+
+0.142.112.681
+
+Freizügigkeit. Abk. mit der EG
+
+Land
+
+Ausbildungsnachweis
+
+Ausstellende
+Stelle
+
 BFH/HES-SO en
 architecture,
 Master of Arts
 BFH/HES-SO
 in Architecture
 
-–
-Haute école
 spécialisée de Suisse
 occidentale (HES-SO)
 zusammen mit der
 Berner Fachhochschule (BFH)
-
-2007–2008
 
 Master of Arts BFH/
 HES-SO in Architektur, Master of Arts
@@ -3862,15 +4175,13 @@ occidentale (HES-SO)
 zusammen mit der
 Berner Fachhochschule (BFH)
 
-2007–2008
-
-68
-
 Zusätzliche
 Bescheinigung
 
 Akademisches
 Bezugsjahr
+
+2007–2008
 
 Master of Arts FHNW Fachhochschule
 Nordwestschweiz
@@ -3906,23 +4217,6 @@ Bauingenieurwesen
 –
 
 2007–2008
-
-0.142.112.681
-
-Freizügigkeit. Abk. mit der EG
-
-Land
-
-Ausbildungsnachweis
-
-Ausstellende
-Stelle
-
-Zusätzliche
-Bescheinigung
-
-Akademisches
-Bezugsjahr
 
 Master of Science
 MSc in Architecture,
@@ -3969,9 +4263,16 @@ arch. dipl. PF
 
 3. Architekt REG A
 Architecte REG A
-Architetto REG A
 
 2004–2005
+
+73
+
+0.142.112.681
+
+Migration
+
+Architetto REG A
 
 »
 2 a.
@@ -3991,19 +4292,15 @@ vom 1. Januar 1995 zur Anpassung der Dokumente betreffend den Beitritt neuer Mit
 Republik, der Republik Estland, der Republik Zypern, der Republik
 Lettland, der Republik Litauen, der Republik Ungarn, der Republik
 Malta, der Republik Polen, der Republik Slowenien und der Slowakischen Republik und die Anpassungen der Verträge auf denen die Europäische Union beruht (ABl. L 236 vom 23.9.2003, S. 33),
-
-69
-
-0.142.112.681
-–
-
-Migration
-
-Richtlinie 2006/100/EG des Rates vom 20. November 2006 zur Anpassung bestimmter Richtlinien im Bereich Freizügigkeit anlässlich des
+– Richtlinie 2006/100/EG des Rates vom 20. November 2006 zur Anpassung bestimmter Richtlinien im Bereich Freizügigkeit anlässlich des
 Beitritts Bulgariens und Rumäniens (ABl. L 363 vom 20.12.2006,
 S. 141).
+– Richtlinie 2013/25/EU des Rates vom 13. Mai 2013 zur Anpassung bestimmter Richtlinien im Bereich des Niederlassungsrechts und des
+freien Dienstleistungsverkehrs aufgrund des Beitritts der Republik Kroatien (ABl. L 158 vom 10. Juni 2013, S. 368), Anhang Teil B Nummer 1.
 
 b.
+
+74
 
 Die Richtlinie 77/249/EWG gilt für die Zwecke dieses Abkommens mit folgenden Anpassungen:
 1. In Artikel 1 Absatz 2 wird folgender Wortlaut angefügt:
@@ -4016,7 +4313,11 @@ gemäss Artikel 56 der Richtlinie 2005/36/EG von der Schweiz benannt
 wird, unterrichtet die Kommission mit Kopie an den Gemischten Ausschuss über die Rechtsvorschriften, die auf der Grundlage der Richtlinie
 77/249/EWG angenommen wurden.
 
+Freizügigkeit. Abk. mit der EG
+
 3 a.
+
+0.142.112.681
 
 398 L 0005: Richtlinie 98/5/EG des Europäischen Parlaments und des Rates
 vom 16. Februar 1998 zur Erleichterung der ständigen Ausübung des
@@ -4030,10 +4331,10 @@ Malta, der Republik Polen, der Republik Slowenien und der Slowakischen Republik 
 – Richtlinie 2006/100/EG des Rates vom 20. November 2006 zur Anpassung bestimmter Richtlinien im Bereich Freizügigkeit anlässlich des
 Beitritts Bulgariens und Rumäniens (ABl. L 363 vom 20.12.2006,
 S. 141).
+– Richtlinie 2013/25/EU des Rates vom 13. Mai 2013 zur Anpassung bestimmter Richtlinien im Bereich des Niederlassungsrechts und des
+freien Dienstleistungsverkehrs aufgrund des Beitritts der Republik Kroatien (ABl. L 158 vom 10. Juni 2013, S. 368), Anhang Teil B Nummer 2.
 
 b.
-
-70
 
 Die Richtlinie 98/5/EG gilt für die Zwecke dieses Abkommens mit folgenden Anpassungen:
 1. In Artikel 1 Absatz 2 Buchstabe a wird folgender Wortlaut angefügt:
@@ -4044,14 +4345,7 @@ Avvocato».
 2. Die Artikel 16 und 17 finden keine Anwendung. Der Schweizer Koordinator, der gemäss Artikel 56 der Richtlinie 2005/36/EG von der
 Schweiz benannt wird, unterrichtet die Kommission mit Kopie an den
 Gemischten Ausschuss über die Rechtsvorschriften, die auf der Grundlage der Richtlinie 98/5/EG angenommen wurden.
-
-Freizügigkeit. Abk. mit der EG
-
-3.
-
-0.142.112.681
-
-Artikel 14 wird wie folgt durchgeführt:
+3. Artikel 14 wird wie folgt durchgeführt:
 Die Kommission unterrichtet die Mitgliedstaaten über die von der
 Schweiz benannten zuständigen Behörden, sobald die Schweiz die
 Kommission hiervon – mit Kopie an den Gemischten Ausschuss – in
@@ -4067,17 +4361,26 @@ berufliche Verwendung dieser Stoffe umfassen, einschliesslich der Vermittlertät
 b.
 
 Die Richtlinie 74/556/EWG gilt für die Zwecke dieses Abkommens mit folgenden Anpassungen:
-1. Artikel 4 Absatz 3 wird wie folgt durchgeführt:
+75
+
+0.142.112.681
+1.
+
+2.
+
+5 a.
+
+Migration
+
+Artikel 4 Absatz 3 wird wie folgt durchgeführt:
 Die Kommission unterrichtet die Mitgliedstaaten über die von der
 Schweiz benannten zuständigen Behörden, sobald die Schweiz die
 Kommission hiervon – mit Kopie an den Gemischten Ausschuss – in
 Kenntnis gesetzt hat.
-2. Artikel 7 findet keine Anwendung. Der Schweizer Koordinator, der
+Artikel 7 findet keine Anwendung. Der Schweizer Koordinator, der
 gemäss Artikel 56 der Richtlinie 2005/36/EG von der Schweiz benannt
 wird, unterrichtet die Kommission mit Kopie an den Gemischten Ausschuss über die Rechtsvorschriften, die auf der Grundlage der Richtlinie
 74/556/EWG angenommen wurden.
-
-5 a.
 
 374 L 0557: Richtlinie 74/557/EWG des Rates vom 4. Juni 1974 über die
 Verwirklichung der Niederlassungsfreiheit und des freien Dienstleistungsverkehrs für die selbständigen Tätigkeiten und die Vermittlertätigkeiten des
@@ -4094,28 +4397,28 @@ Malta, der Republik Polen, der Republik Slowenien und der Slowakischen Republik 
 – Richtlinie 2006/101/EG des Rates vom 20. November 2006 zur Anpassung der Richtlinien 73/239/EWG, 74/557/EWG und 2002/83/EG im
 Bereich freier Dienstleistungsverkehr anlässlich des Beitritts Bulgariens
 und Rumäniens (ABl. L 363 vom 20.12.2006, S. 238).
+– Richtlinie 2013/25/EU des Rates vom 13. Mai 2013 zur Anpassung bestimmter Richtlinien im Bereich des Niederlassungsrechts und des
+freien Dienstleistungsverkehrs aufgrund des Beitritts der Republik Kroatien (ABl. L 158 vom 10. Juni 2013, S. 368), Anhang Teil C.
 
 b.
 
+76
+
 Die Richtlinie 74/557/EWG gilt für die Zwecke dieses Abkommens mit folgenden Anpassungen:
-71
-
-0.142.112.681
-1.
-
-2.
-
-3.
-
-Migration
-
-in der Schweiz:
+1. in der Schweiz:
 Alle Giftstoffe und Produkte, die im Chemikaliengesetz aufgeführt sind
 (systematische Sammlung des Bundesrechts (SR 813.1)), insbesondere
 diejenigen, die in den betreffenden Verordnungen (SR 813) und in
 den Verordnungen über umweltgefährdende Stoffe (SR 814.812.31,
 814.812.32 und 814.812.33) aufgeführt sind.
-Artikel 7 Absatz 5 wird wie folgt durchgeführt:
+2. Artikel 7 Absatz 5 wird wie folgt durchgeführt:
+
+Freizügigkeit. Abk. mit der EG
+
+3.
+
+0.142.112.681
+
 Die Kommission unterrichtet die Mitgliedstaaten über die von der
 Schweiz benannten zuständigen Behörden, sobald die Schweiz die
 Kommission hiervon – mit Kopie an den Gemischten Ausschuss – in
@@ -4145,15 +4448,15 @@ Rechtsakte, die die Vertragsparteien zur Kenntnis nehmen
 Die Vertragsparteien nehmen folgenden Rechtsakt zur Kenntnis:
 7.
 
-72
-
 389 X 0601: Empfehlung 89/601/EWG der Kommission vom 8. November
 1989 über die Ausbildung des Gesundheitspersonals in Krebsfragen (ABl.
 L 346 vom 27.11.1989, S. 1).
 
-Freizügigkeit. Abk. mit der EG
+77
 
 0.142.112.681
+
+Migration
 
 Protokoll über Zweitwohnungen in Dänemark
 Die Vertragsparteien kommen überein, das Protokoll Nr. 1 des Vertrags zur Gründung der Europäischen Gemeinschaft betreffend den Erwerb von Immobilien in
@@ -4165,11 +4468,11 @@ Die Vertragsparteien kommen überein, das Protokoll Nr. 2 der Akte über den Bei
 Finnlands zur Europäischen Union über die Ålandinseln auch auf dieses Abkommen
 anzuwenden.
 
-73
+78
+
+Freizügigkeit. Abk. mit der EG
 
 0.142.112.681
-
-Migration
 
 Schlussakte
 
@@ -4202,11 +4505,11 @@ Erklärung zur Teilnahme der Schweiz an den Ausschüssen.
 Geschehen zu Luxemburg am einundzwanzigsten Juni neunzehnhundertneunundneunzig.
 (Es folgen die Unterschriften)
 
-74
-
-Freizügigkeit. Abk. mit der EG
+79
 
 0.142.112.681
+
+Migration
 
 Gemeinsame Erklärung über eine allgemeine Liberalisierung
 der Dienstleistungen
@@ -4229,7 +4532,7 @@ Gemeinsame Erklärung über künftige zusätzliche Verhandlungen
 Die Europäische Gemeinschaft und die Schweizerische Eidgenossenschaft erklären,
 dass sie beabsichtigen, Verhandlungen aufzunehmen im Hinblick auf den Abschluss
 von Abkommen in Bereichen von gemeinsamem Interesse wie der Aktualisierung
-des Protokolls 2103 des Freihandelsabkommens von 1972 und der Beteiligung der
+des Protokolls 2114 des Freihandelsabkommens von 1972 und der Beteiligung der
 Schweiz an bestimmten Gemeinschaftsprogrammen in den Bereichen Bildung,
 Jugend, Medien, Statistik und Umwelt. Diese Verhandlungen sollten bald nach
 Abschluss der derzeitigen bilateralen Verhandlungen vorbereitet werden.
@@ -4242,15 +4545,15 @@ Erklärung der Schweiz zur Migrations- und Asylpolitik
 Die Schweiz bekräftigt ihren Willen zur Intensivierung der Zusammenarbeit mit der
 EU und ihren Mitgliedstaaten im Bereich der Migrations- und Asylpolitik. Mit Blick
 darauf ist die Schweiz bereit, an dem System der EU-Koordinierung im Bereich
-103
+114
+
+80
 
 SR 0.632.401.2
 
-75
+Freizügigkeit. Abk. mit der EG
 
 0.142.112.681
-
-Migration
 
 Asylanträge teilzunehmen, und schlägt die Aufnahme von Verhandlungen im Hinblick auf den Abschluss eines Parallelübereinkommens zum Dubliner Übereinkommen vor (Übereinkommen über die Bestimmung des zuständigen Staates für die
 Prüfung eines in einem Mitgliedstaat der Europäischen Gemeinschaften gestellten
@@ -4289,9 +4592,32 @@ Beratende Ausschüsse über Flugstrecken und die Anwendung der Wettbewerbsregeln
 
 Diese Ausschüsse treten ohne die Vertreter der Schweiz zu Abstimmungen zusammen.
 Was die übrigen Ausschüsse betrifft, die Bereiche behandeln, die unter diese Abkommen fallen und in denen die Schweiz den gemeinschaftlichen Besitzstand übernommen hat oder gleichwertige Rechtsvorschriften anwendet, so wird die Kommission die schweizerischen Sachverständigen gemäss der Regelung des Artikels 100
-EWR-Abkommen104 konsultieren.
-104
-
-76
+EWR-Abkommen115 konsultieren.
+115
 
 BBl 1992 IV 668
+
+81
+
+0.142.112.681
+
+Migration
+
+Erklärung der Schweiz
+zu autonomen Massnahmen ab dem Tag der Unterzeichnung des Prot.
+zur Aufnahme von Kroatien als Vertragspartei zum Abkommen über
+die Freizügigkeit116
+Vor Inkrafttreten der in diesem Protokoll festgelegten Übergangsregelungen gewährt
+die Schweiz auf der Grundlage ihrer Rechtsvorschriften Staatsangehörigen der
+Republik Kroatien vorläufigen Zugang zu ihrem Arbeitsmarkt. Zu diesem Zweck
+legt die Schweiz für kurzfristige und langfristige Arbeitserlaubnisse im Sinne des
+Artikels 10 Absatz 1 des Abkommens für die Staatsangehörigen der Republik Kroatien Höchstzahlen fest, die ab dem Tag der Unterzeichnung dieses Protokolls gelten.
+Gewährt werden jährlich 50 langfristige und 450 kurzfristige Arbeitserlaubnisse.
+Darüber hinaus werden jährlich 1000 Arbeitnehmer für Aufenthalte von weniger als
+4 Monaten zugelassen.
+
+116
+
+82
+
+AS 2016 5251; BBl 2016 2223
