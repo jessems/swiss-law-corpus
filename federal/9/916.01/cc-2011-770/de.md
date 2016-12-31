@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2016-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20161201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20161201-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 26. Oktober 2011 (Stand am 1. Dezember 2016)
+vom 26. Oktober 2011 (Stand am 1. Januar 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absätze 2 und 4, 24 Absatz 1, 177
@@ -50,11 +50,6 @@ Angabe der GEB in der Zollanmeldung
 
 Die anmeldepflichtige Person muss in der Zollanmeldung die Nummer der GEB des
 Importeurs, des Empfängers oder des Zwischenhändlers angeben.
-Art. 3
-
-Eingaben von Gesuchen, Meldungen und Steigerungsgeboten
-
-1 Per Telefax oder Internet übermittelte Eingaben sind zulässig.
 
 AS 2011 5325
 1
@@ -69,9 +64,13 @@ SR 632.10
 1
 
 916.01
+Art. 3
 
 Landwirtschaftliche Produktion
 
+Eingaben von Gesuchen, Meldungen und Steigerungsgeboten
+
+1 Per Telefax oder Internet übermittelte Eingaben sind zulässig.
 2 Als Zeitpunkt des Eingangs der Telefax- oder der Internet-Eingabe gilt der Auf-
 
 druck der Übermittlungszeit auf dem Fax beziehungsweise die Eingangszeit der
@@ -479,9 +478,9 @@ Werden die Kontingentsanteile nach der Reihenfolge der Annahme der Zollanmeldung
 6. Abschnitt:
 Verzicht auf die Verteilung von Zollkontingenten und
 Teilzollkontingenten
-Art. 26
+Art. 2619
 Wird auf eine Regelung für die Verteilung eines Zoll- oder Teilzollkontingents
-verzichtet, so können Kontingentsanteilsberechtigte jede Einfuhr zum KZA tätigen.
+verzichtet, so können Kontingentsanteilsberechtigte jede Einfuhr zum Kontingentszollansatz (KZA) tätigen.
 
 4. Kapitel: Marktordnungsspezifische Vorschriften
 1. Abschnitt: Einfuhr von Tieren der Pferdegattung
@@ -500,10 +499,14 @@ folgt freigegeben:
 
 a.
 
+19
+
 8
 
 1. Januar bis 31. Dezember (1. Tranche): 3000 Tiere zuzüglich der gemäss
 einer allfälligen Erhöhung des Zollkontingents nach Anhang 1 Ziffer 1 festgelegten Anzahl Tiere;
+Fassung gemäss Ziff. I der V vom 26. Okt. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4083).
 
 Agrareinfuhrverordnung
 
@@ -511,7 +514,7 @@ b.
 
 916.01
 
-1. Oktober bis 31. Dezember (2. Tranche): 822 Tiere.19
+1. Oktober bis 31. Dezember (2. Tranche): 822 Tiere.20
 
 3 Fohlen bei Fuss (bis zum Alter von sechs Monaten) können zum KZA eingeführt
 
@@ -523,7 +526,7 @@ die Mutter des Fohlens tragend im Rahmen des Zollverfahrens der vorübergehenden
 b.
 
 der mitgeführte Equidenpass nach Artikel 15c der Tierseuchenverordnung
-vom 27. Juni 199520 belegt, dass das Fohlen bei Fuss seine Mutter begleitet.
+vom 27. Juni 199521 belegt, dass das Fohlen bei Fuss seine Mutter begleitet.
 
 2. Abschnitt:
 Einfuhr von Getreide, Futtermitteln, Stroh sowie von Waren,
@@ -539,7 +542,7 @@ a.
 
 Für Waren mit Schwellenpreisen ist die Differenz zwischen dem Schwellenpreis oder dem Importrichtwert einerseits und der Summe des Warenpreises
 franko Zollgrenze, nicht veranlagt, und des Garantiefondsbeitrags (Art. 10
-LVG21) andererseits massgebend.
+LVG22) andererseits massgebend.
 
 b.
 
@@ -549,8 +552,8 @@ Futtermittelanteil zu multiplizieren.
 
 2 Die Oberzolldirektion passt gleichzeitig mit der Anpassung der Zollansätze nach
 Absatz 1 die Zollansätze nach Artikel 14 Absatz 3 des Zollgesetzes vom 18. März
-200522 an.
-3 Das Departement für Bildung und Forschung (WBF23) kann für landwirtschaftliche
+200523 an.
+3 Das Departement für Bildung und Forschung (WBF24) kann für landwirtschaftliche
 Erzeugnisse und Verarbeitungsprodukte aufgrund von deren Zusammensetzung
 Ausbeuteziffern festlegen.
 4 Das
@@ -561,11 +564,11 @@ WBF kann für Mischfutter der Tarifnummern 2309.9011, 2309.9081,
 5 Das BLW legt die Zollansätze für Mischungen von Getreide zu Futterzwecken so
 
 fest, dass sie dem höchsten aller Zollansätze für Getreide zu Futterzwecken entsprechen.
-19
 20
 21
 22
 23
+24
 
 Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
 (AS 2015 4545).
@@ -591,12 +594,12 @@ eine Regelung zur Verteilung verzichtet.
 
 dem zum KZA eingeführten Grobgetreide müssen im Durchschnitt eines
 Kalenderjahrs bei Speisehafer und Speisegerste mindestens 15 Prozent und bei
-Speisemais mindestens 45 Prozent für die menschliche Ernährung verwendet werden.24
+Speisemais mindestens 45 Prozent für die menschliche Ernährung verwendet werden.25
 
 3 Für Personen, die Grobgetreide nach Absatz 2 einführen, gelten die Bestimmungen
 
 zur Verwendungsverpflichtung nach den Artikeln 51–54 der Zollverordnung vom
-1. November 200625.26
+1. November 200626.27
 Art. 30
 
 Zollkontingent Hartweizen
@@ -613,7 +616,7 @@ eines Kalenderquartals zu mindestens 96 Prozent zur Teigwarenherstellung verwend
 3 Für Personen, die Hartweizen nach Absatz 2 einführen, gelten die Bestimmungen
 
 zur Verwendungsverpflichtung nach den Artikeln 51–54 der Zollverordnung vom
-1. November 200627.28
+1. November 200628.29
 Art. 31
 
 Zollkontingent Brotgetreide
@@ -628,11 +631,11 @@ die Perioden ändern. Es kann zudem den Beginn der Perioden ändern, damit diese
 nicht auf einen staatlich anerkannten Feiertag, einen Samstag oder einen Sonntag
 fällt.
 
-24
 25
 26
 27
 28
+29
 
 10
 
@@ -664,7 +667,7 @@ entrichten.
 
 festgelegten Mindestausbeuten nicht ein oder verwendet er die Mahlprodukte nicht
 gemäss Artikel 30 Absatz 2, so ist auf der Differenzmenge der Ausserkontingentszollansatz (AKZA) zu entrichten, der im Zeitpunkt der Entstehung der Zollschuld
-gültig war. Ist dieser Zeitpunkt nicht feststellbar, so wird der höchste im entsprechenden Kalenderquartal angewendete Zollansatz verrechnet.29
+gültig war. Ist dieser Zeitpunkt nicht feststellbar, so wird der höchste im entsprechenden Kalenderquartal angewendete Zollansatz verrechnet.30
 3 Erreicht
 
 ein Verarbeitungsbetrieb die in Artikel 30 Absatz 2 festgelegten Mindestausbeuten aus qualitativen Gründen nicht, so ist auf der Differenzmenge der im
@@ -691,7 +694,7 @@ Geltungsbereich
 
 Die Bestimmungen dieses Abschnitts gelten für:
 
-29
+30
 
 a.
 
@@ -716,7 +719,7 @@ Zuteilung der Anteile an den Teilzollkontingenten
 
 1 Anteile am Teilzollkontingent Nr. 07.1 werden nach dem Reglement vom 22. De-
 
-zember 193330 über die Einfuhr der Erzeugnisse der Freizonen in die Schweiz an die
+zember 193331 über die Einfuhr der Erzeugnisse der Freizonen in die Schweiz an die
 Kontingentsanteilsberechtigten zugeteilt.
 2 Das Teilzollkontingent Nr. 07.2 wird in zwei Tranchen versteigert, die erste Tran-
 
@@ -746,83 +749,78 @@ Erhöhung von Teilzollkontingenten
 Das BLW kann die Teilzollkontingente Nr. 07.2 und Nr. 07.4 bei ungenügender
 Versorgung des inländischen Markts nach Anhörung der interessierten Kreise vorübergehend erhöhen.
 
-4. Abschnitt: Einfuhr von Kartoffeln
+4. Abschnitt:32 Einfuhr von Kartoffeln und Kartoffelprodukten
 Art. 37
 
-Warenkategorien
+Warenkategorien des Teilzollkontingents Nr. 14.4
+(Kartoffelprodukte)
 
-1 Das Teilzollkontingent Nr. 14.1 (Kartoffeln) wird in folgende Warenkategorien
+1 Das BLW teilt die Gesamtmenge des Teilzollkontingents Nr. 14.4 nach Anhörung
 
-aufgeteilt:
-a.
+der interessierten Kreise und unter Berücksichtigung der Marktlage auf die einzelnen Warenkategorien auf.
+2 Es teilt das Teilzollkontingent Nr. 14.4 (Kartoffelprodukte) in folgende Warenka-
 
-Saatkartoffeln;
+tegorien auf:
 
-b.
-
-Speisekartoffeln;
-
-c.
-
-Veredelungskartoffeln.
-
-2 Das
-
-Teilzollkontingent Nr. 14.2 (Kartoffelprodukte) wird in folgende Warenkategorien aufgeteilt:
-a.
-
-30
+31
+32
 
 12
 
+a.
+
 Halbfabrikate zur Herstellung von Produkten der Tarifnummern 2103.9000
 und 2104.1000;
-
-SR 0.631.256.934.953
-
-Agrareinfuhrverordnung
 
 b.
 
 andere Halbfabrikate;
 
-c.
+SR 0.631.256.934.953
+Fassung gemäss Ziff. I der V vom 26. Okt. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4083).
 
-Fertigprodukte.
+Agrareinfuhrverordnung
+
+c.
 
 916.01
 
-3 Die Zuordnung der Tarifnummern zu den einzelnen Warenkategorien ist in An-
+Fertigprodukte.
 
-hang 1 Ziffer 9 geregelt.
+3 Die Zuordnung der Tarifnummern zu den einzelnen Warenkategorien des Teilzoll-
+
+kontingents Nr. 14.4 ist in Anhang 1 Ziffer 9 geregelt.
 Art. 38
 
-Aufteilung der Teilzollkontingente auf die Warenkategorien;
-Freigabe der Einfuhren
+Freigabe der Teilzollkontingente
 
-1 Das BLW teilt die Gesamtmenge der beiden Teilzollkontingente nach Anhörung
-
-der interessierten Kreise und unter Berücksichtigung der Marktlage auf die einzelnen Warenkategorien auf; es kann die Einfuhr zeitlich staffeln.
-2 Das BLW bestimmt die Periode, in der die zugeteilten Kartoffeln und Kartoffel-
-
-produkte eingeführt werden können.
+Das BLW bestimmt die Periode, in der Anteile an den Teilzollkontingenten Nr. 14.1
+(Saatkartoffeln), Nr. 14.2 (Veredelungskartoffeln) und Nr. 14.3 (Speisekartoffeln)
+ausgenützt werden können.
 Art. 39
 
 Erhöhung von Teilzollkontingenten
 
-Das BLW kann die Teilzollkontingente Nr. 14.1 (Kartoffeln) und Nr. 14.2 (Kartoffelprodukte) bei ungenügender Versorgung des inländischen Markts nach Anhörung
-der interessierten Kreise vorübergehend erhöhen.
+Das BLW kann die Teilzollkontingente Nr. 14.1–14.4 bei ungenügender Versorgung
+des inländischen Markts nach Anhörung der interessierten Kreise vorübergehend
+erhöhen.
 Art. 40
 
-Anteile am Teilzollkontingent Kartoffeln
+Anteile an den Teilzollkontingenten
 
-1 Anteile am Teilzollkontingent Nr. 14.1 werden nach der Inlandleistung der einzel-
+1 Anteile an den Teilzollkontingenten Nr. 14.1 (Saatkartoffeln) und Nr. 14.2 (Ver-
 
-nen Organisation beziehungsweise des einzelnen Betriebs im Verhältnis zu den
-gesamten rechtmässig geltend gemachten Inlandleistungen in Prozenten zugeteilt.
-2 Das BLW teilt nur Personen einen Kontingentsanteil zu, wenn ihre Inlandleistung
+edelungskartoffeln) sowie an deren vorübergehenden Erhöhungen werden nach der
+Inlandleistung der einzelnen Personen im Verhältnis zu den gesamten rechtmässig
+geltend gemachten Inlandleistungen in Prozenten zugeteilt.
+2 Das BLW teilt nur Personen einen Anteil an den Teilzollkontingenten Nr. 14.1 und
 
-mehr als 100 Tonnen beträgt.
+Nr. 14.2 zu, deren Inlandleistung mehr als 100 Tonnen beträgt.
+3–5 …33
+6 Anteile am Teilzollkontingent Nr. 14.4 (Kartoffelprodukte) werden versteigert. Für
+
+Halbfabrikate nach Artikel 37 Absatz 2 Buchstabe a sind nur Personen kontingentsanteilsberechtigt, die diese Produkte im eigenen Betrieb weiterverarbeiten.
 Art. 41
 
 Inlandleistung
@@ -831,25 +829,24 @@ Inlandleistung
 
 a.
 
-bei Saatkartoffeln: die Menge der inländischen Saatkartoffeln, die die Vermehrungsorganisationen während der Bemessungsperiode direkt von den
-Saatgutproduzenten zugekauft haben;
+beim Teilzollkontingent Nr. 14.1 (Saatkartoffeln): die Menge der inländischen Saatkartoffeln, die die Vermehrungsorganisationen während der
+Bemessungsperiode direkt von den Saatgutproduzenten zugekauft haben;
 
 b.
 
-bei Speisekartoffeln: die Menge der konsumfertig abgepackten inländischen
-Speisekartoffeln, die die Abpackbetriebe während der Bemessungsperiode
-an den Detailhandel geliefert haben;
+beim Teilzollkontingent Nr. 14.2 (Veredelungskartoffeln): die Menge der
+Veredelungskartoffeln, die die Veredelungsbetriebe während der Bemessungsperiode von inländischen Produzenten zur Verarbeitung übernommen
+haben;
 
-c.
-
-bei Veredelungskartoffeln: die Menge der Veredelungskartoffeln, die die
-Veredelungsbetriebe während der Bemessungsperiode zur Verarbeitung
-übernommen haben.
-
+c.34 …
 2 Als Bemessungsperiode gilt der Zeitraum zwischen dem 18. Monat (Juli) und dem
 
 7. Monat (Juni) vor der betreffenden Kontingentsperiode.
-3 Die geltend gemachte Inlandleistung muss nachweisbar sein.
+33
+34
+
+In Kraft ab:1. Jan. 2018 in Kraft.
+In Kraft ab:1. Jan. 2018 in Kraft.
 
 13
 
@@ -861,16 +858,10 @@ Art. 42
 
 Gesuche
 
-Die Gesuche um Anteile am Teilzollkontingent Nr. 14.1 (Kartoffeln) müssen bis
-spätestens am 30. September vor Beginn der Kontingentsperiode eintreffen.
+Die Gesuche um Anteile an den Teilzollkontingenten Nr. 14.1 (Saatkartoffeln),
+Nr. 14.2 (Veredelungskartoffeln) und Nr. 14.3 (Speisekartoffeln) müssen bis spätestens am 30. September vor Beginn der Kontingentsperiode eintreffen.
 Art. 43
-
-Anteile am Teilzollkontingent Kartoffelprodukte
-
-1 Anteile am Teilzollkontingent Nr. 14.2 werden versteigert.
-2 Für Halbfabrikate nach Artikel 37 Absatz 2 Buchstabe a sind nur Personen kontin-
-
-gentsanteilsberechtigt, die diese Produkte im eigenen Betrieb weiterverarbeiten.
+Aufgehoben
 
 5. Kapitel:
 Ausnahmen von der Einfuhrbewilligungspflicht, Einfuhrtoleranzen
@@ -881,12 +872,12 @@ Ausnahmen im Handelsverkehr
 
 Bei landwirtschaftlichen Erzeugnissen, für die es kein Zollkontingent nach Anhang 3 gibt, können Mengen bis 20 Kilogramm brutto ohne GEB eingeführt werden.
 Dies gilt nicht für Sendungen von landwirtschaftlichen Erzeugnissen der Tarifnummer ex1209.9100.
-Art. 4531
+Art. 4535
 
 Ausnahmen im Reiseverkehr
 
 Waren des Reiseverkehrs nach Artikel 16 Absatz 2 des Zollgesetzes vom 18. März
-200532 können ohne GEB eingeführt werden.
+200536 können ohne GEB eingeführt werden.
 
 2. Abschnitt: Landwirtschaftliche Erzeugnisse mit Zollkontingent
 Art. 46
@@ -900,12 +891,6 @@ Mengen bis 20 Kilogramm brutto ausserhalb des Zollkontingents ohne GEB eingefüh
 
 aufgrund besonderer Verhältnisse, namentlich für Ausstellungen oder ähnliche
 Veranstaltungen, sowie Einfuhren zur vorübergehenden Verwendung zu Versuchszwecken:
-
-31
-32
-
-14
-
 a.
 
 ohne Mengenbeschränkung von der GEB-Pflicht ausnehmen;
@@ -913,6 +898,14 @@ ohne Mengenbeschränkung von der GEB-Pflicht ausnehmen;
 b.
 
 zum KZA zulassen.
+
+3 Die Einfuhren nach Absatz 2 werden nicht an die zu verteilende Zollkontingents-
+
+menge angerechnet.
+35
+36
+
+14
 
 Fassung gemäss Anhang der V vom 2. April 2014, in Kraft seit 1. Juli 2014
 (AS 2014 979).
@@ -922,24 +915,21 @@ Agrareinfuhrverordnung
 
 916.01
 
-3 Die Einfuhren nach Absatz 2 werden nicht an die zu verteilende Zollkontingents-
-
-menge angerechnet.
 4 Das BLW kann im Einvernehmen mit der EZV die Kompetenz für die Erteilung
 
 von Bewilligungen nach Absatz 2 ganz oder teilweise an die Zollstellen delegieren.
-Art. 4733
+Art. 4737
 
 Ausnahmen im Reiseverkehr
 
 1 Landwirtschaftliche Erzeugnisse mit Zollkontingent nach Anhang 3 können ohne
 
 GEB eingeführt werden, wenn es sich um Waren des Reiseverkehrs nach Artikel 16
-Absatz 2 des Zollgesetzes vom 18. März 200534 handelt.
+Absatz 2 des Zollgesetzes vom 18. März 200538 handelt.
 2 Die Einfuhren nach Absatz 1 werden nicht an die zu verteilende Zollkontingents-
 
 menge angerechnet.
-Art. 4835
+Art. 4839
 
 6. Kapitel: Datenerhebung, Gebühren und Schutzmassnahmen
 Art. 49
@@ -970,9 +960,12 @@ Schutzmassnahmen
 
 (EZV) die erforderlichen organisatorischen Massnahmen für eine rechtzeitige und
 wirksame Anwendung der Schutzklauseln aus internationalen Abkommen im Agrarbereich.
-33
-34
-35
+2 Fällt aus Gründen der zeitlichen Dringlichkeit die Einholung des Entscheids des
+
+Bundesrats ausser Betracht, so entscheidet das WBF über die Anwendung.
+37
+38
+39
 
 Fassung gemäss Anhang der V vom 2. April 2014, in Kraft seit 1. Juli 2014
 (AS 2014 979).
@@ -986,9 +979,6 @@ Aufgehoben durch Anhang der V vom 2. April 2014, mit Wirkung seit 1. Juli 2014
 
 Landwirtschaftliche Produktion
 
-2 Fällt aus Gründen der zeitlichen Dringlichkeit die Einholung des Entscheids des
-
-Bundesrats ausser Betracht, so entscheidet das WBF über die Anwendung.
 3 Wenn angenommen werden muss, dass alle Voraussetzungen dazu erfüllt sind,
 
 können die Schutzklauseln ausnahmsweise auch dann angerufen werden, bevor alle
@@ -1015,7 +1005,7 @@ Art. 53
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Die Agrareinfuhrverordnung vom 7. Dezember 199836 wird aufgehoben.
+1 Die Agrareinfuhrverordnung vom 7. Dezember 199840 wird aufgehoben.
 2 Die Änderung bisherigen Rechts wird in Anhang 7 geregelt.
 
 Art. 54
@@ -1024,16 +1014,20 @@ Art. 54
 
 Für die Zuteilung von Kontingentsanteilen im Jahr 2012 nach Artikel 24 gilt das
 bisherige Recht.
-Art. 55
+Art. 54a41
 
-Inkrafttreten und Befristung
+Übergangsbestimmung zur Änderung vom 26. Oktober 2016
 
-1 Diese Verordnung tritt am 1. Januar 2012 in Kraft.
-2 Die Artikel 36 und 39 gelten bis zum 31. Dezember 2018. 37
+1 Das Teilzollkontingent Nr. 14.3 (Speisekartoffeln) wird für die Kontingentsperiode
 
-36
+2017 nach bisherigem Recht verteilt.
+2 Für die Berechnung der Anteile am Teilzollkontingent Nr. 14.3 (Speisekartoffeln)
 
-37
+gemäss Artikel 40 Absätze 3 Buchstabe b und 4 der Kontingentsperiode 2018 werden nur die Einfuhren im Zeitraum vom 1. Januar 2017 bis zum 30. Juni 2017 berücksichtigt.
+
+40
+
+41
 
 16
 
@@ -1043,14 +1037,32 @@ Ziff. 5, 2006 867 Anhang Ziff. 5 889 2507 2995 Anhang 4 Ziff. II 11 4845, 2007 1
 Anhang 4 Ziff. 49 2327 3417 Ziff. III 2 4477 Ziff. IV 62 4631 4971 6225, 2008 3559
 3817, 2009 1265 2585 5871, 2010 727 2323 3565 5539, 2011 2395 4389 4463 4773 5313
 5317]
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3931).
-
-916.01
+Eingefügt durch Ziff. I der V vom 26. Okt. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4083).
 
 Agrareinfuhrverordnung
 
-Anhang 138
+Art. 55
+
+916.01
+
+Inkrafttreten und Befristung
+
+1 Diese Verordnung tritt am 1. Januar 2012 in Kraft.
+2 Artikel 36 gilt bis zum 31. Dezember 2018.42
+
+42
+
+Fassung gemäss Ziff. I der V vom 26. Okt. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4083).
+
+17
+
+916.01
+
+Landwirtschaftliche Produktion
+
+Anhang 143
 (Art. 1 Abs. 1, 4, 5 Abs. 1, 7, 10, 13 Abs. 2, 27 Abs. 1, 32 Abs. 1, 34 und 37 Abs. 3)
 
 Verzeichnis der anwendbaren Zollansätze bei der Einfuhr von
@@ -1104,21 +1116,22 @@ Für die Einfuhr der aufgeführten Tiere und für Rindersperma ist eine GEB erfo
 2012 (TZV; SR 916.310) geregelt.
 Marktordnungsspezifische Vorschriften wie die Verteilung der Zollkontingente sind
 in der TZV geregelt.
+43
 
-38
+18
 
 Bereinigt gemäss Ziff. II Abs. 1 der V vom 23. Okt. 2013 (AS 2013 3931), Anhang der V
-vom 2. April 2014 (AS 2014 979), Ziff. I der V des BLW vom 22. Sept. 2014
-(AS 2014 3051), Ziff. II der V vom 29. Okt. 2014 (AS 2014 4001) und Ziff. I der V des
-BLW vom 17. Okt. 2016, in Kraft seit 1. Nov. 2016 (AS 2016 3575).
-
-17
+vom 2. April 2014 (AS 2014 979), Ziff. II der V vom 29. Okt. 2014 (AS 2014 4001),
+Anhang 3 Ziff. 11 der V vom 10. Juni 2016 über die Änderung des Zolltarifs
+(AS 2016 2445), Ziff. I der V des WBF vom 16. Sept. 2016 (AS 2016 3319), Ziff. I der V
+des BLW vom 17. Okt. 2016 (AS 2016 3575) und Ziff. II der V vom 26. Okt. 2016, in
+Kraft seit 1. Jan. 2017 (AS 2016 4083).
 
 916.01
 
-[1]
+Agrareinfuhrverordnung
 
-Landwirtschaftliche Produktion
+[1]
 
 Aufgeführt sind vom Generaltarif abweichende Zollansätze.
 Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze
@@ -1219,11 +1232,11 @@ gehören nicht zum Geltungsbereich der SV. Sie sind weder bewilligungspflichtig,
 noch werden sie dem Zollkontingent angerechnet. Tarifnummern, in die diese Produkte eingereiht werden können, sind in der 5. Spalte mit den Ergänzungen [3-3]
 oder [3-4] bezeichnet.
 
-18
+19
 
 916.01
 
-Agrareinfuhrverordnung
+Landwirtschaftliche Produktion
 
 [1]
 
@@ -1291,6 +1304,8 @@ ex 0201.2011
 0201.2019
 0201.2091
 
+20
+
 Zollansatz [1]
 (CHF)
 je Stück:
@@ -1348,35 +1363,35 @@ ohne GEB-Pflicht
 20
 0
 
+05.7
+05.7
+05.7
+06.4
+06.4
+05.7
+05.7
+05
+05.3
+05.5
+05.7
+05.712
+05
+05.3
+05.5
+05.7
+05.712
+05
+05.3
+05.5
+05.7
+05.712
+05
+
 Ergänzungen
 
-05.7
-05.7
-05.7
-06.4
-06.4
-05.7
-05.7
-05
-05.3
-05.5
-05.7
-05.712
-05
-05.3
-05.5
-05.7
-05.712
-05
-05.3
-05.5
-05.7
-05.712
-05
-
-19
-
 916.01
+
+Agrareinfuhrverordnung
 
 Tarifnummer
 
@@ -1437,10 +1452,6 @@ ex 0202.3011
 ex 0202.3091
 ex 0202.3091
 
-20
-
-Landwirtschaftliche Produktion
-
 Zollansatz [1]
 (CHF)
 
@@ -1527,54 +1538,55 @@ ohne GEB-Pflicht
 05.711
 05.712
 05.713
-05
-05.3
-05.5
-05.7
-05.712
-05
-05.3
-05.5
-05.7
-05.711
-05.712
-05.713
-05
-05.3
-05.5
-05.7
-05.712
-05
-05.3
-05.5
-05.7
-05.712
-05
-05.3
-05.5
-05.7
-05.712
-05
-05.3
-05.5
-05.7
-05.711
-05.712
-05.713
-05
-05.3
-05.5
-05.7
-05.712
-05
-05.3
-05.5
 
 Ergänzungen
 
-916.01
+05
+05.3
+05.5
+05.7
+05.712
+05
+05.3
+05.5
+05.7
+05.711
+05.712
+05.713
+05
+05.3
+05.5
+05.7
+05.712
+05
+05.3
+05.5
+05.7
+05.712
+05
+05.3
+05.5
+05.7
+05.712
+05
+05.3
+05.5
+05.7
+05.711
+05.712
+05.713
+05
+05.3
+05.5
+05.7
+05.712
+05
+05.3
+05.5
 
-Agrareinfuhrverordnung
+21
+
+916.01
 
 Tarifnummer
 
@@ -1634,6 +1646,10 @@ ex 0204.4110
 ex 0204.4110
 0204.4190
 0204.4210
+
+22
+
+Landwirtschaftliche Produktion
 
 Zollansatz [1]
 (CHF)
@@ -1705,50 +1721,49 @@ ohne GEB-Pflicht
 05.711
 05.712
 05.713
+06.4
+06.4
+06.4
+06.4
+06.4
+06.4
+05
+05.4
+05.6
+05.7
+05.72
+05
+05.4
+05.6
+05.7
+05.72
+05
+05.4
+05.6
+05.7
+05.72
+05
+05.4
+05.6
+05.7
+05.72
+05
+05.4
+05.6
+05.7
+05.72
+05
+05.4
+05.6
+05.7
+05.72
+05
 
 Ergänzungen
 
-06.4
-06.4
-06.4
-06.4
-06.4
-06.4
-05
-05.4
-05.6
-05.7
-05.72
-05
-05.4
-05.6
-05.7
-05.72
-05
-05.4
-05.6
-05.7
-05.72
-05
-05.4
-05.6
-05.7
-05.72
-05
-05.4
-05.6
-05.7
-05.72
-05
-05.4
-05.6
-05.7
-05.72
-05
-
-21
-
 916.01
+
+Agrareinfuhrverordnung
 
 Tarifnummer
 
@@ -1808,10 +1823,6 @@ ex 0206.2910
 0206.8010
 ex 0206.8010
 ex 0206.8010
-
-22
-
-Landwirtschaftliche Produktion
 
 Zollansatz [1]
 (CHF)
@@ -1891,6 +1902,9 @@ ohne GEB-Pflicht
 05.6
 05.7
 05.72
+
+Ergänzungen
+
 05
 05.4
 05.6
@@ -1931,11 +1945,9 @@ ohne GEB-Pflicht
 05.4
 05.6
 
-Ergänzungen
+23
 
 916.01
-
-Agrareinfuhrverordnung
 
 Tarifnummer
 
@@ -1995,6 +2007,10 @@ ex 0206.9010
 0207.6011
 0207.6019
 0207.6021
+
+24
+
+Landwirtschaftliche Produktion
 
 Zollansatz [1]
 (CHF)
@@ -2124,15 +2140,14 @@ Ergänzungen
 06.4
 06.4
 06.4
+06.4
+06.4
 
 [3-5]
 
-06.4
-06.4
-
-23
-
 916.01
+
+Agrareinfuhrverordnung
 
 Tarifnummer
 
@@ -2192,10 +2207,6 @@ ex 0210.2010
 1602.4111
 1602.4119
 1602.4191
-
-24
-
-Landwirtschaftliche Produktion
 
 Zollansatz [1]
 (CHF)
@@ -2343,9 +2354,11 @@ Ergänzungen
 06.2
 06.2
 
+25
+
 916.01
 
-Agrareinfuhrverordnung
+Landwirtschaftliche Produktion
 
 Tarifnummer
 
@@ -2456,6 +2469,9 @@ Tarifnummer
 
 0401.1010
 0401.2010
+0401.4000
+
+26
 
 Zollansatz
 je 100 kg brutto
@@ -2469,19 +2485,20 @@ ohne GEB-Pflicht
 
 0
 0
+20
 
 07.1
 07.1
+07.6
 
 Ergänzungen
 
-25
-
 916.01
+
+Agrareinfuhrverordnung
 
 Tarifnummer
 
-0401.4000
 0401.5010
 0401.5020
 0402.1000
@@ -2537,10 +2554,7 @@ ex 0406.9051
 0406.9059
 ex 0406.9059
 ex 0406.9059
-
-26
-
-Landwirtschaftliche Produktion
+0406.9060
 
 Zollansatz
 je 100 kg brutto
@@ -2576,7 +2590,6 @@ ohne GEB-Pflicht
 20
 20
 20
-20
 0
 20
 0
@@ -2606,6 +2619,7 @@ keine GEB-Pflicht
 0
 0
 0
+keine GEB-Pflicht
 keine GEB-Pflicht
 keine GEB-Pflicht
 keine GEB-Pflicht
@@ -2633,7 +2647,6 @@ keine GEB-Pflicht
 07.6
 07.6
 07.6
-07.6
 07.2
 07.6
 07.2
@@ -2685,6 +2698,7 @@ keine GEB-Pflicht
 07.6
 07
 07.5
+07.6
 07.6
 
 Ergänzungen
@@ -2703,9 +2717,11 @@ Ergänzungen
 [4-2]
 [4-2]
 
+27
+
 916.01
 
-Agrareinfuhrverordnung
+Landwirtschaftliche Produktion
 
 Tarifnummer
 
@@ -2713,7 +2729,6 @@ Zollansatz
 je 100 kg brutto
 [1] (CHF)
 
-0406.9060
 0406.9091
 0406.9099
 3501.1010
@@ -2732,12 +2747,10 @@ ohne GEB-Pflicht
 
 keine GEB-Pflicht
 keine GEB-Pflicht
-keine GEB-Pflicht
 0
 keine GEB-Pflicht
 keine GEB-Pflicht
 
-07.6
 07.6
 07.6
 08
@@ -2839,13 +2852,13 @@ Ergänzungen
 [5-2] [5-3]
 [5-2]
 
-11
+28
 
-27
+11
 
 916.01
 
-Landwirtschaftliche Produktion
+Agrareinfuhrverordnung
 
 6. Lebende Pflanzen
 Für die Einfuhr der aufgeführten Erzeugnisse ist keine GEB erforderlich.
@@ -2934,8 +2947,6 @@ Zollansatz je 100 kg brutto
 90.00
 40.00
 
-28
-
 Anzahl kg brutto
 ohne GEB-Pflicht
 
@@ -2964,9 +2975,11 @@ Zollkontingent
 [7-1]
 [7-1]
 
+29
+
 916.01
 
-Agrareinfuhrverordnung
+Landwirtschaftliche Produktion
 
 Tarifnummer
 
@@ -2988,23 +3001,21 @@ Zollkontingent
 [7-1]
 
 8. Marktordnung Schnittblumen
-Für die Einfuhr der aufgeführten Erzeugnisse ist in der Zeit vom 1. Mai bis
+Für die Einfuhr der aufgeführten Erzeugnisse ist in der Zeit vom 1. Mai bis zum
 25. Oktober eine GEB erforderlich. Ausnahmen sind in der 3. Spalte vermerkt.
 Einfuhren im Reiseverkehr sind in Artikel 47 geregelt.
-Marktordnungsspezifische Vorschriften wie die Verteilung der Zollkontingente sind
-in der Verordnung vom 7. Dezember 1998 über die Ein- und Ausfuhr von Gemüse,
-Obst und Gartenbauerzeugnissen (VEAGOG; SR 916.121.10) geregelt.
 [1]
 
 Aufgeführt sind vom Generaltarif abweichende Zollansätze.
-Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.
+Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze
+einsehbar.
 
 [8-1]
 
-Für die zeitliche Aufteilung (Art. 13 VEAGOG) und die Zuteilung (Art. 14
-VEAGOG) werden das Zollkontingent Nr. 13 und das Zollkontingent
-Nr. 105 nach Anhang 2 der Freihandelsverordnung 1 vom 18. Juni 2008
-(SR 632.421.0) zusammengezählt.
+Auf eine Regelung zur Verteilung des Zollkontingents Nr. 13 wird verzichtet, jede Einfuhr wird zum KZA zugelassen (Art. 26 AEV; Art. 12
+VEAGOG [SR 916.121.10]). Das Zollkontingent Nr. 105 nach Anhang 2 der
+Freihandelsverordnung 1 vom 18. Juni 2008 (SR 632.421.0) wird nach der
+Reihenfolge der Annahme der Zollanmeldungen zugeteilt.
 
 Tarifnummer
 
@@ -3014,266 +3025,96 @@ je 100 kg brutto
 
 0603.1110
 0603.1120
-
-12.50
-878.00
-702.00
-562.00
-379.00
-196.00
-12.50
-
 0603.1210
 0603.1220
-
 0603.1310
 0603.1320
-
 0603.1410
 0603.1420
-
-301.00
-241.00
-193.00
-137.00
-81.00
-25.00
-552.00
-442.00
-354.00
-244.00
-134.00
-25.00
-552.00
-442.00
-354.00
-244.00
-134.00
-25.00
-
-Anzahl kg brutto
-ohne GEB-Pflicht
-
-Zollkontingent
-(Nr) [8-1]
-
-0
-20
-20
-20
-20
-20
-20
-0
-20
-20
-20
-20
-20
-20
-0
-20
-20
-20
-20
-20
-20
-0
-20
-20
-20
-20
-20
-20
-
-13
-
-13
-
-13
-
-13
-
-Ergänzungen
-
-ab 01.01.2013
-ab 01.01.2014
-ab 01.01.2015
-ab 01.01.2016
-ab 01.01.2017
-ab 01.01.2013
-ab 01.01.2014
-ab 01.01.2015
-ab 01.01.2016
-ab 01.01.2017
-ab 01.01.2013
-ab 01.01.2014
-ab 01.01.2015
-ab 01.01.2016
-ab 01.01.2017
-ab 01.01.2013
-ab 01.01.2014
-ab 01.01.2015
-ab 01.01.2016
-ab 01.01.2017
-
-29
-
-916.01
-
-Landwirtschaftliche Produktion
-
-Tarifnummer
-
-Zollansatz
-je 100 kg brutto
-[1] (CHF)
-
 0603.1510
 0603.1520
-
-552.00
-442.00
-354.00
-244.00
-134.00
-25.00
-
 0603.1911
 0603.1918
 0603.1921
-
-552.00
-442.00
-354.00
-244.00
-134.00
-25.00
-552.00
-442.00
-354.00
-244.00
-134.00
-25.00
-
 0603.1928
+
+12.50
+12.50
+25.00
+25.00
+25.00
+25.00
+25.00
+25.00
 
 Anzahl kg brutto
 ohne GEB-Pflicht
 
 Zollkontingent
-(Nr) [8-1]
+(Nr.) [8-1]
 
 0
 20
+0
 20
+0
 20
+0
 20
-20
+0
 20
 0
 0
 20
 20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
 
-13
+13, 105
+13, 105
+13, 105
+13, 105
+13, 105
+13, 105
+13, 105
 
-Ergänzungen
-
-ab 01.01.2013
-ab 01.01.2014
-ab 01.01.2015
-ab 01.01.2016
-ab 01.01.2017
-
-13
-13
-
-ab 01.01.2013
-ab 01.01.2014
-ab 01.01.2015
-ab 01.01.2016
-ab 01.01.2017
-ab 01.01.2013
-ab 01.01.2014
-ab 01.01.2015
-ab 01.01.2016
-ab 01.01.2017
-
-9. Marktordnung Kartoffeln, inklusive Saatkartoffeln
-sowie Kartoffelprodukte
+9. Marktordnung Kartoffeln und Kartoffelprodukte
 Für die Einfuhr der aufgeführten Erzeugnisse im Zollkontingent ist eine GEB erforderlich. Einfuhren aus Freizonen nach dem Reglement vom 22. Dezember 1933 über
 die Einfuhr der Erzeugnisse der Freizonen in die Schweiz (SR 0.631.256.934.953)
 unterstehen keiner GEB-Pflicht. Weitere Ausnahmen sind in der 3. und 5. Spalte
 vermerkt.
 Einfuhren im Reiseverkehr sind in Artikel 47 geregelt.
 Marktordnungsspezifische Vorschriften wie die Verteilung der Teilzollkontingente
-sind in Artikel 37–43 geregelt. In der Spalte Warenkategorie ist die Unterteilung der
-Teilzollkontingente 14.1 und 14.2 nach Artikel 37 angegeben.
-[1]
-
-Aufgeführt sind vom Generaltarif abweichende Zollansätze.
-Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.
-
-[9-1]
-
-Der Zollansatz ist in der Verordnung des EFD vom 27. Januar 2005 über
-die anwendbaren beweglichen Teilbeträge (bT) bei der Einfuhr von Erzeugnissen aus Landwirtschaftsprodukten (SR 632.111.722.1) festgelegt.
-
-[9-2]
-
-nicht betroffen von den marktordnungsspezifischen Vorschriften
-
-Tarifnummer
-
-0701.1010
-
-30
-
-Zollansatz je
-100 kg brutto
-[1] (CHF)
-
-1.40
-
-Anzahl kg brutto
-ohne GEB-Pflicht
-
-Teilzollkontingent
-(Nr)
-
-Warenkategorie und
-Ergänzungen
-
-0
-
-14.1
-
-Saatkartoffeln
+sind in den Artikeln 37–42 geregelt. In der Spalte «Warenkategorie und Ergänzun30
 
 916.01
 
 Agrareinfuhrverordnung
 
+gen» ist die Unterteilung des Teilzollkontingents 14.4 nach Artikel 37 Absatz 2
+angegeben.
+[1]
+
+Aufgeführt sind vom Generaltarif abweichende Zollansätze.
+Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze
+einsehbar.
+
+[9-1]
+
+Der Zollansatz ist in der Verordnung des EFD vom 27. Januar 2005 über die
+anwendbaren beweglichen Teilbeträge bei der Einfuhr von Erzeugnissen aus
+Landwirtschaftsprodukten (SR 632.111.722.1) festgelegt.
+
+[9-2]
+
+Nicht betroffen von den marktordnungsspezifischen Vorschriften.
+
 Tarifnummer
 
-Zollansatz je
-100 kg brutto
-[1] (CHF)
-
+0701.1010
 0701.9010
 ex 0701.9010
 ex 0701.9010
+0701.9091
+0701.9099
 0710.1010
 0710.9021
 0712.9021
@@ -3295,71 +3136,54 @@ ex 0701.9010
 2005.9921
 2005.9951
 
+Zollansatz je 100
+kg brutto
+[1] (CHF)
+
+1.40
 6.00
 
-bT [9-1]
-bT [9-1]
+[9-1]
+[9-1]
 
 785.00
 257.30
 
-Anzahl kg brutto
-ohne GEB-Pflicht
+Anzahl kg brutto ohne GEB-Pflicht
 
-Teilzollkontingent
-(Nr)
-
-0
-
-14.1
-14.1
-14.1
-14.2
-14.2
-14.2
-14.2
-14.2
-14.2
-14.2
-14.2
-14.2
-14.2
-14.2
-14.2
-14.2
-14.2
-
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-keine GEB-Pflicht
-0
-0
-keine GEB-Pflicht
-0
-0
-
-14.2
-14.2
-14.2
-14.2
+Teilzollkontingent (Nr.)
 
 Warenkategorie und
 Ergänzungen
 
-Speisekartoffeln
+0
+0
+
+14.1
+
+Saatkartoffeln
+
+14.2
+14.3
+
 Veredelungskart.
+Speisekartoffeln
+
+14.4
+14.4
+14.4
+14.4
+14.4
+14.4
+14.4
+14.4
+14.4
+14.4
+14.4
+14.4
+14.4
+14.4
+
 Halbfabrikate
 Halbfabrikate
 Halbfabrikate
@@ -3380,6 +3204,34 @@ Fertigprodukte
 [9-2]
 Fertigprodukte
 Fertigprodukte
+
+20
+20
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+keine GEB-Pflicht
+0
+0
+keine GEB-Pflicht
+0
+0
+
+14.4
+14.4
+14.4
+14.4
 
 10. Marktordnung Frisches Gemüse
 Für die Einfuhr der aufgeführten Erzeugnisse ist eine GEB erforderlich. Einfuhren
@@ -3390,6 +3242,12 @@ Einfuhren im Reiseverkehr sind in Artikel 47 geregelt.
 Marktordnungsspezifische Vorschriften sind in der VEAGOG (SR 916.121.10)
 geregelt. Die Tarifnummern ohne GEB-Pflicht sind von den Regelungen der
 VEAGOG nicht betroffen [10-4].
+31
+
+916.01
+
+Landwirtschaftliche Produktion
+
 [1]
 
 Aufgeführt sind vom Generaltarif abweichende Zollansätze.
@@ -3404,12 +3262,6 @@ Die Tarifnummern-Gruppe nach Artikel 4 VEAGOG ist in der 5. Spalte angegeben.
 [10-2.1] 1. Gruppe (Tomaten)
 [10-2.2] 2. Gruppe (Lollo)
 [10-2.3] 3. Gruppe (Bohnen)
-31
-
-916.01
-
-Landwirtschaftliche Produktion
-
 [10-2.4] 4. Gruppe (Stangensellerie)
 [10-3]
 
@@ -3452,23 +3304,6 @@ ex 0702.0021
 0703.1071
 0703.1079
 0703.9010
-0703.9011
-0703.9019
-0703.9020
-0703.9021
-0703.9029
-0703.9090
-0704.1010
-0704.1011
-0704.1019
-0704.1020
-0704.1021
-0704.1029
-0704.1090
-0704.1091
-0704.1099
-0704.2010
-0704.2011
 
 32
 
@@ -3485,11 +3320,6 @@ Zollansatz je
 250.00
 
 100.00
-
-130.00
-130.00
-
-120.00
 
 Anzahl kg brutto
 ohne GEB-Pflicht
@@ -3532,23 +3362,6 @@ keine GEB-Pflicht
 0
 20
 20
-0
-20
-20
-0
-20
-keine GEB-Pflicht
-20
-0
-20
-20
-0
-20
-20
-0
-20
-20
-0
 
 15
 15
@@ -3584,26 +3397,6 @@ bei Vollversorgung
 15
 15
 15
-
-bei Vollversorgung
-
-15
-15
-15
-15
-15
-15
-15
-15
-15
-
-bei Vollversorgung
-bei Vollversorgung
-[10-4]
-
-15
-15
-15
 15
 15
 15
@@ -3616,6 +3409,23 @@ Agrareinfuhrverordnung
 
 Tarifnummer
 
+0703.9011
+0703.9019
+0703.9020
+0703.9021
+0703.9029
+0703.9090
+0704.1010
+0704.1011
+0704.1019
+0704.1020
+0704.1021
+0704.1029
+0704.1090
+0704.1091
+0704.1099
+0704.2010
+0704.2011
 0704.2019
 0704.9011
 0704.9018
@@ -3655,6 +3465,157 @@ Tarifnummer
 0705.1199
 0705.1910
 0705.1911
+
+Zollansatz je
+100 kg brutto
+[1] (CHF)
+
+130.00
+130.00
+
+120.00
+
+100.00
+100.00
+
+100.00
+120.00
+100.00
+
+150.00
+
+150.00
+150.00
+150.00
+
+Anzahl kg brutto
+ohne GEB-Pflicht
+
+Zollkontin- Ergänzungen
+gent (Nr)
+
+0
+20
+20
+0
+20
+keine GEB-Pflicht
+20
+0
+20
+20
+0
+20
+20
+0
+20
+20
+0
+20
+20
+0
+20
+20
+0
+20
+20
+0
+20
+20
+0
+20
+20
+0
+20
+20
+0
+20
+20
+0
+20
+20
+0
+20
+20
+0
+20
+20
+0
+20
+20
+0
+20
+20
+0
+20
+20
+0
+
+15
+15
+15
+15
+15
+15
+
+bei Vollversorgung
+bei Vollversorgung
+[10-4]
+
+15
+15
+15
+15
+15
+15
+15
+15
+15
+15
+15
+15
+15
+15
+15
+15
+15
+15
+15
+15
+15
+15
+15
+15
+15
+15
+15
+15
+15
+15
+15
+15
+
+bei Vollversorgung
+
+bei Vollversorgung
+bei Vollversorgung
+
+bei Vollversorgung
+bei Vollversorgung
+bei Vollversorgung
+
+bei Vollversorgung
+
+bei Vollversorgung
+bei Vollversorgung
+bei Vollversorgung
+
+33
+
+916.01
+
+Tarifnummer
+
 0705.1919
 0705.1920
 0705.1921
@@ -3672,160 +3633,6 @@ Tarifnummer
 0705.1991
 0705.1999
 0705.2110
-
-Zollansatz je
-100 kg brutto
-[1] (CHF)
-
-100.00
-100.00
-
-100.00
-120.00
-100.00
-
-150.00
-
-150.00
-150.00
-150.00
-100.00
-400.00
-400.00
-400.00
-
-400.00
-
-Anzahl kg brutto
-ohne GEB-Pflicht
-
-20
-20
-0
-20
-20
-0
-20
-20
-0
-20
-20
-0
-20
-20
-0
-20
-20
-0
-20
-20
-0
-20
-20
-0
-20
-20
-0
-20
-20
-0
-20
-20
-0
-20
-20
-0
-20
-20
-0
-20
-20
-0
-20
-20
-0
-20
-20
-0
-20
-20
-0
-20
-20
-0
-20
-20
-
-Zollkontin- Ergänzungen
-gent (Nr)
-
-15
-15
-15
-15
-15
-15
-15
-15
-15
-15
-15
-15
-15
-15
-15
-15
-15
-15
-15
-15
-15
-15
-15
-15
-15
-15
-15
-15
-15
-15
-15
-15
-15
-15
-15
-15
-15
-
-bei Vollversorgung
-bei Vollversorgung
-
-bei Vollversorgung
-bei Vollversorgung
-bei Vollversorgung
-
-bei Vollversorgung
-
-bei Vollversorgung
-bei Vollversorgung
-bei Vollversorgung
-bei Vollversorgung
-bei Vollversorgung
-[10-2.2]
-[10-2.2]
-bei Vollversorgung [10-2.2]
-[10-2.2]
-[10-2.2]
-bei Vollversorgung [10-2.2]
-
-bei Vollversorgung
-
-33
-
-916.01
-
-Tarifnummer
-
 0705.2111
 0705.2119
 0705.2910
@@ -3865,6 +3672,163 @@ Tarifnummer
 0706.9028
 0706.9029
 0706.9030
+
+34
+
+Landwirtschaftliche Produktion
+
+Zollansatz je
+100 kg brutto
+[1] (CHF)
+
+100.00
+400.00
+400.00
+400.00
+
+400.00
+
+200.00
+250.00
+
+250.00
+
+100.00
+250.00
+120.00
+150.00
+100.00
+
+Anzahl kg brutto
+ohne GEB-Pflicht
+
+20
+20
+0
+20
+20
+0
+20
+20
+0
+20
+20
+0
+20
+20
+0
+20
+20
+0
+20
+20
+0
+20
+20
+0
+20
+20
+0
+20
+20
+0
+20
+20
+0
+20
+20
+0
+20
+20
+0
+20
+20
+0
+20
+20
+0
+20
+20
+0
+20
+20
+0
+20
+20
+0
+20
+20
+
+Zollkontin- Ergänzungen
+gent (Nr)
+
+15
+15
+15
+15
+15
+15
+15
+15
+15
+15
+15
+15
+15
+15
+15
+15
+15
+15
+15
+15
+15
+15
+
+bei Vollversorgung
+bei Vollversorgung
+[10-2.2]
+[10-2.2]
+bei Vollversorgung [10-2.2]
+[10-2.2]
+[10-2.2]
+bei Vollversorgung [10-2.2]
+
+bei Vollversorgung
+
+bei Vollversorgung
+bei Vollversorgung
+
+bei Vollversorgung
+
+15
+15
+15
+15
+15
+15
+15
+15
+15
+15
+15
+15
+15
+15
+15
+
+bei Vollversorgung
+bei Vollversorgung
+bei Vollversorgung
+bei Vollversorgung
+bei Vollversorgung
+
+916.01
+
+Agrareinfuhrverordnung
+
+Tarifnummer
+
 0706.9031
 0706.9039
 0706.9040
@@ -3882,159 +3846,6 @@ ex 0706.9090
 0707.0011
 0707.0019
 0707.0020
-
-34
-
-Landwirtschaftliche Produktion
-
-Zollansatz je
-100 kg brutto
-[1] (CHF)
-
-200.00
-250.00
-
-250.00
-
-100.00
-250.00
-120.00
-150.00
-100.00
-
-200.00
-150.00
-350.00
-
-100.00
-
-Anzahl kg brutto
-ohne GEB-Pflicht
-
-Zollkontin- Ergänzungen
-gent (Nr)
-
-0
-20
-20
-0
-20
-20
-0
-20
-20
-0
-20
-20
-0
-20
-20
-0
-20
-20
-0
-20
-20
-0
-20
-20
-0
-20
-20
-0
-20
-20
-0
-20
-20
-0
-20
-20
-0
-20
-20
-0
-20
-20
-0
-20
-20
-0
-20
-20
-0
-20
-keine GEB-Pflicht
-keine GEB-Pflicht
-20
-0
-20
-20
-
-15
-15
-15
-15
-15
-15
-15
-15
-15
-15
-15
-
-bei Vollversorgung
-bei Vollversorgung
-
-bei Vollversorgung
-
-15
-15
-15
-15
-15
-15
-15
-15
-15
-15
-15
-15
-15
-15
-
-bei Vollversorgung
-bei Vollversorgung
-bei Vollversorgung
-bei Vollversorgung
-bei Vollversorgung
-
-15
-15
-15
-15
-15
-15
-15
-15
-15
-15
-15
-15
-
-bei Vollversorgung
-bei Vollversorgung
-bei Vollversorgung
-[10-4]
-[10-3] [10-4]
-bei Vollversorgung
-
-916.01
-
-Agrareinfuhrverordnung
-
-Tarifnummer
-
 0707.0021
 0707.0029
 0707.0030
@@ -4074,28 +3885,16 @@ Tarifnummer
 0709.3011
 0709.3019
 0709.4010
-0709.4011
-0709.4019
-0709.4020
-0709.4021
-0709.4029
-0709.4090
-0709.4091
-0709.4099
-0709.6011
-0709.6012
-0709.6090
-0709.7010
-0709.7011
-0709.7019
-0709.7090
-0709.9110
-0709.9120
 
 Zollansatz je
 100 kg brutto
 [1] (CHF)
 
+200.00
+150.00
+350.00
+
+100.00
 100.00
 
 200.00
@@ -4104,12 +3903,6 @@ Zollansatz je
 200.00
 
 480.00
-
-150.00
-200.00
-200.00
-
-10.00
 
 150.00
 
@@ -4127,6 +3920,23 @@ gent (Nr)
 20
 0
 20
+20
+0
+20
+keine GEB-Pflicht
+keine GEB-Pflicht
+20
+0
+20
+20
+0
+20
+20
+0
+20
+20
+0
+20
 keine GEB-Pflicht
 20
 0
@@ -4158,28 +3968,28 @@ keine GEB-Pflicht
 0
 20
 20
-0
-20
-20
-0
-20
-20
-0
-20
-keine GEB-Pflicht
-keine GEB-Pflicht
-keine GEB-Pflicht
-20
-0
-20
-keine GEB-Pflicht
-20
-0
 
 15
 15
 15
+15
+15
+15
+15
+15
+15
+15
+15
+15
+15
+15
 
+bei Vollversorgung
+bei Vollversorgung
+bei Vollversorgung
+[10-4]
+[10-3] [10-4]
+bei Vollversorgung
 bei Vollversorgung
 
 15
@@ -4198,19 +4008,6 @@ bei Vollversorgung
 bei Vollversorgung
 [10-4]
 
-15
-15
-15
-15
-15
-15
-15
-15
-15
-15
-15
-15
-15
 15
 15
 15
@@ -4237,17 +4034,6 @@ bei Vollversorgung
 [10-4]
 vom 4. Juli bis 9. September
 [10-2.4]
-[10-2.4]
-bei Vollversorgung [10-2.4]
-[10-2.4]
-[10-2.4]
-bei Vollversorgung [10-2.4]
-
-[10-4]
-[10-4]
-[10-4]
-bei Vollversorgung
-[10-4]
 
 35
 
@@ -4255,6 +4041,23 @@ bei Vollversorgung
 
 Tarifnummer
 
+0709.4011
+0709.4019
+0709.4020
+0709.4021
+0709.4029
+0709.4090
+0709.4091
+0709.4099
+0709.6011
+0709.6012
+0709.6090
+0709.7010
+0709.7011
+0709.7019
+0709.7090
+0709.9110
+0709.9120
 0709.9130
 0709.9200
 0709.9300
@@ -4288,6 +4091,13 @@ Zollansatz je
 100 kg brutto
 [1] (CHF)
 
+200.00
+200.00
+
+10.00
+
+150.00
+
 100.00
 150.00
 300.00
@@ -4301,6 +4111,23 @@ ohne GEB-Pflicht
 Zollkontin- Ergänzungen
 gent (Nr)
 
+0
+20
+20
+0
+20
+20
+0
+20
+keine GEB-Pflicht
+keine GEB-Pflicht
+keine GEB-Pflicht
+20
+0
+20
+keine GEB-Pflicht
+20
+0
 20
 keine GEB-Pflicht
 keine GEB-Pflicht
@@ -4346,6 +4173,31 @@ keine GEB-Pflicht
 15
 15
 15
+15
+15
+15
+15
+15
+15
+15
+15
+15
+15
+15
+15
+15
+
+[10-2.4]
+bei Vollversorgung [10-2.4]
+[10-2.4]
+[10-2.4]
+bei Vollversorgung [10-2.4]
+
+[10-4]
+[10-4]
+[10-4]
+bei Vollversorgung
+[10-4]
 
 [10-4]
 [10-4]
@@ -4364,6 +4216,12 @@ Für die Einfuhr der aufgeführten Erzeugnisse ist eine GEB erforderlich. Ausnah
 sind in der 2. Spalte vermerkt.
 Einfuhren im Reiseverkehr sind in Artikel 47 geregelt.
 Es sind keine vom Generaltarif abweichenden Zollansätze festgelegt. Marktordnungsspezifische Vorschriften sind in der VEAGOG (SR 916.121.10) geregelt.
+36
+
+916.01
+
+Agrareinfuhrverordnung
+
 Tarifnummer
 
 Anzahl kg brutto
@@ -4396,18 +4254,12 @@ Zollkontingent
 
 16
 
-36
-
-16
-16
-16
-16
-
 Ergänzungen
 
-916.01
-
-Agrareinfuhrverordnung
+16
+16
+16
+16
 
 12. Marktordnung Frisches Obst
 Für die Einfuhr der aufgeführten Erzeugnisse ist eine GEB erforderlich. Einfuhren
@@ -4454,22 +4306,6 @@ Zollansatz je
 0808.4022
 0808.4029
 0808.4031
-0808.4032
-0808.4039
-0809.1011
-0809.1018
-0809.1019
-0809.1091
-0809.1098
-0809.1099
-0809.2110
-0809.2111
-0809.2119
-0809.2910
-0809.2911
-0809.2919
-0809.3010
-0809.3020
 
 2.00
 2.00
@@ -4487,22 +4323,6 @@ Zollansatz je
 2.00
 120.00
 5.00
-5.00
-120.00
-3.00
-3.00
-200.00
-5.00
-5.00
-200.00
-3.00
-3.00
-200.00
-3.00
-3.00
-200.00
-4.00
-4.00
 
 Anzahl kg brutto
 ohne GEB-Pflicht
@@ -4526,22 +4346,6 @@ Zollkontingent Ergänzungen
 0
 20
 20
-0
-20
-20
-0
-20
-20
-0
-20
-20
-0
-20
-20
-0
-20
-keine GEB-Pflicht
-keine GEB-Pflicht
 
 17
 17
@@ -4554,36 +4358,12 @@ keine GEB-Pflicht
 17
 17
 17
-17
-18
-18
-18
-18
-18
-18
-18
-18
 
 bei Vollversorgung
 bei Vollversorgung
 bei Vollversorgung
 bei Vollversorgung
 bei Vollversorgung
-bei Vollversorgung
-[12-1]
-[12-1]
-bei Vollversorgung
-[12-1]
-[12-1]
-bei Vollversorgung
-[12-1]
-[12-1]
-bei Vollversorgung
-[12-1]
-[12-1]
-bei Vollversorgung
-[12-3]
-[12-3]
 
 37
 
@@ -4597,6 +4377,22 @@ Zollansatz je
 100 kg brutto
 [1] (CHF)
 
+0808.4032
+0808.4039
+0809.1011
+0809.1018
+0809.1019
+0809.1091
+0809.1098
+0809.1099
+0809.2110
+0809.2111
+0809.2119
+0809.2910
+0809.2911
+0809.2919
+0809.3010
+0809.3020
 0809.4012
 0809.4013
 0809.4014
@@ -4620,6 +4416,22 @@ Zollansatz je
 0810.3022
 0810.3029
 
+5.00
+120.00
+3.00
+3.00
+200.00
+5.00
+5.00
+200.00
+3.00
+3.00
+200.00
+3.00
+3.00
+200.00
+4.00
+4.00
 3.00
 3.00
 3.00
@@ -4639,6 +4451,22 @@ ohne GEB-Pflicht
 Zollkontingent Ergänzungen
 (Nr)
 
+0
+20
+20
+0
+20
+20
+0
+20
+20
+0
+20
+20
+0
+20
+keine GEB-Pflicht
+keine GEB-Pflicht
 20
 0
 20
@@ -4662,9 +4490,48 @@ keine GEB-Pflicht
 0
 20
 
+17
+18
+18
+18
+18
+18
+18
 18
 18
 
+18
+18
+18
+18
+18
+18
+19
+19
+19
+19
+19
+19
+19
+19
+19
+19
+
+bei Vollversorgung
+[12-1]
+[12-1]
+bei Vollversorgung
+[12-1]
+[12-1]
+bei Vollversorgung
+[12-1]
+[12-1]
+bei Vollversorgung
+[12-1]
+[12-1]
+bei Vollversorgung
+[12-3]
+[12-3]
 [12-1]
 [12-1]
 [12-1]
@@ -4687,21 +4554,6 @@ bei Vollversorgung
 [12-1] [12-2]
 [12-1] [12-2]
 [12-1]
-
-18
-18
-18
-18
-19
-19
-19
-19
-19
-19
-19
-19
-19
-19
 
 13. Marktordnung Mostobst und Obstprodukte
 Für die Einfuhr der aufgeführten Erzeugnisse ist eine GEB erforderlich. Ausnahmen
@@ -4712,8 +4564,14 @@ geregelt. Die Tarifnummer 0808.4011 ist von den Regelungen der VEAGOG nicht
 betroffen [13-1].
 [1]
 
+38
+
 Aufgeführt sind vom Generaltarif abweichende Zollansätze.
 Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.
+
+916.01
+
+Agrareinfuhrverordnung
 
 Tarifnummer
 
@@ -4732,11 +4590,34 @@ je 100 kg brutto
 2009.7129
 2009.7910
 2009.7990
+2009.8921
+2009.8929
+2009.8931
+2009.8939
+2009.8941
+2009.8949
+2009.9011
+2009.9019
+2009.9031
+2009.9039
+2009.9041
+2009.9049
+2009.9051
+2009.9059
+2009.9071
+2009.9079
+2009.9081
+2009.9089
+2202.9921
+2202.9929
+2202.9951
+2202.9959
+2202.9971
+2202.9979
+2206.0011
+2206.0019
 
 2.00
-
-38
-
 2.00
 2.00
 
@@ -4757,6 +4638,32 @@ keine GEB-Pflicht
 20
 0
 20
+0
+20
+0
+20
+0
+20
+0
+20
+0
+20
+0
+20
+0
+20
+0
+20
+0
+20
+0
+20
+0
+20
+0
+20
+0
+20
 
 20
 
@@ -4764,86 +4671,13 @@ Ergänzungen
 
 20
 20
-21, 31
-21, 31
 21, 31
 
 [13-1]
 
-916.01
-
-Agrareinfuhrverordnung
-
-Tarifnummer
-
-2009.8921
-2009.8929
-2009.8931
-2009.8939
-2009.8941
-2009.8949
-2009.9011
-2009.9019
-2009.9031
-2009.9039
-2009.9041
-2009.9049
-2009.9051
-2009.9059
-2009.9071
-2009.9079
-2009.9081
-2009.9089
-2202.9021
-2202.9029
-2202.9051
-2202.9059
-2202.9071
-2202.9079
-2206.0011
-2206.0019
-
-Zollansatz
-je 100 kg brutto
-[1] (CHF)
-
-Anzahl kg brutto
-ohne GEB-Pflicht
-
-Zollkontingente
-(Nr)
-
-0
-20
-0
-20
-0
-20
-0
-20
-0
-20
-0
-20
-0
-20
-0
-20
-0
-20
-0
-20
-0
-20
-0
-20
-0
-20
-
 21, 31
-
-Ergänzungen
-
+21, 31
+21, 31
 21, 31
 21, 31
 21, 31
@@ -4866,37 +4700,31 @@ entsprechenden Spalte vermerkt.
 Die Zollansätze sind in Anhang 2 aufgeführt.
 Schwellenpreise je Produktegruppe in CHF je 100 kg brutto
 Gruppe 1
-Gruppe 2
-Gruppe 3
-Gruppe 4
-Gruppe 5
-Gruppe 6
-Gruppe 7
 
 0713.1011 (Erbsen, ganz, unbearbeitet,
-zu Futterzwecken)
-1003.1000 (Gerste, zur Aussaat)
-1003.9059 (Gerste, zu Futterzwecken)
-1201.9010 (Sojabohnen, zu Futterzwecken)
-1214.1010 (Mehl und Agglomerate in Form von Pellets,
-von Luzerne, zu Futterzwecken)
-1501.1011 (Schweineschmalz, roh, zu Futterzwecken)
-1702.3021 (Glucose, chemisch rein, fest,
-zu Futterzwecken)
 
 39.00
-78.00
-36.00
-50.00
-32.00
-60.00
-40.00
-
 39
 
 916.01
 
 Landwirtschaftliche Produktion
+
+Gruppe 2
+Gruppe 3
+Gruppe 4
+Gruppe 5
+
+1003.1000
+1003.9059
+1201.9010
+1214.1010
+
+Gruppe 6
+Gruppe 7
+
+1501.1011
+1702.3021
 
 Gruppe 8
 Gruppe 9
@@ -4908,12 +4736,27 @@ Gruppe 11
 2304.0010
 3505.1010
 
+zu Futterzwecken)
+(Gerste, zur Aussaat)
+(Gerste, zu Futterzwecken)
+(Sojabohnen, zu Futterzwecken)
+(Mehl und Agglomerate in Form von Pellets,
+von Luzerne, zu Futterzwecken)
+(Schweineschmalz, roh, zu Futterzwecken)
+(Glucose, chemisch rein, fest,
+zu Futterzwecken)
 (nichtlebende Hefen, zu Futterzwecken)
 (Kartoffelprotein, zu Futterzwecken)
 (Sojaschrot/Sojakuchen, zu Futterzwecken)
 (Dextrine und andere modifizierte Stärke,
 zu Futterzwecken)
 
+78.00
+36.00
+50.00
+32.00
+60.00
+40.00
 49.00
 59.00
 45.00
@@ -4971,18 +4814,6 @@ Ergänzungen
 0713.1012
 0713.1091
 0713.2011
-0713.2012
-0713.2091
-0713.3111
-0713.3112
-0713.3191
-0713.3211
-0713.3212
-0713.3291
-0713.3311
-0713.3312
-0713.3391
-0713.3411
 
 Gruppe 9
 Gruppe 9
@@ -4993,18 +4824,6 @@ Gruppe 1
 Gruppe 3
 Gruppe 3
 39.00
-Gruppe 1
-Gruppe 1
-Gruppe 1
-Gruppe 1
-Gruppe 1
-Gruppe 1
-Gruppe 1
-Gruppe 1
-Gruppe 1
-Gruppe 1
-Gruppe 1
-Gruppe 1
 Gruppe 1
 Gruppe 1
 Gruppe 1
@@ -5031,31 +4850,11 @@ Gruppe 1
 keine GEB-Pflicht
 [14-6]
 [14-6]
-keine GEB-Pflicht
-[14-6]
-[14-6]
-keine GEB-Pflicht
-[14-6]
-[14-6]
-keine GEB-Pflicht
-[14-6]
-[14-6]
-keine GEB-Pflicht
-[14-6]
-[14-6]
 
 40
 
 39.00
 39.00
-39.00
-38.00
-38.00
-38.00
-38.00
-38.00
-38.00
-38.00
 
 916.01
 
@@ -5065,6 +4864,18 @@ Tarifnummer
 
 Schwellenpreis
 
+0713.2012
+0713.2091
+0713.3111
+0713.3112
+0713.3191
+0713.3211
+0713.3212
+0713.3291
+0713.3311
+0713.3312
+0713.3391
+0713.3411
 0713.3412
 0713.3491
 0713.3511
@@ -5110,19 +4921,19 @@ Schwellenpreis
 1001.1931
 1001.1939
 1001.1940
-1001.9100
-1001.9931
-1001.9939
-1001.9940
-1002.1000
-1002.9031
-1002.9039
-1002.9040
-1003.1000
-1003.9020
-1003.9030
-1003.9051
 
+Gruppe 1
+Gruppe 1
+Gruppe 1
+Gruppe 1
+Gruppe 1
+Gruppe 1
+Gruppe 1
+Gruppe 1
+Gruppe 1
+Gruppe 1
+Gruppe 1
+Gruppe 1
 Gruppe 1
 Gruppe 1
 Gruppe 1
@@ -5168,21 +4979,17 @@ Gruppe 2
 Gruppe 3
 Gruppe 3
 Gruppe 3
-Gruppe 2
-Gruppe 3
-Gruppe 3
-Gruppe 3
-Gruppe 2
-Gruppe 3
-Gruppe 3
-Gruppe 3
-78.00
-Gruppe 3
-Gruppe 3
-Gruppe 3
 
 Importrichtwert
 
+39.00
+38.00
+38.00
+38.00
+38.00
+38.00
+38.00
+38.00
 38.00
 38.00
 38.00
@@ -5215,11 +5022,6 @@ Importrichtwert
 7.00
 91.00
 38.00
-91.00
-38.00
-184.00
-36.00
-78.00
 
 Ergänzungen
 
@@ -5244,6 +5046,18 @@ keine GEB-Pflicht
 keine GEB-Pflicht
 [14-6]
 [14-6]
+keine GEB-Pflicht
+[14-6]
+[14-6]
+keine GEB-Pflicht
+[14-6]
+[14-6]
+keine GEB-Pflicht
+[14-6]
+[14-6]
+keine GEB-Pflicht
+[14-6]
+[14-6]
 [14-6]
 [14-6]
 [14-6]
@@ -5268,18 +5082,6 @@ keine GEB-Pflicht
 [14-5] [14-6]
 [14-6]
 keine GEB-Pflicht
-[14-3]
-[14-5] [14-6]
-[14-6]
-keine GEB-Pflicht
-[14-3]
-[14-5] [14-6]
-[14-6]
-keine GEB-Pflicht
-[14 1.2] [14-3]
-[14-6]
-keine GEB-Pflicht
-[14-5] [14-6]
 
 41
 
@@ -5295,6 +5097,18 @@ Importrichtwert
 
 Ergänzungen
 
+1001.9100
+1001.9931
+1001.9939
+1001.9940
+1002.1000
+1002.9031
+1002.9039
+1002.9040
+1003.1000
+1003.9020
+1003.9030
+1003.9051
 1003.9059
 1003.9060
 1004.1000
@@ -5340,19 +5154,19 @@ Ergänzungen
 1008.9040
 1101.0051
 1101.0059
-1102.2020
-1102.9013
-1102.9045
-1102.9046
-1102.9052
-1102.9062
-1103.1112
-1103.1192
-1103.1320
-1103.1912
-1103.1922
-1103.1932
 
+Gruppe 2
+Gruppe 3
+Gruppe 3
+Gruppe 3
+Gruppe 2
+Gruppe 3
+Gruppe 3
+Gruppe 3
+78.00
+Gruppe 3
+Gruppe 3
+Gruppe 3
 36.00
 Gruppe 3
 Gruppe 2
@@ -5398,21 +5212,21 @@ Gruppe 3
 Gruppe 3
 Gruppe 11
 Gruppe 11
-Gruppe 11
-Gruppe 11
-Gruppe 11
-Gruppe 11
-Gruppe 11
-Gruppe 11
-Gruppe 11
-Gruppe 11
-Gruppe 11
-Gruppe 11
-Gruppe 11
-Gruppe 11
 
-36.00
+91.00
 
+[14-3]
+[14-5] [14-6]
+[14-6]
+keine GEB-Pflicht
+[14-3]
+[14-5] [14-6]
+[14-6]
+keine GEB-Pflicht
+[14 1.2] [14-3]
+[14-6]
+keine GEB-Pflicht
+[14-5] [14-6]
 [14-1.3] [14-6]
 keine GEB-Pflicht
 [14-3]
@@ -5458,21 +5272,15 @@ keine GEB-Pflicht
 keine GEB-Pflicht
 [14-6]
 [14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
 
 42
 
+38.00
+184.00
+36.00
+78.00
+
+36.00
 86.00
 32.00
 712.00
@@ -5492,18 +5300,6 @@ keine GEB-Pflicht
 38.00
 43.00
 40.00
-40.00
-41.00
-41.00
-39.00
-43.00
-43.00
-43.00
-43.00
-43.00
-42.00
-45.00
-44.00
 
 916.01
 
@@ -5517,6 +5313,18 @@ Importrichtwert
 
 Ergänzungen
 
+1102.2020
+1102.9013
+1102.9045
+1102.9046
+1102.9052
+1102.9062
+1103.1112
+1103.1192
+1103.1320
+1103.1912
+1103.1922
+1103.1932
 1103.1993
 1103.2012
 1103.2022
@@ -5562,19 +5370,19 @@ Ergänzungen
 1202.4123
 1202.4124
 1202.4126
-1202.4127
-1202.4210
-1202.4221
-1202.4223
-1202.4224
-1202.4226
-1202.4227
-1203.0010
-1203.0021
-1203.0023
-1203.0024
-1203.0026
 
+Gruppe 11
+Gruppe 11
+Gruppe 11
+Gruppe 11
+Gruppe 11
+Gruppe 11
+Gruppe 11
+Gruppe 11
+Gruppe 11
+Gruppe 11
+Gruppe 11
+Gruppe 11
 Gruppe 11
 Gruppe 11
 Gruppe 11
@@ -5620,19 +5428,19 @@ Gruppe 4
 Gruppe 4
 Gruppe 4
 Gruppe 4
-Gruppe 4
-Gruppe 4
-Gruppe 4
-Gruppe 4
-Gruppe 4
-Gruppe 4
-Gruppe 4
-Gruppe 4
-Gruppe 4
-Gruppe 4
-Gruppe 4
-Gruppe 4
 
+40.00
+41.00
+41.00
+39.00
+43.00
+43.00
+43.00
+43.00
+43.00
+42.00
+45.00
+44.00
 45.00
 43.00
 42.00
@@ -5701,6 +5509,18 @@ Gruppe 4
 [14-6]
 [14-6]
 [14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
 [14-1.4] [14-6]
 [14-6]
 [14-6]
@@ -5713,24 +5533,8 @@ keine GEB-Pflicht
 [14-6]
 [14-6]
 [14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
 
 50.00
-
-51.00
-
-48.00
 
 43
 
@@ -5742,6 +5546,18 @@ Tarifnummer
 
 Schwellenpreis
 
+1202.4127
+1202.4210
+1202.4221
+1202.4223
+1202.4224
+1202.4226
+1202.4227
+1203.0010
+1203.0021
+1203.0023
+1203.0024
+1203.0026
 1203.0027
 1204.0010
 1204.0021
@@ -5787,18 +5603,6 @@ Schwellenpreis
 1206.0057
 1207.1010
 1207.1021
-1207.1023
-1207.1024
-1207.1026
-1207.1027
-1207.2910
-1207.2921
-1207.2923
-1207.2924
-1207.2926
-1207.2927
-1207.3010
-1207.3021
 
 Gruppe 4
 Gruppe 4
@@ -5862,6 +5666,10 @@ Gruppe 4
 
 Importrichtwert
 
+51.00
+
+48.00
+
 48.00
 
 43.00
@@ -5877,10 +5685,6 @@ Importrichtwert
 46.00
 
 44.00
-
-48.00
-
-50.00
 
 Ergänzungen
 
@@ -5950,6 +5754,18 @@ Tarifnummer
 
 Schwellenpreis
 
+1207.1023
+1207.1024
+1207.1026
+1207.1027
+1207.2910
+1207.2921
+1207.2923
+1207.2924
+1207.2926
+1207.2927
+1207.3010
+1207.3021
 1207.3023
 1207.3024
 1207.3026
@@ -5995,18 +5811,6 @@ Schwellenpreis
 1207.9984
 1207.9985
 1207.9986
-1207.9987
-1208.1010
-1208.9010
-1209.1010
-1209.2911
-1209.2912
-1209.9911
-1209.9912
-1209.9991
-1212.2910
-1212.9110
-1212.9291
 
 Gruppe 4
 Gruppe 4
@@ -6056,17 +5860,21 @@ Gruppe 4
 Gruppe 4
 Gruppe 4
 Gruppe 4
-Gruppe 5
-Gruppe 5
-Gruppe 5
-Gruppe 5
-Gruppe 5
-Gruppe 5
-Gruppe 5
-Gruppe 5
-Gruppe 5
+Gruppe 4
+Gruppe 4
+Gruppe 4
+Gruppe 4
+Gruppe 4
+Gruppe 4
+Gruppe 4
+Gruppe 4
+Gruppe 4
 
 Importrichtwert
+
+48.00
+
+50.00
 
 48.00
 
@@ -6082,16 +5890,6 @@ Importrichtwert
 
 51.00
 
-51.00
-51.00
-26.00
-45.00
-45.00
-46.00
-24.00
-35.00
-31.00
-
 Ergänzungen
 
 [14-6]
@@ -6134,23 +5932,23 @@ Ergänzungen
 [14-6]
 [14-6]
 [14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
 [14-2] [14-6]
 [14-2] [14-6]
 [14-2] [14-6]
 [14-2] [14-6]
 [14-2] [14-6]
-[14-2] [14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-keine GEB-Pflicht
-[14-6]
-keine GEB-Pflicht
-[14-6]
-[14-6]
-[14-6]
-[14-6]
 
 45
 
@@ -6162,10 +5960,18 @@ Tarifnummer
 
 Schwellenpreis
 
-Importrichtwert
-
-Ergänzungen
-
+1207.9987
+1208.1010
+1208.9010
+1209.1010
+1209.2911
+1209.2912
+1209.9911
+1209.9912
+1209.9991
+1212.2910
+1212.9110
+1212.9291
 1212.9310
 1212.9410
 1212.9920
@@ -6211,19 +6017,19 @@ Ergänzungen
 1512.1911
 1512.1991
 1512.2110
-1512.2910
-1513.1110
-1513.1911
-1513.1991
-1513.2110
-1513.2911
-1513.2991
-1514.1110
-1514.1910
-1514.9110
-1514.9910
-1515.1110
 
+Gruppe 4
+Gruppe 4
+Gruppe 4
+Gruppe 5
+Gruppe 5
+Gruppe 5
+Gruppe 5
+Gruppe 5
+Gruppe 5
+Gruppe 5
+Gruppe 5
+Gruppe 5
 Gruppe 5
 Gruppe 5
 Gruppe 5
@@ -6269,19 +6075,20 @@ Gruppe 6
 Gruppe 6
 Gruppe 6
 Gruppe 6
-Gruppe 6
-Gruppe 6
-Gruppe 6
-Gruppe 6
-Gruppe 6
-Gruppe 6
-Gruppe 6
-Gruppe 6
-Gruppe 6
-Gruppe 6
-Gruppe 6
-Gruppe 6
 
+46
+
+Importrichtwert
+
+51.00
+51.00
+26.00
+45.00
+45.00
+46.00
+24.00
+35.00
+31.00
 40.00
 34.00
 40.00
@@ -6327,19 +6134,21 @@ Gruppe 6
 95.00
 76.00
 60.00
-76.00
-60.00
-86.00
-76.00
-60.00
-86.00
-76.00
-60.00
-95.00
-60.00
-76.00
-60.00
 
+Ergänzungen
+
+[14-2] [14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+keine GEB-Pflicht
+[14-6]
+keine GEB-Pflicht
+[14-6]
+[14-6]
+[14-6]
+[14-6]
 [14-6]
 [14-6]
 [14-6]
@@ -6385,20 +6194,6 @@ keine GEB-Pflicht
 [14-6]
 [14-6]
 [14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-
-46
 
 916.01
 
@@ -6412,6 +6207,18 @@ Importrichtwert
 
 Ergänzungen
 
+1512.2910
+1513.1110
+1513.1911
+1513.1991
+1513.2110
+1513.2911
+1513.2991
+1514.1110
+1514.1910
+1514.9110
+1514.9910
+1515.1110
 1515.1910
 1515.2110
 1515.2910
@@ -6457,19 +6264,19 @@ Ergänzungen
 2304.0010
 2305.0010
 2306.1010
-2306.2010
-2306.3010
-2306.4110
-2306.4910
-2306.5010
-2306.6010
-2306.9011
-2306.9021
-2308.0020
-2308.0030
-2308.0040
-2308.0050
 
+Gruppe 6
+Gruppe 6
+Gruppe 6
+Gruppe 6
+Gruppe 6
+Gruppe 6
+Gruppe 6
+Gruppe 6
+Gruppe 6
+Gruppe 6
+Gruppe 6
+Gruppe 6
 Gruppe 6
 Gruppe 6
 Gruppe 6
@@ -6515,19 +6322,19 @@ Gruppe 9
 45.00
 Gruppe 10
 Gruppe 10
-Gruppe 10
-Gruppe 10
-Gruppe 10
-Gruppe 10
-Gruppe 10
-Gruppe 10
-Gruppe 10
-Gruppe 10
-Gruppe 5
-Gruppe 5
-Gruppe 5
-Gruppe 5
 
+76.00
+60.00
+86.00
+76.00
+60.00
+86.00
+76.00
+60.00
+95.00
+60.00
+76.00
+60.00
 95.00
 60.00
 95.00
@@ -6573,19 +6380,19 @@ Gruppe 5
 45.00
 43.00
 35.00
-36.00
-29.00
-30.00
-30.00
-29.00
-29.00
-38.00
-38.00
-21.00
-29.00
-25.00
-34.00
 
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
 [14-6]
 [14-6]
 [14-6]
@@ -6631,18 +6438,6 @@ Gruppe 5
 [14-1.10] [14-6]
 [14-6]
 [14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
 
 47
 
@@ -6658,6 +6453,18 @@ Importrichtwert
 
 Ergänzungen
 
+2306.2010
+2306.3010
+2306.4110
+2306.4910
+2306.5010
+2306.6010
+2306.9011
+2306.9021
+2308.0020
+2308.0030
+2308.0040
+2308.0050
 2308.0060
 2309.9011
 2309.9041
@@ -6671,6 +6478,18 @@ Ergänzungen
 3823.1210
 3823.1910
 
+Gruppe 10
+Gruppe 10
+Gruppe 10
+Gruppe 10
+Gruppe 10
+Gruppe 10
+Gruppe 10
+Gruppe 10
+Gruppe 5
+Gruppe 5
+Gruppe 5
+Gruppe 5
 Gruppe 5
 [14-4]
 Gruppe 9
@@ -6684,8 +6503,32 @@ Gruppe 6
 Gruppe 6
 Gruppe 6
 
+36.00
+29.00
+30.00
+30.00
+29.00
+29.00
+38.00
+38.00
+21.00
+29.00
+25.00
+34.00
 28.00
 
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
 [14-6]
 [14-6]
 [14-6]
@@ -6733,18 +6576,6 @@ Tarifnummer
 0713.4013
 0713.4092
 0713.5014
-0713.5092
-0713.6013
-0713.6092
-0713.9023
-0713.9082
-1001.1910
-1001.9910
-1002.9010
-1003.9010
-1004.9010
-1005.9010
-1006.1010
 
 48
 
@@ -6772,18 +6603,6 @@ Zollansatz je 100 kg brutto
 0.35
 4.85
 0.35
-4.85
-0.35
-4.85
-0.35
-4.85
-3.35
-28.35
-28.35
-0.95
-0.95
-0.85
-0.95
 
 916.01
 
@@ -6791,6 +6610,18 @@ Agrareinfuhrverordnung
 
 Tarifnummer
 
+0713.5092
+0713.6013
+0713.6092
+0713.9023
+0713.9082
+1001.1910
+1001.9910
+1002.9010
+1003.9010
+1004.9010
+1005.9010
+1006.1010
 1006.2010
 1006.3010
 1006.4010
@@ -6832,6 +6663,18 @@ Tarifnummer
 Zollansatz je 100 kg brutto
 [1] (CHF)
 
+4.85
+0.35
+4.85
+0.35
+4.85
+3.35
+28.35
+28.35
+0.95
+0.95
+0.85
+0.95
 0.95
 3.35
 3.35
@@ -6870,6 +6713,12 @@ Zollansatz je 100 kg brutto
 10.35
 10.35
 
+49
+
+916.01
+
+Landwirtschaftliche Produktion
+
 15. Marktordnung Getreide und verschiedene Samen und Früchte
 zur menschlichen Ernährung
 Für die Einfuhr der aufgeführten Erzeugnisse ist eine GEB des BLW oder eine GEB
@@ -6881,12 +6730,6 @@ Einfuhren im Reiseverkehr sind in Artikel 47 geregelt.
 Spezifische Vorschriften: Die Verteilung der Zollkontingente ist in den Artikeln
 28–33 und die Festlegung der Zollansätze der betroffenen Tarifnummern in Artikel 4 beziehungsweise in Artikel 6 geregelt. Für die Tarifnummern aus dem
 12. Kapitel des Zolltarifs bestehen keine spezifischen Vorschriften.
-49
-
-916.01
-
-Landwirtschaftliche Produktion
-
 [1]
 
 Aufgeführt sind vom Generaltarif abweichende Zollansätze.
@@ -6939,23 +6782,6 @@ Zollansatz je
 1102.9061
 1103.1119
 1103.1199
-1103.1390
-1103.1919
-1103.1929
-1103.1939
-1103.1992
-1103.1999
-1103.2019
-1103.2029
-1103.2099
-1104.1290
-1104.1919
-1104.1929
-1104.1992
-1104.1999
-1104.2220
-1104.2390
-1104.2913
 
 1.00
 30.00
@@ -6986,23 +6812,6 @@ Anhang 2
 50.70
 66.90
 50.70
-Anhang 2
-50.70
-Anhang 2
-26.10
-50.70
-50.70
-50.70
-50.70
-50.70
-Anhang 2
-50.70
-Anhang 2
-50.70
-50.70
-Anhang 2
-Anhang 2
-52.90
 
 50
 
@@ -7032,23 +6841,6 @@ keine GEB-Pflicht
 [15-2]
 keine GEB-Pflicht
 [15-2]
-keine GEB-Pflicht
-keine GEB-Pflicht
-keine GEB-Pflicht
-keine GEB-Pflicht
-keine GEB-Pflicht
-keine GEB-Pflicht
-keine GEB-Pflicht
-keine GEB-Pflicht
-keine GEB-Pflicht
-keine GEB-Pflicht
-keine GEB-Pflicht
-keine GEB-Pflicht
-keine GEB-Pflicht
-keine GEB-Pflicht
-keine GEB-Pflicht
-keine GEB-Pflicht
-keine GEB-Pflicht
 keine GEB-Pflicht
 keine GEB-Pflicht
 keine GEB-Pflicht
@@ -7108,23 +6900,6 @@ Ergänzungen
 [15-1]
 [15-1]
 [15-1]
-[15-1]
-[15-1]
-[15-1]
-[15-1]
-[15-1]
-[15-1]
-[15-1]
-[15-1]
-[15-1]
-[15-1]
-[15-1]
-[15-1]
-[15-1]
-[15-1]
-[15-1]
-[15-1]
-[15-1]
 
 916.01
 
@@ -7136,6 +6911,23 @@ Zollansatz je
 100 kg brutto
 [1] (CHF)
 
+1103.1390
+1103.1919
+1103.1929
+1103.1939
+1103.1992
+1103.1999
+1103.2019
+1103.2029
+1103.2099
+1104.1290
+1104.1919
+1104.1929
+1104.1992
+1104.1999
+1104.2220
+1104.2390
+1104.2913
 1104.2918
 1104.2922
 1104.2932
@@ -7175,18 +6967,24 @@ Zollansatz je
 1207.4091
 1207.4099
 1207.5091
-1207.5099
-1207.6091
-1207.6099
-1207.7091
-1207.7099
-1207.9118
-1207.9119
-1207.9927
-1207.9929
-1207.9988
-1207.9989
 
+Anhang 2
+50.70
+Anhang 2
+26.10
+50.70
+50.70
+50.70
+50.70
+50.70
+Anhang 2
+50.70
+Anhang 2
+50.70
+50.70
+Anhang 2
+Anhang 2
+52.90
 50.70
 50.70
 Anhang 2
@@ -7226,17 +7024,6 @@ Anhang 2
 0.10
 0.10
 0.10
-0.10
-0.10
-0.10
-0.10
-0.10
-0.10
-0.10
-0.10
-0.10
-0.10
-0.10
 
 Anzahl kg brutto
 ohne GEB-Pflicht
@@ -7247,6 +7034,23 @@ keine GEB-Pflicht
 keine GEB-Pflicht
 keine GEB-Pflicht
 keine GEB-Pflicht
+keine GEB-Pflicht
+keine GEB-Pflicht
+keine GEB-Pflicht
+keine GEB-Pflicht
+keine GEB-Pflicht
+keine GEB-Pflicht
+keine GEB-Pflicht
+keine GEB-Pflicht
+keine GEB-Pflicht
+keine GEB-Pflicht
+keine GEB-Pflicht
+keine GEB-Pflicht
+keine GEB-Pflicht
+keine GEB-Pflicht
+keine GEB-Pflicht
+keine GEB-Pflicht
+keine GEB-Pflicht
 [15-2]
 keine GEB-Pflicht
 keine GEB-Pflicht
@@ -7267,17 +7071,6 @@ keine GEB-Pflicht
 20
 keine GEB-Pflicht
 20
-keine GEB-Pflicht
-keine GEB-Pflicht
-keine GEB-Pflicht
-keine GEB-Pflicht
-keine GEB-Pflicht
-keine GEB-Pflicht
-keine GEB-Pflicht
-keine GEB-Pflicht
-keine GEB-Pflicht
-keine GEB-Pflicht
-keine GEB-Pflicht
 keine GEB-Pflicht
 keine GEB-Pflicht
 keine GEB-Pflicht
@@ -7310,6 +7103,23 @@ Ergänzungen
 [15-1]
 [15-1]
 [15-1]
+[15-1]
+[15-1]
+[15-1]
+[15-1]
+[15-1]
+[15-1]
+[15-1]
+[15-1]
+[15-1]
+[15-1]
+[15-1]
+[15-1]
+[15-1]
+[15-1]
+[15-1]
+[15-1]
+[15-1]
 
 [15-3]
 [15-3]
@@ -7321,6 +7131,56 @@ Ergänzungen
 916.01
 
 Landwirtschaftliche Produktion
+
+Tarifnummer
+
+Zollansatz je
+100 kg brutto
+[1] (CHF)
+
+1207.5099
+1207.6091
+1207.6099
+1207.7091
+1207.7099
+1207.9118
+1207.9119
+1207.9927
+1207.9929
+1207.9988
+1207.9989
+
+0.10
+0.10
+0.10
+0.10
+0.10
+0.10
+0.10
+0.10
+0.10
+0.10
+0.10
+
+Anzahl kg brutto
+ohne GEB-Pflicht
+
+Zollkontingent
+(Nr)
+
+Ergänzungen
+
+keine GEB-Pflicht
+keine GEB-Pflicht
+keine GEB-Pflicht
+keine GEB-Pflicht
+keine GEB-Pflicht
+keine GEB-Pflicht
+keine GEB-Pflicht
+keine GEB-Pflicht
+keine GEB-Pflicht
+keine GEB-Pflicht
+keine GEB-Pflicht
 
 16. Marktordnung Speiseöle und -fette
 Für die Einfuhr der aufgeführten Erzeugnisse ist eine GEB nach den Bestimmungen
@@ -7364,6 +7224,49 @@ Zollansatz je 100 kg brutto
 1507.9018
 1507.9019
 1507.9098
+
+83.00
+77.10
+39.20
+94.85
+138.25
+149.10
+138.25
+149.10
+138.25
+149.10
+138.25
+149.10
+138.25
+149.10
+138.25
+149.10
+138.25
+149.10
+138.25
+149.10
+138.25
+149.10
+134.25
+149.10
+127.20
+157.25
+168.10
+138.25
+
+52
+
+Ergänzungen
+
+916.01
+
+Agrareinfuhrverordnung
+
+Tarifnummer
+
+Zollansatz je 100 kg brutto
+[1] (CHF)
+
 1507.9099
 1508.1090
 1508.9018
@@ -7382,67 +7285,6 @@ Zollansatz je 100 kg brutto
 1511.9098
 1511.9099
 1512.1190
-
-83.00
-77.10
-39.20
-94.85
-145.50
-156.95
-145.50
-156.95
-145.50
-156.95
-145.50
-156.95
-145.50
-156.95
-145.50
-156.95
-145.50
-156.95
-145.50
-156.95
-145.50
-156.95
-141.50
-156.95
-134.05
-164.50
-175.95
-145.50
-156.95
-134.05
-164.50
-175.95
-145.50
-156.95
-93.00
-141.50
-97.00
-145.50
-134.05
-145.50
-122.30
-164.50
-175.95
-145.50
-156.95
-134.05
-
-52
-
-Ergänzungen
-
-916.01
-
-Agrareinfuhrverordnung
-
-Tarifnummer
-
-Zollansatz je 100 kg brutto
-[1] (CHF)
-
 1512.1918
 1512.1919
 1512.1998
@@ -7481,6 +7323,77 @@ Zollansatz je 100 kg brutto
 1515.9018
 1515.9019
 1515.9028
+
+149.10
+127.20
+157.25
+168.10
+138.25
+149.10
+88.15
+134.25
+92.15
+138.25
+127.20
+138.25
+116.05
+157.25
+168.10
+138.25
+149.10
+127.20
+157.25
+168.10
+138.25
+149.10
+127.20
+138.25
+149.10
+121.60
+157.25
+168.10
+145.25
+156.10
+121.60
+157.25
+168.10
+145.25
+156.10
+127.20
+138.25
+149.10
+127.20
+138.25
+149.10
+127.20
+138.25
+149.10
+127.20
+138.25
+149.10
+138.25
+149.10
+127.20
+138.25
+149.10
+124.40
+138.25
+149.10
+138.25
+
+Ergänzungen
+
+53
+
+916.01
+
+Landwirtschaftliche Produktion
+
+Tarifnummer
+
+Zollansatz je 100 kg brutto
+[1] (CHF)
+
 1515.9029
 1515.9038
 1515.9039
@@ -7499,80 +7412,6 @@ Zollansatz je 100 kg brutto
 1517.1083
 1517.1088
 1517.1093
-
-164.50
-175.95
-145.50
-156.95
-134.05
-145.50
-156.95
-128.15
-164.50
-175.95
-152.50
-163.95
-128.15
-164.50
-175.95
-152.50
-163.95
-134.05
-145.50
-156.95
-134.05
-145.50
-156.95
-134.05
-145.50
-156.95
-134.05
-145.50
-156.95
-145.50
-156.95
-134.05
-145.50
-156.95
-131.10
-145.50
-156.95
-145.50
-156.95
-145.50
-156.95
-145.50
-156.95
-164.50
-175.95
-164.50
-164.50
-175.95
-175.95
-155.00
-163.45
-135.25
-142.15
-103.65
-108.10
-82.65
-
-Ergänzungen
-
-keine GEB-Pflicht
-keine GEB-Pflicht
-
-53
-
-916.01
-
-Landwirtschaftliche Produktion
-
-Tarifnummer
-
-Zollansatz je 100 kg brutto
-[1] (CHF)
-
 1517.1098
 1517.9020
 1517.9063
@@ -7584,18 +7423,39 @@ Zollansatz je 100 kg brutto
 1517.9091
 1517.9099
 
-85.45
+149.10
+138.25
+149.10
+138.25
+149.10
+157.25
+168.10
+164.50
+157.25
+175.95
+168.10
+149.15
+157.30
+130.50
+137.15
+100.70
+104.95
+80.80
+83.50
 1.00
-245.05
-244.40
-225.50
-239.00
-204.20
-216.10
-181.25
-191.75
+237.65
+236.70
+218.25
+231.30
+196.95
+208.40
+174.00
+184.05
 
 Ergänzungen
+
+keine GEB-Pflicht
+keine GEB-Pflicht
 
 keine GEB-Pflicht
 
@@ -7623,6 +7483,33 @@ Zollansatz je 100 kg brutto
 0713.5018
 1201.1000
 1202.3000
+
+0.00
+0.00
+0.10
+0.10
+
+54
+
+Anzahl kg brutto
+ohne GEB-Pflicht
+
+keine GEB-Pflicht
+keine GEB-Pflicht
+20
+keine GEB-Pflicht
+
+Ergänzungen
+
+916.01
+
+Agrareinfuhrverordnung
+
+Tarifnummer
+
+Zollansatz je 100 kg brutto
+[1] (CHF)
+
 1207.2100
 1209.1090
 1209.2100
@@ -7636,10 +7523,6 @@ Zollansatz je 100 kg brutto
 1209.2980
 1209.9100
 
-0.00
-0.00
-0.10
-0.10
 0.10
 0.00
 0.00
@@ -7652,15 +7535,9 @@ Zollansatz je 100 kg brutto
 0.50
 0.00
 
-54
-
 Anzahl kg brutto
 ohne GEB-Pflicht
 
-keine GEB-Pflicht
-keine GEB-Pflicht
-20
-keine GEB-Pflicht
 20
 20
 keine GEB-Pflicht
@@ -7677,10 +7554,6 @@ keine GEB-Pflicht
 Ergänzungen
 
 [17-1]
-
-916.01
-
-Agrareinfuhrverordnung
 
 18. Marktordnung Zucker
 Für die Einfuhr der aufgeführten Erzeugnisse ist zum Teil eine GEB nach den Bestimmungen des LVG (SR 531) erforderlich. Die Zollansätze werden nach Artikel 5
@@ -7767,6 +7640,12 @@ keine GEB-Pflicht
 keine GEB-Pflicht
 keine GEB-Pflicht
 
+55
+
+916.01
+
+Landwirtschaftliche Produktion
+
 19. Marktordnung Wein, Traubensaft und -most
 Für die Einfuhr der aufgeführten Erzeugnisse ist eine GEB erforderlich. Einfuhren
 aus Freizonen nach dem Reglement vom 22. Dezember 1933 über die Einfuhr der
@@ -7775,13 +7654,6 @@ keiner GEB-Pflicht. Weitere Ausnahmen sind in der 3. Spalte vermerkt.
 Einfuhren im Reiseverkehr sind in Artikel 47 geregelt.
 Marktordnungsspezifische Vorschriften sind in der Weinverordnung vom 14. November 2007 (SR 916.140) festgelegt.
 [1]
-
-Aufgeführt sind vom Generaltarif abweichende Zollansätze.
-Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.
-
-55
-
-916.01
 
 Tarifnummer
 
@@ -7796,33 +7668,45 @@ Tarifnummer
 2009.9030
 2009.9069
 2009.9099
-2202.9018
-2202.9019
-2202.9041
-2202.9049
+2202.9911
+2202.9919
+2202.9941
+2202.9949
 2204.2121
 2204.2129
 2204.2131
 2204.2139
 2204.2141
 2204.2149
-2204.2921
-2204.2922
-2204.2929
-2204.2931
-2204.2932
-2204.2939
-2204.2941
-2204.2942
+2204.2221
+2204.2222
+2204.2229
+2204.2231
+2204.2232
+2204.2239
+2204.2241
+2204.2242
+2204.2923
+2204.2924
+2204.2928
+2204.2933
+2204.2934
+2204.2938
+2204.2943
+2204.2944
 2204.3000
 
-Landwirtschaftliche Produktion
+56
 
+Aufgeführt sind vom Generaltarif abweichende Zollansätze.
+Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.
 Zollansatz
 je 100 Liter
 [1] (CHF)
 
 300.00
+
+108.00
 
 108.00
 34.00
@@ -7862,25 +7746,41 @@ Zollkontingente
 20
 20
 20
+0
+0
+20
+0
+0
+20
+20
+20
 keine GEB-Pflicht
 
 22
+22
+22
+22
+
+22
+22
+23-25
+23-25
+23-25
+23-25
+23-25
+23-25
+23-25
+
+23-25
+23-25
+23-25
+23-25
 
 Ergänzungen
 
-22
-22
-22
+916.01
 
-22
-22
-23-25
-23-25
-23-25
-23-25
-23-25
-23-25
-23-25
+Agrareinfuhrverordnung
 
 20. Weitere der Generaleinfuhrbewilligungspflicht unterstellte
 landwirtschaftliche Erzeugnisse
@@ -7899,18 +7799,18 @@ ohne GEB-Pflicht
 20
 20
 
-56
-
 Ergänzungen
 
-für Hühner mit einem Gewicht von über 2000 g
+für Hühner (Geflügel der Gattung Gallus domesticus) mit einem Gewicht von über 2000 g
 keine GEB erforderlich
+
+57
 
 916.01
 
-Agrareinfuhrverordnung
+Landwirtschaftliche Produktion
 
-Anhang 239
+Anhang 244
 (Art. 4 und 28)
 
 Zollansätze der Marktordnungen Saatgetreide, Futtermittel,
@@ -8105,60 +8005,62 @@ brutto
 1104.2230
 1104.2923
 
-39
+44
+
+58
 
 4.70
 3.70
-6.00 *
-0.60 *
-5.00 *
-5.00 *
-0.50 *
-5.00 *
-5.00 *
-0.50 *
-6.00 *
+6.00
+0.60
+5.00
+5.00
+0.50
+5.00
+5.00
+0.50
+6.00
 0.00
 0.00
 0.70
 0.70
 3.70
 0.00
-1.20 *
-1.20 *
+1.10 *
+1.10 *
 1.20
-3.20
+3.00 *
 42.00
-0.00 *
-15.00
+0.00
+12.00 *
 16.00
 16.00
 0.20
 16.00
 3.00
-0.35 *
+0.35
 57.00
 16.00
-14.00 *
+13.00 *
 17.00
-17.00 *
+16.00 *
 18.00
-19.00 *
-14.70 *
-24.55
+18.00 *
+14.70
+24.30 *
 8.00
 
 4.70
-5.00 *
-0.60 *
-6.00 *
-5.00 *
-0.50 *
-5.00 *
-5.00 *
-0.50 *
-5.00 *
-6.00 *
+5.00
+0.60
+6.00
+5.00
+0.50
+5.00
+5.00
+0.50
+5.00
+6.00
 0.00
 0.00
 0.00
@@ -8169,9 +8071,9 @@ brutto
 55.00
 51.50
 16.00
-0.00 *
+0.00
 43.00
-1.50
+1.20 *
 0.00
 0.00
 16.00
@@ -8179,27 +8081,27 @@ brutto
 0.10
 16.00
 16.00
-12.00 *
-25.35
+11.00 *
+24.30 *
 15.00
-17.00 *
-11.70 *
-17.00 *
-20.00 *
-23.00 *
-30.40
+16.00 *
+11.70
+16.00 *
+20.00
+22.00 *
+28.35 *
 
 0.00
-15.00
-6.00 *
-5.00 *
-0.50 *
-5.00 *
-5.00 *
-0.50 *
-5.00 *
-6.00 *
-0.60 *
+12.00 *
+6.00
+5.00
+0.50
+5.00
+5.00
+0.50
+5.00
+6.00
+0.60
 0.00
 0.00
 0.00
@@ -8208,77 +8110,75 @@ brutto
 16.00
 16.00
 16.00
-7.00
-14.00
+6.50 *
+13.00 *
 16.00
-3.75
+3.00 *
 16.00
 16.00
 16.00
 3.00
 0.00
 16.00
-12.00 *
+11.00 *
 16.00
-0.35 *
-17.00
+0.35
+14.00 *
 1.70
-20.00
-20.00 *
-18.00
 17.00 *
-20.00 *
+20.00
+18.00
 16.00 *
+20.00
+15.00 *
 
 3.70
-15.00
-6.00 *
-0.50 *
-5.00 *
-5.00 *
-0.50 *
-5.00 *
-5.00 *
-0.60 *
-6.00 *
+12.00 *
+6.00
+0.50
+5.00
+5.00
+0.50
+5.00
+5.00
+0.60
+6.00
 0.00
 0.00
 0.00
 0.00
 3.70
-12.00 *
-12.00 *
+11.00 *
+11.00 *
 12.00
 0.40
-2.10
-0.00 *
+1.95 *
+0.00
 16.00
 0.00
 0.00
 7.00
 0.10
 16.00
-12.00 *
-0.35 *
+11.00 *
+0.35
 1.60
-17.00 *
+16.00 *
 19.00
-17.00 *
-27.50
+16.00 *
+26.00 *
 0.00
-19.00 *
-22.00
-14.70 *
+18.00 *
+21.00 *
+14.70
 0.70
 
-Fassung gemäss Ziff. I der V des BLW vom 21. Nov. 2016, in Kraft seit 1. Dez. 2016
-(AS 2016 4181).
-
-57
+Fassung gemäss Ziff. I der V des BLW vom 15. Dez. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 5221).
 
 916.01
 
-Landwirtschaftliche Produktion
+Agrareinfuhrverordnung
 
 Tarifnummer Zollansatz
 je 100 kg
@@ -8524,16 +8424,14 @@ brutto
 1513.2991
 1514.9910
 
-58
-
-24.55
+24.30 *
 2.70
-8.70 *
+8.70
 2.70
 0.00
 3.70
 24.35
-0.20
+0.10 *
 43.75
 0.10
 0.10
@@ -8581,7 +8479,7 @@ brutto
 0.00
 0.00
 
-22.00
+21.00 *
 0.00
 0.00
 3.70
@@ -8636,12 +8534,12 @@ brutto
 0.00
 0.00
 
-22.00 *
+21.00 *
 8.70
 9.70
 4.70
 1.70
-2.00
+1.00 *
 0.10
 0.10
 0.10
@@ -8746,9 +8644,11 @@ brutto
 0.00
 0.00
 
+59
+
 916.01
 
-Agrareinfuhrverordnung
+Landwirtschaftliche Produktion
 
 Tarifnummer Zollansatz
 je 100 kg
@@ -8881,8 +8781,8 @@ brutto
 0.00
 0.00
 0.00
-8.00
-161.25 *
+6.00 *
+161.20 *
 11.70
 0.00
 
@@ -8901,7 +8801,7 @@ brutto
 0.00
 2.70
 3.00
-8.80 *
+7.65 *
 17.70
 
 0.00
@@ -8918,20 +8818,20 @@ brutto
 0.00
 7.00
 0.00
-8.80 *
-8.80 *
+7.65 *
+7.65 *
 0.00
 
 [1] Die Zollansätze können vom Generaltarif abweichen. Neu festgelegte Zollansätze sind
 mit einem «*» gekennzeichnet.
 
-59
+60
 
 916.01
 
-Landwirtschaftliche Produktion
+Agrareinfuhrverordnung
 
-Anhang 340
+Anhang 345
 (Art. 10)
 
 Zoll- und Teilzollkontingente
@@ -8940,17 +8840,18 @@ Nummer des
 Zollkontingents
 [1]
 
+Erzeugnis
+
 01
 
-Erzeugnis
+Tiere der Pferdegattung
+Vorübergehende Erhöhung des Zollkontingents
+für 201246
+
 [1]
 
 Umfang des Zollkontingents (Stück)
 [1]
-
-Tiere der Pferdegattung
-Vorübergehende Erhöhung des Zollkontingents
-für 201241
 
 3822
 400
@@ -9006,20 +8907,19 @@ Nummer des
 Zollkontingents
 [1]
 
-05
-
-40
-
-41
-
-60
-
 Erzeugnis
-[1]
+
+05
 
 Tiere zum Schlachten,
 Fleisch vorwiegend auf der Basis von Raufutter produziert,
 von Rind, Pferd, Schaf und Ziege:
+
+45
+
+46
+
+[1]
 
 Umfang des Zollkontingents (Tonnen)
 [1]
@@ -9027,11 +8927,16 @@ Umfang des Zollkontingents (Tonnen)
 22 500
 
 Bereinigt gemäss Ziff. I der V vom 23. Mai 2012 (AS 2012 3437), vom 20. Mai 2015
-(AS 2015 1759), Ziff. I der V des BLW vom 31. Okt. 2016, in Kraft seit 15. Nov. 2016
-(AS 2016 3799).
+(AS 2015 1759), Ziff. II der V vom 26. Okt. 2016 (AS 2016 4083), Ziff. I Abs. 1 der V
+vom 9. Dez. 2016 (AS 2016 4947) und Ziff. I der V des BLW vom 12. Dez. 2016, in
+Kraft seit 1. Jan. 2017 (AS 2016 4951).
 Gültig ab 1. Juli 2012.
 
-Agrareinfuhrverordnung
+61
+
+916.01
+
+Landwirtschaftliche Produktion
 
 Nummer des
 Zollkontingents
@@ -9106,7 +9011,9 @@ Schlachtnebenprodukte von Geflügel
 
 06.4
 
-916.01
+vom Schwein, inklusive Pâté und Fleischgranulat
+
+62
 
 Umfang des Zollkontingents (Tonnen)
 
@@ -9139,20 +9046,17 @@ Umfang des Zollkontingents (Tonnen)
 42 200
 [2]
 
-61
-
 916.01
+
+Agrareinfuhrverordnung
 
 Nummer des
 Zollkontingents
-
-Landwirtschaftliche Produktion
 
 Erzeugnis
 
 Umfang des Zollkontingents (Tonnen)
 
-vom Schwein, inklusive Pâté und Fleischgranulat
 zur Suppenherstellung sowie Schlachtschweine
 aus den Freizonen
 
@@ -9171,7 +9075,6 @@ Zollkontingents
 [1]
 
 Erzeugnis
-[1]
 
 07
 
@@ -9198,6 +9101,8 @@ Butter und andere Fettstoffe aus der Milch
 
 Übrige Milchprodukte
 Kasein
+
+[1]
 
 Umfang des Zollkontingents (Tonnen)
 [1]
@@ -9227,12 +9132,6 @@ Landwirtschaftsprodukten; SR 632.111.72), 0403.1099, 0403.9049, 0403.9059,
 [4] in Milchäquivalenten: 26 240 Tonnen
 [5] Die Überschreitung der Zollkontingentsmenge ist möglich
 
-62
-
-916.01
-
-Agrareinfuhrverordnung
-
 5. Marktordnung Eier und Eiprodukte
 Nummer des
 Zollkontingents
@@ -9246,12 +9145,27 @@ Umfang des Zollkontingents
 [1]
 
 09
-09.1
 
 Vogeleier in der Schale, davon
-Konsumeier
 
 33 735
+
+63
+
+916.01
+
+Landwirtschaftliche Produktion
+
+Nummer des
+Zollkontingents
+[1]
+
+Erzeugnis
+[1]
+
+09.1
+
+Konsumeier
 
 09.1.1
 
@@ -9278,6 +9192,10 @@ Eiprodukte andere
 6866
 
 09.1.2
+
+Umfang des Zollkontingents
+(Tonnen brutto)
+[1]
 
 16 428
 1 000
@@ -9311,95 +9229,62 @@ Schnittblumen
 
 [1] Die Überschreitung der Zollkontingentsmenge ist möglich
 
-7. Marktordnung Kartoffeln, inklusive Saatkartoffeln,
-sowie Kartoffelprodukte
+7. Marktordnung Kartoffeln und Kartoffelprodukte
 Nummer des
 Zollkontingents
 [1]
 
-Erzeugnis
-
 14
-
-Kartoffeln, inklusive Saatkartoffeln, sowie Kartoffelprodukte, davon:
-Kartoffeln, inklusive Saatkartoffeln
-Vorübergehende Erhöhung des Zollkontingents
-für Veredelungskartoffeln [2]
-Vorübergehende Erhöhung des Zollkontingents
-für Veredelungskartoffeln [3]
-
 14.1
-14.1.1
-14.1.2
+14.2
+14.2.1
+14.3
+14.3.1
+14.4
 
+64
+
+Erzeugnis
 [1]
+
+Kartoffeln und Kartoffelprodukte, davon:
+Saatkartoffeln
+Veredelungskartoffeln
+Vorübergehende Erhöhung des Teilzollkontingents
+für 2017: ab 1. Januar bis zum 30. Juni
+Speisekartoffeln
+Vorübergehende Erhöhung des Teilzollkontingents
+für 2017: ab 1. Januar bis zum 30. Juni
+Kartoffelprodukte
 
 Umfang des Zollkontingents (Tonnen)
 [1]
 
-22 250
-18 250
-20 000
-10 000
-
-63
+23 750
+4000
+9250
+30 000
+6500
+15 000
+4000
 
 916.01
 
+Agrareinfuhrverordnung
+
 Nummer des
 Zollkontingents
 [1]
-
-14.1.3
-14.1.4
-14.1.5
-14.1.6
-14.1.7
-14.1.8
-14.2
-
-Landwirtschaftliche Produktion
 
 Erzeugnis
 [1]
 
 Umfang des Zollkontingents (Tonnen)
 [1]
-
-15 000
-
-Vorübergehende Erhöhung des Zollkontingents
-für Speisekartoffeln [4]
-Vorübergehende Erhöhung des Zollkontingents
-für Speisekartoffeln [5]
-Vorübergehende Erhöhung des Zollkontingents
-für Saatkartoffeln [6]
-Vorübergehende Erhöhung des Zollkontingents
-für Veredelungskartoffeln [7]
-Vorübergehende Erhöhung des Zollkontingents
-für Veredelungskartoffeln [8]
-Vorübergehende Erhöhung des Zollkontingents
-für Veredelungskartoffeln [9]
-Kartoffelprodukte
-
-8500
-3500
-10 000
-15 000
-5000
-4000
 
 [1] Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus Freizonen nach dem Reglement vom 22. Dez. 1933 über die Einfuhr der Erzeugnisse der
 Freizonen in die Schweiz (SR 0.631.256.934.953) werden nicht an die zu verteilende
 Kontingentsmenge angerechnet.
-[2] gilt vom 1. Januar 2016 bis zum 30. Juni 2016
-[3] gilt vom 1. März 2016 bis zum 30. Juni 2016
-[4] gilt vom 1. Februar 2016 bis zum 15. Juni 2016
-[5] gilt vom 15. April 2016 bis zum 15. Juni 2016
-[6] gilt vom 1. Februar 2016 bis zum 31. Dezember 2016
-[7] gilt vom 15. September 2016 bis zum 31. Dezember 2016
-[8] gilt vom 15. Oktober 2016 bis zum 31. Dezember 2016
-[9] gilt vom 15. November 2016 bis zum 31. Dezember 2016
 
 8. Marktordnung Frisches Gemüse
 Nummer des
@@ -9422,12 +9307,6 @@ Freizonen nach dem Reglement vom 22. Dezember 1933 über die Einfuhr der
 Erzeugnisse der Freizonen in die Schweiz (SR 0.631.256.934.953) werden nicht
 an die zu verteilende Kontingentsmenge angerechnet.
 [2] Die Überschreitung der Zollkontingentsmenge ist möglich.
-
-64
-
-916.01
-
-Agrareinfuhrverordnung
 
 9. Marktordnung Tiefkühlgemüse
 Nummer des
@@ -9479,15 +9358,23 @@ an die zu verteilende Kontingentsmenge angerechnet.
 [2] Die Überschreitung der Zollkontingentsmenge ist möglich
 [3] Ohne Produkte zur industriellen Weiterverarbeitung
 
+65
+
+916.01
+
+Landwirtschaftliche Produktion
+
 11. Marktordnung Mostobst und Obstprodukte
 Nummer des
 Zollkontingents
 [1]
 
-Erzeugnis
-
 20
 21
+31
+
+Erzeugnis
+[1]
 
 Obst zu Most- und Brennzwecken
 Erzeugnisse aus Kernobst
@@ -9495,10 +9382,6 @@ Erzeugnisse aus Kernobst
 Erzeugnisse aus Kernobst
 (in Kernobstäquivalenten)
 autonomes Zollkontingent
-
-31
-
-[1]
 
 Umfang des Zollkontingents (Tonnen)
 [1]
@@ -9519,31 +9402,14 @@ Erzeugnis
 
 Hartweizen, zur menschlichen Ernährung
 
-Umfang des Zollkontingents (Tonnen)
-[1]
-
-110 000
-[2]
-
-65
-
-916.01
-
-Landwirtschaftliche Produktion
-
-Nummer des
-Zollkontingents
-
-Erzeugnis
-
 27
 
 Brotgetreide
 
 27.1
 
-Vorübergehende Erhöhung
-des Zollkontingents für 2015
+Vorübergehende Erhöhung des Zollkontingents
+für 2017
 
 28
 
@@ -9552,9 +9418,11 @@ Grobgetreide zur menschlichen Ernährung
 Umfang des Zollkontingents (Tonnen)
 [1]
 
+110 000
+[2]
 70 000
 [2]
-20 000
+30 000
 70 000
 [2]
 
@@ -9578,6 +9446,8 @@ Traubensaft
 
 Wein
 
+66
+
 Umfang des Zollkontingents (Hektoliter)
 [1]
 
@@ -9585,40 +9455,23 @@ Umfang des Zollkontingents (Hektoliter)
 [2]
 1 700 000
 
+Agrareinfuhrverordnung
+
+Nummer des
+Zollkontingents
+
+Erzeugnis
+
+916.01
+
+Umfang des Zollkontingents (Hektoliter)
+[1]
+
 [1] Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus Freizonen
 nach dem Reglement vom 22. Dezember 1933 über die Einfuhr der Erzeugnisse der
 Freizonen in die Schweiz (SR 0.631.256.934.953) werden nicht an die zu verteilende
 Kontingentsmenge angerechnet.
 [2] Die Überschreitung der Zollkontingentsmenge ist möglich
-
-66
-
-916.01
-
-Agrareinfuhrverordnung
-
-Anhang 442
-(Art. 31 Abs. 2)
-
-Freigabe des Zollkontingents Brotgetreide
-Zollkontingentsteilmenge
-
-Periode für die Einfuhr zum Kontingentszollansatz
-
-20 000 t brutto
-20 000 t brutto
-15 000 t brutto
-15 000 t brutto
-
-4. Januar –31. Dezember
-4. April – 31. Dezember
-4. Juli – 31. Dezember
-3. Oktober – 31. Dezember
-
-42
-
-Fassung gemäss Ziff. I der V des BLW vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4547).
 
 67
 
@@ -9626,18 +9479,52 @@ Fassung gemäss Ziff. I der V des BLW vom 28. Okt. 2015, in Kraft seit 1. Jan. 2
 
 Landwirtschaftliche Produktion
 
-Anhang 543
+Anhang 447
+(Art. 31 Abs. 2)
 
-43
+Freigabe des Zollkontingents Brotgetreide
+Zollkontingentsteilmenge
+
+Periode für die Einfuhr zum Kontingentszollansatz
+
+30 000 t brutto
+10 000 t brutto
+10 000 t brutto
+10 000 t brutto
+10 000 t brutto
+15 000 t brutto
+15 000 t brutto
+
+5. Januar – 31. Dezember
+1. Februar – 31. Dezember
+1. März – 31. Dezember
+3. April – 31. Dezember
+2. Mai – 31. Dezember
+6. Juli – 31. Dezember
+5. Oktober – 31. Dezember
+
+47
 
 68
+
+Fassung gemäss Ziff. I Abs. 2 der V vom 9. Dez. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4947).
+
+Agrareinfuhrverordnung
+
+916.01
+Anhang 548
+
+48
 
 Aufgehoben durch Anhang der V vom 2. April 2014, mit Wirkung seit 1. Juli 2014
 (AS 2014 979).
 
+69
+
 916.01
 
-Agrareinfuhrverordnung
+Landwirtschaftliche Produktion
 
 Anhang 6
 (Art. 50)
@@ -9658,6 +9545,8 @@ sowie Wurstwaren und ähnliche Erzeugnisse, inklusive Trockenfleisch,
 Fleischkonserven usw.
 h. Weiss- und Rotwein sowie Traubensaft
 
+70
+
 Gebühr je veranlagte
 Warenpartie
 (CHF)
@@ -9672,21 +9561,24 @@ Warenpartie
 5.–
 3.–
 
-69
+Agrareinfuhrverordnung
 
 916.01
-
-Landwirtschaftliche Produktion
-
 Anhang 7
 (Art. 53)
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…44
+…49
 
-44
-
-70
+49
 
 Die Änderungen können unter AS 2011 5325 konsultiert werden.
+
+71
+
+916.01
+
+72
+
+Landwirtschaftliche Produktion
