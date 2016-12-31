@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998 (RVOV)"
 short: "RVOV"
 lang: "de"
-version: "2016-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20160801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20160801-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verwaltungsorganisationsverordnung
 172.010.1
 
 (RVOV)
-vom 25. November 1998 (Stand am 1. August 2016)
+vom 25. November 1998 (Stand am 1. Januar 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 24, 43, 47, 57c Absatz 2 und 57g Absatz 1 des Regierungsund Verwaltungsorganisationsgesetzes vom 21. März 19971 (RVOG)
@@ -810,30 +810,35 @@ e.
 
 Titel;
 
-f.41 …
-3 Für die Mitglieder ausserparlamentarischer Kommissionen ist das Verzeichnis mit
-
-den Interessenbindungen zu ergänzen.
+f.41 Interessenbindungen;
+g.42 Kanton gemäss Korrespondenzadresse.
+3 …43
 4 Die Daten sind nach erfolgter Wahl bis zum Ausscheiden der Person abrufbar.
 5 Sie können zu statistischen Zwecken historisiert werden.
 
 40
 41
+42
+43
 
 12
 
 Eingefügt durch Ziff. I der V vom 26. Nov. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 5949).
-Aufgehoben durch Ziff. I der V vom 27. Juni 2012, mit Wirkung seit 1. Aug. 2012
-(AS 2012 3819).
+Fassung gemäss Ziff. I der V vom 9. Dez. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4813).
+Eingefügt durch Ziff. I der V vom 9. Dez. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4813).
+Aufgehoben durch Ziff. I der V vom 9. Dez. 2016, mit Wirkung seit 1. Jan. 2017
+(AS 2016 4813).
 
 Regierungs- und Verwaltungsorganisationsverordnung
 
 172.010.1
 
-1d. Abschnitt:42
+1d. Abschnitt:44
 Entschädigung der Mitglieder ausserparlamentarischer Kommissionen
-Art. 8l43
+Art. 8l45
 
 Anspruchsberechtigte
 
@@ -883,11 +888,11 @@ Aufgaben hat.
 
 2 Die Zuteilung der gesellschaftsorientierten Kommissionen zu den Entschädigungs-
 
-kategorien ist in Anhang 2 Ziffer 1 geregelt.44
+kategorien ist in Anhang 2 Ziffer 1 geregelt.46
 
-42
-43
 44
+45
+46
 
 Eingefügt durch Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6137).
@@ -911,26 +916,25 @@ Kommissionen
 haben für ihre Kommissionstätigkeit Anspruch auf ein Taggeld.
 2 Es gelten die in Anhang 2 Ziffer 1 aufgeführten Ansätze. Diese gelten für die
 
-Vizepräsidentin oder den Vizepräsidenten und für die übrigen Mitglieder.45
+Vizepräsidentin oder den Vizepräsidenten und für die übrigen Mitglieder.47
 3 Die Präsidentin oder der Präsident erhält ein um 25 Prozent erhöhtes Taggeld. Die
 
 zuständige Behörde kann der Präsidentin oder dem Präsidenten in begründeten
 Ausnahmefällen höchstens das doppelte Taggeld ausrichten.
 3bis Verlangt die Spezialgesetzgebung oder die Einsetzungsverfügung von einem
 Mitglied einer Kommission Unabhängigkeit von der Branche, deren Tätigkeit in das
-Aufgabengebiet der Kommission fällt, und wird das Mitglied dadurch in der Ausübung seiner beruflichen Tätigkeiten erheblich eingeschränkt, so kann die zuständige Behörde:
+Aufgabengebiet der Kommission fällt, und wird das Mitglied dadurch in der Ausübung seiner beruflichen Tätigkeiten eingeschränkt, so kann die zuständige Behörde:
 
 a.
 
 sein Taggeld höchstens um 50 Prozent erhöhen; handelt es sich um die Präsidentin oder den Präsidenten, so wird das nach Absatz 3 erhöhte Taggeld
-berücksichtigt; oder
+berücksichtigt; und
 
 b.
 
-dem Mitglied zusätzlich zu seinem Taggeld eine Pauschale ausrichten, die
-diese Einschränkung angemessen entschädigt; die ausgerichteten Pauschalen
-sind im Rahmen der Berichterstattung über die Gesamterneuerungswahlen
-nach Artikel 8h Absatz 3 auszuweisen und zu begründen.46
+dem Mitglied zusätzlich zu seinem Taggeld eine Pauschale von höchstens
+30 000 Franken pro Jahr ausrichten; die ausgerichteten Pauschalen sind im
+Rahmen der Berichterstattung über die Gesamterneuerungswahlen nach Artikel 8h Absatz 3 auszuweisen und zu begründen.48
 
 4 Ist ein Mitglied ausserhalb von Sitzungen und Augenscheinen durch Aktenstu-
 
@@ -939,7 +943,7 @@ kann die zuständige Behörde ihm pro Jahr höchstens 16 zusätzliche Taggelder
 ausrichten. Erfordert ein in der Spezialgesetzgebung festgelegter Auftrag einen
 höheren Aufwand, so kann die zuständige Behörde im Einzelfall bewilligen, dass
 mehr als 16 zusätzliche Taggelder ausgerichtet werden. Taggelder, die über die
-16 zusätzlichen Taggelder hinaus ausgerichtet werden, sind im Rahmen der Berichterstattung über die Gesamterneuerungswahlen nach Artikel 8h Absatz 3 auszuweisen und zu begründen.47
+16 zusätzlichen Taggelder hinaus ausgerichtet werden, sind im Rahmen der Berichterstattung über die Gesamterneuerungswahlen nach Artikel 8h Absatz 3 auszuweisen und zu begründen.49
 5 Muss ein Kommissionsmitglied seinen Wohnort am Tag vor der Sitzung verlassen
 
 oder kann es erst am Tag nach der Sitzung dorthin zurückkehren, so richtet ihm die
@@ -950,16 +954,16 @@ wenn mehrere, unter sich verschiedene oder getrennt zu berechnende Verrichtungen
 vorgenommen worden sind.
 7 Die Ansätze unterliegen nicht dem Teuerungsausgleich.
 
-45
-46
 47
+48
+49
 
 14
 
 Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
 (AS 2010 3175).
 Eingefügt durch Ziff. I der V vom 27. Juni 2012 (AS 2012 3819). Fassung gemäss Ziff. I
-der V vom 19. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 7 427).
+der V vom 9. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4813).
 Fassung gemäss Ziff. I der V vom 19. Dez. 2012, in Kraft seit 1. Febr. 2013
 (AS 2013 7 427).
 
@@ -997,7 +1001,7 @@ einen Branchenbereich haben oder die Kommission Aufgaben im Schiedsbereich ausü
 
 2 Die Zuteilung der marktorientierten Kommissionen zu den Entschädigungskate-
 
-gorien ist in Anhang 2 Ziffer 2 geregelt.48
+gorien ist in Anhang 2 Ziffer 2 geregelt.50
 Art. 8q
 
 Entschädigung der Mitglieder marktorientierter Kommissionen
@@ -1008,20 +1012,20 @@ keit Anspruch auf eine pauschale Entschädigung.
 2 Es gelten die in Anhang 2 Ziffer 2 aufgeführten Ansätze. Im Rahmen dieser Ansät-
 
 ze und der nachfolgenden Bestimmungen dieses Artikels kann das Eidgenössische
-Departement für Wirtschaft, Bildung und Forschung49 für die Kommission für
-Technologie und Innovation eine differenzierte Entschädigungsregelung vorsehen.50
+Departement für Wirtschaft, Bildung und Forschung51 für die Kommission für
+Technologie und Innovation eine differenzierte Entschädigungsregelung vorsehen.52
 3 In diesen Ansätzen sind alle Kosten mit Ausnahme des Auslagenersatzes enthalten.
 4 Die Ansätze gelten für ein Vollzeitpensum; als Berechnungsgrundlage gelten 220
 
 Arbeitstage pro Jahr. Bei Teilzeitpensen wird der Beschäftigungsgrad im Wahlbeschluss festgelegt, soweit er sich nicht aus den Vorschriften über die Organisation
-der betreffenden Kommission ergibt.51
+der betreffenden Kommission ergibt.53
 5 Die Ansätze unterliegen nicht dem Teuerungsausgleich.
-
-48
-49
 
 50
 51
+
+52
+53
 
 Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
 (AS 2010 3175).
@@ -1047,7 +1051,7 @@ mentarischer Kommissionen richtet sich nach den entsprechenden Bestimmungen
 für das Bundespersonal.
 2 Mitglieder, denen die Kommissionsmitarbeit einen besonderen organisatorischen
 
-Aufwand für die Betreuung von Kindern oder pflegebedürftigen Angehörigen verursacht, können bei der zuständigen Behörde dafür Auslagenersatz beantragen.52
+Aufwand für die Betreuung von Kindern oder pflegebedürftigen Angehörigen verursacht, können bei der zuständigen Behörde dafür Auslagenersatz beantragen.54
 Art. 8s
 
 Kommissionsmitglieder im Bundesdienst
@@ -1075,10 +1079,10 @@ für Tätigkeiten, die im Zusammenhang mit dem Auftrag der Kommission stehen, is
 ausgeschlossen.
 
 2. Abschnitt: …
-Art. 9–10c53
+Art. 9–10c55
 
-52
-53
+54
+55
 
 16
 
@@ -1187,17 +1191,17 @@ Mitwirkung mitinteressierter Verwaltungseinheiten
 
 1 Die Verwaltungseinheiten stellen zur Vorbereitung ihrer Entscheide die Mitwir-
 
-kung aller mitinteressierten Einheiten sicher.54
+kung aller mitinteressierten Einheiten sicher.56
 2 Dazu laden sie die mitinteressierten Einheiten zur schriftlichen Stellungnahme ein,
 
-es sei denn, ein anderer Erlass sieht eine andere Form der Mitwirkung vor.55
+es sei denn, ein anderer Erlass sieht eine andere Form der Mitwirkung vor.57
 2bis Für die Mitwirkung bei der Vorbereitung von rechtsetzenden Texten gelten
-sinngemäss die Bestimmungen über Bundesratsgeschäfte (Art. 4).56
+sinngemäss die Bestimmungen über Bundesratsgeschäfte (Art. 4).58
 3 Ist eine Zustimmung erforderlich, werden Differenzen von den beteiligten Einhei-
 
 ten selber bereinigt. Ausnahmsweise können diese eine Differenzbereinigung auf
 nächsthöherer Ebene verlangen.
-Art. 15a57
+Art. 15a59
 
 Zusammenarbeit mit den Kantonen und weiteren Vollzugsträgern
 
@@ -1207,10 +1211,10 @@ sen, so bezieht das zuständige Departement oder die Bundeskanzlei die zuständi
 kantonalen Organe sowie, wenn angezeigt, die gesamtschweizerischen Dachverbände der Gemeinden, Städte und Berggebiete, angemessen ein.
 2 Wesentliche Interessen gemäss Absatz 1 sind insbesondere dann berührt, wenn:
 
-54
-55
 56
 57
+58
+59
 
 18
 
@@ -1266,7 +1270,7 @@ Planung
 a.
 
 Gesamtplanungen, die alle Politikbereiche des Bundes umfassen; dazu gehören die Richtlinien der Regierungspolitik nach Artikel 18 und die Jahresziele
-des Bundesrates nach Artikel 19 als Sachplanungen sowie die Finanzplanungen nach Finanzhaushaltsgesetz vom 6. Oktober 198958 und nach Finanzhaushaltsverordnung vom 11. Juni 199059;
+des Bundesrates nach Artikel 19 als Sachplanungen sowie die Finanzplanungen nach Finanzhaushaltsgesetz vom 6. Oktober 198960 und nach Finanzhaushaltsverordnung vom 11. Juni 199061;
 
 b.
 
@@ -1287,9 +1291,9 @@ dabei mit den Departementen zusammen.
 
 der Departemente verbindlich.
 
-58
+60
 
-59
+61
 
 [AS 1990 985, 1995 836 Ziff. II, 1996 3042, 1997 2022 Anhang Ziff. 2 2465 Anhang
 Ziff. 11, 1998 1202 Art. 7 Ziff. 3, 2847 Anhang Ziff. 5, 1999 3131, 2000 273 Anhang
@@ -1309,7 +1313,7 @@ Art. 18
 Bundesrat und Bundesverwaltung
 
 Richtlinien der Regierungspolitik
-(Art. 45bis GVG60)
+(Art. 45bis GVG62)
 
 1 Die Richtlinien der Regierungspolitik geben einen umfassenden politischen Orien-
 
@@ -1331,7 +1335,7 @@ zuhanden der eidgenössischen Räte zu verabschiedenden Geschäfte.
 2 Die Jahresziele bilden eine Grundlage für die Geschäftsplanung des Bundesrates
 
 nach Artikel 2, für das Controlling nach Artikel 21, für die Aufsicht nach Abschnitt 5 sowie für die jährliche Geschäftsberichterstattung nach Artikel 45 des
-Geschäftsverkehrsgesetzes vom 23. März 196261 (GVG).
+Geschäftsverkehrsgesetzes vom 23. März 196263 (GVG).
 Art. 20
 
 Jahresziele der Departemente und der Bundeskanzlei
@@ -1342,7 +1346,7 @@ Jahresziele der Departemente und der Bundeskanzlei
 gen des Bundesrates ab und unterbreiten sie dem Bundesrat zur Kenntnisnahme.
 2 Sie erstatten im Rahmen der jährlichen Geschäftsberichterstattung des Bundesrates
 
-nach Artikel 45 GVG62 Bericht über ihre Tätigkeit.
+nach Artikel 45 GVG64 Bericht über ihre Tätigkeit.
 Art. 21
 
 Controlling
@@ -1356,10 +1360,10 @@ genössische Finanzdepartement unterstützt. Diese arbeiten dabei mit den Depart
 3 Die Departemente sind für das Controlling in ihrem Bereich zuständig. Sie stim-
 
 men ihr Controlling auf das Controlling des Bundesrates ab.
-60
-
-61
 62
+
+63
+64
 
 20
 
@@ -1375,7 +1379,7 @@ Siehe heute das Parlamentsgesetz vom 13. Dez. 2002 (SR 171.10).
 
 Regierungs- und Verwaltungsorganisationsverordnung
 
-Art. 2263
+Art. 2265
 
 172.010.1
 
@@ -1387,9 +1391,9 @@ aufgrund einer systematischen Aktenführung.
 2 Der
 
 Einsatz elektronischer Geschäftsverwaltungssysteme richtet sich nach der
-GEVER-Verordnung vom 30. November 201264.
+GEVER-Verordnung vom 30. November 201266.
 
-3a. Abschnitt:65 Leistungsvereinbarungen
+3a. Abschnitt:67 Leistungsvereinbarungen
 Art. 22a
 
 Führen mit Leistungsvereinbarungen
@@ -1414,9 +1418,9 @@ mit Messgrössen und Sollwerten versehen werden.
 
 2 Keine Leistungsvereinbarung muss abgeschlossen werden mit:
 
-63
-64
 65
+66
+67
 
 a.
 
@@ -1492,7 +1496,7 @@ Eidgenössische Finanzverwaltung erlässt Weisungen zur Überprüfung der
 Struktur und der Ziele der Leistungsgruppen nach Artikel 38a Absatz 5 RVOG.
 
 4. Abschnitt: Information und Kommunikation
-(Art. 10, 10a, 11, 34, 40 und 54 RVOG)66
+(Art. 10, 10a, 11, 34, 40 und 54 RVOG)68
 
 Art. 23
 1 Die Bundeskanzlei ist, in Zusammenarbeit mit den Departementen, zuständig für
@@ -1528,7 +1532,7 @@ nach den in den Artikeln 11 und 12 aufgeführten Grundsätzen.
 3 Die Aufsicht über die dezentrale Bundesverwaltung sowie über die Organisationen
 
 und Personen gemäss Artikel 2 Absatz 4 RVOG wird in Gegenstand, Umfang und
-66
+68
 
 22
 
@@ -1559,7 +1563,7 @@ der periodischen Überprüfung besonderer Fachbereiche.
 2 Mit Kontrollen sind in der Regel besondere Stellen befasst, die von der kontrol-
 
 lierten Verwaltungseinheit unabhängig sind.
-Art. 2667
+Art. 2669
 
 Kontrolle durch den Bundesrat
 (Art. 8 Abs. 3 und 4, 25 Abs. 2 Bst. c und d, 32 Bst. e RVOG)
@@ -1568,7 +1572,7 @@ Der Bundesrat und die Bundespräsidentin oder der Bundespräsident werden bei de
 Ausübung der gesetzlichen Kontrollaufgaben von der Bundeskanzlei unterstützt. Für
 weitergehende departementsübergreifende Abklärungen können Projektorganisationen nach Artikel 56 RVOG oder eine externe Beratung nach Artikel 57 RVOG
 eingesetzt werden.
-Art. 2768
+Art. 2770
 
 Überprüfung von Bundesaufgaben
 (Art. 5 RVOG)
@@ -1579,12 +1583,12 @@ Organisation periodisch und systematisch auf ihre Notwendigkeit und auf Überein
 2 Die Generalsekretärenkonferenz wirkt koordinierend mit.
 3 Die Eidgenössische Finanzverwaltung koordiniert unter Einbezug der Generalsek-
 
-retärenkonferenz die Überprüfung nach Absatz 1 mit der Überprüfung nach Artikel 5 des Subventionsgesetzes vom 5. Oktober 199069.70
+retärenkonferenz die Überprüfung nach Absatz 1 mit der Überprüfung nach Artikel 5 des Subventionsgesetzes vom 5. Oktober 199071.72
 
-67
-68
 69
 70
+71
+72
 
 Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002
 (AS 2002 2827).
@@ -1600,7 +1604,7 @@ Eingefügt durch Anhang Ziff. 1 der V vom 14. Okt. 2015 (Optimierung Neues Rechn
 
 Bundesrat und Bundesverwaltung
 
-6. Abschnitt:71 Administrativuntersuchung
+6. Abschnitt:73 Administrativuntersuchung
 Art. 27a
 
 Zweck
@@ -1612,7 +1616,7 @@ Artikeln 25 und 26, mit dem abgeklärt wird, ob ein Sachverhalt vorliegt, der im
 2 Die Administrativuntersuchung richtet sich nicht gegen bestimmte Personen. Die
 
 Disziplinaruntersuchung nach Artikel 98 der Bundespersonalverordnung vom 3. Juli
-200172 sowie strafrechtliche Verfahren bleiben vorbehalten.
+200174 sowie strafrechtliche Verfahren bleiben vorbehalten.
 Art. 27b
 
 Parallel laufende Verfahren
@@ -1662,8 +1666,8 @@ werden. Eine solche Person handelt als Beauftragte der anordnenden Stelle.
 
 keine Verfügungen erlassen.
 
-71
-72
+73
+74
 
 24
 
@@ -1677,7 +1681,7 @@ Regierungs- und Verwaltungsorganisationsverordnung
 
 4 Die Bestimmungen über den Ausstand nach Artikel 10 des Bundesgesetzes vom
 
-20. Dezember 196873 über das Verwaltungsverfahren (VwVG) gelten sinngemäss.
+20. Dezember 196875 über das Verwaltungsverfahren (VwVG) gelten sinngemäss.
 Art. 27e
 
 Untersuchungsauftrag
@@ -1739,7 +1743,7 @@ Durchführung
 
 1 Zur Feststellung des Sachverhaltes bedient sich das Untersuchungsorgan der Be-
 
-weismittel nach Artikel 12 VwVG74. In der Administrativuntersuchung findet jedoch
+weismittel nach Artikel 12 VwVG76. In der Administrativuntersuchung findet jedoch
 keine Zeugeneinvernahme statt.
 2 Die in die Administrativuntersuchung einbezogenen Behörden und Angestellten
 
@@ -1751,8 +1755,8 @@ unter die Schweigepflicht fallen, aus anderen Departementen oder der Bundeskanzl
 Vorstehers oder der Vorsteherin des Departements oder des Bundeskanzlers oder der
 Bundeskanzlerin einzuholen. In den anderen Fällen gilt Artikel 14.
 
-73
-74
+75
+76
 
 SR 172.021
 SR 172.021
@@ -1788,7 +1792,7 @@ Art. 27i
 Schutz von Personendaten
 
 Jede Dienststelle, die vom Untersuchungsorgan zur Bekanntgabe von Personendaten
-aufgefordert wird, hat in eigener Kompetenz sicherzustellen, dass dabei die Bestimmungen des Bundesgesetzes vom 19. Juni 199275 über den Datenschutz eingehalten
+aufgefordert wird, hat in eigener Kompetenz sicherzustellen, dass dabei die Bestimmungen des Bundesgesetzes vom 19. Juni 199277 über den Datenschutz eingehalten
 werden.
 Art. 27j
 
@@ -1812,7 +1816,7 @@ Stelle.
 
 leitung anderer, insbesondere personalrechtlicher Verfahren genommen werden.
 
-75
+77
 
 26
 
@@ -1822,7 +1826,7 @@ Regierungs- und Verwaltungsorganisationsverordnung
 
 172.010.1
 
-3a. Kapitel:76 Genehmigung kantonaler Erlasse
+3a. Kapitel:78 Genehmigung kantonaler Erlasse
 Art. 27k
 
 Einreichung
@@ -1877,7 +1881,7 @@ zwei Monaten nach Eingang der Stellungnahme des Kantons.
 Monaten mit einem Antrag auf Erteilung der Genehmigung mit Vorbehalt oder auf
 Verweigerung der Genehmigung.
 
-76
+78
 
 Eingefügt durch Ziff. I der V vom 5. April 2006, in Kraft seit 1. Juni 2006
 (AS 2006 1269).
@@ -1888,7 +1892,7 @@ Eingefügt durch Ziff. I der V vom 5. April 2006, in Kraft seit 1. Juni 2006
 
 Bundesrat und Bundesverwaltung
 
-3b. Kapitel:77 Verträge der Kantone unter sich oder mit dem Ausland
+3b. Kapitel:79 Verträge der Kantone unter sich oder mit dem Ausland
 Art. 27o
 
 Information des Bundes
@@ -1944,7 +1948,7 @@ Departement weiter.
 bestimmt die Bundeskanzlei die Federführung und orientiert die mitinteressierten
 Departemente.
 
-77
+79
 
 28
 
@@ -1999,7 +2003,7 @@ b.
 
 die Ziele, Aufgaben und Zuständigkeiten der Gruppen und Ämter;
 
-c.78
+c.80
 
 die departementsinterne Zuordnung der dezentralen Verwaltungseinheiten
 und, sofern nicht anderweitig geregelt, deren Ziele, Aufgaben und Zuständigkeiten.
@@ -2013,7 +2017,7 @@ Geschäftsordnungen der Departemente und der Bundeskanzlei
 
 Darin können insbesondere geregelt werden:
 
-78
+80
 
 Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
 (AS 2010 3175).
@@ -2036,7 +2040,7 @@ c.
 
 die Delegation von Unterschriften;
 
-d.79 der Beizug von externen Beraterinnen und Beratern durch Gruppen und Ämter.
+d.81 der Beizug von externen Beraterinnen und Beratern durch Gruppen und Ämter.
 2 Für departementsübergreifende Aufgaben können die zuständigen Departemente
 
 bzw. die Bundeskanzlei eine gemeinsame Geschäftsordnung erlassen.
@@ -2053,9 +2057,9 @@ Bundeskanzlei sorgen mit Weisungen und Arbeitshilfen für den guten Gang der
 Verwaltung.
 2 Die Weisungen und Arbeitshilfen regeln insbesondere:
 
-79
-80
 81
+82
+83
 
 30
 
@@ -2063,7 +2067,7 @@ a.
 
 die Vorbereitung von Bundesratsgeschäften;
 
-b.80
+b.82
 
 …
 
@@ -2082,7 +2086,7 @@ die Grundsätze für eine stufengerechte Zuordnung von Zuständigkeiten;
 f.
 
 das Vorverfahren der Gesetzgebung, soweit es nicht in der Verordnung vom
-17. Juni 199181 über das Vernehmlassungsverfahren geregelt ist;
+17. Juni 199183 über das Vernehmlassungsverfahren geregelt ist;
 
 g.
 
@@ -2123,35 +2127,35 @@ m. die Koordination der Information und Kommunikation.
 
 2. Abschnitt:
 Bewilligungen zur Vornahme von Handlungen für einen fremden Staat
-und für internationale Gerichte82
+und für internationale Gerichte84
 Art. 31
 1 Die Departemente und die Bundeskanzlei entscheiden in ihrem Bereich über Be-
 
-willigungen nach Artikel 271 Ziffer 1 des Strafgesetzbuches83 zur Vornahme von
+willigungen nach Artikel 271 Ziffer 1 des Strafgesetzbuches85 zur Vornahme von
 Handlungen für einen fremden Staat.
 1bis Ermächtigungen nach Artikel 22 des Bundesbeschlusses vom 21. Dezember
-199584 über die Zusammenarbeit mit den internationalen Gerichten zur Verfolgung
-von schwer wiegenden Verletzungen des humanitären Völkerrechts erteilt das Bundesamt für Justiz.85
+199586 über die Zusammenarbeit mit den internationalen Gerichten zur Verfolgung
+von schwer wiegenden Verletzungen des humanitären Völkerrechts erteilt das Bundesamt für Justiz.87
 2 Fälle von politischer oder anderer grundsätzlicher Bedeutung sind dem Bundesrat
 
 zu unterbreiten.
 3 Die Entscheide sind der Bundesanwaltschaft und den mitinteressierten Departe-
 
-menten zuzustellen.86
+menten zuzustellen.88
 
 3. Abschnitt: …
-Art. 3287
+Art. 3289
 
 4. Abschnitt: …
-Art. 3388
+Art. 3390
 
-82
-83
 84
 85
 86
 87
 88
+89
+90
 
 Fassung gemäss Anhang Ziff. 2 der V vom 19. Dez. 2003, in Kraft seit 1. Febr. 2004
 (AS 2004 433).
@@ -2174,7 +2178,7 @@ Bundesrat und Bundesverwaltung
 
 5. Abschnitt: Aufhebung bisherigen Rechts
 Art. 34
-Der Bundesratsbeschluss vom 7. Juli 197189 über die Ermächtigung der Departemente und der Bundeskanzlei zum selbstständigen Entscheid über die Bewilligungen
+Der Bundesratsbeschluss vom 7. Juli 197191 über die Ermächtigung der Departemente und der Bundeskanzlei zum selbstständigen Entscheid über die Bewilligungen
 nach Artikel 271 Ziffer 1 des Schweizerischen Strafgesetzbuches wird aufgehoben.
 
 6. Abschnitt: Inkrafttreten
@@ -2182,9 +2186,9 @@ Art. 35
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 1999 in Kraft.
 2 Die Artikel 26 und 27 treten gleichzeitig mit der Organisationsverordnung für die
 
-Bundeskanzlei vom 5. Mai 199990 in Kraft.
+Bundeskanzlei vom 5. Mai 199992 in Kraft.
 
-Übergangsbestimmung zur Änderung vom 26. November 200891
+Übergangsbestimmung zur Änderung vom 26. November 200893
 1 Ersatzwahlen in ausserparlamentarische Kommissionen, die von den Departemen-
 
 ten vor dem 1. Januar 2009 eingesetzt wurden, werden bis zu den Gesamterneuerungswahlen 2011 weiterhin von den Departementen vorgenommen.
@@ -2192,21 +2196,21 @@ ten vor dem 1. Januar 2009 eingesetzt wurden, werden bis zu den Gesamterneuerung
 
 erneuerungswahlen 2011 nur auf Mitglieder neu eingesetzter ausserparlamentarischer Kommissionen Anwendung.
 
-Übergangsbestimmung zur Änderung vom 27. November 200992
+Übergangsbestimmung zur Änderung vom 27. November 200994
 Die Entschädigungen der Mitglieder ausserparlamentarischer Kommissionen werden
 auf den nächstmöglichen Zeitpunkt, spätestens jedoch auf den Beginn der nächsten
 Wahlperiode den Bestimmungen der Änderung vom 27. November 2009 dieser
 Verordnung angepasst.
 
-Übergangsbestimmungen zur Änderung vom 30. Juni 201093
+Übergangsbestimmungen zur Änderung vom 30. Juni 201095
 Wirkt sich die Zuordnung einer Verwaltungseinheit nach Anhang 1 zur dezentralen
 Bundesverwaltung auf das Pensionskassenstatut der Verwaltungseinheit aus, so
 entfaltet sich diese Wirkung erst mit der Änderung der massgebenden Organisationsbestimmungen im Spezialgesetz.
-89
-90
 91
 92
 93
+94
+95
 
 32
 
@@ -2229,7 +2233,7 @@ Ausserparlamentarische Kommissionen, die nicht nach Artikel 8 Absatz 2 im Anhang
 
 Bundesrat und Bundesverwaltung
 
-Anhang 194
+Anhang 196
 (Art. 8 Abs. 1)
 
 Liste der Verwaltungseinheiten der Bundesverwaltung
@@ -2262,7 +2266,7 @@ Incumbensà federal per la protecziun da datas e per la transparenza (IFPDT)
 Stiftungen:
 Keine
 
-94
+96
 
 34
 
@@ -2913,7 +2917,7 @@ Keine
 
 Bundesrat und Bundesverwaltung
 
-Anhang 295
+Anhang 297
 (Art. 8 Abs. 2, 8e Abs. 2 Bst. gbis, 8n Abs. 2, 8o Abs. 2, 8p Abs. 2 und 8q Abs. 2)
 
 Ausserparlamentarische Kommissionen
@@ -2947,22 +2951,28 @@ Edelmetallprüferinnen und -prüfer
 
 EFD
 
-95
+WBF
+
+97
 
 48
 
+Aufsichtskommission für den Ausgleichsfonds der Arbeitslosenversicherung
+Rat für Raumordnung
+Schweizerischer Wissenschafts- und Innovationsrat (SWIR)
+
 Eingefügt durch die V vom 27. Nov. 2009 (AS 2009 6137). Fassung gemäss Ziff. I 2
 Abs. 2 der V vom 15. Juni 2012 (Neugliederung der Departemente) (AS 2012 3631).
-Bereinigt gemäss Anhang 2 Ziff. II 1 der Postverordnung vom 29. Aug. 2012 (AS 2012
-5009), Ziff. I der V vom 21. Nov. 2012 (AS 2012 6959), vom 30. Nov. 2012 (AS 2012
-6961), Berichtigung vom 5. Febr. 2013 (2013 425), Art. 12 der V vom 1. Mai 2013 über
-die Organisation des Nationalen Kontaktpunktes für die OECD-Leitsätze für multinationale Unternehmen und über seinen Beirat (AS 2013 1313), Art. 16 Ziff. 1 der V vom 26.
-Juni 2013 über die Eidgenössische Fachkommission zur Beurteilung der Behandlung lebenslänglich verwahrter Straftäter (AS 2013 2109), Ziff. I der V vom 23. Okt. 2013 (AS
-2013 3697) und Art. 62 Abs. 2 Ziff. 1 der Forschungs- und Innovationsförderungsverordnung vom 29. Nov. 2013 (AS 2013 4593) und Anhang Ziff. 1 der V vom 12. Nov. 2014
-zum Hochschulförderungs- und -koordinationsgesetz (AS 2014 4137), Ziff. II der V vom
-5. Dez. 2014 (AS 2014 4445)Art. 24 Abs. 2 der Schweizerschulenverordnung vom 28.
-Nov. 2014 (AS 2014 4605), Anhang Ziff. 2 der V vom 17. Dez. 2014 über die Sicherheitsuntersuchung von Zwischenfällen im Verkehrswesen (AS 2015 215) und Ziff. I der
-V vom 1. Juli 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2239).
+Bereinigt gemäss Ziff. I der V vom 21. Nov. 2012 (AS 2012 6959), vom 30. Nov. 2012
+(AS 2012 6961), Berichtigung vom 5. Febr. 2013 (2013 425), Art. 12 der V vom 1. Mai
+2013 über die Organisation des Nationalen Kontaktpunktes für die OECD-Leitsätze für
+multinationale Unternehmen und über seinen Beirat (AS 2013 1313), Art. 16 Ziff. 1 der V
+vom 26. Juni 2013 über die Eidgenössische Fachkommission zur Beurteilung der Behandlung lebenslänglich verwahrter Straftäter (AS 2013 2109), Ziff. I der V vom 23. Okt.
+2013 (AS 2013 3697) und Art. 62 Abs. 2 Ziff. 1 der Forschungs- und Innovationsförderungsverordnung vom 29. Nov. 2013 (AS 2013 4593) und Anhang Ziff. 1 der V vom 12.
+Nov. 2014 zum Hochschulförderungs- und -koordinationsgesetz (AS 2014 4137), Ziff. II
+der V vom 5. Dez. 2014 (AS 2014 4445)Art. 24 Abs. 2 der Schweizerschulenverordnung
+vom 28. Nov. 2014 (AS 2014 4605), Ziff. I der V vom 1. Juli 2015 (AS 2015 2239) und
+Ziff. II der V vom 9. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4813).
 
 Regierungs- und Verwaltungsorganisationsverordnung
 
@@ -2973,12 +2983,6 @@ Departement
 
 Ausserparlamentarische Kommission
 
-WBF
-
-Aufsichtskommission für den Ausgleichsfonds der Arbeitslosenversicherung
-Rat für Raumordnung
-Schweizerischer Wissenschafts- und Innovationsrat (SWIR)
-
 UVEK
 
 Eidgenössische Energieforschungskommission
@@ -2987,13 +2991,15 @@ Eidgenössische Ethikkommission für die Biotechnologie im Ausserhumanbereich
 Eidgenössische Medienkommission
 Eidgenössische Natur- und Heimatschutzkommission
 Eidgenössische Kommission für nukleare Sicherheit
-
-VBS
-
+Eidgenössische Kommission für Lärmbekämpfung
+Eidgenössische Kommission für Lufthygiene
+Nationale Plattform Naturgefahren
 Eidgenössische geologische Fachkommission
 Eidgenössische Kommission für ABC-Schutz
 Eidgenössische Kommission für Militär- und Katastrophenmedizin
 Eidgenössische Kommission für Kulturgüterschutz
+
+VBS
 
 1.2 Einstufung G2, Taggeld 400 Franken
 Zuständiges
@@ -3023,13 +3029,14 @@ und -Geometer
 UVEK
 VBS
 
+1.3 Einstufung G1, Taggeld 300 Franken
+
 49
 
 172.010.1
 
 Bundesrat und Bundesverwaltung
 
-1.3 Einstufung G1, Taggeld 300 Franken
 Zuständiges
 Departement
 
@@ -3069,7 +3076,8 @@ Expertenkommission für den Tabakpräventionsfonds
 Fachkommission Filmförderung
 Kommission der Schweizerischen Nationalbibliothek
 Kommission für die Bundesstatistik
-Kommission für die Vermittlung schweizerischer Bildung im AuslandEidgenössische Kommission für die Belange des Artenschutzübereinkommens
+Kommission für die Vermittlung schweizerischer Bildung im Ausland
+Eidgenössische Kommission für die Belange des Artenschutzübereinkommens
 Kommission für Stalleinrichtungen
 
 EDI
@@ -3094,7 +3102,7 @@ Mehrwertsteuer-Konsultativgremium
 
 EJPD
 
-Eidgenössische Migrationskommission96
+Eidgenössische Migrationskommission98
 Eidgenössische Expertenkommission für das Handelsregister
 Fachausschuss für die Begutachtung von Gesuchen für Beiträge an
 Modellversuche
@@ -3127,7 +3135,7 @@ Eidgenössische Kommission zur Beratung des Nationalen Kontaktpunktes für die O
 
 WBF
 
-96
+98
 
 Die Bezeichnung der Kommission wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2016 angepasst.
 
@@ -3147,18 +3155,14 @@ UVEK
 Eidgenössische Arbeitszeitgesetzkommission
 Eidgenössische Kommission für die Wählbarkeit in den öffentlichen
 Forstdienst
-Eidgenössische Kommission für Lufthygiene
-Eidgenössische Kommission für Lärmbekämpfung
 Fachkommission für die VOC-Lenkungsabgabe
 Kommission für Forschung im Strassenwesen
-Nationale Plattform Naturgefahren
-
-VBS
-
 Eidgenössische Kommission für Jugend- und Rekrutenbefragungen
 Eidgenössische Kommission für Telematik im Bereich Rettung und
 Sicherheit
 Rüstungskommission
+
+VBS
 
 2. Marktorientierte Kommissionen: Entschädigungskategorien,
 Pauschalen und Zuordnung zu den Departementen
@@ -3173,18 +3177,6 @@ dent/in (100 %) (100 %)
 in Franken in Franken
 in Franken
 
-WBF
-
-Wettbewerbskommission
-
-M3
-
-280 000
-
-200 000
-
-180 000
-
 EDI
 
 Oberaufsichtskommission
@@ -3197,37 +3189,6 @@ M2/A
 180 000
 
 150 000
-
-UVEK
-
-Eidgenössische Kommunikationskommission
-
-UVEK
-
-Eidgenössische
-Elektrizitätskommission
-
-UVEK
-
-Eidgenössische Postkommission
-
-WBF
-
-Kommission für Technologie und
-Innovation
-
-M2/B
-
-225 000
-
-160 000
-
-135 000
-
-UVEK
-
-Schweizerische
-Unfalluntersuchungsstelle
 
 EJPD
 
@@ -3244,10 +3205,7 @@ EJPD
 
 Eidgenössische Spielbankenkommission
 
-UVEK
-
-Schiedskommission im
-Eisenbahnverkehr
+M1
 
 200 000
 
@@ -3255,21 +3213,115 @@ Eisenbahnverkehr
 
 120 000
 
+WBF
+
+Kommission für Technologie
+und Innovation
+
+M2/B
+
+225 000
+
+160 000
+
+135 000
+
+WBF
+
+Wettbewerbskommission
+
+M3
+
+280 000
+
+200 000
+
+180 000
+
+UVEK
+
+Eidgenössische
+Elektrizitätskommission
+
+M2/A
+
+250 000
+
+180 000
+
+150 000
+
+UVEK
+
+Eidgenössische Kommunikationskommission
+
+M2/A
+
+250 000
+
+180 000
+
+150 000
+
+UVEK
+
+Eidgenössische Postkommission
+
+M2/A
+
+250 000
+
+180 000
+
+150 000
+
+UVEK
+
+Schiedskommission im
+Eisenbahnverkehr
+
+M2/A
+
+250 000
+
+180 000
+
+150 000
+
+UVEK
+
+Schweizerische
+Unfalluntersuchungsstelle
+
+M2/B
+
+225 000
+
+160 000
+
+135 000
+
 UVEK
 
 Unabhängige Beschwerdeinstanz
 für Radio und Fernsehen
 
-52
-
 M1
+
+200 000
+
+140 000
+
+120 000
+
+52
 
 Regierungs- und Verwaltungsorganisationsverordnung
 
 172.010.1
-Anhang 397
+Anhang 399
 
-97
+99
 
 Eingefügt durch die V vom 27. Nov. 2009 (AS 2009 6137). Aufgehoben durch Ziff. II
 Abs. 2 der V vom 30. Juni 2010, mit Wirkung seit 1. Aug. 2010 (AS 2010 3175).
