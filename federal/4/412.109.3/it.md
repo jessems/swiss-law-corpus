@@ -5,190 +5,99 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/404"
 title: "Ordinanza del 16 giugno 2006 sugli emolumenti riguardanti il campo d'attività della Segreteria di Stato per la formazione, la ricerca e l'innovazione (Ordinanza sugli emolumenti SEFRI, OEm-SEFRI)"
 short: "OEm-SEFRI"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/404/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-404-20130101-it-pdf-a.pdf"
-format: "pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/404/20170101/it/xml/fedlex-data-admin-ch-eli-cc-2006-404-20170101-it-xml-7.xml"
+format: "akn"
 ---
 
 412.109.3
-Ordinanza
-sugli emolumenti riguardanti il campo d’attività della
-Segreteria di Stato per la formazione, la ricerca e
-l’innovazione
-(Ordinanza sugli emolumenti SEFRI, OEm-SEFRI)1
-del 16 giugno 2006 (Stato 1° gennaio 2013)
+
+Ordinanza<br>sugli emolumenti riguardanti il campo d’attività della <br>Segreteria di Stato per la formazione, la ricerca e l’innovazione
+
+(Ordinanza sugli emolumenti SEFRI, OEm-SEFRI)[^1]
+
+del 16 giugno 2006 (Stato 1° gennaio 2017)
 
 Il Consiglio federale svizzero,
-visto l’articolo 46a della legge del 21 marzo 19972 sull’organizzazione del Governo
-e dell’Amministrazione;
-visti gli articoli 65 capoverso 1 e 67 della legge del 13 dicembre 20023 sulla
-formazione professionale;
-visti gli articoli 7 capoverso 5 e 23 della legge del 6 ottobre 19954 sulle scuole
-universitarie professionali,
+
+visto l’articolo 46*a* della legge del 21 marzo 1997[^2] sull’organizzazione del Governo e dell’Amministrazione; <br>visti gli articoli 65 capoverso 1 e 67 della legge del 13 dicembre 2002[^3] sulla formazione professionale; <br>visto l’articolo 70 capoverso 2 della legge del 30 settembre 2011[^4] sulla promozione e sul coordinamento del settore universitario svizzero,[^5]
+
 ordina:
-Art. 1
 
-Riscossione degli emolumenti
+###### Art. 1 Riscossione degli emolumenti
 
-1 La SEFRI5 riscuote emolumenti per le sue decisioni di primo grado e per le sue
+<sup>1</sup> La SEFRI[^6] riscuote emolumenti per le sue decisioni di primo grado e per le sue prestazioni.
 
-prestazioni.
-2 I terzi riscuotono emolumenti in virtù della presente ordinanza se è stata loro
+<sup>2</sup>
 
-delegata la competenza di pronunciare decisioni o fornire prestazioni in uno dei
-seguenti settori:
-a.
+I terzi riscuotono emolumenti in virtù della presente ordinanza se è stata loro delegata la competenza di pronunciare decisioni o fornire prestazioni in uno dei seguenti settori:
 
-riconoscimento di diplomi esteri;
+- a. riconoscimento di diplomi esteri;
+- b. conversione di titoli.
 
-b.
-
-conversione di titoli.
-
-Art. 2
-
-Deroghe alla riscossione degli emolumenti
+###### Art. 2 Deroghe alla riscossione degli emolumenti
 
 Non sono riscossi emolumenti per:
-a.
 
-le decisioni riguardanti i contributi federali;
+- a. le decisioni riguardanti i contributi federali;
+- b. l’approvazione di regolamenti d’esame, programmi quadro d’insegnamento e piani di formazione;
+- c. il riconoscimento dei cicli di formazione e delle formazioni postdiploma dispensati da scuole specializzate superiori e dei curricoli di formazione per la maturità professionale;
+- d. l’approvazione di corsi intercantonali;
+- e. …[^7]
 
-b.
+###### Art. 3 Applicabilità dell’ordinanza generale sugli emolumenti
 
-l’approvazione di regolamenti d’esame, programmi quadro d’insegnamento
-e piani di formazione;
+Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^8] sugli emolumenti (OgeEm).
 
-RU 2006 2639
-1
-Nuovo testo giusta il n. I 6 dell'O del 15 giu. 2012 (Riorganizzazione dei dipartimenti),
-in vigore dal 1° gen. 2013 (RU 2012 3631).
-2
-RS 172.010
-3
-RS 412.10
-4
-RS 414.71
-5
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1°
-gen. 2013.
+###### Art. 4 Calcolo degli emolumenti
 
-1
+<sup>1</sup> Gli emolumenti sono fissati in funzione del dispendio di tempo.
 
-412.109.3
+<sup>2</sup> La tariffa oraria oscilla tra i 90 e i 200 franchi a seconda delle conoscenze specialistiche richieste al personale responsabile.
 
-Istruzione speciale
+<sup>3</sup> Per decisioni e prestazioni nel campo del riconoscimento di diplomi e attestati esteri gli emolumenti oscillano tra i 90 e i 1000 franchi.
 
-c.
+<sup>4</sup> Per decisioni e prestazioni nel campo della conversione di diplomi esteri gli emolumenti oscillano tra i 100 e i 400 franchi.
 
-il riconoscimento dei cicli di formazione e delle formazioni postdiploma
-dispensati da scuole specializzate superiori e dei curricoli di formazione per
-la maturità professionale;
+<sup>5</sup>
 
-d.
+Per le decisioni e le prestazioni indicate di seguito si applicano i seguenti importi forfetari:
 
-l’approvazione di corsi intercantonali;
+- a. per l’iscrizione ai registri degli esami federali di professione e degli esami federali professionali superiori: 20 franchi;
+- b. per i permessi di brillamento e di utilizzazione e l’eventuale modifica dei dati di detti permessi: 50 franchi;
+- c. per la modifica della validità nel registro dei permessi di brillamento e di utilizzazione: 20 franchi.
 
-e.
+<sup>6</sup> Il Dipartimento federale dell’economia, della formazione e della ricerca[^9] può adeguare la tariffa oraria, il quadro tariffario e gli emolumenti forfetari al rincaro.
 
-…6
+###### Art. 4a[^10] Emolumenti per l’esame svizzero di maturità
 
-Art. 3
+Per gli esami organizzati dalla Commissione svizzera di maturità sono riscossi emolumenti ai sensi dell’ordinanza del 3 novembre 2010[^11] sulle tasse e le indennità per l’esame svizzero di maturità e gli esami complementari.
 
-Applicabilità dell’ordinanza generale sugli emolumenti
-
-Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 20047 sugli emolumenti (OgeEm).
-Art. 4
-
-Calcolo degli emolumenti
-
-1 Gli emolumenti sono fissati in funzione del dispendio di tempo.
-2 La tariffa oraria oscilla tra i 90 e i 200 franchi a seconda delle conoscenze speciali-
-
-stiche richieste al personale responsabile.
-3 Per decisioni e prestazioni nel campo del riconoscimento di diplomi e attestati
-
-esteri gli emolumenti oscillano tra i 90 e i 1000 franchi.
-4 Per decisioni e prestazioni nel campo della conversione di diplomi esteri gli emo-
-
-lumenti oscillano tra i 100 e i 400 franchi.
-5 Per le decisioni e le prestazioni indicate di seguito si applicano i seguenti importi
-
-forfetari:
-a.
-
-per l’iscrizione ai registri degli esami federali di professione e degli esami
-federali professionali superiori: 20 franchi;
-
-b.
-
-per i permessi di brillamento e di utilizzazione e l’eventuale modifica dei
-dati di detti permessi: 50 franchi;
-
-c.
-
-per la modifica della validità nel registro dei permessi di brillamento e di utilizzazione: 20 franchi.
-
-6 Il
-
-Dipartimento federale dell’economia, della formazione e della ricerca8 può
-adeguare la tariffa oraria, il quadro tariffario e gli emolumenti forfetari al rincaro.
-Art. 4a9
-
-Emolumenti per l’esame svizzero di maturità
-
-Per gli esami organizzati dalla Commissione svizzera di maturità sono riscossi
-emolumenti ai sensi dell’ordinanza del 3 novembre 201010 sulle tasse e le indennità
-per l’esame svizzero di maturità e gli esami complementari.
-6
-7
-8
-
-9
-10
-
-2
-
-Abrogata dal n. I 6 dell'O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), con
-effetto dal 1° gen. 2013 (RU 2012 3631).
-RS 172.041.1
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1°
-gen. 2013.
-Introdotto dal n. I 6 dell'O del 15 giu. 2012 (Riorganizzazione dei dipartimenti),
-in vigore dal 1° gen. 2013 (RU 2012 3631).
-RS 172.044.13
-
-Ordinanza sugli emolumenti SEFRI
-
-Art. 5
-
-412.109.3
-
-Modifica del diritto vigente
+###### Art. 5 Modifica del diritto vigente
 
 La modifica del diritto vigente è disciplinata nell’allegato.
-Art. 6
 
-Entrata in vigore
+###### Art. 6 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 2006.
 
-3
-
-412.109.3
-
-Istruzione speciale
-
 Allegato
+
 (art. 5)
 
-Modifica del diritto vigente
-…11
+# Modifica del diritto vigente
 
-11
+…[^12]
 
-4
-
-Le mod. possono essere consultate alla RU 2006 2639.
+[^1]: Nuovo testo giusta il n. I 6 dell'O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3631).
+[^2]: RS 172.010
+[^3]: RS 412.10
+[^4]: RS 414.20
+[^5]: Nuovo testo giusta l’art. 65 cpv. 2 dell'O del 23 nov. 2016 concernente la legge sulla promozione e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2017 (RU 2016 4569).
+[^6]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013.
+[^7]: Abrogata dal n. I 6 dell'O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), con effetto dal 1° gen. 2013 (RU 2012 3631).
+[^8]: RS 172.041.1
+[^9]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013.
+[^10]: Introdotto dal n. I 6 dell'O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3631).
+[^11]: RS 172.044.13
+[^12]: Le mod. possono essere consultate alla RU 2006 2639.
