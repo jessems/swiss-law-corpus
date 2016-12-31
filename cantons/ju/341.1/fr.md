@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "341.1"
 title: "Loi sur l'exécution des peines et mesures"
 lang: "fr"
-version: "2015-04-01"
-source: "https://www.lexfind.ch/tolv/51097/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/51099/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9677"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ sur l'exécution des peines et mesures
 du 2 octobre 2013
 
 Le Parlement de la République et Canton du Jura,
-vu les articles 372 à 383 du Code pénal suisse1),
+vu les articles 372 à 383 du Code pénal suisse (CP)1),
 vu les articles 439 à 444 du Code de procédure pénale suisse2),
 arrête :
 
@@ -37,12 +37,27 @@ CHAPITRE II : Autorités compétentes
 
 Service juridique
 
-Art. 3 1 Le Service juridique est responsable de l'exécution des peines
-privatives de liberté, du travail d'intérêt général et des mesures.
-2 Il est compétent en ces domaines, à moins que le droit fédéral ou le droit
+Art. 3 1 Le Service juridique est responsable, d'une part, de l'exécution des
+peines privatives de liberté, du travail d'intérêt général, des mesures et,
+d'autre part, de l'assistance de probation.12)
+1bis
 
-cantonal ne prévoie expressément la compétence du juge, du tribunal ou
-d'une autre autorité.
+Ces tâches sont assumées par des personnes différentes au sein du
+Service juridique, sauf dans les cas où une suppléance est nécessaire.13)
+Exécution des
+peines et
+mesures
+
+2
+
+Le Service juridique est compétent dans le domaine de l'exécution des
+peines et mesures, à moins que le droit fédéral ou le droit cantonal ne prévoie
+expressément la compétence du juge, du tribunal ou d'une autre autorité. 12)
+
+1
+
+341.1
+
 3 Il
 
 est en particulier compétent dans les cas suivants prévus par le Code
@@ -51,11 +66,7 @@ pénal suisse1) :
 privative de liberté;
 2. article 36, alinéa 5 : Notification d’un avertissement comminatoire de
 conversion en une peine privative de liberté;
-
-1
-
-341.1
-article 38 : Fixation d'un délai pour l'accomplissement d'un travail d’intérêt
+3. article 38 : Fixation d'un délai pour l'accomplissement d'un travail d’intérêt
 général;
 4. article 39, alinéa 1 : Fixation de conditions et de charges en vue de
 l'accomplissement d'un travail d'intérêt général et notification d’un
@@ -78,13 +89,34 @@ et des règles de conduite, requête de nouvelles règles de conduite;
 liberté de substitution;
 17. article 107, alinéa 3 : Notification d’un avertissement comminatoire de
 conversion d’un travail d’intérêt général en une amende.
-3.
-
 4
 
 Le Service juridique est le service cantonal de coordination pour le
 traitement des données enregistrées dans le casier judiciaire au sens de la
 législation fédérale (art. 367, al. 5, CP).
+Agent de
+probation
+
+Art. 3a13) 1 L'agent de probation a notamment les tâches suivantes :
+a) il fournit l'assistance de probation au sens des articles 93 et suivants du
+Code pénal suisse1);
+b) il assure le suivi des règles de conduite (art. 94 CP);
+c) il fait rapport au juge ou au Service juridique dans les cas prévus à l'article
+95, alinéa 3, du Code pénal suisse1);
+d) il fournit l'assistance sociale au sens de l'article 96 du Code pénal suisse1).
+
+2
+
+341.1
+
+2 L'agent de probation informe l'autorité qui lui a confié le mandat de probation
+
+de toute démarche importante effectuée en cours de procédure.
+3 Il adresse un rapport final à l'autorité qui lui a confié le mandat de probation
+
+lorsque l'assistance de probation prend fin. Ce rapport porte sur le
+comportement de la personne condamnée durant le délai du mandat et son
+évolution.
 Département de
 la Justice
 
@@ -106,14 +138,8 @@ de liberté;
 7. article 64a, alinéa 4 : Décision au sens de l'article 95, alinéa 4, dans la
 mesure où l'autorité d'exécution a imposé une assistance de probation et
 des règles de conduite;
-2
-
-341.1
-8.
-9.
-
-article 64b, alinéa 1, lettre a : Libération conditionnelle de l'internement;
-article 64c, alinéas 1 et 2 : Examen de l'existence de nouvelles
+8. article 64b, alinéa 1, lettre a : Libération conditionnelle de l'internement;
+9. article 64c, alinéas 1 et 2 : Examen de l'existence de nouvelles
 connaissances scientifiques et proposition de traitement;
 10. article 67a, alinéas 3 à 5 : Limitation ou levée de l'interdiction d'exercer
 une profession;
@@ -125,6 +151,10 @@ conduite;
 14. article 92 : interruption de l’exécution d’une peine privative de liberté si
 celle-ci est supérieure à 6 mois ainsi que d’une mesure.
 2 Le Service juridique procède à l'instruction des dossiers.
+
+3
+
+341.1
 
 Commission
 spécialisée
@@ -159,11 +189,6 @@ procédure.
 acomptes, de prolonger les délais, d'exiger le paiement immédiat, de
 demander des sûretés et d'intenter une poursuite pour dettes en application
 de l'article 35, alinéas 1 à 3, du Code pénal suisse1).
-
-3
-
-341.1
-
 Autorités
 judiciaires
 
@@ -171,19 +196,30 @@ Art. 7 1 Le tribunal qui a prononcé le jugement en première instance rend
 également les décisions judiciaires ultérieures prévues dans les dispositions
 suivantes du Code pénal suisse1) :
 1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
 
 article 36, alinéa 3 : Prolongation du délai de paiement, réduction du
 montant du jour-amende, décision ordonnant un travail d'intérêt général;
-2. article 39, alinéa 1 : Conversion du travail d'intérêt général en une peine
+article 39, alinéa 1 : Conversion du travail d'intérêt général en une peine
 pécuniaire ou en une peine privative de liberté;
-3. article 46, alinéa 4 : Décision au sens de l'article 95, alinéas 4 et 5;
-4. article 59, alinéa 4 : Prolongation de la mesure;
-5. article 60, alinéa 4 : Prolongation de la mesure;
-6. article 62, alinéa 4 : Prolongation du délai d'épreuve;
-7. article 62a, alinéa 6 : Décision au sens de l'article 95, alinéa 5;
-8. article 62c, alinéas 2, 3, 4 et 6 : Suspension du reste de la peine, décision
+article 46, alinéa 4 : Décision au sens de l'article 95, alinéas 4 et 5;
+article 59, alinéa 4 : Prolongation de la mesure;
+article 60, alinéa 4 : Prolongation de la mesure;
+article 62, alinéa 4 : Prolongation du délai d'épreuve;
+article 62a, alinéa 6 : Décision au sens de l'article 95, alinéa 5;
+article 62c, alinéas 2, 3, 4 et 6 : Suspension du reste de la peine, décision
 ordonnant une nouvelle mesure;
-9. article 63, alinéa 4 : Prolongation du traitement ambulatoire;
+article 63, alinéa 4 : Prolongation du traitement ambulatoire;
+4
+
+341.1
 10. article 63a, alinéa 4 : Décision au sens de l'article 95, alinéa 5;
 11. article 63b, alinéa 4 : Imputation du traitement ambulatoire sur la peine,
 suspension du reste de la peine;
@@ -209,11 +245,6 @@ des peines pécuniaires (art. 36, al. 2, et 106, al. 5, CP).
 4 Les compétences du Ministère public selon l'article 363, alinéa 2, du Code
 
 de procédure pénale suisse2) sont réservées.
-
-4
-
-341.1
-
 CHAPITRE III : Procédure d'exécution
 SECTION 1 : Généralités
 Communication
@@ -231,12 +262,16 @@ amende, des frais de procédure ou des sûretés sont prononcés;
 c) à la Police cantonale si une arme ou des stupéfiants sont confisqués ou,
 pour information, si un objet confisqué doit être vendu ou détruit;
 d) à l’Office des poursuites et faillites si un objet confisqué doit être vendu;
-e) à l'office de probation, si une assistance de probation est ordonnée ou si le
-condamné fait déjà l’objet d’une assistance de probation.
+e) à l'agent de probation15), si une assistance de probation est ordonnée ou si
+le condamné fait déjà l’objet d’une assistance de probation.
+
+5
+
+341.1
 2 L'autorité communique au Service juridique les motifs lorsque ceux-ci ont été
 
 rédigés, ainsi que l'expertise si une mesure est ordonnée.
-3 Sur demande du Service juridique ou de l'office de probation, l'autorité lui
+3 Sur demande du Service juridique ou de l'agent de probation15), l'autorité lui
 
 transmet le dossier pénal pour consultation.
 4 …9)
@@ -260,13 +295,8 @@ financières
 
 Art. 10 1 La Recette et administration de district procède au recouvrement
 des montants dus conformément à l’article 442 du Code de procédure pénale
-suisse2), aux articles 35, 36 et 106 du Code pénal suisse 1) et à l'article 6 de la
+suisse2), aux articles 35, 36 et 106 du Code pénal suisse1) et à l'article 6 de la
 présente loi.
-
-5
-
-341.1
-
 2
 
 Les personnes dont l'indigence est officiellement établie ne sont pas
@@ -296,6 +326,10 @@ Art. 12 Le Service juridique tient un registre des décisions qui lui sont
 communiquées pour exécution; il examine chaque année si les peines
 enregistrées sont exécutées ou prescrites.
 
+6
+
+341.1
+
 Droits de la
 victime
 
@@ -317,11 +351,6 @@ l'exécution
 Art. 14 1 L’exécution des peines et mesures doit amener le détenu à adopter
 un comportement responsable et respectueux des droits d’autrui, dans la
 perspective d’une existence en conformité avec la loi au sein de la collectivité.
-
-6
-
-341.1
-
 2 L’exécution doit faire prendre conscience au détenu des conséquences que
 
 représente son acte pour lui-même, pour la victime et pour la collectivité.
@@ -354,6 +383,10 @@ spécialisée sont réservées.
 Art. 18 La détention dans les établissements du Canton est régie par la loi du
 2 octobre 2013 sur les établissements de détention4).
 
+7
+
+341.1
+
 Détention pour
 des motifs de
 sûreté relevant
@@ -374,15 +407,11 @@ Echange
 d’informations
 entre autorités
 
-Art. 2010) 1 Le Service juridique et l’autorité de probation sont tenus
+Art. 2010) 1 Au sein du Service juridique, les personnes en charge de
+l'exécution de peines et mesures et l’agent de probation sont tenus
 réciproquement de se communiquer tous les renseignements, y compris les
 données sensibles et les profils de la personnalité, nécessaires à
-l’accomplissement de leurs tâches.
-
-7
-
-341.1
-
+l’accomplissement de leurs tâches.12)
 2 Les autorités judiciaires, la police, les autorités en charge de l’asile et des
 
 migrants et tout autre service désigné par le Gouvernement fournissent au
@@ -407,6 +436,11 @@ mesures.
 Dans la mesure où cela est nécessaire, les autorités compétentes
 communiquent aux offices des poursuites et faillites le lieu de détention des
 personnes prévenues ou soumises à une sanction pénale.
+
+8
+
+341.1
+
 Libération du
 secret médical
 et de fonction
@@ -435,13 +469,11 @@ compétente
 
 Art. 22 Le Service juridique a notamment les attributions suivantes :
 a) il désigne le bénéficiaire;
-8
-
-341.1
 b) il fixe la date du début de l’exécution et la période pendant laquelle le
 travail d'intérêt général doit être effectué;
 c) il fixe les charges et conditions applicables;
 d) il contrôle l’exécution du travail d’intérêt général.
+
 Décision et
 convention
 
@@ -464,6 +496,10 @@ les modalités de l’exécution;
 le devoir de confidentialité du bénéficiaire;
 la personne responsable de l’organisation et de la surveillance du travail
 d’intérêt général.
+
+9
+
+341.1
 
 3 Le Département de la Justice peut déléguer, par mandat, à des institutions
 
@@ -488,17 +524,11 @@ se conformer aux instructions du Service juridique et à celles du bénéficiair
 Assistance et
 contrôle
 
-Art. 26 1 L'Office de probation offre, en cas de besoin, l'assistance
+Art. 26 1 L'agent de probation15) offre, en cas de besoin, l'assistance
 nécessaire au condamné.
-2 Le Service juridique s'assure, en collaboration avec l'Office de probation, de
+2 L'agent de probation peut être appelé à s'assurer de l’exécution du travail
 
-l’exécution du travail d’intérêt général, si nécessaire par une inspection sur le
-lieu de travail.
-
-9
-
-341.1
-
+d’intérêt général, si nécessaire par une inspection sur le lieu de travail. 12)
 3 Le bénéficiaire informe sans délai le Service juridique de toute violation des
 
 obligations incombant à la personne exécutant le travail d’intérêt général,
@@ -525,6 +555,10 @@ Art. 29 1 L’Etat prend en charge, à titre supplétif, les conséquences
 cadre de l'exécution du travail d'intérêt général.
 2 Il peut conclure une assurance à cette fin.
 
+10
+
+341.1
+
 Responsabilité
 civile
 
@@ -543,35 +577,8 @@ travail
 Art. 31 Lorsque la personne condamnée a accompli la totalité du travail
 d'intérêt général, le bénéficiaire l'atteste par écrit à l'adresse du Service
 juridique.
-CHAPITRE IV : Assistance de probation
-
-Service de
-l'action sociale
-
-Art. 32 1 L'assistance de probation est confiée au Service de l'action sociale,
-qui exerce ses compétences par l’entremise de l’office de probation.
-
-10
-
-341.1
-
-2 A ce titre, il a notamment les tâches suivantes :
-
-a) il fournit l’assistance de probation au sens des articles 93 et suivants du
-Code pénal suisse1);
-b) il assure le suivi des règles de conduite (art. 94 du Code pénal suisse1));
-c) il fait rapport au juge ou au Service juridique dans les cas prévus à l’article
-95, alinéa 3, du Code pénal suisse1);
-d) il fournit l’assistance sociale au sens de l’article 96 du Code pénal suisse1).
-Information
-
-Art. 33 1 L’Office de probation informe l'autorité qui lui a confié le mandat de
-probation de toute démarche importante effectuée en cours de procédure.
-2 Il adresse un rapport final à l'autorité qui lui a confié le mandat de probation
-
-lorsque l’assistance de probation prend fin. Ce rapport porte sur le
-comportement de la personne condamnée durant le délai du mandat et son
-évolution.
+CHAPITRE IV : …14)
+Art. 32 et 3314)
 CHAPITRE V : Sort des frais découlant de l'exécution
 
 Participation
@@ -745,31 +752,26 @@ AU NOM DU PARLEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
 Le président : Alain Lachat
 Le secrétaire : Jean-Baptiste Maître
-
 1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-9)
-10)
-
-11)
 
 RS 311.0
 RS 312.0
-RS 312.5
-RSJU 342.1
-RS 220
-RSJU 175.1
-RSJU 321.1
-1er janvier 2014
-Abrogé par le ch. I de la loi du 17 décembre 2014, en vigueur depuis le 1 er avril 2015
-Nouvelle teneur selon le ch. I de la loi du 17 décembre 2014, en vigueur depuis le 1 er avril
+3) RS 312.5
+4) RSJU 342.1
+5) RS 220
+6) RSJU 175.1
+7) RSJU 321.1
+8) 1er janvier 2014
+9) Abrogé par le ch. I de la loi du 17 décembre 2014, en vigueur depuis le 1 er avril 2015
+10) Nouvelle teneur selon le ch. I de la loi du 17 décembre 2014, en vigueur depuis le 1 er avril
 2015
-Introduit par le ch. I de la loi du 17 décembre 2014, en vigueur depuis le 1er avril 2015
+11) Introduit par le ch. I de la loi du 17 décembre 2014, en vigueur depuis le 1er avril 2015
+12) Nouvelle teneur selon le ch. I de la loi du 27 avril 2016, en vigueur depuis le 1 er janvier
+2017
+13) Introduit(e) par le ch. I de la loi du 27 avril 2016, en vigueur depuis le 1 er janvier 2017
+14) Abrogés par le ch. I de la loi du 27 avril 2016, en vigueur depuis le 1 er janvier 2017
+15) Nouvelle dénomination selon le ch. II de la loi du 27 avril 2016, en vigueur depuis le
+1er janvier 2017
+2)
 
 14
