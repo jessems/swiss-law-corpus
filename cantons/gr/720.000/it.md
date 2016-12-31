@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.000"
 title: "Steuergesetz für den Kanton Graubünden"
 lang: "it"
-version: "2016-11-01"
-source: "https://www.lexfind.ch/tolv/43342/it"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/43345/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8092"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 720.000
 
 Legge sulle imposte per il Cantone dei Grigioni
-del 8 giugno 1986 (stato 1 novembre 2016)
+del 8 giugno 1986 (stato 1 gennaio 2017)
 
 accettata dal Popolo l'8 giugno 19861)
 
@@ -2723,10 +2723,11 @@ comunicazione, alla forza probatoria, alla durata della conservazione e alla can
 Art. 123
 3. Assistenza di altre autorità
 1
-Le autorità della Confederazione e del Cantone nonché dei distretti, delle regioni e
-dei comuni rilasciano, gratuitamente e incuranti dell'eventuale obbligo di segretezza,
-su richiesta tutte le informazioni necessarie alle autorità incaricate dell'esecuzione
-della presente legge. Da parte loro esse possono informare queste autorità se suppongono che una tassazione sia incompleta. *
+Le autorità della Confederazione e del Cantone, nonché delle regioni e dei comuni
+su richiesta rilasciano, gratuitamente e incuranti dell'eventuale obbligo di segretezza,
+tutte le informazioni necessarie alle autorità incaricate dell'esecuzione della presente
+legge. Da parte loro esse possono informare queste autorità se suppongono che una
+tassazione sia incompleta. *
 2
 Gli uffici del registro fondiario notificano all'Amministrazione delle imposte ogni
 trapasso di proprietà entro il termine di un mese. Inoltre se la fattispecie fiscale non
@@ -3243,8 +3244,7 @@ Art. 150
 III. Autorità
 1
 L'Amministrazione cantonale delle imposte provvede all'inventario e all'apposizione dei sigilli. All'Amministrazione delle imposte va inviata una copia degli inventari
-ordinati dal Tribunale distrettuale o dall'autorità di protezione dei minori e degli
-adulti. *
+ordinati dal tribunale regionale o dall'autorità di protezione dei minori e degli adulti. *
 2
 All'allestimento dell'inventario dovranno assistere almeno un erede avente l'esercizio dei diritti civili e il rappresentante legale di eredi minorenni o sotto curatela ge nerale. *
 3
@@ -3861,21 +3861,18 @@ Art. 181
 9. Prescrizione dell'azione penale
 1
 L'azione penale si prescrive: *
-a)
-per violazione di obblighi procedurali in due anni e quella per tentativo di sottrazione d'imposta in quattro anni dopo la chiusura definitiva della procedura
-nel corso della quale sono stati violati gli obblighi procedurali oppure è stato
-commesso il tentativo di sottrazione,
-b)
-per sottrazione consumata d'imposta in dieci anni dalla fine del periodo fiscale
-per il quale il contribuente non è stato tassato o è stato tassato insufficiente mente oppure per il quale la ritenuta d'imposta alla fonte non è stata effettuata
-conformemente alla legge, ovvero in dieci anni a contare dalla fine dell'anno
-civile nel corso del quale sono stati ottenuti una restituzione indebita d'imposta o un condono ingiustificato, oppure sono stati dissimulati o distratti i beni
-nella procedura d'inventario.
+a) * per violazione di obblighi procedurali in tre anni e quella per tentativo di sottrazione d'imposta in sei anni dopo la chiusura definitiva della procedura nel
+corso della quale sono stati violati gli obblighi procedurali oppure è stato posto in essere il tentativo di sottrazione;
+b) * per sottrazione consumata d'imposta dieci anni dalla fine:
+1. * del periodo fiscale per il quale il contribuente non è stato tassato o è stato tassato insufficientemente oppure per il quale la ritenuta d'imposta
+alla fonte non è stata effettuata conformemente alla legge
+(art. 174 cpv. 1 lett. a e b);
+2. * dell'anno civile nel corso del quale sono stati ottenuti una restituzione
+indebita d'imposta o un condono ingiustificato d'imposta
+(art. 174 cpv. 1 lett. c) oppure sono stati dissimulati o distratti beni successori nella procedura d'inventario (art. 176a).
 2
-La prescrizione è interrotta da ogni atto del procedimento penale nei confronti del
-contribuente o di una delle persone designate dall'articolo 176. L'interruzione è opponibile al contribuente e a queste persone. Un nuovo termine decorre a contare da
-ogni interruzione, ma la prescrizione non può protrarsi complessivamente per più
-della metà della sua durata iniziale. *
+La prescrizione non interviene se prima della scadenza del termine di prescrizione
+è pronunciata una decisione dell'autorità cantonale competente (art. 179 cpv. 3). *
 3
 …*
 4
@@ -3894,7 +3891,8 @@ II. Delitti
 1
 Chiunque per commettere una sottrazione d'imposta ai sensi degli articoli 174-176
 fa uso, a scopo d'inganno, di documenti falsi, alterati o contenutisticamente inesatti,
-quali libri contabili, bilanci, conti economici o certificati di salario e altre attestazioni di terzi, è punito con la pena detentiva fino a tre anni o con la pena pecuniaria. *
+quali libri contabili, bilanci, conti economici o certificati di salario e altre attestazioni di terzi, è punito con la pena detentiva fino a tre anni o con la pena pecuniaria. Ol tre alla pena condizionalmente sospesa il giudice può infliggere una multa sino a
+10 000 franchi. *
 2
 Resta riservata la pena per sottrazione d'imposta.
 3
@@ -3909,7 +3907,8 @@ Art. 183 *
 1
 Chiunque, tenuto a trattenere un'imposta alla fonte, impiega a profitto proprio o di
 un terzo la ritenuta d'imposta, è punito con la pena detentiva fino a tre anni o con la
-pena pecuniaria. *
+pena pecuniaria. Oltre alla pena condizionalmente sospesa il giudice può infliggere
+una multa sino a 10 000 franchi. *
 2
 Se viene commessa un'appropriazione indebita di imposte alla fonte nella sfera
 d'affari di una persona giuridica, di una società di persone, di un ente o di un istituto
@@ -3925,11 +3924,10 @@ Art. 183a * 3. Procedura
 Per la procedura fanno stato le norme del Codice di procedura penale 1) e della legislazione cantonale di attuazione.
 Art. 183b * 4. Prescrizione
 1
-L'azione penale per delitti fiscali si prescrive in dieci anni dall'attività delittuosa.
+L'azione penale per delitti fiscali si prescrive 15 anni dall'ultima attività delittuo sa. *
 2
-La prescrizione è interrotta da ogni atto del procedimento penale nei confronti
-dell'autore, dell'istigatore o del complice. L'interruzione è opponibile a ciascuna delle persone coinvolte. Un nuovo termine decorre a contare da ogni interruzione, ma la
-prescrizione non può protrarsi complessivamente per più di cinque anni.
+La prescrizione non interviene se prima della scadenza del termine di prescrizione
+è stata pronunciata una sentenza di primo grado. *
 
 9. Disposizioni finali e transitorie
 Art. 184
@@ -4042,6 +4040,12 @@ Art. 187e * Imposizione secondo il dispendio
 1
 Per le persone fisiche che al momento dell'entrata in vigore della revisione degli ar ticoli 14 e 15 venivano tassate secondo il dispendio rimarrà applicabile per cinque
 anni il diritto previgente.
+Art. 187f *
+Lex mitior
+1
+Il nuovo diritto si applica al giudizio dei reati commessi in un periodo fiscale pre cedente l'entrata in vigore della revisione parziale del 20 ottobre 2015, per quanto
+esso sia più favorevole del diritto vigente nel periodo fiscale in cui il reato è stato
+commesso.
 Art. 188
 
 5. Disposizioni speciali per le persone fisiche
@@ -4059,10 +4063,6 @@ assegnati alla sostanza privata tramite il passaggio al metodo della preponderan
 gli utili sono imponibili come reddito unicamente nella misura in cui in precedenza
 sono stati ammessi ammortamenti. Per l'imposta sugli utili da sostanza immobiliare
 vengono applicati di conseguenza per analogia l'articolo 48 capoverso 3 e l'articolo 53 capoverso 3.
-2
-Se gli immobili appartenenti per intero o in arte alla sostanza privata vengono asse gnati alla sostanza commerciale tramite il passaggio al metodo della preponderanza,
-vale come ricavo ai sensi dell'articolo 47 il valore con il quale l'oggetto patrimoniale
-è stato registrato nella contabilità dell'impresa.
 
 1)
 
@@ -4071,6 +4071,11 @@ Legge federale del 3 ott. 2003 sulla fusione, la scissione, la trasformazione e 
 79
 
 720.000
+2
+
+Se gli immobili appartenenti per intero o in arte alla sostanza privata vengono asse gnati alla sostanza commerciale tramite il passaggio al metodo della preponderanza,
+vale come ricavo ai sensi dell'articolo 47 il valore con il quale l'oggetto patrimoniale
+è stato registrato nella contabilità dell'impresa.
 Art. 188b * c) Imposta annuale
 1
 L'articolo 73 non viene applicato agli utili in capitale straordinari realizzati negli
@@ -4107,17 +4112,18 @@ disposizioni della legge sulle imposte finora in vigore. Possono essere dedotte 
 spese che sono in diretto rapporto con il conseguimento dei proventi straordinari.
 L'imposta annua è riscossa all'aliquota del reddito complessivo degli anni 1999 e
 2000.
+
+80
+
+720.000
 3
+
 Sono considerati proventi straordinari specialmente le liquidazioni in capitale per
 prestazioni ricorrenti o in caso di cessazione del rapporto di lavoro, le componenti
 straordinarie del salario, gli incrementi aperiodici della sostanza come il reddito proveniente dall'alienazione o dal rimborso di obbligazioni preponderantemente a interesse unico e con dividendi della sostanza, le vincite alla lotteria, gli utili in capitale
 e di rivalutazione, lo scioglimento di accantonamenti e di riserve occulte, l'omissio ne degli ammortamenti e degli accantonamenti usuali nel rispettivo esercizio nonché
 altri utili straordinari derivanti da un'attività lucrativa indipendente.
-80
-
-720.000
 4
-
 Le spese straordinarie maturate negli anni fiscali 1999 e 2000 durante l'assoggettamento nel Cantone devono essere dedotte in via supplementare dai redditi imponibili
 posti alla base del periodo fiscale 2001 e 2002, per quanto sussista l'assoggettamento
 nel Cantone.
@@ -4152,17 +4158,17 @@ g) Imposta sulle successioni: anticipo ereditario
 1
 Anticipi ereditari tra coniugi effettuati prima del 1° gennaio 2001 sono imposti per
 il 31 dicembre 2000. Per la valutazione dell'anticipo sull'eredità è determinante la situazione al momento del versamento.
-2
-Gli anticipi ereditari non ancora tassati a favore dei discendenti diretti e delle persone ad essi equiparate vengono tassati al momento dell'entrata in vigore della pre sente revisione parziale. La tassazione viene eseguita in base alle aliquote fiscali vi genti prima dell'entrata in vigore della revisione parziale, al valore al momento del
-versamento dell'anticipo ereditario. *
-3
-Per evitare difficoltà l'Amministrazione delle imposte concede ampi termini di pagamento. Essa può rinunciare alla riscossione di un interesse di mora. *
 
 81
 
 720.000
-4
+2
 
+Gli anticipi ereditari non ancora tassati a favore dei discendenti diretti e delle persone ad essi equiparate vengono tassati al momento dell'entrata in vigore della pre sente revisione parziale. La tassazione viene eseguita in base alle aliquote fiscali vi genti prima dell'entrata in vigore della revisione parziale, al valore al momento del
+versamento dell'anticipo ereditario. *
+3
+Per evitare difficoltà l'Amministrazione delle imposte concede ampi termini di pagamento. Essa può rinunciare alla riscossione di un interesse di mora. *
+4
 Altri anticipi ereditari sul calcolo di una futura eredità, versati prima del 1° gennaio
 2001 e non ancora tassati, vengono tassati al momento della devoluzione dell'eredità
 unitamente alla rimanente successione. La tassazione viene eseguita in base alle aliquote fiscali vigenti prima dell'entrata in vigore della revisione parziale, al valore al
@@ -4194,6 +4200,10 @@ discendenti effettuate prima del 1° gennaio 2001 da una persona che era ancora 
 vita al 1° gennaio 2008.
 3
 La presente disposizione si applica per analogia anche alle imposte comunali.
+
+82
+
+720.000
 Art. 189
 
 6. Disposizioni speciali per le persone giuridiche
@@ -4207,12 +4217,7 @@ della previgente legge sulle imposte.
 Per l'imposizione secondo il capoverso 1 si addizionano gli utili imponibili dei due
 anni; la perdita d'esercizio di un anno può essere compensata con l'utile imponibile
 dell'altro anno.
-
-82
-
-720.000
 3
-
 Sono considerati utili straordinari specialmente gli utili di capitale, gli aumenti del
 valore contabile di beni patrimoniali, lo scioglimento di accantonamenti e di riserve
 occulte e l'omissione degli ammortamenti usuali nel rispettivo esercizio.
@@ -4243,6 +4248,9 @@ Se un esercizio commerciale che finisce nell'anno civile 1987 ha inizio in anni 
 previgente viene aggiunta all'imposta riscossa in base alla presente legge per lo stesso periodo di tempo.
 2
 Un'eccedenza non viene rimborsata.
+83
+
+720.000
 Art. 191 *
 7. Riscossione dell'imposta alla fonte
 1
@@ -4251,12 +4259,7 @@ La riscossione dell'imposta alla fonte passa al Cantone nell'anno dell'entrata i
 La seconda metà dell'anno, rispettivamente la stagione estiva dell'anno n-1 va conteggiata per l'ultima volta con il comune. Se nell'anno n dovesse essere richiesto un
 conteggio mensile, esso verrà effettuato con il comune fino alla fine di dicembre
 dell'anno n-1.
-
-83
-
-720.000
 3
-
 Con effetto al 1° luglio dell'anno n, tutte le imposte alla fonte non ancora fatturate
 o percepite passano al Cantone.
 4
@@ -6834,6 +6837,18 @@ Decisione
 13.01.2015
 13.01.2015
 13.01.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
 15.02.2016
 15.02.2016
 15.02.2016
@@ -6868,6 +6883,18 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2016
 01.01.2016
 01.01.2016
@@ -6900,6 +6927,18 @@ Art. 122 cpv. 1
 Art. 122a cpv. 1
 Art. 123 cpv. 1
 Art. 150 cpv. 3
+Art. 123 cpv. 1
+Art. 150 cpv. 1
+Art. 181 cpv. 1, a)
+Art. 181 cpv. 1, b)
+Art. 181 cpv. 1, b), 1.
+Art. 181 cpv. 1, b), 2.
+Art. 181 cpv. 2
+Art. 182a cpv. 1
+Art. 183 cpv. 1
+Art. 183b cpv. 1
+Art. 183b cpv. 2
+Art. 187f
 Art. 17 cpv. 2
 Art. 31 cpv. 1, b)
 Art. 31 cpv. 1, c)
@@ -6932,6 +6971,18 @@ modifica
 modifica
 modifica
 modifica
+modifica
+modifica
+modifica
+modifica
+introduzione
+introduzione
+modifica
+modifica
+modifica
+modifica
+modifica
+introduzione
 introduzione
 modifica
 modifica
@@ -6964,6 +7015,18 @@ Rimando AGS
 2015-005
 2015-005
 2015-006
+2016-001
+2016-001
+2016-003
+2016-003
+2016-003
+2016-003
+2016-003
+2016-003
+2016-003
+2016-003
+2016-003
+2016-003
 2016-003
 2016-003
 2016-003
@@ -8707,6 +8770,7 @@ Art. 122c
 Art. 122d
 Art. 123 cpv. 1
 Art. 123 cpv. 1
+Art. 123 cpv. 1
 Art. 123 cpv. 2
 Art. 123 cpv. 3
 Art. 123a
@@ -8750,7 +8814,6 @@ Art. 137 cpv. 4
 Art. 137a
 Art. 138 cpv. 4
 Art. 139 cpv. 1
-Art. 139 cpv. 2
 
 Decisione
 17.10.2006
@@ -8775,6 +8838,7 @@ Decisione
 31.08.2012
 13.06.1999
 13.01.2015
+20.10.2015
 10.03.1996
 20.10.2004
 13.06.1999
@@ -8818,7 +8882,6 @@ Decisione
 31.08.2006
 13.06.1999
 31.08.2006
-31.08.2006
 
 Entrata in vigore
 01.01.2008
@@ -8843,6 +8906,7 @@ Entrata in vigore
 01.01.2013
 01.01.2001
 01.01.2016
+01.01.2017
 01.01.1997
 01.01.2005
 01.01.2001
@@ -8886,7 +8950,6 @@ Entrata in vigore
 01.01.2007
 01.01.2001
 01.01.2007
-01.01.2007
 
 Cambiamento
 revisione totale
@@ -8913,6 +8976,7 @@ modifica
 modifica
 modifica
 modifica
+modifica
 introduzione
 introduzione
 introduzione
@@ -8954,18 +9018,17 @@ modifica
 introduzione
 modifica
 modifica
-modifica
 
 Rimando AGS
 2015-005
 2016-019
 2015-005
 2015-005
+2016-001
 2006, 3319
 2006, 3319
 2016-003
 2016-003
-2006, 3319
 2006, 3319
 2006, 3319
 
@@ -8973,6 +9036,7 @@ Rimando AGS
 
 720.000
 Elemento
+Art. 139 cpv. 2
 Art. 139 cpv. 3
 Art. 139 cpv. 4
 Art. 140 cpv. 1
@@ -8994,6 +9058,7 @@ Art. 147 cpv. 4
 Art. 147 cpv. 5
 Art. 147a
 Art. 148 cpv. 2
+Art. 150 cpv. 1
 Art. 150 cpv. 1
 Art. 150 cpv. 2
 Art. 150 cpv. 3
@@ -9037,12 +9102,11 @@ Art. 165 cpv. 1
 Art. 165 cpv. 2
 Art. 165 cpv. 3
 Art. 165a
-Art. 165a cpv. 1, c)
-Art. 165a cpv. 1, d)
 
 102
 
 Decisione
+31.08.2006
 31.08.2006
 31.08.2012
 31.08.2006
@@ -9065,6 +9129,7 @@ Decisione
 18.06.2009
 13.06.1999
 07.12.2011
+20.10.2015
 07.12.2011
 13.01.2015
 31.08.2012
@@ -9107,10 +9172,9 @@ Decisione
 17.10.2006
 18.06.2009
 19.10.2010
-15.02.2016
-18.11.2014
 
 Entrata in vigore
+01.01.2007
 01.01.2007
 01.01.2013
 01.01.2007
@@ -9133,6 +9197,7 @@ Entrata in vigore
 01.01.2010
 01.01.2001
 01.01.2013
+01.01.2017
 01.01.2013
 01.01.2016
 01.01.2013
@@ -9175,10 +9240,9 @@ Entrata in vigore
 01.01.2008
 01.01.2010
 01.01.2011
-01.01.2016
-01.01.2016
 
 Cambiamento
+modifica
 abrogazione
 abrogazione
 modifica
@@ -9203,6 +9267,7 @@ modifica
 modifica
 modifica
 modifica
+modifica
 revisione totale
 modifica
 modifica
@@ -9243,8 +9308,6 @@ modifica
 modifica
 introduzione
 introduzione
-modifica
-modifica
 
 Rimando AGS
 2006, 3319
@@ -9254,7 +9317,9 @@ Rimando AGS
 2006, 3319
 2006, 3319
 2006, 3319
+2006, 3319
 2016-003
+2016-001
 2015-006
 2006, 3320
 2006, 3320
@@ -9266,11 +9331,12 @@ Rimando AGS
 2006, 3319
 2006, 3319
 2006, 3319
-2016-003
-2014-031
+-
 
 720.000
 Elemento
+Art. 165a cpv. 1, c)
+Art. 165a cpv. 1, d)
 Art. 165a cpv. 1, f)
 Art. 165a cpv. 1, g)
 Art. 165a cpv. 1, h)
@@ -9320,25 +9386,25 @@ Art. 179 cpv. 6
 Art. 180 cpv. 1
 Art. 180 cpv. 2
 Art. 181 cpv. 1
+Art. 181 cpv. 1, a)
+Art. 181 cpv. 1, b)
+Art. 181 cpv. 1, b), 1.
+Art. 181 cpv. 1, b), 2.
+Art. 181 cpv. 2
 Art. 181 cpv. 2
 Art. 181 cpv. 3
 Art. 181 cpv. 4
 Art. 182 cpv. 2
 Art. 182a
 Art. 182a cpv. 1
+Art. 182a cpv. 1
 Art. 182a cpv. 3
 Art. 183
 Art. 183 cpv. 1
-Art. 183 cpv. 3
-Art. 183a
-Art. 183b
-Art. 185
-Art. 186
-Art. 186 cpv. 1
-Art. 186 cpv. 2
-Art. 186 cpv. 3
 
 Decisione
+15.02.2016
+18.11.2014
 19.10.2010
 15.02.2016
 15.02.2016
@@ -9388,25 +9454,25 @@ Decisione
 10.03.1996
 10.03.1996
 13.06.1999
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
 13.06.1999
+20.10.2015
 13.06.1999
 13.06.1999
 13.06.1999
 13.06.1999
 24.04.2006
+20.10.2015
 18.06.2009
 13.06.1999
 24.04.2006
-18.06.2009
-16.06.2010
-13.06.1999
-17.10.2006
-17.10.2006
-17.10.2006
-17.10.2006
-17.10.2006
 
 Entrata in vigore
+01.01.2016
+01.01.2016
 01.01.2014
 01.01.2016
 01.01.2016
@@ -9456,25 +9522,25 @@ Entrata in vigore
 01.01.1997
 01.01.1997
 01.01.2001
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2001
+01.01.2017
 01.01.2001
 01.01.2001
 01.01.2001
 01.01.2001
 01.01.2007
+01.01.2017
 01.01.2010
 01.01.2001
 01.01.2007
-01.01.2010
-01.01.2011
-01.01.2001
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
 
 Cambiamento
+modifica
+modifica
 introduzione
 introduzione
 introduzione
@@ -9525,35 +9591,51 @@ modifica
 abrogazione
 modifica
 modifica
+modifica
+introduzione
+introduzione
+modifica
+modifica
 abrogazione
 abrogazione
 introduzione
 introduzione
+modifica
 modifica
 introduzione
 revisione totale
 modifica
-introduzione
-revisione totale
-introduzione
-abrogazione
-modifica titolo
-modifica
-introduzione
-introduzione
 
 Rimando AGS
+2016-003
+2014-031
 2016-003
 2016-003
 2010, 2409
 2014-031
-2010, 2409
+2016-003
+2016-003
+2016-003
+2016-003
+2016-003
+2016-003
 -
 
 103
 
 720.000
 Elemento
+Art. 183 cpv. 1
+Art. 183 cpv. 3
+Art. 183a
+Art. 183b
+Art. 183b cpv. 1
+Art. 183b cpv. 2
+Art. 185
+Art. 186
+Art. 186 cpv. 1
+Art. 186 cpv. 2
+Art. 186 cpv. 3
 Art. 186 cpv. 4
 Art. 187a
 Art. 187b
@@ -9561,6 +9643,7 @@ Art. 187b cpv. 3
 Art. 187c
 Art. 187d
 Art. 187e
+Art. 187f
 Art. 188
 Art. 188a
 Art. 188b
@@ -9588,6 +9671,17 @@ Art. 193 cpv. 5
 104
 
 Decisione
+20.10.2015
+18.06.2009
+16.06.2010
+13.06.1999
+20.10.2015
+20.10.2015
+17.10.2006
+17.10.2006
+17.10.2006
+17.10.2006
+17.10.2006
 17.10.2006
 10.03.1996
 13.06.1999
@@ -9595,6 +9689,7 @@ Decisione
 31.08.2012
 11.06.2013
 23.09.2014
+20.10.2015
 11.06.2013
 10.03.1996
 10.03.1996
@@ -9620,6 +9715,17 @@ Decisione
 17.10.2006
 
 Entrata in vigore
+01.01.2017
+01.01.2010
+01.01.2011
+01.01.2001
+01.01.2017
+01.01.2017
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
 01.01.2008
 01.01.1997
 01.01.2001
@@ -9627,6 +9733,7 @@ Entrata in vigore
 01.01.2013
 01.12.2013
 01.01.2016
+01.01.2017
 01.12.2013
 01.01.1997
 01.01.1997
@@ -9652,11 +9759,23 @@ Entrata in vigore
 01.01.2008
 
 Cambiamento
+modifica
+introduzione
+revisione totale
+introduzione
+modifica
+modifica
+abrogazione
+modifica titolo
+modifica
+introduzione
+introduzione
 introduzione
 introduzione
 introduzione
 introduzione
 abrogazione
+introduzione
 introduzione
 introduzione
 modifica titolo
@@ -9684,5 +9803,10 @@ modifica titolo
 introduzione
 
 Rimando AGS
+2016-003
+2010, 2409
+2016-003
+2016-003
 2014-020
+2016-003
 -

@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.000"
 title: "Steuergesetz für den Kanton Graubünden"
 lang: "rm"
-version: "2016-11-01"
-source: "https://www.lexfind.ch/tolv/43342/rm"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/43345/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8092"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 720.000
 
 Lescha da taglia per il chantun Grischun
-dals 08-06-1986 (versiun dals 01-11-2016)
+dals 08-06-1986 (versiun dals 01-01-2017)
 
 acceptada dal pievel ils 8 da zercladur 19861)
 
@@ -3239,12 +3239,11 @@ davart l'extincziun da las datas.
 Art. 123
 3. agid uffizial d'autras autoritads
 1
-Las autoritads da la confederaziun e dal chantun sco er dals districts, da las regiuns
-e da las vischnancas dattan, sin dumonda, gratuitamain tut las infurmaziuns
-necessarias a las autoritads incumbensadas cun l'execuziun da questa lescha, e quai
-independentamain d'ina eventuala obligaziun dal secret professiunal. Ellas pon
-infurmar sezzas questas autoritads, sch'ellas supponan ch'ina taxaziun saja
-incumpletta. *
+Las autoritads da la confederaziun e dal chantun sco er da las regiuns e da las
+vischnancas dattan, sin dumonda, gratuitamain tut las infurmaziuns necessarias a las
+autoritads incumbensadas cun l'execuziun da questa lescha, e quai independentamain
+d'ina eventuala obligaziun dal secret professiunal. Ellas pon infurmar sezzas questas
+autoritads, sch'ellas supponan ch'ina taxaziun saja incumpletta. *
 2
 Ils uffizis dal register funsil annunzian a l'administraziun da taglia mintga midada
 da maun aifer in mais. Sch'i na constat betg cleramain, tge causal fiscal ch'è realisà,
@@ -3854,9 +3853,8 @@ Art. 150
 III. autoritads
 1
 L'administraziun chantunala da taglia fa l'inventari e la sigillaziun. Ina copia dals
-inventaris che vegnan ordinads da la dretgira districtuala u da l'autoritad da
-protecziun da l'uffant e da creschids sto vegnir tramessa a l'administraziun da
-taglia. *
+inventaris che vegnan ordinads da la dretgira regiunala u da l'autoritad per la
+protecziun d'uffants e da creschids sto vegnir tramessa a l'administraziun da taglia. *
 2
 A la registraziun da l'inventari duain esser preschents almain in ertavel abel d'agir
 ed il represchentant legal d'ertavels minorens u d'ertavels che stattan sut assistenza
@@ -4575,25 +4573,23 @@ Art. 181
 9. surannaziun da la persecuziun penala
 1
 La persecuziun penala surannescha: *
-a)
-tar violaziun da las obligaziuns da procedura dus onns e tar tentativa da
-defraudaziun da taglia quatter onns suenter la finiziun legalmain valaivla da la
+a) * tar violaziun da las obligaziuns da procedura 3 onns e tar tentativa da
+defraudaziun da taglia 6 onns suenter la finiziun legalmain valaivla da la
 procedura, en la quala las obligaziuns da procedura èn vegnidas violadas u en
 la quala la tentativa da defraudaziun da taglia è vegnida commessa;
-b)
-tar defraudaziun da taglia reussida diesch onns suenter la scadenza da la
-perioda fiscala, per la quala il pajataglia n'è betg vegnì taxà u n'è betg vegnì
-taxà cumplettamain u per la quala la deducziun da la taglia a la funtauna n'è
-betg vegnida fatga en moda confurma a la lescha, u diesch onns suenter la
-finiziun da l'onn chalendar, en il qual il pajataglia ha obtegnì ina restituziun
-illegala u in relasch da taglia nungiustifitgà u en il qual valurs da facultad èn
-vegnidas zuppentadas u privadas da l'inventarisaziun.
+b) * tar defraudaziun da taglia reussida 10 onns suenter la scadenza:
+1. * da la perioda fiscala, per la quala il pajataglia n'è betg vegnì taxà u n'è
+betg vegnì taxà cumplettamain u per la quala la deducziun da la taglia a
+la funtauna n'è betg vegnida fatga en moda confurma a la lescha
+(art. 174 al. 1 lit. a e b);
+2. * da l'onn chalendar, en il qual il pajataglia ha obtegnì ina restituziun
+illegala u in relasch da taglia nungiustifitgà (art. 174 al. 1 lit. c) u en il
+qual valurs da facultad èn vegnidas zuppentadas u privadas da
+l'inventarisaziun (art. 176a).
 2
-La surannaziun vegn interrutta tras mintga acziun da persecuziun penala visavi il
-pajataglia u visavi ina persuna numnada en l'artitgel 176. L'interrupziun ha effect
-tant visavi il pajataglia sco er visavi questas autras persunas. Cun mintga
-interrupziun cumenza il termin da surannaziun danovamain; el na po dentant betg
-vegnir prolungà en total per dapli che la mesadad da sia durada oriunda. *
+La surannaziun n'ha betg lieu, sche l'autoritad chantunala cumpetenta
+(art. 179 al. 3) ha relaschà ina disposiziun avant la scadenza dal termin da
+surannaziun. *
 3
 …*
 4
@@ -4614,7 +4610,8 @@ Tgi che dovra documents falsifitgads, sfalsifitgads u fauss areguard il cuntegn 
 sco cudeschs da fatschenta, bilantschas, quints da gudogn e perdita, attests da paja u
 autras attestaziuns da terzas persunas – per engianar cun l'intent da la defraudaziun
 da taglia en il senn dals artitgels 174 fin 176, vegn chastià cun in chasti che
-privescha da la libertad fin trais onns u cun in chasti pecuniar. *
+privescha da la libertad fin 3 onns u cun in chasti pecuniar. In chasti cundiziunà po
+vegnir collià cun ina multa fin 10 000 francs. *
 2
 La puniziun pervia da defraudaziun da taglia resta resalvada.
 3
@@ -4632,7 +4629,8 @@ Art. 183 *
 1
 Tgi ch'è obligà da far deducziuns da la taglia a la funtauna e dovra las taglias
 deducidas per ses avantatg u per l'avantatg d'in auter, vegn chastià cun in chasti che
-privescha da la libertad fin 3 onns u cun in chasti pecuniar. *
+privescha da la libertad fin 3 onns u cun in chasti pecuniar. In chasti cundiziunà po
+vegnir collià cun ina multa fin 10 000 francs. *
 2
 Sche las taglias a la funtauna vegnan defraudadas en il champ commerzial d'ina
 persuna giuridica, d'ina interpresa da persunas, d'ina corporaziun u d'in institut da
@@ -4650,14 +4648,11 @@ La procedura sa drizza tenor las prescripziuns dal cudesch da procedura penala 1
 da la legislaziun introductiva chantunala.
 Art. 183b * 4. surannaziun
 1
-La persecuziun penala dals delicts fiscals surannescha suenter la scadenza da
-diesch onns, dapi che l'autur dal delict ha exequì l'activitad chastiabla.
+La persecuziun penala dals delicts fiscals surannescha 15 onns suenter che l'autur
+dal delict ha exequì l'ultima activitad chastiabla. *
 2
-La surannaziun vegn interrutta tras mintga act da persecuziun penala visavi l'autur
-dal delict, l'instigader u il cumplizi. L'interrupziun ha effect visavi tut las persunas
-participadas. Cun mintga interrupziun cumenza il termin da surannaziun
-danovamain; el na po dentant betg vegnir prolungà en total per dapli che tschintg
-onns.
+La surannaziun n'ha betg lieu, sch'ina sentenzia d'emprima instanza è vegnida
+pronunziada avant la scadenza dal termin da surannaziun. *
 
 9. Disposiziuns finalas e disposiziuns transitoricas
 Art. 184
@@ -4673,6 +4668,9 @@ III. Reservas per procurar lavur *
 1
 Il chantun promova la constituziun da reservas per procurar lavur applitgond
 confurm al senn las disposiziuns ch'èn mintgamai vertentas dal dretg federal 3). *
+2
+Ils apports valan sco expensas motivadas da la fatschenta. *
+
 1)
 2)
 3)
@@ -4685,15 +4683,12 @@ lescha federala davart la constituziun da reservas da crisa che profiteschan da 
 fiscalas (LCRC) dals 20 da december 1985, CS 7823.33
 
 720.000
-2
+3
 
-Ils apports valan sco expensas motivadas da la fatschenta. *
 Las reservas per procurar lavur han il medem status sco las reservas avertas ch'èn
 vegnidas furmadas or d'entradas u or d'in retgav ch'èn stads suttamess a la taglia. *
 4
 La regenza regla ils detagls1). Ella po reducir il dumber dals lavurants sin diesch. *
-3
-
 Art. 187
 
 IV. Disposiziuns transitoricas
@@ -4739,6 +4734,8 @@ l'artitgel 83 alinea 3 litera d, pajan ina taglia sin il gudogn da las reservas 
 realisadas ch'èn vegnidas appurtadas a la persuna giuridica grazia a la suspensiun
 fiscala. La fin da l'obligaziun da pajar taglia en il chantun ha il medem status
 giuridic sco ina realisaziun.
+2
+L'artitgel 88a vegn applitgà confurm al senn.
 1)
 
 Art. 66 ss. DERtLT; DG 720.015
@@ -4746,15 +4743,12 @@ Art. 66 ss. DERtLT; DG 720.015
 81
 
 720.000
-2
-
-L'artitgel 88a vegn applitgà confurm al senn.
-Per transferiments da facultad en il concern u ad ina societad affiliada ch'èn
-vegnids tractads avant l'entrada en vigur da questa revisiun parziala tenor las reglas
-da la lescha davart la fusiun 1), vegn applitgà l'artitgel 83 alineas 2 e 4 confurm al
-senn. *
 3
 
+Per transferiments da facultad en il concern u ad ina societad affiliada ch'èn
+vegnids tractads avant l'entrada en vigur da questa revisiun parziala tenor las reglas
+da la lescha davart la fusiun 2), vegn applitgà l'artitgel 83 alineas 2 e 4 confurm al
+senn. *
 Art. 187c *
 
 …
@@ -4768,6 +4762,12 @@ Art. 187e * Imposiziun da taglia tenor las expensas
 Per las persunas natiralas ch'èn vegnidas suttamessas a la taglia tenor las expensas
 il mument da l'entrada en vigur dals artitgels 14 e 15, vala vinavant anc per 5 onns il
 dretg vertent.
+Art. 187f *
+Lex mitior
+1
+Per giuditgar malfatgs ch'èn vegnids commess durant periodas fiscalas avant
+l'entrada en vigur da la revisiun parziala dals 20 d'october 2015 vegn applitgà il
+dretg nov, sche quel è pli lev ch'il dretg che valeva durant quellas periodas fiscalas.
 Art. 188
 
 5. disposiziuns spezialas per persunas natiralas
@@ -4791,8 +4791,7 @@ Sche bains immobigliars ch'appartegnan totalmain u parzialmain a la facultad
 privata vegnan transferids tras la midada a la metoda da preponderanza en la
 facultad da fatschenta, vala sco retgav en il senn da l'artitgel 47 quella valur, cun la
 quala l'object da facultad vegn activà en l'interpresa.
-
-1)
+2)
 
 82
 
@@ -7605,6 +7604,18 @@ Conclus
 13-01-2015
 13-01-2015
 13-01-2015
+20-10-2015
+20-10-2015
+20-10-2015
+20-10-2015
+20-10-2015
+20-10-2015
+20-10-2015
+20-10-2015
+20-10-2015
+20-10-2015
+20-10-2015
+20-10-2015
 15-02-2016
 15-02-2016
 15-02-2016
@@ -7637,6 +7648,18 @@ Entrada en vigur
 01-01-2016
 01-01-2016
 01-01-2016
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
 01-01-2016
 01-01-2016
 01-01-2016
@@ -7669,6 +7692,18 @@ Art. 122 al. 1
 Art. 122a al. 1
 Art. 123 al. 1
 Art. 150 al. 3
+Art. 123 al. 1
+Art. 150 al. 1
+Art. 181 al. 1, a)
+Art. 181 al. 1, b)
+Art. 181 al. 1, b), 1.
+Art. 181 al. 1, b), 2.
+Art. 181 al. 2
+Art. 182a al. 1
+Art. 183 al. 1
+Art. 183b al. 1
+Art. 183b al. 2
+Art. 187f
 Art. 17 al. 2
 Art. 31 al. 1, b)
 Art. 31 al. 1, c)
@@ -7701,6 +7736,18 @@ midada
 midada
 midada
 midada
+midada
+midada
+midada
+midada
+integraziun
+integraziun
+midada
+midada
+midada
+midada
+midada
+integraziun
 integraziun
 midada
 midada
@@ -7733,6 +7780,18 @@ Publicaziun en la CUL
 2015-005
 2015-005
 2015-006
+2016-001
+2016-001
+2016-003
+2016-003
+2016-003
+2016-003
+2016-003
+2016-003
+2016-003
+2016-003
+2016-003
+2016-003
 2016-003
 2016-003
 2016-003
@@ -9478,6 +9537,7 @@ Art. 122c
 Art. 122d
 Art. 123 al. 1
 Art. 123 al. 1
+Art. 123 al. 1
 Art. 123 al. 2
 Art. 123 al. 3
 Art. 123a
@@ -9521,7 +9581,6 @@ Art. 137 al. 4
 Art. 137a
 Art. 138 al. 4
 Art. 139 al. 1
-Art. 139 al. 2
 
 104
 
@@ -9548,6 +9607,7 @@ Conclus
 31-08-2012
 13-06-1999
 13-01-2015
+20-10-2015
 10-03-1996
 20-10-2004
 13-06-1999
@@ -9591,7 +9651,6 @@ Conclus
 31-08-2006
 13-06-1999
 31-08-2006
-31-08-2006
 
 Entrada en vigur
 01-01-2008
@@ -9616,6 +9675,7 @@ Entrada en vigur
 01-01-2013
 01-01-2001
 01-01-2016
+01-01-2017
 01-01-1997
 01-01-2005
 01-01-2001
@@ -9659,7 +9719,6 @@ Entrada en vigur
 01-01-2007
 01-01-2001
 01-01-2007
-01-01-2007
 
 Modificaziun
 revisiun totala
@@ -9686,6 +9745,7 @@ midada
 midada
 midada
 midada
+midada
 integraziun
 integraziun
 integraziun
@@ -9727,23 +9787,23 @@ midada
 integraziun
 midada
 midada
-midada
 
 Publicaziun en la CUL
 2015-005
 2016-019
 2015-005
 2015-005
+2016-001
 2006, 3319
 2006, 3319
 2016-003
 2016-003
-2006, 3319
 2006, 3319
 2006, 3319
 
 720.000
 Element
+Art. 139 al. 2
 Art. 139 al. 3
 Art. 139 al. 4
 Art. 140 al. 1
@@ -9765,6 +9825,7 @@ Art. 147 al. 4
 Art. 147 al. 5
 Art. 147a
 Art. 148 al. 2
+Art. 150 al. 1
 Art. 150 al. 1
 Art. 150 al. 2
 Art. 150 al. 3
@@ -9808,10 +9869,9 @@ Art. 165 al. 1
 Art. 165 al. 2
 Art. 165 al. 3
 Art. 165a
-Art. 165a al. 1, c)
-Art. 165a al. 1, d)
 
 Conclus
+31-08-2006
 31-08-2006
 31-08-2012
 31-08-2006
@@ -9834,6 +9894,7 @@ Conclus
 18-06-2009
 13-06-1999
 07-12-2011
+20-10-2015
 07-12-2011
 13-01-2015
 31-08-2012
@@ -9876,10 +9937,9 @@ Conclus
 17-10-2006
 18-06-2009
 19-10-2010
-15-02-2016
-18-11-2014
 
 Entrada en vigur
+01-01-2007
 01-01-2007
 01-01-2013
 01-01-2007
@@ -9902,6 +9962,7 @@ Entrada en vigur
 01-01-2010
 01-01-2001
 01-01-2013
+01-01-2017
 01-01-2013
 01-01-2016
 01-01-2013
@@ -9944,10 +10005,9 @@ Entrada en vigur
 01-01-2008
 01-01-2010
 01-01-2011
-01-01-2016
-01-01-2016
 
 Modificaziun
+midada
 aboliziun
 aboliziun
 midada
@@ -9972,6 +10032,7 @@ midada
 midada
 midada
 midada
+midada
 revisiun totala
 midada
 midada
@@ -10012,8 +10073,6 @@ midada
 midada
 integraziun
 integraziun
-midada
-midada
 
 Publicaziun en la CUL
 2006, 3319
@@ -10023,7 +10082,9 @@ Publicaziun en la CUL
 2006, 3319
 2006, 3319
 2006, 3319
+2006, 3319
 2016-003
+2016-001
 2015-006
 2006, 3320
 2006, 3320
@@ -10035,13 +10096,14 @@ Publicaziun en la CUL
 2006, 3319
 2006, 3319
 2006, 3319
-2016-003
-2014-031
+-
 
 105
 
 720.000
 Element
+Art. 165a al. 1, c)
+Art. 165a al. 1, d)
 Art. 165a al. 1, f)
 Art. 165a al. 1, g)
 Art. 165a al. 1, h)
@@ -10091,27 +10153,27 @@ Art. 179 al. 6
 Art. 180 al. 1
 Art. 180 al. 2
 Art. 181 al. 1
+Art. 181 al. 1, a)
+Art. 181 al. 1, b)
+Art. 181 al. 1, b), 1.
+Art. 181 al. 1, b), 2.
+Art. 181 al. 2
 Art. 181 al. 2
 Art. 181 al. 3
 Art. 181 al. 4
 Art. 182 al. 2
 Art. 182a
 Art. 182a al. 1
+Art. 182a al. 1
 Art. 182a al. 3
 Art. 183
 Art. 183 al. 1
-Art. 183 al. 3
-Art. 183a
-Art. 183b
-Art. 185
-Art. 186
-Art. 186 al. 1
-Art. 186 al. 2
-Art. 186 al. 3
 
 106
 
 Conclus
+15-02-2016
+18-11-2014
 19-10-2010
 15-02-2016
 15-02-2016
@@ -10161,25 +10223,25 @@ Conclus
 10-03-1996
 10-03-1996
 13-06-1999
+20-10-2015
+20-10-2015
+20-10-2015
+20-10-2015
 13-06-1999
+20-10-2015
 13-06-1999
 13-06-1999
 13-06-1999
 13-06-1999
 24-04-2006
+20-10-2015
 18-06-2009
 13-06-1999
 24-04-2006
-18-06-2009
-16-06-2010
-13-06-1999
-17-10-2006
-17-10-2006
-17-10-2006
-17-10-2006
-17-10-2006
 
 Entrada en vigur
+01-01-2016
+01-01-2016
 01-01-2014
 01-01-2016
 01-01-2016
@@ -10229,25 +10291,25 @@ Entrada en vigur
 01-01-1997
 01-01-1997
 01-01-2001
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
 01-01-2001
+01-01-2017
 01-01-2001
 01-01-2001
 01-01-2001
 01-01-2001
 01-01-2007
+01-01-2017
 01-01-2010
 01-01-2001
 01-01-2007
-01-01-2010
-01-01-2011
-01-01-2001
-01-01-2008
-01-01-2008
-01-01-2008
-01-01-2008
-01-01-2008
 
 Modificaziun
+midada
+midada
 integraziun
 integraziun
 integraziun
@@ -10298,33 +10360,49 @@ midada
 aboliziun
 midada
 midada
+midada
+integraziun
+integraziun
+midada
+midada
 aboliziun
 aboliziun
 integraziun
 integraziun
+midada
 midada
 integraziun
 revisiun totala
 midada
-integraziun
-revisiun totala
-integraziun
-aboliziun
-midada dal titel
-midada
-integraziun
-integraziun
 
 Publicaziun en la CUL
+2016-003
+2014-031
 2016-003
 2016-003
 2010, 2409
 2014-031
-2010, 2409
+2016-003
+2016-003
+2016-003
+2016-003
+2016-003
+2016-003
 -
 
 720.000
 Element
+Art. 183 al. 1
+Art. 183 al. 3
+Art. 183a
+Art. 183b
+Art. 183b al. 1
+Art. 183b al. 2
+Art. 185
+Art. 186
+Art. 186 al. 1
+Art. 186 al. 2
+Art. 186 al. 3
 Art. 186 al. 4
 Art. 187a
 Art. 187b
@@ -10332,6 +10410,7 @@ Art. 187b al. 3
 Art. 187c
 Art. 187d
 Art. 187e
+Art. 187f
 Art. 188
 Art. 188a
 Art. 188b
@@ -10357,6 +10436,17 @@ Art. 192
 Art. 193 al. 5
 
 Conclus
+20-10-2015
+18-06-2009
+16-06-2010
+13-06-1999
+20-10-2015
+20-10-2015
+17-10-2006
+17-10-2006
+17-10-2006
+17-10-2006
+17-10-2006
 17-10-2006
 10-03-1996
 13-06-1999
@@ -10364,6 +10454,7 @@ Conclus
 31-08-2012
 11-06-2013
 23-09-2014
+20-10-2015
 11-06-2013
 10-03-1996
 10-03-1996
@@ -10389,6 +10480,17 @@ Conclus
 17-10-2006
 
 Entrada en vigur
+01-01-2017
+01-01-2010
+01-01-2011
+01-01-2001
+01-01-2017
+01-01-2017
+01-01-2008
+01-01-2008
+01-01-2008
+01-01-2008
+01-01-2008
 01-01-2008
 01-01-1997
 01-01-2001
@@ -10396,6 +10498,7 @@ Entrada en vigur
 01-01-2013
 01-12-2013
 01-01-2016
+01-01-2017
 01-12-2013
 01-01-1997
 01-01-1997
@@ -10421,11 +10524,23 @@ Entrada en vigur
 01-01-2008
 
 Modificaziun
+midada
+integraziun
+revisiun totala
+integraziun
+midada
+midada
+aboliziun
+midada dal titel
+midada
+integraziun
+integraziun
 integraziun
 integraziun
 integraziun
 integraziun
 aboliziun
+integraziun
 integraziun
 integraziun
 midada dal titel
@@ -10453,7 +10568,12 @@ midada dal titel
 integraziun
 
 Publicaziun en la CUL
+2016-003
+2010, 2409
+2016-003
+2016-003
 2014-020
+2016-003
 -
 
 107
