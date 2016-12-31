@@ -1,10 +1,10 @@
 ---
 jurisdiction: "JU"
 number: "832.115.1"
-title: "Arrêté concernant la réduction des primes dans l'assurance-maladie pour l'année 2016"
+title: "Arrêté concernant la réduction des primes dans l'assurance-maladie pour l'année 2017"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/46220/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/46222/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8647"
 format: "pdf"
 ---
@@ -13,8 +13,8 @@ format: "pdf"
 
 Arrêté
 concernant la réduction des primes dans l'assurance-maladie
-pour l'année 2016
-du 3 novembre 2015
+pour l'année 2017
+du 18 octobre 2016
 
 Le Gouvernement de la République et Canton du Jura,
 vu les articles 7 à 9 de l'ordonnance du 25 octobre 2011 concernant la
@@ -22,7 +22,7 @@ réduction des primes dans l'assurance-maladie1),
 arrête :
 
 Article premier 1 Le revenu imposable taxé définitivement pour l'année
-fiscale 2014 sert de base de calcul.
+fiscale 2015 sert de base de calcul.
 2 Le revenu imposable selon avis de taxation (chiffre 690) subit les corrections
 
 suivantes :
@@ -85,18 +85,18 @@ plus avantageuse :
 
 
 
-
 
 pour les adultes
 pour les adultes de moins de 25 ans révolus
 pour les adultes de moins de 25 ans révolus en formation
-pour les enfants de moins de 18 ans révolus
-pour les enfants de moins de 18 ans révolus en formation
+pour les enfants entre 16 et 18 ans révolus qui ne sont pas en
+formation
+ pour les enfants de moins de 18 ans révolus
 
-45%
-43%
-55%
-50%
+39%
+40%
+59%
+40%
 55%
 
 2 La réduction maximale s'élève mensuellement aux montants suivants :
@@ -104,23 +104,27 @@ pour les enfants de moins de 18 ans révolus en formation
 a) pour les adultes
 b) pour les adultes de moins de 25 ans révolus
 c) pour les adultes de moins de 25 ans révolus en formation
-d) pour les enfants de moins de 18 ans révolus
-e) pour les enfants de moins de 18 ans révolus en formation
+d) pour les enfants entre 16 et 18 ans révolus qui ne sont pas
+en formation
+e) pour les enfants de moins de 18 ans révolus
 
 fr.
 fr.
 fr.
+
+175.160.235.-
+
 fr.
 fr.
 
-180.170.215.45.50.-
+40.55.-
 
 Art. 3 Le montant maximal du revenu déterminant donnant droit aux
 réductions de primes, ainsi que les réductions mensuelles et annuelles
 accordées en fonction des différents paliers du revenu déterminant, sont fixés
 dans le tableau joint en annexe2) au présent arrêté.
 Art. 4 Une réduction de prime supplémentaire est allouée mensuellement
-aux parents ayant un ou des enfants à charge en 2016 dont le revenu
+aux parents ayant un ou des enfants à charge en 2017 dont le revenu
 déterminant est inférieur à 10 000 francs, de la manière suivante :
 a) pour les familles monoparentales, par adulte
 b) pour les familles biparentales, par adulte
@@ -134,14 +138,14 @@ fr.
 
 832.115.1
 
-Art. 5 L'arrêté du 28 octobre 2014 concernant la réduction des primes dans
-l'assurance-maladie pour l'année 2015 est abrogé.
-Art. 6 Le présent arrêté entre en vigueur le 1er janvier 2016.
-Delémont, le 3 novembre 2015
+Art. 5 L'arrêté du 3 novembre 2015 concernant la réduction des primes dans
+l'assurance-maladie pour l'année 2016 est abrogé.
+Art. 6 Le présent arrêté entre en vigueur le 1er janvier 2017.
+Delémont, le 18 octobre 2016
 
 AU NOM DU GOUVERNEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
-Le président : Michel Thentz
+Le président : Charles Juillard
 Le chancelier : Jean-Christophe Kübler
 
 1)
@@ -149,7 +153,7 @@ Le chancelier : Jean-Christophe Kübler
 
 RSJU 832.115
 Ce tableau n'est pas publié dans le Recueil systématique du droit jurassien, mais il se
-trouve dans le Journal officiel 2015, n° 40, p. 825
+trouve dans le Journal officiel 2016, n° 37, p. 746-747
 
 3
 
