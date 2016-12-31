@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "211.61"
 title: "Verordnung betreffend die Einführung des Kindes- und Erwachsenenschutzrechts"
 lang: "de"
-version: "2016-02-01"
-source: "https://www.lexfind.ch/tolv/70303/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/70305/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13883"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 betreffend die Einführung des Kindes- und
 Erwachsenenschutzrechts
-vom 3. Mai 2012 (Stand 1. Februar 2016)
+vom 3. Mai 2012 (Stand 1. Januar 2017)
 Der Kantonsrat des Kantons Obwalden,
 in Ausführung des Schweizerischen Zivilgesetzbuches (ZGB) vom 10. Dezember 1907 (Erwachsenenschutz, Personenrecht und Kindesrecht) 1),
 gestützt auf Artikel 62, 63 und 67 des Gesetzes betreffend die Einführung
@@ -386,7 +386,7 @@ Abgeltung der Behördenorganisation
 1
 
 Die Abgeltung der kantonalen Behördenorganisation (Fachbehörde, unterstützende Dienste, Bewährungshilfe) durch die Einwohnergemeinden
-beträgt für die Jahre 2015 bis 2016 0,065 und für das Jahr 2017
+beträgt für die Jahre 2015 bis 2016 0,065 und für die Jahre 2017 bis 2020
 0,055 Steuereinheiten. *
 2
 
@@ -493,8 +493,9 @@ Evaluation
 
 1
 
-Der Regierungsrat überprüft nach mindestens drei, aber höchstens fünf
-Jahren nach Inkrafttreten der Kindes- und Erwachsenenschutzgesetzgebung deren Wirksamkeit und Ergebnisse.
+Der Regierungsrat legt dem Kantonsrat nach Ablauf von sieben Jahren
+seit Inkrafttreten der Kindes- und Erwachsenenschutzgesetzgebung einen
+Evaluationsbericht vor und beantragt allfällige Massnahmen. *
 Art. 32
 
 Übergangsbestimmungen
@@ -534,10 +535,12 @@ Botschaft und Vorlage des Regierungsrats vom 17. Januar 2012
 Sitzung des Kantonsrats vom 15. März 2012 und 3. Mai 2012 (22.12.01)
 geändert durch:
 - Nachtrag vom 4. Dezember 2014, in Kraft seit 1. Januar 2015 (OGS
-2014, 57; Botschaft und Vorlage des Regierungsrats vom 14. Oktober
-2014, Sitzung des Kantonsrats vom 4. Dezember 2014 [23.14.03]),
+2014, 57), Botschaft und Vorlage des Regierungsrats vom 14. Oktober
+2014, Sitzung des Kantonsrats vom 4. Dezember 2014 (23.14.03),
 - Gesundheitsgesetz vom 3. Dezember 2015 (OGS 2015, 64), in Kraft
-seit 1. Februar 2016 (OGS 2016, 1); Botschaft und Antrag des Regierungsrats vom 16. Juni 2015, Sitzungen des Kantonsrats vom 22. Oktober und 3. Dezember 2015 (22.15.03)
+seit 1. Februar 2016 (OGS 2016, 1); Botschaft und Vorlage des Regierungsrats vom 16. Juni 2015, Sitzungen des Kantonsrats vom 22. Oktober und 3. Dezember 2015 (22.15.03),
+- Nachtrag vom 1. Juli 2016, in Kraft seit 1. Januar 2017 (OGS 2016, 46),
+Botschaft und Vorlage des Regierungsrats vom 13. Oktober 2015, Sitzung des Kantonsrats vom 1. Juli 2016 (23.16.04)
 
 10)
 
@@ -568,6 +571,8 @@ Fundstelle
 04.12.2014
 04.12.2014
 03.12.2015
+01.07.2016
+01.07.2016
 
 01.01.2013
 01.01.2015
@@ -575,6 +580,8 @@ Fundstelle
 01.01.2015
 01.01.2015
 01.02.2016
+01.01.2017
+01.01.2017
 
 Erlass
 Art. 2 Abs. 1
@@ -582,6 +589,8 @@ Art. 23 Abs. 1
 Art. 23 Abs. 2
 Art. 23 Abs. 3
 Art. 22 Abs. 1
+Art. 23 Abs. 1
+Art. 31 Abs. 1
 
 Erstfassung
 geändert
@@ -589,6 +598,8 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
+geändert
 
 OGS 2012, 30
 OGS 2014, 57
@@ -596,6 +607,8 @@ OGS 2014, 57
 OGS 2014, 57
 OGS 2014, 57
 OGS 2015, 64
+OGS 2016, 46
+OGS 2016, 46
 
 11
 
@@ -616,26 +629,34 @@ Erlass
 Art. 2 Abs. 1
 Art. 22 Abs. 1
 Art. 23 Abs. 1
+Art. 23 Abs. 1
 Art. 23 Abs. 2
 Art. 23 Abs. 3
+Art. 31 Abs. 1
 
 03.05.2012
 04.12.2014
 03.12.2015
 04.12.2014
+01.07.2016
 04.12.2014
 04.12.2014
+01.07.2016
 
 01.01.2013
 01.01.2015
 01.02.2016
 01.01.2015
+01.01.2017
 01.01.2015
 01.01.2015
+01.01.2017
 
 Erstfassung
 geändert
 aufgehoben
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -644,7 +665,9 @@ OGS 2012, 30
 OGS 2014, 57
 OGS 2015, 64
 OGS 2014, 57
+OGS 2016, 46
 OGS 2014, 57
 OGS 2014, 57
+OGS 2016, 46
 
 12
