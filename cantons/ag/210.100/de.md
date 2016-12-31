@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.100"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz"
 lang: "de"
-version: "2015-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.100/versions/2123/show_as_json"
+version: "2017-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.100/versions/2308/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/316"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz 
 
 (EG ZGB)
 
-Vom 27.03.1911 (Stand 01.07.2015)
+Vom 27.03.1911 (Stand 01.01.2017)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -553,9 +553,11 @@ beschliesst:
 
 ###### § 67c \* Zuständigkeit bei ärztlicher Unterbringung \*
 
-<sup>1</sup> Alle kantonalen Amtsärztinnen und Amtsärzte und, wenn Gefahr im Verzug ist, die im Kanton niedergelassenen, zur Berufsausübung berechtigten Ärztinnen und Ärzte, die Kaderärztinnen und Kaderärzte sowie die Heimärztinnen und Heimärzte der überweisenden Einrichtung können eine fürsorgerische Unterbringung einer volljährigen Person für längstens sechs Wochen anordnen (429). \*
+<sup>1</sup> Alle im Kanton zur Berufsausübung berechtigten Ärztinnen und Ärzte, die Kaderärztinnen und -ärzte sowie die Heimärztinnen und -ärzte der überweisenden Einrichtung können eine fürsorgerische Unterbringung einer volljährigen Person für längstens sechs Wochen anordnen (429). \*
 
 <sup>2</sup> Das Gleiche gilt für die fürsorgerische Unterbringung einer minderjährigen Person zur Behandlung einer psychischen Störung (314b). \*
+
+<sup>3</sup> Das Departement Gesundheit und Soziales organisiert aus dem Kreis der gemäss Absatz 1 berechtigten Ärztinnen und Ärzte einen besonderen Bereitschaftsdienst zur Anordnung von fürsorgerischen Unterbringungen. Es kann zu diesem Zweck Leistungsverträge abschliessen. \*
 
 ###### § 67d \* Verfahren bei ärztlicher Unterbringung \*
 
@@ -1675,6 +1677,8 @@ Bd. 1 S. 603
 | 02.06.2015 | 01.07.2015 | § 60c Abs. 3 | eingefügt | 2015/3-19 |
 | 02.06.2015 | 01.07.2015 | § 67l Abs. 5 | eingefügt | 2015/3-19 |
 | 02.06.2015 | 01.07.2015 | § 67m Abs. 4 | eingefügt | 2015/3-19 |
+| 20.09.2016 | 01.01.2017 | § 67c Abs. 1 | geändert | 2016/7-15 |
+| 20.09.2016 | 01.01.2017 | § 67c Abs. 3 | eingefügt | 2016/7-15 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1929,7 +1933,9 @@ Bd. 1 S. 603
 | § 67c | 28.10.1980 | 01.03.1981 | eingefügt | Bd. 10 S. 305 |
 | § 67c | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/6-03 |
 | § 67c Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 67c Abs. 1 | 20.09.2016 | 01.01.2017 | geändert | 2016/7-15 |
 | § 67c Abs. 2 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 67c Abs. 3 | 20.09.2016 | 01.01.2017 | eingefügt | 2016/7-15 |
 | § 67d | 28.10.1980 | 01.03.1981 | eingefügt | Bd. 10 S. 305 |
 | § 67d | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/6-03 |
 | § 67d Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
