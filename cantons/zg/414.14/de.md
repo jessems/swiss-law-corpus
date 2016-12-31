@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.14"
 title: "Reglement über die Maturitätsprüfungen an den kantonalen und an den anerkannten privaten Gymnasien"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/104865/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/104874/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20083"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Reglement
 über die Maturitätsprüfungen an den kantonalen und an
 den anerkannten privaten Gymnasien
-Vom 2. Mai 2008 (Stand 1. August 2015)
+Vom 2. Mai 2008 (Stand 1. Januar 2017)
 
 Die Direktion für Bildung und Kultur des Kantons Zug,
 gestützt auf die Verordnung des Bundesrates bzw. das Reglement der
@@ -31,8 +31,11 @@ verfügt:
 § 1
 Zulassung
 1
-Zu den Maturitätsprüfungen werden Schülerinnen und Schüler zugelassen, *
-a) die mindestens während der letzten zwei Jahre regelmässig den Unterricht an der betreffenden Schule besucht haben. Über Ausnahmen entscheidet die Maturitätskommission.
+Zu den Maturitätsprüfungen werden Schülerinnen und Schüler zugelas­
+sen, *
+a) die mindestens während der letzten zwei Jahre regelmässig den Unter­
+richt an der betreffenden Schule besucht haben. Über Ausnahmen ent­
+scheidet die Maturitätskommission.
 b) die die Anmeldung innerhalb der festgesetzten Frist der Schulleitung
 eingereicht haben.
 c) die fristgerecht die Prüfungsgebühr entrichtet haben.
@@ -62,58 +65,67 @@ Schulleitung von der Maturitätskommission früher angesetzt werden. *
 Maturitätskommission
 1
 Die Direktion für Bildung und Kultur wählt die Maturitätskommission. Sie
-setzt sich zusammen aus der Leiterin oder dem Leiter des Amtes für Mittelschulen und Pädagogische Hochschule (Präsidentin oder Präsident) und jeweils zwei Vertreterinnen und Vertretern der Schulkommission der kantonalen Mittelschulen, der Schulleitungen sowie der Hochschulen. *
+setzt sich zusammen aus der Leiterin oder dem Leiter des Amtes für Mittel­
+schulen und Pädagogische Hochschule (Präsidentin oder Präsident) und je­
+weils zwei Vertreterinnen und Vertretern der Schulkommission der kanto­
+nalen Mittelschulen, der Schulleitungen sowie der Hochschulen. *
 2
 Die Maturitätskommission hat insbesondere folgende Aufgaben:
 a) * Beaufsichtigung der Maturitätsprüfungen;
 b) * Entscheid über Gesuche um einen Nachteilsausgleich;
-c) * Bestimmung der Prüfungsexpertinnen und -experten;
+c) * Bestimmung der Prüfungsexpertinnen und ­experten;
 d) * Entscheid über Sanktionen bei Unregelmässigkeiten;
-e) * Entscheid über das Bestehen der Prüfungen auf Antrag des zuständigen Schulleitungsmitglieds;
+e) * Entscheid über das Bestehen der Prüfungen auf Antrag des zuständi­
+gen Schulleitungsmitglieds;
 f) * Entscheid über Einsprachen.
 3
 In besonderen Fällen bestimmt die Direktion für Bildung und Kultur die
-Prüfungsexpertinnen und -experten. *
+Prüfungsexpertinnen und ­experten. *
 § 4
 Maturitätskonferenz
 1
 Die Maturitätskonferenz setzt sich zusammen aus: *
 a) * dem zuständigen Schulleitungsmitglied;
 b) * den Lehrpersonen, welche die Prüfungen abgenommen und in den für
-die Abschlussprüfungen relevanten Fächern den abschliessenden Unterricht erteilt haben;
+die Abschlussprüfungen relevanten Fächern den abschliessenden Un­
+terricht erteilt haben;
 c) * einem Mitglied der Maturitätskommission.
 1a
 Das zuständige Schulleitungsmitglied leitet die Maturitätskonferenz. *
 2
-Die Maturitätskonferenz stellt unter Würdigung der Rundungsanträge
-gemäss den Paragraphen 12 und 13 die Ergebnisse fest und prüft diese auf
+Die Maturitätskonferenz stellt unter Würdigung der Rundungsanträge ge­
+mäss den Paragraphen 12 und 13 die Ergebnisse fest und prüft diese auf
 Korrektheit. *
 
 2
 
 414.14
 § 5
-Fachlehrpersonen und Prüfungsexpertinnen bzw. -experten *
+Fachlehrpersonen und Prüfungsexpertinnen bzw. ­experten *
 1
 Die Fachlehrperson nimmt als Examinierende die Prüfungen ab.
 2
-Die Prüfungsexpertinnen und -experten sind in der Regel Fachleute des
+Die Prüfungsexpertinnen und ­experten sind in der Regel Fachleute des
 entsprechenden Prüfungsfachs. *
 3
-Fachlehrperson und Prüfungsexpertin bzw. -experte setzen gemeinsam sowohl die Prüfungsnoten als auch die Maturanote. *
+Fachlehrperson und Prüfungsexpertin bzw. ­experte setzen gemeinsam so­
+wohl die Prüfungsnoten als auch die Maturanote. *
 
 3. Durchführung der Prüfungen
 § 5a *
 Information
 1
-Die Schule informiert die kantonale Maturitätskommission sowie die Prüfungsexpertinnen und -experten rechtzeitig über den Prüfungsplan der
+Die Schule informiert die kantonale Maturitätskommission sowie die Prü­
+fungsexpertinnen und ­experten rechtzeitig über den Prüfungsplan der
 schriftlichen und mündlichen Maturitätsprüfungen.
 § 6
 Unregelmässigkeiten
 1
-Unregelmässigkeiten im Zusammenhang mit Abschlussarbeiten (z. B. Einreichung eines Plagiats) oder den Abschlussprüfungen (insbesondere Mitbringen oder Gebrauch unerlaubter Hilfsmittel sowie Zuspätkommen oder
+Unregelmässigkeiten im Zusammenhang mit Abschlussarbeiten (z. B. Ein­
+reichung eines Plagiats) oder den Abschlussprüfungen (insbesondere Mit­
+bringen oder Gebrauch unerlaubter Hilfsmittel sowie Zuspätkommen oder
 Nichterscheinen) können mit einem Notenabzug, einem Ausschluss von den
-Prüfungen oder der Nichtbestanden-Erklärung der Abschlussprüfungen
+Prüfungen oder der Nichtbestanden­Erklärung der Abschlussprüfungen
 sanktioniert werden. *
 1a
 Die aufgrund einer Unregelmässigkeit ergriffene Sanktion ist der Art und
@@ -129,7 +141,8 @@ Zustimmung der Aufsichtsperson verlassen werden.
 Es darf nur das von der Schulleitung ausgeteilte Schreibpapier benützt
 werden.
 5
-Die Schülerinnen und Schüler sind vor der ersten Prüfung auf diese Bestimmungen aufmerksam zu machen. *
+Die Schülerinnen und Schüler sind vor der ersten Prüfung auf diese Be­
+stimmungen aufmerksam zu machen. *
 § 7
 Schriftliche Prüfungen
 1
@@ -142,16 +155,19 @@ festlegen. *
 1a
 
 Die Fachlehrpersonen stellen die Aufgaben und übermitteln diese den
-Prüfungsexpertinnen und -experten. *
+Prüfungsexpertinnen und ­experten. *
 2
 Die Schulleitung genehmigt auf Antrag der Fachvorstände die zulässigen
-Hilfsmittel. Sie sind den Prüfungsexpertinnen und -experten ebenso zur
-Kenntnis zu bringen wie notwendige Erklärungen, die vor Beginn der Prüfungsarbeit abgegeben werden müssen. *
+Hilfsmittel. Sie sind den Prüfungsexpertinnen und ­experten ebenso zur
+Kenntnis zu bringen wie notwendige Erklärungen, die vor Beginn der Prü­
+fungsarbeit abgegeben werden müssen. *
 3
-Die Schulleitung bezeichnet diejenigen Personen, welche als Aufsichtspersonen für die korrekte Durchführung der Prüfungen verantwortlich sind. *
+Die Schulleitung bezeichnet diejenigen Personen, welche als Aufsichtsper­
+sonen für die korrekte Durchführung der Prüfungen verantwortlich sind. *
 4
 Die Fachlehrperson korrigiert und bewertet die schriftlichen Prüfungen.
-Sie stellt die korrigierten Prüfungen der Prüfungsexpertin bzw. dem -experten rechtzeitig vor den mündlichen Prüfungen zur Begutachtung zu. *
+Sie stellt die korrigierten Prüfungen der Prüfungsexpertin bzw. dem ­exper­
+ten rechtzeitig vor den mündlichen Prüfungen zur Begutachtung zu. *
 § 8
 Mündliche Prüfungen
 1
@@ -161,9 +177,11 @@ Die Prüfungen dauern pro Schülerin oder Schüler und Fach in der Regel
 15 Minuten. Die Schulleitung kann für einzelne Fächer eine Dauer von 20
 Minuten festlegen. *
 3
-Die Schülerinnen und Schüler sind in der Regel in mindestens zwei Teilgebieten zu prüfen. *
+Die Schülerinnen und Schüler sind in der Regel in mindestens zwei Teil­
+gebieten zu prüfen. *
 4
-Die Prüfungsexpertinnen und -experten überwachen den ordnungsgemässen Verlauf der mündlichen Prüfungen. Sie halten den Ablauf der Prüfung
+Die Prüfungsexpertinnen und ­experten überwachen den ordnungsgemäs­
+sen Verlauf der mündlichen Prüfungen. Sie halten den Ablauf der Prüfung
 schriftlich fest. Die Beteiligung an den Prüfungen erfolgt in Absprache mit
 der Fachlehrperson. *
 
@@ -171,7 +189,8 @@ der Fachlehrperson. *
 § 9
 Maturitätsfächer
 1
-Für die Erteilung des Maturitätszeugnisses sind die Noten in den folgenden Fächern massgebend:
+Für die Erteilung des Maturitätszeugnisses sind die Noten in den folgen­
+den Fächern massgebend:
 1.
 Deutsch
 2.
@@ -212,11 +231,15 @@ Prüfungsfächer
 1
 Die Maturitätsprüfung erstreckt sich auf fünf Fächer. Jede Schülerin und
 jeder Schüler wird in Deutsch, der zweiten Landessprache, Mathematik, im
-Schwerpunktfach und im Ergänzungsfach oder der dritten Sprache schriftlich und mündlich geprüft. *
+Schwerpunktfach und im Ergänzungsfach oder der dritten Sprache schrift­
+lich und mündlich geprüft. *
 2
-Die Prüfung beschränkt sich im Allgemeinen auf den Stoff der beiden letzten Unterrichtsjahre. Im Ergänzungsfach wird der Stoff des letzten Unterrichtsjahres geprüft, sofern es nur während eines Jahres unterrichtet wird. Es
+Die Prüfung beschränkt sich im Allgemeinen auf den Stoff der beiden letz­
+ten Unterrichtsjahre. Im Ergänzungsfach wird der Stoff des letzten Unter­
+richtsjahres geprüft, sofern es nur während eines Jahres unterrichtet wird. Es
 ist ebenso viel Gewicht auf das Verständnis der Zusammenhänge wie auf
-den Umfang der erworbenen Kenntnisse zu legen. Die sprachliche Formulierung wird angemessen berücksichtigt. *
+den Umfang der erworbenen Kenntnisse zu legen. Die sprachliche Formu­
+lierung wird angemessen berücksichtigt. *
 § 11
 Notenskala
 1
@@ -230,7 +253,9 @@ Die Erfahrungsnote entspricht der letzten Zeugnisnote. *
 2
 Die Prüfungsnote ist in der Regel der auf zwei Dezimalen ausgerechnete
 Durchschnitt der Noten der schriftlichen und der mündlichen Prüfung. Für
-die Prüfungsnoten in den folgenden Fächern sind die Ergebnisse der schriftlichen Prüfung und der mündlichen Prüfung im Verhältnis 2:1 zu gewichten: *
+die Prüfungsnoten in den folgenden Fächern sind die Ergebnisse der schrift­
+lichen Prüfung und der mündlichen Prüfung im Verhältnis 2:1 zu gewich­
+ten: *
 a) * Grundlagenfach Mathematik
 b) * Schwerpunktfach Biologie und Chemie
 3)
@@ -239,9 +264,9 @@ b) * Schwerpunktfach Biologie und Chemie
 3)
 
 Kantonsschule Menzingen: inklusive Integrationsfach Naturwissenschaften (4. Klasse)
-Kantonsschule Menzingen: inklusive Integrationsfach Geistes- und Sozialwissenschaften
+Kantonsschule Menzingen: inklusive Integrationsfach Geistes­ und Sozialwissenschaften
 (4. Klasse)
-Kantonsschule Menzingen: inklusive Integrationsfach Geistes- und Sozialwissenschaften
+Kantonsschule Menzingen: inklusive Integrationsfach Geistes­ und Sozialwissenschaften
 (4. Klasse)
 
 5
@@ -249,11 +274,13 @@ Kantonsschule Menzingen: inklusive Integrationsfach Geistes- und Sozialwissensch
 414.14
 c) * Ergänzungsfach Anwendungen der Mathematik
 d) * Ergänzungsfach Chemie
-e) * Ergänzungsfach Biologie, Chemie und Physik
+e) * Ergänzungsfach Biologie, Chemie und Physik1)
 3
-Die Maturitätsnote ist jene Note, die dem Durchschnitt von Erfahrungsnote und Prüfungsnote am nächsten liegt. Liegt der Durchschnitt genau in der
+Die Maturitätsnote ist jene Note, die dem Durchschnitt von Erfahrungsno­
+te und Prüfungsnote am nächsten liegt. Liegt der Durchschnitt genau in der
 Mitte zwischen zwei möglichen Maturitätsnoten, entscheiden die oder der
-Examinierende und die Prüfungsexpertin bzw. der Prüfungsexperte gemeinsam über Auf- oder Abrunden. *
+Examinierende und die Prüfungsexpertin bzw. der Prüfungsexperte gemein­
+sam über Auf­ oder Abrunden. *
 § 13
 Noten für prüfungsfreie Fächer
 1
@@ -261,14 +288,17 @@ Die Maturitätsnote entspricht in der Regel der letzten Zeugnisnote. *
 2
 An der Kantonsschule Menzingen gilt ergänzend: *
 a) * Für die Maturitätsnote der Fächer Geographie und Geschichte zählen
-an der Kantonsschule Menzingen der Durchschnitt der beiden Zeugnisnoten dieser beiden Fächer in der 3. Klasse und die Zeugnisnote
-des Integrationsfachs Geistes- und Sozialwissenschaften in der 4.
-Klasse je zur Hälfte. Für die Maturitätsnote in den Fächern Biologie,
-Chemie und Physik zählen der Durchschnitt der beiden Zeugnisnoten
-dieser drei Fächer der 3. Klasse und die Zeugnisnote des Integrationsfachs Naturwissenschaften in der 4. Klasse ebenfalls je zur Hälfte.
-Liegt der aus der 3. und 4. Klasse resultierende Durchschnitt eines
-Fachs genau in der Mitte zwischen zwei möglichen Maturitätsnoten,
-entscheidet die jeweilige Lehrperson über Auf- und Abrunden.
+an der Kantonsschule Menzingen die Zeugnisnoten dieser beiden Fä­
+cher in der 3. Klasse des Maturitätslehrgangs und die Zeugnisnote des
+Integrationsfachs Geistes­ und Sozialwissenschaften in der 4. Klasse
+des Maturitätslehrgangs je zur Hälfte. Für die Maturitätsnote in den
+Fächern Biologie, Chemie und Physik zählen die Zeugnisnoten dieser
+drei Fächer der 3. Klasse des Maturitätslehrgangs und die Zeugnisnote
+des Integrationsfachs Naturwissenschaften in der 4. Klasse des Matu­
+ritätslehrgangs ebenfalls je zur Hälfte. Liegt der aus der 3. und 4.
+Klasse des Maturitätslehrgangs resultierende Durchschnitt eines Fachs
+genau in der Mitte zwischen zwei möglichen Maturitätsnoten, ent­
+scheidet die jeweilige Lehrperson über Auf­ und Abrunden.
 b) * Falls die Lehrperson abrundet, kann sie durch ein Pluszeichen neben
 ihrer Note erklären, dass sie aufrundet, wenn das Bestehen der ganzen
 Prüfung durch höchstens zwei Korrekturen ermöglicht wird.
@@ -276,24 +306,29 @@ Prüfung durch höchstens zwei Korrekturen ermöglicht wird.
 …*
 4
 Schülerinnen und Schüler, die am Ende des vorletzten Ausbildungsjahrs
-zurückversetzt werden, können bereits festgelegte Maturitätsnoten übernehmen. Sie sind vom betreffenden Unterricht in der Regel befreit. Die Schulleitung entscheidet über Ausnahmen. Übernehmen sie die bereits festgelegte
-Maturitätsnote nicht, wird die massgebende Maturitätsnote auf der Basis des
-folgenden Jahreszeugnisses ermittelt. *
+zurückversetzt werden, können bereits festgelegte Maturitätsnoten überneh­
+men. Sie sind vom betreffenden Unterricht in der Regel befreit. Die Schul­
+leitung entscheidet über Ausnahmen. Übernehmen sie die bereits festgelegte
+Maturitätsnote nicht, wird die massgebende Maturitätsnote auf der Basis
+des folgenden Jahreszeugnisses ermittelt. *
 5
 …*
+
+1)
+
+6
+
+Das Ergänzungsfach Biologie, Chemie und Physik wird nur an der Kantonsschule Menzin­
+gen geführt.
+
+414.14
 § 14
 Bestehensnormen
 1
 Die Maturität ist bestanden, wenn in den Maturitätsfächern:
 a) die doppelte Summe aller Notenabweichungen von 4 nach unten nicht
 grösser ist als die Summe aller Notenabweichungen von 4 nach oben;
-6
-
-414.14
-b)
-
-nicht mehr als vier Noten unter 4 erteilt wurden.
-
+b) nicht mehr als vier Noten unter 4 erteilt wurden.
 § 15
 Entscheid
 1
@@ -307,16 +342,19 @@ Wiederholung der Maturitätsprüfung *
 1
 Schülerinnen und Schüler, welche die Maturitätsprüfung nicht bestanden
 haben, können sich für die nächste ordentliche Prüfung anmelden, wenn sie
-den Unterricht des letzten Ausbildungsjahres in den Prüfungsfächern wiederholt haben. Vorbehalten bleibt Abs. 2. *
+den Unterricht des letzten Ausbildungsjahres in den Prüfungsfächern wie­
+derholt haben. Vorbehalten bleibt Abs. 2. *
 2
 Repetentinnen und Repetenten können in den prüfungsfreien Fächern ihre
 bereits festgelegte Maturitätsnote übernehmen. Sie sind vom betreffenden
-Unterricht in der Regel befreit. Die Schulleitung entscheidet über Ausnahmen. Übernehmen sie die bereits festgelegte Maturitätsnote nicht, wird die
+Unterricht in der Regel befreit. Die Schulleitung entscheidet über Ausnah­
+men. Übernehmen sie die bereits festgelegte Maturitätsnote nicht, wird die
 massgebende Maturitätsnote auf der Basis des folgenden Jahreszeugnisses
 ermittelt. *
 3
 Repetentinnen und Repetenten, welche die bereits festgelegte Note der
-Maturaarbeit nicht übernehmen, können sie mit einem neuen Thema wiederholen. Die massgebende Maturitätsnote wird mit der neuen Maturaarbeit
+Maturaarbeit nicht übernehmen, können sie mit einem neuen Thema wie­
+derholen. Die massgebende Maturitätsnote wird mit der neuen Maturaarbeit
 ermittelt. *
 4
 Repetentinnen und Repetenten haben alle schriftlichen und mündlichen
@@ -338,13 +376,15 @@ dem Präsidenten der Maturitätskommission geregelt. *
 Formerfordernisse
 1
 Der Maturitätsausweis enthält:
-a) * die Aufschrift «Schweizerische Eidgenossenschaft» sowie die Bezeichnung «Kanton Zug»;
+a) * die Aufschrift «Schweizerische Eidgenossenschaft» sowie die Be­
+zeichnung «Kanton Zug»;
 b) den Vermerk «Maturitätsausweis, ausgestellt nach den Erlassen des
-Bundesrats und der EDK über die Anerkennung von gymnasialen
-Maturitätsausweisen vom 16. Januar/15. Februar 1995»;
+Bundesrats und der EDK über die Anerkennung von gymnasialen Ma­
+turitätsausweisen vom 16. Januar/15. Februar 1995»;
 c) die Bezeichnung der Schule;
-d) den Namen, Vornamen, Heimatort (für Ausländerinnen und Ausländer:
-Staatsangehörigkeit und Geburtsort) und das Geburtsdatum der Inhaberin bzw. des Inhabers;
+d) den Namen, Vornamen, Heimatort (für Ausländerinnen und Auslän­
+der: Staatsangehörigkeit und Geburtsort) und das Geburtsdatum der
+Inhaberin bzw. des Inhabers;
 e) die Angabe der Zeit, während der die Inhaberin bzw. der Inhaber die
 Schule besucht hat, mit Datum des Eintritts und des Austritts;
 f)
@@ -360,14 +400,16 @@ Zusätzliche Fächer
 1
 Der Maturitätsausweis kann ausser den Noten der Maturitätsfächer noch
 solche in weiteren Fächern enthalten, sofern diese während mindestens acht
-Semesterlektionen unterrichtet wurden und im betreffenden Fach eine Abschlussprüfung abgelegt wurde. *
+Semesterlektionen unterrichtet wurden und im betreffenden Fach eine Ab­
+schlussprüfung abgelegt wurde. *
 2
 Die Erfahrungsnote entspricht der letzten Zeugnisnote. *
 3
 Es wird jene Note eingetragen, die dem Durchschnitt von Erfahrungsnote
 und Prüfungsnote am nächsten liegt. Liegt der Durchschnitt genau in der
-Mitte zwischen zwei möglichen Noten, entscheiden die oder der Examinierende und die Prüfungsexpertin bzw. der Prüfungsexperte gemeinsam über
-Auf- oder Abrunden. *
+Mitte zwischen zwei möglichen Noten, entscheiden die oder der Examinie­
+rende und die Prüfungsexpertin bzw. der Prüfungsexperte gemeinsam über
+Auf­ oder Abrunden. *
 4
 Die Noten für nur kantonal vorgeschriebene oder frei gewählte Fächer sind
 ausdrücklich als solche zu bezeichnen und grafisch abzutrennen. *
@@ -385,7 +427,8 @@ gilt weiterhin die bisherige Fassung dieses Reglements (Stand 1. August
 2014).
 2
 Für Schülerinnen und Schüler des Kurzzeitgymnasiums der Kantonsschule
-Menzingen, die im Schuljahr 2015/16 oder 2016/17 die Maturitätsprüfungen absolvieren, gilt weiterhin die bisherige Fassung dieses Reglements
+Menzingen, die im Schuljahr 2015/16 oder 2016/17 die Maturitätsprüfun­
+gen absolvieren, gilt weiterhin die bisherige Fassung dieses Reglements
 (Stand 1. August 2014).
 § 20 *
 
@@ -396,8 +439,8 @@ Inkrafttreten
 1
 Dieses Reglement tritt wie folgt in Kraft:
 a) §§ 1– 8 am 2. Mai 2008,
-b) * §§ 9 – 12 Abs. 1 und 3 sowie §§ 13 – 21 gelten erstmals für die
-Maturitätsprüfungen der Schülerinnen und Schüler, die im Schuljahr
+b) * §§ 9 – 12 Abs. 1 und 3 sowie §§ 13 – 21 gelten erstmals für die Matu­
+ritätsprüfungen der Schülerinnen und Schüler, die im Schuljahr
 2008/09 in den Maturitätslehrgang eintreten,
 c) * § 12 Abs. 2 gilt erstmals für die Maturitätsprüfungen im Jahre 2009.
 
@@ -405,7 +448,7 @@ c) * § 12 Abs. 2 gilt erstmals für die Maturitätsprüfungen im Jahre 2009.
 
 414.14
 
-Änderungstabelle - Nach Beschluss
+Änderungstabelle ­ Nach Beschluss
 Beschluss
 02.05.2008
 24.04.2009
@@ -819,6 +862,8 @@ Beschluss
 01.08.2015
 01.08.2015
 01.08.2015
+21.11.2016
+21.11.2016
 
 12
 
@@ -834,6 +879,8 @@ Inkrafttreten
 01.08.2015
 01.08.2015
 01.08.2015
+01.01.2017
+01.01.2017
 
 Element
 § 16 Abs. 4
@@ -847,6 +894,8 @@ Element
 § 19 Abs. 4
 § 19a
 § 20
+§ 12 Abs. 2, e)
+§ 13 Abs. 2, a)
 
 Änderung
 geändert
@@ -860,6 +909,8 @@ eingefügt
 eingefügt
 eingefügt
 aufgehoben
+geändert
+geändert
 
 GS Fundstelle
 GS 2015/037
@@ -873,10 +924,12 @@ GS 2015/037
 GS 2015/037
 GS 2015/037
 GS 2015/037
+GS 2017/034
+GS 2017/034
 
 414.14
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle ­ Nach Artikel
 Element
 Erlass
 § 1 Abs. 1
@@ -1088,11 +1141,13 @@ Element
 § 12 Abs. 2, c)
 § 12 Abs. 2, d)
 § 12 Abs. 2, e)
+§ 12 Abs. 2, e)
 § 12 Abs. 3
 § 13 Abs. 1
 § 13 Abs. 2
 § 13 Abs. 2
 § 13 Abs. 2
+§ 13 Abs. 2, a)
 § 13 Abs. 2, a)
 § 13 Abs. 2, b)
 § 13 Abs. 3
@@ -1108,8 +1163,6 @@ Element
 § 16 Abs. 1
 § 16 Abs. 2
 § 16 Abs. 3
-§ 16 Abs. 4
-§ 16 Abs. 5
 
 14
 
@@ -1131,12 +1184,14 @@ Beschluss
 01.08.2015
 01.08.2015
 01.08.2015
+21.11.2016
 01.08.2015
 01.08.2015
 04.09.2012
 24.06.2014
 01.08.2015
 01.08.2015
+21.11.2016
 01.08.2015
 04.09.2012
 01.08.2015
@@ -1147,8 +1202,6 @@ Beschluss
 01.08.2015
 01.08.2015
 06.05.2011
-01.08.2015
-01.08.2015
 01.08.2015
 01.08.2015
 01.08.2015
@@ -1172,12 +1225,14 @@ Inkrafttreten
 01.08.2015
 01.08.2015
 01.08.2015
+01.01.2017
 01.08.2015
 01.08.2015
 01.08.2012
 01.08.2014
 01.08.2015
 01.08.2015
+01.01.2017
 01.08.2015
 01.08.2012
 01.08.2015
@@ -1188,8 +1243,6 @@ Inkrafttreten
 01.08.2015
 01.08.2015
 01.08.2011
-01.08.2015
-01.08.2015
 01.08.2015
 01.08.2015
 01.08.2015
@@ -1218,7 +1271,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
+geändert
 eingefügt
 geändert
 aufgehoben
@@ -1230,8 +1285,6 @@ aufgehoben
 geändert
 totalrevidiert
 Titel geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -1254,12 +1307,14 @@ GS 2015/037
 GS 2015/037
 GS 2015/037
 GS 2015/037
+GS 2017/034
 GS 2015/037
 GS 2015/037
 GS 31, 683
 GS 2014/032
 GS 2015/037
 GS 2015/037
+GS 2017/034
 GS 2015/037
 GS 31, 683
 GS 2015/037
@@ -1270,8 +1325,6 @@ GS 2015/037
 GS 2015/037
 GS 2015/037
 GS 31, 135
-GS 2015/037
-GS 2015/037
 GS 2015/037
 GS 2015/037
 GS 2015/037
@@ -1279,6 +1332,8 @@ GS 2015/037
 
 414.14
 Element
+§ 16 Abs. 4
+§ 16 Abs. 5
 § 17 Abs. 1
 § 18 Abs. 1, a)
 § 18 Abs. 1, h)
@@ -1301,10 +1356,14 @@ Beschluss
 01.08.2015
 01.08.2015
 01.08.2015
+01.08.2015
+01.08.2015
 24.04.2009
 24.04.2009
 
 Inkrafttreten
+01.08.2015
+01.08.2015
 01.08.2015
 01.08.2015
 01.08.2015
@@ -1323,6 +1382,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -1331,6 +1392,8 @@ geändert
 eingefügt
 
 GS Fundstelle
+GS 2015/037
+GS 2015/037
 GS 2015/037
 GS 2015/037
 GS 2015/037
