@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "873.11"
 title: "Verordnung zum Gesetz über die Gebäudeversicherung"
 lang: "de"
-version: "2016-06-01"
-source: "https://www.lexfind.ch/tolv/75574/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/185439/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15054"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 zum Gesetz über die Gebäudeversicherung
-vom 18. September 2001 (Stand 1. Juni 2016)
+vom 18. September 2001 (Stand 1. Januar 2017)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -65,7 +65,7 @@ b) Verwaltungsrat*
 Er kann für bestimmte Aufgaben Ausschüsse einsetzen.*
 sGS 873.1.
 In Vollzug ab 1. Januar 2002.
-sGS 143.1
+sGS 143.1.
 
 nGS 36–94
 
@@ -79,7 +79,7 @@ Art. 4
 
 c) Revisionsstelle*
 
-Revisionsstelle ist die kantonale Finanzkontrolle.4*
+Revisionsstelle ist die kantonale Finanzkontrolle. 4*
 
 Art. 5*
 
@@ -90,7 +90,7 @@ Art. 6
 Entschädigung an Staat und Gemeinden*
 
 Die Gebäudeversicherung entschädigt den Staat und die politischen Gemeinden
-für die Tätigkeit, welche diese nach der Gesetzgebung über die Gebäudeversicherung ausüben.*
+für die Tätigkeit, welche diese nach der Gesetzgebung über die Gebäudeversiche rung ausüben.*
 1
 
 Art. 7*
@@ -117,7 +117,7 @@ Ansprechpartner als Versicherter für die Geschäfte der Gebäudeversicherung is
 der zum Zeitpunkt des Geschäfts im Grundbuch eingetragene Eigentümer.
 1
 
-Der Eigentümer kann sich vertreten lassen. Er bezeichnet die Vertretung gegenüber der Gebäudeversicherung und meldet ihr einen Wechsel.
+Der Eigentümer kann sich vertreten lassen. Er bezeichnet die Vertretung gegen über der Gebäudeversicherung und meldet ihr einen Wechsel.
 2
 
 Sind mehrere Personen im Grundbuch als Eigentümer eingetragen, so bezeichnen sie eine Vertretung. Unterbleibt dies, bestimmt die Gebäudeversicherung eine
@@ -139,7 +139,7 @@ aufweist und begehbaren Raum beinhaltet.*
 
 2
 
-V über die Finanzkontrolle, sGS 831.3
+V über die Finanzkontrolle, sGS 831.3.
 
 873.11
 Nicht versichert sind Strassen- und Eisenbahnunterführungen, Tunnels, Stollen
@@ -180,13 +180,14 @@ Art. 12*
 
 b) in gewerblichen und industriellen Gebäuden
 
-Mit dem gewerblichen und industriellen Gebäude werden Einrichtungen baulicher Art versichert, soweit sie die Voraussetzungen nach Art. 11 dieser Verordnung erfüllen.
+Mit dem gewerblichen und industriellen Gebäude werden Einrichtungen baulicher Art versichert, soweit sie die Voraussetzungen nach Art. 11 dieser Verord nung erfüllen.
 1
 
 Nicht versichert werden rein betriebliche Einrichtungen, einschliesslich der dafür
-unabdingbaren baulichen Vorkehren wie Fundamente oder Sockel, wenn diese mit
-den betrieblichen Einrichtungen ein zusammenhängendes Ganzes bilden. Die Einbauart ist unerheblich. Ausgenommen sind Solarenergieanlagen, die auf dem oder
-am Gebäude angebracht sind.
+unabdingbaren baulichen Vorkehren wie Fundamente oder Sockel, wenn diese
+mit den betrieblichen Einrichtungen ein zusammenhängendes Ganzes bilden. Die
+Einbauart ist unerheblich. Ausgenommen sind Solarenergieanlagen, die auf dem
+oder am Gebäude angebracht sind.
 2
 
 3
@@ -208,11 +209,11 @@ Gebäude mit einem Neuwert unter Fr. 30 000.– sind nicht versicherungspflichti
 1
 
 Art. 15
-1
 
 Freiwillige Versicherung
 
 Gebäude mit einem Neuwert unter Fr. 30 000.– werden auf Verlangen versichert.*
+1
 
 Art. 16
 
@@ -262,8 +263,8 @@ c) der Ausschluss von der Neuwertversicherung verfügt wurde;
 4
 
 873.11
-d)* Versicherte glaubhaft machen, dass ein Gebäude nach einem Schadenfall nicht
-wiederhergestellt würde;
+d)* Versicherte glaubhaft machen, dass ein Gebäude nach einem Schadenfall
+nicht wiederhergestellt würde;
 e)* der Versicherungswert in gegenseitigem Einvernehmen festgelegt worden ist. 5
 Art. 20
 
@@ -274,7 +275,8 @@ Neubauten mit einem Wert von wenigstens Fr. 30 000.– und bauliche Wertvermehru
 Wert versichert, der dem Baufortschritt entspricht. *
 1
 
-Bauliche Wertvermehrungen, die nicht unter die Versicherungspflicht fallen, werden auf Verlangen versichert.
+Bauliche Wertvermehrungen, die nicht unter die Versicherungspflicht fallen,
+werden auf Verlangen versichert.
 2
 
 Art. 21
@@ -306,7 +308,7 @@ Wird ein ausgeschlossenes oder bisher nicht versichertes Gebäude oder ein entsp
 
 5
 
-Art. 14Abs. 6 GVG, sGS. 873.1.
+Art. 14 Abs. 6 GVG, sGS 873.1.
 
 5
 
@@ -317,7 +319,7 @@ Festlegung der Versicherungswerte
 a) Gebäudeschätzung
 
 Die Versicherungswerte werden mit einer Gebäudeschätzung festgelegt. Organisation und Verfahren richten sich nach der Gesetzgebung über die Durchführung
-der Grundstückschätzung. 6*
+der Grundstückschätzung.6*
 1
 
 Art. 24
@@ -626,7 +628,8 @@ Die Zahlungsfrist beträgt dreissig Tage.*
 
 Wer die Zahlungsfrist versäumt, wird gemahnt.*
 
-Vom Tag der Mahnung an können Verzugszins und Unkostenersatz verlangt werden.*
+Vom Tag der Mahnung an können Verzugszins und Unkostenersatz verlangt
+werden.*
 3
 
 Art. 42
@@ -655,7 +658,9 @@ Art. 43bis*
 
 g) Ausscheidung der Prämienforderung bei Eigentümerwechsel
 
-Bei einem Eigentümerwechsel werden die zu viel bezahlten Prämien der bisherigen Eigentümerschaft bis zum letzten Tag des dem Grundbucheintrag vorangehenden Monats zurückerstattet. Die neue Eigentümerschaft schuldet die Prämie ab Beginn des Monats, in dem der Grundbucheintrag erfolgt. Nicht ausgeschieden werden Kleinbeträge.
+Bei einem Eigentümerwechsel werden die zu viel bezahlten Prämien der bisherigen Eigentümerschaft bis zum letzten Tag des dem Grundbucheintrag vorangehenden Monats zurückerstattet. Die neue Eigentümerschaft schuldet die Prämie
+ab Beginn des Monats, in dem der Grundbucheintrag erfolgt. Nicht ausgeschieden
+werden Kleinbeträge.
 1
 
 Wenn die bisherige und die neue Eigentümerschaft auf eine Ausscheidung der
@@ -710,7 +715,8 @@ zurückzuführen sind, wie Schäden zufolge schlechten Baugrundes, ungenügender
 Fundamente, fehlerhafter Konstruktion oder verwahrlosten Zustandes.*
 2
 
-Ebenfalls nicht entschädigt werden Schäden, die durch eingedrungenes Schneeoder Regenwasser, durch Grundwasser oder Kanalisationsrückstau sowie durch regelmässig wiederkehrende Hochwasserstände verursacht worden sind.*
+Ebenfalls nicht entschädigt werden Schäden, die durch eingedrungenes Schneeoder Regenwasser, durch Grundwasser oder Kanalisationsrückstau sowie durch
+regelmässig wiederkehrende Hochwasserstände verursacht worden sind.*
 3
 
 Art. 48
@@ -729,8 +735,7 @@ Art. 49
 Totalschaden
 
 Ein Totalschaden liegt vor, wenn das Gebäude ganz zerstört ist oder vorhandene
-Überreste weder für den Wiederaufbau noch für andere Zwecke verwendet werden
-können.
+Überreste weder für den Wiederaufbau noch für andere Zwecke verwendet werden können.
 1
 
 12
@@ -738,8 +743,7 @@ können.
 873.11
 Unterliegt das Gebäude der Neuwertversicherung, entspricht der Schaden dem
 Neuwert. Unterliegt es der Zeitwertversicherung, ist der Zeitwert massgebend.
-Wurde der Versicherungswert in gegenseitigem Einvernehmen festgelegt, ist dieser
-Wert massgebend.*
+Wurde der Versicherungswert in gegenseitigem Einvernehmen festgelegt, ist dieser Wert massgebend.*
 2
 
 Art. 50
@@ -754,8 +758,8 @@ Die Wiederherstellungskosten werden nach ortsüblichen Ansätzen zur Zeit der
 Schadenermittlung bestimmt. Mehrkosten zufolge Beschleunigung der Wiederherstellung aus betrieblichen Gründen werden nicht berücksichtigt.
 2
 
-Unterliegt das Gebäude der Zeitwertversicherung, wird der Betrag abgezogen, der
-dem anteiligen Minderwert entspricht.*
+Unterliegt das Gebäude der Zeitwertversicherung, wird der Betrag abgezogen,
+der dem anteiligen Minderwert entspricht.*
 3
 
 Art. 51
@@ -801,6 +805,23 @@ Teilschäden an Abbruchbauten entsprechen dem Abbruchwert vor Eintritt des
 Schadenereignisses, abzüglich des Verkaufswertes der Überreste.
 2
 
+Art. 53bis*
+
+Kürzung bei Verletzung der Pflicht zur Verhütung von Elementarschäden
+
+Das Ausmass der Kürzung der Versicherungsleistung nach Art. 33 Abs. 2
+Ziff.1bis des Gesetzes über die Gebäudeversicherung vom 26. Dezember 1960 9 ist
+abhängig vom Schweregrad der Verletzung der Pflicht zur Verhütung von Elementarschäden.
+1
+
+Eine Kürzung erfolgt nur, wenn zugleich:
+a) die Pflichtverletzung den eingetretenen Gebäudeschaden zumindest begünstigt hat;
+b) die den Schaden verursachende Gefährdung für den Versicherten nach allgemeiner Erfahrung erkennbar sein musste;
+c) der Unterhalt des Gebäudes offenkundig stark vernachlässigt und dessen Verletzlichkeit dadurch spürbar erhöht worden ist;
+d) die Ertüchtigung des Gebäudes oder eine besondere Schutzmassnahme nach
+allgemeiner Erfahrung geboten sowie verhältnismässig und zumutbar gewesen wäre.
+2
+
 3. Selbstbehalt
 Art. 54
 
@@ -833,13 +854,46 @@ b) bei einer Neueinschätzung;
 c) beim Eigentumswechsel.
 3
 
+9
+
+14
+
+sGS 873.1.
+
+873.11
 4
 
 Für Bauzeitversicherungen ist kein Wahlselbstbehalt zulässig.*
 
-14
+Art. 55bis*
 
-873.11
+Gefährdungsabhängiger Selbstbehalt
+a) Anwendung
+
+Der gefährdungsabhängige Selbstbehalt kommt im Fall eines Elementarschadens
+zur Anwendung, wenn:
+a) eine konstruktive Unzulänglichkeit des Gebäudes den Schaden begünstigt hat
+oder
+b) eine besondere Schutzmassnahme zwar nach allgemeiner Erfahrung geboten
+wäre, aber nicht verhältnismässig und zumutbar ist.
+1
+
+Eine konstruktive Unzulänglichkeit ist gegeben, wenn ein Gebäude oder Gebäudeteil die Schutzziele nach Art. 32quater Bst. a bis c dieses Erlasses nicht erfüllt.
+2
+
+Der gefährdungsabhängige Selbstbehalt wird auch auf die Nebenleistungen nach
+Art. 41 des Gesetzes über die Gebäudeversicherung vom 26. Dezember 1960 10
+angewendet.
+3
+
+Art. 55ter*
+
+b) Bemessung
+
+Der gefährdungsabhängige Selbstbehalt beträgt zusätzlich zum Pflicht- oder
+Wahlselbstbehalt 8 Prozent der Versicherungsleistung. Im Übrigen gelten die absoluten Höchstbeträge nach Art. 36quater Abs. 2 des Gesetzes über die Gebäudeversicherung vom 26. Dezember 196011.
+1
+
 4. Auszahlungsvoraussetzungen
 Art. 56
 
@@ -855,9 +909,20 @@ a) mit der Wiederherstellung begonnen wurde;
 b) sein Volumen 90 Prozent des ursprünglichen Ausmasses nicht erreicht.
 2
 
-Wird das Gebäude innert dreier Jahre wiederhergestellt, haben Grundpfandberechtigte die Versicherungssumme der Eigentümerschaft zu überlassen. 9 Die Versicherungssumme wird nach dem Baufortschritt ausbezahlt.
+Wird das Gebäude innert dreier Jahre wiederhergestellt, haben Grundpfandberechtigte die Versicherungssumme der Eigentümerschaft zu überlassen. 12 Die Versicherungssumme wird nach dem Baufortschritt ausbezahlt.
 3
 
+10
+11
+12
+
+sGS 873.1.
+sGS 873.1.
+Vgl. Art. 822 Abs. 2 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
+
+15
+
+873.11
 Art. 57
 
 Nichtwiederherstellung
@@ -866,8 +931,8 @@ Wird ein Gebäudeschaden nicht behoben, beschränkt sich die Versicherungsleistu
 1
 
 Wird ein Gebäudeschaden nur teilweise behoben, wird die Versicherungsleistung
-für das nicht wiederhergestellte Volumen nach Art. 37 Abs. 3 des Gesetzes über die
-Gebäudeversicherung vom 26. Dezember 196010 bemessen.
+für das nicht wiederhergestellte Volumen nach Art. 37 Abs. 3 des Gesetzes über
+die Gebäudeversicherung vom 26. Dezember 196013 bemessen.
 2
 
 Art. 58*
@@ -884,7 +949,7 @@ auf den Verkehrswert.*
 1
 
 Die Versicherungsleistung für ein teilweise zweckentfremdetes Gebäudevolumen
-wird nach Art. 37 Abs. 3 des Gesetzes über die Gebäudeversicherung vom 26. Dezember 196011 bemessen.*
+wird nach Art. 37 Abs. 3 des Gesetzes über die Gebäudeversicherung vom 26. Dezember 196014 bemessen.*
 2
 
 Art. 60
@@ -895,17 +960,6 @@ Vorteile der Wiederherstellung werden angerechnet, soweit sie Nachteile der
 Wiederherstellung übersteigen.
 1
 
-9
-10
-11
-
-Vgl. Art. 822 Abs. 2 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
-sGS 873.1.
-sGS 873.1.
-
-15
-
-873.11
 2
 
 Berücksichtigt werden nur wirtschaftliche Vorteile.
@@ -925,6 +979,15 @@ Schutz von Gebäuden, übernimmt die Gebäudeversicherung die Kosten anteilsmäs
 Die Kosten von Abbrucharbeiten, die nicht unmittelbar durch ein Schadenereignis bedingt sind, werden nicht ersetzt.
 2
 
+13
+14
+
+16
+
+sGS 873.1.
+sGS 873.1.
+
+873.11
 Schadenermittlung
 Art. 62
 
@@ -962,14 +1025,11 @@ b) die Eröffnung eines Strafverfahrens.
 
 Staatsanwaltschaft und Gebäudeversicherung vereinbaren die Einzelheiten.*
 
-16
-
-873.11
 Art. 64
 
 Ausstand
 
-Die Ausstandspflicht richtet sich nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965.12
+Die Ausstandspflicht richtet sich nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965.15
 1
 
 2
@@ -993,6 +1053,13 @@ ist die Gebäudeversicherung unverzüglich zu benachrichtigen.*
 
 …*
 
+15
+
+sGS 951.1.
+
+17
+
+873.11
 Art. 66
 
 Sicherungsmassnahmen
@@ -1015,7 +1082,7 @@ Das Ergebnis der Schadenermittlung ist Grundlage für die Ausrichtung von Versic
 1
 
 Besteht in Brandfällen oder bei Explosionen begründeter Verdacht, Versicherte
-hätten den Schaden vorsätzlich oder grobfahrlässig herbeigeführt 13, wird die Anerkennungsverfügung bis zum Abschluss der Untersuchung nach Art. 45 des Gesetzes über die Gebäudeversicherung vom 26. Dezember 1960 14 nicht oder unter Vorbehalt erlassen.*
+hätten den Schaden vorsätzlich oder grobfahrlässig herbeigeführt 16, wird die Anerkennungsverfügung bis zum Abschluss der Untersuchung nach Art. 45 des Gesetzes über die Gebäudeversicherung vom 26. Dezember 1960 17 nicht oder unter Vorbehalt erlassen.*
 2
 
 Art. 68
@@ -1023,21 +1090,10 @@ Art. 68
 Auszahlung
 a) allgemein
 
-Entschädigungen über Fr. 5000.– werden ausbezahlt, wenn die Wiederherstellung
-für die Verwaltung feststeht oder wenn das Gebäude neu geschätzt worden ist.
+Entschädigungen über Fr. 5000.– werden ausbezahlt, wenn die Wiederherstellung für die Verwaltung feststeht oder wenn das Gebäude neu geschätzt worden
+ist.
 1
 
-12
-13
-14
-
-sGS 951.1.
-Art. 33 GVG, sGS 873.1.
-sGS 873.1.
-
-17
-
-873.11
 Nebenleistungen kann die Verwaltung vor der Gebäudewiederherstellung vergüten.
 2
 
@@ -1057,8 +1113,17 @@ Verfügung über die Versicherungsleistung rechtskräftig ist.
 
 Art. 70*
 
+16
+17
+
+18
+
 …
 
+Art. 33 GVG, sGS 873.1.
+sGS 873.1.
+
+873.11
 Art. 71
 
 d) Frist
@@ -1076,8 +1141,7 @@ Art. 72
 e) Verfahren
 
 Verkehrswertentschädigungen nach Art. 51 und Zusatzentschädigungen nach
-Art. 58 dieser Verordnung zahlt die Gebäudeversicherung über das Grundbuchamt
-aus.*
+Art. 58 dieser Verordnung zahlt die Gebäudeversicherung über das Grundbuchamt aus.*
 1
 
 2
@@ -1091,7 +1155,7 @@ Art. 73
 
 Aufhebung bisherigen Rechts
 
-Die Vollzugsverordnung zum Gesetz über die Gebäudeversicherung vom 28. Dezember 196015 wird aufgehoben.
+Die Vollzugsverordnung zum Gesetz über die Gebäudeversicherung vom 28. Dezember 196018 wird aufgehoben.
 1
 
 Art. 74*
@@ -1102,17 +1166,11 @@ Art. 75*
 
 …
 
-15
-
-18
-
-nGS 22–65 (sGS 873.11).
-
-873.11
 Art. 76
-1
 
 Vollzugsbeginn
+
+1
 
 Diese Verordnung wird ab 1. Januar 2002 angewendet.
 
@@ -1122,20 +1180,30 @@ Art. 77*
 
 Art. 78*
 
-Übergangsbestimmungen des III. Nachtrags vom 10. November 2015 16
+Übergangsbestimmungen des III. Nachtrags vom 10. November 2015 19
 a) vor Vollzugsbeginn eingetretene Schäden
 
 Für versicherte Schäden, die vor Vollzugsbeginn dieses Erlasses eingetreten sind,
-werden die Bestimmungen der Verordnung zum Gesetz über die Gebäudeversicherung vom 18. September 200117 über die Voraussetzungen und die Bemessung
+werden die Bestimmungen der Verordnung zum Gesetz über die Gebäudeversicherung vom 18. September 200120 über die Voraussetzungen und die Bemessung
 der Versicherungsleistungen sowie das Verfahren im Versicherungsfall in der Fassung vor der Änderung durch diesen Erlass angewendet.
 1
 
+18
+19
+20
+
+nGS 22–65 (sGS 873.11).
+nGS 2016-021.
+sGS 873.11.
+
+19
+
+873.11
 Art. 79*
 
-b) Gebäudebegrif
+b) Gebäudebegriff
 
-Aufgrund des geänderten Gebäudebegriffs nach Art. 10 dieses Erlasses neu versicherte Gebäude werden bei der nächsten Schätzung in den Versicherungsbestand
-aufgenommen. Es kann eine Neuschätzung verlangt werden.
+Aufgrund des geänderten Gebäudebegriffs nach Art. 10 dieses Erlasses neu versicherte Gebäude werden bei der nächsten Schätzung in den Versicherungsbestand aufgenommen. Es kann eine Neuschätzung verlangt werden.
 1
 
 Art. 80*
@@ -1154,8 +1222,8 @@ Gebäude mit einem Versicherungswert von weniger als Fr. 30 000.– bleiben bis
 zur nächsten Schätzung versichert. Es kann eine Neuschätzung verlangt werden.
 1
 
-Gebäude, die vor Vollzugsbeginn dieses Erlasses freiwillig versichert worden sind,
-bleiben versichert.
+Gebäude, die vor Vollzugsbeginn dieses Erlasses freiwillig versichert worden
+sind, bleiben versichert.
 2
 
 Art. 82*
@@ -1166,19 +1234,10 @@ Für das Jahr 2016 werden die für das Vorjahr geltenden Versicherungswerte unve
 und bilden die Basis für weitere Anpassungen nach Art. 27 dieses Erlasses.
 1
 
-16
-17
-
-nGS 2016-021.
-sGS 873.11.
-
-19
-
-873.11
 Art. 83*
 
-f) Verhältnismässigkeit und Zumutbarkeit von Schutzmassnahmen bei
-bestehenden Gebäuden
+f) Verhältnismässigkeit und Zumutbarkeit von Schutzmassnahmen
+bei bestehenden Gebäuden
 
 Bei Gebäuden, die bei Vollzugsbeginn dieses Erlasses bereits bestehen, kommt in
 Bezug auf die Verhältnismässigkeit und Zumutbarkeit von Massnahmen zur Verhütung von Elementarschäden im Sinn von Art. 32 dieses Erlasses ein weniger
@@ -1226,6 +1285,7 @@ Art. 18, Abs. 1
 Art. 18, Abs. 2
 Art. 19, Abs. 2, d)
 Art. 19, Abs. 2, e)
+Art. 20, Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -1263,6 +1323,7 @@ geändert
 aufgehoben
 geändert
 eingefügt
+geändert
 
 nGS-Fundstelle
 36–94
@@ -1379,12 +1440,15 @@ keine Angabe
 2016-021
 2016-021
 2016-021
+2016-021
 
 10.11.2015
 10.11.2015
 10.11.2015
 10.11.2015
+10.11.2015
 
+01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -1394,7 +1458,6 @@ keine Angabe
 
 873.11
 Bestimmung
-Art. 20, Abs. 1
 Art. 22, Abs. 1, b)
 Art. 22, Abs. 3
 Art. 23, Abs. 1
@@ -1435,6 +1498,8 @@ Art. 38, Abs. 3
 Art. 39
 Art. 41, Abs. 1
 Art. 41, Abs. 2
+Art. 41, Abs. 3
+Art. 42, Abs. 1
 
 22
 
@@ -1442,7 +1507,6 @@ Art. 41, Abs. 2
 geändert
 geändert
 geändert
-geändert
 eingefügt
 Artikeltitel geändert
 geändert
@@ -1478,11 +1542,12 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
+geändert
 geändert
 geändert
 
 nGS-Fundstelle
-2016-021
 2016-021
 2016-021
 2016-021
@@ -1495,7 +1560,6 @@ Erlassdatum
 10.11.2015
 10.11.2015
 10.11.2015
-10.11.2015
 
 Vollzugsbeginn
 01.01.2016
@@ -1503,7 +1567,6 @@ Vollzugsbeginn
 01.01.2016
 01.01.2016
 01.01.2016
-01.01.2016
 
 2016-021
 2016-021
@@ -1565,6 +1628,8 @@ Vollzugsbeginn
 2016-021
 2016-021
 2016-021
+2016-021
+2016-021
 
 10.11.2015
 10.11.2015
@@ -1590,7 +1655,11 @@ Vollzugsbeginn
 10.11.2015
 10.11.2015
 10.11.2015
+10.11.2015
+10.11.2015
 
+01.01.2016
+01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -1618,8 +1687,6 @@ Vollzugsbeginn
 
 873.11
 Bestimmung
-Art. 41, Abs. 3
-Art. 42, Abs. 1
 Art. 43, Abs. 1
 Art. 43, Abs. 2
 Art. 43bis
@@ -1637,6 +1704,7 @@ Art. 52, Abs. 2
 Art. 52, Abs. 2, a)
 Art. 52, Abs. 2, b)
 Art. 52, Abs. 3
+Art. 53bis
 Art. 54, Abs. 1
 Art. 54, Abs. 2
 Art. 55
@@ -1644,6 +1712,8 @@ Art. 55, Abs. 1
 Art. 55, Abs. 2
 Art. 55, Abs. 3
 Art. 55, Abs. 4
+Art. 55bis
+Art. 55ter
 Art. 58
 Art. 59, Abs. 1
 Art. 59, Abs. 2
@@ -1661,8 +1731,6 @@ Art. 63, Abs. 3
 Änderungstyp
 geändert
 geändert
-geändert
-geändert
 eingefügt
 aufgehoben
 geändert
@@ -1678,12 +1746,15 @@ geändert
 eingefügt
 eingefügt
 geändert
+eingefügt
 geändert
 aufgehoben
 Artikeltitel geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
 eingefügt
 aufgehoben
 geändert
@@ -1710,12 +1781,8 @@ nGS-Fundstelle
 2016-021
 2016-021
 2016-021
-2016-021
-2016-021
 
 Erlassdatum
-10.11.2015
-10.11.2015
 10.11.2015
 10.11.2015
 10.11.2015
@@ -1738,42 +1805,9 @@ Vollzugsbeginn
 01.01.2016
 01.01.2016
 01.01.2016
-01.01.2016
-01.01.2016
 
 2016-021
 2016-021
-2016-021
-2016-021
-2016-021
-2016-021
-2016-021
-2016-021
-2016-021
-2016-021
-
-10.11.2015
-10.11.2015
-10.11.2015
-10.11.2015
-10.11.2015
-10.11.2015
-10.11.2015
-10.11.2015
-10.11.2015
-10.11.2015
-
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-
 2016-021
 2016-021
 2016-021
@@ -1793,11 +1827,51 @@ Vollzugsbeginn
 10.11.2015
 10.11.2015
 10.11.2015
+10.11.2015
+10.11.2015
 
 01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2017
+01.01.2016
+01.01.2016
+01.01.2016
+
+2016-021
+2016-021
+2016-021
+2016-021
+2016-021
+2016-021
+2016-021
+2016-021
+2016-021
+2016-021
+2016-021
+
+10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
+
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2017
+01.01.2017
 01.01.2016
 01.01.2016
 01.01.2016
@@ -1959,6 +2033,7 @@ Artikeltitel geändert
 geändert
 aufgehoben
 Artikeltitel geändert
+geändert
 
 nGS-Fundstelle
 36–94
@@ -2032,8 +2107,15 @@ Art. 4, Abs. 1
 Art. 5
 Art. 6
 
+10.11.2015
+
+01.01.2016
+
+Art. 6, Abs. 1
+
 24
 
+2016-021
 2016-021
 2016-021
 2016-021
@@ -2044,7 +2126,6 @@ Art. 6
 
 873.11
 Erlassdatum
-10.11.2015
 10.11.2015
 10.11.2015
 10.11.2015
@@ -2069,10 +2150,8 @@ Vollzugsbeginn
 01.01.2016
 01.01.2016
 01.01.2016
-01.01.2016
 
 Bestimmung
-Art. 6, Abs. 1
 Art. 7
 Art. 9bis
 Art. 10, Abs. 1
@@ -2171,15 +2250,20 @@ Art. 32
 
 10.11.2015
 10.11.2015
+10.11.2015
+10.11.2015
 
+01.01.2016
+01.01.2016
 01.01.2016
 01.01.2016
 
 Art. 32, Abs. 1
 Art. 32, Abs. 1, a)
+Art. 32, Abs. 1, b)
+Art. 32, Abs. 1, c)
 
 Änderungstyp
-geändert
 aufgehoben
 eingefügt
 geändert
@@ -2217,9 +2301,12 @@ geändert
 eingefügt
 Artikeltitel geändert
 geändert
+eingefügt
+eingefügt
 eingefügt
 
 nGS-Fundstelle
+2016-021
 2016-021
 2016-021
 2016-021
@@ -2296,8 +2383,6 @@ Erlassdatum
 10.11.2015
 10.11.2015
 10.11.2015
-10.11.2015
-10.11.2015
 
 Vollzugsbeginn
 01.01.2016
@@ -2332,12 +2417,8 @@ Vollzugsbeginn
 01.01.2016
 01.01.2016
 01.01.2016
-01.01.2016
-01.01.2016
 
 Bestimmung
-Art. 32, Abs. 1, b)
-Art. 32, Abs. 1, c)
 Art. 32, Abs. 2
 Art. 32, Abs. 3
 Art. 32bis
@@ -2379,6 +2460,8 @@ Art. 51
 10.11.2015
 10.11.2015
 10.11.2015
+10.11.2015
+10.11.2015
 
 01.01.2016
 01.01.2016
@@ -2386,6 +2469,8 @@ Art. 51
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2016
+01.01.2017
 01.01.2016
 01.01.2016
 
@@ -2396,13 +2481,13 @@ Art. 52, Abs. 2
 Art. 52, Abs. 2, a)
 Art. 52, Abs. 2, b)
 Art. 52, Abs. 3
+Art. 53bis
 Art. 54, Abs. 1
+Art. 54, Abs. 2
 
 26
 
 Änderungstyp
-eingefügt
-eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -2442,7 +2527,9 @@ geändert
 eingefügt
 eingefügt
 geändert
+eingefügt
 geändert
+aufgehoben
 
 nGS-Fundstelle
 2016-021
@@ -2489,30 +2576,28 @@ nGS-Fundstelle
 2016-021
 
 873.11
-Erlassdatum Vollzugsbeginn
+Erlassdatum Vollzugsbeginn Bestimmung
 10.11.2015
 01.01.2016
-10.11.2015
-01.01.2016
-
-Bestimmung
-Art. 54, Abs. 2
 Art. 55
+10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
 
-10.11.2015
-10.11.2015
-10.11.2015
-10.11.2015
-10.11.2015
-10.11.2015
-10.11.2015
-10.11.2015
-10.11.2015
-
 01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2017
+01.01.2017
 01.01.2016
 01.01.2016
 01.01.2016
@@ -2523,6 +2608,8 @@ Art. 55, Abs. 1
 Art. 55, Abs. 2
 Art. 55, Abs. 3
 Art. 55, Abs. 4
+Art. 55bis
+Art. 55ter
 Art. 58
 Art. 59, Abs. 1
 Art. 59, Abs. 2
@@ -2614,11 +2701,12 @@ Art. 82
 Art. 83
 
 Änderungstyp
-aufgehoben
 Artikeltitel geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
 eingefügt
 aufgehoben
 geändert
@@ -2653,6 +2741,7 @@ eingefügt
 eingefügt
 
 nGS-Fundstelle
+2016-021
 2016-021
 2016-021
 2016-021
