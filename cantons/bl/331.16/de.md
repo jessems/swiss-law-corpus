@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "331.16"
 title: "Verordnung zur Quellensteuer"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/9904/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/9905/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2744"
 format: "pdf"
 ---
@@ -15,14 +15,13 @@ format: "pdf"
 
 Verordnung
 zur Quellensteuer
-Vom 6. September 1994 (Stand 1. Januar 2015)
-
+Vom 6. September 1994 (Stand 1. Januar 2017)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf die §§ 68a-s des Gesetzes vom 7. Februar 19741) über die Staatsund Gemeindesteuern (Steuergesetz), *
 beschliesst:
 
-1 Natürliche Personen mit steuerrechtlichem Wohnsitz oder Aufenthalt
-in der Schweiz
+1 Natürliche Personen mit steuerrechtlichem Wohnsitz oder Aufenthalt in
+der Schweiz
 § 1
 Steuertarife für Arbeitnehmerinnen und Arbeitnehmer *
 1
@@ -103,12 +102,10 @@ GS 31.699
 
 331.16
 
-2
-
 Nach dem entsprechenden Tarif gemäss § 1 Absatz 1 werden an der Quelle
 besteuert:
 a.
-Kapitalabfindungen für wiederkehrende Leistungen unter Berücksichtigung der Erwerbseinkünfte zu dem Steuersatz, der sich ergäbe, wenn anstelle der einmaligen Leistung eine entsprechende jährliche Leistung ausbezahlt würde;
+Kapitalabfindungen für wiederkehrende Leistungen unter Berücksichtigung der Erwerbseinkünfte zu dem Steuersatz, der sich ergäbe, wenn an stelle der einmaligen Leistung eine entsprechende jährliche Leistung ausbezahlt würde;
 b.
 Taggelder und übrige Ersatzeinkünfte, welche der Arbeitgeber ausbezahlt, zusammen mit den Arbeitseinkünften;
 c.
@@ -118,6 +115,8 @@ Versicherten ausrichtet, unter Vorbehalt von Absatz 3.
 Zum Satz von 9% der Bruttoleistungen werden Taggelder und übrige
 Ersatzeinkünfte an der Quelle besteuert, welche der Versicherer nicht nach
 Massgabe des versicherten Verdienstes ausrichtet oder die neben ein allfälliges Erwerbseinkommen treten können. *
+2
+
 § 3
 Nachträgliche ordentliche Veranlagung
 1
@@ -141,7 +140,7 @@ Die Scheidung sowie die tatsächliche oder rechtliche Trennung von einem
 Ehepartner mit Schweizer Bürgerrecht oder Niederlassungsbewilligung löst für
 eine ausländische Arbeitnehmerin oder einen ausländischen Arbeitnehmer
 ohne Niederlassungsbewilligung ab Beginn des folgenden Monats wieder die
-Besteuerung an der Quelle aus. Die gleiche Folge haben die gerichtliche Auflösung sowie die tatsächliche oder rechtliche Trennung bei eingetragener Partnerschaft. *
+Besteuerung an der Quelle aus. Die gleiche Folge haben die gerichtliche Auflö sung sowie die tatsächliche oder rechtliche Trennung bei eingetragener Partnerschaft. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 31.699
@@ -154,7 +153,7 @@ GS 31.699
 Ordentliche Veranlagung bei Vergütungen aus dem Ausland
 1
 Erhält der Steuerpflichtige die Vergütungen von einem Leistungsschuldner im
-Ausland und werden diese nicht von einer Betriebsstätte oder einer festen Einrichtung in der Schweiz getragen, so wird er im ordentlichen Verfahren veranlagt.
+Ausland und werden diese nicht von einer Betriebsstätte oder einer festen Einrichtung in der Schweiz getragen, so wird er im ordentlichen Verfahren veran lagt.
 § 6
 Nebenerwerb
 1
@@ -182,7 +181,8 @@ Bereich Quellensteuer, zu richten.
 oder Aufenthalt in der Schweiz
 § 8
 
-Künstlerinnen, Künstler, Sportlerinnen, Sportler, Referentinnen und Referenten
+Künstlerinnen, Künstler, Sportlerinnen, Sportler, Referentinnen
+und Referenten
 1
 Als Gewinnungskosten gelten die für die Erzielung der Einkünfte erforderlichen Auslagen, die mit der Veranstaltung in direktem Zusammenhang stehen
 und vom Quellensteuerpflichtigen selber getragen werden.
@@ -193,8 +193,6 @@ GS 31.699
 5
 
 331.16
-
-2
 
 Für den Abzug der Gewinnungskosten ist eine Pauschale von 20% der Bruttoeinkünfte zulässig. Der Nachweis höherer Kosten bleibt vorbehalten.
 3
@@ -214,6 +212,8 @@ aufgeteilt auf die Auftritts- und Probetage. *
 5
 Ist bei Gruppen der Anteil des einzelnen Mitgliedes nicht bekannt oder schwer
 zu ermitteln, wird für die Satzbestimmung das durchschnittliche Tageseinkommen pro Kopf berechnet.
+2
+
 § 9
 
 Im Ausland wohnhafte Empfängerinnen und Empfänger von
@@ -239,8 +239,8 @@ Im Ausland wohnhafte Empfängerinnen und Empfänger von
 Kapitalleistungen
 1
 Kapitalleistungen gemäss § 9 inklusive gleichartige Kapitalabfindungen des
-Arbeitgebers mit Vorsorgecharakter sowie Kapitalleistungen aus öffentlich-rechtlichem Arbeitsverhältnis im Sinne von § 68o des Steuergesetzes unterliegen ungeachtet staatsvertraglicher Regelungen immer einem Steuerabzug
-an der Quelle. Die Quellensteuer auf dem Bruttobetrag der Kapitalleistung (abgerundet auf die nächsten 1'000 Fr.) beträgt: *
+Arbeitgebers mit Vorsorgecharakter sowie Kapitalleistungen aus öffentlichrechtlichem Arbeitsverhältnis im Sinne von § 68o des Steuergesetzes unterliegen ungeachtet staatsvertraglicher Regelungen immer einem Steuerabzug an
+der Quelle. Die Quellensteuer auf dem Bruttobetrag der Kapitalleistung (abgerundet auf die nächsten 1'000 Fr.) beträgt: *
 a.
 für die ersten 400'000 Fr.: 3.2%
 b.
@@ -267,10 +267,19 @@ dem Antrag eine Bestätigung der zuständigen Steuerbehörde des anspruchsberech
 Arbeitnehmerinnen und Arbeiter bei internationalen Transporten
 1
 Im Ausland wohnhafte Arbeitnehmerinnen und Arbeiternehmer, die für die
-Arbeit im internationalen Verkehr an Bord eines Schiffes oder eines Luftfahrzeuges oder bei einem Transport auf der Strasse Lohn oder andere Vergütungen von einem Arbeitgeber mit Sitz oder Betriebsstätte im Kanton erhalten,
+Arbeit im internationalen Verkehr an Bord eines Schiffes oder eines Luftfahr zeuges oder bei einem Transport auf der Strasse Lohn oder andere Vergütungen von einem Arbeitgeber mit Sitz oder Betriebsstätte im Kanton erhalten,
 sind hierfür quellensteuerpflichtig. *
 2
 Besitzen diese Arbeitnehmerinnen und Arbeiternehmer eine 120-Tage-Bewilligung, so sind sie für die in diesem Zeitraum erhaltenen Vergütungen quellensteuerpflichtig.
+§ 12bis * Empfänger von Mitarbeiterbeteiligungen
+1
+Personen, die im Zeitpunkt des Zuflusses von geldwerten Vorteilen aus gesperrten Mitarbeiteroptionen im Ausland wohnhaft sind, werden für den geldwerten Vorteil anteilsmässig steuerpflichtig.
+2
+Die Steuer auf den geldwerten Vorteilen beträgt:
+a.
+14% für die Staatssteuer;
+b.
+7% für die Gemeindesteuer.
 
 3 Gemeinsame Bestimmungen
 § 13
@@ -284,22 +293,22 @@ b.
 300 Fr. im Kalenderjahr:: bei Verwaltungsrätinnen und Verwaltungsräten
 c.
 300 Fr. im Kalenderjahr: bei Hypothekargläubigerinnen und Hypothekargläubigern
+* Änderungstabellen am Schluss des Erlasses
+
+GS 31.699
+
+331.16
+
+7
 d.
+
 1000 Fr. im Kalenderjahr:: bei Renten
+
 § 14 *
 Bezugsprovision
 1
 Der Schuldner der steuerbaren Leistung erhält für seine Mitwirkung bei der
 Steuererhebung eine Entschädigung von 2% des abgezogenen Steuerbetrages. *
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 31.699
-
-7
-
-331.16
-
 § 14a * Meldepflicht der Arbeitgeber
 1
 Arbeitgeber haben die Beschäftigung von Personen, die nach § 68a oder
@@ -331,10 +340,6 @@ Fälligkeit der Steuer
 Die an der Quelle erhobene Steuer ist im Zeitpunkt der Auszahlung, Überweisung, Gutschrift oder Verrechnung der steuerbaren Leistung fällig. Die Steuer
 ist ungeachtet allfälliger Einwände (§ 121b des Steuergesetzes) oder Lohnpfändungen zu erheben und mit der kantonalen Steuerverwaltung in der Regel
 vierteljährlich abzurechnen.
-2
-Für verspätet eingereichte Abrechnungen durch den Schuldner der steuerbaren Leistung wird mit der Rechnungsstellung durch die kantonale Steuerverwaltung ein Verzugszins für die verspätete Anzahl Tage erhoben.
-3
-Für verspätet entrichtete Steuern werden Verzugszinsen erhoben. Der Zinsenlauf beginnt 30 Tage nach Ablauf der Rechnungsstellung durch die kantonale Steuerverwaltung.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -343,6 +348,11 @@ GS 31.699
 8
 
 331.16
+
+Für verspätet eingereichte Abrechnungen durch den Schuldner der steuerbaren Leistung wird mit der Rechnungsstellung durch die kantonale Steuerverwaltung ein Verzugszins für die verspätete Anzahl Tage erhoben.
+3
+Für verspätet entrichtete Steuern werden Verzugszinsen erhoben. Der Zinsenlauf beginnt 30 Tage nach Ablauf der Rechnungsstellung durch die kantonale Steuerverwaltung.
+2
 
 § 17 *
 Rückerstattung
@@ -610,6 +620,16 @@ geändert
 
 GS 2014.085
 
+06.12.2016
+
+01.01.2017
+
+§ 12bis
+
+eingefügt
+
+GS 2016.068
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 31.699
@@ -808,6 +828,16 @@ GS 38.341
 geändert
 
 GS 36.790
+
+§ 12bis
+
+06.12.2016
+
+01.01.2017
+
+eingefügt
+
+GS 2016.068
 
 § 14
 
