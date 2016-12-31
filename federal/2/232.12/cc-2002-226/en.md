@@ -4,8 +4,8 @@ sr: "232.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/226"
 title: "Bundesgesetz vom 5. Oktober 2001 über den Schutz von Design (Designgesetz, DesG)"
 lang: "en"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/226/20110701/en/pdf-a/fedlex-data-admin-ch-eli-cc-2002-226-20110701-en-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/226/20170101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2002-226-20170101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,18 +15,16 @@ provided for information purposes only and has no legal force.
 
 Federal Act on the Protection of Designs
 (Designs Act, DesA)
-of 5 October 2001 (Status as of 1 July 2011)
-
-Please note: this translation does not yet include the amendments of 01.01.2017
+of 5 October 2001 (Status as of 1 January 2017)
 
 The Federal Assembly of the Swiss Confederation,
-on the basis of Articles 122 and 123 of the Federal Constitution1, and having
-considered the Federal Council Dispatch dated 16 February 20002,
+on the basis of Article 122 of the Federal Constitution1,2
+and having considered the Federal Council Dispatch dated 16 February 20003,
 decrees:
 
-Chapter 1: General Provisions
-Section 1: Subject-Matter of Protection and Requirements for
-Protection
+Chapter 1 General Provisions
+Section 1
+Subject-Matter of Protection and Requirements for Protection
 Art. 1
 
 Subject-matter of protection
@@ -51,11 +49,13 @@ Non-prejudicial disclosure
 
 The disclosure of a design may not be invoked against the holder of the right (right
 holder) during the 12 months preceding the filing date or priority date if:
-
 AS 2002 1456
 1
 SR 101
 2
+Amended by Annex No 5 of the Federal Act of 21 June 2013, in force since 1 Jan. 2017
+(AS 2015 3631; BBl 2009 8533).
+3
 BBl 2000 2729
 
 1
@@ -99,7 +99,10 @@ e.
 
 the design is contrary to public policy or morality.
 
-Section 2: Validity of the Design Right
+Section 2
+
+Validity of the Design Right
+
 Art. 5
 
 Establishment of a design right and term of protection
@@ -124,7 +127,10 @@ son whose right is based on other legal grounds is entitled to file the design.
 
 design jointly unless otherwise agreed.
 
-Section 3: Scope of Protection and Effects
+Section 3
+
+Scope of Protection and Effects
+
 Art. 8
 
 Scope of protection
@@ -148,7 +154,7 @@ the design for commercial purposes. Use includes, in particular, manufacturing,
 storing, offering, placing on the market, importing, exporting and carrying in transit,
 as well as possession for any of these purposes.
 1bis The right holder may prohibit the import, export and transit of commercially
-manufactured goods even if this is for private purposes.3
+manufactured goods even if this is for private purposes.4
 2 The right holder may also prohibit third parties from participating in, encouraging
 
 or facilitating such unlawful use.
@@ -196,7 +202,7 @@ request for further processing (Art. 31) was filed.
 3 Any person claiming a right of parallel use must pay the right holder appropriate
 compensation from the date on which the design right is revived.
 
-3
+4
 
 Inserted by Annex No 4 of the Federal Act of 22 June 2007, in force since 1 July 2008
 (AS 2008 2551; BBl 2006 1).
@@ -254,13 +260,16 @@ Compulsory enforcement
 
 A design right can be subject to compulsory enforcement.
 
-Section 4: Representation
-Art. 184
+Section 4
+
+Representation
+
+Art. 185
 Any person who is party to an administrative procedure under this Act but is not
 domiciled or does not have a registered office in Switzerland must designate an
 address for service in Switzerland.
 
-4
+5
 
 4
 
@@ -271,15 +280,19 @@ Amended by Annex No 2 of the Patent Attorney Act of 20 March 2009, in force sinc
 
 Designs Act
 
-Chapter 2: Filing and Registration
-Section 1: Filing
+Chapter 2
+Section 1
+
+Filing and Registration
+Filing
+
 Art. 19
 
 General requirements
 
 1 A design is considered to have been filed once an application for registration has
 
-been submitted to the Swiss Federal Institute of Intellectual Property (IPI)5. The
+been submitted to the Swiss Federal Institute of Intellectual Property (IPI)6. The
 application must contain:
 a.
 
@@ -308,7 +321,7 @@ Multiple applications
 
 1 Designs that belong to the same product class under the Locarno Agreement of 8
 
-October 19686 Establishing an International Classification for Industrial Designs
+October 19687 Establishing an International Classification for Industrial Designs
 may be filed as a multiple application.
 2 The Federal Council may limit the size and weight of multiple applications.
 
@@ -319,13 +332,12 @@ Effect of filing
 Filing creates a presumption of novelty and individual character as well as of the
 entitlement to file it.
 
-5
-
 6
 
-The name of the administrative unit has been modified in application of Art. 16 para. 3 of
-the Publications Ordinance of 17 Nov. 2004 (SR 170.512.1). This amendment has been
-applied throughout the text.
+7
+
+Name in accordance with Annex No 5 of the Federal Act of 21 June 2013, in force since
+1 Jan. 2017 (AS 2015 3631; BBl 2009 8533). This modification has been made throughout the text.
 SR 0.232.121.3
 
 5
@@ -334,14 +346,17 @@ SR 0.232.121.3
 
 Industrial property
 
-Section 2: Priority
+Section 2
+
+Priority
+
 Art. 22
 
 Requirements and effects of priority
 
 1 If a design is duly filed first in another Member State of the Paris Convention for
 
-the Protection of Industrial Property of 20 March 18837, or with effect in such a
+the Protection of Industrial Property of 20 March 18838, or with effect in such a
 Member State, the applicant or successor in title may claim the date of first filing for
 the filing of the same design in Switzerland, provided the filing in Switzerland takes
 place within six months of the date of first filing.
@@ -361,9 +376,9 @@ IPI. The IPI may request the submission of a priority document.
 laid down by the Federal Council are not observed.
 3 Registration of priority is merely a presumption in favour of the right holder.
 
-Section 3:
-Registration and Renewal of Protection; Electronic Administrative
-Communication8
+Section 3
+Registration and Renewal of Protection;
+Electronic Administrative Communication9
 Art. 24
 
 Registration
@@ -383,8 +398,8 @@ design shall also be entered in the Register. The Federal Council may provide fo
 registration of further particulars such as disposal restrictions ordered by the courts
 or compulsory enforcement authorities.
 
-7
 8
+9
 
 6
 
@@ -419,7 +434,7 @@ tion at any time.
 
 Secrecy will be maintained indefinitely if the application is withdrawn before the
 expiry of the deferment period.
-Art. 26a9
+Art. 26a10
 
 Electronic administrative communication
 
@@ -453,7 +468,7 @@ Art. 28
 Cancellation of the registration
 
 The IPI shall cancel a registration in whole or in part if:
-9
+10
 
 Inserted by Annex No 5 of the Federal Act of 19 Dec. 2003 on Electronic Signatures, in
 force since 1 Jan. 2005 (AS 2004 5085; BBl 2001 5679).
@@ -490,23 +505,30 @@ International filing of an application
 
 Any person who designates Switzerland in an international filing of an industrial
 design will thereby obtain the protection of this Act as if the filing had taken place in
-Switzerland. Where the provisions of the Hague Agreement of 6 November 192510
+Switzerland. Where the provisions of the Hague Agreement of 6 November 192511
 Concerning the International Deposit of Industrial Designs are more favourable than
 the provisions of this Act for the proprietor of the international filing, the provisions
 of the Agreement will take precedence.
 
-Section 4: Fees
+Section 4
+
+Fees
+
 Art. 30
 The amount of the fees to be paid under this Act and its ordinance as well as the
 terms of payment are governed by the Fee Regulations of 28 April 1997 of the Swiss
-Federal Institute of Intellectual Property11 (IGE-GebO).
+Federal Institute of Intellectual Property12 (IGE-GebO).
 
-Chapter 3: Legal Remedies
-Section 1: Further Processing for Missed Time Limits
+Chapter 3
+Section 1
+
+Legal Remedies
+Further Processing for Missed Time Limits
+
 Art. 31
 1 If the applicant or the right holder fails to observe a time limit required by the IPI,
 
-he may file a request with the latter for further processing.12
+he may file a request with the latter for further processing.13
 2 The request must be filed within two months of receiving notice of the expiry of
 
 the time limit, and at the latest within six months of expiry of the said time limit.
@@ -518,9 +540,9 @@ which would have resulted from carrying out the act within the time limit.
 4 Further processing is excluded in the case of failure to observe the time limits:
 
 a.
-10
 11
 12
+13
 
 8
 
@@ -538,10 +560,16 @@ b.
 
 for claiming priority.
 
-Section 2:
-Art. 3213
+Section 2
 
-Section 3: Protection under Civil Law
+…
+
+Art. 3214
+
+Section 3
+
+Protection under Civil Law
+
 Art. 33
 
 Action for a declaratory judgment
@@ -585,15 +613,15 @@ to require the defendant to provide information on the origin and extent of
 unlawfully manufactured items in his possession and to name the recipients
 and disclose the extent of any distribution to commercial customers.
 
-2 Actions brought under the Code of Obligations14 for damages, satisfaction and
+2 Actions brought under the Code of Obligations15 for damages, satisfaction and
 handing over of profits in accordance with the provisions concerning agency without
 authority remain reserved.
 
 3 An action for performance may be instituted only after the design has been entered
 
 in the Register. Claims for damages may be made retroactively from the time at
-13
 14
+15
 
 Repealed by Annex No 22 of the Federal Administrative Court Act of 17 June 2005, with
 effect from 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
@@ -616,10 +644,10 @@ Art. 36
 
 Forfeiture in civil proceedings
 
-The court may order the forfeiture and sale or destruction15 of the unlawfully manufactured items or equipment, devices and other means that primarily serve their
+The court may order the forfeiture and sale or destruction16 of the unlawfully manufactured items or equipment, devices and other means that primarily serve their
 manufacture.
-Art. 3716
-Art. 3817
+Art. 3717
+Art. 3818
 
 Preliminary measures
 
@@ -648,17 +676,17 @@ Publication of the judgment
 The court may order, at the request of the successful party, that the judgement be
 published at the expense of the other party. The court determines the form and extent
 of publication.
-Art. 4018
+Art. 4019
 
 Notification of judgments
 
 The courts shall provide the IPI with full official copies of the final judgments free
 of charge.
 
-15
 16
 17
 18
+19
 
 10
 
@@ -674,11 +702,14 @@ Amended by Annex No 4 of the Federal Act of 22 June 2007, in force since 1 July 
 
 Designs Act
 
-Section 4: Protection under Criminal Law
+Section 4
+
+Protection under Criminal Law
+
 Art. 41
 Infringement of a design right
 1 On complaint from the right holder, any person who wilfully infringes the design
-right of another is liable to a custodial sentence not exceeding one year or a monetary penalty if he:19
+right of another is liable to a custodial sentence not exceeding one year or a monetary penalty if he:20
 a.
 
 unlawfully uses the design;
@@ -695,9 +726,9 @@ the recipients and disclose the extent of any distribution to commercial custome
 
 2 If the offender acts for commercial gain, he shall be prosecuted ex officio. The
 penalty is a custodial sentence not exceeding five years or a monetary penalty. The
-custodial sentence shall be combined with a monetary penalty.20
+custodial sentence shall be combined with a monetary penalty.21
 
-Art. 41a21
+Art. 41a22
 
 Non-punishable acts
 
@@ -706,7 +737,7 @@ Art. 42
 
 Offences committed within a business
 
-Articles 6 and 7 of the Federal Act of 22 March 197422 on Administrative Criminal
+Articles 6 and 7 of the Federal Act of 22 March 197423 on Administrative Criminal
 Law apply to offences committed within a business by subordinates, agents or
 representatives.
 Art. 43
@@ -721,10 +752,10 @@ right is invalid or has not been infringed, the court may set an appropriate tim
 for him to assert his claims in civil proceedings.
 3 The limitation period for prosecution is suspended during the stay of proceedings.
 
-19
 20
 21
 22
+23
 
 Amended by Annex No 4 of the Federal Act of 22 June 2007, in force since 1 July. 2008
 (AS 2008 2551; BBl 2006 1).
@@ -750,14 +781,18 @@ Prosecution
 
 Prosecution is the responsibility of the cantons.
 
-Section 5: Assistance provided by the Customs Administration
+Section 5
+
+Assistance provided by the Customs Administration
+
 Art. 46
 
-Notification of suspicious goods23
+Notification of suspicious goods24
 
 1 The Customs Administration is authorised to notify the right holder of a filed
 
-design if there is any suspicion of the imminent import, export or transit of unlawfully manufactured items.24
+design if there is any suspicion that unlawfully manufactured items may imminently
+be brought into or taken out of Swiss customs territory.25
 2 In such cases, the Customs Administration is authorised to withhold the items for
 
 three working days in order that the right holder may file an application under Article 47.
@@ -767,8 +802,8 @@ Application for assistance
 
 1 If the right holder or a licensee of a filed design entitled to initiate proceedings has
 
-clear indications of the imminent import, export or transit of unlawfully manufactured items, he may request the Customs Administration in writing to refuse the
-release of the items.25
+clear indications that unlawfully manufactured items may imminently be brought
+into or taken out of Swiss customs territory, he may request the Customs Administration in writing to refuse the release of the items.26
 2 The person filing the application (the applicant) must provide all relevant infor-
 
 mation available to him that is necessary for the Customs Administration’s decision;
@@ -782,10 +817,9 @@ Withholding of items
 
 1 If the Customs Administration, based on an application under Article 47 para-
 
-graph 1, has reasonable grounds to suspect that certain items intended for import,
-export or transit have been unlawfully manufactured, then it shall notify both the
-applicant and the declarant, holder or owner of the items accordingly.26
-23
+graph 1, has reasonable grounds to suspect that certain items intended to be brought
+into or taken out of Swiss customs territory have been unlawfully manufactured,
+
 24
 25
 26
@@ -794,24 +828,24 @@ applicant and the declarant, holder or owner of the items accordingly.26
 
 Amended by Annex No 4 of the Federal Act of 22 June 2007, in force since 1 July 2008
 (AS 2008 2551; BBl 2006 1).
-Amended by Annex No 4 of the Federal Act of 22 June 2007, in force since 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-(Amended by Annex No 4 of the Federal Act of 22 June 2007, in force since 1 July. 2008
-(AS 2008 255; BBl 2006 1).
-Amended by Annex No 4 of the Federal Act of 22 June 2007, in force since 1 July 2008
-(AS 2008 2551; BBl 2006 1).
+Amended by Annex No 5 of the Federal Act of 21 June 2013, in force since 1 Jan. 2017
+(AS 2015 3631; BBl 2009 8533).
+Amended by Annex No 5 of the Federal Act of 21 June 2013, in force since 1 Jan. 2017
+(AS 2015 3631; BBl 2009 8533).
 
 232.12
 
 Designs Act
 
+then it shall notify both the applicant and the declarant, holder or owner of the items
+accordingly.27
 2 The Customs Administration shall withhold the items in question for a maximum
 of ten working days from the time of notification pursuant to paragraph 1, so that the
 applicant may obtain preliminary measures.
 3 Where justified by circumstances, the Customs Administration may withhold the
 
 items in question for a maximum of ten additional working days.
-Art. 48a27
+Art. 48a28
 
 Samples
 
@@ -824,7 +858,7 @@ permit the applicant to inspect the items being withheld.
 
 able. If samples are retained by the applicant, they are subject to the provisions of
 customs legislation.
-Art. 48b28
+Art. 48b29
 
 Safeguarding of manufacturing and trade secrets
 
@@ -839,7 +873,7 @@ to safeguard his manufacturing or trade secrets.
 3 The Customs Administration may refuse to hand over samples on reasoned request
 
 from the declarant, holder or owner.
-Art. 48c29
+Art. 48c30
 
 Application for destruction of the items
 
@@ -852,14 +886,14 @@ submit a written request to the Customs Administration to destroy the items.
 
 the declarant, holder or owner of the items accordingly as part of the notification
 made under Article 48 paragraph 1.
-3 The application for destruction does not result in an extension to the time limits for
-
-obtaining preliminary measures under Article 48 paragraphs 2 and 3.
 
 27
 28
 29
+30
 
+Amended by Annex No 5 of the Federal Act of 21 June 2013, in force since 1 Jan. 2017
+(AS 2015 3631; BBl 2009 8533).
 Inserted by Annex No 4 of the Federal Act of 22 June 2007, in force since 1 July 2008
 (AS 2008 2551; BBl 2006 1).
 Inserted by Annex No 4 of the Federal Act of 22 June 2007, in force since 1 July 2008
@@ -870,9 +904,13 @@ Inserted by Annex No 4 of the Federal Act of 22 June 2007, in force since 1 July
 13
 
 232.12
-Art. 48d30
 
 Industrial property
+
+3 The application for destruction does not result in an extension to the time limits for
+
+obtaining preliminary measures under Article 48 paragraphs 2 and 3.
+Art. 48d31
 
 Consent
 
@@ -880,12 +918,12 @@ Consent
 2 Consent is deemed to be given if the declarant, holder or owner does not expressly
 object to the destruction within the time limits under Article 48 paragraphs 2 and 3.
 
-Art. 48e31
+Art. 48e32
 
 Evidence
 
 Before the destruction of the items, the Customs Administration shall remove samples and hold them in safekeeping as evidence in any actions for damages.
-Art. 48f32
+Art. 48f33
 
 Damages
 
@@ -896,7 +934,7 @@ liable for the resultant loss.
 
 tion, no claims for damages may be made against the applicant if the destruction
 later proves to be unjustified.
-Art. 48g33
+Art. 48g34
 
 Costs
 
@@ -905,7 +943,7 @@ Costs
 
 cle 48e are decided by the court in connection with the assessment of claims for
 damages in accordance with Article 48f paragraph 1.
-Art. 4934
+Art. 4935
 
 Accountability statement and damages
 
@@ -915,15 +953,12 @@ curred, the Customs Administration may make withholding of the items dependent
 on the applicant providing them with an accountability statement. As an alternative
 to this statement and where justified by circumstances, the Customs Administration
 may request the applicant to provide appropriate security.
-2 The applicant is liable for any losses incurred from withholding the items and from
 
-collecting the samples if preliminary measures are not ordered or prove to be unfounded.
-
-30
 31
 32
 33
 34
+35
 
 14
 
@@ -942,7 +977,14 @@ Amended by Annex No 4 of the Federal Act of 22 June 2007, in force since 1 July 
 
 Designs Act
 
-Chapter 4: Final Provisions
+2 The applicant is liable for any losses incurred from withholding the items and from
+
+collecting the samples if preliminary measures are not ordered or prove to be unfounded.
+
+Chapter 4
+
+Final Provisions
+
 Art. 50
 
 Implementation
@@ -977,9 +1019,9 @@ Referendum and commencement
 1 This Act is subject to an optional referendum.
 2 The Federal Council shall determine the commencement date.
 
-Commencement date: 1 July 200235
+Commencement date: 1 July 200236
 
-35
+36
 
 Federal Council Decree of 8 March 2002
 
@@ -994,13 +1036,13 @@ Annex
 
 Repeal and Amendment of Current Law
 I
-The Federal Act of 30 March 190036 on Industrial Designs is repealed.
+The Federal Act of 30 March 190037 on Industrial Designs is repealed.
 II
 The following federal acts are amended as follows:
-…37
+…38
 
-36
 37
+38
 
 16
 
