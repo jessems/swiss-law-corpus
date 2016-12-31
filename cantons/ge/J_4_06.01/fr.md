@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 06.01"
 title: "Règlement d'exécution de la loi sur le revenu déterminant unifié"
 lang: "fr"
-version: "2014-09-06"
-source: "https://www.lexfind.ch/tolv/178940/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/178941/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31753"
 format: "pdf"
 ---
@@ -28,7 +28,7 @@ Art. 1 Institutions admises à utiliser le revenu déterminant unifié
 Les institutions admises à utiliser le revenu déterminant unifié pour le calcul de leurs prestations tarifaires, de leurs émoluments ou pour l’application de tarifs, au sens des articles 2,
 alinéas 2 et 3, et 12, lettre c, de la loi, sont les suivantes :
 a) Institution de maintien, d'aide et de soins à domicile (IMAD) : application de tarifs;
-b) service des loisirs éducatifs : application de tarifs;
+b) service des loisirs : application de tarifs; (1)
 c) service dentaire scolaire : application de tarifs;
 d) service de protection des mineurs : application de tarifs;
 e) service cantonal des naturalisations : calcul des émoluments;
@@ -263,10 +263,17 @@ J 4 06.01
 
 R d’exécution de la loi sur le revenu déterminant unifié
 
-Modification : néant
-
 Date d'adoption
-27.08.2014
 
 Entrée en vigueur
+
+27.08.2014
+
 06.09.2014
+
+16.11.2016
+
+01.01.2017
+
+Modification :
+1. n.t. : 1/b
