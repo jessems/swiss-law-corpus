@@ -3,471 +3,222 @@ jurisdiction: "AR"
 number: "833.141"
 title: "Verordnung zum Gesetz über die Einführung des Bundesgesetzes über die Krankenversicherung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/9415/de"
+version: "2017-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/833.141/versions/1167/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2620"
-format: "pdf"
+format: "lexwork"
 ---
 
 833.141
 
-Verordnung
-zum Gesetz über die Einführung des
-Bundesgesetzes über die
-Krankenversicherung
+Verordnung<br>zum Gesetz über die Einführung des Bundesgesetzes über die Krankenversicherung
+
 (V zum KVG)
-vom 5. Januar 2010 (Stand 1. Januar 2016)
+
+vom 05.01.2010 (Stand 01.01.2017)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
-gestützt auf das Einführungsgesetz vom 14. September 2009 zum Bundesgesetz über die Krankenversicherung1),
+
+gestützt auf das Einführungsgesetz vom 14. September 2009 zum Bundesgesetz über die Krankenversicherung[^1],
+
 verordnet:
 
-I. Obligatorische Krankenversicherung
-Art. 1
+# (1.) I. Obligatorische Krankenpflegeversicherung \*
 
-(1.)
+###### Art. 1 Revisionsstelle \*
 
-Revisionsstelle *
+<sup>1</sup> Die externe Revisionsstelle des Krankenversicherers ist Revisionsstelle nach Art. 64a Abs. 3 des Bundesgesetzes über die Krankenversicherung[^2]. \*
 
-1
+###### Art. 2 Nichtbezahlung von Prämien und Kostenbeteiligungen \*
 
-Die externe Revisionsstelle des Krankenversicherers ist Revisionsstelle
-nach Art. 64a Abs. 3 des Bundesgesetzes über die Krankenversicherung2). *
-a) * …
-b) * …
-Art. 2
+<sup>1</sup> … \*
 
-Zuständigkeiten der Ausgleichskasse bei Prämienausständen *
+<sup>2</sup> Die Ausgleichskasse Appenzell Ausserrhoden entrichtet zulasten des Kantons die Vergütung für die nach der Bundesgesetzgebung über die Krankenversicherung ausstehenden Forderungen aus der obligatorischen Krankenversicherung aus den Mitteln der Prämienverbilligung. \*
 
-1
+<sup>3</sup> Sie erhält vom Versicherer die Rückzahlungen aus der Bewirtschaftung der Verlustscheine zugunsten der Mittel der Prämienverbilligung. \*
 
-Die Ausgleichskasse ist die zuständige kantonale Behörde nach der Bundesgesetzgebung über die Krankenversicherung. *
-a) * …
-b) * …
+<sup>4</sup> Verfügungen über die Ausrichtung von wirtschaftlicher Sozialhilfe sind einem Verlustschein gleichzusetzende Rechtstitel. \*
 
-1)
+###### Art. 3 Meldepflicht des Versicherers \*
 
-EG zum KVG (bGS 833.14)
-KVG (SR 832.10)
-* vgl. Änderungstabelle am Schluss des Erlasses
+<sup>1</sup> Der Versicherer meldet der Ausgleichskasse Appenzell Ausserrhoden die Schuldnerinnen und Schuldner, die betrieben werden, sobald die Voraussetzungen für das Fortsetzungsbegehren erfüllt sind und bevor der Versicherer das Fortsetzungsbegehren stellt. \*
+
+<sup>2</sup> … \*
+
+###### Art. 4 Ausstand des Leistungserbringers
+
+<sup>1</sup> Der Leistungserbringer meldet seinen Ausstand nach Art. 44 Abs. 2 des Bundesgesetzes über die Krankenversicherung[^3] dem Departement Gesundheit und Soziales. \*
+
+# (2.) II. Individuelle Prämienverbilligung
+
+###### Art. 5 Massgebendes Einkommen
+
+<sup>1</sup> Zum steuerbaren Einkommen werden hinzugezählt:
+
+- a) \* der Betrag an die Säule 3a von Personen, die keiner Vorsorgeeinrichtung nach Art. 80 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge[^4] angehören, der 10 000 Franken übersteigt;
+- b)–c) \* …
+- d) \* 15 Prozent des steuerbaren Vermögens.
+
+###### Art. 6 Anspruchsberechtigung
+
+<sup>1</sup> Der Anspruch auf Prämienverbilligung beginnt:
+
+- a) mit dem der Geburt folgenden Monat;
+- b) bei Zuzug aus dem Ausland mit dem Monat der Antragstellung.
+
+<sup>2</sup> Er endet bei Wegzug ins Ausland und bei Tod ab dem darauffolgenden Monat.
+
+###### Art. 7 Höhe der Prämienverbilligung
+
+<sup>1</sup> Die Prämienverbilligung übersteigt die Höhe der Prämie für die obligatorische Krankenversicherung mit der ordentlichen Franchise und mit Unfalldeckung nicht.
+
+###### Art. 8 Information
+
+<sup>1</sup> Die Ausgleichskasse Appenzell Ausserrhoden informiert die Bevölkerung regelmässig über die Möglichkeit der Prämienverbilligung und das Antragsverfahren. \*
+
+###### Art. 9 Auskunfts- und Meldepflicht
+
+<sup>1</sup> Personen, die Anspruch auf Prämienverbilligung erheben, sowie die Versicherer erteilen den zuständigen Organen die nötigen Auskünfte wahrheitsgetreu.
+
+###### Art. 10 Antrag a) Einreichung
+
+<sup>1</sup> Personen, die Anspruch auf Prämienverbilligung erheben, reichen ihren Antrag bis spätestens 31. März bei der AHV-Gemeindezweigstelle der Gemeinde ein, in welcher sie am 1. Januar des Jahres Wohnsitz hatten.
+
+<sup>2</sup> Die Ausgleichskasse Appenzell Ausserrhoden kann in Härtefällen die Frist für die Einreichung des Antrags bis spätestens 30. April verlängern. \*
+
+###### Art. 11 b) Vorprüfung
+
+<sup>1</sup> Die zuständige AHV-Gemeindezweigstelle:
+
+- a) prüft den eingereichten Antrag auf Vollständigkeit;
+- b) kontrolliert die Richtigkeit der Personalien;
+- c) veranlasst die notwendigen Ergänzungen und Abklärungen.
+
+<sup>2</sup> Sie leitet die Anträge mit den nötigen Hinweisen an die Ausgleichskasse Appenzell Ausserrhoden weiter. \*
+
+###### Art. 12 Ergänzende Abklärungen
+
+<sup>1</sup> Die Ausgleichskasse Appenzell Ausserrhoden trifft die erforderlichen zusätzlichen Abklärungen. \*
+
+<sup>2</sup> Personen, die einen Antrag auf Prämienverbilligung stellen, übermitteln der Ausgleichskasse Appenzell Ausserrhoden innert der von ihr gesetzten Frist die erforderlichen Angaben. \*
+
+<sup>3</sup> Die Ausgleichskasse Appenzell Ausserrhoden kann eine Nachfrist ansetzen. \*
+
+###### Art. 12a \* Datenbekanntgabe \*
+
+<sup>1</sup> Die Ausgleichskasse Appenzell Ausserrhoden gibt den Versicherern die nach der Bundesgesetzgebung über die Krankenversicherung erforderlichen Daten für die Durchführung der Prämienverbilligung bekannt. \*
+
+###### Art. 13 Modalitäten der Auszahlung
+
+<sup>1</sup> Beträge unter 20 Franken werden nicht ausbezahlt.
+
+<sup>2</sup> Die Ausgleichskasse Appenzell Ausserrhoden richtet weder Vergütungs- noch Verzugszinsen aus. \*
+
+###### Art. 14 Verwaltungskosten
+
+<sup>1</sup> Der Kanton vergütet der Ausgleichskasse Appenzell Ausserrhoden auf der Basis einer Leistungsvereinbarung die Verwaltungskosten für den Vollzug der Prämienverbilligung. \*
+
+# (3.) III. Inkrafttreten
+
+###### Art. 15
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2010 in Kraft.
+
+# (4.) IV. Übergangsbestimmung zur Änderung vom 17. Januar 2012 \*
+
+###### Art. 16 \* …
+
 Lf. Nr. / Abl. 1127
-2)
 
-1
-
-833.141
-
-Ausserrhodische Gesetzessammlung
-
-2
-
-Sie entrichtet zulasten des Kantons die Vergütung für die nach der Bundesgesetzgebung über die Krankenversicherung ausstehenden Forderungen
-aus der obligatorischen Krankenversicherung aus den Mitteln der Prämienverbilligung. *
-3
-
-Sie erhält vom Versicherer die Rückzahlungen aus der Bewirtschaftung der
-Verlustscheine zugunsten der Mittel der Prämienverbilligung. *
-Art. 3
-
-Meldepflicht des Versicherers *
-
-1
-
-Der Versicherer meldet der Ausgleichskasse die Schuldnerinnen und
-Schuldner, die betrieben werden, sobald die Voraussetzungen für das Fortsetzungsbegehren erfüllt sind und bevor der Versicherer das Fortsetzungsbegehren stellt. *
-2
-
-…*
-
-Art. 4
-
-Ausstand des Leistungserbringers
-
-1
-
-Der Leistungserbringer meldet seinen Ausstand nach Art. 44 Abs. 2 des
-Bundesgesetzes über die Krankenversicherung1) dem Departement Gesundheit und Soziales. *
-
-II. Individuelle Prämienverbilligung
-Art. 5
-1
-
-b)
-c)
-d)
-
-2)
-
-2
-
-Massgebendes Einkommen
-
-Zum steuerbaren Einkommen werden hinzugezählt:
-
-a)
-
-1)
-
-(2.)
-
-der Betrag an die Säule 3a von Personen, die keiner Vorsorgeeinrichtung nach Art. 80 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge2) angehören, der 25 000 Franken
-übersteigt;
-der Einkaufsbeitrag an eine Einrichtung der beruflichen Vorsorge, der
-25 000 Franken übersteigt;
-der Liegenschaftsaufwand, der grösser ist als 20 Prozent des Eigenmietwerts bzw. der Mieteinnahmen;
-10 Prozent des steuerbaren Vermögens.
-
-KVG (SR 832.10)
-BVG (SR 831.40)
-
-Ausserrhodische Gesetzessammlung
-
-Art. 6
-1
-
-833.141
-
-Anspruchsberechtigung
-
-Der Anspruch auf Prämienverbilligung beginnt:
-
-a)
-b)
-
-mit dem der Geburt folgenden Monat;
-bei Zuzug aus dem Ausland mit dem Monat der Antragstellung.
-
-2
-
-Er endet bei Wegzug ins Ausland und bei Tod ab dem darauffolgenden Monat.
-Art. 7
-
-Höhe der Prämienverbilligung
-
-1
-
-Die Prämienverbilligung übersteigt die Höhe der Prämie für die obligatorische Krankenversicherung mit der ordentlichen Franchise und mit Unfalldeckung nicht.
-Art. 8
-
-Information
-
-1
-
-Die Ausgleichskasse informiert die Bevölkerung regelmässig über die Möglichkeit der Prämienverbilligung und das Antragsverfahren.
-Art. 9
-
-Auskunfts- und Meldepflicht
-
-1
-
-Personen, die Anspruch auf Prämienverbilligung erheben, sowie die Versicherer erteilen den zuständigen Organen die nötigen Auskünfte wahrheitsgetreu.
-Art. 10
-
-Antrag
-a) Einreichung
-
-1
-
-Personen, die Anspruch auf Prämienverbilligung erheben, reichen ihren
-Antrag bis spätestens 31. März bei der AHV-Gemeindezweigstelle der
-Gemeinde ein, in welcher sie am 1. Januar des Jahres Wohnsitz hatten.
-2
-
-Die Ausgleichskasse kann in Härtefällen die Frist für die Einreichung des
-Antrags bis spätestens 30. April verlängern.
-Art. 11
-1
-
-b) Vorprüfung
-
-Die zuständige AHV-Gemeindezweigstelle:
-
-a)
-b)
-
-prüft den eingereichten Antrag auf Vollständigkeit;
-kontrolliert die Richtigkeit der Personalien;
-3
-
-833.141
-c)
-
-Ausserrhodische Gesetzessammlung
-
-veranlasst die notwendigen Ergänzungen und Abklärungen.
-
-2
-
-Sie leitet die Anträge mit den nötigen Hinweisen an die Ausgleichskasse
-weiter.
-Art. 12
-1
-
-Ergänzende Abklärungen
-
-Die Ausgleichskasse trifft die erforderlichen zusätzlichen Abklärungen.
-
-2
-
-Personen, die einen Antrag auf Prämienverbilligung stellen, übermitteln der
-Ausgleichskasse innert der von ihr gesetzten Frist die erforderlichen Angaben.
-3
-
-Die Ausgleichskasse kann eine Nachfrist ansetzen.
-
-Art. 12a * Zuständigkeit der Ausgleichskasse
-1
-
-Die Ausgleichskasse gibt den Versicherern die nach der Bundesgesetzgebung über die Krankenversicherung erforderlichen Daten für die Durchführung der Prämienverbilligung bekannt.
-Art. 13
-
-Modalitäten der Auszahlung
-
-1
-
-Beträge unter 20 Franken werden nicht ausbezahlt.
-
-2
-
-Die Ausgleichskasse richtet weder Vergütungs- noch Verzugszinsen aus.
-
-Art. 14
-
-Verwaltungskosten
-
-1
-
-Der Kanton vergütet der Ausgleichskasse auf der Basis einer Leistungsvereinbarung die Verwaltungskosten für den Vollzug der Prämienverbilligung.
-
-III. Inkrafttreten
-Art. 15
-1
-
-4
-
-Diese Verordnung tritt am 1. Januar 2010 in Kraft.
-
-(3.)
-
-Ausserrhodische Gesetzessammlung
-
-833.141
-
-IV. Übergangsbestimmung zur Änderung vom 17. Januar 2012 *
-(4.)
-
-Art. 16 *
-1
-
-Für Verlustscheine nach Art. 1 der vorläufigen Verordnung zum Bundesgesetz über die Krankenversicherung1) gilt das bis zum 31. Dezember 2011
-geltende Verfahren.
-
-1)
-
-bGS 833.142
-
-5
-
-833.141
-
-Ausserrhodische Gesetzessammlung
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-17.01.2012
-17.01.2012
-17.01.2012
-17.01.2012
-17.01.2012
-17.01.2012
-17.01.2012
-17.01.2012
-17.01.2012
-17.01.2012
-17.01.2012
-17.01.2012
-17.01.2012
-17.01.2012
-17.01.2012
-17.01.2012
-11.05.2015
-
-6
-
-Inkrafttreten
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2016
-
-Element
-Art. 1
-Art. 1 Abs. 1
-Art. 1 Abs. 1, a)
-Art. 1 Abs. 1, b)
-Art. 2
-Art. 2 Abs. 1
-Art. 2 Abs. 1, a)
-Art. 2 Abs. 1, b)
-Art. 2 Abs. 2
-Art. 2 Abs. 3
-Art. 3
-Art. 3 Abs. 1
-Art. 3 Abs. 2
-Art. 12a
-Titel 4.
-Art. 16
-Art. 4 Abs. 1
-
-Änderung
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-Titel geändert
-geändert
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-geändert
-
-Lf. Nr. / Abl.
-1203 / 2012, S. 77
-1203 / 2012, S. 77
-1203 / 2012, S. 77
-1203 / 2012, S. 77
-1203 / 2012, S. 77
-1203 / 2012, S. 77
-1203 / 2012, S. 77
-1203 / 2012, S. 77
-1203 / 2012, S. 77
-1203 / 2012, S. 77
-1203 / 2012, S. 77
-1203 / 2012, S. 77
-1203 / 2012, S. 77
-1203 / 2012, S. 77
-1203 / 2012, S. 77
-1203 / 2012, S. 77
-1287 / 2015, S. 588
-
-Ausserrhodische Gesetzessammlung
-
-833.141
-
-Änderungstabelle - Nach Artikel
-Element
-Art. 1
-Art. 1 Abs. 1
-Art. 1 Abs. 1, a)
-Art. 1 Abs. 1, b)
-Art. 2
-Art. 2 Abs. 1
-Art. 2 Abs. 1, a)
-Art. 2 Abs. 1, b)
-Art. 2 Abs. 2
-Art. 2 Abs. 3
-Art. 3
-Art. 3 Abs. 1
-Art. 3 Abs. 2
-Art. 4 Abs. 1
-Art. 12a
-Titel 4.
-Art. 16
-
-Beschluss
-17.01.2012
-17.01.2012
-17.01.2012
-17.01.2012
-17.01.2012
-17.01.2012
-17.01.2012
-17.01.2012
-17.01.2012
-17.01.2012
-17.01.2012
-17.01.2012
-17.01.2012
-11.05.2015
-17.01.2012
-17.01.2012
-17.01.2012
-
-Inkrafttreten
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2016
-01.01.2012
-01.01.2012
-01.01.2012
-
-Änderung
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-Titel geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
-
-Lf. Nr. / Abl.
-1203 / 2012, S. 77
-1203 / 2012, S. 77
-1203 / 2012, S. 77
-1203 / 2012, S. 77
-1203 / 2012, S. 77
-1203 / 2012, S. 77
-1203 / 2012, S. 77
-1203 / 2012, S. 77
-1203 / 2012, S. 77
-1203 / 2012, S. 77
-1203 / 2012, S. 77
-1203 / 2012, S. 77
-1203 / 2012, S. 77
-1287 / 2015, S. 588
-1203 / 2012, S. 77
-1203 / 2012, S. 77
-1203 / 2012, S. 77
-
-7
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| 05.01.2010 | 01.01.2010 | Erlass | Erstfassung | 1127 |
+| 17.01.2012 | 01.01.2012 | Art. 1 | Titel geändert | 1203 / 2012, S. 77 |
+| 17.01.2012 | 01.01.2012 | Art. 1 Abs. 1 | geändert | 1203 / 2012, S. 77 |
+| 17.01.2012 | 01.01.2012 | Art. 1 Abs. 1, a) | aufgehoben | 1203 / 2012, S. 77 |
+| 17.01.2012 | 01.01.2012 | Art. 1 Abs. 1, b) | aufgehoben | 1203 / 2012, S. 77 |
+| 17.01.2012 | 01.01.2012 | Art. 2 | Titel geändert | 1203 / 2012, S. 77 |
+| 17.01.2012 | 01.01.2012 | Art. 2 Abs. 1 | geändert | 1203 / 2012, S. 77 |
+| 17.01.2012 | 01.01.2012 | Art. 2 Abs. 1, a) | aufgehoben | 1203 / 2012, S. 77 |
+| 17.01.2012 | 01.01.2012 | Art. 2 Abs. 1, b) | aufgehoben | 1203 / 2012, S. 77 |
+| 17.01.2012 | 01.01.2012 | Art. 2 Abs. 2 | eingefügt | 1203 / 2012, S. 77 |
+| 17.01.2012 | 01.01.2012 | Art. 2 Abs. 3 | eingefügt | 1203 / 2012, S. 77 |
+| 17.01.2012 | 01.01.2012 | Art. 3 | Titel geändert | 1203 / 2012, S. 77 |
+| 17.01.2012 | 01.01.2012 | Art. 3 Abs. 1 | geändert | 1203 / 2012, S. 77 |
+| 17.01.2012 | 01.01.2012 | Art. 3 Abs. 2 | aufgehoben | 1203 / 2012, S. 77 |
+| 17.01.2012 | 01.01.2012 | Art. 12a | eingefügt | 1203 / 2012, S. 77 |
+| 17.01.2012 | 01.01.2012 | Titel 4. | eingefügt | 1203 / 2012, S. 77 |
+| 17.01.2012 | 01.01.2012 | Art. 16 | eingefügt | 1203 / 2012, S. 77 |
+| 11.05.2015 | 01.01.2016 | Art. 4 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 27.09.2016 | 01.01.2017 | Titel 1. | geändert | 1322 / 2016, S. 1337 |
+| 27.09.2016 | 01.01.2017 | Art. 2 | Titel geändert | 1322 / 2016, S. 1337 |
+| 27.09.2016 | 01.01.2017 | Art. 2 Abs. 1 | aufgehoben | 1322 / 2016, S. 1337 |
+| 27.09.2016 | 01.01.2017 | Art. 2 Abs. 2 | geändert | 1322 / 2016, S. 1337 |
+| 27.09.2016 | 01.01.2017 | Art. 2 Abs. 4 | eingefügt | 1322 / 2016, S. 1337 |
+| 27.09.2016 | 01.01.2017 | Art. 3 Abs. 1 | geändert | 1322 / 2016, S. 1337 |
+| 27.09.2016 | 01.01.2017 | Art. 5 Abs. 1, a) | geändert | 1322 / 2016, S. 1337 |
+| 27.09.2016 | 01.01.2017 | Art. 5 Abs. 1, b) | aufgehoben | 1322 / 2016, S. 1337 |
+| 27.09.2016 | 01.01.2017 | Art. 5 Abs. 1, c) | aufgehoben | 1322 / 2016, S. 1337 |
+| 27.09.2016 | 01.01.2017 | Art. 5 Abs. 1, d) | geändert | 1322 / 2016, S. 1337 |
+| 27.09.2016 | 01.01.2017 | Art. 8 Abs. 1 | geändert | 1322 / 2016, S. 1337 |
+| 27.09.2016 | 01.01.2017 | Art. 10 Abs. 2 | geändert | 1322 / 2016, S. 1337 |
+| 27.09.2016 | 01.01.2017 | Art. 11 Abs. 2 | geändert | 1322 / 2016, S. 1337 |
+| 27.09.2016 | 01.01.2017 | Art. 12 Abs. 1 | geändert | 1322 / 2016, S. 1337 |
+| 27.09.2016 | 01.01.2017 | Art. 12 Abs. 2 | geändert | 1322 / 2016, S. 1337 |
+| 27.09.2016 | 01.01.2017 | Art. 12 Abs. 3 | geändert | 1322 / 2016, S. 1337 |
+| 27.09.2016 | 01.01.2017 | Art. 12a | Titel geändert | 1322 / 2016, S. 1337 |
+| 27.09.2016 | 01.01.2017 | Art. 12a Abs. 1 | geändert | 1322 / 2016, S. 1337 |
+| 27.09.2016 | 01.01.2017 | Art. 13 Abs. 2 | geändert | 1322 / 2016, S. 1337 |
+| 27.09.2016 | 01.01.2017 | Art. 14 Abs. 1 | geändert | 1322 / 2016, S. 1337 |
+| 27.09.2016 | 01.01.2017 | Art. 16 | aufgehoben | 1322 / 2016, S. 1337 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| Erlass | 05.01.2010 | 01.01.2010 | Erstfassung | 1127 |
+| Titel 1. | 27.09.2016 | 01.01.2017 | geändert | 1322 / 2016, S. 1337 |
+| Art. 1 | 17.01.2012 | 01.01.2012 | Titel geändert | 1203 / 2012, S. 77 |
+| Art. 1 Abs. 1 | 17.01.2012 | 01.01.2012 | geändert | 1203 / 2012, S. 77 |
+| Art. 1 Abs. 1, a) | 17.01.2012 | 01.01.2012 | aufgehoben | 1203 / 2012, S. 77 |
+| Art. 1 Abs. 1, b) | 17.01.2012 | 01.01.2012 | aufgehoben | 1203 / 2012, S. 77 |
+| Art. 2 | 17.01.2012 | 01.01.2012 | Titel geändert | 1203 / 2012, S. 77 |
+| Art. 2 | 27.09.2016 | 01.01.2017 | Titel geändert | 1322 / 2016, S. 1337 |
+| Art. 2 Abs. 1 | 17.01.2012 | 01.01.2012 | geändert | 1203 / 2012, S. 77 |
+| Art. 2 Abs. 1 | 27.09.2016 | 01.01.2017 | aufgehoben | 1322 / 2016, S. 1337 |
+| Art. 2 Abs. 1, a) | 17.01.2012 | 01.01.2012 | aufgehoben | 1203 / 2012, S. 77 |
+| Art. 2 Abs. 1, b) | 17.01.2012 | 01.01.2012 | aufgehoben | 1203 / 2012, S. 77 |
+| Art. 2 Abs. 2 | 17.01.2012 | 01.01.2012 | eingefügt | 1203 / 2012, S. 77 |
+| Art. 2 Abs. 2 | 27.09.2016 | 01.01.2017 | geändert | 1322 / 2016, S. 1337 |
+| Art. 2 Abs. 3 | 17.01.2012 | 01.01.2012 | eingefügt | 1203 / 2012, S. 77 |
+| Art. 2 Abs. 4 | 27.09.2016 | 01.01.2017 | eingefügt | 1322 / 2016, S. 1337 |
+| Art. 3 | 17.01.2012 | 01.01.2012 | Titel geändert | 1203 / 2012, S. 77 |
+| Art. 3 Abs. 1 | 17.01.2012 | 01.01.2012 | geändert | 1203 / 2012, S. 77 |
+| Art. 3 Abs. 1 | 27.09.2016 | 01.01.2017 | geändert | 1322 / 2016, S. 1337 |
+| Art. 3 Abs. 2 | 17.01.2012 | 01.01.2012 | aufgehoben | 1203 / 2012, S. 77 |
+| Art. 4 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 5 Abs. 1, a) | 27.09.2016 | 01.01.2017 | geändert | 1322 / 2016, S. 1337 |
+| Art. 5 Abs. 1, b) | 27.09.2016 | 01.01.2017 | aufgehoben | 1322 / 2016, S. 1337 |
+| Art. 5 Abs. 1, c) | 27.09.2016 | 01.01.2017 | aufgehoben | 1322 / 2016, S. 1337 |
+| Art. 5 Abs. 1, d) | 27.09.2016 | 01.01.2017 | geändert | 1322 / 2016, S. 1337 |
+| Art. 8 Abs. 1 | 27.09.2016 | 01.01.2017 | geändert | 1322 / 2016, S. 1337 |
+| Art. 10 Abs. 2 | 27.09.2016 | 01.01.2017 | geändert | 1322 / 2016, S. 1337 |
+| Art. 11 Abs. 2 | 27.09.2016 | 01.01.2017 | geändert | 1322 / 2016, S. 1337 |
+| Art. 12 Abs. 1 | 27.09.2016 | 01.01.2017 | geändert | 1322 / 2016, S. 1337 |
+| Art. 12 Abs. 2 | 27.09.2016 | 01.01.2017 | geändert | 1322 / 2016, S. 1337 |
+| Art. 12 Abs. 3 | 27.09.2016 | 01.01.2017 | geändert | 1322 / 2016, S. 1337 |
+| Art. 12a | 17.01.2012 | 01.01.2012 | eingefügt | 1203 / 2012, S. 77 |
+| Art. 12a | 27.09.2016 | 01.01.2017 | Titel geändert | 1322 / 2016, S. 1337 |
+| Art. 12a Abs. 1 | 27.09.2016 | 01.01.2017 | geändert | 1322 / 2016, S. 1337 |
+| Art. 13 Abs. 2 | 27.09.2016 | 01.01.2017 | geändert | 1322 / 2016, S. 1337 |
+| Art. 14 Abs. 1 | 27.09.2016 | 01.01.2017 | geändert | 1322 / 2016, S. 1337 |
+| Titel 4. | 17.01.2012 | 01.01.2012 | eingefügt | 1203 / 2012, S. 77 |
+| Art. 16 | 17.01.2012 | 01.01.2012 | eingefügt | 1203 / 2012, S. 77 |
+| Art. 16 | 27.09.2016 | 01.01.2017 | aufgehoben | 1322 / 2016, S. 1337 |
+
+[^1]: EG zum KVG (bGS 833.14)
+[^2]: KVG (SR 832.10)
+[^3]: KVG (SR 832.10)
+[^4]: BVG (SR 831.40)
