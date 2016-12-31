@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "216.200"
 title: "Legge sulle tariffe per le operazioni nel Registro fondiario"
 lang: "it"
-version: "2015-02-10"
-source: "https://www.lexfind.ch/tolv/127241/it"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/127246/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22729"
 format: "pdf"
 ---
 
-4.1.3.1.2
+216.200
+
 Legge
 sulle tariffe per le operazioni nel Registro fondiario
 (LTORF)1
@@ -70,11 +71,13 @@ un unico negozio giuridico, suddiviso con l’intenzione di sfuggire alla progre
 1
 
 Titolo modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 36.
+1
+
+216.200
 
 Determinazione della tassa
-2
 1L’Ufficio del registro fondiario procede alla determinazione del valore dell’operazione e
-Art. 7
+Art. 72
 della tassa imponibile subito dopo aver accertato l’ammissibilità dell’iscrizione e ne dà immediata
 comunicazione agli interessati.
 2Il valore dell’operazione è di regola quello risultante dall’atto notarile o dal documento
@@ -103,16 +106,17 @@ Capitolo II
 Tasse per iscrizioni di trapassi, servitù, annotazioni e menzioni
 I. Trapassi a titolo oneroso e permute
 1. In generale
-1Per l’iscrizione di un trapasso di immobili a titolo oneroso è applicata una tassa
+1Per l’iscrizione di un trapasso di immobili a titolo oneroso, fatte salve le eccezioni
 Art. 11
-3
-dell’11‰ del valore fatte salve le eccezioni previste dalla presente legge.
-2Per l’iscrizione delle permute, i valori dei fondi permutati sono addizionati.
+previste dalla presente legge, sono applicate le seguenti aliquote:
+a) per le operazioni dal valore imponibile inferiore a fr. 2’000’000.– viene applicata una tassa
+pari all’11‰;
+b) per le operazioni dal valore imponibile superiore a fr. 2’000’000.– viene applicata una tassa
+pari al 13‰.3
+2Per l’iscrizione delle permute, i valori dei fondi permutati sono assizionati.
 2. Casi particolari
 a) Tassa ridotta
-4
-Art. 12
-La tassa è quella dell’art. 11, ridotta a un ottavo, nei seguenti casi:
+Art. 124 La tassa è quella dell’art. 11, ridotta a un ottavo, nei seguenti casi:
 –
 iscrizione del trapasso dell’eredità devoluta a un solo erede, quando il valore di stima dei
 fondi supera fr. 20’000.–;
@@ -132,31 +136,24 @@ fondate sul diritto del divorzio;
 iscrizioni a favore di persone giuridiche che perseguono uno scopo pubblico o di utilità
 pubblica nel cantone o di interesse nella comunità svizzera o fini di culto, attinenti immobili
 esclusivamente e durevolmente destinati a tali scopi.
-b) Tassa proporzionale
-5
-del 5‰
-2
-
 Art. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 75.
-Cpv. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 75.
-4
-Art. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 470.
-5
-Nota marginale modificata dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 75.
+Cpv. modificato dalla L 20.9.2016; in vigore dal 1.1.2017 - BU 2016, 447.
+4 Art. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 470.
+2
 3
 
-6
+2
 
-Art. 13
-Per l’iscrizione di un trapasso di eredità ad una comunione ereditaria, di valore
+216.200
+b) Tassa proporzionale
+del 5‰5
+Art. 136 Per l’iscrizione di un trapasso di eredità ad una comunione ereditaria, di valore
 superiore a fr. 20’000.--, è applicata una tassa del 5‰ del valore.
-c) Tassa proporzionale dell’1%
-Art. 14
-Nel caso di iscrizione di una donazione, inclusa la costituzione di una fondazione, è
-prelevata una tassa dell’1% del valore.
+c) Tassa proporzionale dell’1,1%7
+Art. 148 Nel caso di iscrizione di una donazione, inclusa la costituzione di una fondazione, è
+prelevata una tassa dell’1.1% del valore.
 d) Ristrutturazioni
-7
-Art. 14a 1Il trapasso a seguito di ristrutturazioni ai sensi degli art. 8 cpv. 3 e 24 cpv. 3 e 3quater
+Art. 14a9 1Il trapasso a seguito di ristrutturazioni ai sensi degli art. 8 cpv. 3 e 24 cpv. 3 e 3quater
 della Legge federale sull’armonizzazione delle imposte dirette dei Cantoni e dei Comuni del 14
 dicembre 1990 (LAID), è imposto con l’aliquota ridotta a 1/8, ritenuto un minimo di fr. 200.-- e un
 massimo di fr. 3’000.-- per ogni singolo trapasso ma non oltre fr. 20’000.-- per tutti i trapassi
@@ -166,9 +163,7 @@ oggetto della medesima operazione di ristrutturazione nel Cantone.
 annuo, viene recuperata, dedotta la tassa già pagata. L’autorità fiscale assicura l’informazione al
 competente Ufficio del registro fondiario.
 Costituzione e modifica PPP
-8
-1La costituzione di una PPP è soggetta a una tassa di fr. 100.– per ogni foglio di PPP
-Art. 15
+Art. 1510 1La costituzione di una PPP è soggetta a una tassa di fr. 100.– per ogni foglio di PPP
 intavolato, ritenuta una tassa minima di fr. 500.–.
 2La modifica di un foglio di PPP è soggetta a una tassa di fr. 30.–.
 d) Tassa fissa di fr. 100.-Art. 16
@@ -179,11 +174,8 @@ la costituzione e la modifica in seno ad una proprietà coattiva.
 e) Tassa fissa di fr. 50.-Art. 17
 La modifica dell’intestazione di una comunione ereditaria a seguito di rinuncia od
 estromissione di un erede è soggetta ad una tassa di fr. 50.--.
-9
-
-f) Tassa minima di fr. 30.-10
-Art. 18
-Sono soggette ad una tassa di fr. 30.–:
+f) Tassa minima di fr. 30.--11
+Art. 1812 Sono soggette ad una tassa di fr. 30.–:
 –
 la modifica della descrizione del foglio di PPP;
 –
@@ -202,43 +194,42 @@ menzione;
 –
 l’iscrizione di successioni, estromissioni, divisioni di comunioni ereditarie quando il valore di
 stima dei fondi non supera fr. 20’000.–;
+Nota marginale modificata dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 75.
+Art. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 75.
+7 Nota marginale modificata dalla L 20.9.2016; in vigore dal 1.1.2017 - BU 2016, 447.
+8 Art. modificato dalla L 20.9.2016; in vigore dal 1.1.2017 - BU 2016, 447.
+9 Art. introdotto dalla L 26.2.2007; in vigore dal 1.1.2007 - BU 2007, 138.
+Disposizione transitoria all’art. 14a
+I trapassi iscritti dopo l’entrata in vigore della presente modifica riferiti ad operazioni effettuate
+antecedentemente, sottostanno alla nuova legge.
+10 Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 36; precedente modifica: BU
+2009, 75.
+11 Nota marginale modificata dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 75.
+12 Art. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 470; precedente modifica: BU
+2009, 75.
+5
+6
+
+3
+
+216.200
 –
+
 l’effettuazione, la cancellazione, la modificazione e la variazione di qualsiasi altra iscrizione.
+
 II. Iscrizione dei diritti reali limitati
 1È applicata una tassa da fr. 50.-- a fr. 500.-- in caso di iscrizione di servitù.
 Art. 19
 2L’iscrizione di un onere fondiario è sottoposta ad una tassa del 5‰ sul valore dell’onere.
-6
-
-Art. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 75.
-Art. introdotto dalla L 26.2.2007; in vigore dal 1.1.2007 - BU 2007, 138.
-Disposizione transitoria all’art. 14a
-I trapassi iscritti dopo l’entrata in vigore della presente modifica riferiti ad operazioni effettuate
-antecedentemente, sottostanno alla nuova legge.
-8
-Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 36; precedente modifica: BU
-2009, 75.
-9
-Nota marginale modificata dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 75.
-10
-Art. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 470; precedente modifica: BU
-2009, 75.
-7
-
 3La costituzione di diritti di superficie per sé stanti e permanenti a favore di terze persone, e il
-11
-
-rispettivo trasferimento, sono sottoposti ad una tassa dell’11‰ sul valore.
+rispettivo trasferimento, sono sottoposti ad una tassa dell’11‰ sul valore.13
 4In caso di fissazione di un canone periodico, l’imposizione avviene sulla base della somma delle
-12
-prestazioni effettuate nel corso dei primi venti anni.
+prestazioni effettuate nel corso dei primi venti anni.14
 Capitolo III
 Pegni immobiliari
 1. In generale
-13
-a) Tassa minima di fr. 30.-14
-Art. 20
-La tassa è di fr. 30.- in caso di:
+a) Tassa minima di fr. 30.--15
+Art. 2016 La tassa è di fr. 30.- in caso di:
 –
 riduzione di beni gravati da un pegno immobiliare;
 –
@@ -257,164 +248,117 @@ subingresso di eredi nel debito ipotecario del de cujus preceduto dal trapasso s
 della sostanza;
 –
 iscrizione o modifica di iscrizione del creditore di un diritto di pegno a registro dei creditori
-15
-(non viene riscossa un’ulteriore tassa per la radiazione dell’iscrizione).
+(non viene riscossa un’ulteriore tassa per la radiazione dell’iscrizione).17
 b) Aumento del pegno immobiliare (estensione)
 Art. 21
 L’aumento del pegno immobiliare soggiace alla tassa dell’1‰ calcolato sul valore
 nominale dell’iscrizione nel registro fondiario.
 c) Trasformazione di ipoteca in cartella o viceversa
-16
-Art. 22
-La tassa per la trasformazione in un’altra forma di pegno immobiliare (ipoteca, cartella
+Art. 2218 La tassa per la trasformazione in un’altra forma di pegno immobiliare (ipoteca, cartella
 ipotecaria documentale, cartella ipotecaria registrale), è di fr. 100.- per ogni operazione.
 2. Ipoteche
-17
-a) Tassa per le ipoteche
-18
-Art. 23
-Per le ipoteche, la tassa d’iscrizione nel registro è pari al 5‰ del valore; la tassa per
+a) Tassa per le ipoteche19
+Art. 2320 Per le ipoteche, la tassa d’iscrizione nel registro è pari al 5‰ del valore; la tassa per
 l’iscrizione di un’ipoteca legale del CC è dell’1‰.
 b) Ipoteche legali di diritto pubblico
-19
-Art. 24
-La tassa per l’annotazione e l’iscrizione di un’ipoteca legale di diritto pubblico è di fr.
+Art. 2421 La tassa per l’annotazione e l’iscrizione di un’ipoteca legale di diritto pubblico è di fr.
 20.–, escluse aliquote mitigate.
-3. Cartelle ipotecarie
-20
-a) Tassa per le cartelle ipotecarie
-21
-Art. 25
-Per le cartelle ipotecarie di qualsiasi tipo la tassa d’iscrizione nel registro è pari al 7‰
-del valore.
-11
 
 Cpv. introdotto dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 75.
 Cpv. introdotto dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 470.
+15 Nota marginale modificata dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 75.
+16 Art. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 470; precedente modifica: BU
+2009, 75.
+17 Frase introdotta dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 36.
+18 Art. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 470.
+19 Nota marginale modificata dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 75.
+20 Art. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 470; precedente modifica: BU
+2009, 75.
+21 Art. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 470; precedente modifica: BU
+2009, 75.
 13
-Nota marginale modificata dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 75.
 14
-Art. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 470; precedente modifica: BU
-2009, 75.
-15
-Frase introdotta dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 36.
-16
-Art. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 470.
-17
-Nota marginale modificata dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 75.
-18
-Art. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 470; precedente modifica: BU
-2009, 75.
-19
-Art. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 470; precedente modifica: BU
-2009, 75.
-20
-Nota marginale modificata dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 75.
-21
-Art. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 470; precedente modifica: BU
-2009, 75.
-12
 
+4
+
+216.200
+3. Cartelle ipotecarie
+a) Tassa per le cartelle ipotecarie22
+Art. 2523 Per le cartelle ipotecarie di qualsiasi tipo la tassa d’iscrizione nel registro è pari al 7‰
+del valore.
 b) Iscrizione di modifiche di rapporti
 giuridici nella cartella ipotecaria
-22
-Art. 26
-La tassa per l’iscrizione di ogni modificazione dei rapporti giuridici (pagamento in
+Art. 2624 La tassa per l’iscrizione di ogni modificazione dei rapporti giuridici (pagamento in
 acconto, alleviamento del debito, liberazione del pegno, ecc.) e per la cancellazione del titolo è di
 fr. 30.--.
 4. Trasporto di pegni
-23
-Art. 26a Il trasporto di pegni immobiliari conseguente alla costituzione di PPP come pure al
+Art. 26a25 Il trasporto di pegni immobiliari conseguente alla costituzione di PPP come pure al
 frazionamento di un fondo, è soggetto ad una tassa da fr. 100.– a fr. 1’000.–.
 Capitolo IV
 Altre operazioni
 Iscrizione provvisoria
 (art. 961 CCS) e iscrizione definitiva
-1Per l’iscrizione provvisoria la tassa è di fr. 50.--.24
+1Per l’iscrizione provvisoria la tassa è di fr. 50.--.26
 Art. 27
 2Quando l’iscrizione provvisoria è dichiarata definitiva per accordo delle parti o per sentenza
 giudiziaria, viene applicata la tassa ordinaria prevista per l’operazione; rimangono riservate le
-25
-disposizioni di cui agli art. 23 e 24.
+disposizioni di cui agli art. 23 e 24.27
 Espropriazione
 Art. 28
 L’iscrizione di un trapasso a seguito di espropriazione totale o parziale è soggetto ad
 una tassa da fr. 50.-- a fr. 200.--.
-26
-
-Riunione o divisione di fondi
-27
-1La tassa per la riunione e la divisione di fondi, compresi i fogli di PPP, se l’operazione
-Art. 29
+Riunione o divisione di fondi28
+Art. 2929 1La tassa per la riunione e la divisione di fondi, compresi i fogli di PPP, se l’operazione
 non è connessa con un’altra operazione sottoposta a tassa, è di fr. 150.–.
 2Nel caso di divisione è dovuta anche una tassa aggiuntiva di fr. 100.– per ogni nuovo fondo
 intavolato.
 Rilascio di estratti
 1Il rilascio di singoli esemplari di estratto dal registro fondiario definitivo è soggetto ad
 Art. 30
-28
-una tassa di fr. 20.--.
+una tassa di fr. 20.--.30
 2Gli estratti del libro mutazioni, servitù e diritti di pegno immobiliare del registro fondiario
 provvisorio sono soggetti ad una tassa da fr. 20.-- a fr. 50.--.
 3È riservata una divergente regolamentazione riguardante le tasse per il rilascio di estratti in forma
 elettronica.
 Accesso banca dati registro fondiario informatizzato
-29
-Art. 30a Per la consultazione e l’accesso alla banca dati del registro fondiario informatizzato è
+Art. 30a31 Per la consultazione e l’accesso alla banca dati del registro fondiario informatizzato è
 prelevata una tassa annua fissata dal Consiglio di Stato.
+
+Nota marginale modificata dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 75.
+Art. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 470; precedente modifica: BU
+2009, 75.
+24 Art. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 75.
+25 Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 36; precedente modifica: BU
+2012, 470.
+26 Cpv. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 75.
+27 Cpv. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 470.
+28 Nota marginale modificata dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 36.
+29 Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 36; precedente modifica: BU
+2009, 75.
+30 Cpv. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 75.
+31 Art. introdotto dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 75.
+22
+23
+
+5
+
+216.200
 Comunicazioni ufficiali
-30
-1Le comunicazioni d’ufficio sono soggette ad una tassa di fr. 30.--.
-Art. 31
+Art. 3132 1Le comunicazioni d’ufficio sono soggette ad una tassa di fr. 30.--.
 Il relativo importo è dovuto dall’interessato.
 2Quelle mediante pubblicazioni ufficiali ad una tassa equivalente alla copertura dei costi.
 Consulenze, pareri e certificazioni firme
-31
-Art. 32
-Sono prelevate le seguenti tasse:
-22
-
-Art. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 75.
-Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 36; precedente modifica: BU
-2012, 470.
-24
-Cpv. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 75.
-25
-Cpv. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 470.
-26
-Nota marginale modificata dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 36.
-27
-Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 36; precedente modifica: BU
-2009, 75.
-28
-Cpv. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 75.
-29
-Art. introdotto dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 75.
-30
-Art. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 75.
-31
-Art. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 75.
-23
-
--
-
--
-
+Art. 3233 Sono prelevate le seguenti tasse:
 per la certificazione di una firma fr. 30.--;
 per informazioni, pareri e perizie giuridici e per l’esame preliminare di documenti giustificativi,
 da fr. 100.-- a fr. 250.-- all’ora. La tassa prevista è aumentata del 50% se l’ufficio tratta la
 domanda con urgenza;
 per ricerche speciali da fr. 100.-- a fr. 500.--.
-
 Rigetti di richieste d’iscrizione
-32
-Art. 33
-Per il rifiuto di un’iscrizione, motivato per iscritto e con l’indicazione dei termini di
+Art. 3334 Per il rifiuto di un’iscrizione, motivato per iscritto e con l’indicazione dei termini di
 ricorso, da fr. 50.– a fr. 500.–.
 Ispezione di fogli del registro
-33
-Art. 34
-L’ispezione di uno o più fogli del registro fondiario provvisorio o definitivo è soggetta ad
+Art. 3435 L’ispezione di uno o più fogli del registro fondiario provvisorio o definitivo è soggetta ad
 una tassa di fr. 20.--, più fr. 20.-- per ogni ora supplementare necessaria.
 Iscrizioni nell’esclusivo interesse di enti di
 diritto pubblico del Cantone
@@ -422,14 +366,10 @@ Art. 35
 Le iscrizioni richieste nell’esclusivo interesse di Comuni, di patriziati e di altri enti di
 diritto pubblico del Cantone sono soggette alla tassa secondo gli art. 11, 14, 23 e 25, ridotta a un
 ottavo; fatto salvo quanto disciplinato in caso di espropriazione e le esenzioni dell’art. 36.
-Capitolo IVa
+Capitolo IVa36
 Spese
-
-34
-
 Costi di cancelleria
-35
-Art. 35a 1I costi di cancelleria connessi con le operazioni richieste devono essere rimborsati dal
+Art. 35a37 1I costi di cancelleria connessi con le operazioni richieste devono essere rimborsati dal
 debitore del pagamento della tassa.
 2L’Ufficio del registro fondiario è incaricato della riscossione di questi costi.
 3L’autorità di vigilanza può emanare un regolamento sui costi di cancelleria.
@@ -437,9 +377,7 @@ debitore del pagamento della tassa.
 Capitolo V
 Esenzioni
 Casi di esenzione
-36
-Art. 36
-Sono esenti da tasse:
+Art. 3638 Sono esenti da tasse:
 –
 le iscrizioni richieste nell’esclusivo interesse dello Stato;
 –
@@ -452,6 +390,20 @@ le cancellazioni di restrizioni della facoltà di disporre dipendenti da pignora
 dichiarazioni di fallimento o moratorie.
 Capitolo VI
 Mezzi di ricorso e incasso delle tasse
+
+Art. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 75.
+Art. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 75.
+34 Art. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 470.
+35 Art. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 75.
+36 Capitolo introdotto dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 36.
+37 Art. introdotto dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 36.
+38 Art. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 470.
+32
+33
+
+6
+
+216.200
 Incasso delle tasse
 1Le decisioni dell’autorità preposta all’applicazione della presente legge sono parificate
 Art. 37
@@ -463,18 +415,6 @@ chiedere gli anticipi. Sulla tassa rimasta impagata decorre dal termine di legge
 un interesse del 5% annuo. L’interesse è dovuto anche in caso di pagamenti dilazionati o rateali,
 di reclamo o di ricorso.
 4L’ufficio competente è autorizzato a concedere su richiesta eventuali rateazioni.
-32
-
-Art. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 470.
-Art. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 75.
-34
-Capitolo introdotto dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 36.
-35
-Art. introdotto dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 36.
-36
-Art. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 470.
-33
-
 Prezzo simulato
 1Se il prezzo dichiarato o figurante in una contrattazione risulta inferiore a quello
 Art. 38
@@ -490,21 +430,17 @@ cinque anni dal giorno in cui la decisione acquista forza di cosa giudicata.
 d’accertamento da parte delle competenti Autorità ed è sospesa per un periodo massimo di 10
 anni, quando le persone responsabili non hanno domicilio in Svizzera.
 Informazioni
-37
-Art. 38a 1Le autorità amministrative e i funzionari notificano all’istanza competente, d’ufficio o su
+Art. 38a39 1Le autorità amministrative e i funzionari notificano all’istanza competente, d’ufficio o su
 richiesta, le informazioni in loro possesso occorrenti per l’applicazione della presente legge.
 2Le autorità penali comunicano d’ufficio l’apertura di un’azione penale suscettibile di implicare il
 perseguimento ai sensi dell’art. 38.
 Reclamo
 1Contro la valutazione dell’Ufficio dei registri può essere presentato reclamo a
 Art. 39
-38
-quest’ultimo, nel termine di trenta giorni dalla comunicazione.
+quest’ultimo, nel termine di trenta giorni dalla comunicazione.40
 2La procedura di reclamo è per principio gratuita.
 Ricorso
-39
-1Contro la decisione su reclamo è dato ricorso al Dipartimento; è in facoltà del
-Art. 40
+Art. 4041 1Contro la decisione su reclamo è dato ricorso al Dipartimento; è in facoltà del
 Dipartimento di assumere, anche d’ufficio, tutte le informazioni ritenute opportune.
 2Quando il ricorso è infondato, il Dipartimento può accollare ai ricorrenti le spese e una tassa di
 giudizio fino a fr. 1’000.--.
@@ -516,18 +452,15 @@ Entrata in vigore e abrogazioni
 1Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è
 Art. 41
 pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato fissa la data dell’entrata in vigore. 40
+2Il Consiglio di Stato fissa la data dell’entrata in vigore.42
 3Il Decreto legislativo che stabilisce la tariffa per le operazioni nel registro fondiario (del 9
 settembre 1941 e successive modificazioni), Testo unico del 21 luglio 1966, è abrogato.
-
 Pubblicata nel BU 2006, 564.
-
-37
-
 Art. introdotto dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 470.
 Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 473.
+41 Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 473.
+42 Entrata in vigore: 1° gennaio 2007 - BU 2006, 569.
 39
-Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 473.
 40
-Entrata in vigore: 1° gennaio 2007 - BU 2006, 569.
-38
+
+7
