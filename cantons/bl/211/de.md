@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "211"
 title: "Gesetz über die Einführung des Zivilgesetzbuches"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/10995/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/10997/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2911"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über die Einführung des Zivilgesetzbuches (EG ZGB)
-Vom 16. November 2006 (Stand 1. Januar 2015)
+Vom 16. November 2006 (Stand 1. Januar 2017)
 
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf Artikel 52 Schlusstitel des Schweizerischen Zivilgesetzbuches vom
@@ -451,9 +451,16 @@ GS 36.0153
 3
 
 Die Einwohnergemeinden können vorsehen, dass eine Mitgliedschaft im
-Spruchkörper aus einer bzw. einem delegierten Sachverständigen (Absatz 2 Buchstabe b) besteht. Diese bzw. dieser stammt aus derjenigen
-Gemeinde, in welcher die betroffene Person, in deren Angelegenheit zu entscheiden ist, ihren Wohnsitz oder ihren Aufenthalt hat, oder bei deren Abwesenheit, aus derjenigen Gemeinde, wo das Vermögen derselben in seinem
-Hauptbestandteil verwaltet worden oder ihr zugefallen ist.
+Spruchkörper aus einer bzw. einem delegierten Sachverständigen (Absatz 2 Buchstabe b) besteht, die bzw. der einen engen Bezug zu ihrer Gemeinde hat. Das delegierte Mitglied nimmt in denjenigen Fällen Einsitz im Spruchkörper, in denen die betroffene Person, in deren Angelegenheit zu entscheiden
+ist, ihren Wohnsitz oder ihren Aufenthalt in der delegierenden Gemeinde hat,
+oder bei Abwesenheit der betroffenen Person, wenn deren Vermögen in sei nem Hauptbestandteil in der delegierenden Gemeinde verwaltet worden oder
+ihr zugefallen ist. *
+3bis
+Sachverständige im Sinne von Absatz 2 Buchstabe b und Absatz 3 dürfen
+gleichzeitig einem Gemeinderat sowie einer Versammlung der Gemeindedelegierten gemäss den Verträgen zur Bestellung der Kindes- und Erwachsenenschutzbehörde angehören. *
+3ter
+Soll ein Mitglied des Gemeinderats oder ein Mitglied der Versammlung der
+Gemeindedelegierten gleichzeitig dem Spruchkörper angehören, hat es bei seiner Delegation gemäss Absatz 3 bzw. bei seiner Anstellung durch die Versammlung der Gemeindedelegierten in den Ausstand zu treten. *
 4
 Jedes Mitglied eines Spruchkörpers, ausgenommen die von den Einwohnergemeinden delegierten Mitglieder (Absatz 3), kann die Stellvertretung und den
 Pikettdienst von Mitgliedern der eigenen Kindes- und Erwachsenenschutzbehörde oder von Mitgliedern anderer Kindes- und Erwachsenenschutzbehörden
@@ -482,18 +489,6 @@ Verfahrensleitende Entscheide und Zwischenentscheide;
 b.
 Anordnung vorsorglicher Massnahmen (Artikel 445 Absätze 1 und 2
 ZGB);
-c.
-Anordnung der fürsorgerischen Unterbringung bei Gefahr im Verzuge und
-Aufhebung dieses Entscheids (§ 78 Absatz 2 dieses Gesetzes);
-d.
-Übertragung der Entlassungszuständigkeit an Einrichtung bei fürsorgerischer Unterbringung bei Gefahr im Verzuge;
-e.
-Ergänzung des Vorsorgeauftrags (Artikel 364 ZGB);
-f.
-Festlegung der Entschädigung beim Vorsorgeauftrag (Artikel 366 Absatz 1 ZGB);
-g.
-Festlegung der Vertretungsberechtigung bei medizinischen Massnahmen
-(Artikel 381 Absatz 2, Artikel 382 Absatz 3 ZGB);
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0153
@@ -502,8 +497,15 @@ GS 36.0153
 
 211
 
-h.
+c.
 
+Anordnung der fürsorgerischen Unterbringung bei Gefahr im Verzuge und
+Aufhebung dieses Entscheids (§ 78 Absatz 2 dieses Gesetzes);
+Übertragung der Entlassungszuständigkeit an Einrichtung bei fürsorgerischer Unterbringung bei Gefahr im Verzuge;
+Ergänzung des Vorsorgeauftrags (Artikel 364 ZGB);
+Festlegung der Entschädigung beim Vorsorgeauftrag (Artikel 366 Absatz 1 ZGB);
+Festlegung der Vertretungsberechtigung bei medizinischen Massnahmen
+(Artikel 381 Absatz 2, Artikel 382 Absatz 3 ZGB);
 Anordnung der Aufnahme eines öffentlichen Inventars (Artikel 405 Absatz 3 ZGB);
 Genehmigung der Rechnung und des Berichts (Artikel 415 Absatz 1, Artikel 425 Absatz 2 ZGB);
 Anordnung einer Vertretung für das Verfahren (Artikel 449a ZGB);
@@ -521,6 +523,11 @@ ZGB);
 Anordnung der Vertretungsbeistandschaft für das ungeborene Kind zur
 Wahrung erbrechtlicher Ansprüche (Artikel 544 Absatz 1bis ZGB).
 
+d.
+e.
+f.
+g.
+h.
 i.
 k.
 l.
@@ -544,14 +551,7 @@ Sie erlässt insbesondere allgemeine Weisungen über die Amtsführung, kann
 Inspektionen durchführen und stellt die Aus- und Weiterbildung der Mitarbeitenden der Kindes- und Erwachsenenschutzbehörden sicher.
 3
 Die aufsichtsrechtliche Änderung oder Aufhebung von Entscheiden der Kindes- und Erwachsenenschutzbehörden ist unzulässig.
-4
-Die Kindes- und Erwachsenenschutzbehörden haben der Sicherheitsdirektion
-Personendaten sowie besondere Personendaten, die sie zur Erfüllung ihrer
-Aufsichtstätigkeit benötigt, bekannt zu geben.
-§ 66 *
-Rechtsmittelinstanz
-1
-Das Kantonsgericht, Abteilung Verfassungs- und Verwaltungsrecht, ist zuständig für die Beurteilung von Beschwerden gegen Entscheide der Kindesund Erwachsenenschutzbehörde (Artikel 450 Absatz 1 ZGB) sowie gegen Entscheide auf dem Gebiet der fürsorgerischen Unterbringung (Artikel 439 Absatz 1 ZGB). Vorbehalten bleibt Absatz 3.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0153
@@ -559,8 +559,16 @@ GS 36.0153
 211
 
 11
-2
+4
 
+Die Kindes- und Erwachsenenschutzbehörden haben der Sicherheitsdirektion
+Personendaten sowie besondere Personendaten, die sie zur Erfüllung ihrer
+Aufsichtstätigkeit benötigt, bekannt zu geben.
+§ 66 *
+Rechtsmittelinstanz
+1
+Das Kantonsgericht, Abteilung Verfassungs- und Verwaltungsrecht, ist zuständig für die Beurteilung von Beschwerden gegen Entscheide der Kindesund Erwachsenenschutzbehörde (Artikel 450 Absatz 1 ZGB) sowie gegen Entscheide auf dem Gebiet der fürsorgerischen Unterbringung (Artikel 439 Absatz 1 ZGB). Vorbehalten bleibt Absatz 3.
+2
 Das Verfahren richtet sich nach Artikel 450 - 450e ZGB. Im Übrigen sind die
 Bestimmungen des kantonalen Verwaltungsprozessrechts anwendbar.
 3
@@ -591,6 +599,15 @@ die Eröffnung von Amtes wegen.
 2
 Die Rechtshängigkeit des Verfahrens ist den betroffenen Personen schriftlich
 oder mündlich mitzuteilen. Erfolgt eine mündliche Mitteilung, so ist dies schriftlich festzuhalten.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0153
+
+12
+
+211
+
 § 69 *
 Spruchkörper
 1
@@ -605,14 +622,6 @@ Der Spruchkörper fasst seine Entscheide aufgrund der Akten. Er kann betroffene 
 Das Verfahren richtet sich nach Artikel 443 ff. sowie Artikel 314 ff. ZGB. Im
 Übrigen sind die Bestimmungen des kantonalen Verwaltungsverfahrensrechts
 anwendbar.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0153
-
-12
-
-211
-
 § 70 *
 Anhörung
 1
@@ -647,7 +656,16 @@ Die Kindes- und Erwachsenenschutzbehörde führt ein Register über die Personen
 2
 Privatpersonen, welche ein Interesse glaubhaft machen, erhalten Auskunft
 über eine Einzelperson aus dem Register.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0153
+
+13
+
+211
+
 3
+
 Behörden erhalten über eine Einzelperson Auskunft über diejenigen Daten
 aus dem Register, die sie zur Erfüllung ihrer gesetzlichen Aufgaben benötigen.
 
@@ -658,17 +676,7 @@ Entschädigung der Mandatsführung
 Können die Entschädigung und der Spesenersatz für die Mandatsführung
 nicht aus dem Vermögen der betroffenen Person oder von allfällig unterhaltsoder unterstützungspflichtigen Personen derselben bezahlt werden, tragen die
 Einwohnergemeinden diese Kosten.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0153
-
-13
-
-211
-
 2
-
 Kommt die betroffene Person nachträglich in günstige wirtschaftliche Verhältnisse, können die Einwohnergemeinden, die für die Kosten gemäss Absatz 1
 aufgekommen sind, diese innert 10 Jahren seit Festsetzung der Entschädigung
 bzw. des Spesenersatzes zur Nachzahlung der Kosten verpflichten und auf zi vilgerichtlichem Wege die Nachzahlung einklagen.
@@ -693,12 +701,6 @@ Schlussbericht erfolgt innert weiterer 3 Monate.
 6
 Werden die Rechnung und der Bericht nicht fristgerecht vorgelegt, kann die
 Kindes- und Erwachsenenschutzbehörde diese auf Kosten der Mandatsträgerin bzw. des Mandatsträgers durch eine Drittperson erstellen lassen. Das Glei che gilt bei mangelhafter Rechnungsablage und Berichterstattung.
-§ 75 *
-Kontrolle der Buchhaltung der Berufsbeistandschaften
-1
-Die Einwohnergemeinden kontrollieren periodisch bei den Berufsbeistandschaften die Buchhaltung und Gesamtbilanz sowie die Einhaltung der Vorschriften des Bundes über die Anlage und Aufbewahrung der Vermögen.
-2
-Der Regierungsrat regelt die Anforderungen an die Personen, welche Kontrollen im Sinne von Absatz 1 vornehmen können.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -707,6 +709,13 @@ GS 36.0153
 14
 
 211
+
+§ 75 *
+Kontrolle der Buchhaltung der Berufsbeistandschaften
+1
+Die Einwohnergemeinden kontrollieren periodisch bei den Berufsbeistandschaften die Buchhaltung und Gesamtbilanz sowie die Einhaltung der Vorschriften des Bundes über die Anlage und Aufbewahrung der Vermögen.
+2
+Der Regierungsrat regelt die Anforderungen an die Personen, welche Kontrollen im Sinne von Absatz 1 vornehmen können.
 
 4.2.4 Pflegekinderwesen, Unterhaltskosten *
 § 76 *
@@ -736,15 +745,6 @@ Verzuge liegt. Vorbehalten bleibt § 63 Absatz 4 dieses Gesetzes.
 Fürsorgerische Unterbringung ohne Gefahr im Verzuge, Verfahren
 1
 Liegt keine Gefahr im Verzuge, klärt die Erwachsenenschutzbehörde die persönlichen Verhältnisse der betroffenen Person umfassend ab.
-2
-Der Spruchkörper der Erwachsenenschutzbehörde hört in der Regel als
-Kollegium die betroffene Person persönlich an.
-3
-Nötigenfalls ist der Bericht oder das Gutachten von Sachverständigen einzuholen.
-4
-Ist eine psychiatrische Begutachtung unerlässlich und kann diese nicht ambulant durchgeführt werden, weist die Erwachsenenschutzbehörde die betroffene
-Person zur Begutachtung in eine geeignete Einrichtung ein. Die Bestimmungen
-über das Verfahren bei fürsorgerischer Unterbringung sind sinngemäss anwendbar.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0153
@@ -753,6 +753,16 @@ GS 36.0153
 
 211
 
+2
+
+Der Spruchkörper der Erwachsenenschutzbehörde hört in der Regel als
+Kollegium die betroffene Person persönlich an.
+3
+Nötigenfalls ist der Bericht oder das Gutachten von Sachverständigen einzuholen.
+4
+Ist eine psychiatrische Begutachtung unerlässlich und kann diese nicht ambulant durchgeführt werden, weist die Erwachsenenschutzbehörde die betroffene
+Person zur Begutachtung in eine geeignete Einrichtung ein. Die Bestimmungen
+über das Verfahren bei fürsorgerischer Unterbringung sind sinngemäss anwendbar.
 § 80 *
 
 Fürsorgerische Unterbringung bei Gefahr im Verzuge, Verfahren
@@ -784,14 +794,6 @@ Fürsorgerische Unterbringung bei Gefahr im Verzuge, Dauer
 Die bei Gefahr im Verzuge in einer Einrichtung untergebrachte Person wird
 spätestens nach 6 Wochen entlassen, sofern nicht bis zu diesem Zeitpunkt ein
 vollstreckbarer Unterbringungsentscheid der Erwachsenenschutzbehörde vorliegt.
-§ 82 *
-Entlassung
-1
-Jedes Mitglied der Spruchkörper der Erwachsenenschutzbehörden ist bei fürsorgerischer Unterbringung bei Gefahr im Verzuge zuständig für die Entlassung, ansonsten ist der Spruchkörper der Erwachsenenschutzbehörde als
-Kollegium zuständig. Vorbehalten bleibt § 63 Absatz 4 dieses Gesetzes.
-2
-Die ärztliche Leitung der Einrichtung überprüft laufend, ob die Voraussetzungen für die fürsorgerische Unterbringung noch erfüllt sind. Ist dies nicht der
-Fall, so stellt sie unverzüglich der Erwachsenenschutzbehörde Antrag auf Entlassung.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0153
@@ -800,8 +802,15 @@ GS 36.0153
 
 211
 
+§ 82 *
+Entlassung
+1
+Jedes Mitglied der Spruchkörper der Erwachsenenschutzbehörden ist bei fürsorgerischer Unterbringung bei Gefahr im Verzuge zuständig für die Entlassung, ansonsten ist der Spruchkörper der Erwachsenenschutzbehörde als
+Kollegium zuständig. Vorbehalten bleibt § 63 Absatz 4 dieses Gesetzes.
+2
+Die ärztliche Leitung der Einrichtung überprüft laufend, ob die Voraussetzungen für die fürsorgerische Unterbringung noch erfüllt sind. Ist dies nicht der
+Fall, so stellt sie unverzüglich der Erwachsenenschutzbehörde Antrag auf Entlassung.
 3
-
 Die Erwachsenenschutzbehörde überprüft spätestens 6 Monate nach Beginn
 der fürsorgerischen Unterbringung ohne Gefahr im Verzuge, ob die Voraussetzungen noch erfüllt sind und ob die Einrichtung weiterhin geeignet ist. Innerhalb von weiteren 6 Monaten ist eine zweite Überprüfung vorzunehmen, anschliessend so oft wie nötig, mindestens aber jährlich (Artikel 431 ZGB). § 79
 dieses Gesetzes gilt sinngemäss.
@@ -824,6 +833,15 @@ fürsorgerischen Unterbringung gehen unter Vorbehalt der Absätze 3 und 4 zulast
 Sie werden durch die Einwohnergemeinden des Kindes- und Erwachsenenschutzkreises, deren Erwachsenenschutzbehörde die fürsorgerische Unterbringung angeordnet hat, übernommen, wenn sich aufgrund richterlicher Feststellung erweist, dass die Anordnung der fürsorgerischen Unterbringung unrechtmässig war.
 4
 Sie werden durch die Einrichtung übernommen, wenn sich aufgrund richterlicher Feststellung erweist, dass die Zurückbehaltung durch deren ärztliche Leitung unrechtmässig war.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0153
+
+17
+
+211
+
 § 84 *
 Beschwerde bei fürsorgerischer Unterbringung
 1
@@ -839,17 +857,9 @@ Abweisung von Entlassungsgesuchen und von Entlassungsanträgen der
 Einrichtung;
 e.
 Behandlung einer psychischen Störung ohne Zustimmung;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0153
-
-17
-
-211
-
 f.
-
 Massnahmen zur Einschränkung der Bewegungsfreiheit.
+2
 Bei fürsorgerischer Unterbringung bei Gefahr im Verzuge im Sinne von § 80
 dieses Gesetzes, bei Zurückbehaltung durch die Einrichtung sowie bei Massnahmen zur Einschränkung der Be-wegungsfreiheit ist das Präsidium des
 Kantonsgerichts, Abteilung Verfassungs und Verwaltungsrecht, zuständig.
@@ -859,8 +869,6 @@ Präsidium für die Erteilung der aufschiebenden Wirkung zuständig. Dieses
 kann andere vorsorgliche Massnahmen treffen.
 4
 Das Verfahren richtet sich nach Artikel 450 - 450e ZGB sowie nach den Bestimmungen über die verwaltungsgerichtliche Beschwerde.
-2
-
 § 85 *
 Beschwerde gegen die Kostenentscheide
 1
@@ -877,13 +885,6 @@ Vor der Aufhebung einer fürsorgerischen Unterbringung versucht die behandelnde 
 (§ 88 Absatz 1 dieses Gesetzes) mit der betroffenen Person zu vereinbaren.
 2
 Die vereinbarten Massnahmen für die Nachbetreuung oder das Nichtzustandekommen einer Vereinbarung sind schriftlich zu dokumentieren und der Erwachsenenschutzbehörde mitzuteilen.
-3
-Ist keine Vereinbarung zustande gekommen und besteht eine Rückfallgefahr
-und die Annahme, dass die betroffene Person bei einem Rückfall sich selbst an
-Leib und Leben gefährdet oder das Leben oder die körperliche Integrität Dritter
-gefährdet, ordnet die Erwachsenenschutzbehörde auf Antrag der behandelnden Ärztin oder des behandelnden Arztes die notwendigen Massnahmen für
-die Nachbetreuung an.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0153
@@ -892,6 +893,13 @@ GS 36.0153
 
 211
 
+3
+
+Ist keine Vereinbarung zustande gekommen und besteht eine Rückfallgefahr
+und die Annahme, dass die betroffene Person bei einem Rückfall sich selbst an
+Leib und Leben gefährdet oder das Leben oder die körperliche Integrität Dritter
+gefährdet, ordnet die Erwachsenenschutzbehörde auf Antrag der behandelnden Ärztin oder des behandelnden Arztes die notwendigen Massnahmen für
+die Nachbetreuung an.
 § 87 *
 Ambulante Massnahmen
 1
@@ -931,10 +939,6 @@ a.
 nach 1 Jahr oder jederzeit gemäss Anordnung der Erwachsenenschutzbehörde;
 b.
 unverzüglich, wenn sich die betroffene Person den Massnahmen widersetzt oder entzieht oder ihre Anweisungen nicht befolgt.
-2
-Liegen die Voraussetzungen für vereinbarte oder angeordnete Massnahmen
-nicht mehr vor, ist dies der Erwachsenenschutzbehörde unverzüglich zu melden.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0153
@@ -943,6 +947,10 @@ GS 36.0153
 
 211
 
+2
+
+Liegen die Voraussetzungen für vereinbarte oder angeordnete Massnahmen
+nicht mehr vor, ist dies der Erwachsenenschutzbehörde unverzüglich zu melden.
 § 90 *
 Nichtbefolgen von Massnahmen
 1
@@ -982,10 +990,6 @@ auf die Personen, welche die Verletzung absichtlich oder grobfahrlässig
 verursacht haben, sowie
 b.
 auf die Einwohnergemeinden des Kindes- und Erwachsenenschutzkreises, deren Organe des Kindes- und Erwachsenenschutzes die Verletzung verursacht haben.
-3
-Die Rückgriffsforderung verjährt 1 Jahr nach dem Tag, an dem die Anerkennung oder die rechtskräftige Feststellung der Schadenersatzpflicht des
-Kantons erfolgt ist.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0153
@@ -993,6 +997,18 @@ GS 36.0153
 211
 
 20
+3
+
+Die Rückgriffsforderung verjährt 1 Jahr nach dem Tag, an dem die Anerkennung oder die rechtskräftige Feststellung der Schadenersatzpflicht des
+Kantons erfolgt ist.
+
+4.2.9 Vorsorgeauftrag *
+§ 93a * Hinterlegung von Vorsorgeaufträgen
+1
+Vorsorgeaufträge von im Kanton wohnhaften Personen können bei der vom
+Kanton im Sinne der Artikel 504 und 505 Absatz 2 ZGB bezeichneten Amtsstelle zur Aufbewahrung hinterlegt werden.
+2
+Die im Sinne von Absatz 1 zuständige Amtsstelle führt über hinterlegte Vorsorgeaufträge ein Verzeichnis und bewahrt sie an einem sicheren Ort auf.
 § § 94 - 103 *
 
 …
@@ -1021,25 +1037,7 @@ c.
 die Mitteilung der Willensvollstreckung (Artikel 517 Absatz 2 ZGB);
 d.
 die amtliche Verwaltung des Vermögens der verschollenen Person (Artikel 548 Absatz 1 ZGB);
-e.
-die Massregeln zur Sicherung des Erbgangs: Siegelung, Inventar, Anordnung der Erbschaftsverwaltung (Artikel 551 - 554 ZGB);
-f.
-den Erbenruf (Artikel 555 Absatz 1 ZGB);
-g.
-die Eröffnung von letztwilligen Verfügungen sowie von Ehe- und Erbverträgen (Artikel 556 - 558 ZGB);
-h.
-die Ausstellung der Erbenbescheinigung (Artikel 559 Absatz 1 ZGB);
-i.
-die Entgegennahme von Erbschaftsausschlagungen und Anordnung weiterer Massnahmen (Artikel 570, 574 - 576 ZGB);
-j.
-das öffentliche Inventar (Artikel 580 - 584 ZGB);
-k.
-die Bewilligung zur Fortsetzung des Geschäftes (Artikel 585 Absatz 2
-ZGB);
-l.
-die amtliche Liquidation (Artikel 595 Absatz 1 ZGB);
-m. die Aufsicht über Erbschaftsverwalterin oder Erbschaftsverwalter und Willensvollstreckerin oder Willensvollstrecker (Artikel 595 Absatz 3 ZGB);
-vorbehalten bleibt § 106 Buchstabe d dieses Gesetzes;
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0153
@@ -1048,8 +1046,19 @@ GS 36.0153
 
 211
 
-n.
+e.
 
+die Massregeln zur Sicherung des Erbgangs: Siegelung, Inventar, Anordnung der Erbschaftsverwaltung (Artikel 551 - 554 ZGB);
+den Erbenruf (Artikel 555 Absatz 1 ZGB);
+die Eröffnung von letztwilligen Verfügungen sowie von Ehe- und Erbverträgen (Artikel 556 - 558 ZGB);
+die Ausstellung der Erbenbescheinigung (Artikel 559 Absatz 1 ZGB);
+die Entgegennahme von Erbschaftsausschlagungen und Anordnung weiterer Massnahmen (Artikel 570, 574 - 576 ZGB);
+das öffentliche Inventar (Artikel 580 - 584 ZGB);
+die Bewilligung zur Fortsetzung des Geschäftes (Artikel 585 Absatz 2
+ZGB);
+die amtliche Liquidation (Artikel 595 Absatz 1 ZGB);
+die Aufsicht über Erbschaftsverwalterin oder Erbschaftsverwalter und Willensvollstreckerin oder Willensvollstrecker (Artikel 595 Absatz 3 ZGB);
+vorbehalten bleibt § 106 Buchstabe d dieses Gesetzes;
 die Ernennung einer Erbenvertreterin oder eines Erbenvertreters (Artikel 602 Absatz 3 ZGB);
 die Mitwirkung bei der Teilung (Artikel 609 ZGB);
 die Bildung von Losen (Artikel 611 Absatz 2 ZGB);
@@ -1060,6 +1069,16 @@ die Aufbewahrung von Vermögensverträgen (Artikel 25 PartG);
 die Eröffnung von Vermögensverträgen (Artikel 25 PartG).
 die Fristverlängerung für die Erklärung über Erwerb einer Erbschaft (Artikel 576 und 587 ZGB).
 
+f.
+g.
+h.
+i.
+j.
+k.
+l.
+m.
+
+n.
 o.
 p.
 q.
@@ -1080,6 +1099,15 @@ die Aufsicht über das Erbschaftswesen;
 c.
 die Aufsicht über die durch die Zivilrechtsverwaltung durchgeführten Erbschaftsliquidationen, Erbschaftsverwaltungen, Erbschaftsvertretungen
 und Willensvollstreckungen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0153
+
+22
+
+211
+
 § 107 * Regierungsrat
 1
 Der Regierungsrat ist zuständig für die Beurteilung von Beschwerden gegen
@@ -1095,17 +1123,7 @@ Verschollenerklärung einer zuletzt im Kanton Basel-Landschaft wohnhaften
 Person verurkundet. Das Zivilstandsamt ist zudem bei der Ermittlung der gesetzlichen Erbinnen und Erben behilflich, sofern es persönlichen Kontakt mit
 Angehörigen oder sonstigen Personen im Zusammenhang mit dem Todesfall
 hat. *
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0153
-
-22
-
-211
-
 2
-
 Der Einwohnergemeinde des letzten Wohnsitzes einer verstorbenen Person
 obliegt die Meldepflicht gemäss Absatz 1, sofern der Tod von einem Zivilstandsamt ausserhalb des Kantons Basel-Landschaft verurkundet wurde.
 3
@@ -1134,9 +1152,17 @@ Inventar
 1
 Nach jedem Todesfall wird ein Inventar aufgenommen; die Inventaraufnahme
 kann unterbleiben, wenn anzunehmen ist, dass kein Vermögen vorhanden ist.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0153
+
+23
+
+211
+
 2
+
 Bei geringfügigem Nachlass wird ein Inventarbericht erstellt.
-3
 Ein Nebeninventar wird aufgenommen auf Antrag
 a.
 einer Erbin oder eines Erben,
@@ -1157,13 +1183,7 @@ Auskunft geben können oder die deren Vermögensstücke besitzen (z.B. Erbin
 oder Erbe; Hausgenossinnen oder Hausgenossen der verstorbenen Person;
 Personen, die Vermögensstücke der verstorbenen Person verwalten oder verwahren), sind auf Anfrage der Zivilrechtsverwaltung zur wahrheitsgemässen
 Auskunft und zur Ablieferung der Nachlassaktiven verpflichtet. *
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0153
-
-23
-
-211
+3
 
 § 111 * Eröffnung von Ehe-, Erb- und Vermögensverträgen
 1
@@ -1188,7 +1208,16 @@ Die Zivilrechtsverwaltung oder die von ihr bestellte Erbschaftsverwaltung trifft
 die nötigen sichernden Massnahmen und hat die Verwaltung nach Massgabe
 des ZGB bis zur Entscheidung der Erbinnen und Erben über die Annahme der
 Erbschaft zu führen. *
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0153
+
+24
+
+211
+
 2
+
 Fahrnisgegenstände, die leicht entwendet werden könnten, bares Geld und
 Wertpapiere sind nach ihrer Aufzeichnung im Inventar an sicherem Orte aufzubewahren. Grössere Barbeträge sind zu Gunsten der Erbmasse verzinslich anzulegen.
 3
@@ -1204,14 +1233,6 @@ Gewerbebetriebes der Erbschaft zum Nachteil gereichen könnte.
 6
 Unbekannte Erbinnen und Erben sind im Amtsblatt und nötigenfalls in weiteren Publikationsorganen aufzufordern, sich zu melden (Artikel 555 ZGB). Die
 Zivilrechtsverwaltung geht Hinweisen von Drittpersonen nach und nimmt weitere Abklärungen vor. *
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0153
-
-24
-
-211
-
 § 114
 Rechnungsruf
 1
@@ -1231,6 +1252,14 @@ Gläubigern zugute.
 Erwerb durch das Gemeinwesen
 1
 Die Bestimmungen über das öffentliche Inventar finden sinngemäss Anwendung auf den Rechnungsruf gemäss Artikel 592 ZGB.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0153
+
+25
+
+211
 
 5.4 Erbteilung
 § 117
@@ -1256,13 +1285,6 @@ Verfügung den Anrechnungswert für Grundstücke fest (Artikel 618 ff. ZGB). *
 Gegen diese Schätzung kann innert 10 Tagen beim Regierungsrat Beschwerde erhoben werden.
 3
 Nötigenfalls können Sachverständige beigezogen werden.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0153
-
-25
-
-211
 
 5.5 Erbschaftsanfall an Gemeinwesen
 § 120
@@ -1271,6 +1293,14 @@ Erbschaftsanfall an Gemeinde und Kanton
 Hinterlässt die Erblasserin oder der Erblasser im Sinne von Artikel 466 ZGB
 keine erbberechtigten Personen, so fällt die Erbschaft zu 50% an die
 Einwohnergemeinde des letzten Wohnsitzes der Erblasserin oder des Erblassers und zu 50% an den Kanton.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0153
+
+26
+
+211
 
 6 Sachenrecht
 
@@ -1310,13 +1340,6 @@ e.
 die Bewilligung zum Betrieb eines Pfandleihgewerbes (Artikel 907 ZGB).
 2
 Das Nähere über das Fundwesen regelt der Regierungsrat.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0153
-
-26
-
-211
 
 6.2 Bestandteile und Zugehör, herrenloses Land
 § 125
@@ -1326,13 +1349,23 @@ Als Bestandteile einer unbeweglichen Sache im Sinne von Artikel 642 Absatz 2 ZGB
 a.
 bei Grundstücken, die darauf wachsenden Pflanzen und deren Früchte,
 solange sie mit dem Grundstück verbunden bleiben;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0153
+
+27
+
+211
+
 b.
+
 bei Gebäuden, was mit denselben niet- und nagelfest verbunden ist und
 von denselben ohne Beschädigung nicht abgetrennt werden kann, wie
 eingemauerte Schränke, mit dem Gebäude verbundene Einrichtungen
 von Triebwerken (Wasserräder, Turbinen, Transmissionen), nicht transportable Pressen, Gewächshäuser, Frühtreibkasten, in den Boden eingebaute oder mit einer Feuermauer in feste Verbindung gebrachte Öfen und
 Herde, Ventilatoren, elektrische Leitungen, Gas- und Wasserleitungen,
 Beleuchtungseinrichtungen usw.
+
 § 126
 Zugehör
 1
@@ -1359,20 +1392,23 @@ Herrenloses Land
 Herrenloses Land fällt in das Eigentum der Einwohnergemeinde, wo es sich
 befindet (Artikel 664 Absatz 3 ZGB).
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0153
-
-27
-
-211
-
 6.3 Nachbarrecht
 § 128
 Grabungen und Bauten
 1
 In Bezug auf Grabungen, Aufschüttungen und Bauten sind die Vorschriften
 des Raumplanungs- und Baugesetzes vom 8. Januar 1998 1) anzuwenden.
+
+1) GS 33.0289, SGS 400
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0153
+
+28
+
+211
+
 § 129
 Nachbarliche Zutrittsrechte
 1
@@ -1391,7 +1427,7 @@ Grünhecken dürfen gegen den Willen der nachbarlichen Grundeigentümerschaft ni
 Distanz von derselben gehalten werden.
 2
 Für andere Einfriedungen gelten die Bestimmungen des Raumplanungs- und
-Baugesetzes vom 8. Januar 19982) (RBG).
+Baugesetzes vom 8. Januar 19981) (RBG).
 § 131
 Pflanzen
 1
@@ -1409,24 +1445,25 @@ nicht näher als 2 m von der Nachbargrenze entfernt gepflanzt werden.
 Überragende Äste und eindringende Wurzeln fruchttragender Bäume hat die
 Nachbarschaft, soweit sie dadurch in der Benützung ihres Landes nicht gehindert wird, zu dulden. Sie hat aber ein Recht auf die an den überragenden Ästen
 wachsenden Früchte (Anries).
-1) GS 33.0289, SGS 400
-2) GS 33.0289, SGS 400
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0153
-
-28
-
-211
-
 § 132
 Wald
 1
 Soweit Wald an Wald grenzt, ist die Marchlinie auf einen halben Meter nach
 jeder Seite hin offen zu halten. Dieser Abstand gilt auch für Neuanpflanzungen
 von Wald gegenüber bestehendem Wald einer anderen Eigentümerschaft.
+
+1) GS 33.0289, SGS 400
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0153
+
+29
+
+211
+
 2
+
 Soweit Wald an Kulturland grenzt, ist für neue Waldanlagen auf bisher landwirtschaftlich genutztem Boden ein Abstand von 6 m von den Nachbargrundstücken, gegenüber Reben ein solcher von 10 m einzuhalten.
 § 133
 Abweichende Vereinbarungen, Klage auf Beseitigung
@@ -1466,7 +1503,7 @@ Schaden entsteht.
 
 GS 36.0153
 
-29
+30
 
 211
 
@@ -1510,7 +1547,7 @@ bedarf es der Bewilligung des Regierungsrates. Diese Bewilligung ist auf längst
 
 GS 36.0153
 
-30
+31
 
 211
 
@@ -1561,7 +1598,7 @@ GS 36.0153
 
 211
 
-31
+32
 § 145
 
 Verbot von neuen Parzellen ohne Anstoss an öffentlichen
@@ -1619,7 +1656,7 @@ GS 35.0316, SGS 445
 
 GS 36.0153
 
-32
+33
 
 211
 
@@ -1672,7 +1709,7 @@ fest.
 
 GS 36.0153
 
-33
+34
 
 211
 
@@ -1722,7 +1759,7 @@ kann die Zugangsberechtigung aufgehoben werden. *
 
 GS 36.0153
 
-34
+35
 
 211
 
@@ -1779,7 +1816,7 @@ regelt die Entschädigung im Sinne von Artikel 416 ZGB. *
 
 GS 36.0153
 
-35
+36
 
 211
 
@@ -1827,7 +1864,7 @@ bei Gefahr der Verwirkung ihrer Ansprüche gegenüber Dritten.
 
 GS 36.0153
 
-36
+37
 
 211
 
@@ -1878,7 +1915,7 @@ GS 36.0153
 
 211
 
-37
+38
 
 § 167
 Bekanntgabe der Vollendung der Grundbuchanlegung
@@ -1926,7 +1963,7 @@ Das Dekret regelt das Verhältnis der Beitragspflichten.
 
 GS 36.0153
 
-38
+39
 
 211
 
@@ -1981,7 +2018,7 @@ Sie sorgen für die Einhaltung des Datenschutzes in ihrem Bereich.
 
 GS 36.0153
 
-39
+40
 
 211
 
@@ -2020,7 +2057,7 @@ Geodaten mit Personendaten ist nicht zulässig. Vorbehalten bleiben anderweitige
 
 GS 36.0153
 
-40
+41
 
 211
 
@@ -2073,7 +2110,7 @@ lassen.
 
 GS 36.0153
 
-41
+42
 
 211
 
@@ -2117,7 +2154,7 @@ GS 36.0153
 
 211
 
-42
+43
 4
 
 Die Kindes- und Erwachsenenschutzbehörden haben im Laufe des Jahres
@@ -2177,7 +2214,7 @@ GS 36.204
 
 GS 36.0153
 
-43
+44
 
 211
 
@@ -2239,7 +2276,7 @@ GS 36.0153
 
 211
 
-44
+45
 9.3 Aufhebung bisherigen Rechts und Inkrafttreten
 
 § 196
@@ -2281,7 +2318,7 @@ GS 36.0153
 
 211
 
-45
+46
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -2680,7 +2717,7 @@ GS 36.0153
 
 211
 
-46
+47
 Beschluss
 
 Inkraft seit
@@ -3107,7 +3144,7 @@ GS 36.0153
 
 211
 
-47
+48
 Beschluss
 
 Inkraft seit
@@ -3498,13 +3535,90 @@ Name und Inhalt geändert
 
 GS 2014.045
 
+16.06.2016
+
+01.01.2017
+
+§ 63 Abs. 3
+
+geändert
+
+GS 2016.040
+
+16.06.2016
+
+01.01.2017
+
+§ 63 Abs. 3bis
+
+eingefügt
+
+GS 2016.040
+
+16.06.2016
+
+01.01.2017
+
+§ 63 Abs. 3ter
+
+eingefügt
+
+GS 2016.040
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0153
 
 211
 
-48
+49
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+16.06.2016
+
+01.01.2017
+
+Titel 4.2.9
+
+eingefügt
+
+GS 2016.040
+
+16.06.2016
+
+01.01.2017
+
+§ 93a
+
+eingefügt
+
+GS 2016.040
+
+16.06.2016
+
+01.01.2017
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2016.040
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0153
+
+211
+
+50
 
 Änderungstabelle - Nach Artikel
 Element
@@ -3857,6 +3971,36 @@ totalrevidiert
 
 GS 37.893
 
+§ 63 Abs. 3
+
+16.06.2016
+
+01.01.2017
+
+geändert
+
+GS 2016.040
+
+§ 63 Abs. 3bis
+
+16.06.2016
+
+01.01.2017
+
+eingefügt
+
+GS 2016.040
+
+§ 63 Abs. 3ter
+
+16.06.2016
+
+01.01.2017
+
+eingefügt
+
+GS 2016.040
+
 § 64
 
 08.03.2012
@@ -3866,6 +4010,23 @@ GS 37.893
 totalrevidiert
 
 GS 37.893
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0153
+
+211
+
+51
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 65
 
@@ -3896,23 +4057,6 @@ Titel 4.2.2
 geändert
 
 GS 37.893
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0153
-
-211
-
-49
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 67
 
@@ -4244,6 +4388,26 @@ totalrevidiert
 
 GS 37.893
 
+Titel 4.2.9
+
+16.06.2016
+
+01.01.2017
+
+eingefügt
+
+GS 2016.040
+
+§ 93a
+
+16.06.2016
+
+01.01.2017
+
+eingefügt
+
+GS 2016.040
+
 § § 94 - 103
 
 08.03.2012
@@ -4273,6 +4437,23 @@ GS 37.1072
 geändert
 
 GS 37.1072
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0153
+
+211
+
+52
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 105 Abs. 1
 
@@ -4323,23 +4504,6 @@ GS 37.1072
 geändert
 
 GS 37.1072
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0153
-
-211
-
-50
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 108 Abs. 3
 
@@ -4701,6 +4865,23 @@ eingefügt
 
 GS 37.893
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0153
+
+211
+
+53
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 Anhang 1
 
 16.05.2013
@@ -4720,6 +4901,16 @@ Anhang 1
 Name und Inhalt geändert
 
 GS 2014.045
+
+Anhang 1
+
+16.06.2016
+
+01.01.2017
+
+Inhalt geändert
+
+GS 2016.040
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -4755,6 +4946,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+16.06.2014
+
+2016.040
+
+01.01.2071
+
+LRV 2016/029
 
 16.01.2014
 
