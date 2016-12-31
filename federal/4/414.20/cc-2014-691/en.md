@@ -4,8 +4,8 @@ sr: "414.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/691"
 title: "Bundesgesetz vom 30. September 2011 über die Förderung der Hochschulen und die Koordination im schweizerischen Hochschulbereich (Hochschulförderungs- und -koordinationsgesetz, HFKG)"
 lang: "en"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/691/20150101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2014-691-20150101-en-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/691/20170101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2014-691-20170101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
