@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "220.000"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "rm"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/52703/rm"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/245159/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9902"
 format: "pdf"
 ---
@@ -13,11 +13,11 @@ format: "pdf"
 
 Lescha introductiva tar la lescha federala davart la
 scussiun ed il concurs (LItLSC)
-dals 23-04-2014 (versiun dals 01-01-2016)
+dals 23-04-2014 (versiun dals 01-01-2017)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 31 da la constituziun chantunala2),
-suenter avair gì invista da la missiva da la regenza dals 14 da schaner 2014 3),
+suenter avair gì invista da la missiva da la regenza dals 14 da schaner 20143),
 concluda:
 
 1. Uffizi da scussiun e da concurs
@@ -148,17 +148,17 @@ prescripziuns expressivas da far in'annunzia u ina communicaziun a las autoritad
 Art. 10
 Prescripziuns da procedura
 1
-Uschenavant che la lescha federala davart la scussiun ed il concurs 1) e questa lescha
+Uschenavant che la lescha federala davart la scussiun ed il concurs 4) e questa lescha
 na cuntegnan naginas prescripziuns, sa drizza la procedura tenor il cudesch da
-procedura civila2) e tenor la legislaziun introductiva chantunala.
+procedura civila5) e tenor la legislaziun introductiva chantunala.
 Art. 11
 Responsabladad
 1
 La responsabladad civila sa drizza tenor ils artitgels 5 e 6 da la lescha federala
-davart la scussiun ed il concurs3).
-1)
-2)
-3)
+davart la scussiun ed il concurs6).
+4)
+5)
+6)
 
 CS 281.1
 CS 272
@@ -169,7 +169,7 @@ CS 281.1
 220.000
 2
 
-En la procedura tenor la lescha davart la responsabladad dal stadi 4) po il chantun
+En la procedura tenor la lescha davart la responsabladad dal stadi 7) po il chantun
 prender regress sin las persunas che han chaschunà illegalmain il donn cun violar
 intenziunadamain u per greva negligientscha lur obligaziun d'uffizi.
 Art. 12
@@ -180,7 +180,7 @@ persunas auxiliaras, las persunas ch'èn incumbensadas cun l'administraziun
 extrauffiziala dal concurs, cun la curatura u cun la liquidaziun, las autoritads da
 surveglianza, las autoritads giudizialas sco er la polizia cunter pretensiuns
 d'indemnisaziun per donns tenor l'artitgel 5 da la lescha federala davart la scussiun
-ed il concurs5) che quellas u quels chaschunan illegalmain ademplind las
+ed il concurs8) che quellas u quels chaschunan illegalmain ademplind las
 incumbensas che vegnan attribuidas ad ellas ed ad els tras la lescha federala.
 2
 La regenza fixescha l'autezza da la summa da garanzia e d'ina eventuala resalva
@@ -194,7 +194,7 @@ Autoritad da surveglianza
 1
 L'unica autoritad chantunala da surveglianza tenor l'artitgel 13 sco er l'unica
 instanza da recurs tenor l'artitgel 17 da la lescha federala davart la scussiun ed il
-concurs6) è la dretgira chantunala.
+concurs9) è la dretgira chantunala.
 Art. 14
 
 Incumbensas
@@ -212,9 +212,9 @@ Art. 15
 L'autoritad da surveglianza sto examinar u laschar examinar regularmain la gestiun
 dals uffizis da scussiun e da concurs e prenda las mesiras adattadas per impedir u per
 eliminar stadis inadequats u irregulars.
-4)
-5)
-6)
+7)
+8)
+9)
 
 4
 
@@ -240,7 +240,8 @@ Art. 16
 Cumpetenza disciplinara
 1
 L'autoritad da surveglianza exequescha las cumpetenzas disciplinaras che tutgan ad
-ella tenor l'artitgel 14 alinea 2 da la lescha federala davart la scussiun ed il concurs 1).
+ella tenor l'artitgel 14 alinea 2 da la lescha federala davart la scussiun ed il
+concurs10).
 
 2.2. PROCEDURA
 Art. 17
@@ -248,7 +249,7 @@ Art. 17
 Procedura davant la dretgira chantunala
 1. sco autoritad da surveglianza
 1
-Recurs tenor l'artitgel 17 da la lescha federala davart la scussiun ed il concurs 2) sco
+Recurs tenor l'artitgel 17 da la lescha federala davart la scussiun ed il concurs 11) sco
 er dumondas e denunzias ston vegnir inoltradas en scrit.
 2
 L'autoritad da surveglianza procura per las consultaziuns necessarias e sclerescha
@@ -257,7 +258,7 @@ d'uffizi ils fatgs.
 Las partidas na vegnan betg convocadas.
 4
 Dal rest èn applitgablas confurm al senn las disposiziuns dal cudesch da procedura
-civila3).
+civila12).
 Art. 18
 2. sco autoritad disciplinara
 1
@@ -272,36 +273,36 @@ da prender posiziun; sche necessari sto vegnir fatga ina tractativa a bucca.
 4
 La decisiun disciplinara vegn communitgada en scrit cun inditgar ils fatgs e las
 consideraziuns essenzialas.
-5
-Dal rest èn applitgablas confurm al senn las disposiziuns da la lescha davart la
-giurisdicziun administrativa4) concernent la procedura davant autoritads
-administrativas chantunalas.
-1)
-2)
-3)
-4)
+
+10)
 
 CS 281.1
 CS 281.1
+12)
 CS 272
-DG 370.100
+11)
 
 5
 
 220.000
+5
+
+Dal rest èn applitgablas confurm al senn las disposiziuns da la lescha davart la
+giurisdicziun administrativa13) concernent la procedura davant autoritads
+administrativas chantunalas.
 Art. 19
 Custs
 1
 Ils custs e las indemnisaziuns da las partidas sa drizzan en tut las proceduras davant
 l'autoritad da surveglianza tenor las disposiziuns dal dretg federal e – sche quellas na
-cuntegnan nagut – tenor las disposiziuns dal cudesch da procedura civila 1) e da la
+cuntegnan nagut – tenor las disposiziuns dal cudesch da procedura civila 14) e da la
 legislaziun introductiva chantunala.
 
 3. Differentas disposiziuns
 Art. 20
 Dretgira da moratori
 1
-La dretgira districtuala è la dretgira inferiura da moratori.
+La dretgira regiunala è la dretgira inferiura da moratori. *
 2
 La dretgira chantunala è la dretgira da moratori chantunala superiura.
 Art. 21
@@ -310,43 +311,43 @@ Represchentanza professiunala
 Autorisads a la represchentanza professiunala en tut las proceduras èn las
 advocatas ed ils advocats che han il dretg da represchentar partidas davant dretgiras
 svizras tenor la lescha federala davart las advocatas ed ils advocats dals 23 da
-zercladur 20002).
+zercladur 200015).
 2
 Exceptada da quai è la represchentanza en chaussas da la procedura summarica
-tenor l'artitgel 251 dal cudesch da procedura civila 3), en proceduras da recurs tenor
-l'artitgel 17 da la lescha federala davart la scussiun ed il concurs 4) sco er en
+tenor l'artitgel 251 dal cudesch da procedura civila 16), en proceduras da recurs tenor
+l'artitgel 17 da la lescha federala davart la scussiun ed il concurs 17) sco er en
 proceduras davant l'uffizi da scussiun e da concurs.
 Art. 22
 Institut da deposit
 1
 L'institut da deposit tenor ils artitgels 9 e 24 da la lescha federala davart la scussiun
-ed il concurs5) è la banca chantunala grischuna cun sias filialas.
+ed il concurs18) è la banca chantunala grischuna cun sias filialas.
 2
 La regenza po fixar ulteriurs instituts da deposit.
-Art. 23
-Polizia
-1
-En il rom da la lescha federala davart la scussiun ed il concurs 6) èn las persunas
-d'uffizi autorisadas da clamar l'agid da la polizia chantunala e communala. L'agid
-uffizial vegn per regla prestà gratuitamain.
 
-1)
-2)
-3)
-4)
-5)
-6)
+13)
+
+DG 370.100
+CS 272
+15)
+CS 935.61
+16)
+CS 272
+17)
+CS 281.1
+18)
+CS 281.1
+14)
 
 6
 
-CS 272
-CS 935.61
-CS 272
-CS 281.1
-CS 281.1
-CS 281.1
-
 220.000
+Art. 23
+Polizia
+1
+En il rom da la lescha federala davart la scussiun ed il concurs 19) èn las persunas
+d'uffizi autorisadas da clamar l'agid da la polizia chantunala e communala. L'agid
+uffizial vegn per regla prestà gratuitamain.
 Art. 24
 Execuziun sfurzada cunter corporaziuns da dretg public
 1
@@ -355,8 +356,8 @@ autras corporaziuns e cunter instituts autonoms da dretg public chantunal è la
 funcziunaria ordinaria u il funcziunari ordinari da scussiun e da concurs.
 2
 Sch'i dat motivs da recusaziun tenor l'artitgel 10 da la lescha federala davart la
-scussiun ed il concurs1), designescha l'autoritad chantunala da surveglianza l'uffizi da
-scussiun cumpetent.
+scussiun ed il concurs20), designescha l'autoritad chantunala da surveglianza l'uffizi
+da scussiun cumpetent.
 3
 Sch'i vegnan inoltradas dumondas da sequestraziun cunter vischnancas, sto l'uffizi
 da scussiun communitgar quai a l'uffizi chantunal ch'è cumpetent per la surveglianza
@@ -378,8 +379,19 @@ Art. 27
 Autoritad cumpetenta tenor l'art. 230a al. 3 LSC
 1
 Il departament ch'è responsabel per las finanzas è l'autoritad cumpetenta tenor
-l'artitgel 230a alinea 3 da la lescha federala davart la scussiun ed il concurs 2).
+l'artitgel 230a alinea 3 da la lescha federala davart la scussiun ed il concurs21).
 
+19)
+
+CS 281.1
+CS 281.1
+21)
+CS 281.1
+20)
+
+7
+
+220.000
 4. Disposiziuns finalas
 Art. 28
 Dretg transitoric
@@ -389,23 +401,10 @@ pendentas il mument da l'entrada en vigur. En cas ch'ina vischnanca vegn attribu
 ad in'autra regiun ed uschia ad in auter uffizi da scussiun e da concurs en
 consequenza da la refurma dal territori, sa drizza la cumpetenza territoriala confurm
 al senn tenor las disposiziuns da l'artitgel 53 da la lescha federala davart la scussiun
-ed il concurs3) concernent la midada da domicil.
-
-1)
-2)
-3)
-
-CS 281.1
-CS 281.1
-CS 281.1
-
-7
-
-220.000
+ed il concurs22) concernent la midada da domicil.
 2
-
 En cooperaziun cun l'organ transitoric tenor l'artitgel 103h da la lescha da
-vischnancas1) ston ils circuls ed ils districts procurar che las fatschentas dals uffizis
+vischnancas23) ston ils circuls ed ils districts procurar che las fatschentas dals uffizis
 da scussiun e da concurs vegnian surdadas confurm a l'urden.
 3
 Cur che questa lescha entra en vigur, fineschan las periodas d'uffizi currentas da las
@@ -415,33 +414,40 @@ Referendum ed entrada en vigur
 1
 Questa lescha è suttamessa al referendum facultativ.
 2
-La regenza fixescha il termin da l'entrada en vigur 2).
+La regenza fixescha il termin da l'entrada en vigur24).
 
-1)
-2)
+22)
+
+CS 281.1
+DG 175.050
+24)
+mess en vigur cun CR dals 13 da schaner 2015 per il 1. da schaner 2016
+23)
 
 8
-
-DG 175.050
-mess en vigur cun CR dals 13 da schaner 2015 per il 1. da schaner 2016
 
 220.000
 
 Tabella da las modificaziuns - tenor conclus
 Conclus
 23-04-2014
+02-02-2016
 
 Entrada en vigur
 01-01-2016
+01-01-2017
 
 Element
 relasch
+Art. 20 al. 1
 
 Modificaziun
 emprima versiun
+midada
 
 Publicaziun en la CUL
 2015-007
+2016-001
 
 9
 
@@ -450,17 +456,22 @@ Publicaziun en la CUL
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 20 al. 1
 
 10
 
 Conclus
 23-04-2014
+02-02-2016
 
 Entrada en vigur
 01-01-2016
+01-01-2017
 
 Modificaziun
 emprima versiun
+midada
 
 Publicaziun en la CUL
 2015-007
+2016-001

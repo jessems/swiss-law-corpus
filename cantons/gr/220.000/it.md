@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "220.000"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/52703/it"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/245159/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9902"
 format: "pdf"
 ---
@@ -13,9 +13,9 @@ format: "pdf"
 
 Legge d'applicazione della legge federale sulla esecuzione e
 sul fallimento (LAdLEF)
-del 23 aprile 2014 (stato 1 gennaio 2016)
+del 23 aprile 2014 (stato 1 gennaio 2017)
 
-Il Gran Consiglio del Cantone dei Grigioni 1),
+Il Gran Consiglio del Cantone dei Grigioni1),
 visto l'art. 31 della Costituzione cantonale2),
 visto il messaggio del Governo del 14 gennaio 20143),
 decide:
@@ -31,7 +31,7 @@ Due o più regioni possono unire la gestione e l'amministrazione dei loro uffici
 d'esecuzione e dei fallimenti. Una tale convenzione richiede l'approvazione
 dell'autorità di vigilanza.
 3
-Se non è garantita la gestione professionale, regolare o adeguata di un ufficio d'ese cuzione e dei fallimenti, l'autorità di vigilanza può ordinare l'unificazione della ge stione e dell'amministrazione con quelle di un altro ufficio d'esecuzione e dei fallimenti.
+Se non è garantita la gestione professionale, regolare o adeguata di un ufficio d'esecuzione e dei fallimenti, l'autorità di vigilanza può ordinare l'unificazione della gestione e dell'amministrazione con quelle di un altro ufficio d'esecuzione e dei fallimenti.
 Art. 2
 Sede
 1
@@ -71,7 +71,7 @@ Art. 4
 Tratti fondamentali dell'organizzazione
 1. Direzione
 1
-Per la direzione del suo ufficio d'esecuzione e dei fallimenti, la regione deve nomi nare un ufficiale esecutore e dei fallimenti e il suo supplente.
+Per la direzione del suo ufficio d'esecuzione e dei fallimenti, la regione deve nominare un ufficiale esecutore e dei fallimenti e il suo supplente.
 2
 Al titolare della carica compete la gestione amministrativa e tecnica dell'ufficio
 d'esecuzione e dei fallimenti, nonché di eventuali uffici esterni.
@@ -105,9 +105,7 @@ dimissioni di ufficiali.
 220.000
 2
 
-In caso di modifiche nell'organico, la regione deve pubblicare adeguatamente i
-nomi delle persone in questione. L'autorità di vigilanza informa periodicamente in
-merito all'organico degli uffici d'esecuzione e dei fallimenti.
+In caso di modifiche nell'organico, la regione deve pubblicare adeguatamente i nomi delle persone in questione. L'autorità di vigilanza informa periodicamente in merito all'organico degli uffici d'esecuzione e dei fallimenti.
 3
 Il giudice del fallimento e il giudice dei concordati sono tenuti a comunicare senza
 indugio all'autorità di vigilanza la nomina di persone incaricate della gestione commissariale, della liquidazione o dell'amministrazione speciale del fallimento.
@@ -171,7 +169,7 @@ Nei limiti del diritto federale essa può emanare circolari e istruzioni con obb
 Art. 15
 2. In particolare
 1
-L'autorità di vigilanza è tenuta a verificare o a far verificare regolarmente la gestione degli uffici d'esecuzione e dei fallimenti e adotta le misure atte a impedire o a eliminare situazioni inadeguate o irregolari.
+L'autorità di vigilanza è tenuta a verificare o a far verificare regolarmente la gestione degli uffici d'esecuzione e dei fallimenti e adotta le misure atte a impedire o a eli minare situazioni inadeguate o irregolari.
 2
 Essa provvede al regolare passaggio di consegne.
 3
@@ -233,7 +231,7 @@ d'applicazione.
 Art. 20
 Giudice dei concordati
 1
-Il Tribunale distrettuale è giudice dei concordati inferiore.
+Il tribunale regionale è giudice dei concordati inferiore. *
 2
 Il Tribunale cantonale è giudice dei concordati superiore.
 
@@ -268,7 +266,7 @@ Per l'attuazione di esecuzioni nei confronti di Cantone, comuni, altri enti e is
 autonomi di diritto pubblico cantonale è competente l'ufficiale esecutore e dei fallimenti ordinario.
 2
 Se vi sono motivi di ricusa conformemente all'articolo 10 della legge federale sulla
-esecuzione e sul fallimento, l'autorità cantonale di vigilanza designa l'ufficio d'ese cuzione competente.
+esecuzione e sul fallimento, l'autorità cantonale di vigilanza designa l'ufficio d'esecuzione competente.
 3
 Se vengono presentate domande di pignoramento contro dei comuni, l'ufficio d'esecuzione deve informare l'ufficio cantonale competente per la vigilanza sui comuni.
 Art. 25
@@ -311,9 +309,9 @@ Referendum ed entrata in vigore
 1
 La legge è soggetta a referendum facoltativo.
 2
-Il Governo stabilisce la data dell'entrata in vigore 1).
+Il Governo stabilisce la data dell'entrata in vigore4).
 
-1)
+4)
 
 Posta in vigore il 1° gennaio 2016 con DG del 13 gennaio 2015.
 
@@ -324,37 +322,47 @@ Posta in vigore il 1° gennaio 2016 con DG del 13 gennaio 2015.
 Tabella modifiche - Secondo decisione
 Decisione
 23.04.2014
+02.02.2016
 
 8
 
 Entrata in vigore
 01.01.2016
+01.01.2017
 
 Elemento
 atto normativo
+Art. 20 cpv. 1
 
 Cambiamento
 prima versione
+modifica
 
 Rimando AGS
 2015-007
+2016-001
 
 220.000
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 20 cpv. 1
 
 Decisione
 23.04.2014
+02.02.2016
 
 Entrata in vigore
 01.01.2016
+01.01.2017
 
 Cambiamento
 prima versione
+modifica
 
 Rimando AGS
 2015-007
+2016-001
 
 9

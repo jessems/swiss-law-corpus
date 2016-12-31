@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "220.000"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/52703/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/245159/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9902"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Einführungsgesetz zum Bundesgesetz über
 Schuldbetreibung und Konkurs (EGzSchKG)
-Vom 23. April 2014 (Stand 1. Januar 2016)
+Vom 23. April 2014 (Stand 1. Januar 2017)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 31 der Kantonsverfassung2),
@@ -27,7 +27,8 @@ Betreibungs- und Konkurskreise
 1
 Jede Region bildet einen Betreibungs- und Konkurskreis.
 2
-Zwei oder mehrere Regionen können die Führung und Verwaltung ihrer Betreibungs- und Konkursämter zusammenlegen. Eine solche Vereinbarung bedarf der Genehmigung der Aufsichtsbehörde.
+Zwei oder mehrere Regionen können die Führung und Verwaltung ihrer Betreibungs- und Konkursämter zusammenlegen. Eine solche Vereinbarung bedarf der
+Genehmigung der Aufsichtsbehörde.
 3
 Ist die fachliche, ordnungsgemässe oder zweckmässige Führung eines Betreibungsund Konkursamtes nicht gewährleistet, kann die Aufsichtsbehörde die Zusammenlegung der Führung und Verwaltung mit derjenigen eines anderen Betreibungs- und
 Konkursamtes anordnen.
@@ -75,7 +76,7 @@ deren Stellvertreterin oder Stellvertreter zu ernennen.
 Der Amtsinhaberin oder dem Amtsinhaber obliegt die administrative und fachliche
 Führung des Betreibungs- und Konkursamtes sowie allfälliger Aussenstellen.
 3
-Als Betreibungs- und Konkursbeamtin oder Betreibungs- und Konkursbeamter sowie Stellvertreterin oder Stellvertreter kann eingesetzt werden, wer über die erforderliche persönliche und fachliche Eignung verfügt. Einzelheiten regelt die Regie rung durch Verordnung.
+Als Betreibungs- und Konkursbeamtin oder Betreibungs- und Konkursbeamter sowie Stellvertreterin oder Stellvertreter kann eingesetzt werden, wer über die erforderliche persönliche und fachliche Eignung verfügt. Einzelheiten regelt die Regierung durch Verordnung.
 Art. 5
 2. übrige Angestellte
 1
@@ -88,7 +89,7 @@ und Unterschriftsberechtigungen der übrigen Angestellten zu enthalten.
 Art. 6
 3. Anstellung und berufliche Vorsorge
 1
-Das Arbeitsverhältnis sämtlicher Betreibungs- und Konkursbeamtinnen und Betreibungs- und Konkursbeamten sowie der übrigen Angestellten wird mit öffentlich-rechtlichem Vertrag begründet.
+Das Arbeitsverhältnis sämtlicher Betreibungs- und Konkursbeamtinnen und Betreibungs- und Konkursbeamten sowie der übrigen Angestellten wird mit öffentlichrechtlichem Vertrag begründet.
 2
 Soweit das Organisationsreglement keine abweichenden Bestimmungen enthält,
 gelangen die Bestimmungen des kantonalen Personal- und Vorsorgerechts zur Anwendung.
@@ -125,7 +126,7 @@ Art. 10
 Verfahrensvorschriften
 1
 Soweit das Bundesgesetz über Schuldbetreibung und Konkurs und dieses Gesetz
-keine Vorschriften enthalten, richtet sich das Verfahren nach der Zivilprozessord nung und der kantonalen Einführungsgesetzgebung.
+keine Vorschriften enthalten, richtet sich das Verfahren nach der Zivilprozessordnung und der kantonalen Einführungsgesetzgebung.
 Art. 11
 Verantwortlichkeit
 1
@@ -149,15 +150,14 @@ Schadenersatzansprüche für Schäden gemäss Artikel 5 des Bundesgesetzes über
 Schuldbetreibung und Konkurs, die diese bei der Erfüllung der Aufgaben, die ihnen
 das Bundesgesetz zuweist, widerrechtlich verursachen.
 2
-Die Regierung legt die Höhe der Garantiesumme und eines allfälligen Selbstbehaltes fest, bestimmt die Aufteilung der Prämien und regelt weitere Einzelheiten in einer Verordnung.
+Die Regierung legt die Höhe der Garantiesumme und eines allfälligen Selbstbehaltes fest, bestimmt die Aufteilung der Prämien und regelt weitere Einzelheiten in ei ner Verordnung.
 
 2. Aufsicht
 2.1. BEHÖRDE UND AUFGABEN
 Art. 13
 Aufsichtsbehörde
 1
-Einzige kantonale Aufsichtsbehörde gemäss Artikel 13 und Beschwerdeinstanz
-gemäss Artikel 17 des Bundesgesetzes über Schuldbetreibung und Konkurs ist das
+Einzige kantonale Aufsichtsbehörde gemäss Artikel 13 und Beschwerdeinstanz gemäss Artikel 17 des Bundesgesetzes über Schuldbetreibung und Konkurs ist das
 Kantonsgericht.
 Art. 14
 
@@ -175,8 +175,8 @@ Die Aufsichtsbehörde hat die Geschäftsführung der Betreibungs- und Konkursäm
 2
 Sie sorgt für eine ordnungsgemässe Amtsübergabe.
 3
-Sie kann Einführungs- und Weiterbildungskurse durchführen und die Teilnahme für
-obligatorisch erklären.
+Sie kann Einführungs- und Weiterbildungskurse durchführen und die Teilnahme
+für obligatorisch erklären.
 4
 Sie kann einen Beratungsdienst unterhalten, der die Betreibungs- und Konkursämter in Fragen der allgemeinen Geschäftsführung und in konkreten Einzelfällen berät.
 5
@@ -209,7 +209,8 @@ Im Übrigen sind die Bestimmungen der Zivilprozessordnung sinngemäss anwendbar.
 Art. 18
 2. als Disziplinarbehörde
 1
-Die Aufsichtsbehörde kann aufgrund einer Anzeige oder von Amtes wegen ein Disziplinarverfahren eröffnen.
+Die Aufsichtsbehörde kann aufgrund einer Anzeige oder von Amtes wegen ein
+Disziplinarverfahren eröffnen.
 2
 Sie teilt dies der betroffenen Amtsperson mit und nimmt die nötigen Abklärungen
 vor.
@@ -224,14 +225,14 @@ Verfahren vor kantonalen Verwaltungsbehörden sinngemäss anwendbar.
 Art. 19
 Kosten
 1
-Kosten und Parteientschädigungen richten sich in allen Verfahren vor der Aufsichtsbehörde nach den Bestimmungen des Bundesrechtes und, wenn diesen nichts
+Kosten und Parteientschädigungen richten sich in allen Verfahren vor der Auf sichtsbehörde nach den Bestimmungen des Bundesrechtes und, wenn diesen nichts
 zu entnehmen ist, nach jenen der Zivilprozessordnung und der kantonalen Einführungsgesetzgebung.
 
 3. Verschiedene Bestimmungen
 Art. 20
 Nachlassgericht
 1
-Das Bezirksgericht ist unteres Nachlassgericht.
+Das Regionalgericht ist unteres Nachlassgericht. *
 2
 Das Kantonsgericht ist oberes kantonales Nachlassgericht.
 5
@@ -240,9 +241,8 @@ Das Kantonsgericht ist oberes kantonales Nachlassgericht.
 Art. 21
 Gewerbsmässige Vertretung
 1
-Zur gewerbsmässigen Vertretung sind in allen Verfahren Anwältinnen und Anwälte
-befugt, die nach dem Anwaltsgesetz vom 23. Juni 2000 berechtigt sind, Parteien vor
-schweizerischen Gerichten zu vertreten.
+Zur gewerbsmässigen Vertretung sind in allen Verfahren Anwältinnen und Anwälte befugt, die nach dem Anwaltsgesetz vom 23. Juni 2000 berechtigt sind, Parteien
+vor schweizerischen Gerichten zu vertreten.
 2
 Die Vertretung in Angelegenheiten des summarischen Verfahrens nach Artikel 251
 der Zivilprozessordnung, im Beschwerdeverfahren nach Artikel 17 des Bundesgesetzes über Schuldbetreibung und Konkurs sowie im Verfahren vor dem Betreibungsund Konkursamt ist davon ausgenommen.
@@ -260,14 +260,16 @@ nehmen. Die Amtshilfe erfolgt in der Regel kostenlos.
 Art. 24
 Zwangsvollstreckung gegen öffentlich-rechtliche Körperschaften
 1
-Zuständig für die Durchführung von Betreibungen gegen Kanton, Gemeinden, andere Körperschaften und selbständige Anstalten des kantonalen öffentlichen Rechts
-ist die ordentliche Betreibungs- und Konkursbeamtin oder der ordentliche Betreibungs- und Konkursbeamte.
+Zuständig für die Durchführung von Betreibungen gegen Kanton, Gemeinden,
+andere Körperschaften und selbständige Anstalten des kantonalen öffentlichen
+Rechts ist die ordentliche Betreibungs- und Konkursbeamtin oder der ordentliche
+Betreibungs- und Konkursbeamte.
 2
 Liegen Ausstandsgründe gemäss Artikel 10 des Bundesgesetzes über Schuldbetreibung und Konkurs vor, so bezeichnet die kantonale Aufsichtsbehörde das zuständige
 Betreibungsamt.
 3
 Gehen Pfändungsbegehren gegen Gemeinden ein, so hat das Betreibungsamt dem
-für die Aufsicht über die Gemeinden zuständigen kantonalen Amt Mitteilung zu er statten.
+für die Aufsicht über die Gemeinden zuständigen kantonalen Amt Mitteilung zu erstatten.
 Art. 25
 Strafanzeige
 1
@@ -297,12 +299,10 @@ Art. 28
 1
 Die Bestimmungen dieses Gesetzes finden auch auf Verfahren Anwendung, die im
 Zeitpunkt des Inkrafttretens rechtshängig sind. Für den Fall, dass eine Gemeinde als
-Folge der Gebietsreform einer anderen Region und damit einem anderen Betreibungs- und Konkursamt zugeteilt wird, richtet sich die örtliche Zuständigkeit
-sinngemäss nach den Bestimmungen über den Wohnsitzwechsel gemäss Artikel 53
-des Bundesgesetzes über Schuldbetreibung und Konkurs.
+Folge der Gebietsreform einer anderen Region und damit einem anderen Betreibungs- und Konkursamt zugeteilt wird, richtet sich die örtliche Zuständigkeit sinngemäss nach den Bestimmungen über den Wohnsitzwechsel gemäss Artikel 53 des
+Bundesgesetzes über Schuldbetreibung und Konkurs.
 2
-Die Kreise und Bezirke haben im Zusammenwirken mit dem Übergangsorgan
-gemäss Artikel 103h des Gemeindegesetzes für einen geordneten Geschäftsübergang
+Die Kreise und Bezirke haben im Zusammenwirken mit dem Übergangsorgan gemäss Artikel 103h des Gemeindegesetzes für einen geordneten Geschäftsübergang
 der Betreibungs- und Konkursämter zu sorgen.
 3
 Mit Inkrafttreten dieses Gesetzes enden laufende Amtsperioden von Betreibungsund Konkursbeamtinnen und Betreibungs- und Konkursbeamten.
@@ -311,9 +311,9 @@ Referendum und Inkrafttreten
 1
 Das Gesetz untersteht dem fakultativen Referendum.
 2
-Die Regierung bestimmt den Zeitpunkt des Inkrafttretens 1).
+Die Regierung bestimmt den Zeitpunkt des Inkrafttretens4).
 
-1)
+4)
 
 Mit RB vom 13. Januar 2015 auf den 1. Januar 2016 in Kraft gesetzt.
 
@@ -324,37 +324,47 @@ Mit RB vom 13. Januar 2015 auf den 1. Januar 2016 in Kraft gesetzt.
 Änderungstabelle - Nach Beschluss
 Beschluss
 23.04.2014
+02.02.2016
 
 8
 
 Inkrafttreten
 01.01.2016
+01.01.2017
 
 Element
 Erlass
+Art. 20 Abs. 1
 
 Änderung
 Erstfassung
+geändert
 
 AGS Fundstelle
 2015-007
+2016-001
 
 220.000
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 20 Abs. 1
 
 Beschluss
 23.04.2014
+02.02.2016
 
 Inkrafttreten
 01.01.2016
+01.01.2017
 
 Änderung
 Erstfassung
+geändert
 
 AGS Fundstelle
 2015-007
+2016-001
 
 9
