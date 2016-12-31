@@ -3,1023 +3,326 @@ jurisdiction: "VD"
 number: "810.11"
 title: "LOI sur les Hospices cantonaux"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/104658/fr"
+version: "2017-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/0dfbbe39-bca6-4704-ab11-657ab97bb606/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20061"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 16.11.1993, entrée en vigueur le 01.01.1995 - Etat au 01.01.2012 (en vigueur)
-
 LOI
-sur les Hospices cantonaux
-(LHC)
 
-810.11
+sur les Hospices cantonaux
+
+(LHC)
 
 du 16 novembre 1993
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
 vu le projet de loi présenté par le Conseil d'Etat
+
 décrète
 
-Art. 1
-Missions 4
-1
-Les Hospices cantonaux, dénommés le Centre hospitalier universitaire vaudois (ci-après : le CHUV), dispensent des
-prestations dans les domaines des soins, de la santé publique, de l'enseignement, de la recherche et du transfert
-technologique.
-2
-
-Le CHUV collabore avec l'Université de Lausanne (ci-après : l'Université) en ce qui concerne l'enseignement et la
-recherche conformément à l'article 7a.
-3
-
-Le CHUV, d'entente avec l'Université, exerce ses missions en collaboration avec d'autres établissements sanitaires
-constitués en institutions de droit public et avec des établissements privés qu'ils soient reconnus d'intérêt public ou non. Il
-peut déléguer à ceux-ci certaines de ses activités de soins, de recherche et d'enseignement, avec l'approbation du Conseil
-d'Etat.
-4
-
-Le CHUV accomplit ses missions dans le respect des principes éthiques et scientifiques fondamentaux.
-
-Art. 2
-Statut - Organisation 4
-1
-Le CHUV est rattaché au département en charge de la santé A(ci-après : le département), dont il constitue l'un des services.
-2
-
-Le règlement d'application Bfixe son organisation générale et détermine les entités qui le composent.
-
-Art. 3 4
-
-…
-
-Art. 3a
-Personnel 4
-1
-Le personnel du CHUV est soumis à la loi sur le personnel de l'Etat de Vaud A, sous réserve des dispositions de la
-présente loi ainsi que des règlements et conventions propres à certaines catégories de ses collaborateurs.
-2
-
-Le règlement d'application Bdétermine les instances internes du CHUV compétentes pour exercer en particulier les
-prérogatives de l'autorité d'engagement au sens de la Lpers et celles prévues par la présente loi.
-3
-
-A défaut de disposition spécifique de la présente loi, le personnel du CHUV ayant des activités d'enseignement et/ou de
-recherche est soumis aux dispositions y relatives de la loi sur l'Université de Lausanne C.
-Art. 3b
-Personnel médical du CHUV 4
-1
-Le personnel médical du CHUV se compose comme suit :
-1. les médecins chefs de département;
-2. les médecins chefs de service;
-3. les médecins cadres :
-– médecins chefs;
-– médecins adjoints;
-– médecins associés;
-4. les médecins agréés;
-5. les médecins hospitaliers;
-6. les médecins chefs de clinique et médecins assistants.
-2
-
-Le Conseil d'Etat fixe dans un "Règlement sur les médecins chefs de département, les médecins chefs de service, les
-médecins cadres, les médecins agréés et les médecins hospitaliers du CHUV A" les attributions de chacune de ces fonctions,
-leurs conditions de travail ainsi que les procédures et conditions d'engagement, de renouvellement, de promotion et de
-cessation de fonction.
-
-810.11
-
-L. Hospices cantonaux
-
-3
-
-A moins que leurs conditions de travail ne soient régies par une convention collective de travail, le statut des médecins
-chefs de clinique et des médecins assistants est fixé par un règlement B.
-Art. 3c
-Rémunération 4
-1
-Les médecins chefs de département, les médecins chefs de service et les médecins cadres ont droit à une rémunération
-sous la forme :
-a. d'un salaire correspondant à la fonction de médecin cadre qu'ils occupent ainsi qu'à leur titre académique;
-b. d'un complément de revenu lié au traitement de la clientèle personnelle ou d'une indemnité compensatoire en
-cas de dispense au sens de l'article 3d.
-2
-
-Le règlement Acité à l'article 3b, alinéa 2 précise les modalités et le calcul de la rémunération.
-
-Art. 3d
-Clientèle personnelle 4
-1
-Les médecins chefs de département, médecins chefs de service et médecins cadres doivent, pendant une partie du temps
-dû à leur fonction, traiter ou participer à titre personnel au traitement de patients et reçoivent, à ce titre, un complément de
-revenu.
-2
-
-Ils peuvent être dispensés, notamment en fonction de la nature et de leur taux d'activité, de traiter une clientèle
-personnelle.
-3
-
-En cas de dispense, ils peuvent bénéficier d'une indemnité compensatoire de 20% du salaire brut, 13ème salaire compris.
-
-Art. 3e
-Durée de l'engagement et période probatoire 4
-1
-Les médecins chefs de département, médecins chefs de service et médecins cadres sont engagés pour une période de six
-ans, renouvelable. La durée du contrat peut exceptionnellement et pour des motifs justifiés, être inférieure à six ans.
-2
+###### Art. 1 Missions[^1]
 
-Les quatre premières années qui suivent l'engagement sont considérées comme période probatoire, durant laquelle
-l'engagement peut être résilié de part et d'autre moyennant un préavis donné six mois à l'avance.
-Art. 3f
-Evaluation : but et compétence 4
-1
-Les activités des médecins chefs de département, médecins chefs de service et médecins cadres font l'objet d'une
-procédure d'évaluation régulière.
-2
+<sup>1</sup> Les Hospices cantonaux, dénommés le Centre hospitalier universitaire vaudois (ci-après : le CHUV), dispensent des prestations dans les domaines des soins, de la santé publique, de l'enseignement, de la recherche et du transfert technologique.
 
-L'évaluation a pour but, notamment, de fonder les décisions concernant la confirmation de l'engagement après la période
-probatoire, le renouvellement de l'engagement à son échéance ou son non-renouvellement et la promotion académique ou
-clinique.
-3
+<sup>2</sup> Le CHUV collabore avec l'Université de Lausanne (ci-après : l'Université) en ce qui concerne l'enseignement et la recherche conformément à l'article 7a.
 
-Le règlement Acité à l'article 3b, alinéa 2 fixe le détail de la procédure d'évaluation.
+<sup>3</sup> Le CHUV, d'entente avec l'Université, exerce ses missions en collaboration avec d'autres établissements sanitaires constitués en institutions de droit public et avec des établissements privés qu'ils soient reconnus d'intérêt public ou non. Il peut déléguer à ceux-ci certaines de ses activités de soins, de recherche et d'enseignement, avec l'approbation du Conseil d'Etat.
 
-Art. 3g
-Demande de réexamen 4
-1
-L'évaluation peut faire l'objet d'une demande de réexamen soit auprès du supérieur hiérarchique de l'évaluateur concerné,
-soit auprès de la Commission prévue à l'article 3h.
-2
+<sup>4</sup> Le CHUV accomplit ses missions dans le respect des principes éthiques et scientifiques fondamentaux.
 
-La demande de réexamen motivée s'exerce par écrit, dans les 20 jours qui suivent la communication des résultats de
-l'évaluation.
-3
+###### Art. 2 Statut - Organisation[^2]
 
-L'autorité saisie d'une demande de réexamen en accuse réception et indique le délai dans lequel la demande sera traitée.
+<sup>1</sup> Le CHUV est rattaché au département en charge de la santé[^3] (ci-après : le département), dont il constitue l'un des services.
 
-Art. 3h
-Commission d'application 4
-1
-Le règlement Acité à l'article 3b, alinéa 2 institue une commission chargée notamment de statuer sur les demandes de
-réexamen des résultats de l'évaluation des médecins chefs de département, médecins chefs de service et médecins cadres et
-en fixe la composition.
-Art. 3i
-Médecins hospitaliers 4
-1
-Les médecins hospitaliers, en principe collaborateurs directs d'un médecin chef de service, exercent essentiellement des
-activités cliniques.
-2
+<sup>2</sup> Le règlement d'application[^4] fixe son organisation générale et détermine les entités qui le composent.
 
-Leur rémunération est versée sous la forme d'un salaire au sens de l'article 3c, lettre a).
+###### Art. 3 …[^5]
 
-3
+###### Art. 3a Personnel[^6]
 
-Le règlement Acité à l'article 3b, alinéa 2 fixe le montant du salaire et la durée du travail.
+<sup>1</sup> Le personnel du CHUV est soumis à la loi sur le personnel de l'Etat de Vaud[^7] , sous réserve des dispositions de la présente loi ainsi que des règlements et conventions propres à certaines catégories de ses collaborateurs.
 
-Art. 3j
-Médecins agréés 4
-1
-Les médecins agréés exercent uniquement, sous la responsabilité d'un médecin chef de service, une activité à temps
-partiel, clinique ou dans le domaine de la recherche ou de l'enseignement.
-2
+<sup>2</sup> Le règlement d'application[^4] détermine les instances internes du CHUV compétentes pour exercer en particulier les prérogatives de l'autorité d'engagement au sens de la Lpers et celles prévues par la présente loi.
 
-Les articles 3e à 3h leur sont applicables.
+<sup>3</sup> A défaut de disposition spécifique de la présente loi, le personnel du CHUV ayant des activités d'enseignement et/ou de recherche est soumis aux dispositions y relatives de la loi sur l'Université de Lausanne[^8] .
 
-Hôpitaux et cliniques
+###### Art. 3b Personnel médical du CHUV[^9]
 
-810.11
+<sup>1</sup> Le personnel médical du CHUV se compose comme suit :
 
-3
+- 1. les médecins chefs de département;
+- 2. les médecins chefs de service;
+- 3. les médecins cadres :
+  - médecins chefs;
+  - médecins adjoints;
+  - médecins associés;
+- 4. les médecins agréés;
+- 5. les médecins hospitaliers;
+- 6. les médecins chefs de clinique et médecins assistants.
 
-Le règlement Acité à l'article 3b, alinéa 2 fixe les modalités de leur rémunération et règle les conditions auxquelles ils
-peuvent traiter une clientèle personnelle.
-Art. 3k
-Collaborateurs payés par des fonds 4
-1
-Les collaborateurs du CHUV, payés par des fonds externes, sont soumis à la loi sur le personnel (Lpers) A.
-2
+<sup>2</sup> Le Conseil d'Etat fixe dans un "Règlement sur les médecins chefs de département, les médecins chefs de service, les médecins cadres, les médecins agréés et les médecins hospitaliers du CHUV[^10] " les attributions de chacune de ces fonctions, leurs conditions de travail ainsi que les procédures et conditions d'engagement, de renouvellement, de promotion et de cessation de fonction.
 
-Lorsque la résiliation du contrat est motivée par le fait que le financement externe est échu et qu'il n'a pas pu être
-remplacé, les articles 54, lettre f) et 59 à 63 ne s'appliquent pas.
-3
+<sup>3</sup> A moins que leurs conditions de travail ne soient régies par une convention collective de travail, le statut des médecins chefs de clinique et des médecins assistants est fixé par un règlement[^4] .
 
-Dans ce cas, un règlement Bfixe les règles d'un plan social.
+###### Art. 3c Rémunération[^11]
 
-Art. 4 4
+<sup>1</sup> Les médecins chefs de département, les médecins chefs de service et les médecins cadres ont droit à une rémunération sous la forme :
 
-…
+- a. d'un salaire correspondant à la fonction de médecin cadre qu'ils occupent ainsi qu'à leur titre académique;
+- b. d'un complément de revenu lié au traitement de la clientèle personnelle ou d'une indemnité compensatoire en cas de dispense au sens de l'article 3d.
 
-Art. 5 4
+<sup>2</sup> Le règlement[^4] cité à l'article 3b, alinéa 2 précise les modalités et le calcul de la rémunération.
 
-…
+###### Art. 3d Clientèle personnelle[^12]
 
-Art. 6 4
+<sup>1</sup> Les médecins chefs de département, médecins chefs de service et médecins cadres doivent, pendant une partie du temps dû à leur fonction, traiter ou participer à titre personnel au traitement de patients et reçoivent, à ce titre, un complément de revenu.
 
-…
+<sup>2</sup> Ils peuvent être dispensés, notamment en fonction de la nature et de leur taux d'activité, de traiter une clientèle personnelle.
 
-4
+<sup>3</sup> En cas de dispense, ils peuvent bénéficier d'une indemnité compensatoire de 20% du salaire brut, 13ème salaire compris.
 
-…
+###### Art. 3e Durée de l'engagement et période probatoire[^13]
 
-Art. 7
+<sup>1</sup> Les médecins chefs de département, médecins chefs de service et médecins cadres sont engagés pour une période de six ans, renouvelable. La durée du contrat peut exceptionnellement et pour des motifs justifiés, être inférieure à six ans.
 
-Art. 7a
-Collaboration entre le CHUV et l'Université 4
-1
-Le CHUV et l'Université collaborent dans le but d'assurer leurs missions respectives d'enseignement et de recherche dans
-le domaine de la médecine et de la biologie.
-2
+<sup>2</sup> Les quatre premières années qui suivent l'engagement sont considérées comme période probatoire, durant laquelle l'engagement peut être résilié de part et d'autre moyennant un préavis donné six mois à l'avance.
 
-Un règlement Afixe les modalités de cette collaboration et institue un Conseil de direction doté des compétences
-nécessaires pour assurer le fonctionnement de la collaboration entre le CHUV et l'Université.
-Art. 8 4
+###### Art. 3f Evaluation : but et compétence[^14]
 
-…
+<sup>1</sup> Les activités des médecins chefs de département, médecins chefs de service et médecins cadres font l'objet d'une procédure d'évaluation régulière.
 
-Art. 9
-Gestion du personnel 4
-1
-Le CHUV exerce, pour son personnel, les compétences que la loi sur le personnel de l'Etat de Vaud Aattribue au Service
-du personnel de l'Etat de Vaud.
-2
+<sup>2</sup> L'évaluation a pour but, notamment, de fonder les décisions concernant la confirmation de l'engagement après la période probatoire, le renouvellement de l'engagement à son échéance ou son non-renouvellement et la promotion académique ou clinique.
 
-…
+<sup>3</sup> Le règlement[^4] cité à l'article 3b, alinéa 2 fixe le détail de la procédure d'évaluation.
 
-3
+###### Art. 3g Demande de réexamen[^15]
 
-…
+<sup>1</sup> L'évaluation peut faire l'objet d'une demande de réexamen soit auprès du supérieur hiérarchique de l'évaluateur concerné, soit auprès de la Commission prévue à l'article 3h.
 
-4
+<sup>2</sup> La demande de réexamen motivée s'exerce par écrit, dans les 20 jours qui suivent la communication des résultats de l'évaluation.
 
-Le CHUV et le Service du personnel de l'Etat de Vaud se concertent sur les questions de principe.
+<sup>3</sup> L'autorité saisie d'une demande de réexamen en accuse réception et indique le délai dans lequel la demande sera traitée.
 
-Art. 10
-Loi sur les finances 4
-1
-La loi sur les finances As'applique au CHUV, sous réserve des articles 11 à 16 de la présente loi.
-Art. 11
-Comptes et budget 4
-1
-Le CHUV tient sa propre comptabilité. Son bilan est intégré à celui de l'Etat et son compte de résultats est présenté en
-annexe.
-2
+###### Art. 3h Commission d'application[^16]
 
-Il tient ses comptes de telle façon que l'état de fortune, les charges et les revenus puissent être établis de manière
-conforme, complète et transparente.
-3
+<sup>1</sup> Le règlement[^4] cité à l'article 3b, alinéa 2 institue une commission chargée notamment de statuer sur les demandes de réexamen des résultats de l'évaluation des médecins chefs de département, médecins chefs de service et médecins cadres et en fixe la composition.
 
-Dans le but de favoriser la collaboration prévue à l'article 1, alinéa 4, le CHUV peut tenir des comptes courants entre
-lui-même et les établissements avec lesquels il a signé un accord de collaboration.
-4
+###### Art. 3i Médecins hospitaliers[^17]
 
-Le budget du CHUV est documenté et annexé au budget de l'Etat ; sa présentation respecte le plan comptable de l'Etat.
+<sup>1</sup> Les médecins hospitaliers, en principe collaborateurs directs d'un médecin chef de service, exercent essentiellement des activités cliniques.
 
-5
+<sup>2</sup> Leur rémunération est versée sous la forme d'un salaire au sens de l'article 3c, lettre a).
 
-Le règlement d'application Aarrête les prescriptions d'exécution concernant le régime financier et la comptabilité, la
-présentation du budget et des comptes, la constitution de fonds, ainsi que la tenue de comptes courants.
-Art. 12
-Revenus 4
-1
-Les revenus du CHUV proviennent des produits de la facturation des prestations, des libéralités reçues sous forme de dons
-et legs et qui lui sont attribués, des subventions fédérales et cantonales, du revenu des inventions et du produit des actifs.
-2
+<sup>3</sup> Le règlement[^4] cité à l'article 3b, alinéa 2 fixe le montant du salaire et la durée du travail.
 
-Le CHUV facture ses prestations conformément à la législation et aux conventions tarifaires signées par le département.
-Lorsque le prix d'une prestation ou d'un bien n'est pas fixé par une disposition légale ou conventionnelle, le département
-décide de ce dernier.
-3
+###### Art. 3j Médecins agréés[^18]
 
-Il peut toutefois déléguer ses compétences de signature des conventions et de décision de tarifs au CHUV.
+<sup>1</sup> Les médecins agréés exercent uniquement, sous la responsabilité d'un médecin chef de service, une activité à temps partiel, clinique ou dans le domaine de la recherche ou de l'enseignement.
 
-4
+<sup>2</sup> Les articles 3e à 3h leur sont applicables.
 
-Le CHUV est responsable du recouvrement de ses créances. Il peut procéder au nom de l'Etat.
+<sup>3</sup> Le règlement[^4] cité à l'article 3b, alinéa 2 fixe les modalités de leur rémunération et règle les conditions auxquelles ils peuvent traiter une clientèle personnelle.
 
-810.11
+###### Art. 3k Collaborateurs payés par des fonds[^19]
 
-L. Hospices cantonaux
+<sup>1</sup> Les collaborateurs du CHUV, payés par des fonds externes, sont soumis à la loi sur le personnel (Lpers)[^7] .
 
-Art. 13
-Participation financière de l'Etat 4
-1
-La participation financière de l'Etat au CHUV figure au budget du département en ce qui concerne les prestations de soins
-et de santé publique et au budget du département en charge des Hautes Ecoles A, en ce qui concerne les prestations
-d'enseignement et de recherche. Le règlement d'application Bprécise le détail.
-2
+<sup>2</sup> Lorsque la résiliation du contrat est motivée par le fait que le financement externe est échu et qu'il n'a pas pu être remplacé, les articles 54, lettre f) et 59 à 63 ne s'appliquent pas.
 
-…
+<sup>3</sup> Dans ce cas, un règlement[^4] fixe les règles d'un plan social.
 
-3
+###### Art. 4 …[^20]
 
-…
+###### Art. 5 …[^21]
 
-4
+###### Art. 6 …[^22]
 
-Cette participation financière couvre à la fois les activités réalisées par le CHUV et celles qu'il a déléguées à d'autres
-établissements.
-Art. 13a
-Contrat de prestations 1, 4
-1
-Le département définit avec le CHUV un contrat annuel de prestations qui sert de base au calcul de la participation de
-l'Etat au sens de l'article 13, pour la fourniture, par le CHUV, des prestations cliniques et de santé publique.
-2
+###### Art. 7 …[^23]
 
-Ce contrat fixe notamment les objectifs assignés au CHUV ainsi que ses engagements en matière de quantité, de qualité et
-de coût des prestations fournies.
-3
+###### Art. 7a Collaboration entre le CHUV et l'Université[^24]
 
-Le règlement d'application Aprécise la nature de ces engagements et détermine la procédure d'établissement de ce contrat
-ainsi que les modalités de son évaluation.
-4
+<sup>1</sup> Le CHUV et l'Université collaborent dans le but d'assurer leurs missions respectives d'enseignement et de recherche dans le domaine de la médecine et de la biologie.
 
-Le département publie annuellement un rapport relatif à l'exécution de ce contrat.
+<sup>2</sup> Un règlement[^4] fixe les modalités de cette collaboration et institue un Conseil de direction doté des compétences nécessaires pour assurer le fonctionnement de la collaboration entre le CHUV et l'Université.
 
-5
+###### Art. 8 …[^25]
 
-Le contrat de prestations est transmis au Grand Conseil à l'appui de la demande de la participation financière de l'Etat au
-CHUV.
-Art. 13b
-Plan stratégique de développement 1, 3, 4
-1
-Le CHUV, en concertation avec l'Université, soumet au Conseil d'Etat un plan stratégique de développement au cours de
-la première année de la législature.
-2
+###### Art. 9 Gestion du personnel[^26]
 
-Le plan stratégique de développement contient les principales intentions dans le domaine des soins, des services, de la
-recherche, de l'enseignement et de l'administration et leurs conséquences en matière de qualité et de coût, tant
-d'investissement que d'exploitation.
-3
+<sup>1</sup> Le CHUV exerce, pour son personnel, les compétences que la loi sur le personnel de l'Etat de Vaud[^7] attribue au Service du personnel de l'Etat de Vaud.
 
-…
+<sup>2</sup> …
 
-4
+<sup>3</sup> …
 
-Le règlement d'application Aprécise les éléments constitutifs du plan et détermine sa procédure d'établissement ainsi que
-les modalités de son évaluation.
-5
+<sup>4</sup> Le CHUV et le Service du personnel de l'Etat de Vaud se concertent sur les questions de principe.
 
-Le Conseil d'Etat transmet le plan stratégique de développement au Grand Conseil pour adoption.
+###### Art. 9a Subventions[^27]
 
-Art. 13c 1, 4
+<sup>1</sup> Le CHUV peut octroyer une subvention à titre d'indemnité ou d'aide financière, sous forme de prestations pécuniaires ou d'avantages économiques, à des acteurs du domaine de la santé au titre de la délégation de certaines de ses activités de soins, de recherche et d'enseignement, ainsi que pour assurer la réalisation ou la promotion d'activités de santé publique dans le canton. La liste exhaustive de ces subventions figure dans le contrat de prestations.
 
-…
+<sup>2</sup> En principe, la subvention est octroyée pour 5 ans au maximum, par convention spécifique ou décision du CHUV, qui en arrête le montant sur la base du budget détaillé de l'activité du bénéficiaire. Elle peut faire l'objet d'un renouvellement moyennant réexamen du dossier.
 
-Art. 13d
-Rapports sur le plan stratégique de développement 4
-1
-Le CHUV, en concertation avec l'Université, adresse au Conseil d'Etat, durant la troisième année de la législature, un
-rapport intermédiaire relatif à la mise en oeuvre du plan stratégique de développement, et proposant, le cas échéant, des
-avenants à ce dernier.
-2
+<sup>3</sup> La convention spécifique ou la décision fixe notamment les buts de l'octroi de la subvention, les activités pour lesquelles elle doit être employée ainsi que les charges et conditions auxquelles elle est subordonnée.
 
-Ce rapport est transmis au Grand Conseil qui en prend acte. Dans le cas où ce rapport contient des avenants au plan
-stratégique de développement, ceux-ci lui sont soumis pour adoption.
-3
+<sup>4</sup> Le CHUV effectue la procédure de suivi et de contrôle des subventions de façon annuelle. Il s'assure que la subvention est utilisée de façon conforme à son affectation et que l'organisme subventionné respecte les modalités de la convention spécifique ou de la décision. A cet effet, il examine les comptes annuels ainsi que le rapport d'activités.
 
-Un rapport final concernant la mise en oeuvre du plan écoulé est transmis au Grand Conseil en même temps que le
-nouveau plan stratégique de développement, par le Conseil d'Etat.
-Art. 14
-Immobilisations 4, 5
-1
-L'Etat met à disposition du CHUV les terrains et bâtiments qui lui sont affectés ; en contrepartie, le CHUV verse une
-compensation financière selon des modalités fixées par le Conseil d'Etat. L'entretien courant de ces bâtiments est à la
-charge du CHUV, tout comme les investissements de rénovation et de transformation pour un montant inférieur
-à 8 millions de francs par objet.
-1bis
+<sup>5</sup> Au surplus, les dispositions de la loi du 22 février 2005 sur les subventions[^28] s'appliquent.
 
-Les investissements de rénovation et de transformation d'immeubles pour un montant inférieur à francs 8 millions par
-objet sont de la compétence et à la charge du CHUV. Le CHUV opère les amortissements usuels sur ces objets.
-2
+###### Art. 10 Loi sur les finances[^29]
 
-Les acquisitions d'équipements techniques (fixes ou mobiles), médicaux, informatiques, de véhicules et de mobiliers, ainsi
-que les aménagements de bâtiments qui leur sont liés, sont financés par un crédit d'inventaire.
-3
+<sup>1</sup> La loi sur les finances[^30] s'applique au CHUV, sous réserve des articles 11 à 16 de la présente loi.
 
-Le CHUV opère sur ses immobilisations mentionnées à l'alinéa 2 les amortissements comptables usuels. Les
-amortissements reconstituent la limite du crédit d'inventaire.
+###### Art. 11 Comptes et budget[^31]
 
-Hôpitaux et cliniques
+<sup>1</sup> Le CHUV tient sa propre comptabilité. Son bilan et son compte d'exploitation sont présentés en annexe de la brochure des comptes selon le même plan de comptes que celui de l'Etat.
 
-810.11
+<sup>2</sup> Il tient ses comptes de telle façon que l'état de fortune, les charges et les revenus puissent être établis de manière conforme, complète et transparente.
 
-Art. 15
-Résultat d'exploitation 4
-1
-Une fois comptabilisés les revenus et les charges, y compris les amortissements et les variations de stocks, l'excédent de
-revenus ou de charges est porté au bilan du CHUV. Un excédent de revenus alimente les réserves de bilan. Un excédent de
-charges dépassant le montant figurant au fond de réserve est porté à compte nouveau et doit être amorti dans un délai et
-selon des modalités fixées par le Conseil d'Etat.
-Art. 16
-Contrôles 4
-1
-En complément des contrôles prévus par la loi sur les finances A, le Conseil d'Etat peut charger un organe extérieur du
-contrôle annuel des comptes, du contrôle de la gestion et de mandats particuliers.
-2
+<sup>3</sup> Dans le but de favoriser la collaboration prévue à l'article 1, alinéa 3, le CHUV peut tenir des comptes courants entre lui-même et les établissements avec lesquels il a signé un accord de collaboration.
 
-Le CHUV est doté d'un service d'audit interne et d'un contrôle de gestion centralisé.
+<sup>4</sup> Le budget du CHUV est documenté et annexé au budget de l'Etat ; sa présentation respecte le plan comptable de l'Etat.
 
-3
+<sup>5</sup> Le règlement d'application[^4] arrête les prescriptions d'exécution concernant le régime financier et la comptabilité, la présentation du budget et des comptes, la constitution de fonds, ainsi que la tenue de comptes courants.
 
-Les Commissions des finances et de gestion du Grand Conseil, ainsi que le Comité d'audit du CHUV, ont accès à tous les
-rapports d'audit internes et externes, de la même manière qu'à ceux du Contrôle cantonal des finances.
-Art. 16a 1, 2
+###### Art. 12 Revenus[^32]
 
-…
+<sup>1</sup> Les revenus du CHUV proviennent des produits de la facturation des prestations, des libéralités reçues sous forme de dons et legs et qui lui sont attribués, des subventions fédérales et cantonales, du revenu des inventions et du produit des actifs.
 
-Art. 17
-1
+<sup>2</sup> Le CHUV facture ses prestations conformément à la législation et aux conventions tarifaires signées par le département. Lorsque le prix d'une prestation ou d'un bien n'est pas fixé par une disposition légale ou conventionnelle, le département décide de ce dernier.
 
-Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 27, chiffre 2,
-de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
-Entrée en vigueur : 01.01.1995
+<sup>3</sup> Il peut toutefois déléguer ses compétences de signature des conventions et de décision de tarifs au CHUV.
 
-en vigueur
-Etat au 01.01.2012
+<sup>4</sup> Le CHUV est responsable du recouvrement de ses créances. Il peut procéder au nom de l'Etat.
 
-Tableau des modifications ( LHC )
+###### Art. 13 Participation financière de l'Etat[^33]
 
-810.11
+<sup>1</sup> La participation financière de l'Etat au CHUV figure au budget du département en ce qui concerne les prestations de soins et de santé publique et au budget du département en charge des Hautes Ecoles , en ce qui concerne les prestations d'enseignement et de recherche. Le règlement d'application[^4] précise le détail.
 
-Loi sur les Hospices cantonaux (LHC)
-du 16.11.1993
+<sup>2</sup> …
 
-(RA/FAO 1993 430)
+<sup>3</sup> …
 
-EMPL :
-09.11.1993 am 2789
+<sup>4</sup> Cette participation financière couvre à la fois les activités réalisées par le CHUV et celles qu'il a déléguées à d'autres établissements.
 
-1er débat :
-09.11.1993 am 2836, pm
-2846, 2853
+###### Art. 13a Contrat de prestations[^34]
 
-2ème débat :
-16.11.1993 pm 3395
+<sup>1</sup> Le département définit avec le CHUV un contrat annuel de prestations qui sert de base au calcul de la participation de l'Etat au sens de l'article 13, pour la fourniture, par le CHUV, des prestations cliniques et de santé publique.
 
-ev le 01.01.1995
+<sup>2</sup> Ce contrat fixe notamment les objectifs assignés au CHUV ainsi que ses engagements en matière de quantité, de qualité et de coût des prestations fournies.
 
-(RA/FAO 1993 430)
+<sup>3</sup> Le règlement d'application[^4] précise la nature de ces engagements et détermine la procédure d'établissement de ce contrat ainsi que les modalités de son évaluation.
 
-810.11-01
+<sup>4</sup> Le département publie annuellement un rapport relatif à l'exécution de ce contrat.
 
-modif. en
+<sup>5</sup> Le contrat de prestations est transmis au Grand Conseil à l'appui de la demande de la participation financière de l'Etat au CHUV.
 
-(RA/FAO 1996 322)
+###### Art. 13b Plan stratégique de développement[^35]
 
-ev le 01.01.1997
+<sup>1</sup> Le CHUV, en concertation avec l'Université, soumet au Conseil d'Etat un plan stratégique de développement au cours de la première année de la législature.
 
-(RA/FAO 1996 322)
+<sup>2</sup> Le plan stratégique de développement contient les principales intentions dans le domaine des soins, des services, de la recherche, de l'enseignement et de l'administration et leurs conséquences en matière de qualité et de coût, tant d'investissement que d'exploitation.
 
-EMPL :
-18.09.1996 pm 3501
+<sup>3</sup> …
 
-1er débat :
-18.09.1996 pm 3518
+<sup>4</sup> Le règlement d'application[^4] précise les éléments constitutifs du plan et détermine sa procédure d'établissement ainsi que les modalités de son évaluation.
 
-2ème débat :
-24.09.1996 pm 3680, 3681
+<sup>5</sup> Le Conseil d'Etat transmet le plan stratégique de développement au Grand Conseil pour adoption.
 
-Art.
-13a
+###### Art. 13c …[^36]
 
-En vigueur le
+###### Art. 13d Rapports sur le plan stratégique de développement[^37]
 
-Etat
-Introduction
+<sup>1</sup> Le CHUV, en concertation avec l'Université, adresse au Conseil d'Etat, durant la troisième année de la législature, un rapport intermédiaire relatif à la mise en oeuvre du plan stratégique de développement, et proposant, le cas échéant, des avenants à ce dernier.
 
-historique
+<sup>2</sup> Ce rapport est transmis au Grand Conseil qui en prend acte. Dans le cas où ce rapport contient des avenants au plan stratégique de développement, ceux-ci lui sont soumis pour adoption.
 
-13b
+<sup>3</sup> Un rapport final concernant la mise en oeuvre du plan écoulé est transmis au Grand Conseil en même temps que le nouveau plan stratégique de développement, par le Conseil d'Etat.
 
-Introduction
+###### Art. 14 …[^38]
 
-historique
+###### Art. 14a Immobilisations[^39] – a) Bâtiments
 
-13c
+<sup>1</sup> L'Etat met à disposition du CHUV les terrains et bâtiments qui lui sont affectés ; en contrepartie, le CHUV verse une compensation financière selon des modalités fixées par le Conseil d'Etat. L'entretien courant des bâtiments est à la charge du CHUV.
 
-Introduction
+<sup>2</sup> Le CHUV peut réaliser des travaux de rénovation, de transformation, d'extension et de construction de locaux nécessaires à l'exécution de ses missions, lorsque le coût de l'investissement à sa charge ne dépasse pas huit millions de francs. Sont exclus l'acquisition auprès de tiers d'immeubles déjà existants et de terrains.
 
-historique
+<sup>3</sup> Le Conseil d'Etat est compétent pour décider d'engager les travaux mentionnés à l'alinéa 2.
 
-16a
+<sup>4</sup> Le CHUV soumet tous les 5 ans au Conseil d'Etat, pour approbation, un programme pluriannuel d'investissement (PPI) décrivant les travaux au sens de l'alinéa 2 qu'il entend réaliser durant la période concernée. Ce PPI est transmis pour information au Grand Conseil.
 
-Introduction
+###### Art. 14b b) Equipements[^40]
 
-historique
+<sup>1</sup> Les acquisitions d'équipements techniques (fixes ou mobiles), médicaux, informatiques, de véhicules et de mobiliers, ainsi que les aménagements de bâtiments qui leur sont liés, sont financés par un crédit d'inventaire.
 
-bloc le 24.09.1996
+###### Art. 14c c) Coûts et Amortissements[^41]
 
-Alinéa(s)
+<sup>1</sup> Le CHUV prend en charge les coûts des investissements immobiliers et mobiliers prévus aux articles 14a, alinéa 2 et 14b. Ces investissements font l'objet d'un amortissement conforme aux règles comptables usuelles, notamment celles du domaine hospitalier. Les amortissements des équipements reconstituent la limite du crédit d'inventaire.
 
-810.11-02
+###### Art. 15 Résultat d'exploitation[^42]
 
-modif. en
+<sup>1</sup> Une fois comptabilisés les revenus et les charges, y compris les amortissements et les variations de stocks, l'excédent de revenus ou de charges est porté au bilan du CHUV. Un excédent de revenus alimente les réserves de bilan. Un excédent de charges dépassant le montant figurant au fond de réserve est porté à compte nouveau et doit être amorti dans un délai et selon des modalités fixées par le Conseil d'Etat.
 
-(RA/FAO 2000 569)
+###### Art. 16 Contrôles[^43]
 
-ev le 01.12.2000
+<sup>1</sup> En complément des contrôles prévus par la loi sur les finances[^30] , le Conseil d'Etat peut charger un organe extérieur du contrôle annuel des comptes, du contrôle de la gestion et de mandats particuliers.
 
-(RA/FAO 2000 569)
+<sup>2</sup> Le CHUV est doté d'un service d'audit interne et d'un contrôle de gestion centralisé.
 
-bloc le 26.09.2000
-EMPL :
-05.09.2000 am 2194
+<sup>3</sup> Les Commissions des finances et de gestion du Grand Conseil, ainsi que le Comité d'audit du CHUV, ont accès à tous les rapports d'audit internes et externes, de la même manière qu'à ceux du Contrôle cantonal des finances.
 
-1er débat :
-05.09.2000 am 2228, 2232
+###### Art. 16a …[^44]
 
-2ème débat :
-26.09.2000 pm 3142
+###### Art. 17
 
-Art.
-16a
+<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 27, chiffre 2, de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
-En vigueur le
-
-Etat
-Abrogation
-
-Alinéa(s)
-
-810.11-03
-
-modif. en
-
-(RA/FAO 21.04.2006)
-
-historique
-
-ev le 01.07.2006
-
-(RA/FAO 16.06.2006)
-
-bloc le 21.03.2006
-EMPL :
-07.03.2006 pm 8432
-
-1er débat :
-07.03.2006 pm 8432
-
-2ème débat :
-21.03.2006 pm 9271
-
-Art.
-13b
-
-En vigueur le
-
-Etat
-Modification
-
-Alinéa(s)
-1,3
-
-810.11-04
-
-modif. en
-
-EMPL :
-17.04.2007 pm 10770
-
-1er débat :
-17.04.2007 pm 10770
-
-historique
-
-(RA/FAO 11.05.2005)
-
-ev le 01.07.2007
-
-(RA/FAO 03.07.2007)
-
-2ème débat :
-24.04.2007 am 11149
-
-3ème débat :
-24.04.2007 am 11149
-
-Actes liés
-
-bloc le 24.04.2007
-
-En vertu de l'art.2 de la loi modiﬁante : Les deux premières années suivant l'entrée en vigueur de la présente loi, un complément de revenu
-exceptionnel est versé aux médecins chefs de département, médecins chefs de service et médecins cadres qui en font la demande, aﬁn de
-compenser partiellement une diminution de revenu. Le Conseil d'Etat règle les modalités.En vertu de l'art.3 de la loi modiﬁante : La ﬁn de la durée
-d'engagement des médecins chefs de département, médecins chefs de service, médecins cadres et médecins agréés prévue par l'acte de nomination
-n'est pas modifiée par l'entrée en vigueur de la loi.Ces dispositions entrent en vigueur le 01.07.2007
-Art.
-1
-
-Alinéa(s)
-1-3
-
-1
-2
-
-En vigueur le
-
-Etat
-Modification
-
-historique
-
-4
-
-Introduction
-
-historique
-
-1,2
-
-Modification
-
-historique
-
-3
-
-Abrogation
-
-historique
-
-3a
-
-Introduction
-
-historique
-
-3b
-
-Introduction
-
-historique
-
-3c
-
-Introduction
-
-historique
-
-3d
-
-Introduction
-
-historique
-
-3e
-
-Introduction
-
-historique
-
-3f
-
-Introduction
-
-historique
-
-3g
-
-Introduction
-
-historique
-
-3h
-
-Introduction
-
-historique
-
-3i
-
-Introduction
-
-historique
-
-3j
-
-Introduction
-
-historique
-
-3j
-
-Introduction
-
-historique
-
-3k
-
-Introduction
-
-historique
-
-4
-
-Abrogation
-
-historique
-
-5
-
-Abrogation
-
-historique
-
-6
-
-Abrogation
-
-historique
-
-7
-
-Abrogation
-
-historique
-
-7a
-
-Introduction
-
-historique
-
-8
-
-Abrogation
-
-historique
-
-9
-
-1,4
-
-Modification
-
-historique
-
-9
-
-2-3
-
-Abrogation
-
-historique
-
-Modification
-
-historique
-
-10
-11
-
-1-3
-
-Modification
-
-historique
-
-11
-
-4-5
-
-Introduction
-
-historique
-
-Modification
-
-historique
-
-121-3
-12
-
-4
-
-Introduction
-
-historique
-
-13
-
-1
-
-Modification
-
-historique
-
-13
-
-2,3
-
-Abrogation
-
-historique
-
-13
-
-4
-
-Introduction
-
-historique
-
-13a
-
-1-3
-
-Modification
-
-historique
-
-13
-
-4,5
-
-Introduction
-
-historique
-
-13b
-
-1,2
-
-Modification
-
-historique
-
-13b
-
-3
-
-Abrogation
-
-historique
-
-13b
-
-4,5
-
-Introduction
-
-historique
-
-13c
-
-Abrogation
-
-historique
-
-13d
-
-Introduction
-
-historique
-
-Modification
-
-historique
-
-15
-
-Modification
-
-historique
-
-16
-
-Modification
-
-historique
-
-14
-
-Inconnue
-
-810.11-05
-
-modif. en
-
-(RA/FAO 31.01.2012)
-
-ev le 01.01.2012
-
-(RA/FAO 31.01.2012)
-
-bloc le 29.11.2011
-Actes liés
-Art.
-14
-
-Alinéa(s)
-1
-
-14
-
-1bis
-
-En vigueur le
-
-Etat
-Modification
-
-historique
-
-Introduction
-
-historique
-
-810.11
-
-Tableau des commentaires (LHC)
-
-en vigueur
-
-lien vers acte en vigueur
-
-Loi sur les Hospices cantonaux (LHC)
-du 16.11.1993
-
-Art. 2
-
-lien vers article
-
-Comm. A : Actuellement Département de la santé et de l'action sociale
-Comm. B : Règlement du 20.05.2009 d'application de la loi du 16.11.1993 sur les Hospices cantonaux (
-RSV 810.11.1)
-
-Art. 3a lien vers article
-Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (RSV 172.31)
-Comm. B : Règlement du 20.05.2009 d'application de la loi du 16.11.1993 sur les Hospices cantonaux (
-RSV 810.11.1)
-Comm. C : Loi du 06.07.2004 sur l'Université de Lausanne (RSV 414.11)
-
-Art. 3b lien vers article
-Comm. A : Règlement du 09.01.2008 sur les médecins chefs de département, les médecins chefs de service,
-les médecins cadres, les médecins agréés et médecins hospitaliers du CHUV ( RSV 811.13.1)
-Comm. B : Règlement du 20.05.2009 d'application de la loi du 16.11.1993 sur les Hospices cantonaux (
-RSV 810.11.1)
-
-Art. 3c lien vers article
-Comm. A : Règlement du 20.05.2009 d'application de la loi du 16.11.1993 sur les Hospices cantonaux (
-RSV 810.11.1)
-
-Art. 3f lien vers article
-Comm. A : Règlement du 20.05.2009 d'application de la loi du 16.11.1993 sur les Hospices cantonaux (
-RSV 810.11.1)
-
-Art. 3h lien vers article
-Comm. A : Règlement du 20.05.2009 d'application de la loi du 16.11.1993 sur les Hospices cantonaux (
-RSV 810.11.1)
-
-Art. 3i
-
-lien vers article
-
-Comm. A : Règlement du 20.05.2009 d'application de la loi du 16.11.1993 sur les Hospices cantonaux (
-RSV 810.11.1)
-
-Art. 3j
-
-lien vers article
-
-Comm. A : Règlement du 20.05.2009 d'application de la loi du 16.11.1993 sur les Hospices cantonaux (
-RSV 810.11.1)
-
-Art. 3k lien vers article
-Comm. A : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (RSV 172.31)
-Comm. B : Règlement du 20.05.2009 d'application de la loi du 16.11.1993 sur les Hospices cantonaux (
-RSV 810.11.1)
-
-Art. 7a lien vers article
-Comm. A : Règlement du 20.05.2009 d'application de la loi du 16.11.1993 sur les Hospices cantonaux (
-RSV 810.11.1)
-
-Art. 9
-
-lien vers article
-
-Comm. A : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (RSV 172.31)
-
-Art. 10 lien vers article
-Comm. A : Loi du 20.09.2005 sur les finances (RSV 610.11)
-
-Art. 11 lien vers article
-Comm. A : Règlement du 20.05.2009 d'application de la loi du 16.11.1993 sur les Hospices cantonaux (
-RSV 810.11.1)
-
-Art. 13 lien vers article
-Comm. A : Actuellement Département des institutions et de la sécurité
-Comm. B : Loi du 29.05.1985 sur la santé publique (RSV 800.01)
-
-Art. 13a lien vers article
-Comm. A : Règlement du 20.05.2009 d'application de la loi du 16.11.1993 sur les Hospices cantonaux (
-RSV 810.11.1)
-
-Art. 13b lien vers article
-Comm. A : Règlement du 20.05.2009 d'application de la loi du 16.11.1993 sur les Hospices cantonaux (
-RSV 810.11.1)
-
-Art. 16 lien vers article
-Comm. A : Loi du 20.09.2005 sur les finances (RSV 610.11)
+[^1]: Historique: Modif. 4 du 24.04.2007 (Modification Al. 1-3; entrée en vigueur au 01.07.2007; Introduction Al. 4; entrée en vigueur au 01.07.2007)
+[^2]: Historique: Modif. 4 du 24.04.2007 (Modification Al. 1,2; entrée en vigueur au 01.07.2007)
+[^3]: Voir l'organigramme de l'Etat de Vaud
+[^4]: Règlement du 20.05.2009 d'application de la loi du 16.11.1993 sur les Hospices cantonaux ( BLV 810.11.1)
+[^5]: Historique: Modif. 4 du 24.04.2007 (Abrogation Art. 3; entrée en vigueur au 01.07.2007)
+[^6]: Historique: Modif. 4 du 24.04.2007 (Introduction Art. 3a; entrée en vigueur au 01.07.2007)
+[^7]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+[^8]: Loi du 06.07.2004 sur l'Université de Lausanne (BLV 414.11)
+[^9]: Historique: Modif. 4 du 24.04.2007 (Introduction Art. 3b; entrée en vigueur au 01.07.2007)
+[^10]: Règlement du 09.01.2008 sur les médecins chefs de département, les médecins chefs de service, les médecins cadres, les médecins agréés et médecins hospitaliers du CHUV ( BLV 811.13.1)
+[^11]: Historique: Modif. 4 du 24.04.2007 (Introduction Art. 3c; entrée en vigueur au 01.07.2007)
+[^12]: Historique: Modif. 4 du 24.04.2007 (Introduction Art. 3d; entrée en vigueur au 01.07.2007)
+[^13]: Historique: Modif. 4 du 24.04.2007 (Introduction Art. 3e; entrée en vigueur au 01.07.2007)
+[^14]: Historique: Modif. 4 du 24.04.2007 (Introduction Art. 3f; entrée en vigueur au 01.07.2007)
+[^15]: Historique: Modif. 4 du 24.04.2007 (Introduction Art. 3g; entrée en vigueur au 01.07.2007)
+[^16]: Historique: Modif. 4 du 24.04.2007 (Introduction Art. 3h; entrée en vigueur au 01.07.2007)
+[^17]: Historique: Modif. 4 du 24.04.2007 (Introduction Art. 3i; entrée en vigueur au 01.07.2007)
+[^18]: Historique: Modif. 4 du 24.04.2007 (Introduction Art. 3j; entrée en vigueur au 01.07.2007; Introduction Art. 3j; entrée en vigueur au 01.07.2007)
+[^19]: Historique: Modif. 4 du 24.04.2007 (Introduction Art. 3k; entrée en vigueur au 01.07.2007)
+[^20]: Historique: Modif. 4 du 24.04.2007 (Abrogation Art. 4; entrée en vigueur au 01.07.2007)
+[^21]: Historique: Modif. 4 du 24.04.2007 (Abrogation Art. 5; entrée en vigueur au 01.07.2007)
+[^22]: Historique: Modif. 4 du 24.04.2007 (Abrogation Art. 6; entrée en vigueur au 01.07.2007)
+[^23]: Historique: Modif. 4 du 24.04.2007 (Abrogation Art. 7; entrée en vigueur au 01.07.2007)
+[^24]: Historique: Modif. 4 du 24.04.2007 (Introduction Art. 7a; entrée en vigueur au 01.07.2007)
+[^25]: Historique: Modif. 4 du 24.04.2007 (Abrogation Art. 8; entrée en vigueur au 01.07.2007)
+[^26]: Historique: Modif. 4 du 24.04.2007 (Modification Al. 1,4; entrée en vigueur au 01.07.2007; Abrogation Al. 2-3; entrée en vigueur au 01.07.2007)
+[^27]: Historique: Modif. 6 du 14.12.2016 (Introduction Art. 9a; entrée en vigueur au 01.01.2017)
+[^28]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
+[^29]: Historique: Modif. 4 du 24.04.2007 (Modification Art. 10; entrée en vigueur au 01.07.2007)
+[^30]: Loi du 20.09.2005 sur les finances (BLV 610.11)
+[^31]: Historique: Modif. 4 du 24.04.2007 (Modification Al. 1-3; entrée en vigueur au 01.07.2007; Introduction Al. 4-5; entrée en vigueur au 01.07.2007) / Modif. 6 du 14.12.2016 (Modification Al. 1; entrée en vigueur au 01.01.2017)
+[^32]: Historique: Modif. 4 du 24.04.2007 (Introduction Al. 4; entrée en vigueur au 01.07.2007)
+[^33]: Historique: Modif. 4 du 24.04.2007 (Modification Al. 1; entrée en vigueur au 01.07.2007; Abrogation Al. 2,3; entrée en vigueur au 01.07.2007; Introduction Al. 4,4,5; entrée en vigueur au 01.07.2007)
+[^34]: Historique: Modif. 1 du 24.09.1996 (Introduction Art. 13a; entrée en vigueur au 01.01.1997) / Modif. 4 du 24.04.2007 (Modification Al. 1-3; entrée en vigueur au 01.07.2007)
+[^35]: Historique: Modif. 1 du 24.09.1996 (Introduction Art. 13b; entrée en vigueur au 01.01.1997) / Modif. 3 du 21.03.2006 (Modification Al. 1,3; entrée en vigueur au 01.07.2006) / Modif. 4 du 24.04.2007 (Modification Al. 1,2; entrée en vigueur au 01.07.2007; Abrogation Al. 3; entrée en vigueur au 01.07.2007; Introduction Al. 4,5; entrée en vigueur au 01.07.2007) / Modif. 7 du 15.06.2021 (Modification Al. 1; entrée en vigueur au 01.01.2024; Introduction Art. 16b; entrée en vigueur au 01.01.2024; Introduction Art. 16c; entrée en vigueur au 01.01.2024)
+[^36]: Historique: Modif. 1 du 24.09.1996 (Introduction Art. 13c; entrée en vigueur au 01.01.1997) / Modif. 4 du 24.04.2007 (Abrogation Art. 13c; entrée en vigueur au 01.07.2007)
+[^37]: Historique: Modif. 4 du 24.04.2007 (Introduction Art. 13d; entrée en vigueur au 01.07.2007)
+[^38]: Historique: Modif. 4 du 24.04.2007 (Modification Art. 14; entrée en vigueur au 01.07.2007) / Modif. 5 du 29.11.2011 (Modification Al. 1; entrée en vigueur au 01.01.2012; Introduction Al. 1bis; entrée en vigueur au 01.01.2012) / Modif. 6 du 14.12.2016 (Abrogation Art. 14; entrée en vigueur au 01.01.2017)
+[^39]: Historique: Modif. 6 du 14.12.2016 (Introduction Art. 14a; entrée en vigueur au 01.01.2017) / Modif. 7 du 15.06.2021 (Modification Al. 3-4; entrée en vigueur au 01.01.2024; Introduction Art. 16b; entrée en vigueur au 01.01.2024; Introduction Art. 16c; entrée en vigueur au 01.01.2024)
+[^40]: Historique: Modif. 6 du 14.12.2016 (Introduction Art. 14b; entrée en vigueur au 01.01.2017)
+[^41]: Historique: Modif. 6 du 14.12.2016 (Introduction Art. 14c; entrée en vigueur au 01.01.2017)
+[^42]: Historique: Modif. 4 du 24.04.2007 (Modification Art. 15; entrée en vigueur au 01.07.2007)
+[^43]: Historique: Modif. 4 du 24.04.2007 (Modification Art. 16; entrée en vigueur au 01.07.2007)
+[^44]: Historique: Modif. 1 du 24.09.1996 (Introduction Art. 16a; entrée en vigueur au 01.01.1997) / Modif. 2 du 26.09.2000 (Abrogation Art. 16a; entrée en vigueur au 01.12.2000)
+[^45]: Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 172.31)
+[^46]: Loi du 29.05.1985 sur la santé publique (BLV 800.01)
