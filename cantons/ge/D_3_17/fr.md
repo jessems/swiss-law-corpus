@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 17"
 title: "Loi de procédure fiscale"
 lang: "fr"
-version: "2016-03-30"
-source: "https://www.lexfind.ch/tolv/175759/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/175762/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31450"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ du 4 octobre 2001
 (Entrée en vigueur : 1 er janvier 2002)
 
 Le GRAND CONSEIL de la République et canton de Genève,
-vu la loi fédérale sur l’harmonisation des impôts directs des cantons et des communes, du 14 décembre 1990 (ci-après : LHID),
+vu la loi fédérale sur l’harmonisation des impôts directs des cantons et des communes, du 14 décembre 1990,
 décrète ce qui suit :
 
 1re partie Champ d’application et autorités
@@ -37,7 +37,8 @@ Art. 3 Autorités de surveillance et d’exécution
 Art. 4 Département et autorités subordonnées
 1 Toutes les opérations qui incombent au département des finances (ci-après : département), en vertu de la législation fiscale, sont assurées, sous la direction du conseiller d’Etat
 chargé du département, par l’administration fiscale cantonale et sous la signature de son directeur ou d’un remplaçant autorisé.
-2 Le département détermine la forme et le contenu des formulaires à employer, conformément à l’article 71, alinéa 3, LHID.
+2 Le département détermine la forme et le contenu des formulaires à employer, conformément à l’article 71, alinéa 3, de la loi fédérale sur l’harmonisation des impôts directs des
+cantons et des communes, du 14 décembre 1990.
 Art. 5 Collaboration des administrations municipales
 1 A l’exception des cas visés à l’alinéa 2, les administrations municipales ne sont pas des autorités fiscales au sens des articles 13 et 14.
 2 Les administrations municipales peuvent être appelées à seconder le département dans l’examen des déclarations des contribuables domiciliés sur leur territoire.
@@ -89,8 +90,8 @@ en matière civile, du 11 octobre 2012; de la loi sur la statistique publique ca
 décembre 1958; de la présente loi; de la loi sur l'insertion et l'aide sociale individuelle, du 22 mars 2007; de la loi sur les allocations familiales, du 1 er mars 1996; de la loi sur le service
 de l'emploi et la location de services, du 18 septembre 1992; de la loi sur les prestations fédérales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité, du
 14 octobre 1965; de la loi sur les prestations complémentaires cantonales, du 25 octobre 1968; de la loi relative à l'office cantonal des assurances sociales, du 20 septembre 2002; de
-la loi fédérale sur les étrangers, du 16 décembre 2005, ainsi que de ses ordonnances d'exécution; de la loi sur l'énergie, du 18 septembre 1986; de la loi sur l'avance et le
 
+la loi fédérale sur les étrangers, du 16 décembre 2005, ainsi que de ses ordonnances d'exécution; de la loi sur l'énergie, du 18 septembre 1986; de la loi sur l'avance et le
 recouvrement des pensions alimentaires, du 22 avril 1977; du règlement sur l'assistance juridique et l'indemnisation des conseils juridiques et défenseurs d'office en matière civile,
 administrative et pénale, du 28 juillet 2010; de la loi sur le réseau de soins et le maintien à domicile, du 26 juin 2008; de la loi sur le revenu déterminant unifié, du 19 mai 2005(31); de la
 loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, et son ordonnance d'application, du 6 septembre 2006; de la loi fédérale sur
@@ -120,7 +121,7 @@ s) au personnel des offices et services chargés de l’application de la loi su
 t) au personnel des offices et services chargés de l'application de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, et son
 ordonnance d'application, du 6 septembre 2006;(31)
 u) au personnel de l’institution compétente chargée de l'orientation des bénéficiaires au sens de la loi sur le réseau de soins et le maintien à domicile, du 26 juin 2008; (31)
-v) au personnel de l’office cantonal de la population et des migrations (30).(31)
+v) au personnel de l’office cantonal de la population et des migrations. (31)
 2 Le Conseil d’Etat édicte les dispositions d’exécution nécessaires de l’alinéa 1 du présent article.
 En cas de poursuite pénale
 
@@ -178,8 +179,8 @@ Art. 17 Consultation du dossier
 donné connaissance, oralement ou par écrit, du contenu essentiel de la pièce ou qu’il lui a au surplus permis de s’exprimer et d’apporter ses propres moyens de preuve.
 5 Le département, lorsqu’il refuse au contribuable le droit de consulter son dossier, confirme son refus, à la demande de celui-ci, par une décision susceptible de recours.
 Art. 18 Droit d’être entendu et offre de preuves
-1 Tout contribuable qui a fait une déclaration peut demander à être entendu par le département et à justifier du contenu de sa déclaration par la production de ses livres et de sa
 
+1 Tout contribuable qui a fait une déclaration peut demander à être entendu par le département et à justifier du contenu de sa déclaration par la production de ses livres et de sa
 comptabilité ou par tous autres moyens. Il doit être fait droit à sa demande.
 2 Les offres de preuve du contribuable doivent être acceptées, à condition qu’elles soient propres à établir des faits pertinents pour la taxation.
 Art. 19 Notification
@@ -299,12 +300,11 @@ plus tard trente jours avant le paiement;
 c) les sociétés simples et les sociétés de personnes, sur tous les éléments qui revêtent de l’importance pour la taxation de leurs associés, notamment sur les parts de ces
 derniers au revenu et à la fortune de la société;
 d) les employeurs qui accordent des participations de collaborateur à leurs employés, sur toutes les données nécessaires à la taxation. Les dispositions arrêtées par le Conseil
-fédéral sur la base de l’article 129, alinéa 1, lettre d, de la loi fédérale sur l’impôt fédéral direct, du 14 décembre 1990, s’appliquent par analogie.(28)
-2 Un double de l’attestation doit être adressé au contribuable.
+fédéral sur la base de l’article 129, alinéa 1, lettre d, de la loi fédérale sur l’impôt fédéral direct, du 14 décembre 1990, s’appliquent par analogie;(28)
+e) les employeurs, sur leurs prestations aux travailleurs au moyen de copies des certificats de salaire. (33)
+2 Un double de l’attestation doit être adressé au contribuable pour les lettres a à d de l’alinéa 1. (33)
 3 Les placements collectifs de capitaux qui possèdent des immeubles en propriété directe doivent remettre au département, pour chaque période fiscale, une attestation portant sur
 tous les éléments déterminants pour l’imposition de ces immeubles.(32)
-4 Toutes les personnes physiques et morales qui occupent des salariés sont tenues de déclarer, lorsque la demande leur en est faite, les noms et adresses des personnes qu’elles
-emploient, ainsi que le montant des salaires et autres prestations versées à ces personnes.
 
 Chapitre IV Contestation de l’assujettissement et taxation
 Art. 35 Contestation de l’assujettissement
@@ -372,7 +372,7 @@ spécialisés dans les affaires fiscales.
 Section 2 Procédure
 Art. 49 Conditions du recours
 1 Le contribuable peut s'opposer à la décision sur réclamation du département en s'adressant, dans les 30 jours à compter de la notification de la décision attaquée, au Tribunal
-administratif de première instance(21).(12)
+administratif de première instance(21).
 2 Il doit indiquer dans l’acte de recours ses conclusions et les faits sur lesquels elles sont fondées, ainsi que les moyens de preuve dont il entend se prévaloir. Les documents servant
 de preuve doivent être joints à l’acte ou décrits avec précision. Lorsque le recours est incomplet, un délai équitable est imparti au contribuable pour y remédier, sous peine
 d’irrecevabilité.
@@ -747,6 +747,7 @@ n.t. : 12/1g
 n.t. : Remplacement de « loi sur le revenu déterminant le droit aux prestations sociales cantonales » par « loi sur le revenu déterminant unifié » : 12/1 phr. 1;
 n.t. : 12/1s
 32. n.t. : 34/3
+33. n.: 34/1e; n.t. : 34/2; a. : 34/4
 
 01.01.2007
 30.05.2006
@@ -790,3 +791,4 @@ n.t. : 12/1s
 05.06.2014 06.09.2014
 
 29.01.2016 30.03.2016
+04.11.2016 01.01.2017
