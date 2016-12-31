@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "921.11.1"
 title: "ARRÊTÉ sur la destruction des nids de chenilles processionnaires du pin"
 lang: "fr"
-version: "2005-12-07"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/16cf40e2-0dd6-407a-9f09-e9c9c07ccd84/html"
+version: "2017-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/921.11.1?id=ff268373-e5d4-4e12-af37-47e597c7208a"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18544"
 format: "portal-html"
 ---
@@ -29,11 +29,13 @@ arrête
 
 ###### Art. 1 But[^3]
 
-<sup>1</sup> Tout propriétaire, locataire, usufruitier, fermier ou exploitant est tenu de procéder à l'enlèvement et à la destruction des nids de chenilles processionnaires du pin (Thaumetopoea pitycampa) dès leur apparition et jusqu'au 15 février de chaque année.
+<sup>1</sup> Tout propriétaire, locataire, usufruitier, fermier ou exploitant est tenu de lutter contre les chenilles processionnaires du pin (Thaumetopoeapitycampa).
 
 ###### Art. 2 Moyen de lutte[^4]
 
-<sup>1</sup> Les nids sont coupés et détruits par le feu.
+<sup>1</sup> Les nids sont coupés et détruits par le feu. Cette méthode s'applique dès l'apparition des nids et jusqu'au 30 janvier de chaque année.
+
+<sup>2</sup> Il est aussi possible de capturer les chenilles d'un arbre lors de la procession en utilisant un piège écologique installé avant le 30 janvier. Le contenant avec les chenilles doit être brûlé.
 
 ###### Art. 3 Champ d'application
 
@@ -60,7 +62,7 @@ arrête
 
 <sup>1</sup> Les contraventions aux dispositions du présent arrêté sont passibles d'une amende jusqu'à mille francs.
 
-<sup>2</sup> La poursuite des infractions a lieu conformément à la loi du 18 novembre 1969 sur les contraventions .
+<sup>2</sup> La poursuite des infractions a lieu conformément à la loi du 18 novembre 1969 sur les contraventions[^5] .
 
 ###### Art. 7 Abrogation
 
@@ -72,6 +74,6 @@ arrête
 
 [^1]: Code rural et foncier du 08.12.1987 (BLV 211.41)
 [^2]: Loi du 28.02.1956 sur les communes (BLV 175.11)
-[^3]: Historique: Modif. 1 du 11.01.2017 (Modification Al. 1; entrée en vigueur au 01.01.2017; Introduction Art. 2, Al. 2; entrée en vigueur au 01.01.2017)
+[^3]: Historique: Modif. 1 du 11.01.2017 (Modification Al. 1; entrée en vigueur au 01.01.2017)
 [^4]: Historique: Modif. 1 du 11.01.2017 (Modification Al. 1; entrée en vigueur au 01.01.2017; Introduction Al. 2; entrée en vigueur au 01.01.2017)
 [^5]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
