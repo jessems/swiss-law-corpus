@@ -4,8 +4,8 @@ sr: "0.632.312.811"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/571"
 title: "Freihandelsabkommen vom 15. Dezember 2005 zwischen den EFTA-Staaten und der Republik Korea (mit Anhängen und Verständigungsprotokoll)"
 lang: "de"
-version: "2015-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/571/20150501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-571-20150501-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/571/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-571-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 19. Juni 20062
 Schweizerische Ratifikationsurkunde hinterlegt am 30. Juni 2006
 In Kraft getreten für die Schweiz am 1. September 2006
 
-(Stand am 1. Mai 2015)
+(Stand am 1. Januar 2017)
 
 Präambel
 Die Republik Island, das Fürstentum Liechtenstein, das Königreich Norwegen
@@ -46,8 +46,7 @@ mit dem Ziel, in ihren jeweiligen Hoheitsgebieten neue Arbeitsplätze und besser
 Lebensbedingungen zu schaffen und durch die Ausweitung des Handels und der
 Investitionen ein hohes und stetig wachsendes Realeinkommen in ihrem jeweiligen
 Hoheitsgebiet zu gewährleisten,
-in der Überzeugung, dass dieses Abkommen die Voraussetzungen schaffen wird, um
-die gegenseitigen Beziehungen in den Bereichen Wirtschaft, Handel und Investitionen auszubauen,
+
 AS 2006 3731; BBl 2006 923
 1
 Übersetzung des englischen Originaltextes.
@@ -60,8 +59,10 @@ SR 0.120
 
 0.632.312.811
 
-Zollbehandlung EFTA
+Zolltarife
 
+in der Überzeugung, dass dieses Abkommen die Voraussetzungen schaffen wird, um
+die gegenseitigen Beziehungen in den Bereichen Wirtschaft, Handel und Investitionen auszubauen,
 aufbauend auf ihren Rechten und Pflichten, die sich aus dem Abkommen von
 Marrakesch zur Errichtung der Welthandelsorganisation4 und der anderen darunter
 ausgehandelten Abkommen (nachfolgend als «WTO-Abkommen» bezeichnet)
@@ -158,7 +159,7 @@ SR 0.975.228.1
 0.632.312.811
 Art. 1.7
 
-Zollbehandlung EFTA
+Zolltarife
 
 Meistbegünstigungsabkommen
 
@@ -253,7 +254,7 @@ SR 0.632.20 Anhang 1A.4
 0.632.312.811
 Art. 2.8
 
-Zollbehandlung EFTA
+Zolltarife
 
 Technische Vorschriften
 
@@ -338,7 +339,7 @@ SR 0.632.20 Anhang 1A.8
 
 0.632.312.811
 
-Zollbehandlung EFTA
+Zolltarife
 
 annehmbare Lösung zu finden. Das Ergebnis der Konsultationen wird den
 anderen Vertragsparteien mitgeteilt.
@@ -416,15 +417,14 @@ umgehend die anderen Vertragsparteien und den Gemischten Ausschuss. Innerhalb
 von 30 Tagen nach einer solchen Notifikation werden die in den Absätzen 2–6
 erläuterten relevanten Verfahren in die Wege geleitet, einschliesslich derjenigen für
 Ausgleichsmassnahmen. Die Kompensation stützt sich auf die gesamte Geltungsdauer der vorläufigen Schutzmassnahme und der Schutzmassnahme.
-
+9. Vorläufige Massnahmen enden spätestens nach 200 Tagen. Die Geltungsdauer
+solcher vorläufigen Massnahmen werden auf die Dauer der Massnahmen nach
 9
 
 0.632.312.811
 
-Zollbehandlung EFTA
+Zolltarife
 
-9. Vorläufige Massnahmen enden spätestens nach 200 Tagen. Die Geltungsdauer
-solcher vorläufigen Massnahmen werden auf die Dauer der Massnahmen nach
 Absatz 4 und auf jede Verlängerung angerechnet. Alle Zollerhöhungen werden
 umgehend rückerstattet, wenn die Untersuchung nach Absatz 2 nicht ergibt, dass die
 Bedingungen nach Absatz 1 erfüllt sind.
@@ -464,6 +464,7 @@ Geltungsbereich
 
 1. Dieses Kapitel findet Anwendung auf Massnahmen zentraler, regionaler oder
 lokaler Regierungen und Behörden sowie auf die Massnahmen nichtstaatlicher
+Stellen, die in Ausübung der ihnen von zentralen, regionalen oder lokalen Regierungen oder Behörden übertragenen Befugnisse handeln. Es gilt, vorbehaltlich der
 15
 
 10
@@ -474,7 +475,6 @@ Freihandelsabkommen zwischen den EFTA-Staaten und der Republik Korea
 
 0.632.312.811
 
-Stellen, die in Ausübung der ihnen von zentralen, regionalen oder lokalen Regierungen oder Behörden übertragenen Befugnisse handeln. Es gilt, vorbehaltlich der
 Ausnahmen nach Artikel 4.1, für Massnahmen in allen Dienstleistungssektoren. Es
 gilt nicht für Massnahmen, welche Luftverkehrsrechte oder Dienstleistungen betreffen, die unmittelbar mit der Ausübung von Luftverkehrsrechten zusammenhängen,
 vorbehaltlich der Bestimmungen von Absatz 3 des GATS-Anhangs über Luftverkehrsdienstleistungen.
@@ -503,6 +503,8 @@ dieses Kapitels erklärt:
 (c) «in Ausübung hoheitlicher Gewalt erbrachte Dienstleistung»;
 2. bedeutet «Dienstleistungserbringer» eine Person, die eine Dienstleistung erbringt
 oder erbringen will16;
+3. bedeutet «natürliche Person einer Vertragspartei» nach dem Recht dieser Vertragspartei ein Staatsangehöriger der betreffenden Vertragspartei oder eine Person
+mit dauerndem Aufenthalt in deren Hoheitsgebiet, falls ihr diese Vertragspartei in
 
 16
 
@@ -518,10 +520,8 @@ nicht zuteil.
 
 0.632.312.811
 
-Zollbehandlung EFTA
+Zolltarife
 
-3. bedeutet «natürliche Person einer Vertragspartei» nach dem Recht dieser Vertragspartei ein Staatsangehöriger der betreffenden Vertragspartei oder eine Person
-mit dauerndem Aufenthalt in deren Hoheitsgebiet, falls ihr diese Vertragspartei in
 Bezug auf Massnahmen, die den Dienstleistungshandel betreffen, im Wesentlichen
 die gleiche Behandlung einräumt wie den Staatsangehörigen.
 4. bedeutet «juristische Person einer Vertragspartei» eine juristische Person, die
@@ -567,13 +567,14 @@ Meistbegünstigung
 1. Unbeschadet von Massnahmen in Übereinstimmung mit Artikel VII GATS und
 vorbehaltlich der Ausnahmen auf ihrer Liste mit Meistbegünstigungs-Befreiungen in
 Anhang VIII gewährt eine Vertragspartei hinsichtlich aller Massnahmen, welche die
+Erbringung von Dienstleistungen betreffen, den Dienstleistungen und Dienstleistungserbringern einer anderen Vertragspartei unverzüglich und bedingungslos eine
+
 12
 
 Freihandelsabkommen zwischen den EFTA-Staaten und der Republik Korea
 
 0.632.312.811
 
-Erbringung von Dienstleistungen betreffen, den Dienstleistungen und Dienstleistungserbringern einer anderen Vertragspartei unverzüglich und bedingungslos eine
 Behandlung, die nicht minder günstig ist als diejenige, die sie den gleichen Dienstleistungen oder Dienstleistungserbringern eines anderen Drittstaates gewährt.
 2. Die Gewährung von Vorteilen im Rahmen eines anderen zwischen einer Vertragspartei und einem Drittstaat abgeschlossenen Abkommens, das nach Artikel V
 oder Artikel Vbis GATS notifiziert worden ist, fällt nicht unter Absatz 1.
@@ -617,15 +618,15 @@ Vertragspartei angemessene Gelegenheit ein, über den Beitritt zu solchen besteh
 mit ihr auszuhandeln. Gewährt eine Vertragspartei eine Anerkennung einseitig, so
 gibt sie jeder anderen Vertragspartei angemessene Gelegenheit, den Nachweis zu
 erbringen, dass die Ausbildung, Berufserfahrung, Erfüllung von Anforderungen,
+Zulassungen oder Bescheinigungen, die im Hoheitsgebiet der anderen Vertragspartei
+erworben oder ausgestellt worden sind, ebenfalls anerkannt werden sollten.
 
 13
 
 0.632.312.811
 
-Zollbehandlung EFTA
+Zolltarife
 
-Zulassungen oder Bescheinigungen, die im Hoheitsgebiet der anderen Vertragspartei
-erworben oder ausgestellt worden sind, ebenfalls anerkannt werden sollten.
 2. Alle diese Abkommen, Vereinbarungen oder einseitigen Anerkennungen müssen
 mit den massgeblichen Bestimmungen des WTO-Abkommens und insbesondere mit
 Artikel VII GATS vereinbar sein.
@@ -669,19 +670,19 @@ Währungsfonds (IWF), einschliesslich der Verhängung von Gegenmassnahmen, die
 mit den Artikeln des IWF-Übereinkommens vereinbar sind, nicht, sofern nicht eine
 Vertragspartei gegen ihre besonderen Verpflichtungen ausserhalb von Artikel 3.14
 oder ohne Gesuch des IWF Beschränkungen auf Kapitaltransaktionen verhängt.
-
-14
-
-Freihandelsabkommen zwischen den EFTA-Staaten und der Republik Korea
-
 Art. 3.14
-
-0.632.312.811
 
 Beschränkungen aus Zahlungsbilanzgründen
 
 1. Die Vertragsparteien bemühen sich, die Einführung handelsbeschränkender
 Massnahmen aus Zahlungsbilanzgründen zu vermeiden.
+
+14
+
+Freihandelsabkommen zwischen den EFTA-Staaten und der Republik Korea
+
+0.632.312.811
+
 2. Die Rechte und Pflichten der Vertragsparteien in Bezug auf solche Beschränkungen richten sich nach den Absätzen 1–3 von Artikel XII GATS, die hiermit zum
 Bestandteil dieses Kapitels erklärt werden.
 3. Eine Vertragspartei, die solche Beschränkungen einführt oder aufrechterhält,
@@ -723,18 +724,18 @@ Transparenz
 Die Rechte und Pflichten der Vertragsparteien in Bezug auf Transparenz richten sich
 nach den Absätzen 1 und 2 von Artikel III und Artikel IIIbis GATS, die hiermit zum
 Bestandteil dieses Kapitels erklärt werden.
-
-15
-
-0.632.312.811
 Art. 3.19
-
-Zollbehandlung EFTA
 
 Überprüfung
 
 Die Vertragsparteien verpflichten sich, alle zwei Jahre ihre Listen der besonderen
 Verpflichtungen und ihre Listen der Meistbegünstigungs-Befreiungen mit dem Ziel
+15
+
+0.632.312.811
+
+Zolltarife
+
 weiterer Handelsliberalisierung zu überprüfen. Die erste Überprüfung findet spätestens drei Jahre nach Inkrafttreten dieses Abkommens statt.
 Art. 3.20
 
@@ -788,17 +789,16 @@ Begriffsbestimmungen
 1. Mit Ausnahme von Absatz 1 Buchstabe c findet Artikel 3.3 Anwendung auf
 dieses Kapitel.
 2. Die folgenden Begriffsbestimmungen des GATS-Anhangs über Finanzdienstleistungen werden zum Bestandteil dieses Kapitels erklärt:
-
+(a) «in Ausübung hoheitlicher Gewalt erbrachte Dienstleistungen» (Abs. 1
+Bst. b und c des Anhangs);
+(b) «Finanzdienstleistungen» (Abs. 5 Bst. a des Anhangs);
+(c) «Erbringer von Finanzdienstleistungen» (Abs. 5 Bst. b des Anhangs); sowie
 16
 
 Freihandelsabkommen zwischen den EFTA-Staaten und der Republik Korea
 
 0.632.312.811
 
-(a) «in Ausübung hoheitlicher Gewalt erbrachte Dienstleistungen» (Abs. 1
-Bst. b und c des Anhangs);
-(b) «Finanzdienstleistungen» (Abs. 5 Bst. a des Anhangs);
-(c) «Erbringer von Finanzdienstleistungen» (Abs. 5 Bst. b des Anhangs); sowie
 (d) «öffentliche Stelle» (Abs. 5 Buchstabe c des Anhangs).
 Art. 4.4
 
@@ -833,13 +833,7 @@ Zusätzliche Verpflichtungen
 
 Zusätzliche Verpflichtungen richten sich nach Artikel XVIII GATS, der hiermit zum
 Bestandteil dieses Kapitels erklärt wird.
-
-17
-
-0.632.312.811
 Art. 4.8
-
-Zollbehandlung EFTA
 
 Innerstaatliche Regelungen
 
@@ -847,6 +841,12 @@ Innerstaatliche Regelungen
 Kapitels erklärt wird.
 2. Dieses Kapitel ist nicht so auszulegen, als hindere es eine Vertragspartei, aus
 aufsichtsrechtlichen Gründen angemessene Massnahmen zu ergreifen oder aufrechtzuerhalten, einschliesslich:
+17
+
+0.632.312.811
+
+Zolltarife
+
 (a) des Schutzes von Investoren, Einlegern, Versicherungsnehmern, Versicherungsanwärtern oder Personen, denen gegenüber ein Erbringer von Finanzdienstleistungen treuhänderische Pflichten hat; oder
 (b) der Sicherung der Integrität und Stabilität des Finanzsystems der Vertragspartei.
 Sind solche Massnahmen mit den Bestimmungen dieses Kapitels unvereinbar, so
@@ -877,21 +877,21 @@ von natürlichen Personen, die Dienstleistungserbringer einer Vertragspartei sin
 richten sich nach dem GATS-Anhang über die Grenzüberschreitung natürlicher
 Personen zur Erbringung von Dienstleistungen, der hiermit zum Bestandteil dieses
 Kapitels erklärt wird.
-
-18
-
-Freihandelsabkommen zwischen den EFTA-Staaten und der Republik Korea
-
 Art. 4.11
-
-0.632.312.811
 
 Monopole und Dienstleistungserbringer mit ausschliesslichen
 Rechten
 
 Die Rechte und Pflichten der Vertragsparteien in Bezug auf Monopole und Dienstleistungserbringer mit ausschliesslichen Rechten richten sich nach Artikel VIII
 Absätze 1, 2 und 5 GATS, die hiermit zum Bestandteil dieses Kapitels erklärt werden.
+
+18
+
+Freihandelsabkommen zwischen den EFTA-Staaten und der Republik Korea
+
 Art. 4.12
+
+0.632.312.811
 
 Geschäftspraktiken
 
@@ -935,17 +935,16 @@ sich nach den Absätzen 1 und 2 der Artikel III und IIIbis GATS, die hiermit zum
 Bestandteil dieses Kapitels erklärt werden.
 2. Darüber hinaus verpflichtet sich jede Vertragspartei zu regulatorischer Transparenz bei Finanzdienstleistungen. Entsprechend führen die Vertragsparteien, wo
 geeignet, Konsultationen mit dem Ziel durch, objektive und transparente Ausführungsprozesse bei jeder Vertragspartei zu fördern, wobei sie:
+(a) die Arbeit der Vertragsparteien im Rahmen von GATS und in anderen Foren, die mit dem Finanzdienstleistungshandel zusammenhängen, berücksichtigen; und
+(b) die Bedeutung der Regulierungstransparenz von identifizierbaren Politikzielen sowie von klaren und einheitlich angewandten Regulierungsprozessen, die der Öffentlichkeit bekannt oder auf andere Weise zugänglich
+gemacht werden, berücksichtigen.
 
 19
 
 0.632.312.811
-
-Zollbehandlung EFTA
-
-(a) die Arbeit der Vertragsparteien im Rahmen von GATS und in anderen Foren, die mit dem Finanzdienstleistungshandel zusammenhängen, berücksichtigen; und
-(b) die Bedeutung der Regulierungstransparenz von identifizierbaren Politikzielen sowie von klaren und einheitlich angewandten Regulierungsprozessen, die der Öffentlichkeit bekannt oder auf andere Weise zugänglich
-gemacht werden, berücksichtigen.
 Art. 4.19
+
+Zolltarife
 
 Überprüfung
 
@@ -979,18 +978,17 @@ ihrer Konsultationen.
 (a) Einigen sich die Vertragsparteien darauf, so besteht das Schiedsgericht vollständig aus Einzelpersonen mit den Qualifikationen nach Absatz 4; und
 (b) in allen anderen Fällen:
 (i) kann jede Streitpartei Einzelpersonen bestimmen, welche die Anforderungen nach Artikel 9.5 Absatz 7 erfüllen, und
-
+(ii) bei Beschwerde einer Vertragspartei gegen die Anrufung von Artikel 4.8 muss der Vorsitz des Schiedsgerichts die Qualifikationen nach
+Absatz 4 erfüllen, sofern nicht die Vertragsparteien anders entscheiden.
+4. Sofern dieses Kapitel nichts anderes bestimmt, gilt für Mitglieder des Schiedsgerichts über Finanzdienstleistungen:
+(a) dass sie die Qualifikationen nach Artikel 9.5 erfüllen; und
+(b) Experten sind oder Erfahrung in Recht und Praxis von Finanzdienstleistungen haben, was die Regulierung von Finanzinstitutionen einschliessen kann.
 20
 
 Freihandelsabkommen zwischen den EFTA-Staaten und der Republik Korea
 
 0.632.312.811
 
-(ii) bei Beschwerde einer Vertragspartei gegen die Anrufung von Artikel 4.8 muss der Vorsitz des Schiedsgerichts die Qualifikationen nach
-Absatz 4 erfüllen, sofern nicht die Vertragsparteien anders entscheiden.
-4. Sofern dieses Kapitel nichts anderes bestimmt, gilt für Mitglieder des Schiedsgerichts über Finanzdienstleistungen:
-(a) dass sie die Qualifikationen nach Artikel 9.5 erfüllen; und
-(b) Experten sind oder Erfahrung in Recht und Praxis von Finanzdienstleistungen haben, was die Regulierung von Finanzinstitutionen einschliessen kann.
 5. In Bezug auf Artikel 9.10 Absatz 5 findet, soweit durchführbar, Folgendes Anwendung. Betrifft die umstrittene Massnahme:
 (a) ausschliesslich den Finanzdienstleistungssektor, so strebt die Beschwerdeführerin zunächst an, ausschliesslich Vorteile im Finanzdienstleistungssektor
 auszusetzen;
@@ -1014,19 +1012,19 @@ Unternehmensvereinigungen und unter Unternehmen abgesprochene Verhaltensweisen a
 Ganzem oder in erheblichen Teilen davon, welche die Vermeidung, Begrenzung oder Störung des Wettbewerbs beabsichtigen oder bewirken; und
 (b) kann in Bezug auf Waren- und Dienstleistungshandel auftreten; solches
 Verhalten kann von privaten oder öffentlichen Unternehmen oder von Unternehmen ausgehen, denen besondere oder ausschliessliche Rechte verliehen wurden, sofern die ihnen übertragenen besonderen Aufgaben nicht behindert werden.
-21
-
-0.632.312.811
-
-Zollbehandlung EFTA
-
 3. Die Absätze 1 und 2 sind nicht so auszulegen, als würden sie für Unternehmen
 unmittelbare Pflichten begründen.
 4. Die Vertragsparteien verpflichten sich, ihr jeweiliges Wettbewerbsrecht anzuwenden, um wettbewerbswidriges Geschäftsverhalten zu beseitigen. Dazu setzen sie
 einander über massgebliche Durchsetzungsmassnahmen in Kenntnis und tauschen
 Informationen aus. Von keiner Vertragspartei wird die Offenlegung von Informationen verlangt, die nach ihrer Gesetzgebung vertraulich sind.
 5. Auf Antrag nehmen Wettbewerbsbehörden und/oder andere zuständige Behörden
-der Vertragsparteien Konsultationen auf, um die Beseitigung von wettbewerbswidrigem Geschäftsverhalten zu erleichtern. Die ersuchte Vertragspartei prüft den Antrag
+der Vertragsparteien Konsultationen auf, um die Beseitigung von wettbewerbswidri21
+
+0.632.312.811
+
+Zolltarife
+
+gem Geschäftsverhalten zu erleichtern. Die ersuchte Vertragspartei prüft den Antrag
 eingehend und wohlwollend.
 6. Auf Antrag werden Konsultationen auch im Gemischten Ausschuss durchgeführt,
 wenn nach Einschätzung einer Vertragspartei wettbewerbswidriges Geschäftsverhalten im Hoheitsgebiet einer anderen Vertragspartei weiterhin den Handel zwischen
@@ -1053,18 +1051,7 @@ Informationsaustausch
 Zur Vereinfachung der Kommunikation zwischen den Vertragsparteien zu Fragen
 des öffentlichen Beschaffungswesens sind in Anhang XII Kontaktstellen aufgeführt,
 die für die Information über die Regeln und Vorschriften im Bereich des öffentlichen Beschaffungswesens verantwortlich sind.
-
-17
-
-22
-
-SR 0.632.231.422
-
-Freihandelsabkommen zwischen den EFTA-Staaten und der Republik Korea
-
 Art. 6.3
-
-0.632.312.811
 
 Weitere Verhandlungen
 
@@ -1076,6 +1063,16 @@ die Änderungen des Hauptteils des GPA, sofern diese für die zusätzliche Liber
 Abschluss der bilateralen Verhandlungen einen entsprechenden Beschluss. Dieser
 Beschluss untersteht der Ratifizierung oder Annahme durch die Vertragsparteien.
 2. Gewährt eine Vertragspartei nach Inkrafttreten dieses Abkommens einer Nichtvertragspartei zusätzliche Vorteile für den Zugang zu ihren öffentlichen Beschaffungsmärkten, so erklärt sie sich einverstanden, mit einer anderen Vertragspartei
+17
+
+22
+
+SR 0.632.231.422
+
+Freihandelsabkommen zwischen den EFTA-Staaten und der Republik Korea
+
+0.632.312.811
+
 Verhandlungen über die mögliche Ausdehnung dieser Vorteile auf der Grundlage
 der Gegenseitigkeit aufzunehmen.
 
@@ -1098,17 +1095,6 @@ Artikeln 4 und 5 den Staatsangehörigen der anderen Vertragsparteien eine Behand
 jeden anderen Staates gewähren.
 4. Die Vertragsparteien vereinbaren, auf Antrag einer Vertragspartei an den Gemischten Ausschuss und bei Einigkeit der Vertragsparteien, die in diesem Abkommen enthaltenen Bestimmungen zum Schutz des Geistigen Eigentums soweit erforderlich zu überprüfen, mit dem Ziel, Handelsverzerrungen, die sich aus dem
 gegenwärtigen Schutzumfang des Geistigen Eigentums ergeben, zu vermeiden oder
-
-18
-
-SR 0.632.20 Anhang 1C
-
-23
-
-0.632.312.811
-
-Zollbehandlung EFTA
-
 zu beseitigen sowie das Geistige Eigentum zu fördern, das die Handels- und Investitionsbeziehungen zwischen den Vertragsparteien erleichtert.
 Art. 7.2
 
@@ -1117,7 +1103,17 @@ Umfang von Geistigem Eigentum
 «Geistiges Eigentum» bezieht sich insbesondere auf Urheberrechte, einschliesslich
 Computerprogrammen und Datensammlungen, und verwandte Schutzrechte als auch
 auf Marken für Waren und Dienstleistungen, geografische Herkunftsangaben, einschliesslich Ursprungsbezeichnungen, Designs, Patente, Pflanzensorten, Topografien von Halbleitererzeugnissen sowie auf vertrauliche Informationen.
+
+18
+
+SR 0.632.20 Anhang 1C
+
+23
+
+0.632.312.811
 Art. 7.3
+
+Zolltarife
 
 Zusammenarbeit im Bereich des Geistigen Eigentums
 
@@ -1146,13 +1142,6 @@ Der Gemischte Ausschuss
 1. Die Vertragsparteien setzen hiermit einen Gemischten Ausschuss EFTA-Korea
 ein. Dieser setzt sich aus Vertretern der Vertragsparteien zusammen, die von Ministern oder hohen Beamten angeführt werden, die zu diesem Zweck delegiert werden.
 2. Der Gemischte Ausschuss:
-
-24
-
-Freihandelsabkommen zwischen den EFTA-Staaten und der Republik Korea
-
-0.632.312.811
-
 (a) beaufsichtigt und überprüft die Durchführung dieses Abkommens unter anderem durch eine Gesamtschau der Anwendung der Vorschriften dieses Abkommens und unter gebührender Beachtung spezifischer Überprüfungsklauseln dieses Abkommens;
 (b) prüft die Möglichkeit der Beseitigung weiterer Handelsschranken und anderer den Handel einschränkender Massnahmen zwischen Korea und den
 EFTA-Staaten;
@@ -1161,6 +1150,12 @@ EFTA-Staaten;
 Unterausschüsse und Arbeitsgruppen;
 (e) bemüht sich um die Beilegung von Streitigkeiten im Zusammenhang mit der
 Auslegung und der Anwendung dieses Abkommens; und
+24
+
+Freihandelsabkommen zwischen den EFTA-Staaten und der Republik Korea
+
+0.632.312.811
+
 (f) prüft sämtliche weitere Angelegenheiten, die das Funktionieren dieses Abkommens beeinträchtigen könnten.
 3. Der Gemischte Ausschuss entscheidet über die Einsetzung von Unterausschüssen
 und Arbeitsgruppen, die er zur Unterstützung bei der Erfüllung seiner Aufgaben als
@@ -1187,12 +1182,7 @@ Beschluss für jene Vertragsparteien in Kraft tritt, die ihre innerstaatlichen V
 erfüllt haben, vorausgesetzt, dass Korea zu diesen Vertragsparteien gehört. Eine
 Vertragspartei kann unter Vorbehalt ihrer verfassungsrechtlichen Vorschriften einen
 Beschluss des Gemischten Ausschusses bis zu seinem Inkrafttreten vorläufig anwenden.
-25
-
-0.632.312.811
 Art. 8.2
-
-Zollbehandlung EFTA
 
 Sekretariat
 
@@ -1203,6 +1193,12 @@ ihre jeweiligen Sekretariate für die Belange dieses Abkommens:
 2. Unbeschadet von Artikel 10.7 und sofern von den Vertragsparteien nicht anders
 vereinbart oder in diesem Abkommen festgehalten, werden für die Belange dieses
 Abkommens alle Mitteilungen oder Notifikationen an eine oder von einer Vertragspartei via ihr Sekretariat gemacht.
+
+25
+
+0.632.312.811
+
+Zolltarife
 
 IX. Streitbeilegung
 Art. 9.1
@@ -1227,18 +1223,7 @@ Gute Dienste, Vergleich oder Vermittlung
 können jederzeit eröffnet und beendet werden.
 2. Verfahren, in denen gute Dienste, Vergleich und Vermittlung zum Tragen kommen, sind vertraulich und lassen die Rechte der beteiligten Vertragsparteien in
 anderen Verfahren unberührt.
-
-19
-
-26
-
-SR 0.632.20 Anhang 2
-
-Freihandelsabkommen zwischen den EFTA-Staaten und der Republik Korea
-
 Art. 9.3
-
-0.632.312.811
 
 Konsultationen
 
@@ -1250,7 +1235,17 @@ Lösung aller Fragen, welche die Durchführung dieses Abkommens berühren könnt
 ist, dass eine von der Vertragspartei oder den Vertragsparteien, an die der Antrag
 gestellt wird, angewendete Massnahme mit diesem Abkommen unvereinbar ist oder
 dass ein Vorteil, der direkt oder indirekt aus diesem Abkommen hervorgeht, durch
-eine solche Massnahme geschmälert oder zunichte gemacht wird. Die Konsultationen finden im Gemischten Ausschuss statt, sofern die Vertragspartei oder die
+eine solche Massnahme geschmälert oder zunichte gemacht wird. Die Konsulta19
+
+26
+
+SR 0.632.20 Anhang 2
+
+Freihandelsabkommen zwischen den EFTA-Staaten und der Republik Korea
+
+0.632.312.811
+
+tionen finden im Gemischten Ausschuss statt, sofern die Vertragspartei oder die
 Vertragsparteien, welche den Konsultationsantrag stellen oder entgegennehmen,
 nicht widersprechen.
 3. Die Konsultationen finden innerhalb von 30 Tagen nach Erhalt des Konsultationsantrags statt. Konsultationen über dringliche Angelegenheiten, einschliesslich
@@ -1271,13 +1266,6 @@ Angelegenheiten, von 30 Tagen nach Eingang des Konsultationsantrags beigelegt,
 so können eine oder mehrere Streitparteien mit schriftlicher Mitteilung an diejenige
 Vertragspartei oder diejenigen Vertragsparteien, gegen die sich die Beschwerde
 richtet, das Schiedsverfahren einleiten. Eine Kopie dieses Antrags wird allen Vertragsparteien zugestellt, damit diese über ihre Teilnahme an der Streitigkeit entscheiden können.
-
-27
-
-0.632.312.811
-
-Zollbehandlung EFTA
-
 2. Beantragt mehr als eine Vertragspartei ein Schiedsverfahren über den gleichen
 Streitgegenstand, so wird wenn möglich ein einziges Schiedsgericht zur Beurteilung
 der Sache eingesetzt.20
@@ -1291,6 +1279,19 @@ Schiedsgericht
 1. Das Schiedsgericht gemäss Artikel 9.4 besteht aus drei Mitgliedern.
 2. Jede Streitpartei ernennt innerhalb von 15 Tagen nach Erhalt des Antrags nach
 Artikel 9.4 ein Mitglied des Schiedsgerichts.
+
+20
+
+Nachfolgend werden die Bezeichnungen «Streitpartei», «Beschwerdeführerin»,
+«Vertragspartei, gegen die sich die Beschwerde richtet» unabhängig davon verwendet,
+ob zwei oder mehr Vertragsparteien in eine Streitigkeit involviert sind.
+
+27
+
+0.632.312.811
+
+Zolltarife
+
 3. Die Streitparteien einigen sich innerhalb von 30 Tagen nach Ernennung des
 zweiten Mitglieds über die Ernennung des dritten Mitglieds. Dieses Mitglied präsidiert das Schiedsgericht.
 4. Falls 45 Tage nach Erhalt des Antrags nach Artikel 9.4 nicht alle drei Mitglieder
@@ -1311,19 +1312,7 @@ haben.
 für die Zeit vom Tag an, an dem das Mitglied stirbt, zurücktritt oder abberufen wird,
 bis zu dem Tag, an dem das Ersatzmitglied bestimmt ist.
 7. Jede als Mitglied des Schiedsgerichts bestimmte Person muss über Fachkenntnisse oder Erfahrungen in Recht, internationalem Handel oder anderen Angelegenheiten, die unter dieses Abkommen fallen, oder in der Streitbeilegung nach internationalen Handelsabkommen verfügen. Ein Mitglied soll ausschliesslich auf der
-Grundlage von Objektivität, Zuverlässigkeit, gesundem Urteilsvermögen und Unab20
-
-28
-
-Nachfolgend werden die Bezeichnungen «Streitpartei», «Beschwerdeführerin»,
-«Vertragspartei, gegen die sich die Beschwerde richtet» unabhängig davon verwendet,
-ob zwei oder mehr Vertragsparteien in eine Streitigkeit involviert sind.
-
-Freihandelsabkommen zwischen den EFTA-Staaten und der Republik Korea
-
-0.632.312.811
-
-hängigkeit ausgewählt werden und sich während des ganzen Verlaufs des Schiedsverfahrens diesen Eigenschaften entsprechend verhalten. Glaubt eine Vertragspartei,
+Grundlage von Objektivität, Zuverlässigkeit, gesundem Urteilsvermögen und Unabhängigkeit ausgewählt werden und sich während des ganzen Verlaufs des Schiedsverfahrens diesen Eigenschaften entsprechend verhalten. Glaubt eine Vertragspartei,
 dass ein Mitglied diesen Grundlagen nicht entspricht, so konsultieren die Vertragsparteien einander und berufen bei Zustimmung dieses Mitglied ab und bestimmen in
 Übereinstimmung mit diesem Artikel und nach dem Verfahren gemäss Absatz 6 ein
 neues Mitglied.
@@ -1337,6 +1326,13 @@ nach den Musterverfahrensregeln durchgeführt, die vom Gemischten Ausschuss an
 dessen erster Sitzung beschlossen werden. Bis solche Regeln vorliegen, setzt das
 Schiedsgericht seine Verfahrensordnung selbst fest, sofern die Streitparteien nichts
 anderes vereinbaren.
+
+28
+
+Freihandelsabkommen zwischen den EFTA-Staaten und der Republik Korea
+
+0.632.312.811
+
 2. Ungeachtet von Absatz 1 muss das Verfahren für alle Schiedsgerichtsverhandlungen sicherstellen, dass:
 (a) die Streitparteien das Recht auf mindestens eine Anhörung vor dem
 Schiedsgericht haben sowie die Möglichkeit zu schriftlichen Eingaben und
@@ -1356,13 +1352,6 @@ wissenschaftliche Information und technischen Rat von Experten einholen, falls e
 dies für angebracht erachtet.
 5. Das Schiedsgericht fällt seinen Entscheid gestützt auf die Bestimmungen dieses
 Abkommens, die in Übereinstimmung mit den Regeln und Grundsätzen des internationalen öffentlichen Rechts angewendet und ausgelegt werden.
-
-29
-
-0.632.312.811
-
-Zollbehandlung EFTA
-
 6. Das Schiedsgericht trifft seine Entscheide mit Stimmenmehrheit. Die Mitglieder
 können Sondervoten zu abweichenden Meinungen abgeben. Kein Schiedsgericht
 darf offen legen, welche Mitglieder die Mehrheits- oder die Minderheitsmeinung
@@ -1382,6 +1371,12 @@ Zwischenbericht
 
 1. Das Schiedsgericht legt den Streitparteien innerhalb von 90 Tagen nach seiner
 Einsetzung einen Zwischenbericht vor.
+29
+
+0.632.312.811
+
+Zolltarife
+
 2. Das Schiedsgericht erstellt seinen Bericht gestützt auf die Eingaben und Argumente der Streitparteien sowie auf Grund der wissenschaftlichen Information und
 des technischen Rats nach Artikel 9.6 Absatz 4.
 3. Eine Streitpartei kann innerhalb von 14 Tagen nach Vorlage des Zwischenberichts dem Schiedsgericht schriftliche Stellungnahmen dazu unterbreiten.
@@ -1406,13 +1401,6 @@ Vollzug von Berichten des Schiedsgerichts
 
 1. Der Schlussbericht ist endgültig und für die Streitparteien bindend. Jede Streitpartei ist verpflichtet, die zum Vollzug des Schlussberichts erforderlichen Massnahmen zu treffen.
 2. Bei Erhalt des Schlussberichts eines Schiedsgerichts einigen sich die Streitparteien auf:
-
-30
-
-Freihandelsabkommen zwischen den EFTA-Staaten und der Republik Korea
-
-0.632.312.811
-
 (a) die Mittel zur Streitbeilegung, die üblicherweise mit den Feststellungen oder
 allfälligen Empfehlungen des Schiedsgerichts übereinstimmen; und
 (b) eine für die Umsetzung der Mittel zur Streitbeilegung angemessene Frist.
@@ -1425,7 +1413,13 @@ zur Streitbeilegung wenn immer möglich in der Beseitigung der Vertragsverletzun
 der Zunichtemachung oder der Schmälerung.
 4. Sind sich 30 Tage nach Vorlage des Schlussberichts die Streitparteien über die
 Mittel zur Streitbeilegung nach Absatz 2 Buchstabe a uneinig oder haben sie sich auf
-die Mittel zur Streitlösung geeinigt, aber die Streitpartei, gegen die sich die Beschwerde richtete, setzt diese Massnahmen nicht innerhalb von 30 Tagen nach
+die Mittel zur Streitlösung geeinigt, aber die Streitpartei, gegen die sich die Be30
+
+Freihandelsabkommen zwischen den EFTA-Staaten und der Republik Korea
+
+0.632.312.811
+
+schwerde richtete, setzt diese Massnahmen nicht innerhalb von 30 Tagen nach
 Ablauf der nach Absatz 2 Buchstabe b festgesetzten angemessenen Frist um, so tritt
 die Vertragspartei, gegen die sich die Beschwerde richtet, nach Antrag der Beschwerdeführerin in Konsultationen mit dem Ziel ein, einen gegenseitig annehmbaren Ausgleich zu finden. Kommt innerhalb von 20 Tagen nach diesem Antrag keine
 Einigung zustande, so ist die Beschwerdeführerin ermächtigt, im Rahmen dieses
@@ -1447,12 +1441,6 @@ werden nicht ausgesetzt, solange das Schiedsgericht keinen Entscheid gefällt ha
 7. Die Aussetzung von Vorteilen ist vorübergehend und wird von der Beschwerdeführerin nur so lange beibehalten, bis die für abkommenswidrig befundene Massnahme zurückgenommen oder so geändert wird, dass sie mit diesem Abkommen
 vereinbar ist, oder bis die Streitparteien eine Einigung über die Streitbeilegung
 erzielt haben.
-31
-
-0.632.312.811
-
-Zollbehandlung EFTA
-
 8. Auf Antrag einer Streitpartei entscheidet das ursprüngliche Schiedsgericht, ob die
 nach der Aussetzung von Vorteilen beschlossenen Vollzugsmassnahmen mit dem
 Bericht vereinbar sind. Gestützt auf diesen Entscheid befindet es darüber, ob die
@@ -1465,6 +1453,12 @@ Weitere Bestimmungen
 
 Jede in diesem Kapitel erwähnte Frist kann durch die beteiligten Vertragsparteien
 einvernehmlich verlängert werden.
+
+31
+
+0.632.312.811
+
+Zolltarife
 
 X. Schlussbestimmungen
 Art. 10.1
@@ -1497,13 +1491,6 @@ jeder Vertragspartei unterbreitet.
 2. Sofern die Vertragsparteien nichts anderes vereinbaren, treten die Änderungen
 am ersten Tag des zweiten Monats nach Hinterlegung der letzten Ratifikations-,
 Annahme- oder Genehmigungsurkunde in Kraft.
-
-32
-
-Freihandelsabkommen zwischen den EFTA-Staaten und der Republik Korea
-
-0.632.312.811
-
 3. Der Änderungstext sowie die Ratifikations-, Annahme- oder Genehmigungsurkunden werden beim Depositar hinterlegt.
 Art. 10.4
 
@@ -1517,7 +1504,13 @@ hinterlegt.
 2. Für einen beitretenden Staat tritt dieses Abkommen am ersten Tag des zweiten
 Monats nach Hinterlegung seiner Beitrittsurkunde oder der Annahme der Beitrittsbedingungen durch die bisherigen Vertragsparteien in Kraft, wobei der spätere
 Zeitpunkt der massgebende ist.
+32
+
+Freihandelsabkommen zwischen den EFTA-Staaten und der Republik Korea
+
 Art. 10.5
+
+0.632.312.811
 
 Rücktritt und Beendigung
 
@@ -1546,13 +1539,6 @@ ersten Tag des zweiten Monats nach der Hinterlegung der Ratifikations-, Annahmeo
 Kraft, wobei das spätere Hinterlegungsdatum das massgebende ist.
 4. Für einen EFTA-Staat, der seine Ratifikations-, Annahme- oder Genehmigungsurkunde nach Inkrafttreten dieses Abkommens hinterlegt, tritt dieses Abkommen am
 ersten Tag des zweiten Monats nach der Hinterlegung seiner Urkunde in Kraft.
-
-33
-
-0.632.312.811
-
-Zollbehandlung EFTA
-
 5. Falls seine verfassungsrechtlichen Bestimmungen dies erlauben, kann jeder
 EFTA-Staat dieses Abkommen vorläufig anwenden. Die vorläufige Anwendung des
 Abkommens gemäss diesem Absatz wird dem Depositar notifiziert.
@@ -1561,6 +1547,13 @@ Art. 10.7
 Depositar
 
 Die Regierung Norwegens handelt als Depositar.
+
+33
+
+0.632.312.811
+
+Zolltarife
+
 Zu Urkund dessen haben die hierzu gebührend bevollmächtigten Unterzeichner das
 vorliegende Abkommen unterzeichnet.
 Geschehen zu Hongkong, am 15. Dezember 2005, in einer Originalausfertigung in
@@ -1602,6 +1595,7 @@ Geschehen zu Hongkong, am 15. Dezember 2005, in einer Originalausfertigung in
 englischer Sprache, die bei der Regierung Norwegens hinterlegt wird. Der Depositar
 lässt allen Unterzeichnerstaaten beglaubigte Kopien zukommen.
 (Es folgen die Unterschriften)
+
 21
 
 SR 0.632.20 Anhang 1B
@@ -1610,13 +1604,14 @@ SR 0.632.20 Anhang 1B
 
 0.632.312.811
 
-Zollbehandlung EFTA
+Zolltarife
 
 Inhaltsverzeichnis
 I. Allgemeine Bestimmungen
 Zielsetzung .................................................................................. Art. 1.1
 Räumlicher Anwendungsbereich ................................................ Art. 1.2
-Umfang der unterstellten Handels- und Wirtschaftsbeziehungen......................................................................................... Art. 1.3
+Umfang der unterstellten Handels- und
+Wirtschaftsbeziehungen .............................................................. Art. 1.3
 Investitionen ............................................................................... Art. 1.4
 Verhältnis zu anderen Abkommen ............................................. Art. 1.5
 Regionale und lokale Regierungen ............................................. Art. 1.6
@@ -1656,7 +1651,8 @@ Freihandelsabkommen zwischen den EFTA-Staaten und der Republik Korea
 0.632.312.811
 
 Grenzüberschreitung natürlicher Personen................................Art. 3.10
-Monopole und Dienstleistungserbringer mit ausschliesslichen Rechten .............................................................................Art. 3.11
+Monopole und Dienstleistungserbringer mit
+ausschliesslichen Rechten .........................................................Art. 3.11
 Geschäftspraktiken ....................................................................Art. 3.12
 Zahlungen und Überweisungen .................................................Art. 3.13
 Beschränkungen aus Zahlungsbilanzgründen ...........................Art. 3.14
@@ -1678,7 +1674,8 @@ Zusätzliche Verpflichtungen....................................................
 Innerstaatliche Regelungen .........................................................Art. 4.8
 Gegenseitige Anerkennung .........................................................Art. 4.9
 Grenzüberschreitung natürlicher Personen................................Art. 4.10
-Monopole und Dienstleistungserbringer mit ausschliesslichen Rechten .............................................................................Art. 4.11
+Monopole und Dienstleistungserbringer mit
+ausschliesslichen Rechten .........................................................Art. 4.11
 Geschäftspraktiken ....................................................................Art. 4.12
 Zahlungen und Überweisungen .................................................Art. 4.13
 Beschränkungen zum Schutz der Zahlungsbilanz .....................Art. 4.14
@@ -1697,7 +1694,7 @@ Wettbewerbsregeln für Unternehmen..........................................Art.
 
 0.632.312.811
 
-Zollbehandlung EFTA
+Zolltarife
 
 VI. Öffentliches Beschaffungswesen
 Geltungsbereich .......................................................................... Art. 6.1
@@ -1763,8 +1760,6 @@ Annex XIII
 Declaration
 Final Act
 
-22
-
 Referred to in Article 2.2 – Rules of origin and customs procedures
 Appendix 1 to Annex I – Introductory notes to the list in Appendix 2
 Appendix 2 to Annex I – List of working or processing required to be carried
@@ -1800,26 +1795,29 @@ by Korea and Switzerland on medical devices
 to the Free Trade Agreement between the EFTA States and the Republic of
 Korea
 
-Diese Dokumente und ihre Änderungen (mit Ausnahme des Verständigungsprotokolls)
-werden weder in der AS noch der SR veröffentlicht (AS 2010 5373 5437 6361 6363
-6365, 2012 475, 2015 1371). Sie können in englischer Originalsprache beim Bundesamt
-für Bauten und Logistik, Bundespublikationen, 3003 Bern, bezogen werden und sind auf
-der Internetseite der EFTA unter folgender Adresse verfügbar:
-www.efta.int/free-trade/free-trade-agreements/korea/
+Joint
+Declaration
+Record of
+Verständigungsprotokoll betreffend das Freihandelsabkommen zwischen den
+Understanding EFTA-Staaten und Korea
+22
+
+Diese Dokumente (mit Ausnahme des Verständigungsprotokolls) werden in der AS nicht
+veröffentlicht (AS 2010 5373 5437 6361 6363 6365, 2012 475, 2015 1371, 2017 119).
+Sie können in englischer Originalsprache beim Bundesamt für Bauten und Logistik, Bundespublikationen, 3003 Bern, bezogen werden und sind auf der Internetseite der EFTA
+unter folgender Adresse verfügbar: www.efta.int/free-trade/free-trade-agreements/korea/
 
 39
 
 0.632.312.811
 
-Zollbehandlung EFTA
+Zolltarife
 
-Joint
-Declaration
-Verständigungsprotokoll betreffend das Freihandelsabkommen zwischen den
-Record of
-Understanding EFTA-Staaten und Korea
 Joint Committee
 Decisions
+No 2-15
+Amendment to Annex I to the Agreement on Rules of Origin and Customs
+Procedures
 No 1-15
 Amendment to Annex I to the Agreement on Rules of Origin and Customs
 Procedures
