@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "912.4"
 title: "Verordnung über Kinder- und Jugendheime"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/912.4/versions/1444/show_as_json"
+version: "2017-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/912.4/versions/2212/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14003"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über Kinder- und Jugendheime
 
 (KJV)
 
-vom 21.09.1999 (Stand 01.01.2013)
+vom 21.09.1999 (Stand 01.01.2017)
 
 Die Regierung des Kantons St.Gallen
 
@@ -40,7 +40,7 @@ als Verordnung:[^3]
 
 <sup>2</sup> Für anerkannte Sonderschulen mit Internatsbetrieb und für private Einrichtungen nach der Gesundheitsgesetzgebung bleiben besondere Vorschriften vorbehalten.
 
-<sup>3</sup> Auf die kantonalen Spitäler, die Gemeindespitäler, das Jugendheim Platanenhof sowie stationäre Einrichtungen für die Unterbringung minderjähriger Asylsuchender wird diese Verordnung nicht angewendet.
+<sup>3</sup> Auf die kantonalen Spitäler und das Jugendheim Platanenhof wird diese Verordnung nicht angewendet.\*
 
 ###### Art. 2\* Betriebsbewilligung
 
@@ -156,6 +156,7 @@ nGS 34–121
 | Gliederungstitel 1. | geändert | 48–46 | 04.12.2012 | 01.01.2013 |
 | Art. 1 | geändert | 40–48 | 31.05.2005 | *keine Angabe* |
 | Art. 1 | geändert | 48–46 | 04.12.2012 | 01.01.2013 |
+| Art. 1, Abs. 3 | geändert | 2017-025 | 07.03.2017 | 01.01.2017 |
 | Art. 2 | geändert | 48–46 | 04.12.2012 | 01.01.2013 |
 | Art. 3 | geändert | 48–46 | 04.12.2012 | 01.01.2013 |
 | Art. 5 | geändert | 48–46 | 04.12.2012 | 01.01.2013 |
@@ -179,6 +180,7 @@ nGS 34–121
 | 04.12.2012 | 01.01.2013 | Art. 6 | geändert | 48–46 |
 | 04.12.2012 | 01.01.2013 | Art. 8 | geändert | 48–46 |
 | 04.12.2012 | 01.01.2013 | Art. 11 | geändert | 48–46 |
+| 07.03.2017 | 01.01.2017 | Art. 1, Abs. 3 | geändert | 2017-025 |
 
 [^1]: EidgV über die Aufnahme von Pflegekindern vom 19. Oktober 1977, SR 211.222.338.
 [^2]: sGS 911.1.
