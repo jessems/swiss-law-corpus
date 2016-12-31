@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "764.100"
 title: "Wassernutzungsgesetz"
 lang: "de"
-version: "2016-12-31"
-source: "https://www.lexfind.ch/tolv/5084/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/5085/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1379"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 764.100
 
 Wassernutzungsgesetz (WnG)
-Vom 11. März 2008 (Stand 31. Dezember 2016)
+Vom 11. März 2008 (Stand 1. Januar 2017)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf Art. 75 des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte
@@ -84,12 +84,12 @@ in dem Ausmass zu, wie sie die Nutzung des Gewässers durch eine andere nutzungs
 
 § 5
 Nutzungsrecht
-1
 Den Gemeingebrauch übersteigende Nutzungen der Gewässer und Inanspruchnahmen der Oberflächengewässer bedürfen eines Nutzungsrechts.
 2
 Auf Erteilung, Änderung, Erneuerung und Übertragung eines Nutzungsrechts besteht kein Anspruch. Vorbehalten bleiben die besonderen Bestimmungen zur Nutzung von Grundwasser.
 3
 Ist die Nutzung mit einem Grundstück verbunden, kann das Nutzungsrecht zugunsten der jeweiligen Grundeigentümerin oder des jeweiligen Grundeigentümers gewährt werden.
+1
 
 2
 
@@ -178,11 +178,12 @@ c)
 Ersatzvornahmen.
 § 13
 Eintrag im Grundbuch
-1
 Die Konzessions- oder Bewilligungsbehörde hat Nutzungsrechte und Nebenbestimmungen im Grundbuch anmerken und nach Beendigung wieder löschen zu lassen. *
 2
 Nutzungsrechte können, sofern sie Art. 59 des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte (Wasserrechtsgesetz, WRG) vom 22. Dezember
 1916 1) entsprechen, als Grundstücke in das Grundbuch aufgenommen werden. *
+1
+
 § 14
 Inbetriebnahme
 1
@@ -308,8 +309,9 @@ eine gemeinsame Nutzung anordnen oder Prioritäten der Nutzung festlegen.
 Die Beteiligten haben für die gemeinsamen Einrichtungen je nach Interesse aufzukommen und allfällige Vor- oder Nachteile gegenseitig angemessen auszugleichen.
 § 25
 Änderung späterer Nutzungsrechte
-1
 Spätere Nutzungsrechte können bei erheblicher Beeinträchtigung früherer Nutzungsrechte ohne Entschädigung geändert oder widerrufen werden.
+1
+
 § 26
 Änderung früherer oder besserer Rechte; Enteignung
 1
@@ -408,8 +410,7 @@ Wasserzins
 Die Nutzungsberechtigten haben einen alljährlichen Wasserzins im Rahmen des
 Bundesrechts zu bezahlen. Der Grosse Rat regelt den Wasserzins durch Dekret.
 2
-Mindestens 10 % des jährlichen Wasserzinsertrags sind für die Renaturierung,
-Vernetzung und ökologische Aufwertung der Gewässer zu verwenden.
+Mindestens 5 % des jährlichen Wasserzinsertrags sind für die Renaturierung, Vernetzung und ökologische Aufwertung der Gewässer zu verwenden. *
 
 3. Übrige Nutzungen
 3.1. Nutzung von Grundwasser, Heilquellen und Thermalwasser
@@ -435,12 +436,11 @@ einschränken oder verbieten.
 
 Das zuständige Departement kann zum Schutz vor Übernutzung des Grundwassers
 die Entnahmemenge beschränken.
-
 § 35
 Erneuerung beziehungsweise Übertragung
+1
 Dient die Nutzung von Grundwasser der öffentlichen Trinkwasserversorgung oder
 der Brauchwasserversorgung eines bewilligten, besonders kapitalintensiven Betriebs, besteht ein Anspruch auf Erneuerung beziehungsweise Übertragung des Nutzungsrechts, wenn ein ordnungsgemässer Betrieb sichergestellt ist.
-1
 
 3.2. Nutzung des Oberflächenwassers
 § 36
@@ -594,6 +594,7 @@ Beschluss
 06.12.2011
 21.06.2016
 21.06.2016
+13.09.2016
 
 14
 
@@ -603,6 +604,7 @@ Inkrafttreten
 01.01.2013
 31.12.2016
 31.12.2016
+01.01.2017
 
 Element
 § 13 Abs. 1
@@ -610,6 +612,7 @@ Element
 § 2 Abs. 3
 § 2 Abs. 1
 § 2 Abs. 1bis
+§ 32 Abs. 2
 
 Änderung
 geändert
@@ -617,6 +620,7 @@ eingefügt
 geändert
 geändert
 eingefügt
+geändert
 
 AGS Fundstelle
 AGS 2011/6-7
@@ -624,6 +628,7 @@ AGS 2011/6-7
 AGS 2012/5-2
 AGS 2016/7-3
 AGS 2016/7-3
+AGS 2016/7-12
 
 764.100
 
@@ -634,6 +639,7 @@ Element
 § 2 Abs. 3
 § 13 Abs. 1
 § 13 Abs. 2
+§ 32 Abs. 2
 
 Beschluss
 21.06.2016
@@ -641,6 +647,7 @@ Beschluss
 06.12.2011
 24.05.2011
 24.05.2011
+13.09.2016
 
 Inkrafttreten
 31.12.2016
@@ -648,6 +655,7 @@ Inkrafttreten
 01.01.2013
 01.01.2012
 01.01.2012
+01.01.2017
 
 Änderung
 geändert
@@ -655,6 +663,7 @@ eingefügt
 geändert
 geändert
 eingefügt
+geändert
 
 AGS Fundstelle
 AGS 2016/7-3
@@ -662,5 +671,6 @@ AGS 2016/7-3
 AGS 2012/5-2
 AGS 2011/6-7
 AGS 2011/6-7
+AGS 2016/7-12
 
 15
