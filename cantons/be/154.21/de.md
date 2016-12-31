@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "de"
-version: "2016-11-01"
-source: "https://www.lexfind.ch/tolv/125104/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/125112/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)
-vom 22.02.1995 (Stand 01.11.2016)
+vom 22.02.1995 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 36 bis 38 und 40 bis 42c des Gesetzes vom 10. November
@@ -829,7 +829,7 @@ Aufgehoben durch BAG 03–121
 154.21
 
 52. Verordnung vom 19. Dezember 1990 über die Augenoptikerinnen und Augenoptiker 10):
-53. Verordnung vom 30. Juli 1968 über die Ausübung des Klauenpfleger-Gewerbes (BSG 935.991.1):
+53. Verordnung vom 30. Juli 1968 über die Ausübung des KlauenpflegerGewerbes (BSG 935.991.1):
 54. Verordnung vom 19. Mai 1993 über das Wandergewerbe (BSG
 935.993.4):
 55. Verordnung vom 19. Mai 1993 über Demonstrations- und Werbeveranstaltungen sowie Ausstellungen (BSG 935.993.5):
@@ -1243,9 +1243,9 @@ Inkrafttreten
 01.02.2001
 01.01.2002
 01.01.2002
-01.01.2001
-01.01.2002
 01.08.2001
+01.01.2002
+01.01.2001
 01.01.2002
 01.01.2002
 01.01.2002
@@ -2436,6 +2436,8 @@ Beschluss
 10.02.2016
 22.06.2016
 31.08.2016
+26.10.2016
+26.10.2016
 
 154.21
 Inkrafttreten
@@ -2454,8 +2456,8 @@ Inkrafttreten
 01.02.2015
 01.02.2015
 01.01.2016
-01.03.2016
 01.01.2016
+01.03.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -2468,6 +2470,8 @@ Inkrafttreten
 01.04.2016
 01.09.2016
 01.11.2016
+01.01.2017
+01.01.2017
 
 Element
 Anhang 02C
@@ -2499,8 +2503,12 @@ Anhang 08
 Anhang 05B
 Anhang 02E
 Anhang 02E
+Anhang 02E
+Anhang 07
 
 Änderung
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -2561,6 +2569,8 @@ BAG-Fundstelle
 16-016
 16-044
 16-057
+16-069
+16-069
 
 154.21
 
@@ -3183,8 +3193,8 @@ Inkrafttreten
 01.01.2000
 01.08.2000
 01.01.2001
-01.01.2002
 01.08.2001
+01.01.2002
 01.01.2001
 01.09.2002
 01.01.2003
@@ -3333,6 +3343,7 @@ Anhang 02E
 Anhang 02E
 Anhang 02E
 Anhang 02E
+Anhang 02E
 Anhang 02F
 Anhang 02F
 Anhang 02F
@@ -3340,7 +3351,6 @@ Anhang 02F
 Anhang 02F
 Anhang 02F
 Anhang 02F
-Anhang 03
 Anhang 03
 Anhang 03
 Anhang 03
@@ -3381,6 +3391,7 @@ Beschluss
 21.10.2015
 22.06.2016
 31.08.2016
+26.10.2016
 26.11.1997
 21.10.1998
 25.10.2000
@@ -3404,7 +3415,6 @@ Beschluss
 27.10.2010
 15.12.2010
 09.11.2011
-04.11.2015
 
 Inkrafttreten
 01.01.2014
@@ -3428,6 +3438,7 @@ Inkrafttreten
 01.01.2016
 01.09.2016
 01.11.2016
+01.01.2017
 01.02.1998
 01.01.1999
 01.01.2001
@@ -3451,7 +3462,6 @@ Inkrafttreten
 01.01.2011
 01.03.2011
 01.01.2012
-01.01.2016
 
 Änderung
 Inhalt geändert
@@ -3522,6 +3532,7 @@ BAG-Fundstelle
 15-82
 16-044
 16-057
+16-069
 98-2
 98-75
 00-114
@@ -3545,10 +3556,10 @@ BAG-Fundstelle
 10-96
 11-5
 11-134
-15-91
 
 31
 Element
+Anhang 03
 Anhang 04A
 Anhang 04A
 Anhang 04A
@@ -3582,7 +3593,6 @@ Anhang 05A
 Anhang 05A
 Anhang 05A
 Anhang 05A
-Anhang 05B
 Anhang 05B
 Anhang 05B
 Anhang 05B
@@ -3597,6 +3607,7 @@ Anhang 05B
 
 154.21
 Beschluss
+04.11.2015
 25.10.1995
 20.10.1999
 25.10.2000
@@ -3641,9 +3652,9 @@ Beschluss
 17.05.2006
 25.10.2006
 20.08.2008
-12.08.2009
 
 Inkrafttreten
+01.01.2016
 01.01.1996
 01.01.2000
 01.01.2001
@@ -3688,7 +3699,6 @@ Inkrafttreten
 01.01.2007
 01.11.2006
 01.11.2008
-01.11.2009
 
 Änderung
 Inhalt geändert
@@ -3738,6 +3748,7 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+15-91
 95-102
 99-90
 00-110
@@ -3782,7 +3793,6 @@ BAG-Fundstelle
 06-66
 06-114
 08-94
-09-91
 
 154.21
 Element
@@ -3790,6 +3800,7 @@ Anhang 05B
 Anhang 05B
 Anhang 05B
 Anhang 05B
+Anhang 05B
 Anhang 05C
 Anhang 05C
 Anhang 05C
@@ -3821,8 +3832,7 @@ Anhang 07
 Anhang 07
 Anhang 07
 Anhang 07
-Anhang 08
-Anhang 08
+Anhang 07
 Anhang 08
 Anhang 08
 Anhang 08
@@ -3834,6 +3844,7 @@ Anhang 08
 
 32
 Beschluss
+12.08.2009
 11.01.2012
 19.02.2014
 03.12.2014
@@ -3869,6 +3880,7 @@ Beschluss
 07.05.2008
 09.11.2011
 21.05.2014
+26.10.2016
 17.09.1997
 21.01.1998
 24.06.1998
@@ -3877,10 +3889,9 @@ Beschluss
 20.10.2004
 26.01.2005
 24.08.2005
-26.10.2005
-16.08.2006
 
 Inkrafttreten
+01.11.2009
 01.04.2012
 01.05.2014
 01.02.2015
@@ -3916,6 +3927,7 @@ Inkrafttreten
 01.08.2008
 01.01.2012
 01.08.2014
+01.01.2017
 01.01.1998
 01.04.1998
 01.10.1998
@@ -3924,10 +3936,9 @@ Inkrafttreten
 01.01.2005
 01.04.2005
 01.11.2005
-01.01.2006
-01.11.2006
 
 Änderung
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -3972,9 +3983,9 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
 
 BAG-Fundstelle
+09-91
 12-15
 14-29
 15-4
@@ -4010,6 +4021,7 @@ BAG-Fundstelle
 08-57
 11-134
 14-52
+16-069
 97-75
 98-7
 98-45
@@ -4018,11 +4030,11 @@ BAG-Fundstelle
 04-86
 05-11
 05-104
-05-129
-06-91
 
 33
 Element
+Anhang 08
+Anhang 08
 Anhang 08
 Anhang 08
 Anhang 08
@@ -4055,6 +4067,8 @@ Anhang 10
 
 154.21
 Beschluss
+26.10.2005
+16.08.2006
 20.06.2007
 29.10.2008
 29.10.2008
@@ -4086,6 +4100,8 @@ Beschluss
 24.10.2012
 
 Inkrafttreten
+01.01.2006
+01.11.2006
 01.09.2007
 01.01.2009
 01.01.2009
@@ -4135,6 +4151,8 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 aufgehoben
 eingefügt
 Inhalt geändert
@@ -4148,6 +4166,8 @@ Inhalt geändert
 eingefügt
 
 BAG-Fundstelle
+05-129
+06-91
 07-75
 08-124
 08-125
@@ -5336,7 +5356,7 @@ gebührenfrei
 154.21-A2E
 
 Anhang 2E: Gebührentarif des Amtes für Berner Wirtschaft (beco)
-(Stand 01.11.2016)
+(Stand 01.01.2017)
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
 angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
@@ -5358,6 +5378,7 @@ Taxpunkte
 3.1.6
 3.1.7
 3.1.8
+3.1.9
 3.2
 3.2.1
 3.2.2
@@ -5367,8 +5388,6 @@ Taxpunkte
 3.3.2
 3.4
 3.5
-3.5.1
-3.5.2
 
 Arbeitsgesetz
 Plangenehmigungen
@@ -5388,24 +5407,21 @@ ist
 Aufnahme der Erwerbstätigkeit in der Schweiz, sofern kein Kontingent erforderlich
 ist
 ...
-Kollektiver, nicht gemeinnütziger Beschäftigungseinsatz von Asylsuchenden, je
-Person
-Beschäftigungsprogramme der öffentlichen Hand für Asylsuchende
+…
+…
 Verlängerung einer befristeten Bewilligung
 …
 Wechsel zur selbstständigen Erwerbstätigkeit
-Betriebsbewilligung für das Beschäftigen von Cabaret-Tänzerinnen
-Betriebe bis sechs Cabaret-Tänzerinnen
-Betriebe ab sieben Cabaret-Tänzerinnen
-Änderung der Bewilligung
-Arbeitsmarktliche Vorentscheide für Arbeitgeberinnen und Arbeitgeber bezüglich
-Cabaret-Tänzerinnen
-Aufnahme der Erwerbstätigkeit in der Schweiz
-Änderung der Einsatzzeit oder des Einsatzortes
+Alle Verfahren, die Personen mit Ausweis N, F und S sowie anerkannte Flüchtlinge betreffen
+…
+…
+…
+…
+…
+…
+…
 Familiennachzug (pro Person)
 Sanktionen
-Androhen der Bewilligungssperre
-Bewilligungssperre
 
 nach Zeitaufwand
 nach Zeitaufwand
@@ -5418,20 +5434,14 @@ nach Zeitaufwand
 200
 
 100
-gebührenfrei
-100
 300
-500
-720
-200
+gebührenfrei
 
-500
-200
 100
-nach Zeitaufwand
-nach Zeitaufwand
 
 2
+3.5.1
+3.5.2
 3.5.3
 3.5.4
 3.5.5
@@ -5469,9 +5479,10 @@ nach Zeitaufwand
 8.3
 8.3.1
 8.3.2
-8.4
 
 154.21-A2E
+Androhen der Bewilligungssperre
+Bewilligungssperre
 Wegweisungsverfügung
 Wegweisungsverfügung mit vorgängiger persönlicher Stellungnahme
 Aufhebungsverfügung nach ergangener Wegweisungsverfügung
@@ -5509,12 +5520,12 @@ Bis 100 kg
 Über 100 kg bis 500 kg
 Über 500 kg bis 1000 kg
 Über 1000 kg
-Wägungen auf öffentlichen Wiegegeräten (Brückenwaagen)
-Je Wägung
-Wägung von Vieh, je Stück
-Auslagen-Ansätze gemäss eidgenössischem Eichrecht
+…
+…
+…
 
-Taxpunkte
+nach Zeitaufwand
+nach Zeitaufwand
 100
 200
 200
@@ -5544,10 +5555,9 @@ nach Zeitaufwand
 60
 90
 120
-15 bis 40
-15
 
 3
+8.4
 8.4.1
 8.4.2
 8.4.3
@@ -5569,6 +5579,7 @@ nach Zeitaufwand
 10.1
 
 154.21-A2E
+Auslagen-Ansätze gemäss eidgenössischem Eichrecht
 Fahrzeugentschädigung je km
 Fahrzeugentschädigung mit Anhänger je km
 Transport von Geräten
@@ -5590,7 +5601,6 @@ Wirtschaftsdaten
 Zusammenstellen und Auswerten von Daten, sofern der Zeitaufwand grösser ist
 als eine Stunde; je Auswertung
 
-Taxpunkte
 0.8
 1
 40
@@ -8020,8 +8030,7 @@ nach Zeitaufwand
 154.21-A7
 
 Anhang 7: Gebührentarif der Erziehungsdirektion
-(Stand 01.08.2014)
-
+(Stand 01.01.2017)
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
 angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
@@ -8083,7 +8092,7 @@ Erwachsener ausgerichtet sind
 Mittelschulen, schriftlicher Verweis
 Berufsmaturitätsschulen für gelernte Berufsleute
 Einschreibung
-Abschlussprüfung
+…
 Duplikate von Diplomen und Ausweisen
 Berufsfachschulen, schriftlicher Verweis
 Aufnahmeverfahren Schule für Gestaltung Bern und Biel
@@ -8110,7 +8119,6 @@ Diplomprüfung
 150
 50 bis 100
 150
-250
 50 bis 100
 50 bis 100
 150
@@ -8134,7 +8142,8 @@ chen Technik und Informationstechnologie, Architektur, Bau- und Planungswesen
 4.
 Amt für Hochschulen
 In den Gebühren unter Ziff. 4.1 und 4.2 sind die Kosten für die Ausfertigung des
-Diploms oder des Patents sowie der Äquivalenz- oder Anerkennungserklärung inbegriffen
+Diploms oder des Patents sowie der Äquivalenz- oder Anerkennungserklärung
+inbegriffen
 4.1
 Patent Sekundarlehrerinnen und –lehrer
 4.1.1 Wissenschaftliche Prüfungen für das Sekundarlehrerpatent, pro Fach
@@ -8171,8 +8180,9 @@ Bildungsinstitutionen und Privatpersonen, pro Medium
 4.4.7 Benützung von Räumlichkeiten und Einrichtungen
 5.
 Amt für Kultur
-Abtretungen von Reprographierechten für nicht wissenschaftliche Zwecke pro Auf5.1
-nahme
+Abtretungen von Reprographierechten für nicht wissenschaftliche Zwecke pro
+5.1
+Aufnahme
 Inanspruchnahme der Dokumentationsstelle für nicht wissenschaftliche Zwecke pro
 5.2
 Std.
