@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "701.02"
 title: "Règlement d'exécution de la loi cantonale sur l'aménagement du territoire"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/56698/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/56700/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10728"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ territoire (RELCAT)
 
 Etat au
 er
-1 août 2013
+1 janvier 2017
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi cantonale sur l'aménagement du territoire (LCAT), du 2 octobre
@@ -51,12 +51,11 @@ a) principe
 
 Art. 34) 1Le service de l'aménagement du territoire (ci-après: le service) est
 l'organe d'exécution du département.
-2
+2Il collabore avec les autres services concernés de l'administration cantonale,
 
-Il collabore avec les autres services concernés de l'administration cantonale,
 en particulier les services des ponts et chaussées, de l'énergie et de
-l'environnement, de l'agriculture, des forêts et de la protection des monuments
-et des sites, ainsi qu'avec l'architecte cantonal.
+l'environnement, de l'agriculture, de la faune, des forêts et de nature, l'office du
+patrimoine et de l'archéologie ainsi qu'avec l'architecte cantonal.
 b) réserve
 
 Art. 4 Le service des ponts et chaussées est chargé de l'élaboration et de
@@ -73,7 +72,7 @@ Le département est l'autorité compétente pour appliquer l'article 10, alinéa
 LCAT.
 o
 
-FO 2010 N
+FO 1996 N 79
 1)
 RSN 701.0
 2)
@@ -84,7 +83,9 @@ er
 3)
 Teneur selon R du 22 juin 2009 (FO 2009 N°25)
 4)
-Teneur selon R du 22 juin 2009 (FO 2009 N° 25) et A du 22 février 2010 (FO 2010 N° 8)
+Teneur selon R du 22 juin 2009 (FO 2009 N° 25), A du 22 février 2010 (FO 2010 N° 8) et A
+er
+du 14 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
 
 1
 
@@ -112,7 +113,7 @@ b) la désignation des parcelles et du lieu-dit;
 c) le lieu et les dates de dépôt du dossier, ainsi que le délai d'opposition.
 Opposition
 
-Art. 7 1Le délai d'opposition est de vingt jours dès la première publication
+Art. 75) 1Le délai d'opposition est de trente jours dès la première publication
 dans la Feuille officielle.
 2
 
@@ -142,179 +143,447 @@ Art. 10 Une fois la décision entrée en force de chose jugée, les nouvelles
 limites et les nouvelles surfaces sont inscrites au registre foncier sur la base
 d'un plan du géomètre cantonal, à la requête du Conseil communal.
 
-CHAPITRE 3
-Contenu des plans d'affectation
-Section 1: Degré d'utilisation des terrains (art. 59, al. 1, lettre b, et al. 2,
-lettre a, LCAT)
-Degré d'utilisation
-des terrains
+CHAPITRE 2A6)
+Notions et méthodes de mesure
+Section 1: En général7)
+Principe
 
-Art. 11 1Le degré d'utilisation des terrains s'exprime en principe par le taux
-d'occupation du sol, ainsi que par la densité ou l'indice d'utilisation.
+Art. 10a8) 1Les notions et méthodes de mesure définies dans le présent
+règlement sont applicables aux plans d'affectation cantonaux et communaux.
 2
 
-Il peut s'exprimer exceptionnellement au moyen d'autres notions reconnues.
+Le canton et les communes ne peuvent pas les compléter par des notions et
+méthodes de mesure contraires à celles du présent règlement.
+3
 
-Calcul des
-dimensions des
-constructions
-Terrain naturel
+Le canton et les communes peuvent adopter des dispositions différentes si le
+présent règlement le permet et aux conditions fixées par celui-ci.
+
+5)
+6)
+7)
+8)
 
 2
 
-Art. 12 1Les dimensions des constructions sont calculées à partir du terrain
-naturel, en fonction de la surface constructible de la parcelle.
-2
+er
 
-Le terrain aménagé (remblayé ou excavé) est considéré comme terrain
-naturel lorsque la modification a touché une zone étendue et qu'elle a été
-dictée par des motifs d'intérêt public, notamment d'aménagement du territoire
-ou lorsque l'aménagement remonte à de nombreuses années.
+Teneur selon A du 14 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
+Introduit par A du 14 décembre 2016 (FO 2016 N° 50)
+Introduit par A du 14 décembre 2016 (FO 2016 N° 50)
+Introduit par A du 14 décembre 2016 (FO 2016 N° 50)
 
 701.02
-Surface
-constructible
+Section 2: Constructions et éléments de bâtiment9)
+Bâtiment, petite
+construction,
+annexe
 
-Art. 13 1La surface constructible d'un bien-fonds correspond à sa surface sise
-en zone d'urbanisation.
+Art. 10b10) Un bâtiment est une construction immobilière pourvue d'une
+toiture fixe et généralement fermée abritant des personnes, des animaux ou
+des choses.
+(figures 2.1-2.3 de l'AIHC, selon annexe 2 du Décret portant adhésion à
+l'accord intercantonal harmonisant la terminologie dans le domaine des
+constructions (AIHC), ci-après: annexe 2 du Décret)
+
+Petite construction
+
+Art. 10c11) 1Une petite construction est une construction non accolée à un
+bâtiment, qui ne comprend que des surfaces utiles secondaires et qui ne
+dépasse pas la surface déterminante de 40 mètres carrés et la hauteur totale
+de 4,50 mètres.
 2
-N'entrent pas en considération:
-a) les surfaces des rues, des accès et des trottoirs destinés au trafic public,
-existantes ou définies par des projets pour lesquels la procédure de
-construction est engagée ou achevée;
-b) les zones de verdure ou les zones non constructibles prévues par un plan
-d'aménagement, ainsi que les forêts et les cours d'eau;
-c) une surface déjà prise en considération pour le calcul d'une densité, d'un
-indice d'utilisation du sol ou d'un taux d'occupation du sol.
+
+Par rapport à la limite du bien-fonds voisin, elle observe une distance de 2
+mètres au moins.
 3
+
+Les communes peuvent définir des valeurs plus restrictives que celles du 1er
+alinéa dans les sites bâtis faisant l’objet de protection ainsi que dans les plans
+spéciaux et de quartier.
+(figures 2.1-2.3 de l'AIHC, selon annexe 2 du Décret)
+Annexe
+
+Art. 10d12) 1Une annexe est une construction accolée à un bâtiment, qui ne
+comprend que des surfaces utiles secondaires et qui ne dépasse pas la
+surface déterminante de 40 mètres carrés et la hauteur totale de 4,50 mètres.
+2
+
+Par rapport à la limite du bien-fonds voisin, elle observe une distance de 2
+mètres au moins.
+3
+
+Les communes peuvent définir des valeurs plus restrictives que celles
+prévues à l'alinéa 1, dans les sites bâtis faisant l’objet de protection ainsi que
+dans les plans spéciaux et de quartier.
+(figures 2.1-2.3 de l'AIHC, selon annexe 2 du Décret)
+Construction
+souterraine
+
+Art. 10e13) 1Une construction souterraine est une construction qui se trouve
+entièrement en-dessous du terrain de référence ou excavé, à l'exception de
+l'accès et des garde-corps.
+2
+
+Par rapport à la limite du bien-fonds voisin, elle observe une distance de 1
+mètre au moins.
+(figures 2.4-2.5 de l'AIHC, selon annexe 2 du Décret)
+Construction
+partiellement
+souterraine
+
+Art. 10f14) 1Une construction partiellement souterraine est une construction
+qui ne dépasse pas le terrain de référence ou excavé d'une hauteur moyenne
+de plus de 1,50 mètres et sur aucun angle de plus de 3 mètres.
+2
+
+La hauteur moyenne se mesure aux angles de la construction depuis le
+terrain de référence ou excavé jusqu'au plan supérieur du plancher fini.
+9)
+
+Introduit par A du 14 décembre 2016 (FO 2016 N° 50)
+Introduit par A du 14 décembre 2016 (FO 2016 N° 50)
+11)
+Introduit par A du 14 décembre 2016 (FO 2016 N° 50)
+12)
+Introduit par A du 14 décembre 2016 (FO 2016 N° 50)
+13)
+Introduit par A du 14 décembre 2016 (FO 2016 N° 50)
+14)
+Introduit par A du 14 décembre 2016 (FO 2016 N° 50)
+10)
+
+3
+
+701.02
+3
+
+Par rapport à la limite du bien-fonds voisin, la construction partiellement
+souterraine observe une distance de 2 mètres au moins.
+(figures 2.4-2.5 de l'AIHC, selon annexe 2 du Décret)
+Plan de façade,
+pied de façade
+
+Art. 10g15) 1Les plans de façade correspondent à la surface enveloppant le
+bâtiment définie par les lignes verticales comprises entre les angles extérieurs
+du corps de bâtiment. Ils sont situés au-dessus du terrain de référence. Les
+saillies et retraits négligeables ne sont pas pris en considération.
+2
+
+Le pied de façade est l'intersection entre le plan de la façade et le terrain de
+référence.
+Projection du pied
+de façade
+
+3
+
+Le pied de façade est projeté sur le plan cadastral et reporté sur le plan de
+situation.
+(figures 3.1-3.3 de l'AIHC, selon annexe 2 du Décret)
+
+Saillies
+
+Art. 10h16) 1Les saillies sont les parties saillantes du plan de façade dont les
+proportions par rapport à la façade considérée ne dépassent pas:
+a) une profondeur maximale de 2,50 mètres et
+b) une largeur maximale de 7 mètres et
+c) le tiers de la longueur de la façade considérée,
+mais aussi respectent une distance par rapport à la limite du bien-fonds voisin
+d’au moins 2 mètres.
+2
+
+L'avant-toit est une saillie dont les proportions par rapport à la façade
+considérée ne dépassent pas une profondeur maximale de 2.50 mètres et qui
+respecte une distance par rapport à la limite du bien-fonds voisin d’au moins 2
+mètres.
+3
+
+Les communes peuvent définir des valeurs plus restrictives que celles du
+premier alinéa dans les sites bâtis faisant l’objet de protection ainsi que dans
+les plans spéciaux et de quartier.
+4
+
+A moins qu'un plan d'affectation ne le permette, les saillies, à l'exception des
+avant-toits, ne peuvent pas empiéter sur un alignement ou des distances de
+constructions par rapport à une forêt, une vigne, un cours d'eau ou aux routes.
+(figure 3.4 de l'AIHC, selon annexe 2 du Décret)
+Retraits
+
+Art. 10i17) 1Les retraits sont les parties en retrait par rapport à la façade
+principale.
+2
+
+Ils sont négligeables s'ils ont une profondeur de 2,50 mètres au plus par
+rapport à la façade principale et, pris dans leur ensemble, s'ils ne couvrent pas
+plus du tiers de la longueur de la façade.
+(figure 3.5 de l'AIHC, selon annexe 2 du Décret)
+
+15)
+
+Introduit par A du 14 décembre 2016 (FO 2016 N° 50)
+Introduit par A du 14 décembre 2016 (FO 2016 N° 50)
+17)
+Introduit par A du 14 décembre 2016 (FO 2016 N° 50)
+16)
+
+4
+
+701.02
+CHAPITRE 3
+Contenu des plans d'affectation
+Section 1: Mesures d'utilisation du sol (art. 59, al. 1, let. b et al. 2, let. a
+LCAT)18)
+Mesures
+d'utilisation du sol
+
+Art. 1119) 1La mesure d'utilisation du sol peut s'exprimer par l'indice brut
+d'utilisation du sol (IBUS), l'indice de masse (IM), l'indice d'occupation du sol
+(IOS) ou l'indice de surfaces vertes (IVer).
+2
+
+La mesure de l'utilisation du sol peut être remplacée par d'autres notions
+prévues au chapitre 3 du présent règlement dans les sites bâtis faisant l’objet
+de protection, dans les zones d'utilité publique, les zones de tourisme, sports,
+détente et loisirs; et par les règles de l'ordre contigu là où il est prescrit.
+Terrain de
+référence
+
+Art. 1220)
+
+1
+
+Le terrain de référence équivaut au terrain naturel.
+
+2
+
+S'il ne peut être déterminé en raison d'excavations et de remblais antérieurs,
+la référence est le terrain naturel environnant.
+3
+
+Pour des motifs liés à l'aménagement du territoire ou à l'équipement, le terrain
+de référence peut être déterminé différemment dans le cadre d'une procédure
+de planification ou d'autorisation de construire.
+Surface de terrain
+déterminante
+(STd)
+
+Art. 1321) 1La surface de terrain déterminante (STd) correspond aux terrains
+ou parties de terrain compris dans la zone d'urbanisation correspondante.
+2
+
+La surface des accès au bâtiment, correspondant à l'équipement privé au
+sens de l'article 111 LCAT, est prise en compte.
+3
+
+Les surfaces relatives au réseau routier correspondant à l'équipement de
+base et de détail ne sont pas comptées si elles sont existantes ou définies par
+des projets pour lesquels la procédure de construction est engagée ou
+achevée.
+4
 
 Les zones non constructibles prévues par un plan spécial ou un plan de
 quartier lors d'un regroupement des constructions au sens des articles 68 et 80
 LCAT peuvent être prises en considération.
+(figure 8.1 de l'AIHC, selon annexe 2 du Décret)
+Indice
+d'occupation du
+sol (IOS)
 
-Taux d'occupation
-du sol
-
-Art. 14 1Le taux d'occupation du sol est le rapport entre l'emprise au sol des
-bâtiments et la surface constructible d'un bien-fonds.
+Art. 1422) 1L'indice d'occupation du sol (IOS) est le rapport entre la surface
+déterminante d'une construction (SdC) et la surface de terrain déterminante
+(STd).
 2
 
-Le taux d'occupation du sol est exprimé en pour-cent.
-
+La surface déterminante de construction comprend la surface située à
+l'intérieur de la projection du pied de façade.
+IOS = SdC/STd
 3
 
-Les garages et locaux enterrés (trois faces et toiture sous terre) n'entrent pas
-dans le calcul du taux d'occupation du sol.
-Densité
+Les annexes, les petites constructions, les parties émergeantes des
+constructions partiellement souterraines ainsi que les retraits négligeables sont
+pris en compte.
+18)
 
-Art. 15 1La densité est le rapport entre le volume apparent des bâtiments et la
-surface constructible d'un bien-fonds.
-2
+Teneur selon A du 14 décembre 2016 (FO 2016 N° 50)
+Teneur selon A du 14 décembre 2016 (FO 2016 N° 50)
+20)
+Teneur selon A du 14 décembre 2016 (FO 2016 N° 50)
+21)
+Teneur selon A du 14 décembre 2016 (FO 2016 N° 50)
+22)
+Teneur selon A du 14 décembre 2016 (FO 2016 N° 50)
+19)
 
-Elle s'exprime en m3/m2.
-
-3
-
-Le volume apparent se mesure par rapport au terrain naturel.
-
-3
+5
 
 701.02
-Schéma article 15, alinéa 3
+(figure 8.4 de l'AIHC, selon annexe 2 du Décret)
+Indice de masse
+(IM)
 
-Indice d'utilisation
-du sol
-
-Art. 16 1L'indice d'utilisation du sol est le rapport entre la surface brute de
-plancher utile et la surface constructible d'un bien-fonds.
+Art. 1523) 1L'indice de masse bâti (IM) est le rapport entre le volume bâti audessus du terrain de référence (VBr) et la surface de terrain déterminante
+(STd).
 2
 
-Il est calculé selon la directive de l'institut ORL.
-
-Indice d'espaces
-verts
-
-Art. 17
-
-1
-
-Les plans d'affectation peuvent prévoir un indice d'espaces verts.
-
-2
-
-Ce dernier est le rapport entre les surfaces vertes et la surface constructible
-d'un bien-fonds.
+Le volume bâti correspond au volume déterminé par les limites extérieures
+d'un corps de bâtiment au-dessus du terrain de référence.
 3
 
-Il est exprimé en pour-cent.
+Les parties du bâtiment ouvertes sur plus de la moitié de leur volume ne sont
+pas prises en compte dans le volume bâti.
+IM = VBr/STd
+(figure 8.3 de l'AIHC, selon annexe 2 du Décret)
+Indice brut
+d'utilisation du sol
+(IBUS)
 
-Section 2: Gabarits (art. 59, al. 1, lettre c, LCAT)
-Objectif
-
-Art. 185) Les gabarits ont pour objectif de fixer les distances entre les
-bâtiments en fonction de leur hauteur, de façon à assurer à chacun l'espace,
-l'ensoleillement et la lumière nécessaires.
-
-Définition
-
-Art. 196)
-
-1
-
-Le gabarit est un plan dont la trace est au sol.
-
+Art. 1624) 1L'indice brut d'utilisation du sol (IBUS) est le rapport entre la
+somme des surfaces de plancher (SP) et la surface de terrain déterminante
+(STd).
 2
 
-Son degré est déterminé par son inclinaison par rapport à l'horizontale, à
-partir d'une limite de propriété, d'un alignement ou de l'axe d'une rue.
+La somme des surfaces de plancher se compose des éléments suivants:
+
+a) surface utile principale (SUP);
+b) surface utile secondaire (SUS);
+c) surfaces de dégagement (SD);
+d) surfaces de construction (SC);
+e) surfaces d'installations (SI).
 3
 
-La trace du gabarit est représentée par son intersection avec le terrain
-naturel, sous réserve des articles 26 et 27 du règlement.
-4
+Ne sont pas prises en compte les surfaces dont le vide d'étage est inférieur à
+1,50 mètres.
+IBUS = (Σ SP)/STd
+(figure 8.2 de l'AIHC, selon annexe 2 du Décret)
+Indice de surfaces
+vertes (IVer)
 
-Sur les angles des bâtiments, les gabarits sont raccordés par une section de
-cône.
-Champ
-d'application
+Art. 1725) 1L'indice de surfaces vertes (IVer) est le rapport entre la surface
+verte déterminante (SVer) et la surface de terrain déterminante (STd).
+2
 
-Art. 207) Les gabarits sont applicables aux bâtiments, qu'ils soient ou non
-habitables, ainsi qu'aux murs de soutènement.
-5)
-6)
-7)
+La surface verte déterminante comprend les surfaces naturelles et/ou
+végétalisées qui sont perméables et ne servent ni aux dépôts, ni au
+stationnement.
+IVer = SVer/STd
 
-4
+Section 2: Distances (art. 59, al. 1, let. c LCAT)26)
+Objectifs/Principe
 
-Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
-Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
-Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
+Art. 1827) 1Les distances à la limite et entre bâtiments ont pour objectif
+d'assurer à chacun l'espace, l'ensoleillement et la lumière nécessaires.
+2
+
+Pour les ouvrages qui émergent du terrain de référence, il y a lieu d'observer
+les grandes et les petites distances.
+
+23)
+
+Teneur selon A du 14 décembre 2016 (FO 2016 N° 50)
+Teneur selon A du 14 décembre 2016 (FO 2016 N° 50)
+25)
+Teneur selon A du 14 décembre 2016 (FO 2016 N° 50)
+26)
+Teneur selon A du 14 décembre 2016 (FO 2016 N° 50)
+27)
+Teneur selon A du 30 mars 2009 (FO 2009 N° 13) et A du 14 décembre 2016 (FO 2016 N°
+50)
+24)
+
+6
 
 701.02
-Principes
-a) terrains inclinés
-et horizontaux
+Distances à la
+limite
 
-Art. 218) Les gabarits doivent être appliqués de façon à éviter des inégalités
-entre les terrains inclinés et les terrains horizontaux.
+Art. 1928) 1La distance à la limite est la distance entre la projection du pied de
+façade et la limite de la parcelle.
+2
 
+La grande distance se mesure perpendiculairement à la façade orientée au
+sud; les communes peuvent déterminer dans le plan d'aménagement, pour
+l'ensemble de leur territoire, par zone ou par quartier, une orientation théorique
+du sud.
+3
+
+La petite distance est mesurée perpendiculairement aux autres façades ainsi
+qu'aux angles du bâtiment.
+4
+
+En présence d'un alignement ou d'une distance de construction par rapport
+aux routes, la distance à la limite est remplacée par l'alignement ou la distance
+précitée.
+(figures 7.1-7.3 de l'AIHC, selon annexe 2 du Décret)
+Distance entre les
+bâtiments
+
+Art. 2029) 1La distance entre bâtiments correspond à la distance entre les
+projections des pieds de façade de deux bâtiments.
+2
+
+La distance entre bâtiments doit correspondre au moins à la somme des
+distances à la limite prescrites pour chacun d'eux.
+3
+
+Si les bâtiments sont implantés sur une même parcelle et si l'un d'eux est une
+petite construction, la distance prévue à l'alinéa 2 est libre.
+4
+
+La distance entre un nouveau bâtiment et un bâtiment édifié conformément à
+d'anciennes dispositions légales qui n'observe pas la distance à la limite
+prescrite est réduite de la distance manquante.
+(figures 7.1-7.3 de l'AIHC, selon annexe 2 du Décret)
+Alignement et
+périmètre
+d'évolution
+
+Art. 2130) 1L'alignement est une limite d'implantation des constructions, dictée
+notamment par des motifs d'urbanisme ou réservant l'espace à des
+installations existantes ou projetées.
+2
+
+Un périmètre d'évolution est une surface constructible délimitée dans le cadre
+d'un plan d'affectation et qui peut s'écarter des règles de distances.
+3
+
+Les plans d'aménagement, les plans spéciaux, les plans de quartier et les
+plans d'alignement déterminent, le cas échéant, si les saillies, annexes, petites
+constructions, constructions souterraines ou partiellement souterraines
+peuvent empiéter sur les alignements et les périmètres d'évolution; à défaut,
+aucun empiétement n'est possible.
+(figure 7.4 de l'AIHC, selon annexe 2 du Décret)
 b) bâtiments en
 ordre contigu
 
-Art. 229) Pour l'application des gabarits, les bâtiments en ordre contigu sont
-considérés comme formant une seule construction.
+Art. 2231)
 
 c) implantation
 obligatoire
 
-Art. 2310) Lorsqu'un plan d'affectation impose une implantation ou une bande
-d'implantation, les gabarits ne s'appliquent pas dans la direction concernée.
+Art. 2332)
 
+28)
+
+Teneur selon A du 30 mars 2009 (FO 2009 N° 13) et A du 14 décembre 2016 (FO 2016 N°
+50)
+29)
+Teneur selon A du 30 mars 2009 (FO 2009 N° 13) et A du 14 décembre 2016 (FO 2016 N°
+50)
+30)
+Teneur selon A du 30 mars 2009 (FO 2009 N° 13) et A du 14 décembre 2016 (FO 2016 N°
+50)
+31)
+Abrogé par A du 14 décembre 2016 (FO 2016 N° 50)
+32)
+Abrogé par A du 14 décembre 2016 (FO 2016 N° 50)
+
+7
+
+701.02
 d) croisement de
 gabarits
 
-Art. 2411) Les traces des gabarits de deux bâtiments ne doivent pas se
-croiser, même si ceux-ci sont situés sur une même parcelle.
+Art. 2433)
 
 Application des
 gabarits
@@ -322,137 +591,39 @@ a) direction
 générale
 d'application
 
-Art. 2512) En l'absence de dispositions communales, les gabarits s'appliquent
-pour chaque façade en fonction des points cardinaux.
+Art. 2534)
 
 b) terrains inclinés
 vers le sud
 
-Art. 2613) 1En terrain incliné vers le sud et sur les rues en pente, les gabarits
-s'appliquent sur les façades ouest, nord et est, jusqu'au droit de la façade sud.
+Art. 2635)
 
-2
-
-Les gabarits s'appliquent perpendiculairement aux façades.
-
-2
-
-Pour tracer le gabarit sud, on projette le terrain sur un plan horizontal dont le
-niveau est situé à la cote moyenne du pied de la façade sud sur terrain naturel.
 c) terrains inclinés
 différemment
 
-Art. 2714) Les principes définis à l'article 26 s'appliquent par analogie, selon la
-direction de la façade principale.
+Art. 2736)
 
 d) attache du plan
 
-Art. 2815)
+Art. 2837)
 
-1
-
-Le gabarit est déterminé à partir:
-
-– d'une limite de propriété, si le terrain est bordé par un fonds privé;
-– d'un alignement, s'il est en vigueur;
-– de l'axe d'une rue, si le terrain est bordé par le domaine public.
-2
-
-Est assimilée à une limite de propriété la limite fictive fixée par une convention
-que concluent les propriétaires voisins (art. 11a, LCAT).
-3
-
-Si l'alignement n'existe que du côté où doit être construit le bâtiment, le
-gabarit est attaché à un alignement fictif.
-4
-
-Si le bâtiment est prévu sur une place, l'autorité communale donnera un
-alignement fictif correspondant à l'axe des rues conduisant à cette place.
 e) degrés
 
-Art. 2916)
+Art. 2938)
 
-1
-
-Le degré des gabarits est de 30°, 45°, 60° ou 75°.
-
-2
-
-L'inclinaison ne peut excéder 60° dans la direction donnée par la façade
-principale.
-8)
-
-Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
-Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
-10)
-Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
-11)
-Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
-12)
-Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
-13)
-Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
-14)
-Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
-15)
-Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
-16)
-Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
-9)
-
-5
-
-701.02
 f) application au
 haut des
 bâtiments
 
-Art. 3017) Les gabarits s'attachent:
-– pour les immeubles à toitures en pente, à la corniche et pour les toitures à
-la mansarde ou les retraits, à l'intersection des combles supérieurs avec la
-façade;
-– pour les bâtiments à toits plats, au dernier élément plein de la construction,
-y compris les parapets pleins.
+Art. 3039)
 
-Règles applicables Art. 3118) 1Les gabarits, déterminés depuis la limite de la propriété ou l'axe
+Règles applicables Art. 3140)
 en fonction de la
-d'une rue sont, pour les bâtiments orientés au sud, les suivants:
 hauteur de
 corniche (gabarits
-Degré
 légaux) en
-sud-nord
-nord-sud
-est-ouest
-ouest-est
-l'absence de plan Hauteur de corniche
+l'absence de plan
 d'alignement
-
-– jusqu'à 9 m ........................
-– entre 9 et 20 m ..................
-– plus de 20 m ......................
-
-45
-60
-60
-
-75
-60
-60
-
-75
-75
-60
-
-75
-75
-60
-
-2
-
-Le gabarit de 60° s'applique de tous côtés aux bâtiments dont la façade la
-plus longue s'oriente dans la direction générale nord-sud et dépasse 15 m de
-longueur.
 Règles
 particulières
 applicables aux
@@ -460,33 +631,15 @@ bâtiments
 d'exploitation en
 zone agricole
 
-Art. 3219) 1En zone agricole, pour les bâtiments d'exploitation agricole, le
-gabarit est de 75° de tous côtés.
-2
+Art. 3241)
 
-Le gabarit de la zone adjacente s'applique en bordure de la zone
-d'urbanisation.
-
-Règles applicables Art. 3320) 1En présence d'un plan d'alignement, les
+Règles applicables Art. 3342)
 en fonction de la
-s'appliquent:
 hauteur de
-corniche (gabarits Hauteur de corniche
+corniche (gabarits
 légaux) en
-présence d'un plan – égale ou inférieure à 20 m .........................................
+présence d'un plan
 d'alignement
-– supérieure à 20 m ......................................................
-
-gabarits suivants
-Degré du gabarit
-
-45
-60
-
-2
-
-Le gabarit est attaché à l'alignement opposé.
-
 Réserve en faveur
 des plans
 d'affectation
@@ -495,100 +648,44 @@ a) direction
 générale
 applicable
 
-Art. 3421) 1Pour les bâtiments de moins de 20 m de hauteur de corniche, les
-communes peuvent fixer, dans leurs plans d'affectation, pour l'ensemble de
-leur territoire, par zones ou par quartiers, une direction générale d'application
-des gabarits.
-2
+Art. 3443)
 
-Ces directions, reportées sur le plan d'aménagement communal, sur le plan
-spécial ou sur le plan de quartier, sont cotées en degré par rapport aux points
-cardinaux.
-3
+33)
 
-Abrogé
-
-b) degrés
-
-Art. 3522) Pour les bâtiments de moins de 20 m de hauteur de corniche, les
-communes peuvent fixer, pour l'ensemble de leur territoire, par zone ou par
-17)
-
-Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
-Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
-19)
-Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
-20)
-Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
-21)
-Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
-22)
-Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
-18)
-
-6
-
-701.02
-quartier, le degré des gabarits dans les limites de l'article 29 (degrés des
-gabarits) et en dérogation aux articles 31 et 33 (règles applicables en fonction
-de la hauteur de corniche).
-Représentation sur Art. 3623) 1Le report en plan des gabarits d'une construction se calcule
-les plans
-trigonométriquement en divisant la hauteur de corniche par la tangente de
-a) en plan
-
-l'angle égal au degré des gabarits:
-–
-–
-–
-–
-
-à 30°, la hauteur divisée par 0,58
-à 45°, la hauteur divisée par 1,00
-à 60°, la hauteur divisée par 1,73
-à 75°, la hauteur divisée par 3,73
-
-donne la distance minimum des façades au point d'attache.
-2
-
-Pour les bâtiments à pignons, les gabarits doivent envelopper cet élément.
-
-b) en coupe ou en
-élévation
-
-Art. 3724) En coupe ou en élévation, le gabarit, représenté linéairement, est
-l'une des lignes de plus grande pente du gabarit total.
-Schémas articles 18 à 37
-
-23)
-24)
-
-Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
-Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
-
-7
-
-701.02
+Abrogé par A du 14 décembre 2016 (FO 2016 N° 50)
+Abrogé par A du 14 décembre 2016 (FO 2016 N° 50)
+35)
+Abrogé par A du 14 décembre 2016 (FO 2016 N° 50)
+36)
+Abrogé par A du 14 décembre 2016 (FO 2016 N° 50)
+37)
+Abrogé par A du 14 décembre 2016 (FO 2016 N° 50)
+38)
+Abrogé par A du 14 décembre 2016 (FO 2016 N° 50)
+39)
+Abrogé par A du 14 décembre 2016 (FO 2016 N° 50)
+40)
+Abrogé par A du 14 décembre 2016 (FO 2016 N° 50)
+41)
+Abrogé par A du 14 décembre 2016 (FO 2016 N° 50)
+42)
+Abrogé par A du 14 décembre 2016 (FO 2016 N° 50)
+43)
+Abrogé par A du 14 décembre 2016 (FO 2016 N° 50)
+34)
 
 8
 
 701.02
+b) degrés
 
-9
+Art. 3544)
 
-701.02
-
-10
-
-701.02
-
-11
-
-701.02
-
-12
-
-701.02
+Représentation sur Art. 3645)
+les plans
+a) en plan
+b) en coupe ou en Art. 3746)
+élévation
 
 Section 3: Ordre des constructions (art. 59, al. 2, lettre b, LCAT)
 Généralités
@@ -598,35 +695,50 @@ contigu.
 
 Ordre contigu
 
-Art. 39 L'ordre contigu est illustré par le schéma suivant, sur lequel figurent
+Art. 3947) L'ordre contigu est illustré par le schéma suivant, sur lequel figurent
 les prescriptions qui doivent être fixées dans le plan d'aménagement, dans un
 plan spécial ou dans un plan de quartier, à savoir:
 a) l'alignement obligatoire ou/et la bande d'implantation;
 b) la profondeur;
 c) la hauteur;
-d) les gabarits.
-13
-
-701.02
+d) les distances à la limite;
+e) les secteurs assujettis à l'obligation de construire en ordre contigu.
+Schéma article 39
 
 Ordre non contigu
 
-Art. 40 1L'ordre non contigu est caractérisé par le dégagement complet des
+Art. 4048) 1L'ordre non contigu est caractérisé par le dégagement complet des
 bâtiments et par les distances à observer entre bâtiments et limites de
 propriété, ou entre bâtiments situés sur une même parcelle.
 2
 
-Les distances entre bâtiments sont déterminées par les gabarits.
+Abrogé.
 
 3
 
-Dans les zones d'ordre non contigu, les habitations jumelées et les habitations
-individuelles groupées ainsi que les maisons-terrasses sont admises.
+Pour autant que les prescriptions sur la longueur des bâtiments et les types
+d’habitation soient respectées, les constructions peuvent être accolées.
 
+44)
+
+Abrogé par A du 14 décembre 2016 (FO 2016 N° 50)
+Abrogé par A du 14 décembre 2016 (FO 2016 N° 50)
+46)
+Abrogé par A du 14 décembre 2016 (FO 2016 N° 50)
+47)
+Teneur selon A du 14 décembre 2016 (FO 2016 N° 50) et A du 20 février 2017 (FO 2017
+N° 8)
+48)
+Teneur selon A du 14 décembre 2016 (FO 2016 N° 50)
+45)
+
+9
+
+701.02
 Ordre presque
 contigu
 
-Art. 41
+Art. 4149)
 
 1
 
@@ -635,139 +747,298 @@ L'ordre presque contigu est une variante de l'ordre non contigu.
 2
 
 Il peut être prescrit dans les secteurs où il correspond à une tradition
-urbanistique; dans des secteurs non encore bâtis, sa réalisation est
-subordonnée à l'élaboration d'un plan de quartier.
+urbanistique.
 
 Section 4: Types d'habitation
-Habitations individuelles (habitat
-individuel)
+Bâtiments
+d’habitation
 
-14
+Art. 4250) Les bâtiments d’habitation peuvent être de deux types:
 
-Art. 42 1Sont considérées comme habitations individuelles des constructions
-comportant au maximum trois logements.
-
-701.02
-2
-
-Les logements peuvent être superposés ou juxtaposés à deux unités
-(habitations jumelées) ou à trois unités. Les locaux de service peuvent être
-communs.
 Habitations
 individuelles
 groupées (habitat
 groupé)
 
-Art. 43 Sont considérées comme habitations individuelles groupées des
-constructions juxtaposées telles que maisons en rangée, en chaîne ou en
-bande continues, comprenant au minimum quatre unités.
+Art. 4351)
 
 Maisons-terrasses
 
-Art. 4425) Sont considérées comme maisons en terrasses des habitations
-superposées mais décalées les unes par rapport aux autres selon un angle
-parallèle (ou proche) de celui de la pente du terrain naturel, ce décalage
-permettant de doter chaque niveau d'une terrasse ouverte aménagée sur la
-dalle qui couvre le niveau immédiatement inférieur.
+Art. 4452)
 
 Habitations
 collectives
 (habitat collectif)
 
-Art. 45 Sont considérées comme habitations
-constructions comportant plus de trois logements.
+Art. 4553)
 
-collectives
+- bâtiments jusqu’à trois logements;
+- bâtiments de plus de trois logements.
 
-les
-
-autres
-
-Section 5: Hauteur des bâtiments (art. 59, al. 2, lettre b, LCAT)
+Section 5: Hauteur des bâtiments (art. 59, al. 2, let. c LCAT)54)
 Principes
 
-Art. 46 1La hauteur des bâtiments est déterminée dans les plans d'affectation
-par la hauteur de corniche, le nombre de niveaux ou la hauteur au faîte.
+Art. 4655) 1La hauteur des bâtiments est déterminée dans les plans
+d'affectation par la hauteur totale, la hauteur de façade ou le nombre d'étages.
 2
 
-De plus, les plans de quartier et les plans spéciaux peuvent prévoir une cote
+Les plans d'affectation peuvent remplacer la hauteur totale par une cote
 d'altitude maximum.
 3
 
-Les hauteurs de corniche et au faîte se mesurent par rapport au terrain
-naturel. Le terrain aménagé est considéré comme naturel aux conditions fixées
-à l'article 12.
+Abrogé.
+
 Hauteur moyenne
 
-Art. 47 1La hauteur de corniche est une hauteur moyenne qui se mesure aux
-angles du bâtiment.
+Art. 4756)
+
+Hauteur de façade
+a) bâtiments à
+toits à pans et
+autres
+
+Art. 4857) 1La hauteur de façade est la plus grande hauteur entre l'intersection
+du plan de façade et le plan supérieur de la charpente du toit mesurée à
+l'aplomb du pied de façade correspondant.
 2
 
-La hauteur au faîte correspond à la moyenne des hauteurs mesurées selon la
-définition de l'article 50.
+Il n'est pas tenu compte de superstructures techniques, telles que cheminées,
+bouches d'aération, etc. dépassant le plan supérieur de la charpente du toit de
+1 mètre au plus.
+b) bâtiments à
+toits plats
+
+Art. 4958) 1La hauteur de façade est la plus grande hauteur entre l'intersection
+du plan de façade et le plan supérieur de la toiture ou du garde-corps, ajouré
+ou non, mesurée à l'aplomb du pied de façade correspondant.
+2
+
+Il n'est pas tenu compte des superstructures techniques, telles que
+cheminées, bouches d'aération ainsi que les armoires techniques
+49)
+
+Teneur selon A du 14 décembre 2016 (FO 2016 N° 50)
+Teneur selon A du 14 décembre 2016 (FO 2016 N° 50)
+51)
+Abrogé par A du 14 décembre 2016 (FO 2016 N° 50)
+52)
+Abrogé par A du 14 décembre 2016 (FO 2016 N° 50)
+53)
+Abrogé par A du 14 décembre 2016 (FO 2016 N° 50)
+54)
+Teneur selon A du 14 décembre 2016 (FO 2016 N° 50)
+55)
+Teneur selon A du 14 décembre 2016 (FO 2016 N° 50)
+56)
+Abrogé par A du 14 décembre 2016 (FO 2016 N° 50)
+57)
+Teneur selon A du 14 décembre 2016 (FO 2016 N° 50)
+58)
+Teneur selon A du 14 décembre 2016 (FO 2016 N° 50)
+50)
+
+10
+
+701.02
+d'ascenseurs dépassant le plan supérieur de la toiture de 2,50 mètres au plus
+et de 1,20 mètre au plus pour les panneaux solaires.
+(figure 5.2 de l'AIHC, selon annexe 2 du Décret)
+Hauteur totale
+
+Art. 5059) 1La hauteur totale est la plus grande hauteur entre le point le plus
+haut de la charpente du toit, mesurée à l'aplomb du terrain de référence.
+2
+
+Il n'est pas tenu compte des superstructures techniques, telles que
+cheminées, bouches d'aération ainsi que les armoires techniques
+d'ascenseurs dépassant le point le plus haut de la charpente du toit de 2,50
+mètres au plus et de 1,20 mètre au plus pour les panneaux solaires.
+(figure 5.1 de l'AIHC, selon annexe 2 du Décret)
+Vide d'étage
+
+Art. 50a60)
+
+1
+
+Le vide d'étage est la différence de hauteur:
+
+a) entre le plancher et le plafond finis, ou;
+b) entre le plancher fini et la face inférieure des solives, espacées de moins de
+0,40 mètre, lorsqu'elles déterminent la hauteur utile.
+2
+
+Le vide d’étage pour les pièces habitables et la hauteur minimale prise en
+compte pour le calcul de la surface habitable sont définis par le règlement
+d’exécution de la loi cantonale sur les constructions.
+(figure 5.4 de l'AIHC, selon annexe 2 du Décret)
+
+Section 6: Longueur, largeur et profondeur du bâtiment (art. 59, al. 2,
+let. c LCAT)61)
+Longueur et
+largeur du
+bâtiment
+
+Art. 5162) 1La longueur est le côté le plus long du plus petit rectangle dans
+lequel s'inscrit la projection du pied de façade.
+2
+
+La largeur est le côté le plus court du plus petit rectangle dans lequel s'inscrit
+la projection du pied de façade.
 3
 
-Si la construction comporte deux ou plusieurs corps contigus nettement
-distincts, la hauteur moyenne sera calculée pour chaque élément.
-Hauteur de
-corniche
-a) toiture en pente
+Les annexes sont prises en compte dans le calcul de la longueur et de la
+largeur.
+(figures 4.1-4.2 de l'AIHC, selon annexe 2 du Décret)
+Profondeur du
+bâtiment
 
-Art. 48 1La hauteur de corniche se mesure à l'intersection du plan du rampant
-de la toiture avec le plan de la façade considérée.
+Art. 51a63) 1La profondeur du bâtiment est déterminée selon le schéma prévu
+pour l'ordre contigu.
 2
 
-Dans les cas de toits à la mansarde et de retrait, on prendra l'intersection des
-combles supérieurs avec la façade.
+Elle se mesure à partir d'un alignement obligatoire ou du pied de façade en
+présence d’un front d’implantation.
 
-25)
+Section 7: Etages (art. 59, al. 2, let. c LCAT)64)
+Etages
 
-Teneur selon A du 5 juillet 2006 (FO 2006 N° 51)
+Art. 5265) 1Les étages correspondent aux niveaux d'un bâtiment à l'exception
+du sous-sol, des combles et de l'attique.
+59)
 
-15
+Teneur selon A du 30 mars 2009 (FO 2009 N° 13) et A du 14 décembre 2016 (FO 2016 N°
+50)
+60)
+Introduit par A du 14 décembre 2016 (FO 2016 N° 50) avec effet au 1er janvier 2017
+61)
+Teneur selon A du 14 décembre 2016 (FO 2016 N° 50)
+62)
+Teneur selon A du 14 décembre 2016 (FO 2016 N° 50)
+63)
+Introduit par A du 14 décembre 2016 (FO 2016 N° 50)
+64)
+Teneur selon A du 14 décembre 2016 (FO 2016 N° 50)
+
+11
 
 701.02
-
-b) toitures plates
-
-Art. 49 1Pour les bâtiments à toiture plate, la hauteur est celle de la dalle de
-couverture même si les gabarits s'attachent aux parapets.
 2
 
-Il en est de même si les attiques sont admis par la réglementation
-communale.
+Le nombre d'étages est compté indépendamment pour chaque corps de
+bâtiment.
+(figure 6.1 de l'AIHC, selon annexe 2 du Décret)
+Sous-sol
 
-Hauteur au faîte
+Art. 52a66) 1Le sous-sol est un niveau dont le plancher fini de l'étage
+supérieur ne dépasse pas la hauteur moyenne de 1,20 mètre par rapport au
+pied de façade.
+2
 
-Art. 5026) Sauf cas particuliers, la hauteur au faîte se mesure à l'intersection
-de la ligne du faîte avec le plan de la façade considérée.
-Exemples de cas particuliers
+La hauteur moyenne se mesure aux angles du bâtiment à partir du pied de
+façade et jusqu'au plancher fini de l'étage supérieur.
+(figure 6.2 de l'AIHC, selon annexe 2 du Décret)
+Combles
 
-26)
+Art. 52b67) Les combles sont un niveau dont la hauteur du mur des combles
+admise n'est pas dépassée.
+(figure 6.3 de l'AIHC, selon annexe 2 du Décret)
 
-16
+Hauteur du mur
+des combles
 
-Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
+Art. 52c68) 1La hauteur du mur des combles est la mesure entre le niveau du
+sol brut des combles et l'intersection du plan de façade et du plan supérieur de
+la charpente du toit.
+2
+
+Elle est de 1,50 mètre en moyenne.
+
+3
+
+Les communes peuvent définir des valeurs différentes dans les sites bâtis
+faisant l’objet de protection ainsi que dans les plans spéciaux et les plans de
+quartier.
+(figure 6.3 de l'AIHC, selon annexe 2 du Décret)
+Attique
+
+Art. 52d69) 1L'attique est un niveau dont une façade au moins est en retrait de
+la distance d’au moins 2,50 mètres par rapport au niveau inférieur.
+2
+
+Les communes peuvent adopter des prescriptions différentes dans le plan
+d'aménagement communal, les plans spéciaux et les plans de quartier et en
+particulier prescrire un retrait par rapport à toutes les façades du niveau
+inférieur ou à une façade déterminée.
+(figure 6.4 de l'AIHC, selon annexe 2 du Décret)
+Hauteur d'étage
+
+Art. 52e70) 1La hauteur d'étage est la différence entre un plancher fini et celui
+de l'étage supérieur.
+2
+
+La commune peut fixer une hauteur d'étage si elle reprend la notion d’étages
+pour le calcul de la hauteur des bâtiments.
+3
+
+Pour les locaux destinés aux activités économiques au rez-de-chaussée, la
+commune peut fixer une hauteur d'étage majorée. Si cette majoration est
+dépassée, le rez-de-chaussée compte pour deux étages.
+
+65)
+
+Teneur selon A du 14 décembre 2016 (FO 2016 N° 50)
+Introduit par A du 14 décembre 2016 (FO 2016 N° 50) avec effet au 1er janvier 2017
+67)
+Introduit par A du 14 décembre 2016 (FO 2016 N° 50)
+68)
+Introduit par A du 14 décembre 2016 (FO 2016 N° 50)
+69)
+Introduit par A du 14 décembre 2016 (FO 2016 N° 50)
+70)
+Introduit par A du 14 décembre 2016 (FO 2016 N° 50)
+66)
+
+12
 
 701.02
-Section 6: Longueur des bâtiments (art. 59, al. 2, lettre b, LCAT)
-Longueur
+Section 7a: Aménagements de terrain71)
+Principe
 
-Art. 51 1La longueur est la dimension la plus grande du quadrilatère dans
-lequel s'inscrit la construction.
+Art. 52f72) Les bâtiments doivent être adaptés à la topographie du terrain et
+seules des modifications mineures du terrain naturel sont admises.
+
+Talus, murs de
+soutènement et
+remblais
+
+Art. 52g73)
+
+1
+
+Les talus ne peuvent pas avoir une pente supérieure à 34°.
+
 2
 
-La longueur maximale est L.
+Les murs de soutènement jusqu'à une hauteur 1,20 mètre par rapport au
+terrain naturel peuvent être réalisés à la limite du bien-fonds.
+3
 
-Section 7: Niveaux (art. 59, al. 2, lettre c, LCAT)
-Niveaux
+Les murs de soutènement d'une hauteur supérieure à celle fixée à l'alinéa 2
+doivent être reculés d'autant de la limite du bien-fonds.
+4
 
-Art. 52 1Les niveaux prescrits par les plans d'affectation sont les niveaux
-apparents.
-2
+Les propriétaires peuvent convenir par écrit de régler différemment la pente
+du talus et la hauteur du mur de soutènement moyennant la mise en œuvre de
+mesures constructives assurant la stabilité du talus et du mur de soutènement.
+5
 
-Par niveaux apparents, il faut entendre un niveau visible de l'extérieur, les
-niveaux étant comptés sur chaque façade.
+Dans tous les cas, l'ensemble des remblais sur le même bien-fonds ne peut
+pas dépasser une hauteur maximale par rapport au terrain naturel; cette
+hauteur est fixée par les communes dans le plan d'aménagement.
+6
+
+Les dispositions de la loi sur les routes et voies publiques (LRVP), du 21 août
+184974) sont réservées.
 
 CHAPITRE 4
 Constructions et installations hors de la zone d'urbanisation
@@ -802,7 +1073,17 @@ officiels
 Art. 57 Le service établit les formulaires officiels nécessaires et les tient à la
 disposition des intéressés.
 
-17
+71)
+
+Introduit par A du 14 décembre 2016 (FO 2016 N° 50)
+Introduit par A du 14 décembre 2016 (FO 2016 N° 50)
+73)
+Introduit par A du 14 décembre 2016 (FO 2016 N° 50)
+74)
+RSN 735.10
+72)
+
+13
 
 701.02
 CHAPITRE 5
@@ -862,20 +1143,23 @@ Art. 63 1Les plans d'affectation sont établis sur la base des plans cadastraux
 Les plans de quartier et de lotissement sont établis en règle générale à
 l'échelle 1:500.
 
-18
-
-701.02
 CHAPITRE 8
 Zone réservée et interdiction de bâtir
 Zone réservée
+
+14
 
 Art. 64 La création d'une zone réservée au sens de l'article 57 LCAT suit la
 procédure relative aux plans d'aménagement. Il n'est toutefois pas nécessaire
 que le plan soit signé par une personne autorisée.
 
+701.02
 Interdiction
-Art. 65 Le Conseil communal est l'autorité compétente pour prononcer une
-temporaire de bâtir interdiction temporaire de bâtir selon l'article 48 LCAT.
+Art. 65
+temporaire de bâtir
+
+Le Conseil communal est l'autorité compétente pour prononcer une
+interdiction temporaire de bâtir selon l'article 48 LCAT.
 
 CHAPITRE 9
 Plans de quartier
@@ -903,6 +1187,35 @@ Lorsque la perception de la participation aux frais est différée, un intérêt
 moratoire dont le taux est fixé par le règlement d'exécution de la loi sur les
 contributions directes, du 30 novembre 1965, est dû.
 
+Concours de projet Art. 67a75)
+
+1
+
+Pour que le Conseil communal puisse renoncer au plan de
+quartier, le concours de projets doit répondre aux règlements 142 et 143
+relatifs aux concours de projet de la Société suisse des ingénieurs et
+architectes (SIA).
+2
+
+Le programme de concours mentionne l'intention de renoncer à l'élaboration
+d'un plan de quartier et indique les règles contraignantes à respecter en
+matière d'aménagement du territoire et de constructions.
+3
+
+Avant la publication du concours, il sera soumis à l'approbation du Conseil
+communal et au préavis du département; en cas d'approbation, le Conseil
+communal déclare renoncer provisoirement à l'élaboration d'un plan de
+quartier sous réserve de l'alinéa 5 du présent article.
+4
+
+Lors de la mise à l'enquête publique de la demande de permis de construire, il
+est indiqué l'intention de renoncer à l'élaboration d'un plan de quartier.
+5
+
+A l'issue de la procédure de permis de construire, le Conseil communal se
+prononce sur la renonciation définitive à l'élaboration du plan de quartier et
+notifie sa décision en même temps que celle relative au permis de construire.
+
 CHAPITRE 10
 Equipement, contributions et taxes
 Contributions
@@ -914,6 +1227,14 @@ b) pour la conduite des projets;
 c) pour l'acquisition des terrains ou d'autres droits immobiliers nécessaires à
 l'exécution des projets, y compris la valeur vénale des surfaces appartenant
 déjà à la commune;
+
+75)
+
+Introduit par A du 14 décembre 2016 (FO 2016 N° 50) avec effet au 1er janvier 2017
+
+15
+
+701.02
 d) pour les intérêts du crédit de construction;
 e) pour les constructions proprement dites sur le domaine public, tels que
 routes, trottoirs, éclairage public, canalisations, clôtures.
@@ -925,26 +1246,18 @@ Intérêt moratoire
 
 3
 
-Les contributions qui ne sont pas payées à l'échéance du délai de paiement
-ou qui sont différées sont soumises à un intérêt moratoire dont le taux est celui
-fixé par le règlement d'exécution de la loi sur les contributions directes, du 30
-novembre 196527).
-
-27)
-
-er
-
-RLN III 612; actuellement R du 1 novembre 2000 (RSN 631.01)
-
-19
-
-701.02
 Equipement de la
 zone
 d'urbanisation
 
 Art. 69 1La zone d'urbanisation est équipée en fonction du principe de
 l'utilisation mesurée du sol.
+
+Les contributions qui ne sont pas payées à l'échéance du délai de paiement
+ou qui sont différées sont soumises à un intérêt moratoire dont le taux est celui
+fixé par le règlement d'exécution de la loi sur les contributions directes, du 30
+novembre 196576).
+
 2
 
 Les voies d'accès sont aménagées de manière à tenir compte:
@@ -976,24 +1289,38 @@ CHAPITRE 11
 Taxes d'administration
 Département
 
-Art. 7128) Les décisions du département font l'objet d'une taxe
+Art. 7177) Les décisions du département font l'objet d'une taxe
 d'administration d'un montant de 100 à 3000 francs à charge du requérant.
 
 Préavis du
 département
 a) principe
 
-Art. 71a29) 1Le préavis du département concernant des plans spéciaux ou des
+Art. 71a78) 1Le préavis du département concernant des plans spéciaux ou des
 plans de quartier fait l'objet d'une taxe d'administration à charge de la
 commune, d'un montant maximum de 5000 francs.
 2
 
 La commune peut reporter la taxe d'administration sur les propriétaires.
 
+76)
+
+er
+
+RLN III 612; actuellement R du 1 novembre 2000 (RSN 631.01)
+Teneur selon A du 20 février 2006 (FO 2006 N° 15) et A du 24 mai 2006 (FO 2006 N° 39)
+78)
+Introduit par A du 20 février 2006 (FO 2006 N° 15) et modifié par A du 24 mai 2006 (FO 2006
+N° 39)
+77)
+
+16
+
+701.02
 b) plans de
 quartier
 
-Art. 71b30) 1La taxe d'administration est calculée à raison d'une taxe de base
+Art. 71b79) 1La taxe d'administration est calculée à raison d'une taxe de base
 d'un montant de 500 francs par dossier et de 0,40 franc par m2 de surface
 constructible comprise dans le plan de quartier.
 2
@@ -1008,23 +1335,9 @@ Pour toute prestation supplémentaire par rapport à celles définies à l'alin�
 une taxe d'administration complémentaire est due selon le temps consacré,
 aux 80% du tarif "honoraires des bureaux d'études" prévu par le service des
 ponts et chaussées pour l'année en cours.
-
-28)
-
-Teneur selon A du 20 février 2006 (FO 2006 N° 15) et A du 24 mai 2006 (FO 2006 N° 39)
-Introduit par A du 20 février 2006 (FO 2006 N° 15) et modifié par A du 24 mai 2006 (FO 2006
-N° 39)
-30)
-Introduit par A du 20 février 2006 (FO 2006 N° 15) et modifié par A du 24 mai 2006 (FO 2006
-N° 39)
-29)
-
-20
-
-701.02
 c) plans spéciaux
 
-Art. 71c31) 1La taxe d'administration est calculée à raison d'une taxe de base
+Art. 71c80) 1La taxe d'administration est calculée à raison d'une taxe de base
 d'un montant de 500 francs par dossier à laquelle s'ajoute un montant
 correspondant à:
 a) 0,80 franc par m2 de surface de vente, pour les centres d'achats jusqu'à
@@ -1053,7 +1366,7 @@ plans de
 quartier et de
 plans spéciaux
 
-Art. 71d32) En cas de modification d'un plan de quartier ou d'un plan spécial,
+Art. 71d81) En cas de modification d'un plan de quartier ou d'un plan spécial,
 la taxe d'administration est calculée selon le temps consacré, aux 80% du tarif
 "honoraires des bureaux d'études" prévu par le service des ponts et chaussées
 pour l'année en cours.
@@ -1065,11 +1378,24 @@ Participation
 Art. 72 Les participations du fonds sont octroyées en application de l'article
 41 LCAT par le Conseil d'Etat.
 
+79)
+
+Introduit par A du 20 février 2006 (FO 2006 N° 15) et modifié par A du 24 mai 2006 (FO 2006
+N° 39)
+80)
+Introduit par A du 20 février 2006 (FO 2006 N° 15) et modifié par A du 24 mai 2006 (FO 2006
+N° 39)
+81)
+Introduit par A du 20 février 2006 (FO 2006 N° 15)
+
+17
+
+701.02
 Expropriation
 matérielle
 a) principe
 
-Art. 72a33) 1Les dépenses imposées aux communes dans le cadre des
+Art. 72a82) 1Les dépenses imposées aux communes dans le cadre des
 procédures d'expropriation matérielle, au sens des articles 38, 39 et 41, lettre a
 LCAT, peuvent être prises en charge lorsque:
 a) la demande d'indemnité pour expropriation matérielle adressée à la
@@ -1082,23 +1408,9 @@ dépend:
 a) de la capacité économique des communes et de la péréquation financière;
 b) du dimensionnement de la zone à bâtir de la commune;
 c) de la politique cantonale en matière de développement territorial.
-31)
-
-Introduit par A du 20 février 2006 (FO 2006 N° 15) et modifié par A du 24 mai 2006 (FO 2006
-N° 39)
-32)
-Introduit par A du 20 février 2006 (FO 2006 N° 15)
-33)
-er
-Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
-
-21
-
-701.02
-
 b) procédure
 
-Art. 72b34) 1Les demandes de subvention doivent être adressées au service
+Art. 72b83) 1Les demandes de subvention doivent être adressées au service
 dès réception de la demande d'indemnité.
 2Si
 
@@ -1115,7 +1427,7 @@ Conditions de
 l'aide
 a) quant à l'objet
 
-Art. 7335) 1Les intérêts peuvent être pris en charge, au sens de l'article 41,
+Art. 7384) 1Les intérêts peuvent être pris en charge, au sens de l'article 41,
 lettre b, LCAT, lorsque:
 a) l'achat de biens-fonds, situés dans le rayon usuel d'exploitation, permet de
 consolider l'entreprise agricole, sans compromettre les objectifs du droit
@@ -1126,7 +1438,7 @@ rendement établie selon la loi fédérale sur le droit foncier rural (LDFR) du 
 octobre 1991.
 c) le requérant engage ses propres ressources financières autant qu'on peut
 l'attendre de lui;
-d) abrogé.
+d) abrogée.
 2
 
 La requête est introduite auprès du service de l'agriculture avant la conclusion
@@ -1142,7 +1454,24 @@ l'emprunt
 
 Art. 74 1La part des emprunts pouvant bénéficier d'une prise en charge
 d'intérêts est celle dépassant la charge maximale, au sens de l'article 73 de la
-loi fédérale sur le droit foncier rural, du 4 octobre 199136), jusqu'à concurrence
+
+82)
+
+er
+
+Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
+er
+Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
+84)
+Teneur selon R du 22 juin 2009 (FO 2009 N°25), A du 15 décembre 2010 (FO 2010 N° 50)
+er
+avec effet au 1 janvier 2011 et A du 8 juin 2011 (FO 2011 N° 23) avec effet au 8 juin 2011
+83)
+
+18
+
+701.02
+loi fédérale sur le droit foncier rural, du 4 octobre 199185), jusqu'à concurrence
 de la moitié du prix d'acquisition admis aux termes de l'article 7.2., lettre b, du
 règlement.
 2
@@ -1166,29 +1495,14 @@ En cas d'amélioration sensible de la situation financière du bénéficiaire, l
 peut être dénoncée prématurément et des intérêts aux taux usuels peuvent lui
 être réclamés en tout ou partie pour la durée pendant laquelle il a bénéficié de
 l'aide.
-34)
-
-er
-
-Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
-Teneur selon R du 22 juin 2009 (FO 2009 N°25), A du 15 décembre 2010 (FO 2010 N° 50)
-er
-avec effet au 1 janvier 2011 et A du 8 juin 2011 (FO 2011 N° 23) avec effet au 8 juin 2011
-36)
-RS 211.412.11
-35)
-
-22
-
-701.02
 Gestion
 
-Art. 7637) Le fonds est géré par le service.
+Art. 7686) Le fonds est géré par le service.
 2
 
 La fortune du fonds est administrée par le service financier.
 
-Subventionnement Art. 7738) Les
+Subventionnement Art. 7787) Les
 études relatives aux plans directeurs régionaux,
 des mesures
 intercommunaux
@@ -1200,9 +1514,13 @@ jusqu'à
 communales
 a) plans directeurs maximum 50.000 francs par projet.
 b) plans
-Art. 77a39) 1Pour autant qu'elles aient été précédées d'une planification
-d'aménagement directrice régionale, intercommunale ou de communes fusionnées, les études
+Art. 77a88)
+d'aménagement
 
+1
+
+Pour autant qu'elles aient été précédées d'une planification
+directrice régionale, intercommunale ou de communes fusionnées, les études
 relatives aux plans d'aménagement communaux, intercommunaux ou
 régionaux peuvent faire l'objet d'une subvention.
 2
@@ -1216,7 +1534,7 @@ Dans les cas exceptionnels, comme en cas de fusion de communes, l'aide
 peut être portée à 50.000 francs.
 c) procédure
 
-Art. 7840) 1Les demandes de subvention pour les cas visés aux articles 77 et
+Art. 7889) 1Les demandes de subvention pour les cas visés aux articles 77 et
 77a doivent être adressées au service accompagnées d'un budget et d'une
 pré-étude effectuée par un mandataire professionnel qualifié avant le début
 des études proprement dites.
@@ -1228,6 +1546,26 @@ de subvention est transmise au Conseil d'Etat.
 Conseil d'Etat arrête le montant de la subvention en tenant compte,
 notamment:
 a) de la capacité économique des communes et de la péréquation financière;
+85)
+
+RS 211.412.11
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 15 décembre 2010 (FO 2010 N°
+er
+50) avec effet au 1 janvier 2011
+87)
+er
+Teneur selon A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
+88)
+er
+Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
+89)
+er
+Teneur selon A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
+86)
+
+19
+
+701.02
 b) de la superficie et de la population de la collectivité concernée par la
 mesure d'aménagement;
 c) de la politique cantonale en matière de développement territorial.
@@ -1235,7 +1573,7 @@ d) modalités de
 versement de la
 subvention
 
-Art. 78a41) 1Les montants arrêtés par le Conseil d'Etat sont versés
+Art. 78a90) 1Les montants arrêtés par le Conseil d'Etat sont versés
 uniquement sur présentation des factures acquittées par le requérant de la
 subvention et après la sanction du Conseil d'Etat.
 2
@@ -1244,29 +1582,7 @@ Le Conseil d'Etat fixe les autres modalités du versement de la subvention et
 notamment le délai dans lequel la révision du plan d'aménagement doit lui être
 soumise pour sanction. Le non respect du délai fixé par le Conseil d'Etat peut
 entraîner la révocation de la subvention.
-
-37)
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 15 décembre 2010 (FO 2010 N°
-er
-50) avec effet au 1 janvier 2011
-38)
-er
-Teneur selon A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
-39)
-er
-Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
-40)
-er
-Teneur selon A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
-41)
-er
-Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
-
-23
-
-701.02
-Subventionnement Art. 78b42) 1Les concours, au sens de l'article 15 de la loi cantonale sur les
+Subventionnement Art. 78b91) 1Les concours, au sens de l'article 15 de la loi cantonale sur les
 des concours et
 marchés publics, du 23 mars 1999, ainsi que les mandats d'études parallèles
 des mandats
@@ -1280,7 +1596,7 @@ valorisation de l'espace urbain.
 élevée.
 b) procédure
 
-Art. 78c43) 1Les montants arrêtés par le Conseil d'Etat sont versés
+Art. 78c92) 1Les montants arrêtés par le Conseil d'Etat sont versés
 uniquement sur présentation des factures acquittées par le requérant de la
 subvention et après la remise du rapport final du jury ou de la commission
 d'experts.
@@ -1301,7 +1617,7 @@ Disposition
 abrogée
 
 Art. 80 Le règlement d'exécution de la loi cantonale sur l'aménagement du
-territoire (RELCAT), du 1er avril 199244), est abrogé.
+territoire (RELCAT), du 1er avril 199293), est abrogé.
 
 Entrée en vigueur
 
@@ -1322,25 +1638,697 @@ Le présent règlement entre en vigueur le 1er janvier 1997.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise
 
-Disposition transitoire à la modification du 30 mars 200945)
+90)
+
+er
+
+Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
+er
+Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
+92)
+er
+Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
+93)
+RLN XVI 314
+91)
+
+20
+
+701.02
+Disposition transitoire à la modification du 30 mars 200994)
 La hauteur au faîte du règlement d'exécution de la loi cantonale sur
 l'aménagement du territoire du 16 octobre 1996 reste applicable aux plans de
 quartier et plans spéciaux entrés en vigueur avant l'adoption du présent arrêté.
 
-42)
+Dispositions transitoires à la modification du 14 décembre 201695)
+1
 
-er
+Les articles 10a à 10i, 51a, 52b à 52g s’appliquent dès l’entrée en
+vigueur de l’adaptation des plans d’affectation cantonaux et communaux,
+découlant de la loi adaptant la législation cantonale à l'accord
+intercantonal harmonisant la terminologie dans le domaine des
+constructions (AIHC), du 6 novembre 201296).
+2
 
-Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
-er
-Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
-44)
-RLN XVI 314
-45)
+Jusqu'à l'entrée en vigueur de l'adaptation des plans d'affectation
+cantonaux et communaux, découlant de la loi adaptant la législation
+cantonale à l'accord intercantonal harmonisant la terminologie dans le
+domaine des constructions (AIHC), du 6 novembre 2012, les articles 11 à
+37, 39 à 50, 51 et 52 RELCAT reproduits ci-dessous dans leur teneur au
+31 décembre 2016 restent applicables.
+
+Section 1: Degré d'utilisation des terrains (art. 59, al. 1, let. b et
+al. 2, let. a LCAT)
+Art. 11
+1
+
+Degré d'utilisation
+des terrains
+
+Le degré d'utilisation des terrains s'exprime en principe par le taux
+d'occupation du sol, ainsi que par la densité ou l'indice d'utilisation.
+2
+
+Il peut s'exprimer exceptionnellement au moyen d'autres notions
+reconnues.
+Art. 12
+1
+
+Calcul des
+dimensions des
+constructions
+Terrain naturel
+
+Les dimensions des constructions sont calculées à partir du terrain
+naturel, en fonction de la surface constructible de la parcelle.
+2
+
+Le terrain aménagé (remblayé ou excavé) est considéré comme terrain
+naturel lorsque la modification a touché une zone étendue et qu'elle a été
+dictée par des motifs d'intérêt public, notamment d'aménagement du
+territoire ou lorsque l'aménagement remonte à de nombreuses années.
+Art.13
+1
+
+Surface
+constructible
+
+La surface constructible d'un bien-fonds correspond à sa surface sise en
+zone d'urbanisation.
+2
+
+N'entrent pas en considération:
+
+a) les surfaces des rues, des accès et des trottoirs destinés au trafic
+public, existantes ou définies par des projets pour lesquels la
+procédure de construction est engagée ou achevée;
+94)
+
 FO 2009 N° 13
-43)
+FO 2016 N° 50 et FO 2017 N° 8
+96)
+Teneur selon L du 6 novembre 2012 (FO2012 N° 46) promulguée le 14 décembre 2016 avec
+er
+effet au 1 janvier 2017
+95)
+
+21
+
+701.02
+b) les zones de verdure ou les zones non constructibles prévues par un
+plan d'aménagement, ainsi que les forêts et les cours d'eau;
+c) une surface déjà prise en considération pour le calcul d'une densité,
+d'un indice d'utilisation du sol ou d'un taux d'occupation du sol.
+3
+
+Les zones non constructibles prévues par un plan spécial ou un plan de
+quartier lors d'un regroupement des constructions au sens des articles
+68 et 80 LCAT peuvent être prises en considération.
+
+Art. 14
+Taux d'occupation
+du sol
+
+1
+
+Le taux d'occupation du sol est le rapport entre l'emprise au sol des
+bâtiments et la surface constructible d'un bien-fonds.
+2
+
+Le taux d'occupation du sol est exprimé en pour-cent.
+
+3
+
+Les garages et locaux enterrés (trois faces et toiture sous terre)
+n'entrent pas dans le calcul du taux d'occupation du sol.
+Art. 15
+Densité
+
+1
+
+La densité est le rapport entre le volume apparent des bâtiments et la
+surface constructible d'un bien-fonds.
+Elle s'exprime en m3/m2.
+
+2
+3
+
+Le volume apparent se mesure par rapport au terrain naturel.
+
+Schéma article 15, alinéa 3
+
+22
+
+701.02
+
+Art.16
+Indice d'utilisation
+du sol
+
+1
+
+L'indice d'utilisation du sol est le rapport entre la surface brute de
+plancher utile et la surface constructible d'un bien-fonds.
+2
+
+Il est calculé selon la directive de l'institut ORL.
+
+Art. 17
+Indice d'espaces
+verts
+
+1
+
+Les plans d'affectation peuvent prévoir un indice d'espaces verts.
+
+2
+
+Ce dernier est le rapport entre les surfaces vertes et la surface
+constructible d'un bien-fonds.
+3
+
+Il est exprimé en pour-cent.
+
+Section 2: Gabarits (art. 59, al. 1, let. c LCAT)
+Art. 18
+Objectif
+
+1
+
+Les gabarits ont pour objectif de fixer les distances entre les bâtiments
+en fonction de leur hauteur, de façon à assurer à chacun l'espace,
+l'ensoleillement et la lumière nécessaires.
+Art.19
+
+Définition
+
+1
+
+Le gabarit est un plan dont la trace est au sol.
+
+2
+
+Son degré est déterminé par son inclinaison par rapport à l'horizontale,
+à partir d'une limite de propriété, d'un alignement ou de l'axe d'une rue.
+3
+
+La trace du gabarit est représentée par son intersection avec le terrain
+naturel, sous réserve des articles 26 et 27 du règlement.
+4
+
+Sur les angles des bâtiments, les gabarits sont raccordés par une
+section de cône.
+Art. 20
+Champ
+d’application
+
+Les gabarits sont applicables aux bâtiments, qu'ils soient ou non
+habitables, ainsi qu'aux murs de soutènement.
+
+23
+
+701.02
+Art. 21
+Principes
+a) terrains inclinés
+et horizontaux
+
+Les gabarits doivent être appliqués de façon à éviter des inégalités entre
+les terrains inclinés et les terrains horizontaux.
+Art. 22
+
+b) bâtiments en
+ordre contigu
+
+Pour l'application des gabarits, les bâtiments en ordre contigu sont
+considérés comme formant une seule construction.
+Art. 23
+
+c) implantation
+obligatoire
+
+Lorsqu'un plan d'affectation impose une implantation ou une bande
+d'implantation, les gabarits ne s'appliquent pas dans la direction
+concernée.
+Art. 24
+
+d) croisement de
+gabarits
+
+Les traces des gabarits de deux bâtiments ne doivent pas se croiser,
+même si ceux-ci sont situés sur une même parcelle.
+Art. 25
+
+Application des
+gabarits
+a) direction
+générale
+d’application
+
+1
+
+En l'absence de dispositions communales, les gabarits s'appliquent pour
+chaque façade en fonction des points cardinaux.
+2
+
+Les gabarits s'appliquent perpendiculairement aux façades.
+
+Art. 26
+b) terrains
+inclinés vers le
+sud
+
+1
+
+En terrain incliné vers le sud et sur les rues en pente, les gabarits
+s'appliquent sur les façades ouest, nord et est, jusqu'au droit de la
+façade sud.
+2
+
+Pour tracer le gabarit sud, on projette le terrain sur un plan horizontal
+dont le niveau est situé à la cote moyenne du pied de la façade sud sur
+terrain naturel.
+Art. 27
+c) terrains inclinés
+différemment
+
+Les principes définis à l'article 26 s'appliquent par analogie, selon la
+direction de la façade principale.
+Art. 28
+
+d) attache du plan
+
+1
+
+Le gabarit est déterminé à partir:
+
+– d'une limite de propriété, si le terrain est bordé par un fonds privé;
+– d'un alignement, s'il est en vigueur;
+– de l'axe d'une rue, si le terrain est bordé par le domaine public.
+2
+
+Est assimilée à une limite de propriété la limite fictive fixée par une
+convention que concluent les propriétaires voisins (art. 11a LCAT).
+3
+
+Si l'alignement n'existe que du côté où doit être construit le bâtiment, le
+gabarit est attaché à un alignement fictif.
 
 24
+
+701.02
+4
+
+Si le bâtiment est prévu sur une place, l'autorité communale donnera un
+alignement fictif correspondant à l'axe des rues conduisant à cette place.
+Art. 29
+e) degrés
+
+1
+
+Le degré des gabarits est de 30°, 45°, 60° ou 75°.
+
+2
+
+L'inclinaison ne peut excéder 60° dans la direction donnée par la façade
+principale.
+Art. 30
+f) application au
+haut des
+bâtiments
+
+Les gabarits s'attachent:
+– pour les immeubles à toitures en pente, à la corniche et pour les
+toitures à la mansarde ou les retraits, à l'intersection des combles
+supérieurs avec la façade;
+– pour les bâtiments à toits plats, au dernier élément plein de la
+construction, y compris les parapets pleins.
+Art. 31
+
+Règles applicables
+en fonction de la
+hauteur de
+corniche (gabarits
+légaux) en
+l’absence de plan
+d’alignement
+
+1
+
+Les gabarits, déterminés depuis la limite de la propriété ou l'axe d'une
+rue sont, pour les bâtiments orientés au sud, les suivants:
+Degré
+Hauteur de corniche
+–
+–
+–
+
+jusqu'à 9 mètres
+entre 9 et 20 mètres
+plus de 20 mètres
+
+sud-nord
+
+nord-sud
+
+est-ouest
+
+ouest-est
+
+45
+60
+60
+
+75
+60
+60
+
+75
+75
+60
+
+75
+75
+60
+
+2
+
+Le gabarit de 60° s'applique de tous côtés aux bâtiments dont la façade
+la plus longue s'oriente dans la direction générale nord-sud et dépasse
+15 mètres de longueur.
+Art. 32
+Règles
+particulières aux
+bâtiments
+d’exploitation en
+zone agricole
+
+1
+
+En zone agricole, pour les bâtiments d'exploitation agricole, le gabarit
+est de 75° de tous côtés.
+2
+
+Le gabarit de la zone adjacente s'applique en bordure de la zone
+d'urbanisation.
+Art. 33
+
+Règles applicables
+en fonction de la
+hauteur de
+corniche (gabarits
+légaux) en
+présence d’un plan
+d’alignement
+
+1
+
+En présence d'un plan d'alignement, les gabarits suivants s'appliquent:
+
+Hauteur de corniche
+- égale ou inférieure à 20 mètres ...........................
+- supérieure à 20 mètres ........................................
+
+Degré du
+gabarit
+45
+60
+
+2
+
+Le gabarit est attaché à l'alignement opposé.
+
+25
+
+701.02
+Art. 34
+Réserve en faveur
+des plans
+d’acceptation
+communaux
+a) direction
+générale
+applicable
+
+1
+
+Pour les bâtiments de moins de 20 mètres de hauteur de corniche, les
+communes peuvent fixer, dans leurs plans d'affectation, pour l'ensemble
+de leur territoire, par zone ou par quartier, une direction générale
+d'application des gabarits.
+2
+
+Ces directions, reportées sur le plan d'aménagement communal, sur le
+plan spécial ou sur le plan de quartier, sont cotées en degré par rapport
+aux points cardinaux.
+Art. 35
+
+a) degrés
+
+Pour les bâtiments de moins de 20 mètres de hauteur de corniche, les
+communes peuvent fixer, pour l'ensemble de leur territoire, par zone ou
+par quartier, le degré des gabarits dans les limites de l'article 29 (degrés
+des gabarits) et en dérogation aux articles 31 et 33 (règles applicables
+en fonction de la hauteur de corniche).
+Art. 36
+
+Représentation sur
+les plans
+a) en plan
+
+1
+
+Le report en plan des gabarits d'une construction se calcule
+trigonométriquement en divisant la hauteur de corniche par la tangente
+de l'angle égal au degré des gabarits:
+–
+–
+–
+–
+
+à 30°, la hauteur divisée par 0.58
+à 45°, la hauteur divisée par 1.00
+à 60°, la hauteur divisée par 1.73
+à 75°, la hauteur divisée par 3.73
+
+donne la distance minimum des façades au point d'attache.
+2
+
+Pour les bâtiments à pignons, les gabarits doivent envelopper cet
+élément.
+Art. 37
+b) en coupe ou en
+élévation
+
+En coupe ou en élévation, le gabarit, représenté linéairement, est l'une
+des lignes de plus grande pente du gabarit total.
+Schémas articles 18 à 37
+
+26
+
+701.02
+
+27
+
+701.02
+
+28
+
+701.02
+
+29
+
+701.02
+
+30
+
+701.02
+
+31
+
+701.02
+
+32
+
+701.02
+Section 3: Ordre des constructions (art. 59, al. 2, let. b LCAT)
+Art. 39
+Ordre contigu
+
+L'ordre contigu est illustré par le schéma suivant, sur lequel figurent les
+prescriptions qui doivent être fixées dans le plan d'aménagement, dans
+un plan spécial ou dans un plan de quartier, à savoir:
+a) l'alignement obligatoire ou/et la bande d'implantation;
+b) la profondeur;
+c) la hauteur;
+d) les gabarits.
+
+Art. 40
+Ordre non contigu
+
+1
+
+L'ordre non contigu est caractérisé par le dégagement complet des
+bâtiments et par les distances à observer entre bâtiments et limites de
+propriété, ou entre bâtiments situés sur une même parcelle.
+2
+
+Les distances entre bâtiments sont déterminées par les gabarits.
+
+3
+
+Dans les zones d'ordre non contigu, les habitations jumelées et les
+habitations individuelles groupées ainsi que les maisons-terrasses sont
+admises.
+
+33
+
+701.02
+Art. 41
+Ordre presque
+contigu
+
+1
+
+L'ordre presque contigu est une variante de l'ordre non contigu.
+
+2
+
+Il peut être prescrit dans les secteurs où il correspond à une tradition
+urbanistique; dans des secteurs non encore bâtis, sa réalisation est
+subordonnée à l'élaboration d'un plan de quartier.
+
+Section 4: Types d'habitation
+Art. 42
+Habitations
+individuelles
+(habitat individuel)
+
+1
+
+Sont considérées comme habitations individuelles des constructions
+comportant au maximum trois logements.
+2
+
+Les logements peuvent être superposés ou juxtaposés à deux unités
+(habitations jumelées) ou à trois unités. Les locaux de service peuvent
+être communs.
+Art. 43
+Habitations
+individuelles
+groupées (habitat
+groupé)
+
+Sont considérées comme habitations individuelles groupées des
+constructions juxtaposées telles que maisons en rangée, en chaîne ou
+en bande continue, comprenant au minimum quatre unités.
+Art. 44
+
+Maisons-terrasses
+
+Sont considérées comme maisons en terrasses des habitations
+superposées mais décalées les unes par rapport aux autres selon un
+angle parallèle (ou proche) de celui de la pente du terrain naturel, ce
+décalage permettant de doter chaque niveau d'une terrasse ouverte
+aménagée sur la dalle qui couvre le niveau immédiatement inférieur.
+Art. 45
+
+Habitations
+collectives (habitat
+collectif)
+
+Sont considérées comme habitations collectives les autres constructions
+comportant plus de trois logements.
+
+Section 5: Hauteur des bâtiments (art. 59, al. 2, let. b LCAT)
+Art. 46
+Principes
+
+1
+
+La hauteur des bâtiments est déterminée dans les plans d'affectation
+par la hauteur de corniche, le nombre de niveaux ou la hauteur au faîte.
+2De plus, les plans de quartier et les plans spéciaux peuvent prévoir une
+
+cote d'altitude maximum.
+3Les hauteurs de corniche et au faîte se mesurent par rapport au terrain
+
+naturel. Le terrain aménagé est considéré comme naturel aux conditions
+fixées à l'article 12.
+Art. 47
+Hauteur moyenne
+
+34
+
+1La
+
+hauteur de corniche est une hauteur moyenne qui se mesure aux
+angles du bâtiment.
+
+701.02
+2La hauteur au faîte correspond à la moyenne des hauteurs mesurées
+
+selon la définition de l'article 50.
+3Si la construction comporte deux ou plusieurs corps contigus nettement
+
+distincts, la hauteur moyenne sera calculée pour chaque élément.
+Art. 48
+Hauteur de
+corniche
+a) toiture en pente
+
+1La hauteur de corniche se mesure à l'intersection du plan du rampant de
+
+la toiture avec le plan de la façade considérée.
+2Dans
+
+les cas de toits à la mansarde et de retrait, on prendra
+l'intersection des combles supérieurs avec la façade.
+
+Art. 49
+a) toitures plates
+
+1Pour
+
+les bâtiments à toiture plate, la hauteur est celle de la dalle de
+couverture même si les gabarits s'attachent aux parapets.
+2Il
+
+en est de même si les attiques sont admis par la réglementation
+communale.
+
+35
+
+701.02
+Art. 50
+Hauteur au faîte
+
+Sauf cas particuliers, la hauteur au faîte se mesure à l'intersection de la
+ligne du faîte avec le plan de la façade considérée.
+Exemples de cas particuliers
+
+Section 6: Longueur des bâtiments (art. 59, al. 2, let. b LCAT)
+Art. 51
+Longueur
+
+1La longueur est la dimension la plus grande du quadrilatère dans lequel
+
+s'inscrit la construction.
+2La longueur maximale est L.
+
+Section 7: Niveaux (art. 59, al. 2, let. c LCAT)
+Art. 52
+Niveaux
+
+1Les
+
+niveaux prescrits par les plans d'affectation sont les niveaux
+apparents.
+2Par niveaux apparents, il faut entendre un niveau visible de l'extérieur,
+
+les niveaux étant comptés sur chaque façade.
+
+36
 
 701.02
 TABLE DES MATIERES
@@ -1382,21 +2370,47 @@ Inscription au registre foncier ................................................
 9
 10
 
+CHAPITRE 2A
+Notions et méthodes de mesure
+Section 1: En général
+Principe ..................................................................................................
+Section 2: Constructions et éléments de bâtiment
+
+10a
+
+Bâtiment, petite construction, annexe ....................................................
+Petite construction .................................................................................
+Annexe ...................................................................................................
+Construction souterraine ........................................................................
+Construction partiellement souterraine ...................................................
+Plan de façade, pied de façade ..............................................................
+Projection du pied de façade ..................................................................
+Saillies ...................................................................................................
+Retraits ..................................................................................................
+
+10b
+10c
+10d
+10e
+10f
+10g
+10g
+10h
+10i
+
 CHAPITRE 3
 Contenu des plans d'affectation
-Section 1: Degré d'utilisation des terrains (art. 59, al. 1, lettre b, et
-al. 2, lettre a, LCAT)
-Degré d'utilisation des terrains ...............................................................
-Calcul des dimensions des constructions ...............................................
-Terrain naturel ........................................................................................
-Surface constructible ..............................................................................
-Taux d'occupation du sol ........................................................................
-Densité ...................................................................................................
-Indice d'utilisation du sol ........................................................................
-Indice d'espaces verts ............................................................................
+Section 1: Mesures d'utilisation du sol (art. 59, al. 1, let. b et al. 2, let.
+a LCAT)
+Mesures d'utilisation du sol ....................................................................
+Terrain de référence ...............................................................................
+Surface de terrain déterminante (STd) ...................................................
+Indice d'occupation du sol (IOS) .............................................................
+Indice de masse (IM) ..............................................................................
+Indice brut d'utilisation du sol (IBUS) ......................................................
+Indice de surfaces vertes (IVer) .............................................................
 
 11
-12
 12
 13
 14
@@ -1404,66 +2418,22 @@ Indice d'espaces verts .........................................................
 16
 17
 
-Section 2: Gabarits (art. 59, al. 1, lettre c, LCAT)
-Objectif ...................................................................................................
-Définition ................................................................................................
-Champ d'application ...............................................................................
-Principes ................................................................................................
-a) terrains inclinés et horizontaux ..........................................................
-b) bâtiments en ordre contigu ................................................................
-c) implantation obligatoire ......................................................................
-d) croisement de gabarits ......................................................................
-Application des gabarits .........................................................................
-a) direction générale d'application .........................................................
-b) terrains inclinés vers le sud ...............................................................
-c) terrains inclinés différemment ............................................................
-d) attache du plan ..................................................................................
-e) degrés ...............................................................................................
-f) application au haut des bâtiments .....................................................
-Règles applicables en fonction de la hauteur de corniche (gabarits
+Section 2: Distances (art. 59, al. 1, let. c LCAT)
+Objectifs/Principe ...................................................................................
 
 18
-19
-20
-21
-21
-22
-23
-24
-25
-25
-26
-27
-28
-29
-30
 
-25
-
-701.02
-légaux) en l'absence de plan d'alignement .............................................
-Règles particulières applicables aux bâtiments d'exploitation en zone
-agricole ..................................................................................................
-Règles applicables en fonction de la hauteur de corniche (gabarits
-légaux) en présence d'un plan d'alignement ..........................................
-Réserve en faveur des plans d'affectation communaux ..........................
-a) direction générale applicable .............................................................
-b) degrés ...............................................................................................
-Représentation sur les plans ..................................................................
-a) en plan ..............................................................................................
-b) en coupe ou en élévation ...................................................................
-
-31
-32
-33
-34
-34
-35
-36
-36
 37
 
-Section 3: Ordre des constructions (art. 59, al. 2, lettre b, LCAT)
+701.02
+Distances à la limite ...............................................................................
+19
+Distance entre les bâtiments ..................................................................
+20
+Alignement et périmètre d'évolution .......................................................
+21
+Abrogés ................................................................................................. 22 à 37
+Section 3: Ordre des constructions (art. 59, al. 2, let. b LCAT)
 Généralités ............................................................................................
 Ordre contigu .........................................................................................
 Ordre non contigu ..................................................................................
@@ -1475,23 +2445,17 @@ Ordre presque contigu ..........................................................
 41
 
 Section 4: Types d'habitation
-Habitations individuelles (habitat individuel) ...........................................
-Habitations individuelles groupées (habitat groupé) ...............................
-Maisons-terrasses ..................................................................................
-Habitations collectives (habitat collectif) .................................................
-
+Bâtiments d’habitation ............................................................................
 42
-43
-44
-45
-
-Section 5: Hauteur des bâtiments (art. 59, al. 2, lettre b, LCAT)
+Abrogés ................................................................................................. 43 à 45
+Section 5: Hauteur des bâtiments (art. 59, al. 2, let. c LCAT)
 Principes ................................................................................................
-Hauteur moyenne ..................................................................................
-Hauteur de corniche ...............................................................................
-a) toiture en pente .................................................................................
-b) toitures plates ....................................................................................
-Hauteur au faîte .....................................................................................
+Abrogé ...................................................................................................
+Hauteur de façade .................................................................................
+a) bâtiments à toits à pans et autres .......................................................
+b) bâtiments à toits plats ........................................................................
+Hauteur totale ........................................................................................
+Vide d’étage ...........................................................................................
 
 46
 47
@@ -1499,16 +2463,37 @@ Hauteur au faîte ..............................................................
 48
 49
 50
+50a
 
-Section 6: Longueur des bâtiments (art. 59, al. 2, lettre b, LCAT)
-Longueur ................................................................................................
+Section 6: Longueur, largeur et profondeur du bâtiment (art. 59, al. 2,
+let. c LCAT)
+Longueur et largeur du bâtiment ............................................................
+Profondeur du bâtiment...........................................................................
 
 51
+51a
 
-Section 7: Niveaux (art. 59, al. 2, lettre c, LCAT)
-Niveaux ..................................................................................................
+Section 7: Etages (art. 59, al. 2, let. c LCAT))
+Etages ...................................................................................................
+Sous-sol .................................................................................................
+Combles .................................................................................................
+Hauteur du mur des combles ..................................................................
+Attique ...................................................................................................
+Hauteur d’étage .....................................................................................
 
 52
+52a
+52b
+52c
+52d
+52e
+
+Section 7a: Aménagements de terrain
+Principe ..................................................................................................
+Talus, murs de soutènement et remblais ................................................
+
+52f
+52g
 
 CHAPITRE 4
 Constructions et installations hors de la zone d'urbanisation
@@ -1530,19 +2515,17 @@ Section 1: Plans d'alignement communaux
 Procédure ..............................................................................................
 Convention de précarité .........................................................................
 
+38
+
 58
 59
 
+701.02
 Section 2: Plans d'alignement cantonaux
 Procédure ..............................................................................................
-
-26
-
-60
-
-701.02
 Convention de précarité .........................................................................
 
+60
 61
 
 CHAPITRE 6
@@ -1570,10 +2553,12 @@ Plans de quartier
 Répartition des frais d'élaboration des plans de quartier ........................
 Exigibilité ................................................................................................
 Intérêt moratoire .....................................................................................
+Concours de projet .................................................................................
 
 66
 67
 67
+67a
 
 CHAPITRE 10
 Equipement, contributions et taxes
@@ -1615,9 +2600,6 @@ b) quant à l'emprunt ..........................................................
 Fin de l'aide ............................................................................................
 Gestion ..................................................................................................
 Subventionnement des mesures d'aménagement communales .............
-a) plan directeur .....................................................................................
-b) plans d'aménagement ........................................................................
-c) procédure ..........................................................................................
 
 72
 72a
@@ -1630,13 +2612,17 @@ c) procédure ..................................................................
 75
 76
 77
+39
+
+701.02
+a) plan directeur .....................................................................................
+b) plans d'aménagement ........................................................................
+c) procédure ..........................................................................................
+
 77
 77a
 78
 
-27
-
-701.02
 d) modalités de versement de la subvention ...........................................
 
 78a
@@ -1657,7 +2643,7 @@ Dispositions transitoires ......................................................
 Disposition abrogée ...............................................................................
 Entrée en vigueur ...................................................................................
 
-28
+40
 
 79
 80
