@@ -4,8 +4,8 @@ sr: "531.215.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1007_1007_1007"
 title: "Ordinanza del 6 luglio 1983 concernente la costituzione di scorte obbligatorie di carburanti e combustibili liquidi"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1007_1007_1007/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1007_1007_1007-20130101-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1007_1007_1007/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1007_1007_1007-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ obbligatorie di carburanti e combustibili liquidi
 
 531.215.41
 
-del 6 luglio 1983 (Stato 1° gennaio 2013)
+del 6 luglio 1983 (Stato 1° gennaio 2017)
 
 Il Consiglio federale svizzero,
 visti gli articoli 8, 27, 52 e 55 della legge dell’8 ottobre 19821
@@ -23,6 +23,7 @@ sull’approvvigionamento del Paese (LAP);
 visti gli articoli 42 capoverso 3 e 71 capoverso 1 della legge federale del 1° ottobre 19252
 sulle dogane (LD),
 ordina:
+
 Art. 1
 
 Principio
@@ -39,6 +40,7 @@ Voce di tariffa3
 3010
 4010
 5010
+
 9110
 9910
 ex
@@ -48,11 +50,8 @@ ex
 5090
 
 ex
-ex
 
 9190
-9990
-2709.
 
 Designazione della merce
 
@@ -64,19 +63,19 @@ quali i costituenti aromatici predominano in peso rispetto ai costituenti non ar
 – – toluolo
 – – xilolo
 – – naftalene
-– – altre miscele d’idrocarburi aromatici nei quali 65 per cento
-o più del loro volume (comprese le perdite) distilla a 250° C,
-secondo il metodo ASTM D 86
+– – altre miscele d’idrocarburi aromatici nei quali 65 per cento o
+più del loro volume (comprese le perdite) distilla a 250 °C,
+secondo il metodo ISO 3405 (equivalente al metodo ASTM
+D 86)
 – – oli di creosoto
 – – altri
 – per il riscaldamento:
 – – naftalene
-– – altre miscele d’idrocarburi aromatici nei quali 65 per cento
-o più del loro volume (comprese le perdite) distilla a 250° C,
-secondo il metodo ASTM D 86
+– – altre miscele d’idrocarburi aromatici nei quali 65 per cento o
+più del loro volume (comprese le perdite) distilla a 250 °C,
+secondo il metodo ISO 3405 (equivalente al metodo ASTM
+D 86)
 – – oli di creosoto
-– – altri
-Oli greggi di petrolio o di minerali bituminosi:
 
 RU 1983 1007
 1
@@ -93,6 +92,10 @@ RS 632.10, allegato
 1
 
 531.215.41
+ex
+
+9990
+2709.
 
 Voce di tariffa
 
@@ -129,14 +132,13 @@ ex
 2010
 3010
 4110
-4210
-4310
-4410
 
 2
 
-Difesa economica
+Approvvigionamento economico
 
+– – altri
+Oli greggi di petrolio o di minerali bituminosi:
 Designazione della merce
 
 – destinati a essere utilizzati come carburante
@@ -191,14 +193,14 @@ Idrocarburi ciclici:
 – – benzolo
 – – toluolo
 – – o-xilene
-– – m-xilene
-– – p-xilene
-– – miscele di isomeri dello xilene
 
-Costituzione di scorte obbligatorie di carburanti e combustibili liquidi
+Costituzione di scorte obbligatorie di carburanti e combustibili liquidi. O
 
 Voce di tariffa
 
+4210
+4310
+4410
 6010
 7010
 2902. 9010
@@ -236,12 +238,13 @@ ex
 0010
 3824.
 
-9030
-
 531.215.41
 
 Designazione della merce
 
+– – m-xilene
+– – p-xilene
+– – miscele di isomeri dello xilene
 – – etilbenzene
 – – cumene
 – – altri
@@ -290,11 +293,9 @@ altrove: preparazioni per togliere pitture e vernici:
 Alchilbenzeni in miscele e alchilnaftaleni in miscele, diversi da
 quelli delle voci 2707 o 2902:
 – destinati a essere utilizzati come carburante
-Leganti preparati per forme o per anime da fonderia; prodotti
-chimici e preparazioni delle industrie chimiche o delle industrie
-connesse (comprese quelle costituite da miscele di prodotti
-naturali), non nominati né compresi altrove:
-– prodotti destinati a essere utilizzati come carburante.
+Leganti preparati per forme o per anime da fonderia; prodotti chimici e preparazioni delle industrie chimiche o delle
+industrie connesse (comprese quelle costituite da miscele di
+prodotti naturali), non nominati né compresi altrove:
 
 3
 
@@ -302,19 +303,24 @@ naturali), non nominati né compresi altrove:
 
 Voce di tariffa
 
-3826.
-0010
-0090
-
-Difesa economica
+Approvvigionamento economico
 
 Designazione della merce
+
+9920
+
+– prodotti destinati a essere utilizzati come carburante.
+
+0010
+0090
 
 Biodiesel e sue miscele, non contenenti oli di petrolio né minerali
 bituminosi o contenenti, in peso, meno del 70 %:
 – destinati a essere utilizzati come carburante
 – altri
 .4
+
+3826.
 
 2 La Centrale svizzera per l’importazione di carburanti e di combustibili liquidi
 
@@ -352,9 +358,6 @@ Revoca e rifiuto di permessi individuali o di licenze generali
 
 L’Ufficio federale può, di moto proprio o su proposta della CARBURA, revocare o
 rifiutare permessi individuali o licenze generali qualora l’importatore violi o non
-adempia le condizioni connesse concernenti la costituzione di scorte obbligatorie o
-gli impegni assunti in connessione con l’esenzione dall’obbligo di costituire le
-scorte.
 4
 
 5
@@ -364,19 +367,23 @@ scorte.
 
 Nuovo testo giusta il n. I dell’O del 30 nov. 1987 (RU 1987 2338). Aggiornato dall’art. 3
 n. 5 dell’O del 25 ott. 1995 (RU 1995 4932), dal n. 6 dell’all. all’O del 3 lug. 2001
-(RU 2001 2091), dal n. II 4 dell’all. 4 all’O del 28 giu. 2006 (RU 2006 2995) e dal n. 5
-dell’all. 3 all’O del 22 giu. 2011 concernente la modifica della tariffa doganale, in vigore
-dal 1° gen. 2012 (RU 2011 3331).
+(RU 2001 2091), dal n. II 4 dell’all. 4 all’O del 28 giu. 2006 (RU 2006 2995), dal n. 5
+dell’all. 3 all’O del 22 giu. 2011 concernente la modifica della tariffa doganale (RU 2011
+3331) e dal n. 3 dell’all. 3 all’O del 10 giu. 2016 concernente la modifica della tariffa
+doganale, in vigore dal 1° gen. 2017 (RU 2016 2445).
 Abrogato dal n. I dell’O del 30 nov. 1987, con effetto dal 1° gen. 1988 (RU 1987 2338).
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto
 dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 
-Costituzione di scorte obbligatorie di carburanti e combustibili liquidi
-
-Art. 5
+Costituzione di scorte obbligatorie di carburanti e combustibili liquidi. O
 
 531.215.41
+
+adempia le condizioni connesse concernenti la costituzione di scorte obbligatorie o
+gli impegni assunti in connessione con l’esenzione dall’obbligo di costituire le
+scorte.
+Art. 5
 
 Volume e qualità delle scorte obbligatorie
 
@@ -442,4 +449,4 @@ minerali, con effetto dal 1° gen. 1997 (RU 1996 3393).
 
 6
 
-Difesa economica
+Approvvigionamento economico
