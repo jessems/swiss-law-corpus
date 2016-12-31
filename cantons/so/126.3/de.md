@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "126.3"
 title: "Gesamtarbeitsvertrag"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/78015/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/78019/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15653"
 format: "pdf"
 ---
 
 126.3
 Gesamtarbeitsvertrag (GAV)
-vom 25. Oktober 2004 (Stand 1. Juli 2016)
+vom 25. Oktober 2004 (Stand 1. Januar 2017)
 
 zwischen dem Kanton Solothurn
 vertreten durch den Regierungsrat
@@ -1771,7 +1771,7 @@ Titel Fassung vom 6. Dezember 2005.
 § 128. Grundlohn und Einreihungsplan
 Den jährlichen Grundlohn und den Einreihungsplan regelt § 239 GAV
 (Grundlohn und Einreihungsplan).
-§ 128bis.1) Einreihung von Funktionen im allgemeinen
+§ 128bis.1) Einreihung von Funktionen im Allgemeinen
 Die Einreihung einer Funktion wird bestimmt nach der vorausgesetzten
 Ausbildung und Erfahrung sowie den mit der Funktion verbundenen geistigen Anforderungen, der Führungs- und Sachverantwortung, den psychischen und physischen Anforderungen und Belastungen, der Beanspruchung der Sinnesorgane und den besonderen Arbeitsbedingungen, denen
 der oder die Arbeitnehmende ausgesetzt ist.
@@ -1816,8 +1816,9 @@ Verantwortung übernommen wird.
 126.3
 § 133. Erfahrungszuschlag
 1
-Der Erfahrungszuschlag beträgt höchstens 50% des Grundlohns der jeweiligen Lohnklasse. Er wird in zehn Jahresstufen zu 3,5% und in sechs
-Jahresstufen zu 2,5% des im Einzelfall massgebenden Grundlohnes aufgeteilt. Erhöhungen des Erfahrungszuschlages sind jeweils ab 1. Januar wirksam.
+Der Erfahrungszuschlag beträgt höchstens 50% des Grundlohnes der
+jeweiligen Lohnklasse. Er wird in zehn Jahresstufen zu 3,5%, in 2 Jahresstufen zu 2,5% und in 8 Jahresstufen zu 1,25% des im Einzelfall massgebenden Grundlohnes aufgeteilt. Erhöhungen des Erfahrungszuschlages
+sind jeweils ab 1. Januar wirksam.1)
 2
 Der jährliche Erfahrungszuschlag wird ausgerichtet, wenn die Leistungen
 eines Arbeitnehmenden mindestens als genügend bewertet werden.
@@ -1834,7 +1835,7 @@ Lohnsumme zur Verfügung.
 Beim oberen Kader gemäss § 43bis beträgt der individuell mögliche Leistungsbonus höchstens 10% der im Einzelfall massgebenden Summe von
 Grundlohn, Erfahrungszuschlag und 13. Monatslohn. Zur Ausrichtung des
 Leistungsbonus stehen höchstens 5% der Lohnsumme, die sich aus der
-Gesamtheit der individuellen Löhne des oberen Kaders ergibt, zur Verfügung.1)
+Gesamtheit der individuellen Löhne des oberen Kaders ergibt, zur Verfügung.2)
 2
 Der Leistungsbonus wird jährlich in Anlehnung an die individuelle Mitarbeiter- und Mitarbeiterinnenbeurteilung (§ 198 ff. GAV) festgesetzt.
 3
@@ -1867,9 +1868,13 @@ und dem Erfahrungszuschlag ausgerichtet.
 1
 
 )
+)
+
+2
 
 38
 
+§ 133 Absatz 1 Fassung vom 24. Oktober 2016.
 § 134 Absatz 1bis Fassung vom 8. Mai 2012.
 
 126.3
@@ -4273,8 +4278,9 @@ Der Grundlohn für soziales und medizinisches Personal beträgt für Mitarbeiten
 wird der Grundlohn gemäss § 239 GAV festgelegt.
 § 244.3) Erfahrungsanstiege für soziales und medizinisches Personal
 Die ersten 10 Erfahrungsanstiege für soziales und medizinisches Personal
-mit Stellenantritt vor dem 1. Januar 2016 betragen 3%, die weiteren Erfahrungsanstiege je 2.5%. Für Mitarbeitende mit Stellenantritt ab dem
-1. Januar 2016 gilt der Erfahrungszuschlag nach § 133 GAV.
+mit Stellenantritt vor dem 1. Januar 2016 betragen 3%, die nächsten zwei
+Erfahrungsanstiege 2,5% und die weiteren Erfahrungsanstiege 1,25%. Für
+Mitarbeitende mit Stellenantritt ab dem 1. Januar 2016 gilt der Erfahrungszuschlag nach § 133 GAV.
 
 1
 
@@ -4291,1243 +4297,307 @@ mit Stellenantritt vor dem 1. Januar 2016 betragen 3%, die weiteren Erfahrungsan
 
 § 242 Sachüberschrift Fassung vom 26. Juni 2012.
 § 243 Fassung vom 11. August 2015.
-§ 244 Fassung vom 11. August 2015.
-
-77
-
-AHV-Ersatzrente (§ 203 ff. GAV)
-
-E2
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-95.7%
-
-89.8%
-
-83.6%
-
-77.1%
-
-70.4%
-
-63.4%
-
-56.1%
-
-48.5%
-
-45%
-
-45%
-
-45%
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-11
-
-12
-
-13
-
-14
-
-15
-
-16
-
-17
-
-18
-
-19
-
-20
-
-21
-
-22
-
-23
-
-24
-
-25
-
-26
-
-27
-
-28
-
-29
-
-30
-
-31
-
-45%
-
-45%
-
-45%
-
-45%
-
-50.6%
-
-58.1%
-
-65.3%
-
-72.3%
-
-79.0%
-
-85.4%
-
-91.5%
-
-97.4%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-52.8%
-
-60.3%
-
-67.5%
-
-74.4%
-
-81.0%
-
-87.4%
-
-93.5%
-
-99.3%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-E3
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-47.5%
-
-55.3%
-
-62.7%
-
-69.9%
-
-76.7%
-
-83.3%
-
-89.5%
-
-95.5%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-E4
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-50.2%
-
-57.9%
-
-65.3%
-
-72.3%
-
-79.1%
-
-85.6%
-
-91.8%
-
-97.7%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-E5
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45.2%
-
-53.1%
-
-60.7%
-
-68.0%
-
-75.0%
-
-81.6%
-
-88.0%
-
-94.1%
-
-99.9%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-E6
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-48.3%
-
-56.1%
-
-63.6%
-
-70.8%
-
-77.7%
-
-84.3%
-
-90.5%
-
-96.5%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-E7
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-51.6%
-
-59.3%
-
-66.7%
-
-73.8%
-
-80.5%
-
-87.0%
-
-93.1%
-
-98.9%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-E8
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-47.0%
-
-54.9%
-
-62.5%
-
-69.8%
-
-76.7%
-
-83.4%
-
-89.7%
-
-95.7%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-E9
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-50.6%
-
-58.4%
-
-65.9%
-
-73.0%
-
-79.8%
-
-86.3%
-
-92.5%
-
-98.3%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-46.2%
-
-54.2%
-
-61.9%
-
-69.2%
-
-76.2%
-
-82.9%
-
-89.2%
-
-95.2%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-51.3%
-
-59.1%
-
-66.6%
-
-73.7%
-
-80.5%
-
-86.9%
-
-93.0%
-
-98.8%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-E11
-
-E10
-
-100%
-
-E1
-
-E0
-
-100%
-
-Anstieg 2,5%
-
-Anstieg 3,5%
-
-Erfahrungsstufen
+§ 244 Fassung vom 24. Oktober 2016.
 
 1
 
-LK
+)
 
-45%
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
 
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-48.3%
-
-56.3%
-
-63.9%
-
-71.1%
-
-78.0%
-
-84.6%
-
-90.8%
-
-96.7%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
+Anstieg 3,5%
+Anstieg 2,5%
+Anstieg 1,25%
+E0
+E1
+E2
+E3
+E4
+E5
+E6
+E7
+E8
+E9
+E10
+E11
 E12
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45.4%
-
-53.5%
-
-61.2%
-
-68.6%
-
-75.6%
-
-82.3%
-
-88.6%
-
-94.6%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
 E13
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-50.6%
-
-58.5%
-
-66.0%
-
-73.2%
-
-80.0%
-
-86.4%
-
-92.6%
-
-98.3%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
 E14
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-47.8%
-
-55.8%
-
-63.5%
-
-70.7%
-
-77.7%
-
-84.2%
-
-90.5%
-
-96.3%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
 E15
+E16
+E17
+E18
+E19
+E20
+100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100%
+100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100%
+100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100%
+100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100%
+100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100%
+100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100%
+100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100%
+100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100%
+100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100%
+100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100%
+100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100%
+100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100%
+100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 99.3% 98.3% 97.3% 96.3% 95.3% 94.3%
+100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 98.8% 96.7% 95.7% 94.6% 93.6% 92.6% 91.5% 90.5% 89.4% 88.4%
+100% 100% 100% 100% 100% 100% 100% 100% 100% 98.3% 95.2% 93.0% 90.8% 89.7% 88.6% 87.5% 86.4% 85.3% 84.2% 83.1% 82.0%
+100% 100% 100% 100% 100% 100% 100% 98.9% 95.7% 92.5% 89.2% 86.9% 84.6% 83.4% 82.3% 81.1% 80.0% 78.8% 77.7% 76.5% 75.3%
+100% 100% 100% 100% 100% 99.9% 96.5% 93.1% 89.7% 86.3% 82.9% 80.5% 78.0% 76.8% 75.6% 74.4% 73.2% 72.0% 70.7% 69.5% 68.3%
+100% 100% 100% 100% 97.7% 94.1% 90.5% 87.0% 83.4% 79.8% 76.2% 73.7% 71.1% 69.8% 68.6% 67.3% 66.0% 64.7% 63.5% 62.2% 60.9%
+100% 100% 99.3% 95.5% 91.8% 88.0% 84.3% 80.5% 76.7% 73.0% 69.2% 66.6% 63.9% 62.5% 61.2% 59.8% 58.5% 57.2% 55.8% 54.5% 53.1%
+100% 97.4% 93.5% 89.5% 85.6% 81.6% 77.7% 73.8% 69.8% 65.9% 61.9% 59.1% 56.3% 54.9% 53.5% 52.0% 50.6% 49.2% 47.8% 46.4%
+45%
+95.7% 91.5% 87.4% 83.3% 79.1% 75.0% 70.8% 66.7% 62.5% 58.4% 54.2% 51.3% 48.3% 46.8% 45.4% 45.0% 45.0% 45.0% 45.0% 45.0%
+45%
+89.8% 85.4% 81.0% 76.7% 72.3% 68.0% 63.6% 59.3% 54.9% 50.6% 46.2% 45.0% 45.0% 45.0% 45.0% 45.0% 45.0% 45.0% 45.0% 45.0%
+45%
+83.6% 79.0% 74.4% 69.9% 65.3% 60.7% 56.1% 51.6% 47.0%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+77.1% 72.3% 67.5% 62.7% 57.9% 53.1% 48.3%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+70.4% 65.3% 60.3% 55.3% 50.2% 45.2%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+63.4% 58.1% 52.8% 47.5%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+56.1% 50.6%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+48.5%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
+45%
 
-§ 245.
-Berechnung der AHV-Ersatzrente
-Die AHV-Ersatzrente berechnet sich wie folgt: Jahresbruttolohn inkl. 13. Monatslohn und inkl. Teuerungszulagen ohne Leistungsbonus.
+LK Erfahrungsstufen
 
-NB AT ANHANG 2
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+
+LK
 
 126.3
 
-45%
+NB AT Anhang 2 AHV-Ersatzrente (§ 203 ff. GAV)
 
-45%
+§245.
+Berechnung der AHV-Ersatzrente1)
+Die AHV-Ersatzrente berechnet sich wie folgt: Jahresbruttolohn inkl. 13 Monatslohn und unkl. Teuerungszulagen ohne Leistungsbonus.
 
-45%
+§ 245 Fassung vom 24. Oktober 2016.
 
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-45%
-
-53.1%
-
-60.9%
-
-68.3%
-
-75.3%
-
-82.0%
-
-88.4%
-
-94.3%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-100%
-
-E16
-
-31
-
-30
-
-29
-
-28
-
-27
-
-26
-
-25
-
-24
-
-23
-
-22
-
-21
-
-20
-
-19
-
-18
-
-17
-
-16
-
-15
-
-14
-
-13
-
-12
-
-11
-
-10
-
-9
-
-8
-
-7
-
-6
-
-5
-
-4
-
-3
-
-2
-
-1
-
-1
-
-LK
+77
 
 126.3
 Normative Bestimmungen,
@@ -5554,11 +4624,12 @@ a. Arbeitszeit der Assistenz- und Oberärztinnen und -ärzte
 § 249. Sollarbeitszeit
 1
 Die Sollarbeitszeit der Assistenz- und Oberärztinnen und -ärzte wird innerhalb eines Rahmens von 42 bis 50 Wochenstunden festgelegt.
-2
-Der Klinikchef oder die Klinikchefin legt innerhalb des Rahmens von Absatz 1 gemäss den Bedürfnissen der Klinik die Sollarbeitszeit der dort beschäftigten Assistenz- und Oberärztinnen und -ärzte fest. Bei der Festle78
+78
 
 126.3
-gung sind auch die Zeiten für Weiter- und Fortbildung sowie für Supervision zu berücksichtigen.
+2
+
+Der Klinikchef oder die Klinikchefin legt innerhalb des Rahmens von Absatz 1 gemäss den Bedürfnissen der Klinik die Sollarbeitszeit der dort beschäftigten Assistenz- und Oberärztinnen und -ärzte fest. Bei der Festlegung sind auch die Zeiten für Weiter- und Fortbildung sowie für Supervision zu berücksichtigen.
 3
 Es werden folgende Sollarbeitszeiten empfohlen:
 a) für Betriebe mit 24-Stunden-Notfalldienst: 48 Wochenstunden;
@@ -5597,7 +4668,6 @@ leisten gewesen wären.
 Der Wert einer Mehr- oder Minderstunde berechnet sich auf der Basis
 einer 42-Stundenwoche; massgebend ist der am Stichtag bzw. am Ende des
 Anstellungsverhältnisses geltende Bruttolohn.
-
 79
 
 126.3
@@ -5652,14 +4722,14 @@ werden in die Lohnklasse 20 der Lohntabelle für soziale und medizinische
 126.3
 Funktionen eingereiht. Für Assistenzärztinnen und –ärzte mit Stellenantritt ab dem 1. Januar 2016 wird der Grundlohn gemäss § 239 GAV festgelegt.
 2
-Die ersten vier jährlichen Erfahrungsanstiege sind bei den Assistenzärztinnen und –ärzten doppelte (E0, E2, E4, E6, E8; danach E9, E10 usw. bis
-E16).
-§ 256.1) Einstiegslohn der Oberärztinnen und -ärzte mit FMH-Titel
+Die ersten vier jährlichen Erfahrungsanstiege sind bei den Assistenzärztinnen und -ärzten doppelte (E0, E2, E4, E6, E8; danach E9, E10 usw. bis
+E20).1)
+§ 256.2) Einstiegslohn der Oberärztinnen und -ärzte mit FMH-Titel
 Oberärztinnen und –ärzte mit FMH-Titel mit Stellenantritt vor dem 1. Januar 2016 werden im 1. Erfahrungsjahr in die Erfahrungsstufe 2 der LK 28
 der Besoldungstabelle für soziale und medizinische Funktionen eingereiht.
 Für Oberärztinnen und –ärzte mit FMH-Titel mit Stellenantritt ab dem
 1. Januar 2016 wird der Grundlohn gemäss § 239 GAV festgelegt. Die Einreihung im 1. Erfahrungsjahr erfolgt in der Erfahrungsstufe 2 der LK 28.
-§ 256bis.2) Einstiegslohn der Assistenz- und Oberärztinnen und -ärzte
+§ 256bis.3) Einstiegslohn der Assistenz- und Oberärztinnen und -ärzte
 Die Dienstjahre der Assistenz- und Oberärztinnen und -ärzte in der gleichen Funktion in anderen Anstalten werden bei der Festsetzung des Einstieglohnes in der Regel voll angerechnet.
 § 257. Honoraranspruch bei Vertretung von Chefärzten
 Behandelt ein Oberarzt in Vertretung des Chefarztes einen Patienten der
@@ -5681,7 +4751,7 @@ Befristet angestellten Assistenz- und Oberärztinnen und –ärzten wird der
 Leistungsbonus in Anlehnung an die Mitarbeitendenbeurteilung festgesetzt und pro rata temporis ausbezahlt. Massgebend als Bemessungsperiode ist die effektive Anstellungsdauer bis zum Ende der jeweiligen Mitarbeitendenbeurteilungsperiode bzw. bis zum Austrittstermin. Umfasst die
 Anstellungsdauer weniger als sechs Monate, kann ein Leistungsbonus nur
 ausgerichtet werden, wenn die Ärztin oder der Arzt Sonderleistungen
-erbracht hat.3)
+erbracht hat.4)
 2
 Befristet angestellten Assistenz- und Oberärztinnen und -ärzten wird der
 Erfahrungszuschlag nicht auf den 1. Januar, sondern jeweils nach 12monatiger Anstellungsdauer, auf den 1. des darauffolgenden Monats gewährt.
@@ -5690,10 +4760,12 @@ Erfahrungszuschlag nicht auf den 1. Januar, sondern jeweils nach 12monatiger Ans
 )
 )
 )
-
-2
 3
+)
+2
+2
 
+§ 255 Absatz 2 Fassung vom 24. Oktober 2016.
 § 256 Fassung vom 11. August 2015.
 § 256bis eingefügt am 8. Juni 2010.
 § 258 Absatz 1 Fassung vom 8. Mai 2012.
@@ -8995,6 +8067,7 @@ Bst. d);
 - 12. Januar 2016 am 1. Januar 2016;
 - 9. Mai 2016 am 1. Juni 2016;
 - 17. Mai 2016 am 1. Juli 2016;
-- 7. Juni 2016 am 1. Juli 2016.
+- 7. Juni 2016 am 1. Juli 2016;
+- 24. Oktober 2016 am 1. Januar 2017.
 
 151
