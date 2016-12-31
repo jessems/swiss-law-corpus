@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "631.131"
 title: "Verordnung FIND über den Bezug der Steuerforderungen"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/27278/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/27282/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5892"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ Vergütungszins auf den Akontozahlungen
 1
 
 Der Zinssatz des Vergütungszinses, der für die im Voraus bezahlten
-Akontozahlungen gutgeschrieben wird, beträgt 0,2 %.
+Akontozahlungen gutgeschrieben wird, beträgt 0,1 %.
 2 Für die Akontozahlungen werden die Zinssätze ab den Daten der mittleren
 Verfalltage angewandt.
 3 Fällt der mittlere Verfalltag der Akontozahlungen auf ein Datum nach
