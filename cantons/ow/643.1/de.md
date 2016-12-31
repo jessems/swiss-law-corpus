@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "643.1"
 title: "Allgemeines Gebührengesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/643.1/versions/565/show_as_json"
+version: "2017-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/643.1/versions/1727/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13564"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Allgemeines Gebührengesetz
 
-vom 21.04.2005 (Stand 01.01.2011)
+(AGG)
+
+vom 21.04.2005 (Stand 01.01.2017)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -122,6 +124,8 @@ beschliesst:
 
 <sup>4</sup> Werden Gebühren und Auslagen nach der zweiten Mahnung nicht bezahlt, so erfolgt die Betreibung der säumigen gebührenpflichtigen Person.
 
+<sup>5</sup> Für die Einleitung eines Betreibungsverfahrens kann eine Gebühr erhoben werden. \*
+
 ###### Art. 18 Verzugszins
 
 <sup>1</sup> Ab Zustellung der ersten Mahnung sind Gebühren und Auslagen zu verzinsen. Wird ein beschwerdefähiger Entscheid verlangt, eine Einsprache oder eine Beschwerde eingelegt, so hemmt dies den Zinsenlauf nicht.
@@ -192,7 +196,8 @@ Ursprüngliche Fundstelle: OGS 2005, 29
 
 geändert durch
 
-- das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 33 Ziff. I. 12., OGS 2010, 41)
+- das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 33 Ziff. I. 12., OGS 2010, 41),
+- das Gesetz über das Konsolidierungs- und Aufgabenüberprüfungspaket vom 19. Mai 2016 (OGS 2016, 35), Botschaft und Vorlage des Regierungsrats vom 15. Dezember 2015, Kantonsratssitzungen vom 14. April und 19. Mai 2016 (22.15.07), in Kraft seit 1. Januar 2017 (OGS 2016, 35 und 44)
 
 OGS 2005, 29
 
@@ -202,12 +207,14 @@ OGS 2005, 29
 |---|---|---|---|---|
 | 21.04.2005 | 01.07.2005 | Erlass | Erstfassung | OGS 2005, 29 |
 | 21.05.2010 | 01.01.2011 | Art. 21 | totalrevidiert | OGS 2010, 33 |
+| 19.05.2016 | 01.01.2017 | Art. 17 Abs. 5 | eingefügt | OGS 2016, 35 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.04.2005 | 01.07.2005 | Erstfassung | OGS 2005, 29 |
+| Art. 17 Abs. 5 | 19.05.2016 | 01.01.2017 | eingefügt | OGS 2016, 35 |
 | Art. 21 | 21.05.2010 | 01.01.2011 | totalrevidiert | OGS 2010, 33 |
 
 [^1]: GDB 101.0
