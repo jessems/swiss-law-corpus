@@ -5,457 +5,226 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/408"
 title: "Ordonnance du 18 juin 2010 sur la communication électronique dans le cadre de procédures administratives (OCEl-PA)"
 short: "OCEl-PA"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/408/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-408-20160101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/408/20170101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-408-20170101-fr-xml-1.xml"
+format: "akn"
 ---
 
-Ordonnance
-sur la communication électronique
-dans le cadre de procédures administratives
-
 172.021.2
 
-(OCEl-PA)1
-du 18 juin 2010 (Etat le 1er janvier 2016)
+Ordonnance<br>sur la communication électronique dans le cadre de procédures administratives
+
+(OCEl-PA)**[^1]**
+
+du 18 juin 2010 (Etat le 1<sup>er</sup> janvier 2017)
 
 Le Conseil fédéral suisse,
-vu les art. 11b, al. 2, 21a, al. 1, et 34, al. 1bis, de la loi fédérale du 20 décembre 1968
-sur la procédure administrative (PA)2,
-vu la disposition finale de la modification du 17 juin 2005 de la PA3,
+
+vu les art. 11*b*, al. 2, 21*a*, al. 4, et 34, al. 1<sup>bis</sup>, de la loi fédérale du 20 décembre 1968 sur la procédure administrative (PA)[^2],[^3]
+
 arrête:
 
-Section 1
+# Section 1 Dispositions générales
 
-Dispositions générales
+###### Art. 1 Objet et champ d’application
 
-Art. 1
+<sup>1</sup> La présente ordonnance règle les modalités de la communication par voie électronique entre une partie et l’autorité administrative fédérale (autorité) dans le cadre de procédures régies par la PA.
 
-Objet et champ d’application
+<sup>2</sup>
 
-1 La présente ordonnance règle les modalités de la communication par voie électro-
+Elle s’applique à la communication:
 
-nique entre une partie et l’autorité administrative fédérale (autorité) dans le cadre de
-procédures régies par la PA.
-2 Elle s’applique à la communication:
+- a. des écrits d’une partie relatifs à l’adoption d’une décision au sens de l’art. 5 PA;
+- b. de décisions au sens de l’art. 5 PA.
 
-a.
+###### Art. 2 Plateformes reconnues de messagerie sécurisée
 
-des écrits d’une partie relatifs à l’adoption d’une décision au sens de l’art. 5
-PA;
+Par plateformes reconnues de messagerie sécurisée (plateformes) on entend celles qui le sont conformément à l’art. 3 de l’ordonnance du 18 juin 2010 sur la communication électronique dans le cadre de procédures civiles et pénales et de procédures en matière de poursuite pour dettes et de faillite[^4].
 
-b.
+# Section 2 Communication d’écrits à une autorité
 
-de décisions au sens de l’art. 5 PA.
+###### Art. 3 Admissibilité de la communication électronique
 
-Art. 2
+<sup>1</sup> Les écrits peuvent être communiqués par voie électronique à toute autorité.
 
-Plateformes reconnues de messagerie sécurisée
+<sup>2</sup> und <sup>3</sup> …[^5]
 
-Par plateformes reconnues de messagerie sécurisée (plateformes) on entend celles
-qui le sont conformément à l’art. 3 de l’ordonnance du 18 juin 2010 sur la communication électronique dans le cadre de procédures civiles et pénales et de procédures
-en matière de poursuite pour dettes et de faillite4.
+###### Art. 4 Répertoire
 
-RO 2010 3031
-1
-Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er déc. 2012
-(RO 2012 6069).
-2
-RS 172.021
-3
-RO 2006 2197
-4
-RS 272.1
+<sup>1</sup> La Chancellerie fédérale publie sur internet un répertoire des adresses des autorités.
 
-1
+<sup>2</sup>
 
-172.021.2
+Le répertoire indique pour chaque autorité:
 
-Conseil fédéral et administration fédérale
+- a. l’adresse internet;
+- b. l’adresse où les écrits peuvent être envoyés par voie électronique;
+- c. les canaux de communication autorisés par l’autorité tels qu’une plateforme reconnue, un site de saisie en ligne ou le courrier électronique ordinaire;
+- d. les formats autorisés pour la communication;
+- e. les types de documents qui doivent être transmis sur support papier en sus de leur communication par voie électronique;
+- f.[^6] l’adresse où figurent les certificats contenant les clés cryptographiques publiques qui doivent être utilisées pour chiffrer les écrits qui lui sont envoyés et pour vérifier sa signature électronique.
 
-Section 2
+<sup>3</sup> …[^7]
 
-Communication d’écrits à une autorité
+<sup>4</sup> La Chancellerie fédérale peut régler l’introduction des inscriptions dans le répertoire et leur actualisation.
 
-Art. 3
+###### Art. 5 Format
 
-Admissibilité de la communication électronique
+<sup>1</sup> Les parties communiquent leurs écrits et les pièces annexées à ceux-ci dans le format spécifié dans le répertoire pour le canal de communication utilisé.
 
-1 Les écrits peuvent être communiqués par voie électronique à toute autorité.
-2 Ils
+<sup>2</sup>
 
-peuvent être communiqués par voie électronique au Tribunal administratif
-fédéral, au Tribunal pénal fédéral ou à une autorité appartenant à l’administration
-fédérale décentralisée:
-a.
+Si un écrit ou une pièce annexe ne peut pas être consulté par l’autorité, celle-ci impartit à la partie un court délai:
 
-si cette autorité figure dans le répertoire des autorités admettant la communication électronique, et
+- a. pour réexpédier les écrits ou documents sous un format qu’elle spécifie, ou
+- b. pour lui remettre, après impression, tout ou partie des écrits et pièces annexes selon les modalités prévues à l’art. 21 PA.
 
-b.
+<sup>3</sup> Lorsque la communication ne passe pas par une plateforme reconnue, l’autorité veille à assurer de manière adéquate la protection des données personnelles pendant la communication sur les canaux qu’elle autorise. L’envoi par courrier électronique ordinaire doit être chiffré avec la clé publique de chiffrement qui est indiquée dans le répertoire.
 
-si, selon ce répertoire, la communication électronique est admise par l’autorité pour la procédure administrative concernée par les écrits.
+<sup>4</sup> Les dispositions particulières de l’Institut de la propriété intellectuelle pour les communications qui lui sont adressées sont réservées.
 
-3 L’autorité peut exclure la communication électronique des écrits dans le cadre des
+###### Art. 5a[^8] Observation des délais
 
-procédures au cours desquelles sont traitées des informations classifiées SECRET ou
-CONFIDENTIEL au sens de l’ordonnance du 4 juillet 2007 concernant la protection
-des informations5 en inscrivant une mention à cet effet dans le répertoire.
-Art. 4
+<sup>1</sup> Le moment déterminant pour l’observation d’un délai est celui où la plateforme de messagerie utilisée par les parties à la procédure délivre la quittance qui établit qu’elle a reçu l’écrit à l’attention de l’autorité (quittance de dépôt).
 
-Répertoire
+<sup>2</sup> Le Département fédéral de justice et police règle la manière de consigner dans la quittance le moment du dépôt.
 
-1 La Chancellerie fédérale publie sur internet un répertoire des adresses des autori-
+###### Art. 6[^9] Signature
 
-tés.
-2 Le répertoire indique pour chaque autorité:
+<sup>1</sup> Une signature électronique qualifiée (art. 21*a*, al. 2, PA) n’est pas requise lorsque l’identification de l’expéditeur et l’intégrité de la communication sont assurées de manière adéquate par d’autres moyens. Est réservé le cas où le droit fédéral exige qu’un document spécifique soit signé.
 
-a.
+<sup>2</sup> Si la signature électronique requise fait défaut, l’autorité peut impartir à la partie un délai pour corriger ce vice. La partie le corrige soit en réitérant l’envoi avec une signature électronique qualifiée, soit en expédiant selon les modalités prévues à l’art. 21 PA l’écrit muni de sa signature manuscrite.
 
-l’adresse internet;
+###### Art. 7[^10] Certificat
 
-b.
+Le certificat qualifié contenant la clé cryptographique publique est joint à l’envoi s’il n’est pas accessible sur la plateforme utilisée par l’autorité ni mentionné dans l’annuaire du fournisseur de services de certification reconnu (art. 12, al. 2, de la loi du 18 mars 2016 sur la signature électronique, SCSE[^11]).
 
-l’adresse où les écrits peuvent être envoyés par voie électronique;
+# Section 3 Notification de décisions
 
-c.
+###### Art. 8 Conditions d’acceptation
 
-les canaux de communication autorisés par l’autorité tels qu’une plateforme
-reconnue, un site de saisie en ligne ou le courrier électronique ordinaire;
+<sup>1</sup> L’autorité peut notifier par voie électronique une décision à une partie à condition qu’elle ait expressément accepté cette forme de communication dans la procédure en cause.
 
-d.
+<sup>2</sup> Toute personne qui est régulièrement partie à une procédure devant une autorité déterminée ou qui représente régulièrement des parties devant elle peut demander à cette autorité de lui notifier par voie électronique les décisions afférentes à une procédure donnée ou à l’ensemble des procédures.
 
-les formats autorisés pour la communication;
+<sup>2bis</sup> Toute personne peut demander à une autorité de lui notifier les factures à caractère de décision par voie électronique. Les factures à caractère de décision sont des décisions qui visent principalement à constater l’obligation de payer un certain montant et qui sont envoyées avec la facture.[^12]
 
-e.
+<sup>3</sup> L’acceptation peut être révoquée en tout temps.
 
-les types de documents qui doivent être transmis sur support papier en sus de
-leur communication par voie électronique;
+<sup>4</sup> L’acceptation et la révocation doivent être communiquées par écrit; il n’est pas nécessaire qu’elles soient signées.
 
-f.
+###### Art. 9 Modalités
 
-l’adresse où figurent les certificats qui doivent être utilisés pour chiffrer les
-écrits qui lui sont envoyés (clé publique de chiffrement) et pour vérifier sa
-signature électronique.
+<sup>1</sup> La notification passe par une plateforme reconnue.
 
-3 S’agissant des autorités appartenant à l’administration fédérale décentralisée, le
+<sup>2</sup>
 
-répertoire indique en outre si celles-ci admettent la communication électronique
-pour toutes les procédures administratives ou pour certaines d’entre elles (liste
-positive ou négative).
-4 La Chancellerie fédérale peut régler l’introduction des inscriptions dans le réper-
+L’autorité peut utiliser un autre mode de transmission s’il permet, de manière adéquate:
 
-toire et leur actualisation.
+- a. d’assurer l’identification du destinataire;
+- b. d’enregistrer de manière précise le moment de la notification, et
+- c.[^13] de protéger la communication jusqu’au destinataire de toute modification et de toute prise de connaissance par des personnes non autorisées.
 
-5
+<sup>2bis</sup>
 
-2
+Contrairement à ce que prévoit l’al. 2, let. b, le moment de la notification de factures électroniques à caractère de décision ne doit pas être enregistré. Ces factures sont notifiées par l’intermédiaire des prestataires habituels pour l’échange électronique de factures:
 
-RS 510.411
+- a. dans un système comptable du destinataire;
+- b. dans la banque électronique du destinataire.[^14]
 
-Communication électronique dans le cadre de procédures administratives. O
+<sup>3</sup> Les décisions sont transmises en format PDF/A, les pièces annexées en format PDF. Les factures électroniques à caractère de décision sont transmises en format PDF ainsi que sous forme de données structurées.[^15]
 
-Art. 5
+<sup>4</sup> Les décisions sont munies d’une signature électronique qualifiée (art. 2, let. e, SCSE[^16]).[^17]
 
-172.021.2
+<sup>5</sup>
 
-Format
+Peuvent être munies d’un cachet électronique réglementé (art. 2, let. d, SCSE):
 
-1 Les parties communiquent leurs écrits et les pièces annexées à ceux-ci dans le
+- a. les copies électroniques de décisions;
+- b. les décisions notifiées selon une procédure automatisée, qui, en raison de leur grand nombre, ne peuvent pas être signées individuellement par un représentant de l’autorité (décisions notifiées en masse);
+- c. les factures électroniques à caractère de décision; le cachet peut être apposé par les prestataires habituels pour l’échange électronique de factures, sur mandat de l’autorité compétente.[^18]
 
-format spécifié dans le répertoire pour le canal de communication utilisé.
-2 Si un écrit ou une pièce annexe ne peut pas être consulté par l’autorité, celle-ci
+<sup>6</sup> …[^19]
 
-impartit à la partie un court délai:
-a.
+###### Art. 10 Moment de la notification
 
-pour réexpédier les écrits ou documents sous un format qu’elle spécifie, ou
+<sup>1</sup> Si l’envoi a lieu dans une boîte postale électronique du destinataire, la notification est réputée avoir lieu au moment où l’envoi est téléchargé par celui-ci.
 
-b.
+<sup>2</sup> Si l’envoi a lieu dans une boîte postale électronique du destinataire qui a été ouverte, après identification du détenteur, sur une plateforme reconnue, le dépôt de l’envoi dans cette boîte postale électronique est réputé être une première tentative infructueuse de distribution au sens de l’art. 20, al. 2<sup>bis</sup>, PA.
 
-pour lui remettre, après impression, tout ou partie des écrits et pièces
-annexes selon les modalités prévues à l’art. 21 PA.
+<sup>3</sup> Les factures électroniques à caractère de décision sont réputées notifiées 30 jours après réception d’un paiement.[^20]
 
-3 Lorsque la communication ne passe pas par une plateforme reconnue, l’autorité
+###### Art. 10a[^21] Nouvelle décision pour les factures électroniques à caractère de décision
 
-veille à assurer de manière adéquate la protection des données personnelles pendant
-la communication sur les canaux qu’elle autorise. L’envoi par courrier électronique
-ordinaire doit être chiffré avec la clé publique de chiffrement qui est indiquée dans
-le répertoire.
-4 Les dispositions particulières de l’Institut de la propriété intellectuelle pour les
-communications qui lui sont adressées sont réservées.
+<sup>1</sup> Si le destinataire d’une facture électronique à caractère de décision n’a effectué aucun paiement 30 jours après la date de l’envoi, une nouvelle décision lui est adressée sous forme de document imprimé avec accusé de réception, ou selon l’art. 9, al. 1 ou 2.
 
-Art. 6
+<sup>2</sup> Dans ce cas, l’envoi de la facture électronique n’est pas pris en considération pour déterminer le moment de la notification.
 
-Signature
+# Section 4 Utilisation de plusieurs supports de données
 
-1 Une signature électronique reconnue au sens de l’art. 21a, al. 2, PA est une signa-
+###### Art. 11 Notification additionnelle de décisions par voie électronique
 
-ture électronique qualifiée basée sur un certificat qualifié qui émane d’un fournisseur
-reconnu de services de certification au sens de la loi fédérale du 19 décembre 2003
-sur la signature électronique6 (fournisseur reconnu).
-2 Une signature électronique reconnue au sens de l’art. 21a, al. 2, PA n’est pas
+<sup>1</sup> Les parties peuvent exiger que l’autorité leur notifie également par voie électronique les décisions qui leur ont été notifiées sous une autre forme.
 
-requise lorsque l’identification de l’expéditeur et l’intégrité de la communication
-sont assurées de manière adéquate par d’autres moyens. Est réservé le cas où le droit
-fédéral exige qu’un document spécifique soit signé.
-3 Si la signature électronique reconnue requise fait défaut, l’autorité peut impartir à
+<sup>2</sup> L’autorité joint au document électronique l’attestation selon laquelle celui-ci est conforme à la décision.
 
-la partie un délai pour corriger ce vice. La partie le corrige soit en réitérant l’envoi
-avec une signature électronique reconnue, soit en expédiant selon les modalités
-prévues à l’art. 21 PA l’écrit muni de sa signature manuscrite.
-Art. 7
+###### Art. 12 Impression d’un écrit communiqué par voie électronique
 
-Certificat
+<sup>1</sup>
 
-Le certificat qualifié contenant la clé de vérification de signature est joint à l’envoi
-s’il n’est pas accessible sur la plateforme utilisée par l’autorité ni mentionné dans
-l’annuaire du fournisseur reconnu.
+L’autorité vérifie la signature électronique quant à:
 
-6
+- a. l’intégrité du document;
+- b. l’identité du signataire;
+- c. la validité et la qualité de la signature électronique, y compris celles d’éventuels attributs ayant une portée juridique;
+- d. la date et l’heure de la signature électronique, y compris la qualité de ces informations.
 
-RS 943.03
+<sup>2</sup> Elle joint au document imprimé le résultat de la vérification de la signature et l’attestation selon laquelle ce document est conforme à l’écrit communiqué par voie électronique.
 
-3
+<sup>3</sup> L’attestation est datée et signée, avec indication de l’identité de la personne qui l’a signée.
 
-172.021.2
+# Section 5 Dispositions finales
 
-Conseil fédéral et administration fédérale
+###### Art. 13 Abrogation du droit en vigueur
 
-Section 3
+L’ordonnance du 17 octobre 2007 sur la communication électronique dans le cadre d’une procédure administrative[^22] est abrogée.
 
-Notification de décisions
+###### Art. 14 Modification du droit en vigueur
 
-Art. 8
+…[^23]
 
-Conditions d’acceptation
+###### Art. 15 Entrée en vigueur et durée de validité
 
-1 L’autorité peut notifier par voie électronique une décision à une partie à condition
+<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2011.
 
-qu’elle ait expressément accepté cette forme de communication dans la procédure en
-cause.
-2 Toute personne qui est régulièrement partie à une procédure devant une autorité
+<sup>2</sup> Les art. 3, al. 2 et 3, et 4, al. 3, ont effet jusqu’au 31 décembre 2016.
 
-déterminée ou qui représente régulièrement des parties devant elle peut demander à
-cette autorité de lui notifier par voie électronique les décisions afférentes à une
-procédure donnée ou à l’ensemble des procédures.
-2bis Toute personne peut demander à une autorité de lui notifier les factures à caractère de décision par voie électronique. Les factures à caractère de décision sont des
-décisions qui visent principalement à constater l’obligation de payer un certain
-montant et qui sont envoyées avec la facture.7
-3 L’acceptation peut être révoquée en tout temps.
-4 L’acceptation et la révocation doivent être communiquées par écrit; il n’est pas
+###### Art. 15a[^24] Disposition transitoire relative à la modification du 23 novembre 2016
 
-nécessaire qu’elles soient signées.
-Art. 9
+Pour les décisions notifiées en masse et les factures électroniques à caractère de décision (art. 9, al. 5), l’apposition d’une signature électronique avancée (art. 2, let. b, SCSE[^25]), basée sur un certificat émanant d’un fournisseur reconnu, est suffisante jusqu’au 31 décembre 2018.
 
-Modalités
-
-1 La notification passe par une plateforme reconnue.
-2 L’autorité peut utiliser un autre mode de transmission s’il permet, de manière
-
-adéquate:
-a.
-
-d’assurer l’identification du destinataire;
-
-b.
-
-d’enregistrer de manière précise le moment de la notification, et
-
-c.8 de protéger la communication jusqu’au destinataire de toute modification et
-de toute prise de connaissance par des personnes non autorisées.
-2bis Contrairement à ce que prévoit l’al. 2, let. b, le moment de la notification de
-factures électroniques à caractère de décision ne doit pas être enregistré. Ces factures
-sont notifiées par l’intermédiaire des prestataires habituels pour l’échange électronique de factures:
-
-7
-8
-9
-
-4
-
-a.
-
-dans un système comptable du destinataire;
-
-b.
-
-dans la banque électronique du destinataire.9
-
-Introduit par le ch. I de l’O du 21 oct. 2015, en vigueur depuis le 1er janv. 2016
-(RO 2015 4243).
-Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er déc. 2012
-(RO 2012 6069).
-Introduit par le ch. I de l’O du 21 oct. 2015, en vigueur depuis le 1er janv. 2016
-(RO 2015 4243).
-
-Communication électronique dans le cadre de procédures administratives. O
-
-172.021.2
-
-3 Les
-
-décisions sont transmises en format PDF/A, les pièces annexées en format PDF. Les factures électroniques à caractère de décision sont transmises en
-format PDF ainsi que sous forme de données structurées.10
-
-4 Les décisions sont munies d’une signature électronique qualifiée basée sur un
-
-certificat qualifié qui émane d’un fournisseur reconnu.
-5 Peuvent être munies d’une signature électronique avancée (art. 2, let. b, de la loi du
-
-19 décembre 2003 sur la signature électronique11), basée sur un certificat émanant
-d’un fournisseur reconnu:
-a.
-
-les décisions notifiées selon une procédure automatisée, qui, en raison de
-leur grand nombre, ne peuvent pas être signées individuellement par un
-représentant de l’autorité (décisions notifiées en masse);
-
-b.
-
-les factures électroniques à caractère de décision; ces factures peuvent être
-signées par les prestataires habituels pour l’échange électronique de factures
-sur mandat de l’autorité compétente.12
-
-6 …13
-
-Art. 10
-
-Moment de la notification
-
-1 Si l’envoi a lieu dans une boîte postale électronique du destinataire, la notification
-
-est réputée avoir lieu au moment où l’envoi est téléchargé par celui-ci.
-2 Si l’envoi a lieu dans une boîte postale électronique du destinataire qui a été
-
-ouverte, après identification du détenteur, sur une plateforme reconnue, le dépôt de
-l’envoi dans cette boîte postale électronique est réputé être une première tentative
-infructueuse de distribution au sens de l’art. 20, al. 2bis, PA.
-3 Les factures électroniques à caractère de décision sont réputées notifiées 30 jours
-
-après réception d’un paiement.14
-Art. 10a15
-
-Nouvelle décision pour les factures électroniques à caractère
-de décision
-
-1 Si le destinataire d’une facture électronique à caractère de décision n’a effectué
-
-aucun paiement 30 jours après la date de l’envoi, une nouvelle décision lui est adressée sous forme de document imprimé avec accusé de réception, ou selon l’art. 9,
-al. 1 ou 2.
-
-10
-11
-12
-13
-14
-15
-
-Nouvelle teneur selon le ch. I de l’O du 21 oct. 2015, en vigueur depuis le 1er janv. 2016
-(RO 2015 4243).
-RS 943.03
-Nouvelle teneur selon le ch. I de l’O du 21 oct. 2015, en vigueur depuis le 1er janv. 2016
-(RO 2015 4243).
-Introduit par le ch. I de l’O du 31 oct. 2012 (RO 2012 6069). Abrogé par le ch. I de l’O du
-21 oct. 2015, avec effet au 1er janv. 2016 (RO 2015 4243).
-Introduit par le ch. I de l’O du 31 oct. 2012 (RO 2012 6069). Nouvelle teneur selon le
-ch. I de l’O du 21 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4243).
-Introduit par le ch. I de l’O du 21 oct. 2015, en vigueur depuis le 1er janv. 2016
-(RO 2015 4243).
-
-5
-
-172.021.2
-
-Conseil fédéral et administration fédérale
-
-2 Dans ce cas, l’envoi de la facture électronique n’est pas pris en considération pour
-
-déterminer le moment de la notification.
-
-Section 4
-
-Utilisation de plusieurs supports de données
-
-Art. 11
-
-Notification additionnelle de décisions par voie électronique
-
-1 Les parties peuvent exiger que l’autorité leur notifie également par voie électro-
-
-nique les décisions qui leur ont été notifiées sous une autre forme.
-2 L’autorité joint au document électronique l’attestation selon laquelle celui-ci est
-
-conforme à la décision.
-Art. 12
-
-Impression d’un écrit communiqué par voie électronique
-
-1 L’autorité vérifie la signature électronique quant à:
-
-a.
-
-l’intégrité du document;
-
-b.
-
-l’identité du signataire;
-
-c.
-
-la validité et la qualité de la signature électronique, y compris celles d’éventuels attributs ayant une portée juridique;
-
-d.
-
-la date et l’heure de la signature électronique, y compris la qualité de ces
-informations.
-
-2 Elle joint au document imprimé le résultat de la vérification de la signature et
-
-l’attestation selon laquelle ce document est conforme à l’écrit communiqué par voie
-électronique.
-3 L’attestation est datée et signée, avec indication de l’identité de la personne qui l’a
-
-signée.
-
-Section 5
-
-Dispositions finales
-
-Art. 13
-
-Abrogation du droit en vigueur
-
-L’ordonnance du 17 octobre 2007 sur la communication électronique dans le cadre
-d’une procédure administrative16 est abrogée.
-Art. 14
-
-Modification du droit en vigueur
-
-…17
-
-16
-17
-
-6
-
-[RO 2007 5093]
-La mod. peut être consultée au RO 2010 3031.
-
-Communication électronique dans le cadre de procédures administratives. O
-
-Art. 15
-
-172.021.2
-
-Entrée en vigueur et durée de validité
-
-1 La présente ordonnance entre en vigueur le 1er janvier 2011.
-2 Les art. 3, al. 2 et 3, et 4, al. 3, ont effet jusqu’au 31 décembre 2016.
-
-7
-
-172.021.2
-
-8
-
-Conseil fédéral et administration fédérale
+[^1]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er déc. 2012 (RO 2012 6069).
+[^2]: RS 172.021
+[^3]: Nouvelle teneur selon le ch. II 2 de l’annexe à l’O du 23 nov. 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
+[^4]: RS 272.1
+[^5]: Voir art. 15 al. 2.
+[^6]: Nouvelle teneur selon le ch. II 2 de l’annexe à l’O du 23 nov. 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
+[^7]: Voir art. 15 al. 2.
+[^8]: Introduit par le ch. II 2 de l’annexe à l’O du 23 nov. 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
+[^9]: Nouvelle teneur selon le ch. II 2 de l’annexe à l’O du 23 nov. 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
+[^10]: Nouvelle teneur selon le ch. II 2 de l’annexe à l’O du 23 nov. 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
+[^11]: RS 943.03
+[^12]: Introduit par le ch. I de l’O du 21 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4243).
+[^13]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er déc. 2012 (RO 2012 6069).
+[^14]: Introduit par le ch. I de l’O du 21 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4243).
+[^15]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4243).
+[^16]: RS 943.03
+[^17]: Nouvelle teneur selon le ch. II 2 de l’annexe à l’O du 23 nov. 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
+[^18]: Nouvelle teneur selon le ch. II 2 de l’annexe à l’O du 23 nov. 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
+[^19]: Introduit par le ch. I de l’O du 31 oct. 2012 (RO 2012 6069). Abrogé par le ch. I de l’O du 21 oct. 2015, avec effet au 1er janv. 2016 (RO 2015 4243).
+[^20]: Introduit par le ch. I de l’O du 31 oct. 2012 (RO 2012 6069). Nouvelle teneur selon le ch. I de l’O du 21 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4243).
+[^21]: Introduit par le ch. I de l’O du 21 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4243).
+[^22]: [RO 2007 5093]
+[^23]: La mod. peut être consultée au RO 2010 3031.
+[^24]: Introduit par le ch. II 2 de l’annexe à l’O du 23 nov. 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 (4667).
+[^25]: RS 943.03
