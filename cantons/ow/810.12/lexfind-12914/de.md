@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "810.12"
 title: "Verordnung über eine Fachstelle für Gesellschaftsfragen"
 lang: "de"
-version: "2016-02-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/810.12/versions/1032/show_as_json"
+version: "2017-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/810.12/versions/1119/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12914"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über eine Fachstelle für Gesellschaftsfragen
 
-vom 11.03.2010 (Stand 01.02.2016)
+vom 11.03.2010 (Stand 01.01.2017)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -38,8 +38,8 @@ beschliesst:
 - a. Familienförderung;
 - b. \* Kinder- und Jugendförderung;
 - c. Gesundheitsförderung;
-- d. Integration;
-- e. Gleichstellung von Frau und Mann.
+- d. \* Integration.
+- e. \* …
 
 ###### Art. 3 b. Aufgabenerfüllung
 
@@ -78,7 +78,8 @@ Ursprüngliche Fundstelle: OGS 2010, 17
 geändert durch
 
 - das Kinder- und Jugendförderungsgesetz vom 6. Dezember 2012, in Kraft seit 1. Februar 2013 (OGS 2012, 69, OGS 2013, 2),
-- Gesundheitsgesetz vom 3. Dezember 2015 (OGS 2015, 64), in Kraft seit 1. Februar 2016 (OGS 2016, 1); Botschaft und Antrag des Regierungsrats vom 16. Juni 2015, Sitzungen des Kantonsrats vom 22. Oktober und 3. Dezember 2015 (22.15.03)
+- Gesundheitsgesetz vom 3. Dezember 2015 (OGS 2015, 64), in Kraft seit 1. Februar 2016 (OGS 2016, 1); Botschaft und Antrag des Regierungsrats vom 16. Juni 2015, Sitzungen des Kantonsrats vom 22. Oktober und 3. Dezember 2015 (22.15.03),
+- das Gesetz über das Konsolidierungs- und Aufgabenüberprüfungspaket vom 19. Mai 2016 (OGS 2016, 35), Botschaft und Vorlage des Regierungsrats vom 15. Dezember 2015, Kantonsratssitzungen vom 14. April und 19. Mai 2016 (22.15.07), in Kraft seit 1. Januar 2017 (OGS 2016, 35 und 44)
 
 OGS 2010, 17
 
@@ -90,6 +91,8 @@ OGS 2010, 17
 | 06.12.2012 | 01.02.2013 | Ingress | geändert | OGS 2012, 69 |
 | 06.12.2012 | 01.02.2013 | Art. 2 Abs. 1, b. | geändert | OGS 2012, 69 |
 | 03.12.2015 | 01.02.2016 | Ingress | geändert | OGS 2015, 64 |
+| 19.05.2016 | 01.01.2017 | Art. 2 Abs. 1, d. | geändert | OGS 2016, 35 |
+| 19.05.2016 | 01.01.2017 | Art. 2 Abs. 1, e. | aufgehoben | OGS 2016, 35 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -99,6 +102,8 @@ OGS 2010, 17
 | Ingress | 06.12.2012 | 01.02.2013 | geändert | OGS 2012, 69 |
 | Ingress | 03.12.2015 | 01.02.2016 | geändert | OGS 2015, 64 |
 | Art. 2 Abs. 1, b. | 06.12.2012 | 01.02.2013 | geändert | OGS 2012, 69 |
+| Art. 2 Abs. 1, d. | 19.05.2016 | 01.01.2017 | geändert | OGS 2016, 35 |
+| Art. 2 Abs. 1, e. | 19.05.2016 | 01.01.2017 | aufgehoben | OGS 2016, 35 |
 
 [^1]: SR 142.20
 [^2]: GDB 810.1
