@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.100"
 title: "Gesetz über den Grossen Rat"
 lang: "de"
-version: "2016-11-01"
-source: "https://www.lexfind.ch/tolv/50250/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/191392/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9486"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.100
 
 Gesetz über den Grossen Rat (Grossratsgesetz; GRG)
-Vom 8. Dezember 2005 (Stand 1. November 2016)
+Vom 8. Dezember 2005 (Stand 1. Januar 2017)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 27 Abs. 5, 28 Abs. 3, 31, 32 Abs. 3 und 49 Abs. 2 der Kantonsverfassung2),
@@ -97,7 +97,7 @@ Zusätzliche Sessionen finden statt, wenn der Grosse Rat oder die Präsidentenko
 Art. 7 *
 Beginn der Amtsdauer
 1
-Die Amtsdauer beginnt jeweils am ersten Tag der Augustsession nach den Neuwah len.
+Die Amtsdauer beginnt jeweils am ersten Tag der Augustsession nach den Neuwahlen.
 Art. 8
 Konstituierende Sitzung
 1
@@ -127,7 +127,7 @@ der Standespräsident nachträglich den Eid oder das Amtsgelübde ab. *
 Art. 11
 Angaben zu den Tätigkeiten der Grossratsmitglieder
 1
-Beim Eintritt in den Grossen Rat orientiert jedes Ratsmitglied die Präsidentenkon ferenz schriftlich über:
+Beim Eintritt in den Grossen Rat orientiert jedes Ratsmitglied die Präsidentenkonferenz schriftlich über:
 a)
 seine berufliche Tätigkeit;
 b)
@@ -147,7 +147,7 @@ Die Änderungen werden zu Beginn jedes Amtsjahres durch das Ratssekretariat erho
 Art. 12
 Amtsgeheimnis
 1
-Die Mitglieder des Grossen Rates sind in amtlichen Angelegenheiten zur Verschwiegenheit verpflichtet, soweit an der Geheimhaltung ein überwiegendes öffent liches oder privates Interesse gemäss Öffentlichkeitsgesetz besteht oder wenn eine
+Die Mitglieder des Grossen Rates sind in amtlichen Angelegenheiten zur Verschwiegenheit verpflichtet, soweit an der Geheimhaltung ein überwiegendes öffentliches oder privates Interesse gemäss Öffentlichkeitsgesetz besteht oder wenn eine
 besondere gesetzliche Bestimmung dies vorsieht. *
 
 2. Organisation
@@ -227,8 +227,7 @@ Nichtständige Kommissionen
 1
 Der Grosse Rat kann für die Vorberatung von Geschäften nichtständige Kommissionen einsetzen, namentlich wenn das Geschäft nicht in den Aufgabenbereich einer
 ständigen Kommission fällt oder um eine ausgewogene Auslastung der ständigen
-Kommissionen zu erzielen. Die nichtständigen Kommissionen konstituieren sich
-selber.
+Kommissionen zu erzielen. Die nichtständigen Kommissionen konstituieren sich selber.
 
 5
 
@@ -335,12 +334,12 @@ für Justiz und Sicherheit. *
 Art. 30
 2. Prüfungsunterlagen und Akteneinsichtsrecht
 1
-Die Geschäftsprüfungskommission ist befugt, von der Regierung Akten einzuverlangen und in sämtliche kantonalen Akten Einsicht zu nehmen, sofern diese zur Er füllung ihrer Aufgaben von Bedeutung sind.
+Die Geschäftsprüfungskommission ist befugt, von der Regierung Akten einzuverlangen und in sämtliche kantonalen Akten Einsicht zu nehmen, sofern diese zur Erfüllung ihrer Aufgaben von Bedeutung sind.
 Art. 31
 3. Auskünfte und Berichte
 1
-Die Geschäftsprüfungskommission kann bei allen Geschäften Mitglieder der Regierung zu ihren Sitzungen einladen. Diese haben der Geschäftsprüfungskommission alle notwendigen Auskünfte zur Erfüllung ihrer Aufgaben zu erteilen. Sie sind
-befugt, ihre Mitarbeitenden zur Beratung beizuziehen.
+Die Geschäftsprüfungskommission kann bei allen Geschäften Mitglieder der Regierung zu ihren Sitzungen einladen. Diese haben der Geschäftsprüfungskommission
+alle notwendigen Auskünfte zur Erfüllung ihrer Aufgaben zu erteilen. Sie sind befugt, ihre Mitarbeitenden zur Beratung beizuziehen.
 2
 Nach vorgängiger Orientierung der zuständigen Departementsvorsteherin oder des
 zuständigen Departementsvorstehers kann die Geschäftsprüfungskommission
@@ -373,8 +372,7 @@ erwachsen.
 Art. 34
 Kommission für Justiz und Sicherheit; besondere Informationsrechte
 1
-Die Kommission für Justiz und Sicherheit kann im Rahmen ihrer Aufsicht bezüglich Geschäftsführung und Justizverwaltung, sofern dies zur Erfüllung ihrer Aufgaben von Bedeutung ist, von den kantonalen Gerichten sowie den Aufsichtskommissionen über die Notare und die Rechtsanwälte neben den für Sachkommissionen
-vorgesehenen allgemeinen Informationsrechten insbesondere:
+Die Kommission für Justiz und Sicherheit kann im Rahmen ihrer Aufsicht bezüglich Geschäftsführung und Justizverwaltung, sofern dies zur Erfüllung ihrer Aufgaben von Bedeutung ist, vom Kantons- und Verwaltungsgericht sowie von den Aufsichtskommissionen über die Notare und die Rechtsanwälte neben den für Sachkommissionen vorgesehenen allgemeinen Informationsrechten insbesondere: *
 a)
 schriftliche Berichte verlangen;
 b)
@@ -473,7 +471,7 @@ Ausstand
 1
 Die Mitglieder des Grossen Rates haben im Rat und in den Kommissionen in den
 Ausstand zu treten bei der Behandlung von Geschäften, an denen sie selbst, ihre
-Ehegattin oder ihr Ehegatte, die eingetragene Partnerin oder der eingetragene Partner, eine Person, mit welcher sie eine faktische Lebensgemeinschaft führen, oder einer ihrer Verwandten und Verschwägerten bis zum zweiten Grad ein unmittelbares
+Ehegattin oder ihr Ehegatte, die eingetragene Partnerin oder der eingetragene Partner, eine Person, mit welcher sie eine faktische Lebensgemeinschaft führen, oder ei ner ihrer Verwandten und Verschwägerten bis zum zweiten Grad ein unmittelbares
 persönliches Interesse haben. Bei Erlassen und allgemein verbindlichen Beschlüssen
 besteht keine Ausstandspflicht.
 2
@@ -553,7 +551,7 @@ Gegenstand eines solchen Antrages kann insbesondere die Ausübung bundesstaatlic
 Art. 51
 Parlamentarische Initiative
 1
-Mit der parlamentarischen Initiative kann ein ausgearbeiteter Entwurf für den Er lass, die Änderung oder Aufhebung einer Verfassungsbestimmung, eines Gesetzes,
+Mit der parlamentarischen Initiative kann ein ausgearbeiteter Entwurf für den Erlass, die Änderung oder Aufhebung einer Verfassungsbestimmung, eines Gesetzes,
 einer grossrätlichen Verordnung oder eines Grossratsbeschlusses eingereicht werden.
 
 12
@@ -563,7 +561,7 @@ einer grossrätlichen Verordnung oder eines Grossratsbeschlusses eingereicht wer
 Art. 52
 Zuständigkeit
 1
-Der Grosse Rat beurteilt die Beschwerden, welche ihm durch das Gesetz ausdrücklich zugewiesen sind. Auf das Verfahren finden die Bestimmungen des Verwaltungs rechtspflegegesetzes sinngemäss Anwendung. *
+Der Grosse Rat beurteilt die Beschwerden, welche ihm durch das Gesetz ausdrücklich zugewiesen sind. Auf das Verfahren finden die Bestimmungen des Verwaltungsrechtspflegegesetzes sinngemäss Anwendung. *
 2
 Die Instruktion obliegt der Kommission für Justiz und Sicherheit.
 Art. 53
@@ -595,8 +593,7 @@ Art. 56
 Instruktion und Antragstellung
 1
 An den Grossen Rat gerichtete Aufsichtsbeschwerden gegen die Regierung werden
-von der Geschäftsprüfungskommission, solche gegen die kantonalen Gerichte von
-der Kommission für Justiz und Sicherheit instruiert.
+von der Geschäftsprüfungskommission, solche gegen das Kantons- und das Verwaltungsgericht von der Kommission für Justiz und Sicherheit instruiert. *
 2
 Die instruierende Kommission nimmt alle sachdienlichen Abklärungen vor und unterbreitet dem Grossen Rat auf die nächste Session hin Bericht und Antrag.
 3
@@ -673,7 +670,7 @@ Er kann auf Antrag der Regierung Änderungen innerhalb der Planungsperiode besch
 Art. 62a *
 3. IAFP
 1
-Der Integrierte Aufgaben- und Finanzplan (IAFP) wird gestützt auf das Regie rungsprogramm und den Finanzplan erarbeitet. Er verknüpft im Sinne einer Gesamtschau Aufgaben und Finanzen und wird als rollende Planung jährlich überarbeitet.
+Der Integrierte Aufgaben- und Finanzplan (IAFP) wird gestützt auf das Regierungsprogramm und den Finanzplan erarbeitet. Er verknüpft im Sinne einer Gesamtschau Aufgaben und Finanzen und wird als rollende Planung jährlich überarbeitet.
 Art. 63 *
 4. Wirkung
 1
@@ -733,7 +730,7 @@ Die Kommissionen stehen der Regierung während den Vertragsverhandlungen beraten
 Art. 69
 Geschäftsordnung
 1
-Der Grosse Rat erlässt eine Geschäftsordnung 1) für den Ratsbetrieb und zur näheren Ausführung der Bestimmungen dieses Gesetzes.
+Der Grosse Rat erlässt eine Geschäftsordnung1) für den Ratsbetrieb und zur näheren Ausführung der Bestimmungen dieses Gesetzes.
 
 1)
 
@@ -819,6 +816,8 @@ Beschluss
 13.01.2015
 13.01.2015
 13.01.2015
+20.10.2015
+20.10.2015
 19.04.2016
 
 18
@@ -857,6 +856,8 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2017
+01.01.2017
 01.11.2016
 
 Element
@@ -893,6 +894,8 @@ Art. 2 Abs. 1, c)
 Art. 3 Abs. 1
 Art. 4 Abs. 1
 Anhang 1
+Art. 34 Abs. 1
+Art. 56 Abs. 1
 Art. 12 Abs. 1
 
 Änderung
@@ -930,6 +933,8 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
+geändert
 
 AGS Fundstelle
 2006, 4571
@@ -947,6 +952,8 @@ AGS Fundstelle
 2015-005
 2015-005
 2015-005
+2016-001
+2016-001
 2016-019
 
 170.100
@@ -973,9 +980,11 @@ Art. 12 Abs. 1
 Art. 18 Abs. 4
 Art. 24
 Art. 29 Abs. 4
+Art. 34 Abs. 1
 Art. 44a
 Art. 45
 Art. 52 Abs. 1
+Art. 56 Abs. 1
 Art. 56 Abs. 3
 Art. 62 Abs. 1
 Art. 62 Abs. 2
@@ -1009,9 +1018,11 @@ Beschluss
 18.04.2012
 30.08.2007
 31.08.2006
+20.10.2015
 23.04.2013
 19.10.2006
 31.08.2006
+20.10.2015
 31.08.2006
 17.10.2006
 19.10.2011
@@ -1045,9 +1056,11 @@ Inkrafttreten
 01.08.2012
 01.01.2008
 01.01.2008
+01.01.2017
 28.08.2013
 01.01.2008
 01.01.2007
+01.01.2017
 01.01.2007
 01.05.2007
 01.01.2013
@@ -1081,8 +1094,10 @@ geändert
 geändert
 aufgehoben
 geändert
+geändert
 eingefügt
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -1110,7 +1125,9 @@ AGS Fundstelle
 2015-005
 2016-019
 2006, 4571
+2016-001
 2006, 3309
+2016-001
 2006, 3309
 2015-005
 
@@ -1119,8 +1136,9 @@ AGS Fundstelle
 170.100-A1
 
 Anhang 1: Art. 1 Abs. 2
-(Stand 1. Januar 2016)
-Die Gemeinden sind wie folgt den Wahlkreisen zugeordnet:
+(Stand 1. Januar 2020)
+
+Die Gemeinden sind wie folgt den Wahlkreisen zugeordnet1:
 Wahlkreis
 Alvaschein
 Avers
@@ -1146,15 +1164,13 @@ Mesocco
 Oberengadin
 
 Poschiavo
-Ramosch
-Rhäzüns
-Rheinwald
+1
 
 Gemeinden
-Albula/Alvra, Mutten, Vaz/Obervaz
+Albula/Alvra, Vaz/Obervaz
 Avers
 Lantsch/Lenz, Schmitten
-Bergün/Bravuogn, Filisur
+Bergün Filisur
 Bregaglia
 Brusio
 Buseno, Calanca, Castaneda, Rossa, Sta.
@@ -1162,8 +1178,8 @@ Maria i.C.
 Chur
 Churwalden, Tschiertschen-Praden
 Davos
-Breil/Brigels, Disentis/Mustér, Medel
-(Lucmagn), Sumvitg, Trun, Tujetsch
+Disentis/Mustér, Medel (Lucmagn),
+Sumvitg, Trun, Tujetsch
 Domleschg, Fürstenau, Rothenbrunnen,
 Scharans, Sils i.D.
 Haldenstein, Landquart, Trimmis, Untervaz, Zizers
@@ -1177,19 +1193,23 @@ Luzein
 Fläsch, Jenins, Maienfeld, Malans
 Lostallo, Mesocco, Soazza
 Bever, Celerina/Schlarigna, Madulain,
-Pontresina, La Punt-Chamues-ch, Samedan, St. Moritz, S-chanf, Sils i.E./Segl,
+Pontresina, La Punt Chamues-ch, Samedan, St. Moritz, S-chanf, Sils i.E./Segl,
 Silvaplana, Zuoz
 Poschiavo
-Samnaun, Valsot
-Bonaduz, Domat/Ems, Rhäzüns
-Hinterrhein, Nufenen, Splügen, Sufers
+
+Der Stand und die Bezeichnungen der Gemeinden werden jährlich den Gemeindezusammenschlüssen entsprechend formlos angepasst.
+
 1
 
 170.100-A1
+Ramosch
+Rhäzüns
+Rheinwald
 Roveredo
 Ruis
 Safien
 Schams
+
 Schanfigg
 Schiers
 Seewis
@@ -1202,13 +1222,15 @@ Val Müstair
 
 2
 
-Cama, Grono, Leggia, Roveredo, San
-Vittore, Verdabbio
-Andiast, Waltensburg/Vuorz
+Samnaun, Valsot
+Bonaduz, Domat/Ems, Rhäzüns
+Rheinwald, Sufers
+Cama, Grono, Roveredo, San Vittore
+Breil/Brigels
 Safiental
 Andeer, Casti-Wergenstein, Donat,
 Ferrera, Lohn, Mathon, Rongellen, ZillisReischen
-Arosa, Maladers
+Arosa
 Grüsch, Schiers
 Seewis
 Scuol
