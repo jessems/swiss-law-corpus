@@ -4,25 +4,23 @@ sr: "412.101.220.39"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/68"
 title: "Ordonnance du SEFRI du 12 décembre 2006 sur la formation professionnelle initiale d'esthéticienne/esthéticien avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/68/20130101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-68-20130101-fr-xml.xml"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/68/20170101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-68-20170101-fr-xml-2.xml"
 format: "akn"
 ---
 
 412.101.220.39
 
-Ordonnance du SEFRI**<sup>[^1]</sup>**<br>sur la formation professionnelle initiale<br>Esthéticienne/Esthéticien <br>avec certificat fédéral de capacité (CFC)
+Ordonnance du SEFRI**<sup>[^1]</sup>**<br>sur la formation professionnelle initiale d’esthéticienne/esthéticien avec certificat fédéral de capacité (CFC)[^2]*
 
-du 12 décembre 2006 (Etat le 1<sup>er</sup> janvier 2013)
+du 12 décembre 2006 (Etat le 1<sup>er</sup> janvier 2017)
 
-| 82112 | Esthéticienne CFC/Esthéticien CFC |
+| 82112 | Esthéticienne CFC/Esthéticien CFC Kosmetikerin EFZ/Kosmetiker EFZ Estetista AFC |
 |---|---|
-|  | Kosmetikerin EFZ/Kosmetiker EFZ |
-|  | Estetista AFC |
 
-Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI),
+Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI),*[^3]*
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle (LFPr)[^2],<br>vu l’art. 12 de l’ordonnance correspondante du 19 novembre 2003 (OFPr)[^3],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle (LFPr)[^4], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^5],
 
 arrête:
 
@@ -85,7 +83,7 @@ Les compétences sociales et personnelles concernent les connaissances et les ap
 - g. résistance physique et psychique;
 - h. attitude respectueuse de l’environnement.
 
-# Section 3 <br>Sécurité au travail, protection de la santé et protection <br>de l’environnement
+# Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
 ###### Art. 7
 
@@ -93,7 +91,7 @@ Les compétences sociales et personnelles concernent les connaissances et les ap
 
 <sup>2</sup> Les directives et les recommandations précitées font partie intégrante de la formation dispensée dans tous les lieux de formation et elles sont prises en considération dans les procédures de qualification.
 
-# Section 4 <br>Parts assumées par les différents lieux de formation et langue d’enseignement
+# Section 4 Parts assumées par les différents lieux de formation et langue d’enseignement
 
 ###### Art. 8 Parts assumées par les différents lieux de formation
 
@@ -113,35 +111,26 @@ Les compétences sociales et personnelles concernent les connaissances et les ap
 
 # Section 5 Plan de formation et culture générale
 
-###### Art. 10 Plan de formation
+###### Art. 10[^6] Plan de formation
 
-<sup>1</sup> Au moment de l’entrée en vigueur de la présente ordonnance, le plan de formation correspondant, établi par les organisations compétentes du monde du travail et approuvé par le SEFRI, est disponible.
+<sup>1</sup> Un plan de formation, édicté par l’organisation du monde du travail compétente et approuvé par le SEFRI, est disponible au moment de l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
-Le plan de formation détaille les compétences décrites aux art. 4 à 6 de la manière suivante:
+Le plan de formation:
 
-- a. il justifie l’importance pour la formation professionnelle initiale des compétences à acquérir;
-- b. il détermine les comportements attendus sur le lieu de travail dans des situations données;
-- c. il spécifie ces compétences sous la forme d’objectifs évaluateurs concrets;
-- d. il établit un rapport direct avec les procédures de qualification et en décrit le système.
+- a. détaille les contenus de la formation initiale et les dispositions en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, et définit quelles compétences opérationnelles sont transmises et acquises dans chaque lieu de formation;
+- b. contient le tableau des périodes d’enseignement à l’école professionnelle;
+- c. désigne les organes responsables des cours interentreprises et définit l’organisation des cours ainsi que leur répartition sur la durée de la formation professionnelle initiale;
+- d. établit un rapport direct entre les compétences opérationnelles et la procédure de qualification et décrit les modalités de cette dernière.
 
-<sup>3</sup>
-
-En outre, le plan de formation fixe:
-
-- a. la structure curriculaire de la formation professionnelle initiale;
-- b. la répartition et l’organisation des cours interentreprises sur toute la durée de la formation initiale;
-- c. les domaines de qualification énoncés dans le bulletin de notes selon l’art. 21, al. 3, et susceptibles de répétition au sens de l’art. 19;
-- d. les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement.
-
-<sup>4</sup> Le plan de formation est assorti de la liste des documents relatifs à la mise en œuvre de la formation professionnelle initiale d’esthéticien CFC avec indication des titres, des dates et des organes de diffusion.
+<sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à promouvoir la qualité de la formation professionnelle initiale avec indication des sources.
 
 ###### Art. 11 Culture générale
 
-Pour l’enseignement de la culture générale, l’ordonnance du 27 avril 2006 du SEFRI concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^4] est applicable.
+Pour l’enseignement de la culture générale, l’ordonnance du 27 avril 2006 du SEFRI concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7] est applicable.
 
-# Section 6 <br>Exigences posées aux prestataires de la formation dans l’entreprise formatrice
+# Section 6 Exigences posées aux prestataires de la formation dans l’entreprise formatrice
 
 ###### Art. 12 Exigences minimales posées aux formateurs
 
@@ -153,32 +142,35 @@ Les exigences minimales posées aux formateurs au sens de l’art. 44, al. 1, le
 
 ###### Art. 13 Nombre maximal de personnes en formation
 
-<sup>1</sup>
+<sup>1</sup> Les entreprises qui disposent d’un formateur occupé à 100 % ou de deux formateurs occupés chacun au moins à 60 % peuvent former une personne.[^8]
 
-Une personne peut être formée dans une entreprise si:
+<sup>2</sup> Une autre personne peut être formée pour chaque professionnel supplémentaire occupé à 100 % ou pour chaque groupe supplémentaire de deux professionnels occupés chacun au moins à 60 %.[^9]
 
-- a. un formateur qualifié à cette fin est occupé à 100 %, ou
-- b. deux formateurs qualifiés à cette fin sont occupés chacun au moins à 60 %.
+<sup>3</sup> Sont réputés professionnels les titulaires d’un certificat fédéral de capacité ou d’une qualification équivalente dans le domaine de la personne en formation.[^10]
 
-<sup>2</sup> Lorsqu’une personne entre dans sa dernière année de formation professionnelle initiale, une seconde personne peut commencer sa formation.
-
-<sup>3</sup> Une autre personne peut être formée pour chaque professionnel occupé à 100 % ou pour chaque groupe de deux professionnels occupés chacun au moins à 60 % dans l’entreprise.
-
-<sup>4</sup> Sont réputés professionnels les titulaires d’un certificat fédéral de capacité dans le domaine de la personne en formation ou d’une qualification équivalente.
+<sup>4</sup> Dans les entreprises qui ne sont autorisées à former qu’une seule personne, une seconde personne peut commencer sa formation si la première entame sa dernière année de formation professionnelle initiale.[^11]
 
 <sup>5</sup> Dans des cas particuliers, les autorités cantonales peuvent autoriser une entreprise ayant formé depuis plusieurs années des personnes avec grand succès à dépasser le nombre maximal de personnes en formation.
 
-# Section 7 Dossier de formation et dossier des prestations
+# Section 7 Dossier de formation, rapport de formation et dossier des prestations[^12]
 
-###### Art. 14 Dossier de formation dans l’entreprise formatrice
+###### Art. 14[^13] Dossier de formation
 
-<sup>1</sup> La personne en formation constitue un dossier de formation dans lequel elle inscrit au fur et à mesure les travaux importants accomplis, les compétences et l’expérience acquises dans l’entreprise.
+<sup>1</sup> Pendant la formation à la pratique professionnelle, la personne en formation tient un dossier de formation dans lequel elle inscrit au fur et à mesure les travaux importants concernant les compétences opérationnelles à acquérir.
 
-<sup>2</sup> Une fois par trimestre, le formateur contrôle et signe le dossier de formation. Il en discute avec la personne en formation au moins une fois par semestre.
+<sup>2</sup> Au moins une fois par semestre, le formateur contrôle et signe le dossier de formation. Il en discute avec la personne en formation au moins une fois par semestre.
 
-<sup>3</sup> Le formateur établit à la fin de chaque semestre un rapport attestant le niveau atteint par la personne en formation.
+###### Art. 14a[^14] Rapport de formation
 
-###### Art. 15 Dossier des prestations fournies durant la formation scolaire<br>et la formation initiale en école
+<sup>1</sup> A la fin de chaque semestre, le formateur établit un rapport attestant le niveau atteint par la personne en formation. A cette fin, il se fonde sur les prestations de la personne en formation pendant la formation en entreprise et sur les remarques relatives aux prestations fournies à l’école professionnelle et dans les cours interentreprises. Il discute du rapport de formation avec la personne en formation.
+
+<sup>2</sup> Le formateur et la personne en formation conviennent si nécessaire de mesures permettant d’atteindre les objectifs de la formation et fixent des délais en conséquence. Ils consignent les décisions et les mesures prises par écrit.
+
+<sup>3</sup> A l’issue du délai fixé, le formateur vérifie l’efficacité des mesures prises et fait mention de ses conclusions dans le prochain rapport de formation.
+
+<sup>4</sup> Si les objectifs liés aux mesures fixées ne sont pas atteints ou si les chances de réussite de la personne en formation sont compromises, le formateur le signale par écrit aux parties contractantes et à l’autorité cantonale.
+
+###### Art. 15 Dossier des prestations fournies durant la formation scolaire et la formation initiale en école
 
 Les prestataires de formations scolaires ainsi que de formations initiales en école documentent les prestations de la personne en formation dans les domaines enseignés et ils établissent un bulletin à son intention au terme de chaque semestre.
 
@@ -186,15 +178,16 @@ Les prestataires de formations scolaires ainsi que de formations initiales en é
 
 ###### Art. 16 Admission à la procédure de qualification
 
-<sup>1</sup>
-
 Est admise à la procédure de qualification la personne qui a suivi la formation professionnelle initiale:
 
 - a. conformément à la présente ordonnance;
 - b. dans une institution de formation autorisée par le canton, ou
-- c. dans un autre cadre que celui d’une filière de formation réglementée et qui rend crédible son aptitude à satisfaire aux exigences de l’examen final.
-
-<sup>2</sup> 3 ans au minimum de l’expérience professionnelle exigée à l’art. 32 OFPr pour l’admission à la procédure de qualification doivent avoir été effectués dans le domaine d’activité des esthéticiens CFC.
+- c.[^15]
+  dans un autre cadre que celui d’une filière de formation réglementée et qui:
+  - 1. a acquis l’expérience nécessaire visée à l’art. 32 OFPr,
+  - 2. a effectué trois ans au minimum de cette expérience professionnelle dans le domaine d’activité des esthéticiens CFC, et
+  - 3. rend crédible son aptitude à satisfaire aux exigences de l’examen final (art. 17, al. 1).
+- [tab] <sup>2</sup> …[^16]
 
 ###### Art. 17 Objet, étendue et organisation de la procédure de qualification
 
@@ -206,7 +199,7 @@ L’examen final porte sur les domaines de qualification suivants selon les moda
 
 - a. Travail pratique d’une durée de 7 à 8 heures. La personne en formation doit montrer, dans le cadre d’un travail pratique prescrit ou dans un contexte donné, qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides.
 - b. Connaissances professionnelles d’une durée de 3 à 4 heures. La personne en formation subit un examen oral et/ou écrit. Si un examen oral est organisé, il dure 1 heure au maximum.
-- c. Culture générale. L’examen final dans le domaine de qualification «culture générale» est régi par l’ordonnance du 27 avril 2006 du SEFRI concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^5].
+- c. Culture générale. L’examen final dans le domaine de qualification «culture générale» est régi par l’ordonnance du 27 avril 2006 du SEFRI concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^17].
 
 ###### Art. 18 Conditions de réussite
 
@@ -215,7 +208,7 @@ L’examen final porte sur les domaines de qualification suivants selon les moda
 L’examen final est réussi si:
 
 - a. la note du domaine de qualification «travail pratique» est supérieure ou égale à 4;
-- b. la moyenne de la note du domaine de qualification «connaissances professionnelles» et de la note d’expérience de l’enseignement des connaissances professionnelles est au moins égale à 4, et
+- b.[^18] …
 - c. la note globale est supérieure ou égale à 4.
 
 <sup>2</sup>
@@ -227,7 +220,7 @@ La note globale correspond à la moyenne, arrondie à la première décimale, de
 - c. note d’expérience de l’enseignement des connaissances professionnelles: coefficient 1;
 - d. culture générale: coefficient 1.
 
-<sup>3</sup> La note d’expérience de l’enseignement des connaissances professionnelles est donnée par la moyenne des notes correspondantes des bulletins semestriels.
+<sup>3</sup> La note d’expérience de l’enseignement des connaissances professionnelles correspond à la moyenne, arrondie à une note entière ou à une demi-note, des six notes de l’enseignement des connaissances professionnelles figurant dans les bulletins semestriels.[^19]
 
 ###### Art. 19 Répétitions
 
@@ -245,7 +238,7 @@ Pour les personnes qui ont suivi la formation préalable hors du cadre de la for
 
 <sup>1</sup> La personne qui a réussi la procédure de qualification reçoit le certificat fédéral de capacité (CFC).
 
-<sup>2</sup> Le CFC autorise ses titulaires à porter le titre légalement protégé d’«esthéticienne CFC/esthéticien CFC».
+<sup>2</sup> Le CFC autorise ses titulaires à porter le titre légalement protégé d’«esthéticienne CFC»/«esthéticien CFC».[^20]
 
 <sup>3</sup>
 
@@ -254,7 +247,7 @@ Le bulletin de notes mentionne:
 - a. la note globale;
 - b. les notes de chaque domaine de qualification ainsi que la note d’expérience de l’enseignement des connaissances professionnelles.
 
-# Section 10 <br>Commission suisse pour le développement professionnel et la qualité <br>de la formation des esthéticiens CFC
+# Section 10[^21] Commission suisse pour le développement professionnel et la qualité de la formation des esthéticiens CFC
 
 ###### Art. 22
 
@@ -263,22 +256,24 @@ Le bulletin de notes mentionne:
 La Commission suisse pour le développement professionnel et la qualité de la formation des esthéticiens CFC (commission) est composée:
 
 - a. de quatre représentants de l’association Schweizer Fachverband für Kosmetik (SFK);
-- b. d’un représentant de l’Association Suisse des Esthéticiennes Certificat Fédéral de Capacité (ASECFC);
-- c. d’un représentant de l’Association Genevoise d’Esthéticiennes (AGE);
-- d. d’un représentant de l’Associazione Estetiste della Svizzera Italiana (AESI);
-- e. de deux représentants du corps des enseignants spécialisés;
-- f. d’au moins un représentant de la Confédération et d’au moins un représentant des cantons.
+- b. d’un représentant de l’Association Suisse des Esthéticiennes avec Certificat Fédéral de Capacité (ASE CFC);
+- c. d’un représentant de l’Associazione Estetiste della Svizzera Italiana (AESI);
+- d. de deux à trois représentants du corps enseignant;
+- e. d’au moins un représentant de la Confédération et d’au moins un représentant des cantons.
 
 <sup>2</sup> Les régions linguistiques sont représentées équitablement.
 
-<sup>3</sup> La commission ne tombe pas dans le champ d’application de l’ordonnance du 3 juin 1996 sur les commissions[^6]. Elle s’auto-constitue.
+<sup>3</sup> La commission s’auto-constitue.
 
 <sup>4</sup>
 
-La commission est chargée des tâches suivantes:
+Elle est chargée des tâches suivantes:
 
-- a. Adapter régulièrement, au moins tous les 5 ans, le plan de formation décrit à l’art. 10 aux développements économiques, technologiques et didactiques. Intégrer, le cas échéant, de nouveaux aspects organisationnels de la formation professionnelle initiale. Toute modification requiert l’approbation des représentants de la Confédération et des cantons au sens de l’al. 1, let. f.
-- b. Proposer au SEFRI toute modification de la présente ordonnance induite par des développements constatés, pour autant que ceux-ci touchent aux dispositions de la présente ordonnance, notamment à celles concernant les compétences décrites aux art. 4 à 6.
+- a. examiner régulièrement, au moins tous les 5 ans, l’ordonnance et le plan de formation en fonction des développements économiques, technologiques, écologiques et didactiques; intégrer, le cas échéant, de nouveaux aspects organisationnels de la formation professionnelle initiale;
+- b. demander à l’organisation du monde du travail compétente de proposer au SEFRI des modifications de l’ordonnance, pour autant que les développements constatés requièrent une adaptation de cette dernière;
+- c. proposer à l’organisation du monde du travail compétente de modifier le plan de formation, pour autant que les développements constatés requièrent une adaptation de ce dernier;
+- d. prendre position sur les instruments de validation des acquis de l’expérience;
+- e. prendre position sur les instruments servant à promouvoir la qualité de la formation professionnelle initiale, en particulier sur les dispositions d’exécution relatives aux procédures de qualification.
 
 # Section 11 Dispositions finales
 
@@ -288,8 +283,8 @@ La commission est chargée des tâches suivantes:
 
 Sont abrogés:
 
-- a. le règlement du 12 juin 1992 (modification du 3 septembre 1996) concernant l’apprentissage et l’examen de fin d’apprentissage d’esthéticien[^7];
-- b. le programme d’enseignement professionnel du 12 juin 1992 pour les esthéticiens[^8].
+- a. le règlement du 12 juin 1992 (modification du 3 septembre 1996) concernant l’apprentissage et l’examen de fin d’apprentissage d’esthéticien[^22];
+- b. le programme d’enseignement professionnel du 12 juin 1992 pour les esthéticiens[^23].
 
 <sup>2</sup> L’approbation du règlement du 1<sup>er</sup> octobre 1987 concernant les cours d’introduction pour les esthéticiens est révoquée.
 
@@ -299,17 +294,39 @@ Sont abrogés:
 
 <sup>2</sup> Si elles en font la demande, les personnes qui répètent jusqu’au 31 décembre 2011 l’examen de fin d’apprentissage d’esthéticien verront leurs prestations appréciées selon l’ancien droit.
 
+###### Art. 24a[^24] Dispositions transitoires concernant la modification du 18 octobre 2016
+
+<sup>1</sup> Les personnes qui ont commencé leur formation d’esthéticien avant l’entrée en vigueur de la modification du 18 octobre 2016 l’achèvent selon l’ancien droit.
+
+<sup>2</sup> Si elles en font la demande, les personnes qui répètent jusqu’au 31 décembre 2021 l’examen final d’esthéticien verront leurs prestations appréciées selon l’ancien droit.
+
 ###### Art. 25 Entrée en vigueur
 
 <sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2007.
 
 <sup>2</sup> Les dispositions relatives à la procédure de qualification, au certificat et au titre (art. 16 à 21) entrent en vigueur le 1<sup>er</sup> janvier 2010.
 
-[^1]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-[^2]: RS 412.10
-[^3]: RS 412.101
-[^4]: RS 412.101.241
-[^5]: RS 412.101.241
-[^6]: RS 172.31
-[^7]: FF 1996 V 128
-[^8]: FF 1992 V 844
+[^1]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+[^2]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^3]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 18 oct. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3647).
+[^4]: RS 412.10
+[^5]: RS 412.101
+[^6]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 18 oct. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3647).
+[^7]: RS 412.101.241
+[^8]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 18 oct. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3647).
+[^9]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 18 oct. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3647).
+[^10]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 18 oct. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3647).
+[^11]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 18 oct. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3647).
+[^12]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 18 oct. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3647).
+[^13]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 18 oct. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3647).
+[^14]: Introduit par le ch. I de l’O du SEFRI du 18 oct. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3647).
+[^15]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 18 oct. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3647).
+[^16]: Abrogé par le ch. I de l’O du SEFRI du 18 oct. 2016, avec effet au 1er janv. 2017 (RO 2016 3647).
+[^17]: RS 412.101.241
+[^18]: Abrogée par le ch. I de l’O du SEFRI du 18 oct. 2016, avec effet au 1er janv. 2017 (RO 2016 3647).
+[^19]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 18 oct. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3647).
+[^20]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 18 oct. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3647).
+[^21]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 18 oct. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3647).
+[^22]: FF 1996 V 128
+[^23]: FF 1992 V 844
+[^24]: Introduit par le ch. I de l’O du SEFRI du 18 oct. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3647).

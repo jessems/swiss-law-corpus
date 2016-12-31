@@ -4,8 +4,8 @@ sr: "412.101.220.39"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/68"
 title: "Ordinanza della SEFRI del 12 dicembre 2006 sulla formazione professionale di base Estetista con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/68/20130101/it/xml/fedlex-data-admin-ch-eli-cc-2007-68-20130101-it-xml.xml"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/68/20170101/it/xml/fedlex-data-admin-ch-eli-cc-2007-68-20170101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,16 +13,14 @@ format: "akn"
 
 Ordinanza della SEFRI**[^1]** <br>sulla formazione professionale di base <br>Estetista con attestato federale di <br>capacità (AFC)
 
-del 12 dicembre 2006 (Stato 1° gennaio 2013)
+del 12 dicembre 2006 (Stato 1° gennaio 2017) (Stato 1° gennaio 2017)
 
-| 82112 | Estetista AFC |
+| 82112 | Estetista AFC Kosmetikerin EFZ/Kosmetiker EFZ Esthéticienne CFC/Esthéticien CFC |
 |---|---|
-|  | Kosmetikerin EFZ/Kosmetiker EFZ |
-|  | Esthéticienne CFC/Esthéticien CFC |
 
-La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
+La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI), *[^2]*
 
-visto l’articolo 19 della legge federale del 13 dicembre 2002[^2] sulla formazione professionale (LFPr);<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^3] sulla formazione <br>professionale (OFPr),
+visto l’articolo 19 della legge federale del 13 dicembre 2002[^3] sulla <br>formazione professionale (LFPr); <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^4] sulla <br>formazione professionale (OFPr),
 
 ordina:
 
@@ -64,7 +62,7 @@ La competenza professionale comprende conoscenze e capacità nei seguenti ambiti
 La competenza metodologica comprende conoscenze e capacità nei seguenti ambiti:
 
 - a. tecniche di lavoro e risoluzione di problemi;
-- b. approccio reticolare, orientato al processo, a livello teorico e operativo;
+- b.[^5] approccio reticolare, orientato al processo, a livello teorico e operativo;
 - c. strategie d’informazione e di comunicazione;
 - d. pensiero sistemico;
 - e. strategie d’apprendimento;
@@ -113,33 +111,24 @@ La competenza sociale e personale comprende conoscenze e capacità nei seguenti 
 
 # Sezione 5: Piano di formazione e cultura generale
 
-###### Art. 10 Piano di formazione
+###### Art. 10[^6] Piano di formazione
 
-<sup>1</sup> Al momento dell’entrata in vigore della presente ordinanza è disponibile un piano di formazione, redatto dalle competenti organizzazioni del mondo del lavoro e approvato dalla SEFRI.
+<sup>1</sup> Al momento dell’entrata in vigore della presente ordinanza è disponibile un piano di formazione emanato dalla competente organizzazione del mondo del lavoro e approvato dalla SEFRI.
 
 <sup>2</sup>
 
-Esso specifica le competenze operative di cui agli articoli da 4 a 6 come segue:
+Il piano di formazione:
 
-- a. spiega la loro rilevanza per la formazione professionale di base;
-- b. definisce il tipo di comportamento atteso in determinate situazioni di lavoro;
-- c. precisa le competenze operative mediante obiettivi di valutazione concreti;
+- a. riporta i contenuti della formazione di base e le disposizioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente e determina quali competenze operative vengono trasmesse e apprese in ciascun luogo di formazione;
+- b. riporta la griglia delle lezioni della scuola professionale;
+- c. designa l’ente responsabile dei corsi interaziendali e definisce l’organizzazione dei corsi e la loro ripartizione sulla durata della formazione professionale di base;
 - d. rapporta coerentemente le competenze operative alle procedure di qualificazione, di cui precisa le modalità.
 
-<sup>3</sup>
-
-Il piano di formazione stabilisce inoltre:
-
-- a. la struttura curricolare della formazione professionale di base;
-- b. l’organizzazione dei corsi interaziendali e la loro ripartizione sulla durata della formazione professionale di base;
-- c. i campi di qualificazione menzionati nel certificato delle note di cui all’articolo 21 capoverso 3 e rilevanti per le ripetizioni di cui all’articolo 19;
-- d. le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente.
-
-<sup>4</sup> Al piano di formazione è allegato l’elenco della documentazione concernente la realizzazione della formazione professionale di base per estetista AFC con indicazione di titolo, data e centro di distribuzione.
+<sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti per la promozione della qualità della formazione professionale di base con indicazione del centro di distribuzione.
 
 ###### Art. 11 Cultura generale
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^4]3 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^7] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 # Sezione 6: Requisiti per gli operatori della formazione nell’azienda di tirocinio
 
@@ -153,30 +142,33 @@ I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere
 
 ###### Art. 13 Numero massimo di persone in formazione
 
-<sup>1</sup>
+<sup>1</sup> Nelle aziende che impiegano un formatore al 100 per cento o due formatori ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione.[^8]
 
-In un’azienda può svolgere il tirocinio una persona in formazione se:
+<sup>2</sup> Per ogni altro specialista occupato al 100 per cento o per ogni due specialisti in più occupati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione in più.[^9]
 
-- a. è occupato al 100 per cento un formatore qualificato; oppure
-- b. sono occupati due formatori qualificati, ciascuno almeno al 60 per cento.
+<sup>3</sup> È considerato specialista il titolare di un attestato federale di capacità o di una qualifica equivalente nel campo della persona in formazione.[^10]
 
-<sup>2</sup> Quando una persona arriva all’ultimo anno della formazione professionale di base, un’altra persona in formazione può iniziare il tirocinio.
-
-<sup>3</sup> Per ogni altro specialista occupato al 100 per cento o per ogni due specialisti occupati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione in più.
-
-<sup>4</sup> È considerato specialista il titolare di un attestato di capacità nel campo della persona in formazione o chi dispone di una qualifica equivalente.
+<sup>4</sup> Nelle aziende che possono impiegare solo una persona in formazione una seconda persona può iniziare il tirocinio quando la prima arriva all’ultimo anno della formazione professionale di base.[^11]
 
 <sup>5</sup> In casi particolari l’autorità cantonale può autorizzare il superamento del numero massimo di persone in formazione per le aziende di tirocinio che da più anni svolgono la loro funzione di formazione con un successo superiore alla media.
 
-# Sezione 7: Documentazione dell’apprendimento e delle prestazioni
+# Sezione 7: Documentazione dell’apprendimento, rapporto di formazione e documentazione delle prestazioni[^12]
 
-###### Art. 14 Documentazione dell’apprendimento in azienda
+###### Art. 14[^13] Documentazione dell’apprendimento
 
-<sup>1</sup> La persona in formazione tiene una documentazione dell’apprendimento, in cui annota regolarmente i principali lavori eseguiti, le capacità acquisite e le esperienze fatte in azienda.
+<sup>1</sup> Nel corso della formazione professionale pratica la persona in formazione tiene una documentazione dell’apprendimento in cui annota regolarmente i principali lavori eseguiti, le capacità acquisite e le esperienze fatte in azienda.
 
-<sup>2</sup> Il formatore controlla e firma tale documentazione una volta a trimestre. La discute con la persona in formazione almeno una volta al semestre.
+<sup>2</sup> Il formatore controlla e firma la documentazione dell’apprendimento almeno una volta al semestre. La discute con la persona in formazione almeno una volta al semestre.
 
-<sup>3</sup> Alla fine di ogni semestre il formatore rileva in un rapporto scritto il livello raggiunto dalla persona in formazione.
+###### Art. 14a[^14] Rapporto di formazione
+
+<sup>1</sup> Alla fine di ogni semestre, il formatore rileva in un rapporto il livello raggiunto dalla persona in formazione. Per farlo si basa sulle prestazioni nella formazione professionale pratica e sui resoconti delle prestazioni nella scuola professionale e nei corsi interaziendali. Discute il rapporto con la persona in formazione.
+
+<sup>2</sup> Se necessario, il formatore e la persona in formazione concordano misure per il raggiungimento degli obiettivi di formazione e fissano apposite scadenze. Le misure e le decisioni adottate vengono messe per iscritto.
+
+<sup>3</sup> Dopo la scadenza prefissata il formatore verifica l’efficacia delle misure concordate e riporta l’esito nel successivo rapporto di formazione.
+
+<sup>4</sup> Se gli obiettivi non sono stati raggiunti o se è a rischio il buon esito della formazione, il formatore lo comunica per iscritto alle parti contraenti e all’autorità cantonale.
 
 ###### Art. 15 Documentazione delle prestazioni nella formazione scolastica e nella formazione di base organizzata dalla scuola
 
@@ -192,9 +184,13 @@ Gli operatori della formazione scolastica e della formazione di base organizzata
 
 - a. secondo le disposizioni della presente ordinanza;
 - b. in un istituto di formazione autorizzato dal Cantone; o
-- c. al di fuori di un ciclo di formazione regolare e dimostra di soddisfare i requisiti per l’esame finale.
+- c.[^15]
+  al di fuori di un ciclo di formazione regolamentato, se:
+  - 1. ha maturato l’esperienza professionale di cui all’articolo 32 OFPr,
+  - 2. di tale esperienza professionale ha svolto almeno tre anni nel campo dell’estetista AFC, e
+  - 3. rende verosimile il possesso dei requisiti per l’esame finale (art. 17 cpv. 1).
 
-<sup>2</sup> Dell’esperienza professionale richiesta per l’ammissione a una procedura di qualificazione di cui all’articolo 32 OFPr devono essere stati svolti almeno tre anni nel campo di attività dell’estetista AFC.
+<sup>2</sup> …[^16]
 
 ###### Art. 17 Oggetto, durata e svolgimento
 
@@ -206,7 +202,7 @@ Nell’esame finale vengono esaminati i campi di qualificazione sotto elencati n
 
 - a. lavoro pratico, della durata da sette a otto ore. La persona in formazione deve dimostrare di essere in grado di eseguire, in modo professionalmente corretto e adeguato alle necessità e alla situazione, le attività richieste per un lavoro prestabilito o in situazioni date. La documentazione dell’apprendimento e dei corsi interaziendali può essere consultata come ausilio;
 - b. conoscenze professionali della durata da tre a quattro ore. L’esame è orale e/o scritto. Se si svolge un esame orale, la durata massima è di un’ora.
-- c. cultura generale. Per l’esame finale nel campo di qualificazione «cultura generale» fa stato l’ordinanza della SEFRI del 27 aprile 2006[^5]4 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. cultura generale. Per l’esame finale nel campo di qualificazione «cultura generale» fa stato l’ordinanza della SEFRI del 27 aprile 2006[^17] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 ###### Art. 18 Superamento
 
@@ -215,7 +211,7 @@ Nell’esame finale vengono esaminati i campi di qualificazione sotto elencati n
 L’esame finale è superato se:
 
 - a. per il campo di qualificazione «lavoro pratico» viene attribuito il 4 o una nota superiore;
-- b. la media delle note del campo di qualificazione «conoscenze professionali» e della nota scolastica relativa all’insegnamento professionale raggiunge o supera il 4; e
+- b.[^18] …
 - c. la nota complessiva raggiunge o supera il 4.
 
 <sup>2</sup>
@@ -227,7 +223,7 @@ La nota complessiva è data dalla media arrotondata a un decimale delle seguenti
 - c. nota scolastica relativa all’insegnamento professionale: conta una volta sola;
 - d. cultura generale: conta una volta sola.
 
-<sup>3</sup> La nota scolastica relativa all’insegnamento professionale è data dalla media di tutte le relative note semestrali.
+<sup>3</sup> Per nota scolastica relativa all’insegnamento professionale si intende la media arrotondata al punto o al mezzo punto della somma delle sei note delle pagelle semestrali relative all’insegnamento delle conoscenze professionali.[^19]
 
 ###### Art. 19 Ripetizioni
 
@@ -245,7 +241,7 @@ Per le persone che hanno assolto la formazione diversamente da quanto disciplina
 
 <sup>1</sup> Chi ha superato la procedura di qualificazione, riceve l’attestato federale di capacità (AFC).
 
-<sup>2</sup> L’attestato federale di capacità conferisce al titolare il diritto di avvalersi della designazione legalmente protetta di «estetista AFC».
+<sup>2</sup> L’attestato federale di capacità conferisce il diritto di avvalersi del titolo legalmente protetto di «estetista AFC».[^20]
 
 <sup>3</sup>
 
@@ -254,31 +250,33 @@ Nel certificato delle note figurano:
 - a. la nota complessiva;
 - b. le note di ogni campo di qualificazione e la nota scolastica relativa all’insegnamento professionale.
 
-# Sezione 10: Commissione svizzera per lo sviluppo professionale e la qualità <br>per estetisti AFC
+# Sezione 10:[^21] Commissione svizzera per lo sviluppo professionale e la qualità per estetisti AFC
 
 ###### Art. 22
 
 <sup>1</sup>
 
-La Commissione svizzera per lo sviluppo professionale e la qualità per estetisti AFC ha la seguente composizione:
+La Commissione svizzera per lo sviluppo professionale e la qualità della formazione per estetisti AFC ha la seguente composizione:
 
 - a. quattro rappresentanti dell’Associazione professionale svizzera d’estetica (APSE);
-- b. un rappresentante dell’Association Suisse des Esthéticiennes Certificat Fédéral de Capacité (ASECFC);
-- c. un rappresentante dell’Association Genevoise d’Estéticiennes (AGE);
-- d. un rappresentante dell’Associazione Estetiste della Svizzera Italiana (AESI);
-- e. due rappresentanti dei docenti di materie professionali;
-- f. almeno un rappresentante, rispettivamente, della Confederazione e dei Cantoni.
+- b. un rappresentante dell’Association Suisse des Esthéticiennes avec Certificat Fédéral de Capacité (ASE CFC);
+- c. un rappresentante dell’Associazione Estetiste della Svizzera Italiana (AESI);
+- d. due o tre rappresentanti dei docenti delle scuole professionali;
+- e. almeno un rappresentante, rispettivamente, della Confederazione e dei Cantoni.
 
-<sup>2</sup> Le regioni linguistiche devono essere adeguatamente rappresentate.
+<sup>2</sup> Le regioni linguistiche sono adeguatamente rappresentate.
 
-<sup>3</sup> La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno 1996 sulle commissioni[^6]5. Essa si autocostituisce.
+<sup>3</sup> La Commissione si autocostituisce.
 
 <sup>4</sup>
 
-La Commissione ha i seguenti compiti:
+Essa svolge in particolare i seguenti compiti:
 
-- a. adegua costantemente, ma almeno ogni cinque anni, il piano di formazione di cui all’articolo 10 agli sviluppi economici, tecnologici e didattici. A tal fine tiene conto di eventuali nuovi aspetti organizzativi della formazione professionale di base. Le modifiche devono essere approvate dai rappresentanti della Confederazione e dei Cantoni di cui al capoverso 1 lettera f;
-- b. richiede alla SEFRI modifiche della presente ordinanza, qualora gli sviluppi osservati interessino disposizioni della stessa, segnatamente le competenze di cui agli articoli da 4 a 6.
+- a. verifica costantemente, ma almeno ogni cinque anni, l’ordinanza sulla formazione professionale di base e il piano di formazione in relazione agli sviluppi economici, tecnologici, ecologici e didattici. Nella verifica tiene conto di eventuali nuovi aspetti organizzativi della formazione professionale di base;
+- b. chiede alla competente organizzazione del mondo del lavoro di presentare alla SEFRI una domanda di modifica dell’ordinanza sulla formazione professionale di base, qualora gli sviluppi osservati la rendano necessaria;
+- c. chiede all’organizzazione del mondo del lavoro l’adeguamento del piano di formazione, qualora gli sviluppi osservati lo rendano necessario;
+- d. esprime un parere riguardo agli strumenti per la validazione degli apprendimenti acquisiti;
+- e. esprime un parere riguardo agli strumenti per la promozione della qualità della formazione professionale di base, in particolare sulle disposizioni esecutive concernenti le procedure di qualificazione.
 
 # Sezione 11: Disposizioni finali
 
@@ -288,8 +286,8 @@ La Commissione ha i seguenti compiti:
 
 Sono abrogati:
 
-- a. il regolamento del 12 giugno 1992[^7]6 (modifica del 3 settembre 1996) concernente il tirocinio e l’esame finale di tirocinio per estetisti;
-- b. il programma del 12 giugno 1992[^8]7 per l’insegnamento professionale degli estetisti.
+- a. il regolamento del 12 giugno 1992[^22] (modifica del 3 settembre 1996) concernente il tirocinio e l’esame finale di tirocinio per estetisti;
+- b. il programma del 12 giugno 1992[^23] per l’insegnamento professionale degli estetisti.
 
 <sup>2</sup> L’approvazione del regolamento del 1° ottobre 1987 concernente i corsi d’introduzione per estetisti è revocata.
 
@@ -299,17 +297,39 @@ Sono abrogati:
 
 <sup>2</sup> Fino al 31 dicembre 2011, chi ripete l’esame finale di tirocinio per estetista viene valutato, su richiesta, in base al diritto previgente.
 
+###### Art. 24a[^24] Disposizioni transitorie relative alla modifica del 18 ottobre 2016
+
+<sup>1</sup> Le persone che hanno iniziato la formazione di estetista prima dell’entrata in vigore della modifica del 18 ottobre 2016, la portano a termine in base al diritto anteriore.
+
+<sup>2</sup> Chi ripete l’esame finale di tirocinio per estetista entro il 31 dicembre 2021, viene valutato, su richiesta, in base al diritto anteriore.
+
 ###### Art. 25 Entrata in vigore
 
 <sup>1</sup> La presente ordinanza entra in vigore il 1° gennaio 2007.
 
 <sup>2</sup> Le disposizioni concernenti la procedura di qualificazione, le attestazioni e il titolo (art. da 16 a 21) entrano in vigore il 1° gennaio 2010.
 
-[^1]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2013.
-[^2]: SR 412.10
-[^3]: SR 412.101
-[^4]: 3 RS 412.101.241
-[^5]: 4 RS 412.101.241
-[^6]: 5 RS 172.31
-[^7]: 6 FF 1996 V117
-[^8]: 7 FF 1992 V677
+[^1]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013.
+[^2]: Nuovo testo giusta il n. I dell’O della SEFRI del 18 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 3647).
+[^3]: RS 412.10
+[^4]: RS 412.101
+[^5]: Nuovo testo giusta il n. I dell’O della SEFRI del 18 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 3647).
+[^6]: Nuovo testo giusta il n. I dell’O della SEFRI del 18 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 3647).
+[^7]: RS 412.101.241
+[^8]: Nuovo testo giusta il n. I dell’O della SEFRI del 18 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 3647).
+[^9]: Nuovo testo giusta il n. I dell’O della SEFRI del 18 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 3647).
+[^10]: Nuovo testo giusta il n. I dell’O della SEFRI del 18 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 3647).
+[^11]: Nuovo testo giusta il n. I dell’O della SEFRI del 18 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 3647).
+[^12]: Nuovo testo giusta il n. I dell’O della SEFRI del 18 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 3647).
+[^13]: Nuovo testo giusta il n. I dell’O della SEFRI del 18 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 3647).
+[^14]: Introdotto dal n. I dell’O della SEFRI del 18 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 3647).
+[^15]: Nuovo testo giusta il n. I dell’O della SEFRI del 18 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 3647).
+[^16]: Abrogato dal n. I dell’O della SEFRI del 18 ott. 2016, con effetto dal 1° gen. 2017 (RU 2016 3647).
+[^17]: RS 412.101.241
+[^18]: Abrogata dal n. I dell’O della SEFRI del 18 ott. 2016, con effetto dal 1° gen. 2017 (RU 2016 3647).
+[^19]: Nuovo testo giusta il n. I dell’O della SEFRI del 18 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 3647).
+[^20]: Nuovo testo giusta il n. I dell’O della SEFRI del 18 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 3647).
+[^21]: Nuovo testo giusta il n. I dell’O della SEFRI del 18 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 3647).
+[^22]: FF 1996 V117
+[^23]: FF 1992 V677
+[^24]: Introdotto dal n. I dell’O della SEFRI del 18 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 3647).
