@@ -1,66 +1,61 @@
 ---
 jurisdiction: "BS"
 number: "RiE 412.100"
-title: "Vereinbarung betreffend die kommunalen Kindergärten und Primarschulen zwischen dem Kanton Basel-Stadt und den Gemeinden Bettingen und Riehen"
+title: "Vereinbarung zwischen dem Kanton Basel-Stadt und den Gemeinden Bettingen und Riehen betreffend die kommunale Primarstufe"
 lang: "de"
-version: "2015-12-28"
-source: "https://www.lexfind.ch/tolv/21524/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/21530/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4913"
 format: "pdf"
 ---
 
-Gemeindeschulen: Vereinbarung mit BS und Bettingen
+Gemeindeschulen: Vereinbarung mit Basel-Stadt und Bettingen
 
 RiE 412.100
 
-Vereinbarung betreffend die kommunalen Kindergärten und
-Primarschulen zwischen dem Kanton Basel-Stadt und den
-Gemeinden Bettingen und Riehen
-Vom 17. Februar 2009 (Stand 28. Dezember 2015)
-In Bezug auf die kommunale Trägerschaft von Kindergarten und
-Primarschule, nachstehend Gemeindeschulen genannt, vereinbaren
-1. der Kanton Basel-Stadt, nachstehend Kanton genannt,
-vertreten durch den Regierungsrat,
-und
-2. die Einwohnergemeinde Bettingen und die Einwohnergemeinde
-Riehen, nachstehend Gemeinden genannt,
-beide vertreten durch den Gemeinderat, handelnd unter dem Vorbehalt der Genehmigung durch die Gemeindeversammlung Bettingen
-bzw. durch den Einwohnerrat Riehen,
-gestützt auf §§ 2, 4, 16, 23 und 64 des Schulgesetzes des Kantons Basel-Stadt vom 4. April 1929 1) sowie § 12 des Finanz- und Lastenausgleichsgesetzes des Kantons Basel-Stadt vom 6. Juni 2007 2) was folgt:
+Vereinbarung zwischen dem Kanton Basel-Stadt und den
+Gemeinden Bettingen und Riehen betreffend die kommunale
+Primarstufe 1) (Schulvereinbarung Primarstufe)
+Vom 23. Februar 2016 (Stand 1. Januar 2017)
+In Bezug auf die kommunale Trägerschaft der kommunalen Primarstufe, nachstehend Gemeindeschulen genannt, vereinbaren der
+Kanton Basel-Stadt, nachstehend Kanton genannt, vertreten durch
+den Regierungsrat, und die Einwohnergemeinde Bettingen und die
+Einwohnergemeinde Riehen, nachstehend Gemeinden genannt, beide
+vertreten durch den Gemeinderat, handelnd mit Ermächtigung der
+Gemeindeversammlung Bettingen bzw. durch den Einwohnerrat Riehen,
+gestützt auf §§ 2a Abs. 2, 62 Abs. 4 und 145a Abs. 2 des Schulgesetzes des Kantons Basel-Stadt vom 4. April 1929 2),
+was folgt:
 
 1. Dienstleistungen des Kantons für die Gemeindeschulen
-§ 1.
+§ 1
 
 Vom Kanton finanzierte Dienstleistungen
 
-Für die Gemeindeschulen erbringen verschiedene kantonale Fachstellen zentrale Dienstleistungen gemäss Anhang 1, welcher integrierender Bestandteil dieser Vereinbarung ist.
+Der Kanton erbringt gegenüber den Gemeindeschulen die Dienstleistungen gemäss Anhang, welcher integrierender Bestandteil dieser
+Vereinbarung ist.
 2
 Diese Dienstleistungen werden durch den Kanton finanziert. Sie erfolgen entsprechend den im ganzen Kanton geltenden Modalitäten.
-3
-In gegenseitigem Einvernehmen zwischen den Gemeinden und dem
-zuständigen Departement der kantonalen Verwaltung kann die Liste
-der Dienstleistungen gemäss Anhang 1 durch schriftliche Vereinbarung ergänzt oder geändert werden. Die Änderungen werden dem Regierungsrat zur Kenntnis gebracht.
 1
 
-§ 2.
+§ 2
 
 Von den Gemeindeschulen abzugeltende Dienstleistungen
 
-Der Kanton kann auf Wunsch der Gemeinden weitere, im Anhang 1
+Der Kanton kann auf Wunsch der Gemeinden weitere, im Anhang
 nicht genannte Dienstleistungen für die Gemeindeschulen erbringen.
 2
-Der Gemeinderat Riehen, handelnd für die Gemeinden, und das zuständige Departement schliessen für diese Dienstleistungen separate
-Vereinbarungen.
+Der Gemeinderat Riehen, handelnd für die Gemeinden, und das zuständige Departement, handelnd für den Kanton, schliessen für diese
+Dienstleistungen separate Vereinbarungen.
 3
-Die Dienstleistungen werden von den Gemeindeschulen zu kostendeckenden Preisen vergütet. Die Berechnung der Abgeltung erfolgt
-auf der Basis der Kostenrechnung des Kantons.
+Die Gemeindeschulen vergüten die Dienstleistungen zu kostendeckenden Preisen. Die Berechnung der Abgeltung erfolgt auf der Basis
+der Kostenrechnung des Kantons.
 1
 
-1)
+Vom Regierungsrat des Kantons Basel-Stadt genehmigt am 23. 2. 2016 und
+am 13. 12. 2016.
 2)
-
 SG 410.100.
-SG 170.600.
+1)
 
 1
 
@@ -68,21 +63,21 @@ RiE 412.100
 
 Riehen: Einwohnergemeinde
 
-2. Beteiligung der Gemeinden an kantonalen Projekten
-§ 3.
-Bei kantonalen Projekten werden die Gemeindeschulen in gleichem
-Masse an der Weiterentwicklung der Schulen beteiligt wie die vom
+2. Beteiligung der Gemeinden an kantonalen Projekten zur
+Schulentwicklung
+§ 3
+
+Kantonale Projekte zur Schulentwicklung
+
+An kantonalen Projekten zur Weiterentwicklung der Schulen werden die Gemeindeschulen in gleichem Masse beteiligt wie die vom
 Kanton geführten Schulen.
 2
-Projekt- und allfällige Weiterbildungskosten gehen zu Lasten des
-Kantons.
-3
-Resultieren aus einem Projekt Mehr- oder Minderkosten für den ordentlichen Betrieb der Schulen, so richten sich allfällige Ausgleichszahlungen nach §§ 16ff. dieser Vereinbarung.
+Projektkosten gehen zu Lasten des Kantons.
 1
 
 3. Innerkantonaler und interkantonaler Wohnortwechsel
 A. Innerkantonaler Wohnortwechsel
-§ 4.
+§ 4
 
 Grundsatz
 
@@ -97,7 +92,7 @@ betreut, so ist der Tagesaufenthaltsort des Kindes massgebend für die
 Zuteilung zu einer Schule.
 1
 
-§ 5.
+§ 5
 
 Bewilligung
 
@@ -109,23 +104,16 @@ Eine Bewilligung ist nicht nötig, wenn der Wohnortwechsel drei Monate oder weni
 bis zum Ende des laufenden Schuljahres in der bisherigen Schule verbleibt.
 1
 
-§ 6.
+§ 6
 
 Verfahren
 
-Die Erziehungsberechtigten des Kindes stellen einen schriftlichen
-und begründeten Antrag an die Schulleitung der betroffenen Schule.
+Die Erziehungsberechtigten des Kindes stellen einen schriftlich begründeten Antrag an die Schulleitung der betroffenen Schule.
 2
 Die Schulleitung der betroffenen Schule entscheidet nach Rücksprache mit der kantonalen Volksschulleitung bzw. der Leitung Gemeindeschulen. Sie berücksichtigt dabei die persönliche Situation des Kindes und der Erziehungsberechtigten.
 1
 
-2
-
-Gemeindeschulen: Vereinbarung mit BS und Bettingen
-
-§ 7.
-
-RiE 412.100
+§ 7
 
 Kosten
 
@@ -135,179 +123,176 @@ verrechnet.
 1
 2
 
+2
+
+Gemeindeschulen: Vereinbarung mit Basel-Stadt und Bettingen
+
+RiE 412.100
+
 B. Interkantonaler Wohnortwechsel
-§ 8.
+§ 8
+
+Entscheid und Finanzierung
+
 Bei einem Wohnortwechsel von einem anderen Kanton in den
 Kanton Basel-Stadt oder umgekehrt ist der Kanton für den Entscheid
 über den Verbleib in der bisherigen Schule oder über den vorzeitigen
-Eintritt in die Schule am künftigen Wohnort zuständig. Entscheid und
-Finanzierung richten sich nach den jeweils geltenden Bestimmungen
-des Regionalen Schulabkommens (RSA 2000 bzw. 2009) 3) bzw. der
-Interkantonalen Vereinbarung für Soziale Einrichtungen (IVSE) vom
-13. Dezember 2002 4).
-1
-
-4. Übergangsbestimmungen
-§ 9.
-
-Tagesstrukturen
-
-Die Gemeinden übernehmen die zum Zeitpunkt der Kommunalisierung der Gemeindeschulen bestehenden Tagesstruktur-Angebote (Tagesschulen, Mittagstische und Tagesferien) für die Schülerinnen und
-Schüler im Kindergarten- und Primarschulalter.
-1
-
-§ 10.
-
-Personal
-
-Die Gemeinde Riehen übernimmt mit Ausnahme der Schulhauswartinnen und Schulhauswarte das zum Zeitpunkt der Kommunalisierung
-für die Primarschulen Riehen und Bettingen und den Kindergarten
-Bettingen tätige Personal.
+Eintritt in die Schule am künftigen Wohnort zuständig.
 2
-Die Anstellung erfolgt gemäss den personalrechtlichen Bestimmungen der Gemeinde Riehen. Die wesentlichen Rechte und Pflichten aus
-dem bisherigen Vertragsverhältnis mit dem Kanton werden von der
-Gemeinde übernommen. Der Besitzstand der Besoldung wird unter
-Berücksichtigung der in Zukunft erwarteten Dienstaltersgeschenke
-garantiert.
+Entscheid und Finanzierung richten sich nach den jeweils geltenden
+Bestimmungen des Regionalen Schulabkommens über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen
+(RSA 2009) vom 23. November 2007 oder der Interkantonalen Vereinbarung für Soziale Einrichtungen (IVSE) vom 13. Dezember 2002.
 1
 
-SG 419.700. Die gültige RSA-Liste ist im Internet unter http://nwedk.dedk.ch abrufbar.
-4)
-SG 869.100.
-3)
+4. Schulraum der Gemeindeschulen
+§ 9
+
+Schulraum Riehen
+
+Der Schulraum für die Primarschulen Riehen, einschliesslich Tagesstrukturangebote, ehemalige Rektoratsgebäude am Erlensträsschen
+und Turnhalle Niederholz, geht per 1. Januar 2017 ins Eigentum der
+Gemeinde Riehen über. Ab diesem Zeitpunkt ist die Gemeinde Riehen für die ausserschulische Nutzung durch Dritte zuständig.
+2
+Das Schulhaus Niederholz bleibt im Eigentum des Kantons.
+3
+Die Gemeinden stellen die Turnhalle Niederholz dem Kanton gegen
+Miete zur Mitbenützung zur Verfügung. Das Erziehungsdepartement
+und die Gemeinde Riehen regeln die Einzelheiten in einer separaten
+Vereinbarung.
+4
+Sollte der Schulraum der Gemeindeschulen aufgrund veränderter
+Verhältnisse im Niederholzquartier knapp werden, suchen Kanton
+und Gemeinden gemeinsam nach Lösungen.
+5
+Der Kanton räumt der Gemeinde Riehen an der Parzelle des Niederholzschulhauses ein Vorkaufsrecht ein.
+1
+
+§ 10
+
+Schulraum Bettingen
+
+Das Schulhaus Bettingen, einschliesslich Kindergarten, geht nach
+Beendigung des Um- und Neubaus ins Eigentum der Gemeinde Bettingen über.
+1
+
+5. Übergangsbestimmungen
+§ 11
+
+Schulraum Riehen
+
+Vom 1. Januar 2017 bis zum 31. Dezember 2018 regelt eine Leistungsvereinbarung zwischen dem Erziehungsdepartement und dem
+Gemeinderat Riehen, handelnd für die Gemeinde Riehen, den
+Einkauf der Leistungen für den technischen und betrieblichen Unterhalt sowie die Hauswartung für die Primarschulen in Riehen.
+1
 
 3
 
 RiE 412.100
+§ 12
 
 Riehen: Einwohnergemeinde
 
-Treten im Zuge der kantonalen Schulharmonisierung Lehrpersonen,
-Fachpersonen und weitere Mitarbeitende, welche zuvor beim Kanton
-angestellt waren, zu den Gemeindeschulen über, so gilt Abs. 2 analog;
-die Anstellungsbedingungen richten sich im Übrigen nach der Ordnung für die Schulen der Gemeinden Bettingen und Riehen (Schulordnung) vom 25. März 2009 5) sowie den Bestimmungen im zugehörigen Schulreglement 6). 7)
-4
-Das Erziehungsdepartement regelt in einer Vereinbarung mit den
-Gemeindeschulen die Modalitäten der gegenseitigen Ausleihe von
-Lehrpersonen, die im Zusammenhang mit der Verlängerung der Primarschule und der Auflösung der Orientierungsschule während den
-Schuljahren 2013/14 bis 2015/16 an beiden Orten unterrichten. 8)
+Schulraum Bettingen
+
+Der Kanton stellt der Gemeinde Bettingen das Primarschulhaus Bettingen, einschliesslich Kindergarten, für die Zeit vom 1. Januar 2017
+bis zur Beendigung des Um- und Neubaus der Primarschule Bettingen bzw. bis zu dessen Eigentumsübertragung an die Gemeinde Bettingen mietweise zur Verfügung.
+2
+Der Kanton und die Gemeinde Bettingen schliessen zu diesem
+Zweck einen Mietvertrag auf der Basis einer Geschäftsraummiete ab.
+Seitens des Kantons wird der Mietvertrag von Immobilien BaselStadt abgeschlossen.
 3
-
-§ 11.
-
-Überweisung der Rückstellungen für das Lektionenguthaben der Lehrpersonen und für die Ferien- und Überzeitguthaben des übrigen Personals
-
-Das Erziehungsdepartement überweist der Gemeinde Riehen für
-das per 31. Juli 2009 vorhandene Ferien-, Lektionen- und Überzeitguthaben des vom Kanton übernommenen Personals den Betrag, der den
-Lohnkosten (inklusive Arbeitgeberbeiträge) zu diesem Zeitpunkt entspricht.
-2
-Gleich verfährt das Erziehungsdepartement im Zuge der Schulharmonisierung auch bei Mitarbeitenden, die bislang beim Kanton angestellt sind und nun zu den Gemeindeschulen wechseln. 9)
+Die Abteilung Sport / Sportamt des Erziehungsdepartements des
+Kantons ist bis zum Eigentumsübergang für die ausserschulische Nutzung durch Dritte zuständig.
 1
 
-§ 12.
+§ 13
 
-Schulraum
+Personal
 
-Der Kanton stellt den Gemeindeschulen den für die Primarschule
-erforderlichen Schulraum, einschliesslich Tagesstruktur-Angebote,
-mietweise zur Verfügung. Der Mietzins entspricht den internen Mietansätzen, die auch für die vom Kanton geführten Schulen berechnet
-werden. 10)
+Die Gemeinde Riehen übernimmt das Personal für die Schulhauswartung der Primarschulen in Riehen, welches am 31. Dezember 2018
+für die Primarschulen in Riehen tätig ist, per 1. Januar 2019.
 2
-Die schrittweise Übergabe der bislang von der Orientierungsschule
-benutzten Schulräume an die Gemeindeschulen sowie die Zuständigkeiten für den betrieblichen Unterhalt werden zwischen den entsprechenden Stellen des Erziehungsdepartements und den Gemeindeschulen direkt geregelt. 11)
+Die Anstellung erfolgt gemäss den personalrechtlichen Bestimmungen der Gemeinde Riehen. Die wesentlichen Rechte und Pflichten
+aus dem bisherigen Vertragsverhältnis mit dem Kanton werden von
+der Gemeinde übernommen. Der Besitzstand der Entlöhnung wird
+unter Berücksichtigung der in Zukunft erwarteten Dienstaltersgeschenke garantiert.
+3
+Die Gemeinde Riehen übernimmt keine bestehenden Ferien- und
+Überzeitguthaben (Stand 31. Dezember 2018) des betroffenen Personals.
+4
+Die Regelung der Schulhauswartung des Primarschulhauses Bettingen wird zwischen dem Erziehungsdepartement, handelnd für den
+Kanton, und dem Gemeinderat Bettingen, handelnd für die Gemeinde Bettingen, spätestens sechs Monate vor dem Eigentumsübergang
+des Primarschulhauses Bettingen vereinbart.
 1
 
-In der Fassung vom 24. 8. 2011 bzw. 30. 5. 2012; RiE 411.600.
-RiE 411.611.
-§ 10 Abs. 3 beigefügt durch Beschluss der Vertragspartner vom 18./3./4. 12.
-2012 (wirksam seit 3. 5. 2013).
-8)
-§ 10 Abs. 4 beigefügt durch Beschluss der Vertragspartner vom 18./3./4. 12.
-2012 (wirksam seit 3. 5. 2013).
-9)
-§ 11 Abs. 2 beigefügt durch Beschluss der Vertragspartner vom 18./3./4. 12.
-2012 (wirksam seit 3. 5. 2013).
-10)
-§ 12 Abs. 1 geändert durch Beschluss der Vertragspartner vom 18./3./4. 12.
-2012 (wirksam seit 3. 5. 2013).
-11)
-§ 12 Abs. 2 in der Fassung des Beschlusses der Vertragspartner vom 18./3./4.
-12. 2012 (wirksam seit 3. 5. 2013).
-5)
-6)
-7)
+6. Schlussbestimmungen
+§ 14
+
+Beilegung von Streitigkeiten
+
+Streitigkeiten aus dieser Vereinbarung sollen möglichst unter Ausschluss des Rechtswegs beigelegt werden.
+1
 
 4
 
-Gemeindeschulen: Vereinbarung mit BS und Bettingen
+Gemeindeschulen: Vereinbarung mit Basel-Stadt und Bettingen
 
 RiE 412.100
 
-Ob und gegebenenfalls wann die Schulliegenschaften ins Eigentum
-der Gemeinden übergehen sollen, ist Gegenstand der Gesamtüberprüfung des geltenden Finanz- und Lastenausgleichs per 2016. 12)
+Ist eine Verständigung nicht möglich, so entscheidet ein aus drei Personen bestehendes Schiedsgericht endgültig. Jede Partei bezeichnet
+von Fall zu Fall eine Schiedsrichterin oder einen Schiedsrichter, die
+zusammen ihre Vorsitzende bzw. ihren Vorsitzenden bestimmen.
+Kommt eine Partei ihrer Verpflichtung zu dieser Ernennung nicht
+nach, so ist diese oder dieser durch die vorsitzende Präsidentin oder
+den vorsitzenden Präsidenten des Zivilgerichts Basel-Stadt zu bestimmen. Können sich die zwei Schiedsrichterinnen resp. Schiedsrichter
+nicht auf eine dritte Person als Vorsitzende oder Vorsitzenden einigen, so wird das Präsidium durch die vorsitzende Präsidentin oder den
+vorsitzenden Präsidenten des baselstädtischen Verwaltungsgerichts
+bezeichnet. Im Übrigen gelten die Bestimmungen der Schweizerischen Zivilprozessordnung (Zivilprozessordnung, ZPO) vom 19. Dezember 2008 3) zur Schiedsgerichtsbarkeit.
+2
+
+§ 15
+
+Vereinbarungsdauer und Kündigung
+
+Die vorliegende Vereinbarung wird auf unbestimmte Zeit abgeschlossen.
+2
+Sie kann von jeder Vertragspartei schriftlich unter Einhaltung einer
+Kündigungsfrist von einem Jahr auf Ende eines Kalenderjahres gekündigt werden, frühestens auf Ende 2021.
+1
+
+§ 16
+
+Anschlusslösung und Weiterdauer der Verpflichtungen
+
+Die Parteien verpflichten sich, im Falle der Kündigung zu einer An schlusslösung Hand zu bieten.
+2
+Kündigt eine Partei die Vereinbarung, bleiben ihre Verpflichtungen
+aus dieser Vereinbarung für die zum Zeitpunkt der Auflösung in den
+Gemeindeschulen befindlichen Kinder bestehen, soweit dies im Interesse des Kindeswohls erforderlich ist und noch keine Anschlusslösung
+besteht.
+1
+
+§ 17
+
+Änderungen
+
+Spätere Gesetzesänderungen gehen dieser Vereinbarung vor.
+Die Parteien können im Rahmen ihrer Kompetenzen jederzeit einvernehmlich Änderungen dieser Vereinbarung beschliessen. Für die
+Änderung des Anhangs gilt Abs. 3.
 3
-
-§ 13.
-
-Schuleinrichtungen, Mobiliar und Gerätschaften
-
-Die zum Zeitpunkt der Kommunalisierung vorhandenen Einrichtungen, Mobiliar und Gerätschaften der Primarschule Riehen und Bettingen überlässt der Kanton den Gemeinden zu einem Betrag von CHF
-1. 13)
-2
-Zum gleichen Betrag überlässt der Kanton auch diejenigen Einrichtungen, Mobiliar und Gerätschaften in Schulräumen, die bislang der
-Orientierungsschule dienten und welche im Zuge der Schulharmonisierung an die Gemeindeschulen gehen. 14)
+Der Gemeinderat Riehen, handelnd für die Gemeinden Bettingen
+und Riehen, und das zuständige Departement, handelnd für den
+Kanton, können die Liste der Dienstleistungen gemäss Anhang durch
+schriftliche Vereinbarung ergänzen oder ändern. Die Änderungen
+werden dem Regierungsrat zur Kenntnis gebracht.
+4
+Die Parteien verpflichten sich, während der Vertragsdauer zu Vertragsänderungen Hand zu bieten, die auf Grund veränderter Verhältnisse notwendig werden.
 1
-
-§ 14.
-
-Schulfonds Bettingen und Riehen
-
-Die Gemeinden übernehmen die Schulfonds Bettingen und Riehen.
 2
-Die Fondsgelder sollen den Schülerinnen und Schülern in Bettingen
-und Riehen zugute kommen und können zur Unterstützung bedürftiger Schülerinnen und Schüler sowie für Schulbibliotheken, Mediatheken, Schulausflüge und dergleichen verwendet werden.
-3
-Die Gemeinden sind frei in der Organisation der Fonds.
-1
 
-§ 15. 15)
+3)
 
-Erstattung der Kosten für die Führung der Primarschule
-von Januar bis Juli 2009
-
-§ 16.
-
-Ausgleichszahlungen für die Primarschule 16)
-
-Gemäss § 12 Abs. 3 des Finanz- und Lastenausgleichsgesetzes vom 6.
-Juni 2007 werden für die ersten drei Schuljahre der kommunal geführten Primarschule nach Massgabe der tatsächlichen, durch die Kommunalisierung der Primarschule erfolgten finanziellen Belastung der
-Gemeinden Ausgleichszahlungen vom Kanton an die Gemeinden
-oder umgekehrt geleistet.
-2
-Aufgrund der veränderten Verhältnisse im Zuge der kantonalen
-Schulharmonisierung erfolgen die Ausgleichszahlungen bis ins Kalenderjahr 2015 weiterhin aufwandbezogen, gestützt auf die jährlichen
-Rechnungsergebnisse. 17)
-1
-
-§ 12 Abs. 3 beigefügt durch Beschluss der Vertragspartner vom 18./3./4. 12.
-2012 (wirksam seit 3. 5. 2013).
-§ 13 Abs. 1 geändert durch Beschluss der Vertragspartner vom 18./3./4. 12.
-2012 (wirksam seit 3. 5. 2013).
-14)
-§ 13 Abs. 2 beigefügt durch Beschluss der Vertragspartner vom 18./3./4. 12.
-2012 (wirksam seit 3. 5. 2013).
-15)
-§ 15 aufgehoben durch Beschluss der Vertragspartner vom 18./3./4. 12. 2012
-(wirksam seit 3. 5. 2013).
-16)
-§ 16 Titel in der Fassung des Beschlusses der Vertragspartner vom 18./3./4. 12.
-2012 (wirksam seit 3. 5. 2013).
-17)
-§ 16 Abs. 2 in der Fassung des Beschlusses der Vertragspartner vom 18./3./4.
-12. 2012 (wirksam seit 3. 5. 2013).
-12)
-
-13)
+SR 272.
 
 5
 
@@ -315,308 +300,123 @@ RiE 412.100
 
 Riehen: Einwohnergemeinde
 
-Für den Mehraufwand, welcher den Gemeindeschulen durch die
-Verlängerung der Primarschule um zwei Jahre, beginnend mit dem
-Schuljahr 2013/14, sowie die mit der Harmonisierung zusammenhängende Aufgabenerweiterung im Bereich der Tagesstruktur-Angebote
-und der Sonderpädagogik erwächst, leistet der Kanton monatliche àconto-Zahlungen. 18)
-3
-Zur Festlegung der jeweiligen Ausgleichszahlungen erstellen die
-Gemeinden, gestützt auf die Leistungs- und Kostenrechnung der
-Gemeindeverwaltung Riehen, detaillierte Jahresrechnungen, jeweils
-mit erläuterndem Bericht.
-2bis
-
-§ 17.
-
-Anrechenbare Kosten
-
-Grundlagen der für die Ausgleichszahlungen massgeblichen Kosten
-sind das Budget des Erziehungsdepartements für die Primarschulen
-von Riehen und Bettingen vom 19. Dezember 2006 (Anhang 2), die
-Kostenschätzung des Erziehungsdepartements vom 25. April 2012 zur
-Kostenverschiebung vom Kanton zu den Gemeinden im Zuge der
-Verlängerung der Primarschule um zwei Jahre (Anhang 3) sowie die
-Kostenträgerrechnung der Gemeindeverwaltung Riehen. 19)
-2
-Anrechenbar sind zudem – in Ergänzung der in den genannten Budgetgrundlagen des Erziehungsdepartements enthaltenen Positionen –
-diejenigen Kosten, welche den Gemeinden aus kantonalen Vorgaben
-für die Volksschule erwachsen. Dazu gehören insbesondere Vorgaben
-in folgenden Bereichen: 20)
-a)
-Unterrichtslektionendach (Wert 2.10 / Stand 2009);
-b)
-zusätzliche personelle Aufwendungen für die neuen Schulleitungen, einschliesslich Schulsekretariate;
-c)
-Einführung des Fremdsprachenunterrichts;
-d)
-Neukonzeption der integrierten Förderung;
-e) 21) Ausbau der Tagesstrukturen;
-f)
-Teuerungsbedingte Erhöhung der Lohnkosten im Ausmass
-des vom Kanton für das Staatspersonal gewährten Teuerungsausgleichs.
-3
-Nicht anrechenbar sind diejenigen finanziellen Mittel, welche die
-Gemeinden aus eigenem Antrieb zugunsten der Primarschule zur Verfügung stellen. Dazu zählen erweiterte oder zusätzliche Leistungen
-zugunsten der Gemeindeschulen, welche den vom Kanton gesetzten
-Standard für die Ressourcenzuteilung an die Primarschule übersteigen.
-1
-
-§ 16 Abs. 2bis eingefügt durch Beschluss der Vertragspartner vom 18./3./4. 12.
-2012 (wirksam seit 3. 5. 2013).
-19)
-§ 17 Abs. 1 in der Fassung des Beschlusses der Vertragspartner vom 18./3./4.
-12. 2012 (wirksam seit 3. 5. 2013).
-20)
-§ 17 Abs. 2 Einleitungssatz geändert durch Beschluss der Vertragspartner
-vom 18./3./4. 12. 2012 (wirksam seit 3. 5. 2013).
-21)
-§ 17 Abs. 2 lit. e geändert durch Beschluss der Vertragspartner vom 18./3./4.
-12. 2012 (wirksam seit 3. 5. 2013).
-18)
+Schlussbestimmung
+Diese Vereinbarung ist zu publizieren. Sie wird nach allseitiger Unterzeichnung per 1. Januar 2017 wirksam.
+Basel, 13. Dezember 2016
+Im Namen des Regierungsrats des Kantons Basel-Stadt
+Der Präsident: Dr. Guy Morin
+Die Staatsschreiberin: Barbara Schüpbach-Guggenbühl
+Bettingen, 3. November 2016
+Im Namen des Gemeinderats Bettingen
+Der Präsident: Patrick Götsch
+Die Gemeindeverwalterin: Katharina Näf Widmer
+Riehen, 2. November 2016
+Im Namen des Gemeinderats Riehen
+Der Präsident: Hansjörg Wilde
+Der Generalsekretär: Urs Denzler
 
 6
 
 Gemeindeschulen: Vereinbarung mit BS und Bettingen
 
-§ 18.
+Anhang
 
 RiE 412.100
 
-Verfahren zur Festlegung der Ausgleichszahlungen
+Anhang:
+Vom Kanton finanzierte Dienstleistungen für die Gemeindeschulen
+1. Erziehungsdepartement
+Fach- und Stabsstellen:
+–
+–
 
-Das Erziehungs- und das Finanzdepartement, handelnd für den
-Kanton, und die Gemeinden einigen sich auf der Grundlage der detaillierten Jahresrechnung mit erläuterndem Bericht der Gemeinden
-auf die Anrechenbarkeit der von den Gemeinden ausgewiesenen
-Kosten und legen den Betrag der Ausgleichszahlungen fest.
-2
-Werden sich die Verhandlungspartner nicht einig, entscheidet der
-Regierungsrat.
+Dienstleistungen der Fachstellen Tagesstrukturen, Pädagogik, Förderung und Integration analog der Leistungen für die kantonalen Schulen
+Stabstelle Zusätzliche Unterstützung: Kantonale Planung, Entwicklung,
+Beaufsichtigung und übergeordnete Finanzplanung der verstärkten
+Massnahmen für Kinder und Jugendliche mit besonderem Bildungsbedarf (staatliche und private Anbieter); kantonale Kontaktstelle für Sonderpädagogik zur Erziehungsdirektorenkonferenz (EDK) und Verbindungsstelle zur Interkantonalen Vereinbarung für Soziale Einrichtungen (IVSE); Vorbereitung der Entscheide für die Zuteilung von verstärkten Massnahmen gemäss § 10 Sonderpädagogikverordnung auf
+Primarstufe inkl. Vorbereitung der Verfügungen, Vorbereitung der
+Stellungnahmen in Rekursverfahren
+
+Schulsozialarbeit:
+–
+
+Dienstleistungen der kantonalen Leitung Schulsozialarbeit analog der
+Leistungen für die kantonalen Schulen
+
+Kommunikation:
+–
+
+Dienstleistungen der Abteilung Kommunikation analog der Leistungen
+für die kantonalen Schulen
+
+Pädagogisches Zentrum (PZ.BS):
+–
+
+–
+–
+–
+–
+
+Unterricht/Weiterbildung/Beratung: Unterrichtsentwicklung, Unterrichts- und Fachberatung, berufsbegleitende Weiterbildung zur Unterrichts- und Persönlichkeitsentwicklung und schulinterne Weiterbildung
+(SiWB) ohne persönliche Weiterbildung der Lehrpersonen, Tagungen
+und Seminare; Netzwerk Schulentwicklung, Weiterbildungen für
+Schulleitungen, Beratung für Lehrerinnen und Lehrer
+Bibliothek: Ausleihe von Medien und Lehrmitteln, literale Förderung,
+Unterstützung von Schulbibliotheken, Zugang zu wissenschaftlichen
+Datenbanken
+Technische Unterrichtsmittel Medien: Audiovisuelle Apparate und
+Geräte: Beratung, Planung, Beschaffung, Service und Verleih
+ICT Medien: Beratung der Schulen in allen ICT-Bereichen, Beschaffung Infrastruktur ICT, Support, Weiterbildungen, Online- Angebote,
+ICT Moderatoren an Schulen
+Fachzentrum Gestalten: Beratung für die Fachbereiche Technisches
+Gestalten (Werken), Textiles und Bildnerisches Gestalten; Planung und
+Einrichtung von Fachräumen
+
 1
 
-§ 19. 22)
-
-Festlegung der Ausgleichszahlungen für die Primarschule
-ab dem Kalenderjahr 2013
-
-§ 20. 23)
-
-Anpassung der fixen Ausgleichszahlungen bei wesentlichen Änderungen der kantonalen Vorgaben
-
-§ 21. 24)
-
-Zahlungstermine für die Ausgleichs- und à-conto-Zahlungen
-
-Die vom Kanton zu leistenden à-conto-Zahlungen an die Gemeinde
-Riehen erfolgen jeweils per Ende Monat.
-2
-Die jährlichen Ausgleichszahlungen werden jeweils bis Ende Juni des
-Folgejahres geleistet.
-1
-
-5. Beilegung von Streitigkeiten
-§ 22. 25)
-Streitigkeiten aus dieser Vereinbarung sollen möglichst unter Ausschluss des Rechtswegs beigelegt werden. Ist eine Verständigung nicht
-möglich, so entscheidet ein aus drei Personen bestehendes Schiedsgericht. Jede Partei bezeichnet von Fall zu Fall eine Richterin oder einen
-Richter, die zusammen ihre Vorsitzende bzw. ihren Vorsitzenden bestimmen. Können sie sich hierüber nicht einigen, so wird das Präsidium durch die Präsidentin bzw. den Präsidenten des baselstädtischen
-Verwaltungsgerichts bezeichnet. Im Übrigen gelten die Bestimmungen der Schweizerischen Zivilprozessordnung (Zivilprozessordnung,
-ZPO) vom 19. Dezember 2008 26).
-1
-
-§ 19 aufgehoben durch Beschluss der Vertragspartner vom 18./3./4. 12. 2012
-(wirksam seit 3. 5. 2013).
-23)
-§ 20 aufgehoben durch Beschluss der Vertragspartner vom 18./3./4. 12. 2012
-(wirksam seit 3. 5. 2013).
-24)
-§ 21 samt Titel in der Fassung des Beschlusses der Vertragspartner vom
-18./3./4. 12. 2012 (wirksam seit 3. 5. 2013).
-25)
-§ 22 in der Fassung des Beschlusses der Vertragspartner vom 18./3./4. 12. 2012
-(wirksam seit 3. 5. 2013).
-26)
-SR 272.
-22)
-
-7
-
-RiE 412.100
+RiE 412.100 Anhang
 
 Riehen: Einwohnergemeinde
 
-6. Schlussbestimmungen
-§ 23.
-1
+Musik-Akademie Basel (MAB):
+–
 
-Aufhebung anderer Vereinbarungen
+Leistungen gemäss dem Vertrag betreffend Einkauf von Leistungen
+von der MAB vom 26. November/2. Dezember 2014 zwischen dem Erziehungsdepartement und der MAB
 
-Die nachstehend aufgeführten Vereinbarungen werden aufgehoben:
-a)
-Vereinbarung betreffend Kindergartenzuteilung bei Wohnortwechsel zwischen dem Kanton Basel-Stadt und der
-Gemeinde Bettingen vom 20. Juli/17. August 1999 und die Vereinbarung betreffend Kindergartenzuteilung bei Wohnortwechsel zwischen dem Kanton Basel-Stadt und der Gemeinde Riehen vom 20. Juli / 10. August 1999
-b)
-Vereinbarung zur Übernahme der Kindergärten durch die
-Gemeinde Bettingen vom 29. Mai/10. Juni 1996 und Vereinbarung zur Übernahme der Kindergärten durch die Gemeinde
-Riehen vom 16. April 1996.
+Kinder- und Jugenddienst (KJD):
+–
 
-§ 24. 27)
+Beratung und Unterstützung von Schulleitungen und Lehrpersonen im
+Zusammenhang mit Gefährdungen von Kindern und Jugendlichen
 
-Vereinbarungsdauer und Überprüfung
+Abteilung Raum und Anlagen:
+– Sicherheitskonzept: Beratung und Schulung in Bezug auf Sicherheitsfragen im baulichen Kontext, insbesondere Brand- und Katastrophenschutz
+Schulpsychologischer Dienst (SPD):
+– Dienstleistungen analog der Leistungen für die kantonalen Schulen
+Zentrum für Frühförderung (ZFF):
+– Abklärungen vor der Einschulung bezüglich Rückstellungen bei Kindern, welche durch das ZFF bereits begleitet werden
+Abteilung Sport / Sportamt:
+– Ausleihe von Sportmaterial, Talentförderunterricht (Test und Förderung)
 
-Per 1. Januar 2016 soll die Kantonssteuerquote gemäss § 9 des Finanz- und Lastenausgleichsgesetzes den veränderten Verhältnissen
-angepasst werden.
-2
-Entsprechend gilt die vorliegende Vereinbarung bis Ende 2015.
-3
-Schriftliche Änderungen im gegenseitigen Einvernehmen sind jederzeit möglich.
-1
+2. Gesundheitsdepartement
+Kinder- und Jugendgesundheitsdienst (KID):
+–
 
-§ 24a. 28)
+Schulärztliche Vorsorgeuntersuchungen, Impfungen, Beratungen und
+Abklärungen; Gesundheitsförderungs- und Präventionsangebote
 
-Verlängerung der Vereinbarungsdauer
+3. Justiz- und Sicherheitsdepartement
+Ressort Besondere Prävention:
+–
 
-Abweichend von § 24 Abs. 1 dieser Vereinbarung soll die Kantonssteuerquote gemäss § 9 des Finanz- und Lastenausgleichsgesetzes erst
-per 1. Januar 2017 angepasst werden.
-2
-Entsprechend wird die vorliegende Vereinbarung bis Ende 2016 verlängert. Insbesondere gelten die Modalitäten der Ausgleichszahlungen
-für die Primarschulen gemäss § 16 weiter bis Ende 2016.
-1
+Gewalt-Präventionsprojekte und Krisenintervention bei schwierigen
+Schulsituationen (z.B. Gewalt, Mobbing) sowie Schulungen im Umgang mit Medien
 
-§ 25.
-
-Wirksamkeit
-
-Diese Vereinbarung ist zu publizieren. Sie wird nach allseitiger Unterzeichnung und Genehmigung sofort wirksam. 29)
-1
-
-Basel, 17. Februar 2009
-Im Namen des Regierungsrates
-Der Präsident: Dr. Guy Morin
-Die Staatsschreiberin: Barbara Schüpbach-Guggenbühl
-§ 24 in der Fassung des Beschlusses der Vertragspartner vom 18./3./4. 12. 2012
-(wirksam seit 3. 5. 2013).
-Eingefügt durch Beschluss der Vertragspartner vom 22. 9. / 24. / 18. 8. 2015
-(wirksam seit 28. 12. 2015).
-29)
-Wirksam seit 28. 6. 2009.
-27)
-
-28)
-
-8
-
-Gemeindeschulen: Vereinbarung mit BS und Bettingen
-
-RiE 412.100
-
-Bettingen, 17. Februar 2009
-Im Namen des Gemeinderats Bettingen
-Der Präsident: Willi Bertschmann
-Die Leiterin Verwaltung: Katharina Näf
-Genehmigt durch die Gemeindeversammlung Bettingen am 31. März
-2009.
-Riehen, 17. Februar 2009
-Im Namen des Gemeinderats Riehen
-Der Präsident: Willi Fischer
-Der Gemeindeverwalter: Andreas Schuppli
-Genehmigt durch den Einwohnerrat Riehen am 29. April 2009.
-
-9
-
-Gemeindeschulen: Vereinbarung mit BS und Bettingen Anhang 1
-
-RiE 412.100
-
-Anhang 1 1)
-Von den kantonalen Fachstellen gemäss § 1 dieser
-Vereinbarung zu erbringende, vom Kanton finanzierte
-Dienstleitungen für die Gemeindeschulen
-Erziehungsdepartement
-– Volksschulleitung:
-– Fachstellen: Dienstleistungen der Fachstellen Tagesstrukturen,
-Unterrichtsentwicklung, Koordination Schulentwicklungsprojekte
-sowie der Fachstelle Gesundheit und Prävention analog den kantonalen Schulen
-– Fachzentrum Förderung und Integration: Schulentwicklung
-– Fachstelle Zusätzliche Unterstützung: Kantonale Planung, Entwicklung, Beaufsichtigung und übergeordnete Finanzplanung der
-Verstärkten Massnahmen für Kinder und Jugendliche mit besonderem Bildungsbedarf (staatliche und private Anbieter); kantonale Kontaktstelle für Sonderpädagogik zur Erziehungsdirektorenkonferenz (EDK) und Verbindungsstelle zur Interkantonalen
-Vereinbarung für Soziale Einrichtungen (IVSE); Vorbereitung
-der Entscheide für die Zuteilung von verstärkten Massnahmen
-gemäss § 10 Sonderpädagogikverordnung auf Primarstufe inkl.
-Vorbereitung der Verfügungen, Vorbereitung der Stellungnahmen in Rekursverfahren
-– Pädagogisches Zentrum (PZ.BS):
-– Unterricht/Weiterbildung/Beratung: Unterrichtsentwicklung, Unterrichts- und Fachberatung, berufsbegleitende Weiterbildung zur
-Unterrichts- und Persönlichkeitsentwicklung und schulinterne
-Weiterbildung (ALFB) ohne persönliche Weiterbildung der
-Lehrpersonen, Tagungen und Seminare; Beratungspool, Netzwerk Schulentwicklung, Weiterbildungen für Schulleitungen, Beratung für Lehrerinnen und Lehrer
-– Bibliothek: Ausleihe von Medien und Lehrmitteln, literale Förderung, Unterstützung von Schulbibliotheken, Zugang zu wissenschaftlichen Datenbanken
-– Technische Unterrichtsmittel Medien: Audiovisuelle Apparate
-und Geräte: Beratung, Planung, Beschaffung, Service und Verleih
-– ICT Medien: Beratung der Schulen in allen ICT-Bereichen, Beschaffung Infrastruktur ICT, Support, Weiterbildungen, OnlineAngebote, ICT Moderatoren an Schulen
-– Fachzentrum Gestalten: Beratung und Verkauf von Material für
-die Fachbereiche Technisches Gestalten (Werken), Textiles und
-Bildnerisches Gestalten; Planung und Einrichtung von Fachräumen
-– Kinder- und Jugenddienst (KJD): Beratung und Unterstützung von
-Lehrpersonen im Zusammenhang mit Gefährdungen von Kindern
-und Jugendlichen
-
-1)
-
-Anhang 1 in der Fassung des Beschlusses der Vertragspartner vom 18./3./4.
-12. 2012 (wirksam seit 3. 5. 2013).
-1
-
-RiE 412.100 Anhang 1
-
-Riehen: Einwohnergemeinde
-
-– Abteilung Raum und Anlagen: Sicherheitskonzept, Schulung und
-Beratung
-– Schulpsychologischer Dienst (SPD): Dienstleistungen analog den
-kantonalen Schulen
-– Zentrum für Frühförderung (ZFF): Abklärungen vor der Einschulung bezüglich Rückstellungen bei Kindern, welche durch das ZFF
-bereits begleitet werden
-– Sport: Ausleihe von Sportmaterial, Talentförderunterricht (Test
-und Förderung)
-
-Gesundheitsdepartement
-– Kinder- und Jugendgesundheitsdienst (KID): Schulärztliche Vorsorgeuntersuchungen, Impfungen, Beratungen und Abklärungen;
-Gesundheitsförderungs- und Präventionsangebote.
-
-Justiz- und Sicherheitsdepartement
-– Ressort Besondere Prävention: Gewalt-Präventionsprojekte und
-Krisenintervention bei schwierigen Schulsituationen (z.Bsp. Gewalt,
-Mobbing) sowie Schulungen im Umgang mit Medien.
-– Ressort Verkehrsprävention: theoretische und praktische Verkehrsinstruktion sowie unspezifische Primärprävention.
+Ressort Verkehrsprävention:
+–
 
 2
 
-Gemeindeschulen: Vereinbarung mit BS und Bettingen
-
-Anhang 2
-
-RiE 412.100
-
-Anhang 2 1 )
-Budget des Erziehungsdepartements für die Primarschulen von
-Bettingen und Riehen vom 19. Dezember 2006
-
-1)
-
-Der Anhang 2 wird hier nicht abgedruckt. Er kann beim Erziehungsdepartement
-eingesehen werden.
-1
-
-Gemeindeschulen: Vereinbarung mit BS und Bettingen Anhang 3
-
-RiE 412.100
-
-Anhang 3 1 )
-Kostenschätzung des Erziehungsdepartements vom 25. April
-2012 zur Kostenverschiebung vom Kanton zu den Gemeinden
-im Zuge der Verlängerung der Primarschule 5. und 6. Jahr.
-
-1)
-
-Anhang 3 beigefügt durch Beschluss der Vertragspartner am 18./3./4. 12.
-2012 (wirksam seit 3. 5. 2013). Dieser Anhang wird hier nicht abgedruckt. Er
-kann beim Erziehungsdepartement eingesehen werden.
-1
+Theoretische und praktische Verkehrsinstruktion sowie unspezifische
+Primärprävention
