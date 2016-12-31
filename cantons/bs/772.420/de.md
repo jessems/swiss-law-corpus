@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.420"
 title: "Gebührentarif der IWB Industrielle Werke Basel betreffend die Nutzung des Netzes für elektrische Energie"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/772.420/versions/3548/show_as_json"
+version: "2017-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/772.420/versions/3919/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4609"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gebührentarif der IWB Industrielle Werke Basel betreffend die Nutzung des Netzes für elektrische Energie[^1]
 
-Vom 4. Juli 2011 (Stand 1. Januar 2016)
+Vom 4. Juli 2011 (Stand 1. Januar 2017)
 
 Der Verwaltungsrat der IWB Industrielle Werke Basel,
 
@@ -92,9 +92,9 @@ beschliesst:
 - e) Netzebene 7 (ohne Leistungsmessung)
 - f) …
 
-<sup>3</sup> Kosten für Systemdienstleistungen an die Swissgrid: \*
+<sup>3</sup> Kosten für Systemdienstleistungen an die Swissgrid:
 
-- - Systemdienstleistung
+- - \* Systemdienstleistung
 
 # II. Netznutzungsentgelt Netzebene 7 (Niederspannungsebene)
 
@@ -104,22 +104,22 @@ beschliesst:
 
 <sup>1</sup> Diese Netzebene entspricht dem Verteilnetz kleiner 1000 Volt AC mit direktem Anschluss an das öffentliche Versorgungsnetz sowie einer Bezugstelle mit einer Bezügersicherung kleiner 100 A. Die Tarife richten sich nach den folgenden §§ 10 bis 12.
 
-###### § 10 \* Einfachtarif
+###### § 10 Einfachtarif
 
-<sup>1</sup> Der Einfachtarif beträgt 12.40 Rp./kWh
+<sup>1</sup> Der Einfachtarif beträgt 13.10 Rp./kWh. \*
 
-###### § 10a \* Tarif für unterbrechbare Verbraucher
+###### § 10a Tarif für unterbrechbare Verbraucher
 
-<sup>1</sup> Der Tarif für unterbrechbare Verbraucher beträgt 4.40 Rp./kWh.
+<sup>1</sup> Der Tarif für unterbrechbare Verbraucher beträgt 4.80 Rp./kWh.
 
-Falls im Notfall die Unterbrechung aufgehoben wird, gilt in diesem Zeitraum ein erhöhtes Entgelt in Höhe des 6-fachen des vorgenannten Tarifs. Dies entspricht 26.40 Rp./kWh.
+Falls im Notfall die Unterbrechung aufgehoben wird, gilt in diesem Zeitraum ein erhöhtes Entgelt in Höhe des 6-fachen des vorgenannten Tarifs. Dies entspricht 28.80 Rp./kWh. \*
 
-###### § 11 \* Doppeltarif
+###### § 11 Doppeltarif
 
 <sup>1</sup> Der Doppeltarif beträgt
 
-- a) als Normaltarif
-- b) als Spartarif
+- a) \* als Normaltarif
+- b) \* als Spartarif
 
 ###### § 12 Minimalentgelt
 
@@ -133,21 +133,21 @@ Falls im Notfall die Unterbrechung aufgehoben wird, gilt in diesem Zeitraum ein 
 
 <sup>1</sup> Die Bestimmungen dieser Netzebene kommen beim Verteilnetz kleiner 1'000 Volt AC mit direktem Anschluss an das öffentliche Versorgungsnetz sowie einer Bezugsstelle mit einer Bezügersicherung grösser oder gleich 100A zur Anwendung. Die Tarife richten sich nach den folgenden §§ 14 bis 16.
 
-###### § 14 \* Doppeltarif
+###### § 14 Doppeltarif
 
 <sup>1</sup> Der Doppeltarif beträgt
 
-- a) als Normaltarif bis und mit 40'000 kWh
-- b) als Normaltarif ab 40'000 kWh
-- c) als Spartarif bis und mit 40'000 kWh
-- d) als Spartarif ab 40'000 kWh
+- a) \* als Normaltarif bis und mit 40'000 kWh
+- b) \* als Normaltarif ab 40'000 kWh
+- c) \* als Spartarif bis und mit 40'000 kWh
+- d) \* als Spartarif ab 40'000 kWh
 
-###### § 15 \*
+###### § 15
 
 <sup>1</sup> Die viertelstündige monatliche Höchstleistung beträgt:
 
-- a) bis und mit 27 MW
-- b) ab 27 MW
+- a) \* bis und mit 27 MW
+- b) \* ab 27 MW
 
 ###### § 16 Minimalentgelt
 
@@ -169,9 +169,9 @@ Falls im Notfall die Unterbrechung aufgehoben wird, gilt in diesem Zeitraum ein 
 
 <sup>1</sup> Baustellen und temporäre Netznutzerinnen und Netznutzer werden immer auf der Netzebene 7 mit Energie versorgt.
 
-###### § 22 \* Einfachtarif
+###### § 22 Einfachtarif
 
-<sup>1</sup> Für Baustellen und temporäre Netznutzerinnen und Netznutzer mit einer Bezugstelle mit einer Bezügersicherung bis und mit 100A wird ein Einfachtarif festgelegt. Er beträgt 12.40 Rp./kWh.
+<sup>1</sup> Für Baustellen und temporäre Netznutzerinnen und Netznutzer mit einer Bezugstelle mit einer Bezügersicherung bis und mit 100A wird ein Einfachtarif festgelegt. Er beträgt 13.10 Rp./kWh. \*
 
 ###### § 23 Minimalentgelt
 
@@ -197,18 +197,18 @@ Falls im Notfall die Unterbrechung aufgehoben wird, gilt in diesem Zeitraum ein 
 
 <sup>1</sup> Die Bestimmungen der Netzebene 5 kommen zur Anwendung, wenn die Netznutzerinnen und Netznutzer die Energie direkt ab Mittelspannung (11'700 Volt AC) beziehen und eine eigene Transformatorenstation nutzen. Die Tarife richten sich nach den folgenden §§ 27 bis 29.
 
-###### § 27 \* Doppeltarif
+###### § 27 Doppeltarif
 
 <sup>1</sup> Der Doppeltarif beträgt:
 
-- a) als Normaltarif
-- b) als Spartarif
+- a) \* als Normaltarif
+- b) \* als Spartarif
 
-###### § 28 \* Leistungstarif
+###### § 28 Leistungstarif
 
-<sup>1</sup> Die viertelstündige monatliche Höchstleistung wird mit 5.90 CHF/kW verrechnet.
+<sup>1</sup> Die viertelstündige monatliche Höchstleistung wird mit 6.80 CHF/kW verrechnet. \*
 
-<sup>2</sup> Beim Tarif für unterbrechbare Verbraucher kommt der Leistungstarif nur bei Notbetrieb zur Anwendung. Andernfalls wird kein Leistungsentgelt erhoben.
+<sup>2</sup> Beim Tarif für unterbrechbare Verbraucher kommt der Leistungstarif nur bei Notbetrieb zur Anwendung. Andernfalls wird kein Leistungsentgelt erhoben. \*
 
 ###### § 29 Minimalentgelt
 
@@ -220,16 +220,16 @@ Falls im Notfall die Unterbrechung aufgehoben wird, gilt in diesem Zeitraum ein 
 
 <sup>1</sup> Die Bestimmungen der Netzebene 3 kommen zur Anwendung, wenn die Netznutzerinnen und Netznutzer die Energie direkt ab Hochspannung (50'000/150'000 Volt AC) beziehen und ein eigenes Unterwerk mit Transformierung nutzen. Die Tarife richten sich nach den folgenden §§ 31 bis 33.
 
-###### § 31 \* Doppeltarif
+###### § 31 Doppeltarif
 
 <sup>1</sup> Der Doppeltarif beträgt:
 
-- a) als Normaltarif
-- b) als Spartarif
+- a) \* als Normaltarif
+- b) \* als Spartarif
 
-###### § 32 \* Leistungstarif
+###### § 32 Leistungstarif
 
-<sup>1</sup> Die viertelstündige monatliche Höchstleistung wird mit 3.70 CHF/kW verrechnet.
+<sup>1</sup> Die viertelstündige monatliche Höchstleistung wird mit 4.00 CHF/kW verrechnet. \*
 
 ###### § 33 Minimalentgelt
 
@@ -255,7 +255,7 @@ KB 03.09.2011
 
 # Anhänge
 
-- [Anhang 772.420: Übergangsbestimmung](https://www.gesetzessammlung.bs.ch/api/annex_document_dictionaries/1484)
+- [Anhang 772.420: Übergangsbestimmung](https://www.gesetzessammlung.bs.ch/api/annex_document_dictionaries/1931)
 
 # Änderungstabelle - Nach Beschluss
 
@@ -272,18 +272,26 @@ KB 03.09.2011
 | 20.06.2012 | 01.01.2013 | § 20 | aufgehoben | - |
 | 27.06.2014 | 01.01.2015 | § 2 Abs. 8 | eingefügt | - |
 | 02.07.2015 | 01.01.2016 | § 8 Abs. 2 | geändert | - |
-| 02.07.2015 | 01.01.2016 | § 8 Abs. 3 | geändert | - |
-| 02.07.2015 | 01.01.2016 | § 10 | totalrevidiert | - |
-| 02.07.2015 | 01.01.2016 | § 10a | totalrevidiert | - |
-| 02.07.2015 | 01.01.2016 | § 11 | totalrevidiert | - |
-| 02.07.2015 | 01.01.2016 | § 14 | totalrevidiert | - |
-| 02.07.2015 | 01.01.2016 | § 15 | totalrevidiert | - |
-| 02.07.2015 | 01.01.2016 | § 22 | totalrevidiert | - |
-| 02.07.2015 | 01.01.2016 | § 27 | totalrevidiert | - |
-| 02.07.2015 | 01.01.2016 | § 28 | totalrevidiert | - |
-| 02.07.2015 | 01.01.2016 | § 31 | totalrevidiert | - |
-| 02.07.2015 | 01.01.2016 | § 32 | totalrevidiert | - |
-| 02.07.2015 | 01.01.2016 | Anhang 772.420 | Inhalt geändert | KB 22.08.2015 |
+| 02.07.2015 | 01.01.2016 | § 28 Abs. 2 | geändert | - |
+| 24.06.2016 | 01.01.2017 | § 8 Abs. 3, lit. - | geändert | KB 27.08.2016; Übergangsbestimmung siehe Anhang. |
+| 24.06.2016 | 01.01.2017 | § 10 Abs. 1 | geändert | KB 27.08.2016; Übergangsbestimmung siehe Anhang. |
+| 24.06.2016 | 01.01.2017 | § 10a Abs. 1 | geändert | KB 27.08.2016; Übergangsbestimmung siehe Anhang. |
+| 24.06.2016 | 01.01.2017 | § 11 Abs. 1, lit. a) | geändert | KB 27.08.2016; Übergangsbestimmung siehe Anhang. |
+| 24.06.2016 | 01.01.2017 | § 11 Abs. 1, lit. b) | geändert | KB 27.08.2016; Übergangsbestimmung siehe Anhang. |
+| 24.06.2016 | 01.01.2017 | § 14 Abs. 1, lit. a) | geändert | KB 27.08.2016; Übergangsbestimmung siehe Anhang. |
+| 24.06.2016 | 01.01.2017 | § 14 Abs. 1, lit. b) | geändert | KB 27.08.2016; Übergangsbestimmung siehe Anhang. |
+| 24.06.2016 | 01.01.2017 | § 14 Abs. 1, lit. c) | geändert | KB 27.08.2016; Übergangsbestimmung siehe Anhang. |
+| 24.06.2016 | 01.01.2017 | § 14 Abs. 1, lit. d) | geändert | KB 27.08.2016; Übergangsbestimmung siehe Anhang. |
+| 24.06.2016 | 01.01.2017 | § 15 Abs. 1, lit. a) | geändert | KB 27.08.2016; Übergangsbestimmung siehe Anhang. |
+| 24.06.2016 | 01.01.2017 | § 15 Abs. 1, lit. b) | geändert | KB 27.08.2016; Übergangsbestimmung siehe Anhang. |
+| 24.06.2016 | 01.01.2017 | § 22 Abs. 1 | geändert | KB 27.08.2016; Übergangsbestimmung siehe Anhang. |
+| 24.06.2016 | 01.01.2017 | § 27 Abs. 1, lit. a) | geändert | KB 27.08.2016; Übergangsbestimmung siehe Anhang. |
+| 24.06.2016 | 01.01.2017 | § 27 Abs. 1, lit. b) | geändert | KB 27.08.2016; Übergangsbestimmung siehe Anhang. |
+| 24.06.2016 | 01.01.2017 | § 28 Abs. 1 | geändert | KB 27.08.2016; Übergangsbestimmung siehe Anhang. |
+| 24.06.2016 | 01.01.2017 | § 31 Abs. 1, lit. a) | geändert | KB 27.08.2016; Übergangsbestimmung siehe Anhang. |
+| 24.06.2016 | 01.01.2017 | § 31 Abs. 1, lit. b) | geändert | KB 27.08.2016; Übergangsbestimmung siehe Anhang. |
+| 24.06.2016 | 01.01.2017 | § 32 Abs. 1 | geändert | KB 27.08.2016; Übergangsbestimmung siehe Anhang. |
+| 24.06.2016 | 01.01.2017 | Anhang 772.420 | Inhalt geändert | KB 27.08.2016; Übergangsbestimmung siehe Anhang. |
 
 # Änderungstabelle - Nach Artikel
 
@@ -293,25 +301,33 @@ KB 03.09.2011
 | § 2 Abs. 7 | 20.06.2012 | 01.01.2013 | geändert | - |
 | § 2 Abs. 8 | 27.06.2014 | 01.01.2015 | eingefügt | - |
 | § 8 Abs. 2 | 02.07.2015 | 01.01.2016 | geändert | - |
-| § 8 Abs. 3 | 02.07.2015 | 01.01.2016 | geändert | - |
-| § 10 | 02.07.2015 | 01.01.2016 | totalrevidiert | - |
-| § 10a | 02.07.2015 | 01.01.2016 | totalrevidiert | - |
-| § 11 | 02.07.2015 | 01.01.2016 | totalrevidiert | - |
+| § 8 Abs. 3, lit. - | 24.06.2016 | 01.01.2017 | geändert | KB 27.08.2016; Übergangsbestimmung siehe Anhang. |
+| § 10 Abs. 1 | 24.06.2016 | 01.01.2017 | geändert | KB 27.08.2016; Übergangsbestimmung siehe Anhang. |
+| § 10a Abs. 1 | 24.06.2016 | 01.01.2017 | geändert | KB 27.08.2016; Übergangsbestimmung siehe Anhang. |
+| § 11 Abs. 1, lit. a) | 24.06.2016 | 01.01.2017 | geändert | KB 27.08.2016; Übergangsbestimmung siehe Anhang. |
+| § 11 Abs. 1, lit. b) | 24.06.2016 | 01.01.2017 | geändert | KB 27.08.2016; Übergangsbestimmung siehe Anhang. |
 | Titel 1. | 20.06.2012 | 01.01.2013 | aufgehoben | - |
 | § 13 | 20.06.2012 | 01.01.2013 | totalrevidiert | - |
-| § 14 | 02.07.2015 | 01.01.2016 | totalrevidiert | - |
-| § 15 | 02.07.2015 | 01.01.2016 | totalrevidiert | - |
+| § 14 Abs. 1, lit. a) | 24.06.2016 | 01.01.2017 | geändert | KB 27.08.2016; Übergangsbestimmung siehe Anhang. |
+| § 14 Abs. 1, lit. b) | 24.06.2016 | 01.01.2017 | geändert | KB 27.08.2016; Übergangsbestimmung siehe Anhang. |
+| § 14 Abs. 1, lit. c) | 24.06.2016 | 01.01.2017 | geändert | KB 27.08.2016; Übergangsbestimmung siehe Anhang. |
+| § 14 Abs. 1, lit. d) | 24.06.2016 | 01.01.2017 | geändert | KB 27.08.2016; Übergangsbestimmung siehe Anhang. |
+| § 15 Abs. 1, lit. a) | 24.06.2016 | 01.01.2017 | geändert | KB 27.08.2016; Übergangsbestimmung siehe Anhang. |
+| § 15 Abs. 1, lit. b) | 24.06.2016 | 01.01.2017 | geändert | KB 27.08.2016; Übergangsbestimmung siehe Anhang. |
 | Titel 2. | 20.06.2012 | 01.01.2013 | aufgehoben | - |
 | § 17 | 20.06.2012 | 01.01.2013 | aufgehoben | - |
 | § 18 | 20.06.2012 | 01.01.2013 | aufgehoben | - |
 | § 19 | 20.06.2012 | 01.01.2013 | aufgehoben | - |
 | § 20 | 20.06.2012 | 01.01.2013 | aufgehoben | - |
-| § 22 | 02.07.2015 | 01.01.2016 | totalrevidiert | - |
-| § 27 | 02.07.2015 | 01.01.2016 | totalrevidiert | - |
-| § 28 | 02.07.2015 | 01.01.2016 | totalrevidiert | - |
-| § 31 | 02.07.2015 | 01.01.2016 | totalrevidiert | - |
-| § 32 | 02.07.2015 | 01.01.2016 | totalrevidiert | - |
-| Anhang 772.420 | 02.07.2015 | 01.01.2016 | Inhalt geändert | KB 22.08.2015 |
+| § 22 Abs. 1 | 24.06.2016 | 01.01.2017 | geändert | KB 27.08.2016; Übergangsbestimmung siehe Anhang. |
+| § 27 Abs. 1, lit. a) | 24.06.2016 | 01.01.2017 | geändert | KB 27.08.2016; Übergangsbestimmung siehe Anhang. |
+| § 27 Abs. 1, lit. b) | 24.06.2016 | 01.01.2017 | geändert | KB 27.08.2016; Übergangsbestimmung siehe Anhang. |
+| § 28 Abs. 1 | 24.06.2016 | 01.01.2017 | geändert | KB 27.08.2016; Übergangsbestimmung siehe Anhang. |
+| § 28 Abs. 2 | 02.07.2015 | 01.01.2016 | geändert | - |
+| § 31 Abs. 1, lit. a) | 24.06.2016 | 01.01.2017 | geändert | KB 27.08.2016; Übergangsbestimmung siehe Anhang. |
+| § 31 Abs. 1, lit. b) | 24.06.2016 | 01.01.2017 | geändert | KB 27.08.2016; Übergangsbestimmung siehe Anhang. |
+| § 32 Abs. 1 | 24.06.2016 | 01.01.2017 | geändert | KB 27.08.2016; Übergangsbestimmung siehe Anhang. |
+| Anhang 772.420 | 24.06.2016 | 01.01.2017 | Inhalt geändert | KB 27.08.2016; Übergangsbestimmung siehe Anhang. |
 
 [^1]: Vom Regierungsrat genehmigt am 30. 8. 2011.
 [^2]: SG 772.300.
