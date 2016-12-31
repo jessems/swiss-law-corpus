@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.241"
 title: "Verordnung über die Schweizerische Bauschule Aarau"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/4948/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/4949/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1350"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Schweizerische Bauschule Aarau (SBA)
-Vom 7. November 2007 (Stand 1. Januar 2013)
+Vom 7. November 2007 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 29 Abs. 3, 30 Abs. 3 und 46 Abs. 2 des Gesetzes über die Berufsund Weiterbildung (GBW) vom 6. März 2007 1) sowie die Art. 8, 9 Abs. 3, 13 Abs. 2
@@ -197,9 +197,7 @@ aufgeführt. *
 § 17
 Dispensation
 1
-Die Schulleitung kann Studierende aufgrund deren Vorkenntnisse und unter
-Berücksichtigung bereits erbrachter Bildungsleistungen in einzelnen Fächern vom
-Unterricht dispensieren. *
+Die Schulleitung kann Studierende aufgrund deren Vorkenntnisse und unter Berücksichtigung bereits erbrachter Bildungsleistungen in einzelnen Fächern vom Unterricht dispensieren. *
 2
 Im Fach Informatik können Studierende auch von den Prüfungen dispensiert wer den, sofern sie bis Ende des 5. Semesters einen dem Niveau der ECDL 1) Start entsprechenden Leistungsnachweis vorweisen. *
 3
@@ -217,8 +215,7 @@ Die Schulleitung entscheidet über die Erteilung der Promotion und das Bestehen
 der Abschlussqualifikation. *
 § 18a * Beurteilung der Leistungen
 1
-Die Beurteilung der Leistungen beruht auf den zu erreichenden Kompetenzen
-gemäss Studienplan.
+Die Beurteilung der Leistungen beruht auf den zu erreichenden Kompetenzen gemäss Studienplan.
 § 19
 Promotionsbedingungen *
 1
@@ -326,8 +323,8 @@ Bei geringfügigem unredlichem Verhalten entscheidet die Schulleitung im Einzelf
 § 27
 Studiengebühr *
 1
-Studierende im Vollzeit- und im berufsbegleitenden Studium entrichten für die
-höhere Berufsbildung eine Studiengebühr von Fr. 1'500.– pro Schul- beziehungsweise Praktikumssemester. *
+Studierende im Vollzeit- und im berufsbegleitenden Studium entrichten für die höhere Berufsbildung eine Studiengebühr von Fr. 2'250.– pro Schul- beziehungsweise
+Praktikumssemester. *
 2
 …*
 § 28
@@ -1345,18 +1342,21 @@ Anhang 3c
 07.11.2012
 07.11.2012
 07.11.2012
+09.11.2016
 
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2017
 
 Anhang 4a
 Anhang 4b
 Anhang 5a
 Anhang 5b
 Anhang 5c
+§ 27 Abs. 1
 
 14
 
@@ -1417,6 +1417,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 
 AGS Fundstelle
 AGS 2012/7-29
@@ -1475,6 +1476,7 @@ AGS 2012/7-29
 AGS 2012/7-29
 AGS 2012/7-29
 AGS 2012/7-29
+AGS 2016/7-45
 
 422.241
 
@@ -1848,6 +1850,7 @@ Element
 § 27
 § 27 Abs. 1
 § 27 Abs. 1
+§ 27 Abs. 1
 § 27 Abs. 2
 § 28 Abs. 1
 § 28 Abs. 1
@@ -1863,7 +1866,6 @@ Element
 § 30 Abs. 2, lit. b)
 § 30 Abs. 2, lit. b)
 § 30 Abs. 2, lit. c)
-§ 30 Abs. 2, lit. d)
 
 16
 
@@ -1918,6 +1920,7 @@ Beschluss
 07.11.2012
 08.09.2010
 07.11.2012
+09.11.2016
 08.09.2010
 08.09.2010
 07.11.2012
@@ -1932,7 +1935,6 @@ Beschluss
 07.11.2012
 08.09.2010
 07.11.2012
-08.09.2010
 08.09.2010
 
 Inkrafttreten
@@ -1986,6 +1988,7 @@ Inkrafttreten
 01.01.2013
 01.11.2010
 01.01.2013
+01.01.2017
 01.11.2010
 01.11.2010
 01.01.2013
@@ -2000,7 +2003,6 @@ Inkrafttreten
 01.01.2013
 01.11.2010
 01.01.2013
-01.11.2010
 01.11.2010
 
 Änderung
@@ -2054,21 +2056,21 @@ Titel geändert
 Titel geändert
 geändert
 geändert
-aufgehoben
-geändert
 geändert
 aufgehoben
-Titel geändert
+geändert
 geändert
 aufgehoben
 Titel geändert
 geändert
+aufgehoben
+Titel geändert
+geändert
 geändert
 eingefügt
 geändert
 eingefügt
 aufgehoben
-eingefügt
 eingefügt
 
 AGS Fundstelle
@@ -2122,6 +2124,7 @@ AGS 2010 S. 213
 AGS 2012/7-29
 AGS 2010 S. 213
 AGS 2012/7-29
+AGS 2016/7-45
 AGS 2010 S. 213
 AGS 2010 S. 213
 AGS 2012/7-29
@@ -2136,11 +2139,11 @@ AGS 2010 S. 213
 AGS 2012/7-29
 AGS 2010 S. 213
 AGS 2012/7-29
-AGS 2010 S. 213
 AGS 2010 S. 213
 
 422.241
 Element
+§ 30 Abs. 2, lit. d)
 § 30 Abs. 2, lit. e)
 § 30 Abs. 2, lit. e)
 § 30 Abs. 2, lit. f)
@@ -2180,6 +2183,7 @@ Anhang 1
 
 Beschluss
 08.09.2010
+08.09.2010
 07.11.2012
 08.09.2010
 08.09.2010
@@ -2217,6 +2221,7 @@ Beschluss
 08.09.2010
 
 Inkrafttreten
+01.11.2010
 01.11.2010
 01.01.2013
 01.11.2010
@@ -2337,6 +2342,7 @@ Anhang 5c
 
 Änderung
 eingefügt
+eingefügt
 geändert
 eingefügt
 eingefügt
@@ -2393,6 +2399,7 @@ eingefügt
 eingefügt
 
 AGS Fundstelle
+AGS 2010 S. 213
 AGS 2010 S. 213
 AGS 2012/7-29
 AGS 2010 S. 213
