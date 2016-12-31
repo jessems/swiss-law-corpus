@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "732.15"
 title: "Allgemeine Bedingungen der Elektrizitätswerke des Kantons Zürich (EKZ) für Endverbraucher mit Grundversorgung und Produzenten"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/131433/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/131437/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23379"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ gemäss StromVG (Stromversorgungsgesetz)7 Art. 13 beanspruchen, gelten die allge
 Ausstellungen, Festanlässe usw.), bei Elektrizitätslieferungen an
 Kunden mit Eigenerzeugungsanlagen usw. können fallweise besondere Lieferbedingungen vereinbart werden. In diesen abweichenden Fällen gelten die vorliegenden allgemeinen Bedingungen und Preisstrukturen nur insoweit, als nichts Abweichendes
 festgesetzt oder vereinbart worden ist.
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 1
 
@@ -117,7 +117,7 @@ einer Wohnung oder eines Geschäftsraums mit Angabe der
 Anschrift des Käufers inklusive der Identifikationsnummer
 gemäss Gebäude- und Wohnungsregister (GWR).
 
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 3
 
@@ -165,10 +165,11 @@ Endverbraucher mit Grundversorgung und Produzenten – EKZ
 732.15
 
 Art. 5a Datenschutz10
-5a.1 Die EKZ beschaffen und bearbeiten (nachfolgend bearbeiten
-genannt) die Personendaten des Kunden (nachfolgend Personendaten genannt) gemäss den anwendbaren datenschutzrechtlichen
-Bestimmungen.
-5a.217 Die EKZ bearbeiten die Personendaten für die Erfüllung ihrer
+5a.120 Die EKZ beschaffen und bearbeiten (nachfolgend bearbeiten
+genannt) die Personendaten des Kunden wie z. B. Kundenstammdaten, Vertragsdaten, Verbrauchsdaten, Bonität, Objektart, Gewerbeart, IBAN-Nr. und Haushaltsgrösse (nachfolgend
+Personendaten genannt) gemäss den anwendbaren datenschutzrechtlichen Bestimmungen.
+17
+5a.2 Die EKZ bearbeiten die Personendaten für die Erfüllung ihrer
 gesetzlich umschriebenen Aufgaben, insbesondere für die Zwecke der Geschäftsanbahnung und -abwicklung in den Bereichen
 Netzanschluss, Netznutzung und Energielieferung usw. sowie für
 die Zwecke des Marketings von Produkten und Dienstleistungen
@@ -191,49 +192,36 @@ c. Der Parallelbetrieb elektrischer Energieerzeugungsanlagen
 mit dem Verteilnetz.
 d. Der Elektrizitätsbezug für vorübergehende Zwecke (Baustellen, Ausstellungen, Festanlässe usw.).
 e. Die Energieabgabe von Kunden an Dritte.
-6.211 Das Gesuch ist auf dem entsprechenden EKZ-Formular einzureichen (siehe www.ekz.ch). Es sind ihm alle für die Beurteilung
-erforderlichen Pläne, Beschriebe und dergleichen beizulegen, bei
-Raumheizungen zusätzlich detaillierte Angaben über die vorgesehenen Heizgeräte.
 
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 5
 
 732.15
-6.3
-
-6.4
-6.5
-
-6.6
-
-6.7
-
-6.811
-
-6
 
 Endverbraucher mit Grundversorgung und Produzenten – EKZ
 
-Der Kunde oder sein Installateur bzw. Apparatelieferant hat
+6.211 Das Gesuch ist auf dem entsprechenden EKZ-Formular einzureichen (siehe www.ekz.ch). Es sind ihm alle für die Beurteilung
+erforderlichen Pläne, Beschriebe und dergleichen beizulegen, bei
+Raumheizungen zusätzlich detaillierte Angaben über die vorgesehenen Heizgeräte.
+6.3 Der Kunde oder sein Installateur bzw. Apparatelieferant hat
 sich rechtzeitig bei den EKZ über die Anschlussmöglichkeiten
 zu erkundigen (Leistungsfähigkeit der Verteilanlagen, Spannungshaltung, Notwendigkeit der Verstärkung von Anlagen usw.).
-Einzelheiten sind in den Werkvorschriften und in weiteren
+6.4 Einzelheiten sind in den Werkvorschriften und in weiteren
 Bestimmungen der EKZ geregelt.
-Das Netz ist für die Übertragung von Daten und Signalen der
+6.5 Das Netz ist für die Übertragung von Daten und Signalen der
 EKZ reserviert. Ausnahmen bedürfen der Bewilligung durch die
 EKZ und sind entschädigungspflichtig.
-Installationen und elektrische Verbraucher werden nur bewilligt
+6.620 Installationen und elektrische Verbraucher werden nur bewilligt
 und angeschlossen, wenn sie:
 a. Den eidgenössischen und kantonalen Vorschriften und Ausführungsbestimmungen, den anerkannten Regeln der Technik (Normen) und den regionalen Werkvorschriften Zürich
 entsprechen.
-b. Im normalen Betrieb elektrische Einrichtungen benachbarter Kunden sowie Fern- und Rundsteueranlagen nicht störend
-beeinflussen.
+b. Im normalen Betrieb elektrische Einrichtungen benachbarter Kunden sowie Fern-, Rundsteueranlagen und Kommunikationseinrichtungen der EKZ nicht störend beeinflussen.
 c. Von Firmen oder Personen ausgeführt werden, welche im
 Besitz einer Installationsbewilligung des Eidgenössischen
 Starkstrominspektorates sind, soweit eine solche Bewilligung
 notwendig ist.
-Die EKZ können auf Kosten des Verursachers besondere Bedingungen und Massnahmen festlegen, namentlich in folgenden
+6.7 Die EKZ können auf Kosten des Verursachers besondere Bedingungen und Massnahmen festlegen, namentlich in folgenden
 Fällen:
 a. Für die Dimensionierung und Steuerung von elektrischen
 Raumheizungen und anderen speziellen Wärmeanwendungen.
@@ -245,14 +233,16 @@ d. Für die Rückspeisung bei Energieerzeugungsanlagen (mit
 Parallelbetrieb zum EKZ-Netz).
 Diese Bedingungen und Massnahmen können auch für bereits
 vorhandene Anlagen und Kunden angeordnet werden.
-Die EKZ teilen dem Kunden ein Netznutzungsprodukt zu. Dabei wird u.a. unterschieden zwischen Kunden mit und ohne Leistungsmessung.
-Kunden mit Leistungsmessung:
-a. Die Erstzuteilung erfolgt aufgrund des bewilligten Anschlussgesuchs.
+
+6
 
 Endverbraucher mit Grundversorgung und Produzenten – EKZ
 
 732.15
 
+6.811 Die EKZ teilen dem Kunden ein Netznutzungsprodukt zu. Dabei wird u. a. unterschieden zwischen Kunden mit und ohne Leistungsmessung.
+Kunden mit Leistungsmessung:
+a. Die Erstzuteilung erfolgt aufgrund des bewilligten Anschlussgesuchs.
 b. Die Zuteilung besteht in der Regel für ein Jahr (1. Januar bis
 31. Dezember).
 c. Der Kunde kann per Ende Kalenderjahr (31. Dezember),
@@ -262,7 +252,16 @@ Kunden ohne Leistungsmessung:
 a. Die Zuteilung erfolgt aufgrund des bewilligten Anschlussgesuchs.
 b. Bei einer Nutzungsänderung wird die Zuteilung durch die
 EKZ überprüft und angepasst.
-6.9 . . .18
+19
+6.9 Das Recht des Kunden auf Netznutzung setzt einen rechtsgültigen Netzanschluss voraus.
+Folgende Regelungen, verfügbar auf der EKZ-Homepage
+(www.ekz.ch), sind einzuhalten:
+a. Die Bedingungen der Elektrizitätswerke des Kantons Zürich
+für den Anschluss an Verteilanlagen – Teil 1: Anschluss an
+das Niederspannungsnetz, Netzebene 7.
+b. Die Bedingungen der Elektrizitätswerke des Kantons Zürich
+für den Anschluss an Verteilanlagen – Teil 2: Gewerbeanschluss
+an das Mittelspannungsnetz, Netzebene 5b.
 6.10 . . .18
 Art. 7 Anschluss an die Verteilanlagen
 7.1 Die EKZ bestimmen die Leitungsführung, den Kabelquerschnitt
@@ -274,7 +273,17 @@ fest, auf welcher der Kunde angeschlossen wird.
 7.2 Das Erstellen der Anschlussleitung von der Netzanschlussstelle
 im bestehenden Verteilnetz bis zur Grenzstelle erfolgt durch die
 EKZ oder deren Beauftragte.
-7.3 Als Grenzstelle zwischen Netz und Hausinstallation gilt:
+
+1. 1. 17 - 95
+
+7
+
+732.15
+7.3
+
+Endverbraucher mit Grundversorgung und Produzenten – EKZ
+
+Als Grenzstelle zwischen Netz und Hausinstallation gilt:
 a. Bei unterirdischer Zuleitung die Eingangsklemmen des
 Anschluss-Überstromunterbrechers.
 b. Bei oberirdischer Zuleitung die Abspannisolatoren des Hausanschlusses.
@@ -283,18 +292,7 @@ Die Grenzstelle bildet die Eigentumsgrenze zwischen den Verteilanlagen der EKZ u
 an das Verteilnetz erheben die EKZ einen Anschlussbeitrag. Er
 setzt sich aus dem Netzanschluss und dem Netzkostenbeitrag
 zusammen. Weitere Anschlüsse sowie Verbindungsleitungen zwischen verschiedenen zu einer Liegenschaft gehörenden Gebäuden nach der Grenzstelle gehen zulasten des Kunden.
-
-1. 1. 16 - 91
-
-7
-
-732.15
-
-Endverbraucher mit Grundversorgung und Produzenten – EKZ
-
-7.5
-
-Die EKZ sind berechtigt, mehrere Liegenschaften über eine
+7.5 Die EKZ sind berechtigt, mehrere Liegenschaften über eine
 gemeinsame Zuleitung zu versorgen sowie an einer Zuleitung,
 die durch ein Grundstück eines Kunden führt, weitere Kunden
 anzuschliessen.
@@ -314,6 +312,13 @@ genutzt werden) zu den geltenden Entschädigungsansätzen. Ferner ist das betrie
 Sträuchern zuzulassen.
 7.10 Die Details für den Anschluss an die Verteilanlagen sind separat
 geregelt (Bedingungen der EKZ für den Anschluss an die Verteilanlagen3).
+
+8
+
+Endverbraucher mit Grundversorgung und Produzenten – EKZ
+
+732.15
+
 Art. 8 Schutz von Personen und Werkanlagen
 8.1 Wenn in der Nähe eines Freileitungsanschlusses Arbeiten ausgeführt werden müssen (Fassadenrenovationen usw.), bei denen
 Personen durch die Zuleitungen gefährdet werden könnten, so
@@ -322,27 +327,21 @@ einen angemessenen Kostenbeitrag.
 8.2 Werden durch den Kunden oder durch Dritte in der Nähe von
 elektrischen Anlagen Arbeiten irgendwelcher Art vorgenommen
 oder veranlasst, welche die Anlagen schädigen oder gefährden
-könnten (z. B. Baumfällen, Bauarbeiten, Sprengen usw.), ist dies
+könnten (z.B. Baumfällen, Bauarbeiten, Sprengen usw.), ist dies
 den EKZ rechtzeitig vor Beginn der Arbeiten mitzuteilen. Die
 EKZ legen in Absprache mit dem Kunden oder den Dritten die
 erforderlichen Sicherheitsmassnahmen fest. Ohne Absprachen
 haften Kunden/Dritte für die Schäden an elektrischen Anlagen,
 die sich aus diesen Arbeiten ergeben könnten.
-8
-
-Endverbraucher mit Grundversorgung und Produzenten – EKZ
-
-732.15
-
-8.3
-
-Beabsichtigt der Kunde oder ein Dritter, auf privatem oder
+8.3 Beabsichtigt der Kunde oder ein Dritter, auf privatem oder
 öffentlichem Boden irgendwelche Grabarbeiten ausführen zu
 lassen, so hat er sich vorgängig bei den EKZ über die Lage allfälliger im Erdboden verlegter Kabelleitungen zu erkundigen.
 Die nötigen Planauskünfte (Katasterpläne) können auf der Internetseite www.ekz.ch heruntergeladen oder bei den entsprechenden Netzregionen der EKZ bestellt werden. Sind bei den Grabarbeiten Kabelleitungen zum Vorschein gekommen, so sind vor
 dem Zudecken die EKZ zu informieren, damit die Kabelleitungen kontrolliert, eingemessen und geschützt werden können.
-
 Art. 9
+9.111
+
+9.2
 
 Qualität und Regelmässigkeit der Elektrizitätslieferung /
 Einschränkungen
@@ -354,24 +353,11 @@ Elektrizitätslieferung einzuschränken oder ganz einzustellen:
 a. Bei Einwirkungen durch Dritte oder bei höherer Gewalt wie
 Krieg oder kriegsähnlichen Zuständen, inneren Unruhen,
 Streiks und Sabotage.
-b. Bei ausserordentlichen Vorkommnissen und Naturereignissen, wie z. B. Einwirkungen durch Feuer, Explosion, Wasser,
+b. Bei ausserordentlichen Vorkommnissen und Naturereignissen, wie z.B. Einwirkungen durch Feuer, Explosion, Wasser,
 Eisgang, Blitz, Windfall und Schneedruck, Schäden oder
 Störungen an elektrischen Anlagen und Netzen und Überlastungen in den Energieversorgungsanlagen.
-c. Bei betriebsbedingten Unterbrechungen wie z. B. für Kontrollen, Instandhaltungs-, Instandsetzungs- und Erweiterungsarbeiten an den Verteilanlagen oder bei einer Unterbrechung
-der Zufuhr vom Vorlieferanten.
-d. Bei Unfällen oder bei Gefahr für Mensch, Tier, Umwelt oder
-Sachen.
-e. Wenn es die Aufrechterhaltung der allgemeinen Versorgungssicherheit notwendig macht.
-f. Bei Energieknappheit im Interesse der Aufrechterhaltung
-der Elektrizitätsversorgung des Landes.
-g. Aufgrund behördlich angeordneter Massnahmen und im
-Interesse der übergeordneten Versorgung.
 
-9.111
-
-9.2
-
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 9
 
@@ -383,8 +369,19 @@ Interesse der übergeordneten Versorgung.
 
 9.5
 
+10
+
 Endverbraucher mit Grundversorgung und Produzenten – EKZ
 
+c. Bei betriebsbedingten Unterbrechungen wie z. B. für Kontrollen, Instandhaltungs-, Instandsetzungs- und Erweiterungsarbeiten an den Verteilanlagen oder bei einer Unterbrechung
+der Zufuhr vom Vorlieferanten.
+d. Bei Unfällen oder bei Gefahr für Mensch, Tier, Umwelt oder
+Sachen.
+e. Wenn es die Aufrechterhaltung der allgemeinen Versorgungssicherheit notwendig macht.
+f. Bei Energieknappheit im Interesse der Aufrechterhaltung
+der Elektrizitätsversorgung des Landes.
+g. Aufgrund behördlich angeordneter Massnahmen und im
+Interesse der übergeordneten Versorgung.
 Die EKZ werden dabei in der Regel auf die Bedürfnisse der Kunden Rücksicht nehmen. Voraussehbare längere Unterbrechungen und Einschränkungen werden den Kunden nach Möglichkeit im Voraus angezeigt.
 Die EKZ sind berechtigt, zur optimalen Lastbewirtschaftung für
 bestimmte Apparatekategorien die Freigabezeiten einzuschränken oder zu verändern. Die dafür notwendigen technischen Einrichtungen gehen ab der Grenzstelle zulasten des Kunden.
@@ -405,6 +402,10 @@ b. Unterbrechungen, Einschränkungen der Elektrizitätslieferung sowie aus Einst
 aus dem Betrieb von Rundsteueranlagen, sofern die Unterbrechungen aus Gründen erfolgen, die in diesen allgemeinen
 Bedingungen vorgesehen sind.
 
+Endverbraucher mit Grundversorgung und Produzenten – EKZ
+
+732.15
+
 Art. 10 Unterbrechung der Netznutzung und Einstellung
 der Elektrizitätslieferung infolge Kundenverhaltens
 10.1 Die EKZ sind berechtigt, nach vorheriger Mahnung und schriftlicher Anzeige, die Elektrizitätslieferung einzustellen, wenn der
@@ -416,12 +417,6 @@ c. Dem Beauftragten der EKZ den Zutritt zu seiner Anlage
 oder Messeinrichtung nicht ermöglicht.
 d. Seinen Zahlungsverpflichtungen für die Elektrizitätslieferung
 oder für den Anschlussbeitrag nicht nachgekommen ist.
-10
-
-Endverbraucher mit Grundversorgung und Produzenten – EKZ
-
-732.15
-
 e. Gegen die Bestimmungen dieser allgemeinen Bedingungen
 verstösst und diesen auch nach mehrmaliger Mahnung nicht
 nachkommt.
@@ -438,10 +433,19 @@ Art. 11 Mittel- und Niederspannungsinstallationen
 11.1 Elektrische Installationen sind nach der Elektrizitätsgesetzgebung des Bundes und den darauf basierenden Vorschriften
 und Normen sowie nach den Werkvorschriften zu erstellen, zu
 ändern, instand zu halten und zu kontrollieren.
-11.2 Den Kunden oder Eigentümern wird empfohlen, allfällige ungewöhnliche Erscheinungen in ihren Installationen, wie häufiges
-Durchschmelzen von Sicherungen, Knistern und dergleichen,
+11.220 Den Kunden oder Eigentümern wird empfohlen, allfällige ungewöhnliche Erscheinungen in ihren Installationen, wie häufiges
+Auslösen von Schutzeinrichtungen, Knistern und dergleichen,
 unverzüglich einem Inhaber einer Installationsbewilligung zu
 melden.
+
+1. 1. 17 - 95
+
+11
+
+732.15
+
+Endverbraucher mit Grundversorgung und Produzenten – EKZ
+
 11.311 Die Eigentümer von elektrischen Installationen erbringen nach
 entsprechender Aufforderung durch die EKZ periodisch den
 Nachweis, dass ihre Installationen den gültigen technischen und
@@ -451,15 +455,6 @@ Der Sicherheitsnachweis ist pro Zählerstromkreis und Kontrollperiode einzureich
 der Sicherheit und für die Prüfung der Betriebsanlagen (elektrische Einrichtungen, Messstellen usw.) zu angemessener Zeit
 und im Falle von Störungen jederzeit den Zugang zu seinen
 Anlagen.
-
-1. 1. 16 - 91
-
-11
-
-732.15
-
-Endverbraucher mit Grundversorgung und Produzenten – EKZ
-
 Art. 12 Messeinrichtungen
 12.115 Der Hauseigentümer bzw. Kunde erstellt auf seine Kosten die
 für den Anschluss der Messeinrichtungen notwendigen Installationen nach Anleitung der EKZ. Überdies stellt er den EKZ den
@@ -479,6 +474,12 @@ Ersatz und Auswechslung zulasten des Kunden. Zähler und Messeinrichtungen dürf
 deplombiert, entfernt oder versetzt sowie ein- oder ausgebaut
 werden. Wer unberechtigterweise Plomben an Messinstrumenten
 beschädigt oder entfernt oder wer Manipulationen vornimmt,
+12
+
+Endverbraucher mit Grundversorgung und Produzenten – EKZ
+
+732.15
+
 welche die Genauigkeit der Messinstrumente beeinflussen, haftet für den daraus entstandenen Schaden und trägt die Kosten
 der notwendigen Revisionen und Nacheichungen. Die EKZ behalten sich vor, in solchen Fällen Strafanzeige zu erstatten.
 12.3 Der Kunde kann jederzeit auf eigene Kosten eine Prüfung der
@@ -488,13 +489,6 @@ Metrologie und Akkreditierung massgebend. Werden bei den
 Prüfungen Fehler an den Messeinrichtungen festgestellt, so tragen
 die EKZ die Kosten der Prüfungen einschliesslich der Auswechslung der Messeinrichtungen. Messapparate, deren Abweichungen
 die gesetzlichen Toleranzen nicht überschreiten, gelten als richtig gehend. Dies gilt ebenfalls für Umschaltuhren, Sperrschalter,
-
-12
-
-Endverbraucher mit Grundversorgung und Produzenten – EKZ
-
-732.15
-
 Rundsteuerempfänger usw. mit Differenzen bis +/– 30 Minuten
 auf die Uhrzeit.
 12.4 Die Kunden sind verpflichtet, festgestellte Unregelmässigkeiten
@@ -516,15 +510,8 @@ Mass der Korrektur durch eine Nachprüfung nicht bestimmen,
 so wird der Bezug unter angemessener Berücksichtigung der
 Angaben des Kunden von den EKZ festgelegt. Dabei ist vom
 Verbrauch in vorausgegangenen, vergleichbaren Perioden auszugehen. Die inzwischen eingetretenen Veränderungen der Anschlusswerte und Betriebsverhältnisse sind angemessen zu berücksichtigen.
-13.3 Kann die Fehlmessung einer Messapparatur nach Grösse und
-Dauer einwandfrei ermittelt werden, so müssen die EKZ die
-Abrechnungen für diese Dauer, jedoch höchstens für die Dauer
-von fünf Jahren ab dem Zeitpunkt der Feststellung der Fehlmessung, entsprechend anpassen. Kann der Zeitpunkt des Eintretens des Fehlers nicht festgelegt werden, so wird die Abrechnung
-für die beanstandete Ableseperiode angepasst.9
-13.4 Treten in einer Installation Verluste durch Erdschluss, Kurzschluss oder andere Ursachen auf, so hat der Kunde keinen Anspruch auf Reduktion des registrierten Energieverbrauches und
-Ersatz von defekten Geräten oder Installationen.
 
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 13
 
@@ -532,6 +519,13 @@ Ersatz von defekten Geräten oder Installationen.
 
 Endverbraucher mit Grundversorgung und Produzenten – EKZ
 
+13.3 Kann die Fehlmessung einer Messapparatur nach Grösse und
+Dauer einwandfrei ermittelt werden, so müssen die EKZ die
+Abrechnungen für diese Dauer, jedoch höchstens für die Dauer
+von fünf Jahren ab dem Zeitpunkt der Feststellung der Fehlmessung, entsprechend anpassen. Kann der Zeitpunkt des Eintretens des Fehlers nicht festgelegt werden, so wird die Abrechnung
+für die beanstandete Ableseperiode angepasst.9
+13.4 Treten in einer Installation Verluste durch Erdschluss, Kurzschluss oder andere Ursachen auf, so hat der Kunde keinen Anspruch auf Reduktion des registrierten Energieverbrauches und
+Ersatz von defekten Geräten oder Installationen.
 Art. 13a12 Smart Meter – elektronische Zähler mit Fernauslesung
 13a.1 Die EKZ haben die Möglichkeit, bei ihren Kunden Smart Meter
 einzusetzen.
@@ -551,6 +545,12 @@ grundsätzlich nicht zugänglich gemacht; sollten Dritte für die
 Bearbeitung der Daten hinzugezogen werden, werden diese
 durch die EKZ zur Geheimhaltung verpflichtet.
 
+14
+
+Endverbraucher mit Grundversorgung und Produzenten – EKZ
+
+732.15
+
 Teil 3: Lieferung elektrischer Energie
 Art. 14 Umfang der Lieferung elektrischer Energie
 14.1 Die EKZ liefern dem Kunden, gestützt auf diese allgemeinen
@@ -560,13 +560,6 @@ Versorgungspflicht.
 der gelieferten elektrischen Energie nach ihrer Art und Herkunft an.
 14.3 Der Kunde darf die Energie nur zu den vertraglich vorgesehenen
 Zwecken bzw. gemäss den im Preisblatt aufgeführten Lieferbestimmungen verwenden.
-
-14
-
-Endverbraucher mit Grundversorgung und Produzenten – EKZ
-
-732.15
-
 14.4 Die Abgabe von Energie an Dritte muss von den EKZ bewilligt
 werden. Davon ausgenommen ist die Abgabe von Energie an
 Mieter und Untermieter innerhalb von Wohnräumen. In jedem
@@ -588,6 +581,15 @@ Gemeinwesen erfolgt jeweils bis spätestens am 31. August des
 Vorjahres auf der EKZ-Homepage (www.ekz.ch) sowie durch
 Bekanntgabe im kantonalen Amtsblatt der Kantone Zürich und
 Zug.
+
+1. 1. 17 - 95
+
+15
+
+732.15
+
+Endverbraucher mit Grundversorgung und Produzenten – EKZ
+
 Art. 15a14 Erhebung der Abgaben und Leistungen an Gemeinwesen
 15a.1 Die EKZ setzen sich bewusst für die nachhaltige Gestaltung der
 Zukunft ein und leisten einen angemessenen Beitrag, damit ihre
@@ -596,15 +598,6 @@ mit Energie durch gemeinwirtschaftliche Leistungen wie Energieberatungsangebote 
 15a.2 Sämtliche Netzkunden der EKZ sind verpflichtet, einen zu ihrem
 Verbrauch verhältnismässigen Beitrag an die Energieberatung
 und Förderprogramme zu leisten.
-
-1. 1. 16 - 91
-
-15
-
-732.15
-
-Endverbraucher mit Grundversorgung und Produzenten – EKZ
-
 15a.3 Die Höhe der Abgabe ist bis zu einem Jahresverbrauch von
 500 MWh pro Messstelle linear abhängig vom effektiven Verbrauch des Kunden. Bei einem Jahresverbrauch von mehr als
 500 MWh pro Messstelle wird die Abgabe in konstanter Höhe
@@ -628,13 +621,6 @@ beglichen. Die Kunden tragen sämtliche Kosten (inkl. Mahngebühren), die den EK
 Dies gilt auch bei Bezahlung über Bank-, Postauftrag, PayNet
 oder yellowbill (E-Banking). Die Bezahlung der Rechnungen in
 Raten ist nur nach Absprache mit den EKZ zulässig.
-16.4 Der Kunde ist bei Abgabe von Energie an Untermieter gemäss
-Art. 14.4 gegenüber den EKZ für ausstehende Rechnungsbeträge
-haftbar.
-16.5 Fehlerhafte Rechnungsstellung kann innerhalb einer Frist von
-fünf Jahren berichtigt werden.
-16.6 Bei Beanstandungen der Energiemessung darf der Kunde die
-Zahlung der Rechnungsbeträge und die Leistung von Akontozahlungen nicht verweigern.
 
 16
 
@@ -642,6 +628,13 @@ Endverbraucher mit Grundversorgung und Produzenten – EKZ
 
 732.15
 
+16.4 Der Kunde ist bei Abgabe von Energie an Untermieter gemäss
+Art. 14.4 gegenüber den EKZ für ausstehende Rechnungsbeträge
+haftbar.
+16.5 Fehlerhafte Rechnungsstellung kann innerhalb einer Frist von
+fünf Jahren berichtigt werden.
+16.6 Bei Beanstandungen der Energiemessung darf der Kunde die
+Zahlung der Rechnungsbeträge und die Leistung von Akontozahlungen nicht verweigern.
 16.7 Bei vorsätzlicher Umgehung der Preisbestimmungen durch den
 Kunden oder seine Beauftragten sowie bei widerrechtlichem
 Energiebezug hat der Kunde die zu wenig verrechneten Beträge
@@ -671,12 +664,7 @@ das Plangenehmigungsverfahren für elektrische Anlagen (VPeA,
 SR 734.25). Für solche Anlagen, die mit dem EKZ-Verteilnetz verbunden sind, muss dem Eidgenössischen Starkstrominspektorat,
 Luppmenstrasse 1, 8320 Fehraltorf, vor Beginn der Arbeiten ein
 Plangenehmigungsgesuch eingereicht werden.
-17.2 Die nachstehenden Bestimmungen bilden zusammen mit den auf
-die Gesetzgebung gestützten Verordnungen und den jeweils gültigen Tarifen der Elektrizitätswerke des Kantons Zürich EKZ
-(LS 732.151) die Grundlage des Rechtsverhältnisses zwischen den
-EKZ und dem Produzenten. Als Produzent gilt der Anlageneigentümer der EEA.
-
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 17
 
@@ -684,16 +672,15 @@ EKZ und dem Produzenten. Als Produzent gilt der Anlageneigentümer der EEA.
 
 Endverbraucher mit Grundversorgung und Produzenten – EKZ
 
+17.2 Die nachstehenden Bestimmungen bilden zusammen mit den auf
+die Gesetzgebung gestützten Verordnungen und den jeweils gültigen Tarifen der Elektrizitätswerke des Kantons Zürich EKZ
+(LS 732.151) die Grundlage des Rechtsverhältnisses zwischen den
+EKZ und dem Produzenten. Als Produzent gilt der Anlageneigentümer der EEA.
 Art. 1816 Anschluss und Betrieb von EEA
-18.1 Der Anschluss und Betrieb von EEA unterliegt den folgenden
+18.120 Der Anschluss und Betrieb von EEA unterliegt den folgenden
 Regelungen, verfügbar auf der EKZ-Homepage (www.ekz.ch):
-a. Die Bedingungen der Elektrizitätswerke des Kantons Zürich
-für den Anschluss an Verteilanlagen – Teil 1: Anschluss an
-das Niederspannungsnetz, Netzebene 7.
-b. Die Bedingungen der Elektrizitätswerke des Kantons Zürich
-für den Anschluss an Verteilanlagen – Teil 2: Gewerbeanschluss
-an das Mittelspannungsnetz, Netzebene 5b.
-c. Die technischen Bedingungen für den Parallelbetrieb von
+a. Die Bedingungen genannt im Art. 6.9.
+b. Die technischen Bedingungen für den Parallelbetrieb von
 Energieerzeugungsanlagen (EEA) mit dem Stromversorgungsnetz der EKZ.
 Art. 1916 Messwesen und Datenaustausch
 19.1 Anlagen mit einer Anschlussleistung über 30 kVA müssen gemäss
@@ -709,15 +696,16 @@ Art. 2016 Einspeisung und Abgabestelle
 Frequenz von 50 Hz und mit einer Netzspannung von 230/400 Volt
 ± 10% bei Einspeisung in das Niederspannungsnetz bzw. mit einer
 Netzspannung von 16 500 ± 1000 Volt bei Einspeisung in das Mittelspannungsnetz geliefert werden. Im Weiteren gelten die Bestimmungen der Euronorm EN 50160.
-20.2 Als Abgabestelle gelten bei unterirdischen Zuleitungen die Eingangsklemmen des Anschlussüberstromunterbrechers. Die Abgabestelle ist nicht identisch mit der Eigentumsgrenze im Sinne der
-Haftpflichtbestimmungen des Elektrizitätsgesetzes vom 24. Juni
-19026.
+
 18
 
 Endverbraucher mit Grundversorgung und Produzenten – EKZ
 
 732.15
 
+20.2 Als Abgabestelle gelten bei unterirdischen Zuleitungen die Eingangsklemmen des Anschlussüberstromunterbrechers. Die Abgabestelle ist nicht identisch mit der Eigentumsgrenze im Sinne der
+Haftpflichtbestimmungen des Elektrizitätsgesetzes vom 24. Juni
+19026.
 Art. 2116 Netznutzung für den Eigenbedarf
 21.1 Die Energieabgabe für den Eigenbedarf an die EEA aus dem
 Netz der EKZ ist nicht netznutzungsentgeltpflichtig unter der
@@ -742,13 +730,8 @@ EKZ termingerecht zu informieren.
 Art. 2316 Eigenverbrauchsregelung
 Diese Bestimmung gilt nur für Produzenten, die von ihrem Recht Gebrauch machen, die selbst produzierte Energie am Ort der Produktion
 selbst zu verbrauchen, oder dort einem oder mehreren Dritten zu Verbrauch überlassen (sogenannter Eigenverbrauch). Dabei gelten folgende Bestimmungen:
-1. Voraussetzung für die Anwendung der Eigenverbrauchsregelung sind
-eine physische oder virtuelle Überschussmessung sowie die Einhaltung der Vorgaben und Bestimmungen des EKZ-Tarifs «Eigenverbrauchsregelung».
-2. Allfällige vorgängig erforderliche Massnahmen zur Umsetzung der
-Eigenverbrauchsregelung, insbesondere bauliche Massnahmen sowie
-Umverdrahtungen, fallen in die Verantwortung des Produzenten,
-welcher auch die Kosten dafür zu tragen hat.
-1. 1. 16 - 91
+
+1. 1. 17 - 95
 
 19
 
@@ -756,6 +739,12 @@ welcher auch die Kosten dafür zu tragen hat.
 
 Endverbraucher mit Grundversorgung und Produzenten – EKZ
 
+1. Voraussetzung für die Anwendung der Eigenverbrauchsregelung sind
+eine physische oder virtuelle Überschussmessung sowie die Einhaltung der Vorgaben und Bestimmungen des EKZ-Tarifs «Eigenverbrauchsregelung».
+2. Allfällige vorgängig erforderliche Massnahmen zur Umsetzung der
+Eigenverbrauchsregelung, insbesondere bauliche Massnahmen sowie
+Umverdrahtungen, fallen in die Verantwortung des Produzenten,
+welcher auch die Kosten dafür zu tragen hat.
 3. Bei Eigenverbrauchsregelung mit mehreren Verbrauchsstätten wird
 unabhängig von der Grösse der EEA ein zusätzlicher Produktionszähler installiert.
 4. Gemäss den Bestimmungen des EKZ-Tarifs «Eigenverbrauchsregelung» erhält der Produzent bei Anwendung der Eigenverbrauchsregelung mit mehreren Verbrauchsstätten eine Gutschrift für den
@@ -771,6 +760,13 @@ Vergütungsanzeigen (Zeitraum, Liefermenge in kWh und Vergütungsbetrag) mittels
 24.3 Die Vergütung wird mittels Bank-/Postüberweisung ausbezahlt.
 Ändert sich die Bank-/Postverbindung, ist der Produzent verpflichtet, diese Änderung den EKZ schriftlich mittzuteilen. Bei fehlender Mitteilung sind die EKZ berechtigt, die Zahlungen ohne
 vorgängige Meldung an den Produzenten zurückzubehalten.
+
+20
+
+Endverbraucher mit Grundversorgung und Produzenten – EKZ
+
+732.15
+
 Art. 2516 Haftung von Produzenten und EKZ
 25.1 Ergänzend zu Art. 5.1, haftet der Produzent für Schäden im Netz
 der EKZ und bei den Netzanschlussnehmern der EKZ, die durch
@@ -778,12 +774,6 @@ die EEA aufgrund von Spannungsschwankungen, Überströmen
 und Frequenzabweichungen verursacht werden. Die EKZ haften dem Produzenten gegenüber nach den zwingenden gesetzlichen Bestimmungen. Insbesondere haften sie nicht für mittelbaren oder unmittelbaren Schaden beim Produzenten, sofern
 nicht grobfahrlässiges oder absichtlich fehlerhaftes Verhalten als
 Ursache vorliegt.
-
-20
-
-Endverbraucher mit Grundversorgung und Produzenten – EKZ
-
-732.15
 
 Teil 6: Schlussbestimmungen17
 Art. 2617 Inkrafttreten
@@ -809,7 +799,19 @@ LS 732.11.
 seit 1. Mai 2013.
 13 Fassung gemäss B vom 18. Juni 2012 (OS 68, 197; ABl 2013-04-12). In Kraft
 seit 1. Mai 2013.
-14 Eingefügt durch B vom 23. Juni 2014 (OS 69, 590; ABl 2014-10-31). In Kraft
+2
+
+1. 1. 17 - 95
+
+21
+
+732.15
+
+14
+
+Endverbraucher mit Grundversorgung und Produzenten – EKZ
+
+Eingefügt durch B vom 23. Juni 2014 (OS 69, 590; ABl 2014-10-31). In Kraft
 seit 1. Januar 2015.
 15 Fassung gemäss B vom 23. Juni 2014 (OS 69, 590; ABl 2014-10-31). In Kraft
 seit 1. Januar 2015.
@@ -819,8 +821,9 @@ Kraft seit 1. Januar 2016.
 Kraft seit 1. Januar 2016.
 18 Aufgehoben durch B vom 28. September 2015 (OS 70, 428; ABl 2015-10-16).
 In Kraft seit 1. Januar 2016.
-2
+19 Eingefügt durch B vom 4. Juli 2016 (OS 71, 447; ABl 2016-09-09). In Kraft seit
+1. Januar 2017.
+20 Fassung gemäss B vom 4. Juli 2016 (OS 71, 447; ABl 2016-09-09). In Kraft seit
+1. Januar 2017.
 
-1. 1. 16 - 91
-
-21
+22
