@@ -1,1054 +1,975 @@
 ---
 jurisdiction: "NE"
 number: "740.100"
-title: "Arrêté concernant les subventions sur l'énergie"
+title: "Arrêté relatif aux subventions dans le domaine de l’énergie"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/59097/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/59099/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11183"
 format: "pdf"
 ---
 
 740.100
-18
-août
-2004
+5
+décembre
+2016
 
 Arrêté
-concernant les subventions sur l'énergie
+relatif aux subventions dans le domaine de l’énergie
+(ASUBEn)
 
-Etat au
+État au
 er
-1 janvier 2015
+1 janvier 2017
 
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu les articles 7, alinéa 2, lettre g, 28 et 51 de la loi cantonale sur l'énergie
-(LCEn), du 18 juin 20011);
+Le Conseil d’État de la République et Canton de Neuchâtel,
+vu la loi cantonale sur l'énergie (LCEn), du 18 juin 20011) ;
 vu la loi sur les subventions, du 1er février 19992), et son règlement d'exécution,
-du 5 février 20033);
-sur la proposition du conseiller d'Etat, chef du Département de la gestion du
-territoire,
-arrête:
+du 5 février 20033) ;
+sur la proposition du conseiller d'État, chef du Département du développement
+territorial et de l’environnement,
+arrête :
+
+Objet
+
+Article premier Le présent arrêté règle l'attribution des subventions
+cantonales sur l'énergie, accordées sous forme d'aides financières, selon des
+programmes standards à de grands nombres d'installations et de bâtiments,
+par l'intermédiaire du service de l'énergie et de l'environnement (ci-après : le
+service).
 
 Champ
 d'application
 
-Article premier4) 1Le présent arrêté règle l'attribution des subventions
-cantonales sur l'énergie, accordées sous forme d'aides financières, selon des
-programmes standards à de grands nombres d'installations et de bâtiments.
+Art. 2 1Le présent arrêté s’applique aux objets définis à l’article 3 ci-dessous,
+sur territoire neuchâtelois, propriété de toute personne physique, morale,
+établissement de droit public autonome, commune ou ensemble de
+communes.
 2
 
-Il ne règle pas les aides financières ponctuelles accordées à des projets de
-recherche, de développement, pilotes, de démonstration, au soutien
-d'associations ou d'actions de formation ou d'information.
-Ayants droit
+Il ne s’applique pas :
 
-Art. 25) 1Les exigences
-subventionnées.
+a) aux installations et bâtiments propriétés de l’État de Neuchâtel ou de la
+Confédération helvétique ;
+b) aux installations et bâtiments d’un propriétaire exempté de la taxe sur le
+CO2 ;
+c) aux aides financières accordées à des projets de recherche, de
+développement, pilotes, de démonstration, au soutien d'associations ou
+d'actions de formation ou d'information ;
+d) aux mesures nécessaires à respecter les exigences de la législation en
+matière d’énergie ;
+e) aux remplacements d’isolation thermique d’éléments de construction et/ou
+d'installations techniques déjà subventionnées.
+Objets
+subventionnés
 
-imposées
+Art. 3
 
-par
+1
 
-la
-
-législation
-
-ne
-
-sont
-
-pas
-
-2
-
-Les installations et bâtiments de l’Etat et de la Confédération ne sont pas
-subventionnés.
-2bis
-
-Les subventions liées au CECB®Plus et à l'expertise énergétique pour
-bâtiment complexe sont accordées à tous, sauf ceux mentionnés à l'alinéa 2.
-3
-
-Les autres subventions sont réservées aux communes, aux personnes
-physiques, y compris les PPE, aux coopératives d'habitation et aux
-coopératives de chauffage à distance détenues en majorité par des personnes
-physiques et/ou communes.
-4
-
-Les communes n'ont droit qu'aux subventions pour les installations de
-chauffage au bois automatique avec réseaux de chaleur à distance ou pour
-des réseaux de chaleur à distance valorisant des rejets thermiques.
-5
-
-Les sociétés détenues en majorité par des communes ont les mêmes droits
-aux subventions que celles-ci.
+Peuvent bénéficier de subventions :
 
 o
 
-FO 2004 N 68
+FO 2016 N 49
 1)
 RSN 740.1
 2)
 RSN 601.8
 3)
 RSN 601.80
-4)
-Teneur selon A du 22 avril 2009 (FO 2009 N° 16)
-5)
-er
-Teneur selon A du 17 février 2010 (FO 2010 N° 7) avec effet rétroactif au 1 janvier 2010, A
-er
-du 14 mai 2013 (FO 2013 N° 20) avec effet au 1 juin 2013 et A du 29 septembre 2014 (FO
-er
-2014 N° 40) avec effet au 1 janvier 2015
 
 1
 
 740.100
-Objets
-subventionnés
-
-Art. 36)
-
-1
-
-Peuvent bénéficier de subventions:
-
-a) les installations de chauffage au bois à alimentation automatique assurant
-la base des besoins en chaleur avec réseau de chaleur à distance;
-abis)
-les réseaux de chaleur à distance assurant la base des besoins en
-chaleur par la valorisation de rejets thermiques
-b) les installations de chauffage au bois à alimentation automatique assurant
-la base des besoins en chaleur, sans réseau de chaleur à distance, dans
-des bâtiments existants;
-c) les installations solaires thermiques destinées à la production d’eau chaude
-sanitaire et au chauffage de locaux, dans des bâtiments existants;
-d) les bâtiments neufs ou à transformer qui remplissent les critères des
-standards MINERGIE-P® ou MINERGIE-A® avec l'exigence primaire
-identique à MINERGIE-P®;
-e) les bâtiments à transformer qui remplissent les critères du standard
-MINERGIE®;
-f) les pompes à chaleur en remplacement de chauffages électriques existants;
-g) les bâtiments existants faisant l'objet d'assainissements de l'isolation
-thermique de leur enveloppe et/ou de leurs installations techniques;
-h) l'établissement d'un certificat énergétique cantonal des bâtiments avec
-rapport de conseils (CECB®Plus) ou d'une expertise énergétique pour
-bâtiment complexe.
+a) l'établissement d'un certificat énergétique cantonal des bâtiments avec
+rapport de conseils (CECB®Plus) ou d'une analyse énergétique des
+bâtiments ;
+b) les bâtiments pour lesquels l’autorisation de construire a été délivrée avant
+2000 faisant l'objet d'assainissements de l'isolation thermique de leur
+enveloppe ;
+c) les installations de chauffage au bois à alimentation automatique assurant
+la base des besoins en chaleur dans des bâtiments existants ;
+d) les pompes à chaleur en remplacement de chauffages électriques
+existants ;
+e) le raccordement de bâtiment existant à un réseau de chaleur qui est
+alimenté principalement par des énergies renouvelables ou des rejets
+thermiques, sauf si le bâtiment à raccorder était déjà annoncé dans un
+réseau initial ayant bénéficié d’une aide financière cantonale régie par la
+réglementation en vigueur jusqu’au 31 décembre 2016. La subvention est
+accordée au propriétaire du bâtiment existant ;
+f) les installations solaires thermiques destinées à la production d’eau chaude
+sanitaire et/ou au chauffage de locaux, dans des bâtiments existants ;
+g) la première installation d'un système de distribution de chaleur, dans des
+bâtiments existants en complément aux objets visés au présent article,
+alinéa 1, lettres c, d et e ;
+h) les installations de production de chaleur alimentant un réseau qui
+engendrent, par rapport à la situation initiale, la distribution d’un supplément
+de chaleur, issu d’énergies renouvelables ou de rejets thermiques et destiné
+à des bâtiments existants pour le chauffage et la production d’eau chaude
+sanitaire ;
+i) les bâtiments pour lesquels l’autorisation de construire a été délivrée avant
+2000 faisant l'objet d'assainissements avec amélioration de classe selon le
+certificat énergétique cantonal des bâtiments (CECB®) ;
+j) les bâtiments à rénover pour lesquels l’autorisation de construire a été
+délivrée avant 2000 qui remplissent les critères du standard MINERGIE®
+avec ou sans certification ECO® ;
+k) les bâtiments neufs ou à rénover pour lesquels l’autorisation de construire a
+été délivrée avant 2000 qui remplissent les critères des standards
+MINERGIE-P® ou MINERGIE-A® avec l'exigence primaire identique à
+MINERGIE-P® avec ou sans certification ECO® ;
+l) les bâtiments neufs avec un certificat énergétique cantonal des bâtiments
+(CECB®) A/A.
 2
 
 Sont considérés comme bâtiments existants, ceux dont la première estimation
 cadastrale a été déterminée au moins 2 ans avant la demande de subvention.
 Conditions d'octroi
+a) principes
 
-Art. 47) 1Les conditions générales sont fixées par des critères d'accès et des
+Art. 4 1Les conditions générales sont fixées par des critères d'accès et des
 exigences, conformément au modèle d'encouragement harmonisé des cantons
 approuvé par la Conférence des directeurs cantonaux de l'énergie.
-1bis
-
-L'établissement d'un CECB® n'est obligatoire au sens de l'article 39 alinéa 3
-de la LCEn que pour les objets b) et c) de l'article 3. L'établissement d'un
-CECB®Plus a valeur d'un CECB®.
 2
 
-L'annexe 1 du présent arrêté présente ces conditions.
-
-3
-
-Les conditions détaillées figurent sur les formulaires de requête édités par le
-service cantonal de l’énergie et de l’environnement (ci-après: le service).
-4
-
-Les subventions octroyées pour les labels MINERGIE® ne peuvent pas être
-cumulées avec celles liées aux installations techniques nécessaires à
-l'obtention du label.
-5
-
-Les subventions octroyées pour les labels MINERGIE®, MINERGIE-P® et
-MINERGIE-A® ne sont pas cumulables. Le tarif de subvention retenu est celui
-donnant droit au montant le plus élevé.
-6
-
-Les projets soutenus par d'autres programmes ne sont en principe pas
-subventionnés. Toutefois, une évaluation au cas par cas sera effectuée.
-6)
-
-7)
+Les conditions détaillées figurent sur les documents et les formulaires de
+requête édités par le service.
 
 2
-
-Teneur selon A du 22 avril 2009 (FO 2009 N° 16), A du 14 mai 2013 (FO 2013 N° 20) avec
-er
-er
-effet au 1 juin 2013 et A du 29 septembre 2014 (FO 2014 N° 40) avec effet au 1 janvier
-2015
-er
-Teneur selon A du 17 février 2010 (FO 2010 N° 7) avec effet rétroactif au 1 janvier 2010, A
-er
-du 14 mai 2013 (FO 2013 N° 20) avec effet au 1 juin 2013 et A du 29 septembre 2014 (FO
-er
-2014 N° 40) avec effet au 1 janvier 2015
 
 740.100
+b) règles
+spécifiques
+
+Art. 5 1L'établissement d'un CECB®Plus, qui contient le CECB®, est
+obligatoire pour les objets visés à l’article 3, alinéa 1, lettre b, pour autant que
+le montant de la subvention atteigne 10’000 francs et, dans tous les cas, pour
+ceux visés à la lettre i.
+2
+
+Les projets soutenus par d'autres programmes ne sont en principe pas
+subventionnés. Toutefois, une évaluation au cas par cas sera effectuée par le
+service.
 Tarifs
 
-Art. 58)
+Art. 6 1Les tarifs des subventions sont fixés dans l'annexe, qui fait partie
+intégrante du présent arrêté (ci-après : l’annexe), dans les limites suivantes :
 
-1
-
-Les tarifs des subventions sont fixés dans l'annexe 1.
+a) taux maximal
 
 2
 
-Les remplacements d'installations font l'objet de tarifs réduits.
+b) seuil
 
 3
 
-Les remplacements d'installations déjà subventionnées n'ont plus droit à de
-nouvelles subventions.
-4
+Le montant des aides financières s’élève au maximum à 50% de
+l’investissement global du projet.
+Ne donnent pas droit à une subvention :
+
+a) un projet (hors mesures de planification et l’isolation thermique d’éléments
+de construction) dont le montant de l’aide financière selon l’annexe est
+inférieur à 1’000 francs ;
+b) un projet concernant l’isolation thermique d’éléments de construction dont le
+montant de l’aide financière selon l’annexe est inférieur à 3’000 francs.
+c) limites
+
+Art. 7 1Les subventions octroyées pour un même bâtiment selon les tarifs de
+l'annexe sont plafonnées en principe :
+a) au forfait prévu pour les mesures de planification ;
+b) à 200'000 francs pour les projets d'isolation thermique d’éléments de
+construction ;
+c) à 100'000 francs dans les autres cas.
+2
+
+Le département statue, en s'inspirant des principes du présent arrêté, lorsque
+les plafonds des lettres b et c de l'alinéa précédent sont dépassés.
+3
 
 Dans le cas de lotissements, les subventions pour bâtiments et installations
 sont réduites d'un facteur tenant compte de la répétitivité.
-5
+d) variantes
 
-Si le calcul pour une mesure ou la somme de plusieurs mesures cumulées sur
-un même bâtiment selon les tarifs de l'annexe 1 dépassent une valeur totale
-de 100.000 francs, le montant octroyé est fixé de cas en cas.
-6
+Art. 8 1Avant le dépôt de la requête, le requérant choisit l’une des trois
+variantes de l’annexe pour la réalisation de son projet lié à un bâtiment
+existant.
+2
 
-La subvention ne sera en aucun cas supérieure à 60% du surcoût par rapport
-à une solution conventionnelle équivalente.
+Le changement de variante en cours de projet n’est pas admis. À la fin du
+projet, les maîtres d'ouvrage peuvent à nouveau librement choisir s'ils
+souhaitent, pour de futures mesures, demander des contributions financières
+pour des mesures ponctuelles ou pour une rénovation en plusieurs grandes
+étapes.
+3
+
+Dans le cadre d'une variante choisie, les subventions pour les mesures de
+planification et les mesures complémentaires selon l’annexe peuvent être
+cumulées ou choisies individuellement. Le cumul de subventions entre
+variantes est interdit.
 Requêtes
 
-Art. 6 1Les formulaires officiels, établis par le service, doivent lui parvenir
-complètement remplis.
+Art. 9 1Les formulaires officiels, disponibles sur le portail informatique du
+canton ou auprès du service, doivent lui parvenir complètement remplis.
 2
 
 Selon les cas, des annexes ou des compléments d'information peuvent être
 exigés.
 3
 
+740.100
+3
+
 Les dossiers incomplets ne seront pas traités.
 
-Promesse
+Promesse et
+décision
 
-Art. 79) 1Après examen,
-subventionnement.
+Art. 10 Après examen, le service statue, par voie de décision, sur la
+promesse de subventionnement, qui peut être assortie de charges ou
+conditions.
 
-le
+Motifs de refus
 
-service
+Art. 11 Le service peut refuser d'accorder la subvention notamment dans les
+cas suivant :
+a) si un projet ne présente pas des caractéristiques optimales en matière
+d'énergie ;
+b) si une nouvelle installation de chauffage est prévue dans une zone
+d’énergie thermique de réseau ;
+c) si une nouvelle installation de chauffage ou de capteurs solaires thermiques
+est prévue dans un bâtiment existant particulièrement mal isolé.
 
-statue
+Bâtiments
+protégés
 
-sur
-
-la
-
-promesse
-
-de
-
+Art. 12 1Des exigences allégées sont consenties pour rénover des bâtiments
+ou des éléments de construction protégés, sur présentation d’un justificatif
+certifiant que les coefficients de transmission thermique exigés dans l’annexe
+ne sont pas réalisables. Dans tous les cas, les coefficients de transmission
+thermique devront respecter les exigences de la législation en matière
+d’énergie.
 2
 
-Celle-ci peut être assortie de charges ou conditions.
+Sont considérés comme protégés, des bâtiments et des éléments de
+construction :
+a) faisant partie des inventaires de la Confédération, des cantons ou des
+communes et y étant répertoriés ;
+b) comme étant
+historiques») ;
 
-3
+d’intérêt
 
-Si un projet ne présente pas des caractéristiques optimales en matière
-d'énergie, le service peut refuser d'accorder la subvention.
-4
+national
 
-Si une nouvelle installation de chauffage au bois est prévue dans une zone
-d’énergie thermique de réseau, le service tient compte des conditions
-particulières et peut refuser la subvention.
-5
+ou
 
-Si une nouvelle installation de chauffage au bois ou de capteurs solaires
-thermiques est prévue dans un bâtiment existant particulièrement mal isolé, le
-service peut refuser la subvention. La classe énergétique du CECB® relative à
-l'enveloppe du bâtiment est déterminante.
-Délais
+régional
 
-Art. 810) 1Aucune subvention n’est accordée pour des travaux déjà en cours
-ou achevés.
+(«classés monuments
+
+c) ceux définis comme étant protégés par une autre autorité (autorité chargée
+de la surveillance des constructions, commission d'urbanisme ou conseil
+général).
+Travaux et
+modifications
+
+Art. 13 1Aucune subvention n’est accordée pour des travaux déjà en cours ou
+achevés.
 2
 
-Le service peut toutefois tolérer le début des travaux s'il n'est pas possible
-d'attendre le résultat de l'examen du dossier sans de graves inconvénients.
-Ceci ne donne cependant aucun droit à la subvention requise.
-3
-
-Le requérant a le devoir d'avertir le service de la fin des travaux, au plus tard
-24 mois après la date de la promesse. Passé ce délai et si aucune
-prolongation n'a été accordée par le service, le droit à la subvention s'éteint.
-4
-
-Sauf cas exceptionnel, la prolongation n’excédera pas une année.
-
-8)
-
-er
-
-Teneur selon A du 29 septembre 2014 (FO 2014 N° 40) avec effet au 1 janvier 2015
-Teneur selon A du 20 décembre 2006 (FO 2006 N° 98) et A du 14 mai 2013 (FO 2013 N°
-er
-20) avec effet au 1 juin 2013
-10)
-Teneur selon A du 11 février 2009 (FO 2009 N°6) et A du 17 février 2010 (FO 2010 N° 7)
-er
-avec effet rétroactif au 1 janvier 2010
-9)
-
-3
-
-740.100
-Contrôles
-
-Art. 9 1Après la fin des travaux et la mise en exploitation, un contrôle est
-effectué par le service.
-2
-
-Dans certains cas, des contrôles intermédiaires, en cours de travaux, peuvent
-être exigés.
+L’acceptation par le service d’entrer en matière sur l’examen d’un dossier
+portant sur des travaux en cours ou achevés ne crée pas un droit à la
+subvention requise.
 3
 
 Toutes modifications en cours de chantier, non approuvées par le service
 avant leur réalisation, exposent le requérant à une annulation de subvention.
+Délais
+
+Art. 14 1Excepté pour un projet concernant l’amélioration de classe CECB®,
+le requérant a le devoir d'avertir le service de la fin des travaux, au plus tard 24
+mois après la date de la promesse. Passé ce délai et si aucune prolongation
+n'a été accordée par le service, le droit à la subvention s'éteint.
+2
+
+Pour un projet qui concerne l’amélioration de classe CECB®, le requérant a le
+devoir d'avertir le service de la fin des travaux, au plus tard 36 mois après la
+date de la promesse. Passé ce délai et si aucune prolongation n'a été
+accordée par le service, le droit à la subvention s'éteint.
+
 4
 
-Le service peut déléguer les tâches de contrôle à des mandataires.
+740.100
+3
 
-5
+Sauf cas exceptionnel, la prolongation n’excédera pas une année.
 
-Dans les cas de minime importance, il peut être renoncé à un contrôle in situ.
+Contrôles
 
-6
+Art. 15 1Après la fin des travaux, un contrôle est effectué par le service qui
+peut être complété par une visite sur place.
+2
 
-Dans certains cas, la présentation d'un décompte détaillé et des factures
-acquittées peut être exigée.
-7
+Le service peut :
 
-Le contrôle du service ou de ses mandataires ne remplace pas les contrôles
+a) effectuer des contrôles intermédiaires, en cours de travaux ;
+b) exiger la présentation d'un décompte détaillé et des factures acquittées ;
+c) pendant les cinq années qui suivent la date de mise en exploitation, exiger
+des bénéficiaires d'une subvention de présenter les bilans d'exploitation des
+installations.
+3
+
+Le contrôle du service ou de ses mandataires est indépendant des contrôles
 des autorités compétentes en matière de police des constructions et de police
-du feu.
-8
+du feu et ne les remplace pas.
+4
 
-A la demande du service, et pendant les cinq années qui suivent la date de
-mise en exploitation, les bénéficiaires d'une subvention peuvent être tenus de
-présenter les bilans d'exploitation des installations.
+Le service peut déléguer les tâches de contrôle à des tiers.
+
+Obligation de
+collaboration
+
+Art. 16 1Tout bénéficiaire d'une subvention est assujetti à une obligation de
+collaborer et de présenter les documents nécessaires au contrôle de l'article
+précédent.
+2
+
+Les exploitants de réseau de chaleur à distance mentionnent à l'attention du
+service les aides reçues dans le cadre d'autres programmes, notamment dans
+les projets visant à réduire les émissions de CO2.
 Versement des
 subventions
 
-Art. 10
+Art. 17 Les subventions sont versées après le contrôle final du service ou de
+son délégué, moyennant respect du présent arrêté, de la décision d’octroi de
+subvention et de ses conditions et charges.
+
+Suspension,
+réduction et report
+
+Art. 18
 
 1
 
-Les subventions sont versées après le contrôle final du service.
+Les versements sont suspendus :
 
+a) si les exigences de qualité ne sont pas satisfaites ;
+b) tant que les autorisations nécessaires n'auront pas été délivrées par les
+autorités compétentes.
 2
 
-Dans le cas de travaux très importants répartis sur plusieurs années, des
-acomptes peuvent être versés.
+Pour les subventions calculées sur la base d'une prévision énergétique, l'aide
+financière pourra être versée seulement après le contrôle des résultats de la
+première période complète d'exploitation. Ce versement pourra être réduit si
+les résultats s'écartent de la prévision.
 3
 
-Si les exigences de qualité ne sont pas satisfaites, les versements sont
-suspendus.
-4
-
-Pour les subventions calculées sur la base d'une prévision énergétique, une
-partie de l'aide financière pourra être versée seulement après le contrôle des
-résultats de la première période complète d'exploitation. Ce dernier versement
-pourra être réduit si les résultats s'écartent de la prévision.
-5
-
 Les versements se font dans les limites des disponibilités budgétaires de
-l'Etat et peuvent être répartis sur plusieurs exercices financiers.
-6
-
-Tant que les autorisations nécessaires n'auront pas été délivrées par les
-autorités compétentes, les versements ne seront pas effectués.
+l'État et peuvent par conséquent être répartis sur plusieurs exercices
+financiers.
 Exécution
 
-Art. 1111) Le Département du développement territorial et de l'environnement
+Art. 19 Le Département du développement territorial et de l'environnement
 est chargé de l'exécution du présent arrêté.
 
 Entrée en vigueur
-et publication
+et dispositions
+transitoires
 
-Art. 12
+Art. 20
 
 1
 
-Le présent arrêté entre en vigueur le 1er septembre 2004.
+Le présent arrêté entre en vigueur le 1er janvier 2017.
 
 2
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
+Il abroge l’arrêté concernant les subventions sur l’énergie, du 18 août 20044).
 
-11)
+4)
 
-4
-
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
-
-740.100
-Disposition transitoire à la modification du 20 décembre 200612)
-Les demandes de subvention déjà enregistrées par le service, avant la date
-d’entrée en vigueur du présent arrêté, sont traitées conformément à l’ancien
-droit.
-
-Disposition transitoire à la modification du 28 novembre 200713)
-Les demandes de subventions déjà enregistrées par le service, avant la date
-d’entrée en vigueur du présent arrêté, sont traitées conformément à l’ancien
-droit.
-
-Disposition transitoire à la modification du 15 décembre 200814)
-Les demandes de subvention déjà enregistrées par le service, avant la date
-d’entrée en vigueur du présent arrêté, sont traitées conformément à l’ancien
-droit.
-
-Disposition transitoire à la modification du 11 février 200915)
-Les demandes de subvention déjà enregistrées par le service, avant le 1er
-janvier 2009, sont traitées conformément à l'ancien droit.
-
-Disposition transitoire à la modification du 14 mai 201316)
-L'obligation d'établir un CECB® pour obtenir une subvention entrera en vigueur
-trois mois après l'entrée en vigueur de la modification du 14 mai 2013.
-
-Disposition transitoire à la modification du 29 septembre 201417)
-Les demandes de subventions déjà enregistrées par le service, avant la date
-d'entrée en vigueur du présent arrêté, sont traitées conformément à l'ancien
-droit.
-
-12)
-
-FO 2006 N° 98
-FO 2007 N° 91
-14)
-FO 2008 N° 57
-15)
-FO 2009 N° 6
-16)
-FO 2013 N° 20
-17)
-FO 2014 N° 40
-13)
+FO 2004 N° 68
 
 5
 
 740.100
-ANNEXE
-PROGRAMME DE PROMOTION DU CANTON DE NEUCHÂTEL DANS LE
-DOMAINE DE L'ENERGIE, VALABLE DES JANVIER 201511)
-(SELON MODELE HARMONISE DES CANTONS)
-Domaine
+3
 
-Critères
-d’accès
-
-Exigences
-
-Complément au Voir
-Remplacement de
-Programme
-www.leprogramm fenêtre: idem Le
-Bâtiments
-ebatiments.ch
-Programme Bâtiments
-Bâtiment
-d’habitation
-(catégories I et II
-selon SIA 380/1)
-
-Tarifs des subventions aux
-propriétaires
--
-
-Mur, sol, toit (contre
-extérieur ou enterrés à
-moins de 2 m): valeur
-2
-U ≤ 0.15 W/m K
-Paroi, sol, plafond
-(contre locaux non
-chauffés ou enterrés à
-plus de 2 m): valeur U
-2
-≤ 0.20 W/m K
-
-Gain de classe
-®
-CECB globale
-
-®
-
-Classe CECB
-globale A ou B
-
-Bâtiment
-d’habitation
-(catégories I et II
-selon SIA 380/1)
-
-Bâtiment
-d’habitation
-(catégories I et II
-selon SIA 380/1)
-
-Établissement du
-®
-CECB Plus par un
-expert agréé
-A la fin des travaux, la
-®
-classe CECB relative
-à l'enveloppe du
-bâtiment est D ou
-meilleure
-Établissement du
-®
-CECB Plus par un
-expert agréé
-A la fin des travaux, la
-®
-classe CECB relative
-à l'enveloppe du
-bâtiment est D ou
-meilleure
-
-Remplacement de fenêtre: 10
-2
-francs/m
-Mur, sol, toit (contre extérieur ou
-enterrés à moins de 2 m): 10
-2
-francs/m
-Paroi, sol, plafond (contre locaux
-non chauffés ou enterrés à plus de
-2
-2 m): 5 francs/m
-
--
-
-Gain de 3 classes: 20 francs/m
-SRE
-
-2
-
--
-
-Gain de 4 classes: 30 francs/m
-SRE
-
-2
-
--
-
-Gain de 5 classes et plus: 40
-2
-francs/m SRE
-
--
-
-Classe CECB globale B: 10
-2
-francs/m SRE
-
--
-
-Classe CECB globale A: 25
-2
-francs/m SRE
-
-®
-
-®
-
-Au minimum 2 classes
-®
-CECB globales sont
-gagnées entre le début
-et la fin des travaux
-
-11)
+Les demandes de subventions déjà enregistrées par le service, avant la date
+d'entrée en vigueur du présent arrêté, demeurent soumises à l'ancien droit.
+Publication
 
 6
 
-Teneur selon A du 14 mai 2013 (FO 2013 N° 20) et A du 29 septembre 2014 (FO 2014 N°
-er
-40) avec effet au 1 janvier 2015
+Art. 21 Le présent arrêté sera publié dans la Feuille officielle et inséré au
+Recueil de la législation neuchâteloise.
 
 740.100
-Bâtiment
-®
-MINERGIE (y
-compris leurs
-installations)
+ANNEXE
+PROGRAMME BÂTIMENTS DANS LE CANTON DE NEUCHÂTEL
+VALABLE DÈS JANVIER 2017
+(SELON MODÈLE D’ENCOURAGEMENT HARMONISÉ DES CANTONS)
+MESURE
 
-Bâtiment
-d’habitation
-(catégories I et II
-selon SIA 380/1)
+CRITÈRES
+D’ACCÈS
 
-Construction neuve
-avec label:
-®
-MINERGIE-P
-ou
+EXIGENCES
 
-®
+TARIFS DES SUBVENTIONS
+AUX PROPRIÉTAIRES
 
-MINERGIE-P
--
-
-Villa individuelle:
-10.000 francs (forfait)
-
--
-
-Villa jumelée ou en chaînette:
-2
-50 francs/m SRE
-2
-max. 180 m par unité d’habitation
-
--
-
-Habitat collectif:
-2
-50 francs/m SRE
-2
-max. 130 m par logement
-2
-max. 800 m par immeuble
-
-®
-
-MINERGIE-A avec
-l'exigence primaire
-identique à
-®
-MINERGIE-P
-
-®
-
-MINERGIE-A
--
-
-Villa individuelle:
-15.000 francs (forfait)
-
--
-
-Villa jumelée ou en chaînette:
-2
-75 francs/m SRE
-2
-max. 180 m par unité d’habitation
-
--
-
-Habitat collectif:
-2
-75 francs/m SRE
-2
-max. 130 m par logement
-2
-max. 800 m par immeuble
-
-Les cas des lotissements sont réservés
-Construction existante
-modernisée avec
-label:
-MINERGIE
-
-MINERGIE
--
-
-®
-
-®
-2
-
-Villa individuelle: 40 francs/m SRE
-2
-max. 200 m
-
-- Villa jumelée ou en chaînette: 40
-2
-
-ou
-
-francs/m SRE
-2
-max. 180 m par unité d’habitation
-
-®
-
-MINERGIE-P
-
--
-
-ou
-®
-
-MINERGIE-A avec
-l'exigence primaire
-identique à
-®
-MINERGIE-P
-
-2
-
-Habitat collectif: 40 francs/m SRE
-2
-max. 130 m par logement
-2
-max. 800 m par immeuble
-®
-
-MINERGIE-P
-
-2
-
--
-
-Villa individuelle: 60 francs/m SRE
-2
-max. 200 m
-
--
-
-Villa jumelée ou en chaînette: 60
-2
-francs/m SRE
-2
-max. 180 m par unité d’habitation
-
--
-
-Habitat collectif: 60 francs/m SRE
-2
-max. 130 m par logement
-2
-max. 800 m par immeuble
-
-2
-
-®
-
-MINERGIE-A
-
-2
-
--
-
-Villa individuelle : 85 francs/m SRE
-2
-max. 200 m
-
--
-
-Villa jumelée ou en chaînette : 85
-2
-francs/m SRE
-2
-max. 180 m par unité d’habitation
-
--
-
-Habitat collectif : 85 francs/m SRE
-2
-max. 130 m par logement
-2
-max. 800 m par immeuble
-
-2
-
-Cette subvention cantonale s’additionne
-à celle du Programme national
-d’assainissement des bâtiments.
-Les cas des lotissements sont réservés
-
-7
-
-740.100
-Capteurs
-solaires
-thermiques
-
-Essai de performance
-selon EN 12975-1/-2
-
--
-
-Habitat individuel: 2.000 francs
-(forfait)
-
-- si CECB
-13)
-classe E ou
-meilleure
-
-Garantie de
-performance
-SuisseEnergie
-
--
-
-Habitat collectif (le forfait est le
-minimum)
-
-ou
-
-La surface
-d'absorption doit être
-2
-d’au moins 3 m
-
-Bâtiment
-existant:
-®12)
-
-- si MINERGIE
-
-®
-
-Capteurs tubulaires: 2.000 francs +
-2
-280 francs/m
-Capteurs plats vitrés: 2.000 francs +
-2
-200 francs/m
-Capteurs plats non vitrés, sélectifs:
-2
-2.000 francs + 120 francs/m
-2
-
-Max. 7 m par unité d’habitation
-Chauffage
-central
-automatique au
-bois (granulés
-et plaquettes)
-
-Bâtiment existant
-dont le permis de
-construire est
-postérieur à
-2000:
-
-Label de qualité
-Energie-bois Suisse
-
-Puissance nominale jusqu’à 70 kW:
--
-
-Nouvelle installation: 1.000 francs +
-100 francs/kW, au minimum 3.500
-francs
-
-- si CECB
-13)
-classe F ou
-meilleure
-
--
-
-Remplacement: 400 francs + 40
-francs/kW
-
-ou
-
--
-
-®12)
-
-- si MINERGIE
-
-Garantie de
-performance
-SuisseEnergie
-
-Puissance nominale de 70 à 500 kW:
-
-®
-
-Emission de particules solides selon
-normes OPAir
-Pour des installations équipées d’un
-filtre à particules, d’un électro filtre ou
-d’un laveur de gaz de fumée avec
-récupération de chaleur
-
-ou
-Bâtiment existant
-dont le permis de
-construire est
-antérieur à 2000
-dans tous les cas
-
-1) Installation ≤1000 MWh/a: 10.000
-francs + 55 francs par MWh/a
-2) Installation >1000 MWh/a: 55.000
-francs + 10 francs par MWh/a
-3) Installation >2000 MWh/a:
-évaluation de cas en cas
-
-ou
-Alimentant des
-réseaux de
-chaleur à
-distance
-
-Pour des installations sans filtre à
-particules, électro filtre ou laveur de
-gaz de fumée avec récupération de
-chaleur
-1) Installation ≤1000 MWh/a: 5.000
-francs + 50 francs par MWh/a
-2) Installation >1000 MWh/a: 48.000
-francs + 7 francs par MWh/a
-3) Installation >2000 MWh/a:
-évaluation de cas en cas
-Puissance nominale supérieure à 500
-kW:
-Emission de particules solides selon
-normes OPAir
-1) Installation ≤1000 MWh/a: 10.000
-francs + 55 francs par MWh/a
-2) Installation >1000 MWh/a: 55.000
-francs + 10 francs par MWh/a
-3) Installation >2000 MWh/a:
-évaluation de cas en cas
-
-12)
-
-®
-
-®
-
-Le CECB Plus a valeur de CECB
-Classification relative à l'enveloppe du bâtiment
-12)
-®
-®
-Le CECB Plus a valeur de CECB
-13)
-Classification relative à l'enveloppe du bâtiment
-13)
-
-8
-
-740.100
-Les subventions sont calculées sur la
-base des puissances spécifiques
-maximales suivantes (pas valable pour
-les chaudières alimentant des réseaux
-de chaleur à distance):
-2
-
--
-
-max. 50 W/m SRE pour bâtiment
-postérieur à 1980
-
--
-
-max. 70 W/m SRE pour bâtiment
-antérieur à 1980
-
-2
-
-En cas de remplacement 40% des
-valeurs
-Le réseau doit être
-alimenté tout ou en
-partie par du bois ou
-des rejets thermiques
-
-Pour les propriétaires de réseaux:
-30 francs par MWh/a
-
-Réseau de
-chaleur à
-distance
-
-Construction,
-extension ou
-densification
-
-Pompe à
-chaleur
-
-Bâtiment existant Label de qualité
-si remplacement international pour
-d'un chauffage
-pompes à chaleur
-électrique
-Label de qualité des
-sondes géothermiques
-pour les entreprises de
-forage
-Garantie de
-performance
-SuisseEnergie
-
+MESURES DE PLANIFICATION :
 ®
 
 CECB Plus
 
-Expertise
-énergétique
-pour bâtiment
-complexe
-
-Pompe à chaleur air-eau: 2.000
-francs (forfait)
-Pompe à chaleur sol/eau et eau/eau:
-1.700 francs + 70 francs/kW, au
-minimum 3.000 francs
-2
-
-max. 50 W/m SRE pour bâtiment
-postérieur à 1980
-2
-
-max. 70 W/m SRE pour bâtiment
-antérieur à 1980
-
-Bâtiment existant Etablissement par un
-(catégories I, II,
-expert agréé
-III et IV selon SIA
-380/1)
-
--
-
-Catégorie II (habitat individuel): 700
-francs (forfait)
-
--
-
-Catégories I (habitat collectif), III
-(administration) et IV (écoles): 1.000
-francs (forfait)
-
-Bâtiment existant Établissement selon
-pour lequel un
-cahier des charges du
+Bâtiment
+existant Etablissement
 ®
-CECB Plus ne
-service
-peut être établi
+(catégories I, II, III et CECB Plus
+par
+IV selon SIA 380/1). expert agréé.
 
-1.000 francs (forfait)
+du Catégorie II (habitat individuel):
+un 700 francs (forfait)
+Catégories I (habitat collectif),
+III (administration) et IV (écoles):
+1’000 francs (forfait)
+
+Analyse
+Bâtiment
+existant Établissement selon le 1’000 francs (forfait)
+énergétique des pour
+lequel
+un cahier des charges de
+®
+bâtiments
+CECB Plus ne peut l'OFEN.
+être établi.
+POUR LA RÉALISATION D’UN PROJET LIÉ À UN BÂTIMENT EXISTANT, L’UNE DES TROIS
+VARIANTES CI-DESSOUS DOIT ÊTRE CHOISIE.
+LE CUMUL DE SUBVENTIONS ENTRE VARIANTES EST INTERDIT.
+VARIANTE 1 – RÉNOVATION AVEC MESURES PONCTUELLES :
+(LE CUMUL DES SUBVENTIONS DE LA VARIANTE 1 EST POSSIBLE)
+Isolation
+thermique
+d’éléments
+construction
+
+2
+
+Bâtiment pour lequel Toit/mur/sol
+contre 60 francs/m de surface isolée
+l’autorisation
+de extérieur: Valeur U ≤
+2
+de construire
+a
+été 0.20 W/m K.
+délivrée avant 2000.
+Mur/sol enterrés à moins
+Uniquement
+les de 2 mètres: Valeur U ≤
+2
+éléments de locaux 0.20 W/m K.
+chauffés initialement
+Mur/sol enterrés à plus
+sont éligibles.
+de 2 mètres: Valeur U ≤
+2
+Nouvelles
+0.25 W/m K.
+constructions/
+La
+valeur
+U
+des
+agrandissements/
+de
+surélévations exclus. éléments
+construction
+donnant
+Le montant de la droit à la contribution
+subvention doit être doit être améliorée d'au
+2
+d’un
+montant moins 0.07 W/m K.
+minimum de 3’000
+®
+Un CECB Plus doit être
+francs par demande. fourni dès 10’000 francs
+d'aide financière. Si le
+®
+CECB Plus n'est pas
+applicable, un rapport
+d'analyse
+énergétique
+selon le cahier des
+charges de l'OFEN doit
+être fourni.
+
+7
+
+740.100
+Chauffage
+automatique au
+bois (pellets ou
+plaquettes)
+
+Remplacement d'un
+chauffage central.
+
+Puissance
+≤ 70 kW :
+
+L’installation doit être utilisée comme
+chauffage principal.
+Installation sans
+
+Label de qualité
+Energie-bois
+Suisse.
+Garantie de
+performance
+SuisseEnergie.
+
+réseau de chaleur ou
+installation ≤ 300 kW
+avec réseau de
+Puissance
+chaleur.
+> 70 kW :
+-
+
+Pompe à chaleur
+
+Remplacement d'un
+chauffage électrique
+fixe à résistance.
+
+nominale Puissance subventionnée :
+2
+maximum 50 W th/m SRE.
+
+nominale
+
+Puissance nominale ≤ 70 kW :
+3’000 francs + 100 francs/kWth
+Puissance nominale > 70 kW :
+< 500 kW th: 180 francs/kW th
+≥ 500 kW th: 40’000 francs + 100
+francs/kW th
+Supplément pour la première
+installation d'un système de
+distribution de chaleur :
+
+Emission de
+particules solides
+1’600 francs + 40 francs/kW th
+selon normes
+OPAir.
+Application du QM
+Chauffages au bois.
+
+Standard PAC systèmemodule si applicable
+(état 2015: ≤ 15 kW th).
+
+L’installation doit être Garantie de
+utilisée comme
+performance
+chauffage principal.
+SuisseEnergie (si aucun
+standard PAC systèmePompe à chaleur
+module).
+avec moteur
+électrique
+Label de qualité
+uniquement.
+international reconnu en
+Suisse ou national (si
+Installation sans
+aucun standard PAC
+réseau de chaleur ou système-module).
+installation
+≤ 200 kW th avec
+Label de qualité pour
+réseau de chaleur.
+l'entreprise de forage en
+cas d'installation de
+sondes géothermiques.
+
+Puissance subventionnée :
+2
+maximum 50 W th/m SRE.
+Pompe à chaleur air/eau:
+1’600 francs + 60 francs/kW th
+Pompe à chaleur sol/eau
+ou eau/eau:
+< 500 kW th: 2’400 francs + 180
+francs/kW th
+≥ 500 kW th: 42’400 francs + 100
+francs/kW th
+Supplément pour la première
+installation d'un système de
+distribution de chaleur:
+1’600 francs + 40 francs/kW th
+
+Mesure de la
+consommation
+d'électricité et de la
+production de chaleur
+dans les règles de l'art
+pour installation
+≥ 100 kW th.
+Raccordement à
+un réseau de
+chaleur
+(subvention
+au
+propriétaire
+du
+bâtiment)
+
+8
+
+Remplacement d'un La chaleur obtenue du
+chauffage central.
+réseau de chaleur doit
+provenir majoritairement
+Bâtiment à raccorder d’énergies
+non annoncé dans renouvelables ou de
+un réseau initial qui a rejets thermiques.
+bénéficié d’une aide
+financière cantonale Les
+exploitants
+du
+régie par l’ancien réseau
+mettent
+à
+droit (avant 2017).
+disposition du canton les
+données
+nécessaires
+visant
+à
+éviter
+la
+comptabilisation
+à
+double.
+
+Puissance de raccordement
+subventionnée: maximum
+2
+50 W/m SRE.
+< 500 kW: 4’000 francs + 20
+francs/kW
+≥ 500 kW: 9’000 francs + 10
+francs/kW
+Supplément pour la première
+installation d'un système de
+distribution de chaleur:
+1’600 francs + 40 francs/kW
+
+740.100
+Capteurs solaires Nouvelle
+thermiques
+construction
+ou
+extension
+d’une
+installation existante
+sur
+un
+bâtiment
+existant
+(remplacement
+d’installation exclu).
+
+Capteurs répertoriés sur
+www.kollektorliste.ch
+avec indication de la
+puissance thermique
+nominale en kW.
+
+1’200 francs + 500 francs/kW
+
+Garantie de
+performance validée
+(GPV) Swissolar/
+Puissance thermique SuisseEnergie.
+nominale
+de
+la
+nouvelle installation: Mise en place d'un suivi
+selon Swissolar pour
+minimum 2 kW.
+installation d’une
+Installation pour la puissance thermique
+production
+d'eau nominale > 20 kW.
+chaude sanitaire ou
+pour le chauffage du
+bâtiment.
+Chauffage
+de
+piscines/séchoirs à
+foin/capteurs à air
+exclus.
+
+VARIANTE 2 – RÉNOVATION EN PLUSIEURS GRANDES ÉTAPES :
+Amélioration de Bâtiment d’habitation
+®
+classe CECB
+(catégories I et II
+selon SIA 380/1)
+pour lequel
+l’autorisation de
+construire a été
+délivrée avant 2000
+et sur lequel il est
+possible d'établir un
+®
+CECB .
+
+Établissement du
+®
+CECB Plus par un
+expert agréé avant le
+début des travaux.
+Amélioration de la
+®
+classe CECB de
+l'enveloppe du bâtiment
+et de l'efficacité
+énergétique globale.
+La plus petite
+amélioration de classe
+entre celle de
+l’enveloppe et de
+l’efficacité énergétique
+globale détermine la
+subvention.
+
+Habitat individuel:
+2
++ 2 classes: 50 francs/m SRE
+2
++ 3 classes: 75 francs/m SRE
+2
++ 4 classes: 100 francs/m SRE
+2
++ 5 classes: 130 francs/m SRE
+2
++ 6 classes: 155 francs/m SRE
+Habitat collectif:
+2
++ 2 classes: 35 francs/m SRE
+2
++ 3 classes: 50 francs/m SRE
+2
++ 4 classes: 65 francs/m SRE
+2
++ 5 classes: 75 francs/m SRE
+2
++ 6 classes: 95 francs/m SRE
+
+Respect des valeurs
+limites pour la
+transformation selon SIA
+380/1.
+®
+
+Présentation du CECB
+mis à jour après la fin
+des travaux (maximum 3
+ans après la demande
+d'aide financière).
 
 9
+
+740.100
+VARIANTE 3 – RÉNOVATION COMPLÈTE SANS ÉTAPE :
+Rénovation
+®
+MINERGIE
+
+Bâtiment d’habitation
+(catégories I et II
+selon SIA 380/1)
+pour lequel
+l’autorisation de
+construire a été
+délivrée avant 2000.
+
+Label officiel délivré par MINERGIE®:
+l’association
+- Habitat individuel :
+®
+2
+MINERGIE .
+100 francs/m SRE
+Respect des valeurs - Habitat collectif :
+2
+limites
+pour
+la 65 francs/m SRE
+transformation selon SIA
+®
+MINERGIE-P :
+380/1.
+- Habitat individuel :
+2
+155 francs /m SRE
+- Habitat collectif :
+2
+95 francs/m SRE
+®
+
+Supplément MINERGIE-A
+si exigence primaire selon
+®
+MINERGIE-P respectée:
+2
+15 francs/m SRE
+®
+
+Supplément ECO :
+2
+5 francs/m SRE
+
+MESURES COMPLÉMENTAIRES :
+Nouvelle
+construction
+®
+MINERGIE-P
+
+Bâtiment d’habitation Label officiel délivré par
+(catégories I et II
+l’association
+®
+selon SIA 380/1).
+MINERGIE .
+
+®
+
+MINERGIE-P :
+- Habitat individuel:
+2
+75 francs/m SRE.
+- Habitat collectif:
+2
+40 francs/m SRE.
+®
+
+Supplément MINERGIE-A
+si exigence primaire selon
+®
+MINERGIE-P respectée:
+2
+15 francs/m SRE
+®
+
+Supplément ECO :
+2
+5 francs/m SRE
+Nouvelle
+construction
+®
+CECB A/A
+
+Bâtiment d’habitation Établissement du
+®
+(catégories I et II
+CECB par un expert
+selon SIA 380/1).
+agréé.
+
+Habitat individuel :
+2
+65 francs/m SRE
+
+Habitat collectif :
+Obtention de la classe A
+2
+35 francs/m SRE
+pour l'enveloppe du
+bâtiment et de la classe
+A pour l'efficacité
+énergétique globale.
+
+10
+
+740.100
+Production de
+chaleur
+alimentant un
+réseau de
+chaleur
+
+Nouvelle installation
+ou extension de la
+production de
+chaleur.
+Une installation avec
+réseau de chaleur
+alimentée par une
+chaudière à bois
+d'une puissance
+≤ 300 kW est
+subventionnée dans
+le cadre de la
+mesure «Chauffage
+automatique au bois
+(pellets ou
+plaquettes)».
+Une installation avec
+réseau de chaleur
+alimentée par une
+pompe à chaleur
+sol/eau ou eau/eau
+d'une puissance
+≤ 200 kWth est
+subventionnée dans
+le cadre de la
+mesure «Pompe à
+chaleur».
+
+L’installation ou
+l'extension de la
+production de chaleur
+engendre, par rapport à
+la situation initiale, la
+distribution d’un
+supplément de chaleur
+issu d’énergies
+renouvelables ou de
+rejets thermiques
+(remplacement d'une
+installation sans
+extension exclu).
+
+130 francs par MWh/a
+
+La chaleur distribuée est
+utilisée pour le
+chauffage et la
+production d'eau chaude
+sanitaire de bâtiments
+existants (nouvelles
+constructions exclues).
+Les mêmes exigences
+de qualité relatives aux
+installations des
+mesures de la variante 1
+sont applicables.
+Les exploitants du
+réseau mettent à
+disposition du canton les
+données nécessaires
+visant à éviter la
+comptabilisation à
+double.
+
+11
