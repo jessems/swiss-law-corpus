@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.100"
 title: "Gesetz über den Grossen Rat"
 lang: "rm"
-version: "2016-11-01"
-source: "https://www.lexfind.ch/tolv/50250/rm"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/191392/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9486"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.100
 
 Lescha davart il cussegl grond (LCG)
-dals 08-12-2005 (versiun dals 01-11-2016)
+dals 08-12-2005 (versiun dals 01-01-2017)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin ils art. 27 al. 5, 28 al. 3, 31, 32 al. 3 e 49 al. 2 da la constituziun
@@ -96,14 +96,15 @@ Il secretariat dal cussegl grond suttametta in recurs inoltrà a la chanzlia cha
 immediatamain a la presidenta u al president dal biro electoral per la consultaziun,
 ordinescha, sche necessari, ulteriuras retschertgas e suttametta las actas a la
 cumissiun per giustia e segirezza.
-2
-Quella suttametta ina proposta da decisiun motivada al cussegl grond en sia
-emprima sesida.
+
 2
 
 170.100
-3
+2
 
+Quella suttametta ina proposta da decisiun motivada al cussegl grond en sia
+emprima sesida.
+3
 Ils deputads contestads dastgan far part da la sesida fin che las fatschentas da
 recurs èn liquidadas tras il cussegl grond. Tar il tractament ston ellas ed els prender
 recusaziun.
@@ -147,12 +148,7 @@ commembers dal cussegl grond sco er da las suppleantas e dals suppleants ch'èn
 preschents per l'emprima giada dapi lur elecziun u reelecziun e – suenter sia elecziun
 tras il cussegl grond – il sarament u l'empermischun d'uffizi da la nov elegida
 presidenta u dal nov elegì president dal cussegl grond. *
-2
-Da tgi che fa part dal cussegl grond per l'emprima giada pir pli tard prenda la
-presidenta u il president dal cussegl grond encunter posteriuramain il sarament u
-l'empermischun d'uffizi. *
-3
-…*
+
 1)
 
 DG 170.140
@@ -160,6 +156,13 @@ DG 170.140
 3
 
 170.100
+2
+
+Da tgi che fa part dal cussegl grond per l'emprima giada pir pli tard prenda la
+presidenta u il president dal cussegl grond encunter posteriuramain il sarament u
+l'empermischun d'uffizi. *
+3
+…*
 Art. 11
 
 Indicaziuns davart las activitads da las commembras e dals
@@ -203,15 +206,17 @@ regenza.
 La vicepresidenta u il vicepresident dal cussegl grond surpiglia l'incumbensa da la
 presidenta respectivamain dal president dal cussegl grond, sche quella u quel è
 impedì.
+
 4
+
+170.100
+4
+
 Sche la presidenta u il president dal cussegl grond e sche la vicepresidenta u il
 vicepresident dal cussegl grond èn impedids, vegn il presidi surpiglià da la
 commembra preschenta ch'è stada sco ultima la presidenta dal cussegl grond u dal
 commember preschent ch'è stà sco ultim il president dal cussegl grond.
 
-4
-
-170.100
 2.2. CONFERENZA DA LAS PRESIDENTAS E DALS
 PRESIDENTS
 Art. 14
@@ -254,7 +259,6 @@ curtamain da quai.
 3
 En lur champ da cumpetenza ston ellas vegnir participadas a la negoziaziun da
 contracts impurtants interchantunals ed internaziunals.
-
 5
 
 170.100
@@ -455,12 +459,12 @@ Art. 34
 Cumissiun per giustia e segirezza; dretgs spezials da survegnir
 infurmaziuns
 1
-Da las dretgiras chantunalas sco er da las cumissiuns da surveglianza per las
-notaras e per ils notars e per las advocatas e per ils advocats po la cumissiun per
-giustia e segirezza – en il rom da sia surveglianza concernent la gestiun e
-l'administraziun giudiziala, sche quai è d'impurtanza per ademplir sias incumbensas,
-ed ultra dals dretgs generals da survegnir infurmaziuns ch'èn previs per las
-cumissiuns spezialas – cunzunt:
+Da la dretgira chantunala e da la dretgira administrativa sco er da las cumissiuns da
+surveglianza per las notaras e per ils notars e per las advocatas e per ils advocats po
+la cumissiun per giustia e segirezza – en il rom da sia surveglianza concernent la
+gestiun e l'administraziun giudiziala, sche quai è d'impurtanza per ademplir sias
+incumbensas, ed ultra dals dretgs generals da survegnir infurmaziuns ch'èn previs
+per las cumissiuns spezialas – cunzunt: *
 a)
 pretender rapports en scrit;
 b)
@@ -678,7 +682,7 @@ Cumpetenza
 1
 Il cussegl grond giuditgescha ils recurs ch'èn assegnads expressivamain ad el tras la
 lescha. Per la procedura vegnan applitgadas confurm al senn las disposiziuns da la
-lescha davart la giurisdicziun administrativa 1). *
+lescha davart la giurisdicziun administrativa1). *
 2
 L'instrucziun è chaussa da la cumissiun per giustia e segirezza.
 Art. 53
@@ -717,14 +721,14 @@ Art. 56
 Instrucziun e proposta
 1
 Recurs da surveglianza cunter la regenza drizzads al cussegl grond vegnan
-instruids da la cumissiun da gestiun, tals cunter las dretgiras chantunalas vegnan
-instruids da la cumissiun per giustia e segirezza.
+instruids da la cumissiun da gestiun, tals cunter la dretgira chantunala e la dretgira
+administrativa vegnan instruids da la cumissiun per giustia e segirezza. *
 2
 La cumissiun che instruescha fa tut ils scleriments utils e suttametta al cussegl
 grond in rapport ed ina proposta per la proxima sessiun.
 3
 Per la procedura vegnan applitgadas confurm al senn las disposiziuns da la lescha
-davart la giurisdicziun administrativa 1). *
+davart la giurisdicziun administrativa1). *
 
 5.4. ELECZIUNS
 Art. 57
@@ -894,25 +898,22 @@ zercladur 2006 il glindesdi suenter la segunda dumengia dal mais da zercladur.
 2
 L'avertura da la sessiun da zercladur 2006 è chaussa da la presidenta elegida u dal
 president elegì dal cussegl grond.
+
+1)
+
+DG 170.140
+
+17
+
+170.100
 Art. 72
 Aboliziun e midada dal dretg vertent *
 1
 Cun l'entrada en vigur da questa lescha vegn abolida la lescha davart la
 represchentanza dals circuls en il cussegl grond dal chantun Grischun dals 4 da
 zercladur 19722).
-1)
-2)
-
-DG 170.140
-CUL 1972, 141 e CUL 1995, 3426
-
-17
-
-170.100
 2 3)
-
 *
-
 Art. 73
 Referendum ed entrada en vigur
 1
@@ -923,10 +924,12 @@ sutvart.
 3
 L'artitgel 71 entra en vigur il 1. da zercladur 2006.
 
+2)
 3)
 
 18
 
+CUL 1972, 141 e CUL 1995, 3426
 Las midadas dal dretg vertent na vegnan betg inditgadas.
 
 170.100
@@ -966,6 +969,8 @@ Conclus
 13-01-2015
 13-01-2015
 13-01-2015
+20-10-2015
+20-10-2015
 19-04-2016
 
 Entrada en vigur
@@ -1002,6 +1007,8 @@ Entrada en vigur
 01-01-2016
 01-01-2016
 01-01-2016
+01-01-2017
+01-01-2017
 01-11-2016
 
 Element
@@ -1038,6 +1045,8 @@ Art. 2 al. 1, c)
 Art. 3 al. 1
 Art. 4 al. 1
 Agiunta 1
+Art. 34 al. 1
+Art. 56 al. 1
 Art. 12 al. 1
 
 Modificaziun
@@ -1075,6 +1084,8 @@ midada
 midada
 integraziun
 midada
+midada
+midada
 
 Publicaziun en la CUL
 2006, 4571
@@ -1092,6 +1103,8 @@ Publicaziun en la CUL
 2015-005
 2015-005
 2015-005
+2016-001
+2016-001
 2016-019
 
 19
@@ -1120,9 +1133,11 @@ Art. 12 al. 1
 Art. 18 al. 4
 Art. 24
 Art. 29 al. 4
+Art. 34 al. 1
 Art. 44a
 Art. 45
 Art. 52 al. 1
+Art. 56 al. 1
 Art. 56 al. 3
 Art. 62 al. 1
 Art. 62 al. 2
@@ -1158,9 +1173,11 @@ Conclus
 18-04-2012
 30-08-2007
 31-08-2006
+20-10-2015
 23-04-2013
 19-10-2006
 31-08-2006
+20-10-2015
 31-08-2006
 17-10-2006
 19-10-2011
@@ -1194,9 +1211,11 @@ Entrada en vigur
 01-08-2012
 01-01-2008
 01-01-2008
+01-01-2017
 28-08-2013
 01-01-2008
 01-01-2007
+01-01-2017
 01-01-2007
 01-05-2007
 01-01-2013
@@ -1230,8 +1249,10 @@ midada
 midada
 aboliziun
 midada
+midada
 integraziun
 aboliziun
+midada
 midada
 midada
 midada
@@ -1259,15 +1280,18 @@ Publicaziun en la CUL
 2015-005
 2016-019
 2006, 4571
+2016-001
 2006, 3309
+2016-001
 2006, 3309
 2015-005
 
 170.100-A1
 
 Agiunta 1: Art. 1 al. 2
-(versiun dal 1. da schaner 2016)
-Las vischnancas èn attribuidas als circuls electorals sco suonda:
+(versiun dal 1. da schaner 2020)
+
+Las vischnancas èn attribuidas als circuls electorals sco suonda1:
 Circul electoral
 Alvaschagn
 Avras
@@ -1293,15 +1317,13 @@ Mesauc
 Engiadin'ota
 
 Puschlav
-Ramosch
-Razén
-Valragn
+1
 
 Vischnancas
-Alvra, Mut, Vaz
+Alvra, Vaz
 Avras
 Lantsch, Schmitten
-Bravuogn, Filisur
+Bergün Filisur
 Bregaglia
 Brusio
 Buseno, Calanca, Castaneda, Rossa,
@@ -1309,8 +1331,8 @@ Sta. Maria i.C.
 Cuira
 Churwalden, Tschiertschen-Praden
 Tavau
-Breil, Medel (Lucmagn), Mustér,
-Sumvitg, Trun, Tujetsch
+Medel (Lucmagn), Mustér, Sumvitg,
+Trun, Tujetsch
 Farschno, Giuvaulta, Scharàns, Seglias,
 Tumleastga
 Haldenstein, Landquart, Trimmis, Vaz
@@ -1324,15 +1346,19 @@ Lumnezia, Val S. Pieder
 Luzein
 Fläsch, Jenins, Maiavilla, Malans
 Lostallo, Mesauc, Soazza
-Bever, Schlarigna, Madulain, Puntraschigna, La Punt-Chamues-ch, Samedan,
+Bever, Schlarigna, Madulain, Puntraschigna, La Punt Chamues-ch, Samedan,
 San Murezzan, S-chanf, Segl, Silvaplauna, Zuoz
 Puschlav
-Samignun, Valsot
-Domat, Panaduz, Razén
-Nufenen, Spleia, Sufers, Valragn
+
+Il stadi e las designaziuns da las vischnancas vegnan adattads mintga onn nunformalmain
+confurm a las fusiuns da vischnancas.
+
 1
 
 170.100-A1
+Ramosch
+Razén
+Valragn
 Roveredo
 Rueun
 Stussavgia
@@ -1349,13 +1375,15 @@ Val Müstair
 
 2
 
-Cama, Grono, Leggia, Roveredo, San
-Vittore, Verdabbio
-Andiast, Vuorz
+Samignun, Valsot
+Domat, Panaduz, Razén
+Sufers, Valragn
+Cama, Grono, Roveredo, San Vittore
+Breil
 Val Stussavgia
 Andeer, Casti-Vargistagn, Donat, Farera,
 Lon, Maton, Runtgaglia, Ziràn-Reschen
-Arosa, Maladers
+Arosa
 Grüsch, Schiers
 Seewis
 Scuol
