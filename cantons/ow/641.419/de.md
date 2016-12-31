@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "641.419"
 title: "Ausführungsbestimmungen über den Steuerbezug"
 lang: "de"
-version: "2014-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/641.419/versions/793/show_as_json"
+version: "2017-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/641.419/versions/1137/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13129"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über den Steuerbezug
 
-vom 18.12.2001 (Stand 01.01.2014)
+vom 18.12.2001 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Obwalden,
 
-gestützt auf Artikel 64 Absatz 1 und Artikel 65 der Vollziehungsverordnung zum Steuergesetz (VV zum StG) vom 18. November 1994[^1],
+gestützt auf Artikel 60, Artikel 64 Absatz 1 und Artikel 65 der Vollziehungsverordnung zum Steuergesetz (VV zum StG) vom 18. November 1994[^1], \*
 
 beschliesst:
 
@@ -44,6 +44,12 @@ beschliesst:
 <sup>3</sup> Die Ausgleichs- und Verzugszinsen werden im gleichen Verhältnis wie die der Zinsforderung zu Grunde liegende Steuerforderung auf Kanton und Gemeinden verteilt.
 
 <sup>4</sup> Verzugszinsen zu Lasten der Steuerpflichtigen unter Fr. 20.– pro Steuerjahr oder Steuerfall (bei nicht periodischen Steuern) werden nicht in Rechnung gestellt und abgeschrieben.
+
+###### Art. 3a \* Inkassogebühr
+
+<sup>1</sup> Für die Einleitung eines Betreibungsverfahrens ist eine Gebühr von Fr. 80.– zu bezahlen.
+
+<sup>2</sup> Für besonders umfangreiche oder aufwändige Verfahren kann die Gebühr bis Fr. 150.– erhöht werden.
 
 ###### Art. 4 Verlustscheine
 
@@ -83,7 +89,8 @@ Ursprüngliche Fundstelle: OGS 2001, 80
 
 geändert durch:
 
-- Nachtrag vom 15. Oktober 2013, in Kraft seit 1. Januar 2014 (OGS 2013, 45)
+- Nachtrag vom 15. Oktober 2013, in Kraft seit 1. Januar 2014 (OGS 2013, 45),
+- Ausführungsbestimmungen über das Konsolidierung- und Aufgabenüberprüfungspaket vom 8. November 2016 (OGS 2016, 64)
 
 OGS 2001, 80
 
@@ -97,14 +104,18 @@ OGS 2001, 80
 | 15.10.2013 | 01.01.2014 | Art. 5 Abs. 1, b. | aufgehoben | OGS 2013, 45 |
 | 15.10.2013 | 01.01.2014 | Art. 5 Abs. 1, c. | geändert | OGS 2013, 45 |
 | 15.10.2013 | 01.01.2014 | Art. 6 Abs. 1, a. | geändert | OGS 2013, 45 |
+| 08.11.2016 | 01.01.2017 | Ingress | geändert | OGS 2016, 64 |
+| 08.11.2016 | 01.01.2017 | Art. 3a | eingefügt | OGS 2016, 64 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 18.12.2001 | 01.01.2002 | Erstfassung | OGS 2001, 80 |
+| Ingress | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
 | Art. 1 Abs. 1 | 15.10.2013 | 01.01.2014 | geändert | OGS 2013, 45 |
 | Art. 3 Abs. 1 | 15.10.2013 | 01.01.2014 | geändert | OGS 2013, 45 |
+| Art. 3a | 08.11.2016 | 01.01.2017 | eingefügt | OGS 2016, 64 |
 | Art. 5 Abs. 1, b. | 15.10.2013 | 01.01.2014 | aufgehoben | OGS 2013, 45 |
 | Art. 5 Abs. 1, c. | 15.10.2013 | 01.01.2014 | geändert | OGS 2013, 45 |
 | Art. 6 Abs. 1, a. | 15.10.2013 | 01.01.2014 | geändert | OGS 2013, 45 |
