@@ -5,1003 +5,521 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/183"
 title: "Verordnung vom 8. März 2002 über den Schutz von Design (Designverordnung, DesV)"
 short: "DesV"
 lang: "de"
-version: "2014-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20140901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-183-20140901-de-pdf-a.pdf"
-format: "pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20170101/de/xml/fedlex-data-admin-ch-eli-cc-2002-183-20170101-de-xml-1.xml"
+format: "akn"
 ---
 
-Verordnung
-über den Schutz von Design
-
 232.121
+
+Verordnung<br>über den Schutz von Design
 
 (Designverordnung, DesV)
-vom 8. März 2002 (Stand am 1. September 2014)
+
+vom 8. März 2002 (Stand am 1. Januar 2017)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 20 Absatz 2, 23 Absatz 2, 24 Absätze 2 und 4, 27 Absätze 2
-und 3 des Designgesetzes vom 5. Oktober 20011 (Designgesetz)
-und auf Artikel 13 des Bundesgesetzes vom 24. März 19952 über Statut und
-Aufgaben des Eidgenössischen Instituts für Geistiges Eigentum,
+
+gestützt auf die Artikel 20 Absatz 2, 23 Absatz 2, 24 Absätze 2 und 4, 27 Absätze 2 und 3 des Bundesgesetzes vom 5. Oktober 2001[^1] über den Schutz von Design (DesG) <br>und auf Artikel 13 des Bundesgesetzes vom 24. März 1995[^2] über Statut und Aufgaben des Eidgenössischen Instituts für Geistiges Eigentum,[^3]
+
 verordnet:
 
-1. Kapitel: Allgemeine Bestimmungen
-Art. 1
+# 1. Kapitel: Allgemeine Bestimmungen
 
-Zuständigkeit
+###### Art. 1 Zuständigkeit
 
-1 Der Vollzug der Verwaltungsaufgaben, die sich aus dem Designgesetz und dieser
+<sup>1</sup> Der Vollzug der Verwaltungsaufgaben, die sich aus dem DesG[^4] und dieser Verordnung ergeben, ist Sache des Eidgenössischen Instituts für Geistiges Eigentum (IGE)[^5].
 
-Verordnung ergeben, ist Sache des Eidgenössischen Instituts für Geistiges Eigentum
-(IGE)3.
-2 Der Vollzug der Artikel 46–49 Designgesetz und der Artikel 37–40 dieser Verord-
+<sup>2</sup> Der Vollzug der Artikel 46–49 DesG und der Artikel 37–40 dieser Verordnung ist Sache der Eidgenössischen Zollverwaltung.
 
-nung ist Sache der Eidgenössischen Zollverwaltung.
-Art. 2
+###### Art. 2 Fristen
 
-Fristen
+Berechnet sich eine Frist nach Monaten oder Jahren, so endet sie im letzten Monat an dem Tag, der dieselbe Zahl trägt wie der Tag, an dem sie zu laufen begann. Fehlt ein entsprechender Tag, so endet die Frist am letzten Tag des letzten Monats.
 
-Berechnet sich eine Frist nach Monaten oder Jahren, so endet sie im letzten Monat
-an dem Tag, der dieselbe Zahl trägt wie der Tag, an dem sie zu laufen begann. Fehlt
-ein entsprechender Tag, so endet die Frist am letzten Tag des letzten Monats.
-Art. 3
+###### Art. 3 Sprache
 
-Sprache
+<sup>1</sup> Eingaben an das IGE müssen in einer schweizerischen Amtssprache abgefasst sein.
 
-1 Eingaben an das IGE müssen in einer schweizerischen Amtssprache abgefasst sein.
-2 Von Beweisurkunden, die nicht in einer Amtssprache abgefasst sind, kann das IGE
+<sup>1bis</sup> Die von der Hinterlegerin bei der Hinterlegung gewählte Amtssprache ist die Verfahrenssprache.[^6]
 
-eine Übersetzung sowie eine Bescheinigung ihrer Richtigkeit verlangen. Wird die
-Übersetzung oder die Bescheinigung trotz Aufforderung nicht eingereicht, so bleibt
-die Urkunde unberücksichtigt.
+<sup>2</sup> Von Beweisurkunden, die nicht in einer Amtssprache abgefasst sind, kann das IGE eine Übersetzung sowie eine Bescheinigung ihrer Richtigkeit verlangen. Wird die Übersetzung oder die Bescheinigung trotz Aufforderung nicht eingereicht, so bleibt die Urkunde unberücksichtigt.
 
-AS 2002 1122
-1
-SR 232.12
-2
-SR 172.010.31
-3
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
-wurde im ganzen Text vorgenommen.
+###### Art. 4[^7] Mehrere Hinterlegerinnen oder Inhaberinnen eines Designs
 
-1
+<sup>1</sup> Sind mehrere Personen Hinterlegerinnen eines Designs oder Inhaberinnen eines Designrechts (Rechtsinhaberinnen), so haben sie entweder eine von ihnen zu bezeichnen, der das IGE alle Mitteilungen mit Wirkung für alle zustellen kann, oder eine gemeinsame Vertretung zu bestellen.
 
-232.121
-Art. 4
+<sup>2</sup> Solange weder das eine noch das andere geschehen ist, wählt das IGE eine Person als Zustellungsempfängerin im Sinne von Absatz 1. Widerspricht eine der anderen Personen, so fordert das IGE alle Beteiligten auf, nach Absatz 1 zu handeln.
 
-Gewerblicher Rechtsschutz
+###### Art. 5[^8] Vertretungsvollmacht
 
-Vertretung bei mehreren Hinterlegerinnen oder Inhaberinnen
-eines Designs
+<sup>1</sup> Lässt sich eine Hinterlegerin oder Rechtsinhaberin vor dem IGE vertreten, so kann das IGE eine schriftliche Vollmacht verlangen.
 
-1 Sind mehrere Personen Hinterlegerinnen eines Designs oder Inhaberinnen eines
+<sup>2</sup> Als Vertretung in das Register nach Artikel 25 eingetragen wird, wer von der Hinterlegerin oder Rechtsinhaberin ermächtigt worden ist, in deren Namen alle im DesG oder in dieser Verordnung vorgesehenen Erklärungen gegenüber dem IGE abzugeben und Mitteilungen des IGE entgegenzunehmen. Wird dem IGE nicht ausdrücklich eine Einschränkung der Ermächtigung kundgetan, so gilt diese als umfassend.
 
-Designrechts (Rechtsinhaberinnen), so fordert das IGE sie auf, eine gemeinsame
-Vertretung zu bestellen.
-2 Solange keine Vertretung bestimmt wurde, haben die Hinterlegerinnen oder Recht-
+###### Art. 6 Unterschrift
 
-sinhaberinnen gegenüber dem IGE gemeinschaftlich zu handeln.
-Art. 5
+<sup>1</sup> Eingaben müssen unterzeichnet sein.
 
-Vertretungsvollmacht
+<sup>2</sup> Fehlt auf einer Eingabe die rechtsgültige Unterschrift, so wird das ursprüngliche Einreichungsdatum anerkannt, wenn eine inhaltlich identische und unterzeichnete Eingabe innerhalb eines Monats nach Aufforderung durch das IGE nachgereicht wird.
 
-Lässt sich eine Hinterlegerin oder Rechtsinhaberin vor dem IGE vertreten oder muss
-sie sich von Gesetzes wegen vertreten lassen, so kann das IGE eine schriftliche
-Vollmacht verlangen.
-Art. 6
+<sup>3</sup> Das Eintragungsgesuch muss nicht unterzeichnet sein. Das IGE kann weitere Dokumente bestimmen, für welche die Unterschrift nicht nötig ist.
 
-Unterschrift
+###### Art. 6a[^9] Nachweise
 
-1 Eingaben müssen unterzeichnet sein.
-2 Fehlt auf einer Eingabe die rechtsgültige Unterschrift, so wird das ursprüngliche
+<sup>1</sup> Das IGE kann verlangen, dass ihm Nachweise zu einer Eingabe eingereicht werden, wenn es begründete Zweifel an deren Richtigkeit hat.
 
-Einreichungsdatum anerkannt, wenn eine inhaltlich identische und unterzeichnete
-Eingabe innerhalb eines Monats nach Aufforderung durch das IGE nachgereicht
-wird.
-3 Das
+<sup>2</sup> Es teilt die Gründe für seine Zweifel mit, gibt Gelegenheit zur Stellungnahme und setzt für die Einreichung der Nachweise eine Frist an.
 
-Eintragungsgesuch muss nicht unterzeichnet sein. Das IGE kann weitere
-Dokumente bestimmen, für welche die Unterschrift nicht nötig ist.
-Art. 74
+###### Art. 7[^10] Elektronische Kommunikation
 
-Elektronische Kommunikation
+<sup>1</sup> Das IGE kann die elektronische Kommunikation zulassen.
 
-1 Das IGE kann die elektronische Kommunikation zulassen.
-2 Es legt die technischen Einzelheiten fest und veröffentlicht sie in geeigneter Weise.
+<sup>2</sup> Es legt die technischen Einzelheiten fest und veröffentlicht sie in geeigneter Weise.
 
-2. Kapitel: Hinterlegung und Eintragung
-1. Abschnitt: Eintragungsverfahren
-Art. 8
+# 2. Kapitel: Hinterlegung und Eintragung
 
-Hinterlegung
+## 1. Abschnitt: Eintragungsverfahren
 
-Für die Hinterlegung muss das amtliche oder ein vom IGE zugelassenes privates
-Formular verwendet werden.
+###### Art. 8[^11] Hinterlegung
 
-4
+<sup>1</sup> Für die Hinterlegung muss das amtliche oder ein vom IGE zugelassenes privates Formular verwendet werden.
 
-2
+<sup>2</sup> Enthält eine im Übrigen formgültige Hinterlegung alle verlangten Angaben, so kann das IGE auf die Einreichung des Formulars verzichten.
 
-Fassung gemäss Ziff. I der V vom 3. Dez. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 5023).
+###### Art. 9 Eintragungsgesuch
 
-Designverordnung
+<sup>1</sup>
 
-Art. 9
+Das Eintragungsgesuch enthält:
 
-232.121
+- a. den Antrag auf Eintragung des Designs;
+- b. den Namen und Vornamen oder die Firma sowie die Adresse der Hinterlegerin;
+- c. die Anzahl der in der Hinterlegung enthaltenen Designs;
+- d. eine Ordnungsnummer für jedes hinterlegte Design;
+- e. mindestens eine Abbildung jedes hinterlegten Designs;
+- f. die Angabe der Erzeugnisse, bei denen die Designs verwendet werden sollen;
+- g.[^12] den Namen, Vornamen und Wohnsitz der Personen, die das Design entworfen haben.
 
-Eintragungsgesuch
+<sup>2</sup>
 
-1 Das Eintragungsgesuch enthält:
+Das Eintragungsgesuch ist gegebenenfalls zu ergänzen mit:
 
-a.
+- a.[^13] dem Zustellungsdomizil der Hinterlegerin in der Schweiz;
+- a<sup>bis</sup>.[^14] bei mehreren Hinterlegerinnen: der Bezeichnung der Zustellungsempfängerin nach Artikel 4 Absatz 1 sowie gegebenenfalls ihrem Zustellungsdomizil;
+- a<sup>ter</sup>.[^15] dem Namen und der Adresse der Vertretung sowie gegebenenfalls ihrem Zustellungsdomizil in der Schweiz;
+- b. der Prioritätserklärung gemäss Artikel 23 DesG;
+- c. dem Antrag auf Aufschub der Veröffentlichung gemäss Artikel 26 Absatz 1 DesG;
+- d. einer Beschreibung des Designs mit bis zu 100 Wörtern gemäss Artikel 19 Absatz 4 DesG; der Text muss maschinenlesbar sein.
 
-den Antrag auf Eintragung des Designs;
+<sup>3</sup> Wurde bei einem flächenhaften Design (Muster) der Aufschub der Veröffentlichung gemäss Artikel 26 DesG beantragt, so kann an Stelle einer Abbildung ein Exemplar des Designs eingereicht werden (Art. 19 Abs. 3 DesG).
 
-b.
+<sup>4</sup> Die Abbildungen werden fünf Arbeitstage nach Eingang des Eintragungsgesuches zur Veröffentlichung freigegeben, sofern bis zu diesem Zeitpunkt beim IGE kein Antrag auf Aufschub der Veröffentlichung eingegangen ist.
 
-den Namen und Vornamen oder die Firma sowie die Adresse der Hinterlegerin;
+###### Art. 10 Anforderungen an Abbildungen des Designs und Grösse <br>einer Sammelhinterlegung
 
-c.
+<sup>1</sup> Die Abbildungen des Designs müssen sich zur Reproduktion eignen.
 
-die Anzahl der in der Hinterlegung enthaltenen Designs;
+<sup>2</sup> Eine Sammelhinterlegung darf, unabhängig von der Anzahl der damit hinterlegten Designs, nicht schwerer als 5 kg sein und die Grösse von 30 cm in keiner Richtung überschreiten.
 
-d.
+###### Art. 11 Prioritätserklärung und Prioritätsbeleg
 
-eine Ordnungsnummer für jedes hinterlegte Design;
+<sup>1</sup>
 
-e.
+Die Erklärung für die Priorität nach der Pariser Verbandsübereinkunft vom 20. März 1883[^16] zum Schutz des gewerblichen Eigentums (Prioritätserklärung) umfasst folgende Angaben:
 
-mindestens eine Abbildung jedes hinterlegten Designs;
+- a. das Datum der Ersthinterlegung;
+- b. das Land, in dem die Ersthinterlegung erfolgt ist;
+- c. die Länder, für die die Ersthinterlegung erfolgt ist.
 
-f.
+<sup>2</sup> Die Prioritätserklärung kann sich auf mehrere Ersthinterlegungen beziehen.
 
-die Angabe der Erzeugnisse, bei denen die Designs verwendet werden sollen;
+<sup>3</sup> Der Prioritätsbeleg besteht aus einer Bescheinigung der zuständigen Behörde über die Ersthinterlegung, mit der Angabe der Hinterlegungs- oder Eintragungsnummer des Designs. Er kann in englischer Sprache eingereicht werden.
 
-g.
-
-die Namen und Adressen der Personen, die die Designs entworfen haben.
-
-2 Das Eintragungsgesuch ist gegebenenfalls zu ergänzen mit:
-
-a.5 dem Zustellungsdomizil der Hinterlegerin in der Schweiz;
-abis.6 dem Namen und der Adresse der Vertretung sowie gegebenenfalls ihrem
-Zustellungsdomizil in der Schweiz;
-b.
-
-der Prioritätserklärung gemäss Artikel 23 Designgesetz;
-
-c.
-
-dem Antrag auf Aufschub der Veröffentlichung gemäss Artikel 26 Absatz 1
-Designgesetz;
-
-d.
-
-einer Beschreibung des Designs mit bis zu 100 Wörtern gemäss Artikel 19
-Absatz 4 Designgesetz; der Text muss maschinenlesbar sein.
-
-3 Wurde
-
-bei einem flächenhaften Design (Muster) der Aufschub der Veröffentlichung gemäss Artikel 26 Designgesetz beantragt, so kann an Stelle einer Abbildung ein Exemplar des Designs eingereicht werden (Art. 19 Abs. 3 Designgesetz).
-
-4 Die Abbildungen werden fünf Arbeitstage nach Eingang des Eintragungsgesuches
-
-zur Veröffentlichung freigegeben, sofern bis zu diesem Zeitpunkt beim IGE kein
-Antrag auf Aufschub der Veröffentlichung eingegangen ist.
-Art. 10
-
-Anforderungen an Abbildungen des Designs und Grösse
-einer Sammelhinterlegung
-
-1 Die Abbildungen des Designs müssen sich zur Reproduktion eignen.
-2 Eine Sammelhinterlegung darf, unabhängig von der Anzahl der damit hinterlegten
-
-Designs, nicht schwerer als 5 kg sein und die Grösse von 30 cm in keiner Richtung
-überschreiten.
-
-5
-6
-
-Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1 Juli 2011
-(AS 2011 2245).
-Eingefügt durch Ziff. I der V vom 11. Mai 2011, in Kraft seit 1 Juli 2011
-(AS 2011 2245).
-
-3
-
-232.121
-Art. 11
-
-Gewerblicher Rechtsschutz
-
-Prioritätserklärung und Prioritätsbeleg
-
-1 Die
-
-Erklärung für die Priorität nach der Pariser Verbandsübereinkunft vom
-20. März 18837 zum Schutz des gewerblichen Eigentums (Prioritätserklärung)
-umfasst folgende Angaben:
-a.
-
-das Datum der Ersthinterlegung;
-
-b.
-
-das Land, in dem die Ersthinterlegung erfolgt ist;
-
-c.
-
-die Länder, für die die Ersthinterlegung erfolgt ist.
-
-2 Die Prioritätserklärung kann sich auf mehrere Ersthinterlegungen beziehen.
-3 Der Prioritätsbeleg besteht aus einer Bescheinigung der zuständigen Behörde über
-
-die Ersthinterlegung, mit der Angabe der Hinterlegungs- oder Eintragungsnummer
-des Designs. Er kann in englischer Sprache eingereicht werden.
-Art. 12
-
-Erlöschen des Prioritätsanspruchs
+###### Art. 12 Erlöschen des Prioritätsanspruchs
 
 Der Prioritätsanspruch erlischt, wenn:
-a.
 
-die Prioritätserklärung nicht im Zeitpunkt der Hinterlegung des Designs abgegeben wird;
+- a. die Prioritätserklärung nicht im Zeitpunkt der Hinterlegung des Designs abgegeben wird;
+- b. der Prioritätsbeleg nicht innerhalb der vom IGE angesetzten Frist eingereicht wird.
 
-b.
-
-der Prioritätsbeleg nicht innerhalb der vom IGE angesetzten Frist eingereicht
-wird.
-
-Art. 138
-
-Prioritätsbeleg für schweizerische Ersthinterlegungen
+###### Art. 13[^17] Prioritätsbeleg für schweizerische Ersthinterlegungen
 
 Das IGE erstellt auf Antrag einen Prioritätsbeleg für eine schweizerische Ersthinterlegung.
-Art. 14
 
-Hinterlegungs- und Einreichungsdatum
+###### Art. 14[^18] Einreichungsdatum bei Postsendungen
 
-1 Das Hinterlegungsdatum entspricht dem Tag, an dem die in Artikel 19 Absatz 1
+Als Einreichungsdatum gilt bei Postsendungen der Zeitpunkt, an welchem eine Sendung der Schweizerischen Post zuhanden des IGE übergeben wird.
 
-Designgesetz genannten Unterlagen eingereicht sind.
-2 Als Einreichungsdatum gilt bei Postsendungen der Zeitpunkt, an welchem eine
+###### Art. 15 Formalprüfung
 
-Sendung der Schweizerischen Post zuhanden des IGE übergeben wird.
-Art. 15
+<sup>1</sup> Entspricht das Eintragungsgesuch in formeller Hinsicht nicht den Erfordernissen der Artikel 19 Absatz 1 und 20 DesG sowie der Artikel 9 und 10 dieser Verordnung, so setzt das IGE der Hinterlegerin eine Frist zur Vervollständigung oder Verbesserung.
 
-Formalprüfung
+<sup>2</sup> Behebt die Hinterlegerin den Mangel nicht fristgerecht, so tritt das IGE auf das Eintragungsgesuch ganz oder teilweise nicht ein.
 
-1 Entspricht das Eintragungsgesuch in formeller Hinsicht nicht den Erfordernissen
+###### Art. 16 Materielle Prüfung
 
-der Artikel 19 Absatz 1 und 20 Designgesetz sowie der Artikel 9 und 10 dieser Verordnung, so setzt das IGE der Hinterlegerin eine Frist zur Vervollständigung oder
-Verbesserung.
-2 Behebt die Hinterlegerin den Mangel nicht fristgerecht, so tritt das IGE auf das
+<sup>1</sup> Liegt ein Ausschlussgrund nach Artikel 4 Buchstaben a, d oder e DesG vor, so setzt das IGE der Hinterlegerin eine Frist zur Behebung des Mangels.
 
-Eintragungsgesuch ganz oder teilweise nicht ein.
-7
-8
+<sup>2</sup> Behebt die Hinterlegerin den Mangel nicht fristgerecht, so weist das IGE das Eintragungsgesuch ganz oder teilweise ab. Das IGE kann ausnahmsweise weitere Fristen ansetzen.[^19]
 
-4
+###### Art. 17 Eintragungsgebühr
 
-SR 0.232.01/.04
-Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4481).
+<sup>1</sup> Innerhalb der vom IGE angesetzten Frist ist die Eintragungsgebühr zu bezahlen (Art. 19 Abs. 2 DesG).
 
-Designverordnung
+<sup>2</sup>
 
-Art. 16
+Die Eintragungsgebühr besteht aus:
 
-232.121
+- a. der Grundgebühr;
+- b. gegebenenfalls der Veröffentlichungsgebühr;
+- [tab] c.−d.[^20] …
 
-Materielle Prüfung
+<sup>3</sup> …[^21]
 
-1 Liegt ein Ausschlussgrund nach Artikel 4 Buchstaben a, d oder e Designgesetz vor,
+<sup>4</sup> Soll die Eintragung nach dem Ablauf des Aufschubs veröffentlicht werden, so ist vor der Veröffentlichung die Veröffentlichungsgebühr zu bezahlen.[^22]
 
-so setzt das IGE der Hinterlegerin eine Frist zur Behebung des Mangels.
-2 Behebt die Hinterlegerin den Mangel nicht fristgerecht, so weist das IGE das
+###### Art. 18[^23] Eintragung und Veröffentlichung
 
-Eintragungsgesuch ganz oder teilweise ab.
-Art. 17
+<sup>1</sup> Liegen keine Nichteintretens- oder Abweisungsgründe vor, so trägt das IGE das Design im Register ein und veröffentlicht die Eintragung, es sei denn, dass ein Aufschub der Veröffentlichung beantragt worden ist.
 
-Eintragungsgebühr
+<sup>2</sup> Es bestätigt der Rechtsinhaberin die Eintragung.
 
-1 Innerhalb der vom IGE angesetzten Frist ist die Eintragungsgebühr zu bezahlen
+###### Art. 19 Veröffentlichung nach deren Aufschub
 
-(Art. 19 Abs. 2 Designgesetz).
-2 Die Eintragungsgebühr besteht aus:
+<sup>1</sup> Das IGE kann die im Register eingetragene Rechtsinhaberin oder ihre Vertretung vor Ablauf des Aufschubs der Veröffentlichung daran erinnern, die Veröffentlichungsgebühr zu bezahlen.[^24]
 
-a.
+<sup>2</sup> Wurde bei einem flächenhaften Design (Muster) die Veröffentlichung gemäss Artikel 26 DesG aufgeschoben und an Stelle einer Abbildung ein Exemplar des Designs eingereicht, so kann das IGE die im Register eingetragene Rechtsinhaberin oder ihre Vertretung vor Ablauf des Aufschubs daran erinnern, mindestens eine Abbildung des Designs einzureichen.[^25]
 
-der Grundgebühr;
+<sup>3</sup> Bei Sammelhinterlegungen (Art. 20 DesG) kann der Schutz nach Ablauf des Aufschubs der Veröffentlichung auf Antrag auch nur für einzelne Designs aufrechterhalten werden.
 
-b.
+<sup>4</sup> Wird die Veröffentlichungsgebühr nicht bis zum letzten Tag des Aufschubs bezahlt oder werden nicht spätestens zwei Monate vor Ablauf des Aufschubs die erforderlichen Abbildungen nachgereicht, so löscht das IGE die Eintragung.
 
-gegebenenfalls der Veröffentlichungsgebühr;
+## 2. Abschnitt: Verlängerung der Schutzdauer
 
-c.d.9 ….
-3 …10
-4 Soll die Eintragung nach dem Ablauf des Aufschubs veröffentlicht werden, so ist
+###### Art. 20[^26] Mitteilung über den Ablauf der Schutzperiode
 
-vor der Veröffentlichung die Veröffentlichungsgebühr zu bezahlen.11
-Art. 18
+Das IGE kann die im Register eingetragene Rechtsinhaberin oder ihre Vertretung vor Ablauf der Schutzperiode an das Datum des Ablaufs und die Möglichkeit einer Verlängerung erinnern. Das IGE kann auch Mitteilungen ins Ausland versenden.
 
-Eintragung und Veröffentlichung
+###### Art. 21 Verfahren
 
-1 Liegen keine Nichteintretens- oder Abweisungsgründe vor und sind die erforder-
+<sup>1</sup> Der Antrag auf Verlängerung muss innerhalb der letzten zwölf Monate vor Ablauf der Schutzperiode, spätestens jedoch innerhalb von sechs Monaten nach deren Ablauf, beim IGE eingereicht werden.
 
-lichen Gebühren bezahlt worden, so trägt das IGE das Design im Register ein und
-veröffentlicht die Eintragung, es sei denn, dass ein Aufschub der Veröffentlichung
-beantragt worden ist.
-2 Es stellt der Rechtsinhaberin eine Eintragungsbescheinigung aus.
+<sup>2</sup> Bei Sammelhinterlegungen (Art. 20 DesG) kann die Schutzverlängerung auf einzelne Designs beschränkt werden. In diesem Fall ist genau anzugeben, für welche Designs die Verlängerung beantragt wird.
 
-Art. 19
+<sup>3</sup> Die Verlängerungsgebühr ist innerhalb der Fristen nach Absatz 1 zu bezahlen. Wird die Gebühr nach Ablauf der Schutzperiode bezahlt, so ist ein Zuschlag zu entrichten.[^27]
 
-Veröffentlichung nach deren Aufschub
+<sup>4</sup> Die Verlängerung wird mit Ablauf der vorangegangenen Schutzperiode wirksam.
 
-1 Das IGE kann die im Register eingetragene Rechtsinhaberin oder ihre Vertretung
+<sup>5</sup> Das IGE bestätigt der Rechtsinhaberin die Verlängerung der Schutzdauer.[^28]
 
-vor Ablauf des Aufschubs der Veröffentlichung daran erinnern, die Veröffentlichungsgebühr zu bezahlen.12
-2 Wurde
+###### Art. 21a[^29] Rückerstattung der Verlängerungsgebühr
 
-bei einem flächenhaften Design (Muster) die Veröffentlichung gemäss
-Artikel 26 Designgesetz aufgeschoben und an Stelle einer Abbildung ein Exemplar
-des Designs eingereicht, so kann das IGE die im Register eingetragene Rechts-
+Wurde ein Verlängerungsantrag gestellt und führt dieser nicht zur Verlängerung der Schutzdauer, so wird die Verlängerungsgebühr zurückerstattet.
 
-9
-10
-11
-12
+# 3. Kapitel: Aktenheft und Register
 
-Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007
-(AS 2006 4481).
-Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007
-(AS 2006 4481).
-Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4481).
-Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4481).
+## 1. Abschnitt: Das Aktenheft
 
-5
+###### Art. 22 Inhalt
 
-232.121
+<sup>1</sup> Das IGE führt ein Aktenheft, in dem der Verlauf des Eintragungsverfahrens und alle Registereintragungen festgehalten werden.
 
-Gewerblicher Rechtsschutz
+<sup>2</sup> Beweisurkunden, die Fabrikations- oder Geschäftsgeheimnisse offenbaren oder andere Angaben enthalten, an deren Geheimhaltung die Hinterlegerin ein schützenswertes Interesse hat, werden auf Antrag ausgesondert. Die Aussonderung wird im Aktenheft vermerkt.[^30]
 
-inhaberin oder ihre Vertretung vor Ablauf des Aufschubs daran erinnern, mindestens
-eine Abbildung des Designs einzureichen.13
-3 Bei Sammelhinterlegungen (Art. 20 Designgesetz) kann der Schutz nach Ablauf
+<sup>3</sup> …[^31]
 
-des Aufschubs der Veröffentlichung auf Antrag auch nur für einzelne Designs aufrechterhalten werden.
-4 Wird die Veröffentlichungsgebühr nicht bis zum letzten Tag des Aufschubs be-
+###### Art. 23 Akteneinsicht
 
-zahlt oder werden nicht spätestens zwei Monate vor Ablauf des Aufschubs die
-erforderlichen Abbildungen nachgereicht, so löscht das IGE die Eintragung.
+<sup>1</sup>
 
-2. Abschnitt: Verlängerung der Schutzdauer
-Art. 2014
+Vor der Eintragung des Designs in das Register und während der Dauer des Aufschubs der Veröffentlichung dürfen in das Aktenheft Einsicht nehmen:
 
-Mitteilung über den Ablauf der Schutzperiode
+- a. die Hinterlegerin und ihre Vertretung;
+- b. Personen, die nachweisen, dass die Hinterlegerin ihnen die Verletzung des Rechts am hinterlegten Design vorwirft oder sie vor einer solchen Verletzung warnt;
+- c. andere Personen mit der ausdrücklichen Zustimmung der Hinterlegerin oder ihrer Vertretung.
 
-Das IGE kann die im Register eingetragene Rechtsinhaberin oder ihre Vertretung
-vor Ablauf der Schutzperiode an das Datum des Ablaufs und die Möglichkeit einer
-Verlängerung erinnern. Das IGE kann auch Mitteilungen ins Ausland versenden.
-Art. 21
+<sup>2</sup> Die in Absatz 1 genannten Personen dürfen auch in die Akten von Eintragungsgesuchen Einsicht nehmen, die zurückgezogen oder abgewiesen wurden oder auf die das IGE nicht eingetreten ist.
 
-Verfahren
+<sup>3</sup> Nach der Eintragung des Designs in das Register kann unter Vorbehalt der aufgeschobenen Veröffentlichung jede Person Einsicht in das Aktenheft nehmen.
 
-1 Der Antrag auf Verlängerung muss innerhalb der letzten zwölf Monate vor Ablauf
+<sup>4</sup> Über die Einsicht in ausgesonderte Beweisurkunden nach Artikel 22 Absatz 2 entscheidet das IGE nach Anhörung der Rechtsinhaberin.
 
-der Schutzperiode, spätestens jedoch innerhalb von sechs Monaten nach deren
-Ablauf, beim IGE eingereicht werden.
-2 Bei Sammelhinterlegungen (Art. 20 Designgesetz) kann die Schutzverlängerung
+<sup>5</sup> Auf Antrag wird die Einsichtnahme durch Abgabe von Kopien gewährt.[^32]
 
-auf einzelne Designs beschränkt werden. In diesem Fall ist genau anzugeben, für
-welche Designs die Verlängerung beantragt wird.
-3 Die Verlängerungsgebühr ist innerhalb der Fristen nach Absatz 1 zu bezahlen.
+###### Art. 24 Aktenaufbewahrung
 
-Wird die Gebühr nach Ablauf der Schutzperiode bezahlt, so ist eine Zuschlagsgebühr zu entrichten.
-4 Die Verlängerung wird mit Ablauf der vorangegangenen Schutzperiode wirksam.
-5 Das IGE bescheinigt der Rechtsinhaberin die Verlängerung der Schutzdauer.
+<sup>1</sup> Das IGE bewahrt die Akten vollständig gelöschter Registereintragungen im Original oder in Kopie während fünf Jahren nach der Löschung auf.
 
-13
-14
+<sup>2</sup> Es bewahrt die Akten von Eintragungsgesuchen, die zurückgezogen oder abgewiesen wurden oder auf die das IGE nicht eingetreten ist, im Original oder in Kopie während fünf Jahren nach der Zurückziehung, Abweisung oder dem Nichteintreten auf.
 
-6
+<sup>3</sup> …[^33]
 
-Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4481).
-Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4481).
+<sup>4</sup> Auf Antrag gibt das IGE die eingereichten Exemplare der Designs nach Ablauf der Aufbewahrungsfrist der Rechtsinhaberin zurück. Der Antrag ist vor Ablauf der Aufbewahrungsfrist zu stellen.[^34]
 
-Designverordnung
+## 2. Abschnitt: Das Register
 
-232.121
+###### Art. 25 Registerinhalt
 
-3. Kapitel: Aktenheft und Register
-1. Abschnitt: Das Aktenheft
-Art. 22
+<sup>1</sup>
 
-Inhalt
+Die Eintragung des Designs im Register enthält:
 
-1 Das IGE führt ein Aktenheft, in dem der Verlauf des Eintragungsverfahrens und
+- a. die Hinterlegungsnummer;
+- b. das Datum der Hinterlegung;
+- c. den Namen und Vornamen oder die Firma sowie die Adresse der Rechtsinhaberin;
+- d. den Namen und die Adresse einer allfälligen Vertretung;
+- e.[^35] den Namen und den Wohnsitz der Personen, die das Design entworfen haben;
+- f. die Angabe der Erzeugnisse, bei denen das Design verwendet werden soll;
+- g. eine Ordnungsnummer für jedes hinterlegte Design;
+- h. die Reproduktionen des Designs;
+- i. das Datum der Eintragung;
+- j. das Datum der Veröffentlichung.
 
-alle Registereintragungen festgehalten werden.
-2 Beweisurkunden,
+<sup>2</sup>
 
-die Fabrikations- oder Geschäftsgeheimnisse offenbaren oder
-andere Angaben enthalten, an deren Geheimhaltung die Hinterlegerin ein schützenswertes Interesse hat, werden auf Antrag ausgesondert. Die Aussonderung wird
-im Aktenheft vermerkt.15
+Die Eintragung wird gegebenenfalls ergänzt mit:
 
-3 …16
+- a. Angaben über die Inanspruchnahme einer Priorität nach den Artikeln 22 und 23 DesG;
+- b. der Angabe, dass die Veröffentlichung aufgeschoben wurde;
+- c. einer Beschreibung des Designs.
 
-Art. 23
+<sup>3</sup>
 
-Akteneinsicht
+Im Register werden ferner eingetragen:
 
-1 Vor der Eintragung des Designs in das Register und während der Dauer des Auf-
+- a. die Verlängerung der Schutzdauer, mit der Angabe des Datums, an dem die Verlängerung wirksam wird;
+- b. die vollständige oder teilweise Löschung der Registereintragung, mit der Angabe des Grundes der Löschung;
+- c. die vollständige oder teilweise Übertragung des Designrechts;
+- d.[^36] die Erteilung einer Lizenz oder Unterlizenz, unter Angabe des Namens und Vornamens oder der Firma sowie der Adresse der Person, welcher die Lizenz erteilt wird (Lizenznehmerin), gegebenenfalls mit der Angabe, dass es sich um eine ausschliessliche Lizenz beziehungsweise eine Teillizenz handelt;
+- e. die Nutzniessung am Design und die Verpfändung des Designs;
+- f. Verfügungsbeschränkungen von Gerichten und Zwangsvollstreckungsbehörden;
+- g. Änderungen, die eingetragene Angaben betreffen.
 
-schubs der Veröffentlichung dürfen in das Aktenheft Einsicht nehmen:
-a.
+<sup>4</sup> Das IGE kann weitere Angaben von öffentlichem Interesse eintragen.
 
-die Hinterlegerin und ihre Vertretung;
+<sup>5</sup> …[^37]
 
-b.
+###### Art. 26 Einsichtnahme und Registerauszüge
 
-Personen, die nachweisen, dass die Hinterlegerin ihnen die Verletzung des
-Rechts am hinterlegten Design vorwirft oder sie vor einer solchen Verletzung warnt;
+<sup>1</sup> Das Register steht jeder Person zur Einsichtnahme offen, unter Vorbehalt derjenigen Eintragungen, deren Veröffentlichung aufgeschoben ist.
 
-c.
+<sup>2</sup> Das IGE erstellt Auszüge aus dem Register.[^38]
 
-andere Personen mit der ausdrücklichen Zustimmung der Hinterlegerin oder
-ihrer Vertretung.
+<sup>3</sup> …[^39]
 
-2 Die in Absatz 1 genannten Personen dürfen auch in die Akten von Eintragungs-
+## 3. Abschnitt: Änderungen der Designeintragung
 
-gesuchen Einsicht nehmen, die zurückgezogen oder abgewiesen wurden oder auf die
-das IGE nicht eingetreten ist.
-3 Nach der Eintragung des Designs in das Register kann unter Vorbehalt der aufge-
+###### Art. 27 Übertragung
 
-schobenen Veröffentlichung jede Person Einsicht in das Aktenheft nehmen.
-4 Über die Einsicht in ausgesonderte Beweisurkunden nach Artikel 22 Absatz 2 ent-
+<sup>1</sup> Der Antrag auf Eintragung der Übertragung ist von der bisherigen Rechtsinhaberin oder von der Person zu stellen, welche das Designrecht erwirbt (Erwerberin).
 
-scheidet das IGE nach Anhörung der Rechtsinhaberin.
-5 …17
+<sup>2</sup>
 
-Art. 24
+Er umfasst:
 
-Aktenaufbewahrung
+- a. eine ausdrückliche Erklärung der bisherigen Rechtsinhaberin oder eine andere genügende Urkunde, nach der das Designrecht ganz oder teilweise auf die Erwerberin übergegangen ist;
+- b*.*[^40] den Namen und Vornamen oder die Firma, die Adresse der Erwerberin und gegebenenfalls ihr Zustellungsdomizil in der Schweiz;
 
-1 Das IGE bewahrt die Akten vollständig gelöschter Registereintragungen im Origi-
+###### Art. 28 Lizenz
 
-nal oder in Kopie während fünf Jahren nach der Löschung auf.
-2 Es bewahrt die Akten von Eintragungsgesuchen, die zurückgezogen oder abgewie-
+<sup>1</sup> Der Antrag auf Eintragung einer Lizenz ist von der Rechtsinhaberin oder von der Lizenznehmerin zu stellen.
 
-sen wurden oder auf die das IGE nicht eingetreten ist, im Original oder in Kopie
-15
-16
-17
+<sup>2</sup>
 
-Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4481).
-Aufgehoben durch Ziff. I der V vom 3. Dez. 2004, mit Wirkung seit 1. Jan. 2005
-(AS 2004 5023).
-Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007
-(AS 2006 4481).
+Er umfasst:
 
-7
+- a. eine ausdrückliche Erklärung der Rechtsinhaberin oder eine andere genügende Urkunde, wonach die Rechtsinhaberin das Design der Lizenznehmerin zum Gebrauch überlässt;
+- b. den Namen und Vornamen oder die Firma sowie die Adresse der Lizenznehmerin;
+- c. gegebenenfalls das Begehren, dass die Lizenz als ausschliessliche Lizenz eingetragen wird;
+- d. bei einer teilweisen Lizenz allenfalls die Angabe der lizenzierten Rechte.
 
-232.121
+<sup>3</sup> Für die Eintragung einer Unterlizenz gelten die Absätze 1 und 2 sinngemäss. Ausserdem muss nachgewiesen werden, dass die Lizenznehmerin zur Erteilung von Unterlizenzen berechtigt ist.
 
-Gewerblicher Rechtsschutz
+<sup>4</sup> Solange eine ausschliessliche Lizenz im Register eingetragen ist, werden für das gleiche Design keine weiteren Lizenzen eingetragen, die mit der ausschliesslichen Lizenz nicht vereinbar sind.[^41]
 
-während fünf Jahren nach der Zurückziehung, Abweisung oder dem Nichteintreten
-auf.
-3 …18
-4 Auf Antrag gibt das IGE die eingereichten Abbildungen und Exemplare der De-
+###### Art. 29 Sonstige Änderungen im Register
 
-signs nach Ablauf der Aufbewahrungsfrist der Rechtsinhaberin zurück. Der Antrag
-ist innert zwei Monaten nach Ablauf der Aufbewahrungsfrist zu stellen.19
+Das IGE trägt auf Grund einer entsprechenden Erklärung der Rechtsinhaberin oder einer anderen genügenden Urkunde ein:
 
-2. Abschnitt: Das Register
-Art. 25
+- a. die Nutzniessung am Designrecht und die Verpfändung des Designrechts;
+- b.[^42] Verfügungsbeschränkungen von Gerichten und Zwangsvollstreckungsbehörden;
+- c. Änderungen, die eingetragene Angaben betreffen.
 
-Registerinhalt
+###### Art. 30 Löschung von Rechten Dritter
 
-1 Die Eintragung des Designs im Register enthält:
+Das IGE löscht auf Antrag das zu Gunsten einer Drittperson eingetragene Recht, wenn eine ausdrückliche Verzichtserklärung der Inhaberin dieses Rechts oder eine andere genügende Urkunde vorgelegt wird.
 
-a.
+###### Art. 31 Berichtigungen
 
-die Hinterlegungsnummer;
+<sup>1</sup> Fehlerhafte Eintragungen werden auf Antrag der Rechtsinhaberin unverzüglich berichtigt.[^43]
 
-b.
+<sup>2</sup> Beruht der Fehler auf einem Versehen des IGE, so erfolgt die Berichtigung von Amtes wegen.
 
-das Datum der Hinterlegung;
+###### Art. 32
 
-c.
+<sup>1</sup> …[^44]
 
-den Namen und Vornamen oder die Firma sowie die Adresse der Rechtsinhaberin;
+<sup>2</sup> <sup>−</sup><sup>3</sup> …[^45]
 
-d.
+###### Art. 33[^46]
 
-den Namen und die Adresse einer allfälligen Vertretung;
+## 4. Abschnitt: Löschung des Designs
 
-e.
+###### Art. 34[^47]
 
-den Namen der Person, die das Design entworfen hat;
+<sup>1</sup> Das IGE löscht von sich aus ein Design, wenn bei der aufgeschobenen Veröffentlichung keine Abbildungen eingereicht werden (Art. 19 Abs. 3 DesG).
 
-f.
+<sup>2</sup> Es benachrichtigt die Rechtsinhaberin über die Löschung.
 
-die Angabe der Erzeugnisse, bei denen das Design verwendet werden soll;
+<sup>3</sup> Die Löschung eines Designs ist gebührenfrei.
 
-g.
+# 4. Kapitel: Veröffentlichungen des IGE
 
-eine Ordnungsnummer für jedes hinterlegte Design;
-
-h.
-
-die Reproduktionen des Designs;
-
-i.
-
-das Datum der Eintragung;
-
-j.
-
-das Datum der Veröffentlichung.
-
-2 Die Eintragung wird gegebenenfalls ergänzt mit:
-
-a.
-
-Angaben über die Inanspruchnahme einer Priorität nach den Artikeln 22 und
-23 Designgesetz;
-
-b.
-
-der Angabe, dass die Veröffentlichung aufgeschoben wurde;
-
-c.
-
-einer Beschreibung des Designs.
-
-3 Im Register werden ferner eingetragen:
-
-18
-19
-
-8
-
-a.
-
-die Verlängerung der Schutzdauer, mit der Angabe des Datums, an dem die
-Verlängerung wirksam wird;
-
-b.
-
-die vollständige oder teilweise Löschung der Registereintragung, mit der
-Angabe des Grundes der Löschung;
-
-c.
-
-die vollständige oder teilweise Übertragung des Designrechts;
-Aufgehoben durch Ziff. I der V vom 3. Dez. 2004, mit Wirkung seit 1. Jan. 2005
-(AS 2004 5023).
-Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4481).
-
-Designverordnung
-
-232.121
-
-d.
-
-die Erteilung einer Lizenz oder Unterlizenz, unter Angabe des Namens und
-Vornamens oder der Firma sowie der Adresse der Person, welcher die Lizenz erteilt wird (Lizenznehmerin), gegebenenfalls mit der Angabe, dass es
-sich um eine ausschliessliche Lizenz handelt, und im Falle einer Teillizenz
-mit der Angabe der lizenzierten Rechte;
-
-e.
-
-die Nutzniessung am Design und die Verpfändung des Designs;
-
-f.
-
-Verfügungsbeschränkungen von Gerichten und Zwangsvollstreckungsbehörden;
-
-g.
-
-Änderungen, die eingetragene Angaben betreffen.
-
-4 Das IGE kann weitere Angaben von öffentlichem Interesse eintragen.
-5 …20
-
-Art. 26
-
-Einsichtnahme und Registerauszüge
-
-1 Das Register steht jeder Person zur Einsichtnahme offen, unter Vorbehalt derjeni-
-
-gen Eintragungen, deren Veröffentlichung aufgeschoben ist.
-2 Das IGE erteilt auf Antrag Auskünfte über den Inhalt des Registers und erstellt
-
-Auszüge aus dem Register.
-3 …21
-
-3. Abschnitt: Änderungen der Designeintragung
-Art. 27
-
-Übertragung
-
-1 Der Antrag auf Eintragung der Übertragung ist von der bisherigen Rechtsinhaberin
-
-oder von der Person zu stellen, welche das Designrecht erwirbt (Erwerberin).
-2 Er umfasst:
-
-a.
-
-eine ausdrückliche Erklärung der bisherigen Rechtsinhaberin oder eine andere genügende Urkunde, nach der das Designrecht ganz oder teilweise auf die
-Erwerberin übergegangen ist;
-
-b.22 den Namen und Vornamen oder die Firma, die Adresse der Erwerberin und
-gegebenenfalls ihr Zustellungsdomizil in der Schweiz;
-Art. 28
-
-Lizenz
-
-1 Der Antrag auf Eintragung einer Lizenz ist von der Rechtsinhaberin oder von der
-
-Lizenznehmerin zu stellen.
-20
-21
-22
-
-Aufgehoben durch Ziff. I der V vom 3. Dez. 2004, mit Wirkung seit 1. Jan. 2005
-(AS 2004 5023).
-Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007
-(AS 2006 4481).
-Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1 Juli 2011
-(AS 2011 2245).
-
-9
-
-232.121
-
-Gewerblicher Rechtsschutz
-
-2 Er umfasst:
-
-a.
-
-eine ausdrückliche Erklärung der Rechtsinhaberin oder eine andere genügende Urkunde, wonach die Rechtsinhaberin das Design der Lizenznehmerin zum Gebrauch überlässt;
-
-b.
-
-den Namen und Vornamen oder die Firma sowie die Adresse der Lizenznehmerin;
-
-c.
-
-gegebenenfalls das Begehren, dass die Lizenz als ausschliessliche Lizenz
-eingetragen wird;
-
-d.
-
-bei einer teilweisen Lizenz allenfalls die Angabe der lizenzierten Rechte.
-
-3 Für die Eintragung einer Unterlizenz gelten die Absätze 1 und 2 sinngemäss. Aus-
-
-serdem muss nachgewiesen werden, dass die Lizenznehmerin zur Erteilung von
-Unterlizenzen berechtigt ist.
-Art. 29
-
-Sonstige Änderungen im Register
-
-Das IGE trägt auf Grund einer entsprechenden Erklärung der Rechtsinhaberin oder
-einer anderen genügenden Urkunde ein:
-a.
-
-die Nutzniessung am Designrecht und die Verpfändung des Designrechts;
-
-b.
-
-Änderungen, die auf einem vollstreckbaren Gerichtsurteil oder auf einer
-Vollstreckungsmassnahme beruhen, sowie Verfügungsbeschränkungen von
-Gerichten und Zwangsvollstreckungsbehörden;
-
-c.
-
-Änderungen, die eingetragene Angaben betreffen.
-
-Art. 30
-
-Löschung von Rechten Dritter
-
-Das IGE löscht auf Antrag das zu Gunsten einer Drittperson eingetragene Recht,
-wenn eine ausdrückliche Verzichtserklärung der Inhaberin dieses Rechts oder eine
-andere genügende Urkunde vorgelegt wird.
-Art. 31
-
-Berichtigungen
-
-1 Fehlerhafte Eintragungen werden auf Antrag berichtigt.
-2 Beruht der Fehler auf einem Versehen des IGE, so erfolgt die Berichtigung von
-
-Amtes wegen.
-Art. 32
-1 …23
-23 …24
-
-23
-24
-
-10
-
-Aufgehoben durch Ziff. I der V vom 3. Dez. 2004, mit Wirkung seit 1. Jan. 2005
-(AS 2004 5023).
-Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007
-(AS 2006 4481).
-
-Designverordnung
-
-232.121
-
-Art. 3325
-
-4. Abschnitt: Löschung des Designs
-Art. 34
-1 …26
-2 Stützt sich der Antrag auf Löschung des Designs auf ein richterliches Urteil, so ist
-
-eine Kopie des Urteils mit Bescheinigung der Rechtskraft beizufügen.27
-3 Das IGE löscht von sich aus ein Design, wenn:
-
-a.
-
-die Eintragung nicht verlängert wird;
-
-b.
-
-die für die Eintragung oder die Schutzverlängerung vorgesehenen Gebühren
-nicht bezahlt werden;
-
-c.
-
-bei der aufgeschobenen Veröffentlichung keine Abbildungen eingereicht
-werden.
-
-4 Bei Löschungen nach Absatz 3 benachrichtigt das IGE die Rechtsinhaberin.
-5 Die Löschung eines Designs ist gebührenfrei.
-
-4. Kapitel: Veröffentlichungen des IGE
-Art. 35
-
-Gegenstand der Veröffentlichungen
+###### Art. 35 Gegenstand der Veröffentlichungen
 
 Das IGE veröffentlicht unter dem Vorbehalt des Aufschubs der Veröffentlichung:
-a.
 
-die Eintragung des Designs, mit den Angaben nach Artikel 25 Absätze 1
-Buchstaben a–h und 2;
+- a. die Eintragung des Designs, mit den Angaben nach Artikel 25 Absätze 1 Buchstaben a–h und 2;
+- b. Angaben nach Artikel 25 Absätze 3 und 4, soweit deren Veröffentlichung zweckmässig erscheint.
 
-b.
+###### Art. 36[^48] Publikationsorgan
 
-Angaben nach Artikel 25 Absätze 3 und 4, soweit deren Veröffentlichung
-zweckmässig erscheint.
+<sup>1</sup> Das IGE bestimmt das Publikationsorgan.
 
-Art. 3628
+<sup>2</sup> Auf Antrag und gegen Kostenersatz erstellt es Papierkopien von ausschliesslich elektronisch veröffentlichten Daten.
 
-Publikationsorgan
+# 5. Kapitel: Hilfeleistung der Zollverwaltung
 
-1 Das IGE bestimmt das Publikationsorgan.
-2 Auf Antrag und gegen Kostenersatz erstellt es Papierkopien von ausschliesslich
+###### Art. 37[^49] Bereich
 
-elektronisch veröffentlichten Daten.
+Die Hilfeleistung der Eidgenössischen Zollverwaltung erstreckt sich auf das Verbringen von widerrechtlich hergestellten Gegenständen ins oder aus dem Zollgebiet.
 
-25
-26
-27
-28
+###### Art. 38[^50] Antrag auf Hilfeleistung
 
-Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007
-(AS 2006 4481).
-Aufgehoben durch Ziff. I der V vom 3. Dez. 2004, mit Wirkung seit 1. Jan. 2005
-(AS 2004 5023).
-Fassung gemäss Ziff. I der V vom 3. Dez. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 5023).
-Fassung gemäss Ziff. I der V vom 3. Dez. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 5023).
+<sup>1</sup> Die Rechtsinhaberin oder die klageberechtigte Lizenznehmerin (Antragstellerin) muss den Antrag auf Hilfeleistung bei der Oberzolldirektion stellen.
 
-11
+<sup>1bis</sup> Die Oberzolldirektion entscheidet spätestens 40 Tage nach Erhalt der vollständigen Unterlagen über den Antrag.[^51]
 
-232.121
+<sup>2</sup> Der Antrag gilt während zwei Jahren, wenn er nicht für eine kürzere Geltungsdauer gestellt wird. Er kann erneuert werden.
 
-Gewerblicher Rechtsschutz
+###### Art. 39 Zurückbehaltung der Gegenstände
 
-5. Kapitel: Hilfeleistung der Zollverwaltung
-Art. 3729
+<sup>1</sup> Behält die Zollstelle Gegenstände zurück, so verwahrt sie sie gegen Gebühr selbst oder gibt sie auf Kosten der Antragstellerin einer Drittperson in Verwahrung.[^52]
 
-Bereich
+<sup>2</sup> Sie teilt der Antragstellerin Name und Adresse der Anmelderin, Besitzerin oder Eigentümerin beziehungsweise des Anmelders, Besitzers oder Eigentümers, eine genaue Beschreibung, die Menge sowie den Absender im In- oder Ausland der zurückbehaltenen Gegenstände mit.[^53]
 
-Die Hilfeleistung der Eidgenössischen Zollverwaltung erstreckt sich auf das
-Verbringen von widerrechtlich hergestellten Gegenständen ins oder aus dem Zollgebiet.
-Art. 3830
+<sup>3</sup> Steht schon vor Ablauf der Frist nach Artikel 48 Absatz 2 oder 3 DesG fest, dass die Antragstellerin keine vorsorgliche Massnahme erwirken kann, so werden die Gegenstände unverzüglich freigegeben.
 
-Antrag auf Hilfeleistung
+###### Art. 39a[^54] Proben oder Muster
 
-1 Die Rechtsinhaberin oder die klageberechtigte Lizenznehmerin (Antragstellerin)
+<sup>1</sup> Die Antragstellerin kann die Übergabe oder Zusendung von Proben oder Mustern zur Prüfung oder die Besichtigung der Gegenstände beantragen. Anstelle von Proben oder Mustern kann die Zollverwaltung der Antragstellerin auch Fotografien der zurückbehaltenen Gegenstände übergeben, wenn diese eine Prüfung durch die Antragstellerin ermöglichen.
 
-muss den Antrag auf Hilfeleistung bei der Oberzolldirektion stellen.
-1bis Die Oberzolldirektion entscheidet spätestens 40 Tage nach Erhalt der vollständi-
+<sup>2</sup> Der Antrag kann zusammen mit dem Antrag auf Hilfeleistung bei der Oberzolldirektion oder während des Zurückbehaltens der Gegenstände direkt bei der Zollstelle gestellt werden, welche die Gegenstände zurückbehält.
 
-gen Unterlagen über den Antrag.31
-2 Der Antrag gilt während zwei Jahren, wenn er nicht für eine kürzere Geltungsdauer
+###### Art. 39b[^55] Wahrung von Fabrikations- und Geschäftsgeheimnissen
 
-gestellt wird. Er kann erneuert werden.
-Art. 39
+<sup>1</sup> Die Zollverwaltung weist die Anmelderin, Besitzerin oder Eigentümerin beziehungsweise den Anmelder, Besitzer oder Eigentümer der Gegenstände auf die Möglichkeit hin, einen begründeten Antrag auf Verweigerung der Entnahme von Proben oder Mustern zu stellen. Sie setzt ihr oder ihm für die Stellung des Antrags eine angemessene Frist.
 
-Zurückbehaltung der Gegenstände
+<sup>2</sup> Gestattet die Zollverwaltung der Antragstellerin die Besichtigung der zurückbehaltenen Gegenstände, so nimmt sie bei der Festlegung des Zeitpunkts auf die Interessen der Antragstellerin und der Anmelderin, Besitzerin oder Eigentümerin beziehungsweise des Anmelders, Besitzers oder Eigentümers angemessen Rücksicht.
 
-1 Behält die Zollstelle Gegenstände zurück, so verwahrt sie sie gegen Gebühr selbst
+###### Art. 39c[^56] Aufbewahrung von Beweismitteln bei Vernichtung der Gegenstände
 
-oder gibt sie auf Kosten der Antragstellerin einer Drittperson in Verwahrung.32
-2 Sie teilt der Antragstellerin Name und Adresse der Anmelderin, Besitzerin oder
+<sup>1</sup> Die Zollverwaltung bewahrt die entnommenen Proben oder Muster während eines Jahres ab der Benachrichtigung der Anmelderin, Besitzerin oder Eigentümerin beziehungsweise des Anmelders, Besitzers oder Eigentümers nach Artikel 48 Absatz 1 DesG auf. Nach Ablauf dieser Frist fordert sie die Anmelderin, Besitzerin oder Eigentümerin beziehungsweise den Anmelder, Besitzer oder Eigentümer auf, die Proben oder Muster in ihren beziehungsweise seinen Besitz zu nehmen oder die Kosten der weiteren Aufbewahrung zu tragen. Ist die Anmelderin, Besitzerin oder Eigentümerin beziehungsweise der Anmelder, Besitzer oder Eigentümer dazu nicht bereit oder lässt sie beziehungsweise er sich innerhalb von 30 Tagen nicht vernehmen, so vernichtet die Zollverwaltung die Proben oder Muster.
 
-Eigentümerin beziehungsweise des Anmelders, Besitzers oder Eigentümers, eine
-genaue Beschreibung, die Menge sowie den Absender im In- oder Ausland der
-zurückbehaltenen Gegenstände mit.33
-3 Steht schon vor Ablauf der Frist nach Artikel 48 Absatz 2 oder 3 Designgesetz fest,
+<sup>2</sup> Die Zollverwaltung kann anstelle der Entnahme von Proben oder Mustern Fotografien der vernichteten Gegenstände erstellen, soweit damit der Zweck der Sicherung von Beweismitteln gewährleistet ist.
 
-dass die Antragstellerin keine vorsorgliche Massnahme erwirken kann, so werden
-die Gegenstände unverzüglich freigegeben.
-Art. 39a34
+###### Art. 40[^57] Gebühren
 
-Proben oder Muster
+Die Gebühren für die Hilfeleistung der Zollverwaltung richten sich nach der Verordnung vom 4. April 2007[^58] über die Gebühren der Zollverwaltung.
 
-1 Die Antragstellerin kann die Übergabe oder Zusendung von Proben oder Mustern
+# 6. Kapitel: Schlussbestimmungen
 
-zur Prüfung oder die Besichtigung der Gegenstände beantragen. Anstelle von Proben
-oder Mustern kann die Zollverwaltung der Antragstellerin auch Fotografien der
-29
-30
-31
+###### Art. 41 Aufhebung bisherigen Rechts
 
-32
-33
-34
+Die Verordnung vom 27. Juli 1900[^59] über die gewerblichen Muster und Modelle wird aufgehoben.
 
-12
-
-Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
-(AS 2008 2549).
-Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
-(AS 2008 2549).
-Eingefügt durch Ziff. I 4 der V vom 6. Juni 2014 über die Ordnungsfristen im
-Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sept. 2014
-(AS 2014 2051).
-Fassung gemäss Anhang 4 Ziff. 4 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (AS 2007 1469).
-Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
-(AS 2008 2549).
-Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
-(AS 2008 2549).
-
-Designverordnung
-
-232.121
-
-zurückbehaltenen Gegenstände übergeben, wenn diese eine Prüfung durch die
-Antragstellerin ermöglichen.
-2 Der Antrag kann zusammen mit dem Antrag auf Hilfeleistung bei der Oberzoll-
-
-direktion oder während des Zurückbehaltens der Gegenstände direkt bei der Zollstelle gestellt werden, welche die Gegenstände zurückbehält.
-Art. 39b35
-
-Wahrung von Fabrikations- und Geschäftsgeheimnissen
-
-1 Die Zollverwaltung weist die Anmelderin, Besitzerin oder Eigentümerin bezie-
-
-hungsweise den Anmelder, Besitzer oder Eigentümer der Gegenstände auf die
-Möglichkeit hin, einen begründeten Antrag auf Verweigerung der Entnahme von
-Proben oder Mustern zu stellen. Sie setzt ihr oder ihm für die Stellung des Antrags
-eine angemessene Frist.
-2 Gestattet die Zollverwaltung der Antragstellerin die Besichtigung der zurückbehal-
-
-tenen Gegenstände, so nimmt sie bei der Festlegung des Zeitpunkts auf die Interessen der Antragstellerin und der Anmelderin, Besitzerin oder Eigentümerin beziehungsweise des Anmelders, Besitzers oder Eigentümers angemessen Rücksicht.
-Art. 39c36
-
-Aufbewahrung von Beweismitteln bei Vernichtung der Gegenstände
-
-1 Die Zollverwaltung bewahrt die entnommenen Proben oder Muster während eines
-
-Jahres ab der Benachrichtigung der Anmelderin, Besitzerin oder Eigentümerin
-beziehungsweise des Anmelders, Besitzers oder Eigentümers nach Artikel 48 Absatz 1 des Designgesetzes auf. Nach Ablauf dieser Frist fordert sie die Anmelderin,
-Besitzerin oder Eigentümerin beziehungsweise den Anmelder, Besitzer oder Eigentümer auf, die Proben oder Muster in ihren beziehungsweise seinen Besitz zu nehmen oder die Kosten der weiteren Aufbewahrung zu tragen. Ist die Anmelderin,
-Besitzerin oder Eigentümerin beziehungsweise der Anmelder, Besitzer oder Eigentümer dazu nicht bereit oder lässt sie beziehungsweise er sich innerhalb von
-30 Tagen nicht vernehmen, so vernichtet die Zollverwaltung die Proben oder Muster.
-2 Die Zollverwaltung kann anstelle der Entnahme von Proben oder Mustern Fotogra-
-
-fien der vernichteten Gegenstände erstellen, soweit damit der Zweck der Sicherung
-von Beweismitteln gewährleistet ist.
-Art. 4037
-
-Gebühren
-
-Die Gebühren für die Hilfeleistung der Zollverwaltung richten sich nach der Verordnung vom 4. April 200738 über die Gebühren der Zollverwaltung.
-
-35
-36
-37
-38
-
-Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
-(AS 2008 2549).
-Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
-(AS 2008 2549).
-Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
-(AS 2008 2549).
-SR 631.035
-
-13
-
-232.121
-
-Gewerblicher Rechtsschutz
-
-6. Kapitel: Schlussbestimmungen
-Art. 41
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung vom 27. Juli 190039 über die gewerblichen Muster und Modelle
-wird aufgehoben.
-Art. 42
-
-Änderung bisherigen Rechts
+###### Art. 42 Änderung bisherigen Rechts
 
 Die Änderung bisherigen Rechts wird im Anhang geregelt.
-Art. 43
 
-Übergangsbestimmung zu laufenden Fristen
+###### Art. 43 Übergangsbestimmung zu laufenden Fristen
 
-Fristen, die vom IGE angesetzt wurden und die am Tag des Inkrafttretens dieser
-Verordnung laufen, bleiben unverändert.
-Art. 43a40
-Art. 44
+Fristen, die vom IGE angesetzt wurden und die am Tag des Inkrafttretens dieser Verordnung laufen, bleiben unverändert.
 
-Inkrafttreten
+###### Art. 43a[^60]
+
+###### Art. 44 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2002 in Kraft.
 
-39
-40
-
-14
-
-[BS 2 881; AS 1956 806, 1962 460, 1968 603, 1972 2447, 1977 1994, 1978 20,
-1995 1789 5161]
-Eingefügt durch Ziff. I der V vom 18. Okt. 2006 (AS 2006 4481). Aufgehoben durch
-Ziff. I der V vom 14. März 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 1895).
-
-Designverordnung
-
-232.121
 Anhang
+
 (Art. 42)
 
-Änderung bisherigen Rechts
+# Änderung bisherigen Rechts
+
 Die nachfolgenden Erlasse werden wie folgt geändert:
-…41
 
-41
+…[^61]
 
-Die Änderungen können unter AS 2002 1122 konsultiert werden.
-
-15
-
-232.121
-
-16
-
-Gewerblicher Rechtsschutz
+[^1]: SR 232.12
+[^2]: SR 172.010.31
+[^3]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4833).
+[^4]: Ausdruck gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4833). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^5]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^6]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4833).
+[^7]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4833).
+[^8]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4833).
+[^9]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4833).
+[^10]: Fassung gemäss Ziff. I der V vom 3. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 5023).
+[^11]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4833).
+[^12]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4833).
+[^13]: Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1 Juli 2011 (AS 2011 2245).
+[^14]: Eingefügt durch Ziff. I der V vom 11. Mai 2011 (AS 2011 2245). Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4833).
+[^15]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4833).
+[^16]: SR 0.232.01/.04
+[^17]: Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4481).
+[^18]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4833).
+[^19]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4833).
+[^20]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 4481).
+[^21]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 4481).
+[^22]: Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4481).
+[^23]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4833).
+[^24]: Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4481).
+[^25]: Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4481).
+[^26]: Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4481).
+[^27]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4833).
+[^28]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4833).
+[^29]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4833).
+[^30]: Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4481).
+[^31]: Aufgehoben durch Ziff. I der V vom 3. Dez. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 5023).
+[^32]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4833).
+[^33]: Aufgehoben durch Ziff. I der V vom 3. Dez. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 5023).
+[^34]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4833).
+[^35]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4833).
+[^36]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4833).
+[^37]: Aufgehoben durch Ziff. I der V vom 3. Dez. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 5023).
+[^38]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4833).
+[^39]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 4481).
+[^40]: Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1 Juli 2011 (AS 2011 2245).
+[^41]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4833).
+[^42]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4833).
+[^43]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4833).
+[^44]: Aufgehoben durch Ziff. I der V vom 3. Dez. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 5023).
+[^45]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 4481).
+[^46]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 4481).
+[^47]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4833).
+[^48]: Fassung gemäss Ziff. I der V vom 3. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 5023).
+[^49]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2549).
+[^50]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2549).
+[^51]: Eingefügt durch Ziff. I 4 der V vom 6. Juni 2014 über die Ordnungsfristen im Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sept. 2014 (AS 2014 2051).
+[^52]: Fassung gemäss Anhang 4 Ziff. 4 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^53]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2549).
+[^54]: Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2549).
+[^55]: Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2549).
+[^56]: Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2549).
+[^57]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2549).
+[^58]: SR 631.035
+[^59]: [BS 2 881; AS 1956 806,1962 460, 1968 603, 1972 2447, 1977 1994, 1978 20, 1995 1789 5161]
+[^60]: Eingefügt durch Ziff. I der V vom 18. Okt. 2006 (AS 2006 4481). Aufgehoben durch Ziff. I der V vom 14. März 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 1895).
+[^61]: Die Änderungen können unter AS 2002 1122 konsultiert werden.
