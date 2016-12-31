@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457"
 title: "Legge federale del 21 giugno 1932 sulle bevande distillate (Legge sull'alcool, LAlc)"
 short: "LAlc"
 lang: "it"
-version: "2011-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/48/425_437_457/20110601/it/pdf-a/fedlex-data-admin-ch-eli-cc-48-425_437_457-20110601-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/48/425_437_457/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-48-425_437_457-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle bevande distillate
 680
 
 (Legge sull’alcool)
-del 21 giugno 1932 (Stato 1° giugno 2011)
+del 21 giugno 1932 (Stato 1° gennaio 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 32bis della Costituzione federale1;2
@@ -60,7 +60,7 @@ lett. b e cpv. 3 della Costituzione federale del 18 apr. 1999 (RS 101).
 Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal 1° feb. 2004
 (RU 2004 455; FF 2003 1950).
 3
-Nuovo testo giusta il n. 1 dell'all. alla LF del 12 giu. 2009, in vigore dal 1° lug. 2010
+Nuovo testo giusta il n. 1 dell’all. alla LF del 12 giu. 2009, in vigore dal 1° lug. 2010
 (RU 2010 2617; FF 2008 6385).
 
 1
@@ -134,7 +134,7 @@ Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
 
 680
 
-Legge sull’alcool
+L sull’alcool
 
 b.
 
@@ -213,8 +213,8 @@ l’esercizio simultaneo di un’altra professione che ostacolasse la vigilanza 
 distilleria è subordinato all’autorizzazione della Regìa federale degli
 alcool. Quest’autorizzazione dev’essere data se la distilleria è trasferita in via ereditaria e l’erede adempie le condizioni prescritte.
 Art. 6
-b. Modo
-di procedere
+b. Modo di
+procedere
 
 1 Le concessioni sono accordate o rinnovate dalla Regìa federale degli
 
@@ -247,14 +247,14 @@ a fornir loro ogni schiarimento necessario.
 
 4
 
-Abrogato dal n. II cpv. 1 n. 8 della LF del 20 dic. 1968 che modifica quella sull’OG
-(RU 1969 755; FF 1965 II 901).
+Abrogato dal n. II cpv. 1 n. 8 della LF del 20 dic. 1968 che modifica quella sull’OG, con
+effetto dal 1° ott. 1969 (RU 1969 755; FF 1965 II 901).
 Nuovo testo giusta l’art. 1 della LF del 25 ott. 1949, in vigore dal 1° mar. 1950
 (RU 1950 I 72; FF 1949 I 869).
 
-Legge sull’alcool
-
 680
+
+L sull’alcool
 
 4 Il Consiglio federale è autorizzato a sottoporre al controllo della
 
@@ -283,8 +283,8 @@ nuocere alla loro utilizzazione adeguata e tempestiva.
 cazione e delle fabbriche d’alcool è fissato caso per caso nell’atto di
 concessione.
 Art. 1014
-b. Diritto
-di presa in
+b. Diritto di
+presa in
 consegna
 aa. Principi
 
@@ -305,10 +305,7 @@ distillerie è ridotta proporzionalmente.
 
 dalle bevande distillate prese in consegna dalla Regìa federale degli
 alcool come pure le modalità della presa in consegna.
-5 Le bevande distillate fabbricate con materie prime a base di frutta a
 
-granelli sono assoggettate all’imposta conformemente agli articoli 20 a
-23.
 11
 12
 13
@@ -316,7 +313,8 @@ granelli sono assoggettate all’imposta conformemente agli articoli 20 a
 
 Nuovo testo giusta l’art. 1 della LF del 25 ott. 1949, in vigore dal 1° mar. 1950
 (RU 1950 I 72; FF 1949 I 869).
-Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329).
+Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 379; FF
+1996 I 329).
 Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
 (RU 1997 379; FF 1996 I 329).
 Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
@@ -328,6 +326,10 @@ Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
 
 Monopolio dell’alcole
 
+5 Le bevande distillate fabbricate con materie prime a base di frutta a
+
+granelli sono assoggettate all’imposta conformemente agli articoli 20 a
+23.
 Art. 11
 bb. Prezzi di
 presa in
@@ -358,27 +360,11 @@ spese.
 8 Nel fissare i prezzi si potrà tener equo conto delle differenze di
 
 qualità.
-Art. 12
-1 Il diritto di distillare specialità non è limitato né quanto alla quantità
-5. Concessioni
-che non
-della produzione, né quanto alla provenienza delle materie prime.
-prevedono il
-diritto di presa in
-2
-La Regìa federale degli alcool non prende in consegna i prodotti
-consegna
-a. Distilleria di
-delle distillerie di specialità.20
-19
-specialità
 
 15
 16
 17
 18
-19
-20
 
 6
 
@@ -388,37 +374,44 @@ Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
 (RU 1997 379; FF 1996 I 329).
 Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
 (RU 1997 379; FF 1996 I 329).
-Abrogati dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329).
-Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
-(RU 1997 379; FF 1996 I 329).
-Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
-(RU 1997 379; FF 1996 I 329).
-
-Legge sull’alcool
+Abrogati dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 379; FF
+1996 I 329).
 
 680
 
+L sull’alcool
+
+Art. 12
+1 Il diritto di distillare specialità non è limitato né quanto alla quantità
+5. Concessioni
+che non
+della produzione, né quanto alla provenienza delle materie prime.
+prevedono il
+diritto di presa in
+2 La Regìa federale degli alcool non prende in consegna i prodotti
+consegna
+a. Distilleria di
+delle distillerie di specialità.20
+specialità19
 3 Le specialità ricavate da materie prime indigene sono tassate in con-
 
 formità degli articoli 20 a 23.
 4 e 5 …21
 
 Art. 13
-b. Distillerie
-per conto di terzi
+b. Distillerie per
+conto di terzi
 
 1 Le concessioni per l’esercizio delle distillerie che lavorano per conto
 
 di terzi sono date alle distillerie ambulanti. Esse possono essere date
 anche a distillerie stabili ove quelle ambulanti siano insufficienti o ciò
 sia giustificato da circostanze locali o da circostanze anteriori all’attuazione della presente legge.
-2 Salvo
+2 Salvo che non fruiscano di una delle altre concessioni previste nel-
 
-che non fruiscano di una delle altre concessioni previste
-nell’articolo 4, le distillerie per conto di terzi non devono lavorare per
+l’articolo 4, le distillerie per conto di terzi non devono lavorare per
 proprio conto, ma solo per conto di committenti. Esse distilleranno,
 per conto di questi ultimi, soltanto le materie prime designate nell’articolo 14.
-
 3 L’acquavite in tal modo ottenuta deve essere consegnata al commit-
 
 tente.22
@@ -430,36 +423,32 @@ domestiche
 1. Condizione
 giuridica
 
+19
+20
+21
+22
+23
+24
+
 1 La produzione non industriale di acquavite di frutta e cascami di
 
 frutta, di sidro, succo fermentato, di uva, di vino, di vinacce d’uva, di
 feccia di vino, di radici di genziana, di bacche o di altre materie analoghe indigene, provenienti esclusivamente dalla raccolta indigena del
 produttore o raccolte, a sua cura, allo stato selvatico nel Paese, è
 autorizzata soltanto nelle distillerie domestiche concessionate.24
-2 L’esercente d’una distilleria domestica, il cui raccolto sia stato deci-
 
-mato dalla grandine o da altre intemperie, può ottenere dalla Regìa
-federale degli alcool, per la durata di un anno, la concessione di distillare prodotti propri e materie prime fornite da terzi, senza perdere con
-ciò il diritto al fabbisogno esente da imposta, previsto nell’articolo 16.
-3 …25
-4 …26
-
-21
-22
-23
-24
-25
-26
-
-Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329).
-Nuovo testo giusta l’art. 1 della LF del 25 ott. 1949, in vigore dal 1° mar. 1950
-(RU 1950 I 72; FF 1949 I 869).
-Abrogato dall’art. 1 della LF del 25 ott. 1949 (RU 1950 I 72; FF 1949 I 869).
 Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
 (RU 1997 379; FF 1996 I 329).
-Abrogato dall’art. 12 cpv. 3 della LF del 23 giu. 1944 su la concessione delle distillerie
-domestiche (CS 6 946).
-Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329).
+Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
+(RU 1997 379; FF 1996 I 329).
+Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 379; FF
+1996 I 329).
+Nuovo testo giusta l’art. 1 della LF del 25 ott. 1949, in vigore dal 1° mar. 1950
+(RU 1950 I 72; FF 1949 I 869).
+Abrogato dall’art. 1 della LF del 25 ott. 1949, con effetto dal 1° mar. 1950 (RU 1950 I 72;
+FF 1949 I 869).
+Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
+(RU 1997 379; FF 1996 I 329).
 
 7
 
@@ -467,6 +456,13 @@ Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329).
 
 Monopolio dell’alcole
 
+2 L’esercente d’una distilleria domestica, il cui raccolto sia stato deci-
+
+mato dalla grandine o da altre intemperie, può ottenere dalla Regìa
+federale degli alcool, per la durata di un anno, la concessione di distillare prodotti propri e materie prime fornite da terzi, senza perdere con
+ciò il diritto al fabbisogno esente da imposta, previsto nell’articolo 16.
+3 …25
+4 …26
 5 Gli apparecchi e gli accessori suddetti non possono, di regola, essere
 
 trasferiti a terzi se non unitamente all’azienda agricola alla quale
@@ -497,44 +493,45 @@ a. Fabbisogno
 esente da
 imposta
 
+25
+26
+27
+28
+
+8
+
 Per il fabbisogno della propria economia domestica e della propria
 azienda agricola, l’esercente di una distilleria domestica non è autorizzato a trattenere, in esenzione da imposta, se non l’acquavite a ciò
 necessaria, che provenga dalla distillazione di materie prodotte dai
 suoi poderi o raccolte, a sua cura, allo stato selvatico nel paese. Il
 Consiglio federale emanerà delle norme intese a garantire l’efficacia
+
+Abrogato dall’art. 12 cpv. 3 della LF del 23 giu. 1944 su la concessione delle distillerie
+domestiche, con effetto dal 6 apr. 1945 (CS 6 946).
+Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 379; FF
+1996 I 329).
+Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 379; FF
+1996 I 329).
+Abrogati dall’art. 12 cpv. 3 della LF del 23 giu. 1944 su la concessione delle distillerie
+domestiche, con effetto dal 6 apr. 1945 (CS 6 946).
+
+680
+
+L sull’alcool
+
 di questa disposizione e a prevenire l’impiego abusivo dell’acquavite
 esente da imposta.
-
-b. Diritto
-di presa in
+Art. 1729
+b. Diritto di
+presa in
 consegna
 dell’acquavite di
 frutta a granelli
 
 1 La Regìa federale degli alcool può prendere in consegna l’acquavite
 
-Art. 1729
-
-27
-28
-29
-
-8
-
-di frutta a granelli non necessaria all’economia domestica ed
-all’azienda agricola del distillatore domestico. Gli articoli 10 e 11
-sono applicabili per analogia.
-
-Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329).
-Abrogati dall’art. 12 cpv. 3 della LF del 23 giu. 1944 su la concessione delle distillerie
-domestiche (CS 6 946).
-Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
-(RU 1997 379; FF 1996 I 329).
-
-Legge sull’alcool
-
-680
-
+di frutta a granelli non necessaria all’economia domestica ed all’azienda agricola del distillatore domestico. Gli articoli 10 e 11 sono
+applicabili per analogia.
 2 L’acquavite di frutta a granelli ceduta a terzi gratuitamente o contro
 
 rimunerazione è assoggettata all’imposizione conformemente agli articoli 20 a 23.
@@ -571,6 +568,23 @@ distilleria che lavora per conto di terzi, la Regìa federale degli alcool
 può autorizzare il proprietario di una distilleria domestica a eseguire la
 distillazione per conto di un committente-esercente di distilleria domestica o a dargli in locazione il suo impianto.
 
+29
+30
+31
+
+Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
+(RU 1997 379; FF 1996 I 329).
+Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
+(RU 1997 379; FF 1996 I 329).
+Nuovo testo giusta l’art. 1 della LF del 25 ott. 1949, in vigore dal 1° mar. 1950
+(RU 1950 I 72; FF 1949 I 869).
+
+9
+
+680
+
+Monopolio dell’alcole
+
 4 Le prescrizioni concernenti la sorveglianza degli esercenti di distille-
 
 rie domestiche, l’utilizzazione e l’imposizione dell’acquavite sono
@@ -584,20 +598,6 @@ committenti che producono acquavite in piccole quantità.
 
 legge sull’alcool o per recidiva nella contravvenzione, oppure è dedito
 al bere, la Regìa federale degli alcool può vietargli di dare ordini di
-30
-31
-
-Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
-(RU 1997 379; FF 1996 I 329).
-Nuovo testo giusta l’art. 1 della LF del 25 ott. 1949, in vigore dal 1° mar. 1950
-(RU 1950 I 72; FF 1949 I 869).
-
-9
-
-680
-
-Monopolio dell’alcole
-
 distillare conformemente al capoverso 5. Il Consiglio federale può
 inoltre dichiarare il diritto di far distillare incompatibile con l’esercizio
 di determinate professioni, se esso ha per effetto d’intralciare il controllo delle materie prime, della produzione e della utilizzazione
@@ -634,7 +634,19 @@ Art. 21
 2. Base
 dell’imposizione
 
+32
+
+10
+
 1 L’acquavite ottenuta nelle distillerie date in concessione è assoggettata all’imposta secondo il quantitativo ufficialmente accertato o
+
+Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° lug. 1997 (RU 1997 379;
+FF 1996 I 329).
+
+680
+
+L sull’alcool
+
 secondo il quantitativo delle materie prime e il loro presunto rendimento in alcool.
 2 Le piccole aziende possono essere assoggettate all’imposta secondo
 
@@ -642,18 +654,6 @@ il quantitativo delle materie prime e il loro rendimento medio presunto, oppure 
 3 L’acquavite ottenuta nelle distillerie domestiche o per conto di com-
 
 mittenti è assoggettata all’imposta per la quantità venduta o consegnata a terzi. L’imposizione può essere fatta anche in blocco.
-
-32
-
-10
-
-Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° lug. 1997 (RU 1997 379;
-FF 1996 I 329).
-
-680
-
-Legge sull’alcool
-
 Art. 2233
 3. Aliquota
 dell’imposta
@@ -670,8 +670,8 @@ cura, allo stato selvatico nel Paese.
 3 L’imposta è fissata per ettolitro alla temperatura di 20° C.
 
 Art. 23
-4. Procedura
-di tassazione
+4. Procedura di
+tassazione
 Esigibilità
 
 1 La tassazione spetta alla Regìa. La procedura sarà stabilita mediante
@@ -689,50 +689,40 @@ distillerie date in concessione.
 
 esigibile.
 Art. 23bis 34
-Va. Imposizione
+Va. Imposizione 1 All’imposta sulle acquaviti sono assoggettati:
 di prodotti
 alcoolici
+a. i prodotti a cui sono state addizionate bevande distillate;
 destinati all’uso
-come
-bevande o generi
-voluttuari.
+come bevande o
+b.35 i vini naturali di uve fresche con un tenore alcoolico superiore
+generi voluttuari.
 
-1 All’imposta sulle acquaviti sono assoggettati:
-
-a.
-
-i prodotti a cui sono state addizionate bevande distillate;
-
-b.35
-
-i vini naturali di uve fresche con un tenore alcoolico superiore
-al 18 per cento del volume, come anche i vini di frutta, di bacche o di altre materie prime, con un tenore alcoolico superiore
-al 15 per cento del volume, le specialità di vino, i vini dolci e
-le mistelle;
-
-c.
-
-i vermut e gli altri vini di uve fresche, aromatizzati con piante
-od altre sostanze.
-
-2 L’imposta è ridotta del 50 per cento per:
+al 18 per cento del volume, come anche i vini di frutta, di bac-
 
 33
 34
-35
 
 Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° lug. 1999
 (RU 1997 379 1999 1730; FF 1996 I 329).
 Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° lug. 1999 (RU 1997 379,
 1999 1730; FF 1996 I 329).
-Nuovo testo giusta il n. 1 dell'all. alla LF del 12 giu. 2009, in vigore dal 1° lug. 2010
-(RU 2010 2617; FF 2008 6385).
 
 11
 
 680
 
 Monopolio dell’alcole
+
+che o di altre materie prime, con un tenore alcoolico superiore
+al 15 per cento del volume, le specialità di vino, i vini dolci e
+le mistelle;
+c.
+
+i vermut e gli altri vini di uve fresche, aromatizzati con piante
+od altre sostanze.
+
+2 L’imposta è ridotta del 50 per cento per:
 
 a.36 i vini naturali di uve fresche con un tenore alcoolico superiore
 al 18 per cento fino ad un massimo del 22 per cento del volume, come anche i vini di frutta, di bacche o di altre materie
@@ -763,40 +753,42 @@ VI. …
 Art. 2539
 VII. Apparecchi
 per distillare
-privi di concessione
+privi di
+concessione
 
-La Regìa federale degli alcool può ordinare che gli apparecchi per
-distillare non aventi più diritto ad una concessione siano modificati in
-modo da escluderne un’utilizzazione abusiva.
-Art. 2640
-
+35
 36
 37
 38
 39
-40
 
 12
 
-Nuovo testo giusta il n. 1 dell'all. alla LF del 12 giu. 2009, in vigore dal 1° lug. 2010
+La Regìa federale degli alcool può ordinare che gli apparecchi per
+distillare non aventi più diritto ad una concessione siano modificati in
+modo da escluderne un’utilizzazione abusiva.
+
+Nuovo testo giusta il n. 1 dell’all. alla LF del 12 giu. 2009, in vigore dal 1° lug. 2010
+(RU 2010 2617; FF 2008 6385).
+Nuovo testo giusta il n. 1 dell’all. alla LF del 12 giu. 2009, in vigore dal 1° lug. 2010
 (RU 2010 2617; FF 2008 6385).
 Introdotto dal n. I della LF del 3 ott. 2003, in vigore dal 1° feb. 2004 (RU 2004 455;
 FF 2003 1950).
-Abrogato dal n. 4 dell’all. della LF del 29 apr. 1998 sull’agricoltura (RU 1998 3033;
-FF 1996 IV 1).
+Abrogato dal n. 4 dell’all. della LF del 29 apr. 1998 sull’agricoltura, con effetto dal 1°
+gen. 1999 (RU 1998 3033; FF 1996 IV 1).
 Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
 (RU 1997 379; FF 1996 I 329).
-Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329).
-
-Legge sull’alcool
 
 680
+
+L sull’alcool
+
+Art. 2640
 
 Capo terzo: Importazione, esportazione e transito
 Art. 2741
 I. Monopolio
-della
-Confederazione
+della Confederazione
 
 1 Il diritto d’importare bevande distillate con un tenore alcoolico supe-
 
@@ -806,12 +798,11 @@ riore all’80 per cento del volume spetta esclusivamente alla Confederazione.
 sorte di alcool che essa stessa non immette in commercio.
 Art. 2842
 II. Importazione
-da parte
-di privati
+da parte di
+privati
 1. Oggetto
 a. Bevande
-distillate
-destinate all’uso
+distillate destinate all’uso
 come bevande o
 generi voluttuari.
 
@@ -827,32 +818,22 @@ Art. 3044
 
 c. …
 
-Art. 3145
-d. Prodotti
-alcoolici impropri al consumo
-come bevande o
-generi voluttuari
-
+40
 41
 42
 43
 44
-45
 
-Gli alcool come pure i prodotti alcoolici impropri al consumo come
-bevande o generi voluttuari sono esenti da tasse di monopolio. Ad essi
-sono applicabili, per analogia, i disposti concernenti la licenza e le
-prescrizioni di controllo degli articoli 37 e 38.
-
+Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 379; FF
+1996 I 329).
 Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° lug. 1999
 (RU 1997 379 1999 1730; FF 1996 I 329).
 Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° lug. 1999
 (RU 1997 379 1999 1730; FF 1996 I 329).
 Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° lug. 1999
 (RU 1997 379 1999 1730; FF 1996 I 329).
-Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329).
-Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
-(RU 1997 379; FF 1996 I 329).
+Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 379; FF
+1996 I 329).
 
 13
 
@@ -860,8 +841,19 @@ Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
 
 Monopolio dell’alcole
 
+Art. 3145
+d. Prodotti
+alcoolici impropri al consumo
+come bevande o
+generi voluttuari
+
+Gli alcool come pure i prodotti alcoolici impropri al consumo come
+bevande o generi voluttuari sono esenti da tasse di monopolio. Ad essi
+sono applicabili, per analogia, i disposti concernenti la licenza e le
+prescrizioni di controllo degli articoli 37 e 38.
 Art. 32 a 3346
 Art. 34
+
 2.47 Riscossione
 delle tasse
 
@@ -892,26 +884,24 @@ Art. 36
 IV. Esportazione
 e transito
 
-1 Chiunque esporta prodotti fabbricati con bevande distillate, per le
-
-quali sono state pagate le tasse fiscali, ha diritto ad un rimborso proporzionato alla quantità adoperata. È considerata esportazione anche
-l’introduzione in un negozio in Svizzera in zona franca di tasse secondo l’articolo 17 capoverso 1bis della legge del 18 marzo 200551 sulle
-dogane.52
-2 L’aliquota del rimborso è calcolata sulla base delle tasse fiscali pre-
-
-viste nella presente legge e gravanti i prodotti esportati. Se non è possibile determinare l’importo esatto di queste tasse, il rimborso si farà
-secondo l’aliquota più bassa.
+45
 46
 47
 48
 49
 50
-51
-52
 
 14
 
-Abrogati dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329).
+1 Chiunque esporta prodotti fabbricati con bevande distillate, per le
+
+quali sono state pagate le tasse fiscali, ha diritto ad un rimborso proporzionato alla quantità adoperata. È considerata esportazione anche
+l’introduzione in un negozio in Svizzera in zona franca di tasse secon-
+
+Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
+(RU 1997 379; FF 1996 I 329).
+Abrogati dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 379; FF
+1996 I 329).
 Originario n. 4.
 Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° lug. 1999
 (RU 1997 379 1999 1730; FF 1996 I 329).
@@ -919,15 +909,17 @@ Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° lug. 1999
 (RU 1997 379 1999 1730; FF 1996 I 329).
 Nuovo testo giusta l’art. 1 della LF del 25 ott. 1949, in vigore dal 1° mar. 1950
 (RU 1950 I 72; FF 1949 I 869).
-RS 631.0
-Per. introdotto dal n. I 4 della LF del 17 dic. 2010 sull’acquisto di merci nei negozi in
-zona franca di tasse degli aeroporti, in vigore dal 1° giu. 2011 (RU 2011 1743; FF 2010
-1921).
-
-Legge sull’alcool
 
 680
 
+L sull’alcool
+
+do l’articolo 17 capoverso 1bis della legge del 18 marzo 200551 sulle
+dogane.52
+2 L’aliquota del rimborso è calcolata sulla base delle tasse fiscali pre-
+
+viste nella presente legge e gravanti i prodotti esportati. Se non è possibile determinare l’importo esatto di queste tasse, il rimborso si farà
+secondo l’aliquota più bassa.
 3 Il rimborso è eseguito alla fine dell’esercizio annuo. Nel corso di
 
 esso, la Regìa federale degli alcool può versare acconti.
@@ -939,8 +931,8 @@ a cinque chilogrammi lordi.
 qualsiasi onere fiscale previsto dalla presente legge. Per quanto concerne la garanzia delle tasse previste dalla presente legge, si applicano
 le disposizioni della legislazione doganale.53
 
-Capo quarto: Vendita da parte della Regìa federale
-degli alcool
+Capo quarto: Vendita da parte della Regìa federale degli
+alcool
 Art. 3754
 1. Condizioni
 
@@ -959,6 +951,27 @@ deve, per motivi di controllo, ottenere una licenza della Regìa federale
 degli alcool, a meno che questo alcool non sia completamente denaturato.
 4 La Regìa federale degli alcool determina la denaturazione necessaria.
 
+51
+52
+
+53
+54
+
+RS 631.0
+Per. introdotto dal n. I 4 della LF del 17 dic. 2010 sull’acquisto di merci nei negozi in
+zona franca di tasse degli aeroporti, in vigore dal 1° giu. 2011 (RU 2011 1743; FF 2010
+1921).
+Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° lug. 1999
+(RU 1997 379 1999 1730; FF 1996 I 329).
+Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
+(RU 1997 379; FF 1996 I 329). Il cpv. 2 entra in vigore il 1° lug. 1997.
+
+15
+
+680
+
+Monopolio dell’alcole
+
 Art. 3855
 II. Prezzi e
 condizioni di
@@ -971,23 +984,6 @@ possono essere incluse nel prezzo di vendita.
 2 L’onere fiscale gravante l’alcool potabile o destinato alla fabbrica-
 
 zione di generi voluttuari è pari all’imposta sulle acquaviti di specialità.
-53
-54
-55
-
-Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° lug. 1999
-(RU 1997 379 1999 1730; FF 1996 I 329).
-Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
-(RU 1997 379; FF 1996 I 329). Il cpv. 2 entra in vigore il 1° lug. 1997.
-Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
-(RU 1997 379; FF 1996 I 329).
-
-15
-
-680
-
-Monopolio dell’alcole
-
 3 La Regìa federale degli alcool sorveglia l’utilizzazione delle bevande
 
 distillate che essa vende ai titolari di licenze. Il compratore deve
@@ -1023,6 +1019,26 @@ zione.
 2 Il produttore che ottiene o fa ricavare le sue acquaviti esclusivamente
 
 con prodotti propri o con materie prime raccolte per sua cura allo stato
+55
+56
+57
+58
+
+16
+
+Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
+(RU 1997 379; FF 1996 I 329).
+Nuovo testo giusta il n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983
+(RU 1982 694; FF 1979 I 53).
+Nuovo testo giusta il n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983
+(RU 1982 694; FF 1979 I 53).
+Introdotto dal n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983 (RU 1982 694;
+FF 1979 I 53).
+
+680
+
+L sull’alcool
+
 selvatico nel Paese e non spaccia acquavite da consumare sul posto, né
 acquista per farne commercio, non deve ottenere un’autorizzazione:59
 a.
@@ -1033,30 +1049,7 @@ b.60 per altre vendite se non vende complessivamente più di
 400 litri di acquavite all’anno.
 3 Il Consiglio federale può dispensare dall’obbligo d’autorizzazione ed
 
-eccettuare da altre disposizioni del presente capo il commercio di der56
-57
-58
-59
-60
-
-16
-
-Nuovo testo giusta il n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983
-(RU 1982 694; FF 1979 I 53).
-Nuovo testo giusta il n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983
-(RU 1982 694; FF 1979 I 53).
-Introdotto dal n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983 (RU 1982 694;
-FF 1979 I 53).
-Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
-(RU 1997 379; FF 1996 I 329).
-Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
-(RU 1997 379; FF 1996 I 329).
-
-Legge sull’alcool
-
-680
-
-rate alimentari contenenti soltanto una minima quantità di bevande
+eccettuare da altre disposizioni del presente capo il commercio di derrate alimentari contenenti soltanto una minima quantità di bevande
 distillate, come pure quello di altri prodotti alcolici la cui fornitura è
 retta da disposizioni speciali.
 Art. 4061
@@ -1081,6 +1074,39 @@ persona designata responsabile è stato punito per infrazione grave o
 ripetuta alla legislazione federale sull’alcool o sulle derrate alimentari
 oppure alle prescrizioni cantonali sul commercio al minuto di bevande
 alcooliche o a prescrizioni estere analoghe.66
+
+59
+60
+61
+62
+63
+64
+65
+66
+
+Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
+(RU 1997 379; FF 1996 I 329).
+Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
+(RU 1997 379; FF 1996 I 329).
+Nuovo testo giusta il n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983
+(RU 1982 694; FF 1979 I 53).
+Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
+(RU 1997 379; FF 1996 I 329).
+Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 379; FF
+1996 I 329).
+Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
+(RU 1997 379; FF 1996 I 329).
+Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379;
+FF 1996 I 329).
+Nuovo testo giusta il n. I della LF del 18 giu. 2004, in vigore dal 1° mar. 2005
+(RU 2005 945; FF 2004 1257 1267).
+
+17
+
+680
+
+Monopolio dell’alcole
+
 5 La Regìa federale degli alcool revoca la licenza per il commercio
 
 all’ingrosso se una delle condizioni di rilascio non è più adempita.
@@ -1095,35 +1121,6 @@ tassa di 300 franchi.
 
 tura di bevande distillate, la tassa dev’essere versata per ognuno di
 essi.
-
-61
-62
-63
-64
-65
-66
-67
-
-Nuovo testo giusta il n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983
-(RU 1982 694; FF 1979 I 53).
-Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
-(RU 1997 379; FF 1996 I 329).
-Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329).
-Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
-(RU 1997 379; FF 1996 I 329).
-Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379;
-FF 1996 I 329).
-Nuovo testo giusta il n. I della LF del 18 giu. 2004, in vigore dal 1° mar. 2005
-(RU 2005 945; FF 2004 1257 1267).
-Introdotto dal n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983 (RU 1982 694;
-FF 1979 I 53).
-
-17
-
-680
-
-Monopolio dell’alcole
-
 3 In caso di notevole modificazione delle circostanze, il Consiglio
 federale può corrispondentemente aumentare o ridurre la tassa.
 
@@ -1180,8 +1177,22 @@ o organizzazione di degustazioni.
 
 a.
 
+67
+68
+
+18
+
 la mescita nelle vie e piazze accessibili a tutti in occasione di
 manifestazioni pubbliche;
+
+Introdotto dal n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983 (RU 1982 694;
+FF 1979 I 53).
+Nuovo testo giusta il n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983
+(RU 1982 694; FF 1979 I 53).
+
+680
+
+L sull’alcool
 
 b.
 
@@ -1192,29 +1203,13 @@ c.
 la consegna gratuita, a scopi pubblicitari, ad una cerchia indeterminata di persone, in occasione di fiere ed esposizioni ospitanti il commercio degli alimentari.
 
 Art. 41a69
-2. Commercio
-al minuto entro
-i confini
-cantonali
-
-68
-69
-
-18
+2. Commercio al
+minuto entro i
+confini cantonali
 
 1 Per l’esercizio del commercio al minuto entro i confini cantonali
 
 occorre una patente rilasciata dall’autorità cantonale.
-
-Nuovo testo giusta il n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983
-(RU 1982 694; FF 1979 I 53).
-Introdotto dal n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983 (RU 1982 694;
-FF 1979 I 53).
-
-680
-
-Legge sull’alcool
-
 2 Chi gestisce più punti di vendita o di fornitura deve avere una paten-
 
 te per ognuno di essi.
@@ -1236,13 +1231,38 @@ Art. 42a72
 V. Prescrizioni
 di controllo
 
+69
+70
+71
+
+72
+
 Chiunque esercita il commercio di bevande distillate deve accordare
 agli agenti di controllo competenti libero accesso ai locali di vendita e
 ai magazzini, fornir loro ogni informazione necessaria, mostrare loro
 le riserve e permettere loro di ispezionare i libri di commercio e i
 documenti giustificativi.
-Art. 42b73
 
+Introdotto dal n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983 (RU 1982 694;
+FF 1979 I 53).
+Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 379; FF
+1996 I 329).
+Abrogato dal n. I 1 della LF del 21 dic. 2007 sulla soppressione e la semplificazione
+delle procedure d’autorizzazione, con effetto dal 1° giu. 2008 (RU 2008 2265;
+FF 2007 309).
+Nuovo testo giusta il n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983
+(RU 1982 694; FF 1979 I 53).
+Introdotto dal n. I della LF del 19 dic. 1980 (RU 1982 694; FF 1979 I 53). Nuovo testo
+giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379;
+FF 1996 I 329).
+
+19
+
+680
+
+Monopolio dell’alcole
+
+Art. 42b73
 VI. Limitazione
 della pubblicità
 
@@ -1256,35 +1276,8 @@ sono vietati.74
 3 La pubblicità per le bevande distillate è vietata:
 
 a.
-70
-71
-
-72
-
-73
-74
 
 alla radio e alla televisione;
-
-Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329).
-Abrogato dal n. I 1 della LF del 21 dic. 2007 sulla soppressione e la semplificazione
-delle procedure d’autorizzazione, con effetto dal 1° giu. 2008 (RU 2008 2265;
-FF 2007 309).
-Nuovo testo giusta il n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983
-(RU 1982 694; FF 1979 I 53).
-Introdotto dal n. I della LF del 19 dic. 1980 (RU 1982 694; FF 1979 I 53). Nuovo testo
-giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379;
-FF 1996 I 329).
-Introdotto dal n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983, ad eccezione del
-cpv. 3 lett. b, c, d e g che avrà effetto dal 1° gen. 1985 (RU 1982 694; FF 1979 I 53).
-Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
-(RU 1997 379; FF 1996 I 329).
-
-19
-
-680
-
-Monopolio dell’alcole
 
 b.
 
@@ -1319,11 +1312,28 @@ de distillate, ne presuppongono l’acquisto o ne prevedono la distribuzione a t
 Art. 4375
 VII. Coordinamento
 
+73
+74
+75
+
+20
+
 La Regìa federale degli alcool promuove il coordinamento fra i Cantoni nel disciplinamento del commercio al minuto.
 
+Introdotto dal n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983, ad eccezione del
+cpv. 3 lett. b, c, d e g che avrà effetto dal 1° gen. 1985 (RU 1982 694; FF 1979 I 53).
+Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
+(RU 1997 379; FF 1996 I 329).
+Nuovo testo giusta il n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983
+(RU 1982 694; FF 1979 I 53).
+
+680
+
+L sull’alcool
+
 Capo quintoa:
-Altri provvedimenti per diminuire il consumo
-delle bevande distillate76
+Altri provvedimenti per diminuire il consumo delle
+bevande distillate76
 Art. 43a77
 1 Per diminuire il consumo di bevande distillate, la Confederazione
 
@@ -1335,22 +1345,6 @@ federale degli alcool può incaricare un organo competente di distribuire, parzi
 3 È riservata l’assegnazione di sussidi cantonali, in virtù della decima
 
 dell’alcole, per combattere l’alcolismo.
-75
-76
-77
-
-20
-
-Nuovo testo giusta il n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983
-(RU 1982 694; FF 1979 I 53).
-Introdotto dal n. I della LF del 5 ott. 1967, in vigore dal 1° gen. 1968 (RU 1968 85;
-FF 1967 I 216).
-Introdotto dal n. I della LF del 5 ott. 1967, in vigore dal 1° gen. 1968 (RU 1968 85;
-FF 1967 I 216).
-
-Legge sull’alcool
-
-680
 
 Capo sesto: Ripartizione dei proventi
 Art. 4478
@@ -1373,6 +1367,29 @@ Negli anni intermedi, ci si può fondare sui dati dell’estrapolazione
 demografica.
 4 …80
 
+76
+77
+78
+79
+80
+
+Introdotto dal n. I della LF del 5 ott. 1967, in vigore dal 1° gen. 1968 (RU 1968 85;
+FF 1967 I 216).
+Introdotto dal n. I della LF del 5 ott. 1967, in vigore dal 1° gen. 1968 (RU 1968 85;
+FF 1967 I 216).
+Nuovo testo giusta il n. I della LF del 5 ott. 1984, in vigore dal 1° gen. 1986
+(RU 1985 1965; FF 1981 III 677).
+Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
+(RU 1997 379; FF 1996 I 329).
+Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 379; FF
+1996 I 329).
+
+21
+
+680
+
+Monopolio dell’alcole
+
 Art. 4581
 2. Impiego
 
@@ -1390,41 +1407,45 @@ un rapporto sull’impiego delle quote cantonali.
 Art. 4682
 II. …
 
-78
-79
-80
-81
-82
-
-Nuovo testo giusta il n. I della LF del 5 ott. 1984, in vigore dal 1° gen. 1986
-(RU 1985 1965; FF 1981 III 677).
-Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
-(RU 1997 379; FF 1996 I 329).
-Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329).
-Nuovo testo giusta il n. I della LF del 5 ott. 1984, in vigore dal 1° gen. 1986
-(RU 1985 1965; FF 1981 III 677).
-Abrogato dal n. I 1 della LF del 21 dic. 2007 sulla soppressione e la semplificazione
-delle procedure d’autorizzazione, con effetto dal 1° giu. 2008 (RU 2008 2265;
-FF 2007 309).
-
-21
-
-680
-
-Monopolio dell’alcole
-
 Capo settimo: Ricorsi
 Art. 4783
 I. …
 
 Art. 4884
 Art. 4985
-II. Ricorso
-amministrativo
+II. Ricorso amministrativo
 
 Contro le decisioni prese dagli organi doganali in applicazione della
 presente legge è ammissibile il ricorso alla Regìa federale degli alcool.
 Art. 50 a 5186
+
+81
+82
+
+83
+84
+85
+86
+
+22
+
+Nuovo testo giusta il n. I della LF del 5 ott. 1984, in vigore dal 1° gen. 1986
+(RU 1985 1965; FF 1981 III 677).
+Abrogato dal n. I 1 della LF del 21 dic. 2007 sulla soppressione e la semplificazione
+delle procedure d’autorizzazione, con effetto dal 1° giu. 2008 (RU 2008 2265;
+FF 2007 309).
+Abrogato dal n. 63 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+Abrogato dal n. II 4 della LF del 24 giu. 1977, con effetto dal 1° mag. 1978 (9a revisione
+dell’AVS) (RU 1978 391; FF 1976 III 1).
+Nuovo testo giusta il n. 63 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+Abrogati dal n. II 4 della LF del 24 giu. 1977, con effetto dal 1° mag. 1978 (9a revisione
+dell’AVS) (RU 1978 391; FF 1976 III 1).
+
+680
+
+L sull’alcool
 
 Capo ottavo:87 Disposizioni penali88
 Art. 5289
@@ -1457,39 +1478,6 @@ viola in altro modo le prerogative della Confederazione
 è punito, in quanto non si applichi l’articolo 14 della legge federale del
 22 marzo 197490 sul diritto penale amministrativo, con la detenzione
 fino a sei mesi o con una multa fino a 20 000 franchi o fino al quintuplo della perdita fiscale subita, se tale quintuplo supera 20 000 franchi.
-83
-84
-85
-86
-87
-
-88
-89
-90
-
-22
-
-Abrogato dal n. 63 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-Abrogato dal n. II 4 della LF del 24 giu. 1977 (9a revisione dell’AVS) (RU 1978 391;
-FF 1976 III 1).
-Nuovo testo giusta il n. 63 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-Abrogati dal n. II 4 della LF del 24 giu. 1977 (9a revisione dell’AVS) (RU 1978 391;
-FF 1976 III 1).
-A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
-la chiave di conversione dell’art. 333 cpv. 2–6 del Codice penale (RS 311.0), nel testo
-della LF del 13. dic. 2002 (RU 2006 3459).
-Nuovo testo giusta il n. 11 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857;
-FF 1971 I 727).
-Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
-(RU 1997 379; FF 1996 I 329).
-RS 313.0
-
-680
-
-Legge sull’alcool
-
 2 Se l’infrazione è commessa per mestiere o per abitudine, il massimo
 
 della multa è aumentato della metà. Con la multa, può essere cumulata
@@ -1501,6 +1489,13 @@ supera i 10 000 franchi.
 Art. 5391
 2. Messa in
 pericolo
+
+87
+
+88
+89
+90
+91
 
 Chiunque, intenzionalmente o per negligenza,
 a.
@@ -1518,11 +1513,28 @@ c.
 compromette altrimenti le prerogative della Confederazione è
 punito con la multa fino a 10 000 franchi.
 
+A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
+la chiave di conversione dell’art. 333 cpv. 2–6 del Codice penale (RS 311.0), nel testo
+della LF del 13. dic. 2002 (RU 2006 3459).
+Nuovo testo giusta il n. 11 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857;
+FF 1971 I 727).
+Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
+(RU 1997 379; FF 1996 I 329).
+RS 313.0
+Nuovo testo giusta il n. 11 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857;
+FF 1971 I 727).
+
+23
+
+680
+
+Monopolio dell’alcole
+
 Art. 5492
-II. Sottrazione
-e messa
-in pericolo
-delle tasse
+II. Sottrazione e
+messa in
+pericolo delle
+tasse
 
 1 Chiunque, intenzionalmente o per negligenza, sottrae una tassa pre-
 
@@ -1539,30 +1551,6 @@ altro profitto fiscale indebito, segnatamente mediante registrazioni
 inesatte, omettendo le registrazioni o le notificazioni prescritte o
 mediante false informazioni è punito con la multa fino al triplo della
 tassa compromessa.95
-
-91
-92
-93
-94
-95
-
-Nuovo testo giusta il n. 11 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857;
-FF 1971 I 727).
-Nuovo testo giusta il n. 11 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857;
-FF 1971 I 727).
-Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
-(RU 1997 379; FF 1996 I 329).
-Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379;
-FF 1996 I 329).
-Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
-(RU 1997 379; FF 1996 I 329).
-
-23
-
-680
-
-Monopolio dell’alcole
-
 3 I capoversi 1 e 2 si applicano soltanto in quanto non s’applichi l’arti-
 
 colo 14 della legge federale del 22 marzo 197496 sul diritto penale
@@ -1579,15 +1567,48 @@ cui sa o deve presumere
 a.99 che sono state illecitamente fabbricate, rettificate o importate,
 o
 b.100 che la tassa dovuta è stata sottratta,
+
+92
+
+Nuovo testo giusta il n. 11 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857;
+FF 1971 I 727).
+93
+Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
+(RU 1997 379; FF 1996 I 329).
+94
+Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379;
+FF 1996 I 329).
+95
+Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
+(RU 1997 379; FF 1996 I 329).
+96
+RS 313.0
+97
+Abrogato dal n. 13 dell’all. alla L del 5 ott. 1990 sui sussidi, con effetto dal 1° apr. 1991
+(RU 1991 857; FF 1987 I 297).
+98
+Nuovo testo giusta il n. 11 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857;
+FF 1971 I 727).
+99
+Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
+(RU 1997 379; FF 1996 I 329).
+100 Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
+(RU 1997 379; FF 1996 I 329).
+
+24
+
+680
+
+L sull’alcool
+
 è punito con la pena applicabile all’autore.
 Art. 57101
-
 V. Inosservanza 1 Chiunque, intenzionalmente o per negligenza,
 delle prescrizioni
-concernenti
+concernenti il
 a.102 senza la necessaria autorizzazione federale o in qualsiasi altro
-il commercio
-modo contrario alle prescrizioni, esercita il commercio all’ine la pubblicità
+commercio e la
+modo contrario alle prescrizioni, esercita il commercio all’inpubblicità
 
 grosso di bevande distillate;
 b.
@@ -1601,34 +1622,8 @@ carico del contravventore.
 
 a.
 
-96
-97
-
 contravviene alle prescrizioni concernenti la limitazione della
 pubblicità;
-
-RS 313.0
-Abrogato dal n. 13 dell’all. alla L del 5 ott. 1990 sui sussidi (RU 1991 857;
-FF 1987 I 297).
-98
-Nuovo testo giusta il n. 11 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857;
-FF 1971 I 727).
-99
-Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
-(RU 1997 379; FF 1996 I 329).
-100 Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
-(RU 1997 379; FF 1996 I 329).
-101 Nuovo testo giusta il n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983
-(RU 1982 694; FF 1979 I 53).
-102 Nuovo testo giusta il n. I 1 della LF del 21 dic. 2007 sulla soppressione e la
-semplificazione delle procedure d’autorizzazione, in vigore dal 1° giu. 2008
-(RU 2008 2265; FF 2007 309).
-
-24
-
-680
-
-Legge sull’alcool
 
 b.
 
@@ -1655,6 +1650,24 @@ al contravventore.
 2 È riservato il rinvio a giudizio in virtù degli articoli 285 o 286 del
 
 Codice penale svizzero104.
+
+101
+
+Nuovo testo giusta il n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983
+(RU 1982 694; FF 1979 I 53).
+102 Nuovo testo giusta il n. I 1 della LF del 21 dic. 2007 sulla soppressione e la
+semplificazione delle procedure d’autorizzazione, in vigore dal 1° giu. 2008
+(RU 2008 2265; FF 2007 309).
+103 Nuovo testo giusta il n. 11 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857;
+FF 1971 I 727).
+104 RS 311.0
+
+25
+
+680
+
+Monopolio dell’alcole
+
 Art. 59105
 B. Rapporto con
 la legge federale
@@ -1675,39 +1688,14 @@ Art. 60108
 II. Prescrizione
 della azione
 penale
-103
-104
-105
-106
-107
-108
-109
 
 La prescrizione dell’azione penale conformemente all’articolo 11
 capoverso 2 della legge federale del 22 marzo 1974109 sul diritto
-
-Nuovo testo giusta il n. 11 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857;
-FF 1971 I 727).
-RS 311.0
-Nuovo testo giusta il n. 11 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857;
-FF 1971 I 727).
-RS 313.0
-Nuovo testo giusta il n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983
-(RU 1982 694; FF 1979 I 53).
-Nuovo testo giusta il n 11 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857;
-FF 1971 I 727).
-RS 313.0
-
-25
-
-680
-
-Monopolio dell’alcole
-
 penale amministrativo è parimente applicabile alle infrazioni previste
 negli articoli 52, 53, 55 e 56.
 Art. 61110
 Art. 62111
+
 C. Perdita
 fiscale; esclusione dal diritto
 ai contributi
@@ -1725,6 +1713,38 @@ stima.113
 3 Chiunque ha ottenuto o tentato di ottenere indebitamente, per sé o
 
 per altri, un contributo (sussidio) previsto nella legislazione sull’alcool
+105
+106
+107
+108
+109
+110
+111
+112
+113
+
+26
+
+Nuovo testo giusta il n. 11 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857;
+FF 1971 I 727).
+RS 313.0
+Nuovo testo giusta il n. I della LF del 19 dic. 1980, in vigore dal 1° gen. 1983
+(RU 1982 694; FF 1979 I 53).
+Nuovo testo giusta il n 11 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857;
+FF 1971 I 727).
+RS 313.0
+Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 379; FF
+1996 I 329).
+Nuovo testo giusta il n 11 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857;
+FF 1971 I 727).
+RS 313.0
+Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
+(RU 1997 379; FF 1996 I 329).
+
+680
+
+L sull’alcool
+
 oppure qualsiasi altro vantaggio può, così come l’azienda che rappresenta, essere privato del diritto ai contributi per una durata massima di
 tre anni.114
 Art. 63115
@@ -1735,32 +1755,6 @@ danno patrimoniale con un’infrazione, pur senza essersi sottratto al
 pagamento di una tassa dovuta, né aver causato una perdita fiscale, né
 ottenuto un contributo indebito. L’ammontare del risarcimento è stabilito dalla Regìa.
 Art. 64116
-
-110
-111
-112
-113
-114
-115
-116
-
-26
-
-Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329).
-Nuovo testo giusta il n 11 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857;
-FF 1971 I 727).
-RS 313.0
-Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
-(RU 1997 379; FF 1996 I 329).
-Nuovo testo giusta il n. 13 dell’all. della L del 5 ott. 1990 sui sussidi, in vigore dal
-1° apr. 1991 (RU 1991 857; FF 1987 I 297).
-Nuovo testo giusta il n 11 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857;
-FF 1971 I 727).
-Abrogato dal n. 11 dell’all. al DPA (RU 1974 1857; FF 1971 I 727).
-
-Legge sull’alcool
-
-680
 
 Capo nono: Esazione
 Art. 65
@@ -1787,12 +1781,35 @@ pronunciato.
 
 autorità amministrative accertanti dei crediti sono equiparati alle
 sentenze esecutive giudiziarie, nel senso dell’articolo 80 della legge
-federale dell’11 aprile 1889118 sulla esecuzione e sul fallimento.
+federale dell’11 aprile 1889118 sulla esecuzione e sul fallimento (LEF).
+
+114
+115
+116
+117
+118
+
+Nuovo testo giusta il n. 13 dell’all. della L del 5 ott. 1990 sui sussidi, in vigore dal
+1° apr. 1991 (RU 1991 857; FF 1987 I 297).
+Nuovo testo giusta il n 11 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857;
+FF 1971 I 727).
+Abrogato dal n. 11 dell’all. al DPA, con effetto dal 1° gen. 1975 (RU 1974 1857; FF 1971
+I 727).
+Abrogato dal n. 11 dell’all. al DPA, con effetto dal 1° gen. 1975 (RU 1974 1857; FF 1971
+I 727).
+RS 281.1
+
+27
+
+680
+
+Monopolio dell’alcole
+
 3 …119
 
 Art. 67
-III. Misure
-di garanzia
+III. Misure di
+garanzia
 
 1 Quando un credito sembri compromesso dal contegno del contri-
 
@@ -1807,36 +1824,14 @@ delle garanzie.
 3 L’ordine di prestare garanzia è notificato alla persona interessata con
 
 lettera raccomandata; …121
-117
-118
-119
-120
-
-Abrogato dal n. 11 dell’all. al DPA (RU 1974 1857; FF 1971 I 727).
-RS 281.1
-Abrogato dal n. 11 dell’all. al DPA (RU 1974 1857; FF 1971 I 727).
-[CS 6 475; RU 1956 639, 1959 1400 art. 11 n. III, 1973 644, 1974 1857 all. n. 7, 1980
-1793 n. I 1, 1992 1670 n. III, 1994 1634 n. I 3, 1995 1816, 1996 3371 all. 2 n. 2, 1997
-2465 all. n. 13, 2000 1300 art. 92 1891 n. VI 6, 2002 248 n. I 1 art. 41, 2004 4763 all.
-n. II 1, 2006 2197 all. n. 50. RU 2007 1411 art. 131 cpv. 1]. Vedi ora la L del 18 mar.
-2005 sulle dogane (RS 631.0).
-121 Frase abrogata dal n. II cpv. 1 n. 8 della LF del 20 dic. 1968 che modifica quella sull’OG
-(RU 1969 755; FF 1965 II 901).
-
-27
-
-680
-
-Monopolio dell’alcole
-
 4 L’ordine
 
 della Regìa federale degli alcool di prestare garanzia è
 immediatamente esecutorio ed è equiparato a una sentenza giudiziaria
 nel senso dell’articolo 80 e a una causa di sequestro nel senso
-dell’articolo 271 della legge federale dell’11 aprile 1889122
-sull’esecuzione e sul fallimento. L’azione per la rievocazione del
-sequestro, contemplata nell’articolo 279 della detta legge, non è ammessa.
+dell’articolo 271 della LEF122 sull’esecuzione e sul fallimento.
+L’azione per la rievocazione del sequestro, contemplata nell’articolo
+279 della detta legge, non è ammessa.
 Art. 68123
 
 IV. …
@@ -1845,8 +1840,8 @@ Art. 69
 V. Restituzione,
 riscossione
 posticipata;
-proroga
-e condono
+proroga e
+condono
 
 1 Chiunque ha pagato per errore o in via d’esecuzione delle tasse non
 
@@ -1857,6 +1852,32 @@ il termine di un anno a contare dal pagamento.
 insufficientemente, la Regìa federale degli alcool può rivendicarne
 l’intero ammontare o la differenza dal contribuente entro il termine di
 un anno dal giorno in cui si è verificato l’obbligo del pagamento o in
+119
+120
+
+121
+122
+123
+
+28
+
+Abrogato dal n. 11 dell’all. al DPA, con effetto dal 1° gen. 1975 (RU 1974 1857; FF 1971
+I 727).
+[CS 6 475; RU 1956 639, 1959 1400 art. 11 n. III, 1973 644, 1974 1857 all. n. 7, 1980
+1793 n. I 1, 1992 1670 n. III, 1994 1634 n. I 3, 1995 1816, 1996 3371 all. 2 n. 2, 1997
+2465 all. n. 13, 2000 1300 art. 92 1891 n. VI 6, 2002 248 n. I 1 art. 41, 2004 4763 all.
+n. II 1, 2006 2197 all. n. 50. RU 2007 1411 art. 131 cpv. 1]. Vedi ora la L del 18 mar.
+2005 sulle dogane (RS 631.0).
+Frase abrogata dal n. II cpv. 1 n. 8 della LF del 20 dic. 1968 che modifica quella sull’OG,
+con effetto dal 1° ott. 1969 (RU 1969 755; FF 1965 II 901).
+RS 281.1
+Abrogato dal n. 11 dell’all. al DPA, con effetto dal 1° gen. 1975 (RU 1974 1857; FF 1971
+I 727).
+
+680
+
+L sull’alcool
+
 cui è stata determinata la tassa. La Regìa federale degli alcool può
 rivendicare, entro il termine di un anno, anche le somme rimborsate in
 più.
@@ -1877,23 +1898,6 @@ questi prova che la merce gravata è andata perduta.124
 6 La tassa è condonata o rimborsata al contribuente se la merce viene
 
 distrutta sotto il controllo della Regìa federale degli alcool, entro cinque anni a partire dal momento in cui è sorto l’onere fiscale.125
-
-122
-123
-124
-
-RS 281.1
-Abrogato dal n. 11 dell’all. al DPA (RU 1974 1857; FF 1971 I 727).
-Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379;
-FF 1996 I 329).
-125 Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379;
-FF 1996 I 329).
-
-28
-
-Legge sull’alcool
-
-680
 
 Capo decimo: Organizzazione
 Art. 70
@@ -1919,10 +1923,26 @@ legge.
 Art. 71
 2. Regìa federale 1 La gestione degli affari attinenti all’esecuzione della legislazione
 degli alcool degli
-sull’alcool è affidata alla Regìa federale degli alcool . Questa ha la
-alcool
+sull’alcool è affidata alla Regìa federale degli alcool. Questa ha la peralcool
 
-personalità giuridica.
+sonalità giuridica.
+
+124
+
+Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379;
+FF 1996 I 329).
+125 Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379;
+FF 1996 I 329).
+126 Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
+(RU 1997 379; FF 1996 I 329).
+127 Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
+(RU 1997 379; FF 1996 I 329).
+
+29
+
+680
+
+Monopolio dell’alcole
 
 1bis La gestione degli affari attinenti alla valorizzazione analcolica delle materie prime distillabili è affidata all’Ufficio federale dell’agricoltura.128
 2 I funzionari e gli impiegati della Regìa federale degli alcool sono
@@ -1938,37 +1958,6 @@ le, cantonale e comunale, eccetto che si tratti d’imposta su beni immobili non
 6 La Regìa federale degli alcool istituisce degli uffici locali di vigilan-
 
 za che controllano le distillerie sottoposte a concessione e sorvegliano
-126
-127
-128
-129
-
-130
-131
-132
-
-Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
-(RU 1997 379; FF 1996 I 329).
-Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
-(RU 1997 379; FF 1996 I 329).
-Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379;
-FF 1996 I 329).
-[CS 1 453; RU 1958 1489 art. 27 lett. c, 1997 2465 all. n. 4, 2000 411 n. II 1853, 2001
-2197 art. 2 3292 art. 2. RU 2008 3437 n. I 1]. Vedi ora la L del 24 mar. 2000 sul personale
-federale (RS 172.220.1).
-Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
-(RU 1997 379; FF 1996 I 329).
-Nuovo testo giusta il n. II 8 dell’all. alla L sul Parlamento del 13 dic. 2002, in vigore dal
-1° dic. 2003 (RU 2003 3543; FF 2001 3097 4867).
-Abrogato dal n. III cpv. 2 lett. a della LF del 21 dic. 1966 che modifica quella sul servizio
-delle poste (RU 1967 1527; FF 1966 I 811).
-
-29
-
-680
-
-Monopolio dell’alcole
-
 le distillerie domestiche, prendono consegna o coadiuvano alla consegna delle bevande distillate, determinano e riscuotono le imposte sulle
 specialità. Il Consiglio federale delimita le competenze e la responsabilità di questi uffici e fissa l’indennità alla quale hanno diritto per
 l’esercizio delle loro funzioni. Queste spese sono a carico della Regìa.
@@ -1981,9 +1970,42 @@ Art. 73
 4. Coadiuvazione di altre
 autorità
 
+128
+129
+
+130
+131
+132
+133
+134
+
+30
+
 1 Il Consiglio federale può delegare l’esercizio di certe funzioni ad
 
-altri servizi dell’Amministrazione federale, nonché alle autorità cantonali e comunali. Esso stabilisce il contributo alle spese che deve essere
+altri servizi dell’Amministrazione federale, nonché alle autorità canto-
+
+Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379;
+FF 1996 I 329).
+[CS 1 453; RU 1958 1489 art. 27 lett. c, 1997 2465 all. n. 4, 2000 411 n. II 1853, 2001
+2197 art. 2 3292 art. 2. RU 2008 3437 n. I 1]. Vedi ora la L del 24 mar. 2000 sul personale
+federale (RS 172.220.1).
+Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997
+(RU 1997 379; FF 1996 I 329).
+Nuovo testo giusta il n. II 8 dell’all. alla L sul Parlamento del 13 dic. 2002, in vigore dal
+1° dic. 2003 (RU 2003 3543; FF 2001 3097 4867).
+Abrogato dal n. III cpv. 2 lett. a della LF del 21 dic. 1966 che modifica quella sul servizio
+delle poste, con effetto dal 1° nov. 1967 (RU 1967 1527; FF 1966 I 811).
+Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 379; FF
+1996 I 329).
+Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 379; FF
+1996 I 329).
+
+680
+
+L sull’alcool
+
+nali e comunali. Esso stabilisce il contributo alle spese che deve essere
 versato dalla Regìa federale degli alcool. … 135. 136
 2 Inoltre, gli uffici della Confederazione, dei Cantoni, dei distretti o
 
@@ -1995,29 +2017,9 @@ Art. 75
 III. Segreto
 d’ufficio
 
-133
-134
-135
-
 I funzionari e impiegati federali nonché tutte le altre persone incaricate
 dell’esecuzione della presente legge, devono, di fronte ai terzi, mantenere il segreto sugli accertamenti che fanno nell’esercizio delle loro
 funzioni.
-
-Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329).
-Abrogato dal n. I della LF del 4 ott. 1996 (RU 1997 379; FF 1996 I 329).
-Per. abrogato dal n. II 13 della LF del 6 ott. 2006 (Nuova impostazione della perequazione
-finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal
-1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-136 Nuovo testo giusta il n. I della LF del 19 dic. 1969, in vigore dal 1° apr. 1970
-(RU 1970 529; FF 1969 I 711).
-137 Abrogato dal n. II 4 della LF del 24 giu. 1977 (9a revisione dell’AVS) (RU 1978 391;
-FF 1976 III 1).
-
-30
-
-Legge sull’alcool
-
-680
 
 Capo undicesimo: Disposizioni transitorie e finali
 Art. 76
@@ -2039,7 +2041,34 @@ stessa. …140
 4 Al momento dell’entrata in vigore della presente legge, le riserve
 
 disponibili della Regìa, il cui ammontare sarà fissato mediante decreto
-federale, dovranno essere ripartite fra i Cantoni in conformità dell’articolo 22 della legge federale del 29 giugno 1900141 sulle bevande spiritose. La somma restante servirà come fondo d’esercizio della Regìa.
+federale, dovranno essere ripartite fra i Cantoni in conformità dell’arti-
+
+135
+
+136
+137
+138
+139
+140
+
+Per. abrogato dal n. II 13 della LF del 6 ott. 2006 (Nuova impostazione della perequazione
+finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal
+1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+Nuovo testo giusta il n. I della LF del 19 dic. 1969, in vigore dal 1° apr. 1970
+(RU 1970 529; FF 1969 I 711).
+Abrogato dal n. II 4 della LF del 24 giu. 1977, con effetto dal 1° mag. 1978 (9a revisione
+dell’AVS) (RU 1978 391; FF 1976 III 1).
+Disp. trans. priva d’oggetto.
+[RU 10 60. RU 18 291 art. 31]
+Disp. trans. priva d’oggetto.
+
+31
+
+680
+
+Monopolio dell’alcole
+
+colo 22 della legge federale del 29 giugno 1900141 sulle bevande spiritose. La somma restante servirà come fondo d’esercizio della Regìa.
 Art. 76a142
 Ia. Disposizioni
 transitorie della
@@ -2054,45 +2083,163 @@ fissare per l’acquavite di frutta a granelli un’aliquota d’imposta superio
 
 alle bevande distillate indigene ed estere, il Consiglio federale può fissare per l’alcool venduto dalla Regìa federale degli alcool e destinato
 all’uso come bevanda o alla fabbricazione di generi voluttuari, un’aliquota d’imposta superiore a quella per l’acquavite di specialità.
-Art. 77
-II. Abrogazione
-di disposizioni
-vigenti
+Art. 76b143
+Ib. Disposizioni
+transitorie della
+modifica del
+30 settembre
+2016
+1. ...
+2. Privatizzazione del centro
+di profitto
+Alcosuisse della
+RFA
 
-A contare dall’entrata in vigore della presente legge, è abrogata la
-legge federale del 29 giugno 1900143 sulle bevande spiritose, nonché
-tutte le altre disposizioni contrarie alla presente legge.
+Art. 76c144
+1 Il Consiglio federale trasferisce in «alcosuisse SA» le parti della
 
-138
-139
-140
+RFA aggregate al centro di profitto e vende la partecipazione della
+RFA in «alcosuisse SA» al più tardi 18 mesi dopo il trasferimento.
+2 Il Consiglio federale disciplina i dettagli e adotta le decisioni neces-
+
+sarie per il trasferimento e l’alienazione, segnatamente:
+
 141
 142
 
-Disp. trans. priva d’oggetto.
-[RU 10 60. RU 18 291 art. 31]
-Disp. trans. priva d’oggetto.
+a.
+
+determina il momento del trasferimento;
+
+b.
+
+designa i fondi e i diritti reali limitati nonché le convenzioni
+obbligatorie, altri diritti, obblighi e valori che nell’ambito del
+trasferimento di cui al capoverso 1 sono apportati in «alcosuisse SA» conformemente ai principi di valutazione riconosciuti;
+
+c.
+
+decide in merito al bilancio di trasferimento di «alcosuisse
+SA»;
+
+d.
+
+approva, con l’entrata in vigore dell’articolo 76b, la chiusura
+dei conti e l’ultimo rapporto di gestione della RFA, disciplina
+il trasferimento alla Confederazione dei rimanenti diritti e
+
 [RU 18 291, 23 632. RS 680 art. 77]
 Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 379;
 FF 1996 I 329).
-143 [RU 18 291, 23 632]
+143 Entra in vigore in un secondo tempo.
+144 Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2017 (RU 2017 777;
+FF 2016 3217).
 
-31
+32
+
+680
+
+L sull’alcool
+
+obblighi e dei relativi contratti e adegua il consuntivo della
+Confederazione;
+e.
+
+può trasferire direttamente a terzi i valori patrimoniali che non
+sono trasferiti in «alcosuisse SA».
+
+3 Le disposizioni della legge del 3 ottobre 2003145 sulla fusione non si
+
+applicano al trasferimento di cui al capoverso 1. I rapporti di diritto
+privato interessati dal trasferimento non sono modificati.
+4 I negozi giuridici secondo i capoversi 1 e 2 lettera e nonché secondo
+
+l’articolo 76b capoverso 2 sono esentati da qualsiasi imposta diretta e
+indiretta della Confederazione, dei Cantoni e dei Comuni.
+5 Le iscrizioni nel registro fondiario, nel registro di commercio e in
+
+altri registri pubblici in relazione all’attuazione del progetto di riorganizzazione secondo i capoversi 1 e 2 sono esenti da imposte ed emolumenti.
+6 La RFA può costituire accantonamenti adeguati in vista delle uscite
+
+future legate alla cessazione di attività e allo smantellamento di elementi non venduti degli attivi.
+Art. 76d146
+3. Trasformazio- 1 I rapporti di lavoro di diritto pubblico del personale del centro di
+ne dei rapporti di
+profitto sono trasferiti in «alcosuisse SA» il giorno in cui l’azienda è
+lavoro di diritto
+pubblico in
+rilevata, se in tale momento non risultano disdetti. Sono trasformati in
+rapporti di
+rapporti di lavoro di diritto privato e sottostanno alle disposizioni sul
+lavoro di dritto
+privato
+personale applicabili al nuovo datore di lavoro.
+2 Durante un anno dal rilevamento dell’azienda il diritto al salario
+
+precedente è garantito. Il nuovo datore di lavoro può risolvere i nuovi
+contratti di lavoro al più presto dopo un anno.
+3 Gli anni di servizio prestati ininterrottamente presso la RFA e le
+
+unità amministrative secondo l’articolo 2 capoverso 1 lettera a della
+legge del 24 marzo 2000147 sul personale federale prima del trasferimento del rapporto di lavoro sono computati.
+4 Gli altri rapporti di lavoro di diritto pubblico non risolti al momento
+
+dell’estinzione della personalità giuridica della RFA sono trasferiti
+all’unità amministrativa della Confederazione che li rileva.
+5 Gli impiegati il cui rapporto di lavoro è trasferito secondo i capo-
+
+versi 1 e 4 non hanno diritto al mantenimento della funzione attuale e
+della classificazione organizzativa. Il loro nuovo contratto di lavoro
+non può prevedere un periodo di prova.
+145
+146
+
+RS 221.301
+Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2017 (RU 2017 777;
+FF 2016 3217).
+147 RS 172.220.1
+
+33
 
 680
 
 Monopolio dell’alcole
 
+Art. 76e148
+4. Beneficiari di
+rendite del
+centro di profitto
+Alcosuisse della
+RFA
+
+Il Consiglio federale ha la facoltà di finanziare mediante il patrimonio
+della RFA gli obblighi del datore di lavoro nei confronti dei beneficiari di rendite del centro di profitto che hanno diritto a prestazioni
+della cassa di previdenza della Confederazione, se l’istituto di previdenza di «alcosuisse SA» non riprende i beneficiari di rendite o se la
+loro permanenza nella cassa di previdenza della Confederazione è
+nell’interesse finanziario della Confederazione.
+Art. 77
+
+II. Abrogazione
+di disposizioni
+vigenti
+
+A contare dall’entrata in vigore della presente legge, è abrogata la
+legge federale del 29 giugno 1900149 sulle bevande spiritose, nonché
+tutte le altre disposizioni contrarie alla presente legge.
 Art. 78
+
 III. Entrata in
 vigore ed esecuzione della legge
 
 Il Consiglio federale fissa il giorno dell’entrata in vigore della presente
 legge. Esso emana le disposizioni esecutive necessarie.
-Data dell’entrata in vigore: 1° gennaio 1933144
+Data dell’entrata in vigore: 1° gennaio 1933150
 
-144
+148
 
-32
+Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° gen. 2017 (RU 2017 777;
+FF 2016 3217).
+149 [RU 18 291, 23 632]
+150 Art. 160 del RE del 19 dic. 1932 [CS 6 892]
 
-Art. 160 del RE del 19 dic. 1932 [CS 6 892]
+34
