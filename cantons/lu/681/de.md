@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "681"
 title: "Gebührentarif und Kostenverordnung für die Staatsverwaltung"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/61349/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/61351/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11591"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 681
 Gebührentarif und Kostenverordnung
 für die Staatsverwaltung *
-vom 28. Mai 1982 (Stand 1. Juli 2014)
+vom 28. Mai 1982 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993 1 sowie § 194
@@ -112,34 +112,42 @@ bis Fr. 175.–
 2.
 Transkriptionen, Abschriften, Auszüge, nach Zeitaufwand, pro Stunde Fr. 60.– bis
 Fr. 175.–
-3.
-Herstellen einer Scannerkopie, pro Aufnahme: Fr. 2.10
 1
 
 Nr. 681
-4.
+3. *
+
+4. *
+5. *
+6. *
+
+7. *
+8. *
+9. *
 
 3
 
+Herstellen von Fotokopien und Scans
+a. * Fotokopien von Archivunterlagen, Lieferformat Papier, s/w, pro Kopie
+Fr. 2.10
+b. * Scans von Archivunterlagen, Lieferformat Datei, pro Scan Fr. 2.10
+Fotokopien aus Bibliotheksbüchern durch Benutzer, pro Kopie Fr. –.20
+a. * …
+b. * …
+Kopien bereits vorhandener digitaler Daten, Lieferformat Datei, pro Datei Fr. 1.–
+a. * …
+b. * …
 Rückvergrösserung ab Mikrofilm (Fotonegativ)
+a. * bei Herstellung durch Benutzer, pro Kopie Fr. –.60
+b. * bei Herstellung durch das Staatsarchiv: zusätzliche Gebühr nach Aufwand,
+mindestens Fr. 11.–
+Fotoaufnahmen digital, pro Aufnahme inkl. Grundbearbeitung Fr. 80.–
+Erstellen einer CD-R (DVD-R), pro CD-R 5.–
+Bearbeitungsgebühren für
 a.
-bei Herstellung durch Benutzer, pro Kopie: Fr. –.60
+Versand (per Mail oder per Post) bei Barzahlung: effektive Kosten, mindestens Fr. 5.–
 b.
-bei Herstellung durch das Staatsarchiv: Zusatzgebühr nach Aufwand, mindestens Fr. 11.–
-Fotoaufnahmen
-a.
-pro Aufnahme analog: Fr. 90.–
-b.
-pro Aufnahme digital, inkl. Grundbearbeitung: Fr. 80.–
-Farbausdruck eines Wappens: Fr. 10.–
-a.
-bei Erstellung durch Benutzer, pro Ausdruck: Fr. 2.–
-b.
-bei Erstellung durch Staatsarchiv: Zusatzgebühr nach Aufwand, mindestens
-Fr. 10.–
-
-5.
-6.
+Versand (per Mail oder Post) mit Rechnungsstellung: effektive Kosten, mindestens Fr. 25.–
 
 4…*
 § 4*
@@ -163,6 +171,14 @@ wenn sie die Sache selbst vertritt,
 b.
 wenn sie zum persönlichen Erscheinen verhalten ist.
 
+4
+
+SRL Nr. 265
+
+4
+
+Nr. 681
+
 § 4b *
 
 Entschädigung für Kosten der berufsmässigen Vertretung
@@ -176,16 +192,6 @@ Vergütung zuzusprechen ist, umfassen das Honorar und die Auslagen.
 Das Honorar entschädigt den Parteivertreter für die Verrichtungen, die unmittelbar mit
 der Vertretung oder Verbeiständung der Partei im Verfahren vor der Behörde zusammenhängen, namentlich für die Instruktion, die Eingaben an die Behörde, die Teilnahme
 an den Verhandlungen und die Abschriften von Eingaben oder Belegen für seinen eigenen Bedarf. Für die Rechnungsstellung kann keine Vergütung verlangt werden.
-4
-5
-
-SRL Nr. 265
-SRL Nr. 40
-
-4
-
-Nr. 681
-
 3
 
 Das Honorar beträgt 100 bis 10 000 Franken. Es ist nach dem Zeit- und Arbeitsaufwand, der Wichtigkeit und Schwierigkeit der Sache sowie nach dem Streitwert oder den
@@ -222,6 +228,14 @@ Schwierigkeit der Sache sowie nach dem Streitwert oder den sonstigen Interessen 
 Parteien beziehungsweise Gesuchsteller an der Beurteilung der Angelegenheit.
 1
 
+5
+
+SRL Nr. 40
+
+Nr. 681
+
+5
+
 § 5b *
 
 Inkassogebühren
@@ -236,10 +250,6 @@ Fr. 5.50
 Betreibungsspesen
 Fr. 10.–
 1
-
-Nr. 681
-
-5
 
 7 Verzicht und Erlass
 § 6
@@ -291,6 +301,21 @@ Titel 1
 §1
 §2
 §3
+§ 3 Abs. 1, 3.
+§ 3 Abs. 1, 3., a.
+§ 3 Abs. 1, 3., b.
+§ 3 Abs. 1, 4.
+§ 3 Abs. 1, 4., a.
+§ 3 Abs. 1, 4., b.
+§ 3 Abs. 1, 5.
+§ 3 Abs. 1, 5., a.
+§ 3 Abs. 1, 5., b.
+§ 3 Abs. 1, 6.
+§ 3 Abs. 1, 6., a.
+§ 3 Abs. 1, 6., b.
+§ 3 Abs. 1, 7.
+§ 3 Abs. 1, 8.
+§ 3 Abs. 1, 9.
 Titel 4
 §4
 Titel 5
@@ -311,6 +336,21 @@ Beschlussdatum
 27.11.2009
 27.11.2009
 27.11.2009
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
 07.04.2014
 07.04.2014
 02.06.1992
@@ -331,6 +371,21 @@ Inkrafttreten
 01.01.2010
 01.01.2010
 01.01.2010
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.07.2014
 01.07.2014
 01.07.1992
@@ -351,6 +406,21 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 aufgehoben
 aufgehoben
 eingefügt
@@ -371,6 +441,21 @@ G 2003 421
 G 2009 444
 G 2009 444
 G 2009 444
+G 2016-56
+G 2016-56
+G 2016-56
+G 2016-56
+G 2016-56
+G 2016-56
+G 2016-56
+G 2016-56
+G 2016-56
+G 2016-56
+G 2016-56
+G 2016-56
+G 2016-56
+G 2016-56
+G 2016-56
 G 2014 181
 G 2014 181
 G 1992 187
@@ -407,6 +492,21 @@ Beschlussdatum
 30.04.2013
 07.04.2014
 07.04.2014
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
 
 Inkrafttreten
 01.07.1982
@@ -427,6 +527,21 @@ Inkrafttreten
 01.06.2013
 01.07.2014
 01.07.2014
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Element
 Erlass
@@ -447,6 +562,21 @@ Titel 1
 § 4a Abs. 1
 Titel 4
 §4
+§ 3 Abs. 1, 3.
+§ 3 Abs. 1, 3., a.
+§ 3 Abs. 1, 3., b.
+§ 3 Abs. 1, 4.
+§ 3 Abs. 1, 4., a.
+§ 3 Abs. 1, 4., b.
+§ 3 Abs. 1, 5.
+§ 3 Abs. 1, 5., a.
+§ 3 Abs. 1, 5., b.
+§ 3 Abs. 1, 6.
+§ 3 Abs. 1, 6., a.
+§ 3 Abs. 1, 6., b.
+§ 3 Abs. 1, 7.
+§ 3 Abs. 1, 8.
+§ 3 Abs. 1, 9.
 
 Änderung
 Erstfassung
@@ -467,6 +597,21 @@ geändert
 geändert
 aufgehoben
 aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 
 Fundstelle G
 G 1982 158
@@ -487,3 +632,18 @@ G 2009 444
 G 2013 187
 G 2014 181
 G 2014 181
+G 2016-56
+G 2016-56
+G 2016-56
+G 2016-56
+G 2016-56
+G 2016-56
+G 2016-56
+G 2016-56
+G 2016-56
+G 2016-56
+G 2016-56
+G 2016-56
+G 2016-56
+G 2016-56
+G 2016-56
