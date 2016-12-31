@@ -4,23 +4,23 @@ sr: "642.124"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/717_717_717"
 title: "Verordnung des EFD vom 10. Dezember 1992 über Fälligkeit und Verzinsung der direkten Bundessteuer"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20160101-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Verordnung
+Verordnung des EFD
 über Fälligkeit und Verzinsung
-der direkten Bundessteuer
+der direkten Bundessteuer1
 
 642.124
 
-vom 10. Dezember 1992 (Stand am 1. Januar 2016)
+vom 10. Dezember 1992 (Stand am 1. Januar 2017)
 
-Das Eidgenössische Finanzdepartement,
+Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 161–164 und 168 des Bundesgesetzes
-vom 14. Dezember 19901 über die direkte Bundessteuer (DBG),
-sowie auf Artikel 1 Buchstabe c der Verordnung vom 18. Dezember 19912
+vom 14. Dezember 19902 über die direkte Bundessteuer (DBG),
+sowie auf Artikel 1 Buchstabe c der Verordnung vom 18. Dezember 19913
 über Kompetenzzuweisungen bei der direkten Bundessteuer
 an das Finanzdepartement,
 verordnet:
@@ -34,7 +34,7 @@ Fälligkeiten
 Kalenderjahres. Auf diesen Termin ist gestützt auf Artikel 162 Absatz 1 DBG eine
 definitive oder provisorische Rechnung zu erstellen. Der Kanton kann aber auf die
 Erstellung provisorischer Rechnungen mit einem unter 300 Franken liegenden
-Betrag verzichten.3
+Betrag verzichten.4
 2 Vorbehalten bleiben die besonderen Fälligkeitstermine nach Artikel 161 Absätze 3
 
 und 4 DBG.
@@ -57,13 +57,15 @@ ratenweise im Voraus zu beziehen.
 
 AS 1993 717
 1
-SR 642.11
+Fassung gemäss Ziff. I der V des EFD vom 17. Okt. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 3683).
 2
-SR 642.118
+SR 642.11
 3
+SR 642.118
+4
 Satz eingefügt durch Ziff. I der V des EFD vom 23. März 2001, in Kraft seit 1. Jan. 2001
-(AS 2001 1057). Diese Änd. findet erstmals auf die Steuern der Steuerperiode 2001
-Anwendung (Ziff. II der genannten Änd.).
+(AS 2001 1057). Diese Änd. findet erstmals auf die Steuern der Steuerperiode 2001 Anwendung (Ziff. II der genannten Änd.).
 
 1
 
@@ -143,13 +145,13 @@ Diese Verordnung tritt am 1. Januar 1995 in Kraft und findet erstmals auf die St
 
 2
 
+Fälligkeit und Verzinsung der direkten Bundessteuer. V des EFD
+
 642.124
 
-Fälligkeit und Verzinsung der direkten Bundessteuer. V
-
-Anhang4
+Anhang5
 (Art. 3 Abs. 2, 4 Abs. 3 und 5 Abs. 2)
-Für das Kalenderjahr 2016 gelten für den Verzugszins (Art. 3 Abs. 2), den Vergütungszins (Art. 4 Abs. 3) und den Rückerstattungszins (Art. 5 Abs. 2) die Prozentsätze gemäss nachstehender Tabelle5.
+Für das Kalenderjahr 2017 gelten für den Verzugszins (Art. 3 Abs. 2), den Vergütungszins (Art. 4 Abs. 3) und den Rückerstattungszins (Art. 5 Abs. 2) die Prozentsätze gemäss nachstehender Tabelle6.
 Gültig für
 
 Verzugs- und
@@ -160,38 +162,31 @@ Vergütungszins
 für Vorauszahlungen
 (in Prozenten)
 
-2016
-20156
-20147
-20138
-20129
-201110
-201011
-200912
-200813
-200714
-200615
-200516
-200417
-200318
-200219
+2017
+20167
+20158
+20149
+201310
+201211
+201112
+201013
+200914
+200815
+200716
 
 3,0
 3,0
 3,0
 3,0
 3,0
+3,0
 3,5
 3,5
 4,0
 4,0
 3,5
-3,5
-3,5
-3,5
-4,0
-4,0
 
+0
 0,25
 0,25
 0,25
@@ -202,14 +197,9 @@ für Vorauszahlungen
 1,5
 1,5
 1,0
-1,0
-1,0
-1,0
-1,5
-1,5
 
-4
 5
+
 6
 7
 8
@@ -221,13 +211,13 @@ für Vorauszahlungen
 14
 15
 16
-17
-18
-19
 
-Eingefügt durch Ziff. I der V des EFD vom 29. Nov. 1994 (AS 1994 2786). Fassung gemäss Ziff. I der V des EFD vom 21. Aug. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2949).
+Eingefügt durch Ziff. I der V des EFD vom 29. Nov. 1994 (AS 1994 2786). Fassung
+gemäss Ziff. II der V des EFD vom 17. Okt. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 3683).
 Die Tabelle enthält pro memoria auch früher festgelegte, noch häufig zur Anwendung
 gelangende Zinssätze.
+Änderung vom 21. Aug. 2015, AS 2015 2949
 Änderung vom 19. Aug. 2014, AS 2014 2751
 Änderung vom 27. Sept. 2013, AS 2013 3507
 Änderung vom 21. Sept. 2012, AS 2012 5425
@@ -237,11 +227,6 @@ gelangende Zinssätze.
 Änderung vom 18. Nov. 2008, AS 2008 5735
 Änderung vom 17. Sept. 2007, AS 2007 4701
 Änderung vom 9. Nov. 2006, AS 2006 4661
-Änderung vom 21. Okt. 2005, AS 2005 5027
-Änderung vom 2. Nov. 2004, AS 2004 4621
-Änderung vom 19. Nov. 2003, AS 2003 4287
-Änderung vom 19. Nov. 2002, AS 2002 4055
-Änderung vom 28. Nov. 2001, AS 2001 3088
 
 3
 

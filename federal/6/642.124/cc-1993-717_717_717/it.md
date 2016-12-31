@@ -4,23 +4,23 @@ sr: "642.124"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/717_717_717"
 title: "Ordinanza del DFF del 10 dicembre 1992 sulla scadenza e gli interessi nell'imposta federale diretta"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20160101-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordinanza
+Ordinanza del DFF
 sulla scadenza e gli interessi
-nell’imposta federale diretta
+nell’imposta federale diretta1
 
 642.124
 
-del 10 dicembre 1992 (Stato 1° gennaio 2016)
+del 10 dicembre 1992 (Stato 1° gennaio 2017)
 
-Il Dipartimento delle finanze,
-visti gli articoli 161 a 164 e 168 della legge federale del 14 dicembre 19901
+Il Dipartimento delle finanze (DFF),
+visti gli articoli 161 a 164 e 168 della legge federale del 14 dicembre 19902
 sull’imposta federale diretta (LIFD);
-visto l’articolo 1 lettera c dell’ordinanza del 18 dicembre 19912
+visto l’articolo 1 lettera c dell’ordinanza del 18 dicembre 19913
 su deleghe di competenza al Dipartimento delle finanze per quanto concerne
 l’imposta federale diretta,
 ordina:
@@ -32,7 +32,7 @@ Scadenze
 1 Il termine generale di scadenza è il 1° marzo dell’anno civile successivo a quello
 
 fiscale. Per questo termine deve essere allestito un calcolo provvisorio o definitivo
-giusta l’articolo 162 capoverso 1 LIFD. Il Cantone può tuttavia rinunciare ad allestire calcoli provvisori per importi inferiori a 300 franchi.3
+giusta l’articolo 162 capoverso 1 LIFD. Il Cantone può tuttavia rinunciare ad allestire calcoli provvisori per importi inferiori a 300 franchi.4
 2 Sono salvi i termini particolari di scadenza a tenore dell’articolo 161 capoversi 3 e
 4 LIFD.
 3 L’amministrazione cantonale dell’imposta federale diretta può anticipare il termine
@@ -51,10 +51,13 @@ cantonale dell’imposta federale diretta, se ne fa domanda, a riscuotere, antic
 
 RU 1993 717
 1
-RS 642.11
+Nuovo testo giusta il n. I dell’O del DFF del 17 ott. 2016, in vigore dal 1° gen. 2017
+(RU 2016 3683).
 2
-RS 642.118
+RS 642.11
 3
+RS 642.118
+4
 Per. introdotto dal n. I dell’O del DFF del 23 mar. 2001, in vigore dal 1° gen. 2001
 (RU 2001 1057). Giusta il n. II di detta mod. si applica per la prima volta alle imposte del
 periodo fiscale 2001.
@@ -136,15 +139,15 @@ volta alle imposte dell’anno 1995.
 
 2
 
+Scadenza e interessi nell’imposta federale diretta. O del DFF
+
 642.124
 
-Scadenza e interessi nell’imposta federale diretta. O
-
-Appendice4
+Appendice5
 (art. 3 cpv. 2, 4 cpv. 3 e 5 cpv. 2)
-Per l’anno civile 2016, all’interesse di mora (art. 3 cpv. 2), all’interesse rimunerativo
+Per l’anno civile 2017, all’interesse di mora (art. 3 cpv. 2), all’interesse rimunerativo
 (art. 4 cpv. 3) e agli interessi sulle eccedenze d’imposta da restituire (art. 5 cpv. 2) si
-applicano i tassi indicati nella seguente tabella5.
+applicano i tassi indicati nella seguente tabella6.
 In vigore per
 
 Interesse di mora e sulle
@@ -155,38 +158,31 @@ Interesse rimunerativo
 sui pagamenti anticipati
 (in %)
 
-2016
-20156
-20147
-20138
-20129
-201110
-201011
-200912
-200813
-200714
-200615
-200516
-200417
-200318
-200219
+2017
+20167
+20158
+20149
+201310
+201211
+201112
+201013
+200914
+200815
+200716
 
 3,0
 3,0
 3,0
 3,0
 3,0
+3,0
 3,5
 3,5
 4,0
 4,0
 3,5
-3,5
-3,5
-3,5
-4,0
-4,0
 
+0
 0,25
 0,25
 0,25
@@ -197,13 +193,7 @@ sui pagamenti anticipati
 1,5
 1,5
 1,0
-1,0
-1,0
-1,0
-1,5
-1,5
 
-4
 5
 6
 7
@@ -216,28 +206,21 @@ sui pagamenti anticipati
 14
 15
 16
-17
-18
-19
 
 Introdotta dal n. I dell’O del DFF del 29 nov. 1994 (RU 1994 2786). Nuovo testo giusta il
-n. I dell’O del DFF del 21 ago. 2015, in vigore dal 1° gen. 2016 (RU 2015 2949).
+n. II dell’O del DFF del 17 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 3683).
 La tabella contiene ugualmente, per memoria, i tassi d’interesse fissati precedentemente
 che vengono ancora frequentemente utilizzati.
-Mod. del 19 ago. 2014 (RU 2014 2751).
-Mod. del 27 set. 2013 (RU 2013 3507).
-Mod. del 21 set. 2012 (RU 2012 5425).
-Mod. del 29 set. 2011 (RU 2011 4545).
-Mod. del 23 nov. 2010 (RU 2010 5189).
-Mod. del 22 set. 2009 (RU 2009 5397).
-Mod. del 18 nov. 2008 (RU 2008 5735).
-Mod. del 17 set. 2007 (RU 2007 4701).
-Mod. del 9 nov. 2006 (RU 2006 4661).
-Mod. del 21 ott. 2005 (RU 2005 5027).
-Mod. del 2 nov. 2004 (RU 2004 4621).
-Mod. del 19 nov. 2003 (RU 2003 4287).
-Mod. del 19 nov. 2002 (RU 2002 4055).
-Mod. del 28 nov. 2001 (RU 2001 3088).
+Modifica del 21 ago. 2015, RU 2015 2949
+Modifica del 19 ago. 2014, RU 2014 2751
+Modifica del 27 set. 2013, RU 2013 3507
+Modifica del 21 set. 2012, RU 2012 5425
+Modifica del 29 set. 2011, RU 2011 4545
+Modifica del 23 nov. 2010, RU 2010 5189
+Modifica del 22 set. 2009, RU 2009 5397
+Modifica del 18 nov. 2008, RU 2008 5735
+Modifica del 17 set. 2007, RU 2007 4701
+Modifica del 9 nov. 2006, RU 2006 4661
 
 3
 
