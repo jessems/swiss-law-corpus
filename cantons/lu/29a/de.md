@@ -3,15 +3,15 @@ jurisdiction: "LU"
 number: "29a"
 title: "Geoinformationsverordnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/54928/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/54929/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10328"
 format: "pdf"
 ---
 
 Nr. 29a
 Geoinformationsverordnung
-vom 13. Februar 2004 (Stand 1. Januar 2014)
+vom 13. Februar 2004 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 4, 7 Absatz 2, 9 Absatz 4, 10 Absatz 2, 12 Absatz 4, 16 Absatz 3, 17
@@ -478,8 +478,8 @@ Nr. 29a
 § 28
 
 Übertragung einzelner Aufgaben an eine Gemeinde
-Einzelne Aufgaben der amtlichen Vermessung werden einer Gemeinde mit öffentlich-rechtlichem Vertrag übertragen. Im Vertrag sind insbesondere die Übernahme und
-die Qualität der Daten, die Kosten und der Gebührenbezug zu regeln.
+Einzelne Aufgaben der amtlichen Vermessung werden einer Gemeinde mit öffentlichrechtlichem Vertrag übertragen. Im Vertrag sind insbesondere die Übernahme und die
+Qualität der Daten, die Kosten und der Gebührenbezug zu regeln.
 1
 
 § 29
@@ -811,7 +811,7 @@ Der Mindestbetrag pro Datenbezug in digitaler Form beträgt 50 Franken.
 
 Zuschläge für die Vermessungsaufwendungen
 Der Zuschlag für die Aufwendungen der amtlichen Vermessung gemäss § 35 Absatz 4
-beträgt pauschal 15 Prozent der Kosten für die laufende Nachführung.
+beträgt pauschal 20 Prozent der Kosten für die laufende Nachführung. *
 1
 
 2
@@ -1100,6 +1100,7 @@ Ingress
 § 41 Abs. 2, b.
 § 42
 § 43
+§ 43 Abs. 1
 § 48
 § 50
 Titel 4.4
@@ -1120,6 +1121,7 @@ Beschlussdatum
 28.11.2006
 28.09.2010
 28.09.2010
+06.12.2016
 28.09.2010
 28.09.2010
 28.09.2010
@@ -1140,6 +1142,7 @@ Inkrafttreten
 01.01.2007
 01.01.2012
 01.01.2012
+01.01.2017
 01.01.2012
 01.01.2012
 01.01.2012
@@ -1164,6 +1167,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1180,6 +1184,7 @@ G 2006 354
 G 2006 354
 G 2010 232
 G 2010 232
+G 2016-60
 G 2010 232
 G 2010 232
 G 2010 232
@@ -1213,6 +1218,7 @@ Beschlussdatum
 28.09.2010
 28.09.2010
 04.12.2012
+06.12.2016
 
 Inkrafttreten
 01.04.2004
@@ -1233,6 +1239,7 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2013
+01.01.2017
 
 Element
 Erlass
@@ -1253,6 +1260,7 @@ Titel 4.4
 § 60 Abs. 1
 § 60 Abs. 3
 Anhang 1
+§ 43 Abs. 1
 
 Änderung
 Erstfassung
@@ -1273,6 +1281,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 Inhalt geändert
+geändert
 
 Fundstelle G
 G 2004 54
@@ -1293,6 +1302,7 @@ G 2010 232
 G 2010 232
 G 2010 232
 G 2012 349
+G 2016-60
 
 Nr. 29a-A1
 
