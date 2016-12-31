@@ -4,8 +4,8 @@ sr: "0.632.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686"
 title: "Convention internationale du 14 juin 1983 sur le Système harmonisé de désignation et de codification des marchandises (avec annexe)"
 lang: "fr"
-version: "2016-01-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686/20160127/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2686_2686_2686-20160127-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2686_2686_2686-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,11 +21,11 @@ Approuvée par l’Assemblée fédérale le 10 juin 19861
 Instrument de ratification déposé par la Suisse le 22 septembre 1987
 Entrée en vigueur pour la Suisse le 1er janvier 1988
 
-(Etat le 27 janvier 2016)
+(Etat le 1er janvier 2017)
 
 Préambule
-Les Parties contractantes à la présente Convention, élaborée sous les auspices
-du Conseil de coopération douanière,
+Les Parties contractantes à la présente Convention, élaborée sous les auspices du
+Conseil de coopération douanière,
 désireuses de faciliter le commerce international,
 désireuses de faciliter la collecte, le comparaison et l’analyse des statistiques, en
 particulier celles du commerce international,
@@ -578,15 +578,47 @@ Conv. internationale
 
 0.632.11
 
-Annexe
+Annexe6
 
-Nomenclature du Système harmonisé6
+Nomenclature du Système harmonisé
+Les modifications de l’annexe ont été notifiées de la manière suivante par le secrétaire général de l’Organisation mondiale des douanes (OMD) à Bruxelles:
+19 juillet 1989
+
+Entrée en vigueur le 1er janvier 1992
+
+15 juillet 1993
+
+Entrée en vigueur le 1er janvier 1996
+
+1er juillet 1999
+
+Entrée en vigueur le 1er janvier 2002
+
+12 juillet 2004
+
+Entrée en vigueur le 1er janvier 2007
+
+8 juillet 2009
+
+Entrée en vigueur le 1er janvier 2012
+
+3 juillet 2014
+
+Entrée en vigueur le 1er janvier 2017
+
+22 juin 2015
+
+Entrée en vigueur le 1er janvier 2018 (les Parties contractantes
+sont invitées à mettre en œuvre les modifications au 1er janvier
+2017)
 
 6
 
-La Nomenclature du Système harmonisé se trouve au RS 632.10 annexe (non publié).
-Des tirés à part peuvent être obtenus auprès de l’Administration fédérale des douanes
-3003 Berne.
+Cette annexe n’est pas publiée au RO (RO 2016 3861). Elle est reprise dans l’annexe
+«Tarif des douanes suisses» à la L du 9 oct. 1986 sur le tarif des douanes (RS 632.10), qui
+est publiée sur Internet à l’adresse www.ezv.admin.ch. Elle est également insérée dans le
+tarif des douanes, publié en vertu de l’art. 15, al. 2, de la L du 9 oct. 1986 sur le tarif des
+douanes et qui peut être consulté sur Internet à l’adresse www.tares.ch.
 
 11
 
