@@ -4,8 +4,8 @@ sr: "0.946.292.941"
 eli: "https://fedlex.data.admin.ch/eli/cc/1954/521_537_421"
 title: "Handelsabkommen vom 30. März 1954 zwischen der Schweizerischen Eidgenossenschaft und der Republik Kuba"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/521_537_421/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1954-521_537_421-20140101-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/521_537_421/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1954-521_537_421-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ und der Republik Kuba
 Abgeschlossen am 30. März 1954
 Inkrafttreten am 14. April 1954
 
-(Stand am 1. Januar 2014)
+(Stand am 1. Januar 2017)
 
 Die Regierung der Schweizerischen Eidgenossenschaft
 und
@@ -49,8 +49,7 @@ andern Vertragsland haben.
 
 AS 1954 521
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung.
+Übersetzung des französischen Originaltexts.
 
 1
 
@@ -76,8 +75,8 @@ IV.
 
 c.
 
-Verzugszölle, Begünstigungen, besondere Vorteile usw., welche die Republik Kuba ausschliesslich den Vereinigten Staaten von Nordamerika auf
-allen Gebieten des vorliegenden Abkommens gewährt.
+Verzugszölle, Begünstigungen, besondere Vorteile usw., welche die Republik Kuba ausschliesslich den Vereinigten Staaten von Nordamerika auf allen
+Gebieten des vorliegenden Abkommens gewährt.
 
 Art. IV
 Die Bestimmungen dieses Abkommens sind auch auf das Fürstentum Liechtenstein
@@ -113,28 +112,26 @@ seine Gültigkeit bis zum 31. Dezember 19563, sofern es nach den Bestimmungen de
 Paragraphen 3 dieses Artikels nicht vor diesem Datum aufgehoben wird.
 2. Das vorliegende Abkommen wird gemäss den verfassungsmässigen Gesetzen der
 hohen vertragschliessenden Parteien ratifiziert; die entsprechenden Urkunden werden in Havanna ausgetauscht.
-3. Einzig die Tatsache, dass eine der hohen vertragschliessenden Parteien die Klauseln dieses Abkommens nicht einhält, gestattet der anderen unter Voranzeige von 90
-Tagen die Auflösung zu verlangen.
+3. Einzig die Tatsache, dass eine der hohen vertragschliessenden Parteien die Klauseln dieses Abkommens nicht einhält, gestattet der anderen unter Voranzeige von
+90 Tagen die Auflösung zu verlangen.
 In Würdigung des Vorstehenden haben die Unterzeichneten mit der Ermächtigung
 ihrer Regierungen das vorliegende Abkommen gezeichnet und gesiegelt.
 Ausgefertigt in Havanna am 30. März 1954 in 4 Exemplaren, wovon zwei in französischer und zwei in spanischer Sprache. Beide Texte gelten als Originale.
 
-Für die Regierung der
-Schweizerischen Eidgenossenschaft:
-
 Für die Regierung
-der
-Republik Kuba
+der Schweizerischen Eidgenossenschaft:
+
+Für die
+Regierung der Republik Kuba:
 
 Ernest Schlatter
 
-Miguel Angel
-Campa
+Miguel Angel Campa
 
 3
 
-Letzte Verlängerung – bis zum 31. Dez. 2016 – durch Notenaustausch vom
-17. Nov. 2011, 30. Dez. 2013 und 14. April 2014 (AS 2014 4069).
+Letzte Verlängerung – bis zum 31. Dez. 2019 – durch Notenaustausch vom 15.
+Aug./12.Sept. 2016 (AS 2016 3871).
 
 3
 

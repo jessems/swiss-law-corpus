@@ -4,8 +4,8 @@ sr: "0.946.292.941"
 eli: "https://fedlex.data.admin.ch/eli/cc/1954/521_537_421"
 title: "Accordo commerciale del 30 marzo 1954 tra la Confederazione Svizzera e la Repubblica di Cuba"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/521_537_421/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1954-521_537_421-20140101-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/521_537_421/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1954-521_537_421-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,12 +14,12 @@ Traduzione1
 0.946.292.941
 
 Accordo commerciale
-fra la Confederazione Svizzera e la
-Repubblica di Cuba
+fra la Confederazione Svizzera
+e la Repubblica di Cuba
 Concluso il 30 marzo 1954
 Entrata in vigore il 14 aprile 1954
 
-(Stato 1° gennaio 2014)
+(Stato 1° gennaio 2017)
 
 Il Governo della Confederazione Svizzera
 e il Governo della Repubblica di Cuba,
@@ -52,7 +52,7 @@ Dal testo originale francese.
 
 0.946.292.941
 
-Commercio
+Commercio con l’estero
 
 Art. III
 Nonostante le disposizioni degli articoli I e II del presente Accordo, il trattamento
@@ -80,8 +80,8 @@ doganale2.
 Art. V
 Per quanto concerne le tasse o i diritti, i regolamenti e le modalità applicabili al
 transito, ciascuna delle Alte Parti Contraenti concederà nel traffico delle merci in transito provenienti dell’altra Alta Parte Contraente o destinate a essa un trattamento non
-meno favorevole di quello che è concesso nel traffico di merci in transito
-provenienti da un terzo Stato o destinate a esso.
+meno favorevole di quello che è concesso nel traffico di merci in transito provenienti
+da un terzo Stato o destinate a esso.
 Art. VI
 Per quanto la legislazione fiscale in vigore alla data della firma del presente Accordo
 non vi se opponga, ciascuna Alta Parte Contraente si impegna a non riscuotere per i
@@ -99,9 +99,9 @@ l’applicazione delle disposizioni del presente Accordo.
 
 RS 0.631.112.514
 
-0.946.292.941
-
 Acc. commerciale con Cuba
+
+0.946.292.941
 
 Art. VIII
 1. Il presente Accordo entra in vigore 15 giorni dopo la data della sua firma e rimane
@@ -129,8 +129,8 @@ Miguel Angel Campa
 
 3
 
-La validità é stata nuovamente prorogata, fino al 31 dic. 2016, mediante scambio di note del
-17 nov. 2011/30 dic. 2013/14 apr. 2014 (RU 2014 4069).
+La validità é stata nuovamente prorogata, fino al 31 dic. 2019, mediante scambio di note dei
+15 ago. e 12 set. 2016 (RU 2016 3871).
 
 3
 
@@ -138,4 +138,4 @@ La validità é stata nuovamente prorogata, fino al 31 dic. 2016, mediante scamb
 
 4
 
-Commercio
+Commercio con l’estero
