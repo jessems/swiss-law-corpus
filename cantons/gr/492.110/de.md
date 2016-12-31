@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "492.110"
 title: "Sprachenverordnung des Kantons Graubünden"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/51379/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/242200/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9749"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 492.110
 
 Sprachenverordnung des Kantons Graubünden (SpV)
-Vom 11. Dezember 2007 (Stand 1. Januar 2016)
+Vom 11. Dezember 2007 (Stand 1. Januar 2017)
 
 Gestützt auf Art. 45 der Kantonsverfassung1)
 von der Regierung erlassen am 11. Dezember 2007
@@ -33,8 +33,7 @@ Zuständigkeit und Verfahren im Bereich der Förderung der rätoromanischen
 und italienischen Sprache sowie beim Austausch zwischen den kantonalen
 Sprachgemeinschaften;
 d) * das Zusammenwirken des Kantons mit den Gemeinden, Gemeindeverbänden,
-Bezirken, Regionen sowie anderen öffentlichrechtlichen Körperschaften bei
-der Bestimmung ihrer Amts- und Schulsprachen.
+Regionen sowie anderen öffentlichrechtlichen Körperschaften bei der Bestimmung ihrer Amts- und Schulsprachen.
 Art. 2
 
 Zuständigkeit
@@ -59,7 +58,8 @@ BR 110.100
 Art. 3
 2. Departemente und Dienststellen
 1
-Die Departemente und Dienststellen verfassen amtliche Texte aus ihrem Zuständigkeitsbereich im Rahmen ihrer personellen und fachlichen Möglichkeiten in der jeweiligen Amtssprache.
+Die Departemente und Dienststellen verfassen amtliche Texte aus ihrem Zuständigkeitsbereich im Rahmen ihrer personellen und fachlichen Möglichkeiten in der
+jeweiligen Amtssprache.
 2
 Private Übersetzungsdienste dürfen nur beigezogen werden, wenn verwaltungsinterne Lösungen innert nützlicher Frist nicht vereinbart werden können.
 Art. 4
@@ -81,10 +81,11 @@ Gesetze, interkantonale Vereinbarungen und Grossratsbeschlüsse sowie Verordnung
 b)
 Erläuterungen zu den Volksabstimmungen sowie Stimm- und Wahlzettel;
 c)
-Veröffentlichungen im Kantonsamtsblatt sowie Medienmitteilungen und andere wichtige Mitteilungen des Grossen Rates, der Regierung, der Departemente
-und Dienststellen, soweit sie sich an die ganze kantonale Bevölkerung richten;
+Veröffentlichungen im Kantonsamtsblatt sowie Medienmitteilungen und
+andere wichtige Mitteilungen des Grossen Rates, der Regierung, der Departemente und Dienststellen, soweit sie sich an die ganze kantonale Bevölkerung
+richten;
 d)
-Weisungen und Rundschreiben, die sich an alle Gemeinden, andere öffent lichrechtliche Körperschaften oder Organisationen im ganzen Kanton richten;
+Weisungen und Rundschreiben, die sich an alle Gemeinden, andere öffentlichrechtliche Körperschaften oder Organisationen im ganzen Kanton richten;
 e) * Vorentwürfe zu Erlassen, die in die Vernehmlassung gehen mit kurzen Erläuterungen;
 f)
 Antworten auf parlamentarische Vorstösse im Grossen Rat;
@@ -97,15 +98,15 @@ für die Öffentlichkeit bestimmte Formulare.
 Das zuständige Departement kann für Mitteilungen und Formulare, welche sich an
 einen bestimmten Personenkreis richten oder von untergeordneter Bedeutung sind,
 Ausnahmen gestatten.
+
+2
+
+492.110
 Art. 6 *
 Übersetzungen
 1
 Veröffentlichungen gemäss Artikel 5 werden in obiger Reihenfolge übersetzt.
 2
-
-492.110
-2
-
 In die rätoromanische beziehungsweise italienische Sprache werden in der Regel
 übersetzt:
 a)
@@ -137,9 +138,9 @@ Chur werden diese Gebäude in allen drei Amtssprachen beschriftet.
 Auf Ortschaftstafeln, Wegweisern und Strassenschildern an Kantonsstrassen werden die Amtssprachen des jeweiligen Ortes verwendet.
 3
 Im Übrigen gelten die Bestimmungen der Signalisationsverordnung des Bundes
-vom 5. September 19791).
+vom 5. September 19792).
 
-1)
+2)
 
 SR 741.21
 
@@ -155,9 +156,7 @@ Sprachenförderung
 a) Leistungsvereinbarung
 1
 Die beitragsberechtigten Sprachenorganisationen Lia Rumantscha und Pro Grigioni
-Italiano sowie die Agentura da Novitads Rumantscha erhalten in Berücksichtigung
-ihrer institutionellen Unabhängigkeit die Bundes- und Kantonsbeiträge auf der
-Grundlage von Leistungsvereinbarungen.
+Italiano sowie die Fundaziun Medias Rumantschas erhalten in Berücksichtigung ihrer institutionellen Unabhängigkeit die Bundes- und Kantonsbeiträge auf der Grundlage von Leistungsvereinbarungen.
 2
 Die Leistungsvereinbarungen gelten für vier Jahre und haben insbesondere folgende Punkte zu enthalten:
 a)
@@ -202,7 +201,8 @@ c) Beiträge des Kantons
 1
 Die Kantonsbeiträge an die Lia Rumantscha und an die Pro Grigioni Italiano betragen 10 bis 30 Prozent des massgebenden Gesamtaufwandes. Zusammen mit den Finanzhilfen des Bundes dürfen die Kantonsbeiträge bei der Lia Rumantscha 75 Prozent und bei der Pro Grigioni Italiano 95 Prozent des massgebenden Gesamtaufwandes nicht überschreiten.
 2
-Die Agentura da Novitads Rumantscha erhält an den massgebenden Gesamtaufwand einen Kantonsbeitrag von 30 bis 50 Prozent.
+Die Fundaziun Medias Rumantschas erhält an den massgebenden Gesamtaufwand
+einen Kantonsbeitrag von 30 bis 50 Prozent.
 3
 Über die Höhe der Beiträge beschliesst der Grosse Rat im Rahmen des Budgets.
 Art. 12
@@ -221,7 +221,7 @@ Art. 13
 b) Gesuchsunterlagen
 1
 Die Gesuche um Beiträge an Projekte und besondere Fördermassnahmen im Sinne
-von Artikel 12 des Sprachengesetzes1) sind vor Inangriffnahme mit den erforderlichen Unterlagen dem Amt für Kultur schriftlich einzureichen.
+von Artikel 12 des Sprachengesetzes3) sind vor Inangriffnahme mit den erforderlichen Unterlagen dem Amt für Kultur schriftlich einzureichen.
 2
 Gesuche müssen insbesondere enthalten:
 a)
@@ -242,7 +242,7 @@ c) Beitragshöhe
 Die Kantonsbeiträge betragen:
 a)
 10 bis 35 Prozent der Kosten an allgemeine Massnahmen und Projekte zur Erhaltung und Förderung der rätoromanischen und italienischen Sprache;
-1)
+3)
 
 BR 492.100
 
@@ -257,8 +257,8 @@ c)
 10 bis 15 Prozent der ungedeckten Kosten an rätoromanische und italienische
 Zeitungen und Zeitschriften zur Abgeltung spracherhaltender Leistungen;
 d)
-25 bis 35 Prozent der Kosten an die Erarbeitung, Übersetzung und Veröffentlichung wissenschaftlicher Arbeiten zu den Landessprachen, ihren Idiomen und
-Dialekten, zur Mehrsprachigkeit sowie zur Sprachen- und Verständigungspolitik;
+25 bis 35 Prozent der Kosten an die Erarbeitung, Übersetzung und Veröffentlichung wissenschaftlicher Arbeiten zu den Landessprachen, ihren Idiomen
+und Dialekten, zur Mehrsprachigkeit sowie zur Sprachen- und Verständigungspolitik;
 e)
 15 bis 25 Prozent der Kosten an die Übersetzung von literarischen Werken in
 die rätoromanische Sprache;
@@ -274,7 +274,7 @@ Die Zusicherung der Beiträge erfolgt im Rahmen der verfügbaren Kredite.
 Art. 15
 d) Beitragsvoraussetzungen und -bemessung
 1
-Die Förderungswürdigkeit eines Projektes ist abhängig vom Vorliegen der Beitragsvoraussetzungen gemäss Artikel 12 Absatz 2 des Sprachengesetzes1).
+Die Förderungswürdigkeit eines Projektes ist abhängig vom Vorliegen der Beitragsvoraussetzungen gemäss Artikel 12 Absatz 2 des Sprachengesetzes4).
 2
 Innerhalb der Bandbreite der Beitragssätze bemessen sich die Beiträge nach:
 a)
@@ -297,9 +297,9 @@ an die Kosten für den Betrieb von zweisprachig geführten Schulen oder zweispra
 Die Höhe der Beiträge richtet sich nach der Anzahl Schülerinnen und Schüler des
 entsprechenden Schultyps. Die Subventionsbestimmungen der Verordnung über die
 Besoldung der Volksschullehrpersonen und Kindergartenlehrpersonen im Kanton
-Graubünden2) finden sinngemäss Anwendung.
-1)
-2)
+Graubünden5) finden sinngemäss Anwendung.
+4)
+5)
 
 6
 
@@ -337,19 +337,20 @@ Der Erlass und die Änderung von Bestimmungen des kommunalen Rechts, welche
 einen Wechsel der kommunalen Amts- oder Schulsprache zum Gegenstand haben,
 sind der Regierung zur Genehmigung zu unterbreiten.
 2
-Im Rahmen des Genehmigungsverfahrens prüft die Regierung, ob die Vorgaben des
-übergeordneten Rechts, insbesondere die pflichtgemässe Durchführung der Volksabstimmung gemäss Artikel 24 Absatz 2 des Sprachengesetzes1), eingehalten worden
-sind.
+Im Rahmen des Genehmigungsverfahrens prüft die Regierung, ob die Vorgaben
+des übergeordneten Rechts, insbesondere die pflichtgemässe Durchführung der
+Volksabstimmung gemäss Artikel 24 Absatz 2 des Sprachengesetzes6), eingehalten
+worden sind.
 Art. 19a *
 Datenerhebung
 1
-Auf Antrag von Gemeinden, welche bei der letzten Datenerhebung den Schwellenwert gemäss Artikel 16 Absatz 2 des Sprachengesetzes2) um bis zu 10 Prozentpunkte
+Auf Antrag von Gemeinden, welche bei der letzten Datenerhebung den Schwellenwert gemäss Artikel 16 Absatz 2 des Sprachengesetzes7) um bis zu 10 Prozentpunkte
 über- beziehungsweise unterschritten oder denjenigen von Artikel 16 Absatz 3 des
 Sprachengesetzes um bis zu 10 Prozentpunkte überschritten haben, nimmt der
 Kanton entsprechende Datenerhebungen im Sinne einer Vollerhebung analog Artikel 16 Absatz 4 des Sprachengesetzes vor.
 
-1)
-2)
+6)
+7)
 
 BR 492.100
 BR 492.100
@@ -367,8 +368,8 @@ festgelegten Bandbreiten liegen.
 Die Kosten für die Durchführung der Datenerhebungen tragen der Kanton und die
 antragstellende Gemeinde je zur Hälfte.
 4
-Datenerhebungen gemäss Absatz 1 können frühestens nach Ablauf von zehn Jahren
-wiederholt werden.
+Datenerhebungen gemäss Absatz 1 können frühestens nach Ablauf von zehn
+Jahren wiederholt werden.
 
 5. Schlussbestimmungen
 Art. 20
@@ -382,7 +383,7 @@ Art. 21
 1. Leistungsvereinbarungen
 1
 Die Leistungsvereinbarungen mit den Sprachenorganisationen Lia Rumantscha,
-Pro Grigioni Italiano und der Agentura da Novitads Rumantscha werden erstmals für
+Pro Grigioni Italiano und der Fundaziun Medias Rumantschas werden erstmals für
 die Legislaturperiode 2009 bis 2012 abgeschlossen. Bis zu diesem Zeitpunkt gelten
 die bisherigen Regelungen.
 Art. 22
@@ -393,13 +394,13 @@ stichprobenweisen Strukturerhebung erfassten Daten für die Zuordnung einer
 Gemeinde zu einem Sprachgebiet nicht aus, sorgt der Kanton in den betreffenden
 Gemeinden für ergänzende Erhebungen.
 2
-Vorbehalten bleibt der Erlass von kantonalen Regelungen im Rahmen der definitiven Umsetzung des neuen Bundesgesetzes über die eidgenössische Volkszählung 1).
+Vorbehalten bleibt der Erlass von kantonalen Regelungen im Rahmen der definitiven Umsetzung des neuen Bundesgesetzes über die eidgenössische Volkszählung8).
 Art. 23
 In-Kraft-Treten
 1
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
-1)
+8)
 
 8
 
@@ -416,6 +417,7 @@ Beschluss
 24.03.2015
 23.06.2015
 23.06.2015
+24.05.2016
 
 Inkrafttreten
 01.01.2008
@@ -425,6 +427,7 @@ Inkrafttreten
 01.05.2015
 01.01.2016
 01.01.2016
+01.01.2017
 
 Element
 Erlass
@@ -434,6 +437,7 @@ Art. 16 Abs. 1
 Art. 19a
 Art. 1 Abs. 1, d)
 Art. 4 Abs. 2
+Art. 1 Abs. 1, d)
 
 Änderung
 Erstfassung
@@ -443,11 +447,13 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
 
 AGS Fundstelle
 2015-015
 2015-019
 2015-019
+2016-010
 
 9
 
@@ -456,6 +462,7 @@ AGS Fundstelle
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 1 Abs. 1, d)
 Art. 1 Abs. 1, d)
 Art. 4 Abs. 2
 Art. 5 Abs. 1, e)
@@ -468,6 +475,7 @@ Art. 19a
 Beschluss
 11.12.2007
 23.06.2015
+24.05.2016
 23.06.2015
 22.12.2009
 22.12.2009
@@ -477,6 +485,7 @@ Beschluss
 Inkrafttreten
 01.01.2008
 01.01.2016
+01.01.2017
 01.01.2016
 01.01.2010
 01.01.2010
@@ -488,11 +497,13 @@ Erstfassung
 geändert
 geändert
 geändert
+geändert
 totalrevidiert
 geändert
 eingefügt
 
 AGS Fundstelle
 2015-019
+2016-010
 2015-019
 2015-015
