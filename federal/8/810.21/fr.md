@@ -4,8 +4,8 @@ sr: "810.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/279"
 title: "Loi fédérale du 8 octobre 2004 sur la transplantation d'organes, de tissus et de cellules (Loi sur la transplantation)"
 lang: "fr"
-version: "2016-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/279/20160501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-279-20160501-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/279/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-279-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Loi fédérale
 sur la transplantation d’organes, de tissus et de cellules
 (Loi sur la transplantation)
-du 8 octobre 2004 (Etat le 1er mai 2016)
+du 8 octobre 2004 (Etat le 1er janvier 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 119a, al. 1 et 2, de la Constitution1,
@@ -127,6 +127,15 @@ respectés.
 
 cellules souches issues de sang ombilical.
 
+3
+
+2
+
+Abrogée par le ch. I de la LF du 19 juin 2015, avec effet au 1er mai 2016 (RO 2016 1163;
+FF 2013 2057).
+
+L sur la transplantation
+
 Chapitre 2
 Section 1
 
@@ -137,21 +146,11 @@ Art. 6
 
 Gratuité du don
 
+810.21
+
 1 Il est interdit d’octroyer ou de percevoir un quelconque avantage pécuniaire ou un
 
 autre avantage pour le don d’organes, de tissus ou de cellules d’origine humaine.
-
-3
-
-2
-
-Abrogée par le ch. I de la LF du 19 juin 2015, avec effet au 1er mai 2016 (RO 2016 1163;
-FF 2013 2057).
-
-L sur la transplantation
-
-810.21
-
 2 Ne sont pas considérés comme un avantage pécuniaire ou un autre avantage:
 
 a.
@@ -221,6 +220,12 @@ le décès a été constaté.
 2 En l’absence de tout document attestant le consentement ou le refus de la personne
 
 décédée, il est demandé aux proches s’ils ont connaissance d’une déclaration de don.
+3
+
+810.21
+
+Médecine et dignité humaine
+
 3 Si les proches n’ont pas connaissance d’une telle déclaration, un prélèvement
 
 d’organes, de tissus ou de cellules ne peut être effectué que s’ils y consentent. En
@@ -230,13 +235,6 @@ décédée.
 
 en rapport avec eux, il est interdit de procéder à un prélèvement.
 5 La volonté de la personne décédée prime celle des proches.
-
-3
-
-810.21
-
-Médecine et dignité humaine
-
 6 S’il est prouvé que la personne décédée a délégué à une personne de confiance la
 
 compétence de prendre une décision concernant un prélèvement d’organes, de tissus
@@ -294,10 +292,16 @@ Indépendance du personnel soignant
 
 a.
 
+4
+
 participer ni au prélèvement ni à la transplantation d’organes, de tissus ou de
 cellules;
 
+L sur la transplantation
+
 b.
+
+810.21
 
 recevoir de directives d’un médecin spécialisé qui participe au prélèvement
 ou à la transplantation.
@@ -308,15 +312,9 @@ de même que le personnel médical qui participe à de tels actes, ne doivent ex
 aucune pression liée à l’urgence ni aucune autre influence sur les personnes qui
 soignent le patient en fin de vie ou qui constatent son décès.
 
-4
-
-L sur la transplantation
-
-810.21
-
 Section 3
-Prélèvement d’organes, de tissus ou de cellules sur des
-personnes vivantes
+Prélèvement d’organes, de tissus ou de cellules sur des personnes
+vivantes
 Art. 12
 
 Conditions requises pour le prélèvement
@@ -389,19 +387,18 @@ i.
 
 une autorité indépendante a donné son autorisation.
 
-3 Les donneurs incapables de discernement sont associés dans toute la mesure du
-
-possible au processus d’information et à la procédure visant à requérir leur consentement.
-4 Les cantons instituent une autorité indépendante au sens de l’al. 2, let. i, et règlent
-
-la procédure.
-
 5
 
 810.21
 
 Médecine et dignité humaine
 
+3 Les donneurs incapables de discernement sont associés dans toute la mesure du
+
+possible au processus d’information et à la procédure visant à requérir leur consentement.
+4 Les cantons instituent une autorité indépendante au sens de l’al. 2, let. i, et règlent
+
+la procédure.
 Art. 14
 
 Indemnisation des frais et assurance
@@ -463,6 +460,8 @@ Champ d’application
 désigné de receveur.
 2 Le Conseil fédéral:
 
+6
+
 a.
 
 détermine les organes à attribuer conformément à la présente section;
@@ -472,7 +471,11 @@ b.
 peut déclarer la présente section applicable à l’attribution de tissus et de
 cellules.
 
+L sur la transplantation
+
 Art. 17
+
+810.21
 
 Non-discrimination
 
@@ -481,13 +484,7 @@ Non-discrimination
 
 a.
 
-6
-
 les personnes domiciliées en Suisse;
-
-L sur la transplantation
-
-810.21
 
 b.
 
@@ -542,12 +539,6 @@ le délai d’attente.
 2 Lors de l’attribution, on s’efforce de faire en sorte que les patients qui, en raison de
 
 leurs caractéristiques physiologiques, doivent s’attendre à un très long délai d’attente
-aient la même probabilité de recevoir un organe que ceux qui ne présentent pas ces
-caractéristiques.
-3 Le Conseil fédéral détermine l’ordre dans lequel les critères doivent être appliqués
-
-ou les pondère.
-
 4
 5
 6
@@ -565,9 +556,15 @@ Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 1e
 7
 
 810.21
-Art. 19
 
 Médecine et dignité humaine
+
+aient la même probabilité de recevoir un organe que ceux qui ne présentent pas ces
+caractéristiques.
+3 Le Conseil fédéral détermine l’ordre dans lequel les critères doivent être appliqués
+
+ou les pondère.
+Art. 19
 
 Service national des attributions
 
@@ -623,31 +620,27 @@ nécessaires au service national des attributions.
 4 Le Conseil fédéral décrit précisément:
 
 a.
-
-les raisons médicales visées à l’al. 2;
-
-b.
-
-les données nécessaires visées à l’al. 3.
-
-Art. 22
-
-Communication des noms des donneurs
-
-1 Les hôpitaux et les centres de transplantation communiquent au service national
-
-des attributions, avec les données nécessaires, le nom des personnes décédées qui se
 9
 
 8
 
+les raisons médicales visées à l’al. 2;
 Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 1er mai 2016
 (RO 2016 1163; FF 2013 2057).
 
 L sur la transplantation
 
+b.
+Art. 22
+
 810.21
 
+les données nécessaires visées à l’al. 3.
+Communication des noms des donneurs
+
+1 Les hôpitaux et les centres de transplantation communiquent au service national
+
+des attributions, avec les données nécessaires, le nom des personnes décédées qui se
 prêtent à un prélèvement d’organes. Le Conseil fédéral précise les données nécessaires.
 2 Les médecins, les hôpitaux et les centres de transplantation auxquels une personne
 
@@ -702,6 +695,12 @@ importe ou exporte des organes qui ne sont pas attribués selon les art. 16 à
 2 Le stockage dans un entrepôt des douanes est considéré comme importation.
 3 L’autorisation est délivrée:
 
+9
+
+810.21
+
+Médecine et dignité humaine
+
 a.
 
 si les exigences relatives aux qualifications professionnelles et à l’exploitation sont remplies;
@@ -709,12 +708,6 @@ si les exigences relatives aux qualifications professionnelles et à l’exploit
 b.
 
 s’il existe un système approprié d’assurance de la qualité.
-
-9
-
-810.21
-
-Médecine et dignité humaine
 
 4 Le Conseil fédéral règle les conditions d’octroi de l’autorisation ainsi que la procé-
 
@@ -1345,14 +1338,12 @@ Coopération internationale
 A l’échelon international, la Confédération prend les mesures propres à faciliter
 l’échange d’informations, à favoriser un échange rapide et sûr d’organes, de tissus et
 de cellules, et à lutter activement contre le trafic d’organes.
-Art. 53
+Art. 5313
 
-Perfectionnement professionnel et formation continue du
-personnel médical
+Formation continue du personnel médical
 
-La Confédération peut organiser ou soutenir des programmes de perfectionnement
-professionnel et de formation continue préparant le personnel médical à prendre en
-charge de manière appropriée les donneurs ainsi que leurs proches.
+La Confédération peut organiser ou soutenir des programmes de formation continue
+préparant le personnel médical à prendre en charge de manière appropriée les donneurs ainsi que leurs proches.
 Art. 54
 
 Délégation de tâches d’exécution
@@ -1408,7 +1399,12 @@ Organisation et coordination
 
 1 Les cantons organisent et coordonnent les activités afférentes aux transplantations:
 
+13
+
 18
+
+Nouvelle teneur selon le ch. 29 de l’annexe à la LF du 20 juin 2014 sur la formation
+continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689; FF 2013 3265).
 
 L sur la transplantation
 
@@ -1428,10 +1424,9 @@ a.
 
 dispose d’un coordinateur local;
 
-b.
+b.14
 
-organise les programmes de perfectionnement professionnel et de formation
-continue du personnel médical.
+organise les programmes de formation continue du personnel médical.
 
 3 Le coordinateur local veille notamment à ce que:
 
@@ -1477,6 +1472,9 @@ nécessaires pour élucider un crime ou un délit.
 2 A moins qu’un intérêt privé prépondérant ne s’y oppose, des données peuvent être
 
 communiquées:
+
+14
+
 a.
 
 aux services de la Confédération et des cantons ainsi qu’aux organisations et
@@ -1488,15 +1486,18 @@ b.
 aux autorités d’instruction pénale, si la dénonciation ou la prévention d’un
 crime ou d’une infraction au sens de la présente loi l’exige.
 
-3 Les données d’intérêt général qui concernent l’application de la présente loi peu-
+Nouvelle teneur selon le ch. 29 de l’annexe à la LF du 20 juin 2014 sur la formation
+continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689; FF 2013 3265).
 
-vent être publiées. Les personnes concernées ne doivent pas être identifiables.
 19
 
 810.21
 
 Médecine et dignité humaine
 
+3 Les données d’intérêt général qui concernent l’application de la présente loi peu-
+
+vent être publiées. Les personnes concernées ne doivent pas être identifiables.
 4 Au demeurant, peuvent être communiquées à des tiers:
 
 a.
@@ -1550,6 +1551,8 @@ Art. 61
 médecine de transplantation. A cet effet, ils peuvent collaborer avec des organisations et des personnes de droit public ou de droit privé.
 2 L’information vise notamment à:
 
+20
+
 a.
 
 donner à chacun la possibilité d’exprimer sa volonté concernant le don
@@ -1561,18 +1564,16 @@ faire connaître la réglementation et la pratique, notamment à présenter les
 conditions de prélèvement, d’attribution et de transplantation d’organes, de
 tissus et de cellules en Suisse.
 
+L sur la transplantation
+
+810.21
+
 3 Le Conseil fédéral peut prévoir la possibilité de faire figurer dans un document ou
 
 un support de données appropriés la volonté d’une personne concernant le don
 d’organes, de tissus ou de cellules.
 
-20
-
-L sur la transplantation
-
 Section 5
-
-810.21
 
 Registre des cellules souches
 
@@ -1631,6 +1632,11 @@ a.
 
 lui permettre de prélever des échantillons et lui remettre ceux qu’elle
 demande;
+21
+
+810.21
+
+Médecine et dignité humaine
 
 b.
 
@@ -1639,12 +1645,6 @@ lui fournir les informations requises;
 c.
 
 lui permettre de consulter les dossiers et d’accéder aux locaux.
-
-21
-
-810.21
-
-Médecine et dignité humaine
 
 Art. 65
 
@@ -1722,7 +1722,7 @@ Section 8
 
 Voies de droit
 
-Art. 6813
+Art. 6815
 1 Les décisions prises en application de la présente loi et de ses dispositions
 d’exécution peuvent faire l’objet d’un recours devant le Tribunal administratif
 fédéral.
@@ -1736,7 +1736,7 @@ dure fédérale.
 
 Chapitre 6
 
-Dispositions pénales14
+Dispositions pénales16
 
 Art. 69
 
@@ -1744,13 +1744,13 @@ Délits
 
 1 Est passible de l’emprisonnement ou d’une amende de 200 000 francs au plus, à
 
-moins qu’il n’ait commis une infraction plus grave au sens du code pénal15, quiconque, intentionnellement:
-
-13
-
-14
+moins qu’il n’ait commis une infraction plus grave au sens du code pénal17, quiconque, intentionnellement:
 
 15
+
+16
+
+17
 
 a.
 
@@ -1895,7 +1895,7 @@ autorisation ou sans satisfaire aux charges liées à l’octroi de l’autorisa
 g.
 
 contrevient à l’obligation de garder le secret sans avoir enfreint les art. 320
-et 321 du code pénal16 (art. 57);
+et 321 du code pénal18 (art. 57);
 
 h.
 
@@ -1925,7 +1925,7 @@ Compétence et droit pénal administratif
 2 Les art. 6 et 7 (infractions commises dans une entreprise) et 15 (faux dans les titres,
 
 obtention frauduleuse d’une constatation fausse) de la loi fédérale du 22 mars 1974
-sur le droit pénal administratif17 sont applicables.
+sur le droit pénal administratif19 sont applicables.
 
 Chapitre 7
 
@@ -1935,18 +1935,18 @@ Art. 72
 
 Abrogation du droit en vigueur
 
-L’arrêté fédéral du 22 mars 1996 sur le contrôle des transplants18 est abrogé.
+L’arrêté fédéral du 22 mars 1996 sur le contrôle des transplants20 est abrogé.
 Art. 73
 
 Modification du droit en vigueur
 
 Les lois mentionnées ci-après sont modifiées comme suit:
-…19
+…21
 
-16
-17
 18
 19
+20
+21
 
 RS 311.0
 RS 313.0
@@ -1972,7 +1972,7 @@ loi. Il peut continuer à exercer cette activité jusqu’à la notification de 
 l’office.
 3 Les autorisations au sens des art. 18 et 18a de l’arrêté fédéral du 22 mars 1996 sur
 
-le contrôle des transplants20 sont valables jusqu’à leur date d’expiration.
+le contrôle des transplants22 sont valables jusqu’à leur date d’expiration.
 4 Sont réservées les mesures de l’office selon l’art. 65.
 
 Art. 75
@@ -1982,10 +1982,10 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er juillet 200721
+Date de l’entrée en vigueur: 1er juillet 200723
 
-20
-21
+22
+23
 
 26
 
