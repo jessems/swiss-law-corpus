@@ -3,1109 +3,226 @@ jurisdiction: "AR"
 number: "955.21"
 title: "Tourismusgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/6481/de"
+version: "2017-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/955.21/versions/1152/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1742"
-format: "pdf"
+format: "lexwork"
 ---
 
 955.21
 
-Gesetz
-über die Förderung des Tourismus
-(Tourismusgesetz)
-vom 25. April 1976 (Stand 1. Januar 2013)
+Tourismusgesetz
 
-Die Landsgemeinde des Kantons Appenzell A.Rh.
+(TG)
+
+vom 13.06.2016 (Stand 01.01.2017)
+
+Der Kantonsrat von Appenzell Ausserrhoden,
+
+gestützt auf Art. 43 der Verfassung des Kantons Appenzell Ausserrhoden vom 30. April 1995[^1],
+
 beschliesst:
 
-I. Allgemeines
-Art. 1 *
+# (1.) 1. Abschnitt: Allgemeine Bestimmungen
 
-(1.)
+###### Art. 1 Zweck
 
-Grundsatz
+<sup>1</sup> Dieses Gesetz bezweckt die Förderung des Tourismus mit dem Ziel:
 
-1
+- a) die Schönheiten der Natur sowie die Schätze der Geschichte, der Kultur und der Traditionen des Kantons zu nutzen und zu achten;
+- b) attraktive Ferien- und Freizeitangebote für Übernachtungsgäste, Tagesgäste sowie die einheimische Bevölkerung zu schaffen;
+- c) die Bekanntheit von Appenzell Ausserrhoden als Tourismusdestination im In- und Ausland zu erhöhen;
+- d) die Zusammenarbeit über politische und institutionelle Grenzen hinweg zu unterstützen und Kooperationen mit anderen Tourismusdestinationen zu nutzen;
+- e) die Wettbewerbsfähigkeit und die Wirtschaftlichkeit der Beherbergungswirtschaft zu verbessern.
 
-Der Kanton und die Gemeinden fördern in ihren Bereichen den Tourismus.
-Sie schaffen günstige Rahmenbedingungen. *
-2
+<sup>2</sup> Die Förderung des Tourismus berücksichtigt die Interessen der einheimischen Bevölkerung und der Gäste sowie die Anforderungen an eine nachhaltige Entwicklung.
 
-Sie berücksichtigen dabei *
+###### Art. 2 Zuständigkeiten
 
-a) * die Entwicklungsziele des Kantons und der Gemeinden sowie
-b) * die Interessen der Gäste und der einheimischen Bevölkerung.
-c) * …
-3
+<sup>1</sup> Der Regierungsrat bestimmt die kantonale Stelle, die das Gesetz unter Vorbehalt besonderer Zuständigkeiten vollzieht.
 
-Der Kanton kann im Rahmen der zur Verfügung stehenden Mittel Beiträge
-gewähren an *
-a) * die Planung, den Bau und die Erneuerung von Anlagen und Einrichtungen, soweit sie der Förderung des Tourismus dienen: bis maximal
-200'000 Franken;
-b) * die Planung, den Bau und die Erneuerung von Gastgewerbebetrieben:
-bis maximal 200'000 Franken;
-c)
-die vom Regierungsrat anerkannten Organisationen des Tourismus.
-4
+# (2.) 2. Abschnitt: Fördermassnahmen
 
-An Bagatellprojekte werden keine Beiträge ausgerichtet. *
+## (A.) I. Grundauftrag
 
-* vgl. Änderungstabelle am Schluss des Erlasses
-Lf. Nr. / Abl. 398
+###### Art. 3
 
-1
+<sup>1</sup> Der Kanton fördert die Vermarktungsfähigkeit der Tourismusdestination Appenzell Ausserrhoden. Er vergibt zu diesem Zweck einen Leistungsauftrag an eine oder mehrere geeignete Tourismusorganisationen.
 
-955.21
-Art. 2
+<sup>2</sup> Vereinbarungen über den Leistungsauftrag werden in der Regel auf eine Dauer von vier Jahren abgeschlossen. Sie regeln mindestens die zu erbringenden Leistungen und ihre Abgeltung, die Modalitäten des Berichtswesens und das Controlling.
 
-Ausserrhodische Gesetzessammlung
+<sup>3</sup> Der Leistungsauftrag ist dem Kantonsrat zur Genehmigung zu unterbreiten.
 
-Kommission zur Förderung des Tourismus
+## (B.) II. Finanzhilfen
 
-1
+###### Art. 4 Förderung touristischer Grundlagen
 
-Der Regierungsrat wählt eine aus 5 bis 7 Mitgliedern bestehende Kommission zur Förderung des Tourismus. *
-2
+<sup>1</sup> Der Kanton kann Finanzhilfen gewähren an Massnahmen, welche die natürlichen, kulturellen oder gesellschaftlichen Grundlagen des Tourismus erhalten oder erweitern.
 
-Die Kommission berät das zuständige Departement in Fragen des Tourismus, begutachtet die Gesuche um Ausrichtung von Kantonsbeiträgen gemäss Art. 1 Abs. 3 und sorgt für die nötige Koordination innerhalb der am
-Tourismus interessierten Organisationen. *
+<sup>2</sup> Finanzhilfen werden nur gewährt, wenn die Massnahmen als gezieltes Instrument zur Imageförderung des Tourismus in Appenzell Ausserrhoden eingesetzt werden oder eine bedeutende regionale Wertschöpfung erwarten lassen.
 
-II. Kantonsbeiträge
-Art. 3
+<sup>3</sup> Die Finanzhilfe beträgt maximal 30 % der ausgewiesenen Kosten, höchstens aber 100‘000 Franken pro Fall und Jahr.
 
-(2.)
+###### Art. 5 Förderung touristisch bedeutsamer Geschäftsfelder
 
-Beiträge an Anlagen und Einrichtungen
+<sup>1</sup> Der Kanton kann die Angebotsgestaltung und Vermarktung touristisch bedeutsamer Geschäftsfelder mit Finanzhilfen unterstützen. Finanzhilfen können auch für kantonsübergreifende Geschäftsfelder gewährt werden.
 
-1
+<sup>2</sup> Ein Geschäftsfeld gilt als touristisch bedeutsam, wenn es für den Kanton mittel- oder langfristig von strategischer Bedeutung ist.
 
-Beiträge an Anlagen und Einrichtungen werden gewährt, wenn diese allen
-Besuchern und Gästen zugänglich sind sowie nach Grösse und Kosten in einem vernünftigen Verhältnis zur touristischen Bedeutung des Ortes oder der
-Region stehen. *
-2
+<sup>3</sup> Die Finanzhilfe beträgt maximal 70 % der ausgewiesenen Kosten pro Geschäftsfeld und Jahr.
 
-Der Kanton fördert insbesondere Anlagen und Einrichtungen in Gemeinden, die günstige Voraussetzungen für den Tourismus besitzen. *
-3
+###### Art. 6 Förderung des Strukturwandels in der Beherbergungswirtschaft
 
-Keine Beiträge werden gewährt an Anlagen und Einrichtungen, soweit sie
-zum ordentlichen Aufgabenbereich von Gemeinden und anderen öffentlichrechtlichen Körperschaften gehören.
-Art. 4 *
-1
+<sup>1</sup> Der Kanton kann die Erarbeitung und Realisierung von neuen und nachhaltig marktfähigen Geschäftsmodellen für Beherbergungsbetriebe mit Finanzhilfen fördern, wenn sie eine bedeutende regionale Wertschöpfung erwarten lassen. Die Finanzhilfe beträgt maximal 30 % der ausgewiesenen Kosten, höchstens aber 50'000 Franken pro Fall.
 
-Beiträge an Gastgewerbebetriebe *
+<sup>2</sup> Finanzhilfen können nur gewährt werden, wenn sich die Standortgemeinde an der Förderung mindestens gleichwertig beteiligt.
 
-Beiträge an Gastgewerbebetriebe werden gewährt, wenn *
+###### Art. 7 Allgemeines über Finanzhilfen a) Voraussetzungen
 
-a) * das Bauvorhaben einem nachgewiesenen Bedarf entspricht;
-b) * die Finanzierung gesichert ist;
-c) * das Bauvorhaben zur Stärkung eines wettbewerbsfähigen touristischen Angebots in der Region beiträgt.
-Art. 5
+<sup>1</sup> Wer Finanzhilfe beansprucht, hat sich angemessen mit eigenen Mitteln am Vorhaben zu beteiligen.
 
-Beiträge an Tourismusorganisationen
+<sup>2</sup> Die Finanzhilfe kann im Einzelfall mit weiteren Bedingungen und Auflagen verknüpft werden.
 
-1
+<sup>3</sup> Auf Finanzhilfen besteht kein Rechtsanspruch.
 
-An kantonale oder überkantonale Tourismusorganisationen können zur Erfüllung ihrer Aufgaben, namentlich für die Werbung, Beiträge ausgerichtet
-werden.
-2
+###### Art. 8 b) Ausrichtung, Rückforderung
 
-Die Ausrichtung von Beiträgen ist an eine Leistungsvereinbarung zu knüpfen. *
-2
+<sup>1</sup> Finanzhilfen werden in der Regel als Beiträge à fonds perdu ausgerichtet. Ihre Höhe bemisst sich nach der Gesamtwirkung der Fördermassnahmen sowie den zur Verfügung stehenden Mitteln.
 
-Ausserrhodische Gesetzessammlung
+<sup>2</sup> Die Gewährung mehrjähriger Finanzhilfen bedarf einer Leistungsvereinbarung, welche die Leistungsziele inklusive Erfolgsmessung, die Modalitäten der Berichterstattung und das Controlling festlegt.
 
-Art. 6 *
-1
+<sup>3</sup> Finanzhilfen können zurückgefordert werden, wenn Leistungsziele, Auflagen oder Bedingungen nicht eingehalten werden.
 
-955.21
+###### Art. 9 c) Verfahren
 
-Vorkehren der Gemeinden
+<sup>1</sup> Gesuche um Finanzhilfen sind mit den erforderlichen Unterlagen bei der zuständigen Stelle des Kantons einzureichen.
 
-Beiträge werden nur gewährt, wenn die betreffenden Gemeinden
+<sup>2</sup> Der Regierungsrat regelt das weitere Verfahren.
 
-a) * an Anlagen und Einrichtungen gemäss Art. 1 Abs. 3 lit. a einen der Bedeutung des Projektes entsprechenden Beitrag leisten;
-b)
-eine Kurtaxe erheben;
-c)
-sich für eine zweckmässige Tourismusorganisation einsetzen.
-2
+## (C.) III. Konzeptionelle Grundlagen
 
-Beiträge werden ausserdem nur ausgerichtet, wenn das Vorhaben dem
-kantonalen Richtplan, dem regionalen Entwicklungskonzept sowie den touristischen Leitbildern von Kanton und Gemeinde entspricht.
-Art. 7
+###### Art. 10
 
-Verfahren
+<sup>1</sup> Der Kanton kann die Erarbeitung konzeptioneller Grundlagen wie Statistiken, Wertschöpfungs- und Machbarkeitsstudien veranlassen oder finanziell unterstützen.
 
-1
+# (3.) 3. Abschnitt: Kantonale Tourismusabgabe
 
-Beitragsgesuche sind vor der Ausführung der Projekte schriftlich und begründet dem Regierungsrat einzureichen. Vor der Behandlung in der kantonalen Tourismuskommission sind sie, sofern sie sich auf Art. 1 Abs. 3 lit. a
-und b abstützen, der Standortgemeinde zur Stellungnahme zu unterbreiten. *
-2
+###### Art. 11 Grundsatz
 
-Der Regierungsrat setzt die Beiträge fest. *
+<sup>1</sup> Der Kanton erhebt eine Tourismusabgabe.
 
-3
+<sup>2</sup> Der Ertrag der Tourismusabgabe ist zur Finanzierung von Massnahmen nach diesem Gesetz zu verwenden.
 
-Die Beiträge sind nach der Bedeutung des Projektes abzustufen. *
+###### Art. 12 Abgabepflicht
 
-Art. 8
+<sup>1</sup> Abgabepflichtig sind natürliche und juristische Personen, die gegen Entgelt Gäste beherbergen und folgende Betriebe führen oder Übernachtungsmöglichkeiten anbieten:
 
-Überwachung
+- a) Hotelbetriebe (Hotels, Pensionen, Gasthäuser, Herbergen, Kurhäuser und dergleichen);
+- b) Parahotelleriebetriebe (Ferienhäuser, Ferienwohnungen, private Fremdenzimmer, Campingplätze, Jugendherbergen, Bed and Breakfast, Bauernhöfe und dergleichen);
+- c) alle anderen entgeltlichen Übernachtungsmöglichkeiten (Gruppenunterkünfte, Massenlager, Klubhäuser und dergleichen).
 
-1
+<sup>2</sup> Abgabepflichtig sind ferner natürliche und juristische Personen, die gewerbsmässig folgende Betriebe führen:
 
-Das zuständige Departement überwacht die richtige Verwendung der Beiträge. *
-2
+- a) Restaurationsbetriebe (Restaurants, Cafés, Besenbeizen, Pubs, Bars und dergleichen);
+- b) Anbieterinnen und Anbieter von gewinnorientierten touristischen oder auf Freizeit ausgerichteten Aktivitäten (Ski- und Alpinschulen, Langlaufschulen, Wander- und Biketouren, Gleitschirmflüge, Trekking, Rafting, Canyoning und dergleichen);
+- c) öffentliche Transportunternehmen (Eisenbahnen, Postauto- und Busbetriebe, Seil- und Bergbahnen).
 
-Zweck und Auflagen des Beitrages können im Grundbuch angemerkt werden.
-3
+<sup>3</sup> Der Abgabepflicht untersteht auch, wer als Eigentümer, Nutzniesser oder Dauermieter für den Eigengebrauch ein Haus, eine Wohnung oder ein Zimmer zu Ferien- oder Erholungszwecken hält.
 
-Die Beitragsempfänger haben Buch zu führen und den Kontrollorganen jederzeit Einsicht in die Bücher und Belege zu gewähren.
-Art. 9
-1
+<sup>4</sup> Von der Abgabepflicht nach Abs. 2 lit. a ausgenommen sind Schulen, Internate, Spitäler, Heilstätten, Alters- und Pflegeheime, Institutionen zur Betreuung von Menschen mit Behinderung sowie Mensen von Unternehmen, die den Restaurationsbetrieb überwiegend für eigene Bedürfnisse führen.
 
-Rückforderung
+###### Art. 13 Bemessungsgrundlage
 
-Beiträge werden zurückgefordert, wenn
+<sup>1</sup> Die Tourismusabgabe wird als jährliche Pauschale erhoben. Sie bemisst sich wie folgt:
 
-a)
-b)
-c) *
+- a) für Betriebe, die Gäste beherbergen:
+  -  Hotelbetriebe: maximal 350 Franken pro Zimmer;
+  -  Parahotelleriebetriebe: maximal 150 Franken pro Zimmer;
+  -  Campingplätze: maximal 150 Franken pro Standplatz;
+  -  übrige Übernachtungsmöglichkeiten: maximal 10 Franken pro Schlafplatz;
+- b) für Restaurationsbetriebe: nach Massgabe der den Gästen zugänglichen Gesamtfläche, maximal 500 Franken;
+- c) für Betriebe mit gewinnorientierten touristischen Aktivitäten: nach Massgabe der Betriebsgrösse, maximal 1‘000 Franken;
+- d) für öffentliche Transportunternehmen: nach Massgabe der Verkehrsleistungen innerhalb des Kantons, maximal 5‘000 Franken;
+- e) für Häuser, Wohnungen und Zimmer im Eigengebrauch, die zu Ferien- oder Erholungszwecken gehalten werden: maximal 600 Franken pro Haus, Wohnung oder Zimmer.
 
-Beitragsbedingungen nicht erfüllt oder Auflagen nicht eingehalten werden;
-der Unterhalt vernachlässigt wird;
-die Anlagen und Einrichtungen oder Gastgewerbebetriebe dem Zweck
-entfremdet oder gewinnbringend veräussert werden.
-3
+<sup>2</sup> Der Regierungsrat regelt die Höhe der Abgaben sowie die Einzelheiten. Er kann insbesondere für Saisonbetriebe und kleine Betriebe reduzierte Ansätze vorsehen.
 
-955.21
+###### Art. 14 Erhebung
 
-Ausserrhodische Gesetzessammlung
+<sup>1</sup> Die zuständige kantonale Stelle veranlagt und bezieht die Tourismusabgabe auf Grundlage der Selbstdeklaration der Abgabepflichtigen.
 
-2
+<sup>2</sup> Die Gemeinden melden der zuständigen kantonalen Stelle jährlich die Abgabepflichtigen in ihrer Gemeinde.
 
-Werden Grundstücke mit Anlagen und Einrichtungen oder Gastgewerbebetrieben veräussert, an die Beiträge ausgerichtet wurden, ist dies dem zuständigen Departement zu melden. *
-3
+<sup>3</sup> Der Regierungsrat regelt die Einzelheiten der Erhebung. Er kann die Veranlagung und den Bezug der Tourismusabgabe an Dritte übertragen.
 
-…*
+# (4.) 4. Abschnitt: Kommunale Kurtaxen
 
-Art. 10 *
+###### Art. 15 Grundsatz
 
-…
+<sup>1</sup> Die Gemeinde kann für das Beherbergen von Gästen eine Kurtaxe erheben.
 
-Art. 11 *
+<sup>2</sup> Der Ertrag der Kurtaxe ist zur Finanzierung von touristischen Einrichtungen, Veranstaltungen und Dienstleistungen, zur Unterstützung der Angebotsgestaltung im Tourismus sowie zur Gewährung von Beiträgen an Tourismusorganisationen zu verwenden.
 
-Mittelzufluss
+###### Art. 16 Kurtaxenreglement
 
-1
+<sup>1</sup> Die Gemeinde legt durch Reglement insbesondere fest:
 
-In die Tourismusförderung fliessen
+- a) den Kreis der Abgabepflichtigen;
+- b) die Bemessungsgrundlage und die Höhe der Kurtaxe;
+- c) die Erhebung und Verwendung der Kurtaxe sowie deren Kontrolle.
 
-a)
-b)
-c)
+<sup>2</sup> Das Reglement bedarf der Genehmigung durch den Regierungsrat.
 
-der Ertrag der kantonalen Beherbergungstaxe,
-der Ertrag der kantonalen Tourismusabgabe sowie,
-weitere Mittel im Rahmen des Budgets.
+###### Art. 17 Übertragung von Aufgaben
 
-III. Kurtaxen
-Art. 12
-1
+<sup>1</sup> Die Gemeinde kann die Erhebung und Verwendung der Kurtaxe an Dritte übertragen, sofern dies im Kurtaxenreglement vorgesehen ist.
 
-(3.)
+# (5.) 5. Abschnitt: Gemeinsame Abgabebestimmungen
 
-Grundsatz
+###### Art. 18 Mitwirkungs- und Auskunftspflicht
 
-Die Gemeinden sind berechtigt, Kurtaxen zu erheben.
+<sup>1</sup> Die Abgabepflichtigen wirken bei der Veranlagung mit und geben der zuständigen Stelle die nötigen Auskünfte. Sie gewähren Einsicht in die Belege und Aufzeichnungen, soweit diese für die Veranlagung von Bedeutung sind.
 
-2
+<sup>2</sup> Kommen Abgabepflichtige ihrer Mitwirkungs- und Auskunftspflicht nicht nach, kann die zuständige Stelle die Abgabe nach Ermessen veranlagen.
 
-Der Ertrag der Kurtaxen ist ausschliesslich zur Finanzierung von touristischen Einrichtungen und Veranstaltungen zu verwenden, die für den Gast
-geschaffen und von ihm in überwiegendem Masse benutzt werden. Die Verwendung zu Werbezwecken ist ausgeschlossen.
-Art. 13
+###### Art. 19 Strafbestimmungen
 
-Kurtaxenreglement
+<sup>1</sup> Mit Busse wird bestraft, wer vorsätzlich oder fahrlässig:
 
-1
+- a) der Mitwirkungs- und Auskunftspflicht nach Art. 14 und 18 nicht oder nicht rechtzeitig nachkommt oder falsche Angaben macht;
+- b) die Abgaben nach Art. 11 und 15 nicht oder nicht vollständig der zuständigen Stelle abliefert (Hinterziehung).
 
-Die Gemeinden erlassen durch Reglement die näheren Vorschriften, besonders über die Taxpflicht, die Höhe der Taxe und deren Bezug.
-2
+<sup>2</sup> In leichten Fällen kann eine Verwarnung ausgesprochen werden.
 
-Das Reglement bedarf der Genehmigung durch den Regierungsrat.
+<sup>3</sup> Das Verfahren richtet sich nach der Schweizerischen Strafprozessordnung[^2].
 
-Art. 14
-1
+# (6.) 6. Abschnitt: Schlussbestimmungen
 
-Bezug und Verwendung der Kurtaxen
+###### Art. 20 Rechtsschutz
 
-Die Gemeinden können die Erhebung, den Bezug und die Verwendung der
-Kurtaxen Verkehrs- oder Kurvereinen übertragen, die hierüber dem Gemeinderat alljährlich Rechenschaft abzulegen haben.
+<sup>1</sup> Der Rechtsschutz richtet sich unter Vorbehalt nachstehender Bestimmungen nach den allgemeinen Bestimmungen über die Verwaltungsrechtspflege.
 
-4
+<sup>2</sup> Gegen Verfügungen des Gemeinderates, die gestützt auf dieses Gesetz und die Ausführungserlasse ergehen, kann beim zuständigen Departement Rekurs erhoben werden.
 
-Ausserrhodische Gesetzessammlung
+<sup>3</sup> Streitigkeiten über Leistungsvereinbarungen werden von der zuständigen Stelle durch Verfügung erledigt.
 
-955.21
+###### Art. 21 Ausführungsbestimmungen
 
-IV. Beherbergungstaxen
-Art. 15
-1
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes notwendigen Bestimmungen.
 
-(4.)
+Lf. Nr. / Abl. 1308 / 2016, S. 818
 
-Taxpflicht
+# Änderungstabelle - Nach Beschluss
 
-Eine Beherbergungstaxe hat zu entrichten:
+| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| 13.06.2016 | 01.01.2017 | Erlass | Erstfassung | 1308 / 2016, S. 818 |
 
-a) * wer gegen Entgelt in Hotels, Kurhäusern, Motels, Gasthäusern, Fremdenpensionen und anderen Beherbergungsbetrieben Gäste aufnimmt;
-b)
-wer Zimmer, Ferienwohnungen, Ferienhäuser oder Campingplätze
-vermietet.
-Art. 16
-1
+# Änderungstabelle - Nach Artikel
 
-Von der Taxpflicht sind ausgenommen:
+| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| Erlass | 13.06.2016 | 01.01.2017 | Erstfassung | 1308 / 2016, S. 818 |
 
-a)
-b)
-
-c)
-
-die Anstalten des Bundes, des Kantons und der Gemeinden;
-Sport-, Touristen- und Jugendvereinigungen, soweit sie ihre Unterkunftshäuser für eigenen Zwecke verwenden, sowie Jugendherbergen,
-die dem Schweizerischen Bund für Jugendherbergen angehören;
-Privatpersonen, die Zimmer an taxpflichtige Beherbergungsbetriebe
-vermieten. Die Zimmer werden dem betreffenden Betrieb zugerechnet.
-
-Art. 17
-1
-
-Ausnahmen von der subjektiven Taxpflicht
-
-Ausnahmen von der objektiven Taxpflicht
-
-Keine Taxe ist zu entrichten für die Beherbergung folgender Personen:
-
-a)
-b)
-c)
-d)
-
-Kinder unter 12 Jahren;
-Personen, die sich mehr als 30 Tage zur Ausbildung am Taxort aufhalten;
-Personen mit steuerrechtlichem Wohnsitz oder steuerrechtlichem Aufenthalt am Taxort;
-Militärpersonen.
-
-Art. 18
-
-Weitere Ausnahmen
-
-1
-
-Der Regierungsrat kann in begründeten Fällen weitere Ausnahmen von der
-subjektiven und objektiven Taxpflicht bewilligen.
-
-5
-
-955.21
-Art. 19
-
-Ausserrhodische Gesetzessammlung
-
-Höhe der Beherbergungstaxe
-
-1
-
-Die Beherbergungstaxe beträgt 1.50 Franken je Gast und Logiernacht. Der
-Regierungsrat kann sie bis zum Höchstsatz von drei Franken den veränderten Verhältnissen anpassen. *
-2
-
-Eigentümer und Eigentümerinnen von Ferienhäusern und Ferienwohnungen können die Beherbergungstaxe in Form einer Jahrespauschale entrichten. Die Höhe der Pauschale beträgt das 200fache der Beherbergungstaxe. *
-Art. 20
-
-Bezug der Beherbergungstaxe
-
-1
-
-Der Bezug der Beherbergungstaxe obliegt den Gemeinden. Sie können
-diese Aufgabe den Verkehrs- oder Kurvereinen übertragen.
-
-IVa. Tourismusabgabe *
-
-(4bis.)
-
-Art. 20a * Abgabepflicht und Abgabehöhe
-1
-
-Jeder Gastgewerbebetrieb, welcher einer wirtschaftspolizeilichen Bewilligung gemäss Art. 1 Abs. 1 des Gesetzes über das Gastgewerbe 1) bedarf,
-entrichtet jährlich eine kantonale Tourismusabgabe. *
-2
-
-Die kantonale Tourismusabgabe beträgt 270 Franken. Der Regierungsrat
-kann sie bis zum Höchstsatz von 300 Franken den veränderten Verhältnissen anpassen. *
-3
-
-Besteht die Abgabepflicht nur während eines Teils eines Jahres, ist die Abgabe anteilmässig geschuldet.
-4
-
-Die Verwaltungspolizei liefert dem zuständigen Departement die nötigen
-Daten. *
-5
-
-Der Regierungsrat regelt die Einzelheiten.
-
-Art. 20b * …
-
-1)
-
-6
-
-bGS 955.11
-
-Ausserrhodische Gesetzessammlung
-
-V. Verfahrens- und Strafbestimmungen
-Art. 21
-
-955.21
-(5.)
-
-Rechtsmittel
-
-1
-
-In Streitfällen aus dem Vollzug der Abschnitte III und IV entscheidet der
-Gemeinderat, dessen Entscheid innert 20 Tagen an den Regierungsrat weitergezogen werden kann. *
-2
-
-Entscheide des zuständigen Departements gemäss Abschnitt IVa können
-innert 20 Tagen an den Regierungsrat weitergezogen werden. *
-Art. 22
-
-Vollstreckbarkeit
-
-1
-
-Rechtskräftige Verfügungen und Entscheide über den Bezug der Kur- und
-Beherbergungstaxe sowie der Tourismusabgabe sind vollstreckbaren Urteilen im Sinne von Art. 80 des Bundesgesetzes über Schuldbetreibung und
-Konkurs1) gleichgestellt. *
-Art. 23
-
-Strafbestimmung
-
-1
-
-Wer die kommunale Kurtaxe oder die kantonale Beherbergungstaxe oder
-Tourismusabgabe ganz oder teilweise hinterzieht, wird mit einer Busse von
-mindestens 500 Franken bestraft. *
-2
-
-In jedem Falle sind die hinterzogenen Beträge nachzuzahlen.
-
-VI. Übergangs- und Schlussbestimmungen
-Art. 24
-
-(6.)
-
-Aufhebung bisherigen Rechts
-
-1
-
-Mit dem Inkrafttreten dieses Gesetzes sind die damit in Widerspruch stehenden Bestimmungen des kantonalen Rechts aufgehoben. Insbesondere
-aufgehoben ist das Gesetz vom 28. April 1940 betreffend die Berechtigung
-der Gemeinden zur Erhebung von Kurtaxen2).
-
-1)
-2)
-
-SchKG SR 281.1
-aGS I/104
-
-7
-
-955.21
-Art. 25
-
-Ausserrhodische Gesetzessammlung
-
-Anpassung bestehender Reglemente
-
-1
-
-Bestehende Kurtaxenreglemente, welche diesem Gesetz und den Ausführungsbestimmungen des Kantonsrates1) widersprechen, sind bis zum
-31. Dezember 1977 anzupassen.
-2
-
-Bestimmungen, welche diesem Gesetz oder den Ausführungsbestimmungen des Kantonsrates2) widersprechen, verlieren mit dem Ablauf dieser Frist
-ihre Verbindlichkeit.
-Art. 26
-1
-
-Der Regierungsrat erlässt die notwendigen Ausführungsbestimmungen3). *
-
-Art. 27
-1
-
-1)
-
-Ausführungsbestimmungen
-
-Inkrafttreten
-
-Dieses Gesetz tritt am 1. Januar 19774) in Kraft. *
-
-V zum Tourismusgesetz, bGS 955.211
-V zum Tourismusgesetz, bGS 955.211
-3)
-V zum Tourismusgesetz, bGS 955.211
-4)
-1. Januar 2013 (RRB vom 11. Dezember 2012; Abl. 2012, S. 405)
-2)
-
-8
-
-Ausserrhodische Gesetzessammlung
-
-955.21
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-26.04.1992
-26.04.1992
-26.04.1992
-26.04.1992
-26.04.1992
-26.04.1992
-22.09.2003
-22.09.2003
-22.09.2003
-22.09.2003
-22.09.2003
-22.09.2003
-22.09.2003
-22.09.2003
-22.09.2003
-22.09.2003
-22.09.2003
-22.09.2003
-22.09.2003
-22.09.2003
-22.09.2003
-22.09.2003
-22.09.2003
-22.09.2003
-22.09.2003
-22.09.2003
-22.09.2003
-22.09.2003
-22.09.2003
-22.09.2003
-22.09.2003
-24.09.2012
-24.09.2012
-24.09.2012
-24.09.2012
-24.09.2012
-24.09.2012
-24.09.2012
-24.09.2012
-24.09.2012
-24.09.2012
-24.09.2012
-24.09.2012
-24.09.2012
-24.09.2012
-24.09.2012
-24.09.2012
-24.09.2012
-24.09.2012
-
-Inkrafttreten
-01.01.1993
-01.01.1993
-01.01.1993
-01.01.1993
-01.01.1993
-01.01.1993
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-
-Element
-Art. 1
-Art. 6
-Art. 11
-Art. 15 Abs. 1, a)
-Art. 19 Abs. 1
-Art. 21 Abs. 2
-Art. 1 Abs. 1
-Art. 1 Abs. 2
-Art. 1 Abs. 2, a)
-Art. 1 Abs. 2, b)
-Art. 1 Abs. 2, c)
-Art. 1 Abs. 3
-Art. 1 Abs. 4
-Art. 2 Abs. 1
-Art. 2 Abs. 2
-Art. 3 Abs. 1
-Art. 3 Abs. 2
-Art. 4
-Art. 6 Abs. 1, a)
-Art. 7 Abs. 1
-Art. 9 Abs. 3
-Art. 10
-Art. 11
-Art. 19 Abs. 1
-Titel 4bis.
-Art. 20a
-Art. 20b
-Art. 21 Abs. 1
-Art. 21 Abs. 2
-Art. 22 Abs. 1
-Art. 23 Abs. 1
-Art. 1 Abs. 3
-Art. 1 Abs. 3, a)
-Art. 1 Abs. 3, b)
-Art. 2 Abs. 2
-Art. 3 Abs. 1
-Art. 3 Abs. 2
-Art. 4
-Art. 4 Abs. 1
-Art. 4 Abs. 1, a)
-Art. 4 Abs. 1, b)
-Art. 4 Abs. 1, c)
-Art. 5 Abs. 2
-Art. 7 Abs. 1
-Art. 7 Abs. 2
-Art. 7 Abs. 3
-Art. 8 Abs. 1
-Art. 9 Abs. 1, c)
-Art. 9 Abs. 2
-
-Änderung
-totalrevidiert
-totalrevidiert
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-totalrevidiert
-geändert
-geändert
-aufgehoben
-aufgehoben
-totalrevidiert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-Lf. Nr. / Abl.
-397 / 1992, S. 332
-397 / 1992, S. 332
-397 / 1992, S. 332
-397 / 1992, S. 332
-397 / 1992, S. 332
-397 / 1992, S. 332
-849 / 2003, S. 1055
-849 / 2003, S. 1055
-849 / 2003, S. 1055
-849 / 2003, S. 1055
-849 / 2003, S. 1055
-849 / 2003, S. 1055
-849 / 2003, S. 1055
-849 / 2003, S. 1055
-849 / 2003, S. 1055
-849 / 2003, S. 1055
-849 / 2003, S. 1055
-849 / 2003, S. 1055
-849 / 2003, S. 1055
-849 / 2003, S. 1055
-849 / 2003, S. 1055
-849 / 2003, S. 1055
-849 / 2003, S. 1055
-849 / 2003, S. 1055
-849 / 2003, S. 1055
-849 / 2003, S. 1055
-849 / 2003, S. 1055
-849 / 2003, S. 1055
-849 / 2003, S. 1055
-849 / 2003, S. 1055
-849
-1235 / 2012, S. 1124
-1235 / 2012, S. 1124
-1235 / 2012, S. 1124
-1235 / 2012, S. 1124
-1235 / 2012, S. 1124
-1235 / 2012, S. 1124
-1235 / 2012, S. 1124
-1235 / 2012, S. 1124
-1235 / 2012, S. 1124
-1235 / 2012, S. 1124
-1235 / 2012, S. 1124
-1235 / 2012, S. 1124
-1235 / 2012, S. 1124
-1235 / 2012, S. 1124
-1235 / 2012, S. 1124
-1235 / 2012, S. 1124
-1235 / 2012, S. 1124
-1235 / 2012, S. 1124
-
-9
-
-955.21
-Beschluss
-24.09.2012
-24.09.2012
-24.09.2012
-24.09.2012
-24.09.2012
-24.09.2012
-24.09.2012
-24.09.2012
-24.09.2012
-
-10
-
-Ausserrhodische Gesetzessammlung
-
-Inkrafttreten
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-
-Element
-Art. 19 Abs. 1
-Art. 19 Abs. 2
-Art. 20a Abs. 1
-Art. 20a Abs. 2
-Art. 20a Abs. 4
-Art. 20b
-Art. 21 Abs. 2
-Art. 26 Abs. 1
-Art. 27 Abs. 1
-
-Änderung
-geändert
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-
-Lf. Nr. / Abl.
-1235 / 2012, S. 1124
-1235 / 2012, S. 1124
-1235 / 2012, S. 1124
-1235 / 2012, S. 1124
-1235 / 2012, S. 1124
-1235 / 2012, S. 1124
-1235 / 2012, S. 1124
-1235 / 2012, S. 1124
-1235 / 2012, S. 1124
-
-Ausserrhodische Gesetzessammlung
-
-955.21
-
-Änderungstabelle - Nach Artikel
-Element
-Art. 1
-Art. 1 Abs. 1
-Art. 1 Abs. 2
-Art. 1 Abs. 2, a)
-Art. 1 Abs. 2, b)
-Art. 1 Abs. 2, c)
-Art. 1 Abs. 3
-Art. 1 Abs. 3
-Art. 1 Abs. 3, a)
-Art. 1 Abs. 3, b)
-Art. 1 Abs. 4
-Art. 2 Abs. 1
-Art. 2 Abs. 2
-Art. 2 Abs. 2
-Art. 3 Abs. 1
-Art. 3 Abs. 1
-Art. 3 Abs. 2
-Art. 3 Abs. 2
-Art. 4
-Art. 4
-Art. 4 Abs. 1
-Art. 4 Abs. 1, a)
-Art. 4 Abs. 1, b)
-Art. 4 Abs. 1, c)
-Art. 5 Abs. 2
-Art. 6
-Art. 6 Abs. 1, a)
-Art. 7 Abs. 1
-Art. 7 Abs. 1
-Art. 7 Abs. 2
-Art. 7 Abs. 3
-Art. 8 Abs. 1
-Art. 9 Abs. 1, c)
-Art. 9 Abs. 2
-Art. 9 Abs. 3
-Art. 10
-Art. 11
-Art. 11
-Art. 15 Abs. 1, a)
-Art. 19 Abs. 1
-Art. 19 Abs. 1
-Art. 19 Abs. 1
-Art. 19 Abs. 2
-Titel 4bis.
-Art. 20a
-Art. 20a Abs. 1
-Art. 20a Abs. 2
-Art. 20a Abs. 4
-Art. 20b
-
-Beschluss
-26.04.1992
-22.09.2003
-22.09.2003
-22.09.2003
-22.09.2003
-22.09.2003
-22.09.2003
-24.09.2012
-24.09.2012
-24.09.2012
-22.09.2003
-22.09.2003
-22.09.2003
-24.09.2012
-22.09.2003
-24.09.2012
-22.09.2003
-24.09.2012
-22.09.2003
-24.09.2012
-24.09.2012
-24.09.2012
-24.09.2012
-24.09.2012
-24.09.2012
-26.04.1992
-22.09.2003
-22.09.2003
-24.09.2012
-24.09.2012
-24.09.2012
-24.09.2012
-24.09.2012
-24.09.2012
-22.09.2003
-22.09.2003
-26.04.1992
-22.09.2003
-26.04.1992
-26.04.1992
-22.09.2003
-24.09.2012
-24.09.2012
-22.09.2003
-22.09.2003
-24.09.2012
-24.09.2012
-24.09.2012
-22.09.2003
-
-Inkrafttreten
-01.01.1993
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2013
-01.01.2004
-01.01.2013
-01.01.2004
-01.01.2013
-01.01.2004
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.1993
-01.01.2004
-01.01.2004
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2004
-01.01.2004
-01.01.1993
-01.01.2004
-01.01.1993
-01.01.1993
-01.01.2004
-01.01.2013
-01.01.2013
-01.01.2004
-01.01.2004
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2004
-
-Änderung
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-totalrevidiert
-Titel geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-totalrevidiert
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-
-Lf. Nr. / Abl.
-397 / 1992, S. 332
-849 / 2003, S. 1055
-849 / 2003, S. 1055
-849 / 2003, S. 1055
-849 / 2003, S. 1055
-849 / 2003, S. 1055
-849 / 2003, S. 1055
-1235 / 2012, S. 1124
-1235 / 2012, S. 1124
-1235 / 2012, S. 1124
-849 / 2003, S. 1055
-849 / 2003, S. 1055
-849 / 2003, S. 1055
-1235 / 2012, S. 1124
-849 / 2003, S. 1055
-1235 / 2012, S. 1124
-849 / 2003, S. 1055
-1235 / 2012, S. 1124
-849 / 2003, S. 1055
-1235 / 2012, S. 1124
-1235 / 2012, S. 1124
-1235 / 2012, S. 1124
-1235 / 2012, S. 1124
-1235 / 2012, S. 1124
-1235 / 2012, S. 1124
-397 / 1992, S. 332
-849 / 2003, S. 1055
-849 / 2003, S. 1055
-1235 / 2012, S. 1124
-1235 / 2012, S. 1124
-1235 / 2012, S. 1124
-1235 / 2012, S. 1124
-1235 / 2012, S. 1124
-1235 / 2012, S. 1124
-849 / 2003, S. 1055
-849 / 2003, S. 1055
-397 / 1992, S. 332
-849 / 2003, S. 1055
-397 / 1992, S. 332
-397 / 1992, S. 332
-849 / 2003, S. 1055
-1235 / 2012, S. 1124
-1235 / 2012, S. 1124
-849 / 2003, S. 1055
-849 / 2003, S. 1055
-1235 / 2012, S. 1124
-1235 / 2012, S. 1124
-1235 / 2012, S. 1124
-849 / 2003, S. 1055
-
-11
-
-955.21
-Element
-Art. 20b
-Art. 21 Abs. 1
-Art. 21 Abs. 2
-Art. 21 Abs. 2
-Art. 21 Abs. 2
-Art. 22 Abs. 1
-Art. 23 Abs. 1
-Art. 26 Abs. 1
-Art. 27 Abs. 1
-
-12
-
-Ausserrhodische Gesetzessammlung
-
-Beschluss
-24.09.2012
-22.09.2003
-26.04.1992
-22.09.2003
-24.09.2012
-22.09.2003
-22.09.2003
-24.09.2012
-24.09.2012
-
-Inkrafttreten
-01.01.2013
-01.01.2004
-01.01.1993
-01.01.2004
-01.01.2013
-01.01.2004
-01.01.2004
-01.01.2013
-01.01.2013
-
-Änderung
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-Lf. Nr. / Abl.
-1235 / 2012, S. 1124
-849 / 2003, S. 1055
-397 / 1992, S. 332
-849 / 2003, S. 1055
-1235 / 2012, S. 1124
-849 / 2003, S. 1055
-849
-1235 / 2012, S. 1124
-1235 / 2012, S. 1124
+[^1]: bGS 111.1
+[^2]: StPO (SR 312.0)
