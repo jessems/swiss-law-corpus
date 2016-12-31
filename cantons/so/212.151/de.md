@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "212.151"
 title: "Einführungsgesetz über die BVG- und Stiftungsaufsicht"
 lang: "de"
-version: "2015-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/212.151/versions/4537/show_as_json"
+version: "2017-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/212.151/versions/4580/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16447"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz über die BVG- und Stiftungsaufsicht
 
 (EG Stiftungsaufsicht)
 
-Vom 08.11.2011 (Stand 01.01.2015)
+Vom 08.11.2011 (Stand 01.01.2017)
 
 Der Kantonsrat von Solothurn
 
@@ -157,7 +157,7 @@ beschliesst:
 
 <sup>2</sup> § 4 unterliegt der Genehmigung des Bundes.
 
-<sup>3</sup> Das Gesetzt tritt am 1. Januar 2016 ausser Kraft. Der Regierungsrat kann, sofern es die Verhandlungen zu einer Regionalisierung der BVG- und Stiftungsaufsicht erfordern, die Ausserkraftsetzung um maximal ein Jahr aufschieben.[^5]\*
+<sup>3</sup> Das Gesetz tritt am 1. Januar 2018 ausser Kraft.\*
 
 <sup>4</sup> …\*
 
@@ -189,6 +189,7 @@ GS 2011, 23
 | 12.11.2014 | 01.01.2015 | § 9 Abs. 1, h) | eingefügt | GS 2014, 66 |
 | 12.11.2014 | 01.01.2015 | § 19 Abs. 3 | geändert | GS 2014, 66 |
 | 12.11.2014 | 01.01.2015 | § 19 Abs. 4 | aufgehoben | GS 2014, 66 |
+| 09.11.2016 | 01.01.2017 | § 19 Abs. 3 | geändert | GS 2016, 40 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -199,10 +200,10 @@ GS 2011, 23
 | § 9 Abs. 1, g) | 12.11.2014 | 01.01.2015 | geändert | GS 2014, 66 |
 | § 9 Abs. 1, h) | 12.11.2014 | 01.01.2015 | eingefügt | GS 2014, 66 |
 | § 19 Abs. 3 | 12.11.2014 | 01.01.2015 | geändert | GS 2014, 66 |
+| § 19 Abs. 3 | 09.11.2016 | 01.01.2017 | geändert | GS 2016, 40 |
 | § 19 Abs. 4 | 12.11.2014 | 01.01.2015 | aufgehoben | GS 2014, 66 |
 
 [^1]: SR 210.
 [^2]: SR 831.40.
 [^3]: BGS 111.1.
 [^4]: BGS 126.511.31.
-[^5]: Mit RRB Nr. 2015/1213 vom 11. August 2015 wurde die Ausserkraftsetzung um ein Jahr aufgeschoben.
