@@ -4,8 +4,8 @@ sr: "916.140"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/833"
 title: "Verordnung vom 14. November 2007 über den Rebbau und die Einfuhr von Wein (Weinverordnung)"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/833/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-833-20150101-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/833/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-833-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 916.140
 
 (Weinverordnung)
-vom 14. November 2007 (Stand am 1. Januar 2015)
+vom 14. November 2007 (Stand am 1. Januar 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 60 Absatz 4, 63 Absätze 2, 4 und 5, 64 Absätze 1, 2 und 4,
@@ -56,6 +56,14 @@ b.
 
 die Hangneigung und -richtung;
 
+c.
+
+das Lokalklima;
+
+d.
+
+die Bodenbeschaffenheit;
+
 AS 2007 6267
 1
 SR 910.1
@@ -72,14 +80,6 @@ Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 916.140
 
 Landwirtschafte Produktion
-
-c.
-
-das Lokalklima;
-
-d.
-
-die Bodenbeschaffenheit;
 
 e.
 
@@ -158,10 +158,6 @@ e.
 
 die Rebsorten und deren Flächenanteile;
 
-916.140
-
-Weinverordnung
-
 f.
 
 die für die Rebfläche zulässigen Weinbezeichnungen;
@@ -169,6 +165,10 @@ die für die Rebfläche zulässigen Weinbezeichnungen;
 g.
 
 gegebenenfalls den Ausschluss der Rebfläche von der Weinerzeugung.
+
+916.140
+
+Weinverordnung
 
 2 Die Kantone können weitere Daten erheben.
 3 Sie können auf das Erfassen von Rebflächen, die gemäss Artikel 2 Absatz 4 ge-
@@ -237,6 +237,8 @@ die Krankheitsempfindlichkeit.
 2 Für Rebsorten, die der Weinerzeugung dienen, werden zusätzlich die sensorischen
 
 Eigenschaften der daraus hergestellten Weine geprüft.
+3 Das BLW erlässt die Ausführungsbestimmungen.
+
 5
 
 Ausdruck gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
@@ -247,8 +249,6 @@ Ausdruck gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 916.140
 
 Landwirtschafte Produktion
-
-3 Das BLW erlässt die Ausführungsbestimmungen.
 
 2. Abschnitt: …
 Art. 8–186
@@ -292,11 +292,21 @@ dem Namen eines Kantons oder eines geografischen Gebiets eines Kantons bezeichne
 2 Die Kantone legen die Anforderungen an die kontrollierten Ursprungsbezeichnun-
 
 gen fest; diese umfassen insbesondere:
+
 6
 7
 8
 
 4
+
+a.
+
+eine Abgrenzung des geografischen Gebiets, in welchem zumindest die
+Trauben produziert werden;
+
+b.
+
+ein Verzeichnis der zugelassenen Rebsorten;
 
 Aufgehoben durch Ziff. I der V vom 23. Okt. 2013, mit Wirkung seit 1. Jan. 2014
 (AS 2013 3965).
@@ -308,15 +318,6 @@ Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Aug. 2010
 916.140
 
 Weinverordnung
-
-a.
-
-eine Abgrenzung des geografischen Gebiets, in welchem zumindest die
-Trauben produziert werden;
-
-b.
-
-ein Verzeichnis der zugelassenen Rebsorten;
 
 c.
 
@@ -835,6 +836,9 @@ Pflichten der Kontrollstelle
 1 Die Kontrollstelle nimmt die Kontrolle entsprechend den möglichen Risiken vor.
 
 Dabei berücksichtigt sie insbesondere:
+
+19
+
 a.
 
 die festgestellten Risiken betreffend Mischung, Verschnitt und Einhaltung
@@ -872,10 +876,6 @@ i.
 
 mögliche besondere Witterungsbedingungen.
 
-2 Die Kontrollen müssen mindestens alle vier Jahre durchgeführt werden.
-
-19
-
 Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3965).
 
@@ -885,6 +885,7 @@ Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 
 Landwirtschafte Produktion
 
+2 Die Kontrollen müssen mindestens alle vier Jahre durchgeführt werden.
 3 Die Kontrollstelle hat ferner:
 
 a.
@@ -913,7 +914,9 @@ Kontrollstelle
 1 Mit der Durchführung der Kontrolle wird die Stiftung «Schweizer Weinhandels-
 
 kontrolle» (eidgenössische Kontrollstelle) beauftragt.20
-1bis Die eidgenössische Kontrollstelle handelt gemäss Leistungsvereinbarung mit
+1bis Die
+
+eidgenössische Kontrollstelle handelt gemäss Leistungsvereinbarung mit
 dem BLW. Die Vereinbarung regelt insbesondere die Pflichten der eidgenössischen
 Kontrollstelle, die Überwachung und den Datenschutz.21
 2 Bei Produzenten, die ausschliesslich ihre eigenen Produkte verarbeiten und verkau-
@@ -935,7 +938,6 @@ Kontrollkosten und Gebühren
 1 Die Kosten für die von der eidgenössischen Kontrollstelle vorgenommenen Kon-
 
 trollen gehen zu Lasten der Kontrollpflichtigen.
-
 20
 21
 22
@@ -1048,16 +1050,13 @@ Art. 43
 Ausnahmen von der Einfuhrbewilligungspflicht
 
 Keiner Generaleinfuhrbewilligung (GEB) bedürfen:
-a.
-
-Einfuhren von Naturweinen der Zolltarifnummern 2204.2921, 2922, 2931
-und 2932 im Rahmen des «contingent particulier»;
-
+a.29 Einfuhren von Naturweinen der Zolltarifnummern 2204.2221, 2222, 2231,
+2232, 2923, 2924, 2933 und 2934 im Rahmen des «contingent particulier »;
 b.
 
 Einfuhren aus dem eigenen Rebberg gemäss Artikel 46;
 
-c.29
+c.30
 
 Einfuhren von Süssweinen, Weinspezialitäten und Mistellen der Zolltarifnummer 2204.2150.
 
@@ -1073,8 +1072,22 @@ Ausnahme von Absatz 2 nur Personen zugeteilt, die:
 27
 28
 29
+30
 
 14
+
+Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3965).
+Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5843).
+Fassung gemäss Anhang 3 Ziff. 12 der V vom 10. Juni 2016 über die Änderung des
+Zolltarifs, in Kraft seit 1. Jan. 2017 (AS 2016 2445).
+Fassung gemäss Anhang 7 Ziff. 8 der Agrareinfuhrverordnung vom 26. Okt. 2011, in
+Kraft seit 1. Jan. 2012 (AS 2011 5325).
+
+916.140
+
+Weinverordnung
 
 a.
 
@@ -1083,17 +1096,6 @@ die Einfuhr gewerbsmässig betreiben; und
 b.
 
 die Pflichten nach Artikel 34 erfüllen.
-
-Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3965).
-Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 5843).
-Fassung gemäss Anhang 7 Ziff. 8 der Agrareinfuhrverordnung vom 26. Okt. 2011, in
-Kraft seit 1. Jan. 2012 (AS 2011 5325).
-
-916.140
-
-Weinverordnung
 
 2 Zollkontingentsanteile für das «contingent particulier» werden nur Personen zuge-
 
@@ -1121,7 +1123,7 @@ Rotwein (ohne das «contingent particulier» nach Absatz 3) werden in der Reihen
 3 Zollkontingentsanteile für das «contingent particulier» im Umfang von jährlich
 
 10 000 hl werden gemäss dem Französisch-Schweizerischen Protokoll vom 11. Juni
-196530 betreffend die Verwaltung des für die Belieferung der schweizerischen
+196531 betreffend die Verwaltung des für die Belieferung der schweizerischen
 Privatkundschaft mit französischen Weinen bestimmten Kontingentes zugeteilt. Die
 Einfuhren werden dem Zollkontingent nicht angerechnet.
 Art. 46
@@ -1131,7 +1133,8 @@ Einfuhren aus eigenem Rebberg
 1 Jährlich
 
 können 100 Liter Wein aus eigenem Rebberg der Zolltarifnummern
-2204.2921, 2922, 2931 und 2932 je Haushalt oder Betrieb zum Kontingentszollansatz (KZA) eingeführt werden, wenn:
+2204.2221, 2222, 2231, 2232, 2923, 2924, 2933 und 2934 je Haushalt oder Betrieb
+zum Kontingentszollansatz (KZA) eingeführt werden, wenn:32
 a.
 
 die Einfuhren in Behältnissen mit einem Fassungsvermögen von mehr als
@@ -1142,6 +1145,19 @@ b.
 dem BLW mit dem Gesuch um Einfuhren zum KZA ein amtlich beglaubigter Eigentumsnachweis der zuständigen ausländischen Behörde eingereicht wird.
 
 2 Die Einfuhren werden dem Zollkontingent nicht angerechnet.
+
+31
+32
+
+SR 0.946.293.492.1
+Fassung gemäss Anhang 3 Ziff. 12 der V vom 10. Juni 2016 über die Änderung des
+Zolltarifs, in Kraft seit 1. Jan. 2017 (AS 2016 2445).
+
+15
+
+916.140
+
+Landwirtschafte Produktion
 
 8. Abschnitt: Schlussbestimmungen
 Art. 47
@@ -1154,16 +1170,7 @@ andere Verwaltungen damit beauftragt sind.
 2 Die Organe der kantonalen Lebensmittelkontrolle vollziehen Artikel 19 und 21 bis
 
 24 dieser Verordnung gemäss der Lebensmittelgesetzgebung.
-30
-
-SR 0.946.293.492.1
-
-15
-
-916.140
 Art. 48
-
-Landwirtschafte Produktion
 
 Übergangsbestimmungen
 
@@ -1183,16 +1190,16 @@ Art. 49
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 28. Mai 199731 über die Kontrolle des Handels mit Wein und
-die Weinverordnung vom 7. Dezember 199832 werden aufgehoben.
+Die Verordnung vom 28. Mai 199733 über die Kontrolle des Handels mit Wein und
+die Weinverordnung vom 7. Dezember 199834 werden aufgehoben.
 Art. 50
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
-31
-32
+33
+34
 
 16
 
@@ -1204,7 +1211,7 @@ Ziff. II 102]
 
 Weinverordnung
 
-Anhang 133
+Anhang 135
 (Art. 19 Abs. 1)
 
 Weinspezifische Begriffe
@@ -1222,8 +1229,9 @@ Sélection
 de grains nobles
 
 Wein mit kontrollierter Ursprungsbezeichnung, erzeugt aus
-Trauben mit Edelfäulebefall. Der natürliche Mindestzuckergehalt wird von den Kantonen festgelegt. Er beträgt
-mindestens 26,0 % Brix. Jede Anreicherung bzw. Konzentration ist verboten.
+Trauben mit Edelfäulebefall. Der natürliche Mindestzuckergehalt
+wird von den Kantonen festgelegt. Er beträgt mindestens 26,0 %
+Brix. Jede Anreicherung bzw. Konzentration ist verboten.
 
 Beerli/Beerliwein
 
@@ -1237,34 +1245,52 @@ Bezeichnung für einen Wein mit kontrollierter Ursprungsbezeichnung nach der kan
 
 Eiswein/Vin de glace
 
-Wein mit kontrollierter Ursprungsbezeichnung aus zum
-Erntezeitpunkt am Stock gefrorenen Trauben, die vor dem
-Auftauen gekeltert werden. Die Lese muss bei einer Temperatur von –7 °C oder tiefer erfolgen. Jede Anreicherung
-oder Konzentration ist verboten. Alkoholgehalt von
+Wein mit kontrollierter Ursprungsbezeichnung aus zum Erntezeitpunkt am Stock gefrorenen Trauben, die vor dem Auftauen
+gekeltert werden. Die Lese muss bei einer Temperatur von –7 °C
+oder tiefer erfolgen. Jede Anreicherung oder Konzentration ist
+verboten. Alkoholgehalt von
 mindestens 15 % vol, bzw. mindestens 25,3 % Brix.
 
 Federweiss/
 Weissherbst
 
-Wein mit kontrollierter Ursprungsbezeichnung aus der
-Deutschschweiz, erzeugt aus roten Trauben, die vor oder
-zu Beginn der Gärung gepresst werden.
+Wein mit kontrollierter Ursprungsbezeichnung aus der Deutschschweiz, erzeugt aus roten Trauben, die vor oder zu Beginn der
+Gärung gepresst werden.
 
 Flétri, flétri sur souche
 
-Süsswein mit kontrollierter Ursprungsbezeichnung aus am
-Stock getrockneten Trauben mit einem potentiellen Alkoholgehalt von mindestens 13 % vol, dem weder Alkohol,
-Zucker oder Traubensaftkonzentrat zugesetzt wurde und
-der nach der normalen Gärung noch Restzucker enthält.
-Jede Anreicherung bzw. Konzentration ist verboten. Bezeichnungen wie mi-flétri, semi-flétri usw. sind nicht
-gestattet.
+Süsswein mit kontrollierter Ursprungsbezeichnung aus am Stock
+getrockneten Trauben mit einem potentiellen Alkoholgehalt von
+mindestens 13 % vol, dem weder Alkohol, Zucker oder Traubensaftkonzentrat zugesetzt wurde und der nach der normalen Gärung
+noch Restzucker enthält. Jede Anreicherung bzw. Konzentration
+ist verboten. Bezeichnungen wie mi-flétri, semi-flétri usw. sind
+nicht gestattet.
 
 Gletscherwein/
 Vin des Glaciers
 
 Wein aus dem Kanton Wallis mit kontrollierter Ursprungsbezeichnung nach kantonaler Gesetzgebung.
 
-33
+Œil-de-Perdrix
+
+Rosé-Wein mit kontrollierter Ursprungsbezeichnung, hergestellt
+aus Trauben der Sorte Blauburgunder. Er darf ausschliesslich mit
+bis zu 10 % Grau- oder Weissburgunder verschnitten werden.
+
+Passerillé/Strohwein/
+Sforzato
+
+Wein mit kontrollierter Ursprungsbezeichnung, hergestellt aus
+weissen oder roten, auf Stroh, Horden, Lattenkisten oder nach
+einer anderen geeigneten Methode getrockneten Trauben. Jede
+Anreicherung bzw. Konzentration ist verboten.
+
+Pressé doux/Süssdruck
+
+Rosé-Wein, hergestellt aus roten Trauben, die vor oderwährend
+des Gärungsbeginns gekeltert werden.
+
+35
 
 Fassung gemäss Ziff. II der V vom 4. Nov. 2009 (AS 2010 733). Bereinigt gemäss Ziff. II
 Abs. 2 der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3965).
@@ -1279,24 +1305,6 @@ Begriffe
 
 Begriffsbestimmungen
 
-Œil-de-Perdrix
-
-Rosé-Wein mit kontrollierter Ursprungsbezeichnung,
-hergestellt aus Trauben der Sorte Blauburgunder. Er darf
-ausschliesslich mit bis zu 10 % Grau- oder Weissburgunder verschnitten werden.
-
-Passerillé/Strohwein/
-Sforzato
-
-Wein mit kontrollierter Ursprungsbezeichnung, hergestellt
-aus weissen oder roten, auf Stroh, Horden, Lattenkisten
-oder nach einer anderen geeigneten Methode getrockneten
-Trauben. Jede Anreicherung bzw. Konzentration ist verboten.
-
-Pressé doux/Süssdruck
-
-Rosé-Wein, hergestellt aus roten Trauben, die vor oderwährend des Gärungsbeginns gekeltert werden.
-
 Primeur/Novello/ Vin
 nouveau
 
@@ -1305,31 +1313,32 @@ Wein, der vor Ende des Erntejahres verarbeitet und abgefüllt wird.
 Reserve/Réserve/
 Riserva/Reserva
 
-Wein mit kontrollierter Ursprungsbezeichnung nach kantonaler Gesetzgebung, der nach einem Reifungsprozess
-von mindestens 18 Monaten ab dem 1. Oktober des Erntejahres für Rotweine bzw. von 12 Monaten ab dem
-1. Oktober des Erntejahres für Weissweine auf den Markt
-gelangt.
+Wein mit kontrollierter Ursprungsbezeichnung nach kantonaler
+Gesetzgebung, der nach einem Reifungsprozess von mindestens
+18 Monaten ab dem 1. Oktober des Erntejahres für Rotweine bzw.
+von 12 Monaten ab dem 1. Oktober des Erntejahres für Weissweine auf den Markt gelangt.
 
 Spätlese/
 Vendange tardive/
 Vendemmia tardiva
 
-Wein mit kontrollierter Ursprungsbezeichnung aus Trauben, die nach Kriterien der kantonalen Gesetzgebungen
-geerntet werden. Der natürliche Zuckergehalt muss über
-dem Jahresdurchschnitt liegen.
+Wein mit kontrollierter Ursprungsbezeichnung aus Trauben, die
+nach Kriterien der kantonalen Gesetzgebungen geerntet werden.
+Der natürliche Zuckergehalt muss über dem Jahresdurchschnitt
+liegen.
 
 Sur lie(s)/auf der Hefe
 ausgebaut
 
-Wein, der während mindestens eines Winters auf Hefe
-ausgebaut wird.
+Wein, der während mindestens eines Winters auf Hefe ausgebaut
+wird.
 
 Trockenbeerenauslese
 
-Wein mit kontrollierter Ursprungsbezeichnung aus am
-Stock getrockneten Trauben, die nach Deutschschweizer
-Tradition geerntet und verarbeitet werden. Natürlicher
-Zuckergehalt von mindestens 34,3 % Brix. Jede
+Wein mit kontrollierter Ursprungsbezeichnung aus am Stock
+getrockneten Trauben, die nach Deutschschweizer Tradition
+geerntet und verarbeitet werden. Natürlicher Zuckergehalt von
+mindestens 34,3 % Brix. Jede
 Anreicherung bzw. Konzentration ist verboten.
 
 Village(s)
@@ -1338,10 +1347,10 @@ Bezeichnung für einen Wein mit kontrollierter Ursprungsbezeichnung nach der kan
 
 Vin doux naturel
 
-Synonym für Likörwein entsprechend einer genauen
-kantonalen Vorschrift betreffend Produktionsbeschränkung
-und Zuckergehalt. Jede Anreicherung bzw. Konzentration
-ist verboten.
+Synonym für Likörwein entsprechend einer genauen kantonalen
+Vorschrift betreffend Produktionsbeschränkung
+und Zuckergehalt. Jede Anreicherung bzw. Konzentration ist
+verboten.
 
 18
 
@@ -1349,7 +1358,7 @@ ist verboten.
 
 Weinverordnung
 
-Anhang 234
+Anhang 236
 (Art. 21 Abs. 5)
 
 Tabelle zur Umrechnung von Brixgraden und Oechslegraden
@@ -1619,7 +1628,7 @@ Referenztemperatur: 20 °C
 128.1
 129.1
 
-34
+36
 
 Fassung gemäss Ziff. II der V vom 4. Nov. 2009, in Kraft seit 1. Aug. 2010
 (AS 2010 733).
@@ -1630,7 +1639,7 @@ Fassung gemäss Ziff. II der V vom 4. Nov. 2009, in Kraft seit 1. Aug. 2010
 
 Landwirtschafte Produktion
 
-Anhang 335
+Anhang 337
 (Art. 23 Abs. 1 Bst. b)
 
 Traditionelle Bezeichnungen
@@ -1646,7 +1655,7 @@ Nostrano (TI und Misox)
 Salvagnin (VD)
 Païen oder Heida (VS)
 
-35
+37
 
 20
 
@@ -1656,9 +1665,9 @@ Fassung gemäss Ziff. II der V vom 4. Nov. 2009, in Kraft seit 1. Aug. 2010
 Weinverordnung
 
 916.140
-Anhang 436
+Anhang 438
 
-36
+38
 
 Aufgehoben durch Ziff. II Abs. 1 der V vom 23. Okt. 2013, mit Wirkung seit 1. Jan. 2014
 (AS 2013 3965).

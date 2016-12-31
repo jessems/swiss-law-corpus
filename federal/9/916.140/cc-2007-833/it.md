@@ -4,8 +4,8 @@ sr: "916.140"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/833"
 title: "Ordinanza del 14 novembre 2007 concernente la viticoltura e l'importazione di vino (Ordinanza sul vino)"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/833/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-833-20150101-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/833/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-833-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ concernente la viticoltura e l’importazione di vino
 916.140
 
 (Ordinanza sul vino)
-del 14 novembre 2007 (Stato 1° gennaio 2015)
+del 14 novembre 2007 (Stato 1° gennaio 2017)
 
 Il Consiglio federale svizzero,
 visti gli articoli 60 capoverso 4, 63 capoversi 2, 4 e 5, 64 capoversi 1, 2 e 4, 170
@@ -63,6 +63,10 @@ d.
 
 la natura del suolo;
 
+e.
+
+le condizioni idrologiche del suolo;
+
 RU 2007 6267
 1
 RS 910.1
@@ -77,18 +81,15 @@ Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 201
 1
 
 916.140
+f.
 
 Produzione agricola
 
-e.
-
-le condizioni idrologiche del suolo;
-
-f.
-
 l’importanza della superficie per quanto attiene alla protezione della natura.
 
-3 Per nuovi impianti non destinati alla produzione vinicola, i Cantoni possono sostituire l’obbligo dell’autorizzazione con l’obbligo della notifica.
+3 Per nuovi impianti non destinati alla produzione vinicola, i Cantoni possono sosti-
+
+tuire l’obbligo dell’autorizzazione con l’obbligo della notifica.
 4 Non abbisognano di autorizzazione i nuovi impianti unici di una superficie inferiore a 400 m2 i cui prodotti servono esclusivamente al fabbisogno privato del viticoltore, sempreché quest’ultimo non possieda né coltivi nessun’altra vigna. Il Cantone
 può nondimeno fissare una superficie inferiore a 400 m2 e prevedere l’obbligo di
 notifica.
@@ -118,10 +119,9 @@ singoli ceppi sono sostituiti e, per questo fatto, le iscrizioni nel catasto vit
 2 La notifica della ricostituzione di una superficie viticola deve contenere le infor-
 
 mazioni necessarie per l’iscrizione nel catasto viticolo.
-3
+3 Ricostituzioni di superfici viticole inferiori a 400 m2, i cui prodotti servono esclu-
 
-Ricostituzioni di superfici viticole inferiori a 400 m2, i cui prodotti servono esclusivamente al fabisogno privato del viticoltore, non sottostanno all’obbligo di notifica. Il Cantone può nondimeno prevedere in simili casi tale obbligo.
-
+sivamente al fabisogno privato del viticoltore, non sottostanno all’obbligo di notifica. Il Cantone può nondimeno prevedere in simili casi tale obbligo.
 4 Il Cantone disciplina la procedura di notifica.
 
 Art. 4
@@ -218,9 +218,6 @@ Ammissione nell’elenco dei vitigni
 1 Per ammettere una varietà nell’elenco dei vitigni sono determinanti in particolare
 
 le seguenti proprietà:
-
-5
-
 a.
 
 la resa per unità di superficie;
@@ -237,6 +234,11 @@ d.
 
 la resistenza alle malattie.
 
+2 Per le varietà destinate alla produzione vinicola, sono inoltre esaminate le proprietà
+
+organolettiche dei vini da essi prodotti.
+5
+
 Nuova espr. giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
 (RU 2013 3965). Di detta mod. é tenuto conto in tutto il presente testo.
 
@@ -246,9 +248,6 @@ Nuova espr. giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 201
 
 Produzione agricola
 
-2 Per le varietà destinate alla produzione vinicola, sono inoltre esaminate le proprietà
-
-organolettiche dei vini da essi prodotti.
 3 L’UFAG emana le disposizioni d’esecuzione.
 
 Sezione 2: ...
@@ -291,12 +290,16 @@ Vini a denominazione di origine controllata
 
 con il nome di un Cantone o di un’area geografica di un Cantone.
 2 I Cantoni fissano i requisiti applicabili alle DOC; queste ultime devono prevedere:
+
+a.
 6
 7
 8
 
 4
 
+una delimitazione dell’area geografica nella quale è prodotta al minimo
+l’uva;
 Abrogati dal n. I dell’O del 23 ott. 2013, con effetto dal 1° gen. 2014 (RU 2013 3965).
 Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° ago. 2010
 (RU 2010 733).
@@ -306,11 +309,6 @@ Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° ago. 2010
 916.140
 
 O sul vino
-
-a.
-
-una delimitazione dell’area geografica nella quale è prodotta al minimo
-l’uva;
 
 b.
 
@@ -405,25 +403,6 @@ alle rese seguenti:
 Vitigni bianchi
 kg/m2
 
-9
-10
-
-Vitigni rossi
-kg/m2
-
-Introdotto dal n. I dell’O del 4 nov. 2009, in vigore dal 1° ago. 2010 (RU 2010 733).
-Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° ago. 2010
-(RU 2010 733).
-
-5
-
-916.140
-
-Produzione agricola
-
-Vitigni bianchi
-kg/m2
-
 Vitigni rossi
 kg/m2
 
@@ -439,7 +418,26 @@ Regione Svizzera tedesca
 
 1,2
 
+9
+10
+
+Introdotto dal n. I dell’O del 4 nov. 2009, in vigore dal 1° ago. 2010 (RU 2010 733).
+Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° ago. 2010
+(RU 2010 733).
+
+5
+
+916.140
+
+Produzione agricola
+
 Regione Svizzera italiana
+
+Vitigni bianchi
+kg/m2
+
+Vitigni rossi
+kg/m2
 
 1,2
 
@@ -1060,16 +1058,13 @@ Art. 43
 Eccezione al regime del permesso d’importazione
 
 Un permesso generale d’importazione (PGI) non è necessario nei seguenti casi:
-a.
-
-importazioni di vini naturali delle voci di tariffa 2204.2921, 2922, 2931 e
-2932 nell’ambito del «contingent particulier»;
-
+a.32 importazioni di vini naturali delle voci di tariffa 2204.2221, 2222, 2231,
+2232, 2923, 2924, 2933 e 2934 nell’ambito del «contingent particulier»;
 b.
 
 importazioni provenienti dai vigneti propri secondo l’articolo 46;
 
-c.32 importazioni di vini dolci, di specialità e di mistelle della voce di tariffa
+c.33 importazioni di vini dolci, di specialità e di mistelle della voce di tariffa
 2204.2150.
 Art. 44
 
@@ -1105,13 +1100,13 @@ Assegnazione delle quote del contingente doganale
 
 (senza il «contingent particulier» menzionato nel capoverso 3) sono assegnate in
 base all’ordine di accettazione delle dichiarazioni doganali d’importazione.
-2 Si rinuncia a disciplinare la ripartizione del contingente doganale per il succo
-
-d’uva.
 32
+33
 
 14
 
+Nuovo testo giusta il n. 12 dell’all. 3 all’O del 10 giu. 2016 concernente la modifica della
+tariffa doganale, in vigore dal 1° gen. 2017 (RU 2016 2445).
 Nuovo testo giusta il n. 8 dell’all. 7 all’O del 26 ott. 2011 sulle importazioni agricole,
 in vigore dal 1° gen. 2012 (RU 2011 5325).
 
@@ -1119,9 +1114,12 @@ in vigore dal 1° gen. 2012 (RU 2011 5325).
 
 O sul vino
 
+2 Si rinuncia a disciplinare la ripartizione del contingente doganale per il succo
+
+d’uva.
 3 Le quote del «contingent particulier» sono assegnate ogni anno per un volume di
 
-10 000 hl secondo il protocollo franco-svizzero dell’11 giugno 196533 concernente
+10 000 hl secondo il protocollo franco-svizzero dell’11 giugno 196534 concernente
 l’amministrazione di vini francesi destinati alla clientela particolare svizzera. Le
 importazioni non sono computate nel contingente doganale.
 Art. 46
@@ -1130,8 +1128,8 @@ Importazioni provenienti da vigneti propri
 
 1 Ogni anno possono essere importati 100 litri di vino proveniente da vigneti propri
 
-delle voci di tariffa 2204.2921, 2931 e 2932 per economia domestica o azienda
-all’ADC a condizione che:
+delle voci di tariffa 2204.2221, 2222, 2231, 2232, 2923, 2924, 2933 e 2934 per
+economia domestica o azienda all’ADC a condizione che:35
 a.
 
 i vini siano importati in recipienti di capacità superiore a 2 litri, e
@@ -1171,17 +1169,14 @@ Art. 49
 
 Diritto vigente: abrogazione
 
-L’ordinanza del 28 maggio 199734 sul controllo del commercio dei vini e
-l’ordinanza del 7 dicembre 199835 sul vino sono abrogate.
-
-33
+L’ordinanza del 28 maggio 199736 sul controllo del commercio dei vini e
+l’ordinanza del 7 dicembre 199837 sul vino sono abrogate.
 34
 35
 
 RS 0.946.293.492.1
-[RU 1997 1182, 1999 303 n. I 9, 2002 1382, 2003 1761, 2004 4911, 2006 4705
-n. II 102]
-[RU 1999 86, 2002 1097, 2003 1757 4915, 2005 2159, 2007 1469 all. 4 n. 53]
+Nuovo testo giusta il n. 12 dell’all. 3 all’O del 10 giu. 2016 concernente la modifica della
+tariffa doganale, in vigore dal 1° gen. 2017 (RU 2016 2445).
 
 15
 
@@ -1194,13 +1189,20 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2008.
 
+36
+37
+
 16
+
+[RU 1997 1182, 1999 303 n. I 9, 2002 1382, 2003 1761, 2004 4911, 2006 4705
+n. II 102]
+[RU 1999 86, 2002 1097, 2003 1757 4915, 2005 2159, 2007 1469 all. 4 n. 53]
 
 916.140
 
 O sul vino
 
-Allegato 136
+Allegato 138
 (art. 19 cpv. 1)
 
 Termini vinicoli specifici
@@ -1261,7 +1263,7 @@ Vin des Glaciers
 Vino del Cantone Vallese a denominazione di origine
 controllata definita dalla legislazione cantonale.
 
-36
+38
 
 Nuovo testo giusta il n. II dell’O del 4 nov. 2009 (RU 2010 733). Aggiornato dal n. II
 cpv. 2 dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3965).
@@ -1350,7 +1352,7 @@ e la concentrazione sono vietati.
 
 O sul vino
 
-Allegato 237
+Allegato 239
 (art. 21 cpv. 5)
 
 Tavola di conversione dei gradi Brix e dei gradi Oechslé
@@ -1620,7 +1622,7 @@ Temperatura di riferimento: 20 °C
 128.1
 129.1
 
-37
+39
 
 Nuovo testo giusta il n. II dell’O del 4 nov. 2009, in vigore dal 1° ago. 2010
 (RU 2010 733).
@@ -1631,7 +1633,7 @@ Nuovo testo giusta il n. II dell’O del 4 nov. 2009, in vigore dal 1° ago. 201
 
 Produzione agricola
 
-Allegato 338
+Allegato 340
 (art. 23 cpv. 1 lett. b)
 
 Denominazioni tradizionali
@@ -1647,7 +1649,7 @@ Nostrano (TI e Mesolcina)
 Salvagnin (VD)
 Païen o Heida (VS)
 
-38
+40
 
 20
 
@@ -1658,10 +1660,10 @@ Nuovo testo giusta il n. II dell’O del 4 nov. 2009, in vigore dal 1° ago. 201
 
 O sul vino
 
-Allegato 439
+Allegato 441
 ...
 
-39
+41
 
 Abrogato dal n. II cpv. 1 dell’O del 23 ott. 2013, con effetto dal 1° gen. 2014
 (RU 2013 3965).
