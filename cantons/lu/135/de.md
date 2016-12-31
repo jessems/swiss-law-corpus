@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "135"
 title: "Reglement der Luzerner Pensionskasse"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/62653/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/62656/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11857"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 135
 Reglement
 der Luzerner Pensionskasse
 (LUPK-Reglement)
-vom 12. Dezember 2013 (Stand 1. Januar 2014)
+vom 12. Dezember 2013 (Stand 1. Januar 2017)
 
 1 Allgemeine Bestimmungen
 Art. 1
@@ -80,8 +80,8 @@ BVG: Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvor
 q.
 FZG: Bundesgesetz über die Freizügigkeit in der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge vom 17. Dezember 1993 (Freizügigkeitsgesetz) 2
 r.
-AHVG: Bundesgesetz über die Alters- und Hinterlassenenversicherung vom 20.
-Dezember 19463
+AHVG: Bundesgesetz über die Alters- und Hinterlassenenversicherung vom
+20. Dezember 19463
 s.
 IVG: Bundesgesetz über die Invalidenversicherung vom 19. Juni 1959 4
 2
@@ -111,20 +111,19 @@ nicht von Gesetzes wegen bei der LUPK versichert ist, zu den Bedingungen dieses 
 Übernahme von pensionierten Versicherten. Kommt keine Einigung zustande, entscheidet ein dreiköpfiges Schiedsgericht. Die anschlusswillige Gemeinde und die LUPK bezeichnen je einen Schiedsrichter oder eine Schiedsrichterin; diese wählen das Präsidium.
 4
 
-Der Vorstand entscheidet frei über den Anschluss weiterer Arbeitgeber.
-
 1
-
-SR [SR|831.40]]. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-SR 831.42. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-SR 831.10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-SR 831.20. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-SR 211.231
-
 2
 3
 4
 5
+
+Der Vorstand entscheidet frei über den Anschluss weiterer Arbeitgeber.
+
+SR 831.40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+SR 831.42. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+SR 831.10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+SR 831.20. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+SR 211.231
 
 Nr. 135
 
@@ -1029,30 +1028,34 @@ Bei verheirateten Versicherten wird die Barauszahlung nur mit schriftlicher Zust
 der Ehegattin oder des Ehegatten ausgerichtet. Kann die Zustimmung nicht eingeholt
 werden oder wird sie ohne triftigen Grund verweigert, kann das Gericht angerufen werden.
 
-2.3.2 Freizügigkeitsähnliche Leistungen
+2.3.2 Freizügigkeitsähnliche Leistungen und Vorsorgeausgleich
+bei Scheidung *
 Art. 45
 
-Freizügigkeitsähnliche Leistungen
+Freizügigkeitsähnliche Leistungen und Vorsorgeausgleich bei Scheidung *
+1
 Freizügigkeitsähnliche Leistungen der LUPK sind:
 a.
 Vorbezug gemäss Art. 46,
 b.
 Verpfändung gemäss Art. 46 und
-c.
-Zahlung zur Deckung scheidungsrechtlicher Ansprüche.
+c. * Zahlung zur Deckung des Vorsorgeausgleichs, wenn im Zeitpunkt der Scheidung
+der Vorsorgefall noch nicht eingetreten ist.
 2
 Die freizügigkeitsähnlichen Leistungen richten sich nach dem Bundesrecht, insbesondere die Sicherstellung des Vorsorgezwecks, die Rückzahlung und die Besteuerung.
-1
+
+Nr. 135
+
+19
 
 3
 
 Bei einem Vorbezug im Rahmen der Wohneigentumsförderung oder bei der Übertragung von Mitteln infolge Ehescheidung wird das Altersguthaben (und anteilmässig das
 Altersguthaben gemäss BVG) um den überwiesenen Betrag herabgesetzt. Bei der Berechnung des Mindestbetrages gemäss Art. 17 FZG (Art. 43.3a) wird der ausbezahlte
 Betrag wie eine negative Eintrittsleistung behandelt.
+4
 
-Nr. 135
-
-19
+Der Vorstand erlässt in einem speziellen Reglement die Bestimmungen zum Vorsorgeausgleich, wenn der Vorsorgefall im Zeitpunkt der Scheidung schon eingetreten ist. *
 
 Art. 46
 
@@ -1113,53 +1116,78 @@ Total
 25–29
 30–34
 35–41
+
+1,20 %
+1,20 %
+1,20 %
+1,20 %
+
+1,20 %
+1,20 %
+1,20 %
+1,20 %
+
+1,20 %
+6,75 %
+7,80 %
+8,90 %
+
+0,00 %
+5,55 %
+6,60 %
+7,70 %
+
+1,20 %
+6,75 %
+7,80 %
+8,90 %
+
+0,00 %
+5,55 %
+6,60 %
+7,70 %
+
+20
+
+Nr. 135
+
+Massgebendes Alter
+
+Beiträge Ver- Beiträge Ver- Beiträge Versicherte: Risi- sicherte: Al- sicherte: Toko (1,1%) /
+ter
+tal
+Verwaltung
+(0.1%)
+
+Beiträge
+Beiträge
+Arbeitgeber: Arbeitgeber:
+Risiko (1,1%) Alter
+/ Verwaltung
+(0.1%)
+
+Beiträge
+Arbeitgeber:
+Total
+
 42–65
 
 1,20 %
-1,20 %
-1,20 %
-1,20 %
-1,20 %
 
 1,20 %
-1,20 %
-1,20 %
-1,20 %
-1,20 %
 
-1,20 %
-6,75 %
-7,80 %
-8,90 %
 13,00 %
 
-0,00 %
-5,55 %
-6,60 %
-7,70 %
 8,70 %
 
-1,20 %
-6,75 %
-7,80 %
-8,90 %
 9,90 %
 
-0,00 %
-5,55 %
-6,60 %
-7,70 %
 11,80 %
 
 Die Beiträge der Arbeitgeber für die Finanzierung der AHV-Ersatzrente nach dem
 vollendeten 62. Lebensjahr berechnen sich gemäss Art. 49 dieses Reglements und werden separat erhoben.
 Die Beiträge der Versicherten mit dem Versicherungsplan Plus richten sich nach Anhang
 1.
-
-20
-
-Nr. 135
-
 2
 
 Der Vorstand kann die Beiträge der Versicherten und der Arbeitgeber für die Risikoleistungen von je 1,1 Prozent auf höchstens je 1,5 Prozent erhöhen.
@@ -1199,6 +1227,14 @@ Versicherten.
 
 Die Sanierungsbeiträge werden jeweils mindestens während eines ganzen Kalenderjahres erhoben.
 
+8
+
+SRL Nr. 51. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+Nr. 135
+
+21
+
 Art. 49
 
 Finanzierung der nach dem 62. Lebensjahr bezogenen AHV-Ersatzrente
@@ -1211,14 +1247,6 @@ Die Kosten der nach dem 62. Lebensjahr bezogenen AHV-Ersatzrenten gemäss Art.
 Die LUPK führt über die nach dem 62. Lebensjahr bezogenen AHV-Ersatzrenten eine
 Sonderrechnung. Sie bestimmt aufgrund der durchschnittlichen Aufwendungen jährlich
 die entstehenden Kosten und setzt die Beiträge der Arbeitgeber in Prozenten der versicherten Besoldungen fest.
-
-8
-
-SRL Nr. 51. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-Nr. 135
-
-21
 
 Art. 50
 
@@ -1245,11 +1273,10 @@ Arbeitgeber eine freiwillige Eintrittsleistung für diese erbringen.
 
 Art. 51
 1
+2
 
 Höhe der freiwilligen Eintrittsleistungen
 Die LUPK kann für freiwillige Eintrittsleistungen einen Mindestbetrag festlegen.
-
-2
 
 Die freiwillige Eintrittsleistung entspricht höchstens einem der folgenden Beträge:
 a.
@@ -1263,7 +1290,13 @@ bei einem Einkauf auf den Zeitpunkt des Altersrücktrittes vor dem Rentenalter:
 Betrag, der zur Erhöhung der Altersrente auf die versicherte Invalidenrente (Art.
 39) erforderlich ist; dieser Betrag erhöht sich gegebenenfalls um das Kapital zur
 Finanzierung der AHV-Ersatzrente durch die versicherte Person (Art. 28).
+
+22
+
+Nr. 135
+
 3
+
 Hat die versicherte Person Vorbezüge für Wohneigentum getätigt, dürfen freiwillige
 Eintrittsleistungen erst erbracht werden, wenn die Vorbezüge zurückbezahlt sind. Ist die
 Rückzahlung des Vorbezugs nach Art. 30d Absatz 3a BVG nicht mehr zulässig, kann die
@@ -1278,14 +1311,7 @@ für die Altersleistungen am 1. Januar nach der Vollendung des 24. Lebensjahres,
 b.
 für die Risikoleistungen und für die AHV-Ersatzrenten am 1. Januar nach der
 Vollendung des 17. Lebensjahres.
-1
-
-22
-
-Nr. 135
-
 2
-
 Die Beitragspflicht endet, wenn
 a.
 die Versicherung endet,
@@ -1293,6 +1319,7 @@ b.
 Versicherte eine ganze Alters- oder eine ganze Invalidenrente beziehen,
 c.
 Versicherte das 65. Lebensjahr vollendet haben.
+1
 
 Art. 53
 1
@@ -1322,34 +1349,21 @@ und Grundsätze der LUPK sowie die Mittel zu deren Erfüllung. Er sorgt für die
 Der Vorstand nimmt insbesondere folgende Aufgaben wahr:
 a.
 Festlegung des Finanzierungssystems,
-b.
-Festlegung von Leistungszielen und Vorsorgeplänen sowie der Grundsätze für die
-Verwendung der freien Mittel,
-c.
-Erlass und Änderung von Reglementen und Weisungen,
-d.
-Erstellung und Genehmigung der Jahresrechnung,
-e.
-Festlegung der Zinssätze und der übrigen technischen Grundlagen,
-f.
-Festlegung der Organisation,
-g.
-Ausgestaltung des Rechnungswesens,
-h.
-Bestimmung des Versichertenkreises und Sicherstellung ihrer Information,
-i.
-Sicherstellung der Erstausbildung und Weiterbildung der Arbeitnehmer- und
-Arbeitgebervertretungen,
-j.
-Ernennung und Abberufung der mit der Geschäftsführung betrauten Personen,
-k.
-Wahl und Abberufung des Experten oder der Expertin für berufliche Vorsorge und
-der Revisionsstelle,
 9
 
 SRL Nr. 680
 
 Nr. 135
+b.
+c.
+d.
+e.
+f.
+g.
+h.
+i.
+j.
+k.
 l.
 m.
 n.
@@ -1359,6 +1373,19 @@ q.
 
 23
 
+Festlegung von Leistungszielen und Vorsorgeplänen sowie der Grundsätze für die
+Verwendung der freien Mittel,
+Erlass und Änderung von Reglementen und Weisungen,
+Erstellung und Genehmigung der Jahresrechnung,
+Festlegung der Zinssätze und der übrigen technischen Grundlagen,
+Festlegung der Organisation,
+Ausgestaltung des Rechnungswesens,
+Bestimmung des Versichertenkreises und Sicherstellung ihrer Information,
+Sicherstellung der Erstausbildung und Weiterbildung der Arbeitnehmer- und
+Arbeitgebervertretungen,
+Ernennung und Abberufung der mit der Geschäftsführung betrauten Personen,
+Wahl und Abberufung des Experten oder der Expertin für berufliche Vorsorge und
+der Revisionsstelle,
 Entscheid über die ganze oder teilweise Rückdeckung der LUPK und über den allfälligen Rückversicherer,
 Festlegung der Ziele und Grundsätze der Vermögensverwaltung sowie der Durchführung und Überwachung des Anlageprozesses,
 periodische Überprüfung der mittel- und langfristigen Übereinstimmung zwischen
@@ -1369,11 +1396,10 @@ Entscheid über die Anpassung der Renten an die Preisentwicklung.
 
 Art. 55
 1
+2
 
 Zusammensetzung
 Der Vorstand besteht aus zwölf Personen.
-
-2
 
 Sechs Mitglieder sowie ein erstes und zweites Ersatzmitglied werden unter Beachtung
 der folgenden Vorschriften von der Versammlung der Versicherten als Arbeitnehmervertretung für eine Amtsdauer von vier Jahren gewählt:
@@ -1394,6 +1420,11 @@ mehr wahrnehmen, tritt an seine Stelle für den Rest der Amtsperiode das Ersatzm
 3
 Sechs Personen werden vom Regierungsrat als Arbeitgebervertretung bestimmt. Die
 Gemeinden und die angeschlossenen Arbeitgeber sollen im Vorstand angemessen vertreten sein.
+
+24
+
+Nr. 135
+
 4
 
 Der Vorstand wählt das Präsidium und das Vizepräsidium für eine Amtsdauer von vier
@@ -1413,10 +1444,6 @@ Ausschuss
 Die Präsidentin oder der Präsident, die Vizepräsidentin oder der Vizepräsident und
 zwei weitere Mitglieder bilden den Vorstandsausschuss.
 1
-
-24
-
-Nr. 135
 
 2
 
@@ -1451,6 +1478,10 @@ c.
 Antragstellung zuhanden des Vorstandes.
 1
 
+Nr. 135
+
+25
+
 Art. 60
 
 Versammlung der Versicherten
@@ -1472,10 +1503,7 @@ Die Versammlung der Versicherten wird durch den Vorstand einberufen. Die Einladu
 
 Die Präsidentin oder der Präsident des Vorstandes leitet in der Regel die Versammlung.
 
-Nr. 135
 3
-
-25
 
 Wahlen und Beschlüsse bedürfen des absoluten Mehrs der Stimmen.
 
@@ -1515,6 +1543,14 @@ b.
 die reglementarischen versicherungstechnischen Bestimmungen über die Leistungen und die Finanzierung den gesetzlichen Vorschriften entsprechen.
 1
 
+10
+
+SRL Nr. 200a
+
+26
+
+Nr. 135
+
 Art. 66
 
 Haftung der mit der Verwaltung, Geschäftsführung und Kontrolle
@@ -1528,17 +1564,7 @@ Schäden, die sie den Anspruchsberechtigten und Dritten verursacht haben, richte
 nach dem Haftungsgesetz vom 13. September 198811. Dieses regelt auch den Rückgriff.
 3
 
-10
-11
-
 Die Haftung der Revisionsstelle richtet sich nach Art. 52 Absatz 4 BVG.
-
-SRL Nr. 200a
-SRL Nr. 23
-
-26
-
-Nr. 135
 
 5 Verfahren und Rechtspflege
 Art. 67
@@ -1568,6 +1594,16 @@ Zuständigkeit der Aufsichtsbehörde gemäss Art. 62 BVG.
 Vor der Einreichung der Klage soll die klagende Person der LUPK die Klagebegehren
 und die Gründe schriftlich mitteilen. Die LUPK nimmt innert 30 Tagen zu den Klagebegehren Stellung.
 
+11
+12
+
+SRL Nr. 23
+SRL Nr. 40
+
+Nr. 135
+
+27
+
 6 Übergangs- und Schlussbestimmungen
 Art. 70
 
@@ -1587,53 +1623,91 @@ Absatz 3b des Personalgesetzes erlassen.
 
 2
 
-12
 13
 
 Das Reglement tritt am 1. Januar 2014 in Kraft. Es ist zu veröffentlichen.
 
-SRL Nr. 40
 SRL Nr. 131
-
-Nr. 135
-
-27
-
-Änderungstabelle - nach Paragraf
-Element
-Erlass
-
-Beschlussdatum
-12.12.2013
-
-Inkrafttreten
-01.01.2014
-
-Änderung
-Erstfassung
-
-Fundstelle G
-G 2013 648
 
 28
 
 Nr. 135
 
-Änderungstabelle - nach Beschlussdatum
+Änderungstabelle - nach Paragraf
+Element
+Erlass
+Titel 2.3.2
+Art. 45
+Art. 45 Abs. 1, c.
+Art. 45 Abs. 4
+
 Beschlussdatum
 12.12.2013
+02.11.2016
+02.11.2016
+02.11.2016
+02.11.2016
 
 Inkrafttreten
 01.01.2014
-
-Element
-Erlass
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Änderung
 Erstfassung
+geändert
+Titel geändert
+geändert
+eingefügt
 
 Fundstelle G
 G 2013 648
+G 2016-57
+G 2016-57
+G 2016-57
+G 2016-57
+
+Nr. 135
+
+29
+
+Änderungstabelle - nach Beschlussdatum
+Beschlussdatum
+12.12.2013
+02.11.2016
+02.11.2016
+02.11.2016
+02.11.2016
+
+Inkrafttreten
+01.01.2014
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+Element
+Erlass
+Titel 2.3.2
+Art. 45
+Art. 45 Abs. 1, c.
+Art. 45 Abs. 4
+
+Änderung
+Erstfassung
+geändert
+Titel geändert
+geändert
+eingefügt
+
+Fundstelle G
+G 2013 648
+G 2016-57
+G 2016-57
+G 2016-57
+G 2016-57
 
 Anhang 1
 01.01.2014
