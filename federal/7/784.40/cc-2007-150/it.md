@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/150"
 title: "Legge federale del 24 marzo 2006 sulla radiotelevisione (LRTV)"
 short: "LRTV"
 lang: "it"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/150/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-150-20160701-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/150/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-150-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla radiotelevisione
 784.40
 
 (LRTV)
-del 24 marzo 2006 (Stato 1° luglio 2016)
+del 24 marzo 2006 (Stato 1° gennaio 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 71, 92 e 93 della Costituzione federale1 (Cost.);
@@ -33,8 +33,8 @@ Campo d’applicazione
 la ricezione di programmi radiotelevisivi (programmi). Per quanto la presente legge
 non disponga altrimenti, la trasmissione di programmi mediante tecniche di telecomunicazione è retta dalla legge del 30 aprile 19973 sulle telecomunicazioni (LTC).
 2 La presente legge non è applicabile alle offerte che hanno una portata editoriale
-
 limitata. Il Consiglio federale definisce i criteri.
+
 Art. 2
 
 Definizioni
@@ -70,7 +70,7 @@ FF 2003 1399
 RS 784.10
 4
 Introdotta dal n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131;
-FF 2013 4236).
+FF 2013 4237).
 
 1
 
@@ -138,7 +138,7 @@ p.7 canone radiotelevisivo: il canone di cui all’articolo 68 capoverso 1.
 RS 0.784.405
 RS 784.10
 Introdotta dal n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131;
-FF 2013 4236).
+FF 2013 4237).
 
 Radiotelevisione. LF
 
@@ -176,6 +176,7 @@ morale pubblica, né esaltare o banalizzare la violenza.
 tamente fatti e avvenimenti, in modo da consentire al pubblico di formarsi una propria
 opinione. I pareri personali e i commenti devono essere riconoscibili come tali.
 3 Le trasmissioni non devono compromettere la sicurezza interna o esterna della
+
 Confederazione o dei Cantoni, l’ordine costituzionale o l’adempimento degli impegni internazionali della Svizzera.
 4 I programmi delle emittenti concessionarie devono rappresentare in modo adeguato
 la pluralità degli avvenimenti e delle opinioni nell’insieme delle loro trasmissioni
@@ -186,9 +187,9 @@ di pluralità.
 9
 
 Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016
-2131; FF 2013 4236).
+2131; FF 2013 4237).
 Introdotta dal n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131;
-FF 2013 4236).
+FF 2013 4237).
 
 3
 
@@ -258,13 +259,13 @@ massimo. Questo obbligo si applica anche alle emittenti di programmi televisivi
 4
 
 Introdotta dal n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131;
-FF 2013 4236).
+FF 2013 4237).
 Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016
-2131; FF 2013 4236).
+2131; FF 2013 4237).
 Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016
-2131; FF 2013 4236).
+2131; FF 2013 4237).
 Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016
-2131; FF 2013 4236).
+2131; FF 2013 4237).
 
 Radiotelevisione. LF
 
@@ -272,11 +273,11 @@ Radiotelevisione. LF
 
 esteri che propongono finestre di programmi nazionali o destinati alle regioni linguistiche e che trasmettono film. Esso non si applica tuttavia alla SSR.14
 3 Le emittenti di programmi televisivi nazionali o destinati alle regioni linguistiche
-
 devono adattare una parte adeguata delle loro trasmissioni alle esigenze degli audiolesi e degli ipovedenti.
-4 Le emittenti televisive regionali titolari di una concessione sottotitolano le principali trasmissioni informative. Il Consiglio federale definisce la portata dell’obbligo.
-Le spese per l’adattamento delle trasmissioni per gli audiolesi sono finanziate interamente mediante il canone radiotelevisivo (art. 68a).15
+4 Le emittenti televisive regionali titolari di una concessione sottotitolano le princi-
 
+pali trasmissioni informative. Il Consiglio federale definisce la portata dell’obbligo.
+Le spese per l’adattamento delle trasmissioni per gli audiolesi sono finanziate interamente mediante il canone radiotelevisivo (art. 68a).15
 Art. 8
 
 Obblighi di diffusione
@@ -312,10 +313,10 @@ i particolari nelle concessioni della SSR e delle emittenti radiofoniche conform
 17
 18
 
-Nuovo testo del per. giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016
-(RU 2016 2131; FF 2013 4236).
+Nuovo testo del per. giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU
+2016 2131; FF 2013 4237).
 Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131;
-FF 2013 4236).
+FF 2013 4237).
 Nuovo testo giusta il n. 6 dell’all. alla LF del 26 set. 2014, in vigore dal 1° gen. 2016
 (RU 2015 3977; FF 2013 6069).
 Nuovo testo giusta il n. 6 dell’all. alla LF del 26 set. 2014, in vigore dal 1° gen. 2016
@@ -356,7 +357,7 @@ b.19
 le bevande alcoliche che soggiacciono alla legge del 21 giugno 193220 sull’alcool; il Consiglio federale dispone altre limitazioni intese a tutelare la
 salute e i giovani;
 
-c.21 …
+c. 21 ...
 d.
 
 i partiti politici, le persone che occupano cariche politiche o che si candidano
@@ -407,8 +408,8 @@ sioni pubblicitarie.
 Nuovo testo giusta il n. I della LF del 25 set. 2009, in vigore dal 1° feb. 2010
 (RU 2010 371 372; FF 2008 7853).
 RS 680
-Abrogata dal n. I della LF del 25 set. 2009, con effetto dal 1° feb. 2010 (RU 2010 371
-372; FF 2008 7853).
+Abrogata dal n. I della LF del 25 set. 2009, con effetto dal 1° feb. 2010
+(RU 2010 371 372; FF 2008 7853).
 RS 812.21
 
 Radiotelevisione. LF
@@ -427,8 +428,8 @@ Le deroghe non devono pregiudicare l’integrità complessiva e il valore della 
 
 un’ora di programma. Il Consiglio federale disciplina le eccezioni.23
 3 Nel disciplinare le deroghe ai principi di cui ai capoversi 1 e 2 il Consiglio federale
-
 tiene conto dei seguenti criteri:
+
 a.
 
 mandati di prestazioni delle emittenti;
@@ -477,8 +478,8 @@ livello federale, cantonale e comunale è vietata.
 24
 
 Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016
-(RU 2016 2131; FF 2013 4236).
-Termine rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl RS 171.10)
+(RU 2016 2131; FF 2013 4237).
+Termine rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl RS 171.10).
 
 7
 
@@ -504,8 +505,10 @@ Disposizioni speciali per la SSR
 1 Nei programmi radiofonici della SSR la pubblicità è vietata. Il Consiglio federale
 
 può prevedere eccezioni per l’autopromozione della SSR.
-2 …25
-3 Il Consiglio federale può limitare interamente o in parte la pubblicità e le sponsorizzazioni nei programmi radiofonici e televisivi della SSR e nell’ulteriore offerta
+2 ...25
+3 Il Consiglio federale può limitare interamente o in parte la pubblicità e le sponso-
+
+rizzazioni nei programmi radiofonici e televisivi della SSR e nell’ulteriore offerta
 editoriale, necessaria per adempiere il suo mandato di programma e finanziata
 mediante i proventi del canone (art. 25 cpv. 3 lett. b).
 
@@ -521,8 +524,9 @@ Art. 16
 
 Notificazione delle partecipazioni
 
-Le emittenti di programmi svizzeri devono notificare all’Ufficio federale le modifiche di capitale e di ripartizione dei diritti di voto nonché le partecipazioni rilevanti
-detenute in altre aziende.
+Le emittenti di programmi svizzeri devono notificare all’UFCOM le modifiche di
+capitale e di ripartizione dei diritti di voto nonché le partecipazioni rilevanti detenute
+in altre aziende.
 Art. 17
 
 Obbligo d’informazione
@@ -538,12 +542,12 @@ pluralità delle opinioni e dell’offerta (art. 74 e 75).27
 
 8
 
-Abrogato dal n. I della LF del 25 set. 2009, con effetto dal 1° feb. 2010 (RU 2010 371
-372; FF 2008 7853).
+Abrogato dal n. I della LF del 25 set. 2009, con effetto dal 1° feb. 2010
+(RU 2010 371 372; FF 2008 7853).
 Nuova espr. giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016
-(RU 2016 2131; FF 2013 4236). Di detta mod. é tenuto conto in tutto il presente testo.
+(RU 2016 2131; FF 2013 4237). Di detta mod. é tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016
-(RU 2016 2131; FF 2013 4236).
+(RU 2016 2131; FF 2013 4237).
 
 Radiotelevisione. LF
 
@@ -578,9 +582,9 @@ mezzi di comunicazione ai sensi dell’articolo 74 e nei quali la pluralità del
 opinioni e dell’offerta è oggetto di una verifica, per quanto le informazioni
 siano necessarie all’accertamento della posizione dominante sul mercato.
 3 Il diritto di rifiutare la comunicazione di informazioni o la consegna di documenti è
+
 retto dall’articolo 16 della legge federale del 20 dicembre 196829 sulla procedura
 amministrativa (PA).
-
 Art. 18
 
 Relazione annuale e conto annuale
@@ -595,8 +599,8 @@ può pubblicare informazioni desunte dalle relazioni annuali delle
 
 emittenti.
 3 Il Consiglio federale stabilisce il contenuto della relazione e del conto annuali e
-
 determina quali informazioni possono essere pubblicate dall’UFCOM.
+
 Art. 19
 
 Dati statistici
@@ -621,7 +625,7 @@ necessari.
 29
 
 Introdotta dal n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131;
-FF 2013 4236).
+FF 2013 4237).
 RS 172.021
 
 9
@@ -631,26 +635,24 @@ RS 172.021
 Telecomunicazioni
 
 4 Il Consiglio federale disciplina i dettagli; in particolare stabilisce i principi in
-
 materia di rilevazione dei dati, esecuzione di singole rilevazioni, impiego dei dati
 rilevati e pubblicazione di risultati statistici.
+
 Art. 2030
 
 Registrazione e conservazione delle trasmissioni e dei contributi che
 compongono l’ulteriore offerta editoriale della SSR
 
-1 Le emittenti di programmi svizzeri devono registrare tutte le trasmissioni e con-
-
-servare le registrazioni, unitamente ai relativi materiali e documenti, per almeno
+1 Le emittenti di programmi svizzeri devono registrare tutte le trasmissioni e conservare le registrazioni, unitamente ai relativi materiali e documenti, per almeno
 quattro mesi. Il Consiglio federale può esonerare talune categorie di emittenti da tale
 obbligo.
 2 I contributi che compongono l’ulteriore offerta editoriale della SSR vanno an-
 
 ch’essi registrati e conservati, unitamente ai relativi materiali e documenti. Il Consiglio federale disciplina la durata e la portata dell’obbligo di registrazione e di conservazione in funzione delle possibilità tecniche e di quanto può essere ragionevolmente preteso dalla SSR.
 3 Se, durante il periodo di conservazione, è presentato reclamo presso l’organo di
-
 mediazione o è interposto ricorso presso l’Autorità indipendente di ricorso in materia radiotelevisiva oppure è aperto d’ufficio un procedimento di vigilanza, le registrazioni, i materiali e i documenti relativi devono essere conservati sino al termine
 del procedimento.
+
 Art. 21
 
 Conservazione di programmi
@@ -669,7 +671,6 @@ selezionare i programmi da conservare.
 secondo il capoverso 1 sono finanziati con il canone qualora i proventi della rimunerazione per la consultazione dei programmi registrati e per la loro riutilizzazione non
 siano sufficienti.31
 4 Per assicurare a lungo termine l’utilizzazione degli archivi, il Consiglio federale
-
 può prendere provvedimenti di sostegno volti a conservare i pertinenti apparecchi di
 riproduzione.
 
@@ -679,9 +680,9 @@ riproduzione.
 10
 
 Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016
-(RU 2016 2131; FF 2013 4236).
+(RU 2016 2131; FF 2013 4237).
 Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016
-(RU 2016 2131; FF 2013 4236).
+(RU 2016 2131; FF 2013 4237).
 
 Radiotelevisione. LF
 
@@ -727,10 +728,10 @@ patria nonché la presenza della Svizzera all’estero e la comprensione per le
 sue aspirazioni.
 
 2 Per la Svizzera romancia la SSR allestisce almeno un programma radiofonico.
+
 Peraltro, il Consiglio federale stabilisce i principi volti a considerare ulteriormente le
 esigenze radiofoniche e televisive di questa regione linguistica.
 3 Il Consiglio federale stabilisce altresì i principi intesi a considerare le esigenze
-
 delle persone affette da deficienze sensorie. Esso determina in particolare in qual
 misura si debbano offrire ai non udenti trasmissioni speciali in linguaggio gestuale.
 4 La SSR contribuisce:
@@ -738,7 +739,7 @@ misura si debbano offrire ai non udenti trasmissioni speciali in linguaggio gest
 32
 
 Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016
-(RU 2016 2131; FF 2013 4236).
+(RU 2016 2131; FF 2013 4237).
 
 11
 
@@ -774,9 +775,7 @@ Art. 25
 Concessione
 
 1 Il Consiglio federale rilascia una concessione alla SSR.
-2 Prima di rilasciare la concessione o di apportarvi modifiche significative dal profi-
-
-lo della politica dei mezzi di comunicazione, si procede a una consultazione.
+2 Prima di rilasciare la concessione o di apportarvi modifiche significative dal profilo della politica dei mezzi di comunicazione, si procede a una consultazione.
 3 La concessione stabilisce in particolare:
 
 a.
@@ -793,10 +792,10 @@ i dettagli relativi alla presa in considerazione della letteratura svizzera e de
 opere musicali e cinematografiche svizzere secondo l’articolo 24 capoverso 4 lettera b; può imporre quote minime.
 
 4 La SSR può offrire singoli programmi in collaborazione con altre emittenti. La
-
 collaborazione è disciplinata in contratti subordinati all’approvazione del Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni
 (DATEC).33
 5 Il DATEC34 può modificare singole disposizioni della concessione prima della sua
+
 scadenza, se le condizioni di fatto o di diritto sono mutate e la modifica è necessaria
 per tutelare importanti interessi. Alla SSR è versata un’adeguata indennità.
 6 Il DATEC può limitare o sospendere in parte la concessione della SSR se:
@@ -811,9 +810,9 @@ a.
 l’autorità di vigilanza ha presentato una richiesta conformemente all’articolo 89;
 
 Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016
-(RU 2016 2131; FF 2013 4236).
+(RU 2016 2131; FF 2013 4237).
 Nuova espr. giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016
-(RU 2016 2131; FF 2013 4236). Di detta mod. é tenuto conto in tutto il presente testo.
+(RU 2016 2131; FF 2013 4237). Di detta mod. é tenuto conto in tutto il presente testo.
 
 Radiotelevisione. LF
 
@@ -829,10 +828,9 @@ Art. 26
 Limitazioni dell’offerta regionale
 
 1 La SSR non è autorizzata a diffondere programmi regionali.
-2 Con l’autorizzazione del DATEC la SSR può introdurre nei suoi programmi radio-
-
-fonici finestre regionali di durata limitata. In tali finestre la sponsorizzazione è
+2 Con l’autorizzazione del DATEC la SSR può introdurre nei suoi programmi radiofonici finestre regionali di durata limitata. In tali finestre la sponsorizzazione è
 vietata. La durata delle finestre regionali non può eccedere un’ora al giorno.35
+
 Art. 27
 
 Produzione di programmi
@@ -846,6 +844,7 @@ Offerta editoriale destinata all’estero
 
 sione dell’offerta editoriale destinata all’estero conformemente all’articolo 24 capoverso 1 lettera c e sui relativi costi.
 2 In situazioni di crisi può concludere con la SSR speciali mandati di prestazioni a
+
 breve termine per contribuire alla comprensione tra i popoli.
 3 La Confederazione rimborsa alla SSR almeno la metà dei costi per le prestazioni di
 
@@ -858,14 +857,13 @@ Art. 29
 all’UFCOM le attività non definite nella concessione che potrebbero nuocere alla
 posizione e al compito di altre aziende mediatiche svizzere.
 2 Se l’attività in questione nuoce all’adempimento del mandato di programma o
-
 limita considerevolmente il margine di sviluppo di altre aziende mediatiche, il
 DATEC può imporre oneri in materia di attività commerciale, finanziamento, contabilità separata e separazione delle strutture organizzative o vietare tale attività.
 
 35
 
 Per. introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016
-(RU 2016 2131; FF 2013 4236).
+(RU 2016 2131; FF 2013 4237).
 
 13
 
@@ -948,11 +946,10 @@ Radiotelevisione. LF
 784.40
 
 2 Il Consiglio d’amministrazione non impartisce istruzioni specifiche nell’ambito
-
 degli affari correnti relativi ai programmi.
 3 I membri del Consiglio d’amministrazione non possono essere alle dipendenze
-
 della SSR o di aziende di cui essa detiene il controllo. Essi non sottostanno ad alcuna istruzione.
+
 Art. 34
 
 Finanziamento
@@ -969,19 +966,17 @@ Impiego dei mezzi finanziari
 secondo i principi riconosciuti della miglior prassi. Esse operano secondo criteri
 economici, impiegano i mezzi finanziari in modo conforme alle prescrizioni e provvedono a mantenere a lungo termine la sostanza dell’azienda, in funzione dell’adempimento del loro mandato.
 2 La SSR impiega la sua quota di canone esclusivamente per sopperire all’onere
-
 derivante dall’emittenza inerente ai programmi radiotelevisivi e all’ulteriore offerta
 editoriale (art. 25 cpv. 3 lett. b).
 3 Se la SSR rinuncia a un’attività che ha avuto un’importanza considerevole nella
-
 determinazione del canone, il DATEC può obbligarla a costituire riserve per un
 importo corrispondente, di cui va tenuto conto nel successivo adattamento del
 canone.
 4 Il Consiglio federale provvede affinché, nella SSR e nelle aziende di cui essa
+
 detiene il controllo, ai membri degli organi direttivi, ai quadri dirigenti nonché
 all’altro personale con retribuzione analoga si applichino per analogia le disposizioni
 dell’articolo 6a capoversi 1–5 della legge del 24 marzo 200036 sul personale federale.
-
 Art. 36
 
 Sorveglianza finanziaria
@@ -1033,6 +1028,7 @@ vi è fondato sospetto che la SSR o una delle aziende di cui essa detiene
 il controllo non abbia adempiuto gli obblighi di cui all’articolo 35 capoverso 1.
 
 6 Il DATEC può incaricare il Controllo federale delle finanze oppure altri periti di
+
 verificare le finanze della SSR, alle condizioni previste nel capoverso 5. La legge del
 28 giugno 196737 sul Controllo delle finanze non è applicabile.
 7 Non sono ammessi meri controlli d’opportunità.
@@ -1143,8 +1139,8 @@ lettera b danno diritto al 4–6 per cento dei proventi del canone radiotelevisi
 Consiglio federale determina:
 38
 
-Abrogato dal n. I della LF del 26 set. 2014, con effetto dal 1° lug. 2016 (RU 2016 2131;
-FF 2013 4236).
+Abrogato dal n. I della LF del 26 set. 2014, con effetto dal 1° lug. 2016
+(RU 2016 2131; FF 2013 4237).
 
 17
 
@@ -1199,6 +1195,7 @@ Sorveglianza finanziaria
 ca se i mezzi finanziari sono stati impiegati in modo razionale e conforme alle
 prescrizioni. In caso contrario, può ridurre le quote del canone attribuite a un concessionario o esigerne il rimborso.
 2 L’UFCOM può anche esigere informazioni dal concessionario e dalle persone
+
 tenute a informare secondo l’articolo 17 capoverso 2 lettere a–c e svolgere verifiche
 finanziarie in loco.
 3 Non sono autorizzati meri controlli d’opportunità.
@@ -1209,7 +1206,7 @@ finanziarie in loco.
 18
 
 Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016
-(RU 2016 2131; FF 2013 4236).
+(RU 2016 2131; FF 2013 4237).
 RS 616.1
 
 Radiotelevisione. LF
@@ -1220,8 +1217,8 @@ Sezione 2:
 Concessioni con mandato di prestazioni senza partecipazione al canone
 Art. 43
 1 Il DATEC può rilasciare ad altre emittenti una concessione per la diffusione via
-
 etere di un programma che:
+
 a.
 
 tiene conto, in una determinata regione, delle particolarità locali o regionali
@@ -1234,7 +1231,6 @@ contribuisce in misura speciale, in una regione linguistica, ad adempiere il
 mandato di prestazioni costituzionale.
 
 2 La concessione definisce l’estensione dell’accesso alla diffusione e il mandato di
-
 prestazioni in materia di programmi. Il DATEC può stabilire altri obblighi per
 garantire l’adempimento del mandato di prestazioni e una programmazione indipendente.
 
@@ -1283,7 +1279,7 @@ persona giuridica svizzera con partecipazione estera o a una persona fisica che 
 41
 
 Abrogata dal n. I della LF del 26 set. 2014, con effetto dal 1° lug. 2016 (RU 2016 2131;
-FF 2013 4236).
+FF 2013 4237).
 
 19
 
@@ -1316,9 +1312,9 @@ una procedura speciale.
 rilasciata al candidato che è meglio in grado di adempiere il mandato di prestazioni.
 Se più candidature soddisfano questo requisito, la concessione è accordata al candidato che contribuisce più degli altri ad accrescere la pluralità delle opinioni e dell’offerta.
 4 Di regola, le concessioni per la diffusione di programmi via etere sono rilasciate
-
 prima di mettere a concorso le corrispondenti concessioni di radiocomunicazione
 secondo l’articolo 24 LTC44.
+
 Art. 46
 
 Durata ed estinzione della concessione
@@ -1327,8 +1323,8 @@ Durata ed estinzione della concessione
 
 analoghe hanno la stessa scadenza.
 2 Una concessione si estingue in caso di rinuncia da parte dell’emittente, in caso di
-
 ritiro o alla sua scadenza.
+
 Art. 47
 
 Adempimento del mandato di prestazioni
@@ -1348,9 +1344,9 @@ le inadeguatezze non siano rimosse.
 20
 
 Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016
-(RU 2016 2131; FF 2013 4236).
+(RU 2016 2131; FF 2013 4237).
 Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131;
-FF 2013 4236).
+FF 2013 4237).
 RS 784.10
 
 Radiotelevisione. LF
@@ -1386,8 +1382,8 @@ chi una sostanziale riduzione dei diritti conferiti con la concessione. Non rice
 alcun indennizzo se l’adeguamento è imputabile a importanti interessi nazionali o a
 una modifica di obblighi internazionali.
 3 Su richiesta dell’emittente, il DATEC può modificare singole disposizioni se la
-modifica proposta è conforme alle condizioni per il rilascio della concessione.
 
+modifica proposta è conforme alle condizioni per il rilascio della concessione.
 Art. 50
 
 Limitazione, sospensione e ritiro della concessione
@@ -1498,7 +1494,7 @@ i programmi delle emittenti titolari di una concessione con mandato di prestazio
 
 RS 784.10
 Abrogato dal n. I della LF del 26 set. 2014, con effetto dal 1° lug. 2016 (RU 2016 2131;
-FF 2013 4236).
+FF 2013 4237).
 
 Radiotelevisione. LF
 
@@ -1514,6 +1510,7 @@ Consiglio federale garantisce che siano disponibili sufficienti frequenze per
 adempiere il mandato di prestazioni costituzionale in materia di radio e televisione
 (art. 93 cpv. 2 Cost.). In particolare, provvede affinché i programmi con diritto
 d’accesso possano essere diffusi via etere nella zona di copertura prevista e stabilisce i principi determinanti.
+
 2 Per le frequenze o i blocchi di frequenze che, conformemente al piano nazionale di
 
 attribuzione delle frequenze (art. 25 LTC48), sono utilizzati per la diffusione di
@@ -1539,7 +1536,6 @@ Obbligo e condizioni di diffusione
 quenza destinata alla diffusione di un programma con diritto d’accesso deve diffonderlo con un grado di qualità soddisfacente e conformemente alla concessione di
 programma e alla concessione di radiocomunicazione del diritto delle telecomunicazioni.
 2 Per la diffusione di programmi con diritto d’accesso le emittenti versano al titolare
-
 della concessione di radiocomunicazione un indennizzo calcolato in funzione dei
 costi. Il Consiglio federale disciplina i costi computabili. Se la concessione di radiocomunicazione è aggiudicata all’asta, il prezzo d’aggiudicazione di cui all’articolo 39 capoverso 4 LTC49 non rientra tra i costi computabili.
 3 Il Consiglio federale può estendere l’obbligo di diffusione ai servizi abbinati ai
@@ -1563,7 +1559,7 @@ cato della decisione, l’UFCOM può decidere provvisoriamente in merito alla di
 49
 
 Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016
-(RU 2016 2131; FF 2013 4236).
+(RU 2016 2131; FF 2013 4237).
 RS 784.10
 RS 784.10
 
@@ -1573,11 +1569,10 @@ RS 784.10
 
 Telecomunicazioni
 
-4 Le
-
-disposizioni della legge sulle telecomunicazioni relative alla concessione
+4 Le disposizioni della legge sulle telecomunicazioni relative alla concessione
 dell’accesso da parte dei fornitori che detengono una posizione dominante sul mercato (art. 11, 11a e 11b LTC50) si applicano per analogia alla procedura e all’obbligo
 d’informazione.51
+
 Art. 57
 
 Contributi alla diffusione di programmi radiofonici
@@ -1588,8 +1583,8 @@ partecipazione al canone secondo l’articolo 38 capoverso 1 lettera a se la dif
 via etere del suo programma radiofonico in una regione di montagna comporta oneri
 supplementari.
 2 Il Consiglio federale disciplina le condizioni e i criteri di calcolo in base ai quali
-
 l’UFCOM accorda i contributi.
+
 Art. 5852
 
 Promozione di nuove tecnologie di diffusione
@@ -1600,14 +1595,15 @@ gie per la diffusione di programmi versando contributi ai costi di costruzione e
 d’esercizio di reti di trasmettitori, a condizione che nella corrispondente zona di
 copertura non vi siano sufficienti possibilità di finanziamento.
 2 Può informare il pubblico sulle nuove tecnologie, in particolare sui presupposti
+
 tecnici e sulle possibilità d’utilizzo, e collaborare con terzi a tale scopo.
-3 I contributi di cui ai capoversi 1 e 2 sono prelevati sui proventi della tassa di concessione (art. 22) e, se questi non bastano, sui proventi del canone radiotelevisivo.
+3 I contributi di cui ai capoversi 1 e 2 sono prelevati sui proventi della tassa di con-
+
+cessione (art. 22) e, se questi non bastano, sui proventi del canone radiotelevisivo.
 4 Il Consiglio federale determina la quota riservata a questi contributi quando stabi-
 
 lisce l’importo del canone radiotelevisivo (art. 68a). Tale quota ammonta al massimo all’1 per cento dei proventi complessivi del canone.
-5 Il Consiglio federale definisce la cerchia degli aventi diritto e stabilisce le condi-
-
-zioni per il versamento dei contributi.
+5 Il Consiglio federale definisce la cerchia degli aventi diritto e stabilisce le condizioni per il versamento dei contributi.
 
 Capitolo 3: Diffusione su linea
 Art. 59
@@ -1634,7 +1630,7 @@ i programmi che dispongono di una concessione con mandato di prestazioni.
 RS 784.10
 Vedi art. 106 cpv. 1 qui appresso.
 Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016
-(RU 2016 2131; FF 2013 4236).
+(RU 2016 2131; FF 2013 4237).
 
 Radiotelevisione. LF
 
@@ -1796,7 +1792,6 @@ la ricezione dei programmi abitualmente captati nella regione è garantita a
 condizioni ragionevoli.
 
 2 L’installazione di un’antenna esterna per la ricezione di programmi supplementari
-
 dev’essere eccezionalmente autorizzata se tale ricezione presenta un interesse che
 prevale sulla necessità di tutelare i siti e il paesaggio.
 
@@ -1819,7 +1814,7 @@ Confederazione, non figurano nel consuntivo della Confederazione.
 53
 
 Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016
-(RU 2016 2131; FF 2013 4236).
+(RU 2016 2131; FF 2013 4237).
 
 27
 
@@ -1882,16 +1877,17 @@ Art. 69
 
 Disposizioni generali
 
-1 L’obbligo dei componenti di un’economia domestica di tipo privato o di una
+1 L’obbligo dei componenti di un’economia
 
+domestica di tipo privato o di una
 collettività di pagare il canone inizia il primo giorno del mese seguente la costituzione dell’economia domestica o della collettività e termina l’ultimo giorno del mese in
 cui questa è sciolta.
+
 2 Per la riscossione del canone è determinante la costituzione dell’economia dome-
 
 stica di tipo privato o della collettività così come risulta dal registro cantonale o
 comunale degli abitanti.
 3 Il Consiglio federale disciplina la periodicità, l’esigibilità e la prescrizione del
-
 canone.
 
 28
@@ -1924,12 +1920,10 @@ domestica costituisce il domicilio secondario, analogamente alla definizione
 di Comune di soggiorno di cui all’articolo 3 lettera c LArRa.
 
 4 La responsabilità di una persona si estende a tutti i crediti dei periodi di computo
-
 del canone all’inizio dei quali essa appartiene all’economia domestica.
-5 Se nel corso di un mese tutti i componenti maggiorenni lasciano l’economia dome-
-
-stica di cui facevano parte all’inizio del mese, questa è considerata sciolta l’ultimo
+5 Se nel corso di un mese tutti i componenti maggiorenni lasciano l’economia domestica di cui facevano parte all’inizio del mese, questa è considerata sciolta l’ultimo
 giorno di tale mese.
+
 Art. 69b
 
 Esenzione dal canone per le economie domestiche di tipo privato
@@ -1953,7 +1947,6 @@ uno dei beneficiari istituzionali ai sensi dell’articolo 2 capoverso 1 lettere
 e ed f LSO, se non possiedono la cittadinanza svizzera.
 
 2 Se un componente di un’economia domestica di tipo privato soddisfa le condizioni
-
 di esenzione di cui al capoverso 1, tutti i componenti dell’economia domestica sono
 esentati dall’obbligo di pagare il canone.
 
@@ -1987,12 +1980,9 @@ Art. 69d
 Riscossione del canone per le economie domestiche di tipo privato e
 le collettività
 
-1 Il
-
-Consiglio federale può affidare a un organo di riscossione esterno all’Amministrazione federale la riscossione del canone per le economie domestiche di tipo
+1 Il Consiglio federale può affidare a un organo di riscossione esterno all’Amministrazione federale la riscossione del canone per le economie domestiche di tipo
 privato e le collettività nonché i relativi compiti. È applicabile la legislazione sugli
 acquisti pubblici.
-
 2 L’UFCOM esercita la vigilanza sull’organo di riscossione.
 
 Art. 69e
@@ -2055,19 +2045,18 @@ del contenuto). Soltanto l’organo di riscossione ha la facoltà di rimuovere i
 possono trattare tali dati contenuti nei sistemi d’informazione se ciò è necessario per
 adempiere i loro compiti e se la sicurezza dei dati è garantita. Il contenuto dei dati
 non può essere modificato.
-4 L’organo di riscossione trasmette tempestivamente e gratuitamente, in forma elet-
-
-tronica, i dati necessari per la riscossione e l’incasso a un eventuale subentrante.
+4 L’organo di riscossione trasmette tempestivamente e gratuitamente, in forma elettronica, i dati necessari per la riscossione e l’incasso a un eventuale subentrante.
 Dopo la trasmissione elimina i dati non più necessari.
+
 Art. 69g
 
 Acquisizione dei dati sulle economie domestiche di tipo privato e
 sulle collettività
 
 1 L’organo di riscossione acquisisce i dati relativi alle economie domestiche di tipo
-
 privato e alle collettività nonché ai loro componenti, necessari alla riscossione del
 canone, dai registri seguenti:
+
 a.
 
 i registri cantonali e comunali degli abitanti (art. 2 cpv. 2 lett. a LArRa60);
@@ -2085,7 +2074,6 @@ comunicazione della Confederazione di cui all’articolo 10 capoverso 3 LArRa.
 criptata i dati dei loro registri degli abitanti, nella forma e con la periodicità richieste
 per la trasmissione tramite la piattaforma informatica e di comunicazione della Confederazione.
 4 L’organo di riscossione versa ai Cantoni e ai Comuni contributi, prelevati dai
-
 proventi del canone, per gli investimenti specifici resisi necessari per la trasmissione
 dei dati che gli sono destinati.
 5 L’organo di riscossione può utilizzare sistematicamente il numero d’assicurato di
@@ -2114,7 +2102,6 @@ RS 831.10
 Telecomunicazioni
 
 6 Il Consiglio federale determina quali dati l’organo di riscossione può acquisire
-
 conformemente al capoverso 1. Disciplina i dettagli concernenti il volume e la
 preparazione dei dati, la periodicità della loro fornitura, nonché i contributi ai Cantoni e ai Comuni di cui al capoverso 4.
 
@@ -2128,17 +2115,14 @@ Obbligo di pagare il canone
 soggiace all’obbligo di pagare il canone se ha raggiunto la cifra
 d’affari minima stabilita dal Consiglio federale nel periodo fiscale ai sensi dell’articolo 34 della legge del 12 giugno 200962 sull’IVA (LIVA) conclusosi l’anno
 civile precedente.
-2È
-
-considerato impresa chiunque sia iscritto nel registro dei contribuenti IVA
+2 È considerato impresa chiunque sia iscritto nel registro dei contribuenti IVA
 dell’AFC.
-
 3 Per cifra d’affari ai sensi del capoverso 1 s’intende la cifra d’affari complessiva
+
 dell’impresa, al netto dell’IVA, da dichiararsi conformemente alla LIVA, indipendentemente dalla sua qualifica sotto il profilo dell’IVA. Se è applicata l’imposizione
 di gruppo, è determinante la cifra d’affari complessiva del gruppo d’imposizione
 IVA.
 4 Il Consiglio federale definisce la cifra d’affari minima in modo da esentare dal
-
 canone le piccole imprese.
 5 L’importo del canone è stabilito in base alla cifra d’affari. Il Consiglio federale
 
@@ -2156,9 +2140,7 @@ tariffaria di ogni impresa assoggettata e fattura il canone relativo.
 
 pleto, l’AFC determina la categoria tariffaria applicabile secondo il suo libero
 apprezzamento.
-4 Se temporaneamente non è possibile determinare la categoria tariffaria per il perio-
-
-do fiscale conclusosi l’anno civile precedente, l’AFC fattura il canone non appena la
+4 Se temporaneamente non è possibile determinare la categoria tariffaria per il periodo fiscale conclusosi l’anno civile precedente, l’AFC fattura il canone non appena la
 categoria tariffaria sia stata determinata.
 
 62
@@ -2178,12 +2160,9 @@ Esigibilità ed esecuzione
 1 Il canone è esigibile 60 giorni dopo la fatturazione e si prescrive in cinque anni
 
 dall’esigibilità. In caso di pagamento tardivo è addebitato, senza sollecito, un interesse di mora annuo del 5 per cento.
-2 Se il debitore del canone fa opposizione, l’AFC emana una decisione sull’ammon-
-
-tare del canone dovuto ed elimina allo stesso tempo l’opposizione conformemente
+2 Se il debitore del canone fa opposizione, l’AFC emana una decisione sull’ammontare del canone dovuto ed elimina allo stesso tempo l’opposizione conformemente
 all’articolo 79 LEF63.
 3 In caso di contestazione, la collocazione definitiva non si opera finché non sussiste
-
 una decisione passata in giudicato.
 4 Il canone dovuto e fatturato può essere compensato con rimborsi dell’IVA.
 5 La garanzia del canone è retta dagli articoli 93–95 LIVA64. Alla responsabilità
@@ -2231,9 +2210,9 @@ RS 641.20
 RS 172.021
 RS 641.20
 Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016
-(RU 2016 2131; FF 2013 4236).
+(RU 2016 2131; FF 2013 4237).
 Abrogata dal n. I della LF del 26 set. 2014, con effetto dal 1° lug. 2016 (RU 2016 2131;
-FF 2013 4236
+FF 2013 4237).
 
 33
 
@@ -2254,6 +2233,7 @@ Diritto alla sintesi di avvenimenti pubblici
 siva, ogni emittente interessata ha diritto a una sintesi d’attualità dell’avvenimento in
 una forma mediatica confacente.
 2 L’organizzatore di un avvenimento pubblico e l’emittente che dispone di diritti di
+
 prima diffusione o di diritti di esclusiva sono tenuti ad accordare a ogni emittente
 interessata la possibilità di diffondere una sintesi dell’avvenimento.
 3 Essi danno alle emittenti interessate:
@@ -2303,7 +2283,7 @@ un’emittente abusa della sua posizione dominante sul mercato interessato;
 
 RS 0.784.405
 Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016
-(RU 2016 2131; FF 2013 4236).
+(RU 2016 2131; FF 2013 4237).
 
 Radiotelevisione. LF
 
@@ -2315,9 +2295,9 @@ un’emittente o un’altra azienda attiva sul mercato radiotelevisivo abusa del
 sua posizione dominante su uno o più mercati che hanno rilevanza nel settore dei mezzi di comunicazione.
 
 2 Il DATEC consulta la Commissione della concorrenza per valutare se un’emittente o
-
 un’azienda occupa una posizione dominante sul mercato ai sensi dell’articolo 4 capoverso 2 della legge del 6 ottobre 199571 sui cartelli. La Commissione della concorrenza applica i principi della legislazione sui cartelli e può rendere pubblico il proprio
 parere.72
+
 Art. 75
 
 Provvedimenti
@@ -2345,17 +2325,24 @@ c.
 adegui le proprie strutture imprenditoriali e organizzative, qualora i suddetti
 provvedimenti si rilevassero manifestamente insufficienti.
 
-Capitolo 3: Formazione e perfezionamento dei programmisti
+Capitolo 3: Formazione e formazione continua dei programmisti73
 Art. 76
-La Confederazione può promuovere la formazione e il perfezionamento di programmisti, in particolare mediante contributi a istituti di formazione e perfezionamento professionale. L’UFCOM disciplina i criteri d’attribuzione e decide in merito
-al versamento dei contributi.
+La Confederazione può promuovere la formazione e la formazione continua dei
+programmisti, in particolare mediante contributi a istituti di formazione e di formazione continua.74 L’UFCOM disciplina i criteri d’attribuzione e decide in merito al
+versamento dei contributi.
 
 71
 72
+73
+74
 
 RS 251
 Nuovo testo del per. giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016
-(RU 2016 2131; FF 2013 4236).
+(RU 2016 2131; FF 2013 4237).
+Nuovo testo giusta il n. 28 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in
+vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
+Nuovo testo giusta il n. 28 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in
+vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
 
 35
 
@@ -2406,17 +2393,16 @@ lamento che richiede l’approvazione del DATEC.
 2 Il Consiglio di fondazione consta pariteticamente di rappresentanti della SSR e
 
 delle altre emittenti svizzere. Vi sono tuttavia elette anche altre persone. I due sessi e
-le regioni linguistiche vi sono adeguatamente rappresentate.73
+le regioni linguistiche vi sono adeguatamente rappresentate.75
 3 Il DATEC nomina il Consiglio di fondazione. Tiene conto a tal fine delle proposte
-
 degli interessati.
 
-73
+75
 
 36
 
 Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016
-(RU 2016 2131; FF 2013 4236).
+(RU 2016 2131; FF 2013 4237).
 
 Radiotelevisione. LF
 
@@ -2432,7 +2418,7 @@ riceve annualmente un contributo attinto ai proventi del canone.
 2 Il Consiglio federale stabilisce il contributo quando determina l’ammontare del
 
 canone.
-3 È applicabile la legge del 5 ottobre 199074 sui sussidi. Le attività di cui agli arti-
+3 È applicabile la legge del 5 ottobre 199076 sui sussidi. Le attività di cui agli arti-
 
 coli 78 e 79 devono essere registrate separatamente nella contabilità della Fondazione e delle eventuali filiali.
 
@@ -2473,7 +2459,7 @@ Compiti
 
 1 L’Autorità di ricorso è competente per:
 
-a.75 trattare i ricorsi riguardanti i contenuti redazionali e il rifiuto di accordare
+a.77 trattare i ricorsi riguardanti i contenuti redazionali e il rifiuto di accordare
 l’accesso al programma o all’ulteriore offerta editoriale della SSR (art. 94–
 98);
 b.
@@ -2482,12 +2468,12 @@ nominare e sorvegliare gli organi di mediazione (art. 91).
 
 2 Essa presenta annualmente un rapporto d’attività al Consiglio federale.
 
-74
-75
+76
+77
 
 RS 616.1
 Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016
-(RU 2016 2131; FF 2013 4236).
+(RU 2016 2131; FF 2013 4237).
 
 37
 
@@ -2507,7 +2493,7 @@ Organizzazione
 
 1 Se il Consiglio federale non prevede altrimenti, è applicabile l’ordinanza del 3 giu-
 
-gno 199676 sulle commissioni.
+gno 199678 sulle commissioni.
 2 L’Autorità di ricorso si organizza da sé. Adotta un regolamento sulla propria orga-
 
 nizzazione e gestione. Il regolamento dev’essere approvato dal Consiglio federale.
@@ -2528,22 +2514,20 @@ Principi
 d’esecuzione, della concessione e delle pertinenti convenzioni internazionali. Per la
 trattazione di ricorsi riguardanti i contenuti redazionali e il rifiuto di accordare
 l’accesso al programma o all’ulteriore offerta editoriale della SSR (art. 83 cpv. 1
-lett. a e art. 94–98), la competenza spetta all’Autorità di ricorso.77
+lett. a e art. 94–98), la competenza spetta all’Autorità di ricorso.79
 2 Non sono ammessi né provvedimenti di vigilanza che concernono la produzione e
-
 la preparazione tecnica dei programmi e dell’ulteriore offerta editoriale della SSR né
-meri controlli d’opportunità.78
-3 La procedura di vigilanza sottostà alle disposizioni della PA79, per quanto la presente legge non disponga altrimenti.
+meri controlli d’opportunità.80
+3 La procedura di vigilanza sottostà alle disposizioni della PA81, per quanto la presente legge non disponga altrimenti.
 4 Nei procedimenti di vigilanza dell’Autorità di ricorso (art. 91–98) non possono
+essere disposti provvedimenti cautelari.82
 
-essere disposti provvedimenti cautelari.80
-
-76
-
-77
 78
+
 79
 80
+81
+82
 
 38
 
@@ -2551,21 +2535,21 @@ essere disposti provvedimenti cautelari.80
 e seguenti dell’O del 25 nov. 1998 sull’organizzazione del Governo e
 dell’Amministrazione (RS 172.010.1).
 Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016
-(RU 2016 2131; FF 2013 4236).
+(RU 2016 2131; FF 2013 4237).
 Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016
-(RU 2016 2131; FF 2013 4236).
+(RU 2016 2131; FF 2013 4237).
 RS 172.021
 Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016
-(RU 2016 2131; FF 2013 4236).
+(RU 2016 2131; FF 2013 4237).
 
 Radiotelevisione. LF
 
 784.40
 
 5 L’Autorità di ricorso giudica unicamente i ricorsi contro contenuti redazionali
-pubblicati e contro il rifiuto di accordare l’accesso al programma o all’ulteriore
-offerta editoriale della SSR. Non interviene d’ufficio.81
 
+pubblicati e contro il rifiuto di accordare l’accesso al programma o all’ulteriore
+offerta editoriale della SSR. Non interviene d’ufficio.83
 Art. 87
 
 Informazione del pubblico
@@ -2586,7 +2570,7 @@ necessario per adempiere i compiti imposti dalla presente legge.
 2 Il trattamento dei dati da parte delle autorità di vigilanza e la vigilanza sul medesi-
 
 mo sono disciplinati dalle disposizioni applicabili agli organi della Confederazione
-in virtù della legge federale del 19 giugno 199282 sulla protezione dei dati.
+in virtù della legge federale del 19 giugno 199284 sulla protezione dei dati.
 
 Sezione 2: Provvedimenti in caso di violazione del diritto
 Art. 89
@@ -2608,17 +2592,17 @@ essa può chiedere al DATEC di completare con oneri la concessione, di limitarla
 
 2 Su proposta dell’Autorità di ricorso (art. 97 cpv. 4), il DATEC può vietare il pro-
 
-gramma o imporre oneri per la sua diffusione.83
+gramma o imporre oneri per la sua diffusione.85
 
-81
-82
 83
+84
+85
 
 Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016
-(RU 2016 2131; FF 2013 4236).
+(RU 2016 2131; FF 2013 4237).
 RS 235.1
 Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016
-(RU 2016 2131; FF 2013 4236).
+(RU 2016 2131; FF 2013 4237).
 
 39
 
@@ -2665,13 +2649,13 @@ g.
 disattende provvedimenti ai sensi dell’articolo 75 (concentrazione dei mezzi
 di comunicazione).
 
-h.84 ...
+h.86 ...
 2 Può essere condannato a versare un importo sino a 10 000 franchi chiunque non
 
 adempie uno dei seguenti obblighi o lo fa in modo tardivo o incompleto, oppure, in
 tal ambito, fornisce false indicazioni:
 
-84
+86
 
 40
 
@@ -2721,7 +2705,7 @@ k.
 obbligo di comunicare il trasferimento della concessione (art. 48);
 
 Abrogata dal n. I della LF del 26 set. 2014, con effetto dal 1° lug. 2016 (RU 2016 2131;
-FF 2013 4236).
+FF 2013 4237).
 
 Radiotelevisione. LF
 
@@ -2742,7 +2726,7 @@ obbligo di informare e di fornire documentazione (art. 63 cpv. 3).
 conto in particolare della gravità della violazione e delle condizioni finanziarie della
 persona fisica o giuridica sanzionata.
 
-Capitolo 2: Vigilanza da parte dell’Autorità di ricorso85
+Capitolo 2: Vigilanza da parte dell’Autorità di ricorso87
 Sezione 1: Procedura di reclamo dinanzi all’organo di mediazione
 Art. 91
 
@@ -2760,23 +2744,23 @@ trasmissioni redazionali diffuse, interposti per violazione degli articoli 4–5
 della presente legge o del diritto internazionale vincolante per le emittenti
 svizzere;
 
-abis.86 contributi ideati dalla redazione e pubblicati nell’ulteriore offerta editoriale
+abis.88 contributi ideati dalla redazione e pubblicati nell’ulteriore offerta editoriale
 della SSR, interposti per violazione dell’articolo 5a;
-b.87 il rifiuto da parte di emittenti svizzere di accordare l’accesso al programma o
+b.89 il rifiuto da parte di emittenti svizzere di accordare l’accesso al programma o
 alla parte dell’ulteriore offerta editoriale della SSR ideata dalla redazione.
 4 Gli organi di mediazione delle regioni linguistiche sono sottoposti alla vigilanza
 dell’Autorità di ricorso.
 
-Art. 9288
+Art. 9290
 
 Reclamo
 
 1 Chiunque può presentare un reclamo al competente organo di mediazione:
 
-85
-86
 87
 88
+89
+90
 
 a.
 
@@ -2788,13 +2772,13 @@ contro il rifiuto di accordare l’accesso ai sensi dell’articolo 91 capoverso
 lettera b.
 
 Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016
-(RU 2016 2131; FF 2013 4236).
+(RU 2016 2131; FF 2013 4237).
 Introdotta dal n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131;
-FF 2013 4236).
+FF 2013 4237).
 Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016
-(RU 2016 2131; FF 2013 4236).
+(RU 2016 2131; FF 2013 4237).
 Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016
-(RU 2016 2131; FF 2013 4236).
+(RU 2016 2131; FF 2013 4237).
 
 41
 
@@ -2809,9 +2793,7 @@ lettera b.
 3 Se il reclamo concerne più trasmissioni o contributi, il termine decorre dalla diffu-
 
 sione o dalla pubblicazione dell’ultimo contenuto contestato. Nondimeno, tra il primo e l’ultimo contenuto contestato non devono intercorrere più di tre mesi.
-4 Il reclamo può concernere più contributi ideati dalla redazione e inseriti nell’ul-
-
-teriore offerta editoriale della SSR unicamente se i contributi sono stati pubblicati
+4 Il reclamo può concernere più contributi ideati dalla redazione e inseriti nell’ulteriore offerta editoriale della SSR unicamente se i contributi sono stati pubblicati
 nello stesso dossier dedicato alle elezioni o alle votazioni.
 5 Il reclamo dev’essere presentato per scritto e, se concerne l’ulteriore offerta edito-
 
@@ -2850,7 +2832,9 @@ legali.
 sce per scritto alle parti sui risultati delle sue indagini e sulle modalità di disbrigo del
 reclamo.
 4 Con il consenso delle parti, il disbrigo può essere verbale.
-5 Dopo la trattazione del reclamo, l’organo di mediazione fattura i costi all’emittente. Nel caso di reclamo temerario l’Autorità di ricorso può, su richiesta dell’organo di mediazione o dell’emittente, addossare le spese di procedura al reclamante.
+5 Dopo la trattazione del reclamo, l’organo di mediazione fattura i costi all’emit-
+
+tente. Nel caso di reclamo temerario l’Autorità di ricorso può, su richiesta dell’organo di mediazione o dell’emittente, addossare le spese di procedura al reclamante.
 
 42
 
@@ -2858,7 +2842,7 @@ Radiotelevisione. LF
 
 784.40
 
-Sezione 2: Procedura di ricorso dinanzi all’Autorità di ricorso89
+Sezione 2: Procedura di ricorso dinanzi all’Autorità di ricorso91
 Art. 94
 
 Legittimazione
@@ -2866,23 +2850,23 @@ Legittimazione
 1 Può
 
 interporre ricorso contro un contenuto redazionale pubblicato o contro il
-rifiuto di accordare l’accesso chiunque:90
+rifiuto di accordare l’accesso chiunque:92
 a.
 
 ha partecipato alla procedura di reclamo dinanzi all’organo di mediazione; e
 
-b.91
+b.93
 
 dimostra di avere uno stretto legame con l’oggetto dei contenuti redazionali
 contestati o la cui domanda di accesso (art. 91 cpv. 3 lett. b) è stata respinta.
 
 2 Le persone fisiche che non hanno uno stretto legame con l’oggetto del contenuto
 
-redazionale contestato possono interporre ricorso se presentano almeno 20 firme.92
+redazionale contestato possono interporre ricorso se presentano almeno 20 firme.94
 3 Le persone fisiche che interpongono un ricorso conformemente al capoverso 2
 
 devono avere almeno 18 anni, possedere la cittadinanza svizzera o essere titolari di
-un permesso di domicilio o di dimora.93
+un permesso di domicilio o di dimora.95
 4 Anche il DATEC può interporre ricorso; in questo caso non si applicano le condi-
 
 zioni di cui al capoverso 1.
@@ -2899,12 +2883,12 @@ il rapporto dell’organo di mediazione.
 diffusione della trasmissione in questione.
 3 Il ricorso deve indicare brevemente:
 
-89
-90
 91
 92
 93
 94
+95
+96
 
 a.
 
@@ -2914,20 +2898,20 @@ svizzere; o
 
 b.
 
-in che modo il rifiuto dell’accesso (art. 91 cpv. 3 lett. b) è illegale.94
+in che modo il rifiuto dell’accesso (art. 91 cpv. 3 lett. b) è illegale.96
 
 Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016
-(RU 2016 2131; FF 2013 4236).
+(RU 2016 2131; FF 2013 4237).
 Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016
-(RU 2016 2131; FF 2013 4236).
+(RU 2016 2131; FF 2013 4237).
 Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016
-(RU 2016 2131; FF 2013 4236).
+(RU 2016 2131; FF 2013 4237).
 Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016
-(RU 2016 2131; FF 2013 4236).
+(RU 2016 2131; FF 2013 4237).
 Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016
-(RU 2016 2131; FF 2013 4236).
+(RU 2016 2131; FF 2013 4237).
 Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016
-(RU 2016 2131; FF 2013 4236).
+(RU 2016 2131; FF 2013 4237).
 
 43
 
@@ -2964,14 +2948,14 @@ i contenuti redazionali contestati hanno violato gli articoli 4, 5 o 5a o il dir
 
 b.
 
-il rifiuto di accordare l’accesso (art. 91 cpv. 3 lett. b) è illegale.95
+il rifiuto di accordare l’accesso (art. 91 cpv. 3 lett. b) è illegale.97
 
 3 Se accerta una violazione, l’Autorità di ricorso può adottare o proporre i provvedimenti previsti nell’articolo 89.
 4 In caso di ripetute e gravi violazioni degli obblighi di cui all’articolo 4 capoversi 1
 
 e 3 e all’articolo 5 riguardanti il programma o degli obblighi relativi all’ulteriore
 offerta editoriale della SSR (art. 5a), l’Autorità di ricorso può proporre al DATEC di
-irrogare un divieto di diffusione (art. 89 cpv. 2).96
+irrogare un divieto di diffusione (art. 89 cpv. 2).98
 Art. 98
 
 Spese
@@ -2979,18 +2963,18 @@ Spese
 1 La procedura di ricorso dinanzi all’Autorità di ricorso è gratuita.
 2 In caso di ricorso temerario, al ricorrente possono essere addossate le spese di
 
-procedura. È applicabile la PA97.
+procedura. È applicabile la PA99.
 
-95
-96
 97
+98
+99
 
 44
 
 Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016
-(RU 2016 2131; FF 2013 4236).
+(RU 2016 2131; FF 2013 4237).
 Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016
-(RU 2016 2131; FF 2013 4236).
+(RU 2016 2131; FF 2013 4237).
 RS 172.021
 
 Radiotelevisione. LF
@@ -2998,7 +2982,7 @@ Radiotelevisione. LF
 784.40
 
 Capitolo 3: Rimedi giuridici
-Art. 9998
+Art. 99100
 1 La tutela giurisdizionale è retta dalle disposizioni generali sull’amministrazione
 
 della giustizia federale.
@@ -3039,23 +3023,20 @@ Art. 101
 
 Infrazioni
 
-1 ...99
+1 ...101
 2 È punito con la multa fino a 100 000 franchi chiunque viola intenzionalmente una
-
 decisione passata in giudicato della competente autorità di vigilanza o di una delle
 istanze di ricorso.
 3 È punito con la multa fino a 100 000 franchi chiunque influenza a suo favore con
-
 false indicazioni una procedura per il rilascio o la modifica di una concessione.
 4 Nei casi di lieve entità si può prescindere dalla punizione.
 
-98
-99
+100
 
 Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016
-(RU 2016 2131; FF 2013 4236).
-Abrogato dal n. I della LF del 26 set. 2014, con effetto dal 1° lug. 2016 (RU 2016 2131;
-FF 2013 4236).
+(RU 2016 2131; FF 2013 4237).
+101 Abrogato dal n. I della LF del 26 set. 2014, con effetto dal 1° lug. 2016 (RU 2016 2131;
+FF 2013 4237).
 
 45
 
@@ -3068,8 +3049,8 @@ Competenza e procedura
 
 1 L’UFCOM è competente per il perseguimento e il giudizio dei reati. È applicabile
 
-la legge federale del 22 marzo 1974100 sul diritto penale amministrativo.
-2 ...101
+la legge federale del 22 marzo 1974102 sul diritto penale amministrativo.
+2 ...103
 
 Titolo decimo: Disposizioni finali
 Capitolo 1:
@@ -3083,12 +3064,14 @@ affidati a un’altra autorità. Esso emana le disposizioni d’esecuzione. Può
 DATEC il compito di emanare le prescrizioni amministrative e tecniche.
 Art. 104
 
-Accordi internazionali102
+Accordi internazionali104
 
 1 Il Consiglio federale può concludere accordi internazionali di portata limitata che
-rientrano nel campo d’applicazione della presente legge.
-2 Può delegare al DATEC o all’UFCOM la facoltà di concludere accordi internazionali dal contenuto tecnico o amministrativo.103
 
+rientrano nel campo d’applicazione della presente legge.
+2 Può delegare al DATEC o all’UFCOM la facoltà di concludere accordi interna-
+
+zionali dal contenuto tecnico o amministrativo.105
 Art. 105
 
 Abrogazione e modifica del diritto vigente
@@ -3096,43 +3079,43 @@ Abrogazione e modifica del diritto vigente
 L’abrogazione e la modifica del diritto vigente sono disciplinate nell’allegato.
 Art. 106
 
-Coordinamento con la modifica del 24 marzo 2006104 della legge del
+Coordinamento con la modifica del 24 marzo 2006106 della legge del
 30 aprile 1997 sulle telecomunicazioni e con la modifica del 24
 marzo 2006 della legge del 17 giugno 2005 sul Tribunale federale
 
 1. Indipendentemente dal fatto che entri prima in vigore la presente legge (LRTV) o
-la modifica del 24 marzo 2006 della legge del 30 aprile 1997105 sulle telecomunicazioni, all’atto della seconda di queste entrate in vigore o in caso di entrata in vigore
-simultanea delle due leggi l’articolo 56 capoverso 4 LRTV106 riceve il seguente
-tenore: …
+la modifica del 24 marzo 2006 della legge del 30 aprile 1997107 sulle telecomunicazioni, all’atto della seconda di queste entrate in vigore o in caso di entrata in vigore
+simultanea delle due leggi l’articolo 56 capoverso 4 LRTV108 riceve il seguente
+tenore:
 
-100
-101
 102
 103
 104
 105
 106
+107
+108
 
 46
 
 RS 313.0
 Abrogato dal n. I della LF del 26 set. 2014, con effetto dal 1° lug. 2016 (RU 2016 2131;
-FF 2013 4236).
+FF 2013 4237).
 Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016
-(RU 2016 2131; FF 2013 4236).
+(RU 2016 2131; FF 2013 4237).
 Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016
-(RU 2016 2131; FF 2013 4236).
+(RU 2016 2131; FF 2013 4237).
 FF 2006 3309
 RS 784.10
 Testo inserito qui avanti.
 
 Radiotelevisione. LF
 
-2. e 3.
-
 784.40
 
-…107
+Art. 56 cpv. 4
+...
+2. e 3.109
 
 Capitolo 2: Disposizioni transitorie
 Art. 107
@@ -3141,10 +3124,9 @@ Concessioni radiotelevisive
 
 1 Le concessioni per i programmi radiotelevisivi rilasciate sulla base della legge federa-
 
-le del 21 giugno 1991108 sulla radiotelevisione (LRTV 1991) sono valide sino alla loro
+le del 21 giugno 1991110 sulla radiotelevisione (LRTV 1991) sono valide sino alla loro
 scadenza, fatto salvo il capoverso 2, se le emittenti non vi rinunciano espressamente.
 2 Dopo l’entrata in vigore della presente legge, il Consiglio federale può revocare le
-
 concessioni della SSR, di Radio Svizzera Internazionale, di Teletext SA e di tutte le
 emittenti che emettono i loro programmi in collaborazione con la SSR secondo
 l’articolo 31 capoverso 3 LRTV 1991, con un preavviso di nove mesi per la fine di
@@ -3167,25 +3149,20 @@ Art. 108
 
 Piani delle reti emittenti
 
-Il Consiglio federale può prorogare le istruzioni per la pianificazione delle reti emittenti secondo l’articolo 8 capoverso 1 LRTV 1991109 per al massimo cinque anni
+Il Consiglio federale può prorogare le istruzioni per la pianificazione delle reti emittenti secondo l’articolo 8 capoverso 1 LRTV 1991111 per al massimo cinque anni
 dopo l’entrata in vigore della presente legge o dopo aver sentito la Commissione
 delle comunicazioni.
-Art. 109
 
-Contributi provenienti dal canone
-
-1 Le emittenti di programmi radiotelevisivi che al momento dell’entrata in vigore
-
-della presente legge ricevono una quota dei proventi del canone secondo l’articolo 17 capoverso 2 LRTV 1991110 possono far valere un diritto a una quota del cano107
-108
+109
+110
 
 Le mod. possono essere consultate alla RU 2007 737.
 [RU 1992 601, 1993 3354, 1997 2187 all. n. 4, 2000 1891 n. VIII 2, 2001 2790 all. n. 2,
-2002 1904 art. 36 n. 2, 2004 297 n. I 3 1633 n. I 9 4929 art. 21 n. 3, 2006 1039 art. 2]
-109 [RU 1992 601, 1993 3354, 1997 2187 all. n. 4, 2000 1891 n. VIII 2, 2001 2790 all. n. 2,
-2002 1904 art. 36 n. 2, 2004 297 n. I 3 1633 n. I 9 4929 art. 21 n. 3, 2006 1039 art. 2]
-110 [RU 1992 601, 1993 3354, 1997 2187 all. n. 4, 2000 1891 n. VIII 2, 2001 2790 all. n. 2,
-2002 1904 art. 36 n. 2, 2004 297 n. I 3 1633 n. I 9 4929 art. 21 n. 3, 2006 1039 art. 2]
+2002 1904 art. 36 n. 2, 2004 297 n. I 3 1633 n. I 9 4929 art. 21 n. 3,
+2006 1039 art. 2]
+111 [RU 1992 601, 1993 3354, 1997 2187 all. n. 4, 2000 1891 n. VIII 2, 2001 2790 all. n. 2,
+2002 1904 art. 36 n. 2, 2004 297 n. I 3 1633 n. I 9 4929 art. 21 n. 3,
+2006 1039 art. 2]
 
 47
 
@@ -3193,11 +3170,16 @@ Le mod. possono essere consultate alla RU 2007 737.
 
 Telecomunicazioni
 
-ne sino alla scadenza della loro concessione secondo l’articolo 107. Il diritto a una
-quota del canone e il calcolo della quota si conformano all’articolo 17 capoverso 2
-LRTV 1991 e all’articolo 10 dell’ordinanza del 6 ottobre 1997111 sulla radiotelevisione.
-2 Alle condizioni di cui al capoverso 1, l’UFCOM può attribuire quote del canone a
+Art. 109
 
+Contributi provenienti dal canone
+
+1 Le emittenti di programmi radiotelevisivi che al momento dell’entrata in vigore
+
+della presente legge ricevono una quota dei proventi del canone secondo l’articolo 17 capoverso 2 LRTV 1991112 possono far valere un diritto a una quota del canone sino alla scadenza della loro concessione secondo l’articolo 107. Il diritto a una
+quota del canone e il calcolo della quota si conformano all’articolo 17 capoverso 2
+LRTV 1991 e all’articolo 10 dell’ordinanza del 6 ottobre 1997113 sulla radiotelevisione.
+2 Alle condizioni di cui al capoverso 1, l’UFCOM può attribuire quote del canone a
 emittenti titolari di una concessione rilasciata conformemente alla LRTV 1991 e
 che hanno iniziato a diffondere il loro programma dopo l’entrata in vigore della
 presente legge.
@@ -3208,7 +3190,7 @@ fabbisogno finanziario.
 
 cui sono rilasciate le concessioni con partecipazione al canone secondo gli articoli 38–42, al più tardi però cinque anni dopo l’entrata in vigore della presente
 legge.
-Art. 109a112
+Art. 109a114
 
 Eccedenze delle quote di partecipazione al canone
 
@@ -3233,9 +3215,23 @@ pubblico conformemente all’articolo 58 capoverso 2.
 dei compiti di cui ai capoversi 1 e 2. Tiene conto della quota da accantonare quale
 riserva di liquidità.
 4 L’UFCOM accorda su richiesta i contributi di cui al capoverso 1. Il Consiglio
-
 federale determina le condizioni e i criteri di calcolo dei contributi.
-Art. 109b113
+
+112
+
+[RU 1992 601, 1993 3354, 1997 2187 all. n. 4, 2000 1891 n. VIII 2, 2001 2790 all. n. 2,
+2002 1904 art. 36 n. 2, 2004 297 n. I 3 1633 n. I 9 4929 art. 21 n. 3, 2006 1039 art. 2]
+113 [RU 1997 2903, 2004 4531, 2006 4395]
+114 Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131;
+FF 2013 4237).
+
+48
+
+Radiotelevisione. LF
+
+Art. 109b115
+
+784.40
 
 Introduzione del canone radiotelevisivo
 
@@ -3244,25 +3240,9 @@ Introduzione del canone radiotelevisivo
 canone radiotelevisivo.
 2 Sino a tale data è riscosso il canone per la ricezione privata e per quella nell’ambito
 
-dell’attività professionale (art. 68–70 e 101 cpv. 1 della LF del 24 mar. 2006114 sulla
+dell’attività professionale (art. 68–70 e 101 cpv. 1 della LF del 24 mar. 2006116 sulla
 radiotelevisione).
-111
-112
-
-[RU 1997 2903, 2004 4531, 2006 4395]
-Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131;
-FF 2013 4236).
-113 Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131;
-FF 2013 4236).
-
-48
-
-Radiotelevisione. LF
-
-784.40
-
 3 L’impiego dei proventi del canone di ricezione è retto dalle disposizioni del nuovo
-
 diritto in materia di canone radiotelevisivo.
 4 Il Consiglio federale disciplina il passaggio al nuovo sistema di riscossione del
 
@@ -3271,7 +3251,7 @@ organi cui è affidata la prosecuzione dei procedimenti di prima istanza pendent
 5 Per il primo periodo di riscossione del canone per le imprese, può prevedere un
 
 periodo di riferimento diverso da quello di cui all’articolo 70 capoverso 1.
-Art. 109c115
+Art. 109c117
 
 Economie domestiche di tipo privato senza apparecchi di ricezione
 
@@ -3295,6 +3275,20 @@ messo in funzione un apparecchio di ricezione che non è stato notificato preven
 
 nica di richiamo i dati personali necessari al perseguimento penale di cui al capoverso 5. Il Consiglio federale può emanare disposizioni riguardanti l’accesso a questi
 dati, la loro estensione, le autorizzazioni di trattamento, la conservazione e la sicurezza.
+115
+
+Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131;
+FF 2013 4237).
+116 RU 2007 737
+117 Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131;
+FF 2013 4237).
+
+49
+
+784.40
+
+Telecomunicazioni
+
 7 L’esenzione termina cinque anni dopo la data da cui è riscosso il canone secondo
 
 l’articolo 109b capoverso 1.
@@ -3304,23 +3298,8 @@ Concessioni per l’utilizzo di linee
 
 1 Le concessioni per la ridiffusione su linea di programmi radiotelevisivi secondo
 
-l’articolo 39 LRTV 1991116 (concessioni per l’utilizzo di linee) rimangono valide
-114
-115
-
-RU 2007 737
-Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2016 (RU 2016 2131;
-FF 2013 4236).
-116 [RU 1992 601, 1993 3354, 1997 2187 all. n. 4, 2000 1891 n. VIII 2, 2001 2790 all. n. 2,
-2002 1904 art. 36 n. 2, 2004 297 n. I 3 1633 n. I 9 4929 art. 21 n. 3, 2006 1039 art. 2]
-
-49
-
-784.40
-
-Telecomunicazioni
-
-sino a quando i loro titolari ricevono una concessione di servizi di telecomunicazione secondo gli articoli 4 segg. LTC117, ma al massimo per due anni dall’entrata in
+l’articolo 39 LRTV 1991118 (concessioni per l’utilizzo di linee) rimangono valide
+sino a quando i loro titolari ricevono una concessione di servizi di telecomunicazione secondo gli articoli 4 segg. LTC119, ma al massimo per due anni dall’entrata in
 vigore della presente legge.
 2 I titolari di una concessione per l’utilizzo di linee sottostanno a:
 
@@ -3334,17 +3313,17 @@ l’articolo 47 capoverso 1 LRTV 1991 relativo alla diffusione di programmi
 di altre emittenti la cui concessione è stata prorogata in virtù dell’articolo 107 della presente legge.
 
 3 Gli obblighi che incombono al titolare di una concessione per l’utilizzo di linee
-
 secondo il capoverso 2 terminano non appena la diffusione di tali programmi su
 linea (secondo gli art. 59 e 60) nella sua zona di copertura è stata dichiarata definitivamente valida, ma al più tardi dopo cinque anni.
+
 Art. 111
 
 Concessioni di ridiffusione
 
 Le concessioni per la ridiffusione senza filo di programmi radiotelevisivi secondo
-l’articolo 43 LRTV 1991118 (concessioni di ridiffusione) rimangono valide sino a
+l’articolo 43 LRTV 1991120 (concessioni di ridiffusione) rimangono valide sino a
 quando il loro titolare riceve una concessione di radiocomunicazione e di servizi di
-telecomunicazione secondo gli articoli 4 segg. o gli articoli 22 segg. LTC119, ma al
+telecomunicazione secondo gli articoli 4 segg. o gli articoli 22 segg. LTC121, ma al
 massimo per due anni dall’entrata in vigore della presente legge.
 Art. 112
 
@@ -3356,45 +3335,50 @@ Art. 113
 
 Procedimenti di sorveglianza pendenti
 
-1 I procedimenti secondo gli articoli 56 segg. e 70 segg. LRTV 1991120 in corso al
+1 I procedimenti secondo gli articoli 56 segg. e 70 segg. LRTV 1991122 in corso al
 
 momento dell’entrata in vigore della presente legge sono giudicati dall’autorità competente secondo il nuovo diritto. È applicabile il nuovo diritto in materia di procedura.
+118
+119
+120
+121
+122
+
+50
+
+[RU 1992 601, 1993 3354, 1997 2187 all. n. 4, 2000 1891 n. VIII 2, 2001 2790 all. n. 2,
+2002 1904 art. 36 n. 2, 2004 297 n. I 3 1633 n. I 9 4929 art. 21 n. 3, 2006 1039 art. 2]
+RS 784.10
+[RU 1992 601, 1993 3354, 1997 2187 all. n. 4, 2000 1891 n. VIII 2, 2001 2790 all. n. 2,
+2002 1904 art. 36 n. 2, 2004 297 n. I 3 1633 n. I 9 4929 art. 21 n. 3, 2006 1039 art. 2]
+RS 784.10
+[RU 1992 601, 1993 3354, 1997 2187 all. n. 4, 2000 1891 n. VIII 2, 2001 2790 all. n. 2,
+2002 1904 art. 36 n. 2, 2004 297 n. I 3 1633 n. I 9 4929 art. 21 n. 3, 2006 1039 art. 2]
+
+Radiotelevisione. LF
+
+784.40
+
 2 Se una fattispecie in materia di sorveglianza è intervenuta prima dell’entrata in
 
 vigore della presente legge e un procedimento è pendente, è applicabile la LRTV
 1991. Se una fattispecie perdura dopo l’entrata in vigore della presente legge e un
 procedimento è pendente, le infrazioni commesse prima dell’entrata in vigore della
 presente legge sono giudicate secondo la LRTV 1991. Rimane salva l’applicazione
-dell’articolo 2 capoverso 2 del Codice penale121.
-
-117
-118
-
-RS 784.10
-[RU 1992 601, 1993 3354, 1997 2187 all. n. 4, 2000 1891 n. VIII 2, 2001 2790 all. n. 2,
-2002 1904 art. 36 n. 2, 2004 297 n. I 3 1633 n. I 9 4929 art. 21 n. 3, 2006 1039 art. 2]
-119 RS 784.10
-120 [RU 1992 601, 1993 3354, 1997 2187 all. n. 4, 2000 1891 n. VIII 2, 2001 2790 all. n. 2,
-2002 1904 art. 36 n. 2, 2004 297 n. I 3 1633 n. I 9 4929 art. 21 n. 3, 2006 1039 art. 2]
-121 RS 311.0
-
-50
-
-Radiotelevisione. LF
-
+dell’articolo 2 capoverso 2 del Codice penale123.
 Art. 114
-
-784.40
 
 Referendum ed entrata in vigore
 
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell'entrata in vigore: 1° aprile 2007122
+Data dell’entrata in vigore: 1° aprile 2007124
 
-122
+123
+124
 
+RS 311.0
 DCF del 9 mar. 2007.
 
 51
@@ -3408,15 +3392,15 @@ Allegato
 
 Abrogazione e modifica del diritto vigente
 I
-La legge federale del 21 giugno 1991123 sulla radiotelevisione è abrogata.
+La legge federale del 21 giugno 1991125 sulla radiotelevisione è abrogata.
 II
 Le leggi federali qui appresso sono modificate come segue:
-...124
+...126
 
-123
+125
 
 [RU 1992 601, 1993 3354, 1997 2187 all. n. 4, 2000 1891 n. VIII 2, 2001 2790 all. n. 2,
 2002 1904 art. 36 n. 2, 2004 297 n. I 3 1633 n. I 9 4929 art. 21 n. 3, 2006 1039 art. 2]
-124 Le mod. possono essere consultate alla RU 2007 737.
+126 Le mod. possono essere consultate alla RU 2007 737.
 
 52
