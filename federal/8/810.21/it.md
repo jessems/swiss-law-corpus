@@ -4,8 +4,8 @@ sr: "810.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/279"
 title: "Legge federale dell' 8 ottobre 2004 sul trapianto di organi, tessuti e cellule (Legge sui trapianti)"
 lang: "it"
-version: "2016-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/279/20160501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-279-20160501-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/279/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-279-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul trapianto di organi, tessuti e cellule
 810.21
 
 (Legge sui trapianti)
-dell’8 ottobre 2004 (Stato 1° maggio 2016)
+dell’8 ottobre 2004 (Stato 1° gennaio 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 119a capoversi 1 e 2 della Costituzione federale1;
@@ -33,10 +33,11 @@ essere impiegati per trapianti.
 2 Essa intende contribuire a far sì che vi siano a disposizione, a scopi di trapianto,
 
 organi, tessuti e cellule umani.
-3 Essa intende altresì impedire l’impiego abusivo di organi, tessuti o810.21810.21
+3 Essa
 
-cellule nell’applicazione della medicina dei trapianti all’essere umano, segnatamente
-il commercio di organi, e proteggere la dignità umana, la personalità e la salute.
+intende altresì impedire l’impiego abusivo di organi, tessuti o cellule
+nell’applicazione della medicina dei trapianti all’essere umano, segnatamente il
+commercio di organi, e proteggere la dignità umana, la personalità e la salute.
 Art. 2
 
 Campo d’applicazione
@@ -127,8 +128,8 @@ del cordone ombelicale.
 
 2
 
-Abrogata dal n. I della LF del 19 giu. 2015, con effetto dal 1° mag. 2016 (RU 2016 1163;
-FF 2013 1969).
+Abrogata dal n. I della LF del 19 giu. 2015, con effetto dal 1° mag. 2016
+(RU 2016 1163; FF 2013 1969).
 
 810.21
 
@@ -656,8 +657,8 @@ lo all’Ufficio federale.
 ne soggette all’obbligo di notifica.
 Art. 25
 
-Obbligo di autorizzazione per la conservazione, l’importazione
-e l’esportazione
+Obbligo di autorizzazione per la conservazione, l’importazione e
+l’esportazione
 
 1 Necessita dell’autorizzazione dell’Ufficio federale chi:
 
@@ -1277,12 +1278,13 @@ Cooperazione internazionale
 La Confederazione prende provvedimenti per facilitare lo scambio di informazioni e
 lo scambio rapido e sicuro di organi, tessuti o cellule e per lottare efficacemente
 contro il commercio di organi.
-Art. 53
+Art. 5313
 
-Aggiornamento e perfezionamento professionale del personale
-medico
+Formazione continua del personale medico
 
-La Confederazione può realizzare o sostenere programmi di aggiornamento e perfezionamento professionale che consentano al personale medico di assistere adeguatamente i donatori e i loro congiunti.
+La Confederazione può realizzare o sostenere programmi di formazione continua
+che consentano al personale medico di assistere adeguatamente i donatori e i loro
+congiunti.
 Art. 54
 
 Delega di compiti esecutivi
@@ -1291,6 +1293,8 @@ Delega di compiti esecutivi
 
 diritto pubblico o privato.
 2 Può delegare in particolare:
+
+13
 
 a.
 
@@ -1304,14 +1308,18 @@ c.
 
 il controllo di cui all’articolo 63.
 
-3 Il Consiglio federale provvede al finanziamento dei compiti da lui delegati.
+Nuovo testo giusta il n. 29 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in
+vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
 
 17
 
 810.21
-Art. 55
 
 Medicina e dignità umana
+
+3 Il Consiglio federale provvede al finanziamento dei compiti da lui delegati.
+
+Art. 55
 
 Valutazione
 
@@ -1354,10 +1362,8 @@ a.
 
 vi sia una persona incaricata del coordinamento locale;
 
-b.
-
-siano svolti i necessari programmi di formazione e perfezionamento professionale per il personale medico.
-
+b.14 siano svolti i necessari programmi di formazione continua per il personale
+medico.
 3 La persona incaricata del coordinamento locale provvede segnatamente affinché:
 
 a.
@@ -1375,19 +1381,24 @@ Obbligo del segreto
 
 Le persone incaricate dell’esecuzione della presente legge sono vincolate al segreto
 professionale.
+
+14
+
+18
+
+Nuovo testo giusta il n. 29 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in
+vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
+
+810.21
+
+L sui trapianti
+
 Art. 58
 
 Carattere confidenziale dei dati
 
 I dati raccolti in virtù della presente legge che vanno tenuti segreti in virtù di un
 interesse degno di protezione devono essere trattati confidenzialmente.
-
-18
-
-810.21
-
-L sui trapianti
-
 Art. 59
 
 Comunicazione di dati
@@ -1455,15 +1466,14 @@ b.
 è necessario per scongiurare pericoli che minacciano direttamente la vita e la
 salute; oppure
 
-c.
-
-tale comunicazione consente di scoprire traffici illeciti o altre gravi violazioni della presente legge.
-
 19
 
 810.21
+c.
 
 Medicina e dignità umana
+
+tale comunicazione consente di scoprire traffici illeciti o altre gravi violazioni della presente legge.
 
 Sezione 4: Informazione del pubblico
 Art. 61
@@ -1626,7 +1636,7 @@ l’adozione e l’esecuzione di provvedimenti.
 autorità federali.
 
 Sezione 8: Protezione giuridica
-Art. 6813
+Art. 6815
 1 Contro le decisioni pronunciate in virtù della presente legge o delle sue disposizio-
 
 ni d’esecuzione è ammissibile il ricorso al Tribunale amministrativo federale.
@@ -1638,21 +1648,21 @@ impugnata viola il diritto federale.
 
 ministrazione della giustizia federale.
 
-Capitolo 6: Disposizioni penali14
+Capitolo 6: Disposizioni penali16
 Art. 69
 
 Delitti
 
 1 È punito con la detenzione o con la multa fino a 200 000 franchi, sempreché non si
 
-tratti d’un reato più grave secondo il Codice penale15, chiunque intenzionalmente:
+tratti d’un reato più grave secondo il Codice penale17, chiunque intenzionalmente:
 a.
 
-13
-
-14
-
 15
+
+16
+
+17
 
 22
 
@@ -1783,7 +1793,7 @@ non soddisfa gli oneri connessi a un’autorizzazione (art. 25, 27, 38 e 43);
 
 g.
 
-viola il segreto professionale, sempre che non siano applicabili gli articoli 320 o 321 del Codice penale16 (art. 57);
+viola il segreto professionale, sempre che non siano applicabili gli articoli 320 o 321 del Codice penale18 (art. 57);
 
 h.
 
@@ -1812,19 +1822,19 @@ Competenza e diritto penale amministrativo
 2 Sono applicabili gli articoli 6 e 7 (infrazioni commesse nell’azienda) nonché 15
 
 (falsità in documenti; conseguimento fraudolento di una falsa attestazione) della
-legge federale del 22 marzo 197417 sul diritto penale amministrativo.
+legge federale del 22 marzo 197419 sul diritto penale amministrativo.
 
 Capitolo 7: Disposizioni finali
 Art. 72
 
 Diritto previgente: abrogazione
 
-Il decreto federale del 22 marzo 199618 concernente il controllo del sangue, dei suoi
+Il decreto federale del 22 marzo 199620 concernente il controllo del sangue, dei suoi
 derivati e degli espianti è abrogato.
 
-16
-17
 18
+19
+20
 
 24
 
@@ -1841,7 +1851,7 @@ Art. 73
 Modifica del diritto vigente
 
 Le seguenti leggi federali sono modificate come segue:
-…19
+…21
 Art. 74
 
 Disposizione transitoria
@@ -1855,7 +1865,7 @@ deve chiedere l’autorizzazione necessaria all’Ufficio federale entro sei mes
 fino alla notifica della decisione dell’Ufficio federale.
 3 Le autorizzazioni rilasciate ai sensi degli articoli 18 e 18a del decreto federale del
 
-22 marzo 199620 concernente il controllo del sangue, dei suoi derivati e degli espianti restano valide fino alla scadenza della durata di autorizzazione.
+22 marzo 199622 concernente il controllo del sangue, dei suoi derivati e degli espianti restano valide fino alla scadenza della durata di autorizzazione.
 4 Sono fatti salvi i provvedimenti dell’Ufficio federale secondo l’articolo 65.
 
 Art. 75
@@ -1865,11 +1875,11 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° luglio 200721
+Data dell’entrata in vigore: 1° luglio 200723
 
-19
-20
 21
+22
+23
 
 Le mod. possono essere consultate alla RU 2007 1935.
 [RU 2001 1505]

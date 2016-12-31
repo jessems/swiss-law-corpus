@@ -4,8 +4,8 @@ sr: "810.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/279"
 title: "Bundesgesetz vom 8. Oktober 2004 über die Transplantation von Organen, Geweben und Zellen (Transplantationsgesetz)"
 lang: "en"
-version: "2016-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/279/20160501/en/pdf-a/fedlex-data-admin-ch-eli-cc-2007-279-20160501-en-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/279/20170101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2007-279-20170101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,9 +16,7 @@ provided for information purposes only and has no legal force.
 Federal Act
 on the Transplantation of Organs, Tissues and Cells
 (Transplantation Act)
-of 8 October 2004 (Status as of 1 May 2016)
-
-Please note: this translation does not yet include the amendments of 01.01.2017
+of 8 October 2004 (Status as of 1 January 2017)
 
 The Federal Assembly of the Swiss Confederation,
 based on Article 119a paragraphs 1 and 2 of the Federal Constitution1, and having
@@ -1320,11 +1318,11 @@ International cooperation
 The Confederation shall employ measures to facilitate the exchange of information
 and the rapid and safe exchange of organs, tissues or cells and to fight illegal trade in
 organs.
-Art. 53
+Art. 5315
 
-Continuing and in-service training of medical personnel
+Continuing education and training of medical personnel
 
-The Confederation may carry out or support continuing and in-service training
+The Confederation may carry out or support continuing education and training
 programmes that enable medical personnel to provide appropriate care for donors
 and their families.
 Art. 54
@@ -1359,6 +1357,8 @@ Evaluation
 evaluated scientifically.
 2 These evaluations shall focus on:
 
+15
+
 a.
 
 the influence of the Act on the situation, attitude and behaviour of the
@@ -1368,6 +1368,9 @@ b.
 
 the practice of allocating organs, the quality of transplantations, and the
 availability of organs, tissues and cells for transplantation.
+
+Amended by Annex No 29 of the Federal Act of 20 June 2014 on Continuing Education
+and Training, in force since 1 Jan. 2017 (AS 2016 689; BBl 2013 3729).
 
 17
 
@@ -1405,11 +1408,8 @@ a.
 
 one person is responsible for local coordination;
 
-b.
-
-the necessary continuing and in-service training programmes for the medical
+b.16 the necessary continuing education and training programmes for the medical
 staff are provided.
-
 3 The person responsible for local coordination shall ensure in particular that:
 
 a.
@@ -1442,6 +1442,11 @@ Disclosure of data
 1 Where no overriding and conflicting private interest exists, data may, in individual
 
 cases and following a written, justified request, be provided to:
+
+16
+
+18
+
 a.
 
 civil courts if the data is required to judge a court case;
@@ -1451,15 +1456,16 @@ b.
 criminal courts and criminal investigation authorities if the data is required
 to investigate a felony or misdemeanour.
 
-2 Where no overriding and conflicting private interest exists, data may be provided
-
-to:
-18
+Amended by Annex No 29 of the Federal Act of 20 June 2014 on Continuing Education
+and Training, in force since 1 Jan. 2017 (AS 2016 689; BBl 2013 3729).
 
 Transplantation Act
 
 810.21
 
+2 Where no overriding and conflicting private interest exists, data may be provided
+
+to:
 a.
 
 the offices within the Confederation and cantons responsible for enforcing
@@ -1520,17 +1526,19 @@ Art. 61
 concerning transplantation medicine. To this end they may collaborate with organisations and persons under public or private law.
 2 This information shall cover:
 
+19
+
+810.21
+
+Medicine and Human Dignity
+
 a.
 
 explanation of the ways in which an individual can express his or her wishes
 concerning the donation of organs, tissues or cells and the consequences of
 expressing such wishes;
-19
 
-810.21
 b.
-
-Medicine and Human Dignity
 
 the legal situation and practical aspects, i.e. explanation of the preconditions
 for the removal, allocation and transplantation of organs, tissues and cells in
@@ -1686,7 +1694,7 @@ Section 8
 
 Right of Appeal
 
-Art. 6815
+Art. 6817
 1 Appeals may be filed with the Federal Administrative Court with respect to rulings
 
 derived from this Act and its implementing ordinances.
@@ -1700,7 +1708,7 @@ Administration of Federal Justice.
 
 Chapter 6
 
-Criminal Provisions16
+Criminal Provisions18
 
 Art. 69
 
@@ -1708,14 +1716,14 @@ Misdemeanours
 
 1 Provided that no more serious offence has been committed under the Criminal
 
-Code17, a term of imprisonment or a fine of up to 200,000 francs shall be imposed
+Code19, a term of imprisonment or a fine of up to 200,000 francs shall be imposed
 on anyone who wilfully:
 
-15
-
-16
-
 17
+
+18
+
+19
 
 22
 
@@ -1851,7 +1859,7 @@ fulfil conditions attached to such authorisation (Art. 25, 27, 38 and 43);
 g.
 
 breaches the duty of confidentiality, provided that neither Article 320 nor
-Article 321 of the Criminal Code18 has been infringed (Art. 57);
+Article 321 of the Criminal Code20 has been infringed (Art. 57);
 
 h.
 
@@ -1883,7 +1891,7 @@ Jurisdiction and administrative criminal law
 1 The cantons have jurisdiction for the prosecution and judgement of offences.
 2 Articles 6, 7 (offences committed within a business) and 15 (forgery of documents,
 
-obtaining a false certificate by fraud) of the Federal Act of 22 March 197419 on
+obtaining a false certificate by fraud) of the Federal Act of 22 March 197421 on
 Administrative Criminal Law apply.
 
 Chapter 7
@@ -1894,12 +1902,12 @@ Art. 72
 
 Repeal of current legislation
 
-The Federal Decree of 22 March 199620 on the Control of Transplants is repealed.
+The Federal Decree of 22 March 199622 on the Control of Transplants is repealed.
 Art. 73
 
 Amendment of current legislation
 
-…21
+…23
 Art. 74
 
 Transitional provision
@@ -1908,10 +1916,10 @@ Transitional provision
 
 29 must notify this to the Federal Office within six months of the commencement of
 this Act.
-18
-19
 20
 21
+22
+23
 
 24
 
@@ -1931,7 +1939,7 @@ months of the commencement of this Act. He or she may continue to pursue the
 activity until the Federal Office reaches a decision.
 3 Authorisations granted in accordance with Articles 18 and 18a of the Federal
 
-Decree of 22 March 199622 on the Control of Transplants shall remain valid until the
+Decree of 22 March 199624 on the Control of Transplants shall remain valid until the
 period of authorisation expires.
 4 The Federal Office reserves the right to instigate measures in accordance with
 
@@ -1943,10 +1951,10 @@ Referendum and commencement
 1 This Act is subject to an optional referendum.
 2 The Federal Council shall determine the date on which this Act comes into force.
 
-Commencement date: 1 July 200723
+Commencement date: 1 July 200725
 
-22
-23
+24
+25
 
 [AS 2001 1505]
 Federal Council Decree of 16 March 2007 (AS 2007 1960)
