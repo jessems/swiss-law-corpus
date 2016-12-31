@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "420.200"
 title: "Kantonales Gesetz über die Berufsbildung"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/420.200/versions/3841/show_as_json"
+version: "2017-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/420.200/versions/4090/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3626"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kantonales Gesetz über die Berufsbildung
 
-Vom 12. September 2007 (Stand 1. Juli 2016)
+Vom 12. September 2007 (Stand 1. Januar 2017)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -383,7 +383,7 @@ Es kann für andere Ausbildungen spezielle Kommissionen bestellen.
 
 <sup>1</sup> Der Kanton gewährt im Rahmen der zur Verfügung stehenden Kredite und unter Wahrung der in Art. 11 des Bundesgesetzes verankerten Grundsätze Beiträge gemäss den in Art. 53 des Bundesgesetzes festgehaltenen Beitragsleistungen des Bundes. Er kann auch Beiträge für Leistungen gemäss Art. 54 und Art. 55 des Bundesgesetzes gewähren.
 
-<sup>1<sup>bis</sup></sup> Der Kanton leistet für Lernende mit baselstädtischem Lehrvertrag in überbetrieblichen Kursen einen Zuschlag von 100 Prozent auf die Kursteilnehmerpauschale gemäss Berufsfachschulvereinbarung der EDK. \*
+<sup>1<sup>bis</sup></sup> Der Kanton leistet für Lernende mit baselstädtischem Lehrvertrag in überbetrieblichen Kursen einen Zuschlag von wenigstens 80 Prozent und höchstens 100 Prozent auf die Kursteilnehmerpauschale gemäss Berufsfachschulvereinbarung der EDK. \*
 
 <sup>1<sup>ter</sup></sup> Der Kanton trägt die Materialkosten und Raummieten für die Durchführung der Lehrabschlussprüfungen. \*
 
@@ -468,12 +468,12 @@ KB 15.09.2007
 | 11.11.2009 | 29.12.2009 | § 40c | eingefügt | - |
 | 11.11.2009 | 29.12.2009 | § 40d | eingefügt | - |
 | 11.11.2009 | 29.12.2009 | § 40e | eingefügt | - |
-| 11.11.2009 | 29.12.2009 | § 45 Abs. 1<sup>bis</sup> | eingefügt | - |
 | 11.11.2009 | 29.12.2009 | § 45 Abs. 1<sup>ter</sup> | eingefügt | - |
 | 11.12.2013 | 26.01.2014 | Titel IX. | geändert | - |
 | 11.12.2013 | 26.01.2014 | § 45 | Titel geändert | - |
 | 11.12.2013 | 26.01.2014 | § 45 Abs. 4 | geändert | - |
 | 03.06.2015 | 01.07.2016 | § 51 | Titel geändert | KB 06.06.2015 |
+| 13.04.2016 | 01.01.2017 | § 45 Abs. 1<sup>bis</sup> | geändert | KB 16.04.2016 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -489,7 +489,7 @@ KB 15.09.2007
 | § 40e | 11.11.2009 | 29.12.2009 | eingefügt | - |
 | Titel IX. | 11.12.2013 | 26.01.2014 | geändert | - |
 | § 45 | 11.12.2013 | 26.01.2014 | Titel geändert | - |
-| § 45 Abs. 1<sup>bis</sup> | 11.11.2009 | 29.12.2009 | eingefügt | - |
+| § 45 Abs. 1<sup>bis</sup> | 13.04.2016 | 01.01.2017 | geändert | KB 16.04.2016 |
 | § 45 Abs. 1<sup>ter</sup> | 11.11.2009 | 29.12.2009 | eingefügt | - |
 | § 45 Abs. 4 | 11.12.2013 | 26.01.2014 | geändert | - |
 | § 50 | 14.10.2009 | 29.11.2009 | totalrevidiert | - |
