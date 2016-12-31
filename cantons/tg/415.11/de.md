@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "415.11"
 title: "Verordnung des Regierungsrates zum Gesetz über die Förderung von Sport und Bewegung"
 lang: "de"
-version: "2012-06-01"
-source: "https://www.lexfind.ch/tolv/87058/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/87065/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17675"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung des Regierungsrates zum Gesetz über die
 Förderung von Sport und Bewegung
 (Sportförderungsverordnung)
-vom 15. Mai 2012 (Stand 1. Juni 2012)
+vom 15. Mai 2012 (Stand 1. Januar 2017)
 
 1. Grundsätze
 § 1
@@ -71,10 +71,10 @@ Verbandsbeiträge
 gemäss § 4 Ziffern 1, 2 und 7 betragen gesamthaft in der Regel 40 % des Jahresan teils des Sportfonds.
 § 6
 Zuständigkeiten
-1 Das Sportamt entscheidet über Beiträge bis zu einer Höhe von Fr. 10 000.–.
+1 Der Regierungsrat entscheidet über Beiträge gemäss § 3a Absatz 3 des Lotteriegesetzes1). *
 2 Das Departement für Erziehung und Kultur entscheidet über Beiträge bis zu einer
 Höhe von Fr. 20 000.–.
-3 Über höhere Beiträge entscheidet der Regierungsrat.
+3 Das Sportamt entscheidet über Beiträge bis zu einer Höhe von Fr. 10 000.–. *
 
 3. Organisation
 § 7
@@ -88,19 +88,23 @@ Kultur.
 3 Das Sportamt führt das Sekretariat.
 § 8
 Aufgaben der Sportkommission
-1 Die Sportkommission berät das Departement in Fragen der Sport- und Bewegungsförderung.
-2 Sie unterstützt die Zusammenarbeit zwischen den verschiedenen Behörden und
-Verbänden im Bereich der Sport- und Bewegungsförderung.
+1 Die Sportkommission berät das Departement in Fragen der Sport- und Bewegungsförderung und nimmt Stellung zu Beiträgen aus dem Sportfonds von mehr als
+Fr. 200 000.–. *
+1)
 
 2
+
+935.51
 
 Sportförderungsverordnung
 
 415.11
 
-Sie erhält Einsicht in die Vergabe der Mittel aus dem Sportfonds und erarbeitet
+Sie unterstützt die Zusammenarbeit zwischen den verschiedenen Behörden und
+Verbänden im Bereich der Sport- und Bewegungsförderung.
+3 Sie erhält Einsicht in die Vergabe der Mittel aus dem Sportfonds und erarbeitet
 Vorschläge für die Kriterien der Vergabe.
-3
+2
 
 § 9
 Sportamt
@@ -141,17 +145,32 @@ Sportförderungsverordnung
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+§ 6 Abs. 1
+§ 6 Abs. 3
+§ 8 Abs. 1
 
 4
 
 Beschluss
 15.05.2012
+13.12.2016
+13.12.2016
+13.12.2016
 
 Inkrafttreten
 01.06.2012
+01.01.2017
+01.01.2017
+01.01.2017
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
 
 Amtsblatt
 21/2012
+50/2016
+50/2016
+50/2016
