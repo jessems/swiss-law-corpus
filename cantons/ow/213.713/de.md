@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "213.713"
 title: "Ausführungsbestimmungen über die Gewährung eines Einschlags auf dem Eigenmietwert in Härtefällen"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/70489/de"
+version: "2017-01-02"
+source: "https://www.lexfind.ch/tolv/227643/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13950"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ausführungsbestimmungen
 über die Gewährung eines Einschlags auf dem
 Eigenmietwert in Härtefällen
-vom 27. September 2016 (Stand 1. Januar 2017)
+vom 27. September 2016 (Stand 2. Januar 2017)
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 23 Absatz 3 und Artikel 45 Absatz 2 des Steuergesetzes vom 30. Oktober 19941),
 beschliesst:
@@ -21,22 +21,22 @@ Art. 1
 
 Grundsatz
 
+Eigentümerinnen und Eigentümern bei am Wohnsitz selbst bewohnten
+Einfamilienhäusern, Stockwerkeigentum oder Wohnungen in Mehrfamilienhäusern wird ein angemessener Einschlag gewährt, wenn der Eigenmietwert2) zu den Einkommens- und Vermögensverhältnissen der steuerpflichtigen Person in einem offensichtlichen Missverhältnis steht. *
 1
 
-Eigentümerinnen und Eigentümern bei am Wohnsitz selbst bewohnten
-Einfamilienhäusern, Stockwerkeigentum oder Wohnungen in Mehrfamilienhäusern wird von Amtes wegen ein angemessener Einschlag gewährt,
-wenn der Eigenmietwert 2) zu den Einkommens- und Vermögensverhältnissen der steuerpflichtigen Person in einem offensichtlichen Missverhältnis
-steht.
 Art. 2
 
 Berechnung des Einschlags
 a. Einkünfte
 
+Ein Einschlag wird gewährt, wenn der nach den Vorschriften der Ausfüh rungsbestimmungen ermittelte Eigenmietwert höher ist als ein Drittel der
+Einkünfte, welche der steuerpflichtigen Person und den zu ihrem Haushalt
+gehörenden selbstständig steuerpflichtigen Personen (volljährige Kinder,
+Konkubinatspaare) zur Deckung der Lebensunterhaltungskosten zur Verfügung stehen und wenn die steuerpflichtige Person zur Deckung ihrer
+Lebenshaltungskosten anhaltend ihre Vermögenswerte heranziehen
+müsste.
 1
-
-Ein Einschlag wird gewährt, wenn der nach den Vorschriften der Ausführungsbestimmungen ermittelte Eigenmietwert höher ist als ein Drittel
-der Einkünfte, welche der steuerpflichtigen Person und den zu ihrem
-Haushalt gehörenden selbstständig steuerpflichtigen Personen (volljährige Kinder, Konkubinatspaare) zur Deckung der Lebensunterhaltungskosten zur Verfügung stehen und wenn die steuerpflichtige Person zur Deckung ihrer Lebenshaltungskosten anhaltend ihre Vermögenswerte heranziehen müsste.
 
 1)
 2)
@@ -51,33 +51,31 @@ Art. 3
 
 b. Vermögen
 
-1
-
 Die Gewährung des Einschlags entfällt, sofern das steuerbare Vermögen bei Alleinstehenden Fr. 100 000.– und bei den übrigen Steuerpflichtigen Fr. 150 000.– übersteigt, ausser wenn der Steuerwert des am Wohnsitz dauernd selbstgenutzten Wohneigentums 75 Prozent des Steuerwerts aller Vermögenswerte (Aktiven vor Abzug der Schulden) gemäss
 Steuerveranlagung übersteigt.3)
+1
+
 Art. 4
 
 Massgebende Einkünfte
 
-1
-
 Massgebend sind alle steuerbaren Einkünfte der steuerpflichtigen Person und der zu ihrem Haushalt gehörenden selbstständig steuerpflichtigen Personen.
-2
+1
 
 Soweit die Einkünfte nur teilweise der Steuerpflicht unterliegen, werden
 sie voll angerechnet.
-3
+2
 
 Der Eigenmiet- bzw. Mietwert der selbstgenutzten Liegenschaft wird den
 Einkünften nicht zugerechnet.
+3
+
 Art. 5
 
 Abzüge
 
-1
-
 Von den Einkünften können die Krankheits-, Unfall- und Invaliditätskosten abgezogen werden, soweit sie den Selbstbehalt von 5 Prozent übersteigen und der steuerpflichtigen Person somit ein Abzug zusteht.
-2
+1
 
 Nicht abzugsberechtigt sind:
 a.
@@ -86,13 +84,14 @@ b.
 alle weiteren steuerlich zulässigen Abzüge mit oder ohne Gewinnungskostencharakter (Berufskosten, Schuldzinsen, Sonderabzug
 bei Erwerbstätigkeit beider Ehegatten, Versicherungsprämien und
 Zinsen von Sparkapitalien, gemeinnützige Zuwendungen, u.a.).
+2
+
 Art. 6
 
 Unterhaltspauschale
 
-1
-
 Steht der steuerpflichtigen Person gemäss diesen Ausführungsbestimmungen ein Einschlag auf dem Eigenmietwert zu, wird die Unterhaltspauschale ungeachtet dieses Einschlags auf dem vollen Eigenmietwert berechnet.
+1
 
 3)
 
@@ -101,9 +100,22 @@ Steht der steuerpflichtigen Person gemäss diesen Ausführungsbestimmungen ein E
 Siehe Anwendungsbeispiele im Anhang 1 und 2
 
 213.713
+Art. 7 *
+
+Geltendmachung
+
+Der Einschlag auf dem Eigenmietwert ist von der steuerpflichtigen Person geltend zu machen.
+1
+
+Die Steuerverwaltung kann die Steuerpflichtigen auf den Einschlag aufmerksam machen.
+2
+
 Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 2016, 55
 Ursprüngliches Inkrafttreten: 1. Januar 2017
+Geändert durch:
+- Nachtrag vom 14. Februar 2017, in Kraft rückwirkend seit 1. Januar
+2017 (OGS 2017, 9; die im Amtsblatt publizierten Anhänge 1 und 2 wurden gegenüber der ursprünglichen Fassung nicht geändert). Aus technischen Gründen wurde in der GDB als Inkrafttretensdatum der 2. Januar 2017 verwendet.
 
 3
 
@@ -121,14 +133,24 @@ Element
 Fundstelle
 
 27.09.2016
+14.02.2017
+14.02.2017
 
 01.01.2017
+02.01.2017
+02.01.2017
 
 Erlass
+Art. 1 Abs. 1
+Art. 7
 
 Erstfassung
+geändert
+eingefügt
 
 OGS 2016, 55
+OGS 2017, 9
+OGS 2017, 9
 
 4
 
@@ -146,14 +168,24 @@ Inkrafttreten
 Fundstelle
 
 Erlass
+Art. 1 Abs. 1
+Art. 7
 
 27.09.2016
+14.02.2017
+14.02.2017
 
 01.01.2017
+02.01.2017
+02.01.2017
 
 Erstfassung
+geändert
+eingefügt
 
 OGS 2016, 55
+OGS 2017, 9
+OGS 2017, 9
 
 5
 
