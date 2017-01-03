@@ -4,8 +4,8 @@ sr: "0.311.544"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/14"
 title: "Protocole additionnel du 31 mai 2001 à la Convention des Nations Unies contre la criminalité transnationale organisée, contre la fabrication et le trafic illicites d'armes à feu, de leurs pièces, éléments et munitions"
 lang: "fr"
-version: "2014-09-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/14/20140925/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-14-20140925-fr-pdf-a.pdf"
+version: "2017-01-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/14/20170104/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-14-20170104-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 23 décembre 20111
 Instrument d’adhésion déposé par la Suisse le 27 novembre 2012
 Entré en vigueur pour la Suisse le 27 décembre 2012
 
-(Etat le 25 septembre 2014)
+(Etat le 4 janvier 2017)
 
 Préambule
 Les Etats Parties au présent Protocole,
@@ -283,8 +283,8 @@ apportées à une arme à feu la rendent définitivement inutilisable;
 
 c)
 
-prévoir dans le cadre de la vérification par l’autorité compétente la délivrance d’un certificat ou d’un document attestant la neutralisation de l’arme à
-feu, ou l’application à cet effet sur l’arme à feu d’une marque clairement
+prévoir dans le cadre de la vérification par l’autorité compétente la délivrance d’un certificat ou d’un document attestant la neutralisation de l’arme
+à feu, ou l’application à cet effet sur l’arme à feu d’une marque clairement
 visible.
 
 Art. 10
@@ -598,7 +598,7 @@ gouvernements respectifs, ont signé le présent Protocole.
 
 Répression de certains délits
 
-Champ d’application le 25 septembre 20144
+Champ d’application le 4 janvier 20174
 Etats parties
 
 Ratification
@@ -617,6 +617,7 @@ Arménie**
 Autriche
 Azerbaïdjan*
 Bahamas*
+Barbade
 Belgique*
 Bosnie et Herzégovine
 Brésil
@@ -630,10 +631,12 @@ Cap-Vert
 Chili
 Chypre
 Congo (Kinshasa)
+Corée (Sud)
 Costa Rica
 Côte d’Ivoire
 Croatie
 Cuba*
+Danemark a
 Dominique
 El Salvador*
 Equateur
@@ -641,9 +644,6 @@ Espagne*
 Estonie
 Ethiopie*
 Finlande*
-Gabon
-Ghana
-Grenade
 
 20 février
 8 février
@@ -656,6 +656,7 @@ Grenade
 9 octobre
 3 décembre
 26 septembre
+11 novembre
 24 septembre
 1er avril
 31 mars
@@ -669,10 +670,12 @@ Grenade
 17 juin
 6 août
 28 octobre
+5 novembre
 9 septembre
 25 octobre
 7 février
 9 février
+4 février
 17 mai
 18 mars
 25 septembre
@@ -680,9 +683,6 @@ Grenade
 12 mai
 22 juin
 17 mai
-22 septembre
-14 janvier
-21 mai
 
 4
 
@@ -701,6 +701,7 @@ Entrée en vigueur
 2013
 2004 A
 2008
+2014
 2004
 2008 A
 2006
@@ -714,10 +715,12 @@ Entrée en vigueur
 2010 A
 2003
 2005 A
+2015
 2003
 2012 A
 2005 A
 2007 A
+2015
 2013 A
 2004
 2013
@@ -725,9 +728,6 @@ Entrée en vigueur
 2004
 2012 A
 2011
-2010 A
-2014 A
-2004 A
 
 3 juillet
 9 mars
@@ -740,6 +740,7 @@ Entrée en vigueur
 8 novembre
 3 juillet
 26 octobre
+11 décembre
 3 juillet
 1er mai
 30 avril
@@ -753,10 +754,12 @@ Entrée en vigueur
 17 juillet
 3 juillet
 27 novembre
+5 décembre
 3 juillet
 24 novembre
 3 juillet
 11 mars
+6 mars
 16 juin
 3 juillet
 25 octobre
@@ -764,9 +767,6 @@ Entrée en vigueur
 3 juillet
 22 juillet
 16 juin
-22 octobre
-13 février
-3 juillet
 
 2005
 2008
@@ -779,6 +779,7 @@ Entrée en vigueur
 2013
 2005
 2008
+2014
 2005
 2008
 2006
@@ -792,10 +793,12 @@ Entrée en vigueur
 2010
 2005
 2005
+2015
 2005
 2012
 2005
 2007
+2015
 2013
 2005
 2013
@@ -803,11 +806,8 @@ Entrée en vigueur
 2005
 2012
 2011
-2010
-2014
-2005
 
-RO 2013 65 3525, 2014 3199.
+RO 2013 65 3525, 2014 3199, 2017 195.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -821,6 +821,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Gabon
+Ghana
+Grenade
 Grèce
 Guatemala*
 Guinée-Bissau
@@ -861,10 +864,10 @@ Nigéria
 Norvège
 Oman
 Ouganda
-Panama
-Paraguay
-Pays-Basa
 
+22 septembre
+14 janvier
+21 mai
 11 janvier
 1er avril
 24 septembre
@@ -905,14 +908,14 @@ Pays-Basa
 23 septembre
 13 mai
 9 mars
-18 août
-27 septembre
-8 février
 
 0.311.544
 
 Entrée en vigueur
 
+2010 A
+2014 A
+2004 A
 2011
 2004 A
 2013 A
@@ -953,10 +956,10 @@ Entrée en vigueur
 2003
 2005 A
 2005 A
-2004
-2007 A
-2005 A
 
+22 octobre
+13 février
+3 juillet
 10 février
 3 juillet
 24 octobre
@@ -997,10 +1000,10 @@ Entrée en vigueur
 3 juillet
 3 juillet
 3 juillet
-3 juillet
-27 octobre
-3 juillet
 
+2010
+2014
+2005
 2011
 2005
 2013
@@ -1041,9 +1044,6 @@ Entrée en vigueur
 2005
 2005
 2005
-2005
-2007
-2005
 13
 
 0.311.544
@@ -1057,6 +1057,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Panama
+Paraguay
+Pays-Bas b
 Pologne
 Portugal
 Pérou
@@ -1088,6 +1091,9 @@ Uruguay
 Venezuela*
 Zambie
 
+18 août
+27 septembre
+8 février
 4 avril
 3 juin
 23 septembre
@@ -1119,15 +1125,11 @@ Zambie
 10 juin
 24 avril
 
-*
-**
-
-a
-
-14
-
 Entrée en vigueur
 
+2004
+2007 A
+2005 A
 2005
 2011
 2003 A
@@ -1160,6 +1162,9 @@ Entrée en vigueur
 2005 A
 
 3 juillet
+27 octobre
+3 juillet
+3 juillet
 3 juillet
 3 juillet
 24 octobre
@@ -1191,6 +1196,9 @@ Entrée en vigueur
 3 juillet
 
 2005
+2007
+2005
+2005
 2011
 2005
 2013
@@ -1221,15 +1229,18 @@ Entrée en vigueur
 2013
 2005
 
-Réserves et déclarations (les * du champ d’application ci-dessus ne comprennent pas les
+* Réserves et déclarations (les * du champ d’application ci-dessus ne comprennent pas les
 déclarations de tous les Etats parties concernant les autorités centrales, selon l’art. 13,
 par. 2).
-Objections
+** Objections
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
 RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
 des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international
 public (DDIP), Section des traités internationaux, 3003 Berne.
-Pour le Royaume en Europe.
+a Le Prot. ne s’applique pas au Groenland et aux Iles Féroé.
+b Pour le Royaume en Europe.
+
+14
 
 Fabrication et trafic illicites d’armes à feu, de leurs pièces, éléments et
 munitions. Prot. add.
@@ -1242,8 +1253,8 @@ Art. 10, al. 2, let. b:
 En l’absence d’opposition au transit communiquée dans un délai de 30 jours à compter de la date de la demande écrite de non-opposition au transit, le pays de transit
 consulté est réputé ne pas s’être opposé et avoir donné son accord tacite au transit.
 Art. 10, al. 3:
-Les données relatives aux pays de transit ne seront pas systématiquement mentionnées dans les autorisations d’exportation et d’introduction sur le territoire suisse ni
-dans les documents d’accompagnement correspondants, conformément à la législation suisse, qui n’exige pas toujours cette mention.
+Les données relatives aux pays de transit ne seront pas systématiquement mentionnées dans les autorisations d’exportation et d’introduction sur le territoire suisse
+ni dans les documents d’accompagnement correspondants, conformément à la législation suisse, qui n’exige pas toujours cette mention.
 Art. 13, al. 2:
 L’autorité désignée par la Suisse est l’Office fédéral de la police, Office central des
 armes, Nussbaumstrasse 29, CH-3003 Berne, téléphone +41 31 324 54 00, télécopie
