@@ -4,8 +4,8 @@ sr: "0.311.544"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/14"
 title: "Zusatzprotokoll vom 31. Mai 2001 gegen die unerlaubte Herstellung von Schusswaffen, dazugehörigen Teilen und Komponenten und Munition und gegen den unerlaubten Handel damit zum Übereinkommen der Vereinten Nationen gegen die grenzüberschreitende organisierte Kriminalität"
 lang: "de"
-version: "2014-09-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/14/20140925/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-14-20140925-de-pdf-a.pdf"
+version: "2017-01-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/14/20170104/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-14-20170104-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Von der Bundesversammlung genehmigt am 23. Dezember 20112
 Schweizerische Beitrittsurkunde hinterlegt am 27. November 2012
 In Kraft getreten für die Schweiz am 27. Dezember 2012
 
-(Stand am 25. September 2014)
+(Stand am 4. Januar 2017)
 
 Präambel
 Die Vertragsstaaten dieses Protokolls,
@@ -119,9 +119,8 @@ Vorrichtung;
 c)
 
 bezeichnet der Ausdruck «Munition» die vollständige Munition oder ihre
-Komponenten, einschliesslich Patronenhülsen, Treibladungsanzünder, Treibladungspulver, Kugeln oder Geschosse, die in einer Schusswaffe verwendet
-werden, vorausgesetzt, dass diese Komponenten selbst in dem jeweiligen
-Vertragsstaat genehmigungspflichtig sind;
+Komponenten, einschliesslich Patronenhülsen, Treibladungsanzünder,
+Treibladungspulver, Kugeln oder Geschosse, die in einer Schusswaffe verwendet werden, vorausgesetzt, dass diese Komponenten selbst in dem jeweiligen Vertragsstaat genehmigungspflichtig sind;
 
 d)
 
@@ -260,8 +259,7 @@ Kennzeichnung von Schusswaffen
 a)
 
 schreiben die Vertragsstaaten vor, dass jede Schusswaffe zum Zeitpunkt ihrer Herstellung eine eindeutige Kennzeichnung mit Angabe des Herstellers,
-des Herstellungslandes oder -orts und der Seriennummer zu erhalten hat,
-oder legen eine andere eindeutige nutzerfreundliche Kennzeichnung mit einfachen geometrischen Symbolen und einem numerischen und/oder alphanumerischen Code fest, die allen Staaten ohne weiteres die Identifizierung des
+des Herstellungslandes oder -orts und der Seriennummer zu erhalten hat, oder legen eine andere eindeutige nutzerfreundliche Kennzeichnung mit einfachen geometrischen Symbolen und einem numerischen und/oder alphanumerischen Code fest, die allen Staaten ohne weiteres die Identifizierung des
 Herstellungslandes erlaubt;
 
 b)
@@ -604,7 +602,7 @@ Komponenten und Munition und unerlaubter Handel damit. Zusatzprotokoll
 
 0.311.544
 
-Geltungsbereich am 25. September 20145
+Geltungsbereich am 4. Januar 20175
 Vertragsstaaten
 
 Ratifikation
@@ -622,6 +620,7 @@ Armenien**
 Aserbaidschan*
 Äthiopien*
 Bahamas*
+Barbados
 Belarus
 Belgien*
 Benin
@@ -633,6 +632,7 @@ Burundi
 Chile
 Costa Rica
 Côte d’Ivoire
+Dänemark a
 Dominica
 Dominikanische Republik
 Ecuador
@@ -649,8 +649,6 @@ Guinea-Bissau
 Guyana
 Haiti
 Honduras
-Indien
-Irak
 
 8. Februar
 2008 B
@@ -666,6 +664,7 @@ Irak
 22. Juni
 2012 B
 26. September 2008
+11. November 2014
 6. Oktober
 2004 B
 24. September 2004
@@ -686,6 +685,8 @@ Irak
 9. September 2003
 25. Oktober
 2012 B
+4. Februar
+2015
 17. Mai
 2013 B
 7. April
@@ -715,10 +716,6 @@ Irak
 2011 B
 1. April
 2008 B
-5. Mai
-2011
-23. Mai
-2013 B
 
 9. März
 2008
@@ -738,6 +735,7 @@ Irak
 2012
 26. Oktober
 2008
+11. Dezember 2014
 3. Juli
 2005
 3. Juli
@@ -759,6 +757,8 @@ Irak
 3. Juli
 2005
 24. November 2012
+6. März
+2015
 16. Juni
 2013
 7. Mai
@@ -791,15 +791,10 @@ Irak
 2011
 1. Mai
 2008
-4. Juni
-2011
-22. Juni
-2013
 
 5
 
-AS 2013 65 3525 und 2014 3199. Eine aktualisierte Fassung des Geltungsbereiches findet
-sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2013 65 3525, 2014 3199 und 2017 195. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 13
 
@@ -815,6 +810,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Indien
+Irak
 Italien
 Jamaika
 Kambodscha
@@ -822,6 +819,7 @@ Kap Verde
 Kasachstan
 Kenia
 Kongo (Kinshasa)
+Korea (Süd-)
 Kroatien
 Kuba*
 Kuwait
@@ -847,7 +845,7 @@ Montenegro
 Mosambik
 Nauru
 Nicaragua
-Niederlandea
+Niederlande b
 Nigeria
 Norwegen
 Oman
@@ -855,10 +853,11 @@ Oman
 Panama
 Paraguay
 Peru
-Polen
-Portugal
-Ruanda
 
+5. Mai
+2011
+23. Mai
+2013 B
 2. August
 2006
 29. September 2003
@@ -871,6 +870,7 @@ Ruanda
 2005 B
 28. Oktober
 2005 B
+5. November 2015
 7. Februar
 2005 B
 9. Februar
@@ -925,13 +925,11 @@ Ruanda
 2004
 27. September 2007 B
 23. September 2003 B
-4. April
-2005
-3. Juni
-2011
-4. Oktober
-2006 B
 
+4. Juni
+2011
+22. Juni
+2013
 1. September 2006
 3. Juli
 2005
@@ -944,6 +942,7 @@ Ruanda
 3. Juli
 2005
 27. November 2005
+5. Dezember 2015
 3. Juli
 2005
 11. März
@@ -1008,11 +1007,6 @@ Ruanda
 2007
 3. Juli
 2005
-3. Juli
-2005
-3. Juli
-2011
-3. November 2006
 
 14
 
@@ -1029,6 +1023,9 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Polen
+Portugal
+Ruanda
 Rumänien
 Sambia
 Saudi-Arabien*
@@ -1060,6 +1057,12 @@ Venezuela*
 Zentralafrikanische Republik
 Zypern
 
+4. April
+2005
+3. Juni
+2011
+4. Oktober
+2006 B
 16. April
 2004 B
 24. April
@@ -1118,6 +1121,11 @@ Zypern
 3. Juli
 2005
 3. Juli
+2011
+3. November 2006
+3. Juli
+2005
+3. Juli
 2005
 10. April
 2008
@@ -1171,20 +1179,14 @@ Zypern
 3. Juli
 2005
 
-*
-**
-
-a
-
-Vorbehalte und Erklärungen (die Erklärungen aller Vertragsstaaten über die zentralen
-Behörden, gemäss Art. 13 Abs. 2 sind im oben erwähnten Geltungsbereich nicht mit *
-aufgeführt)
-Einwendungen
+* Vorbehalte und Erklärungen (die Erklärungen aller Vertragsstaaten über die zentralen Behörden, gemäss Art. 13 Abs. 2 sind im oben erwähnten Geltungsbereich nicht mit * aufgeführt)
+** Einwendungen
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
 mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf
 der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der
 Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
-Für das Königreich in Europa.
+a Das Protokoll gilt nicht für Grönland und die Färöer.
+b Für das Königreich in Europa.
 
 15
 

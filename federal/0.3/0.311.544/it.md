@@ -4,8 +4,8 @@ sr: "0.311.544"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/14"
 title: "Protocollo addizionale del 31 maggio 2001 della Convenzione delle Nazioni Unite contro la criminalità organizzata transnazionale per prevenire, reprimere e punire la fabbricazione e il traffico illeciti di armi da fuoco, loro parti, elementi e munizioni"
 lang: "it"
-version: "2014-09-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/14/20140925/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-14-20140925-it-pdf-a.pdf"
+version: "2017-01-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/14/20170104/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-14-20170104-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approvato dall’Assemblea federale il 23 dicembre 20112
 Strumento d’adesione depositato dalla Svizzera il 27 novembre 2012
 Entrato in vigore per la Svizzera il 27 dicembre 2012
 
-(Stato 25 settembre 2014)
+(Stato 4 gennaio 2017)
 
 Preambolo
 Gli Stati Parte del presente Protocollo,
@@ -45,7 +45,7 @@ Stati in conformità allo Statuto delle Nazioni Unite;
 
 RU 2013 65; FF 2011 4077
 1
-Dall’originale francese.
+Dal testo originale francese.
 2
 Art. 1 cpv. 1 del DF del 23 dic. 2011 (RU 2012 6777).
 3
@@ -66,8 +66,8 @@ hanno convenuto quanto segue:
 I. Disposizioni generali
 Art. 1
 
-Relazione con la Convenzione delle Nazioni Unite contro
-la criminalità organizzata transnazionale
+Relazione con la Convenzione delle Nazioni Unite contro la
+criminalità organizzata transnazionale
 
 (1) Il presente Protocollo integra la Convenzione delle Nazioni Unite contro la
 criminalità organizzata transnazionale. Esso è interpretato congiuntamente alla
@@ -291,8 +291,8 @@ sull’arma da fuoco.
 
 Art. 10
 
-Requisiti generali concernenti le licenze o le autorizzazioni
-di esportazione, importazione e transito
+Requisiti generali concernenti le licenze o le autorizzazioni di
+esportazione, importazione e transito
 
 (1) Ogni Stato Parte istituisce o mantiene un sistema efficace di licenze o autorizzazioni per l’esportazione e l’importazione, nonché di misure per il transito internazionale, applicabili al trasferimento di armi da fuoco, loro parti, elementi e munizioni.
 5
@@ -584,7 +584,7 @@ rispettivi Governi, hanno sottoscritto il presente Protocollo.
 
 Repressione di taluni reati
 
-Campo d’applicazione il 25 settembre 20145
+Campo d’applicazione il 4 gennaio 20175
 Stati partecipanti
 
 Ratifica
@@ -602,6 +602,7 @@ Armenia**
 Austria
 Azerbaigian*
 Bahamas*
+Barbados
 Belarus
 Belgio*
 Benin
@@ -617,19 +618,15 @@ Centrafricana, Repubblica
 Cile
 Cipro
 Congo (Kinshasa)
+Corea del Sud
 Costa d’Avorio
 Costa Rica
 Croazia
 Cuba*
+Danimarca a
 Dominica
 Dominicana, Repubblica
 Ecuador
-El Salvador*
-Estonia
-Etiopia*
-Finlandia*
-Gabon
-Ghana
 
 8 febbraio
 25 agosto
@@ -641,6 +638,7 @@ Ghana
 9 ottobre
 3 dicembre
 26 settembre
+11 novembre
 6 ottobre
 24 settembre
 30 agosto
@@ -656,19 +654,15 @@ Ghana
 17 giugno
 6 agosto
 28 ottobre
+5 novembre
 25 ottobre
 9 settembre
 7 febbraio
 9 febbraio
+4 febbraio
 17 maggio
 7 aprile
 25 settembre
-18 marzo
-12 maggio
-22 giugno
-17 maggio
-22 settembre
-14 gennaio
 
 5
 
@@ -686,6 +680,7 @@ Entrata in vigore
 2013
 2004 A
 2008
+2014
 2004 A
 2004
 2004
@@ -701,19 +696,15 @@ Entrata in vigore
 2010 A
 2003
 2005 A
+2015
 2012 A
 2003
 2005 A
 2007 A
+2015
 2013 A
 2009
 2013
-2004
-2004
-2012 A
-2011
-2010 A
-2014 A
 
 9 marzo
 3 luglio
@@ -725,6 +716,7 @@ Entrata in vigore
 8 novembre
 3 luglio
 26 ottobre
+11 dicembre
 3 luglio
 3 luglio
 3 luglio
@@ -740,21 +732,17 @@ Entrata in vigore
 17 luglio
 3 luglio
 27 novembre
+5 dicembre
 24 novembre
 3 luglio
 3 luglio
 11 marzo
+6 marzo
 16 giugno
 7 maggio
 25 ottobre
-3 luglio
-3 luglio
-22 luglio
-16 giugno
-22 ottobre
-13 febbraio
 
-RU 2013 65 3525 e 2014 3199.
+RU 2013 65 3525 e 2014 3199 e 2017 195
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -768,6 +756,7 @@ DFAE (www.dfae.admin.ch/trattati).
 2013
 2005
 2008
+2014
 2005
 2005
 2005
@@ -783,19 +772,15 @@ DFAE (www.dfae.admin.ch/trattati).
 2010
 2005
 2005
+2015
 2012
 2005
 2005
 2007
+2015
 2013
 2009
 2013
-2005
-2005
-2012
-2011
-2010
-2014
 
 Prevenire, reprimere e punire la fabbricazione e traffico illeciti
 di armi da fuoco, loro parti, elementi e munizioni. Prot. add.
@@ -807,6 +792,12 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+El Salvador*
+Estonia
+Etiopia*
+Finlandia*
+Gabon
+Ghana
 Giamaica
 Grecia
 Grenada
@@ -841,16 +832,13 @@ Moldova*
 Mongolia
 Montenegro
 Mozambico
-Nauru
-Nicaragua
-Nigeria
-Norvegia
-Oman
-Paesi Bassia
-Panama
-Paraguay
-Perù
 
+18 marzo
+12 maggio
+22 giugno
+17 maggio
+22 settembre
+14 gennaio
 29 settembre
 11 gennaio
 21 maggio
@@ -885,20 +873,17 @@ Perù
 27 giugno
 23 ottobre
 20 settembre
-12 luglio
-2 luglio
-3 marzo
-23 settembre
-13 maggio
-8 febbraio
-18 agosto
-27 settembre
-23 settembre
 
 0.311.544
 
 Entrata in vigore
 
+2004
+2004
+2012 A
+2011
+2010 A
+2014 A
 2003
 2011
 2004 A
@@ -933,16 +918,13 @@ Entrata in vigore
 2008 A
 2006 S
 2006 A
-2012
-2007 A
-2006
-2003
-2005 A
-2005 A
-2004
-2007 A
-2003 A
 
+3 luglio
+3 luglio
+22 luglio
+16 giugno
+22 ottobre
+13 febbraio
 3 luglio
 10 febbraio
 3 luglio
@@ -977,16 +959,13 @@ Entrata in vigore
 27 luglio
 3 giugno
 20 ottobre
-11 agosto
-1° agosto
-2 aprile
-3 luglio
-3 luglio
-3 luglio
-3 luglio
-27 ottobre
-3 luglio
 
+2005
+2005
+2012
+2011
+2010
+2014
 2005
 2011
 2005
@@ -1021,15 +1000,7 @@ Entrata in vigore
 2008
 2006
 2006
-2012
-2007
-2006
-2005
-2005
-2005
-2005
-2007
-2005
+
 13
 
 0.311.544
@@ -1043,6 +1014,15 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Nauru
+Nicaragua
+Nigeria
+Norvegia
+Oman
+Paesi Bassi b
+Panama
+Paraguay
+Perù
 Polonia
 Portogallo
 Romania
@@ -1071,9 +1051,16 @@ Uganda
 Ungheria
 Unione europea*
 Uruguay
-Venezuela*
-Zambia
 
+12 luglio
+2 luglio
+3 marzo
+23 settembre
+13 maggio
+8 febbraio
+18 agosto
+27 settembre
+23 settembre
 4 aprile
 3 giugno
 16 aprile
@@ -1102,18 +1089,20 @@ Zambia
 13 luglio
 21 marzo
 3 aprile
-10 giugno
-24 aprile
-
-*
-**
-
-a
 
 14
 
 Entrata in vigore
 
+2012
+2007 A
+2006
+2003
+2005 A
+2005 A
+2004
+2007 A
+2003 A
 2005
 2011
 2004 A
@@ -1142,9 +1131,16 @@ Entrata in vigore
 2011 A
 2014
 2008 A
-2013 A
-2005 A
 
+11 agosto
+1° agosto
+2 aprile
+3 luglio
+3 luglio
+3 luglio
+3 luglio
+27 ottobre
+3 luglio
 3 luglio
 3 luglio
 3 luglio
@@ -1173,9 +1169,16 @@ Entrata in vigore
 12 agosto
 20 aprile
 3 maggio
-10 luglio
-3 luglio
 
+2012
+2007
+2006
+2005
+2005
+2005
+2005
+2007
+2005
 2005
 2011
 2005
@@ -1204,25 +1207,46 @@ Entrata in vigore
 2011
 2014
 2008
-2013
-2005
 
-Riserve e dichiarazioni (gli * del campo d’applicazione non comprendono le dichiarazioni
-di tutti gli Stati Partecipanti relative alle autorità centrali secondo l’art. 13 par. 2)
-Obiezioni
-Riserve e dichiarazioni (gli * del campo d’applicazione non comprendono le dichiarazioni
-di tutti gli Stati Partecipanti relative alle autorità centrali secondo l’art. 13 par. 2).
-Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU, eccetto quelle della
-Svizzera.
-Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
-delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-Per il Regno in Europa.
+0.311.544
 
 Prevenire, reprimere e punire la fabbricazione e traffico illeciti
 di armi da fuoco, loro parti, elementi e munizioni. Prot. add.
 
-0.311.544
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Venezuela*
+Zambia
+
+10 giugno
+24 aprile
+
+Entrata in vigore
+
+2013 A
+2005 A
+
+10 luglio
+3 luglio
+
+2013
+2005
+
+* Riserve e dichiarazioni (gli * del campo d’applicazione non comprendono le dichiarazioni
+di tutti gli Stati Partecipanti relative alle autorità centrali secondo l’art. 13 par. 2)
+** Obiezioni
+Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU, eccetto quelle della
+Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet
+dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la
+Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003
+Berna.
+a Il Protocollo non si applica alla Groenlandia e alle Isole Faeröer.
+b Per il Regno in Europa.
 
 Riserve e dichiarazioni
 Svizzera
