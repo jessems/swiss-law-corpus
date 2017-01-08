@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 10"
 title: "Loi sur la profession d’avocat"
 lang: "fr"
-version: "2015-12-19"
-source: "https://www.lexfind.ch/tolv/174827/fr"
+version: "2017-01-09"
+source: "https://www.lexfind.ch/tolv/174828/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31362"
 format: "pdf"
 ---
@@ -369,200 +369,130 @@ l’Ecole d’avocature. Cette commission sera dissoute de plein droit lorsqu’
 officielles, du 18 septembre 2009, des magistrats du pouvoir judiciaire peuvent siéger au sein de la commission d’examens; en application de l’article 16, alinéa 1, in fine, de la loi sur
 les commissions officielles, du 18 septembre 2009, les magistrats du pouvoir judiciaire ne sont pas rémunérés, sauf pour la préparation et la correction des examens écrits. (2)
 
-Liste des infractions devant être considérées comme graves au sens de l’article 8A (8)
-1.
-Art. 111 (meurtre)
-2.
-Art. 112 (assassinat)
-3.
-Art. 113 (meurtre passionnel)
-4.
-Art. 114 (meurtre sur la demande de la victime)
-5.
-Art. 115 (incitation et assistance au suicide)
-6.
-Art. 116 (infanticide)
-7.
-Art. 117 (homicide par négligence)
-8.
-Art. 122 (lésions corporelles graves)
-9.
-Art. 127 (exposition)
-10.
-Art. 129 (mise en danger de la vie d’autrui)
-11.
-Art. 134 (agression dans l’hypothèse de la mort ou d’une lésion corporelle grave)
-12.
-Art. 138 ch.1 (abus de confiance avec plancher de 100 000 F)
-13.
-Art. 138 ch. 2 (abus de confiance aggravé)
-14.
-Art. 139 ch. 2 (vol aggravé avec plancher de 100 000 F)
-15.
-Art. 139 ch. 3 (vol en bande, auteur qui s’est muni d’une arme à feu ou autre arme dangereuse ou auteur particulièrement dangereux avec plancher de 100 000 F)
-16.
-Art. 140 ch. 1 (brigandage avec plancher de 100 000 F)
-17.
-Art. 140 ch. 2 (brigandage où l’auteur s’est muni d’une arme à feu ou d’une autre arme dangereuse)
-18.
-Art. 140 ch. 3 (brigandage en bande ou auteur particulièrement dangereux)
-19.
-Art. 140 ch. 4 (brigandage où l’auteur a mis la victime en danger de mort, lui a fait subir une lésion corporelle grave ou l’a traitée avec cruauté)
-20.
-Art. 144 al. 3 (dommage à la propriété)
-21.
-Art. 146 al. 1 (escroquerie avec plancher de 100 000 F)
-22.
-Art. 146 al. 2 (escroquerie par métier)
-23.
-Art. 147 al. 1 (utilisation frauduleuse d’un ordinateur avec plancher de 100 000 F)
-24.
-Art. 147 al. 2 (utilisation frauduleuse d’un ordinateur aggravée)
-25.
-Art. 156 ch. 1 (extorsion et chantage avec plancher de 100 000 F)
-26.
-Art. 156 ch. 2 (extorsion et chantage par métier)
+Liste des infractions devant être considérées comme graves au sens de l’article 8A (14)
+1. CP, art. 111 (meurtre)
+2. CP, art. 112 (assassinat)
+3. CP, art. 113 (meurtre passionnel)
+4. CP, art. 114 (meurtre sur la demande de la victime)
+5. CP, art. 115 (incitation et assistance au suicide)
+6. CP, art. 116 (infanticide)
+7. CP, art. 117 (homicide par négligence)
+8. CP, art. 118 al. 1 et 2 (interruption de grossesse punissable) lorsque le prévenu est étranger et titulaire d'un titre de séjour
+9. CP, art. 122 (lésions corporelles graves)
+10. CP, art. 124 al. 1 (mutilation d’organes génitaux féminins) lorsque le prévenu est étranger et titulaire d'un titre de séjour
+11. CP, art. 127 (exposition)
+12. CP, art. 129 (mise en danger de la vie d’autrui)
+13. CP, art. 134 (agression) sans mort ou lésion corporelle grave lorsque le prévenu est étranger et titulaire d'un titre de séjour
+14. CP, art. 134 (agression) dans l’hypothèse de la mort ou d’une lésion corporelle grave
+15. CP, art. 138 ch. 1 (abus de confiance) avec plancher de 100 000 F
+16. CP, art. 138 ch. 2 (abus de confiance qualifié)
+17. CP, art. 139 (vol) en lien avec l'art. 186 (violation de domicile) lorsque le prévenu est étranger et titulaire d'un titre de séjour
+18. CP, art. 139 ch. 2 et 3 (vol qualifié) en-dessous du plancher de 100 000 F lorsque le prévenu est étranger et titulaire d'un titre de séjour
+19. CP, art. 139 ch. 2 (vol par métier) avec plancher de 100 000 F
+20. CP, art. 139 ch. 3 (vol qualifié) avec plancher de 100 000 F
+21. CP, art. 140 ch. 1 (brigandage) en-dessous du plancher de 100 000 F lorsque le prévenu est étranger et titulaire d'un titre de séjour
+22. CP, art. 140 ch. 1 (brigandage) avec plancher de 100 000 F
+23. CP, art. 140 ch. 2 (brigandage lorsque l’auteur s’est muni d’une arme à feu ou d’une autre arme dangereuse)
+24. CP, art. 140 ch. 3 (brigandage en bande ou auteur particulièrement dangereux)
+25. CP, art. 140 ch. 4 (brigandage lorsque l’auteur a mis la victime en danger de mort, lui a fait subir une lésion corporelle grave ou l’a traitée avec cruauté)
+26. CP, art. 144 al. 3 (dommages à la propriété)
 
-27.
-Art. 156 ch. 3 (extorsion et chantage aggravés)
-28.
-Art. 156 ch. 4 (extorsion et chantage aggravés)
-29.
-Art. 158 ch. 1 al. 3 (gestion déloyale aggravée)
-30.
-Art. 158 ch. 2 (gestion déloyale avec abus du pouvoir de représentation et plancher de 100 000 F)
-31.
-Art. 160 (recel avec plancher de 100 000 F)
-32.
-Art. 160 ch. 2 (recel aggravé)
-33.
-Art. 163 ch. 1 (banqueroute frauduleuse et fraude dans la saisie avec plancher de 100 000 F)
-34.
-Art. 164 ch. 1 (diminution effective de l’actif au préjudice des créanciers avec plancher de 100 000 F)
-35.
-Art. 165 (gestion fautive avec plancher de 100 000 F)
-36.
-Art. 182 (traite d’êtres humains)
-37.
-Art. 183 (séquestration et enlèvement)
-38.
-Art. 184 (séquestration et enlèvement aggravés)
-39.
-Art. 185 (prise d’otage)
-40.
-Art. 187 (actes d’ordre sexuel avec des enfants)
-41.
-Art. 188 (actes d’ordre sexuel avec des personnes dépendantes)
-42.
-Art. 189 (contrainte sexuelle)
-43.
-Art. 190 (viol)
-44.
-Art. 191 (actes d’ordre sexuel commis sur une personne incapable de discernement ou de résistance)
-45.
-Art. 192 (actes d’ordre sexuel avec des personnes hospitalisées, détenues ou prévenues)
-46.
-Art. 193 (abus de la détresse)
-47.
-Art. 195 (encouragement à la prostitution)
-48.
-Art. 221 al. 1 (incendie intentionnel)
-49.
-Art. 221 al. 2 (incendie intentionnel avec mise en danger de la vie ou l’intégrité corporelle des personnes)
-50.
-Art. 223 ch. 1 al. 1 (explosion)
-51.
-Art. 224 al. 1 (emploi avec dessein délictueux d’explosifs ou de gaz toxiques)
-52.
-Art. 226 bis (danger imputable à l’énergie nucléaire, à la radioactivité et au rayonnement ionisant)
-53.
-Art. 226 ter (acte préparatoire punissable)
-54.
-Art. 227 ch. 1 al. 1 (inondation et écroulement)
-55.
+27. CP, art. 146 al. 1 (escroquerie) en-dessous du plancher de 100 000 F lorsque le prévenu est étranger et titulaire d'un titre de séjour
+28. CP, art. 146 al. 1 (escroquerie) avec plancher de 100 000 F
+29. CP, art. 146 al. 2 (escroquerie par métier)
+30. CP, art. 147 al. 1 (utilisation frauduleuse d’un ordinateur) avec plancher de 100 000 F
+31. CP, art. 147 al. 2 (utilisation frauduleuse d’un ordinateur par métier)
+32. CP, art. 148 al. 2 (abus de cartes-chèques et de cartes de crédit par métier) lorsque le prévenu est étranger et titulaire d'un titre de séjour
+33. CP, art. 148a al. 1 (obtention illicite de prestations d’une assurance sociale ou de l’aide sociale) lorsque le prévenu est étranger et titulaire d'un titre de séjour
+34. CP, art. 156 ch. 1 (extorsion et chantage) avec plancher de 100 000 F
+35. CP, art. 156 ch. 2 (extorsion et chantage par métier)
+36. CP, art. 156 ch. 3 (extorsion et chantage qualifiés)
+37. CP, art. 156 ch. 4 (extorsion et chantage qualifiés)
+38. CP, art. 157 ch. 2 (usure par métier) lorsque le prévenu est étranger et titulaire d'un titre de séjour
+39. CP, art. 158 ch. 1 al. 3 (gestion déloyale aggravée)
+40. CP, art. 158 ch. 2 (gestion déloyale par abus du pouvoir de représentation) avec plancher de 100 000 F
+41. CP, art. 160 (recel) avec plancher de 100 000 F
+42. CP, art. 160 ch. 2 (recel par métier)
+43. CP, art. 163 ch. 1 (banqueroute frauduleuse et fraude dans la saisie) avec plancher de 100 000 F
+44. CP, art. 164 ch. 1 (diminution effective de l’actif au préjudice des créanciers) avec plancher de 100 000 F
+45. CP, art. 165 (gestion fautive) avec plancher de 100 000 F
+46. CP, art. 181a (mariage forcé, partenariat forcé) lorsque le prévenu est étranger et titulaire d'un titre de séjour
+47. CP, art. 182 (traite d’êtres humains)
+48. CP, art. 183 (séquestration et enlèvement)
+49. CP, art. 184 (séquestration et enlèvement – circonstances aggravantes)
+50. CP, art. 185 (prise d’otage)
+51. CP, art. 187 (actes d’ordre sexuel avec des enfants)
+52. CP, art. 188 (actes d’ordre sexuel avec des personnes dépendantes)
+53. CP, art. 189 (contrainte sexuelle)
+54. CP, art. 190 (viol)
+55. CP, art. 191 (actes d’ordre sexuel commis sur une personne incapable de discernement ou de résistance)
+56. CP, art. 192 (actes d’ordre sexuel avec des personnes hospitalisées, détenues ou prévenues)
+57. CP, art. 193 (abus de la détresse)
+58. CP, art. 195 (encouragement à la prostitution)
+59. CP, art. 197 al. 4, 2 e phrase (pornographie) lorsque le prévenu est étranger et titulaire d'un titre de séjour
+60. CP, art. 221 al. 1 (incendie intentionnel)
+61. CP, art. 221 al. 2 (incendie intentionnel avec mise en danger de la vie ou l’intégrité corporelle des personnes)
+62. CP, art. 223 ch. 1 al. 1 (explosion)
+63. CP, art. 224 al. 1 (emploi avec dessein délictueux d’explosifs ou de gaz toxiques)
+64. CP, art. 225 al. 1 (emploi intentionnel d'explosifs ou de gaz toxiques sans dessein délictueux) lorsque le prévenu est étranger et titulaire d'un titre de séjour
+65. CP, art. 226 (fabriquer, dissimuler et transporter des explosifs ou des gaz toxiques) lorsque le prévenu est étranger et titulaire d'un titre de séjour
+66. CP, art. 226 bis (danger imputable à l’énergie nucléaire, à la radioactivité et aux rayonnements ionisants)
 
-Art. 228 ch. 1 1 re phr. (dommage aux installations électriques, travaux hydrauliques et ouvrages de protection)
+67. CP, art. 226 ter (actes préparatoires punissables)
+68. CP, art. 227 ch. 1 al. 1 (inondation et écroulement)
+69. CP, art. 228 ch. 1 al. 1 (dommages aux installations électriques, travaux hydrauliques et ouvrages de protection)
+70. CP, art. 230 bis al. 1 (mise en danger par des organismes génétiquement modifiés ou pathogènes)
+71. CP, art. 231 ch. 1 (propagation d’une maladie de l’homme)
+72. CP, art. 232 ch. 1 al. 2 (propagation d’une épizootie)
 
-56.
-Art. 230 bis al. 1 (mise en danger par des organismes génétiquement modifiés ou pathogènes)
-57.
-Art. 231 ch. 1 (propagation d’une maladie de l’homme)
-58.
-Art. 232 ch. 1 al. 2 (propagation d’une épizootie)
-59.
-Art. 233 ch. 1 al. 2 (propagation d’un parasite dangereux)
-60.
-Art. 237 ch. 1 al. 2 (entrave à la circulation publique)
-61.
-Art. 238 al. 1 (entrave au service des chemins de fer)
-62.
-Art. 240 al. 1 (fabrication de fausse monnaie avec plancher de 10 000 F)
-63.
-Art. 241 al. 1 (falsification de la monnaie avec plancher de 10 000 F)
-64.
-Art. 242 al. 1 (mise en circulation de fausse monnaie avec plancher de 10 000 F)
-65.
-Art. 260 bis al. 1 et 3 (actes préparatoires délictueux)
-66.
-Art. 260 ter (organisation criminelle)
-67.
-Art. 260 quater (mise en danger de la sécurité publique au moyen d’armes)
-68.
-Art. 260 quinquies al. 1 (financement du terrorisme)
-69.
-Art. 264 (génocide)
-70.
-Art. 265 (haute trahison)
-71.
-Art. 266 (atteinte à l’indépendance de la Confédération)
-72.
-Art. 266 bis (entreprises et menées de l’étranger contre la sécurité de la Suisse)
-
-73.
-Art. 267 ch. 1 (trahison diplomatique)
-74.
-Art. 271 ch. 1 in fine et ch. 2 (actes exécutés sans droit pour un Etat étranger)
-75.
-Art. 272 ch. 2 (service de renseignements politiques)
-76.
-Art. 273 (service de renseignements économiques – cas graves)
-77.
-Art. 274 ch. 1 in fine (service de renseignements militaires)
-78.
-Art. 275 (atteintes à l’ordre constitutionnel)
-79.
-Art. 276 ch. 2 (provocation et incitation à la violation des devoirs militaires)
-80.
-Art. 305 al. 1 et 2 (entrave à l’action pénale)
-81.
-Art. 305 bis ch. 1 (blanchiment d’argent avec plancher de 100 000 F)
-82.
-Art. 305 bis ch. 2 (blanchiment d’argent aggravé)
-83.
-Art. 306 al. 1 et 2 (fausse déclaration d’une partie en justice)
-84.
-Art. 307 al. 2 (faux témoignage, faux rapport, fausse traduction en justice)
-85.
-Art. 312 (abus d’autorité)
-86.
-Art. 314 (gestion déloyale des intêrets publics)
-87.
-Art. 320 (violation du secret de fonction)
-88.
-Art. 321 (violation du secret professionnel)
-89.
-Art. 322 ter (corruption active)
-90.
-Art. 322 quater (corruption passive)
-91.
-Art. 322 septies (corruption active d’agent public étranger)
-92.
-19 ch. 2 LStup (avec plancher de la quantité de 70 g pour la cocaïne, de 120 g pour l’héroïne, de 100 kg pour le cannabis et de 1 000 pilules pour l’ecstasy)
-93.
-LCD (violation de la loi sur la concurrence déloyale avec plancher de 100 000 F)
-94.
-
-90 al. 3 LCR (violation intentionnelle des règles fondamentales de la circulation) (10)
+73. CP, art. 233 ch. 1 al. 2 (propagation d’un parasite dangereux)
+74. CP, art. 234 al. 1 (contamination d’eau potable) lorsque le prévenu est étranger et titulaire d'un titre de séjour
+75. CP, art. 237 ch. 1 al. 2 (entrave qualifiée de la circulation publique)
+76. CP, art. 238 al. 1 (entrave au service des chemins de fer)
+77. CP, art. 240 al. 1 (fabrication de fausse monnaie) avec plancher de 10 000 F
+78. CP, art. 241 al. 1 (falsification de la monnaie) avec plancher de 10 000 F
+79. CP, art. 242 al. 1 (mise en circulation de fausse monnaie) avec plancher de 10 000 F
+80. CP, art. 260 bis al. 1 et 3 (actes préparatoires délictueux)
+81. CP, art. 260 ter (organisation criminelle)
+82. CP, art. 260 quater (mise en danger de la sécurité publique au moyen d’armes)
+83. CP, art. 260 quinquies al. 1 (financement du terrorisme)
+84. CP, art. 264 (génocide)
+85. CP, art. 264a (crimes contre l’humanité) lorsque le prévenu est étranger et titulaire d'un titre de séjour
+86. CP, art. 264c (infractions graves aux conventions de Genève) lorsque le prévenu est étranger et titulaire d'un titre de séjour
+87. CP, art. 264d à 264h (autres crimes de guerre) lorsque le prévenu est étranger et titulaire d'un titre de séjour
+88. CP, art. 265 (haute trahison)
+89. CP, art. 266 (atteinte à l’indépendance de la Confédération)
+90. CP, art. 266 bis (entreprises et menées de l’étranger contre la sécurité de la Suisse)
+91. CP, art. 267 ch. 1 (trahison diplomatique)
+92. CP, art. 271 ch. 1 in fine et ch. 2 (actes exécutés sans droit pour un Etat étranger)
+93. CP, art. 272 ch. 2 (service de renseignements politiques)
+94. CP, art. 273 (service de renseignements économiques – cas graves)
+95. CP, art. 274 ch. 1 in fine (service de renseignements militaires)
+96. CP, art. 275 (atteintes à l’ordre constitutionnel)
+97. CP, art. 276 ch. 2 (provocation et incitation à la violation des devoirs militaires)
+98. CP, art. 305 al. 1 et 2 (entrave à l’action pénale)
+99. CP, art. 305 bis ch. 1 (blanchiment d’argent) avec plancher de 100 000 F
+100. CP, art. 305 bis ch. 2 (blanchiment d’argent qualifié)
+101. CP, art. 306 al. 1 et 2 (fausse déclaration d’une partie en justice)
+102. CP, art. 307 al. 2 (faux témoignage, faux rapport, fausse traduction en justice)
+103. CP, art. 312 (abus d’autorité)
+104. CP, art. 314 (gestion déloyale des intêrets publics)
+105. CP, art. 320 (violation du secret de fonction)
+106. CP, art. 321 (violation du secret professionnel)
+107. CP, art. 322 ter (corruption active)
+108. CP, art. 322 quater (corruption passive)
+109. CP, art. 322 septies (corruption active d’agents publics étrangers)
+110. LEtr, art. 116 al. 3 (incitation à l'entrée, à la sortie ou au séjour illégaux aggravée)
+ou 118 al. 3 (comportement frauduleux à l'égard des autorités aggravé) lorsque le prévenu est étranger et titulaire d'un titre de séjour
+111. LCD, art. 23 (concurrence déloyale) lorsque le dommage est d’au moins 100 000 F)
+112. DPA, art. 14 al. 1, 2 et 4 (escroquerie en matière de prestations et de contributions) lorsque le prévenu est étranger et titulaire d'un titre de séjour
+113. LCR, art. 90 al. 3 (violation intentionnelle des règles fondamentales de la circulation)
+114. LStup, art. 19 al. 2 avec moins de 70 gr pour la cocaïne, de 120 gr pour l'héroïne, de 100 kg pour le cannabis et de 1 000 pilules pour l'ecstasy lorsque le prévenu est étranger
+et titulaire d'un titre de séjour
+115. LStup, art. 19 al. 2 avec plancher de la quantité de 70 g pour la cocaïne, de 120 g pour l’héroïne, de 100 kg pour le cannabis et de 1 000 pilules pour l’ecstasy
+116. LStup, art. 20 al. 2 lorsque le prévenu est étranger et titulaire d'un titre de séjour
+117. fraude fiscale, détournement de l’impôt à la source ou autre infraction en matière de contributions de droit public passible d’une peine privative de liberté maximale d’un an ou
+plus lorsque le prévenu est étranger et titulaire d'un titre de séjour
 
 RSG
 
@@ -611,9 +541,11 @@ Entrée en vigueur
 
 15.05.2014
 15.10.2015
+09.01.2017
 
 15.05.2014
 19.12.2015
+09.01.2017
 
 Modifications :
 1. n.t. : 42/3, 51
@@ -634,3 +566,4 @@ a. : 33/2, 38, 41
 n.t. : 41A
 12. n.t. : rectification selon 7C/1, B 2 05 (23/1, 30A/2)
 13. n.t. : 16/1
+14. n.t. : liste des infractions
