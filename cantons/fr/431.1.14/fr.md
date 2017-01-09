@@ -1,21 +1,21 @@
 ---
 jurisdiction: "FR"
 number: "431.1.14"
-title: "Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2016/17"
+title: "Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2017/18"
 lang: "fr"
-version: "2016-01-12"
-source: "https://www.lexfind.ch/tolv/32316/fr"
+version: "2017-01-10"
+source: "https://www.lexfind.ch/tolv/32317/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6626"
 format: "pdf"
 ---
 
 431.1.14
 Ordonnance
-du 12 janvier 2016
+du 10 janvier 2017
 
 concernant l’admission des candidats et candidates
 étrangers aux études de médecine à l’Université de
-Fribourg pour l’année académique 2016/17
+Fribourg pour l’année académique 2017/18
 
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi du 19 novembre 1997 sur l’Université ;
@@ -39,7 +39,7 @@ Ce procédé est maintenu.
 Demeurent réservées les conditions d’admission générales de l’Université
 de Fribourg.
 La présente ordonnance a été préavisée favorablement par le Rectorat de
-l’Université de Fribourg, en sa séance du 7 décembre 2015.
+l’Université de Fribourg, en sa séance du 5 décembre 2016.
 Sur la proposition de la Direction de l’instruction publique, de la culture et
 du sport,
 
@@ -56,7 +56,7 @@ Champ d’application et but
 
 1 La présente ordonnance s’applique aux études de médecine humaine et
 
-dentaire à l’Université de Fribourg pour l’année académique 2016/17.
+dentaire à l’Université de Fribourg pour l’année académique 2017/18.
 2 Elle règle la limitation de l’admission aux études de médecine humaine et
 dentaire des candidats et candidates étrangers.
 Art. 2
@@ -72,7 +72,11 @@ c) les ressortissants et ressortissantes d’un Etat membre de l’Union
 européenne, de l’Islande et de la Norvège, qui disposent en Suisse d’un
 titre de séjour UE/AELE portant la mention « activité lucrative » et qui
 peuvent justifier d’une activité professionnelle en étroite relation avec
-les études de médecine (art. 9 al. 3 Annexe I ALCP) ;
+les études de médecine (art. 9 al. 3 Annexe I ALCP) d’une année au
+moins ; est considéré comme activité professionnelle en étroite relation
+avec les études de médecine l’exercice des professions médicales
+universitaires figurant à l’article 2 de la loi fédérale du 23 juin 2006 sur
+les professions médicales universitaires ;
 d) les enfants, quelle que soit leur nationalité, de ressortissants et
 ressortissantes des Etats membres de l’Union européenne, de l’Islande,
 de la Norvège et du Liechtenstein, s’ils disposent en Suisse d’un titre de
@@ -88,22 +92,25 @@ g) les étrangers et étrangères domiciliés en Suisse qui sont en possession
 d’un permis de travail suisse depuis au moins cinq ans ou dont les
 parents sont en possession d’un permis de travail suisse depuis au
 moins cinq ans ;
-h) les étrangers et étrangères domiciliés en Suisse qui ont un certificat de
-maturité suisse ou un certificat de maturité cantonal reconnu sur le plan
-suisse (selon l’ordonnance du 15 février 1995 sur la reconnaissance des
-certificats de maturité gymnasiale et le règlement de la CDIP du
-16 janvier 1995 sur la reconnaissance des certificats de maturité
-gymnasiale) ou un certificat suisse de maturité professionnelle
-accompagné du certificat d’examens complémentaires (selon
-l’ordonnance du 19 décembre 2003 relative à la reconnaissance des
+h) les étrangers et étrangères domiciliés en Suisse qui ont :
+– un certificat de maturité suisse ou un certificat de maturité cantonal
+reconnu sur le plan suisse (selon l’ordonnance du 15 février 1995
+sur la reconnaissance des certificats de maturité gymnasiale et le
 2
 
 Université, admission des étrangers aux études de médecine – O
 
 431.1.14
 
-certificats de maturité professionnelle pour l’admission aux hautes
-écoles universitaires) ;
+règlement de la CDIP du 16 janvier 1995 sur la reconnaissance des
+certificats de maturité gymnasiale), ou
+– un certificat fédéral de maturité professionnelle ou un certificat de
+maturité spécialisée reconnu au niveau suisse complété par un
+certificat d’examens complémentaires (selon l’ordonnance fédérale
+du 1er janvier 2017 relative à l’examen complémentaire permettant
+aux titulaires d’un certificat fédéral de maturité professionnelle ou
+d’un certificat de maturité spécialisée reconnu au niveau suisse
+d’être admis aux hautes écoles universitaires) ;
 i) les étrangers et étrangères dont les parents jouissent du statut de
 diplomates en Suisse ;
 j) les réfugié-e-s reconnus par la Suisse.
@@ -116,7 +123,7 @@ d’études peut être déposé ultérieurement ;
 b) les réfugié-e-s mentionnés à l’alinéa 1 let. j doivent avoir déposé une
 demande d’asile en Suisse au plus tard le jour de l’échéance du délai
 d’inscription aux études de médecine fixé par swissuniversities et avoir
-obtenu l’asile au plus tard le 30 septembre 2016.
+obtenu l’asile au plus tard le 30 septembre 2017.
 3 Demeurent réservées les conditions d’admission générales de l’Université
 de Fribourg ainsi qu’une éventuelle limitation fondée sur un test
 d’aptitudes.
@@ -124,14 +131,11 @@ Art. 3
 
 Abrogation
 
-L’ordonnance du 10 décembre 2014 concernant l’admission des candidats
-et candidates étrangers aux études de médecine à l’Université de Fribourg
-pour l’année académique 2015/16 (RSF 431.1.14, anciennement 431.63) est
-abrogée.
+L’ordonnance du 12 janvier 2016 concernant l’admission des candidats et
+candidates étrangers aux études de médecine à l’Université de Fribourg
+pour l’année académique 2016/17 (RSF 431.1.14) est abrogée.
 Art. 4
-
 Entrée en vigueur
-
 La présente ordonnance entre en vigueur immédiatement.
 
 3
