@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordonnance du DFI du 29 septembre 1995 sur les prestations dans l'assurance obligatoire des soins en cas de maladie (Ordonnance sur les prestations de l'assurance des soins, OPAS)"
 short: "OPAS"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20170101-fr-pdf-a.pdf"
+version: "2017-01-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20170110/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20170110-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des soins en cas de maladie
 832.112.31
 
 (Ordonnance sur les prestations de l’assurance des soins, OPAS)1
-du 29 septembre 1995 (Etat le 1er janvier 2017)
+du 29 septembre 1995 (Etat le 10 janvier 2017)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 33, 36, al. 1, 54, al. 2 à 4, 59a, 62, 65, al. 3, 65b, al. 3, 65f, al. 5, 65g, al. 3,
@@ -1176,7 +1176,7 @@ g.83 Vaccination contre les
 méningocoques
 
 2. Pour les nourrissons et les enfants
-âgés de 2 mois à 5 ans..
+âgés de 2 mois à 5 ans.
 Selon le Plan de vaccination 2016.
 Les coûts ne sont pris en charge que
 pour les vaccinations effectuées à l’aide
@@ -3978,8 +3978,8 @@ des O du DFI du 2 déc. 2010 (RO 2010 5837), du 31 mai 2011 (RO 2011 2669), du
 5 déc. 2011 (RO 2011 6487), du 12 juin 2012 (RO 2012 3553), du 15 nov. 2012
 (RO 2012 6587), du 10 juin 2013 (RO 2013 1925), du 6 déc. 2013 (RO 2013 5329),
 du 16 mai 2014 (RO 2014 1251), du 20 nov. 2014 (RO 2014 4393), du 17 juin 2015
-(RO 2015 2197), du 27 nov. 2015 (RO 2015 5125), du 20 juin 2016 (RO 2016 2537) et
-du 25 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4639).
+(RO 2015 2197), du 27 nov. 2015 (RO 2015 5125), du 20 juin 2016 (RO 2016 2537), du
+25 nov. 2016 (RO 2016 4639) et de l’erratum du 10 janv. 2017 (RO 2017 71).
 
 59
 
@@ -7601,7 +7601,7 @@ partir du
 1.1.1996
 16.2.1978
 11.12.1980
-1.7.2016
+1.7.2017
 
 Radiologie
 
