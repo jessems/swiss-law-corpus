@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordinanza del DFI del 29 settembre 1995 sulle prestazioni dell'assicurazione obbligatoria delle cure medico-sanitarie (Ordinanza sulle prestazioni, OPre)"
 short: "OPre"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20170101-it-pdf-a.pdf"
+version: "2017-01-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20170110/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20170110-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle cure medico-sanitarie
 832.112.31
 
 (Ordinanza sulle prestazioni, OPre)1
-del 29 settembre 1995 (Stato 1° gennaio 2017)
+del 29 settembre 1995 (Stato 10 gennaio 2017)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 33, 36 capoverso 1, 54 capoversi 2–4, 59a, 62, 65 capoverso 3,
@@ -1657,7 +1657,8 @@ Misura
 Condizione
 
 lenza approfondita sulla gravidanza,
-segnatamente se insorgono disturbi.
+segnatamente se insorgono disturbi
+in relazione ad essa.
 – Se i controlli sono effettuati esclusivamente da medici, questi ultimi
 segnalano all’assicurata che un colloquio di consulenza con la levatrice
 secondo l’articolo 14 è opportuno nel
@@ -1696,7 +1697,6 @@ nucale nell’ecografia (tra la 12esima e la
 della PAPP-A e della ß-hCG libera nel
 sangue della madre, nonché ad altri
 fattori materni e fetali.
-Previa informazione secondo l’arti-
 
 110
 
@@ -1718,7 +1718,7 @@ Misura
 
 Condizione
 
-colo 16 e concessione del diritto di
+Previa informazione secondo l’articolo 16 e concessione del diritto di
 autodeterminazione secondo l’articolo
 18 della legge federale dell’8 ottobre
 2004114 sugli esami genetici sull’essere
@@ -1753,7 +1753,6 @@ con formazione approfondita in medicina feto-materna, medici specializzati
 in medicina genetica o medici titolari di
 un attestato di capacità per ultrasuoni in
 gravidanza della SSUM.
-Analisi di laboratorio secondo l’elenco
 114
 115
 
@@ -1771,6 +1770,7 @@ Misura
 
 Condizione
 
+Analisi di laboratorio secondo l’elenco
 delle analisi (EA).
 Se per motivi tecnici è stabilito il sesso
 del feto, questa informazione non può
@@ -3868,18 +3868,18 @@ determinata misura;
 prestazioni particolarmente costose o difficili, assunte dall’assicurazione
 obbligatoria delle cure medico-sanitarie solo se effettuate da fornitori di prestazioni qualificati.
 
-Nuovo testo giusta il n. II cpv. 1 dell’O del DFI del 9 nov. 2005, in vigore dal 1° gen.
-2006 (RU 2006 23). Aggiornato dai n. II delle O del DFI del 3 lug. 2006 (RU 2006 2957),
-del 20 dic. 2006 (RU 2006 5769), del 28 giu. 2007 (RU 2007 3581), del 21 nov. 2007 (RU
-2007 6839), del 26 giu. 2008 (RU 2008 3553), del 10 dic. 2008 (RU 2008 6493), del 5
-giu. 2009 (RU 2009 2821), del 27 ott. 2009 (RU 2009 6083), del 14 giu. 2010 (RU 2010
-2755), del 16 ago. 2010 (RU 2010 3559), dai n. II delle O del DFI del 2 dic. 2010 (RU
-2010 5837), del 31 mag. 2011 (RU 2011 2669), del 5 dic. 2011 (RU 2011 6487), del 12
-giu. 2012 (RU 2012 3553), del 15 nov. 2012 (RU 2012 6587), del 10 giu. 2013 (RU 2013
-1925), del 6 dic. 2013 (RU 2013 5329), del 16 mag. 2014 (RU 2014 1251), del 20 nov.
-2014 (RU 2014 4393), del 17 giu. 2015 (RU 2015 2197), del 27 nov. 2015 (RU 2015
-5125), del 20 giu. 2016 (RU 2016 2537) e del 25 nov. 2016, in vigore dal 1° gen. 2017
-(RU 2016 4639).
+Nuovo testo giusta il n. II cpv. 1 dell’O del DFI del 9 nov. 2005 (RU 2006 23).
+Aggiornato dai n. II delle O del DFI del 3 lug. 2006 (RU 2006 2957), del 20 dic. 2006
+(RU 2006 5769), del 28 giu. 2007 (RU 2007 3581), del 21 nov. 2007 (RU 2007 6839), del
+26 giu. 2008 (RU 2008 3553), del 10 dic. 2008 (RU 2008 6493), del 5 giu. 2009 (RU 2009
+2821), del 27 ott. 2009 (RU 2009 6083), del 14 giu. 2010 (RU 2010 2755), del 16 ago.
+2010 (RU 2010 3559), dai n. II delle O del DFI del 2 dic. 2010 (RU 2010 5837), del 31
+mag. 2011 (RU 2011 2669), del 5 dic. 2011 (RU 2011 6487), del 12 giu. 2012 (RU 2012
+3553), del 15 nov. 2012 (RU 2012 6587), del 10 giu. 2013 (RU 2013 1925), del 6 dic.
+2013 (RU 2013 5329), del 16 mag. 2014 (RU 2014 1251), del 20 nov. 2014 (RU 2014
+4393), del 17 giu. 2015 (RU 2015 2197), del 27 nov. 2015 (RU 2015 5125), del 20 giu.
+2016 (RU 2016 2537), del 25 nov. 2016 (RU 2016 4639) e dalla correzione del 10 gen.
+2017 (RU 2017 71).
 
 O sulle prestazioni
 
@@ -7002,7 +7002,7 @@ Secondo gli articoli 2 e 3 OPre.
 16.2.1978
 
 11.12.1980
-1. Psicoterapia effettuata dal medico secon- 1.7.2016
+1. Psicoterapia effettuata dal medico secon- 1.1.2017
 do l’articolo 2 OPre basata su un approccio cognitivo-comportamentale, che prevede in particolare gli elementi seguenti:
 riduzione del sonno, il controllo degli
 stimoli, tecniche di rilassamento, ristrutturazione cognitiva, profilassi delle recidive.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Verordnung des EDI vom 29. September 1995 über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV)"
 short: "KLV"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20170101-de-pdf-a.pdf"
+version: "2017-01-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20170110/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20170110-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Krankenpflegeversicherung1
 832.112.31
 
 (Krankenpflege-Leistungsverordnung, KLV)
-vom 29. September 1995 (Stand am 1. Januar 2017)
+vom 29. September 1995 (Stand am 10. Januar 2017)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 33, 36 Absatz 1, 54 Absätze 2–4, 59a, 62, 65 Absatz 3,
@@ -1831,9 +1831,7 @@ für die Geburtsvorbereitung in Kursen, welche die Hebamme oder die Organisation
 
 b.
 
-für ein Beratungsgespräch mit der Hebamme oder der Organisation der
-Hebammen im Hinblick auf die Geburt, die Planung und Organisation des
-Wochenbetts zu Hause und die Stillvorbereitung.
+für ein Beratungsgespräch mit der Hebamme oder der Organisation der Hebammen im Hinblick auf die Geburt, die Planung und Organisation des Wochenbetts zu Hause und die Stillvorbereitung.
 
 Art. 15
 
@@ -3361,8 +3359,7 @@ deren Leiterin oder Leiter sich über einen Weiterbildungstitel in Labormedizin 
 
 b.
 
-die für die entsprechenden Untersuchungen über eine Bewilligung nach
-Artikel 8 GUMG220 verfügen.
+die für die entsprechenden Untersuchungen über eine Bewilligung nach Artikel 8 GUMG220 verfügen.
 
 2 Einzelne Analysen des Kapitels Genetik der Analysenliste dürfen auch in Labora-
 
@@ -3721,8 +3718,9 @@ vom 21. Nov. 2007 (AS 2007 6839), vom 26. Juni 2008 (AS 2008 3553), vom
 vom 12. Juni 2012 (AS 2012 3553), vom 15. Nov. 2012 (AS 2012 6587), vom
 10. Juni 2013 (AS 2013 1925), vom 6. Dez. 2013 (AS 2013 5329), vom 16. Mai 2014
 (AS 2014 1251), vom 20. Nov. 2014 (AS 2014 4393), vom 17. Juni 2015
-(AS 2015 2197), vom 27. Nov. 2015 (AS 2015 5125),vom 20. Juni 2016 (AS 2016 2537)
-und vom 25. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4639).
+(AS 2015 2197), vom 27. Nov. 2015 (AS 2015 5125), vom 20. Juni 2016
+(AS 2016 2537), vom 25. Nov. 2016 (AS 2016 4639) und der Berichtigung vom
+10. Jan. 2017 (AS 2017 71).
 
 Krankenpflege-Leistungsverordnung
 
@@ -4165,7 +4163,8 @@ Kostenübernahme nur auf vorgängige besondere
 Gutsprache des Versicherers und mit ausdrücklicher Bewilligung des Vertrauensarztes oder
 der Vertrauensärztin.
 
-Autologe Fetttransplantation zur Korrektur
+Autologe Fetttransplan- Ja
+tation zur Korrektur
 konnataler, krankheitsbedingter und posttraumatischer Defekte
 
 255
@@ -6658,8 +6657,9 @@ Nein
 durch Video
 Nein
 Musiktherapie
-Internet-basierte kogni- Ja
-tiv-verhaltenstherapeutische Behandlung der Insomnie
+Internet-basierte
+Ja
+kognitiv-verhaltenstherapeutische Behandlung der Insomnie
 
 9
 
@@ -6685,7 +6685,7 @@ Gemäss Artikel 2 und 3 der KLV.
 16.2.1978
 
 11.12.1980
-1. Ärztliche Psychotherapie gemäss Artikel 2 1.7.2016
+1. Ärztliche Psychotherapie gemäss Artikel 2 1.1.2017
 KLV auf Grundlage der kognitiven Verhaltenstherapie mit insbesondere den Bausteinen: Bettzeitrestriktion, Stimuluskontrolle,
 Entspannungstechniken, kognitive Umstrukturierung, Rückfallprophylaxe.
 Die Therapie ist manualbasiert und beinhaltet regelmässigen Kontakt zwischen Leistungserbringer und Versicherten, sowie Einstiegs-, Verlaufs- und Erfolgsdiagnostik.
@@ -7218,7 +7218,7 @@ Rehabilitation
 1.1.2005/
 1.7.2005/
 1.1.2012 bis
-1.82016/
+1.8.2016/
 1.8.2016 bis
 31.12.2017
 1.7.1999/
