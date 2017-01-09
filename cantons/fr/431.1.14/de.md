@@ -1,27 +1,27 @@
 ---
 jurisdiction: "FR"
 number: "431.1.14"
-title: "Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2016/17"
+title: "Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2017/18"
 lang: "de"
-version: "2016-01-12"
-source: "https://www.lexfind.ch/tolv/32316/de"
+version: "2017-01-10"
+source: "https://www.lexfind.ch/tolv/32317/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6626"
 format: "pdf"
 ---
 
 431.1.14
 Verordnung
-vom 12. Januar 2016
+vom 10. Januar 2017
 
 über die Zulassung ausländischer Kandidatinnen und
 Kandidaten zum Medizinstudium an der Universität
-Freiburg im akademischen Jahr 2016/17
+Freiburg im akademischen Jahr 2017/18
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 19. November 1997 über die Universität;
 in Erwägung:
-Die Zahl der in den medizinischen Fakultäten der Schweiz verfügbaren
-Studienplätze für Human- und Zahnmedizin ist seit einigen Jahren
+Die Zahl der Studienplätze für Human- und Zahnmedizin in den
+medizinischen Fakultäten der Schweiz wird seit einigen Jahren
 insbesondere aus Gründen, die mit den Anforderungen an die klinische
 Ausbildung zusammenhängen, beschränkt.
 Weil es sich dabei um einen Beruf handelt, der auf eidgenössischer Ebene
@@ -41,7 +41,7 @@ Kantonsgesetzgebung zu verankern. Dieses Vorgehen wird beibehalten.
 Vorbehalten bleiben die allgemeinen Zulassungsbedingungen der
 Universität Freiburg.
 Das Rektorat der Universität Freiburg hat in seiner Sitzung vom
-7. Dezember 2015 dieser Verordnung zugestimmt.
+5. Dezember 2016 dieser Verordnung zugestimmt.
 Auf Antrag der Direktion für Erziehung, Kultur und Sport,
 
 beschliesst:
@@ -57,9 +57,9 @@ Geltungsbereich und Zweck
 
 1 Diese Verordnung gilt für das Studium der Human- und Zahnmedizin an
 
-der Universität Freiburg im akademischen Jahr 2016/17.
-2 Sie regelt die Zulassungsbeschränkung zum Studium der Human- und
-Zahnmedizin für ausländische Kandidatinnen und Kandidaten.
+der Universität Freiburg im akademischen Jahr 2017/18.
+2 In ihr wird die Zulassungsbeschränkung zum Studium der Human- und
+Zahnmedizin für ausländische Kandidatinnen und Kandidaten geregelt.
 Art. 2
 
 Zulassung zum Medizinstudium
@@ -73,8 +73,12 @@ und Ausländer;
 c) Staatsangehörige eines Mitgliedstaates der Europäischen Union, von
 Island und Norwegen, die in der Schweiz eine Aufenthaltsbewilligung
 EU/EFTA mit dem Vermerk «Erwerbstätigkeit» besitzen und eine
-berufliche Tätigkeit nachweisen können, die in engem Zusammenhang
-mit dem Medizinstudium steht (Art. 9 Abs. 3 Anhang I FZA);
+mindestens einjährige berufliche Tätigkeit nachweisen können, die in
+engem Zusammenhang mit dem Medizinstudium steht (Art. 9 Abs. 3
+Anhang I FZA); als berufliche Tätigkeit, die in engem Zusammenhang
+mit dem Medizinstudium steht, gilt die Ausübung eines universitären
+Medizinalberufs nach Artikel 2 des Bundesgesetzes vom 23. Juni 2006
+über die universitären Medizinalberufe;
 d) Kinder, ungeachtet ihrer Staatsangehörigkeit, von Staatsangehörigen
 eines Mitgliedstaates der Europäischen Union, von Island, Norwegen
 und
@@ -90,30 +94,44 @@ Bürgerin der EU/EFTA besitzen (Art. 3 Abs. 6 Anhang I FZA);
 e) Ausländerinnen und Ausländer mit Wohnsitz in der Schweiz, deren
 Eltern in der Schweiz niedergelassen sind;
 f) Ausländerinnen und Ausländer mit Wohnsitz in der Schweiz, die mit
-einer Schweizerin oder einem Schweizer verheiratet sind, oder deren
+einer Schweizerin oder einem Schweizer verheiratet sind oder deren
 Ehegatten entweder seit mindestens fünf Jahren in der Schweiz
 niedergelassen oder seit mindestens fünf Jahren im Besitz einer
 schweizerischen Arbeitsbewilligung sind;
 g) Ausländerinnen und Ausländer mit Wohnsitz in der Schweiz, die seit
 mindestens fünf Jahren im Besitz einer schweizerischen
-Arbeitsbewilligung sind, oder deren Eltern seit mindestens fünf Jahren
+Arbeitsbewilligung sind oder deren Eltern seit mindestens fünf Jahren
 im Besitz einer schweizerischen Arbeitsbewilligung sind;
-h) Ausländerinnen und Ausländer mit Wohnsitz in der Schweiz, die über
-einen schweizerischen oder schweizerisch anerkannten kantonalen
-Maturitätsausweis (nach der Verordnung vom 15. Februar 1995 über
-die Anerkennung von gymnasialen Maturitätsausweisen und dem
-Reglement der EDK vom 16. Januar 1995 über die Anerkennung von
-gymnasialen Maturitätsausweisen) oder über einen schweizerischen
+h) Ausländerinnen und Ausländer mit Wohnsitz in der Schweiz, die
+
 2
 
 Universität, Zulassung ausländischer Kandidaten zum Medizinstudium – V
 
 431.1.14
 
-Berufsmaturitätsausweis mit dem Ausweis über Ergänzungsprüfungen
-(nach der Verordnung vom 19. Dezember 2003 über die Anerkennung
-von Berufsmaturitätsausweisen für die Zulassung zu den universitären
-Hochschulen) verfügen;
+–
+
+einen schweizerischen oder schweizerisch anerkannten kantonalen
+Maturitätsausweis (gemäss der Verordnung vom 15. Februar 1995
+über die Anerkennung von gymnasialen Maturitätsausweisen und
+dem Reglement der EDK vom 16. Januar 1995 über die
+Anerkennung von gymnasialen Maturitätsausweisen) oder
+– ein
+eidgenössisches
+Berufsmaturitätszeugnis
+oder
+ein
+gesamtschweizerisch anerkanntes Fachmaturitätszeugnis mit einem
+Ausweis über bestandene Ergänzungsprüfungen (gemäss der
+Verordnung vom 1. Januar 2017 über die Ergänzungsprüfung für
+die Zulassung von Inhaberinnen und Inhabern eines
+eidgenössischen
+Berufsmaturitätszeugnisses
+oder
+eines
+gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den
+universitären Hochschulen) haben;
 i) Ausländerinnen und Ausländer, deren Eltern in der Schweiz
 Diplomatenstatus geniessen;
 j) von der Schweiz anerkannte Flüchtlinge.
@@ -130,20 +148,19 @@ Vorbildungsausweis kann nachgereicht werden.
 b) Flüchtlinge gemäss Absatz 1 Bst. j müssen spätestens am Tag der von
 swissuniversities festgelegten Anmeldefrist für das Medizinstudium in
 der Schweiz ein Asylgesuch gestellt haben und spätestens am
-30. September 2016 Asyl erhalten haben.
+30. September 2017 Asyl erhalten haben.
 3 Die allgemeinen Zulassungsbedingungen der Universität Freiburg sowie
 eine allfällige Beschränkung aufgrund eines Eignungstests bleiben
 vorbehalten.
 Art. 3
-
 Aufhebung bisherigen Rechts
-
-Die Verordnung vom 10. Dezember 2014 über die Zulassung ausländischer
+Die Verordnung vom 12. Januar 2016 über die Zulassung ausländischer
 Kandidatinnen und Kandidaten zum Medizinstudium an der Universität
-Freiburg im akademischen Jahr 2015/16 (SGF 431.1.14, vorher 431.63)
-wird aufgehoben.
+Freiburg im akademischen Jahr 2016/17 (SGF 431.1.14) wird aufgehoben.
 Art. 4
+
 Inkrafttreten
+
 Diese Verordnung tritt sofort in Kraft.
 
 3
