@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "721.1"
 title: "Gesetz über die Raumplanung und das Baurecht"
 lang: "de"
-version: "2016-09-30"
-source: "https://ar.clex.ch/api/de/texts_of_law/721.1/versions/1128/show_as_json"
+version: "2017-01-13"
+source: "https://ar.clex.ch/api/de/texts_of_law/721.1/versions/1179/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2122"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Raumplanung und das Baurecht
 
 (Baugesetz)
 
-vom 12.05.2003 (Stand 30.09.2016)
+vom 12.05.2003 (Stand 13.01.2017)
 
 Die Stimmberechtigten des Kantons Appenzell A.Rh.,
 
@@ -1003,9 +1003,17 @@ Der Regierungsrat legt die aufgeführten Begriffsdefinitionen und einheitliche M
 
 <sup>5</sup> Der Regierungsrat koordiniert das Beitragswesen in den Bereichen Denkmalpflege, Forstwirtschaft, Heimatschutz, Landwirtschaft, Naturschutz, Raumplanung und Umwelt. Er kann zu diesem Zweck sowie zum Zusammenspiel der Beitragsgewährung mit dem Baubewilligungsverfahren Richtlinien erlassen.
 
-###### Art. 91 Kantonsbeiträge an Orts- und Regionalplanungen
+###### Art. 91 \* …
 
-<sup>1</sup> Der Kanton gewährt an Gesamtrevisionen von Ortsplanungen (ohne Sondernutzungspläne) Beiträge von 20 Prozent. An regionale Planungen und Förderprojekte können ebenfalls Beiträge gewährt werden.
+###### Art. 91a \* Förderung von Arealentwicklungen
+
+<sup>1</sup> Der Kanton kann die Entwicklung von Gewerbe-, Industrie- und Wohnbauarealen von kantonalem Interesse unterstützen. Zu diesem Zweck kann er insbesondere Dienstleistungen Dritter für Arealentwicklungsprozesse mitfinanzieren oder Projektbeiträge gewähren.
+
+###### Art. 91b \* Förderung von Altbausanierungen
+
+<sup>1</sup> Zur Förderung der Sanierung von Altbauten können Kanton und Gemeinden die Analyse der baulichen Substanz und die Entwicklung von Sanierungskonzepten mit Beiträgen unterstützen. Die geförderten Projekte müssen überwiegend Wohnzwecken dienen.
+
+<sup>2</sup> Der Unterstützungsbeitrag des Kantons beträgt maximal ein Drittel der anfallenden Kosten, höchstens aber 3‘000 Franken.
 
 ###### Art. 92 Beiträge an Denkmalpflege-, Natur- und Heimatschutzmassnahmen
 
@@ -1429,6 +1437,9 @@ Lf. Nr. / Abl. 841
 | 27.09.2016 | 30.09.2016 | Art. 97 Abs. 3 | geändert | 1321 / 2016, S. 1332 |
 | 27.09.2016 | 30.09.2016 | Art. 112 Abs. 4 | geändert | 1321 / 2016, S. 1332 |
 | 27.09.2016 | 30.09.2016 | Art. 113 Abs. 2 | geändert | 1321 / 2016, S. 1332 |
+| 31.10.2016 | 13.01.2017 | Art. 91 | aufgehoben | 1323 / 2016, S. 1477 |
+| 31.10.2016 | 13.01.2017 | Art. 91a | eingefügt | 1323 / 2016, S. 1477 |
+| 31.10.2016 | 13.01.2017 | Art. 91b | eingefügt | 1323 / 2016, S. 1477 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1459,6 +1470,9 @@ Lf. Nr. / Abl. 841
 | Art. 88 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 88 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 88 Abs. 4 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 91 | 31.10.2016 | 13.01.2017 | aufgehoben | 1323 / 2016, S. 1477 |
+| Art. 91a | 31.10.2016 | 13.01.2017 | eingefügt | 1323 / 2016, S. 1477 |
+| Art. 91b | 31.10.2016 | 13.01.2017 | eingefügt | 1323 / 2016, S. 1477 |
 | Art. 97 Abs. 2 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
 | Art. 97 Abs. 3 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
 | Art. 110 Abs. 1, b) | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
