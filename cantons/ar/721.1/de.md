@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "721.1"
 title: "Gesetz über die Raumplanung und das Baurecht"
 lang: "de"
-version: "2016-09-30"
-source: "https://www.lexfind.ch/tolv/7752/de"
+version: "2017-01-13"
+source: "https://www.lexfind.ch/tolv/7754/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2122"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über die Raumplanung und das Baurecht
 (Baugesetz)
-vom 12. Mai 2003 (Stand 30. September 2016)
+vom 12. Mai 2003 (Stand 13. Januar 2017)
 
 Die Stimmberechtigten des Kantons Appenzell A.Rh.,
 gestützt auf Art. 36 des Bundesgesetzes vom 22. Juni 1979 über die Raumplanung1) sowie Art. 31 der Verfassung des Kantons Appenzell A.Rh. vom
@@ -2366,16 +2366,29 @@ gelten als gebundene Ausgaben.
 
 Der Regierungsrat koordiniert das Beitragswesen in den Bereichen Denkmalpflege, Forstwirtschaft, Heimatschutz, Landwirtschaft, Naturschutz,
 Raumplanung und Umwelt. Er kann zu diesem Zweck sowie zum Zusammenspiel der Beitragsgewährung mit dem Baubewilligungsverfahren Richtlinien erlassen.
-Art. 91
+Art. 91 *
 
-Kantonsbeiträge an Orts- und Regionalplanungen
+…
 
+Art. 91a * Förderung von Arealentwicklungen
 1
 
-Der Kanton gewährt an Gesamtrevisionen von Ortsplanungen (ohne
-Sondernutzungspläne) Beiträge von 20 Prozent. An regionale Planungen
-und Förderprojekte können ebenfalls Beiträge gewährt werden.
+Der Kanton kann die Entwicklung von Gewerbe-, Industrie- und Wohnbauarealen von kantonalem Interesse unterstützen. Zu diesem Zweck kann
+er insbesondere Dienstleistungen Dritter für Arealentwicklungsprozesse mitfinanzieren oder Projektbeiträge gewähren.
+Art. 91b * Förderung von Altbausanierungen
+1
+
+Zur Förderung der Sanierung von Altbauten können Kanton und Gemeinden die Analyse der baulichen Substanz und die Entwicklung von Sanierungskonzepten mit Beiträgen unterstützen. Die geförderten Projekte müssen überwiegend Wohnzwecken dienen.
+2
+
+Der Unterstützungsbeitrag des Kantons beträgt maximal ein Drittel der anfallenden Kosten, höchstens aber 3‘000 Franken.
+
+41
+
+721.1
 Art. 92
+
+Ausserrhodische Gesetzessammlung
 
 Beiträge an Denkmalpflege-, Natur- und Heimatschutzmassnahmen
 
@@ -2387,17 +2400,11 @@ a)
 b)
 
 c)
+d)
 
 Unterhalt, Instandstellung und Erwerb von Kulturobjekten sowie Massnahmen im Interesse der Erhaltung geschützter Orts- und Landschaftsbilder;
 Unterhalt, Instandstellung und Erwerb von Grundstücken in Naturschutzzonen sowie von Naturobjekten und anderen Flächen mit erheblichem naturschützerischem Interesse;
 Massnahmen im Interesse des ökologischen Ausgleichs;
-41
-
-721.1
-d)
-
-Ausserrhodische Gesetzessammlung
-
 Erhaltung bedrohter Tier- und Pflanzenarten.
 
 2
@@ -2418,11 +2425,24 @@ mit folgender Auszahlungspriorität ausgerichtet:
 1.
 2.
 
-3.
+1)
+2)
+
+42
 
 Sockelbeiträge nach der Direktzahlungsverordnung (Grundbeitrag);
 Zusatzbeitrag nach Verordnung über die regionale Förderung der Qualität und der Vernetzung von ökologischen Ausgleichsflächen in der
 Landwirtschaft2);
+
+Direktzahlungsverordnung (DZV; SR 910.13)
+ÖQV (SR 910.14)
+
+Ausserrhodische Gesetzessammlung
+
+3.
+
+721.1
+
 Bonusbeitrag für zusätzliche Leistungen oder Erschwernisse nach der
 kantonsrätlichen Beitragsverordnung (Beitrag für Bewirtschaftungserschwernisse).
 
@@ -2434,21 +2454,10 @@ kantonsrätlichen Beitragsverordnung ausgerichtet.
 Bei gleichzeitiger Beitragsberechtigung für Beitragsleistungen nach der
 Waldgesetzgebung liegt die Anspruchspriorität auf jenen Beiträgen.
 
-1)
-2)
-
-42
-
-Direktzahlungsverordnung (DZV; SR 910.13)
-ÖQV (SR 910.14)
-
-Ausserrhodische Gesetzessammlung
-
 4. Kapitel: Bauordnungsrecht
 1. Abschnitt: Voraussetzungen des Bauens
 Art. 93
 
-721.1
 (4.)
 
 (4.1.)
@@ -2482,6 +2491,12 @@ Unterhaltsarbeiten;
 geringfügige Bauvorhaben;
 für eine kurze Dauer erstellte Bauten und Anlagen.
 
+43
+
+721.1
+
+Ausserrhodische Gesetzessammlung
+
 Art. 94
 
 Bestandesgarantie innerhalb der Bauzonen
@@ -2500,12 +2515,6 @@ c)
 die Bauten ursprünglich rechtmässig erstellt wurden;
 der Widerspruch zum geltenden Recht nicht wesentlich verstärkt wird;
 keine wesentlichen öffentlichen Interessen verletzt werden.
-
-43
-
-721.1
-
-Ausserrhodische Gesetzessammlung
 
 3
 
@@ -2536,11 +2545,22 @@ Neubau erstellt werden:
 a)
 
 b)
-c)
+1)
+
+44
 
 eine für die vorgesehene Nutzung hinreichende, rechtlich gesicherte,
 auch den Bestimmungen des Gesetzes über die Staatsstrassen1) genügende Zufahrt, falls notwendig mit Abstellplätzen für Motorfahrzeuge;
 ein gut begehbarer, direkter Zugang;
+
+Heute: Strassengesetz (StrG; bGS 731.11)
+
+Ausserrhodische Gesetzessammlung
+
+c)
+
+721.1
+
 die erforderlichen Wasser-, Energie- und Abwasserleitungen (vorhanden bzw. so nahe heranführend, dass ein Anschluss ohne erheblichen
 Aufwand möglich ist).
 
@@ -2549,18 +2569,7 @@ Aufwand möglich ist).
 Ausserhalb der Bauzone richtet sich das Erfordernis der Baureife, insbesondere der Erschliessung, im Einzelnen nach der vorgesehenen Nutzung
 sowie hinsichtlich der Anschlusspflicht an das Ver- und Entsorgungsnetz
 nach der Spezialgesetzgebung.
-
-1)
-
-44
-
-Heute: Strassengesetz (StrG; bGS 731.11)
-
-Ausserrhodische Gesetzessammlung
-
 Art. 96
-
-721.1
 
 Quartierplanpflicht
 
@@ -2605,6 +2614,13 @@ Bei Bauvorhaben, die unter Abs. 2 fallen, überprüft das Amt für Raum und
 Wald die grundsätzliche raumplanerische Zulässigkeit und die Einhaltung
 der kantonalen Schutzvorschriften. Die Gemeinde kontrolliert in jedem Fall
 die Einhaltung der kommunalen Baupolizeivorschriften. *
+
+45
+
+721.1
+
+Ausserrhodische Gesetzessammlung
+
 4
 
 Zuständigkeiten für weitere, besondere Bewilligungen bestimmen sich
@@ -2614,13 +2630,7 @@ oder die Gewerbepolizei.
 5
 
 Der Regierungsrat erlässt abschliessend Vorschriften über die Bewilligungspflicht und das Verfahren.
-
-45
-
-721.1
 Art. 98
-
-Ausserrhodische Gesetzessammlung
 
 Koordinationspflicht
 
@@ -2659,33 +2669,34 @@ In folgenden Fällen ist der Baukoordinationsdienst Koordinationsorgan:
 
 a)
 b)
-2
+
+46
+
+Zuständigkeiten der Koordinationsorgane
 
 sofern durch ein Bauvorhaben das Hoheitsgebiet mehrerer Gemeinden betroffen ist;
 sofern der Schwerpunkt der Baugesuchs- und Einsprachebehandlung
 bei kantonalen Behörden liegt.
 
+Ausserrhodische Gesetzessammlung
+
+2
+
+721.1
+
 Koordinationsorgan ist in folgenden Fällen die Gemeindebaubehörde:
 
 a)
 b)
-3
-
-Zuständigkeiten der Koordinationsorgane
 
 sofern nur kommunale Bewilligungen zu erteilen sind;
 sofern der Schwerpunkt der Baugesuchs- und Einsprachebehandlung
 bei der Gemeinde liegt.
 
+3
+
 Über Zuständigkeitskonflikte aus dieser Bestimmung entscheidet der Regierungsrat abschliessend.
-
-46
-
-Ausserrhodische Gesetzessammlung
-
 Art. 101
-
-721.1
 
 Bauermittlungsverfahren
 
@@ -2730,17 +2741,18 @@ Sind zur Ausführung des Vorhabens kantonale Bewilligungen erforderlich
 oder sind noch weitere Gemeinden vom Vorhaben betroffen, leitet die
 Gemeindebaubehörde die erforderliche Anzahl an Gesuchssätzen an den
 Baukoordinationsdienst weiter.
-4
-
-Baugesuche, die offensichtlich gegen zwingende öffentlich-rechtliche Vorschriften verstossen, kann die Gemeindebaubehörde mit Zustimmung des
-Koordinationsorgans vorzeitig und ohne Publikation und Auflage abweisen.
 
 47
 
 721.1
-Art. 103
 
 Ausserrhodische Gesetzessammlung
+
+4
+
+Baugesuche, die offensichtlich gegen zwingende öffentlich-rechtliche Vorschriften verstossen, kann die Gemeindebaubehörde mit Zustimmung des
+Koordinationsorgans vorzeitig und ohne Publikation und Auflage abweisen.
+Art. 103
 
 Öffentliche Auflage und Einsprachen
 
@@ -2788,19 +2800,18 @@ und zur Aufstellung von Visieren. Schriftlich zu benachrichtigen sind Anstossend
 3
 
 Enthält ein Baugesuch oder eine Projektänderung im vereinfachten Verfahren die Unterschriften sämtlicher gemäss Abs. 2 zu benachrichtigenden Personen, entfallen die Anzeigepflicht und das Einspracheverfahren.
+48
+
+Ausserrhodische Gesetzessammlung
+
+721.1
+
 4
 
 Geringfügige Bauvorhaben, welche keine Auswirkungen auf Dritte haben,
 können in einem Meldeverfahren bewilligt werden. Der Regierungsrat regelt
 die Einzelheiten auf dem Verordnungswege.
-
-48
-
-Ausserrhodische Gesetzessammlung
-
 Art. 105
-
-721.1
 
 Eröffnung der Entscheide
 
@@ -2836,8 +2847,6 @@ d)
 e)
 f)
 
-g)
-
 Auflagen und Bedingungen, welche geringfügige Verstösse gegen das
 materielle Bauordnungsrecht zu korrigieren vermögen, soweit dadurch
 nicht die Rechte allfälliger Einspracheberechtigter geschmälert werden;
@@ -2849,18 +2858,19 @@ ein Zweckentfremdungsverbot, wenn eine Bewilligung nur für einen
 bestimmten Zweck erteilt werden kann;
 ein Abparzellierungsverbot, wenn eine Bewilligung nur unter der Voraussetzung der betrieblichen Einheit erteilt werden kann;
 ein Quartierplanrevers, wenn eine Bewilligung nur unter der Voraussetzung erteilt werden kann, dass sich die Eigentümerin oder der Eigentümer an einem künftigen Quartierplan beteiligt;
+49
+
+721.1
+g)
+
+Ausserrhodische Gesetzessammlung
+
 eine Kautionsverpflichtung oder ein Finanzierungsnachweis für Pflichten, die mit der Bewilligung verbunden sind.
 
 3
 
 Die Bewilligungsbehörde kann Auflagen und Bedingungen im Grundbuch
 anmerken lassen.
-49
-
-721.1
-
-Ausserrhodische Gesetzessammlung
-
 Art. 107
 
 Persönliche und zeitliche Geltung der Baubewilligung
@@ -2900,6 +2910,13 @@ dabei die Grundsätze der Verhältnismässigkeit und des Gutglaubensschutzes.
 
 Wurden mehrere Verfügungen missachtet, erfolgt die Koordination durch
 das gemäss Art. 100 zuständige Koordinationsorgan.
+
+50
+
+Ausserrhodische Gesetzessammlung
+
+721.1
+
 4
 
 Wird eine Wiederherstellungsanordnung nicht befolgt, kann die nach Abs. 1
@@ -2910,14 +2927,8 @@ Grundbuch.
 
 Diese Bestimmung ist sinngemäss auch anwendbar auf Bauruinen, welche
 die Sicherheit der Bevölkerung gefährden oder das Orts- und Landschaftsbild stören.
-
-50
-
-Ausserrhodische Gesetzessammlung
-
 III. Behandlungsdauer (Ordnungsfristen)
 
-721.1
 (4.2.3.)
 
 Art. 109
@@ -2953,19 +2964,18 @@ c) * gegen Beschlüsse der Gemeinderäte an das Departement Bau und
 Volkswirtschaft;
 d) * gegen Verfügungen von Ämtern und Fachstellen des Departements
 Bau und Volkswirtschaft an das Departement Bau und Volkswirtschaft;
-e) * gegen Verfügungen von nicht dem Departement Bau und Volkswirtschaft unterstehenden kantonalen Ämtern an das Departement Bau
-und Volkswirtschaft, sofern die angefochtenen Verfügungen im Sinne
-von Art. 98 koordinationspflichtig sind.
-2
-
-Gegen Anordnungen in Richtplänen kann erst im Rahmen der Nutzungsplanung rekurriert werden.
-
 51
 
 721.1
 
 Ausserrhodische Gesetzessammlung
 
+e) * gegen Verfügungen von nicht dem Departement Bau und Volkswirtschaft unterstehenden kantonalen Ämtern an das Departement Bau
+und Volkswirtschaft, sofern die angefochtenen Verfügungen im Sinne
+von Art. 98 koordinationspflichtig sind.
+2
+
+Gegen Anordnungen in Richtplänen kann erst im Rahmen der Nutzungsplanung rekurriert werden.
 3
 
 Im Anwendungsbereich dieses Gesetzes kommen die Regeln über den
@@ -3006,12 +3016,6 @@ Schutz des Orts- und Landschaftsbildes
 
 Bauten und Anlagen sind so in ihre bauliche und landschaftliche Umgebung einzufügen, dass eine gute Gesamtwirkung entsteht. Sie dürfen das
 Orts-, Quartier- und Landschaftsbild nicht wesentlich beeinträchtigen.
-2
-
-Ausserhalb der Bauzonen haben sich Neubauten sowie Umbauten und Renovationen an traditionellen Gebäuden der herkömmlichen Bauart zumindest in Bezug auf Gebäude- und Dachform sowie Material- und Farbwahl
-anzupassen und die Umgebung ist möglichst unverändert zu belassen. Untergeordnete Bauteile wie Sitzplätze und dergleichen sind zulässig, soweit
-damit das traditionelle Erscheinungsbild der Baute erhalten bleibt.
-
 1)
 
 52
@@ -3022,6 +3026,11 @@ Ausserrhodische Gesetzessammlung
 
 721.1
 
+2
+
+Ausserhalb der Bauzonen haben sich Neubauten sowie Umbauten und Renovationen an traditionellen Gebäuden der herkömmlichen Bauart zumindest in Bezug auf Gebäude- und Dachform sowie Material- und Farbwahl
+anzupassen und die Umgebung ist möglichst unverändert zu belassen. Untergeordnete Bauteile wie Sitzplätze und dergleichen sind zulässig, soweit
+damit das traditionelle Erscheinungsbild der Baute erhalten bleibt.
 3
 
 Bauten und Anlagen ausserhalb der Bauzone, die von ihrem Zweck her anbestimmte Formen, Materialien oder Abmessungen gebunden sind, haben
@@ -3056,7 +3065,13 @@ zulassen und weder Interessen des Waldes noch andere öffentliche Interessen ent
 
 Die Waldabstandsfläche soll in der Regel nicht in die ausnützungsfähige
 Bauzone eingeschlossen werden.
+
+53
+
+721.1
 Art. 114
+
+Ausserrhodische Gesetzessammlung
 
 Verhältnis zu Gewässern
 
@@ -3065,13 +3080,6 @@ Verhältnis zu Gewässern
 Der Raum entlang den öffentlichen Gewässern steht primär zur Gewährleistung des Hochwasserschutzes und der natürlichen Funktionen des
 Gewässers zur Verfügung. Andere Nutzungen sind zulässig, sofern sie
 gewässerverträglich ausgeübt werden. Die Zugänglichkeit für Unterhaltszwecke muss gewährleistet sein.
-
-53
-
-721.1
-
-Ausserrhodische Gesetzessammlung
-
 2
 
 Bauten und Anlagen haben, soweit das Tiefbauamt aufgrund besonderer
@@ -3115,6 +3123,17 @@ Sicherheit und Gesundheit
 
 Bauten und Anlagen sind so zu erstellen, zu betreiben und zu unterhalten,
 dass weder Personen noch Sachen gefährdet werden.
+
+1)
+
+54
+
+EG zum ZGB (bGS 211.1)
+
+Ausserrhodische Gesetzessammlung
+
+721.1
+
 2
 
 Zum Wohnen oder Arbeiten bestimmte Bauten und Anlagen müssen dauernd den gesundheitlichen Anforderungen genügen.
@@ -3127,16 +3146,6 @@ Vorkehren für Personen mit Behinderungen
 Bauten und Anlagen mit Publikumsverkehr und öffentlichem Zugang sind
 so zu gestalten, dass ihre Benützung auch Personen mit Behinderungen
 möglich ist.
-1)
-
-54
-
-EG zum ZGB (bGS 211.1)
-
-Ausserrhodische Gesetzessammlung
-
-721.1
-
 2
 
 Bei Umbauten und Nutzungsänderungen kann auf eine behindertengerechte Bauweise verzichtet werden, wenn der Aufwand und die Mehrkosten unverhältnismässig wären oder denkmalpflegerische Gründe dagegen sprechen.
@@ -3164,14 +3173,19 @@ a)
 
 b)
 
-c)
-
 die durch den Zweck bestimmte besondere Form oder Stellung eines
 Bauwerkes dies nötig macht und öffentliche Interessen dadurch nicht
 verletzt werden;
 unter den gegebenen Verhältnissen die Einhaltung der bestehenden
 Vorschriften die Bauherrschaft in unzumutbarer Weise benachteiligen
 würde und öffentliche Interessen der Ausnahmebewilligung nicht entgegenstehen;
+55
+
+721.1
+c)
+
+Ausserrhodische Gesetzessammlung
+
 eine den öffentlichen Interessen, namentlich den Anforderungen des
 Verkehrs, der Hygiene, der Feuersicherheit, der architektonischen und
 ortsplanerischen Gestaltung bedeutend besser entsprechende Überbauung erzielt werden kann.
@@ -3179,13 +3193,6 @@ ortsplanerischen Gestaltung bedeutend besser entsprechende Überbauung erzielt w
 2
 
 In allen Fällen darf die Ausnahme nur bewilligt werden, wenn keine Nachbarin oder kein Nachbar dadurch in seiner aus der bestehenden Bauordnungsich ergebenden Stellung wesentlich beeinträchtigt wird.
-
-55
-
-721.1
-
-Ausserrhodische Gesetzessammlung
-
 3
 
 Die privaten Rechte der Nachbarinnen und Nachbarn bleiben auch gegenüber jeder Ausnahmebewilligung vorbehalten.
@@ -3209,13 +3216,18 @@ Wohnbauten
 Landwirtschaftsfremde Wohnnutzungen sind in landwirtschaftlichen Wohnbauten, die in ihrer Substanz erhalten sind, nach Massgabe von Art. 24d
 RPG zulässig.
 Art. 121
+1
 
 Vollständige Zweckänderung als schützenswert anerkannter
 Bauten und Anlagen
 
-1
-
 Die vollständige Zweckänderung von als schützenswert anerkannten Bauten und Anlagen ist nach Massgabe von Art. 24d RPG zulässig.
+
+56
+
+Ausserrhodische Gesetzessammlung
+
+721.1
 
 5. Kapitel: Schluss- und Übergangsbestimmungen
 Art. 122
@@ -3233,13 +3245,6 @@ Bedingungen und Auflagen.
 
 Die Bezahlung der Busse entbindet nicht von der behördlich angeordneten
 Beseitigung der widerrechtlich erstellten Bauten oder Bauteile oder der Wiederherstellung des ursprünglichen Zustandes.
-
-56
-
-Ausserrhodische Gesetzessammlung
-
-721.1
-
 3
 
 Zuständigkeit und Verfahren richten sich nach der Schweizerischen Strafprozessordnung1). *
@@ -3272,10 +3277,25 @@ Das Gesetz vom 28. April 1985 über die Einführung des Bundesgesetzesüber die 
 
 Die Verordnung vom 25. Februar 1986 über Baubewilligungspflicht und
 -verfahren sowie über das Bauen ausserhalb der Bauzonen (Bauverordnung)3) wird aufgehoben.
+
+1)
+2)
+3)
+
+Strafprozessordnung (StPO; SR 312.0)
+bGS 721.1 (lf. Nr. 176)
+bGS 721.1 (lf. Nr. 206)
+
+57
+
+721.1
+
+Ausserrhodische Gesetzessammlung
+
 3
 
 Die Art. 99 bis 106 des Gesetzes vom 27. April 1969 über die Einführung
-des Schweizerischen Zivilgesetzbuches4) werden aufgehoben.
+des Schweizerischen Zivilgesetzbuches1) werden aufgehoben.
 Art. 126
 1
 
@@ -3287,37 +3307,25 @@ Der Kantonsrat kann das Gesetz neuem Bundesrecht anpassen.
 
 Der Regierungsrat bestellt ein kantonales Planungsamt, welches die Fachstelle für Raumplanung im Sinne von Art. 31 RPG führt.
 Art. 127
-1
 
 Referendum und Inkrafttreten
 
-Das Gesetz untersteht dem obligatorischen Referendum.5)
+1
 
-1)
-
-Strafprozessordnung (StPO; SR 312.0)
-bGS 721.1 (lf. Nr. 176)
-3)
-bGS 721.1 (lf. Nr. 206)
-4)
-bGS 211.1
-5)
-Angenommen in der Volksabstimmung vom 19. Oktober 2003
-2)
-
-57
-
-721.1
-
-Ausserrhodische Gesetzessammlung
+Das Gesetz untersteht dem obligatorischen Referendum.2)
 
 2
 
-Der Regierungsrat bestimmt das Inkrafttreten.6)
+Der Regierungsrat bestimmt das Inkrafttreten.3)
 
-6)
+1)
 
+bGS 211.1
+Angenommen in der Volksabstimmung vom 19. Oktober 2003
 1. Januar 2004 (RRB vom 2. Dezember 2003; Abl. 2003, S. 1249)
+
+2)
+3)
 
 58
 
@@ -3360,6 +3368,9 @@ Beschluss
 27.09.2016
 27.09.2016
 27.09.2016
+31.10.2016
+31.10.2016
+31.10.2016
 
 Inkrafttreten
 01.01.2008
@@ -3395,6 +3406,9 @@ Inkrafttreten
 30.09.2016
 30.09.2016
 30.09.2016
+13.01.2017
+13.01.2017
+13.01.2017
 
 Element
 Art. 80 Abs. 6
@@ -3430,6 +3444,9 @@ Art. 97 Abs. 2
 Art. 97 Abs. 3
 Art. 112 Abs. 4
 Art. 113 Abs. 2
+Art. 91
+Art. 91a
+Art. 91b
 
 Änderung
 eingefügt
@@ -3465,6 +3482,9 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
+eingefügt
+eingefügt
 
 Lf. Nr. / Abl.
 1016 / 2007, S. 995
@@ -3500,6 +3520,9 @@ Lf. Nr. / Abl.
 1321 / 2016, S. 1332
 1321 / 2016, S. 1332
 1321 / 2016, S. 1332
+1323 / 2016, S. 1477
+1323 / 2016, S. 1477
+1323 / 2016, S. 1477
 
 59
 
@@ -3533,6 +3556,9 @@ Art. 80 Abs. 6
 Art. 88 Abs. 1
 Art. 88 Abs. 2
 Art. 88 Abs. 4
+Art. 91
+Art. 91a
+Art. 91b
 Art. 97 Abs. 2
 Art. 97 Abs. 3
 Art. 110 Abs. 1, b)
@@ -3570,6 +3596,9 @@ Beschluss
 11.05.2015
 11.05.2015
 11.05.2015
+31.10.2016
+31.10.2016
+31.10.2016
 27.09.2016
 27.09.2016
 11.05.2015
@@ -3605,6 +3634,9 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+13.01.2017
+13.01.2017
+13.01.2017
 30.09.2016
 30.09.2016
 01.01.2016
@@ -3640,6 +3672,9 @@ eingefügt
 geändert
 geändert
 geändert
+aufgehoben
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -3675,6 +3710,9 @@ Lf. Nr. / Abl.
 1287 / 2015, S. 588
 1287 / 2015, S. 588
 1287 / 2015, S. 588
+1323 / 2016, S. 1477
+1323 / 2016, S. 1477
+1323 / 2016, S. 1477
 1321 / 2016, S. 1332
 1321 / 2016, S. 1332
 1287 / 2015, S. 588
