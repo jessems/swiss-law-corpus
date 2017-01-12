@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/660"
 title: "Ordonnance de l'OSAV du 21 novembre 2016 instituant des mesures destinées à prévenir l'introduction en Suisse de l'influenza aviaire présente dans certains Etats membres de l'Union européenne"
 lang: "fr"
-version: "2016-12-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20161228/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20161228-fr-pdf-a.pdf"
+version: "2017-01-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20170113/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20170113-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance de l’OSAV
 instituant des mesures destinées à prévenir l’introduction
 en Suisse de l’influenza aviaire présente dans certains Etats
 membres de l’Union européenne
-du 21 novembre 2016 (Etat le 28 décembre 2016)
+du 21 novembre 2016 (Etat le 13 janvier 2017)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties1,
@@ -110,7 +110,7 @@ du 14.1.2006, p. 16; modifiée en dernier lieu par le règlement (UE) 2016/429, 
 [RO 2016 3877]
 
 Mesures destinées à prévenir l’introduction en Suisse de l’influenza aviaire
-présente dans certains Etats membres de l’Union européenne. O de l’OSAV
+présente dans certains Etats membres de l’UE. O de l’OSAV
 
 916.443.102.1
 
@@ -124,13 +124,16 @@ Etats membres de l’UE dans lesquels des zones de protection et
 de surveillance sont délimitées
 
 Allemagne
+Autriche
 Bulgarie
+Croatie
 France
 Hongrie
 Pays-Bas
 Pologne
+Roumanie
 Royaume-Uni
-Suède
+Slovaquie
 
 2
 
@@ -152,12 +155,12 @@ Décision d’exécution (UE) 2016/2122 de la Commission du
 l’apparition de foyers d’influenza aviaire hautement pathogène de
 sous-type H5N8 dans certains États membres, JO L 329 du 3.12.2016,
 p. 75; modifiée en dernier lieu par la décision d’exécution (UE)
-2016/2367, JO L 350 du 22.12.2016, p. 42.
+2017/14, JO L 4 du 7.1.2017, p. 10.
 
 6
 
-Nouvelle teneur selon le ch. I de l’O de l’OSAV du 23 déc. 2016, en vigueur depuis le
-28 déc. 2016 (RO 2016 5327).
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 11 janv. 2017, en vigueur depuis le
+13 janv. 2017 (RO 2017 73).
 
 3
 
