@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2016-11-05"
-source: "https://www.lexfind.ch/tolv/169886/fr"
+version: "2017-01-14"
+source: "https://www.lexfind.ch/tolv/169887/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30888"
 format: "pdf"
 ---
@@ -21,8 +21,8 @@ du 15 octobre 1982 (a)
 Le GRAND CONSEIL de la République et canton de Genève,
 vu la loi fédérale sur les droits politiques, du 17 décembre 1976;
 vu l’ordonnance fédérale sur les droits politiques, du 24 mai 1978;
-vu la loi fédérale sur les droits politiques des Suisses de l’étranger, du 19 décembre 1975;
-vu l'ordonnance fédérale sur les droits politiques des Suisses de l'étranger, du 16 octobre 1991; (29)
+vu la loi fédérale sur les personnes et les institutions suisses à l’étranger, du 26 septembre 2014; (72)
+vu l’ordonnance fédérale sur les personnes et les institutions suisses à l’étranger, du 7 octobre 2015; (72)
 vu les articles 44 à 79, 81, 102, 122 et 123, 129, 140 et 141 de la constitution de la République et canton de Genève, du 14 octobre 2012, (53)
 décrète ce qui suit :
 
@@ -37,8 +37,9 @@ La titularité des droits politiques en matière communale est définie par l’
 Art. 4 (39) Rôles électoraux
 1 Les électeurs et électrices, à l'exception des Suisses de l'étranger, sont inscrits d'office sur les rôles électoraux, tenus à jour par l'office cantonal de la population et des
 migrations(61).
-2 Les Suisses de l'étranger sont inscrits sur un rôle électoral ad hoc tenu à jour par le service des votations et élections.
-3 Les rôles électoraux font autorité pour chaque opération électorale, sous réserve des dispositions de l'article 13.
+2 Les Suisses de l’étranger sont inscrits sur un rôle électoral ad hoc tenu à jour par le service des votations et élections conformément à la loi fédérale sur les personnes et les
+institutions suisses à l’étranger, du 26 septembre 2014.(72)
+3 Les rôles électoraux font autorité pour chaque opération électorale. (72)
 Art. 5 (53) Publication du nombre d’électeurs et d’électrices
 1 Le Conseil d’Etat constate au début de chaque année, sur la base des rôles électoraux au 31 décembre de l’année précédente, le nombre d’électeurs et d’électrices du canton et de
 chaque commune.
@@ -72,9 +73,10 @@ Art. 13(9) Réclamations
 1 Les réclamations concernant les rôles électoraux peuvent être adressées :
 a) à l’autorité communale qui les transmet à l’office cantonal de la population et des migrations (61);
 b) directement à l’office cantonal de la population et des migrations (61).
-2 L’office cantonal de la population et des migrations (61) se prononce sur les réclamations dans un délai de 48 heures, sous réserve d’une décision immédiate au cours d’une opération
-électorale.
-Art. 14(46)
+2 L'office cantonal de la population et des migrations se prononce sur les réclamations dans un délai de 48 heures, sous réserve d'une décision immédiate avant la clôture des rôles
+électoraux. Il ne rend pas de décision entre la clôture des rôles et le dernier jour du scrutin.(72)
+Art. 14(72) Clôture
+Les rôles électoraux sont clos le cinquième jour qui précède le dernier jour du scrutin.
 
 Chapitre II Domicile politique
 Art. 15 Domicile politique
@@ -82,10 +84,12 @@ Art. 15 Domicile politique
 2 Le domicile professionnel dans le canton n’est pas constitutif d’un domicile politique.
 3 Nul ne peut avoir plusieurs domiciles politiques.
 Art. 16(9)
-Art. 17(9) Lieu où s’exerce le droit de vote
 
+Art. 17(9) Lieu où s’exerce le droit de vote
 1 L’électeur ou l’électrice exerce son droit de vote dans l’arrondissement électoral où il a son domicile politique.
-2 Le Suisse ou la Suissesse de l’étranger exerce son droit de vote conformément à la loi fédérale sur les droits politiques des Suisses de l’étranger, du 19 décembre 1975.
+Suisses de l’étranger
+
+2 Le Suisse ou la Suissesse de l’étranger exerce son droit de vote conformément à la loi fédérale sur les personnes et les institutions suisses à l’étranger, du 26 septembre 2014. (72)
 Etablissements hospitaliers ou de retraite
 
 3 L’électeur ou l’électrice séjournant durablement dans un établissement hospitalier ou de retraite a la faculté d’exercer son droit de vote dans l’arrondissement électoral où se trouvait
@@ -132,12 +136,12 @@ a) le lundi avant midi, 7 semaines avant le dernier jour du scrutin pour les él
 b) le mardi avant midi, 19 jours avant le dernier jour du scrutin en cas de second tour. (64)
 2 Les listes de candidats doivent porter, sous réserve de l’article 149, alinéa 1, le nom d’un candidat au moins et être accompagnées de l’acceptation écrite de chaque candidat. (53)
 3 Le règlement fixe l’ordre des dépôts des listes. (9)
-4 Pour les élections du Grand Conseil, du Conseil d’Etat, du pouvoir judiciaire, de la Cour des comptes et des conseils administratifs communaux, chaque candidat doit indiquer par
-écrit, outre son acceptation prévue par l’alinéa 2 de la présente disposition :(53)
+4 Pour les élections du Grand Conseil, du Conseil d’Etat, du pouvoir judiciaire, de la Cour des comptes, du Conseil des Etats et des conseils administratifs communaux, chaque
+candidat doit indiquer par écrit, outre son acceptation prévue par l’alinéa 2 du présent article :(72)
 a) sa formation professionnelle et son activité actuelle;
 b) les conseils professionnels ou civils importants où il siège. (23)
-5 Pour l’élection du Conseil d’Etat, de la Cour des comptes et pour celle du Conseil administratif des communes de plus de 10 000 habitants, le candidat doit en outre indiquer au
-moment de sa candidature, avec le cas échéant des explications y relatives :(53)
+5 Pour l’élection du Conseil d’Etat, de la Cour des comptes, du Conseil des Etats et pour celle du Conseil administratif des communes de plus de 10 000 habitants, le candidat doit en
+outre indiquer au moment de sa candidature, avec le cas échéant des explications y relatives : (72)
 a) la liste exhaustive des conseils d’administration, conseils de fondation ou autres organes de personnes morales auxquels il appartient ou dont il est le contrôleur;
 b) la liste des entreprises dont il est propriétaire ou dans lesquelles il exerce, soit directement, soit par personne interposée, une influence prépondérante;
 c) s’il a des dettes supérieures à 50 000 F, à l’exclusion de dettes hypothécaires;
@@ -169,10 +173,10 @@ Elections cantonales et communales
 a) 10 électeurs ou électrices pour les communes jusqu’à 800 habitants;
 b) 15 électeurs ou électrices pour les communes de 801 à 3 000 habitants;
 c) 25 électeurs ou électrices pour les communes de 3 001 à 50 000 habitants;
+
 d) 50 électeurs ou électrices pour les communes de 50 001 habitants et plus. (64)
 5 Pour le second tour d’une élection, les listes doivent être signées par les candidats. (64)
 6 Pour les élections cantonales et communales, si un bulletin contient un nombre de noms supérieur à celui des sièges à pourvoir, les noms en surnombre sont radiés, en partant de la
-
 fin de l’énumération.(64)
 7 Pour les deux tours des élections au système majoritaire, un candidat ne peut figurer que sur une seule liste pour une fonction identique. (64)
 Art. 26 Conditions
@@ -255,10 +259,10 @@ b) (46)
 c) pour les imprimés relatifs à une opération électorale fédérale imprimés dans un autre canton. Toutefois, ces imprimés ne peuvent être diffusés dans le canton tant qu’une
 personne majeure, de nationalité suisse, domiciliée dans le canton, jouissant de ses droits politiques et déclarant en prendre la responsabilité, ne s’est pas annoncée au service
 des votations et élections(34).
+
 3 L’utilisation des armoiries publiques, y compris sur des supports électroniques, est interdite sauf pour les communications officielles. (46)
 
 Chapitre VII Organisation, aménagement du local de vote et matériel de vote
-
 Art. 32(9) Désignation des présidents et vice-présidents
 Lors de la session d’automne, le Conseil municipal, sur proposition du Conseil administratif ou du maire, désigne pour l’année à venir et selon les directives du service des votations et
 élections(34), les présidents et vice-présidents titulaires, ainsi que leurs suppléants, de chaque arrondissement électoral de la commune.
@@ -329,11 +333,11 @@ Présentation des bulletins électoraux
 4 Les bulletins électoraux doivent mentionner l'objet, la date de l'opération électorale, les indications relatives aux candidats, les dénominations de listes et leur numéro d'ordre ainsi que
 le nom de la commune en matière communale.(66)
 5 Pour les élections cantonales, les indications relatives aux candidats comprennent obligatoirement le nom, le prénom et la commune de domicile tels que figurant dans le rôle des
+
 électeurs.(66)
 6 Pour les élections communales, les indications relatives aux candidats comprennent obligatoirement le nom et le prénom tels que figurant dans le rôle des électeurs. (66)
 7 Pour les élections cantonales et communales sans dépouillement par lecture électronique, des indications facultatives relatives aux candidats sont possibles mais limitées à 80
 caractères au maximum.(66)
-
 Art. 51 Impression
 Bulletins de vote
 
@@ -351,9 +355,8 @@ Armoiries publiques
 
 Section 2 Expédition
 § 1 Expédition aux électeurs
-Art. 52(20) Votations fédérales
-Les électeurs reçoivent, au plus tôt 4 semaines avant le jour de la votation mais au plus tard 3 semaines avant cette date, les bulletins de vote, les textes soumis à la votation et les
-explications y relatives.
+Art. 52(72) Votations et élections fédérales
+Le droit fédéral fixe les conditions d'expédition du matériel de vote aux électeurs.
 Art. 53(20) Votations cantonales et communales
 1 Les électeurs reçoivent de l’Etat pour les votations cantonales et des communes pour les votations communales, au plus tôt 4 semaines avant le jour de la votation mais au plus tard
 3 semaines avant cette date :(53)
@@ -371,14 +374,14 @@ le point de vue du Conseil municipal et indique le résultat du vote en mentionn
 commentaire au bureau du Conseil municipal, dont il recueille les observations.(70)
 5 Les électeurs inscrits sur le rôle électoral des Suisses de l’étranger reçoivent de l’Etat pour les votations cantonales, au plus tôt 4 semaines avant le jour de la votation, les bulletins de
 vote, les textes soumis à la votation et les explications y relatives. (35)
-Art. 54(64) Elections
-1 Les électeurs reçoivent de l’Etat, respectivement de leur commune pour les élections communales, au plus tard 10 jours avant le jour des élections fédérales, cantonales et
-communales, les bulletins électoraux et une notice explicative. Pour le second tour des élections au système majoritaire, le délai est de 5 jours avant la date du second tour.
-2 Les liens d’intérêts décrits à l’article 24, alinéa 4, sont publiés à 2 reprises dans la Feuille d’avis officielle, la dernière fois au plus tard 2 semaines avant les élections. Pour le second
-tour des élections au système majoritaire, seuls les liens d’intérêts des nouveaux candidats, décrits à l’article 24, alinéa 4, sont publiés une fois dans la Feuille d’avis officielle, au plus
-tard 10 jours avant la date du second tour.
-3 Les électeurs inscrits sur le rôle électoral des Suisses de l’étranger reçoivent de l’Etat, au plus tôt 4 semaines avant les élections fédérales et cantonales, les bulletins électoraux et
-une notice explicative. Pour le second tour des élections au système majoritaire, ils les reçoivent le plus tôt possible.
+Art. 54(72) Elections cantonales et communales
+1 Les électeurs reçoivent de l’Etat, respectivement des communes pour les élections communales, au plus tard 10 jours avant le jour des élections cantonales et communales, les
+bulletins électoraux et une notice explicative. Pour le second tour des élections au système majoritaire, le délai est de 5 jours avant la date du second tour.
+2 Les liens d’intérêts décrits à l’article 24, alinéa 4, sont publiés à deux reprises dans la Feuille d’avis officielle, la dernière fois au plus tard 2 semaines avant les élections. Pour le
+second tour des élections au système majoritaire, seuls les liens d’intérêts des nouveaux candidats, décrits à l’article 24, alinéa 4, sont publiés une fois dans la Feuille d’avis officielle, au
+plus tard 10 jours avant la date du second tour.
+3 Les électeurs inscrits sur le rôle électoral des Suisses de l’étranger reçoivent de l’Etat, au plus tôt 4 semaines avant les élections cantonales, les bulletins électoraux et une notice
+explicative. Pour le second tour des élections au système majoritaire, ils les reçoivent le plus tôt possible.
 
 § 2 Expédition dans les locaux de vote
 Art. 55(21) Dans les locaux de vote
@@ -396,7 +399,8 @@ a) pour les votations :
 b) pour les élections avec bulletins des partis, associations ou groupements :
 1° d’un bulletin de parti éventuellement modifié par des inscriptions uniquement manuscrites,
 2° d’un bulletin officiel rempli à la main; (66)
-c) du bulletin officiel spécifique aux élections avec dépouillement par lecture électronique. (66)
+c) du bulletin officiel spécifique aux élections avec dépouillement par lecture électronique; (66)
+d) du bulletin électronique spécifique aux élections pour le vote électronique. (72)
 Art. 57(38) Manière d’exprimer sa volonté
 1 Lors d'une votation, l'électeur doit exprimer sa volonté exclusivement en cochant, sur le bulletin ou le bulletin électronique, la case « oui » ou la case « non » correspondant à chacune
 des questions posées.
@@ -416,22 +420,28 @@ Absence de liste
 4 Si aucune candidature n’est déposée lors de cette élection complémentaire, le Conseil d’Etat fixe les modalités d’élection ou de désignation. (66)
 Art. 59(46) Vote au local
 1 L’électeur se rend au local de vote de son arrondissement et apporte son matériel électoral.
-2 Pour voter, il décline au préalable son identité et, le cas échéant, en justifie.
-Art. 60(38) Vote électronique
-1 Lors de votations, l'électeur peut voter à distance par la voie électronique.
-2 Le matériel de vote envoyé à l'électeur contient les éléments nécessaires pour exercer le vote électronique.
 
-3 Pour exercer le vote électronique, l'électeur s'authentifie en ligne au moyen des éléments fournis, remplit le bulletin électronique et le valide en acquiesçant à l'acheminement des
+2 Pour voter, il décline au préalable son identité et, le cas échéant, en justifie.
+Art. 60(72) Vote électronique : principe
+1 L'électeur peut voter à distance par la voie électronique.
+2 Le matériel de vote envoyé à l'électeur contient les éléments nécessaires pour exercer le vote électronique.
+Art. 60A(72) Vote électronique : exercice
+1 Pour exercer le vote électronique, l'électeur s'authentifie en ligne au moyen des éléments fournis, remplit le bulletin électronique et le valide en acquiesçant à l'acheminement des
 données vers l'urne électronique.
-4 L'électeur ne peut voter par la voie électronique que si le matériel informatique qu'il utilise présente un niveau de sécurité suffisant.
-5 Pour être enregistré, le vote électronique doit être validé au plus tard le samedi précédant la clôture du scrutin à 12 heures.
-6 Le Conseil d'Etat édicte les prescriptions relatives à la mise en œuvre du vote électronique, notamment pour les aspects techniques, de contrôle et de sécurité. Il est autorisé à
-renoncer ou à suspendre l'exercice du vote électronique s'il considère que les conditions de sécurité ne sont pas garanties. Il fait fréquemment tester la sécurité du système de vote
-électronique. Il le fait en outre auditer au moins une fois tous les 3 ans. Les résultats de l'audit sont rendus publics.
-7 Les applications informatiques liées au vote électronique doivent être clairement séparées des autres applications.
-8 Le Conseil d'Etat prend les mesures nécessaires afin de rendre public le code source des applications permettant de faire fonctionner le vote électronique. Il fixe les conditions,
-l'étendue et les modalités pratiques de cette publicité.(69)
-9 Les membres de la commission électorale centrale ont accès en tout temps au code source mentionné à l'alinéa 8. (69)
+2 L'électeur ne peut voter par la voie électronique que si le matériel informatique qu'il utilise présente un niveau de sécurité suffisant.
+3 Pour être enregistré, le vote électronique doit être validé au plus tard le samedi précédant la clôture du scrutin à 12 h 00.
+Art. 60B(72) Vote électronique : code source
+1 Le Conseil d’Etat prend les mesures nécessaires afin de rendre public le code source des applications permettant de faire fonctionner le vote électronique. Il fixe les conditions,
+l’étendue et les modalités pratiques de cette publicité.
+2 Les membres de la commission électorale centrale ont accès en tout temps au code source mentionné à l’alinéa 1.
+Art. 60C(72) Vote électronique : sécurité
+1 Les applications informatiques liées au vote électronique doivent être clairement séparées des autres applications.
+2 Le Conseil d'Etat est autorisé à renoncer ou à suspendre l'exercice du vote électronique s'il considère que les conditions de sécurité ne sont pas garanties.
+3 Il fait fréquemment tester la sécurité du système de vote électronique et le fait en outre auditer au moins une fois tous les 3 ans. Les résultats de l'audit sont rendus publics.
+Art. 60D(72) Vote électronique : prescriptions de mise en œuvre
+1 Le Conseil d'Etat édicte les prescriptions relatives à la mise en œuvre du vote électronique, notamment pour les aspects techniques, de contrôle et de sécurité, ainsi que pour
+déterminer le cercle des électeurs qui pourront voter par voie électronique.
+2 Le Conseil d'Etat peut conclure des conventions avec des collectivités publiques afin de leur mettre à disposition le système de vote électronique développé par le canton de Genève.
 Art. 61(38) Vote par correspondance : principe
 1 L'électeur peut voter par correspondance.
 2 Le vote par correspondance est ouvert dès réception par l'électeur de son matériel électoral.
@@ -442,7 +452,7 @@ correspondance.(46)
 fixe alors le délai de réception du matériel nécessaire en vue de l’impression. Le montant de la rémunération fixé par voie réglementaire est facturé à la commune. (46)
 3 Pour exercer le vote par correspondance, l'électeur doit renvoyer au service des votations et élections le bulletin de vote inséré dans l'enveloppe de vote fermée, d'une part, et la
 carte de vote dûment remplie et signée, d'autre part.(46)
-4 Pour être enregistré, le vote, dûment authentifié, doit parvenir au service des votations et élections au plus tard le samedi précédant la clôture du scrutin à 12 heures. (46)
+4 Pour être enregistré, le vote, dûment authentifié, doit parvenir au service des votations et élections au plus tard le samedi précédant la clôture du scrutin à 12 h 00. (72)
 Art. 63 Vote par procuration
 Le vote par procuration est interdit.
 Art. 64(38) Nullité des bulletins
@@ -488,6 +498,7 @@ Art. 66(46) Dépouillement dans les locaux de vote
 Art. 67(46) Dépouillement anticipé des votations
 1 Lors des votations, le dépouillement des votes par correspondance et électroniques peut se faire de manière anticipée le dimanche du scrutin, sous le contrôle de la commission
 électorale centrale.
+
 2 Toutes mesures utiles doivent être prises pour garantir le secret du dépouillement anticipé des votes jusqu'à la clôture du scrutin.
 3 Le Conseil d’Etat fixe par voie réglementaire la procédure et l’organisation du dépouillement.
 Art. 68(46) Dépouillement centralisé des élections
@@ -499,7 +510,6 @@ Le Conseil d’Etat détermine par voie réglementaire les conditions et les mon
 préparation des opérations électorales et au dépouillement.
 Art. 70(9)
 Art. 71 Procès-verbal
-
 1 Un procès-verbal des opérations électorales est établi en double exemplaire.
 2 Il est signé par le président et le vice-président et il est transmis immédiatement à l’autorité compétente avec le procès-verbal des réclamations. (9)
 Art. 72(25) Consultation du procès-verbal
@@ -565,6 +575,7 @@ b) le cas échéant :
 2 Cette destruction fait l’objet d’un procès-verbal.
 
 Chapitre XIV Frais électoraux
+
 Art. 80(9) Frais relatifs aux locaux de vote
 1 Les frais d’aménagement des locaux et l’entretien du matériel de vote sont à la charge des communes.
 2 La fourniture des urnes et des isoloirs est assurée par le service des votations et élections; le paiement en incombe à l’Etat et aux communes par moitié chacun.
@@ -578,7 +589,6 @@ Elections
 4 Pour toutes les autres élections, les frais d’impression des bulletins sont à la charge des partis politiques, autres associations ou groupements. (46)
 Art. 82(9) Participation aux frais électoraux
 1 L’Etat participe pour un montant variant selon l’importance du scrutin, mais ne pouvant pas dépasser un maximum de 10 000 F par liste, aux frais électoraux des partis politiques,
-
 autres associations ou groupements prenant part à une élection, à l’exception de l’élection du Conseil national et des élections avec dépouillement par lecture électronique.(66)
 2 Cette participation est versée si :
 a) dans un scrutin proportionnel la liste obtient 5% au minimum des suffrages;
@@ -648,6 +658,7 @@ Art. 86A(53) Nombre de signatures
 en application de l’article 5.
 2 Fait foi à cet égard le nombre en vigueur lors de l’approbation préalable des formulaires de signatures au sens de l’article 86, alinéa 1, lettre c. L’autorité compétente communique ce
 nombre au comité d’initiative ou au comité référendaire.
+
 Art. 87 Formules
 1 Les formules destinées à recevoir les signatures doivent :
 a) être établies sous forme de listes ou de cartes pouvant contenir un minimum de 5 signatures;
@@ -663,7 +674,6 @@ c) permettre à chaque signataire d’inscrire :
 2 Les mentions stipulées à l’alinéa 1, lettre c, doivent être apposées personnellement et à la main par l’intéressé. (46)
 3 L’alinéa 2 ne s’applique pas à la personne incapable de le faire par elle-même pour cause d’infirmité. (46)
 Art. 88 Mise à disposition des listes
-
 Les auteurs de l’initiative ou du référendum peuvent remettre des listes de signatures au service des votations et élections (40) et aux mairies pour être tenues à la disposition des
 électeurs.
 Art. 89(53) Dépôt des listes
@@ -671,7 +681,7 @@ Art. 89(53) Dépôt des listes
 des votations et élections, avant la fermeture des bureaux dans le délai fixé par la constitution de la République et canton de Genève, du 14 octobre 2012.
 2 Pour une initiative populaire cantonale, le délai court dès la publication du lancement dans la Feuille d’avis officielle.
 3 Pour un référendum cantonal, le délai court dès la publication de l’acte dans la Feuille d’avis officielle.
-4 Pour une initiative populaire communale, le délai court dès l’approbation donnée conformément à l’article 86, alinéa 1, lettre c.
+4 Pour une initiative populaire communale, le délai court dès la publication du lancement dans la Feuille d’avis officielle. (72)
 5 Pour un référendum communal, le délai court dès l’affichage de la délibération dans la commune, selon l’article 28 de la loi sur l’administration des communes, du 13 avril 1984.
 6 Si le délai expire un samedi, un dimanche ou un jour férié, l’échéance est reportée au prochain jour ouvrable.
 Art. 90 Nullité
@@ -731,6 +741,7 @@ Art. 96(53) Majorité relative
 La majorité relative est le nombre entier immédiatement supérieur à celui des suffrages obtenus par chacun des autres candidats à la même élection.
 Art. 97(9)
 Art. 98(53)
+
 Art. 99(64) Egalité des suffrages
 En cas d’égalité des suffrages, il est procédé à un tirage au sort public par les soins de la chancellerie d’Etat.
 Art. 100 (64) Second tour
@@ -739,10 +750,9 @@ permet pas l’organisation du scrutin dans le délai précité, le second tour 
 2 Dans ce second tour, seuls peuvent déposer une liste les partis politiques, autres associations ou groupements qui ont participé au premier tour. (65)
 Art. 100A(53) Vacance en cours de mandat
 1 En cas de vacance en cours de mandat, le nouveau magistrat est élu jusqu’à la fin de la période administrative concernée. Le Conseil d’Etat fixe la date d’entrée en fonction.
-2 Une élection complémentaire n’est toutefois pas organisée si une seule vacance se produit dans les 6 mois avant la fin de la période administrative. L’article 119 est réservé.
+2 Une élection complémentaire n'est pas organisée si la vacance se produit dans les 6 mois qui précèdent la date de l'élection générale. L'article 119 est réservé. (72)
 
 Section 2 Types d’élections majoritaires
-
 § 1 Conseil des Etats
 Art. 101 (53) Conseil des Etats
 L’élection des conseillers aux Etats a lieu conformément aux articles 52 et 55 de la constitution de la République et canton de Genève, du 14 octobre 2012, le même jour que l’élection
@@ -807,6 +817,7 @@ titulaires les sièges vacants.(36)
 2 Toutefois, si une juridiction est nouvellement créée, il est procédé à une élection par l’ensemble des électeurs cantonaux réunis en Conseil général, comme pour l’élection
 générale. (54)
 3 L’alinéa 2 n’est pas applicable aux juges assesseurs ou suppléants. (30)
+
 4 Les postes qui deviennent vacants moins de 3 mois avant l’expiration du mandat ne sont pas repourvus avant l’élection générale. (30)
 Art. 119A(43) Candidatures pour une demi-charge
 1 Les candidats qui se présentent en vue d’exercer une fonction à demi-charge sont traités de la même manière que ceux qui se présentent en vue d’exercer cette fonction à pleine
@@ -819,7 +830,6 @@ Dispositions générales et élection par le Grand Conseil (17)
 Art. 120 (17) Généralité
 1 L’élection des juges prud’hommes a lieu conformément à l’article 123 de la constitution de la République et canton de Genève, du 14 octobre 2012, au cours de la période allant du
 1 er juillet au 31 décembre. (53)
-
 2 Le titre I de la présente loi s’applique à l’élection des juges prud’hommes, sous réserve des articles 121 à 140.
 Art. 121 (17) Eligibilité
 1 Sont éligibles les employeurs et salariés de nationalité suisse, âgés de 18 ans révolus, ayant exercé pendant 1 an au moins leur activité professionnelle dans le canton, ainsi que les
@@ -885,6 +895,7 @@ inscrits au registre du commerce, ainsi que celles qui emploient du personnel de
 l’alinéa 1.
 Art. 132 (17) Rôle des électeurs
 1 L’office cantonal de la population et des migrations (61) tient à jour un rôle des électeurs pour chaque groupe professionnel.
+
 2 Les électeurs peuvent adresser leurs réclamations concernant leur appartenance à un groupe à l’office cantonal de la population et des migrations (61).
 3 L’office cantonal de la population et des migrations (61) peut faire appel aux organisations professionnelles pour examiner les réclamations concernant l’appartenance des électeurs
 aux divers groupes professionnels.
@@ -897,7 +908,6 @@ Art. 134 (17) Expédition
 L’Etat fait parvenir à chaque électeur, 10 jours avant le jour officiel du scrutin :
 a) un bulletin officiel, imprimé par le service des votations et élections (34);
 b) les bulletins des organisations professionnelles, imprimés par celles-ci;
-
 c) une carte de vote mentionnant le groupe professionnel de l’électeur;
 d) une enveloppe de vote;
 e) la propagande des organisations professionnelles imprimée selon les instructions du service des votations et élections (34).
@@ -963,6 +973,7 @@ Groupe de listes
 2 Un groupe de listes apparentées est considéré à l’égard des autres listes, pour le calcul de la répartition proportionnelle des sièges, comme une seule liste.
 Art. 152 Suffrages
 L’électeur dispose d’autant de suffrages qu’il y a de sièges à pourvoir.
+
 Art. 153 Suffrages nominatifs et de liste
 Les suffrages donnés aux candidats reviennent individuellement à ces candidats (suffrages nominatifs), ainsi qu’à la liste déposée officiellement sur laquelle ils figurent (suffrages de
 liste).
@@ -974,7 +985,6 @@ En cas de divergence entre la dénomination de liste et le numéro d’ordre, la
 Art. 156 Validité des suffrages exprimés
 Si un bulletin ne porte ni le titre ni le numéro d’ordre d’une des listes officiellement déposées, seuls sont valables les suffrages exprimés.
 Art. 157 (9)
-
 Art. 158 Quorum
 Pour être admises à la répartition, les listes doivent avoir obtenu 7% au moins du total des suffrages valablement exprimés.
 Art. 159 Nombre électoral
@@ -1006,6 +1016,7 @@ Election complémentaire
 lieu.(66)
 4 Lorsque plusieurs sièges sont vacants, les dispositions réglant l’élection selon le système de la représentation proportionnelle sont applicables; si un seul siège est vacant, l’élection
 a lieu selon le système majoritaire.(66)
+5 Une élection complémentaire n'est toutefois pas organisée dans les 6 mois qui précèdent la date de l'élection générale. (72)
 Art. 165 Ordre de remplacement
 En cas de vacance, le candidat qui a obtenu le plus de suffrages après le dernier élu de la liste où la vacance s’est produite est élu en remplacement.
 Art. 166 (46) Liste épuisée en cours de législature
@@ -1038,6 +1049,7 @@ conseiller administratif ou de maire.
 Art. 173 (53)
 Art. 174 (9)
 Art. 175 (9) Incompatibilité pour cause de parenté
+
 Ne peuvent être élus simultanément dans un même Conseil municipal, plus de 2 personnes unies entre elles par des liens de parenté en ligne directe ascendante ou descendante, ni
 plus de 2 frères et soeurs.
 Art. 176 Détermination du candidat élu en cas d’incompatibilité
@@ -1115,11 +1127,10 @@ Art. 188 Dérogation
 1 En matière cantonale ou communale, le Conseil d’Etat peut, en accord avec les communes intéressées, déroger de manière limitée et à titre exceptionnel aux dispositions de la
 présente loi fixant les méthodes d’exercice des droits politiques et de dépouillement, afin de procéder à des tests en vue d’adapter l’exercice de ces droits aux possibilités offertes par la
 technique.
-2 En application de la présente disposition, le Conseil d’Etat peut décider par arrêté de recourir ponctuellement au vote électronique pour des élections. L’article 60 est applicable par
-analogie.(46)
-3 Les opérations électorales conduites en application de la présente disposition sont soumises au contrôle de la commission électorale centrale, en application des articles 75A à
-75C.(46)
+2 Les opérations électorales conduites en application de la présente disposition sont soumises au contrôle de la commission électorale centrale, en application des articles 75A à
+75C.(72)
 Art. 189 Règlement
+
 Le Conseil d’Etat est chargé d’édicter les dispositions d’exécution de la présente loi.
 Art. 189A(38) Evaluation
 1 Les effets de l'introduction du vote électronique sont évalués, dès l'écoulement de 3 ans à partir de l'entrée en vigueur de la loi, par une instance extérieure désignée par le Conseil
@@ -1129,10 +1140,9 @@ Art. 190 Clause abrogatoire
 La loi sur les votations et élections, du 23 juin 1961, est abrogée.
 Art. 191 Entrée en vigueur
 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
-Art. 192 (38) Vote électronique lors de votations fédérales
-
-Jusqu'à l'adoption du vote électronique au niveau fédéral en tant que mode ordinaire de vote, l'utilisation et la mise en œuvre du vote électronique lors de votations fédérales doivent
-respecter les conditions posées par la législation fédérale sur les droits politiques.
+Art. 192 (72) Vote électronique lors de votations et d'élections fédérales
+Jusqu'à l'adoption du vote électronique au niveau fédéral en tant que mode ordinaire de vote, l'utilisation et la mise en œuvre du vote électronique lors de votations et d'élections
+fédérales doivent respecter les conditions posées par la législation fédérale sur les droits politiques.
 Art. 193 (57) Dispositions transitoires
 Modification du 4 octobre 2013
 
@@ -1148,6 +1158,11 @@ reproduit, par tout électeur qui justifie d'un intérêt scientifique et pureme
 test.(69)
 5 A l'échéance d'un délai de 3 ans à compter de l'entrée en vigueur de la loi 11701 du 29 janvier 2016, le Conseil d'Etat présente un rapport au Grand Conseil sur la mise en œuvre de
 l'article 60, alinéa 8 (publicité du code source).(69)
+Modifications du 4 novembre 2016
+
+6 Dès l’entrée en vigueur de la loi 11841 du 4 novembre 2016, l’article 60, alinéa 8, mentionné aux alinéas 3 à 5 de la présente disposition, est remplacé par l’article 60B, alinéa 1.
+
+(72)
 
 RSG
 
@@ -1335,6 +1350,9 @@ a. : 60/10
 70. n. : (d. : 53/2-3 >> 53/3-4) 53/2
 71. n. : (d. : 85A/3-4 >> 85A/4-5) 85A/3;
 n.t. : 85A/1, 85A/2
+72. n. : 14, 56/d, 60A, 60B, 60C, 60D, 164/5, 193/6;
+n.t. : 3°cons., 4°cons., 4/2, 4/3, 13/2, 17/2, 24/4 phr. 1, 24/5 phr. 1, 52, 54, 60, 62/4, 89/4, 100A/2, 192;
+a. :188/2 (d. : 188/3 >> 188/2)
 
 13.03.2014 01.06.2014
 11.04.2014 14.06.2014
@@ -1349,3 +1367,4 @@ n.t. : 85A/1, 85A/2
 
 29.01.2016 30.03.2016
 01.09.2016 05.11.2016
+04.11.2016 14.01.2017
