@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/174699/fr"
+version: "2017-01-14"
+source: "https://www.lexfind.ch/tolv/174700/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31350"
 format: "pdf"
 ---
@@ -388,10 +388,11 @@ Art. 44 Mémorialiste
 délai, les interventions peuvent être publiées en ligne sur le site Internet du Grand Conseil.(93)
 4 Il est tenu de reproduire exactement au Mémorial les idées émises dans les discours; il ne doit ni les modifier ni les interpréter, même sur demande de l’intéressé.
 Art. 45(93) Diffusion et archives
-1 Les séances du Grand Conseil sont retransmises en direct sur le site Internet du Grand Conseil.
-2 Les séances enregistrées peuvent être rendues accessibles au public sur le site Internet du Grand Conseil.
-3 Dans tous les cas, le Grand Conseil reste propriétaire du son et des images et du droit qui leur est associé. Les demandes d’autorisation d’utilisation des images doivent être
-adressées au bureau du Grand Conseil qui peut déléguer la compétence de décision au président du Grand Conseil ou au sautier.
+1 Les séances du Grand Conseil sont retransmises en direct sur le site Internet du Grand Conseil, ainsi qu’à la télévision sur un canal hertzien gratuit. (120)
+2 Il sera provisionné la somme du coût négocié nécessaire. (120)
+3 Les séances enregistrées peuvent être rendues accessibles au public sur le site Internet du Grand Conseil. (120)
+4 Dans tous les cas, le Grand Conseil reste propriétaire du son et des images et du droit qui leur est associé. Les demandes d’autorisation d’utilisation des images doivent être
+adressées au bureau du Grand Conseil qui peut déléguer la compétence de décision au président du Grand Conseil ou au sautier.(120)
 
 Chapitre XIA(26) Information des députés et du public
 Art. 45A(26) Documentation des députés
@@ -434,9 +435,9 @@ a) le rapporteur de la commission de grâce;
 b) (83)
 Art. 50 Déplacements
 Les frais de déplacements autorisés par le président sont à la charge de l’Etat.
+
 Art. 51 Bureau
 Les membres du bureau reçoivent, en outre, une indemnité annuelle.
-
 Art. 52 Contre-appel
 Le député qui ne répond pas à l’un des contre-appels ne touche pas son indemnité de séance.
 
@@ -458,7 +459,7 @@ Art. 57 Attitude
 4 Le président peut inviter les personnes placées aux tribunes à se lever.
 Art. 58(38) Maintien de l’ordre
 1 En cas de nécessité, le président prend toutes les mesures destinées à prévenir le désordre, soit aux tribunes, soit aux abords de la salle des séances.
-2 Il peut faire appel à la police cantonale (120), qui est alors placée sous ses ordres.
+2 Il peut faire appel à la police cantonale (121), qui est alors placée sous ses ordres.
 Art. 59 Exclusion des tribunes
 Le président peut exclure des tribunes toute personne qui ne se conforme pas à ses instructions.
 Art. 60 Troubles dans les tribunes
@@ -590,8 +591,8 @@ Section 1 Amendements
 Art. 80 Définition
 1 L’amendement est une proposition de modification d’un texte en délibération.
 2 Le sous-amendement est une proposition de modification d’un amendement.
-Art. 81 Forme de la proposition
 
+Art. 81 Forme de la proposition
 1 L’amendement ou le sous-amendement doit être présenté par écrit et signé par son auteur, ou figurer dans un rapport. (47)
 2 Il doit être présenté et remis au président avant le vote.
 Art. 82 Ordre de vote
@@ -672,8 +673,8 @@ a) initiatives;
 b) projets de lois;
 c) propositions de motions;
 d) propositions de résolutions;
-e) pétitions;
 
+e) pétitions;
 f) rapports divers;
 g) postulats.(105)
 10. Rapport de la commission de grâce
@@ -2029,7 +2030,8 @@ n.t. : 145 (note)
 117. n.t. : 26/2 phr. 1; a. : 26/2b
 118. n.t. : 3 phr. 1
 119. n.t. : 97/6
-120. n.t. : rectification selon 7C/1, B 2 05 (58/2)
+120. n. : (d. : 45/2-3 >> 45/3-4) 45/2; n.t. : 45/1
+121. n.t. : rectification selon 7C/1, B 2 05 (58/2)
 
 14.06.2007 28.08.2007
 
@@ -2088,4 +2090,5 @@ n.t. : 145 (note)
 22.04.2016 01.01.2017
 02.06.2016 27.08.2016
 03.06.2016 27.08.2016
+03.11.2016 14.01.2017
 20.11.2016 20.11.2016
