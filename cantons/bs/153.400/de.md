@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "153.400"
 title: "Verordnung betreffend die Abteilung Gleichstellung von Frauen und Männern und die Gleichstellungskommission Basel-Stadt"
 lang: "de"
-version: "2012-10-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/153.400/versions/3982/show_as_json"
+version: "2017-01-15"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/153.400/versions/4001/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2978"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung betreffend die Abteilung Gleichstellung von Frauen und Männern und die Gleichstellungskommission Basel-Stadt
 
-Vom 25. September 2012 (Stand 1. Oktober 2012)
+Vom 25. September 2012 (Stand 15. Januar 2017)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -71,7 +71,7 @@ beschliesst:
 
 ###### § 6 Aufgaben
 
-<sup>1</sup> Die Gleichstellungskommission steht der Abteilung Gleichstellung von Frauen und Männern bei deren Aufgabenerfüllung mit ihrem Fachwissen zur Seite.
+<sup>1</sup> Die Gleichstellungskommission steht der Abteilung Gleichstellung von Frauen und Männern bei deren Aufgabenerfüllung mit ihrem Fachwissen unterstützend zur Seite. \*
 
 <sup>2</sup> Sie greift gleichstellungsrelevante Anliegen auf.
 
@@ -79,17 +79,17 @@ beschliesst:
 
 <sup>4</sup> Sie leistet Öffentlichkeitsarbeit zur Sensibilisierung in Gleichstellungsfragen.
 
-<sup>5</sup> Die Gleichstellungskommission kann Publikationen erstellen, Informationsveranstaltungen durchführen und Expertisen in Auftrag geben. Sie koordiniert sich dabei mit der Abteilung Gleichstellung von Frauen und Männern.
+<sup>5</sup> Die Gleichstellungskommission kann Publikationen erstellen, Informationsveranstaltungen durchführen und Expertisen in Auftrag geben. \*
 
 ###### § 7 Organisation
 
-<sup>1</sup> Die Gleichstellungskommission konstituiert sich selbst.
+<sup>1</sup> Die Gleichstellungskommission konstituiert sich mit Ausnahme des Präsidiums und des Vize-Präsidiums selbst. \*
 
-###### § 8 Wahl und Kooptation
+###### § 8 Zusammensetzung und Wahl \*
 
-<sup>1</sup> Der Regierungsrat wählt die 18 Mitglieder der Gleichstellungskommission sowie 9 Ersatzmitglieder, aus denen sich die Gleichstellungskommission im Falle des vorzeitigen Ausscheidens eines Mitgliedes durch Kooptation selbständig ergänzt. Bei der Zusammensetzung wird darauf geachtet, dass sich die Mitglieder hinsichtlich beruflicher Fachausrichtung ergänzen und über Sachkompetenz in Gleichstellungsfragen verfügen. Die jeweiligen Ergänzungen der Gleichstellungskommission durch Kooptation werden dem Regierungsrat zur Kenntnis gebracht.
+<sup>1</sup> Der Regierungsrat wählt die 9 Mitglieder sowie das Präsidium und das Vize-Präsidium der Gleichstellungskommission für eine Amtsdauer von vier Jahren. Bei der Zusammensetzung wird darauf geachtet, dass sich die Mitglieder hinsichtlich beruflicher Fachausrichtung ergänzen und über Sachkompetenz in Gleichstellungsfragen verfügen. \*
 
-<sup>2</sup> Vor jeder neuen Amtsperiode werden die Sitze der Gleichstellungskommission öffentlich ausgeschrieben.
+<sup>2</sup> Vor einer neuen Amtsperiode können die Sitze der Gleichstellungskommission öffentlich ausgeschrieben werden. Das zuständige Departement unterbreitet dem Regierungsrat Wahlvorschläge. \*
 
 ###### § 9 Administrative Angliederung
 
@@ -99,7 +99,7 @@ beschliesst:
 
 ###### § 10 Zusammenarbeit mit der Abteilung Gleichstellung von Frauen und Männern
 
-<sup>1</sup> Gleichstellungskommission und Abteilung Gleichstellung von Frauen und Männern unterstützen einander gegenseitig bei der Erfüllung ihrer Aufgabe.
+<sup>1</sup> Die Gleichstellungskommission koordiniert sich bei der Erfüllung ihrer Aufgaben mit der Abteilung Gleichstellung von Frauen und Männern. \*
 
 <sup>2</sup> Die Leitung der Abteilung Gleichstellung von Frauen und Männern nimmt mit beratender Stimme an den Sitzungen der Gleichstellungskommission teil.
 
@@ -114,11 +114,25 @@ KB 29.09.2012
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 25.09.2012 | 01.10.2012 | Erlass | Erstfassung | KB 29.09.2012 |
+| 10.01.2017 | 15.01.2017 | § 6 Abs. 1 | geändert | KB 14.01.2017 |
+| 10.01.2017 | 15.01.2017 | § 6 Abs. 5 | geändert | KB 14.01.2017 |
+| 10.01.2017 | 15.01.2017 | § 7 Abs. 1 | geändert | KB 14.01.2017 |
+| 10.01.2017 | 15.01.2017 | § 8 | Titel geändert | KB 14.01.2017 |
+| 10.01.2017 | 15.01.2017 | § 8 Abs. 1 | geändert | KB 14.01.2017 |
+| 10.01.2017 | 15.01.2017 | § 8 Abs. 2 | geändert | KB 14.01.2017 |
+| 10.01.2017 | 15.01.2017 | § 10 Abs. 1 | geändert | KB 14.01.2017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 25.09.2012 | 01.10.2012 | Erstfassung | KB 29.09.2012 |
+| § 6 Abs. 1 | 10.01.2017 | 15.01.2017 | geändert | KB 14.01.2017 |
+| § 6 Abs. 5 | 10.01.2017 | 15.01.2017 | geändert | KB 14.01.2017 |
+| § 7 Abs. 1 | 10.01.2017 | 15.01.2017 | geändert | KB 14.01.2017 |
+| § 8 | 10.01.2017 | 15.01.2017 | Titel geändert | KB 14.01.2017 |
+| § 8 Abs. 1 | 10.01.2017 | 15.01.2017 | geändert | KB 14.01.2017 |
+| § 8 Abs. 2 | 10.01.2017 | 15.01.2017 | geändert | KB 14.01.2017 |
+| § 10 Abs. 1 | 10.01.2017 | 15.01.2017 | geändert | KB 14.01.2017 |
 
 [^1]: SG 140.100.
