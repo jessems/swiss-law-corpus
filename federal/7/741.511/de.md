@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997"
 title: "Verordnung vom 19. Juni 1995 über die Typengenehmigung von Strassenfahrzeugen (TGV)"
 short: "TGV"
 lang: "de"
-version: "2015-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20150601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20150601-de-pdf-a.pdf"
+version: "2017-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20170115/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20170115-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Strassenfahrzeugen
 741.511
 
 (TGV)
-vom 19. Juni 1995 (Stand am 1. Juni 2015)
+vom 19. Juni 1995 (Stand am 15. Januar 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 12, 103, 104d Absatz 5 und 106 des
@@ -1125,6 +1125,7 @@ Anhang 185
 
 Der Typengenehmigung unterstehende Gegenstände
 Es unterstehen folgende serienmässig hergestellte Gegenstände der Typengenehmigung:
+
 1
 
 Fahrzeuge und Fahrgestelle
@@ -1151,7 +1152,8 @@ bis 10 km/h.
 
 2
 
-Fahrzeugsysteme, Fahrzeugteile, Ausrüstungsgegenstände und Schutzvorrichtungen für Fahrzeugbenützer (Art. 4 Abs. 7)
+Fahrzeugsysteme, Fahrzeugteile, Ausrüstungsgegenstände und
+Schutzvorrichtungen für Fahrzeugbenützer (Art. 4 Abs. 7)
 Der Gesuchsteller oder die Gesuchstellerin kann für den internationalen
 Gebrauch jederzeit eine ECE-Typengenehmigung für Gegenstände beantragen, wenn der Gegenstand nach einer ECE-Regelung geprüft wurde und die
 Schweiz das entsprechende Reglement ratifiziert hat.
@@ -1167,14 +1169,15 @@ Schweiz das entsprechende Reglement ratifiziert hat.
 
 Lichter und Zubehör:
 – obligatorische und fakultative Beleuchtungs- und optische Warnvorrichtungen;
+– automatische Licht-Einschaltgeräte und Licht-Umschaltgeräte;
 Bereinigt gemäss Ziff. II Abs. 1 der V vom 2. Sept. 1998 (AS 1998 2501), Ziff. II Abs. 2
 der V vom 6. Sept. 2000 (AS 2000 2291), Ziff. I der V vom 3. Juli 2002 (AS 2002 3309),
 Ziff. II der V vom 21. Aug. 2002 (AS 2002 3310), Art. 29 Abs. 2 Ziff. 5 der V vom
 29. Nov. 2002 über die Beförderung gefährlicher Güter auf der Strasse (AS 2002 4212),
 Ziff. I der V vom 29. März 2006 (AS 2006 1681), Ziff. II Abs. 1 der V vom
 29. Nov. 2006 (AS 2007 95), vom 14. Okt. 2009 (AS 2009 5805), Ziff. I der V vom
-29. Nov. 2013 (AS 2013 4703) und Ziff. I und II der V vom 15. April 2015, in Kraft seit
-1. Juni 2015 (AS 2015 1335).
+29. Nov. 2013 (AS 2013 4703), Ziff. I und II der V vom 15. April 2015 (AS 2015 1335)
+und Ziff. I der V vom 16. Nov. 2016, in Kraft seit 15. Jan. 2017 (AS 2016 5213).
 SR 510.710
 SR 741.41
 
@@ -1182,11 +1185,9 @@ Typengenehmigung von Strassenfahrzeugen. V
 
 –
 –
-–
 
 741.511
 
-automatische Licht-Einschaltgeräte und Licht-Umschaltgeräte;
 Vorrichtungen für den Blendschutz und zur Änderung der Lichtwirkung;
 vorgeschriebene Rückstrahler.
 
@@ -1203,10 +1204,12 @@ Zolls nach Artikel 110 Absatz 3 Buchstabe a VTS;
 – Lichter und Rückstrahler für Elektro-Stehroller und Leicht-Motorfahrräder; für Richtungsblinker gilt Ziffer 2.2.
 2.2
 
-Signalvorrichtungen
+Signalvorrichtungen:
 – Pannensignal (Warndreieck);
 – Richtungsblinker;
 – obligatorische und fakultative akustische Warnvorrichtungen.
+Ausgenommen sind:
+– Richtungsblinker von Fahrrädern.
 
 2.3
 
@@ -1225,7 +1228,6 @@ für den Fahrzeugbetrieb;
 – Gleitschutzvorrichtungen, die als Schneeketten anerkannt sind;
 – Kinderrückhaltevorrichtungen nach Artikel 3a Absatz 4 der Verkehrsregelnverordnung vom 13. November 196288;
 – obligatorische Geschwindigkeitsbegrenzer;
-– Schutzhelme für Motorrad- und Motorfahrradfahrer;
 
 88
 
@@ -1239,7 +1241,9 @@ Strassenverkehr
 
 –
 –
+–
 
+Schutzhelme für Motorrad- und Motorfahrradfahrer;
 Sicherheitsgurten von Motorwagen;
 Sicherheitskabinen, Sicherheitsrahmen und Sicherheitsbügel (Umsturzvorrichtungen) an landwirtschaftlichen Motorfahrzeugen;
 Verankerungen für Sicherheitsgurten;
@@ -1393,9 +1397,10 @@ Solar- und Hybridfahrzeugen usw.
 
 22
 
+741.511
+
 Typengenehmigung von Strassenfahrzeugen. V
 
-741.511
 Anhang 391
 (Art. 32)
 
@@ -1432,8 +1437,7 @@ Zusatzkarte, Ergänzungen, Nachträge und Korrekturen
 
 3
 
-Zusatzgebühren für die Typengenehmigung von Fahrzeugen
-und Fahrgestellen
+Zusatzgebühren für die Typengenehmigung von Fahrzeugen und Fahrgestellen
 Die Zusatzgebühr beträgt je immatrikuliertes Fahrzeug:
 
 3.1
@@ -1452,13 +1456,11 @@ Anhänger, Motorräder und übrige Motorfahrzeuge
 
 Motorfahrräder sowie Fahrzeuge, die den Motorfahrrädern
 gleichgestellt sind
-Als Zahlungsnachweis für die Zusatzgebühr für Motorfahrzeuge
-und Anhänger dient eine Kontrollmarke, die der Inhaber oder die
-Inhaberin der Typengenehmigung (nach Anhang 1 Ziff. 1.1) auf
-den Prüfberichten für Fahrzeuge aufkleben muss. Prüfberichte
-ohne Kontrollmarken werden zurückgewiesen. Für freiwillig
-erstellte Typengenehmigungen muss auf dem Prüfbericht keine
-Kontrollmarke aufgeklebt werden.
+Als Zahlungsnachweis für die Zusatzgebühr für Motorfahrzeuge und Anhänger dient eine Kontrollmarke, die der
+Inhaber oder die Inhaberin der Typengenehmigung (nach
+Anhang 1 Ziff. 1.1) auf den Prüfberichten für Fahrzeuge
+aufkleben muss. Prüfberichte ohne Kontrollmarken werden
+zurückgewiesen. Für freiwillig erstellte Typengenehmigungen muss auf dem Prüfbericht keine Kontrollmarke aufgeklebt werden.
 Die Zusatzgebühr für Motorfahrräder sowie für Fahrzeuge,
 die den Motorfahrrädern gleichgestellt sind, wird von der
 Genehmigungsstelle beim Inhaber oder bei der Inhaberin der
@@ -1484,16 +1486,16 @@ SR 741.51
 
 4
 
-Strassenverkehr
-
 Gebühren für die Genehmigungen von Fahrzeugteilen
 Fahrzeugsystemen, Ausrüstungsgegenständen und
 Schutzvorrichtungen
 Die Gebühr beträgt für:
 
-Franken
-
 4.1
+
+Strassenverkehr
+
+Franken
 
 Typengenehmigungen mit nationaler Gültigkeit
 
@@ -1507,22 +1509,21 @@ Typengenehmigungen mit internationaler Gültigkeit
 
 4.3
 
-Erstellen eines Datensatzes von Austauschschalldämpfern und
--katalysatoren mit einer Konformitätsbewertung oder
--beglaubigung beziehungsweise mit einer der schweizerischen
-Gesetzgebung gleichwertigen Genehmigung zum Aufnehmen auf
-die Typengenehmigung,
+Erstellen eines Datensatzes von Austauschschalldämpfern
+und -katalysatoren mit einer Konformitätsbewertung oder
+-beglaubigung beziehungsweise mit einer der schweizerischen Gesetzgebung gleichwertigen Genehmigung zum
+Aufnehmen auf die Typengenehmigung,
 pro bearbeitete Typengenehmigung
 
 5
 
-50.–
+50. —
 
 Gebühren nach Zeitaufwand
-Die Gebühr für die administrative Prüfung der Unterlagen und
-Dokumente beträgt je aufgewendete Arbeitsstunde Fr. 70.– bis
-120.–. Sie richtet sich nach dem Umfang und der Schwierigkeit
-und gilt für Aufwendungen, die nicht dem üblichen Prüfungsumfang entsprechen.
+Die Gebühr für die administrative Prüfung der Unterlagen
+und Dokumente beträgt je aufgewendete Arbeitsstunde Fr.
+70.– bis 120.–. Sie richtet sich nach dem Umfang und der
+Schwierigkeit und gilt für Aufwendungen, die nicht dem üblichen Prüfungsumfang entsprechen.
 
 6
 
@@ -1530,13 +1531,9 @@ Gebühren für die Konformitätsüberprüfung
 Die Gebühr beträgt für:
 
 6.1
-
-Franken
-
 6.2
 
-Konformitätsüberprüfungen von bis zu 4 Stunden Zeitaufwand,
-pauschal
+Konformitätsüberprüfungen von bis zu 4 Stunden Zeitaufwand, pauschal
 jede weitere angebrochene Arbeitsstunde
 
 7
@@ -1554,47 +1551,47 @@ Die Gebühr beträgt für:
 
 8.2
 
-Abgabe von Emissions- und Treibstoffverbrauchsdaten auf Liste oder EDV-Trägern
+Abgabe von Emissions- und Treibstoffverbrauchsdaten auf
+Liste oder EDV-Trägern
+Pro Liste oder Träger je nach Datenumfang
 
 8.3
 
 24
 
-500.–
-100.–
+Typengenehmigungsdaten CD-ROM
+Grundgebühr für das Vorbereiten einer kundenspezifischen
+Datenbank
 
 Franken
 
-Pro Liste oder Träger je nach Datenumfang
+500. —
+100. —
 
-20.— bis 100.—
+Franken
 
-Typengenehmigungsdaten CD-ROM
-Grundgebühr für das Vorbereiten einer kundenspezifischen Datenbank
-
+20.— bis
+100.—
 Nach Zeitaufwand
-
-741.511
 
 Typengenehmigung von Strassenfahrzeugen. V
 
-Grundgebühr pro CD (inbegriffen max. drei Datenbank-Module), je nach Datenumfang
+Grundgebühr pro CD (inbegriffen max. drei DatenbankModule), je nach Datenumfang
 jedes weitere Datenbank-Modul, je nach Datenumfang
-
-120.– bis 180.–
-40.– bis 60.–
-
 8.4
+8.5
 
 Datensätze des kompletten TARGA auf CD-ROM
 an kantonale Behörde pro Jahr (inkl. 6 Updates)
-
-150.—
-
-8.5
-
 Spezielle Auswertungen auf Listen oder Datenträgern
 
+741.511
+
+120. — bis
+180. —
+40. — bis
+60. —
+150.—
 Nach Zeitaufwand
 
 25
