@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4145_4145_4145"
 title: "Ordonnance du 19 juin 1995 concernant les exigences techniques requises pour les voitures automobiles de transport et leurs remorques (OETV 1)"
 short: "OETV 1"
 lang: "fr"
-version: "2015-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4145_4145_4145/20150401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4145_4145_4145-20150401-fr-pdf-a.pdf"
+version: "2017-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4145_4145_4145/20170115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4145_4145_4145-20170115-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ et leurs remorques
 741.412
 
 (OETV 1)
-du 19 juin 1995 (Etat le 1er avril 2015)
+du 19 juin 1995 (Etat le 15 janvier 2017)
 
 Le Conseil fédéral suisse,
 vu les art. 8, 9, al. 1, 25 et 106 de la loi fédérale du 19 décembre 1958
@@ -118,7 +118,7 @@ Exigences générales
 
 Les véhicules de transport visés par la présente ordonnance doivent
 correspondre intégralement aux prescriptions de l’UE mentionnées aux
-ch. 2.4 à 2.14 (actes réglementaires de l’UE) ou de la Commission économique pour l’Europe (règlements ECE).
+ch. 2.4 à 2.14 (actes réglementaires de l’UE) ou de la Commission économique pour l’Europe (règlements CEE-ONU9).
 
 3
 4
@@ -126,6 +126,7 @@ ch. 2.4 à 2.14 (actes réglementaires de l’UE) ou de la Commission économiqu
 6
 7
 8
+9
 
 2
 
@@ -139,42 +140,44 @@ Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1e
 RS 741.413
 Nouvelle teneur selon le ch. I de l’O du 21 janv. 2015, en vigueur depuis le 1er avr. 2015
 (RO 2015 503).
+Nouvelle expression selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le
+15 janv. 2017 (RO 2016 5195). Il y été tenu compte de cette mod. dans tout le texte.
 
 Exigences techniques requises pour les voitures automobiles de transport
 et leurs remorques. O
 
 741.412
 
-1.2.1.19
+1.2.1.110
 
 Les exigences techniques mentionnées au ch. 1.2.1 sont remplies lorsqu’a été présenté une réception générale CE ou un certificat de conformité de la CE selon la directive 2007/46/CE. A défaut, la conformité aux
 exigences techniques peut être attestée par la production de réceptions
 partielles CE, de réceptions internationales équivalentes ou de déclarations de conformité ou de rapports d’expertise réalisés par des organes
 compétents conformément à l’annexe 2 de l’ordonnance du 19 juin 1995
-sur la réception par type des véhicules routiers (ORT)10 ou autorisés
+sur la réception par type des véhicules routiers (ORT)11 ou autorisés
 provisoirement par l’OFROU en vertu de l’art. 17, al. 2, ORT.
 
-1.2.1.211
+1.2.1.212
 
 S’il est constaté que des véhicules, des systèmes, des entités techniques
 distinctes ou des composants du type réceptionné menacent sérieusement
 la sécurité routière, l’environnement ou la santé publique, la procédure
 visée à l’annexe 1, chap. 12, section V, ch. 4 de l’Accord du 21 juin
 1999 entre la Confédération suisse et la Communauté européenne relatif
-à la reconnaissance mutuelle en matière d’évaluation de la conformité12
+à la reconnaissance mutuelle en matière d’évaluation de la conformité13
 et prévue pour les véhicules, systèmes, composants ou entités techniques
 distinctes conformes à la législation applicable, est lancée.
 
-1.2.1.313
+1.2.1.314
 
 Dans la mesure où la présente ordonnance ne contient aucune exigence,
-l’OETV14 est applicable.
+l’OETV15 est applicable.
 
-1.2.215
+1.2.216
 
-La réception par type des véhicules pour lesquels des exigences techniques sont définies dans la présente ordonnance est régie par l’ORT16.
+La réception par type des véhicules pour lesquels des exigences techniques sont définies dans la présente ordonnance est régie par l’ORT17.
 
-1.2.317
+1.2.318
 
 Les dimensions et poids définis dans la directive 96/53 du Conseil, du
 25 juillet 1996, fixant, pour certains véhicules routiers, circulant dans la
@@ -183,11 +186,10 @@ international et les poids maximaux autorisés en trafic international, sont
 déterminants comme paramètres techniques, même s’ils diffèrent des
 prescriptions suisses.
 
-1.318
+1.319
 
 …
 
-9
 10
 11
 12
@@ -197,6 +199,7 @@ prescriptions suisses.
 16
 17
 18
+19
 
 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 7137).
@@ -222,7 +225,7 @@ Circulation routière
 
 1.4
 
-Déclaration du DETEC19 donnant force obligatoire à des
+Déclaration du DETEC20 donnant force obligatoire à des
 prescriptions internationales
 
 1.4.1
@@ -230,7 +233,7 @@ prescriptions internationales
 Le Département fédéral de l’environnement, des transports, de l’énergie
 et de la communication (DETEC) est habilité à:
 
-1.4.1.120
+1.4.1.121
 
 …
 
@@ -294,8 +297,8 @@ Véhicules ayant un poids garanti supérieur à 3,5 t mais ne dépassant pas
 Catégorie N3
 Véhicules ayant un poids garanti supérieur à 12 t.
 
-19
 20
+21
 
 4
 
@@ -347,29 +350,24 @@ charge maximale.
 
 Exigences techniques
 
-2.121
+2.122
 
-Les actes réglementaires de l’UE ou les règlements ECE – mentionnés
-aux ch. 2.4 à 2.14 – s’appliquent aux diverses exigences techniques requises pour les véhicules de transport, en fonction de leur classification.
+Les actes réglementaires de l’UE ou les règlements CEE-ONU – mentionnés aux ch. 2.4 à 2.14 – s’appliquent aux diverses exigences techniques requises pour les véhicules de transport, en fonction de leur classification.
 
-2.1a22
+2.1a23
 
-Lorsque des règlements ECE fixent des exigences ou des délais transitoires divergents, les exigences ou les délais transitoires des actes réglementaires de l’UE correspondants sont applicables.
+Lorsque des règlements CEE-ONU fixent des exigences ou des délais
+transitoires divergents, les exigences ou les délais transitoires des actes
+réglementaires de l’UE correspondants sont applicables.
 
-2.223
+2.224
 
-Les textes des actes réglementaires de l’UE et des règlements de l’ECE
-mentionnés ne sont publiés ni au Recueil officiel (RO) ni au Recueil
-systématique du droit fédéral (RS). Ils peuvent être consultés auprès de
-l’Office fédéral des routes (OFROU). Les textes des actes réglementaires
-de l’UE peuvent être obtenus contre paiement auprès du Centre suisse
-d’information pour les règles techniques (switec), Bürglistrasse 29,
-8400 Winterthour, et ceux des règlements de l’ECE auprès de l’Office
-fédéral des routes, 3003 Berne.
+Les textes des actes réglementaires de l’UE et des règlements de la CEEONU mentionnés ne sont publiés ni au Recueil officiel (RO) ni au Recueil systématique du droit fédéral (RS). Ils peuvent être consultés auprès de l’Office fédéral des routes (OFROU). Les textes des actes réglementaires de l’UE peuvent être obtenus contre paiement auprès du
+Centre suisse d’information pour les règles techniques (switec), Bürglistrasse 29, 8400 Winterthour, et ceux des règlements de la CEE-ONU auprès de l’Office fédéral des routes, 3003 Berne.
 
-21
 22
 23
+24
 
 Nouvelle teneur selon le ch. I de l’O du 21 janv. 2015, en vigueur depuis le 1er avr. 2015
 (RO 2015 503).
@@ -384,157 +382,43 @@ Nouvelle teneur selon le ch. I de l’O du 21 janv. 2015, en vigueur depuis le 1
 
 Circulation routière
 
-2.324
+2.325
 
 Les dates de la publication et des modifications des actes réglementaires
-de l’UE et des règlements de l’ECE sont indiquées dans l’annexe 2
-OETV25.
+de l’UE et des règlements de la CEE-ONU sont indiquées dans l’annexe
+2 OETV26.
 
 2.4
 
 Dimensions/poids/identification
 Acte réglementaire A appliquer aux catégories de véhicules
-de l’UE26
+de l’UE27
 
 No du
-règl. ECE
+règl. CEEONU
 
 M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 
-2.4.127
+2.4.128
 
 Dimensions et 1230/2012/UE
 poids
+76/114/CEE
 2.4.2
 Plaquette du
-76/114/CEE
 constructeur
+2.4.2a29 Plaquette du
 19/2011/UE
-2.4.2a28 Plaquette du
 constructeur
 2.4.3
 Montage de la 70/222/CEE
 plaque de
 contrôle arrière
-2.4.3a29 Montage de la 1003/2010/UE
+2.4.3a30 Montage de la 1003/2010/UE
 plaque de
 contrôle arrière
-2.4.430 …
+2.4.431 …
 
-2.531
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-Propulsion/gaz d’échappement/niveau sonore
-Acte réglementaire A appliquer aux catégories de véhicules
-de l’UE
-
-No du
-règl. ECE
-
-M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
-
-2.5.1
-
-24
 25
 26
 27
@@ -544,6 +428,138 @@ M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 31
 
 6
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+Nouvelle teneur selon le ch. I de l’O du 21 janv. 2015, en vigueur depuis le 1er avr. 2015
+(RO 2015 503).
+RS 741.41
+Nouvelle expression selon le ch. I de l’O du 21 janv. 2015, en vigueur depuis le
+1er avr. 2015 (RO 2015 503). Il a été tenu compte de cette mod. dans tout le texte.
+Nouvelle teneur selon le ch. I de l’O du 21 janv. 2015, en vigueur depuis le 1er avr. 2015
+(RO 2015 503).
+Introduit par le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er mai 2012
+(RO 2012 1909).
+Introduit par le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er mai 2012
+(RO 2012 1909).
+Introduit par le ch. I de l’O du 2 sept. 1998 (RO 1998 2447). Abrogé par le ch. I de l’O du
+21 janv. 2015, avec effet au 1er avr. 2015 (RO 2015 503).
+
+Exigences techniques requises pour les voitures automobiles de transport
+et leurs remorques. O
+
+2.532
+
+741.412
+
+Propulsion/gaz d’échappement/niveau sonore
+Acte réglementaire A appliquer aux catégories de véhicules
+de l’UE
+
+No du
+règl. CEEONU
+
+M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
+
+2.5.1
 
 Niveau sonore/ 70/157/CEE
 dispositif
@@ -559,61 +575,13 @@ d’échappement
 
 ×
 
-ECE-R 51
-ECE-R 59
-
-Nouvelle teneur selon le ch. I de l’O du 21 janv. 2015, en vigueur depuis le 1er avr. 2015
-(RO 2015 503).
-RS 741.41
-Nouvelle expression selon le ch. I de l’O du 21 janv. 2015, en vigueur depuis le
-1er avr. 2015 (RO 2015 503). Il a été tenu compte de cette mod. dans tout le texte.
-Nouvelle teneur selon le ch. I de l’O du 21 janv. 2015, en vigueur depuis le 1er avr. 2015
-(RO 2015 503).
-Introduit par le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er mai 2012
-(RO 2012 1909).
-Introduit par le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er mai 2012
-(RO 2012 1909).
-Introduit par le ch. I de l’O du 2 sept. 1998 (RO 1998 2447). Abrogé par le ch. I de l’O du
-21 janv. 2015, avec effet au 1er avr. 2015 (RO 2015 503).
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 7137).
-
-Exigences techniques requises pour les voitures automobiles de transport
-et leurs remorques. O
-
-Acte réglementaire A appliquer aux catégories de véhicules
-de l’UE
-
-741.412
-
-No du
-règl. ECE
-
-M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
-
-2.5.1a32
-2.5.2
-2.5.2a
-
-2.5.3
-2.5.3a
-2.5.4
-2.5.5
-2.5.6
-2.5.7
-
-2.6
-
-Niveau sonore/ 540/2014/UE
+2.5.1a33 Niveau sonore/ 540/2014/UE
 dispositif
 d’échappement
+2.5.2
 Emissions
 70/220/CEE
 essence/diesel
-Emissions/
-715/2007/CE
-accès aux
-informations
 
 x
 
@@ -635,6 +603,14 @@ x
 
 ×
 
+2.5.2a
+
+Emissions/
+accès aux
+informations
+
+715/2007/CE
+
 ×
 
 ×
@@ -645,6 +621,8 @@ x
 
 ×
 
+2.5.3
+
 Emissions
 2005/55/CE
 diesel
@@ -653,6 +631,48 @@ Emissions
 diesel/accès aux
 informations
 Fumée de diesel72/306/CEE
+
+×
+
+×
+
+×
+
+× ×
+
+×
+
+×
+
+×
+
+×
+
+× ×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+2.5.3a
+2.5.4
+2.5.5
+2.5.6
+2.5.7
+
+32
+33
+
 Consommation 80/1268/CEE
 de carburant
 Puissance du 80/1269/CEE
@@ -668,31 +688,6 @@ l’hydrogène
 
 ×
 
-× ×
-
-×
-
-ECE-R 83
-ECE-R 103
-ECE-R 24
-ECE-R 83
-ECE-R 101
-ECE-R 103
-ECE-R 49
-
-×
-
-×
-
-×
-
-× ×
-
-×
-
-ECE-R 49
-
-×
 ×
 
 ×
@@ -700,14 +695,8 @@ ECE-R 49
 ×
 
 ×
-×
 
 ×
-
-×
-
-ECE-R 24
-ECE-R 101
 
 ×
 
@@ -721,36 +710,47 @@ ECE-R 101
 
 ×
 
-ECE-R 85
+CEE-ONUR 51
+CEE-ONUR 59
 
-×
+CEE-ONUR 83
+CEE-ONUR 103
+CEE-ONUR 24
+CEE-ONUR 83
+CEE-ONUR 101
+CEE-ONUR 103
+CEE-ONUR 49
+CEE-ONUR 49
+CEE-ONUR 24
+CEE-ONUR 101
+CEE-ONUR 85
 
-×
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 7137).
+Introduit par le ch. I de l’O du 21 janv. 2015, en vigueur depuis le 1er avr. 2015
+(RO 2015 503).
 
-×
+7
 
-×
+741.412
+2.6
 
-×
-
-×
+Circulation routière
 
 Transmission
 Acte réglementaire A appliquer aux catégories de véhicules
 de l’UE
 
 No du
-règl. ECE
+règl. CEEONU
 
 M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 
 2.6.1
-2.6.233
-2.6.334
+2.6.234
+2.6.335
 
-32
-33
-34
+2.7
 
 Marche arrière/ 75/443/CEE
 indicateur de
@@ -776,33 +776,20 @@ vitesse (dispositif)
 
 ×
 
-ECE–R 39
+CEEONU–R 39
 
 ×
 
 ×
 
-ECE–R 89
-
-Introduit par le ch. I de l’O du 21 janv. 2015, en vigueur depuis le 1er avr. 2015
-(RO 2015 503).
-Abrogé par le ch. I de l’O du 2 sept. 1998, avec effet au 1er oct. 1998 (RO 1998 2447).
-Nouvelle teneur selon le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er oct. 2005
-(RO 2005 4177).
-
-7
-
-741.412
-2.7
-
-Circulation routière
+CEEONU–R 89
 
 Essieux/suspension
 Acte réglementaire A appliquer aux catégories de véhicules
 de l’UE
 
 No du
-règl. ECE
+règl. CEEONU
 
 M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 
@@ -815,11 +802,17 @@ Acte réglementaire A appliquer aux catégories de véhicules
 de l’UE
 
 No du
-règl. ECE
+règl. CEEONU
 
 M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 
-2.8.135
+2.8.136
+
+34
+35
+36
+
+8
 
 Pneumatiques 92/23/CEE
 
@@ -841,7 +834,29 @@ Pneumatiques 92/23/CEE
 
 ×
 
-2.8.236
+× CEEONU–R 30
+CEEONU–R 54
+CEEONU–R 64
+CEEONU–R
+117
+
+Abrogé par le ch. I de l’O du 2 sept. 1998, avec effet au 1er oct. 1998 (RO 1998 2447).
+Nouvelle teneur selon le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er oct. 2005
+(RO 2005 4177).
+Nouvelle teneur selon le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er oct. 2005
+(RO 2005 4177).
+
+741.412
+
+Exigences techniques requises pour les voitures automobiles de transport
+et leurs remorques. O
+
+Acte réglementaire A appliquer aux catégories de véhicules
+de l’UE
+
+2.8.237
+
+2.9
 
 Pneumatiques 458/2011/UE
 
@@ -861,34 +876,25 @@ Pneumatiques 458/2011/UE
 
 ×
 
+No du
+règl. CEEONU
+
 ×
 
-2.9
-
-× ECE–R 30
-ECE–R 54
-ECE–R 64
-ECE–R 117
-× ECE-R 30
-ECE-R 54
-ECE-R 64
+× CEE-ONUR 30
+CEE-ONUR 54
+CEE-ONUR 64
 
 Direction
 Acte réglementaire A appliquer aux catégories de véhicules
 de l’UE
 
 No du
-règl. ECE
+règl. CEEONU
 
 M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 
 2.9.1
-2.9.2
-
-35
-36
-
-8
 
 Systèmes de
 70/311/CEE
@@ -898,14 +904,12 @@ du système de
 direction en cas
 de choc
 
-×
-×
+2.9.2
+
+2.1038
 
 ×
 
-×
-
-×
 ×
 
 ×
@@ -918,67 +922,97 @@ de choc
 
 ×
 
-× ECE–R 79
-ECE–R 12
+×
 
-Nouvelle teneur selon le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er oct. 2005
-(RO 2005 4177).
-Introduit par le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er mai 2012
-(RO 2012 1909).
+×
 
-741.412
+×
 
-Exigences techniques requises pour les voitures automobiles de transport
-et leurs remorques. O
+× CEEONU–R 79
+CEEONU–R 12
 
-2.1037
+×
 
 Freins
 Acte réglementaire A appliquer aux catégories de véhicules
 de l’UE
 
 No du
-règl. ECE
+règl. CEE-ONU
 
 M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 
-2.10.138 Dispositif de 661/2009/CE
+2.10.139
+
+Dispositif de
 freinage
-2.10.239 Dispositif de 661/2009/CE x
+
+661/2009/CE
+
+2.10.240 Dispositif de
 freinage
+
+661/2009/CE
+
+37
+38
+39
+40
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+CEE-ONU-R
+13
+CEE-ONU-R
+90
+CEE-ONU-R
+13H
+CEE-ONU-R
+90
+
+Introduit par le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er mai 2012
+(RO 2012 1909).
+Nouvelle teneur selon le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er mai 2012
+(RO 2012 1909).
+Nouvelle teneur selon le ch. I de l’O du 21 janv. 2015, en vigueur depuis le 1er avr. 2015
+(RO 2015 503).
+Nouvelle teneur selon le ch. I de l’O du 21 janv. 2015, en vigueur depuis le 1er avr. 2015
+(RO 2015 503).
+
+9
+
+741.412
+
+Circulation routière
+
 347/2012/UE
-2.10.340 Système
+2.10.341 Système
 avancé de
 freinage
 d’urgence
 * exceptions : voir acte édicté par l’UE
 
-2.1141
-
-x
-
-x
-
-x
-
-x
+2.1142
 
 ×* ×*
-
-x
-
-x
-
-x
-
-x
-
-x
-
-ECE-R 13
-ECE-R 90
-ECE-R 13H
-ECE-R 90
 
 ×* ×*
 
@@ -987,133 +1021,43 @@ Acte réglementaire A appliquer aux catégories de véhicules
 de l’UE
 
 No du
-règl. ECE
+règl. CEEONU
 
 M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 
 2.11.1
-
-2.11.2
-2.11.3
-2.11.4
-2.11.5
-2.11.6
-
-37
-38
-39
-40
-41
 
 Dispositifs de 70/221/CEE
 protection
 arrière et
 réservoirs de
 carburant
-Portes (ver70/387/CEE
-rouillage et
+70/387/CEE
+2.11.2
+Portes (verrouillage et
 charnières)
+2.11.3
 Saillies exté- 74/483/CEE
 rieures
+2.11.4
 Saillies exté- 92/114/CEE
 rieures
+2.11.5
 Champ de
 77/649/CEE
 vision
+2.11.6
 Recouvrement 78/549/CEE
 des roues
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-ECE-R 34
-ECE-R 58
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-ECE-R 11
-
-×
-
-ECE-R 26
-×
-
-×
-
-×
-
-×
-ECE-R 125
-
-×
-
-Nouvelle teneur selon le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er mai 2012
-(RO 2012 1909).
-Nouvelle teneur selon le ch. I de l’O du 21 janv. 2015, en vigueur depuis le 1er avr. 2015
-(RO 2015 503).
-Nouvelle teneur selon le ch. I de l’O du 21 janv. 2015, en vigueur depuis le 1er avr. 2015
-(RO 2015 503).
-Introduit par le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 7137).
-Nouvelle teneur selon le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er mai 2012
-(RO 2012 1909).
-
-9
-
-741.412
-
-Circulation routière
-
-Acte réglementaire A appliquer aux catégories de véhicules
-de l’UE
-
-No du
-règl. ECE
-
-M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
-
-2.11.6a
-
-Recouvrement 1009/2010/UE
+2.11.6a Recouvrement 1009/2010/UE
 des roues
 2.11.7
 Protection
 89/297/CEE
 latérale
-91/226/CEE
 2.11.8
 Systèmes
+91/226/CEE
 anti-projections
 109/2011/UE
 2.11.8a Systèmes
@@ -1122,26 +1066,179 @@ anti-projections
 Vitres de
 92/22/CEE
 sécurité
-2.11.1042 Collision
+2.11.1043 Collision
 661/2009/CE
 latérale
 661/2009/CE
-2.11.1143 Collision
+2.11.1144 Collision
 frontale
-2.11.12 Dispositifs de 2000/40/CE
+41
+42
+43
+
+10
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+CEE-ONUR 34
+CEE-ONUR 58
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+CEE-ONUR 11
+
+×
+
+CEE-ONUR 26
+×
+
+×
+
+×
+
+×
+
+CEE-ONUR 125
+
+×
+×
+
+×
+x
+x
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+x
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+CEE-ONUR 73
+
+CEE-ONUR 43
+CEE-ONUR 95
+CEE-ONU
+R 94
+
+Introduit par le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 7137).
+Nouvelle teneur selon le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er mai 2012
+(RO 2012 1909).
+Nouvelle teneur selon le ch. I de l’O du 21 janv. 2015, en vigueur depuis le 1er avr. 2015
+(RO 2015 503).
+
+Exigences techniques requises pour les voitures automobiles de transport
+et leurs remorques. O
+
+Acte réglementaire A appliquer aux catégories de véhicules
+de l’UE
+
+741.412
+
+No du
+règl. CEEONU
+
+M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
+
+2.11.12
+
+Dispositifs de 2000/40/CE
 protection avant
-2.11.1344 Super-structure 661/2009/CE
+2.11.1345 Super-structure 661/2009/CE
+
 78/2009/CE
 Protection
 piétons
-2.11.1545 Accès et
 130/2012/UE
+2.11.1546 Accès et
 manœuvrabilité
 2.11.14
 
 2.12
 
-×
+x
 
 ×
 
@@ -1152,84 +1249,15 @@ manœuvrabilité
 x
 
 ×
-
 ×
 
 ×
 
-×
+CEE-ONUR 93
+CEE-ONUR 66
+CEE-ONUR 107
 
 ×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-x
-
-ECE-R 43
-ECE-R 95
-
-x
-
-ECE R 94
-×
-x
-
-×
-
-x
-
-×
-×
-
-ECE-R 73
-
-ECE-R 93
-ECE-R 66
-ECE-R 107
-
-×
-×
-
-×
-
 ×
 
 ×
@@ -1241,7 +1269,7 @@ Acte réglementaire A appliquer aux catégories de véhicules
 de l’UE
 
 No du
-règl. ECE
+règl. CEE-ONU
 
 M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 
@@ -1249,22 +1277,29 @@ M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 
 Aménagement 74/60/CEE
 intérieur
-2.12.246 Résistance des 661/2009/CE
+2.12.247 Résistance des 661/2009/CE
 sièges et de
 leur ancrage
+2.12.348 Ancrage des 661/2009/CE
+ceintures de
+sécurité
+661/2009/CE
+2.12.449 Ceinture de
+sécurité ainsi
+que dispositifs
+de retenue pour
+enfants
 
-42
-43
 44
 45
 46
-
-10
+47
+48
+49
 
 ×
 x
 
-ECE–R 21
 x
 
 x
@@ -1275,11 +1310,39 @@ x
 
 x
 
-ECE-R 17
-ECE-R 80
+x
 
-Nouvelle teneur selon le ch. I de l’O du 21 janv. 2015, en vigueur depuis le 1er avr. 2015
-(RO 2015 503).
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+CEE-ONU–
+R 21
+CEE-ONUR 17
+CEE-ONUR 80
+CEE-ONUR 14
+CEE-ONU-R
+16
+CEE-ONUR 44
+
 Nouvelle teneur selon le ch. I de l’O du 21 janv. 2015, en vigueur depuis le 1er avr. 2015
 (RO 2015 503).
 Nouvelle teneur selon le ch. I de l’O du 21 janv. 2015, en vigueur depuis le 1er avr. 2015
@@ -1288,93 +1351,112 @@ Introduit par le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 
 (RO 2012 7137).
 Nouvelle teneur selon le ch. I de l’O du 21 janv. 2015, en vigueur depuis le 1er avr. 2015
 (RO 2015 503).
+Nouvelle teneur selon le ch. I de l’O du 21 janv. 2015, en vigueur depuis le 1er avr. 2015
+(RO 2015 503).
+Nouvelle teneur selon le ch. I de l’O du 21 janv. 2015, en vigueur depuis le 1er avr. 2015
+(RO 2015 503).
+
+11
 
 741.412
 
-Exigences techniques requises pour les voitures automobiles de transport
-et leurs remorques. O
+Circulation routière
 
 Acte réglementaire A appliquer aux catégories de véhicules
 de l’UE
 
 No du
-règl. ECE
+règl. CEE-ONU
 
 M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 
-2.12.347
+2.12.550 Appuis-tête
 
-Ancrage des 661/2009/CE
-ceintures de
-sécurité
-2.12.448 Ceinture de
 661/2009/CE
-sécurité ainsi
-que dispositifs
-de retenue pour
-enfants
-661/2009/CE
-2.12.549 Appuis-tête
-2.12.650 Identification 661/2009/CE
+
+x
+
+2.12.651 Identification
 des commandes,
 témoins et
 indicateurs
-2.12.751 Dispositifs de 78/317/CEE
+2.12.752 Dispositifs de
 dégivrage et
 désembuage
-2.12.7a52 Dispositifs de 672/2010/UE
+2.12.7a53 Dispositifs de
 dégivrage et
 désembuage
+2.12.854 Chauffage
+
+661/2009/CE
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+78/317/CEE
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+672/2010/UE
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
 2001/56/CE
-2.12.853 Chauffage
-2.12.954 Réaction au feu 95/28/CE
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+2.12.955 Réaction au feu 95/28/CE
 2006/40/CE
-2.12.1055 Emissions
+2.12.1056 Emissions
 provenant des
 systèmes de
 climatisation
 
-x
+×
+×
 
-x
-
-x
-
-x
-
-x
-
-x
-
-ECE-R 14
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-ECE-R 16
-ECE-R 44
-
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
+CEE-ONUR 17
+CEE-ONUR 25
+CEE-ONUR 121
 
 ×
 
@@ -1384,70 +1466,24 @@ x
 
 ×
 
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-×
-
-×
-
-×
-
-×
-
-×
-
-ECE-R 17
-ECE-R 25
-ECE-R 121
-
-×
-
-×
-
-×
-
-×
-
-ECE-R 122
-ECE–R 118
+CEE-ONUR 122
+CEE-ONU–
+R 118
 
 ×*
 
 * Seulement pour les véhicules de la classe I
 
-47
-48
-49
 50
 51
 52
 53
 54
 55
+56
 
-Nouvelle teneur selon le ch. I de l’O du 21 janv. 2015, en vigueur depuis le 1er avr. 2015
-(RO 2015 503).
-Nouvelle teneur selon le ch. I de l’O du 21 janv. 2015, en vigueur depuis le 1er avr. 2015
-(RO 2015 503).
+12
+
 Nouvelle teneur selon le ch. I de l’O du 21 janv. 2015, en vigueur depuis le 1er avr. 2015
 (RO 2015 503).
 Nouvelle teneur selon le ch. I de l’O du 21 janv. 2015, en vigueur depuis le 1er avr. 2015
@@ -1463,49 +1499,70 @@ le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er oct. 2005 (RO 2005 4
 Introduit par le ch. I de l’O du 28 mars 2007, en vigueur depuis le 1er juil. 2007
 (RO 2007 2177).
 
-11
-
 741.412
-2.13
 
-Circulation routière
+Exigences techniques requises pour les voitures automobiles de transport
+et leurs remorques. O
+
+2.13
 
 Eclairage
 Acte réglementaire A appliquer aux catégories de véhicules
 de l’UE
 
 No du
-règl. ECE
+règl. CEEONU
 
 M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
-
-2.13.1
-2.13.256
-2.13.357
-
-2.13.458
-2.13.559
-2.13.660
-
-2.13.761
-2.13.862
-2.13.963
-56
-57
-58
-59
-60
-61
-62
-63
-
-12
 
 Installation des 76/756/CEE
 dispositifs
 d’éclairage
-Catadioptres 661/2009/CE
-Feux de posi- 661/2009/CE
+2.13.257 Catadioptres 661/2009/CE
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+CEEONU–R 48
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+2.13.358 Feux de posi- 661/2009/CE
 tion, feux
 arrière, feux de
 gabarit,
@@ -1514,107 +1571,133 @@ de circulation
 diurne et feux
 de position
 latéraux
-Clignoteurs de 661/2009/CE
+2.13.459 Clignoteurs de 661/2009/CE
 direction
-Eclairage de la 661/2009/CE
+2.13.560 Eclairage de la 661/2009/CE
 plaque
-Feux de route et 661/2009/CE
-feux de croisement, lampes à
-incandescence
-ainsi que
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+CEE-ONUR3
+CEE-ONUR7
+CEE-ONUR 87
+CEE-ONUR 91
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+2.13.1
+
+57
+58
+59
+60
+
+CEE-ONUR6
+CEE-ONUR4
+
+Nouvelle teneur selon le ch. I de l’O du 21 janv. 2015, en vigueur depuis le 1er avr. 2015
+(RO 2015 503).
+Nouvelle teneur selon le ch. I de l’O du 21 janv. 2015, en vigueur depuis le 1er avr. 2015
+(RO 2015 503).
+Nouvelle teneur selon le ch. I de l’O du 21 janv. 2015, en vigueur depuis le 1er avr. 2015
+(RO 2015 503).
+Nouvelle teneur selon le ch. I de l’O du 21 janv. 2015, en vigueur depuis le 1er avr. 2015
+(RO 2015 503).
+
+13
+
+741.412
+
+Circulation routière
+
+Acte réglementaire A appliquer aux catégories de véhicules
+de l’UE
+
+No du
+règl. CEEONU
+
+M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
+
+2.13.661 Feux de route 661/2009/CE
+et feux de
+croisement,
+lampes à
+incandescence,
 projecteurs à
 décharge, y
 compris leurs
-sources lumineuses
-Feux de brouil- 661/2009/CE
+sources lumineuses ainsi que
+projecteurs à
+DEL, y compris
+leurs sources
+lumineuses
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+2.13.762 Feux de brouil- 661/2009/CE
 lard avant
-Feux arrière de 661/2009/CE
+2.13.863 Feux arrière de 661/2009/CE
 brouillard
-Feux de recul 661/2009/CE
+2.13.964 Feux de recul 661/2009/CE
 
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-×
-
-ECE–R 48
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-ECE-R 3
-ECE-R 7
-ECE-R 87
-ECE-R 91
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-ECE-R 6
-
-x
-
-x
-
 x
 
 x
@@ -1623,8 +1706,6 @@ x
 
 x
 
-ECE-R 4
-
 x
 
 x
@@ -1648,18 +1729,6 @@ x
 x
 
 x
-
-ECE-R 1
-ECE-R 5
-ECE-R 8
-ECE-R 20
-ECE-R 31
-ECE-R 37
-ECE-R 98
-ECE-R 99
-ECE-R 112
-ECE-R 123
-ECE-R 19
 
 x
 
@@ -1681,8 +1750,6 @@ x
 
 x
 
-ECE-R 38
-
 x
 
 x
@@ -1695,24 +1762,36 @@ x
 
 x
 
-x
+2.13.1065 Feux de stationnement
 
-x
+61
+62
+63
+64
+65
 
-x
+14
 
-x
+661/2009/CE
 
-ECE-R 23
+CEE-ONUR1
+CEE-ONUR5
+CEE-ONUR8
+CEE-ONUR 20
+CEE-ONUR 31
+CEE-ONUR 37
+CEE-ONUR 98
+CEE-ONUR 99
+CEE-ONUR 112
+CEE-ONUR 123
+CEE-ONUR 128
+CEE-ONUR 19
+CEE-ONUR 38
+CEE-ONUR 23
+CEE-ONUR 77
 
-Nouvelle teneur selon le ch. I de l’O du 21 janv. 2015, en vigueur depuis le 1er avr. 2015
-(RO 2015 503).
-Nouvelle teneur selon le ch. I de l’O du 21 janv. 2015, en vigueur depuis le 1er avr. 2015
-(RO 2015 503).
-Nouvelle teneur selon le ch. I de l’O du 21 janv. 2015, en vigueur depuis le 1er avr. 2015
-(RO 2015 503).
-Nouvelle teneur selon le ch. I de l’O du 21 janv. 2015, en vigueur depuis le 1er avr. 2015
-(RO 2015 503).
+Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 15 janv. 2017
+(RO 2016 5195).
 Nouvelle teneur selon le ch. I de l’O du 21 janv. 2015, en vigueur depuis le 1er avr. 2015
 (RO 2015 503).
 Nouvelle teneur selon le ch. I de l’O du 21 janv. 2015, en vigueur depuis le 1er avr. 2015
@@ -1727,84 +1806,58 @@ Nouvelle teneur selon le ch. I de l’O du 21 janv. 2015, en vigueur depuis le 1
 Exigences techniques requises pour les voitures automobiles de transport
 et leurs remorques. O
 
-Acte réglementaire A appliquer aux catégories de véhicules
-de l’UE
-
-No du
-règl. ECE
-
-M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
-
-2.13.1064 Feux de stationnement
-
 2.14
-
-661/2009/CE
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-ECE-R 77
 
 Autres exigences et équipements supplémentaires
 Acte réglementaire A appliquer aux catégories de véhicules
 de l’UE
 
 No du
-règl. ECE
+règl. CEEONU
 
 M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 
-2.14.165
+2.14.166 Anti-parasitage 72/245/CEE
 
-Anti-parasitage 72/245/CEE
-× × × × × ×
-2.14.266 Dispositifs de 2003/97/CE
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+×
+
+2.14.267 Dispositifs de 2003/97/CE
 × × × × × ×
 vision indirecte
 × × × × × ×
-2.14.367 Essuie-glace/ 78/318/CEE
+2.14.368 Essuie-glace/ 78/318/CEE
 lave-glace
-2.14.3a68 Essuie-glace/ 1008/2010/UE × × × × × ×
+2.14.3a69 Essuie-glace/ 1008/2010/UE × × × × × ×
 lave-glace
-70/388/CEE
-× × × × × ×
 2.14.4
 Avertisseur
-acoustique
-2.14.569 Dispositif de 74/61/CEE
+70/388/CEE
 × × × × × ×
+acoustique
+× × × × × ×
+2.14.570 Dispositif de 74/61/CEE
 protection
 
-×
-
-2.14.670 Dispositif
+2.14.671 Dispositif
 d’attelage
-2.14.7
-Dispositif de
-remorquage
-2.14.7a71 Dispositif de
-remorquage
-
-×
-
-64
-65
-66
-67
-68
-69
-70
-71
 
 94/20/CE
 
@@ -1819,6 +1872,8 @@ remorquage
 ×
 
 ×
+
+2.14.7
 
 77/389/CEE
 
@@ -1846,31 +1901,66 @@ remorquage
 
 ×
 
-×
+x
+
+x
+
+x
+
+Dispositif de
+remorquage
+2.14.7a72 Dispositif de
+remorquage
+2.14.873 Véhicules
+destinés au
+transport de
+marchandises
+dangereuses
+
+66
+67
+68
+69
+70
+71
+72
+73
+
+661/2009/CE
 
 ×
 
 ×
 
-ECE–R 10
-ECE-R 46
-
-ECE–R 28
-
 ×
 
 ×
 
-×
+x
 
-ECE–R 18
-ECE–R 97
-ECE–R 116
-ECE-R 55
-ECE-R 102
+x
 
-Nouvelle teneur selon le ch. I de l’O du 21 janv. 2015, en vigueur depuis le 1er avr. 2015
-(RO 2015 503).
+x
+
+x
+
+CEE-ONU–
+R 10
+CEE-ONUR 46
+
+CEE-ONU–
+R 28
+CEE-ONU–
+R 18
+CEE-ONU–
+R 97
+CEE-ONU–
+R 116
+CEE-ONUR 55
+CEE-ONUR 102
+
+CEE-ONUR 105
+
 Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998, en vigueur depuis le 1er oct. 1998
 (RO 1998 2447).
 Nouvelle teneur selon le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er mai 2012
@@ -1885,8 +1975,10 @@ Nouvelle teneur selon le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er
 (RO 2012 1909).
 Introduit par le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er mai 2012
 (RO 2012 1909).
+Introduit par le ch. I de l’O du 10 juin 2005 (RO 2005 4177). Nouvelle teneur selon le
+ch. I de l’O du 21 janv. 2015, en vigueur depuis le 1er avr. 2015 (RO 2015 503).
 
-13
+15
 
 741.412
 
@@ -1896,65 +1988,36 @@ Acte réglementaire A appliquer aux catégories de véhicules
 de l’UE
 
 No du
-règl. ECE
+règl. CEEONU
 
 M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 
-661/2009/CE
-2.14.872 Véhicules
-destinés au
-transport de
-marchandises
-dangereuses
-2.14.973 Réutilisation, 2005/64/CE
+2.14.974 Réutilisation, 2005/64/CE
 recyclage et
 valorisation
-2.14.1074 Sécurité géné- 661/2009/CE
+2.14.1075 Sécurité géné- 661/2009/CE
 rale
-2.14.1175 Indicateur de 65/2012/UE
+2.14.1176 Indicateur de 65/2012/UE
 changement de
 vitesse
-2.14.1276 Sécurité élec- –
+2.14.1277 Sécurité élec- –
 trique
+2.14.1378 Composants
 –
-2.14.1377 Composants
 spéciaux pour
 véhicules
 équipés d’un
 système de
 propulsion à
 gaz
-2.14.1478 Systèmes de 351/2012/UE
+2.14.1479 Systèmes de 351/2012/UE
 détection de
 dérive de la
 trajectoire
-
-x
-
-×
-×
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
+2.14.1580 Système eCall 2015/758/UE
 
 ×
-
 ×
-
-×
-
-×
-
-ECE-R 105
 
 ×
 ×
@@ -1979,8 +2042,6 @@ ECE-R 105
 
 ×
 
-ECE-R 100
-
 ×
 
 ×
@@ -1993,29 +2054,40 @@ ECE-R 100
 
 ×
 
-ECE-R 67
-ECE-R 110
+×
+
+×
+
+×
+
+×
 
 ×
 
 ×* ×*
 
+x*
+
+CEE-ONUR 100
+CEE-ONUR 67
+CEE-ONUR 110
+
 ×* ×*
+
+x*
 
 * exceptions : voir acte édicté par l’UE
 
-72
-73
 74
 75
 76
 77
 78
+79
+80
 
-14
+16
 
-Introduit par le ch. I de l’O du 10 juin 2005 (RO 2005 4177). Nouvelle teneur selon le
-ch. I de l’O du 21 janv. 2015, en vigueur depuis le 1er avr. 2015 (RO 2015 503).
 Introduit par le ch. I de l’O du 28 mars 2007, en vigueur depuis le 1er juil. 2007
 (RO 2007 2177).
 Introduit par le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er mai 2012
@@ -2028,6 +2100,8 @@ Introduit par le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er mai 201
 (RO 2012 1909).
 Introduit par le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 7137).
+Introduit par le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 15 janv. 2017
+(RO 2016 5195).
 
 Exigences techniques requises pour les voitures automobiles de transport
 et leurs remorques. O
@@ -2040,7 +2114,7 @@ et leurs remorques. O
 Dispositions pénales et finales
 Dispositions pénales
 
-Sont applicables les dispositions pénales de l’art. 219 OETV79.
+Sont applicables les dispositions pénales de l’art. 219 OETV81.
 
 3.2
 
@@ -2067,11 +2141,11 @@ l’immatriculation.
 Les réceptions générales-CE, réceptions partielles–CE, autres réceptions
 et marques de conformité, qui ont été délivrées par des Etats étrangers
 selon le droit international, lequel est mentionné dans l’annexe 2 OETV,
-ainsi que les déclarations de conformité selon les art. 2, let. f,80 et 14
-ORT81, seront reconnues déjà à partir du 1er juillet 1995, dans le cadre
+ainsi que les déclarations de conformité selon les art. 2, let. f,82 et 14
+ORT83, seront reconnues déjà à partir du 1er juillet 1995, dans le cadre
 de la procédure de réception par type.
 
-3.3.382
+3.3.384
 
 S’agissant de l’application des réglementations internationales mentionnées dans l’annexe 2 OETV, on se référera aux dispositions transitoires
 desdites réglementations; toutefois, la date de l’importation ou de la
@@ -2083,10 +2157,10 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 1995.
 
-79
-80
 81
 82
+83
+84
 
 RS 741.41
 Nouveau terme selon le ch. I de l’O du 2 sept. 1998, en vigueur depuis le 1er oct. 1998
@@ -2095,16 +2169,16 @@ RS 741.511
 Introduit par le ch. I de l’O du 2 sept. 1998, en vigueur depuis le 1er oct. 1998
 (RO 1998 2447).
 
-15
+17
 
 741.412
 
 Circulation routière
 
-Annexe83
+Annexe85
 
-83
+85
 
-16
+18
 
 Abrogée par le ch. II de l’O du 21 août 2002, avec effet au 1er oct. 2002 (RO 2002 3178).
