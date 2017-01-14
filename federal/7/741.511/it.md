@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997"
 title: "Ordinanza del 19 giugno 1995 concernente l'approvazione del tipo di veicoli stradali (OATV)"
 short: "OATV"
 lang: "it"
-version: "2015-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20150601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20150601-it-pdf-a.pdf"
+version: "2017-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20170115/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20170115-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di veicoli stradali
 741.511
 
 (OATV)
-del 19 giugno 1995 (Stato 1° giugno 2015)
+del 19 giugno 1995 (Stato 15 gennaio 2017)
 
 Il Consiglio federale svizzero,
 visti gli articoli 12, 103, 104d capoverso 5 e 106 della legge federale del
@@ -575,8 +575,8 @@ esempio anche dall’importatore o dal fabbricante.
 Art. 2253
 Art. 23
 
-Esecuzione dell’esame tecnico di parti staccate di veicoli,
-accessori d’equipaggiamento e dispositivi di protezione
+Esecuzione dell’esame tecnico di parti staccate di veicoli, accessori
+d’equipaggiamento e dispositivi di protezione
 
 1 In occasione degli esami tecnici di parti staccate di veicoli, accessori d’equipaggiamento e dispositivi di protezione, il servizio d’esame può trattenere un modello di
 costruzione come prova o oggetto di confronto.
@@ -1106,9 +1106,9 @@ massima di 10 km/h.
 
 2
 
-Sistemi di veicoli, parti staccate di veicoli,
-accessori d’equipaggiamento e dispositivi di protezione
-per gli utenti dei veicoli
+Sistemi di veicoli, parti staccate di veicoli, accessori
+d’equipaggiamento e dispositivi di protezione per gli utenti dei
+veicoli
 (art. 4 cpv. 7)
 Per l’uso internazionale, il richiedente può chiedere in qualsiasi momento
 un’approvazione del tipo ECE, se l’oggetto è stato esaminato secondo la
@@ -1124,26 +1124,31 @@ regolamentazione ECE e la Svizzera ha ratificato il corrispondente regolamento.
 Luci e accessori:
 – dispositivi d’illuminazione e di segnalazione ottica obbligatori e facoltativi;
 – dispositivi automatici di accensione e commutazione delle luci;
-– dispositivi di protezione contro l’abbagliamento e di modificazione
-dell’effetto luminoso;
+
 Aggiornata dal n. II cpv. 1 dell’O del 2 set. 1998 (RU 1998 2501), dal n. II cpv. 2 dell’O
 del 6 sett. 2000 (RU 2000 2291), dal n. I dell’O del 3 lug. 2002 (RU 2002 3309), dal n. II
 dell’O del 21 ago. 2002 (RU 2002 3310), dall’art. 29 cpv. 2 n. 5 dell’O del 29 nov. 2002
 concernente il trasporto di merci pericolose su strada (RU 2002 4212), dal n. I dell’O del
 29 mar. 2006 (RU 2006 1681), dal n. II cpv. 1 delle O del 29 nov. 2006 (RU 2007 95), del 14
-ott. 2009 (RU 2009 5805), dal n. I dell’O del 29 nov. 2013 (RU 2013 4703) e dai n. I e II
-dell’O del 15 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1335).
+ott. 2009 (RU 2009 5805), dal n. I dell’O del 29 nov. 2013 (RU 2013 4703), dai n. I e II
+dell’O del 15 apr. 2015 (RU 2015 1335) e dal n. I dell’O del 16 nov. 2016, in vigore dal
+15 gen. 2017 (RU 2016 5213).
 RS 510.710
 RS 741.41
 
 17
 
 741.511
-–
 
 Circolazione stradale
 
+–
+
+dispositivi di protezione contro l’abbagliamento e di modificazione
+dell’effetto luminoso;
 catarifrangenti prescritti.
+
+–
 
 Fanno eccezione:
 – luci, dinamo e catarifrangenti dei velocipedi;
@@ -1164,6 +1169,8 @@ Dispositivi di segnalazione
 – segnale di veicolo fermo (triangolo);
 – indicatori di direzione lampeggianti;
 – avvisatori acustici obbligatori e facoltativi.
+Fanno eccezione:
+– indicatori di direzione lampeggianti di velocipedi.
 
 2.3
 
@@ -1180,18 +1187,8 @@ dati giusta l’articolo 102 OETV;
 – serbatoi del gas, incluse valvole, dispositivi di sicurezza e ancoraggi per
 il funzionamento del veicolo;
 – dispositivi antisdrucciolevoli riconosciuti come catene per la neve;
-– dispositivi di sicurezza per fanciulli giusta l’articolo 3a capoverso 4
-dell'ordinanza del 13 novembre 196288 sulle norme della circolazione
-stradale (ONC);
-– limitatori di velocità obbligatori;
-– caschi di protezione per conducenti di motoveicoli e ciclomotori;
-– cinture di sicurezza degli autoveicoli;
-
-88
 
 18
-
-RS 741.11
 
 Approvazione del tipo di veicoli stradali. O
 
@@ -1200,9 +1197,21 @@ Approvazione del tipo di veicoli stradali. O
 –
 –
 –
+–
+–
+–
+–
+
+88
 
 741.511
 
+dispositivi di sicurezza per fanciulli giusta l’articolo 3a capoverso 4
+dell'ordinanza del 13 novembre 196288 sulle norme della circolazione
+stradale (ONC);
+limitatori di velocità obbligatori;
+caschi di protezione per conducenti di motoveicoli e ciclomotori;
+cinture di sicurezza degli autoveicoli;
 cabine di sicurezza, telai di sicurezza e archi di sicurezza (dispositivi
 antiribaltamento) su veicoli a motore agricoli;
 ancoraggi per le cinture di sicurezza;
@@ -1210,6 +1219,8 @@ estintori prescritti;
 impianti di radiocomunicazione;
 componenti elettroniche che influiscono sulle caratteristiche concernenti i gas di scarico, il livello sonoro o le prestazioni del veicolo e che non
 corrispondono al modello approvato per il tipo di veicolo.
+
+RS 741.11
 
 19
 
@@ -1371,19 +1382,19 @@ Fr.
 
 trattamento amministrativo
 
-200.––
+200.–
 
 1.2
 
 rilascio dell’approvazione del tipo o della scheda tecnica
 
-100.––
+100.–
 
 1.3
 
 carta supplementare, complementi, aggiunte e correzioni
 
-200.––
+200.–
 
 2
 
@@ -1391,10 +1402,9 @@ carta supplementare, complementi, aggiunte e correzioni
 
 3
 
-Emolumenti suppletivi per l’approvazione del tipo di veicoli
-e telai
-L’emolumento suppletivo ammonta per ogni veicolo
-immatricolato:
+Emolumenti suppletivi per l’approvazione del tipo di veicoli e
+telai
+L’emolumento suppletivo ammonta per ogni veicolo immatricolato:
 
 3.1
 
@@ -1406,21 +1416,23 @@ Autoveicoli
 
 Rimorchi, motoveicoli e altri veicoli a motore
 
-4.––
+4.–
 
 3.3
 
 Ciclomotori e veicoli equiparati ai ciclomotori
-Come prova dell’avvenuto pagamento dell’emolumento suppletivo per veicoli a motore e rimorchi serve una marca di controllo
-che il titolare dell’approvazione del tipo (secondo l’appendice 1
-n. 1.1) deve incollare sul rapporto d’esame per veicoli. Rapporti
-d’esame senza marca di controllo sono respinti. Per approvazioni
-del tipo eseguite volontariamente, non è necessario incollare la
-marca di controllo sul rapporto d’esame.
-L’emolumento suppletivo per ciclomotori e per i veicoli equiparati ai ciclomotori è riscosso dal servizio di omologazione presso
-il titolare dell’approvazione del tipo sulla base di apposite liste
-(art. 92 cpv. 4 OAC92). L’Ufficio federale può consultare la
-dichiarazione doganale.
+Come prova dell’avvenuto pagamento dell’emolumento suppletivo
+per veicoli a motore e rimorchi serve una marca di controllo che il
+titolare dell’approvazione del tipo (secondo l’appendice 1 n. 1.1)
+deve incollare sul rapporto d’esame per veicoli. Rapporti d’esame
+senza marca di controllo sono respinti. Per approvazioni del tipo
+eseguite volontariamente, non è necessario incollare la marca di
+controllo sul rapporto d’esame.
+L’emolumento suppletivo per ciclomotori e per i veicoli equiparati
+ai ciclomotori è riscosso dal servizio di omologazione presso il
+titolare dell’approvazione del tipo sulla base di apposite liste (art. 92
+cpv. 4 OAC92). L’Ufficio federale può consultare la dichiarazione
+doganale.
 
 1.50
 
@@ -1442,9 +1454,8 @@ Approvazione del tipo di veicoli stradali. O
 
 4
 
-Emolumenti per le approvazioni del tipo di parti
-staccate di veicoli, sistemi di veicoli, accessori
-d’equipaggiamento e
+Emolumenti per le approvazioni del tipo di parti staccate di
+veicoli, sistemi di veicoli, accessori d’equipaggiamento e
 dispositivi di protezione
 L’emolumento ammonta a:
 
@@ -1454,19 +1465,20 @@ Fr.
 
 Approvazioni del tipo con validità nazionale
 
-100.––
+100.–
 
 4.2
 
 Approvazioni del tipo con validità internazionale
 
-300.––
+300.–
 
 4.3
 
-Elaborazione di un set dati di silenziatori di sostituzione e catalizzatori di sostituzione con una valutazione della conformità o una certificazione della
-conformità oppure con un’approvazione equivalente
-secondo la legislazione svizzera al fine di registrarlo
+Elaborazione di un set dati di silenziatori di sostituzione e
+catalizzatori di sostituzione con una valutazione della conformità o
+una certificazione della conformità oppure con un’approvazione
+equivalente secondo la legislazione svizzera al fine di registrarlo
 sull’approvazione del tipo
 Per approvazione del tipo elaborata
 
@@ -1475,24 +1487,24 @@ Per approvazione del tipo elaborata
 50.–
 
 Emolumenti in funzione del tempo impiegato
-Per l’esame amministrativo di giustificativi e documenti l’emolumento varia tra 70 e 120 franchi per ora
-di lavoro impiegata. Esso dipende dal volume e dalla
-difficoltà del lavoro e si applica alle prestazioni che
-non corrispondono al volume ordinario dell’esame.
+Per l’esame amministrativo di giustificativi e documenti l’emolumento varia tra 70 e 120 franchi per ora di lavoro impiegata. Esso
+dipende dal volume e dalla difficoltà del lavoro e si applica alle
+prestazioni che non corrispondono al volume ordinario dell’esame.
 
 6
 
 Emolumenti per l’esame della conformità
 L’emolumento ammonta a:
 
+Fr.
+
 6.1
 
-Forfait per esami della conformità della durata fino a 4
-ore
+Forfait per esami della conformità della durata fino a 4 ore
 
 7
 
-...
+…
 
 8
 
@@ -1500,39 +1512,33 @@ Altri emolumenti
 L’emolumento ammonta a:
 
 8.1
+
+…
+
 8.2
 
-8.3
-
-...
-Consegna di dati d’emissione e di consumo di
-carburante su lista o supporto informatico
-Per lista o supporto di dati, in funzione del loro
-volume
-CD-ROM dei dati relativi all’approvazione del tipo
-Emolumento di base per l’allestimento di una banca
-dati specifica del cliente
-Emolumento di base per CD (inclusi al massimo tre
-moduli di banche dati), in funzione del volume dei dati
-
-Fr.
+Consegna di dati d’emissione e di consumo di carburante
+su lista o supporto informatico
 
 500.–
 
 Fr.
 
-da 20.– a 100.–
-
-In funzione del
+Per lista o supporto di dati, in funzione del loro volume da 20.– a 100.–
+8.3
+Emolumento di base per l’allestimento di una banca dati In funzione del
+specifica del cliente
 tempo impiegato
-da 120.– a 180.–
+Emolumento di base per CD (inclusi al massimo tre
+moduli di banche dati), in funzione del volume dei dati da 120.– a 180.–
+Per ogni ulteriore modulo di banca dati, in funzione del
+volume dei dati
+da 40.– a 60.–
 
 23
 
 741.511
 
-Per ogni ulteriore modulo di banca dati, in funzione
-del volume dei dati
 8.4
 8.5
 
@@ -1544,9 +1550,7 @@ Elaborazioni speciali su liste o supporti di dati
 
 Circolazione stradale
 
-da 40.– a 60.–
-
-150.––
+150.–
 In funzione del
 tempo impiegato
 

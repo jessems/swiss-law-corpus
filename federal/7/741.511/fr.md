@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997"
 title: "Ordonnance du 19 juin 1995 sur la réception par type des véhicules routiers (ORT)"
 short: "ORT"
 lang: "fr"
-version: "2015-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20150601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20150601-fr-pdf-a.pdf"
+version: "2017-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20170115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20170115-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ sur la réception par type des véhicules routiers
 741.511
 
 (ORT)
-du 19 juin 1995 (Etat le 1er juin 2015)
+du 19 juin 1995 (Etat le 15 janvier 2017)
 
 Le Conseil fédéral suisse,
-vu les art. 12, 103, 104d, al. 5, et 106 de la loi fédérale du 19 décembre 1958
-sur la circulation routière (LCR)1,2
+vu les art. 12, 103, 104d, al. 5, et 106 de la loi fédérale du 19 décembre 1958 sur la
+circulation routière (LCR)1,2
 arrête:
 
 Chapitre 1
@@ -65,7 +65,7 @@ Nouvelle teneur selon le ch. I de l’O du 27 oct. 2004, en vigueur depuis le 1e
 3
 RS 930.11
 4
-Nouvelle teneur selon le ch. I 4 de l'O du 11 juin 2010 portant adaptation d’O sectorielles
+Nouvelle teneur selon le ch. I 4 de l’O du 11 juin 2010 portant adaptation d’O sectorielles
 dans le domaine de la sécurité des produits, en vigueur depuis le 1er juil. 2010
 (RO 2010 2749).
 5
@@ -203,7 +203,7 @@ Introduit par le ch. I de l’O du 2 sept. 1998, en vigueur depuis le 1er oct. 1
 (RO 1998 2501).
 Introduit par le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007
 (RO 2007 95).
-Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010
+Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010
 (RO 2009 5805).
 Nouvelle teneur selon le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er oct. 2005
 (RO 2005 4193).
@@ -583,8 +583,8 @@ Introduit par le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 
 (RO 2007 95).
 Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000, en vigueur depuis le 1er oct. 2000
 (RO 2000 2291).
-Abrogé par le ch. I de l’O du 6 sept. 2000 (RO 2000 2291). Nouvelle teneur selon le ch. I
-de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007 (RO 2007 95).
+Abrogé par le ch. I de l’O du 6 sept. 2000 (RO 2000 2291). Nouvelle teneur selon le
+ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007 (RO 2007 95).
 RS 741.41
 
 Réception par type des véhicules routiers. O
@@ -714,15 +714,15 @@ a.
 reconnaît le résultat du contrôle et s’il s’engage à lancer une action de rappel, de contrôle et de remise en état au sens de l’art. 31b; ou s’il
 Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998, en vigueur depuis le 1er oct. 1998
 (RO 1998 2501).
-Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010
+Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010
 (RO 2009 5805).
-Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010
+Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010
 (RO 2009 5805).
 Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998, en vigueur depuis le 1er oct. 1998
 (RO 1998 2501).
 Introduit par le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007
 (RO 2007 95).
-Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010
+Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010
 (RO 2009 5805).
 
 Réception par type des véhicules routiers. O
@@ -779,16 +779,16 @@ plus être remis sur le marché. L’office fédéral en informera les autorité
 64
 65
 
-Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010
+Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010
 (RO 2009 5805).
-Abrogé par le ch. I de l'O du 14 oct. 2009, avec effet au 1er avr. 2010 (RO 2009 5805).
-Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010
+Abrogé par le ch. I de l’O du 14 oct. 2009, avec effet au 1er avr. 2010 (RO 2009 5805).
+Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010
 (RO 2009 5805).
-Introduit par le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010
+Introduit par le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010
 (RO 2009 5805).
 Nouvelle teneur selon le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007
 (RO 2007 95).
-Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010
+Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010
 (RO 2009 5805).
 
 11
@@ -854,15 +854,15 @@ rent du type réceptionné, satisfait aux prescriptions suisses.
 
 12
 
-Introduit par le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010
+Introduit par le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010
 (RO 2009 5805).
 Introduit par le ch. I de l’O du 2 sept. 1998, en vigueur depuis le 1er oct. 1998
 (RO 1998 2501).
-Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010
+Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010
 (RO 2009 5805).
-Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010
+Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010
 (RO 2009 5805).
-Introduit par le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010
+Introduit par le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010
 (RO 2009 5805).
 
 Réception par type des véhicules routiers. O
@@ -924,7 +924,7 @@ a.74 à la demande dûment motivée du requérant, les actes sont traités excep
 73
 74
 
-Introduit par le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010
+Introduit par le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010
 (RO 2009 5805).
 Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000, en vigueur depuis le 1er oct. 2000
 (RO 2000 2291).
@@ -1020,10 +1020,8 @@ Prescription
 
 14
 
-Abrogée par le ch. I de l’O du 6 sept. 2000, en vigueur depuis le 1er oct. 2000
-(RO 2000 2291).
-Abrogée par le ch. I de l’O du 6 sept. 2000, en vigueur depuis le 1er oct. 2000
-(RO 2000 2291).
+Abrogée par le ch. I de l’O du 6 sept. 2000, avec effet au 1er oct. 2000 (RO 2000 2291).
+Abrogée par le ch. I de l’O du 6 sept. 2000, avec effet au 1er oct. 2000 (RO 2000 2291).
 Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000, en vigueur depuis le 1er oct. 2000
 (RO 2000 2291).
 
@@ -1093,8 +1091,8 @@ Abrogé par le ch. II 65 de l’O du 8 nov. 2006 portant adaptation d’O du CF 
 totale de la procédure fédérale, avec effet au 1er janv. 2007 (RO 2006 4705).
 Abrogé par le ch. II 65 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision
 totale de la procédure fédérale, avec effet au 1er janv. 2007 (RO 2006 4705).
-Nouvelle teneur selon l'art. 333 du code pénal, dans la teneur de la LF du 13 déc. 2002, en
-vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+Nouvelle teneur selon l’art. 333 du code pénal, dans la teneur de la LF du 13 déc. 2002,
+en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
 Nouvelle teneur selon le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007
 (RO 2007 95).
 Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000, en vigueur depuis le 1er oct. 2000
@@ -1136,6 +1134,7 @@ Annexe 185
 Véhicules et objets soumis à la réception par type
 Sont soumis à la réception par type les véhicules et objets suivants, fabriqués en
 série:
+
 1
 
 Véhicules et châssis
@@ -1163,50 +1162,44 @@ n’excède pas 10 km/h.
 
 2
 
-Systèmes de véhicules, composants de véhicules, éléments d’équipement
-et dispositifs de protection pour les utilisateurs d’un véhicule
-(art. 4, al. 7)
+Systèmes de véhicules, composants de véhicules, éléments
+d’équipement et dispositifs de protection pour les utilisateurs
+d’un véhicule (art. 4, al. 7)
 Le requérant peut, aux fins d’une utilisation internationale, demander en tout
 temps une réception par type CEE pour tout objet ayant été examiné sur la
 base d’un règlement CEE ratifié par la Suisse.
-
-2.1
 
 85
 
 86
 87
 
-Feux et accessoires:
-– les dispositifs d’éclairage et avertisseurs optiques, tant obligatoires que
-facultatifs;
 Mise à jour selon le ch. II al. 1 de l’O du 2 sept. 1998 (RO 1998 2501), le ch. II al. 2 de
 l’O du 6 sept. 2000 (RO 2000 2291), le ch. I de l’O du 3 juil. 2002 (RO 2002 3309), le ch.
 II de l’O du 21 août 2002 (RO 2002 3310), l’art. 29 al. 2 ch. 5 de l’O du 29 nov. 2002
 relative au transport des marchandises dangereuses par route (RO 2002 4212), le ch. I de
 l’O du 29 mars 2006 (RO 2006 1681), le ch. II al. 1 des O du 29 nov. 2006 (RO 2007 95)
-et du 14 oct. 2009 (RO 2009 5805), le ch. I de l’O du 29 nov. 2013 (RO 2013 4703) et les
-ch. I et II de l’O du 15 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1335).
+et du 14 oct. 2009 (RO 2009 5805), le ch. I de l’O du 29 nov. 2013 (RO 2013 4703), les
+ch. I et II de l’O du 15 avr. 2015 (RO 2015 1335) et le ch. I de l’O du 16 nov. 2016, en
+vigueur depuis le 15 janv. 2017 (RO 2016 5213).
 RS 510.710
 RS 741.41
 
 17
 
 741.511
+2.1
 
 Circulation routière
 
-–
-
-les appareils automatiques d’enclenchement et de commutation des
+Feux et accessoires:
+– les dispositifs d’éclairage et avertisseurs optiques, tant obligatoires que
+facultatifs;
+– les appareils automatiques d’enclenchement et de commutation des
 feux;
-les dispositifs de protection contre l’éblouissement et ceux permettant
+– les dispositifs de protection contre l’éblouissement et ceux permettant
 de modifier l’effet de la lumière;
-les catadioptres prescrits.
-
-–
-–
-
+– les catadioptres prescrits.
 Font exception:
 – les feux, les dynamos et les catadioptres des cycles;
 – les lampes de travail;
@@ -1221,12 +1214,15 @@ l’art. 110, al. 3, let. c, OETV;
 OETV;
 – les feux jaunes visés à l’art. 193, al. 1, let. s, OETV;
 – les feux et les catadioptres des gyropodes électriques et des cyclomoteurs légers; le ch. 2.2 s’applique aux clignoteurs de direction.
+
 2.2
 
 Dispositifs de signalisation:
-– signal de panne (triangle de présignalisation);
-– clignoteurs de direction;
-– avertisseurs acoustiques, tant les obligatoires que les facultatifs;
+– le signal de panne (triangle de présignalisation);
+– les clignoteurs de direction;
+– les avertisseurs acoustiques, tant les obligatoires que les facultatifs;
+Font exception:
+– les clignoteurs de direction des cycles.
 
 2.3
 
@@ -1241,17 +1237,8 @@ pas déjà été réceptionnés avec le véhicule;
 – les tachygraphes selon l’art. 100 et l’enregistreur de données selon l’art.
 102 OETV;
 – les disques d’enregistrement pour tachygraphes numériques;
-– les récipients à gaz, soupapes comprises, les dispositifs de sécurité et les
-fixations pour le fonctionnement du véhicule;
-– les dispositifs antidérapants reconnus comme chaînes à neige;
-– les dispositifs de retenue pour enfants selon l’art. 3a, al. 4, l’O du 13
-novembre 1962 sur la circulation routière88;
-
-88
 
 18
-
-RS 741.11
 
 Réception par type des véhicules routiers. O
 
@@ -1263,9 +1250,19 @@ Réception par type des véhicules routiers. O
 –
 –
 –
+–
+–
+–
+
+88
 
 741.511
 
+les récipients à gaz, soupapes comprises, les dispositifs de sécurité et les
+fixations pour le fonctionnement du véhicule;
+les dispositifs antidérapants reconnus comme chaînes à neige;
+les dispositifs de retenue pour enfants selon l’art. 3a, al. 4, l’O du 13
+novembre 1962 sur la circulation routière88;
 les limiteurs de vitesse obligatoires;
 les casques pour motocyclistes et cyclomotoristes;
 les ceintures de sécurité pour voitures automobiles;
@@ -1278,6 +1275,8 @@ les pièces de l’électronique du véhicule ayant une influence sur ses gaz
 d’échappement, ses émissions sonores ainsi que sur sa puissance et qui
 ne sont pas conformes au modèle approuvé pour le type de véhicule
 concerné.
+
+RS 741.11
 
 19
 
@@ -1314,8 +1313,7 @@ Feux, catadioptres et dispositifs de signalisation; limitateurs de vitesse, tach
 enregistreurs de fins de parcours, contrôle des
 cartes d’enregistrement et des disques
 d’enregistrement pour tachygraphes ainsi que
-du papier d’imprimante du tachygraphe numérique; vitres du véhicule (transparence et
-réflexion).
+du papier d’imprimante du tachygraphe numérique; vitres du véhicule (transparence et réflexion).
 
 Inspection fédérale des matières
 dangereuses (EGI) ou Association
@@ -1324,22 +1322,19 @@ suisse d’Inspection technique
 Richtistrasse 15
 8304 Wallisellen
 
-Récipients à gaz, soupapes comprises,
-dispositifs de sécurité et fixations pour le
-fonctionnement du véhicule
+Récipients à gaz, soupapes comprises, dispositifs de sécurité et fixations pour le fonctionnement du véhicule
 
 Haute école spécialisée bernoise,
-Haute école Technique
-et Informatique, Bienne
+Haute école Technique et Informatique, Bienne
 Section Technique automobile
 Laboratoire de gaz d’échappement
 Gwerdtstrasse 5
 2560 Nidau
 
 Mesure de la puissance des moteurs, expertise
-des émissions de gaz d’échappement et
-de fumées et mesure de la consommation
-de carburant
+des émissions de gaz d’échappement et de
+fumées et mesure de la consommation de
+carburant
 
 Equipements de secours pour les véhicules
 ECO SWISS
@@ -1353,7 +1348,7 @@ Spanweidstrasse 3
 
 20
 
-Nouvelle teneur selon le ch. II al. 2 de l'O du 14 oct. 2009, en vigueur depuis le
+Nouvelle teneur selon le ch. II al. 2 de l’O du 14 oct. 2009, en vigueur depuis le
 1er avr. 2010 (RO 2009 5805).
 RS 741.41
 
@@ -1366,13 +1361,13 @@ Organes d’expertise:
 Compétents pour:
 
 Station de recherche Agroscope
-Cabines de sécurité, arceaux de sécurité,
-Reckenholz-Tänikon ARTTänikon cadres de sécurité (dispositifs de protection
+Cabines de sécurité, arceaux de sécurité, cadres
+Reckenholz-Tänikon ARTTänikon de sécurité (dispositifs de protection en cas de
 8356 Ettenhausen
-en cas de renversement) et expertise de la
-puissance des moteurs et des émissions de
-fumées et de gaz d’échappement des véhicules
-automobiles agricoles
+renversement) et expertise de la puissance des
+moteurs et des émissions de fumées et de gaz
+d’échappement des véhicules automobiles
+agricoles
 Association pour la sauvegarde
 de l’hygiène de l’eau et de l’air
 (ASHEA)
@@ -1383,52 +1378,47 @@ Equipements de secours pour les véhicules
 transportant des liquides dangereux dans des
 citernes
 
-Société suisse de l’industrie
-du gaz et des eaux (SSIGE) ou
+Société suisse de l’industrie du
+gaz et des eaux (SSIGE) ou
 Inspection Technique de
 l’Industrie gazière Suisse (ITIGS)
 Grütlistrasse 44
 8002 Zurich
 
-Installation de gaz sur les véhicules
-fonctionnant au gaz naturel (GN),
-à l’exception du récipient à gaz, de ses
-soupapes, des dispositifs de sécurité et des
-éléments de fixation
+Installation de gaz sur les véhicules fonctionnant au gaz naturel (GN), à l’exception du
+récipient à gaz, de ses soupapes, des dispositifs
+de sécurité et des éléments de fixation
 
 Association suisse pour la
 technique du soudage (ASS)
 St. Alban-Rheinweg 222
 4052 Bâle
 
-Installation de gaz sur les véhicules
-fonctionnant au gaz de pétrole liquéfié (GPL),
-à l’exception du récipient à gaz,
-de ses soupapes, des dispositifs de sécurité et
-des éléments de fixation
+Installation de gaz sur les véhicules fonctionnant au gaz de pétrole liquéfié (GPL), à
+l’exception du récipient à gaz, de ses soupapes,
+des dispositifs de sécurité et des éléments de
+fixation
 
-Electrosuisse (anciennement:
-Association suisse des
-électriciens, ASE)
+Electrosuisse
+(anciennement: Association suisse
+des électriciens, ASE)
 Luppmenstrasse 1
 8320 Fehraltorf
 
-Expertise électrotechnique des véhicules
-électriques, solaires, hybrides, etc.
+Expertise électrotechnique des véhicules électriques, solaires, hybrides, etc.
 
 montena emc sa
 Rte de Montena 75
 1728 Rossens
 
-Installations de radiocommunication et expertise électrotechnique des véhicules
-électriques, solaires, hybrides, etc.
+Installations de radiocommunication et expertise électrotechnique des véhicules électriques,
+solaires, hybrides, etc.
 
 Quinel
 Grundstrasse 6
 6343 Rotkreuz
 
-Expertise électrotechnique des véhicules
-électriques, solaires, hybrides, etc.
+Expertise électrotechnique des véhicules électriques, solaires, hybrides, etc.
 
 21
 
@@ -1442,29 +1432,23 @@ Annexe 391
 Emoluments
 1
 
-Emoluments pour la réception par type de véhicules
-et de châssis
-L’émolument est fixé comme il suit:
+Emoluments pour la réception par type de véhicules et de châssis
 
+L’émolument est fixé comme il suit:
 Francs
 
-1.1
+1.1 Pour les travaux administratifs concernant des documents
 
-Pour les travaux administratifs concernant des documents
+200.–
 
-200.––
+1.2 Pour la délivrance de la réception par type ou de la fiche de données
 
-1.2
+100.–
 
-Pour la délivrance de la réception par type ou de la fiche de
-données
-
-100.––
-
-1.3
-
-Pour une fiche supplémentaire, des compléments, adjonctions et
+1.3 Pour une fiche supplémentaire, des compléments, adjonctions et
 corrections
+
+200.–
 
 2
 
@@ -1472,38 +1456,35 @@ corrections
 
 3
 
-Emoluments additionnels pour la réception par type
-de véhicules et de châssis
+Emoluments additionnels pour la réception par type de véhicules
+et de châssis
 
-200.––
+Pour chaque véhicule immatriculé, l’émolument additionnel est fixé comme il suit:
+Francs
 
-Pour chaque véhicule immatriculé, l’émolument additionnel est
-fixé comme il suit:
-3.1
+3.1 Pour les voitures automobiles
 
-Pour les voitures automobiles
+5.50
 
-3.2
+3.2 Pour les remorques les motocycles et autres véhicules automobiles
 
-Pour les remorques les motocycles et autres véhicules
-automobiles
+4.–
 
-3.3
+3.3 Pour les cyclomoteurs et les véhicules qui leur sont assimilés
 
-Pour les cyclomoteurs et les véhicules qui leur sont assimilés
-Le justificatif du paiement de l’émolument additionnel perçu
-pour les véhicules automobiles et les remorques est un timbre de
-contrôle que le titulaire de la réception par type (selon l’annexe 1,
-ch. 1.1) doit coller sur les rapports d’expertise des véhicules. Les
-rapports d’expertise qui n’en sont pas munis sont renvoyés. Dans
-le cas de réceptions par type délivrées volontairement, il n’est pas
-nécessaire de coller un timbre de contrôle sur le rapport
-d’expertise.
-L’émolument additionnel pour les cyclomoteurs et les véhicules
-qui leur sont assimilés est perçu par l’organe de réception auprès
-du titulaire de la réception par type, conformément à des listes ad
-hoc (art. 92, al. 4, OAC92). L’office fédéral peut consulter la
-déclaration de douane.
+1.50
+
+Le justificatif du paiement de l’émolument additionnel perçu pour
+les véhicules automobiles et les remorques est un timbre de contrôle
+que le titulaire de la réception par type (selon l’annexe 1, ch. 1.1)
+doit coller sur les rapports d’expertise des véhicules. Les rapports
+d’expertise qui n’en sont pas munis sont renvoyés. Dans le cas de
+réceptions par type délivrées volontairement, il n’est pas nécessaire
+de coller un timbre de contrôle sur le rapport d’expertise.
+L’émolument additionnel pour les cyclomoteurs et les véhicules qui
+leur sont assimilés est perçu par l’organe de réception auprès du titulaire de la réception par type, conformément à des listes ad hoc
+(art. 92, al. 4, OAC92). L’office fédéral peut consulter la déclaration
+de douane.
 
 91
 
@@ -1511,48 +1492,36 @@ déclaration de douane.
 
 22
 
-5.50
-4.––
-1.50
-
 Mise à jour selon le ch. II al. 1 de l’O du 2 sept. 1998 (RO 1998 2501), le ch. II al. 2 de
 l’O du 6 sept. 2000 (RO 2000 2291), le ch. II des O du 21 août 2002 (RO 2002 3310) et
 du 10 juin 2005 (RO 2005 4193), le ch. II al. 1 des O du 29 nov. 2006 (RO 2007 95) et du
 14 oct. 2009, en vigueur depuis le 1er avr. 2010 (RO 2009 5805).
 RS 741.51
 
-741.511
-
 Réception par type des véhicules routiers. O
 
 4
 
+741.511
+
 Emoluments pour la réception par type de composants et de
 systèmes de véhicules, d’objets d’équipement et de dispositifs
 de protection
-L’émolument est fixé comme il suit:
 
+L’émolument est fixé comme il suit:
 Francs
 
-4.1
+4.1 Pour les réceptions par type ayant une validité nationale
 
-Pour les réceptions par type ayant une validité nationale
+100.–
 
-100.—
+4.2 Pour les réceptions par type ayant une validité internationale
 
-4.2
+300.–
 
-Pour les réceptions par type ayant une validité internationale
-
-300.—
-
-4.3
-
-Elaboration, parallèlement à la réception par type, d’une fiche
-de données pour les dispositifs silencieux d’échappement de
-remplacement et les catalyseurs de remplacement avec une
-évaluation de conformité, une attestation de conformité ou
-une réception équivalente selon la loi suisse pour la saisie,
+4.3 Elaboration, parallèlement à la réception par type, d’une fiche de
+données pour les dispositifs silencieux d’échappement de remplacement et les catalyseurs de remplacement avec une évaluation de
+conformité, une attestation de conformité ou une réception équivalente selon la loi suisse pour la saisie,
 pour chaque réception par type
 
 5
@@ -1560,96 +1529,72 @@ pour chaque réception par type
 50.–
 
 Emoluments en fonction du temps consacré
-Pour l’expertise administrative des documents, l’émolument varie
-entre 70 et 120 francs par heure de travail. Il dépend de l’ampleur
-et de la difficulté du travail et s’applique aux prestations qui ne
-correspondent pas à l’étendue ordinaire de l’expertise.
+
+Pour l’expertise administrative des documents, l’émolument varie entre 70 et 120
+francs par heure de travail. Il dépend de l’ampleur et de la difficulté du travail et
+s’applique aux prestations qui ne correspondent pas à l’étendue ordinaire de
+l’expertise.
 
 6
 
 Emoluments pour la vérification de conformité
+
 L’émolument est fixé comme il suit:
-
 Francs
-
-6.1
-
-Forfait pour la vérification de conformité, pour une durée
-de 4 heures au plus
-
-500.–
-
-6.2
-
-pour chaque heure ou fraction d’heure supplémentaire
-
-100.–
 
 7
 
+6.1 Forfait pour la vérification de conformité, pour une durée de
+4 heures au plus
+
+500.–
+
+6.2 pour chaque heure ou fraction d’heure supplémentaire
+
+100.–
+
 …
 
-8
-
-Autres émoluments
-L’émolument est fixé comme il suit:
-
-8.1
-
-…
-
-8.2
-
-Remises de données relatives aux émissions et à la
-consommation de carburant sur des listes ou des
-supports informatiques
-Par liste ou support de données, en fonction du
-volume de celles-ci
-
-8.3
-
-Francs
-
-20.— à 100.—
-
-CD-ROM des données relatives à la réception
-par type
-Emolument de base pour la préparation d’une
-banque de données spécifique du client
-
-Selon le volume
-de travail
 23
 
 741.511
 
-8.4
-
-8.5
-
-24
+8
 
 Circulation routière
 
-Emolument de base par CD (y compris trois modules
-de banque de données au max.) en fonction du volume
-des données
+Autres émoluments
 
+L’émolument est fixé comme il suit:
+Francs
+
+8.1 …
+8.2 Remises de données relatives aux émissions et à la consommation de carburant sur des listes ou des supports informatiques
+Par liste ou support de données, en fonction du volume de
+celles-ci
+
+20.– à 100.–
+
+8.3 CD-ROM des données relatives à la réception par type
+Emolument de base pour la préparation d’une banque
+de données spécifique du client
+Emolument de base par CD (y compris trois modules de
+banque de données au max.) en fonction du volume des
+données
+Pour chaque module de banque de données supplémentaire, en fonction du volume des données
+8.4 Bases de données de l’ensemble du TARGA sur CD-ROM
+à l’autorité cantonale, par année (y compris 6 mises à jour)
+8.5 Exploitations spéciales sur des listes ou des supports de
+données
+
+24
+
+Selon le volume
+de travail
 120.– à 180.–
 
-Pour chaque module de banque de données supplémentaire, en fonction du volume des données
-
 40.– à 60.–
-
-Bases de données de l’ensemble du TARGA sur
-CD-ROM à l’autorité cantonale, par année
-(y compris 6 mises à jour)
-
-150.—
-
-Exploitations spéciales sur des listes ou des
-supports de données
-
+150.–
 Selon le volume
 du travail
 
