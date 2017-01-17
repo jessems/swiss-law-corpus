@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "350"
 title: "Gesetz über die Luzerner Polizei"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/54501/de"
+version: "2017-01-18"
+source: "https://www.lexfind.ch/tolv/54503/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10238"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 350
 Gesetz
 über die Luzerner Polizei
 (PolG)
-vom 27. Januar 1998 (Stand 1. Januar 2016)
+vom 27. Januar 1998 (Stand 18. Januar 2017)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 20. Juni 1997 1, *
@@ -448,8 +448,7 @@ Nr. 350
 4
 
 Für die Anforderungen an die eingesetzten Personen gilt Artikel 287 StPO sinngemäss.
-Der Einsatz von Personen nach Artikel 287 Absatz 1b StPO ist ausgeschlossen. Für Stellung, Aufgaben und Pflichten der verdeckten Fahnderinnen und Fahnder sowie der
-Führungspersonen gelten die Artikel 291–294 StPO sinngemäss.
+Der Einsatz von Personen nach Artikel 287 Absatz 1b StPO ist ausgeschlossen. Für Stellung, Aufgaben und Pflichten der verdeckten Fahnderinnen und Fahnder sowie der Führungspersonen gelten die Artikel 291–294 StPO sinngemäss.
 5
 
 Die Beendigung des Einsatzes erfolgt nach den Bestimmungen von Artikel 297 Absätze 1a und c sowie 3 StPO.
@@ -695,8 +694,7 @@ Aufträge, die polizeiliches Handeln gemäss den §§ 9–21 bedingen, dürfen n
 § 29
 
 Bewilligungspflicht
-Wer gewerbsmässig Bewachungsaufträge ausführt, bedarf einer Bewilligung des
-zuständigen Departementes.
+Wer gewerbsmässig Bewachungsaufträge ausführt, bedarf einer Bewilligung des zuständigen Departementes.
 1
 
 § 30
@@ -793,20 +791,16 @@ Die Kosten des Polizeieinsatzes ab Beginn der Gewaltausübung werden zu höchste
 3
 
 Der Veranstalter wird nur kostenpflichtig, wenn er nicht über die erforderliche Bewilligung verfügt oder Bewilligungsauflagen vorsätzlich oder grobfahrlässig nicht eingehalten hat. Je nach Einhaltung der Bewilligungsauflagen ist der vom Veranstalter zu tragende Anteil zu reduzieren. Dem Veranstalter können höchstens 30 000 Franken in Rechnung gestellt werden.
+4
 
 12
 
+…*
 SRL Nr. 680
 
 14
 
 Nr. 350
-
-4
-
-Der Anteil, der von den an der Gewaltausübung beteiligten Personen zu tragen ist, wird
-zu gleichen Teilen auf die einzelnen Personen aufgeteilt. Einer einzelnen Person können
-höchstens 30 000 Franken in Rechnung gestellt werden.
 
 8 Schlussbestimmungen
 § 33
@@ -887,6 +881,7 @@ Ingress
 § 32 Abs. 2, b.
 § 32a
 § 32b
+§ 32b Abs. 4
 
 Beschlussdatum
 27.01.1998
@@ -920,6 +915,7 @@ Beschlussdatum
 22.06.2015
 22.06.2015
 22.06.2015
+18.01.2017
 
 Inkrafttreten
 01.08.1998
@@ -953,6 +949,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+18.01.2017
 
 Änderung
 Erstfassung
@@ -986,6 +983,7 @@ aufgehoben
 aufgehoben
 eingefügt
 eingefügt
+aufgehoben
 
 Fundstelle G
 K 1998 262 | G 1998 233
@@ -1019,6 +1017,7 @@ G 2015 229
 G 2015 229
 G 2015 229
 G 2015 229
+G 2017-048
 
 16
 
@@ -1057,6 +1056,7 @@ Beschlussdatum
 22.06.2015
 22.06.2015
 22.06.2015
+18.01.2017
 
 Inkrafttreten
 01.08.1998
@@ -1090,6 +1090,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+18.01.2017
 
 Element
 Erlass
@@ -1123,6 +1124,7 @@ Ingress
 § 32 Abs. 2, b.
 § 32a
 § 32b
+§ 32b Abs. 4
 
 Änderung
 Erstfassung
@@ -1156,6 +1158,7 @@ aufgehoben
 aufgehoben
 eingefügt
 eingefügt
+aufgehoben
 
 Fundstelle G
 K 1998 262 | G 1998 233
@@ -1189,3 +1192,4 @@ G 2015 229
 G 2015 229
 G 2015 229
 G 2015 229
+G 2017-048
