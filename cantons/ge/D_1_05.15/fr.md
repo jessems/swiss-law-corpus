@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 05.15"
 title: "Règlement sur l'établissement des états financiers"
 lang: "fr"
-version: "2016-03-02"
-source: "https://www.lexfind.ch/tolv/179887/fr"
+version: "2017-01-18"
+source: "https://www.lexfind.ch/tolv/179889/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31874"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ b) les autres entités soumises aux normes IPSAS de par la loi ou par décision 
 c) les entités qui ont opté volontairement pour l'application des normes IPSAS. (2)
 Temporel
 
-2 Le présent règlement est applicable aux opérations de bouclement des comptes portant sur les états financiers 2015. (2)
+2 Le présent règlement est applicable aux opérations de bouclement des comptes portant sur les états financiers 2016. (3)
 
 Chapitre II Normes comptables applicables
 Art. 3 Référentiel comptable principal
@@ -62,11 +62,10 @@ Section 1 Normes IPSAS et dérogations
 Art. 6 Normes IPSAS
 Normes applicables
 
-1 Les normes IPSAS applicables sont les normes publiées et en vigueur au 1 er janvier 2015, à savoir les normes IPSAS 1 à 14 et 16 à 32. (2)
+1 Les normes IPSAS applicables sont les normes publiées et en vigueur au 1 er janvier 2016, à savoir les normes IPSAS 1 à 14 et 16 à 32. (3)
 Normes non applicables par anticipation
 
-2 Les normes IPSAS 33, 34, 35, 36, 37 et 38 ainsi que les améliorations publiées postérieurement à l'entrée en vigueur du présent règlement ne sont pas applicables par
-anticipation.(1)
+2 Les normes IPSAS 33 à 39 ainsi que les améliorations publiées postérieurement à l'entrée en vigueur du présent règlement ne sont pas applicables par anticipation. (3)
 Liste
 
 3 L'annexe II, qui fait partie intégrante du présent règlement, établit la liste des normes IPSAS ainsi que le régime qui leur est applicable.
@@ -100,8 +99,8 @@ Art. 8 (2) Mise à disposition de moyens
 a) locaux ou terrains;
 b) prestations de services, notamment en matière de technologies de l'information, de tâches administratives ou de mise à disposition de personnel;
 c) moyens financiers, notamment sous forme de prêts ou de capitaux de dotation.
-
 2 Les avantages représentés par les moyens mis à disposition sont évalués selon les modalités suivantes :
+
 a) les mises à disposition de locaux et de terrains sont évaluées selon le loyer non facturé;
 b) les prestations de services sont évaluées selon le coût non facturé;
 c) les mises à disposition de moyens financiers sont évaluées selon la somme d’argent mobilisée à des conditions différentes de celles du marché.
@@ -125,6 +124,19 @@ Art. 13B(2) Restitution de résultats par les entités au bénéfice de contrats
 L'Etat comptabilise les créances afférentes aux restitutions de résultats dues en application des contrats de prestations uniquement l'année de l'échéance desdits contrats. La présente
 disposition ne s'applique qu'aux contrats de prestation dont l'échéance est postérieure à 2015.
 
+Section 3(3) Ressources affectées
+Art. 13C(3) Financements spéciaux et fonds affectés
+1 Les fonds affectés et financements spéciaux énumérés à l'annexe IV, faisant partie intégrante du présent règlement, sont gérés au bilan sans passage par les comptes de résultat ou
+d'investissement de l'Etat (approche dite « bilan/bilan »). Ils font l'objet d'une comptabilité distincte.
+2 Les fonds affectés et financements spéciaux énumérés à l'annexe IV font l'objet d'une publication séparée selon les règles édictées par le département des finances.
+Art. 13D(3) Libéralités de tiers affectées
+1 On entend par libéralités de tiers au sens du présent article les dispositions à titre gratuit effectuées par des tiers auxquelles sont attachées des charges quant à leur affectation et qui
+ne sont pas soumises à l'exigence d'une base légale. Elles peuvent consister en apports en espèce ou en nature.
+2 Le bénéficiaire des libéralités de tiers peut être soit l'Etat de Genève, soit, par analogie, une entité soumise au présent règlement.
+3 Si aucune durée n'est spécifiée dans l'acte de disposition, la durée de l'existence d'une charge liée à une libéralité est fixée à 75 ans, pour autant que, passé ce délai, il existe des
+raisons objectives pour décider de ne plus exécuter la charge.
+4 Les libéralités dont seuls les produits font l'objet d'une affectation peuvent voir leur capital entamé lorsque les dépenses engendrées ne sont plus couvertes.
+
 Chapitre IV Périmètre de consolidation
 Art. 14 Critères de consolidation
 1 Le périmètre de consolidation est défini selon les critères cumulatifs suivants :
@@ -147,12 +159,11 @@ Art. 17 Plan financier des entités consolidées
 Les entités faisant partie du périmètre de consolidation transmettent chaque année au département des finances, au plus tard le 31 juillet, leur plan financier à moyen terme, approuvé
 par leurs organes compétents.
 
-Chapitre V Organisation
+Chapitre V(3) Organisation et compétences
 Art. 18 Bouclement des comptes
 1 L'Etat et les entités du périmètre de consolidation effectuent le bouclement annuel de leurs comptes au 31 décembre.
-2 L'Etat effectue un bouclement intermédiaire de ses comptes individuels en cours d'année.
-3 Les subventions d'investissement octroyées par l'Etat aux Hôpitaux universitaires de Genève peuvent être comptabilisées sur la base de décomptes arrêtés à fin octobre, en accord
-avec leur département de tutelle.
+2 Le département des finances édicte chaque année un calendrier de bouclement se déroulant sur plusieurs mois et visant à renforcer la fiabilité des informations utilisées pour le
+pilotage des finances de l'Etat en cours d'année.(3)
 Art. 19 Système de contrôle interne des états financiers
 1 Les états financiers individuels et consolidés de l’Etat sont dotés d’un système de contrôle interne visant à s’assurer qu’ils sont exempts de toutes erreurs ou anomalies significatives.
 2 Les entités faisant partie du périmètre de consolidation attestent de l’existence d’un système de contrôle interne de leurs états financiers lorsqu’elles soumettent à l'Etat les données
@@ -160,146 +171,245 @@ nécessaires à la consolidation.
 Art. 20 Approbation et publication des états financiers
 1 Le département des finances prépare les projets de loi approuvant les états financiers individuels et consolidés de l'Etat, de manière à ce qu'ils soient approuvés par le Conseil d'Etat
 avant le 31 mars. Les états financiers et le rapport de l’organe de révision sont annexés au projet de loi approuvant les états financiers.
-2 Les départements de tutelle des entités faisant partie du périmètre de consolidation préparent les projets de loi approuvant les états financiers de l’entité, de manière à ce qu'ils soient
-approuvés par le Conseil d'Etat avant le 30 avril. Les états financiers dûment approuvés par l’organe d'administration et le rapport de l'organe de révision sont annexés au projet de loi
-approuvant les états financiers.
+2 Les départements chargés de la surveillance des entités visées par l'article 58, lettre h, de la loi sur la gestion administrative et financière de l'Etat, du 4 octobre 2013, préparent les
+projets de loi approuvant les états financiers de l'entité de manière à ce qu'ils soient approuvés par le Conseil d'Etat avant le 30 avril.(3) Les états financiers dûment approuvés par
+l’organe d'administration et le rapport de l'organe de révision sont annexés au projet de loi approuvant les états financiers.
 3 La publication des états financiers individuels et consolidés de l’Etat intervient le jour de leur présentation par le Conseil d’Etat à la commission des finances du Grand Conseil.
-Art. 21 Directives d'exécution et manuel comptable
-Le département des finances est chargé d'édicter les directives transversales nécessaires à l'exécution du présent règlement, dont font notamment partie :
+Art. 21(3) Autres compétences
+1 Le Conseil d'Etat approuve les reclassements de biens immobiliers au bilan entre les patrimoines administratif et financier.
+2 Le département des finances édicte les directives transversales nécessaires à l'exécution du présent règlement, soit notamment :
 a) le Manuel de comptabilité de l'Etat de Genève;
-b) les directives en matière de contrôle interne transversal et de contrôle de gestion transversal.
+b) les directives en matière de contrôle interne transversal et de contrôle de gestion transversal;
+c) le calendrier de bouclement mentionné à l'article 18, alinéa 2.
 
 Chapitre VI Dispositions finales et transitoires
 Art. 22 Clause abrogatoire
 Le règlement sur l’établissement des états financiers, du 6 novembre 2013, est abrogé.
 Art. 23 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
-Annexe 1 Périmètre de consolidation
+Annexe I Périmètre de consolidation
 Tableau des entités consolidées
 N°
 
 Entités consolidées
-Etablissements de droit public
 
 Méthode de consolidation
 
+Etablissements de droit public
 1 Services industriels de Genève (SIG)
+
 Intégration globale
+
 2 Hôpitaux universitaires de Genève (HUG)
+
 Intégration globale
+
 3 Aéroport international de Genève (AIG)
+
 Intégration globale
+
 4 Transports publics genevois (TPG)
+
 Intégration globale
+
 5 Université de Genève (UNIGE)
+
 Intégration globale
+
 6 Hospice général (HG)
+
 Intégration globale
+
 7 Institution de maintien, d’aide et de soins à domicile (IMAD)
+
 Intégration globale
+
 Fondations de droit public
 8 Fondation des parkings (FdP)
+
 Intégration globale
+
 9 Fondation pour les terrains industriels de Genève (FTI)
+
 Intégration globale
-10 Fondation pour la promotion du logement bon marché et de l'habitat coopératif (FPLC)
-Intégration globale
+
+10 Fondation pour la promotion du logement bon marché et de l'habitat coopératif (FPLC) Intégration globale
 Fondations immobilières de droit public
 11 Fondation HBM Camille Martin
+
 Intégration globale
+
 12 Fondation HBM Emma Kammacher
+
 Intégration globale
+
 13 Fondation HBM Jean Dutoit
+
 Intégration globale
+
 14 Fondation HBM Emile Dupont
+
 Intégration globale
+
 15 Fondation René et Kate Block
+
 Intégration globale
+
 Fondation de droit privé
 16 Fondation des immeubles pour les organisations internationales (FIPOI)
+
 Mise en équivalence
-Société anonyme
+
+Sociétés anonymes(3)
 17 Palexpo SA
+
 Intégration globale
+
+18 Ports Francs et Entrepôts de Genève SA
+
+Intégration globale(3)
+
 B. Cas particulier : motif d'exclusion de la Banque cantonale de Genève (BCGe)
 La Banque cantonale de Genève est exclue du périmètre de consolidation du fait que ses prestations ne font pas partie de l'une des politiques publiques publiées au budget (art. 14, al.
 1, lettre b).
 Annexe II Tableau des normes IPSAS applicables (sous réserve des dérogations prévues à l'article 7) (1)
 N°
 
-Statut au 01.02.2015 (1)
+Statut au 01.01.2016 (3)
 
 Libellé
 
 1 Présentation des états financiers
-Publiée, en vigueur
-2 Tableau des flux de trésorerie
-Publiée, en vigueur
-3 Méthodes comptables, changements d'estimations comptables et erreurs
-Publiée, en vigueur
-4 Effets des variations des cours des monnaies étrangères
-Publiée, en vigueur
-5 Coûts d'emprunts
-Publiée, en vigueur
-6 Etats financiers consolidés et individuels
-Publiée, en vigueur
-7 Participations dans des entités associées
-Publiée, en vigueur
-8 Participations dans des coentreprises
-Publiée, en vigueur
-9 Produit des opérations avec contrepartie directe
-Publiée, en vigueur
-10 Information financière dans les économies hyperinflationnistes
-Publiée, en vigueur
-11 Contrats de construction
-Publiée, en vigueur
-12 Stocks
-Publiée, en vigueur
-13 Contrats de location
-Publiée, en vigueur
-14 Evénements postérieurs à la date de reporting
-Publiée, en vigueur
-15 –
-–
-16 Immeubles de placement
-Publiée, en vigueur
-17 Immobilisations corporelles
-Publiée, en vigueur
-18 Information sectorielle
-Publiée, en vigueur
-19 Provisions, passifs éventuels et actifs éventuels
-Publiée, en vigueur
-20 Information relative aux parties liées
-Publiée, en vigueur
-21 Dépréciation d'actifs non générateurs de trésorerie
-Publiée, en vigueur
-22 Présentation d'informations financières sur le secteur des administrations publiques
+
 Publiée, en vigueur
 
+2 Tableau des flux de trésorerie
+
+Publiée, en vigueur
+
+3 Méthodes comptables, changements d'estimations comptables et erreurs
+
+Publiée, en vigueur
+
+4 Effets des variations des cours des monnaies étrangères
+
+Publiée, en vigueur
+
+5 Coûts d'emprunts
+
+Publiée, en vigueur
+
+6 Etats financiers consolidés et individuels
+
+Publiée, en vigueur
+
+7 Participations dans des entités associées
+
+Publiée, en vigueur
+
+8 Participations dans des coentreprises
+
+Publiée, en vigueur
+
+9 Produit des opérations avec contrepartie directe
+
+Publiée, en vigueur
+
+10 Information financière dans les économies hyperinflationnistes
+
+Publiée, en vigueur
+
+11 Contrats de construction
+
+Publiée, en vigueur
+
+12 Stocks
+
+Publiée, en vigueur
+
+13 Contrats de location
+
+Publiée, en vigueur
+
+14 Evénements postérieurs à la date de reporting
+
+Publiée, en vigueur
+
+15 –
+
+–
+
+16 Immeubles de placement
+
+Publiée, en vigueur
+
+17 Immobilisations corporelles
+
+Publiée, en vigueur
+
+18 Information sectorielle
+
+Publiée, en vigueur
+
+19 Provisions, passifs éventuels et actifs éventuels
+
+Publiée, en vigueur
+
+20 Information relative aux parties liées
+
+Publiée, en vigueur
+
+21 Dépréciation d'actifs non générateurs de trésorerie
+
+Publiée, en vigueur
+
+22 Présentation d'informations financières sur le secteur des administrations publiques Publiée, en vigueur
 23 Produits des opérations sans contrepartie directe (impôts et transferts)
+
 Publiée, en vigueur
+
 24 Présentation de l'information budgétaire dans les états financiers
+
 Publiée, en vigueur
+
 25 Avantages au personnel
+
 Publiée, en vigueur
+
 26 Dépréciation d'actifs générateurs de trésorerie
+
 Publiée, en vigueur
+
 27 Agriculture
+
 Publiée, en vigueur
+
 28 Instruments financiers : présentation
+
 Publiée, en vigueur
+
 29 Instruments financiers : comptabilisation et évaluation
+
 Publiée, en vigueur
+
 30 Instruments financiers : information à fournir
+
 Publiée, en vigueur
+
 31 Immobilisations incorporelles
+
 Publiée, en vigueur
+
 32 Accords de concession de services : concédant
+
 Publiée, en vigueur
+
 33 Première adoption des normes IPSAS basées sur la comptabilité d'exercice
-34 Etats financiers individuels
 
 Publiée, non en vigueur (non applicable par anticipation) (1)
+
+34 Etats financiers individuels
+
 Publiée, non en vigueur (non applicable par anticipation) (1)
 
 35 Etats financiers consolidés
@@ -307,14 +417,20 @@ Publiée, non en vigueur (non applicable par anticipation) (1)
 Publiée, non en vigueur (non applicable par anticipation) (1)
 
 36 Participations dans les sociétés associées et les entreprises conjointes
-37 Accords conjoints
 
 Publiée, non en vigueur (non applicable par anticipation) (1)
+
+37 Accords conjoints
+
 Publiée, non en vigueur (non applicable par anticipation) (1)
 
 38 Informations à fournir sur les participations dans d’autres entités
 
 Publiée, non en vigueur (non applicable par anticipation) (1)
+
+39 Avantages du personnel
+
+Publiée, non en vigueur (non applicable par anticipation) (3)
 
 Annexe III Référentiels comptables applicables aux entités
 N°
@@ -325,47 +441,124 @@ Référentiel comptable
 
 Etablissements de droit public
 1 Services industriels de Genève (SIG)
+
 IFRS
+
 2 Hôpitaux universitaires de Genève (HUG)
+
 IPSAS*
+
 3 Aéroport international de Genève (AIG)
+
 IFRS
+
 4 Transports publics genevois (TPG)
+
 IPSAS*
+
 5 Université de Genève (UNIGE)
+
 IPSAS*
+
 6 Hospice général (HG)
+
 IPSAS*
+
 7 Institution de maintien, d’aide et de soins à domicile (IMAD)
+
 IPSAS*
+
 Fondations de droit public
 8 Fondation des parkings (FdP)
+
 IPSAS*
+
 9 Fondation pour les terrains industriels de Genève (FTI)
+
 IFRS
-10 Fondation pour la promotion du logement bon marché et de l'habitat coopératif (FPLC)
-IPSAS*
+
+10 Fondation pour la promotion du logement bon marché et de l'habitat coopératif (FPLC) IPSAS*
 Fondations immobilières de droit public
 11 Fondation HBM Camille Martin
+
 IPSAS*
+
 12 Fondation HBM Emma Kammacher
+
 IPSAS*
+
 13 Fondation HBM Jean Dutoit
+
 IPSAS*
+
 14 Fondation HBM Emile Dupont
+
 IPSAS*
+
 15 Fondation René et Kate Block
+
 IPSAS*
+
 Fondations de droit privé
 16 Fondation des immeubles pour les organisations internationales (FIPOI)
+
 IPSAS
+
 Sociétés anonymes(2)
 17 Palexpo SA
+
 IPSAS*
+
 18 Ports Francs et Entrepôts de Genève SA
-IPSAS* : IPSAS à l’exception des dérogations édictées par le Conseil d’Etat
 
 IFRS pour les PME (2)
+
+IPSAS* : IPSAS à l’exception des dérogations édictées par le Conseil d’Etat
+Annexe IV(3) Fonds affectés et financements spéciaux gérés au bilan dans une comptabilité distincte
+N°
+
+Dénomination
+
+Référence légale
+
+1 Fonds cantonal pour la gestion des déchets
+
+L 1 20
+Loi sur la gestion des déchets (LGD), du 20 mai 1999
+
+2 Fonds viti-vinicole
+
+M 2 50
+Loi sur la viticulture (LVit), du 17 mars 2000
+
+3 Fonds de promotion agricole
+
+M 2 05
+Loi sur la promotion de l'agriculture (LPromAgr), du 21 octobre 2004
+
+4 Fonds de rééquipement des centres de formation professionnelle
+
+C 1 11
+Loi sur la création de 2 fonds propres affectés pour chaque centre de formation professionnelle
+(LFPCFP), du 14 novembre 2014
+
+5 Fonds de course des centres de formation professionnelle
+
+C 1 11
+Loi sur la création de 2 fonds propres affectés pour chaque centre de formation professionnelle
+(LFPCFP), du 14 novembre 2014
+
+6 Fonds constitué aux fins d’améliorer les conditions sociales de la
+profession de chauffeur de taxi
+
+H 1 30
+Loi sur les taxis et limousines (transport professionnel de personnes au moyen de voitures
+automobiles) (LTaxis), du 21 janvier 2005
+
+7 Fonds de compensation des mesures d'aménagement du territoire
+
+L 1 30
+Loi d'application de la loi fédérale sur l'aménagement du territoire (LaLAT), du 4 juin 1987
 
 RSG
 
@@ -391,9 +584,16 @@ Entrée en vigueur
 
 02.03.2016
 
+11.01.2017
+
+18.01.2017
+
 Modifications :
 1. n. : (d. : 7/1b-c >> 7/1c-d) 7/1b, 13A, annexe II (ch. 33, 34, 35, 36. 37, 38);
 n.t. : 2, 6/2, 7/3b, annexe II (intitulé, barre de titre)
 2. n. : 7/1e, 7/1f, 7A, 13B, annexe III (ch. 18);
 n.t. : 1/a, 2/1a, 2/2, 6/1, 7/1a, 8, annexe III (5 e sous-titre);
 a. : 2/1b (d. : 2/1c-d >> 2/1b-c), 7/3
+3. n. : section 3 du chap. III, 13C, 13D, annexe I (tableau A, ch. 18), annexe II (ch. 39), annexe IV;
+n.t. : 2/2, 6/1, 6/2, chap. V, 18/2, 20/2 phr. 1, 21, annexe I (tableau A, 5 e sous-titre), annexe II (intitulé, barre de titre);
+a. : 18/3
