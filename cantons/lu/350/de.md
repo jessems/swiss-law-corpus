@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "350"
 title: "Gesetz über die Luzerner Polizei"
 lang: "de"
-version: "2016-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/350/versions/2580/show_as_json"
+version: "2017-01-18"
+source: "https://srl.lu.ch/api/de/texts_of_law/350/versions/2971/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10238"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Luzerner Polizei
 
 (PolG)
 
-vom 27.01.1998 (Stand 01.01.2016)
+vom 27.01.1998 (Stand 18.01.2017)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -410,7 +410,7 @@ einen Rechtsbeistand bestellen, wenn gegen sie wegen einer Handlung, die sie in 
 
 <sup>3</sup> Der Veranstalter wird nur kostenpflichtig, wenn er nicht über die erforderliche Bewilligung verfügt oder Bewilligungsauflagen vorsätzlich oder grobfahrlässig nicht eingehalten hat. Je nach Einhaltung der Bewilligungsauflagen ist der vom Veranstalter zu tragende Anteil zu reduzieren. Dem Veranstalter können höchstens 30 000 Franken in Rechnung gestellt werden.
 
-<sup>4</sup> Der Anteil, der von den an der Gewaltausübung beteiligten Personen zu tragen ist, wird zu gleichen Teilen auf die einzelnen Personen aufgeteilt. Einer einzelnen Person können höchstens 30 000 Franken in Rechnung gestellt werden.
+<sup>4</sup> … \*
 
 # 8 Schlussbestimmungen
 
@@ -465,6 +465,7 @@ K 1998 262 | G 1998 233
 | § 32 Abs. 2, b. | 22.06.2015 | 01.01.2016 | aufgehoben | G 2015 229 |
 | § 32a | 22.06.2015 | 01.01.2016 | eingefügt | G 2015 229 |
 | § 32b | 22.06.2015 | 01.01.2016 | eingefügt | G 2015 229 |
+| § 32b Abs. 4 | 18.01.2017 | 18.01.2017 | aufgehoben | G 2017-048 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -501,6 +502,7 @@ K 1998 262 | G 1998 233
 | 22.06.2015 | 01.01.2016 | § 32 Abs. 2, b. | aufgehoben | G 2015 229 |
 | 22.06.2015 | 01.01.2016 | § 32a | eingefügt | G 2015 229 |
 | 22.06.2015 | 01.01.2016 | § 32b | eingefügt | G 2015 229 |
+| 18.01.2017 | 18.01.2017 | § 32b Abs. 4 | aufgehoben | G 2017-048 |
 
 [^1]: GR 1997 876
 [^2]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde im Titel sowie in den §§ 1–5, 8–11, 15–17, 19–21, 23-28, 31 und 32 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
