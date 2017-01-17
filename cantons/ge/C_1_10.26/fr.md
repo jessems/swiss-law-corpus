@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.26"
 title: "Règlement du cycle d'orientation"
 lang: "fr"
-version: "2016-08-29"
-source: "https://www.lexfind.ch/tolv/179817/fr"
+version: "2017-01-18"
+source: "https://www.lexfind.ch/tolv/179818/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31862"
 format: "pdf"
 ---
@@ -73,6 +73,9 @@ Art. 4 (8) Direction d'établissement
 1 Chaque établissement est placé sous la responsabilité d'un directeur, assisté de doyens.
 2 Le directeur assume, en collaboration avec les membres du conseil de direction, et selon la nature et les structures particulières de l’établissement, l'organisation, l’animation
 pédagogique, le contrôle de l'enseignement et la gestion administrative et financière de l’établissement dont il exerce la direction.
+3 Il peut être chargé de l’inspection des écoles privées, qui sont tenues de se conformer au plan d'études romand et à ses spécificités cantonales. Demeurent réservées les exigences
+particulières des écoles privées à vocation internationale qui dispensent un ou plusieurs programmes nationaux ou internationaux compatibles avec un enseignement de base au sens
+de l’article 62 de la Constitution fédérale, du 18 avril 1999.(10)
 Art. 4A (8) Doyens
 Le doyen, par délégation du directeur d'établissement, assure la direction pédagogique et la gestion administrative d'une école, d'un domaine, d'une année de scolarité, d'un
 regroupement ou d’une section ou d’un type d’enseignement. Il fait partie du conseil de direction de l'établissement.
@@ -90,10 +93,10 @@ discipline.
 3 Il est tenu de suivre le plan d'études romand et ses spécificités cantonales et de se conformer aux instructions pédagogiques et administratives qu'il reçoit de la direction de l'école,
 ainsi qu'à son cahier des charges.
 Art. 7 Responsabilité du maître de classe ou de groupe (8)
+
 1 Le maître de classe ou de groupe veille à la bonne marche de sa classe ou de son groupe. (8)
 2 Cette responsabilité exige de lui notamment :
 a) une conception globale de la vie et de l'organisation de sa classe;
-
 b) la connaissance de la situation particulière de ses élèves, qu'il aide à surmonter les difficultés rencontrées dans leurs études et dont il apprécie d'une manière continue
 l'évolution scolaire.(8)
 3 Cette responsabilité est assumée :
@@ -170,11 +173,11 @@ l'enseignement primaire. Ces regroupements visent à l'atteinte des niveaux d'at
 2 Les 10 e et 11e années sont organisées en sections. Les élèves y ont accès en fonction de leurs choix d’orientation et des résultats obtenus à la fin de leur 9 e ou de leur 10 e année.
 Ces 2 années comprennent les sections suivantes :
 a) communication et technologie (CT) : orientation certificats fédéraux de capacité, hormis celui de commerce; maturité professionnelle après obtention du certificat fédéral de
+
 capacité; attestation fédérale;
 b) langues vivantes et communication (LC) : orientation certificat de culture générale et maturité spécialisée; certificat de formation commerciale à plein temps; certificats fédéraux
 de capacité et maturité professionnelle après obtention du certificat fédéral de capacité;
 c) littéraire-scientifique avec profil latin ou langues vivantes ou sciences (LS) : orientation maturité gymnasiale; maturité professionnelle intégrée; certificat de culture générale et
-
 maturité spécialisée; certificat de formation commerciale à plein temps; certificats fédéraux de capacité et maturité professionnelle après obtention du certificat fédéral de
 capacité.(8)
 Art. 21 Organisation pédagogique
@@ -254,10 +257,10 @@ Art. 29 Admission en 9 e
 3 Les normes d'accès aux 3 regroupements sont les suivantes :
 a) accèdent au regroupement 1 les élèves qui ont obtenu une note égale ou supérieure à 3,0 dans chacune des disciplines de passage;
 b) accèdent au regroupement 2 les élèves qui ont obtenu un total minimal de 11,5 avec chacune des 3 notes de passage égale ou supérieure à 3,5;
+
 c) accèdent au regroupement 3 les élèves qui ont obtenu un total minimal de 14,0 avec chacune des 3 notes de passage égale ou supérieure à 4,0.
 Art. 30 Admissions particulières
 1 L'admission au cycle d'orientation des élèves qui n'ont pas obtenu au moins la note de 3,0 dans l'une des 3 disciplines de passage à l'issue de l'enseignement primaire est examinée
-
 de cas en cas par le cycle d'orientation de concert avec l'enseignement primaire et, si nécessaire, l'office médico-pédagogique (enseignement spécialisé) pour envisager la
 scolarisation la plus adéquate, qui doit tenir compte notamment des éléments suivants : (8)
 a) les résultats annuels, les évaluations communes;
@@ -335,10 +338,10 @@ Art. 40 Epreuves communes
 classe à un moment donné, par rapport aux objectifs d'apprentissage et aux attentes définies dans le plan d'études romand et ses spécificités cantonales et par rapport aux autres
 élèves du canton.(8)
 2 L'évaluation commune prend la forme des épreuves communes qui portent notamment sur les disciplines principales.
+
 3 Les épreuves communes sont élaborées par des commissions de travail auxquelles participent des enseignants, sous la responsabilité de la direction générale. (8)
 4 Elles sont passées par l'ensemble des élèves des classes régulières d'une année. Le calendrier et le champ des épreuves communes sont communiqués préalablement aux élèves
 et à leurs parents.(8)
-
 5 Les épreuves communes entrent dans la composition de la moyenne selon les directives de la direction générale.
 6 Les résultats sont communiqués aux parents et apparaissent dans le bulletin scolaire. (8)
 
@@ -423,11 +426,11 @@ niveau d'attentes immédiatement supérieur dans l'une de ces disciplines peuven
 l'engagement de l'élève.
 Art. 49 Elèves en grandes difficultés scolaires de regroupement 1 et des classes de CT
 1 La prise en charge des élèves en grandes difficultés scolaires concerne l’ensemble de la communauté scolaire. Elle doit être envisagée d’abord du point de vue pédagogique.
+
 2 Les enseignants d’une classe accueillant des élèves en grandes difficultés scolaires bénéficient de temps de concertation pour mettre en place objectifs et modalités de prise en
 charge et discuter des difficultés rencontrées. Ils peuvent suivre des formations spécifiques pour l’enseignement à ce type d’élèves. Lorsque c’est nécessaire, ils bénéficient de
 l’accompagnement régulier par le psychologue de l’établissement qui peut être invité à participer aux séances de concertation.(8)
 3 En 10e ou 11 e CT, l’élève admis par dérogation suite à un échec grave peut exceptionnellement être dispensé de suivre une discipline (en principe une langue seconde) au profit d'un
-
 approfondissement du reste de la formation. Cette mesure dérogatoire individuelle prise par la direction d'école fait l’objet d’une formalisation avec l’élève et ses parents qui sont
 clairement informés des conséquences sur la suite du parcours de formation. (8)
 4 Une directive de la direction générale définit les modalités relatives aux dispenses et à leur suivi ainsi que les conditions de telles prises en charge, par exemple équipe restreinte
@@ -514,11 +517,11 @@ de l’école qui le connaissent.
 Art. 57 Certificat
 1 Le certificat est décerné par la direction, sur proposition du conseil de classe, à l’élève qui remplit simultanément les 3 critères suivants :
 a) une moyenne générale de travail au moins égale à 5,0; (5)
+
 b) une moyenne annuelle au moins égale à 4,0 dans chaque discipline;
 c) un comportement satisfaisant.
 2 La direction, en particulier sur proposition du conseil de classe, peut accorder un certificat par dérogation, si des circonstances ou si les efforts particuliers fournis par l'élève méritent
 un tel encouragement.
-
 Art. 58 Refus de certificat
 La direction, le cas échéant sur proposition du conseil de classe, peut priver du certificat un élève qui a commis un écart grave de comportement tel qu’une violence verbale ou
 physique envers un élève ou un adulte, une atteinte aux biens d’autrui, l’inobservation d’une consigne touchant à la sécurité.
@@ -596,9 +599,9 @@ Art. 65B(8) Absences aux leçons d’éducation physique
 de la part de son enseignant d'éducation physique, se présenter au cours, et ce même s’il est au bénéfice d’un certificat médical.
 2 Lorsqu’une absence au cours d’éducation physique dure plus de 2 semaines, l’élève présente sans délai à son maître d’éducation physique un certificat médical qui précise si
 l'incapacité est totale ou partielle et le cas échéant les exercices adaptés à son état.
+
 3 Un certificat médical portant la mention « durée indéterminée » ou « jusqu'à nouvel avis » est valable au maximum pendant 1 mois. Le cas échéant, l'élève concerné doit présenter
 personnellement un nouveau certificat médical à son maître d'éducation physique.
-
 Art. 66(8) Demandes de congé
 1 Un congé peut exceptionnellement être accordé par la direction de l'établissement, après examen de son bien-fondé dans l’intérêt de l’élève et de l’institution.
 2 A cette fin, les parents sont tenus d'adresser à la direction du collège une demande de congé écrite et motivée, le cas échéant avec pièce justificative à l'appui.
@@ -676,9 +679,9 @@ Art. 76(1) Recours hiérarchique
 a) d'une orientation scolaire;
 b) d'une promotion à l'année de scolarité suivante; (8)
 c) de l'obtention du certificat.
+
 6 L'autorité qui a pris la décision doit la reconsidérer dans les cas visés par la loi sur la procédure administrative, du 12 septembre 1985.
 Art. 77(1) Recours à la chambre administrative de la Cour de justice (2)
-
 1 Les décisions de la direction générale et celles du conseil de discipline peuvent faire l'objet d'un recours à la chambre administrative de la Cour de justice. (5)
 2 Le délai de recours est de 30 jours pour les décisions finales et de 10 jours pour les décisions incidentes.
 3 L'article 76, alinéas 4 et 5, est applicable.
@@ -732,3 +735,5 @@ n.t. : chap. I, 1 (note), 1/2, 2/2b, 3/1, 3/2e, 4, 5/1, 6, 7 (note), 7/1, 7/2, 7
 a. : 18, 26, 33, 67/3
 9. n.t. : 4°cons.
 29.06.2016 29.08.2016
+10. n. : 4/3
+11.01.2017 18.01.2017
