@@ -4,8 +4,8 @@ sr: "196.127.58"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/324"
 title: "Ordonnance du 25 mai 2016 de blocage de valeurs patrimoniales dans le contexte de la Tunisie (O-Tunisie)"
 lang: "fr"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/324/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-324-20160701-fr-pdf-a.pdf"
+version: "2017-01-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/324/20170119/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-324-20170119-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 de blocage de valeurs patrimoniales dans le contexte
 de la Tunisie
 (O-Tunisie)
-du 25 mai 2016 (Etat le 1er juillet 2016)
+du 25 mai 2016 (Etat le 19 janvier 2017)
 
 Le Conseil fédéral suisse,
 vu les art. 3 et 30 de la loi du 18 décembre 2015 sur les valeurs patrimoniales
@@ -67,15 +67,24 @@ Valeurs patrimoniales d’origine illicite
 
 Entrée en vigueur et durée de validité
 
-La présente ordonnance de blocage entre en vigueur le 1er juillet 2016 et a effet
+1 La présente ordonnance de blocage entre en vigueur le 1er juillet 2016 et a effet
+
 jusqu’au 18 janvier 2017.
+2 La durée de validité de la présente ordonnance est prolongée jusqu’au 18 janvier
+
+2018.2
 
 2
+
+2
+
+Introduit par le ch. I de l’O du 9 déc. 2016, en vigueur depuis le 19 janv. 2017
+(RO 2016 4821).
 
 O-Tunisie
 
 196.127.58
-Annexe
+Annexe3
 (art. 1)
 
 Personnes politiquement exposées à l’étranger et proches
@@ -93,11 +102,6 @@ Leïla Bent Mohamed ben Rhouma TRABELSI
 de nationalité tunisienne, née le 24 octobre 1956 à
 Tunis, fille de Saida DHERIF, mariée à Zine El Abidine
 BEN ALI
-
-Moncef Ben Mohamed ben Rhouma TRABELSI
-
-de nationalité tunisienne, né le 4 mars 1944 à Tunis,
-fils de Saida DHRlF, marié avec Yamina SOUIAÏ
 
 Mohamed Ben Moncef ben Mohamed TRABELSI
 
@@ -146,12 +150,6 @@ Ennacer Ben Mohamed TRABELSI
 de nationalité tunisienne, né le 26 août 1974 à Tunis,
 fils de Néjia JERIDI
 
-Mohamed Adel Ben Mohamed
-TRABELSI
-
-de nationalité tunisienne, né le 26 avril 1950 à Tunis,
-fils de Saïda DHRlF, marié à Souad BEN JEMIAI
-
 Mohamed Mourad Ben Mohamed
 Ben Rhouma TRABELSI
 
@@ -170,16 +168,21 @@ Ben Mohamed MEHREZI
 de nationalité tunisienne, né le 5 septembre 1959 à La
 Marsa, fils de Fatma SFAR, marié à Samira TRABELSI
 
+Nefissa Bent Mohamed Ben Rhouma TRABELSI
+
+de nationalité tunisienne, née le 1er février 1960, fille de
+Saïda DHRIF, mariée à Habib ZAKIZ
+
+3
+
+Mise à jour selon le ch. I de l’O du DFAE du 21 déc. 2016, en vigueur depuis le
+19 janv. 2017 (RO 2017 1).
+
 3
 
 196.127.58
 
 Valeurs patrimoniales d’origine illicite
-
-Nefissa Bent Mohamed Ben Rhouma TRABELSI
-
-de nationalité tunisienne, née le 1er février 1960, fille de
-Saïda DHRIF, mariée à Habib ZAKIZ
 
 Habib ben Gaddour ben Mustapha
 BEN ZAKIZ
@@ -287,17 +290,17 @@ de nationalité tunisienne, née le 18 septembre 1956 à
 Sousse, fille de Selma HASSEN, mariée à Sadok Habib
 MEHIRI
 
-4
-
-O-Tunisie
-
-196.127.58
-
 Slaheddine ben Haj Hamda ben
 Hadj Hassen BEN ALI
 
 de nationalité tunisienne, né le 28 octobre 1938, fils de
 Selma HASSEN, veuf de Selma MANSOUR
+
+4
+
+O-Tunisie
+
+196.127.58
 
 Kaies Ben Slaheddine ben Hadj
 Hamda BEN ALI
@@ -369,12 +372,6 @@ BEN ALI
 
 de nationalité tunisienne, né le 16 avril 1971 à Paris,
 fils de Paulette Hazette, marié avec Amel SAÏD
-
-Sofiane ben Habib ben Hadj Hamda
-BEN ALI
-
-de nationalité tunisienne, né le 28 août 1974 à Tunis,
-fils de Leïla DEROUICHE
 
 5
 
