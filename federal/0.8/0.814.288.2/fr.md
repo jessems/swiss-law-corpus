@@ -4,8 +4,8 @@ sr: "0.814.288.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652"
 title: "Protocole de 1978 relatif à la Convention internationale de 1973 pour la prévention de la pollution par les navires, du 17 février 1978 (avec annexes)"
 lang: "fr"
-version: "2013-12-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652/20131224/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1652_1652_1652-20131224-fr-pdf-a.pdf"
+version: "2017-01-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652/20170119/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1652_1652_1652-20170119-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,9 +21,7 @@ Approuvé par l’Assemblée fédérale le 9 mars 19871
 Instrument d’adhésion déposé par la Suisse le 15 décembre 1987
 Entré en vigueur pour la Suisse le 15 mars 1988
 
-(Etat le 24
-
-décembre 2013)
+(Etat le 19 janvier 2017)
 
 Les Parties au présent Protocole,
 reconnaissant que la Convention internationale de 1973 pour la prévention de la pollution par les navires peut contribuer de manière appréciable à la protection du
@@ -40,6 +38,7 @@ estimant que le meilleur moyen de réaliser ces objectifs est de conclure un Pro
 relatif à la Convention internationale de 1973 pour la prévention de la pollution par
 les navires,
 sont convenues de ce qui suit:
+
 Art. I
 
 Obligations générales
@@ -59,10 +58,9 @@ RO 1988 1652; FF 1986 II 741
 1
 Art. 3 let. a de l’AF du 9 mars 1987 (RO 1988 1240).
 2
-N’étant pas publiée au RO, cette annexe et ses mod. ne figurent pas dans le présent
-recueil. Des tirés à part peuvent être obtenus auprès de l’Office fédéral des constructions
-et de la logistique, Publications fédérales, 3003 Berne, ou par internet:
-www.publicationsfederales.ch. (voir RO 1989 636, 1993 2522).
+Cette annexe n’est pas publiée au RO (RO 1989 636, 1993 2522). Commande: Office
+fédéral des constructions et de la logistique, Publications fédérales, 3003 Berne, ou
+www.publicationsfederales.ch.
 
 1
 
@@ -100,25 +98,18 @@ par le suivant:
 conception, la construction, l’armement et l’exploitation des navires transportant des substances nuisibles conformément aux dispositions des règles,
 en vue de sa diffusion aux Parties qui la porteront à la connaissance de leurs
 fonctionnaires. L’Autorité doit donc notifier à l’Organisation les responsabilités spécifiques confiées aux inspecteurs désignés ou aux organismes reconnus et les conditions de l’autorité qui leur a été déléguée.»
-
-3
-
-2
-
-Depuis le 22 mai 1982, l’Organisation porte le nom d’«Organisation Maritime
-Internationale».
-
-Prévention de la pollution par les navires. Prot. de 1978
-
 Art. IV
-
-0.814.288.2
 
 Signature, ratification, acceptation, approbation et adhésion
 
 1. Le présent Protocole est ouvert à la signature, au siège de l’Organisation, du
 1er juin 1978 au 31 mai 1979 et reste ensuite ouvert à l’adhésion. Les Etats peuvent
 devenir Parties au présent Protocole par:
+
+3
+
+2
+
 a)
 
 signature sans réserve quant à la ratification, l’acceptation ou l’approbation;
@@ -129,7 +120,14 @@ b)
 signature sous réserve de ratification, d’acceptation ou d’approbation, suivie
 de ratification, d’acceptation ou d’approbation; ou
 
+Depuis le 22 mai 1982, l’Organisation porte le nom d’Organisation Maritime
+Internationale.
+
+Prévention de la pollution par les navires. Prot. de 1978
+
 c)
+
+0.814.288.2
 
 adhésion.
 
@@ -168,13 +166,7 @@ du Secrétaire général de l’Organisation.
 3. La dénonciation prend effet douze mois après la date à laquelle le Secrétaire
 général de l’Organisation en a reçu notification, ou à l’expiration de tout autre délai
 plus long spécifié dans la notification.
-
-3
-
-0.814.288.2
 Art. VIII
-
-Protection de l’équilibre écologique
 
 Dépositaire
 
@@ -184,7 +176,16 @@ Dépositaire
 a)
 
 informe tous les Etats qui ont signé le présent Protocole ou qui y adhèrent:
-i) de toute signature nouvelle ou de tout dépôt d’instrument nouveau de
+
+3
+
+0.814.288.2
+
+Protection de l’équilibre écologique
+
+i)
+
+de toute signature nouvelle ou de tout dépôt d’instrument nouveau de
 ratification, d’acceptation, d’approbation ou d’adhésion et de la date de
 cette signature ou de ce dépôt;
 ii) de la date d’entrée en vigueur du présent Protocole;
@@ -193,7 +194,6 @@ laquelle cet instrument a été reçu et de la date à laquelle la dénonciation
 prend effet;
 iv) de toute décision prise en application du paragraphe 1 de l’article II du
 présent Protocole;
-
 b)
 
 transmet des copies certifiées conformes du présent Protocole à tous les
@@ -245,13 +245,14 @@ désireuses de mettre fin à la pollution intentionnelle du milieu marin par les
 estimant que le meilleur moyen de réaliser cet objectif est d’établir des règles de
 portée universelle et qui ne se limitent pas à la pollution par les hydrocarbures,
 sont convenues de ce qui suit:
-Art. I
+Art. 1
 
 Obligations générales découlant de la Convention
 
 1. Les Parties à la Convention s’engagent à donner effet aux dispositions de la
 présente Convention, ainsi qu’aux dispositions de celles des Annexes6 par lesquelles
-elles sont liées, afin de prévenir la pollution du milieu marin par le rejet de substances nuisibles ou d’effluents contenant de telles substances en infraction aux dispositions de la Convention.
+elles sont liées, afin de prévenir la pollution du milieu marin par le rejet de substances nuisibles ou d’effluents contenant de telles substances en infraction aux
+dispositions de la Convention.
 2. Sauf disposition expresse contraire, toute référence à la présente Convention
 constitue en même temps une référence à ses Protocoles et aux Annexes.
 
@@ -259,13 +260,13 @@ constitue en même temps une référence à ses Protocoles et aux Annexes.
 6
 
 RS 0.814.288.1
-Le texte de ces annexes n’est pas publié dans le RO.
-On peut en obtenir des exemplaires tirés à part, sous le titre «Convention internationale du
-2 nov. 1973 pour la prévention de la pollution par les navires et Prot. du
-17 fév. 1978 y relatif (Conv. MARPOL 73/78) – Annexes I à V avec appendices», auprès
-de l’OFCL, Vente des publications fédérales, 3003 Berne, ou par internet au
-«www.bbl.admin.ch/bundespublikationen». (Voir RO 1989 866, 1990 1366, 1991 2077,
-1992 937, 1996 943, 2003 3229, 2013 5525).
+Ces annexes ne sont pas publiées au RO (RO 1989 866, 1990 1366, 1991 2077, 1992 937,
+1996 943, 2003 3229, 2013 5525)
+Des tirés à part peuvent être obtenus, sous le titre «Convention internationale du
+2 nov. 1973 pour la prévention de la pollution par les navires et Prot. du 17 fév. 1978 y
+relatif (Conv. MARPOL 73/78) – Annexes I à V avec appendices», auprès de l’OFCL,
+Vente des publications fédérales, 3003 Berne, ou par internet à l'adresse
+www.publicationsfederales.admin.ch.
 
 5
 
@@ -308,7 +309,8 @@ ou vidange.
 i) l’immersion au sens de la Convention sur la prévention de la pollution des mers résultant de l’immersion de déchets faite à Londres
 le 29 décembre 19727; ni
 ii) les déversements de substances nuisibles qui résultent directement
-de l’exploration, de l’exploitation et du traitement connexe au large des côtes des ressources minérales du fond des mers et des
+de l’exploration, de l’exploitation et du traitement connexe au
+large des côtes des ressources minérales du fond des mers et des
 océans; ni
 iii) les déversements de substances nuisibles effectués aux fins de recherches scientifiques légitimes visant à réduire ou à combattre la
 pollution.
@@ -326,14 +328,7 @@ navire. Dans le cas d’un navire autorisé à battre le pavillon d’un Etat,
 l’Autorité est le gouvernement de cet Etat. Dans le cas des plates-formes
 fixes ou flottantes affectées à l’exploration et à l’exploitation du fond des
 mers et du sous-sol adjacent aux côtes sur lesquelles l’Etat riverain a des
-droits souverains aux fins de l’exploration et de l’exploitation de leurs
-ressources naturelles, l’Autorité est le gouvernement de l’Etat riverain intéressé.
-
-RS 0.814.287
-
-Prévention de la pollution par les navires. Prot. de 1978
-
-0.814.288.2
+droits souverains aux fins de l’exploration et de l’exploitation de leurs ressources naturelles, l’Autorité est le gouvernement de l’Etat riverain intéressé.
 
 6.
 
@@ -346,7 +341,13 @@ substance.
 «Organisation» désigne l’Organisation8 intergouvernementale consultative
 de la navigation maritime.
 
+RS 0.814.287
+
+Prévention de la pollution par les navires. Prot. de 1978
+
 Art. 3
+
+0.814.288.2
 
 Champ d’application
 
@@ -378,16 +379,11 @@ Infractions
 
 1. Toute violation des dispositions de la présente Convention est sanctionnée par la
 législation de l’Autorité dont dépend le navire en cause, quel que soit l’endroit où
-l’infraction se produit. Si l’Autorité est informée d’une telle infraction et est
-convaincue qu’il existe des preuves suffisantes pour lui permettre d’engager des
-poursuites pour l’infraction présumée, elle engage ces poursuites le plus tôt possible
+l’infraction se produit. Si l’Autorité est informée d’une telle infraction et est convaincue qu’il existe des preuves suffisantes pour lui permettre d’engager des poursuites pour l’infraction présumée, elle engage ces poursuites le plus tôt possible
 conformément à sa législation.
 2. Toute violation des dispositions de la présente Convention commise dans la
 juridiction d’une Partie à la Convention est sanctionnée par la législation de cette
 Partie. Chaque fois qu’une telle infraction se produit, la Partie doit:
-
-8
-
 a)
 
 soit engager des poursuites conformément à sa législation;
@@ -397,20 +393,23 @@ b)
 soit fournir à l’Autorité dont dépend le navire les preuves qui peuvent être en
 sa possession pour démontrer qu’il y a eu infraction.
 
-Depuis le 22 mai 1982, l’Organisation porte le nom d’«Organisation Maritime Internationale».
-
-7
-
-0.814.288.2
-
-Protection de l’équilibre écologique
-
 3. Lorsque des informations ou des preuves relatives à une infraction à la Convention par un navire sont fournies à l’Autorité dont dépend le navire, cette Autorité
 informe rapidement l’Etat qui lui a fourni les renseignements ou les preuves et
 l’Organisation des mesures prises.
 4. Les sanctions prévues par la législation des Parties en application du présent
 article doivent être, par leur rigueur, de nature à décourager les contrevenants éventuels, et d’une sévérité égale quel que soit l’endroit où l’infraction a été commise.
+
+8
+
+Depuis le 22 mai 1982, l’Organisation porte le nom d’Organisation Maritime
+Internationale.
+
+7
+
+0.814.288.2
 Art. 5
+
+Protection de l’équilibre écologique
 
 Certificats et règles spéciales concernant l’inspection du navire
 
@@ -440,14 +439,7 @@ signifier un tel refus et avant de procéder à une telle intervention, la Parti
 aux dispositions des règles.
 4. Les Parties appliquent aux navires des Etats qui ne sont pas Parties à la Convention les prescriptions de la présente Convention dans la mesure où cela est nécessaire
 pour ne pas faire bénéficier ces navires de conditions plus favorables.
-
-8
-
-Prévention de la pollution par les navires. Prot. de 1978
-
 Art. 6
-
-0.814.288.2
 
 Recherche des infractions et mise en œuvre des dispositions
 de la Convention
@@ -463,13 +455,19 @@ autorisés par ladite Partie, en vue de vérifier s’il a rejeté des substance
 infraction aux dispositions des règles. Au cas où l’inspection fait apparaître une
 infraction aux dispositions de la Convention, le compte rendu en est communiqué à
 l’Autorité pour que celle-ci prenne des mesures appropriées.
+8
+
+Prévention de la pollution par les navires. Prot. de 1978
+
+0.814.288.2
+
 3. Toute Partie fournit à l’Autorité la preuve, si elle existe, que ce navire a rejeté des
 substances nuisibles ou des effluents contenant de telles substances en infraction aux
 dispositions des règles. Dans toute la mesure du possible, cette infraction est portée à
 la connaissance du capitaine du navire par l’autorité compétente de cette Partie.
 4. Dès réception de cette preuve, l’Autorité examine l’affaire et peut demander à
-l’autre Partie de lui fournir sur l’infraction des éléments de fait plus complets ou plus
-concluants. Si l’Autorité estime que la preuve est suffisante pour lui permettre
+l’autre Partie de lui fournir sur l’infraction des éléments de fait plus complets ou
+plus concluants. Si l’Autorité estime que la preuve est suffisante pour lui permettre
 d’intenter une action, elle intente une action dès que possible et conformément à sa
 législation. L’Autorité informe rapidement la Partie qui lui a signalé l’infraction
 présumée, ainsi que l’Organisation, des poursuites engagées.
@@ -488,13 +486,7 @@ retardent indûment le navire.
 2. Tout navire qui a été retenu ou retardé indûment par suite de l’application de
 l’article 4, 5 ou 6 de la présente Convention a droit à réparation pour les pertes ou
 dommages subis.
-
-9
-
-0.814.288.2
 Art. 8
-
-Protection de l’équilibre écologique
 
 Rapports sur les événements entraînant ou pouvant entraîner le rejet
 de substances nuisibles
@@ -523,8 +515,14 @@ tout autre Etat susceptible d’être touché par l’événement.
 4. Toute Partie à la Convention fait donner à ses navires et aéronefs chargés de
 l’inspection des mers et aux services compétents des instructions les invitant à
 signaler à ses autorités tout événement mentionné au Protocole I de la présente
-Convention. Si elle le juge bon, elle fait également rapport à l’Organisation et à toute
-autre Partie intéressée.
+9
+
+0.814.288.2
+
+Protection de l’équilibre écologique
+
+Convention. Si elle le juge bon, elle fait également rapport à l’Organisation et à
+toute autre Partie intéressée.
 Art. 9
 
 Autres traités et interprétation
@@ -548,18 +546,14 @@ Tout différend entre deux ou plusieurs Parties à la Convention relatif à l’
 de négociation entre les Parties en cause est, sauf décision contraire des Parties,
 soumis à l’arbitrage à la requête de l’une des Parties, dans les conditions prévues au
 Protocole II de la présente Convention.
-
-10
-
-Prévention de la pollution par les navires. Prot. de 1978
-
 Art. 11
-
-0.814.288.2
 
 Communication de renseignements
 
 1. Les Parties à la Convention s’engagent à communiquer à l’Organisation:
+
+10
+
 a)
 
 le texte des lois, ordonnances, décrets, règlements et autres instruments promulgués sur les diverses questions qui entrent dans le champ d’application
@@ -585,8 +579,12 @@ tous les rapports officiels ou résumés de ces rapports qui exposent les résul
 
 f)
 
-un rapport annuel qui présente, sous une forme normalisée par l’Organisation, les statistiques relatives aux sanctions effectivement infligées pour les
-infractions à la présente Convention.
+un rapport annuel qui présente, sous une forme normalisée par l’Organisation, les statistiques relatives aux sanctions effectivement infligées pour
+les infractions à la présente Convention.
+
+Prévention de la pollution par les navires. Prot. de 1978
+
+0.814.288.2
 
 2. L’Organisation informe les Parties de toute communication reçue en vertu du
 présent article et diffuse à toutes les Parties les informations qui lui ont été communiquées, au titre des alinéas b) à f) du paragraphe 1 du présent article.
@@ -594,8 +592,8 @@ Art. 12
 
 Accidents survenus aux navires
 
-1. Chaque Autorité s’engage à effectuer une enquête au sujet de tout accident survenu à l’un quelconque de ses navires soumis aux dispositions des règles, lorsque cet
-accident a eu, pour le milieu marin, des conséquences néfastes très importantes.
+1. Chaque Autorité s’engage à effectuer une enquête au sujet de tout accident survenu à l’un quelconque de ses navires soumis aux dispositions des règles, lorsque
+cet accident a eu, pour le milieu marin, des conséquences néfastes très importantes.
 2. Chaque Partie à la Convention s’engage à fournir à l’Organisation des renseignements sur les résultats de cette enquête lorsqu’elle estime que ceux-ci peuvent
 aider à déterminer les modifications qu’il serait souhaitable d’apporter à la présente
 Convention.
@@ -621,12 +619,6 @@ adhésion.
 
 2. La ratification, l’acceptation, l’approbation ou l’adhésion s’effectuent par le
 dépôt d’un instrument à cet effet auprès du Secrétaire général de l’Organisation.
-11
-
-0.814.288.2
-
-Protection de l’équilibre écologique
-
 3. Le Secrétaire général de l’Organisation informe tous les Etats ayant signé la
 présente Convention ou y ayant adhéré de toute signature ou du dépôt de tout nouvel
 instrument de ratification, d’acceptation, d’approbation ou d’adhésion et de la date
@@ -643,11 +635,16 @@ par l’une quelconque des Annexes dans son intégralité.
 moment accepter cette Annexe en déposant auprès de l’Organisation un instrument
 du type visé au paragraphe 2 de l’article 13.
 3. Un Etat qui fait une déclaration en vertu du paragraphe 1 du présent article au
-sujet d’une Annexe facultative, et qui n’accepte pas cette Annexe par la suite
-conformément au paragraphe 2 du présent article n’assume aucune obligation et n’a
-le droit de se prévaloir d’aucun bénéfice découlant de la Convention en ce qui
-concerne les questions relevant de cette Annexe; dans la présente Convention, toutes
-les références aux Parties ne constituent pas de référence à cet Etat en ce qui concerne les questions qui relèvent de cette Annexe.
+sujet d’une Annexe facultative, et qui n’accepte pas cette Annexe par la suite conformément au paragraphe 2 du présent article n’assume aucune obligation et n’a le
+droit de se prévaloir d’aucun bénéfice découlant de la Convention en ce qui concerne les questions relevant de cette Annexe; dans la présente Convention, toutes les
+11
+
+0.814.288.2
+
+Protection de l’équilibre écologique
+
+références aux Parties ne constituent pas de référence à cet Etat en ce qui concerne
+les questions qui relèvent de cette Annexe.
 4. L’Organisation informe les Etats qui ont signé le présente Convention ou qui y
 ont adhéré de toute déclaration faite en vertu du présent article ainsi que de la réception de tout instrument déposé conformément aux dispositions du paragraphe 2 du
 présent article.
@@ -670,18 +667,12 @@ présent article.
 celles-ci après que les conditions régissant leur entrée en vigueur ont été remplies
 mais avant leur entrée en vigueur, la ratification, l’acceptation, l’approbation ou
 l’adhésion prend effet au moment de l’entrée en vigueur de la Convention ou de
-
-12
-
-Prévention de la pollution par les navires. Prot. de 1978
-
-0.814.288.2
-
 l’Annexe facultative ou trois mois après la date de dépôt de l’instrument, si cette
 dernière date est postérieure.
 5. Pour les Etats qui ont déposé un instrument de ratification, d’acceptation,
-d’approbation de la Convention ou d’une Annexe facultative, ou d’adhésion à celles-ci après leur entrée en vigueur, la Convention ou l’Annexe facultative prend effet
-trois mois après la date du dépôt de l’instrument.
+d’approbation de la Convention ou d’une Annexe facultative, ou d’adhésion à
+celles-ci après leur entrée en vigueur, la Convention ou l’Annexe facultative prend
+effet trois mois après la date du dépôt de l’instrument.
 6. Tout instrument de ratification, d’acceptation, d’approbation ou d’adhésion
 déposé après la date à laquelle ont été remplies toutes les conditions prévues à
 l’article 16 pour l’entrée en vigueur d’un amendement à la présente Convention ou à
@@ -696,9 +687,15 @@ définies dans les paragraphes ci-après.
 2. Amendements après examen par l’Organisation:
 a)
 
+12
+
 tout amendement proposé par une Partie à la Convention est soumis à
 l’Organisation et diffusé par son Secrétaire général à tous les Membres de
 l’Organisation et à toutes les Parties six mois au moins avant son examen;
+
+Prévention de la pollution par les navires. Prot. de 1978
+
+0.814.288.2
 
 b)
 
@@ -731,12 +728,6 @@ l’amendement est réputé avoir été accepté à la date à laquelle il a ét
 accepté par les deux tiers des Parties dont les flottes marchandes représentent au total 50 pour cent au moins du tonnage brut de la flotte mondiale des navires de commerce; néanmoins, à tout moment avant l’entrée en vigueur d’un amendement à une Annexe, une Partie peut notifier
 au Secrétaire général de l’Organisation que l’amendement n’entrera en
 vigueur à son égard qu’après avoir été expressément approuvé par elle;
-13
-
-0.814.288.2
-
-Protection de l’équilibre écologique
-
 le Secrétaire général porte la notification et la date de sa réception à la
 connaissance des Parties;
 iii) un amendement à un appendice d’une Annexe de la Convention est réputé avoir été accepté à l’expiration d’un délai qui est fixé par l’organe
@@ -744,21 +735,30 @@ compétent lors de son adoption mais qui ne doit pas être inférieur à dix
 mois, à moins qu’une objection n’ait été communiquée à l’Organisation
 pendant cette période par un tiers au moins des Parties ou par des Parties dont les flottes marchandes représentent au total au moins 50 pour
 cent du tonnage brut de la flotte mondiale des navires de commerce,
-celle des deux conditions qui est remplie la première étant prise en
-considération;
+celle des deux conditions qui est remplie la première étant prise en considération;
 iv) un amendement au Protocole I de la Convention est soumis aux mêmes
-procédures que les amendements aux Annexes de la Convention,
-conformément au paragraphe f) ii) ou f) iii) ci-dessus;
+procédures que les amendements aux Annexes de la Convention, conformément au paragraphe f) ii) ou f) iii) ci-dessus;
 v) un amendement au Protocole II de la Convention est soumis aux mêmes
 procédures que les amendements à un article de la Convention conformément au paragraphe f i) ci-dessus;
+
 g)
 
 l’entrée en vigueur de l’amendement intervient dans les conditions suivantes:
-i) s’il s’agit d’un amendement à un article de la Convention, au Protocole
+
+13
+
+0.814.288.2
+i)
+
+ii)
+
+Protection de l’équilibre écologique
+
+s’il s’agit d’un amendement à un article de la Convention, au Protocole
 II, ou au Protocole I ou à une Annexe de la Convention qui n’est pas
 accepté conformément à la procédure définie à l’alinéa f) iii), l’amendement accepté conformément aux dispositions qui précèdent entre en vigueur six mois après la date de son acceptation à l’égard des Parties qui
 ont déclaré l’avoir accepté;
-ii) s’il s’agit d’un amendement au Protocole I, à un appendice d’une Annexe ou à une Annexe de la Convention qui est accepté conformément à
+s’il s’agit d’un amendement au Protocole I, à un appendice d’une Annexe ou à une Annexe de la Convention qui est accepté conformément à
 la procédure définie à l’alinéa f) iii), l’amendement réputé accepté dans
 les conditions qui précèdent entre en vigueur six mois après son acceptation pour toutes les Parties contractantes, à l’exception de celles qui,
 avant cette date, ont fait une déclaration aux termes de laquelle elles ne
@@ -766,9 +766,6 @@ l’acceptent pas ou une déclaration conformément au paragraphe f) ii),
 aux termes de laquelle leur approbation est nécessaire.
 
 3. Amendement par une conférence:
-
-14
-
 a)
 
 à la demande d’une Partie appuyée par un tiers au moins des Parties, l’Organisation convoque une conférence des Parties à la Convention pour examiner
@@ -784,10 +781,6 @@ c)
 
 à moins que la conférence n’en décide autrement, l’amendement est réputé
 accepté et entre en vigueur selon les procédures prévues à cet effet au paragraphe 2, alinéas f) et g) ci-dessus.
-
-Prévention de la pollution par les navires. Prot. de 1978
-
-0.814.288.2
 
 4. a)
 
@@ -810,6 +803,12 @@ d’un tel contrat, dont la quille est posée à la date d’entrée en vigueur 
 Protocole ou de cette Annexe et doit être compatible avec les dispositions des articles de la présente Convention.
 8. Le Secrétaire général de l’Organisation informe toutes les Parties de tout amendement qui entre en vigueur en vertu du présent article ainsi que de la date à laquelle
 chacun des amendements entre en vigueur.
+14
+
+Prévention de la pollution par les navires. Prot. de 1978
+
+0.814.288.2
+
 9. Toute déclaration ou objection relative à un amendement communiquée en vertu
 du présent article doit être notifiée par écrit au Secrétaire général de l’Organisation.
 Celui-ci informe toutes les Parties à la Convention de cette notification et de sa date
@@ -841,13 +840,7 @@ d’encourager la recherche;
 
 de préférence à l’intérieur des pays intéressés, de façon à favoriser la réalisation des
 buts et des objectifs de la présente Convention.
-
-15
-
-0.814.288.2
 Art. 18
-
-Protection de l’équilibre écologique
 
 Dénonciation
 
@@ -870,7 +863,16 @@ Convention ainsi qu’à tous les Etats qui y adhèrent.
 Secrétaire général de l’Organisation au Secrétaire général de l’Organisation des
 Nations Unies pour y être enregistré et publié conformément à l’Article 102 de la
 Charte des Nations Unies9.
+9
+
+RS 0.120
+
+15
+
+0.814.288.2
 Art. 20
+
+Protection de l’équilibre écologique
 
 Langues
 
@@ -881,19 +883,16 @@ ont apposé leur signature à la présente Convention.
 Fait à Londres ce deux novembre mil neuf cent soixante-treize.
 (Suivent les signatures)
 
-9
-
 16
-
-RS 0.120
 
 Prévention de la pollution par les navires. Prot. de 1978
 
 0.814.288.2
 
 Protocole I10
-Dispositions concernant l’envoi de rapports sur les événements
-entraînant ou pouvant entraîner le rejet de substances nuisibles
+
+Dispositions concernant l’envoi de rapports sur les événements entraînant ou
+pouvant entraîner le rejet de substances nuisibles
 (en application de l’article 8 de la Convention)
 Art. I
 
@@ -928,10 +927,13 @@ barges de navire; ou
 
 c)
 
-le rejet au cours de l’exploitation du navire d’hydrocarbures ou de substances liquides nocives dépassant la quantité ou le taux instantané autorisés aux
-termes de la présente Convention.
+le rejet au cours de l’exploitation du navire d’hydrocarbures ou de substances liquides nocives dépassant la quantité ou le taux instantané autorisés
+aux termes de la présente Convention.
 
 2. Aux fins du présent Protocole:
+
+10
+
 a)
 
 Les «hydrocarbures» visés à l’alinéa 1 a) du présent article désignent les hydrocarbures tels que définis au paragraphe 1 de la règle 1 de l’Annexe I de la
@@ -939,26 +941,26 @@ Convention.
 
 b)
 
-Les «substances liquides nocives» visées à l’alinéa 1 a) du présent article désignent les substances liquides nocives telles que définies au paragraphe 6 de
-la règle 1 de l’Annexe II de la Convention.
-
-Ou
-c)
-
-10
-
-Les «substances nuisibles» en colis visées à l’alinéa 1 b) du présent article
-désignent les substances identifiées comme polluants marins dans le Code
-maritime international des marchandises dangereuses.
+Les «substances liquides nocives» visées à l’alinéa 1 a) du présent article
+désignent les substances liquides nocives telles que définies au paragraphe 6
+de la règle 1 de l’Annexe II de la Convention.
 
 Nouvelle teneur selon Amendements adoptés le 5 déc. 1985 (RO 1989 492).
 
 17
 
 0.814.288.2
-Art. III
 
 Protection de l’équilibre écologique
+
+Ou
+c)
+
+Les «substances nuisibles» en colis visées à l’alinéa 1 b) du présent article
+désignent les substances identifiées comme polluants marins dans le Code
+maritime international des marchandises dangereuses.
+
+Art. III
 
 Nature du rapport
 
@@ -1010,19 +1012,19 @@ Prévention de la pollution par les navires. Prot. de 1978
 0.814.288.2
 
 Protocole II
+
 Arbitrage
 (en application de l’article 10 de la Convention)
 Art. I
 A moins que les Parties au différend n’en disposent autrement, la procédure d’arbitrage est conduite conformément aux dispositions du présent Protocole.
 Art. II
-1. Il est constitué un tribunal arbitral sur requête adressée par une Partie à la
-Convention à une autre Partie en application de l’article 10 de la présente Convention. La requête d’arbitrage contient l’objet de la demande ainsi que toute pièce
-justificative à l’appui de l’exposé du cas.
+1. Il est constitué un tribunal arbitral sur requête adressée par une Partie à la Convention à une autre Partie en application de l’article 10 de la présente Convention.
+La requête d’arbitrage contient l’objet de la demande ainsi que toute pièce justificative à l’appui de l’exposé du cas.
 2. La Partie requérante informe le Secrétaire général de l’Organisation du fait
-qu’elle a demandé la constitution d’un tribunal, du nom des Parties au différend ainsi
-que des articles de la Convention ou règles dont l’interprétation ou l’application
-donne lieu, à son avis, au litige. Le Secrétaire général transmet ces renseignements à
-toutes les Parties.
+qu’elle a demandé la constitution d’un tribunal, du nom des Parties au différend
+ainsi que des articles de la Convention ou règles dont l’interprétation ou
+l’application donne lieu, à son avis, au litige. Le Secrétaire général transmet ces
+renseignements à toutes les Parties.
 Art. III
 Le tribunal est composé de trois membres: un arbitre nommé par chaque Partie au
 différend et un troisième arbitre désigné d’un commun accord par les deux premiers,
@@ -1039,15 +1041,14 @@ en le choisissant sur la liste visée au paragraphe 1 du présent article.
 3. Le président du tribunal, dès sa désignation, demande à la Partie qui n’a pas
 désigné d’arbitre de le faire dans les mêmes formes et conditions. Si elle ne procède
 pas à la désignation qui lui est ainsi demandée, le président du tribunal demande au
-Secrétaire général de l’Organisation de pourvoir à cette désignation dans les formes
-et conditions prévues au paragraphe précédent.
-
 19
 
 0.814.288.2
 
 Protection de l’équilibre écologique
 
+Secrétaire général de l’Organisation de pourvoir à cette désignation dans les formes
+et conditions prévues au paragraphe précédent.
 4. Le président du tribunal, s’il est désigné en vertu des dispositions du présent
 article, ne doit pas être ou avoir été de la nationalité d’une des Parties, sauf si l’autre
 Partie y consent.
@@ -1080,18 +1081,16 @@ n’empêchant pas le tribunal de statuer. En cas de partage égal des voix, la 
 président est prépondérante.
 2. Les Parties facilitent les travaux du tribunal; à cette fin, conformément à leur
 législation et en usant de tous les moyens dont elles disposent, les Parties:
-
-20
-
-Prévention de la pollution par les navires. Prot. de 1978
-
-0.814.288.2
-
 a)
+20
 
 fournissent au tribunal tous documents et informations utiles;
 
+Prévention de la pollution par les navires. Prot. de 1978
+
 b)
+
+0.814.288.2
 
 donnent au tribunal la possibilité d’entrer sur leur territoire, d’entendre des
 témoins et des experts et d’examiner les lieux.
@@ -1103,9 +1102,8 @@ sauf s’il décide, en cas de nécessité, de proroger ce délai, le délai sup
 étant de trois mois au maximum. La sentence du tribunal est motivée. Elle est définitive et sans appel et elle est communiquée au Secrétaire général de l’Organisation.
 Les Parties doivent s’y conformer sans délai.
 2. Tout différend qui pourrait surgir entre les Parties concernant l’interprétation ou
-l’exécution de la sentence peut être soumis par la Partie la plus diligente au jugement
-du tribunal qui l’a rendue ou, si ce dernier ne peut en être saisi, d’un autre tribunal
-constitué à cet effet de la même manière que le premier.
+l’exécution de la sentence peut être soumis par la Partie la plus diligente au jugement du tribunal qui l’a rendue ou, si ce dernier ne peut en être saisi, d’un autre
+tribunal constitué à cet effet de la même manière que le premier.
 
 21
 
@@ -1113,8 +1111,8 @@ constitué à cet effet de la même manière que le premier.
 
 Protection de l’équilibre écologique
 
-Champ d’application du protocole de 1978 et de la convention de 1973
-le 23 juin 201111
+Champ d’application
+du protocole de 1978 et de la convention de 1973 le 19 janvier 201711
 Etats parties
 
 Ratification
@@ -1127,41 +1125,41 @@ réserve de ratification
 
 Entrée en vigueur
 
-Afrique du Sud a b
-Albanie c
-Algérie* c
-Allemagne** c
-Angola c
-Antigua-et-Barbuda c
-Arabie Saoudite c
-Argentine* c
-Australie c
-Autriche c
-Azerbaïdjan c
-Bahamas a b
+Afrique du Sud a
+Albanie a
+Algérie* a
+Allemagne** a
+Angola a
+Antigua-et-Barbuda a
+Arabie Saoudite a
+Argentine* a
+Australie a
+Autriche a
+Azerbaïdjan a
+Bahamas b c
 Bahreïn d
-Bangladesh c
-Barbade c
-Bélarus c
-Belgique* c
-Belize c
-Bénin c
-Bolivie c
-Brésil* c
-Brunéi e
-Bulgarie* c
-Cambodge c
-Cameroun c
-Canada* f
-Cap-Vert c
-Chili c g
-Chine c
-Hong Kong h i
-Macao j k
-Chypre c
-Colombie c
-Comores c
-Congo (Kinshasa) c
+Bangladesh a
+Barbade a
+Bélarus a
+Belgique* a
+Belize a
+Bénin a
+Bolivie a
+Brésil* a
+Brunéi c
+Bulgarie* a
+Cambodge a
+Cameroun a
+Canada* a
+Cap-Vert a
+Chili a c
+Chine a
+Hong Kong e f
+Macao g h
+Chypre a
+Colombie a
+Comores a
+Congo (Kinshasa) a
 
 28 novembre
 9 janvier
@@ -1200,69 +1198,40 @@ Congo (Kinshasa) c
 7 septembre
 
 28 février
-1985
 9 avril
-2007
 1er mai
-1989
 2 octobre
-1983
 4 janvier
-2002
 29 avril
-1988
 23 mai
-2005
-1er décembre 1993
+1er décembre
 14 janvier
-1988
 27 août
-1988
 16 octobre
-2004
 2 octobre
-1983
 27 juillet
-2007
 18 mars
-2003
 6 août
-1994
 7 avril
-1994
 6 juin
-1984
 26 août
-1995
 11 mai
-2000
-4 septembre 1999
+4 septembre
 29 avril
-1988
 23 janvier
-1987
 12 mars
-1985
 28 février
-1995
-18 décembre 2009
+18 décembre
 16 février
-1993
 4 octobre
-2003
 10 janvier
-1995
 2 octobre
-1983
 1er juillet
-1997
-20 décembre 1999
-22 septembre 1989
+20 décembre
+22 septembre
 2 octobre
-1983
 22 février
-2001
-7 décembre 2004
+7 décembre
 
 11
 
@@ -1304,13 +1273,49 @@ Congo (Kinshasa) c
 2000 A
 2004 A
 
-RO 2005 1665, 2007 5199, 2009 619 et 2011 3557.
+1985
+2007
+1989
+1983
+2002
+1988
+2005
+1993
+1988
+1988
+2004
+1983
+2007
+2003
+1994
+1994
+1984
+1995
+2000
+1999
+1988
+1987
+1985
+1995
+2009
+1993
+2003
+1995
+1983
+1997
+1999
+1989
+1983
+2001
+2004
+
+RO 2005 1665, 2007 5199, 2009 619, 2011 3557, 2017 467.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
-Prévention de la pollution par les navires. Prot. de 1978
-
 0.814.288.2
+
+Prévention de la pollution par les navires. Prot. de 1978
 
 Etats parties
 
@@ -1324,120 +1329,91 @@ réserve de ratification
 
 Entrée en vigueur
 
-Corée (Nord) c
-Corée (Sud) c
-Côte d’Ivoire c
-Croatie c
-Cuba l
-Danemark* c
-Groenland m
-Iles Féroé n
-Djibouti e
-Dominique a
-Egypte c
-El Salvador c
-Emirats arabes unis c
-Equateur c
-Espagne c
-Estonie c
-Etats-Unis* a b
-Finlande c
-France* c
-Gabon c
-Gambie c
-Géorgie c
-Ghana c
-Grèce c
-Guatemala c
-Guinée c
-Guinée équatoriale c
-Guyana c
-Honduras d l
-Hongrie a
+Corée (Nord) a
+Corée (Sud) a
+Côte d’Ivoire a
+Croatie a
+Cuba i
+Danemark* a
+Groenland j
+Iles Féroé k
+Djibouti a
+Dominique c
+Egypte a
+El Salvador a
+Emirats arabes unis a
+Equateur a
+Espagne a
+Estonie a
+Etats-Unis* b c
+Fidji l
+Finlande a
+France* a
+Gabon a
+Gambie a
+Géorgie a
+Ghana a
+Grèce a
+Guatemala a
+Guinée a
+Guinée-Bissau m
+Guinée équatoriale a
+Guyana a
+Honduras d i n
+Hongrie c
 Iles Cook
-Iles Marshall c
-Inde c
-Indonésie* e
-Iran c
-Irlande c
-Islande a b
-Israël f
-Italie** c
-Jamaïque c
-Japon* c
-Jordanie a
+Iles Marshall a
+Inde a
+Indonésie* a
+Iran a
+Irlande a
+Islande b c
+Israël b c
+Italie** a
+Jamaïque a
 
 1er mai
-1985 A
 23 juillet
-1984 A
 5 octobre
-1987 A
 27 juillet
-1992 S
-21 décembre 1992 A
-27 novembre 1980 A
+21 décembre
+27 novembre
 1er janvier
-1997
 22 avril
-1985
 1er mars
-1990 A
 21 juin
-2000 A
 7 août
-1986 A
-24 septembre 2008 A
+24 septembre
 15 janvier
-2007 A
 18 mai
-1990 A
 6 juillet
-1984
-16 décembre 1991 A
+16 décembre
 12 août
-1980
-20 septembre 1983 A
-25 septembre 1981
+8 mars
+20 septembre
+25 septembre
 26 avril
-1983 A
-1er novembre 1991 A
-8 novembre 1994 A
+1er novembre
+8 novembre
 3 juin
-1991 A
-23 septembre 1982 A
-3 novembre 1997 A
+23 septembre
+3 novembre
 2 octobre
-2002 A
+24 octobre
 24 avril
-1996 A
-10 décembre 1997 A
+10 décembre
 21 août
-2001 A
 14 janvier
-1985 A
 12 mars
-2007 A
 26 avril
-1988 A
-24 septembre 1986 A
+24 septembre
 21 octobre
-1986 A
 25 octobre
-2002 A
 6 janvier
-1995 A
 25 juin
-1985 A
 31 août
-1983 A
-1er octobre 1982 A
+1er octobre
 13 mars
-1991 A
-9 juin
-1983 A
-2 juin
-2000 A
 
 1er août
 23 octobre
@@ -1456,6 +1432,7 @@ Jordanie a
 6 octobre
 16 mars
 2 octobre
+8 juin
 2 octobre
 2 octobre
 2 octobre
@@ -1465,6 +1442,7 @@ Jordanie a
 2 octobre
 3 février
 2 janvier
+24 janvier
 24 juillet
 10 mars
 21 novembre
@@ -1479,8 +1457,49 @@ Jordanie a
 2 octobre
 2 octobre
 13 juin
-2 octobre
-2 septembre
+
+1985 A
+1984 A
+1987 A
+1992 S
+1992 A
+1980 A
+1997
+1985
+1990 A
+2000 A
+1986 A
+2008 A
+2007 A
+1990 A
+1984
+1991 A
+1980
+2016 A
+1983 A
+1981
+1983 A
+1991 A
+1994 A
+1991 A
+1982 A
+1997 A
+2002 A
+2016 A
+1996 A
+1997 A
+2001 A
+1985 A
+2007 A
+1988 A
+1986 A
+1986 A
+2002 A
+1995 A
+1985 A
+1983 A
+1982 A
+1991 A
 
 1985
 1984
@@ -1499,6 +1518,7 @@ Jordanie a
 1984
 1992
 1983
+2016
 1983
 1983
 1983
@@ -1508,6 +1528,7 @@ Jordanie a
 1983
 1998
 2003
+2017
 1996
 1998
 2001
@@ -1522,8 +1543,6 @@ Jordanie a
 1983
 1983
 1991
-1983
-2006
 23
 
 0.814.288.2
@@ -1542,49 +1561,47 @@ réserve de ratification
 
 Entrée en vigueur
 
-Kazakhstan c
-Kenya c
-Kiribati c
-Koweït c
-Lettonie c
-Liban c
-Libéria c
-Libye c
-Lituanie c
-Luxembourg c
-Madagascar c
-Malaisie c
-Malawi c
+Japon* a
+Jordanie c
+Kazakhstan a
+Kenya a
+Kiribati a
+Koweït a
+Lettonie a
+Liban a
+Libéria a
+Libye a
+Lituanie a
+Luxembourg a
+Madagascar a
+Malaisie a
+Malawi a
 Maldives d
-Malte c
-Maroc c
-Maurice c
-Mauritanie c
-Mexique d l
-Moldova c
-Monaco c
-Mongolie c
-Monténégro c
-Mozambique c
-Myanmar e
-Namibie a b
-Nicaragua c
-Nigéria c
-Norvège** b c
-Nouvelle-Zélande a o
-Oman* c
-Pakistan c
-Panama c
-Papouasie-Nouvelle-Guinée c
-Pays-Bas* ** c
-Aruba p q
-Curaçao p r
-Sint Maarten p r
-Pérou c
-Philippines c
-Pologne c
-Portugal c
+Malte a
+Maroc a
+Maurice a
+Mauritanie a
+Mexique d i
+Moldova a
+Monaco a
+Mongolie a
+Monténégro a
+Mozambique a
+Myanmar a
+Namibie b c
+Nicaragua a
+Nigéria a
+Nioué a
+Norvège** a b
+Nouvelle-Zélande c o
+Oman* a
+Pakistan a
+Palaos a
+Panama a
+Papouasie-Nouvelle-Guinée a
 
+9 juin
+2 juin
 7 mars
 15 décembre
 5 février
@@ -1613,21 +1630,17 @@ Portugal c
 18 décembre
 1er février
 24 mai
+27 juin
 15 juillet
 25 septembre
 13 mars
 22 novembre
+29 septembre
 20 février
 25 octobre
-30 juin
-1er janvier
-30 juin
-30 juin
-25 avril
-15 juin
-1er avril
-22 octobre
 
+2 octobre
+2 septembre
 7 juin
 15 mars
 5 mai
@@ -1656,23 +1669,19 @@ Portugal c
 18 mars
 1er mai
 24 août
+27 septembre
 2 octobre
 25 décembre
 13 juin
 22 février
+29 décembre
 20 mai
 25 janvier
-2 octobre
-1er janvier
-2 octobre
-2 octobre
-2 octobre
-15 septembre
-1er juillet
-22 janvier
 
 24
 
+1983 A
+2000 A
 1994 A
 1992 A
 2007 A
@@ -1701,21 +1710,17 @@ Portugal c
 2002 A
 2001 A
 2002 A
+2012 A
 1980 A
 1998 A
 1984 A
 1994 A
+2011 A
 1985 A
 1993 A
-1983
-1986
-1983
-1983
-1980 A
-2001 A
-1986
-1987
 
+1983
+2006
 1994
 1993
 2007
@@ -1744,24 +1749,18 @@ Portugal c
 2003
 2001
 2002
+2012
 1983
 1998
 1984
 1995
+2011
 1985
 1994
-1983
-1986
-1983
-1983
-1983
-2001
-1986
-1988
-
-Prévention de la pollution par les navires. Prot. de 1978
 
 0.814.288.2
+
+Prévention de la pollution par les navires. Prot. de 1978
 
 Etats parties
 
@@ -1775,200 +1774,220 @@ réserve de ratification
 
 Entrée en vigueur
 
-Qatar c
-République dominicaine c
-République tchèque c
-Roumanie s t
-Royaume-Uni* c
-Bermudes u
-Gibraltar u
-Ile de Man v
-Iles Cayman u
-Iles Falkland u
-Russie c
-Sainte-Lucie c
-Saint-Kitts-et-Nevis* c
-Saint-Vincent-et-les Grenadines c
-Salomon, Iles c
-Samoa c
-Sao Tomé-et-Principe c
-Sénégal c
-Serbie c w
-Seychelles e
-Sierra Leone c
-Singapour c
-Slovaquie c
-Slovénie c
-Sri Lanka c
-Suède** c
-Suisse c x
-Suriname c
-Syrie* c
-Tanzanie c
-Thaïlande e
-Togo c
-Tonga c
-Trinité-et-Tobago c
-Tunisie c
-Turkménistan c
-Turquie d l
-Tuvalu c
-Ukraine c
-Uruguay c
-Vanuatu c
-Venezuela c
+Pays-Bas* ** a
+Aruba p q
+Curaçao r
+Partie caraïbe (Bonaire, Sint
+Eustatius et Saba)a
+Sint Maarten p r
+Pérou a
+Philippines a
+Pologne a
+Portugal a
+Qatar a
+République dominicaine a
+République tchèque a
+Roumanie l s
+Royaume-Uni* a
+Bermudes t
+Gibraltar t
+Ile de Man u v
+Iles Cayman t
+Iles Falkland t
+Jersey w
+Russie a
+Sainte-Lucie a
+Saint-Kitts-et-Nevis* a
+Saint-Vincent-et-les Grenadines a
+Salomon, Iles a
+Samoa a
+Sao Tomé-et-Principe a
+Sénégal a
+Serbie a x
+Seychelles y
+Sierra Leone a
+Singapour a
+Slovaquie a
+Slovénie a
+Soudan a
+Sri Lanka a
+Suède** a
+Suisse a z
+Suriname a
+Syrie* a
+Tanzanie a
 
-8 mars
-2006 A
-24 juin
-1999 A
-19 octobre
-1993 S
-15 avril
-1993 A
-22 mai
-1980
-8 juin
-1988
-1er novembre 1988
-2 avril
-1986
-9 mai
-1988
-14 novembre 1995
-3 novembre 1983 A
-12 juillet
-2000 A
-24 décembre 1997 A
-28 octobre
-1983 A
 30 juin
-2004 A
-7 février
-2002 A
-29 octobre
-1998 A
-16 janvier
-1997 A
-27 avril
-1992 S
-28 novembre 1990 A
-26 juillet
-2001 A
-1er novembre 1990 A
-30 janvier
-1995 S
-12 novembre 1992 S
-24 juin
-1997 A
-9 juin
-1980
-15 décembre 1987 A
-4 novembre 1988 A
-9 novembre 1988 A
-23 juillet
-2008 A
-2 novembre 2007 A
-9 février
-1990 A
-1er février
-1996 A
-6 mars
-2000 A
-10 octobre
-1980 A
-4 février
-2009 A
-10 octobre
-1990 A
-22 août
-1985 A
-25 octobre
-1993 A
-30 avril
-1979 Si
-13 avril
-1989 A
-29 juillet
-1994 A
+1er janvier
+30 juin
 
-8 juin
-2006
-24 septembre 1999
-1er janvier
-1993
-15 juillet
-1993
-2 octobre
 1983
-23 juin
-1988
-1er décembre 1988
-1er juillet
 1986
-23 juin
-1988
-14 novembre 1995
-3 février
-1984
-12 octobre
-2000
-24 mars
-1998
-28 janvier
-1984
-30 septembre 2004
-7 mai
-2002
-29 janvier
-1999
-16 avril
-1997
-2 octobre
 1983
-28 février
-1991
-26 octobre
-2001
-1er février
-1991
+
+2 octobre
 1er janvier
-1993
-25 juin
-1991
-24 septembre 1997
 2 octobre
+
 1983
-15 mars
-1988
-4 février
-1989
-9 février
-1989
-23 octobre
-2008
-2 novembre 2008
+1986
+1983
+
+30 juin
+30 juin
+25 avril
+15 juin
+1er avril
+22 octobre
+8 mars
+24 juin
+19 octobre
+15 avril
+22 mai
+8 juin
+1er novembre
+2 avril
 9 mai
-1990
-1er mai
-1996
-6 juin
-2000
-2 octobre
-1983
-4 mai
-2009
-10 janvier
-1991
-22 novembre 1985
-25 janvier
-1994
-2 octobre
-1983
-13 juillet
-1989
+14 novembre
+30 décembre
+3 novembre
+12 juillet
+24 décembre
+28 octobre
+30 juin
+7 février
 29 octobre
-1994
+16 janvier
+27 avril
+28 novembre
+26 juillet
+1er novembre
+30 janvier
+12 novembre
+21 janvier
+24 juin
+9 juin
+15 décembre
+4 novembre
+9 novembre
+23 juillet
+
+1983
+1983
+1980 A
+2001 A
+1986
+1987
+2006 A
+1999 A
+1993 S
+1993 A
+1980
+1988
+1988
+1986
+1988
+1995
+2012
+1983 A
+2000 A
+1997 A
+1983 A
+2004 A
+2002 A
+1998 A
+1997 A
+1992 S
+1990 A
+2001 A
+1990 A
+1995 S
+1992 S
+2015 A
+1997 A
+1980
+1987 A
+1988 A
+1988 A
+2008 A
+
+2 octobre
+2 octobre
+2 octobre
+15 septembre
+1er juillet
+22 janvier
+8 juin
+24 septembre
+1er janvier
+15 juillet
+2 octobre
+23 juin
+1er décembre
+1er juillet
+23 juin
+14 novembre
+30 décembre
+3 février
+12 octobre
+24 mars
+28 janvier
+30 septembre
+7 mai
+29 janvier
+16 avril
+2 octobre
+28 février
+26 octobre
+1er février
+1er janvier
+25 juin
+21 avril
+24 septembre
+2 octobre
+15 mars
+4 février
+9 février
+23 octobre
+
+1983
+1983
+1983
+2001
+1986
+1988
+2006
+1999
+1993
+1993
+1983
+1988
+1988
+1986
+1988
+1995
+2012
+1984
+2000
+1998
+1984
+2004
+2002
+1999
+1997
+1983
+1991
+2001
+1991
+1993
+1991
+2015
+1997
+1983
+1988
+1989
+1989
+2008
 25
 
 0.814.288.2
@@ -1985,86 +2004,145 @@ Signature sans
 réserve de ratification
 (Si)
 
-Vietnam e
+Thaïlande y
+Togo a
+Tonga a
+Trinité-et-Tobago a
+Tunisie a
+Turkménistan a
+Turquie a d
+Tuvalu a
+Ukraine a
+Uruguay a
+Vanuatu a
+Venezuela a
+Vietnam a
 
+2 novembre
+9 février
+1er février
+6 mars
+10 octobre
+4 février
+10 octobre
+22 août
+25 octobre
+30 avril
+13 avril
+29 juillet
 29 mai
-
-*
-**
-
-a
-b
-c
-d
-e
-f
-g
-h
-i
-
-j
-k
-
-l
-m
-n
-o
-p
-q
-r
-s
-t
-u
-v
-w
-x
-
-26
 
 Entrée en vigueur
 
+2007 A
+1990 A
+1996 A
+2000 A
+1980 A
+2009 A
+1990 A
+1985 A
+1993 A
+1979 Si
+1989 A
+1994 A
 1991 A
 
+2 novembre
+9 mai
+1er mai
+6 juin
+2 octobre
+4 mai
+10 janvier
+22 novembre
+25 janvier
+2 octobre
+13 juillet
+29 octobre
 29 août
 
+2008
+1990
+1996
+2000
+1983
+2009
+1991
+1985
+1994
+1983
+1989
+1994
 1991
 
-Réserves et déclarations.
-Objections.
-Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes originaux
-peuvent être consultés sous: www.untreaty.un.org/ ou obtenus à la DDIP/DFAE,
-Section des traités internationaux, 3003 Berne.
-Cet Etat a accepté les annexes III et V de la convention.
-Cet Etat n’a pas accepté l’annexe IV de la convention.
-Cet Etat a accepté les annexes III, IV et V de la convention.
-Cet Etat a accepté l’annexe V de la convention.
-Cet Etat n’a pas accepté les annexes III, IV et V de la convention.
-Cet Etat n’a pas accepté les annexes IV et V de la convention.
-Cet Etat a accepté les annexes III et IV de la convention.
-Les annexes III, IV et V s’appliquent à Hong Kong.
-Du 11 avril 1985 au 30 juin 1997, la convention était applicable à Hong Kong sur la base
-d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
-Hong Kong est devenue une Région administrative spéciale (RAS) de la République
-populaire de Chine. En vertu de la déclaration chinoise du 20 juin 1997, la convention est
-également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
-Les annexes III, IV et V s’appliquent à Macao.
-Du 24 août 1999 au 19 déc. 1999, la convention était applicable à Macao sur la base d’une
-déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao
-est devenue une Région administrative spéciale (RAS) de la République populaire de
-Chine. En vertu de la déclaration chinoise du 10 déc. 1999, la convention est également
-applicable à la RAS Macao à partir du 20 déc. 1999.
-Cet Etat n’a pas accepté les annexes III et IV de la convention.
-Les annexes III et V s’appliquent également au Groenland.
-Les annexes III, IV et V s’appliquent également aux Iles Féroé.
-Cet Etat n’a pas accepté l’annexe IV de la convention, sauf pour l’Antarctique.
-Les annexes III et V s’appliquent également à Aruba, Curaçao et Sint Maarten.
-L’annexe IV s’applique également à Aruba.
-L’annexe IV à la convention s’applique à Curaçao et Sint Maarten à partir du
-14 sept. 2009.
-Cet Etat n’a pas accepté l’annexe III de la convention.
-Cet Etat a accepté les annexes IV et V de la convention.
-La ratification ne vaut que pour les annexes I, II, III et V de la convention.
-Les annexes I, II, III et V de la convention sont applicables également à l’Ile de Man.
+* Réserves et déclarations.
+** Objections.
+Les réserves, déclarations et objections ne sont pas publiées au RO. Elles peuvent être
+consultées sous: www.untreaty.un.org ou obtenues à la DDIP/DFAE, Section des traités
+internationaux, 3003 Berne.
+a Cet Etat a accepté les annexes III, IV et V de la Conv.
+b Cet Etat n’a pas accepté l’annexe IV de la Conv.
+c Cet Etat a accepté les annexes III et V de la Conv.
+d Cet Etat a accepté l’annexe V de la Conv.
+e Les annexes III, IV et V s’appliquent à Hong Kong.
+f Du 11 avril 1985 au 30 juin 1997, la Conv. était applicable à Hong Kong sur la base d’une
+déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997, Hong
+Kong est devenue une Région administrative spéciale (RAS) de la République populaire de
+Chine. En vertu de la déclaration chinoise du 20 juin 1997, la Conv. est également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
+g Les annexes III, IV et V s’appliquent à Macao.
+h Du 24 août 1999 au 19 déc. 1999, la Conv. était applicable à Macao sur la base d’une
+déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En
+vertu de la déclaration chinoise du 10 déc. 1999, la Conv. est également applicable à la
+RAS Macao à partir du 20 déc. 1999.
+i Cet Etat n’a pas accepté les annexes III et IV de la Conv.
+j Les annexes III et V s’appliquent également au Groenland.
+k Les annexes III, IV et V s’appliquent également aux Iles Féroé.
+l Cet Etat a accepté les annexes IV et V de la Conv.
+m Cet Etat a accepté les annexes I, II, III, IV et V de la Conv.
+n Cet Etat a accepté l’annexe III le 30 novembre 2015 avec effet le 29 février 2016
+o Cet Etat n’a pas accepté l’annexe IV de la Conv. sauf pour l’Antarctique.
+p Les annexes III et V s’appliquent également à Aruba, Curaçao et Sint Maarten.
+q L’annexe IV s’applique également à Aruba.
+r L’annexe IV à la Conv. s’applique à Curaçao et Sint Maarten à partir du 14 sept. 2009.
+s Cet Etat n’a pas accepté l’annexe III de la Conv.
+t La ratification ne vaut que pour les annexes I, II, III et V de la Conv.
+u Les annexes I, II, III et V de la Conv. sont applicables également à l’Ile de Man.
+v L’annexe IV à la Conv. s’applique à l’Ile de Man dès le 13 février 2012.
+
+26
+
+Prévention de la pollution par les navires. Prot. de 1978
+
+Etats parties
+
+w
+x
+y
+z
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+Signature sans
+réserve de ratification
+(Si)
+
+0.814.288.2
+
+Entrée en vigueur
+
+Les annexes I et II s’appliquent au Bailiwick de Jersey.
 31.10.1980: Adhésion par la République fédérative socialiste de Yougoslavie. 04.02.2003:
 La République fédérative de Yougoslavie devient la Serbie et Monténégro.
+Cet Etat n’a pas accepté les annexes III, IV et V de la Conv.
 L’annexe IV est entrée en vigueur pour la Suisse le 27 sept. 2003 (RO 2003 3229).
+
+27
+
+0.814.288.2
+
+28
+
+Protection de l’équilibre écologique
