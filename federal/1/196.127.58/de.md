@@ -4,8 +4,8 @@ sr: "196.127.58"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/324"
 title: "Verordnung vom 25. Mai 2016 über die Sperrung von Vermögenswerten im Zusammenhang mit Tunesien (Tunesien-Verordnung)"
 lang: "de"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/324/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-324-20160701-de-pdf-a.pdf"
+version: "2017-01-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/324/20170119/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-324-20170119-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ im Zusammenhang mit Tunesien
 196.127.58
 
 (Tunesien-Verordnung)
-vom 25. Mai 2016 (Stand am 1. Juli 2016)
+vom 25. Mai 2016 (Stand am 19. Januar 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 und 30 des Bundesgesetzes vom 18. Dezember 20151
@@ -69,15 +69,21 @@ Art. 4
 
 Inkrafttreten und Geltungsdauer
 
-Diese Verordnung tritt am 1. Juli 2016 in Kraft und gilt bis zum 18. Januar 2017.
+1 Diese Verordnung tritt am 1. Juli 2016 in Kraft und gilt bis zum 18. Januar 2017.
+2 Die Geltungsdauer dieser Verordnung wird bis zum 18. Januar 2018 verlängert.2
 
 2
+
+2
+
+Eingefügt durch Ziff. I der V vom 9. Dez. 2016, in Kraft seit. 19. Jan. 2017
+(AS 2016 4821).
 
 196.127.58
 
 Tunesien-Verordnung
 
-Anhang
+Anhang3
 (Art. 1)
 
 Ausländische politisch exponierte Personen und
@@ -95,12 +101,6 @@ Leïla Bent Mohamed ben Rhouma TRABELSI
 tunesischer Nationalität, geboren am 24. Oktober 1956
 in Tunis, Tochter von Saïda DHRIF, verheiratet mit
 Zine El Abidine BEN ALI
-
-Moncef Ben Mohamed ben Rhouma TRABELSI
-
-tunesischer Nationalität, geboren am 4. März 1944 in
-Tunis, Sohn von Saïda DHRlF, verheiratet mit Yamina
-SOUIAÏ
 
 Mohamed Ben Moncef ben Mohamed TRABELSI
 
@@ -150,13 +150,6 @@ Ennacer Ben Mohamed TRABELSI
 tunesischer Nationalität, geboren am 26. August 1974
 in Tunis, Sohn von Néjia JERIDI
 
-Mohamed Adel Ben Mohamed
-TRABELSI
-
-tunesischer Nationalität, geboren am 26. April 1950 in
-Tunis, Sohn von Saïda DHRlF, verheiratet mit Souad
-BEN JEMIAI
-
 Mohamed Mourad Ben Mohamed
 Ben Rhouma TRABELSI
 
@@ -168,19 +161,23 @@ Samira Bent Mohamed Ben Rhoum- tunesischer Nationalität, geboren am 27. Dezembe
 a TRABELSI
 1958 in Tunis, Tochter von Saïda DHRlF, verheiratet
 mit Mohamed Montassar MEHREZI
+Mohamed Montassar Ben kebaier
+Ben Mohamed MEHREZI
+
+3
+
+tunesischer Nationalität, geboren am 5. September 1959
+in La Marsa, Sohn von Fatma SFAR, verheiratet mit
+Samira TRABELSI
+
+Bereinigt gemäss Ziff. I der V des EDA vom 21. Dez. 2016, in Kraft seit 19. Jan. 2017
+(AS 2017 1).
 
 3
 
 196.127.58
 
-Mohamed Montassar Ben kebaier
-Ben Mohamed MEHREZI
-
 Unrechtmässig erworbene Vermögenswerte
-
-tunesischer Nationalität, geboren am 5. September 1959
-in La Marsa, Sohn von Fatma SFAR, verheiratet mit
-Samira TRABELSI
 
 Nefissa Bent Mohamed Ben Rhoum- tunesischer Nationalität, geboren am 1. Februar 1960,
 a TRABELSI
@@ -275,12 +272,6 @@ Slim ben Mohamed Salah ben Ahmed ZARROUK
 tunesischer Nationalität, geboren am 13. August 1960
 in Tunis, Sohn von Meherzia GHEDIRA
 
-4
-
-Tunesien-Verordnung
-
-196.127.58
-
 Farid ben Hadj Hamda ben Hadj
 Hassen BEN ALI
 
@@ -292,6 +283,12 @@ Hassen BEN ALI
 
 tunesischer Nationalität, geboren am 13. März 1947 in
 Hammam-Sousse, verheiratet mit Zohra BEN AMMAR
+
+4
+
+Tunesien-Verordnung
+
+196.127.58
 
 Hayet bent Hadj Hamda ben Hadj
 Hassen BEN ALI
@@ -394,12 +391,6 @@ SAÏD
 
 196.127.58
 
-Sofiane ben Habib ben Hadj Hamda
-BEN ALI
-
 6
 
 Unrechtmässig erworbene Vermögenswerte
-
-tunesischer Nationalität, geboren am 28. August 1974
-in Tunis, Sohn von Leïla DEROUICHE
