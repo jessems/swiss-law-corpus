@@ -4,14 +4,14 @@ sr: "0.632.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2117_2117_2117"
 title: "Abkommen vom 15. April 1994 zur Errichtung der Welthandelsorganisation (mit Anhängen)"
 lang: "de"
-version: "2016-02-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2117_2117_2117/20160210/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2117_2117_2117-20160210-de-pdf-a.pdf"
+version: "2017-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2117_2117_2117/20170123/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2117_2117_2117-20170123-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
-
 0.632.20
+
+Übersetzung1
 
 Abkommen
 zur Errichtung der Welthandelsorganisation
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 16. Dezember 19942
 Schweizerische Ratifikationsurkunde hinterlegt am 1. Juni 1995
 Inkrafttreten für die Schweiz am 1. Juli 1995
 
-(Stand am 10. Februar 2016)
+(Stand am 23. Januar 2017)
 
 Die Vertragsparteien dieses Abkommens –
 in der Erkenntnis, dass ihre Handels- und Wirtschaftsbeziehungen auf die Erhöhung
@@ -49,24 +49,23 @@ entschlossen, die fundamentalen Grundsätze dieses multilateralen Handelssystems
 zu wahren und die Verwirklichung seiner Ziele zu fördern –
 kommen wie folgt überein:
 
+Art. I
+
+Errichtung der Organisation
+
+Die Welthandelsorganisation (im folgenden «WTO» genannt) wird hiermit errichtet.
 AS 1995 2117; BBl 1994 IV 1
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung.
+Übersetzung des französischen Originaltexts.
 2
 AS 1995 2113
 
 1
 
 0.632.20
-Art. I
+Art. II
 
 Zolltarife
-
-Errichtung der Organisation
-
-Die Welthandelsorganisation (im folgenden «WTO» genannt) wird hiermit errichtet.
-Art. II
 
 Wirkungsbereich der WTO
 
@@ -104,7 +103,8 @@ Rahmen für die Umsetzung der Ergebnisse solcher Verhandlungen dienen.
 diesem Abkommen als Anhang 2 beigefügt ist.
 4. Die WTO verwaltet den Mechanismus zur Überprüfung der Handelspolitik (im
 folgenden «TPRM» genannt), der in Anhang 3 dieses Abkommens festgelegt ist.
-
+5. Im Interesse einer kohärenteren Gestaltung der Weltwirtschaftspolitik arbeitet die
+WTO gegebenenfalls mit dem Internationalen Währungsfonds und der Internationalen Bank für Wiederaufbau und Entwicklung sowie deren Zweiganstalten zusammen.
 3
 
 2
@@ -113,11 +113,9 @@ SR 0.632.21
 
 Abk. zur Errichtung der WTO
 
-0.632.20
-
-5. Im Interesse einer kohärenteren Gestaltung der Weltwirtschaftspolitik arbeitet die
-WTO gegebenenfalls mit dem Internationalen Währungsfonds und der Internationalen Bank für Wiederaufbau und Entwicklung sowie deren Zweiganstalten zusammen.
 Art. IV
+
+0.632.20
 
 Aufbau der WTO
 
@@ -152,13 +150,6 @@ aller Mitglieder teilnehmen. Diese Räte tagen, sooft es zur Wahrnehmung ihrer
 Aufgaben erforderlich ist.
 6. Der Rat für Warenverkehr, der Rat für Dienstleistungshandel und der Rat für
 TRIPS setzen nach Bedarf Nebenorgane ein. Die Nebenorgane geben sich Geschäftsordnungen, die der Zustimmung des jeweiligen Rates bedürfen.
-
-3
-
-0.632.20
-
-Zolltarife
-
 7. Die Ministerkonferenz setzt einen Ausschuss für Handel und Entwicklung, einen
 Ausschuss für Beschränkungen aus Zahlungsbilanzgründen und einen Ausschuss für
 Haushalt, Finanzen und Verwaltung ein. Die Ausschüsse nehmen die ihnen aufgrund
@@ -166,6 +157,12 @@ dieses Abkommens sowie der Multilateralen Handelsübereinkünfte übertragenen
 Aufgaben sowie alle zusätzlichen Aufgaben, die ihnen der Generalrat überträgt,
 wahr. Der Ausschuss für Handel und Entwicklung prüft in regelmässigen Abständen
 die besonderen Bestimmungen der Multilateralen Handelsübereinkünfte zugunsten
+3
+
+0.632.20
+
+Zolltarife
+
 der zur Gruppe der am wenigsten entwickelten Länder gehörenden Mitglieder und
 erstattet dem Generalrat Bericht, damit dieser geeignete Massnahmen trifft. Die
 Ausschüsse stehen den Vertretern aller Mitglieder zur Teilnahme offen.
@@ -199,14 +196,7 @@ unterlassen jedes Handeln, das mit ihrer Stellung als internationale Bedienstete
 unvereinbar ist. Die WTO-Mitglieder respektieren den internationalen Charakter der
 Aufgaben des Generaldirektors und des Personals des Sekretariats und versuchen
 nicht, diese bei der Erfüllung ihrer Pflichten zu beeinflussen.
-
-4
-
-Abk. zur Errichtung der WTO
-
 Art. VII
-
-0.632.20
 
 Haushalt und Beiträge
 
@@ -215,6 +205,12 @@ jährlich den Haushaltsvoranschlag und den Finanzbericht der WTO vor. Der Aussch
 durch den Generalrat.
 2. Der Ausschuss für Haushalt, Finanzen und Verwaltung schlägt dem Generalrat
 eine Finanzregelung vor, die Bestimmungen enthält über:
+4
+
+Abk. zur Errichtung der WTO
+
+0.632.20
+
 a)
 
 den Verteilungsschlüssel für die Beiträge der Mitglieder zur Deckung der
@@ -246,24 +242,29 @@ Immunitäten, die in dem von der Generalversammlung der Vereinten Nationen am
 21. November 1947 genehmigten Abkommen über die Vorrechte und Immunitäten
 der Sonderorganisationen festgelegt sind.
 5. Die WTO kann ein Sitzabkommen schliessen.
-
-4
-
-SR 0.632.21
-
-5
-
-0.632.20
 Art. IX
-
-Zolltarife
 
 Beschlussfassung
 
 1. Die WTO behält die im Rahmen des GATT 19475 übliche Praxis der Beschlussfassung durch Konsens6 bei. Kommt ein Beschluss nicht durch Konsens zustande, so
 wird vorbehaltlich anderslautender Bestimmungen über die betreffende Angelegenheit abgestimmt. Auf den Tagungen der Ministerkonferenz und des Generalrates
 verfügt jedes WTO-Mitglied über eine Stimme. In den Fällen, in denen die Europäischen Gemeinschaften ihr Stimmrecht ausüben, verfügen sie über eine Zahl von
-Stimmen, die der Zahl ihrer Mitgliedstaaten, die Mitglieder der WTO sind, entspricht7. Die Beschlüsse der Ministerkonferenz und des Generalrates ergehen mit der
+Stimmen, die der Zahl ihrer Mitgliedstaaten, die Mitglieder der WTO sind, ent4
+5
+6
+
+SR 0.632.21
+SR 0.632.21
+Es wird davon ausgegangen, dass ein mit einer Angelegenheit befasstes Organ einen Beschluss durch Konsens gefasst hat, wenn kein in der Sitzung, in der der Beschluss ergeht,
+anwesendes Mitglied gegen den vorgeschlagenen Beschluss förmlich Einspruch erhebt.
+
+5
+
+0.632.20
+
+Zolltarife
+
+spricht7. Die Beschlüsse der Ministerkonferenz und des Generalrates ergehen mit der
 Mehrheit der abgegebenen Stimmen, sofern dieses Abkommen oder die einschlägige
 Multilaterale Handelsübereinkunft keine anderslautenden Bestimmungen enthält8.
 2. Die Ministerkonferenz und der Generalrat besitzen die ausschliessliche Befugnis
@@ -276,18 +277,6 @@ einer Weise angewendet, durch die die Bestimmungen des Artikels X über Änderun
 ein Mitglied von einer seiner Verpflichtungen nach diesem Abkommen oder nach
 einer Multilateralen Handelsübereinkunft zu entbinden, sofern dieser Beschluss von
 drei Vierteln der Mitglieder gebilligt wird9.
-
-5
-6
-
-7
-8
-9
-
-10
-
-6
-
 a)
 
 Ein Antrag auf Befreiung von Verpflichtungen nach diesem Abkommen
@@ -299,32 +288,10 @@ einer Befreiung einer Mehrheit von drei Vierteln der Mitglieder10.
 b)
 
 Ein Antrag auf Befreiung von Verpflichtungen nach Multilateralen Handelsübereinkünften in den Anhängen 1A, 1B oder 1C sowie deren Anhängen
-
-SR 0.632.21
-Es wird davon ausgegangen, dass ein mit einer Angelegenheit befasstes Organ einen
-Beschluss durch Konsens gefasst hat, wenn kein in der Sitzung, in der der Beschluss
-ergeht, anwesendes Mitglied gegen den vorgeschlagenen Beschluss förmlich Einspruch
-erhebt.
-Die Zahl der Stimmen der Europäischen Gemeinschaften und ihrer Mitgliedstaaten ist
-keinesfalls höher als die Zahl der Mitgliedstaaten der Europäischen Gemeinschaften.
-Tagt der Generalrat in seiner Eigenschaft als Streitbeilegungsorgan, so werden seine
-Beschlüsse gemäss Artikel 2 Absatz 4 der Streitbeilegungsvereinbarung gefasst.
-Ein Beschluss über die Befreiung von einer mit einer Übergangszeit oder einer
-gestaffelten Umsetzungsfrist verbundenen Verpflichtung, die das antragstellende Mitglied
-am Ende der betreffenden Übergangszeit oder Frist nicht erfüllt hat, kann nur einstimmig
-gefasst werden.
-Ein Beschluss über die Befreiung von einer mit einer Übergangszeit oder einer
-gestaffelten Umsetzungsfrist verbundenen Verpflichtung, die das antragstellende Mitglied
-am Ende der betreffenden Übergangszeit oder Frist nicht erfüllt hat, kann nur einstimmig
-gefasst werden.
-
-Abk. zur Errichtung der WTO
-
-0.632.20
-
 wird zunächst dem Rat für Warenverkehr, dem Rat für Dienstleistungshandel oder dem Rat für TRIPS zur Prüfung innerhalb einer Frist von höchstens
 90 Tagen vorgelegt. Nach Ablauf dieser Frist legt der zuständige Rat der
 Ministerkonferenz einen Bericht vor.
+
 4. Ein Beschluss der Ministerkonferenz, mit dem eine Befreiung gewährt wird,
 nennt die aussergewöhnlichen Umstände, die den Beschluss rechtfertigen, die Modalitäten und Bedingungen für die Anwendung der Befreiung sowie den Zeitpunkt, zu
 dem sie endet. Jede Befreiung, die für länger als ein Jahr gewährt wird, wird von der
@@ -332,6 +299,27 @@ Ministerkonferenz spätestens ein Jahr nach der Gewährung und anschliessend jed
 Jahr bis zu ihrem Auslaufen geprüft. Bei jeder Prüfung stellt die Ministerkonferenz
 fest, ob die aussergewöhnlichen Umstände, die die Befreiung gerechtfertigt hatten,
 noch gegeben sind und ob die mit der Befreiung verbundenen Modalitäten und
+7
+8
+9
+
+10
+
+6
+
+Die Zahl der Stimmen der Europäischen Gemeinschaften und ihrer Mitgliedstaaten ist
+keinesfalls höher als die Zahl der Mitgliedstaaten der Europäischen Gemeinschaften.
+Tagt der Generalrat in seiner Eigenschaft als Streitbeilegungsorgan, so werden seine
+Beschlüsse gemäss Artikel 2 Absatz 4 der Streitbeilegungsvereinbarung gefasst.
+Ein Beschluss über die Befreiung von einer mit einer Übergangszeit oder einer gestaffelten Umsetzungsfrist verbundenen Verpflichtung, die das antragstellende Mitglied am Ende der betreffenden Übergangszeit oder Frist nicht erfüllt hat, kann nur einstimmig gefasst
+werden.
+Ein Beschluss über die Befreiung von einer mit einer Übergangszeit oder einer gestaffelten Umsetzungsfrist verbundenen Verpflichtung, die das antragstellende Mitglied am Ende der betreffenden Übergangszeit oder Frist nicht erfüllt hat, kann nur einstimmig gefasst
+werden.
+
+Abk. zur Errichtung der WTO
+
+0.632.20
+
 Bedingungen eingehalten wurden. Aufgrund der jährlichen Prüfung kann die Ministerkonferenz die Befreiung verlängern, abändern oder aufheben.
 5. Für Beschlüsse aufgrund einer Plurilateralen Handelsübereinkunft, einschliesslich
 aller Beschlüsse über Auslegungen und Befreiungen, gelten die Bestimmungen der
@@ -360,13 +348,6 @@ Artikel IX dieses Abkommens;
 Artikel I und II des GATT 1994;
 Artikel II Absatz 1 des GATS;
 Artikel 4 des TRIPS-Abkommens.
-
-7
-
-0.632.20
-
-Zolltarife
-
 3. Andere als die in den Absätzen 2 und 6 genannten Änderungen dieses Abkommens oder der Multilateralen Handelsübereinkünfte in den Anhängen 1A und 1C,
 die zu einer Änderung der Rechte und Pflichten der Mitglieder führen, treten für die
 Mitglieder, die sie angenommen haben, in Kraft, sobald sie von zwei Dritteln der
@@ -375,6 +356,13 @@ Annahme durch dieses. Mit einer Mehrheit von drei Vierteln der Mitglieder kann d
 Ministerkonferenz beschliessen, dass eine Änderung, die aufgrund dieses Absatzes
 in Kraft getreten ist, so gestaltet ist, dass es jedem Mitglied, das diese Änderung
 nicht innerhalb einer von der Ministerkonferenz jeweils festgesetzten Frist angenommen hat, freisteht, aus der WTO auszutreten oder mit Zustimmung der Ministerkonferenz weiterhin Mitglied zu bleiben.
+
+7
+
+0.632.20
+
+Zolltarife
+
 4. Andere als die in den Absätzen 2 und 6 genannten Änderungen dieses Abkommens oder der Multilateralen Handelsübereinkünfte in den Anhängen 1A und 1C,
 die zu keiner Änderung der Rechte und Pflichten der Mitglieder führen, treten für
 alle Mitglieder in Kraft, sobald sie von zwei Dritteln der Mitglieder angenommen
@@ -399,19 +387,19 @@ eine Annahmeurkunde.
 Der Beschluss über die Annahme von Änderungen der Multilateralen Handelsübereinkunft in Anhang 2 wird durch Konsens gefasst; die Änderungen treten für
 alle Mitglieder in Kraft, sobald sie von der Ministerkonferenz genehmigt sind.
 Beschlüsse über die Annahme von Änderungen der Multilateralen Handelsübereinkunft in Anhang 3 treten für alle Mitglieder in Kraft, sobald sie von der Ministerkonferenz genehmigt sind.
-
-8
-
-Abk. zur Errichtung der WTO
-
-0.632.20
-
 9. Auf Antrag der Mitglieder, die Vertragsparteien einer Handelsübereinkunft sind,
 kann die Ministerkonferenz die Einbeziehung dieser Übereinkunft in den Anhang 4
 ausschliesslich durch Konsens beschliessen. Auf Antrag der Mitglieder, die Vertragsparteien einer der Plurilateralen Handelsübereinkünfte sind, kann die Ministerkonferenz die Streichung dieser Übereinkunft aus Anhang 4 beschliessen.
 10. Die Änderung einer Plurilateralen Handelsübereinkunft richtet sich nach den
 Bestimmungen der betreffenden Übereinkunft.
+
+8
+
+Abk. zur Errichtung der WTO
+
 Art. XI
+
+0.632.20
 
 Gründungsmitglieder
 
@@ -443,8 +431,16 @@ einzelnen Mitgliedern
 Handelsübereinkünfte finden zwischen zwei Mitgliedern keine Anwendung, wenn
 eines der beiden Mitglieder zu dem Zeitpunkt, zu dem eines von ihnen Mitglied
 wird, der Anwendung seine Zustimmung versagt.
+2. Gründungsmitglieder der WTO, die Vertragsparteien des GATT 194712 waren,
+können sich untereinander nur dann auf Absatz 1 berufen, wenn sie sich früher auf
+Artikel XXXV des GATT 1947 berufen haben und dieser Artikel zwischen diesen
+Vertragsparteien zu dem Zeitpunkt Anwendung fand, zu dem dieses Abkommen für
+sie in Kraft tritt.
+3. Absatz 1 findet zwischen einem Mitglied und einem anderen Mitglied, das gemäss Artikel XII beitritt, nur Anwendung, wenn das Mitglied, das der Anwendung
 11
+12
 
+SR 0.632.21
 SR 0.632.21
 
 9
@@ -453,12 +449,6 @@ SR 0.632.21
 
 Zolltarife
 
-2. Gründungsmitglieder der WTO, die Vertragsparteien des GATT 194712 waren,
-können sich untereinander nur dann auf Absatz 1 berufen, wenn sie sich früher auf
-Artikel XXXV des GATT 1947 berufen haben und dieser Artikel zwischen diesen
-Vertragsparteien zu dem Zeitpunkt Anwendung fand, zu dem dieses Abkommen für
-sie in Kraft tritt.
-3. Absatz 1 findet zwischen einem Mitglied und einem anderen Mitglied, das gemäss Artikel XII beitritt, nur Anwendung, wenn das Mitglied, das der Anwendung
 des Abkommens seine Zustimmung versagt, dies der Ministerkonferenz notifiziert,
 bevor diese das Abkommen über die Beitrittsbedingungen genehmigt.
 4. In Sonderfällen kann die Ministerkonferenz auf Antrag eines Mitglieds die Auswirkung dieses Artikels überprüfen und geeignete Empfehlungen aussprechen.
@@ -484,22 +474,21 @@ unverzüglich eine beglaubigte Ausfertigung dieses Abkommens sowie der Multilate
 und die Multilateralen Handelsübereinkünfte sowie alle darin vorgenommenen
 Änderungen werden zum Zeitpunkt des Inkrafttretens dieses Abkommens beim
 Generaldirektor der WTO hinterlegt.
-12
+4. Für die Annahme und das Inkrafttreten einer Plurilateralen Handelsübereinkunft
+gelten die Bestimmungen der betreffenden Übereinkunft. Zum Zeitpunkt des Inkrafttretens dieses Abkommens werden diese Übereinkünfte beim Generaldirektor der
+WTO hinterlegt.
+
 13
 
 10
 
 SR 0.632.21
-SR 0.632.21
 
 Abk. zur Errichtung der WTO
 
-0.632.20
-
-4. Für die Annahme und das Inkrafttreten einer Plurilateralen Handelsübereinkunft
-gelten die Bestimmungen der betreffenden Übereinkunft. Zum Zeitpunkt des Inkrafttretens dieses Abkommens werden diese Übereinkünfte beim Generaldirektor der
-WTO hinterlegt.
 Art. XV
+
+0.632.20
 
 Rücktritt
 
@@ -529,7 +518,11 @@ und Bestimmungen einer der Multilateralen Handelsübereinkünfte sind die Bestim
 registriert.
 Geschehen zu Marrakesch am 15. April 1994 in einer Urschrift in englischer, französischer und spanischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich
 ist.
-
+Erläuterungen
+Als «Staat» oder «Staaten» im Sinne dieses Abkommens und der Multilateralen Handelsübereinkünfte gelten auch alle gesonderten Zollgebiete, die Mitglieder der WTO sind.
+Wird in diesem Abkommen und in den Multilateralen Handelsübereinkünften ein Ausdruck in
+Verbindung mit dem Wort «national» oder «innerstaatlich» verwendet, so ist dieser Ausdruck
+im Falle eines gesonderten Zollgebiets, das Mitglied der WTO ist, vorbehaltlich anderslautender Bestimmungen so zu verstehen, dass er sich auf das Zollgebiet bezieht.
 14
 
 SR 0.632.21
@@ -539,18 +532,6 @@ SR 0.632.21
 0.632.20
 
 Zolltarife
-
-Erläuterungen
-Als «Staat» oder «Staaten» im Sinne dieses Abkommens und der Multilateralen Handelsübereinkünfte gelten auch alle gesonderten Zollgebiete, die Mitglieder der WTO sind.
-Wird in diesem Abkommen und in den Multilateralen Handelsübereinkünften ein Ausdruck in
-Verbindung mit dem Wort «national» oder «innerstaatlich» verwendet, so ist dieser Ausdruck
-im Falle eines gesonderten Zollgebiets, das Mitglied der WTO ist, vorbehaltlich anderslautender Bestimmungen so zu verstehen, dass er sich auf das Zollgebiet bezieht.
-
-12
-
-Abk. zur Errichtung der WTO
-
-0.632.20
 
 Liste der Anhänge
 Anhang 1
@@ -591,16 +572,15 @@ Internationale Übereinkunft über Rindfleisch17
 16
 17
 
+12
+
 SR 0.632.231.422
 [AS 1995 2555]
 [AS 1995 2597]
 
-13
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
-
 Anhang 1.A
 
 Multilaterale Handelsübereinkünfte
@@ -609,11 +589,12 @@ Allgemeine Auslegungsregel zu Anhang 1A:
 Bei Vorliegen eines Widerspruchs zwischen Bestimmungen des Allgemeinen Zollund Handelsabkommens 1994 und Bestimmungen einer anderen Übereinkunft in
 Anhang 1A des Abkommens zur Errichtung der Welthandelsorganisation (im folgenden «WTO-Abkommen» genannt) sind die Bestimmungen der anderen Übereinkunft massgebend.
 
-14
-
-Abk. zur Errichtung der WTO
+13
 
 0.632.20
+
+Zolltarife
+
 Anhang 1A.1
 
 Allgemeines Zoll- und Handelsabkommen 1994
@@ -622,6 +603,8 @@ Allgemeines Zoll- und Handelsabkommen 1994
 
 18
 19
+
+14
 
 a)
 
@@ -663,11 +646,9 @@ MTN/FA/Corr. 6 vom 21. März 1994 aufgeführt. Auf ihrer ersten Tagung erstellt 
 die auch alle aufgrund des GATT 1947 seit dem 15. Dezember 1993 und vor dem Inkrafttreten des WTO-Abkommens gewährten Befreiungen einbezieht und in der die bis dahin
 abgelaufenen Befreiungen gestrichen sind.
 
-15
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 v)
 
@@ -715,11 +696,13 @@ diese Änderung die Übereinstimmung der Vorschrift mit Teil II des GATT
 Inkrafttretens des WTO-Abkommens notifiziert und spezifiziert wurden.
 Werden solche Rechtsvorschriften in der Folge so geändert, dass ihre Übereinstimmung mit Teil II des GATT 1994 gemindert wird, findet dieser Absatz auf sie keine Anwendung mehr.
 
-16
-
-Abk. zur Errichtung der WTO
+15
 
 0.632.20
+
+16
+
+Zolltarife
 
 b)
 
@@ -744,11 +727,9 @@ e)
 Diese Ausnahme gilt unbeschadet der Lösungen für spezifische Aspekte der
 unter diese Ausnahme fallenden Rechtsvorschriften, die im Rahmen sektoraler Übereinkommen oder in anderem Rahmen ausgehandelt werden.
 
-17
-
 0.632.20
 
-Zolltarife
+Abk. zur Errichtung der WTO
 
 Anhang 1A.1.a
 
@@ -785,13 +766,13 @@ spätere Zeitpunkt ist.
 5. Die Angabe der «anderen Abgaben und Belastungen» in den Listen erfolgt unbeschadet ihrer Übereinstimmung mit den Rechten und Pflichten aufgrund des GATT
 20
 
-18
-
 SR 0.632.21
 
-Abk. zur Errichtung der WTO
+17
 
 0.632.20
+
+Zolltarife
 
 1994 mit Ausnahme der in Absatz 4 genannten Rechte und Pflichten. Alle Mitglieder haben das Recht, die Übereinstimmung von «anderen Abgaben und Belastungen» mit diesen Verpflichtungen jederzeit anzufechten.
 6. Für die Zwecke dieser Vereinbarung gelten die Artikel XXII und XXIII des
@@ -810,12 +791,11 @@ jeden Zugeständnisses für die Zwecke von Artikel II Absatz 1 Buchstabe b des
 GATT 1994 tritt an die Stelle der Entscheidung über den massgeblichen Zeitpunkt
 vom 26. März 1980 (BISD 27S/24).
 
-19
+18
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
-
 Anhang 1A.1.b
 
 Vereinbarung
@@ -845,11 +825,11 @@ ein Höchstmass an Transparenz zu gewährleisten, damit eine eindeutige Bewertun
 der Tätigkeit der notifizierten Unternehmen sowie der Auswirkungen ihrer Tätigkeit
 auf den internationalen Handel ermöglicht wird.
 3. Die Notifikationen erfolgen in Übereinstimmung mit dem Fragebogen für staatliche Handelsunternehmen, der am 24. Mai 1960 angenommen wurde (BISD
-20
-
-Abk. zur Errichtung der WTO
+19
 
 0.632.20
+
+Zolltarife
 
 9S/184-185), wobei Einvernehmen darüber besteht, dass die Mitglieder die unter
 Absatz 1 fallenden Unternehmen unabhängig davon notifizieren, ob tatsächlich
@@ -873,16 +853,15 @@ dem Rat für Warenverkehr jährlich Bericht.21
 
 21
 
+20
+
 Die Tätigkeiten dieser Arbeitsgruppe werden mit den Tätigkeiten der Arbeitsgruppe
 gemäss Abschnitt III der Ministererklärung über Notifikationsverfahren vom
 15. April 1994 koordiniert.
 
-21
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
-
 Anhang 1A.1.c
 
 Vereinbarung
@@ -894,6 +873,7 @@ in Anerkennung der Artikel XII und XVIII Abschnitt B des GATT 1994 und der am
 28. November 1979 angenommenen Erklärung über Handelsmassnahmen aus Zahlungsbilanzgründen (BISD 26S/205-209, in dieser Vereinbarung «Erklärung von
 1979» genannt) sowie zur Klarstellung der genannten Bestimmungen22,
 kommen wie folgt überein:
+
 Anwendung von Massnahmen
 1. Die Mitglieder bekräftigen ihre Verpflichtung, so bald wie möglich Zeitpläne für
 den Abbau von einfuhrbeschränkenden Massnahmen aus Zahlungsbilanzgründen
@@ -911,17 +891,17 @@ Vereinbarung unzweideutig und gesondert mit.
 Fällen, in denen ein Mitglied mengenmässige Beschränkungen anwendet, liefert es
 eine Begründung dafür, warum preisbezogene Massnahmen kein geeignetes Instru22
 
-22
-
 Diese Vereinbarung soll nicht die Rechte und Pflichten der Mitglieder aufgrund der
 Artikel XII und XVIII Abschnitt B des GATT 1994 ändern. Die Mitglieder können sich in
 bezug auf Fragen im Zusammenhang mit der Anwendung von einfuhrbeschränkenden
 Massnahmen aus Zahlungsbilanzgründen auf die Artikel XXII und XXIII des GATT
 1994, ausgelegt und ergänzt durch die Streitbeilegungsvereinbarung, berufen.
 
-Abk. zur Errichtung der WTO
+21
 
 0.632.20
+
+Zolltarife
 
 ment zur Behebung der Zahlungsbilanzschwierigkeiten sind. Ein Mitglied, das
 mengenmässige Beschränkungen beibehält, unterrichtet in periodischen Konsultationen über die Fortschritte bei der erheblichen Verringerung der Inzidenz und der
@@ -942,6 +922,7 @@ Zur Verwaltung der quantitativen Beschränkungen wendet ein Mitglied nur dann ei
 System von beliebigen Einfuhrlizenzvergaben an, wenn dies unausweichlich erscheint, und es schafft diese schrittweise wieder ab. Für die Kriterien, welche zur
 Festlegung der Menge oder des Werts der bewilligten Einfuhren angewandt werden,
 wird eine angemessene Begründung geliefert.
+
 Verfahren für Konsultationen über Zahlungsbilanzfragen
 5. Der Ausschuss für Konsultationen über Zahlungsbilanzfragen (in dieser Vereinbarung «Ausschuss» genannt) führt Konsultationen durch, um alle aus Zahlungsbilanzgründen getroffenen einfuhrbeschränkenden Massnahmen zu prüfen. Der
 Ausschuss legt vorbehaltlich der nachstehenden Bestimmungen das Verfahren für
@@ -959,11 +940,11 @@ ein. Zu den Faktoren, die in diesen Konsultationen geprüft werden können, geh�
 unter anderem die Einführung neuer Formen von Beschränkungsmassnahmen aus
 Zahlungsbilanzgründen, die Anhebung des Beschränkungsniveaus oder die Erweiterung des Geltungsbereichs von Beschränkungen.
 
-23
+22
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 7. Alle aus Zahlungsbilanzgründen eingeführten Beschränkungen unterliegen einer
 regelmässigen Überprüfung im Ausschuss gemäss Artikel XII Absatz 4 Buchstabe b
@@ -980,6 +961,7 @@ auf der Grundlage der in Absatz 8 der Erklärung von 1979 aufgeführten Faktoren
 getroffen. Ausser im Falle von am wenigsten entwickelten Mitgliedern dürfen nicht
 mehr als zwei aufeinanderfolgende Konsultationen im vereinfachten Verfahren
 durchgeführt werden.
+
 Notifikation und Unterlagen
 9. Ein Mitglied notifiziert dem Generalrat die Einführung oder jede Änderung von
 einfuhrbeschränkenden Massnahmen aus Zahlungsbilanzgründen sowie alle Änderungen des Zeitplans für den Abbau solcher Massnahmen im Sinne von Absatz 1.
@@ -999,12 +981,11 @@ zur Konsultation eingeladenen Mitglied Fragen im voraus zur Prüfung vorgelegt
 werden.
 11. Das zur Konsultation eingeladene Mitglied erarbeitet ein Grundlagendokument
 für die Konsultationen, das neben sonstigen für zweckdienlich erachteten Informationen folgendes enthält: a) einen Überblick über die Zahlungsbilanzsituation und die
-
-24
-
-Abk. zur Errichtung der WTO
+23
 
 0.632.20
+
+Zolltarife
 
 weiteren Aussichten einschliesslich einer Betrachtung zu den die Zahlungsbilanzsituation beeinflussenden internen und externen Faktoren und den zur Wiederherstellung des Gleichgewichts auf einer gesunden und dauerhaften Grundlage getroffenen innenpolitischen Massnahmen; b) eine ausführliche Beschreibung der aus
 Zahlungsbilanzgründen angewendeten Beschränkungen, ihrer Rechtsgrundlage und
@@ -1020,6 +1001,7 @@ ein Hintergrundsdokument zu den verschiedenen sachlichen Aspekten der geplanten
 Konsultationen. Im Falle von Entwicklungsland-Mitgliedern enthält das Sekretariatsdokument sachdienliche Daten und Analysen zu der Inzidenz des Aussenhandelsumfeldes auf die Zahlungsbilanzsituation und die weiteren Aussichten für das zur
 Konsultation eingeladene Mitglied. Die für die technische Hilfe zuständigen Dienststellen des Sekretariats können auf Ersuchen eines Entwicklungsland-Mitglieds
 technische Unterstützung bei der Ausarbeitung der Konsultationsunterlagen leisten.
+
 Schlussfolgerungen der Konsultationen über Zahlungsbilanzfragen
 13. Der Ausschuss erstattet dem Generalrat über die Konsultationen Bericht. Im
 Falle des vollständigen Konsultationsverfahrens enthält der Bericht die Schlussfolgerungen des Ausschusses zu den einzelnen Elementen des Konsultationsplans
@@ -1036,12 +1018,11 @@ hauptsächlichen Elemente, die im Ausschuss zur Sprache gekommen sind, sowie
 eine Entscheidung darüber, ob ein vollständiges Konsultationsverfahren erforderlich
 ist.
 
-25
+24
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
-
 Anhang 1A.1.d
 
 Vereinbarung
@@ -1069,17 +1050,18 @@ kommen wie folgt überein:
 1. Zollunionen, Freihandelszonen und vorläufige Übereinkünfte zur Bildung einer
 Zollunion oder Freihandelszone müssen, um mit Artikel XXIV vereinbar zu sein,
 unter anderem den Absätzen 5, 6, 7 und 8 des genannten Artikels entsprechen.
-Artikel XXIV Absatz 5
-23
 
-26
+23
 
 SR 0.632.21
 
-Abk. zur Errichtung der WTO
+25
 
 0.632.20
 
+Zolltarife
+
+Artikel XXIV Absatz 5
 2. Die Bewertung nach Artikel XXIV Absatz 5 Buchstabe a der allgemeinen Inzidenz der Zölle und Handelsvorschriften, die vor und nach der Bildung einer Zollunion gelten, erfolgt in bezug auf Zölle und Belastungen anhand einer Gesamtbewertung der gewogenen durchschnittlichen Zollsätze und der tatsächlich erhobenen
 Zölle. Dieser Bewertung liegen die Einfuhrstatistiken für einen vorangegangenen
 repräsentativen Zeitraum zugrunde, die von der Zollunion für die einzelnen Tariflinien in Wert und Mengen und untergliedert nach WTO-Ursprungsland vorzulegen
@@ -1093,6 +1075,7 @@ nur in Ausnahmefällen zehn Jahre überschreiten. In Fällen, in denen Mitgliede
 Vertragsparteien einer vorläufigen Übereinkunft sind, die Auffassung vertreten, dass
 zehn Jahre nicht ausreichen, liefern sie dem Rat für Warenverkehr eine ausführliche
 Begründung der Notwendigkeit eines längeren Zeitraums.
+
 Artikel XXIV Absatz 6
 4. Artikel XXIV Absatz 6 legt das Verfahren fest, das einzuhalten ist, wenn ein
 Mitglied, das eine Zollunion bildet, die Erhöhung eines gebundenen Zollsatzes
@@ -1111,16 +1094,17 @@ Wenn trotz dieser Bemühungen in Verhandlungen über einen Ausgleich gemäss
 Artikel XXVIII, ergänzt durch die Vereinbarung über die Auslegung des Artikels
 XXVIII des GATT 1994, innerhalb eines angemessenen Zeitraums nach Beginn der
 Verhandlungen keine Einigung erzielt werden kann, steht es der Zollunion dennoch
-frei, die Zugeständnisse zu ändern oder zurückzunehmen; den betroffenen Mitgliedern steht es dann frei, im wesentlichen gleichwertige Zugeständnisse gemäss Artikel XXVIII zurückzunehmen.
-27
+frei, die Zugeständnisse zu ändern oder zurückzunehmen; den betroffenen Mitglie26
+
+Abk. zur Errichtung der WTO
 
 0.632.20
 
-Zolltarife
-
+dern steht es dann frei, im wesentlichen gleichwertige Zugeständnisse gemäss Artikel XXVIII zurückzunehmen.
 6. Das GATT 1994 verpflichtet Mitglieder, denen infolge der Bildung einer Zollunion oder durch eine vorläufige Übereinkunft zur Bildung einer Zollunion eine
 Zollsenkung gewährt wird, nicht dazu, den teilnehmenden Gebieten einen Ausgleich
 zu gewähren.
+
 Überprüfung von Zollunionen und Freihandelszonen
 7. Alle Notifikationen gemäss Artikel XXIV Absatz 7 Buchstabe a) werden von
 einer Arbeitsgruppe anhand der einschlägigen Bestimmungen des GATT 1994 sowie
@@ -1145,22 +1129,23 @@ Umsetzung der Empfehlungen gesorgt.
 an den Rat des GATT 1947 betreffend Berichte über regionale Übereinkünfte (BISD
 18S/38) vorgesehen ist. Wesentliche Änderungen und/oder Entwicklungen sollen
 jeweils in den Berichten erwähnt werden.
+
 Streitbeilegung
 12. Die Mitglieder können sich in bezug auf alle Angelegenheiten, die sich aus der
 Anwendung der Bestimmungen von Artikel XXIV betreffend Zollunionen, Freihandelszonen oder vorläufige Übereinkünfte zur Bildung einer Zollunion oder Freihandelszone ergeben, auf die Artikel XXII und XXIII des GATT 1994, ergänzt und
 ausgelegt durch die Streitbeilegungsvereinbarung, berufen.
+
 Artikel XXIV Absatz 12
 13. Jedes Mitglied ist nach dem GATT 1994 voll verantwortlich für die Einhaltung
 aller Bestimmungen des GATT 1994 und trifft die ihm zur Verfügung stehenden
-geeigneten Massnahmen, um sicherzustellen, dass dieses Abkommen durch die
-regionalen und lokalen Regierungen und Verwaltungen in seinem Gebiet eingehalten wird.
-
-28
-
-Abk. zur Errichtung der WTO
+27
 
 0.632.20
 
+Zolltarife
+
+geeigneten Massnahmen, um sicherzustellen, dass dieses Abkommen durch die
+regionalen und lokalen Regierungen und Verwaltungen in seinem Gebiet eingehalten wird.
 14. Die Mitglieder können sich in bezug auf Massnahmen, die die Einhaltung des
 Abkommens durch regionale oder lokale Regierungen oder Verwaltungen im Gebiet
 eines Mitglieds berühren, auf Artikel XXII und XXIII des GATT 1994, ergänzt und
@@ -1174,11 +1159,11 @@ seinem Gebiet getroffene Massnahmen, die sich auf die Durchführung des GATT
 1994 auswirken, wohlwollend in Betracht zu ziehen und angemessene Gelegenheit
 zu Konsultationen zu bieten.
 
-29
+28
 
 0.632.20
 
-Zolltarife
+Abk. zur Errichtung der WTO
 
 Anhang 1A.1.e
 
@@ -1210,11 +1195,12 @@ Bedingungen und Auflagen der Befreiung verstösst,
 so kann es sich auf Artikel XXIII des GATT 1994, ergänzt und ausgelegt durch die
 Streitbeilegungsvereinbarung, berufen.
 
-30
-
-Abk. zur Errichtung der WTO
+29
 
 0.632.20
+
+Zolltarife
+
 Anhang 1A.1.f
 
 Vereinbarung
@@ -1248,11 +1234,11 @@ oder wenn dies bei Abschluss der Verhandlungen der Fall sein wird.
 Handelsstatistiken über drei Jahre verfügbar sind) geändert oder zurückgenommen,
 so wird dem Mitglied, das ein ursprüngliches Verhandlungsrecht für die Zolltariflinie besitzt, in die die Ware eingereiht wird oder früher eingereiht wurde, ein ursprüngliches Verhandlungsrecht für das betreffende Zugeständnis zugestanden. Bei
 der Feststellung des Status eines Hauptlieferanten oder des wesentlichen Interesses
-sowie bei der Berechnung des Ausgleichs werden unter anderem die Produktionska31
+sowie bei der Berechnung des Ausgleichs werden unter anderem die Produktionska30
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 pazität und die Investitionen bei der betreffenden Ware im Ausfuhrmitgliedstaat und
 das geschätzte Ausfuhrwachstum sowie Voraussagen für die Nachfrage nach der
@@ -1287,11 +1273,12 @@ Absatz 1 für ein geändertes oder zurückgenommenes Zugeständnis sind, erhalte
 ursprüngliches Verhandlungsrecht für als Ausgleich gewährte Zugeständnisse,
 sofern nicht zwischen den betreffenden Mitgliedern eine andere Form des Ausgleichs vereinbart wird.
 
-32
-
-Abk. zur Errichtung der WTO
+31
 
 0.632.20
+
+Zolltarife
+
 Anhang 1A.2
 
 Protokoll
@@ -1325,16 +1312,16 @@ eine Liste des GATT 1994 geworden, so steht es dem Mitglied frei, jederzeit das
 24
 25
 
+32
+
 SR 0.632.21
 Die Schweizer Konzessions- und Verpflichtungsliste für Agrar- und Industrieprodukte ist
 bei der Eidgenössischen Drucksachen- und Materialzentrale, Sektion Bewirtschaftung,
 3000 Bern, erhältlich (nur in französischer Sprache: «Liste LIX Suisse-Liechtenstein»).
 
-33
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 Zugeständnis in dieser Liste für eine Ware, die hauptsächlich von einem anderen
 Teilnehmer der Uruguay-Runde geliefert wird, dessen Liste noch keine Liste des
@@ -1372,11 +1359,12 @@ nur für Ägypten, Peru, Südafrika und Uruguay.
 8. Für die Listen im Anhang ist entsprechend der Regelung in jeder Liste der englische, französische oder spanische Wortlaut verbindlich.
 9. Das Datum dieses Protokolls ist der 15. April 1994.
 
-34
-
-Abk. zur Errichtung der WTO
+33
 
 0.632.20
+
+Zolltarife
+
 Anhang 1A.3
 
 Übereinkommen über die Landwirtschaft26
@@ -1402,15 +1390,15 @@ und zwar unter Berücksichtigung nicht handelsbezogener Anliegen wie Ernährungs
 eine besondere und differenzierte Behandlung der Entwicklungsländer ein wesentliches Element der Verhandlungen ist, sowie unter Berücksichtigung möglicher
 26
 
+34
+
 Die Schweizer Konzessions- und Verpflichtungsliste für Agrar- und Industrieprodukte ist
 bei der Eidgenössischen Drucksachen- und Materialzentrale, Sektion Bewirtschaftung,
 3000 Bern erhältlich (nur in französischer Sprache: «Liste LIX Suisse-Liechtenstein»).
 
-35
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 negativer Auswirkungen der Durchführung des Reformprogramms auf die am wenigsten entwickelten Länder und die Nettoimporteure von Nahrungsmitteln unter
 den Entwicklungsländern,
@@ -1423,9 +1411,6 @@ Begriffsbestimmungen
 
 In diesem Übereinkommen, sofern nicht der Zusammenhang eine andere Auslegung
 erfordert,
-
-36
-
 a)
 
 bedeutet «aggregiertes Stützungsmass» oder «AMS» das in Geldwert ausgedrückte jährliche Ausmass der für ein landwirtschaftliches Erzeugnis gewährten Stützung zugunsten der Produzenten des landwirtschaftlichen
@@ -1459,11 +1444,11 @@ nach Anhang 2 von der Senkung ausgenommen sind; das äquivalente Stützungsmass 
 i) in bezug auf die im Bezugszeitraum gewährte Stützung in den diesbezüglichen Tabellen des in Teil IV der Liste eines Mitglieds angeführten Quellenmaterials angegeben und
 ii) in bezug auf die in einem beliebigen Jahr des Durchführungszeitraums
 und danach gewährte Stützung gemäss Anhang 3 berechnet, wobei die
-Ausgangsdaten und Methoden berücksichtigt werden, die in den Tabel-
-
-Abk. zur Errichtung der WTO
+Ausgangsdaten und Methoden berücksichtigt werden, die in den Tabel35
 
 0.632.20
+
+Zolltarife
 
 len des in Teil IV der Liste des Mitglieds angeführten Quellenmaterials
 verwendet worden sind;
@@ -1517,11 +1502,11 @@ Einbindung der Zugeständnisse und Verpflichtungen
 1. Die Verpflichtungen bezüglich der internen Stützung und der Ausfuhrsubventionen in Teil IV der Liste jedes Mitglieds sind Verpflichtungen zur Beschränkung der
 Subventionierung und werden Bestandteil des GATT 1994.
 
-37
+36
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 2. Vorbehaltlich des Artikels 6 gewährt ein Mitglied keine Stützung zugunsten
 einheimischer Produzenten, die über das in Teil IV Abschnitt I seiner Liste angegebene Verpflichtungsniveau hinausgeht.
@@ -1549,8 +1534,6 @@ umgewandelt wurden und die in seiner Liste mit dem Symbol «SSG» als Erzeugniss
 
 27
 
-38
-
 a)
 
 der Umfang der Einfuhren dieses Erzeugnisses in das Zollgebiet des Mitglieds, welches das Zugeständnis gewährt, in einem beliebigen Jahr eine
@@ -1569,9 +1552,11 @@ nichttarifäre Massnahmen staatlicher Handelsunternehmen, freiwillige Ausfuhrbes
 von den Bestimmungen des GATT 1947 beibehalten werden, nicht dagegen Massnahmen,
 die aufgrund von Zahlungsbilanzbestimmungen und anderen allgemeinen, nicht landwirtschaftsspezifischen Bestimmungen des GATT 1994 oder der anderen Multilateralen Handelsübereinkünfte in Anhang 1A des WTO-Abkommens beibehalten werden.
 
-Abk. zur Errichtung der WTO
+37
 
 0.632.20
+
+Zolltarife
 
 Schwellenpreis fällt, welcher dem durchschnittlichen Referenzpreis28 des betreffenden Erzeugnisses in den Jahren 1986–1988 entspricht.
 2. Einfuhren im Rahmen von Verpflichtungen in bezug auf den laufenden oder den
@@ -1616,6 +1601,8 @@ Erzeugnisses im letzten Jahr, für das Daten vorhanden sind, gegenüber dem Vorj
 
 29
 
+38
+
 Der Referenzpreis, der bei der Berufung auf diesen Buchstaben zugrunde gelegt wird, ist
 in der Regel der durchschnittliche cif-Wert je Einheit des betreffenden Erzeugnisses oder
 ein hinsichtlich Qualität und Verarbeitungsstufe des Erzeugnisses angemessener Preis.
@@ -1625,11 +1612,9 @@ Zusatzzoll beurteilen können.
 Wird der interne Verbrauch nicht berücksichtigt, so wird die Grund-Auslösungsschwelle
 gemäss Absatz 4 Buchstabe a zugrunde gelegt.
 
-39
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 überschreitet, vorausgesetzt, dass die Auslösungsschwelle nicht weniger als 105
 Prozent der bei x zugrunde gelegten durchschnittlichen Einfuhrmenge beträgt.
@@ -1681,11 +1666,11 @@ eine Massnahme nach Absatz 1 Buchstabe b trifft, richtet innerhalb von 10 Tagen
 nach Durchführung der ersten derartigen Massnahme oder, im Falle verderblicher
 und saisonabhängiger Erzeugnisse, der ersten Massnahme in einem jeden Zeitraum
 eine schriftliche Mitteilung mit allen zweckdienlichen Daten an den Ausschuss für
-40
-
-Abk. zur Errichtung der WTO
+39
 
 0.632.20
+
+Zolltarife
 
 Landwirtschaft. Die Mitglieder verpflichten sich im Rahmen des Möglichen, sich
 nicht auf Absatz 1 Buchstabe b zu berufen, wenn das Volumen der Einfuhren des
@@ -1725,16 +1710,18 @@ oder endgültig gebundene Verpflichtungsnivau in Teil IV der Liste des Mitglieds
 nicht überschreitet.
 4. a)
 
+40
+
 Ein Mitglied braucht die folgenden Stützungsmassnahmen nicht in die
 Berechnung seines laufenden Gesamt-AMS einzubeziehen und zu senken:
 
-41
-
-0.632.20
-
-Zolltarife
+Abk. zur Errichtung der WTO
 
 i)
+
+ii)
+
+0.632.20
 
 produktspezifische interne Stützungsmassnahmen, die andernfalls in die
 Berechnung des AMS eines Mitglieds einbezogen werden müssten, sofern sie 5 Prozent des Gesamtwerts der Produktion eines landwirtschaftlichen Grunderzeugnisses in diesem Mitgliedstaat im betreffenden Jahr
@@ -1742,8 +1729,6 @@ nicht überschreiten; und
 nicht produktspezifische interne Stützungsmassnahmen, die andernfalls
 in die Berechnungen des AMS eines Mitglieds einbezogen werden
 müssten, sofern sie 5 Prozent des Werts der gesamten landwirtschaftlichen Produktion eines Mitglieds nicht überschreiten.
-
-ii)
 
 b)
 
@@ -1785,11 +1770,11 @@ Sofern in Teil IV der Liste eines Mitglieds keine Verpflichtung bezüglich
 des Gesamt-AMS enthalten ist, gewährt das Mitglied keine Stützung für
 landwirtschaftliche Produzenten, die über die in Artikel 6 Absatz 4 genannten Prozentsätze hinausgeht.
 
-42
-
-Abk. zur Errichtung der WTO
+41
 
 0.632.20
+
+Zolltarife
 
 Teil V
 Art. 8
@@ -1845,19 +1830,20 @@ Jahr des Durchführungszeitraums in der Liste eines Mitglieds angegebenen
 Verpflichtungen betreffend Ausfuhrsubventionen in bezug auf die in Absatz 1 aufgeführten Subventionen
 i) im Falle von Verpflichtungen bezüglich der Kürzung der Haushaltsausgaben die Höchstgrenze der Ausgaben für solche Subventionen, die in
 dem Jahr für das betreffende landwirtschaftliche Erzeugnis oder die betreffende Erzeugnisgruppe getätigt werden oder anfallen können;
-43
 
-0.632.20
+42
 
-Zolltarife
+Abk. zur Errichtung der WTO
 
 ii)
+
+b)
+
+0.632.20
 
 im Falle von Verpflichtungen bezüglich der Verringerung der Ausfuhrmengen die Höchstmenge eines landwirtschaftlichen Erzeugnisses
 oder einer Erzeugnisgruppe, für die in dem Jahr Subventionen gemäss
 diesem Artikel gewährt werden können.
-
-b)
 
 Im zweiten bis fünften Jahr des Durchführungszeitraums kann ein Mitglied
 Ausfuhrsubventionen nach Absatz 1 gewähren, die für das betreffende Jahr
@@ -1891,11 +1877,11 @@ Ausfuhrsubventionen
 
 1. Ein Mitglied darf andere als die in Artikel 9 Absatz 1 genannten Ausfuhrsubventionen nicht derart anwenden, dass dadurch seine Verpflichtungen betreffend Ausfuhrsubventionen umgangen werden oder umgangen zu werden drohen; auch nicht-
 
-44
-
-Abk. zur Errichtung der WTO
+43
 
 0.632.20
+
+Zolltarife
 
 kommerzielle Transaktionen dürfen nicht zur Umgehung solcher Verpflichtungen
 benutzt werden.
@@ -1942,6 +1928,8 @@ a)
 
 30
 
+44
+
 das Mitglied, das das Ausfuhrverbot oder die Ausfuhrbeschränkung einführt,
 berücksichtigt sorgfältig die Auswirkungen eines solchen Verbots oder einer
 solchen Beschränkung auf die Sicherheit der Nahrungsmittelversorgung der
@@ -1949,12 +1937,11 @@ Einfuhrmitglieder;
 
 SR 0.916.111.311
 
-45
+Abk. zur Errichtung der WTO
 
-0.632.20
 b)
 
-Zolltarife
+0.632.20
 
 bevor ein Mitglied ein Ausfuhrverbot oder eine Ausfuhrbeschränkung einführt, unterrichtet es so früh wie möglich den Ausschuss für Landwirtschaft
 schriftlich unter anderem über Art und Dauer einer solchen Massnahme und
@@ -1975,8 +1962,6 @@ Während des Durchführungszeitraums gilt unbeschadet des GATT 1994 und des
 «SCM-Übereinkommen» genannt) folgendes:
 
 31
-
-46
 
 a)
 
@@ -2006,9 +1991,11 @@ GATT 1994 oder der Artikel 5 und 6 des SCM-Übereinkommens, vo-
 Teil V des Übereinkommens über Subventionen und Ausgleichsmassnahmen erfassten
 Abgaben.
 
-Abk. zur Errichtung der WTO
+45
 
 0.632.20
+
+Zolltarife
 
 rausgesetzt, die Massnahmen gewähren keine Stützung für ein bestimmtes Erzeugnis, die über das während des Wirtschaftsjahres 1992
 beschlossene Mass hinausgeht;
@@ -2051,11 +2038,11 @@ eine besondere und differenzierte Behandlung gewährt.
 über einen Zeitraum von bis zu zehn Jahren zu erfüllen. Von den am wenigsten
 entwickelten Mitgliedern werden keine Senkungsverpflichtungen verlangt.
 
-47
+46
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 Teil X
 Art. 16
@@ -2093,11 +2080,11 @@ des Welthandels in landwirtschaftlichen Erzeugnissen im Rahmen der Verpflichtung
 die Durchführung der Verpflichtungen im Rahmen des Reformprogramms nach
 diesem Übereinkommen wichtig sind, zur Sprache zu bringen.
 
-48
-
-Abk. zur Errichtung der WTO
+47
 
 0.632.20
+
+Zolltarife
 
 7. Jedes Mitglied kann eine Massnahme, die seiner Meinung nach von einem anderen Mitglied hätte notifiziert werden müssen, dem Ausschuss für Landwirtschaft zur
 Kenntnis bringen.
@@ -2144,14 +2131,13 @@ Schlussbestimmungen
 1. Das GATT 1994 und die anderen Multilateralen Handelsübereinkünfte in Anhang 1A des WTO-Abkommens gelten vorbehaltlich dieses Übereinkommens.
 2. Die Anhänge sind Bestandteil dieses Übereinkommens.
 
-49
+48
 
 0.632.20
 
-Zolltarife
+Abk. zur Errichtung der WTO
 
 Anhang 1
-
 Geltungsbereich
 1. Dieses Übereinkommen erfasst die folgenden Erzeugnisse:
 i)
@@ -2213,18 +2199,19 @@ kardierte oder gekämmte Baumwolle)
 
 32
 
-50
-
 Die zwischen runden Klammern stehenden Warenbezeichnungen sind nicht
 notwendigerweise erschöpfend.
 
-Abk. zur Errichtung der WTO
+49
 
 0.632.20
-Anhang 2
 
+Zolltarife
+
+Anhang 2
 Interne Stützung:
 Grundlage für Ausnahmen von den Senkungsverpflichtungen
+
 1. Interne Stützungsmassnahmen, für die eine Ausnahme von den Senkungsverpflichtungen beansprucht wird, erfüllen das grundlegende Erfordernis, dass sie keine
 oder höchstens geringe Handelsverzerrungen oder Auswirkungen auf die Produktion
 hervorrufen. Dementsprechend müssen alle Massnahmen, für die eine Ausnahme
@@ -2245,6 +2232,9 @@ Staatliche Dienstleistungsprogramme
 Stützungsmassnahmen in dieser Kategorie schliessen Ausgaben (oder Einnahmenverzicht) im Rahmen von Programmen ein, die Dienstleistungen oder Vorteile für
 die Landwirtschaft oder die ländlichen Gemeinschaften bieten. Mit diesen Massnahmen dürfen keine direkten Zahlungen an Produzenten oder Verarbeiter verbunden sein. Solche Programme, die in der nachstehenden Liste nicht erschöpfend
 aufgeführt sind, entsprechen den allgemeinen Kriterien von Absatz 1 und gegebenenfalls den nachstehend genannten besonderen stützungspolitischen Bedingungen:
+
+50
+
 a)
 
 Forschung einschliesslich allgemeiner Forschung, Forschung in Verbindung
@@ -2265,15 +2255,13 @@ d)
 Beratungsdienste einschliesslich Schaffung der materiellen Voraussetzungen
 für die Erleichterung des Informationstransfers und der Verbreitung der Forschungsergebnisse bei Produzenten und Verbrauchern;
 
-e)
-
-Inspektionsdienste einschliesslich allgemeiner Inspektionsdienste und Inspektion bestimmter Erzeugnisse zu Gesundheits-, Sicherheits-, Güteklassen- und Normungszwecken;
-
-51
+Abk. zur Errichtung der WTO
 
 0.632.20
 
-Zolltarife
+e)
+
+Inspektionsdienste einschliesslich allgemeiner Inspektionsdienste und Inspektion bestimmter Erzeugnisse zu Gesundheits-, Sicherheits-, Güteklassen- und Normungszwecken;
 
 f)
 
@@ -2298,14 +2286,11 @@ Lagerbestand nicht unter den üblichen Binnenmarktpreisen für das betreffende
 Produkt und die betreffende Qualität.
 4. Interne Nahrungsmittelhilfe35
 Ausgaben (oder Einnahmenverzicht) im Zusammenhang mit der Nahrungsmittelversorgung von bedürftigen Gruppen der einheimischen Bevölkerung.
-Die Berechtigung zum Empfang der Nahrungsmittelhilfe richtet sich nach eindeutigen ernährungswissenschaftlichen Kriterien. Eine solche Hilfe erfolgt entweder
-durch direkte Nahrungsmittellieferungen an die Begünstigten oder durch Bereitstel33
+33
 
 34
 
 35
-
-52
 
 Für die Zwecke von Abs. 3 gelten staatliche Vorratsprogramme in Entwicklungsländern,
 die transparent und nach amtlich bekanntgemachten Kriterien oder Richtlinien durchgeführt werden, als mit diesem Absatz vereinbar; dies gilt auch für Programme, in deren
@@ -2317,11 +2302,14 @@ vertretbaren Preisen zu decken, als mit diesem Absatz vereinbar.
 Für die Zwecke der Abs. 3 und 4 gilt die Bereitstellung von Nahrungsmitteln zu subventionierten Preisen mit dem Ziel, den Ernährungsbedarf der bedürftigsten Bevölkerungsgruppen in städtischen und ländlichen Gebieten der Entwicklungsländer regelmässig zu
 vertretbaren Preisen zu decken, als mit diesem Absatz vereinbar.
 
-Abk. zur Errichtung der WTO
+51
 
 0.632.20
 
-lung von Mitteln, die es berechtigten Empfängern ermöglichen, die Nahrungsmittel
+Zolltarife
+
+Die Berechtigung zum Empfang der Nahrungsmittelhilfe richtet sich nach eindeutigen ernährungswissenschaftlichen Kriterien. Eine solche Hilfe erfolgt entweder
+durch direkte Nahrungsmittellieferungen an die Begünstigten oder durch Bereitstellung von Mitteln, die es berechtigten Empfängern ermöglichen, die Nahrungsmittel
 am Markt oder zu subventionierten Preisen zu kaufen. Nahrungsmittelkäufe durch
 die öffentliche Hand erfolgen zu den üblichen Marktpreisen; Finanzierung und
 Verwaltung der Hilfe müssen transparent sein.
@@ -2364,19 +2352,19 @@ Der Erhalt solcher Zahlungen ist nicht davon abhängig, ob produziert wird.
 und anderen Einkommenssicherungsprogrammen
 a)
 
+52
+
 Die Berechtigung zum Erhalt solcher Zahlungen wird anhand des Einkommensverlusts festgelegt, wobei nur landwirtschaftliche Einkommen berücksichtigt werden, die 30 Prozent des durchschnittlichen Bruttoeinkommens
 oder des in Nettoeinkommen ausgedrückten Äquivalents (ohne Zahlungen
 aus dem betreffenden oder ähnlichen Programmen) im vorangegangenen
 Dreijahreszeitraum oder eines Dreijahresdurchschnitts unter Zugrundelegung
 des vorangegangenen Fünfjahreszeitraums nach Abzug des höchsten und des
-niedrigsten Ergebnisses überschreiten. Alle Produzenten, die diese Bedingung erfüllen, sind zum Erhalt der Zahlungen berechtigt.
 
-53
+Abk. zur Errichtung der WTO
 
 0.632.20
 
-Zolltarife
-
+niedrigsten Ergebnisses überschreiten. Alle Produzenten, die diese Bedingung erfüllen, sind zum Erhalt der Zahlungen berechtigt.
 b)
 
 Der Betrag solcher Zahlungen gleicht weniger als 70 Prozent des Einkommensverlusts des Produzenten in dem Jahr aus, in dem er die Berechtigung
@@ -2428,18 +2416,18 @@ und des Absatzes 7 (Einkommensversicherungen und andere Einkommenssicherungsprog
 9. Strukturanpassungshilfe in Form von Ruhestandsprogrammen für Produzenten
 a)
 
-54
-
 Die Berechtigung zum Erhalt solcher Zahlungen wird anhand eindeutiger
 Kriterien festgelegt, die in Programmen zur Erleichterung des Übergangs
-von in der Landwirtschaft erwerbstätigen Personen in den Ruhestand oder
-ihres Wechsels in nichtlandwirtschaftliche Berufe enthalten sind.
 
-Abk. zur Errichtung der WTO
-
-b)
+53
 
 0.632.20
+
+Zolltarife
+
+von in der Landwirtschaft erwerbstätigen Personen in den Ruhestand oder
+ihres Wechsels in nichtlandwirtschaftliche Berufe enthalten sind.
+b)
 
 Voraussetzung für diese Zahlungen ist das vollständige und endgültige Ausscheiden des Empfängers aus der landwirtschaftlichen Erwerbstätigkeit.
 
@@ -2468,6 +2456,9 @@ Produktion (einschliesslich Grossvieheinheiten) oder von internen oder internati
 oder anderen Ressourcen erzielt wird.
 
 11. Strukturanpassungshilfe in Form von Investitionsbeihilfen
+
+54
+
 a)
 
 Die Berechtigung zum Erhalt solcher Zahlungen wird anhand eindeutiger
@@ -2496,17 +2487,15 @@ Die Zahlungen sind in keiner Weise mit Auflagen oder Hinweisen bezüglich
 der von den Empfängern zu produzierenden landwirtschaftlichen Erzeugnisse verbunden; jedoch kann die Einstellung der Produktion eines bestimmten
 Erzeugnisses verlangt werden.
 
+Abk. zur Errichtung der WTO
+
 f)
+
+0.632.20
 
 Die Zahlungen werden auf den Betrag begrenzt, der zum Ausgleich struktureller Nachteile notwendig ist.
 
 12. Zahlungen im Rahmen von Umweltprogrammen
-55
-
-0.632.20
-
-Zolltarife
-
 a)
 
 Die Berechtigung zum Erhalt solcher Zahlungen wird anhand eindeutiger
@@ -2518,9 +2507,6 @@ b)
 Die Höhe der Zahlungen ist auf die Sonderaufwendungen oder den Einkommensverlust infolge der Erfüllung des staatlichen Programms begrenzt.
 
 13. Zahlungen im Rahmen von Regionalbeihilfeprogrammen
-
-56
-
 a)
 
 Die Berechtigung zum Erhalt solcher Zahlungen ist auf Produzenten in benachteiligten Regionen beschränkt. Eine solche Region muss ein eindeutig
@@ -2551,13 +2537,16 @@ f)
 Die Zahlungen sind auf die Sonderaufwendungen oder den Einkommensverlust infolge der landwirtschaftlichen Produktion in dem vorgeschriebenen
 Gebiet begrenzt.
 
-Abk. zur Errichtung der WTO
+55
 
 0.632.20
-Anhang 3
 
+Zolltarife
+
+Anhang 3
 Interne Stützung:
 Berechnung des aggregierten Stützungsmasses
+
 1. Vorbehaltlich des Artikels 6 wird das aggregierte Stützungsmass (AMS) auf
 produktspezifischer Grundlage für jedes landwirtschaftliche Grunderzeugnis berechnet, für das eine Marktpreisstützung, eine nicht ausgenommene Direktzahlung oder
 eine andere nicht von den Senkungsverpflichtungen ausgenommene Beihilfe («andere nicht ausgenommene Massnahme») gewährt wird. Alle nicht produktspezifischen
@@ -2582,13 +2571,13 @@ Regel der durchschnittliche fob-Wert pro Einheit des betreffenden landwirtschaft
 Nettoeinfuhrland im Bezugszeitraum. Der feste Referenzpreis kann gegebenenfalls
 zur Berücksichtigung von Qualitätsunterschieden berichtigt werden.
 10. Nicht ausgenommene Direktzahlungen: Zur Berechnung von nicht ausgenommenen Direktzahlungen, die auf einer Preisdifferenz beruhen, wird entweder die
-Differenz zwischen dem festen Referenzpreis und dem angewendeten amtlich geregelten Preis, multipliziert mit der Produktionsmenge, für die der amtlich geregelte
-57
+56
+
+Abk. zur Errichtung der WTO
 
 0.632.20
 
-Zolltarife
-
+Differenz zwischen dem festen Referenzpreis und dem angewendeten amtlich geregelten Preis, multipliziert mit der Produktionsmenge, für die der amtlich geregelte
 Preis angewendet werden kann, oder die Höhe der Haushaltsausgaben zugrunde
 gelegt.
 11. Der feste Referenzpreis stützt sich auf die Jahre 1986–1988 und ist in der Regel
@@ -2601,15 +2590,15 @@ betreffenden Beihilfen widerspiegeln, die Differenz zwischen dem Preis der subve
 gleichartige Ware oder Dienstleistung, multipliziert mit der Menge der Ware oder
 Dienstleistung, zugrunde gelegt.
 
-58
-
-Abk. zur Errichtung der WTO
+57
 
 0.632.20
-Anhang 4
 
-Interne Stützung: Berechnung des äquivalenten
-Stützungsmasses
+Zolltarife
+
+Anhang 4
+Interne Stützung: Berechnung des äquivalenten Stützungsmasses
+
 1. Vorbehaltlich des Artikels 6 wird das äquivalente Stützungsmass für alle landwirtschaftlichen Grunderzeugnisse berechnet, für die eine Marktpreisstützung gemäss Anhang 3 gewährt wird, die Berechnung dieser Komponente des AMS jedoch
 nicht möglich ist. Für solche Erzeugnisse besteht die Ausgangsbasis für die Durchführung der Senkungsverpflichtungen in bezug auf die interne Stützung aus einer
 Marktpreisstützungskomponente, ausgedrückt als äquivalentes Stützungsmass gemäss Absatz 2, sowie allen nicht ausgenommenen Direktzahlungen und anderen
@@ -2633,15 +2622,15 @@ der landwirtschaftlichen Grunderzeugnisse zugute kommen. Von den Produzenten
 gezahlte spezifische landwirtschaftliche Abgaben oder Gebühren vermindern das
 äquivalente Stützungsmass um den entsprechenden Betrag.
 
-59
+58
+
+Abk. zur Errichtung der WTO
 
 0.632.20
 
-Zolltarife
-
 Anhang 5
-
 Besondere Behandlung gemäss Artikel 4 Absatz 2
+
 Abschnitt A
 1. Artikel 4 Absatz 2 dieses Übereinkommens wird für landwirtschaftliche
 Grunderzeugnisse und die dazugehörigen Verarbeitungserzeugnisse und/oder Zubereitungen («bezeichnete Erzeugnisse»), für welche die folgenden Bedingungen
@@ -2685,15 +2674,15 @@ Formel für das letzte Jahr des Durchführungszeitraums berechnet wird, in der L
 des betreffenden Mitglieds gebunden.
 3. Verhandlungen über eine mögliche Fortsetzung der besonderen Behandlung nach
 Absatz 1 nach dem Ende des Durchführungszeitraums werden innerhalb des Durchführungszeitraums als Teil der Verhandlungen nach Artikel 20 dieses Übereinkommens unter Berücksichtigung der nicht handelsbezogenen Anliegen abgeschlossen.
-4. Wenn in den in Absatz 3 erwähnten Verhandlungen Einigung darüber erzielt
-wird, dass ein Mitglied die besondere Behandlung fortsetzen darf, so gewährt dieses
 
-60
-
-Abk. zur Errichtung der WTO
+59
 
 0.632.20
 
+Zolltarife
+
+4. Wenn in den in Absatz 3 erwähnten Verhandlungen Einigung darüber erzielt
+wird, dass ein Mitglied die besondere Behandlung fortsetzen darf, so gewährt dieses
 Mitglied zusätzliche und annehmbare Zugeständnisse, die in diesen Verhandlungen
 festgelegt werden.
 5. Darf die besondere Behandlung nach dem Ende des Durchführungszeitraums
@@ -2711,6 +2700,7 @@ so festgesetzt werden, wie wenn während des Durchführungszeitraums eine Senkun
 von mindestens 15 Prozent in gleichen jährlichen Stufen durchgeführt worden wäre.
 Diese Zölle werden unter Zugrundelegung von Zolläquivalenten festgesetzt, die
 gemäss den Richtlinien in der Anlage zu diesem Anhang berechnet werden.
+
 Abschnitt B
 7. Artikel 4 Absatz 2 wird ferner für ein landwirtschaftliches Grunderzeugnis,
 welches das Hauptprodukt der traditionellen Ernährung eines EntwicklungslandMitglieds darstellt und für das zusätzlich zu den in Absatz 1 Buchstaben a–d aufgeführten Bedingungen die folgenden Bedingungen erfüllt sind, nicht mit Inkrafttreten
@@ -2732,15 +2722,14 @@ angemessener Marktzugang gewährt.
 
 8. Verhandlungen über eine Fortsetzung der besonderen Behandlung nach dem
 Ende des zehnten Jahres des Durchführungszeitraums gemäss Absatz 7 werden
-innerhalb des zehnten Jahres nach Beginn des Durchführungszeitraums eingeleitet
-und abgeschlossen.
+60
 
-61
+Abk. zur Errichtung der WTO
 
 0.632.20
 
-Zolltarife
-
+innerhalb des zehnten Jahres nach Beginn des Durchführungszeitraums eingeleitet
+und abgeschlossen.
 9. Wenn in den in Absatz 3 erwähnten Verhandlungen Einigung darüber erzielt
 wird, dass ein Mitglied die besondere Behandlung fortsetzen darf, so gewährt dieses
 Mitglied zusätzliche und annehmbare Zugeständnisse, die in diesen Verhandlungen
@@ -2752,16 +2741,16 @@ von gemäss den Richtlinien in der Anlage zu diesem Anhang berechneten Zolläqui
 Ansonsten gilt vorbehaltlich der besonderen und differenzierten Behandlung, die
 Entwicklungsland-Mitgliedern nach diesem Übereinkommen gewährt wird, Absatz 6.
 
-62
+61
 
 0.632.20
 
-Abk. zur Errichtung der WTO
+Zolltarife
 
 Anlage zu Anhang 5
-
 Richtlinien für die Berechnung von Zolläquivalenten
 für die Zwecke der Absätze 6 und 10 dieses Anhangs
+
 1. Die Berechnung der als Wertzölle oder spezifische Zölle ausgedrückten Zolläquivalente erfolgt auf transparente Weise unter Zugrundelegung der tatsächlichen
 Differenz zwischen internen und externen Preisen. Zugrunde gelegt werden die
 Zahlen der Jahre 1986–1988. Die Zolläquivalente:
@@ -2805,20 +2794,20 @@ als der jeweilige gebundene Zollsatz, so kann das Ausgangszolläquivalent in der
 Höhe des gebundenen Zollsatzes oder auf der Grundlage von internen Angeboten für
 dieses Erzeugnis festgesetzt werden.
 
+62
+
+Abk. zur Errichtung der WTO
+
+0.632.20
+
+7. Wenn die Höhe eines nach diesen Richtlinien berechneten Zolläquivalents berichtigt wird, räumt das betreffende Mitglied auf Ersuchen jede Gelegenheit zu
+Konsultationen im Hinblick auf die Aushandlung geeigneter Lösungen ein.
+
 63
 
 0.632.20
 
 Zolltarife
-
-7. Wenn die Höhe eines nach diesen Richtlinien berechneten Zolläquivalents berichtigt wird, räumt das betreffende Mitglied auf Ersuchen jede Gelegenheit zu
-Konsultationen im Hinblick auf die Aushandlung geeigneter Lösungen ein.
-
-64
-
-Abk. zur Errichtung der WTO
-
-0.632.20
 
 Ministerratsbeschluss:
 Vereinbarung über die Regeln zur Verwaltung der Zollkontingente für
@@ -2846,21 +2835,22 @@ darf die Frist für die Bearbeitung der Anträge, ausnahmslos, 30 Tage nicht üb
 und keinesfalls 60 Tage, wenn alle Anträge «gleichzeitig bearbeitet» werden. Die
 Lizenzerteilung erfolgt daher spätestens am effektiven Eröffnungsdatum des betreffenden Zollkontingents, ausser es gab für die zweite Kategorie eine Verlängerung
 für Anträge gemäss Artikel 1 Absatz 6 des Übereinkommens.
-5. Hinsichtlich Artikel 3 Absatz 5(i) sind die Lizenzen für in den Listen aufgeführte
-Zollkontingente in wirtschaftlich sinnvollen Mengen zu erteilen.
-6. Die «Ausschöpfungsraten» der Zollkontingente sind zu notifizieren.
+
 36
 37
+
+64
 
 AS 2015 1603
 Absatz 13 der Doha-Ministererklärung (Dokument WT/MIN(01)/DEC/1).
 
-65
+Abk. zur Errichtung der WTO
 
 0.632.20
 
-Zolltarife
-
+5. Hinsichtlich Artikel 3 Absatz 5(i) sind die Lizenzen für in den Listen aufgeführte
+Zollkontingente in wirtschaftlich sinnvollen Mengen zu erteilen.
+6. Die «Ausschöpfungsraten» der Zollkontingente sind zu notifizieren.
 7. Um zu gewährleisten, dass ihre administrativen Verfahren mit Artikel 3 Absatz 2
 des Übereinkommens im Einklang stehen, d.h. dass sie «keine grösseren administrativen Belastungen verursachen, als für die Verwaltung der Massnahme unbedingt
 notwendig ist», stellen die einführenden Mitglieder sicher, dass ein nicht ausgeschöpfter Zugang zu den Zollkontingenten nicht auf administrative Verfahren zurückzuführen ist, die einschränkender sind als dies gemäss einer Prüfung der «unbedingten Notwendigkeit» erforderlich ist.
@@ -2886,28 +2876,27 @@ Empfehlungen an die 12. Ministerkonferenz38, unter anderem dazu, ob, und falls j
 wie, Absatz 4 in Anhang 1 für die künftige Umsetzung zu bestätigen oder abzuändern ist.
 14. Die Empfehlungen des Generalrats im Zusammenhang mit Absatz 4 sehen
 Bestimmungen zur besonderen und differenzierten Behandlung vor. Sofern die
-12. Ministerkonferenz keine Verlängerung von Absatz 4 Anhang A in seiner aktuellen oder in abgeänderter Form beschliesst, wird er, vorbehaltlich Absatz 15, nicht
-mehr angewendet.
-
 38
-
-66
 
 Sollte die 12. Ministerkonferenz nicht bis zum 31. Dez. 2019 stattfinden, entscheidet
 der Generalrat spätestens am 31. Dez. 2019 über die aus der Überprüfung resultierenden
 Empfehlungen, sofern die Mitglieder nichts anderes vereinbaren.
 
-Abk. zur Errichtung der WTO
-
-0.632.20
-
-15. Ungeachtet von Absatz 14 wenden die Mitglieder die Bestimmungen von Absatz 4 Anhang A weiterhin an, wenn kein Beschluss zur Verlängerung dieses Absatzes vorliegt; dies gilt nicht für die Mitglieder, die sich das Recht vorbehalten, Absatz 4 Anhang A nicht weiter anzuwenden, und die in Anhang B aufgeführt sind.
-
-67
+65
 
 0.632.20
 
 Zolltarife
+
+12. Ministerkonferenz keine Verlängerung von Absatz 4 Anhang A in seiner aktuellen oder in abgeänderter Form beschliesst, wird er, vorbehaltlich Absatz 15, nicht
+mehr angewendet.
+15. Ungeachtet von Absatz 14 wenden die Mitglieder die Bestimmungen von Absatz 4 Anhang A weiterhin an, wenn kein Beschluss zur Verlängerung dieses Absatzes vorliegt; dies gilt nicht für die Mitglieder, die sich das Recht vorbehalten, Absatz 4 Anhang A nicht weiter anzuwenden, und die in Anhang B aufgeführt sind.
+
+66
+
+Abk. zur Errichtung der WTO
+
+0.632.20
 
 Anhang A
 1. Im ersten Überprüfungsjahr kann ein Mitglied, sofern ein einführendes Mitglied
@@ -2931,14 +2920,11 @@ oder wurde für diesen Zeitraum keine Notifikation gemacht, so kann ein Mitglied
 (eine) spezifische Massnahme(n)41 zur Umgestaltung der Verwaltung des betreffenden Zollkontingents trifft. Das einführende Mitglied trifft entweder die verlangte(n)
 spezifische(n) Massnahme(n) oder (eine) andere entsprechende Massnahme(n), die
 es gestützt auf die vorgängig mit den interessierten Mitgliedern geführten Gespräche
-beschliesst und die die Ausschöpfungsrate des Zollkontingents nach seinem Erachten wirksam verbessern wird/werden. Erhöht sich die Ausschöpfungsrate infolge der
-39
+beschliesst und die die Ausschöpfungsrate des Zollkontingents nach seinem Erach39
 
 40
 
 41
-
-68
 
 Die berücksichtigten Marktgegebenheiten können unter anderem umfassen: Preisfaktoren,
 die Produktion und andere für Angebot und Nachfrage auf dem in- und ausländischen
@@ -2952,10 +2938,13 @@ Die gemäss dem Nichtausschöpfungsmechanismus vom einführenden Mitglied getrof
 dem ein entsprechendes länderspezifisches Zollkontingent zugeteilt wurde, hinsichtlich
 der länderspezifischen Zuteilung nicht verändern oder verletzen.
 
-Abk. zur Errichtung der WTO
+67
 
 0.632.20
 
+Zolltarife
+
+ten wirksam verbessern wird/werden. Erhöht sich die Ausschöpfungsrate infolge der
 vom einführenden Mitglied getroffenen Massnahme(n) auf über 65 Prozent oder
 haben sich die interessierten Mitglieder während der erfolgten datengestützten
 Gespräche anderweitig vergewissert, dass die Nichtausschöpfung des Zollkontingents auf Marktgegebenheiten zurückzuführen ist, wird dies notiert und die Angelegenheit wird im Nachverfolgungs-Register des Sekretariats mit dem Vermerk
@@ -2998,10 +2987,11 @@ Mitglied behält die gewählte Methode während mindestens zwei Jahren bei; dana
 – und vorausgesetzt, die Notifikationen für diese zwei Jahre sind rechtzeitig erfolgt –
 wird dies im Nachverfolgungs-Register notiert und die Angelegenheit wird mit dem
 Vermerk «closed» versehen. Entwicklungsland-Mitglieder dürfen eine alternative
-Methode für die Zollkontingent-Verwaltung wählen oder ihre bestehende Methode
 42
 
 43
+
+68
 
 Erhöht sich die Ausschöpfungsrate in einem Jahr um mehr als das unter 3(b)(ii) angegebene Niveau, muss im darauffolgenden Jahr die unter 3(b)(i) angegebene jährliche
 Zuwachsrate erreicht werden.
@@ -3009,12 +2999,11 @@ Die gemäss dem Nichtausschöpfungsmechanismus vom einführenden Mitglied getrof
 dem ein entsprechendes länderspezifisches Zollkontingent zugeteilt wurde, hinsichtlich
 der länderspezifischen Zuteilung nicht verändern oder verletzen.
 
-69
+Abk. zur Errichtung der WTO
 
 0.632.20
 
-Zolltarife
-
+Methode für die Zollkontingent-Verwaltung wählen oder ihre bestehende Methode
 beibehalten. Wird eine alternative Methode für die Zollkontingent-Verwaltung
 gewählt, wird dies dem Ausschuss für Landwirtschaft gemäss den Bestimmungen
 dieses Mechanismus mitgeteilt. Das einführende Mitglied behält die gewählte Methode während mindestens zwei Jahren bei; danach und sofern die Ausschöpfungsrate um zwei Drittel der unter Absatz 3(b) angegebenen jährlichen Zuwachsrate erhöht
@@ -3024,20 +3013,14 @@ mit dem Vermerk «closed» versehen.
 Mitglied tangieren nicht die gemäss den erwähnten Übereinkommen geltenden
 Rechte und Pflichten der Mitglieder in Bezug auf allfällige mittels dieses Mechanismus geregelte Angelegenheiten; im Falle eines Konfliktes gehen die Bestimmungen der erwähnten Übereinkommen vor.
 
-70
-
-Abk. zur Errichtung der WTO
-
-0.632.20
 Anhang B
-
 Barbados
 Dominikanische Republik
 El Salvador
 Guatemala
 Vereinigte Staaten von Amerika
 
-71
+69
 
 0.632.20
 
@@ -3066,6 +3049,7 @@ dieses Beschlusses erfüllt.48
 
 Notifikation und Transparenz
 3. Ein Entwicklungsland-Mitglied, das von diesem Beschluss profitiert, muss:
+a.
 
 44
 45
@@ -3074,18 +3058,10 @@ Notifikation und Transparenz
 
 48
 
-72
-
-a.
+70
 
 dem Ausschuss für Landwirtschaft notifiziert haben, dass es aufgrund seiner
-oben erwähnten Programme eine der oder beide Obergrenzen seines aggregierten Stützungsmasses (AMS) (d.h. das gebundene Gesamt-AMS des Mitglieds oder den De-minimis-Prozentsatz) überschreitet oder zu überschreiten
-droht;
-
-b.
-
-seine gemäss dem Agrarabkommen geltende Notifikationspflicht bezüglich
-der internen Stützung im Einklang mit dem Dokument G/AG/2 vom
+oben erwähnten Programme eine der oder beide Obergrenzen seines aggregierten Stützungsmasses (AMS) (d.h. das gebundene Gesamt-AMS des Mit-
 
 AS 2015 1611
 Die dauerhafte Lösung wird für alle Entwicklungsland-Mitglieder gelten.
@@ -3099,7 +3075,14 @@ Abk. zur Errichtung der WTO
 
 0.632.20
 
+glieds oder den De-minimis-Prozentsatz) überschreitet oder zu überschreiten
+droht;
+b.
+
+seine gemäss dem Agrarabkommen geltende Notifikationspflicht bezüglich
+der internen Stützung im Einklang mit dem Dokument G/AG/2 vom
 30. Juni 1995 erfüllt haben und weiterhin erfüllen, wie im Anhang angegeben;
+
 c.
 
 für die einzelnen von ihm zu Zwecken der Ernährungssicherheit umgesetzten
@@ -3133,23 +3116,27 @@ vom Ausschuss für Landwirtschaft durchgeführt wird und dieses Thema weiterverf
 9. Vor dem Hintergrund der gesamten «Post-Bali-Agenda» verpflichten sich die
 Mitglieder für das im vorstehenden Absatz erwähnte Arbeitsprogramm, mit dem
 Ziel, dieses spätestens an der 11. Ministerkonferenz abzuschliessen.
-10. Der Generalrat erstattet der 10. Ministerkonferenz Bericht zwecks einer Beurteilung der Umsetzung dieses Beschlusses, insbesondere bezüglich der Fortschritte des
-Arbeitsprogramms.
 
-73
+71
 
 0.632.20
 
 Zolltarife
+
+10. Der Generalrat erstattet der 10. Ministerkonferenz Bericht zwecks einer Beurteilung der Umsetzung dieses Beschlusses, insbesondere bezüglich der Fortschritte des
+Arbeitsprogramms.
+
+72
+
+Abk. zur Errichtung der WTO
+
+0.632.20
 
 Anhang
 
 Vorlage
 [Name des Entwicklungsland-Mitglieds]
 Allgemeine Informationen
-
-74
-
 1.
 
 Sachbezogene Informationen zur Bestätigung, dass die Notifikationen DS:1
@@ -3188,19 +3175,15 @@ Statistische Informationen (gemäss der statistischen Anlage unten).
 Weitere Informationen, die als relevant betrachtet werden, einschliesslich
 Angabe von Websites.
 
+73
+
 0.632.20
 
-Abk. zur Errichtung der WTO
+Zolltarife
 
 Statistische Anlage (pro Nahrungsmittel)
 (Angaben zu den letzten drei Jahren)
 Einheit
-
-[Jahr 1]
-
-[Jahr 2]
-
-[Jahr 3]
 
 [Name des Nahrungsmittels]
 a. Ursprünglicher Lagerbestand
@@ -3231,12 +3214,17 @@ n. Total Einfuhren (Menge)
 o. Total Ausfuhren (Wert)
 p. Total Ausfuhren (Menge)
 
-75
+74
+
+[Jahr 1]
+
+[Jahr 2]
+
+[Jahr 3]
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
-
 Anhang 1A.4
 
 Übereinkommen
@@ -3267,11 +3255,11 @@ der gesundheitspolizeilichen und pflanzenschutzrechtlichen Massnahmen der Einfuh
 ihrem Hoheitsgebiet besondere Schwierigkeiten auftreten können, und in dem
 Wunsch, sie bei ihren Bemühungen auf diesem Gebiet zu unterstützen;
 
-76
-
-Abk. zur Errichtung der WTO
+75
 
 0.632.20
+
+Zolltarife
 
 in dem Wunsch, dementsprechend Durchführungsbestimmungen zu den Artikeln des
 GATT 1994 auszuarbeiten, die die Anwendung gesundheitspolizeilicher und pflanzenschutzrechtlicher Massnahmen betreffen, insbesondere zu Artikel XX Buchstabe b)49,
@@ -3309,16 +3297,17 @@ im Einklang mit den die Anwendung von gesundheitspolizeilichen oder pflanzenschu
 49
 50
 
+76
+
 In diesem Übereinkommen gilt die Bezugnahme auf Artikel XX Buchstabe b) auch für
 die einführenden Bestimmungen zu diesem Artikel.
 Anhang 1A.6
 
-77
+Abk. zur Errichtung der WTO
 
-0.632.20
 Art. 3
 
-Zolltarife
+0.632.20
 
 Harmonisierung
 
@@ -3345,18 +3334,17 @@ Entwicklung und regelmässige Überprüfung von Normen, Richtlinien oder Empfehl
 
 51
 
-78
-
 Für die Zwecke von Artikel 3 Absatz 3 liegt eine wissenschaftliche Begründung vor,
 wenn ein Mitglied auf der Grundlage einer Prüfung und Bewertung verfügbarer wissenschaftlicher Angaben gemäss den einschlägigen Bestimmungen dieses Übereinkommens
 festlegt, dass die einschlägigen internationalen Normen, Richtlinien oder Empfehlungen
 nicht ausreichen, um das für angemessen erachtete Schutzniveau zu erreichen.
 
-Abk. zur Errichtung der WTO
-
-Art. 4
+77
 
 0.632.20
+Art. 4
+
+Zolltarife
 
 Gleichwertigkeit
 
@@ -3389,11 +3377,11 @@ Niveaus des gesundheitspolizeilichen und pflanzenschutzrechtlichen Schutzes vor
 Risiken für das Leben oder die Gesundheit von Menschen, Tieren oder Pflanzen
 vermeidet jedes Mitglied willkürliche oder ungerechtfertigte Unterschiede des
 Schutzniveaus, das es unter unterschiedlichen Umständen als angemessen erachtet,
-79
+78
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 wenn solche Unterschiede zu Diskriminierung oder versteckten Beschränkungen des
 internationalen Handels führen. Die Mitglieder arbeiten gemäss Artikel 12 Absätze 1, 2 und 3 im Ausschuss zusammen, um Richtlinien zur Förderung der praktischen Umsetzung dieser Bestimmung zu entwickeln. Bei der Entwicklung von
@@ -3430,15 +3418,15 @@ von Schädlingen oder Krankheiten
 Landes oder ein alle oder bestimmte Teile mehrerer Länder einschliessendes Gebiet
 – angepasst sind, in dem die Ware ihren Ursprung hat und für das die Ware be52
 
-80
-
 Für die Zwecke von Artikel 5 Absatz 6 beschränkt eine Massnahme den Handel nicht
 mehr als nötig, wenn keine andere Massnahme unter vertretbaren technischen und wirtschaftlichen Bedingungen zur Verfügung steht, die das angemessene Schutzniveau
 erreicht und den Handel wesentlich weniger beschränkt.
 
-Abk. zur Errichtung der WTO
+79
 
 0.632.20
+
+Zolltarife
 
 stimmt ist. Bei der Bewertung der gesundheitspolizeilichen oder pflanzenschutzrechtlichen Besonderheiten eines Gebiets berücksichtigen die Mitglieder unter
 anderem die Intensität des Auftretens bestimmter Krankheiten oder Schädlinge, das
@@ -3479,11 +3467,11 @@ andere Mitglieder, insbesondere Entwicklungsland-Mitglieder, entweder bilateral
 oder durch die zuständigen internationalen Organisationen zu erleichtern. Solche
 Unterstützung kann unter anderem in den Bereichen Verarbeitungstechniken, Forschung und Infrastruktur, einschliesslich der Errichtung nationaler Regulierungsinstanzen, erfolgen und in Form von Beratung, Krediten, Schenkungen und Zuschüssen, einschliesslich für technische Gutachten, für Ausbildung und für
 Ausrüstung, gegeben werden, damit diese Länder sich auf die gesundheitspolizeilichen oder pflanzenschutzrechtlichen Massnahmen einstellen können, die notwendig
-81
+80
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 sind, um das angemessene gesundheitspolizeiliche oder pflanzenschutzrechtliche
 Schutzniveau in ihren Ausfuhrmärkten zu erreichen, und damit sie diesen Massnahmen nachkommen können.
@@ -3519,11 +3507,11 @@ für zweckmässig hält, auf Ersuchen einer Streitpartei oder von sich aus eine 
 3. Dieses Übereinkommen berührt die Rechte der Mitglieder aufgrund anderer
 internationaler Übereinkünfte nicht, insbesondere auch nicht das Recht, die guten
 
-82
-
-Abk. zur Errichtung der WTO
+81
 
 0.632.20
+
+Zolltarife
 
 Dienste oder Streitbeilegungsverfahren anderer internationaler Organisationen oder
 im Rahmen einer internationalen Übereinkunft in Anspruch zu nehmen.
@@ -3560,11 +3548,11 @@ Haltung ändert, nachdem es die Anwendung einer Norm, Richtlinie oder Empfehlung
 die Änderung und setzt das Sekretariat sowie die zuständigen internationalen Organisationen davon in Kenntnis, es sei denn, Notifikation und Erklärung erfolgen nach
 dem Verfahren von Anhang B.
 
-83
+82
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 5. Um unnötige doppelte Arbeit zu vermeiden, kann der Ausschuss nötigenfalls
 beschliessen, sich auf Informationen zu stützen, die sich aus den einschlägigen
@@ -3599,15 +3587,15 @@ bestehende gesundheitspolizeiliche oder pflanzenschutzrechtliche Massnahmen, die
 sich auf die Einfuhr oder auf Einfuhrwaren auswirken, um zwei Jahre nach dem
 Inkrafttreten des WTO-Abkommens aufschieben, wenn die Durchführung des Übereinkommens durch Mangel an technischem Sachverstand, technischer Infrastruktur
 oder Ressourcen verhindert wird.
-84
+83
 
 0.632.20
 
-Abk. zur Errichtung der WTO
+Zolltarife
 
 Anhang A
-
 Definitionen53
+
 Für die Zwecke dieses Übereinkommens gelten die folgenden Definitionen:
 1. Gesundheitspolizeiliche oder pflanzenschutzrechtliche Massnahme – Jede Massnahme, die angewendet wird
 a)
@@ -3642,25 +3630,24 @@ Verpackungs- und Kennzeichnungsvorschriften.
 2. Harmonisierung – Die Festlegung, Anerkennung und Anwendung gemeinsamer
 gesundheitspolizeilicher und pflanzenschutzrechtlicher Massnahmen durch verschiedene Mitglieder.
 3. Internationale Normen, Richtlinien und Empfehlungen
-a)
-
 53
 
-für die Nahrungsmittelsicherheit: die Normen, Richtlinien und Empfehlungen der Kommission des Codex Alimentarius in bezug auf Nahrungsmittelzusätze, Rückstände von Tierarzneimitteln und Pestiziden, Verunreinigun-
+84
 
 Für die Zwecke dieser Definitionen schliesst der Begriff «Tiere» Fische und wildlebende
 Tiere, der Begriff «Pflanzen» Wälder und wildlebende Pflanzen, der Begriff
 «Schädlinge» Unkraut und der Begriff «Verunreinigungen» Rückstände von Pestiziden
 und Tierarzneimitteln sowie Fremdstoffe ein.
 
-85
+Abk. zur Errichtung der WTO
 
 0.632.20
 
-Zolltarife
+a)
 
-gen, Analyse- und Probenahmemethoden sowie Verhaltensvorschriften und
+für die Nahrungsmittelsicherheit: die Normen, Richtlinien und Empfehlungen der Kommission des Codex Alimentarius in bezug auf Nahrungsmittelzusätze, Rückstände von Tierarzneimitteln und Pestiziden, Verunreinigungen, Analyse- und Probenahmemethoden sowie Verhaltensvorschriften und
 -richtlinien für die Praxis;
+
 b)
 
 für Tiergesundheit und Zoonosen die Normen, Richtlinien und Empfehlungen, die unter der Schirmherrschaft des Internationalen Tierseuchenamts
@@ -3695,27 +3682,27 @@ Landes oder einer alle oder bestimmte Teile mehrerer Länder umfassenden geograp
 oder an ein Gebiet angrenzen, in dem bekanntermassen ein bestimmter Schädling
 oder eine bestimmte Krankheit vorkommt, der betreffende Schädling oder die betreffende Krankheit jedoch durch regionale Kontrollmassnahmen wie die Festlegung
 von Schutz-, Überwachungs- oder Pufferzonen begrenzt oder ausgerottet wird.
-7. Gebiet mit geringem Auftreten von Schädlingen oder Krankheiten – Ein Gebiet –
-ein ganzes Land, ein Teil eines Landes oder alle oder bestimmte Teile mehrerer
-Länder –, in dem nach Feststellung der zuständigen Behörden ein bestimmter Schäd86
-
-Abk. zur Errichtung der WTO
-
-0.632.20
-
-ling oder eine bestimmte Krankheit nur in geringem Masse vorkommt und wirksame
-Überwachungs-, Kontroll- oder Ausrottungsmassnahmen getroffen worden sind.
-
-87
+85
 
 0.632.20
 
 Zolltarife
 
-Anhang B
+7. Gebiet mit geringem Auftreten von Schädlingen oder Krankheiten – Ein Gebiet –
+ein ganzes Land, ein Teil eines Landes oder alle oder bestimmte Teile mehrerer
+Länder –, in dem nach Feststellung der zuständigen Behörden ein bestimmter Schädling oder eine bestimmte Krankheit nur in geringem Masse vorkommt und wirksame
+Überwachungs-, Kontroll- oder Ausrottungsmassnahmen getroffen worden sind.
 
+86
+
+Abk. zur Errichtung der WTO
+
+0.632.20
+
+Anhang B
 Transparenz der gesundheitspolizeilichen
 und pflanzenschutzrechtlichen Vorschriften
+
 Veröffentlichung
 1. Die Mitglieder stellen sicher, dass alle gesundheitspolizeilichen und pflanzenschutzrechtlichen Vorschriften54, die erlassen worden sind, unverzüglich so veröffentlicht werden, dass interessierte Mitglieder davon Kenntnis nehmen können.
 2. Ausser in dringenden Fällen räumen die Mitglieder zwischen der Veröffentlichung und dem Inkrafttreten einer gesundheitspolizeilichen oder pflanzenschutzrechtlichen Vorschrift eine ausreichende Frist ein, damit die Produzenten in den
@@ -3752,18 +3739,16 @@ Preis (sofern nicht unentgeltlich) zur Verfügung gestellt werden wie den Staats
 54
 55
 
-88
-
 Gesundheitspolizeiliche und pflanzenschutzrechtliche Massnahmen wie Gesetze, Erlasse
 oder Verordnungen mit allgemeiner Geltung.
 «Staatsangehörige» sind in diesem Zusammenhang im Falle eines besonderen Zollgebiets,
 das Mitglied der WTO ist, natürliche oder juristische Personen mit Wohnsitz oder Sitz
-oder mit einer tatsächlichen und effektiven Gewerbe- oder Handelsniederlassung in
-diesem Zollgebiet.
 
-Abk. zur Errichtung der WTO
+87
 
 0.632.20
+
+Zolltarife
 
 Notifikationsverfahren
 5. Besteht keine internationale Norm, Richtlinie oder Empfehlung oder weicht der
@@ -3816,26 +3801,27 @@ abzugeben, diese auf Ersuchen hin erörtert und die Stellungnahmen sowie
 die Ergebnisse der Erörterungen berücksichtigt.
 
 7. Notifikationen an das Sekretariat erfolgen in englischer, französicher oder spanischer Sprache.
-8. Die Industrieland-Mitglieder stellen auf Ersuchen anderer Mitglieder Übersetzungen der von einer Notifikation erfassten Dokumente oder, im Falle umfangreicher Dokumente, von Zusammenfassungen davon in englischer, französischer oder
-spanischer Sprache zur Verfügung.
-9. Das Sekretariat übermittelt Kopien dieser Notifikationen an alle Mitglieder sowie
-an alle interessierten internationalen Organisationen und macht die Entwicklungs-
+8. Die Industrieland-Mitglieder stellen auf Ersuchen anderer Mitglieder Übersetzungen der von einer Notifikation erfassten Dokumente oder, im Falle umfangrei-
 
-89
+oder mit einer tatsächlichen und effektiven Gewerbe- oder Handelsniederlassung in
+diesem Zollgebiet.
+
+88
+
+Abk. zur Errichtung der WTO
 
 0.632.20
 
-Zolltarife
-
-land-Mitglieder auf alle Notifikationen aufmerksam, die Erzeugnisse betreffen,
+cher Dokumente, von Zusammenfassungen davon in englischer, französischer oder
+spanischer Sprache zur Verfügung.
+9. Das Sekretariat übermittelt Kopien dieser Notifikationen an alle Mitglieder sowie
+an alle interessierten internationalen Organisationen und macht die Entwicklungsland-Mitglieder auf alle Notifikationen aufmerksam, die Erzeugnisse betreffen,
 welche für sie von besonderem Interesse sind.
 10. Die Mitglieder bezeichnen eine einzige Behörde der Zentralregierung, die auf
 interner Ebene für die Durchführung der Bestimmungen über die Notifikationsverfahren gemäss den Absätzen 5, 6, 7 und 8 zuständig ist.
+
 Allgemeine Vorbehalte
 11. Dieses Übereinkommen verpflichtet ein Mitglied nicht dazu:
-
-90
-
 a)
 
 Einzelheiten oder Kopien von Entwürfen in anderen Sprachen als derjenigen
@@ -3847,17 +3833,22 @@ b)
 vertrauliche Angaben preiszugeben, welche die Durchsetzung von gesundheitspolizeilichen oder pflanzenschutzrechtlichen Vorschriften behindern
 oder den berechtigten Geschäftsinteressen einzelner Unternehmen zuwiderlaufen würden.
 
-Abk. zur Errichtung der WTO
+89
 
 0.632.20
-Anhang C
 
+Zolltarife
+
+Anhang C
 Kontroll-, Inspektions- und Genehmigungsverfahren56
+
 1. Die Mitglieder stellen in bezug auf Verfahren zur Kontrolle und Sicherstellung
 der Einhaltung gesundheitspolizeilicher oder pflanzenschutzrechtlicher Massnahmen
 sicher, dass:
 
 56
+
+90
 
 a)
 
@@ -3893,21 +3884,18 @@ alle Gebühren, die für ein Verfahren bei einem eingeführten Erzeugnis erhoben
 gleichartige einheimische Erzeugnisse zu entrichten sind, und nicht höher
 sind als die tatsächlichen Kosten der erbrachten Dienstleistung;
 
-g)
-
-bei der Wahl des Standorts der für die Verfahren benutzten Einrichtungen
-und der Auswahl der Proben für eingeführte Erzeugnisse die gleichen Kriterien zugrunde gelegt werden wie für einheimische Erzeugnisse, um Schwie-
-
 Kontroll-, Inspektions- und Genehmigungsverfahren schliessen unter anderem Probenahme- und Zertifizierungsverfahren ein.
 
-91
+Abk. zur Errichtung der WTO
 
 0.632.20
 
-Zolltarife
+g)
 
-rigkeiten für die Anmelder, Importeure, Exporteure oder ihre Vertreter auf
+bei der Wahl des Standorts der für die Verfahren benutzten Einrichtungen
+und der Auswahl der Proben für eingeführte Erzeugnisse die gleichen Kriterien zugrunde gelegt werden wie für einheimische Erzeugnisse, um Schwierigkeiten für die Anmelder, Importeure, Exporteure oder ihre Vertreter auf
 ein Mindestmass zu beschränken;
+
 h)
 
 wenn Spezifikationen eines Erzeugnisses nach seiner Kontrolle oder Inspektion anhand der geltenden Vorschriften geändert werden, das Verfahren für
@@ -3933,11 +3921,11 @@ solcher Kontrollen und der Arbeit der Kontrollbehörden.
 3. Dieses Übereinkommen hindert die Mitglieder nicht daran, in ihrem Gebiet eine
 angemessene Inspektion durchzuführen.
 
-92
+91
 
 0.632.20
 
-Abk. zur Errichtung der WTO
+Zolltarife
 
 Anhang 1A.5
 
@@ -3967,14 +3955,14 @@ produzierenden Ausfuhrmitglieder in Konsultationen mit diesen bei der Durchführ
 
 57
 
+92
+
 Im Rahmen des Möglichen kann diese Bestimmung auch den Ausfuhren der am
 wenigsten entwickelten Mitgliedsländer zugute kommen.
 
-93
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 5. Zur Erleichterung der Einbeziehung des Textil- und Bekleidungssektors in das
 GATT 1994 sollen die Mitglieder autonom und kontinuierlich für eine Anpassung
@@ -4007,16 +3995,16 @@ Mitglieder richten kann.
 58
 59
 
-94
-
 SR 0.632.21
 Ein Übereinkommensjahr wird definiert als der Zeitraum von zwölf Monaten, der mit
 dem Inkrafttreten des WTO-Abkommens beginnt, bzw. die jeweils nachfolgenden
 Zeiträume von zwölf Monaten.
 
-Abk. zur Errichtung der WTO
+93
 
 0.632.20
+
+Zolltarife
 
 4. Die nach Absatz 1 notifizierten Beschränkungen gelten als die Gesamtheit derartiger Beschränkungen, die von den betreffenden Mitgliedern am Tag vor dem Inkrafttreten des WTO-Abkommens angewendet werden. Neue Beschränkungen für
 bestimmte Waren oder bestimmte Mitglieder dürfen nur nach Massgabe dieses
@@ -4039,6 +4027,8 @@ betreffenden Mitgliedern wie folgt notifiziert:
 
 60
 
+94
+
 a)
 
 Mitglieder, die Beschränkungen nach Absatz 1 aufrechterhalten, verpflichten
@@ -4057,11 +4047,9 @@ Für Waren, die noch nicht in das GATT 1994 einbezogen worden sind, gehört Arti
 XIX nicht zu den einschlägigen Bestimmungen des GATT 1994, sofern nicht in Absatz 3
 des Anhangs ausdrücklich etwas Gegenteiliges bestimmt ist.
 
-95
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 leitet diese Notifikationen den übrigen Mitgliedern zur Kenntnisnahme zu
 und prüft sie gemäss Absatz 21.
@@ -4107,11 +4095,11 @@ jede im Rahmen eines bilateralen MFA-Abkommens festgesetzte Höchstmenge, die
 für den Zeitraum von zwölf Monaten vor dem Inkrafttreten des WTO-Abkommens
 gilt, jährlich um nicht weniger als die für die betreffenden Höchstmengen geltenden
 Steigerungsraten, erhöht um 16 Prozent, angehoben.
-96
-
-Abk. zur Errichtung der WTO
+95
 
 0.632.20
+
+Zolltarife
 
 14. Sofern der Rat für Warenverkehr oder das Streitbeilegungsorgan nach Artikel 8
 Absatz 12 nicht etwas Gegenteiliges beschliesst, werden die verbleibenden Höchstmengen im Verlauf der weiteren Stufen dieses Übereinkommens um nicht weniger
@@ -4150,11 +4138,11 @@ werden. Diese Verbesserungen werden dem TMB notifiziert.
 19. Wird während der Geltungsdauer dieses Übereinkommens von einem Mitglied
 für eine Ware im ersten Jahr nach der Einbeziehung der betreffenden Ware in das
 GATT 1994 nach Massgabe dieses Artikels eine Schutzmassnahme gemäss Artikel
-97
+96
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 XIX des GATT 1994 eingeleitet, so gilt in jedem Fall Artikel XIX in der Auslegung
 des Übereinkommens über Schutzmassnahmen61, sofern nicht in Absatz 20 etwas
@@ -4189,16 +4177,16 @@ nicht durch eine Bestimmung des GATT 1994 begründet sind, müssen diese Beschr�
 61
 62
 
-98
-
 Anhang 1A.14
 Der Begriff «Beschränkungen» bezeichnet alle einseitigen mengenmässigen
 Beschränkungen sowie alle bilateralen Vereinbarungen und sonstigen Massnahmen mit
 gleicher Wirkung.
 
-Abk. zur Errichtung der WTO
+97
 
 0.632.20
+
+Zolltarife
 
 a)
 
@@ -4243,11 +4231,11 @@ der betreffenden Höchstmenge das Gleichgewicht der Rechte und Pflichten der
 Mitglieder nach diesem Übereinkommen nicht beeinträchtigen dürfen.
 4. Sofern in den Absätzen 2 und 3 genannte Änderungen notwendig sind, kommen
 die Mitglieder überein, dass ein Mitglied, das solche Änderungen vornehmen will,
-99
+98
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 die davon betroffenen Mitglieder unterrichtet und nach Möglichkeit Konsultationen
 mit ihnen einleitet, bevor die betreffenden Änderungen wirksam werden, um eine
@@ -4285,11 +4273,11 @@ ihren inländischen Rechtsvorschriften und Verfahren in Fällen der Umgehung ode
 behaupteten Umgehung dieses Übereinkommens uneingeschränkt zusammenzuarbeiten, um am Ort der Einfuhr, der Ausfuhr und gegebenenfalls der Umladung den
 Sachverhalt zu ermitteln. Es besteht Einvernehmen darüber, dass diese Zusammenarbeit gemäss den inländischen Rechtsvorschriften und Verfahren auf Antrag und
 von Fall zu Fall die Untersuchung von Umgehungspraktiken, die einen Anstieg der
-Höchstmengen unterliegenden Ausfuhren in das Gebiet des die Beschränkung auf100
-
-Abk. zur Errichtung der WTO
+Höchstmengen unterliegenden Ausfuhren in das Gebiet des die Beschränkung auf99
 
 0.632.20
+
+Zolltarife
 
 rechterhaltenden Mitglieds verursachen, den Austausch von verfügbaren Unterlagen,
 Briefwechseln, Berichten und sonstigen einschlägigen Angaben sowie die Erleichterung von Unternehmensbesuchen und Kontakten einschliesst. Die Mitglieder sollen
@@ -4323,11 +4311,11 @@ den inländischen Rechtsvorschriften und Verfahren Massnahmen gegen die beteilig
 und dass keine oder nur unzureichende Verwaltungsmassnahmen getroffen werden,
 um solche Vorfälle zu behandeln und/oder Abhilfe zu schaffen, so soll dieses Mitglied umgehend in Konsultationen mit dem beteiligten Mitglied eintreten, um eine
 beiderseitig zufriedenstellende Lösung zu finden. Kommt eine solche Lösung nicht
-zustande, so kann jedes beteiligte Mitglied die Angelegenheit dem TMB unterbrei101
+zustande, so kann jedes beteiligte Mitglied die Angelegenheit dem TMB unterbrei100
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 ten, das Empfehlungen ausspricht. Diese Bestimmung soll die Mitglieder nicht daran
 hindern, technische Berichtigungen vorzunehmen, wenn bei der Anmeldung der
@@ -4362,16 +4350,16 @@ den Ausschlag gibt.
 4. Eine nach diesem Artikel eingeführte Massnahme wird jeweils gegenüber bestimmten Mitgliedern angewendet. Die Mitglieder, denen ein erheblicher Schaden
 63
 
-102
-
 Eine Zollunion kann eine Schutzmassnahme für ihr gesamtes Gebiet oder für einen Mitgliedstaat anwenden. Beruft sich eine Zollunion auf die Schutzklausel für ihr gesamtes
 Gebiet, so müssen alle erforderlichen Feststellungen des erheblichen Schadens oder der
 tatsächlichen Gefahr eines erheblichen Schadens aufgrund der Gesamtlage in der Zollunion getroffen werden. Wird eine Schutzmassnahme für einen Mitgliedstaat angewendet,
 so werden alle erforderlichen Feststellungen des erheblichen Schadens oder der tatsächlichen Gefahr eines erheblichen Schadens aufgrund der Lage in diesem Mitgliedstaat getroffen; in diesem Fall gilt die Massnahme nur für den betreffenden Mitgliedstaat.
 
-Abk. zur Errichtung der WTO
+101
 
 0.632.20
+
+Zolltarife
 
 oder die tatsächliche Gefahr eines solchen Schadens nach den Absätzen 2 und 3
 zuzuschreiben ist, werden bestimmt nach dem jeweils bereits eingetretenen oder
@@ -4388,9 +4376,6 @@ Schutzmassnahme darf 90 Tage nach der ursprünglichen Notifikation nach Absatz 7
 nicht überschreiten.
 6. Bei der Anwendung der vorübergehenden Schutzklausel wird auf die Interessen
 der Ausfuhrmitglieder wie folgt besonders Rücksicht genommen:
-
-64
-
 a)
 
 die am wenigsten entwickelten Mitglieder erhalten eine deutlich günstigere
@@ -4418,14 +4403,16 @@ d)
 ein Mitglied gewährt eine günstigere Behandlung für die Wiedereinfuhr von
 Textil- und Bekleidungswaren, die es zur Be- oder Verarbeitung und anschliessenden Wiedereinfuhr in das Gebiet eines anderen Mitglieds ausge-
 
+64
+
+102
+
 Der bevorstehende Anstieg muss messbar sein, und sein Vorhandensein darf nicht aufgrund von Behauptungen, Vermutungen oder einer reinen Möglichkeit, die sich zum Beispiel aus einer in den Ausfuhrmitgliedländern bestehenden Produktionskapazität ergibt,
 bloss erschlossen werden.
 
-103
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 führt hatte; diese Behandlung unterliegt den Rechtsvorschriften und Praktiken des Einfuhrmitglieds und ist abhängig von zufriedenstellenden Kontrollund Bescheinigungsverfahren, wenn diese Waren aus dem Gebiet eines Mitglieds eingeführt werden, für das ein wesentlicher Anteil der gesamten Textil- und Bekleidungsausfuhren auf diese Art des Warenverkehrs entfällt.
 7. Ein Mitglied, das eine Schutzmassnahme beabsichtigt, beantragt Konsultationen
@@ -4455,11 +4442,11 @@ Vorsitzenden nach Absatz 7 übermittelt worden sind, sowie auf alle sonstigen vo
 den betreffenden Mitgliedern vorgelegten sachdienlichen Angaben. Das TMB kann
 an die betreffenden Mitglieder die für notwendig erachteten Empfehlungen richten.
 10. Ist jedoch nach Ablauf von 60 Tagen nach dem Eingang des Konsultationsersuchens keine Einigung zwischen den betreffenden Mitgliedern zustande gekommen, so kann das Mitglied, das die Schutzmassnahme vorgeschlagen hat, die Beschränkung nach Massgabe dieses Artikels innerhalb von 30 Tagen nach dem
-Ablauf des Konsultationszeitraums von 60 Tagen anwenden, wobei das Einfuhrda104
-
-Abk. zur Errichtung der WTO
+Ablauf des Konsultationszeitraums von 60 Tagen anwenden, wobei das Einfuhrda103
 
 0.632.20
+
+Zolltarife
 
 tum oder das Ausfuhrdatum zugrunde gelegt wird; gleichzeitig befasst es das TMB
 mit der Angelegenheit. Es steht allen betroffenen Mitgliedern frei, das TMB vor
@@ -4498,11 +4485,11 @@ Waren nicht überschreiten, wobei vereinbarte gemeinsame Masseinheiten zugrunde
 gelegt werden. Stimmen die Anwendungszeiträume der Beschränkungen für diese
 Waren nicht überein, so wird diese Bestimmung pro rata temporis angewendet.
 
-105
+104
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 15. Wird eine Schutzmassnahme nach diesem Artikel für eine Ware angewendet,
 für die im Zeitraum von zwölf Monaten vor dem Inkrafttreten des WTOAbkommens bereits eine Beschränkung nach der MFA oder nach Artikel 2 oder 6
@@ -4548,11 +4535,11 @@ Vermeidung einer Diskriminierung der Einfuhren im Textil- und Bekleidungssektor 
 Solche Massnahmen lassen die Rechte und Pflichten der Mitglieder nach dem
 GATT 1994 unberührt.
 
-106
-
-Abk. zur Errichtung der WTO
+105
 
 0.632.20
+
+Zolltarife
 
 2. Die Mitglieder notifizieren dem TMB die Massnahmen nach Absatz 1, die sich
 auf die Durchführung dieses Übereinkommens auswirken. Soweit diese Massnahmen anderen WTO-Organen notifiziert worden sind, genügt für die Zwecke dieses
@@ -4585,11 +4572,11 @@ ein.
 beiden Mitglieder nach einer gründlichen und zügigen Prüfung der Angelegenheit
 Empfehlungen an die betreffenden Mitglieder.
 
-107
+106
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 6. Das TMB prüft auf Ersuchen eines Mitglieds dieses Übereinkommens umgehend
 alle besonderen Angelegenheiten, die nach Auffassung dieses Mitglieds seinen
@@ -4629,11 +4616,11 @@ beeinträchtigt wird. Zur Beilegung von Streitigkeiten, die im Zusammenhang mit
 einer Angelegenheit im Sinne von Artikel 7 entstehen können, kann das Streitbeilegungsorgan unbeschadet des in Artikel 9 festgelegten Datums des Ausserkrafttretens
 für die an die Prüfung anschliessende Stufe eine Anpassung von Artikel 2 Absatz 14
 gegenüber Mitgliedern bewilligen, die ihren Verpflichtungen nach diesem Übereinkommen nachweislich nicht nachkommen.
-108
-
-Abk. zur Errichtung der WTO
+107
 
 0.632.20
+
+Zolltarife
 
 Art. 9
 Dieses Übereinkommen und alle aufgrund dieses Übereinkommens angewendeten
@@ -4641,15 +4628,15 @@ Beschränkungen treten am ersten Tag des 121. Monats nach dem Inkrafttreten des
 WTO-Abkommens ausser Kraft; am gleichen Tag wird der Textil- und Bekleidungssektor vollständig in das GATT 1994 einbezogen. Dieses Übereinkommen wird
 nicht verlängert.
 
-109
+108
+
+Abk. zur Errichtung der WTO
 
 0.632.20
 
-Zolltarife
-
 Anhang
-
 Liste der unter dieses Übereinkommen fallenden Waren
+
 1. Dieser Anhang enthält die Liste der Textil- und Bekleidungswaren, die im Harmonisierten System zur Bezeichnung und Codierung der Waren (HS) mit sechsstelligen Nummern erfasst sind.
 2. Massnahmen aufgrund der Schutzklausel in Artikel 6 werden für einzelne Textilund Bekleidungswaren getroffen und nicht auf der Grundlage von HS-Nummern als
 solchen.
@@ -4678,13 +4665,13 @@ Für die vorgenannten Waren gilt Artikel XIX des GATT 1994 in der Auslegung des
 
 65
 
-110
-
 Anhang 1A.14
 
-Abk. zur Errichtung der WTO
+109
 
 0.632.20
+
+Zolltarife
 
 Waren des Abschnitts XI (Spinnstoffe und Waren daraus)
 der Nomenklatur des Harmonisierten Systems zur Bezeichnung
@@ -4730,6 +4717,8 @@ Kap. 51
 5111 11
 5111 19
 
+110
+
 Wolle, feine und grobe Tierhaare; Garne und Gewebe
 aus Rosshaar
 Gekrempelte Wolle
@@ -4759,11 +4748,9 @@ Streichgarngewebe aus Wolle/feinen Tierhaaren, >/=85 GHT,
 Streichgarngewebe aus Wolle/feinen Tierhaaren, >/=85 GHT,
 >300 g/m2
 
-111
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 HS-Nr.
 
@@ -4809,8 +4796,6 @@ Kap. 52
 5205 24
 5205 25
 
-112
-
 Baumwolle
 Nähgarne aus Baumwolle, >/=85 GHT Baumwolle, nicht in
 Aufmachungen für den Einzelverkauf
@@ -4840,9 +4825,11 @@ Garne aus Baumwolle, >/=85 GHT, ungezwirnt, aus gekämmten Fasern,
 Garne aus Baumwolle, >/=85 GHT, ungezwirnt, aus gekämmten Fasern,
 <125 dtex, nicht in Aufmachungen für den Einzelverkauf
 
-Abk. zur Errichtung der WTO
+111
 
 0.632.20
+
+Zolltarife
 
 HS-Nr.
 
@@ -4892,8 +4879,6 @@ Garne aus Baumwolle, <85 GHT, ungezwirnt, aus gekämmten Fasern,
 >/=714.29 dtex, nicht in Aufmachungen für den Einzelverkauf
 Garne aus Baumwolle, <85 GHT, ungezwirnt, aus gekämmten Fasern,
 714.29 >dtex >/=232.56, nicht in Aufmachungen für den Einzelverkauf
-Garne aus Baumwolle, <85 GHT, ungezwirnt, aus gekämmten Fasern,
-232.56 >dtex >/=192.31, nicht in Aufmachungen für den Einzelverkauf
 
 5205 32
 5205 33
@@ -4911,20 +4896,21 @@ Garne aus Baumwolle, <85 GHT, ungezwirnt, aus gekämmten Fasern,
 5206 15
 5206 21
 5206 22
-5206 23
 
-113
+112
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 HS-Nr.
 
 Warenbezeichnung
 
-5206 24
+5206 23
 
+Garne aus Baumwolle, <85 GHT, ungezwirnt, aus gekämmten Fasern,
+232.56 >dtex >/=192.31, nicht in Aufmachungen für den Einzelverkauf
 Garne aus Baumwolle, <85 GHT, ungezwirnt, aus gekämmten Fasern,
 192.31 >dtex >/=125, nicht in Aufmachungen für den Einzelverkauf
 Garne aus Baumwolle, <85 GHT, ungezwirnt, aus gekämmten Fasern,
@@ -4961,11 +4947,8 @@ Gewebe in Leinwandbindung, aus Baumwolle, >/=85 GHT, >100 g/m2
 bis 200 g/m2, roh
 Köpergewebe aus Baumwolle, >/=85 GHT, nicht mehr als 200 g/m2,
 roh
-Andere Gewebe aus Baumwolle, >/=85 GHT, nicht mehr als 200 g/m2,
-roh
-Gewebe in Leinwandbindung, aus Baumwolle, >/=85 GHT, nicht mehr
-als 100 g/m2, gebleicht
 
+5206 24
 5206 25
 5206 31
 5206 32
@@ -4982,21 +4965,23 @@ als 100 g/m2, gebleicht
 5208 11
 5208 12
 5208 13
-5208 19
-5208 21
 
-114
-
-Abk. zur Errichtung der WTO
+113
 
 0.632.20
+
+Zolltarife
 
 HS-Nr.
 
 Warenbezeichnung
 
-5208 22
+5208 19
 
+Andere Gewebe aus Baumwolle, >/=85 GHT, nicht mehr als 200 g/m2,
+roh
+Gewebe in Leinwandbindung, aus Baumwolle, >/=85 GHT, nicht mehr
+als 100 g/m2, gebleicht
 Gewebe in Leinwandbindung, aus Baumwolle, >/=85 GHT, >100 g/m2
 bis 200 g/m2, gebleicht
 Köpergewebe aus Baumwolle, >/=85 GHT, nicht mehr als 200 g/m2,
@@ -5035,12 +5020,9 @@ Gewebe in Leinwandbindung, aus Baumwolle, >/=85 GHT, mehr als
 200 g/m2, gebleicht
 Köpergewebe aus Baumwolle, >/=85 GHT, mehr als 200 g/m2, gebleicht
 Andere Gewebe aus Baumwolle, >/=85 GHT, mehr als 200 g/m2, gebleicht
-Gewebe in Leinwandbindung, aus Baumwolle, >/=85 GHT, mehr als
-200 g/m2, gefärbt
-Köpergewebe aus Baumwolle, >/=85 GHT, mehr als 200 g/m2, gefärbt
-Andere Gewebe aus Baumwolle, >/=85 GHT, mehr als 200 g/m2,
-gefärbt
 
+5208 21
+5208 22
 5208 23
 5208 29
 5208 31
@@ -5061,22 +5043,24 @@ gefärbt
 5209 21
 5209 22
 5209 29
-5209 31
-5209 32
-5209 39
 
-115
+114
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 HS-Nr.
 
 Warenbezeichnung
 
-5209 41
+5209 31
 
+Gewebe in Leinwandbindung, aus Baumwolle, >/=85 GHT, mehr als
+200 g/m2, gefärbt
+Köpergewebe aus Baumwolle, >/=85 GHT, mehr als 200 g/m2, gefärbt
+Andere Gewebe aus Baumwolle, >/=85 GHT, mehr als 200 g/m2,
+gefärbt
 Gewebe in Leinwandbindung, aus Baumwolle, >/=85 GHT, mehr als
 200 g/m2, buntgewebt
 Denim aus Baumwolle, >/=85 GHT, mehr als 200 g/m2
@@ -5111,12 +5095,10 @@ Andere Gewebe aus Baumwolle, <85 GHT, mit Chemiefasern gemischt,
 Gewebe in Leinwandbindung, aus Baumwolle, <85 GHT, mit Chemiefasern gemischt, nicht mehr als 200 g/m2, bedruckt
 Köpergewebe aus Baumwolle, <85 GHT, mit Chemiefasern gemischt,
 nicht mehr als 200 g/m2, bedruckt
-Andere Gewebe aus Baumwolle, <85 GHT, mit Chemiefasern gemischt,
-</=200 g/m2, bedruckt
-Gewebe in Leinwandbindung, aus Baumwolle, <85 GHT, mit Chemiefasern gemischt, nicht mehr als 200 g/m2, roh
-Köpergewebe aus Baumwolle, <85 GHT, mit Chemiefasern gemischt,
-mehr als 200 g/m2, roh
 
+5209 32
+5209 39
+5209 41
 5209 42
 5209 43
 5209 49
@@ -5137,22 +5119,24 @@ mehr als 200 g/m2, roh
 5210 49
 5210 51
 5210 52
-5210 59
-5211 11
-5211 12
 
-116
-
-Abk. zur Errichtung der WTO
+115
 
 0.632.20
+
+Zolltarife
 
 HS-Nr.
 
 Warenbezeichnung
 
-5211 19
+5210 59
 
+Andere Gewebe aus Baumwolle, <85 GHT, mit Chemiefasern gemischt,
+</=200 g/m2, bedruckt
+Gewebe in Leinwandbindung, aus Baumwolle, <85 GHT, mit Chemiefasern gemischt, nicht mehr als 200 g/m2, roh
+Köpergewebe aus Baumwolle, <85 GHT, mit Chemiefasern gemischt,
+mehr als 200 g/m2, roh
 Andere Gewebe aus Baumwolle, <85 GHT, mit Chemiefasern gemischt,
 nicht mehr als 200 g/m2, roh
 Gewebe in Leinwandbindung, aus Baumwolle, <85 GHT, mit Chemiefasern gemischt, mehr als 200 g/m2, gebleicht
@@ -5188,6 +5172,9 @@ Andere Gewebe aus Baumwolle, mehr als 200 g/m2, gefärbt
 Andere Gewebe aus Baumwolle, >200 g/m2, buntgewebt
 Andere Gewebe aus Baumwolle, mehr als 200 g/m2, bedruckt
 
+5211 11
+5211 12
+5211 19
 5211 21
 5211 22
 5211 29
@@ -5211,12 +5198,18 @@ Andere Gewebe aus Baumwolle, mehr als 200 g/m2, bedruckt
 5212 23
 5212 24
 5212 25
+
+116
+
+Abk. zur Errichtung der WTO
+
+0.632.20
+
+HS-Nr.
+
+Warenbezeichnung
+
 Kap. 53
-5306 10
-5306 20
-5307 10
-5307 20
-5308 20
 
 Andere pflanzliche Spinnstoffe; Papiergarne und Gewebe
 aus Papiergarnen
@@ -5225,19 +5218,6 @@ Garne aus Flachs (Leinengarne), gezwirnt
 Garne aus Jute oder anderen textilen Bastfasern, ungezwirnt
 Garne aus Jute oder anderen textilen Bastfasern, gezwirnt
 Hanfgarne
-117
-
-0.632.20
-
-Zolltarife
-
-HS-Nr.
-
-Warenbezeichnung
-
-5308 90
-5309 11
-
 Garne aus anderen pflanzlichen Spinnstoffen
 Gewebe mit einem Anteil an Flachs von 85 GHT oder mehr, roh od.
 gebleicht
@@ -5250,6 +5230,13 @@ Gewebe aus Jute oder anderen textilen Bastfasern, roh
 Gewebe aus Jute oder anderen textilen Bastfasern, andere als roh
 Gewebe aus anderen pflanzlichen Spinnstoffen; Gewebe aus Papiergarnen
 
+5306 10
+5306 20
+5307 10
+5307 20
+5308 20
+5308 90
+5309 11
 5309 19
 5309 21
 5309 29
@@ -5268,13 +5255,6 @@ Kap. 54
 5402 41
 5402 42
 5402 43
-5402 49
-5402 51
-5402 52
-5402 59
-5402 61
-
-118
 
 Synthetische oder künstliche Filamente
 Nähgarne aus synthetischen Filamenten
@@ -5297,6 +5277,19 @@ Garne aus Polyestern, teilverstreckt, ungezwirnt, nicht in
 Aufmachungen für den Einzelverkauf
 Garne aus anderen Polyestern, ungezwirnt, ungedreht, nicht in
 Aufmachungen für den Einzelverkauf
+
+117
+
+0.632.20
+
+Zolltarife
+
+HS-Nr.
+
+Warenbezeichnung
+
+5402 49
+
 Andere Garne aus synthetischen Filamenten, ungezwirnt, ungedreht,
 nicht in Aufmachungen für den Einzelverkauf
 Garne aus Nylon od. anderen Polyamiden, ungezwirnt, >50 Drehungen
@@ -5307,17 +5300,6 @@ Andere Garne aus synthetischen Filamenten, ungezwirnt,
 >50 Drehungen je Meter, nicht in Aufmachungen für den Einzelverkauf
 Andere Garne aus Nylon od. anderen Polyamiden, gezwirnt, nicht in
 Aufmachungen für den Einzelverkauf
-
-Abk. zur Errichtung der WTO
-
-0.632.20
-
-HS-Nr.
-
-Warenbezeichnung
-
-5402 62
-
 Andere Garne aus Polyestern, gezwirnt, nicht in Aufmachungen für den
 Einzelverkauf
 Andere Garne aus synthetischen Filamenten, gezwirnt, nicht in Aufmachungen für den Einzelverkauf
@@ -5350,17 +5332,12 @@ in Aufmachungen für den Einzelverkauf
 Gewebe aus hochfesten Garnen aus Nylon od. anderen Polyamiden od.
 aus Polyester
 Gewebe aus Streifen oder dergleichen aus synthetischer Spinnmasse
-Gewebe im Sinne der Anmerkung 9 zu Abschnitt XI (Erzeugnisse aus
-Lagen parallel gelegter Spinnstoffgarne)
-Andere Gewebe, >/=85 GHT Filamente aus Nylon oder anderen
-Polyamiden, roh od. gebleicht
-Andere Gewebe, >/=85 GHT Filamente aus Nylon oder anderen
-Polyamiden, gefärbt
-Andere Gewebe, >/=85 GHT Filamente aus Nylon oder anderen
-Polyamiden, buntgewebt
-Andere Gewebe, >/=85 GHT Filamente aus Nylon oder anderen
-Polyamiden, bedruckt
 
+5402 51
+5402 52
+5402 59
+5402 61
+5402 62
 5402 69
 5403 10
 5403 20
@@ -5378,24 +5355,29 @@ Polyamiden, bedruckt
 5406 20
 5407 10
 5407 20
-5407 30
-5407 41
-5407 42
-5407 43
-5407 44
 
-119
+118
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 HS-Nr.
 
 Warenbezeichnung
 
-5407 51
+5407 30
 
+Gewebe im Sinne der Anmerkung 9 zu Abschnitt XI (Erzeugnisse aus
+Lagen parallel gelegter Spinnstoffgarne)
+Andere Gewebe, >/=85 GHT Filamente aus Nylon oder anderen
+Polyamiden, roh od. gebleicht
+Andere Gewebe, >/=85 GHT Filamente aus Nylon oder anderen
+Polyamiden, gefärbt
+Andere Gewebe, >/=85 GHT Filamente aus Nylon oder anderen
+Polyamiden, buntgewebt
+Andere Gewebe, >/=85 GHT Filamente aus Nylon oder anderen
+Polyamiden, bedruckt
 Andere Gewebe, >/=85 GHT texturierte Polyester-Filamente, roh od.
 gebleicht
 Andere Gewebe, >/=85 GHT texturierte Polyester-Filamente, gefärbt
@@ -5427,8 +5409,12 @@ dergleichen, bedruckt
 Andere Gewebe aus künstlichen Filamenten, roh od. gebleicht
 Andere Gewebe aus künstlichen Filamenten, gefärbt
 Andere Gewebe aus künstlichen Filamenten, buntgewebt
-Andere Gewebe aus künstlichen Filamenten, bedruckt
 
+5407 41
+5407 42
+5407 43
+5407 44
+5407 51
 5407 52
 5407 53
 5407 54
@@ -5453,7 +5439,21 @@ Andere Gewebe aus künstlichen Filamenten, bedruckt
 5408 31
 5408 32
 5408 33
+
+119
+
+0.632.20
+
+Zolltarife
+
+HS-Nr.
+
+Warenbezeichnung
+
 5408 34
+
+Andere Gewebe aus künstlichen Filamenten, bedruckt
+
 Kap. 55
 5501 10
 5501 20
@@ -5461,8 +5461,6 @@ Kap. 55
 5501 90
 5502 00
 5503 10
-5503 20
-120
 
 Synthetische oder künstliche Spinnfasern
 Kabel aus synthetischen Filamenten, aus Nylon od. anderen Polyamiden
@@ -5473,17 +5471,6 @@ Kabel aus künstlichen Filamenten
 Spinnfasern aus Nylon od. anderen Polyamiden, weder gekrempelt noch
 gekämmt
 Spinnfasern aus Polyestern, weder gekrempelt noch gekämmt
-
-Abk. zur Errichtung der WTO
-
-0.632.20
-
-HS-Nr.
-
-Warenbezeichnung
-
-5503 30
-
 Spinnfasern aus Polyacryl oder Modacryl, weder gekrempelt noch
 gekämmt
 Spinnfasern aus Polypropylen, weder gekrempelt noch gekämmt
@@ -5515,19 +5502,9 @@ Andere Garne, >/=85 GHT andere synthetische Spinnfasern,
 ungezwirnt, nicht in Aufmachungen für den Einzelverkauf
 Andere Garne, >/=85 GHT andere synthetische Spinnfasern, gezwirnt,
 nicht in Aufmachungen für den Einzelverkauf
-Andere Garne aus Polyester-Spinnfasern mit Wolle/künstl. Spinnfasern
-gemischt, nicht in Aufmachungen für den Einzelverkauf
-Andere Garne aus Polyester-Spinnfasern mit Wolle/feinen Tierhaaren
-gemischt, nicht in Aufmachungen für den Einzelverkauf
-Andere Garne aus Polyester-Spinnfasern mit Baumwolle gemischt,
-nicht in Aufmachungen für den Einzelverkauf
-Andere Garne aus Polyester-Spinnfasern, mit anderen Spinnfasern
-gemischt, nicht in Aufmachungen für den Einzelverkauf
-Andere Garne aus Polyacryl-Spinnfasern mit Wolle/feinen Tierhaaren
-gemischt, nicht in Aufmachungen für den Einzelverkauf
-Andere Garne aus Polyacryl-Spinnfasern mit Baumwolle gemischt,
-nicht in Aufmachungen für den Einzelverkauf
 
+5503 20
+5503 30
 5503 40
 5503 90
 5504 10
@@ -5549,25 +5526,31 @@ nicht in Aufmachungen für den Einzelverkauf
 5509 32
 5509 41
 5509 42
-5509 51
-5509 52
-5509 53
-5509 59
-5509 61
-5509 62
 
-121
+120
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 HS-Nr.
 
 Warenbezeichnung
 
-5509 69
+5509 51
 
+Andere Garne aus Polyester-Spinnfasern mit Wolle/künstl. Spinnfasern
+gemischt, nicht in Aufmachungen für den Einzelverkauf
+Andere Garne aus Polyester-Spinnfasern mit Wolle/feinen Tierhaaren
+gemischt, nicht in Aufmachungen für den Einzelverkauf
+Andere Garne aus Polyester-Spinnfasern mit Baumwolle gemischt,
+nicht in Aufmachungen für den Einzelverkauf
+Andere Garne aus Polyester-Spinnfasern, mit anderen Spinnfasern
+gemischt, nicht in Aufmachungen für den Einzelverkauf
+Andere Garne aus Polyacryl-Spinnfasern mit Wolle/feinen Tierhaaren
+gemischt, nicht in Aufmachungen für den Einzelverkauf
+Andere Garne aus Polyacryl-Spinnfasern mit Baumwolle gemischt,
+nicht in Aufmachungen für den Einzelverkauf
 Andere Garne aus Polyacryl-Spinnfasern, nicht in Aufmachungen für
 den Einzelverkauf
 Andere Garne aus anderen synthetischen Spinnfasern mit Wolle/feinen
@@ -5595,19 +5578,13 @@ Gewebe, >/=85 GHT Polyacryl-Spinnfasern, andere als roh od. gebleicht
 Gewebe, >/=85 GHT andere synthetische Spinnfasern, roh/gebleicht
 Gewebe, >/=85 GHT andere synthetische Spinnfasern, andere als
 roh/gebleicht
-Gewebe in Leinwandbindung aus Polyester-Spinnfasern, <85 GHT,
-mit Baumwolle gemischt, </=170 g/m2, roh/gebleicht
-Köpergewebe aus Polyester-Spinnfasern, <85 GHT, mit Baumwolle
-gemischt, </=170 g/m2, roh/gebleicht
-Andere Gewebe aus Polyester-Spinnfasern, <85 GHT, mit Baumwolle
-gemischt, </=170 g/m2, roh/gebleicht
-Andere Gewebe aus anderen synthetischen Spinnfasern, <85 GHT,
-mit Baumwolle gemischt, </=170 g/m2, roh/gebleicht
-Gewebe in Leinwandbindung aus Polyester-Spinnfasern, <85 GHT,
-mit Baumwolle gemischt, </=170 g/m2, gefärbt
-Köpergewebe aus Polyester-Spinnfasern, <85 GHT, mit Baumwolle
-gemischt, </=170 g/m2, gefärbt
 
+5509 52
+5509 53
+5509 59
+5509 61
+5509 62
+5509 69
 5509 91
 5509 92
 5509 99
@@ -5625,25 +5602,31 @@ gemischt, </=170 g/m2, gefärbt
 5512 29
 5512 91
 5512 99
-5513 11
-5513 12
-5513 13
-5513 19
-5513 21
-5513 22
 
-122
-
-Abk. zur Errichtung der WTO
+121
 
 0.632.20
+
+Zolltarife
 
 HS-Nr.
 
 Warenbezeichnung
 
-5513 23
+5513 11
 
+Gewebe in Leinwandbindung aus Polyester-Spinnfasern, <85 GHT,
+mit Baumwolle gemischt, </=170 g/m2, roh/gebleicht
+Köpergewebe aus Polyester-Spinnfasern, <85 GHT, mit Baumwolle
+gemischt, </=170 g/m2, roh/gebleicht
+Andere Gewebe aus Polyester-Spinnfasern, <85 GHT, mit Baumwolle
+gemischt, </=170 g/m2, roh/gebleicht
+Andere Gewebe aus anderen synthetischen Spinnfasern, <85 GHT,
+mit Baumwolle gemischt, </=170 g/m2, roh/gebleicht
+Gewebe in Leinwandbindung aus Polyester-Spinnfasern, <85 GHT,
+mit Baumwolle gemischt, </=170 g/m2, gefärbt
+Köpergewebe aus Polyester-Spinnfasern, <85 GHT, mit Baumwolle
+gemischt, </=170 g/m2, gefärbt
 Andere Gewebe aus Polyester-Spinnfasern, <85 GHT, mit Baumwolle
 gemischt, </=170 g/m2, gefärbt
 Gewebe aus anderen synthetischen Spinnfasern, <85 GHT, mit Baumwolle gemischt, </=170 g/m2, gefärbt
@@ -5674,21 +5657,13 @@ Gewebe in Leinwandbindung aus Polyester-Spinnfasern, <85 GHT,
 mit Baumwolle gemischt, >170 g/m2, gefärbt
 Köpergewebe aus Polyester-Spinnfasern, <85 GHT, mit Baumwolle
 gemischt, >170 g/m2, gefärbt
-Andere Gewebe aus Polyester-Spinnfasern, <85 GHT, mit Baumwolle
-gemischt, >170 g/m2, gefärbt
-Andere Gewebe aus anderen synthetischen Spinnfasern, <85 GHT,
-mit Baumwolle gemischt, >170 g/m2, gefärbt
-Gewebe in Leinwandbindung aus Polyester-Spinnfasern, <85 GHT,
-mit Baumwolle gemischt, >170 g/m2, buntgewebt
-Köpergewebe aus Polyester-Spinnfasern, <85 GHT, mit Baumwolle
-gemischt, >170 g/m2, buntgewebt
-Andere Gewebe aus Polyester-Spinnfasern, <85 GHT, mit Baumwolle
-gemischt, >170 g/m2, buntgewebt
-Andere Gewebe aus anderen synthetischen Spinnfasern, <85 GHT,
-mit Baumwolle gemischt, >170 g/m2, buntgewebt
-Gewebe in Leinwandbindung aus Polyester-Spinnfasern, <85 GHT,
-mit Baumwolle gemischt, >170 g/m2, bedruckt
 
+5513 12
+5513 13
+5513 19
+5513 21
+5513 22
+5513 23
 5513 29
 5513 31
 5513 32
@@ -5704,26 +5679,33 @@ mit Baumwolle gemischt, >170 g/m2, bedruckt
 5514 19
 5514 21
 5514 22
-5514 23
-5514 29
-5514 31
-5514 32
-5514 33
-5514 39
-5514 41
 
-123
+122
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 HS-Nr.
 
 Warenbezeichnung
 
-5514 42
+5514 23
 
+Andere Gewebe aus Polyester-Spinnfasern, <85 GHT, mit Baumwolle
+gemischt, >170 g/m2, gefärbt
+Andere Gewebe aus anderen synthetischen Spinnfasern, <85 GHT,
+mit Baumwolle gemischt, >170 g/m2, gefärbt
+Gewebe in Leinwandbindung aus Polyester-Spinnfasern, <85 GHT,
+mit Baumwolle gemischt, >170 g/m2, buntgewebt
+Köpergewebe aus Polyester-Spinnfasern, <85 GHT, mit Baumwolle
+gemischt, >170 g/m2, buntgewebt
+Andere Gewebe aus Polyester-Spinnfasern, <85 GHT, mit Baumwolle
+gemischt, >170 g/m2, buntgewebt
+Andere Gewebe aus anderen synthetischen Spinnfasern, <85 GHT,
+mit Baumwolle gemischt, >170 g/m2, buntgewebt
+Gewebe in Leinwandbindung aus Polyester-Spinnfasern, <85 GHT,
+mit Baumwolle gemischt, >170 g/m2, bedruckt
 Köpergewebe aus Polyester-Spinnfasern, <85 GHT, mit Baumwolle
 gemischt, >170 g/m2, bedruckt
 Andere Gewebe aus Polyester-Spinnfasern, <85 GHT, mit Baumwolle
@@ -5754,23 +5736,14 @@ Gewebe aus künstlichen Spinnfasern, <85 GHT, mit synthetischen oder
 künstlichen Filamenten gemischt, roh/gebleicht
 Gewebe aus künstlichen Spinnfasern, <85 GHT, mit synthetischen oder
 künstlichen Filamenten gemischt, gefärbt
-Gewebe aus künstlichen Spinnfasern, <85 GHT, mit synthetischen oder
-künstlichen Filamenten gemischt, buntgewebt
-Gewebe aus künstlichen Spinnfasern, <85 GHT, mit synthetischen oder
-künstlichen Filamenten gemischt, bedruckt
-Gewebe aus künstlichen Spinnfasern, <85 GHT, mit Wolle/feinen
-Tierhaaren gemischt, roh/gebleicht
-Gewebe aus künstlichen Spinnfasern, <85 GHT, mit Wolle/feinen
-Tierhaaren gemischt, gefärbt
-Gewebe aus künstlichen Spinnfasern, <85 GHT, mit Wolle/feinen
-Tierhaaren gemischt, buntgewebt
-Gewebe aus künstlichen Spinnfasern, <85 GHT, mit Wolle/feinen
-Tierhaaren gemischt, bedruckt
-Gewebe aus künstlichen Spinnfasern, <85 GHT, mit Baumwolle
-gemischt, roh od. gebleicht
-Gewebe aus künstlichen Spinnfasern, <85 GHT, mit Baumwolle
-gemischt, gefärbt
 
+5514 29
+5514 31
+5514 32
+5514 33
+5514 39
+5514 41
+5514 42
 5514 43
 5514 49
 5515 11
@@ -5789,27 +5762,35 @@ gemischt, gefärbt
 5516 14
 5516 21
 5516 22
-5516 23
-5516 24
-5516 31
-5516 32
-5516 33
-5516 34
-5516 41
-5516 42
 
-124
-
-Abk. zur Errichtung der WTO
+123
 
 0.632.20
+
+Zolltarife
 
 HS-Nr.
 
 Warenbezeichnung
 
-5516 43
+5516 23
 
+Gewebe aus künstlichen Spinnfasern, <85 GHT, mit synthetischen oder
+künstlichen Filamenten gemischt, buntgewebt
+Gewebe aus künstlichen Spinnfasern, <85 GHT, mit synthetischen oder
+künstlichen Filamenten gemischt, bedruckt
+Gewebe aus künstlichen Spinnfasern, <85 GHT, mit Wolle/feinen
+Tierhaaren gemischt, roh/gebleicht
+Gewebe aus künstlichen Spinnfasern, <85 GHT, mit Wolle/feinen
+Tierhaaren gemischt, gefärbt
+Gewebe aus künstlichen Spinnfasern, <85 GHT, mit Wolle/feinen
+Tierhaaren gemischt, buntgewebt
+Gewebe aus künstlichen Spinnfasern, <85 GHT, mit Wolle/feinen
+Tierhaaren gemischt, bedruckt
+Gewebe aus künstlichen Spinnfasern, <85 GHT, mit Baumwolle
+gemischt, roh od. gebleicht
+Gewebe aus künstlichen Spinnfasern, <85 GHT, mit Baumwolle
+gemischt, gefärbt
 Gewebe aus künstlichen Spinnfasern, <85 GHT, mit Baumwolle
 gemischt, buntgewebt
 Gewebe aus künstlichen Spinnfasern, <85 GHT, mit Baumwolle
@@ -5819,6 +5800,14 @@ Andere Gewebe aus künstlichen Spinnfasern, gefärbt
 Andere Gewebe aus künstlichen Spinnfasern, buntgewebt
 Andere Gewebe aus künstlichen Spinnfasern, bedruckt
 
+5516 24
+5516 31
+5516 32
+5516 33
+5516 34
+5516 41
+5516 42
+5516 43
 5516 44
 5516 91
 5516 92
@@ -5837,17 +5826,8 @@ Kap. 56
 5603 00
 5604 10
 5604 20
-5604 90
-5605 00
-5606 00
-5607 10
-5607 21
-5607 29
-5607 30
-5607 41
-5607 49
-5607 50
-5607 90
+
+124
 
 Watte, Filze und Vliesstoffe; Spezialgarne; Bindfäden,
 Seile und Taue; Seilerwaren
@@ -5869,6 +5849,17 @@ Vliesstoffe, getränkt, bestrichen, überzogen oder mit Lagen versehen
 Fäden und Kordeln aus Kautschuk, mit einem Überzug aus Spinnstoffen
 Hochfeste Garne aus Polyester, Nylon od. and. Polyamiden od. aus
 Viskose, getränkt od. bestrichen
+
+Abk. zur Errichtung der WTO
+
+0.632.20
+
+HS-Nr.
+
+Warenbezeichnung
+
+5604 90
+
 Andere Garne, Streifen und dergl. aus Spinnstoffen, mit Kautschuk oder
 Kunststoff getränkt, bestrichen, überzogen oder umhüllt
 Metallgarne und metallisierte Garne, auch umsponnen, bestehend aus
@@ -5884,18 +5875,6 @@ Bindegarne oder Pressengarne, aus Polyethylen od. Polypropylen
 Andere Bindfäden, Seile und Taue, aus Polyethylen od. Polypropylen
 Bindfäden, Seile und Taue, aus anderen synthetischen Chemiefasern
 Bindfäden, Seile und Taue, aus anderen Spinnstoffen
-125
-
-0.632.20
-
-Zolltarife
-
-HS-Nr.
-
-Warenbezeichnung
-
-5608 11
-
 Konfektionierte Fischernetze, aus synthetischen od. künstlichen Spinnstoffen
 Geknüpfte Netze aus Bindfäden, Seilen und Tauen und andere
 konfektionierte Netze aus synthetischen od. künstlichen Spinnstoffen
@@ -5904,6 +5883,17 @@ konfektionierte Netze aus anderen Spinnstoffen
 Waren aus Garnen, aus Streifen od. dergl., aus Bindfäden, Seilen und
 Tauen, anderweit weder genannt noch inbegriffen
 
+5605 00
+5606 00
+5607 10
+5607 21
+5607 29
+5607 30
+5607 41
+5607 49
+5607 50
+5607 90
+5608 11
 5608 19
 5608 90
 5609 00
@@ -5913,8 +5903,13 @@ Kap. 57
 5702 10
 5702 20
 5702 31
-
-5703 90
+5702 32
+5702 39
+5702 41
+5702 42
+5702 49
+5702 51
+5702 52
 
 Teppiche und andere Fussbodenbeläge, aus Spinnstoffen
 Geknüpfte Teppiche aus Wolle od. feinen Tierhaaren
@@ -5935,6 +5930,21 @@ Andere Teppiche aus Wolle od. feinen Tierhaaren, ohne Flor, nicht
 konfektioniert
 Andere Teppiche aus synth. od. künstl. Spinnstoffen, ohne Flor, nicht
 konfektioniert
+
+125
+
+0.632.20
+
+Zolltarife
+
+HS-Nr.
+
+Warenbezeichnung
+
+5702 59
+
+5703 90
+
 Andere Teppiche aus anderen Spinnstoffen, ohne Flor, nicht
 konfektioniert
 Andere Teppiche aus Wolle od. feinen Tierhaaren, ohne Flor,
@@ -5954,31 +5964,6 @@ Teppiche aus anderen Spinnstoffen, getuftet (Nadelflor)
 Fliesen mit einer Oberfläche von 0,3 m2 oder weniger
 Andere Teppiche aus Filz
 Andere Teppiche und andere Fussbodenbeläge, aus Spinnstoffen
-
-5702 32
-5702 39
-5702 41
-5702 42
-5702 49
-5702 51
-5702 52
-5702 59
-5702 91
-5702 92
-5702 99
-5703 10
-5703 20
-5703 30
-
-126
-
-Abk. zur Errichtung der WTO
-
-0.632.20
-
-HS-Nr.
-
-Warenbezeichnung
 
 Kap. 58
 
@@ -6006,6 +5991,42 @@ Chenillegewebe aus Chemiefasern, ausgenommen Bänder
 Samt und Plüsch, gewebt, und Chenillegewebe, aus anderen Spinnstoffen, ausgenommen Schlingengewebe und Bänder
 Schlingengewebe nach der Art der Frottiergewebe, aus Baumwolle,
 ausgenommen Bänder, roh
+
+5702 91
+5702 92
+5702 99
+5703 10
+5703 20
+5703 30
+
+5801 10
+5801 21
+5801 22
+5801 23
+5801 24
+5801 25
+5801 26
+5801 31
+5801 32
+5801 33
+5801 34
+5801 35
+5801 36
+5801 90
+5802 11
+
+126
+
+Abk. zur Errichtung der WTO
+
+0.632.20
+
+HS-Nr.
+
+Warenbezeichnung
+
+5802 19
+
 Schlingengewebe nach der Art der Frottiergewebe, aus Baumwolle,
 ausgenommen Bänder, andere als roh
 Schlingengewebe nach der Art der Frottiergewebe, aus anderen Spinnstoffen, ausgenommen Bänder
@@ -6023,50 +6044,6 @@ Handgefertigte Spitzen, als Meterware, Streifen oder als Motive
 Tapisserien, handgewebt, und Tapisserien als Nadelarbeit, auch
 konfektioniert
 Bänder aus Samt, Plüsch und Chenillegewebe
-
-5801 10
-5801 21
-5801 22
-5801 23
-5801 24
-5801 25
-5801 26
-5801 31
-5801 32
-5801 33
-5801 34
-5801 35
-5801 36
-5801 90
-5802 11
-5802 19
-5802 20
-5802 30
-5803 10
-5803 90
-5804 10
-5804 21
-5804 29
-5804 30
-5805 00
-5806 10
-
-127
-
-0.632.20
-
-Zolltarife
-
-HS-Nr.
-
-Warenbezeichnung
-
-5806 20
-5806 31
-5806 32
-5806 39
-5806 40
-
 Andere Bänder, >/=5 GHT Elastomergarne oder Kautschukfäden
 Andere Bänder, aus Baumwolle
 Andere Bänder, Chemiefasern
@@ -6093,6 +6070,21 @@ oder als Motive
 Spinnstofferzeugnisse als Meterware, aus einer oder mehreren Spinnstofflagen, mit Wattierungsstoff verbunden, durch Steppen oder auf
 andere Weise abgeteilt
 
+5802 20
+5802 30
+5803 10
+5803 90
+5804 10
+5804 21
+5804 29
+5804 30
+5805 00
+5806 10
+5806 20
+5806 31
+5806 32
+5806 39
+5806 40
 5807 10
 5807 90
 5808 10
@@ -6104,19 +6096,17 @@ andere Weise abgeteilt
 5810 99
 5811 00
 
-Kap. 59
-5901 10
-5901 90
-5902 10
-5902 20
-5902 90
-5903 10
-5903 20
-5903 90
-5904 10
-5904 91
+127
 
-128
+0.632.20
+
+Zolltarife
+
+HS-Nr.
+
+Warenbezeichnung
+
+Kap. 59
 
 Getränkte, bestrichene, überzogene oder mit Lagen versehene
 Gewebe; Waren des technischen Bedarfs, aus Spinnstoffen
@@ -6136,22 +6126,6 @@ Gewebe, mit anderen Kunststoffen getränkt, bestrichen, überzogen oder
 mit Lagen aus anderen Kunststoffen versehen
 Linoleum, auch zugeschnitten
 Fussbodenbeläge, andere als Linoleum, mit einer Unterlage aus Nadelfilz od. Vliesstoff
-
-Abk. zur Errichtung der WTO
-
-0.632.20
-
-HS-Nr.
-
-Warenbezeichnung
-
-5904 92
-5905 00
-5906 10
-5906 91
-5906 99
-5907 00
-
 Fussbodenbeläge, andere als Linoleum, mit anderer Spinnstoffunterlage
 Wandverkleidungen aus Spinnstoffen
 Klebebänder, mit einer Breite von 20 cm oder weniger
@@ -6176,6 +6150,22 @@ Filtertücher, von der zum Pressen von Öl od. zu ähnl. technischen
 Zwecken verwendeten Art, auch aus Menschenhaaren
 Andere Erzeugnisse und Waren des technischen Bedarfs, aus Spinnstoffen
 
+5901 10
+5901 90
+5902 10
+5902 20
+5902 90
+5903 10
+5903 20
+5903 90
+5904 10
+5904 91
+5904 92
+5905 00
+5906 10
+5906 91
+5906 99
+5907 00
 5908 00
 5909 00
 5910 00
@@ -6185,6 +6175,17 @@ Andere Erzeugnisse und Waren des technischen Bedarfs, aus Spinnstoffen
 5911 32
 5911 40
 5911 90
+
+128
+
+Abk. zur Errichtung der WTO
+
+0.632.20
+
+HS-Nr.
+
+Warenbezeichnung
+
 Kap. 60
 6001 10
 6001 21
@@ -6193,16 +6194,6 @@ Kap. 60
 6001 91
 6001 92
 6001 99
-6002 10
-6002 20
-6002 30
-6002 41
-6002 42
-6002 43
-6002 49
-6002 91
-6002 92
-6002 93
 
 Gewirke und Gestricke
 Hochflorerzeugnisse
@@ -6224,21 +6215,28 @@ Kettengewirke, aus anderen Spinnstoffen
 Andere Gewirke od. Gestricke, aus Wolle od. feinen Tierhaaren
 Andere Gewirke od. Gestricke, aus Baumwolle
 Andere Gewirke od. Gestricke, aus Chemiefasern
-129
-
-0.632.20
-
-Zolltarife
-
-HS-Nr.
-
-Warenbezeichnung
-
-6002 99
-
 Andere Gewirke od. Gestricke, aus anderen Spinnstoffen
 
+6002 10
+6002 20
+6002 30
+6002 41
+6002 42
+6002 43
+6002 49
+6002 91
+6002 92
+6002 93
+6002 99
 Kap. 61
+6101 10
+6101 20
+6101 30
+6101 90
+6102 10
+6102 20
+6102 30
+6102 90
 
 Bekleidung und Bekleidungszubehör, aus Gewirken oder
 Gestricken
@@ -6258,6 +6256,19 @@ Mäntel (einschl. Kurzmäntel), Umhänge, Anoraks usw., für Frauen od.
 Mädchen, aus Gewirken oder Gestricken, aus Chemiefasern
 Mäntel (einschl. Kurzmäntel), Umhänge, Anoraks usw., für Frauen od.
 Mädchen, aus Gewirken oder Gestricken, aus anderen Spinnstoffen
+
+129
+
+0.632.20
+
+Zolltarife
+
+HS-Nr.
+
+Warenbezeichnung
+
+6103 11
+
 Anzüge, für Männer od. Knaben, aus Gewirken oder Gestricken, aus
 Wolle od. feinen Tierhaaren
 Anzüge, für Männer od. Knaben, aus Gewirken oder Gestricken, aus
@@ -6280,39 +6291,6 @@ Jacken, für Männer od. Knaben, aus Gewirken oder Gestricken aus
 synthetischen Chemiefasern
 Jacken, für Männer od. Knaben, aus Gewirken oder Gestricken aus
 anderen Spinnstoffen
-
-6101 10
-6101 20
-6101 30
-6101 90
-6102 10
-6102 20
-6102 30
-6102 90
-6103 11
-6103 12
-6103 19
-6103 21
-6103 22
-6103 23
-6103 29
-6103 31
-6103 32
-6103 33
-6103 39
-
-130
-
-Abk. zur Errichtung der WTO
-
-0.632.20
-
-HS-Nr.
-
-Warenbezeichnung
-
-6103 41
-
 Lange Hosen (einschl. Kniebundhosen u. ähnl. Hosen), Latzhosen und
 kurze Hosen, für Männer od. Knaben, aus Gewirken oder Gestricken
 aus Wolle od. feinen Tierhaaren
@@ -6335,6 +6313,39 @@ Kostüme, für Frauen od. Mädchen, aus Gewirken oder Gestricken,
 aus anderen Spinnstoffen
 Kombinationen, für Frauen od. Mädchen, aus Gewirken oder
 Gestricken, aus Wolle od. feinen Tierhaaren
+
+6103 12
+6103 19
+6103 21
+6103 22
+6103 23
+6103 29
+6103 31
+6103 32
+6103 33
+6103 39
+6103 41
+6103 42
+6103 43
+6103 49
+6104 11
+6104 12
+6104 13
+6104 19
+6104 21
+
+130
+
+Abk. zur Errichtung der WTO
+
+0.632.20
+
+HS-Nr.
+
+Warenbezeichnung
+
+6104 22
+
 Kombinationen, für Frauen od. Mädchen, aus Gewirken oder
 Gestricken, aus Baumwolle
 Kombinationen, für Frauen od. Mädchen, aus Gewirken oder Gestricken, aus synthetischen Chemiefasern
@@ -6357,40 +6368,6 @@ Kleider, für Frauen od. Mädchen, aus Gewirken oder Gestricken,
 aus künstlichen Chemiefasern
 Kleider, für Frauen od. Mädchen, aus Gewirken oder Gestricken,
 aus anderen Spinnstoffen
-
-6103 42
-6103 43
-6103 49
-6104 11
-6104 12
-6104 13
-6104 19
-6104 21
-6104 22
-6104 23
-6104 29
-6104 31
-6104 32
-6104 33
-6104 39
-6104 41
-6104 42
-6104 43
-6104 44
-6104 49
-
-131
-
-0.632.20
-
-Zolltarife
-
-HS-Nr.
-
-Warenbezeichnung
-
-6104 51
-
 Röcke und Hosenröcke, für Frauen od. Mädchen, aus Gewirken oder
 Gestricken, aus Wolle od. feinen Tierhaaren
 Röcke und Hosenröcke, für Frauen od. Mädchen, aus Gewirken oder
@@ -6411,6 +6388,39 @@ aus synthetischen Chemiefasern
 Lange Hosen (einschl. Kniebundhosen u. ähnl. Hosen), Latzhosen und
 kurze Hosen, für Frauen od. Mädchen, aus Gewirken oder Gestricken,
 aus anderen Spinnstoffen
+
+6104 23
+6104 29
+6104 31
+6104 32
+6104 33
+6104 39
+6104 41
+6104 42
+6104 43
+6104 44
+6104 49
+6104 51
+6104 52
+6104 53
+6104 59
+6104 61
+6104 62
+6104 63
+6104 69
+
+131
+
+0.632.20
+
+Zolltarife
+
+HS-Nr.
+
+Warenbezeichnung
+
+6105 10
+
 Hemden für Männer od. Knaben, aus Gewirken oder Gestricken,
 aus Baumwolle
 Hemden für Männer od. Knaben, aus Gewirken oder Gestricken,
@@ -6437,40 +6447,6 @@ Nachthemden und Schlafanzüge, für Männer od. Knaben, aus Gewirken
 oder Gestricken, aus anderen Spinnstoffen
 Bademäntel und -jacken, Hausmäntel usw., für Männer od. Knaben,
 aus Gewirken oder Gestricken, aus Baumwolle
-
-6104 52
-6104 53
-6104 59
-6104 61
-6104 62
-6104 63
-6104 69
-6105 10
-6105 20
-6105 90
-6106 10
-6106 20
-6106 90
-6107 11
-6107 12
-6107 19
-6107 21
-6107 22
-6107 29
-6107 91
-
-132
-
-Abk. zur Errichtung der WTO
-
-0.632.20
-
-HS-Nr.
-
-Warenbezeichnung
-
-6107 92
-
 Bademäntel und -jacken, Hausmäntel usw., für Männer od. Knaben,
 aus Gewirken oder Gestricken, aus Chemiefasern
 Bademäntel und -jacken, Hausmäntel usw., für Männer od. Knaben,
@@ -6489,6 +6465,41 @@ Nachthemden und Schlafanzüge, für Frauen od. Mädchen,
 aus Gewirken oder Gestricken, aus Baumwolle
 Nachthemden und Schlafanzüge, für Frauen od. Mädchen,
 aus Gewirken oder Gestricken, aus Chemiefasern
+
+6105 20
+6105 90
+6106 10
+6106 20
+6106 90
+6107 11
+6107 12
+6107 19
+6107 21
+6107 22
+6107 29
+6107 91
+6107 92
+6107 99
+6108 11
+6108 19
+6108 21
+6108 22
+6108 29
+6108 31
+6108 32
+
+132
+
+Abk. zur Errichtung der WTO
+
+0.632.20
+
+HS-Nr.
+
+Warenbezeichnung
+
+6108 39
+
 Nachthemden und Schlafanzüge, für Frauen od. Mädchen,
 aus Gewirken oder Gestricken, aus anderen Spinnstoffen
 Negligés, Bademäntel usw., für Frauen od. Mädchen, aus Gewirken
@@ -6512,43 +6523,6 @@ Bekleidung und Bekleidungszubehör, für Kleinkinder, aus Gewirken
 oder Gestricken, aus synthetischen Chemiefasern
 Bekleidung und Bekleidungszubehör, für Kleinkinder, aus Gewirken
 oder Gestricken, aus anderen Spinnstoffen
-
-6107 99
-6108 11
-6108 19
-6108 21
-6108 22
-6108 29
-6108 31
-6108 32
-6108 39
-6108 91
-6108 92
-6108 99
-6109 10
-6109 90
-6110 10
-6110 20
-6110 30
-6110 90
-6111 10
-6111 20
-6111 30
-6111 90
-
-133
-
-0.632.20
-
-Zolltarife
-
-HS-Nr.
-
-Warenbezeichnung
-
-6112 11
-6112 12
-
 Trainingsanzüge, aus Gewirken oder Gestricken, aus Baumwolle
 Trainingsanzüge, aus Gewirken oder Gestricken, aus synthetischen
 Chemiefasern
@@ -6564,6 +6538,42 @@ Badeanzüge und Badehosen, für Frauen od. Mädchen, aus Gewirken
 oder Gestricken, aus anderen Spinnstoffen
 Bekleidung aus mit Kunststoff getränkten, bestrichenen oder überzogenen, mit Lagen aus Kunststoff versehenen oder kautschutierten
 Gewirken oder Gestricken
+
+6108 91
+6108 92
+6108 99
+6109 10
+6109 90
+6110 10
+6110 20
+6110 30
+6110 90
+6111 10
+6111 20
+6111 30
+6111 90
+6112 11
+6112 12
+6112 19
+6112 20
+6112 31
+6112 39
+6112 41
+6112 49
+6113 00
+
+133
+
+0.632.20
+
+Zolltarife
+
+HS-Nr.
+
+Warenbezeichnung
+
+6114 10
+
 Andere Bekleidung, aus Gewirken oder Gestricken, aus Wolle od.
 feinen Tierhaaren
 Andere Bekleidung, aus Gewirken oder Gestricken, aus Baumwolle
@@ -6591,15 +6601,15 @@ Andere Handschuhe, aus Gewirken oder Gestricken, aus Baumwolle
 Andere Handschuhe, aus Gewirken oder Gestricken, aus synthetischen
 Chemiefasern
 Andere Handschuhe, aus Gewirken oder Gestricken, aus anderen Spinnstoffen
+Schals, Umschlagtücher, usw. und ähnl. Waren, aus Gewirken oder
+Gestricken, aus Spinnstoffen
+Krawatten, Schleifen (z. B. Querbinder) und Krawattenschals,
+aus Gewirken oder Gestricken, aus Spinnstoffen
+Anderes Bekleidungszubehör, aus Gewirken oder Gestricken,
+aus Spinnstoffen
+Teile von Bekleidung/Bekleidungszubehör, aus Gewirken oder
+Gestricken, aus Spinnstoffen
 
-6112 19
-6112 20
-6112 31
-6112 39
-6112 41
-6112 49
-6113 00
-6114 10
 6114 20
 6114 30
 6114 90
@@ -6616,8 +6626,22 @@ Andere Handschuhe, aus Gewirken oder Gestricken, aus anderen Spinnstoffen
 6116 92
 6116 93
 6116 99
+6117 10
+6117 20
+6117 80
+6117 90
+Kap. 62
+6201 11
+6201 12
 
 134
+
+Bekleidung und Bekleidungszubehör, ausgenommen aus Gewirken
+oder Gestricken
+Mäntel (einschl. Kurzmäntel) u. ähnl. Waren, für Männer od. Knaben,
+ausgenommen aus Gewirken oder Gestricken, aus Wolle/feinen Tierhaaren
+Mäntel (einschl. Kurzmäntel) u. ähnl. Waren, für Männer od. Knaben,
+ausgenommen aus Gewirken oder Gestricken, aus Baumwolle
 
 Abk. zur Errichtung der WTO
 
@@ -6627,43 +6651,8 @@ HS-Nr.
 
 Warenbezeichnung
 
-6117 10
-
-Schals, Umschlagtücher, usw. und ähnl. Waren, aus Gewirken oder
-Gestricken, aus Spinnstoffen
-Krawatten, Schleifen (z. B. Querbinder) und Krawattenschals,
-aus Gewirken oder Gestricken, aus Spinnstoffen
-Anderes Bekleidungszubehör, aus Gewirken oder Gestricken,
-aus Spinnstoffen
-Teile von Bekleidung/Bekleidungszubehör, aus Gewirken oder
-Gestricken, aus Spinnstoffen
-
-6117 20
-6117 80
-6117 90
-Kap. 62
-6201 11
-6201 12
 6201 13
-6201 19
-6201 91
-6201 92
-6201 93
-6201 99
-6202 11
-6202 12
-6202 13
-6202 19
-6202 91
-6202 92
-6202 93
 
-Bekleidung und Bekleidungszubehör, ausgenommen aus Gewirken
-oder Gestricken
-Mäntel (einschl. Kurzmäntel) u. ähnl. Waren, für Männer od. Knaben,
-ausgenommen aus Gewirken oder Gestricken, aus Wolle/feinen Tierhaaren
-Mäntel (einschl. Kurzmäntel) u. ähnl. Waren, für Männer od. Knaben,
-ausgenommen aus Gewirken oder Gestricken, aus Baumwolle
 Mäntel (einschl. Kurzmäntel) u. ähnl. Waren, für Männer od. Knaben,
 ausgenommen aus Gewirken oder Gestricken, aus Chemiefasern
 Mäntel (einschl. Kurzmäntel) u. ähnl. Waren, für Männer od. Knaben,
@@ -6676,9 +6665,8 @@ Anoraks und ähnl. Waren, für Männer od. Knaben, ausgenommen aus
 Gewirken oder Gestricken, aus Chemiefasern
 Anoraks und ähnl. Waren, für Männer od. Knaben, ausgenommen aus
 Gewirken oder Gestricken, aus anderen Spinnstoffen
-Mäntel (einschl. Kurzmäntel) und ähnl. Waren, für Frauen od.
-Mädchen, ausgenommen aus Gewirken oder Gestricken,
-aus Wolle/feinen Tierhaaren
+Mäntel (einschl. Kurzmäntel) und ähnl. Waren, für Frauen oder Mädchen, ausgenommen aus Gewirken oder Gestricken, aus Wolle/feinen
+Tierhaaren
 Mäntel (einschl. Kurzmäntel) und ähnl. Waren, für Frauen od.
 Mädchen, ausgenommen aus Gewirken oder Gestricken, aus Baumwolle
 Mäntel (einschl. Kurzmäntel) und ähnl. Waren, für Frauen od.
@@ -6692,18 +6680,6 @@ Anoraks und ähnl. Waren, für Frauen od. Mädchen, ausgenommen aus
 Gewirken oder Gestricken, aus Baumwolle
 Anoraks und ähnl. Waren, für Frauen od. Mädchen, ausgenommen aus
 Gewirken oder Gestricken, aus Chemiefasern
-135
-
-0.632.20
-
-Zolltarife
-
-HS-Nr.
-
-Warenbezeichnung
-
-6202 99
-
 Anoraks und ähnl. Waren, für Frauen od. Mädchen, ausgenommen aus
 Gewirken oder Gestricken, aus anderen Spinnstoffen
 Anzüge, für Männer od. Knaben, ausgenommen aus Gewirken oder
@@ -6718,6 +6694,39 @@ Kombinationen, für Männer od. Knaben, ausgenommen aus Gewirken
 oder Gestricken, aus Baumwolle
 Kombinationen, für Männer od. Knaben, ausgenommen aus Gewirken
 oder Gestricken, aus synthetischen Chemiefasern
+
+6201 19
+6201 91
+6201 92
+6201 93
+6201 99
+6202 11
+6202 12
+6202 13
+6202 19
+6202 91
+6202 92
+6202 93
+6202 99
+6203 11
+6203 12
+6203 19
+6203 21
+6203 22
+6203 23
+
+135
+
+0.632.20
+
+Zolltarife
+
+HS-Nr.
+
+Warenbezeichnung
+
+6203 29
+
 Kombinationen, für Männer od. Knaben, ausgenommen aus Gewirken
 oder Gestricken, aus anderen Spinnstoffen
 Jacken, für Männer od. Knaben, ausgenommen aus Gewirken oder
@@ -6750,14 +6759,19 @@ Kostüme, für Frauen od. Mädchen, ausgenommen aus Gewirken oder
 Gestricken, aus anderen Spinnstoffen
 Kombinationen, für Frauen od. Mädchen, ausgenommen aus Gewirken
 oder Gestricken, aus Wolle od. feinen Tierhaaren
+Kombinationen, für Frauen od. Mädchen, ausgenommen aus Gewirken
+oder Gestricken, aus Baumwolle
+Kombinationen, für Frauen od. Mädchen, ausgenommen aus Gewirken
+oder Gestricken, aus synthetischen Chemiefasern
+Kombinationen, für Frauen od. Mädchen, ausgenommen aus Gewirken
+oder Gestricken, aus anderen Spinnstoffen
+Jacken, für Frauen od. Mädchen, ausgenommen aus Gewirken oder
+Gestricken, aus Wolle od. feinen Tierhaaren
+Jacken, für Frauen od. Mädchen, ausgenommen aus Gewirken oder
+Gestricken, aus Baumwolle
+Jacken, für Frauen od. Mädchen, ausgenommen aus Gewirken oder
+Gestricken, aus synthetischen Chemiefasern
 
-6203 11
-6203 12
-6203 19
-6203 21
-6203 22
-6203 23
-6203 29
 6203 31
 6203 32
 6203 33
@@ -6771,6 +6785,12 @@ oder Gestricken, aus Wolle od. feinen Tierhaaren
 6204 13
 6204 19
 6204 21
+6204 22
+6204 23
+6204 29
+6204 31
+6204 32
+6204 33
 
 136
 
@@ -6782,20 +6802,8 @@ HS-Nr.
 
 Warenbezeichnung
 
-6204 22
+6204 39
 
-Kombinationen, für Frauen od. Mädchen, ausgenommen aus Gewirken
-oder Gestricken, aus Baumwolle
-Kombinationen, für Frauen od. Mädchen, ausgenommen aus Gewirken
-oder Gestricken, aus synthetischen Chemiefasern
-Kombinationen, für Frauen od. Mädchen, ausgenommen aus Gewirken
-oder Gestricken, aus anderen Spinnstoffen
-Jacken, für Frauen od. Mädchen, ausgenommen aus Gewirken oder
-Gestricken, aus Wolle od. feinen Tierhaaren
-Jacken, für Frauen od. Mädchen, ausgenommen aus Gewirken oder
-Gestricken, aus Baumwolle
-Jacken, für Frauen od. Mädchen, ausgenommen aus Gewirken oder
-Gestricken, aus synthetischen Chemiefasern
 Jacken, für Frauen od. Mädchen, ausgenommen aus Gewirken oder
 Gestricken, aus anderen Spinnstoffen
 Kleider, für Frauen od. Mädchen, ausgenommen aus Gewirken oder
@@ -6830,13 +6838,17 @@ kurze Hosen, für Frauen od. Mädchen, ausgenommen aus Gewirken
 oder Gestricken, aus anderen Spinnstoffen
 Hemden, für Männer od. Knaben, ausgenommen aus Gewirken oder
 Gestricken, aus Wolle od. feinen Tierhaaren
+Hemden, für Männer od. Knaben, ausgenommen aus Gewirken oder
+Gestricken, aus Baumwolle
+Hemden, für Männer od. Knaben, ausgenommen aus Gewirken oder
+Gestricken, aus Chemiefasern
+Hemden, für Männer od. Knaben, ausgenommen aus Gewirken oder
+Gestricken, aus anderen Spinnstoffen
+Blusen und Hemdblusen, für Frauen od. Mädchen, ausgenommen aus
+Gewirken oder Gestricken, aus Seide, Schappeseide od. Bouretteseide
+Blusen und Hemdblusen, für Frauen od. Mädchen, ausgenommen aus
+Gewirken oder Gestricken, aus Wolle od. feinen Tierhaaren
 
-6204 23
-6204 29
-6204 31
-6204 32
-6204 33
-6204 39
 6204 41
 6204 42
 6204 43
@@ -6851,6 +6863,11 @@ Gestricken, aus Wolle od. feinen Tierhaaren
 6204 63
 6204 69
 6205 10
+6205 20
+6205 30
+6205 90
+6206 10
+6206 20
 
 137
 
@@ -6862,18 +6879,8 @@ HS-Nr.
 
 Warenbezeichnung
 
-6205 20
+6206 30
 
-Hemden, für Männer od. Knaben, ausgenommen aus Gewirken oder
-Gestricken, aus Baumwolle
-Hemden, für Männer od. Knaben, ausgenommen aus Gewirken oder
-Gestricken, aus Chemiefasern
-Hemden, für Männer od. Knaben, ausgenommen aus Gewirken oder
-Gestricken, aus anderen Spinnstoffen
-Blusen und Hemdblusen, für Frauen od. Mädchen, ausgenommen aus
-Gewirken oder Gestricken, aus Seide, Schappeseide od. Bouretteseide
-Blusen und Hemdblusen, für Frauen od. Mädchen, ausgenommen aus
-Gewirken oder Gestricken, aus Wolle od. feinen Tierhaaren
 Blusen und Hemdblusen, für Frauen od. Mädchen, ausgenommen aus
 Gewirken oder Gestricken, aus Baumwolle
 Blusen und Hemdblusen, für Frauen od. Mädchen, ausgenommen aus
@@ -6910,12 +6917,16 @@ Negligés, Bademäntel usw., für Frauen od. Mädchen, ausgenommen aus
 Gewirken oder Gestricken, aus Baumwolle
 Negligés, Bademäntel usw., für Frauen od. Mädchen, ausgenommen aus
 Gewirken oder Gestricken, aus Chemiefasern
+Negligés, Bademäntel usw., für Frauen od. Mädchen, ausgenommen aus
+Gewirken oder Gestricken, aus anderen Spinnstoffen
+Bekleidung und Bekleidungszubehör, für Kleinkinder, ausgenommen
+aus Gewirken oder Gestricken, aus Wolle od. feinen Tierhaaren
+Bekleidung und Bekleidungszubehör, für Kleinkinder, ausgenommen
+aus Gewirken oder Gestricken, aus Baumwolle
+Bekleidung und Bekleidungszubehör, für Kleinkinder, aus
+synthetischen Chemiefasern, ausgenommen aus Gewirken oder
+Gestricken
 
-6205 30
-6205 90
-6206 10
-6206 20
-6206 30
 6206 40
 6206 90
 6207 11
@@ -6933,6 +6944,10 @@ Gewirken oder Gestricken, aus Chemiefasern
 6208 29
 6208 91
 6208 92
+6208 99
+6209 10
+6209 20
+6209 30
 
 138
 
@@ -6944,17 +6959,8 @@ HS-Nr.
 
 Warenbezeichnung
 
-6208 99
+6209 90
 
-Negligés, Bademäntel usw., für Frauen od. Mädchen, ausgenommen aus
-Gewirken oder Gestricken, aus anderen Spinnstoffen
-Bekleidung und Bekleidungszubehör, für Kleinkinder, ausgenommen
-aus Gewirken oder Gestricken, aus Wolle od. feinen Tierhaaren
-Bekleidung und Bekleidungszubehör, für Kleinkinder, ausgenommen
-aus Gewirken oder Gestricken, aus Baumwolle
-Bekleidung und Bekleidungszubehör, für Kleinkinder, aus
-synthetischen Chemiefasern, ausgenommen aus Gewirken oder
-Gestricken
 Bekleidung und Bekleidungszubehör, für Kleinkinder, ausgenommen
 aus Gewirken oder Gestricken, aus anderen Spinnstoffen
 Bekleidung aus Filzen und Vliesstoffen
@@ -6991,11 +6997,13 @@ Andere Bekleidung für Frauen od. Mädchen, ausgenommen aus
 Gewirken oder Gestricken, aus anderen Spinnstoffen
 Büstenhalter und Teile davon, aus Spinnstoffen
 Hüftgürtel und Miederhosen und Teile davon, aus Spinnstoffen
+Korseletts und Teile davon, aus Spinnstoffen
+Korsette, Hosenträger usw. und ähnl. Waren, Teile davon, aus Spinnstoffen
+Taschentücher, ausgenommen aus Gewirken oder Gestricken,
+aus Seide, Schappeseide oder Bouretteseide
+Taschentücher, ausgenommen aus Gewirken oder Gestricken,
+aus Baumwolle
 
-6209 10
-6209 20
-6209 30
-6209 90
 6210 10
 6210 20
 6210 30
@@ -7014,6 +7022,10 @@ Hüftgürtel und Miederhosen und Teile davon, aus Spinnstoffen
 6211 49
 6212 10
 6212 20
+6212 30
+6212 90
+6213 10
+6213 20
 
 139
 
@@ -7025,15 +7037,8 @@ HS-Nr.
 
 Warenbezeichnung
 
-6212 30
-6212 90
+6213 90
 
-Korseletts und Teile davon, aus Spinnstoffen
-Korsette, Hosenträger usw. und ähnl. Waren, Teile davon, aus Spinnstoffen
-Taschentücher, ausgenommen aus Gewirken oder Gestricken,
-aus Seide, Schappeseide oder Bouretteseide
-Taschentücher, ausgenommen aus Gewirken oder Gestricken,
-aus Baumwolle
 Taschentücher, ausgenommen aus Gewirken oder Gestricken,
 aus anderen Spinnstoffen
 Schals, Umschlagtücher usw. und ähnl. Waren, ausgenommen aus
@@ -7060,9 +7065,6 @@ Gestricken, aus Spinnstoffen
 Teile von Bekleidung oder von Bekleidungszubehör, ausgenommen aus
 Gewirken oder Gestricken, aus Spinnstoffen
 
-6213 10
-6213 20
-6213 90
 6214 10
 6214 20
 6214 30
@@ -7082,6 +7084,13 @@ Kap. 63
 6301 90
 6302 10
 6302 21
+6302 22
+6302 29
+6302 31
+6302 32
+6302 39
+6302 40
+
 140
 
 Andere konfektionierte Spinnstoffwaren;
@@ -7097,6 +7106,12 @@ Decken (ausgenommen Decken mit elektrischer Heizvorrichtung),
 aus anderen Spinnstoffen
 Bettwäsche aus Gewirken oder Gestricken
 Andere Bettwäsche, aus Baumwolle, bedruckt
+Andere Bettwäsche, aus Chemiefasern, bedruckt
+Andere Bettwäsche, aus anderen Spinnstoffen, bedruckt
+Andere Bettwäsche, aus Baumwolle
+Andere Bettwäsche, aus Chemiefasern
+Andere Bettwäsche, aus anderen Spinnstoffen
+Tischwäsche aus Gewirken oder Gestricken
 
 Abk. zur Errichtung der WTO
 
@@ -7106,24 +7121,12 @@ HS-Nr.
 
 Warenbezeichnung
 
-6302 22
-6302 29
-6302 31
-6302 32
-6302 39
-6302 40
 6302 51
 6302 52
 6302 53
 6302 59
 6302 60
 
-Andere Bettwäsche, aus Chemiefasern, bedruckt
-Andere Bettwäsche, aus anderen Spinnstoffen, bedruckt
-Andere Bettwäsche, aus Baumwolle
-Andere Bettwäsche, aus Chemiefasern
-Andere Bettwäsche, aus anderen Spinnstoffen
-Tischwäsche aus Gewirken oder Gestricken
 Andere Tischwäsche, aus Baumwolle
 Andere Tischwäsche, aus Flachs
 Andere Tischwäsche, aus Chemiefasern
@@ -7161,6 +7164,11 @@ Andere Waren zur Innenausstattung, ausgenommen aus Gewirken oder
 Gestricken, aus synthetischen Chemiefasern
 Andere Waren zur Innenausstattung, ausgenommen aus Gewirken oder
 Gestricken, aus anderen Spinnstoffen
+Säcke und Beutel zu Verpackungszwecken, aus Jute oder anderen
+textilen Bastfasern
+Säcke und Beutel zu Verpackungszwecken, aus Baumwolle
+Säcke und Beutel zu Verpackungszwecken, aus Polyethylen- oder
+Polypropylen-Streifen
 
 6302 91
 6302 92
@@ -7178,6 +7186,9 @@ Gestricken, aus anderen Spinnstoffen
 6304 92
 6304 93
 6304 99
+6305 10
+6305 20
+6305 31
 
 141
 
@@ -7189,13 +7200,8 @@ HS-Nr.
 
 Warenbezeichnung
 
-6305 10
+6305 39
 
-Säcke und Beutel zu Verpackungszwecken, aus Jute oder anderen
-textilen Bastfasern
-Säcke und Beutel zu Verpackungszwecken, aus Baumwolle
-Säcke und Beutel zu Verpackungszwecken, aus Polyethylen- oder
-Polypropylen-Streifen
 Säcke und Beutel zu Verpackungszwecken, aus anderen synthetischen
 oder künstlichen Spinnstoffen
 Säcke und Beutel zu Verpackungszwecken, aus anderen Spinnstoffen
@@ -7219,9 +7225,6 @@ Warenzusammenstellungen aus Geweben und Garn, auch mit Zubehör,
 für die Herstellung von Teppichen, usw.
 Altwaren
 
-6305 20
-6305 31
-6305 39
 6305 90
 6306 11
 6306 12
@@ -7269,14 +7272,18 @@ Schuhe mit Laufsohlen und Oberteil aus Spinnstoffen
 Schuhoberteile, deren Aussenseite zu 50 GHT oder mehr aus Spinnstoffen besteht
 ex 6406 99
 Gamaschen und ähnliche Waren, aus Spinnstoffen
-
+6501 00
+Hutstumpen, weder geformt noch randgeformt, aus Filz; Hutplatten,
+Bandeaux (auch aufgeschnitten), aus Filz
+6502 00
+Hutstumpen oder Hutrohlinge, geflochten oder durch Verbindung
+von Streifen aus Stoffen aller Art hergestellt
+6503 00
+Hüte und andere Kopfbedeckungen, aus Filz
 142
 
 Abk. zur Errichtung der WTO
 
-6501 00
-6502 00
-6503 00
 6504 00
 6505 90
 6601 10
@@ -7293,11 +7300,6 @@ ex 9612 10
 
 0.632.20
 
-Hutstumpen, weder geformt noch randgeformt, aus Filz; Hutplatten,
-Bandeaux (auch aufgeschnitten), aus Filz
-Hutstumpen oder Hutrohlinge, geflochten oder durch Verbindung
-von Streifen aus Stoffen aller Art hergestellt
-Hüte und andere Kopfbedeckungen, aus Filz
 Hüte und andere Kopfbedeckungen, aus geflochten oder durch
 Verbindung von Streifen aus Stoffen aller Art hergestellt
 Hüte und andere Kopfbedeckungen, gewirkt oder gestrickt oder aus
@@ -8101,9 +8103,9 @@ Anhänge
 Zolltarife
 
 Anhang 1
-
 Begriffe und Definitionen für die Zwecke
 dieses Übereinkommens
+
 Die Begriffe, die im ISO/IEC-Leitfaden 2 «Allgemeine Begriffe im Bereich der
 Normung und verwandter Tätigkeiten und ihre Definitionen» (6. Auflage, 1991)
 erfasst sind, haben in diesem Übereinkommen die Bedeutung, die der Definition in
@@ -8129,14 +8131,15 @@ Konformitätsbewertungsverfahren in bezug auf Produkte oder Verfahren und Produk
 oder freiwillig sein. Für die Zwecke dieses Übereinkommens werden Normen als
 freiwillig und technische Vorschriften als verbindlich definiert. Von der internationalen Normungsgemeinschaft ausgearbeitete Normen gründen sich auf Konsens.
 Dieses Übereinkommen erfasst auch Dokumente, die sich nicht auf Konsens gründen.
-3. Konformitätsbewertungsverfahren
-Jedes Verfahren, das mittelbar oder unmittelbar der Feststellung dient, dass einschlägige Erfordernisse in technischen Vorschriften oder Normen erfüllt sind.
+
 162
 
 Abk. zur Errichtung der WTO
 
 0.632.20
 
+3. Konformitätsbewertungsverfahren
+Jedes Verfahren, das mittelbar oder unmittelbar der Feststellung dient, dass einschlägige Erfordernisse in technischen Vorschriften oder Normen erfüllt sind.
 Erläuternde Bemerkung:
 Konformitätsbewertungsverfahren schliessen unter anderem Verfahren für Probenahme, Prüfung und Kontrolle, Bewertung, Nachprüfung und Bescheinigung der
 Konformität, Registrierung, Akkreditierung und Genehmigung sowie Kombinationen solcher Verfahren ein.
@@ -8168,8 +8171,8 @@ durch Gesetz ermächtigt ist, eine technische Vorschrift durchzusetzen.
 Zolltarife
 
 Anhang 2
-
 Technische Sachverständigengruppen
+
 Die folgenden Verfahren gelten für die nach Artikel 14 eingesetzten technischen
 Sachverständigengruppen.
 1. Technische Sachverständigengruppen stehen unter der Aufsicht der Sondergruppe. Ihr Mandat und die Einzelheiten ihrer Arbeitsverfahren werden von der Sondergruppe beschlossen, der sie Bericht erstatten.
@@ -8196,17 +8199,25 @@ oder Person nicht preisgegeben werden. Wird von der technischen Sachverständige
 Zusammenfassung dieser Auskunft zur Verfügung.
 6. Die technische Sachverständigengruppe unterbreitet den betreffenden Mitgliedern einen Berichtsentwurf, um deren Stellungnahmen einzuholen, und wird diese
 Stellungnahmen im Schlussbericht gegebenenfalls berücksichtigen; dieser Bericht
-wird auch den betreffenden Mitgliedern zugeleitet, wenn er der Sondergruppe unterbreitet wird.
 
 164
 
 Abk. zur Errichtung der WTO
 
 0.632.20
-Anhang 3
 
+wird auch den betreffenden Mitgliedern zugeleitet, wenn er der Sondergruppe unterbreitet wird.
+
+165
+
+0.632.20
+
+Zolltarife
+
+Anhang 3
 Verhaltenskodex für die Ausarbeitung,
 Annahme und Anwendung von Normen
+
 Allgemeine Bestimmungen
 A. Für die Zwecke dieses Kodex gelten die Definitionen in Anhang 1 dieses Übereinkommens.
 B. Dieser Kodex liegt für alle Normenorganisationen im Gebiet eines Mitglieds der
@@ -8218,6 +8229,7 @@ C. Normenorganisationen, die diesen Kodex angenommen haben oder davon zurückget
 in Genf. Die Notifikation enthält den Namen und die Anschrift der betreffenden
 Stelle und den Umfang ihrer gegenwärtigen und zu erwartenden Normungstätigkeiten. Die Notifikation erfolgt entweder unmittelbar an das ISO/IEC-Informationszentrum, durch die nationale Stelle, die Mitglied der ISO/IEC ist, oder – vorzugsweise – durch das zuständige nationale Mitglied beziehungsweise das internationale
 Mitglied von ISONET.
+
 Materielle Bestimmungen
 D. In bezug auf Normen gewähren die Normenorganisationen Waren mit Ursprung
 im Gebiet eines anderen Mitglieds der WTO keine weniger günstige Behandlung als
@@ -8230,17 +8242,18 @@ F. Sofern einschlägige internationale Normen bestehen oder deren Fertigstellung
 unmittelbar bevorsteht, verwendet die Normenorganisation diese oder die einschlägigen Teile derselben als Grundlage für die Normen, die sie entwickelt, es sei denn,
 diese internationalen Normen oder die einschlägigen Teile derselben wären unwirksam oder ungeeignet, zum Beispiel wegen eines ungenügenden Schutzniveaus oder
 wegen grundlegender klimatischer oder geographischer Faktoren oder grundlegender technologischer Probleme.
+
+166
+
+Abk. zur Errichtung der WTO
+
+0.632.20
+
 G. Die Normenorganisation beteiligt sich im Rahmen ihrer Möglichkeiten und mit
 dem Ziel, eine möglichst weitgehende Harmonisierung der Normen zu erreichen,
 voll und ganz an der Ausarbeitung internationaler Normen durch die einschlägigen
 internationalen Normenorganisationen, wenn sie für den betreffenden Gegenstand
 Normen ausgearbeitet hat oder die Ausarbeitung von Normen beabsichtigt. Die
-165
-
-0.632.20
-
-Zolltarife
-
 Teilnahme von Normenorganisationen im Gebiet eines Mitglieds an einer bestimmten internationalen Normungstätigkeit erfolgt soweit möglich durch eine Delegation
 aller Normenorganisationen in diesem Gebiet, die für den Gegenstand, auf den sich
 die internationale Normungstätigkeit bezieht, Normen angenommen haben oder
@@ -8270,16 +8283,16 @@ jedoch über das zuständige nationale Mitglied oder das internationale Mitglied
 ISONET, an das ISO/IEC-Informationszentrum gerichtet.
 K. Das nationale Mitglied der ISO/IEC wird jede Anstrengung unternehmen, um
 Mitglied von ISONET zu werden oder eine andere Stelle zu beauftragen, Mitglied
+167
+
+0.632.20
+
+Zolltarife
+
 zu werden, und die möglichst weitgehende Form der ISONET-Mitgliedschaft zu
 erlangen. Andere Normenorganisationen werden jede Anstrengung unternehmen,
 sich mit dem ISONET-Mitglied zu assoziieren.
 L. Vor Annahme einer Norm räumt die Normenorganisation eine Frist von mindestens 60 Tagen ein, damit interessierte Parteien im Gebiet eines Mitglieds der WTO
-166
-
-Abk. zur Errichtung der WTO
-
-0.632.20
-
 Bemerkungen zu dem Norm-Entwurf vorlegen können. Diese Frist kann jedoch in
 Fällen, in denen dringende Sicherheits-, Gesundheits- oder Umweltprobleme entstehen oder zu entstehen drohen, verkürzt werden. Spätestens zu Beginn der Frist für
 Stellungnahmen veröffentlicht die Normenorganisation in dem in Absatz J genannten Publikationsorgan eine Bekanntmachung über den Beginn dieser Frist. In dieser
@@ -8302,11 +8315,11 @@ Q. Die Normenorganisation wird Konsultationen über Darlegungen von Normenorgani
 Betracht ziehen und angemessene Gelegenheit für solche Konsultationen bieten. Sie
 wird jede Anstrengung zur Bereinigung von Beschwerden unternehmen.
 
-167
+168
 
 0.632.20
 
-Zolltarife
+Abk. zur Errichtung der WTO
 
 Anhang 1A.7
 
@@ -8344,13 +8357,12 @@ zur allgemeinen Beseitigung mengenmässiger Beschränkungen gemäss Artikel XI
 Absatz 1 des GATT 1994 unvereinbar sind, ist diesem Übereinkommen im Anhang
 beigefügt.
 
-168
-
-Abk. zur Errichtung der WTO
-
-Art. 3
+169
 
 0.632.20
+Art. 3
+
+Zolltarife
 
 Ausnahmen
 
@@ -8393,15 +8405,15 @@ die eine nach Absatz 1 notifizierte TRIM gilt, nicht zu benachteiligen, während
 Übergangszeit die gleiche TRIM auf ein neues Unernehmen anwenden, i) wenn es
 69
 
+170
+
 Werden TRIMs nach freiem Ermessen angewendet, so wird jede einzelne Anwendung
 notifiziert. Informationen, durch die die berechtigten Geschäftsinteressen einzelner
 Unternehmen geschädigt würden, brauchen nicht preisgegeben zu werden.
 
-169
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 sich bei den Erzeugnissen des betreffenden Unternehmens und denen der bestehenden Unternehmen um gleichartige Erzeugnisse handelt und ii) wenn dies notwendig
 ist, um eine Verzerrung der Wettbewerbsbedingungen zwischen dem neuen Unternehmen und den bestehenden Unternehmen zu verhindern. Alle solchen für neue
@@ -8436,13 +8448,12 @@ Vorsitzenden und tagt mindestens einmal im Jahr oder auf Antrag eines Mitglieds.
 beraten.
 3. Der Ausschuss überwacht das Funktionieren und die Durchführung dieses Übereinkommens und erstattet dem Rat für Warenverkehr jährlich darüber Bericht.
 
-170
-
-Abk. zur Errichtung der WTO
-
-Art. 8
+171
 
 0.632.20
+Art. 8
+
+Zolltarife
 
 Konsultationen und Streitbeilegung
 
@@ -8461,17 +8472,17 @@ sollte.
 
 70
 
+172
+
 Anhang 2
 
-171
+Abk. zur Errichtung der WTO
 
 0.632.20
 
-Zolltarife
-
 Anhang
-
 Nicht erschöpfende Liste
+
 1. Unvereinbar mit der Verpflichtung zur Inländerbehandlung gemäss Artikel III
 Absatz 4 des GATT 1994 sind unter anderen diejenigen TRIMs, die aufgrund inländischer Rechtsvorschriften oder aufgrund von Verwaltungsentscheidungen zwingend
 vorgeschrieben oder durchsetzbar sind oder deren Einhaltung zur Erlangung eines
@@ -8511,11 +8522,12 @@ die Ausfuhr oder den Verkauf zur Ausfuhr von Waren durch ein Unternehmen, wobei 
 ein Anteil an der Menge oder am Wert seiner einheimischen Produktion
 vorgeschrieben sein können.
 
-172
-
-Abk. zur Errichtung der WTO
+173
 
 0.632.20
+
+Zolltarife
+
 Anhang 1A.8
 
 Übereinkommen
@@ -8552,16 +8564,16 @@ Gewinne.
 71
 72
 
+174
+
 Der Ausdruck «eingeleitet» bezeichnet in diesem Übereinkommen die verfahrensmässigen Schritte, durch die ein Mitglied eine Untersuchung nach Artikel 5 formell beginnt.
 Verkäufe der gleichartigen Ware zum Verbrauch auf dem Inlandsmarkt des Ausfuhrlandes gelten normalerweise als für die Bestimmung des Normalwertes ausreichend, wenn
 sie 5 Prozent oder mehr der Verkäufe der fraglichen Ware an das Einfuhrmitglied ausmachen; ein niedrigerer Prozentsatz sollte zulässig sein, sofern nachgewiesen ist, dass die Inlandsverkäufe trotz dieses niedrigeren Prozentsatzes für einen angemessenen Vergleich
 ausreichen.
 
-173
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 2.2.1 Verkäufe der gleichartigen Ware auf dem Inlandsmarkt des Ausfuhrlandes
 oder Verkäufe in ein Drittland zu Preisen, die unter den (fixen und variablen) Stückkosten zuzüglich der Verwaltungs-, Vertriebs- und Gemeinkosten liegen, können nur
@@ -8590,8 +8602,6 @@ i)
 
 76
 
-174
-
 anhand der Kosten und Gewinne, die der fragliche Exporteur oder Hersteller
 bei der Produktion und dem Verkauf von Waren der gleichen allgemeinen
 In diesem Übereinkommen sind unter «Behörden» solche auf angemessen höherer Ebene
@@ -8605,9 +8615,11 @@ zur Bestimmung des Normalwertes berücksichtigten Geschäfte ausmachen.
 Die Berichtigung für die Produktionsaufnahme spiegelt die Kosten am Ende der Anlaufphase wider oder aber, sofern sich diese Phase über den Untersuchungszeitraum hinaus
 erstreckt, die neuesten Kosten, die die Behörden angemessenerweise während der Untersuchung berücksichtigen können.
 
-Abk. zur Errichtung der WTO
+175
 
 0.632.20
+
+Zolltarife
 
 Warengruppe auf dem Inlandsmarkt des Ursprungslandes tatsächlich verzeichnet;
 ii)
@@ -8642,6 +8654,8 @@ dafür der Wechselkurs vom Verkaufstag78 herangezogen werden; steht ein Devisenv
 
 78
 
+176
+
 Es wird davon ausgegangen, dass sich einige der oben genannten Faktoren überschneiden
 können; die Behörden stellen sicher, dass sie Anpassungen gemäss dieser Bestimmung
 nicht doppelt vornehmen.
@@ -8649,11 +8663,9 @@ Normalerweise entspricht der Verkaufstag dem Datum des Vertrages, der Bestellung
 Bestellungsbestätigung oder der Rechnung, je nachdem, was in den Verkaufsbedingungen
 festgelegt ist.
 
-175
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 Zusammenhang, so wird jedoch der beim Terminverkauf angewandte Wechselkurs
 herangezogen. Wechselkursschwankungen werden nicht berücksichtigt; bei einer
@@ -8693,16 +8705,16 @@ ob sich diese Einfuhren entweder absolut oder im Verhältnis zu Produktion oder
 Verbrauch des Einfuhrmitglieds erheblich erhöht haben. Zu den Auswirkungen der
 79
 
-176
-
 Soweit nichts anderes bestimmt ist, bedeutet der Ausdruck «Schädigung» im Sinne dieses
 Übereinkommens, dass ein inländischer Wirtschaftszweig bedeutend geschädigt wird oder
 geschädigt zu werden droht oder dass die Errichtung eines inländischen Wirtschaftzweigs
 erheblich verzögert wird, und ist gemäss den Bestimmungen dieses Artikels auszulegen.
 
-Abk. zur Errichtung der WTO
+177
 
 0.632.20
+
+Zolltarife
 
 gedumpten Einfuhren auf die Preise prüfen die untersuchenden Behörden, ob im
 Vergleich zum Preis einer gleichartigen Ware des Einfuhrmitglieds eine erhebliche
@@ -8735,11 +8747,11 @@ der nichtgedumpten Einfuhren, Nachfragerückgang oder Änderung der Verbrauchsge
 Hersteller und Wettbewerb zwischen diesen Herstellern, Entwicklungen in der
 Technologie und Ausfuhrleistung und Produktivität des inländischen Wirtschaftszweiges.
 
-177
+178
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 3.6 Die Auswirkungen der gedumpten Einfuhren werden an der inländischen Produktion der gleichartigen Ware gemessen, sofern die verfügbaren Informationen eine
 Abgrenzung dieser Produktion anhand von Kriterien wie Produktionsverfahren,
@@ -8782,15 +8794,15 @@ Wirtschaftszweig» alle inländischen Hersteller der gleichartigen Waren oder di
 
 80
 
-178
-
 Dies ist beispielsweise – jedoch nicht ausschliesslich – der Fall, wenn überzeugende
 Gründe zu der Annahme bestehen, dass die Einfuhren der Ware zu Dumpingpreisen in
 naher Zukunft erheblich zunehmen werden.
 
-Abk. zur Errichtung der WTO
+179
 
 0.632.20
+
+Zolltarife
 
 i)
 
@@ -8826,6 +8838,8 @@ Integrationsgebiet als inländischer Wirtschaftszweig im Sinne von Absatz 1.
 
 82
 
+180
+
 Im Sinne dieses Absatzes gilt ein Hersteller nur dann als mit einem Exporteur oder Importeur geschäftlich verbunden, wenn a) einer von ihnen direkt oder indirekt den anderen
 kontrolliert oder b) beide von ihnen direkt oder indirekt von einem Dritten kontrolliert
 werden oder c) sie gemeinsam, direkt oder indirekt, einen Drittenkontrollieren, sofern
@@ -8835,12 +8849,11 @@ oder geschäftlich in der Lage ist, auf den anderen Zwang auszuüben oder ihm We
 zu erteilen.
 Für die Zwecke dieses Übereinkommens bedeutet «erheben» die endgültige oder abschliessende Festsetzung oder Erhebung eines Zolls oder einer Abgabe.
 
-179
+Abk. zur Errichtung der WTO
 
-0.632.20
 Art. 5
 
-Zolltarife
+0.632.20
 
 Einleitung des Verfahrens und anschliessende Untersuchung
 
@@ -8882,11 +8895,11 @@ beigefügten Beweise, um festzustellen, ob genügend Beweise vorliegen, um die
 Einleitung einer Untersuchung zu rechtfertigen.
 5.4 Eine Untersuchung nach Absatz 1 wird nur dann eingeleitet, wenn die Behörden
 geprüft haben, in welchem Masse der Antrag von den inländischen Herstellern der
-180
-
-Abk. zur Errichtung der WTO
+181
 
 0.632.20
+
+Zolltarife
 
 gleichartigen Ware unterstützt oder abgelehnt wird83, und daraufhin festgestellt
 haben, dass der Antrag vom oder im Namen des inländischen Wirtschaftszweiges
@@ -8923,17 +8936,17 @@ die einzeln weniger als 3 Prozent der Einfuhren der gleichartigen Ware in das Ei
 
 84
 
+182
+
 Im Falle fragmentierter Wirtschaftszweige mit einer ungewöhnlich hohen Zahl von
 Herstellern können die Behörden das Ausmass der Unterstützung und der Ablehnung
 durch normale statistische Stichprobenverfahren ermitteln.
 Den Mitgliedern ist bekannt, dass im Gebiet bestimmter Mitglieder Beschäftigte von inländischen Herstellern der gleichartigen Ware oder Vertreter dieser Beschäftigten einen
 Antrag auf Einleitung einer Untersuchung nach Absatz 1 stellen oder unterstützen können.
 
-181
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 fuhrmitgliedland entfallen, zusammen mehr als 7 Prozent der Einfuhren der gleichartigen Ware in das Einfuhrmitgliedland erreichen.
 5.9 Ein Antidumpingverfahren steht der Zollabfertigung nicht entgegen.
@@ -8969,8 +8982,6 @@ Recht, weitere Informationen mündlich vorzubringen.
 
 86
 
-182
-
 Als allgemeine Regel gilt, dass die Frist für die Exporteure am Tag des Eingangs des Fragebogens beginnt; zu diesem Zweck wird davon ausgegangen, dass der Fragebogen eine
 Woche nach dem Tag eingeht, an dem er an den Empfänger abgesandt wurde oder dem
 zuständigen diplomatischen Vertreter des Ausfuhrmitglieds oder – im Falle eines gesonderten Zollgebietes, das Mitglied der WTO ist – einem offiziellen Vertreter des Ausfuhrgebietes übermittelt wurde.
@@ -8978,9 +8989,11 @@ Es wird davon ausgegangen, dass der volle Wortlaut des schriftlichen Antrags led
 den Behörden des Ausfuhrmitglieds oder dem zuständigen Wirtschaftsverband übermittelt
 werden soll, wenn besonders viele Exporteure betroffen sind.
 
-Abk. zur Errichtung der WTO
+183
 
 0.632.20
+
+Zolltarife
 
 6.3 Mündliche Informationen nach Absatz 2 werden von den Behörden nur insoweit
 berücksichtigt, wie sie in schriftlicher Form nachgereicht und den anderen interessierten Parteien gemäss Absatz 1 Unterabsatz 2 zur Verfügung gestellt werden.
@@ -9020,15 +9033,15 @@ erforderlichen Wahrung der Vertraulichkeit stellen die Behörden die Ergebnisse
 87
 88
 
+184
+
 Den Mitgliedern ist bekannt, dass im Gebiet bestimmter Mitglieder die Preisgabe aufgrund einer eng gefassten Schutzanordnung verlangt werden kann.
 Die Mitglieder sind sich darüber einig, dass Ersuchen um vertrauliche Behandlung nicht
 willkürlich abgelehnt werden sollen.
 
-183
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 solcher Untersuchungen den betroffenen Unternehmen zur Verfügung oder teilen sie
 ihnen gemäss Absatz 9 mit und können sie den Antragstellern zur Verfügung stellen.
@@ -9067,11 +9080,11 @@ iii) einen Hersteller der gleichartigen Ware im Gebiet des Einfuhrmitglieds oder
 einen Wirtschafts- oder Fachverband, dessen Mitglieder mehrheitlich gleichartige Waren im Gebiet des Einfuhrmitglieds herstellen.
 Diese Liste hindert die Mitglieder nicht daran, andere als die vorgenannten inländischen oder ausländischen Parteien ebenfalls als interessierte Parteien anzusehen.
 
-184
-
-Abk. zur Errichtung der WTO
+185
 
 0.632.20
+
+Zolltarife
 
 6.12 Die Behörden geben gewerblichen Abnehmern der Ware, die Gegenstand der
 Untersuchung ist, und in den Fällen, in denen die Ware üblicherweise im Einzelhandel verkauft wird, repräsentativen Verbraucherverbänden Gelegenheit, Informationen vorzulegen, die für die Untersuchung des Dumpings, der Schädigung und des
@@ -9108,12 +9121,13 @@ Handels bestreiten – sechs Monate nicht überschreiten. Wenn die Behörden wä
 einer Untersuchung prüfen, ob ein Zoll, der niedriger ist als die Dumpingspanne,
 ausreicht, um die Schädigung zu beseitigen, kann dieser Zeitraum sechs beziehungsweise neun Monate betragen.
 7.5 Bei der Anwendung vorläufiger Massnahmen werden die einschlägigen Bestimmungen von Artikel 9 befolgt.
-185
+186
 
-0.632.20
+Abk. zur Errichtung der WTO
+
 Art. 8
 
-Zolltarife
+0.632.20
 
 Preisverpflichtungen
 
@@ -9149,15 +9163,15 @@ Verpflichtung sie angenommen haben, verlangen, dass er regelmässig Informatione
 über die Erfüllung dieser Verpflichtung vorlegt und die Überprüfung sachdienlicher
 89
 
-186
-
 Das Wort «kann» ist nicht so auszulegen, dass eine Fortsetzung des Verfahrens bei
 gleichzeitiger Erfüllung von Preisverpflichtungen gestattet ist, ausser in Fällen nach
 Absatz 4.
 
-Abk. zur Errichtung der WTO
+187
 
 0.632.20
+
+Zolltarife
 
 Daten zulässt. Bei der Verletzung einer Verpflichtung können die Behörden des
 Einfuhrmitglieds gemäss diesem Übereinkommen umgehend Massnahmen treffen,
@@ -9196,14 +9210,14 @@ Sorge getragen, dass der die Dumpingspanne übersteigende Zollbetrag auf Antrag
 unverzüglich erstattet wird. Über die Rückerstattung des die tatsächliche Dumpingspanne übersteigenden Zollbetrags wird normalerweise innerhalb von 12 Monaten
 90
 
+188
+
 Es wird davon ausgegangen, dass die Einhaltung der in diesem Unterabsatz und in Unterabsatz 2 genannten Fristen nicht möglich sein kann, wenn die fragliche Ware Gegenstand
 einer gerichtlichen Überprüfung ist.
 
-187
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 entschieden, spätestens aber 18 Monate nach dem Tag, an dem ein Importeur der
 Ware, die dem Antidumpingzoll unterliegt, einen auf ausreichende Beweise gestützten Erstattungsantrag gestellt hat. Die Rückerstattung soll normalerweise innerhalb
@@ -9245,13 +9259,12 @@ erhoben. Die Behörden können jedoch die endgültige Zollfestsetzung aussetzen
 und/oder Sicherheitsleistungen verlangen, um zu gewährleisten, dass Antidumpingzölle rückwirkend bis zum Tage der Einleitung der Überprüfung erhoben werden
 können, falls im Rahmen dieser Überprüfung festgestellt werden sollte, dass bei
 diesen Herstellern oder Exporteuren Dumping vorliegt.
-188
-
-Abk. zur Errichtung der WTO
-
-Art. 10
+189
 
 0.632.20
+Art. 10
+
+Zolltarife
 
 Rückwirkung
 
@@ -9294,11 +9307,11 @@ eingeführten Ware) wahrscheinlich ist, dass die Abhilfewirkung des anzuwendende
 
 10.7 Die Behörden können nach Einleitung einer Untersuchung die erforderlichen
 Massnahmen – zum Beispiel Aussetzung der endgültigen Zollfestsetzung – treffen,
-189
+190
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 um gemäss Absatz 6 Antidumpingzölle rückwirkend erheben zu können, sobald sie
 ausreichende Beweise dafür haben, dass die in diesem Absatz genannten Voraussetzungen erfüllt sind.
@@ -9337,17 +9350,16 @@ die gemäss Artikel 8 angenommen werden.
 91
 92
 
-190
-
 Eine endgültige Feststellung der Zollschuld für Antidumpingzölle gemäss Artikel 9 Absatz 3 ist für sich genommen keine Überprüfung im Sinne dieses Artikels.
 Wird der Betrag des Antidumpingzolls rückwirkend festgesetzt und ergibt das letzte Feststellungsverfahren gemäss Artikel 9 Absatz 3 Unterabsatz 1, dass kein Zoll zu erheben ist,
 so veranlasst diese Tatsache an sich die Behörden nicht, den endgültigen Zoll aufzuheben.
 
-Abk. zur Errichtung der WTO
-
-Art. 12
+191
 
 0.632.20
+Art. 12
+
+Zolltarife
 
 Öffentliche Bekanntmachung und Erläuterung der Feststellungen
 
@@ -9387,9 +9399,6 @@ Parteien übermittelt.
 Massnahmen oder in einem gesonderten Bericht werden die vorläufigen Dumpingund Schädigungsfeststellungen sowie die massgeblichen Sach- und Rechtsfragen für
 die Annahme oder die Zurückweisung von Argumenten genügend ausführlich dargelegt. Vorbehaltlich der erforderlichen Wahrung der Vertraulichkeit enthalten
 solche Bekanntmachungen oder Berichte insbesondere folgende Informationen:
-
-93
-
 i)
 
 die Namen der betroffenen Lieferanten oder, wenn dies nicht möglich ist, der
@@ -9399,15 +9408,17 @@ ii)
 
 eine für zollamtliche Zwecke ausreichende Warenbeschreibung;
 
+93
+
+192
+
 Legen die Behörden Informationen und Erläuterungen gemäss diesem Artikel in einem
 gesonderten Bericht vor, so stellen sie sicher, dass dieser Bericht der Öffentlichkeit frei
 zugänglich ist.
 
-191
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 iii) die ermittelten Dumpingspannen und eine umfassende Erläuterung der
 Gründe für die Wahl der Methode zur Ermittlung und zum Vergleich von
@@ -9450,11 +9461,11 @@ Drittlandes wird von den Behörden des Drittlandes gestellt, welches die Massnah
 die Einfuhren gedumpt sind, sowie auf ausführliche Angaben darüber, dass das
 angebliche Dumping eine Schädigung des betreffenden inländischen Wirtschaftszweiges im Drittland verursacht. Die Regierung des Drittlandes gewährt den Behör-
 
-192
-
-Abk. zur Errichtung der WTO
+193
 
 0.632.20
+
+Zolltarife
 
 den des Einfuhrlandes jede Unterstützung bei der Beschaffung aller weiteren Informationen, die die Behörden für notwendig halten.
 14.3 Bei der Prüfung eines solchen Antrags berücksichtigen die Behörden des
@@ -9487,11 +9498,11 @@ Informationen einholen. Bevor jedoch der Ausschuss oder eine Untergruppe Informa
 Mitglieds und des Unternehmens erhalten, das befragt werden soll.
 16.4 Die Mitglieder berichten dem Ausschuss unverzüglich über alle von ihnen
 getroffenen vorläufigen oder endgültigen Antidumpingmassnahmen. Diese Berichte
-können von den anderen Mitgliedern im Sekretariat eingesehen werden. Die Mit193
+können von den anderen Mitgliedern im Sekretariat eingesehen werden. Die Mit194
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 glieder unterbreiten ferner Halbjahresberichte über die während der vorausgegangenen 6 Monate getroffenen Antidumpingmassnahmen. Die Halbjahresberichte werden
 nach einem vereinbarten einheitlichen Muster vorgelegt.
@@ -9535,13 +9546,13 @@ der den Behörden des Einfuhrmitglieds gemäss den einschlägigen inländischen 
 
 94
 
-194
-
 Anhang 2
 
-Abk. zur Errichtung der WTO
+195
 
 0.632.20
+
+Zolltarife
 
 i)
 
@@ -9585,13 +9596,13 @@ denen die geltenden inländischen Rechtsvorschriften eines Mitglieds zu diesem
 Zeitpunkt bereits eine ähnliche Klausel umfassen wie in diesem Absatz vorgesehen.
 95
 
+196
+
 Dies schliesst jedoch bei Bedarf Massnahmen aufgrund anderer einschlägiger Bestimmungen des GATT 1994 nicht aus.
 
-195
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 18.4 Jedes Mitglied unternimmt alle erforderlichen Schritte allgemeiner oder besonderer Art, um sicherzustellen, dass seine Gesetze, sonstigen Vorschriften und Verwaltungsverfahren spätestens zu dem Zeitpunkt, zu dem das WTO-Abkommen für
 dieses Mitglied in Kraft tritt, mit den Bestimmungen dieses Übereinkommens,
@@ -9603,15 +9614,16 @@ sowie über alle Änderungen bei ihrer Anwendung.
 Überprüfungszeitraums.
 18.7 Die Anhänge sind Bestandteil dieses Übereinkommens.
 
-196
-
-Abk. zur Errichtung der WTO
+197
 
 0.632.20
-Anhang I
 
+Zolltarife
+
+Anhang I
 Verfahren für Untersuchungen an Ort und Stelle
 gemäss Artikel 6 Absatz 7
+
 1. Bei der Einleitung einer Untersuchung sollen die Behörden des Ausfuhrmitglieds
 und die bekanntermassen betroffenen Unternehmen von der Absicht in Kenntnis
 gesetzt werden, Untersuchungen an Ort und Stelle durchzuführen.
@@ -9638,15 +9650,15 @@ unterrichten; dies soll jedoch nicht ausschliessen, dass an Ort und Stelle in An
 erfolgreiche Untersuchung an Ort und Stelle notwendig sind, sollen soweit wie
 möglich vor dem Besuch beantwortet werden.
 
-197
+198
+
+Abk. zur Errichtung der WTO
 
 0.632.20
 
-Zolltarife
-
 Anhang II
-
 Beste verfügbare Informationen im Sinne von Artikel 6 Absatz 8
+
 1. Nach Einleitung der Untersuchung sollen die untersuchenden Behörden die
 interessierten Parteien umgehend in allen Einzelheiten über die erbetenen Informationen unterrichten und angeben, wie die interessierten Parteien diese Informationen
 in ihrer Antwort gliedern sollen. Die Behörden sollen ferner sicherstellen, dass den
@@ -9677,13 +9689,14 @@ Antwort nicht auf dem gewünschten Datenträger oder in dem gewünschten Datenfo
 erfüllt sind, so soll nicht die Auffassung vertreten werden, dass diese Unterlassung
 die Untersuchung erheblich behindert.
 4. Sollten die Behörden die auf einem bestimmten Datenträger übermittelten Informationen (z. B. Magnetband) nicht verarbeiten können, so sollen diese Informationen schriftlich oder in jeder anderen für die Behörden annehmbaren Form übermittelt werden.
-5. Sollten sich die übermittelten Informationen nicht in jeder Hinsicht als vollkommen erweisen, so soll dies die Behörden nicht berechtigen, diese Informationen
-198
 
-Abk. zur Errichtung der WTO
+199
 
 0.632.20
 
+Zolltarife
+
+5. Sollten sich die übermittelten Informationen nicht in jeder Hinsicht als vollkommen erweisen, so soll dies die Behörden nicht berechtigen, diese Informationen
 unberücksichtigt zu lassen, sofern die interessierte Partei nach besten Kräften gehandelt hat.
 6. Sollten Nachweise oder Informationen nicht akzeptiert werden, so soll die Partei,
 die sie vorgelegt hat, über die Gründe informiert werden und die Möglichkeit erhalten, innerhalb einer angemessenen Frist weitere Erläuterungen zu geben; dabei sind
@@ -9697,12 +9710,11 @@ während der Untersuchung vorlegen. Wenn eine interessierte Partei nicht mitarbe
 und somit den Behörden massgebliche Informationen vorenthält, kann dies selbstverständlich zu einem Ergebnis führen, das für diese Partei weniger günstig ist, als
 wenn sie mitgearbeitet hätte.
 
-199
+200
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
-
 Anhang 1A.9
 
 Übereinkommen
@@ -9739,11 +9751,11 @@ Anwendung der beiden Verfahren zu wählen.
 4. Artikel 7 bestimmt, wie der Zollwert ermittelt wird, wenn er nicht nach den
 vorhergehenden Artikeln ermittelt werden kann.
 
-200
-
-Abk. zur Errichtung der WTO
+201
 
 0.632.20
+
+Zolltarife
 
 Die Mitglieder,
 im Hinblick auf die Multilateralen Handelsverhandlungen;
@@ -9786,11 +9798,11 @@ das Kaufgeschäft oder der Preis weder an Bedingungen noch an Leistungen
 gebunden ist, deren Wert im Hinblick auf die zu bewertenden Waren nicht
 bestimmt werden kann;
 
-201
+202
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 c)
 
@@ -9843,12 +9855,11 @@ b)
 
 Bei der Anwendung dieses Artikels wird zur Ermittlung des Zollwerts der
 Transaktionswert gleicher Waren aus einem Kaufgeschäft auf der gleichen
-
-202
-
-Abk. zur Errichtung der WTO
+203
 
 0.632.20
+
+Zolltarife
 
 Handelsstufe und über im wesentlichen gleiche Mengen wie die zu bewertenden Waren herangezogen. Kann ein solches Kaufgeschäft nicht festgestellt werden, so ist der Transaktionswert gleicher Waren heranzuziehen,
 die auf einer anderen Handelsstufe und/oder in anderen Mengen verkauft
@@ -9886,11 +9897,11 @@ und den betreffenden gleichartigen Waren, die sich aus Unterschieden in der Entf
 3. Wird bei der Anwendung dieses Artikels mehr als ein Transaktionswert gleichartiger Waren festgestellt, so ist der niedrigste dieser Werte zur Ermittlung des
 Zollwerts der eingeführten Waren heranzuziehen.
 
-203
+204
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 Art. 4
 Kann der Zollwert der eingeführten Waren nicht nach den Artikeln 1, 2 und 3 ermittelt werden, so ist der Zollwert nach Artikel 5 oder, wenn der Zollwert nicht nach
@@ -9928,11 +9939,11 @@ mit den Personen, von denen sie solche Waren kaufen, nicht verbunden sind, wobei
 der durch eine solche Be- oder Verarbeitung bewirkten Wertsteigerung und den in
 Absatz 1 Buchstabe a vorgesehenen Abzügen Rechnung zu tragen ist.
 
-204
-
-Abk. zur Errichtung der WTO
+205
 
 0.632.20
+
+Zolltarife
 
 Art. 6
 1. Der nach diesem Art. ermittelte Zollwert eingeführter Waren beruht auf einem
@@ -9999,11 +10010,11 @@ willkürliche oder fiktive Werte.
 
 3. Dem Importeur werden auf Antrag der nach diesem Artikel ermittelte Zollwert
 und die dabei angewendete Methode schriftlich mitgeteilt.
-205
+206
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 Art. 8
 1. Bei der Ermittlung des Zollwerts nach Artikel 1 werden zu dem für die eingeführten Waren tatsächlich gezahlten oder zu zahlenden Preis hinzugerechnet:
@@ -10062,11 +10073,11 @@ Versicherungskosten.
 diesem Artikel nur auf der Grundlage objektiver und quantifizierbarer Angaben
 vorgenommen werden.
 
-206
-
-Abk. zur Errichtung der WTO
+207
 
 0.632.20
+
+Zolltarife
 
 4. Zuschläge zu dem tatsächlich gezahlten oder zu zahlenden Preis dürfen bei der
 Ermittlung des Zollwertes nur vorgenommen werden, wenn dies in diesem Artikel
@@ -10096,11 +10107,11 @@ Art. 13
 Wird es im Verlauf der Ermittlung des Zollwerts der eingeführten Waren notwendig,
 die endgültige Festsetzung des Zollwerts aufzuschieben, so darf der Importeur über
 seine Waren verfügen, sofern er auf Verlangen durch Bürgschaft, Hinterlegung oder
-207
+208
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 auf andere geeignete Art eine ausreichende Sicherheit leistet, die den endgültigen
 Zollbetrag abdeckt, dem die Waren gegebenenfalls unterliegen. Die Rechtsvorschriften eines jeden Mitglieds müssen entsprechende Bestimmungen vorsehen.
@@ -10155,11 +10166,11 @@ werden von einer anderen Person hergestellte Waren nur in Betracht gezogen, wenn
 oder Art» Waren, die zu einer Gruppe oder Palette von Waren gehören, welche von
 einem bestimmten Wirtschaftszweig hergestellt werden; dieser Ausdruck schliesst
 auch gleiche oder gleichartige Waren ein.
-208
-
-Abk. zur Errichtung der WTO
+209
 
 0.632.20
+
+Zolltarife
 
 4. Im Sinne dieses Übereinkommens gelten Personen nur dann als verbunden, wenn
 a)
@@ -10220,11 +10231,11 @@ Der Ausschuss wählt seinen Vorsitzenden und tritt in der Regel einmal im Jahr o
 nach Massgabe dieses Übereinkommens zusammen, damit die Mitglieder einander
 in Fragen konsultieren können, die die Anwendung des Systems der Zollwertermittlung durch ein Mitglied betreffen, soweit diese Anwendung das Funktionieren dieses
 Übereinkommens oder die Verwirklichung seiner Ziele berührt; der Ausschuss tritt
-ferner zusammen, um alle anderen Aufgaben zu erfüllen, die ihm von den Mitglie209
+ferner zusammen, um alle anderen Aufgaben zu erfüllen, die ihm von den Mitglie210
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 dern zugewiesen werden. Das Sekretariat der WTO handelt als Sekretariat des
 Ausschusses.
@@ -10262,13 +10273,13 @@ Körperschaft oder Behörde eine nicht vertrauliche Zusammenfassung dieser Ausku
 
 96
 
-210
-
 Anhang 2
 
-Abk. zur Errichtung der WTO
+211
 
 0.632.20
+
+Zolltarife
 
 Teil III
 Besondere und differenzierte Behandlung
@@ -10307,14 +10318,15 @@ und Verordnungen in bezug auf dieses Übereinkommen sowie über alle Änderungen
 in ihrer Durchführung.
 97
 
+212
+
 SR 0.632.231.3
 
-211
+Abk. zur Errichtung der WTO
 
-0.632.20
 Art. 23
 
-Zolltarife
+0.632.20
 
 Überprüfung
 
@@ -10329,14 +10341,15 @@ WTO wahrgenommen, ausgenommen bezüglich jener Verantwortlichkeiten, die
 dem Technischen Ausschuss im besonderen übertragen sind, der vom Sekretariat des
 RZZ betreut wird.
 
-212
-
-Abk. zur Errichtung der WTO
+213
 
 0.632.20
-Anhang I
 
+Zolltarife
+
+Anhang I
 Erläuterungen
+
 Allgemeine Anmerkung
 Reihenfolge der Anwendung der Methoden der Zollwertermittlung
 1. Die Artikel 1–7 bestimmen, wie der Zollwert eingeführter Waren nach diesem
@@ -10356,6 +10369,7 @@ unmöglich, so ist der Zollwert nach Artikel 5 festzulegen, wenn dieser anwendba
 ist.
 4. Kann der Zollwert nicht nach den Artikeln 1–6 ermittelt werden, so ist er nach
 Artikel 7 zu ermitteln.
+
 Anwendung allgemein anerkannter Buchführungsgrundsätze
 1. Der Begriff «Allgemein anerkannte Buchführungsgrundsätze» bezieht sich auf
 Grundsätze, welche die einhellige oder in Fachkreisen anerkannte Meinung innerhalb eines Landes zu einem bestimmten Zeitpunkt darüber wiedergeben, welche
@@ -10368,17 +10382,18 @@ handeln.
 einzelnen Mitglieder Informationen, die den allgemein anerkannten Buchführungsgrundsätzen in dem betreffenden Land entsprechen und sich für den betreffenden
 Artikel eignen. So stützt sich beispielsweise die Ermittlung des normalen Gewinns
 und der Gemeinkosten nach Artikel 5 auf Informationen, die mit den allgemein
-anerkannten Buchführungsgrundsätzen des Einfuhrlandes übereinstimmen. Andererseits stützt sich die Ermittlung des normalen Gewinns und der Gemeinkosten nach
-Artikel 6 auf Informationen, die mit den allgemein anerkannten Buchführungsgrundsätzen des Herstellungslandes übereinstimmen. Ein weiteres Beispiel: Der Wert
-213
+anerkannten Buchführungsgrundsätzen des Einfuhrlandes übereinstimmen. Anderer214
+
+Abk. zur Errichtung der WTO
 
 0.632.20
 
-Zolltarife
-
+seits stützt sich die Ermittlung des normalen Gewinns und der Gemeinkosten nach
+Artikel 6 auf Informationen, die mit den allgemein anerkannten Buchführungsgrundsätzen des Herstellungslandes übereinstimmen. Ein weiteres Beispiel: Der Wert
 eines der in Artikel 8 Absatz 1 Buchstabe b Ziffer ii genannten, im Einfuhrland
 hergestellten Gegenstände wird anhand von Informationen ermittelt, die mit den
 allgemein anerkannten Buchführungsgrundsätzen dieses Landes übereinstimmen.
+
 Anmerkungen zu Artikel 1
 Tatsächlich gezahlter oder zu zahlender Preis
 1. Der tatsächlich gezahlte oder zu zahlende Preis ist die vollständige Zahlung, die
@@ -10411,22 +10426,24 @@ Zölle und Abgaben des Einfuhrlandes.
 eingeführten Waren. Somit gehören Dividenden oder andere Zahlungen des Käufers
 an den Verkäufer, die sich nicht auf die eingeführten Waren beziehen, nicht zum
 Zollwert.
+
 Zu Absatz 1 Buchstabe a Ziffer iii
 Zu den Beschränkungen, die einen tatsächlich gezahlten oder zu zahlenden Preis
 nicht unannehmbar machen, gehören solche, die sich nicht wesentlich auf den Wert
 der Waren auswirken. Ein Beispiel für derartige Beschränkungen ist, dass ein Verkäufer von einem Autohändler verlangt, die Autos nicht vor einem festgelegten
 Zeitpunkt, an dem ein neues Modelljahr beginnt, zu verkaufen oder auszustellen.
+
+215
+
+0.632.20
+
+Zolltarife
+
 Zu Absatz 1 Buchstabe b
 1. Ist das Kaufgeschäft oder der Preis an Bedingungen oder Leistungen gebunden,
 deren Wert im Hinblick auf die zu bewertenden Waren nicht bestimmt werden kann,
 so kann der Transaktionswert für Zollzwecke nicht anerkannt werden. Beispiele
 hierfür sind:
-214
-
-Abk. zur Errichtung der WTO
-
-0.632.20
-
 a)
 
 Der Verkäufer legt den Preis für die eingeführten Waren unter der Bedingung fest, dass der Käufer auch andere Waren in bestimmten Mengen kauft.
@@ -10450,6 +10467,7 @@ des Transaktionswerts nach Artikel 1 zur Folge. Ebenso ist dann, wenn der Käufe
 auf eigene Rechnung, obgleich nach Absprache mit dem Verkäufer, für den Absatz
 der eingeführten Waren selbst tätig wird, der Wert dieser Tätigkeiten nicht Teil des
 Zollwerts; ausserdem dürfen solche Tätigkeiten nicht zur Ablehnung des Transaktionswerts führen.
+
 Zu Absatz 2
 1. Absatz 2 Buchstaben a und b sehen unterschiedliche Mittel für die Feststellung
 vor, ob der Transaktionswert anerkannt werden kann.
@@ -10466,17 +10484,17 @@ kann bereits anhand einer solchen Untersuchung oder Information zu dem Ergebnis
 gekommen sein, dass die Verbundenheit den Preis nicht beeinflusst hat.
 3. Kann die Zollverwaltung den Transaktionswert nicht ohne weitere Nachforschung anerkennen, so gibt sie dem Importeur Gelegenheit zur Beschaffung von
 weitergehenden Informationen, die für die Prüfung der Begleitumstände des Kaufgeschäfts durch sie erforderlich sein können. In diesem Zusammenhang muss die
+216
+
+Abk. zur Errichtung der WTO
+
+0.632.20
+
 Zollverwaltung bereit sein, die massgebenden Umstände des Kaufgeschäfts zu
 untersuchen, einschliesslich der Art und Weise, nach der Käufer und Verkäufer ihre
 Handelsbeziehungen gestalten und in der der betreffende Preis zustande gekommen
 ist, um festzustellen, ob die Verbundenheit den Preis beeinflusst hat. Kann aufgezeigt werden, dass Käufer und Verkäufer, obwohl nach Artikel 15 miteinander
-verbunden, voneinander kaufen oder einander verkaufen, als wenn sie nicht mitei215
-
-0.632.20
-
-Zolltarife
-
-nander verbunden wären, so würde dies beweisen, dass der Preis durch diese Verbundenheit nicht beeinflusst wurde. Ein Beispiel hierfür: Ist der Preis im Einklang
+verbunden, voneinander kaufen oder einander verkaufen, als wenn sie nicht miteinander verbunden wären, so würde dies beweisen, dass der Preis durch diese Verbundenheit nicht beeinflusst wurde. Ein Beispiel hierfür: Ist der Preis im Einklang
 mit der üblichen Preispraxis des betreffenden Wirtschaftszweigs oder so festgelegt
 worden, wie der Verkäufer die Preise für Verkäufe an Käufer festsetzt, die nicht mit
 dem Verkäufer verbunden sind, so beweist dies, dass der Preis durch die Verbundenheit nicht beeinflusst wurde. Ein weiteres Beispiel: Wird aufgezeigt, dass der
@@ -10491,6 +10509,7 @@ Buchstabe b vorgesehenen Vergleichswerte gefunden wurde, so liegt kein Grund
 dafür vor, vom Importeur den Nachweis zu verlangen, dass der Vergleich auch hier
 zum Erfolg führt. In Absatz 2 Buchstabe b bedeutet der Begriff «nicht verbundene
 Käufer» Käufer, die in keinem konkreten Anwendungsfall mit dem Verkäufer verbunden sind.
+
 Zu Absatz 2 Buchstabe b
 Bei der Feststellung, ob ein Wert einem anderen Wert «sehr nahe kommt», müssen
 mehrere Faktoren in Betracht gezogen werden. Dazu gehören die Art der eingeführten Waren, die Art des Wirtschaftszweigs, die Saison, in der die Waren eingeführt
@@ -10500,9 +10519,18 @@ jedem Fall einen einheitlichen Massstab, etwa in Form eines bestimmten Prozentsa
 bestimmte Warenart betrifft, nicht anerkannt werden, während ein grosser Unterschied im Fall einer anderen Art von Waren bei der Feststellung anerkannt werden
 kann, ob der Transaktionswert dem in Artikel 1 Absatz 2 Buchstabe b angeführten
 «Vergleichswert» sehr nahe kommt.
+
 Anmerkungen zu Artikel 2
 1. Bei der Anwendung von Artikel 2 zieht die Zollverwaltung nach Möglichkeit ein
-Kaufgeschäft über gleiche Waren auf der gleichen Handelsstufe und über im wesentlichen gleiche Mengen wie die zu bewertenden Waren heran. Ist ein solches Kaufgeschäft nicht ausfindig zu machen, so kann ein Kaufgeschäft über gleiche Waren
+Kaufgeschäft über gleiche Waren auf der gleichen Handelsstufe und über im wesentlichen gleiche Mengen wie die zu bewertenden Waren heran. Ist ein solches Kauf-
+
+217
+
+0.632.20
+
+Zolltarife
+
+geschäft nicht ausfindig zu machen, so kann ein Kaufgeschäft über gleiche Waren
 herangezogen werden, das eine der nachstehenden drei Bedingungen erfüllt:
 a)
 
@@ -10513,13 +10541,7 @@ b)
 
 ein Kaufgeschäft auf einer anderen Handelsstufe, jedoch über im wesentlichen die gleichen Mengen;
 
-216
-
-Abk. zur Errichtung der WTO
-
 c)
-
-0.632.20
 
 ein Kaufgeschäft auf einer anderen Handelsstufe und über verschiedene
 Mengen.
@@ -10558,10 +10580,18 @@ zehn Einheiten tatsächlich stattgefunden haben muss, sofern sich die Preisliste
 anhand von Kaufgeschäften über andere Mengen als zuverlässig erwiesen hat. Fehlt
 jedoch ein solcher objektiver Massstab, so ist die Ermittlung des Zollwerts nach
 Artikel 2 nicht angebracht.
+
 Anmerkungen zu Artikel 3
 1. Bei der Anwendung von Artikel 3 zieht die Zollverwaltung nach Möglichkeit ein
 Kaufgeschäft über gleichartige Waren auf der gleichen Handelsstufe und über im
 wesentlichen gleiche Mengen wie die zu bewertenden Waren heran.
+
+218
+
+Abk. zur Errichtung der WTO
+
+0.632.20
+
 Ist ein solches Kaufgeschäft nicht ausfindig zu machen, so kann ein Kaufgeschäft
 über gleichartige Waren herangezogen werden, das eine der nachstehenden drei
 Bedingungen erfüllt:
@@ -10574,12 +10604,7 @@ b)
 
 ein Kaufgeschäft auf einer anderen Handelsstufe, jedoch über im wesentlichen die gleichen Mengen; oder
 
-217
-
-0.632.20
 c)
-
-Zolltarife
 
 ein Kaufgeschäft auf einer anderen Handelsstufe und über verschiedene
 Mengen.
@@ -10618,21 +10643,22 @@ zehn Einheiten tatsächlich stattgefunden haben muss, sofern sich die Preisliste
 anhand von Kaufgeschäften über andere Mengen als zuverlässig erwiesen hat. Fehlt
 jedoch ein solcher objektiver Massstab, so ist die Ermittlung des Zollwerts nach
 Artikel 3 nicht angebracht.
+
 Anmerkungen zu Artikel 5
 1. Der Begriff «Preis je Einheit, zu dem ... Waren in der grössten Menge insgesamt»
 verkauft werden, bedeutet den Preis, zu dem die grösste Anzahl von Einheiten bei
 Verkäufen an Personen verkauft wird, die mit den Personen nicht verbunden sind,
+
+219
+
+0.632.20
+
+Zolltarife
+
 von denen sie diese Waren auf der ersten Handelsstufe nach der Einfuhr, auf der
 diese Verkäufe stattfinden, kaufen.
 2. Hierfür ein Beispiel: Waren werden nach einer Preisliste verkauft, die günstigere
 Preise je Einheit für Käufe in grösseren Mengen vorsieht.
-
-218
-
-0.632.20
-
-Abk. zur Errichtung der WTO
-
 Verkaufsmenge
 
 Preis je Einheit
@@ -10678,6 +10704,8 @@ a)
 
 b)
 
+220
+
 Verkäufe
 Verkaufsmenge
 
@@ -10715,16 +10743,14 @@ Preis je Einheit
 100
 105
 
-Bei diesem Beispiel beträgt die grösste Anzahl von zu einem bestimmten Preis
-verkauften Einheiten 65; der Preis je Einheit für die jeweils grösste Menge insgesamt ist daher 90.
-5. Ein Verkauf im Einfuhrland im Sinne von Absatz 1 an eine Person, die unmittelbar oder mittelbar, unentgeltlich oder zu ermässigten Preisen eine der in Artikel 8
-Absatz 1 Buchstabe b aufgeführten Gegenstände oder Leistungen für die Verwen219
+Abk. zur Errichtung der WTO
 
 0.632.20
 
-Zolltarife
-
-dung im Zusammenhang mit der Herstellung und dem Verkauf der eingeführten
+Bei diesem Beispiel beträgt die grösste Anzahl von zu einem bestimmten Preis
+verkauften Einheiten 65; der Preis je Einheit für die jeweils grösste Menge insgesamt ist daher 90.
+5. Ein Verkauf im Einfuhrland im Sinne von Absatz 1 an eine Person, die unmittelbar oder mittelbar, unentgeltlich oder zu ermässigten Preisen eine der in Artikel 8
+Absatz 1 Buchstabe b aufgeführten Gegenstände oder Leistungen für die Verwendung im Zusammenhang mit der Herstellung und dem Verkauf der eingeführten
 Waren zur Ausfuhr liefert oder erbringt, wird bei der Feststellung des Preises je
 Einheit nach Artikel 5 nicht in Betracht gezogen.
 6. Zu beachten ist, dass der in Artikel 5 Absatz 1 angeführte Begriff «Gewinn und
@@ -10750,6 +10776,13 @@ gleichartiger Waren in für die Ermittlung des Preises je Einheit ausreichenden 
 die Wertsteigerung durch weitere Be- oder Verarbeitung müssen sich auf objektive
 und quantifizierbare Daten stützen, die sich auf die Kosten einer solchen Arbeit
 beziehen. Anerkannte industrielle Verarbeitungsmethoden, Industrienormen, Rezepturen, Konstruktionsverfahren und andere industrielle Verfahren bilden die Grundlage der Berechnungen.
+
+221
+
+0.632.20
+
+Zolltarife
+
 12. Die Bewertungsmethode nach Artikel 5 Absatz 2 sollte normalerweise nicht
 angewendet werden, wenn die eingeführten Waren aufgrund der weiteren Be- oder
 Verarbeitung ihre Identität verlieren. Es können jedoch Fälle auftreten, in denen die
@@ -10757,13 +10790,8 @@ Wertsteigerung durch die Be- oder Verarbeitung trotz Verlustes der Identität de
 eingeführten Waren ohne erhebliche Schwierigkeiten genau ermittelt werden kann.
 Andererseits gibt es auch Fälle, in denen die eingeführten Waren zwar ihre Identität
 behalten, jedoch einen so unbedeutenden Bestandteil der im Einfuhrland verkauften
-Waren darstellen, dass die Anwendung dieser Bewertungsmethode nicht gerechtfer220
+Waren darstellen, dass die Anwendung dieser Bewertungsmethode nicht gerechtfertigt ist. Demgemäss muss jeder derartige Sachverhalt von Fall zu Fall geprüft werden.
 
-Abk. zur Errichtung der WTO
-
-0.632.20
-
-tigt ist. Demgemäss muss jeder derartige Sachverhalt von Fall zu Fall geprüft werden.
 Anmerkungen zu Artikel 6
 1. Der Zollwert wird nach diesem Übereinkommen grundsätzlich anhand von im
 Einfuhrland leicht verfügbaren Informationen ermittelt. Zur Ermittlung eines errechneten Wertes kann es jedoch notwendig sein, die Angaben über die Herstellungskosten der zu bewertenden Waren und andere Angaben, die ausserhalb des Einfuhrlandes beschafft werden müssen, zu überprüfen. Ausserdem untersteht der Hersteller
@@ -10789,6 +10817,13 @@ Buchstabe b ist aufgrund der vom oder für den Hersteller gelieferten Angaben fe
 stehen, die sich normalerweise beim Verkauf von Waren derselben Gattung oder Art
 wie die zu bewertenden Waren ergeben, die von den Herstellern im Ausfuhrland zur
 Ausfuhr in das Einfuhrland hergestellt werden.
+
+222
+
+Abk. zur Errichtung der WTO
+
+0.632.20
+
 5. In diesem Zusammenhang ist darauf hinzuweisen, dass der «Betrag für Gewinn
 und Gemeinkosten» als Ganzes anzusehen ist. Wenn daher in einem bestimmten Fall
 die Gewinnmarge des Herstellers niedrig ist und seine Gemeinkosten hoch liegen,
@@ -10797,12 +10832,6 @@ Einklang stehen, was sich gewöhnlich bei Verkäufen von Waren derselben Gattung
 oder Art ergibt. Das kann beispielsweise vorkommen, wenn ein Erzeugnis im Einfuhrland neu auf den Markt gebracht wird und der Hersteller es deshalb in Kauf
 nimmt, zunächst keinen oder nur einen geringen Gewinn zu erzielen, um seine mit
 der Einführung des Erzeugnisses zusammenhängenden hohen Gemeinkosten zu
-221
-
-0.632.20
-
-Zolltarife
-
 decken. Kann der Hersteller einen niedrigen Gewinn beim Verkauf der eingeführten
 Waren aufgrund besonderer handelsbedingter Umstände nachweisen, so wird der
 tatsächliche Gewinn des Herstellers berücksichtigt, sofern er triftige kaufmännische
@@ -10830,25 +10859,27 @@ ermitteln. Bei der Ermittlung der üblichen Gewinne und Gemeinkosten nach Artike
 möglichst eng umschriebenen Warengruppe oder einer solchen Warenpalette wie die
 zu bewertenden Waren gehören und für welche die notwendigen Informationen
 beschafft werden können. «Waren derselben Gattung oder Art» im Sinne von Artikel 6 müssen aus demselben Land stammen wie die zu bewertenden Waren.
+
 Anmerkungen zu Artikel 7
 1. Die nach Artikel 7 ermittelten Zollwerte sollen möglichst auf schon früher ermittelten Zollwerten beruhen.
+
+223
+
+0.632.20
+
+Zolltarife
+
 2. Als Bewertungsmethoden nach Artikel 7 sollen die in den Artikeln 1–6 festgelegten Methoden herangezogen werden, doch steht eine angemessene Flexibilität bei
 der Anwendung solcher Methoden im Einklang mit den Zielsetzungen und Bestimmungen von Artikel 7.
 3. Einige Beispiele für eine angemessene Flexibilität:
 a)
 
-222
-
 Gleiche Waren – das Erfordernis, dass die gleichen Waren im selben oder
 annähernd im selben Zeitpunkt wie die zu bewertenden Waren ausgeführt
 wurden, kann weit ausgelegt werden; in einem anderen Land als dem Ausfuhrland der zu bewertenden Waren hergestellte gleiche Waren können
-
-Abk. zur Errichtung der WTO
-
-0.632.20
-
 Grundlage für die Zollwertermittlung sein; bereits nach den Artikeln 5 und 6
 ermittelte Zollwerte gleicher Waren können herangezogen werden.
+
 b)
 
 Gleichartige Waren – das Erfordernis, dass die gleichartigen Waren im selben oder annähernd im selben Zeitpunkt wie die zu bewertenden Waren ausgeführt wurden, kann weit ausgelegt werden; in einem anderen Land als dem
@@ -10866,6 +10897,7 @@ Anmerkungen zu Artikel 8
 Zu Absatz 1 Buchstabe a Ziffer i
 Unter dem Begriff «Einkaufsprovisionen» sind Beträge zu verstehen, die ein Importeur jemandem dafür zahlt, dass er ihn im Ausland beim Kauf der zu bewertenden
 Waren vertritt.
+
 Zu Absatz 1 Buchstabe b Ziffer ii
 1. Bei der Aufteilung des Wertes der in Artikel 8 Absatz 1 Buchstabe b Ziffer ii
 aufgeführten Gegenstände auf die eingeführten Waren ist zweierlei zu berücksichtigen – der Wert des Gegenstands selbst und die Art und Weise, wie dieser Wert auf
@@ -10878,6 +10910,13 @@ verbundenen Person hergestellt, so sind als sein Wert die Herstellungskosten anz
 er ihn erworben oder hergestellt hat, so wird der ursprünglich für den Erwerb oder
 die Herstellung aufgewendete Betrag wegen der Verwendung nach unten berichtigt,
 um den Wert des Gegenstands zu erhalten.
+
+224
+
+Abk. zur Errichtung der WTO
+
+0.632.20
+
 3. Ist für den Gegenstand ein Wert ermittelt worden, so ist dieser Wert auf die
 eingeführten Waren aufzuteilen. Hierfür gibt es verschiedene Möglichkeiten. Der
 Wert kann beispielsweise der ersten Sendung zugeteilt werden, wenn der Importeur
@@ -10887,19 +10926,13 @@ Sendung hergestellten Einheiten aufgeteilt wird. Er kann ferner beantragen, dass
 Wert auf die vorgesehene Gesamtproduktion aufgeteilt wird, wenn Verträge oder
 feste Firmenaufträge für diese Produktion vorliegen. Die Aufteilungsart hängt von
 den vom Importeur beigebrachten Unterlagen ab.
-
-223
-
-0.632.20
-
-Zolltarife
-
 4. Zur Veranschaulichung der obigen Ausführungen: Ein Importeur stellt einem
 Hersteller eine Gussform zur Verfügung, die bei der Herstellung der eingeführten
 Waren benutzt werden soll, und vereinbart vertraglich mit dem Hersteller, 10 000
 Einheiten zu kaufen. Beim Eingang der ersten Sendung von 1000 Einheiten hat der
 Hersteller schon 4000 Einheiten hergestellt. Der Importeur kann bei der Zollverwaltung beantragen, den Wert der Gussform auf 1000, 4000 oder 10 000 Einheiten
 aufzuteilen.
+
 Zu Absatz 1 Buchstabe b Ziffer iv
 1. Zuschläge für die in Artikel 8 Absatz 1 Buchstabe b Ziffer iv aufgeführten Gegenstände und Leistungen müssen auf objektive und quantifizierbare Daten gestützt
 werden. Um den Verwaltungsaufwand bei der Ermittlung der zuzuschlagenden
@@ -10922,15 +10955,15 @@ werden.
 Gesamtkosten des Modellbüros auf die gesamte Herstellung vorgenommen werden,
 für welche die Tätigkeit des Modellbüros von Nutzen ist; die aufgeteilten Kosten
 werden den Einfuhren auf die Einheit bezogen hinzugefügt.
+225
+
+0.632.20
+
+Zolltarife
+
 6. Eine Änderung der oben genannten Umstände erfordert selbstverständlich andere
 Überlegungen bei der Ermittlung der passenden Zuteilungsmethode.
 7. Werden die betreffenden Gegenstände oder Leistungen während eines bestimmten Zeitraums in mehreren Ländern hergestellt oder erarbeitet, so ist die Berichtigung auf die dadurch ausserhalb des Einfuhrlandes tatsächlich eingetretene Wertsteigerung zu beschränken.
-
-224
-
-Abk. zur Errichtung der WTO
-
-0.632.20
 
 Zu Absatz 1 Buchstabe c
 1. Die in Artikel 8 Absatz 1 Buchstabe c) aufgeführten Lizenzgebühren können
@@ -10940,6 +10973,7 @@ Zahlungen für das Recht zur Vervielfältigung der eingeführten Waren im Einfuh
 zu zahlenden Preis nicht hinzugerechnet werden, wenn diese Zahlungen nicht eine
 Bedingung für den Verkauf der eingeführten Waren zur Ausfuhr in das Einfuhrland
 darstellen.
+
 Zu Absatz 3
 Liegen keine objektiven und quantifizierbaren Angaben über die nach Artikel 8
 vorzunehmenden Zuschläge vor, so kann der Transaktionswert nicht nach Artikel 1
@@ -10951,38 +10985,43 @@ tun haben (wenn die eingeführten Waren mit inländischen Teilen gemischt werden
 und nicht mehr als die eingeführten Waren identifizierbar sind oder wenn die Lizenzgebühr von besonderen finanziellen Abmachungen zwischen Käufer und Verkäufer nicht unterschieden werden kann), so darf die Lizenzgebühr nicht hinzugerechnet werden. Bezieht sich die Lizenzgebühr jedoch ausschliesslich auf die
 eingeführten Waren und lässt sie sich leicht der Höhe nach bestimmen, so kann sie
 zu dem tatsächlich gezahlten oder zu zahlenden Preis hinzugerechnet werden.
+
 Anmerkung zu Artikel 9
 Der Begriff «Zeitpunkt der Einfuhr» im Sinne von Artikel 9 kann auch den Zeitpunkt der Zollanmeldung umfassen.
+
 Anmerkungen zu Artikel 11
 1. Artikel 11 sichert dem Importeur ein Beschwerderecht gegen eine Entscheidung
 der Zollverwaltung über den Zollwert der zu bewertenden Waren zu. Die Entscheidung kann zunächst auf einer höheren Ebene der Zollverwaltung angefochten werden, doch muss der Importeur das Recht haben, letzten Endes ein Gericht anzurufen.
-2. «Straffrei» bedeutet, dass der Importeur nicht mit einer Busse oder Bussandrohung belegt werden darf, nur weil er von seinem Beschwerderecht Gebrauch macht.
-Die Zahlung der normalen Gerichtskosten und Anwaltsgebühren wird nicht als
-Busse betrachtet.
-3. Artikel 11 hindert jedoch kein Mitglied daran, die volle Entrichtung der berechneten Zölle zu verlangen, auch wenn Beschwerde eingelegt wird.
-Anmerkungen zu Artikel 15
-Zu Absatz 4
-
-225
-
-0.632.20
-
-Zolltarife
-
-Der Begriff «Personen» im Sinne dieses Artikels schliesst juristische Personen ein.
-Zu Absatz 4 Buchstabe e
-Im Sinne dieses Übereinkommens wird angenommen, dass eine Person eine andere
-kontrolliert, wenn die eine rechtlich oder tatsächlich in der Lage ist, der anderen
-Beschränkungen aufzuerlegen oder Anweisungen zu erteilen.
 
 226
 
 Abk. zur Errichtung der WTO
 
 0.632.20
-Anhang II
 
+2. «Straffrei» bedeutet, dass der Importeur nicht mit einer Busse oder Bussandrohung belegt werden darf, nur weil er von seinem Beschwerderecht Gebrauch macht.
+Die Zahlung der normalen Gerichtskosten und Anwaltsgebühren wird nicht als
+Busse betrachtet.
+3. Artikel 11 hindert jedoch kein Mitglied daran, die volle Entrichtung der berechneten Zölle zu verlangen, auch wenn Beschwerde eingelegt wird.
+
+Anmerkungen zu Artikel 15
+Zu Absatz 4
+Der Begriff «Personen» im Sinne dieses Artikels schliesst juristische Personen ein.
+
+Zu Absatz 4 Buchstabe e
+Im Sinne dieses Übereinkommens wird angenommen, dass eine Person eine andere
+kontrolliert, wenn die eine rechtlich oder tatsächlich in der Lage ist, der anderen
+Beschränkungen aufzuerlegen oder Anweisungen zu erteilen.
+
+227
+
+0.632.20
+
+Zolltarife
+
+Anhang II
 Technischer Ausschuss für den Zollwert
+
 1. Nach Artikel 18 dieses Übereinkommens wird ein Technischer Ausschuss unter
 der Schirmherrschaft des RZZ eingesetzt, um auf technischer Ebene für die einheitliche Auslegung und Anwendung dieses Übereinkommens Sorge zu tragen.
 2. Die Aufgaben des Technischen Ausschusses umfassen:
@@ -11027,16 +11066,17 @@ eine Sondergruppe jeweils eine bestimmte Frist für die Vorlage eines Berichts d
 Technischen Ausschusses, und der Technische Ausschuss legt diesen Bericht innerhalb dieser Frist vor.
 4. Der Technische Ausschuss wird in seiner Tätigkeit vom Sekretariat des RZZ in
 geeigneter Weise unterstützt.
+
+228
+
+Abk. zur Errichtung der WTO
+
+0.632.20
+
 Vertretung
 5. Jedes Mitglied ist berechtigt, Vertreter in den Technischen Ausschuss zu entsenden. Jedes Mitglied kann einen Delegierten und einen oder mehrere Stellvertreter zu
 seinen Vertretern im Technischen Ausschuss ernennen. Ein auf diese Weise im
 Technischen Ausschuss vertretenes Mitglied wird nachstehend als «Mitglied des
-227
-
-0.632.20
-
-Zolltarife
-
 Technischen Ausschusses» bezeichnet. Die Vertreter von Mitgliedern des Technischen Ausschusses können sich von Beratern unterstützen lassen. Das Sekretariat
 der WTO kann an den Sitzungen als Beobachter ebenfalls teilnehmen.
 6. Mitglieder des RZZ, die nicht Mitglieder der WTO sind, können bei Sitzungen
@@ -11061,22 +11101,25 @@ sofern nichts anderes bestimmt wird.
 11. Der Generalsekretär unterrichtet alle Mitglieder des Technischen Ausschusses
 und die in den Absätzen 6 und 7 Genannten – ausser in dringenden Fällen – mindestens 30 Tage vorher über den Zeitpunkt des Beginns der einzelnen Sitzungsperioden
 des Technischen Ausschusses.
+
 Tagesordnung
 12. Für jede Sitzungsperiode stellt der Generalsekretär eine vorläufige Tagesordnung auf und gibt sie den Mitgliedern des Technischen Ausschusses sowie den in
 den Absätzen 6 und 7 genannten Teilnehmern – ausser in dringenden Fällen – mindestens 30 Tage vor der Sitzungsperiode bekannt. Diese Tagesordnung umfasst alle
 Punkte, deren Aufnahme vom Technischen Ausschuss auf der vorhergehenden
 Sitzung genehmigt wurde, alle vom Vorsitzenden von sich aus aufgenommenen
+
+229
+
+0.632.20
+
+Zolltarife
+
 Punkte, sowie alle Punkte, deren Aufnahme vom Generalsekretär, vom Ausschuss
 oder von einem Mitglied des Technischen Ausschusses beantragt wurde.
 13. Der Technische Ausschuss beschliesst seine Tagesordnung zu Beginn jeder
 Sitzungsperiode. Die Tagesordnung kann im Laufe der Sitzungsperiode vom Technischen Ausschuss jederzeit geändert werden.
+
 Zusammensetzung und Geschäftsordnung
-228
-
-Abk. zur Errichtung der WTO
-
-0.632.20
-
 14. Der Technische Ausschuss wählt unter den Vertretern seiner Mitglieder einen
 Vorsitzenden und einen oder mehrere stellvertretende Vorsitzende. Der Vorsitzende
 und die stellvertretenden Vorsitzenden üben ihr Amt ein Jahr lang aus. Der Vorsitzende und die stellvertretenden Vorsitzenden können wiedergewählt werden. Das
@@ -11097,6 +11140,7 @@ Verfahrensfrage stellen. In diesem Fall entscheidet der Vorsitzende sofort. Wird
 diese Entscheidung bestritten, so legt der Vorsitzende sie dem Technischen Ausschuss zur Beschlussfassung vor; sie bleibt bestehen, sofern sie nicht verworfen
 wird.
 19. Der Generalsekretär oder von ihm bestellte Bedienstete des Sekretariats erledigen die Sekretariatsarbeiten der Sitzungen des Technischen Ausschusses.
+
 Beschlussfähigkeit und Abstimmung
 20. Der Technische Ausschuss ist beschlussfähig, wenn eine einfache Mehrheit
 seiner Mitglieder vertreten ist.
@@ -11107,20 +11151,20 @@ der anwesenden Mitglieder gefasst. Unabhängig vom Ergebnis der Abstimmung
 Ausschuss und dem RZZ einen umfassenden Bericht über diese Frage vorzulegen, in
 dem die in den einschlägigen Diskussionen geäusserten unterschiedlichen Standpunkte dargelegt werden. Unbeschadet der Bestimmungen dieses Absatzes fasst der
 Technische Ausschuss in Angelegenheiten, die ihm von einer Sondergruppe vorgelegt werden, seine Beschlüsse einvernehmlich. Falls im Technischen Ausschuss über
+230
+
+Abk. zur Errichtung der WTO
+
+0.632.20
+
 die ihm von einer Sondergruppe vorgelegte Frage kein Einvernehmen erzielt wird,
 legt er einen Bericht unter Angabe der Einzelheiten des Falles und unter Darlegung
 der Standpunkte der Mitglieder vor.
+
 Sprachen und Aufzeichnungen
 22. Die Amtssprachen des Technischen Ausschusses sind Englisch, Französisch und
 Spanisch. Ausführungen oder Erklärungen in einer dieser drei Sprachen werden
 unmittelbar in die anderen Amtssprachen übersetzt, sofern nicht alle Mitglieder auf
-
-229
-
-0.632.20
-
-Zolltarife
-
 eine Übersetzung verzichten. Ausführungen oder Erklärungen in einer anderen
 Sprache sind mit der gleichen Massgabe ins Englische, Französische oder Spanische
 zu übersetzen, vorausgesetzt, dass das betreffende Mitglied eine englische, eine
@@ -11133,13 +11177,13 @@ werden, müssen in einer der Amtssprachen abgefasst sein.
 über die einzelnen Sitzungen. Der Vorsitzende oder ein von ihm Beauftragter erstattet bei jeder Sitzung des Ausschusses und bei jeder Sitzung des RZZ Bericht über
 die Arbeit des Technischen Ausschusses.
 
-230
-
-Abk. zur Errichtung der WTO
+231
 
 0.632.20
-Anhang III
 
+Zolltarife
+
+Anhang III
 1. Der für Entwicklungsland-Mitglieder vorgesehene Aufschub der Anwendung
 dieses Übereinkommens um fünf Jahre gemäss Artikel 20 Absatz 1 kann in der
 Praxis für einige dieser Mitglieder unzureichend sein. In solchen Fällen kann ein
@@ -11171,11 +11215,11 @@ durchgeführt, um geeignete Lösungen zu finden.
 Richtigkeit oder Genauigkeit von Angaben, Erklärungen oder Unterlagen zu überzeugen, die für die Zollwertermittlung abgegeben wurden. Der Artikel erkennt damit
 an, dass Untersuchungen durchgeführt werden können, mit denen beispielsweise
 nachgeprüft werden soll, ob die dem Zoll in Verbindung mit einer Zollwertermittlung angegebenen oder vorgelegten Wertfaktoren vollständig und richtig sind. Die
-Mitglieder haben vorbehaltlich ihrer innerstaatlichen Rechtsvorschriften und Verfah231
+Mitglieder haben vorbehaltlich ihrer innerstaatlichen Rechtsvorschriften und Verfah232
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 ren das Recht, die volle Mitwirkung der Importeure bei diesen Untersuchungen zu
 erwarten.
@@ -11184,11 +11228,12 @@ als Bedingung für den Kauf der eingeführten Waren vom Käufer an den Verkäufe
 oder vom Käufer an einen Dritten zur Erfüllung einer Verpflichtung des Verkäufers
 tatsächlich geleistet worden oder zu leisten sind.
 
-232
-
-Abk. zur Errichtung der WTO
+233
 
 0.632.20
+
+Zolltarife
+
 Anhang 1A.10
 
 Übereinkommen
@@ -11224,11 +11269,11 @@ Geltungsbereich – Begriffsbestimmungen
 durchgeführten Kontrolltätigkeiten, unabhängig davon, ob sie von der Regierung
 oder einer Regierungsstelle eines Mitglieds vertraglich vereinbart oder in Auftrag
 gegeben wurden.
-233
+234
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 2. Der Begriff «Benutzermitglied» bezeichnet ein Mitglied, dessen Regierung oder
 Regierungsstellen die Durchführung von Vorversandkontrollen vertraglich vereinbaren oder in Auftrag geben.
@@ -11265,14 +11310,14 @@ Normen
 
 98
 
-234
-
 Es gilt als vereinbart, dass diese Bestimmung die Mitglieder nicht verpflichtet, Regierungsstellen anderer Mitglieder die Durchführung von Vorversandkontrollen in ihrem
 Gebiet zu erlauben.
 
-Abk. zur Errichtung der WTO
+235
 
 0.632.20
+
+Zolltarife
 
 barten Normen durchgeführt werden und dass in Ermangelung solcher Normen die
 einschlägigen internationalen Normen99 angewandt werden.
@@ -11307,15 +11352,15 @@ die Massnahmen zur Verfügung, die sie treffen, um dem Absatz 9 Wirksamkeit zu
 verleihen. Aufgrund dieses Absatzes wird von keinem Mitglied verlangt, vertrauliche Informationen preiszugeben, deren Preisgabe die Wirksamkeit der Programme
 99
 
+236
+
 Eine internationale Norm ist eine von einer staatlichen Stelle oder einer nichtstaatlichen
 Stelle, deren Mitgliedschaft allen Mitgliedstaaten offensteht und die eine auf dem Gebiet
 der Normung anerkannte Tätigkeit ausübt, angenommene Norm.
 
-235
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 der Vorversandkontrolle gefährden oder die legitimen wirtschaftlichen Interessen
 bestimmter öffentlicher oder privater Unternehmen schädigen würde.
@@ -11367,14 +11412,12 @@ b)
 
 zwischen Vorversandkontrollstellen und jeder anderen Stelle, einschliesslich
 anderer der Vorversandkontrolle unterliegender Stellen, ausgenommen staatliche Stellen, die vertraglich Kontrollen vereinbaren oder in Auftrag geben;
-
-236
-
-Abk. zur Errichtung der WTO
-
-c)
+237
 
 0.632.20
+c)
+
+Zolltarife
 
 mit Abteilungen der Vorversandkontrollstellen, die mit anderen als denjenigen Tätigkeiten befasst sind, die für die Durchführung des Kontrollverfahrens erforderlich sind.
 
@@ -11409,19 +11452,22 @@ Preisprüfung
 
 100
 
+238
+
 Es gilt als vereinbart, dass «höhere Gewalt» für die Zwecke dieses Übereinkommens
 «unausweichlichen Zwang oder unausweichliche Gewalt infolge von unvorhersehbaren
 Ereignissen, die die Nichterfüllung des Vertrags entschuldigen», bedeutet.
 
-237
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 20. Die Benutzermitglieder stellen sicher, dass die Vorversandkontrollstellen
 zwecks Vermeidung von Überfakturierung oder Unterfakturierung und Betrug
 Preisprüfungen101 nach folgenden Leitlinien durchführen:
+
+101
+
 a)
 
 Die Vorversandkontrollstelle weist einen zwischen Exporteur und Importeur
@@ -11458,17 +11504,14 @@ d)
 Die Prüfung der Transportkosten betrifft nur den vereinbarten Preis für die
 Beförderungsart im Ausfuhrland, wie im Kaufvertrag angegeben.
 
-101
-
-238
-
 Die Verpflichtungen von Benutzermitgliedern in bezug auf Dienstleistungen der Vorversandkontrollstellen im Zusammenhang mit der Festsetzung des Zollwertes sind die Verpflichtungen, die sie nach dem GATT 1994 und den anderen in Anhang 1A des WTOAbkommens angeführten multilateralen Handelsübereinkünften eingangen sind.
 
-Abk. zur Errichtung der WTO
-
-e)
+239
 
 0.632.20
+e)
+
+Zolltarife
 
 Folgende Faktoren werden für Preisprüfungszwecke nicht herangezogen:
 i) der Verkaufspreis inländischer Waren im Einfuhrland;
@@ -11519,11 +11562,11 @@ im Rahmen der Vorversandkontrolle beziehenden Gesetze und Verordnungen auf
 eine Art und Weise, die anderen Regierungen und dem Handel die Möglichkeit gibt,
 davon Kenntnis zu nehmen.
 
-239
+240
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 Technische Hilfe
 3. Die Ausfuhrmitglieder leisten den Benutzermitgliedern auf deren Ersuchen zu
@@ -11560,8 +11603,6 @@ c)
 
 102
 
-240
-
 Will ein Exporteur oder eine Vorversandkontrollstelle eine Streitigkeit anhängig machen, so gelangt er oder sie an die unter Buchstabe a bezeichnete
 unabhängige Stelle und beantragt die Einsetzung einer Sondergruppe. Die
 unabhängige Stelle sorgt für die Einsetzung der Sondergruppe. Diese besteht
@@ -11573,9 +11614,11 @@ vorgenannten Liste ausgewählt, vorausgesetzt, dass es nicht mit ihm verbunden i
 
 Es gilt als vereinbart, dass die technische Hilfe auf bilateraler, plurilateraler oder multilateraler Grundlage gewährt werden kann.
 
-Abk. zur Errichtung der WTO
+241
 
 0.632.20
+
+Zolltarife
 
 hängigen Stelle aus der Gruppe iii ausgewählt. Gegen den unabhängigen
 Handelsexperten aus der Gruppe iii der vorgenannten Liste dürfen keine
@@ -11630,11 +11673,11 @@ Art. 6
 
 Am Ende des zweiten Jahres nach Inkrafttreten des WTO-Abkommens und danach
 alle drei Jahre überprüft die Ministerkonferenz die Bestimmungen, die Durchführung und das Funktionieren dieses Übereinkommens unter Berücksichtigung seiner
-241
+242
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 Ziele und der bei der Durchführung gewonnenen Erfahrungen. Aufgrund einer
 solchen Überprüfung kann die Ministerkonferenz die Bestimmungen des Übereinkommens ändern.
@@ -11662,14 +11705,15 @@ Schlussbestimmungen
 103
 104
 
-242
-
 Anhang 2
 Anhang 2
 
-Abk. zur Errichtung der WTO
+243
 
 0.632.20
+
+Zolltarife
+
 Anhang 1A.11
 
 Übereinkommen
@@ -11702,11 +11746,11 @@ Ursprungsregeln
 
 1. Für die Zwecke der Teile I–IV dieses Übereinkommens sind Ursprungsregeln die
 Rechts- und Verwaltungsvorschriften mit allgemeiner Geltung, die von einem Mitglied zur Bestimmung des Ursprungslandes von Waren angewendet werden, sofern
-diese Ursprungsregeln nicht vertragliche oder autonome Handelsregelungen betref243
+diese Ursprungsregeln nicht vertragliche oder autonome Handelsregelungen betref244
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 fen, die zur Gewährung von über die Anwendung von Artikel I Absatz 1 des GATT
 1994 hinausgehenden Zollpräferenzen führen.
@@ -11724,6 +11768,9 @@ Art. 2
 Disziplinen während der Übergangszeit
 
 Bis zur Erfüllung des Arbeitsprogramms für die Harmonisierung der Ursprungsregeln in Teil IV stellen die Mitglieder sicher, dass:
+
+105
+
 a)
 
 bei Erlass von Verwaltungsvorschriften mit allgemeiner Geltung die zu beachtenden Erfordernisse klar definiert werden. Insbesondere muss:
@@ -11743,16 +11790,14 @@ Ursprungsregeln nicht selbst eine beschränkende, verzerrende oder zerrüttende 
 von der Erfüllung einer nicht mit der Be- oder Verarbeitung zusammenhängenden Voraussetzung abhängig machen. Jedoch können nicht unmittelbar
 mit der Be- oder Verarbeitung zusammenhängende Kosten für die Zwecke
 
-105
-
-244
-
 Es besteht Einvernehmen darüber, dass diese Bestimmung die Begriffsbestimmungen für
 «inländischer Wirtschaftszweig» oder «gleichartige Waren eines inländischen Wirtschaftszweigs» oder ähnliche Begriffe, wo immer sie Verwendung finden, unberührt lässt.
 
-Abk. zur Errichtung der WTO
+245
 
 0.632.20
+
+Zolltarife
 
 der Anwendung eines Wertprozentsatzkriteriums gemäss Buchstabe a berücksichtigt werden;
 d)
@@ -11808,11 +11853,11 @@ hinaus, die die Mitglieder aufgrund des GATT 1994 eingegangen sind.
 gestellt werden, sind die Mitglieder lediglich verpflichtet, diese Feststellungen so bald wie
 möglich zu erteilen.
 
-245
+246
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 für die Ursprungsfeststellung zuständigen Behörde unabhängig sind und die
 Feststellung ändern oder aufheben können;
@@ -11864,13 +11909,11 @@ sie einer Ware verleihen würden, so bald wie möglich, spätestens jedoch
 150 Tage nach einem solchen Antrag erteilt wird, sofern alle erforderlichen
 Angaben vorgelegt worden sind. Anträge auf eine solche Feststellung werden vor dem Beginn der Handelsgeschäfte mit der betreffenden Ware angenommen und können zu einem späteren Zeitpunkt angenommen werden. Eine solche Feststellung bleibt drei Jahre lang gültig, sofern die Tatsachen und
 Umstände einschliesslich der Ursprungsregeln, aufgrund deren sie erteilt
-wurde, vergleichbar bleiben. Sofern die beteiligten Parteien im voraus unterrichtet werden, wird eine solche Feststellung ungültig, wenn in einer Über-
-
-246
-
-Abk. zur Errichtung der WTO
+wurde, vergleichbar bleiben. Sofern die beteiligten Parteien im voraus unterrichtet werden, wird eine solche Feststellung ungültig, wenn in einer Über247
 
 0.632.20
+
+Zolltarife
 
 prüfung gemäss Buchstabe h) eine der Feststellung zuwiderlaufende Entscheidung getroffen wird. Die Feststellungen werden vorbehaltlich des
 Buchstabens i öffentlich bekanntgemacht;
@@ -11915,11 +11958,11 @@ die Zusammenarbeit auf dem Gebiet des Zollwesens (RZZ) nach Massgabe von
 Anhang I eingesetzt. Der Technische Ausschuss führt die in Teil IV verlangten und
 in Anhang I vorgeschriebenen technischen Arbeiten durch. Der Technische Ausschuss ersucht den Ausschuss gegebenenfalls um Informationen und Beratung in
 Angelegenheiten, die sich auf dieses Übereinkommen beziehen. Der Technische
-247
+248
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 Ausschuss kann den Ausschuss auch um andere Arbeiten ersuchen, die er zur Verwirklichung der oben erwähnten Ziele dieses Übereinkommens für geeignet hält.
 Das RZZ-Sekretariat nimmt die Sekretariatsgeschäfte für den Technischen Ausschuss wahr.
@@ -11954,13 +11997,12 @@ Mechanismus ein, um Änderungen zu prüfen und vorzuschlagen, wobei er die in
 Artikel 9 aufgeführten Ziele und Grundsätze berücksichtigt. Dies kann Fälle einschliessen, in denen die Regeln besser handhabbar gemacht oder unter Berücksichtigung neuer Herstellungsverfahren aufgrund technologischer Änderungen auf den
 neuesten Stand gebracht werden müssen.
 
-248
-
-Abk. zur Errichtung der WTO
-
-Art. 7
+249
 
 0.632.20
+Art. 7
+
+Zolltarife
 
 Konsultation
 
@@ -11981,10 +12023,6 @@ Ziele und Grundsätze
 grössere Sicherheit bei der Abwicklung des Welthandels zu gewährleisten, nimmt
 die Ministerkonferenz im Einvernehmen mit dem RZZ das nachstehend aufgeführte
 Arbeitsprogramm unter Zugrundelegung folgender Grundsätze an:
-
-108
-109
-
 a)
 
 die Ursprungsregeln sollen gleichermassen für alle in Artikel 1 genannten
@@ -12017,15 +12055,19 @@ f)
 
 die Ursprungsregeln sollen kohärent sein;
 
+108
+109
+
+250
+
 Anhang 2
 Anhang 2
 
-249
+Abk. zur Errichtung der WTO
 
-0.632.20
 g)
 
-Zolltarife
+0.632.20
 
 die Ursprungsregeln sollen auf einem positiven Kriterium beruhen. Auf einem negativen Kriterium beruhende Ursprungsregeln sind zur Erläuterung
 eines positiven Kriteriums zulässig.
@@ -12068,11 +12110,11 @@ die Nomenklatur.
 seiner Arbeiten zumindest vierteljährlich dem Ausschuss vorlegen.
 Der Technische Ausschuss schliesst die vorgenannten Arbeiten innerhalb von einem Jahr und drei Monaten nach Eingang des Ersuchens des Ausschusses ab.
 
-250
-
-Abk. zur Errichtung der WTO
+251
 
 0.632.20
+
+Zolltarife
 
 (iii) Wesentliche Be- oder Verarbeitung – Zusätzliche Kriterien
 Bei Abschluss der Arbeiten nach Ziffer ii für Warensektoren oder einzelne
@@ -12115,15 +12157,15 @@ ursprungsbegründende Vorgang genau anzugeben.
 112 Gleichzeitig werden Vereinbarungen über die Beilegung von Streitigkeiten im
 Zusammenhang mit der zolltariflichen Einreihung in Betracht gezogen.
 
-251
+252
+
+Abk. zur Errichtung der WTO
 
 0.632.20
 
-Zolltarife
-
 Anhang I
-
 Technischer Ausschuss für Ursprungsregeln
+
 Aufgaben
 1. Die laufenden Aufgaben des Technischen Ausschusses umfassen:
 a)
@@ -12151,6 +12193,7 @@ die jährliche Prüfung der technischen Aspekte der Umsetzung und Durchführung 
 Ausschuss übertragen werden.
 3. Der Technische Ausschuss ist bestrebt, seine Arbeiten über spezifische Angelegenheiten, insbesondere die ihm von Mitgliedern oder dem Ausschuss übertragenen
 Arbeiten, in angemessen kurzer Zeit abzuschliessen.
+
 Vertretung
 4. Jedes Mitglied ist berechtigt, Vertreter in den Technischen Ausschuss zu entsenden. Jedes Mitglied kann einen Delegierten und einen oder mehrere Stellvertreter zu
 seinen Vertretern im Technischen Ausschuss ernennen. Ein auf diese Weise im
@@ -12161,22 +12204,6 @@ Beratern unterstützen lassen. Das WTO-Sekretariat kann an den Sitzungen als Beo
 Stellvertreter vertreten lassen. Diese Vertreter nehmen an den Sitzungen des Technischen Ausschusses als Beobachter teil.
 6. Mit Zustimmung des Vorsitzenden des Technischen Ausschusses kann der Generalsekretär des RZZ (in diesem Anhang «Generalsekretär» genannt) Vertreter von
 Regierungen, die weder Mitglieder der WTO noch Mitglieder des RZZ sind, sowie
-Vertreter internationaler Organisationen und Handelsvereinigungen einladen, an
-Sitzungen des Technischen Ausschusses als Beobachter teilzunehmen.
-
-252
-
-Abk. zur Errichtung der WTO
-
-0.632.20
-
-7. Die Ernennungen von Delegierten, Stellvertretern und Beratern für die Sitzungen
-des Technischen Ausschusses sind dem Generalsekretär mitzuteilen.
-Sitzungen
-8. Der Technische Ausschuss tritt nach Bedarf, mindestens jedoch einmal jährlich
-zusammen.
-Verfahren
-9. Der Technische Ausschuss wählt seinen Vorsitzenden und gibt sich eine Geschäftsordnung.
 
 253
 
@@ -12184,9 +12211,27 @@ Verfahren
 
 Zolltarife
 
-Anhang II
+Vertreter internationaler Organisationen und Handelsvereinigungen einladen, an
+Sitzungen des Technischen Ausschusses als Beobachter teilzunehmen.
+7. Die Ernennungen von Delegierten, Stellvertretern und Beratern für die Sitzungen
+des Technischen Ausschusses sind dem Generalsekretär mitzuteilen.
 
+Sitzungen
+8. Der Technische Ausschuss tritt nach Bedarf, mindestens jedoch einmal jährlich
+zusammen.
+
+Verfahren
+9. Der Technische Ausschuss wählt seinen Vorsitzenden und gibt sich eine Geschäftsordnung.
+
+254
+
+Abk. zur Errichtung der WTO
+
+0.632.20
+
+Anhang II
 Gemeinsame Erklärung über Präferenzursprungsregeln
+
 1. In Anerkennung dessen, dass einige Mitglieder Präferenzursprungsregeln anwenden, die sich von den nichtpräferentiellen Ursprungsregeln unterscheiden, kommen
 die Mitglieder wie folgt überein.
 2. Für die Zwecke dieser Gemeinsamen Erklärung sind Präferenzursprungsregeln
@@ -12227,33 +12272,18 @@ ihre Rechtsvorschriften sowie ihre Gerichts- und Verwaltungsentscheidungen mit a
 d)
 
 auf Antrag eines Exporteurs, eines Importeurs oder einer anderen Person, die
-ein begründetes Bedürfnis nachweist, eine Feststellung des Präferenzursprungs, den sie einer Ware verleihen würden, so bald wie möglich, spätestens jedoch 150 Tage113 nach einem solchen Antrag erteilt wird, sofern alle
-erforderlichen Angaben vorgelegt worden sind. Anträge auf eine solche
+ein begründetes Bedürfnis nachweist, eine Feststellung des Präferenzursprungs, den sie einer Ware verleihen würden, so bald wie möglich, spätes-
 
-113
-
-254
-
-Im Falle von Anträgen, die im ersten Jahr nach dem Inkrafttreten des WTO-Abkommens
-gestellt werden, sind die Mitglieder lediglich verpflichtet, diese Feststellungen so bald wie
-möglich zu erteilen.
-
-Abk. zur Errichtung der WTO
+255
 
 0.632.20
 
-Feststellung werden vor dem Beginn der Handelsgeschäfte mit der betreffenden Ware angenommen und können zu einem späteren Zeitpunkt angenommen werden. Eine solche Feststellung bleibt drei Jahre lang gültig, sofern
-die
-Tatsachen
-und
-Umstände
-einschliesslich
-der
-Präferenzursprungsregeln, aufgrund deren sie erteilt wurde, vergleichbar
-bleiben. Sofern die beteiligten Parteien im voraus unterrichtet werden, wird
-eine solche Feststellung ungültig, wenn in einer Prüfung gemäss Buchstabe f
-eine der Feststellung zuwiderlaufende Entscheidung getroffen wird. Die
-Feststellungen werden vorbehaltlich des Buchstabens g öffentlich bekanntgemacht;
+Zolltarife
+
+tens jedoch 150 Tage113 nach einem solchen Antrag erteilt wird, sofern alle
+erforderlichen Angaben vorgelegt worden sind. Anträge auf eine solche
+Feststellung werden vor dem Beginn der Handelsgeschäfte mit der betreffenden Ware angenommen und können zu einem späteren Zeitpunkt angenommen werden. Eine solche Feststellung bleibt drei Jahre lang gültig, sofern die Tatsachen und Umstände einschliesslich der Präferenzursprungsregeln, aufgrund deren sie erteilt wurde, vergleichbar bleiben. Sofern die
+beteiligten Parteien im voraus unterrichtet werden, wird eine solche Feststellung ungültig, wenn in einer Prüfung gemäss Buchstabe f eine der Feststellung zuwiderlaufende Entscheidung getroffen wird. Die Feststellungen werden vorbehaltlich des Buchstabens g öffentlich bekanntgemacht;
 e)
 
 bei der Einführung von Änderungen bestehender Präferenzursprungsregeln
@@ -12277,12 +12307,17 @@ im Zusammenhang mit Präferenzursprungsregeln, die am Tag des Inkrafttretens
 dieser Gemeinsamen Erklärung wirksam sind, unverzüglich dem Sekretariat mitzuteilen. Weiter kommen die Mitglieder überein, Änderungen bestehender Präferenzursprungsregeln oder neue Präferenzursprungsregeln so bald wie möglich dem Sekretariat mitzuteilen. Die Listen der beim Sekretariat eingegangenen und verfügbaren
 Informationen werden den Mitgliedern vom Sekretariat zugeleitet.
 
-255
+113
+
+256
+
+Im Falle von Anträgen, die im ersten Jahr nach dem Inkrafttreten des WTO-Abkommens
+gestellt werden, sind die Mitglieder lediglich verpflichtet, diese Feststellungen so bald wie
+möglich zu erteilen.
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
-
 Anhang 1A.12
 
 Übereinkommen
@@ -12315,13 +12350,12 @@ in dem Wunsch, ein Konsultationsverfahren zu schaffen und für die rasche, wirks
 zu sorgen,
 kommen wie folgt überein:
 
-256
-
-Abk. zur Errichtung der WTO
-
-Art. 1
+257
 
 0.632.20
+Art. 1
+
+Zolltarife
 
 Allgemeine Bestimmungen
 
@@ -12359,11 +12393,11 @@ Diese Verfahren umfassen «Lizenzverfahren» sowie andere ähnliche Verwaltungsv
 in Frage gestellt.
 116 Im Sinne dieses Übereinkommens umfasst der Ausdruck «Regierungen» auch die zuständigen Behörden der Europäischen Gemeinschaften.
 
-257
+258
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 6. Die Antragsverfahren und gegebenenfalls die Verlängerungsverfahren werden so
 einfach wie möglich gestaltet. Den Antragstellern wird eine angemessene Frist für
@@ -12407,11 +12441,11 @@ iii) hat, kann nach Notifikation an den Ausschuss die Anwendung dieser Buchstabe
 höchstens zwei Jahre nach dem Inkrafttreten des WTO-Abkommens für das betreffende
 Mitglied aufschieben.
 
-258
-
-Abk. zur Errichtung der WTO
+259
 
 0.632.20
+
+Zolltarife
 
 a)
 
@@ -12452,14 +12486,15 @@ soweit möglich, ein Hinweis darauf, unter welchen Umständen diese Anträge ber
 aufzunehmen.
 5. a)
 
+260
+
 Die Mitglieder erteilen auf Ersuchen eines Mitglieds, das am Handel mit
 einer Ware interessiert ist, alle einschlägigen Auskünfte über:
 i) die Verwaltung der Beschränkungen;
-259
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 ii)
 
@@ -12507,12 +12542,11 @@ g)
 Die Geltungsdauer der Lizenz muss angemessen sein und darf nicht so kurz
 sein, dass dadurch Einfuhren ausgeschlossen werden. Die Geltungsdauer der
 Einfuhrlizenzen darf Einfuhren aus entfernten Lieferquellen nicht ausschliessen, es sei denn, dass in besonderen Fällen Einfuhren zur Deckung eines unvorhergesehenen kurzfristigen Bedarfs notwendig sind.
-
-260
-
-Abk. zur Errichtung der WTO
+261
 
 0.632.20
+
+Zolltarife
 
 h)
 
@@ -12563,9 +12597,6 @@ vornehmen, notifizieren dies dem Ausschuss innerhalb von 60 Tagen nach der
 Veröffentlichung.
 2. Die Notifikationen über die Einführung von Einfuhrlizenzverfahren enthalten die
 folgenden Angaben:
-
-119
-
 a)
 
 das Verzeichnis der dem Lizenzverfahren unterworfenen Waren;
@@ -12574,13 +12605,15 @@ b)
 
 die Kontaktstelle für Auskünfte über die Berechtigung;
 
+119
+
+262
+
 Manchmal als «Kontingentsinhaber» bezeichnet.
 
-261
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 c)
 
@@ -12635,13 +12668,13 @@ Antworten auf die jährlichen Fragebogen über Einfuhrlizenzverfahren120 und and
 
 120
 
-262
-
 Ursprünglich als GATT 1947 Dokument L/3515 vom 23. März 1971 in Umlauf gesetzt.
 
-Abk. zur Errichtung der WTO
+263
 
 0.632.20
+
+Zolltarife
 
 re alle Änderungen oder Entwicklungen während des Überprüfungszeitraums hervorgehen, sowie weitere vom Ausschuss vereinbarte Auskünfte.
 3. Die Mitglieder verpflichten sich, den jährlichen Fragebogen über Einfuhrlizenzverfahren umgehend und vollständig auszufüllen.
@@ -12663,11 +12696,11 @@ b)
 
 Jedes Mitglied informiert den Ausschuss über alle Änderungen seiner Gesetze und Verordnungen, die sich auf dieses Abkommen beziehen, und über alle Änderungen in der Anwendung dieser Gesetze und Verordnungen.
 
-263
+264
 
 0.632.20
 
-Zolltarife
+Abk. zur Errichtung der WTO
 
 Anhang 1A.13
 
@@ -12710,8 +12743,6 @@ b)
 
 121
 
-264
-
 dadurch ein Vorteil gewährt wird.
 
 Gemäss den Bestimmungen von Artikel XVI des GATT 1994 (Anmerkung zu Artikel
@@ -12719,9 +12750,11 @@ XVI) und den Bestimmungen der Anhänge I–III dieses Übereinkommens gilt die B
 Steuern bis zu einem Betrag, der den tatsächlich erhobenen Betrag nicht übersteigt, nicht
 als Subvention.
 
-Abk. zur Errichtung der WTO
+265
 
 0.632.20
+
+Zolltarife
 
 1.2 Eine Subvention im Sinne von Absatz 1 fällt nur dann unter Teil II oder unter
 die Teile III oder V, wenn es sich nach Artikel 2 um eine spezifische Subvention
@@ -12771,11 +12804,11 @@ der Unternehmen.
 oder der Genehmigung von Subventionsanträgen und die Gründe für solche
 Entscheidungen berücksichtigt.
 
-265
+266
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 dass die Festsetzung oder Änderung allgemein geltender Steuersätze durch alle dazu
 befugten Regierungsebenen nicht als spezifische Subvention im Sinne dieses Übereinkommens angesehen wird.
@@ -12824,11 +12857,11 @@ nicht als Ausfuhrsubvention im Sinne von Artikel 1.
 125 Massnahmen, die nach Anhang I keine Ausfuhrsubventionen darstellen, sind weder durch
 diese noch durch eine andere Bestimmung dieses Übereinkommens verboten.
 
-266
-
-Abk. zur Errichtung der WTO
+267
 
 0.632.20
+
+Zolltarife
 
 4.4 Wird innerhalb von 30 Tagen126 nach dem Ersuchen um Konsultationen keine
 einvernehmliche Lösung erzielt, so kann jedes Mitglied, das Partei bei diesen Konsultationen ist, die Angelegenheit zwecks unverzüglicher Einsetzung einer Sondergruppe vor das Streitbeilegungsorgan (in diesem Übereinkommen «DSB» genannt)
@@ -12861,16 +12894,16 @@ nach dessen Verteilung an die Mitglieder128 durch Konsens, den Bericht des Einsp
 127
 128
 
+268
+
 Jede in diesem Artikel genannte Frist kann einvernehmlich verlängert werden.
 Nach Artikel 24 eingesetzt.
 Ist während dieses Zeitraums keine Sitzung des DSB geplant, so wird eigens hierfür eine
 Sitzung abgehalten.
 
-267
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 Berichts des Einspruchsgremiums beginnt, nicht befolgt, so ermächtigt das DSB das
 beschwerdeführende Mitglied, angemessene129 Gegenmassnahmen zu treffen, es sei
@@ -12919,8 +12952,6 @@ nach Artikel 13 des Übereinkommens über die Landwirtschaft135 beibehalten werd
 
 135
 
-268
-
 Dieser Ausdruck bedeutet nicht, dass aufgrund der Tatsache, dass die in diesen Bestimmungen behandelten Subventionen verboten sind, unangemessene Gegenmassnahmen zulässig sind.
 Anhang 2
 Dieser Ausdruck bedeutet nicht, dass aufgrund der Tatsache, dass die in diesen Bestimmungen behandelten Subventionen verboten sind, unangemessene Gegenmassnahmen zulässig sind.
@@ -12933,11 +12964,12 @@ diesem Übereinkommen in demselben Sinne verwendet wie in Artikel XVI Absatz 1 d
 GATT 1994 und umfasst auch eine drohende ernsthafte Schädigung.
 Anhang 1A.3
 
-Abk. zur Errichtung der WTO
-
-Art. 6
+269
 
 0.632.20
+Art. 6
+
+Zolltarife
 
 Ernsthafte Schädigung
 
@@ -13000,11 +13032,11 @@ bedeutet.
 139 Sofern keine anderen multilateral vereinbarten spezifischen Regeln auf den Handel mit
 dem betreffenden Grunderzeugnis oder der betreffenden Ware Anwendung finden.
 
-269
+270
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 6.4 Im Sinne von Absatz 3 Buchstabe b umfasst die Verdrängung oder Verhinderung von Ausfuhren alle Fälle, in denen vorbehaltlich der Bestimmungen von Absatz 7 nachgewiesen wurde, dass (über einen angemessenen repräsentativen Zeitraum, der ausreicht, um eine eindeutige Tendenz in der Marktentwicklung bei der
 betreffenden Ware nachzuweisen, und unter normalen Umständen mindestens ein
@@ -13026,6 +13058,9 @@ kann.
 6.7 Eine Verdrängung oder Verhinderung nach Absatz 3, die zu einer ernsthaften
 Schädigung führt, entsteht nicht, wenn während des betreffenden Zeitraums einer
 der folgenden Umstände vorliegt140:
+
+140
+
 a)
 
 Verbot oder Beschränkung der Ausfuhr der gleichartigen Ware aus dem beschwerdeführenden Mitgliedstaat oder der Einfuhr aus dem beschwerdeführenden Mitgliedstaat auf den betreffenden Drittlandmarkt;
@@ -13043,18 +13078,16 @@ Naturkatastrophen, Streiks, Transportunterbrechungen oder sonstige Fälle
 höherer Gewalt, welche die Produktion, die Qualität, die Mengen oder Preise
 einer für die Ausfuhr aus dem beschwerdeführenden Mitgliedstaat verfügbaren Ware erheblich beeinträchtigen.
 
-140
-
-270
-
 Die Tatsache, dass in diesem Absatz auf bestimmte Umstände Bezug genommen wird,
 verleiht ihnen an sich noch keinen rechtlichen Status im Sinne des GATT 1994 oder
 dieses Übereinkommens. Diese Umstände dürfen nicht vereinzelt oder sporadisch
 vorllegen oder aus anderen Gründen unbedeutend sein.
 
-Abk. zur Errichtung der WTO
+271
 
 0.632.20
+
+Zolltarife
 
 d)
 
@@ -13107,11 +13140,11 @@ ernsthaften Schädigung im Sinne von Artikel 6 Absatz 1 führt, so können die v
 Beweise für eine ernsthafte Schädigung auf den Beweis der Einhaltung bzw. der Nichteinhaltung der Bedingungen von Artikel 6 Absatz 1 beschränkt werden.
 144 Jede in diesem Artikel genannte Frist kann einvernehmlich verlängert werden.
 
-271
+272
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 Zusammensetzung der Sondergruppe und ihr Mandat werden innerhalb von
 15 Tagen nach dem Zeitpunkt ihrer Einsetzung festgelegt.
@@ -13152,11 +13185,11 @@ Sitzung abgehalten.
 Sitzung abgehalten.
 147 Anhang 2
 
-272
-
-Abk. zur Errichtung der WTO
+273
 
 0.632.20
+
+Zolltarife
 
 Teil IV:
 Nichtanfechtbare Subventionen
@@ -13177,9 +13210,9 @@ Subventionen, die im Sinne von Artikel 2 spezifisch sind, aber alle in Absatz 2 
 nicht anfechtbar:
 a)
 
-Beihilfen für Forschungstätigkeiten, die von Unternehmen oder Hochschulsowie Forschungseinrichtungen auf der Grundlage von Verträgen mit Unternehmen durchgeführt werden, sofern149 150 151:
-
 148
+
+Beihilfen für Forschungstätigkeiten, die von Unternehmen oder Hochschulsowie Forschungseinrichtungen auf der Grundlage von Verträgen mit Unternehmen durchgeführt werden, sofern149 150 151:
 
 Es wird anerkannt, dass staatliche Beihilfen für verschiedene Zwecke von den Mitgliedern allgemein zur Verfügung gestellt werden und dass die blosse Tatsache, dass diese
 Beihilfen nach diesem Artikel nicht als nichtanfechtbar in Betracht kommen, nicht an sich
@@ -13197,11 +13230,11 @@ anderer einschlägiger internationaler Institutionen.
 Forschungseinrichtungen selbständig betrieben wird. Der Begriff «Grundlagenforschung»
 bedeutet eine Erweiterung der allgemeinen wissenschaftlichen und technischen Kenntnisse, die nicht mit industriellen oder kommerziellen Zielen verbunden ist.
 
-273
+274
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 die Beihilfe152 nicht mehr als 75 Prozent der Kosten für industrielle Forschung153 oder 50 Prozent der Kosten für vorwettbewerbliche Entwicklung154 155 deckt;
 und sich diese Beihilfe ausschliesslich beschränkt auf:
@@ -13224,8 +13257,6 @@ b)
 155
 
 156
-
-274
 
 Beihilfen für benachteiligte Regionen innerhalb des Gebiets eines Mitglieds,
 die gemäss einem allgemeinen Rahmen für die regionale Entwicklung156
@@ -13253,9 +13284,11 @@ Subventionsprogramme Teil einer kohärenten und allgemein anwendbaren regionalen
 Entwicklungspolitik sind und dass Subventionen zur regionalen Entwicklung nicht geographisch abgelegenen Orten gewährt werden, die keinen oder praktisch keinen Einfluss
 auf die Entwicklung einer Region haben.
 
-Abk. zur Errichtung der WTO
+275
 
 0.632.20
+
+Zolltarife
 
 i)
 
@@ -13273,6 +13306,8 @@ gemessen über einen Zeitraum von drei Jahren; die Messung kann jedoch ein
 Mischwert sein und andere Faktoren einschliessen;
 c)
 
+157
+
 Beihilfen zur Förderung der Anpassung bestehender Einrichtungen158 an
 neue Umweltvorschriften, die durch Gesetz und/oder Verordnungen erlassen
 werden und grössere Auflagen und finanzielle Belastungen für die Unternehmen zur Folge haben, vorausgesetzt, dass die Beihilfe:
@@ -13285,8 +13320,6 @@ dazu steht und keine Einsparungen an Fabrikationskosten deckt, die erzielt werde
 v) allen Unternehmen zur Verfügung steht, die die neuen Ausrüstungen
 und/oder Herstellungsverfahren einsetzen können.
 
-157
-
 «Neutrale und objektive Kriterien» bedeuten Kriterien, die bestimmte Regionen nicht
 über das Mass hinaus begünstigen, das angemessen ist, um Ungleichheiten zwischen Regionen im Rahmen der regionalen Entwicklungspolitik zu beseitigen oder zu verringern.
 Zu diesem Zweck enthalten die regionalen Subventionsprogramme Obergrenzen für die
@@ -13298,11 +13331,11 @@ im Sinne von Artikel 2 zu vermeiden.
 158 Der Begriff «bestehende Einrichtungen» bedeutet Einrichtungen, die zu dem Zeitpunkt,
 zu dem neue Umweltvorschriften erlassen werden, mindestens zwei Jahre in Betrieb waren.
 
-275
+276
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 8.3 Ein Subventionsprogramm, für das die Bestimmungen von Absatz 2 geltend
 gemacht werden, wird vor seiner Durchführung dem Ausschuss gemäss Teil VII
@@ -13343,11 +13376,11 @@ Subvention gewährt oder beibehält.
 Es wird anerkannt, dass diese Notifikationsbestimmungen nicht dazu verpflichten, vertrauliche Informationen einschliesslich vertraulicher Geschäftsinformationen mitzuteilen.
 160 Anhang 2
 
-276
-
-Abk. zur Errichtung der WTO
+277
 
 0.632.20
+
+Zolltarife
 
 9.2 Nach dem Ersuchen um Konsultationen nach Absatz 1 wird das Mitglied, das
 das betreffende Subventionsprogramm gewährt oder beibehält, so bald wie möglich
@@ -13392,12 +13425,13 @@ Fabrikation, Herstellung oder Ausfuhr einer Ware gewährte Subvention unwirksam 
 machen.
 163 Anhang 1 A.3
 
-277
+278
 
-0.632.20
+Abk. zur Errichtung der WTO
+
 Art. 11
 
-Zolltarife
+0.632.20
 
 Einleitung des Verfahrens und anschliessende Untersuchung
 
@@ -13437,14 +13471,14 @@ Einleitung einer Untersuchung zu rechtfertigen.
 
 164
 
-278
-
 Der Begriff «eingeleitet» bezeichnet nachstehend die Verfahrensschritte, durch die ein
 Mitglied eine Untersuchung nach Artikel 11 formell beginnt.
 
-Abk. zur Errichtung der WTO
+279
 
 0.632.20
+
+Zolltarife
 
 der gleichartigen Ware unterstützt oder abgelehnt wird165, und daraufhin festgestellt
 haben, dass der Antrag vom inländischen Wirtschaftszweig oder in seinem Namen
@@ -13491,11 +13525,11 @@ inländischen Herstellern der gleichartigen Ware oder Vertreter dieser Beschäft
 Antrag auf Einleitung einer Untersuchung nach Absatz 1 stellen oder unterstützen
 können.
 
-279
+280
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 11.10 Ein Untersuchungsverfahren steht der Zollabfertigung nicht entgegen.
 11.11 Ausser unter besonderen Umständen werden Untersuchungen innerhalb eines
@@ -13536,11 +13570,11 @@ zuständigen diplomatischen Vertreter des Ausfuhrmitglieds oder – im Falle ein
 den Behörden des Ausfuhrmitglieds oder dem zuständigen Wirtschaftsverband übermittelt
 werden soll, wenn besonders viele Exporteure betroffen sind; die Behörden oder der Wirtschaftsverband sorgen für die Weiterleitung von Kopien an die betroffenen Exporteure.
 
-280
-
-Abk. zur Errichtung der WTO
+281
 
 0.632.20
+
+Zolltarife
 
 12.3 Die Behörden geben allen interessierten Mitgliedern und interessierten Parteien, soweit möglich, rechtzeitig Gelegenheit, alle von ihnen in einer Ausgleichszolluntersuchung verwendeten Unterlagen einzusehen, die für die Darlegung des Standpunktes der Parteien relevant und nicht im Sinne von Absatz 4 vertraulich sind, und
 Stellungnahmen anhand dieser Unterlagen vorzubereiten.
@@ -13579,11 +13613,11 @@ willkürlich abgelehnt werden sollen. Die Mitglieder sind sich ferner darüber e
 die untersuchende Behörde eine Aufhebung der Vertraulichkeit nur im Falle von für das
 Verfahren relevanten Informationen verlangen darf.
 
-281
+282
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 Vertraulichkeit stellen die Behörden die Ergebnisse solcher Untersuchungen den
 betroffenen Unternehmen zur Verfügung oder teilen sie ihnen gemäss Absatz 8 mit
@@ -13622,11 +13656,11 @@ Konsultationen
 13.1 Wird einem Antrag auf Einleitung einer Untersuchung nach Artikel 11 stattgegeben, so ist den Mitgliedern, deren Waren Gegenstand dieser Untersuchung sein
 können, so bald wie möglich, in jedem Fall aber vor der Einleitung einer Untersuchung, Gelegenheit zu Konsultationen zu geben, um die in Artikel 11 Absatz 2
 genannten Fragen zu klären und eine einvernehmliche Lösung zu erzielen.
-282
-
-Abk. zur Errichtung der WTO
+283
 
 0.632.20
+
+Zolltarife
 
 13.2 Ferner wird den Mitgliedern, deren Waren Gegenstand der Untersuchung sind,
 während der Untersuchung ausreichend Gelegenheit gegeben, die Konsultationen
@@ -13661,16 +13695,16 @@ das von der Regierung verbürgte Darlehen zu zahlen hat, und dem Betrag,
 den das Unternehmen für ein vergleichbares Darlehen ohne Bürgschaftsleistung der Regierung zu zahlen hätte, ein Unterschied besteht. In diesem Fall
 171
 
+284
+
 Gemäss diesem Absatz ist es besonders wichtig, dass keine vorläufige oder endgültige
 Feststellung positiver Art ergeht, ohne dass ausreichende Gelegenheit zu Konsultationen
 gegeben worden ist. Solche Konsultationen können die Grundlage für das Vorgehen nach
 Teil II, III oder X bilden.
 
-283
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 entspricht der Vorteil der Differenz zwischen den beiden Beträgen, wobei
 Gebührenunterschieden Rechnung getragen wird;
@@ -13711,11 +13745,11 @@ geschädigt zu werden droht oder dass die Errichtung eines inländischen Wirtsch
 d.h. ihr in jeder Hinsicht gleicht, oder in Ermangelung einer solchen Ware, eine andere
 Ware, die zwar der betreffenden Ware nicht in jeder Hinsicht gleicht, aber charakteristische Merkmale aufweist, die denen der betreffenden Ware sehr ähnlich sind.
 
-284
-
-Abk. zur Errichtung der WTO
+285
 
 0.632.20
+
+Zolltarife
 
 15.4 Die Prüfung der Auswirkungen der subventionierten Einfuhren auf den betroffenen inländischen Wirtschaftszweig umfasst eine Beurteilung aller relevanten
 Wirtschaftsfaktoren und -indizes, die die Lage dieses Wirtschaftszweiges beeinflussen, so zum Beispiel tatsächliche und potentielle Verringerung des Absatzes, der
@@ -13748,16 +13782,16 @@ die Behörden unter anderem folgende Faktoren berücksichtigen:
 
 174
 
+286
+
 Art der betreffenden Subvention und voraussichtliche Auswirkungen auf den
 Handel;
 
 Wie in den Absätzen 2 und 4 beschrieben.
 
-285
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 (ii) eine erhebliche Steigerungsrate bei den subventionierten Einfuhren auf dem
 Inlandsmarkt als Indiz für einen voraussichtlichen erheblichen Einfuhranstieg;
@@ -13792,8 +13826,6 @@ Wirtschaftszweig anzusehen, wenn a) die Hersteller auf einem solchen Markt ihre
 gesamte oder nahezu ihre gesamte Produktion der betreffenden Ware auf diesem
 175
 
-286
-
 Im Sinne dieses Absatzes gilt ein Hersteller nur dann als mit einem Exporteur oder einem
 Importeur geschäftlich verbunden, wenn a) einer von ihnen direkt oder indirekt den anderen kontrolliert oder b) beide von ihnen direkt oder indirekt von einem Dritten kontrolliert
 werden oder c) sie gemeinsam, direkt oder indirekt, einen Dritten kontrollieren, sofern
@@ -13802,9 +13834,11 @@ aufgrund dieser geschäftlichen Verbindung anders handelt als ein unabhängiger 
 oder geschäftlich in der Lage ist, auf den anderen Zwang auszuüben oder ihm Weisungen
 zu erteilen.
 
-Abk. zur Errichtung der WTO
+287
 
 0.632.20
+
+Zolltarife
 
 Markt verkaufen und b) die Nachfrage auf diesem Markt nicht in erheblichem Masse
 von Herstellern der betreffenden Ware gedeckt wird, die ihren Standort in einem
@@ -13848,11 +13882,11 @@ Bürgschaft – in Höhe der vorläufig berechneten Subvention sichergestellt wi
 17.3 Vorläufige Massnahmen werden frühestens 60 Tage nach Einleitung der Untersuchung angewendet.
 17.4 Vorläufige Massnahmen sind auf einen möglichst kurzen Zeitraum zu beschränken, der vier Monate nicht überschreiten darf.
 
-287
+288
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 17.5 Bei der Anwendung vorläufiger Massnahmen werden die einschlägigen Bestimmungen von Artikel 19 befolgt.
 Art. 18
@@ -13896,14 +13930,14 @@ entsprechend den Verpflichtungsbedingungen und den Bestimmungen dieses Übereink
 
 176
 
-288
-
 Das Wort «kann» ist nicht so auszulegen, dass eine Fortsetzung des Verfahrens bei
 gleichzeitiger Erfüllung von Verpflichtungen gestattet ist, ausser in Fällen nach Absatz 4.
 
-Abk. zur Errichtung der WTO
+289
 
 0.632.20
+
+Zolltarife
 
 18.5 Preisverpflichtungen können von den Behörden des Einfuhrmitglieds vorgeschlagen werden, aber kein Exporteur ist gezwungen, solche Verpflichtungen
 einzugehen. Die Tatsache, dass Regierungen oder Exporteure solche Verpflichtungen nicht anbieten oder einer entsprechenden Aufforderung nicht nachkommen, darf
@@ -13939,13 +13973,13 @@ Herkunft erhoben, sofern festgestellt wurde, dass sie subventioniert werden und 
 Schädigung verursachen; ausgenommen sind Einfuhren aus Quellen, die die betreffende Subvention aufgehoben oder gemäss diesem Übereinkommen Verpflichtungen
 angenommen haben. Ein Exporteur, dessen Ausfuhren einem Ausgleichszoll unter177
 
+290
+
 Im Sinne dieses Absatzes umfasst der Begriff «inländische interessierte Parteien» Verbraucher und gewerbliche Abnehmer der eingeführten Ware, die Gegenstand der Untersuchung ist.
 
-289
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 liegen, der aber aus anderen Gründen als der Verweigerung der Mitarbeit nicht in die
 Untersuchung einbezogen wurde, hat Anspruch auf eine unverzügliche Überprüfung,
@@ -13984,14 +14018,14 @@ innerhalb eines verhältnismässig kurzen Zeitraumes getätigte massive Einfuhre
 einer Ware verursacht wird, für die Subventionen in einer Weise gezahlt oder gewährt werden, die mit dem GATT 1994 und diesem Übereinkommen unvereinbar
 ist, und wird eine rückwirkende Erhebung von Ausgleichszöllen auf diesen Einfuh178
 
-290
-
 Im Sinne dieses Übereinkommens bedeutet «erheben» die endgültige oder abschliessende
 Festsetzung oder Erhebung eines Zolls oder einer Abgabe.
 
-Abk. zur Errichtung der WTO
+291
 
 0.632.20
+
+Zolltarife
 
 ren für notwendig erachtet, um die Wiederholung einer solchen Schädigung zu
 verhindern, so dürfen auf Einfuhren, die höchstens 90 Tage vor dem Zeitpunkt der
@@ -14032,14 +14066,14 @@ Art. 22
 einer Untersuchung gemäss Artikel 11 zu rechtfertigen, so werden die Mitglieder,
 deren Waren Gegenstand einer solchen Untersuchung sind, sowie andere den unter179
 
+292
+
 Wird der Betrag des Ausgleichszolls rückwirkend festgesetzt und ergibt das letzte Feststellungsverfahren, dass kein Zoll zu erheben ist, so sind die Behörden allein durch diese
 Tatsache nicht verpflichtet, den endgültigen Zoll aufzuheben.
 
-291
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 suchenden Behörden bekannte interessierte Parteien davon in Kenntnis gesetzt, und
 es ergeht eine öffentliche Bekanntmachung.
@@ -14080,15 +14114,15 @@ betroffenen Lieferländer;
 von Bedeutung gewesen sind;
 180
 
-292
-
 Legen die Behörden Informationen und Erläuterungen gemäss diesem Artikel in einem
 gesonderten Bericht vor, so stellen sie sicher, dass dieser Bericht der Öffentlichkeit frei
 zugänglich ist.
 
-Abk. zur Errichtung der WTO
+293
 
 0.632.20
+
+Zolltarife
 
 (v) die Hauptgründe, die zu der Feststellung geführt haben.
 22.5 In einer öffentlichen Bekanntmachung über den Abschluss oder die Aussetzung einer Untersuchung im Falle einer positiven Feststellung, die zu der Einführung eines endgültigen Zolls oder der Annahme einer Verpflichtung führt, oder in
@@ -14124,11 +14158,11 @@ aufgrund dieses Abkommens übertragen oder von den Mitgliedern zugewiesen
 werden, und bietet den Mitgliedern Gelegenheit, über alle das Funktionieren des
 Übereinkommens oder die Verwirklichung seiner Ziele betreffenden Fragen zu
 
-293
+294
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 beraten. Die Sekretariatsgeschäfte des Ausschusses werden vom WTO-Sekretariat
 wahrgenommen.
@@ -14161,18 +14195,17 @@ i)
 
 181
 
-294
-
 Art der Subvention (d. h. Zuschuss, Darlehen, Steuervergünstigung usw.);
 
 Der Ausschuss setzt eine Arbeitsgruppe ein, die Inhalt und Form des in BISD 9S/193-194
 enthaltenen Fragebogens überprüft.
 
-Abk. zur Errichtung der WTO
-
-ii)
+295
 
 0.632.20
+ii)
+
+Zolltarife
 
 Subvention je Einheit oder, falls diese Angabe nicht möglich ist, für die
 Subvention im Haushaltsplan veranschlagter Gesamtbetrag oder Jahresbetrag (wenn möglich, durchschnittliche Subvention je Einheit im Vorjahr);
@@ -14214,11 +14247,11 @@ bezug auf Ausgleichszölle getroffenen vorläufigen oder endgültigen Massnahmen
 Diese Berichte stehen den anderen Mitgliedern im Sekretariat zur Einsichtnahme zur
 Verfügung. Die Mitglieder legen ferner halbjährlich Berichte über alle in den vorhergehenden sechs Monaten im Hinblick auf Ausgleichszölle getroffenen Massnahmen vor. Die Halbjahresberichte werden auf einem vereinbarten Einheitsformular
 vorgelegt.
-295
+296
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 25.12 Jedes Mitglied notifiziert dem Ausschuss a) seine Behörden, die für die
 Einleitung und die Durchführung von Untersuchungen nach Artikel 11 zuständig
@@ -14261,15 +14294,15 @@ Absatz vorgesehenen Frist, wenn die Verwendung der Ausfuhrsubventionen mit
 ihren Entwicklungserfordernissen unvereinbar ist. Hält es ein EntwicklungslandMitglied für notwendig, die Subventionen über die Achtjahresfrist hinaus anzuwenden, so tritt es spätestens ein Jahr vor Ablauf dieser Frist in Konsultationen mit dem
 182
 
-296
-
 Für Entwicklungsland-Mitglieder, die bei Inkrafttreten des WTO-Abkommens keine
 Ausfuhrsubventionen gewähren, findet dieser Absatz auf der Grundlage des Niveaus der
 1986 gewährten Ausfuhrsubventionen Anwendung.
 
-Abk. zur Errichtung der WTO
+297
 
 0.632.20
+
+Zolltarife
 
 Ausschuss ein; dieser stellt nach Prüfung aller relevanten Wirtschafts-, Finanz- und
 Entwicklungserfordernisse des betreffenden Entwicklungsland-Mitglieds fest, ob
@@ -14307,11 +14340,11 @@ inländischen Wirtschaftszweigs auf dem Markt eines Einfuhrmitglieds vorliegt.
 27.10 Eine Ausgleichszolluntersuchung hinsichtlich einer Ware mit Ursprung in
 einem Entwicklungsland-Mitglied wird eingestellt, sobald die betreffenden Behörden feststellen:
 
-297
+298
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 a)
 
@@ -14354,11 +14387,11 @@ Bestehende Programme
 des WTO-Abkommens durch dieses Mitglied aufgestellt worden sind und die mit
 diesem Übereinkommen unvereinbar sind:
 
-298
-
-Abk. zur Errichtung der WTO
+299
 
 0.632.20
+
+Zolltarife
 
 a)
 
@@ -14408,11 +14441,11 @@ Die Artikel XXII und XXIII des GATT 1994, wie sie in der Streitbeilegungsvereinb
 die Beilegung von Streitigkeiten im Rahmen dieses Übereinkommens, sofern darin
 nichts anderes bestimmt ist.
 
-299
+300
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 Teil XI:
 Schlussbestimmungen
@@ -14451,20 +14484,17 @@ sowie über alle Änderungen bei ihrer Anwendung.
 
 183
 
-300
-
 Dies schliesst jedoch gegebenenfalls Massnahmen aufgrund anderer einschlägiger
 Bestimmungen des GATT 1994 nicht aus.
 
-Abk. zur Errichtung der WTO
+301
 
 0.632.20
+
+Zolltarife
+
 Anhang I
-
 Liste von Beispielen für Ausfuhrsubventionen
-
-184
-
 a)
 
 Gewährung direkter staatlicher Subventionen an Unternehmen oder Wirtschaftszweige nach Massgabe von deren Ausfuhrleistung;
@@ -14515,13 +14545,15 @@ den inländischen Verbrauch bestimmter Waren verwendeten Waren oder
 Dienstleistungen hinausgehen; jedoch kann Freistellung, Erlass oder Stundung von kumulativen indirekten, auf einer Vorstufe erhobenen Steuern für
 Waren für die Ausfuhr selbst dann gewährt werden, wenn dies für gleichartige, für den inländischen Verbrauch bestimmte Waren nicht der Fall ist, so-
 
+184
+
+302
+
 Fussnoten siehe am Schluss von Anhang I.
 
-301
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 fern die kumulativen indirekten, auf einer Vorstufe erhobenen Steuern Vorleistungen betreffen, die bei der Produktion von für die Ausfuhr bestimmten
 Waren verbraucht werden (wobei entstehender Abfall in normalem Umfang
@@ -14561,77 +14593,63 @@ mindestens zwölf der ursprünglichen Mitglieder dieses Übereinkommens beteilig
 die Zinssatzbestimmungen dieser Verpflichtung an, so gilt eine bei Ausfuhrkrediten angewandte Praxis, die mit den betreffenden Bestimmungen im
 Einklang steht, nicht als eine durch dieses Übereinkommen verbotene Ausfuhrsubvention;
 
-302
-
-Abk. zur Errichtung der WTO
-
-l)
-a
-
-b
-
-c
-
-d
-
-0.632.20
-
-jede andere Inanspruchnahme öffentlicher Gelder, die eine Ausfuhrsubvention im Sinne von Artikel XVI des GATT 1994 darstellt.
-Der Ausdruck «kommerziell erlangen können» bedeutet, dass die Auswahl zwischen
-inländischen und eingeführten Waren nicht beschränkt ist und nur von kommerziellen
-Erwägungen abhängt.
-Im Sinne dieses Übereinkommens:
-bedeutet der Ausdruck «direkte Steuern» die Steuern auf Löhnen, Gewinnen, Zinsen,
-Mieten, Lizenzgebühren und allen anderen Einkommensformen sowie die Steuern auf
-Grundbesitz;
-bedeutet der Ausdruck «Einfuhrabgaben» die Zölle sowie die sonstigen, in dieser
-Anmerkung nicht anderweit angeführten Abgaben und Steuern, die bei der Einfuhr
-erhoben werden;
-bedeutet der Ausdruck «indirekte Steuern» die Verkaufssteuern, Verbrauchssteuern,
-Umsatzsteuern, Mehrwertsteuern, Konzessionssteuern, Transfersteuern, Stempel-,
-Inventar- und Ausrüstungsabgaben, Grenzabgaben und alle Steuern, die nicht zu den
-direkten Steuern und den Einfuhrabgaben zählen;
-sind indirekte, «auf einer Vorstufe» erhobene Steuern die Steuern, die auf Gütern oder
-Dienstleistungen erhoben werden, die unmittelbar oder mittelbar bei der Herstellung der
-Ware verwendet werden;
-sind «kumulative» indirekte Steuern Mehrphasensteuern, die erhoben werden, wenn es
-für Fälle, in denen die in einem bestimmten Produktionsstadium besteuerbaren Waren
-oder Dienstleistungen in einem späteren Produktionsstadium verwendet werden, keinen
-Mechanismus für die nachfolgende Anrechnung der Steuer gibt;
-umfasst «Erlass» von Steuern die Rückzahlung oder den Nachlass von Steuern;
-umfasst «Erlass oder Rückerstattung» die vollständige oder teilweise Freistellung oder
-Stundung von Einfuhrabgaben.
-Die Mitglieder erkennen an, dass eine Stundung z. B. dann keine Ausfuhrsubvention
-darstellen muss, wenn angemessene Zinsen gezahlt werden. Die Mitglieder bekräftigen
-erneut den Grundsatz, dass die Preise für Waren im Rahmen von Geschäften zwischen
-Ausfuhrunternehmen und ausländischen Käufern, die unter ihrer Kontrolle oder unter der
-gleichen Kontrolle wie sie stehen, für Steuerzwecke diejenigen Preise sein sollten, die
-zwischen unabhängigen, selbständig handelnden Unternehmen berechnet würden. Jedes
-Mitglied kann einem anderen Mitglied administrative oder andere Praktiken zur Kenntnis
-bringen, die diesem Grundsatz zuwiderlaufen und die zu einer beträchtlichen Ersparnis an
-direkten Steuern bei Ausfuhrgeschäften führen. Unter solchen Umständen bemühen sich
-die Mitglieder in der Regel um die Beilegung ihrer Streitigkeiten, indem sie die Möglichkeiten bestehender bilateraler Steuerabkommen oder anderer spezifischer internationaler
-Mechanismen in Anspruch nehmen, ohne dass dadurch die Rechte und Pflichten der
-Mitglieder aus dem GATT 1994 einschliesslich des im vorstehenden Satz geschaffenen
-Rechts auf Konsultation beeinträchtigt würden.
-Mit Buchstabe e wird nicht beabsichtigt, ein Mitglied an Massnahmen zu hindern, durch
-welche die Doppelbesteuerung von Einkommen aus ausländischen Quellen, die von
-seinen Unternehmen oder den Unternehmen eines anderen Mitglieds erzielt werden,
-vermieden werden soll.
-Buchstabe h findet auf Mehrwertsteuersysteme und einen an deren Stelle bestehenden
-steuerlichen Grenzausgleich keine Anwendung; das Problem des übermässigen Erlasses
-von Mehrwertsteuern wird ausschliesslich unter Buchstabe g geregelt.
-
 303
 
 0.632.20
+l)
+a
 
 Zolltarife
 
-Anhang II
+jede andere Inanspruchnahme öffentlicher Gelder, die eine Ausfuhrsubvention im Sinne von Artikel XVI des GATT 1994 darstellt.
+Der Ausdruck «kommerziell erlangen können» bedeutet, dass die Auswahl zwischen inländischen und
+eingeführten Waren nicht beschränkt ist und nur von kommerziellen Erwägungen abhängt.
 
+b
+
+Im Sinne dieses Übereinkommens:
+bedeutet der Ausdruck «direkte Steuern» die Steuern auf Löhnen, Gewinnen, Zinsen, Mieten, Lizenzgebühren und allen anderen Einkommensformen sowie die Steuern auf Grundbesitz; bedeutet der Ausdruck
+«Einfuhrabgaben» die Zölle sowie die sonstigen, in dieser Anmerkung nicht anderweit angeführten Abgaben und Steuern, die bei der Einfuhr erhoben werden; bedeutet der Ausdruck «indirekte Steuern» die Verkaufssteuern, Verbrauchssteuern, Umsatzsteuern, Mehrwertsteuern, Konzessionssteuern, Transfersteuern,
+Stempel-, Inventar- und Ausrüstungsabgaben, Grenzabgaben und alle Steuern, die nicht zu den direkten
+Steuern und den Einfuhrabgaben zählen; sind indirekte, «auf einer Vorstufe» erhobene Steuern die Steuern, die auf Gütern oder Dienstleistungen erhoben werden, die unmittelbar oder mittelbar bei der Herstellung der Ware verwendet werden; sind «kumulative» indirekte Steuern Mehrphasensteuern, die erhoben
+werden, wenn es für Fälle, in denen die in einem bestimmten Produktionsstadium besteuerbaren Waren
+oder Dienstleistungen in einem späteren Produktionsstadium verwendet werden, keinen Mechanismus für
+die nachfolgende Anrechnung der Steuer gibt; umfasst «Erlass» von Steuern die Rückzahlung oder den
+Nachlass von Steuern; umfasst «Erlass oder Rückerstattung» die vollständige oder teilweise Freistellung
+oder Stundung von Einfuhrabgaben.
+
+c
+
+Die Mitglieder erkennen an, dass eine Stundung z. B. dann keine Ausfuhrsubvention darstellen muss,
+wenn angemessene Zinsen gezahlt werden. Die Mitglieder bekräftigen erneut den Grundsatz, dass die
+Preise für Waren im Rahmen von Geschäften zwischen Ausfuhrunternehmen und ausländischen Käufern,
+die unter ihrer Kontrolle oder unter der gleichen Kontrolle wie sie stehen, für Steuerzwecke diejenigen
+Preise sein sollten, die zwischen unabhängigen, selbständig handelnden Unternehmen berechnet würden.
+Jedes Mitglied kann einem anderen Mitglied administrative oder andere Praktiken zur Kenntnis bringen,
+die diesem Grundsatz zuwiderlaufen und die zu einer beträchtlichen Ersparnis an direkten Steuern bei
+Ausfuhrgeschäften führen. Unter solchen Umständen bemühen sich die Mitglieder in der Regel um die
+Beilegung ihrer Streitigkeiten, indem sie die Möglich keiten bestehender bilateraler Steuerabkommen
+oder anderer spezifischer internationaler Mechanismen in Anspruch nehmen, ohne dass dadurch die Rechte und Pflichten der Mitglieder aus dem GATT 1994 einschliesslich des im vorstehenden Satz geschaffenen Rechts auf Konsultation beeinträchtigt würden. Mit Buchstabe e wird nicht beabsichtigt, ein Mitglied
+an Massnahmen zu hindern, durch welche die Doppelbesteuerung von Einkommen aus ausländischen
+Quellen, die von seinen Unternehmen oder den Unternehmen eines anderen Mitglieds erzielt werden,
+vermieden werden soll.
+
+d
+
+Buchstabe h findet auf Mehrwertsteuersysteme und einen an deren Stelle bestehenden steuerlichen
+Grenzausgleich keine Anwendung; das Problem des übermässigen Erlasses von Mehrwertsteuern wird
+ausschliesslich unter Buchstabe g geregelt.
+
+304
+
+Abk. zur Errichtung der WTO
+
+0.632.20
+
+Anhang II
 Leitlinien über den Verbrauch von Vorleistungen
 bei der Produktion185
+
 I
 1. Nachlassprogramme für indirekte Steuern können Freistellung, Erlass oder Stundung von kumulativen indirekten, auf einer Vorstufe erhobenen Steuern auf Vorleistungen erlauben, die bei der Produktion von Waren für die Ausfuhr verbraucht
 werden (wobei entstehender Abfall in normalem Umfang berücksichtigt wird).
@@ -14658,20 +14676,20 @@ von für die Ausfuhr bestimmten Waren verbraucht worden sind, folgendermassen
 vorgehen:
 1. Wird behauptet, dass ein Nachlassprogramm für indirekte Steuern oder ein Rückerstattungsprogramm zu einer Subvention führt, indem für die indirekten Steuern
 oder Einfuhrabgaben auf den bei der Produktion von für die Ausfuhr bestimmten
-Waren verbrauchten Vorleistungen ein übermässiger Nachlass oder eine übermässige Rückerstattung gewährt wird, so stellen die Untersuchungsbehörden zunächst
-185
-
-304
+Waren verbrauchten Vorleistungen ein übermässiger Nachlass oder eine übermässi185
 
 Bei der Produktion verbrauchte Vorleistungen sind Vorleistungen, die materiell in der
 produzierten Ware enthalten sind, Energie, Brennstoffe und Öl, die bei der Produktion
 verwendet werden, und Katalysatoren, die im Laufe ihrer Verwendung zur Produktion der
 für die Ausfuhr bestimmten Ware verbraucht werden.
 
-Abk. zur Errichtung der WTO
+305
 
 0.632.20
 
+Zolltarife
+
+ge Rückerstattung gewährt wird, so stellen die Untersuchungsbehörden zunächst
 fest, ob die Regierung des Ausfuhrmitglieds über ein System oder Verfahren verfügt
 und dieses anwendet, um zu bestätigen, welche Vorleistungen bei der Produktion der
 für die Ausfuhr bestimmten Ware verbraucht werden und in welchem Umfang. Wird
@@ -14702,16 +14720,16 @@ wichtige Frage ist, ob die Behörden des Ausfuhrmitglieds die Abfallmenge richti
 berechnet haben, wenn diese Menge in den Nachlass oder die Rückerstattung von
 Steuern oder Zöllen einbezogen werden soll.
 
-305
+306
+
+Abk. zur Errichtung der WTO
 
 0.632.20
 
-Zolltarife
-
 Anhang III
-
 Leitlinien für die Feststellung, ob Rückerstattungssysteme
 für Ersatzvorleistungen Ausfuhrsubventionen darstellen
+
 I
 Rückerstattungssysteme können die Rückerstattung von Einfuhrabgaben auf Vorleistungen erlauben, die bei der Produktion einer anderen Ware verbraucht werden,
 wenn in dieser für die Ausfuhr bestimmten Ware inländische Vorleistungen enthalten sind, welche die gleiche Qualität und Beschaffenheit wie die eingeführten Vorleistungen aufweisen, die sie ersetzen. Nach Buchstabe i der Liste von Beispielen für
@@ -14739,12 +14757,11 @@ angewandt werden, wird nicht vermutet, dass eine Subvention vorliegt. Die Unters
 bestimmte praktische Prüfungen vorzunehmen, um Angaben nachzuprüfen oder um
 sich davon zu überzeugen, dass die Nachprüfungsverfahren effektiv angewandt
 werden.
-
-306
-
-Abk. zur Errichtung der WTO
+307
 
 0.632.20
+
+Zolltarife
 
 3. Bestehen keine Nachprüfungsverfahren, sind sie nicht angemessen oder sind
 solche Verfahren zwar eingerichtet und als angemessen anzusehen, werden sie aber
@@ -14758,14 +14775,13 @@ führe sie zu einer Subvention.
 im Sinne von Buchstabe i vorliegt, wenn eine Regierung im Rahmen ihrer Rückerstattungssysteme die zurückgezahlten Gelder verzinst, soweit die Zinsen tatsächlich
 gezahlt werden oder zu zahlen sind.
 
-307
+308
+
+Abk. zur Errichtung der WTO
 
 0.632.20
 
-Zolltarife
-
 Anhang IV
-
 Berechnung der wertmässigen Gesamtsubventionierung
 (Artikel 6 Absatz 1 Buchstabe a)186
 1. Die Höhe einer Subvention im Sinne von Artikel 6 Absatz 1 Buchstabe a wird als
@@ -14804,23 +14820,22 @@ Entwicklung von Waren oder für die Errichtung von Fertigungsanlagen für Waren
 eingegangen werden, denen die Subvention zugute kommt, auch wenn die Produktion
 noch nicht begonnen hat.
 
-308
-
-Abk. zur Errichtung der WTO
-
-0.632.20
-
-8. Subventionen, die nach den einschlägigen Bestimmungen dieses Übereinkommens nichtanfechtbar sind, werden bei der Berechnung der Höhe einer Subvention
-im Sinne von Artikel 6 Absatz 1 Buchstabe a nicht berücksichtigt.
-
 309
 
 0.632.20
 
 Zolltarife
 
-Anhang V
+8. Subventionen, die nach den einschlägigen Bestimmungen dieses Übereinkommens nichtanfechtbar sind, werden bei der Berechnung der Höhe einer Subvention
+im Sinne von Artikel 6 Absatz 1 Buchstabe a nicht berücksichtigt.
 
+310
+
+Abk. zur Errichtung der WTO
+
+0.632.20
+
+Anhang V
 Verfahren für die Sammlung von Informationen
 über eine ernsthafte Schädigung
 1. Jedes Mitglied wirkt an der Sammlung der Beweismittel mit, die von einer Sondergruppe in den Verfahren nach Artikel 7 Absätze 4–6 zu prüfen sind. Die Streitparteien und die betroffenen Drittland-Mitglieder notifizieren dem DSB, sobald
@@ -14855,11 +14870,11 @@ muss.
 191 Beim Verfahren der Informationssammlung durch das DSB wird die Notwendigkeit berücksichtigt, Informationen zu schützen, die ihrer Natur nach vertraulich sind oder die von
 einem an diesem Verfahren beteiligten Mitglied auf der Grundlage der Vertraulichkeit geliefert werden.
 
-310
-
-Abk. zur Errichtung der WTO
+311
 
 0.632.20
+
+Zolltarife
 
 ge Einholung der Informationen zu sorgen, um eine anschliessende zügige multilaterale Prüfung der Streitigkeit zu erleichtern. Der Vertreter kann insbesondere vorschlagen, wie die erforderlichen Informationen am effizientesten einzuholen sind,
 und die Mitwirkung der Streitparteien fördern.
@@ -14889,14 +14904,13 @@ jedoch keine zusätzlichen Informationen einholen, um den Fall abzuschliessen,
 wenn die Informationen den Standpunkt einer bestimmten beteiligten Partei unterstützen würden und wenn das Fehlen dieser Informationen in dem Fall die Folge
 einer unangemessenen Nichtmitwirkung dieser Partei am Verfahren der Informationssammlung ist.
 
-311
+312
+
+Abk. zur Errichtung der WTO
 
 0.632.20
 
-Zolltarife
-
 Anhang VI
-
 Verfahren für Untersuchungen an Ort und Stelle
 gemäss Artikel 12 Absatz 6
 1. Bei der Einleitung einer Untersuchung sollen die Behörden des Ausfuhrmitglieds
@@ -14928,20 +14942,17 @@ unterrichten; dies soll jedoch nicht ausschliessen, dass an Ort und Stelle in An
 erfolgreiche Untersuchung an Ort und Stelle notwendig sind, sollen soweit wie
 möglich vor dem Besuch beantwortet werden.
 
-312
-
-Abk. zur Errichtung der WTO
+313
 
 0.632.20
-Anhang VII
 
+Zolltarife
+
+Anhang VII
 Entwicklungsland-Mitglieder
 nach Artikel 27 Absatz 2 Buchstabe a
 Die Entwicklungsland-Mitglieder, die nach Artikel 27 Absatz 2 Buchstabe a nicht
 den Bestimmungen von Artikel 3 Absatz 1 Buchstabe a unterliegen, sind:
-
-192
-
 a)
 
 die am wenigsten entwickelten Länder, die von den Vereinten Nationen als
@@ -14952,15 +14963,16 @@ b)
 die folgenden Entwicklungsländer, die Mitglieder der WTO sind, unterliegen
 den Bestimmungen, die nach Artikel 27 Absatz 2 Buchstabe b für die übrigen Entwicklungsland-Mitglieder gelten, wenn das Pro-Kopf-BSP 1000 USDollar pro Jahr erreicht hat192: Ägypten, Bolivien, Côte d’Ivoire, die Dominikanische Republik, Ghana, Guatemala, Guyana, Indien, Indonesien, Kamerun, Kenia, Kongo, Marokko, Nicaragua, Nigeria, Pakistan, die Philippinen, Senegal, Sri Lanka und Zimbabwe.
 
+192
+
+314
+
 Die Aufnahme der Entwicklungsland-Mitglieder in die Liste von Buchstabe b beruht auf
 den jüngsten Angaben der Weltbank über das Pro-Kopf-BSP.
 
-313
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
-
 Anhang 1A.14
 
 Übereinkommen
@@ -14995,8 +15007,6 @@ und unter derartigen Bedingungen in sein Gebiet eingeführt wird, dass dem inlä
 
 193
 
-314
-
 Eine Zollunion kann eine Schutzmassnahme als Einheit oder im Namen eines Mitgliedstaates anwenden. Wendet eine Zollunion eine Schutzmassnahme als Einheit an, so sind
 die Voraussetzungen für die Feststellung eines ernsthaften Schadens oder eines drohenden
 ernsthaften Schadens im Rahmen dieses Abkommens anhand der Bedingungen in der
@@ -15006,9 +15016,11 @@ Mitgliedstaat zu prüfen, und die Massnahme wird auf diesen Mitgliedstaat beschr
 Dieses Übereinkommen greift der Auslegung des Zusammenhangs zwischen Artikel XIX
 und Artikel XXIV Absatz 8 des GATT 1994 nicht vor.
 
-Abk. zur Errichtung der WTO
+315
 
 0.632.20
+
+Zolltarife
 
 schen Wirtschaftszweig, der gleichartige oder unmittelbar konkurrierende Waren
 herstellt, ein ernsthafter Schaden zugefügt wird oder zugefügt zu werden droht.
@@ -15057,11 +15069,12 @@ Absatz 2 eindeutig unmittelbar bevorsteht. Die Feststellung, dass ein ernsthafte
 c)
 
 Bei der Feststellung eines Schadens oder eines drohenden Schadens sind unter «inländischem Wirtschaftszweig» sämtliche Hersteller gleichartiger oder
-315
+
+316
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 unmittelbar konkurrierender Waren im Gebiet eines Mitglieds zu verstehen
 oder diejenigen Hersteller, deren Produktion gleichartiger oder unmittelbar
@@ -15104,18 +15117,16 @@ Statistiken vorliegen, ausser wenn eindeutig nachgewiesen wird, dass zur Verhind
 ist. Die Mitglieder sollen die Massnahmen wählen, die sich am besten für die Erreichung dieser Ziele eignen.
 2. a)
 
-316
-
 In den Fällen, in denen ein Kontingent auf Lieferländer aufgeteilt wird, kann
 sich das Mitglied, das diese Beschränkungen anwendet, darum bemühen, mit
 allen anderen Mitgliedern, die ein wesentliches Interesse an der Lieferung
 der fraglichen Ware haben, Einvernehmen über die Zuweisung der Quoten
 zu erzielen. Ist dies angemessenerweise nicht möglich, so weist das betreffende Mitglied den Mitgliedern, die ein wesentliches Interesse an der Lieferung der Ware haben, die Quoten anhand der Anteile zu, die diese Mitglieder
-während eines vorangegangenen repräsentativen Zeitraums an dem Gesamtvolumen oder dem Gesamtwert der Einfuhren der Ware gestellt haben, wo-
-
-Abk. zur Errichtung der WTO
+während eines vorangegangenen repräsentativen Zeitraums an dem Gesamtvolumen oder dem Gesamtwert der Einfuhren der Ware gestellt haben, wo317
 
 0.632.20
+
+Zolltarife
 
 bei etwaige besondere Faktoren, die den Handel mit der Ware möglicherweise beeinflusst haben oder beeinflussen, gebührend berücksichtigt werden.
 b)
@@ -15152,11 +15163,11 @@ Beseitigung des ernsthaften Schadens erforderlich ist und dass der Wirtschaftszw
 nachweislich Anpassungen durchführt, und sofern die einschlägigen Bestimmungen
 der Artikel 8 und 12 eingehalten werden.
 
-317
+318
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 3. Die gesamte Geltungsdauer einer Schutzmassnahme einschliesslich der Geltungsdauer einer vorläufigen Massnahme, der ursprünglichen Geltungsdauer und
 ihrer Verlängerung darf acht Jahre nicht übersteigen.
@@ -15199,11 +15210,11 @@ beim Rat für Warenverkehr die Anwendung von im wesentlichen gleichwertigen
 Zugeständnissen oder sonstigen Verpflichtungen im Rahmen des GATT 1994 auf
 den Handel des die Schutzmassnahme anwendenden Mitglieds auszusetzen, sofern
 der Rat für Warenverkehr dagegen keine Einwände hat.
-318
-
-Abk. zur Errichtung der WTO
+319
 
 0.632.20
+
+Zolltarife
 
 3. Das Recht auf Aussetzung nach Absatz 2 darf nicht in den ersten drei Anwendungsjahren einer Schutzmassnahme ausgeübt werden, sofern diese Schutzmassnahme wegen eines Anstiegs der Einfuhren in absoluten Zahlen getroffen wurde und
 im Einklang mit diesem Übereinkommen steht.
@@ -15230,36 +15241,33 @@ Jahre nach dem Zeitpunkt auf, zu dem sie erstmals angewendet wurden, oder aber
 fünf Jahre nach Inkrafttreten des WTO-Abkommens, sofern dieses der spätere
 Zeitpunkt ist.
 Art. 11
-
-Verbot und Beseitigung bestimmter Massnahmen
-
 1. a)
 
+194
+
+Verbot und Beseitigung bestimmter Massnahmen
 Ein Mitglied darf Notstandsmassnahmen bei der Einfuhr bestimmter Waren
 gemäss Artikel XIX des GATT 1994 nur dann ergreifen oder anstreben,
 wenn solche Massnahmen im Einklang mit diesem Artikel stehen, der gemäss diesem Übereinkommen angewendet wird.
-
-b)
-
-Ausserdem darf ein Mitglied freiwillige Ausfuhrbeschränkungen, sonstige
-Selbstbeschränkungsabkommen oder ähnliche Massnahmen betreffend die
-Ausfuhren oder die Einfuhren weder anstreben noch ergreifen noch auf-
-
-194
 
 Ein Mitglied notifiziert dem Ausschuss für Schutzmassnahmen umgehend eine gemäss
 Artikel 9 Absatz 1 getroffene Massnahme.
 195 SR 0.632.21
 
-319
+320
+
+Abk. zur Errichtung der WTO
 
 0.632.20
 
-Zolltarife
+b)
 
-rechterhalten196 197. Dazu gehören sowohl von einem einzelnen Mitglied getroffene Massnahmen als auch Massnahmen im Rahmen von Übereinkünften
+Ausserdem darf ein Mitglied freiwillige Ausfuhrbeschränkungen, sonstige
+Selbstbeschränkungsabkommen oder ähnliche Massnahmen betreffend die
+Ausfuhren oder die Einfuhren weder anstreben noch ergreifen noch aufrechterhalten196 197. Dazu gehören sowohl von einem einzelnen Mitglied getroffene Massnahmen als auch Massnahmen im Rahmen von Übereinkünften
 und Vereinbarungen zwischen zwei oder mehreren Mitgliedern. Entsprechende Massnahmen, die bei Inkrafttreten des WTO-Abkommens Anwendung finden, werden mit diesem Übereinkommen in Einklang gebracht oder
 gemäss Absatz 2 schrittweise beseitigt.
+
 c)
 
 Dieses Übereinkommen gilt nicht für Massnahmen, die von einem Mitglied
@@ -15289,11 +15297,6 @@ a)
 die Einleitung einer Untersuchung betreffend einen ernsthaften Schaden oder
 einen drohenden ernsthaften Schaden sowie die Gründe dafür;
 
-b)
-
-die Feststellung eines ernsthaften Schadens oder eines drohenden ernsthaften
-Schadens infolge eines Anstiegs der Einfuhren und
-
 196
 
 Ein Einfuhrkontingent, das im Einklang mit den einschlägigen Bestimmungen des GATT
@@ -15306,13 +15309,18 @@ Erteilung von Ausfuhr- oder Einfuhrlizenzen, durch die Schutz gewährt wird.
 198 Die einzige Ausnahme dieser Art, zu der die Europäischen Gemeinschaften berechtigt
 sind, ist im Anhang dieses Übereinkommens aufgeführt.
 
-320
-
-Abk. zur Errichtung der WTO
-
-c)
+321
 
 0.632.20
+
+Zolltarife
+
+b)
+
+die Feststellung eines ernsthaften Schadens oder eines drohenden ernsthaften
+Schadens infolge eines Anstiegs der Einfuhren und
+
+c)
 
 die Beschlussfassung über die Anwendung oder Verlängerung einer Schutzmassnahme.
 
@@ -15347,14 +15355,14 @@ diesem Übereinkommen zu solchen Notifikationen verpflichtet sind, nicht notifiz
 wurden.
 9. Jedes Mitglied kann dem Ausschuss für Schutzmassnahmen nichtstaatliche
 Massnahmen gemäss Artikel 11 Absatz 3 notifizieren.
-10. Alle in diesem Übereinkommen vorgesehenen Notifikationen an den Rat für
-Warenverkehr erfolgen normalerweise über den Ausschuss für Schutzmassnahmen.
-321
+322
+
+Abk. zur Errichtung der WTO
 
 0.632.20
 
-Zolltarife
-
+10. Alle in diesem Übereinkommen vorgesehenen Notifikationen an den Rat für
+Warenverkehr erfolgen normalerweise über den Ausschuss für Schutzmassnahmen.
 11. Die Notifikationsbestimmungen dieses Übereinkommens verpflichten ein Mitglied nicht zur Preisgabe vertraulicher Informationen, deren Bekanntgabe die Durchsetzung von Rechtsvorschriften behindern oder dem öffentlichen Interesse in anderer
 Weise zuwiderlaufen oder die berechtigten Wirtschaftsinteressen bestimmter öffentlicher oder privater Unternehmen schädigen würde.
 Art. 13
@@ -15403,24 +15411,19 @@ wahrzunehmen, die der Rat für Warenverkehr festlegt.
 jährlich anhand der Notifikationen und sonstiger ihm zur Verfügung stehender
 zuverlässiger Informationen einen Tatsachenbericht über das Funktionieren dieses
 Übereinkommens.
+
+323
+
+0.632.20
 Art. 14
+
+Zolltarife
 
 Streitbeilegung
 
 Die Artikel XXII und XXIII des GATT 1994, wie sie durch die Streitbeilegungsvereinbarung199 ausgestaltet und angewendet werden, gelten für Konsultationen und für
 die Beilegung von Streitigkeiten im Rahmen dieses Übereinkommens.
-199
-
-322
-
-Anhang 2
-
-0.632.20
-
-Abk. zur Errichtung der WTO
-
 Anhang
-
 Ausnahme nach Artikel 11 Absatz 2
 Betroffene Mitglieder
 
@@ -15438,12 +15441,15 @@ zerlegt
 
 31. Dezember 1999
 
-323
+199
+
+324
+
+Anhang 2
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
-
 Anhang 1.B
 
 Allgemeines Abkommen
@@ -15535,12 +15541,11 @@ Konsultationen
 Streitbeilegung und Durchsetzung der Verpflichtungen
 Rat für Dienstleistungshandel
 Technische Zusammenarbeit
-
-324
-
-Abk. zur Errichtung der WTO
+325
 
 0.632.20
+
+Zolltarife
 
 Artikel XXVI
 
@@ -15593,14 +15598,14 @@ und neue Vorschriften hierfür einzuführen, sowie des besonderen Bedürfnisses 
 Entwicklungsländer, wegen der Unausgewogenheit des Entwicklungsstandes der
 200
 
+326
+
 Die Liste der spezifischen Verpflichtungen und die endgültige Liste der Befreiungen von
 Artikel II (Meistbegünstigung) der Schweiz sind bei der Eidgenössischen Drucksachenund Materialzentrale, Sektion Bewirtschaftung, 3000 Bern, erhältlich.
 
-325
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 Vorschriften im Dienstleistungsbereich zwischen verschiedenen Staaten dieses
 Recht auszuüben;
@@ -15652,11 +15657,11 @@ trifft jedes Mitglied die ihm zur Verfügung stehenden angemessenen Massnahmen, 
 regionalen und lokalen Regierungen und Behörden sowie nichtstaatliche
 Stellen in seinem Hoheitsgebiet zu gewährleisten;
 
-326
-
-Abk. zur Errichtung der WTO
+327
 
 0.632.20
+
+Zolltarife
 
 b)
 
@@ -15698,11 +15703,11 @@ dieses Abkommens unterliegt, wesentlich betreffen.
 4. Jedes Mitglied beantwortet umgehend alle Ersuchen eines anderen Mitglieds um
 bestimmte Auskünfte über jede seiner allgemein geltenden Massnahmen oder internationalen Übereinkünfte im Sinne von Absatz 1. Ferner richtet jedes Mitglied eine
 oder mehrere Auskunftsstellen ein, die andere Mitglieder auf Ersuchen über alle
-327
+328
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 derartigen Angelegenheiten sowie über die der Notifikationspflicht nach Absatz 3
 unterliegenden Angelegenheiten im einzelnen unterrichten. Diese Auskunftsstellen
@@ -15764,11 +15769,11 @@ zu erleichtern.
 3. Bei der Durchführung der Absätze 1 und 2 wird den am wenigsten entwickelten
 Mitgliedsländern besonderer Vorrang gegeben. Die schwerwiegenden Probleme der
 am wenigsten entwickelten Länder in bezug auf die Übernahme ausgehandelter
-328
-
-Abk. zur Errichtung der WTO
+329
 
 0.632.20
+
+Zolltarife
 
 spezifischer Verpflichtungen ist angesichts ihrer besonderen wirtschaftlichen Lage
 und ihrer Bedürfnisse im Entwicklungs-, Handels- und Finanzbereich besonders zu
@@ -15815,15 +15820,15 @@ nicht angehören, das allgemeine Niveau der Hemmnisse für den Dienstleistungsha
 Widerspruch zu den in seiner Liste festgelegten Bedingungen zurückzunehmen oder
 201
 
+330
+
 Diese Bedingung betrifft die Zahl der Sektoren, das betroffene Handelsvolumen und die
 Erbringungsweisen. Um diese Bedingung zu erfüllen, sollte in den Übereinkünften keine
 Erbringungsweise von vorneherein ausgeschlossen werden.
 
-329
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 zu ändern, so ist diese Rücknahme oder Änderung mindestens 90 Tage im voraus
 bekanntzugeben; es gilt das in Artikel XXI Absätze 2, 3 und 4 festgelegte Verfahren.
@@ -15878,15 +15883,15 @@ Innerstaatliche Regelungen
 1. In Sektoren, in denen spezifische Verpflichtungen eingegangen werden, stellen
 die Mitglieder sicher, dass alle allgemein geltenden Massnahmen, die den Dienst202
 
-330
-
 Im Regelfall gewährt eine derartige Integration den Staatsangehörigen der betreffenden
 Vertragsparteien das Recht auf freien Zugang zu den Stellenmärkten der Vertragsparteien
 und umfasst Massnahmen hinsichtlich der Verdienstbedingungen, anderer Beschäftigungsbedingungen und Sozialleistungen.
 
-Abk. zur Errichtung der WTO
+331
 
 0.632.20
+
+Zolltarife
 
 leistungshandel betreffen, angemessen, objektiv und unparteiisch angewendet werden.
 2. a)
@@ -15940,12 +15945,13 @@ vereinbar ist; und
 ii) die zu dem Zeitpunkt, zu dem die spezifischen Verpflichtungen in diesen Sektoren eingegangen wurden, von dem Mitglied vernünftigerweise
 nicht erwartet werden konnten.
 
-331
+332
 
-0.632.20
+Abk. zur Errichtung der WTO
+
 b)
 
-Zolltarife
+0.632.20
 
 Bei der Beurteilung, ob ein Mitglied die Pflicht nach Absatz 5 Buchstabe a
 erfüllt, sind die von dem Mitglied angewendeten internationalen Normen
@@ -15970,6 +15976,9 @@ erworben oder erfüllt worden sind, anzuerkennen sind.
 Anwendung seiner Normen oder Kriterien für die Zulassung, Genehmigung oder
 Bescheinigung von Dienstleistungserbringern ein Mittel zur Diskriminierung zwischen verschiedenen Ländern oder eine verdeckte Beschränkung des Dienstleistungshandels darstellen würde.
 4. Jedes Mitglied
+
+203
+
 a)
 
 unterrichtet den Rat für Dienstleistungshandel innerhalb von zwölf Monaten
@@ -15982,18 +15991,15 @@ unterrichtet den Rat für Dienstleistungshandel umgehend und möglichst
 frühzeitig über die Aufnahme von Verhandlungen über eine Übereinkunft
 oder Vereinbarung nach Absatz 1, um anderen Mitgliedern angemessene Gelegenheit zu geben, ihr Interesse an der Teilnahme an solchen Verhandlungen zu bekunden, bevor diese in eine entscheidende Phase eintreten;
 
-203
-
-332
-
 Der Begriff «entsprechende internationale Organisationen» bezieht sich auf internationale
 Gremien, denen die entsprechenden Organe zumindest aller Mitglieder der WTO angehören können.
 
-Abk. zur Errichtung der WTO
-
-c)
+333
 
 0.632.20
+c)
+
+Zolltarife
 
 unterrichtet den Rat für Dienstleistungshandel umgehend, wenn es neue Anerkennungsmassnahmen beschliesst oder bestehende erheblich ändert und
 erklärt, ob diese Massnahmen auf der Grundlage von Übereinkünften oder
@@ -16029,11 +16035,11 @@ Art. IX
 Geschäftspraktiken
 
 1. Die Mitglieder erkennen an, dass gewisse Geschäftspraktiken von Dienstleistungserbringern, soweit sie nicht unter Artikel VIII fallen, den Wettbewerb behindern und damit den Dienstleistungshandel beschränken können.
-333
+334
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 2. Jedes Mitglied nimmt auf Antrag eines anderen Mitglieds Konsultationen mit
 dem Ziel auf, die in Absatz 1 genannten Praktiken zu beseitigen. Das Mitglied, an
@@ -16073,11 +16079,11 @@ Beschränkungen zum Schutz der Zahlungsbilanz
 oder externen Zahlungsschwierigkeiten kann ein Mitglied Beschränkungen für den
 Dienstleistungsverkehr einführen oder beibehalten, für die es spezifische Verpflichtungen eingegangen ist; dies umfasst auch Zahlungen oder Überweisungen für
 Geschäfte im Zusammenhang mit diesen Verpflichtungen. Es wird anerkannt, dass
-eine besondere Zahlungsbilanzstörung eines Mitglieds, das sich im Prozess wirt334
-
-Abk. zur Errichtung der WTO
+eine besondere Zahlungsbilanzstörung eines Mitglieds, das sich im Prozess wirt335
 
 0.632.20
+
+Zolltarife
 
 schaftlicher Entwicklung oder wirtschaftlichen Übergangs befindet, den Einsatz von
 Beschränkungen erforderlich machen kann, um unter anderem die Ausstattung mit
@@ -16138,15 +16144,16 @@ Absatz 2 Buchstabe e, übereinstimmen.
 
 204
 
+336
+
 Es gilt als vereinbart, dass die in Absatz 5 genannten Verfahren den Verfahren im
 Rahmen des GATT 1994 entsprechen.
 
-335
+Abk. zur Errichtung der WTO
 
-0.632.20
 e)
 
-Zolltarife
+0.632.20
 
 Im Rahmen der Konsultationen werden alle statistischen und sonstigen Feststellungen des Internationalen Währungsfonds bezüglich Devisen, Währungsreserven und Zahlungsbilanzlage berücksichtigt und die Schlussfolgerungen auf der Grundlage der Beurteilung der Zahlungsbilanz- und der
 externen Finanzsituation des Mitglieds, dem die Konsultationen gelten,
@@ -16174,6 +16181,9 @@ Allgemeine Ausnahmen
 Unter der Voraussetzung, dass Massnahmen nicht in einer Weise angewendet werden, die ein Mittel zu willkürlicher oder ungerechtfertigter Diskriminierung unter
 Ländern, in denen gleiche Bedingungen herrschen, oder eine verdeckte Beschränkung für den Dienstleistungshandel darstellen würde, hindert dieses Abkommen
 nicht die Annahme oder Durchsetzung von Massnahmen eines Mitglieds,
+
+205
+
 a)
 
 die erforderlich sind, um die guten Sitten oder die öffentliche Ordnung aufrechtzuerhalten205;
@@ -16191,16 +16201,14 @@ ii) zum Persönlichkeitsschutz bei der Verarbeitung und Weitergabe personenbezog
 Aufzeichnungen und Rechnungsführung;
 iii) zur Gewährleistung der Sicherheit;
 
-205
-
-336
-
 Die Ausnahmeregelung in bezug auf die öffentliche Ordnung kann nur in Anspruch genommen werden, wenn eine tatsächliche, ausreichend schwerwiegende Bedrohung der
 Grundwerte der Gesellschaft vorliegt.
 
-Abk. zur Errichtung der WTO
+337
 
 0.632.20
+
+Zolltarife
 
 d)
 
@@ -16217,9 +16225,6 @@ Art. XIVbis
 Ausnahmen zur Wahrung der Sicherheit
 
 1. Die Bestimmungen dieses Abkommens hindern ein Mitglied nicht daran:
-
-206
-
 a)
 
 Auskünfte zu verweigern, deren Offenlegung nach seiner Auffassung seinen
@@ -16233,6 +16238,10 @@ ii) in bezug auf spaltbare und fusionsfähige Stoffe oder die Rohstoffe, aus
 denen sie erzeugt werden,
 iii) in Kriegszeiten oder bei sonstigen ernsten Krisen in den internationalen
 Beziehungen oder
+
+206
+
+338
 
 Massnahmen, die auf eine gerechte oder tatsächlich wirksame Festsetzung oder Erhebung
 direkter Steuern abzielen, umfassen Massnahmen eines Mitglieds im Rahmen seines
@@ -16259,12 +16268,11 @@ Fussnote werden in Übereinstimmung mit den steuerlichen Definitionen und Begrif
 des nationalen Rechts oder gleichwertigen oder ähnlichen Definitionen und Begriffen des
 Mitglieds, das die Massnahme trifft, ausgelegt.
 
-337
+Abk. zur Errichtung der WTO
 
-0.632.20
 c)
 
-Zolltarife
+0.632.20
 
 Massnahmen aufgrund seiner Verpflichtungen nach der Charta der Vereinten
 Nationen zur Wahrung des Weltfriedens und der internationalen Sicherheit
@@ -16307,11 +16315,11 @@ Dienstleistung durch die in Artikel I Absatz 2 Buchstabe c genannte Erbringungsw
 ein, so ist das Mitglied dadurch verpflichtet, entsprechende Vermögensübertragungen in
 sein Hoheitsgebiet zuzulassen.
 
-338
-
-Abk. zur Errichtung der WTO
+339
 
 0.632.20
+
+Zolltarife
 
 heitsgebiet aufrechterhalten oder einführen darf, sofern in seiner Liste nichts anderes
 festgelegt ist, wie folgt definiert:
@@ -16364,11 +16372,11 @@ Buchstabe c gilt nicht für Massnahmen eines Mitglieds, die Vorleistungen für d
 nicht so ausgelegt, dass ein Mitglied Ausgleich für etwaige inhärente Wettbewerbsnachteile gewähren muss, die sich daraus ergeben, dass die betreffenden Dienstleistungen oder
 Dienstleistungserbringer aus dem Ausland stammen.
 
-339
+340
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 3. Eine formal identische oder formal unterschiedliche Behandlung gilt dann als
 weniger günstig, wenn sie die Wettbewerbsbedingungen zugunsten von Dienstleistungen oder Dienstleistungserbringern des Mitglieds gegenüber gleichen Dienstleistungen oder Dienstleistungserbringern eines anderen Mitglieds verändert.
@@ -16406,11 +16414,11 @@ vorhergehenden Verhandlungen einseitig getroffenen Liberalisierungsmassnahmen
 behandelt werden und wie die besondere Behandlung der am wenigsten entwickelten
 Mitgliedsländer gemäss Artikel IV Absatz 3 erfolgt.
 
-340
-
-Abk. zur Errichtung der WTO
+341
 
 0.632.20
+
+Zolltarife
 
 4. Der schrittweise Liberalisierungsprozess ist in jeder derartigen Runde durch
 bilaterale, plurilaterale oder multilaterale Verhandlungen voranzubringen mit dem
@@ -16476,11 +16484,11 @@ b)
 
 Ausgleichsmassnahmen erfolgen auf der Grundlage der Meistbegünstigung.
 
-341
+342
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 3. a)
 
@@ -16528,13 +16536,13 @@ den Geltungsbereich eines zwischen ihnen geschlossenen Doppelbesteuerungsabkomme
 eine Massnahme in den Geltungsbereich eines derartigen zwischen ihnen geschlossenen Abkommens fällt, steht es jedem der Mitglieder frei, die Angelegenheit vor
 212
 
-342
-
 Anhang 2
 
-Abk. zur Errichtung der WTO
+343
 
 0.632.20
+
+Zolltarife
 
 den Rat für Dienstleistungshandel zu bringen.213 Der Rat unterbreitet die Angelegenheit einem Schiedsgericht. Die Entscheidung des Schiedsrichters ist endgültig
 und für die Mitglieder bindend.
@@ -16576,15 +16584,15 @@ Technische Zusammenarbeit
 haben Zugang zu den Dienstleistungen der in Artikel IV Absatz 2 genannten Anlaufstellen.
 213
 
+344
+
 Im Falle von Doppelbesteuerungsabkommen, die bei Inkrafttreten des WTO-Abkommens
 bestehen, kann eine solche Angelegenheit nur mit Zustimmung der beiden Vertragsparteien eines solchen Abkommens vor den Rat für Dienstleistungshandel gebracht
 werden.
 
-343
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 2. Technische Hilfe für Entwicklungsländer wird auf multilateraler Ebene vom
 Sekretariat geleistet und wird vom Rat für Dienstleistungshandel beschlossen.
@@ -16631,14 +16639,14 @@ Art. XXVIII Begriffsbestimmungen
 Für die Zwecke dieses Abkommens
 a)
 
-344
-
 bedeutet der Begriff «Massnahme» jede von einem Mitglied getroffene Massnahme, unabhängig davon, ob sie in Form eines Gesetzes, einer sonstigen
 Vorschrift, einer Regel, eines Verfahrens, eines Beschlusses, eines Verwaltungsentscheids oder in irgendeiner anderen Form getroffen wird;
 
-Abk. zur Errichtung der WTO
+345
 
 0.632.20
+
+Zolltarife
 
 b)
 
@@ -16681,11 +16689,13 @@ Wasserfahrzeugs erbringt, oder
 ii) im Fall der Erbringung einer Dienstleistung durch gewerbliche Niederlassung oder durch den Aufenthalt natürlicher Personen – durch einen
 Dienstleistungserbringer des betreffenden anderen Mitglieds;
 
-345
+346
+
+Abk. zur Errichtung der WTO
+
+214
 
 0.632.20
-
-Zolltarife
 
 g)
 
@@ -16734,10 +16744,6 @@ l)
 bedeutet der Begriff «juristische Person» eine nach geltendem Recht ordnungsgemäss gegründete oder anderweitig errichtete rechtsfähige Organisationseinheit unabhängig davon, ob sie der Gewinnerzielung dient und ob sie
 sich in privatem oder staatlichem Eigentum befindet, einschliesslich Kapi-
 
-214
-
-346
-
 Wird eine Dienstleistung nicht unmittelbar von einer juristischen Person, sondern durch
 andere Formen der gewerblichen Niederlassung wie zum Beispiel eine Zweigstelle oder
 eine Vertretung erbracht, so erhält der Dienstleistungserbringer (d. h. die juristische Person) durch eine solche Niederlassung dennoch die Behandlung, die den Dienstleistungserbringern im Rahmen des Abkommens gewährt wird. Eine solche Behandlung wird der
@@ -16745,9 +16751,11 @@ Niederlassung zuteil, durch welche die Dienstleistung erbracht wird; sie braucht
 Betriebsteilen des Erbringers, die ausserhalb des Hoheitsgebiets ansässig sind, in dem die
 Dienstleistung erbracht wird, nicht gewährt zu werden.
 
-Abk. zur Errichtung der WTO
+347
 
 0.632.20
+
+Zolltarife
 
 talgesellschaften, treuhänderisch tätiger Einrichtungen, Personengesellschaften, Gemeinschaftsunternehmen, Einzelunternehmen oder Verbänden;
 m) bedeutet der Begriff «juristische Person eines anderen Mitglieds» eine juristische Person, die entweder
@@ -16781,11 +16789,11 @@ Anhänge
 
 Die Anhänge dieses Abkommens sind Bestandteil des Abkommens.
 
-347
+348
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 Anhang über Befreiungen zu Artikel II
 Geltungsbereich
@@ -16793,6 +16801,7 @@ Geltungsbereich
 Mitglied bei Inkrafttreten dieses Abkommens eine Befreiung von seinen Pflichten
 nach Artikel II Absatz 1 gewährt wird.
 2. Alle weiteren nach dem Datum des Inkrafttretens des WTO-Abkommens beantragten Befreiungen werden nach Artikel IX Absatz 3 des WTO-Abkommens behandelt.
+
 Überprüfung
 3. Der Rat für Dienstleistungshandel überprüft alle Befreiungen, die für einen
 Zeitraum von mehr als 5 Jahren gewährt werden. Die erste Überprüfung findet
@@ -16818,12 +16827,19 @@ späterer Handelsliberalisierungsrunden.
 7. Ein Mitglied notifiziert dem Rat für Dienstleistungshandel bei Ablauf des Zeitraums, für den die Befreiung gewährt worden ist, dass die seinen Verpflichtungen
 nicht entsprechende Massnahme mit Artikel II Absatz 1 dieses Abkommens in
 Einklang gebracht worden ist.
+
+349
+
+0.632.20
+
+Zolltarife
+
 Listen der Befreiungen nach Artikel II
 [Die vereinbarten Listen der Befreiungen nach Artikel II Absatz 2 werden der Vertragsausfertigung des WTO-Abkommens an dieser Stelle beigefügt215.]
 
 215
 
-348
+350
 
 Die endgültige Liste der Befreiungen von Artikel II (Meistbegünstigung) der Schweiz ist
 bei der Eidgenössischen Drucksachen- und Materialzentrale, Sektion Bewirtschaftung,
@@ -16859,7 +16875,7 @@ natürlichen Personen anderer Mitglieder ein Visum gefordert wird, wird nicht al
 Zunichtemachung oder Schmälerung von Handelsvorteilen aufgrund einer spezifischen
 Verpflichtung betrachtet.
 
-349
+351
 
 0.632.20
 
@@ -16901,10 +16917,15 @@ und für die, die es nach diesem Datum und spätestens am 30. Juni 1996 annehmen
 Kraft treten. Wenn ein Mitglied, dessen Liste diesem Protokoll beigefügt ist,
 es nicht bis zu diesem Datum annimmt, wird der Fall dem Rat für Dienstleistungen vorgelegt, damit dieser ihn überprüft und die notwendigen Vorkehrungen trifft.
 
+4.
+
+Dieses Protokoll wird beim Generaldirektor der Welthandelsorganisation
+hinterlegt. Der Generaldirektor wird jedem Mitglied umgehend eine be-
+
 217
 218
 
-350
+352
 
 AS 1998 2047
 Diese Listen werden in der Amtlichen Sammlung des Bundesrechts nicht veröffentlicht.
@@ -16916,12 +16937,8 @@ Abk. zur Errichtung der WTO
 
 0.632.20
 
-4.
-
-Dieses Protokoll wird beim Generaldirektor der Welthandelsorganisation
-hinterlegt. Der Generaldirektor wird jedem Mitglied umgehend eine bescheinigte Kopie dieses Protokolls und Notifikationen der Annahmen davon
+scheinigte Kopie dieses Protokolls und Notifikationen der Annahmen davon
 gemäss Absatz 3 zustellen.
-
 5.
 
 Dieses Protokoll wird gemäss den Bestimmungen von Artikel 102 der Charta der Vereinten Nationen registriert.
@@ -16929,7 +16946,7 @@ Dieses Protokoll wird gemäss den Bestimmungen von Artikel 102 der Charta der Ve
 Geschehen zu Genf am 6. Oktober 1995 in einer Urschrift in englischer, französischer und spanischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist,
 ausser falls mit Bezug auf die angehängten Listen anders vorgesehen.
 
-351
+353
 
 0.632.20
 
@@ -16984,15 +17001,15 @@ c)
 
 Der Begriff «Dienstleistungen computergestützter Reservierungssysteme
 (CRS)» bezeichnet Dienstleistungen, die mit Hilfe computergestützter Systeme erbracht werden, welche Informationen über die Flugpläne von Luftverkehrsunternehmen, über die Verfügbarkeit von Beförderungskapazitäten
-sowie über Tarife und Tarifregelungen enthalten und mit denen Reservierungen vorgenommen oder Flugtickets ausgestellt werden können.
 
-352
+354
 
 Abk. zur Errichtung der WTO
 
-d)
-
 0.632.20
+
+sowie über Tarife und Tarifregelungen enthalten und mit denen Reservierungen vorgenommen oder Flugtickets ausgestellt werden können.
+d)
 
 Der Begriff «Verkehrsrecht» bezeichnet das Recht, Dienste im Linien- und
 Gelegenheitsluftverkehr zu betreiben und/oder Fluggäste, Fracht und Post
@@ -17001,7 +17018,7 @@ desselben oder über dasselbe zu befördern, einschliesslich des Rechts, die zu
 bedienenden Punkte und Strecken, die anzubietenden Beförderungsarten, die
 bereitzustellenden Kapazitäten, die zu berechnenden Tarife und die Tarifbedingungen sowie die Kriterien für die Benennung von Luftverkehrsunternehmen, unter anderem Anzahl, Eigentum und Kontrolle, festzulegen.
 
-353
+355
 
 0.632.20
 
@@ -17053,20 +17070,19 @@ Dieses Abkommen ist nicht so auszulegen, als verpflichte es ein Mitglied zur
 Offenlegung von Angaben über die Geschäfte und Rechnungsunterlagen
 einzelner Kunden oder sonstiger vertraulicher oder geschützter Informationen, die sich im Besitz öffentlicher Stellen befinden.
 
-3. Anerkennung
-a)
-
-354
-
-Ein Mitglied kann bei der Festlegung, wie seine Finanzdienstleistungen betreffenden Massnahmen anzuwenden sind, aufsichtsrechtliche Massnahmen
-eines anderen Staates anerkennen. Diese Anerkennung kann durch Harmoni-
+356
 
 Abk. zur Errichtung der WTO
 
 0.632.20
 
-sierung oder auf andere Weise erreicht werden und kann auf einer Übereinkunft oder Vereinbarung mit dem betreffenden Staat beruhen oder einseitig
+3. Anerkennung
+a)
+
+Ein Mitglied kann bei der Festlegung, wie seine Finanzdienstleistungen betreffenden Massnahmen anzuwenden sind, aufsichtsrechtliche Massnahmen
+eines anderen Staates anerkennen. Diese Anerkennung kann durch Harmonisierung oder auf andere Weise erreicht werden und kann auf einer Übereinkunft oder Vereinbarung mit dem betreffenden Staat beruhen oder einseitig
 gewährt werden.
+
 b)
 
 Ein Mitglied, das Vertragspartei einer bestehenden oder künftigen Übereinkunft oder Vereinbarung nach Buchstabe a ist, gibt anderen interessierten
@@ -17088,6 +17104,7 @@ anzuerkennen, so findet Artikel VII Absatz 4 Buchstabe b keine Anwendung.
 Sondergruppen zur Beilegung von Streitigkeiten über aufsichtsrechtliche Fragen und
 sonstige finanzielle Angelegenheiten müssen die erforderliche Sachkenntnis über die
 strittige Finanzdienstleistung besitzen.
+
 5. Begriffsbestimmungen
 Für die Zwecke dieses Anhangs gelten folgende Begriffsbestimmungen:
 a)
@@ -17104,8 +17121,7 @@ B) Nichtlebensversicherung
 ii) Rückversicherung und Retrozession
 iii) Versicherungsvermittlung wie Dienstleistungen von Versicherungsmaklern und -vertretern
 iv) versicherungsbezogene Nebendienstleistungen wie Beratung, versicherungsmathematische Dienstleistungen, Risikobewertung und Schadensregulierung
-
-355
+357
 
 0.632.20
 
@@ -17141,7 +17157,7 @@ Software durch die Erbringer anderer Finanzdienstleistungen
 xvi) Beratung, Vermittlung und sonstige Finanznebendienstleistungen im
 Zusammenhang mit allen unter den Ziffern v–xv aufgeführten Tätigkeiten, einschliesslich Kreditauskunft und Kreditwürdigkeitsprüfung, Anlage- und Portfolioforschung und -beratung, Beratung über Akquisitionen, Unternehmensumstrukturierungen sowie Unternehmensstrategien.
 
-356
+358
 
 Abk. zur Errichtung der WTO
 
@@ -17163,6 +17179,12 @@ jedoch eine Stelle, die hauptsächlich mit der Erbringung von Finanzdienstleistu
 ii) eine private Stelle, die Aufgaben wahrnimmt, die normalerweise von
 einer Zentralbank oder Währungsbehörde wahrgenommen werden, solange sie solche Aufgaben ausübt.
 
+359
+
+0.632.20
+
+Zolltarife
+
 Zweiter Anhang über Finanzdienstleistungen
 1 Abweichend von Artikel II dieses Abkommens und von den Absätzen 1 und 2 des
 Anhangs über Befreiungen zu Artikel II kann ein Mitglied innerhalb einer Frist von
@@ -17176,11 +17198,11 @@ Verpflichtungen zu Finanzdienstleistungen verbessern, ändern oder zurücknehmen
 3. Der Rat für Dienstleistungshandel legt die zur Anwendung der Absätze 1 und 2
 erforderlichen Verfahren fest.
 
-357
+360
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 Zweites Protokoll
 betreffend den zweiten Anhang über
@@ -17198,6 +17220,10 @@ Finanzdienstleistungen, die am 15. April 1994 in Marrakesch angenommen wurde,
 In Anbetracht des zweiten Anhangs über Finanzdienstleistungen und der vom Rat
 für Dienstleistungen am 30. Juni 1995 getroffenen Entscheidung über die Anwendung dieses Anhangs,
 beschliessen wie folgt:
+
+219
+220
+
 1.
 
 Eine diesem Protokoll beigefügte Liste über spezifische Verpflichtungen und
@@ -17219,27 +17245,29 @@ Mitglieder, die es vor diesem Datum angenommen haben, während einer anschliesse
 
 Dieses Protokoll wird beim Generaldirektor der WTO hinterlegt. Der Generaldirektor der WTO wird jedem Mitglied der WTO umgehend eine bescheinigte Kopie dieses Protokolls und Notifikationen der Annahmen davon gemäss Absatz 3 zustellen.
 
-219
-220
-
-358
-
 AS 1998 2045
 Diese Listen werden in der Amtlichen Sammlung des Bundesrechts nicht veröffentlicht.
 Sie sind in einem Sonderdruck in französischer Sprache mit dem Titel «Suisse –
 Liste d’engagements spécifiques» zusammengefasst. Dieser ist bei der Eidgenössischen
 Drucksachen- und Materialzentrale, Sektion Bewirtschaftung, 3000 Bern, erhältlich.
 
-Abk. zur Errichtung der WTO
-
-5.
+361
 
 0.632.20
+5.
+
+Zolltarife
 
 Dieses Protokoll wird gemäss den Bestimmungen von Artikel 102 der Charta der Vereinten Nationen registriert.
 
 Geschehen zu Genf am 6. Oktober 1995 in einer Urschrift in englischer, französischer und spanischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist,
 ausser falls mit Bezug auf die angehängten Listen anders vorgesehen.
+
+362
+
+Abk. zur Errichtung der WTO
+
+0.632.20
 
 Anhang zu Verhandlungen über Seeverkehrsdienstleistungen
 1. Artikel II und der Anhang über Befreiungen zu Artikel II einschliesslich des
@@ -17259,6 +17287,12 @@ der Verhandlungsgruppe für Seeverkehrsdienstleistungen.
 3. Nach Abschluss der in Absatz 1 erwähnten Verhandlungen kann ein Mitglied bis
 zum Datum der Durchführung alle oder einen Teil seiner spezifischen Verpflichtungen in diesem Sektor, ungeachtet des Artikels XXI ohne Ausgleichsangebot verbessern, ändern oder zurücknehmen.
 
+363
+
+0.632.20
+
+Zolltarife
+
 Anhang über Telekommunikation
 1. Zielsetzungen
 In Anerkennung der spezifischen Merkmale des Sektors Telekommunikationsdienstleistungen, insbesondere seiner Doppelrolle als eigenständiger Wirtschaftssektor
@@ -17268,14 +17302,8 @@ die Bestimmungen dieses Abkommens in bezug auf Massnahmen zu spezifizieren,
 die den Zugang zu öffentlichen Telekommunikationsnetzen und -dienstleistungen
 und deren Nutzung betreffen. Dementsprechend enthält dieser Anhang Hinweise und
 ergänzende Bestimmungen zum Abkommen.
+
 2. Geltungsbereich
-
-359
-
-0.632.20
-
-Zolltarife
-
 a)
 
 Dieser Anhang gilt für alle Massnahmen eines Mitglieds, die den Zugang zu
@@ -17309,23 +17337,11 @@ bezeichnet der Begriff «öffentliche Telekommunikationsdienstleistung» jede
 Art von Telekommunikationsdienstleistung, die einer ausdrücklichen oder
 tatsächlichen Forderung des Mitglieds gemäss der breiten Öffentlichkeit anzubieten ist. Solche Dienstleistungen können unter anderem Telegraphie, Telephonie und Telex sowie Datenübertragung umfassen, die in der Regel die
 Echtzeit-Übertragung von Informationen eines Teilnehmers zwischen zwei
-oder mehr Punkten beinhaltet, ohne dass auf dem Übertragungsweg inhaltliche oder formale Veränderungen an diesen Informationen vorgenommen
-werden;
-
-c)
-
-bezeichnet der Begriff «öffentliches Telekommunikationsnetz» die öffentliche Infrastruktur, welche die Telekommunikation zwischen zwei oder mehr
-definierten Netzabschlüssen ermöglicht;
-
-d)
-
-bezeichnet der Begriff «unternehmensinterne Kommunikation» diejenigen
-Telekommunikationsdienstleistungen, über die ein Unternehmen intern oder
-mit seinen Tochtergesellschaften, Zweigstellen und – vorbehaltlich der innerstaatlichen Gesetze und sonstigen Vorschriften des betreffenden Mitglieds – seinen verbundenen Unternehmen kommuniziert und diese miteinander kommunizieren. Für diese Zwecke werden die Begriffe «Tochtergesellschaften», «Zweigstellen» und gegebenenfalls «verbundene Unternehmen» von jedem Mitglied selbst definiert. «Unternehmensinterne Kommunikation» im Sinne dieses Anhangs schliesst kommerzielle oder nicht-
+oder mehr Punkten beinhaltet, ohne dass auf dem Übertragungsweg inhaltli-
 
 221
 
-360
+364
 
 Diesem Absatz entsprechend muss jedes Mitglied durch alle erforderlichen Massnahmen
 sicherstellen, dass die Verpflichtungen aufgrund dieses Anhangs in bezug auf Anbieter
@@ -17335,10 +17351,22 @@ Abk. zur Errichtung der WTO
 
 0.632.20
 
-kommerzielle Dienstleistungen aus, die für Unternehmen erbracht werden,
+che oder formale Veränderungen an diesen Informationen vorgenommen
+werden;
+c)
+
+bezeichnet der Begriff «öffentliches Telekommunikationsnetz» die öffentliche Infrastruktur, welche die Telekommunikation zwischen zwei oder mehr
+definierten Netzabschlüssen ermöglicht;
+
+d)
+
+bezeichnet der Begriff «unternehmensinterne Kommunikation» diejenigen
+Telekommunikationsdienstleistungen, über die ein Unternehmen intern oder
+mit seinen Tochtergesellschaften, Zweigstellen und – vorbehaltlich der innerstaatlichen Gesetze und sonstigen Vorschriften des betreffenden Mitglieds – seinen verbundenen Unternehmen kommuniziert und diese miteinander kommunizieren. Für diese Zwecke werden die Begriffe «Tochtergesellschaften», «Zweigstellen» und gegebenenfalls «verbundene Unternehmen» von jedem Mitglied selbst definiert. «Unternehmensinterne Kommunikation» im Sinne dieses Anhangs schliesst kommerzielle oder nichtkommerzielle Dienstleistungen aus, die für Unternehmen erbracht werden,
 welche selbst keine Tochtergesellschaften, Zweigstellen oder verbundene
 Unternehmen sind, oder die Kunden oder potentiellen Kunden angeboten
 werden;
+
 e)
 
 schliessen etwaige Bezugnahmen auf einen Absatz oder Buchstaben dieses
@@ -17352,17 +17380,28 @@ Telekommunikationsnetzen und -dienstleistungen und deren Nutzung betreffen,
 zu solchen Netzen und Dienstleistungen, Informationen über die zuständigen Gremien für die Erstellung und Annahme von Normen, die den Zugang und die Nutzung
 betreffen, Bedingungen für den Anschluss von End- und sonstigen Geräten sowie
 gegebenenfalls Notifizierungs-, Registrierungs- und Lizenzvergabebedingungen.
-5. Zugang zu öffentlichen Telekommunikationsnetzen und -dienstleistungen
-und deren Nutzung
+
+5. Zugang zu öffentlichen Telekommunikationsnetzen und dienstleistungen und deren Nutzung
+a)
 
 222
-
-a)
 
 Jedes Mitglied stellt sicher, dass jedem Dienstleistungserbringer eines anderen Mitglieds zu angemessenen und nichtdiskriminierenden Bedingungen
 das Recht auf Zugang zu öffentlichen Telekommunikationsnetzen und
 -dienstleistungen und auf deren Nutzung für die Erbringung einer in der Liste des betreffenden Mitglieds aufgeführten Dienstleistung eingeräumt wird.
 Diese Pflicht gilt unter anderem für die Buchstaben b–f222.
+
+Es gilt als vereinbart, dass sich der Begriff «nichtdiskriminierend» auf Meistbegünstigung
+und Inländerbehandlung im Sinne dieses Abkommens bezieht und in der für diesen Sektor
+üblichen Auslegungsform verwendet wird als «Bedingungen, die nicht weniger günstig
+sind als diejenigen, die einem anderen Nutzer von gleichen öffentlichen Telekommunikationsnetzen oder -dienstleistungen unter gleichen Umständen eingeräumt
+werden».
+
+365
+
+0.632.20
+
+Zolltarife
 
 b)
 
@@ -17373,22 +17412,10 @@ vorbehaltlich der Buchstaben e und f dafür, dass diese Dienstleistungserbringer
 i) den Kauf oder die Miete und den Anschluss von End- oder sonstigen
 Geräten, die an das Netz angeschlossen werden und die der Dienstleistungserbringer zur Bereitstellung seiner Dienstleistungen benötigt;
 ii) den Anschluss von privaten Mietleitungen oder Privatleitungen an öffentliche Telekommunikationsnetze und -dienstleistungen oder an Leitungen, die ein anderer Dienstleistungserbringer mietet oder besitzt und
-
-Es gilt als vereinbart, dass sich der Begriff «nichtdiskriminierend» auf Meistbegünstigung
-und Inländerbehandlung im Sinne dieses Abkommens bezieht und in der für diesen Sektor
-üblichen Auslegungsform verwendet wird als «Bedingungen, die nicht weniger günstig
-sind als diejenigen, die einem anderen Nutzer von gleichen öffentlichen Telekommunikationsnetzen oder -dienstleistungen unter gleichen Umständen eingeräumt
-werden».
-
-361
-
-0.632.20
-
-Zolltarife
-
 iii) die Erbringung von Dienstleistungen nach Betriebsprotokollen ihrer
 Wahl, die nicht zur Bereitstellung von Telekommunikationsnetzen und
 -dienstleistungen für die breite Öffentlichkeit erforderlich sind.
+
 c)
 
 Jedes Mitglied stellt sicher, dass Dienstleistungserbringer eines anderen
@@ -17418,6 +17445,12 @@ iii) sicherzustellen, dass die Dienstleistungserbringer eines anderen Mitglieds 
 Liste des betreffenden Mitglieds aufgeführten Verpflichtungen hierzu
 berechtigt sind.
 
+366
+
+Abk. zur Errichtung der WTO
+
+0.632.20
+
 f)
 
 Unter der Voraussetzung, dass die Kriterien nach Buchstabe e erfüllt sind,
@@ -17427,18 +17460,12 @@ solcher Dienstleistungen;
 ii) eine Verpflichtung zur Verwendung spezifischer technischer Schnittstellen, einschliesslich entsprechender Protokolle, für den Verbund mit
 derartigen Netzen und Dienstleistungen;
 iii) falls notwendig, Anforderungen an die Interoperabilität solcher Dienstleistungen im Hinblick auf die Erreichung der in Abschnitt 7 Buchstabe a aufgeführten Ziele;
-
-362
-
-Abk. zur Errichtung der WTO
-
-0.632.20
-
 iv) die Allgemeinzulassung von End- und sonstigen Geräten, die an das
 Netz angeschlossen werden, und technische Bedingungen für den Anschluss dieser Geräte an solche Netze;
 v) Einschränkungen des Verbunds von privaten Mietleitungen oder Privatleitungen mit diesen Netzen bzw. Dienstleistungen oder mit Leitungen,
 die ein anderer Dienstleistungserbringer mietet oder besitzt, oder
 vi) die Notifizierung, Registrierung und Lizenzvergabe.
+
 g)
 
 Ungeachtet der vorhergehenden Absätze dieses Abschnitts kann ein Entwicklungsland-Mitglied seinem Entwicklungsstand angepasste Bedingungen
@@ -17464,9 +17491,14 @@ c)
 
 In Zusammenarbeit mit den zuständigen internationalen Organisationen stellen die Mitglieder den Entwicklungsländern nach Möglichkeit Informationen
 über Telekommunikationsdienstleistungen und über Entwicklungen in der
+367
+
+0.632.20
+
+Zolltarife
+
 Kommunikations- und Informationstechnologie zur Verfügung, um sie beim
 Ausbau ihres inländischen Telekommunikationssektors zu unterstützen.
-
 d)
 
 Die Mitglieder prüfen insbesondere die Möglichkeiten der am wenigsten
@@ -17478,17 +17510,18 @@ a)
 
 Die Mitglieder erkennen die Bedeutung internationaler Normen für die
 weltweite Kompatibilität und Interoperabilität von Telekommunikationsnetzen und -dienstleistungen an und verpflichten sich, solche Normen durch die
-363
-
-0.632.20
-
-Zolltarife
-
 Tätigkeit der zuständigen internationalen Gremien, einschliesslich der Internationalen Fernmeldeunion und der Internationalen Organisation für Normung, zu unterstützen.
+
 b)
 
 Die Mitglieder erkennen die Rolle an, die zwischenstaatliche und nichtstaatliche Organisationen und Übereinkünfte, insbesondere die Internationale
 Fernmeldeunion, für den leistungsfähigen Betrieb inländischer und weltweiter Telekommunikationsdienste spielen. Die Mitglieder treffen gegebenenfalls Vorkehrungen für Konsultationen mit solchen Organisationen zu Fragen, die sich aus der Durchführung dieses Anhangs ergeben.
+
+368
+
+Abk. zur Errichtung der WTO
+
+0.632.20
 
 Anhang zu Verhandlungen über
 Basis-Telekommunikationsdienstleistungen
@@ -17507,11 +17540,11 @@ der Verhandlungsgruppe für Basis-Telekommunikationsdienstleistungen.
 2. Absatz 1 gilt nicht für eine spezifische Verpflichtung in bezug auf BasisTelekommunikationsdienstleistungen, die in der Liste eines Mitglieds aufgeführt
 sind.
 
-364
-
-Abk. zur Errichtung der WTO
+369
 
 0.632.20
+
+Zolltarife
 
 Viertes Protokoll
 betreffend den Anhang zu Verhandlungen
@@ -17531,10 +17564,6 @@ Entscheidung über die Verhandlungen im Bereich der Telekommunikation, die am
 15. April 1994 in Marrakesch angenommen wurde,
 In Anbetracht der Beilage über die Verhandlungen im Telekommunikationsbereich,
 beschliessen wie folgt:
-
-223
-224
-
 1.
 
 Beim Inkrafttreten dieses Protokolls soll eine diesem Protokoll beigefügte
@@ -17558,18 +17587,22 @@ zum 1. Januar 1998 über dessen Inkrafttreten entscheiden.
 
 Dieses Protokoll wird beim Generaldirektor der WTO hinterlegt. Der Generaldirektor der WTO wird jedem Mitglied der WTO umgehend eine bescheinigte Kopie dieses Protokolls und Notifikationen der Annahmen davon zustellen.
 
+223
+224
+
+370
+
 AS 1998 2049
 Diese Listen werden in der Amtlichen Sammlung des Bundesrechts nicht veröffentlicht.
 Sie sind in einem Sonderdruck in französischer Sprache mit dem Titel «Suisse –
 Liste d’engagements spécifiques» zusammengefasst. Dieser ist bei der Eidgenössischen
 Drucksachen- und Materialzentrale, Sektion Bewirtschaftung, 3000 Bern, erhältlich.
 
-365
+Abk. zur Errichtung der WTO
 
-0.632.20
 5.
 
-Zolltarife
+0.632.20
 
 Dieses Protokoll wird gemäss den Bestimmungen von Artikel 102 der Charta der Vereinten Nationen registriert.
 
@@ -17577,16 +17610,17 @@ Geschehen zu Genf am 15. April 1997 in einer Urschrift in englischer, französis
 und spanischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, ausser
 falls mit Bezug auf die angehängten Listen anders vorgesehen.
 
-366
-
-Abk. zur Errichtung der WTO
+371
 
 0.632.20
-Anhang 1C
+
+Zolltarife
+
+Anhang 1C225
 
 Abkommen
 über handelsbezogene Aspekte
-der Rechte an geistigem Eigentum
+der Rechte an geistigem Eigentum (TRIPS)
 
 Teil I
 
@@ -17635,11 +17669,16 @@ Vermeidung und Beilegung von Streitigkeiten
 Teil VI Übergangsbestimmungen
 Teil VII Institutionelle Bestimmungen; Schlussbestimmungen
 
-367
+225
+
+372
+
+Bereinigt gemäss Beschluss WT/L/641 des Generalrats der WTO am 6. Dez. 2005, in
+Kraft getreten für die Schweiz am 23. Jan. 2017 (AS 2017 679).
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 Abkommen über handelsbezogene Aspekte der Rechte
 an geistigem Eigentum
@@ -17686,11 +17725,11 @@ der WTO und der Weltorganisation für geistiges Eigentum (im folgenden «WIPO»
 genannt) sowie anderen einschlägigen internationalen Organisationen herzustellen –
 sind wie folgt übereingekommen:
 
-368
-
-Abk. zur Errichtung der WTO
+373
 
 0.632.20
+
+Zolltarife
 
 Teil I
 Allgemeine Bestimmungen und Grundsätze
@@ -17705,12 +17744,12 @@ sind dazu aber nicht verpflichtet. Es steht den Mitgliedern frei, die geeignete 
 2. Der Begriff «geistiges Eigentum» im Sinne dieses Abkommens umfasst alle
 Arten des geistigen Eigentums, die Gegenstand der Abschnitte 1–7 von Teil II sind.
 3. Die Mitglieder gewähren den Staatsangehörigen der anderen Mitglieder die in
-diesem Abkommen vorgesehene Behandlung.225 In bezug auf das betreffende Recht
+diesem Abkommen vorgesehene Behandlung.226 In bezug auf das betreffende Recht
 an geistigem Eigentum sind unter den Staatsangehörigen der anderen Mitglieder
 diejenigen natürlichen oder juristischen Personen zu verstehen, welche die Voraussetzungen für die Schutzfähigkeit der Pariser Verbandsübereinkunft (1967), der
 Berner Übereinkunft (1971), des Rom-Abkommens und des Vertrags über den
 Schutz des geistigen Eigentums an integrierten Schaltkreisen erfüllen würden, wenn
-alle Mitglieder der WTO Mitglieder dieser Übereinkünfte wären.226 Ein Mitglied,
+alle Mitglieder der WTO Mitglieder dieser Übereinkünfte wären.227 Ein Mitglied,
 das von den in Artikel 5 Absatz 3 oder in Artikel 6 Absatz 2 des Rom-Abkommens
 vorgesehenen Möglichkeiten Gebrauch macht, nimmt eine Notifikation gemäss
 diesen Bestimmungen an den Rat für handelsbezogene Aspekte der Rechte an geistigem Eigentum («Rat für TRIPS») vor.
@@ -17721,13 +17760,13 @@ Art. 2
 1. In bezug auf die Teile II, III und IV dieses Abkommens befolgen die Mitglieder
 die Artikel 1–12 sowie 19 der Pariser Verbandsübereinkunft (1967).
 
-225
+226
 
 «Staatsangehöriger» im Sinne dieser Abkommens ist im Fall eines eigenen Zollgebiets,
 das Mitglied der WTO ist, eine natürliche oder juristische Person, die ihren Wohnsitz oder
 eine tatsächliche und effektive gewerbliche oder geschäftliche Niederlassung in diesem
 Zollgebiet hat.
-226 In diesem Abkommen bedeutet «Pariser Verbandsübereinkunft» die Pariser Verbandübereinkunft zum Schutz des gewerblichen Eigentums; «Pariser Verbandsübereinkunft
+227 In diesem Abkommen bedeutet «Pariser Verbandsübereinkunft» die Pariser Verbandübereinkunft zum Schutz des gewerblichen Eigentums; «Pariser Verbandsübereinkunft
 (1967)» bedeutet die Stockholmer Fassung dieser Übereinkunft vom 14. Juli 1967 (SR
 0.232.04). «Berner Übereinkunft» bedeutet die Berner Übereinkunft zum Schutz von
 Werken der Literatur und Kunst; «Berner Übereinkunft (1971)» bedeutet die Pariser Fassung dieser Übereinkunft vom 24. Juli 1971 (SR 0.231.15). «Rom-Abkommen» bedeutet
@@ -17736,11 +17775,11 @@ Sendeunternehmen. «Vertrag über den Schutz des geistigen Eigentums an integrie
 Schaltkreisen» (IPIC-Vertrag) bedeutet den am 26. Mai 1989 in Washington angenommenen Vertrag über den Schutz des geistigen Eigentums an integrierten Schaltkreisen.
 «WTO-Abkommen» bedeutet das Abkommen zur Errichtung der Welthandelsorganisation.
 
-369
+374
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 2. Die Teile I–IV dieses Abkommens setzen die nach der Pariser Verbandsübereinkunft, der Berner Übereinkunft, dem Rom-Abkommen und dem Vertrag über den
 Schutz des geistigen Eigentums an integrierten Schaltkreisen bestehenden Verpflichtungen der Mitglieder untereinander nicht ausser Kraft.
@@ -17750,7 +17789,7 @@ Inländerbehandlung
 
 1. Die Mitglieder gewähren den Staatsangehörigen der anderen Mitglieder eine
 Behandlung, die diese gegenüber ihren eigenen Staatsangehörigen in bezug auf den
-Schutz227 des geistigen Eigentums nicht benachteiligt, vorbehaltlich der bereits in
+Schutz228 des geistigen Eigentums nicht benachteiligt, vorbehaltlich der bereits in
 der Pariser Verbandsübereinkunft (1967), der Berner Übereinkunft (1971), dem
 Rom-Abkommen oder dem Vertrag über den Schutz des geistigen Eigentums an
 integrierten Schaltkreisen vorgesehenen Ausnahmen. In bezug auf die ausübenden
@@ -17772,6 +17811,9 @@ anderen Landes gewährt, unmittelbar und bedingungslos den Staatsangehörigen al
 anderen Mitglieder gewährt. Von dieser Verpflichtung ausgenommen sind Vorteile,
 Vergünstigungen, Vorrechte und Befreiungen, die von einem Mitglied gewährt
 werden und
+
+228
+
 a)
 
 die sich aus internationalen Übereinkünften über Rechtshilfe oder Vollstreckung ableiten, die allgemeiner Art sind und sich nicht vor allem auf den
@@ -17781,17 +17823,15 @@ b)
 
 die im Einklang mit den Bestimmungen der Berner Übereinkunft (1971) oder des Rom-Abkommens gewährt werden, die zulassen, dass die gewährte
 
-227
-
-370
-
 Im Sinne der Artikel 3 und 4 schliesst «Schutz» die Angelegenheiten ein, welche die Verfügbarkeit, den Erwerb, den Umfang, die Aufrechterhaltung und die Durchsetzung der
 Rechte an geistigem Eigentum betreffen, sowie diejenigen Angelegenheiten, welche die
 Ausübung der in diesem Abkommen ausdrücklich behandelten Rechte an geistigem Eigentum betreffen.
 
-Abk. zur Errichtung der WTO
+375
 
 0.632.20
+
+Zolltarife
 
 Behandlung nicht von der Inländerbehandlung, sondern von der in einem
 anderen Land gewährten Behandlung abhängig gemacht wird;
@@ -17845,11 +17885,11 @@ können nötig sein, um den Missbrauch von Rechten an geistigem Eigentum durch
 den Rechtsinhaber oder den Rückgriff auf Praktiken, die den Handel unangemessen
 beschränken oder den internationalen Technologietransfer nachteilig beeinflussen,
 zu verhindern.
-371
+376
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 Teil II
 Normen über die Verfügbarkeit, den Umfang und die Ausübung der
@@ -17896,13 +17936,12 @@ Lebensdauer einer natürlichen Person berechnet, so muss die Schutzdauer mindest
 oder, falls es innerhalb von 50 Jahren seit der Herstellung des Werkes zu keiner
 erlaubten Veröffentlichung kommt, 50 Jahre, vom Ende des Jahres der Herstellung
 an gerechnet, betragen.
-372
-
-Abk. zur Errichtung der WTO
-
-Art. 13
+377
 
 0.632.20
+Art. 13
+
+Zolltarife
 
 Beschränkungen und Ausnahmen
 
@@ -17941,11 +17980,11 @@ Dauer des aufgrund von Absatz 3 zu gewährenden Schutzes muss mindestens
 Rechte in dem vom Rom-Abkommen zugelassenen Umfang Bedingungen, Beschränkungen, Ausnahmen und Vorbehalte vorsehen. Jedoch findet Artikel 18 der
 Berner Übereinkunft (1971) sinngemäss auch auf die Rechte der ausübenden Künstler und der Hersteller von Tonträgern an Tonträgern Anwendung.
 
-373
+378
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 Abschnitt 2:
 Marken
@@ -17986,11 +18025,11 @@ Benutzung vorzusehen.
 2. Artikel 6bis der Pariser Verbandsübereinkunft (1967) findet sinngemäss auf
 Dienstleistungen Anwendung. Bei der Entscheidung, ob eine Marke notorisch bekannt ist, berücksichtigen die Mitglieder die Bekanntheit der Marke im betreffenden
 
-374
-
-Abk. zur Errichtung der WTO
+379
 
 0.632.20
+
+Zolltarife
 
 Teil der Öffentlichkeit, einschliesslich der Bekanntheit im betreffenden Mitgliedstaat, die infolge der Werbung für die Marke erlangt wurde.
 3. Artikel 6bis der Pariser Verbandsübereinkunft (1967) findet sinngemäss auf
@@ -18035,11 +18074,11 @@ Benutzung auf eine Weise, die ihre Kraft zur Unterscheidung der Waren oder
 Dienstleistungen eines Unternehmens von denen anderer Unternehmen beeinträchtigt. Dies schliesst nicht das Erfordernis aus, die Marke, welche das die Waren oder
 Dienstleistungen herstellende Unternehmen kennzeichnet, zusammen, aber ohne
 
-375
+380
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 Verbindung mit der Marke zu benutzen, welche die betreffenden besonderen Waren
 oder Dienstleistungen dieses Unternehmens unterscheidet.
@@ -18085,13 +18124,12 @@ irrezuführen.
 4. Der Schutz nach den Absätzen 1, 2 und 3 kann auch gegen geographische Angaben angewandt werden, die zwar hinsichtlich des Ursprungsgebiets, der Ursprungsregion oder des Ursprungsorts der Waren dem Buchstaben nach wahr sind, in der
 Öffentlichkeit aber den falschen Eindruck hervorrufen, dass die Waren ihren Ursprung in einem anderen Gebiet haben.
 
-376
-
-Abk. zur Errichtung der WTO
-
-Art. 23
+381
 
 0.632.20
+Art. 23
+
+Zolltarife
 
 Zusätzlicher Schutz für geographische Angaben für Weine und
 Spirituosen
@@ -18102,7 +18140,7 @@ geographische Angabe bezeichneten Ort haben, oder dass geographische Angaben
 zur Kennzeichnung von Spirituosen für Spirituosen verwendet werden, die ihren
 Ursprung nicht in dem durch die betreffende geographische Angabe bezeichneten
 Ort haben, selbst wenn der wahre Ursprung der Waren angegeben oder die geographische Angabe in der Übersetzung verwendet oder von Ausdrücken wie «Art»,
-«Typ», «Stil», «Imitation» oder ähnlichem begleitet wird.228
+«Typ», «Stil», «Imitation» oder ähnlichem begleitet wird.229
 2. Die Eintragung einer Marke für Weine, die eine geographische Angabe enthält
 oder aus ihr besteht, durch die Weine gekennzeichnet werden, oder einer Marke für
 Spirituosen, die eine geographische Angabe enthält oder aus ihr besteht, durch die
@@ -18132,15 +18170,15 @@ des WTO-Abkommens statt. Alle Fragen, welche die Einhaltung der sich aus diesen
 Bestimmungen ergebenden Verpflichtungen betreffen, können dem Rat zur Kenntnis
 gebracht werden; dieser konsultiert auf Antrag eines Mitglieds ein oder mehrere
 Mitglieder zu den Fragen, bei denen es nicht möglich war, durch zweiseitige oder
-228
+229
+
+382
 
 Abweichend von Artikel 42 Satz 1 können die Mitglieder in bezug auf diese Verpflichtungen statt dessen die Durchsetzung durch Verwaltungsmassnahmen vorsehen.
 
-377
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 mehrseitige Konsultationen zwischen den betroffenen Mitgliedern eine befriedigende Lösung zu finden. Der Rat trifft die Massnahmen, die vereinbart worden sind, um
 das Funktionieren dieses Abschnitts zu erleichtern und die Erreichung seiner Ziele
@@ -18187,11 +18225,11 @@ geworden ist, sofern die geographische Angabe nicht bösgläubig verwendet oder
 eingetragen wird.
 8. Dieser Abschnitt beeinträchtigt nicht das Recht einer Person, im geschäftlichen
 Verkehr ihren Namen oder den Namen ihres Geschäftsvorgängers zu verwenden,
-378
-
-Abk. zur Errichtung der WTO
+383
 
 0.632.20
+
+Zolltarife
 
 sofern dieser Name nicht in einer die Öffentlichkeit irreführenden Weise verwendet
 wird.
@@ -18230,11 +18268,11 @@ Musters unangemessen beeinträchtigen und dabei die berechtigten Interessen Drit
 berücksichtigt werden.
 3. Die Schutzdauer muss mindestens zehn Jahre betragen.
 
-379
+384
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 Abschnitt 5:
 Patente
@@ -18245,7 +18283,7 @@ Patentfähiger Gegenstand
 1. Vorbehaltlich der Absätze 2 und 3 werden Patente für Erfindungen, ob es sich um
 Erzeugnisse oder Verfahren handelt, auf allen Gebieten der Technik erteilt, sofern
 sie neu sind, auf einer erfinderischen Tätigkeit beruhen und gewerblich anwendbar
-sind.229 Vorbehaltlich des Artikels 65 Absatz 4, des Artikels 70 Absatz 8 und des
+sind.230 Vorbehaltlich des Artikels 65 Absatz 4, des Artikels 70 Absatz 8 und des
 Absatzes 3 erfolgt die Erteilung von Patenten und die Ausübung von Patentrechten
 unabhängig vom Ort der Erfindung, vom Gebiet der Technik oder davon, ob die
 Erzeugnisse eingeführt oder im Land selber hergestellt werden.
@@ -18276,25 +18314,25 @@ a)
 
 wenn der Gegenstand des Patents ein Erzeugnis ist, Dritten zu untersagen,
 ohne Zustimmung des Inhabers folgende Handlungen vorzunehmen: das
-Herstellen, das Benutzen, das Anbieten, das Verkaufen und die diesen Zwecken dienende Einfuhr230 des Erzeugnisses;
+Herstellen, das Benutzen, das Anbieten, das Verkaufen und die diesen Zwecken dienende Einfuhr231 des Erzeugnisses;
 
 b)
 
 wenn der Gegenstand des Patents ein Verfahren ist, Dritten zu untersagen,
 ohne Zustimmung des Inhabers das Verfahren anzuwenden und folgende
 
-229
+230
 
 Für die Zwecke dieses Artikels können die Mitglieder die Ausdrücke «erfinderische Tätigkeit» und «gewerblich anwendbar» als Synonyme der Ausdrücke «nicht naheliegend»
 beziehungsweise «nützlich» betrachten.
-230 Dieses Recht unterliegt wie alle anderen nach diesem Abkommen gewährten Rechte in
+231 Dieses Recht unterliegt wie alle anderen nach diesem Abkommen gewährten Rechte in
 Bezug auf Benutzung, Verkauf, Einfuhr oder sonstiges Verbreiten von Waren den Bestimmungen von Artikel 6.
 
-380
-
-Abk. zur Errichtung der WTO
+385
 
 0.632.20
+
+Zolltarife
 
 Handlungen vorzunehmen: das Benutzen, das Anbieten, das Verkaufen und
 die diesen Zwecken dienende Einfuhr zumindest des durch das Verfahren
@@ -18322,12 +18360,9 @@ Art. 31
 
 Sonstige Benutzung ohne Erlaubnis des Rechtsinhabers
 
-Lässt das Recht eines Mitglieds die sonstige Benutzung231 des Gegenstands eines
+Lässt das Recht eines Mitglieds die sonstige Benutzung232 des Gegenstands eines
 Patents ohne Erlaubnis des Rechtsinhabers zu, einschliesslich der Benutzung durch
 die Regierung oder durch von der Regierung ermächtigte Dritte, so sind die folgenden Bestimmungen zu beachten:
-
-231
-
 a)
 
 Die Erlaubnis zu einer solchen Benutzung ist nach den Umständen des Einzelfalls zu prüfen;
@@ -18341,13 +18376,15 @@ der öffentlichen, nichtgewerblichen Benutzung auf dieses Erfordernis verzichten
 dies durchführbar ist. Wenn im Fall der öffentlichen, nichtgewerblichen Benutzung die Regierung oder der Unternehmer, ohne eine Patentnachforschung vorgenommen zu haben, weiss oder aufgrund der Umstände wissen
 muss, dass ein gültiges Patent von der oder für die Regierung benutzt wird
 
+232
+
+386
+
 «Sonstige Benutzung» ist eine andere als die nach Artikel 30 erlaubte Benutzung.
 
-381
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 oder benutzt werden wird, ist der Rechtsinhaber umgehend zu benachrichtigen;
 c)
@@ -18406,11 +18443,11 @@ wird eine solche Benutzung erlaubt, um die Verwertung eines Patents
 («zweites Patent») zu ermöglichen, das nicht verwertet werden kann, ohne
 ein anderes Patent («erstes Patent») zu verletzen, so gelten zusätzlich folgende Bedingungen:
 
-382
-
-Abk. zur Errichtung der WTO
+387
 
 0.632.20
+
+Zolltarife
 
 i)
 
@@ -18422,6 +18459,44 @@ Bedingungen eine Gegenlizenz für die Benutzung der im zweiten Patent
 beanspruchten Erfindung zu erhalten; und
 iii) die Benutzungserlaubnis betreffend das erste Patent ist nicht übertragbar, es sei denn, dass sie zusammen mit dem zweiten Patent übertragen
 wird.
+Art. 31bis
+1. Die Verpflichtungen eines exportierenden Mitglieds im Sinne von Artikel 31
+Buchstabe f gelten nicht für Zwangslizenzen, soweit diese für die Zwecke der Produktion eines oder mehrerer pharmazeutischer Produkte und für deren Export in ein
+oder mehrere anspruchsberechtigte importierende Mitglieder erteilt werden und den
+in Absatz 2 des Anhangs beschriebenen Modalitäten entsprechen.
+2. Wird von einem exportierenden Mitglied eine Zwangslizenz im Rahmen des in
+diesem Artikel und im Anhang beschriebenen Systems erteilt, so ist diesem Mitglied
+eine angemessene Vergütung nach Artikel 31 Buchstabe h zu entrichten, die dem
+wirtschaftlichen Wert Rechnung trägt, den die vom exportierenden Mitglied erlaubte
+Nutzung des Patents für das importierende Mitglied hat. Wird auch im anspruchsberechtigten importierenden Mitglied eine Zwangslizenz für diese Produkte erteilt, so
+gilt für dieses Mitglied die Verpflichtung aus Artikel 31 Buchstabe h nicht, soweit
+für diese Produkte im exportierenden Mitglied eine Vergütung nach dem ersten Satz
+dieses Absatzes entrichtet worden ist.
+3. Im Hinblick auf die Nutzung der Skalenerträge mit dem Ziel, die Kaufkraft für
+pharmazeutische Produkte zu verbessern und die lokale Produktion solcher Produkte
+zu erleichtern: Gehört ein Entwicklungsland oder ein am wenigsten entwickeltes
+Land, das WTO-Mitglied ist, einem regionalen Handelsabkommen an im Sinne von
+Artikel XXIV des GATT 1994 und im Sinne des Beschlusses vom 28. November
+1979 zur differenzierten und günstigeren Behandlung, Gegenseitigkeit und verstärkten Teilnahme der Entwicklungsländer (L/4903) und zählen mindestens die Hälfte
+der gegenwärtigen Mitglieder dieses Handelsabkommens nach der Liste der Vereinten Nationen zu den am wenigsten entwickelten Ländern, so gilt die Verpflichtung
+dieses Mitglieds nach Artikel 31 Buchstabe f nicht für den Export von in diesem
+Mitglied unter Zwangslizenz produzierten oder importierten pharmazeutischen
+Produkten in die Märkte der anderen Entwicklungs- oder am wenigsten entwickelten
+Länder dieses regionalen Handelsabkommens, welche die gleichen Probleme im
+Bereich der öffentlichen Gesundheit haben. Dies soll die Territorialität der betroffenen Patentrechte nicht beeinträchtigen.
+4. Die Mitglieder fechten Massnahmen, die in Übereinstimmung mit den Bestimmungen dieses Artikels und des Anhangs nach Artikel XXIII Absatz 1 Buchstaben b
+und c des GATT 1994 getroffen wurden, nicht an.
+5. Dieser Artikel und der Anhang beeinträchtigen weder die Rechte, Verpflichtungen und Flexibilitäten, über welche die Mitglieder kraft der Bestimmungen dieses
+388
+
+Abk. zur Errichtung der WTO
+
+0.632.20
+
+Abkommens mit Ausnahme von Artikel 31 Buchstaben f und h verfügen, einschliesslich derjenigen, die durch die Erklärung zum TRIPS-Abkommen und zur
+öffentlichen Gesundheit (WT/MIN(01)/DEC/2) wieder bestätigt wurden, noch deren
+Auslegung. Sie beeinträchtigen auch nicht das Ausmass, in dem die im Rahmen
+einer Zwangslizenz produzierten pharmazeutischen Produkte im Sinne der Bestimmungen von Artikel 31 Buchstabe f exportiert werden können.
 Art. 32
 
 Widerruf/Nichtigerklärung
@@ -18432,7 +18507,7 @@ Art. 33
 
 Schutzdauer
 
-Die Schutzdauer muss mindestens zwanzig Jahre vom Tag der Anmeldung an betragen.232
+Die Schutzdauer muss mindestens zwanzig Jahre vom Tag der Anmeldung an betragen.233
 Art. 34
 
 Verfahrenspatente: Beweislast
@@ -18457,20 +18532,19 @@ Bemühungen nicht gelungen, das tatsächlich angewandte Verfahren festzustellen.
 2. Es steht den Mitgliedern frei vorzusehen, dass die Beweislast nach Absatz 1 dem
 angeblichen Zuwiderhandelnden nur dann auferlegt wird, wenn die unter Buchstabe a genannte Bedingung erfüllt ist, oder nur dann, wenn die unter Buchstabe b
 genannte Bedingung erfüllt ist.
+3. Bei der Erbringung des Beweises des Gegenteils ist das berechtigte Interesse des
+Beklagten am Schutz seiner Fabrikations- und Geschäftsgeheimnisse zu berücksichtigen.
 
-232
+233
 
 Es herrscht Einigkeit darüber, dass diejenigen Mitglieder, deren System kein Hauptpatent
 kennt, vorsehen können, dass die Schutzdauer ab dem Tag der Anmeldung im Hauptpatentsystem gerechnet wird.
 
-383
+389
 
 0.632.20
 
 Zolltarife
-
-3. Bei der Erbringung des Beweises des Gegenteils ist das berechtigte Interesse des
-Beklagten am Schutz seiner Fabrikations- und Geschäftsgeheimnisse zu berücksichtigen.
 
 Abschnitt 6:
 Layout-Designs (Topographien) integrierter Schaltkreise
@@ -18487,7 +18561,7 @@ Art. 36
 Schutzumfang
 
 Vorbehaltlich des Artikels 37 Absatz 1 betrachten die Mitglieder die folgenden
-Handlungen als rechtswidrig, wenn sie ohne Erlaubnis des Rechtsinhabers233 vorgenommen werden: die Einfuhr, das Verkaufen oder das sonstige Verbreiten eines
+Handlungen als rechtswidrig, wenn sie ohne Erlaubnis des Rechtsinhabers234 vorgenommen werden: die Einfuhr, das Verkaufen oder das sonstige Verbreiten eines
 geschützten Layout-Designs, eines integrierten Schaltkreises, in dem ein geschütztes
 Layout-Design enthalten ist, oder einer Ware, in der ein solcher integrierter Schaltkreis enthalten ist, zu gewerblichen Zwecken, allerdings nur soweit sie weiterhin ein
 rechtswidrig nachgebildetes Layout-Design enthält.
@@ -18505,22 +18579,22 @@ Bestand vornehmen darf, jedoch an den Rechtsinhaber einen Betrag zu zahlen hat,
 der einer angemessenen Lizenzgebühr entspricht, wie sie aufgrund eines frei ausgehandelten Lizenzvertrags über ein solches Layout-Design zu zahlen wäre.
 2. Die in Artikel 31 Buchstaben a–k aufgeführten Bedingungen sind im Fall von
 Zwangslizenzen an Layout-Designs oder ihrer Benutzung durch oder für die Regierung ohne Erlaubnis des Rechtsinhabers sinngemäss anwendbar.
-233
+Art. 38
 
-384
+Schutzdauer
+
+1. In den Mitgliedstaaten, in denen die Eintragung als Schutzvoraussetzung vorgeschrieben ist, muss die Schutzdauer für Layout-Designs mindestens 10 Jahre vom
+234
+
+390
 
 Der Begriff «Rechtsinhaber» in diesem Abschnitt ist gleichbedeutend mit dem Begriff
 «Inhaber des Rechts» im IPIC-Vertrag.
 
 Abk. zur Errichtung der WTO
 
-Art. 38
-
 0.632.20
 
-Schutzdauer
-
-1. In den Mitgliedstaaten, in denen die Eintragung als Schutzvoraussetzung vorgeschrieben ist, muss die Schutzdauer für Layout-Designs mindestens 10 Jahre vom
 Tag der Anmeldung an oder seit der ersten gewerblichen Verwertung, wo auch
 immer auf der Welt diese stattfindet, betragen.
 2. In den Mitgliedstaaten, in denen die Eintragung nicht als Schutzvoraussetzung
@@ -18539,7 +18613,7 @@ Mitglieder vertrauliche Informationen nach Massgabe von Absatz 2 und dem Staat
 oder den staatlichen Stellen vorgelegte Angaben nach Massgabe von Absatz 3.
 2. Natürliche und juristische Personen haben die Möglichkeit zu untersagen, dass
 Informationen, die sich rechtmässig in ihrer Verfügungsgewalt befinden, ohne ihre
-Zustimmung in einer gegen die redliche Geschäftspraxis verstossenden Weise234
+Zustimmung in einer gegen die redliche Geschäftspraxis verstossenden Weise235
 Dritten preisgegeben oder von diesen erworben oder verwendet werden, solange
 diese Informationen
 a)
@@ -18560,20 +18634,22 @@ rechtmässig befinden.
 3. Schreiben die Mitglieder als Voraussetzung für die Marktzulassung von pharmazeutischen oder agrochemischen Erzeugnissen, in denen neue chemische Stoffe
 verwendet werden, die Vorlage vertraulicher Testergebnisse oder sonstiger Angaben
 vor, deren Erstellung erhebliche Anstrengungen erfordert, so schützen sie diese
-234
+Angaben vor unlauterer gewerblicher Verwendung. Darüber hinaus schützen die
+Mitglieder diese Angaben vor Preisgabe, sofern diese nicht zum Schutz der Öffent-
+
+235
 
 Im Sinne dieser Bestimmung wird unter «eine gegen die redliche Geschäftspraxis verstossende Weise» zumindest eine Verhaltensweise wie Vertragsverletzung, Verletzung der
 Geheimhaltungspflicht und Verleitung hierzu verstanden, die den Erwerb vertraulicher Informationen durch Dritte einschliesst, die wussten oder grob fahrlässig nicht wussten,
 dass eine solche Verhaltensweise beim Erwerb eine Rolle spielte.
 
-385
+391
 
 0.632.20
 
 Zolltarife
 
-Angaben vor unlauterer gewerblicher Verwendung. Darüber hinaus schützen die
-Mitglieder diese Angaben vor Preisgabe, sofern diese nicht zum Schutz der Öffentlichkeit notwendig ist oder sofern nicht Massnahmen zum Schutz der Angaben vor
+lichkeit notwendig ist oder sofern nicht Massnahmen zum Schutz der Angaben vor
 unlauterer gewerblicher Verwendung getroffen werden.
 
 Abschnitt 8:
@@ -18604,7 +18680,8 @@ anderen Mitgliedstaat ein Verfahren wegen einer angeblichen Verletzung der den
 Gegenstand dieses Abschnitts betreffenden Gesetze und sonstigen Vorschriften
 dieses anderen Mitglieds eingeleitet wurde, gibt das andere Mitglied auf Ersuchen
 Gelegenheit zu Konsultationen zu den Bedingungen nach Absatz 3.
-386
+
+392
 
 Abk. zur Errichtung der WTO
 
@@ -18637,7 +18714,7 @@ durchzusetzen. Dieser Teil begründet keine Verpflichtung, ein eigenes, von der
 Durchsetzung des Rechts im allgemeinen getrenntes gerichtliches System zur
 Durchsetzung der Rechte an geistigem Eigentum vorzusehen.
 
-387
+393
 
 0.632.20
 
@@ -18649,7 +18726,7 @@ Art. 42
 
 Gerechte und billige Verfahren
 
-Die Mitglieder machen den Rechtsinhabern235 Zivilverfahren für die Durchsetzung
+Die Mitglieder machen den Rechtsinhabern236 Zivilverfahren für die Durchsetzung
 der unter dieses Abkommen fallenden Rechte an geistigem Eigentum zugänglich.
 Die beklagte Partei hat Anspruch auf rechtzeitige schriftliche Benachrichtigung, die
 genügend Einzelheiten einschliesslich der Anspruchsgrundlage enthalten muss. Den
@@ -18682,9 +18759,9 @@ erworben oder bestellt wird, bevor sie weiss oder aufgrund der Umstände wissen
 muss, dass der Handel mit diesem Gegenstand ein Recht an geistigem Eigentum
 verletzt.
 
-235
+236
 
-388
+394
 
 In diesem Teil gelten als «Rechtsinhaber» auch Verbände und Vereinigungen, die rechtlich befugt sind, solche Rechte geltend zu machen.
 
@@ -18733,7 +18810,7 @@ Recht auf Auskunft
 Die Mitglieder können vorsehen, dass die Justizbehörden befugt sind, den Zuwiderhandelnden anzuweisen, den Rechtsinhaber von der Identität Dritter, die an der
 Herstellung und an der Verbreitung der rechtsverletzenden Waren oder Dienstleistungen beteiligt sind, und von ihren Verbreitungswegen in Kenntnis zu setzen,
 sofern diese Massnahme der Schwere der Verletzung angemessen ist.
-389
+395
 
 0.632.20
 Art. 48
@@ -18778,7 +18855,7 @@ vernichtet werden.
 3. Die Justizbehörden sind befugt, vom Antragsteller zu verlangen, soweit zumutbar, Beweismittel beizubringen, um sich mit hinreichender Sicherheit davon überzeugen zu können, dass der Antragsteller der Inhaber des Rechts ist und dass das
 Recht des Antragstellers verletzt wird oder dass eine solche Verletzung droht; sie
 können vom Antragsteller eine Kaution oder eine gleichwertige Sicherheit verlangen, die ausreicht, um den Beklagten zu schützen und einem Missbrauch vorzubeugen.
-390
+396
 
 Abk. zur Errichtung der WTO
 
@@ -18804,32 +18881,21 @@ festgestellt, dass keine Verletzung eines Rechts an geistigem Eigentum vorlag od
 drohte, so sind die Justizbehörden befugt, auf Antrag des Beklagten den Antragsteller anzuweisen, dem Beklagten angemessenen Ersatz für den durch diese Massnahmen entstandenen Schaden zu leisten.
 8. Soweit in verwaltungsrechtlichen Verfahren vorsorgliche Massnahmen angeordnet werden können, müssen diese Verfahren Grundsätzen entsprechen, die im wesentlichen den in diesem Abschnitt dargelegten Grundsätzen gleichwertig sind.
 
-Abschnitt 4:
-Besondere Voraussetzungen für Massnahmen an der Grenze236
-Art. 51
-
-Aussetzung der Freigabe durch die Zollbehörden
-
-Die Mitglieder sehen nach den nachstehenden Bestimmungen Verfahren237 vor, in
-denen ein Rechtsinhaber, der triftige Gründe zu der Annahme hat, dass es zur Einfuhr von nachgeahmten Markenwaren oder unerlaubt hergestellten urheberrechtlich
-geschützten Waren238 kommen kann, bei den zuständigen Verwaltungs- oder Justiz236
-
-Hat ein Mitglied die Überwachung des Verkehrs mit Waren über seine Grenze mit einem
-anderen Mitglied, mit dem es Teil einer Zollunion ist, im wesentlichen abgebaut,
-so braucht es die Bestimmungen dieses Abschnitts an der betreffenden Grenze nicht anzuwenden.
-237 Es herrscht Einigkeit darüber, dass keine Verpflichtung besteht, diese Verfahren auf die
-Einfuhr von Waren, die in einem anderen Land vom Rechtsinhaber oder mit seiner
-Zustimmung in den Verkehr gebracht wurden, oder auf Transitwaren anzuwenden.
-238 Im Sinne des Abkommens sind:
-a) «nachgeahmte Markenwaren» Waren einschliesslich ihrer Verpackung, die ohne Erlaubnis eine Marke tragen, die mit einer rechtsgültig für solche Waren eingetragenen
-
-391
+397
 
 0.632.20
 
 Zolltarife
 
-behörden schriftlich beantragen kann, dass die Zollbehörden die Freigabe dieser
+Abschnitt 4:
+Besondere Voraussetzungen für Massnahmen an der Grenze237
+Art. 51
+
+Aussetzung der Freigabe durch die Zollbehörden
+
+Die Mitglieder sehen nach den nachstehenden Bestimmungen Verfahren238 vor, in
+denen ein Rechtsinhaber, der triftige Gründe zu der Annahme hat, dass es zur Einfuhr von nachgeahmten Markenwaren oder unerlaubt hergestellten urheberrechtlich
+geschützten Waren239 kommen kann, bei den zuständigen Verwaltungs- oder Justizbehörden schriftlich beantragen kann, dass die Zollbehörden die Freigabe dieser
 Waren aussetzen. Die Mitglieder können vorsehen, dass ein solcher Antrag auch in
 bezug auf Waren gestellt werden kann, bei denen es um andere Verletzungen von
 Rechten an geistigem Eigentum geht, sofern die Voraussetzungen dieses Abschnitts
@@ -18846,7 +18912,29 @@ Die zuständigen Behörden teilen dem Antragsteller innerhalb einer angemessenen
 Frist mit, ob sie den Antrag annehmen und für welchen Zeitraum die Zollbehörden
 Massnahmen treffen werden, sofern von den zuständigen Behörden ein Zeitraum
 festgelegt worden ist.
+
+237
+
+Hat ein Mitglied die Überwachung des Verkehrs mit Waren über seine Grenze mit einem
+anderen Mitglied, mit dem es Teil einer Zollunion ist, im wesentlichen abgebaut,
+so braucht es die Bestimmungen dieses Abschnitts an der betreffenden Grenze nicht anzuwenden.
+238 Es herrscht Einigkeit darüber, dass keine Verpflichtung besteht, diese Verfahren auf die
+Einfuhr von Waren, die in einem anderen Land vom Rechtsinhaber oder mit seiner
+Zustimmung in den Verkehr gebracht wurden, oder auf Transitwaren anzuwenden.
+239 Im Sinne des Abkommens sind:
+a) «nachgeahmte Markenwaren» Waren einschliesslich ihrer Verpackung, die ohne Erlaubnis eine Marke tragen, die mit einer rechtsgültig für solche Waren eingetragenen
+Marke identisch ist oder die sich in ihren wesentlichen Merkmalen nicht von einer solchen Marke unterscheiden lässt, und die dadurch nach dem Recht des Einfuhrlands die
+Rechte des Inhabers der betreffenden Marke verletzen;
+b) «unerlaubt hergestellte urheberrechtlich geschützte Waren» Waren, die ohne Zustimmung des Rechtsinhabers oder der vom Rechtsinhaber im Herstellungsland ordnungsgemäss bevollmächtigten Person hergestellte Kopien sind, die unmittelbar oder mittelbar
+von einem Gegenstand gemacht wurden, dessen Kopieren nach dem Recht des Einfuhrlands die Verletzung eines Urheberrechts oder eines verwandten Schutzrechts darstellt.
+
+398
+
+Abk. zur Errichtung der WTO
+
 Art. 53
+
+0.632.20
 
 Kaution oder gleichwertige Sicherheit
 
@@ -18864,18 +18952,7 @@ gegen Leistung einer Sicherheit in einer Höhe, die zum Schutz des Rechtsinhaber
 vor einer Verletzung ausreicht. Die Leistung der Sicherheit berührt nicht die Inanspruchnahme anderer Abhilfemassnahmen durch den Rechtsinhaber, wobei davon
 ausgegangen wird, dass die Sicherheit freigegeben wird, falls der Rechtsinhaber die
 Durchsetzung des Rechts nicht innerhalb einer angemessenen Frist weiterverfolgt.
-Marke identisch ist oder die sich in ihren wesentlichen Merkmalen nicht von einer solchen Marke unterscheiden lässt, und die dadurch nach dem Recht des Einfuhrlands die
-Rechte des Inhabers der betreffenden Marke verletzen;
-b) «unerlaubt hergestellte urheberrechtlich geschützte Waren» Waren, die ohne Zustimmung des Rechtsinhabers oder der vom Rechtsinhaber im Herstellungsland ordnungsgemäss bevollmächtigten Person hergestellte Kopien sind, die unmittelbar oder mittelbar
-von einem Gegenstand gemacht wurden, dessen Kopieren nach dem Recht des Einfuhrlands die Verletzung eines Urheberrechts oder eines verwandten Schutzrechts darstellt.
-
-392
-
-Abk. zur Errichtung der WTO
-
 Art. 54
-
-0.632.20
 
 Mitteilung der Aussetzung
 
@@ -18901,6 +18978,13 @@ Art. 56
 Entschädigung des Importeurs und des Eigentümers der Waren
 
 Die zuständigen Behörden sind befugt, den Antragsteller anzuweisen, dem Importeur, dem Empfänger und dem Eigentümer der Waren angemessenen Ersatz für den
+
+399
+
+0.632.20
+
+Zolltarife
+
 durch die rechtswidrige Zurückhaltung von Waren oder durch die Zurückhaltung
 von gemäss Artikel 55 freigegebenen Waren entstandenen Schaden zu leisten.
 Art. 57
@@ -18925,12 +19009,6 @@ Anscheins für eine Verletzung eines Rechts an geistigem Eigentum vorliegt,
 a)
 
 so können die zuständigen Behörden jederzeit beim Rechtsinhaber Auskünfte einholen, die ihnen bei der Ausübung dieser Befugnisse helfen können;
-
-393
-
-0.632.20
-
-Zolltarife
 
 b)
 
@@ -18962,6 +19040,12 @@ Die Mitglieder können geringe, nicht zum Handel geeignete Mengen von Waren, die
 sich im persönlichen Gepäck von Reisenden oder in Kleinsendungen befinden, von
 der Anwendung der vorstehenden Bestimmungen ausnehmen.
 
+400
+
+Abk. zur Errichtung der WTO
+
+0.632.20
+
 Abschnitt 5:
 Strafverfahren
 Art. 61
@@ -18972,12 +19056,6 @@ Materialien und Werkzeuge, die vorwiegend zur Begehung der Straftat verwendet
 wurden. Die Mitglieder können Strafverfahren und Strafen für andere Fälle der
 Verletzung von Rechten an geistigem Eigentum vorsehen, insbesondere wenn die
 Handlungen vorsätzlich und gewerbsmässig begangen werden.
-
-394
-
-Abk. zur Errichtung der WTO
-
-0.632.20
 
 Teil IV
 Erwerb und Aufrechterhaltung der Rechte an geistigem Eigentum
@@ -18998,6 +19076,12 @@ und Löschung unterliegen den in Artikel 41 Absätze 2 und 3 dargelegten allgeme
 5. Die abschliessenden Verwaltungsentscheide in den Verfahren nach Absatz 4
 unterliegen der Überprüfung durch eine Justizbehörde oder eine justizähnliche
 Behörde. Es besteht jedoch keine Verpflichtung, die Möglichkeit zu einer solchen
+401
+
+0.632.20
+
+Zolltarife
+
 Überprüfung von Entscheiden für die Fälle des erfolglosen Widerspruchs und der
 verwaltungsrechtlichen Aufhebung vorzusehen, sofern die Gründe für diese Verfahren Gegenstand von Anfechtungsverfahren sein können.
 
@@ -19014,12 +19098,6 @@ Erwerb und die Durchsetzung der Rechte an geistigem Eigentum sowie die Verhütun
 oder, wenn eine solche Veröffentlichung nicht durchführbar ist, auf eine Weise
 öffentlich zugänglich gemacht, die es den Regierungen und den Rechtsinhabern
 ermöglicht, sich damit vertraut zu machen. Die in Kraft befindlichen Vereinbarungen zwischen der Regierung oder einer staatlichen Stelle eines Mitglieds und der
-395
-
-0.632.20
-
-Zolltarife
-
 Regierung oder einer staatlichen Stelle eines anderen Mitglieds über den Gegenstand
 des Abkommens werden ebenfalls veröffentlicht.
 2. Die Mitglieder notifizieren dem Rat für TRIPS die in Absatz 1 genannten Gesetze und sonstigen Vorschriften, um den Rat bei seiner Überprüfung des Funktionierens dieses Abkommens zu unterstützen. Der Rat ist bestrebt, die Belastung der
@@ -19036,7 +19114,14 @@ Rechte an geistigem Eigentum seine Rechte aus diesem Abkommen berührt, kann
 schriftlich darum ersuchen, Zugang zu diesen Gerichts- oder Verwaltungsentscheiden oder zweiseitigen Vereinbarungen zu erhalten oder über deren Inhalt hinreichend ausführlich unterrichtet zu werden.
 4. Die Absätze 1, 2 und 3 verpflichten die Mitglieder nicht, vertrauliche Informationen preiszugeben, wenn dies die Durchsetzung des Rechts behindern oder auf andere
 Weise dem öffentlichen Interesse zuwiderlaufen oder die berechtigten Geschäftsinteressen einzelner öffentlicher oder privater Unternehmen beeinträchtigen würde.
+
+402
+
+Abk. zur Errichtung der WTO
+
 Art. 64
+
+0.632.20
 
 Streitbeilegung
 
@@ -19052,12 +19137,6 @@ Abkommens eingelegt werden, und legt seine Empfehlungen der Ministerkonferenz
 zur Annahme vor. Die Beschlüsse der Ministerkonferenz zur Annahme dieser Empfehlungen oder zur Verlängerung des in Absatz 2 genannten Zeitraums können nur
 durch Konsens gefasst werden, und die angenommenen Empfehlungen werden für
 alle Mitglieder ohne ein weiteres förmliches Annahmeverfahren rechtswirksam.
-
-396
-
-Abk. zur Errichtung der WTO
-
-0.632.20
 
 Teil VI
 Übergangsbestimmungen
@@ -19081,7 +19160,13 @@ Gebiete der Technik um weitere fünf Jahre verlängern.
 5. Die Mitglieder, die eine Übergangsfrist nach den Absätzen 1, 2, 3 oder 4 in
 Anspruch nehmen, sorgen dafür, dass die während dieser Frist vorgenommenen
 Änderungen ihrer Gesetze und sonstigen Vorschriften sowie ihrer Praxis die Vereinbarkeit mit diesem Abkommen nicht verringert.
+
+403
+
+0.632.20
 Art. 66
+
+Zolltarife
 
 Am wenigsten entwickelte Mitgliedstaaten
 
@@ -19095,13 +19180,7 @@ Antrag eines der am wenigsten entwickelten Mitgliedstaaten.
 ihrem Hoheitsgebiet Anreize vor, um den Transfer von Technologie in die am wenigsten entwickelten Mitgliedstaaten zu fördern und zu unterstützen, damit diese in
 den Stand gesetzt werden, eine gesunde und tragfähige technologische Grundlage zu
 schaffen.
-
-397
-
-0.632.20
 Art. 67
-
-Zolltarife
 
 Technische Zusammenarbeit
 
@@ -19129,7 +19208,14 @@ gewährt ihnen insbesondere im Rahmen der Streitbeilegung jede erbetene Unterst�
 Erachtens geeignete Quelle konsultieren und dort Auskünfte einholen. In Konsultationen mit der WIPO bemüht sich der Rat, innerhalb eines Jahres nach seinem ersten
 Zusammentreten geeignete Vereinbarungen über eine Zusammenarbeit mit Gremien
 dieser Organisation zu treffen.
+
+404
+
+Abk. zur Errichtung der WTO
+
 Art. 69
+
+0.632.20
 
 Internationale Zusammenarbeit
 
@@ -19146,12 +19232,6 @@ Schutz vorhandener Gegenstände
 die vor dem Tag der Anwendung des Abkommens durch das betreffende Mitglied
 vorgenommen werden.
 2. Sofern in diesem Abkommen nichts anderes bestimmt ist, begründet das Abkommen keine Verpflichtungen in bezug auf sämtliche Gegenstände, die am Tag der
-398
-
-Abk. zur Errichtung der WTO
-
-0.632.20
-
 Anwendung des Abkommens durch den betreffenden Mitgliedstaat vorhanden und
 an diesem Tag in diesem Mitgliedstaat geschützt sind oder die die Schutzvoraussetzungen des Abkommens erfüllen oder in der Folge erfüllen werden. In bezug auf
 diesen Absatz und die Absätze 3 und 4 bestimmen sich die urheberrechtlichen Verpflichtungen in bezug auf die vorhandenen Werke ausschliesslich nach Artikel 18
@@ -19169,7 +19249,15 @@ zumindest die Zahlung einer angemessenen Vergütung vor.
 Originale und Kopien anzuwenden, die vor der Anwendung dieses Abkommens
 durch das betreffende Mitglied erworben wurden.
 6. Die Mitglieder sind nicht verpflichtet, Artikel 31 oder das Erfordernis von Artikel 27 Absatz 1, wonach Patentrechte unabhängig vom Gebiet der Technik ausgeübt
-werden können, auf eine Benutzung ohne Erlaubnis des Rechtsinhabers anzuwenden, wenn die Erlaubnis zu einer solchen Benutzung von den Behörden vor dem Tag
+werden können, auf eine Benutzung ohne Erlaubnis des Rechtsinhabers anzuwen-
+
+405
+
+0.632.20
+
+Zolltarife
+
+den, wenn die Erlaubnis zu einer solchen Benutzung von den Behörden vor dem Tag
 erteilt wurde, an dem das Abkommen bekannt wurde.
 7. Bei den Rechten an geistigem Eigentum, deren Schutz die Eintragung voraussetzt, dürfen Anträge auf Schutz, die bei Eintritt der Anwendung dieses Abkommens
 durch das betreffende Mitglied anhängig sind, zur Erweiterung des Schutzes nach
@@ -19186,16 +19274,9 @@ von Patenten für diese Erfindungen vor;
 b)
 
 so wendet es auf diese Anmeldungen ab Eintritt der Anwendung des Abkommens die in diesem Abkommen festgelegten Voraussetzungen für die
-Patentfähigkeit so an, als wären diese Voraussetzungen am Tag der Anmel-
-
-399
-
-0.632.20
-
-Zolltarife
-
-dung in diesem Mitgliedstaat oder, falls Priorität zur Verfügung steht und
+Patentfähigkeit so an, als wären diese Voraussetzungen am Tag der Anmeldung in diesem Mitgliedstaat oder, falls Priorität zur Verfügung steht und
 beansprucht wird, am Prioritätstag der Anmeldung angewandt worden; und
+
 c)
 
 so sieht es Patentschutz nach Massgabe des Abkommens ab Erteilung des
@@ -19219,7 +19300,15 @@ Entwicklungen, die eine Änderung des Abkommens rechtfertigen könnten, Überpr�
 2. Änderungen, die lediglich der Anpassung an einen höheren Schutzgrad für Rechte an geistigem Eigentum dienen, der in anderen multilateralen Übereinkünften
 erreicht wurde und in Kraft ist und der nach Massgabe dieser Übereinkünfte von
 allen Mitgliedern der WTO angenommen wurde, können gemäss Artikel X Absatz 6
-des WTO-Abkommens auf der Grundlage eines vom Rat für TRIPS im Konsensverfahren beschlossenen Vorschlags zur weiteren Veranlassung an die Ministerkonferenz überwiesen werden.
+des WTO-Abkommens auf der Grundlage eines vom Rat für TRIPS im Konsensver-
+
+406
+
+Abk. zur Errichtung der WTO
+
+0.632.20
+
+fahren beschlossenen Vorschlags zur weiteren Veranlassung an die Ministerkonferenz überwiesen werden.
 Art. 72
 
 Vorbehalte
@@ -19239,28 +19328,187 @@ b)
 
 als hindere es ein Mitglied daran, die Massnahmen zu treffen, die seines Erachtens zum Schutz seiner wesentlichen Sicherheitsinteressen notwendig
 sind
-
-400
-
-Abk. zur Errichtung der WTO
-
-0.632.20
-
-i)
-
-in bezug auf spaltbares Material oder auf das Material, aus dem dieses
+i) in bezug auf spaltbares Material oder auf das Material, aus dem dieses
 gewonnen wird;
 ii) in bezug auf den Handel mit Waffen, Munition und Kriegsgerät und auf
 den Handel mit anderen Waren und anderem Material, der unmittelbar
 oder mittelbar der Versorgung einer militärischen Einrichtung dient;
 iii) in Zeiten eines Krieges oder eines anderen Notstands in den internationalen Beziehungen; oder
+
 c)
 
 als hindere es ein Mitglied daran, entsprechend seinen Verpflichtungen aus
 der Charta der Vereinten Nationen zur Wahrung des Weltfriedens und der
 internationalen Sicherheit Massnahmen zu treffen.
 
-401
+407
+
+0.632.20
+
+Zolltarife
+
+Anhang zum TRIPS-Abkommen
+1. Im Sinne von Artikel 31bis und dieses Anhangs:
+a)
+
+bedeutet «pharmazeutisches Produkt» patentierte oder durch ein patentiertes
+Verfahren hergestellte Produkte des pharmazeutischen Sektors, die notwendig sind, um den öffentlichen Gesundheitsproblemen nach Absatz 1 der
+Erklärung zum TRIPS-Abkommen und zur öffentlichen Gesundheit
+(WT/MIN(01)/DEC/2) zu begegnen. Dabei soll der Begriff die zur Herstellung des Produkts notwendigen Wirkstoffe und die zu dessen Nutzung notwendigen Diagnosemittel einschliessen240;
+
+b)
+
+bedeutet «anspruchsberechtigtes importierendes Mitglied» die am wenigsten
+entwickelten Mitglieder und alle anderen Mitglieder, die dem Rat für TRIPS
+gemeldet haben241, dass sie das System nach Artikel 31bis und nach diesem
+Anhang («System») als Importeur zu nutzen beabsichtigen, wobei ein Mitglied jederzeit soll melden können, dass es das System entweder uneingeschränkt oder eingeschränkt nutzen wird, zum Beispiel nur in Situationen eines nationalen Notstands oder unter anderen Umständen von äusserster
+Dringlichkeit oder im Falle der nicht kommerziellen Verwendung zum Wohle der Allgemeinheit. Es wird zur Kenntnis genommen, dass manche Mitglieder das System nicht in der Eigenschaft als importierende Mitglieder242
+nutzen werden und dass manche andere Mitglieder erklärt haben, dass sie
+das System ausschliesslich in Situationen eines nationalen Notstands oder
+unter anderen Umständen von äusserster Dringlichkeit nutzen würden;
+
+c)
+
+bedeutet «exportierendes Mitglied» ein Mitglied, welches das System zur
+Produktion pharmazeutischer Produkte für ein anspruchsberechtigtes importierendes Mitglied nutzt und sie in dieses exportiert.
+
+2. Die in Artikel 31bis Absatz 1 erwähnten Modalitäten sehen vor, dass:
+a)
+
+240
+241
+
+das anspruchsberechtigte importierende Mitglied oder die anspruchsberechtigten importierenden Mitglieder243 dem Rat für TRIPS eine Notifikation unterbreitet hat bzw. haben, die:
+i) Namen und voraussichtlich benötigte Mengen des benötigten pharmazeutischen Produkts bzw. der benötigten pharmazeutischen Produkte244
+spezifiziert,
+ii) sofern es sich beim importierenden Mitglied nicht um eines der am wenigsten entwickelten Mitglieder handelt, bestätigt, dass das betreffende
+
+Dieser Absatz hat keine Auswirkungen auf Abs. 1 Bst. b.
+Es besteht Einvernehmen darüber, dass die Notifikation nicht von einem WTO-Gremium
+genehmigt werden muss, damit das System genutzt werden darf.
+242 Australien, Kanada, die Europäischen Gemeinschaften mit, im Sinne von Art. 31bis und
+dieses Anhangs, ihren Mitgliedstaaten, Island, Japan, Norwegen, Neuseeland, die USA
+und die Schweiz.
+243 Gemeinsame Notifikationen mit den Angaben nach diesem Unterabsatz können von den
+regionalen Organisationen nach Art. 31bis Abs. 3 im Namen der anspruchsberechtigten
+importierenden Mitglieder, die von diesem System Gebrauch machen und diesen Organisationen angehören, unterbreitet werden, sofern diese Parteien dem zugestimmt haben.
+244 Die Notifikation wird vom WTO-Sekretariat auf einer eigens für dieses System eingerichteten Webseite veröffentlicht.
+
+408
+
+Abk. zur Errichtung der WTO
+
+0.632.20
+
+importierende Mitglied dargelegt hat, dass es entweder über ungenügende oder über keine eigenen Herstellungskapazitäten im pharmazeutischen Sektor verfügt, um den Bedarf am betreffenden Produkt bzw. an
+den betreffenden Produkten nach dem Appendix zu diesem Anhang zu
+decken, und
+iii) sofern ein pharmazeutisches Produkt in seinem Hoheitsgebiet patentiert
+ist, bestätigt, dass es eine Zwangslizenz nach den Artikeln 31 und 31bis
+und den Bestimmungen dieses Anhangs erteilt hat oder zu erteilen gedenkt245;
+b)
+
+die vom exportierenden Mitglied im Rahmen dieses Systems erteilte
+Zwangslizenz folgende Bedingungen enthalten muss:
+i) die unter Zwangslizenz hergestellte Menge darf die zur Deckung des
+Bedarfs des anspruchsberechtigten importierenden Mitglieds bzw. der
+anspruchsberechtigten importierenden Mitglieder benötigte Menge
+nicht übersteigen, und die Gesamtheit dieser Produktion muss in das
+Mitglied bzw. die Mitglieder exportiert werden, das bzw. die dem Rat
+für TRIPS seinen bzw. ihren Bedarf gemeldet haben,
+ii) die unter Zwangslizenz produzierten Produkte sind durch eine besondere Etikettierung oder Markierung klar als Produkte zu kennzeichnen,
+die nach diesem System produziert wurden. Die Lieferanten müssen die
+Produkte durch eine spezielle Verpackung und/oder eine spezielle Farbe/Form der Produkte selbst unterscheiden, sofern eine solche Unterscheidung möglich ist und sich nicht erheblich auf den Preis auswirkt,
+und
+iii) vor dem Versand veröffentlicht der Lizenznehmer die folgenden Angaben auf einer Website246:
+– die zu liefernden Mengen für jedes Zielland nach Ziffer i und
+– die Unterscheidungsmerkmale des betreffenden Produkts bzw. der
+betreffenden Produkte nach Ziffer ii;
+
+c)
+
+das exportierende Mitglied dem Rat für TRIPS die Erteilung der Lizenz einschliesslich der daran geknüpften Bedingungen247 notifiziert248. Die Notifikation enthält den Namen und die Adresse des Lizenznehmers, das Produkt
+bzw. die Produkte, für das bzw. die die Lizenz erteilt wurde, die Mengen, für
+die sie erteilt wurde, das Land bzw. die Länder, in das bzw. die das Produkt
+bzw. die Produkte geliefert werden sollen, sowie die Dauer der Lizenz. Die
+Notifikation enthält auch die Adresse der in Buchstabe b Ziffer iii erwähnten
+Website.
+
+3. Um sicherzustellen, dass die nach diesem System importierten Produkte für die
+Zwecke der öffentlichen Gesundheit genutzt werden, für die sie importiert werden,
+245
+246
+
+Dieser Unterabsatz hat keine Auswirkungen auf Art. 66 Abs. 1.
+Der Lizenznehmer kann zu diesem Zweck seine eigene Website oder, mit Unterstützung
+des WTO-Sekretariats, die Website der WTO zu diesem System benutzen.
+247 Es besteht Einvernehmen darüber, dass die Notifikation nicht von einem WTO-Gremium
+genehmigt werden muss, damit das System genutzt werden darf.
+248 Die Notifikation wird vom WTO-Sekretariat auf einer eigens für dieses System eingerichteten Webseite veröffentlicht.
+
+409
+
+0.632.20
+
+Zolltarife
+
+ergreifen die anspruchsberechtigten importierenden Mitglieder im Rahmen ihrer
+Möglichkeiten angemessene Massnahmen, die im Verhältnis stehen zu ihren administrativen Möglichkeiten und dem Risiko einer Zweckentfremdung, um die Wiederausfuhr der nach diesem System tatsächlich in ihr Hoheitsgebiet importierten
+Produkte zu verhindern. Hat ein anspruchsberechtigtes importierendes Mitglied, das
+ein Entwicklungsland oder ein am wenigsten entwickeltes Land ist, Schwierigkeiten
+bei der Umsetzung dieser Bestimmung, so bieten die Industrieland-Mitglieder auf
+Antrag und zu gegenseitig vereinbarten Modalitäten und Bedingungen eine technische und finanzielle Zusammenarbeit an, um die Umsetzung zu erleichtern.
+4. Die Mitglieder stellen das Vorhandensein wirksamer Rechtsmittel sicher, die den
+Import in ihr Hoheitsgebiet und den Verkauf in diesem von nach dem vorliegenden
+System produzierten und entgegen diesen Bestimmungen in ihre Märkte abgezweigten Produkten verhindern, indem sie die in diesem Abkommen bereits als erforderlich dargelegten Mittel verwenden. Hält ein Mitglied solche Massnahmen für diesen
+Zweck für ungenügend, so kann die Frage auf Antrag dieses Mitglieds vom Rat für
+TRIPS untersucht werden.
+5. Im Hinblick auf die Nutzung der Skalenerträge mit dem Ziel, die Kaufkraft für
+pharmazeutische Produkte zu verbessern und die lokale Produktion solcher Produkte
+zu erleichtern, wird anerkannt, dass die Entwicklung von Systemen gefördert werden
+soll, welche die Erteilung regionaler Patente für die in Artikel 31bis Absatz 3 genannten Mitglieder vorsehen. Zu diesem Zweck verpflichten sich die IndustrielandMitglieder, eine technische Zusammenarbeit nach Artikel 67 anzubieten, einschliesslich einer Zusammenarbeit mit anderen einschlägigen zwischenstaatlichen Organisationen.
+6. Die Mitglieder anerkennen, dass es wünschenswert ist, den Technologietransfer
+und die Verstärkung der Kapazitäten im pharmazeutischen Sektor zu fördern, um die
+Probleme zu überwinden, mit denen die Mitglieder zu kämpfen haben, die ungenügende oder keine Herstellungskapazitäten im pharmazeutischen Sektor haben. Zu
+diesem Zweck werden die anspruchsberechtigten importierenden Mitglieder und die
+exportierenden Mitglieder ermutigt, das System im Sinne der Realisierung dieses
+Ziels zu nutzen. Die Mitglieder verpflichten sich zur Zusammenarbeit, indem sie
+dem Technologietransfer und der Verstärkung der Kapazitäten im pharmazeutischen
+Sektor bei den Arbeiten nach Artikel 66 Absatz 2 dieses Abkommens, nach Absatz 7
+der Erklärung zum TRIPS-Abkommen und zur öffentlichen Gesundheit sowie allen
+weiteren einschlägigen Arbeiten des Rats für TRIPS besondere Aufmerksamkeit
+schenken.
+7. Der Rat für TRIPS wird das Funktionieren des Systems jährlich überprüfen, um
+seine effektive Anwendung sicherzustellen, und wird dem Generalrat jährlich einen
+Anwendungsbericht unterbreiten.
+
+410
+
+Abk. zur Errichtung der WTO
+
+0.632.20
+
+Appendix zum Anhang des TRIPS-Abkommens
+Beurteilung der Herstellungskapazitäten im pharmazeutischen Sektor
+Die am wenigsten entwickelten Mitglieder gelten als Mitglieder, die über ungenügende oder keine Herstellungskapazitäten im pharmazeutischen Sektor verfügen.
+Für die anderen anspruchsberechtigten importierenden Mitglieder kann auf die
+beiden nachstehenden Arten festgestellt werden, dass sie über ungenügende oder
+keine Herstellungskapazitäten für das betreffende Produkt bzw. die betreffenden
+Produkte verfügen:
+i)
+
+das betreffende Mitglied hat festgestellt, dass es über keine Herstellungskapazitäten im pharmazeutischen Sektor verfügt;
+oder
+
+ii)
+
+falls das Mitglied über eine gewisse Herstellungskapazität in diesem Sektor
+verfügt, hat es diese überprüft und dabei festgestellt, dass sie – abgesehen
+von etwaigen Kapazitäten im Eigentum oder unter der Kontrolle des Patentinhabers – derzeit zur Deckung des eigenen Bedarfs nicht ausreicht. Sobald
+feststeht, dass die Kapazität ausreichend geworden ist, um den Bedarf des
+Mitglieds zu decken, ist das System nicht mehr anwendbar.
+
+411
 
 0.632.20
 
@@ -19301,7 +19549,7 @@ Art. 2
 Verwaltung
 
 1. Es wird ein Streitbeilegungsorgan eingesetzt, das diese Regeln und Verfahren
-und, sofern eine unter die Vereinbarung fallende Übereinkunft nichts anderes vorsieht, die Konsultations- und Streitbeilegungsbestimmungen der unter die Vereinbarung fallenden Übereinkünfte handhabt. Das DSB ist demnach befugt, Sonder402
+und, sofern eine unter die Vereinbarung fallende Übereinkunft nichts anderes vorsieht, die Konsultations- und Streitbeilegungsbestimmungen der unter die Vereinbarung fallenden Übereinkünfte handhabt. Das DSB ist demnach befugt, Sonder412
 
 Abk. zur Errichtung der WTO
 
@@ -19322,13 +19570,13 @@ allen Entwicklungen bei Streitigkeiten im Zusammenhang mit den jeweiligen unter
 die Vereinbarung fallenden Übereinkünften.
 3. Das DSB tagt so oft, wie es die Erfüllung seiner Aufgaben innerhalb der in dieser
 Vereinbarung festgesetzten Fristen erfordert.
-4. Hat das DSB nach den Regeln und Verfahren dieser Vereinbarung eine Entscheidung zu treffen, so tut es dies im Konsensverfahren239.
+4. Hat das DSB nach den Regeln und Verfahren dieser Vereinbarung eine Entscheidung zu treffen, so tut es dies im Konsensverfahren249.
 Art. 3
 
 Allgemeine Bestimmungen
 
 1. Die Mitglieder bekräftigen, dass sie an den Grundsätzen für die Streitbeilegung,
-die bisher gemäss den Artikeln XXII und XXIII des GATT 1947240 angewendet
+die bisher gemäss den Artikeln XXII und XXIII des GATT 1947250 angewendet
 wurden, sowie an den Regeln und Verfahren, die in dieser Vereinbarung weiterentwickelt und geändert werden, festhalten.
 2. Das Streitbeilegungssystem der WTO ist ein wesentlicher Faktor für die Sicherheit und Berechenbarkeit des multilateralen Handelssystems. Die Mitglieder erkennen an, dass damit die Rechte und Pflichten der Mitglieder nach den unter die Vereinbarung fallenden Übereinkünften gewahrt und die bestehenden Bestimmungen
 dieser Übereinkünfte gemäss den üblichen Regeln für die Auslegung des Völkerrechts geklärt werden sollen. Empfehlungen und Entscheidungen des DSB dürfen
@@ -19339,14 +19587,14 @@ Vereinbarung fallenden Übereinkünften zustehen, durch Massnahmen eines anderen
 Mitglieds geschmälert werden, ist ausschlaggebend für das Funktionieren der WTO
 und die Wahrung eines ausgewogenen Gleichgewichts zwischen Rechten und
 Pflichten der Mitglieder.
-239
+249
 
 Eine Entscheidung des DSB in einer ihm zur Prüfung vorgelegten Angelegenheit gilt als
 im Konsensverfahren getroffen, wenn kein an der Tagung des DSB, auf der die betreffende Entscheidung getroffen wird, anwesendes Mitglied förmlich gegen die vorgeschlagene
 Entscheidung Einspruch erhebt.
-240 SR 0.632.21
+250 SR 0.632.21
 
-403
+413
 
 0.632.20
 
@@ -19385,7 +19633,7 @@ gegen das Beschwerde geführt wird, die Behauptung widerlegen.
 die Vereinbarung fallenden Übereinkunft, bei der es sich um eine Plurilaterale
 Handelsübereinkunft handelt, nachzusuchen.
 10. Es wird davon ausgegangen, dass Schlichtungsersuchen und die Inanspruchnahme der Streitbeilegungsverfahren nicht als Streithandlungen gedacht oder gewertet werden und sich beim Auftreten eines Streits alle Mitglieder wohlwollend an
-404
+414
 
 Abk. zur Errichtung der WTO
 
@@ -19400,7 +19648,7 @@ danach eingehen. Bei Streitigkeiten, für die nach dem GATT 1947 oder einer ande
 dem Zeitpunkt des Inkrafttretens dieser Vereinbarung um Konsultationen ersucht
 wurde, kommen weiterhin die einschlägigen Streitbeilegungsregeln und -verfahren
 zur Anwendung, die unmittelbar vor dem Inkrafttreten des WTO-Abkommens
-galten.241
+galten.251
 12. Wird eine Beschwerde auf der Grundlage einer der unter die Vereinbarung
 fallenden Übereinkünfte von einem Entwicklungsland-Mitglied gegen ein Industrieland-Mitglied vorgebracht, so hat die beschwerdeführende Partei in Abweichung
 von Absatz 11 das Recht, sich statt auf die Bestimmungen der Artikel 4, 5, 6 und 12
@@ -19417,21 +19665,21 @@ Konsultationen
 Mitgliedern angewendeten Konsultationsverfahren zu verstärken und zu verbessern.
 2. Jedes Mitglied prüft wohlwollend die Darlegungen eines anderen Mitglieds zu
 Massnahmen im eigenen Hoheitsgebiet, die sich auf die Durchführung einer unter
-die Vereinbarung fallenden Übereinkunft auswirken, und gibt ausreichend Gelegenheit zu Konsultationen242.
+die Vereinbarung fallenden Übereinkunft auswirken, und gibt ausreichend Gelegenheit zu Konsultationen252.
 3. Wird gemäss einer unter die Vereinbarung fallenden Übereinkunft um Konsultationen ersucht, so äussert sich das Mitglied, an das sich das Ersuchen richtet, falls
 nichts anderes einvernehmlich vereinbart wurde, nach dessen Eingang innerhalb von
 zehn Tagen und nimmt innerhalb von 30 Tagen wohlwollend Konsultationen auf mit
 dem Ziel, eine für alle Seiten zufriedenstellende Lösung zu finden. Äussert sich das
 Mitglied nicht innerhalb von zehn Tagen nach Eingang des Ersuchens oder nimmt es
 die Konsultationen nicht innerhalb von 30 Tagen oder einer anderen, einvernehmlich
-241
+251
 
 Dieser Absatz gilt auch für Streitigkeiten, bei denen Berichte der Sondergruppen nicht
 genehmigt wurden oder den Berichten nicht vollständig Folge geleistet wurde.
-242 Weichen die Bestimmungen einer unter die Vereinbarung fallenden Übereinkunft betreffend von regionalen oder lokalen Verwaltungen oder Behörden innerhalb des Hoheitsgebiets eines Mitglieds ergriffene Massnahmen von den Bestimmungen dieses Absatzes ab,
+252 Weichen die Bestimmungen einer unter die Vereinbarung fallenden Übereinkunft betreffend von regionalen oder lokalen Verwaltungen oder Behörden innerhalb des Hoheitsgebiets eines Mitglieds ergriffene Massnahmen von den Bestimmungen dieses Absatzes ab,
 so sind die Bestimmungen der jeweils anderen unter die Vereinbarung fallenden Übereinkunft massgebend.
 
-405
+415
 
 0.632.20
 
@@ -19459,13 +19707,13 @@ Interessen von Entwicklungsland-Mitgliedern besonders Rechnung.
 11. Ist ein nicht an den Konsultationen beteiligtes Mitglied der Auffassung, dass es
 ein wesentliches Handelsinteresse an Konsultationen gemäss Artikel XXII Absatz 1
 
-406
+416
 
 Abk. zur Errichtung der WTO
 
 0.632.20
 
-des GATT 1994, Artikel XXII Absatz 1 des GATS oder den entsprechenden Bestimmungen anderer unter die Vereinbarung fallender Übereinkünfte hat243, so kann
+des GATT 1994, Artikel XXII Absatz 1 des GATS oder den entsprechenden Bestimmungen anderer unter die Vereinbarung fallender Übereinkünfte hat253, so kann
 dieses Mitglied innerhalb von zehn Tagen, nachdem das Konsultationsersuchen
 gemäss dem obengenannten Artikel mitgeteilt wurde, den konsultierenden Mitgliedern oder dem DSB seinen Wunsch mitteilen, an den Konsultationen teilzunehmen.
 Dieses Mitglied nimmt dann an den Konsultationen teil, sofern das Mitglied, an
@@ -19490,7 +19738,7 @@ Einsetzung einer Sondergruppe beantragen.
 4. Werden gute Dienste, Schlichtung und Vermittlung innerhalb von 60 Tagen nach
 Eingang eines Konsultationsersuchens aufgenommen, so muss die beschwerdeführende Partei eine Frist von 60 Tagen vom Eingang des Konsultationsersuchens an
 einräumen, bevor sie die Einsetzung einer Sondergruppe beantragt. Die beschwerdeführende Partei kann die Einsetzung einer Sondergruppe vor Ablauf der 60tägigen
-243
+253
 
 Die entsprechenden Konsultationsbestimmungen in den unter die Vereinbarung fallenden
 Übereinkünften sind nachstehend aufgeführt: Artikel 19 des Übereinkommens über die
@@ -19505,7 +19753,7 @@ der Rechte an geistigem Eigentum; sonstige einschlägige Konsultationsbestimmung
 Plurilateralen Handelsübereinkünften, die von den zuständigen Gremien der jeweiligen
 Übereinkunft festgelegt und dem DSB mitgeteilt wurden.
 
-407
+417
 
 0.632.20
 
@@ -19524,7 +19772,7 @@ Einsetzung von Sondergruppen
 1. Auf Antrag der beschwerdeführenden Partei wird eine Sondergruppe spätestens
 an der DSB-Sitzung eingesetzt, die derjenigen folgt, an der der Antrag erstmals auf
 der Traktandenliste des DSB erscheint, es sei denn, das DSB entscheidet an dieser
-Sitzung im Konsensverfahren, keine Sondergruppe einzusetzen.244
+Sitzung im Konsensverfahren, keine Sondergruppe einzusetzen.254
 2. Der Antrag auf Einsetzung einer Sondergruppe erfolgt schriftlich. Er gibt an, ob
 Konsultationen stattgefunden haben und um welche spezifischen Massnahmen es
 geht, und fasst die Rechtsgrundlage der Beschwerde in einer Weise kurz zusammen,
@@ -19548,9 +19796,9 @@ nach Absatz 1 festzulegen. Das auf diese Weise festgelegte Mandat wird allen
 Mitgliedern mitgeteilt. Wird ein vom üblichen Mandat abweichendes Mandat vereinbart, so kann jedes Mitglied jede damit zusammenhängende Frage im DSB zur
 Sprache bringen.
 
-244
+254
 
-408
+418
 
 Auf Antrag der beschwerdeführenden Partei wird das DSB innerhalb von 15 Tagen nach
 der Antragstellung zu diesem Zweck einberufen, sofern diese Sitzung mindestens 10 Tage
@@ -19566,13 +19814,13 @@ Zusammensetzung der Sondergruppen
 
 1. Die Sondergruppen setzen sich aus Regierungs- und/oder Nichtregierungsfachleuten zusammen, einschliesslich Personen, die Mitglied einer Sondergruppe waren
 oder einer solchen einen Fall vorgelegt haben, die als Vertreter eines Mitglieds oder
-einer Vertragspartei des GATT von 1947245 oder als Vertreter in einem Rat oder
+einer Vertragspartei des GATT von 1947255 oder als Vertreter in einem Rat oder
 Ausschuss einer unter die Vereinbarung fallenden Übereinkunft oder deren Vorläuferübereinkunft oder in deren Sekretariat tätig waren, die internationales Handelsrecht oder Handelspolitik gelehrt oder einschlägige Schriften veröffentlicht haben
 oder die als hohe Beamte eines Mitglieds im Bereich der Handelspolitik tätig waren.
 2. Die Auswahl der Mitglieder der Sondergruppen soll so erfolgen, dass deren
 Unabhängigkeit und bezüglich Herkunft, Fachwissen und Erfahrung eine breite
 Vertretung gewährleistet sind.
-3. Staatsangehörige von Mitgliedern, deren Regierungen246 Streitparteien oder
+3. Staatsangehörige von Mitgliedern, deren Regierungen256 Streitparteien oder
 Dritte nach Artikel 10 Absatz 2 sind, dürfen nicht in einer mit dem betreffenden
 Streitfall befassten Sondergruppe tätig werden, wenn die Streitparteien nichts anderes vereinbaren.
 4. Um die Auswahl von Mitgliedern der Sondergruppen zu erleichtern, führt das
@@ -19595,15 +19843,15 @@ unverzüglich über die Zusammensetzung der Sondergruppe unterrichtet.
 6. Das Sekretariat schlägt den Streitparteien Mitglieder für die Sondergruppe vor.
 Die Streitparteien lehnen vorgeschlagene Mitglieder nur aus zwingenden Gründen
 ab.
-245
-246
+255
+256
 
 SR 0.632.21
 Sind Zollunionen oder Gemeinsame Märkte Streitparteien, so gilt diese Bestimmung für
 die Staatsangehörigen aller Mitgliedsländer der Zollunion oder des Gemeinsamen
 Marktes.
 
-409
+419
 
 0.632.20
 
@@ -19647,7 +19895,7 @@ Beschwerdeführer der Sondergruppe seinen Standpunkt erläutert.
 Angelegenheit eingesetzt, so gehören den getrennten Sondergruppen möglichst dieselben Personen an; die Zeitpläne für das Verfahren in den einzelnen Sondergruppen
 werden aufeinander abgestimmt.
 
-410
+420
 
 Abk. zur Errichtung der WTO
 
@@ -19695,7 +19943,7 @@ hoher Qualität gewährleisten, ohne das Verfahren über Gebühr zu verzögern.
 3. Nach Anhörung der Streitparteien legen die Mitglieder der Sondergruppe möglichst rasch, wenn möglich aber innerhalb einer Woche, nachdem die Zusammensetzung und das Mandat der Sondergruppe vereinbart wurden, den Zeitplan für das
 Sondergruppenverfahren fest, wobei sie gegebenenfalls Artikel 4 Absatz 9 berücksichtigen.
 
-411
+421
 
 0.632.20
 
@@ -19731,7 +19979,7 @@ der entsprechenden Frist nicht darauf einigen, dass die Konsultationen abgeschlo
 und gegebenenfalls wie lange die entsprechende Frist verlängert wird. Ausserdem
 räumt die Sondergruppe Entwicklungsland-Mitgliedern bei der Prüfung von Beschwerden, die gegen sie vorliegen, genügend Zeit für die Ausarbeitung und Darlegung ihrer Argumente ein. Massnahmen nach diesem Absatz sind nicht auf Artikel
 20 Absatz 1 und Artikel 21 Absatz 4 anwendbar.
-412
+422
 
 Abk. zur Errichtung der WTO
 
@@ -19785,7 +20033,7 @@ Sondergruppe den Streitparteien die den Sachverhalt schildernden Teile (Sachlage
 und Beweisführung) ihres Berichtsentwurfs vor. Die Parteien nehmen innerhalb
 einer von der Sondergruppe festgesetzten Frist schriftlich Stellung.
 
-413
+423
 
 0.632.20
 
@@ -19817,7 +20065,7 @@ befasst.
 der Sondergruppe durch das DSB zu beteiligen; ihre Standpunkte werden vollständig
 zu Protokoll genommen.
 4. Der Bericht der Sondergruppe wird an einer Tagung des DSB innerhalb von
-60 Tagen nach seiner Übermittlung an die Mitglieder angenommen247, es sei denn,
+60 Tagen nach seiner Übermittlung an die Mitglieder angenommen257, es sei denn,
 eine Streitpartei teilt dem DSB förmlich mit, dass es dagegen Einspruch erhebt, oder
 das DSB beschliesst im Konsensverfahren, den Bericht nicht anzunehmen. Hat eine
 Partei mitgeteilt, dass sie Einspruch erhebt, so wird der Bericht der Sondergruppe
@@ -19832,9 +20080,9 @@ Ständiges Einspruchsgremium
 befasst sich mit Einsprüchen aus Verfahren von Sondergruppen. Es setzt sich aus
 sieben Personen zusammen, von denen jeweils drei in einem Fall tätig sind. Die im
 
-247
+257
 
-414
+424
 
 Ist innerhalb dieses Zeitraums keine Tagung des DSB zu einem Zeitpunkt nach den
 Absätzen 1 und 4 geplant, so findet eine Tagung des DSB zu diesem Zweck statt.
@@ -19878,7 +20126,7 @@ Verfahren der Einspruchsprüfung
 9. Die Arbeitsverfahren werden vom Einspruchsgremium im Einvernehmen mit
 dem Vorsitzenden des DSB und dem Generaldirektor festgelegt und den Mitgliedern
 zur Kenntnis gebracht.
-415
+425
 
 0.632.20
 
@@ -19893,7 +20141,7 @@ Annahme der Berichte des Einspruchsgremiums
 14. Ein Bericht des Einspruchsgremiums wird vom DSB angenommen und von den
 Streitparteien vorbehaltlos akzeptiert, es sei denn, das DSB beschliesst innerhalb von
 30 Tagen nach Übermittlung des Berichts an die Mitglieder im Konsensverfahren,
-den Bericht des Einspruchsgremiums nicht anzunehmen248. Dieses Annahmeverfahren lässt das Recht der Mitglieder unberührt, ihre Standpunkte zu einem Bericht des
+den Bericht des Einspruchsgremiums nicht anzunehmen258. Dieses Annahmeverfahren lässt das Recht der Mitglieder unberührt, ihre Standpunkte zu einem Bericht des
 Einspruchsgremiums zu äussern.
 Art. 18
 
@@ -19913,17 +20161,17 @@ Empfehlungen der Sondergruppe und des Einspruchsgremiums
 
 1. Gelangt eine Sondergruppe oder das Einspruchsgremium zum Schluss, dass eine
 Massnahme mit einer unter die Vereinbarung fallenden Übereinkunft unvereinbar
-ist, so empfiehlt es dem betreffenden Mitglied249, die Massnahme mit dieser Übereinkunft in Übereinstimmung zu bringen250. Über die Abgabe von Empfehlungen
+ist, so empfiehlt es dem betreffenden Mitglied259, die Massnahme mit dieser Übereinkunft in Übereinstimmung zu bringen260. Über die Abgabe von Empfehlungen
 
-248
+258
 
 Ist innerhalb dieses Zeitraums keine Tagung des DSB geplant, so findet eine Tagung des
 DSB zu diesem Zweck statt.
-249 Das «betreffende Mitglied» ist die Streitpartei, an die sich die Empfehlungen der Sondergruppe oder des Einspruchsgremiums richten.
-250 Zu Empfehlungen in Fällen, in denen keine Verletzung des GATT 1994 oder anderer
+259 Das «betreffende Mitglied» ist die Streitpartei, an die sich die Empfehlungen der Sondergruppe oder des Einspruchsgremiums richten.
+260 Zu Empfehlungen in Fällen, in denen keine Verletzung des GATT 1994 oder anderer
 unter die Vereinbarung fallender Übereinkünfte vorliegt, siehe Artikel 26.
 
-416
+426
 
 Abk. zur Errichtung der WTO
 
@@ -19957,9 +20205,12 @@ wesentlicher Bedeutung.
 Entwicklungsland-Mitgliedern in bezug auf Massnahmen berühren, die Gegenstand
 einer Streitbeilegung waren.
 3. Das betreffende Mitglied teilt auf einer Tagung des DSB innerhalb von
-30 Tagen251 nach der Annahme des Berichts der Sondergruppe oder des Einspruchsgremiums mit, wie es die Empfehlungen und Entscheidungen des DSB umzusetzen
+30 Tagen261 nach der Annahme des Berichts der Sondergruppe oder des Einspruchsgremiums mit, wie es die Empfehlungen und Entscheidungen des DSB umzusetzen
 gedenkt. Ist es in der Praxis nicht möglich, die Empfehlungen und Entscheidungen
 unverzüglich umzusetzen, so wird dem betreffenden Mitglied hierfür eine angemessene Frist eingeräumt. Als angemessene Frist gilt:
+
+261
+
 a)
 
 die vom betreffenden Mitglied vorgeschlagene Frist, sofern das DSB diese
@@ -19969,26 +20220,21 @@ b)
 
 eine von den Streitparteien innerhalb von 45 Tagen nach Annahme der Empfehlungen und Entscheidungen einvernehmlich festgesetzte Frist; oder, sofern ein solches Einvernehmen nicht erzielt wird,
 
-c)
-
-eine durch ein bindendes Schiedsverfahren innerhalb von 90 Tagen nach
-Genehmigung der Empfehlungen und Entscheidungen festgesetzte Frist252.
-
-251
-
 Ist innerhalb dieses Zeitraums keine Tagung des DSB geplant, so findet eine Tagung des
 DSB zu diesem Zweck statt.
-252 Können sich die Parteien nicht innerhalb von zehn Tagen nach der Einleitung eines
-Schiedsverfahrens in der Angelegenheit auf einen Schiedsrichter einigen, so wird der
 
-417
+427
 
 0.632.20
+c)
 
 Zolltarife
 
-In einem solchen Schiedsverfahren sollte der Schiedsrichter253 vom Grundsatz ausgehen, dass die angemessene Frist für die Umsetzung von Empfehlungen der Sondergruppe oder des Einspruchsgremiums höchstens 15 Monate von der Annahme des Berichts der Sondergruppe oder des Einspruchsgremiums an betragen sollte. Diese Frist kann jedoch den jeweiligen
+eine durch ein bindendes Schiedsverfahren innerhalb von 90 Tagen nach
+Genehmigung der Empfehlungen und Entscheidungen festgesetzte Frist262.
+In einem solchen Schiedsverfahren sollte der Schiedsrichter263 vom Grundsatz ausgehen, dass die angemessene Frist für die Umsetzung von Empfehlungen der Sondergruppe oder des Einspruchsgremiums höchstens 15 Monate von der Annahme des Berichts der Sondergruppe oder des Einspruchsgremiums an betragen sollte. Diese Frist kann jedoch den jeweiligen
 Umständen entsprechend kürzer oder länger sein.
+
 4. Die Frist für die Vorlage des Berichts beträgt vom Zeitpunkt der Einsetzung der
 Sondergruppe durch das BSP und der Festsetzung der angemessenen Frist an höchstens 15 Monate, sofern die Streitparteien nichts anderes vereinbaren. Hat die Sondergruppe oder das Einspruchsgremium nach Artikel 12 Absatz 9 oder Artikel 17
 Absatz 5 die Frist für die Vorlage ihres beziehungsweise seines Berichts verlängert,
@@ -20013,19 +20259,22 @@ prüft das DSB, welche weiteren angemessenen Massnahmen es den Umständen
 entsprechend ergreifen könnte.
 8. Wurde die Angelegenheit von einem Entwicklungsland-Mitglied vorgebracht, so
 berücksichtigt das DSB bei der Prüfung möglicher angemessener Massnahmen nicht
-nur den von den beanstandeten Massnahmen betroffenen Handel, sondern auch die
-Folgen dieser Massnahmen für die Wirtschaft der betroffenen EntwicklungslandMitglieder.
+262
 
+Können sich die Parteien nicht innerhalb von zehn Tagen nach der Einleitung eines
+Schiedsverfahrens in der Angelegenheit auf einen Schiedsrichter einigen, so wird der
 Schiedsrichter innerhalb von zehn Tagen vom Generaldirektor nach Anhörung der Parteien ernannt.
-253 Der Begriff «Schiedsrichter» kann eine Person oder eine Gruppe bezeichnen.
+263 Der Begriff «Schiedsrichter» kann eine Person oder eine Gruppe bezeichnen.
 
-418
+428
 
 Abk. zur Errichtung der WTO
 
-Art. 22
-
 0.632.20
+
+nur den von den beanstandeten Massnahmen betroffenen Handel, sondern auch die
+Folgen dieser Massnahmen für die Wirtschaft der betroffenen EntwicklungslandMitglieder.
+Art. 22
 
 Ausgleich und Aussetzung von Zugeständnissen
 
@@ -20067,24 +20316,19 @@ Zugeständnisse oder sonstige Verpflichtungen auf anderen Sektoren im
 Rahmen derselben Übereinkunft auszusetzen, und dass die Umstände ernst
 genug sind, so kann sie anstreben, Zugeständnisse oder sonstige Verpflichtungen nach einer anderen unter die Vereinbarung fallenden Übereinkunft
 auszusetzen.
-
-d)
-
-Bei der Anwendung der vorstehenden Grundsätze berücksichtigt diese Partei
-i) den Handel auf dem Sektor oder im Rahmen der Übereinkunft, aufgrund deren die Sondergruppe oder das Einspruchsgremium eine Ver-
-
-419
+429
 
 0.632.20
 
 Zolltarife
 
-ii)
+d)
 
-letzung oder eine sonstige Zunichtemachung oder Schmälerung von
+Bei der Anwendung der vorstehenden Grundsätze berücksichtigt diese Partei
+i) den Handel auf dem Sektor oder im Rahmen der Übereinkunft, aufgrund deren die Sondergruppe oder das Einspruchsgremium eine Verletzung oder eine sonstige Zunichtemachung oder Schmälerung von
 Vorteilen festgestellt hat, und die Bedeutung dieses Handels für diese
 Partei;
-die weiteren wirtschaftlichen Faktoren im Zusammenhang mit der Zunichtemachung oder der Schmälerung von Vorteilen und die weiteren
+ii) die weiteren wirtschaftlichen Faktoren im Zusammenhang mit der Zunichtemachung oder der Schmälerung von Vorteilen und die weiteren
 wirtschaftlichen Folgen der Aussetzung von Zugeständnissen oder
 sonstigen Verpflichtungen.
 
@@ -20099,7 +20343,7 @@ f)
 In diesem Absatz bedeutet «Sektor»:
 i) in bezug auf Waren alle Waren;
 ii) in bezug auf Dienstleistungen einen Hauptsektor in der solche Sektoren
-ausweisenden gültigen «Klassifikationsliste der Dienstleistungssektoren»254;
+ausweisenden gültigen «Klassifikationsliste der Dienstleistungssektoren»264;
 iii) in bezug auf handelsbezogene Rechte an geistigem Eigentum alle Kategorien von Rechten an geistigem Eigentum, die unter Teil II Abschnitt 1, Abschnitt 2, Abschnitt 3, Abschnitt 4, Abschnitt 5, Abschnitt 6 oder Abschnitt 7 fallen, oder die Verpflichtungen nach Teil III
 oder Teil IV des TRIPS-Abkommens.
 
@@ -20116,14 +20360,10 @@ iii) in bezug auf Rechte an geistigem Eigentum das TRIPS-Abkommen.
 sonstigen Verpflichtungen muss dem Ausmass der Zunichtemachung oder Schmälerung von Vorteilen entsprechen.
 5. Das DSB genehmigt die Aussetzung von Zugeständnissen oder sonstigen Verpflichtungen nicht, wenn eine unter die Vereinbarung fallende Übereinkunft eine
 solche Aussetzung verbietet.
-6. Tritt die in Absatz 2 dargestellte Situation ein, so erteilt das DSB auf Antrag
-innerhalb von 30 Tagen nach Ablauf der angemessenen Frist die Genehmigung,
-Zugeständnisse oder sonstige Verpflichtungen auszusetzen, es sei denn, das DSB
-beschliesst im Konsensverfahren, den Antrag abzulehnen. Erhebt das betreffende
-Mitglied jedoch gegen die Aussetzung in dem vorgeschlagenen Ausmass Einspruch
-254
 
-420
+264
+
+430
 
 Die Liste in Dokument MTN.GNS/W/120 weist 11 Sektoren aus.
 
@@ -20131,14 +20371,19 @@ Abk. zur Errichtung der WTO
 
 0.632.20
 
+6. Tritt die in Absatz 2 dargestellte Situation ein, so erteilt das DSB auf Antrag
+innerhalb von 30 Tagen nach Ablauf der angemessenen Frist die Genehmigung,
+Zugeständnisse oder sonstige Verpflichtungen auszusetzen, es sei denn, das DSB
+beschliesst im Konsensverfahren, den Antrag abzulehnen. Erhebt das betreffende
+Mitglied jedoch gegen die Aussetzung in dem vorgeschlagenen Ausmass Einspruch
 oder behauptet es, dass die in Absatz 3 festgelegten Grundsätze und Verfahren nicht
 beachtet wurden, als eine beschwerdeführende Partei die Genehmigung beantragt
 hat, Zugeständnisse oder sonstige Verpflichtungen nach Absatz 3 Buchstaben b oder
 c auszusetzen, so wird in der Sache ein Schiedsverfahren eingeleitet. Ein solches
-Schiedsverfahren wird von der ursprünglichen Sondergruppe, sofern deren Mitglieder verfügbar sind, oder von einem vom Generaldirektor ernannten Schiedsrichter255 durchgeführt und innerhalb von 60 Tagen nach Ablauf der angemessenen Frist
+Schiedsverfahren wird von der ursprünglichen Sondergruppe, sofern deren Mitglieder verfügbar sind, oder von einem vom Generaldirektor ernannten Schiedsrichter265 durchgeführt und innerhalb von 60 Tagen nach Ablauf der angemessenen Frist
 abgeschlossen. Während des laufenden Schiedsverfahrens werden Zugeständnisse
 oder sonstige Verpflichtungen nicht ausgesetzt.
-7. Der nach Absatz 6 tätige Schiedsrichter256 prüft nicht die Art der auszusetzenden
+7. Der nach Absatz 6 tätige Schiedsrichter266 prüft nicht die Art der auszusetzenden
 Zugeständnisse oder sonstigen Verpflichtungen, sondern stellt fest, ob das Ausmass
 der Aussetzung dem Ausmass der Zunichtemachung oder Schmälerung von Vorteilen entspricht. Der Schiedsrichter kann auch feststellen, ob die vorgeschlagene
 Aussetzung von Zugeständnissen oder sonstigen Verpflichtungen im Rahmen der
@@ -20159,26 +20404,27 @@ Seiten zufriedenstellende Lösung erzielt wird. Das DSB überwacht nach Absatz 6
 weiterhin die Umsetzung der angenommenen Empfehlungen oder Entscheidungen,
 auch in den Fällen, in denen zwar ein Ausgleich gewährt oder Zugeständnisse oder
 sonstige Verpflichtungen ausgesetzt wurden, aber die Empfehlungen, eine Massnahme mit den unter die Vereinbarung fallenden Übereinkünften in Übereinstimmung zu bringen, nicht umgesetzt wurden.
-9. Eine Berufung auf die Streitbeilegungsbestimmungen der unter die Vereinbarung
-fallenden Übereinkünfte gegen Massnahmen von Behörden auf regionaler oder
-kommunaler Ebene im Gebiet eines Mitglieds, die die Einhaltung dieser Übereinkünfte beeinträchtigen, ist möglich. Hat das DSB entschieden, dass eine Bestimmung einer unter die Vereinbarung fallenden Übereinkunft nicht eingehalten wurde,
-so trifft das zuständige Mitglied alle ihm zur Verfügung stehenden angemessenen
-255
-256
+
+265
+266
 
 Der Begriff «Schiedsrichter» kann eine Person oder eine Gruppe bezeichnen.
 Der Begriff «Schiedsrichter» kann eine Person oder eine Gruppe oder die Mitglieder der
 ursprünglichen Sondergruppe bezeichnen, wenn sie als Schiedsrichter tätig sind.
 
-421
+431
 
 0.632.20
 
 Zolltarife
 
+9. Eine Berufung auf die Streitbeilegungsbestimmungen der unter die Vereinbarung
+fallenden Übereinkünfte gegen Massnahmen von Behörden auf regionaler oder
+kommunaler Ebene im Gebiet eines Mitglieds, die die Einhaltung dieser Übereinkünfte beeinträchtigen, ist möglich. Hat das DSB entschieden, dass eine Bestimmung einer unter die Vereinbarung fallenden Übereinkunft nicht eingehalten wurde,
+so trifft das zuständige Mitglied alle ihm zur Verfügung stehenden angemessenen
 Massnahmen, um die Einhaltung der Bestimmung zu gewährleisten. Die Bestimmungen der unter die Vereinbarung fallenden Übereinkünfte und dieser Vereinbarung über Ausgleich und die Aussetzung von Zugeständnissen und sonstigen
 Verpflichtungen kommen in Fällen zur Anwendung, in denen es nicht möglich war,
-die Einhaltung zu gewährleisten257.
+die Einhaltung zu gewährleisten267.
 Art. 23
 
 Stärkung des multilateralen Systems
@@ -20209,7 +20455,18 @@ Ausmasses der Aussetzung von Zugeständnissen oder sonstigen Verpflichtungen ein
 bevor sie Zugeständnisse oder sonstige Verpflichtungen nach den unter die
 Vereinbarung fallenden Übereinkünften aussetzen, weil das betreffende Mitglied die Empfehlungen und Entscheidungen nicht innerhalb dieser angemessenen Frist umgesetzt hat.
 
+267
+
+432
+
+Weichen die Bestimmungen einer unter die Vereinbarung fallenden Übereinkunft in Bezug auf von Behörden auf regionaler oder kommunaler Ebene im Gebiet eines Mitglieds
+getroffenen Massnahmen von den Bestimmungen dieses Absatzes ab, so sind die Bestimmungen der betreffenden unter die Vereinbarung fallenden Übereinkunft massgebend.
+
+Abk. zur Errichtung der WTO
+
 Art. 24
+
+0.632.20
 
 Besondere Verfahren bei Beteiligung von am wenigsten
 entwickelten Mitgliedsländern
@@ -20218,17 +20475,6 @@ entwickelten Mitgliedsländern
 speziellen Lage der am wenigsten entwickelten Mitgliedsländer besonders Rechnung
 getragen. In diesem Zusammenhang üben die Mitglieder gebührende Zurückhaltung
 bei der Vorlage von Angelegenheiten im Rahmen dieser Verfahren, die ein am
-257
-
-422
-
-Weichen die Bestimmungen einer unter die Vereinbarung fallenden Übereinkunft in Bezug auf von Behörden auf regionaler oder kommunaler Ebene im Gebiet eines Mitglieds
-getroffenen Massnahmen von den Bestimmungen dieses Absatzes ab, so sind die Bestimmungen der betreffenden unter die Vereinbarung fallenden Übereinkunft massgebend.
-
-Abk. zur Errichtung der WTO
-
-0.632.20
-
 wenigsten entwickeltes Mitgliedsland betreffen. Wird festgestellt, dass eine Zunichtemachung oder Schmälerung von Vorteilen auf eine von einem am wenigsten
 entwickelten Mitgliedsland getroffene Massnahme zurückzuführen ist, so üben die
 beschwerdeführenden Parteien gebührende Zurückhaltung bei ihrer Forderung nach
@@ -20263,18 +20509,19 @@ Art. 26
 Nicht-Überschreitung
 
 1. Beschwerden nach Artikel XXIII Absatz 1 Buchstabe b des GATT 1994
+
+433
+
+0.632.20
+
+Zolltarife
+
 Ist Artikel XXIII Absatz 1 Buchstabe b des GATT 1994 auf eine unter die Vereinbarung fallende Übereinkunft anwendbar, so kann eine Sondergruppe oder ein Einspruchsgremium nur Entscheidungen fällen oder Empfehlungen abgeben, wenn eine
 Streitpartei der Auffassung ist, dass Vorteile, die sich mittelbar oder unmittelbar aus
 der betreffenden unter die Vereinbarung fallenden Übereinkunft für sie ergeben,
 aufgrund von Massnahmen seitens eines anderen Mitglieds zunichte gemacht oder
 geschmälert werden oder dass die Erreichung eines der Ziele dieser Übereinkunft
 dadurch behindert wird, dass ein Mitglied eine bestimmte Massnahme trifft, auch
-423
-
-0.632.20
-
-Zolltarife
-
 wenn diese nicht gegen diese Übereinkunft verstösst. Sofern und insoweit diese
 Partei der Auffassung ist und eine Sondergruppe oder das Einspruchsgremium
 feststellt, dass ein Fall eine Massnahme betrifft, die nicht gegen eine unter die Vereinbarung fallende Übereinkunft verstösst, auf die Artikel XXIII Absatz 1 Buchstabe b des GATT 1994 anwendbar ist, so werden die Verfahren dieser Vereinbarung
@@ -20311,25 +20558,26 @@ zunichte gemacht oder geschmälert werden oder dass die Erreichung eines der Zie
 dieser Übereinkunft aufgrund einer Sachlage behindert wird, auf die die Bestimmungen von Artikel XXIII Absatz 1 Buchstaben a und b des GATT 1994 nicht
 anwendbar sind. Sofern und insoweit diese Partei der Auffassung ist und eine Sondergruppe oder ein Einspruchsgremium feststellt, dass die Angelegenheit unter
 diesen Absatz fällt, werden die Verfahren dieser Vereinbarung nur bis zum Abschluss der Verfahrensphase angewendet, die mit der Übermittlung des Berichts der
+434
+
+Abk. zur Errichtung der WTO
+
+0.632.20
+
 Sondergruppe an die Mitglieder endet. Für die Prüfung im Hinblick auf die Annahme sowie für die Überwachung und Umsetzung der Empfehlungen und Entscheidungen gelten die im Beschluss vom 12. April 1989 (BISD 36S/61–67) enthaltenen
 Streitbeilegungsregeln und -verfahren. Ferner gilt folgendes:
 a)
 
-424
-
 Die beschwerdeführende Partei legt eine ausführliche Begründung aller Argumente zu Angelegenheiten vor, die unter diesen Absatz fallen.
 
-Abk. zur Errichtung der WTO
-
 b)
-
-Art. 27
-
-0.632.20
 
 Stellt eine Sondergruppe in Fällen, die unter diesen Absatz fallende Angelegenheiten betreffen, fest, dass auch nicht unter diesen Absatz fallende Streitbeilegungsangelegenheiten betroffen sind, so übermittelt sie dem DSB einen
 Bericht über diese Angelegenheiten und einen getrennten Bericht über die
 Angelegenheiten, die unter diesen Absatz fallen.
+
+Art. 27
+
 Aufgaben des Sekretariats
 
 1. Das Sekretariat hat die Aufgabe, die Sondergruppen insbesondere in den Bereichen Recht, Vorgeschichte und Verfahrenstechnik der vorgelegten Angelegenheiten
@@ -20342,14 +20590,13 @@ gewahrt bleibt.
 3. Das Sekretariat führt für interessierte Mitglieder spezielle Kurse zu den Streitbeilegungsverfahren nach dieser Vereinbarung durch, um die Kenntnisse hierüber bei
 den Sachverständigen der Mitglieder zu verbessern.
 
-425
+435
 
 0.632.20
 
 Zolltarife
 
 Anlage 1
-
 Unter die Vereinbarung fallende Übereinkünfte
 A) Abkommen zur Errichtung der Welthandelsorganisation
 B) Multilaterale Handelsübereinkünfte
@@ -20365,20 +20612,20 @@ Vereinbarung über Regeln und Verfahren für die Streitbeilegung
 C) Plurilaterale Handelsübereinkünfte
 Anhang 4:
 Übereinkommen über den Handel mit Zivilluftfahrzeugen
-Übereinkommen über das öffentliche Beschaffungswesen258
-Internationale Übereinkunft über Milcherzeugnisse259
-Internationale Übereinkunft über Rindfleisch260
+Übereinkommen über das öffentliche Beschaffungswesen268
+Internationale Übereinkunft über Milcherzeugnisse269
+Internationale Übereinkunft über Rindfleisch270
 Die Anwendbarkeit dieser Vereinbarung auf Plurilaterale Handelsübereinkünfte
 unterliegt einem Beschluss der Vertragsparteien der jeweiligen Übereinkunft, der die
 Bedingungen für die Anwendung der Vereinbarung auf die jeweilige Übereinkunft
 festlegt, einschliesslich etwaiger dem DSB notifizierter besonderer oder zusätzlicher
 Regeln oder Verfahren zur Aufnahme in Anlage 2.
 
-258
-259
-260
+268
+269
+270
 
-426
+436
 
 SR 0.632.231.422
 [AS 1995 2555]
@@ -20389,9 +20636,8 @@ SR 0.632.231.422
 Abk. zur Errichtung der WTO
 
 Anlage 2
-
-Besondere oder zusätzliche Regeln und Verfahren in den unter
-die Vereinbarung fallenden Übereinkünften
+Besondere oder zusätzliche Regeln und Verfahren in den unter die
+Vereinbarung fallenden Übereinkünften
 Übereinkunft
 
 Regeln und Verfahren
@@ -20460,22 +20706,14 @@ Artikel 1–5
 
 Die Liste der Regeln und Verfahren in dieser Anlage umfasst auch Bestimmungen,
 die in diesem Zusammenhang nur teilweise relevant sein könnten.
-
-427
+Besondere oder zusätzliche Regeln oder Verfahren in den Plurilateralen Handelsübereinkünften, soweit sie von den zuständigen Organen der jeweiligen Übereinkunft festgelegt und dem DSB notifiziert wurden.
+437
 
 0.632.20
 
 Zolltarife
 
-Besondere oder zusätzliche Regeln oder Verfahren in den Plurilateralen Handelsübereinkünften, soweit sie von den zuständigen Organen der jeweiligen Übereinkunft festgelegt und dem DSB notifiziert wurden.
-
-428
-
-Abk. zur Errichtung der WTO
-
-0.632.20
 Anlage 3
-
 Arbeitsverfahren
 1. Die Sondergruppe hält sich bei ihrer Arbeit an die einschlägigen Bestimmungen
 dieser Vereinbarung. Ausserdem gelten die folgenden Arbeitsverfahren.
@@ -20505,81 +20743,75 @@ mündlichen Erklärungen zur Verfügung.
 10. Im Interesse einer umfassenden Transparenz erfolgen die in den Absätzen 5–9
 angeführten Darstellungen, Gegendarstellungen und Erklärungen im Beisein der
 Parteien. Ausserdem werden die schriftlichen Stellungnahmen jeder Partei, einschliesslich möglicher Stellungnahmen zu dem den Sachverhalt schildernden Teil
-
-429
+des Berichts und der Antworten auf Fragen der Sondergruppe, der anderen Partei
+bzw. den anderen Parteien zur Verfügung gestellt.
+438
 
 0.632.20
 
-Zolltarife
+Abk. zur Errichtung der WTO
 
-des Berichts und der Antworten auf Fragen der Sondergruppe, der anderen Partei
-bzw. den anderen Parteien zur Verfügung gestellt.
 11. Weitere sondergruppenspezifische Verfahren.
 12. Vorgeschlagener Zeitplan für die Arbeit der Sondergruppen:
 a)
 
-Eingang der ersten schriftlichen Stellungnahmen
+Eingang
+der
+ersten
+schriftlichen
 der Parteien:
 1) Beschwerdeführende Partei:
 
-3–6 Wochen
+Stellungnahmen
 
 2) Partei, gegen die Beschwerde geführt wird:
+b)
 
+3–6 Wochen
 2–3 Wochen
 
-Datum, Uhrzeit und Ort der ersten Tagung zur Sache unter
-Beteiligung der Parteien; Sitzung mit Dritten:
-
-1–2 Wochen
+Datum, Uhrzeit und Ort der ersten Tagung zur Sache unter Be- 1–2 Wochen
+teiligung der Parteien; Sitzung mit Dritten:
 
 c)
 
 Eingang schriftlicher Gegendarstellungen der Parteien:
 
-2–3 Wochen
-
 d)
 
 Datum, Uhrzeit und Ort der zweiten Tagung zur Sache unter
 Beteiligung der Parteien:
-
 1–2 Wochen
+
+2–3 Wochen
 
 e)
 
-Übermittlung des den Sachverhalt schildernden Teils des
-Berichts an die Parteien:
-
+Übermittlung des den Sachverhalt schildernden Teils des Berichts an die Parteien:
 2–4 Wochen
 
 f)
 
 Eingang der Stellungnahmen der Parteien zum den Sachverhalt schildernden Teil des Berichts:
-
 2 Wochen
 
 g)
 
 Übermittlung des Zwischenberichts, einschliesslich der Feststellungen und Schlussfolgerungen, an die Parteien:
-
 2–4 Wochen
 
 h)
 
 Frist für Anträge einer Partei auf Prüfung eines Teils
 (von Teilen) des Berichts:
+1 Woche
 
 i)
 
 Zeitraum der Prüfung durch die Sondergruppe, gegebenenfalls
 einschliesslich einer weiteren Tagung unter Beteiligung der
-2 Wochen
 Parteien:
-
-b)
-
-1 Woche
+2 Wochen
 
 j)
 
@@ -20596,13 +20828,13 @@ k)
 Dieser Zeitplan kann aufgrund unvorhergesehener Entwicklungen geändert werden.
 Wenn nötig werden weitere Tagungen unter Beteiligung der Parteien anberaumt.
 
-430
-
-Abk. zur Errichtung der WTO
+439
 
 0.632.20
-Anlage 4
 
+Zolltarife
+
+Anlage 4
 Sachverständigengruppen
 Die folgenden Regeln und Verfahren gelten für nach Artikel 13 Absatz 2 eingesetzte
 Sachverständigengruppen.
@@ -20630,18 +20862,18 @@ vor, um deren Stellungnahmen einzuholen; diese werden gegebenenfalls im
 Schlussbericht berücksichtigt, der bei Vorlage an die Sondergruppe auch den Streitparteien übermittelt wird. Der Schlussbericht der Sachverständigengruppe hat nur
 beratenden Stellenwert.
 
-431
+440
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
-
 Anhang 3
 
 Mechanismus
 zur Überprüfung der Handelspolitik
 
 Die Mitglieder kommen wie folgt überein:
+
 A. Ziele
 i)
 
@@ -20666,19 +20898,19 @@ B. Innerstaatliche Transparenz
 Die Mitglieder erkennen die Bedeutung der innerstaatlichen Transparenz von handelspolitischen Entscheidungen der Regierung sowohl für die Wirtschaft der Mitglieder als auch für das multilaterale Handelssystem an und vereinbaren, eine grössere Transparenz in ihren eigenen Systemen anzustreben und zu fördern; sie
 erkennen an, dass die Herstellung der innerstaatlichen Transparenz freiwillig bleiben
 und die rechtlichen und politischen Strukturen der einzelnen Mitglieder berücksichtigen muss.
+
 C. Überprüfungsverfahren
 i)
-
-432
 
 Hiermit wird das Organ zur Überprüfung der Handelspolitik (im folgenden
 «TPRB» genannt) eingesetzt; seine Aufgabe ist es, Überprüfungen der Handelspolitik durchzuführen.
 
-Abk. zur Errichtung der WTO
-
-ii)
+441
 
 0.632.20
+ii)
+
+Zolltarife
 
 Die Handelspolitiken und -praktiken aller Mitglieder werden regelmässigen
 Überprüfungen unterzogen. Der Einfluss der einzelnen Mitglieder auf das
@@ -20715,11 +20947,11 @@ unverzüglich veröffentlicht.
 vii) Diese Unterlagen werden der Ministerkonferenz zugeleitet, die sie zur
 Kenntnis nimmt.
 
-433
+442
+
+Abk. zur Errichtung der WTO
 
 0.632.20
-
-Zolltarife
 
 D. Berichterstattung
 Um ein höchstmögliches Mass an Transparenz zu erreichen, erstattet jedes Mitglied
@@ -20738,8 +20970,9 @@ Sekretariat stellt auf Antrag den Entwicklungsland-Mitgliedern, insbesondere den
 am wenigsten entwickelten unter ihnen, technische Hilfe zur Verfügung. Die in den
 Berichten enthaltenen Informationen sollten so weit wie möglich mit den Notifikationen gemäss den Multilateralen Handelsübereinkünften und gegebenenfalls den
 Plurilateralen Handelsübereinkünften abgestimmt werden.
-E. Zusammenhang mit den Zahlungsbilanzbestimmungen des GATT 1994 und des
-GATS
+
+E. Zusammenhang mit den Zahlungsbilanzbestimmungen des
+GATT 1994 und des GATS
 Die Mitglieder erkennen an, dass die Belastung für die Regierungen, die auch dem
 umfassenden Konsultationsverfahren aufgrund der Zahlungsbilanzbestimmungen
 des GATT 1994 oder des GATS unterliegen, so gering wie möglich gehalten werden
@@ -20748,94 +20981,97 @@ des Ausschusses für Beschränkungen aus Zahlungsbilanzgründen administrative
 Verfahren ausarbeiten, durch die der normale Rhythmus der Überprüfungen der
 Handelspolitik mit dem Zeitplan für Zahlungsbilanzkonsultationen abgestimmt, die
 Überprüfung der Handelspolitik jedoch nicht um mehr als zwölf Monate aufgeschoben wird.
+
 F. Beurteilung des Mechanismus
 Das TPRB beurteilt das Funktionieren des Mechanismus zur Überprüfung der Handelspolitik spätestens fünf Jahre nach Inkrafttreten des WTO-Abkommens. Die
 Ergebnisse der Beurteilung werden der Ministerkonferenz vorgelegt. In der Folge
 kann das TPRB in Zeitabständen, die es festlegt, oder auf Antrag der Ministerkonferenz weitere Beurteilungen des TPRM vornehmen.
-G. Überblick über Entwicklungen der internationalen Handelsbedingungen
+
+G. Überblick über Entwicklungen der internationalen
+Handelsbedingungen
 Das TPRB erstellt ausserdem einen jährlichen Überblick über Entwicklungen in den
 internationalen Handelsbedingungen, die sich auf das multilaterale Handelssystem
 auswirken. Der Überblick wird ergänzt durch einen Jahresbericht des Generaldirektors, der die wichtigsten Tätigkeiten der WTO darstellt und wichtige politische
 Themen, die das Handelssystem betreffen, beleuchtet.
-
-434
-
-Abk. zur Errichtung der WTO
-
-0.632.20
-Anhang 4
-
-Plurilaterale
-Handelsübereinkünfte
-
-435
+443
 
 0.632.20
 
 Zolltarife
 
+Anhang 4
+
+Plurilaterale
+Handelsübereinkünfte
+
+444
+
+Abk. zur Errichtung der WTO
+
+0.632.20
 Anhang 4.a
 
 Übereinkommen
 über den Handel mit Zivilluftfahrzeugen
 
 Das Übereinkommen über den Handel mit Zivilluftfahrzeugen, abgeschlossen am
-12. April 1979261 in Genf, wurde im Nachhinein geändert, berichtigt und verbessert.
+12. April 1979271 in Genf, wurde im Nachhinein geändert, berichtigt und verbessert.
 
-261
-
-436
+271
 
 SR 0.632.231.8
 
-Abk. zur Errichtung der WTO
+445
 
 0.632.20
+
+Zolltarife
+
 Anhang 4.b
 
 Übereinkommen
-über das öffentliche Beschaffungswesen262
+über das öffentliche Beschaffungswesen272
 
-262
+272
+
+446
 
 SR 0.632.231.422
-
-437
-
-0.632.20
-
-Zolltarife
-
-Anhang 4.c
-
-Internationale Übereinkunft
-über Milcherzeugnisse263
-
-263
-
-438
-
-[AS 1995 2555. AS 1998 2698]
 
 Abk. zur Errichtung der WTO
 
 0.632.20
-Anang 4.d
+Anhang 4.c
 
 Internationale Übereinkunft
-über Rindfleisch264
+über Milcherzeugnisse273
 
-264
+273
 
-[AS 1995 2597. AS 1998 2699]
+[AS 1995 2555. AS 1998 2698]
 
-439
+447
 
 0.632.20
 
 Zolltarife
 
-Geltungsbereich am 10. Februar 2014265
+Anang 4.d
+
+Internationale Übereinkunft
+über Rindfleisch274
+
+274
+
+448
+
+[AS 1995 2597. AS 1998 2699]
+
+0.632.20
+
+Abk. zur Errichtung der WTO
+
+Geltungsbereich am 10. Februar 2014275
 Regierungen
 
 Ägypten
@@ -20878,9 +21114,7 @@ Finnland
 Frankreich
 Gabun
 Gambia
-265
-
-440
+275
 
 Ratifikation
 
@@ -20928,10 +21162,6 @@ Mitgliederstatus
 1. Januar
 23. Oktober
 
-AS 1996 112, 2005 1223, 2009 513, 2013 3531 und 2016 551.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
-
 1995
 2000
 1996
@@ -20973,9 +21203,13 @@ EDA (www.eda.admin.ch/vertraege).
 1995
 1996
 
-0.632.20
+AS 1996 112, 2005 1223, 2009 513, 2013 3531 und 2016 551.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
-Abk. zur Errichtung der WTO
+449
+
+0.632.20
 
 Regierungen
 
@@ -21024,6 +21258,9 @@ Madagaskar
 Malawi
 Malaysia
 Malediven
+450
+
+Zolltarife
 
 Ratifikation
 
@@ -21121,9 +21358,10 @@ Mitgliederstatus
 1995
 1995
 1995
-441
 
 0.632.20
+
+Abk. zur Errichtung der WTO
 
 Regierungen
 
@@ -21172,9 +21410,6 @@ St. Kitts und Nevis
 St. Lucia
 St. Vincent und die Grenadinen
 Schweden
-442
-
-Zolltarife
 
 Ratifikation
 
@@ -21272,10 +21507,11 @@ Mitgliederstatus
 1995
 1995
 1995
+451
 
 0.632.20
 
-Abk. zur Errichtung der WTO
+Zolltarife
 
 Regierungen
 
@@ -21317,6 +21553,8 @@ Vereinigtes Königreich
 Vietnam
 
 1. Juni
+
+452
 
 Inkrafttreten
 Mitgliederstatus
@@ -21393,9 +21631,9 @@ Mitgliederstatus
 1995
 2007
 
-443
-
 0.632.20
+
+Abk. zur Errichtung der WTO
 
 Regierungen
 
@@ -21406,8 +21644,6 @@ a
 b
 
 c
-
-Zolltarife
 
 Ratifikation
 
@@ -21431,4 +21667,10 @@ Macau bleibt Mitglied der WTO unter dem Namen Macau, China.
 Seit dem 1. Jan. 2002 ist das gesonderte Zollgebiet Taiwan, Penghu, Kinmen, und Matsu
 (Chinesisches Taipei) Mitglied der Welthandelsorganisation (WTO) unter dem Namen Chinesisches Taipei.
 
-444
+453
+
+0.632.20
+
+454
+
+Zolltarife
