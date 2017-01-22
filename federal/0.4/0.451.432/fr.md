@@ -4,8 +4,8 @@ sr: "0.451.432"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/532"
 title: "Protocole de Nagoya du 29 octobre 2010 sur l'accès aux ressources génétiques et le partage juste et équitable des avantages découlant de leur utilisation relatif à la Convention sur la diversité biologique (avec annexe)"
 lang: "fr"
-version: "2016-11-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20161104/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20161104-fr-pdf-a.pdf"
+version: "2017-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20170123/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20170123-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 21 mars 20141
 Instrument de ratification déposé par la Suisse le 11 juillet 2014
 Entré en vigueur pour la Suisse le 12 octobre 2014
 
-(Etat le 4 novembre 2016)
+(Etat le 23 janvier 2017)
 
 Les Parties au présent Protocole,
 étant Parties à la Convention sur la diversité biologique2, ci-après dénommée «la
@@ -56,7 +56,7 @@ RS 0.451.43
 
 0.451.432
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 reconnaissant l’importance d’assurer la sécurité juridique en ce qui concerne l’accès
 aux ressources génétiques et le partage juste et équitable des avantages découlant de
@@ -140,7 +140,7 @@ L’objectif du présent Protocole est le partage juste et équitable des avanta
 0.451.432
 Art. 2
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 Emploi des termes
 
@@ -244,7 +244,7 @@ mesures nécessaires pour s’assurer que le consentement préalable donné en c
 
 0.451.432
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 locales sont obtenus pour l’accès aux ressources génétiques, dès lors que leur droit
 d’accorder l’accès à ces ressources est établi.
@@ -364,7 +364,7 @@ plus d’une Partie, les Parties concernées s’efforcent de coopérer, selon q
 
 0.451.432
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 2. Lorsque les mêmes connaissances traditionnelles associées à des ressources
 génétiques sont partagées par des communautés autochtones et locales différentes
@@ -475,7 +475,7 @@ information qu’elle est tenue de fournir en vertu du présent Protocole et des
 
 0.451.432
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 sions prises par la Conférence des Parties siégeant en tant que réunion des Parties au
 présent Protocole. Ces informations comprennent notamment:
@@ -583,7 +583,7 @@ iv) les points de contrôle doivent être opérationnels et leurs fonctions devr
 
 0.451.432
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 néa a). Ils devraient être en lien avec l’utilisation des ressources génétiques ou avec la collecte d’informations pertinentes, entre autres, à tout
 stade de la recherche, du développement, de l’innovation, de la précommercialisation ou de la commercialisation;
@@ -728,7 +728,7 @@ la promotion du présent Protocole, y compris de son objectif;
 
 0.451.432
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 b)
 
@@ -878,7 +878,7 @@ renforcement des capacités en matière d’accès et de partage des avantages.
 0.451.432
 Art. 23
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 Transfert de technologie, collaboration et coopération
 
@@ -985,7 +985,7 @@ exerce toute autre fonction que pourrait exiger l’application du présent Prot
 
 0.451.432
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 5. Le règlement intérieur de la Conférence des Parties et les règles de gestion financière de la Convention s’appliquent mutatis mutandis au présent Protocole, à moins
 que la Conférence des Parties siégeant en tant que réunion des Parties au présent
@@ -1082,7 +1082,7 @@ l’Organisation des Nations Unies à New York du 2 février 2011 au 1er févrie
 0.451.432
 Art. 33
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 Entrée en vigueur
 
@@ -1225,7 +1225,7 @@ ressources humaines et matérielles nécessaires au renforcement des capacités 
 
 0.451.432
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 j)
 
@@ -1264,7 +1264,7 @@ découlant de leur utilisation. Prot. de Nagoya
 
 0.451.432
 
-Champ d’application le 4 novembre 20165
+Champ d’application le 23 janvier 20175
 Etats parties
 
 Ratification
@@ -1273,6 +1273,8 @@ Adhésion (A)
 Allemagne
 Afrique du Sud
 Albanie
+Antigua-et-Barbuda
+Argentine*
 Belgique*
 Bhoutan
 Botswana
@@ -1283,6 +1285,7 @@ Bélarus
 Bénin
 Bolivie
 Cambodge
+Cameroun
 Chine a
 Comores
 Congo (Brazzaville)
@@ -1305,13 +1308,12 @@ Guatemala
 Guinée
 Guinée-Bissau
 Guyana
-Honduras
-Hongrie
-Iles Marshall
 
 21 avril
 10 janvier
 29 janvier
+12 décembre
+9 décembre
 9 août
 30 septembre
 21 février
@@ -1322,6 +1324,7 @@ Iles Marshall
 22 janvier
 6 octobre
 19 janvier
+30 novembre
 8 juin
 28 mai
 14 mai
@@ -1344,9 +1347,6 @@ Iles Marshall
 7 octobre
 24 septembre
 22 avril
-12 août
-29 avril
-10 octobre
 
 5
 
@@ -1355,6 +1355,8 @@ Entrée en vigueur
 2016
 2013
 2013 A
+2016
+2016
 2016
 2013
 2013 A
@@ -1365,6 +1367,7 @@ Entrée en vigueur
 2014
 2016 A
 2015
+2016 A
 2016 A
 2013 A
 2015
@@ -1387,13 +1390,12 @@ Entrée en vigueur
 2014
 2013
 2014 A
-2013
-2014
-2014 A
 
 20 juillet
 12 octobre
 12 octobre
+12 mars
+9 mars
 7 novembre
 12 octobre
 12 octobre
@@ -1404,6 +1406,7 @@ Entrée en vigueur
 12 octobre
 4 janvier
 19 avril
+28 février
 6 septembre
 12 octobre
 12 août
@@ -1426,13 +1429,12 @@ Entrée en vigueur
 5 janvier
 12 octobre
 12 octobre
-12 octobre
-12 octobre
-8 janvier
 
 2016
 2014
 2014
+2017
+2017
 2016
 2014
 2014
@@ -1442,6 +1444,7 @@ Entrée en vigueur
 2014
 2014
 2015
+2017
 2016
 2014
 2015
@@ -1464,11 +1467,8 @@ Entrée en vigueur
 2015
 2014
 2014
-2014
-2014
-2015
 
-RO 2014 3141, 2015 695 3839, 2016 987 2291 3153 3859.
+RO 2014 3141, 2015 695 3839, 2016 987 2291 3153 3859, 2017 505.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1476,13 +1476,16 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 
 0.451.432
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Honduras
+Hongrie
+Iles Marshall
 Inde
 Indonésie
 Jordanie
@@ -1495,6 +1498,7 @@ Libéria
 Luxembourg
 Madagascar
 Malawi
+Malte
 Maurice
 Mauritanie
 Mexique
@@ -1514,21 +1518,20 @@ Partie caraïbe (Bonaire,
 Sint Eustatius et Saba)
 Pérou
 Philippines
+Qatar
 République dominicaine
 République tchèque
 Royaume-Uni
 Rwanda
+Sao Tomé-et-Principe
 Samoa
 Sénégal
 Seychelles
 Sierra Leone
-Soudan
-Slovaquie
-Suède
-Suisse
-Swaziland
-Syrie
 
+12 août
+29 avril
+10 octobre
 9 octobre
 24 septembre
 10 janvier
@@ -1541,6 +1544,7 @@ Syrie
 25 octobre
 3 juillet
 26 août
+1er décembre
 17 décembre
 18 août
 16 mai
@@ -1557,6 +1561,9 @@ Syrie
 12 décembre
 19 août
 
+2013
+2014
+2014 A
 2012
 2013
 2012
@@ -1569,6 +1576,7 @@ Syrie
 2016
 2014
 2014 A
+2016 A
 2012 A
 2015
 2012
@@ -1587,6 +1595,9 @@ Syrie
 
 12 octobre
 12 octobre
+8 janvier
+12 octobre
+12 octobre
 12 octobre
 15 septembre
 12 octobre
@@ -1597,6 +1608,7 @@ Syrie
 23 janvier
 12 octobre
 24 novembre
+1er mars
 12 octobre
 16 novembre
 12 octobre
@@ -1615,6 +1627,9 @@ Syrie
 
 2014
 2014
+2015
+2014
+2014
 2014
 2015
 2014
@@ -1625,6 +1640,7 @@ Syrie
 2017
 2014
 2014
+2017
 2014
 2015
 2014
@@ -1644,74 +1660,58 @@ Syrie
 19 août
 8 juillet
 29 septembre
+25 janvier
 13 novembre
 6 mai
 22 février
 20 mars
+10 janvier
 20 mai
 3 mars
 20 avril
 1er novembre
-7 juillet
-29 décembre
-8 septembre
-11 juillet
-21 septembre
-5 avril
 
 2016
 2014
 2015 A
+2017 A
 2014
 2016
 2016
 2012
+2017 A
 2014 A
 2016
 2012
 2016 A
-2014
-2015 A
-2016
-2014
-2016 A
-2013 A
 
 17 novembre
 12 octobre
 28 décembre
+25 avril
 11 février
 4 août
 22 mai
 12 octobre
+10 avril
 12 octobre
 1er juin
 12 octobre
 30 janvier
-12 octobre
-28 mars
-7 décembre
-12 octobre
-20 décembre
-12 octobre
 
 2016
 2014
 2015
+2017
 2015
 2016
-2016
-2014
-2014
 2016
 2014
 2017
 2014
 2016
-2016
 2014
-2016
-2014
+2017
 
 24
 
@@ -1725,6 +1725,12 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Soudan
+Slovaquie
+Suède
+Suisse
+Swaziland
+Syrie
 Tadjikistan
 Togo
 Union européenne*
@@ -1733,6 +1739,12 @@ Vanuatu
 Vietnam
 Zambie
 
+7 juillet
+29 décembre
+8 septembre
+11 juillet
+21 septembre
+5 avril
 12 septembre
 10 février
 16 mai
@@ -1745,6 +1757,12 @@ Zambie
 
 Entrée en vigueur
 
+2014
+2015 A
+2016
+2014
+2016 A
+2013 A
 2013
 2016
 2014
@@ -1754,6 +1772,12 @@ Entrée en vigueur
 2016 A
 
 12 octobre
+28 mars
+7 décembre
+12 octobre
+20 décembre
+12 octobre
+12 octobre
 10 mai
 12 octobre
 12 octobre
@@ -1761,6 +1785,12 @@ Entrée en vigueur
 12 octobre
 18 août
 
+2014
+2016
+2016
+2014
+2016
+2014
 2014
 2016
 2014
@@ -1782,4 +1812,4 @@ b Le Protocole ne s’applique ni au Groenland ni aux îles Féroé.
 
 26
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
