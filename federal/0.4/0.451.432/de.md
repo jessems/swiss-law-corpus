@@ -4,8 +4,8 @@ sr: "0.451.432"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/532"
 title: "Protokoll von Nagoya vom 29. Oktober 2010 über den Zugang zu genetischen Ressourcen und die ausgewogene und gerechte Aufteilung der sich aus ihrer Nutzung ergebenden Vorteile zum Übereinkommen über die biologische Vielfalt (mit Anhang)"
 lang: "de"
-version: "2016-11-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20161104/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20161104-de-pdf-a.pdf"
+version: "2017-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20170123/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20170123-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 21. März 20142
 Schweizerische Ratifikationsurkunde hinterlegt am 11. Juli 2014
 In Kraft getreten für die Schweiz am 12. Oktober 2014
 
-(Stand am 4. November 2016)
+(Stand am 23. Januar 2017)
 
 Die Vertragsparteien dieses Protokolls,
 als Vertragsparteien des Übereinkommens über die biologische Vielfalt3, im Folgenden als «Übereinkommen» bezeichnet;
@@ -58,7 +58,7 @@ SR 0.451.43
 
 0.451.432
 
-Natur- und Heimatschutz
+Schutz von Natur, Landschaft und Tieren
 
 in Anerkennung der Tatsache, wie wichtig es ist, im Hinblick auf den Zugang zu
 genetischen Ressourcen und die ausgewogene und gerechte Aufteilung der sich aus
@@ -142,7 +142,7 @@ der biologischen Vielfalt und zur nachhaltigen Nutzung ihrer Bestandteile beizut
 0.451.432
 Art. 2
 
-Natur- und Heimatschutz
+Schutz von Natur, Landschaft und Tieren
 
 Begriffsbestimmungen
 
@@ -253,7 +253,7 @@ Zugang und die Aufteilung der Vorteile bedarf der Zugang zu genetischen Ressour5
 
 0.451.432
 
-Natur- und Heimatschutz
+Schutz von Natur, Landschaft und Tieren
 
 cen für ihre Nutzung der auf Kenntnis der Sachlage gegründeten vorherigen Zustimmung der Vertragspartei, die diese Ressourcen zur Verfügung gestellt hat, das
 heisst des Ursprungslands dieser Ressourcen oder einer Vertragspartei, welche die
@@ -369,7 +369,7 @@ vorherige Zustimmung nicht erteilt oder erlangt werden kann, zu behandeln. Die
 
 0.451.432
 
-Natur- und Heimatschutz
+Schutz von Natur, Landschaft und Tieren
 
 Vorteile, die von Nutzern von genetischen Ressourcen und sich auf genetische
 Ressourcen beziehendem traditionellem Wissen durch diesen Mechanismus geteilt
@@ -481,7 +481,7 @@ eine zuständige nationale Behörde, so übermittelt sie dem Sekretariat zusamme
 
 0.451.432
 
-Natur- und Heimatschutz
+Schutz von Natur, Landschaft und Tieren
 
 ihrer diesbezüglichen Mitteilung einschlägige Angaben über die jeweiligen Zuständigkeiten dieser Behörden. In diesem Fall ist dabei zumindest anzugeben, welche
 Behörde für die beantragten genetischen Ressourcen zuständig ist. Jede Vertragspartei teilt dem Sekretariat unverzüglich jede Änderung der Benennung ihrer nationalen
@@ -585,7 +585,7 @@ mutmasslicher Verstösse gegen die in Absatz 1 genannten innerstaatlichen Gesetz
 
 0.451.432
 
-Natur- und Heimatschutz
+Schutz von Natur, Landschaft und Tieren
 
 oder sonstigen Vorschriften über den Zugang und die Aufteilung der Vorteile zusammen.
 Art. 17
@@ -714,7 +714,7 @@ Hinblick auf:
 
 0.451.432
 
-Natur- und Heimatschutz
+Schutz von Natur, Landschaft und Tieren
 
 a)
 
@@ -845,7 +845,7 @@ die Kapazität zur Aushandlung einvernehmlich festgelegter Bedingungen;
 
 0.451.432
 
-Natur- und Heimatschutz
+Schutz von Natur, Landschaft und Tieren
 
 c)
 
@@ -961,7 +961,7 @@ der Vertragsparteien mit im Übergang befindlichen Wirtschaftssystemen bei ihren
 
 0.451.432
 
-Natur- und Heimatschutz
+Schutz von Natur, Landschaft und Tieren
 
 Bemühungen Rechnung, die Erfordernisse des Aufbaus und Ausbaus von Kapazitäten für die Durchführung dieses Protokolls festzustellen und ihnen zu entsprechen.
 (5) Die in einschlägigen Beschlüssen der Konferenz der Vertragsparteien enthaltenen Leitlinien zum Finanzierungsmechanismus des Übereinkommens einschliesslich
@@ -1056,7 +1056,7 @@ dieses Protokolls dient. In jedem derartigen Beschluss werden die zu übernehmen
 
 0.451.432
 
-Natur- und Heimatschutz
+Schutz von Natur, Landschaft und Tieren
 
 (2) Vertragsparteien des Übereinkommens, die nicht Vertragsparteien dieses Protokolls sind, können als Beobachter an den Verhandlungen aller Tagungen solcher
 Nebenorgane teilnehmen. Erfüllt ein Nebenorgan des Übereinkommens Aufgaben
@@ -1155,7 +1155,7 @@ beim Verwahrer oder zu einem gegebenenfalls in der Rücktrittsnotifikation genan
 0.451.432
 Art. 36
 
-Natur- und Heimatschutz
+Schutz von Natur, Landschaft und Tieren
 
 Verbindliche Wortlaute
 
@@ -1261,7 +1261,7 @@ Verwaltung und Durchsetzung der Zugangsvorschriften;
 
 0.451.432
 
-Natur- und Heimatschutz
+Schutz von Natur, Landschaft und Tieren
 
 j)
 
@@ -1304,7 +1304,7 @@ der sich aus ihrer Nutzung ergebenden Vorteile. Prot. von Nagoya
 
 0.451.432
 
-Geltungsbereich am 4. November 20166
+Geltungsbereich am 23. Januar 20176
 Vertragsstaaten
 
 Ratifikation
@@ -1314,6 +1314,8 @@ Inkrafttreten
 
 Ägypten
 Albanien
+Antigua und Barbuda
+Argentinien*
 Äthiopien
 Belarus
 Belgien*
@@ -1345,17 +1347,17 @@ Indien
 Indonesien
 Jordanien
 Kambodscha
+Kamerun
 Kasachstan
+Katar
 Kenia
-Kirgisistan
-Komoren
-Kongo (Brazzaville)
-Kongo (Kinshasa)
 
 28. Oktober
 2013
 29. Januar
 2013 B
+12. Dezember 2016
+9. Dezember 2016
 16. November 2012 B
 26. Juni
 2014 B
@@ -1411,23 +1413,22 @@ Kongo (Kinshasa)
 2012
 19. Januar
 2015
+30. November 2016 B
 17. Juni
 2015 B
+25. Januar
+2017 B
 7. April
 2014
-15. Juni
-2015 B
-28. Mai
-2013 B
-14. Mai
-2015
-4. Februar
-2015
 
 12. Oktober
 2014
 12. Oktober
 2014
+12. März
+2017
+9. März
+2017
 12. Oktober
 2014
 12. Oktober
@@ -1484,20 +1485,17 @@ Kongo (Kinshasa)
 2014
 19. April
 2015
+28. Februar
+2017
 15. September 2015
+25. April
+2017
 12. Oktober
 2014
-13. September 2015
-12. Oktober
-2014
-12. August
-2015
-5. Mai
-2015
 
 6
 
-AS 2014 3141, 2015 695 3839 und 2016 987 2291 3153 3859.
+AS 2014 3141, 2015 695 3839, 2016 987 2291 3153 3859 und 2017 505.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -1505,7 +1503,7 @@ EDA (www.eda.admin.ch/vertraege).
 
 0.451.432
 
-Natur- und Heimatschutz
+Schutz von Natur, Landschaft und Tieren
 
 Vertragsstaaten
 
@@ -1514,6 +1512,10 @@ Beitritt (B)
 
 Inkrafttreten
 
+Kirgisistan
+Komoren
+Kongo (Brazzaville)
+Kongo (Kinshasa)
 Kroatien
 Kuba
 Laos
@@ -1522,6 +1524,7 @@ Liberia
 Luxemburg
 Madagaskar
 Malawi
+Malta
 Marshallinseln
 Mauretanien
 Mauritius
@@ -1544,6 +1547,7 @@ Philippinen
 Ruanda
 Sambia
 Samoa
+São Tomé und Príncipe
 Schweden
 Schweiz
 Senegal
@@ -1553,13 +1557,15 @@ Slowakei
 Spanien
 Sudan
 Syrien
-Südafrika
-Swasiland
-Tadschikistan
-Togo
-Tschechische Republik
-Uganda
 
+15. Juni
+2015 B
+28. Mai
+2013 B
+14. Mai
+2015
+4. Februar
+2015
 2. September 2015 B
 17. September 2015 B
 26. September 2012 B
@@ -1572,6 +1578,7 @@ Uganda
 2014
 26. August
 2014 B
+1. Dezember 2016 B
 10. Oktober
 2014 B
 18. August
@@ -1594,6 +1601,13 @@ Uganda
 19. August
 2016
 
+13. September 2015
+12. Oktober
+2014
+12. August
+2015
+5. Mai
+2015
 1. Dezember 2015
 16. Dezember 2015
 12. Oktober
@@ -1606,6 +1620,8 @@ Uganda
 12. Oktober
 2014
 24. November 2014
+1. März
+2017
 8. Januar
 2015
 16. November 2015
@@ -1643,6 +1659,8 @@ Uganda
 2016 B
 20. Mai
 2014 B
+10. Januar
+2017 B
 8. September 2016
 11. Juli
 2014
@@ -1658,16 +1676,6 @@ Uganda
 2014
 5. April
 2013 B
-10. Januar
-2013
-21. September 2016 B
-12. September 2013
-10. Februar
-2016
-6. Mai
-2016
-25. Juni
-2014 B
 
 17. November 2016
 12. Oktober
@@ -1687,6 +1695,8 @@ Uganda
 2016
 12. Oktober
 2014
+10. April
+2017
 7. Dezember 2016
 12. Oktober
 2014
@@ -1704,17 +1714,6 @@ Uganda
 2014
 12. Oktober
 2014
-12. Oktober
-2014
-20. Dezember 2016
-12. Oktober
-2014
-10. Mai
-2016
-4. August
-2016
-12. Oktober
-2014
 
 26
 
@@ -1730,6 +1729,12 @@ Beitritt (B)
 
 Inkrafttreten
 
+Südafrika
+Swasiland
+Tadschikistan
+Togo
+Tschechische Republik
+Uganda
 Ungarn
 Uruguay
 Vanuatu
@@ -1737,6 +1742,16 @@ Vereinigte Arabische Emirate
 Vereinigtes Königreich
 Vietnam
 
+10. Januar
+2013
+21. September 2016 B
+12. September 2013
+10. Februar
+2016
+6. Mai
+2016
+25. Juni
+2014 B
 29. April
 2014
 14. Juli
@@ -1749,6 +1764,17 @@ Vietnam
 23. April
 2014 B
 
+12. Oktober
+2014
+20. Dezember 2016
+12. Oktober
+2014
+10. Mai
+2016
+4. August
+2016
+12. Oktober
+2014
 12. Oktober
 2014
 12. Oktober
@@ -1774,4 +1800,4 @@ b Das Protokoll gilt nicht für Grönland und die Färöer.
 
 28
 
-Natur- und Heimatschutz
+Schutz von Natur, Landschaft und Tieren
