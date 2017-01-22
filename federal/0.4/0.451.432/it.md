@@ -4,8 +4,8 @@ sr: "0.451.432"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/532"
 title: "Protocollo di Nagoya del 29 ottobre 2010 sull'accesso alle risorse genetiche e la giusta ed equa condivisione dei benefici derivanti dalla loro utilizzazione relativo alla Convenzione sulla diversità biologica (con all.)"
 lang: "it"
-version: "2016-11-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20161104/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20161104-it-pdf-a.pdf"
+version: "2017-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20170123/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20170123-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 21 marzo 20142
 Ratificato con strumenti depositati dalla Svizzera l’11 luglio 2014
 Entrato in vigore per la Svizzera il 12 ottobre 2014
 
-(Stato 4 novembre 2016)
+(Stato 23 gennaio 2017)
 
 Le Parti del presente Protocollo,
 essendo Parti della Convenzione sulla diversità biologica3, qui di seguito denominata «la Convenzione»;
@@ -61,7 +61,7 @@ RS 0.451.43
 
 0.451.432
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 riconoscendo inoltre l’importanza di promuovere la giustizia e l’equità nella negoziazione di condizioni reciprocamente concordate tra fornitori e utenti delle risorse
 genetiche;
@@ -157,7 +157,7 @@ per «Convenzione» si intende la Convenzione sulla diversità biologica;
 
 0.451.432
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 c)
 
@@ -253,7 +253,7 @@ amministrative o di carattere politico, secondo quanto opportuno, al fine di:
 
 0.451.432
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 a)
 
@@ -375,7 +375,7 @@ attuare il presente Protocollo.
 0.451.432
 Art. 12
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 Conoscenze tradizionali associate alle risorse genetiche
 
@@ -478,7 +478,7 @@ anche qualsiasi informazione richiesta a seguito delle decisioni adottate dalla 
 
 0.451.432
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 renza delle Parti che funge da riunione delle Parti per il presente Protocollo. Tali
 informazioni dovranno includere:
@@ -587,7 +587,7 @@ preventivo e al Centro di scambio d’informazioni sull’accesso e la condivisi
 
 0.451.432
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 iv) i punti di controllo devono essere efficaci e dovrebbero avere funzioni
 afferenti all’applicazione di questa lettera a). Essi dovrebbero essere
@@ -716,7 +716,7 @@ Ciascuna delle Parti è tenuta ad adottare misure atte a sensibilizzare circa l�
 
 0.451.432
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 genetiche, e del relativo accesso e condivisione dei benefici. Queste misure possono
 includere, tra l’altro:
@@ -867,7 +867,7 @@ l’accesso e per la condivisione dei benefici.
 0.451.432
 Art. 23
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 Trasferimento tecnologico, collaborazione e cooperazione
 
@@ -974,7 +974,7 @@ del presente Protocollo.
 
 0.451.432
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 5. Il regolamento interno della Conferenza delle Parti e le regole finanziarie della
 Convenzione verranno applicati, mutatis mutandis, al presente Protocollo, con
@@ -1073,7 +1073,7 @@ valutazione dell’efficacia del Protocollo stesso.
 0.451.432
 Art. 32
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 Firma
 
@@ -1130,7 +1130,7 @@ Fatto a Nagoya, il ventinove ottobre duemiladieci.
 
 0.451.432
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 Allegato
 
@@ -1267,15 +1267,17 @@ la proprietà congiunta dei relativi diritti di proprietà intellettuale.
 
 0.451.432
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
-Campo d’applicazione il 4 novembre 20166
+Campo d’applicazione il 23 gennaio 20176
 Stati partecipanti
 
 Ratificazione
 Adesione (A)
 
 Albania
+Antigua e Barbuda
+Argentina*
 Belgio*
 Benin
 Bhutan
@@ -1286,6 +1288,7 @@ Bulgaria
 Burkina Faso
 Burundi
 Cambogia
+Camerun
 Ceca, Repubblica
 Cina a
 Comore
@@ -1311,11 +1314,10 @@ Giordania
 Guatemala
 Guinea
 Guinea-Bissau
-Guyana
-Honduras
-India
 
 29 gennaio
+12 dicembre
+9 dicembre
 9 agosto
 22 gennaio
 30 settembre
@@ -1326,6 +1328,7 @@ India
 10 gennaio
 3 luglio
 19 gennaio
+30 novembre
 6 maggio
 8 giugno
 28 maggio
@@ -1351,9 +1354,6 @@ India
 18 giugno
 7 ottobre
 24 settembre
-22 aprile
-12 agosto
-9 ottobre
 
 6
 
@@ -1362,6 +1362,8 @@ India
 Entrata in vigore
 
 2013 A
+2016
+2016
 2016
 2014
 2013
@@ -1372,6 +1374,7 @@ Entrata in vigore
 2014
 2014 A
 2015
+2016 A
 2016
 2016 A
 2013 A
@@ -1397,11 +1400,10 @@ Entrata in vigore
 2014
 2014
 2013
-2014 A
-2013
-2012
 
 12 ottobre
+12 marzo
+9 marzo
 7 novembre
 12 ottobre
 12 ottobre
@@ -1412,6 +1414,7 @@ Entrata in vigore
 12 ottobre
 12 ottobre
 19 aprile
+28 febbraio
 4 agosto
 6 settembre
 12 ottobre
@@ -1437,15 +1440,14 @@ Entrata in vigore
 12 ottobre
 5 gennaio
 12 ottobre
-12 ottobre
-12 ottobre
-12 ottobre
 
-RU 2014 3141, 2015 695 3839, 2016 987 2291 3153 e 3859.
+RU 2014 3141, 2015 695 3839, 2016 987 2291 3153 3859 e 2017 505.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
 2014
+2017
+2017
 2016
 2014
 2014
@@ -1456,6 +1458,7 @@ DFAE (www.dfae.admin.ch/trattati).
 2014
 2014
 2015
+2017
 2016
 2016
 2014
@@ -1480,9 +1483,6 @@ DFAE (www.dfae.admin.ch/trattati).
 2014
 2014
 2015
-2014
-2014
-2014
 2014
 
 Accesso alle risorse genetiche e giusta ed equa condivisione
@@ -1493,6 +1493,9 @@ Stati partecipanti
 Ratificazione
 Adesione (A)
 
+Guyana
+Honduras
+India
 Indonesia
 Kazakistan
 Kenya
@@ -1503,6 +1506,7 @@ Liberia
 Lussemburgo
 Madagascar
 Malawi
+Malta
 Marshall, Isole
 Mauritania
 Maurizio
@@ -1521,9 +1525,11 @@ Sant’Eustachio e Saba)
 Pakistan
 Panama
 Perù
+Qatar
 Regno Unito
 Ruanda
 Samoa
+São Tomé e Príncipe
 Seicelle
 Senegal
 Sierra Leone
@@ -1531,13 +1537,10 @@ Siria
 Slovacchia
 Spagna
 Sudafrica
-Sudan
-Svezia
-Svizzera
-Swaziland
-Tagikistan
-Togo
 
+22 aprile
+12 agosto
+9 ottobre
 24 settembre
 17 giugno
 7 aprile
@@ -1548,6 +1551,7 @@ Togo
 25 ottobre
 3 luglio
 26 agosto
+1° dicembre
 10 ottobre
 18 agosto
 17 dicembre
@@ -1566,6 +1570,9 @@ Togo
 
 Entrata in vigore
 
+2014 A
+2013
+2012
 2013
 2015 A
 2014
@@ -1576,6 +1583,7 @@ Entrata in vigore
 2016
 2014
 2014 A
+2016 A
 2014 A
 2015
 2012 A
@@ -1591,6 +1599,9 @@ Entrata in vigore
 2016
 
 12 ottobre
+12 ottobre
+12 ottobre
+12 ottobre
 15 settembre
 12 ottobre
 13 settembre
@@ -1600,6 +1611,7 @@ Entrata in vigore
 23 gennaio
 12 ottobre
 24 novembre
+1° marzo
 8 gennaio
 16 novembre
 12 ottobre
@@ -1615,6 +1627,9 @@ Entrata in vigore
 17 novembre
 
 2014
+2014
+2014
+2014
 2015
 2014
 2015
@@ -1624,6 +1639,7 @@ Entrata in vigore
 2017
 2014
 2014
+2017
 2015
 2015
 2014
@@ -1644,12 +1660,16 @@ Entrata in vigore
 12 dicembre 2012
 8 luglio
 2014
+25 gennaio
+2017 A
 22 febbraio
 2016
 20 marzo
 2012
 20 maggio
 2014 A
+10 gennaio
+2017 A
 20 aprile
 2012
 3 marzo
@@ -1662,23 +1682,16 @@ Entrata in vigore
 2014
 10 gennaio
 2013
-7 luglio
-2014
-8 settembre 2016
-11 luglio
-2014
-21 settembre 2016 A
-12 settembre 2013
-10 febbraio
-2016
 
 17 novembre
 21 febbraio
 12 ottobre
 12 ottobre
+25 aprile
 22 maggio
 12 ottobre
 12 ottobre
+10 aprile
 12 ottobre
 1° giugno
 30 gennaio
@@ -1686,20 +1699,16 @@ Entrata in vigore
 28 marzo
 12 ottobre
 12 ottobre
-12 ottobre
-7 dicembre
-12 ottobre
-20 dicembre
-12 ottobre
-10 maggio
 
 2016
 2016
 2014
 2014
+2017
 2016
 2014
 2014
+2017
 2014
 2016
 2017
@@ -1707,23 +1716,23 @@ Entrata in vigore
 2016
 2014
 2014
-2014
-2016
-2014
-2016
-2014
-2016
 25
 
 0.451.432
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 Stati partecipanti
 
 Ratificazione
 Adesione (A)
 
+Sudan
+Svezia
+Svizzera
+Swaziland
+Tagikistan
+Togo
 Uganda
 Ungheria
 Unione europea*
@@ -1732,6 +1741,12 @@ Vanuatu
 Vietnam
 Zambia
 
+7 luglio
+8 settembre
+11 luglio
+21 settembre
+12 settembre
+10 febbraio
 25 giugno
 29 aprile
 16 maggio
@@ -1742,6 +1757,12 @@ Zambia
 
 Entrata in vigore
 
+2014
+2016
+2014
+2016 A
+2013
+2016
 2014 A
 2014
 2014
@@ -1751,6 +1772,12 @@ Entrata in vigore
 2016 A
 
 12 ottobre
+7 dicembre
+12 ottobre
+20 dicembre
+12 ottobre
+10 maggio
+12 ottobre
 12 ottobre
 12 ottobre
 12 ottobre
@@ -1758,6 +1785,12 @@ Entrata in vigore
 12 ottobre
 18 agosto
 
+2014
+2016
+2014
+2016
+2014
+2016
 2014
 2014
 2014
