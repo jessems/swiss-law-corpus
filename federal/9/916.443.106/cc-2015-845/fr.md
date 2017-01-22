@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2016-11-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20161106/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20161106-fr-pdf-a.pdf"
+version: "2017-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170123/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170123-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit et
 d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 6 novembre 2016)
+du 18 novembre 2015 (Etat le 23 janvier 2017)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -258,10 +258,10 @@ l’annexe A section I de la directive 90/425/CEE, JO L 268 du
 
 Mise à jour selon le ch. I des O de l’OSAV du 21 déc. 2015 (RO 2015 5939), du
 14 janv. 2016 (RO 2016 55), du 30 mars 2016 (RO 2016 1045), du 31 mars 2016
-(RO 2016 1047), du 21 avr. 2016 (RO 2016 1203), du 27 mai 2016 (RO 2016 1661), du
-11 juil. 2016 (RO 2016 2557), du 11 août 2016 (RO 2016 2911), du 11 oct. 2016
-(RO 2016 3437), du 13 oct. 2016 (RO 2016 3441), du 3 nov. 2016 (RO 2016 3701) et du
-31 oct. 2016, en vigueur depuis le 6 nov. 2016 (RO 2016 3697).
+(RO 2016 1047), du 27 mai 2016 (RO 2016 1661), du 11 juil. 2016 (RO 2016 2557), du
+11 août 2016 (RO 2016 2911), du 11 oct. 2016 (RO 2016 3437), du 13 oct. 2016
+(RO 2016 3441), du 3 nov. 2016 (RO 2016 3701), du 31 oct. 2016 (RO 2016 3697) et du
+4 janv. 2017, en vigueur depuis le 23 janv. 2017 (RO 2017 107).
 
 4
 
@@ -505,8 +505,8 @@ Règlement (CE) no 854/2004 du Parlement européen et du Conseil du
 29 avril 2004 fixant les règles spécifiques d’organisation des contrôles
 officiels concernant les produits d’origine animale destinés à la
 consommation humaine, JO L 139 du 30.4.2004, p. 206 ; modifié en
-dernier lieu par le règlement (UE) 517/2013, JO L 158 du 10.06.2013,
-p. 1
+dernier lieu par le règlement (UE) 2015/2285, JO L 323 du 9.12.2015,
+p. 2.
 
 30a.Règlement (CE)
 no 1/2005
@@ -544,7 +544,7 @@ no 2073/2005
 Règlement (CE) no 2073/2005 de la Commission du 15 novembre
 2005 concernant les critères microbiologiques applicables aux denrées
 alimentaires, JO L 338 du 22.12.2005, p. 1; modifié en dernier lieu par
-le règlement (UE) no 217/2014, JO L 69 du 8.3.2014, p. 93
+le règlement (UE) 2015/2285, JO L 323 du 9.12.2015, p. 2.
 
 34. Règlement (CE)
 no 2074/2005
@@ -872,11 +872,11 @@ règlement (UE) no 2015/9, JO L 3 du 7.1.2015, p. 10
 65. Décision
 2011/163/UE
 
-Décision 2011/163/UE de la Commission du 16 mars 2011 relative à
-l’approbation des plans soumis par les pays tiers conformément à
+Décision 2011/163/UE de la Commission du 16 mars 2011 relative
+à l’approbation des plans soumis par les pays tiers conformément à
 l’art. 29 de la directive 96/23/CE du Conseil, JO L 70 du 17.3.2011,
 p. 40; modifiée en dernier lieu par la décision d’exécution (UE)
-2016/601, JO L 103 du 19.4.2016, p. 43
+2016/2092, JO L 324 du 30.11.2016, p. 11.
 
 66. Décision
 d’exécution

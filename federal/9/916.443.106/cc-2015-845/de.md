@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2016-11-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20161106/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20161106-de-pdf-a.pdf"
+version: "2017-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170123/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170123-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 6. November 2016)
+vom 18. November 2015 (Stand am 23. Januar 2017)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -248,11 +248,10 @@ ABl. L 232 vom 5.8.2014, S. 5.
 
 Bereinigt gemäss Ziff. I der V des BLV vom 21. Dez. 2015 (AS 2015 5939), vom
 14. Jan. 2016 (AS 2016 55), vom 30. März 2016 (AS 2016 1045), vom 31. März 2016
-(AS 2016 1047), vom 21. April 2016 (AS 2016 1203), vom 27. Mai 2016
-(AS 2016 1661), vom 11. Juli 2016 (AS 2016 2557), vom 11. Aug. 2016 (AS 2016 2911),
-vom 11. Okt. 2016 (AS 2016 3437), vom 13. Okt. 2016 (AS 2016 3441),
-vom 3. Nov. 2016 (AS 2016 3701) und vom 31. Okt. 2016, in Kraft seit 6. Nov. 2016
-(AS 2016 3697).
+(AS 2016 1047), vom 27. Mai 2016 (AS 2016 1661), vom 11. Juli 2016 (AS 2016 2557),
+vom 11. Aug. 2016 (AS 2016 2911), vom 11. Okt. 2016 (AS 2016 3437), vom
+13. Okt. 2016 (AS 2016 3441), vom 3. Nov. 2016 (AS 2016 3701), vom 31. Okt. 2016
+(AS 2016 3697) und vom 4. Jan. 2017, in Kraft seit 23. Jan. 2017 (AS 2017 107).
 
 4
 
@@ -500,8 +499,8 @@ Nr. 854/2004
 Verordnung (EG) Nr. 854/2004 des Europäischen Parlaments und des
 Rates vom 29. April 2004 mit besonderen Verfahrensvorschriften für
 die amtliche Überwachung von zum menschlichen Verzehr bestimmten Erzeugnissen tierischen Ursprungs, ABl. L 139 vom 30.4.2004,
-S. 206; zuletzt geändert durch Verordnung (EU) Nr. 517/2013,
-ABl. L 158 vom 10.6.2013, S. 1.
+S. 206; zuletzt geändert durch Verordnung (EU) 2015/2285,
+ABl. L 323 vom 9.12.2015, S. 2.
 
 30a.Verordnung (EG)
 Nr. 1/2005
@@ -538,7 +537,7 @@ Nr. 2073/2005
 Verordnung (EG) Nr. 2073/2005 der Kommission vom 15. November
 2005 über mikrobiologische Kriterien für Lebensmittel, ABl. L 338
 vom 22.12.2005, S. 1; zuletzt geändert durch Verordnung (EU)
-Nr. 217/2014, ABl. L 69 vom 8.3.2014, S. 93.
+2015/2285, ABl. L 323 vom 9.12.2015, S. 2.
 
 34. Verordnung (EG)
 Nr. 2074/2005
@@ -610,6 +609,15 @@ EU-Grunderlass
 Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
 Publikationsdaten
 
+40. Entscheidung
+2006/766/EG
+
+Entscheidung 2006/766/EG der Kommission vom 6. November 2006
+zur Aufstellung der Listen der Drittländer und Gebiete, aus denen die
+Einfuhr von Muscheln, Stachelhäutern, Manteltieren und Meeresschnecken sowie Fischereierzeugnissen zulässig ist, ABl. L 320 vom
+18.11.2006, S. 53; zuletzt geändert durch Durchführungsbeschluss
+2014/472/EU, ABl. L 212 vom 18.7.2014, S. 19.
+
 41. Entscheidung
 2007/25/EG
 
@@ -618,15 +626,6 @@ hinsichtlich bestimmter Massnahmen zum Schutz gegen die hoch
 pathogene Aviäre Influenza und zur Regelung der Verbringung von
 Heimvögeln, die von ihren Besitzern aus Drittländern mitgeführt
 werden, ABl. L 8 vom 13.1.2007, S. 29; zuletzt geändert durch Durchführungsbeschluss (EU) 2015/2225, ABl. L 316 vom 2.12.2015, S. 14.
-
-41. Entscheidung
-2007/25/EG
-
-Entscheidung 2007/25/EG der Kommission vom 22. Dezember 2006
-hinsichtlich bestimmter Massnahmen zum Schutz gegen die hoch
-pathogene Aviäre Influenza und zur Regelung der Verbringung von
-Heimvögeln, die von ihren Besitzern aus Drittländern mitgeführt
-werden, ABl. L 8 vom 13.1.2007, S. 29; zuletzt geändert durch Verordnung (EU) Nr. 519/2013, ABl. L 158 vom 10.6.2013, S. 74.
 
 42. Entscheidung
 2007/82/EG
@@ -875,8 +874,8 @@ ABl. L 3 vom 7.1.2015, S. 10.
 Beschluss 2011/163/EU der Kommission vom 16. März 2011 zur
 Genehmigung der von Drittländern gemäss Artikel 29 der Richtlinie
 96/23/EG des Rates vorgelegten Pläne, ABl. L 70 vom 17.3.2011,
-S. 40; zuletzt geändert durch Durchführungsbeschluss (EU) 2016/601,
-ABl. L 103 vom 19.4.2016, S. 43.
+S. 40; zuletzt geändert durch Durchführungsbeschluss (EU)
+2016/2092, ABl. L 324 vom 30.11.2016, S. 11.
 
 66. Durchführungsbeschluss
 2011/630/EU
