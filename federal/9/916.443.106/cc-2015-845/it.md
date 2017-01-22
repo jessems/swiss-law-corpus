@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2016-11-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20161106/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20161106-it-pdf-a.pdf"
+version: "2017-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170123/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170123-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 6 novembre 2016)
+del 18 novembre 2015 (Stato 23 gennaio 2017)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -266,10 +266,10 @@ della GU L 195 del 2.6.2004, pag. 12.
 
 Aggiornato dai n. I delle O dell’USAV del 21 dic. 2015 (RU 2015 5939), del
 14 gen. 2016 (RU 2016 55), del 30 mar. 2016 (RU 2016 1045), del 31 mar. 2016 (RU
-2016 1047), del 21 apr. 2016 (RU 2016 1203), del 27 mag. 2016 (RU 2016 1661), dell’11
-lug. 2016 (RU 2016 2557), dell’11 ago. 2016 (RU 2016 2911), dell’11 ott. 2016 (RU
-2016 3437), del 13 ott. 2016 (RU 2016 3441), del 3 nov. 2016 (RU 2016 3701), e del 31
-ott. 2016, in vigore dal 6 nov. 2016 (RU 2016 3697).
+2016 1047), del 27 mag. 2016 (RU 2016 1661), dell’11 lug. 2016 (RU 2016 2557),
+dell’11 ago. 2016 (RU 2016 2911), dell’11 ott. 2016 (RU 2016 3437), del 13 ott. 2016
+(RU 2016 3441), del 3 nov. 2016 (RU 2016 3701), del 31 ott. 2016 (RU 2016 3697) e del
+4 gen. 2017, in vigore dal 23 gen. 2017 (RU 2017 107).
 
 4
 
@@ -483,8 +483,8 @@ materia di igiene per gli alimenti di origine animale, GU L 139 del
 glio, del 29 aprile 2004, che stabilisce norme specifiche per
 l’organizzazione di controlli ufficiali sui prodotti di origine animale
 destinati al consumo umano, GU L 139 del 30.4.2004, pag. 206;
-modificato da ultimo dal regolamento (UE) n. 633/2014, GU L 175
-del 14.6.2014, pag. 6.
+modificato da ultimo dal regolamento (UE) 2015/2285, GU L 323
+del 9.12.2015, pag. 2.
 30a. Regolamento (CE) Regolamento (CE) n. 1/2005 del Consiglio, del 22 dicembre 2004,
 n. 1/2005
 sulla protezione degli animali durante il trasporto e le operazioni
@@ -505,7 +505,7 @@ GU L 247 del 24.9.2011, pag. 32.
 33. Regolamento (CE) Regolamento (CE) n. 2073/2005 della Commissione, del 15 novembre
 n. 2073/2005
 2005, sui criteri microbiologici applicabili ai prodotti alimentari,
-GU L 338 del 22.12.2005, pag. 1; modificato da ultimo dal regolamento (UE) n. 217/2014, GU L 69 del 8.3.2014, pag. 93.
+GU L 338 del 22.12.2005, pag. 1; modificato da ultimo dal regolamento (UE) 2015/2285, GU L 323 del 9.12.2015, pag. 2.
 
 7
 
@@ -815,7 +815,7 @@ Decisione 2011/163/UE della Commissione, del 16 marzo 2011,
 relativa all’approvazione dei piani presentati da paesi terzi a norma
 dell’articolo 29 della direttiva 96/23/CE del Consiglio, GU L 70 del
 17.3.2011, pag. 40; modificata da ultimo dalla decisione di esecuzione
-(UE) 2016/601, GU L 103 del 19.4.2016, pag. 43.
+(UE) 2016/2092, GU L 324 del 30.11.2016, pag. 11.
 
 66. Decisione di
 esecuzione
