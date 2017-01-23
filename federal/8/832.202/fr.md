@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/38_38_38"
 title: "Ordonnance du 20 décembre 1982 sur l'assurance-accidents (OLAA)"
 short: "OLAA"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/38_38_38/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-38_38_38-20170101-fr-pdf-a.pdf"
+version: "2017-01-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/38_38_38/20170124/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-38_38_38-20170124-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’assurance-accidents
 832.202
 
 (OLAA)
-du 20 décembre 1982 (Etat le 1er janvier 2017)
+du 20 décembre 1982 (Etat le 24 janvier 2017)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit des
@@ -450,20 +450,18 @@ Aide et soins à domicile
 tion qu’ils soient donnés par une personne ou une organisation autorisées, conformément aux art. 49 et 51 de l’ordonnance du 27 juin 1995 sur l’assurance-maladie35.
 2 L’assureur participe:
 
-a.
-
 31
 32
+
 33
 34
 35
 
-aux soins médicaux à domicile prescrits par un médecin et dispensés par une
-personne non autorisée, à condition qu’ils soient donnés de manière appropriée;
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3914).
 Nouvelle teneur selon le ch. I de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 4393).
+(RO 2016 4393). L’erratum du 24 janv. 2017 ne concerne que le texte italien
+(RO 2017 237).
 Nouvelle teneur selon le ch. I de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017
 (RO 2016 4393).
 Nouvelle teneur selon le ch. I de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017
@@ -473,9 +471,15 @@ RS 832.102
 7
 
 832.202
-b.
 
 Assurance en cas de maladie et d’accidents
+
+a.
+
+aux soins médicaux à domicile prescrits par un médecin et dispensés par une
+personne non autorisée, à condition qu’ils soient donnés de manière appropriée;
+
+b.
 
 aux soins non médicaux à domicile, à condition qu’ils ne soient pas couverts
 par l’allocation pour impotent selon l’art. 26.
@@ -531,16 +535,11 @@ montant maximum du gain assuré s’élève à 148 200 francs par an et à
 2 Est réputé gain assuré le salaire déterminant au sens de la législation sur l’AVS,
 
 compte tenu des dérogations suivantes:
-a.
-
 36
 37
 38
 
 8
-
-sont également assurés les salaires non soumis aux cotisations de l’AVS en
-raison de l’âge de l’assuré;
 
 Nouvelle teneur selon le ch. I de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017
 (RO 2016 4393).
@@ -552,6 +551,11 @@ Nouvelle teneur selon le ch. I de l’O du 12 nov. 2014, en vigueur depuis le 1e
 Assurances-accidents. O
 
 832.202
+
+a.
+
+sont également assurés les salaires non soumis aux cotisations de l’AVS en
+raison de l’âge de l’assuré;
 
 b.
 
@@ -593,7 +597,6 @@ cas spéciaux
 
 civile ou par suite d’accident, de maladie, de maternité ou de réduction de l’horaire
 de travail, l’assuré n’a reçu aucun salaire ou n’a touché qu’un salaire réduit, le gain
-
 39
 40
 41
