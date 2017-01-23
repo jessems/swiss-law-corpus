@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/38_38_38"
 title: "Verordnung vom 20. Dezember 1982 über die Unfallversicherung (UVV)"
 short: "UVV"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/38_38_38/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-38_38_38-20170101-de-pdf-a.pdf"
+version: "2017-01-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/38_38_38/20170124/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-38_38_38-20170124-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 832.202
 
 (UVV)
-vom 20. Dezember 1982 (Stand am 1. Januar 2017)
+vom 20. Dezember 1982 (Stand am 24. Januar 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20001
@@ -430,16 +430,17 @@ a.
 
 27
 28
+
 29
 30
 31
 
 ärztlich angeordnete medizinische Pflege zu Hause durch eine nicht zugelassene Person, sofern diese Pflege fachgerecht ausgeführt wird;
-
 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3914).
 Fassung gemäss Ziff. I der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 4393).
+(AS 2016 4393). Die Berichtigung vom 24. Jan. 2017 betrifft nur den italienischen Text
+(AS 2017 237).
 Fassung gemäss Ziff. I der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017
 (AS 2016 4393).
 Fassung gemäss Ziff. I der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017
@@ -2612,13 +2613,12 @@ Gesetzes.144
 4 Zur Beschaffung von Unterlagen für die Verhütung von Unfällen und Berufs-
 
 krankheiten sind Statistiken über die Ursachen von Berufsunfällen und Berufskrankheiten sowie von Nichtberufsunfällen zu führen.
-5 Die Versicherer stellen dem BAG für Statistik alle bei der Sammelstelle für Statis-
+5 Die Versicherer stellen dem Bundesamt für Statistik alle bei der Sammelstelle für
 
-tik der Unfallversicherung nach der Verordnung vom 15. August 1994145 über die
-Statistiken der Unfallversicherung vorhandenen Angaben aus den Unfallakten über
-Löhne, Lohnformen, Arbeitszeit und weitere wichtige Merkmale der Verunfallten
-zur Verfügung. Einzelheiten sind im Anhang der Verordnung vom 30. Juni 1993146
-über die Durchführung von statistischen Erhebungen des Bundes geregelt.147
+Statistik der Unfallversicherung nach der Verordnung vom 15. August 1994145 über
+die Statistiken der Unfallversicherung vorhandenen Angaben aus den Unfallakten
+über Löhne, Lohnformen, Arbeitszeit und weitere wichtige Merkmale der Verunfallten zur Verfügung. Einzelheiten sind im Anhang der Verordnung vom 30. Juni
+1993146 über die Durchführung von statistischen Erhebungen des Bundes geregelt.147
 
 2. Abschnitt: Aufgaben der Kantone
 Art. 106
