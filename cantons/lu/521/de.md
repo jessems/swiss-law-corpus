@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "521"
 title: "Studienordnung für die Ausbildung an der Hochschule Luzern, FH Zentralschweiz"
 lang: "de"
-version: "2016-09-01"
-source: "https://www.lexfind.ch/tolv/52899/de"
+version: "2017-01-25"
+source: "https://www.lexfind.ch/tolv/52900/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9946"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 521
 Studienordnung
 für die Ausbildung an der Hochschule Luzern,
 FH Zentralschweiz
-vom 13. Juni 2014* (Stand 1. September 2016)
+vom 13. Juni 2014* (Stand 25. Januar 2017)
 
 Der Fachhochschulrat der Hochschule Luzern,
 gestützt auf die Artikel 14 Absatz 1 und 22 Unterabsatz k der Zentralschweizer Fachhochschul-Vereinbarung (FHZ-Vereinbarung) vom 15. September 2011 1,
@@ -285,7 +285,6 @@ Lernangebot sind; vorbehalten bleibt Absatz 1bis. Es besteht kein Anrecht auf di
 1
 
 4
-
 Fassung gemäss Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016
 (G 2016 239).
 
@@ -675,7 +674,6 @@ Arztzeugnis vorzulegen.
 
 Die unentschuldigte Nichteinhaltung von Terminen und Fristen beziehungsweise das
 unentschuldigte Fernbleiben vom Leistungsnachweis oder Modul kann Disziplinarmassnahmen zur Folge haben.
-
 4
 
 Die Departemente regeln das Nähere.
@@ -814,7 +812,6 @@ Verfahrenskosten und Kostenvorschuss
 
 Für das Einspracheverfahren können amtliche Kosten (Spruch-, Schreibgebühr usw.)
 erhoben werden.
-
 2
 
 Eine Parteientschädigung wird im Einspracheverfahren nicht zugesprochen.
@@ -881,41 +878,45 @@ Dem Zulassungsstudium ist eine bestandene Aufnahmeprüfung für eine andere Schw
 Nr. 521
 
 19
-Anhang 2
+Anhang 2 12
 
 Voraussetzungen für die Zulassung zur
 Bachelor-Ausbildung an der Hochschule Luzern –
 Wirtschaft
-I. … 12
+
 Als Zulassungsvoraussetzungen zum Studiengang Bachelor of Science in Business Administration gelten:
 a. eine eidgenössisch anerkannte Berufsmaturität in Verbindung mit einer abgeschlossenen kaufmännischen Grundausbildung,
 b. eine eidgenössisch anerkannte Berufsmaturität ohne abgeschlossene kaufmännische
 Grundausbildung und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf,
 c. eine anerkannte gymnasiale Maturität und mindestens ein Jahr Arbeitserfahrung in
 einem der Studienrichtung verwandten Beruf,
-d. eine eidgenössisch anerkannte Fachmaturität und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf,
-e. ein bereichsspezifisches Diplom einer anerkannten höheren Fachschule oder einer
-anerkannten höheren Fachprüfung und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf oder
+d. eine anerkannte Fachmaturität und mindestens ein Jahr Arbeitserfahrung in einem
+der Studienrichtung verwandten Beruf,
+e. ein bereichsspezifisches Diplom einer anerkannten höheren Fachschule und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf,
 f. eine andere gleichwertige Ausbildung auf Sekundarstufe II und mindestens ein Jahr
-Arbeitserfahrung in einem der Studienrichtung verwandten Beruf
-sowie
-g. dem Ausbildungsniveau entsprechende Kenntnisse der Unterrichtssprache.
+Arbeitserfahrung in einem der Studienrichtung verwandten Beruf,
+g. ein ausländisches Reifezeugnis, dessen Gleichwertigkeit mit einem der unter a–e
+erwähnten Abschlüsse gegeben ist, und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf,
+h. ein eidgenössisches Diplom oder ein eidgenössischer Fachausweis und mindestens
+ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf sowie eine bestandene Aufnahmeprüfung der Hochschule Luzern – Wirtschaft oder
+i. ein ausländisches Reifezeugnis, dessen Gleichwertigkeit mit einem der unter a–e
+erwähnten Abschlüsse nicht zweifelsfrei feststeht, und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf sowie eine bestandene
+Aufnahmeprüfung der Hochschule Luzern – Wirtschaft
+sowie in jedem Fall
+j.
 
-II. … 13
+dem Ausbildungsniveau entsprechende Kenntnisse der Unterrichtssprache.
+
+Das Departement regelt das Nähere zu den Aufnahmeprüfungen.
 
 12
 
-Der Titel «I. Bachelor of Science in Business Administration» wurde durch Änderung vom 1. September
-2016, in Kraft seit dem 1. September 2016 (G 2016 239), aufgehoben.
-Der Abschnitt «II. Bachelor of Science in Wirtschaftsinformatik / Business Information Technology»
-wurde durch Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016 (G 2016 239),
-aufgehoben.
-13
+Fassung gemäss Änderung vom 25. Januar 2017, in Kraft seit dem 25. Januar 2017 (G 2017 80).
 
 20
 
 Nr. 521
-Anhang 2a 14
+Anhang 2a 13
 
 Voraussetzungen für die Zulassung zur
 Bachelor-Ausbildung an der Hochschule Luzern –
@@ -940,7 +941,7 @@ Als Zulassungsvoraussetzungen für das erste Studienjahr der Bachelor-Ausbildung
 gelten:
 a. eine eidgenössisch anerkannte Berufsmaturität in Verbindung mit einer abgeschlossenen kaufmännischen oder technischen Grundausbildung,
 
-14
+13
 
 Eingefügt durch Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016
 (G 2016 239).
@@ -1019,9 +1020,9 @@ Anhang 4
 Voraussetzungen für die Zulassung zur
 Bachelor-Ausbildung an der Hochschule Luzern –
 Design und Kunst
-I. Bachelor Bildende Kunst, Bachelor Film 15
+I. Bachelor Bildende Kunst, Bachelor Film 14
 Als Zulassungsvoraussetzungen zur Bachelor-Ausbildung für den Studiengang Bildende
-Kunst sowie den Studiengang Film gelten: 16
+Kunst sowie den Studiengang Film gelten: 15
 a. eine eidgenössisch anerkannte oder gleichwertige gymnasiale Maturität,
 b. eine eidgenössisch anerkannte oder gleichwertige berufliche Grundausbildung mit
 Berufsmaturität,
@@ -1030,7 +1031,7 @@ d. der Nachweis einer anderen anerkannten gleichwertigen allgemeinbildenden Ausb
 sowie in jedem Fall
 e. dem Ausbildungsniveau entsprechende Kenntnisse der Unterrichtssprache.
 
-Ia. Bachelor Vermittlung von Kunst und Design 17
+Ia. Bachelor Vermittlung von Kunst und Design 16
 Als Zulassungsvoraussetzungen zur Bachelor-Ausbildung für den Studiengang Vermittlung von Kunst und Design gelten:
 a. eine eidgenössisch anerkannte oder gleichwertige gymnasiale Maturität,
 b. ein Primarlehrdiplom oder
@@ -1038,15 +1039,16 @@ c. ein gleichwertiger Abschluss (Berufsmaturität und bestandene Passerelle)
 sowie in jedem Fall
 d. dem Ausbildungsniveau entsprechende Kenntnisse der Unterrichtssprache.
 
-15
+14
+
+Fassung gemäss Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016
+(G 2016 239).
 Fassung gemäss Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016
 (G 2016 239).
 16
-Fassung gemäss Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016
-(G 2016 239).
-17
 Eingefügt durch Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016
 (G 2016 239).
+15
 
 24
 
@@ -1054,6 +1056,7 @@ Nr. 521
 
 II. Bachelor Design
 1
+
 Als Zulassungsvoraussetzungen zur Bachelor-Ausbildung für die Studiengänge im Bereich Design, das heisst Visuelle Kommunikation oder Produkt- und Industriedesign,
 gelten
 a. eine eidgenössisch anerkannte oder gleichwertige gymnasiale Maturität,
@@ -1062,7 +1065,6 @@ Berufsmaturität,
 c. eine eidgenössisch anerkannte oder gleichwertige, der Studienrichtung verwandte
 berufliche Grundausbildung mit Berufsmaturität oder
 d. der Abschluss einer Fachmittelschule mit Fachmaturität
-
 sowie
 e. in Ergänzung zu a, b und d der Nachweis einer mindestens einjährigen der Studienrichtung verwandten Arbeitspraxis oder der Besuch des einjährigen gestalterischen
 Vorkurses an der Hochschule Luzern – Design und Kunst oder einer gleichwertigen
@@ -1102,9 +1104,9 @@ Erfüllung der formalen Voraussetzungen insbesondere durch die Anzahl der zur Ve
 V. Bachelor «sur dossier»
 Insbesondere in den Studiengängen Bildende Kunst sowie Film kann in Ausnahmefällen von der Erfüllung einer Zulassungsvoraussetzung abgesehen werden, wenn eine
 ausserordentliche künstlerische Begabung nachgewiesen werden kann, der Bewerber
-oder die Bewerberin über ein geeignetes Bildungsniveau verfügt und das 18. Lebensjahr erreicht hat. 18
+oder die Bewerberin über ein geeignetes Bildungsniveau verfügt und das 18. Lebensjahr erreicht hat. 17
 
-18
+17
 
 Fassung gemäss Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016
 (G 2016 239).
