@@ -4,8 +4,8 @@ sr: "0.748.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/566"
 title: "Convenzione del 28 maggio 1999 per l'unificazione di alcune norme sul trasporto aereo internazionale"
 lang: "it"
-version: "2015-11-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20151117/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20151117-it-pdf-a.pdf"
+version: "2017-01-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20170126/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20170126-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,21 +21,21 @@ Approvata dall’Assemblea federale il 17 dicembre 20042
 Ratificata tramite strumenti depositati dalla Svizzera il 7 luglio 2005
 Entrata in vigore per la Svizzera il 5 settembre 2005
 
-(Stato 17 novembre 2015)
+(Stato 26 gennaio 2017)
 
 Gli Stati parte alla presente Convenzione,
 riconoscendo il significativo contributo che la Convenzione per l’unificazione di
 alcune norme sul trasporto aereo internazionale, firmata a Varsavia il 12 ottobre
 19293, nel seguito denominata «Convenzione di Varsavia», e gli altri strumenti
 collegati hanno dato all’armonizzazione del diritto privato internazionale in materia
-di navigazione aerea,
+di navigazione aerea;
 riconoscendo la necessità di adeguare e rifondere la Convenzione di Varsavia e gli
-strumenti collegati in un unico testo,
+strumenti collegati in un unico testo;
 riconoscendo l’importanza di tutelare gli interessi degli utenti del trasporto aereo
 internazionale e la necessità di garantire un equo risarcimento secondo il principio di
-riparazione,
+riparazione;
 riaffermando l’auspicabilità di un ordinato sviluppo delle operazioni di trasporto
-aereo internazionale e del regolare traffico di passeggeri, bagagli e merci in conformità con i principi e gli obiettivi della Convenzione sull’aviazione civile internazionale conclusa a Chicago il 7 dicembre 19444,
+aereo internazionale e del regolare traffico di passeggeri, bagagli e merci in conformità con i principi e gli obiettivi della Convenzione sull’aviazione civile internazionale conclusa a Chicago il 7 dicembre 19444;
 convinti che l’azione collettiva degli Stati intesa all’ulteriore armonizzazione e
 codificazione di alcune norme che regolano il trasporto aereo internazionale per
 mezzo di una nuova convenzione rappresenti il mezzo più idoneo a realizzare il
@@ -44,8 +44,7 @@ hanno convenuto quanto segue:
 
 RU 2005 4395; FF 2004 2535
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 2005 4393
 3
@@ -116,7 +115,7 @@ a)
 
 l’indicazione dei punti di partenza e di destinazione;
 
-Unificazione d'alcune norme sul trasporto aereo internazionale. Conv.
+Unificazione d’alcune norme sul trasporto aereo internazionale. Conv.
 
 b)
 
@@ -246,7 +245,7 @@ all’articolo 4 paragrafo 2.
 
 4
 
-Unificazione d'alcune norme sul trasporto aereo internazionale. Conv.
+Unificazione d’alcune norme sul trasporto aereo internazionale. Conv.
 
 Art. 11
 
@@ -368,7 +367,7 @@ dipendenti o incaricati.
 glio consegnato non sia ancora giunto a destinazione entro ventuno giorni dalla data
 6
 
-Unificazione d'alcune norme sul trasporto aereo internazionale. Conv.
+Unificazione d’alcune norme sul trasporto aereo internazionale. Conv.
 
 0.748.411
 
@@ -445,9 +444,8 @@ Art. 21
 
 Risarcimento in caso di morte o lesione del passeggero
 
-1 Per i danni di cui all’articolo 17 paragrafo 1, che non eccedono i 113 1005
+1 Per i danni di cui all’articolo 17 paragrafo 1, che non eccedono i 113 1005 diritti
 
-diritti
 speciali di prelievo per passeggero, il vettore non può escludere né limitare la propria responsabilità.
 2 Il vettore non risponde dei danni di cui all’articolo 17 paragrafo 1 che eccedono i
 
@@ -493,18 +491,18 @@ risarcimento sino a concorrenza della somma dichiarata, a meno che egli non dimo
 
 8
 
-Nuovo limite di responsabilità giusta la modifica del 4 nov. 2009, in vigore dal 30 dic.
-2009 (RU 2010 63).
-Nuovo limite di responsabilità giusta la modifica del 4 nov. 2009, in vigore dal 30 dic.
-2009 (RU 2010 63).
-Nuovo limite di responsabilità giusta la modifica del 4 nov. 2009, in vigore dal 30 dic.
-2009 (RU 2010 63).
-Nuovo limite di responsabilità giusta la modifica del 4 nov. 2009, in vigore dal 30 dic.
-2009 (RU 2010 63).
-Nuovo limite di responsabilità giusta la modifica del 4 nov. 2009, in vigore dal 30 dic.
-2009 (RU 2010 63).
+Nuovo limite di responsabilità giusta la mod. del 4 nov. 2009, in vigore dal 30 dic. 2009
+(RU 2010 63).
+Nuovo limite di responsabilità giusta la mod. del 4 nov. 2009, in vigore dal 30 dic. 2009
+(RU 2010 63).
+Nuovo limite di responsabilità giusta la mod. del 4 nov. 2009, in vigore dal 30 dic. 2009
+(RU 2010 63).
+Nuovo limite di responsabilità giusta la mod. del 4 nov. 2009, in vigore dal 30 dic. 2009
+(RU 2010 63).
+Nuovo limite di responsabilità giusta la mod. del 4 nov. 2009, in vigore dal 30 dic. 2009
+(RU 2010 63).
 
-Unificazione d'alcune norme sul trasporto aereo internazionale. Conv.
+Unificazione d’alcune norme sul trasporto aereo internazionale. Conv.
 
 0.748.411
 
@@ -609,7 +607,7 @@ descritta al paragrafo 1 verranno effettuate ad intervalli di cinque anni a part
 fine del quinto anno successivo alla data delle revisioni di cui al presente paragrafo.
 10
 
-Unificazione d'alcune norme sul trasporto aereo internazionale. Conv.
+Unificazione d’alcune norme sul trasporto aereo internazionale. Conv.
 
 Art. 25
 
@@ -726,7 +724,7 @@ ha un accordo commerciale.
 
 12
 
-Unificazione d'alcune norme sul trasporto aereo internazionale. Conv.
+Unificazione d’alcune norme sul trasporto aereo internazionale. Conv.
 
 0.748.411
 
@@ -846,7 +844,7 @@ trasporto contemplato nel contratto, il secondo per la parte da lui eseguita.
 
 14
 
-Unificazione d'alcune norme sul trasporto aereo internazionale. Conv.
+Unificazione d’alcune norme sul trasporto aereo internazionale. Conv.
 
 Art. 41
 
@@ -960,7 +958,7 @@ Trasporto effettuato in circostanze eccezionali
 Le disposizioni degli articoli 3–5, 7 e 8 concernenti i titoli di trasporto non si applicano al trasporto effettuato in circostanze eccezionali che esulano dal normale esercizio dell’attività del vettore.
 16
 
-Unificazione d'alcune norme sul trasporto aereo internazionale. Conv.
+Unificazione d’alcune norme sul trasporto aereo internazionale. Conv.
 
 Art. 52
 
@@ -1009,6 +1007,8 @@ del presente paragrafo, non si considera lo strumento depositato da un’Organiz
 7 Nei confronti di ogni altro Stato o di ogni altra Organizzazione di integrazione
 
 economica regionale, la presente Convenzione entrerà in vigore il sessantesimo
+giorno successivo alla data del deposito dello strumento di ratifica, accettazione,
+approvazione o adesione.
 
 17
 
@@ -1016,8 +1016,6 @@ economica regionale, la presente Convenzione entrerà in vigore il sessantesimo
 
 Aviazione
 
-giorno successivo alla data del deposito dello strumento di ratifica, accettazione,
-approvazione o adesione.
 8 Il depositario informerà prontamente tutti gli Stati firmatari e gli Stati parte in
 
 merito:
@@ -1079,12 +1077,13 @@ l’unificazione di alcune norme sul trasporto aereo internazionale eseguito da 
 il 18 settembre 196111 (qui appresso denominata Convenzione di Guadalajara);
 d) il Protocollo che modifica la Convenzione per l’unificazione di alcune
 norme sul trasporto aereo internazionale firmata a Varsavia il 12 ottobre
-1929 così come modificata dal Protocollo adottato all’Aja il 28 settem-
+1929 così come modificata dal Protocollo adottato all’Aja il 28 settembre 1955, firmato a Città del Guatemala l’8 marzo 1971 (qui appresso
+denominato Protocollo di Città del Guatemala);
 
 RS 0.748.410.1
 RS 0.748.410.2
 
-Unificazione d'alcune norme sul trasporto aereo internazionale. Conv.
+Unificazione d’alcune norme sul trasporto aereo internazionale. Conv.
 
 e)
 
@@ -1094,8 +1093,6 @@ Art. 56
 
 0.748.411
 
-bre 1955, firmato a Città del Guatemala l’8 marzo 1971 (qui appresso
-denominato Protocollo di Città del Guatemala);
 i Protocolli aggiuntivi dal n. 1 al n. 3 e il Protocollo n. 4 di Montreal
 che modificano la Convenzione di Varsavia così come modificata dal
 Protocollo dell’Aja o la Convenzione di Varsavia così come modificata
@@ -1168,11 +1165,11 @@ Città del Guatemala e dei Protocolli di Montreal.
 
 20
 
-Unificazione d'alcune norme sul trasporto aereo internazionale. Conv.
+Unificazione d’alcune norme sul trasporto aereo internazionale. Conv.
 
 0.748.411
 
-Campo d’applicazione il 17 novembre 201513
+Campo d’applicazione il 26 gennaio 201713
 Stati partecipanti
 
 Ratifica
@@ -1201,7 +1198,7 @@ Canada*
 Capo Verde
 Ceca, Repubblica*
 Cile*
-Cinaa
+Cina a
 Macao
 Cipro
 Colombia
@@ -1212,10 +1209,8 @@ Costa d’Avorio
 Costa Rica
 Croazia
 Cuba
-Danimarcab
+Danimarca b
 Dominicana, Repubblica
-Ecuador
-Egitto
 
 20 ottobre
 15 ottobre
@@ -1253,8 +1248,6 @@ Egitto
 14 ottobre
 29 aprile
 21 settembre
-27 giugno
-24 febbraio
 
 13
 
@@ -1296,8 +1289,6 @@ Entrata in vigore
 2005
 2004
 2007
-2006 A
-2005 A
 
 19 dicembre
 14 dicembre
@@ -1335,8 +1326,6 @@ Entrata in vigore
 13 dicembre
 28 giugno
 20 novembre
-26 agosto
-25 aprile
 
 2004
 2003
@@ -1374,13 +1363,11 @@ Entrata in vigore
 2005
 2004
 2007
-2006
-2005
 
 RU 2005 4395, 2006 3357, 2007 5431, 2008 1649, 2009 3717, 2010 63, 2011 4321, 2014
-2389 e 2015 5993
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (www.dfae.admin.ch/trattati).
+2389, 2015 5993 e 2017 507.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 21
 
@@ -1393,10 +1380,13 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Ecuador
+Egitto
 El Salvador
 Emirati Arabi Uniti
 Estonia
 Etiopia
+Figi
 Filippine*
 Finlandia*
 Francia
@@ -1408,8 +1398,10 @@ Giamaica
 Giappone*
 Giordania
 Grecia
+Guatemala*
 Guinea Equatoriale
 Guyana
+Honduras
 India
 Irlanda
 Islanda
@@ -1431,18 +1423,14 @@ Mali
 Malta
 Marocco
 Messico
-Moldova
-Monaco
-Mongolia
-Montenegro*
-Mozambico
-Namibia
-Nigeria
 
+27 giugno
+24 febbraio
 7 novembre
 7 luglio
 10 aprile
 23 aprile
+10 novembre
 19 ottobre
 29 aprile
 29 aprile
@@ -1454,8 +1442,10 @@ Nigeria
 20 giugno
 12 aprile
 22 luglio
+7 giugno
 18 settembre
 23 dicembre
+25 novembre
 1° maggio
 29 aprile
 17 giugno
@@ -1477,22 +1467,18 @@ Nigeria
 5 maggio
 15 aprile
 20 novembre
-17 marzo
-18 agosto
-5 ottobre
-15 gennaio
-27 gennaio
-27 settembre
-10 maggio
 
 22
 
 Entrata in vigore
 
+2006 A
+2005 A
 2007 A
 2000 A
 2003
 2014 A
+2015 A
 2015 A
 2004
 2004
@@ -1504,8 +1490,10 @@ Entrata in vigore
 2000 A
 2002
 2002
+2016 A
 2015
 2014 A
+2015 A
 2009 A
 2004
 2004
@@ -1527,18 +1515,14 @@ Entrata in vigore
 2004
 2010 A
 2000
-2009 A
-2004
-2004 A
-2010 A
-2014
-2001
-2002
 
+26 agosto
+25 aprile
 6 gennaio
 4 novembre
 4 novembre
 22 giugno
+9 gennaio
 18 dicembre
 28 giugno
 28 giugno
@@ -1550,8 +1534,10 @@ Entrata in vigore
 4 novembre
 4 novembre
 4 novembre
+5 agosto
 17 novembre
 21 febbraio
+24 gennaio
 30 giugno
 28 giugno
 16 agosto
@@ -1573,18 +1559,14 @@ Entrata in vigore
 4 luglio
 14 giugno
 4 novembre
-17 maggio
-17 ottobre
-4 dicembre
-16 marzo
-27 marzo
-4 novembre
-4 novembre
 
+2006
+2005
 2008
 2003
 2003
 2014
+2016
 2015
 2004
 2004
@@ -1596,8 +1578,10 @@ Entrata in vigore
 2003
 2003
 2003
+2016
 2015
 2015
+2016
 2009
 2004
 2004
@@ -1619,26 +1603,32 @@ Entrata in vigore
 2004
 2010
 2003
-2009
-2004
-2004
-2010
-2014
-2003
-2003
 
-Unificazione d'alcune norme sul trasporto aereo internazionale. Conv.
+Unificazione d’alcune norme sul trasporto aereo internazionale. Conv.
+
+0.748.411
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Entrata in vigore
+
+Moldova
+Monaco
+Mongolia
+Montenegro*
+Mozambico
+Namibia
+Nigeria
 Norvegia
 Nuova Zelanda
 Tokelau
 Oman
 Paesi Bassi*
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
 Pakistan
 Panama
 Paraguay
@@ -1651,7 +1641,9 @@ Romania
 Ruanda
 Saint Vincent e Grenadine
 Seicelle
+Senegal
 Serbia
+Sierra Leone
 Singapore*
 Siria
 Slovacchia
@@ -1661,21 +1653,64 @@ Stati Uniti*
 Sudafrica
 Svezia
 Svizzera
+Swaziland
 Tanzania
+Togo*
 Tonga
-Turchia*
-Turchia
-Ucraina
-Ungheria
-Unione europea*
-Uruguay
-Vanuatu
 
+17 marzo
+18 agosto
+5 ottobre
+15 gennaio
+27 gennaio
+27 settembre
+10 maggio
 29 aprile
 18 novembre
 18 novembre
 28 maggio
 29 aprile
+
+2009 A
+2004
+2004 A
+2010 A
+2014
+2001
+2002
+2004 A
+2002
+2002
+2007 A
+2004
+
+17 maggio
+17 ottobre
+4 dicembre
+16 marzo
+27 marzo
+4 novembre
+4 novembre
+28 giugno
+4 novembre
+4 novembre
+27 luglio
+28 giugno
+
+2009
+2004
+2004
+2010
+2014
+2003
+2003
+2004
+2003
+2003
+2007
+2004
+
+28 settembre
 19 dicembre
 13 settembre
 29 marzo
@@ -1688,7 +1723,9 @@ Vanuatu
 20 ottobre
 29 marzo
 13 settembre
+7 settembre
 3 febbraio
+25 novembre
 17 settembre
 18 luglio
 11 ottobre
@@ -1698,25 +1735,12 @@ Vanuatu
 22 novembre
 29 aprile
 7 luglio
+23 novembre
 11 febbraio
+27 settembre
 20 novembre
-25 gennaio
-25 gennaio
-6 marzo
-8 novembre
-29 aprile
-4 febbraio
-9 novembre
 
-0.748.411
-
-Entrata in vigore
-
-2004 A
-2002
-2002
-2007 A
-2004
+2016
 2006
 2002
 2001
@@ -1729,7 +1753,9 @@ Entrata in vigore
 2015 A
 2004 A
 2010 A
+2016
 2010 A
+2015
 2007 A
 2002 A
 2000
@@ -1739,21 +1765,12 @@ Entrata in vigore
 2006
 2004
 2005
+2016
 2003 A
+2016
 2003 A
-2011
-2011
-2009 A
-2004 A
-2004
-2008
-2005 A
 
-28 giugno
-4 novembre
-4 novembre
-27 luglio
-28 giugno
+1° ottobre
 17 febbraio
 4 novembre
 4 novembre
@@ -1766,7 +1783,9 @@ Entrata in vigore
 19 dicembre
 28 maggio
 12 novembre
+6 novembre
 4 aprile
+24 gennaio
 16 novembre
 4 novembre
 4 novembre
@@ -1776,21 +1795,12 @@ Entrata in vigore
 21 gennaio
 28 giugno
 5 settembre
+22 gennaio
 4 novembre
+26 novembre
 19 gennaio
-26 marzo
-26 marzo
-6 maggio
-7 gennaio
-28 giugno
-4 aprile
-8 gennaio
 
-2004
-2003
-2003
-2007
-2004
+2016
 2007
 2003
 2003
@@ -1803,7 +1813,9 @@ Entrata in vigore
 2015
 2004
 2010
+2016
 2010
+2016
 2007
 2003
 2003
@@ -1813,9 +1825,52 @@ Entrata in vigore
 2007
 2004
 2005
+2017
 2003
+2016
 2004
+
+23
+
+0.748.411
+
+Aviazione
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Turchia*
+Ucraina
+Ungheria
+Unione europea*
+Uruguay
+Vanuatu
+
+25 gennaio
+6 marzo
+8 novembre
+29 aprile
+4 febbraio
+9 novembre
+
+Entrata in vigore
+
 2011
+2009 A
+2004 A
+2004
+2008
+2005 A
+
+26 marzo
+6 maggio
+7 gennaio
+28 giugno
+4 aprile
+8 gennaio
+
 2011
 2009
 2005
@@ -1824,17 +1879,10 @@ Entrata in vigore
 2006
 
 * Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in inglese e francese, può
-essere consultato sul sito Internet dell’Organizzazione dell’aviazione civile internazionale:
-www.icao.int > secretariat >legal >Lists oppure ottenuto presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
+può essere consultato sul sito Internet dell’Organizzazione dell’aviazione civile internazionale: www.icao.int/secretariat/legal/Pages/FR/TreatyCollection_FR.aspx oppure ottenuto
+presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 a La Conv. non vale per la Regione amministrativa speciale (RAS) Hong Kong.
 b La Conv. non vale per le Isole Féroé.
 
-23
-
-0.748.411
-
 24
-
-Aviazione

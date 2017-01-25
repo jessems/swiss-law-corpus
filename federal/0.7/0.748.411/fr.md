@@ -4,8 +4,8 @@ sr: "0.748.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/566"
 title: "Convention du 28 mai 1999 pour l'unification de certaines règles relatives au transport aérien international"
 lang: "fr"
-version: "2015-11-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20151117/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20151117-fr-pdf-a.pdf"
+version: "2017-01-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20170126/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20170126-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 17 décembre 20041
 Instrument de ratification déposé par la Suisse le 7 juillet 2005
 Entrée en vigueur pour la Suisse le 5 septembre 2005
 
-(Etat le 17 novembre 2015)
+(Etat le 26 janvier 2017)
 
 Les Etats parties à la présente Convention,
 reconnaissant l’importante contribution de la Convention pour l’unification de
@@ -359,8 +359,8 @@ le cas de faute de la part du transporteur ou de ses préposés ou mandataires.
 exacts ou suffisants.
 
 Chapitre III
-Responsabilité du transporteur et étendue de l’indemnisation
-du préjudice
+Responsabilité du transporteur et étendue de
+l’indemnisation du préjudice
 Art. 17
 
 Mort ou lésion subie par le passager – Dommage causé aux bagages
@@ -850,8 +850,8 @@ intermodal, d’insérer dans le titre de transport aérien des conditions relat
 d’autres modes de transport, à condition que les stipulations de la présente Convention soient respectées en ce qui concerne le transport par air.
 
 Chapitre V
-Transport aérien effectué par une personne autre que le transporteur
-contractuel
+Transport aérien effectué par une personne autre que le
+transporteur contractuel
 Art. 39
 
 Transporteur contractuel – Transporteur de fait
@@ -1101,7 +1101,8 @@ La présente Convention l’emporte sur toutes règles s’appliquant au transpo
 
 entre Etats parties à la présente Convention du fait que ces Etats sont communément parties aux instruments suivants:
 a) Convention pour l’unification de certaines règles relatives au transport
-aérien international, signée à Varsovie le 12 octobre 1929 (appelée ciaprès la Convention de Varsovie);
+aérien international, signée à Varsovie le 12 octobre 1929 (appelée
+ci-après la Convention de Varsovie);
 b) Protocole portant modification de la Convention pour l’unification de
 certaines règles relatives au transport aérien international9 signée à Varsovie le 12 octobre 1929, fait à La Haye le 28 septembre 1955 (appelé
 ci-après le Protocole de La Haye);
@@ -1206,7 +1207,7 @@ Unification de certaines règles relatives au transport aérien international. C
 
 0.748.411
 
-Champ d’application le 17 novembre 201512
+Champ d’application le 26 janvier 201712
 Etats parties
 
 Ratification
@@ -1412,7 +1413,7 @@ Entrée en vigueur
 2008
 
 RO 2005 4415, 2006 3357, 2007 5431, 2008 1649, 2009 3717, 2010 63, 2011 4321,
-2014 2389, 2015 5993.
+2014 2389, 2015 5993, 2017 507.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1433,14 +1434,17 @@ Espagne*
 Estonie
 Etats-Unis*
 Ethiopie
+Fidji
 Finlande*
 France
 Gabon
 Gambie
 Géorgie
 Grèce
+Guatemala*
 Guinée équatoriale
 Guyana
+Honduras
 Hongrie
 Iles Cook
 Inde
@@ -1469,9 +1473,6 @@ Mexique
 Moldova
 Monaco
 Mongolie
-Monténégro*
-Mozambique
-Namibie
 
 7 juillet
 27 juin
@@ -1479,14 +1480,17 @@ Namibie
 10 avril
 5 septembre
 23 avril
+10 novembre
 29 avril
 29 avril
 4 février
 10 mars
 20 décembre
 22 juillet
+7 juin
 18 septembre
 23 décembre
+25 novembre
 8 novembre
 22 mai
 1er mai
@@ -1515,9 +1519,6 @@ Namibie
 17 mars
 18 août
 5 octobre
-15 janvier
-27 janvier
-27 septembre
 
 22
 
@@ -1529,14 +1530,17 @@ Entrée en vigueur
 2003
 2003
 2014 A
+2015 A
 2004
 2004
 2014
 2004 A
 2010 A
 2002
+2016 A
 2015
 2014 A
+2015 A
 2004 A
 2007 A
 2009 A
@@ -1565,9 +1569,6 @@ Entrée en vigueur
 2009 A
 2004
 2004 A
-2010 A
-2014
-2001
 
 4 novembre
 26 août
@@ -1575,14 +1576,17 @@ Entrée en vigueur
 4 novembre
 4 novembre
 22 juin
+9 janvier
 28 juin
 28 juin
 5 avril
 9 mai
 18 février
 4 novembre
+5 août
 17 novembre
 21 février
+24 janvier
 7 janvier
 21 juillet
 30 juin
@@ -1611,9 +1615,6 @@ Entrée en vigueur
 17 mai
 17 octobre
 4 décembre
-16 mars
-27 mars
-4 novembre
 
 2003
 2006
@@ -1621,14 +1622,17 @@ Entrée en vigueur
 2003
 2003
 2014
+2016
 2004
 2004
 2014
 2004
 2011
 2003
+2016
 2015
 2015
+2016
 2005
 2007
 2009
@@ -1657,17 +1661,21 @@ Entrée en vigueur
 2009
 2004
 2004
-2010
-2014
-2003
 
 Unification de certaines règles relatives au transport aérien international. Conv.
+
+0.748.411
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Entrée en vigueur
+
+Monténégro*
+Mozambique
+Namibie
 Nigéria
 Norvège
 Nouvelle-Zélande
@@ -1677,6 +1685,8 @@ Pakistan
 Panama
 Paraguay
 Pays-Bas*
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
 Pérou
 Philippines*
 Pologne
@@ -1688,14 +1698,18 @@ Roumanie
 Royaume-Uni
 Rwanda
 Saint-Vincent-et-les Grenadines
+Sénégal
 Serbie
 Seychelles
+Sierra Leone
 Singapour*
 Slovaquie
 Slovénie
 Suède
 Suisse
+Swaziland
 Syrie
+Togo*
 Tanzanie
 Tonga
 Turquie*
@@ -1704,6 +1718,9 @@ Union européenne*
 Uruguay
 Vanuatu
 
+15 janvier
+27 janvier
+27 septembre
 10 mai
 29 avril
 18 novembre
@@ -1713,6 +1730,47 @@ Vanuatu
 13 septembre
 29 mars
 29 avril
+
+2010 A
+2014
+2001
+2002
+2004 A
+2002
+2002
+2007 A
+2006
+2002
+2001
+2004
+
+16 mars
+27 mars
+4 novembre
+4 novembre
+28 juin
+4 novembre
+4 novembre
+27 juillet
+17 février
+4 novembre
+4 novembre
+28 juin
+
+2010
+2014
+2003
+2003
+2004
+2003
+2003
+2007
+2007
+2003
+2003
+2004
+
+28 septembre
 11 avril
 19 octobre
 17 janvier
@@ -1724,14 +1782,18 @@ Vanuatu
 29 avril
 20 octobre
 29 mars
+7 septembre
 3 février
 13 septembre
+25 novembre
 17 septembre
 11 octobre
 27 mars
 29 avril
 7 juillet
+23 novembre
 18 juillet
+27 septembre
 11 février
 20 novembre
 25 janvier
@@ -1740,19 +1802,7 @@ Vanuatu
 4 février
 9 novembre
 
-0.748.411
-
-Entrée en vigueur
-
-2002
-2004 A
-2002
-2002
-2007 A
-2006
-2002
-2001
-2004
+2016
 2002
 2015 A
 2006
@@ -1764,14 +1814,18 @@ Entrée en vigueur
 2004
 2015 A
 2004 A
+2016
 2010 A
 2010 A
+2015
 2007 A
 2000
 2002
 2004
 2005
+2016
 2002 A
+2016
 2003 A
 2003 A
 2011
@@ -1780,15 +1834,7 @@ Entrée en vigueur
 2008
 2005 A
 
-4 novembre
-28 juin
-4 novembre
-4 novembre
-27 juillet
-17 février
-4 novembre
-4 novembre
-28 juin
+1er octobre
 4 novembre
 18 décembre
 18 mars
@@ -1800,14 +1846,18 @@ Entrée en vigueur
 28 juin
 19 décembre
 28 mai
+6 novembre
 4 avril
 12 novembre
+24 janvier
 16 novembre
 4 novembre
 4 novembre
 28 juin
 5 septembre
+22 janvier
 4 novembre
+26 novembre
 4 novembre
 19 janvier
 26 mars
@@ -1816,15 +1866,7 @@ Entrée en vigueur
 4 avril
 8 janvier
 
-2003
-2004
-2003
-2003
-2007
-2007
-2003
-2003
-2004
+2016
 2003
 2015
 2006
@@ -1836,14 +1878,18 @@ Entrée en vigueur
 2004
 2015
 2004
+2016
 2010
 2010
+2016
 2007
 2003
 2003
 2004
 2005
+2017
 2003
+2016
 2003
 2004
 2011
@@ -1851,6 +1897,19 @@ Entrée en vigueur
 2004
 2008
 2006
+
+23
+
+0.748.411
+
+Etats parties
+
+Aviation
+
+Ratification
+Adhésion (A)
+
+Entrée en vigueur
 
 * Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français ou en anglais
@@ -1860,10 +1919,4 @@ parties to multilateral air law treaties ou obtenus à la Direction du droit int
 a La Convention ne s’applique pas à la Région administrative spéciale (RAS) Hong Kong.
 b La Convention ne s’applique pas aux Iles Féroé.
 
-23
-
-0.748.411
-
 24
-
-Aviation
