@@ -4,8 +4,8 @@ sr: "0.748.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/566"
 title: "Übereinkommen vom 28. Mai 1999 zur Vereinheitlichung bestimmter Vorschriften über die Beförderung im internationalen Luftverkehr"
 lang: "de"
-version: "2015-11-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20151117/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20151117-de-pdf-a.pdf"
+version: "2017-01-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20170126/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20170126-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 17. Dezember 20042
 Schweizerische Ratifikationsurkunde hinterlegt am 7. Juli 2005
 Inkrafttreten für die Schweiz am 5. September 2005
 
-(Stand am 17. November 2015)
+(Stand am 26. Januar 2017)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in Anerkennung des bedeutenden Beitrags, den das am 12. Oktober 19293 in Warschau unterzeichnete Abkommen zur Vereinheitlichung von Regeln über die Beförderung im internationalen Luftverkehr (im Folgenden als «Warschauer Abkommen»
@@ -1184,7 +1184,7 @@ des Protokolls von Guatemala-Stadt und der Protokolle von Montreal übermittelt.
 
 Luftfahrt
 
-Geltungsbereich am 17. November 201513
+Geltungsbereich am 26. Januar 201713
 Vertragsstaaten
 
 Ratifikation
@@ -1212,26 +1212,24 @@ Brasilien
 Bulgarien
 Burkina Faso
 Chile*
-Chinaa
+China a
 Macau
 Cook-Inseln
 Costa Rica
 Côte d’Ivoire
-Dänemarkb
+Dänemark b
 Deutschland*
 Dominikanische Republik
 Ecuador
 El Salvador
 Estland
 Europäische Union*
+Fidschi
 Finnland*
 Frankreich
 Gabun
 Gambia
 Georgien
-Griechenland
-Guyana
-Indien
 
 24. Februar
 2005 B
@@ -1291,6 +1289,7 @@ Indien
 2003
 29. April
 2004
+10. November 2015 B
 29. April
 2004
 29. April
@@ -1300,11 +1299,6 @@ Indien
 10. März
 2004 B
 20. Dezember 2010 B
-22. Juli
-2002
-23. Dezember 2014 B
-1. Mai
-2009 B
 
 25. April
 2005
@@ -1362,6 +1356,8 @@ Indien
 4. November 2003
 28. Juni
 2004
+9. Januar
+2016
 28. Juni
 2004
 28. Juni
@@ -1372,19 +1368,14 @@ Indien
 2004
 18. Februar
 2011
-4. November 2003
-21. Februar
-2015
-30. Juni
-2009
 
 13
 
 22
 
 AS 2005 4395, 2006 3357, 2007 5431, 2008 1649, 2009 3717, 2010 63, 2011 4321,
-2014 2389 und 2015 5993. Eine aktualisierte Fassung des Geltungsbereiches findet sich
-auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+2014 2389, 2015 5993 und 2017 507. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.748.411
 
@@ -1398,6 +1389,11 @@ Beitritt (B)
 
 Inkrafttreten
 
+Griechenland
+Guatemala*
+Guyana
+Honduras
+Indien
 Irland
 Island
 Israel*
@@ -1436,13 +1432,15 @@ Mongolei
 Montenegro*
 Mosambik
 Namibia
-Neuseeland
-Tokelau
-Niederlande*
-Nigeria
-Norwegen
-Oman
 
+22. Juli
+2002
+7. Juni
+2016 B
+23. Dezember 2014 B
+25. November 2015 B
+1. Mai
+2009 B
 29. April
 2004
 17. Juni
@@ -1509,17 +1507,16 @@ Oman
 27. Januar
 2014
 27. September 2001
-18. November 2002
-18. November 2002
-29. April
-2004
-10. Mai
-2002
-29. April
-2004 B
-28. Mai
-2007 B
 
+4. November 2003
+5. August
+2016
+21. Februar
+2015
+24. Januar
+2016
+30. Juni
+2009
 28. Juni
 2004
 16. August
@@ -1580,15 +1577,7 @@ Oman
 27. März
 2014
 4. November 2003
-4. November 2003
-4. November 2003
-28. Juni
-2004
-4. November 2003
-28. Juni
-2004
-27. Juli
-2007
+
 23
 
 0.748.411
@@ -1602,6 +1591,14 @@ Beitritt (B)
 
 Inkrafttreten
 
+Neuseeland
+Tokelau
+Niederlande*
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Nigeria
+Norwegen
+Oman
 Österreich*
 Pakistan
 Panama
@@ -1615,16 +1612,20 @@ Rumänien
 Saudi-Arabien
 Schweden
 Schweiz
+Senegal
 Serbien
 Seychellen
+Sierra Leone
 Singapur*
 Slowakei
 Slowenien
 Spanien*
 St. Vincent und die Grenadinen
 Südafrika
+Swasiland
 Syrien
 Tansania
+Togo*
 Tonga
 Tschechische Republik*
 Türkei*
@@ -1634,9 +1635,24 @@ Uruguay
 Vanuatu
 Vereinigte Arabische Emirate
 Vereinigte Staaten*
-Vereinigtes Königreich
-Zypern
 
+18. November 2002
+18. November 2002
+29. April
+2004
+
+4. November 2003
+4. November 2003
+28. Juni
+2004
+
+28. September 2016
+10. Mai
+2002
+29. April
+2004 B
+28. Mai
+2007 B
 29. April
 2004 B
 19. Dezember 2006
@@ -1661,9 +1677,11 @@ Zypern
 2004
 7. Juli
 2005
+7. September 2016
 3. Februar
 2010 B
 13. September 2010 B
+25. November 2015
 17. September 2007 B
 11. Oktober
 2000
@@ -1674,10 +1692,12 @@ Zypern
 29. März
 2004 B
 22. November 2006
+23. November 2016
 18. Juli
 2002 B
 11. Februar
 2003 B
+27. September 2016
 20. November 2003 B
 16. November 2000
 25. Januar
@@ -1691,10 +1711,14 @@ Zypern
 7. Juli
 2000 B
 5. September 2003
-29. April
-2004
-20. November 2002 B
 
+1. Oktober
+2016
+4. November 2003
+28. Juni
+2004
+27. Juli
+2007
 28. Juni
 2004
 17. Februar
@@ -1712,9 +1736,12 @@ Zypern
 28. Juni
 2004
 5. September 2005
+6. November 2016
 4. April
 2010
 12. November 2010
+24. Januar
+2016
 16. November 2007
 4. November 2003
 4. November 2003
@@ -1724,8 +1751,11 @@ Zypern
 2004
 21. Januar
 2007
+22. Januar
+2017
 4. November 2003
 4. November 2003
+26. November 2016
 19. Januar
 2004
 4. November 2003
@@ -1741,16 +1771,43 @@ Zypern
 2006
 4. November 2003
 4. November 2003
+
+24
+
+0.748.411
+
+Vereinheitlichung bestimmter Vorschriften über die Beförderung
+im internationalen Luftverkehr. Übereink.
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Vereinigtes Königreich
+Zypern
+
+29. April
+2004
+20. November 2002 B
+
 28. Juni
 2004
 4. November 2003
 
 * Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen und
-französischen Texte können auf der Internetseite der Internationalen Zivilluftfahrtsorganisation: www.icao.int/secretariat/legal/Pages/TreatyCollection > Current lists of parties to
-multilateral air law treaties eingesehen oder bei der Direktion für Völkerrecht, Sektion
-Staatsverträge, 3003 Bern bezogen werden.
+französischen Texte können auf der Internetseite der Internationalen Zivilluftfahrtsorganisation: www.icao.int/secretariat/legal/Pages/FR/TreatyCollection_FR.aspx eingesehen oder
+bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 a Das Übereink. gilt nicht für die Besondere Verwaltungsregion (SAR) Hong Kong.
 b Das Übereink. gilt nicht für die Färöer.
 
-24
+25
+
+0.748.411
+
+26
+
+Luftfahrt
