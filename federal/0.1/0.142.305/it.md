@@ -4,466 +4,216 @@ sr: "0.142.305"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/464_464_464"
 title: "Accordo europeo del 16 ottobre 1980 sul trasferimento della responsabilità relativa ai rifugiati (con. All.)"
 lang: "it"
-version: "2011-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/464_464_464/20110201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-464_464_464-20110201-it-pdf-a.pdf"
-format: "pdf"
+version: "2017-01-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/464_464_464/20170127/it/xml/fedlex-data-admin-ch-eli-cc-1986-464_464_464-20170127-it-xml-2.xml"
+format: "akn"
 ---
 
-Traduzione1
-
 0.142.305
 
-Accordo europeo
-sul trasferimento della responsabilità
-relativa ai rifugiati
-Concluso a Strasburgo il 16 ottobre 1980
-Approvato dall’Assemblea federale il 4 ottobre 19852
-Istrumenti di ratificazione depositati dalla Svizzera il 13 gennaio 1986
-Entrato in vigore per la Svizzera il 1° marzo 1986
+RU **1986** 464; FF **1984** III 982
 
-(Stato 1° febbraio 2011)
+Traduzione*[^1]*
 
-Preambolo
+Accordo europeo<br>sul trasferimento della responsabilità<br>relativa ai rifugiati
+
+Concluso a Strasburgo il 16 ottobre 1980<br>Approvato dall’Assemblea federale il 4 ottobre 1985[^2]<br>Istrumenti di ratificazione depositati dalla Svizzera il 13 gennaio 1986<br>Entrato in vigore per la Svizzera il 1° marzo 1986
+
+(Stato 27 gennaio 2017) (Stato 27 gennaio 2017)
+
+*Preambolo*
+
 Gli Stati membri del Consiglio d’Europa, firmatari del presente Accordo,
-Considerando che l’obiettivo del Consiglio d’Europa è quello di raggiungere una
-maggiore unione tra i propri membri;
-Desiderando migliorare ulteriormente la condizione dei rifugiati negli Stati membri
-del Consiglio d’Europa;
-Desiderando facilitare l’applicazione dell’Articolo 28 della Convenzione relativa
-allo status dei rifugiati, del 28 luglio 19513, e dei paragrafi 6 e 11 della relativa
-Tabella, in particolare per quanto attiene al caso in cui un rifugiato abbia legalmente
-ottenuto la residenza nel territorio di un’altra Parte Contraente;
-Preoccupati, in modo particolare, di specificare, in uno spirito liberale ed umanitario,
-le condizioni in base alle quali la responsabilità dell’emissione di un documento di
-viaggio viene trasferita da una Parte Contraente ad un’altra;
-Ritenendo auspicabile regolare questa materia in modo uniforme tra gli Stati membri
-del Consiglio d’Europa;
-Hanno convenuto quanto segue:
-Art. 1
+
+considerando che l’obiettivo del Consiglio d’Europa è quello di raggiungere una maggiore unione tra i propri membri;
+
+desiderando migliorare ulteriormente la condizione dei rifugiati negli Stati membri del Consiglio d’Europa;
+
+desiderando facilitare l’applicazione dell’articolo 28 della Convenzione relativa allo status dei rifugiati, del 28 luglio 1951[^3], e dei paragrafi 6 e 11 della relativa Tabella, in particolare per quanto attiene al caso in cui un rifugiato abbia legalmente ottenuto la residenza nel territorio di un’altra Parte Contraente;
+
+preoccupati, in modo particolare, di specificare, in uno spirito liberale ed umanitario, le condizioni in base alle quali la responsabilità dell’emissione di un documento di viaggio viene trasferita da una Parte Contraente ad un’altra;
+
+ritenendo auspicabile regolare questa materia in modo uniforme tra gli Stati membri del Consiglio d’Europa,
+
+hanno convenuto quanto segue:
+
+###### Art. 1
+
 Ai fini del presente Accordo:
-a.
 
-per «rifugiato» s’intende una persona cui si applichi la Convenzione relativa
-allo status dei rifugiati del 28 luglio 1951 o, a seconda del caso, il Protocollo
-relativo allo status dei rifugiati, del 31 gennaio 19674 ;
+- a. per «rifugiato» s’intende una persona cui si applichi la Convenzione relativa allo status dei rifugiati del 28 luglio 1951 o, a seconda del caso, il Protocollo relativo allo status dei rifugiati, del 31 gennaio 1967[^4] ;
+- b. per «documento di viaggio» s’intende il documento di viaggio emesso in virtù della succitata Convenzione;
+- c. per «primo Stato» s’intende uno Stato, Parte del presente Accordo, che abbia emesso un tale documento di viaggio;
+- d. per «secondo Stato» s’intende un altro Stato, Parte del presente Accordo, in cui un rifugiato, titolare di un documento di viaggio emesso dal primo Stato, si trova.
 
-b.
+###### Art. 2
 
-per «documento di viaggio» s’intende il documento di viaggio emesso in virtù della succitata Convenzione;
+<sup>1.</sup> Si considererà trasferita la responsabilità allo scadere di un periodo di due anni di permanenza effettiva e continuativa nel secondo Stato con l’assenso delle autorità di detto Stato, o, ancor prima, nel caso in cui il secondo Stato abbia permesso al rifugiato di restare nel proprio territorio o su basi permanenti o per un periodo che superi la validità del documento di viaggio.
 
-RU 1986 464; FF 1984 III 982
-1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
-2
-RU 1986 463
-3
-RS 0.142.30
-4
-RS 0.142.301
+Questo periodo di due anni decorrerà a partire dalla data di ammissione del rifugiato nel territorio del secondo Stato o, qualora tale data non possa essere determinata, dalla data in cui si presenti alle autorità del secondo Stato.
 
-1
+<sup>2.</sup>
 
-0.142.305
+Per il calcolo del periodo specificato al paragrafo 1 del presente Articolo:
 
-Rifugiati
+- a. i soggiorni autorizzati esclusivamente per motivi di studio, addestramento o cure mediche non verranno computati;
+- b. i periodi di detenzione del rifugiato a seguito di condanna penale non verranno computati;
+- c. i periodi durante i quali al rifugiato viene permesso di restare nel territorio del secondo Stato in attesa di un appello contro una decisione che gli rifiuta la residenza o una misura di allontanamento dal territorio saranno computati solo ove la decisione di appello sia favorevole per il rifugiato;
+- d. i periodi durante i quali il rifugiato lascia, su basi temporanee, il territorio del secondo Stato per non più di tre mesi consecutivi o, per più volte, per non più di sei mesi complessivi, verranno computati, in quanto tali assenze non verranno ritenute come sospensioni o interruzioni della permanenza.
 
-c.
+<sup>3.</sup> La responsabilità verrà anche ritenuta come trasferita se la riammissione del rifugiato nel primo Stato non può più essere richiesta ai sensi dell’Articolo 4.
 
-per «primo Stato» s’intende uno Stato, Parte del presente Accordo, che abbia
-emesso un tale documento di viaggio;
+###### Art. 3
 
-d.
+<sup>1.</sup> Fino alla data del trasferimento della responsabilità, il documento di viaggio verrà prorogato o rinnovato dal primo Stato.
 
-per «secondo Stato» s’intende un altro Stato, Parte del presente Accordo, in
-cui un rifugiato, titolare di un documento di viaggio emesso dal primo Stato,
-si trova.
+<sup>2.</sup> Al rifugiato non verrà richiesto di lasciare il secondo Stato per ottenere la proroga o il rinnovo del suo documento di viaggio ed egli potrà per questo scopo rivolgersi alle missioni diplomatiche o ai consolati del primo Stato.
 
-Art. 2
-1. Si considererà trasferita la responsabilità allo scadere di un periodo di due anni di
-permanenza effettiva e continuativa nel secondo Stato con l’assenso delle autorità di
-detto Stato, o, ancor prima, nel caso in cui il secondo Stato abbia permesso al rifugiato di restare nel proprio territorio o su basi permanenti o per un periodo che
-superi la validità del documento di viaggio.
-Questo periodo di due anni decorrerà a partire dalla data di ammissione del rifugiato
-nel territorio del secondo Stato o, qualora tale data non possa essere determinata,
-dalla data in cui si presenti alle autorità del secondo Stato.
-2. Per il calcolo del periodo specificato al paragrafo 1 del presente Articolo:
-a.
+###### Art. 4
 
-i soggiorni autorizzati esclusivamente per motivi di studio, addestramento o
-cure mediche non verranno computati;
+<sup>1.</sup> Fintantoché non sia avvenuto un trasferimento di responsabilità, conformemente all’Articolo 2, paragrafi 1 e 2, il rifugiato verrà riammesso nel territorio del primo Stato in qualsiasi momento, anche dopo lo scadere del documento di viaggio. In quest’ultimo caso, la riammissione si avrà su semplice richiesta da parte del secondo Stato, a condizione che la richiesta sia fatta entro i sei mesi successivi alla scadenza del documento di viaggio.
 
-b.
+<sup>2.</sup> Se le autorità del secondo Stato non conoscono dove il rifugiato si trovi e per questa ragione non sono in grado di fare la richiesta, di cui al paragrafo 1, entro i sei mesi successivi alla scadenza del documento di viaggio, tale richiesta dovrà essere fatta entro sei mesi successivi al momento in cui il secondo Stato viene a conoscenza del luogo in cui si trova il rifugiato, ma in nessun caso oltre due anni successivi alla scadenza del documento di viaggio.
 
-i periodi di detenzione del rifugiato a seguito di condanna penale non verranno computati;
+###### Art. 5
 
-c.
+<sup>1.</sup>
 
-i periodi durante i quali al rifugiato viene permesso di restare nel territorio
-del secondo Stato in attesa di un appello contro una decisione che gli rifiuta
-la residenza o una misura di allontanamento dal territorio saranno computati
-solo ove la decisione di appello sia favorevole per il rifugiato;
+Dalla data del trasferimento della responsabilità:
 
-d.
+- a. cesserà la responsabilità del primo Stato di prorogare o rinnovare il documento di viaggio del rifugiato;
+- b. Il secondo Stato sarà responsabile dell’emissione di un nuovo documento di viaggio a favore del rifugiato.
 
-i periodi durante i quali il rifugiato lascia, su basi temporanee, il territorio
-del secondo Stato per non più di tre mesi consecutivi o, per più volte, per
-non più di sei mesi complessivi, verranno computati, in quanto tali assenze
-non verranno ritenute come sospensioni o interruzioni della permanenza.
+<sup>2.</sup> Il secondo Stato informerà il primo Stato del fatto che il trasferimento di responsabilità ha avuto luogo.
 
-3. La responsabilità verrà anche ritenuta come trasferita se la riammissione del
-rifugiato nel primo Stato non può più essere richiesta ai sensi dell’Articolo 4.
-Art. 3
-1. Fino alla data del trasferimento della responsabilità, il documento di viaggio
-verrà prorogato o rinnovato dal primo Stato.
-2. Al rifugiato non verrà richiesto di lasciare il secondo Stato per ottenere la proroga
-o il rinnovo del suo documento di viaggio ed egli potrà per questo scopo rivolgersi
-alle missioni diplomatiche o ai consolati del primo Stato.
-Art. 4
-1. Fintantoché non sia avvenuto un trasferimento di responsabilità, conformemente
-all’Articolo 2, paragrafi 1 e 2, il rifugiato verrà riammesso nel territorio del primo
+###### Art. 6
 
-2
+Dopo la data di trasferimento della responsabilità, il secondo Stato dovrà, ai fini del ricongiungimento delle famiglie e per ragioni umanitarie, facilitare l’ammissione nel suo territorio del coniuge del rifugiato e dei suoi figli minori o a suo carico.
 
-Trasferimento della responsabilità
+###### Art. 7
 
-0.142.305
+Le Autorità competenti delle Parti potranno comunicare direttamente tra loro per quanto attiene all’applicazione del presente Accordo. Dette Autorità verranno specificate da ciascuno Stato, al momento in cui esprimerà il proprio assenso ad essere vincolato dal presente Accordo, attraverso una notifica indirizzata al Segretario Generale del Consiglio d’Europa.
 
-Stato in qualsiasi momento, anche dopo lo scadere del documento di viaggio. In
-quest’ultimo caso, la riammissione si avrà su semplice richiesta da parte del secondo
-Stato, a condizione che la richiesta sia fatta entro i sei mesi successivi alla scadenza
-del documento di viaggio.
-2. Se le autorità del secondo Stato non conoscono dove il rifugiato si trovi e per
-questa ragione non sono in grado di fare la richiesta, di cui al paragrafo 1, entro i sei
-mesi successivi alla scadenza del documento di viaggio, tale richiesta dovrà essere
-fatta entro sei mesi successivi al momento in cui il secondo Stato viene a conoscenza
-del luogo in cui si trova il rifugiato, ma in nessun caso oltre due anni successivi alla
-scadenza del documento di viaggio.
-Art. 5
-1. Dalla data del trasferimento della responsabilità:
-a.
+###### Art. 8
 
-cesserà la responsabilità del primo Stato di prorogare o rinnovare il documento di viaggio del rifugiato;
+<sup>1.</sup> Nulla di quanto contenuto nel presente Accordo pregiudicherà i diritti ed i benefici che siano stati o potrebbero essere concessi ai rifugiati indipendentemente dal presente Accordo.
 
-b.
+<sup>2.</sup> Nessuna delle disposizioni del presente Accordo dovrà essere interpretata nel senso d’impedire ad una Parte di estendere i benefici del presente Accordo a persone che non soddisfino le condizioni ivi prescritte.
 
-Il secondo Stato sarà responsabile dell’emissione di un nuovo documento di
-viaggio a favore del rifugiato.
+<sup>3.</sup> Le disposizioni di accordi bilaterali conclusi tra le Parti relative al trasferimento di responsabilità per l’emissione di documenti di viaggio in virtù della Convenzione o per la riammissione dei rifugiati in mancanza di un tale trasferimento cesseranno di essere applicabili a partire dalla data d’entrata in vigore del presente Accordo tra le Parti. Non saranno pregiudicati i diritti ed i benefici acquisiti o in corso di acquisizione da parte dei rifugiati, ai sensi di detti accordi.
 
-2. Il secondo Stato informerà il primo Stato del fatto che il trasferimento di responsabilità ha avuto luogo.
-Art. 6
-Dopo la data di trasferimento della responsabilità, il secondo Stato dovrà, ai fini del
-ricongiungimento delle famiglie e per ragioni umanitarie, facilitare l’ammissione nel
-suo territorio del coniuge del rifugiato e dei suoi figli minori o a suo carico.
-Art. 7
-Le Autorità competenti delle Parti potranno comunicare direttamente tra loro per
-quanto attiene all’applicazione del presente Accordo. Dette Autorità verranno specificate da ciascuno Stato, al momento in cui esprimerà il proprio assenso ad essere
-vincolato dal presente Accordo, attraverso una notifica indirizzata al Segretario
-Generale del Consiglio d’Europa.
-Art. 8
-1. Nulla di quanto contenuto nel presente Accordo pregiudicherà i diritti ed i benefici che siano stati o potrebbero essere concessi ai rifugiati indipendentemente dal
-presente Accordo.
-2. Nessuna delle disposizioni del presente Accordo dovrà essere interpretata nel
-senso d’impedire ad una Parte di estendere i benefici del presente Accordo a persone
-che non soddisfino le condizioni ivi prescritte.
-3. Le disposizioni di accordi bilaterali conclusi tra le Parti relative al trasferimento
-di responsabilità per l’emissione di documenti di viaggio in virtù della Convenzione
-o per la riammissione dei rifugiati in mancanza di un tale trasferimento cesseranno
-3
+###### Art. 9
 
-0.142.305
+<sup>1.</sup>
 
-Rifugiati
+Il presente Accordo sarà aperto alla firma degli Stati membri del Consiglio d’Europa, che potranno esprimere il loro assenso ad esservi vincolati attraverso:
 
-di essere applicabili a partire dalla data d’entrata in vigore del presente Accordo tra
-le Parti. Non saranno pregiudicati i diritti ed i benefici acquisiti o in corso di acquisizione da parte dei rifugiati, ai sensi di detti accordi.
-Art. 9
-1. Il presente Accordo sarà aperto alla firma degli Stati membri del Consiglio
-d’Europa, che potranno esprimere il loro assenso ad esservi vincolati attraverso:
-a.
+- a. la firma senza riserve relativamente alla ratifica, accettazione o approvazione; oppure
+- b. la firma soggetta a ratifica, accettazione o approvazione, seguita da ratifica, accettazione o approvazione.
 
-la firma senza riserve relativamente alla ratifica, accettazione o approvazione; oppure
+<sup>2.</sup> Gli strumenti di ratifica, accettazione o approvazione saranno depositati presso il Segretario Generale del Consiglio d’Europa.
 
-b.
+###### Art. 10
 
-la firma soggetta a ratifica, accettazione o approvazione, seguita da ratifica,
-accettazione o approvazione.
+<sup>1.</sup> Il presente Accordo entrerà in vigore il primo giorno del mese successivo allo scadere di un periodo di un mese dopo la data in cui due Stati membri del Consiglio d’Europa hanno espresso il loro assenso ad essere vincolati dall’Accordo, conformemente alle disposizioni dell’Articolo 9.
 
-2. Gli strumenti di ratifica, accettazione o approvazione saranno depositati presso il
-Segretario Generale del Consiglio d’Europa.
-Art. 10
-1. Il presente Accordo entrerà in vigore il primo giorno del mese successivo allo
-scadere di un periodo di un mese dopo la data in cui due Stati membri del Consiglio
-d’Europa hanno espresso il loro assenso ad essere vincolati dall’Accordo, conformemente alle disposizioni dell’Articolo 9.
-2. Nei confronti di ogni Stato membro che esprima successivamente il proprio
-assenso ad essere vincolato dall’Accordo, esso entrerà in vigore il primo giorno del
-mese successivo allo scadere di un periodo di un mese dopo la data della firma o del
-deposito dello strumento di ratifica, accettazione o approvazione.
-Art. 11
-1. Dopo l’entrata in vigore del presente Accordo, il Comitato dei Ministri del Consiglio d’Europa potrà invitare ad aderire all’Accordo qualsiasi Stato che non sia
-membro del Consiglio e che sia una Parte della Convenzione relativa allo status dei
-rifugiati del 28 luglio 1951, oppure, a seconda del caso, del Protocollo relativo allo
-status dei rifugiati dei 31 gennaio 19675. La decisione di fare tale invito dovrà essere
-adottata con la maggioranza prevista nell’Articolo 20 lettera d dello Statuto6 e col
-voto unanime dei rappresentanti degli Stati Contraenti aventi diritto di far parte del
-Comitato.
-2. Nei confronti di ogni Stato aderente, l’Accordo entrerà in vigore il primo giorno
-del mese successivo alla scadenza di un periodo di un mese dopo la data del deposito
-dello strumento di adesione presso il Segretario Generale dei Consiglio d’Europa.
+<sup>2.</sup> Nei confronti di ogni Stato membro che esprima successivamente il proprio assenso ad essere vincolato dall’Accordo, esso entrerà in vigore il primo giorno del mese successivo allo scadere di un periodo di un mese dopo la data della firma o del deposito dello strumento di ratifica, accettazione o approvazione.
 
-5
-6
+###### Art. 11
 
-4
+<sup>1.</sup> Dopo l’entrata in vigore del presente Accordo, il Comitato dei Ministri del Consiglio d’Europa potrà invitare ad aderire all’Accordo qualsiasi Stato che non sia membro del Consiglio e che sia una Parte della Convenzione relativa allo status dei rifugiati del 28 luglio 1951, oppure, a seconda del caso, del Protocollo relativo allo status dei rifugiati dei 31 gennaio 1967[^5]. La decisione di fare tale invito dovrà essere adottata con la maggioranza prevista nell’Articolo 20 lettera d dello Statuto[^6] e col voto unanime dei rappresentanti degli Stati Contraenti aventi diritto di far parte del Comitato.
 
-RS 0.142.301
-RS 0.192.030
+<sup>2.</sup> Nei confronti di ogni Stato aderente, l’Accordo entrerà in vigore il primo giorno del mese successivo alla scadenza di un periodo di un mese dopo la data del deposito dello strumento di adesione presso il Segretario Generale dei Consiglio d’Europa.
 
-Trasferimento della responsabilità
+###### Art. 12
 
-0.142.305
+<sup>1.</sup> Qualsiasi Stato può, al momento della firma o del deposito del suo strumento di ratifica, accettazione, approvazione o adesione, specificare il territorio cui il presente Accordo si applicherà.
 
-Art. 12
-1. Qualsiasi Stato può, al momento della firma o del deposito del suo strumento di
-ratifica, accettazione, approvazione o adesione, specificare il territorio cui il presente
-Accordo si applicherà.
-2. Qualsiasi Stato potrà, in qualsiasi momento successivo e per mezzo di una dichiarazione inviata al Segretario Generale del Consiglio d’Europa, estendere
-l’applicazione del presente Accordo a qualsiasi altro territorio specificato nella
-dichiarazione. Rispetto a tale territorio, l’Accordo entrerà in vigore il primo giorno
-del mese successivo alla scadenza di un periodo di un mese dopo la data di ricevimento di detta dichiarazione da parte del Segretario Generale.
-3. Ogni dichiarazione fatta ai sensi dei due paragrafi precedenti potrà, rispetto a
-qualsiasi territorio specificato in detta dichiarazione, essere ritirata mediante notifica
-indirizzata al Segretario Generale. Il ritiro avrà effetto il primo giorno del mese
-successivo alla scadenza di un periodo di sei mesi dopo la data di ricevimento di tale
-notifica da parte del Segretario Generale.
-Art. 13
-Senza pregiudizio alle disposizioni dell’Articolo 12, il presente Accordo si applicherà a ciascuna Parte tenuto conto delle stesse limitazioni e riserve applicabili ai suoi
-obblighi ai sensi della Convenzione relativa allo status dei rifugiati del 28 luglio
-1951 o, a seconda del caso, del Protocollo relativo allo status dei rifugiati del
-31 gennaio 19677
-Art. 14
-1. Qualsiasi Stato potrà, al momento della firma o del deposito del suo strumento di
-ratifica, accettazione, approvazione o adesione, dichiarare di avvalersi di una o
-entrambe le riserve previste nell’Allegato al presente Accordo. Non può essere fatta
-alcuna altra riserva.
-2. Qualsiasi Stato Contraente che abbia formulato una riserva, ai sensi del paragrafo
-che precede, potrà ritirarla interamente o in parte mediante una notifica indirizzata al
-Segretario Generale del Consiglio d’Europa. Il ritiro avrà effetto alla data di ricevimento di detta notifica da parte del Segretario Generale.
-3. Una Parte che abbia formulato una riserva rispetto ad una qualsiasi disposizione
-dei presente Accordo non potrà pretendere l’applicazione di detta disposizione da
-parte di qualsiasi altra Parte; tuttavia, essa potrà, qualora la sua riserva sia parziale o
-condizionale, pretendere l’applicazione di detta disposizione nella misura in cui essa
-stessa l’ha accettata.
+<sup>2.</sup> Qualsiasi Stato potrà, in qualsiasi momento successivo e per mezzo di una dichiarazione inviata al Segretario Generale del Consiglio d’Europa, estendere l’applicazione del presente Accordo a qualsiasi altro territorio specificato nella dichiarazione. Rispetto a tale territorio, l’Accordo entrerà in vigore il primo giorno del mese successivo alla scadenza di un periodo di un mese dopo la data di ricevimento di detta dichiarazione da parte del Segretario Generale.
 
-7
+<sup>3.</sup> Ogni dichiarazione fatta ai sensi dei due paragrafi precedenti potrà, rispetto a qualsiasi territorio specificato in detta dichiarazione, essere ritirata mediante notifica indirizzata al Segretario Generale. Il ritiro avrà effetto il primo giorno del mese successivo alla scadenza di un periodo di sei mesi dopo la data di ricevimento di tale notifica da parte del Segretario Generale.
 
-RS 0.142.301
+###### Art. 13
 
-5
+Senza pregiudizio alle disposizioni dell’Articolo 12, il presente Accordo si applicherà a ciascuna Parte tenuto conto delle stesse limitazioni e riserve applicabili ai suoi obblighi ai sensi della Convenzione relativa allo status dei rifugiati del 28 luglio 1951 o, a seconda del caso, del Protocollo relativo allo status dei rifugiati del 31 gennaio 1967[^7]
 
-0.142.305
+###### Art. 14
 
-Rifugiati
+<sup>1.</sup> Qualsiasi Stato potrà, al momento della firma o del deposito del suo strumento di ratifica, accettazione, approvazione o adesione, dichiarare di avvalersi di una o entrambe le riserve previste nell’Allegato al presente Accordo. Non può essere fatta alcuna altra riserva.
 
-Art. 15
-1. Le difficoltà relative all’interpretazione ed all’applicazione del presente Accordo
-verranno risolte a mezzo di consultazioni dirette tra le Autorità amministrative
-competenti e, se del caso, attraverso i canali diplomatici.
-2. Ogni controversia tra le Parti relativa all’interpretazíone o all’applicazione del
-presente Accordo che non sia stato possibile risolvere attraverso un negoziato o altro
-mezzo verrà, su richiesta di una qualsiasi parte in causa, sottoposta ad arbitrato.
-Ciascuna parte dovrà nominare un arbitro ed i due arbitri nomineranno il terzo
-arbitro. Se una delle parti non avrà nominato il proprio arbitro entro tre mesi successivi alla richiesta di arbitrato, esso sarà nominato, su richiesta dell’altra parte, dal
-Presidente della Corte Europea dei Diritti dell’Uomo. Se quest’ultimo fosse un
-cittadino di una delle parti in causa, questa funzione verrà svolta dal Vice Presidente
-della Corte, o, qualora il Vice Presidente fosse un cittadino di una delle parti in
-causa, dal giudice di grado più elevato della Corte che non sia cittadino di una delle
-parti in causa. La stessa procedura dovrà essere osservata se gli arbitri non raggiungono una decisione sulla scelta del terzo arbitro.
-Il tribunale arbitrale fisserà la sua procedura. Le sue decisioni saranno adottate a
-maggioranza. La sua sentenza sarà definitiva.
-Art. 16
-1. Qualsiasi Parte potrà in qualsiasi momento denunciare il presente Accordo a
-mezzo di notifica indirizzata al Segretario Generale del Consiglio d’Europa.
-2. Tale denuncia avrà effetto il primo giorno del mese successivo allo scadere di un
-periodo di sei mesi dopo la data del ricevimento della notifica da parte del Segretario
-Generale.
-3. I diritti ed i benefici acquisiti o in corso di acquisizione da parte dei rifugiati ai
-sensi del presente Accordo non subiranno alcun pregiudizio nel caso di denuncia
-dell’Accordo.
-Art. 17
-Il Segretario Generale del Consiglio d’Europa notificherà agli Stati membri del
-Consiglio e ad ogni Stato che abbia aderito al presente Accordo:
+<sup>2.</sup> Qualsiasi Stato Contraente che abbia formulato una riserva, ai sensi del paragrafo che precede, potrà ritirarla interamente o in parte mediante una notifica indirizzata al Segretario Generale del Consiglio d’Europa. Il ritiro avrà effetto alla data di ricevimento di detta notifica da parte del Segretario Generale.
 
-6
+<sup>3.</sup> Una Parte che abbia formulato una riserva rispetto ad una qualsiasi disposizione dei presente Accordo non potrà pretendere l’applicazione di detta disposizione da parte di qualsiasi altra Parte; tuttavia, essa potrà, qualora la sua riserva sia parziale o condizionale, pretendere l’applicazione di detta disposizione nella misura in cui essa stessa l’ha accettata.
 
-a.
+###### Art. 15
 
-ogni firma;
+<sup>1.</sup> Le difficoltà relative all’interpretazione ed all’applicazione del presente Accordo verranno risolte a mezzo di consultazioni dirette tra le Autorità amministrative competenti e, se del caso, attraverso i canali diplomatici.
 
-b.
+<sup>2.</sup> Ogni controversia tra le Parti relativa all’interpretazíone o all’applicazione del presente Accordo che non sia stato possibile risolvere attraverso un negoziato o altro mezzo verrà, su richiesta di una qualsiasi parte in causa, sottoposta ad arbitrato. Ciascuna parte dovrà nominare un arbitro ed i due arbitri nomineranno il terzo arbitro. Se una delle parti non avrà nominato il proprio arbitro entro tre mesi successivi alla richiesta di arbitrato, esso sarà nominato, su richiesta dell’altra parte, dal Presidente della Corte Europea dei Diritti dell’Uomo. Se quest’ultimo fosse un cittadino di una delle parti in causa, questa funzione verrà svolta dal Vice Presidente della Corte, o, qualora il Vice Presidente fosse un cittadino di una delle parti in causa, dal giudice di grado più elevato della Corte che non sia cittadino di una delle parti in causa. La stessa procedura dovrà essere osservata se gli arbitri non raggiungono una decisione sulla scelta del terzo arbitro.
 
-il deposito di ogni strumento di ratifica, accettazione, approvazione o adesione;
+Il tribunale arbitrale fisserà la sua procedura. Le sue decisioni saranno adottate a maggioranza. La sua sentenza sarà definitiva.
 
-c.
+###### Art. 16
 
-ogni data di entrata in vigore del presente Accordo, conformemente agli
-Articoli 10, 11 e 12;
+<sup>1.</sup> Qualsiasi Parte potrà in qualsiasi momento denunciare il presente Accordo a mezzo di notifica indirizzata al Segretario Generale del Consiglio d’Europa.
 
-d.
+<sup>2.</sup> Tale denuncia avrà effetto il primo giorno del mese successivo allo scadere di un periodo di sei mesi dopo la data del ricevimento della notifica da parte del Segretario Generale.
 
-ogni altro atto, notifica o comunicazione relativi al presente Accordo.
+<sup>3.</sup> I diritti ed i benefici acquisiti o in corso di acquisizione da parte dei rifugiati ai sensi del presente Accordo non subiranno alcun pregiudizio nel caso di denuncia dell’Accordo.
 
-Trasferimento della responsabilità
+###### Art. 17
 
-0.142.305
+Il Segretario Generale del Consiglio d’Europa notificherà agli Stati membri del Consiglio e ad ogni Stato che abbia aderito al presente Accordo:
 
-In fede di che, i sottoscritti, all’uopo debitamente autorizzati, hanno firmato il presente Accordo.
-Fatto a Strasburgo, il 16° giorno di ottobre 1980, nelle lingue inglese e francese,
-entrambi i testi facenti egualmente fede, in un unico esemplare che sarà depositato
-negli archivi del Consiglio d’Europa. Il Segretario generale del Consiglio d’Europa
-ne trasmetterà copia certificata ad ogni Stato membro del Consiglio d’Europa ed a
-ogni Stato invitato ad aderire al presente Accordo.
+- a. ogni firma;
+- b. il deposito di ogni strumento di ratifica, accettazione, approvazione o adesione;
+- c. ogni data di entrata in vigore del presente Accordo, conformemente agli Articoli 10, 11 e 12;
+- d. ogni altro atto, notifica o comunicazione relativi al presente Accordo.
+
+*In fede di che,*i sottoscritti, all’uopo debitamente autorizzati, hanno firmato il presente Accordo.
+
+Fatto a Strasburgo, il 16° giorno di ottobre 1980, nelle lingue inglese e francese, entrambi i testi facenti egualmente fede, in un unico esemplare che sarà depositato negli archivi del Consiglio d’Europa. Il Segretario generale del Consiglio d’Europa ne trasmetterà copia certificata ad ogni Stato membro del Consiglio d’Europa ed a ogni Stato invitato ad aderire al presente Accordo.
+
 (Seguono le firme)
-
-7
-
-0.142.305
-
-Rifugiati
 
 Allegato
 
-Riserve
-Ai sensi del paragrafo 1 dell’articolo 14 del presente Accordo, qualsiasi Stato potrà
-dichiarare:
-1. che, per quanto lo concerne, il trasferimento di responsabilità in ottemperanza
-alle disposizioni del paragrafo 1 dell’articolo 2, non si verificherà in quanto esso ha
-autorizzato il rifugiato a restare sul proprio territorio per un periodo che supera la
-validità del documento di viaggio, esclusivamente per motivi di studio o di addestramento;
-2. che esso non accetterà una richiesta di riammissione presentata sulla base delle
-disposizioni del paragrafo 2 dell’articolo 4.
+# Riserve
 
-8
+Ai sensi del paragrafo 1 dell’articolo 14 del presente Accordo, qualsiasi Stato potrà dichiarare:
 
-0.142.305
+1. che, per quanto lo concerne, il trasferimento di responsabilità in ottemperanza alle disposizioni del paragrafo 1 dell’articolo 2, non si verificherà in quanto esso ha autorizzato il rifugiato a restare sul proprio territorio per un periodo che supera la validità del documento di viaggio, esclusivamente per motivi di studio o di addestramento;
 
-Trasferimento della responsabilità
+2. che esso non accetterà una richiesta di riammissione presentata sulla base delle disposizioni del paragrafo 2 dell’articolo 4.
 
-Campo d’applicazione il 1° febbraio 20118
-Stati partecipanti
+Campo d’applicazione il 27 gennaio 2017
 
-Ratifica
-Firmato senza riserva
-di ratificazione (F)
+| Stati partecipanti | Ratifica Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
+|---|---|---|---|---|
+| Danimarca | 17 gennaio | 1984 | 1° marzo | 1984 |
+| Finlandia | 4 luglio | 1990 | 1° settembre | 1990 |
+| Germania* | 25 gennaio | 1995 | 1° marzo | 1995 |
+| Italia* | 8 novembre | 1985 | 1° gennaio | 1986 |
+| Norvegia | 16 ottobre | 1980 F | 1° dicembre | 1980 |
+| Paesi Bassi <sup>a</sup> | 7 marzo | 1985 | 1° maggio | 1985 |
+| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 4 novembre | 2013 | 1° gennaio | 2014 |
+| Polonia<sup>*</sup> | 20 aprile | 2005 | 1° giugno | 2005 |
+| Portogallo | 10 marzo | 1982 | 1° maggio | 1982 |
+| Regno Unito* | 1° ottobre | 1986 | 1° dicembre | 1986 |
+| Guernesey | 1° ottobre | 1986 | 1° dicembre | 1986 |
+| Isola di Man | 1° ottobre | 1986 | 1° dicembre | 1986 |
+| Jersey | 1° ottobre | 1986 | 1° dicembre | 1986 |
+| Romania* | 19 luglio | 2000 | 1° settembre | 2000 |
+| Spagna* | 21 maggio | 1987 | 1° luglio | 1987 |
+| Svezia | 16 ottobre | 1980 F | 1° dicembre | 1980 |
+| Svizzera | 13 gennaio | 1986 | 1° marzo | 1986 |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>a</sup>Per il Regno in Europa |  |  |  |  |
 
-Danimarca
-Finlandia
-Germania*
-Italia*
-Norvegia
-Paesi Bassia
-Polonia*
-Portogallo
-Regno Unito*
-Guernesey
-Isola di Man
-Jersey
-Romania*
-Spagna*
-Svezia
-Svizzera
-
-17 gennaio
-4 luglio
-25 gennaio
-8 novembre
-16 ottobre
-7 marzo
-20 aprile
-10 marzo
-1° ottobre
-1° ottobre
-1° ottobre
-1° ottobre
-19 luglio
-21 maggio
-16 ottobre
-13 gennaio
-
-*
-
-a
-
-8
-
-Entrata in vigore
-
-1984
-1990
-1995
-1985
-1980 F
-1985
-2005
-1982
-1986
-1986
-1986
-1986
-2000
-1987
-1980 F
-1986
-
-1° marzo
-1° settembre
-1° marzo
-1° gennaio
-1° dicembre
-1° maggio
-1° giugno
-1° maggio
-1° dicembre
-1° dicembre
-1° dicembre
-1° dicembre
-1° settembre
-1° luglio
-1° dicembre
-1° marzo
-
-1984
-1990
-1995
-1986
-1980
-1985
-2005
-1982
-1986
-1986
-1986
-1986
-2000
-1987
-1980
-1986
-
-Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
-può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int
-oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione
-Trattati internazionali, 3003 Berna.
-Per il Regno in Europa
-
-Vedi RU 1986 472, 1987 377, 1988 1605, 2002 3984, 2006 2015 e 2011 807. Una
-versione del campo di applicazione aggiornata è pubblicata sul sito internet del DFAE
-(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
-
-9
-
-0.142.305
-
-10
-
-Rifugiati
+[^1]: Dal testo originale francese.
+[^2]: RU 1986 463
+[^3]: RS 0.142.30
+[^4]: RS 0.142.3011
+[^5]: RS 0.142.301
+[^6]: RS 0.192.030
+[^7]: RS 0.142.301
