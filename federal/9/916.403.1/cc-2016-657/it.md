@@ -4,8 +4,8 @@ sr: "916.403.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/657"
 title: "Ordinanza dell'USAV del 15 novembre 2016 che istituisce misure preventive destinate a impedire l'introduzione della peste aviaria"
 lang: "it"
-version: "2016-11-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/657/20161116/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-657-20161116-it-pdf-a.pdf"
+version: "2017-01-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/657/20170127/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-657-20170127-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza dell’USAV
 che istituisce misure preventive
 destinate a impedire l’introduzione della peste aviaria
-del 15 novembre 2016 (Stato 16 novembre 2016)
+del 15 novembre 2016 (Stato 27 gennaio 2017)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto l’articolo 57 capoverso 2 lettera b della legge del 1° luglio 19661
@@ -118,11 +118,16 @@ Art. 8
 
 Entrata in vigore e durata di validità
 
-La presente ordinanza entra in vigore il 16 novembre 2016 e ha effetto sino al
+1 La presente ordinanza entra in vigore il 16 novembre 2016 e ha effetto sino al
+
 31 gennaio 2017.
+2 La durata di validità della presente ordinanza è prorogata sino al 31 marzo 2017.5
 
 4
+5
 
 2
 
 [RU 2016 3813]
+Introdotto dal n. I dell’O dell’USAV del 25 gen. 2017, in vigore dal 27 gen. 2017
+(RU 2017 239).

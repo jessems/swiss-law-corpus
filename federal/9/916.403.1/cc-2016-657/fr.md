@@ -4,8 +4,8 @@ sr: "916.403.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/657"
 title: "Ordonnance de l'OSAV du 15 novembre 2016 visant à prévenir l'introduction de la peste aviaire dans la population de volaille domestique"
 lang: "fr"
-version: "2016-11-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/657/20161116/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-657-20161116-fr-pdf-a.pdf"
+version: "2017-01-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/657/20170127/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-657-20170127-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,9 +15,9 @@ dans la population de volaille domestique
 
 916.403.1
 
-du 15 novembre 2016 (Etat le 16 novembre 2016)
+du 15 novembre 2016 (Etat le 27 janvier 2017)
 
-L’office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
+L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 57, al. 2, let. b, de la loi du 1er juillet 1966 sur les épizooties1,
 vu l’art. 122f, al. 1, let. c, de l’ordonnance du 27 juin 1995 sur les épizooties (OFE)2,
 arrête:
@@ -123,11 +123,18 @@ Art. 8
 
 Entrée en vigueur et durée de validité
 
-La présente ordonnance entre en vigueur le 16 novembre 2016 et a effet jusqu’au
+1 La présente ordonnance entre en vigueur le 16 novembre 2016 et a effet jusqu’au
+
 31 janvier 2017.
+2 La durée de validité de la présente ordonnance est prolongée jusqu’au 31 mars
+
+2017.5
 
 4
+5
 
 2
 
 [RO 2016 3813]
+Introduit par le ch. I de l’O de l’OSAV du 25 janv. 2017, en vigueur depuis le
+27 janv. 2017 (RO 2017 239).
