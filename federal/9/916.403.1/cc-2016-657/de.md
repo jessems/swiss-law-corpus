@@ -4,8 +4,8 @@ sr: "916.403.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/657"
 title: "Verordnung des BLV vom 15. November 2016 über vorsorgliche Massnahmen zur Verhinderung der Einschleppung der Geflügelpest"
 lang: "de"
-version: "2016-11-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/657/20161116/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-657-20161116-de-pdf-a.pdf"
+version: "2017-01-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/657/20170127/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-657-20170127-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des BLV
 über vorsorgliche Massnahmen zur
 Verhinderung der Einschleppung der Geflügelpest
-vom 15. November 2016 (Stand am 16. November 2016)
+vom 15. November 2016 (Stand am 27. Januar 2017)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 57 Absatz 2 Buchstabe b des Tierseuchengesetzes vom
@@ -57,8 +57,7 @@ abgeschirmt werden.
 
 d.
 
-In Geflügelhaltungen müssen die Hygienemassnahmen im Seuchenfall3
-angewendet werden.
+In Geflügelhaltungen müssen die Hygienemassnahmen im Seuchenfall3 angewendet werden.
 
 e.
 
@@ -120,11 +119,16 @@ Art. 8
 
 Inkrafttreten und Geltungsdauer
 
-Diese Verordnung tritt am 16. November 2016 in Kraft und gilt bis zum 31. Januar
+1 Diese Verordnung tritt am 16. November 2016 in Kraft und gilt bis zum 31. Januar
+
 2017.
+2 Die Geltungsdauer dieser Verordnung wird bis zum 31. März 2017 verlängert.5
 
 4
+5
 
 2
 
 [AS 2016 3813]
+Eingefügt durch Ziff. I der V des BLV vom 25. Jan. 2017, in Kraft seit 27. Jan. 2017
+(AS 2017 239).
